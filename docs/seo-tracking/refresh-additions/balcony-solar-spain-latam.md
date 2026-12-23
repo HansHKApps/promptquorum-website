@@ -1,0 +1,1970 @@
+
+## 2026-12-23 (vs origin/main)
+- Spain has no dedicated plug-in balcony solar regime: the BOE text of Royal Decree 244/2019 (read on 23 December 2026) sets conditions for zero-export self-consumption, namely an anti-spill device, an 800 VA connection limit and seller-supplied paperwork, but does not use the words balcony or plug-in
+- Spain\'s RD 244/2019 has no plug-in regime, but its BOE text sets anti-spill, 800 VA and kit-paperwork rules. Mexico: no permit under 0.7 MW.
+- is plug in solar legal in spain
+- RD 244/2019 balcony solar
+- **Spain has no plug-in-specific regime, but the BOE text of RD 244/2019 (read 23 December 2026) requires an anti-spill device for zero-export self-consumption and sets 800 VA as the limit for connecting without a dedicated circuit. In Mexico, plants under 0.7 MW need no generation permit.**
+- The BOE text of RD 244/2019 (read on 23 December 2026) has no dedicated plug-in rule, but it covers zero-export self-consumption: an anti-spill device is required, generation is exempt from access and connection permits, and zero-export generators above 800 VA need a dedicated circuit. The text does
+- RD 244/2019, art. 4.1.a: zero-export self-consumption requires an anti-spill device
+- Art. 7.1.b.i: zero-export generation is exempt from access and connection permits
+- ITC-BT-40 amendment: zero-export generators above 800 VA need a dedicated circuit with a type A residual-current device
+- The text does not use the words balcony or plug-in and does not say whether a kit needs an installer certificate
+- Mexico: plants under 0.7 MW need no generation permit (arts. 19 and 25) but sign an interconnection contract
+- What the BOE Text of RD 244/2019 Says
+- What the Text Does Not State
+- Building Community Approval
+- Kit Prices Listed in Spain
+- Mexico: No Permit Under 0.7 MW
+- Spain: the BOE text of RD 244/2019 (read on 23 December 2026) has no dedicated plug-in regime and does not use the words balcony or plug-in.
+- Zero-export self-consumption needs an anti-spill device (art. 4.1.a), and its generation is exempt from access and connection permits (art. 7.1.b.i).
+- In the amended ITC-BT-40, zero-export generators above 800 VA connect through a dedicated circuit with a type A residual-current device; a dwelling kit without one must have 10 mA or less earth leakage.
+- The text does not say whether a kit needs an installer certificate or a registry entry; autonomous communities register installations under 100 kW from low-voltage regulation (REBT) information (art. 20.1).
+- Secondary sources ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-
+- Mexico: plants under 0.7 MW need no generation permit (arts. 19 and 25) but sign an interconnection contract under the distributed-generation rules. Not legal advice.
+- What the BOE Text of RD 244/2019 Says About Small Zero-Export Kits
+- **The BOE text of RD 244/2019 has no plug-in regime, but it sets conditions for zero-export self-consumption that cover small kits: an anti-spill device, no access or connection permit, and a dedicated circuit above 800 VA.** PromptQuorum read the consolidated text on 23 December 2026 on [boe.es](ht
+- An anti-spill mechanism must be installed
+- Access and connection permits
+- Zero-export generation is exempt
+- Notice to the distributor
+- Consumer communicates it, directly or via the retailer
+- Dedicated circuit, type A residual-current device
+- Dwelling generator, no dedicated circuit
+- Leakage 10 mA or less, unless isolating transformer
+- Same case: conformity papers
+- Maker, importer or seller delivers them to the user
+- Registry (under 100 kW, low voltage)
+- Autonomous communities register it ex officio
+- Paraphrased from the consolidated BOE text read on 23 December 2026. DF 2ª = second final provision. Not legal advice.
+- What the Text Does Not State, and Where Sources Disagree
+- **The BOE text does not use the words balcony or plug-in, and it does not say whether a kit needs an installer certificate or a registry entry.** Art. 20.1 has the autonomous communities register installations under 100 kW from information sent under the low-voltage regulation (REBT); how a self-ins
+- Secondary sources, all read on 23 December 2026, read the same rules as the simplest route for zero-export kits up to 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 October 2026) and [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-
+- General information only, not legal advice. Rules differ by autonomous community; confirm with your region\'s energy authority, your distributor or an authorised installer before connecting a kit.
+- Building Community Approval Under the Ley de Propiedad Horizontal
+- **Art. 17.1 of the [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) lets a community adopt common or private renewable-energy systems when one third of the owners, holding one third of the share quotas, agree at an owner\'s request, and the community may not charg
+- Kit Prices Listed in Spain
+- **Retailer pages read on 23 December 2026 list a two-panel 400 W kit at €899 and an 800 W-inverter kit at €1,100; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listed two 400 W-class kits at €749 and €809 in April 2025.** OCU estimates an anti-
+- Solar360 400 W, 2 panels (Movistar)
+- €899, without a Movistar pack
+- Movistar page, 23 Dec 2026
+- Solar360 800 W, 4 × 220 W panels (Repsol)
+- €1,100 (was €1,399); marked sold out
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 panels (OCU)
+- Euros, Spanish market, not converted. MediaMarkt and Autosolar pages returned HTTP 403 and could not be read. Prices change; OCU prices are from April 2025.
+- Mexico: No Generation Permit Under 0.7 MW
+- **Mexico\'s Ley del Sector Eléctrico exempts plants under 0.7 MW from a generation permit, but PromptQuorum found no Mexican text on plug-in kits, and a CNE agreement still requires an interconnection contract for distributed generation.** The [law, published in the DOF on 18 March 2025](https://www
+- A [CNE agreement signed on 2 March 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) says distributed-generation plants under 0.7 MW do not sign its model contract but must sign an interconnection contract under the distributed-generation rules (art. Quinto). PromptQuorum could not rea
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, consolidated text)
+- Arts. 3, 4, 7, 8, 19, 20 and the ITC-BT-40 amendment; last update published 27 Nov 2026, read 23 Dec 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Published 27 Nov 2026; collective self-consumption, shared surplus, distributed storage; read 23 Dec 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- MITECO press release on the self-consumption decree
+- Dated 24 Nov 2026; read 23 Dec 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; last update 3 Oct 2026, read 23 Dec 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Published 7 Apr 2025; test results are members-only; read 23 Dec 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Published 26 Oct 2026; read 23 Dec 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Published 19 May 2026; read 23 Dec 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Published 9 Sep 2026; read 23 Dec 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Page dated 7 Sep 2026; cites unnamed legal experts; read 23 Dec 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Kit price, read 23 Dec 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Price and stock status, read 23 Dec 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 Mar 2025)
+- Arts. 19, 25 and 30; read 23 Dec 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Agreement signed 2 Mar 2026, art. Quinto; read 23 Dec 2026
+- Is plug-in balcony solar legal in Spain?
+- The BOE text of RD 244/2019 (read on 23 December 2026) has no plug-in-specific regime. It covers zero-export self-consumption: an anti-spill device (art. 4.1.a) and an exemption from access and connection permits (art. 7.1.b.i). Whether a kit needs an installer certificate or a registry entry is not
+- Where does the 800 W figure come from in Spain?
+- In RD 244/2019 it appears as 800 VA, in the ITC-BT-40 amendment: zero-export generators above 800 VA connect through a dedicated circuit with a type A residual-current device. It is a connection rule, not a stated exemption from paperwork. [Selectra](https://selectra.es/energia/noticias/placas-solar
+- What does zero-export (Nulleinspeisung, vertido cero) mean in Spanish law?
+- The BOE text calls it autoconsumo sin excedentes: a mechanism (mecanismo antivertido) must prevent any energy from being fed into the grid (art. 3.k and 4.1.a). Generation in this modality is exempt from access and connection permits (art. 7.1.b.i).
+- Does a plug-in kit need an installer certificate or a registry entry in Spain?
+- The BOE text does not say. Art. 20.1 has the autonomous communities register installations under 100 kW from REBT information, and the ITC-BT-40 amendment makes the maker, importer or seller deliver the conformity papers when a zero-export kit connects without a dedicated circuit. [OCU](https://www.
+- Do I have to tell my electricity distributor?
+- Art. 8.1 requires consumers who take up a self-consumption modality to communicate it to the distributor, directly or through their retailer (BOE text, read 23 December 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) and [WWWhat\'s new](https://wwwhats
+- Do I need my building community\'s approval in Spain?
+- Art. 17.1 of the Ley de Propiedad Horizontal lets a community adopt renewable-energy systems by one third of owners holding one third of the quotas, and bars charging non-supporters. It does not say whether one balcony kit needs a vote. [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/
+- Do the rules differ in the Balearic and Canary Islands?
+- RD 244/2019 is national. Art. 20.1 makes the autonomous communities, including the Balearic Islands (Mallorca) and the Canary Islands, responsible for registering installations. PromptQuorum did not read regional procedures, so check yours.
+- Does Mexico allow balcony solar, and what about other Latin American countries?
+- PromptQuorum found no Mexican text on plug-in kits. Plants under 0.7 MW need no generation permit (Ley del Sector Eléctrico, arts. 19 and 25) but sign an interconnection contract (CNE agreement of 2 March 2026). Other Latin American countries were not researched; do not assume Mexico\'s rules apply 
+- Are there subsidies for balcony kits in Spain?
+- PromptQuorum read no official programme that names plug-in kits. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (page dated 7 September 2026) lists income-tax, property-tax and construction-tax reductions and says an IDAE Balearic call close
+- How much does a balcony kit cost in Spain?
+- Retailer pages read on 23 December 2026 list a two-panel 400 W kit at €899 ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) and an 800 W-inverter kit at €1,100, marked sold out ([Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-pane
+- Spain\'s RD 244/2019 has no plug-in regime, but its BOE text sets anti-spill, 800 VA and kit-paperwork rules. Mexico: no permit under 0.7 MW.
+- Mexico Ley del Sector Eléctrico
+- Zero-export self-consumption
+- España no tiene un régimen específico para la energía solar de balcón enchufable: el texto del BOE del Real Decreto 244/2019 (leído el 23 de diciembre de 2026) fija condiciones para el autoconsumo sin excedentes (un dispositivo antivertido, un límite de conexión de 800 VA y la documentación que entr
+- España no tiene régimen para kits enchufables en el RD 244/2019, pero su texto BOE fija antivertido, 800 VA y documentos. México: sin permiso bajo 0,7 MW.
+- placas solares balcón España legal
+- paneles solares enchufables España
+- autoconsumo sin excedentes 800 VA
+- placas solares balcón México
+- **España no tiene régimen específico para kits enchufables, pero el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) exige un antivertido sin excedentes y fija 800 VA como límite sin circuito dedicado. En México, bajo 0,7 MW no hay permiso de generación.**
+- El texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene una norma específica para kits enchufables, pero regula el autoconsumo sin excedentes: exige un dispositivo antivertido, exime la generación de permisos de acceso y conexión y obliga a un circuito dedicado por encima de 800
+- RD 244/2019, art. 4.1.a: el autoconsumo sin excedentes exige un dispositivo antivertido
+- Art. 7.1.b.i: la generación sin excedentes está exenta de permisos de acceso y conexión
+- Modificación de la ITC-BT-40: por encima de 800 VA, circuito dedicado con diferencial tipo A
+- El texto no usa las palabras balcón ni enchufable y no dice si un kit necesita certificado de instalador
+- México: las centrales de menos de 0,7 MW no necesitan permiso de generación (arts. 19 y 25), pero firman un contrato de interconexión
+- Qué dice el texto del BOE del RD 244/2019
+- Aprobación de la comunidad de propietarios
+- Precios de kits en España
+- México: sin permiso por debajo de 0,7 MW
+- España: el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables y no usa las palabras balcón ni enchufable.
+- El autoconsumo sin excedentes exige un dispositivo antivertido (art. 4.1.a) y su generación está exenta de permisos de acceso y conexión (art. 7.1.b.i).
+- En la ITC-BT-40 modificada, los generadores sin excedentes de más de 800 VA se conectan mediante un circuito dedicado con diferencial tipo A; un generador de vivienda sin circuito dedicado debe tener una corriente de fuga a tierra de 10 mA o menos.
+- El texto no dice si un kit necesita certificado de instalador o inscripción en el registro; las comunidades autónomas inscriben de oficio las instalaciones de menos de 100 kW a partir de la información del Reglamento electrotécnico de baja tensión (REBT) (art. 20.1).
+- Las fuentes secundarias ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-pa
+- México: las centrales de menos de 0,7 MW no necesitan permiso de generación (arts. 19 y 25), pero firman un contrato de interconexión según las reglas de generación distribuida. No es asesoramiento legal.
+- Qué dice el texto del BOE del RD 244/2019 sobre los kits pequeños sin excedentes
+- **El texto del BOE del RD 244/2019 no tiene un régimen para kits enchufables, pero fija condiciones para el autoconsumo sin excedentes que alcanzan a los kits pequeños: un dispositivo antivertido, ningún permiso de acceso ni conexión y un circuito dedicado por encima de 800 VA.** PromptQuorum leyó e
+- Debe instalarse un mecanismo antivertido
+- Permisos de acceso y conexión
+- La generación sin excedentes está exenta
+- Lo comunica el consumidor, directo o por comercializadora
+- Sin excedentes por encima de 800 VA
+- Circuito dedicado y diferencial tipo A
+- Generador de vivienda sin circuito dedicado
+- Fuga 10 mA o menos, salvo transformador de aislamiento
+- Mismo caso: documentos de conformidad
+- Los entrega el fabricante, importador o vendedor
+- Registro (menos de 100 kW, baja tensión)
+- Las comunidades autónomas inscriben de oficio
+- Resumen del texto consolidado del BOE leído el 23 de diciembre de 2026. DF 2ª = disposición final segunda. No es asesoramiento legal.
+- Qué no dice el texto y dónde discrepan las fuentes
+- **El texto del BOE no usa las palabras balcón ni enchufable y no dice si un kit necesita certificado de instalador o inscripción en el registro.** El art. 20.1 encarga a las comunidades autónomas inscribir las instalaciones de menos de 100 kW a partir de la información enviada según el REBT; cómo ll
+- Las fuentes secundarias, todas leídas el 23 de diciembre de 2026, leen esas mismas reglas como la vía más sencilla para kits sin excedentes de hasta 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 de octubre de 2026) y [WWWhat\'s new](https://wwwh
+- Información general, no constituye asesoramiento legal. Las normas varían según la comunidad autónoma; confirma con la autoridad energética de tu región, tu distribuidora o un instalador autorizado antes de conectar un kit.
+- Aprobación de la comunidad de propietarios según la Ley de Propiedad Horizontal
+- **El art. 17.1 de la [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) permite a una comunidad adoptar sistemas comunes o privativos de energías renovables cuando lo acuerdan, a petición de un propietario, un tercio de los propietarios que representen un tercio de 
+- Precios de kits listados en España
+- **Las páginas de tiendas leídas el 23 de diciembre de 2026 listan un kit de 400 W con dos paneles a 899 € y un kit con microinversor de 800 W a 1.100 €; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listó dos kits de clase 400 W a 749 € y 809 €
+- Solar360 400 W, 2 paneles (Movistar)
+- 899 €, sin pack de Movistar
+- Fuente (fecha de lectura)
+- Página de Movistar, 23 dic 2026
+- Solar360 800 W, 4 paneles de 220 W (Repsol)
+- 1.100 € (antes 1.399 €); marcado agotado
+- Fuente (fecha de lectura)
+- Página de Repsol, 23 dic 2026
+- SolarLab Balcón 400W (OCU)
+- Fuente (fecha de lectura)
+- Tienda Solar 360, 2 paneles (OCU)
+- Fuente (fecha de lectura)
+- Fuente (fecha de lectura)
+- Euros, mercado español, sin conversión. Las páginas de MediaMarkt y Autosolar devolvieron HTTP 403 y no pudieron leerse. Los precios cambian; los de OCU son de abril de 2025.
+- México: sin permiso de generación por debajo de 0,7 MW
+- **La Ley del Sector Eléctrico de México exime a las centrales de menos de 0,7 MW del permiso de generación, pero PromptQuorum no encontró ningún texto mexicano sobre kits enchufables y un acuerdo de la CNE exige aun así un contrato de interconexión para la generación distribuida.** La [ley, publicad
+- Un [acuerdo de la CNE firmado el 2 de marzo de 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) indica que las centrales de generación distribuida de menos de 0,7 MW no firman su contrato modelo, sino un contrato de interconexión conforme a las reglas de generación distribuida (art. Q
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, texto consolidado)
+- Arts. 3, 4, 7, 8, 19, 20 y modificación de la ITC-BT-40; última actualización publicada el 27 nov 2026, leído el 23 dic 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Publicado el 27 nov 2026; autoconsumo colectivo, excedentes compartidos, almacenamiento distribuido; leído el 23 dic 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- Nota de prensa del MITECO sobre el real decreto de autoconsumo
+- Fechada el 24 nov 2026; leída el 23 dic 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; última actualización del 3 oct 2026, leída el 23 dic 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Publicado el 7 abr 2025; resultados solo para socios; leído el 23 dic 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Publicado el 26 oct 2026; leído el 23 dic 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Publicado el 19 may 2026; leído el 23 dic 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Publicado el 9 sep 2026; leído el 23 dic 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Actualizado el 7 sep 2026; cita a expertos legales sin nombrarlos; leído el 23 dic 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Precio del kit, leído el 23 dic 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Precio y estado de stock, leídos el 23 dic 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 mar 2025)
+- Arts. 19, 25 y 30; leída el 23 dic 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Acuerdo firmado el 2 mar 2026, art. Quinto; leído el 23 dic 2026
+- ¿Es legal la energía solar de balcón enchufable en España?
+- El texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables. Regula el autoconsumo sin excedentes: un dispositivo antivertido (art. 4.1.a) y la exención de permisos de acceso y conexión (art. 7.1.b.i). No dice si un kit necesita certificad
+- ¿De dónde sale la cifra de 800 W en España?
+- En el RD 244/2019 aparece como 800 VA, en la modificación de la ITC-BT-40: los generadores sin excedentes de más de 800 VA se conectan mediante un circuito dedicado con diferencial tipo A. Es una regla de conexión, no una exención de trámites declarada. [Selectra](https://selectra.es/energia/noticia
+- ¿Qué significa «vertido cero» (autoconsumo sin excedentes) en la ley española?
+- El texto del BOE lo llama autoconsumo sin excedentes: debe instalarse un mecanismo antivertido que impida inyectar energía a la red (art. 3.k y 4.1.a). La generación de esta modalidad está exenta de permisos de acceso y conexión (art. 7.1.b.i).
+- ¿Necesita un kit enchufable certificado de instalador o inscripción en el registro en España?
+- El texto del BOE no lo dice. El art. 20.1 encarga a las comunidades autónomas inscribir las instalaciones de menos de 100 kW a partir de la información del REBT, y la modificación de la ITC-BT-40 obliga al fabricante, importador o vendedor a entregar los documentos de conformidad cuando un kit sin e
+- ¿Tengo que avisar a mi distribuidora eléctrica?
+- El art. 8.1 obliga a los consumidores que se acogen a una modalidad de autoconsumo a comunicarlo a la distribuidora, directamente o a través de su comercializadora (texto del BOE, leído el 23 de diciembre de 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permi
+- ¿Necesito la aprobación de mi comunidad de propietarios en España?
+- El art. 17.1 de la Ley de Propiedad Horizontal permite adoptar sistemas de energías renovables por acuerdo de un tercio de los propietarios que representen un tercio de las cuotas y prohíbe repercutir el coste a quienes no votaron a favor. No dice si un kit de balcón necesita votación. [Xataka Home]
+- ¿Cambian las reglas en Baleares y en Canarias?
+- El RD 244/2019 es estatal. El art. 20.1 encarga a las comunidades autónomas, incluidas las Islas Baleares (Mallorca) y Canarias, inscribir las instalaciones. PromptQuorum no leyó los procedimientos regionales, así que consulta el de tu comunidad.
+- ¿Permite México la energía solar de balcón y qué pasa con otros países latinoamericanos?
+- PromptQuorum no encontró ningún texto mexicano sobre kits enchufables. Las centrales de menos de 0,7 MW no necesitan permiso de generación (Ley del Sector Eléctrico, arts. 19 y 25), pero firman un contrato de interconexión (acuerdo de la CNE del 2 de marzo de 2026). No se investigaron otros países l
+- ¿Hay ayudas para los kits de balcón en España?
+- PromptQuorum no leyó ningún programa oficial que nombre los kits enchufables. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (actualizado el 7 de septiembre de 2026) lista reducciones del IRPF, del IBI y del ICIO y dice que una convocatoria 
+- ¿Cuánto cuesta un kit de balcón en España?
+- Las páginas de tiendas leídas el 23 de diciembre de 2026 listan un kit de 400 W con dos paneles a 899 € ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) y un kit con microinversor de 800 W a 1.100 €, marcado agotado ([Repsol](https://www.repsol.es/tienda/p
+- España no tiene régimen para kits enchufables en el RD 244/2019, pero su texto BOE fija antivertido, 800 VA y documentos. México: sin permiso bajo 0,7 MW.
+- Ley del Sector Eléctrico México
+- Autoconsumo sin excedentes
+- A Espanha não tem um regime específico para a energia solar de varanda plug-in: o texto do BOE do Real Decreto 244/2019 (lido em 23 de dezembro de 2026) define condições para o autoconsumo sem excedentes (um dispositivo antivertido, um limite de conexão de 800 VA e a documentação entregue pelo vende
+- A Espanha não tem regime plug-in no RD 244/2019, mas o texto do BOE fixa antivertido, 800 VA e documentação do kit. México: sem permissão abaixo de 0,7 MW.
+- energia solar de varanda Espanha
+- energia solar de varanda Espanha legal
+- painéis solares plug-in Espanha
+- autoconsumo sem excedentes 800 VA
+- energia solar de varanda México
+- **A Espanha não tem regime para kits plug-in, mas o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) exige antivertido no autoconsumo sem excedentes e fixa 800 VA como limite sem circuito dedicado. México: abaixo de 0,7 MW, sem permissão de geração.**
+- O texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem uma regra específica para kits plug-in, mas trata do autoconsumo sem excedentes: exige um dispositivo antivertido, isenta a geração de permissões de acesso e conexão e exige um circuito dedicado acima de 800 VA. O texto não diz s
+- RD 244/2019, art. 4.1.a: o autoconsumo sem excedentes exige um dispositivo antivertido
+- Art. 7.1.b.i: a geração sem excedentes é isenta de permissões de acesso e conexão
+- Alteração da ITC-BT-40: acima de 800 VA, circuito dedicado com dispositivo diferencial tipo A
+- O texto não usa as palavras varanda nem plug-in e não diz se um kit precisa de certificado de instalador
+- México: usinas abaixo de 0,7 MW não precisam de permissão de geração (arts. 19 e 25), mas assinam um contrato de interconexão
+- O que diz o texto do BOE do RD 244/2019
+- Preços de kits listados na Espanha
+- México: sem permissão abaixo de 0,7 MW
+- Espanha: o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime plug-in específico e não usa as palavras varanda nem plug-in.
+- O autoconsumo sem excedentes exige um dispositivo antivertido (art. 4.1.a) e sua geração é isenta de permissões de acesso e conexão (art. 7.1.b.i).
+- Na ITC-BT-40 alterada, geradores sem excedentes acima de 800 VA se conectam por um circuito dedicado com dispositivo diferencial tipo A; um gerador residencial sem circuito dedicado deve ter corrente de fuga à terra de 10 mA ou menos.
+- O texto não diz se um kit precisa de certificado de instalador ou de registro; as comunidades autônomas registram instalações abaixo de 100 kW a partir das informações do regulamento de baixa tensão (REBT) (art. 20.1).
+- As fontes secundárias ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-pane
+- México: usinas abaixo de 0,7 MW não precisam de permissão de geração (arts. 19 e 25), mas assinam um contrato de interconexão conforme as regras de geração distribuída. Não é aconselhamento jurídico.
+- O que diz o texto do BOE do RD 244/2019 sobre kits pequenos sem excedentes
+- **O texto do BOE do RD 244/2019 não tem um regime plug-in, mas fixa condições para o autoconsumo sem excedentes que alcançam kits pequenos: um dispositivo antivertido, nenhuma permissão de acesso ou conexão e um circuito dedicado acima de 800 VA.** A PromptQuorum leu o texto consolidado em 23 de dez
+- Modalidade sem excedentes
+- Deve ser instalado um mecanismo antivertido
+- Permissões de acesso e conexão
+- A geração sem excedentes é isenta
+- O consumidor comunica, direto ou pela comercializadora
+- Sem excedentes acima de 800 VA
+- Circuito dedicado e diferencial tipo A
+- Gerador residencial sem circuito dedicado
+- Fuga de 10 mA ou menos, salvo transformador isolador
+- Mesmo caso: documentos de conformidade
+- Fabricante, importador ou vendedor os entrega
+- Registro (abaixo de 100 kW, baixa tensão)
+- As comunidades autônomas registram de ofício
+- Resumo do texto consolidado do BOE lido em 23 de dezembro de 2026. DF 2ª = disposição final segunda. Não é aconselhamento jurídico.
+- O que o texto não diz e onde as fontes divergem
+- **O texto do BOE não usa as palavras varanda nem plug-in e não diz se um kit precisa de certificado de instalador ou de registro.** O art. 20.1 manda as comunidades autônomas registrarem instalações abaixo de 100 kW a partir das informações enviadas conforme o REBT; como um kit autoinstalado chega a
+- As fontes secundárias, todas lidas em 23 de dezembro de 2026, leem essas mesmas regras como o caminho mais simples para kits sem excedentes de até 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 de outubro de 2026) e [WWWhat\'s new](https://wwwhat
+- Informação geral, não é aconselhamento jurídico. As regras variam conforme a comunidade autônoma; confirme com a autoridade de energia da sua região, sua distribuidora ou um instalador autorizado antes de conectar um kit.
+- Aprovação do condomínio conforme a Ley de Propiedad Horizontal
+- **O art. 17.1 da [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) permite que um condomínio adote sistemas de energia renovável comuns ou privativos quando um terço dos proprietários, que representem um terço das cotas, concordam a pedido de um proprietário, e o c
+- Preços de kits listados na Espanha
+- **Páginas de lojas lidas em 23 de dezembro de 2026 listam um kit de 400 W com dois painéis a € 899 e um kit com microinversor de 800 W a € 1.100; a [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listou dois kits da classe de 400 W a € 749 e € 80
+- Solar360 400 W, 2 painéis (Movistar)
+- € 899, sem pacote Movistar
+- Página da Movistar, 23 dez 2026
+- Solar360 800 W, 4 painéis de 220 W (Repsol)
+- € 1.100 (antes € 1.399); marcado esgotado
+- Página da Repsol, 23 dez 2026
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 painéis (OCU)
+- Euros, mercado espanhol, sem conversão. As páginas da MediaMarkt e da Autosolar retornaram HTTP 403 e não puderam ser lidas. Os preços mudam; os da OCU são de abril de 2025.
+- México: sem permissão de geração abaixo de 0,7 MW
+- **A Ley del Sector Eléctrico do México isenta usinas abaixo de 0,7 MW de permissão de geração, mas a PromptQuorum não encontrou nenhum texto mexicano sobre kits plug-in, e um acordo da CNE ainda exige um contrato de interconexão para a geração distribuída.** A [lei, publicada no DOF em 18 de março d
+- Um [acordo da CNE assinado em 2 de março de 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) diz que as usinas de geração distribuída abaixo de 0,7 MW não assinam o contrato-modelo dele, mas um contrato de interconexão conforme as regras de geração distribuída (art. Quinto). A PromptQ
+- Informação geral, não é aconselhamento jurídico. As regras mudam e os detalhes locais variam; confirme com a autoridade competente, a distribuidora ou um profissional qualificado antes de comprar ou conectar um sistema.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, texto consolidado)
+- Arts. 3, 4, 7, 8, 19, 20 e a alteração da ITC-BT-40; última atualização publicada em 27 nov 2026, lido em 23 dez 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Publicado em 27 nov 2026; autoconsumo coletivo, excedentes compartilhados, armazenamento distribuído; lido em 23 dez 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- Comunicado de imprensa do MITECO sobre o decreto de autoconsumo
+- Datado de 24 nov 2026; lido em 23 dez 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; última atualização em 3 out 2026, lida em 23 dez 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Publicado em 7 abr 2025; resultados só para associados; lido em 23 dez 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Publicado em 26 out 2026; lido em 23 dez 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Publicado em 19 maio 2026; lido em 23 dez 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Publicado em 9 set 2026; lido em 23 dez 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Atualizado em 7 set 2026; cita especialistas jurídicos não nomeados; lido em 23 dez 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Preço do kit, lido em 23 dez 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Preço e estoque, lidos em 23 dez 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 mar 2025)
+- Arts. 19, 25 e 30; lida em 23 dez 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Acordo assinado em 2 mar 2026, art. Quinto; lido em 23 dez 2026
+- A energia solar de varanda plug-in é legal na Espanha?
+- O texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime específico para kits plug-in. Ele trata do autoconsumo sem excedentes: um dispositivo antivertido (art. 4.1.a) e a isenção de permissões de acesso e conexão (art. 7.1.b.i). Se um kit precisa de certificado de instalador
+- De onde vem o número de 800 W na Espanha?
+- No RD 244/2019 ele aparece como 800 VA, na alteração da ITC-BT-40: geradores sem excedentes acima de 800 VA se conectam por um circuito dedicado com dispositivo diferencial tipo A. É uma regra de conexão, não uma isenção de trâmites declarada. A [Selectra](https://selectra.es/energia/noticias/placas
+- O que significa «injeção zero» (autoconsumo sem excedentes) na lei espanhola?
+- O texto do BOE chama de autoconsumo sem excedentes: um mecanismo antivertido deve impedir que qualquer energia seja injetada na rede (art. 3.k e 4.1.a). A geração dessa modalidade é isenta de permissões de acesso e conexão (art. 7.1.b.i).
+- Um kit plug-in precisa de certificado de instalador ou de registro na Espanha?
+- O texto do BOE não diz. O art. 20.1 manda as comunidades autônomas registrarem instalações abaixo de 100 kW a partir de informações do REBT, e a alteração da ITC-BT-40 obriga o fabricante, o importador ou o vendedor a entregar os documentos de conformidade quando um kit sem excedentes se conecta sem
+- Preciso avisar minha distribuidora de eletricidade?
+- O art. 8.1 exige que consumidores que adotam uma modalidade de autoconsumo a comuniquem à distribuidora, diretamente ou por meio da comercializadora (texto do BOE, lido em 23 de dezembro de 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) e [WWWhat\'s n
+- Preciso da aprovação do meu condomínio na Espanha?
+- O art. 17.1 da Ley de Propiedad Horizontal permite adotar sistemas de energia renovável por decisão de um terço dos proprietários que representem um terço das cotas e proíbe cobrar o custo de quem não votou a favor. Ele não diz se um kit de varanda precisa de votação. A [Xataka Home](https://www.xat
+- As regras mudam nas Ilhas Baleares e nas Canárias?
+- O RD 244/2019 é nacional. O art. 20.1 atribui às comunidades autônomas, incluindo as Ilhas Baleares (Maiorca) e as Canárias, o registro das instalações. A PromptQuorum não leu procedimentos regionais, então confira o da sua comunidade.
+- O México permite energia solar de varanda e o que dizer de outros países latino-americanos?
+- A PromptQuorum não encontrou nenhum texto mexicano sobre kits plug-in. Usinas abaixo de 0,7 MW não precisam de permissão de geração (Ley del Sector Eléctrico, arts. 19 e 25), mas assinam um contrato de interconexão (acordo da CNE de 2 de março de 2026). Outros países latino-americanos não foram pesq
+- Há subsídios para kits de varanda na Espanha?
+- A PromptQuorum não leu nenhum programa oficial que nomeie kits plug-in. O [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (atualizado em 7 de setembro de 2026) lista reduções de imposto de renda, de imposto predial e de imposto de obras e diz
+- Quanto custa um kit de varanda na Espanha?
+- Páginas de lojas lidas em 23 de dezembro de 2026 listam um kit de 400 W com dois painéis a € 899 ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) e um kit com microinversor de 800 W a € 1.100, marcado esgotado ([Repsol](https://www.repsol.es/tienda/product
+- A Espanha não tem regime plug-in no RD 244/2019, mas o texto do BOE fixa antivertido, 800 VA e documentação do kit. México: sem permissão abaixo de 0,7 MW.
+- Energia solar de varanda Espanha
+- Ley del Sector Eléctrico México
+- Autoconsumo sem excedentes
+- الطاقة الشمسية للشرفة: إسبانيا وأمريكا اللاتينية
+- لا يوجد في إسبانيا نظام مخصص للطاقة الشمسية للشرفة القابلة للتوصيل المباشر: فنص BOE للمرسوم الملكي 244/2019 (قُرئ في 23 ديسمبر 2026) يضع شروطًا للاستهلاك الذاتي دون تصدير للشبكة، وهي جهاز منع التدفق العكسي (antivertido) وحد توصيل قدره 800 VA ووثائق يقدمها البائع، لكنه لا يستخدم كلمتي شرفة أو توصيل م
+- RD 244/2019 بلا نظام للتوصيل المباشر، لكن نص BOE يحدد منع التدفق العكسي و800 VA ووثائق الطقم. المكسيك: لا ترخيص دون 0.7 MW. ليست استشارة قانونية.
+- استهلاك ذاتي دون تصدير 800 VA
+- **لا يوجد في إسبانيا نظام مخصص للتوصيل المباشر، لكن نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) يشترط جهاز منع التدفق العكسي للاستهلاك الذاتي دون تصدير، ويجعل 800 VA حد التوصيل دون دائرة مخصصة. وفي المكسيك لا تحتاج المحطات دون 0.7 MW إلى ترخيص توليد.**
+- نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن قاعدة مخصصة للتوصيل المباشر، لكنه ينظم الاستهلاك الذاتي دون تصدير: جهاز منع التدفق العكسي إلزامي، والتوليد معفى من تراخيص النفاذ والربط، ويلزم دائرة مخصصة فوق 800 VA. ولا يذكر النص هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل. هذه ليست استشارة ق
+- المرسوم 244/2019، المادة 4.1.a: الاستهلاك الذاتي دون تصدير يتطلب جهاز منع التدفق العكسي
+- المادة 7.1.b.i: التوليد دون تصدير معفى من تراخيص النفاذ والربط
+- تعديل ITC-BT-40: فوق 800 VA تلزم دائرة مخصصة مع قاطع تسرب من النوع A
+- لا يستخدم النص كلمتي شرفة أو توصيل مباشر ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب
+- المكسيك: المحطات دون 0.7 MW لا تحتاج إلى ترخيص توليد (المادتان 19 و25) لكنها توقّع عقد ربط بالشبكة
+- ما يقوله نص BOE للمرسوم 244/2019
+- أسعار الأطقم المعروضة في إسبانيا
+- المكسيك: لا ترخيص دون 0.7 MW
+- إسبانيا: نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر ولا يستخدم كلمتي شرفة أو توصيل مباشر.
+- الاستهلاك الذاتي دون تصدير يتطلب جهاز منع التدفق العكسي (المادة 4.1.a)، وتوليده معفى من تراخيص النفاذ والربط (المادة 7.1.b.i).
+- في ITC-BT-40 المعدلة، تُوصَل المولدات دون تصدير التي تتجاوز 800 VA عبر دائرة مخصصة مع قاطع تسرب من النوع A؛ أما مولد المسكن دون دائرة مخصصة فيجب ألا يتجاوز تسرب التيار الأرضي فيه 10 mA.
+- لا يذكر النص هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل؛ وتسجّل المناطق ذات الحكم الذاتي المنشآت دون 100 kW استنادًا إلى معلومات لائحة الجهد المنخفض (REBT) (المادة 20.1).
+- المصادر الثانوية ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) و[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/) و[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-s
+- المكسيك: المحطات دون 0.7 MW لا تحتاج إلى ترخيص توليد (المادتان 19 و25) لكنها توقّع عقد ربط وفق قواعد التوليد الموزع. ليست استشارة قانونية.
+- ما يقوله نص BOE للمرسوم 244/2019 عن الأطقم الصغيرة دون تصدير
+- **نص BOE للمرسوم 244/2019 لا يتضمن نظامًا للتوصيل المباشر، لكنه يضع شروطًا للاستهلاك الذاتي دون تصدير تشمل الأطقم الصغيرة: جهاز منع التدفق العكسي، وعدم الحاجة إلى ترخيص نفاذ أو ربط، ودائرة مخصصة فوق 800 VA.** قرأت PromptQuorum النص الموحد في 23 ديسمبر 2026 على [boe.es](https://www.boe.es/buscar/act.
+- يجب تركيب آلية منع التدفق العكسي
+- يبلغ المستهلك مباشرة أو عبر شركة التزويد
+- دائرة مخصصة وقاطع تسرب من النوع A
+- مولد مسكن دون دائرة مخصصة
+- تسرب 10 mA أو أقل إلا بمحول عزل
+- الحالة نفسها: وثائق المطابقة
+- يسلّمها المصنّع أو المستورد أو البائع
+- السجل (دون 100 kW، جهد منخفض)
+- تسجّلها المناطق ذاتية الحكم تلقائيًا
+- ملخص لنص BOE الموحد المقروء في 23 ديسمبر 2026. DF 2ª = الحكم الختامي الثاني. ليست استشارة قانونية.
+- ما لا يحدده النص وأين تختلف المصادر
+- **لا يستخدم نص BOE كلمتي شرفة أو توصيل مباشر، ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل.** تكلّف المادة 20.1 المناطق ذاتية الحكم بتسجيل المنشآت دون 100 kW استنادًا إلى المعلومات المرسلة وفق REBT؛ ولا يصف النص كيف يصل طقم مركّب ذاتيًا إلى هذا السجل. أما المرسوم الملكي 1063/2026 ([BOE بتاريخ 
+- تقرأ المصادر الثانوية، وكلها قُرئت في 23 ديسمبر 2026، القواعد نفسها بوصفها أبسط طريق للأطقم دون تصدير حتى 800 VA. تقول [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 أكتوبر 2026) و[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2
+- معلومات عامة وليست استشارة قانونية. تختلف القواعد بحسب المنطقة ذاتية الحكم؛ تأكد من الجهة المعنية بالطاقة في منطقتك أو شركة التوزيع أو مُركِّب معتمد قبل توصيل أي طقم.
+- موافقة اتحاد الملاك بموجب قانون الملكية الأفقية
+- **تتيح المادة 17.1 من [قانون الملكية الأفقية (Ley de Propiedad Horizontal)](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) لاتحاد الملاك اعتماد أنظمة طاقة متجددة مشتركة أو خاصة إذا وافق، بطلب من مالك، ثلث الملاك الذين يملكون ثلث الحصص، ولا يجوز تحميل التكلفة للملاك الذين لم يصوتوا لصالحها.**
+- أسعار الأطقم المعروضة في إسبانيا
+- **تعرض صفحات متاجر قُرئت في 23 ديسمبر 2026 طقم 400 W بلوحين بسعر 899 يورو وطقمًا بعاكس صغير 800 W بسعر 1,100 يورو؛ وعرضت [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) في أبريل 2025 طقمين من فئة 400 W بسعر 749 و809 يورو.** وتقدّر OCU جهاز منع ال
+- Solar360 400 W، لوحان (Movistar)
+- 899 يورو، دون باقة Movistar
+- صفحة Movistar، 23 ديسمبر 2026
+- Solar360 800 W، 4 ألواح 220 W (Repsol)
+- 1,100 يورو (كان 1,399)، مُعلَّم نفد
+- صفحة Repsol، 23 ديسمبر 2026
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360، لوحان (OCU)
+- اليورو، السوق الإسبانية، دون تحويل. أعادت صفحتا MediaMarkt وAutosolar الخطأ HTTP 403 ولم يمكن قراءتهما. الأسعار تتغير؛ وأسعار OCU من أبريل 2025.
+- المكسيك: لا ترخيص توليد دون 0.7 MW
+- **يعفي قانون قطاع الكهرباء في المكسيك (Ley del Sector Eléctrico) المحطات دون 0.7 MW من ترخيص التوليد، لكن PromptQuorum لم تجد نصًا مكسيكيًا عن أطقم التوصيل المباشر، ولا يزال اتفاق CNE يشترط عقد ربط للتوليد الموزع.** يقول [القانون المنشور في DOF بتاريخ 18 مارس 2025](https://www.ordenjuridico.gob.mx/D
+- ويقول [اتفاق CNE الموقع في 2 مارس 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) إن محطات التوليد الموزع دون 0.7 MW لا توقّع عقده النموذجي، بل عقد ربط وفق قواعد التوليد الموزع (المادة Quinto). لم تتمكن PromptQuorum من قراءة صفحات الإجراءات الخاصة بـ CFE في 23 ديسمبر 2026 (خطأ في الش
+- معلومات عامة وليست استشارة قانونية. القواعد تتغير والتفاصيل المحلية تختلف؛ تأكد من الجهة المختصة أو مشغّل الشبكة أو مختص مؤهل قبل شراء أي نظام أو توصيله.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE، النص الموحد)
+- المواد 3 و4 و7 و8 و19 و20 وتعديل ITC-BT-40؛ آخر تحديث نُشر في 27 نوفمبر 2026، قُرئ في 23 ديسمبر 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- نُشر في 27 نوفمبر 2026؛ الاستهلاك الذاتي الجماعي والفائض المشترك والتخزين الموزع؛ قُرئ في 23 ديسمبر 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- بيان MITECO الصحفي عن مرسوم الاستهلاك الذاتي
+- بتاريخ 24 نوفمبر 2026؛ قُرئ في 23 ديسمبر 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- المادة 17.1؛ آخر تحديث في 3 أكتوبر 2026، قُرئ في 23 ديسمبر 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- نُشر في 7 أبريل 2025؛ نتائج الاختبار للأعضاء فقط؛ قُرئ في 23 ديسمبر 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- نُشر في 26 أكتوبر 2026؛ قُرئ في 23 ديسمبر 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- نُشر في 19 مايو 2026؛ قُرئ في 23 ديسمبر 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- نُشر في 9 سبتمبر 2026؛ قُرئ في 23 ديسمبر 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- حُدّث في 7 سبتمبر 2026؛ يستشهد بخبراء قانونيين غير مسمّين؛ قُرئ في 23 ديسمبر 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- سعر الطقم، قُرئ في 23 ديسمبر 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- السعر وحالة المخزون، قُرئا في 23 ديسمبر 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF، 18 مارس 2025)
+- المواد 19 و25 و30؛ قُرئ في 23 ديسمبر 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- اتفاق موقع في 2 مارس 2026، المادة Quinto؛ قُرئ في 23 ديسمبر 2026
+- هل الطاقة الشمسية القابلة للتوصيل المباشر للشرفة قانونية في إسبانيا؟
+- نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر. وهو ينظم الاستهلاك الذاتي دون تصدير: جهاز منع التدفق العكسي (المادة 4.1.a) والإعفاء من تراخيص النفاذ والربط (المادة 7.1.b.i). ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل، فاسأل منطقتك ذات الحكم الذاتي. لي
+- من أين يأتي رقم 800 W في إسبانيا؟
+- في RD 244/2019 يظهر بوصفه 800 VA في تعديل ITC-BT-40: المولدات دون تصدير التي تتجاوز 800 VA تُوصَل عبر دائرة مخصصة مع قاطع تسرب من النوع A. وهذه قاعدة توصيل وليست إعفاءً معلنًا من الإجراءات. وتذكر [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) أن الحد يسري عل
+- ماذا يعني «التصدير الصفري» (vertido cero) في القانون الإسباني؟
+- يسميه نص BOE autoconsumo sin excedentes (الاستهلاك الذاتي دون فائض): يجب أن تمنع آلية (mecanismo antivertido) تدفق أي طاقة إلى الشبكة (المادة 3.k و4.1.a). والتوليد بهذا النمط معفى من تراخيص النفاذ والربط (المادة 7.1.b.i).
+- هل يحتاج طقم التوصيل المباشر إلى شهادة مُركِّب أو تسجيل في إسبانيا؟
+- لا يذكر نص BOE ذلك. فالمادة 20.1 تكلّف المناطق ذاتية الحكم بتسجيل المنشآت دون 100 kW استنادًا إلى معلومات REBT، وتُلزم تعديلات ITC-BT-40 المصنّع أو المستورد أو البائع بتسليم وثائق المطابقة عندما يُوصَل طقم دون تصدير بلا دائرة مخصصة. وتقول [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovolt
+- هل يجب أن أبلغ شركة توزيع الكهرباء؟
+- تشترط المادة 8.1 على المستهلكين الذين يعتمدون نمط استهلاك ذاتي إبلاغ شركة التوزيع، مباشرة أو عبر شركة التزويد (نص BOE، قُرئ في 23 ديسمبر 2026). وتقول [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) و[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-sol
+- هل أحتاج إلى موافقة اتحاد الملاك في إسبانيا؟
+- تتيح المادة 17.1 من قانون الملكية الأفقية اعتماد أنظمة الطاقة المتجددة بموافقة ثلث الملاك الذين يملكون ثلث الحصص، وتمنع تحميل التكلفة لمن لم يؤيد. ولا تذكر هل يحتاج طقم شرفة واحد إلى تصويت. وتقول [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon
+- هل تختلف القواعد في جزر البليار وجزر الكناري؟
+- RD 244/2019 مرسوم وطني. وتكلّف المادة 20.1 المناطق ذاتية الحكم، ومنها جزر البليار (مايوركا) وجزر الكناري، بتسجيل المنشآت. ولم تقرأ PromptQuorum الإجراءات الإقليمية، فراجع إجراء منطقتك.
+- هل تسمح المكسيك بالطاقة الشمسية للشرفة، وماذا عن دول أمريكا اللاتينية الأخرى؟
+- لم تجد PromptQuorum نصًا مكسيكيًا عن أطقم التوصيل المباشر. المحطات دون 0.7 MW لا تحتاج إلى ترخيص توليد (Ley del Sector Eléctrico، المادتان 19 و25) لكنها توقّع عقد ربط (اتفاق CNE في 2 مارس 2026). ولم تُبحث دول أمريكا اللاتينية الأخرى؛ فلا تفترض أن قواعد المكسيك تسري فيها.
+- هل توجد إعانات لأطقم الشرفة في إسبانيا؟
+- لم تقرأ PromptQuorum أي برنامج رسمي يسمّي أطقم التوصيل المباشر. وتذكر [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (حُدّثت في 7 سبتمبر 2026) تخفيضات في ضريبة الدخل وضريبة العقار وضريبة الإنشاء، وتقول إن دعوة IDAE الخاصة بجزر البليار أُغلقت
+- كم يكلف طقم الشرفة في إسبانيا؟
+- تعرض صفحات متاجر قُرئت في 23 ديسمبر 2026 طقم 400 W بلوحين بسعر 899 يورو ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) وطقمًا بعاكس صغير 800 W بسعر 1,100 يورو مُعلَّمًا بأنه نفد ([Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-p
+- RD 244/2019 بلا نظام للتوصيل المباشر، لكن نص BOE يحدد منع التدفق العكسي و800 VA ووثائق الطقم. المكسيك: لا ترخيص دون 0.7 MW. ليست استشارة قانونية.
+- الطاقة الشمسية للشرفة إسبانيا
+- قانون قطاع الكهرباء المكسيك
+- الاستهلاك الذاتي دون تصدير
+- スペインにはプラグイン式バルコニーソーラー専用の制度はありません。王令244/2019のBOE条文（2026年12月23日に読み取った）は、余剰を系統に流さない自家消費について、逆潮流防止装置、専用回路なしで接続できる800 VAの上限、販売者が渡す書類といった条件を定めていますが、「バルコニー」や「プラグイン」という語は使っていません。ラテンアメリカはメキシコを通じて扱います。0.7 MW未満の発電設備は発電許可が不要ですが、系統連系契約を結びます。一般的な情報であり、法的助言ではありません。
+- スペインの王令244/2019にプラグイン制度はなく、BOE条文は逆潮流防止・800 VA・キット書類を定める。メキシコは0.7 MW未満で許可不要。法的助言ではありません。
+- **スペインにプラグイン専用の制度はありませんが、王令244/2019のBOE条文（2026年12月23日に読み取った）は、余剰を流さない自家消費に逆潮流防止装置を求め、専用回路なしで接続できる上限を800 VAとしています。メキシコでは0.7 MW未満の設備に発電許可は不要です。**
+- 王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の規定はありませんが、余剰を流さない自家消費は定めています。逆潮流防止装置が必須で、発電は系統アクセス・接続の許可が免除され、800 VAを超える場合は専用回路が必要です。キットに設置業者の証明書や登録が必要かどうかは条文に書かれていません。法的助言ではありません。自治州にご確認ください。
+- 王令244/2019第4条1項a：余剰を流さない自家消費には逆潮流防止装置が必要
+- 第7条1項b-i：余剰を流さない発電は、アクセス・接続の許可が免除される
+- ITC-BT-40の改正：800 VAを超える場合、タイプA漏電遮断器付きの専用回路が必要
+- 条文に「バルコニー」「プラグイン」の語はなく、キットに設置業者の証明書が要るかも書かれていない
+- メキシコ：0.7 MW未満の設備は発電許可が不要（第19条・第25条）だが、系統連系契約を結ぶ
+- スペイン：王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はなく、「バルコニー」「プラグイン」の語も使われていません。
+- 余剰を流さない自家消費には逆潮流防止装置が必要で（第4条1項a）、その発電はアクセス・接続の許可が免除されます（第7条1項b-i）。
+- 改正ITC-BT-40では、余剰を流さない800 VA超の発電機はタイプA漏電遮断器付きの専用回路で接続します。専用回路のない住戸の発電機は、対地漏れ電流が10 mA以下でなければなりません。
+- キットに設置業者の証明書や登録が必要かどうかは条文にありません。自治州は、低圧電気規則（REBT）の情報から100 kW未満の設備を登録します（第20条1項）。
+- 二次情報源（[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)、[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)、[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-
+- メキシコ：0.7 MW未満の設備は発電許可が不要（第19条・第25条）ですが、分散型発電の規則に基づく系統連系契約を結びます。法的助言ではありません。
+- 王令244/2019のBOE条文が余剰なしの小型キットについて定めていること
+- **王令244/2019のBOE条文にプラグイン制度はありませんが、小型キットにも当てはまる余剰なし自家消費の条件を定めています。逆潮流防止装置、アクセス・接続許可の免除、800 VAを超える場合の専用回路です。** PromptQuorumは2026年12月23日に[boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089)で統合版を読み取りました。最終更新は2026年11月27日に公布されたものです。BOEは、統合版は情報提供用で法的効力がないと明記しているため、公式の版をご確認ください。
+- 2026年12月23日に読み取ったBOE統合版の要約です。最終規定2は第2最終規定を指します。法的助言ではありません。
+- **BOE条文には「バルコニー」「プラグイン」の語はなく、キットに設置業者の証明書や登録が必要かどうかも書かれていません。** 第20条1項は、REBTに基づいて送られる情報から、自治州が100 kW未満の設備を登録すると定めていますが、自己設置のキットがこの登録にどう反映されるかは記述がありません。王令1063/2026（[2026年11月27日のBOE](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925)、11月28日施行）と[2026年11月24日のMITECOのプレスリリース](https://www.miteco.gob.es
+- 二次情報源（いずれも2026年12月23日に読み取った）は、同じ規則を、800 VA以下の余剰なしキットの最も簡単な道筋と読んでいます。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)（2026年10月26日）と[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)（2026年5月19日）は、一般
+- 一般的な情報であり、法的助言ではありません。規則は自治州によって異なります。キットを接続する前に、地域のエネルギー当局、配電事業者、または認定設置業者に確認してください。
+- **[区分所有法（Ley de Propiedad Horizontal）](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)第17条1項は、所有者の請求により、所有者の3分の1で持分の3分の1を有する者が同意すれば、共用または専用の再生可能エネルギー設備を採用できると定めています。賛成しなかった所有者に費用を負担させることはできません。** PromptQuorumは2026年12月23日に統合版（最終更新2026年10月3日）を読み取りました。バルコニー用キット1台に決議が必要かどうかは条文にありません。[Xataka Home]
+- **2026年12月23日に読み取った小売サイトでは、400 Wの2枚パネルキットが899ユーロ、800 Wマイクロインバーター付きキットが1,100ユーロと掲載されていました。[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)は2025年4月に400 W級の2つのキットを749ユーロと809ユーロで掲載しました。** OCUは逆潮流防止装置を100〜300ユーロと見積もっています。[Movistar](https://www.movistar
+- Solar360 400 W、パネル2枚（Movistar）
+- Solar360 800 W、220 Wパネル4枚（Repsol）
+- 1,100ユーロ（旧1,399ユーロ）、売り切れ表示
+- SolarLab Balcón 400W（OCU）
+- Tienda Solar 360、パネル2枚（OCU）
+- ユーロ、スペイン市場、換算なし。MediaMarktとAutosolarのページはHTTP 403を返し、読み取れませんでした。価格は変動します。OCUの価格は2025年4月のものです。
+- **メキシコの電力部門法は0.7 MW未満の設備を発電許可から免除していますが、PromptQuorumはプラグイン式キットに関するメキシコの条文を見つけられず、CNEの合意文書は分散型発電にも系統連系契約を求めています。** [2025年3月18日にDOFで公布された法律](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html)は、0.7 MW未満の設備を発電に許可が要らない「Generadoras Exentas」とし（第19条）、分散型発電を配電回路に連系する0.7 MW未満の設備と定義しています（第
+- [2026年3月2日に署名されたCNEの合意文書](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317)は、0.7 MW未満の分散型発電設備はそのモデル契約には署名せず、分散型発電の規則に基づく系統連系契約を結ぶとしています（第5条）。PromptQuorumは2026年12月23日にCFE自身の手続きページを読み取れなかった（証明書エラー）ため、CFEが設置業者や書類に求める要件は記載していません。ほかのラテンアメリカ諸国は調べていません。
+- 一般的な情報であり、法的助言ではありません。規則は変わり、地域ごとの詳細は異なります。システムを購入・接続する前に、所管当局、系統事業者、または有資格の専門家に確認してください。
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019（BOE、統合版）
+- 第3・4・7・8・19・20条とITC-BT-40の改正。最終更新は2026年11月27日公布、2026年12月23日に読み取った
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026（BOE）
+- 2026年11月27日公布。集合的自家消費、共有される余剰、分散型蓄電。2026年12月23日に読み取った
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- 自家消費に関する王令についてのMITECOのプレスリリース
+- 2026年11月24日付。2026年12月23日に読み取った
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal（BOE）
+- 第17条1項。最終更新は2026年10月3日、2026年12月23日に読み取った
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU：Paneles solares para balcones
+- 2025年4月7日公開。テスト結果は会員限定。2026年12月23日に読み取った
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra：placas solares 2026, balcón, piso y permiso
+- 2026年10月26日公開。2026年12月23日に読み取った
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new：Balcón solar plug & play en España 2026
+- 2026年5月19日公開。2026年12月23日に読み取った
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home：paneles solares en el balcón
+- 2026年9月9日公開。2026年12月23日に読み取った
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com：Balcony solar system Spain
+- 2026年9月7日更新。名前のない法律専門家を引用。2026年12月23日に読み取った
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar：kit solar autoinstalable
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol：kit solar autoinstalable 800 W
+- 価格と在庫状況。2026年12月23日に読み取った
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico（DOF、2025年3月18日）
+- 第19・25・30条。2026年12月23日に読み取った
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE：modelo de contrato de interconexión（DOF）
+- 2026年3月2日署名の合意文書、第5条。2026年12月23日に読み取った
+- スペインでプラグイン式バルコニーソーラーは合法ですか？
+- 王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はありません。余剰を流さない自家消費として、逆潮流防止装置（第4条1項a）と、アクセス・接続許可の免除（第7条1項b-i）を定めています。キットに設置業者の証明書や登録が必要かどうかは書かれていないため、自治州にご確認ください。法的助言ではありません。
+- スペインの800 Wという数字はどこから来ていますか？
+- RD 244/2019では、ITC-BT-40の改正に800 VAとして出てきます。余剰を流さない800 VA超の発電機は、タイプA漏電遮断器付きの専用回路で接続します。これは接続の規則であり、手続きの免除を明示したものではありません。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)は、この上限はパネルではなくマイクロインバーターの定格に適用されると述べていますが、公的な情報源ではありません。
+- スペインの法律で「ゼロエクスポート（vertido cero）」とは何ですか？
+- BOE条文はautoconsumo sin excedentes（余剰のない自家消費）と呼び、系統へのエネルギー流出を防ぐ仕組み（mecanismo antivertido）の設置を求めています（第3条kと第4条1項a）。この方式の発電は、アクセス・接続の許可が免除されます（第7条1項b-i）。
+- スペインでプラグイン式キットに設置業者の証明書や登録は必要ですか？
+- BOE条文には書かれていません。第20条1項は、REBTの情報から自治州が100 kW未満の設備を登録すると定め、ITC-BT-40の改正は、余剰なしのキットを専用回路なしで接続する場合に、製造者・輸入者・販売者が適合書類を渡すよう定めています。[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)（2025年4月7日）は、原則として電気技師がBoletín Eléctricoを発行すべきだと述べています。お住まいの地域にご確認ください。
+- 第8条1項は、自家消費の方式を採用する消費者に、配電事業者へ直接または小売事業者を通じて通知することを求めています（BOE条文、2026年12月23日に読み取った）。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)と[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)は小型キットについても同じだ
+- 区分所有法第17条1項は、持分の3分の1を有する所有者の3分の1の合意で再生可能エネルギー設備を採用でき、賛成しなかった者に費用を負担させられないと定めています。バルコニー用キット1台に決議が必要かどうかは書かれていません。[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos)（2026年9月9日）は
+- バレアレス諸島やカナリア諸島では規則が異なりますか？
+- RD 244/2019は国の王令です。第20条1項は、バレアレス諸島（マヨルカ島）やカナリア諸島を含む自治州に設備の登録を割り当てています。PromptQuorumは各地域の手続きを読み取っていないため、お住まいの自治州の手続きをご確認ください。
+- メキシコではバルコニーソーラーは認められますか。ほかのラテンアメリカ諸国はどうですか？
+- PromptQuorumは、プラグイン式キットに関するメキシコの条文を見つけられませんでした。0.7 MW未満の設備は発電許可が不要ですが（電力部門法第19条・第25条）、系統連系契約を結びます（2026年3月2日のCNE合意文書）。ほかのラテンアメリカ諸国は調べていません。メキシコの規則が適用されると考えないでください。
+- スペインにバルコニーキット向けの補助金はありますか？
+- PromptQuorumは、プラグイン式キットを名指しする公的な制度を読み取っていません。[mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain)（2026年9月7日更新）は、所得税・不動産税・工事税の減免を挙げ、バレアレス向けIDAEの公募が2026年4月30日に締め切られたと述べていますが、PromptQuorumは根拠となるBOEやBOIBの文書を読んでいないため、未確認として扱ってください。
+- 2026年12月23日に読み取った小売サイトでは、400 Wの2枚パネルキットが899ユーロ（[Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)）、800 Wマイクロインバーター付きキットが1,100ユーロで売り切れ表示（[Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)）でした。[OCU](https://www
+- スペインの王令244/2019にプラグイン制度はなく、BOE条文は逆潮流防止・800 VA・キット書類を定める。メキシコは0.7 MW未満で許可不要。法的助言ではありません。
+- 西班牙没有专门针对即插即用阳台光伏的制度。第244/2019号皇家法令的BOE文本（2026年12月23日阅读）为不向电网馈电的自用发电规定了条件，即防逆流装置、无需专用回路即可接入的800 VA上限，以及卖方提供的文件，但文中没有出现“阳台”或“即插即用”字样。拉丁美洲在此以墨西哥为例：低于0.7 MW的电站无需发电许可，但需签订并网合同。以下为一般信息，不构成法律意见。
+- 西班牙RD 244/2019没有即插即用制度，但BOE文本规定了防逆流、800 VA和套件文件要求。墨西哥：低于0.7 MW无需许可。不构成法律意见。
+- **西班牙没有专门的即插即用制度，但第244/2019号皇家法令的BOE文本（2026年12月23日阅读）要求不馈电的自用发电配备防逆流装置，并把800 VA定为无需专用回路接入的上限。墨西哥低于0.7 MW的电站无需发电许可。**
+- 第244/2019号皇家法令的BOE文本（2026年12月23日阅读）没有专门的即插即用规定，但规范了不馈电的自用发电：必须配备防逆流装置，发电免于接入和并网许可，超过800 VA需要专用回路。文本没有说明套件是否需要安装商证书或登记。这不构成法律意见，请向所在自治区确认。
+- 第244/2019号法令第4条第1款a项：不馈电的自用发电需要防逆流装置
+- 第7条第1款b-i项：不馈电的发电免于接入和并网许可
+- ITC-BT-40修订：超过800 VA需带A型剩余电流保护器的专用回路
+- 文本没有出现“阳台”或“即插即用”字样，也没有说明套件是否需要安装商证书
+- 墨西哥：低于0.7 MW的电站无需发电许可（第19、25条），但需签订并网合同
+- 西班牙：第244/2019号法令的BOE文本（2026年12月23日阅读）没有专门的即插即用制度，也没有使用“阳台”或“即插即用”字样。
+- 不馈电的自用发电需要防逆流装置（第4条第1款a项），其发电免于接入和并网许可（第7条第1款b-i项）。
+- 在修订后的ITC-BT-40中，超过800 VA的不馈电发电机通过带A型剩余电流保护器的专用回路接入；住宅中没有专用回路的发电机，对地泄漏电流须不超过10 mA。
+- 文本没有说明套件是否需要安装商证书或登记；自治区根据低压电气规程（REBT）的信息登记100 kW以下的装置（第20条第1款）。
+- 二手来源（[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)、[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)、[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-c
+- 墨西哥：低于0.7 MW的电站无需发电许可（第19、25条），但需按分布式发电规则签订并网合同。不构成法律意见。
+- 第244/2019号法令BOE文本对小型不馈电套件的规定
+- **第244/2019号法令的BOE文本没有即插即用制度，但为不馈电的自用发电规定了适用于小型套件的条件：防逆流装置、无需接入或并网许可，以及超过800 VA时的专用回路。** PromptQuorum于2026年12月23日在[boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089)阅读了合并文本，其最近一次更新于2026年11月27日公布。BOE说明合并文本仅供参考，没有法律效力，请核对官方版本。
+- 2026年12月23日阅读的BOE合并文本摘要。最终条款2指第二项最终条款。不构成法律意见。
+- **BOE文本没有出现“阳台”或“即插即用”字样，也没有说明套件是否需要安装商证书或登记。** 第20条第1款规定自治区根据REBT提交的信息登记100 kW以下的装置，但自行安装的套件如何进入该登记，文中没有描述。第1063/2026号皇家法令（[2026年11月27日BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925)，11月28日起生效）和[MITECO于2026年11月24日发布的新闻稿](https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembr
+- 二手来源（均于2026年12月23日阅读）把同样的规则解读为800 VA以内不馈电套件的最简单途径。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)（2026年10月26日）和[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)（2026年5月19日）称一般需要通知配电公司；[Xataka Ho
+- 一般信息，不构成法律意见。规则因自治区而异；接入套件前，请向所在地区的能源主管部门、配电公司或授权安装商确认。
+- **[《横向分层法》（Ley de Propiedad Horizontal）](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)第17条第1款规定，经业主提出请求，持有三分之一份额的三分之一业主同意，业主委员会即可采用公用或专用的可再生能源系统，且不得向未投赞成票的业主分摊费用。** PromptQuorum于2026年12月23日阅读了合并文本（最近更新于2026年10月3日）。文本没有说明单个阳台套件是否需要表决。[Xataka Home](https://www.xatakahome.com/iluminacion-y-ene
+- **2026年12月23日阅读的零售商页面列出一款两块面板的400 W套件为899欧元，一款800 W微型逆变器套件为1,100欧元；[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)于2025年4月列出两款400 W级套件，价格为749欧元和809欧元。** OCU估计防逆流装置为100至300欧元；[Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-sola
+- Solar360 400 W，2块面板（Movistar）
+- Solar360 800 W，4块220 W面板（Repsol）
+- SolarLab Balcón 400W（OCU）
+- Tienda Solar 360，2块面板（OCU）
+- 欧元，西班牙市场，未换算。MediaMarkt和Autosolar页面返回HTTP 403，无法阅读。价格会变动；OCU价格为2025年4月的数据。
+- **墨西哥《电力行业法》免除低于0.7 MW电站的发电许可，但PromptQuorum没有找到墨西哥关于即插即用套件的文本，且CNE的一项协议仍要求分布式发电签订并网合同。** [2025年3月18日在DOF公布的法律](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html)规定，低于0.7 MW的电站属于无需许可即可发电的“Generadoras Exentas”（第19条），并把分布式发电定义为接入配电回路的低于0.7 MW的电站（第25条）。自用许可从0.7 MW起，0.7至20 MW有简化程序（第3
+- [2026年3月2日签署的CNE协议](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317)称，低于0.7 MW的分布式发电电站不签署其示范合同，而是按分布式发电规则签订并网合同（第五条）。PromptQuorum于2026年12月23日无法阅读CFE自己的程序页面（证书错误），因此不说明CFE对安装商或文件的要求。其他拉丁美洲国家未做调查。
+- 一般信息，不构成法律意见。规则会变化，各地细节不同；购买或接入系统前，请向主管部门、电网运营商或合格专业人员确认。
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019（BOE，合并文本）
+- 第3、4、7、8、19、20条及ITC-BT-40修订；最近更新于2026年11月27日公布，2026年12月23日阅读
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026（BOE）
+- 2026年11月27日公布；集体自用、共享余电、分布式储能；2026年12月23日阅读
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- 日期为2026年11月24日；2026年12月23日阅读
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal（BOE）
+- 第17条第1款；最近更新于2026年10月3日，2026年12月23日阅读
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU：Paneles solares para balcones
+- 2025年4月7日发布；测试结果仅限会员；2026年12月23日阅读
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra：placas solares 2026, balcón, piso y permiso
+- 2026年10月26日发布；2026年12月23日阅读
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new：Balcón solar plug & play en España 2026
+- 2026年5月19日发布；2026年12月23日阅读
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home：paneles solares en el balcón
+- 2026年9月9日发布；2026年12月23日阅读
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com：Balcony solar system Spain
+- 2026年9月7日更新；援引未具名的法律专家；2026年12月23日阅读
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar：kit solar autoinstalable
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol：kit solar autoinstalable 800 W
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico（DOF，2025年3月18日）
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE：modelo de contrato de interconexión（DOF）
+- 2026年3月2日签署的协议，第五条；2026年12月23日阅读
+- 第244/2019号法令的BOE文本（2026年12月23日阅读）没有专门的即插即用制度。它规范了不馈电的自用发电：防逆流装置（第4条第1款a项）以及免于接入和并网许可（第7条第1款b-i项）。套件是否需要安装商证书或登记，文本没有说明，请向所在自治区确认。不构成法律意见。
+- 在RD 244/2019中，它以800 VA的形式出现在ITC-BT-40的修订里：超过800 VA的不馈电发电机通过带A型剩余电流保护器的专用回路接入。这是接入规则，并非明示的手续豁免。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)称该上限适用于微型逆变器的额定值，而非面板；Selectra不是官方来源。
+- 西班牙法律中的“零馈电”（vertido cero）是什么意思？
+- BOE文本称之为autoconsumo sin excedentes（无余电自用），要求用防逆流机制（mecanismo antivertido）防止任何能量送入电网（第3条k项和第4条第1款a项）。这种方式的发电免于接入和并网许可（第7条第1款b-i项）。
+- BOE文本没有说明。第20条第1款规定自治区根据REBT信息登记100 kW以下的装置，ITC-BT-40修订则规定，不馈电套件在没有专用回路的情况下接入时，由制造商、进口商或卖方交付合格文件。[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)（2025年4月7日）称原则上电工应出具Boletín Eléctrico。请向所在地区确认。
+- 第8条第1款要求采用自用方式的用户直接或通过售电公司通知配电公司（BOE文本，2026年12月23日阅读）。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)和[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)称小型套件同样如此；第8条第1款本身没有提到套件。
+- 《横向分层法》第17条第1款允许经持有三分之一份额的三分之一业主同意采用可再生能源系统，并禁止向未赞成者分摊费用。它没有说明单个阳台套件是否需要表决。[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos)（2026年9月9日）称栏杆外侧和外墙通常属于共有部分；请查看您的章程。
+- RD 244/2019是全国性法令。第20条第1款把装置登记交给包括巴利阿里群岛（马略卡岛）和加那利群岛在内的自治区。PromptQuorum没有阅读各地区的程序，请查看您所在自治区的程序。
+- PromptQuorum没有找到墨西哥关于即插即用套件的文本。低于0.7 MW的电站无需发电许可（《电力行业法》第19、25条），但需签订并网合同（2026年3月2日的CNE协议）。其他拉丁美洲国家未做调查，请勿假定墨西哥的规则适用于那里。
+- PromptQuorum没有阅读到点名即插即用套件的官方计划。[mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain)（2026年9月7日更新）列出所得税、房产税和施工税减免，并称IDAE针对巴利阿里的征集已于2026年4月30日截止；PromptQuorum没有阅读其依据的BOE或BOIB文本，请视为未经核实。
+- 2026年12月23日阅读的零售商页面列出一款两块面板的400 W套件为899欧元（[Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)），一款800 W微型逆变器套件为1,100欧元并标注售罄（[Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)）。[OCU](https://www.ocu.org/vivienda
+- 西班牙RD 244/2019没有即插即用制度，但BOE文本规定了防逆流、800 VA和套件文件要求。墨西哥：低于0.7 MW无需许可。不构成法律意见。
+- Solaire de balcon légal : Espagne et Amérique latine
+- L\'Espagne n\'a pas de régime propre au solaire de balcon branchable : le texte du BOE du décret royal 244/2019 (lu le 23 décembre 2026) fixe des conditions pour l\'autoconsommation sans injection (un dispositif antivertido, une limite de raccordement de 800 VA et les documents remis par le vendeur)
+- L\'Espagne n\'a pas de régime plug-in dans le RD 244/2019, mais son texte BOE fixe antivertido, 800 VA et documents. Mexique : pas de permis sous 0,7 MW.
+- solaire de balcon Espagne légal
+- panneaux solaires plug-in Espagne
+- autoconsommation sans injection 800 VA
+- solaire de balcon Mexique
+- **L\'Espagne n\'a pas de régime propre aux kits plug-in, mais le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) exige un dispositif antivertido sans injection et fixe 800 VA comme limite sans circuit dédié. Mexique : sous 0,7 MW, aucun permis de production.**
+- Le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de règle propre aux kits plug-in, mais il encadre l\'autoconsommation sans injection : un dispositif antivertido est exigé, la production est exemptée de permis d\'accès et de connexion, et au-delà de 800 VA un circuit dédié est nécess
+- RD 244/2019, art. 4.1.a : l\'autoconsommation sans injection exige un dispositif antivertido
+- Art. 7.1.b.i : la production sans injection est exemptée de permis d\'accès et de connexion
+- Modification de l\'ITC-BT-40 : au-delà de 800 VA, circuit dédié avec dispositif différentiel de type A
+- Le texte n\'emploie ni le mot balcon ni plug-in et ne dit pas si un kit nécessite un certificat d\'installateur
+- Mexique : les centrales de moins de 0,7 MW n\'ont pas besoin de permis de production (art. 19 et 25) mais signent un contrat d\'interconnexion
+- Ce que dit le texte du BOE du RD 244/2019
+- Ce que le texte ne dit pas
+- Prix de kits listés en Espagne
+- Mexique : pas de permis sous 0,7 MW
+- Espagne : le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime plug-in propre et n\'emploie ni le mot balcon ni plug-in.
+- L\'autoconsommation sans injection exige un dispositif antivertido (art. 4.1.a) et sa production est exemptée de permis d\'accès et de connexion (art. 7.1.b.i).
+- Dans l\'ITC-BT-40 modifiée, les générateurs sans injection de plus de 800 VA se raccordent par un circuit dédié avec un différentiel de type A ; un générateur de logement sans circuit dédié doit avoir un courant de fuite à la terre de 10 mA ou moins.
+- Le texte ne dit pas si un kit nécessite un certificat d\'installateur ou une inscription au registre ; les communautés autonomes enregistrent les installations de moins de 100 kW à partir des informations du règlement basse tension (REBT) (art. 20.1).
+- Les sources secondaires ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-pa
+- Mexique : les centrales de moins de 0,7 MW n\'ont pas besoin de permis de production (art. 19 et 25) mais signent un contrat d\'interconnexion selon les règles de production distribuée. Pas un avis juridique.
+- Ce que dit le texte du BOE du RD 244/2019 sur les petits kits sans injection
+- **Le texte du BOE du RD 244/2019 n\'a pas de régime plug-in, mais il fixe des conditions pour l\'autoconsommation sans injection qui concernent les petits kits : un dispositif antivertido, aucun permis d\'accès ou de connexion et un circuit dédié au-delà de 800 VA.** PromptQuorum a lu le texte conso
+- Un mécanisme antivertido doit être installé
+- Permis d\'accès et de connexion
+- La production sans injection est exemptée
+- Le consommateur le signale, direct ou via le fournisseur
+- Sans injection au-delà de 800 VA
+- Circuit dédié, différentiel de type A
+- Générateur de logement sans circuit dédié
+- Fuite de 10 mA ou moins, sauf transfo d\'isolement
+- Même cas : documents de conformité
+- Fabricant, importateur ou vendeur les remet
+- Registre (moins de 100 kW, basse tension)
+- Les communautés autonomes l\'inscrivent d\'office
+- Résumé du texte consolidé du BOE lu le 23 décembre 2026. DF 2ª = deuxième disposition finale. Pas un avis juridique.
+- Ce que le texte ne dit pas et où les sources divergent
+- **Le texte du BOE n\'emploie ni le mot balcon ni plug-in et ne dit pas si un kit nécessite un certificat d\'installateur ou une inscription au registre.** L\'art. 20.1 charge les communautés autonomes d\'enregistrer les installations de moins de 100 kW à partir des informations transmises selon le R
+- Les sources secondaires, toutes lues le 23 décembre 2026, lisent ces mêmes règles comme la voie la plus simple pour les kits sans injection jusqu\'à 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 octobre 2026) et [WWWhat\'s new](https://wwwhatsne
+- Information générale, pas un avis juridique. Les règles varient selon la communauté autonome ; confirmez auprès de l\'autorité de l\'énergie de votre région, de votre distributeur ou d\'un installateur agréé avant de raccorder un kit.
+- Accord de la copropriété selon la Ley de Propiedad Horizontal
+- **L\'art. 17.1 de la [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) permet à une copropriété d\'adopter des systèmes d\'énergie renouvelable communs ou privatifs lorsque, à la demande d\'un copropriétaire, un tiers des copropriétaires représentant un tiers des q
+- Prix de kits listés en Espagne
+- **Des pages de revendeurs lues le 23 décembre 2026 listent un kit de 400 W à deux panneaux à 899 € et un kit à micro-onduleur de 800 W à 1 100 € ; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) a listé deux kits de la classe 400 W à 749 € et 809
+- Solar360 400 W, 2 panneaux (Movistar)
+- 899 €, sans pack Movistar
+- Page Movistar, 23 déc. 2026
+- Solar360 800 W, 4 panneaux de 220 W (Repsol)
+- 1 100 € (avant 1 399 €) ; marqué épuisé
+- Page Repsol, 23 déc. 2026
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 panneaux (OCU)
+- Euros, marché espagnol, sans conversion. Les pages de MediaMarkt et d\'Autosolar ont renvoyé HTTP 403 et n\'ont pas pu être lues. Les prix changent ; ceux d\'OCU datent d\'avril 2025.
+- Mexique : pas de permis de production sous 0,7 MW
+- **La Ley del Sector Eléctrico du Mexique exempte les centrales de moins de 0,7 MW de permis de production, mais PromptQuorum n\'a trouvé aucun texte mexicain sur les kits plug-in, et un accord de la CNE exige tout de même un contrat d\'interconnexion pour la production distribuée.** La [loi, publiée
+- Un [accord de la CNE signé le 2 mars 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) indique que les centrales de production distribuée de moins de 0,7 MW ne signent pas son contrat type, mais un contrat d\'interconnexion selon les règles de production distribuée (art. Quinto). Promp
+- Information générale, pas un avis juridique. Les règles changent et les détails locaux varient ; confirmez auprès de l\'autorité compétente, du gestionnaire de réseau ou d\'un professionnel qualifié avant d\'acheter ou de raccorder un système.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, texte consolidé)
+- Art. 3, 4, 7, 8, 19, 20 et modification de l\'ITC-BT-40 ; dernière mise à jour publiée le 27 nov. 2026, lu le 23 déc. 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Publié le 27 nov. 2026 ; autoconsommation collective, surplus partagés, stockage distribué ; lu le 23 déc. 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- Communiqué de presse du MITECO sur le décret d\'autoconsommation
+- Daté du 24 nov. 2026 ; lu le 23 déc. 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1 ; dernière mise à jour le 3 oct. 2026, lue le 23 déc. 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU : Paneles solares para balcones
+- Publié le 7 avr. 2025 ; résultats réservés aux adhérents ; lu le 23 déc. 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra : placas solares 2026, balcón, piso y permiso
+- Publié le 26 oct. 2026 ; lu le 23 déc. 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new : Balcón solar plug & play en España 2026
+- Publié le 19 mai 2026 ; lu le 23 déc. 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home : paneles solares en el balcón
+- Publié le 9 sept. 2026 ; lu le 23 déc. 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com : Balcony solar system Spain
+- Mis à jour le 7 sept. 2026 ; cite des experts juridiques non nommés ; lu le 23 déc. 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar : kit solar autoinstalable
+- Prix du kit, lu le 23 déc. 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol : kit solar autoinstalable 800 W
+- Prix et état du stock, lus le 23 déc. 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 mars 2025)
+- Art. 19, 25 et 30 ; lue le 23 déc. 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE : modelo de contrato de interconexión (DOF)
+- Accord signé le 2 mars 2026, art. Quinto ; lu le 23 déc. 2026
+- Le solaire de balcon branchable est-il légal en Espagne ?
+- Le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime propre aux kits plug-in. Il encadre l\'autoconsommation sans injection : un dispositif antivertido (art. 4.1.a) et l\'exemption de permis d\'accès et de connexion (art. 7.1.b.i). Il ne dit pas si un kit nécessite un certifica
+- D\'où vient le chiffre de 800 W en Espagne ?
+- Dans le RD 244/2019, il apparaît sous la forme de 800 VA, dans la modification de l\'ITC-BT-40 : les générateurs sans injection de plus de 800 VA se raccordent par un circuit dédié avec un différentiel de type A. C\'est une règle de raccordement, pas une exemption de formalités énoncée. [Selectra](h
+- Que signifie « vertido cero » (zéro injection) en droit espagnol ?
+- Le texte du BOE parle d\'autoconsumo sin excedentes : un mécanisme antivertido doit empêcher toute injection d\'énergie dans le réseau (art. 3.k et 4.1.a). La production de cette modalité est exemptée de permis d\'accès et de connexion (art. 7.1.b.i).
+- Un kit plug-in nécessite-t-il un certificat d\'installateur ou une inscription au registre en Espagne ?
+- Le texte du BOE ne le dit pas. L\'art. 20.1 charge les communautés autonomes d\'enregistrer les installations de moins de 100 kW à partir des informations du REBT, et la modification de l\'ITC-BT-40 oblige le fabricant, l\'importateur ou le vendeur à remettre les documents de conformité quand un kit
+- Dois-je informer mon distributeur d\'électricité ?
+- L\'art. 8.1 exige des consommateurs qui adoptent une modalité d\'autoconsommation de le communiquer au distributeur, directement ou par leur fournisseur (texte du BOE, lu le 23 décembre 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) et [WWWhat\'s new]
+- Ai-je besoin de l\'accord de ma copropriété en Espagne ?
+- L\'art. 17.1 de la Ley de Propiedad Horizontal permet d\'adopter des systèmes d\'énergie renouvelable par accord d\'un tiers des copropriétaires représentant un tiers des quotes-parts et interdit d\'en imputer le coût à ceux qui n\'ont pas voté pour. Il ne dit pas si un kit de balcon nécessite un vo
+- Les règles changent-elles aux Baléares et aux Canaries ?
+- Le RD 244/2019 est un décret national. L\'art. 20.1 charge les communautés autonomes, dont les Îles Baléares (Majorque) et les Canaries, d\'enregistrer les installations. PromptQuorum n\'a pas lu de procédures régionales : vérifiez celle de votre communauté.
+- Le Mexique autorise-t-il le solaire de balcon, et les autres pays latino-américains ?
+- PromptQuorum n\'a trouvé aucun texte mexicain sur les kits plug-in. Les centrales de moins de 0,7 MW n\'ont pas besoin de permis de production (Ley del Sector Eléctrico, art. 19 et 25) mais signent un contrat d\'interconnexion (accord de la CNE du 2 mars 2026). Les autres pays latino-américains n\'o
+- Existe-t-il des aides pour les kits de balcon en Espagne ?
+- PromptQuorum n\'a lu aucun programme officiel nommant les kits plug-in. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (mis à jour le 7 septembre 2026) liste des réductions d\'impôt sur le revenu, de taxe foncière et de taxe de construction 
+- Combien coûte un kit de balcon en Espagne ?
+- Des pages de revendeurs lues le 23 décembre 2026 listent un kit de 400 W à deux panneaux à 899 € ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) et un kit à micro-onduleur de 800 W à 1 100 €, marqué épuisé ([Repsol](https://www.repsol.es/tienda/producto/k
+- L\'Espagne n\'a pas de régime plug-in dans le RD 244/2019, mais son texte BOE fixe antivertido, 800 VA et documents. Mexique : pas de permis sous 0,7 MW.
+- Solaire de balcon Espagne
+- Ley del Sector Eléctrico Mexique
+- Autoconsommation sans injection
+- Balkonkraftwerk in Spanien erlaubt? Rechtslage erklärt
+- Spanien hat kein eigenes Regime für Steckersolar-Balkonkraftwerke: Der BOE-Text des Königlichen Dekrets 244/2019 (gelesen am 23. Dezember 2026) legt Bedingungen für den Eigenverbrauch ohne Einspeisung (Nulleinspeisung) fest, nämlich eine Antivertido-Einrichtung, eine Anschlussgrenze von 800 VA und U
+- Balkonkraftwerk in Spanien erlaubt? RD 244/2019 kennt kein Steckersolar-Regime, verlangt aber Antivertido. Mexiko: unter 0,7 MW ohne Genehmigung.
+- Käufer von Balkonkraftwerken in Spanien und lateinamerikanischen Märkten, die die Rechtslage recherchieren, darunter Auswanderer und Urlauber auf Mallorca und den Kanaren
+- Balkonkraftwerk Spanien erlaubt
+- **Spanien hat kein eigenes Steckersolar-Regime, aber der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) verlangt für Eigenverbrauch ohne Einspeisung eine Antivertido-Einrichtung und nennt 800 VA als Grenze für den Anschluss ohne eigenen Stromkreis. In Mexiko brauchen Anlagen unter 0,7 MW ke
+- Ist ein Balkonkraftwerk in Spanien erlaubt?
+- Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält keine eigene Regel für Steckersolar, regelt aber den Eigenverbrauch ohne Einspeisung: Eine Antivertido-Einrichtung ist Pflicht, die Erzeugung ist von Zugangs- und Anschlussgenehmigungen befreit, und über 800 VA ist ein eigener Strom
+- RD 244/2019, Art. 4.1.a: Eigenverbrauch ohne Einspeisung verlangt eine Antivertido-Einrichtung
+- Art. 7.1.b.i: Erzeugung ohne Einspeisung ist von Zugangs- und Anschlussgenehmigungen befreit
+- Änderung der ITC-BT-40: über 800 VA eigener Stromkreis mit Fehlerstromschutz Typ A
+- Der Text kennt weder das Wort Balkon noch Steckersolar und sagt nicht, ob ein Set eine Installateurbescheinigung braucht
+- Mexiko: Anlagen unter 0,7 MW brauchen keine Erzeugungsgenehmigung (Art. 19 und 25), unterzeichnen aber einen Netzanschlussvertrag
+- Was der BOE-Text des RD 244/2019 sagt
+- Was der Text nicht regelt
+- Zustimmung der Eigentümergemeinschaft
+- In Spanien gelistete Set-Preise
+- Mexiko: keine Genehmigung unter 0,7 MW
+- Spanien: Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime und verwendet weder das Wort Balkon noch Steckersolar.
+- Eigenverbrauch ohne Einspeisung (Nulleinspeisung) braucht eine Antivertido-Einrichtung (Art. 4.1.a), und seine Erzeugung ist von Zugangs- und Anschlussgenehmigungen befreit (Art. 7.1.b.i).
+- In der geänderten ITC-BT-40 werden Nulleinspeise-Erzeuger über 800 VA über einen eigenen Stromkreis mit Fehlerstromschutz Typ A angeschlossen; ein Wohnungs-Erzeuger ohne eigenen Stromkreis muss höchstens 10 mA Erdableitstrom haben.
+- Der Text sagt nicht, ob ein Set eine Installateurbescheinigung oder einen Registereintrag braucht; die Autonomen Gemeinschaften registrieren Anlagen unter 100 kW anhand von Angaben nach der Niederspannungsverordnung (REBT) (Art. 20.1).
+- Sekundärquellen ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-so
+- Mexiko: Anlagen unter 0,7 MW brauchen keine Erzeugungsgenehmigung (Art. 19 und 25), unterzeichnen aber nach den Regeln für verteilte Erzeugung einen Netzanschlussvertrag. Keine Rechtsberatung.
+- Was der BOE-Text des RD 244/2019 zu kleinen Nulleinspeise-Sets sagt
+- **Der BOE-Text des RD 244/2019 enthält kein Steckersolar-Regime, legt aber Bedingungen für den Eigenverbrauch ohne Einspeisung fest, die kleine Sets betreffen: eine Antivertido-Einrichtung, keine Zugangs- oder Anschlussgenehmigung und über 800 VA einen eigenen Stromkreis.** PromptQuorum hat den kons
+- Modalität ohne Einspeisung
+- Eine Antivertido-Einrichtung ist einzubauen
+- Zugangs- und Anschlussgenehmigungen
+- Erzeugung ohne Einspeisung ist befreit
+- Mitteilung an den Netzbetreiber
+- Verbraucher meldet direkt oder über den Versorger
+- Ohne Einspeisung über 800 VA
+- Eigener Stromkreis, Fehlerstromschutz Typ A
+- Wohnungs-Erzeuger ohne eigenen Stromkreis
+- Ableitstrom max. 10 mA, außer Trenntrafo
+- Gleicher Fall: Konformitätsunterlagen
+- Hersteller, Importeur oder Verkäufer liefert sie
+- Register (unter 100 kW, Niederspannung)
+- Autonome Gemeinschaften registrieren von Amts wegen
+- Zusammenfassung des am 23. Dezember 2026 gelesenen konsolidierten BOE-Textes. DF 2ª = zweite Schlussbestimmung. Keine Rechtsberatung.
+- Was der Text nicht regelt und wo sich Quellen widersprechen
+- **Der BOE-Text verwendet weder das Wort Balkon noch Steckersolar und sagt nicht, ob ein Set eine Installateurbescheinigung oder einen Registereintrag braucht.** Art. 20.1 lässt die Autonomen Gemeinschaften Anlagen unter 100 kW anhand von Angaben nach der Niederspannungsverordnung (REBT) registrieren
+- Sekundärquellen, alle am 23. Dezember 2026 gelesen, lesen dieselben Regeln als einfachsten Weg für Nulleinspeise-Sets bis 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26. Oktober 2026) und [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-s
+- Allgemeine Information, keine Rechtsberatung. Die Regeln unterscheiden sich je nach Autonomer Gemeinschaft; klären Sie vor dem Anschluss eines Sets mit der Energiebehörde Ihrer Region, Ihrem Netzbetreiber oder einem zugelassenen Installateur ab.
+- Zustimmung der Eigentümergemeinschaft nach der Ley de Propiedad Horizontal
+- **Art. 17.1 der [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) erlaubt einer Gemeinschaft, gemeinschaftliche oder private Anlagen für erneuerbare Energie zu beschließen, wenn auf Antrag eines Eigentümers ein Drittel der Eigentümer mit einem Drittel der Miteigent
+- In Spanien gelistete Set-Preise
+- **Händlerseiten, gelesen am 23. Dezember 2026, listen ein 400-W-Set mit zwei Modulen für 899 € und ein Set mit 800-W-Wechselrichter für 1.100 €; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listete im April 2025 zwei Sets der 400-W-Klasse für 
+- Solar360 400 W, 2 Module (Movistar)
+- 899 €, ohne Movistar-Paket
+- Movistar-Seite, 23.12.2026
+- Solar360 800 W, 4 × 220-W-Module (Repsol)
+- 1.100 € (zuvor 1.399 €); als ausverkauft markiert
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 Module (OCU)
+- Euro, spanischer Markt, nicht umgerechnet. Die Seiten von MediaMarkt und Autosolar lieferten HTTP 403 und konnten nicht gelesen werden. Preise ändern sich; die OCU-Preise stammen vom April 2025.
+- Mexiko: keine Erzeugungsgenehmigung unter 0,7 MW
+- **Mexikos Ley del Sector Eléctrico befreit Anlagen unter 0,7 MW von der Erzeugungsgenehmigung, aber PromptQuorum fand keinen mexikanischen Text zu Steckersolar-Sets, und ein CNE-Beschluss verlangt für verteilte Erzeugung weiterhin einen Netzanschlussvertrag.** Das [Gesetz, am 18. März 2025 im DOF ve
+- Ein [CNE-Beschluss vom 2. März 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) besagt, dass Anlagen der verteilten Erzeugung unter 0,7 MW nicht seinen Mustervertrag unterzeichnen, sondern einen Netzanschlussvertrag nach den Regeln für verteilte Erzeugung (Art. Quinto). PromptQuorum k
+- Allgemeine Information, keine Rechtsberatung. Regeln ändern sich und lokale Details unterscheiden sich; klären Sie vor Kauf oder Anschluss eines Systems mit der zuständigen Behörde, dem Netzbetreiber oder einer Fachperson ab.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, konsolidierter Text)
+- Art. 3, 4, 7, 8, 19, 20 und Änderung der ITC-BT-40; letzte Aktualisierung veröffentlicht am 27.11.2026, gelesen am 23.12.2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Veröffentlicht am 27.11.2026; gemeinschaftlicher Eigenverbrauch, geteilte Überschüsse, verteilte Speicher; gelesen am 23.12.2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- MITECO-Pressemitteilung zum Eigenverbrauchsdekret
+- Datiert 24.11.2026; gelesen am 23.12.2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; letzte Aktualisierung 3.10.2026, gelesen am 23.12.2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Veröffentlicht am 7.4.2025; Testergebnisse nur für Mitglieder; gelesen am 23.12.2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Veröffentlicht am 26.10.2026; gelesen am 23.12.2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Veröffentlicht am 19.5.2026; gelesen am 23.12.2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Veröffentlicht am 9.9.2026; gelesen am 23.12.2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Aktualisiert am 7.9.2026; beruft sich auf nicht genannte Rechtsexperten; gelesen am 23.12.2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Set-Preis, gelesen am 23.12.2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Preis und Lagerstatus, gelesen am 23.12.2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18.3.2025)
+- Art. 19, 25 und 30; gelesen am 23.12.2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Beschluss vom 2.3.2026, Art. Quinto; gelesen am 23.12.2026
+- Ist ein Steckersolar-Balkonkraftwerk in Spanien erlaubt?
+- Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime. Er regelt den Eigenverbrauch ohne Einspeisung: eine Antivertido-Einrichtung (Art. 4.1.a) und die Befreiung von Zugangs- und Anschlussgenehmigungen (Art. 7.1.b.i). Ob ein Set eine Installateurbeschei
+- Woher kommt die 800-W-Zahl in Spanien?
+- Im RD 244/2019 steht sie als 800 VA in der Änderung der ITC-BT-40: Nulleinspeise-Erzeuger über 800 VA werden über einen eigenen Stromkreis mit Fehlerstromschutz Typ A angeschlossen. Das ist eine Anschlussregel, keine ausdrücklich genannte Befreiung von Formalitäten. [Selectra](https://selectra.es/en
+- Was bedeutet Nulleinspeisung im spanischen Recht?
+- Der BOE-Text nennt es autoconsumo sin excedentes: Ein Mechanismus (mecanismo antivertido) muss verhindern, dass Energie ins Netz gelangt (Art. 3.k und 4.1.a). Die Erzeugung dieser Modalität ist von Zugangs- und Anschlussgenehmigungen befreit (Art. 7.1.b.i).
+- Braucht ein Steckersolar-Set in Spanien eine Installateurbescheinigung oder einen Registereintrag?
+- Der BOE-Text sagt es nicht. Art. 20.1 lässt die Autonomen Gemeinschaften Anlagen unter 100 kW anhand von REBT-Angaben registrieren, und die Änderung der ITC-BT-40 verpflichtet Hersteller, Importeur oder Verkäufer, die Konformitätsunterlagen zu liefern, wenn ein Nulleinspeise-Set ohne eigenen Stromkr
+- Muss ich meinen Netzbetreiber informieren?
+- Art. 8.1 verlangt von Verbrauchern, die eine Eigenverbrauchsmodalität nutzen, die Mitteilung an den Netzbetreiber, direkt oder über ihren Versorger (BOE-Text, gelesen am 23. Dezember 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) und [WWWhat\'s new](h
+- Brauche ich die Zustimmung meiner Eigentümergemeinschaft in Spanien?
+- Art. 17.1 der Ley de Propiedad Horizontal erlaubt Anlagen für erneuerbare Energie per Beschluss von einem Drittel der Eigentümer mit einem Drittel der Anteile und verbietet, die Kosten Nicht-Befürwortern aufzuerlegen. Er sagt nicht, ob ein Balkon-Set einen Beschluss braucht. [Xataka Home](https://ww
+- Gelten auf Mallorca, den Balearen und den Kanaren andere Regeln?
+- Das RD 244/2019 ist ein staatliches Dekret. Art. 20.1 macht die Autonomen Gemeinschaften, darunter die Balearen (Mallorca) und die Kanarischen Inseln, für die Registrierung der Anlagen zuständig. PromptQuorum hat keine regionalen Verfahren gelesen; prüfen Sie das Ihrer Gemeinschaft.
+- Erlaubt Mexiko Balkonkraftwerke, und wie ist es in anderen lateinamerikanischen Ländern?
+- PromptQuorum fand keinen mexikanischen Text zu Steckersolar-Sets. Anlagen unter 0,7 MW brauchen keine Erzeugungsgenehmigung (Ley del Sector Eléctrico, Art. 19 und 25), unterzeichnen aber einen Netzanschlussvertrag (CNE-Beschluss vom 2. März 2026). Andere lateinamerikanische Länder wurden nicht unter
+- Gibt es Förderungen für Balkon-Sets in Spanien?
+- PromptQuorum hat kein amtliches Programm gelesen, das Steckersolar-Sets nennt. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (aktualisiert am 7. September 2026) listet Ermäßigungen bei Einkommensteuer, Grundsteuer und Bausteuer und schreibt
+- Was kostet ein Balkon-Set in Spanien?
+- Händlerseiten, gelesen am 23. Dezember 2026, listen ein 400-W-Set mit zwei Modulen für 899 € ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) und ein Set mit 800-W-Wechselrichter für 1.100 €, als ausverkauft markiert ([Repsol](https://www.repsol.es/tienda/
+- Balkonkraftwerk in Spanien erlaubt? RD 244/2019 kennt kein Steckersolar-Regime, verlangt aber Antivertido. Mexiko: unter 0,7 MW ohne Genehmigung.
+- Käufer von Balkonkraftwerken in Spanien und lateinamerikanischen Märkten, die die Rechtslage recherchieren, darunter Auswanderer und Urlauber auf Mallorca und den Kanaren
+- Ley del Sector Eléctrico Mexiko
+- 발코니 태양광 법적 상태: 스페인과 라틴아메리카 규정
+- 스페인에는 플러그인 발코니 태양광 전용 제도가 없습니다. 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)은 잉여 전력을 계통에 보내지 않는 자가소비에 대해 역조류 방지 장치, 전용 회로 없이 연결할 수 있는 800 VA 한도, 판매자가 제공하는 서류 같은 조건을 정하지만 \'발코니\'나 \'플러그인\'이라는 말은 쓰지 않습니다. 라틴아메리카는 멕시코를 통해 다룹니다. 0.7 MW 미만 설비는 발전 허가가 필요 없지만 계통연계 계약을 체결합니다. 일반 정보이며 법률 자문이 아닙니다.
+- 스페인 RD 244/2019에는 플러그인 제도가 없으나 BOE 조문은 역조류 방지, 800 VA, 키트 서류를 정합니다. 멕시코는 0.7 MW 미만 허가 불필요. 법률 자문 아님.
+- **스페인에는 플러그인 전용 제도가 없지만, 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)은 잉여 전력을 보내지 않는 자가소비에 역조류 방지 장치를 요구하고, 전용 회로 없이 연결하는 한도를 800 VA로 정합니다. 멕시코는 0.7 MW 미만 설비에 발전 허가가 필요 없습니다.**
+- 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)에는 플러그인 전용 규정이 없지만 잉여 전력이 없는 자가소비는 규정합니다. 역조류 방지 장치가 필수이고, 발전은 계통 접근·연결 허가가 면제되며, 800 VA를 넘으면 전용 회로가 필요합니다. 키트에 설치업체 인증서나 등록이 필요한지는 조문에 나오지 않습니다. 법률 자문이 아니므로 자치주에 확인하십시오.
+- 왕령 244/2019 제4조 1항 a: 잉여 전력 없는 자가소비에는 역조류 방지 장치가 필요
+- 제7조 1항 b-i: 잉여 전력 없는 발전은 접근·연결 허가가 면제
+- ITC-BT-40 개정: 800 VA 초과 시 A형 누전차단기가 있는 전용 회로가 필요
+- 조문에 발코니나 플러그인이라는 말은 없고, 키트에 설치업체 인증서가 필요한지도 나오지 않음
+- 멕시코: 0.7 MW 미만 설비는 발전 허가가 필요 없으나(제19조·제25조) 계통연계 계약을 체결
+- 스페인: 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)에는 플러그인 전용 제도가 없고 \'발코니\'나 \'플러그인\'이라는 말도 쓰이지 않습니다.
+- 잉여 전력 없는 자가소비에는 역조류 방지 장치가 필요하고(제4조 1항 a), 그 발전은 접근·연결 허가가 면제됩니다(제7조 1항 b-i).
+- 개정된 ITC-BT-40에서 잉여 전력 없는 800 VA 초과 발전기는 A형 누전차단기가 있는 전용 회로로 연결하며, 전용 회로가 없는 주거용 발전기는 대지 누설 전류가 10 mA 이하여야 합니다.
+- 키트에 설치업체 인증서나 등록이 필요한지는 조문에 없습니다. 자치주는 저압 전기 규정(REBT) 정보를 바탕으로 100 kW 미만 설비를 등록합니다(제20조 1항).
+- 2차 출처([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-s
+- 멕시코: 0.7 MW 미만 설비는 발전 허가가 필요 없지만(제19조·제25조) 분산형 발전 규칙에 따라 계통연계 계약을 체결합니다. 법률 자문이 아닙니다.
+- 왕령 244/2019 BOE 조문이 잉여 전력 없는 소형 키트에 대해 정하는 것
+- **왕령 244/2019의 BOE 조문에는 플러그인 제도가 없지만, 소형 키트에도 해당하는 잉여 전력 없는 자가소비 조건을 정합니다. 역조류 방지 장치, 접근·연결 허가 면제, 800 VA 초과 시 전용 회로입니다.** PromptQuorum은 2026년 12월 23일 [boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089)에서 통합본을 읽었으며, 최종 갱신은 2026년 11월 27일에 공포되었습니다. BOE는 통합본이 참고용이며 법적 효력이 없다고 밝히므로 공식 판본을 확인하
+- 누설 전류 10 mA 이하(절연 변압기 제외)
+- 2026년 12월 23일에 읽은 BOE 통합본의 요약입니다. 최종규정 2는 두 번째 최종규정을 뜻합니다. 법률 자문이 아닙니다.
+- **BOE 조문에는 \'발코니\'나 \'플러그인\'이라는 말이 없고, 키트에 설치업체 인증서나 등록이 필요한지도 나오지 않습니다.** 제20조 1항은 REBT에 따라 제출된 정보를 바탕으로 자치주가 100 kW 미만 설비를 등록하도록 하지만, 직접 설치한 키트가 이 등록에 어떻게 반영되는지는 서술되어 있지 않습니다. 왕령 1063/2026([2026년 11월 27일 BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925), 11월 28일 시행)과 [2026년 11월 24일 MITEC
+- 2차 출처(모두 2026년 12월 23일에 읽은)는 같은 규칙을 800 VA 이하 잉여 전력 없는 키트의 가장 간단한 경로로 읽습니다. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)(2026년 10월 26일)와 [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)(2026
+- 일반 정보이며 법률 자문이 아닙니다. 규정은 자치주마다 다릅니다. 키트를 연결하기 전에 지역 에너지 당국, 배전사업자 또는 공인 설치업체에 확인하십시오.
+- **[구분소유법(Ley de Propiedad Horizontal)](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) 제17조 1항은 소유자의 요청에 따라 지분의 3분의 1을 가진 소유자의 3분의 1이 동의하면 공용 또는 전용 재생에너지 설비를 채택할 수 있고, 찬성하지 않은 소유자에게 비용을 부담시킬 수 없다고 정합니다.** PromptQuorum은 2026년 12월 23일에 통합본(최종 갱신 2026년 10월 3일)을 읽었습니다. 발코니 키트 한 대에 결의가 필요한지는 조문에 나
+- **2026년 12월 23일에 읽은 소매점 페이지에는 패널 2장짜리 400 W 키트가 899유로, 800 W 마이크로인버터 키트가 1,100유로로 게시되어 있었습니다. [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)는 2025년 4월에 400 W급 키트 두 개를 749유로와 809유로로 게시했습니다.** OCU는 역조류 방지 장치를 100~300유로로 추정합니다. [Movistar](https://w
+- Solar360 400 W, 패널 2장 (Movistar)
+- Solar360 800 W, 220 W 패널 4장 (Repsol)
+- 1,100유로(이전 1,399유로), 품절 표시
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 패널 2장 (OCU)
+- 유로, 스페인 시장, 환산하지 않음. MediaMarkt와 Autosolar 페이지는 HTTP 403을 반환해 읽지 못했습니다. 가격은 바뀝니다. OCU 가격은 2025년 4월 기준입니다.
+- 멕시코: 0.7 MW 미만은 발전 허가 불필요
+- **멕시코 전력부문법은 0.7 MW 미만 설비를 발전 허가에서 면제하지만, PromptQuorum은 플러그인 키트에 관한 멕시코 조문을 찾지 못했고 CNE 합의문은 분산형 발전에도 계통연계 계약을 요구합니다.** [2025년 3월 18일 DOF에 공포된 법률](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html)은 0.7 MW 미만 설비를 발전에 허가가 필요 없는 \'Generadoras Exentas\'로 규정하고(제19조), 분산형 발전을 배전 회로에 연
+- [2026년 3월 2일 서명된 CNE 합의문](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317)은 0.7 MW 미만 분산형 발전 설비가 그 표준 계약에는 서명하지 않고 분산형 발전 규칙에 따른 계통연계 계약을 체결한다고 밝힙니다(제5조). PromptQuorum은 2026년 12월 23일에 CFE의 절차 페이지를 읽지 못했으므로(인증서 오류) 설치업체나 서류에 대한 CFE의 요건은 밝히지 않습니다. 다른 라틴아메리카 국가는 조사하지 않았습니다.
+- 일반 정보이며 법률 자문이 아닙니다. 규정은 바뀌고 지역별 세부 사항은 다릅니다. 시스템을 구매하거나 연결하기 전에 관할 당국, 계통 운영자 또는 자격을 갖춘 전문가에게 확인하십시오.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, 통합본)
+- 제3·4·7·8·19·20조와 ITC-BT-40 개정. 최종 갱신 2026년 11월 27일 공포, 2026년 12월 23일에 읽은
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- 2026년 11월 27일 공포. 집합 자가소비, 공유 잉여 전력, 분산형 저장. 2026년 12월 23일에 읽은
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- 2026년 11월 24일자. 2026년 12월 23일에 읽은
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- 제17조 1항. 최종 갱신 2026년 10월 3일, 2026년 12월 23일에 읽은
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- 2025년 4월 7일 게재. 테스트 결과는 회원 전용. 2026년 12월 23일에 읽은
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- 2026년 10월 26일 게재. 2026년 12월 23일에 읽은
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- 2026년 5월 19일 게재. 2026년 12월 23일에 읽은
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- 2026년 9월 9일 게재. 2026년 12월 23일에 읽은
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- 2026년 9월 7일 갱신. 이름 없는 법률 전문가 인용. 2026년 12월 23일에 읽은
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- 가격과 재고 상태. 2026년 12월 23일에 읽은
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 2025년 3월 18일)
+- 제19·25·30조. 2026년 12월 23일에 읽은
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- 2026년 3월 2일 서명 합의문, 제5조. 2026년 12월 23일에 읽은
+- 스페인에서 플러그인 발코니 태양광은 합법인가요?
+- 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)에는 플러그인 전용 제도가 없습니다. 잉여 전력 없는 자가소비로서 역조류 방지 장치(제4조 1항 a)와 접근·연결 허가 면제(제7조 1항 b-i)를 규정합니다. 키트에 설치업체 인증서나 등록이 필요한지는 나오지 않으므로 자치주에 확인하십시오. 법률 자문이 아닙니다.
+- RD 244/2019에서는 ITC-BT-40 개정에 800 VA로 나옵니다. 잉여 전력 없는 800 VA 초과 발전기는 A형 누전차단기가 있는 전용 회로로 연결합니다. 이는 연결 규칙이지 절차 면제를 명시한 것이 아닙니다. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)는 이 한도가 패널이 아니라 마이크로인버터 정격에 적용된다고 하지만 공식 출처는 아닙니다.
+- 스페인 법에서 제로 수출(vertido cero)은 무엇을 뜻하나요?
+- BOE 조문은 이를 autoconsumo sin excedentes(잉여 없는 자가소비)라고 부르며, 계통으로 에너지가 나가는 것을 막는 장치(mecanismo antivertido)를 요구합니다(제3조 k, 제4조 1항 a). 이 방식의 발전은 접근·연결 허가가 면제됩니다(제7조 1항 b-i).
+- 스페인에서 플러그인 키트에 설치업체 인증서나 등록이 필요한가요?
+- BOE 조문에는 나오지 않습니다. 제20조 1항은 REBT 정보를 바탕으로 자치주가 100 kW 미만 설비를 등록하도록 하고, ITC-BT-40 개정은 잉여 전력 없는 키트를 전용 회로 없이 연결할 때 제조사·수입사·판매자가 적합성 서류를 전달하도록 정합니다. [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)(2025년 4월 7일)는 원칙적으로 전기기사가 Boletín Eléctrico를 발급해야 한다
+- 제8조 1항은 자가소비 방식을 채택하는 소비자가 배전사업자에게 직접 또는 소매업자를 통해 통지하도록 요구합니다(BOE 조문, 2026년 12월 23일에 읽은). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)와 [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)는 소형 키
+- 스페인에서 공동주택 관리단의 승인이 필요한가요?
+- 구분소유법 제17조 1항은 지분의 3분의 1을 가진 소유자의 3분의 1이 동의하면 재생에너지 설비를 채택할 수 있고 찬성하지 않은 이에게 비용을 부담시킬 수 없다고 정합니다. 발코니 키트 한 대에 결의가 필요한지는 나오지 않습니다. [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requi
+- 발레아레스 제도와 카나리아 제도에서는 규정이 다른가요?
+- RD 244/2019는 국가 차원의 왕령입니다. 제20조 1항은 발레아레스 제도(마요르카)와 카나리아 제도를 포함한 자치주가 설비를 등록하도록 합니다. PromptQuorum은 지역별 절차를 읽지 않았으므로 거주 자치주의 절차를 확인하십시오.
+- 멕시코는 발코니 태양광을 허용하나요? 다른 라틴아메리카 국가는 어떤가요?
+- PromptQuorum은 플러그인 키트에 관한 멕시코 조문을 찾지 못했습니다. 0.7 MW 미만 설비는 발전 허가가 필요 없지만(전력부문법 제19조·제25조) 계통연계 계약을 체결합니다(2026년 3월 2일 CNE 합의문). 다른 라틴아메리카 국가는 조사하지 않았으니 멕시코 규정이 적용된다고 가정하지 마십시오.
+- PromptQuorum은 플러그인 키트를 명시한 공식 프로그램을 읽지 못했습니다. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain)(2026년 9월 7일 갱신)은 소득세·재산세·공사세 감면을 나열하고 발레아레스 대상 IDAE 공모가 2026년 4월 30일에 마감되었다고 하지만, PromptQuorum은 근거가 되는 BOE나 BOIB 문서를 읽지 않았으므로 확인되지 않은 정보로 취급하십시오.
+- 2026년 12월 23일에 읽은 소매점 페이지에는 패널 2장짜리 400 W 키트가 899유로([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)), 800 W 마이크로인버터 키트가 1,100유로로 품절 표시([Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/))였습니다. [OCU](https:/
+- 스페인 RD 244/2019에는 플러그인 제도가 없으나 BOE 조문은 역조류 방지, 800 VA, 키트 서류를 정합니다. 멕시코는 0.7 MW 미만 허가 불필요. 법률 자문 아님.
+
+## 2026-12-23 (vs origin/main)
+- Spain has no dedicated plug-in balcony solar regime: the BOE text of Royal Decree 244/2019 (read on 23 December 2026) sets conditions for zero-export self-consumption, namely an anti-spill device, an 800 VA connection limit and seller-supplied paperwork, but does not use the words balcony or plug-in
+- Spain\'s RD 244/2019 has no plug-in regime, but its BOE text sets anti-spill, 800 VA and kit-paperwork rules. Mexico: no permit under 0.7 MW.
+- is plug in solar legal in spain
+- RD 244/2019 balcony solar
+- **Spain has no plug-in-specific regime, but the BOE text of RD 244/2019 (read 23 December 2026) requires an anti-spill device for zero-export self-consumption and sets 800 VA as the limit for connecting without a dedicated circuit. In Mexico, plants under 0.7 MW need no generation permit.**
+- The BOE text of RD 244/2019 (read on 23 December 2026) has no dedicated plug-in rule, but it covers zero-export self-consumption: an anti-spill device is required, generation is exempt from access and connection permits, and zero-export generators above 800 VA need a dedicated circuit. The text does
+- RD 244/2019, art. 4.1.a: zero-export self-consumption requires an anti-spill device
+- Art. 7.1.b.i: zero-export generation is exempt from access and connection permits
+- ITC-BT-40 amendment: zero-export generators above 800 VA need a dedicated circuit with a type A residual-current device
+- The text does not use the words balcony or plug-in and does not say whether a kit needs an installer certificate
+- Mexico: plants under 0.7 MW need no generation permit (arts. 19 and 25) but sign an interconnection contract
+- What the BOE Text of RD 244/2019 Says
+- What the Text Does Not State
+- Building Community Approval
+- Kit Prices Listed in Spain
+- Mexico: No Permit Under 0.7 MW
+- Spain: the BOE text of RD 244/2019 (read on 23 December 2026) has no dedicated plug-in regime and does not use the words balcony or plug-in.
+- Zero-export self-consumption needs an anti-spill device (art. 4.1.a), and its generation is exempt from access and connection permits (art. 7.1.b.i).
+- In the amended ITC-BT-40, zero-export generators above 800 VA connect through a dedicated circuit with a type A residual-current device; a dwelling kit without one must have 10 mA or less earth leakage.
+- The text does not say whether a kit needs an installer certificate or a registry entry; autonomous communities register installations under 100 kW from low-voltage regulation (REBT) information (art. 20.1).
+- Secondary sources ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-
+- Mexico: plants under 0.7 MW need no generation permit (arts. 19 and 25) but sign an interconnection contract under the distributed-generation rules. Not legal advice.
+- What the BOE Text of RD 244/2019 Says About Small Zero-Export Kits
+- **The BOE text of RD 244/2019 has no plug-in regime, but it sets conditions for zero-export self-consumption that cover small kits: an anti-spill device, no access or connection permit, and a dedicated circuit above 800 VA.** PromptQuorum read the consolidated text on 23 December 2026 on [boe.es](ht
+- An anti-spill mechanism must be installed
+- Access and connection permits
+- Zero-export generation is exempt
+- Notice to the distributor
+- Consumer communicates it, directly or via the retailer
+- Dedicated circuit, type A residual-current device
+- Dwelling generator, no dedicated circuit
+- Leakage 10 mA or less, unless isolating transformer
+- Same case: conformity papers
+- Maker, importer or seller delivers them to the user
+- Registry (under 100 kW, low voltage)
+- Autonomous communities register it ex officio
+- Paraphrased from the consolidated BOE text read on 23 December 2026. DF 2ª = second final provision. Not legal advice.
+- What the Text Does Not State, and Where Sources Disagree
+- **The BOE text does not use the words balcony or plug-in, and it does not say whether a kit needs an installer certificate or a registry entry.** Art. 20.1 has the autonomous communities register installations under 100 kW from information sent under the low-voltage regulation (REBT); how a self-ins
+- Secondary sources, all read on 23 December 2026, read the same rules as the simplest route for zero-export kits up to 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 October 2026) and [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-
+- General information only, not legal advice. Rules differ by autonomous community; confirm with your region\'s energy authority, your distributor or an authorised installer before connecting a kit.
+- Building Community Approval Under the Ley de Propiedad Horizontal
+- **Art. 17.1 of the [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) lets a community adopt common or private renewable-energy systems when one third of the owners, holding one third of the share quotas, agree at an owner\'s request, and the community may not charg
+- Kit Prices Listed in Spain
+- **Retailer pages read on 23 December 2026 list a two-panel 400 W kit at €899 and an 800 W-inverter kit at €1,100; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listed two 400 W-class kits at €749 and €809 in April 2025.** OCU estimates an anti-
+- Solar360 400 W, 2 panels (Movistar)
+- €899, without a Movistar pack
+- Movistar page, 23 Dec 2026
+- Solar360 800 W, 4 × 220 W panels (Repsol)
+- €1,100 (was €1,399); marked sold out
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 panels (OCU)
+- Euros, Spanish market, not converted. MediaMarkt and Autosolar pages returned HTTP 403 and could not be read. Prices change; OCU prices are from April 2025.
+- Mexico: No Generation Permit Under 0.7 MW
+- **Mexico\'s Ley del Sector Eléctrico exempts plants under 0.7 MW from a generation permit, but PromptQuorum found no Mexican text on plug-in kits, and a CNE agreement still requires an interconnection contract for distributed generation.** The [law, published in the DOF on 18 March 2025](https://www
+- A [CNE agreement signed on 2 March 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) says distributed-generation plants under 0.7 MW do not sign its model contract but must sign an interconnection contract under the distributed-generation rules (art. Quinto). PromptQuorum could not rea
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, consolidated text)
+- Arts. 3, 4, 7, 8, 19, 20 and the ITC-BT-40 amendment; last update published 27 Nov 2026, read 23 Dec 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Published 27 Nov 2026; collective self-consumption, shared surplus, distributed storage; read 23 Dec 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- MITECO press release on the self-consumption decree
+- Dated 24 Nov 2026; read 23 Dec 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; last update 3 Oct 2026, read 23 Dec 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Published 7 Apr 2025; test results are members-only; read 23 Dec 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Published 26 Oct 2026; read 23 Dec 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Published 19 May 2026; read 23 Dec 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Published 9 Sep 2026; read 23 Dec 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Page dated 7 Sep 2026; cites unnamed legal experts; read 23 Dec 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Kit price, read 23 Dec 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Price and stock status, read 23 Dec 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 Mar 2025)
+- Arts. 19, 25 and 30; read 23 Dec 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Agreement signed 2 Mar 2026, art. Quinto; read 23 Dec 2026
+- Is plug-in balcony solar legal in Spain?
+- The BOE text of RD 244/2019 (read on 23 December 2026) has no plug-in-specific regime. It covers zero-export self-consumption: an anti-spill device (art. 4.1.a) and an exemption from access and connection permits (art. 7.1.b.i). Whether a kit needs an installer certificate or a registry entry is not
+- Where does the 800 W figure come from in Spain?
+- In RD 244/2019 it appears as 800 VA, in the ITC-BT-40 amendment: zero-export generators above 800 VA connect through a dedicated circuit with a type A residual-current device. It is a connection rule, not a stated exemption from paperwork. [Selectra](https://selectra.es/energia/noticias/placas-solar
+- What does zero-export (Nulleinspeisung, vertido cero) mean in Spanish law?
+- The BOE text calls it autoconsumo sin excedentes: a mechanism (mecanismo antivertido) must prevent any energy from being fed into the grid (art. 3.k and 4.1.a). Generation in this modality is exempt from access and connection permits (art. 7.1.b.i).
+- Does a plug-in kit need an installer certificate or a registry entry in Spain?
+- The BOE text does not say. Art. 20.1 has the autonomous communities register installations under 100 kW from REBT information, and the ITC-BT-40 amendment makes the maker, importer or seller deliver the conformity papers when a zero-export kit connects without a dedicated circuit. [OCU](https://www.
+- Do I have to tell my electricity distributor?
+- Art. 8.1 requires consumers who take up a self-consumption modality to communicate it to the distributor, directly or through their retailer (BOE text, read 23 December 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) and [WWWhat\'s new](https://wwwhats
+- Do I need my building community\'s approval in Spain?
+- Art. 17.1 of the Ley de Propiedad Horizontal lets a community adopt renewable-energy systems by one third of owners holding one third of the quotas, and bars charging non-supporters. It does not say whether one balcony kit needs a vote. [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/
+- Do the rules differ in the Balearic and Canary Islands?
+- RD 244/2019 is national. Art. 20.1 makes the autonomous communities, including the Balearic Islands (Mallorca) and the Canary Islands, responsible for registering installations. PromptQuorum did not read regional procedures, so check yours.
+- Does Mexico allow balcony solar, and what about other Latin American countries?
+- PromptQuorum found no Mexican text on plug-in kits. Plants under 0.7 MW need no generation permit (Ley del Sector Eléctrico, arts. 19 and 25) but sign an interconnection contract (CNE agreement of 2 March 2026). Other Latin American countries were not researched; do not assume Mexico\'s rules apply 
+- Are there subsidies for balcony kits in Spain?
+- PromptQuorum read no official programme that names plug-in kits. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (page dated 7 September 2026) lists income-tax, property-tax and construction-tax reductions and says an IDAE Balearic call close
+- How much does a balcony kit cost in Spain?
+- Retailer pages read on 23 December 2026 list a two-panel 400 W kit at €899 ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) and an 800 W-inverter kit at €1,100, marked sold out ([Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-pane
+- Spain\'s RD 244/2019 has no plug-in regime, but its BOE text sets anti-spill, 800 VA and kit-paperwork rules. Mexico: no permit under 0.7 MW.
+- Mexico Ley del Sector Eléctrico
+- Zero-export self-consumption
+- España no tiene un régimen específico para la energía solar de balcón enchufable: el texto del BOE del Real Decreto 244/2019 (leído el 23 de diciembre de 2026) fija condiciones para el autoconsumo sin excedentes (un dispositivo antivertido, un límite de conexión de 800 VA y la documentación que entr
+- España no tiene régimen para kits enchufables en el RD 244/2019, pero su texto BOE fija antivertido, 800 VA y documentos. México: sin permiso bajo 0,7 MW.
+- placas solares balcón España legal
+- paneles solares enchufables España
+- autoconsumo sin excedentes 800 VA
+- placas solares balcón México
+- **España no tiene régimen específico para kits enchufables, pero el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) exige un antivertido sin excedentes y fija 800 VA como límite sin circuito dedicado. En México, bajo 0,7 MW no hay permiso de generación.**
+- El texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene una norma específica para kits enchufables, pero regula el autoconsumo sin excedentes: exige un dispositivo antivertido, exime la generación de permisos de acceso y conexión y obliga a un circuito dedicado por encima de 800
+- RD 244/2019, art. 4.1.a: el autoconsumo sin excedentes exige un dispositivo antivertido
+- Art. 7.1.b.i: la generación sin excedentes está exenta de permisos de acceso y conexión
+- Modificación de la ITC-BT-40: por encima de 800 VA, circuito dedicado con diferencial tipo A
+- El texto no usa las palabras balcón ni enchufable y no dice si un kit necesita certificado de instalador
+- México: las centrales de menos de 0,7 MW no necesitan permiso de generación (arts. 19 y 25), pero firman un contrato de interconexión
+- Qué dice el texto del BOE del RD 244/2019
+- Aprobación de la comunidad de propietarios
+- Precios de kits en España
+- México: sin permiso por debajo de 0,7 MW
+- España: el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables y no usa las palabras balcón ni enchufable.
+- El autoconsumo sin excedentes exige un dispositivo antivertido (art. 4.1.a) y su generación está exenta de permisos de acceso y conexión (art. 7.1.b.i).
+- En la ITC-BT-40 modificada, los generadores sin excedentes de más de 800 VA se conectan mediante un circuito dedicado con diferencial tipo A; un generador de vivienda sin circuito dedicado no puede superar los 10 mA de fuga a tierra.
+- El texto no dice si un kit necesita certificado de instalador o inscripción en el registro; las comunidades autónomas inscriben de oficio las instalaciones de menos de 100 kW a partir de la información del Reglamento electrotécnico de baja tensión (REBT) (art. 20.1).
+- Las fuentes secundarias ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-pa
+- México: las centrales de menos de 0,7 MW no necesitan permiso de generación (arts. 19 y 25), pero firman un contrato de interconexión según las reglas de generación distribuida. No es asesoramiento legal.
+- Qué dice el texto del BOE del RD 244/2019 sobre los kits pequeños sin excedentes
+- **El texto del BOE del RD 244/2019 no tiene un régimen para kits enchufables, pero fija condiciones para el autoconsumo sin excedentes que alcanzan a los kits pequeños: un dispositivo antivertido, ningún permiso de acceso ni conexión y un circuito dedicado por encima de 800 VA.** PromptQuorum leyó e
+- Debe instalarse un mecanismo antivertido
+- Permisos de acceso y conexión
+- La generación sin excedentes está exenta
+- Lo comunica el consumidor, directo o por comercializadora
+- Sin excedentes por encima de 800 VA
+- Circuito dedicado y diferencial tipo A
+- Generador de vivienda sin circuito dedicado
+- Fuga 10 mA o menos, salvo transformador de aislamiento
+- Mismo caso: documentos de conformidad
+- Los entrega el fabricante, importador o vendedor
+- Registro (menos de 100 kW, baja tensión)
+- Las comunidades autónomas inscriben de oficio
+- Resumen del texto consolidado del BOE leído el 23 de diciembre de 2026. DF 2ª = disposición final segunda. No es asesoramiento legal.
+- Qué no dice el texto y dónde discrepan las fuentes
+- **El texto del BOE no usa las palabras balcón ni enchufable y no dice si un kit necesita certificado de instalador o inscripción en el registro.** El art. 20.1 encarga a las comunidades autónomas inscribir las instalaciones de menos de 100 kW a partir de la información enviada según el REBT; cómo ll
+- Las fuentes secundarias, todas leídas el 23 de diciembre de 2026, leen esas mismas reglas como la vía más sencilla para kits sin excedentes de hasta 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 de octubre de 2026) y [WWWhat\'s new](https://wwwh
+- Información general, no constituye asesoramiento legal. Las normas varían según la comunidad autónoma; confirma con la autoridad energética de tu región, tu distribuidora o un instalador autorizado antes de conectar un kit.
+- Aprobación de la comunidad de propietarios según la Ley de Propiedad Horizontal
+- **El art. 17.1 de la [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) permite a una comunidad adoptar sistemas comunes o privativos de energías renovables cuando lo acuerdan, a petición de un propietario, un tercio de los propietarios que representen un tercio de 
+- Precios de kits listados en España
+- **Las páginas de tiendas leídas el 23 de diciembre de 2026 listan un kit de 400 W con dos paneles a 899 € y un kit con microinversor de 800 W a 1.100 €; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listó dos kits de clase 400 W a 749 € y 809 €
+- Solar360 400 W, 2 paneles (Movistar)
+- 899 €, sin pack de Movistar
+- Fuente (fecha de lectura)
+- Página de Movistar, 23 dic 2026
+- Solar360 800 W, 4 paneles de 220 W (Repsol)
+- 1.100 € (antes 1.399 €); marcado agotado
+- Fuente (fecha de lectura)
+- Página de Repsol, 23 dic 2026
+- SolarLab Balcón 400W (OCU)
+- Fuente (fecha de lectura)
+- Tienda Solar 360, 2 paneles (OCU)
+- Fuente (fecha de lectura)
+- Fuente (fecha de lectura)
+- Euros, mercado español, sin conversión. Las páginas de MediaMarkt y Autosolar devolvieron HTTP 403 y no pudieron leerse. Los precios cambian; los de OCU son de abril de 2025.
+- México: sin permiso de generación por debajo de 0,7 MW
+- **La Ley del Sector Eléctrico de México exime a las centrales de menos de 0,7 MW del permiso de generación, pero PromptQuorum no encontró ningún texto mexicano sobre kits enchufables y un acuerdo de la CNE exige aun así un contrato de interconexión para la generación distribuida.** La [ley, publicad
+- Un [acuerdo de la CNE firmado el 2 de marzo de 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) indica que las centrales de generación distribuida de menos de 0,7 MW no firman su contrato modelo, sino un contrato de interconexión conforme a las reglas de generación distribuida (art. Q
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, texto consolidado)
+- Arts. 3, 4, 7, 8, 19, 20 y modificación de la ITC-BT-40; última actualización publicada el 27 nov 2026, leído el 23 dic 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Publicado el 27 nov 2026; autoconsumo colectivo, excedentes compartidos, almacenamiento distribuido; leído el 23 dic 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- Nota de prensa del MITECO sobre el real decreto de autoconsumo
+- Fechada el 24 nov 2026; leída el 23 dic 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; última actualización del 3 oct 2026, leída el 23 dic 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Publicado el 7 abr 2025; resultados solo para socios; leído el 23 dic 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Publicado el 26 oct 2026; leído el 23 dic 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Publicado el 19 may 2026; leído el 23 dic 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Publicado el 9 sep 2026; leído el 23 dic 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Actualizado el 7 sep 2026; cita a expertos legales sin nombrarlos; leído el 23 dic 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Precio del kit, leído el 23 dic 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Precio y estado de stock, leídos el 23 dic 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 mar 2025)
+- Arts. 19, 25 y 30; leída el 23 dic 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Acuerdo firmado el 2 mar 2026, art. Quinto; leído el 23 dic 2026
+- ¿Es legal la energía solar de balcón enchufable en España?
+- El texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables. Regula el autoconsumo sin excedentes: un dispositivo antivertido (art. 4.1.a) y la exención de permisos de acceso y conexión (art. 7.1.b.i). No dice si un kit necesita certificad
+- ¿De dónde sale la cifra de 800 W en España?
+- En el RD 244/2019 aparece como 800 VA, en la modificación de la ITC-BT-40: los generadores sin excedentes de más de 800 VA se conectan mediante un circuito dedicado con diferencial tipo A. Es una regla de conexión, no una exención de trámites declarada. [Selectra](https://selectra.es/energia/noticia
+- ¿Qué significa «vertido cero» (autoconsumo sin excedentes) en la ley española?
+- El texto del BOE lo llama autoconsumo sin excedentes: debe instalarse un mecanismo antivertido que impida inyectar energía a la red (art. 3.k y 4.1.a). La generación de esta modalidad está exenta de permisos de acceso y conexión (art. 7.1.b.i).
+- ¿Necesita un kit enchufable certificado de instalador o inscripción en el registro en España?
+- El texto del BOE no lo dice. El art. 20.1 encarga a las comunidades autónomas inscribir las instalaciones de menos de 100 kW a partir de la información del REBT, y la modificación de la ITC-BT-40 obliga al fabricante, importador o vendedor a entregar los documentos de conformidad cuando un kit sin e
+- ¿Tengo que avisar a mi distribuidora eléctrica?
+- El art. 8.1 obliga a los consumidores que se acogen a una modalidad de autoconsumo a comunicarlo a la distribuidora, directamente o a través de su comercializadora (texto del BOE, leído el 23 de diciembre de 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permi
+- ¿Necesito la aprobación de mi comunidad de propietarios en España?
+- El art. 17.1 de la Ley de Propiedad Horizontal permite adoptar sistemas de energías renovables por acuerdo de un tercio de los propietarios que representen un tercio de las cuotas y prohíbe repercutir el coste a quienes no votaron a favor. No dice si un kit de balcón necesita votación. [Xataka Home]
+- ¿Cambian las reglas en Baleares y en Canarias?
+- El RD 244/2019 es estatal. El art. 20.1 encarga a las comunidades autónomas, incluidas las Islas Baleares (Mallorca) y Canarias, inscribir las instalaciones. PromptQuorum no leyó los procedimientos regionales, así que consulta el de tu comunidad.
+- ¿Permite México la energía solar de balcón y qué pasa con otros países latinoamericanos?
+- PromptQuorum no encontró ningún texto mexicano sobre kits enchufables. Las centrales de menos de 0,7 MW no necesitan permiso de generación (Ley del Sector Eléctrico, arts. 19 y 25), pero firman un contrato de interconexión (acuerdo de la CNE del 2 de marzo de 2026). No se investigaron otros países l
+- ¿Hay ayudas para los kits de balcón en España?
+- PromptQuorum no leyó ningún programa oficial que nombre los kits enchufables. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (actualizado el 7 de septiembre de 2026) lista reducciones del IRPF, del IBI y del ICIO y dice que una convocatoria 
+- ¿Cuánto cuesta un kit de balcón en España?
+- Las páginas de tiendas leídas el 23 de diciembre de 2026 listan un kit de 400 W con dos paneles a 899 € ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) y un kit con microinversor de 800 W a 1.100 €, marcado agotado ([Repsol](https://www.repsol.es/tienda/p
+- España no tiene régimen para kits enchufables en el RD 244/2019, pero su texto BOE fija antivertido, 800 VA y documentos. México: sin permiso bajo 0,7 MW.
+- Ley del Sector Eléctrico México
+- Autoconsumo sin excedentes
+- A Espanha não tem um regime específico para a energia solar de varanda plug-in: o texto do BOE do Real Decreto 244/2019 (lido em 23 de dezembro de 2026) define condições para o autoconsumo sem excedentes (um dispositivo antivertido, um limite de conexão de 800 VA e a documentação entregue pelo vende
+- A Espanha não tem regime plug-in no RD 244/2019, mas o texto do BOE fixa antivertido, 800 VA e documentação do kit. México: sem permissão abaixo de 0,7 MW.
+- energia solar de varanda Espanha
+- energia solar de varanda Espanha legal
+- painéis solares plug-in Espanha
+- autoconsumo sem excedentes 800 VA
+- energia solar de varanda México
+- **A Espanha não tem regime para kits plug-in, mas o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) exige antivertido no autoconsumo sem excedentes e fixa 800 VA como limite sem circuito dedicado. México: abaixo de 0,7 MW, sem permissão de geração.**
+- O texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem uma regra específica para kits plug-in, mas trata do autoconsumo sem excedentes: exige um dispositivo antivertido, isenta a geração de permissões de acesso e conexão e exige um circuito dedicado acima de 800 VA. O texto não diz s
+- RD 244/2019, art. 4.1.a: o autoconsumo sem excedentes exige um dispositivo antivertido
+- Art. 7.1.b.i: a geração sem excedentes é isenta de permissões de acesso e conexão
+- Alteração da ITC-BT-40: acima de 800 VA, circuito dedicado com dispositivo diferencial tipo A
+- O texto não usa as palavras varanda nem plug-in e não diz se um kit precisa de certificado de instalador
+- México: usinas abaixo de 0,7 MW não precisam de permissão de geração (arts. 19 e 25), mas assinam um contrato de interconexão
+- O que diz o texto do BOE do RD 244/2019
+- Preços de kits listados na Espanha
+- México: sem permissão abaixo de 0,7 MW
+- Espanha: o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime plug-in específico e não usa as palavras varanda nem plug-in.
+- O autoconsumo sem excedentes exige um dispositivo antivertido (art. 4.1.a) e sua geração é isenta de permissões de acesso e conexão (art. 7.1.b.i).
+- Na ITC-BT-40 alterada, geradores sem excedentes acima de 800 VA se conectam por um circuito dedicado com dispositivo diferencial tipo A; um gerador residencial sem circuito dedicado deve ter corrente de fuga à terra de 10 mA ou menos.
+- O texto não diz se um kit precisa de certificado de instalador ou de registro; as comunidades autônomas registram instalações abaixo de 100 kW a partir das informações do regulamento de baixa tensão (REBT) (art. 20.1).
+- As fontes secundárias ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-pane
+- México: usinas abaixo de 0,7 MW não precisam de permissão de geração (arts. 19 e 25), mas assinam um contrato de interconexão conforme as regras de geração distribuída. Não é aconselhamento jurídico.
+- O que diz o texto do BOE do RD 244/2019 sobre kits pequenos sem excedentes
+- **O texto do BOE do RD 244/2019 não tem um regime plug-in, mas fixa condições para o autoconsumo sem excedentes que alcançam kits pequenos: um dispositivo antivertido, nenhuma permissão de acesso ou conexão e um circuito dedicado acima de 800 VA.** A PromptQuorum leu o texto consolidado em 23 de dez
+- Modalidade sem excedentes
+- Deve ser instalado um mecanismo antivertido
+- Permissões de acesso e conexão
+- A geração sem excedentes é isenta
+- O consumidor comunica, direto ou pela comercializadora
+- Sem excedentes acima de 800 VA
+- Circuito dedicado e diferencial tipo A
+- Gerador residencial sem circuito dedicado
+- Fuga de 10 mA ou menos, salvo transformador isolador
+- Mesmo caso: documentos de conformidade
+- Fabricante, importador ou vendedor os entrega
+- Registro (abaixo de 100 kW, baixa tensão)
+- As comunidades autônomas registram de ofício
+- Resumo do texto consolidado do BOE lido em 23 de dezembro de 2026. DF 2ª = disposição final segunda. Não é aconselhamento jurídico.
+- O que o texto não diz e onde as fontes divergem
+- **O texto do BOE não usa as palavras varanda nem plug-in e não diz se um kit precisa de certificado de instalador ou de registro.** O art. 20.1 manda as comunidades autônomas registrarem instalações abaixo de 100 kW a partir das informações enviadas conforme o REBT; como um kit autoinstalado chega a
+- As fontes secundárias, todas lidas em 23 de dezembro de 2026, leem essas mesmas regras como o caminho mais simples para kits sem excedentes de até 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 de outubro de 2026) e [WWWhat\'s new](https://wwwhat
+- Informação geral, não é aconselhamento jurídico. As regras variam conforme a comunidade autônoma; confirme com a autoridade de energia da sua região, sua distribuidora ou um instalador autorizado antes de conectar um kit.
+- Aprovação do condomínio conforme a Ley de Propiedad Horizontal
+- **O art. 17.1 da [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) permite que um condomínio adote sistemas de energia renovável comuns ou privativos quando um terço dos proprietários, que representem um terço das cotas, concordam a pedido de um proprietário, e o c
+- Preços de kits listados na Espanha
+- **Páginas de lojas lidas em 23 de dezembro de 2026 listam um kit de 400 W com dois painéis a € 899 e um kit com microinversor de 800 W a € 1.100; a [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listou dois kits da classe de 400 W a € 749 e € 80
+- Solar360 400 W, 2 painéis (Movistar)
+- € 899, sem pacote Movistar
+- Página da Movistar, 23 dez 2026
+- Solar360 800 W, 4 painéis de 220 W (Repsol)
+- € 1.100 (antes € 1.399); marcado esgotado
+- Página da Repsol, 23 dez 2026
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 painéis (OCU)
+- Euros, mercado espanhol, sem conversão. As páginas da MediaMarkt e da Autosolar retornaram HTTP 403 e não puderam ser lidas. Os preços mudam; os da OCU são de abril de 2025.
+- México: sem permissão de geração abaixo de 0,7 MW
+- **A Ley del Sector Eléctrico do México isenta usinas abaixo de 0,7 MW de permissão de geração, mas a PromptQuorum não encontrou nenhum texto mexicano sobre kits plug-in, e um acordo da CNE ainda exige um contrato de interconexão para a geração distribuída.** A [lei, publicada no DOF em 18 de março d
+- Um [acordo da CNE assinado em 2 de março de 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) diz que as usinas de geração distribuída abaixo de 0,7 MW não assinam o contrato-modelo dele, mas um contrato de interconexão conforme as regras de geração distribuída (art. Quinto). A PromptQ
+- Informação geral, não é aconselhamento jurídico. As regras mudam e os detalhes locais variam; confirme com a autoridade competente, a distribuidora ou um profissional qualificado antes de comprar ou conectar um sistema.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, texto consolidado)
+- Arts. 3, 4, 7, 8, 19, 20 e a alteração da ITC-BT-40; última atualização publicada em 27 nov 2026, lido em 23 dez 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Publicado em 27 nov 2026; autoconsumo coletivo, excedentes compartilhados, armazenamento distribuído; lido em 23 dez 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- Comunicado de imprensa do MITECO sobre o decreto de autoconsumo
+- Datado de 24 nov 2026; lido em 23 dez 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; última atualização em 3 out 2026, lida em 23 dez 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Publicado em 7 abr 2025; resultados só para associados; lido em 23 dez 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Publicado em 26 out 2026; lido em 23 dez 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Publicado em 19 maio 2026; lido em 23 dez 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Publicado em 9 set 2026; lido em 23 dez 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Atualizado em 7 set 2026; cita especialistas jurídicos não nomeados; lido em 23 dez 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Preço do kit, lido em 23 dez 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Preço e estoque, lidos em 23 dez 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 mar 2025)
+- Arts. 19, 25 e 30; lida em 23 dez 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Acordo assinado em 2 mar 2026, art. Quinto; lido em 23 dez 2026
+- A energia solar de varanda plug-in é legal na Espanha?
+- O texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime específico para kits plug-in. Ele trata do autoconsumo sem excedentes: um dispositivo antivertido (art. 4.1.a) e a isenção de permissões de acesso e conexão (art. 7.1.b.i). Se um kit precisa de certificado de instalador
+- De onde vem o número de 800 W na Espanha?
+- No RD 244/2019 ele aparece como 800 VA, na alteração da ITC-BT-40: geradores sem excedentes acima de 800 VA se conectam por um circuito dedicado com dispositivo diferencial tipo A. É uma regra de conexão, não uma isenção de trâmites declarada. A [Selectra](https://selectra.es/energia/noticias/placas
+- O que significa «injeção zero» (autoconsumo sem excedentes) na lei espanhola?
+- O texto do BOE chama de autoconsumo sem excedentes: um mecanismo antivertido deve impedir que qualquer energia seja injetada na rede (art. 3.k e 4.1.a). A geração dessa modalidade é isenta de permissões de acesso e conexão (art. 7.1.b.i).
+- Um kit plug-in precisa de certificado de instalador ou de registro na Espanha?
+- O texto do BOE não diz. O art. 20.1 manda as comunidades autônomas registrarem instalações abaixo de 100 kW a partir de informações do REBT, e a alteração da ITC-BT-40 obriga o fabricante, o importador ou o vendedor a entregar os documentos de conformidade quando um kit sem excedentes se conecta sem
+- Preciso avisar minha distribuidora de eletricidade?
+- O art. 8.1 exige que consumidores que adotam uma modalidade de autoconsumo a comuniquem à distribuidora, diretamente ou por meio da comercializadora (texto do BOE, lido em 23 de dezembro de 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) e [WWWhat\'s n
+- Preciso da aprovação do meu condomínio na Espanha?
+- O art. 17.1 da Ley de Propiedad Horizontal permite adotar sistemas de energia renovável por decisão de um terço dos proprietários que representem um terço das cotas e proíbe cobrar o custo de quem não votou a favor. Ele não diz se um kit de varanda precisa de votação. A [Xataka Home](https://www.xat
+- As regras mudam nas Ilhas Baleares e nas Canárias?
+- O RD 244/2019 é nacional. O art. 20.1 atribui às comunidades autônomas, incluindo as Ilhas Baleares (Maiorca) e as Canárias, o registro das instalações. A PromptQuorum não leu procedimentos regionais, então confira o da sua comunidade.
+- O México permite energia solar de varanda e o que dizer de outros países latino-americanos?
+- A PromptQuorum não encontrou nenhum texto mexicano sobre kits plug-in. Usinas abaixo de 0,7 MW não precisam de permissão de geração (Ley del Sector Eléctrico, arts. 19 e 25), mas assinam um contrato de interconexão (acordo da CNE de 2 de março de 2026). Outros países latino-americanos não foram pesq
+- Há subsídios para kits de varanda na Espanha?
+- A PromptQuorum não leu nenhum programa oficial que nomeie kits plug-in. O [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (atualizado em 7 de setembro de 2026) lista reduções de imposto de renda, de imposto predial e de imposto de obras e diz
+- Quanto custa um kit de varanda na Espanha?
+- Páginas de lojas lidas em 23 de dezembro de 2026 listam um kit de 400 W com dois painéis a € 899 ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) e um kit com microinversor de 800 W a € 1.100, marcado esgotado ([Repsol](https://www.repsol.es/tienda/product
+- A Espanha não tem regime plug-in no RD 244/2019, mas o texto do BOE fixa antivertido, 800 VA e documentação do kit. México: sem permissão abaixo de 0,7 MW.
+- Energia solar de varanda Espanha
+- Ley del Sector Eléctrico México
+- Autoconsumo sem excedentes
+- الطاقة الشمسية للشرفة: إسبانيا وأمريكا اللاتينية
+- لا يوجد في إسبانيا نظام مخصص للطاقة الشمسية للشرفة القابلة للتوصيل المباشر: فنص BOE للمرسوم الملكي 244/2019 (قُرئ في 23 ديسمبر 2026) يضع شروطًا للاستهلاك الذاتي دون تصدير للشبكة، وهي جهاز منع التدفق العكسي (antivertido) وحد توصيل قدره 800 VA ووثائق يقدمها البائع، لكنه لا يستخدم كلمتي شرفة أو توصيل م
+- RD 244/2019 بلا نظام للتوصيل المباشر، لكن نص BOE يحدد منع التدفق العكسي و800 VA ووثائق الطقم. المكسيك: لا ترخيص دون 0.7 MW. ليست استشارة قانونية.
+- استهلاك ذاتي دون تصدير 800 VA
+- **لا يوجد في إسبانيا نظام مخصص للتوصيل المباشر، لكن نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) يشترط جهاز منع التدفق العكسي للاستهلاك الذاتي دون تصدير، ويجعل 800 VA حد التوصيل دون دائرة مخصصة. وفي المكسيك لا تحتاج المحطات دون 0.7 MW إلى ترخيص توليد.**
+- نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن قاعدة مخصصة للتوصيل المباشر، لكنه ينظم الاستهلاك الذاتي دون تصدير: جهاز منع التدفق العكسي إلزامي، والتوليد معفى من تراخيص النفاذ والربط، ويلزم دائرة مخصصة فوق 800 VA. ولا يذكر النص هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل. هذه ليست استشارة ق
+- المرسوم 244/2019، المادة 4.1.a: الاستهلاك الذاتي دون تصدير يتطلب جهاز منع التدفق العكسي
+- المادة 7.1.b.i: التوليد دون تصدير معفى من تراخيص النفاذ والربط
+- تعديل ITC-BT-40: فوق 800 VA تلزم دائرة مخصصة مع قاطع تسرب من النوع A
+- لا يستخدم النص كلمتي شرفة أو توصيل مباشر ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب
+- المكسيك: المحطات دون 0.7 MW لا تحتاج إلى ترخيص توليد (المادتان 19 و25) لكنها توقّع عقد ربط بالشبكة
+- ما يقوله نص BOE للمرسوم 244/2019
+- أسعار الأطقم المعروضة في إسبانيا
+- المكسيك: لا ترخيص دون 0.7 MW
+- إسبانيا: نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر ولا يستخدم كلمتي شرفة أو توصيل مباشر.
+- الاستهلاك الذاتي دون تصدير يتطلب جهاز منع التدفق العكسي (المادة 4.1.a)، وتوليده معفى من تراخيص النفاذ والربط (المادة 7.1.b.i).
+- في ITC-BT-40 المعدلة، تُوصَل المولدات دون تصدير التي تتجاوز 800 VA عبر دائرة مخصصة مع قاطع تسرب من النوع A؛ أما مولد المسكن دون دائرة مخصصة فيجب ألا يتجاوز تسرب التيار الأرضي فيه 10 mA.
+- لا يذكر النص هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل؛ وتسجّل المناطق ذات الحكم الذاتي المنشآت دون 100 kW استنادًا إلى معلومات لائحة الجهد المنخفض (REBT) (المادة 20.1).
+- المصادر الثانوية ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) و[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/) و[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-s
+- المكسيك: المحطات دون 0.7 MW لا تحتاج إلى ترخيص توليد (المادتان 19 و25) لكنها توقّع عقد ربط وفق قواعد التوليد الموزع. ليست استشارة قانونية.
+- ما يقوله نص BOE للمرسوم 244/2019 عن الأطقم الصغيرة دون تصدير
+- **نص BOE للمرسوم 244/2019 لا يتضمن نظامًا للتوصيل المباشر، لكنه يضع شروطًا للاستهلاك الذاتي دون تصدير تشمل الأطقم الصغيرة: جهاز منع التدفق العكسي، وعدم الحاجة إلى ترخيص نفاذ أو ربط، ودائرة مخصصة فوق 800 VA.** قرأت PromptQuorum النص الموحد في 23 ديسمبر 2026 على [boe.es](https://www.boe.es/buscar/act.
+- يجب تركيب آلية منع التدفق العكسي
+- يبلغ المستهلك مباشرة أو عبر شركة التزويد
+- دائرة مخصصة وقاطع تسرب من النوع A
+- مولد مسكن دون دائرة مخصصة
+- تسرب 10 mA أو أقل إلا بمحول عزل
+- الحالة نفسها: وثائق المطابقة
+- يسلّمها المصنّع أو المستورد أو البائع
+- السجل (دون 100 kW، جهد منخفض)
+- تسجّلها المناطق ذاتية الحكم تلقائيًا
+- ملخص لنص BOE الموحد المقروء في 23 ديسمبر 2026. DF 2ª = الحكم الختامي الثاني. ليست استشارة قانونية.
+- ما لا يحدده النص وأين تختلف المصادر
+- **لا يستخدم نص BOE كلمتي شرفة أو توصيل مباشر، ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل.** تكلّف المادة 20.1 المناطق ذاتية الحكم بتسجيل المنشآت دون 100 kW استنادًا إلى المعلومات المرسلة وفق REBT؛ ولا يصف النص كيف يصل طقم مركّب ذاتيًا إلى هذا السجل. أما المرسوم الملكي 1063/2026 ([BOE بتاريخ 
+- تقرأ المصادر الثانوية، وكلها قُرئت في 23 ديسمبر 2026، القواعد نفسها بوصفها أبسط طريق للأطقم دون تصدير حتى 800 VA. تقول [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 أكتوبر 2026) و[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2
+- معلومات عامة وليست استشارة قانونية. تختلف القواعد بحسب المنطقة ذاتية الحكم؛ تأكد من الجهة المعنية بالطاقة في منطقتك أو شركة التوزيع أو مُركِّب معتمد قبل توصيل أي طقم.
+- موافقة اتحاد الملاك بموجب قانون الملكية الأفقية
+- **تتيح المادة 17.1 من [قانون الملكية الأفقية (Ley de Propiedad Horizontal)](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) لاتحاد الملاك اعتماد أنظمة طاقة متجددة مشتركة أو خاصة إذا وافق، بطلب من مالك، ثلث الملاك الذين يملكون ثلث الحصص، ولا يجوز تحميل التكلفة للملاك الذين لم يصوتوا لصالحها.**
+- أسعار الأطقم المعروضة في إسبانيا
+- **تعرض صفحات متاجر قُرئت في 23 ديسمبر 2026 طقم 400 W بلوحين بسعر 899 يورو وطقمًا بعاكس صغير 800 W بسعر 1,100 يورو؛ وعرضت [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) في أبريل 2025 طقمين من فئة 400 W بسعر 749 و809 يورو.** وتقدّر OCU جهاز منع ال
+- Solar360 400 W، لوحان (Movistar)
+- 899 يورو، دون باقة Movistar
+- صفحة Movistar، 23 ديسمبر 2026
+- Solar360 800 W، 4 ألواح 220 W (Repsol)
+- 1,100 يورو (كان 1,399)، مُعلَّم نفد
+- صفحة Repsol، 23 ديسمبر 2026
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360، لوحان (OCU)
+- اليورو، السوق الإسبانية، دون تحويل. أعادت صفحتا MediaMarkt وAutosolar الخطأ HTTP 403 ولم يمكن قراءتهما. الأسعار تتغير؛ وأسعار OCU من أبريل 2025.
+- المكسيك: لا ترخيص توليد دون 0.7 MW
+- **يعفي قانون قطاع الكهرباء في المكسيك (Ley del Sector Eléctrico) المحطات دون 0.7 MW من ترخيص التوليد، لكن PromptQuorum لم تجد نصًا مكسيكيًا عن أطقم التوصيل المباشر، ولا يزال اتفاق CNE يشترط عقد ربط للتوليد الموزع.** يقول [القانون المنشور في DOF بتاريخ 18 مارس 2025](https://www.ordenjuridico.gob.mx/D
+- ويقول [اتفاق CNE الموقع في 2 مارس 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) إن محطات التوليد الموزع دون 0.7 MW لا توقّع عقده النموذجي، بل عقد ربط وفق قواعد التوليد الموزع (المادة Quinto). لم تتمكن PromptQuorum من قراءة صفحات الإجراءات الخاصة بـ CFE في 23 ديسمبر 2026 (خطأ في الش
+- معلومات عامة وليست استشارة قانونية. القواعد تتغير والتفاصيل المحلية تختلف؛ تأكد من الجهة المختصة أو مشغّل الشبكة أو مختص مؤهل قبل شراء أي نظام أو توصيله.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE، النص الموحد)
+- المواد 3 و4 و7 و8 و19 و20 وتعديل ITC-BT-40؛ آخر تحديث نُشر في 27 نوفمبر 2026، قُرئ في 23 ديسمبر 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- نُشر في 27 نوفمبر 2026؛ الاستهلاك الذاتي الجماعي والفائض المشترك والتخزين الموزع؛ قُرئ في 23 ديسمبر 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- بيان MITECO الصحفي عن مرسوم الاستهلاك الذاتي
+- بتاريخ 24 نوفمبر 2026؛ قُرئ في 23 ديسمبر 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- المادة 17.1؛ آخر تحديث في 3 أكتوبر 2026، قُرئ في 23 ديسمبر 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- نُشر في 7 أبريل 2025؛ نتائج الاختبار للأعضاء فقط؛ قُرئ في 23 ديسمبر 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- نُشر في 26 أكتوبر 2026؛ قُرئ في 23 ديسمبر 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- نُشر في 19 مايو 2026؛ قُرئ في 23 ديسمبر 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- نُشر في 9 سبتمبر 2026؛ قُرئ في 23 ديسمبر 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- حُدّث في 7 سبتمبر 2026؛ يستشهد بخبراء قانونيين غير مسمّين؛ قُرئ في 23 ديسمبر 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- سعر الطقم، قُرئ في 23 ديسمبر 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- السعر وحالة المخزون، قُرئا في 23 ديسمبر 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF، 18 مارس 2025)
+- المواد 19 و25 و30؛ قُرئ في 23 ديسمبر 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- اتفاق موقع في 2 مارس 2026، المادة Quinto؛ قُرئ في 23 ديسمبر 2026
+- هل الطاقة الشمسية القابلة للتوصيل المباشر للشرفة قانونية في إسبانيا؟
+- نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر. وهو ينظم الاستهلاك الذاتي دون تصدير: جهاز منع التدفق العكسي (المادة 4.1.a) والإعفاء من تراخيص النفاذ والربط (المادة 7.1.b.i). ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل، فاسأل منطقتك ذات الحكم الذاتي. لي
+- من أين يأتي رقم 800 W في إسبانيا؟
+- في RD 244/2019 يظهر بوصفه 800 VA في تعديل ITC-BT-40: المولدات دون تصدير التي تتجاوز 800 VA تُوصَل عبر دائرة مخصصة مع قاطع تسرب من النوع A. وهذه قاعدة توصيل وليست إعفاءً معلنًا من الإجراءات. وتذكر [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) أن الحد يسري عل
+- ماذا يعني «التصدير الصفري» (vertido cero) في القانون الإسباني؟
+- يسميه نص BOE autoconsumo sin excedentes (الاستهلاك الذاتي دون فائض): يجب أن تمنع آلية (mecanismo antivertido) تدفق أي طاقة إلى الشبكة (المادة 3.k و4.1.a). والتوليد بهذا النمط معفى من تراخيص النفاذ والربط (المادة 7.1.b.i).
+- هل يحتاج طقم التوصيل المباشر إلى شهادة مُركِّب أو تسجيل في إسبانيا؟
+- لا يذكر نص BOE ذلك. فالمادة 20.1 تكلّف المناطق ذاتية الحكم بتسجيل المنشآت دون 100 kW استنادًا إلى معلومات REBT، وتُلزم تعديلات ITC-BT-40 المصنّع أو المستورد أو البائع بتسليم وثائق المطابقة عندما يُوصَل طقم دون تصدير بلا دائرة مخصصة. وتقول [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovolt
+- هل يجب أن أبلغ شركة توزيع الكهرباء؟
+- تشترط المادة 8.1 على المستهلكين الذين يعتمدون نمط استهلاك ذاتي إبلاغ شركة التوزيع، مباشرة أو عبر شركة التزويد (نص BOE، قُرئ في 23 ديسمبر 2026). وتقول [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) و[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-sol
+- هل أحتاج إلى موافقة اتحاد الملاك في إسبانيا؟
+- تتيح المادة 17.1 من قانون الملكية الأفقية اعتماد أنظمة الطاقة المتجددة بموافقة ثلث الملاك الذين يملكون ثلث الحصص، وتمنع تحميل التكلفة لمن لم يؤيد. ولا تذكر هل يحتاج طقم شرفة واحد إلى تصويت. وتقول [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon
+- هل تختلف القواعد في جزر البليار وجزر الكناري؟
+- RD 244/2019 مرسوم وطني. وتكلّف المادة 20.1 المناطق ذاتية الحكم، ومنها جزر البليار (مايوركا) وجزر الكناري، بتسجيل المنشآت. ولم تقرأ PromptQuorum الإجراءات الإقليمية، فراجع إجراء منطقتك.
+- هل تسمح المكسيك بالطاقة الشمسية للشرفة، وماذا عن دول أمريكا اللاتينية الأخرى؟
+- لم تجد PromptQuorum نصًا مكسيكيًا عن أطقم التوصيل المباشر. المحطات دون 0.7 MW لا تحتاج إلى ترخيص توليد (Ley del Sector Eléctrico، المادتان 19 و25) لكنها توقّع عقد ربط (اتفاق CNE في 2 مارس 2026). ولم تُبحث دول أمريكا اللاتينية الأخرى؛ فلا تفترض أن قواعد المكسيك تسري فيها.
+- هل توجد إعانات لأطقم الشرفة في إسبانيا؟
+- لم تقرأ PromptQuorum أي برنامج رسمي يسمّي أطقم التوصيل المباشر. وتذكر [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (حُدّثت في 7 سبتمبر 2026) تخفيضات في ضريبة الدخل وضريبة العقار وضريبة الإنشاء، وتقول إن دعوة IDAE الخاصة بجزر البليار أُغلقت
+- كم يكلف طقم الشرفة في إسبانيا؟
+- تعرض صفحات متاجر قُرئت في 23 ديسمبر 2026 طقم 400 W بلوحين بسعر 899 يورو ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) وطقمًا بعاكس صغير 800 W بسعر 1,100 يورو مُعلَّمًا بأنه نفد ([Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-p
+- RD 244/2019 بلا نظام للتوصيل المباشر، لكن نص BOE يحدد منع التدفق العكسي و800 VA ووثائق الطقم. المكسيك: لا ترخيص دون 0.7 MW. ليست استشارة قانونية.
+- الطاقة الشمسية للشرفة إسبانيا
+- قانون قطاع الكهرباء المكسيك
+- الاستهلاك الذاتي دون تصدير
+- スペインにはプラグイン式バルコニーソーラー専用の制度はありません。王令244/2019のBOE条文（2026年12月23日に読み取った）は、余剰を系統に流さない自家消費について、逆潮流防止装置、専用回路なしで接続できる800 VAの上限、販売者が渡す書類といった条件を定めていますが、「バルコニー」や「プラグイン」という語は使っていません。ラテンアメリカはメキシコを通じて扱います。0.7 MW未満の発電設備は発電許可が不要ですが、系統連系契約を結びます。一般的な情報であり、法的助言ではありません。
+- スペインの王令244/2019にプラグイン制度はなく、BOE条文は逆潮流防止・800 VA・キット書類を定める。メキシコは0.7 MW未満で許可不要。法的助言ではありません。
+- **スペインにプラグイン専用の制度はありませんが、王令244/2019のBOE条文（2026年12月23日に読み取った）は、余剰を流さない自家消費に逆潮流防止装置を求め、専用回路なしで接続できる上限を800 VAとしています。メキシコでは0.7 MW未満の設備に発電許可は不要です。**
+- 王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の規定はありませんが、余剰を流さない自家消費は定めています。逆潮流防止装置が必須で、発電は系統アクセス・接続の許可が免除され、800 VAを超える場合は専用回路が必要です。キットに設置業者の証明書や登録が必要かどうかは条文に書かれていません。法的助言ではありません。自治州にご確認ください。
+- 王令244/2019第4条1項a：余剰を流さない自家消費には逆潮流防止装置が必要
+- 第7条1項b-i：余剰を流さない発電は、アクセス・接続の許可が免除される
+- ITC-BT-40の改正：800 VAを超える場合、タイプA漏電遮断器付きの専用回路が必要
+- 条文に「バルコニー」「プラグイン」の語はなく、キットに設置業者の証明書が要るかも書かれていない
+- メキシコ：0.7 MW未満の設備は発電許可が不要（第19条・第25条）だが、系統連系契約を結ぶ
+- スペイン：王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はなく、「バルコニー」「プラグイン」の語も使われていません。
+- 余剰を流さない自家消費には逆潮流防止装置が必要で（第4条1項a）、その発電はアクセス・接続の許可が免除されます（第7条1項b-i）。
+- 改正ITC-BT-40では、余剰を流さない800 VA超の発電機はタイプA漏電遮断器付きの専用回路で接続します。専用回路のない住戸の発電機は、対地漏れ電流が10 mA以下でなければなりません。
+- キットに設置業者の証明書や登録が必要かどうかは条文にありません。自治州は、低圧電気規則（REBT）の情報から100 kW未満の設備を登録します（第20条1項）。
+- 二次情報源（[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)、[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)、[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-
+- メキシコ：0.7 MW未満の設備は発電許可が不要（第19条・第25条）ですが、分散型発電の規則に基づく系統連系契約を結びます。法的助言ではありません。
+- 王令244/2019のBOE条文が余剰なしの小型キットについて定めていること
+- **王令244/2019のBOE条文にプラグイン制度はありませんが、小型キットにも当てはまる余剰なし自家消費の条件を定めています。逆潮流防止装置、アクセス・接続許可の免除、800 VAを超える場合の専用回路です。** PromptQuorumは2026年12月23日に[boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089)で統合版を読み取りました。最終更新は2026年11月27日に公布されたものです。BOEは、統合版は情報提供用で法的効力がないと明記しているため、公式の版をご確認ください。
+- 2026年12月23日に読み取ったBOE統合版の要約です。最終規定2は第2最終規定を指します。法的助言ではありません。
+- **BOE条文には「バルコニー」「プラグイン」の語はなく、キットに設置業者の証明書や登録が必要かどうかも書かれていません。** 第20条1項は、REBTに基づいて送られる情報から、自治州が100 kW未満の設備を登録すると定めていますが、自己設置のキットがこの登録にどう反映されるかは記述がありません。王令1063/2026（[2026年11月27日のBOE](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925)、11月28日施行）と[2026年11月24日のMITECOのプレスリリース](https://www.miteco.gob.es
+- 二次情報源（いずれも2026年12月23日に読み取った）は、同じ規則を、800 VA以下の余剰なしキットの最も簡単な道筋と読んでいます。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)（2026年10月26日）と[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)（2026年5月19日）は、一般
+- 一般的な情報であり、法的助言ではありません。規則は自治州によって異なります。キットを接続する前に、地域のエネルギー当局、配電事業者、または認定設置業者に確認してください。
+- **[区分所有法（Ley de Propiedad Horizontal）](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)第17条1項は、所有者の請求により、所有者の3分の1で持分の3分の1を有する者が同意すれば、共用または専用の再生可能エネルギー設備を採用できると定めています。賛成しなかった所有者に費用を負担させることはできません。** PromptQuorumは2026年12月23日に統合版（最終更新2026年10月3日）を読み取りました。バルコニー用キット1台に決議が必要かどうかは条文にありません。[Xataka Home]
+- **2026年12月23日に読み取った小売サイトでは、400 Wの2枚パネルキットが899ユーロ、800 Wマイクロインバーター付きキットが1,100ユーロと掲載されていました。[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)は2025年4月に400 W級の2つのキットを749ユーロと809ユーロで掲載しました。** OCUは逆潮流防止装置を100〜300ユーロと見積もっています。[Movistar](https://www.movistar
+- Solar360 400 W、パネル2枚（Movistar）
+- Solar360 800 W、220 Wパネル4枚（Repsol）
+- 1,100ユーロ（旧1,399ユーロ）、売り切れ表示
+- SolarLab Balcón 400W（OCU）
+- Tienda Solar 360、パネル2枚（OCU）
+- ユーロ、スペイン市場、換算なし。MediaMarktとAutosolarのページはHTTP 403を返し、読み取れませんでした。価格は変動します。OCUの価格は2025年4月のものです。
+- **メキシコの電力部門法は0.7 MW未満の設備を発電許可から免除していますが、PromptQuorumはプラグイン式キットに関するメキシコの条文を見つけられず、CNEの合意文書は分散型発電にも系統連系契約を求めています。** [2025年3月18日にDOFで公布された法律](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html)は、0.7 MW未満の設備を発電に許可が要らない「Generadoras Exentas」とし（第19条）、分散型発電を配電回路に連系する0.7 MW未満の設備と定義しています（第
+- [2026年3月2日に署名されたCNEの合意文書](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317)は、0.7 MW未満の分散型発電設備はそのモデル契約には署名せず、分散型発電の規則に基づく系統連系契約を結ぶとしています（第5条）。PromptQuorumは2026年12月23日にCFE自身の手続きページを読み取れなかった（証明書エラー）ため、CFEが設置業者や書類に求める要件は記載していません。ほかのラテンアメリカ諸国は調べていません。
+- 一般的な情報であり、法的助言ではありません。規則は変わり、地域ごとの詳細は異なります。システムを購入・接続する前に、所管当局、系統事業者、または有資格の専門家に確認してください。
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019（BOE、統合版）
+- 第3・4・7・8・19・20条とITC-BT-40の改正。最終更新は2026年11月27日公布、2026年12月23日に読み取った
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026（BOE）
+- 2026年11月27日公布。集合的自家消費、共有される余剰、分散型蓄電。2026年12月23日に読み取った
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- 自家消費に関する王令についてのMITECOのプレスリリース
+- 2026年11月24日付。2026年12月23日に読み取った
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal（BOE）
+- 第17条1項。最終更新は2026年10月3日、2026年12月23日に読み取った
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU：Paneles solares para balcones
+- 2025年4月7日公開。テスト結果は会員限定。2026年12月23日に読み取った
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra：placas solares 2026, balcón, piso y permiso
+- 2026年10月26日公開。2026年12月23日に読み取った
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new：Balcón solar plug & play en España 2026
+- 2026年5月19日公開。2026年12月23日に読み取った
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home：paneles solares en el balcón
+- 2026年9月9日公開。2026年12月23日に読み取った
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com：Balcony solar system Spain
+- 2026年9月7日更新。名前のない法律専門家を引用。2026年12月23日に読み取った
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar：kit solar autoinstalable
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol：kit solar autoinstalable 800 W
+- 価格と在庫状況。2026年12月23日に読み取った
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico（DOF、2025年3月18日）
+- 第19・25・30条。2026年12月23日に読み取った
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE：modelo de contrato de interconexión（DOF）
+- 2026年3月2日署名の合意文書、第5条。2026年12月23日に読み取った
+- スペインでプラグイン式バルコニーソーラーは合法ですか？
+- 王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はありません。余剰を流さない自家消費として、逆潮流防止装置（第4条1項a）と、アクセス・接続許可の免除（第7条1項b-i）を定めています。キットに設置業者の証明書や登録が必要かどうかは書かれていないため、自治州にご確認ください。法的助言ではありません。
+- スペインの800 Wという数字はどこから来ていますか？
+- RD 244/2019では、ITC-BT-40の改正に800 VAとして出てきます。余剰を流さない800 VA超の発電機は、タイプA漏電遮断器付きの専用回路で接続します。これは接続の規則であり、手続きの免除を明示したものではありません。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)は、この上限はパネルではなくマイクロインバーターの定格に適用されると述べていますが、公的な情報源ではありません。
+- スペインの法律で「ゼロエクスポート（vertido cero）」とは何ですか？
+- BOE条文はautoconsumo sin excedentes（余剰のない自家消費）と呼び、系統へのエネルギー流出を防ぐ仕組み（mecanismo antivertido）の設置を求めています（第3条kと第4条1項a）。この方式の発電は、アクセス・接続の許可が免除されます（第7条1項b-i）。
+- スペインでプラグイン式キットに設置業者の証明書や登録は必要ですか？
+- BOE条文には書かれていません。第20条1項は、REBTの情報から自治州が100 kW未満の設備を登録すると定め、ITC-BT-40の改正は、余剰なしのキットを専用回路なしで接続する場合に、製造者・輸入者・販売者が適合書類を渡すよう定めています。[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)（2025年4月7日）は、原則として電気技師がBoletín Eléctricoを発行すべきだと述べています。お住まいの地域にご確認ください。
+- 第8条1項は、自家消費の方式を採用する消費者に、配電事業者へ直接または小売事業者を通じて通知することを求めています（BOE条文、2026年12月23日に読み取った）。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)と[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)は小型キットについても同じだ
+- 区分所有法第17条1項は、持分の3分の1を有する所有者の3分の1の合意で再生可能エネルギー設備を採用でき、賛成しなかった者に費用を負担させられないと定めています。バルコニー用キット1台に決議が必要かどうかは書かれていません。[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos)（2026年9月9日）は
+- バレアレス諸島やカナリア諸島では規則が異なりますか？
+- RD 244/2019は国の王令です。第20条1項は、バレアレス諸島（マヨルカ島）やカナリア諸島を含む自治州に設備の登録を割り当てています。PromptQuorumは各地域の手続きを読み取っていないため、お住まいの自治州の手続きをご確認ください。
+- メキシコではバルコニーソーラーは認められますか。ほかのラテンアメリカ諸国はどうですか？
+- PromptQuorumは、プラグイン式キットに関するメキシコの条文を見つけられませんでした。0.7 MW未満の設備は発電許可が不要ですが（電力部門法第19条・第25条）、系統連系契約を結びます（2026年3月2日のCNE合意文書）。ほかのラテンアメリカ諸国は調べていません。メキシコの規則が適用されると考えないでください。
+- スペインにバルコニーキット向けの補助金はありますか？
+- PromptQuorumは、プラグイン式キットを名指しする公的な制度を読み取っていません。[mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain)（2026年9月7日更新）は、所得税・不動産税・工事税の減免を挙げ、バレアレス向けIDAEの公募が2026年4月30日に締め切られたと述べていますが、PromptQuorumは根拠となるBOEやBOIBの文書を読んでいないため、未確認として扱ってください。
+- 2026年12月23日に読み取った小売サイトでは、400 Wの2枚パネルキットが899ユーロ（[Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)）、800 Wマイクロインバーター付きキットが1,100ユーロで売り切れ表示（[Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)）でした。[OCU](https://www
+- スペインの王令244/2019にプラグイン制度はなく、BOE条文は逆潮流防止・800 VA・キット書類を定める。メキシコは0.7 MW未満で許可不要。法的助言ではありません。
+- 西班牙没有专门针对即插即用阳台光伏的制度。第244/2019号皇家法令的BOE文本（2026年12月23日阅读）为不向电网馈电的自用发电规定了条件，即防逆流装置、无需专用回路即可接入的800 VA上限，以及卖方提供的文件，但文中没有出现“阳台”或“即插即用”字样。拉丁美洲在此以墨西哥为例：低于0.7 MW的电站无需发电许可，但需签订并网合同。以下为一般信息，不构成法律意见。
+- 西班牙RD 244/2019没有即插即用制度，但BOE文本规定了防逆流、800 VA和套件文件要求。墨西哥：低于0.7 MW无需许可。不构成法律意见。
+- **西班牙没有专门的即插即用制度，但第244/2019号皇家法令的BOE文本（2026年12月23日阅读）要求不馈电的自用发电配备防逆流装置，并把800 VA定为无需专用回路接入的上限。墨西哥低于0.7 MW的电站无需发电许可。**
+- 第244/2019号皇家法令的BOE文本（2026年12月23日阅读）没有专门的即插即用规定，但规范了不馈电的自用发电：必须配备防逆流装置，发电免于接入和并网许可，超过800 VA需要专用回路。文本没有说明套件是否需要安装商证书或登记。这不构成法律意见，请向所在自治区确认。
+- 第244/2019号法令第4条第1款a项：不馈电的自用发电需要防逆流装置
+- 第7条第1款b-i项：不馈电的发电免于接入和并网许可
+- ITC-BT-40修订：超过800 VA需带A型剩余电流保护器的专用回路
+- 文本没有出现“阳台”或“即插即用”字样，也没有说明套件是否需要安装商证书
+- 墨西哥：低于0.7 MW的电站无需发电许可（第19、25条），但需签订并网合同
+- 西班牙：第244/2019号法令的BOE文本（2026年12月23日阅读）没有专门的即插即用制度，也没有使用“阳台”或“即插即用”字样。
+- 不馈电的自用发电需要防逆流装置（第4条第1款a项），其发电免于接入和并网许可（第7条第1款b-i项）。
+- 在修订后的ITC-BT-40中，超过800 VA的不馈电发电机通过带A型剩余电流保护器的专用回路接入；住宅中没有专用回路的发电机，对地泄漏电流须不超过10 mA。
+- 文本没有说明套件是否需要安装商证书或登记；自治区根据低压电气规程（REBT）的信息登记100 kW以下的装置（第20条第1款）。
+- 二手来源（[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)、[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)、[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-c
+- 墨西哥：低于0.7 MW的电站无需发电许可（第19、25条），但需按分布式发电规则签订并网合同。不构成法律意见。
+- 第244/2019号法令BOE文本对小型不馈电套件的规定
+- **第244/2019号法令的BOE文本没有即插即用制度，但为不馈电的自用发电规定了适用于小型套件的条件：防逆流装置、无需接入或并网许可，以及超过800 VA时的专用回路。** PromptQuorum于2026年12月23日在[boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089)阅读了合并文本，其最近一次更新于2026年11月27日公布。BOE说明合并文本仅供参考，没有法律效力，请核对官方版本。
+- 2026年12月23日阅读的BOE合并文本摘要。最终条款2指第二项最终条款。不构成法律意见。
+- **BOE文本没有出现“阳台”或“即插即用”字样，也没有说明套件是否需要安装商证书或登记。** 第20条第1款规定自治区根据REBT提交的信息登记100 kW以下的装置，但自行安装的套件如何进入该登记，文中没有描述。第1063/2026号皇家法令（[2026年11月27日BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925)，11月28日起生效）和[MITECO于2026年11月24日发布的新闻稿](https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembr
+- 二手来源（均于2026年12月23日阅读）把同样的规则解读为800 VA以内不馈电套件的最简单途径。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)（2026年10月26日）和[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)（2026年5月19日）称一般需要通知配电公司；[Xataka Ho
+- 一般信息，不构成法律意见。规则因自治区而异；接入套件前，请向所在地区的能源主管部门、配电公司或授权安装商确认。
+- **[《横向分层法》（Ley de Propiedad Horizontal）](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)第17条第1款规定，经业主提出请求，持有三分之一份额的三分之一业主同意，业主委员会即可采用公用或专用的可再生能源系统，且不得向未投赞成票的业主分摊费用。** PromptQuorum于2026年12月23日阅读了合并文本（最近更新于2026年10月3日）。文本没有说明单个阳台套件是否需要表决。[Xataka Home](https://www.xatakahome.com/iluminacion-y-ene
+- **2026年12月23日阅读的零售商页面列出一款两块面板的400 W套件为899欧元，一款800 W微型逆变器套件为1,100欧元；[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)于2025年4月列出两款400 W级套件，价格为749欧元和809欧元。** OCU估计防逆流装置为100至300欧元；[Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-sola
+- Solar360 400 W，2块面板（Movistar）
+- Solar360 800 W，4块220 W面板（Repsol）
+- SolarLab Balcón 400W（OCU）
+- Tienda Solar 360，2块面板（OCU）
+- 欧元，西班牙市场，未换算。MediaMarkt和Autosolar页面返回HTTP 403，无法阅读。价格会变动；OCU价格为2025年4月的数据。
+- **墨西哥《电力行业法》免除低于0.7 MW电站的发电许可，但PromptQuorum没有找到墨西哥关于即插即用套件的文本，且CNE的一项协议仍要求分布式发电签订并网合同。** [2025年3月18日在DOF公布的法律](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html)规定，低于0.7 MW的电站属于无需许可即可发电的“Generadoras Exentas”（第19条），并把分布式发电定义为接入配电回路的低于0.7 MW的电站（第25条）。自用许可从0.7 MW起，0.7至20 MW有简化程序（第3
+- [2026年3月2日签署的CNE协议](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317)称，低于0.7 MW的分布式发电电站不签署其示范合同，而是按分布式发电规则签订并网合同（第五条）。PromptQuorum于2026年12月23日无法阅读CFE自己的程序页面（证书错误），因此不说明CFE对安装商或文件的要求。其他拉丁美洲国家未做调查。
+- 一般信息，不构成法律意见。规则会变化，各地细节不同；购买或接入系统前，请向主管部门、电网运营商或合格专业人员确认。
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019（BOE，合并文本）
+- 第3、4、7、8、19、20条及ITC-BT-40修订；最近更新于2026年11月27日公布，2026年12月23日阅读
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026（BOE）
+- 2026年11月27日公布；集体自用、共享余电、分布式储能；2026年12月23日阅读
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- 日期为2026年11月24日；2026年12月23日阅读
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal（BOE）
+- 第17条第1款；最近更新于2026年10月3日，2026年12月23日阅读
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU：Paneles solares para balcones
+- 2025年4月7日发布；测试结果仅限会员；2026年12月23日阅读
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra：placas solares 2026, balcón, piso y permiso
+- 2026年10月26日发布；2026年12月23日阅读
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new：Balcón solar plug & play en España 2026
+- 2026年5月19日发布；2026年12月23日阅读
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home：paneles solares en el balcón
+- 2026年9月9日发布；2026年12月23日阅读
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com：Balcony solar system Spain
+- 2026年9月7日更新；援引未具名的法律专家；2026年12月23日阅读
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar：kit solar autoinstalable
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol：kit solar autoinstalable 800 W
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico（DOF，2025年3月18日）
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE：modelo de contrato de interconexión（DOF）
+- 2026年3月2日签署的协议，第五条；2026年12月23日阅读
+- 第244/2019号法令的BOE文本（2026年12月23日阅读）没有专门的即插即用制度。它规范了不馈电的自用发电：防逆流装置（第4条第1款a项）以及免于接入和并网许可（第7条第1款b-i项）。套件是否需要安装商证书或登记，文本没有说明，请向所在自治区确认。不构成法律意见。
+- 在RD 244/2019中，它以800 VA的形式出现在ITC-BT-40的修订里：超过800 VA的不馈电发电机通过带A型剩余电流保护器的专用回路接入。这是接入规则，并非明示的手续豁免。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)称该上限适用于微型逆变器的额定值，而非面板；Selectra不是官方来源。
+- 西班牙法律中的“零馈电”（vertido cero）是什么意思？
+- BOE文本称之为autoconsumo sin excedentes（无余电自用），要求用防逆流机制（mecanismo antivertido）防止任何能量送入电网（第3条k项和第4条第1款a项）。这种方式的发电免于接入和并网许可（第7条第1款b-i项）。
+- BOE文本没有说明。第20条第1款规定自治区根据REBT信息登记100 kW以下的装置，ITC-BT-40修订则规定，不馈电套件在没有专用回路的情况下接入时，由制造商、进口商或卖方交付合格文件。[OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)（2025年4月7日）称原则上电工应出具Boletín Eléctrico。请向所在地区确认。
+- 第8条第1款要求采用自用方式的用户直接或通过售电公司通知配电公司（BOE文本，2026年12月23日阅读）。[Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)和[WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)称小型套件同样如此；第8条第1款本身没有提到套件。
+- 《横向分层法》第17条第1款允许经持有三分之一份额的三分之一业主同意采用可再生能源系统，并禁止向未赞成者分摊费用。它没有说明单个阳台套件是否需要表决。[Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos)（2026年9月9日）称栏杆外侧和外墙通常属于共有部分；请查看您的章程。
+- RD 244/2019是全国性法令。第20条第1款把装置登记交给包括巴利阿里群岛（马略卡岛）和加那利群岛在内的自治区。PromptQuorum没有阅读各地区的程序，请查看您所在自治区的程序。
+- PromptQuorum没有找到墨西哥关于即插即用套件的文本。低于0.7 MW的电站无需发电许可（《电力行业法》第19、25条），但需签订并网合同（2026年3月2日的CNE协议）。其他拉丁美洲国家未做调查，请勿假定墨西哥的规则适用于那里。
+- PromptQuorum没有阅读到点名即插即用套件的官方计划。[mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain)（2026年9月7日更新）列出所得税、房产税和施工税减免，并称IDAE针对巴利阿里的征集已于2026年4月30日截止；PromptQuorum没有阅读其依据的BOE或BOIB文本，请视为未经核实。
+- 2026年12月23日阅读的零售商页面列出一款两块面板的400 W套件为899欧元（[Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)），一款800 W微型逆变器套件为1,100欧元并标注售罄（[Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)）。[OCU](https://www.ocu.org/vivienda
+- 西班牙RD 244/2019没有即插即用制度，但BOE文本规定了防逆流、800 VA和套件文件要求。墨西哥：低于0.7 MW无需许可。不构成法律意见。
+- Solaire de balcon légal : Espagne et Amérique latine
+- L\'Espagne n\'a pas de régime propre au solaire de balcon branchable : le texte du BOE du décret royal 244/2019 (lu le 23 décembre 2026) fixe des conditions pour l\'autoconsommation sans injection (un dispositif antivertido, une limite de raccordement de 800 VA et les documents remis par le vendeur)
+- L\'Espagne n\'a pas de régime plug-in dans le RD 244/2019, mais son texte BOE fixe antivertido, 800 VA et documents. Mexique : pas de permis sous 0,7 MW.
+- solaire de balcon Espagne légal
+- panneaux solaires plug-in Espagne
+- autoconsommation sans injection 800 VA
+- solaire de balcon Mexique
+- **L\'Espagne n\'a pas de régime propre aux kits plug-in, mais le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) exige un dispositif antivertido sans injection et fixe 800 VA comme limite sans circuit dédié. Mexique : sous 0,7 MW, aucun permis de production.**
+- Le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de règle propre aux kits plug-in, mais il encadre l\'autoconsommation sans injection : un dispositif antivertido est exigé, la production est exemptée de permis d\'accès et de connexion, et au-delà de 800 VA un circuit dédié est nécess
+- RD 244/2019, art. 4.1.a : l\'autoconsommation sans injection exige un dispositif antivertido
+- Art. 7.1.b.i : la production sans injection est exemptée de permis d\'accès et de connexion
+- Modification de l\'ITC-BT-40 : au-delà de 800 VA, circuit dédié avec dispositif différentiel de type A
+- Le texte n\'emploie ni le mot balcon ni plug-in et ne dit pas si un kit nécessite un certificat d\'installateur
+- Mexique : les centrales de moins de 0,7 MW n\'ont pas besoin de permis de production (art. 19 et 25) mais signent un contrat d\'interconnexion
+- Ce que dit le texte du BOE du RD 244/2019
+- Ce que le texte ne dit pas
+- Prix de kits listés en Espagne
+- Mexique : pas de permis sous 0,7 MW
+- Espagne : le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime plug-in propre et n\'emploie ni le mot balcon ni plug-in.
+- L\'autoconsommation sans injection exige un dispositif antivertido (art. 4.1.a) et sa production est exemptée de permis d\'accès et de connexion (art. 7.1.b.i).
+- Dans l\'ITC-BT-40 modifiée, les générateurs sans injection de plus de 800 VA se raccordent par un circuit dédié avec un différentiel de type A ; un générateur de logement sans circuit dédié doit avoir un courant de fuite à la terre de 10 mA ou moins.
+- Le texte ne dit pas si un kit nécessite un certificat d\'installateur ou une inscription au registre ; les communautés autonomes enregistrent les installations de moins de 100 kW à partir des informations du règlement basse tension (REBT) (art. 20.1).
+- Les sources secondaires ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-pa
+- Mexique : les centrales de moins de 0,7 MW n\'ont pas besoin de permis de production (art. 19 et 25) mais signent un contrat d\'interconnexion selon les règles de production distribuée. Pas un avis juridique.
+- Ce que dit le texte du BOE du RD 244/2019 sur les petits kits sans injection
+- **Le texte du BOE du RD 244/2019 n\'a pas de régime plug-in, mais il fixe des conditions pour l\'autoconsommation sans injection qui concernent les petits kits : un dispositif antivertido, aucun permis d\'accès ou de connexion et un circuit dédié au-delà de 800 VA.** PromptQuorum a lu le texte conso
+- Un mécanisme antivertido doit être installé
+- Permis d\'accès et de connexion
+- La production sans injection est exemptée
+- Le consommateur le signale, direct ou via le fournisseur
+- Sans injection au-delà de 800 VA
+- Circuit dédié, différentiel de type A
+- Générateur de logement sans circuit dédié
+- Fuite de 10 mA ou moins, sauf transfo d\'isolement
+- Même cas : documents de conformité
+- Fabricant, importateur ou vendeur les remet
+- Registre (moins de 100 kW, basse tension)
+- Les communautés autonomes l\'inscrivent d\'office
+- Résumé du texte consolidé du BOE lu le 23 décembre 2026. DF 2ª = deuxième disposition finale. Pas un avis juridique.
+- Ce que le texte ne dit pas et où les sources divergent
+- **Le texte du BOE n\'emploie ni le mot balcon ni plug-in et ne dit pas si un kit nécessite un certificat d\'installateur ou une inscription au registre.** L\'art. 20.1 charge les communautés autonomes d\'enregistrer les installations de moins de 100 kW à partir des informations transmises selon le R
+- Les sources secondaires, toutes lues le 23 décembre 2026, lisent ces mêmes règles comme la voie la plus simple pour les kits sans injection jusqu\'à 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26 octobre 2026) et [WWWhat\'s new](https://wwwhatsne
+- Information générale, pas un avis juridique. Les règles varient selon la communauté autonome ; confirmez auprès de l\'autorité de l\'énergie de votre région, de votre distributeur ou d\'un installateur agréé avant de raccorder un kit.
+- Accord de la copropriété selon la Ley de Propiedad Horizontal
+- **L\'art. 17.1 de la [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) permet à une copropriété d\'adopter des systèmes d\'énergie renouvelable communs ou privatifs lorsque, à la demande d\'un copropriétaire, un tiers des copropriétaires représentant un tiers des q
+- Prix de kits listés en Espagne
+- **Des pages de revendeurs lues le 23 décembre 2026 listent un kit de 400 W à deux panneaux à 899 € et un kit à micro-onduleur de 800 W à 1 100 € ; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) a listé deux kits de la classe 400 W à 749 € et 809
+- Solar360 400 W, 2 panneaux (Movistar)
+- 899 €, sans pack Movistar
+- Page Movistar, 23 déc. 2026
+- Solar360 800 W, 4 panneaux de 220 W (Repsol)
+- 1 100 € (avant 1 399 €) ; marqué épuisé
+- Page Repsol, 23 déc. 2026
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 panneaux (OCU)
+- Euros, marché espagnol, sans conversion. Les pages de MediaMarkt et d\'Autosolar ont renvoyé HTTP 403 et n\'ont pas pu être lues. Les prix changent ; ceux d\'OCU datent d\'avril 2025.
+- Mexique : pas de permis de production sous 0,7 MW
+- **La Ley del Sector Eléctrico du Mexique exempte les centrales de moins de 0,7 MW de permis de production, mais PromptQuorum n\'a trouvé aucun texte mexicain sur les kits plug-in, et un accord de la CNE exige tout de même un contrat d\'interconnexion pour la production distribuée.** La [loi, publiée
+- Un [accord de la CNE signé le 2 mars 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) indique que les centrales de production distribuée de moins de 0,7 MW ne signent pas son contrat type, mais un contrat d\'interconnexion selon les règles de production distribuée (art. Quinto). Promp
+- Information générale, pas un avis juridique. Les règles changent et les détails locaux varient ; confirmez auprès de l\'autorité compétente, du gestionnaire de réseau ou d\'un professionnel qualifié avant d\'acheter ou de raccorder un système.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, texte consolidé)
+- Art. 3, 4, 7, 8, 19, 20 et modification de l\'ITC-BT-40 ; dernière mise à jour publiée le 27 nov. 2026, lu le 23 déc. 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Publié le 27 nov. 2026 ; autoconsommation collective, surplus partagés, stockage distribué ; lu le 23 déc. 2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- Communiqué de presse du MITECO sur le décret d\'autoconsommation
+- Daté du 24 nov. 2026 ; lu le 23 déc. 2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1 ; dernière mise à jour le 3 oct. 2026, lue le 23 déc. 2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU : Paneles solares para balcones
+- Publié le 7 avr. 2025 ; résultats réservés aux adhérents ; lu le 23 déc. 2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra : placas solares 2026, balcón, piso y permiso
+- Publié le 26 oct. 2026 ; lu le 23 déc. 2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new : Balcón solar plug & play en España 2026
+- Publié le 19 mai 2026 ; lu le 23 déc. 2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home : paneles solares en el balcón
+- Publié le 9 sept. 2026 ; lu le 23 déc. 2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com : Balcony solar system Spain
+- Mis à jour le 7 sept. 2026 ; cite des experts juridiques non nommés ; lu le 23 déc. 2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar : kit solar autoinstalable
+- Prix du kit, lu le 23 déc. 2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol : kit solar autoinstalable 800 W
+- Prix et état du stock, lus le 23 déc. 2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18 mars 2025)
+- Art. 19, 25 et 30 ; lue le 23 déc. 2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE : modelo de contrato de interconexión (DOF)
+- Accord signé le 2 mars 2026, art. Quinto ; lu le 23 déc. 2026
+- Le solaire de balcon branchable est-il légal en Espagne ?
+- Le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime propre aux kits plug-in. Il encadre l\'autoconsommation sans injection : un dispositif antivertido (art. 4.1.a) et l\'exemption de permis d\'accès et de connexion (art. 7.1.b.i). Il ne dit pas si un kit nécessite un certifica
+- D\'où vient le chiffre de 800 W en Espagne ?
+- Dans le RD 244/2019, il apparaît sous la forme de 800 VA, dans la modification de l\'ITC-BT-40 : les générateurs sans injection de plus de 800 VA se raccordent par un circuit dédié avec un différentiel de type A. C\'est une règle de raccordement, pas une exemption de formalités énoncée. [Selectra](h
+- Que signifie « vertido cero » (zéro injection) en droit espagnol ?
+- Le texte du BOE parle d\'autoconsumo sin excedentes : un mécanisme antivertido doit empêcher toute injection d\'énergie dans le réseau (art. 3.k et 4.1.a). La production de cette modalité est exemptée de permis d\'accès et de connexion (art. 7.1.b.i).
+- Un kit plug-in nécessite-t-il un certificat d\'installateur ou une inscription au registre en Espagne ?
+- Le texte du BOE ne le dit pas. L\'art. 20.1 charge les communautés autonomes d\'enregistrer les installations de moins de 100 kW à partir des informations du REBT, et la modification de l\'ITC-BT-40 oblige le fabricant, l\'importateur ou le vendeur à remettre les documents de conformité quand un kit
+- Dois-je informer mon distributeur d\'électricité ?
+- L\'art. 8.1 exige des consommateurs qui adoptent une modalité d\'autoconsommation de le communiquer au distributeur, directement ou par leur fournisseur (texte du BOE, lu le 23 décembre 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) et [WWWhat\'s new]
+- Ai-je besoin de l\'accord de ma copropriété en Espagne ?
+- L\'art. 17.1 de la Ley de Propiedad Horizontal permet d\'adopter des systèmes d\'énergie renouvelable par accord d\'un tiers des copropriétaires représentant un tiers des quotes-parts et interdit d\'en imputer le coût à ceux qui n\'ont pas voté pour. Il ne dit pas si un kit de balcon nécessite un vo
+- Les règles changent-elles aux Baléares et aux Canaries ?
+- Le RD 244/2019 est un décret national. L\'art. 20.1 charge les communautés autonomes, dont les Îles Baléares (Majorque) et les Canaries, d\'enregistrer les installations. PromptQuorum n\'a pas lu de procédures régionales : vérifiez celle de votre communauté.
+- Le Mexique autorise-t-il le solaire de balcon, et les autres pays latino-américains ?
+- PromptQuorum n\'a trouvé aucun texte mexicain sur les kits plug-in. Les centrales de moins de 0,7 MW n\'ont pas besoin de permis de production (Ley del Sector Eléctrico, art. 19 et 25) mais signent un contrat d\'interconnexion (accord de la CNE du 2 mars 2026). Les autres pays latino-américains n\'o
+- Existe-t-il des aides pour les kits de balcon en Espagne ?
+- PromptQuorum n\'a lu aucun programme officiel nommant les kits plug-in. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (mis à jour le 7 septembre 2026) liste des réductions d\'impôt sur le revenu, de taxe foncière et de taxe de construction 
+- Combien coûte un kit de balcon en Espagne ?
+- Des pages de revendeurs lues le 23 décembre 2026 listent un kit de 400 W à deux panneaux à 899 € ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) et un kit à micro-onduleur de 800 W à 1 100 €, marqué épuisé ([Repsol](https://www.repsol.es/tienda/producto/k
+- L\'Espagne n\'a pas de régime plug-in dans le RD 244/2019, mais son texte BOE fixe antivertido, 800 VA et documents. Mexique : pas de permis sous 0,7 MW.
+- Solaire de balcon Espagne
+- Ley del Sector Eléctrico Mexique
+- Autoconsommation sans injection
+- Balkonkraftwerk in Spanien erlaubt? Rechtslage erklärt
+- Spanien hat kein eigenes Regime für Steckersolar-Balkonkraftwerke: Der BOE-Text des Königlichen Dekrets 244/2019 (gelesen am 23. Dezember 2026) legt Bedingungen für den Eigenverbrauch ohne Einspeisung (Nulleinspeisung) fest, nämlich eine Antivertido-Einrichtung, eine Anschlussgrenze von 800 VA und U
+- Balkonkraftwerk in Spanien erlaubt? RD 244/2019 kennt kein Steckersolar-Regime, verlangt aber Antivertido. Mexiko: unter 0,7 MW ohne Genehmigung.
+- Käufer von Balkonkraftwerken in Spanien und lateinamerikanischen Märkten, die die Rechtslage recherchieren, darunter Auswanderer und Urlauber auf Mallorca und den Kanaren
+- Balkonkraftwerk Spanien erlaubt
+- **Spanien hat kein eigenes Steckersolar-Regime, aber der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) verlangt für Eigenverbrauch ohne Einspeisung eine Antivertido-Einrichtung und nennt 800 VA als Grenze für den Anschluss ohne eigenen Stromkreis. In Mexiko brauchen Anlagen unter 0,7 MW ke
+- Ist ein Balkonkraftwerk in Spanien erlaubt?
+- Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält keine eigene Regel für Steckersolar, regelt aber den Eigenverbrauch ohne Einspeisung: Eine Antivertido-Einrichtung ist Pflicht, die Erzeugung ist von Zugangs- und Anschlussgenehmigungen befreit, und über 800 VA ist ein eigener Strom
+- RD 244/2019, Art. 4.1.a: Eigenverbrauch ohne Einspeisung verlangt eine Antivertido-Einrichtung
+- Art. 7.1.b.i: Erzeugung ohne Einspeisung ist von Zugangs- und Anschlussgenehmigungen befreit
+- Änderung der ITC-BT-40: über 800 VA eigener Stromkreis mit Fehlerstromschutz Typ A
+- Der Text kennt weder das Wort Balkon noch Steckersolar und sagt nicht, ob ein Set eine Installateurbescheinigung braucht
+- Mexiko: Anlagen unter 0,7 MW brauchen keine Erzeugungsgenehmigung (Art. 19 und 25), unterzeichnen aber einen Netzanschlussvertrag
+- Was der BOE-Text des RD 244/2019 sagt
+- Was der Text nicht regelt
+- Zustimmung der Eigentümergemeinschaft
+- In Spanien gelistete Set-Preise
+- Mexiko: keine Genehmigung unter 0,7 MW
+- Spanien: Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime und verwendet weder das Wort Balkon noch Steckersolar.
+- Eigenverbrauch ohne Einspeisung (Nulleinspeisung) braucht eine Antivertido-Einrichtung (Art. 4.1.a), und seine Erzeugung ist von Zugangs- und Anschlussgenehmigungen befreit (Art. 7.1.b.i).
+- In der geänderten ITC-BT-40 werden Nulleinspeise-Erzeuger über 800 VA über einen eigenen Stromkreis mit Fehlerstromschutz Typ A angeschlossen; ein Wohnungs-Erzeuger ohne eigenen Stromkreis muss höchstens 10 mA Erdableitstrom haben.
+- Der Text sagt nicht, ob ein Set eine Installateurbescheinigung oder einen Registereintrag braucht; die Autonomen Gemeinschaften registrieren Anlagen unter 100 kW anhand von Angaben nach der Niederspannungsverordnung (REBT) (Art. 20.1).
+- Sekundärquellen ([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-so
+- Mexiko: Anlagen unter 0,7 MW brauchen keine Erzeugungsgenehmigung (Art. 19 und 25), unterzeichnen aber nach den Regeln für verteilte Erzeugung einen Netzanschlussvertrag. Keine Rechtsberatung.
+- Was der BOE-Text des RD 244/2019 zu kleinen Nulleinspeise-Sets sagt
+- **Der BOE-Text des RD 244/2019 enthält kein Steckersolar-Regime, legt aber Bedingungen für den Eigenverbrauch ohne Einspeisung fest, die kleine Sets betreffen: eine Antivertido-Einrichtung, keine Zugangs- oder Anschlussgenehmigung und über 800 VA einen eigenen Stromkreis.** PromptQuorum hat den kons
+- Modalität ohne Einspeisung
+- Eine Antivertido-Einrichtung ist einzubauen
+- Zugangs- und Anschlussgenehmigungen
+- Erzeugung ohne Einspeisung ist befreit
+- Mitteilung an den Netzbetreiber
+- Verbraucher meldet direkt oder über den Versorger
+- Ohne Einspeisung über 800 VA
+- Eigener Stromkreis, Fehlerstromschutz Typ A
+- Wohnungs-Erzeuger ohne eigenen Stromkreis
+- Ableitstrom max. 10 mA, außer Trenntrafo
+- Gleicher Fall: Konformitätsunterlagen
+- Hersteller, Importeur oder Verkäufer liefert sie
+- Register (unter 100 kW, Niederspannung)
+- Autonome Gemeinschaften registrieren von Amts wegen
+- Zusammenfassung des am 23. Dezember 2026 gelesenen konsolidierten BOE-Textes. DF 2ª = zweite Schlussbestimmung. Keine Rechtsberatung.
+- Was der Text nicht regelt und wo sich Quellen widersprechen
+- **Der BOE-Text verwendet weder das Wort Balkon noch Steckersolar und sagt nicht, ob ein Set eine Installateurbescheinigung oder einen Registereintrag braucht.** Art. 20.1 lässt die Autonomen Gemeinschaften Anlagen unter 100 kW anhand von Angaben nach der Niederspannungsverordnung (REBT) registrieren
+- Sekundärquellen, alle am 23. Dezember 2026 gelesen, lesen dieselben Regeln als einfachsten Weg für Nulleinspeise-Sets bis 800 VA. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) (26. Oktober 2026) und [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-s
+- Allgemeine Information, keine Rechtsberatung. Die Regeln unterscheiden sich je nach Autonomer Gemeinschaft; klären Sie vor dem Anschluss eines Sets mit der Energiebehörde Ihrer Region, Ihrem Netzbetreiber oder einem zugelassenen Installateur ab.
+- Zustimmung der Eigentümergemeinschaft nach der Ley de Propiedad Horizontal
+- **Art. 17.1 der [Ley de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) erlaubt einer Gemeinschaft, gemeinschaftliche oder private Anlagen für erneuerbare Energie zu beschließen, wenn auf Antrag eines Eigentümers ein Drittel der Eigentümer mit einem Drittel der Miteigent
+- In Spanien gelistete Set-Preise
+- **Händlerseiten, gelesen am 23. Dezember 2026, listen ein 400-W-Set mit zwei Modulen für 899 € und ein Set mit 800-W-Wechselrichter für 1.100 €; [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play) listete im April 2025 zwei Sets der 400-W-Klasse für 
+- Solar360 400 W, 2 Module (Movistar)
+- 899 €, ohne Movistar-Paket
+- Movistar-Seite, 23.12.2026
+- Solar360 800 W, 4 × 220-W-Module (Repsol)
+- 1.100 € (zuvor 1.399 €); als ausverkauft markiert
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 2 Module (OCU)
+- Euro, spanischer Markt, nicht umgerechnet. Die Seiten von MediaMarkt und Autosolar lieferten HTTP 403 und konnten nicht gelesen werden. Preise ändern sich; die OCU-Preise stammen vom April 2025.
+- Mexiko: keine Erzeugungsgenehmigung unter 0,7 MW
+- **Mexikos Ley del Sector Eléctrico befreit Anlagen unter 0,7 MW von der Erzeugungsgenehmigung, aber PromptQuorum fand keinen mexikanischen Text zu Steckersolar-Sets, und ein CNE-Beschluss verlangt für verteilte Erzeugung weiterhin einen Netzanschlussvertrag.** Das [Gesetz, am 18. März 2025 im DOF ve
+- Ein [CNE-Beschluss vom 2. März 2026](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317) besagt, dass Anlagen der verteilten Erzeugung unter 0,7 MW nicht seinen Mustervertrag unterzeichnen, sondern einen Netzanschlussvertrag nach den Regeln für verteilte Erzeugung (Art. Quinto). PromptQuorum k
+- Allgemeine Information, keine Rechtsberatung. Regeln ändern sich und lokale Details unterscheiden sich; klären Sie vor Kauf oder Anschluss eines Systems mit der zuständigen Behörde, dem Netzbetreiber oder einer Fachperson ab.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, konsolidierter Text)
+- Art. 3, 4, 7, 8, 19, 20 und Änderung der ITC-BT-40; letzte Aktualisierung veröffentlicht am 27.11.2026, gelesen am 23.12.2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- Veröffentlicht am 27.11.2026; gemeinschaftlicher Eigenverbrauch, geteilte Überschüsse, verteilte Speicher; gelesen am 23.12.2026
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- MITECO-Pressemitteilung zum Eigenverbrauchsdekret
+- Datiert 24.11.2026; gelesen am 23.12.2026
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- Art. 17.1; letzte Aktualisierung 3.10.2026, gelesen am 23.12.2026
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- Veröffentlicht am 7.4.2025; Testergebnisse nur für Mitglieder; gelesen am 23.12.2026
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- Veröffentlicht am 26.10.2026; gelesen am 23.12.2026
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- Veröffentlicht am 19.5.2026; gelesen am 23.12.2026
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- Veröffentlicht am 9.9.2026; gelesen am 23.12.2026
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- Aktualisiert am 7.9.2026; beruft sich auf nicht genannte Rechtsexperten; gelesen am 23.12.2026
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- Set-Preis, gelesen am 23.12.2026
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- Preis und Lagerstatus, gelesen am 23.12.2026
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 18.3.2025)
+- Art. 19, 25 und 30; gelesen am 23.12.2026
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- Beschluss vom 2.3.2026, Art. Quinto; gelesen am 23.12.2026
+- Ist ein Steckersolar-Balkonkraftwerk in Spanien erlaubt?
+- Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime. Er regelt den Eigenverbrauch ohne Einspeisung: eine Antivertido-Einrichtung (Art. 4.1.a) und die Befreiung von Zugangs- und Anschlussgenehmigungen (Art. 7.1.b.i). Ob ein Set eine Installateurbeschei
+- Woher kommt die 800-W-Zahl in Spanien?
+- Im RD 244/2019 steht sie als 800 VA in der Änderung der ITC-BT-40: Nulleinspeise-Erzeuger über 800 VA werden über einen eigenen Stromkreis mit Fehlerstromschutz Typ A angeschlossen. Das ist eine Anschlussregel, keine ausdrücklich genannte Befreiung von Formalitäten. [Selectra](https://selectra.es/en
+- Was bedeutet Nulleinspeisung im spanischen Recht?
+- Der BOE-Text nennt es autoconsumo sin excedentes: Ein Mechanismus (mecanismo antivertido) muss verhindern, dass Energie ins Netz gelangt (Art. 3.k und 4.1.a). Die Erzeugung dieser Modalität ist von Zugangs- und Anschlussgenehmigungen befreit (Art. 7.1.b.i).
+- Braucht ein Steckersolar-Set in Spanien eine Installateurbescheinigung oder einen Registereintrag?
+- Der BOE-Text sagt es nicht. Art. 20.1 lässt die Autonomen Gemeinschaften Anlagen unter 100 kW anhand von REBT-Angaben registrieren, und die Änderung der ITC-BT-40 verpflichtet Hersteller, Importeur oder Verkäufer, die Konformitätsunterlagen zu liefern, wenn ein Nulleinspeise-Set ohne eigenen Stromkr
+- Muss ich meinen Netzbetreiber informieren?
+- Art. 8.1 verlangt von Verbrauchern, die eine Eigenverbrauchsmodalität nutzen, die Mitteilung an den Netzbetreiber, direkt oder über ihren Versorger (BOE-Text, gelesen am 23. Dezember 2026). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso) und [WWWhat\'s new](h
+- Brauche ich die Zustimmung meiner Eigentümergemeinschaft in Spanien?
+- Art. 17.1 der Ley de Propiedad Horizontal erlaubt Anlagen für erneuerbare Energie per Beschluss von einem Drittel der Eigentümer mit einem Drittel der Anteile und verbietet, die Kosten Nicht-Befürwortern aufzuerlegen. Er sagt nicht, ob ein Balkon-Set einen Beschluss braucht. [Xataka Home](https://ww
+- Gelten auf Mallorca, den Balearen und den Kanaren andere Regeln?
+- Das RD 244/2019 ist ein staatliches Dekret. Art. 20.1 macht die Autonomen Gemeinschaften, darunter die Balearen (Mallorca) und die Kanarischen Inseln, für die Registrierung der Anlagen zuständig. PromptQuorum hat keine regionalen Verfahren gelesen; prüfen Sie das Ihrer Gemeinschaft.
+- Erlaubt Mexiko Balkonkraftwerke, und wie ist es in anderen lateinamerikanischen Ländern?
+- PromptQuorum fand keinen mexikanischen Text zu Steckersolar-Sets. Anlagen unter 0,7 MW brauchen keine Erzeugungsgenehmigung (Ley del Sector Eléctrico, Art. 19 und 25), unterzeichnen aber einen Netzanschlussvertrag (CNE-Beschluss vom 2. März 2026). Andere lateinamerikanische Länder wurden nicht unter
+- Gibt es Förderungen für Balkon-Sets in Spanien?
+- PromptQuorum hat kein amtliches Programm gelesen, das Steckersolar-Sets nennt. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain) (aktualisiert am 7. September 2026) listet Ermäßigungen bei Einkommensteuer, Grundsteuer und Bausteuer und schreibt
+- Was kostet ein Balkon-Set in Spanien?
+- Händlerseiten, gelesen am 23. Dezember 2026, listen ein 400-W-Set mit zwei Modulen für 899 € ([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)) und ein Set mit 800-W-Wechselrichter für 1.100 €, als ausverkauft markiert ([Repsol](https://www.repsol.es/tienda/
+- Balkonkraftwerk in Spanien erlaubt? RD 244/2019 kennt kein Steckersolar-Regime, verlangt aber Antivertido. Mexiko: unter 0,7 MW ohne Genehmigung.
+- Käufer von Balkonkraftwerken in Spanien und lateinamerikanischen Märkten, die die Rechtslage recherchieren, darunter Auswanderer und Urlauber auf Mallorca und den Kanaren
+- Ley del Sector Eléctrico Mexiko
+- 발코니 태양광 법적 상태: 스페인과 라틴아메리카 규정
+- 스페인에는 플러그인 발코니 태양광 전용 제도가 없습니다. 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)은 잉여 전력을 계통에 보내지 않는 자가소비에 대해 역조류 방지 장치, 전용 회로 없이 연결할 수 있는 800 VA 한도, 판매자가 제공하는 서류 같은 조건을 정하지만 \'발코니\'나 \'플러그인\'이라는 말은 쓰지 않습니다. 라틴아메리카는 멕시코를 통해 다룹니다. 0.7 MW 미만 설비는 발전 허가가 필요 없지만 계통연계 계약을 체결합니다. 일반 정보이며 법률 자문이 아닙니다.
+- 스페인 RD 244/2019에는 플러그인 제도가 없으나 BOE 조문은 역조류 방지, 800 VA, 키트 서류를 정합니다. 멕시코는 0.7 MW 미만 허가 불필요. 법률 자문 아님.
+- **스페인에는 플러그인 전용 제도가 없지만, 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)은 잉여 전력을 보내지 않는 자가소비에 역조류 방지 장치를 요구하고, 전용 회로 없이 연결하는 한도를 800 VA로 정합니다. 멕시코는 0.7 MW 미만 설비에 발전 허가가 필요 없습니다.**
+- 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)에는 플러그인 전용 규정이 없지만 잉여 전력이 없는 자가소비는 규정합니다. 역조류 방지 장치가 필수이고, 발전은 계통 접근·연결 허가가 면제되며, 800 VA를 넘으면 전용 회로가 필요합니다. 키트에 설치업체 인증서나 등록이 필요한지는 조문에 나오지 않습니다. 법률 자문이 아니므로 자치주에 확인하십시오.
+- 왕령 244/2019 제4조 1항 a: 잉여 전력 없는 자가소비에는 역조류 방지 장치가 필요
+- 제7조 1항 b-i: 잉여 전력 없는 발전은 접근·연결 허가가 면제
+- ITC-BT-40 개정: 800 VA 초과 시 A형 누전차단기가 있는 전용 회로가 필요
+- 조문에 발코니나 플러그인이라는 말은 없고, 키트에 설치업체 인증서가 필요한지도 나오지 않음
+- 멕시코: 0.7 MW 미만 설비는 발전 허가가 필요 없으나(제19조·제25조) 계통연계 계약을 체결
+- 스페인: 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)에는 플러그인 전용 제도가 없고 \'발코니\'나 \'플러그인\'이라는 말도 쓰이지 않습니다.
+- 잉여 전력 없는 자가소비에는 역조류 방지 장치가 필요하고(제4조 1항 a), 그 발전은 접근·연결 허가가 면제됩니다(제7조 1항 b-i).
+- 개정된 ITC-BT-40에서 잉여 전력 없는 800 VA 초과 발전기는 A형 누전차단기가 있는 전용 회로로 연결하며, 전용 회로가 없는 주거용 발전기는 대지 누설 전류가 10 mA 이하여야 합니다.
+- 키트에 설치업체 인증서나 등록이 필요한지는 조문에 없습니다. 자치주는 저압 전기 규정(REBT) 정보를 바탕으로 100 kW 미만 설비를 등록합니다(제20조 1항).
+- 2차 출처([Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso), [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/), [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-s
+- 멕시코: 0.7 MW 미만 설비는 발전 허가가 필요 없지만(제19조·제25조) 분산형 발전 규칙에 따라 계통연계 계약을 체결합니다. 법률 자문이 아닙니다.
+- 왕령 244/2019 BOE 조문이 잉여 전력 없는 소형 키트에 대해 정하는 것
+- **왕령 244/2019의 BOE 조문에는 플러그인 제도가 없지만, 소형 키트에도 해당하는 잉여 전력 없는 자가소비 조건을 정합니다. 역조류 방지 장치, 접근·연결 허가 면제, 800 VA 초과 시 전용 회로입니다.** PromptQuorum은 2026년 12월 23일 [boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089)에서 통합본을 읽었으며, 최종 갱신은 2026년 11월 27일에 공포되었습니다. BOE는 통합본이 참고용이며 법적 효력이 없다고 밝히므로 공식 판본을 확인하
+- 누설 전류 10 mA 이하(절연 변압기 제외)
+- 2026년 12월 23일에 읽은 BOE 통합본의 요약입니다. 최종규정 2는 두 번째 최종규정을 뜻합니다. 법률 자문이 아닙니다.
+- **BOE 조문에는 \'발코니\'나 \'플러그인\'이라는 말이 없고, 키트에 설치업체 인증서나 등록이 필요한지도 나오지 않습니다.** 제20조 1항은 REBT에 따라 제출된 정보를 바탕으로 자치주가 100 kW 미만 설비를 등록하도록 하지만, 직접 설치한 키트가 이 등록에 어떻게 반영되는지는 서술되어 있지 않습니다. 왕령 1063/2026([2026년 11월 27일 BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925), 11월 28일 시행)과 [2026년 11월 24일 MITEC
+- 2차 출처(모두 2026년 12월 23일에 읽은)는 같은 규칙을 800 VA 이하 잉여 전력 없는 키트의 가장 간단한 경로로 읽습니다. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)(2026년 10월 26일)와 [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)(2026
+- 일반 정보이며 법률 자문이 아닙니다. 규정은 자치주마다 다릅니다. 키트를 연결하기 전에 지역 에너지 당국, 배전사업자 또는 공인 설치업체에 확인하십시오.
+- **[구분소유법(Ley de Propiedad Horizontal)](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906) 제17조 1항은 소유자의 요청에 따라 지분의 3분의 1을 가진 소유자의 3분의 1이 동의하면 공용 또는 전용 재생에너지 설비를 채택할 수 있고, 찬성하지 않은 소유자에게 비용을 부담시킬 수 없다고 정합니다.** PromptQuorum은 2026년 12월 23일에 통합본(최종 갱신 2026년 10월 3일)을 읽었습니다. 발코니 키트 한 대에 결의가 필요한지는 조문에 나
+- **2026년 12월 23일에 읽은 소매점 페이지에는 패널 2장짜리 400 W 키트가 899유로, 800 W 마이크로인버터 키트가 1,100유로로 게시되어 있었습니다. [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)는 2025년 4월에 400 W급 키트 두 개를 749유로와 809유로로 게시했습니다.** OCU는 역조류 방지 장치를 100~300유로로 추정합니다. [Movistar](https://w
+- Solar360 400 W, 패널 2장 (Movistar)
+- Solar360 800 W, 220 W 패널 4장 (Repsol)
+- 1,100유로(이전 1,399유로), 품절 표시
+- SolarLab Balcón 400W (OCU)
+- Tienda Solar 360, 패널 2장 (OCU)
+- 유로, 스페인 시장, 환산하지 않음. MediaMarkt와 Autosolar 페이지는 HTTP 403을 반환해 읽지 못했습니다. 가격은 바뀝니다. OCU 가격은 2025년 4월 기준입니다.
+- 멕시코: 0.7 MW 미만은 발전 허가 불필요
+- **멕시코 전력부문법은 0.7 MW 미만 설비를 발전 허가에서 면제하지만, PromptQuorum은 플러그인 키트에 관한 멕시코 조문을 찾지 못했고 CNE 합의문은 분산형 발전에도 계통연계 계약을 요구합니다.** [2025년 3월 18일 DOF에 공포된 법률](https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html)은 0.7 MW 미만 설비를 발전에 허가가 필요 없는 \'Generadoras Exentas\'로 규정하고(제19조), 분산형 발전을 배전 회로에 연
+- [2026년 3월 2일 서명된 CNE 합의문](https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317)은 0.7 MW 미만 분산형 발전 설비가 그 표준 계약에는 서명하지 않고 분산형 발전 규칙에 따른 계통연계 계약을 체결한다고 밝힙니다(제5조). PromptQuorum은 2026년 12월 23일에 CFE의 절차 페이지를 읽지 못했으므로(인증서 오류) 설치업체나 서류에 대한 CFE의 요건은 밝히지 않습니다. 다른 라틴아메리카 국가는 조사하지 않았습니다.
+- 일반 정보이며 법률 자문이 아닙니다. 규정은 바뀌고 지역별 세부 사항은 다릅니다. 시스템을 구매하거나 연결하기 전에 관할 당국, 계통 운영자 또는 자격을 갖춘 전문가에게 확인하십시오.
+- https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089
+- Real Decreto 244/2019 (BOE, 통합본)
+- 제3·4·7·8·19·20조와 ITC-BT-40 개정. 최종 갱신 2026년 11월 27일 공포, 2026년 12월 23일에 읽은
+- https://www.boe.es/buscar/act.php?id=BOE-A-2026-24925
+- Real Decreto 1063/2026 (BOE)
+- 2026년 11월 27일 공포. 집합 자가소비, 공유 잉여 전력, 분산형 저장. 2026년 12월 23일에 읽은
+- https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/noviembre/el-miteco-aprueba-modificaciones-al-autoconsumo-de-energia-y-el-.html
+- 2026년 11월 24일자. 2026년 12월 23일에 읽은
+- https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906
+- Ley 49/1960 de Propiedad Horizontal (BOE)
+- 제17조 1항. 최종 갱신 2026년 10월 3일, 2026년 12월 23일에 읽은
+- https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play
+- OCU: Paneles solares para balcones
+- 2025년 4월 7일 게재. 테스트 결과는 회원 전용. 2026년 12월 23일에 읽은
+- https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso
+- Selectra: placas solares 2026, balcón, piso y permiso
+- 2026년 10월 26일 게재. 2026년 12월 23일에 읽은
+- https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/
+- WWWhat\'s new: Balcón solar plug & play en España 2026
+- 2026년 5월 19일 게재. 2026년 12월 23일에 읽은
+- https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requisitos
+- Xataka Smart Home: paneles solares en el balcón
+- 2026년 9월 9일 게재. 2026년 12월 23일에 읽은
+- https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain
+- mallorca.com: Balcony solar system Spain
+- 2026년 9월 7일 갱신. 이름 없는 법률 전문가 인용. 2026년 12월 23일에 읽은
+- https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/
+- Movistar: kit solar autoinstalable
+- https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/
+- Repsol: kit solar autoinstalable 800 W
+- 가격과 재고 상태. 2026년 12월 23일에 읽은
+- https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo125150.html
+- Ley del Sector Eléctrico (DOF, 2025년 3월 18일)
+- 제19·25·30조. 2026년 12월 23일에 읽은
+- https://dof.gob.mx/nota_detalle_popup.php?codigo=5782317
+- CNE: modelo de contrato de interconexión (DOF)
+- 2026년 3월 2일 서명 합의문, 제5조. 2026년 12월 23일에 읽은
+- 스페인에서 플러그인 발코니 태양광은 합법인가요?
+- 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은)에는 플러그인 전용 제도가 없습니다. 잉여 전력 없는 자가소비로서 역조류 방지 장치(제4조 1항 a)와 접근·연결 허가 면제(제7조 1항 b-i)를 규정합니다. 키트에 설치업체 인증서나 등록이 필요한지는 나오지 않으므로 자치주에 확인하십시오. 법률 자문이 아닙니다.
+- RD 244/2019에서는 ITC-BT-40 개정에 800 VA로 나옵니다. 잉여 전력 없는 800 VA 초과 발전기는 A형 누전차단기가 있는 전용 회로로 연결합니다. 이는 연결 규칙이지 절차 면제를 명시한 것이 아닙니다. [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)는 이 한도가 패널이 아니라 마이크로인버터 정격에 적용된다고 하지만 공식 출처는 아닙니다.
+- 스페인 법에서 제로 수출(vertido cero)은 무엇을 뜻하나요?
+- BOE 조문은 이를 autoconsumo sin excedentes(잉여 없는 자가소비)라고 부르며, 계통으로 에너지가 나가는 것을 막는 장치(mecanismo antivertido)를 요구합니다(제3조 k, 제4조 1항 a). 이 방식의 발전은 접근·연결 허가가 면제됩니다(제7조 1항 b-i).
+- 스페인에서 플러그인 키트에 설치업체 인증서나 등록이 필요한가요?
+- BOE 조문에는 나오지 않습니다. 제20조 1항은 REBT 정보를 바탕으로 자치주가 100 kW 미만 설비를 등록하도록 하고, ITC-BT-40 개정은 잉여 전력 없는 키트를 전용 회로 없이 연결할 때 제조사·수입사·판매자가 적합성 서류를 전달하도록 정합니다. [OCU](https://www.ocu.org/vivienda-y-energia/paneles-fotovoltaicos/informe/paneles-solares-plug-play)(2025년 4월 7일)는 원칙적으로 전기기사가 Boletín Eléctrico를 발급해야 한다
+- 제8조 1항은 자가소비 방식을 채택하는 소비자가 배전사업자에게 직접 또는 소매업자를 통해 통지하도록 요구합니다(BOE 조문, 2026년 12월 23일에 읽은). [Selectra](https://selectra.es/energia/noticias/placas-solares-2026-balcon-piso-permiso)와 [WWWhat\'s new](https://wwwhatsnew.com/2026/05/19/balcon-solar-plug-play-2026-anker-plenti-klein-ley-espana-guia/)는 소형 키
+- 스페인에서 공동주택 관리단의 승인이 필요한가요?
+- 구분소유법 제17조 1항은 지분의 3분의 1을 가진 소유자의 3분의 1이 동의하면 재생에너지 설비를 채택할 수 있고 찬성하지 않은 이에게 비용을 부담시킬 수 없다고 정합니다. 발코니 키트 한 대에 결의가 필요한지는 나오지 않습니다. [Xataka Home](https://www.xatakahome.com/iluminacion-y-energia/hay-paneles-solares-que-se-cuelgan-balcon-funcionan-simple-enchufe-evitar-multa-depende-cumplir-estos-requi
+- 발레아레스 제도와 카나리아 제도에서는 규정이 다른가요?
+- RD 244/2019는 국가 차원의 왕령입니다. 제20조 1항은 발레아레스 제도(마요르카)와 카나리아 제도를 포함한 자치주가 설비를 등록하도록 합니다. PromptQuorum은 지역별 절차를 읽지 않았으므로 거주 자치주의 절차를 확인하십시오.
+- 멕시코는 발코니 태양광을 허용하나요? 다른 라틴아메리카 국가는 어떤가요?
+- PromptQuorum은 플러그인 키트에 관한 멕시코 조문을 찾지 못했습니다. 0.7 MW 미만 설비는 발전 허가가 필요 없지만(전력부문법 제19조·제25조) 계통연계 계약을 체결합니다(2026년 3월 2일 CNE 합의문). 다른 라틴아메리카 국가는 조사하지 않았으니 멕시코 규정이 적용된다고 가정하지 마십시오.
+- PromptQuorum은 플러그인 키트를 명시한 공식 프로그램을 읽지 못했습니다. [mallorca.com](https://www.mallorca.com/en/advice/property/building-renovating/balcony-solar-power-spain)(2026년 9월 7일 갱신)은 소득세·재산세·공사세 감면을 나열하고 발레아레스 대상 IDAE 공모가 2026년 4월 30일에 마감되었다고 하지만, PromptQuorum은 근거가 되는 BOE나 BOIB 문서를 읽지 않았으므로 확인되지 않은 정보로 취급하십시오.
+- 2026년 12월 23일에 읽은 소매점 페이지에는 패널 2장짜리 400 W 키트가 899유로([Movistar](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)), 800 W 마이크로인버터 키트가 1,100유로로 품절 표시([Repsol](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/))였습니다. [OCU](https:/
+- 스페인 RD 244/2019에는 플러그인 제도가 없으나 BOE 조문은 역조류 방지, 800 VA, 키트 서류를 정합니다. 멕시코는 0.7 MW 미만 허가 불필요. 법률 자문 아님.
