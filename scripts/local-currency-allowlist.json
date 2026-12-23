@@ -168,6 +168,10 @@
     "src/lib/prompt-engineering/articles/open-source-vs-proprietary-llms.ts": {
       "reason": "All dollar amounts are vendor-billed USD prices: per-token API prices from OpenAI, Anthropic, Google and Mistral and the Runpod GPU rental rate; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/kition-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices from kition.ai/pricing and one.kition.ai (Kition Cloud credit packs, monthly compute plans, Kition One per-connection price); no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
