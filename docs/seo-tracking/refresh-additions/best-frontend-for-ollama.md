@@ -1,0 +1,820 @@
+
+## 2026-12-23 (vs origin/main)
+- Open WebUI is our top pick for an Ollama web UI: free, with RAG, on Linux and Windows. Jan, Chatbox, Page Assist need no Docker; SillyTavern: roleplay.
+- PromptQuorum\'s default pick of Ollama frontend is Open WebUI: free to self-host, installed with Docker, pip or a desktop app, with document chat (RAG) and multi-user accounts. Jan and Chatbox need no server, SillyTavern suits roleplay, and Ollama\'s app covers basic chat on macOS and Windows.
+- Open WebUI is PromptQuorum\'s default pick for most people: it is free to self-host, installs with Docker, pip or a desktop app, and adds RAG (chat with documents) and multi-user accounts. Jan and Chatbox are desktop apps with no server to run, SillyTavern is built for roleplay, and Ollama\'s own ap
+- Open WebUI: default pick, Docker, pip or desktop app, RAG, works on Windows, macOS, Linux
+- Jan and Chatbox: desktop apps, no Docker; Jan has its own engine, Chatbox connects to Ollama
+- Open WebUI is PromptQuorum\'s default pick: RAG, user accounts and several Ollama connections, free to self-host; it installs with Docker, pip or the Open WebUI Desktop app
+- Open WebUI\'s licence is BSD-3 text plus a branding condition, so PromptQuorum treats it as source-available, not OSI open source. SillyTavern (AGPL-3.0), Jan (Apache-2.0) and Page Assist (MIT) carry open-source licences in their repositories; Chatbox\'s repository is GPL-3.0, but its Terms page res
+- Ollama has no Linux app: ollama.com offered only the install.sh command for Linux on 23 December 2026; Alpaca (Flathub) is a Linux client for Ollama, and Open WebUI Desktop ships .deb and AppImage packages
+- <strong>Open WebUI is PromptQuorum\'s default pick among Ollama frontends (also called a front end, web UI or GUI) for most people: it is free to self-host, installs with Docker, pip or the Open WebUI Desktop app, and adds RAG, multi-user accounts and several Ollama connections. It opens in the brow
+- Open WebUI Desktop (version 0.1.4 of 2 November 2026, AGPL-3.0 per its README) installs and starts Open WebUI for you on macOS 12+, Windows 10+ and Linux (.deb and AppImage; Snap and Flatpak on its releases page). It needs 5 GB or more of disk space and an internet connection for installation and up
+- The LICENSE file (read on 23 December 2026) is BSD-3 text plus a condition: licensees may not alter, remove or replace the "Open WebUI" branding unless a deployment has no more than 50 end users in a rolling 30-day period, the licensee has written permission, or has an enterprise licence. PromptQuor
+- The table compares eight Ollama frontends by setup and best use. PromptQuorum read each project\'s README, licence and docs; this is a documentation comparison, not a hands-on test. SillyTavern is the pick for roleplay; Jan, Chatbox and Page Assist need no server.
+- Docker, pip or Desktop app
+- Per the Open WebUI troubleshooting docs (read on 23 December 2026), when Open WebUI runs in Docker, Ollama on the host must listen on 0.0.0.0 (set OLLAMA_HOST=0.0.0.0) or the container cannot reach it; the docs also show --network=host with OLLAMA_BASE_URL=http://127.0.0.1:11434, after which Open We
+- Jan, Chatbox and Page Assist install like normal apps, so there is no Docker. Jan (Windows, macOS, Linux; Apache-2.0 per its LICENSE file) runs its own models with a built-in llama.cpp engine and, per Jan\'s docs, can use Ollama as a custom endpoint with the base URL http://localhost:11434/v1. Chatb
+- On Chatbox\'s licence: its GitHub repository is the "Community Edition" under GPLv3 and says code is synced with a separate pro repository, the installers come from chatboxai.app, and Chatbox\'s Terms & Conditions page says users may not copy or modify the app or make derivative versions (read on 23
+- Page Assist (MIT) is a browser extension for Chrome, Firefox and Edge that chats with your Ollama models from any web page. If it gets a 403 error, Ollama\'s FAQ says to allow the extension origins with OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Ollama\'s own des
+- On Linux, Ollama\'s download page offered only the install.sh command and no desktop app on 23 December 2026. Alpaca is a Linux client for Ollama distributed through Flathub; its README calls it an Ollama client for managing and chatting with multiple models, and its latest release (9.2.5) is dated 
+- PromptQuorum read these versions on the projects' GitHub releases pages on 23 December 2026: Open WebUI 0.14.3 (18 December; ${ST.en('open-webui')} stars), Open WebUI Desktop 0.1.4 (2 November), SillyTavern 1.20.1 (20 December; ${ST.en('sillytavern')}), Jan 0.8.8 (28 October; ${ST.en('jan')}), Chatb
+- Yes, it is free to self-host. Its LICENSE file is BSD-3 text plus a condition: the "Open WebUI" branding may not be altered or removed unless a deployment has at most 50 end users in a rolling 30 days, or the licensee has written permission or an enterprise licence. PromptQuorum therefore treats it 
+- Yes. Run `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` and open localhost:3000; per the Open WebUI docs, the image looks for Ollama at host.docker.internal:11434. Without
+- Open WebUI (also as Open WebUI Desktop), SillyTavern, Jan, Chatbox and AnythingLLM run on Windows, macOS and Linux, and Page Assist runs in Chrome, Firefox and Edge on any of them. Alpaca is Linux only. Ollama\'s own app is macOS and Windows only; on 23 December 2026 ollama.com offered Linux only th
+- Yes. Jan, Chatbox, Page Assist and Open WebUI Desktop install like normal apps, and Open WebUI also runs with pip. In Jan add Ollama as a custom endpoint with http://localhost:11434/v1; in Chatbox choose Ollama as the provider. For the runtime itself, see <a href="/prompt-bites/ollama-vs-lm-studio" 
+- Why does my Ollama frontend show a 403 error or no connection?
+- Per Ollama\'s FAQ, Ollama listens only on 127.0.0.1:11434 by default. A browser extension such as Page Assist needs its origin allowed: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Per the Open WebUI docs, Open WebUI in Docker reaches Ollama only if Ollama listens 
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — licence text and branding condition
+- [Open WebUI docs: Can\'t reach my models](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, host networking, no authentication
+- [Open WebUI docs: quick start](https://docs.openwebui.com/getting-started/quick-start) — Docker and pip install, Python 3.11 and 3.12
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — platforms, requirements, AGPL-3.0, version 0.1.4
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 or higher, AGPL licence
+- [Jan: custom endpoint docs](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama base URL http://localhost:11434/v1
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 with attribution request
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, platforms
+- [Chatbox: Terms & Conditions](https://chatboxai.app/en/terms) — copying, modification and commercial licence terms
+- [Chatbox: Ollama guide](https://docs.chatboxai.app/en/guides/providers/ollama) — selecting Ollama as provider, remote setup
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — supported browsers, MIT licence, Ollama provider
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS for browser extensions
+- [Ollama: download page](https://ollama.com/download) — Linux offered as install.sh
+- [Ollama: new app (blog)](https://ollama.com/blog/new-app) — app for macOS and Windows, file drop
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — Ollama client for Linux, Flathub
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — desktop and Docker, Ollama provider, multi-user in Docker only
+- PromptQuorum wählt als Standard-Frontend für Ollama Open WebUI: kostenlos selbst zu hosten, Installation mit Docker, pip oder Desktop-App, mit Dokumenten-Chat (RAG) und Mehrbenutzerkonten. Jan und Chatbox brauchen keinen Server, SillyTavern eignet sich fürs Rollenspiel, und Ollamas App deckt einfach
+- Open WebUI ist die Standardwahl von PromptQuorum für die meisten Nutzer: Es ist kostenlos selbst zu hosten, lässt sich mit Docker, pip oder als Desktop-App installieren und bringt RAG (Chat mit Dokumenten) und Mehrbenutzerkonten mit. Jan und Chatbox sind Desktop-Apps ohne Server, SillyTavern ist für
+- Open WebUI: Standardwahl, Docker, pip oder Desktop-App, RAG, läuft unter Windows, macOS, Linux
+- Jan und Chatbox: Desktop-Apps, kein Docker; Jan bringt eine eigene Engine mit, Chatbox verbindet sich mit Ollama
+- Open WebUI ist die Standardwahl von PromptQuorum: RAG, Benutzerkonten und mehrere Ollama-Verbindungen, kostenlos selbst zu hosten; Installation mit Docker, pip oder der Desktop-App Open WebUI Desktop
+- Die Lizenz von Open WebUI besteht aus BSD-3-Text plus einer Branding-Bedingung; PromptQuorum ordnet sie als source-available ein, nicht als OSI-Open-Source. SillyTavern (AGPL-3.0), Jan (Apache-2.0) und Page Assist (MIT) tragen Open-Source-Lizenzen in ihren Repositories; das Chatbox-Repository steht 
+- Unter Linux gibt es keine Ollama-App: ollama.com bot am 23. Dezember 2026 für Linux nur den Befehl install.sh an; Alpaca (Flathub) ist ein Linux-Client für Ollama, und Open WebUI Desktop liefert .deb- und AppImage-Pakete
+- <strong>Open WebUI ist die Standardwahl von PromptQuorum unter den Ollama-Frontends (auch Front-End, Web-UI oder GUI genannt): Es ist kostenlos selbst zu hosten, lässt sich mit Docker, pip oder der Desktop-App Open WebUI Desktop installieren und bringt RAG, Mehrbenutzerkonten und mehrere Ollama-Verb
+- Open WebUI Desktop (Version 0.1.4 vom 2. November 2026, laut README AGPL-3.0) installiert und startet Open WebUI für Sie unter macOS 12+, Windows 10+ und Linux (.deb und AppImage; Snap und Flatpak auf der Releases-Seite). Es braucht mindestens 5 GB Speicherplatz und für Installation und Updates eine
+- Die LICENSE-Datei (gelesen am 23. Dezember 2026) enthält BSD-3-Text plus eine Bedingung: Lizenznehmer dürfen das Branding „Open WebUI“ nicht ändern, entfernen oder ersetzen, es sei denn, ein Einsatz hat höchstens 50 Endnutzer in 30 aufeinanderfolgenden Tagen, es liegt eine schriftliche Erlaubnis vor
+- Die Tabelle vergleicht acht Ollama-Frontends nach Einrichtung und bestem Einsatz. PromptQuorum hat README, Lizenz und Dokumentation jedes Projekts gelesen; es ist ein Dokumentationsvergleich, kein Praxistest. SillyTavern ist die Wahl fürs Rollenspiel; Jan, Chatbox und Page Assist brauchen keinen Ser
+- Docker, pip oder Desktop-App
+- Chat mit eigenen Dokumenten
+- Laut Fehlerbehebungsseite der Open-WebUI-Dokumentation (gelesen am 23. Dezember 2026) muss Ollama auf dem Host bei Open WebUI in Docker auf 0.0.0.0 lauschen (OLLAMA_HOST=0.0.0.0), sonst erreicht der Container Ollama nicht; alternativ zeigt die Dokumentation --network=host mit OLLAMA_BASE_URL=http://
+- Jan, Chatbox und Page Assist installieren Sie wie normale Apps, Docker ist nicht nötig. Jan (Windows, macOS, Linux; laut LICENSE-Datei Apache-2.0) führt eigene Modelle über eine integrierte llama.cpp-Engine aus und kann laut Jan-Dokumentation Ollama als benutzerdefinierten Endpunkt mit der Basis-URL
+- Zur Chatbox-Lizenz: Das GitHub-Repository ist die „Community Edition“ unter GPLv3 und nennt einen Code-Abgleich mit einem separaten Pro-Repository, die Installer kommen von chatboxai.app, und die Seite mit den Nutzungsbedingungen von Chatbox untersagt, die App zu kopieren oder zu ändern oder abgelei
+- Page Assist (MIT) ist eine Browser-Erweiterung für Chrome, Firefox und Edge, die Ihre Ollama-Modelle auf jeder Webseite ansprechen kann. Bei einem Fehler 403 verlangt die Ollama-FAQ, die Herkunft der Erweiterung freizugeben: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension:
+- Unter Linux bot die Download-Seite von Ollama am 23. Dezember 2026 nur den Befehl install.sh an, keine Desktop-App. Alpaca ist ein über Flathub verteilter Linux-Client für Ollama; die README beschreibt ihn als Ollama-Client zum Verwalten von und Chatten mit mehreren Modellen, die neueste Version 9.2
+- PromptQuorum hat diese Versionen am 23. Dezember 2026 auf den GitHub-Release-Seiten der Projekte gelesen: Open WebUI 0.14.3 (18. Dezember; ${ST.de('open-webui')} Sterne), Open WebUI Desktop 0.1.4 (2. November), SillyTavern 1.20.1 (20. Dezember; ${ST.de('sillytavern')}), Jan 0.8.8 (28. Oktober; ${ST.
+- Ja, es ist kostenlos selbst zu hosten. Die LICENSE-Datei besteht aus BSD-3-Text plus einer Bedingung: Das Branding „Open WebUI“ darf nicht geändert oder entfernt werden, außer bei höchstens 50 Endnutzern in 30 aufeinanderfolgenden Tagen, mit schriftlicher Erlaubnis oder mit Enterprise-Lizenz. Prompt
+- Ja. Führen Sie `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` aus und öffnen Sie localhost:3000; laut Open-WebUI-Dokumentation sucht das Image Ollama unter host.docker.int
+- Open WebUI (auch als Open WebUI Desktop), SillyTavern, Jan, Chatbox und AnythingLLM laufen unter Windows, macOS und Linux, Page Assist in Chrome, Firefox und Edge auf allen dreien. Alpaca gibt es nur für Linux. Ollamas eigene App gibt es nur für macOS und Windows; ollama.com bot am 23. Dezember 2026
+- Ja. Jan, Chatbox, Page Assist und Open WebUI Desktop installieren Sie wie normale Apps; Open WebUI läuft außerdem mit pip. In Jan tragen Sie Ollama als benutzerdefinierten Endpunkt mit http://localhost:11434/v1 ein, in Chatbox wählen Sie Ollama als Anbieter. Zur Laufzeit selbst siehe <a href="/de/pr
+- Warum zeigt mein Ollama-Frontend Fehler 403 oder keine Verbindung?
+- Laut Ollama-FAQ lauscht Ollama standardmäßig nur auf 127.0.0.1:11434. Eine Browser-Erweiterung wie Page Assist braucht eine freigegebene Herkunft: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Open WebUI in Docker erreicht Ollama laut Open-WebUI-Dokumentation nur, w
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — Lizenztext und Branding-Bedingung (englisch)
+- [Open-WebUI-Dokumentation: Modelle nicht erreichbar](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, Host-Netzwerk, keine Authentifizierung (englisch)
+- [Open-WebUI-Dokumentation: Schnellstart](https://docs.openwebui.com/getting-started/quick-start) — Installation mit Docker und pip, Python 3.11 und 3.12 (englisch)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — Plattformen, Anforderungen, AGPL-3.0, Version 0.1.4 (englisch)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 oder höher, AGPL-Lizenz (englisch)
+- [Jan: Dokumentation zu benutzerdefinierten Endpunkten](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama-Basis-URL http://localhost:11434/v1 (englisch)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 mit Bitte um Namensnennung (englisch)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, Plattformen (englisch)
+- [Chatbox: Nutzungsbedingungen](https://chatboxai.app/en/terms) — Kopieren, Ändern und kommerzielle Lizenzbedingungen (englisch)
+- [Chatbox: Ollama-Anleitung](https://docs.chatboxai.app/en/guides/providers/ollama) — Ollama als Anbieter wählen, Remote-Einrichtung (englisch)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — unterstützte Browser, MIT-Lizenz, Ollama-Anbieter (englisch)
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS für Browser-Erweiterungen (englisch)
+- [Ollama: Download-Seite](https://ollama.com/download) — Linux als install.sh angeboten (englisch)
+- [Ollama: neue App (Blog)](https://ollama.com/blog/new-app) — App für macOS und Windows, Datei-Drop (englisch)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — Ollama-Client für Linux, Flathub (englisch)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — Desktop und Docker, Ollama-Anbieter, Mehrbenutzer nur in Docker (englisch)
+- Le choix par défaut de PromptQuorum pour Ollama est Open WebUI : gratuit à auto-héberger, installé avec Docker, pip ou une application de bureau, avec chat sur documents (RAG) et comptes multi-utilisateurs. Jan et Chatbox n\'ont pas besoin de serveur, SillyTavern vise le jeu de rôle, et l\'applicati
+- Open WebUI est le choix par défaut de PromptQuorum pour la plupart des utilisateurs : gratuit à auto-héberger, il s\'installe avec Docker, pip ou une application de bureau et ajoute le RAG (chat sur documents) et les comptes multi-utilisateurs. Jan et Chatbox sont des applications de bureau sans ser
+- Open WebUI : choix par défaut, Docker, pip ou application de bureau, RAG, sous Windows, macOS, Linux
+- Jan et Chatbox : applications de bureau, sans Docker ; Jan a son propre moteur, Chatbox se connecte à Ollama
+- Open WebUI est le choix par défaut de PromptQuorum : RAG, comptes utilisateurs et plusieurs connexions Ollama, gratuit à auto-héberger ; installation avec Docker, pip ou l\'application Open WebUI Desktop
+- La licence d\'Open WebUI combine un texte BSD-3 et une condition de marque ; PromptQuorum la classe comme source-available, pas comme open source OSI. SillyTavern (AGPL-3.0), Jan (Apache-2.0) et Page Assist (MIT) affichent des licences open source dans leurs dépôts ; le dépôt de Chatbox est sous GPL
+- Sous Linux, il n\'existe pas d\'application Ollama : le 23 décembre 2026, ollama.com ne proposait que la commande install.sh pour Linux ; Alpaca (Flathub) est un client Linux pour Ollama, et Open WebUI Desktop fournit des paquets .deb et AppImage
+- <strong>Open WebUI est le choix par défaut de PromptQuorum parmi les frontends Ollama (aussi appelés front end, interface web ou GUI) pour la plupart des gens : gratuit à auto-héberger, il s\'installe avec Docker, pip ou l\'application Open WebUI Desktop et ajoute le RAG, les comptes multi-utilisate
+- Open WebUI Desktop (version 0.1.4 du 2 novembre 2026, AGPL-3.0 selon son README) installe et démarre Open WebUI à votre place sous macOS 12+, Windows 10+ et Linux (.deb et AppImage ; Snap et Flatpak sur sa page de versions). Il demande au moins 5 Go d\'espace disque et une connexion internet pour l\
+- Le fichier LICENSE (lu le 23 décembre 2026) contient un texte BSD-3 plus une condition : les licenciés ne peuvent ni modifier, ni retirer, ni remplacer la marque « Open WebUI », sauf si un déploiement compte au plus 50 utilisateurs finaux sur 30 jours glissants, si le licencié dispose d\'une autoris
+- Le tableau compare huit frontends Ollama par installation et meilleur usage. PromptQuorum a lu le README, la licence et la documentation de chaque projet ; c\'est une comparaison documentaire, pas un test pratique. SillyTavern est le choix pour le jeu de rôle ; Jan, Chatbox et Page Assist n\'exigent
+- Docker, pip ou appli de bureau
+- Appli de bureau ou Docker
+- Selon la page de dépannage de la documentation d\'Open WebUI (lue le 23 décembre 2026), lorsque Open WebUI tourne dans Docker, Ollama sur l\'hôte doit écouter sur 0.0.0.0 (définir OLLAMA_HOST=0.0.0.0), sinon le conteneur ne l\'atteint pas ; la documentation montre aussi --network=host avec OLLAMA_BA
+- Jan, Chatbox et Page Assist s\'installent comme des applications ordinaires, sans Docker. Jan (Windows, macOS, Linux ; Apache-2.0 selon son fichier LICENSE) exécute ses propres modèles avec un moteur llama.cpp intégré et, selon la documentation de Jan, peut utiliser Ollama comme point de terminaison
+- Sur la licence de Chatbox : son dépôt GitHub est la « Community Edition » sous GPLv3 et indique que le code est synchronisé avec un dépôt pro distinct, les installateurs viennent de chatboxai.app, et la page des conditions d\'utilisation de Chatbox interdit de copier ou de modifier l\'application ou
+- Page Assist (MIT) est une extension de navigateur pour Chrome, Firefox et Edge qui dialogue avec vos modèles Ollama depuis n\'importe quelle page web. En cas d\'erreur 403, la FAQ d\'Ollama demande d\'autoriser l\'origine de l\'extension : OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari
+- Sous Linux, la page de téléchargement d\'Ollama ne proposait que la commande install.sh, sans application de bureau, le 23 décembre 2026. Alpaca est un client Linux pour Ollama distribué via Flathub ; son README le décrit comme un client Ollama pour gérer plusieurs modèles et discuter avec eux, et s
+- PromptQuorum a lu ces versions le 23 décembre 2026 sur les pages de versions GitHub des projets : Open WebUI 0.14.3 (18 décembre ; ${ST.fr('open-webui')} étoiles), Open WebUI Desktop 0.1.4 (2 novembre), SillyTavern 1.20.1 (20 décembre ; ${ST.fr('sillytavern')}), Jan 0.8.8 (28 octobre ; ${ST.fr('jan'
+- Oui, il est gratuit à auto-héberger. Son fichier LICENSE contient un texte BSD-3 plus une condition : la marque « Open WebUI » ne peut être ni modifiée ni retirée, sauf si un déploiement compte au plus 50 utilisateurs finaux sur 30 jours glissants, ou si le licencié a une autorisation écrite ou une 
+- Oui. Exécutez `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` puis ouvrez localhost:3000 ; selon la documentation d\'Open WebUI, l\'image cherche Ollama à host.docker.inter
+- Open WebUI (aussi sous forme d\'Open WebUI Desktop), SillyTavern, Jan, Chatbox et AnythingLLM fonctionnent sous Windows, macOS et Linux, et Page Assist dans Chrome, Firefox et Edge sur ces trois systèmes. Alpaca n\'existe que pour Linux. L\'application d\'Ollama n\'existe que pour macOS et Windows ;
+- Oui. Jan, Chatbox, Page Assist et Open WebUI Desktop s\'installent comme des applications ordinaires, et Open WebUI fonctionne aussi avec pip. Dans Jan, ajoutez Ollama comme point de terminaison personnalisé avec http://localhost:11434/v1 ; dans Chatbox, choisissez Ollama comme fournisseur. Pour le 
+- Pourquoi mon frontend Ollama affiche-t-il une erreur 403 ou aucune connexion ?
+- Selon la FAQ d\'Ollama, Ollama n\'écoute par défaut que sur 127.0.0.1:11434. Une extension de navigateur comme Page Assist exige que son origine soit autorisée : OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Selon la documentation d\'Open WebUI, Open WebUI dans Dock
+- [Open WebUI : LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — texte de la licence et condition de marque (en anglais)
+- [Documentation Open WebUI : modèles inaccessibles](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, réseau hôte, pas d\'authentification (en anglais)
+- [Documentation Open WebUI : démarrage rapide](https://docs.openwebui.com/getting-started/quick-start) — installation Docker et pip, Python 3.11 et 3.12 (en anglais)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — plateformes, prérequis, AGPL-3.0, version 0.1.4 (en anglais)
+- [SillyTavern : README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 ou supérieur, licence AGPL (en anglais)
+- [Jan : documentation des points de terminaison personnalisés](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — URL de base d\'Ollama http://localhost:11434/v1 (en anglais)
+- [Jan : LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 avec demande d\'attribution (en anglais)
+- [Chatbox : README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, plateformes (en anglais)
+- [Chatbox : conditions d\'utilisation](https://chatboxai.app/en/terms) — copie, modification et conditions de licence commerciale (en anglais)
+- [Chatbox : guide Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — choisir Ollama comme fournisseur, configuration distante (en anglais)
+- [Page Assist : README](https://github.com/n4ze3m/page-assist) — navigateurs pris en charge, licence MIT, fournisseur Ollama (en anglais)
+- [Ollama : FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS pour les extensions de navigateur (en anglais)
+- [Ollama : page de téléchargement](https://ollama.com/download) — Linux proposé via install.sh (en anglais)
+- [Ollama : nouvelle application (blog)](https://ollama.com/blog/new-app) — application pour macOS et Windows, dépôt de fichiers (en anglais)
+- [Alpaca : README](https://github.com/Jeffser/Alpaca) — client Ollama pour Linux, Flathub (en anglais)
+- [AnythingLLM : README](https://github.com/Mintplex-Labs/anything-llm) — bureau et Docker, fournisseur Ollama, multi-utilisateur seulement dans Docker (en anglais)
+- PromptQuorumの既定の候補はOpen WebUI。Docker/pip、RAG対応。Jan・Chatbox・Page AssistはDocker不要、ロールプレイならSillyTavernです。
+- PromptQuorumが既定の候補とするOllamaフロントエンドはOpen WebUIです。セルフホストは無料で、Docker、pip、デスクトップアプリで導入でき、文書チャット(RAG)とマルチユーザーに対応します。JanとChatboxはサーバー不要、SillyTavernはロールプレイ向きで、OllamaのアプリはmacOSとWindowsで基本的なチャットに対応します。
+- Open WebUIは、PromptQuorumが多くの人に既定の候補とするフロントエンドです。セルフホストは無料で、Docker、pip、デスクトップアプリで導入でき、RAG(文書とのチャット)とマルチユーザーアカウントに対応します。JanとChatboxはサーバー不要のデスクトップアプリ、SillyTavernはロールプレイ向け、Ollama公式アプリはmacOSとWindowsで基本的なチャットに対応します。PromptQuorumは各プロジェクトのREADME、ライセンス、ドキュメントを比較しました(2026年12月23日に読み取った)。実機テストではありません。
+- Open WebUI:既定の候補、Docker・pip・デスクトップアプリ、RAG、Windows・macOS・Linux対応
+- JanとChatbox:デスクトップアプリでDocker不要、Janは独自エンジン、ChatboxはOllamaに接続
+- Open WebUIはPromptQuorumの既定の候補です。RAG、ユーザーアカウント、複数のOllama接続に対応し、セルフホストは無料で、Docker、pip、Open WebUI Desktopアプリで導入できます
+- Open WebUIのライセンスはBSD-3の本文にブランド条件を加えたもので、PromptQuorumはOSIのオープンソースではなくソース公開型(source-available)に分類します。SillyTavern(AGPL-3.0)、Jan(Apache-2.0)、Page Assist(MIT)はリポジトリでオープンソースライセンスを示しています。ChatboxのリポジトリはGPL-3.0ですが、ChatboxのTermsはアプリの複製と改変を制限しています
+- Jan、Chatbox、Page AssistはDocker不要です。ChatboxとPage AssistはOllamaに接続し、Janは独自のモデルを実行し、Ollamaにも接続できます
+- SillyTavernはロールプレイとキャラクターカード向けで、Node.js 20以上またはDockerで動きます
+- OllamaにはLinux用アプリがありません。2026年12月23日時点でollama.comがLinux向けに示していたのはinstall.shコマンドのみです。Alpaca(Flathub)はOllama向けのLinuxクライアントで、Open WebUI Desktopは.debとAppImageを提供しています
+- <strong>Open WebUIは、Ollamaのフロントエンド(フロントエンド、Web UI、GUIとも呼ばれます)のうち、PromptQuorumが多くの人に既定の候補とするものです。セルフホストは無料で、Docker、pip、Open WebUI Desktopアプリで導入でき、RAG、マルチユーザーアカウント、複数のOllama接続を追加します。Dockerコマンドではブラウザでlocalhost:3000、pipではlocalhost:8080で開き、Windows、macOS、Linuxで動きます。</strong>
+- Open WebUI Desktop(2026年11月2日のバージョン0.1.4、READMEによるとAGPL-3.0)は、macOS 12以上、Windows 10以上、Linux(.debとAppImage、リリースページにSnapとFlatpak)でOpen WebUIの導入と起動を代行します。5GB以上のディスク容量と、インストールと更新のためのインターネット接続が必要です。バージョン0.1.4は初期のリリースです。
+- LICENSEファイル(2026年12月23日に読み取った)はBSD-3の本文に条件を加えたものです。ライセンス利用者は「Open WebUI」のブランド表示を変更、削除、置換できません。ただし、直近30日間のエンドユーザーが50人以下の場合、書面による許可がある場合、またはエンタープライズライセンスがある場合は例外です。PromptQuorumはこれをOSIのオープンソースではなくソース公開型に分類します。
+- 表はOllama向けの8つのフロントエンドを導入方法と適した用途で比較します。PromptQuorumは各プロジェクトのREADME、ライセンス、ドキュメントを読みました。これはドキュメントの比較であり、実機テストではありません。ロールプレイにはSillyTavernが向いており、Jan、Chatbox、Page Assistはサーバー不要です。
+- Open WebUIドキュメントのトラブルシューティングページ(2026年12月23日に読み取った)によると、Open WebUIをDockerで動かす場合、ホスト側のOllamaは0.0.0.0で待ち受ける必要があります(OLLAMA_HOST=0.0.0.0を設定)。そうしないとコンテナから届きません。同ドキュメントには、--network=hostとOLLAMA_BASE_URL=http://127.0.0.1:11434の組み合わせも示されており、その場合Open WebUIはlocalhost:8080になります。同ドキュメントは、OllamaのAPIが認証を必要としないとも述べて
+- Jan、Chatbox、Page Assistは通常のアプリと同様にインストールでき、Dockerは不要です。Jan(Windows、macOS、Linux、LICENSEファイルによるとApache-2.0)は内蔵のllama.cppエンジンで独自のモデルを実行し、Janのドキュメントによると、ベースURLhttp://localhost:11434/v1のカスタムエンドポイントとしてOllamaも使えます。Chatbox(Windows、macOS、Linux、iOS、Android、Web)はOllamaをモデルプロバイダーとして挙げており、Chatboxのガイドによると、設定でOlla
+- Chatboxのライセンスについて。GitHubリポジトリはGPLv3の「Community Edition」で、別のproリポジトリとコードを同期していると記しています。インストーラーはchatboxai.appから配布され、ChatboxのTerms & Conditionsページはアプリの複製、改変、派生版の作成を認めないとしています(2026年12月23日に読み取った)。Chatboxを再配布または改変する前に、両方の文書を読んでください。
+- Page Assist(MIT)はChrome、Firefox、Edge用のブラウザ拡張機能で、任意のWebページからOllamaのモデルと会話できます。403エラーが出る場合、OllamaのFAQはOLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*で拡張機能のオリジンを許可するよう案内しています。日本語の導入解説としては、Page AssistのREADMEが紹介する[Page Assistの使い方(note)](https://note.com/lucas_san/n/nf00d01a
+- Linuxでは、2026年12月23日時点でOllamaのダウンロードページが示していたのはinstall.shコマンドのみで、デスクトップアプリはありませんでした。AlpacaはFlathubで配布されるOllama向けのLinuxクライアントで、READMEは複数のモデルの管理と会話ができるOllamaクライアントと説明しており、最新リリース(9.2.5)は2026年8月3日付です。AnythingLLM(MIT)はMac、Windows、Linux向けのデスクトップアプリまたはDockerで動き、対応するLLMプロバイダーとしてOllamaを挙げています。READMEによると、マルチユー
+- 導入ガイドと完全なランキングは、<a href="/ja/local-llms/best-local-llm-frontends" class="text-primary hover:underline">ローカルLLMフロントエンドのおすすめガイド</a>をご覧ください。
+- PromptQuorumは2026年12月23日に各プロジェクトのGitHubリリースページで次のバージョンを読み取りました。Open WebUI 0.14.3(12月18日、スター数${ST.ja('open-webui')})、Open WebUI Desktop 0.1.4(11月2日)、SillyTavern 1.20.1(12月20日、${ST.ja('sillytavern')})、Jan 0.8.8(10月28日、${ST.ja('jan')})、Chatbox 1.25.1(12月18日、${ST.ja('chatbox')})、Page Assist 1.5.97(12月20
+- はい、セルフホストは無料です。LICENSEファイルはBSD-3の本文に条件を加えたもので、「Open WebUI」のブランド表示は、直近30日間のエンドユーザーが50人以下の場合、書面による許可がある場合、またはエンタープライズライセンスがある場合を除き、変更も削除もできません。このためPromptQuorumはOSIのオープンソースではなくソース公開型に分類します。
+- はい。`docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`を実行してlocalhost:3000を開きます。Open WebUIのドキュメントによると、イメージはhost.docker.internal:11434でOllamaを探します。Dockerなしの場合は、Python 3.11または3.12
+- Open WebUI(Open WebUI Desktopも含む)、SillyTavern、Jan、Chatbox、AnythingLLMはWindows、macOS、Linuxで動き、Page AssistはいずれのOSのChrome、Firefox、Edgeで動きます。AlpacaはLinux専用です。OllamaのアプリはmacOSとWindowsのみで、2026年12月23日時点でollama.comがLinux向けに示していたのはinstall.shコマンドのみです。
+- SillyTavernをOllamaで使えますか?
+- はい。SillyTavernでAPI Connectionsを開き、Text Completionを選び、Ollamaを選択してhttp://localhost:11434を入力します。並べて比較するには、<a href="/ja/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>をご覧ください。
+- はい。Jan、Chatbox、Page Assist、Open WebUI Desktopは通常のアプリとして導入でき、Open WebUIもpipで動きます。JanではOllamaをhttp://localhost:11434/v1のカスタムエンドポイントとして追加し、ChatboxではプロバイダーにOllamaを選びます。ランタイム自体については<a href="/ja/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>をご覧ください。
+- Ollamaのフロントエンドに403エラーが出る、または接続できないのはなぜですか?
+- OllamaのFAQによると、Ollamaは既定で127.0.0.1:11434のみで待ち受けます。Page Assistのようなブラウザ拡張機能では、そのオリジンを許可する必要があります(OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*)。Open WebUIのドキュメントによると、DockerのOpen WebUIがOllamaに届くのは、Ollamaが0.0.0.0で待ち受ける場合(OLLAMA_HOST=0.0.0.0)か、コンテナがホストネットワークを使う場合に限られます。同ド
+- [Open WebUI:LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — ライセンス本文とブランド条件(英語)
+- [Open WebUIドキュメント:モデルに接続できない場合](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST、host.docker.internal、ホストネットワーク、認証なし(英語)
+- [Open WebUIドキュメント:クイックスタート](https://docs.openwebui.com/getting-started/quick-start) — DockerとpipでのインストールとPython 3.11・3.12(英語)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — 対応プラットフォーム、要件、AGPL-3.0、バージョン0.1.4(英語)
+- [SillyTavern:README](https://github.com/SillyTavern/SillyTavern) — Node.js 20以上、AGPLライセンス(英語)
+- [Jan:カスタムエンドポイントのドキュメント](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — OllamaのベースURL http://localhost:11434/v1(英語)
+- [Jan:LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — 表示の依頼付きApache License 2.0(英語)
+- [Chatbox:README](https://github.com/chatboxai/chatbox) — Community Edition、GPLv3、対応プラットフォーム(英語)
+- [Chatbox:Terms & Conditions](https://chatboxai.app/en/terms) — 複製、改変、商用ライセンスの条件(英語)
+- [Chatbox:Ollamaガイド](https://docs.chatboxai.app/en/guides/providers/ollama) — プロバイダーにOllamaを選ぶ、リモート設定(英語)
+- [Page Assist:README](https://github.com/n4ze3m/page-assist) — 対応ブラウザ、MITライセンス、Ollamaプロバイダー(英語)
+- [Page Assistの使い方(note、日本語)](https://note.com/lucas_san/n/nf00d01a02c3a) — READMEが紹介する日本語の解説
+- [Ollama:FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — ブラウザ拡張機能向けのOLLAMA_HOSTとOLLAMA_ORIGINS(英語)
+- [Ollama:ダウンロードページ](https://ollama.com/download) — Linuxはinstall.shとして提供(英語)
+- [Ollama:新しいアプリ(ブログ)](https://ollama.com/blog/new-app) — macOSとWindows向けアプリ、ファイルのドロップ(英語)
+- [Alpaca:README](https://github.com/Jeffser/Alpaca) — Linux向けOllamaクライアント、Flathub(英語)
+- [AnythingLLM:README](https://github.com/Mintplex-Labs/anything-llm) — デスクトップとDocker、Ollamaプロバイダー、マルチユーザーはDockerのみ(英語)
+- PromptQuorum 为 Ollama 默认推荐的前端是 Open WebUI：可免费自托管，用 Docker、pip 或桌面应用安装，支持文档聊天（RAG）和多用户账户。Jan 和 Chatbox 无需服务器，SillyTavern 适合角色扮演，Ollama 自带应用在 macOS 和 Windows 上提供基础聊天。
+- Open WebUI 是 PromptQuorum 对多数用户的默认推荐：可免费自托管，用 Docker、pip 或桌面应用安装，并提供 RAG（与文档对话）和多用户账户。Jan 和 Chatbox 是无需服务器的桌面应用，SillyTavern 为角色扮演而设计，Ollama 自带应用在 macOS 和 Windows 上提供基础聊天。PromptQuorum 比较了各项目的 README、许可证和文档（2026年12月23日读取），这不是实测。
+- Open WebUI：默认推荐，Docker、pip 或桌面应用，支持 RAG，可用于 Windows、macOS、Linux
+- Jan 和 Chatbox：桌面应用，无需 Docker；Jan 自带引擎，Chatbox 连接 Ollama
+- Open WebUI 是 PromptQuorum 的默认推荐：支持 RAG、用户账户和多个 Ollama 连接，可免费自托管；用 Docker、pip 或 Open WebUI Desktop 应用安装
+- Open WebUI 的许可证是 BSD-3 文本加品牌条件，PromptQuorum 将其归为源码可见（source-available），而非 OSI 认可的开源。SillyTavern（AGPL-3.0）、Jan（Apache-2.0）和 Page Assist（MIT）在各自仓库中使用开源许可证；Chatbox 仓库为 GPL-3.0，但 Chatbox 的条款页限制复制和修改该应用
+- Jan、Chatbox 和 Page Assist 无需 Docker；Chatbox 和 Page Assist 连接 Ollama，Jan 运行自带模型，也可连接 Ollama
+- Ollama 没有 Linux 应用：2026年12月23日 ollama.com 只为 Linux 提供 install.sh 命令；Alpaca（Flathub）是 Ollama 的 Linux 客户端，Open WebUI Desktop 提供 .deb 和 AppImage 包
+- Open WebUI 是 Ollama 的默认推荐
+- <strong>在 Ollama 前端（也称 front end、Web UI 或 GUI）中，Open WebUI 是 PromptQuorum 对多数人的默认推荐：可免费自托管，用 Docker、pip 或 Open WebUI Desktop 应用安装，并提供 RAG、多用户账户和多个 Ollama 连接。用 Docker 命令时在浏览器打开 localhost:3000，用 pip 时为 localhost:8080，支持 Windows、macOS 和 Linux。</strong>
+- Open WebUI Desktop（2026年11月2日的 0.1.4 版，据其 README 为 AGPL-3.0）可在 macOS 12+、Windows 10+ 和 Linux（.deb 和 AppImage；发布页另有 Snap 和 Flatpak）上为你安装并启动 Open WebUI。它需要 5 GB 以上磁盘空间，安装和更新需要联网。0.1.4 版仍是早期版本。
+- LICENSE 文件（2026年12月23日读取）是 BSD-3 文本加一项条件：被许可方不得更改、移除或替换“Open WebUI”品牌，除非部署在连续 30 天内的最终用户不超过 50 人、获得书面许可或持有企业许可证。PromptQuorum 将其归为源码可见，而非 OSI 认可的开源。
+- 下表按安装方式和最佳用途比较八个 Ollama 前端。PromptQuorum 阅读了各项目的 README、许可证和文档，这是文档比较，不是实测。SillyTavern 适合角色扮演；Jan、Chatbox 和 Page Assist 无需服务器。
+- 据 Open WebUI 文档的故障排查页（2026年12月23日读取），Open WebUI 在 Docker 中运行时，主机上的 Ollama 必须监听 0.0.0.0（设置 OLLAMA_HOST=0.0.0.0），否则容器无法访问；文档也给出 --network=host 配合 OLLAMA_BASE_URL=http://127.0.0.1:11434 的做法，此后 Open WebUI 位于 localhost:8080。同一文档指出 Ollama 的 API 不需要身份验证，任何能访问 11434 端口的人都可以使用：请放在防火墙之后，不要暴露到互联网。
+- Jan、Chatbox 和 Page Assist 像普通应用一样安装，无需 Docker。Jan（Windows、macOS、Linux；据 LICENSE 文件为 Apache-2.0）用内置的 llama.cpp 引擎运行自带模型，据 Jan 文档，也可把 Ollama 作为自定义端点使用，基础 URL 为 http://localhost:11434/v1。Chatbox（Windows、macOS、Linux、iOS、Android 和网页）将 Ollama 列为模型提供方；据 Chatbox 指南，在设置中选择 Ollama，正在运行的本地模型就会出现在模型列表中。
+- 关于 Chatbox 的许可证：其 GitHub 仓库是 GPLv3 的“Community Edition”，并说明代码会与另一个 pro 仓库同步；安装包来自 chatboxai.app，Chatbox 的条款与条件页面不允许复制或修改该应用，也不允许制作衍生版本（2026年12月23日读取）。重新分发或修改 Chatbox 之前，请阅读这两份文件。
+- Page Assist（MIT）是 Chrome、Firefox 和 Edge 的浏览器扩展，可在任意网页上与你的 Ollama 模型聊天。若出现 403 错误，Ollama 的 FAQ 要求用 OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://* 允许扩展的来源。Ollama 自带的桌面应用（macOS、Windows）提供基础聊天和文件拖放，无需再装其他东西。
+- 在 Linux 上，2026年12月23日 Ollama 下载页只提供 install.sh 命令，没有桌面应用。Alpaca 是通过 Flathub 分发的 Ollama Linux 客户端；其 README 称它是用于管理多个模型并与之聊天的 Ollama 客户端，最新版本（9.2.5）发布于 2026年8月3日。AnythingLLM（MIT）可作为 Mac、Windows 和 Linux 的桌面应用或在 Docker 中运行，并将 Ollama 列为受支持的 LLM 提供方；据其 README，多用户模式仅限 Docker 版。
+- 安装指南和完整排名，请见<a href="/zh/local-llms/best-local-llm-frontends" class="text-primary hover:underline">最佳本地 LLM 前端指南</a>。
+- PromptQuorum 于 2026年12月23日在各项目的 GitHub 发布页读取了以下版本：Open WebUI 0.14.3（12月18日；星标 ${ST.zh('open-webui')}）、Open WebUI Desktop 0.1.4（11月2日）、SillyTavern 1.20.1（12月20日；${ST.zh('sillytavern')}）、Jan 0.8.8（10月28日；${ST.zh('jan')}）、Chatbox 1.25.1（12月18日；${ST.zh('chatbox')}）、Page Assist 1.5.97（12月20日；${ST.zh('pag
+- 是的，可免费自托管。其 LICENSE 文件是 BSD-3 文本加一项条件：“Open WebUI”品牌不得更改或移除，除非部署在连续 30 天内的最终用户不超过 50 人，或获得书面许可或企业许可证。因此 PromptQuorum 将其归为源码可见，而非 OSI 认可的开源。
+- Open WebUI 能配合 Ollama 使用吗？
+- 可以。运行 `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` 并打开 localhost:3000；据 Open WebUI 文档，镜像会在 host.docker.internal:11434 查找 Ollama。不用 Docker 时，在 Python 3.11 或 3.12 下运行 `pip
+- 哪个 Ollama 前端能在 Linux 和 Windows 上运行？
+- Open WebUI（包括 Open WebUI Desktop）、SillyTavern、Jan、Chatbox 和 AnythingLLM 可在 Windows、macOS 和 Linux 上运行，Page Assist 可在这三个系统的 Chrome、Firefox 和 Edge 中运行。Alpaca 仅限 Linux。Ollama 自带应用只支持 macOS 和 Windows；2026年12月23日 ollama.com 只为 Linux 提供 install.sh 命令。
+- 可以用 SillyTavern 连接 Ollama 吗？
+- 可以。在 SillyTavern 中打开 API Connections，选择 Text Completion，选择 Ollama 并输入 http://localhost:11434。想看并排对比，请见 <a href="/zh/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>。
+- 有。Jan、Chatbox、Page Assist 和 Open WebUI Desktop 像普通应用一样安装，Open WebUI 也可用 pip 运行。在 Jan 中把 Ollama 添加为自定义端点，地址为 http://localhost:11434/v1；在 Chatbox 中选择 Ollama 作为提供方。关于运行时本身，请见 <a href="/zh/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>。
+- 为什么我的 Ollama 前端显示 403 错误或无法连接？
+- 据 Ollama 的 FAQ，Ollama 默认只监听 127.0.0.1:11434。Page Assist 这类浏览器扩展需要允许其来源：OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*。据 Open WebUI 文档，Docker 中的 Open WebUI 只有在 Ollama 监听 0.0.0.0（OLLAMA_HOST=0.0.0.0）或容器使用主机网络时才能访问 Ollama。该文档指出 Ollama 的 API 不需要身份验证，因此不要把 11434 端口暴露到互联网。
+- [Open WebUI：LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — 许可证文本和品牌条件（英文）
+- [Open WebUI 文档：无法访问模型](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST、host.docker.internal、主机网络、无身份验证（英文）
+- [Open WebUI 文档：快速开始](https://docs.openwebui.com/getting-started/quick-start) — Docker 和 pip 安装，Python 3.11 和 3.12（英文）
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — 平台、要求、AGPL-3.0、0.1.4 版（英文）
+- [SillyTavern：README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 或更高，AGPL 许可证（英文）
+- [Jan：自定义端点文档](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama 基础 URL http://localhost:11434/v1（英文）
+- [Jan：LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 及署名请求（英文）
+- [Chatbox：README](https://github.com/chatboxai/chatbox) — Community Edition、GPLv3、平台（英文）
+- [Chatbox：条款与条件](https://chatboxai.app/en/terms) — 复制、修改和商业许可条款（英文）
+- [Chatbox：Ollama 指南](https://docs.chatboxai.app/en/guides/providers/ollama) — 选择 Ollama 作为提供方、远程设置（英文）
+- [Page Assist：README](https://github.com/n4ze3m/page-assist) — 支持的浏览器、MIT 许可证、Ollama 提供方（英文）
+- [Ollama：FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — 浏览器扩展所需的 OLLAMA_HOST 和 OLLAMA_ORIGINS（英文）
+- [Ollama：下载页](https://ollama.com/download) — Linux 以 install.sh 提供（英文）
+- [Ollama：新应用（博客）](https://ollama.com/blog/new-app) — macOS 和 Windows 应用、文件拖放（英文）
+- [Alpaca：README](https://github.com/Jeffser/Alpaca) — Ollama 的 Linux 客户端，Flathub（英文）
+- [AnythingLLM：README](https://github.com/Mintplex-Labs/anything-llm) — 桌面和 Docker、Ollama 提供方、多用户仅限 Docker（英文）
+- La opción por defecto de PromptQuorum para Ollama es Open WebUI: gratis de autoalojar, se instala con Docker, pip o una app de escritorio y ofrece chat con documentos (RAG) y cuentas multiusuario. Jan y Chatbox no necesitan servidor, SillyTavern sirve para roleplay y la app de Ollama cubre el chat b
+- Open WebUI es la opción por defecto de PromptQuorum para la mayoría de personas: es gratis de autoalojar, se instala con Docker, pip o una app de escritorio y añade RAG (chat con documentos) y cuentas multiusuario. Jan y Chatbox son apps de escritorio sin servidor, SillyTavern está hecho para rolepl
+- Open WebUI: opción por defecto, Docker, pip o app de escritorio, RAG, en Windows, macOS y Linux
+- Jan y Chatbox: apps de escritorio, sin Docker; Jan trae su propio motor, Chatbox se conecta a Ollama
+- Open WebUI es la opción por defecto de PromptQuorum: RAG, cuentas de usuario y varias conexiones a Ollama, gratis de autoalojar; se instala con Docker, pip o la app Open WebUI Desktop
+- La licencia de Open WebUI es texto BSD-3 más una condición de marca, por lo que PromptQuorum la considera source-available y no open source de la OSI. SillyTavern (AGPL-3.0), Jan (Apache-2.0) y Page Assist (MIT) llevan licencias open source en sus repositorios; el repositorio de Chatbox es GPL-3.0, 
+- Ollama no tiene app para Linux: el 23 de diciembre de 2026 ollama.com ofrecía para Linux solo el comando install.sh; Alpaca (Flathub) es un cliente de Ollama para Linux y Open WebUI Desktop incluye paquetes .deb y AppImage
+- <strong>Open WebUI es la opción por defecto de PromptQuorum entre los frontends de Ollama (también llamados front end, interfaz web o GUI) para la mayoría de personas: es gratis de autoalojar, se instala con Docker, pip o la app Open WebUI Desktop y añade RAG, cuentas multiusuario y varias conexione
+- Open WebUI Desktop (versión 0.1.4 del 2 de noviembre de 2026, AGPL-3.0 según su README) instala e inicia Open WebUI por ti en macOS 12+, Windows 10+ y Linux (.deb y AppImage; Snap y Flatpak en su página de versiones). Necesita 5 GB o más de disco y conexión a internet para instalar y actualizar. En 
+- El archivo LICENSE (leído el 23 de diciembre de 2026) es texto BSD-3 más una condición: los licenciatarios no pueden alterar, quitar ni sustituir la marca «Open WebUI», salvo que un despliegue tenga como máximo 50 usuarios finales en un periodo móvil de 30 días, o que el licenciatario tenga permiso 
+- La tabla compara ocho frontends para Ollama por instalación y mejor uso. PromptQuorum leyó el README, la licencia y la documentación de cada proyecto; es una comparación documental, no una prueba práctica. SillyTavern es la opción para roleplay; Jan, Chatbox y Page Assist no necesitan servidor.
+- Docker, pip o app de escritorio
+- Cliente Linux para Ollama
+- App de escritorio o Docker
+- Según la página de solución de problemas de la documentación de Open WebUI (leída el 23 de diciembre de 2026), cuando Open WebUI se ejecuta en Docker, Ollama en el host debe escuchar en 0.0.0.0 (define OLLAMA_HOST=0.0.0.0) o el contenedor no lo alcanza; la documentación también muestra --network=hos
+- Jan, Chatbox y Page Assist se instalan como apps normales, sin Docker. Jan (Windows, macOS, Linux; Apache-2.0 según su archivo LICENSE) ejecuta sus propios modelos con un motor llama.cpp integrado y, según la documentación de Jan, puede usar Ollama como endpoint personalizado con la URL base http://
+- Sobre la licencia de Chatbox: su repositorio de GitHub es la «Community Edition» bajo GPLv3 e indica que el código se sincroniza con un repositorio pro aparte, los instaladores vienen de chatboxai.app y la página de términos y condiciones de Chatbox prohíbe copiar o modificar la app o crear versione
+- Page Assist (MIT) es una extensión de navegador para Chrome, Firefox y Edge que chatea con tus modelos de Ollama desde cualquier página web. Si recibe un error 403, las preguntas frecuentes de Ollama indican que hay que permitir el origen de la extensión con OLLAMA_ORIGINS=chrome-extension://*,moz-e
+- En Linux, la página de descarga de Ollama ofrecía solo el comando install.sh y ninguna app de escritorio el 23 de diciembre de 2026. Alpaca es un cliente de Ollama para Linux distribuido en Flathub; su README lo describe como un cliente de Ollama para gestionar varios modelos y chatear con ellos, y 
+- PromptQuorum leyó estas versiones el 23 de diciembre de 2026 en las páginas de versiones de GitHub de los proyectos: Open WebUI 0.14.3 (18 de diciembre; ${ST.es('open-webui')} estrellas), Open WebUI Desktop 0.1.4 (2 de noviembre), SillyTavern 1.20.1 (20 de diciembre; ${ST.es('sillytavern')}), Jan 0.
+- Sí, es gratis de autoalojar. Su archivo LICENSE es texto BSD-3 más una condición: la marca «Open WebUI» no puede alterarse ni quitarse salvo que un despliegue tenga como máximo 50 usuarios finales en 30 días móviles, o que el licenciatario tenga permiso escrito o una licencia enterprise. Por eso Pro
+- Sí. Ejecuta `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` y abre localhost:3000; según la documentación de Open WebUI, la imagen busca Ollama en host.docker.internal:1143
+- Open WebUI (también como Open WebUI Desktop), SillyTavern, Jan, Chatbox y AnythingLLM funcionan en Windows, macOS y Linux, y Page Assist en Chrome, Firefox y Edge en los tres. Alpaca es solo para Linux. La app propia de Ollama solo existe para macOS y Windows; el 23 de diciembre de 2026 ollama.com o
+- Sí. Jan, Chatbox, Page Assist y Open WebUI Desktop se instalan como apps normales, y Open WebUI también funciona con pip. En Jan añade Ollama como endpoint personalizado con http://localhost:11434/v1; en Chatbox elige Ollama como proveedor. Para el runtime en sí, consulta <a href="/es/prompt-bites/o
+- ¿Por qué mi frontend de Ollama muestra un error 403 o no se conecta?
+- Según las preguntas frecuentes de Ollama, Ollama solo escucha por defecto en 127.0.0.1:11434. Una extensión de navegador como Page Assist necesita que se permita su origen: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Según la documentación de Open WebUI, Open WebU
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — texto de la licencia y condición de marca (en inglés)
+- [Documentación de Open WebUI: modelos inaccesibles](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, red del host, sin autenticación (en inglés)
+- [Documentación de Open WebUI: inicio rápido](https://docs.openwebui.com/getting-started/quick-start) — instalación con Docker y pip, Python 3.11 y 3.12 (en inglés)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — plataformas, requisitos, AGPL-3.0, versión 0.1.4 (en inglés)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 o superior, licencia AGPL (en inglés)
+- [Jan: documentación de endpoints personalizados](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — URL base de Ollama http://localhost:11434/v1 (en inglés)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 con petición de atribución (en inglés)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, plataformas (en inglés)
+- [Chatbox: términos y condiciones](https://chatboxai.app/en/terms) — copia, modificación y condiciones de licencia comercial (en inglés)
+- [Chatbox: guía de Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — elegir Ollama como proveedor, configuración remota (en inglés)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — navegadores compatibles, licencia MIT, proveedor Ollama (en inglés)
+- [Ollama: preguntas frecuentes](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS para extensiones de navegador (en inglés)
+- [Ollama: página de descarga](https://ollama.com/download) — Linux ofrecido como install.sh (en inglés)
+- [Ollama: nueva app (blog)](https://ollama.com/blog/new-app) — app para macOS y Windows, soltar archivos (en inglés)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — cliente de Ollama para Linux, Flathub (en inglés)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — escritorio y Docker, proveedor Ollama, multiusuario solo en Docker (en inglés)
+- A escolha padrão do PromptQuorum para o Ollama é o Open WebUI: gratuito para hospedar você mesmo, instalado com Docker, pip ou app de desktop, com chat com documentos (RAG) e contas multiusuário. Jan e Chatbox dispensam servidor, o SillyTavern serve para roleplay e o app do Ollama cobre o chat básic
+- Melhor frontend para o Ollama?
+- O Open WebUI é a escolha padrão do PromptQuorum para a maioria das pessoas: é gratuito para hospedar você mesmo, instala com Docker, pip ou app de desktop e acrescenta RAG (chat com documentos) e contas multiusuário. Jan e Chatbox são apps de desktop sem servidor, o SillyTavern foi feito para rolepl
+- Open WebUI: escolha padrão, Docker, pip ou app de desktop, RAG, roda no Windows, macOS e Linux
+- Jan e Chatbox: apps de desktop, sem Docker; o Jan tem motor próprio, o Chatbox se conecta ao Ollama
+- SillyTavern: roleplay e cartões de personagem, exige Node.js 20+ ou Docker
+- App do Ollama: chat integrado para macOS e Windows, sem instalar nada extra
+- O Open WebUI é a escolha padrão do PromptQuorum: RAG, contas de usuário e várias conexões com o Ollama, gratuito para hospedar você mesmo; instala com Docker, pip ou o app Open WebUI Desktop
+- A licença do Open WebUI é texto BSD-3 mais uma condição de marca; o PromptQuorum a classifica como source-available, não como open source da OSI. SillyTavern (AGPL-3.0), Jan (Apache-2.0) e Page Assist (MIT) trazem licenças open source em seus repositórios; o repositório do Chatbox é GPL-3.0, mas os 
+- Jan, Chatbox e Page Assist dispensam o Docker; Chatbox e Page Assist se conectam ao Ollama, e o Jan roda seus próprios modelos e também pode se conectar ao Ollama
+- O SillyTavern é a escolha para roleplay e cartões de personagem; roda com Node.js 20+ ou no Docker
+- O Ollama não tem app para Linux: em 23 de dezembro de 2026 o ollama.com oferecia só o comando install.sh para Linux; o Alpaca (Flathub) é um cliente Linux para o Ollama, e o Open WebUI Desktop traz pacotes .deb e AppImage
+- O Open WebUI é a escolha padrão para o Ollama
+- <strong>O Open WebUI é a escolha padrão do PromptQuorum entre os frontends do Ollama (também chamados de front end, interface web ou GUI) para a maioria das pessoas: é gratuito para hospedar você mesmo, instala com Docker, pip ou o app Open WebUI Desktop e acrescenta RAG, contas multiusuário e vária
+- O Open WebUI Desktop (versão 0.1.4 de 2 de novembro de 2026, AGPL-3.0 segundo o README) instala e inicia o Open WebUI para você no macOS 12+, Windows 10+ e Linux (.deb e AppImage; Snap e Flatpak na página de versões). Exige 5 GB ou mais de disco e conexão com a internet para instalar e atualizar. Na
+- O arquivo LICENSE (lido em 23 de dezembro de 2026) é texto BSD-3 mais uma condição: licenciados não podem alterar, remover ou substituir a marca "Open WebUI", exceto se a implantação tiver no máximo 50 usuários finais em 30 dias corridos, se houver permissão por escrito ou uma licença enterprise. O 
+- A tabela compara oito frontends do Ollama por instalação e melhor uso. O PromptQuorum leu o README, a licença e a documentação de cada projeto; é uma comparação documental, não um teste prático. O SillyTavern é a escolha para roleplay; Jan, Chatbox e Page Assist não exigem servidor.
+- Docker, pip ou app de desktop
+- Cliente Linux para o Ollama
+- Segundo a página de solução de problemas da documentação do Open WebUI (lida em 23 de dezembro de 2026), quando o Open WebUI roda no Docker, o Ollama no host precisa escutar em 0.0.0.0 (defina OLLAMA_HOST=0.0.0.0) ou o contêiner não o alcança; a documentação também mostra --network=host com OLLAMA_B
+- Jan, Chatbox e Page Assist instalam como apps comuns, sem Docker. O Jan (Windows, macOS, Linux; Apache-2.0 segundo o arquivo LICENSE) roda seus próprios modelos com um motor llama.cpp integrado e, segundo a documentação do Jan, pode usar o Ollama como endpoint personalizado com a URL base http://loc
+- Sobre a licença do Chatbox: o repositório no GitHub é a "Community Edition" sob GPLv3 e informa que o código é sincronizado com um repositório pro separado, os instaladores vêm de chatboxai.app e a página de Termos do Chatbox proíbe copiar ou modificar o app ou criar versões derivadas (lida em 23 de
+- O Page Assist (MIT) é uma extensão para Chrome, Firefox e Edge que conversa com seus modelos do Ollama em qualquer página. Em caso de erro 403, o FAQ do Ollama manda liberar a origem da extensão com OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. O app de desktop do p
+- No Linux, a página de download do Ollama oferecia só o comando install.sh e nenhum app de desktop em 23 de dezembro de 2026. O Alpaca é um cliente Linux para o Ollama distribuído pelo Flathub; seu README o descreve como um cliente do Ollama para gerenciar vários modelos e conversar com eles, e sua v
+- O PromptQuorum leu estas versões em 23 de dezembro de 2026 nas páginas de versões do GitHub dos projetos: Open WebUI 0.14.3 (18 de dezembro; ${ST.pt('open-webui')} estrelas), Open WebUI Desktop 0.1.4 (2 de novembro), SillyTavern 1.20.1 (20 de dezembro; ${ST.pt('sillytavern')}), Jan 0.8.8 (28 de outu
+- Respostas rápidas sobre frontends do Ollama
+- Sim, é gratuito para hospedar você mesmo. O arquivo LICENSE é texto BSD-3 mais uma condição: a marca "Open WebUI" não pode ser alterada nem removida, exceto se a implantação tiver no máximo 50 usuários finais em 30 dias corridos, ou se houver permissão por escrito ou licença enterprise. Por isso o P
+- Sim. Execute `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` e abra localhost:3000; segundo a documentação do Open WebUI, a imagem procura o Ollama em host.docker.internal:
+- Open WebUI (também como Open WebUI Desktop), SillyTavern, Jan, Chatbox e AnythingLLM rodam no Windows, macOS e Linux, e o Page Assist roda no Chrome, Firefox e Edge nos três. O Alpaca é só para Linux. O app próprio do Ollama existe só para macOS e Windows; em 23 de dezembro de 2026 o ollama.com ofer
+- Sim. No SillyTavern abra API Connections, escolha Text Completion, selecione Ollama e informe http://localhost:11434. Para uma comparação lado a lado, veja <a href="/pt/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>.
+- Existe um frontend do Ollama que não precise de Docker?
+- Sim. Jan, Chatbox, Page Assist e Open WebUI Desktop instalam como apps comuns, e o Open WebUI também roda com pip. No Jan adicione o Ollama como endpoint personalizado com http://localhost:11434/v1; no Chatbox escolha Ollama como provedor. Sobre o runtime em si, veja <a href="/pt/prompt-bites/ollama
+- Por que meu frontend do Ollama mostra erro 403 ou falta de conexão?
+- Segundo o FAQ do Ollama, ele escuta por padrão só em 127.0.0.1:11434. Uma extensão de navegador como o Page Assist precisa ter a origem liberada: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Segundo a documentação do Open WebUI, o Open WebUI no Docker só alcança o 
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — texto da licença e condição de marca (em inglês)
+- [Documentação do Open WebUI: modelos inacessíveis](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, rede do host, sem autenticação (em inglês)
+- [Documentação do Open WebUI: início rápido](https://docs.openwebui.com/getting-started/quick-start) — instalação com Docker e pip, Python 3.11 e 3.12 (em inglês)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — plataformas, requisitos, AGPL-3.0, versão 0.1.4 (em inglês)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 ou superior, licença AGPL (em inglês)
+- [Jan: documentação de endpoints personalizados](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — URL base do Ollama http://localhost:11434/v1 (em inglês)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 com pedido de atribuição (em inglês)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, plataformas (em inglês)
+- [Chatbox: Termos e Condições](https://chatboxai.app/en/terms) — cópia, modificação e termos de licença comercial (em inglês)
+- [Chatbox: guia do Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — escolher o Ollama como provedor, configuração remota (em inglês)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — navegadores compatíveis, licença MIT, provedor Ollama (em inglês)
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS para extensões de navegador (em inglês)
+- [Ollama: página de download](https://ollama.com/download) — Linux oferecido como install.sh (em inglês)
+- [Ollama: novo app (blog)](https://ollama.com/blog/new-app) — app para macOS e Windows, arrastar arquivos (em inglês)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — cliente do Ollama para Linux, Flathub (em inglês)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — desktop e Docker, provedor Ollama, multiusuário só no Docker (em inglês)
+- اختيار PromptQuorum الافتراضي لواجهة Ollama هو Open WebUI: مجاني للاستضافة الذاتية، يُثبَّت عبر Docker أو pip أو تطبيق سطح المكتب، مع الدردشة مع المستندات (RAG) وحسابات متعددة المستخدمين. لا يحتاج Jan وChatbox إلى خادم، ويناسب SillyTavern لعب الأدوار، ويغطي تطبيق Ollama الدردشة الأساسية على macOS وW
+- ما أفضل واجهة أمامية لـ Ollama؟
+- Open WebUI هو الاختيار الافتراضي من PromptQuorum لمعظم المستخدمين: مجاني للاستضافة الذاتية، ويُثبَّت عبر Docker أو pip أو تطبيق سطح المكتب، ويضيف RAG (الدردشة مع المستندات) وحسابات متعددة المستخدمين. Jan وChatbox تطبيقان لسطح المكتب بلا خادم، وSillyTavern مصمَّم للعب الأدوار، ويغطي تطبيق Ollama نفسه
+- Open WebUI: الاختيار الافتراضي، Docker أو pip أو تطبيق سطح المكتب، RAG، يعمل على Windows وmacOS وLinux
+- Jan وChatbox: تطبيقان لسطح المكتب بلا Docker؛ لدى Jan محرك خاص، ويتصل Chatbox بـ Ollama
+- SillyTavern: لعب الأدوار وبطاقات الشخصيات، يحتاج Node.js 20+ أو Docker
+- تطبيق Ollama: دردشة مدمجة لـ macOS وWindows، بلا تثبيت إضافي
+- Open WebUI هو الاختيار الافتراضي من PromptQuorum: RAG وحسابات مستخدمين واتصالات متعددة بـ Ollama، مجاني للاستضافة الذاتية؛ يُثبَّت عبر Docker أو pip أو تطبيق Open WebUI Desktop
+- ترخيص Open WebUI نص BSD-3 مع شرط يخص العلامة، ويصنّفه PromptQuorum على أنه متاح المصدر (source-available) لا مفتوح المصدر وفق OSI. يستخدم SillyTavern (AGPL-3.0) وJan (Apache-2.0) وPage Assist (MIT) تراخيص مفتوحة المصدر في مستودعاتها؛ مستودع Chatbox بترخيص GPL-3.0، لكن صفحة شروط Chatbox تقيّد نسخ الت
+- لا يحتاج Jan وChatbox وPage Assist إلى Docker؛ يتصل Chatbox وPage Assist بـ Ollama، ويشغّل Jan نماذجه الخاصة ويمكنه الاتصال بـ Ollama أيضًا
+- SillyTavern هو الخيار للعب الأدوار وبطاقات الشخصيات؛ يعمل بـ Node.js 20+ أو داخل Docker
+- ليس لدى Ollama تطبيق لنظام Linux: في 23 ديسمبر 2026 لم يعرض ollama.com لنظام Linux سوى أمر install.sh؛ وAlpaca (على Flathub) عميل Linux لـ Ollama، ويوفّر Open WebUI Desktop حزمتي .deb وAppImage
+- Open WebUI هو الاختيار الافتراضي لـ Ollama
+- <strong>Open WebUI هو الاختيار الافتراضي من PromptQuorum بين واجهات Ollama الأمامية (وتُسمّى أيضًا front end أو واجهة ويب أو GUI) لمعظم الناس: مجاني للاستضافة الذاتية، ويُثبَّت عبر Docker أو pip أو تطبيق Open WebUI Desktop، ويضيف RAG وحسابات متعددة المستخدمين واتصالات متعددة بـ Ollama. يُفتح في المت
+- يثبّت Open WebUI Desktop (الإصدار 0.1.4 بتاريخ 2 نوفمبر 2026، وترخيصه AGPL-3.0 وفق README) تطبيق Open WebUI ويشغّله نيابةً عنك على macOS 12+ وWindows 10+ وLinux (.deb وAppImage؛ وSnap وFlatpak في صفحة الإصدارات). يحتاج إلى 5 غيغابايت أو أكثر من مساحة القرص واتصال بالإنترنت للتثبيت والتحديث. الإصدار 
+- ملف LICENSE (قُرئ في 23 ديسمبر 2026) نص BSD-3 مع شرط: لا يجوز للمرخَّص لهم تغيير علامة «Open WebUI» أو إزالتها أو استبدالها، إلا إذا لم يتجاوز النشر 50 مستخدمًا نهائيًّا خلال 30 يومًا متتابعة، أو كان لديهم إذن كتابي، أو ترخيص مؤسسي. يصنّف PromptQuorum ذلك على أنه متاح المصدر لا مفتوح المصدر وفق OSI.
+- يقارن الجدول ثماني واجهات أمامية لـ Ollama بحسب التثبيت وأفضل استخدام. قرأ PromptQuorum ملف README والترخيص والوثائق لكل مشروع؛ وهذه مقارنة وثائقية وليست اختبارًا عمليًّا. SillyTavern هو الخيار للعب الأدوار؛ ولا يحتاج Jan وChatbox وPage Assist إلى خادم.
+- معظم المستخدمين، RAG، الفرق
+- لعب الأدوار، بطاقات الشخصيات
+- وفق صفحة استكشاف الأخطاء في وثائق Open WebUI (قُرئت في 23 ديسمبر 2026)، عند تشغيل Open WebUI داخل Docker يجب أن يستمع Ollama على المضيف على 0.0.0.0 (اضبط OLLAMA_HOST=0.0.0.0) وإلا لم تصل إليه الحاوية؛ وتعرض الوثائق أيضًا --network=host مع OLLAMA_BASE_URL=http://127.0.0.1:11434، وعندها يكون Open WebU
+- Jan وChatbox وPage Assist بلا Docker
+- تُثبَّت Jan وChatbox وPage Assist مثل التطبيقات العادية، بلا Docker. يشغّل Jan (Windows وmacOS وLinux؛ وترخيصه Apache-2.0 وفق ملف LICENSE) نماذجه الخاصة بمحرك llama.cpp المدمج، ووفق وثائق Jan يمكنه استخدام Ollama كنقطة نهاية مخصصة بعنوان أساسي http://localhost:11434/v1. ويدرج Chatbox (Windows وmacOS
+- بخصوص ترخيص Chatbox: مستودعه على GitHub هو «Community Edition» بترخيص GPLv3، ويذكر أن الشيفرة تُزامَن مع مستودع pro منفصل، وتأتي المثبّتات من chatboxai.app، وتمنع صفحة الشروط والأحكام في Chatbox نسخ التطبيق أو تعديله أو إنشاء نسخ مشتقة منه (قُرئت في 23 ديسمبر 2026). اقرأ الوثيقتين قبل إعادة توزيع Ch
+- Page Assist (MIT) إضافة متصفح لـ Chrome وFirefox وEdge تتيح الدردشة مع نماذج Ollama من أي صفحة ويب. وإذا ظهر خطأ 403، فإن الأسئلة الشائعة لـ Ollama تطلب السماح بأصل الإضافة عبر OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. ويغطي تطبيق سطح المكتب الخاص بـ Ollama (mac
+- على Linux، لم تعرض صفحة تنزيل Ollama في 23 ديسمبر 2026 سوى أمر install.sh ولم يكن هناك تطبيق لسطح المكتب. Alpaca عميل Linux لـ Ollama يُوزَّع عبر Flathub؛ ويصفه README بأنه عميل Ollama لإدارة عدة نماذج والدردشة معها، وأحدث إصدار له (9.2.5) بتاريخ 3 أغسطس 2026. ويعمل AnythingLLM (MIT) كتطبيق سطح مكتب
+- لأدلة التثبيت والترتيب الكامل، راجع <a href="/ar/local-llms/best-local-llm-frontends" class="text-primary hover:underline">دليل أفضل الواجهات الأمامية لنماذج LLM المحلية</a>.
+- قرأ PromptQuorum هذه الإصدارات في 23 ديسمبر 2026 من صفحات إصدارات GitHub للمشاريع: Open WebUI 0.14.3 (18 ديسمبر؛ ${ST.ar('open-webui')} نجمة)، Open WebUI Desktop 0.1.4 (2 نوفمبر)، SillyTavern 1.20.1 (20 ديسمبر؛ ${ST.ar('sillytavern')})، Jan 0.8.8 (28 أكتوبر؛ ${ST.ar('jan')})، Chatbox 1.25.1 (18 ديسم
+- إجابات سريعة حول الواجهات الأمامية لـ Ollama
+- نعم، مجاني للاستضافة الذاتية. ملف LICENSE فيه نص BSD-3 مع شرط: لا يجوز تغيير علامة «Open WebUI» أو إزالتها إلا إذا لم يتجاوز النشر 50 مستخدمًا نهائيًّا خلال 30 يومًا متتابعة، أو وُجد إذن كتابي أو ترخيص مؤسسي. لذلك يصنّفه PromptQuorum على أنه متاح المصدر لا مفتوح المصدر وفق OSI.
+- نعم. شغّل `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` ثم افتح localhost:3000؛ ووفق وثائق Open WebUI تبحث الصورة عن Ollama على host.docker.internal:11434. وبدون Docker ش
+- أي واجهة أمامية لـ Ollama تعمل على Linux وWindows؟
+- تعمل Open WebUI (ومنها Open WebUI Desktop) وSillyTavern وJan وChatbox وAnythingLLM على Windows وmacOS وLinux، ويعمل Page Assist في Chrome وFirefox وEdge على الأنظمة الثلاثة. وAlpaca لنظام Linux فقط. أما تطبيق Ollama نفسه فلنظامي macOS وWindows فقط؛ وفي 23 ديسمبر 2026 لم يعرض ollama.com لنظام Linux س
+- نعم. في SillyTavern افتح API Connections، واختر Text Completion، ثم Ollama، وأدخل http://localhost:11434. للمقارنة جنبًا إلى جنب راجع <a href="/ar/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI مقابل SillyTavern</a>.
+- هل توجد واجهة أمامية لـ Ollama لا تحتاج إلى Docker؟
+- نعم. تُثبَّت Jan وChatbox وPage Assist وOpen WebUI Desktop مثل التطبيقات العادية، ويعمل Open WebUI أيضًا عبر pip. في Jan أضف Ollama كنقطة نهاية مخصصة بالعنوان http://localhost:11434/v1؛ وفي Chatbox اختر Ollama كمزوّد. وللاطلاع على بيئة التشغيل نفسها راجع <a href="/ar/prompt-bites/ollama-vs-lm-studio
+- لماذا تعرض واجهة Ollama خطأ 403 أو لا تتصل؟
+- وفق الأسئلة الشائعة لـ Ollama، يستمع Ollama افتراضيًّا على 127.0.0.1:11434 فقط. وتحتاج إضافة متصفح مثل Page Assist إلى السماح بأصلها: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. ووفق وثائق Open WebUI لا يصل Open WebUI داخل Docker إلى Ollama إلا إذا استمع Ollama عل
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — نص الترخيص وشرط العلامة (بالإنجليزية)
+- [وثائق Open WebUI: تعذّر الوصول إلى النماذج](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST وhost.docker.internal وشبكة المضيف وعدم وجود مصادقة (بالإنجليزية)
+- [وثائق Open WebUI: البدء السريع](https://docs.openwebui.com/getting-started/quick-start) — التثبيت عبر Docker وpip وPython 3.11 و3.12 (بالإنجليزية)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — المنصات والمتطلبات وAGPL-3.0 والإصدار 0.1.4 (بالإنجليزية)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 أو أحدث، ترخيص AGPL (بالإنجليزية)
+- [Jan: وثائق نقطة النهاية المخصصة](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — العنوان الأساسي لـ Ollama http://localhost:11434/v1 (بالإنجليزية)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 مع طلب الإسناد (بالإنجليزية)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition وGPLv3 والمنصات (بالإنجليزية)
+- [Chatbox: الشروط والأحكام](https://chatboxai.app/en/terms) — النسخ والتعديل وشروط الترخيص التجاري (بالإنجليزية)
+- [Chatbox: دليل Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — اختيار Ollama كمزوّد والإعداد عن بُعد (بالإنجليزية)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — المتصفحات المدعومة وترخيص MIT ومزوّد Ollama (بالإنجليزية)
+- [Ollama: الأسئلة الشائعة](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST وOLLAMA_ORIGINS لإضافات المتصفح (بالإنجليزية)
+- [Ollama: صفحة التنزيل](https://ollama.com/download) — Linux يُعرض عبر install.sh (بالإنجليزية)
+- [Ollama: التطبيق الجديد (مدونة)](https://ollama.com/blog/new-app) — تطبيق لـ macOS وWindows وإسقاط الملفات (بالإنجليزية)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — عميل Ollama لنظام Linux عبر Flathub (بالإنجليزية)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — سطح المكتب وDocker ومزوّد Ollama وتعدد المستخدمين في Docker فقط (بالإنجليزية)
+- PromptQuorum이 Ollama 프론트엔드의 기본 후보로 꼽는 것은 Open WebUI입니다. 무료로 직접 호스팅할 수 있고 Docker, pip, 데스크톱 앱으로 설치하며, 문서 채팅(RAG)과 다중 사용자 계정을 지원합니다. Jan과 Chatbox는 서버가 필요 없고, SillyTavern은 롤플레이에 맞으며, Ollama 앱은 macOS와 Windows에서 기본 채팅을 제공합니다.
+- Open WebUI는 PromptQuorum이 대부분의 사용자에게 기본 후보로 꼽는 프론트엔드입니다. 무료로 직접 호스팅할 수 있고 Docker, pip, 데스크톱 앱으로 설치하며 RAG(문서와 채팅)와 다중 사용자 계정을 더합니다. Jan과 Chatbox는 서버가 필요 없는 데스크톱 앱이고, SillyTavern은 롤플레이용이며, Ollama 자체 앱은 macOS와 Windows에서 기본 채팅을 제공합니다. PromptQuorum은 각 프로젝트의 README, 라이선스, 문서를 비교했습니다(2026년 12월 23일에 읽은 내용이며
+- Open WebUI: 기본 후보, Docker·pip·데스크톱 앱, RAG, Windows·macOS·Linux 지원
+- Jan과 Chatbox: 데스크톱 앱, Docker 불필요, Jan은 자체 엔진, Chatbox는 Ollama에 연결
+- SillyTavern: 롤플레이와 캐릭터 카드, Node.js 20 이상 또는 Docker 필요
+- Open WebUI는 PromptQuorum의 기본 후보입니다. RAG, 사용자 계정, 여러 Ollama 연결을 지원하고 무료로 직접 호스팅할 수 있으며 Docker, pip, Open WebUI Desktop 앱으로 설치합니다
+- Open WebUI의 라이선스는 BSD-3 본문에 브랜드 조건을 더한 것으로, PromptQuorum은 OSI 오픈소스가 아니라 소스 공개형(source-available)으로 분류합니다. SillyTavern(AGPL-3.0), Jan(Apache-2.0), Page Assist(MIT)는 저장소에 오픈소스 라이선스를 표시하며, Chatbox 저장소는 GPL-3.0이지만 Chatbox 약관은 앱의 복제와 수정을 제한합니다
+- Jan, Chatbox, Page Assist는 Docker가 필요 없습니다. Chatbox와 Page Assist는 Ollama에 연결하고, Jan은 자체 모델을 실행하며 Ollama에도 연결할 수 있습니다
+- SillyTavern은 롤플레이와 캐릭터 카드용이며 Node.js 20 이상 또는 Docker로 실행합니다
+- Ollama에는 Linux 앱이 없습니다. 2026년 12월 23일 ollama.com은 Linux용으로 install.sh 명령만 제공했습니다. Alpaca(Flathub)는 Ollama용 Linux 클라이언트이고, Open WebUI Desktop은 .deb와 AppImage 패키지를 제공합니다
+- Ollama에는 Open WebUI가 기본 후보
+- <strong>Open WebUI는 Ollama 프론트엔드(front end, 웹 UI, GUI라고도 부릅니다) 중 PromptQuorum이 대부분의 사람에게 기본 후보로 꼽는 도구입니다. 무료로 직접 호스팅할 수 있고 Docker, pip, Open WebUI Desktop 앱으로 설치하며 RAG, 다중 사용자 계정, 여러 Ollama 연결을 더합니다. Docker 명령으로는 브라우저에서 localhost:3000, pip로는 localhost:8080에서 열리고 Windows, macOS, Linux에서 동작합니다.</stron
+- Open WebUI Desktop(2026년 11월 2일의 0.1.4 버전, README 기준 AGPL-3.0)은 macOS 12 이상, Windows 10 이상, Linux(.deb와 AppImage, 릴리스 페이지에 Snap과 Flatpak)에서 Open WebUI의 설치와 시작을 대신해 줍니다. 5GB 이상의 디스크 공간과 설치·업데이트용 인터넷 연결이 필요합니다. 0.1.4 버전은 초기 릴리스입니다.
+- LICENSE 파일(2026년 12월 23일에 읽음)은 BSD-3 본문에 조건을 더한 것입니다. 라이선스 이용자는 "Open WebUI" 브랜드를 변경, 삭제, 대체할 수 없습니다. 다만 최근 30일간 최종 사용자가 50명 이하인 경우, 서면 허가가 있는 경우, 또는 엔터프라이즈 라이선스가 있는 경우는 예외입니다. PromptQuorum은 이를 OSI 오픈소스가 아니라 소스 공개형으로 분류합니다.
+- 표는 Ollama용 프론트엔드 8개를 설치 방식과 적합한 용도로 비교합니다. PromptQuorum은 각 프로젝트의 README, 라이선스, 문서를 읽었으며, 이는 문서 비교이지 직접 사용 테스트가 아닙니다. 롤플레이에는 SillyTavern이 맞고, Jan, Chatbox, Page Assist는 서버가 필요 없습니다.
+- Open WebUI 문서의 문제 해결 페이지(2026년 12월 23일에 읽음)에 따르면, Open WebUI를 Docker에서 실행할 때 호스트의 Ollama는 0.0.0.0에서 수신해야 하며(OLLAMA_HOST=0.0.0.0 설정) 그렇지 않으면 컨테이너가 접속하지 못합니다. 문서는 --network=host와 OLLAMA_BASE_URL=http://127.0.0.1:11434 조합도 보여 주며, 이 경우 Open WebUI는 localhost:8080에 있습니다. 같은 문서는 Ollama API가 인증을 요구하지 않는다고 설
+- Jan, Chatbox, Page Assist는 Docker 불필요
+- Jan, Chatbox, Page Assist는 일반 앱처럼 설치하며 Docker가 필요 없습니다. Jan(Windows, macOS, Linux, LICENSE 파일 기준 Apache-2.0)은 내장 llama.cpp 엔진으로 자체 모델을 실행하고, Jan 문서에 따르면 기본 URL http://localhost:11434/v1의 사용자 지정 엔드포인트로 Ollama도 쓸 수 있습니다. Chatbox(Windows, macOS, Linux, iOS, Android, 웹)는 Ollama를 모델 제공자로 나열하며, Chatbox 가이
+- Chatbox 라이선스에 대해: GitHub 저장소는 GPLv3의 "Community Edition"이며 별도의 pro 저장소와 코드를 동기화한다고 밝힙니다. 설치 파일은 chatboxai.app에서 제공되고, Chatbox의 Terms & Conditions 페이지는 앱을 복제하거나 수정하거나 파생 버전을 만드는 것을 허용하지 않는다고 적고 있습니다(2026년 12월 23일에 읽음). Chatbox를 재배포하거나 수정하기 전에 두 문서를 모두 읽으세요.
+- Page Assist(MIT)는 Chrome, Firefox, Edge용 브라우저 확장으로, 어떤 웹 페이지에서든 Ollama 모델과 채팅할 수 있습니다. 403 오류가 나면 Ollama FAQ는 OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*로 확장의 출처를 허용하라고 안내합니다. Ollama 자체 데스크톱 앱(macOS, Windows)은 기본 채팅과 파일 끌어놓기를 제공하며 추가 설치가 필요 없습니다.
+- Linux에서는 2026년 12월 23일 Ollama 다운로드 페이지가 install.sh 명령만 제공했고 데스크톱 앱은 없었습니다. Alpaca는 Flathub로 배포되는 Ollama용 Linux 클라이언트로, README는 여러 모델을 관리하고 채팅할 수 있는 Ollama 클라이언트라고 설명하며 최신 릴리스(9.2.5)는 2026년 8월 3일자입니다. AnythingLLM(MIT)은 Mac, Windows, Linux용 데스크톱 앱 또는 Docker로 실행되고 지원하는 LLM 제공자로 Ollama를 나열합니다. README에 따
+- 설치 가이드와 전체 순위는 <a href="/ko/local-llms/best-local-llm-frontends" class="text-primary hover:underline">최고의 로컬 LLM 프론트엔드 가이드</a>를 참고하세요.
+- PromptQuorum은 2026년 12월 23일 각 프로젝트의 GitHub 릴리스 페이지에서 다음 버전을 읽었습니다. Open WebUI 0.14.3(12월 18일, 스타 ${ST.ko('open-webui')}개), Open WebUI Desktop 0.1.4(11월 2일), SillyTavern 1.20.1(12월 20일, ${ST.ko('sillytavern')}), Jan 0.8.8(10월 28일, ${ST.ko('jan')}), Chatbox 1.25.1(12월 18일, ${ST.ko('chatbox')}), Page A
+- 네, 직접 호스팅하는 것은 무료입니다. LICENSE 파일은 BSD-3 본문에 조건을 더한 것으로, "Open WebUI" 브랜드는 최근 30일간 최종 사용자가 50명 이하인 경우, 서면 허가가 있는 경우, 엔터프라이즈 라이선스가 있는 경우를 제외하고는 변경하거나 삭제할 수 없습니다. 그래서 PromptQuorum은 이를 OSI 오픈소스가 아니라 소스 공개형으로 분류합니다.
+- Open WebUI는 Ollama와 함께 동작하나요?
+- 네. `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`를 실행하고 localhost:3000을 여세요. Open WebUI 문서에 따르면 이미지는 host.docker.internal:11434에서 Ollama를 찾습니다. Docker 없이 쓰려면 Python 3.11 또
+- Open WebUI(Open WebUI Desktop 포함), SillyTavern, Jan, Chatbox, AnythingLLM은 Windows, macOS, Linux에서 동작하고, Page Assist는 세 운영체제의 Chrome, Firefox, Edge에서 동작합니다. Alpaca는 Linux 전용입니다. Ollama 자체 앱은 macOS와 Windows 전용이며, 2026년 12월 23일 ollama.com은 Linux용으로 install.sh 명령만 제공했습니다.
+- SillyTavern을 Ollama와 함께 쓸 수 있나요?
+- 네. SillyTavern에서 API Connections를 열고 Text Completion을 고른 다음 Ollama를 선택해 http://localhost:11434를 입력하세요. 나란히 비교하려면 <a href="/ko/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>을 참고하세요.
+- 네. Jan, Chatbox, Page Assist, Open WebUI Desktop은 일반 앱처럼 설치하며, Open WebUI도 pip로 실행됩니다. Jan에서는 Ollama를 http://localhost:11434/v1 사용자 지정 엔드포인트로 추가하고, Chatbox에서는 제공자로 Ollama를 선택하세요. 런타임 자체는 <a href="/ko/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>를 참고하세
+- Ollama 프론트엔드에 403 오류가 나거나 연결되지 않는 이유는?
+- Ollama FAQ에 따르면 Ollama는 기본적으로 127.0.0.1:11434에서만 수신합니다. Page Assist 같은 브라우저 확장은 출처를 허용해야 합니다(OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*). Open WebUI 문서에 따르면 Docker의 Open WebUI는 Ollama가 0.0.0.0에서 수신하거나(OLLAMA_HOST=0.0.0.0) 컨테이너가 호스트 네트워크를 쓸 때만 Ollama에 접속합니다. 해당 문서는
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — 라이선스 본문과 브랜드 조건(영어)
+- [Open WebUI 문서: 모델에 접속할 수 없을 때](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, 호스트 네트워크, 인증 없음(영어)
+- [Open WebUI 문서: 빠른 시작](https://docs.openwebui.com/getting-started/quick-start) — Docker와 pip 설치, Python 3.11과 3.12(영어)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — 플랫폼, 요구 사항, AGPL-3.0, 0.1.4 버전(영어)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 이상, AGPL 라이선스(영어)
+- [Jan: 사용자 지정 엔드포인트 문서](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama 기본 URL http://localhost:11434/v1(영어)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — 출처 표기 요청이 있는 Apache License 2.0(영어)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, 플랫폼, 한국어 인터페이스(영어)
+- [Chatbox: Terms & Conditions](https://chatboxai.app/en/terms) — 복제, 수정, 상업용 라이선스 조건(영어)
+- [Chatbox: Ollama 가이드](https://docs.chatboxai.app/en/guides/providers/ollama) — 제공자로 Ollama 선택, 원격 설정(영어)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — 지원 브라우저, MIT 라이선스, Ollama 제공자(영어)
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — 브라우저 확장용 OLLAMA_HOST와 OLLAMA_ORIGINS(영어)
+- [Ollama: 다운로드 페이지](https://ollama.com/download) — Linux는 install.sh로 제공(영어)
+- [Ollama: 새 앱(블로그)](https://ollama.com/blog/new-app) — macOS와 Windows용 앱, 파일 끌어놓기(영어)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — Linux용 Ollama 클라이언트, Flathub(영어)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — 데스크톱과 Docker, Ollama 제공자, 다중 사용자는 Docker만(영어)
+
+## 2026-12-23 (vs origin/main)
+- Open WebUI is our top pick for an Ollama web UI: free, with RAG, on Linux and Windows. Jan, Chatbox, Page Assist need no Docker; SillyTavern: roleplay.
+- PromptQuorum\'s default pick of Ollama frontend is Open WebUI: free to self-host, installed with Docker, pip or a desktop app, with document chat (RAG) and multi-user accounts. Jan and Chatbox need no server, SillyTavern suits roleplay, and Ollama\'s app covers basic chat on macOS and Windows.
+- Open WebUI is PromptQuorum\'s default pick for most people: it is free to self-host, installs with Docker, pip or a desktop app, and adds RAG (chat with documents) and multi-user accounts. Jan and Chatbox are desktop apps with no server to run, SillyTavern is built for roleplay, and Ollama\'s own ap
+- Open WebUI: default pick, Docker, pip or desktop app, RAG, works on Windows, macOS, Linux
+- Jan and Chatbox: desktop apps, no Docker; Jan has its own engine, Chatbox connects to Ollama
+- Open WebUI is PromptQuorum\'s default pick: RAG, user accounts and several Ollama connections, free to self-host; it installs with Docker, pip or the Open WebUI Desktop app
+- Open WebUI\'s licence combines BSD-3 wording with a branding condition, so PromptQuorum treats it as source-available, not OSI open source. SillyTavern (AGPL-3.0), Jan (Apache-2.0) and Page Assist (MIT) carry open-source licences in their repositories; Chatbox\'s repository is GPL-3.0, but its Terms
+- Ollama has no Linux app: ollama.com offered only the install.sh command for Linux on 23 December 2026; Alpaca (Flathub) is a Linux client for Ollama, and Open WebUI Desktop ships .deb and AppImage packages
+- <strong>Open WebUI is PromptQuorum\'s default pick among Ollama frontends (also called a front end, web UI or GUI) for most people: it is free to self-host, installs with Docker, pip or the Open WebUI Desktop app, and adds RAG, multi-user accounts and several Ollama connections. It opens in the brow
+- Open WebUI Desktop (version 0.1.4 of 2 November 2026, AGPL-3.0 per its README) installs and starts Open WebUI for you on macOS 12+, Windows 10+ and Linux (.deb and AppImage; Snap and Flatpak on its releases page). It needs 5 GB or more of disk space and an internet connection for installation and up
+- The LICENSE file (read on 23 December 2026) is BSD-3 text plus a condition: licensees may not alter, remove or replace the "Open WebUI" branding unless a deployment has no more than 50 end users in a rolling 30-day period, the licensee has written permission, or has an enterprise licence. PromptQuor
+- The table compares eight Ollama frontends by setup and best use. PromptQuorum read each project\'s README, licence and docs; this is a documentation comparison, not a hands-on test. SillyTavern is the pick for roleplay; Jan, Chatbox and Page Assist need no server.
+- Docker, pip or Desktop app
+- Per the Open WebUI troubleshooting docs (read on 23 December 2026), when Open WebUI runs in Docker, Ollama on the host must listen on 0.0.0.0 (set OLLAMA_HOST=0.0.0.0) or the container cannot reach it; the docs also show --network=host with OLLAMA_BASE_URL=http://127.0.0.1:11434, after which Open We
+- Jan, Chatbox and Page Assist install like normal apps, so there is no Docker. Jan (Windows, macOS, Linux; Apache-2.0 per its LICENSE file) runs its own models with a built-in llama.cpp engine and, per Jan\'s docs, can use Ollama as a custom endpoint with the base URL http://localhost:11434/v1. Chatb
+- On Chatbox\'s licence: its GitHub repository is the "Community Edition" under GPLv3 and states that it regularly takes code from a separate pro repository, the installers come from chatboxai.app, and Chatbox\'s Terms & Conditions page says users may not copy or modify the app or make derivative vers
+- Page Assist (MIT) is a browser extension for Chrome, Firefox and Edge that chats with your Ollama models from any web page. If it gets a 403 error, Ollama\'s FAQ says to allow the extension origins with OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Ollama\'s own des
+- On Linux, Ollama\'s download page offered only the install.sh command and no desktop app on 23 December 2026. Alpaca is a Linux client for Ollama distributed through Flathub; its README calls it an Ollama client for managing and chatting with multiple models, and its latest release (9.2.5) is dated 
+- PromptQuorum read these versions on the projects' GitHub releases pages on 23 December 2026: Open WebUI 0.14.3 (18 December; ${ST.en('open-webui')} stars), Open WebUI Desktop 0.1.4 (2 November), SillyTavern 1.20.1 (20 December; ${ST.en('sillytavern')}), Jan 0.8.8 (28 October; ${ST.en('jan')}), Chatb
+- Yes, it is free to self-host. Its LICENSE file is BSD-3 text plus a condition: the "Open WebUI" branding may not be altered or removed unless a deployment has at most 50 end users in a rolling 30 days, or the licensee has written permission or an enterprise licence. PromptQuorum therefore treats it 
+- Yes. Run `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` and open localhost:3000; per the Open WebUI docs, the image looks for Ollama at host.docker.internal:11434. Without
+- Open WebUI (also as Open WebUI Desktop), SillyTavern, Jan, Chatbox and AnythingLLM run on Windows, macOS and Linux, and Page Assist runs in Chrome, Firefox and Edge on any of them. Alpaca is Linux only. Ollama\'s own app is macOS and Windows only; on 23 December 2026 ollama.com offered Linux only th
+- Yes. Jan, Chatbox, Page Assist and Open WebUI Desktop install like normal apps, and Open WebUI also runs with pip. In Jan add Ollama as a custom endpoint with http://localhost:11434/v1; in Chatbox choose Ollama as the provider. For the runtime itself, see <a href="/prompt-bites/ollama-vs-lm-studio" 
+- Why does my Ollama frontend show a 403 error or no connection?
+- Per Ollama\'s FAQ, Ollama listens only on 127.0.0.1:11434 by default. A browser extension such as Page Assist needs its origin allowed: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Per the Open WebUI docs, Open WebUI in Docker reaches Ollama only if Ollama listens 
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — licence text and branding condition
+- [Open WebUI docs: Can\'t reach my models](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, host networking, no authentication
+- [Open WebUI docs: quick start](https://docs.openwebui.com/getting-started/quick-start) — Docker and pip install, Python 3.11 and 3.12
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — platforms, requirements, AGPL-3.0, version 0.1.4
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 or higher, AGPL licence
+- [Jan: custom endpoint docs](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama base URL http://localhost:11434/v1
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 with attribution request
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, platforms
+- [Chatbox: Terms & Conditions](https://chatboxai.app/en/terms) — copying, modification and commercial licence terms
+- [Chatbox: Ollama guide](https://docs.chatboxai.app/en/guides/providers/ollama) — selecting Ollama as provider, remote setup
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — supported browsers, MIT licence, Ollama provider
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS for browser extensions
+- [Ollama: download page](https://ollama.com/download) — Linux offered as install.sh
+- [Ollama: new app (blog)](https://ollama.com/blog/new-app) — app for macOS and Windows, file drop
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — Ollama client for Linux, Flathub
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — desktop and Docker, Ollama provider, multi-user in Docker only
+- PromptQuorum wählt als Standard-Frontend für Ollama Open WebUI: kostenlos selbst zu hosten, Installation mit Docker, pip oder Desktop-App, mit Dokumenten-Chat (RAG) und Mehrbenutzerkonten. Jan und Chatbox brauchen keinen Server, SillyTavern eignet sich fürs Rollenspiel, und Ollamas App deckt einfach
+- Open WebUI ist die Standardwahl von PromptQuorum für die meisten Nutzer: Es ist kostenlos selbst zu hosten, lässt sich mit Docker, pip oder als Desktop-App installieren und bringt RAG (Chat mit Dokumenten) und Mehrbenutzerkonten mit. Jan und Chatbox sind Desktop-Apps ohne Server, SillyTavern ist für
+- Open WebUI: Standardwahl, Docker, pip oder Desktop-App, RAG, läuft unter Windows, macOS, Linux
+- Jan und Chatbox: Desktop-Apps, kein Docker; Jan bringt eine eigene Engine mit, Chatbox verbindet sich mit Ollama
+- Open WebUI ist die Standardwahl von PromptQuorum: RAG, Benutzerkonten und mehrere Ollama-Verbindungen, kostenlos selbst zu hosten; Installation mit Docker, pip oder der Desktop-App Open WebUI Desktop
+- Die Lizenz von Open WebUI besteht aus BSD-3-Text plus einer Branding-Bedingung; PromptQuorum ordnet sie als source-available ein, nicht als OSI-Open-Source. SillyTavern (AGPL-3.0), Jan (Apache-2.0) und Page Assist (MIT) tragen Open-Source-Lizenzen in ihren Repositories; das Chatbox-Repository steht 
+- Unter Linux gibt es keine Ollama-App: ollama.com bot am 23. Dezember 2026 für Linux nur den Befehl install.sh an; Alpaca (Flathub) ist ein Linux-Client für Ollama, und Open WebUI Desktop liefert .deb- und AppImage-Pakete
+- <strong>Open WebUI ist die Standardwahl von PromptQuorum unter den Ollama-Frontends (auch Front-End, Web-UI oder GUI genannt): Es ist kostenlos selbst zu hosten, lässt sich mit Docker, pip oder der Desktop-App Open WebUI Desktop installieren und bringt RAG, Mehrbenutzerkonten und mehrere Ollama-Verb
+- Open WebUI Desktop (Version 0.1.4 vom 2. November 2026, laut README AGPL-3.0) installiert und startet Open WebUI für Sie unter macOS 12+, Windows 10+ und Linux (.deb und AppImage; Snap und Flatpak auf der Releases-Seite). Es braucht mindestens 5 GB Speicherplatz und für Installation und Updates eine
+- Die LICENSE-Datei (gelesen am 23. Dezember 2026) enthält BSD-3-Text plus eine Bedingung: Lizenznehmer dürfen das Branding „Open WebUI“ nicht ändern, entfernen oder ersetzen, es sei denn, ein Einsatz hat höchstens 50 Endnutzer in 30 aufeinanderfolgenden Tagen, es liegt eine schriftliche Erlaubnis vor
+- Die Tabelle vergleicht acht Ollama-Frontends nach Einrichtung und bestem Einsatz. PromptQuorum hat README, Lizenz und Dokumentation jedes Projekts gelesen; es ist ein Dokumentationsvergleich, kein Praxistest. SillyTavern ist die Wahl fürs Rollenspiel; Jan, Chatbox und Page Assist brauchen keinen Ser
+- Docker, pip oder Desktop-App
+- Chat mit eigenen Dokumenten
+- Laut Fehlerbehebungsseite der Open-WebUI-Dokumentation (gelesen am 23. Dezember 2026) muss Ollama auf dem Host bei Open WebUI in Docker auf 0.0.0.0 lauschen (OLLAMA_HOST=0.0.0.0), sonst erreicht der Container Ollama nicht; alternativ zeigt die Dokumentation --network=host mit OLLAMA_BASE_URL=http://
+- Jan, Chatbox und Page Assist installieren Sie wie normale Apps, Docker ist nicht nötig. Jan (Windows, macOS, Linux; laut LICENSE-Datei Apache-2.0) führt eigene Modelle über eine integrierte llama.cpp-Engine aus und kann laut Jan-Dokumentation Ollama als benutzerdefinierten Endpunkt mit der Basis-URL
+- Zur Chatbox-Lizenz: Das GitHub-Repository ist die „Community Edition“ unter GPLv3 und nennt einen Code-Abgleich mit einem separaten Pro-Repository, die Installer kommen von chatboxai.app, und die Seite mit den Nutzungsbedingungen von Chatbox untersagt, die App zu kopieren oder zu ändern oder abgelei
+- Page Assist (MIT) ist eine Browser-Erweiterung für Chrome, Firefox und Edge, die Ihre Ollama-Modelle auf jeder Webseite ansprechen kann. Bei einem Fehler 403 verlangt die Ollama-FAQ, die Herkunft der Erweiterung freizugeben: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension:
+- Unter Linux bot die Download-Seite von Ollama am 23. Dezember 2026 nur den Befehl install.sh an, keine Desktop-App. Alpaca ist ein über Flathub verteilter Linux-Client für Ollama; die README beschreibt ihn als Ollama-Client zum Verwalten von und Chatten mit mehreren Modellen, die neueste Version 9.2
+- PromptQuorum hat diese Versionen am 23. Dezember 2026 auf den GitHub-Release-Seiten der Projekte gelesen: Open WebUI 0.14.3 (18. Dezember; ${ST.de('open-webui')} Sterne), Open WebUI Desktop 0.1.4 (2. November), SillyTavern 1.20.1 (20. Dezember; ${ST.de('sillytavern')}), Jan 0.8.8 (28. Oktober; ${ST.
+- Ja, es ist kostenlos selbst zu hosten. Die LICENSE-Datei besteht aus BSD-3-Text plus einer Bedingung: Das Branding „Open WebUI“ darf nicht geändert oder entfernt werden, außer bei höchstens 50 Endnutzern in 30 aufeinanderfolgenden Tagen, mit schriftlicher Erlaubnis oder mit Enterprise-Lizenz. Prompt
+- Ja. Führen Sie `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` aus und öffnen Sie localhost:3000; laut Open-WebUI-Dokumentation sucht das Image Ollama unter host.docker.int
+- Open WebUI (auch als Open WebUI Desktop), SillyTavern, Jan, Chatbox und AnythingLLM laufen unter Windows, macOS und Linux, Page Assist in Chrome, Firefox und Edge auf allen dreien. Alpaca gibt es nur für Linux. Ollamas eigene App gibt es nur für macOS und Windows; ollama.com bot am 23. Dezember 2026
+- Ja. Jan, Chatbox, Page Assist und Open WebUI Desktop installieren Sie wie normale Apps; Open WebUI läuft außerdem mit pip. In Jan tragen Sie Ollama als benutzerdefinierten Endpunkt mit http://localhost:11434/v1 ein, in Chatbox wählen Sie Ollama als Anbieter. Zur Laufzeit selbst siehe <a href="/de/pr
+- Warum zeigt mein Ollama-Frontend Fehler 403 oder keine Verbindung?
+- Laut Ollama-FAQ lauscht Ollama standardmäßig nur auf 127.0.0.1:11434. Eine Browser-Erweiterung wie Page Assist braucht eine freigegebene Herkunft: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Open WebUI in Docker erreicht Ollama laut Open-WebUI-Dokumentation nur, w
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — Lizenztext und Branding-Bedingung (englisch)
+- [Open-WebUI-Dokumentation: Modelle nicht erreichbar](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, Host-Netzwerk, keine Authentifizierung (englisch)
+- [Open-WebUI-Dokumentation: Schnellstart](https://docs.openwebui.com/getting-started/quick-start) — Installation mit Docker und pip, Python 3.11 und 3.12 (englisch)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — Plattformen, Anforderungen, AGPL-3.0, Version 0.1.4 (englisch)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 oder höher, AGPL-Lizenz (englisch)
+- [Jan: Dokumentation zu benutzerdefinierten Endpunkten](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama-Basis-URL http://localhost:11434/v1 (englisch)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 mit Bitte um Namensnennung (englisch)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, Plattformen (englisch)
+- [Chatbox: Nutzungsbedingungen](https://chatboxai.app/en/terms) — Kopieren, Ändern und kommerzielle Lizenzbedingungen (englisch)
+- [Chatbox: Ollama-Anleitung](https://docs.chatboxai.app/en/guides/providers/ollama) — Ollama als Anbieter wählen, Remote-Einrichtung (englisch)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — unterstützte Browser, MIT-Lizenz, Ollama-Anbieter (englisch)
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS für Browser-Erweiterungen (englisch)
+- [Ollama: Download-Seite](https://ollama.com/download) — Linux als install.sh angeboten (englisch)
+- [Ollama: neue App (Blog)](https://ollama.com/blog/new-app) — App für macOS und Windows, Datei-Drop (englisch)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — Ollama-Client für Linux, Flathub (englisch)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — Desktop und Docker, Ollama-Anbieter, Mehrbenutzer nur in Docker (englisch)
+- Le choix par défaut de PromptQuorum pour Ollama est Open WebUI : gratuit à auto-héberger, installé avec Docker, pip ou une application de bureau, avec chat sur documents (RAG) et comptes multi-utilisateurs. Jan et Chatbox n\'ont pas besoin de serveur, SillyTavern vise le jeu de rôle, et l\'applicati
+- Open WebUI est le choix par défaut de PromptQuorum pour la plupart des utilisateurs : gratuit à auto-héberger, il s\'installe avec Docker, pip ou une application de bureau et ajoute le RAG (chat sur documents) et les comptes multi-utilisateurs. Jan et Chatbox sont des applications de bureau sans ser
+- Open WebUI : choix par défaut, Docker, pip ou application de bureau, RAG, sous Windows, macOS, Linux
+- Jan et Chatbox : applications de bureau, sans Docker ; Jan a son propre moteur, Chatbox se connecte à Ollama
+- Open WebUI est le choix par défaut de PromptQuorum : RAG, comptes utilisateurs et plusieurs connexions Ollama, gratuit à auto-héberger ; installation avec Docker, pip ou l\'application Open WebUI Desktop
+- La licence d\'Open WebUI combine un texte BSD-3 et une condition de marque ; PromptQuorum la classe comme source-available, pas comme open source OSI. SillyTavern (AGPL-3.0), Jan (Apache-2.0) et Page Assist (MIT) affichent des licences open source dans leurs dépôts ; le dépôt de Chatbox est sous GPL
+- Sous Linux, il n\'existe pas d\'application Ollama : le 23 décembre 2026, ollama.com ne proposait que la commande install.sh pour Linux ; Alpaca (Flathub) est un client Linux pour Ollama, et Open WebUI Desktop fournit des paquets .deb et AppImage
+- <strong>Open WebUI est le choix par défaut de PromptQuorum parmi les frontends Ollama (aussi appelés front end, interface web ou GUI) pour la plupart des gens : gratuit à auto-héberger, il s\'installe avec Docker, pip ou l\'application Open WebUI Desktop et ajoute le RAG, les comptes multi-utilisate
+- Open WebUI Desktop (version 0.1.4 du 2 novembre 2026, AGPL-3.0 selon son README) installe et démarre Open WebUI à votre place sous macOS 12+, Windows 10+ et Linux (.deb et AppImage ; Snap et Flatpak sur sa page de versions). Il demande au moins 5 Go d\'espace disque et une connexion internet pour l\
+- Le fichier LICENSE (lu le 23 décembre 2026) contient un texte BSD-3 plus une condition : les licenciés ne peuvent ni modifier, ni retirer, ni remplacer la marque « Open WebUI », sauf si un déploiement compte au plus 50 utilisateurs finaux sur 30 jours glissants, si le licencié dispose d\'une autoris
+- Le tableau compare huit frontends Ollama par installation et meilleur usage. PromptQuorum a lu le README, la licence et la documentation de chaque projet ; c\'est une comparaison documentaire, pas un test pratique. SillyTavern est le choix pour le jeu de rôle ; Jan, Chatbox et Page Assist n\'exigent
+- Docker, pip ou appli de bureau
+- Appli de bureau ou Docker
+- Selon la page de dépannage de la documentation d\'Open WebUI (lue le 23 décembre 2026), lorsque Open WebUI tourne dans Docker, Ollama sur l\'hôte doit écouter sur 0.0.0.0 (définir OLLAMA_HOST=0.0.0.0), sinon le conteneur ne l\'atteint pas ; la documentation montre aussi --network=host avec OLLAMA_BA
+- Jan, Chatbox et Page Assist s\'installent comme des applications ordinaires, sans Docker. Jan (Windows, macOS, Linux ; Apache-2.0 selon son fichier LICENSE) exécute ses propres modèles avec un moteur llama.cpp intégré et, selon la documentation de Jan, peut utiliser Ollama comme point de terminaison
+- Sur la licence de Chatbox : son dépôt GitHub est la « Community Edition » sous GPLv3 et indique que le code est synchronisé avec un dépôt pro distinct, les installateurs viennent de chatboxai.app, et la page des conditions d\'utilisation de Chatbox interdit de copier ou de modifier l\'application ou
+- Page Assist (MIT) est une extension de navigateur pour Chrome, Firefox et Edge qui dialogue avec vos modèles Ollama depuis n\'importe quelle page web. En cas d\'erreur 403, la FAQ d\'Ollama demande d\'autoriser l\'origine de l\'extension : OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari
+- Sous Linux, la page de téléchargement d\'Ollama ne proposait que la commande install.sh, sans application de bureau, le 23 décembre 2026. Alpaca est un client Linux pour Ollama distribué via Flathub ; son README le décrit comme un client Ollama pour gérer plusieurs modèles et discuter avec eux, et s
+- PromptQuorum a lu ces versions le 23 décembre 2026 sur les pages de versions GitHub des projets : Open WebUI 0.14.3 (18 décembre ; ${ST.fr('open-webui')} étoiles), Open WebUI Desktop 0.1.4 (2 novembre), SillyTavern 1.20.1 (20 décembre ; ${ST.fr('sillytavern')}), Jan 0.8.8 (28 octobre ; ${ST.fr('jan'
+- Oui, il est gratuit à auto-héberger. Son fichier LICENSE contient un texte BSD-3 plus une condition : la marque « Open WebUI » ne peut être ni modifiée ni retirée, sauf si un déploiement compte au plus 50 utilisateurs finaux sur 30 jours glissants, ou si le licencié a une autorisation écrite ou une 
+- Oui. Exécutez `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` puis ouvrez localhost:3000 ; selon la documentation d\'Open WebUI, l\'image cherche Ollama à host.docker.inter
+- Open WebUI (aussi sous forme d\'Open WebUI Desktop), SillyTavern, Jan, Chatbox et AnythingLLM fonctionnent sous Windows, macOS et Linux, et Page Assist dans Chrome, Firefox et Edge sur ces trois systèmes. Alpaca n\'existe que pour Linux. L\'application d\'Ollama n\'existe que pour macOS et Windows ;
+- Oui. Jan, Chatbox, Page Assist et Open WebUI Desktop s\'installent comme des applications ordinaires, et Open WebUI fonctionne aussi avec pip. Dans Jan, ajoutez Ollama comme point de terminaison personnalisé avec http://localhost:11434/v1 ; dans Chatbox, choisissez Ollama comme fournisseur. Pour le 
+- Pourquoi mon frontend Ollama affiche-t-il une erreur 403 ou aucune connexion ?
+- Selon la FAQ d\'Ollama, Ollama n\'écoute par défaut que sur 127.0.0.1:11434. Une extension de navigateur comme Page Assist exige que son origine soit autorisée : OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Selon la documentation d\'Open WebUI, Open WebUI dans Dock
+- [Open WebUI : LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — texte de la licence et condition de marque (en anglais)
+- [Documentation Open WebUI : modèles inaccessibles](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, réseau hôte, pas d\'authentification (en anglais)
+- [Documentation Open WebUI : démarrage rapide](https://docs.openwebui.com/getting-started/quick-start) — installation Docker et pip, Python 3.11 et 3.12 (en anglais)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — plateformes, prérequis, AGPL-3.0, version 0.1.4 (en anglais)
+- [SillyTavern : README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 ou supérieur, licence AGPL (en anglais)
+- [Jan : documentation des points de terminaison personnalisés](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — URL de base d\'Ollama http://localhost:11434/v1 (en anglais)
+- [Jan : LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 avec demande d\'attribution (en anglais)
+- [Chatbox : README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, plateformes (en anglais)
+- [Chatbox : conditions d\'utilisation](https://chatboxai.app/en/terms) — copie, modification et conditions de licence commerciale (en anglais)
+- [Chatbox : guide Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — choisir Ollama comme fournisseur, configuration distante (en anglais)
+- [Page Assist : README](https://github.com/n4ze3m/page-assist) — navigateurs pris en charge, licence MIT, fournisseur Ollama (en anglais)
+- [Ollama : FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS pour les extensions de navigateur (en anglais)
+- [Ollama : page de téléchargement](https://ollama.com/download) — Linux proposé via install.sh (en anglais)
+- [Ollama : nouvelle application (blog)](https://ollama.com/blog/new-app) — application pour macOS et Windows, dépôt de fichiers (en anglais)
+- [Alpaca : README](https://github.com/Jeffser/Alpaca) — client Ollama pour Linux, Flathub (en anglais)
+- [AnythingLLM : README](https://github.com/Mintplex-Labs/anything-llm) — bureau et Docker, fournisseur Ollama, multi-utilisateur seulement dans Docker (en anglais)
+- PromptQuorumの既定の候補はOpen WebUI。Docker/pip、RAG対応。Jan・Chatbox・Page AssistはDocker不要、ロールプレイならSillyTavernです。
+- PromptQuorumが既定の候補とするOllamaフロントエンドはOpen WebUIです。セルフホストは無料で、Docker、pip、デスクトップアプリで導入でき、文書チャット(RAG)とマルチユーザーに対応します。JanとChatboxはサーバー不要、SillyTavernはロールプレイ向きで、OllamaのアプリはmacOSとWindowsで基本的なチャットに対応します。
+- Open WebUIは、PromptQuorumが多くの人に既定の候補とするフロントエンドです。セルフホストは無料で、Docker、pip、デスクトップアプリで導入でき、RAG(文書とのチャット)とマルチユーザーアカウントに対応します。JanとChatboxはサーバー不要のデスクトップアプリ、SillyTavernはロールプレイ向け、Ollama公式アプリはmacOSとWindowsで基本的なチャットに対応します。PromptQuorumは各プロジェクトのREADME、ライセンス、ドキュメントを比較しました(2026年12月23日に読み取った)。実機テストではありません。
+- Open WebUI:既定の候補、Docker・pip・デスクトップアプリ、RAG、Windows・macOS・Linux対応
+- JanとChatbox:デスクトップアプリでDocker不要、Janは独自エンジン、ChatboxはOllamaに接続
+- Open WebUIはPromptQuorumの既定の候補です。RAG、ユーザーアカウント、複数のOllama接続に対応し、セルフホストは無料で、Docker、pip、Open WebUI Desktopアプリで導入できます
+- Open WebUIのライセンスはBSD-3の本文にブランド条件を加えたもので、PromptQuorumはOSIのオープンソースではなくソース公開型(source-available)に分類します。SillyTavern(AGPL-3.0)、Jan(Apache-2.0)、Page Assist(MIT)はリポジトリでオープンソースライセンスを示しています。ChatboxのリポジトリはGPL-3.0ですが、ChatboxのTermsはアプリの複製と改変を制限しています
+- Jan、Chatbox、Page AssistはDocker不要です。ChatboxとPage AssistはOllamaに接続し、Janは独自のモデルを実行し、Ollamaにも接続できます
+- SillyTavernはロールプレイとキャラクターカード向けで、Node.js 20以上またはDockerで動きます
+- OllamaにはLinux用アプリがありません。2026年12月23日時点でollama.comがLinux向けに示していたのはinstall.shコマンドのみです。Alpaca(Flathub)はOllama向けのLinuxクライアントで、Open WebUI Desktopは.debとAppImageを提供しています
+- <strong>Open WebUIは、Ollamaのフロントエンド(フロントエンド、Web UI、GUIとも呼ばれます)のうち、PromptQuorumが多くの人に既定の候補とするものです。セルフホストは無料で、Docker、pip、Open WebUI Desktopアプリで導入でき、RAG、マルチユーザーアカウント、複数のOllama接続を追加します。Dockerコマンドではブラウザでlocalhost:3000、pipではlocalhost:8080で開き、Windows、macOS、Linuxで動きます。</strong>
+- Open WebUI Desktop(2026年11月2日のバージョン0.1.4、READMEによるとAGPL-3.0)は、macOS 12以上、Windows 10以上、Linux(.debとAppImage、リリースページにSnapとFlatpak)でOpen WebUIの導入と起動を代行します。5GB以上のディスク容量と、インストールと更新のためのインターネット接続が必要です。バージョン0.1.4は初期のリリースです。
+- LICENSEファイル(2026年12月23日に読み取った)はBSD-3の本文に条件を加えたものです。ライセンス利用者は「Open WebUI」のブランド表示を変更、削除、置換できません。ただし、直近30日間のエンドユーザーが50人以下の場合、書面による許可がある場合、またはエンタープライズライセンスがある場合は例外です。PromptQuorumはこれをOSIのオープンソースではなくソース公開型に分類します。
+- 表はOllama向けの8つのフロントエンドを導入方法と適した用途で比較します。PromptQuorumは各プロジェクトのREADME、ライセンス、ドキュメントを読みました。これはドキュメントの比較であり、実機テストではありません。ロールプレイにはSillyTavernが向いており、Jan、Chatbox、Page Assistはサーバー不要です。
+- Open WebUIドキュメントのトラブルシューティングページ(2026年12月23日に読み取った)によると、Open WebUIをDockerで動かす場合、ホスト側のOllamaは0.0.0.0で待ち受ける必要があります(OLLAMA_HOST=0.0.0.0を設定)。そうしないとコンテナから届きません。同ドキュメントには、--network=hostとOLLAMA_BASE_URL=http://127.0.0.1:11434の組み合わせも示されており、その場合Open WebUIはlocalhost:8080になります。同ドキュメントは、OllamaのAPIが認証を必要としないとも述べて
+- Jan、Chatbox、Page Assistは通常のアプリと同様にインストールでき、Dockerは不要です。Jan(Windows、macOS、Linux、LICENSEファイルによるとApache-2.0)は内蔵のllama.cppエンジンで独自のモデルを実行し、Janのドキュメントによると、ベースURLhttp://localhost:11434/v1のカスタムエンドポイントとしてOllamaも使えます。Chatbox(Windows、macOS、Linux、iOS、Android、Web)はOllamaをモデルプロバイダーとして挙げており、Chatboxのガイドによると、設定でOlla
+- Chatboxのライセンスについて。GitHubリポジトリはGPLv3の「Community Edition」で、別のproリポジトリとコードを同期していると記しています。インストーラーはchatboxai.appから配布され、ChatboxのTerms & Conditionsページはアプリの複製、改変、派生版の作成を認めないとしています(2026年12月23日に読み取った)。Chatboxを再配布または改変する前に、両方の文書を読んでください。
+- Page Assist(MIT)はChrome、Firefox、Edge用のブラウザ拡張機能で、任意のWebページからOllamaのモデルと会話できます。403エラーが出る場合、OllamaのFAQはOLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*で拡張機能のオリジンを許可するよう案内しています。日本語の導入解説としては、Page AssistのREADMEが紹介する[Page Assistの使い方(note)](https://note.com/lucas_san/n/nf00d01a
+- Linuxでは、2026年12月23日時点でOllamaのダウンロードページが示していたのはinstall.shコマンドのみで、デスクトップアプリはありませんでした。AlpacaはFlathubで配布されるOllama向けのLinuxクライアントで、READMEは複数のモデルの管理と会話ができるOllamaクライアントと説明しており、最新リリース(9.2.5)は2026年8月3日付です。AnythingLLM(MIT)はMac、Windows、Linux向けのデスクトップアプリまたはDockerで動き、対応するLLMプロバイダーとしてOllamaを挙げています。READMEによると、マルチユー
+- 導入ガイドと完全なランキングは、<a href="/ja/local-llms/best-local-llm-frontends" class="text-primary hover:underline">ローカルLLMフロントエンドのおすすめガイド</a>をご覧ください。
+- PromptQuorumは2026年12月23日に各プロジェクトのGitHubリリースページで次のバージョンを読み取りました。Open WebUI 0.14.3(12月18日、スター数${ST.ja('open-webui')})、Open WebUI Desktop 0.1.4(11月2日)、SillyTavern 1.20.1(12月20日、${ST.ja('sillytavern')})、Jan 0.8.8(10月28日、${ST.ja('jan')})、Chatbox 1.25.1(12月18日、${ST.ja('chatbox')})、Page Assist 1.5.97(12月20
+- はい、セルフホストは無料です。LICENSEファイルはBSD-3の本文に条件を加えたもので、「Open WebUI」のブランド表示は、直近30日間のエンドユーザーが50人以下の場合、書面による許可がある場合、またはエンタープライズライセンスがある場合を除き、変更も削除もできません。このためPromptQuorumはOSIのオープンソースではなくソース公開型に分類します。
+- はい。`docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`を実行してlocalhost:3000を開きます。Open WebUIのドキュメントによると、イメージはhost.docker.internal:11434でOllamaを探します。Dockerなしの場合は、Python 3.11または3.12
+- Open WebUI(Open WebUI Desktopも含む)、SillyTavern、Jan、Chatbox、AnythingLLMはWindows、macOS、Linuxで動き、Page AssistはいずれのOSのChrome、Firefox、Edgeで動きます。AlpacaはLinux専用です。OllamaのアプリはmacOSとWindowsのみで、2026年12月23日時点でollama.comがLinux向けに示していたのはinstall.shコマンドのみです。
+- SillyTavernをOllamaで使えますか?
+- はい。SillyTavernでAPI Connectionsを開き、Text Completionを選び、Ollamaを選択してhttp://localhost:11434を入力します。並べて比較するには、<a href="/ja/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>をご覧ください。
+- はい。Jan、Chatbox、Page Assist、Open WebUI Desktopは通常のアプリとして導入でき、Open WebUIもpipで動きます。JanではOllamaをhttp://localhost:11434/v1のカスタムエンドポイントとして追加し、ChatboxではプロバイダーにOllamaを選びます。ランタイム自体については<a href="/ja/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>をご覧ください。
+- Ollamaのフロントエンドに403エラーが出る、または接続できないのはなぜですか?
+- OllamaのFAQによると、Ollamaは既定で127.0.0.1:11434のみで待ち受けます。Page Assistのようなブラウザ拡張機能では、そのオリジンを許可する必要があります(OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*)。Open WebUIのドキュメントによると、DockerのOpen WebUIがOllamaに届くのは、Ollamaが0.0.0.0で待ち受ける場合(OLLAMA_HOST=0.0.0.0)か、コンテナがホストネットワークを使う場合に限られます。同ド
+- [Open WebUI:LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — ライセンス本文とブランド条件(英語)
+- [Open WebUIドキュメント:モデルに接続できない場合](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST、host.docker.internal、ホストネットワーク、認証なし(英語)
+- [Open WebUIドキュメント:クイックスタート](https://docs.openwebui.com/getting-started/quick-start) — DockerとpipでのインストールとPython 3.11・3.12(英語)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — 対応プラットフォーム、要件、AGPL-3.0、バージョン0.1.4(英語)
+- [SillyTavern:README](https://github.com/SillyTavern/SillyTavern) — Node.js 20以上、AGPLライセンス(英語)
+- [Jan:カスタムエンドポイントのドキュメント](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — OllamaのベースURL http://localhost:11434/v1(英語)
+- [Jan:LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — 表示の依頼付きApache License 2.0(英語)
+- [Chatbox:README](https://github.com/chatboxai/chatbox) — Community Edition、GPLv3、対応プラットフォーム(英語)
+- [Chatbox:Terms & Conditions](https://chatboxai.app/en/terms) — 複製、改変、商用ライセンスの条件(英語)
+- [Chatbox:Ollamaガイド](https://docs.chatboxai.app/en/guides/providers/ollama) — プロバイダーにOllamaを選ぶ、リモート設定(英語)
+- [Page Assist:README](https://github.com/n4ze3m/page-assist) — 対応ブラウザ、MITライセンス、Ollamaプロバイダー(英語)
+- [Page Assistの使い方(note、日本語)](https://note.com/lucas_san/n/nf00d01a02c3a) — READMEが紹介する日本語の解説
+- [Ollama:FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — ブラウザ拡張機能向けのOLLAMA_HOSTとOLLAMA_ORIGINS(英語)
+- [Ollama:ダウンロードページ](https://ollama.com/download) — Linuxはinstall.shとして提供(英語)
+- [Ollama:新しいアプリ(ブログ)](https://ollama.com/blog/new-app) — macOSとWindows向けアプリ、ファイルのドロップ(英語)
+- [Alpaca:README](https://github.com/Jeffser/Alpaca) — Linux向けOllamaクライアント、Flathub(英語)
+- [AnythingLLM:README](https://github.com/Mintplex-Labs/anything-llm) — デスクトップとDocker、Ollamaプロバイダー、マルチユーザーはDockerのみ(英語)
+- PromptQuorum 为 Ollama 默认推荐的前端是 Open WebUI：可免费自托管，用 Docker、pip 或桌面应用安装，支持文档聊天（RAG）和多用户账户。Jan 和 Chatbox 无需服务器，SillyTavern 适合角色扮演，Ollama 自带应用在 macOS 和 Windows 上提供基础聊天。
+- Open WebUI 是 PromptQuorum 对多数用户的默认推荐：可免费自托管，用 Docker、pip 或桌面应用安装，并提供 RAG（与文档对话）和多用户账户。Jan 和 Chatbox 是无需服务器的桌面应用，SillyTavern 为角色扮演而设计，Ollama 自带应用在 macOS 和 Windows 上提供基础聊天。PromptQuorum 比较了各项目的 README、许可证和文档（2026年12月23日读取），这不是实测。
+- Open WebUI：默认推荐，Docker、pip 或桌面应用，支持 RAG，可用于 Windows、macOS、Linux
+- Jan 和 Chatbox：桌面应用，无需 Docker；Jan 自带引擎，Chatbox 连接 Ollama
+- Open WebUI 是 PromptQuorum 的默认推荐：支持 RAG、用户账户和多个 Ollama 连接，可免费自托管；用 Docker、pip 或 Open WebUI Desktop 应用安装
+- Open WebUI 的许可证是 BSD-3 文本加品牌条件，PromptQuorum 将其归为源码可见（source-available），而非 OSI 认可的开源。SillyTavern（AGPL-3.0）、Jan（Apache-2.0）和 Page Assist（MIT）在各自仓库中使用开源许可证；Chatbox 仓库为 GPL-3.0，但 Chatbox 的条款页限制复制和修改该应用
+- Jan、Chatbox 和 Page Assist 无需 Docker；Chatbox 和 Page Assist 连接 Ollama，Jan 运行自带模型，也可连接 Ollama
+- Ollama 没有 Linux 应用：2026年12月23日 ollama.com 只为 Linux 提供 install.sh 命令；Alpaca（Flathub）是 Ollama 的 Linux 客户端，Open WebUI Desktop 提供 .deb 和 AppImage 包
+- Open WebUI 是 Ollama 的默认推荐
+- <strong>在 Ollama 前端（也称 front end、Web UI 或 GUI）中，Open WebUI 是 PromptQuorum 对多数人的默认推荐：可免费自托管，用 Docker、pip 或 Open WebUI Desktop 应用安装，并提供 RAG、多用户账户和多个 Ollama 连接。用 Docker 命令时在浏览器打开 localhost:3000，用 pip 时为 localhost:8080，支持 Windows、macOS 和 Linux。</strong>
+- Open WebUI Desktop（2026年11月2日的 0.1.4 版，据其 README 为 AGPL-3.0）可在 macOS 12+、Windows 10+ 和 Linux（.deb 和 AppImage；发布页另有 Snap 和 Flatpak）上为你安装并启动 Open WebUI。它需要 5 GB 以上磁盘空间，安装和更新需要联网。0.1.4 版仍是早期版本。
+- LICENSE 文件（2026年12月23日读取）是 BSD-3 文本加一项条件：被许可方不得更改、移除或替换“Open WebUI”品牌，除非部署在连续 30 天内的最终用户不超过 50 人、获得书面许可或持有企业许可证。PromptQuorum 将其归为源码可见，而非 OSI 认可的开源。
+- 下表按安装方式和最佳用途比较八个 Ollama 前端。PromptQuorum 阅读了各项目的 README、许可证和文档，这是文档比较，不是实测。SillyTavern 适合角色扮演；Jan、Chatbox 和 Page Assist 无需服务器。
+- 据 Open WebUI 文档的故障排查页（2026年12月23日读取），Open WebUI 在 Docker 中运行时，主机上的 Ollama 必须监听 0.0.0.0（设置 OLLAMA_HOST=0.0.0.0），否则容器无法访问；文档也给出 --network=host 配合 OLLAMA_BASE_URL=http://127.0.0.1:11434 的做法，此后 Open WebUI 位于 localhost:8080。同一文档指出 Ollama 的 API 不需要身份验证，任何能访问 11434 端口的人都可以使用：请放在防火墙之后，不要暴露到互联网。
+- Jan、Chatbox 和 Page Assist 像普通应用一样安装，无需 Docker。Jan（Windows、macOS、Linux；据 LICENSE 文件为 Apache-2.0）用内置的 llama.cpp 引擎运行自带模型，据 Jan 文档，也可把 Ollama 作为自定义端点使用，基础 URL 为 http://localhost:11434/v1。Chatbox（Windows、macOS、Linux、iOS、Android 和网页）将 Ollama 列为模型提供方；据 Chatbox 指南，在设置中选择 Ollama，正在运行的本地模型就会出现在模型列表中。
+- 关于 Chatbox 的许可证：其 GitHub 仓库是 GPLv3 的“Community Edition”，并说明代码会与另一个 pro 仓库同步；安装包来自 chatboxai.app，Chatbox 的条款与条件页面不允许复制或修改该应用，也不允许制作衍生版本（2026年12月23日读取）。重新分发或修改 Chatbox 之前，请阅读这两份文件。
+- Page Assist（MIT）是 Chrome、Firefox 和 Edge 的浏览器扩展，可在任意网页上与你的 Ollama 模型聊天。若出现 403 错误，Ollama 的 FAQ 要求用 OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://* 允许扩展的来源。Ollama 自带的桌面应用（macOS、Windows）提供基础聊天和文件拖放，无需再装其他东西。
+- 在 Linux 上，2026年12月23日 Ollama 下载页只提供 install.sh 命令，没有桌面应用。Alpaca 是通过 Flathub 分发的 Ollama Linux 客户端；其 README 称它是用于管理多个模型并与之聊天的 Ollama 客户端，最新版本（9.2.5）发布于 2026年8月3日。AnythingLLM（MIT）可作为 Mac、Windows 和 Linux 的桌面应用或在 Docker 中运行，并将 Ollama 列为受支持的 LLM 提供方；据其 README，多用户模式仅限 Docker 版。
+- 安装指南和完整排名，请见<a href="/zh/local-llms/best-local-llm-frontends" class="text-primary hover:underline">最佳本地 LLM 前端指南</a>。
+- PromptQuorum 于 2026年12月23日在各项目的 GitHub 发布页读取了以下版本：Open WebUI 0.14.3（12月18日；星标 ${ST.zh('open-webui')}）、Open WebUI Desktop 0.1.4（11月2日）、SillyTavern 1.20.1（12月20日；${ST.zh('sillytavern')}）、Jan 0.8.8（10月28日；${ST.zh('jan')}）、Chatbox 1.25.1（12月18日；${ST.zh('chatbox')}）、Page Assist 1.5.97（12月20日；${ST.zh('pag
+- 是的，可免费自托管。其 LICENSE 文件是 BSD-3 文本加一项条件：“Open WebUI”品牌不得更改或移除，除非部署在连续 30 天内的最终用户不超过 50 人，或获得书面许可或企业许可证。因此 PromptQuorum 将其归为源码可见，而非 OSI 认可的开源。
+- Open WebUI 能配合 Ollama 使用吗？
+- 可以。运行 `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` 并打开 localhost:3000；据 Open WebUI 文档，镜像会在 host.docker.internal:11434 查找 Ollama。不用 Docker 时，在 Python 3.11 或 3.12 下运行 `pip
+- 哪个 Ollama 前端能在 Linux 和 Windows 上运行？
+- Open WebUI（包括 Open WebUI Desktop）、SillyTavern、Jan、Chatbox 和 AnythingLLM 可在 Windows、macOS 和 Linux 上运行，Page Assist 可在这三个系统的 Chrome、Firefox 和 Edge 中运行。Alpaca 仅限 Linux。Ollama 自带应用只支持 macOS 和 Windows；2026年12月23日 ollama.com 只为 Linux 提供 install.sh 命令。
+- 可以用 SillyTavern 连接 Ollama 吗？
+- 可以。在 SillyTavern 中打开 API Connections，选择 Text Completion，选择 Ollama 并输入 http://localhost:11434。想看并排对比，请见 <a href="/zh/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>。
+- 有。Jan、Chatbox、Page Assist 和 Open WebUI Desktop 像普通应用一样安装，Open WebUI 也可用 pip 运行。在 Jan 中把 Ollama 添加为自定义端点，地址为 http://localhost:11434/v1；在 Chatbox 中选择 Ollama 作为提供方。关于运行时本身，请见 <a href="/zh/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>。
+- 为什么我的 Ollama 前端显示 403 错误或无法连接？
+- 据 Ollama 的 FAQ，Ollama 默认只监听 127.0.0.1:11434。Page Assist 这类浏览器扩展需要允许其来源：OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*。据 Open WebUI 文档，Docker 中的 Open WebUI 只有在 Ollama 监听 0.0.0.0（OLLAMA_HOST=0.0.0.0）或容器使用主机网络时才能访问 Ollama。该文档指出 Ollama 的 API 不需要身份验证，因此不要把 11434 端口暴露到互联网。
+- [Open WebUI：LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — 许可证文本和品牌条件（英文）
+- [Open WebUI 文档：无法访问模型](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST、host.docker.internal、主机网络、无身份验证（英文）
+- [Open WebUI 文档：快速开始](https://docs.openwebui.com/getting-started/quick-start) — Docker 和 pip 安装，Python 3.11 和 3.12（英文）
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — 平台、要求、AGPL-3.0、0.1.4 版（英文）
+- [SillyTavern：README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 或更高，AGPL 许可证（英文）
+- [Jan：自定义端点文档](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama 基础 URL http://localhost:11434/v1（英文）
+- [Jan：LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 及署名请求（英文）
+- [Chatbox：README](https://github.com/chatboxai/chatbox) — Community Edition、GPLv3、平台（英文）
+- [Chatbox：条款与条件](https://chatboxai.app/en/terms) — 复制、修改和商业许可条款（英文）
+- [Chatbox：Ollama 指南](https://docs.chatboxai.app/en/guides/providers/ollama) — 选择 Ollama 作为提供方、远程设置（英文）
+- [Page Assist：README](https://github.com/n4ze3m/page-assist) — 支持的浏览器、MIT 许可证、Ollama 提供方（英文）
+- [Ollama：FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — 浏览器扩展所需的 OLLAMA_HOST 和 OLLAMA_ORIGINS（英文）
+- [Ollama：下载页](https://ollama.com/download) — Linux 以 install.sh 提供（英文）
+- [Ollama：新应用（博客）](https://ollama.com/blog/new-app) — macOS 和 Windows 应用、文件拖放（英文）
+- [Alpaca：README](https://github.com/Jeffser/Alpaca) — Ollama 的 Linux 客户端，Flathub（英文）
+- [AnythingLLM：README](https://github.com/Mintplex-Labs/anything-llm) — 桌面和 Docker、Ollama 提供方、多用户仅限 Docker（英文）
+- La opción por defecto de PromptQuorum para Ollama es Open WebUI: gratis de autoalojar, se instala con Docker, pip o una app de escritorio y ofrece chat con documentos (RAG) y cuentas multiusuario. Jan y Chatbox no necesitan servidor, SillyTavern sirve para roleplay y la app de Ollama cubre el chat b
+- Open WebUI es la opción por defecto de PromptQuorum para la mayoría de personas: es gratis de autoalojar, se instala con Docker, pip o una app de escritorio y añade RAG (chat con documentos) y cuentas multiusuario. Jan y Chatbox son apps de escritorio sin servidor, SillyTavern está hecho para rolepl
+- Open WebUI: opción por defecto, Docker, pip o app de escritorio, RAG, en Windows, macOS y Linux
+- Jan y Chatbox: apps de escritorio, sin Docker; Jan trae su propio motor, Chatbox se conecta a Ollama
+- Open WebUI es la opción por defecto de PromptQuorum: RAG, cuentas de usuario y varias conexiones a Ollama, gratis de autoalojar; se instala con Docker, pip o la app Open WebUI Desktop
+- La licencia de Open WebUI es texto BSD-3 más una condición de marca, por lo que PromptQuorum la considera source-available y no open source de la OSI. SillyTavern (AGPL-3.0), Jan (Apache-2.0) y Page Assist (MIT) llevan licencias open source en sus repositorios; el repositorio de Chatbox es GPL-3.0, 
+- Ollama no tiene app para Linux: el 23 de diciembre de 2026 ollama.com ofrecía para Linux solo el comando install.sh; Alpaca (Flathub) es un cliente de Ollama para Linux y Open WebUI Desktop incluye paquetes .deb y AppImage
+- <strong>Open WebUI es la opción por defecto de PromptQuorum entre los frontends de Ollama (también llamados front end, interfaz web o GUI) para la mayoría de personas: es gratis de autoalojar, se instala con Docker, pip o la app Open WebUI Desktop y añade RAG, cuentas multiusuario y varias conexione
+- Open WebUI Desktop (versión 0.1.4 del 2 de noviembre de 2026, AGPL-3.0 según su README) instala e inicia Open WebUI por ti en macOS 12+, Windows 10+ y Linux (.deb y AppImage; Snap y Flatpak en su página de versiones). Necesita 5 GB o más de disco y conexión a internet para instalar y actualizar. En 
+- El archivo LICENSE (leído el 23 de diciembre de 2026) es texto BSD-3 más una condición: los licenciatarios no pueden alterar, quitar ni sustituir la marca «Open WebUI», salvo que un despliegue tenga como máximo 50 usuarios finales en un periodo móvil de 30 días, o que el licenciatario tenga permiso 
+- La tabla compara ocho frontends para Ollama por instalación y mejor uso. PromptQuorum leyó el README, la licencia y la documentación de cada proyecto; es una comparación documental, no una prueba práctica. SillyTavern es la opción para roleplay; Jan, Chatbox y Page Assist no necesitan servidor.
+- Docker, pip o app de escritorio
+- Cliente Linux para Ollama
+- App de escritorio o Docker
+- Según la página de solución de problemas de la documentación de Open WebUI (leída el 23 de diciembre de 2026), cuando Open WebUI se ejecuta en Docker, Ollama en el host debe escuchar en 0.0.0.0 (define OLLAMA_HOST=0.0.0.0) o el contenedor no lo alcanza; la documentación también muestra --network=hos
+- Jan, Chatbox y Page Assist se instalan como apps normales, sin Docker. Jan (Windows, macOS, Linux; Apache-2.0 según su archivo LICENSE) ejecuta sus propios modelos con un motor llama.cpp integrado y, según la documentación de Jan, puede usar Ollama como endpoint personalizado con la URL base http://
+- Sobre la licencia de Chatbox: su repositorio de GitHub es la «Community Edition» bajo GPLv3 e indica que el código se sincroniza con un repositorio pro aparte, los instaladores vienen de chatboxai.app y la página de términos y condiciones de Chatbox prohíbe copiar o modificar la app o crear versione
+- Page Assist (MIT) es una extensión de navegador para Chrome, Firefox y Edge que chatea con tus modelos de Ollama desde cualquier página web. Si recibe un error 403, las preguntas frecuentes de Ollama indican que hay que permitir el origen de la extensión con OLLAMA_ORIGINS=chrome-extension://*,moz-e
+- En Linux, la página de descarga de Ollama ofrecía solo el comando install.sh y ninguna app de escritorio el 23 de diciembre de 2026. Alpaca es un cliente de Ollama para Linux distribuido en Flathub; su README lo describe como un cliente de Ollama para gestionar varios modelos y chatear con ellos, y 
+- PromptQuorum leyó estas versiones el 23 de diciembre de 2026 en las páginas de versiones de GitHub de los proyectos: Open WebUI 0.14.3 (18 de diciembre; ${ST.es('open-webui')} estrellas), Open WebUI Desktop 0.1.4 (2 de noviembre), SillyTavern 1.20.1 (20 de diciembre; ${ST.es('sillytavern')}), Jan 0.
+- Sí, es gratis de autoalojar. Su archivo LICENSE es texto BSD-3 más una condición: la marca «Open WebUI» no puede alterarse ni quitarse salvo que un despliegue tenga como máximo 50 usuarios finales en 30 días móviles, o que el licenciatario tenga permiso escrito o una licencia enterprise. Por eso Pro
+- Sí. Ejecuta `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` y abre localhost:3000; según la documentación de Open WebUI, la imagen busca Ollama en host.docker.internal:1143
+- Open WebUI (también como Open WebUI Desktop), SillyTavern, Jan, Chatbox y AnythingLLM funcionan en Windows, macOS y Linux, y Page Assist en Chrome, Firefox y Edge en los tres. Alpaca es solo para Linux. La app propia de Ollama solo existe para macOS y Windows; el 23 de diciembre de 2026 ollama.com o
+- Sí. Jan, Chatbox, Page Assist y Open WebUI Desktop se instalan como apps normales, y Open WebUI también funciona con pip. En Jan añade Ollama como endpoint personalizado con http://localhost:11434/v1; en Chatbox elige Ollama como proveedor. Para el runtime en sí, consulta <a href="/es/prompt-bites/o
+- ¿Por qué mi frontend de Ollama muestra un error 403 o no se conecta?
+- Según las preguntas frecuentes de Ollama, Ollama solo escucha por defecto en 127.0.0.1:11434. Una extensión de navegador como Page Assist necesita que se permita su origen: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Según la documentación de Open WebUI, Open WebU
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — texto de la licencia y condición de marca (en inglés)
+- [Documentación de Open WebUI: modelos inaccesibles](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, red del host, sin autenticación (en inglés)
+- [Documentación de Open WebUI: inicio rápido](https://docs.openwebui.com/getting-started/quick-start) — instalación con Docker y pip, Python 3.11 y 3.12 (en inglés)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — plataformas, requisitos, AGPL-3.0, versión 0.1.4 (en inglés)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 o superior, licencia AGPL (en inglés)
+- [Jan: documentación de endpoints personalizados](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — URL base de Ollama http://localhost:11434/v1 (en inglés)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 con petición de atribución (en inglés)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, plataformas (en inglés)
+- [Chatbox: términos y condiciones](https://chatboxai.app/en/terms) — copia, modificación y condiciones de licencia comercial (en inglés)
+- [Chatbox: guía de Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — elegir Ollama como proveedor, configuración remota (en inglés)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — navegadores compatibles, licencia MIT, proveedor Ollama (en inglés)
+- [Ollama: preguntas frecuentes](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS para extensiones de navegador (en inglés)
+- [Ollama: página de descarga](https://ollama.com/download) — Linux ofrecido como install.sh (en inglés)
+- [Ollama: nueva app (blog)](https://ollama.com/blog/new-app) — app para macOS y Windows, soltar archivos (en inglés)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — cliente de Ollama para Linux, Flathub (en inglés)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — escritorio y Docker, proveedor Ollama, multiusuario solo en Docker (en inglés)
+- A escolha padrão do PromptQuorum para o Ollama é o Open WebUI: gratuito para hospedar você mesmo, instalado com Docker, pip ou app de desktop, com chat com documentos (RAG) e contas multiusuário. Jan e Chatbox dispensam servidor, o SillyTavern serve para roleplay e o app do Ollama cobre o chat básic
+- Melhor frontend para o Ollama?
+- O Open WebUI é a escolha padrão do PromptQuorum para a maioria das pessoas: é gratuito para hospedar você mesmo, instala com Docker, pip ou app de desktop e acrescenta RAG (chat com documentos) e contas multiusuário. Jan e Chatbox são apps de desktop sem servidor, o SillyTavern foi feito para rolepl
+- Open WebUI: escolha padrão, Docker, pip ou app de desktop, RAG, roda no Windows, macOS e Linux
+- Jan e Chatbox: apps de desktop, sem Docker; o Jan tem motor próprio, o Chatbox se conecta ao Ollama
+- SillyTavern: roleplay e cartões de personagem, exige Node.js 20+ ou Docker
+- App do Ollama: chat integrado para macOS e Windows, sem instalar nada extra
+- O Open WebUI é a escolha padrão do PromptQuorum: RAG, contas de usuário e várias conexões com o Ollama, gratuito para hospedar você mesmo; instala com Docker, pip ou o app Open WebUI Desktop
+- A licença do Open WebUI é texto BSD-3 mais uma condição de marca; o PromptQuorum a classifica como source-available, não como open source da OSI. SillyTavern (AGPL-3.0), Jan (Apache-2.0) e Page Assist (MIT) trazem licenças open source em seus repositórios; o repositório do Chatbox é GPL-3.0, mas os 
+- Jan, Chatbox e Page Assist dispensam o Docker; Chatbox e Page Assist se conectam ao Ollama, e o Jan roda seus próprios modelos e também pode se conectar ao Ollama
+- O SillyTavern é a escolha para roleplay e cartões de personagem; roda com Node.js 20+ ou no Docker
+- O Ollama não tem app para Linux: em 23 de dezembro de 2026 o ollama.com oferecia só o comando install.sh para Linux; o Alpaca (Flathub) é um cliente Linux para o Ollama, e o Open WebUI Desktop traz pacotes .deb e AppImage
+- O Open WebUI é a escolha padrão para o Ollama
+- <strong>O Open WebUI é a escolha padrão do PromptQuorum entre os frontends do Ollama (também chamados de front end, interface web ou GUI) para a maioria das pessoas: é gratuito para hospedar você mesmo, instala com Docker, pip ou o app Open WebUI Desktop e acrescenta RAG, contas multiusuário e vária
+- O Open WebUI Desktop (versão 0.1.4 de 2 de novembro de 2026, AGPL-3.0 segundo o README) instala e inicia o Open WebUI para você no macOS 12+, Windows 10+ e Linux (.deb e AppImage; Snap e Flatpak na página de versões). Exige 5 GB ou mais de disco e conexão com a internet para instalar e atualizar. Na
+- O arquivo LICENSE (lido em 23 de dezembro de 2026) é texto BSD-3 mais uma condição: licenciados não podem alterar, remover ou substituir a marca "Open WebUI", exceto se a implantação tiver no máximo 50 usuários finais em 30 dias corridos, se houver permissão por escrito ou uma licença enterprise. O 
+- A tabela compara oito frontends do Ollama por instalação e melhor uso. O PromptQuorum leu o README, a licença e a documentação de cada projeto; é uma comparação documental, não um teste prático. O SillyTavern é a escolha para roleplay; Jan, Chatbox e Page Assist não exigem servidor.
+- Docker, pip ou app de desktop
+- Cliente Linux para o Ollama
+- Segundo a página de solução de problemas da documentação do Open WebUI (lida em 23 de dezembro de 2026), quando o Open WebUI roda no Docker, o Ollama no host precisa escutar em 0.0.0.0 (defina OLLAMA_HOST=0.0.0.0) ou o contêiner não o alcança; a documentação também mostra --network=host com OLLAMA_B
+- Jan, Chatbox e Page Assist instalam como apps comuns, sem Docker. O Jan (Windows, macOS, Linux; Apache-2.0 segundo o arquivo LICENSE) roda seus próprios modelos com um motor llama.cpp integrado e, segundo a documentação do Jan, pode usar o Ollama como endpoint personalizado com a URL base http://loc
+- Sobre a licença do Chatbox: o repositório no GitHub é a "Community Edition" sob GPLv3 e informa que o código é sincronizado com um repositório pro separado, os instaladores vêm de chatboxai.app e a página de Termos do Chatbox proíbe copiar ou modificar o app ou criar versões derivadas (lida em 23 de
+- O Page Assist (MIT) é uma extensão para Chrome, Firefox e Edge que conversa com seus modelos do Ollama em qualquer página. Em caso de erro 403, o FAQ do Ollama manda liberar a origem da extensão com OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. O app de desktop do p
+- No Linux, a página de download do Ollama oferecia só o comando install.sh e nenhum app de desktop em 23 de dezembro de 2026. O Alpaca é um cliente Linux para o Ollama distribuído pelo Flathub; seu README o descreve como um cliente do Ollama para gerenciar vários modelos e conversar com eles, e sua v
+- O PromptQuorum leu estas versões em 23 de dezembro de 2026 nas páginas de versões do GitHub dos projetos: Open WebUI 0.14.3 (18 de dezembro; ${ST.pt('open-webui')} estrelas), Open WebUI Desktop 0.1.4 (2 de novembro), SillyTavern 1.20.1 (20 de dezembro; ${ST.pt('sillytavern')}), Jan 0.8.8 (28 de outu
+- Respostas rápidas sobre frontends do Ollama
+- Sim, é gratuito para hospedar você mesmo. O arquivo LICENSE é texto BSD-3 mais uma condição: a marca "Open WebUI" não pode ser alterada nem removida, exceto se a implantação tiver no máximo 50 usuários finais em 30 dias corridos, ou se houver permissão por escrito ou licença enterprise. Por isso o P
+- Sim. Execute `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` e abra localhost:3000; segundo a documentação do Open WebUI, a imagem procura o Ollama em host.docker.internal:
+- Open WebUI (também como Open WebUI Desktop), SillyTavern, Jan, Chatbox e AnythingLLM rodam no Windows, macOS e Linux, e o Page Assist roda no Chrome, Firefox e Edge nos três. O Alpaca é só para Linux. O app próprio do Ollama existe só para macOS e Windows; em 23 de dezembro de 2026 o ollama.com ofer
+- Sim. No SillyTavern abra API Connections, escolha Text Completion, selecione Ollama e informe http://localhost:11434. Para uma comparação lado a lado, veja <a href="/pt/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>.
+- Existe um frontend do Ollama que não precise de Docker?
+- Sim. Jan, Chatbox, Page Assist e Open WebUI Desktop instalam como apps comuns, e o Open WebUI também roda com pip. No Jan adicione o Ollama como endpoint personalizado com http://localhost:11434/v1; no Chatbox escolha Ollama como provedor. Sobre o runtime em si, veja <a href="/pt/prompt-bites/ollama
+- Por que meu frontend do Ollama mostra erro 403 ou falta de conexão?
+- Segundo o FAQ do Ollama, ele escuta por padrão só em 127.0.0.1:11434. Uma extensão de navegador como o Page Assist precisa ter a origem liberada: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. Segundo a documentação do Open WebUI, o Open WebUI no Docker só alcança o 
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — texto da licença e condição de marca (em inglês)
+- [Documentação do Open WebUI: modelos inacessíveis](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, rede do host, sem autenticação (em inglês)
+- [Documentação do Open WebUI: início rápido](https://docs.openwebui.com/getting-started/quick-start) — instalação com Docker e pip, Python 3.11 e 3.12 (em inglês)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — plataformas, requisitos, AGPL-3.0, versão 0.1.4 (em inglês)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 ou superior, licença AGPL (em inglês)
+- [Jan: documentação de endpoints personalizados](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — URL base do Ollama http://localhost:11434/v1 (em inglês)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 com pedido de atribuição (em inglês)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, plataformas (em inglês)
+- [Chatbox: Termos e Condições](https://chatboxai.app/en/terms) — cópia, modificação e termos de licença comercial (em inglês)
+- [Chatbox: guia do Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — escolher o Ollama como provedor, configuração remota (em inglês)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — navegadores compatíveis, licença MIT, provedor Ollama (em inglês)
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST, OLLAMA_ORIGINS para extensões de navegador (em inglês)
+- [Ollama: página de download](https://ollama.com/download) — Linux oferecido como install.sh (em inglês)
+- [Ollama: novo app (blog)](https://ollama.com/blog/new-app) — app para macOS e Windows, arrastar arquivos (em inglês)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — cliente do Ollama para Linux, Flathub (em inglês)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — desktop e Docker, provedor Ollama, multiusuário só no Docker (em inglês)
+- اختيار PromptQuorum الافتراضي لواجهة Ollama هو Open WebUI: مجاني للاستضافة الذاتية، يُثبَّت عبر Docker أو pip أو تطبيق سطح المكتب، مع الدردشة مع المستندات (RAG) وحسابات متعددة المستخدمين. لا يحتاج Jan وChatbox إلى خادم، ويناسب SillyTavern لعب الأدوار، ويغطي تطبيق Ollama الدردشة الأساسية على macOS وW
+- ما أفضل واجهة أمامية لـ Ollama؟
+- Open WebUI هو الاختيار الافتراضي من PromptQuorum لمعظم المستخدمين: مجاني للاستضافة الذاتية، ويُثبَّت عبر Docker أو pip أو تطبيق سطح المكتب، ويضيف RAG (الدردشة مع المستندات) وحسابات متعددة المستخدمين. Jan وChatbox تطبيقان لسطح المكتب بلا خادم، وSillyTavern مصمَّم للعب الأدوار، ويغطي تطبيق Ollama نفسه
+- Open WebUI: الاختيار الافتراضي، Docker أو pip أو تطبيق سطح المكتب، RAG، يعمل على Windows وmacOS وLinux
+- Jan وChatbox: تطبيقان لسطح المكتب بلا Docker؛ لدى Jan محرك خاص، ويتصل Chatbox بـ Ollama
+- SillyTavern: لعب الأدوار وبطاقات الشخصيات، يحتاج Node.js 20+ أو Docker
+- تطبيق Ollama: دردشة مدمجة لـ macOS وWindows، بلا تثبيت إضافي
+- Open WebUI هو الاختيار الافتراضي من PromptQuorum: RAG وحسابات مستخدمين واتصالات متعددة بـ Ollama، مجاني للاستضافة الذاتية؛ يُثبَّت عبر Docker أو pip أو تطبيق Open WebUI Desktop
+- ترخيص Open WebUI نص BSD-3 مع شرط يخص العلامة، ويصنّفه PromptQuorum على أنه متاح المصدر (source-available) لا مفتوح المصدر وفق OSI. يستخدم SillyTavern (AGPL-3.0) وJan (Apache-2.0) وPage Assist (MIT) تراخيص مفتوحة المصدر في مستودعاتها؛ مستودع Chatbox بترخيص GPL-3.0، لكن صفحة شروط Chatbox تقيّد نسخ الت
+- لا يحتاج Jan وChatbox وPage Assist إلى Docker؛ يتصل Chatbox وPage Assist بـ Ollama، ويشغّل Jan نماذجه الخاصة ويمكنه الاتصال بـ Ollama أيضًا
+- SillyTavern هو الخيار للعب الأدوار وبطاقات الشخصيات؛ يعمل بـ Node.js 20+ أو داخل Docker
+- ليس لدى Ollama تطبيق لنظام Linux: في 23 ديسمبر 2026 لم يعرض ollama.com لنظام Linux سوى أمر install.sh؛ وAlpaca (على Flathub) عميل Linux لـ Ollama، ويوفّر Open WebUI Desktop حزمتي .deb وAppImage
+- Open WebUI هو الاختيار الافتراضي لـ Ollama
+- <strong>Open WebUI هو الاختيار الافتراضي من PromptQuorum بين واجهات Ollama الأمامية (وتُسمّى أيضًا front end أو واجهة ويب أو GUI) لمعظم الناس: مجاني للاستضافة الذاتية، ويُثبَّت عبر Docker أو pip أو تطبيق Open WebUI Desktop، ويضيف RAG وحسابات متعددة المستخدمين واتصالات متعددة بـ Ollama. يُفتح في المت
+- يثبّت Open WebUI Desktop (الإصدار 0.1.4 بتاريخ 2 نوفمبر 2026، وترخيصه AGPL-3.0 وفق README) تطبيق Open WebUI ويشغّله نيابةً عنك على macOS 12+ وWindows 10+ وLinux (.deb وAppImage؛ وSnap وFlatpak في صفحة الإصدارات). يحتاج إلى 5 غيغابايت أو أكثر من مساحة القرص واتصال بالإنترنت للتثبيت والتحديث. الإصدار 
+- ملف LICENSE (قُرئ في 23 ديسمبر 2026) نص BSD-3 مع شرط: لا يجوز للمرخَّص لهم تغيير علامة «Open WebUI» أو إزالتها أو استبدالها، إلا إذا لم يتجاوز النشر 50 مستخدمًا نهائيًّا خلال 30 يومًا متتابعة، أو كان لديهم إذن كتابي، أو ترخيص مؤسسي. يصنّف PromptQuorum ذلك على أنه متاح المصدر لا مفتوح المصدر وفق OSI.
+- يقارن الجدول ثماني واجهات أمامية لـ Ollama بحسب التثبيت وأفضل استخدام. قرأ PromptQuorum ملف README والترخيص والوثائق لكل مشروع؛ وهذه مقارنة وثائقية وليست اختبارًا عمليًّا. SillyTavern هو الخيار للعب الأدوار؛ ولا يحتاج Jan وChatbox وPage Assist إلى خادم.
+- معظم المستخدمين، RAG، الفرق
+- لعب الأدوار، بطاقات الشخصيات
+- وفق صفحة استكشاف الأخطاء في وثائق Open WebUI (قُرئت في 23 ديسمبر 2026)، عند تشغيل Open WebUI داخل Docker يجب أن يستمع Ollama على المضيف على 0.0.0.0 (اضبط OLLAMA_HOST=0.0.0.0) وإلا لم تصل إليه الحاوية؛ وتعرض الوثائق أيضًا --network=host مع OLLAMA_BASE_URL=http://127.0.0.1:11434، وعندها يكون Open WebU
+- Jan وChatbox وPage Assist بلا Docker
+- تُثبَّت Jan وChatbox وPage Assist مثل التطبيقات العادية، بلا Docker. يشغّل Jan (Windows وmacOS وLinux؛ وترخيصه Apache-2.0 وفق ملف LICENSE) نماذجه الخاصة بمحرك llama.cpp المدمج، ووفق وثائق Jan يمكنه استخدام Ollama كنقطة نهاية مخصصة بعنوان أساسي http://localhost:11434/v1. ويدرج Chatbox (Windows وmacOS
+- بخصوص ترخيص Chatbox: مستودعه على GitHub هو «Community Edition» بترخيص GPLv3، ويذكر أن الشيفرة تُزامَن مع مستودع pro منفصل، وتأتي المثبّتات من chatboxai.app، وتمنع صفحة الشروط والأحكام في Chatbox نسخ التطبيق أو تعديله أو إنشاء نسخ مشتقة منه (قُرئت في 23 ديسمبر 2026). اقرأ الوثيقتين قبل إعادة توزيع Ch
+- Page Assist (MIT) إضافة متصفح لـ Chrome وFirefox وEdge تتيح الدردشة مع نماذج Ollama من أي صفحة ويب. وإذا ظهر خطأ 403، فإن الأسئلة الشائعة لـ Ollama تطلب السماح بأصل الإضافة عبر OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. ويغطي تطبيق سطح المكتب الخاص بـ Ollama (mac
+- على Linux، لم تعرض صفحة تنزيل Ollama في 23 ديسمبر 2026 سوى أمر install.sh ولم يكن هناك تطبيق لسطح المكتب. Alpaca عميل Linux لـ Ollama يُوزَّع عبر Flathub؛ ويصفه README بأنه عميل Ollama لإدارة عدة نماذج والدردشة معها، وأحدث إصدار له (9.2.5) بتاريخ 3 أغسطس 2026. ويعمل AnythingLLM (MIT) كتطبيق سطح مكتب
+- لأدلة التثبيت والترتيب الكامل، راجع <a href="/ar/local-llms/best-local-llm-frontends" class="text-primary hover:underline">دليل أفضل الواجهات الأمامية لنماذج LLM المحلية</a>.
+- قرأ PromptQuorum هذه الإصدارات في 23 ديسمبر 2026 من صفحات إصدارات GitHub للمشاريع: Open WebUI 0.14.3 (18 ديسمبر؛ ${ST.ar('open-webui')} نجمة)، Open WebUI Desktop 0.1.4 (2 نوفمبر)، SillyTavern 1.20.1 (20 ديسمبر؛ ${ST.ar('sillytavern')})، Jan 0.8.8 (28 أكتوبر؛ ${ST.ar('jan')})، Chatbox 1.25.1 (18 ديسم
+- إجابات سريعة حول الواجهات الأمامية لـ Ollama
+- نعم، مجاني للاستضافة الذاتية. ملف LICENSE فيه نص BSD-3 مع شرط: لا يجوز تغيير علامة «Open WebUI» أو إزالتها إلا إذا لم يتجاوز النشر 50 مستخدمًا نهائيًّا خلال 30 يومًا متتابعة، أو وُجد إذن كتابي أو ترخيص مؤسسي. لذلك يصنّفه PromptQuorum على أنه متاح المصدر لا مفتوح المصدر وفق OSI.
+- نعم. شغّل `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main` ثم افتح localhost:3000؛ ووفق وثائق Open WebUI تبحث الصورة عن Ollama على host.docker.internal:11434. وبدون Docker ش
+- أي واجهة أمامية لـ Ollama تعمل على Linux وWindows؟
+- تعمل Open WebUI (ومنها Open WebUI Desktop) وSillyTavern وJan وChatbox وAnythingLLM على Windows وmacOS وLinux، ويعمل Page Assist في Chrome وFirefox وEdge على الأنظمة الثلاثة. وAlpaca لنظام Linux فقط. أما تطبيق Ollama نفسه فلنظامي macOS وWindows فقط؛ وفي 23 ديسمبر 2026 لم يعرض ollama.com لنظام Linux س
+- نعم. في SillyTavern افتح API Connections، واختر Text Completion، ثم Ollama، وأدخل http://localhost:11434. للمقارنة جنبًا إلى جنب راجع <a href="/ar/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI مقابل SillyTavern</a>.
+- هل توجد واجهة أمامية لـ Ollama لا تحتاج إلى Docker؟
+- نعم. تُثبَّت Jan وChatbox وPage Assist وOpen WebUI Desktop مثل التطبيقات العادية، ويعمل Open WebUI أيضًا عبر pip. في Jan أضف Ollama كنقطة نهاية مخصصة بالعنوان http://localhost:11434/v1؛ وفي Chatbox اختر Ollama كمزوّد. وللاطلاع على بيئة التشغيل نفسها راجع <a href="/ar/prompt-bites/ollama-vs-lm-studio
+- لماذا تعرض واجهة Ollama خطأ 403 أو لا تتصل؟
+- وفق الأسئلة الشائعة لـ Ollama، يستمع Ollama افتراضيًّا على 127.0.0.1:11434 فقط. وتحتاج إضافة متصفح مثل Page Assist إلى السماح بأصلها: OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*. ووفق وثائق Open WebUI لا يصل Open WebUI داخل Docker إلى Ollama إلا إذا استمع Ollama عل
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — نص الترخيص وشرط العلامة (بالإنجليزية)
+- [وثائق Open WebUI: تعذّر الوصول إلى النماذج](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST وhost.docker.internal وشبكة المضيف وعدم وجود مصادقة (بالإنجليزية)
+- [وثائق Open WebUI: البدء السريع](https://docs.openwebui.com/getting-started/quick-start) — التثبيت عبر Docker وpip وPython 3.11 و3.12 (بالإنجليزية)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — المنصات والمتطلبات وAGPL-3.0 والإصدار 0.1.4 (بالإنجليزية)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 أو أحدث، ترخيص AGPL (بالإنجليزية)
+- [Jan: وثائق نقطة النهاية المخصصة](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — العنوان الأساسي لـ Ollama http://localhost:11434/v1 (بالإنجليزية)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — Apache License 2.0 مع طلب الإسناد (بالإنجليزية)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition وGPLv3 والمنصات (بالإنجليزية)
+- [Chatbox: الشروط والأحكام](https://chatboxai.app/en/terms) — النسخ والتعديل وشروط الترخيص التجاري (بالإنجليزية)
+- [Chatbox: دليل Ollama](https://docs.chatboxai.app/en/guides/providers/ollama) — اختيار Ollama كمزوّد والإعداد عن بُعد (بالإنجليزية)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — المتصفحات المدعومة وترخيص MIT ومزوّد Ollama (بالإنجليزية)
+- [Ollama: الأسئلة الشائعة](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — OLLAMA_HOST وOLLAMA_ORIGINS لإضافات المتصفح (بالإنجليزية)
+- [Ollama: صفحة التنزيل](https://ollama.com/download) — Linux يُعرض عبر install.sh (بالإنجليزية)
+- [Ollama: التطبيق الجديد (مدونة)](https://ollama.com/blog/new-app) — تطبيق لـ macOS وWindows وإسقاط الملفات (بالإنجليزية)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — عميل Ollama لنظام Linux عبر Flathub (بالإنجليزية)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — سطح المكتب وDocker ومزوّد Ollama وتعدد المستخدمين في Docker فقط (بالإنجليزية)
+- PromptQuorum이 Ollama 프론트엔드의 기본 후보로 꼽는 것은 Open WebUI입니다. 무료로 직접 호스팅할 수 있고 Docker, pip, 데스크톱 앱으로 설치하며, 문서 채팅(RAG)과 다중 사용자 계정을 지원합니다. Jan과 Chatbox는 서버가 필요 없고, SillyTavern은 롤플레이에 맞으며, Ollama 앱은 macOS와 Windows에서 기본 채팅을 제공합니다.
+- Open WebUI는 PromptQuorum이 대부분의 사용자에게 기본 후보로 꼽는 프론트엔드입니다. 무료로 직접 호스팅할 수 있고 Docker, pip, 데스크톱 앱으로 설치하며 RAG(문서와 채팅)와 다중 사용자 계정을 더합니다. Jan과 Chatbox는 서버가 필요 없는 데스크톱 앱이고, SillyTavern은 롤플레이용이며, Ollama 자체 앱은 macOS와 Windows에서 기본 채팅을 제공합니다. PromptQuorum은 각 프로젝트의 README, 라이선스, 문서를 비교했습니다(2026년 12월 23일에 읽은 내용이며
+- Open WebUI: 기본 후보, Docker·pip·데스크톱 앱, RAG, Windows·macOS·Linux 지원
+- Jan과 Chatbox: 데스크톱 앱, Docker 불필요, Jan은 자체 엔진, Chatbox는 Ollama에 연결
+- SillyTavern: 롤플레이와 캐릭터 카드, Node.js 20 이상 또는 Docker 필요
+- Open WebUI는 PromptQuorum의 기본 후보입니다. RAG, 사용자 계정, 여러 Ollama 연결을 지원하고 무료로 직접 호스팅할 수 있으며 Docker, pip, Open WebUI Desktop 앱으로 설치합니다
+- Open WebUI의 라이선스는 BSD-3 본문에 브랜드 조건을 더한 것으로, PromptQuorum은 OSI 오픈소스가 아니라 소스 공개형(source-available)으로 분류합니다. SillyTavern(AGPL-3.0), Jan(Apache-2.0), Page Assist(MIT)는 저장소에 오픈소스 라이선스를 표시하며, Chatbox 저장소는 GPL-3.0이지만 Chatbox 약관은 앱의 복제와 수정을 제한합니다
+- Jan, Chatbox, Page Assist는 Docker가 필요 없습니다. Chatbox와 Page Assist는 Ollama에 연결하고, Jan은 자체 모델을 실행하며 Ollama에도 연결할 수 있습니다
+- SillyTavern은 롤플레이와 캐릭터 카드용이며 Node.js 20 이상 또는 Docker로 실행합니다
+- Ollama에는 Linux 앱이 없습니다. 2026년 12월 23일 ollama.com은 Linux용으로 install.sh 명령만 제공했습니다. Alpaca(Flathub)는 Ollama용 Linux 클라이언트이고, Open WebUI Desktop은 .deb와 AppImage 패키지를 제공합니다
+- Ollama에는 Open WebUI가 기본 후보
+- <strong>Open WebUI는 Ollama 프론트엔드(front end, 웹 UI, GUI라고도 부릅니다) 중 PromptQuorum이 대부분의 사람에게 기본 후보로 꼽는 도구입니다. 무료로 직접 호스팅할 수 있고 Docker, pip, Open WebUI Desktop 앱으로 설치하며 RAG, 다중 사용자 계정, 여러 Ollama 연결을 더합니다. Docker 명령으로는 브라우저에서 localhost:3000, pip로는 localhost:8080에서 열리고 Windows, macOS, Linux에서 동작합니다.</stron
+- Open WebUI Desktop(2026년 11월 2일의 0.1.4 버전, README 기준 AGPL-3.0)은 macOS 12 이상, Windows 10 이상, Linux(.deb와 AppImage, 릴리스 페이지에 Snap과 Flatpak)에서 Open WebUI의 설치와 시작을 대신해 줍니다. 5GB 이상의 디스크 공간과 설치·업데이트용 인터넷 연결이 필요합니다. 0.1.4 버전은 초기 릴리스입니다.
+- LICENSE 파일(2026년 12월 23일에 읽음)은 BSD-3 본문에 조건을 더한 것입니다. 라이선스 이용자는 "Open WebUI" 브랜드를 변경, 삭제, 대체할 수 없습니다. 다만 최근 30일간 최종 사용자가 50명 이하인 경우, 서면 허가가 있는 경우, 또는 엔터프라이즈 라이선스가 있는 경우는 예외입니다. PromptQuorum은 이를 OSI 오픈소스가 아니라 소스 공개형으로 분류합니다.
+- 표는 Ollama용 프론트엔드 8개를 설치 방식과 적합한 용도로 비교합니다. PromptQuorum은 각 프로젝트의 README, 라이선스, 문서를 읽었으며, 이는 문서 비교이지 직접 사용 테스트가 아닙니다. 롤플레이에는 SillyTavern이 맞고, Jan, Chatbox, Page Assist는 서버가 필요 없습니다.
+- Open WebUI 문서의 문제 해결 페이지(2026년 12월 23일에 읽음)에 따르면, Open WebUI를 Docker에서 실행할 때 호스트의 Ollama는 0.0.0.0에서 수신해야 하며(OLLAMA_HOST=0.0.0.0 설정) 그렇지 않으면 컨테이너가 접속하지 못합니다. 문서는 --network=host와 OLLAMA_BASE_URL=http://127.0.0.1:11434 조합도 보여 주며, 이 경우 Open WebUI는 localhost:8080에 있습니다. 같은 문서는 Ollama API가 인증을 요구하지 않는다고 설
+- Jan, Chatbox, Page Assist는 Docker 불필요
+- Jan, Chatbox, Page Assist는 일반 앱처럼 설치하며 Docker가 필요 없습니다. Jan(Windows, macOS, Linux, LICENSE 파일 기준 Apache-2.0)은 내장 llama.cpp 엔진으로 자체 모델을 실행하고, Jan 문서에 따르면 기본 URL http://localhost:11434/v1의 사용자 지정 엔드포인트로 Ollama도 쓸 수 있습니다. Chatbox(Windows, macOS, Linux, iOS, Android, 웹)는 Ollama를 모델 제공자로 나열하며, Chatbox 가이
+- Chatbox 라이선스에 대해: GitHub 저장소는 GPLv3의 "Community Edition"이며 별도의 pro 저장소와 코드를 동기화한다고 밝힙니다. 설치 파일은 chatboxai.app에서 제공되고, Chatbox의 Terms & Conditions 페이지는 앱을 복제하거나 수정하거나 파생 버전을 만드는 것을 허용하지 않는다고 적고 있습니다(2026년 12월 23일에 읽음). Chatbox를 재배포하거나 수정하기 전에 두 문서를 모두 읽으세요.
+- Page Assist(MIT)는 Chrome, Firefox, Edge용 브라우저 확장으로, 어떤 웹 페이지에서든 Ollama 모델과 채팅할 수 있습니다. 403 오류가 나면 Ollama FAQ는 OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*로 확장의 출처를 허용하라고 안내합니다. Ollama 자체 데스크톱 앱(macOS, Windows)은 기본 채팅과 파일 끌어놓기를 제공하며 추가 설치가 필요 없습니다.
+- Linux에서는 2026년 12월 23일 Ollama 다운로드 페이지가 install.sh 명령만 제공했고 데스크톱 앱은 없었습니다. Alpaca는 Flathub로 배포되는 Ollama용 Linux 클라이언트로, README는 여러 모델을 관리하고 채팅할 수 있는 Ollama 클라이언트라고 설명하며 최신 릴리스(9.2.5)는 2026년 8월 3일자입니다. AnythingLLM(MIT)은 Mac, Windows, Linux용 데스크톱 앱 또는 Docker로 실행되고 지원하는 LLM 제공자로 Ollama를 나열합니다. README에 따
+- 설치 가이드와 전체 순위는 <a href="/ko/local-llms/best-local-llm-frontends" class="text-primary hover:underline">최고의 로컬 LLM 프론트엔드 가이드</a>를 참고하세요.
+- PromptQuorum은 2026년 12월 23일 각 프로젝트의 GitHub 릴리스 페이지에서 다음 버전을 읽었습니다. Open WebUI 0.14.3(12월 18일, 스타 ${ST.ko('open-webui')}개), Open WebUI Desktop 0.1.4(11월 2일), SillyTavern 1.20.1(12월 20일, ${ST.ko('sillytavern')}), Jan 0.8.8(10월 28일, ${ST.ko('jan')}), Chatbox 1.25.1(12월 18일, ${ST.ko('chatbox')}), Page A
+- 네, 직접 호스팅하는 것은 무료입니다. LICENSE 파일은 BSD-3 본문에 조건을 더한 것으로, "Open WebUI" 브랜드는 최근 30일간 최종 사용자가 50명 이하인 경우, 서면 허가가 있는 경우, 엔터프라이즈 라이선스가 있는 경우를 제외하고는 변경하거나 삭제할 수 없습니다. 그래서 PromptQuorum은 이를 OSI 오픈소스가 아니라 소스 공개형으로 분류합니다.
+- Open WebUI는 Ollama와 함께 동작하나요?
+- 네. `docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`를 실행하고 localhost:3000을 여세요. Open WebUI 문서에 따르면 이미지는 host.docker.internal:11434에서 Ollama를 찾습니다. Docker 없이 쓰려면 Python 3.11 또
+- Open WebUI(Open WebUI Desktop 포함), SillyTavern, Jan, Chatbox, AnythingLLM은 Windows, macOS, Linux에서 동작하고, Page Assist는 세 운영체제의 Chrome, Firefox, Edge에서 동작합니다. Alpaca는 Linux 전용입니다. Ollama 자체 앱은 macOS와 Windows 전용이며, 2026년 12월 23일 ollama.com은 Linux용으로 install.sh 명령만 제공했습니다.
+- SillyTavern을 Ollama와 함께 쓸 수 있나요?
+- 네. SillyTavern에서 API Connections를 열고 Text Completion을 고른 다음 Ollama를 선택해 http://localhost:11434를 입력하세요. 나란히 비교하려면 <a href="/ko/local-llms/open-webui-vs-sillytavern" class="text-primary hover:underline">Open WebUI vs SillyTavern</a>을 참고하세요.
+- 네. Jan, Chatbox, Page Assist, Open WebUI Desktop은 일반 앱처럼 설치하며, Open WebUI도 pip로 실행됩니다. Jan에서는 Ollama를 http://localhost:11434/v1 사용자 지정 엔드포인트로 추가하고, Chatbox에서는 제공자로 Ollama를 선택하세요. 런타임 자체는 <a href="/ko/prompt-bites/ollama-vs-lm-studio" class="text-primary hover:underline">Ollama vs LM Studio</a>를 참고하세
+- Ollama 프론트엔드에 403 오류가 나거나 연결되지 않는 이유는?
+- Ollama FAQ에 따르면 Ollama는 기본적으로 127.0.0.1:11434에서만 수신합니다. Page Assist 같은 브라우저 확장은 출처를 허용해야 합니다(OLLAMA_ORIGINS=chrome-extension://*,moz-extension://*,safari-web-extension://*). Open WebUI 문서에 따르면 Docker의 Open WebUI는 Ollama가 0.0.0.0에서 수신하거나(OLLAMA_HOST=0.0.0.0) 컨테이너가 호스트 네트워크를 쓸 때만 Ollama에 접속합니다. 해당 문서는
+- [Open WebUI: LICENSE](https://github.com/open-webui/open-webui/blob/main/LICENSE) — 라이선스 본문과 브랜드 조건(영어)
+- [Open WebUI 문서: 모델에 접속할 수 없을 때](https://docs.openwebui.com/troubleshooting/models-unreachable) — OLLAMA_HOST, host.docker.internal, 호스트 네트워크, 인증 없음(영어)
+- [Open WebUI 문서: 빠른 시작](https://docs.openwebui.com/getting-started/quick-start) — Docker와 pip 설치, Python 3.11과 3.12(영어)
+- [Open WebUI Desktop](https://github.com/open-webui/desktop) — 플랫폼, 요구 사항, AGPL-3.0, 0.1.4 버전(영어)
+- [SillyTavern: README](https://github.com/SillyTavern/SillyTavern) — Node.js 20 이상, AGPL 라이선스(영어)
+- [Jan: 사용자 지정 엔드포인트 문서](https://www.jan.ai/docs/desktop/remote-models/custom-endpoint) — Ollama 기본 URL http://localhost:11434/v1(영어)
+- [Jan: LICENSE](https://github.com/janhq/jan/blob/main/LICENSE) — 출처 표기 요청이 있는 Apache License 2.0(영어)
+- [Chatbox: README](https://github.com/chatboxai/chatbox) — Community Edition, GPLv3, 플랫폼, 한국어 인터페이스(영어)
+- [Chatbox: Terms & Conditions](https://chatboxai.app/en/terms) — 복제, 수정, 상업용 라이선스 조건(영어)
+- [Chatbox: Ollama 가이드](https://docs.chatboxai.app/en/guides/providers/ollama) — 제공자로 Ollama 선택, 원격 설정(영어)
+- [Page Assist: README](https://github.com/n4ze3m/page-assist) — 지원 브라우저, MIT 라이선스, Ollama 제공자(영어)
+- [Ollama: FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — 브라우저 확장용 OLLAMA_HOST와 OLLAMA_ORIGINS(영어)
+- [Ollama: 다운로드 페이지](https://ollama.com/download) — Linux는 install.sh로 제공(영어)
+- [Ollama: 새 앱(블로그)](https://ollama.com/blog/new-app) — macOS와 Windows용 앱, 파일 끌어놓기(영어)
+- [Alpaca: README](https://github.com/Jeffser/Alpaca) — Linux용 Ollama 클라이언트, Flathub(영어)
+- [AnythingLLM: README](https://github.com/Mintplex-Labs/anything-llm) — 데스크톱과 Docker, Ollama 제공자, 다중 사용자는 Docker만(영어)

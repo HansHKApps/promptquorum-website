@@ -127897,5 +127897,34 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9131fe33-8ea7-43c5-9e23-982b143d500b",
+    "slug": "/prompt-bites/best-frontend-for-ollama",
+    "date": "2026-12-23T03:02:00.214Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Open WebUI is our top Ollama frontend pick: free, with RAG, on Linux and Windows. Jan, Chatbox and Page Assist need no Docker; SillyTavern suits roleplay.",
+        "new": "PromptQuorum's default Ollama web UI pick is Open WebUI: free to self-host, with RAG. Jan, Chatbox, Page Assist need no Docker; SillyTavern: roleplay."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new lead answer, 8-frontend table, licence clause, Open WebUI Desktop, Sources, 403 and no-connection FAQ, we/our removed from meta; GSC EN 28d: 16 clicks, 1262 impr, pos 6.26; top queries ollama frontend, best ollama frontend, ollama frontend linux, ollama front end",
+    "queries": [
+      "ollama frontend",
+      "best ollama frontend",
+      "ollama frontend linux",
+      "ollama front end",
+      "ollama frontends",
+      "best ui for ollama"
+    ],
+    "baseline": {
+      "position": 6.26,
+      "impressions": 1262,
+      "clicks": 16,
+      "ctr": 0.012678288431061807,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
