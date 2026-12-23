@@ -109,7 +109,7 @@ The site supports 9 languages, all on **path-prefix URL routing** (`/de/...`, `/
 - `pt` emits hreflang/schema `inLanguage` as `pt-BR` (Brazilian Portuguese) via `toOutputLocale()`; `ar` is RTL (`getLangDir()` in `src/lib/i18n/constants.ts`)
 - All nav links must resolve to the correct path-prefixed href via the shared nav helper in `HeaderClient.tsx`
 - Translations live in `src/locales/[lang].ts`
-- **Known gap (tracked, not yet fixed):** `src/app/layout.tsx` still hardcodes `<html lang="en" dir="ltr">` server-side for every locale; a client-side `HtmlLangUpdater.tsx` patches it post-hydration only. Raw HTML served to crawlers is wrong for all 8 non-EN locales until the `[locale]` segment refactor lands. See `docs/PAGE_UPDATER.md` Step 4.8 for the interim check.
+- **Server-side `<html lang/dir>` (fixed 2026-12-23):** each locale is its own root layout via `SiteRootLayout` (`src/components/SiteRootLayout.tsx`), so raw HTML carries the right `lang`/`dir` (`pt-BR`, `ar` + `rtl`). EN pages live in the route group `src/app/(en)/` (URLs unchanged); new EN routes go there, never at `src/app/` root (only `api`, `go`, sitemaps, feeds and `globals.css` stay there). Navigating between locales does a full page load (separate root layouts). `scripts/check-lang-dir-all-locales.mjs` stays as a regression check (Step 4.8).
 
 ### Critical: Server-to-Client Language Handoff
 

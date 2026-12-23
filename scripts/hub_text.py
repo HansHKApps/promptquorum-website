@@ -22,7 +22,7 @@ def files(cluster):
     lib = f'src/lib/{cluster}'
     names = ['hub-content.ts', 'hub-data.ts', 'hub-deepdive.ts', 'hub-metadata.ts',
              'hub-practical-sections.ts', 'hub-template-copy.ts', 'hub-template.tsx', 'themes.ts']
-    out = [f'{lib}/{n}' for n in names] + [f'src/app/{cluster}/page.tsx']
+    out = [f'{lib}/{n}' for n in names] + [f'src/app/(en)/{cluster}/page.tsx']
     if cluster in COMPONENTS:
         out.append(f'src/components/{COMPONENTS[cluster]}.tsx')
     return out

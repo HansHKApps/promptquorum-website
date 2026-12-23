@@ -97,6 +97,10 @@
       "reason": "All dollar amounts are the vendor's own USD prices for the Synfu licence (card and USDC, billed by Taleloft LLC through Railbed); no hardware, shop or retail prices.",
       "date": "2026-12-23"
     },
+    "src/lib/power-local-llm/articles/activepieces-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices on the Activepieces pricing page: Free $0, Plus $20 a month and Team $200 a month, set by Activepieces Inc. in USD only; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
     "src/lib/power-local-llm/articles/local-pdf-parsers-compared.ts": {
       "reason": "Only dollar amounts are Xberg plan list prices (Early Stage $99/month, Pro $890/month, billed annually) billed by the vendor in USD, read from xberg.io/pricing; no hardware or retail price appears.",
       "date": "2026-12-23"

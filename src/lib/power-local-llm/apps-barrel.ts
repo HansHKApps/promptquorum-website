@@ -546,6 +546,9 @@ import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
+import { app as app_wake } from './apps/wake'
+import { app as app_holaos } from './apps/holaos'
+import { app as app_terax } from './apps/terax'
 import { app as app_wren_ai } from './apps/wren-ai'
 import { app as app_bambooai } from './apps/bambooai'
 import { app as app_aipoch_open_science } from './apps/aipoch-open-science'
@@ -582,6 +585,14 @@ import { app as app_super_agent_party } from './apps/super-agent-party'
 import { app as app_trailsnap } from './apps/trailsnap'
 import { app as app_nocodb } from './apps/nocodb'
 import { app as app_typebot } from './apps/typebot'
+import { app as app_activepieces } from './apps/activepieces'
+import { app as app_tabpilot } from './apps/tabpilot'
+import { app as app_opcode } from './apps/opcode'
+import { app as app_emdash } from './apps/emdash'
+import { app as app_sim } from './apps/sim'
+import { app as app_chatwoot } from './apps/chatwoot'
+import { app as app_fastgpt } from './apps/fastgpt'
+import { app as app_langbot } from './apps/langbot'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1118,6 +1129,9 @@ export const localAiApps: ToolRecord[] = [
   app_fabric,
   app_bolt_diy,
   app_snapotter,
+  app_wake,
+  app_holaos,
+  app_terax,
   app_wren_ai,
   app_bambooai,
   app_aipoch_open_science,
@@ -1154,6 +1168,14 @@ export const localAiApps: ToolRecord[] = [
   app_trailsnap,
   app_nocodb,
   app_typebot,
+  app_activepieces,
+  app_tabpilot,
+  app_opcode,
+  app_emdash,
+  app_sim,
+  app_chatwoot,
+  app_fastgpt,
+  app_langbot,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

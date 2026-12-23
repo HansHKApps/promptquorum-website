@@ -18,8 +18,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI Review: Open-Source Semantic Layer for AI Agents",
     "seoTitle": "Wren AI Review: Semantic Layer and MCP for AI Agents",
     "intro": "Wren AI is an open-source context layer for the AI agents you already run: it describes your data in a semantic model, runs SQL against more than 20 data sources and offers an MCP server, a command line and Python SDKs. It is no longer a chat app of its own. This review covers what the open-source part does, how to install it, where your data goes and what is commercial.",
-    "metaDescription": "Wren AI is an Apache-2.0 open-core semantic layer with a CLI and MCP server that lets your own AI agents query 20+ data sources; the chat app is legacy.",
-    "twitterDescription": "Wren AI review: open-source semantic layer, CLI and MCP server for your own AI agents, with an open-core split. Sources checked, not hands-on tested.",
+    "metaDescription": "Per its README, Wren AI is an Apache-2.0 semantic layer with a CLI and MCP server that lets your own AI agents query 20+ sources; the chat app is legacy.",
+    "twitterDescription": "Wren AI review: open-source semantic layer, CLI and MCP server for your own AI agents; the README describes an open-core split. Sources checked, not hands-on tested.",
     "audience": "Data engineers, analysts and agent builders who want their AI agents to query company databases through shared metric definitions and who can use Python and the command line.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -111,7 +111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Version 0.19.0 was released on 18 December 2026 and is marked Beta on PyPI.",
           "The core is Apache-2.0; row-level security, the dashboard UI and enterprise features are commercial.",
-          "Wren ships no chat interface; you work through your own agent.",
+          "Per the README, the open-source package ships no chat interface; you work through your own agent.",
           "Wren Engine merged into this repository on 7 May 2026; the old Docker app is frozen.",
           "PromptQuorum did not check whether the open-source CLI sends telemetry."
         ]
@@ -312,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Wren AI suits data teams and agent builders who want their own AI agents to query company databases through shared, version-controlled metric definitions and who are comfortable with Python and the command line.",
-          "The reservations: the package is Beta and has no chat interface, the model and its data handling are those of your own agent, the commercial features sit behind Wren AI Cloud or Enterprise Plus, the older Docker app is frozen, telemetry of the open-source command line was not checked, and PromptQuorum did not run the software."
+          "The reservations: the open-source package is Beta and, per the README, has no chat interface, the model and its data handling are those of your own agent, the commercial features sit behind Wren AI Cloud or Enterprise Plus, the older Docker app is frozen, telemetry of the open-source command line was not checked, and PromptQuorum did not run the software."
         ]
       },
       "sources": {
@@ -348,8 +348,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI im Test: Open-Source-Semantikebene für KI-Agenten",
     "seoTitle": "Wren AI Test: Semantikebene und MCP für KI-Agenten",
     "intro": "Wren AI ist eine quelloffene Kontextebene für die KI-Agenten, die Sie bereits nutzen: Sie beschreibt Ihre Daten in einem semantischen Modell, führt SQL gegen mehr als 20 Datenquellen aus und bietet einen MCP-Server, eine Kommandozeile und Python-SDKs. Eine eigene Chat-App ist es nicht mehr. Der Test zeigt, was der quelloffene Teil leistet, wie Sie ihn installieren, wohin Ihre Daten gehen und was kostenpflichtig ist.",
-    "metaDescription": "Wren AI ist eine Open-Core-Semantikebene (Apache-2.0) mit CLI und MCP-Server, über die KI-Agenten 20+ Datenquellen abfragen; die Chat-App ist veraltet.",
-    "twitterDescription": "Wren AI im Test: quelloffene Semantikebene, CLI und MCP-Server für Ihre eigenen KI-Agenten, mit Open-Core-Aufteilung. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "Laut README ist Wren AI eine Apache-2.0-Semantikebene mit CLI und MCP-Server, über die Ihre KI-Agenten 20+ Datenquellen abfragen; die Chat-App ist veraltet.",
+    "twitterDescription": "Wren AI im Test: quelloffene Semantikebene, CLI und MCP-Server für Ihre eigenen KI-Agenten; laut README mit Open-Core-Aufteilung. Quellen geprüft, nicht selbst getestet.",
     "audience": "Dateningenieure, Analysten und Agenten-Entwickler, die ihre KI-Agenten über gemeinsame Kennzahlendefinitionen auf Firmendatenbanken zugreifen lassen wollen und Python sowie die Kommandozeile beherrschen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "Version 0.19.0 erschien am 18. Dezember 2026 und ist auf PyPI als Beta gekennzeichnet.",
           "Der Kern steht unter Apache-2.0; Zugriffsschutz auf Zeilenebene, Dashboard-Oberfläche und Enterprise-Funktionen sind kommerziell.",
-          "Wren liefert keine Chat-Oberfläche; Sie arbeiten über Ihren eigenen Agenten.",
+          "Laut README liefert das quelloffene Paket keine Chat-Oberfläche; Sie arbeiten über Ihren eigenen Agenten.",
           "Wren Engine ging am 7. Mai 2026 in dieses Repository über; die alte Docker-App ist eingefroren.",
           "PromptQuorum hat nicht geprüft, ob die quelloffene CLI Telemetrie sendet."
         ]
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Wren AI passt zu Datenteams und Agenten-Entwicklern, die ihre eigenen KI-Agenten über gemeinsame, versionierte Kennzahlendefinitionen auf Firmendatenbanken zugreifen lassen wollen und mit Python und der Kommandozeile zurechtkommen.",
-          "Die Vorbehalte: Das Paket ist Beta und hat keine Chat-Oberfläche, Modell und Datenverarbeitung sind die Ihres eigenen Agenten, die kommerziellen Funktionen stecken hinter Wren AI Cloud oder Enterprise Plus, die ältere Docker-App ist eingefroren, die Telemetrie der quelloffenen Kommandozeile wurde nicht geprüft, und PromptQuorum hat die Software nicht ausgeführt."
+          "Die Vorbehalte: Das quelloffene Paket ist Beta und hat laut README keine Chat-Oberfläche, Modell und Datenverarbeitung sind die Ihres eigenen Agenten, die kommerziellen Funktionen stecken hinter Wren AI Cloud oder Enterprise Plus, die ältere Docker-App ist eingefroren, die Telemetrie der quelloffenen Kommandozeile wurde nicht geprüft, und PromptQuorum hat die Software nicht ausgeführt."
         ]
       },
       "sources": {
@@ -678,8 +678,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI: capa semántica de código abierto para agentes de IA",
     "seoTitle": "Wren AI: capa semántica y MCP para agentes de IA",
     "intro": "Wren AI es una capa de contexto de código abierto para los agentes de IA que ya usas: describe tus datos en un modelo semántico, ejecuta SQL contra más de 20 fuentes de datos y ofrece un servidor MCP, una línea de comandos y SDK de Python. Ya no es una app de chat propia. Este análisis cubre qué hace la parte abierta, cómo instalarla, adónde van tus datos y qué es de pago.",
-    "metaDescription": "Wren AI es una capa semántica open core (Apache-2.0) con CLI y servidor MCP para que tus agentes de IA consulten 20+ fuentes; la app de chat es heredada.",
-    "twitterDescription": "Análisis de Wren AI: capa semántica de código abierto, CLI y servidor MCP para tus propios agentes de IA, con modelo open core. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "Según su README, Wren AI es una capa semántica Apache-2.0 con CLI y servidor MCP para que tus agentes de IA consulten 20+ fuentes; la app de chat es heredada.",
+    "twitterDescription": "Análisis de Wren AI: capa semántica de código abierto, CLI y servidor MCP para tus propios agentes de IA; el README describe un reparto open core. Fuentes revisadas, sin pruebas propias.",
     "audience": "Ingenieros de datos, analistas y desarrolladores de agentes que quieren que sus agentes de IA consulten bases de datos de la empresa con definiciones de métricas compartidas y que dominan Python y la línea de comandos.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -771,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "La versión 0.19.0 se publicó el 18 de diciembre de 2026 y figura como Beta en PyPI.",
           "El núcleo tiene licencia Apache-2.0; la seguridad por filas, la interfaz de paneles y las funciones empresariales son comerciales.",
-          "Wren no incluye interfaz de chat; trabajas a través de tu propio agente.",
+          "Según el README, el paquete de código abierto no incluye interfaz de chat; trabajas a través de tu propio agente.",
           "Wren Engine se fusionó con este repositorio el 7 de mayo de 2026; la antigua app de Docker está congelada.",
           "PromptQuorum no comprobó si la CLI de código abierto envía telemetría."
         ]
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Wren AI encaja con equipos de datos y desarrolladores de agentes que quieren que sus propios agentes de IA consulten bases de datos de la empresa con definiciones de métricas compartidas y versionadas, y que se manejan con Python y la línea de comandos.",
-          "Las reservas: el paquete es Beta y no tiene interfaz de chat, el modelo y su tratamiento de datos son los de tu propio agente, las funciones comerciales están tras Wren AI Cloud o Enterprise Plus, la antigua app de Docker está congelada, no se comprobó la telemetría de la línea de comandos de código abierto y PromptQuorum no ejecutó el software."
+          "Las reservas: el paquete de código abierto es Beta y, según el README, no tiene interfaz de chat, el modelo y su tratamiento de datos son los de tu propio agente, las funciones comerciales están tras Wren AI Cloud o Enterprise Plus, la antigua app de Docker está congelada, no se comprobó la telemetría de la línea de comandos de código abierto y PromptQuorum no ejecutó el software."
         ]
       },
       "sources": {
@@ -1008,8 +1008,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI : couche sémantique open source pour agents IA",
     "seoTitle": "Wren AI : couche sémantique et MCP pour agents IA",
     "intro": "Wren AI est une couche de contexte open source pour les agents IA que vous utilisez déjà : elle décrit vos données dans un modèle sémantique, exécute du SQL sur plus de 20 sources de données et propose un serveur MCP, une ligne de commande et des SDK Python. Ce n’est plus une application de chat à part entière. Ce test couvre ce que fait la partie open source, son installation, la destination de vos données et ce qui est payant.",
-    "metaDescription": "Wren AI est une couche sémantique open core (Apache-2.0) avec CLI et serveur MCP pour que vos agents interrogent 20+ sources ; l’appli chat est ancienne.",
-    "twitterDescription": "Test de Wren AI : couche sémantique open source, CLI et serveur MCP pour vos propres agents IA, avec un modèle open core. Sources vérifiées, non testé en conditions réelles.",
+    "metaDescription": "D’après son README, Wren AI est une couche sémantique Apache-2.0 avec CLI et serveur MCP pour que vos agents interrogent 20+ sources ; l’appli chat est ancienne.",
+    "twitterDescription": "Test de Wren AI : couche sémantique open source, CLI et serveur MCP pour vos propres agents IA ; le README décrit un partage open core. Sources vérifiées, non testé en conditions réelles.",
     "audience": "Ingénieurs données, analystes et développeurs d’agents qui veulent que leurs agents IA interrogent les bases de l’entreprise via des définitions de métriques partagées et qui maîtrisent Python et la ligne de commande.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1101,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "La version 0.19.0 est sortie le 18 décembre 2026 et est classée Beta sur PyPI.",
           "Le cœur est sous Apache-2.0 ; la sécurité par ligne, l’interface de tableaux de bord et les fonctions entreprise sont commerciales.",
-          "Wren n’a pas d’interface de chat ; vous passez par votre propre agent.",
+          "D’après le README, le paquet open source n’a pas d’interface de chat ; vous passez par votre propre agent.",
           "Wren Engine a fusionné avec ce dépôt le 7 mai 2026 ; l’ancienne appli Docker est figée.",
           "PromptQuorum n’a pas vérifié si la CLI open source envoie de la télémétrie."
         ]
@@ -1302,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Wren AI convient aux équipes data et aux développeurs d’agents qui veulent que leurs propres agents IA interrogent les bases de l’entreprise via des définitions de métriques partagées et versionnées, et qui sont à l’aise avec Python et la ligne de commande.",
-          "Les réserves : le paquet est en Beta et n’a pas d’interface de chat, le modèle et son traitement des données sont ceux de votre propre agent, les fonctions commerciales sont derrière Wren AI Cloud ou Enterprise Plus, l’ancienne appli Docker est figée, la télémétrie de la ligne de commande open source n’a pas été vérifiée et PromptQuorum n’a pas exécuté le logiciel."
+          "Les réserves : le paquet open source est en Beta et, d’après le README, n’a pas d’interface de chat, le modèle et son traitement des données sont ceux de votre propre agent, les fonctions commerciales sont derrière Wren AI Cloud ou Enterprise Plus, l’ancienne appli Docker est figée, la télémétrie de la ligne de commande open source n’a pas été vérifiée et PromptQuorum n’a pas exécuté le logiciel."
         ]
       },
       "sources": {
@@ -1338,8 +1338,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AIレビュー：AIエージェント向けオープンソースのセマンティックレイヤー",
     "seoTitle": "Wren AI：エージェント向けセマンティック層のレビュー",
     "intro": "Wren AIは、すでに使っているAIエージェント向けのオープンソースのコンテキスト層です。データをセマンティックモデルで記述し、20を超えるデータソースにSQLを実行し、MCPサーバー、コマンドライン、PythonのSDKを提供します。もう独自のチャットアプリではありません。オープンソース部分の機能、インストール、データの行き先、有料部分を整理します。",
-    "metaDescription": "Wren AIはApache-2.0のオープンコア型セマンティックレイヤーで、CLIとMCPサーバーにより自分のAIエージェントが20以上のデータソースへ問い合わせます。旧チャットアプリは更新終了です。",
-    "twitterDescription": "Wren AIレビュー：自分のAIエージェント向けのオープンソースのセマンティックレイヤー、CLI、MCPサーバー。オープンコア型。情報源を確認済みで、実機テストは未実施です。",
+    "metaDescription": "READMEによると、Wren AIはApache-2.0のセマンティックレイヤーで、CLIとMCPサーバーにより自分のAIエージェントが20以上のデータソースへ問い合わせます。旧チャットアプリは更新終了です。",
+    "twitterDescription": "Wren AIレビュー：自分のAIエージェント向けのオープンソースのセマンティックレイヤー、CLI、MCPサーバー。READMEではオープンコア型とされています。情報源を確認済みで、実機テストは未実施です。",
     "audience": "AIエージェントに共通の指標定義を通して社内データベースへ問い合わせさせたく、Pythonとコマンドラインを扱えるデータエンジニア、アナリスト、エージェント開発者向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
@@ -1431,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "バージョン0.19.0は2026年12月18日に公開され、PyPIではBetaと分類されています。",
           "コアはApache-2.0です。行レベルのセキュリティ、ダッシュボードUI、エンタープライズ機能は商用です。",
-          "Wrenにはチャット画面がなく、自分のエージェント経由で使います。",
+          "READMEによると、オープンソースのパッケージにはチャット画面がなく、自分のエージェント経由で使います。",
           "Wren Engineは2026年5月7日にこのリポジトリへ統合され、旧Dockerアプリは凍結されています。",
           "オープンソースのCLIがテレメトリーを送るかどうかは、PromptQuorumは確認していません。"
         ]
@@ -1632,7 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "結論",
         "content": [
           "Wren AIは、自分のAIエージェントに共通でバージョン管理された指標定義を通して社内データベースへ問い合わせさせたく、Pythonとコマンドラインを扱えるデータチームやエージェント開発者に向いています。",
-          "留意点は、パッケージがBetaでチャット画面がないこと、モデルとデータの扱いは自分のエージェントのものになること、商用機能がWren AI CloudやEnterprise Plusの側にあること、旧Dockerアプリが凍結されていること、オープンソースのコマンドラインのテレメトリーが未確認であること、そしてPromptQuorumがソフトを実行していないことです。"
+          "留意点は、オープンソースのパッケージがBetaで、READMEによればチャット画面がないこと、モデルとデータの扱いは自分のエージェントのものになること、商用機能がWren AI CloudやEnterprise Plusの側にあること、旧Dockerアプリが凍結されていること、オープンソースのコマンドラインのテレメトリーが未確認であること、そしてPromptQuorumがソフトを実行していないことです。"
         ]
       },
       "sources": {
@@ -1668,8 +1668,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI 评测：面向 AI 智能体的开源语义层",
     "seoTitle": "Wren AI 评测：面向 AI 智能体的开源语义层与 MCP",
     "intro": "Wren AI 是为你已在使用的 AI 智能体准备的开源上下文层：它用语义模型描述你的数据，对 20 多个数据源执行 SQL，并提供 MCP 服务器、命令行和 Python SDK。它已不再是独立的聊天应用。本文介绍开源部分的功能、安装方式、数据流向以及哪些部分收费。",
-    "metaDescription": "Wren AI 是 Apache-2.0 的开放核心语义层，带 CLI 和 MCP 服务器，让你自己的 AI 智能体查询 20 多个数据源；旧的聊天应用已停止更新。",
-    "twitterDescription": "Wren AI 评测：面向你自己的 AI 智能体的开源语义层、CLI 和 MCP 服务器，采用开放核心模式。已核对来源，未做实机测试。",
+    "metaDescription": "据其 README，Wren AI 是 Apache-2.0 的语义层，带 CLI 和 MCP 服务器，让你自己的 AI 智能体查询 20 多个数据源；旧的聊天应用已停止更新。",
+    "twitterDescription": "Wren AI 评测：面向你自己的 AI 智能体的开源语义层、CLI 和 MCP 服务器；README 称其采用开放核心模式。已核对来源，未做实机测试。",
     "audience": "希望让 AI 智能体通过统一的指标定义查询公司数据库、并能使用 Python 和命令行的数据工程师、分析师和智能体开发者。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "0.19.0 版于 2026年12月18日 发布，在 PyPI 上标为 Beta。",
           "核心采用 Apache-2.0；行级安全、仪表板界面和企业功能是商业版本。",
-          "Wren 不提供聊天界面；你通过自己的智能体使用它。",
+          "据 README，开源包不提供聊天界面；你通过自己的智能体使用它。",
           "Wren Engine 于 2026年5月7日 并入该仓库；旧的 Docker 应用已冻结。",
           "PromptQuorum 没有核实开源 CLI 是否发送遥测数据。"
         ]
@@ -1962,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Wren AI 适合希望让自己的 AI 智能体通过统一、受版本控制的指标定义查询公司数据库、并熟悉 Python 和命令行的数据团队和智能体开发者。",
-          "需要注意的是：该包是 Beta 且没有聊天界面，模型及其数据处理方式取决于你自己的智能体，商业功能在 Wren AI Cloud 或 Enterprise Plus 之后，旧的 Docker 应用已冻结，开源命令行的遥测情况未核实，而且 PromptQuorum 没有运行过该软件。"
+          "需要注意的是：该开源包是 Beta，且据 README 没有聊天界面，模型及其数据处理方式取决于你自己的智能体，商业功能在 Wren AI Cloud 或 Enterprise Plus 之后，旧的 Docker 应用已冻结，开源命令行的遥测情况未核实，而且 PromptQuorum 没有运行过该软件。"
         ]
       },
       "sources": {
@@ -1998,8 +1998,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI: camada semântica de código aberto para agentes de IA",
     "seoTitle": "Wren AI: camada semântica e MCP para agentes de IA",
     "intro": "O Wren AI é uma camada de contexto de código aberto para os agentes de IA que você já usa: descreve seus dados em um modelo semântico, executa SQL em mais de 20 fontes de dados e oferece um servidor MCP, uma linha de comando e SDKs Python. Ele não é mais um app de chat próprio. Esta análise cobre o que a parte aberta faz, como instalar, para onde vão seus dados e o que é pago.",
-    "metaDescription": "O Wren AI é uma camada semântica open core (Apache-2.0) com CLI e servidor MCP para seus agentes de IA consultarem 20+ fontes; o app de chat é legado.",
-    "twitterDescription": "Análise do Wren AI: camada semântica de código aberto, CLI e servidor MCP para seus próprios agentes de IA, em modelo open core. Fontes verificadas, sem teste prático.",
+    "metaDescription": "Segundo o README, o Wren AI é uma camada semântica Apache-2.0 com CLI e servidor MCP para seus agentes de IA consultarem 20+ fontes; o app de chat é legado.",
+    "twitterDescription": "Análise do Wren AI: camada semântica de código aberto, CLI e servidor MCP para seus próprios agentes de IA; o README descreve um modelo open core. Fontes verificadas, sem teste prático.",
     "audience": "Engenheiros de dados, analistas e desenvolvedores de agentes que querem que seus agentes de IA consultem bancos de dados da empresa com definições de métricas compartilhadas e que sabem usar Python e a linha de comando.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2091,7 +2091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "A versão 0.19.0 saiu em 18 de dezembro de 2026 e está marcada como Beta no PyPI.",
           "O núcleo tem licença Apache-2.0; segurança por linha, interface de painéis e recursos corporativos são comerciais.",
-          "O Wren não traz interface de chat; você trabalha pelo seu próprio agente.",
+          "Segundo o README, o pacote de código aberto não traz interface de chat; você trabalha pelo seu próprio agente.",
           "O Wren Engine foi incorporado a este repositório em 7 de maio de 2026; o antigo app Docker está congelado.",
           "A PromptQuorum não verificou se a CLI de código aberto envia telemetria."
         ]
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Wren AI combina com equipes de dados e desenvolvedores de agentes que querem que seus próprios agentes de IA consultem bancos de dados da empresa com definições de métricas compartilhadas e versionadas e que se sentem à vontade com Python e a linha de comando.",
-          "As ressalvas: o pacote é Beta e não tem interface de chat, o modelo e seu tratamento de dados são os do seu próprio agente, os recursos comerciais ficam atrás do Wren AI Cloud ou do Enterprise Plus, o antigo app Docker está congelado, a telemetria da linha de comando de código aberto não foi verificada e a PromptQuorum não executou o software."
+          "As ressalvas: o pacote de código aberto é Beta e, segundo o README, não tem interface de chat, o modelo e seu tratamento de dados são os do seu próprio agente, os recursos comerciais ficam atrás do Wren AI Cloud ou do Enterprise Plus, o antigo app Docker está congelado, a telemetria da linha de comando de código aberto não foi verificada e a PromptQuorum não executou o software."
         ]
       },
       "sources": {
@@ -2328,8 +2328,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "مراجعة Wren AI: طبقة دلالية مفتوحة المصدر لوكلاء الذكاء الاصطناعي",
     "seoTitle": "مراجعة Wren AI: طبقة دلالية وخادم MCP لوكلاء الذكاء",
     "intro": "Wren AI طبقة سياق مفتوحة المصدر لوكلاء الذكاء الاصطناعي الذين تستخدمهم بالفعل: تصف بياناتك في نموذج دلالي، وتنفّذ SQL على أكثر من 20 مصدر بيانات، وتوفّر خادم MCP وسطر أوامر وحزم Python. لم يعد تطبيق محادثة مستقلًا. تغطي هذه المراجعة ما تفعله الأجزاء المفتوحة المصدر، وطريقة التثبيت، ووجهة بياناتك، وما هو مدفوع.",
-    "metaDescription": "Wren AI طبقة دلالية بنواة مفتوحة برخصة Apache-2.0 مع CLI وخادم MCP تتيح لوكلاء الذكاء الاصطناعي لديك الاستعلام من أكثر من 20 مصدرًا؛ وتطبيق المحادثة قديم.",
-    "twitterDescription": "مراجعة Wren AI: طبقة دلالية مفتوحة المصدر وCLI وخادم MCP لوكلاء الذكاء الاصطناعي لديك، بنموذج النواة المفتوحة. المصادر مراجعة ولم تُجرَّب عمليًا.",
+    "metaDescription": "وفق ملف README، Wren AI طبقة دلالية برخصة Apache-2.0 مع CLI وخادم MCP تتيح لوكلاء الذكاء الاصطناعي لديك الاستعلام من أكثر من 20 مصدرًا؛ وتطبيق المحادثة قديم.",
+    "twitterDescription": "مراجعة Wren AI: طبقة دلالية مفتوحة المصدر وCLI وخادم MCP لوكلاء الذكاء الاصطناعي لديك؛ ويصف README نموذج النواة المفتوحة. المصادر مراجعة ولم تُجرَّب عمليًا.",
     "audience": "مهندسو البيانات والمحللون ومطورو الوكلاء الذين يريدون أن يستعلم وكلاؤهم عن قواعد بيانات الشركة عبر تعريفات مقاييس مشتركة، ويستطيعون استخدام Python وسطر الأوامر.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
@@ -2421,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "صدر الإصدار 0.19.0 في 18 ديسمبر 2026 ويُصنَّف Beta على PyPI.",
           "النواة برخصة Apache-2.0؛ أما الأمان على مستوى الصفوف وواجهة اللوحات وميزات المؤسسات فتجارية.",
-          "لا يأتي Wren بواجهة محادثة؛ تعمل عبر وكيلك الخاص.",
+          "وفق README، لا تأتي الحزمة المفتوحة المصدر بواجهة محادثة؛ تعمل عبر وكيلك الخاص.",
           "اندمج Wren Engine في هذا المستودع في 7 مايو 2026؛ وتطبيق Docker القديم مجمّد.",
           "لم تتحقق PromptQuorum مما إذا كانت واجهة CLI المفتوحة المصدر ترسل بيانات قياس عن بُعد."
         ]
@@ -2622,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Wren AI فرق البيانات ومطوري الوكلاء الذين يريدون أن يستعلم وكلاء الذكاء الاصطناعي لديهم عن قواعد بيانات الشركة عبر تعريفات مقاييس مشتركة وخاضعة للتحكم في الإصدارات، ويرتاحون إلى Python وسطر الأوامر.",
-          "التحفظات: الحزمة Beta وبلا واجهة محادثة، والنموذج وطريقة تعامله مع البيانات هما لوكيلك الخاص، والميزات التجارية خلف Wren AI Cloud أو Enterprise Plus، وتطبيق Docker القديم مجمّد، ولم يُتحقق من القياس عن بُعد في سطر الأوامر المفتوح المصدر، ولم تشغّل PromptQuorum البرنامج."
+          "التحفظات: الحزمة المفتوحة المصدر Beta وبلا واجهة محادثة وفق README، والنموذج وطريقة تعامله مع البيانات هما لوكيلك الخاص، والميزات التجارية خلف Wren AI Cloud أو Enterprise Plus، وتطبيق Docker القديم مجمّد، ولم يُتحقق من القياس عن بُعد في سطر الأوامر المفتوح المصدر، ولم تشغّل PromptQuorum البرنامج."
         ]
       },
       "sources": {
@@ -2658,8 +2658,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Wren AI 리뷰: AI 에이전트용 오픈소스 시맨틱 레이어",
     "seoTitle": "Wren AI 리뷰: 에이전트용 오픈소스 시맨틱 레이어",
     "intro": "Wren AI는 이미 쓰고 있는 AI 에이전트를 위한 오픈소스 컨텍스트 레이어입니다. 데이터를 시맨틱 모델로 설명하고, 20개가 넘는 데이터 소스에 SQL을 실행하며, MCP 서버, 명령줄, Python SDK를 제공합니다. 더 이상 독자적인 채팅 앱이 아닙니다. 오픈소스 부분의 기능, 설치, 데이터가 가는 곳, 유료 부분을 정리합니다.",
-    "metaDescription": "Wren AI는 Apache-2.0 오픈 코어 시맨틱 레이어로, CLI와 MCP 서버로 내 AI 에이전트가 20개 이상의 데이터 소스를 조회합니다. 예전 채팅 앱은 종료되었습니다.",
-    "twitterDescription": "Wren AI 리뷰: 내 AI 에이전트를 위한 오픈소스 시맨틱 레이어, CLI, MCP 서버와 오픈 코어 구조. 출처를 확인했으며 직접 테스트하지는 않았습니다.",
+    "metaDescription": "README에 따르면 Wren AI는 Apache-2.0 시맨틱 레이어로, CLI와 MCP 서버로 내 AI 에이전트가 20개 이상의 데이터 소스를 조회합니다. 예전 채팅 앱은 종료되었습니다.",
+    "twitterDescription": "Wren AI 리뷰: 내 AI 에이전트를 위한 오픈소스 시맨틱 레이어, CLI, MCP 서버. README는 오픈 코어 구조로 설명합니다. 출처를 확인했으며 직접 테스트하지는 않았습니다.",
     "audience": "AI 에이전트가 공통 지표 정의로 회사 데이터베이스를 조회하게 하고 싶으며 Python과 명령줄을 다룰 수 있는 데이터 엔지니어, 분석가, 에이전트 개발자를 위한 도구입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2751,7 +2751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "0.19.0 버전은 2026년 12월 18일에 공개되었고 PyPI에서 Beta로 분류됩니다.",
           "코어는 Apache-2.0이며, 행 수준 보안, 대시보드 UI, 엔터프라이즈 기능은 상용입니다.",
-          "Wren에는 채팅 화면이 없으며 내 에이전트를 통해 사용합니다.",
+          "README에 따르면 오픈소스 패키지에는 채팅 화면이 없으며 내 에이전트를 통해 사용합니다.",
           "Wren Engine은 2026년 5월 7일에 이 저장소로 통합되었고 예전 Docker 앱은 동결되었습니다.",
           "오픈소스 CLI가 텔레메트리를 보내는지는 PromptQuorum이 확인하지 않았습니다."
         ]
@@ -2952,7 +2952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "결론",
         "content": [
           "Wren AI는 내 AI 에이전트가 공통의 버전 관리되는 지표 정의로 회사 데이터베이스를 조회하게 하고 싶으며 Python과 명령줄에 익숙한 데이터 팀과 에이전트 개발자에게 맞습니다.",
-          "유의할 점은 패키지가 Beta이고 채팅 화면이 없다는 것, 모델과 데이터 처리가 내 에이전트의 방식을 따른다는 것, 상용 기능이 Wren AI Cloud나 Enterprise Plus 뒤에 있다는 것, 예전 Docker 앱이 동결되었다는 것, 오픈소스 명령줄의 텔레메트리가 확인되지 않았다는 것, 그리고 PromptQuorum이 소프트웨어를 실행하지 않았다는 것입니다."
+          "유의할 점은 오픈소스 패키지가 Beta이고 README에 따르면 채팅 화면이 없다는 것, 모델과 데이터 처리가 내 에이전트의 방식을 따른다는 것, 상용 기능이 Wren AI Cloud나 Enterprise Plus 뒤에 있다는 것, 예전 Docker 앱이 동결되었다는 것, 오픈소스 명령줄의 텔레메트리가 확인되지 않았다는 것, 그리고 PromptQuorum이 소프트웨어를 실행하지 않았다는 것입니다."
         ]
       },
       "sources": {

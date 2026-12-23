@@ -129464,5 +129464,1067 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "f47eb7c7-2533-4945-9a65-20edc083c23e",
+    "slug": "/smart-home",
+    "date": "2026-12-23T09:32:46.062Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "Home Assistant Local AI: Private Smart Home Guides (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Run Home Assistant with a local LLM, local voice and Matter on your own hardware: setup guides, mini PC picks and the camera privacy rules that apply."
+      }
+    ],
+    "reason": "hub refresh: title over 60 chars; local-AI + camera-rules intent",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 11.74,
+      "impressions": 4975,
+      "clicks": 49,
+      "ctr": 0.00984924623115578,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "febcb996-0cbc-44da-91ee-6598937c504b",
+    "slug": "/de/smart-home",
+    "date": "2026-12-23T09:32:46.217Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "Lokales Smart Home: Home Assistant mit lokaler KI (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Home Assistant mit lokalem LLM, lokaler Sprachsteuerung und Matter auf eigener Hardware: Anleitungen, Mini-PC-Auswahl und Kamera-Regeln nach DSGVO."
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 7.85,
+      "impressions": 365,
+      "clicks": 4,
+      "ctr": 0.010958904109589041,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5ac522f9-431a-4106-94dc-0da4f34ef2af",
+    "slug": "/fr/smart-home",
+    "date": "2026-12-23T09:32:46.390Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "Maison connectée locale : Home Assistant et IA locale"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Home Assistant, LLM local, voix locale et Matter sur votre matériel : guides pas à pas, choix de mini PC et règles de la CNIL pour les caméras à domicile."
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 9.06,
+      "impressions": 263,
+      "clicks": 6,
+      "ctr": 0.022813688212927757,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2cc1edf1-1748-4b73-9855-fefe210ec63f",
+    "slug": "/es/smart-home",
+    "date": "2026-12-23T09:32:46.525Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "Hogar inteligente local: Home Assistant e IA local (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Home Assistant con LLM local, voz local y Matter en tu propio hardware: guías paso a paso, mini PCs y lo que dice la AEPD sobre las cámaras en casa."
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 7.02,
+      "impressions": 183,
+      "clicks": 3,
+      "ctr": 0.01639344262295082,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5ec49531-b0fd-4fd3-acfc-1b76aabe35a6",
+    "slug": "/pt/smart-home",
+    "date": "2026-12-23T09:32:46.659Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "Casa inteligente local: Home Assistant e IA local (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Home Assistant com LLM local, voz local e Matter no seu próprio hardware: guias passo a passo, mini PCs e o que a LGPD diz sobre câmeras em casa."
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 7.35,
+      "impressions": 124,
+      "clicks": 2,
+      "ctr": 0.016129032258064516,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c4b83682-cca7-45fb-a5d5-a7eecb996569",
+    "slug": "/ja/smart-home",
+    "date": "2026-12-23T09:32:46.794Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "ローカルAIスマートホーム：Home Assistant"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Home Assistant、ローカルLLM、ローカル音声、Matterを自宅の機器で動かすガイド集。ミニPCの選び方、SwitchBot連携、防犯カメラと個人情報保護法の注意点も解説します。"
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 9.04,
+      "impressions": 251,
+      "clicks": 8,
+      "ctr": 0.03187250996015936,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "362d2522-0824-4643-b7b0-c67e8185e00e",
+    "slug": "/zh/smart-home",
+    "date": "2026-12-23T09:32:46.946Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "本地智能家居：Home Assistant+本地大模型"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "在自己的硬件上运行Home Assistant、本地大模型、本地语音和Matter：分步指南、迷你主机选购，以及《个人信息保护法》对家用摄像头的要求。"
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 10.53,
+      "impressions": 132,
+      "clicks": 1,
+      "ctr": 0.007575757575757576,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "47a1ee43-7eea-446b-92b0-11303e4abdb7",
+    "slug": "/ko/smart-home",
+    "date": "2026-12-23T09:32:47.097Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "로컬 스마트홈 홈 자동화: Home Assistant 가이드"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "Home Assistant, 로컬 LLM, 로컬 음성, Matter를 내 하드웨어에서 구동합니다. 미니 PC 선택, SmartThings 연동, CCTV와 개인정보 보호법 주의점까지."
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 8.47,
+      "impressions": 275,
+      "clicks": 12,
+      "ctr": 0.04363636363636364,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "42a6f6f3-79b3-457b-a510-1ede7258c5bb",
+    "slug": "/ar/smart-home",
+    "date": "2026-12-23T09:32:47.230Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Smart Home, Run Locally: Private Home Automation on a Local LLM (2026)",
+        "new": "منزل ذكي محلي مع Home Assistant وذكاء اصطناعي محلي"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Run your smart home on your own hardware, not the cloud. Home Assistant, Matter local control, fully local voice assistants, and Ollama-driven AI automation. 25 guides.",
+        "new": "شغّل Home Assistant مع نموذج لغوي محلي وصوت محلي وMatter على أجهزتك: أدلة خطوة بخطوة، واختيار الحاسوب المصغّر، وما يقوله القانون عن كاميرات المنزل."
+      }
+    ],
+    "reason": "hub refresh: localized meta (was English)",
+    "queries": [
+      "home assistant local ai",
+      "local smart home"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 2,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f4d7098d-dd20-41df-8e7a-771ec4e3a91a",
+    "slug": "/balcony-solar",
+    "date": "2026-12-23T09:32:47.375Z",
+    "fields": [
+      {
+        "field": "content",
+        "old": "AT/BE/NL notification claims, 2-5y payback",
+        "new": "verified country rules + outlet safety FAQ"
+      }
+    ],
+    "reason": "content refresh: per-country rules, safety FAQ, H1 kept",
+    "queries": [
+      "balcony solar",
+      "balcony solar kit",
+      "balkonkraftwerk"
+    ],
+    "baseline": {
+      "position": 12.57,
+      "impressions": 838,
+      "clicks": 1,
+      "ctr": 0.0011933174224343676,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d191d282-780e-493e-8690-6276cd18756e",
+    "slug": "/fr/balcony-solar",
+    "date": "2026-12-23T09:32:47.515Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "Panneau solaire de balcon : acheter un kit et le déclarer"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "Acheter un panneau solaire de balcon en ligne : prix des kits, déclaration à Enedis (CACSI), question de la prise NF C 15-100 et suivi local sans cloud."
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "acheter panneau solaire balcon en ligne",
+      "panneau solaire balcon"
+    ],
+    "baseline": {
+      "position": 7.14,
+      "impressions": 110,
+      "clicks": 40,
+      "ctr": 0.36363636363636365,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f6dbcefc-7c22-4bcc-a3aa-77b1373902ac",
+    "slug": "/de/balcony-solar",
+    "date": "2026-12-23T09:32:47.659Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "Balkonkraftwerk 2026: Regeln, Sets und Betrieb ohne Cloud"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "Balkonkraftwerk in Deutschland: 800 W Wechselrichter, Eintrag im Marktstammdatenregister, Schuko nach DIN VDE V 0126-95, Sets und Betrieb ohne Cloud."
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "balkonkraftwerk"
+    ],
+    "baseline": {
+      "position": 8.22,
+      "impressions": 138,
+      "clicks": 1,
+      "ctr": 0.007246376811594203,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9254ec5c-a0fe-4594-a079-50754b62431c",
+    "slug": "/es/balcony-solar",
+    "date": "2026-12-23T09:32:47.812Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "Kits solares de balcón 2026: normas, precios, uso sin nube"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "Kits solares de balcón: qué dice la normativa en España (RD 244/2019) y en México, seguridad eléctrica, precios y monitorización local sin la nube."
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "kit solar balcón"
+    ],
+    "baseline": {
+      "position": 9.22,
+      "impressions": 82,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "60481471-7d9f-4d95-974e-bb36ad8af1fa",
+    "slug": "/pt/balcony-solar",
+    "date": "2026-12-23T09:32:47.946Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "Energia solar de varanda 2026: kits, regras, uso sem nuvem"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "Kit solar de varanda: o que vale no Brasil (Lei 14.300 e ANEEL), regime de Portugal até 800 W, segurança elétrica e monitoramento local sem nuvem."
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "energia solar varanda"
+    ],
+    "baseline": {
+      "position": 12.72,
+      "impressions": 78,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fe2647c8-bb05-432d-82ba-823391828d2f",
+    "slug": "/ja/balcony-solar",
+    "date": "2026-12-23T09:32:48.080Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "ベランダ太陽光：日本の現状・キット・クラウド不要の監視"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "ベランダ太陽光（プラグイン式）の日本での扱いを解説。東京都の調査ではコンセント接続は認められておらず、電力会社と電気工事士への相談が前提です。海外のルールやHome Assistantでの監視も。"
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "ベランダ ソーラー"
+    ],
+    "baseline": {
+      "position": 12.41,
+      "impressions": 68,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d2aa05ad-acb5-4c0e-b8c4-43bd1c05402f",
+    "slug": "/zh/balcony-solar",
+    "date": "2026-12-23T09:32:48.212Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "阳台光伏：套件、各国法规与无云端监控（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "阳台光伏（即插即用光伏）指南：中国团体标准T/GEA 001-2026与并网要求、各国规定、套件选择，以及用Home Assistant在本地监控、不依赖厂商云端。"
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "阳台光伏",
+      "阳台储能"
+    ],
+    "baseline": {
+      "position": 5.04,
+      "impressions": 343,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0673db95-1e54-4a55-89ad-529cc99f731e",
+    "slug": "/ko/balcony-solar",
+    "date": "2026-12-23T09:32:48.385Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "베란다 태양광: 보조금, 규정, 키트, 클라우드 없는 모니터링"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "베란다 태양광(미니 태양광) 가이드: 정부·지자체 보조금, 아파트 관리주체 동의, 해외 규정, 키트 선택, Home Assistant로 클라우드 없이 모니터링하는 방법."
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "베란다 태양광"
+    ],
+    "baseline": {
+      "position": 10.5,
+      "impressions": 62,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "78f588c7-c2c0-4b69-ae08-3eb5f2e38abe",
+    "slug": "/ar/balcony-solar",
+    "date": "2026-12-23T09:32:48.557Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Balcony Solar: Balkonkraftwerk Kits, Rules, and No-Cloud Setups (2026)",
+        "new": "الطاقة الشمسية للشرفة: قواعد الخليج والأطقم دون سحابة"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Everything about plug-in balcony solar: the best kits and batteries, legality by country, installation and registration, and running it without the cloud. 20 guides.",
+        "new": "دليل الطاقة الشمسية للشرفة: لا قاعدة خاصة بالأجهزة القابلة للتوصيل في الإمارات أو السعودية، فاطلب موافقة شركة الكهرباء أولاً. الأطقم والسلامة."
+      }
+    ],
+    "reason": "localized meta (was English) + local rules",
+    "queries": [
+      "الطاقة الشمسية للشرفة"
+    ],
+    "baseline": {
+      "position": 6.81,
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c5bff7f4-a30c-4e63-9848-7c0829d4a6b7",
+    "slug": "/power-local-llm",
+    "date": "2026-12-23T09:33:47.294Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLM Software Hub: Guides by Use Case — Coding, RAG, Agents (2026)",
+        "new": "Local LLM Software Hub: Use Cases, Apps & Guides 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "The local LLM software hub: guides and comparisons by use case — coding, RAG, agents, mobile, creative writing — plus the complete ${toolCount}-tool directory. Tested workflows, 2026 stack.",
+        "new": "Local LLM software by use case: coding, RAG, agents, mobile, voice and images. Setup guides, app reviews and a directory of ${toolCount} local AI tools."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "llm software",
+      "local llm",
+      "local llm use cases"
+    ],
+    "baseline": {
+      "position": 20.64,
+      "impressions": 1875,
+      "clicks": 5,
+      "ctr": 0.0026666666666666666,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "de64161a-4d03-43e2-8cf4-3a947ef83290",
+    "slug": "/de/power-local-llm",
+    "date": "2026-12-23T09:33:47.437Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Lokale LLM-Software-Hub: Guides nach Anwendungsfall — Coding, RAG, Agenten (2026)",
+        "new": "Lokale LLM-Software 2026: Apps, Guides und Verzeichnis"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Der Hub für lokale LLM-Software: Guides und Vergleiche nach Anwendungsfall — Coding, RAG, Agenten, Mobile, kreatives Schreiben — plus das vollständige Verzeichnis mit ${toolCount} Tools. Getestete Workflows, 2026er Stack.",
+        "new": "Lokale LLM-Software nach Anwendungsfall: Coding, RAG, Agenten, Mobile und Sprache. Setup-Guides, App-Reviews, DSGVO-Hinweise und ${toolCount} Tools im Verzeichnis."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "lokale llm software"
+    ],
+    "baseline": {
+      "position": 9.47,
+      "impressions": 287,
+      "clicks": 3,
+      "ctr": 0.010452961672473868,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fce79a5e-4e10-4ace-8e8d-ba516cdaf907",
+    "slug": "/fr/power-local-llm",
+    "date": "2026-12-23T09:33:47.577Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Hub Logiciels LLM Locaux : Guides par Cas d'Usage — Code, RAG, Agents (2026)",
+        "new": "Logiciels LLM locaux 2026 : applis, guides et annuaire"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Le hub des logiciels LLM locaux : guides et comparatifs par cas d'usage — code, RAG, agents, mobile, écriture créative — plus l'annuaire complet de ${toolCount} outils. Workflows testés, stack 2026.",
+        "new": "Logiciels LLM locaux par cas d'usage : code, RAG, agents, mobile et voix. Guides d'installation, avis d'applis, repères RGPD et annuaire de ${toolCount} outils."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "logiciel llm local"
+    ],
+    "baseline": {
+      "position": 27.24,
+      "impressions": 203,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1687803a-62f8-4e7d-8afc-de3e3be11a34",
+    "slug": "/es/power-local-llm",
+    "date": "2026-12-23T09:33:47.715Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Hub de Software LLM Local: Guías por Caso de Uso — Código, RAG, Agentes (2026)",
+        "new": "LLM local y privado 2026: software, apps y guías por uso"
+      },
+      {
+        "field": "metaDescription",
+        "old": "El hub de software LLM local: guías y comparativas por caso de uso — código, RAG, agentes, móvil, escritura creativa — más el directorio completo de ${toolCount} herramientas. Flujos de trabajo probados, stack 2026.",
+        "new": "Software de LLM local y privado por caso de uso: código, RAG, agentes, móvil y voz. Guías, reseñas de apps, RGPD y un directorio de ${toolCount} herramientas."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "llm local",
+      "llm privado"
+    ],
+    "baseline": {
+      "position": 27.38,
+      "impressions": 230,
+      "clicks": 1,
+      "ctr": 0.004347826086956522,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7650610e-1633-4c89-ab8b-c7e3c8d13a10",
+    "slug": "/ja/power-local-llm",
+    "date": "2026-12-23T09:33:47.862Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカルLLMソフトウェアハブ：用途別ガイド — コーディング・RAG・エージェント (2026)",
+        "new": "ローカルLLMソフトウェアハブ2026：用途別おすすめアプリ"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ローカルLLMソフトウェアハブ：コーディング、RAG、エージェント、モバイル、創作など用途別ガイドと比較、さらに${toolCount}件のツールを網羅した完全ディレクトリ。検証済みワークフロー、2026年版スタック。",
+        "new": "コーディング、RAG、エージェント、スマホ、音声、画像などの用途別に、ローカルLLMのおすすめアプリ、導入ガイド、レビュー、${toolCount}件のツールディレクトリをまとめたハブです。"
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "local llm hub",
+      "ローカルllm おすすめ"
+    ],
+    "baseline": {
+      "position": 11,
+      "impressions": 464,
+      "clicks": 6,
+      "ctr": 0.01293103448275862,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e79d8057-b7ea-4411-8905-e03201722f3f",
+    "slug": "/ko/power-local-llm",
+    "date": "2026-12-23T09:33:48.006Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "로컬 LLM 소프트웨어 허브: 용도별 가이드 — 코딩·RAG·에이전트 (2026)",
+        "new": "로컬 LLM 활용 가이드 2026: 용도별 앱 추천과 도구"
+      },
+      {
+        "field": "metaDescription",
+        "old": "로컬 LLM 소프트웨어 허브: 코딩, RAG, 에이전트, 모바일, 창작 등 용도별 가이드와 비교, 그리고 ${toolCount}개 도구를 아우르는 전체 디렉터리까지. 검증된 워크플로, 2026 스택.",
+        "new": "코딩, RAG, 에이전트, 모바일, 음성, 이미지 등 용도별 로컬 LLM 활용법과 앱 추천, 설치 가이드, 리뷰, ${toolCount}개 도구 디렉터리를 한곳에 모았습니다."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "로컬 llm 활용",
+      "llm 앱 추천"
+    ],
+    "baseline": {
+      "position": 17.48,
+      "impressions": 161,
+      "clicks": 1,
+      "ctr": 0.006211180124223602,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "04c59993-a9de-49f0-98a4-16e1b5a3c475",
+    "slug": "/zh/power-local-llm",
+    "date": "2026-12-23T09:33:48.169Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "本地 LLM 软件中心：按用例分类的指南 — 编码、RAG、代理（2026）",
+        "new": "本地 LLM 软件 2026：按用途选应用、指南与工具目录"
+      },
+      {
+        "field": "metaDescription",
+        "old": "本地 LLM 软件中心：按用例分类的指南与对比——编码、RAG、代理、移动端、创意写作——以及完整的 ${toolCount} 款工具目录。经过测试的工作流程，2026 年技术栈。",
+        "new": "按编程、RAG、智能体、手机、语音和图像等用途整理本地 LLM 软件：安装指南、应用评测、各地区数据合规要点，以及收录 ${toolCount} 款工具的目录。"
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "local llm"
+    ],
+    "baseline": {
+      "position": 38.36,
+      "impressions": 653,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "821368cb-b9c0-482f-8312-8d26a27c0269",
+    "slug": "/pt/power-local-llm",
+    "date": "2026-12-23T09:33:48.315Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Hub de Software LLM Local: Guias por Caso de Uso — Código, RAG, Agentes (2026)",
+        "new": "LLM local 2026: software, apps e guias por caso de uso"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O hub de software LLM local: guias e comparativos por caso de uso — código, RAG, agentes, mobile, escrita criativa — mais o diretório completo com ${toolCount} ferramentas. Fluxos de trabalho testados, stack 2026.",
+        "new": "Software de LLM local por caso de uso: código, RAG, agentes, celular e voz. Guias de instalação, análises de apps, LGPD e um diretório com ${toolCount} ferramentas."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "llm local"
+    ],
+    "baseline": {
+      "position": 13.09,
+      "impressions": 91,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "892d2197-fd1b-41cf-9253-6b77b5e3f965",
+    "slug": "/ar/power-local-llm",
+    "date": "2026-12-23T09:33:48.469Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مركز برمجيات LLM المحلية: أدلة حسب حالة الاستخدام — البرمجة وRAG والوكلاء (2026)",
+        "new": "برمجيات LLM المحلية 2026: تطبيقات وأدلة حسب الاستخدام"
+      },
+      {
+        "field": "metaDescription",
+        "old": "مركز برمجيات LLM المحلية: أدلة ومقارنات حسب حالة الاستخدام — البرمجة وRAG والوكلاء والهاتف المحمول والكتابة الإبداعية — بالإضافة إلى الدليل الكامل المكوّن من ${toolCount} أداة. سير عمل مُختبَر، ومكدس 2026.",
+        "new": "برمجيات LLM المحلية حسب حالة الاستخدام: البرمجة وRAG والوكلاء والهاتف والصوت والصور. أدلة إعداد ومراجعات تطبيقات ودليل يضم ${toolCount} أداة."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "برمجيات llm المحلية"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "908adad2-b132-4a32-a9a3-401783aced67",
+    "slug": "/prompt-bites",
+    "date": "2026-12-23T09:33:48.639Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLM Tips: {{count}} Answers on VRAM, Ollama & GPUs",
+        "new": "Which Local LLM Fits Your VRAM? {{count}} Quick Answers"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Local LLM Tips: {{count}} Answers on VRAM, Ollama & GPUs",
+        "new": "Which Local LLM Fits Your VRAM? {{count}} Quick Answers"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "best local llm for 8gb vram",
+      "what gpu/vram do i need to run open models locally?",
+      "how to choose a model in ollama"
+    ],
+    "baseline": {
+      "position": 13.69,
+      "impressions": 1996,
+      "clicks": 1,
+      "ctr": 0.000501002004008016,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e628f89b-419a-47a7-b981-560021a6f3fe",
+    "slug": "/de/prompt-bites",
+    "date": "2026-12-23T09:33:48.803Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Lokale LLM Tipps: {{count}} Antworten zu VRAM, Ollama & GPUs",
+        "new": "Lokales LLM: {{count}} Kurzantworten zu VRAM, Ollama & GPUs"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Lokale LLM Tipps: {{count}} Antworten zu VRAM, Ollama & GPUs",
+        "new": "Lokales LLM: {{count}} Kurzantworten zu VRAM, Ollama & GPUs"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "lokales llm",
+      "lokale llm",
+      "lokale ki modelle"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 442,
+      "clicks": 1,
+      "ctr": 0.0022624434389140274,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e5c6b6b9-10ab-49d8-a82a-7491852b6854",
+    "slug": "/fr/prompt-bites",
+    "date": "2026-12-23T09:33:48.977Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Conseils LLM Local: {{count}} Réponses VRAM, Ollama & GPU",
+        "new": "LLM local : {{count}} réponses rapides sur VRAM, Ollama, GPU"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Conseils LLM Local: {{count}} Réponses VRAM, Ollama & GPU",
+        "new": "LLM local : {{count}} réponses rapides sur VRAM, Ollama, GPU"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "local llm"
+    ],
+    "baseline": {
+      "position": 8.36,
+      "impressions": 163,
+      "clicks": 2,
+      "ctr": 0.012269938650306749,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "09d30b12-3a23-409d-aaca-96e3eeafbd08",
+    "slug": "/ja/prompt-bites",
+    "date": "2026-12-23T09:33:49.159Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカル LLM：{{count}} の VRAM・Ollama・GPU の質問と回答",
+        "new": "ローカルLLM早わかり：VRAM・Ollama・GPUの{{count}}問"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ローカル LLM：{{count}} の VRAM・Ollama・GPU の質問と回答",
+        "new": "ローカルLLM早わかり：VRAM・Ollama・GPUの{{count}}問"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ローカルllm vram 8gb"
+    ],
+    "baseline": {
+      "position": 9.66,
+      "impressions": 122,
+      "clicks": 2,
+      "ctr": 0.01639344262295082,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "562ee879-d880-4a2e-8ee0-567b556a6c7d",
+    "slug": "/zh/prompt-bites",
+    "date": "2026-12-23T09:33:49.343Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "本地 LLM：{{count}} 个 VRAM、Ollama 和 GPU 的问答",
+        "new": "本地 LLM 速答：显存、Ollama、GPU {{count}} 问"
+      },
+      {
+        "field": "metaDescription",
+        "old": "本地 LLM：{{count}} 个 VRAM、Ollama 和 GPU 的问答",
+        "new": "本地 LLM 速答：显存、Ollama、GPU {{count}} 问"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ollama 用途"
+    ],
+    "baseline": {
+      "position": 6.73,
+      "impressions": 430,
+      "clicks": 1,
+      "ctr": 0.002325581395348837,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e19b4a27-4f10-44cf-9cbe-4b688de4801b",
+    "slug": "/es/prompt-bites",
+    "date": "2026-12-23T09:33:49.551Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Consejos LLM Local: {{count}} Respuestas sobre VRAM, Ollama y GPU",
+        "new": "LLM local: {{count}} respuestas rápidas sobre VRAM, Ollama y GPU"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Consejos LLM Local: {{count}} Respuestas sobre VRAM, Ollama y GPU",
+        "new": "LLM local: {{count}} respuestas rápidas sobre VRAM, Ollama y GPU"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "vram llm"
+    ],
+    "baseline": {
+      "position": 9.11,
+      "impressions": 161,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1c443b4e-0105-4a0f-a5b3-538795d6e3da",
+    "slug": "/pt/prompt-bites",
+    "date": "2026-12-23T09:33:49.817Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Dicas de LLM Local: {{count}} Respostas sobre VRAM, Ollama e GPU",
+        "new": "LLM local: {{count}} respostas rápidas sobre VRAM, Ollama e GPU"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Dicas de LLM Local: {{count}} Respostas sobre VRAM, Ollama e GPU",
+        "new": "LLM local: {{count}} respostas rápidas sobre VRAM, Ollama e GPU"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ollama requisitos"
+    ],
+    "baseline": {
+      "position": 8.76,
+      "impressions": 301,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1566210c-e017-457c-88ff-0d9bb3099c76",
+    "slug": "/ar/prompt-bites",
+    "date": "2026-12-23T09:33:50.023Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "نصائح LLM محلية: {{count}} إجابة عن VRAM وOllama وGPU",
+        "new": "إجابات سريعة عن LLM المحلي: {{count}} سؤالاً عن VRAM وOllama"
+      },
+      {
+        "field": "metaDescription",
+        "old": "نصائح LLM محلية: {{count}} إجابة عن VRAM وOllama وGPU",
+        "new": "إجابات سريعة عن LLM المحلي: {{count}} سؤالاً عن VRAM وOllama"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "llm محلي"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "74dc471a-3c51-4d9f-aaa5-0ebaa18f3a81",
+    "slug": "/ko/prompt-bites",
+    "date": "2026-12-23T09:33:50.212Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "로컬 LLM 팁: VRAM, Ollama, GPU에 대한 {{count}}개 답변",
+        "new": "로컬 LLM 빠른 답변: VRAM·Ollama·GPU 질문 {{count}}개"
+      },
+      {
+        "field": "metaDescription",
+        "old": "로컬 LLM 팁: VRAM, Ollama, GPU에 대한 {{count}}개 답변",
+        "new": "로컬 LLM 빠른 답변: VRAM·Ollama·GPU 질문 {{count}}개"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ollama vram",
+      "ollama 용량"
+    ],
+    "baseline": {
+      "position": 7.6,
+      "impressions": 159,
+      "clicks": 2,
+      "ctr": 0.012578616352201259,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

@@ -95,7 +95,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       },
       {
         label: 'In einfachen Worten',
-        text: 'Set auswählen, die Regeln des eigenen Landes prüfen, anschließen. Die Anleitungen unten zeigen **jeden Schritt**.',
+        text: 'Set auswählen, im Marktstammdatenregister eintragen, an einer eigenen Steckdose anschließen.',
       },
     ],
     flow: {
@@ -148,7 +148,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     why: {
       title: 'Warum Balkonkraftwerk und warum ohne Cloud',
       takeaway:
-        '**Kurz gesagt:** Ein Balkonkraftwerk braucht **keinen Installateur**, amortisiert sich bei den meisten Sets **innerhalb weniger Jahre**, und lässt sich bei den gängigen Marken **komplett ohne Hersteller-Cloud** über Home Assistant betreiben.',
+        '**Kurz gesagt:** Ein Balkonkraftwerk braucht in Deutschland **keine Dacharbeiten**, nur einen Eintrag im Marktstammdatenregister, kann sich je nach Strompreis **in einigen Jahren** amortisieren und lässt sich bei den gängigen Marken **ohne Hersteller-Cloud** über Home Assistant betreiben.',
     },
     latest: {
       title: 'Zuletzt aktualisiert',
@@ -183,7 +183,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'See all topics',
     summary: [
       { label: 'In one sentence', text: 'A **plug-in solar system**, also called balcony solar, generates power for your own use, in most markets **without a roof installation or an electrician**.' },
-      { label: 'In plain terms', text: 'Pick a kit, check your country\'s rules, plug it in. The guides below walk you through **every step**.' },
+      { label: 'In plain terms', text: 'Pick a kit, check your country\'s rules, then connect it the way those rules allow.' },
     ],
     flow: {
       title: 'How it fits together',
@@ -221,7 +221,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: 'Why plug-in solar, and why without the cloud',
-      takeaway: '**In short:** A plug-in (balcony) solar system needs **no installer**, pays for itself within **a few years** for most kits, and on the common brands can be run **entirely without a vendor cloud** through Home Assistant.',
+      takeaway: '**In short:** A plug-in (balcony) solar system needs **no roof work**, can pay for itself within **a few years** depending on your electricity price, and on the common brands can be run **without a vendor cloud** through Home Assistant.',
     },
     latest: { title: 'Recently updated', intro: 'The three pages with the newest change.', more: 'See all topics', updated: 'Updated', published: 'Published' },
     deeper: {
@@ -250,7 +250,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Voir tous les sujets',
     summary: [
       { label: 'En une phrase', text: 'Un kit solaire de balcon est un **appareil solaire prêt à brancher** qui produit de l\'électricité pour votre propre consommation, dans la plupart des marchés **sans installation en toiture ni électricien**.' },
-      { label: 'En termes simples', text: 'Choisir un kit, vérifier les règles de son pays, le brancher. Les guides ci-dessous détaillent **chaque étape**.' },
+      { label: 'En termes simples', text: 'Choisir un kit, le déclarer à Enedis, demander à un électricien comment le raccorder.' },
     ],
     flow: {
       title: 'Comment tout s\'articule',
@@ -288,7 +288,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: 'Pourquoi le solaire de balcon, et pourquoi sans cloud',
-      takeaway: '**En bref :** un kit solaire de balcon ne nécessite **aucun installateur**, s\'amortit pour la plupart des kits **en quelques années**, et peut, sur les marques courantes, fonctionner **entièrement sans cloud du fabricant** via Home Assistant.',
+      takeaway: '**En bref :** un kit solaire de balcon ne demande **aucuns travaux de toiture**, se déclare à Enedis, peut s\'amortir **en quelques années** selon le prix de l\'électricité et, sur les marques courantes, fonctionne **sans cloud du fabricant** via Home Assistant.',
     },
     latest: { title: 'Mis à jour récemment', intro: 'Les trois pages modifiées le plus récemment.', more: 'Voir tous les sujets', updated: 'Mis à jour', published: 'Publié' },
     deeper: {
@@ -316,8 +316,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'お住まいの国のルールを確認',
     secondaryCta: 'すべてのトピックを見る',
     summary: [
-      { label: 'ひとことで', text: 'バルコニーソーラーは、自家消費用の電力をつくる**プラグイン式の太陽光発電機器**で、ほとんどの市場で**屋根工事も電気工事士も不要**です。' },
-      { label: 'やさしく言うと', text: 'キットを選び、自国のルールを確認して、コンセントに差すだけ。以下のガイドが**すべての手順**を案内します。' },
+      { label: 'ひとことで', text: 'バルコニーソーラーは、自家消費用の電力をつくる**プラグイン式の太陽光発電機器**で、欧州の多くの国では**屋根工事なし**で使えますが、日本ではコンセント接続は認められていません。' },
+      { label: 'やさしく言うと', text: 'キットを選ぶ前に、日本の現状を確認し、電力会社と電気工事士に相談します。' },
     ],
     flow: {
       title: '全体のつながり',
@@ -355,7 +355,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: 'なぜバルコニーソーラーか、なぜクラウド不要か',
-      takeaway: '**要点：**バルコニーソーラーは**施工業者が不要**で、多くのキットで**数年以内に元が取れ**、主要ブランドなら Home Assistant で**メーカーのクラウドなしで完全に運用**できます。',
+      takeaway: '**要点：**欧州ではバルコニーソーラーは**屋根工事なし**で使えますが、日本ではコンセント接続が認められていません。主要ブランドの機器は Home Assistant で**メーカーのクラウドなしに監視**できます。',
     },
     latest: { title: '最近の更新', intro: '最も新しく変更された3ページ。', more: 'すべてのトピックを見る', updated: '更新', published: '公開' },
     deeper: {
@@ -384,7 +384,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: '查看全部主题',
     summary: [
       { label: '一句话概括', text: '阳台光伏是一种**即插即用的太阳能设备**，为自家用电发电，在大多数市场**无需屋顶安装，也无需电工**。' },
-      { label: '通俗地说', text: '选一套产品、查看所在国家的规定、插上电源。下面的指南会带您走完**每一步**。' },
+      { label: '通俗地说', text: '选一套产品、查看所在地的规定，再按规定的方式接入。' },
     ],
     flow: {
       title: '整体如何连接',
@@ -422,7 +422,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: '为什么选阳台光伏，为什么不用云端',
-      takeaway: '**简而言之：**阳台光伏**无需安装师傅**，多数套件**几年内即可回本**，主流品牌还可通过 Home Assistant **完全脱离厂商云端运行**。',
+      takeaway: '**简而言之：**阳台光伏**无需屋顶施工**，视当地电价**可能几年内回本**，主流品牌还可通过 Home Assistant **不依赖厂商云端运行**。接入前请先确认当地规定。',
     },
     latest: { title: '最近更新', intro: '最近有改动的三个页面。', more: '查看全部主题', updated: '更新于', published: '发布于' },
     deeper: {
@@ -451,7 +451,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Ver todos los temas',
     summary: [
       { label: 'En una frase', text: 'Un kit solar de balcón es un **dispositivo solar listo para enchufar** que genera electricidad para consumo propio, en la mayoría de los mercados **sin instalación en el tejado ni electricista**.' },
-      { label: 'En palabras sencillas', text: 'Elegir un kit, revisar la normativa del propio país, enchufarlo. Las guías de abajo explican **cada paso**.' },
+      { label: 'En palabras sencillas', text: 'Elegir un kit, revisar la normativa de tu país y conectarlo como ella lo permita.' },
     ],
     flow: {
       title: 'Cómo encaja todo',
@@ -489,7 +489,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: 'Por qué el solar de balcón y por qué sin nube',
-      takeaway: '**En resumen:** un kit solar de balcón **no necesita instalador**, se amortiza en la mayoría de los kits **en pocos años** y, en las marcas habituales, puede funcionar **totalmente sin la nube del fabricante** mediante Home Assistant.',
+      takeaway: '**En resumen:** un kit solar de balcón **no necesita obras en el tejado**, puede amortizarse **en pocos años** según tu tarifa y, en las marcas habituales, puede funcionar **sin la nube del fabricante** mediante Home Assistant.',
     },
     latest: { title: 'Actualizado recientemente', intro: 'Las tres páginas con el cambio más reciente.', more: 'Ver todos los temas', updated: 'Actualizado', published: 'Publicado' },
     deeper: {
@@ -518,7 +518,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Ver todos os temas',
     summary: [
       { label: 'Em uma frase', text: 'Um kit solar de varanda é um **dispositivo solar pronto para plugar** que gera energia para consumo próprio, na maioria dos mercados **sem instalação no telhado nem eletricista**.' },
-      { label: 'Em palavras simples', text: 'Escolher um kit, conferir as regras do próprio país, plugar. Os guias abaixo mostram **cada etapa**.' },
+      { label: 'Em palavras simples', text: 'Escolher um kit, conferir as regras do seu país e ligar só da forma que elas permitem.' },
     ],
     flow: {
       title: 'Como tudo se encaixa',
@@ -556,7 +556,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: 'Por que solar de varanda e por que sem nuvem',
-      takeaway: '**Resumindo:** um kit solar de varanda **não precisa de instalador**, se paga na maioria dos kits **em poucos anos** e, nas marcas mais comuns, pode funcionar **totalmente sem a nuvem do fabricante** por meio do Home Assistant.',
+      takeaway: '**Resumindo:** um kit solar de varanda **não precisa de obra no telhado**, pode se pagar **em alguns anos** conforme a tarifa e, nas marcas mais comuns, pode funcionar **sem a nuvem do fabricante** por meio do Home Assistant.',
     },
     latest: { title: 'Atualizado recentemente', intro: 'As três páginas com a alteração mais recente.', more: 'Ver todos os temas', updated: 'Atualizado', published: 'Publicado' },
     deeper: {
@@ -585,7 +585,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'عرض كل المواضيع',
     summary: [
       { label: 'في جملة واحدة', text: 'نظام الطاقة الشمسية للشرفة **جهاز شمسي جاهز للتوصيل بالمقبس** يولّد الكهرباء للاستهلاك الذاتي، وفي معظم الأسواق **دون تركيب على السطح ودون كهربائي**.' },
-      { label: 'بعبارات بسيطة', text: 'اختر طقمًا، وتحقق من قواعد بلدك، ثم صله بالمقبس. تشرح الأدلة أدناه **كل خطوة**.' },
+      { label: 'بعبارات بسيطة', text: 'اختر طقمًا، وتحقق من قواعد بلدك، ثم صِله بالطريقة التي تسمح بها.' },
     ],
     flow: {
       title: 'كيف تترابط الأجزاء',
@@ -623,7 +623,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: 'لماذا الطاقة الشمسية للشرفة ولماذا بلا سحابة',
-      takeaway: '**باختصار:** لا يحتاج نظام الطاقة الشمسية للشرفة إلى **فني تركيب**، ويسترد تكلفته في معظم الأطقم **خلال بضع سنوات**، ويمكن تشغيله مع العلامات الشائعة **دون أي سحابة للشركة المصنّعة** عبر Home Assistant.',
+      takeaway: '**باختصار:** لا يحتاج نظام الطاقة الشمسية للشرفة إلى **أعمال في السطح**، وقد يسترد تكلفته **خلال بضع سنوات** حسب سعر الكهرباء، ويمكن تشغيله مع العلامات الشائعة **دون سحابة الشركة المصنّعة** عبر Home Assistant.',
     },
     latest: { title: 'آخر التحديثات', intro: 'الصفحات الثلاث الأحدث تغييرًا.', more: 'عرض كل المواضيع', updated: 'تم التحديث', published: 'نُشر' },
     deeper: {
@@ -652,7 +652,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: '모든 주제 보기',
     summary: [
       { label: '한 문장으로', text: '발코니 태양광은 자가 소비용 전력을 만드는 **플러그인 방식의 태양광 장치**로, 대부분의 시장에서 **지붕 공사나 전기 기술자 없이** 쓸 수 있습니다.' },
-      { label: '쉽게 말하면', text: '키트를 고르고, 내 나라의 규정을 확인하고, 콘센트에 꽂으면 됩니다. 아래 가이드가 **모든 단계**를 안내합니다.' },
+      { label: '쉽게 말하면', text: '키트를 고르고, 보조금과 관리주체 동의를 확인한 뒤, 규정이 허용하는 방식으로 연결합니다.' },
     ],
     flow: {
       title: '전체 구성',
@@ -690,7 +690,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     },
     why: {
       title: '왜 발코니 태양광이고, 왜 클라우드 없이인가',
-      takeaway: '**요약:** 발코니 태양광은 **설치 기사가 필요 없고**, 대부분의 키트에서 **몇 년 안에 비용을 회수**할 수 있으며, 주요 브랜드는 Home Assistant로 **제조사 클라우드 없이 완전히 운영**할 수 있습니다.',
+      takeaway: '**요약:** 베란다 태양광은 **지붕 공사가 필요 없고**, 정부·지자체 보조금으로 부담을 줄일 수 있으며, 주요 브랜드는 Home Assistant로 **제조사 클라우드 없이 운영**할 수 있습니다.',
     },
     latest: { title: '최근 업데이트', intro: '가장 최근에 변경된 세 페이지.', more: '모든 주제 보기', updated: '업데이트', published: '게시' },
     deeper: {

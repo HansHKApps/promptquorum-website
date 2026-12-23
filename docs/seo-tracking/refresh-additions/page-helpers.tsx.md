@@ -1,0 +1,279 @@
+
+## 2026-12-23 (vs origin/main)
+- Home Assistant Local AI: Private Smart Home Guides (2026)
+- Run Home Assistant with a local LLM, local voice and Matter on your own hardware: setup guides, mini PC picks and the camera privacy rules that apply.
+- Lokales Smart Home: Home Assistant mit lokaler KI (2026)
+- Home Assistant mit lokalem LLM, lokaler Sprachsteuerung und Matter auf eigener Hardware: Anleitungen, Mini-PC-Auswahl und Kamera-Regeln nach DSGVO.
+- Maison connectée locale : Home Assistant et IA locale
+- Home Assistant, LLM local, voix locale et Matter sur votre matériel : guides pas à pas, choix de mini PC et règles de la CNIL pour les caméras à domicile.
+- Hogar inteligente local: Home Assistant e IA local (2026)
+- Home Assistant con LLM local, voz local y Matter en tu propio hardware: guías paso a paso, mini PCs y lo que dice la AEPD sobre las cámaras en casa.
+- Casa inteligente local: Home Assistant e IA local (2026)
+- Home Assistant com LLM local, voz local e Matter no seu próprio hardware: guias passo a passo, mini PCs e o que a LGPD diz sobre câmeras em casa.
+- ローカルAIスマートホーム：Home Assistant
+- Home Assistant、ローカルLLM、ローカル音声、Matterを自宅の機器で動かすガイド集。ミニPCの選び方、SwitchBot連携、防犯カメラと個人情報保護法の注意点も解説します。
+- 本地智能家居：Home Assistant+本地大模型
+- 在自己的硬件上运行Home Assistant、本地大模型、本地语音和Matter：分步指南、迷你主机选购，以及《个人信息保护法》对家用摄像头的要求。
+- 로컬 스마트홈 홈 자동화: Home Assistant 가이드
+- Home Assistant, 로컬 LLM, 로컬 음성, Matter를 내 하드웨어에서 구동합니다. 미니 PC 선택, SmartThings 연동, CCTV와 개인정보 보호법 주의점까지.
+- منزل ذكي محلي مع Home Assistant وذكاء اصطناعي محلي
+- شغّل Home Assistant مع نموذج لغوي محلي وصوت محلي وMatter على أجهزتك: أدلة خطوة بخطوة، واختيار الحاسوب المصغّر، وما يقوله القانون عن كاميرات المنزل.
+- A local-first smart home runs on your own hardware: automations keep working offline, and far less data goes to vendor clouds. These 25 guides cover the stack — Home Assistant, Matter and Thread, local voice (Whisper, Piper, Wyoming), and an Ollama-driven local LLM as the brain of your home.
+- Voice commands, camera feeds and routines are processed on your own network instead of a manufacturer\'s server, for every device you run locally.
+- Automations that run locally keep working even if a vendor discontinues its app or cloud service.
+- Steuern Sie Ihr Smart Home mit einem lokalen LLM, nicht in der Cloud
+- Ein lokales Smart Home läuft auf Ihrer eigenen Hardware: Automatisierungen funktionieren auch offline, und deutlich weniger Daten gehen an Hersteller-Clouds. Diese 25 Guides decken den gesamten Stack ab — Home Assistant, Matter und Thread, lokale Sprachsteuerung (Whisper, Piper, Wyoming) und ein Oll
+- Sprachbefehle, Kamerabilder und Automatisierungen werden in Ihrem eigenen Netzwerk verarbeitet statt auf dem Server eines Herstellers – bei allen Geräten, die Sie lokal betreiben.
+- Lokal laufende Automatisierungen funktionieren weiter, auch wenn ein Hersteller seine App oder seinen Cloud-Dienst einstellt.
+- Une maison connectée locale fonctionne sur votre propre matériel : les automatisations tournent hors ligne et beaucoup moins de données partent vers le cloud des fabricants. Ces 25 guides couvrent la pile complète — Home Assistant, Matter et Thread, assistants vocaux locaux (Whisper, Piper, Wyoming)
+- Les commandes vocales, les images des caméras et les automatisations sont traitées sur votre réseau plutôt que sur le serveur d\'un fabricant, pour tous les appareils gérés en local.
+- Les automatisations locales continuent de fonctionner même si un fabricant arrête son application ou son service cloud.
+- ローカルファーストのスマートホームは、自分のハードウェアで動作します。オフラインでも自動化が動き、メーカーのクラウドに送るデータを大きく減らせます。この25本のガイドで、Home Assistant、MatterとThread、ローカル音声（Whisper、Piper、Wyoming）、そしてOllamaで動くLLMをすべてカバーします。
+- ローカルで動かす機器では、音声コマンド、カメラ映像、自動化ルーチンをメーカーのサーバーではなく自宅のネットワーク内で処理します。
+- ローカルで動く自動化は、メーカーがアプリやクラウドサービスを終了しても動き続けます。
+- 本地优先的智能家居运行在您自己的硬件上：断网时自动化照常运行，发往厂商云端的数据也大幅减少。这25篇指南覆盖完整技术栈——Home Assistant、Matter与Thread、本地语音助手（Whisper、Piper、Wyoming），以及由Ollama驱动的本地大模型。
+- 对于本地运行的设备，语音指令、摄像头画面和自动化流程在您自己的网络中处理，而不是在厂商服务器上。
+- 本地运行的自动化即使在厂商停止其应用或云服务后也能继续工作。
+- Un hogar inteligente local funciona en tu propio hardware: las automatizaciones siguen funcionando sin conexión y salen muchos menos datos hacia la nube de los fabricantes. Estas 25 guías cubren toda la pila: Home Assistant, Matter y Thread, voz local (Whisper, Piper, Wyoming) y un LLM de Ollama com
+- Los comandos de voz, las imágenes de las cámaras y las automatizaciones se procesan en tu red y no en el servidor de un fabricante, en todos los dispositivos que gestionas en local.
+- Las automatizaciones locales siguen funcionando aunque un fabricante cierre su app o su servicio en la nube.
+- Uma casa inteligente local funciona no seu próprio hardware: as automações continuam rodando offline e muito menos dados vão para a nuvem dos fabricantes. Estes 25 guias cobrem toda a pilha — Home Assistant, Matter e Thread, voz local (Whisper, Piper, Wyoming) e um LLM com Ollama como o cérebro da s
+- Comandos de voz, imagens de câmeras e automações são processados na sua rede, e não no servidor de um fabricante, em todos os dispositivos que você roda localmente.
+- Automações locais continuam funcionando mesmo que um fabricante encerre o app ou o serviço na nuvem.
+- المنزل الذكي المحلي يعمل على أجهزتك الخاصة: تستمر الأتمتة دون اتصال، وتقلّ كثيرًا البيانات المرسلة إلى سحابات الشركات المصنّعة. هذه الـ25 دليلاً تغطي المنظومة الكاملة — Home Assistant وMatter وThread والصوت المحلي (Whisper وPiper وWyoming) ونموذج Ollama اللغوي كعقل منزلك.
+- تُعالَج الأوامر الصوتية ولقطات الكاميرا والأتمتة داخل شبكتك بدلاً من خوادم الشركة المصنّعة، لكل جهاز تشغّله محليًا.
+- تواصل الأتمتة المحلية العمل حتى إذا أوقفت الشركة المصنّعة تطبيقها أو خدمتها السحابية.
+- 로컬 퍼스트 스마트홈은 자신의 하드웨어에서 실행됩니다. 인터넷이 끊겨도 자동화가 동작하고, 제조사 클라우드로 보내는 데이터가 크게 줄어듭니다. 이 25개 가이드는 Home Assistant, Matter와 Thread, 로컬 음성(Whisper, Piper, Wyoming), 그리고 Ollama 기반 LLM을 아우르는 전체 스택을 다룹니다.
+- 로컬로 운영하는 기기의 음성 명령, 카메라 영상, 자동화 루틴은 제조사 서버가 아니라 사용자의 네트워크 안에서 처리됩니다.
+- 로컬에서 실행되는 자동화는 제조사가 앱이나 클라우드 서비스를 종료해도 계속 작동합니다.
+- Der Kern: Alles läuft auf Ihrer Hardware. Home Assistant, Matter-Lokalsteuerung, datenschutzfreundliche Setups und die Migration aus der Cloud.
+- Le cœur du sujet : tout tourne sur votre matériel. Home Assistant, contrôle local Matter, configurations pensées pour le RGPD et migration hors du cloud.
+- コアとなるアドバンテージ：すべてが自分のハードウェアで動作。Home Assistant、Matterのローカル制御、GDPRに配慮したセットアップ、クラウドからの移行。
+- 核心优势：一切都在您的硬件上运行。Home Assistant、Matter本地控制、兼顾GDPR的设置，以及从云端迁移。
+- El núcleo: todo funciona en tu hardware. Home Assistant, control local con Matter, configuraciones pensadas para el RGPD y migración desde la nube.
+- Guias de entrada de alto volume: o que é uma casa inteligente, os ecossistemas, os protocolos e os riscos de privacidade que tornam o controle local importante.
+- O núcleo: tudo roda no seu hardware. Home Assistant, controle local com Matter, configurações pensadas para a LGPD e migração da nuvem.
+- A interseção: controle sua casa com um LLM local. Ollama + Home Assistant, assistentes de voz totalmente locais, automações de IA e câmeras de IA privadas.
+- الجوهر: كل شيء يعمل على أجهزتك. Home Assistant وتحكم Matter المحلي وإعدادات تراعي GDPR والهجرة من السحابة.
+- Does GDPR apply to my own smart home?
+- Often not for purely private use: GDPR Art. 2(2)(c) excludes processing by an individual in the course of a purely personal or household activity. Local processing keeps voice and camera data off vendor servers for the features that run on your own hardware, but it does not make a setup compliant by
+- Can my doorbell or security camera film the street or my neighbours?
+- Rules differ by country. In the EU, the CJEU held in Ryneš (C-212/13) that a camera recording part of a public space is not a purely household activity, so GDPR duties such as a legal basis, signage and retention limits can apply. In the UK, the ICO says people whose fixed camera or smart doorbell c
+- Gilt die DSGVO für mein eigenes Smart Home?
+- Bei rein privater Nutzung oft nicht: Art. 2 Abs. 2 lit. c DSGVO nimmt die Verarbeitung durch natürliche Personen zur Ausübung ausschließlich persönlicher oder familiärer Tätigkeiten aus. Lokale Verarbeitung hält Sprach- und Kameradaten bei den Funktionen, die auf Ihrer eigenen Hardware laufen, von H
+- Darf meine Türklingel- oder Überwachungskamera Gehweg oder Nachbarn filmen?
+- In der Regel nicht ohne Weiteres. Die Datenschutzkonferenz (DSK) zählt in ihrer Orientierungshilfe zur Videoüberwachung (Stand 17. Juli 2020) auch Privatpersonen zu den nicht-öffentlichen Stellen; erfasst eine Kamera öffentlichen Raum oder das Nachbargrundstück, greifen DSGVO-Pflichten wie Rechtsgru
+- Le RGPD s\'applique-t-il à ma propre maison connectée ?
+- Souvent non pour un usage purement privé : l\'article 2, paragraphe 2, point c) du RGPD exclut les traitements effectués par une personne physique dans le cadre d\'une activité strictement personnelle ou domestique. Le traitement local évite d\'envoyer la voix et les images aux serveurs du fabricant
+- Ma caméra ou ma sonnette connectée peut-elle filmer la rue ou mes voisins ?
+- Selon la CNIL, un particulier ne peut filmer que l\'intérieur de sa propriété (maison, jardin, allée privée) et ne doit pas filmer la voie publique, même pour surveiller sa voiture garée devant chez lui ; il doit respecter la vie privée de ses voisins, de ses visiteurs et des passants. Si une aide à
+- 自宅のスマートホームに個人情報保護法は適用されますか?
+- 個人情報保護法の義務の多くは、個人情報データベース等を事業に使う「個人情報取扱事業者」が対象です。家庭内で私的に使う場合は、通常この義務の対象外とされます。一方、クラウド型の機器を提供するメーカーは事業者として同法の対象となり、個人情報保護委員会（PPC）が監督します。ローカル処理なら、自分の機器で動く機能について音声や映像をメーカーのサーバーに送らずに済みますが、それだけで法的な問題がなくなるわけではありません。一般的な情報であり、法的助言ではありません。
+- はい。Home Assistantはほとんどの既存スマートスピーカーと統合でき、プライバシーに配慮した自動化をローカルファーストのスタックへ移行する間、クラウドデバイスをハイブリッド構成に組み込むことができます。SwitchBot製品は、Home AssistantのSwitchBot連携を使うとBluetooth経由でローカルに操作でき、SwitchBotハブやSwitchBotクラウドを経由しません（初期設定でクラウドにサインインする場合があります）。
+- 防犯カメラやドアホンで道路や隣家を撮影してもよいですか?
+- 個人情報保護法とは別に、隣家や通行人を継続的に撮影すると、民法上のプライバシー権や肖像権の侵害として、撤去や損害賠償を求められるおそれがあります。判断は撮影範囲、目的、受忍限度などによって個別に決まります。カメラは自宅の敷地に向け、プライバシーマスクで隣家の窓や道路を隠し、録画中であることを表示すると安心です。個人情報保護委員会のQ&Aも、事業者が防犯カメラを使う場合に作動中であることの掲示が望ましいとしています。一般的な情報であり、法的助言ではありません。迷う場合は弁護士や自治体の相談窓口に確認してください。
+- 纯个人或家庭用途通常不适用：《个人信息保护法》第七十二条将自然人因个人或家庭事务处理个人信息的情形排除在适用范围之外。但提供云端设备的厂商仍须遵守该法，并接受国家网信部门的监管。本地处理可让在您自己硬件上运行的功能不必把语音和画面发送到厂商服务器，但这本身并不等于合规。以上为一般信息，不构成法律意见。
+- 《个人信息保护法》第二十六条规定，在公共场所安装图像采集或个人身份识别设备，须以维护公共安全所必需为前提，遵守国家规定并设置显著提示标识。家用摄像头拍到楼道、街道或邻居门口时，可能超出家庭事务的范围；《民法典》第一千零三十二条和第一千零三十三条还保护隐私权，禁止以拍摄、窥视等方式侵扰他人的私密空间。请把摄像头对准自家区域，并用隐私遮挡屏蔽公共区域。以上为一般信息，不构成法律意见；具体情况请咨询律师。
+- ¿Se aplica el RGPD a mi propio hogar inteligente?
+- A menudo no, si el uso es puramente privado: el artículo 2.2.c) del RGPD excluye el tratamiento que hace una persona física en el ejercicio de actividades exclusivamente personales o domésticas. El procesamiento local evita enviar la voz y las imágenes a los servidores del fabricante en las funcione
+- ¿Puede mi cámara o mi timbre con vídeo grabar la calle o a mis vecinos?
+- En España, la AEPD considera ámbito doméstico la cámara de una persona física que solo capta el interior de su propio domicilio. Si la cámara capta la vía pública, la entrada de un vecino o zonas comunes, se aplican el RGPD y la LOPDGDD, y la captación de la calle debe limitarse a lo imprescindible;
+- A LGPD se aplica à minha própria casa inteligente?
+- Em geral não, se o uso for só pessoal: o art. 4º, I, da LGPD (Lei 13.709/2018) exclui o tratamento feito por uma pessoa física com finalidade apenas particular e sem fins econômicos. O processamento local evita enviar voz e imagens aos servidores do fabricante nas funções que rodam no seu hardware, 
+- Minha câmera ou campainha com vídeo pode filmar a rua ou os vizinhos?
+- A exceção da LGPD vale só para fins particulares. No Brasil, a intimidade e a vida privada são invioláveis pela Constituição (art. 5º, X) e pelo Código Civil (art. 21), e o uso da imagem de alguém sem autorização pode gerar indenização (Código Civil, art. 20). Uma câmera voltada para a casa do vizin
+- هل ينطبق نظام حماية البيانات الشخصية على منزلي الذكي؟
+- في الغالب لا عند الاستخدام الشخصي البحت: يستثني نظام حماية البيانات الشخصية السعودي (PDPL) معالجة الفرد للبيانات لأغراض شخصية أو عائلية ما دام لم ينشرها أو يفصح عنها للغير، وتشرف على تطبيقه الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا). أما الشركات المصنّعة التي تقدّم أجهزة سحابية فتبقى خاضعة ل
+- هل يمكن لكاميرا المراقبة أو جرس الباب المزوّد بكاميرا تصوير الشارع أو الجيران؟
+- تختلف القواعد من بلد إلى آخر. في الإمارات، تجرّم المادة 44 من المرسوم بقانون اتحادي رقم 34 لسنة 2021 بشأن مكافحة الشائعات والجرائم الإلكترونية التقاط صور الآخرين أو تسجيلها دون رضاهم بقصد الاعتداء على خصوصيتهم، وتنص على عقوبتي الحبس والغرامة أو إحداهما. وفي السعودية يسقط استثناء الاستخدام العائلي في
+- 내 집의 스마트홈에도 개인정보 보호법이 적용됩니까?
+- 개인정보 보호법의 의무는 주로 업무를 목적으로 개인정보를 처리하는 개인정보처리자에게 적용되므로, 가정에서 순수하게 사적으로 쓰는 경우에는 대부분의 의무가 적용되지 않는 것으로 해석됩니다. 반면 클라우드 기반 기기를 제공하는 제조사는 이 법의 적용을 받으며 개인정보보호위원회(PIPC)가 감독합니다. 로컬 처리를 하면 자신의 하드웨어에서 실행되는 기능에 대해 음성이나 영상을 제조사 서버로 보내지 않아도 되지만, 그것만으로 법적 문제가 모두 해소되지는 않습니다. 일반적인 정보이며 법률 자문이 아닙니다.
+- 예. Home Assistant는 기존 스마트 스피커 대부분과 연동되며, 개인정보에 민감한 자동화를 로컬 퍼스트 스택으로 이전하는 동안 클라우드 기기를 하이브리드 구성으로 연결할 수 있습니다. Samsung SmartThings 기기는 Home Assistant의 SmartThings 통합으로 연결할 수 있지만, 이 통합은 Samsung 계정과 클라우드를 거치므로 로컬 전용이 아닙니다. Matter나 Zigbee를 지원하는 기기는 Home Assistant에 직접 연결하면 로컬로 제어할 수 있습니다.
+- 현관 카메라나 CCTV로 복도·골목·이웃집을 찍어도 됩니까?
+- 개인정보 보호법 제25조는 "누구든지" 법에서 정한 예외(범죄 예방, 시설 안전 등)가 아니면 공개된 장소에 고정형 영상정보처리기기를 설치·운영하지 못하도록 하고 안내판 설치 의무를 두고 있어, 개인에게도 적용될 수 있습니다. 아파트 복도나 골목을 비추는 카메라는 이 조항에 해당할 수 있습니다. 또한 통신비밀보호법 제3조는 공개되지 않은 타인 간의 대화를 녹음하거나 청취하는 것을 금지하므로, 마이크가 달린 카메라는 녹음 기능을 끄는 것이 안전합니다. 카메라는 자기 집 안이나 전용 공간을 향하게 하고 공용 공간은 가리십시오. 일반적인
+
+## 2026-12-23 (vs origin/main)
+- Home Assistant Local AI: Private Smart Home Guides (2026)
+- Run Home Assistant with a local LLM, local voice and Matter on your own hardware: setup guides, mini PC picks and the camera privacy rules that apply.
+- Lokales Smart Home: Home Assistant mit lokaler KI (2026)
+- Home Assistant mit lokalem LLM, lokaler Sprachsteuerung und Matter auf eigener Hardware: Anleitungen, Mini-PC-Auswahl und Kamera-Regeln nach DSGVO.
+- Maison connectée locale : Home Assistant et IA locale
+- Home Assistant, LLM local, voix locale et Matter sur votre matériel : guides pas à pas, choix de mini PC et règles de la CNIL pour les caméras à domicile.
+- Hogar inteligente local: Home Assistant e IA local (2026)
+- Home Assistant con LLM local, voz local y Matter en tu propio hardware: guías paso a paso, mini PCs y lo que dice la AEPD sobre las cámaras en casa.
+- Casa inteligente local: Home Assistant e IA local (2026)
+- Home Assistant com LLM local, voz local e Matter no seu próprio hardware: guias passo a passo, mini PCs e o que a LGPD diz sobre câmeras em casa.
+- ローカルAIスマートホーム：Home Assistant
+- Home Assistant、ローカルLLM、ローカル音声、Matterを自宅の機器で動かすガイド集。ミニPCの選び方、SwitchBot連携、防犯カメラと個人情報保護法の注意点も解説します。
+- 本地智能家居：Home Assistant+本地大模型
+- 在自己的硬件上运行Home Assistant、本地大模型、本地语音和Matter：分步指南、迷你主机选购，以及《个人信息保护法》对家用摄像头的要求。
+- 로컬 스마트홈 홈 자동화: Home Assistant 가이드
+- Home Assistant, 로컬 LLM, 로컬 음성, Matter를 내 하드웨어에서 구동합니다. 미니 PC 선택, SmartThings 연동, CCTV와 개인정보 보호법 주의점까지.
+- منزل ذكي محلي مع Home Assistant وذكاء اصطناعي محلي
+- شغّل Home Assistant مع نموذج لغوي محلي وصوت محلي وMatter على أجهزتك: أدلة خطوة بخطوة، واختيار الحاسوب المصغّر، وما يقوله القانون عن كاميرات المنزل.
+- A local-first smart home runs on your own hardware: automations keep working offline, and far less data goes to vendor clouds. These 25 guides cover the stack — Home Assistant, Matter and Thread, local voice (Whisper, Piper, Wyoming), and an Ollama-driven local LLM as the brain of your home.
+- Voice commands, camera feeds and routines are processed on your own network instead of a manufacturer\'s server, for every device you run locally.
+- Automations that run locally keep working even if a vendor discontinues its app or cloud service.
+- Steuern Sie Ihr Smart Home mit einem lokalen LLM, nicht in der Cloud
+- Ein lokales Smart Home läuft auf Ihrer eigenen Hardware: Automatisierungen funktionieren auch offline, und deutlich weniger Daten gehen an Hersteller-Clouds. Diese 25 Guides decken den gesamten Stack ab — Home Assistant, Matter und Thread, lokale Sprachsteuerung (Whisper, Piper, Wyoming) und ein Oll
+- Sprachbefehle, Kamerabilder und Automatisierungen werden in Ihrem eigenen Netzwerk verarbeitet statt auf dem Server eines Herstellers – bei allen Geräten, die Sie lokal betreiben.
+- Lokal laufende Automatisierungen funktionieren weiter, auch wenn ein Hersteller seine App oder seinen Cloud-Dienst einstellt.
+- Une maison connectée locale fonctionne sur votre propre matériel : les automatisations tournent hors ligne et beaucoup moins de données partent vers le cloud des fabricants. Ces 25 guides couvrent la pile complète — Home Assistant, Matter et Thread, assistants vocaux locaux (Whisper, Piper, Wyoming)
+- Les commandes vocales, les images des caméras et les automatisations sont traitées sur votre réseau plutôt que sur le serveur d\'un fabricant, pour tous les appareils gérés en local.
+- Les automatisations locales continuent de fonctionner même si un fabricant arrête son application ou son service cloud.
+- ローカルファーストのスマートホームは、自分のハードウェアで動作します。オフラインでも自動化が動き、メーカーのクラウドに送るデータを大きく減らせます。この25本のガイドで、Home Assistant、MatterとThread、ローカル音声（Whisper、Piper、Wyoming）、そしてOllamaで動くLLMをすべてカバーします。
+- ローカルで動かす機器では、音声コマンド、カメラ映像、自動化ルーチンをメーカーのサーバーではなく自宅のネットワーク内で処理します。
+- ローカルで動く自動化は、メーカーがアプリやクラウドサービスを終了しても動き続けます。
+- 本地优先的智能家居运行在您自己的硬件上：断网时自动化照常运行，发往厂商云端的数据也大幅减少。这25篇指南覆盖完整技术栈——Home Assistant、Matter与Thread、本地语音助手（Whisper、Piper、Wyoming），以及由Ollama驱动的本地大模型。
+- 对于本地运行的设备，语音指令、摄像头画面和自动化流程在您自己的网络中处理，而不是在厂商服务器上。
+- 本地运行的自动化即使在厂商停止其应用或云服务后也能继续工作。
+- Un hogar inteligente local funciona en tu propio hardware: las automatizaciones siguen funcionando sin conexión y salen muchos menos datos hacia la nube de los fabricantes. Estas 25 guías cubren toda la pila: Home Assistant, Matter y Thread, voz local (Whisper, Piper, Wyoming) y un LLM de Ollama com
+- Los comandos de voz, las imágenes de las cámaras y las automatizaciones se procesan en tu red y no en el servidor de un fabricante, en todos los dispositivos que gestionas en local.
+- Las automatizaciones locales siguen funcionando aunque un fabricante cierre su app o su servicio en la nube.
+- Uma casa inteligente local funciona no seu próprio hardware: as automações continuam rodando offline e muito menos dados vão para a nuvem dos fabricantes. Estes 25 guias cobrem toda a pilha — Home Assistant, Matter e Thread, voz local (Whisper, Piper, Wyoming) e um LLM com Ollama como o cérebro da s
+- Comandos de voz, imagens de câmeras e automações são processados na sua rede, e não no servidor de um fabricante, em todos os dispositivos que você roda localmente.
+- Automações locais continuam funcionando mesmo que um fabricante encerre o app ou o serviço na nuvem.
+- المنزل الذكي المحلي يعمل على أجهزتك الخاصة: تستمر الأتمتة دون اتصال، وتقلّ كثيرًا البيانات المرسلة إلى سحابات الشركات المصنّعة. هذه الـ25 دليلاً تغطي المنظومة الكاملة — Home Assistant وMatter وThread والصوت المحلي (Whisper وPiper وWyoming) ونموذج Ollama اللغوي كعقل منزلك.
+- تُعالَج الأوامر الصوتية ولقطات الكاميرا والأتمتة داخل شبكتك بدلاً من خوادم الشركة المصنّعة، لكل جهاز تشغّله محليًا.
+- تواصل الأتمتة المحلية العمل حتى إذا أوقفت الشركة المصنّعة تطبيقها أو خدمتها السحابية.
+- 로컬 퍼스트 스마트홈은 자신의 하드웨어에서 실행됩니다. 인터넷이 끊겨도 자동화가 동작하고, 제조사 클라우드로 보내는 데이터가 크게 줄어듭니다. 이 25개 가이드는 Home Assistant, Matter와 Thread, 로컬 음성(Whisper, Piper, Wyoming), 그리고 Ollama 기반 LLM을 아우르는 전체 스택을 다룹니다.
+- 로컬로 운영하는 기기의 음성 명령, 카메라 영상, 자동화 루틴은 제조사 서버가 아니라 사용자의 네트워크 안에서 처리됩니다.
+- 로컬에서 실행되는 자동화는 제조사가 앱이나 클라우드 서비스를 종료해도 계속 작동합니다.
+- Der Kern: Alles läuft auf Ihrer Hardware. Home Assistant, Matter-Lokalsteuerung, datenschutzfreundliche Setups und die Migration aus der Cloud.
+- Le cœur du sujet : tout tourne sur votre matériel. Home Assistant, contrôle local Matter, configurations pensées pour le RGPD et migration hors du cloud.
+- コアとなるアドバンテージ：すべてが自分のハードウェアで動作。Home Assistant、Matterのローカル制御、GDPRに配慮したセットアップ、クラウドからの移行。
+- 核心优势：一切都在您的硬件上运行。Home Assistant、Matter本地控制、兼顾GDPR的设置，以及从云端迁移。
+- El núcleo: todo funciona en tu hardware. Home Assistant, control local con Matter, configuraciones pensadas para el RGPD y migración desde la nube.
+- Guias de entrada de alto volume: o que é uma casa inteligente, os ecossistemas, os protocolos e os riscos de privacidade que tornam o controle local importante.
+- O núcleo: tudo roda no seu hardware. Home Assistant, controle local com Matter, configurações pensadas para a LGPD e migração da nuvem.
+- A interseção: controle sua casa com um LLM local. Ollama + Home Assistant, assistentes de voz totalmente locais, automações de IA e câmeras de IA privadas.
+- الجوهر: كل شيء يعمل على أجهزتك. Home Assistant وتحكم Matter المحلي وإعدادات تراعي GDPR والهجرة من السحابة.
+- Does GDPR apply to my own smart home?
+- Often not for purely private use: GDPR Art. 2(2)(c) excludes processing by an individual in the course of a purely personal or household activity. Local processing keeps voice and camera data off vendor servers for the features that run on your own hardware, but it does not make a setup compliant by
+- Can my doorbell or security camera film the street or my neighbours?
+- Rules differ by country. In the EU, the CJEU held in Ryneš (C-212/13) that a camera recording part of a public space is not a purely household activity, so GDPR duties such as a legal basis, signage and retention limits can apply. In the UK, the ICO says people whose fixed camera or smart doorbell c
+- Gilt die DSGVO für mein eigenes Smart Home?
+- Bei rein privater Nutzung oft nicht: Art. 2 Abs. 2 lit. c DSGVO nimmt die Verarbeitung durch natürliche Personen zur Ausübung ausschließlich persönlicher oder familiärer Tätigkeiten aus. Lokale Verarbeitung hält Sprach- und Kameradaten bei den Funktionen, die auf Ihrer eigenen Hardware laufen, von H
+- Darf meine Türklingel- oder Überwachungskamera Gehweg oder Nachbarn filmen?
+- In der Regel nicht ohne Weiteres. Die Datenschutzkonferenz (DSK) zählt in ihrer Orientierungshilfe zur Videoüberwachung (Stand 17. Juli 2020) auch Privatpersonen zu den nicht-öffentlichen Stellen; erfasst eine Kamera öffentlichen Raum oder das Nachbargrundstück, greifen DSGVO-Pflichten wie Rechtsgru
+- Le RGPD s\'applique-t-il à ma propre maison connectée ?
+- Souvent non pour un usage purement privé : l\'article 2, paragraphe 2, point c) du RGPD exclut les traitements effectués par une personne physique dans le cadre d\'une activité strictement personnelle ou domestique. Le traitement local évite d\'envoyer la voix et les images aux serveurs du fabricant
+- Ma caméra ou ma sonnette connectée peut-elle filmer la rue ou mes voisins ?
+- Selon la CNIL, un particulier ne peut filmer que l\'intérieur de sa propriété (maison, jardin, allée privée) et ne doit pas filmer la voie publique, même pour surveiller sa voiture garée devant chez lui ; il doit respecter la vie privée de ses voisins, de ses visiteurs et des passants. Si une aide à
+- 自宅のスマートホームに個人情報保護法は適用されますか?
+- 個人情報保護法の義務の多くは、個人情報データベース等を事業に使う「個人情報取扱事業者」が対象です。家庭内で私的に使う場合は、通常この義務の対象外とされます。一方、クラウド型の機器を提供するメーカーは事業者として同法の対象となり、個人情報保護委員会（PPC）が監督します。ローカル処理なら、自分の機器で動く機能について音声や映像をメーカーのサーバーに送らずに済みますが、それだけで法的な問題がなくなるわけではありません。一般的な情報であり、法的助言ではありません。
+- はい。Home Assistantはほとんどの既存スマートスピーカーと統合でき、プライバシーに配慮した自動化をローカルファーストのスタックへ移行する間、クラウドデバイスをハイブリッド構成に組み込むことができます。SwitchBot製品は、Home AssistantのSwitchBot連携を使うとBluetooth経由でローカルに操作でき、SwitchBotハブやSwitchBotクラウドを経由しません（初期設定でクラウドにサインインする場合があります）。
+- 防犯カメラやドアホンで道路や隣家を撮影してもよいですか?
+- 個人情報保護法とは別に、隣家や通行人を継続的に撮影すると、民法上のプライバシー権や肖像権の侵害として、撤去や損害賠償を求められるおそれがあります。判断は撮影範囲、目的、受忍限度などによって個別に決まります。カメラは自宅の敷地に向け、プライバシーマスクで隣家の窓や道路を隠し、録画中であることを表示すると安心です。個人情報保護委員会のQ&Aも、事業者が防犯カメラを使う場合に作動中であることの掲示が望ましいとしています。一般的な情報であり、法的助言ではありません。迷う場合は弁護士や自治体の相談窓口に確認してください。
+- 纯个人或家庭用途通常不适用：《个人信息保护法》第七十二条将自然人因个人或家庭事务处理个人信息的情形排除在适用范围之外。但提供云端设备的厂商仍须遵守该法，并接受国家网信部门的监管。本地处理可让在您自己硬件上运行的功能不必把语音和画面发送到厂商服务器，但这本身并不等于合规。以上为一般信息，不构成法律意见。
+- 《个人信息保护法》第二十六条规定，在公共场所安装图像采集或个人身份识别设备，须以维护公共安全所必需为前提，遵守国家规定并设置显著提示标识。家用摄像头拍到楼道、街道或邻居门口时，可能超出家庭事务的范围；《民法典》第一千零三十二条和第一千零三十三条还保护隐私权，禁止以拍摄、窥视等方式侵扰他人的私密空间。请把摄像头对准自家区域，并用隐私遮挡屏蔽公共区域。以上为一般信息，不构成法律意见；具体情况请咨询律师。
+- ¿Se aplica el RGPD a mi propio hogar inteligente?
+- A menudo no, si el uso es puramente privado: el artículo 2.2.c) del RGPD excluye el tratamiento que hace una persona física en el ejercicio de actividades exclusivamente personales o domésticas. El procesamiento local evita enviar la voz y las imágenes a los servidores del fabricante en las funcione
+- ¿Puede mi cámara o mi timbre con vídeo grabar la calle o a mis vecinos?
+- En España, la AEPD considera ámbito doméstico la cámara de una persona física que solo capta el interior de su propio domicilio. Si la cámara capta la vía pública, la entrada de un vecino o zonas comunes, se aplican el RGPD y la LOPDGDD, y la captación de la calle debe limitarse a lo imprescindible;
+- A LGPD se aplica à minha própria casa inteligente?
+- Em geral não, se o uso for só pessoal: o art. 4º, I, da LGPD (Lei 13.709/2018) exclui o tratamento feito por uma pessoa física com finalidade apenas particular e sem fins econômicos. O processamento local evita enviar voz e imagens aos servidores do fabricante nas funções que rodam no seu hardware, 
+- Minha câmera ou campainha com vídeo pode filmar a rua ou os vizinhos?
+- A exceção da LGPD vale só para fins particulares. No Brasil, a intimidade e a vida privada são invioláveis pela Constituição (art. 5º, X) e pelo Código Civil (art. 21), e o uso da imagem de alguém sem autorização pode gerar indenização (Código Civil, art. 20). Uma câmera voltada para a casa do vizin
+- هل ينطبق نظام حماية البيانات الشخصية على منزلي الذكي؟
+- في الغالب لا عند الاستخدام الشخصي البحت: يستثني نظام حماية البيانات الشخصية السعودي (PDPL) معالجة الفرد للبيانات لأغراض شخصية أو عائلية ما دام لم ينشرها أو يفصح عنها للغير، وتشرف على تطبيقه الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا). أما الشركات المصنّعة التي تقدّم أجهزة سحابية فتبقى خاضعة ل
+- هل يمكن لكاميرا المراقبة أو جرس الباب المزوّد بكاميرا تصوير الشارع أو الجيران؟
+- تختلف القواعد من بلد إلى آخر. في الإمارات، تجرّم المادة 44 من المرسوم بقانون اتحادي رقم 34 لسنة 2021 بشأن مكافحة الشائعات والجرائم الإلكترونية التقاط صور الآخرين أو تسجيلها دون رضاهم بقصد الاعتداء على خصوصيتهم، وتنص على عقوبتي الحبس والغرامة أو إحداهما. وفي السعودية يسقط استثناء الاستخدام العائلي في
+- 내 집의 스마트홈에도 개인정보 보호법이 적용됩니까?
+- 개인정보 보호법의 의무는 주로 업무를 목적으로 개인정보를 처리하는 개인정보처리자에게 적용되므로, 가정에서 순수하게 사적으로 쓰는 경우에는 대부분의 의무가 적용되지 않는 것으로 해석됩니다. 반면 클라우드 기반 기기를 제공하는 제조사는 이 법의 적용을 받으며 개인정보보호위원회(PIPC)가 감독합니다. 로컬 처리를 하면 자신의 하드웨어에서 실행되는 기능에 대해 음성이나 영상을 제조사 서버로 보내지 않아도 되지만, 그것만으로 법적 문제가 모두 해소되지는 않습니다. 일반적인 정보이며 법률 자문이 아닙니다.
+- 예. Home Assistant는 기존 스마트 스피커 대부분과 연동되며, 개인정보에 민감한 자동화를 로컬 퍼스트 스택으로 이전하는 동안 클라우드 기기를 하이브리드 구성으로 연결할 수 있습니다. Samsung SmartThings 기기는 Home Assistant의 SmartThings 통합으로 연결할 수 있지만, 이 통합은 Samsung 계정과 클라우드를 거치므로 로컬 전용이 아닙니다. Matter나 Zigbee를 지원하는 기기는 Home Assistant에 직접 연결하면 로컬로 제어할 수 있습니다.
+- 현관 카메라나 CCTV로 복도·골목·이웃집을 찍어도 됩니까?
+- 개인정보 보호법 제25조는 "누구든지" 법에서 정한 예외(범죄 예방, 시설 안전 등)가 아니면 공개된 장소에 고정형 영상정보처리기기를 설치·운영하지 못하도록 하고 안내판 설치 의무를 두고 있어, 개인에게도 적용될 수 있습니다. 아파트 복도나 골목을 비추는 카메라는 이 조항에 해당할 수 있습니다. 또한 통신비밀보호법 제3조는 공개되지 않은 타인 간의 대화를 녹음하거나 청취하는 것을 금지하므로, 마이크가 달린 카메라는 녹음 기능을 끄는 것이 안전합니다. 카메라는 자기 집 안이나 전용 공간을 향하게 하고 공용 공간은 가리십시오. 일반적인
+
+## 2026-12-23 (vs origin/main)
+- Home Assistant Local AI: Private Smart Home Guides (2026)
+- Run Home Assistant with a local LLM, local voice and Matter on your own hardware: setup guides, mini PC picks and the camera privacy rules that apply.
+- Lokales Smart Home: Home Assistant mit lokaler KI (2026)
+- Home Assistant mit lokalem LLM, lokaler Sprachsteuerung und Matter auf eigener Hardware: Anleitungen, Mini-PC-Auswahl und Kamera-Regeln nach DSGVO.
+- Maison connectée locale : Home Assistant et IA locale
+- Home Assistant, LLM local, voix locale et Matter sur votre matériel : guides pas à pas, choix de mini PC et règles de la CNIL pour les caméras à domicile.
+- Hogar inteligente local: Home Assistant e IA local (2026)
+- Home Assistant con LLM local, voz local y Matter en tu propio hardware: guías paso a paso, mini PCs y lo que dice la AEPD sobre las cámaras en casa.
+- Casa inteligente local: Home Assistant e IA local (2026)
+- Home Assistant com LLM local, voz local e Matter no seu próprio hardware: guias passo a passo, mini PCs e o que a LGPD diz sobre câmeras em casa.
+- ローカルAIスマートホーム：Home Assistant
+- Home Assistant、ローカルLLM、ローカル音声、Matterを自宅の機器で動かすガイド集。ミニPCの選び方、SwitchBot連携、防犯カメラと個人情報保護法の注意点も解説します。
+- 本地智能家居：Home Assistant+本地大模型
+- 在自己的硬件上运行Home Assistant、本地大模型、本地语音和Matter：分步指南、迷你主机选购，以及《个人信息保护法》对家用摄像头的要求。
+- 로컬 스마트홈 홈 자동화: Home Assistant 가이드
+- Home Assistant, 로컬 LLM, 로컬 음성, Matter를 내 하드웨어에서 구동합니다. 미니 PC 선택, SmartThings 연동, CCTV와 개인정보 보호법 주의점까지.
+- منزل ذكي محلي مع Home Assistant وذكاء اصطناعي محلي
+- شغّل Home Assistant مع نموذج لغوي محلي وصوت محلي وMatter على أجهزتك: أدلة خطوة بخطوة، واختيار الحاسوب المصغّر، وما يقوله القانون عن كاميرات المنزل.
+- A local smart home runs on your own hardware, so automations keep working offline and far less data goes to vendor clouds. These 25 guides cover Home Assistant, Matter and Thread, local voice (Whisper, Piper, Wyoming) and a local LLM through Ollama.
+- Voice commands, camera feeds and routines are processed on your own network instead of a manufacturer\'s server, for every device you run locally.
+- Automations that run locally keep working even if a vendor discontinues its app or cloud service.
+- Steuern Sie Ihr Smart Home mit einem lokalen LLM, nicht in der Cloud
+- Ein lokales Smart Home läuft auf Ihrer eigenen Hardware: Automatisierungen funktionieren offline, und deutlich weniger Daten gehen an Hersteller-Clouds. Diese 25 Guides behandeln Home Assistant, Matter und Thread, lokale Sprachsteuerung (Whisper, Piper, Wyoming) und ein lokales LLM mit Ollama.
+- Sprachbefehle, Kamerabilder und Automatisierungen werden in Ihrem eigenen Netzwerk verarbeitet statt auf dem Server eines Herstellers – bei allen Geräten, die Sie lokal betreiben.
+- Lokal laufende Automatisierungen funktionieren weiter, auch wenn ein Hersteller seine App oder seinen Cloud-Dienst einstellt.
+- Une maison connectée locale fonctionne sur votre propre matériel : les automatisations tournent hors ligne et bien moins de données partent vers le cloud des fabricants. Ces 25 guides couvrent Home Assistant, Matter et Thread, la voix locale (Whisper, Piper, Wyoming) et un LLM local avec Ollama.
+- Les commandes vocales, les images des caméras et les automatisations sont traitées sur votre réseau plutôt que sur le serveur d\'un fabricant, pour tous les appareils gérés en local.
+- Les automatisations locales continuent de fonctionner même si un fabricant arrête son application ou son service cloud.
+- ローカルファーストのスマートホームは、自分のハードウェアで動作します。オフラインでも自動化が動き、メーカーのクラウドに送るデータを大きく減らせます。この25本のガイドで、Home Assistant、MatterとThread、ローカル音声（Whisper、Piper、Wyoming）、そしてOllamaで動くLLMをすべてカバーします。
+- ローカルで動かす機器では、音声コマンド、カメラ映像、自動化ルーチンをメーカーのサーバーではなく自宅のネットワーク内で処理します。
+- ローカルで動く自動化は、メーカーがアプリやクラウドサービスを終了しても動き続けます。
+- 本地优先的智能家居运行在您自己的硬件上：断网时自动化照常运行，发往厂商云端的数据也大幅减少。这25篇指南覆盖完整技术栈——Home Assistant、Matter与Thread、本地语音助手（Whisper、Piper、Wyoming），以及由Ollama驱动的本地大模型。
+- 对于本地运行的设备，语音指令、摄像头画面和自动化流程在您自己的网络中处理，而不是在厂商服务器上。
+- 本地运行的自动化即使在厂商停止其应用或云服务后也能继续工作。
+- Un hogar inteligente local funciona en tu propio hardware: las automatizaciones siguen activas sin conexión y salen muchos menos datos hacia la nube de los fabricantes. Estas 25 guías cubren Home Assistant, Matter y Thread, voz local (Whisper, Piper, Wyoming) y un LLM local con Ollama.
+- Los comandos de voz, las imágenes de las cámaras y las automatizaciones se procesan en tu red y no en el servidor de un fabricante, en todos los dispositivos que gestionas en local.
+- Las automatizaciones locales siguen funcionando aunque un fabricante cierre su app o su servicio en la nube.
+- Uma casa inteligente local funciona no seu próprio hardware: as automações continuam rodando offline e muito menos dados vão para a nuvem dos fabricantes. Estes 25 guias cobrem Home Assistant, Matter e Thread, voz local (Whisper, Piper, Wyoming) e um LLM local com Ollama.
+- Comandos de voz, imagens de câmeras e automações são processados na sua rede, e não no servidor de um fabricante, em todos os dispositivos que você roda localmente.
+- Automações locais continuam funcionando mesmo que um fabricante encerre o app ou o serviço na nuvem.
+- المنزل الذكي المحلي يعمل على أجهزتك الخاصة: تستمر الأتمتة دون اتصال، وتقلّ كثيرًا البيانات المرسلة إلى سحابات الشركات المصنّعة. هذه الـ25 دليلاً تغطي المنظومة الكاملة — Home Assistant وMatter وThread والصوت المحلي (Whisper وPiper وWyoming) ونموذج Ollama اللغوي كعقل منزلك.
+- تُعالَج الأوامر الصوتية ولقطات الكاميرا والأتمتة داخل شبكتك بدلاً من خوادم الشركة المصنّعة، لكل جهاز تشغّله محليًا.
+- تواصل الأتمتة المحلية العمل حتى إذا أوقفت الشركة المصنّعة تطبيقها أو خدمتها السحابية.
+- 로컬 퍼스트 스마트홈은 자신의 하드웨어에서 실행됩니다. 인터넷이 끊겨도 자동화가 동작하고, 제조사 클라우드로 보내는 데이터가 크게 줄어듭니다. 이 25개 가이드는 Home Assistant, Matter와 Thread, 로컬 음성(Whisper, Piper, Wyoming), 그리고 Ollama 기반 LLM을 아우르는 전체 스택을 다룹니다.
+- 로컬로 운영하는 기기의 음성 명령, 카메라 영상, 자동화 루틴은 제조사 서버가 아니라 사용자의 네트워크 안에서 처리됩니다.
+- 로컬에서 실행되는 자동화는 제조사가 앱이나 클라우드 서비스를 종료해도 계속 작동합니다.
+- Der Kern: Alles läuft auf Ihrer Hardware. Home Assistant, Matter-Lokalsteuerung, datenschutzfreundliche Setups und die Migration aus der Cloud.
+- Le cœur du sujet : tout tourne sur votre matériel. Home Assistant, contrôle local Matter, configurations pensées pour le RGPD et migration hors du cloud.
+- コアとなるアドバンテージ：すべてが自分のハードウェアで動作。Home Assistant、Matterのローカル制御、GDPRに配慮したセットアップ、クラウドからの移行。
+- 核心优势：一切都在您的硬件上运行。Home Assistant、Matter本地控制、兼顾GDPR的设置，以及从云端迁移。
+- El núcleo: todo funciona en tu hardware. Home Assistant, control local con Matter, configuraciones pensadas para el RGPD y migración desde la nube.
+- Guias de entrada de alto volume: o que é uma casa inteligente, os ecossistemas, os protocolos e os riscos de privacidade que tornam o controle local importante.
+- O núcleo: tudo roda no seu hardware. Home Assistant, controle local com Matter, configurações pensadas para a LGPD e migração da nuvem.
+- A interseção: controle sua casa com um LLM local. Ollama + Home Assistant, assistentes de voz totalmente locais, automações de IA e câmeras de IA privadas.
+- الجوهر: كل شيء يعمل على أجهزتك. Home Assistant وتحكم Matter المحلي وإعدادات تراعي GDPR والهجرة من السحابة.
+- Does GDPR apply to my own smart home?
+- Often not for purely private use: GDPR Art. 2(2)(c) excludes processing by an individual in the course of a purely personal or household activity. Local processing keeps voice and camera data off vendor servers for the features that run on your own hardware, but it does not make a setup compliant by
+- Can my doorbell or security camera film the street or my neighbours?
+- Rules differ by country. In the EU, the CJEU held in Ryneš (C-212/13) that a camera recording part of a public space is not a purely household activity, so GDPR duties such as a legal basis, signage and retention limits can apply. In the UK, the ICO says people whose fixed camera or smart doorbell c
+- Gilt die DSGVO für mein eigenes Smart Home?
+- Bei rein privater Nutzung oft nicht: Art. 2 Abs. 2 lit. c DSGVO nimmt die Verarbeitung durch natürliche Personen zur Ausübung ausschließlich persönlicher oder familiärer Tätigkeiten aus. Lokale Verarbeitung hält Sprach- und Kameradaten bei den Funktionen, die auf Ihrer eigenen Hardware laufen, von H
+- Darf meine Türklingel- oder Überwachungskamera Gehweg oder Nachbarn filmen?
+- In der Regel nicht ohne Weiteres. Die Datenschutzkonferenz (DSK) zählt in ihrer Orientierungshilfe zur Videoüberwachung (Stand 17. Juli 2020) auch Privatpersonen zu den nicht-öffentlichen Stellen; erfasst eine Kamera öffentlichen Raum oder das Nachbargrundstück, greifen DSGVO-Pflichten wie Rechtsgru
+- Le RGPD s\'applique-t-il à ma propre maison connectée ?
+- Souvent non pour un usage purement privé : l\'article 2, paragraphe 2, point c) du RGPD exclut les traitements effectués par une personne physique dans le cadre d\'une activité strictement personnelle ou domestique. Le traitement local évite d\'envoyer la voix et les images aux serveurs du fabricant
+- Ma caméra ou ma sonnette connectée peut-elle filmer la rue ou mes voisins ?
+- Selon la CNIL, un particulier ne peut filmer que l\'intérieur de sa propriété (maison, jardin, allée privée) et ne doit pas filmer la voie publique, même pour surveiller sa voiture garée devant chez lui ; il doit respecter la vie privée de ses voisins, de ses visiteurs et des passants. Si une aide à
+- 自宅のスマートホームに個人情報保護法は適用されますか?
+- 個人情報保護法の義務の多くは、個人情報データベース等を事業に使う「個人情報取扱事業者」が対象です。家庭内で私的に使う場合は、通常この義務の対象外とされます。一方、クラウド型の機器を提供するメーカーは事業者として同法の対象となり、個人情報保護委員会（PPC）が監督します。ローカル処理なら、自分の機器で動く機能について音声や映像をメーカーのサーバーに送らずに済みますが、それだけで法的な問題がなくなるわけではありません。一般的な情報であり、法的助言ではありません。
+- はい。Home Assistantはほとんどの既存スマートスピーカーと統合でき、プライバシーに配慮した自動化をローカルファーストのスタックへ移行する間、クラウドデバイスをハイブリッド構成に組み込むことができます。SwitchBot製品は、Home AssistantのSwitchBot連携を使うとBluetooth経由でローカルに操作でき、SwitchBotハブやSwitchBotクラウドを経由しません（初期設定でクラウドにサインインする場合があります）。
+- 防犯カメラやドアホンで道路や隣家を撮影してもよいですか?
+- 個人情報保護法とは別に、隣家や通行人を継続的に撮影すると、民法上のプライバシー権や肖像権の侵害として、撤去や損害賠償を求められるおそれがあります。判断は撮影範囲、目的、受忍限度などによって個別に決まります。カメラは自宅の敷地に向け、プライバシーマスクで隣家の窓や道路を隠し、録画中であることを表示すると安心です。個人情報保護委員会のQ&Aも、事業者が防犯カメラを使う場合に作動中であることの掲示が望ましいとしています。一般的な情報であり、法的助言ではありません。迷う場合は弁護士や自治体の相談窓口に確認してください。
+- 纯个人或家庭用途通常不适用：《个人信息保护法》第七十二条将自然人因个人或家庭事务处理个人信息的情形排除在适用范围之外。但提供云端设备的厂商仍须遵守该法，并接受国家网信部门的监管。本地处理可让在您自己硬件上运行的功能不必把语音和画面发送到厂商服务器，但这本身并不等于合规。以上为一般信息，不构成法律意见。
+- 《个人信息保护法》第二十六条规定，在公共场所安装图像采集或个人身份识别设备，须以维护公共安全所必需为前提，遵守国家规定并设置显著提示标识。家用摄像头拍到楼道、街道或邻居门口时，可能超出家庭事务的范围；《民法典》第一千零三十二条和第一千零三十三条还保护隐私权，禁止以拍摄、窥视等方式侵扰他人的私密空间。请把摄像头对准自家区域，并用隐私遮挡屏蔽公共区域。以上为一般信息，不构成法律意见；具体情况请咨询律师。
+- ¿Se aplica el RGPD a mi propio hogar inteligente?
+- A menudo no, si el uso es puramente privado: el artículo 2.2.c) del RGPD excluye el tratamiento que hace una persona física en el ejercicio de actividades exclusivamente personales o domésticas. El procesamiento local evita enviar la voz y las imágenes a los servidores del fabricante en las funcione
+- ¿Puede mi cámara o mi timbre con vídeo grabar la calle o a mis vecinos?
+- En España, la AEPD considera ámbito doméstico la cámara de una persona física que solo capta el interior de su propio domicilio. Si la cámara capta la vía pública, la entrada de un vecino o zonas comunes, se aplican el RGPD y la LOPDGDD, y la captación de la calle debe limitarse a lo imprescindible;
+- A LGPD se aplica à minha própria casa inteligente?
+- Em geral não, se o uso for só pessoal: o art. 4º, I, da LGPD (Lei 13.709/2018) exclui o tratamento feito por uma pessoa física com finalidade apenas particular e sem fins econômicos. O processamento local evita enviar voz e imagens aos servidores do fabricante nas funções que rodam no seu hardware, 
+- Minha câmera ou campainha com vídeo pode filmar a rua ou os vizinhos?
+- A exceção da LGPD vale só para fins particulares. No Brasil, a intimidade e a vida privada são invioláveis pela Constituição (art. 5º, X) e pelo Código Civil (art. 21), e o uso da imagem de alguém sem autorização pode gerar indenização (Código Civil, art. 20). Uma câmera voltada para a casa do vizin
+- هل ينطبق نظام حماية البيانات الشخصية على منزلي الذكي؟
+- في الغالب لا عند الاستخدام الشخصي البحت: يستثني نظام حماية البيانات الشخصية السعودي (PDPL) معالجة الفرد للبيانات لأغراض شخصية أو عائلية ما دام لم ينشرها أو يفصح عنها للغير، وتشرف على تطبيقه الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا). أما الشركات المصنّعة التي تقدّم أجهزة سحابية فتبقى خاضعة ل
+- هل يمكن لكاميرا المراقبة أو جرس الباب المزوّد بكاميرا تصوير الشارع أو الجيران؟
+- تختلف القواعد من بلد إلى آخر. في الإمارات، تجرّم المادة 44 من المرسوم بقانون اتحادي رقم 34 لسنة 2021 بشأن مكافحة الشائعات والجرائم الإلكترونية التقاط صور الآخرين أو تسجيلها دون رضاهم بقصد الاعتداء على خصوصيتهم، وتنص على عقوبتي الحبس والغرامة أو إحداهما. وفي السعودية يسقط استثناء الاستخدام العائلي في
+- 내 집의 스마트홈에도 개인정보 보호법이 적용됩니까?
+- 개인정보 보호법의 의무는 주로 업무를 목적으로 개인정보를 처리하는 개인정보처리자에게 적용되므로, 가정에서 순수하게 사적으로 쓰는 경우에는 대부분의 의무가 적용되지 않는 것으로 해석됩니다. 반면 클라우드 기반 기기를 제공하는 제조사는 이 법의 적용을 받으며 개인정보보호위원회(PIPC)가 감독합니다. 로컬 처리를 하면 자신의 하드웨어에서 실행되는 기능에 대해 음성이나 영상을 제조사 서버로 보내지 않아도 되지만, 그것만으로 법적 문제가 모두 해소되지는 않습니다. 일반적인 정보이며 법률 자문이 아닙니다.
+- 예. Home Assistant는 기존 스마트 스피커 대부분과 연동되며, 개인정보에 민감한 자동화를 로컬 퍼스트 스택으로 이전하는 동안 클라우드 기기를 하이브리드 구성으로 연결할 수 있습니다. Samsung SmartThings 기기는 Home Assistant의 SmartThings 통합으로 연결할 수 있지만, 이 통합은 Samsung 계정과 클라우드를 거치므로 로컬 전용이 아닙니다. Matter나 Zigbee를 지원하는 기기는 Home Assistant에 직접 연결하면 로컬로 제어할 수 있습니다.
+- 현관 카메라나 CCTV로 복도·골목·이웃집을 찍어도 됩니까?
+- 개인정보 보호법 제25조는 "누구든지" 법에서 정한 예외(범죄 예방, 시설 안전 등)가 아니면 공개된 장소에 고정형 영상정보처리기기를 설치·운영하지 못하도록 하고 안내판 설치 의무를 두고 있어, 개인에게도 적용될 수 있습니다. 아파트 복도나 골목을 비추는 카메라는 이 조항에 해당할 수 있습니다. 또한 통신비밀보호법 제3조는 공개되지 않은 타인 간의 대화를 녹음하거나 청취하는 것을 금지하므로, 마이크가 달린 카메라는 녹음 기능을 끄는 것이 안전합니다. 카메라는 자기 집 안이나 전용 공간을 향하게 하고 공용 공간은 가리십시오. 일반적인

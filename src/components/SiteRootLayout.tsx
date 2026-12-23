@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
 import { authorPerson, authorRef } from '@/lib/author'
 import { Suspense } from 'react'
-import '../fonts/site-fonts.css'
-import './globals.css'
+import '@/fonts/site-fonts.css'
+import '@/app/globals.css'
+import { getLangDir, toOutputLocale } from '@/lib/i18n/constants'
+import type { Lang } from '@/lib/i18n/constants'
 
 // Fonts are self-hosted (src/fonts/, public/fonts/): never use next/font/google here, it downloads
 // from Google during every build and breaks builds on a slow connection.
@@ -44,7 +46,9 @@ import { TableOfContentsButton } from '@/components/TableOfContentsButton'
 import { GooglePreferredSourcesCard } from '@/components/GooglePreferredSourcesCard'
 import { ConsentedAnalytics } from '@/components/ConsentedAnalytics'
 
-export const metadata: Metadata = {
+// Shared by every root layout: src/app/(en)/layout.tsx and src/app/<locale>/layout.tsx.
+// Each language folder is its own root layout, so <html lang/dir> is correct in the server HTML.
+export const siteMetadata: Metadata = {
   title: 'PromptQuorum — One Prompt. 25+ AI Models. Consensus Scoring.',
   description: 'Run one prompt across ChatGPT, Claude, Gemini and 25+ AI models simultaneously. Compare responses, detect hallucinations, and get a Quorum consensus verdict. Free beta.',
   metadataBase: new URL('https://www.promptquorum.com'),
@@ -110,21 +114,20 @@ export const metadata: Metadata = {
   },
 }
 
-// TODO(2026-07-20): Option C [locale] segment refactor — move src/app/{de,fr,ja,zh,es,pt,ar,ko}/
-// into src/app/[locale]/ so params.locale reaches this layout and we can set
-// <html lang={params.locale} dir={params.locale === 'ar' ? 'rtl' : 'ltr'}>
-// server-side. HARD CONSTRAINTS: no headers() in root layout (caused June caching outage);
-// preserve s-maxage=86400; do NOT touch slugs.ts; verify with scripts/check-lang-dir-all-locales.mjs.
-export default function RootLayout({
+// Server-side <html lang/dir>: one root layout per language folder (no headers(), stays static).
+// Verify with scripts/check-lang-dir-all-locales.mjs.
+export function SiteRootLayout({
+  lang,
   children,
 }: {
+  lang: Lang
   children: React.ReactNode
 }) {
   // React's preload() emits each hint once; a <link rel="preload"> in <head> ended up twice in the page.
   for (const href of PRELOAD_FONTS) preload(href, { as: 'font', type: 'font/woff2', crossOrigin: 'anonymous' })
 
   return (
-    <html lang="en" dir="ltr" suppressHydrationWarning>
+    <html lang={toOutputLocale(lang)} dir={getLangDir(lang)} suppressHydrationWarning>
       <head>
         <meta name="theme-color" content="#6750A4" />
 
