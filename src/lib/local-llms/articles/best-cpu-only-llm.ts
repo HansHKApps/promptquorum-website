@@ -14,74 +14,74 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed',
-      seoTitle: 'CPU-Only LLM 2026: Phi-4 Mini Est. 15–25 tok/s, No GPU',
-      intro: 'CPU-only inference is practical for 3–8B models on a modern PC with 8–32 GB RAM. Among the five models compared here, Phi-4 Mini (3.8B, 2.5 GB file) runs at an estimated 15–25 tok/s on dual-channel RAM, Llama 3.2 3B (2.0 GB) at an estimated 18–30 tok/s, and Qwen3 8B (5.2 GB) at an estimated 8–15 tok/s. These are PromptQuorum estimates derived from memory bandwidth, not lab measurements. Run them via Ollama, LM Studio, or llama.cpp with no GPU.',
-      metaDescription: 'Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-25 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.',
+      seoTitle: 'CPU-Only LLM 2026: Phi-4 Mini Est. 15–32 tok/s, No GPU',
+      intro: 'CPU-only inference is practical for 3–8B models on a modern PC with 8–32 GB RAM. Among the five models compared here, Phi-4 Mini (3.8B, 2.5 GB file) runs at an estimated 15–32 tok/s on dual-channel DDR4/DDR5 RAM, Llama 3.2 3B (2.0 GB) at an estimated 18–30 tok/s, and Qwen3 8B (5.2 GB) at an estimated 8–15 tok/s. These are PromptQuorum estimates derived from memory bandwidth, not lab measurements. Run them via Ollama, LM Studio, or llama.cpp with no GPU.',
+      metaDescription: 'Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-32 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-en.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_benchmarks_used: ['tok/s (estimated from memory bandwidth)'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**CPU-only inference works for 3–8B models on a modern PC with 8–32 GB RAM. Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–25 tok/s on dual-channel RAM; speeds are PromptQuorum estimates, not lab measurements.**',
+      leadAnswerBlock: '**CPU-only inference works for 3–8B models on a modern PC with 8–32 GB RAM. Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–32 tok/s on dual-channel DDR4/DDR5 RAM; speeds are PromptQuorum estimates, not lab measurements.**',
       quickAnswerTop: {
         en: {
           question: 'Can I run an LLM without a GPU and which models work on CPU only?',
-          answer: 'Yes. Among the models compared here, **Phi-4 Mini** (3.8B, 2.5 GB file) is the best all-round CPU-only pick: an estimated 15–25 tok/s on dual-channel RAM, enough for real-time chat and coding help on 8–16 GB. **Qwen3 8B** at Q4_K_M (5.2 GB) is the quality option for 16 GB RAM at an estimated 8–15 tok/s. Speeds are PromptQuorum estimates derived from memory bandwidth, not lab measurements.',
+          answer: 'Yes. Among the models compared here, **Phi-4 Mini** (3.8B, 2.5 GB file) is the best all-round CPU-only pick: an estimated 15–32 tok/s on dual-channel DDR4/DDR5 RAM, enough for real-time chat and coding help on 8–16 GB. **Qwen3 8B** at Q4_K_M (5.2 GB) is the quality option for 16 GB RAM at an estimated 8–15 tok/s. Speeds are PromptQuorum estimates derived from memory bandwidth, not lab measurements.',
           bullets: [
-            'Phi-4 Mini (3.8B, 2.5 GB file) — best all-round pick, est. 15–25 tok/s on dual-channel DDR4/DDR5',
+            'Phi-4 Mini (3.8B, 2.5 GB file) — best all-round pick, est. 15–32 tok/s on dual-channel DDR4/DDR5',
             'Llama 3.2 3B (2.0 GB file) — smallest file here, est. 18–30 tok/s on dual-channel RAM',
             'Gemma 4 E2B (4.6 GB download) — 128K context and image input, but a bigger file than Phi-4 Mini, so est. 8–14 tok/s',
             'Qwen3 8B (5.2 GB file) — quality option for 16 GB RAM, est. 8–15 tok/s',
-            'Force CPU-only with `CUDA_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` or llama.cpp `--n-gpu-layers 0`',
+            'Force CPU-only with `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` or llama.cpp `--n-gpu-layers 0`',
           ],
           updatedDate: '2026-10-23',
         },
         de: {
           question: 'Kann ich ein LLM ohne GPU ausführen und welche Modelle laufen nur auf der CPU?',
-          answer: 'Ja. Unter den hier verglichenen Modellen ist **Phi-4 Mini** (3,8B, 2,5 GB Datei) die beste Allround-Wahl für reine CPU-Nutzung: geschätzt 15–25 Tok/s bei Dual-Channel-RAM, genug für Echtzeit-Chat und Coding-Hilfe mit 8–16 GB. **Qwen3 8B** in Q4_K_M (5,2 GB) ist die Qualitätsoption für 16 GB RAM bei geschätzt 8–15 Tok/s. Die Geschwindigkeiten sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen.',
+          answer: 'Ja. Unter den hier verglichenen Modellen ist **Phi-4 Mini** (3,8B, 2,5 GB Datei) die beste Allround-Wahl für reine CPU-Nutzung: geschätzt 15–32 Tok/s bei Dual-Channel-DDR4/DDR5-RAM, genug für Echtzeit-Chat und Coding-Hilfe mit 8–16 GB. **Qwen3 8B** in Q4_K_M (5,2 GB) ist die Qualitätsoption für 16 GB RAM bei geschätzt 8–15 Tok/s. Die Geschwindigkeiten sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen.',
           bullets: [
-            'Phi-4 Mini (3,8B, 2,5 GB Datei) — beste Allround-Wahl, geschätzt 15–25 Tok/s bei Dual-Channel-DDR4/DDR5',
+            'Phi-4 Mini (3,8B, 2,5 GB Datei) — beste Allround-Wahl, geschätzt 15–32 Tok/s bei Dual-Channel-DDR4/DDR5',
             'Llama 3.2 3B (2,0 GB Datei) — kleinste Datei hier, geschätzt 18–30 Tok/s bei Dual-Channel-RAM',
             'Gemma 4 E2B (4,6 GB Download) — 128K Kontext und Bildeingabe, aber größere Datei als Phi-4 Mini, daher geschätzt 8–14 Tok/s',
             'Qwen3 8B (5,2 GB Datei) — Qualitätsoption für 16 GB RAM, geschätzt 8–15 Tok/s',
-            'Reinen CPU-Betrieb erzwingen mit `CUDA_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` oder llama.cpp `--n-gpu-layers 0`',
+            'Reinen CPU-Betrieb erzwingen mit `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` oder llama.cpp `--n-gpu-layers 0`',
           ],
           updatedDate: '2026-10-23',
         },
         fr: {
           question: 'Puis-je exécuter un LLM sans GPU et quels modèles fonctionnent sur CPU uniquement ?',
-          answer: 'Oui. Parmi les modèles comparés ici, **Phi-4 Mini** (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent sur CPU seul : environ 15–25 tok/s estimés avec une RAM double canal, suffisant pour le chat en temps réel et l\'aide au code avec 8–16 GB. **Qwen3 8B** en Q4_K_M (5,2 GB) est l\'option qualité pour 16 GB de RAM, à environ 8–15 tok/s estimés. Ces vitesses sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire.',
+          answer: 'Oui. Parmi les modèles comparés ici, **Phi-4 Mini** (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent sur CPU seul : environ 15–32 tok/s estimés avec une RAM DDR4/DDR5 double canal, suffisant pour le chat en temps réel et l\'aide au code avec 8–16 GB. **Qwen3 8B** en Q4_K_M (5,2 GB) est l\'option qualité pour 16 GB de RAM, à environ 8–15 tok/s estimés. Ces vitesses sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire.',
           bullets: [
-            'Phi-4 Mini (3,8B, fichier de 2,5 GB) — meilleur choix polyvalent, est. 15–25 tok/s en DDR4/DDR5 double canal',
+            'Phi-4 Mini (3,8B, fichier de 2,5 GB) — meilleur choix polyvalent, est. 15–32 tok/s en DDR4/DDR5 double canal',
             'Llama 3.2 3B (fichier de 2,0 GB) — le plus petit fichier ici, est. 18–30 tok/s en RAM double canal',
             'Gemma 4 E2B (téléchargement de 4,6 GB) — contexte 128K et entrée image, mais fichier plus gros que Phi-4 Mini, donc est. 8–14 tok/s',
             'Qwen3 8B (fichier de 5,2 GB) — option qualité pour 16 GB de RAM, est. 8–15 tok/s',
-            'Forcer le mode CPU seul avec `CUDA_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` ou llama.cpp `--n-gpu-layers 0`',
+            'Forcer le mode CPU seul avec `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` ou llama.cpp `--n-gpu-layers 0`',
           ],
           updatedDate: '2026-10-23',
         },
         ja: {
           question: 'GPU なしで LLM を実行でき、CPU のみで動作するモデルはどれですか？',
-          answer: 'はい。ここで比較したモデルのうち、**Phi-4 Mini**（3.8B、ファイル 2.5 GB）が CPU のみで使える総合的な最有力候補で、デュアルチャネル RAM で推定 15～25 トークン/秒、8～16 GB でのリアルタイムチャットやコーディング支援に十分です。**Qwen3 8B**（Q4_K_M、5.2 GB）は 16 GB RAM 向けの品質重視の選択肢で、推定 8～15 トークン/秒です。速度は PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。',
+          answer: 'はい。ここで比較したモデルのうち、**Phi-4 Mini**（3.8B、ファイル 2.5 GB）が CPU のみで使える総合的な最有力候補で、デュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒、8～16 GB でのリアルタイムチャットやコーディング支援に十分です。**Qwen3 8B**（Q4_K_M、5.2 GB）は 16 GB RAM 向けの品質重視の選択肢で、推定 8～15 トークン/秒です。速度は PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。',
           bullets: [
-            'Phi-4 Mini（3.8B、ファイル 2.5 GB）— 総合的な最有力候補、デュアルチャネル DDR4/DDR5 で推定 15～25 トークン/秒',
+            'Phi-4 Mini（3.8B、ファイル 2.5 GB）— 総合的な最有力候補、デュアルチャネル DDR4/DDR5 で推定 15～32 トークン/秒',
             'Llama 3.2 3B（ファイル 2.0 GB）— ここで最小のファイル、デュアルチャネル RAM で推定 18～30 トークン/秒',
             'Gemma 4 E2B（ダウンロード 4.6 GB）— 128K コンテキストと画像入力に対応、ただし Phi-4 Mini よりファイルが大きく推定 8～14 トークン/秒',
             'Qwen3 8B（ファイル 5.2 GB）— 16 GB RAM 向けの品質重視の選択肢、推定 8～15 トークン/秒',
-            'CPU のみの実行は `CUDA_VISIBLE_DEVICES=-1`、`OLLAMA_VULKAN=0`、または llama.cpp の `--n-gpu-layers 0` で強制できます',
+            'CPU のみの実行は `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1`、`OLLAMA_VULKAN=0`、または llama.cpp の `--n-gpu-layers 0` で強制できます',
           ],
           updatedDate: '2026-10-23',
         },
         zh: {
           question: '我可以在没有 GPU 的情况下运行 LLM 吗，哪些模型仅在 CPU 上运行？',
-          answer: '可以。在这里比较的模型中，**Phi-4 Mini**（3.8B，文件 2.5 GB）是纯 CPU 场景下最均衡的选择：双通道内存下估算 15–25 tok/s，足以应对 8–16 GB 内存上的实时聊天和编程辅助。**Qwen3 8B**（Q4_K_M，5.2 GB）是 16 GB 内存下偏重质量的选择，估算 8–15 tok/s。这些速度是 PromptQuorum 根据内存带宽推算的估值，并非实验室实测。',
+          answer: '可以。在这里比较的模型中，**Phi-4 Mini**（3.8B，文件 2.5 GB）是纯 CPU 场景下最均衡的选择：双通道 DDR4/DDR5 内存下估算 15–32 tok/s，足以应对 8–16 GB 内存上的实时聊天和编程辅助。**Qwen3 8B**（Q4_K_M，5.2 GB）是 16 GB 内存下偏重质量的选择，估算 8–15 tok/s。这些速度是 PromptQuorum 根据内存带宽推算的估值，并非实验室实测。',
           bullets: [
-            'Phi-4 Mini（3.8B，文件 2.5 GB）— 最均衡的选择，双通道 DDR4/DDR5 下估算 15–25 tok/s',
+            'Phi-4 Mini（3.8B，文件 2.5 GB）— 最均衡的选择，双通道 DDR4/DDR5 下估算 15–32 tok/s',
             'Llama 3.2 3B（文件 2.0 GB）— 这里最小的文件，双通道内存下估算 18–30 tok/s',
             'Gemma 4 E2B（下载 4.6 GB）— 支持 128K 上下文和图像输入，但文件比 Phi-4 Mini 更大，估算 8–14 tok/s',
             'Qwen3 8B（文件 5.2 GB）— 16 GB 内存下偏重质量的选择，估算 8–15 tok/s',
-            '可通过 `CUDA_VISIBLE_DEVICES=-1`、`OLLAMA_VULKAN=0` 或 llama.cpp 的 `--n-gpu-layers 0` 强制仅使用 CPU',
+            '可通过 `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1`、`OLLAMA_VULKAN=0` 或 llama.cpp 的 `--n-gpu-layers 0` 强制仅使用 CPU',
           ],
           updatedDate: '2026-10-23',
         },
@@ -108,15 +108,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini (3.8B, 2.5 GB file) runs at an estimated 15–25 tok/s on a dual-channel CPU-only PC, which makes it the best all-round CPU-only pick among the five models compared here in 2026.' },
+            { type: 'one-sentence', text: 'Phi-4 Mini (3.8B, 2.5 GB file) runs at an estimated 15–32 tok/s on a dual-channel CPU-only PC, which makes it the best all-round CPU-only pick among the five models compared here in 2026.' },
             { type: 'plain-terms', text: 'CPU-only LLMs are AI models that run entirely on your computer\'s processor and regular RAM, with no graphics card needed. They suit older PCs, laptops without a GPU, and Raspberry Pi-class devices. Speed depends mostly on how fast your RAM can feed the model, so a smaller model file generates faster.' },
           ],
           items: [
             'CPU-only inference works for 3–8B models on a modern PC with 8–32 GB RAM.',
-            'Best CPU models here: Phi-4 Mini (3.8B, 2.5 GB file, est. 15–25 tok/s), Llama 3.2 3B (2.0 GB, est. 18–30 tok/s), Qwen3 8B (5.2 GB, est. 8–15 tok/s). All speeds are PromptQuorum estimates for dual-channel DDR4-3200 to DDR5-5600 RAM, not lab measurements.',
+            'Best CPU models here: Phi-4 Mini (3.8B, 2.5 GB file, est. 15–32 tok/s), Llama 3.2 3B (2.0 GB, est. 18–30 tok/s), Qwen3 8B (5.2 GB, est. 8–15 tok/s). All speeds are PromptQuorum estimates for dual-channel DDR4-3200 to DDR5-5600 RAM, not lab measurements.',
             'Speed rule: tokens per second can be at most memory bandwidth ÷ model file size. Dual-channel DDR4-3200 is 51.2 GB/s, dual-channel DDR5-5600 is 89.6 GB/s, and single-channel RAM halves the result.',
             'A discrete GPU has 7–20× the memory bandwidth of dual-channel DDR4-3200 (RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s), so it is typically 5–10× faster or more, but CPU inference needs no VRAM — just system RAM.',
-            'Force CPU-only with `CUDA_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0` in Ollama, or `--n-gpu-layers 0` in llama.cpp.',
+            'Force CPU-only with `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0` in Ollama, or `--n-gpu-layers 0` in llama.cpp.',
             'CPU inference suits offline work, batch jobs, prototypes and edge devices; it is too slow for fine-tuning.',
           ],
         },
@@ -136,9 +136,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: 'Which CPU-Only LLMs Are Best in 2026?',
-          content: '**Among the five models compared here, Phi-4 Mini (3.8B, Q4_K_M) is the best all-round CPU-only pick in 2026: an estimated 15–25 tok/s on dual-channel RAM from a 2.5 GB file.** The table lists the five models by file size, RAM need and estimated speed. Speeds are PromptQuorum\'s own estimates, derived from the memory-bandwidth ceiling (dual-channel DDR4-3200 = 51.2 GB/s, DDR5-5600 = 89.6 GB/s, divided by the Ollama file size), for a 16 GB dual-channel desktop; they are not lab measurements. Single-channel RAM halves the result. Gemma 4 E2B is the least certain estimate because part of its file is embedding tables, and the 4.6 GB figure is the `gemma4:e2b-it-q4_K_M` tag while Ollama lists the plain `gemma4:e2b` tag at 4.6–7.5 GB (read on 23 December 2026), so confirm the size you actually download. DeepSeek-R1 7B and Qwen3 8B can print a reasoning trace before the answer, and every one of those tokens costs CPU time. Check your own speed with `ollama run <model> --verbose`.',
+          content: '**Among the five models compared here, Phi-4 Mini (3.8B, Q4_K_M) is the best all-round CPU-only pick in 2026: an estimated 15–32 tok/s on dual-channel DDR4/DDR5 RAM from a 2.5 GB file.** The table lists the five models by file size, RAM need and estimated speed. Speeds are PromptQuorum\'s own estimates, derived from the memory-bandwidth ceiling (dual-channel DDR4-3200 = 51.2 GB/s, DDR5-5600 = 89.6 GB/s, divided by the Ollama file size), for a 16 GB dual-channel desktop; they are not lab measurements. Single-channel RAM halves the result. Gemma 4 E2B is the least certain estimate because part of its file is embedding tables, and the 4.6 GB figure is the `gemma4:e2b-it-q4_K_M` tag while Ollama lists the plain `gemma4:e2b` tag at 4.6–7.5 GB (read on 23 December 2026), so confirm the size you actually download. DeepSeek-R1 7B and Qwen3 8B can print a reasoning trace before the answer, and every one of those tokens costs CPU time. Check your own speed with `ollama run <model> --verbose`.',
           rows: [
-            { 'Model': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Params': '3.8B', 'File (Ollama)': '2.5 GB', 'Min RAM': '3 GB', 'Est. tok/s': '15–25', 'Best For': 'General chat, code assist' },
+            { 'Model': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Params': '3.8B', 'File (Ollama)': '2.5 GB', 'Min RAM': '3 GB', 'Est. tok/s': '15–32', 'Best For': 'General chat, code assist' },
             { 'Model': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'Params': '3B', 'File (Ollama)': '2.0 GB', 'Min RAM': '2.5–3 GB', 'Est. tok/s': '18–30', 'Best For': 'Smallest file, balanced' },
             { 'Model': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'Params': '2.3B eff. / 5.1B total', 'File (Ollama)': '4.6 GB', 'Min RAM': '5–6 GB', 'Est. tok/s': '8–14', 'Best For': '128K context, image input' },
             { 'Model': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'Params': '8B', 'File (Ollama)': '5.2 GB', 'Min RAM': '6 GB', 'Est. tok/s': '8–15', 'Best For': 'Higher quality, 16 GB RAM' },
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'How Do You Enable CPU-Only Inference?',
-          content: '**Ollama (simplest):** run `ollama run phi4-mini`. Ollama uses the CPU when it finds no supported GPU. To force CPU on a machine that has a GPU, set `CUDA_VISIBLE_DEVICES=-1` (NVIDIA) or `OLLAMA_VULKAN=0` (Vulkan GPUs, including some integrated GPUs) before starting Ollama, then check the PROCESSOR column of `ollama ps`. **LM Studio:** set the GPU offload slider to 0 layers when loading the model. **llama.cpp:** use `--n-gpu-layers 0` to disable GPU offloading.',
+          content: '**Ollama (simplest):** run `ollama run phi4-mini`. Ollama uses the CPU when it finds no supported GPU. To force CPU on a machine that has a GPU, set `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm) or `OLLAMA_VULKAN=0` (Vulkan GPUs, including some integrated GPUs) before starting Ollama, then check the PROCESSOR column of `ollama ps`. **LM Studio:** set the GPU offload slider to 0 layers when loading the model. **llama.cpp:** use `--n-gpu-layers 0` to disable GPU offloading.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -229,22 +229,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'Frequently Asked Questions About CPU-Only LLMs',
           faqs: [
-            { q: 'How fast is CPU-only inference compared to a GPU?', a: 'For Phi-4 Mini (2.5 GB file), the CPU ceiling is about 20 tok/s on dual-channel DDR4-3200 (51.2 GB/s) and about 36 tok/s on dual-channel DDR5-5600 (89.6 GB/s); PromptQuorum\'s estimate is 15–25 tok/s in practice. A discrete GPU has far more memory bandwidth (RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s), so it is typically 5–10× faster or more. These are estimates, not lab measurements.' },
+            { q: 'How fast is CPU-only inference compared to a GPU?', a: 'For Phi-4 Mini (2.5 GB file), the CPU ceiling is about 20 tok/s on dual-channel DDR4-3200 (51.2 GB/s) and about 36 tok/s on dual-channel DDR5-5600 (89.6 GB/s); PromptQuorum\'s estimate is 15–32 tok/s in practice. A discrete GPU has far more memory bandwidth (RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s), so it is typically 5–10× faster or more. These are estimates, not lab measurements.' },
             { q: 'What\'s the smallest model that still produces coherent output on CPU?', a: 'Quality drops quickly below about 2B parameters. Llama 3.2 3B (2.0 GB file) and Phi-4 Mini (3.8B, 2.5 GB) are the smallest picks in this guide and give usable chat on 8 GB RAM. For even smaller files, see the [fastest local LLMs for low-end PCs](/local-llms/fastest-local-llms-low-end-pcs) guide. On an Intel i5 laptop with about 12 GB of RAM, It\'s FOSS (read on 23 December 2026) measured about 34–36 tok/s for Qwen 3 0.6B and about 18.6 tok/s for Gemma 3 1B, against about 6.9 tok/s for Phi 4 Mini; these are single-machine results, and the smaller models are faster but quality falls as described above.' },
             { q: 'Can I run a 13B model on CPU?', a: 'Yes, but it is slow. A 13B model at Q4_K_M is a file of roughly 8 GB and needs 12 GB or more of system RAM. The bandwidth ceiling is about 6 tok/s on dual-channel DDR4-3200 (51.2 ÷ 8) and about 11 tok/s on DDR5-5600, and real speed is lower. That suits batch processing rather than live chat.' },
-            { q: 'Does CPU inference use the GPU at all?', a: 'Not if you force it off. With `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (Vulkan GPUs) or llama.cpp `--n-gpu-layers 0`, inference runs on the CPU and system RAM only. Check the PROCESSOR column of `ollama ps` to confirm.' },
-            { q: 'Is CPU-only inference stable?', a: 'It avoids GPU-specific failure modes such as driver crashes and GPU out-of-memory errors. The main remaining risk is system RAM running out, which pushes the model into swap and slows generation sharply; you control that by model choice and context length.' },
+            { q: 'Does CPU inference use the GPU at all?', a: 'Not if you force it off. With `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (Vulkan GPUs) or llama.cpp `--n-gpu-layers 0`, inference runs on the CPU and system RAM only. Check the PROCESSOR column of `ollama ps` to confirm; it should read `100% CPU`.' },
+            { q: 'Is CPU-only inference stable?', a: 'It can avoid GPU-specific failure modes such as driver crashes and GPU out-of-memory errors. The main remaining risk is system RAM running out, which pushes the model into swap and slows generation sharply; you control that by model choice and context length.' },
             { q: 'Do I need to adjust settings for Apple Silicon CPUs?', a: 'Usually not. Ollama uses the Apple GPU through Metal by default and the chip\'s unified memory, so a Mac is not a CPU-only case. Memory bandwidth varies by chip, so the same rule applies: tokens per second ≈ memory bandwidth ÷ model file size.' },
             { q: 'How much VRAM does a 7B model need in CPU-only mode?', a: 'Zero dedicated VRAM. A 7B model at Q4_K_M (the Ollama deepseek-r1:7b file is 4.7 GB) needs roughly 6 GB of system RAM to run comfortably. This is the core advantage of CPU-only inference — no GPU or VRAM required.' },
             { q: 'Can I fine-tune an LLM on CPU?', a: 'Technically yes, but it is impractical: training is far slower on a CPU than on a GPU. Use CPU-only mode for inference and switch to a GPU for any fine-tuning or training workload.' },
             { q: 'Can I run multiple models simultaneously on CPU?', a: 'Technically possible if RAM allows, but not practical. Models loaded together compete for the same memory bandwidth, so each one generates more slowly. Run one model at a time for the best speed, and see `OLLAMA_NUM_PARALLEL` and `OLLAMA_KEEP_ALIVE` in the Ollama FAQ if you serve several requests.' },
-            { q: 'What are the security risks of CPU-only inference?', a: 'Running locally means prompts do not have to leave your machine, which removes the transmission risk of a cloud API. The remaining risks are those of any local software: keep the operating system patched and the machine physically secured, because sensitive data can still sit unencrypted on disk.' },
+            { q: 'What are the security risks of CPU-only inference?', a: 'Running locally means prompts do not have to leave your machine, which can remove the transmission step to a cloud API. The remaining risks are those of any local software: keep the operating system patched and the machine physically secured, because sensitive data can still sit unencrypted on disk.' },
             { q: 'Is there a speed difference between Ollama and llama.cpp for CPU inference?', a: 'PromptQuorum has not measured it. Ollama builds on llama.cpp, so both rely on the same kind of CPU optimizations, and any gap comes mainly from thread handling and default settings. Start with Ollama\'s defaults, and use llama.cpp if you need finer-grained flags such as `-t`. Compare the two on your own machine with `ollama run <model> --verbose`.' },
             { q: 'Is CPU-only inference practical on an old laptop with 8–10 GB of RAM?', a: 'Yes, with a small model. Llama 3.2 3B (2.0 GB) or Phi-4 Mini (2.5 GB) fit within 8–10 GB of RAM. On a single-channel DDR4-3200 laptop the ceiling is about 10 tok/s for Phi-4 Mini, so expect an estimated 5–10 tok/s: fine for a lightweight chatbot or batch work, slow for fast back-and-forth chat.' },
             { q: 'Can CPUs run LLMs?', a: 'Yes. Modern CPUs (for example Intel Core 10th gen or newer, AMD Ryzen 5000 or newer) can run 3–8B models at an estimated 8–30 tok/s on dual-channel RAM, depending on model size. That is typically 5–10× slower than a discrete GPU or more, but it requires no dedicated VRAM.' },
-            { q: 'What is the best CPU-only LLM?', a: 'Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–25 tok/s. For the smallest file, Llama 3.2 3B (2.0 GB, est. 18–30 tok/s). For quality on 16 GB RAM, Qwen3 8B (5.2 GB, est. 8–15 tok/s). Gemma 4 E2B has a 4.6 GB download, so it is not the speed pick.' },
+            { q: 'What is the best CPU-only LLM?', a: 'Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–32 tok/s. For the smallest file, Llama 3.2 3B (2.0 GB, est. 18–30 tok/s). For quality on 16 GB RAM, Qwen3 8B (5.2 GB, est. 8–15 tok/s). Gemma 4 E2B has a 4.6 GB download, so it is not the speed pick.' },
             { q: 'How much RAM do I need for CPU-only inference?', a: 'Use the rule: model file size + about 500 MB overhead, plus more for a long context. Phi-4 Mini (2.5 GB) needs about 3 GB, Llama 3.2 3B (2.0 GB) about 2.5–3 GB, Gemma 4 E2B (4.6 GB) about 5–6 GB, and Qwen3 8B (5.2 GB) about 6 GB.' },
-            { q: 'How do I enable CPU-only mode?', a: 'In Ollama, run `ollama run phi4-mini`; it uses the CPU when no supported GPU is found. To force CPU on a machine with a GPU, set `CUDA_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0`. In llama.cpp, use `--n-gpu-layers 0`. In LM Studio, set GPU offload to 0 layers. Confirm with `ollama ps`.' },
+            { q: 'How do I enable CPU-only mode?', a: 'In Ollama, run `ollama run phi4-mini`; it uses the CPU when no supported GPU is found. To force CPU on a machine with a GPU, set `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0`. In llama.cpp, use `--n-gpu-layers 0`. In LM Studio, set GPU offload to 0 layers. Confirm with `ollama ps`.' },
             { q: 'Is CPU inference practical for production?', a: 'Yes, if you do not need real-time latency. Batch processing, asynchronous APIs and offline workflows work on a CPU. A CPU serves one user at low speed, so for interactive chat with sub-1-second latency or many concurrent users, use a GPU.' },
             { q: 'Which CPU-only models handle long context best?', a: 'On Ollama, Gemma 4 E2B, Phi-4 Mini, Llama 3.2 3B and DeepSeek-R1 7B list a 128K context window and Qwen3 8B lists 40K. Ollama\'s default context is only 4096 tokens unless you set `OLLAMA_CONTEXT_LENGTH`. A long context is not free on a CPU: prompt processing scales with the number of tokens you load, and the KV cache grows, so a very long window can take minutes to fill before the first token appears. If you do not need the whole window, cap it with `OLLAMA_CONTEXT_LENGTH` and answers come back noticeably faster.' },
             { q: 'Can a CPU run a mixture-of-experts model such as Qwen3 30B-A3B or gpt-oss 20B?', a: 'Yes, if the whole file fits in RAM. Ollama lists qwen3:30b at 19 GB (a 30.5B-parameter MoE model with 3.3B activated per token, according to Qwen\'s model card) and gpt-oss:20b at 14 GB, which Ollama says can run on systems with as little as 16 GB of memory. Because each token reads only the active experts, the bandwidth ceiling can be higher than for a dense model of the same file size, but PromptQuorum has not measured these models on a CPU, so test with `ollama run <model> --verbose` before relying on them for live chat.' },
@@ -329,7 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed',
-        description: 'Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-25 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.',
+        description: 'Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-32 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.',
         url: 'https://www.promptquorum.com/local-llms/best-cpu-only-llm',
         datePublished: '2026-04-01',
         dateModified: '2026-12-23',
@@ -352,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Best All-Round CPU LLM (3.8B, 2.5 GB, est. 15–25 tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Best All-Round CPU LLM (3.8B, 2.5 GB, est. 15–32 tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — Smallest File Here (2.0 GB, est. 18–30 tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — 128K Context and Image Input (4.6 GB, est. 8–14 tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — Quality Option for 16 GB RAM (5.2 GB, est. 8–15 tok/s)' },
@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'How fast is CPU-only inference compared to a GPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'For Phi-4 Mini (2.5 GB file), the CPU ceiling is about 20 tok/s on dual-channel DDR4-3200 (51.2 GB/s) and about 36 tok/s on dual-channel DDR5-5600 (89.6 GB/s); PromptQuorum\'s estimate is 15–25 tok/s in practice. A discrete GPU has far more memory bandwidth (RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s), so it is typically 5–10× faster or more. These are estimates, not lab measurements.',
+              'text': 'For Phi-4 Mini (2.5 GB file), the CPU ceiling is about 20 tok/s on dual-channel DDR4-3200 (51.2 GB/s) and about 36 tok/s on dual-channel DDR5-5600 (89.6 GB/s); PromptQuorum\'s estimate is 15–32 tok/s in practice. A discrete GPU has far more memory bandwidth (RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s), so it is typically 5–10× faster or more. These are estimates, not lab measurements.',
             },
           },
           {
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Does CPU inference use the GPU at all?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Not if you force it off. With `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (Vulkan GPUs) or llama.cpp `--n-gpu-layers 0`, inference runs on the CPU and system RAM only. Check the PROCESSOR column of `ollama ps` to confirm.',
+              'text': 'Not if you force it off. With `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (Vulkan GPUs) or llama.cpp `--n-gpu-layers 0`, inference runs on the CPU and system RAM only. Check the PROCESSOR column of `ollama ps` to confirm; it should read `100% CPU`.',
             },
           },
           {
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Is CPU-only inference stable?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'It avoids GPU-specific failure modes such as driver crashes and GPU out-of-memory errors. The main remaining risk is system RAM running out, which pushes the model into swap and slows generation sharply; you control that by model choice and context length.',
+              'text': 'It can avoid GPU-specific failure modes such as driver crashes and GPU out-of-memory errors. The main remaining risk is system RAM running out, which pushes the model into swap and slows generation sharply; you control that by model choice and context length.',
             },
           },
           {
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'What are the security risks of CPU-only inference?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Running locally means prompts do not have to leave your machine, which removes the transmission risk of a cloud API. The remaining risks are those of any local software: keep the operating system patched and the machine physically secured, because sensitive data can still sit unencrypted on disk.',
+              'text': 'Running locally means prompts do not have to leave your machine, which can remove the transmission step to a cloud API. The remaining risks are those of any local software: keep the operating system patched and the machine physically secured, because sensitive data can still sit unencrypted on disk.',
             },
           },
           {
@@ -472,7 +472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'What is the best CPU-only LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–25 tok/s. For the smallest file, Llama 3.2 3B (2.0 GB, est. 18–30 tok/s). For quality on 16 GB RAM, Qwen3 8B (5.2 GB, est. 8–15 tok/s). Gemma 4 E2B has a 4.6 GB download, so it is not the speed pick.',
+              'text': 'Among the models compared here, Phi-4 Mini (3.8B, 2.5 GB file) is the best all-round pick at an estimated 15–32 tok/s. For the smallest file, Llama 3.2 3B (2.0 GB, est. 18–30 tok/s). For quality on 16 GB RAM, Qwen3 8B (5.2 GB, est. 8–15 tok/s). Gemma 4 E2B has a 4.6 GB download, so it is not the speed pick.',
             },
           },
           {
@@ -488,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'How do I enable CPU-only mode?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'In Ollama, run `ollama run phi4-mini`; it uses the CPU when no supported GPU is found. To force CPU on a machine with a GPU, set `CUDA_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0`. In llama.cpp, use `--n-gpu-layers 0`. In LM Studio, set GPU offload to 0 layers. Confirm with `ollama ps`.',
+              'text': 'In Ollama, run `ollama run phi4-mini`; it uses the CPU when no supported GPU is found. To force CPU on a machine with a GPU, set `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` or `OLLAMA_VULKAN=0`. In llama.cpp, use `--n-gpu-layers 0`. In LM Studio, set GPU offload to 0 layers. Confirm with `ollama ps`.',
             },
           },
           {
@@ -532,25 +532,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'Mejor LLM local solo CPU 2026: 5 modelos, sin GPU',
-      seoTitle: 'LLM solo CPU 2026: Phi-4 Mini est. 15–25 tok/s, sin GPU',
-      intro: 'La inferencia solo con CPU es práctica para modelos de 3–8B en un PC moderno con 8–32 GB de RAM. Entre los cinco modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) funciona a unos 15–25 tok/s estimados con RAM de doble canal, Llama 3.2 3B (2,0 GB) a unos 18–30 tok/s estimados y Qwen3 8B (5,2 GB) a unos 8–15 tok/s estimados. Son estimaciones de PromptQuorum derivadas del ancho de banda de memoria, no mediciones de laboratorio. Ejecútalos con Ollama, LM Studio o llama.cpp sin GPU.',
-      metaDescription: 'Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-25 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM.',
+      seoTitle: 'LLM solo CPU 2026: Phi-4 Mini est. 15–32 tok/s, sin GPU',
+      intro: 'La inferencia solo con CPU es práctica para modelos de 3–8B en un PC moderno con 8–32 GB de RAM. Entre los cinco modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) funciona a unos 15–32 tok/s estimados con RAM DDR4/DDR5 de doble canal, Llama 3.2 3B (2,0 GB) a unos 18–30 tok/s estimados y Qwen3 8B (5,2 GB) a unos 8–15 tok/s estimados. Son estimaciones de PromptQuorum derivadas del ancho de banda de memoria, no mediciones de laboratorio. Ejecútalos con Ollama, LM Studio o llama.cpp sin GPU.',
+      metaDescription: 'Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-32 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-es.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**La inferencia solo con CPU funciona con modelos de 3–8B en un PC moderno con 8–32 GB de RAM. Entre los modelos comparados, Phi-4 Mini (3,8B, 2,5 GB) es la opción general más equilibrada: unos 15–25 tok/s estimados con RAM de doble canal, según estimaciones de PromptQuorum, no mediciones.**',
+      leadAnswerBlock: '**La inferencia solo con CPU funciona con modelos de 3–8B en un PC moderno con 8–32 GB de RAM. Entre los modelos comparados, Phi-4 Mini (3,8B, 2,5 GB) es la opción general más equilibrada: unos 15–32 tok/s estimados con RAM de doble canal, según estimaciones de PromptQuorum, no mediciones.**',
       quickAnswerTop: {
         es: {
           question: '¿Puedo ejecutar un LLM sin GPU y qué modelos funcionan solo con CPU?',
-          answer: 'Sí. Entre los modelos comparados aquí, **Phi-4 Mini** (3,8B, archivo de 2,5 GB) es la mejor opción general solo CPU: unos 15–25 tok/s estimados con RAM de doble canal, suficiente para chat en tiempo real y ayuda con código con 8–16 GB. **Qwen3 8B** en Q4_K_M (5,2 GB) es la opción de calidad para 16 GB de RAM, con unos 8–15 tok/s estimados. Las velocidades son estimaciones de PromptQuorum derivadas del ancho de banda de memoria, no mediciones de laboratorio.',
+          answer: 'Sí. Entre los modelos comparados aquí, **Phi-4 Mini** (3,8B, archivo de 2,5 GB) es la mejor opción general solo CPU: unos 15–32 tok/s estimados con RAM DDR4/DDR5 de doble canal, suficiente para chat en tiempo real y ayuda con código con 8–16 GB. **Qwen3 8B** en Q4_K_M (5,2 GB) es la opción de calidad para 16 GB de RAM, con unos 8–15 tok/s estimados. Las velocidades son estimaciones de PromptQuorum derivadas del ancho de banda de memoria, no mediciones de laboratorio.',
           bullets: [
-            'Phi-4 Mini (3,8B, archivo de 2,5 GB) — mejor opción general, est. 15–25 tok/s con DDR4/DDR5 de doble canal',
+            'Phi-4 Mini (3,8B, archivo de 2,5 GB) — mejor opción general, est. 15–32 tok/s con DDR4/DDR5 de doble canal',
             'Llama 3.2 3B (archivo de 2,0 GB) — el archivo más pequeño de aquí, est. 18–30 tok/s con RAM de doble canal',
             'Gemma 4 E2B (descarga de 4,6 GB) — contexto de 128K y entrada de imagen, pero un archivo mayor que Phi-4 Mini, por eso est. 8–14 tok/s',
             'Qwen3 8B (archivo de 5,2 GB) — opción de calidad para 16 GB de RAM, est. 8–15 tok/s',
-            'Fuerza el modo solo CPU con `CUDA_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` o `--n-gpu-layers 0` en llama.cpp',
+            'Fuerza el modo solo CPU con `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` o `--n-gpu-layers 0` en llama.cpp',
           ],
           updatedDate: '2026-10-23',
         },
@@ -577,15 +577,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini (3,8B, archivo de 2,5 GB) funciona a unos 15–25 tok/s estimados en un PC solo CPU de doble canal, lo que la convierte en la mejor opción general solo CPU entre los cinco modelos comparados aquí en 2026.' },
+            { type: 'one-sentence', text: 'Phi-4 Mini (3,8B, archivo de 2,5 GB) funciona a unos 15–32 tok/s estimados en un PC solo CPU de doble canal, lo que la convierte en la mejor opción general solo CPU entre los cinco modelos comparados aquí en 2026.' },
             { type: 'plain-terms', text: 'Los LLM solo CPU son modelos de IA que se ejecutan por completo en el procesador y la RAM normal de tu equipo, sin tarjeta gráfica. Sirven para PC antiguos, laptops sin GPU y dispositivos tipo Raspberry Pi. La velocidad depende sobre todo de lo rápido que tu RAM pueda alimentar al modelo, así que un archivo de modelo más pequeño genera más rápido.' },
           ],
           items: [
             'La inferencia solo con CPU funciona con modelos de 3–8B en un PC moderno con 8–32 GB de RAM.',
-            'Mejores modelos CPU aquí: Phi-4 Mini (3,8B, archivo de 2,5 GB, est. 15–25 tok/s), Llama 3.2 3B (2,0 GB, est. 18–30 tok/s), Qwen3 8B (5,2 GB, est. 8–15 tok/s). Todas las velocidades son estimaciones de PromptQuorum para RAM DDR4-3200 a DDR5-5600 de doble canal, no mediciones de laboratorio.',
+            'Mejores modelos CPU aquí: Phi-4 Mini (3,8B, archivo de 2,5 GB, est. 15–32 tok/s), Llama 3.2 3B (2,0 GB, est. 18–30 tok/s), Qwen3 8B (5,2 GB, est. 8–15 tok/s). Todas las velocidades son estimaciones de PromptQuorum para RAM DDR4-3200 a DDR5-5600 de doble canal, no mediciones de laboratorio.',
             'Regla de velocidad: los tokens por segundo pueden ser como máximo el ancho de banda de memoria ÷ el tamaño del archivo del modelo. DDR4-3200 de doble canal son 51,2 GB/s, DDR5-5600 de doble canal son 89,6 GB/s, y la RAM de canal simple reduce el resultado a la mitad.',
             'Una GPU dedicada tiene 7–20× el ancho de banda de memoria de DDR4-3200 de doble canal (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), por eso suele ser 5–10× más rápida o más, pero la inferencia en CPU no necesita VRAM, solo RAM del sistema.',
-            'Fuerza el modo solo CPU con `CUDA_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0` en Ollama, o con `--n-gpu-layers 0` en llama.cpp.',
+            'Fuerza el modo solo CPU con `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0` en Ollama, o con `--n-gpu-layers 0` en llama.cpp.',
             'La inferencia en CPU sirve para trabajo sin conexión, procesos por lotes, prototipos y dispositivos edge; es demasiado lenta para el fine-tuning.',
           ],
         },
@@ -605,9 +605,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: '¿Cuáles son los mejores LLM solo CPU en 2026?',
-          content: '**Entre los cinco modelos comparados aquí, Phi-4 Mini (3,8B, Q4_K_M) es la mejor opción general solo CPU en 2026: unos 15–25 tok/s estimados con RAM de doble canal a partir de un archivo de 2,5 GB.** La tabla lista los cinco modelos por tamaño de archivo, RAM necesaria y velocidad estimada. Las velocidades son estimaciones propias de PromptQuorum, derivadas del techo de ancho de banda de memoria (DDR4-3200 de doble canal = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, divididos entre el tamaño del archivo de Ollama), para un PC de escritorio de 16 GB con doble canal; no son mediciones de laboratorio. La RAM de canal simple reduce el resultado a la mitad. Gemma 4 E2B es la estimación menos segura porque parte de su archivo son tablas de embeddings, y los 4,6 GB corresponden a la etiqueta `gemma4:e2b-it-q4_K_M`, mientras que Ollama lista la etiqueta simple `gemma4:e2b` con 4,6–7,5 GB (leído el 23 de diciembre de 2026), así que confirma el tamaño que realmente descargas. DeepSeek-R1 7B y Qwen3 8B pueden mostrar una cadena de razonamiento antes de la respuesta, y cada uno de esos tokens cuesta tiempo de CPU. Comprueba tu propia velocidad con `ollama run <model> --verbose`.',
+          content: '**Entre los cinco modelos comparados aquí, Phi-4 Mini (3,8B, Q4_K_M) es la mejor opción general solo CPU en 2026: unos 15–32 tok/s estimados con RAM DDR4/DDR5 de doble canal a partir de un archivo de 2,5 GB.** La tabla lista los cinco modelos por tamaño de archivo, RAM necesaria y velocidad estimada. Las velocidades son estimaciones propias de PromptQuorum, derivadas del techo de ancho de banda de memoria (DDR4-3200 de doble canal = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, divididos entre el tamaño del archivo de Ollama), para un PC de escritorio de 16 GB con doble canal; no son mediciones de laboratorio. La RAM de canal simple reduce el resultado a la mitad. Gemma 4 E2B es la estimación menos segura porque parte de su archivo son tablas de embeddings, y los 4,6 GB corresponden a la etiqueta `gemma4:e2b-it-q4_K_M`, mientras que Ollama lista la etiqueta simple `gemma4:e2b` con 4,6–7,5 GB (leído el 23 de diciembre de 2026), así que confirma el tamaño que realmente descargas. DeepSeek-R1 7B y Qwen3 8B pueden mostrar una cadena de razonamiento antes de la respuesta, y cada uno de esos tokens cuesta tiempo de CPU. Comprueba tu propia velocidad con `ollama run <model> --verbose`.',
           rows: [
-            { 'Modelo': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Parámetros': '3,8B', 'Archivo (Ollama)': '2,5 GB', 'RAM mín.': '3 GB', 'tok/s est.': '15–25', 'Mejor para': 'Chat general, ayuda con código' },
+            { 'Modelo': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Parámetros': '3,8B', 'Archivo (Ollama)': '2,5 GB', 'RAM mín.': '3 GB', 'tok/s est.': '15–32', 'Mejor para': 'Chat general, ayuda con código' },
             { 'Modelo': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'Parámetros': '3B', 'Archivo (Ollama)': '2,0 GB', 'RAM mín.': '2,5–3 GB', 'tok/s est.': '18–30', 'Mejor para': 'Archivo más pequeño, equilibrado' },
             { 'Modelo': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'Parámetros': '2,3B ef. / 5,1B total', 'Archivo (Ollama)': '4,6 GB', 'RAM mín.': '5–6 GB', 'tok/s est.': '8–14', 'Mejor para': 'Contexto de 128K, entrada de imagen' },
             { 'Modelo': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'Parámetros': '8B', 'Archivo (Ollama)': '5,2 GB', 'RAM mín.': '6 GB', 'tok/s est.': '8–15', 'Mejor para': 'Más calidad, 16 GB de RAM' },
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: '¿Cómo activas la inferencia solo con CPU?',
-          content: '**Ollama (lo más sencillo):** ejecuta `ollama run phi4-mini`. Ollama usa la CPU cuando no encuentra ninguna GPU compatible. Para forzar la CPU en un equipo que sí tiene GPU, configura `CUDA_VISIBLE_DEVICES=-1` (NVIDIA) o `OLLAMA_VULKAN=0` (GPU Vulkan, incluidas algunas GPU integradas) antes de iniciar Ollama y luego revisa la columna PROCESSOR de `ollama ps`. **LM Studio:** pon el control deslizante de descarga a GPU (GPU offload) en 0 capas al cargar el modelo. **llama.cpp:** usa `--n-gpu-layers 0` para desactivar la descarga a la GPU.',
+          content: '**Ollama (lo más sencillo):** ejecuta `ollama run phi4-mini`. Ollama usa la CPU cuando no encuentra ninguna GPU compatible. Para forzar la CPU en un equipo que sí tiene GPU, configura `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm) o `OLLAMA_VULKAN=0` (GPU Vulkan, incluidas algunas GPU integradas) antes de iniciar Ollama y luego revisa la columna PROCESSOR de `ollama ps`. **LM Studio:** pon el control deslizante de descarga a GPU (GPU offload) en 0 capas al cargar el modelo. **llama.cpp:** usa `--n-gpu-layers 0` para desactivar la descarga a la GPU.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -698,22 +698,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'Preguntas frecuentes sobre los LLM solo CPU',
           faqs: [
-            { q: '¿Qué tan rápida es la inferencia solo CPU comparada con una GPU?', a: 'Con Phi-4 Mini (archivo de 2,5 GB), el techo de la CPU es de unos 20 tok/s con DDR4-3200 de doble canal (51,2 GB/s) y de unos 36 tok/s con DDR5-5600 de doble canal (89,6 GB/s); la estimación de PromptQuorum es de 15–25 tok/s en la práctica. Una GPU dedicada tiene mucho más ancho de banda de memoria (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), por lo que suele ser 5–10× más rápida o más. Son estimaciones, no mediciones de laboratorio.' },
+            { q: '¿Qué tan rápida es la inferencia solo CPU comparada con una GPU?', a: 'Con Phi-4 Mini (archivo de 2,5 GB), el techo de la CPU es de unos 20 tok/s con DDR4-3200 de doble canal (51,2 GB/s) y de unos 36 tok/s con DDR5-5600 de doble canal (89,6 GB/s); la estimación de PromptQuorum es de 15–32 tok/s en la práctica. Una GPU dedicada tiene mucho más ancho de banda de memoria (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), por lo que suele ser 5–10× más rápida o más. Son estimaciones, no mediciones de laboratorio.' },
             { q: '¿Cuál es el modelo más pequeño que aún produce salidas coherentes en CPU?', a: 'La calidad cae rápido por debajo de unos 2B de parámetros. Llama 3.2 3B (archivo de 2,0 GB) y Phi-4 Mini (3,8B, 2,5 GB) son las opciones más pequeñas de esta guía y ofrecen un chat usable con 8 GB de RAM. Para archivos aún más pequeños, consulta la guía de [LLM locales más rápidos para PC de gama baja](/es/local-llms/fastest-local-llms-low-end-pcs). En una laptop Intel i5 con unos 12 GB de RAM, It\'s FOSS (leído el 23 de diciembre de 2026) midió unos 34–36 tok/s con Qwen 3 0.6B y unos 18,6 tok/s con Gemma 3 1B, frente a unos 6,9 tok/s con Phi 4 Mini; son resultados de una sola máquina, y los modelos más pequeños son más rápidos, pero la calidad cae como se describe arriba.' },
             { q: '¿Puedo ejecutar un modelo de 13B en CPU?', a: 'Sí, pero es lento. Un modelo de 13B en Q4_K_M es un archivo de unos 8 GB y necesita 12 GB o más de RAM del sistema. El techo de ancho de banda es de unos 6 tok/s con DDR4-3200 de doble canal (51,2 ÷ 8) y de unos 11 tok/s con DDR5-5600, y la velocidad real es menor. Sirve para procesamiento por lotes, no para chat en vivo.' },
-            { q: '¿La inferencia en CPU usa la GPU en algún momento?', a: 'No, si la desactivas. Con `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (GPU Vulkan) o `--n-gpu-layers 0` en llama.cpp, la inferencia se ejecuta solo en la CPU y la RAM del sistema. Revisa la columna PROCESSOR de `ollama ps` para confirmarlo.' },
-            { q: '¿Es estable la inferencia solo CPU?', a: 'Evita los fallos propios de la GPU, como cierres por el controlador y errores de memoria de la GPU. El principal riesgo que queda es que se agote la RAM del sistema, lo que manda el modelo a swap y ralentiza mucho la generación; lo controlas con la elección del modelo y la longitud del contexto.' },
+            { q: '¿La inferencia en CPU usa la GPU en algún momento?', a: 'No, si la desactivas. Con `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (GPU Vulkan) o `--n-gpu-layers 0` en llama.cpp, la inferencia se ejecuta solo en la CPU y la RAM del sistema. Revisa la columna PROCESSOR de `ollama ps` para confirmarlo; debería indicar `100% CPU`.' },
+            { q: '¿Es estable la inferencia solo CPU?', a: 'Puede evitar los fallos propios de la GPU, como cierres por el controlador y errores de memoria de la GPU. El principal riesgo que queda es que se agote la RAM del sistema, lo que manda el modelo a swap y ralentiza mucho la generación; lo controlas con la elección del modelo y la longitud del contexto.' },
             { q: '¿Necesito ajustar configuraciones para las CPU Apple Silicon?', a: 'Normalmente no. Ollama usa la GPU de Apple mediante Metal por defecto y la memoria unificada del chip, así que un Mac no es un caso solo CPU. El ancho de banda de memoria varía según el chip, por lo que se aplica la misma regla: tokens por segundo ≈ ancho de banda de memoria ÷ tamaño del archivo del modelo.' },
             { q: '¿Cuánta VRAM necesita un modelo de 7B en modo solo CPU?', a: 'Cero VRAM dedicada. Un modelo de 7B en Q4_K_M (el archivo deepseek-r1:7b de Ollama es de 4,7 GB) necesita unos 6 GB de RAM del sistema para funcionar con comodidad. Esta es la ventaja principal de la inferencia solo CPU: no hace falta GPU ni VRAM.' },
             { q: '¿Puedo hacer fine-tuning de un LLM en CPU?', a: 'Técnicamente sí, pero no es práctico: el entrenamiento es mucho más lento en una CPU que en una GPU. Usa el modo solo CPU para la inferencia y cambia a una GPU para cualquier tarea de fine-tuning o entrenamiento.' },
             { q: '¿Puedo ejecutar varios modelos a la vez en CPU?', a: 'Es técnicamente posible si la RAM lo permite, pero no es práctico. Los modelos cargados a la vez compiten por el mismo ancho de banda de memoria, así que cada uno genera más despacio. Ejecuta un modelo a la vez para obtener la mejor velocidad y consulta `OLLAMA_NUM_PARALLEL` y `OLLAMA_KEEP_ALIVE` en las FAQ de Ollama si atiendes varias solicitudes.' },
-            { q: '¿Cuáles son los riesgos de seguridad de la inferencia solo CPU?', a: 'Ejecutar en local significa que los prompts no tienen por qué salir de tu equipo, lo que elimina el riesgo de transmisión de una API en la nube. Los riesgos restantes son los de cualquier software local: mantén el sistema operativo actualizado y el equipo protegido físicamente, porque los datos sensibles pueden seguir sin cifrar en el disco.' },
+            { q: '¿Cuáles son los riesgos de seguridad de la inferencia solo CPU?', a: 'Ejecutar en local significa que los prompts no tienen por qué salir de tu equipo, lo que puede eliminar el paso de transmisión a una API en la nube. Los riesgos restantes son los de cualquier software local: mantén el sistema operativo actualizado y el equipo protegido físicamente, porque los datos sensibles pueden seguir sin cifrar en el disco.' },
             { q: '¿Hay diferencia de velocidad entre Ollama y llama.cpp en inferencia con CPU?', a: 'PromptQuorum no lo ha medido. Ollama se basa en llama.cpp, así que ambos dependen del mismo tipo de optimizaciones de CPU, y cualquier diferencia viene sobre todo de la gestión de hilos y de los ajustes predeterminados. Empieza con los valores predeterminados de Ollama y usa llama.cpp si necesitas opciones más detalladas como `-t`. Compara ambos en tu propio equipo con `ollama run <model> --verbose`.' },
             { q: '¿Es práctica la inferencia solo CPU en una laptop antigua con 8–10 GB de RAM?', a: 'Sí, con un modelo pequeño. Llama 3.2 3B (2,0 GB) o Phi-4 Mini (2,5 GB) caben en 8–10 GB de RAM. En una laptop con DDR4-3200 de canal simple, el techo es de unos 10 tok/s para Phi-4 Mini, así que espera unos 5–10 tok/s estimados: bien para un chatbot ligero o trabajo por lotes, lento para un chat de ida y vuelta rápido.' },
             { q: '¿Pueden las CPU ejecutar LLM?', a: 'Sí. Las CPU modernas (por ejemplo Intel Core de 10.ª gen o posterior, AMD Ryzen 5000 o posterior) pueden ejecutar modelos de 3–8B a unos 8–30 tok/s estimados con RAM de doble canal, según el tamaño del modelo. Eso suele ser 5–10× más lento que una GPU dedicada, o más, pero no requiere VRAM dedicada.' },
-            { q: '¿Cuál es el mejor LLM solo CPU?', a: 'Entre los modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) es la mejor opción general, con unos 15–25 tok/s estimados. Para el archivo más pequeño, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para calidad con 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B tiene una descarga de 4,6 GB, así que no es la opción de velocidad.' },
+            { q: '¿Cuál es el mejor LLM solo CPU?', a: 'Entre los modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) es la mejor opción general, con unos 15–32 tok/s estimados. Para el archivo más pequeño, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para calidad con 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B tiene una descarga de 4,6 GB, así que no es la opción de velocidad.' },
             { q: '¿Cuánta RAM necesito para la inferencia solo CPU?', a: 'Usa la regla: tamaño del archivo del modelo + unos 500 MB de sobrecarga, y más si el contexto es largo. Phi-4 Mini (2,5 GB) necesita unos 3 GB, Llama 3.2 3B (2,0 GB) unos 2,5–3 GB, Gemma 4 E2B (4,6 GB) unos 5–6 GB y Qwen3 8B (5,2 GB) unos 6 GB.' },
-            { q: '¿Cómo activo el modo solo CPU?', a: 'En Ollama, ejecuta `ollama run phi4-mini`; usa la CPU cuando no encuentra una GPU compatible. Para forzar la CPU en un equipo con GPU, configura `CUDA_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0`. En llama.cpp, usa `--n-gpu-layers 0`. En LM Studio, pon la descarga a GPU en 0 capas. Confírmalo con `ollama ps`.' },
+            { q: '¿Cómo activo el modo solo CPU?', a: 'En Ollama, ejecuta `ollama run phi4-mini`; usa la CPU cuando no encuentra una GPU compatible. Para forzar la CPU en un equipo con GPU, configura `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0`. En llama.cpp, usa `--n-gpu-layers 0`. En LM Studio, pon la descarga a GPU en 0 capas. Confírmalo con `ollama ps`.' },
             { q: '¿Es práctica la inferencia en CPU para producción?', a: 'Sí, si no necesitas latencia en tiempo real. El procesamiento por lotes, las API asíncronas y los flujos de trabajo sin conexión funcionan en una CPU. Una CPU atiende a un usuario a baja velocidad, así que para chat interactivo con latencia inferior a 1 segundo o con muchos usuarios simultáneos, usa una GPU.' },
             { q: '¿Qué modelos solo CPU manejan mejor el contexto largo?', a: 'En Ollama, Gemma 4 E2B, Phi-4 Mini, Llama 3.2 3B y DeepSeek-R1 7B indican una ventana de contexto de 128K y Qwen3 8B indica 40K. El contexto predeterminado de Ollama es de solo 4096 tokens salvo que configures `OLLAMA_CONTEXT_LENGTH`. Un contexto largo no sale gratis en una CPU: el procesamiento del prompt crece con el número de tokens que cargas y la caché KV aumenta, así que una ventana muy larga puede tardar minutos en llenarse antes de que aparezca el primer token. Si no necesitas toda la ventana, límitala con `OLLAMA_CONTEXT_LENGTH` y las respuestas llegarán notablemente más rápido.' },
             { q: '¿Puede una CPU ejecutar un modelo de mezcla de expertos como Qwen3 30B-A3B o gpt-oss 20B?', a: 'Sí, si el archivo completo cabe en la RAM. Ollama lista qwen3:30b con 19 GB (un modelo MoE de 30,5B parámetros con 3,3B activados por token, según la ficha del modelo de Qwen) y gpt-oss:20b con 14 GB, que según Ollama puede funcionar en sistemas con tan solo 16 GB de memoria. Como cada token lee solo los expertos activos, el techo de ancho de banda puede ser más alto que el de un modelo denso del mismo tamaño de archivo; PromptQuorum no ha medido estos modelos en CPU, así que prueba con `ollama run <model> --verbose` antes de contar con ellos para un chat en vivo.' },
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/es/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Mejor LLM CPU general (3,8B, 2,5 GB, est. 15–25 tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Mejor LLM CPU general (3,8B, 2,5 GB, est. 15–32 tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — El archivo más pequeño de aquí (2,0 GB, est. 18–30 tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — Contexto de 128K y entrada de imagen (4,6 GB, est. 8–14 tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — Opción de calidad para 16 GB de RAM (5,2 GB, est. 8–15 tok/s)' },
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Qué tan rápida es la inferencia solo CPU comparada con una GPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Con Phi-4 Mini (archivo de 2,5 GB), el techo de la CPU es de unos 20 tok/s con DDR4-3200 de doble canal (51,2 GB/s) y de unos 36 tok/s con DDR5-5600 de doble canal (89,6 GB/s); la estimación de PromptQuorum es de 15–25 tok/s en la práctica. Una GPU dedicada tiene mucho más ancho de banda de memoria (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), por lo que suele ser 5–10× más rápida o más. Son estimaciones, no mediciones de laboratorio.',
+              'text': 'Con Phi-4 Mini (archivo de 2,5 GB), el techo de la CPU es de unos 20 tok/s con DDR4-3200 de doble canal (51,2 GB/s) y de unos 36 tok/s con DDR5-5600 de doble canal (89,6 GB/s); la estimación de PromptQuorum es de 15–32 tok/s en la práctica. Una GPU dedicada tiene mucho más ancho de banda de memoria (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), por lo que suele ser 5–10× más rápida o más. Son estimaciones, no mediciones de laboratorio.',
             },
           },
           {
@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿La inferencia en CPU usa la GPU en algún momento?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No, si la desactivas. Con `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (GPU Vulkan) o `--n-gpu-layers 0` en llama.cpp, la inferencia se ejecuta solo en la CPU y la RAM del sistema. Revisa la columna PROCESSOR de `ollama ps` para confirmarlo.',
+              'text': 'No, si la desactivas. Con `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (GPU Vulkan) o `--n-gpu-layers 0` en llama.cpp, la inferencia se ejecuta solo en la CPU y la RAM del sistema. Revisa la columna PROCESSOR de `ollama ps` para confirmarlo; debería indicar `100% CPU`.',
             },
           },
           {
@@ -849,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Es estable la inferencia solo CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Evita los fallos propios de la GPU, como cierres por el controlador y errores de memoria de la GPU. El principal riesgo que queda es que se agote la RAM del sistema, lo que manda el modelo a swap y ralentiza mucho la generación; lo controlas con la elección del modelo y la longitud del contexto.',
+              'text': 'Puede evitar los fallos propios de la GPU, como cierres por el controlador y errores de memoria de la GPU. El principal riesgo que queda es que se agote la RAM del sistema, lo que manda el modelo a swap y ralentiza mucho la generación; lo controlas con la elección del modelo y la longitud del contexto.',
             },
           },
           {
@@ -889,7 +889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cuáles son los riesgos de seguridad de la inferencia solo CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ejecutar en local significa que los prompts no tienen por qué salir de tu equipo, lo que elimina el riesgo de transmisión de una API en la nube. Los riesgos restantes son los de cualquier software local: mantén el sistema operativo actualizado y el equipo protegido físicamente, porque los datos sensibles pueden seguir sin cifrar en el disco.',
+              'text': 'Ejecutar en local significa que los prompts no tienen por qué salir de tu equipo, lo que puede eliminar el paso de transmisión a una API en la nube. Los riesgos restantes son los de cualquier software local: mantén el sistema operativo actualizado y el equipo protegido físicamente, porque los datos sensibles pueden seguir sin cifrar en el disco.',
             },
           },
           {
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cuál es el mejor LLM solo CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Entre los modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) es la mejor opción general, con unos 15–25 tok/s estimados. Para el archivo más pequeño, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para calidad con 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B tiene una descarga de 4,6 GB, así que no es la opción de velocidad.',
+              'text': 'Entre los modelos comparados aquí, Phi-4 Mini (3,8B, archivo de 2,5 GB) es la mejor opción general, con unos 15–32 tok/s estimados. Para el archivo más pequeño, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para calidad con 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B tiene una descarga de 4,6 GB, así que no es la opción de velocidad.',
             },
           },
           {
@@ -937,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cómo activo el modo solo CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'En Ollama, ejecuta `ollama run phi4-mini`; usa la CPU cuando no encuentra una GPU compatible. Para forzar la CPU en un equipo con GPU, configura `CUDA_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0`. En llama.cpp, usa `--n-gpu-layers 0`. En LM Studio, pon la descarga a GPU en 0 capas. Confírmalo con `ollama ps`.',
+              'text': 'En Ollama, ejecuta `ollama run phi4-mini`; usa la CPU cuando no encuentra una GPU compatible. Para forzar la CPU en un equipo con GPU, configura `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` o `OLLAMA_VULKAN=0`. En llama.cpp, usa `--n-gpu-layers 0`. En LM Studio, pon la descarga a GPU en 0 capas. Confírmalo con `ollama ps`.',
             },
           },
           {
@@ -981,25 +981,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'أفضل LLM محلي على CPU فقط 2026: 5 نماذج بلا GPU',
-      seoTitle: 'LLM على CPU فقط 2026: Phi-4 Mini بتقدير 15–25 tok/s',
-      intro: 'الاستدلال على CPU فقط عملي لنماذج 3–8B على حاسوب حديث بذاكرة RAM سعتها 8–32 GB. من بين النماذج الخمسة المقارَنة هنا، يعمل Phi-4 Mini (3.8B، ملف 2.5 GB) بسرعة مقدّرة 15–25 tok/s على ذاكرة ثنائية القناة، وLlama 3.2 3B (2.0 GB) بسرعة مقدّرة 18–30 tok/s، وQwen3 8B (5.2 GB) بسرعة مقدّرة 8–15 tok/s. هذه تقديرات من PromptQuorum مشتقة من عرض النطاق الترددي للذاكرة، وليست قياسات مخبرية. شغّلها عبر Ollama أو LM Studio أو llama.cpp بلا GPU.',
-      metaDescription: 'أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-25 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM.',
+      seoTitle: 'LLM على CPU فقط 2026: Phi-4 Mini بتقدير 15–32 tok/s',
+      intro: 'الاستدلال على CPU فقط عملي لنماذج 3–8B على حاسوب حديث بذاكرة RAM سعتها 8–32 GB. من بين النماذج الخمسة المقارَنة هنا، يعمل Phi-4 Mini (3.8B، ملف 2.5 GB) بسرعة مقدّرة 15–32 tok/s على ذاكرة DDR4/DDR5 ثنائية القناة، وLlama 3.2 3B (2.0 GB) بسرعة مقدّرة 18–30 tok/s، وQwen3 8B (5.2 GB) بسرعة مقدّرة 8–15 tok/s. هذه تقديرات من PromptQuorum مشتقة من عرض النطاق الترددي للذاكرة، وليست قياسات مخبرية. شغّلها عبر Ollama أو LM Studio أو llama.cpp بلا GPU.',
+      metaDescription: 'أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-32 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-ar.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**يعمل الاستدلال على CPU فقط مع نماذج 3–8B على جهاز حديث بذاكرة 8–32 GB. من بين النماذج المقارنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة تقديرية 15–25 tok/s مع ذاكرة ثنائية القناة (تقدير من PromptQuorum وليس قياساً مخبرياً).**',
+      leadAnswerBlock: '**يعمل الاستدلال على CPU فقط مع نماذج 3–8B على جهاز حديث بذاكرة 8–32 GB. من بين النماذج المقارنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة تقديرية 15–32 tok/s مع ذاكرة DDR4/DDR5 ثنائية القناة (تقدير من PromptQuorum وليس قياساً مخبرياً).**',
       quickAnswerTop: {
         ar: {
           question: 'هل يمكنني تشغيل LLM بدون GPU وما النماذج التي تعمل على CPU فقط؟',
-          answer: 'نعم. من بين النماذج المقارَنة هنا، يُعد **Phi-4 Mini** (3.8B، ملف 2.5 GB) الخيار العام الأفضل على CPU فقط: سرعة مقدّرة 15–25 tok/s على ذاكرة ثنائية القناة، وهي كافية للدردشة الفورية والمساعدة في البرمجة مع 8–16 GB. أما **Qwen3 8B** بصيغة Q4_K_M (5.2 GB) فهو خيار الجودة لذاكرة 16 GB بسرعة مقدّرة 8–15 tok/s. السرعات تقديرات من PromptQuorum مشتقة من عرض النطاق الترددي للذاكرة، وليست قياسات مخبرية.',
+          answer: 'نعم. من بين النماذج المقارَنة هنا، يُعد **Phi-4 Mini** (3.8B، ملف 2.5 GB) الخيار العام الأفضل على CPU فقط: سرعة مقدّرة 15–32 tok/s على ذاكرة DDR4/DDR5 ثنائية القناة، وهي كافية للدردشة الفورية والمساعدة في البرمجة مع 8–16 GB. أما **Qwen3 8B** بصيغة Q4_K_M (5.2 GB) فهو خيار الجودة لذاكرة 16 GB بسرعة مقدّرة 8–15 tok/s. السرعات تقديرات من PromptQuorum مشتقة من عرض النطاق الترددي للذاكرة، وليست قياسات مخبرية.',
           bullets: [
-            'Phi-4 Mini (3.8B، ملف 2.5 GB) — الخيار العام الأفضل، سرعة مقدّرة 15–25 tok/s على DDR4/DDR5 ثنائية القناة',
+            'Phi-4 Mini (3.8B، ملف 2.5 GB) — الخيار العام الأفضل، سرعة مقدّرة 15–32 tok/s على DDR4/DDR5 ثنائية القناة',
             'Llama 3.2 3B (ملف 2.0 GB) — أصغر ملف هنا، سرعة مقدّرة 18–30 tok/s على ذاكرة ثنائية القناة',
             'Gemma 4 E2B (تنزيل 4.6 GB) — سياق 128K ودعم إدخال الصور، لكن ملفه أكبر من Phi-4 Mini، لذا السرعة المقدّرة 8–14 tok/s',
             'Qwen3 8B (ملف 5.2 GB) — خيار الجودة لذاكرة 16 GB، سرعة مقدّرة 8–15 tok/s',
-            'فرض وضع CPU فقط عبر `CUDA_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0` أو `--n-gpu-layers 0` في llama.cpp',
+            'فرض وضع CPU فقط عبر `CUDA_VISIBLE_DEVICES=-1`، `ROCR_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0` أو `--n-gpu-layers 0` في llama.cpp',
           ],
           updatedDate: '2026-10-23',
         },
@@ -1026,15 +1026,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'يعمل Phi-4 Mini (3.8B، ملف 2.5 GB) بسرعة مقدّرة 15–25 tok/s على حاسوب بذاكرة ثنائية القناة وبلا GPU، وهذا يجعله الخيار العام الأفضل على CPU فقط بين النماذج الخمسة المقارَنة هنا في 2026.' },
+            { type: 'one-sentence', text: 'يعمل Phi-4 Mini (3.8B، ملف 2.5 GB) بسرعة مقدّرة 15–32 tok/s على حاسوب بذاكرة ثنائية القناة وبلا GPU، وهذا يجعله الخيار العام الأفضل على CPU فقط بين النماذج الخمسة المقارَنة هنا في 2026.' },
             { type: 'plain-terms', text: 'نماذج LLM على CPU فقط هي نماذج ذكاء اصطناعي تعمل بالكامل على معالج حاسوبك وذاكرة RAM العادية، دون حاجة إلى بطاقة رسومات. تناسب الحواسيب القديمة والمحمولة التي لا تملك GPU وأجهزة بمستوى Raspberry Pi. تعتمد السرعة في الغالب على مدى سرعة تغذية الذاكرة للنموذج، لذا يولّد ملف النموذج الأصغر النص أسرع.' },
           ],
           items: [
             'يعمل الاستدلال على CPU فقط مع نماذج 3–8B على حاسوب حديث بذاكرة RAM سعتها 8–32 GB.',
-            'أفضل نماذج CPU هنا: Phi-4 Mini (3.8B، ملف 2.5 GB، سرعة مقدّرة 15–25 tok/s)، وLlama 3.2 3B (2.0 GB، سرعة مقدّرة 18–30 tok/s)، وQwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). كل السرعات تقديرات من PromptQuorum لذاكرة DDR4-3200 إلى DDR5-5600 ثنائية القناة، وليست قياسات مخبرية.',
+            'أفضل نماذج CPU هنا: Phi-4 Mini (3.8B، ملف 2.5 GB، سرعة مقدّرة 15–32 tok/s)، وLlama 3.2 3B (2.0 GB، سرعة مقدّرة 18–30 tok/s)، وQwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). كل السرعات تقديرات من PromptQuorum لذاكرة DDR4-3200 إلى DDR5-5600 ثنائية القناة، وليست قياسات مخبرية.',
             'قاعدة السرعة: لا يمكن أن يتجاوز عدد الرموز في الثانية عرض النطاق الترددي للذاكرة ÷ حجم ملف النموذج. تبلغ DDR4-3200 ثنائية القناة 51.2 GB/s، وDDR5-5600 ثنائية القناة 89.6 GB/s، وتُنصّف الذاكرة أحادية القناة النتيجة.',
             'يملك GPU المنفصل عرض نطاق ترددي أكبر بمقدار 7–20× من DDR4-3200 ثنائية القناة (RTX 3060: 360 GB/s، وRTX 4090: 1,008 GB/s)، فهو عادةً أسرع بمقدار 5–10× أو أكثر، لكن الاستدلال على CPU لا يحتاج إلى VRAM، بل إلى ذاكرة النظام فقط.',
-            'افرض وضع CPU فقط عبر `CUDA_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0` في Ollama، أو عبر `--n-gpu-layers 0` في llama.cpp.',
+            'افرض وضع CPU فقط عبر `CUDA_VISIBLE_DEVICES=-1`، `ROCR_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0` في Ollama، أو عبر `--n-gpu-layers 0` في llama.cpp.',
             'يناسب الاستدلال على CPU العمل دون اتصال والمهام الدفعية والنماذج الأولية والأجهزة الطرفية، لكنه بطيء جدًا للضبط الدقيق (fine-tuning).',
           ],
         },
@@ -1054,9 +1054,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: 'ما أفضل نماذج LLM على CPU فقط في 2026؟',
-          content: '**من بين النماذج الخمسة المقارَنة هنا، يُعد Phi-4 Mini (3.8B، Q4_K_M) الخيار العام الأفضل على CPU فقط في 2026: سرعة مقدّرة 15–25 tok/s على ذاكرة ثنائية القناة من ملف حجمه 2.5 GB.** يعرض الجدول النماذج الخمسة بحسب حجم الملف والحاجة إلى RAM والسرعة المقدّرة. السرعات تقديرات خاصة بـ PromptQuorum مشتقة من الحد الأقصى لعرض النطاق الترددي للذاكرة (DDR4-3200 ثنائية القناة = 51.2 GB/s، وDDR5-5600 = 89.6 GB/s، مقسومًا على حجم ملف Ollama) لحاسوب مكتبي ثنائي القناة بذاكرة 16 GB؛ وهي ليست قياسات مخبرية. وتُنصّف الذاكرة أحادية القناة النتيجة. تقدير Gemma 4 E2B هو الأقل يقينًا لأن جزءًا من ملفه جداول تضمين، والرقم 4.6 GB يخص الوسم `gemma4:e2b-it-q4_K_M` بينما تدرج Ollama الوسم العادي `gemma4:e2b` بحجم 4.6–7.5 GB (قُرئ في 23 ديسمبر 2026)، لذا تأكد من الحجم الذي تنزّله فعلًا. وقد يطبع DeepSeek-R1 7B وQwen3 8B سلسلة استدلال قبل الإجابة، وكل توكن منها يستهلك وقت CPU. تحقق من سرعتك الفعلية عبر `ollama run <model> --verbose`.',
+          content: '**من بين النماذج الخمسة المقارَنة هنا، يُعد Phi-4 Mini (3.8B، Q4_K_M) الخيار العام الأفضل على CPU فقط في 2026: سرعة مقدّرة 15–32 tok/s على ذاكرة DDR4/DDR5 ثنائية القناة من ملف حجمه 2.5 GB.** يعرض الجدول النماذج الخمسة بحسب حجم الملف والحاجة إلى RAM والسرعة المقدّرة. السرعات تقديرات خاصة بـ PromptQuorum مشتقة من الحد الأقصى لعرض النطاق الترددي للذاكرة (DDR4-3200 ثنائية القناة = 51.2 GB/s، وDDR5-5600 = 89.6 GB/s، مقسومًا على حجم ملف Ollama) لحاسوب مكتبي ثنائي القناة بذاكرة 16 GB؛ وهي ليست قياسات مخبرية. وتُنصّف الذاكرة أحادية القناة النتيجة. تقدير Gemma 4 E2B هو الأقل يقينًا لأن جزءًا من ملفه جداول تضمين، والرقم 4.6 GB يخص الوسم `gemma4:e2b-it-q4_K_M` بينما تدرج Ollama الوسم العادي `gemma4:e2b` بحجم 4.6–7.5 GB (قُرئ في 23 ديسمبر 2026)، لذا تأكد من الحجم الذي تنزّله فعلًا. وقد يطبع DeepSeek-R1 7B وQwen3 8B سلسلة استدلال قبل الإجابة، وكل توكن منها يستهلك وقت CPU. تحقق من سرعتك الفعلية عبر `ollama run <model> --verbose`.',
           rows: [
-            { 'النموذج': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'المعاملات': '3.8B', 'الحجم (Ollama)': '2.5 GB', 'أدنى RAM': '3 GB', 'tok/s (تقدير)': '15–25', 'الأفضل لـ': 'دردشة عامة، مساعدة برمجية' },
+            { 'النموذج': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'المعاملات': '3.8B', 'الحجم (Ollama)': '2.5 GB', 'أدنى RAM': '3 GB', 'tok/s (تقدير)': '15–32', 'الأفضل لـ': 'دردشة عامة، مساعدة برمجية' },
             { 'النموذج': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'المعاملات': '3B', 'الحجم (Ollama)': '2.0 GB', 'أدنى RAM': '2.5–3 GB', 'tok/s (تقدير)': '18–30', 'الأفضل لـ': 'أصغر ملف، أداء متوازن' },
             { 'النموذج': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'المعاملات': '2.3B فعلي / 5.1B إجمالي', 'الحجم (Ollama)': '4.6 GB', 'أدنى RAM': '5–6 GB', 'tok/s (تقدير)': '8–14', 'الأفضل لـ': 'سياق 128K، إدخال صور' },
             { 'النموذج': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'المعاملات': '8B', 'الحجم (Ollama)': '5.2 GB', 'أدنى RAM': '6 GB', 'tok/s (تقدير)': '8–15', 'الأفضل لـ': 'جودة أعلى، ذاكرة 16 GB' },
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'كيف تفعّل الاستدلال على CPU فقط؟',
-          content: '**Ollama (الأبسط):** شغّل `ollama run phi4-mini`. يستخدم Ollama المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1` (لبطاقات NVIDIA) أو `OLLAMA_VULKAN=0` (لوحدات GPU التي تعمل عبر Vulkan، ومنها بعض وحدات GPU المدمجة) قبل تشغيل Ollama، ثم تحقق من عمود PROCESSOR في `ollama ps`. **LM Studio:** اضبط شريط GPU offload على 0 طبقة عند تحميل النموذج. **llama.cpp:** استخدم `--n-gpu-layers 0` لتعطيل تفريغ الحمل إلى GPU.',
+          content: '**Ollama (الأبسط):** شغّل `ollama run phi4-mini`. يستخدم Ollama المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1` (لبطاقات NVIDIA)، `ROCR_VISIBLE_DEVICES=-1` (لبطاقات AMD ROCm) أو `OLLAMA_VULKAN=0` (لوحدات GPU التي تعمل عبر Vulkan، ومنها بعض وحدات GPU المدمجة) قبل تشغيل Ollama، ثم تحقق من عمود PROCESSOR في `ollama ps`. **LM Studio:** اضبط شريط GPU offload على 0 طبقة عند تحميل النموذج. **llama.cpp:** استخدم `--n-gpu-layers 0` لتعطيل تفريغ الحمل إلى GPU.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -1147,22 +1147,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'الأسئلة الشائعة حول LLM على CPU فقط',
           faqs: [
-            { q: 'ما مدى سرعة الاستدلال على CPU فقط مقارنة بـ GPU؟', a: 'بالنسبة إلى Phi-4 Mini (ملف 2.5 GB)، يبلغ الحد الأقصى على CPU نحو 20 tok/s على DDR4-3200 ثنائية القناة (51.2 GB/s) ونحو 36 tok/s على DDR5-5600 ثنائية القناة (89.6 GB/s)؛ وتقدير PromptQuorum للسرعة الفعلية هو 15–25 tok/s. يملك GPU المنفصل عرض نطاق ترددي أكبر بكثير (RTX 3060: 360 GB/s، وRTX 4090: 1,008 GB/s)، فهو عادةً أسرع بمقدار 5–10× أو أكثر. هذه تقديرات وليست قياسات مخبرية.' },
+            { q: 'ما مدى سرعة الاستدلال على CPU فقط مقارنة بـ GPU؟', a: 'بالنسبة إلى Phi-4 Mini (ملف 2.5 GB)، يبلغ الحد الأقصى على CPU نحو 20 tok/s على DDR4-3200 ثنائية القناة (51.2 GB/s) ونحو 36 tok/s على DDR5-5600 ثنائية القناة (89.6 GB/s)؛ وتقدير PromptQuorum للسرعة الفعلية هو 15–32 tok/s. يملك GPU المنفصل عرض نطاق ترددي أكبر بكثير (RTX 3060: 360 GB/s، وRTX 4090: 1,008 GB/s)، فهو عادةً أسرع بمقدار 5–10× أو أكثر. هذه تقديرات وليست قياسات مخبرية.' },
             { q: 'ما أصغر نموذج ما زال ينتج مخرجات متماسكة على CPU؟', a: 'تنخفض الجودة بسرعة دون نحو 2B معامل. يُعد Llama 3.2 3B (ملف 2.0 GB) وPhi-4 Mini (3.8B، 2.5 GB) أصغر خيارات هذا الدليل، ويقدّمان دردشة صالحة للاستخدام على ذاكرة 8 GB. وللاطلاع على ملفات أصغر، راجع دليل [أسرع نماذج LLM المحلية للأجهزة منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs). على حاسوب محمول Intel i5 بذاكرة RAM نحو 12 GB، قاس It\'s FOSS (قُرئ في 23 ديسمبر 2026) نحو 34–36 tok/s لـ Qwen 3 0.6B ونحو 18.6 tok/s لـ Gemma 3 1B، مقابل نحو 6.9 tok/s لـ Phi 4 Mini؛ وهذه نتائج جهاز واحد، والنماذج الأصغر أسرع لكن الجودة تنخفض كما هو موضح أعلاه.' },
             { q: 'هل يمكنني تشغيل نموذج 13B على CPU؟', a: 'نعم، لكنه بطيء. نموذج 13B بصيغة Q4_K_M ملف بحجم نحو 8 GB ويحتاج إلى 12 GB أو أكثر من ذاكرة النظام. يبلغ الحد الأقصى لعرض النطاق نحو 6 tok/s على DDR4-3200 ثنائية القناة (51.2 ÷ 8) ونحو 11 tok/s على DDR5-5600، والسرعة الفعلية أقل. يناسب ذلك المعالجة الدفعية لا الدردشة المباشرة.' },
-            { q: 'هل يستخدم الاستدلال على CPU وحدة GPU إطلاقًا؟', a: 'ليس إذا عطّلتها. عند استخدام `CUDA_VISIBLE_DEVICES=-1` (لبطاقات NVIDIA) أو `OLLAMA_VULKAN=0` (لوحدات GPU عبر Vulkan) أو `--n-gpu-layers 0` في llama.cpp، يجري الاستدلال على CPU وذاكرة النظام فقط. تحقق من عمود PROCESSOR في `ollama ps` للتأكد.' },
-            { q: 'هل الاستدلال على CPU فقط مستقر؟', a: 'يتجنب أنماط الفشل الخاصة بـ GPU مثل أعطال التعريفات وأخطاء نفاد ذاكرة GPU. الخطر المتبقي الرئيسي هو نفاد ذاكرة النظام، فيدفع ذلك النموذج إلى التبديل (swap) ويبطئ التوليد كثيرًا؛ ويمكنك التحكم في ذلك باختيار النموذج وطول السياق.' },
+            { q: 'هل يستخدم الاستدلال على CPU وحدة GPU إطلاقًا؟', a: 'ليس إذا عطّلتها. عند استخدام `CUDA_VISIBLE_DEVICES=-1` (لبطاقات NVIDIA)، `ROCR_VISIBLE_DEVICES=-1` (لبطاقات AMD ROCm) أو `OLLAMA_VULKAN=0` (لوحدات GPU عبر Vulkan) أو `--n-gpu-layers 0` في llama.cpp، يجري الاستدلال على CPU وذاكرة النظام فقط. تحقق من عمود PROCESSOR في `ollama ps` للتأكد؛ ينبغي أن يعرض `100% CPU`.' },
+            { q: 'هل الاستدلال على CPU فقط مستقر؟', a: 'قد يتجنب أنماط الفشل الخاصة بـ GPU مثل أعطال التعريفات وأخطاء نفاد ذاكرة GPU. الخطر المتبقي الرئيسي هو نفاد ذاكرة النظام، فيدفع ذلك النموذج إلى التبديل (swap) ويبطئ التوليد كثيرًا؛ ويمكنك التحكم في ذلك باختيار النموذج وطول السياق.' },
             { q: 'هل أحتاج إلى ضبط إعدادات لمعالجات Apple Silicon؟', a: 'عادةً لا. يستخدم Ollama معالج الرسومات في Apple عبر Metal والذاكرة الموحدة للشريحة افتراضيًا، فجهاز Mac ليس حالة CPU فقط. يختلف عرض النطاق الترددي للذاكرة بحسب الشريحة، فتنطبق القاعدة نفسها: عدد الرموز في الثانية ≈ عرض النطاق ÷ حجم ملف النموذج.' },
             { q: 'كم VRAM يحتاج نموذج 7B في وضع CPU فقط؟', a: 'لا VRAM مخصصة إطلاقًا. يحتاج نموذج 7B بصيغة Q4_K_M (ملف deepseek-r1:7b في Ollama بحجم 4.7 GB) إلى نحو 6 GB من ذاكرة النظام ليعمل براحة. هذه هي الميزة الجوهرية للاستدلال على CPU فقط: لا حاجة إلى GPU أو VRAM.' },
             { q: 'هل يمكنني إجراء fine-tuning لـ LLM على CPU؟', a: 'من الناحية التقنية نعم، لكنه غير عملي: التدريب على CPU أبطأ بكثير منه على GPU. استخدم وضع CPU فقط للاستدلال، وانتقل إلى GPU لأي مهمة fine-tuning أو تدريب.' },
             { q: 'هل يمكنني تشغيل عدة نماذج في وقت واحد على CPU؟', a: 'ممكن تقنيًا إذا سمحت الذاكرة، لكنه غير عملي. تتنافس النماذج المحمّلة معًا على عرض النطاق الترددي نفسه للذاكرة، فيولّد كل منها أبطأ. شغّل نموذجًا واحدًا في كل مرة لأفضل سرعة، وراجع `OLLAMA_NUM_PARALLEL` و`OLLAMA_KEEP_ALIVE` في الأسئلة الشائعة لـ Ollama إذا كنت تخدم عدة طلبات.' },
-            { q: 'ما المخاطر الأمنية للاستدلال على CPU فقط؟', a: 'التشغيل المحلي يعني أن المُدخلات لا يلزم أن تغادر جهازك، وهذا يزيل خطر النقل في واجهات API السحابية. المخاطر المتبقية هي مخاطر أي برنامج محلي: أبقِ نظام التشغيل محدّثًا وأمّن الجهاز ماديًا، لأن البيانات الحساسة قد تبقى غير مشفّرة على القرص.' },
+            { q: 'ما المخاطر الأمنية للاستدلال على CPU فقط؟', a: 'التشغيل المحلي يعني أن المُدخلات لا يلزم أن تغادر جهازك، وهذا قد يزيل خطوة النقل إلى واجهات API السحابية. المخاطر المتبقية هي مخاطر أي برنامج محلي: أبقِ نظام التشغيل محدّثًا وأمّن الجهاز ماديًا، لأن البيانات الحساسة قد تبقى غير مشفّرة على القرص.' },
             { q: 'هل يوجد فرق في السرعة بين Ollama وllama.cpp للاستدلال على CPU؟', a: 'لم تقِس PromptQuorum ذلك. يُبنى Ollama على llama.cpp، فكلاهما يعتمد على النوع نفسه من تحسينات CPU، وأي فرق يأتي أساسًا من إدارة الخيوط والإعدادات الافتراضية. ابدأ بإعدادات Ollama الافتراضية، واستخدم llama.cpp إذا احتجت إلى أعلام أدق مثل `-t`. قارن بينهما على جهازك عبر `ollama run <model> --verbose`.' },
             { q: 'هل الاستدلال على CPU فقط عملي على حاسوب محمول قديم بذاكرة 8–10 GB؟', a: 'نعم، مع نموذج صغير. يتسع Llama 3.2 3B (2.0 GB) أو Phi-4 Mini (2.5 GB) ضمن 8–10 GB من الذاكرة. على حاسوب محمول بذاكرة DDR4-3200 أحادية القناة يبلغ الحد الأقصى نحو 10 tok/s لـ Phi-4 Mini، فتوقّع سرعة مقدّرة 5–10 tok/s: مناسبة لروبوت دردشة خفيف أو عمل دفعي، وبطيئة للدردشة السريعة المتبادلة.' },
             { q: 'هل تستطيع وحدات CPU تشغيل LLM؟', a: 'نعم. تستطيع وحدات CPU الحديثة (مثل Intel Core الجيل العاشر فأحدث، وAMD Ryzen 5000 فأحدث) تشغيل نماذج 3–8B بسرعة مقدّرة 8–30 tok/s على ذاكرة ثنائية القناة، بحسب حجم النموذج. هذا عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لكنه لا يتطلب VRAM مخصصة.' },
-            { q: 'ما أفضل LLM على CPU فقط؟', a: 'من بين النماذج المقارَنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة مقدّرة 15–25 tok/s. وللملف الأصغر: Llama 3.2 3B (2.0 GB، سرعة مقدّرة 18–30 tok/s). وللجودة على ذاكرة 16 GB: Qwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). أما Gemma 4 E2B فتنزيله 4.6 GB، فليس خيار السرعة.' },
+            { q: 'ما أفضل LLM على CPU فقط؟', a: 'من بين النماذج المقارَنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة مقدّرة 15–32 tok/s. وللملف الأصغر: Llama 3.2 3B (2.0 GB، سرعة مقدّرة 18–30 tok/s). وللجودة على ذاكرة 16 GB: Qwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). أما Gemma 4 E2B فتنزيله 4.6 GB، فليس خيار السرعة.' },
             { q: 'كم RAM أحتاج للاستدلال على CPU فقط؟', a: 'استخدم القاعدة: حجم ملف النموذج + نحو 500 MB عبء، ويزيد ذلك مع السياق الطويل. يحتاج Phi-4 Mini (2.5 GB) إلى نحو 3 GB، وLlama 3.2 3B (2.0 GB) إلى نحو 2.5–3 GB، وGemma 4 E2B (4.6 GB) إلى نحو 5–6 GB، وQwen3 8B (5.2 GB) إلى نحو 6 GB.' },
-            { q: 'كيف أفعّل وضع CPU فقط؟', a: 'في Ollama شغّل `ollama run phi4-mini`؛ فهو يستخدم المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0`. وفي llama.cpp استخدم `--n-gpu-layers 0`. وفي LM Studio اضبط GPU offload على 0 طبقة. وتأكد عبر `ollama ps`.' },
+            { q: 'كيف أفعّل وضع CPU فقط؟', a: 'في Ollama شغّل `ollama run phi4-mini`؛ فهو يستخدم المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1`، `ROCR_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0`. وفي llama.cpp استخدم `--n-gpu-layers 0`. وفي LM Studio اضبط GPU offload على 0 طبقة. وتأكد عبر `ollama ps`.' },
             { q: 'هل الاستدلال على CPU عملي للإنتاج؟', a: 'نعم، إذا لم تكن بحاجة إلى زمن استجابة فوري. تعمل المعالجة الدفعية وواجهات API غير المتزامنة وسير العمل دون اتصال على CPU. يخدم CPU مستخدمًا واحدًا بسرعة منخفضة، لذا استخدم GPU للدردشة التفاعلية بزمن استجابة أقل من ثانية أو لعدد كبير من المستخدمين المتزامنين.' },
             { q: 'أي نماذج CPU فقط تتعامل مع السياق الطويل بأفضل شكل؟', a: 'في Ollama، يدرج كل من Gemma 4 E2B وPhi-4 Mini وLlama 3.2 3B وDeepSeek-R1 7B نافذة سياق 128K، ويدرج Qwen3 8B نافذة 40K. السياق الافتراضي في Ollama هو 4096 رمزًا فقط ما لم تضبط `OLLAMA_CONTEXT_LENGTH`. والسياق الطويل ليس مجانيًا على CPU: فمعالجة المُدخل تزداد مع عدد الرموز التي تحمّلها، ويكبر KV cache، فقد تستغرق نافذة طويلة جدًا دقائق لتمتلئ قبل ظهور أول رمز. وإذا لم تكن بحاجة إلى النافذة كاملة، فحدّدها عبر `OLLAMA_CONTEXT_LENGTH` لتعود الإجابات أسرع بوضوح.' },
             { q: 'هل يمكن لـ CPU تشغيل نموذج مزيج الخبراء مثل Qwen3 30B-A3B أو gpt-oss 20B؟', a: 'نعم، إذا اتسع الملف كله في RAM. تدرج Ollama النموذج qwen3:30b بحجم 19 GB (نموذج MoE بـ 30.5B معامل منها 3.3B مفعّلة لكل توكن بحسب بطاقة نموذج Qwen) والنموذج gpt-oss:20b بحجم 14 GB، وتقول Ollama إنه يمكن تشغيله على أنظمة بذاكرة 16 GB فقط. وبما أن كل توكن يقرأ الخبراء النشطين فقط، فقد يكون سقف عرض النطاق الترددي أعلى من نموذج كثيف بحجم الملف نفسه؛ لكن PromptQuorum لم تقس هذه النماذج على CPU، لذا جرّب `ollama run <model> --verbose` قبل الاعتماد عليها في دردشة حية.' },
@@ -1250,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/ar/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — أفضل LLM عام على CPU (3.8B، 2.5 GB، تقدير 15–25 tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — أفضل LLM عام على CPU (3.8B، 2.5 GB، تقدير 15–32 tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — أصغر ملف هنا (2.0 GB، تقدير 18–30 tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — سياق 128K وإدخال صور (4.6 GB، تقدير 8–14 tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — خيار الجودة لذاكرة 16 GB (5.2 GB، تقدير 8–15 tok/s)' },
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'ما مدى سرعة الاستدلال على CPU فقط مقارنة بـ GPU؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'بالنسبة إلى Phi-4 Mini (ملف 2.5 GB)، يبلغ الحد الأقصى على CPU نحو 20 tok/s على DDR4-3200 ثنائية القناة (51.2 GB/s) ونحو 36 tok/s على DDR5-5600 ثنائية القناة (89.6 GB/s)؛ وتقدير PromptQuorum للسرعة الفعلية هو 15–25 tok/s. يملك GPU المنفصل عرض نطاق ترددي أكبر بكثير (RTX 3060: 360 GB/s، وRTX 4090: 1,008 GB/s)، فهو عادةً أسرع بمقدار 5–10× أو أكثر. هذه تقديرات وليست قياسات مخبرية.',
+              'text': 'بالنسبة إلى Phi-4 Mini (ملف 2.5 GB)، يبلغ الحد الأقصى على CPU نحو 20 tok/s على DDR4-3200 ثنائية القناة (51.2 GB/s) ونحو 36 tok/s على DDR5-5600 ثنائية القناة (89.6 GB/s)؛ وتقدير PromptQuorum للسرعة الفعلية هو 15–32 tok/s. يملك GPU المنفصل عرض نطاق ترددي أكبر بكثير (RTX 3060: 360 GB/s، وRTX 4090: 1,008 GB/s)، فهو عادةً أسرع بمقدار 5–10× أو أكثر. هذه تقديرات وليست قياسات مخبرية.',
             },
           },
           {
@@ -1290,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل يستخدم الاستدلال على CPU وحدة GPU إطلاقًا؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ليس إذا عطّلتها. عند استخدام `CUDA_VISIBLE_DEVICES=-1` (لبطاقات NVIDIA) أو `OLLAMA_VULKAN=0` (لوحدات GPU عبر Vulkan) أو `--n-gpu-layers 0` في llama.cpp، يجري الاستدلال على CPU وذاكرة النظام فقط. تحقق من عمود PROCESSOR في `ollama ps` للتأكد.',
+              'text': 'ليس إذا عطّلتها. عند استخدام `CUDA_VISIBLE_DEVICES=-1` (لبطاقات NVIDIA)، `ROCR_VISIBLE_DEVICES=-1` (لبطاقات AMD ROCm) أو `OLLAMA_VULKAN=0` (لوحدات GPU عبر Vulkan) أو `--n-gpu-layers 0` في llama.cpp، يجري الاستدلال على CPU وذاكرة النظام فقط. تحقق من عمود PROCESSOR في `ollama ps` للتأكد؛ ينبغي أن يعرض `100% CPU`.',
             },
           },
           {
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل الاستدلال على CPU فقط مستقر؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'يتجنب أنماط الفشل الخاصة بـ GPU مثل أعطال التعريفات وأخطاء نفاد ذاكرة GPU. الخطر المتبقي الرئيسي هو نفاد ذاكرة النظام، فيدفع ذلك النموذج إلى التبديل (swap) ويبطئ التوليد كثيرًا؛ ويمكنك التحكم في ذلك باختيار النموذج وطول السياق.',
+              'text': 'قد يتجنب أنماط الفشل الخاصة بـ GPU مثل أعطال التعريفات وأخطاء نفاد ذاكرة GPU. الخطر المتبقي الرئيسي هو نفاد ذاكرة النظام، فيدفع ذلك النموذج إلى التبديل (swap) ويبطئ التوليد كثيرًا؛ ويمكنك التحكم في ذلك باختيار النموذج وطول السياق.',
             },
           },
           {
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'ما المخاطر الأمنية للاستدلال على CPU فقط؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'التشغيل المحلي يعني أن المُدخلات لا يلزم أن تغادر جهازك، وهذا يزيل خطر النقل في واجهات API السحابية. المخاطر المتبقية هي مخاطر أي برنامج محلي: أبقِ نظام التشغيل محدّثًا وأمّن الجهاز ماديًا، لأن البيانات الحساسة قد تبقى غير مشفّرة على القرص.',
+              'text': 'التشغيل المحلي يعني أن المُدخلات لا يلزم أن تغادر جهازك، وهذا قد يزيل خطوة النقل إلى واجهات API السحابية. المخاطر المتبقية هي مخاطر أي برنامج محلي: أبقِ نظام التشغيل محدّثًا وأمّن الجهاز ماديًا، لأن البيانات الحساسة قد تبقى غير مشفّرة على القرص.',
             },
           },
           {
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'ما أفضل LLM على CPU فقط؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'من بين النماذج المقارَنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة مقدّرة 15–25 tok/s. وللملف الأصغر: Llama 3.2 3B (2.0 GB، سرعة مقدّرة 18–30 tok/s). وللجودة على ذاكرة 16 GB: Qwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). أما Gemma 4 E2B فتنزيله 4.6 GB، فليس خيار السرعة.',
+              'text': 'من بين النماذج المقارَنة هنا، يُعد Phi-4 Mini (3.8B، ملف 2.5 GB) الخيار العام الأفضل بسرعة مقدّرة 15–32 tok/s. وللملف الأصغر: Llama 3.2 3B (2.0 GB، سرعة مقدّرة 18–30 tok/s). وللجودة على ذاكرة 16 GB: Qwen3 8B (5.2 GB، سرعة مقدّرة 8–15 tok/s). أما Gemma 4 E2B فتنزيله 4.6 GB، فليس خيار السرعة.',
             },
           },
           {
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'كيف أفعّل وضع CPU فقط؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'في Ollama شغّل `ollama run phi4-mini`؛ فهو يستخدم المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0`. وفي llama.cpp استخدم `--n-gpu-layers 0`. وفي LM Studio اضبط GPU offload على 0 طبقة. وتأكد عبر `ollama ps`.',
+              'text': 'في Ollama شغّل `ollama run phi4-mini`؛ فهو يستخدم المعالج عندما لا يجد GPU مدعومة. ولفرض CPU على جهاز يحتوي GPU، اضبط `CUDA_VISIBLE_DEVICES=-1`، `ROCR_VISIBLE_DEVICES=-1` أو `OLLAMA_VULKAN=0`. وفي llama.cpp استخدم `--n-gpu-layers 0`. وفي LM Studio اضبط GPU offload على 0 طبقة. وتأكد عبر `ollama ps`.',
             },
           },
           {
@@ -1430,25 +1430,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'Melhor LLM Local Só com CPU 2026: 5 Modelos, Sem GPU',
-      seoTitle: 'LLM só com CPU 2026: Phi-4 Mini est. 15–25 tok/s, sem GPU',
-      intro: 'A inferência só com CPU é prática para modelos de 3–8B em um PC moderno com 8–32 GB de RAM. Entre os cinco modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) roda a cerca de 15–25 tok/s estimados em RAM dual-channel, o Llama 3.2 3B (2,0 GB) a 18–30 tok/s estimados e o Qwen3 8B (5,2 GB) a 8–15 tok/s estimados. São estimativas da PromptQuorum derivadas da largura de banda da memória, não medições de laboratório. Rode-os com Ollama, LM Studio ou llama.cpp, sem GPU.',
-      metaDescription: 'Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-25 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária.',
+      seoTitle: 'LLM só com CPU 2026: Phi-4 Mini est. 15–32 tok/s, sem GPU',
+      intro: 'A inferência só com CPU é prática para modelos de 3–8B em um PC moderno com 8–32 GB de RAM. Entre os cinco modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) roda a cerca de 15–32 tok/s estimados em RAM DDR4/DDR5 dual-channel, o Llama 3.2 3B (2,0 GB) a 18–30 tok/s estimados e o Qwen3 8B (5,2 GB) a 8–15 tok/s estimados. São estimativas da PromptQuorum derivadas da largura de banda da memória, não medições de laboratório. Rode-os com Ollama, LM Studio ou llama.cpp, sem GPU.',
+      metaDescription: 'Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-32 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-pt.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**A inferência só com CPU funciona com modelos de 3–8B em um PC moderno com 8–32 GB de RAM. Entre os modelos comparados, o Phi-4 Mini (3,8B, 2,5 GB) é a melhor escolha geral: cerca de 15–25 tok/s estimados com RAM dual-channel (estimativa da PromptQuorum, não medição).**',
+      leadAnswerBlock: '**A inferência só com CPU funciona com modelos de 3–8B em um PC moderno com 8–32 GB de RAM. Entre os modelos comparados, o Phi-4 Mini (3,8B, 2,5 GB) é a melhor escolha geral: cerca de 15–32 tok/s estimados com RAM dual-channel (estimativa da PromptQuorum, não medição).**',
       quickAnswerTop: {
         pt: {
           question: 'Posso rodar um LLM sem GPU e quais modelos funcionam só na CPU?',
-          answer: 'Sim. Entre os modelos comparados aqui, o **Phi-4 Mini** (3,8B, arquivo de 2,5 GB) é a melhor escolha geral só com CPU: cerca de 15–25 tok/s estimados em RAM dual-channel, o suficiente para chat em tempo real e ajuda com código em 8–16 GB. O **Qwen3 8B** em Q4_K_M (5,2 GB) é a opção de qualidade para 16 GB de RAM, a cerca de 8–15 tok/s estimados. As velocidades são estimativas da PromptQuorum derivadas da largura de banda da memória, não medições de laboratório.',
+          answer: 'Sim. Entre os modelos comparados aqui, o **Phi-4 Mini** (3,8B, arquivo de 2,5 GB) é a melhor escolha geral só com CPU: cerca de 15–32 tok/s estimados em RAM DDR4/DDR5 dual-channel, o suficiente para chat em tempo real e ajuda com código em 8–16 GB. O **Qwen3 8B** em Q4_K_M (5,2 GB) é a opção de qualidade para 16 GB de RAM, a cerca de 8–15 tok/s estimados. As velocidades são estimativas da PromptQuorum derivadas da largura de banda da memória, não medições de laboratório.',
           bullets: [
-            'Phi-4 Mini (3,8B, arquivo de 2,5 GB) — melhor escolha geral, est. 15–25 tok/s em DDR4/DDR5 dual-channel',
+            'Phi-4 Mini (3,8B, arquivo de 2,5 GB) — melhor escolha geral, est. 15–32 tok/s em DDR4/DDR5 dual-channel',
             'Llama 3.2 3B (arquivo de 2,0 GB) — o menor arquivo daqui, est. 18–30 tok/s em RAM dual-channel',
             'Gemma 4 E2B (download de 4,6 GB) — contexto de 128K e entrada de imagem, mas arquivo maior que o do Phi-4 Mini, então est. 8–14 tok/s',
             'Qwen3 8B (arquivo de 5,2 GB) — opção de qualidade para 16 GB de RAM, est. 8–15 tok/s',
-            'Force o modo só CPU com `CUDA_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` ou `--n-gpu-layers 0` no llama.cpp',
+            'Force o modo só CPU com `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` ou `--n-gpu-layers 0` no llama.cpp',
           ],
           updatedDate: '2026-10-23',
         },
@@ -1475,15 +1475,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'O Phi-4 Mini (3,8B, arquivo de 2,5 GB) roda a cerca de 15–25 tok/s estimados em um PC dual-channel só com CPU, o que o torna a melhor escolha geral só com CPU entre os cinco modelos comparados aqui em 2026.' },
+            { type: 'one-sentence', text: 'O Phi-4 Mini (3,8B, arquivo de 2,5 GB) roda a cerca de 15–32 tok/s estimados em um PC dual-channel só com CPU, o que o torna a melhor escolha geral só com CPU entre os cinco modelos comparados aqui em 2026.' },
             { type: 'plain-terms', text: 'LLMs só com CPU são modelos de IA que rodam inteiramente no processador e na RAM comum do seu computador, sem precisar de placa de vídeo. Servem para PCs antigos, notebooks sem GPU e dispositivos do porte de um Raspberry Pi. A velocidade depende principalmente de quão rápido a RAM consegue alimentar o modelo, então um arquivo de modelo menor gera texto mais rápido.' },
           ],
           items: [
             'A inferência só com CPU funciona para modelos de 3–8B em um PC moderno com 8–32 GB de RAM.',
-            'Melhores modelos para CPU aqui: Phi-4 Mini (3,8B, arquivo de 2,5 GB, est. 15–25 tok/s), Llama 3.2 3B (2,0 GB, est. 18–30 tok/s), Qwen3 8B (5,2 GB, est. 8–15 tok/s). Todas as velocidades são estimativas da PromptQuorum para RAM DDR4-3200 a DDR5-5600 dual-channel, não medições de laboratório.',
+            'Melhores modelos para CPU aqui: Phi-4 Mini (3,8B, arquivo de 2,5 GB, est. 15–32 tok/s), Llama 3.2 3B (2,0 GB, est. 18–30 tok/s), Qwen3 8B (5,2 GB, est. 8–15 tok/s). Todas as velocidades são estimativas da PromptQuorum para RAM DDR4-3200 a DDR5-5600 dual-channel, não medições de laboratório.',
             'Regra de velocidade: os tokens por segundo no máximo igualam a largura de banda da memória ÷ tamanho do arquivo do modelo. DDR4-3200 dual-channel tem 51,2 GB/s, DDR5-5600 dual-channel tem 89,6 GB/s, e RAM single-channel reduz o resultado pela metade.',
             'Uma GPU dedicada tem 7–20× a largura de banda de memória de uma DDR4-3200 dual-channel (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), então costuma ser 5–10× mais rápida ou mais, mas a inferência na CPU não precisa de VRAM — só de RAM do sistema.',
-            'Force o modo só CPU com `CUDA_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0` no Ollama, ou `--n-gpu-layers 0` no llama.cpp.',
+            'Force o modo só CPU com `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0` no Ollama, ou `--n-gpu-layers 0` no llama.cpp.',
             'A inferência na CPU serve para trabalho offline, tarefas em lote, protótipos e dispositivos edge; é lenta demais para fine-tuning.',
           ],
         },
@@ -1503,9 +1503,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: 'Quais São os Melhores LLMs Só com CPU em 2026?',
-          content: '**Entre os cinco modelos comparados aqui, o Phi-4 Mini (3,8B, Q4_K_M) é a melhor escolha geral só com CPU em 2026: cerca de 15–25 tok/s estimados em RAM dual-channel, a partir de um arquivo de 2,5 GB.** A tabela lista os cinco modelos por tamanho de arquivo, RAM necessária e velocidade estimada. As velocidades são estimativas próprias da PromptQuorum, derivadas do teto de largura de banda da memória (DDR4-3200 dual-channel = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, divididos pelo tamanho do arquivo no Ollama), para um desktop dual-channel de 16 GB; não são medições de laboratório. RAM single-channel reduz o resultado pela metade. O Gemma 4 E2B é a estimativa mais incerta, porque parte do seu arquivo são tabelas de embeddings, e os 4,6 GB correspondem à tag `gemma4:e2b-it-q4_K_M`, enquanto o Ollama lista a tag simples `gemma4:e2b` com 4,6–7,5 GB (lido em 23 de dezembro de 2026), então confirme o tamanho que você realmente baixa. O DeepSeek-R1 7B e o Qwen3 8B podem mostrar uma cadeia de raciocínio antes da resposta, e cada um desses tokens consome tempo de CPU. Confira a velocidade na sua máquina com `ollama run <model> --verbose`.',
+          content: '**Entre os cinco modelos comparados aqui, o Phi-4 Mini (3,8B, Q4_K_M) é a melhor escolha geral só com CPU em 2026: cerca de 15–32 tok/s estimados em RAM DDR4/DDR5 dual-channel, a partir de um arquivo de 2,5 GB.** A tabela lista os cinco modelos por tamanho de arquivo, RAM necessária e velocidade estimada. As velocidades são estimativas próprias da PromptQuorum, derivadas do teto de largura de banda da memória (DDR4-3200 dual-channel = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, divididos pelo tamanho do arquivo no Ollama), para um desktop dual-channel de 16 GB; não são medições de laboratório. RAM single-channel reduz o resultado pela metade. O Gemma 4 E2B é a estimativa mais incerta, porque parte do seu arquivo são tabelas de embeddings, e os 4,6 GB correspondem à tag `gemma4:e2b-it-q4_K_M`, enquanto o Ollama lista a tag simples `gemma4:e2b` com 4,6–7,5 GB (lido em 23 de dezembro de 2026), então confirme o tamanho que você realmente baixa. O DeepSeek-R1 7B e o Qwen3 8B podem mostrar uma cadeia de raciocínio antes da resposta, e cada um desses tokens consome tempo de CPU. Confira a velocidade na sua máquina com `ollama run <model> --verbose`.',
           rows: [
-            { 'Modelo': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Params': '3,8B', 'Arquivo (Ollama)': '2,5 GB', 'RAM mín.': '3 GB', 'Tok/s est.': '15–25', 'Melhor para': 'Chat geral, ajuda com código' },
+            { 'Modelo': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Params': '3,8B', 'Arquivo (Ollama)': '2,5 GB', 'RAM mín.': '3 GB', 'Tok/s est.': '15–32', 'Melhor para': 'Chat geral, ajuda com código' },
             { 'Modelo': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'Params': '3B', 'Arquivo (Ollama)': '2,0 GB', 'RAM mín.': '2,5–3 GB', 'Tok/s est.': '18–30', 'Melhor para': 'Menor arquivo, equilibrado' },
             { 'Modelo': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'Params': '2,3B efet. / 5,1B total', 'Arquivo (Ollama)': '4,6 GB', 'RAM mín.': '5–6 GB', 'Tok/s est.': '8–14', 'Melhor para': 'Contexto de 128K, imagens' },
             { 'Modelo': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'Params': '8B', 'Arquivo (Ollama)': '5,2 GB', 'RAM mín.': '6 GB', 'Tok/s est.': '8–15', 'Melhor para': 'Mais qualidade, 16 GB de RAM' },
@@ -1559,7 +1559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'Como Ativar a Inferência Só com CPU?',
-          content: '**Ollama (mais simples):** execute `ollama run phi4-mini`. O Ollama usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina que tem GPU, defina `CUDA_VISIBLE_DEVICES=-1` (NVIDIA) ou `OLLAMA_VULKAN=0` (GPUs Vulkan, incluindo algumas GPUs integradas) antes de iniciar o Ollama e depois confira a coluna PROCESSOR do `ollama ps`. **LM Studio:** ajuste o controle deslizante de GPU offload para 0 camadas ao carregar o modelo. **llama.cpp:** use `--n-gpu-layers 0` para desativar o GPU offloading.',
+          content: '**Ollama (mais simples):** execute `ollama run phi4-mini`. O Ollama usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina que tem GPU, defina `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm) ou `OLLAMA_VULKAN=0` (GPUs Vulkan, incluindo algumas GPUs integradas) antes de iniciar o Ollama e depois confira a coluna PROCESSOR do `ollama ps`. **LM Studio:** ajuste o controle deslizante de GPU offload para 0 camadas ao carregar o modelo. **llama.cpp:** use `--n-gpu-layers 0` para desativar o GPU offloading.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -1596,22 +1596,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'Perguntas Frequentes sobre LLMs Só com CPU',
           faqs: [
-            { q: 'Qual a velocidade da inferência só com CPU em comparação com uma GPU?', a: 'Para o Phi-4 Mini (arquivo de 2,5 GB), o teto da CPU é de cerca de 20 tok/s em DDR4-3200 dual-channel (51,2 GB/s) e de cerca de 36 tok/s em DDR5-5600 dual-channel (89,6 GB/s); a estimativa da PromptQuorum é de 15–25 tok/s na prática. Uma GPU dedicada tem muito mais largura de banda de memória (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), então costuma ser 5–10× mais rápida ou mais. São estimativas, não medições de laboratório.' },
+            { q: 'Qual a velocidade da inferência só com CPU em comparação com uma GPU?', a: 'Para o Phi-4 Mini (arquivo de 2,5 GB), o teto da CPU é de cerca de 20 tok/s em DDR4-3200 dual-channel (51,2 GB/s) e de cerca de 36 tok/s em DDR5-5600 dual-channel (89,6 GB/s); a estimativa da PromptQuorum é de 15–32 tok/s na prática. Uma GPU dedicada tem muito mais largura de banda de memória (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), então costuma ser 5–10× mais rápida ou mais. São estimativas, não medições de laboratório.' },
             { q: 'Qual é o menor modelo que ainda gera respostas coerentes na CPU?', a: 'A qualidade cai rápido abaixo de cerca de 2B de parâmetros. O Llama 3.2 3B (arquivo de 2,0 GB) e o Phi-4 Mini (3,8B, 2,5 GB) são as menores escolhas deste guia e dão um chat utilizável com 8 GB de RAM. Para arquivos ainda menores, veja o guia de [LLMs locais mais rápidos para PCs básicos](/pt/local-llms/fastest-local-llms-low-end-pcs). Em um notebook Intel i5 com cerca de 12 GB de RAM, o It\'s FOSS (lido em 23 de dezembro de 2026) mediu cerca de 34–36 tok/s com o Qwen 3 0.6B e cerca de 18,6 tok/s com o Gemma 3 1B, contra cerca de 6,9 tok/s com o Phi 4 Mini; são resultados de uma única máquina, e os modelos menores são mais rápidos, mas a qualidade cai como descrito acima.' },
             { q: 'Posso rodar um modelo de 13B na CPU?', a: 'Sim, mas é lento. Um modelo de 13B em Q4_K_M é um arquivo de cerca de 8 GB e precisa de 12 GB ou mais de RAM do sistema. O teto de largura de banda é de cerca de 6 tok/s em DDR4-3200 dual-channel (51,2 ÷ 8) e de cerca de 11 tok/s em DDR5-5600, e a velocidade real é menor. Isso serve para processamento em lote, não para chat ao vivo.' },
-            { q: 'A inferência na CPU usa a GPU em algum momento?', a: 'Não, se você a desativar. Com `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (GPUs Vulkan) ou `--n-gpu-layers 0` no llama.cpp, a inferência roda só na CPU e na RAM do sistema. Confira a coluna PROCESSOR do `ollama ps` para confirmar.' },
-            { q: 'A inferência só com CPU é estável?', a: 'Ela evita falhas específicas de GPU, como travamentos de driver e erros de falta de memória da GPU. O principal risco que resta é a RAM do sistema acabar, o que empurra o modelo para o swap e reduz muito a velocidade de geração; você controla isso pela escolha do modelo e pelo tamanho do contexto.' },
+            { q: 'A inferência na CPU usa a GPU em algum momento?', a: 'Não, se você a desativar. Com `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (GPUs Vulkan) ou `--n-gpu-layers 0` no llama.cpp, a inferência roda só na CPU e na RAM do sistema. Confira a coluna PROCESSOR do `ollama ps` para confirmar; ela deve indicar `100% CPU`.' },
+            { q: 'A inferência só com CPU é estável?', a: 'Ela pode evitar falhas específicas de GPU, como travamentos de driver e erros de falta de memória da GPU. O principal risco que resta é a RAM do sistema acabar, o que empurra o modelo para o swap e reduz muito a velocidade de geração; você controla isso pela escolha do modelo e pelo tamanho do contexto.' },
             { q: 'Preciso ajustar configurações para CPUs Apple Silicon?', a: 'Em geral, não. O Ollama usa a GPU da Apple via Metal por padrão e a memória unificada do chip, então um Mac não é um caso só de CPU. A largura de banda da memória varia conforme o chip, e a mesma regra vale: tokens por segundo ≈ largura de banda da memória ÷ tamanho do arquivo do modelo.' },
             { q: 'Quanta VRAM um modelo de 7B precisa no modo só CPU?', a: 'Nenhuma VRAM dedicada. Um modelo de 7B em Q4_K_M (o arquivo deepseek-r1:7b do Ollama tem 4,7 GB) precisa de cerca de 6 GB de RAM do sistema para rodar com folga. Essa é a principal vantagem da inferência só com CPU — não é preciso GPU nem VRAM.' },
             { q: 'Posso fazer fine-tuning de um LLM na CPU?', a: 'Tecnicamente sim, mas é inviável: o treinamento é bem mais lento na CPU do que na GPU. Use o modo só CPU para inferência e passe para uma GPU em qualquer carga de fine-tuning ou treinamento.' },
             { q: 'Posso rodar vários modelos ao mesmo tempo na CPU?', a: 'É tecnicamente possível se a RAM permitir, mas não é prático. Modelos carregados juntos disputam a mesma largura de banda de memória, então cada um gera texto mais devagar. Rode um modelo por vez para ter a melhor velocidade e veja `OLLAMA_NUM_PARALLEL` e `OLLAMA_KEEP_ALIVE` no FAQ do Ollama se você atende várias requisições.' },
-            { q: 'Quais são os riscos de segurança da inferência só com CPU?', a: 'Rodar localmente significa que os prompts não precisam sair da sua máquina, o que elimina o risco de transmissão de uma API na nuvem. Os riscos que restam são os de qualquer software local: mantenha o sistema operacional atualizado e a máquina fisicamente protegida, porque dados sensíveis ainda podem ficar sem criptografia no disco.' },
+            { q: 'Quais são os riscos de segurança da inferência só com CPU?', a: 'Rodar localmente significa que os prompts não precisam sair da sua máquina, o que pode eliminar a etapa de transmissão para uma API na nuvem. Os riscos que restam são os de qualquer software local: mantenha o sistema operacional atualizado e a máquina fisicamente protegida, porque dados sensíveis ainda podem ficar sem criptografia no disco.' },
             { q: 'Há diferença de velocidade entre Ollama e llama.cpp na inferência em CPU?', a: 'A PromptQuorum não mediu isso. O Ollama se baseia no llama.cpp, então ambos usam o mesmo tipo de otimização de CPU, e qualquer diferença vem principalmente do tratamento de threads e das configurações padrão. Comece com os padrões do Ollama e use o llama.cpp se precisar de flags mais detalhadas, como `-t`. Compare os dois na sua própria máquina com `ollama run <model> --verbose`.' },
             { q: 'A inferência só com CPU é viável em um notebook antigo com 8–10 GB de RAM?', a: 'Sim, com um modelo pequeno. O Llama 3.2 3B (2,0 GB) ou o Phi-4 Mini (2,5 GB) cabem em 8–10 GB de RAM. Em um notebook DDR4-3200 single-channel, o teto é de cerca de 10 tok/s para o Phi-4 Mini, então espere 5–10 tok/s estimados: bom para um chatbot leve ou trabalho em lote, lento para um chat de respostas rápidas.' },
             { q: 'As CPUs conseguem rodar LLMs?', a: 'Sim. CPUs modernas (por exemplo Intel Core de 10.ª geração ou mais nova, AMD Ryzen 5000 ou mais nova) conseguem rodar modelos de 3–8B a cerca de 8–30 tok/s estimados em RAM dual-channel, dependendo do tamanho do modelo. Isso costuma ser 5–10× mais lento que uma GPU dedicada ou mais, mas não exige VRAM dedicada.' },
-            { q: 'Qual é o melhor LLM só com CPU?', a: 'Entre os modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) é a melhor escolha geral, a cerca de 15–25 tok/s estimados. Para o menor arquivo, o Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para qualidade com 16 GB de RAM, o Qwen3 8B (5,2 GB, est. 8–15 tok/s). O Gemma 4 E2B tem um download de 4,6 GB, então não é a escolha para velocidade.' },
+            { q: 'Qual é o melhor LLM só com CPU?', a: 'Entre os modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) é a melhor escolha geral, a cerca de 15–32 tok/s estimados. Para o menor arquivo, o Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para qualidade com 16 GB de RAM, o Qwen3 8B (5,2 GB, est. 8–15 tok/s). O Gemma 4 E2B tem um download de 4,6 GB, então não é a escolha para velocidade.' },
             { q: 'De quanta RAM preciso para a inferência só com CPU?', a: 'Use a regra: tamanho do arquivo do modelo + cerca de 500 MB de overhead, mais um pouco para um contexto longo. O Phi-4 Mini (2,5 GB) precisa de cerca de 3 GB, o Llama 3.2 3B (2,0 GB) de cerca de 2,5–3 GB, o Gemma 4 E2B (4,6 GB) de cerca de 5–6 GB e o Qwen3 8B (5,2 GB) de cerca de 6 GB.' },
-            { q: 'Como ativo o modo só CPU?', a: 'No Ollama, execute `ollama run phi4-mini`; ele usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina com GPU, defina `CUDA_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. No llama.cpp, use `--n-gpu-layers 0`. No LM Studio, ajuste o GPU offload para 0 camadas. Confirme com `ollama ps`.' },
+            { q: 'Como ativo o modo só CPU?', a: 'No Ollama, execute `ollama run phi4-mini`; ele usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina com GPU, defina `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. No llama.cpp, use `--n-gpu-layers 0`. No LM Studio, ajuste o GPU offload para 0 camadas. Confirme com `ollama ps`.' },
             { q: 'A inferência na CPU é viável em produção?', a: 'Sim, se você não precisa de latência em tempo real. Processamento em lote, APIs assíncronas e fluxos de trabalho offline funcionam em CPU. Uma CPU atende um usuário em baixa velocidade, então, para chat interativo com latência abaixo de 1 segundo ou muitos usuários simultâneos, use uma GPU.' },
             { q: 'Quais modelos só com CPU lidam melhor com contexto longo?', a: 'No Ollama, Gemma 4 E2B, Phi-4 Mini, Llama 3.2 3B e DeepSeek-R1 7B listam uma janela de contexto de 128K e o Qwen3 8B lista 40K. O contexto padrão do Ollama é de apenas 4096 tokens, a menos que você defina `OLLAMA_CONTEXT_LENGTH`. Um contexto longo não é de graça numa CPU: o processamento do prompt cresce com o número de tokens carregados e o KV cache aumenta, então uma janela muito longa pode levar minutos para ser preenchida antes de o primeiro token aparecer. Se você não precisa da janela inteira, limite-a com `OLLAMA_CONTEXT_LENGTH` e as respostas voltam bem mais rápido.' },
             { q: 'Uma CPU consegue rodar um modelo de mistura de especialistas como o Qwen3 30B-A3B ou o gpt-oss 20B?', a: 'Sim, se o arquivo inteiro couber na RAM. O Ollama lista o qwen3:30b com 19 GB (um modelo MoE de 30,5B parâmetros com 3,3B ativados por token, segundo a ficha do modelo da Qwen) e o gpt-oss:20b com 14 GB, que, segundo o Ollama, pode rodar em sistemas com apenas 16 GB de memória. Como cada token lê só os especialistas ativos, o teto de largura de banda pode ser mais alto que o de um modelo denso do mesmo tamanho de arquivo; a PromptQuorum, porém, não mediu esses modelos em CPU, então teste com `ollama run <model> --verbose` antes de contar com eles em um chat ao vivo.' },
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/pt/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Melhor LLM Geral para CPU (3,8B, 2,5 GB, est. 15–25 tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Melhor LLM Geral para CPU (3,8B, 2,5 GB, est. 15–32 tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — Menor Arquivo Daqui (2,0 GB, est. 18–30 tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — Contexto de 128K e Entrada de Imagem (4,6 GB, est. 8–14 tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — Opção de Qualidade para 16 GB de RAM (5,2 GB, est. 8–15 tok/s)' },
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Qual a velocidade da inferência só com CPU em comparação com uma GPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Para o Phi-4 Mini (arquivo de 2,5 GB), o teto da CPU é de cerca de 20 tok/s em DDR4-3200 dual-channel (51,2 GB/s) e de cerca de 36 tok/s em DDR5-5600 dual-channel (89,6 GB/s); a estimativa da PromptQuorum é de 15–25 tok/s na prática. Uma GPU dedicada tem muito mais largura de banda de memória (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), então costuma ser 5–10× mais rápida ou mais. São estimativas, não medições de laboratório.',
+              'text': 'Para o Phi-4 Mini (arquivo de 2,5 GB), o teto da CPU é de cerca de 20 tok/s em DDR4-3200 dual-channel (51,2 GB/s) e de cerca de 36 tok/s em DDR5-5600 dual-channel (89,6 GB/s); a estimativa da PromptQuorum é de 15–32 tok/s na prática. Uma GPU dedicada tem muito mais largura de banda de memória (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s), então costuma ser 5–10× mais rápida ou mais. São estimativas, não medições de laboratório.',
             },
           },
           {
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'A inferência na CPU usa a GPU em algum momento?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Não, se você a desativar. Com `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (GPUs Vulkan) ou `--n-gpu-layers 0` no llama.cpp, a inferência roda só na CPU e na RAM do sistema. Confira a coluna PROCESSOR do `ollama ps` para confirmar.',
+              'text': 'Não, se você a desativar. Com `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (GPUs Vulkan) ou `--n-gpu-layers 0` no llama.cpp, a inferência roda só na CPU e na RAM do sistema. Confira a coluna PROCESSOR do `ollama ps` para confirmar; ela deve indicar `100% CPU`.',
             },
           },
           {
@@ -1747,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'A inferência só com CPU é estável?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ela evita falhas específicas de GPU, como travamentos de driver e erros de falta de memória da GPU. O principal risco que resta é a RAM do sistema acabar, o que empurra o modelo para o swap e reduz muito a velocidade de geração; você controla isso pela escolha do modelo e pelo tamanho do contexto.',
+              'text': 'Ela pode evitar falhas específicas de GPU, como travamentos de driver e erros de falta de memória da GPU. O principal risco que resta é a RAM do sistema acabar, o que empurra o modelo para o swap e reduz muito a velocidade de geração; você controla isso pela escolha do modelo e pelo tamanho do contexto.',
             },
           },
           {
@@ -1787,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quais são os riscos de segurança da inferência só com CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Rodar localmente significa que os prompts não precisam sair da sua máquina, o que elimina o risco de transmissão de uma API na nuvem. Os riscos que restam são os de qualquer software local: mantenha o sistema operacional atualizado e a máquina fisicamente protegida, porque dados sensíveis ainda podem ficar sem criptografia no disco.',
+              'text': 'Rodar localmente significa que os prompts não precisam sair da sua máquina, o que pode eliminar a etapa de transmissão para uma API na nuvem. Os riscos que restam são os de qualquer software local: mantenha o sistema operacional atualizado e a máquina fisicamente protegida, porque dados sensíveis ainda podem ficar sem criptografia no disco.',
             },
           },
           {
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Qual é o melhor LLM só com CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Entre os modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) é a melhor escolha geral, a cerca de 15–25 tok/s estimados. Para o menor arquivo, o Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para qualidade com 16 GB de RAM, o Qwen3 8B (5,2 GB, est. 8–15 tok/s). O Gemma 4 E2B tem um download de 4,6 GB, então não é a escolha para velocidade.',
+              'text': 'Entre os modelos comparados aqui, o Phi-4 Mini (3,8B, arquivo de 2,5 GB) é a melhor escolha geral, a cerca de 15–32 tok/s estimados. Para o menor arquivo, o Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Para qualidade com 16 GB de RAM, o Qwen3 8B (5,2 GB, est. 8–15 tok/s). O Gemma 4 E2B tem um download de 4,6 GB, então não é a escolha para velocidade.',
             },
           },
           {
@@ -1835,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Como ativo o modo só CPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No Ollama, execute `ollama run phi4-mini`; ele usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina com GPU, defina `CUDA_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. No llama.cpp, use `--n-gpu-layers 0`. No LM Studio, ajuste o GPU offload para 0 camadas. Confirme com `ollama ps`.',
+              'text': 'No Ollama, execute `ollama run phi4-mini`; ele usa a CPU quando não encontra uma GPU compatível. Para forçar a CPU em uma máquina com GPU, defina `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. No llama.cpp, use `--n-gpu-layers 0`. No LM Studio, ajuste o GPU offload para 0 camadas. Confirme com `ollama ps`.',
             },
           },
           {
@@ -1879,15 +1879,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'Bestes reines CPU-LLM 2026: 5 Modelle, keine GPU nötig',
-      seoTitle: 'CPU-LLM 2026: Phi-4 Mini geschätzt 15–25 Tok/s, ohne GPU',
-      intro: 'Reine CPU-Inferenz ist für 3–8B-Modelle auf einem modernen PC mit 8–32 GB RAM praxistauglich. Unter den fünf hier verglichenen Modellen läuft Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–25 Tok/s bei Dual-Channel-RAM, Llama 3.2 3B (2,0 GB) mit geschätzt 18–30 Tok/s und Qwen3 8B (5,2 GB) mit geschätzt 8–15 Tok/s. Das sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen. Starten Sie sie ohne GPU über Ollama, LM Studio oder llama.cpp.',
-      metaDescription: 'Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–25 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf.',
+      seoTitle: 'CPU-LLM 2026: Phi-4 Mini geschätzt 15–32 Tok/s, ohne GPU',
+      intro: 'Reine CPU-Inferenz ist für 3–8B-Modelle auf einem modernen PC mit 8–32 GB RAM praxistauglich. Unter den fünf hier verglichenen Modellen läuft Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–32 Tok/s bei Dual-Channel-DDR4/DDR5-RAM, Llama 3.2 3B (2,0 GB) mit geschätzt 18–30 Tok/s und Qwen3 8B (5,2 GB) mit geschätzt 8–15 Tok/s. Das sind PromptQuorum-Schätzungen aus der Speicherbandbreite, keine Labormessungen. Starten Sie sie ohne GPU über Ollama, LM Studio oder llama.cpp.',
+      metaDescription: 'Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–32 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-de.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**Reine CPU-Inferenz funktioniert mit 3–8B-Modellen auf einem modernen PC mit 8–32 GB RAM. Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) die beste Allround-Wahl: geschätzt 15–25 Tok/s bei Dual-Channel-RAM (PromptQuorum-Schätzung, keine Labormessung).**',
+      leadAnswerBlock: '**Reine CPU-Inferenz funktioniert mit 3–8B-Modellen auf einem modernen PC mit 8–32 GB RAM. Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) die beste Allround-Wahl: geschätzt 15–32 Tok/s bei Dual-Channel-DDR4/DDR5-RAM (PromptQuorum-Schätzung, keine Labormessung).**',
       audience: 'Nutzer mit älterer Hardware, Raspberry-Pi-Nutzer und alle ohne dedizierte GPU, die praxistaugliche lokale LLM-Inferenz suchen.',
       readTime: '8 Min. Lesezeit',
       educationalLevel: 'Beginner',
@@ -1910,15 +1910,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini (3,8B, 2,5 GB Datei) läuft auf einem reinen CPU-PC mit Dual-Channel-RAM mit geschätzt 15–25 Tok/s und ist damit 2026 die beste Allround-Wahl für reinen CPU-Betrieb unter den fünf hier verglichenen Modellen.' },
+            { type: 'one-sentence', text: 'Phi-4 Mini (3,8B, 2,5 GB Datei) läuft auf einem reinen CPU-PC mit Dual-Channel-RAM mit geschätzt 15–32 Tok/s und ist damit 2026 die beste Allround-Wahl für reinen CPU-Betrieb unter den fünf hier verglichenen Modellen.' },
             { type: 'plain-terms', text: 'CPU-only-LLMs sind KI-Modelle, die vollständig auf dem Prozessor und dem normalen Arbeitsspeicher Ihres Computers laufen, ganz ohne Grafikkarte. Sie eignen sich für ältere PCs, Laptops ohne GPU und Geräte der Raspberry-Pi-Klasse. Die Geschwindigkeit hängt vor allem davon ab, wie schnell der RAM das Modell liefern kann, daher erzeugt eine kleinere Modelldatei schneller Text.' },
           ],
           items: [
             'Reine CPU-Inferenz funktioniert für 3–8B-Modelle auf einem modernen PC mit 8–32 GB RAM.',
-            'Beste CPU-Modelle hier: Phi-4 Mini (3,8B, 2,5 GB Datei, geschätzt 15–25 Tok/s), Llama 3.2 3B (2,0 GB, geschätzt 18–30 Tok/s), Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Alle Geschwindigkeiten sind PromptQuorum-Schätzungen für Dual-Channel-RAM von DDR4-3200 bis DDR5-5600, keine Labormessungen.',
+            'Beste CPU-Modelle hier: Phi-4 Mini (3,8B, 2,5 GB Datei, geschätzt 15–32 Tok/s), Llama 3.2 3B (2,0 GB, geschätzt 18–30 Tok/s), Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Alle Geschwindigkeiten sind PromptQuorum-Schätzungen für Dual-Channel-RAM von DDR4-3200 bis DDR5-5600, keine Labormessungen.',
             'Geschwindigkeitsregel: Token pro Sekunde liegen höchstens bei Speicherbandbreite ÷ Modelldateigröße. Dual-Channel-DDR4-3200 liefert 51,2 GB/s, Dual-Channel-DDR5-5600 liefert 89,6 GB/s, und Single-Channel-RAM halbiert das Ergebnis.',
             'Eine dedizierte GPU hat die 7–20-fache Speicherbandbreite von Dual-Channel-DDR4-3200 (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s) und ist daher typischerweise 5–10-mal schneller oder mehr, doch CPU-Inferenz braucht kein VRAM, nur Arbeitsspeicher.',
-            'Reinen CPU-Betrieb erzwingen Sie mit `CUDA_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0` in Ollama bzw. mit `--n-gpu-layers 0` in llama.cpp.',
+            'Reinen CPU-Betrieb erzwingen Sie mit `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0` in Ollama bzw. mit `--n-gpu-layers 0` in llama.cpp.',
             'CPU-Inferenz eignet sich für Offline-Arbeit, Stapelverarbeitung, Prototypen und Edge-Geräte; für Fine-Tuning ist sie zu langsam.',
           ],
         },
@@ -1938,9 +1938,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: 'Welche CPU-only-LLMs sind 2026 die besten?',
-          content: '**Unter den fünf hier verglichenen Modellen ist Phi-4 Mini (3,8B, Q4_K_M) 2026 die beste Allround-Wahl für reinen CPU-Betrieb: geschätzt 15–25 Tok/s bei Dual-Channel-RAM aus einer 2,5 GB großen Datei.** Die Tabelle listet die fünf Modelle nach Dateigröße, RAM-Bedarf und geschätzter Geschwindigkeit. Die Geschwindigkeiten sind eigene PromptQuorum-Schätzungen, abgeleitet aus der Obergrenze der Speicherbandbreite (Dual-Channel-DDR4-3200 = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, geteilt durch die Ollama-Dateigröße), für einen Desktop mit 16 GB Dual-Channel-RAM; es sind keine Labormessungen. Single-Channel-RAM halbiert das Ergebnis. Bei Gemma 4 E2B ist die Schätzung am unsichersten, weil ein Teil der Datei aus Embedding-Tabellen besteht und die 4,6 GB dem Tag `gemma4:e2b-it-q4_K_M` entsprechen, während Ollama den einfachen Tag `gemma4:e2b` mit 4,6–7,5 GB listet (gelesen am 23. Dezember 2026); prüfen Sie daher die Größe, die Sie tatsächlich herunterladen. DeepSeek-R1 7B und Qwen3 8B können vor der Antwort eine Gedankenkette ausgeben, und jedes dieser Token kostet CPU-Zeit. Prüfen Sie die Geschwindigkeit auf Ihrem eigenen Rechner mit `ollama run <model> --verbose`.',
+          content: '**Unter den fünf hier verglichenen Modellen ist Phi-4 Mini (3,8B, Q4_K_M) 2026 die beste Allround-Wahl für reinen CPU-Betrieb: geschätzt 15–32 Tok/s bei Dual-Channel-DDR4/DDR5-RAM aus einer 2,5 GB großen Datei.** Die Tabelle listet die fünf Modelle nach Dateigröße, RAM-Bedarf und geschätzter Geschwindigkeit. Die Geschwindigkeiten sind eigene PromptQuorum-Schätzungen, abgeleitet aus der Obergrenze der Speicherbandbreite (Dual-Channel-DDR4-3200 = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, geteilt durch die Ollama-Dateigröße), für einen Desktop mit 16 GB Dual-Channel-RAM; es sind keine Labormessungen. Single-Channel-RAM halbiert das Ergebnis. Bei Gemma 4 E2B ist die Schätzung am unsichersten, weil ein Teil der Datei aus Embedding-Tabellen besteht und die 4,6 GB dem Tag `gemma4:e2b-it-q4_K_M` entsprechen, während Ollama den einfachen Tag `gemma4:e2b` mit 4,6–7,5 GB listet (gelesen am 23. Dezember 2026); prüfen Sie daher die Größe, die Sie tatsächlich herunterladen. DeepSeek-R1 7B und Qwen3 8B können vor der Antwort eine Gedankenkette ausgeben, und jedes dieser Token kostet CPU-Zeit. Prüfen Sie die Geschwindigkeit auf Ihrem eigenen Rechner mit `ollama run <model> --verbose`.',
           rows: [
-            { 'Modell': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Parameter': '3,8B', 'Datei (Ollama)': '2,5 GB', 'Min. RAM': '3 GB', 'Geschätzt Tok/s': '15–25', 'Am besten für': 'Allgemeiner Chat, Code-Hilfe' },
+            { 'Modell': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Parameter': '3,8B', 'Datei (Ollama)': '2,5 GB', 'Min. RAM': '3 GB', 'Geschätzt Tok/s': '15–32', 'Am besten für': 'Allgemeiner Chat, Code-Hilfe' },
             { 'Modell': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'Parameter': '3B', 'Datei (Ollama)': '2,0 GB', 'Min. RAM': '2,5–3 GB', 'Geschätzt Tok/s': '18–30', 'Am besten für': 'Kleinste Datei, ausgewogen' },
             { 'Modell': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'Parameter': '2,3B eff. / 5,1B gesamt', 'Datei (Ollama)': '4,6 GB', 'Min. RAM': '5–6 GB', 'Geschätzt Tok/s': '8–14', 'Am besten für': '128K Kontext, Bildeingabe' },
             { 'Modell': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'Parameter': '8B', 'Datei (Ollama)': '5,2 GB', 'Min. RAM': '6 GB', 'Geschätzt Tok/s': '8–15', 'Am besten für': 'Höhere Qualität, 16 GB RAM' },
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'Wie aktivieren Sie die reine CPU-Inferenz?',
-          content: '**Ollama (am einfachsten):** Führen Sie `ollama run phi4-mini` aus. Ollama nutzt die CPU, wenn es keine unterstützte GPU findet. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie vor dem Start von Ollama `CUDA_VISIBLE_DEVICES=-1` (NVIDIA) oder `OLLAMA_VULKAN=0` (Vulkan-GPUs, einschließlich einiger integrierter GPUs) und prüfen dann die Spalte PROCESSOR von `ollama ps`. **LM Studio:** Stellen Sie beim Laden des Modells den GPU-Offload-Regler auf 0 Layer. **llama.cpp:** Mit `--n-gpu-layers 0` deaktivieren Sie das GPU-Offloading.',
+          content: '**Ollama (am einfachsten):** Führen Sie `ollama run phi4-mini` aus. Ollama nutzt die CPU, wenn es keine unterstützte GPU findet. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie vor dem Start von Ollama `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm) oder `OLLAMA_VULKAN=0` (Vulkan-GPUs, einschließlich einiger integrierter GPUs) und prüfen dann die Spalte PROCESSOR von `ollama ps`. **LM Studio:** Stellen Sie beim Laden des Modells den GPU-Offload-Regler auf 0 Layer. **llama.cpp:** Mit `--n-gpu-layers 0` deaktivieren Sie das GPU-Offloading.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -2031,22 +2031,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'Häufige Fragen zu reinen CPU-LLMs',
           faqs: [
-            { q: 'Wie schnell ist reine CPU-Inferenz im Vergleich zu einer GPU?', a: 'Für Phi-4 Mini (2,5 GB Datei) liegt die CPU-Obergrenze bei etwa 20 Tok/s mit Dual-Channel-DDR4-3200 (51,2 GB/s) und bei etwa 36 Tok/s mit Dual-Channel-DDR5-5600 (89,6 GB/s); die PromptQuorum-Schätzung für die Praxis liegt bei 15–25 Tok/s. Eine dedizierte GPU hat weit mehr Speicherbandbreite (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s) und ist daher typischerweise 5–10-mal schneller oder mehr. Das sind Schätzungen, keine Labormessungen.' },
+            { q: 'Wie schnell ist reine CPU-Inferenz im Vergleich zu einer GPU?', a: 'Für Phi-4 Mini (2,5 GB Datei) liegt die CPU-Obergrenze bei etwa 20 Tok/s mit Dual-Channel-DDR4-3200 (51,2 GB/s) und bei etwa 36 Tok/s mit Dual-Channel-DDR5-5600 (89,6 GB/s); die PromptQuorum-Schätzung für die Praxis liegt bei 15–32 Tok/s. Eine dedizierte GPU hat weit mehr Speicherbandbreite (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s) und ist daher typischerweise 5–10-mal schneller oder mehr. Das sind Schätzungen, keine Labormessungen.' },
             { q: 'Welches ist das kleinste Modell, das auf der CPU noch kohärente Ausgaben liefert?', a: 'Unterhalb von etwa 2B Parametern sinkt die Qualität schnell. Llama 3.2 3B (2,0 GB Datei) und Phi-4 Mini (3,8B, 2,5 GB) sind die kleinsten Empfehlungen in diesem Leitfaden und liefern brauchbaren Chat mit 8 GB RAM. Für noch kleinere Dateien siehe den Leitfaden zu den [schnellsten lokalen LLMs für Low-End-PCs](/de/local-llms/fastest-local-llms-low-end-pcs). Auf einem Intel-i5-Laptop mit rund 12 GB RAM maß It\'s FOSS (gelesen am 23. Dezember 2026) etwa 34–36 Tok/s für Qwen 3 0.6B und etwa 18,6 Tok/s für Gemma 3 1B, gegenüber etwa 6,9 Tok/s für Phi 4 Mini; das sind Einzelergebnisse, und die kleineren Modelle sind schneller, die Qualität sinkt aber wie oben beschrieben.' },
             { q: 'Kann ich ein 13B-Modell auf der CPU ausführen?', a: 'Ja, aber es ist langsam. Ein 13B-Modell in Q4_K_M ist eine Datei von grob 8 GB und braucht 12 GB oder mehr Arbeitsspeicher. Die Bandbreitenobergrenze liegt bei etwa 6 Tok/s mit Dual-Channel-DDR4-3200 (51,2 ÷ 8) und bei etwa 11 Tok/s mit DDR5-5600; die reale Geschwindigkeit liegt darunter. Das eignet sich eher für Stapelverarbeitung als für Live-Chat.' },
-            { q: 'Nutzt CPU-Inferenz die GPU überhaupt?', a: 'Nicht, wenn Sie sie abschalten. Mit `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (Vulkan-GPUs) oder llama.cpp `--n-gpu-layers 0` läuft die Inferenz ausschließlich auf der CPU und im Arbeitsspeicher. Prüfen Sie zur Bestätigung die Spalte PROCESSOR von `ollama ps`.' },
-            { q: 'Ist reine CPU-Inferenz stabil?', a: 'Sie vermeidet GPU-spezifische Fehlerbilder wie Treiberabstürze und GPU-Speicherfehler. Das wichtigste verbleibende Risiko ist, dass der Arbeitsspeicher ausgeht, wodurch das Modell in den Swap gedrängt wird und die Erzeugung stark einbricht; das steuern Sie über Modellwahl und Kontextlänge.' },
+            { q: 'Nutzt CPU-Inferenz die GPU überhaupt?', a: 'Nicht, wenn Sie sie abschalten. Mit `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (Vulkan-GPUs) oder llama.cpp `--n-gpu-layers 0` läuft die Inferenz ausschließlich auf der CPU und im Arbeitsspeicher. Prüfen Sie zur Bestätigung die Spalte PROCESSOR von `ollama ps`; sie sollte `100% CPU` anzeigen.' },
+            { q: 'Ist reine CPU-Inferenz stabil?', a: 'Sie kann GPU-spezifische Fehlerbilder wie Treiberabstürze und GPU-Speicherfehler vermeiden. Das wichtigste verbleibende Risiko ist, dass der Arbeitsspeicher ausgeht, wodurch das Modell in den Swap gedrängt wird und die Erzeugung stark einbricht; das steuern Sie über Modellwahl und Kontextlänge.' },
             { q: 'Muss ich Einstellungen für Apple-Silicon-CPUs anpassen?', a: 'In der Regel nicht. Ollama nutzt standardmäßig die Apple-GPU über Metal und den vereinheitlichten Speicher des Chips, ein Mac ist also kein CPU-only-Fall. Die Speicherbandbreite variiert je nach Chip, es gilt aber dieselbe Regel: Token pro Sekunde ≈ Speicherbandbreite ÷ Modelldateigröße.' },
             { q: 'Wie viel VRAM braucht ein 7B-Modell im reinen CPU-Modus?', a: 'Null dediziertes VRAM. Ein 7B-Modell in Q4_K_M (die Ollama-Datei deepseek-r1:7b ist 4,7 GB groß) braucht grob 6 GB Arbeitsspeicher, um komfortabel zu laufen. Das ist der Kernvorteil reiner CPU-Inferenz: keine GPU und kein VRAM erforderlich.' },
             { q: 'Kann ich ein LLM auf der CPU feinabstimmen?', a: 'Technisch ja, aber unpraktisch: Das Training ist auf einer CPU weit langsamer als auf einer GPU. Nutzen Sie den reinen CPU-Modus für die Inferenz und wechseln Sie für jedes Fine-Tuning oder Training auf eine GPU.' },
             { q: 'Kann ich mehrere Modelle gleichzeitig auf der CPU ausführen?', a: 'Technisch möglich, wenn der RAM reicht, aber nicht praktikabel. Gemeinsam geladene Modelle konkurrieren um dieselbe Speicherbandbreite, sodass jedes langsamer erzeugt. Führen Sie für die beste Geschwindigkeit ein Modell nach dem anderen aus, und lesen Sie bei mehreren Anfragen `OLLAMA_NUM_PARALLEL` und `OLLAMA_KEEP_ALIVE` im Ollama-FAQ nach.' },
-            { q: 'Welche Sicherheitsrisiken hat reine CPU-Inferenz?', a: 'Lokaler Betrieb bedeutet, dass Prompts Ihren Rechner nicht verlassen müssen, was das Übertragungsrisiko einer Cloud-API entfallen lässt. Die verbleibenden Risiken sind die jeder lokalen Software: Halten Sie das Betriebssystem aktuell und den Rechner physisch gesichert, denn sensible Daten können weiterhin unverschlüsselt auf der Festplatte liegen.' },
+            { q: 'Welche Sicherheitsrisiken hat reine CPU-Inferenz?', a: 'Lokaler Betrieb bedeutet, dass Prompts Ihren Rechner nicht verlassen müssen, was den Übertragungsschritt zu einer Cloud-API entfallen lassen kann. Die verbleibenden Risiken sind die jeder lokalen Software: Halten Sie das Betriebssystem aktuell und den Rechner physisch gesichert, denn sensible Daten können weiterhin unverschlüsselt auf der Festplatte liegen.' },
             { q: 'Gibt es bei der CPU-Inferenz einen Geschwindigkeitsunterschied zwischen Ollama und llama.cpp?', a: 'PromptQuorum hat dazu keine eigenen Zahlen erhoben. Ollama baut auf llama.cpp auf, beide nutzen also dieselbe Art von CPU-Optimierungen, und ein Unterschied entsteht vor allem durch Thread-Verwaltung und Standardeinstellungen. Beginnen Sie mit den Ollama-Standardwerten und nutzen Sie llama.cpp, wenn Sie feinere Flags wie `-t` brauchen. Vergleichen Sie beide auf Ihrem eigenen Rechner mit `ollama run <model> --verbose`.' },
             { q: 'Ist reine CPU-Inferenz auf einem alten Laptop mit 8–10 GB RAM praxistauglich?', a: 'Ja, mit einem kleinen Modell. Llama 3.2 3B (2,0 GB) oder Phi-4 Mini (2,5 GB) passen in 8–10 GB RAM. Auf einem Single-Channel-DDR4-3200-Laptop liegt die Obergrenze bei etwa 10 Tok/s für Phi-4 Mini, rechnen Sie also mit geschätzt 5–10 Tok/s: gut für einen schlanken Chatbot oder Stapelarbeit, zu langsam für schnellen Chat im Wechsel.' },
             { q: 'Können CPUs LLMs ausführen?', a: 'Ja. Moderne CPUs (zum Beispiel Intel Core der 10. Generation oder neuer, AMD Ryzen 5000 oder neuer) können 3–8B-Modelle je nach Modellgröße mit geschätzt 8–30 Tok/s bei Dual-Channel-RAM ausführen. Das ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, braucht aber kein dediziertes VRAM.' },
-            { q: 'Was ist das beste reine CPU-LLM?', a: 'Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–25 Tok/s die beste Allround-Wahl. Für die kleinste Datei Llama 3.2 3B (2,0 GB, geschätzt 18–30 Tok/s). Für Qualität mit 16 GB RAM Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Gemma 4 E2B hat einen 4,6-GB-Download und ist daher nicht die Tempo-Wahl.' },
+            { q: 'Was ist das beste reine CPU-LLM?', a: 'Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–32 Tok/s die beste Allround-Wahl. Für die kleinste Datei Llama 3.2 3B (2,0 GB, geschätzt 18–30 Tok/s). Für Qualität mit 16 GB RAM Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Gemma 4 E2B hat einen 4,6-GB-Download und ist daher nicht die Tempo-Wahl.' },
             { q: 'Wie viel RAM brauche ich für reine CPU-Inferenz?', a: 'Nutzen Sie die Regel: Modelldateigröße + etwa 500 MB Overhead, plus mehr bei langem Kontext. Phi-4 Mini (2,5 GB) braucht etwa 3 GB, Llama 3.2 3B (2,0 GB) etwa 2,5–3 GB, Gemma 4 E2B (4,6 GB) etwa 5–6 GB und Qwen3 8B (5,2 GB) etwa 6 GB.' },
-            { q: 'Wie aktiviere ich den CPU-only-Modus?', a: 'Führen Sie in Ollama `ollama run phi4-mini` aus; es nutzt die CPU, wenn keine unterstützte GPU gefunden wird. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie `CUDA_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0`. In llama.cpp verwenden Sie `--n-gpu-layers 0`. In LM Studio stellen Sie den GPU-Offload auf 0 Layer. Bestätigen Sie mit `ollama ps`.' },
+            { q: 'Wie aktiviere ich den CPU-only-Modus?', a: 'Führen Sie in Ollama `ollama run phi4-mini` aus; es nutzt die CPU, wenn keine unterstützte GPU gefunden wird. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0`. In llama.cpp verwenden Sie `--n-gpu-layers 0`. In LM Studio stellen Sie den GPU-Offload auf 0 Layer. Bestätigen Sie mit `ollama ps`.' },
             { q: 'Ist CPU-Inferenz für den Produktivbetrieb praktikabel?', a: 'Ja, wenn Sie keine Echtzeit-Latenz brauchen. Stapelverarbeitung, asynchrone APIs und Offline-Workflows laufen auf einer CPU. Eine CPU bedient einen Nutzer mit geringer Geschwindigkeit; für interaktiven Chat mit Latenz unter 1 Sekunde oder viele gleichzeitige Nutzer verwenden Sie eine GPU.' },
             { q: 'Welche reinen CPU-Modelle kommen am besten mit langem Kontext zurecht?', a: 'Bei Ollama nennen Gemma 4 E2B, Phi-4 Mini, Llama 3.2 3B und DeepSeek-R1 7B ein Kontextfenster von 128K und Qwen3 8B 40K. Der Standardkontext von Ollama beträgt nur 4096 Token, sofern Sie nicht `OLLAMA_CONTEXT_LENGTH` setzen. Ein langer Kontext ist auf einer CPU nicht gratis: Die Prompt-Verarbeitung skaliert mit der Zahl der geladenen Token, und der KV-Cache wächst, sodass ein sehr langes Fenster Minuten zum Füllen brauchen kann, bevor das erste Token erscheint. Wenn Sie nicht das ganze Fenster brauchen, begrenzen Sie es mit `OLLAMA_CONTEXT_LENGTH`, dann kommen Antworten spürbar schneller.' },
             { q: 'Kann eine CPU ein Mixture-of-Experts-Modell wie Qwen3 30B-A3B oder gpt-oss 20B ausführen?', a: 'Ja, wenn die ganze Datei in den RAM passt. Ollama listet qwen3:30b mit 19 GB (ein MoE-Modell mit 30,5B Parametern, von denen laut Modellkarte von Qwen 3,3B pro Token aktiviert werden) und gpt-oss:20b mit 14 GB, das laut Ollama auf Systemen mit nur 16 GB Speicher laufen kann. Weil jedes Token nur die aktiven Experten liest, kann die Bandbreitenobergrenze höher liegen als bei einem dichten Modell derselben Dateigröße; PromptQuorum hat diese Modelle jedoch nicht auf einer CPU gemessen, testen Sie daher mit `ollama run <model> --verbose`, bevor Sie sich für Live-Chat darauf verlassen.' },
@@ -2134,7 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/de/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Bestes Allround-CPU-LLM (3,8B, 2,5 GB, geschätzt 15–25 Tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — Bestes Allround-CPU-LLM (3,8B, 2,5 GB, geschätzt 15–32 Tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — Kleinste Datei hier (2,0 GB, geschätzt 18–30 Tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — 128K Kontext und Bildeingabe (4,6 GB, geschätzt 8–14 Tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — Qualitätsoption für 16 GB RAM (5,2 GB, geschätzt 8–15 Tok/s)' },
@@ -2150,7 +2150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Wie schnell ist reine CPU-Inferenz im Vergleich zu einer GPU?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Für Phi-4 Mini (2,5 GB Datei) liegt die CPU-Obergrenze bei etwa 20 Tok/s mit Dual-Channel-DDR4-3200 (51,2 GB/s) und bei etwa 36 Tok/s mit Dual-Channel-DDR5-5600 (89,6 GB/s); die PromptQuorum-Schätzung für die Praxis liegt bei 15–25 Tok/s. Eine dedizierte GPU hat weit mehr Speicherbandbreite (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s) und ist daher typischerweise 5–10-mal schneller oder mehr. Das sind Schätzungen, keine Labormessungen.',
+              'text': 'Für Phi-4 Mini (2,5 GB Datei) liegt die CPU-Obergrenze bei etwa 20 Tok/s mit Dual-Channel-DDR4-3200 (51,2 GB/s) und bei etwa 36 Tok/s mit Dual-Channel-DDR5-5600 (89,6 GB/s); die PromptQuorum-Schätzung für die Praxis liegt bei 15–32 Tok/s. Eine dedizierte GPU hat weit mehr Speicherbandbreite (RTX 3060: 360 GB/s, RTX 4090: 1.008 GB/s) und ist daher typischerweise 5–10-mal schneller oder mehr. Das sind Schätzungen, keine Labormessungen.',
             },
           },
           {
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Nutzt CPU-Inferenz die GPU überhaupt?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Nicht, wenn Sie sie abschalten. Mit `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (Vulkan-GPUs) oder llama.cpp `--n-gpu-layers 0` läuft die Inferenz ausschließlich auf der CPU und im Arbeitsspeicher. Prüfen Sie zur Bestätigung die Spalte PROCESSOR von `ollama ps`.',
+              'text': 'Nicht, wenn Sie sie abschalten. Mit `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (Vulkan-GPUs) oder llama.cpp `--n-gpu-layers 0` läuft die Inferenz ausschließlich auf der CPU und im Arbeitsspeicher. Prüfen Sie zur Bestätigung die Spalte PROCESSOR von `ollama ps`; sie sollte `100% CPU` anzeigen.',
             },
           },
           {
@@ -2182,7 +2182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist reine CPU-Inferenz stabil?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Sie vermeidet GPU-spezifische Fehlerbilder wie Treiberabstürze und GPU-Speicherfehler. Das wichtigste verbleibende Risiko ist, dass der Arbeitsspeicher ausgeht, wodurch das Modell in den Swap gedrängt wird und die Erzeugung stark einbricht; das steuern Sie über Modellwahl und Kontextlänge.',
+              'text': 'Sie kann GPU-spezifische Fehlerbilder wie Treiberabstürze und GPU-Speicherfehler vermeiden. Das wichtigste verbleibende Risiko ist, dass der Arbeitsspeicher ausgeht, wodurch das Modell in den Swap gedrängt wird und die Erzeugung stark einbricht; das steuern Sie über Modellwahl und Kontextlänge.',
             },
           },
           {
@@ -2222,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Welche Sicherheitsrisiken hat reine CPU-Inferenz?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Lokaler Betrieb bedeutet, dass Prompts Ihren Rechner nicht verlassen müssen, was das Übertragungsrisiko einer Cloud-API entfallen lässt. Die verbleibenden Risiken sind die jeder lokalen Software: Halten Sie das Betriebssystem aktuell und den Rechner physisch gesichert, denn sensible Daten können weiterhin unverschlüsselt auf der Festplatte liegen.',
+              'text': 'Lokaler Betrieb bedeutet, dass Prompts Ihren Rechner nicht verlassen müssen, was den Übertragungsschritt zu einer Cloud-API entfallen lassen kann. Die verbleibenden Risiken sind die jeder lokalen Software: Halten Sie das Betriebssystem aktuell und den Rechner physisch gesichert, denn sensible Daten können weiterhin unverschlüsselt auf der Festplatte liegen.',
             },
           },
           {
@@ -2254,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Was ist das beste reine CPU-LLM?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–25 Tok/s die beste Allround-Wahl. Für die kleinste Datei Llama 3.2 3B (2,0 GB, geschätzt 18–30 Tok/s). Für Qualität mit 16 GB RAM Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Gemma 4 E2B hat einen 4,6-GB-Download und ist daher nicht die Tempo-Wahl.',
+              'text': 'Unter den hier verglichenen Modellen ist Phi-4 Mini (3,8B, 2,5 GB Datei) mit geschätzt 15–32 Tok/s die beste Allround-Wahl. Für die kleinste Datei Llama 3.2 3B (2,0 GB, geschätzt 18–30 Tok/s). Für Qualität mit 16 GB RAM Qwen3 8B (5,2 GB, geschätzt 8–15 Tok/s). Gemma 4 E2B hat einen 4,6-GB-Download und ist daher nicht die Tempo-Wahl.',
             },
           },
           {
@@ -2270,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Wie aktiviere ich den CPU-only-Modus?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Führen Sie in Ollama `ollama run phi4-mini` aus; es nutzt die CPU, wenn keine unterstützte GPU gefunden wird. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie `CUDA_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0`. In llama.cpp verwenden Sie `--n-gpu-layers 0`. In LM Studio stellen Sie den GPU-Offload auf 0 Layer. Bestätigen Sie mit `ollama ps`.',
+              'text': 'Führen Sie in Ollama `ollama run phi4-mini` aus; es nutzt die CPU, wenn keine unterstützte GPU gefunden wird. Um die CPU auf einem Rechner mit GPU zu erzwingen, setzen Sie `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` oder `OLLAMA_VULKAN=0`. In llama.cpp verwenden Sie `--n-gpu-layers 0`. In LM Studio stellen Sie den GPU-Offload auf 0 Layer. Bestätigen Sie mit `ollama ps`.',
             },
           },
           {
@@ -2314,15 +2314,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'Meilleur LLM local sur CPU seul 2026 : 5 modèles, sans GPU',
-      seoTitle: 'LLM sur CPU 2026 : Phi-4 Mini est. 15–25 tok/s, sans GPU',
-      intro: 'L\'inférence sur CPU seul est praticable pour les modèles de 3–8B sur un PC récent avec 8–32 GB de RAM. Parmi les cinq modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) tourne à environ 15–25 tok/s estimés avec une RAM double canal, Llama 3.2 3B (2,0 GB) à environ 18–30 tok/s estimés et Qwen3 8B (5,2 GB) à environ 8–15 tok/s estimés. Ce sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire. Lancez-les avec Ollama, LM Studio ou llama.cpp, sans GPU.',
-      metaDescription: 'Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-25 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse.',
+      seoTitle: 'LLM sur CPU 2026 : Phi-4 Mini est. 15–32 tok/s, sans GPU',
+      intro: 'L\'inférence sur CPU seul est praticable pour les modèles de 3–8B sur un PC récent avec 8–32 GB de RAM. Parmi les cinq modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) tourne à environ 15–32 tok/s estimés avec une RAM DDR4/DDR5 double canal, Llama 3.2 3B (2,0 GB) à environ 18–30 tok/s estimés et Qwen3 8B (5,2 GB) à environ 8–15 tok/s estimés. Ce sont des estimations PromptQuorum dérivées de la bande passante mémoire, pas des mesures de laboratoire. Lancez-les avec Ollama, LM Studio ou llama.cpp, sans GPU.',
+      metaDescription: 'Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-32 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-fr.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**L\'inférence sur CPU seul fonctionne avec des modèles de 3–8B sur un PC récent avec 8–32 GB de RAM. Parmi les modèles comparés, Phi-4 Mini (3,8B, 2,5 GB) est le meilleur choix polyvalent : environ 15–25 tok/s estimés en RAM double canal (estimation PromptQuorum, pas une mesure).**',
+      leadAnswerBlock: '**L\'inférence sur CPU seul fonctionne avec des modèles de 3–8B sur un PC récent avec 8–32 GB de RAM. Parmi les modèles comparés, Phi-4 Mini (3,8B, 2,5 GB) est le meilleur choix polyvalent : environ 15–32 tok/s estimés en RAM double canal (estimation PromptQuorum, pas une mesure).**',
       audience: 'Utilisateurs de matériel ancien, utilisateurs de Raspberry Pi et personnes sans GPU dédié qui cherchent une inférence LLM locale pratique.',
       readTime: '8 min de lecture',
       educationalLevel: 'Beginner',
@@ -2345,15 +2345,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini (3,8B, fichier de 2,5 GB) tourne à environ 15–25 tok/s estimés sur un PC double canal sans GPU, ce qui en fait le meilleur choix polyvalent sur CPU seul parmi les cinq modèles comparés ici en 2026.' },
+            { type: 'one-sentence', text: 'Phi-4 Mini (3,8B, fichier de 2,5 GB) tourne à environ 15–32 tok/s estimés sur un PC double canal sans GPU, ce qui en fait le meilleur choix polyvalent sur CPU seul parmi les cinq modèles comparés ici en 2026.' },
             { type: 'plain-terms', text: 'Les LLM sur CPU seul sont des modèles d\'IA qui s\'exécutent entièrement sur le processeur et la RAM ordinaire de votre ordinateur, sans carte graphique. Ils conviennent aux PC anciens, aux portables sans GPU et aux appareils de type Raspberry Pi. La vitesse dépend surtout de la rapidité avec laquelle votre RAM alimente le modèle : plus le fichier est petit, plus la génération est rapide.' },
           ],
           items: [
             'L\'inférence sur CPU seul fonctionne pour les modèles de 3–8B sur un PC récent avec 8–32 GB de RAM.',
-            'Meilleurs modèles CPU ici : Phi-4 Mini (3,8B, fichier de 2,5 GB, est. 15–25 tok/s), Llama 3.2 3B (2,0 GB, est. 18–30 tok/s), Qwen3 8B (5,2 GB, est. 8–15 tok/s). Toutes les vitesses sont des estimations PromptQuorum pour une RAM DDR4-3200 à DDR5-5600 double canal, pas des mesures de laboratoire.',
+            'Meilleurs modèles CPU ici : Phi-4 Mini (3,8B, fichier de 2,5 GB, est. 15–32 tok/s), Llama 3.2 3B (2,0 GB, est. 18–30 tok/s), Qwen3 8B (5,2 GB, est. 8–15 tok/s). Toutes les vitesses sont des estimations PromptQuorum pour une RAM DDR4-3200 à DDR5-5600 double canal, pas des mesures de laboratoire.',
             'Règle de vitesse : le nombre de tokens par seconde ne peut pas dépasser la bande passante mémoire ÷ la taille du fichier du modèle. La DDR4-3200 double canal offre 51,2 GB/s, la DDR5-5600 double canal 89,6 GB/s, et une RAM simple canal divise le résultat par deux.',
             'Un GPU dédié a une bande passante mémoire 7–20× supérieure à celle de la DDR4-3200 double canal (RTX 3060 : 360 GB/s, RTX 4090 : 1 008 GB/s) ; il est donc généralement 5–10× plus rapide, voire plus, mais l\'inférence sur CPU n\'exige pas de VRAM, seulement de la RAM système.',
-            'Forcez le mode CPU seul avec `CUDA_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0` dans Ollama, ou avec `--n-gpu-layers 0` dans llama.cpp.',
+            'Forcez le mode CPU seul avec `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0` dans Ollama, ou avec `--n-gpu-layers 0` dans llama.cpp.',
             'L\'inférence sur CPU convient au travail hors ligne, aux traitements par lots, aux prototypes et aux appareils edge ; elle est trop lente pour le fine-tuning.',
           ],
         },
@@ -2373,9 +2373,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: 'Quels sont les meilleurs LLM sur CPU seul en 2026 ?',
-          content: '**Parmi les cinq modèles comparés ici, Phi-4 Mini (3,8B, Q4_K_M) est le meilleur choix polyvalent sur CPU seul en 2026 : environ 15–25 tok/s estimés avec une RAM double canal, pour un fichier de 2,5 GB.** Le tableau classe les cinq modèles par taille de fichier, RAM requise et vitesse estimée. Les vitesses sont les propres estimations de PromptQuorum, dérivées du plafond de bande passante mémoire (DDR4-3200 double canal = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, divisé par la taille du fichier Ollama), pour un PC de bureau double canal de 16 GB ; ce ne sont pas des mesures de laboratoire. Une RAM simple canal divise le résultat par deux. Gemma 4 E2B est l\'estimation la moins certaine, car une partie de son fichier est constituée de tables d\'embeddings, et les 4,6 GB correspondent au tag `gemma4:e2b-it-q4_K_M`, alors qu\'Ollama indique le tag simple `gemma4:e2b` à 4,6–7,5 GB (lu le 23 décembre 2026) : confirmez donc la taille que vous téléchargez réellement. DeepSeek-R1 7B et Qwen3 8B peuvent afficher une chaîne de raisonnement avant la réponse, et chacun de ces tokens coûte du temps de CPU. Mesurez votre propre vitesse avec `ollama run <model> --verbose`.',
+          content: '**Parmi les cinq modèles comparés ici, Phi-4 Mini (3,8B, Q4_K_M) est le meilleur choix polyvalent sur CPU seul en 2026 : environ 15–32 tok/s estimés avec une RAM DDR4/DDR5 double canal, pour un fichier de 2,5 GB.** Le tableau classe les cinq modèles par taille de fichier, RAM requise et vitesse estimée. Les vitesses sont les propres estimations de PromptQuorum, dérivées du plafond de bande passante mémoire (DDR4-3200 double canal = 51,2 GB/s, DDR5-5600 = 89,6 GB/s, divisé par la taille du fichier Ollama), pour un PC de bureau double canal de 16 GB ; ce ne sont pas des mesures de laboratoire. Une RAM simple canal divise le résultat par deux. Gemma 4 E2B est l\'estimation la moins certaine, car une partie de son fichier est constituée de tables d\'embeddings, et les 4,6 GB correspondent au tag `gemma4:e2b-it-q4_K_M`, alors qu\'Ollama indique le tag simple `gemma4:e2b` à 4,6–7,5 GB (lu le 23 décembre 2026) : confirmez donc la taille que vous téléchargez réellement. DeepSeek-R1 7B et Qwen3 8B peuvent afficher une chaîne de raisonnement avant la réponse, et chacun de ces tokens coûte du temps de CPU. Mesurez votre propre vitesse avec `ollama run <model> --verbose`.',
           rows: [
-            { 'Modèle': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Paramètres': '3,8B', 'Fichier (Ollama)': '2,5 GB', 'RAM min.': '3 GB', 'tok/s est.': '15–25', 'Idéal pour': 'Chat général, aide au code' },
+            { 'Modèle': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'Paramètres': '3,8B', 'Fichier (Ollama)': '2,5 GB', 'RAM min.': '3 GB', 'tok/s est.': '15–32', 'Idéal pour': 'Chat général, aide au code' },
             { 'Modèle': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'Paramètres': '3B', 'Fichier (Ollama)': '2,0 GB', 'RAM min.': '2,5–3 GB', 'tok/s est.': '18–30', 'Idéal pour': 'Fichier le plus petit, équilibré' },
             { 'Modèle': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'Paramètres': '2,3B eff. / 5,1B total', 'Fichier (Ollama)': '4,6 GB', 'RAM min.': '5–6 GB', 'tok/s est.': '8–14', 'Idéal pour': 'Contexte 128K, entrée image' },
             { 'Modèle': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'Paramètres': '8B', 'Fichier (Ollama)': '5,2 GB', 'RAM min.': '6 GB', 'tok/s est.': '8–15', 'Idéal pour': 'Meilleure qualité, 16 GB de RAM' },
@@ -2429,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'Comment activer l\'inférence sur CPU seul ?',
-          content: '**Ollama (le plus simple) :** lancez `ollama run phi4-mini`. Ollama utilise le CPU lorsqu\'il ne trouve aucun GPU pris en charge. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1` (NVIDIA) ou `OLLAMA_VULKAN=0` (GPU Vulkan, y compris certains GPU intégrés) avant de démarrer Ollama, puis vérifiez la colonne PROCESSOR de `ollama ps`. **LM Studio :** réglez le curseur GPU offload sur 0 couche au chargement du modèle. **llama.cpp :** utilisez `--n-gpu-layers 0` pour désactiver le déchargement sur GPU.',
+          content: '**Ollama (le plus simple) :** lancez `ollama run phi4-mini`. Ollama utilise le CPU lorsqu\'il ne trouve aucun GPU pris en charge. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm) ou `OLLAMA_VULKAN=0` (GPU Vulkan, y compris certains GPU intégrés) avant de démarrer Ollama, puis vérifiez la colonne PROCESSOR de `ollama ps`. **LM Studio :** réglez le curseur GPU offload sur 0 couche au chargement du modèle. **llama.cpp :** utilisez `--n-gpu-layers 0` pour désactiver le déchargement sur GPU.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -2466,22 +2466,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'Questions fréquentes sur les LLM sur CPU seul',
           faqs: [
-            { q: 'Quelle est la vitesse de l\'inférence sur CPU seul par rapport à un GPU ?', a: 'Pour Phi-4 Mini (fichier de 2,5 GB), le plafond du CPU est d\'environ 20 tok/s avec de la DDR4-3200 double canal (51,2 GB/s) et d\'environ 36 tok/s avec de la DDR5-5600 double canal (89,6 GB/s) ; l\'estimation de PromptQuorum est de 15–25 tok/s en pratique. Un GPU dédié a une bande passante mémoire bien supérieure (RTX 3060 : 360 GB/s, RTX 4090 : 1 008 GB/s) ; il est donc généralement 5–10× plus rapide, voire plus. Ce sont des estimations, pas des mesures de laboratoire.' },
+            { q: 'Quelle est la vitesse de l\'inférence sur CPU seul par rapport à un GPU ?', a: 'Pour Phi-4 Mini (fichier de 2,5 GB), le plafond du CPU est d\'environ 20 tok/s avec de la DDR4-3200 double canal (51,2 GB/s) et d\'environ 36 tok/s avec de la DDR5-5600 double canal (89,6 GB/s) ; l\'estimation de PromptQuorum est de 15–32 tok/s en pratique. Un GPU dédié a une bande passante mémoire bien supérieure (RTX 3060 : 360 GB/s, RTX 4090 : 1 008 GB/s) ; il est donc généralement 5–10× plus rapide, voire plus. Ce sont des estimations, pas des mesures de laboratoire.' },
             { q: 'Quel est le plus petit modèle qui produit encore des réponses cohérentes sur CPU ?', a: 'La qualité chute vite en dessous d\'environ 2B de paramètres. Llama 3.2 3B (fichier de 2,0 GB) et Phi-4 Mini (3,8B, 2,5 GB) sont les choix les plus petits de ce guide et offrent un chat utilisable avec 8 GB de RAM. Pour des fichiers encore plus petits, consultez le guide des [LLM locaux les plus rapides pour PC bas de gamme](/fr/local-llms/fastest-local-llms-low-end-pcs). Sur un portable Intel i5 avec environ 12 GB de RAM, It\'s FOSS (lu le 23 décembre 2026) a mesuré environ 34–36 tok/s pour Qwen 3 0.6B et environ 18,6 tok/s pour Gemma 3 1B, contre environ 6,9 tok/s pour Phi 4 Mini ; ce sont des résultats d\'une seule machine, et les plus petits modèles sont plus rapides, mais la qualité baisse comme décrit plus haut.' },
             { q: 'Puis-je exécuter un modèle 13B sur CPU ?', a: 'Oui, mais c\'est lent. Un modèle 13B en Q4_K_M représente un fichier d\'environ 8 GB et demande 12 GB ou plus de RAM système. Le plafond de bande passante est d\'environ 6 tok/s avec de la DDR4-3200 double canal (51,2 ÷ 8) et d\'environ 11 tok/s avec de la DDR5-5600, et la vitesse réelle est inférieure. Cela convient au traitement par lots plutôt qu\'au chat en direct.' },
-            { q: 'L\'inférence sur CPU utilise-t-elle le GPU ?', a: 'Pas si vous le désactivez. Avec `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (GPU Vulkan) ou llama.cpp `--n-gpu-layers 0`, l\'inférence s\'exécute uniquement sur le CPU et la RAM système. Vérifiez la colonne PROCESSOR de `ollama ps` pour le confirmer.' },
-            { q: 'L\'inférence sur CPU seul est-elle stable ?', a: 'Elle évite les pannes propres aux GPU, comme les plantages de pilote et les erreurs de mémoire GPU saturée. Le principal risque restant est le manque de RAM système, qui pousse le modèle vers le swap et ralentit fortement la génération ; vous le maîtrisez par le choix du modèle et la longueur du contexte.' },
+            { q: 'L\'inférence sur CPU utilise-t-elle le GPU ?', a: 'Pas si vous le désactivez. Avec `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (GPU Vulkan) ou llama.cpp `--n-gpu-layers 0`, l\'inférence s\'exécute uniquement sur le CPU et la RAM système. Vérifiez la colonne PROCESSOR de `ollama ps` pour le confirmer ; elle doit indiquer `100% CPU`.' },
+            { q: 'L\'inférence sur CPU seul est-elle stable ?', a: 'Elle peut éviter les pannes propres aux GPU, comme les plantages de pilote et les erreurs de mémoire GPU saturée. Le principal risque restant est le manque de RAM système, qui pousse le modèle vers le swap et ralentit fortement la génération ; vous le maîtrisez par le choix du modèle et la longueur du contexte.' },
             { q: 'Dois-je ajuster les paramètres pour les CPU Apple Silicon ?', a: 'En général non. Ollama utilise le GPU Apple via Metal par défaut, ainsi que la mémoire unifiée de la puce ; un Mac n\'est donc pas un cas de CPU seul. La bande passante mémoire varie selon la puce, et la même règle s\'applique : tokens par seconde ≈ bande passante mémoire ÷ taille du fichier du modèle.' },
             { q: 'De combien de VRAM un modèle 7B a-t-il besoin en mode CPU seul ?', a: 'Aucune VRAM dédiée. Un modèle 7B en Q4_K_M (le fichier Ollama deepseek-r1:7b fait 4,7 GB) demande environ 6 GB de RAM système pour fonctionner confortablement. C\'est l\'avantage central de l\'inférence sur CPU seul : ni GPU ni VRAM requis.' },
             { q: 'Puis-je faire du fine-tuning d\'un LLM sur CPU ?', a: 'Techniquement oui, mais c\'est impraticable : l\'entraînement est bien plus lent sur un CPU que sur un GPU. Utilisez le mode CPU seul pour l\'inférence et passez à un GPU pour tout fine-tuning ou entraînement.' },
             { q: 'Puis-je exécuter plusieurs modèles en même temps sur CPU ?', a: 'C\'est techniquement possible si la RAM le permet, mais peu pratique. Les modèles chargés ensemble se disputent la même bande passante mémoire, donc chacun génère plus lentement. Exécutez un seul modèle à la fois pour la meilleure vitesse, et consultez `OLLAMA_NUM_PARALLEL` et `OLLAMA_KEEP_ALIVE` dans la FAQ d\'Ollama si vous servez plusieurs requêtes.' },
-            { q: 'Quels sont les risques de sécurité de l\'inférence sur CPU seul ?', a: 'L\'exécution locale signifie que vos prompts n\'ont pas à quitter votre machine, ce qui supprime le risque de transmission d\'une API cloud. Les risques restants sont ceux de tout logiciel local : gardez le système d\'exploitation à jour et la machine physiquement sécurisée, car des données sensibles peuvent toujours se trouver non chiffrées sur le disque.' },
+            { q: 'Quels sont les risques de sécurité de l\'inférence sur CPU seul ?', a: 'L\'exécution locale signifie que vos prompts n\'ont pas à quitter votre machine, ce qui peut supprimer l\'étape de transmission vers une API cloud. Les risques restants sont ceux de tout logiciel local : gardez le système d\'exploitation à jour et la machine physiquement sécurisée, car des données sensibles peuvent toujours se trouver non chiffrées sur le disque.' },
             { q: 'Y a-t-il une différence de vitesse entre Ollama et llama.cpp sur CPU ?', a: 'PromptQuorum ne l\'a pas mesurée. Ollama repose sur llama.cpp, donc les deux s\'appuient sur le même type d\'optimisations CPU, et tout écart vient surtout de la gestion des threads et des réglages par défaut. Commencez avec les réglages par défaut d\'Ollama et utilisez llama.cpp si vous avez besoin d\'options plus fines comme `-t`. Comparez les deux sur votre propre machine avec `ollama run <model> --verbose`.' },
             { q: 'L\'inférence sur CPU seul est-elle praticable sur un vieux portable avec 8–10 GB de RAM ?', a: 'Oui, avec un petit modèle. Llama 3.2 3B (2,0 GB) ou Phi-4 Mini (2,5 GB) tiennent dans 8–10 GB de RAM. Sur un portable DDR4-3200 simple canal, le plafond est d\'environ 10 tok/s pour Phi-4 Mini ; attendez-vous donc à environ 5–10 tok/s estimés : suffisant pour un chatbot léger ou du traitement par lots, lent pour un échange rapide en chat.' },
             { q: 'Les CPU peuvent-ils exécuter des LLM ?', a: 'Oui. Les CPU modernes (par exemple Intel Core de 10e génération ou plus récent, AMD Ryzen 5000 ou plus récent) peuvent exécuter des modèles de 3–8B à environ 8–30 tok/s estimés avec une RAM double canal, selon la taille du modèle. C\'est généralement 5–10× plus lent qu\'un GPU dédié, voire davantage, mais cela n\'exige aucune VRAM dédiée.' },
-            { q: 'Quel est le meilleur LLM sur CPU seul ?', a: 'Parmi les modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent, à environ 15–25 tok/s estimés. Pour le fichier le plus petit, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Pour la qualité avec 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B représente un téléchargement de 4,6 GB : ce n\'est donc pas le choix de la vitesse.' },
+            { q: 'Quel est le meilleur LLM sur CPU seul ?', a: 'Parmi les modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent, à environ 15–32 tok/s estimés. Pour le fichier le plus petit, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Pour la qualité avec 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B représente un téléchargement de 4,6 GB : ce n\'est donc pas le choix de la vitesse.' },
             { q: 'De combien de RAM ai-je besoin pour l\'inférence sur CPU seul ?', a: 'Appliquez la règle : taille du fichier du modèle + environ 500 MB de surcharge, plus davantage pour un long contexte. Phi-4 Mini (2,5 GB) demande environ 3 GB, Llama 3.2 3B (2,0 GB) environ 2,5–3 GB, Gemma 4 E2B (4,6 GB) environ 5–6 GB et Qwen3 8B (5,2 GB) environ 6 GB.' },
-            { q: 'Comment activer le mode CPU seul ?', a: 'Dans Ollama, lancez `ollama run phi4-mini` ; il utilise le CPU lorsqu\'aucun GPU pris en charge n\'est trouvé. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. Dans llama.cpp, utilisez `--n-gpu-layers 0`. Dans LM Studio, réglez le GPU offload sur 0 couche. Confirmez avec `ollama ps`.' },
+            { q: 'Comment activer le mode CPU seul ?', a: 'Dans Ollama, lancez `ollama run phi4-mini` ; il utilise le CPU lorsqu\'aucun GPU pris en charge n\'est trouvé. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. Dans llama.cpp, utilisez `--n-gpu-layers 0`. Dans LM Studio, réglez le GPU offload sur 0 couche. Confirmez avec `ollama ps`.' },
             { q: 'L\'inférence sur CPU est-elle praticable en production ?', a: 'Oui, si vous n\'avez pas besoin d\'une latence en temps réel. Le traitement par lots, les API asynchrones et les workflows hors ligne fonctionnent sur un CPU. Un CPU sert un utilisateur à faible vitesse ; pour un chat interactif à latence inférieure à 1 seconde ou pour de nombreux utilisateurs simultanés, utilisez un GPU.' },
             { q: 'Quels modèles CPU seul gèrent le mieux un long contexte ?', a: 'Sur Ollama, Gemma 4 E2B, Phi-4 Mini, Llama 3.2 3B et DeepSeek-R1 7B indiquent une fenêtre de contexte de 128K et Qwen3 8B de 40K. Le contexte par défaut d\'Ollama n\'est que de 4096 tokens, sauf si vous définissez `OLLAMA_CONTEXT_LENGTH`. Un long contexte n\'est pas gratuit sur un CPU : le traitement du prompt croît avec le nombre de tokens chargés et le cache KV grossit, si bien qu\'une très grande fenêtre peut mettre plusieurs minutes à se remplir avant l\'apparition du premier token. Si vous n\'avez pas besoin de toute la fenêtre, limitez-la avec `OLLAMA_CONTEXT_LENGTH` et les réponses reviendront sensiblement plus vite.' },
             { q: 'Un CPU peut-il exécuter un modèle mixture-of-experts comme Qwen3 30B-A3B ou gpt-oss 20B ?', a: 'Oui, si le fichier entier tient en RAM. Ollama propose qwen3:30b à 19 GB (un modèle MoE de 30,5B paramètres dont 3,3B activés par token, selon la fiche du modèle de Qwen) et gpt-oss:20b à 14 GB, qui peut fonctionner, selon Ollama, sur des systèmes avec seulement 16 GB de mémoire. Comme chaque token ne lit que les experts actifs, le plafond de bande passante peut être plus élevé que pour un modèle dense de même taille de fichier ; PromptQuorum n\'a toutefois pas mesuré ces modèles sur CPU, alors testez avec `ollama run <model> --verbose` avant de compter dessus pour un chat en direct.' },
@@ -2569,7 +2569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/fr/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — meilleur LLM CPU polyvalent (3,8B, 2,5 GB, est. 15–25 tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — meilleur LLM CPU polyvalent (3,8B, 2,5 GB, est. 15–32 tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — le plus petit fichier ici (2,0 GB, est. 18–30 tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — contexte 128K et entrée image (4,6 GB, est. 8–14 tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — option qualité pour 16 GB de RAM (5,2 GB, est. 8–15 tok/s)' },
@@ -2585,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quelle est la vitesse de l\'inférence sur CPU seul par rapport à un GPU ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Pour Phi-4 Mini (fichier de 2,5 GB), le plafond du CPU est d\'environ 20 tok/s avec de la DDR4-3200 double canal (51,2 GB/s) et d\'environ 36 tok/s avec de la DDR5-5600 double canal (89,6 GB/s) ; l\'estimation de PromptQuorum est de 15–25 tok/s en pratique. Un GPU dédié a une bande passante mémoire bien supérieure (RTX 3060 : 360 GB/s, RTX 4090 : 1 008 GB/s) ; il est donc généralement 5–10× plus rapide, voire plus. Ce sont des estimations, pas des mesures de laboratoire.',
+              'text': 'Pour Phi-4 Mini (fichier de 2,5 GB), le plafond du CPU est d\'environ 20 tok/s avec de la DDR4-3200 double canal (51,2 GB/s) et d\'environ 36 tok/s avec de la DDR5-5600 double canal (89,6 GB/s) ; l\'estimation de PromptQuorum est de 15–32 tok/s en pratique. Un GPU dédié a une bande passante mémoire bien supérieure (RTX 3060 : 360 GB/s, RTX 4090 : 1 008 GB/s) ; il est donc généralement 5–10× plus rapide, voire plus. Ce sont des estimations, pas des mesures de laboratoire.',
             },
           },
           {
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'L\'inférence sur CPU utilise-t-elle le GPU ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Pas si vous le désactivez. Avec `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `OLLAMA_VULKAN=0` (GPU Vulkan) ou llama.cpp `--n-gpu-layers 0`, l\'inférence s\'exécute uniquement sur le CPU et la RAM système. Vérifiez la colonne PROCESSOR de `ollama ps` pour le confirmer.',
+              'text': 'Pas si vous le désactivez. Avec `CUDA_VISIBLE_DEVICES=-1` (NVIDIA), `ROCR_VISIBLE_DEVICES=-1` (AMD ROCm), `OLLAMA_VULKAN=0` (GPU Vulkan) ou llama.cpp `--n-gpu-layers 0`, l\'inférence s\'exécute uniquement sur le CPU et la RAM système. Vérifiez la colonne PROCESSOR de `ollama ps` pour le confirmer ; elle doit indiquer `100% CPU`.',
             },
           },
           {
@@ -2617,7 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'L\'inférence sur CPU seul est-elle stable ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Elle évite les pannes propres aux GPU, comme les plantages de pilote et les erreurs de mémoire GPU saturée. Le principal risque restant est le manque de RAM système, qui pousse le modèle vers le swap et ralentit fortement la génération ; vous le maîtrisez par le choix du modèle et la longueur du contexte.',
+              'text': 'Elle peut éviter les pannes propres aux GPU, comme les plantages de pilote et les erreurs de mémoire GPU saturée. Le principal risque restant est le manque de RAM système, qui pousse le modèle vers le swap et ralentit fortement la génération ; vous le maîtrisez par le choix du modèle et la longueur du contexte.',
             },
           },
           {
@@ -2657,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quels sont les risques de sécurité de l\'inférence sur CPU seul ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'L\'exécution locale signifie que vos prompts n\'ont pas à quitter votre machine, ce qui supprime le risque de transmission d\'une API cloud. Les risques restants sont ceux de tout logiciel local : gardez le système d\'exploitation à jour et la machine physiquement sécurisée, car des données sensibles peuvent toujours se trouver non chiffrées sur le disque.',
+              'text': 'L\'exécution locale signifie que vos prompts n\'ont pas à quitter votre machine, ce qui peut supprimer l\'étape de transmission vers une API cloud. Les risques restants sont ceux de tout logiciel local : gardez le système d\'exploitation à jour et la machine physiquement sécurisée, car des données sensibles peuvent toujours se trouver non chiffrées sur le disque.',
             },
           },
           {
@@ -2689,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quel est le meilleur LLM sur CPU seul ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Parmi les modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent, à environ 15–25 tok/s estimés. Pour le fichier le plus petit, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Pour la qualité avec 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B représente un téléchargement de 4,6 GB : ce n\'est donc pas le choix de la vitesse.',
+              'text': 'Parmi les modèles comparés ici, Phi-4 Mini (3,8B, fichier de 2,5 GB) est le meilleur choix polyvalent, à environ 15–32 tok/s estimés. Pour le fichier le plus petit, Llama 3.2 3B (2,0 GB, est. 18–30 tok/s). Pour la qualité avec 16 GB de RAM, Qwen3 8B (5,2 GB, est. 8–15 tok/s). Gemma 4 E2B représente un téléchargement de 4,6 GB : ce n\'est donc pas le choix de la vitesse.',
             },
           },
           {
@@ -2705,7 +2705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Comment activer le mode CPU seul ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Dans Ollama, lancez `ollama run phi4-mini` ; il utilise le CPU lorsqu\'aucun GPU pris en charge n\'est trouvé. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. Dans llama.cpp, utilisez `--n-gpu-layers 0`. Dans LM Studio, réglez le GPU offload sur 0 couche. Confirmez avec `ollama ps`.',
+              'text': 'Dans Ollama, lancez `ollama run phi4-mini` ; il utilise le CPU lorsqu\'aucun GPU pris en charge n\'est trouvé. Pour forcer le CPU sur une machine équipée d\'un GPU, définissez `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` ou `OLLAMA_VULKAN=0`. Dans llama.cpp, utilisez `--n-gpu-layers 0`. Dans LM Studio, réglez le GPU offload sur 0 couche. Confirmez avec `ollama ps`.',
             },
           },
           {
@@ -2749,15 +2749,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: 'CPU のみで動く最適なローカル LLM 2026：GPU 不要の 5 モデル',
-      seoTitle: 'CPU専用LLM：Phi-4 Mini推定15～25トークン/秒',
-      intro: 'CPU のみの推論は、8～32 GB RAM を搭載した最近の PC 上で 3～8B モデルなら実用的です。ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）はデュアルチャネル RAM で推定 15～25 トークン/秒、Llama 3.2 3B（2.0 GB）は推定 18～30 トークン/秒、Qwen3 8B（5.2 GB）は推定 8～15 トークン/秒で動作します。これらは PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。Ollama、LM Studio、llama.cpp のいずれかを使えば、GPU なしで実行できます。',
-      metaDescription: 'GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～25トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。',
+      seoTitle: 'CPU専用LLM：Phi-4 Mini推定15～32トークン/秒',
+      intro: 'CPU のみの推論は、8～32 GB RAM を搭載した最近の PC 上で 3～8B モデルなら実用的です。ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）はデュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒、Llama 3.2 3B（2.0 GB）は推定 18～30 トークン/秒、Qwen3 8B（5.2 GB）は推定 8～15 トークン/秒で動作します。これらは PromptQuorum がメモリ帯域から導いた推定値であり、実験室での測定値ではありません。Ollama、LM Studio、llama.cpp のいずれかを使えば、GPU なしで実行できます。',
+      metaDescription: 'GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～32トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-ja.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**CPU専用の推論は、8～32 GB RAMを搭載した最新のPCで3～8Bモデルに実用的です。ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル2.5 GB）が総合的な最有力候補で、デュアルチャネルRAMで推定15～25 tok/s（PromptQuorumの推定値であり、実験室での測定値ではありません）。**',
+      leadAnswerBlock: '**CPU専用の推論は、8～32 GB RAMを搭載した最新のPCで3～8Bモデルに実用的です。ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル2.5 GB）が総合的な最有力候補で、デュアルチャネルのDDR4/DDR5 RAMで推定15～32 tok/s（PromptQuorumの推定値であり、実験室での測定値ではありません）。**',
       audience: '古いハードウェアを使っている方、Raspberry Pi ユーザー、専用 GPU がなく実用的なローカル LLM 推論を探している方。',
       readTime: '8分で読める',
       educationalLevel: 'Beginner',
@@ -2780,15 +2780,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini（3.8B、ファイル 2.5 GB）はデュアルチャネルの CPU のみの PC で推定 15～25 トークン/秒で動作し、2026 年にここで比較する 5 モデルのうち、CPU のみで使える総合的な最有力候補です。' },
+            { type: 'one-sentence', text: 'Phi-4 Mini（3.8B、ファイル 2.5 GB）はデュアルチャネルの CPU のみの PC で推定 15～32 トークン/秒で動作し、2026 年にここで比較する 5 モデルのうち、CPU のみで使える総合的な最有力候補です。' },
             { type: 'plain-terms', text: 'CPU のみの LLM とは、グラフィックスカードを使わず、コンピューターのプロセッサと通常の RAM だけで動く AI モデルのことです。古い PC、GPU のないノート PC、Raspberry Pi クラスの機器に向いています。速度は主に RAM がモデルにデータを送る速さで決まるため、ファイルの小さいモデルほど速く生成します。' },
           ],
           items: [
             'CPU のみの推論は、8～32 GB RAM を搭載した最近の PC 上で 3～8B モデルに対応します。',
-            'ここでの CPU 向けおすすめ：Phi-4 Mini（3.8B、ファイル 2.5 GB、推定 15～25 トークン/秒）、Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）。速度はすべて、デュアルチャネル DDR4-3200 から DDR5-5600 の RAM を想定した PromptQuorum の推定値であり、実験室での測定値ではありません。',
+            'ここでの CPU 向けおすすめ：Phi-4 Mini（3.8B、ファイル 2.5 GB、推定 15～32 トークン/秒）、Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）。速度はすべて、デュアルチャネル DDR4-3200 から DDR5-5600 の RAM を想定した PromptQuorum の推定値であり、実験室での測定値ではありません。',
             '速度の目安：トークン/秒の上限は「メモリ帯域 ÷ モデルのファイルサイズ」です。デュアルチャネル DDR4-3200 は 51.2 GB/s、デュアルチャネル DDR5-5600 は 89.6 GB/s で、シングルチャネル RAM では半分になります。',
             '単体 GPU のメモリ帯域は、デュアルチャネル DDR4-3200 の 7～20 倍あります（RTX 3060：360 GB/s、RTX 4090：1,008 GB/s）。そのため通常 5～10 倍以上高速ですが、CPU 推論に VRAM は不要で、必要なのはシステム RAM だけです。',
-            'CPU のみの実行は、Ollama では `CUDA_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0`、llama.cpp では `--n-gpu-layers 0` で強制できます。',
+            'CPU のみの実行は、Ollama では `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0`、llama.cpp では `--n-gpu-layers 0` で強制できます。',
             'CPU 推論はオフライン作業、バッチ処理、プロトタイプ、エッジデバイスに向いていますが、ファインチューニングには遅すぎます。',
           ],
         },
@@ -2808,9 +2808,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: 'CPU のみで動く最適な LLM は？（2026）',
-          content: '**ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、Q4_K_M）は 2026 年の CPU のみで使える総合的な最有力候補で、2.5 GB のファイルからデュアルチャネル RAM で推定 15～25 トークン/秒です。** 表は 5 モデルを、ファイルサイズ、必要 RAM、推定速度の順に並べています。速度は PromptQuorum 独自の推定値で、メモリ帯域の上限（デュアルチャネル DDR4-3200 = 51.2 GB/s、DDR5-5600 = 89.6 GB/s を Ollama のファイルサイズで割った値）から、16 GB のデュアルチャネル デスクトップ PC を想定して導いたものであり、実験室での測定値ではありません。シングルチャネル RAM では半分になります。Gemma 4 E2B はファイルの一部が埋め込みテーブルであるため推定の確度が最も低く、4.6 GB という数値は `gemma4:e2b-it-q4_K_M` タグのものです。Ollama は通常の `gemma4:e2b` タグを 4.6～7.5 GB と記載しているため（2026年12月23日に読み取った）、実際にダウンロードするサイズを確認してください。DeepSeek-R1 7B と Qwen3 8B は回答の前に推論の過程を出力することがあり、そのトークンはすべて CPU の時間を使います。実際の速度は `ollama run <model> --verbose` でご自身の環境で確認してください。',
+          content: '**ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、Q4_K_M）は 2026 年の CPU のみで使える総合的な最有力候補で、2.5 GB のファイルからデュアルチャネルの DDR4/DDR5 RAM で推定 15～32 トークン/秒です。** 表は 5 モデルを、ファイルサイズ、必要 RAM、推定速度の順に並べています。速度は PromptQuorum 独自の推定値で、メモリ帯域の上限（デュアルチャネル DDR4-3200 = 51.2 GB/s、DDR5-5600 = 89.6 GB/s を Ollama のファイルサイズで割った値）から、16 GB のデュアルチャネル デスクトップ PC を想定して導いたものであり、実験室での測定値ではありません。シングルチャネル RAM では半分になります。Gemma 4 E2B はファイルの一部が埋め込みテーブルであるため推定の確度が最も低く、4.6 GB という数値は `gemma4:e2b-it-q4_K_M` タグのものです。Ollama は通常の `gemma4:e2b` タグを 4.6～7.5 GB と記載しているため（2026年12月23日に読み取った）、実際にダウンロードするサイズを確認してください。DeepSeek-R1 7B と Qwen3 8B は回答の前に推論の過程を出力することがあり、そのトークンはすべて CPU の時間を使います。実際の速度は `ollama run <model> --verbose` でご自身の環境で確認してください。',
           rows: [
-            { 'モデル': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'パラメータ数': '3.8B', 'ファイル（Ollama）': '2.5 GB', '最小 RAM': '3 GB', '推定トークン/秒': '15～25', '用途': '一般チャット、コード支援' },
+            { 'モデル': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', 'パラメータ数': '3.8B', 'ファイル（Ollama）': '2.5 GB', '最小 RAM': '3 GB', '推定トークン/秒': '15～32', '用途': '一般チャット、コード支援' },
             { 'モデル': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', 'パラメータ数': '3B', 'ファイル（Ollama）': '2.0 GB', '最小 RAM': '2.5～3 GB', '推定トークン/秒': '18～30', '用途': '最小ファイル、バランス型' },
             { 'モデル': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', 'パラメータ数': '実効 2.3B / 総計 5.1B', 'ファイル（Ollama）': '4.6 GB', '最小 RAM': '5～6 GB', '推定トークン/秒': '8～14', '用途': '128K コンテキスト、画像入力' },
             { 'モデル': '[Qwen3 8B](https://ollama.com/library/qwen3)', 'パラメータ数': '8B', 'ファイル（Ollama）': '5.2 GB', '最小 RAM': '6 GB', '推定トークン/秒': '8～15', '用途': '高品質、16 GB RAM 向け' },
@@ -2836,7 +2836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         speedComparison: {
           id: 'speed-comparison',
           title: 'CPU 推論と GPU 推論の速度差は？',
-          content: '**CPU 推論は単体 GPU より通常 5～10 倍以上遅くなります。GPU のメモリ帯域が 7～20 倍あるためで、デュアルチャネル DDR4-3200 は 51.2 GB/s、RTX 3060 12 GB は 360 GB/s、RTX 4090 は 1,008 GB/s です。** 表では、この帯域の法則（上限 = 帯域 ÷ ファイルサイズ）を 2.5 GB の Phi-4 Mini ファイルに当てはめています。上限はあくまで理論上の最大値で、推定速度は PromptQuorum の近似値（正常な環境で上限のおよそ 75～100%）であり、実験室での測定値ではありません。GPU の帯域の数値は NVIDIA の公開仕様によります。Apple Silicon は、Mac では Ollama が既定で GPU を使うため CPU のみの法則が同じようには当てはまらず、表には載せていません。 独立したノート PC の検証では、このデスクトップ向けの推定より低い数値が報告されています。It\'s FOSS（2026年12月23日に読み取った）は、RAM 約 12 GB の Intel Core i5 ノート PC で Ollama を使った Phi 4 Mini を約 6.9 トークン/秒と報告しています。また ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）は、RAM 32 GB の Core i7-1265U ノート PC で llama.cpp を使い、Phi-3 Mini 3.8B を約 14.5 トークン/秒、Mistral 7B を約 7.7 トークン/秒と報告しています。いずれも執筆者による 1 台の環境での結果であり、PromptQuorum の測定値ではありません。[CPU のみ向け最適な Ollama モデル](/ja/prompt-bites/best-ollama-models-cpu-only)のガイドもご覧ください。',
+          content: '**CPU 推論は単体 GPU より通常 5～10 倍以上遅くなります。GPU のメモリ帯域が 7～20 倍あるためで、デュアルチャネル DDR4-3200 は 51.2 GB/s、RTX 3060 12 GB は 360 GB/s、RTX 4090 は 1,008 GB/s です。** 表では、この帯域の法則（上限 = 帯域 ÷ ファイルサイズ）を 2.5 GB の Phi-4 Mini ファイルに当てはめています。上限はあくまで理論上の最大値で、推定速度は PromptQuorum の近似値（正常な環境で上限のおよそ 75～100%）であり、実験室での測定値ではありません。GPU の帯域の数値は NVIDIA の公開仕様によります。Apple Silicon は、Mac では Ollama が既定で GPU を使うため CPU のみの法則が同じようには当てはまらず、表には載せていません。独立したノート PC の検証では、このデスクトップ向けの推定より低い数値が報告されています。It\'s FOSS（2026年12月23日に読み取った）は、RAM 約 12 GB の Intel Core i5 ノート PC で Ollama を使った Phi 4 Mini を約 6.9 トークン/秒と報告しています。また ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）は、RAM 32 GB の Core i7-1265U ノート PC で llama.cpp を使い、Phi-3 Mini 3.8B を約 14.5 トークン/秒、Mistral 7B を約 7.7 トークン/秒と報告しています。いずれも執筆者による 1 台の環境での結果であり、PromptQuorum の測定値ではありません。[CPU のみ向け最適な Ollama モデル](/ja/prompt-bites/best-ollama-models-cpu-only)のガイドもご覧ください。',
           rows: [
             { 'ハードウェア': 'デュアルチャネル DDR4-3200 デスクトップ（CPU）', '帯域': '51.2 GB/s', 'モデル': 'Phi-4 Mini 2.5 GB', '上限トークン/秒': '約 20', '推定トークン/秒': '15～20' },
             { 'ハードウェア': 'デュアルチャネル DDR5-5600 デスクトップ（CPU）', '帯域': '89.6 GB/s', 'モデル': 'Phi-4 Mini 2.5 GB', '上限トークン/秒': '約 36', '推定トークン/秒': '25～32' },
@@ -2864,7 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'CPU のみの推論を有効にするには？',
-          content: '**Ollama（最も簡単）：** `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合、Ollama は CPU を使います。GPU を搭載したマシンで CPU を強制するには、Ollama を起動する前に `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）または `OLLAMA_VULKAN=0`（統合 GPU を含む Vulkan 対応 GPU）を設定し、`ollama ps` の PROCESSOR 列を確認します。**LM Studio：** モデルの読み込み時に、GPU オフロードのスライダーを 0 レイヤーにします。**llama.cpp：** `--n-gpu-layers 0` を使うと GPU オフロードが無効になります。',
+          content: '**Ollama（最も簡単）：** `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合、Ollama は CPU を使います。GPU を搭載したマシンで CPU を強制するには、Ollama を起動する前に `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`ROCR_VISIBLE_DEVICES=-1`（AMD ROCm）または `OLLAMA_VULKAN=0`（統合 GPU を含む Vulkan 対応 GPU）を設定し、`ollama ps` の PROCESSOR 列を確認します。**LM Studio：** モデルの読み込み時に、GPU オフロードのスライダーを 0 レイヤーにします。**llama.cpp：** `--n-gpu-layers 0` を使うと GPU オフロードが無効になります。',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -2901,22 +2901,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'CPU のみの LLM に関するよくある質問',
           faqs: [
-            { q: 'CPU のみの推論は GPU と比べてどのくらい速いですか？', a: 'Phi-4 Mini（ファイル 2.5 GB）の場合、CPU の上限はデュアルチャネル DDR4-3200（51.2 GB/s）で約 20 トークン/秒、デュアルチャネル DDR5-5600（89.6 GB/s）で約 36 トークン/秒です。PromptQuorum の実際の推定値は 15～25 トークン/秒です。単体 GPU はメモリ帯域がはるかに大きく（RTX 3060：360 GB/s、RTX 4090：1,008 GB/s）、通常 5～10 倍以上高速です。これらは推定値であり、実験室での測定値ではありません。' },
-            { q: 'CPU で一貫した出力を出せる最小のモデルは何ですか？', a: 'パラメータ数がおよそ 2B を下回ると、品質は急速に低下します。このガイドで最小の候補は Llama 3.2 3B（ファイル 2.0 GB）と Phi-4 Mini（3.8B、2.5 GB）で、8 GB RAM でも実用的なチャットができます。さらに小さいファイルについては、[低スペック PC 向け最速ローカル LLM](/ja/local-llms/fastest-local-llms-low-end-pcs) のガイドをご覧ください。 RAM 約 12 GB の Intel Core i5 ノート PC で、It\'s FOSS（2026年12月23日に読み取った）は Qwen 3 0.6B を約 34～36 トークン/秒、Gemma 3 1B を約 18.6 トークン/秒、Phi 4 Mini を約 6.9 トークン/秒と測定しています。これは 1 台の環境での結果で、小さいモデルほど速い一方、品質は上記のとおり低下します。' },
+            { q: 'CPU のみの推論は GPU と比べてどのくらい速いですか？', a: 'Phi-4 Mini（ファイル 2.5 GB）の場合、CPU の上限はデュアルチャネル DDR4-3200（51.2 GB/s）で約 20 トークン/秒、デュアルチャネル DDR5-5600（89.6 GB/s）で約 36 トークン/秒です。PromptQuorum の実際の推定値は 15～32 トークン/秒です。単体 GPU はメモリ帯域がはるかに大きく（RTX 3060：360 GB/s、RTX 4090：1,008 GB/s）、通常 5～10 倍以上高速です。これらは推定値であり、実験室での測定値ではありません。' },
+            { q: 'CPU で一貫した出力を出せる最小のモデルは何ですか？', a: 'パラメータ数がおよそ 2B を下回ると、品質は急速に低下します。このガイドで最小の候補は Llama 3.2 3B（ファイル 2.0 GB）と Phi-4 Mini（3.8B、2.5 GB）で、8 GB RAM でも実用的なチャットができます。さらに小さいファイルについては、[低スペック PC 向け最速ローカル LLM](/ja/local-llms/fastest-local-llms-low-end-pcs) のガイドをご覧ください。RAM 約 12 GB の Intel Core i5 ノート PC で、It\'s FOSS（2026年12月23日に読み取った）は Qwen 3 0.6B を約 34～36 トークン/秒、Gemma 3 1B を約 18.6 トークン/秒、Phi 4 Mini を約 6.9 トークン/秒と測定しています。これは 1 台の環境での結果で、小さいモデルほど速い一方、品質は上記のとおり低下します。' },
             { q: '13B モデルを CPU で実行できますか？', a: 'はい、ただし遅くなります。Q4_K_M の 13B モデルはファイルが約 8 GB で、12 GB 以上のシステム RAM が必要です。帯域の上限は、デュアルチャネル DDR4-3200 で約 6 トークン/秒（51.2 ÷ 8）、DDR5-5600 で約 11 トークン/秒で、実際の速度はそれより低くなります。リアルタイムのチャットよりもバッチ処理向きです。' },
-            { q: 'CPU 推論で GPU はまったく使われませんか？', a: '無効にすれば使われません。`CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`OLLAMA_VULKAN=0`（Vulkan 対応 GPU）、または llama.cpp の `--n-gpu-layers 0` を設定すると、推論は CPU とシステム RAM だけで行われます。`ollama ps` の PROCESSOR 列で確認できます。' },
-            { q: 'CPU のみの推論は安定していますか？', a: 'ドライバーのクラッシュや GPU のメモリ不足エラーなど、GPU 特有の障害を避けられます。残る主なリスクはシステム RAM の不足で、モデルがスワップに入ると生成が大幅に遅くなります。これはモデルの選択とコンテキスト長で調整できます。' },
+            { q: 'CPU 推論で GPU はまったく使われませんか？', a: '無効にすれば使われません。`CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`ROCR_VISIBLE_DEVICES=-1`（AMD ROCm）、`OLLAMA_VULKAN=0`（Vulkan 対応 GPU）、または llama.cpp の `--n-gpu-layers 0` を設定すると、推論は CPU とシステム RAM だけで行われます。`ollama ps` の PROCESSOR 列で確認できます（`100% CPU` と表示されるはずです）。' },
+            { q: 'CPU のみの推論は安定していますか？', a: 'ドライバーのクラッシュや GPU のメモリ不足エラーなど、GPU 特有の障害を避けられる場合があります。残る主なリスクはシステム RAM の不足で、モデルがスワップに入ると生成が大幅に遅くなります。これはモデルの選択とコンテキスト長で調整できます。' },
             { q: 'Apple Silicon の CPU では設定を調整する必要がありますか？', a: '通常は不要です。Ollama は既定で Metal 経由の Apple GPU とチップのユニファイドメモリを使うため、Mac は CPU のみの事例ではありません。メモリ帯域はチップによって異なりますが、法則は同じで、トークン/秒 ≈ メモリ帯域 ÷ モデルのファイルサイズ です。' },
             { q: 'CPU のみのモードで 7B モデルに必要な VRAM はどのくらいですか？', a: '専用 VRAM は不要です。Q4_K_M の 7B モデル（Ollama の deepseek-r1:7b のファイルは 4.7 GB）を快適に動かすには、システム RAM が約 6 GB 必要です。GPU も VRAM も不要であることが、CPU のみの推論の大きな利点です。' },
             { q: 'CPU で LLM をファインチューニングできますか？', a: '技術的には可能ですが、非現実的です。CPU での学習は GPU よりはるかに遅くなります。CPU のみのモードは推論に使い、ファインチューニングや学習の作業には GPU に切り替えてください。' },
             { q: '複数のモデルを CPU で同時に実行できますか？', a: 'RAM に余裕があれば技術的には可能ですが、実用的ではありません。同時に読み込んだモデルは同じメモリ帯域を奪い合うため、それぞれの生成が遅くなります。最高の速度を得るには、一度に 1 つのモデルを実行してください。複数のリクエストを処理する場合は、Ollama FAQ の `OLLAMA_NUM_PARALLEL` と `OLLAMA_KEEP_ALIVE` を参照してください。' },
-            { q: 'CPU のみの推論にセキュリティ上のリスクはありますか？', a: 'ローカルで実行すれば、プロンプトがマシンの外に出る必要はなく、クラウド API のような送信時のリスクがなくなります。残るリスクは、あらゆるローカルソフトウェアと同じです。機密データが暗号化されないままディスクに残ることがあるため、OS を最新に保ち、マシンを物理的に保護してください。' },
+            { q: 'CPU のみの推論にセキュリティ上のリスクはありますか？', a: 'ローカルで実行すれば、プロンプトがマシンの外に出る必要はなく、クラウド API への送信という段階をなくせる場合があります。残るリスクは、あらゆるローカルソフトウェアと同じです。機密データが暗号化されないままディスクに残ることがあるため、OS を最新に保ち、マシンを物理的に保護してください。' },
             { q: 'CPU 推論で Ollama と llama.cpp に速度差はありますか？', a: 'PromptQuorum では計測していません。Ollama は llama.cpp を基盤としており、どちらも同じ種類の CPU 最適化に依存するため、差が出るとしても主にスレッドの扱いと既定の設定によるものです。まず Ollama の既定値で始め、`-t` のような細かいフラグが必要なら llama.cpp を使ってください。2 つの比較は、ご自身のマシンで `ollama run <model> --verbose` を使って行えます。' },
             { q: 'RAM が 8～10 GB の古いノート PC でも CPU のみの推論は実用的ですか？', a: 'はい、小さいモデルなら実用的です。Llama 3.2 3B（2.0 GB）や Phi-4 Mini（2.5 GB）は 8～10 GB の RAM に収まります。シングルチャネル DDR4-3200 のノート PC では Phi-4 Mini の上限が約 10 トークン/秒のため、推定 5～10 トークン/秒を見込んでください。軽量なチャットボットやバッチ処理には十分ですが、テンポの速い対話には遅く感じます。' },
             { q: 'CPU で LLM は動きますか？', a: 'はい。最近の CPU（たとえば Intel Core 第 10 世代以降、AMD Ryzen 5000 以降）は、モデルサイズに応じて、デュアルチャネル RAM で 3～8B モデルを推定 8～30 トークン/秒で実行できます。単体 GPU より通常 5～10 倍以上遅くなりますが、専用 VRAM は不要です。' },
-            { q: 'CPU のみで動く最適な LLM は何ですか？', a: 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～25 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。 日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンとされ、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、日本語の要約と文書生成は自然で安定していたと報告されています。' },
+            { q: 'CPU のみで動く最適な LLM は何ですか？', a: 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～32 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンと記載され、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、執筆者は ELYZA の日本語の要約と文章生成が自然で安定していたと報告しています。これは 1 台の環境での結果で、PromptQuorum の測定値ではありません。' },
             { q: 'CPU のみの推論にはどのくらいの RAM が必要ですか？', a: '「モデルのファイルサイズ + 約 500 MB のオーバーヘッド」を目安にし、長いコンテキストを使う場合はさらに加えてください。Phi-4 Mini（2.5 GB）は約 3 GB、Llama 3.2 3B（2.0 GB）は約 2.5～3 GB、Gemma 4 E2B（4.6 GB）は約 5～6 GB、Qwen3 8B（5.2 GB）は約 6 GB です。' },
-            { q: 'CPU のみのモードを有効にするにはどうすればよいですか？', a: 'Ollama では `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合は CPU を使います。GPU のあるマシンで CPU を強制するには、`CUDA_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0` を設定します。llama.cpp では `--n-gpu-layers 0` を使い、LM Studio では GPU オフロードを 0 レイヤーにします。`ollama ps` で確認してください。' },
+            { q: 'CPU のみのモードを有効にするにはどうすればよいですか？', a: 'Ollama では `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合は CPU を使います。GPU のあるマシンで CPU を強制するには、`CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0` を設定します。llama.cpp では `--n-gpu-layers 0` を使い、LM Studio では GPU オフロードを 0 レイヤーにします。`ollama ps` で確認してください。' },
             { q: 'CPU 推論は本番環境で実用的ですか？', a: 'はい、リアルタイムの遅延が不要であれば実用的です。バッチ処理、非同期 API、オフラインのワークフローは CPU で動作します。CPU は 1 人のユーザーに低速で応答するため、遅延 1 秒未満の対話型チャットや多数の同時ユーザーには GPU を使ってください。' },
             { q: '長いコンテキストを最もうまく扱える CPU 向けモデルはどれですか？', a: 'Ollama では、Gemma 4 E2B、Phi-4 Mini、Llama 3.2 3B、DeepSeek-R1 7B が 128K のコンテキストウィンドウ、Qwen3 8B が 40K と記載されています。Ollama の既定のコンテキストは、`OLLAMA_CONTEXT_LENGTH` を設定しない限り 4096 トークンにすぎません。CPU では長いコンテキストにコストがかかります。プロンプト処理は読み込むトークン数に比例して増え、KV キャッシュも大きくなるため、非常に長いウィンドウでは最初のトークンが出るまでに数分かかることがあります。ウィンドウ全体が不要なら、`OLLAMA_CONTEXT_LENGTH` で上限を設定すると、応答が目に見えて速くなります。' },
             { q: 'CPU で Qwen3 30B-A3B や gpt-oss 20B のような MoE モデルは実行できますか？', a: 'はい、ファイル全体が RAM に収まれば可能です。Ollama には qwen3:30b が 19 GB（Qwen のモデルカードによると 30.5B パラメータの MoE で、1 トークンあたり 3.3B が有効）、gpt-oss:20b が 14 GB（Ollama によると 16 GB のメモリのシステムでも動作可能）と記載されています。各トークンでは有効なエキスパートだけを読むため、同じファイルサイズの密なモデルより帯域の上限が高くなる可能性がありますが、PromptQuorum はこれらのモデルを CPU で測定していません。ライブチャットで頼る前に、`ollama run <model> --verbose` で試してください。' },
@@ -3006,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/ja/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — CPU 向けの総合的な最有力候補（3.8B、2.5 GB、推定 15～25 トークン/秒）' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — CPU 向けの総合的な最有力候補（3.8B、2.5 GB、推定 15～32 トークン/秒）' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — ここで最小のファイル（2.0 GB、推定 18～30 トークン/秒）' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — 128K コンテキストと画像入力（4.6 GB、推定 8～14 トークン/秒）' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — 16 GB RAM 向けの品質重視の選択肢（5.2 GB、推定 8～15 トークン/秒）' },
@@ -3022,7 +3022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU のみの推論は GPU と比べてどのくらい速いですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Phi-4 Mini（ファイル 2.5 GB）の場合、CPU の上限はデュアルチャネル DDR4-3200（51.2 GB/s）で約 20 トークン/秒、デュアルチャネル DDR5-5600（89.6 GB/s）で約 36 トークン/秒です。PromptQuorum の実際の推定値は 15～25 トークン/秒です。単体 GPU はメモリ帯域がはるかに大きく（RTX 3060：360 GB/s、RTX 4090：1,008 GB/s）、通常 5～10 倍以上高速です。これらは推定値であり、実験室での測定値ではありません。',
+              'text': 'Phi-4 Mini（ファイル 2.5 GB）の場合、CPU の上限はデュアルチャネル DDR4-3200（51.2 GB/s）で約 20 トークン/秒、デュアルチャネル DDR5-5600（89.6 GB/s）で約 36 トークン/秒です。PromptQuorum の実際の推定値は 15～32 トークン/秒です。単体 GPU はメモリ帯域がはるかに大きく（RTX 3060：360 GB/s、RTX 4090：1,008 GB/s）、通常 5～10 倍以上高速です。これらは推定値であり、実験室での測定値ではありません。',
             },
           },
           {
@@ -3030,7 +3030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU で一貫した出力を出せる最小のモデルは何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'パラメータ数がおよそ 2B を下回ると、品質は急速に低下します。このガイドで最小の候補は Llama 3.2 3B（ファイル 2.0 GB）と Phi-4 Mini（3.8B、2.5 GB）で、8 GB RAM でも実用的なチャットができます。さらに小さいファイルについては、[低スペック PC 向け最速ローカル LLM](/ja/local-llms/fastest-local-llms-low-end-pcs) のガイドをご覧ください。 RAM 約 12 GB の Intel Core i5 ノート PC で、It\'s FOSS（2026年12月23日に読み取った）は Qwen 3 0.6B を約 34～36 トークン/秒、Gemma 3 1B を約 18.6 トークン/秒、Phi 4 Mini を約 6.9 トークン/秒と測定しています。これは 1 台の環境での結果で、小さいモデルほど速い一方、品質は上記のとおり低下します。',
+              'text': 'パラメータ数がおよそ 2B を下回ると、品質は急速に低下します。このガイドで最小の候補は Llama 3.2 3B（ファイル 2.0 GB）と Phi-4 Mini（3.8B、2.5 GB）で、8 GB RAM でも実用的なチャットができます。さらに小さいファイルについては、[低スペック PC 向け最速ローカル LLM](/ja/local-llms/fastest-local-llms-low-end-pcs) のガイドをご覧ください。RAM 約 12 GB の Intel Core i5 ノート PC で、It\'s FOSS（2026年12月23日に読み取った）は Qwen 3 0.6B を約 34～36 トークン/秒、Gemma 3 1B を約 18.6 トークン/秒、Phi 4 Mini を約 6.9 トークン/秒と測定しています。これは 1 台の環境での結果で、小さいモデルほど速い一方、品質は上記のとおり低下します。',
             },
           },
           {
@@ -3046,7 +3046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 推論で GPU はまったく使われませんか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '無効にすれば使われません。`CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`OLLAMA_VULKAN=0`（Vulkan 対応 GPU）、または llama.cpp の `--n-gpu-layers 0` を設定すると、推論は CPU とシステム RAM だけで行われます。`ollama ps` の PROCESSOR 列で確認できます。',
+              'text': '無効にすれば使われません。`CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`ROCR_VISIBLE_DEVICES=-1`（AMD ROCm）、`OLLAMA_VULKAN=0`（Vulkan 対応 GPU）、または llama.cpp の `--n-gpu-layers 0` を設定すると、推論は CPU とシステム RAM だけで行われます。`ollama ps` の PROCESSOR 列で確認できます（`100% CPU` と表示されるはずです）。',
             },
           },
           {
@@ -3054,7 +3054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU のみの推論は安定していますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ドライバーのクラッシュや GPU のメモリ不足エラーなど、GPU 特有の障害を避けられます。残る主なリスクはシステム RAM の不足で、モデルがスワップに入ると生成が大幅に遅くなります。これはモデルの選択とコンテキスト長で調整できます。',
+              'text': 'ドライバーのクラッシュや GPU のメモリ不足エラーなど、GPU 特有の障害を避けられる場合があります。残る主なリスクはシステム RAM の不足で、モデルがスワップに入ると生成が大幅に遅くなります。これはモデルの選択とコンテキスト長で調整できます。',
             },
           },
           {
@@ -3094,7 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU のみの推論にセキュリティ上のリスクはありますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ローカルで実行すれば、プロンプトがマシンの外に出る必要はなく、クラウド API のような送信時のリスクがなくなります。残るリスクは、あらゆるローカルソフトウェアと同じです。機密データが暗号化されないままディスクに残ることがあるため、OS を最新に保ち、マシンを物理的に保護してください。',
+              'text': 'ローカルで実行すれば、プロンプトがマシンの外に出る必要はなく、クラウド API への送信という段階をなくせる場合があります。残るリスクは、あらゆるローカルソフトウェアと同じです。機密データが暗号化されないままディスクに残ることがあるため、OS を最新に保ち、マシンを物理的に保護してください。',
             },
           },
           {
@@ -3126,7 +3126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU のみで動く最適な LLM は何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～25 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。 日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンとされ、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、日本語の要約と文書生成は自然で安定していたと報告されています。',
+              'text': 'ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～32 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あたり約 1～3 トークンと記載され、Core i7-1265U（RAM 32 GB）の llama.cpp で Llama 3 ELYZA JP 8B が約 7.4 トークン/秒、ピークメモリ約 8 GB で、執筆者は ELYZA の日本語の要約と文章生成が自然で安定していたと報告しています。これは 1 台の環境での結果で、PromptQuorum の測定値ではありません。',
             },
           },
           {
@@ -3142,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU のみのモードを有効にするにはどうすればよいですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ollama では `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合は CPU を使います。GPU のあるマシンで CPU を強制するには、`CUDA_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0` を設定します。llama.cpp では `--n-gpu-layers 0` を使い、LM Studio では GPU オフロードを 0 レイヤーにします。`ollama ps` で確認してください。',
+              'text': 'Ollama では `ollama run phi4-mini` を実行します。対応する GPU が見つからない場合は CPU を使います。GPU のあるマシンで CPU を強制するには、`CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` または `OLLAMA_VULKAN=0` を設定します。llama.cpp では `--n-gpu-layers 0` を使い、LM Studio では GPU オフロードを 0 レイヤーにします。`ollama ps` で確認してください。',
             },
           },
           {
@@ -3186,15 +3186,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: '2026年最佳纯CPU本地LLM：5款模型，无需GPU',
-      seoTitle: '无GPU跑LLM：Phi-4 Mini估算15–25 tok/s',
-      intro: '在 8–32 GB 内存的现代电脑上，纯 CPU 推理可以流畅运行 3–8B 模型。本文比较的五款模型中，Phi-4 Mini（3.8B，文件 2.5 GB）在双通道内存下估算为 15–25 tok/s，Llama 3.2 3B（2.0 GB）估算为 18–30 tok/s，Qwen3 8B（5.2 GB）估算为 8–15 tok/s。这些是 PromptQuorum 根据内存带宽推算的估值，并非实验室实测。通过 Ollama、LM Studio 或 llama.cpp 即可运行，无需 GPU。',
-      metaDescription: '无需GPU也能跑大模型：Phi-4 Mini估算15-25 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。',
+      seoTitle: '无GPU跑LLM：Phi-4 Mini估算15–32 tok/s',
+      intro: '在 8–32 GB 内存的现代电脑上，纯 CPU 推理可以流畅运行 3–8B 模型。本文比较的五款模型中，Phi-4 Mini（3.8B，文件 2.5 GB）在双通道 DDR4/DDR5 内存下估算为 15–32 tok/s，Llama 3.2 3B（2.0 GB）估算为 18–30 tok/s，Qwen3 8B（5.2 GB）估算为 8–15 tok/s。这些是 PromptQuorum 根据内存带宽推算的估值，并非实验室实测。通过 Ollama、LM Studio 或 llama.cpp 即可运行，无需 GPU。',
+      metaDescription: '无需GPU也能跑大模型：Phi-4 Mini估算15-32 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-zh.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**纯 CPU 推理适用于配备 8–32 GB 内存的现代电脑上的 3–8B 模型。在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，双通道内存下估算 15–25 tok/s（PromptQuorum 的估值，并非实验室实测）。**',
+      leadAnswerBlock: '**纯 CPU 推理适用于配备 8–32 GB 内存的现代电脑上的 3–8B 模型。在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，双通道 DDR4/DDR5 内存下估算 15–32 tok/s（PromptQuorum 的估值，并非实验室实测）。**',
       audience: '使用旧硬件的用户、树莓派用户，以及没有独立显卡、想要实用本地 LLM 推理的人。',
       readTime: '阅读约8分钟',
       educationalLevel: 'Beginner',
@@ -3217,15 +3217,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini（3.8B，文件 2.5 GB）在双通道纯 CPU 电脑上估算可达 15–25 tok/s，是 2026 年本文比较的五款模型中最均衡的纯 CPU 选择。' },
+            { type: 'one-sentence', text: 'Phi-4 Mini（3.8B，文件 2.5 GB）在双通道纯 CPU 电脑上估算可达 15–32 tok/s，是 2026 年本文比较的五款模型中最均衡的纯 CPU 选择。' },
             { type: 'plain-terms', text: '纯 CPU LLM 是完全在电脑处理器和普通内存上运行的 AI 模型，不需要显卡。它们适合旧电脑、没有 GPU 的笔记本以及树莓派级设备。速度主要取决于内存向模型供数据的快慢，因此模型文件越小，生成越快。' },
           ],
           items: [
             '纯 CPU 推理适用于 3–8B 模型，需要一台配备 8–32 GB 内存的现代电脑。',
-            '本文中的最佳 CPU 模型：Phi-4 Mini（3.8B，文件 2.5 GB，估算 15–25 tok/s）、Llama 3.2 3B（2.0 GB，估算 18–30 tok/s）、Qwen3 8B（5.2 GB，估算 8–15 tok/s）。所有速度均为 PromptQuorum 针对 DDR4-3200 至 DDR5-5600 双通道内存给出的估值，并非实验室实测。',
+            '本文中的最佳 CPU 模型：Phi-4 Mini（3.8B，文件 2.5 GB，估算 15–32 tok/s）、Llama 3.2 3B（2.0 GB，估算 18–30 tok/s）、Qwen3 8B（5.2 GB，估算 8–15 tok/s）。所有速度均为 PromptQuorum 针对 DDR4-3200 至 DDR5-5600 双通道内存给出的估值，并非实验室实测。',
             '速度规则：每秒生成的 token 数最多等于内存带宽 ÷ 模型文件大小。双通道 DDR4-3200 为 51.2 GB/s，双通道 DDR5-5600 为 89.6 GB/s，单通道内存则减半。',
             '独立 GPU 的内存带宽是双通道 DDR4-3200 的 7–20 倍（RTX 3060：360 GB/s，RTX 4090：1,008 GB/s），因此通常快 5–10 倍甚至更多，但 CPU 推理不需要显存，只需系统内存。',
-            '强制纯 CPU：在 Ollama 中设置 `CUDA_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`，在 llama.cpp 中使用 `--n-gpu-layers 0`。',
+            '强制纯 CPU：在 Ollama 中设置 `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`，在 llama.cpp 中使用 `--n-gpu-layers 0`。',
             'CPU 推理适合离线工作、批处理任务、原型验证和边缘设备；用于微调则太慢。',
           ],
         },
@@ -3245,9 +3245,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: '2026 年哪些纯 CPU LLM 最好？',
-          content: '**在本文比较的五款模型中，Phi-4 Mini（3.8B，Q4_K_M）是 2026 年最均衡的纯 CPU 选择：2.5 GB 的文件在双通道内存下估算可达 15–25 tok/s。** 下表按文件大小、内存需求和估算速度列出这五款模型。速度是 PromptQuorum 自己的估值，由内存带宽上限（双通道 DDR4-3200 = 51.2 GB/s，DDR5-5600 = 89.6 GB/s，除以 Ollama 文件大小）推算，对应一台 16 GB 双通道台式机，并非实验室实测。单通道内存会让结果减半。Gemma 4 E2B 的估值最不确定，因为其文件中有一部分是嵌入表，而 4.6 GB 对应的是 `gemma4:e2b-it-q4_K_M` 标签，Ollama 对普通的 `gemma4:e2b` 标签列出的是 4.6–7.5 GB（2026年12月23日读取），所以请确认你实际下载的大小。DeepSeek-R1 7B 和 Qwen3 8B 可能在回答前输出一段推理过程，其中每个 token 都要占用 CPU 时间。可用 `ollama run <model> --verbose` 查看你自己机器上的速度。',
+          content: '**在本文比较的五款模型中，Phi-4 Mini（3.8B，Q4_K_M）是 2026 年最均衡的纯 CPU 选择：2.5 GB 的文件在双通道 DDR4/DDR5 内存下估算可达 15–32 tok/s。** 下表按文件大小、内存需求和估算速度列出这五款模型。速度是 PromptQuorum 自己的估值，由内存带宽上限（双通道 DDR4-3200 = 51.2 GB/s，DDR5-5600 = 89.6 GB/s，除以 Ollama 文件大小）推算，对应一台 16 GB 双通道台式机，并非实验室实测。单通道内存会让结果减半。Gemma 4 E2B 的估值最不确定，因为其文件中有一部分是嵌入表，而 4.6 GB 对应的是 `gemma4:e2b-it-q4_K_M` 标签，Ollama 对普通的 `gemma4:e2b` 标签列出的是 4.6–7.5 GB（2026年12月23日读取），所以请确认你实际下载的大小。DeepSeek-R1 7B 和 Qwen3 8B 可能在回答前输出一段推理过程，其中每个 token 都要占用 CPU 时间。可用 `ollama run <model> --verbose` 查看你自己机器上的速度。',
           rows: [
-            { '模型': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', '参数量': '3.8B', '文件（Ollama）': '2.5 GB', '最低内存': '3 GB', '估算 tok/s': '15–25', '最适合': '通用聊天、编程辅助' },
+            { '模型': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', '参数量': '3.8B', '文件（Ollama）': '2.5 GB', '最低内存': '3 GB', '估算 tok/s': '15–32', '最适合': '通用聊天、编程辅助' },
             { '模型': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', '参数量': '3B', '文件（Ollama）': '2.0 GB', '最低内存': '2.5–3 GB', '估算 tok/s': '18–30', '最适合': '文件最小、均衡' },
             { '模型': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', '参数量': '有效 2.3B / 总计 5.1B', '文件（Ollama）': '4.6 GB', '最低内存': '5–6 GB', '估算 tok/s': '8–14', '最适合': '128K 上下文、图像输入' },
             { '模型': '[Qwen3 8B](https://ollama.com/library/qwen3)', '参数量': '8B', '文件（Ollama）': '5.2 GB', '最低内存': '6 GB', '估算 tok/s': '8–15', '最适合': '质量更高，16 GB 内存' },
@@ -3273,7 +3273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         speedComparison: {
           id: 'speed-comparison',
           title: 'CPU 与 GPU 推理的速度差多少？',
-          content: '**CPU 推理通常比独立 GPU 慢 5–10 倍甚至更多，因为 GPU 的内存带宽高出 7–20 倍：双通道 DDR4-3200 为 51.2 GB/s，RTX 3060 12 GB 为 360 GB/s，RTX 4090 为 1,008 GB/s。** 下表将带宽规则（上限 = 带宽 ÷ 文件大小）应用于 2.5 GB 的 Phi-4 Mini 文件。上限只是理论上界；估算速度是 PromptQuorum 的近似值（在正常安装下约为上限的 75–100%），并非实验室实测。GPU 带宽数据来自 NVIDIA 公布的规格。表中未列出 Apple Silicon，因为 Ollama 在 Mac 上默认使用 GPU，纯 CPU 规则的适用方式不同。 独立的笔记本测试给出的数字低于上述台式机估值。It\'s FOSS（2026年12月23日读取）报告在约 12 GB 内存的 Intel i5 笔记本上用 Ollama 运行 Phi 4 Mini 约为 6.9 tok/s；ASCII.jp 转载的 cloud.config Tech Blog 测试（2026年12月23日读取）报告在 32 GB 内存的 Core i7-1265U 笔记本上用 llama.cpp 运行 Phi-3 Mini 3.8B 约为 14.5 tok/s，Mistral 7B 约为 7.7 tok/s。两者都是作者在单台机器上的结果，并非 PromptQuorum 的实测。另见 [纯 CPU 最佳 Ollama 模型](/zh/prompt-bites/best-ollama-models-cpu-only)指南。',
+          content: '**CPU 推理通常比独立 GPU 慢 5–10 倍甚至更多，因为 GPU 的内存带宽高出 7–20 倍：双通道 DDR4-3200 为 51.2 GB/s，RTX 3060 12 GB 为 360 GB/s，RTX 4090 为 1,008 GB/s。** 下表将带宽规则（上限 = 带宽 ÷ 文件大小）应用于 2.5 GB 的 Phi-4 Mini 文件。上限只是理论上界；估算速度是 PromptQuorum 的近似值（在正常安装下约为上限的 75–100%），并非实验室实测。GPU 带宽数据来自 NVIDIA 公布的规格。表中未列出 Apple Silicon，因为 Ollama 在 Mac 上默认使用 GPU，纯 CPU 规则的适用方式不同。独立的笔记本测试给出的数字低于上述台式机估值。It\'s FOSS（2026年12月23日读取）报告在约 12 GB 内存的 Intel i5 笔记本上用 Ollama 运行 Phi 4 Mini 约为 6.9 tok/s；ASCII.jp 转载的 cloud.config Tech Blog 测试（2026年12月23日读取）报告在 32 GB 内存的 Core i7-1265U 笔记本上用 llama.cpp 运行 Phi-3 Mini 3.8B 约为 14.5 tok/s，Mistral 7B 约为 7.7 tok/s。两者都是作者在单台机器上的结果，并非 PromptQuorum 的实测。另见[纯 CPU 最佳 Ollama 模型](/zh/prompt-bites/best-ollama-models-cpu-only)指南。',
           rows: [
             { '硬件': '双通道 DDR4-3200 台式机（CPU）', '带宽': '51.2 GB/s', '模型': 'Phi-4 Mini 2.5 GB', '上限 tok/s': '~20', '估算 tok/s': '15–20' },
             { '硬件': '双通道 DDR5-5600 台式机（CPU）', '带宽': '89.6 GB/s', '模型': 'Phi-4 Mini 2.5 GB', '上限 tok/s': '~36', '估算 tok/s': '25–32' },
@@ -3301,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: '如何启用纯 CPU 推理？',
-          content: '**Ollama（最简单）：** 运行 `ollama run phi4-mini`。找不到受支持的 GPU 时，Ollama 会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请在启动 Ollama 之前设置 `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）或 `OLLAMA_VULKAN=0`（Vulkan GPU，包括部分集成显卡），然后查看 `ollama ps` 的 PROCESSOR 列。**LM Studio：** 加载模型时，将 GPU 卸载滑块设为 0 层。**llama.cpp：** 使用 `--n-gpu-layers 0` 禁用 GPU 卸载。',
+          content: '**Ollama（最简单）：** 运行 `ollama run phi4-mini`。找不到受支持的 GPU 时，Ollama 会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请在启动 Ollama 之前设置 `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`ROCR_VISIBLE_DEVICES=-1`（AMD ROCm）或 `OLLAMA_VULKAN=0`（Vulkan GPU，包括部分集成显卡），然后查看 `ollama ps` 的 PROCESSOR 列。**LM Studio：** 加载模型时，将 GPU 卸载滑块设为 0 层。**llama.cpp：** 使用 `--n-gpu-layers 0` 禁用 GPU 卸载。',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -3338,22 +3338,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: '关于纯 CPU LLM 的常见问题',
           faqs: [
-            { q: '纯 CPU 推理比 GPU 慢多少？', a: '对于 Phi-4 Mini（文件 2.5 GB），双通道 DDR4-3200（51.2 GB/s）下 CPU 上限约为 20 tok/s，双通道 DDR5-5600（89.6 GB/s）下约为 36 tok/s；PromptQuorum 对实际速度的估算是 15–25 tok/s。独立 GPU 的内存带宽高得多（RTX 3060：360 GB/s，RTX 4090：1,008 GB/s），因此通常快 5–10 倍甚至更多。这些都是估值，并非实验室实测。' },
-            { q: '在 CPU 上仍能输出连贯内容的最小模型是什么？', a: '参数量低于约 2B 时，质量会迅速下降。Llama 3.2 3B（文件 2.0 GB）和 Phi-4 Mini（3.8B，2.5 GB）是本文中最小的选择，在 8 GB 内存上即可流畅聊天。如需更小的文件，请参阅[低配电脑上最快的本地 LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)指南。 在约 12 GB 内存的 Intel i5 笔记本上，It\'s FOSS（2026年12月23日读取）实测 Qwen 3 0.6B 约 34–36 tok/s，Gemma 3 1B 约 18.6 tok/s，而 Phi 4 Mini 约 6.9 tok/s；这些是单台机器的结果，更小的模型更快，但质量会如上所述下降。' },
+            { q: '纯 CPU 推理比 GPU 慢多少？', a: '对于 Phi-4 Mini（文件 2.5 GB），双通道 DDR4-3200（51.2 GB/s）下 CPU 上限约为 20 tok/s，双通道 DDR5-5600（89.6 GB/s）下约为 36 tok/s；PromptQuorum 对实际速度的估算是 15–32 tok/s。独立 GPU 的内存带宽高得多（RTX 3060：360 GB/s，RTX 4090：1,008 GB/s），因此通常快 5–10 倍甚至更多。这些都是估值，并非实验室实测。' },
+            { q: '在 CPU 上仍能输出连贯内容的最小模型是什么？', a: '参数量低于约 2B 时，质量会迅速下降。Llama 3.2 3B（文件 2.0 GB）和 Phi-4 Mini（3.8B，2.5 GB）是本文中最小的选择，在 8 GB 内存上即可流畅聊天。如需更小的文件，请参阅[低配电脑上最快的本地 LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)指南。在约 12 GB 内存的 Intel i5 笔记本上，It\'s FOSS（2026年12月23日读取）实测 Qwen 3 0.6B 约 34–36 tok/s，Gemma 3 1B 约 18.6 tok/s，而 Phi 4 Mini 约 6.9 tok/s；这些是单台机器的结果，更小的模型更快，但质量会如上所述下降。' },
             { q: '可以在 CPU 上运行 13B 模型吗？', a: '可以，但很慢。Q4_K_M 的 13B 模型文件约 8 GB，需要 12 GB 或更多系统内存。双通道 DDR4-3200 下带宽上限约为 6 tok/s（51.2 ÷ 8），DDR5-5600 下约为 11 tok/s，实际速度更低。这更适合批处理，而不是实时聊天。' },
-            { q: 'CPU 推理会用到 GPU 吗？', a: '只要强制关闭就不会。使用 `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`OLLAMA_VULKAN=0`（Vulkan GPU）或 llama.cpp 的 `--n-gpu-layers 0`，推理就只在 CPU 和系统内存上运行。可查看 `ollama ps` 的 PROCESSOR 列确认。' },
-            { q: '纯 CPU 推理稳定吗？', a: '它避开了 GPU 特有的故障，例如驱动崩溃和 GPU 显存不足。剩下的主要风险是系统内存耗尽，这会让模型被换出到交换区，生成速度急剧下降；你可以通过选择模型和上下文长度来控制。' },
+            { q: 'CPU 推理会用到 GPU 吗？', a: '只要强制关闭就不会。使用 `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`ROCR_VISIBLE_DEVICES=-1`（AMD ROCm）、`OLLAMA_VULKAN=0`（Vulkan GPU）或 llama.cpp 的 `--n-gpu-layers 0`，推理就只在 CPU 和系统内存上运行。可查看 `ollama ps` 的 PROCESSOR 列确认，应显示 `100% CPU`。' },
+            { q: '纯 CPU 推理稳定吗？', a: '它可以避开 GPU 特有的故障，例如驱动崩溃和 GPU 显存不足。剩下的主要风险是系统内存耗尽，这会让模型被换出到交换区，生成速度急剧下降；你可以通过选择模型和上下文长度来控制。' },
             { q: 'Apple Silicon 芯片需要调整设置吗？', a: '通常不需要。Ollama 默认通过 Metal 使用 Apple GPU 和芯片的统一内存，因此 Mac 不属于纯 CPU 场景。内存带宽因芯片而异，规则依然适用：token 每秒数 ≈ 内存带宽 ÷ 模型文件大小。' },
             { q: '纯 CPU 模式下，7B 模型需要多少显存？', a: '零独立显存。Q4_K_M 的 7B 模型（Ollama 的 deepseek-r1:7b 文件为 4.7 GB）大约需要 6 GB 系统内存才能流畅运行。这正是纯 CPU 推理的核心优势：无需 GPU，也无需显存。' },
             { q: '可以在 CPU 上微调 LLM 吗？', a: '理论上可以，但不现实：CPU 上的训练比 GPU 慢得多。请把纯 CPU 模式用于推理，任何微调或训练工作都换用 GPU。' },
             { q: '可以在 CPU 上同时运行多个模型吗？', a: '内存允许的话技术上可行，但并不实用。同时加载的模型会争抢同一份内存带宽，每个模型都会变慢。想要最佳速度，请一次只运行一个模型；如果要处理多个请求，请参阅 Ollama FAQ 中的 `OLLAMA_NUM_PARALLEL` 和 `OLLAMA_KEEP_ALIVE`。' },
-            { q: '纯 CPU 推理有哪些安全风险？', a: '本地运行意味着提示词不必离开你的机器，从而消除了云端 API 的传输风险。剩下的风险与任何本地软件相同：保持操作系统及时更新，并确保机器的物理安全，因为敏感数据仍可能未加密地存放在磁盘上。' },
+            { q: '纯 CPU 推理有哪些安全风险？', a: '本地运行意味着提示词不必离开你的机器，从而可以省去向云端 API 传输的环节。剩下的风险与任何本地软件相同：保持操作系统及时更新，并确保机器的物理安全，因为敏感数据仍可能未加密地存放在磁盘上。' },
             { q: 'Ollama 和 llama.cpp 在 CPU 推理上有速度差异吗？', a: 'PromptQuorum 没有对这两者做过速度对比。Ollama 基于 llama.cpp，两者依赖同类的 CPU 优化，差距主要来自线程处理和默认设置。建议先使用 Ollama 的默认设置；如果需要更细的参数（如 `-t`），再改用 llama.cpp。你可以用 `ollama run <model> --verbose` 在自己的机器上对比两者。' },
             { q: '在只有 8–10 GB 内存的旧笔记本上，纯 CPU 推理实用吗？', a: '实用，但要选小模型。Llama 3.2 3B（2.0 GB）或 Phi-4 Mini（2.5 GB）都能装进 8–10 GB 内存。在单通道 DDR4-3200 笔记本上，Phi-4 Mini 的上限约为 10 tok/s，因此预计估算为 5–10 tok/s：适合轻量聊天机器人或批处理，但不适合快速来回的对话。' },
             { q: 'CPU 能运行 LLM 吗？', a: '可以。现代 CPU（例如 Intel Core 第 10 代或更新、AMD Ryzen 5000 或更新）在双通道内存下可以运行 3–8B 模型，估算 8–30 tok/s，具体取决于模型大小。这通常比独立 GPU 慢 5–10 倍甚至更多，但不需要专用显存。' },
-            { q: '最好的纯 CPU LLM 是哪个？', a: '在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，估算 15–25 tok/s。要最小的文件，选 Llama 3.2 3B（2.0 GB，估算 18–30 tok/s）。要在 16 GB 内存上追求质量，选 Qwen3 8B（5.2 GB，估算 8–15 tok/s）。Gemma 4 E2B 的下载大小为 4.6 GB，因此不是追求速度的选择。' },
+            { q: '最好的纯 CPU LLM 是哪个？', a: '在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，估算 15–32 tok/s。要最小的文件，选 Llama 3.2 3B（2.0 GB，估算 18–30 tok/s）。要在 16 GB 内存上追求质量，选 Qwen3 8B（5.2 GB，估算 8–15 tok/s）。Gemma 4 E2B 的下载大小为 4.6 GB，因此不是追求速度的选择。' },
             { q: '纯 CPU 推理需要多少内存？', a: '按这条规则估算：模型文件大小 + 约 500 MB 开销，长上下文还需要更多。Phi-4 Mini（2.5 GB）约需 3 GB，Llama 3.2 3B（2.0 GB）约需 2.5–3 GB，Gemma 4 E2B（4.6 GB）约需 5–6 GB，Qwen3 8B（5.2 GB）约需 6 GB。' },
-            { q: '如何启用纯 CPU 模式？', a: '在 Ollama 中运行 `ollama run phi4-mini`；找不到受支持的 GPU 时它会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请设置 `CUDA_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`。在 llama.cpp 中使用 `--n-gpu-layers 0`。在 LM Studio 中，将 GPU 卸载设为 0 层。用 `ollama ps` 确认。' },
+            { q: '如何启用纯 CPU 模式？', a: '在 Ollama 中运行 `ollama run phi4-mini`；找不到受支持的 GPU 时它会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请设置 `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`。在 llama.cpp 中使用 `--n-gpu-layers 0`。在 LM Studio 中，将 GPU 卸载设为 0 层。用 `ollama ps` 确认。' },
             { q: 'CPU 推理适合用于生产环境吗？', a: '适合，前提是你不需要实时延迟。批处理、异步 API 和离线工作流都可以在 CPU 上运行。CPU 以较低速度服务一个用户，因此对于延迟低于 1 秒的交互式聊天或大量并发用户，请使用 GPU。' },
             { q: '哪些纯 CPU 模型处理长上下文最好？', a: '在 Ollama 上，Gemma 4 E2B、Phi-4 Mini、Llama 3.2 3B 和 DeepSeek-R1 7B 列出的上下文窗口为 128K，Qwen3 8B 为 40K。除非你设置 `OLLAMA_CONTEXT_LENGTH`，Ollama 的默认上下文只有 4096 个 token。在 CPU 上，长上下文并非没有代价：提示处理时间随载入的 token 数增长，KV 缓存也会变大，因此很长的窗口可能要花几分钟才能填满，之后才会出现第一个 token。如果不需要整个窗口，用 `OLLAMA_CONTEXT_LENGTH` 限制它，回答会明显更快。' },
             { q: 'CPU 能运行 Qwen3 30B-A3B 或 gpt-oss 20B 这样的混合专家模型吗？', a: '可以，前提是整个文件能装入内存。Ollama 列出 qwen3:30b 为 19 GB（根据 Qwen 的模型卡，这是一个 30.5B 参数的 MoE 模型，每个 token 激活 3.3B），gpt-oss:20b 为 14 GB，Ollama 称其可在只有 16 GB 内存的系统上运行。由于每个 token 只读取被激活的专家，带宽上限可能高于同样文件大小的稠密模型；但 PromptQuorum 没有在 CPU 上实测过这些模型，所以在把它们用于实时聊天前，请先用 `ollama run <model> --verbose` 试一试。' },
@@ -3441,7 +3441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/zh/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — 最均衡的 CPU LLM（3.8B，2.5 GB，估算 15–25 tok/s）' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — 最均衡的 CPU LLM（3.8B，2.5 GB，估算 15–32 tok/s）' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — 本文文件最小（2.0 GB，估算 18–30 tok/s）' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — 128K 上下文与图像输入（4.6 GB，估算 8–14 tok/s）' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — 16 GB 内存下偏重质量的选择（5.2 GB，估算 8–15 tok/s）' },
@@ -3457,7 +3457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '纯 CPU 推理比 GPU 慢多少？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '对于 Phi-4 Mini（文件 2.5 GB），双通道 DDR4-3200（51.2 GB/s）下 CPU 上限约为 20 tok/s，双通道 DDR5-5600（89.6 GB/s）下约为 36 tok/s；PromptQuorum 对实际速度的估算是 15–25 tok/s。独立 GPU 的内存带宽高得多（RTX 3060：360 GB/s，RTX 4090：1,008 GB/s），因此通常快 5–10 倍甚至更多。这些都是估值，并非实验室实测。',
+              'text': '对于 Phi-4 Mini（文件 2.5 GB），双通道 DDR4-3200（51.2 GB/s）下 CPU 上限约为 20 tok/s，双通道 DDR5-5600（89.6 GB/s）下约为 36 tok/s；PromptQuorum 对实际速度的估算是 15–32 tok/s。独立 GPU 的内存带宽高得多（RTX 3060：360 GB/s，RTX 4090：1,008 GB/s），因此通常快 5–10 倍甚至更多。这些都是估值，并非实验室实测。',
             },
           },
           {
@@ -3465,7 +3465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '在 CPU 上仍能输出连贯内容的最小模型是什么？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '参数量低于约 2B 时，质量会迅速下降。Llama 3.2 3B（文件 2.0 GB）和 Phi-4 Mini（3.8B，2.5 GB）是本文中最小的选择，在 8 GB 内存上即可流畅聊天。如需更小的文件，请参阅[低配电脑上最快的本地 LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)指南。 在约 12 GB 内存的 Intel i5 笔记本上，It\'s FOSS（2026年12月23日读取）实测 Qwen 3 0.6B 约 34–36 tok/s，Gemma 3 1B 约 18.6 tok/s，而 Phi 4 Mini 约 6.9 tok/s；这些是单台机器的结果，更小的模型更快，但质量会如上所述下降。',
+              'text': '参数量低于约 2B 时，质量会迅速下降。Llama 3.2 3B（文件 2.0 GB）和 Phi-4 Mini（3.8B，2.5 GB）是本文中最小的选择，在 8 GB 内存上即可流畅聊天。如需更小的文件，请参阅[低配电脑上最快的本地 LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)指南。在约 12 GB 内存的 Intel i5 笔记本上，It\'s FOSS（2026年12月23日读取）实测 Qwen 3 0.6B 约 34–36 tok/s，Gemma 3 1B 约 18.6 tok/s，而 Phi 4 Mini 约 6.9 tok/s；这些是单台机器的结果，更小的模型更快，但质量会如上所述下降。',
             },
           },
           {
@@ -3481,7 +3481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 推理会用到 GPU 吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '只要强制关闭就不会。使用 `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`OLLAMA_VULKAN=0`（Vulkan GPU）或 llama.cpp 的 `--n-gpu-layers 0`，推理就只在 CPU 和系统内存上运行。可查看 `ollama ps` 的 PROCESSOR 列确认。',
+              'text': '只要强制关闭就不会。使用 `CUDA_VISIBLE_DEVICES=-1`（NVIDIA）、`ROCR_VISIBLE_DEVICES=-1`（AMD ROCm）、`OLLAMA_VULKAN=0`（Vulkan GPU）或 llama.cpp 的 `--n-gpu-layers 0`，推理就只在 CPU 和系统内存上运行。可查看 `ollama ps` 的 PROCESSOR 列确认，应显示 `100% CPU`。',
             },
           },
           {
@@ -3489,7 +3489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '纯 CPU 推理稳定吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '它避开了 GPU 特有的故障，例如驱动崩溃和 GPU 显存不足。剩下的主要风险是系统内存耗尽，这会让模型被换出到交换区，生成速度急剧下降；你可以通过选择模型和上下文长度来控制。',
+              'text': '它可以避开 GPU 特有的故障，例如驱动崩溃和 GPU 显存不足。剩下的主要风险是系统内存耗尽，这会让模型被换出到交换区，生成速度急剧下降；你可以通过选择模型和上下文长度来控制。',
             },
           },
           {
@@ -3529,7 +3529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '纯 CPU 推理有哪些安全风险？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '本地运行意味着提示词不必离开你的机器，从而消除了云端 API 的传输风险。剩下的风险与任何本地软件相同：保持操作系统及时更新，并确保机器的物理安全，因为敏感数据仍可能未加密地存放在磁盘上。',
+              'text': '本地运行意味着提示词不必离开你的机器，从而可以省去向云端 API 传输的环节。剩下的风险与任何本地软件相同：保持操作系统及时更新，并确保机器的物理安全，因为敏感数据仍可能未加密地存放在磁盘上。',
             },
           },
           {
@@ -3561,7 +3561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '最好的纯 CPU LLM 是哪个？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，估算 15–25 tok/s。要最小的文件，选 Llama 3.2 3B（2.0 GB，估算 18–30 tok/s）。要在 16 GB 内存上追求质量，选 Qwen3 8B（5.2 GB，估算 8–15 tok/s）。Gemma 4 E2B 的下载大小为 4.6 GB，因此不是追求速度的选择。',
+              'text': '在这里比较的模型中，Phi-4 Mini（3.8B，文件 2.5 GB）是最均衡的选择，估算 15–32 tok/s。要最小的文件，选 Llama 3.2 3B（2.0 GB，估算 18–30 tok/s）。要在 16 GB 内存上追求质量，选 Qwen3 8B（5.2 GB，估算 8–15 tok/s）。Gemma 4 E2B 的下载大小为 4.6 GB，因此不是追求速度的选择。',
             },
           },
           {
@@ -3577,7 +3577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '如何启用纯 CPU 模式？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '在 Ollama 中运行 `ollama run phi4-mini`；找不到受支持的 GPU 时它会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请设置 `CUDA_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`。在 llama.cpp 中使用 `--n-gpu-layers 0`。在 LM Studio 中，将 GPU 卸载设为 0 层。用 `ollama ps` 确认。',
+              'text': '在 Ollama 中运行 `ollama run phi4-mini`；找不到受支持的 GPU 时它会使用 CPU。若要在带 GPU 的机器上强制使用 CPU，请设置 `CUDA_VISIBLE_DEVICES=-1`、`ROCR_VISIBLE_DEVICES=-1` 或 `OLLAMA_VULKAN=0`。在 llama.cpp 中使用 `--n-gpu-layers 0`。在 LM Studio 中，将 GPU 卸载设为 0 层。用 `ollama ps` 确认。',
             },
           },
           {
@@ -3621,25 +3621,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Best Models',
       title: '2026년 최고의 CPU 전용 로컬 LLM: GPU 없이 쓰는 5개 모델',
-      seoTitle: 'CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s',
-      intro: 'CPU 전용 추론은 8~32 GB RAM을 갖춘 최신 PC에서 3~8B 모델을 실용적으로 실행하는 방법입니다. 여기서 비교한 5개 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)는 듀얼 채널 RAM에서 추정 15–25 tok/s, Llama 3.2 3B(2.0 GB)는 추정 18–30 tok/s, Qwen3 8B(5.2 GB)는 추정 8–15 tok/s로 동작합니다. 이 수치는 메모리 대역폭에서 도출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다. Ollama, LM Studio 또는 llama.cpp로 GPU 없이 실행할 수 있습니다.',
-      metaDescription: 'GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내.',
+      seoTitle: 'CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s',
+      intro: 'CPU 전용 추론은 8~32 GB RAM을 갖춘 최신 PC에서 3~8B 모델을 실용적으로 실행하는 방법입니다. 여기서 비교한 5개 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)는 듀얼 채널 DDR4/DDR5 RAM에서 추정 15–32 tok/s, Llama 3.2 3B(2.0 GB)는 추정 18–30 tok/s, Qwen3 8B(5.2 GB)는 추정 8–15 tok/s로 동작합니다. 이 수치는 메모리 대역폭에서 도출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다. Ollama, LM Studio 또는 llama.cpp로 GPU 없이 실행할 수 있습니다.',
+      metaDescription: 'GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내.',
       heroImage: '/images/best-cpu-only-llm-model-speeds-hero-ko.webp',
       publishDate: '2026-05-07',
       dateModified: '2026-12-23',
       current_models_mentioned: ['Phi-4 Mini', 'Gemma 4 E2B', 'Llama 3.2 3B', 'Qwen3 8B', 'DeepSeek-R1 7B', 'Qwen3.5 4B', 'Gemma 4 E4B', 'Qwen3 30B-A3B', 'gpt-oss 20B', 'Gemma 4 26B A4B'],
       current_hardware_mentioned: ['Dual-channel DDR4-3200', 'Dual-channel DDR5-5600', 'Single-channel DDR4-3200 laptop', 'RTX 3060 12 GB', 'RTX 4090'],
-      leadAnswerBlock: '**CPU 전용 추론은 8~32 GB RAM을 갖춘 최신 PC에서 3~8B 모델에 실용적입니다. 여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 가장 균형 잡힌 선택이며, 듀얼 채널 RAM에서 추정 15–25 tok/s입니다(PromptQuorum의 추정치이며 실험실 측정값이 아닙니다).**',
+      leadAnswerBlock: '**CPU 전용 추론은 8~32 GB RAM을 갖춘 최신 PC에서 3~8B 모델에 실용적입니다. 여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 가장 균형 잡힌 선택이며, 듀얼 채널 DDR4/DDR5 RAM에서 추정 15–32 tok/s입니다(PromptQuorum의 추정치이며 실험실 측정값이 아닙니다).**',
       quickAnswerTop: {
         ko: {
           question: 'GPU 없이 LLM을 실행할 수 있으며, CPU 전용으로 작동하는 모델은 무엇입니까?',
-          answer: '예. 여기서 비교한 모델 중 **Phi-4 Mini**(3.8B, 파일 2.5 GB)가 CPU 전용에서 가장 균형 잡힌 선택입니다. 듀얼 채널 RAM에서 추정 15–25 tok/s로, 8~16 GB 환경의 실시간 채팅과 코딩 지원에 충분합니다. **Qwen3 8B**의 Q4_K_M(5.2 GB)는 16 GB RAM을 위한 품질 중심 선택으로 추정 8–15 tok/s입니다. 속도는 메모리 대역폭에서 도출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다.',
+          answer: '예. 여기서 비교한 모델 중 **Phi-4 Mini**(3.8B, 파일 2.5 GB)가 CPU 전용에서 가장 균형 잡힌 선택입니다. 듀얼 채널 DDR4/DDR5 RAM에서 추정 15–32 tok/s로, 8~16 GB 환경의 실시간 채팅과 코딩 지원에 충분합니다. **Qwen3 8B**의 Q4_K_M(5.2 GB)는 16 GB RAM을 위한 품질 중심 선택으로 추정 8–15 tok/s입니다. 속도는 메모리 대역폭에서 도출한 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다.',
           bullets: [
-            'Phi-4 Mini(3.8B, 파일 2.5 GB) — 가장 균형 잡힌 선택, 듀얼 채널 DDR4/DDR5에서 추정 15–25 tok/s',
+            'Phi-4 Mini(3.8B, 파일 2.5 GB) — 가장 균형 잡힌 선택, 듀얼 채널 DDR4/DDR5에서 추정 15–32 tok/s',
             'Llama 3.2 3B(파일 2.0 GB) — 여기서 가장 작은 파일, 듀얼 채널 RAM에서 추정 18–30 tok/s',
             'Gemma 4 E2B(다운로드 4.6 GB) — 128K 컨텍스트와 이미지 입력을 지원하지만 Phi-4 Mini보다 파일이 커서 추정 8–14 tok/s',
             'Qwen3 8B(파일 5.2 GB) — 16 GB RAM을 위한 품질 중심 선택, 추정 8–15 tok/s',
-            '`CUDA_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` 또는 llama.cpp의 `--n-gpu-layers 0`으로 CPU 전용을 강제할 수 있습니다',
+            '`CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1`, `OLLAMA_VULKAN=0` 또는 llama.cpp의 `--n-gpu-layers 0`으로 CPU 전용을 강제할 수 있습니다',
           ],
           updatedDate: '2026-10-23',
         },
@@ -3666,15 +3666,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'key-takeaways',
           isTldr: true,
           snippetBlocks: [
-            { type: 'one-sentence', text: 'Phi-4 Mini(3.8B, 파일 2.5 GB)는 듀얼 채널 CPU 전용 PC에서 추정 15–25 tok/s로 동작하며, 2026년 기준 여기서 비교한 5개 모델 중 가장 균형 잡힌 CPU 전용 선택입니다.' },
+            { type: 'one-sentence', text: 'Phi-4 Mini(3.8B, 파일 2.5 GB)는 듀얼 채널 CPU 전용 PC에서 추정 15–32 tok/s로 동작하며, 2026년 기준 여기서 비교한 5개 모델 중 가장 균형 잡힌 CPU 전용 선택입니다.' },
             { type: 'plain-terms', text: 'CPU 전용 LLM은 그래픽카드 없이 컴퓨터의 프로세서와 일반 RAM만으로 실행되는 AI 모델입니다. 오래된 PC, GPU가 없는 노트북, Raspberry Pi급 기기에 적합합니다. 속도는 RAM이 모델에 데이터를 얼마나 빨리 공급하는지에 주로 좌우되므로, 모델 파일이 작을수록 더 빠르게 생성합니다.' },
           ],
           items: [
             'CPU 전용 추론은 8~32 GB RAM을 갖춘 최신 PC에서 3~8B 모델에 적합합니다.',
-            '여기서 소개하는 최고의 CPU 모델: Phi-4 Mini(3.8B, 파일 2.5 GB, 추정 15–25 tok/s), Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s), Qwen3 8B(5.2 GB, 추정 8–15 tok/s). 모든 속도는 듀얼 채널 DDR4-3200~DDR5-5600 RAM 기준 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다.',
+            '여기서 소개하는 최고의 CPU 모델: Phi-4 Mini(3.8B, 파일 2.5 GB, 추정 15–32 tok/s), Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s), Qwen3 8B(5.2 GB, 추정 8–15 tok/s). 모든 속도는 듀얼 채널 DDR4-3200~DDR5-5600 RAM 기준 PromptQuorum의 추정치이며 실험실 측정값이 아닙니다.',
             '속도 규칙: 초당 토큰 수는 최대 메모리 대역폭 ÷ 모델 파일 크기입니다. 듀얼 채널 DDR4-3200은 51.2 GB/s, 듀얼 채널 DDR5-5600은 89.6 GB/s이며, 단일 채널 RAM은 결과를 절반으로 줄입니다.',
             '외장 GPU는 듀얼 채널 DDR4-3200보다 메모리 대역폭이 7–20배 높아(RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s) 보통 5–10배 이상 빠르지만, CPU 추론은 VRAM 없이 시스템 RAM만 있으면 됩니다.',
-            'Ollama에서는 `CUDA_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`, llama.cpp에서는 `--n-gpu-layers 0`으로 CPU 전용을 강제할 수 있습니다.',
+            'Ollama에서는 `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`, llama.cpp에서는 `--n-gpu-layers 0`으로 CPU 전용을 강제할 수 있습니다.',
             'CPU 추론은 오프라인 작업, 배치 작업, 프로토타입, 엣지 디바이스에 적합하며, 파인튜닝에는 너무 느립니다.',
           ],
         },
@@ -3694,9 +3694,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bestModels: {
           id: 'best-models',
           title: '2026년 최고의 CPU 전용 LLM은 무엇입니까?',
-          content: '**여기서 비교한 5개 모델 중 Phi-4 Mini(3.8B, Q4_K_M)가 2026년 기준 가장 균형 잡힌 CPU 전용 선택입니다. 2.5 GB 파일로 듀얼 채널 RAM에서 추정 15–25 tok/s를 냅니다.** 표는 5개 모델을 파일 크기, 필요 RAM, 추정 속도로 정리한 것입니다. 속도는 메모리 대역폭 상한(듀얼 채널 DDR4-3200 = 51.2 GB/s, DDR5-5600 = 89.6 GB/s를 Ollama 파일 크기로 나눈 값)에서 도출한 PromptQuorum 자체 추정치이며, 16 GB 듀얼 채널 데스크톱 기준입니다. 실험실 측정값이 아닙니다. 단일 채널 RAM은 결과를 절반으로 줄입니다. Gemma 4 E2B는 파일 중 일부가 임베딩 테이블이라 추정의 불확실성이 가장 크며, 4.6 GB는 `gemma4:e2b-it-q4_K_M` 태그의 크기이고 Ollama는 기본 `gemma4:e2b` 태그를 4.6–7.5 GB로 표시합니다(2026년 12월 23일에 읽은 내용). 따라서 실제로 내려받는 크기를 확인하십시오. DeepSeek-R1 7B와 Qwen3 8B는 답변 전에 추론 과정을 출력할 수 있으며, 그 토큰 하나하나가 CPU 시간을 사용합니다. 직접 속도를 확인하려면 `ollama run <model> --verbose`를 사용하십시오.',
+          content: '**여기서 비교한 5개 모델 중 Phi-4 Mini(3.8B, Q4_K_M)가 2026년 기준 가장 균형 잡힌 CPU 전용 선택입니다. 2.5 GB 파일로 듀얼 채널 DDR4/DDR5 RAM에서 추정 15–32 tok/s를 냅니다.** 표는 5개 모델을 파일 크기, 필요 RAM, 추정 속도로 정리한 것입니다. 속도는 메모리 대역폭 상한(듀얼 채널 DDR4-3200 = 51.2 GB/s, DDR5-5600 = 89.6 GB/s를 Ollama 파일 크기로 나눈 값)에서 도출한 PromptQuorum 자체 추정치이며, 16 GB 듀얼 채널 데스크톱 기준입니다. 실험실 측정값이 아닙니다. 단일 채널 RAM은 결과를 절반으로 줄입니다. Gemma 4 E2B는 파일 중 일부가 임베딩 테이블이라 추정의 불확실성이 가장 크며, 4.6 GB는 `gemma4:e2b-it-q4_K_M` 태그의 크기이고 Ollama는 기본 `gemma4:e2b` 태그를 4.6–7.5 GB로 표시합니다(2026년 12월 23일에 읽은 내용). 따라서 실제로 내려받는 크기를 확인하십시오. DeepSeek-R1 7B와 Qwen3 8B는 답변 전에 추론 과정을 출력할 수 있으며, 그 토큰 하나하나가 CPU 시간을 사용합니다. 직접 속도를 확인하려면 `ollama run <model> --verbose`를 사용하십시오.',
           rows: [
-            { '모델': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', '파라미터': '3.8B', '파일(Ollama)': '2.5 GB', '최소 RAM': '3 GB', '추정 tok/s': '15–25', '최적 용도': '일반 채팅, 코드 지원' },
+            { '모델': '[Phi-4 Mini](https://ollama.com/library/phi4-mini)', '파라미터': '3.8B', '파일(Ollama)': '2.5 GB', '최소 RAM': '3 GB', '추정 tok/s': '15–32', '최적 용도': '일반 채팅, 코드 지원' },
             { '모델': '[Llama 3.2 3B](https://ollama.com/library/llama3.2)', '파라미터': '3B', '파일(Ollama)': '2.0 GB', '최소 RAM': '2.5–3 GB', '추정 tok/s': '18–30', '최적 용도': '가장 작은 파일, 균형형' },
             { '모델': '[Gemma 4 E2B](https://ollama.com/library/gemma4)', '파라미터': '유효 2.3B / 전체 5.1B', '파일(Ollama)': '4.6 GB', '최소 RAM': '5–6 GB', '추정 tok/s': '8–14', '최적 용도': '128K 컨텍스트, 이미지 입력' },
             { '모델': '[Qwen3 8B](https://ollama.com/library/qwen3)', '파라미터': '8B', '파일(Ollama)': '5.2 GB', '최소 RAM': '6 GB', '추정 tok/s': '8–15', '최적 용도': '더 높은 품질, 16 GB RAM' },
@@ -3750,7 +3750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         howToRun: {
           id: 'how-to-run',
           title: 'CPU 전용 추론은 어떻게 활성화합니까?',
-          content: '**Ollama(가장 간단):** `ollama run phi4-mini`를 실행하십시오. Ollama는 지원되는 GPU를 찾지 못하면 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 Ollama를 시작하기 전에 `CUDA_VISIBLE_DEVICES=-1`(NVIDIA) 또는 `OLLAMA_VULKAN=0`(일부 내장 GPU를 포함한 Vulkan GPU)을 설정한 다음 `ollama ps`의 PROCESSOR 열을 확인하십시오. **LM Studio:** 모델을 불러올 때 GPU 오프로드 슬라이더를 0 레이어로 설정합니다. **llama.cpp:** `--n-gpu-layers 0`을 사용해 GPU 오프로딩을 비활성화합니다.',
+          content: '**Ollama(가장 간단):** `ollama run phi4-mini`를 실행하십시오. Ollama는 지원되는 GPU를 찾지 못하면 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 Ollama를 시작하기 전에 `CUDA_VISIBLE_DEVICES=-1`(NVIDIA), `ROCR_VISIBLE_DEVICES=-1`(AMD ROCm) 또는 `OLLAMA_VULKAN=0`(일부 내장 GPU를 포함한 Vulkan GPU)을 설정한 다음 `ollama ps`의 PROCESSOR 열을 확인하십시오. **LM Studio:** 모델을 불러올 때 GPU 오프로드 슬라이더를 0 레이어로 설정합니다. **llama.cpp:** `--n-gpu-layers 0`을 사용해 GPU 오프로딩을 비활성화합니다.',
           codeBlock: 'ollama run phi4-mini\n# in a second terminal, while the model is loaded:\nollama ps   # PROCESSOR column should read 100% CPU',
           codeLanguage: 'bash',
         },
@@ -3787,22 +3787,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'faq',
           title: 'CPU 전용 LLM에 관한 자주 묻는 질문',
           faqs: [
-            { q: 'CPU 전용 추론은 GPU에 비해 얼마나 빠릅니까?', a: 'Phi-4 Mini(파일 2.5 GB)의 CPU 상한은 듀얼 채널 DDR4-3200(51.2 GB/s)에서 약 20 tok/s, 듀얼 채널 DDR5-5600(89.6 GB/s)에서 약 36 tok/s이며, PromptQuorum의 추정치는 실제로 15–25 tok/s입니다. 외장 GPU는 메모리 대역폭이 훨씬 높아(RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s) 보통 5–10배 이상 빠릅니다. 이 수치는 추정치이며 실험실 측정값이 아닙니다.' },
+            { q: 'CPU 전용 추론은 GPU에 비해 얼마나 빠릅니까?', a: 'Phi-4 Mini(파일 2.5 GB)의 CPU 상한은 듀얼 채널 DDR4-3200(51.2 GB/s)에서 약 20 tok/s, 듀얼 채널 DDR5-5600(89.6 GB/s)에서 약 36 tok/s이며, PromptQuorum의 추정치는 실제로 15–32 tok/s입니다. 외장 GPU는 메모리 대역폭이 훨씬 높아(RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s) 보통 5–10배 이상 빠릅니다. 이 수치는 추정치이며 실험실 측정값이 아닙니다.' },
             { q: 'CPU에서 일관된 출력을 생성하는 가장 작은 모델은 무엇입니까?', a: '대략 2B 파라미터 아래에서는 품질이 급격히 떨어집니다. Llama 3.2 3B(파일 2.0 GB)와 Phi-4 Mini(3.8B, 2.5 GB)가 이 가이드에서 가장 작은 선택이며 8 GB RAM에서 쓸 만한 채팅을 제공합니다. 더 작은 파일이 필요하면 [저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs) 가이드를 참고하십시오. RAM 약 12 GB의 Intel i5 노트북에서 It\'s FOSS(2026년 12월 23일에 읽은 내용)는 Qwen 3 0.6B를 약 34–36 tok/s, Gemma 3 1B를 약 18.6 tok/s, Phi 4 Mini를 약 6.9 tok/s로 측정했습니다. 이는 한 대의 기기에서 얻은 결과이며, 작은 모델일수록 빠르지만 품질은 위에서 설명한 대로 떨어집니다.' },
             { q: 'CPU에서 13B 모델을 실행할 수 있습니까?', a: '예, 하지만 느립니다. Q4_K_M의 13B 모델은 파일이 대략 8 GB이고 시스템 RAM이 12 GB 이상 필요합니다. 대역폭 상한은 듀얼 채널 DDR4-3200에서 약 6 tok/s(51.2 ÷ 8), DDR5-5600에서 약 11 tok/s이며 실제 속도는 더 낮습니다. 실시간 채팅보다는 배치 처리에 적합합니다.' },
-            { q: 'CPU 추론 시 GPU를 전혀 사용하지 않습니까?', a: '강제로 끄면 사용하지 않습니다. `CUDA_VISIBLE_DEVICES=-1`(NVIDIA), `OLLAMA_VULKAN=0`(Vulkan GPU) 또는 llama.cpp의 `--n-gpu-layers 0`을 쓰면 추론이 CPU와 시스템 RAM에서만 실행됩니다. `ollama ps`의 PROCESSOR 열로 확인하십시오.' },
+            { q: 'CPU 추론 시 GPU를 전혀 사용하지 않습니까?', a: '강제로 끄면 사용하지 않습니다. `CUDA_VISIBLE_DEVICES=-1`(NVIDIA), `ROCR_VISIBLE_DEVICES=-1`(AMD ROCm), `OLLAMA_VULKAN=0`(Vulkan GPU) 또는 llama.cpp의 `--n-gpu-layers 0`을 쓰면 추론이 CPU와 시스템 RAM에서만 실행됩니다. `ollama ps`의 PROCESSOR 열로 확인하십시오. `100% CPU`로 표시되어야 합니다.' },
             { q: 'CPU 전용 추론은 안정적입니까?', a: '드라이버 충돌이나 GPU 메모리 부족 오류 같은 GPU 고유의 문제를 피할 수 있습니다. 남는 주요 위험은 시스템 RAM 부족으로, 모델이 스왑으로 밀려 생성 속도가 크게 떨어집니다. 모델 선택과 컨텍스트 길이로 이를 제어할 수 있습니다.' },
             { q: 'Apple Silicon CPU를 위해 설정을 조정해야 합니까?', a: '보통은 필요 없습니다. Ollama는 기본적으로 Metal을 통해 Apple GPU와 칩의 통합 메모리를 사용하므로 Mac은 CPU 전용 사례가 아닙니다. 메모리 대역폭은 칩마다 다르지만 같은 규칙이 적용됩니다. 초당 토큰 수 ≈ 메모리 대역폭 ÷ 모델 파일 크기입니다.' },
             { q: 'CPU 전용 모드에서 7B 모델은 VRAM이 얼마나 필요합니까?', a: '전용 VRAM은 전혀 필요하지 않습니다. Q4_K_M의 7B 모델(Ollama deepseek-r1:7b 파일은 4.7 GB)은 편하게 실행하려면 시스템 RAM이 대략 6 GB 필요합니다. 이것이 CPU 전용 추론의 핵심 장점으로, GPU도 VRAM도 필요하지 않습니다.' },
             { q: 'CPU에서 LLM을 파인튜닝할 수 있습니까?', a: '기술적으로는 가능하지만 비현실적입니다. 학습은 CPU에서 GPU보다 훨씬 느립니다. CPU 전용 모드는 추론에 쓰고, 파인튜닝이나 학습 작업에는 GPU로 전환하십시오.' },
             { q: 'CPU에서 여러 모델을 동시에 실행할 수 있습니까?', a: 'RAM이 허용하면 기술적으로 가능하지만 실용적이지 않습니다. 함께 불러온 모델은 같은 메모리 대역폭을 두고 경쟁하므로 각각 더 느리게 생성합니다. 최고 속도를 위해 한 번에 하나의 모델만 실행하십시오. 여러 요청을 처리한다면 Ollama FAQ의 `OLLAMA_NUM_PARALLEL`과 `OLLAMA_KEEP_ALIVE`를 참고하십시오.' },
-            { q: 'CPU 전용 추론의 보안 위험은 무엇입니까?', a: '로컬에서 실행하면 프롬프트가 기기를 떠날 필요가 없으므로 클라우드 API의 전송 위험이 사라집니다. 남는 위험은 모든 로컬 소프트웨어와 같습니다. 민감한 데이터가 암호화되지 않은 채 디스크에 남아 있을 수 있으므로 운영체제를 최신 상태로 유지하고 기기를 물리적으로 보호하십시오.' },
+            { q: 'CPU 전용 추론의 보안 위험은 무엇입니까?', a: '로컬에서 실행하면 프롬프트가 기기를 떠날 필요가 없으므로 클라우드 API로 전송하는 단계를 없앨 수 있습니다. 남는 위험은 모든 로컬 소프트웨어와 같습니다. 민감한 데이터가 암호화되지 않은 채 디스크에 남아 있을 수 있으므로 운영체제를 최신 상태로 유지하고 기기를 물리적으로 보호하십시오.' },
             { q: 'CPU 추론에서 Ollama와 llama.cpp 사이에 속도 차이가 있습니까?', a: 'PromptQuorum은 두 도구의 속도 차이를 따로 확인한 수치가 없습니다. Ollama는 llama.cpp를 기반으로 하므로 둘 다 같은 종류의 CPU 최적화를 사용하며, 차이가 있다면 주로 스레드 처리와 기본 설정에서 비롯됩니다. Ollama의 기본 설정으로 시작하고, `-t` 같은 세부 플래그가 필요하면 llama.cpp를 사용하십시오. 두 도구는 `ollama run <model> --verbose`로 직접 비교해 보십시오.' },
             { q: 'RAM이 8~10 GB인 오래된 노트북에서도 CPU 전용 추론이 실용적입니까?', a: '예, 작은 모델이라면 가능합니다. Llama 3.2 3B(2.0 GB) 또는 Phi-4 Mini(2.5 GB)는 8~10 GB RAM 안에 들어갑니다. 단일 채널 DDR4-3200 노트북에서 Phi-4 Mini의 상한은 약 10 tok/s이므로 추정 5–10 tok/s를 예상하십시오. 가벼운 챗봇이나 배치 작업에는 괜찮지만 빠르게 주고받는 채팅에는 느립니다.' },
             { q: 'CPU로 LLM을 실행할 수 있습니까?', a: '예. 최신 CPU(예: Intel Core 10세대 이상, AMD Ryzen 5000 이상)는 모델 크기에 따라 듀얼 채널 RAM에서 3~8B 모델을 추정 8–30 tok/s로 실행할 수 있습니다. 외장 GPU보다 보통 5–10배 이상 느리지만 전용 VRAM은 필요하지 않습니다.' },
-            { q: '최고의 CPU 전용 LLM은 무엇입니까?', a: '여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–25 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이중언어 모델 EXAONE 3.5가 2.4B(파일 1.6 GB)와 7.8B(파일 4.8 GB)로 올라와 있습니다. PromptQuorum은 이 모델의 CPU 속도를 측정하지 않았으며, 상업적으로 사용하기 전에 라이선스 조건을 확인하십시오.' },
+            { q: '최고의 CPU 전용 LLM은 무엇입니까?', a: '여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–32 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이중언어 모델 EXAONE 3.5가 2.4B(파일 1.6 GB)와 7.8B(파일 4.8 GB)로 올라와 있습니다. PromptQuorum은 이 모델의 CPU 속도를 측정하지 않았으며, 상업적으로 사용하기 전에 라이선스 조건을 확인하십시오.' },
             { q: 'CPU 전용 추론에는 RAM이 얼마나 필요합니까?', a: '모델 파일 크기 + 약 500 MB 오버헤드를 기준으로 하고, 컨텍스트가 길면 더 필요합니다. Phi-4 Mini(2.5 GB)는 약 3 GB, Llama 3.2 3B(2.0 GB)는 약 2.5–3 GB, Gemma 4 E2B(4.6 GB)는 약 5–6 GB, Qwen3 8B(5.2 GB)는 약 6 GB가 필요합니다.' },
-            { q: 'CPU 전용 모드를 어떻게 활성화합니까?', a: 'Ollama에서는 `ollama run phi4-mini`를 실행하면 지원되는 GPU가 없을 때 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 `CUDA_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`을 설정하십시오. llama.cpp에서는 `--n-gpu-layers 0`을 사용하고, LM Studio에서는 GPU 오프로드를 0 레이어로 설정합니다. `ollama ps`로 확인하십시오.' },
+            { q: 'CPU 전용 모드를 어떻게 활성화합니까?', a: 'Ollama에서는 `ollama run phi4-mini`를 실행하면 지원되는 GPU가 없을 때 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`을 설정하십시오. llama.cpp에서는 `--n-gpu-layers 0`을 사용하고, LM Studio에서는 GPU 오프로드를 0 레이어로 설정합니다. `ollama ps`로 확인하십시오.' },
             { q: 'CPU 추론은 프로덕션 환경에서 실용적입니까?', a: '실시간 지연이 필요하지 않다면 예. 배치 처리, 비동기 API, 오프라인 워크플로는 CPU에서 작동합니다. CPU는 낮은 속도로 한 명의 사용자를 처리하므로, 1초 미만 지연의 대화형 채팅이나 동시 사용자가 많은 경우에는 GPU를 사용하십시오.' },
             { q: '긴 컨텍스트를 가장 잘 처리하는 CPU 전용 모델은 무엇입니까?', a: 'Ollama에서 Gemma 4 E2B, Phi-4 Mini, Llama 3.2 3B, DeepSeek-R1 7B는 128K 컨텍스트 윈도우를, Qwen3 8B는 40K를 표시합니다. Ollama의 기본 컨텍스트는 `OLLAMA_CONTEXT_LENGTH`를 설정하지 않으면 4096 토큰뿐입니다. 긴 컨텍스트는 CPU에서 공짜가 아닙니다. 프롬프트 처리 시간은 불러오는 토큰 수에 비례해 늘어나고 KV 캐시도 커지므로, 매우 긴 윈도우는 첫 토큰이 나오기까지 몇 분이 걸릴 수 있습니다. 윈도우 전체가 필요하지 않다면 `OLLAMA_CONTEXT_LENGTH`로 제한하십시오. 답변이 눈에 띄게 빨리 돌아옵니다.' },
             { q: 'CPU로 Qwen3 30B-A3B나 gpt-oss 20B 같은 전문가 혼합 모델을 실행할 수 있습니까?', a: '예, 파일 전체가 RAM에 들어간다면 가능합니다. Ollama에는 qwen3:30b가 19 GB(Qwen 모델 카드에 따르면 30.5B 파라미터 MoE이며 토큰당 3.3B 활성), gpt-oss:20b가 14 GB(Ollama에 따르면 16 GB 메모리 시스템에서도 실행 가능)로 올라와 있습니다. 토큰마다 활성 전문가만 읽으므로 같은 파일 크기의 밀집 모델보다 대역폭 상한이 높을 수 있지만, PromptQuorum은 이 모델들을 CPU에서 측정하지 않았습니다. 실시간 채팅에 의존하기 전에 `ollama run <model> --verbose`로 직접 시험해 보십시오.' },
@@ -3891,7 +3891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'url': 'https://www.promptquorum.com/ko/local-llms/best-cpu-only-llm',
         'numberOfItems': 5,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — 가장 균형 잡힌 CPU LLM (3.8B, 2.5 GB, 추정 15–25 tok/s)' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Phi-4 Mini — 가장 균형 잡힌 CPU LLM (3.8B, 2.5 GB, 추정 15–32 tok/s)' },
           { '@type': 'ListItem', 'position': 2, 'name': 'Llama 3.2 3B — 여기서 가장 작은 파일 (2.0 GB, 추정 18–30 tok/s)' },
           { '@type': 'ListItem', 'position': 3, 'name': 'Gemma 4 E2B — 128K 컨텍스트와 이미지 입력 (4.6 GB, 추정 8–14 tok/s)' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Qwen3 8B — 16 GB RAM을 위한 품질 중심 선택 (5.2 GB, 추정 8–15 tok/s)' },
@@ -3907,7 +3907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 전용 추론은 GPU에 비해 얼마나 빠릅니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Phi-4 Mini(파일 2.5 GB)의 CPU 상한은 듀얼 채널 DDR4-3200(51.2 GB/s)에서 약 20 tok/s, 듀얼 채널 DDR5-5600(89.6 GB/s)에서 약 36 tok/s이며, PromptQuorum의 추정치는 실제로 15–25 tok/s입니다. 외장 GPU는 메모리 대역폭이 훨씬 높아(RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s) 보통 5–10배 이상 빠릅니다. 이 수치는 추정치이며 실험실 측정값이 아닙니다.',
+              'text': 'Phi-4 Mini(파일 2.5 GB)의 CPU 상한은 듀얼 채널 DDR4-3200(51.2 GB/s)에서 약 20 tok/s, 듀얼 채널 DDR5-5600(89.6 GB/s)에서 약 36 tok/s이며, PromptQuorum의 추정치는 실제로 15–32 tok/s입니다. 외장 GPU는 메모리 대역폭이 훨씬 높아(RTX 3060: 360 GB/s, RTX 4090: 1,008 GB/s) 보통 5–10배 이상 빠릅니다. 이 수치는 추정치이며 실험실 측정값이 아닙니다.',
             },
           },
           {
@@ -3931,7 +3931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 추론 시 GPU를 전혀 사용하지 않습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '강제로 끄면 사용하지 않습니다. `CUDA_VISIBLE_DEVICES=-1`(NVIDIA), `OLLAMA_VULKAN=0`(Vulkan GPU) 또는 llama.cpp의 `--n-gpu-layers 0`을 쓰면 추론이 CPU와 시스템 RAM에서만 실행됩니다. `ollama ps`의 PROCESSOR 열로 확인하십시오.',
+              'text': '강제로 끄면 사용하지 않습니다. `CUDA_VISIBLE_DEVICES=-1`(NVIDIA), `ROCR_VISIBLE_DEVICES=-1`(AMD ROCm), `OLLAMA_VULKAN=0`(Vulkan GPU) 또는 llama.cpp의 `--n-gpu-layers 0`을 쓰면 추론이 CPU와 시스템 RAM에서만 실행됩니다. `ollama ps`의 PROCESSOR 열로 확인하십시오. `100% CPU`로 표시되어야 합니다.',
             },
           },
           {
@@ -3979,7 +3979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 전용 추론의 보안 위험은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '로컬에서 실행하면 프롬프트가 기기를 떠날 필요가 없으므로 클라우드 API의 전송 위험이 사라집니다. 남는 위험은 모든 로컬 소프트웨어와 같습니다. 민감한 데이터가 암호화되지 않은 채 디스크에 남아 있을 수 있으므로 운영체제를 최신 상태로 유지하고 기기를 물리적으로 보호하십시오.',
+              'text': '로컬에서 실행하면 프롬프트가 기기를 떠날 필요가 없으므로 클라우드 API로 전송하는 단계를 없앨 수 있습니다. 남는 위험은 모든 로컬 소프트웨어와 같습니다. 민감한 데이터가 암호화되지 않은 채 디스크에 남아 있을 수 있으므로 운영체제를 최신 상태로 유지하고 기기를 물리적으로 보호하십시오.',
             },
           },
           {
@@ -4011,7 +4011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '최고의 CPU 전용 LLM은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–25 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이중언어 모델 EXAONE 3.5가 2.4B(파일 1.6 GB)와 7.8B(파일 4.8 GB)로 올라와 있습니다. PromptQuorum은 이 모델의 CPU 속도를 측정하지 않았으며, 상업적으로 사용하기 전에 라이선스 조건을 확인하십시오.',
+              'text': '여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–32 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이중언어 모델 EXAONE 3.5가 2.4B(파일 1.6 GB)와 7.8B(파일 4.8 GB)로 올라와 있습니다. PromptQuorum은 이 모델의 CPU 속도를 측정하지 않았으며, 상업적으로 사용하기 전에 라이선스 조건을 확인하십시오.',
             },
           },
           {
@@ -4027,7 +4027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'CPU 전용 모드를 어떻게 활성화합니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ollama에서는 `ollama run phi4-mini`를 실행하면 지원되는 GPU가 없을 때 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 `CUDA_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`을 설정하십시오. llama.cpp에서는 `--n-gpu-layers 0`을 사용하고, LM Studio에서는 GPU 오프로드를 0 레이어로 설정합니다. `ollama ps`로 확인하십시오.',
+              'text': 'Ollama에서는 `ollama run phi4-mini`를 실행하면 지원되는 GPU가 없을 때 CPU를 사용합니다. GPU가 있는 머신에서 CPU를 강제하려면 `CUDA_VISIBLE_DEVICES=-1`, `ROCR_VISIBLE_DEVICES=-1` 또는 `OLLAMA_VULKAN=0`을 설정하십시오. llama.cpp에서는 `--n-gpu-layers 0`을 사용하고, LM Studio에서는 GPU 오프로드를 0 레이어로 설정합니다. `ollama ps`로 확인하십시오.',
             },
           },
           {
