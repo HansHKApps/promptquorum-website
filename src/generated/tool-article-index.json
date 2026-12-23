@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 507,
+    "totalCount": 509,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 140,
+    "totalCount": 141,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 242,
+    "totalCount": 243,
     "capped": true
   },
   "Atomic Chat": {
@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 55,
     "capped": true
   },
   "Atlarix": {
@@ -3129,6 +3129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "wake-review",
         "title": "Wake Review: Search and Resume Your Coding-Agent Sessions",
         "url": "/power-local-llm/wake-review",
@@ -3166,17 +3174,9 @@
         "url": "/power-local-llm/solomd-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "longmemory-review",
-        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
-        "url": "/power-local-llm/longmemory-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3552,7 +3552,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 50,
+    "totalCount": 51,
     "capped": true
   },
   "ShellGPT": {
@@ -8796,7 +8796,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Zed": {
@@ -9132,7 +9132,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 41,
+    "totalCount": 43,
     "capped": true
   },
   "MaxKB": {
@@ -10412,7 +10412,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "multica": {
@@ -15561,6 +15561,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "activepieces-review",
+        "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
+        "url": "/power-local-llm/activepieces-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alpaca-review",
         "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
         "url": "/power-local-llm/alpaca-review",
@@ -15614,17 +15622,9 @@
         "url": "/power-local-llm/cozyclay-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "elevenlabs-vs-local-tts-piper-xtts",
-        "title": "Local ElevenLabs Alternatives: Piper vs XTTS v2 (2026)",
-        "url": "/power-local-llm/elevenlabs-vs-local-tts-piper-xtts",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 343,
+    "totalCount": 346,
     "capped": true
   },
   "Qdrant": {
@@ -22312,6 +22312,188 @@
     ],
     "totalCount": 2,
     "capped": false
+  },
+  "Activepieces": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "activepieces-review",
+        "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
+        "url": "/power-local-llm/activepieces-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TabPilot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "opcode": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "opcode-review",
+        "title": "opcode Review: Desktop GUI for Claude Code Sessions and Agents",
+        "url": "/power-local-llm/opcode-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Emdash": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "emdash-review",
+        "title": "Emdash Review: Open-Source Desktop App for Parallel Coding Agents",
+        "url": "/power-local-llm/emdash-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "rapr-ai-review",
+        "title": "RAPR AI Review: Local Desktop Command Center for Ollama, Claude and Gemini",
+        "url": "/power-local-llm/rapr-ai-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Sim": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sim-review",
+        "title": "Sim Review: Open-Source AI Agent Workflow Builder You Can Self-Host",
+        "url": "/power-local-llm/sim-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-cpu-only-llm",
+        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
+        "url": "/local-llms/best-cpu-only-llm",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "fastest-local-llms-low-end-pcs",
+        "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
+        "url": "/local-llms/fastest-local-llms-low-end-pcs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kokoro-vs-elevenlabs",
+        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
+        "url": "/power-local-llm/kokoro-vs-elevenlabs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "meetini-review",
+        "title": "Meetini Review: Meeting and Interview Assistant for Mac",
+        "url": "/power-local-llm/meetini-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-ai-courses-certifications-2026",
+        "title": "Best AI Courses and Certifications: 2026 Buying Guide",
+        "url": "/power-local-llm/best-ai-courses-certifications-2026",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 94,
+    "capped": true
   },
   "Chatwoot": {
     "articles": [

@@ -1,10 +1,8 @@
-import { HtmlLangUpdater } from '@/components/HtmlLangUpdater'
+import { SiteRootLayout, siteMetadata } from '@/components/SiteRootLayout'
 
-export default function ZhLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <HtmlLangUpdater lang="zh" />
-      {children}
-    </>
-  )
+// Root layout for /zh: sets <html lang/dir> in the server HTML (see src/app/(en)/layout.tsx).
+export const metadata = siteMetadata
+
+export default function ZhRootLayout({ children }: { children: React.ReactNode }) {
+  return <SiteRootLayout lang="zh">{children}</SiteRootLayout>
 }

@@ -1,10 +1,8 @@
-import { HtmlLangUpdater } from '@/components/HtmlLangUpdater'
+import { SiteRootLayout, siteMetadata } from '@/components/SiteRootLayout'
 
-export default function PtLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <HtmlLangUpdater lang="pt" />
-      {children}
-    </>
-  )
+// Root layout for /pt: sets <html lang/dir> in the server HTML (see src/app/(en)/layout.tsx).
+export const metadata = siteMetadata
+
+export default function PtRootLayout({ children }: { children: React.ReactNode }) {
+  return <SiteRootLayout lang="pt">{children}</SiteRootLayout>
 }

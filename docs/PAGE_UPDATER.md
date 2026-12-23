@@ -459,7 +459,7 @@ After completing the update, output a section-by-section report:
 - TOC anchors: FIXED — 2 mismatched IDs corrected
 - Frontmatter: UPDATED — dateModified, current_models_mentioned, next_refresh_due
 - Structural parity: FIXED — [DE, FR, JA, ZH] were missing [benchmarkTable, methodology, vramGuide]; sections authored and FAQs brought to 7/7
-- SEO/AIO/GEO gate (Step 4.8): PASS [n/n checks] per locale / FIXED — [list] / known gap: html lang (layout.tsx) until [locale] refactor
+- SEO/AIO/GEO gate (Step 4.8): PASS [n/n checks] per locale / FIXED — [list]
 - Author gate (Step 4.8 D): PASS [n/n] — `npm run check:author` output pasted [or: FIXED — list]
 - Entity schema: SoftwareApplication #app present from apps/<slug>.ts [or: N/A — page is not about one product]
 - Figure consistency: [list every number checked and the single value kept]
@@ -691,7 +691,7 @@ Run this against the **live or locally built HTML** of every locale URL of the p
 - [ ] `<title>` and meta description inside the locale budget (`scripts/validate-meta-budgets.mjs --locale=<xx>`: Latin 48–58 / 140–155, ja·zh 24–32 / 70–110, ko 28–38 / 70–110, ar 40–55 / 110–150); `| PromptQuorum` suffix only on titles ≤45 chars; no month names in trailing-stamp position
 - [ ] Meta description promises nothing the body does not deliver (a "comparison" or "table" named in the description must exist as a section)
 - [ ] `rel=canonical` = the page's own www URL; hreflang set complete (9 locales + x-default); `robots` = index,follow
-- [ ] `<html lang>`/`dir` and `og:locale` match the locale (until the `[locale]` refactor lands, verify with `scripts/check-lang-dir-all-locales.mjs` and record the known gap in the report)
+- [ ] `<html lang>`/`dir` and `og:locale` match the locale (the raw server HTML now carries the right `lang`/`dir` per locale via `SiteRootLayout`; keep running `scripts/check-lang-dir-all-locales.mjs` as a regression check — a mismatch is a bug to fix, not a known gap)
 - [ ] `og:image`/`twitter:image` is the article's own localized hero, never `/og-image.png`; `article:published_time` and `article:modified_time` present
 
 **B. Structured data (JSON-LD)**

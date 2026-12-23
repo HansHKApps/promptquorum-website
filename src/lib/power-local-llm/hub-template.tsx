@@ -94,7 +94,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'See all topics',
     summary: [
       { label: 'In one sentence', text: 'Local LLM software is **programs that run AI models on your own computer, phone or server**, so your prompts and documents do not have to go to a cloud service.' },
-      { label: 'In plain terms', text: 'Pick a use case below, such as chat, documents, coding, agents, mobile, voice or images, then follow the guides and reviews for that area. The directory lists **every tool** in one place.' },
+      { label: 'In plain terms', text: 'Most setups pair a **runtime such as Ollama or llama.cpp** with an app such as LM Studio, Jan or Open WebUI.' },
     ],
     flow: {
       title: 'How it fits together',
@@ -120,7 +120,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': 'Runtimes, hardware picks, licences and the map of what exists.',
         'easiest-desktop-apps': 'Download-and-run chat apps for beginners, no terminal needed.',
-        'rag-document-chat': 'Chat with your own PDFs and notes without leaving your device.',
+        'rag-document-chat': 'Chat with your own PDFs and notes, processed on your own device.',
         'coding-assistants': 'Local coding assistants and models as alternatives to cloud tools.',
         'local-ai-agents': 'Tool calling, MCP and self-hosted agents for automation.',
         'creative-roleplay': 'Fiction, worldbuilding and character chat with local models.',
@@ -155,7 +155,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Alle Themen ansehen',
     summary: [
       { label: 'In einem Satz', text: 'Lokale LLM-Software sind **Programme, die KI-Modelle auf Ihrem eigenen Computer, Smartphone oder Server ausführen**, sodass Ihre Eingaben und Dokumente keinen Cloud-Dienst durchlaufen müssen.' },
-      { label: 'In einfachen Worten', text: 'Wählen Sie unten einen Anwendungsfall, etwa Chat, Dokumente, Coding, Agenten, Mobile, Sprache oder Bilder, und folgen Sie den Guides und Reviews dazu. Das Verzeichnis listet **jedes Tool** an einem Ort.' },
+      { label: 'In einfachen Worten', text: 'Die meisten Setups kombinieren eine **Runtime wie Ollama oder llama.cpp** mit einer App wie LM Studio, Jan oder Open WebUI.' },
     ],
     flow: {
       title: 'So hängt es zusammen',
@@ -181,7 +181,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': 'Runtimes, Hardware-Empfehlungen, Lizenzen und die Karte dessen, was es gibt.',
         'easiest-desktop-apps': 'Herunterladen und starten: Chat-Apps für Einsteiger, ohne Terminal.',
-        'rag-document-chat': 'Mit eigenen PDFs und Notizen chatten, ohne das Gerät zu verlassen.',
+        'rag-document-chat': 'Mit eigenen PDFs und Notizen chatten, verarbeitet auf dem eigenen Gerät.',
         'coding-assistants': 'Lokale Coding-Assistenten und Modelle als Alternative zu Cloud-Tools.',
         'local-ai-agents': 'Tool Calling, MCP und selbst gehostete Agenten für Automatisierung.',
         'creative-roleplay': 'Fiktion, Worldbuilding und Charakter-Chat mit lokalen Modellen.',
@@ -216,7 +216,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Voir tous les sujets',
     summary: [
       { label: 'En une phrase', text: "Un logiciel LLM local est un **programme qui exécute des modèles d'IA sur votre propre ordinateur, téléphone ou serveur**, de sorte que vos requêtes et vos documents n'ont pas à passer par un service cloud." },
-      { label: 'En termes simples', text: "Choisissez un cas d'usage ci-dessous, comme le chat, les documents, le code, les agents, le mobile, la voix ou les images, puis suivez les guides et les tests correspondants. L'annuaire répertorie **tous les outils** au même endroit." },
+      { label: 'En termes simples', text: 'La plupart des configurations associent un **moteur d\'exécution comme Ollama ou llama.cpp** à une application comme LM Studio, Jan ou Open WebUI.' },
     ],
     flow: {
       title: 'Comment tout s\'articule',
@@ -242,7 +242,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': "Moteurs d'exécution, choix de matériel, licences et la carte de ce qui existe.",
         'easiest-desktop-apps': 'Applications de chat à télécharger et lancer, sans terminal.',
-        'rag-document-chat': 'Discuter avec vos PDF et notes sans quitter votre appareil.',
+        'rag-document-chat': 'Discuter avec vos PDF et notes, traités sur votre propre appareil.',
         'coding-assistants': 'Assistants de code locaux et modèles en alternative aux outils cloud.',
         'local-ai-agents': "Appel d'outils, MCP et agents auto-hébergés pour l'automatisation.",
         'creative-roleplay': 'Fiction, construction de mondes et chat de personnages avec des modèles locaux.',
@@ -277,7 +277,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'すべてのトピックを見る',
     summary: [
       { label: '一言で言うと', text: 'ローカルLLMソフトウェアとは、**AIモデルを自分のパソコン、スマートフォン、サーバーで動かすプログラム**のことで、プロンプトや文書をクラウドサービスに送る必要がありません。' },
-      { label: 'わかりやすく言うと', text: '下からチャット、文書、コーディング、エージェント、モバイル、音声、画像などの用途を選び、その分野のガイドとレビューを読み進めてください。ディレクトリでは**すべてのツール**を一か所で確認できます。' },
+      { label: 'わかりやすく言うと', text: '多くの構成では、**Ollamaやllama.cppなどの実行環境**と、LM Studio、Jan、Open WebUIなどのアプリを組み合わせます。' },
     ],
     flow: {
       title: '全体のつながり',
@@ -303,7 +303,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': 'ランタイム、ハードウェア選び、ライセンス、存在するツールの全体マップ。',
         'easiest-desktop-apps': 'ダウンロードしてすぐ使えるチャットアプリ。ターミナル不要。',
-        'rag-document-chat': '端末の外に出さずに、自分のPDFやノートとチャット。',
+        'rag-document-chat': '自分のPDFやノートと、自分の端末上で処理しながらチャット。',
         'coding-assistants': 'クラウドツールの代わりに使えるローカルのコーディング支援とモデル。',
         'local-ai-agents': 'ツール呼び出し、MCP、自前運用のエージェントによる自動化。',
         'creative-roleplay': 'ローカルモデルでの小説、世界観づくり、キャラクターチャット。',
@@ -338,7 +338,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: '查看全部主题',
     summary: [
       { label: '一句话', text: '本地 LLM 软件是**在您自己的电脑、手机或服务器上运行 AI 模型的程序**，您的提示词和文档无需经过云服务。' },
-      { label: '通俗地说', text: '先在下方选择一个用例，例如聊天、文档、编程、智能体、移动端、语音或图像，然后阅读该领域的指南和评测。目录把**所有工具**集中在一处。' },
+      { label: '通俗地说', text: '大多数配置都把 **Ollama 或 llama.cpp 等运行时**与 LM Studio、Jan 或 Open WebUI 等应用搭配使用。' },
     ],
     flow: {
       title: '各部分如何衔接',
@@ -364,7 +364,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': '运行时、硬件选择、许可证，以及现有工具的全景图。',
         'easiest-desktop-apps': '下载即用的聊天应用，适合新手，无需终端。',
-        'rag-document-chat': '不离开设备，与自己的 PDF 和笔记对话。',
+        'rag-document-chat': '与自己的 PDF 和笔记对话，在你自己的设备上处理。',
         'coding-assistants': '可替代云端工具的本地编程助手与模型。',
         'local-ai-agents': '工具调用、MCP 与自托管智能体，用于自动化。',
         'creative-roleplay': '用本地模型进行小说、世界观构建与角色对话。',
@@ -398,8 +398,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     primaryCta: 'Abrir el directorio de {count} herramientas',
     secondaryCta: 'Ver todos los temas',
     summary: [
-      { label: 'En una frase', text: 'El software LLM local son **programas que ejecutan modelos de IA en su propio ordenador, móvil o servidor**, de modo que sus prompts y documentos no tienen que pasar por un servicio en la nube.' },
-      { label: 'En palabras sencillas', text: 'Elija abajo un caso de uso, como chat, documentos, código, agentes, móvil, voz o imágenes, y siga las guías y reseñas de esa área. El directorio reúne **todas las herramientas** en un solo lugar.' },
+      { label: 'En una frase', text: 'El software LLM local son **programas que ejecutan modelos de IA en tu propio ordenador, móvil o servidor**, de modo que tus prompts y documentos no tienen que pasar por un servicio en la nube.' },
+      { label: 'En palabras sencillas', text: 'La mayoría de las configuraciones combina un **motor como Ollama o llama.cpp** con una app como LM Studio, Jan u Open WebUI.' },
     ],
     flow: {
       title: 'Cómo encaja todo',
@@ -414,25 +414,25 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     jump: { label: 'Ir a', start: 'Empezar aquí', explore: 'Temas', why: 'Por qué', latest: 'Novedades', deeper: 'Profundizar', faq: 'Preguntas frecuentes' },
     start: {
       title: 'Empezar aquí',
-      intro: 'Cuatro objetivos habituales. Elija el que le corresponda.',
+      intro: 'Cuatro objetivos habituales. Elige el que encaje contigo.',
       badge: 'Empezar aquí',
-      goals: { beginner: 'Instalar su primera app de IA local', rag: 'Chatear con sus propios PDF', coding: 'Sustituir un asistente de código en la nube', mobile: 'Ejecutar modelos en el móvil' },
+      goals: { beginner: 'Instalar tu primera app de IA local', rag: 'Chatear con tus propios PDF', coding: 'Sustituir un asistente de código en la nube', mobile: 'Ejecutar modelos en el móvil' },
     },
     explore: {
       title: 'Explorar por tema',
-      intro: '{tiles} temas, {pages} artículos. Un clic abre un tema justo donde está.',
+      intro: '{tiles} temas, {pages} artículos. Un clic abre un tema justo donde estás.',
       unit: 'Artículos',
       tileSummary: {
         'overview-reference': 'Runtimes, elección de hardware, licencias y el mapa de lo que existe.',
         'easiest-desktop-apps': 'Apps de chat para descargar y usar, sin terminal.',
-        'rag-document-chat': 'Chatear con sus PDF y notas sin salir de su dispositivo.',
+        'rag-document-chat': 'Chatea con tus PDF y notas, procesados en tu propio dispositivo.',
         'coding-assistants': 'Asistentes de código locales y modelos como alternativa a las herramientas en la nube.',
         'local-ai-agents': 'Llamadas a herramientas, MCP y agentes autoalojados para automatizar.',
         'creative-roleplay': 'Ficción, creación de mundos y chat de personajes con modelos locales.',
         'mobile-edge-llms': 'Modelos en móviles, tabletas y dispositivos edge.',
         'productivity-tools': 'Obsidian, Logseq, Joplin y otras herramientas de notas y conocimiento.',
         'voice-speech-multimodal': 'Voz a texto, texto a voz y modelos de visión, sin conexión.',
-        'image-video-generation': 'Generación de imágenes y vídeo en su propia GPU.',
+        'image-video-generation': 'Generación de imágenes y vídeo en tu propia GPU.',
         'enterprise-compliance': 'Control de acceso, gobernanza y temas legales para empresas.',
       },
     },
@@ -445,7 +445,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       open: 'Abrir',
       names: { 'smart-home': 'Hogar inteligente', 'balcony-solar': 'Balcony Solar', 'local-llms': 'LLMs locales', 'prompt-bites': 'Prompt Bites', 'prompt-engineering': 'Prompt Engineering' },
       lines: {
-        'smart-home': 'Home Assistant, Matter e IA local para su hogar.',
+        'smart-home': 'Home Assistant, Matter e IA local para tu hogar.',
         'balcony-solar': 'Dispositivos solares listos para enchufar, normas y guías.',
         'local-llms': 'Modelos, almacenamiento y hardware para IA en casa.',
         'prompt-bites': 'Respuestas breves en 60 segundos.',
@@ -460,7 +460,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'Ver todos os temas',
     summary: [
       { label: 'Em uma frase', text: 'Software LLM local são **programas que executam modelos de IA no seu próprio computador, celular ou servidor**, de modo que seus prompts e documentos não precisam passar por um serviço na nuvem.' },
-      { label: 'Em palavras simples', text: 'Escolha abaixo um caso de uso, como chat, documentos, código, agentes, mobile, voz ou imagens, e siga os guias e análises dessa área. O diretório reúne **todas as ferramentas** em um só lugar.' },
+      { label: 'Em palavras simples', text: 'A maioria das configurações combina um **runtime como Ollama ou llama.cpp** com um app como LM Studio, Jan ou Open WebUI.' },
     ],
     flow: {
       title: 'Como tudo se encaixa',
@@ -486,7 +486,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': 'Runtimes, escolhas de hardware, licenças e o mapa do que existe.',
         'easiest-desktop-apps': 'Apps de chat para baixar e usar, sem terminal.',
-        'rag-document-chat': 'Converse com seus PDFs e notas sem sair do seu dispositivo.',
+        'rag-document-chat': 'Converse com seus PDFs e notas, processados no seu próprio dispositivo.',
         'coding-assistants': 'Assistentes de código locais e modelos como alternativa às ferramentas na nuvem.',
         'local-ai-agents': 'Chamada de ferramentas, MCP e agentes auto-hospedados para automação.',
         'creative-roleplay': 'Ficção, criação de mundos e chat de personagens com modelos locais.',
@@ -521,7 +521,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: 'عرض كل المواضيع',
     summary: [
       { label: 'في جملة واحدة', text: 'برمجيات LLM المحلية هي **برامج تشغّل نماذج الذكاء الاصطناعي على حاسوبك أو هاتفك أو خادمك**، فلا تضطر مطالباتك ومستنداتك إلى المرور عبر خدمة سحابية.' },
-      { label: 'بعبارات بسيطة', text: 'اختر حالة استخدام أدناه، مثل الدردشة أو المستندات أو البرمجة أو الوكلاء أو الهاتف أو الصوت أو الصور، ثم اتبع الأدلة والمراجعات الخاصة بها. يضم الدليل **كل الأدوات** في مكان واحد.' },
+      { label: 'بعبارات بسيطة', text: 'تجمع معظم الإعدادات بين **بيئة تشغيل مثل Ollama أو llama.cpp** وتطبيق مثل LM Studio أو Jan أو Open WebUI.' },
     ],
     flow: {
       title: 'كيف تترابط الأجزاء',
@@ -547,7 +547,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': 'بيئات التشغيل واختيارات العتاد والتراخيص وخريطة ما هو موجود.',
         'easiest-desktop-apps': 'تطبيقات دردشة تُنزَّل وتعمل مباشرة للمبتدئين، دون طرفية.',
-        'rag-document-chat': 'تحدّث مع ملفات PDF وملاحظاتك دون أن تغادر جهازك.',
+        'rag-document-chat': 'تحدّث مع ملفات PDF وملاحظاتك، مع معالجتها على جهازك أنت.',
         'coding-assistants': 'مساعدو برمجة ونماذج محلية بديلة عن الأدوات السحابية.',
         'local-ai-agents': 'استدعاء الأدوات وMCP ووكلاء مستضافون ذاتيًا للأتمتة.',
         'creative-roleplay': 'الخيال وبناء العوالم ومحادثة الشخصيات بنماذج محلية.',
@@ -582,7 +582,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     secondaryCta: '모든 주제 보기',
     summary: [
       { label: '한 문장으로', text: '로컬 LLM 소프트웨어는 **AI 모델을 내 컴퓨터, 휴대폰, 서버에서 직접 실행하는 프로그램**으로, 프롬프트와 문서가 클라우드 서비스를 거치지 않아도 됩니다.' },
-      { label: '쉽게 말하면', text: '아래에서 채팅, 문서, 코딩, 에이전트, 모바일, 음성, 이미지 같은 용도를 고른 뒤 해당 분야의 가이드와 리뷰를 따라가세요. 디렉터리에는 **모든 도구**가 한곳에 모여 있습니다.' },
+      { label: '쉽게 말하면', text: '대부분의 구성은 **Ollama나 llama.cpp 같은 런타임**과 LM Studio, Jan, Open WebUI 같은 앱을 함께 씁니다.' },
     ],
     flow: {
       title: '전체 구조',
@@ -608,7 +608,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       tileSummary: {
         'overview-reference': '런타임, 하드웨어 선택, 라이선스, 그리고 어떤 도구가 있는지 한눈에 보는 지도.',
         'easiest-desktop-apps': '내려받아 바로 쓰는 채팅 앱. 터미널이 필요 없는 입문용.',
-        'rag-document-chat': '기기 밖으로 내보내지 않고 내 PDF와 노트와 대화하기.',
+        'rag-document-chat': '내 PDF와 노트와 대화하기, 처리는 내 기기에서.',
         'coding-assistants': '클라우드 도구의 대안이 되는 로컬 코딩 어시스턴트와 모델.',
         'local-ai-agents': '도구 호출, MCP, 자체 호스팅 에이전트를 이용한 자동화.',
         'creative-roleplay': '로컬 모델로 하는 소설, 세계관 구축, 캐릭터 채팅.',

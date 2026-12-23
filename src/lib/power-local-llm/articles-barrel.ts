@@ -668,6 +668,7 @@ import { article as a_nocobase_review } from './articles/nocobase-review'
 import { article as a_budibase_review } from './articles/budibase-review'
 import { article as a_tooljet_review } from './articles/tooljet-review'
 import { article as a_kady_review } from './articles/kady-review'
+import { article as a_activepieces_review } from './articles/activepieces-review'
 import { article as a_unstract_review } from './articles/unstract-review'
 import { article as a_pipeshub_review } from './articles/pipeshub-review'
 import { article as a_pandawiki_review } from './articles/pandawiki-review'
@@ -693,6 +694,10 @@ import { article as a_super_agent_party_review } from './articles/super-agent-pa
 import { article as a_trailsnap_review } from './articles/trailsnap-review'
 import { article as a_nocodb_review } from './articles/nocodb-review'
 import { article as a_typebot_review } from './articles/typebot-review'
+import { article as a_tabpilot_review } from './articles/tabpilot-review'
+import { article as a_opcode_review } from './articles/opcode-review'
+import { article as a_emdash_review } from './articles/emdash-review'
+import { article as a_sim_review } from './articles/sim-review'
 import { article as a_chatwoot_review } from './articles/chatwoot-review'
 import { article as a_fastgpt_review } from './articles/fastgpt-review'
 import { article as a_langbot_review } from './articles/langbot-review'
@@ -1403,6 +1408,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'budibase-review': a_budibase_review,
   'tooljet-review': a_tooljet_review,
   'kady-review': a_kady_review,
+  'activepieces-review': a_activepieces_review,
   'unstract-review': a_unstract_review,
   'pipeshub-review': a_pipeshub_review,
   'pandawiki-review': a_pandawiki_review,
@@ -1428,6 +1434,10 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'trailsnap-review': a_trailsnap_review,
   'nocodb-review': a_nocodb_review,
   'typebot-review': a_typebot_review,
+  'tabpilot-review': a_tabpilot_review,
+  'opcode-review': a_opcode_review,
+  'emdash-review': a_emdash_review,
+  'sim-review': a_sim_review,
   'chatwoot-review': a_chatwoot_review,
   'fastgpt-review': a_fastgpt_review,
   'langbot-review': a_langbot_review,

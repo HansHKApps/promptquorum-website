@@ -47,7 +47,7 @@ eq(placementForGoSource('link_card'), 'other', 'go link_card')
 eq(withUtm('https://www.amazon.com/s?k=a&d=b', { campaign: 'banner', content: 'p_en' }), 'https://www.amazon.com/s?k=a&d=b&utm_source=promptquorum.com&utm_medium=referral&utm_campaign=banner&utm_content=p_en', 'content appended, k/d kept')
 
 // Wiring: the tagger must stay mounted in the root layout.
-const layout = fs.readFileSync(path.join(process.cwd(), 'src/app/layout.tsx'), 'utf8')
+const layout = fs.readFileSync(path.join(process.cwd(), 'src/components/SiteRootLayout.tsx'), 'utf8')
 eq(/<OutboundUtmTagger\s*\/>/.test(layout), true, 'OutboundUtmTagger mounted in layout')
 const tagger = fs.readFileSync(path.join(process.cwd(), 'src/components/OutboundUtmTagger.tsx'), 'utf8')
 eq(/affiliate/.test(src.replace(/\/\/.*$/gm, '')) || /affiliate/.test(tagger.replace(/\/\/.*$/gm, '')), false, 'no "affiliate" label in code (no programme)')
