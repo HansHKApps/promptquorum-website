@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**PromptQuorum's directory lists ${KR_TOTAL} local knowledge and retrieval tools in five kinds that need separate comparison: RAG frameworks, document chat apps, vector databases, notes integrations and local search.** Pick a kind first, then compare the tools in that kind in the table below.`,
+      `**PromptQuorum's directory lists ${KR_TOTAL} local knowledge and retrieval tools in five kinds that need separate comparison: RAG frameworks, document chat apps, vector databases, notes integrations and local search.**`,
     quickAnswerTop: {
       en: {
         question: 'Which local RAG or document-chat tool should I use?',
@@ -156,11 +156,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL} tools, five kinds: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS}), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}). Several tools, such as Onyx, Karakeep and Surf, belong to more than one kind and appear in each.`,
+          `${KR_TOTAL} tools, five kinds: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS}), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}).`,
           `The table is generated from each tool's record, which is based on its official README or website; a dash means "not stated in the documentation", not "no".`,
           `According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} GitHub-hosted tools in the table show no update in the 90 days before that date and are listed in the next section.`,
           'Every tool name in the table links to its own PromptQuorum review, which is where installation steps and limits are covered.',
           `Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among the RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support.`,
+          `Several tools, such as Onyx, Karakeep and Surf, belong to more than one kind and appear in each.`,
         ],
       },
       quietProjects: {
@@ -404,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**Im PromptQuorum-Verzeichnis gibt es ${KR_TOTAL} lokale Wissens- und Retrieval-Tools in fünf Arten, die getrennt verglichen werden müssen: RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche.** Wählen Sie zuerst eine Art und vergleichen Sie dann die Tools dieser Art in der Tabelle unten.`,
+      `**Im PromptQuorum-Verzeichnis gibt es ${KR_TOTAL} lokale Wissens- und Retrieval-Tools in fünf Arten, die getrennt verglichen werden müssen: RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche. Die Tabelle unten vergleicht die Tools je Art.**`,
     quickAnswerTop: {
       en: {
         question: 'Welches lokale RAG- oder Dokumenten-Chat-Tool sollte ich verwenden?',
@@ -452,11 +453,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL} Tools, fünf Arten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS}), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}). Mehrere Tools, etwa Onyx, Karakeep und Surf, gehören zu mehr als einer Art und erscheinen in jeder davon.`,
+          `${KR_TOTAL} Tools, fünf Arten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS}), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}).`,
           'Die Tabelle wird aus dem Datensatz jedes Tools erzeugt, der auf dessen offizieller README oder Website beruht; ein Strich bedeutet „in der Dokumentation nicht genannt“, nicht „nein“.',
           `Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein Update und stehen im nächsten Abschnitt.`,
           'Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
           `Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstützung lokaler LLMs.`,
+          `Mehrere Tools, etwa Onyx, Karakeep und Surf, gehören zu mehr als einer Art und erscheinen in jeder davon.`,
         ],
       },
       quietProjects: {
@@ -700,7 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**L'annuaire PromptQuorum recense ${KR_TOTAL} outils locaux de connaissance et de recherche en cinq types à comparer séparément : frameworks RAG, chat avec documents, bases vectorielles, intégrations de notes et recherche locale.** Choisissez un type, puis comparez ses outils dans le tableau ci-dessous.`,
+      `**L'annuaire PromptQuorum recense ${KR_TOTAL} outils locaux de connaissance et de recherche en cinq types à comparer séparément : frameworks RAG, chat avec documents, bases vectorielles, intégrations de notes et recherche locale.**`,
     quickAnswerTop: {
       en: {
         question: 'Quel outil de RAG local ou de chat avec documents dois-je utiliser ?',
@@ -748,11 +750,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL} outils, cinq types : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS}), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectorielles (${KR_VECTOR_DATABASES}). Plusieurs outils, comme Onyx, Karakeep et Surf, relèvent de plusieurs types et apparaissent dans chacun.`,
+          `${KR_TOTAL} outils, cinq types : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS}), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectorielles (${KR_VECTOR_DATABASES}).`,
           `Le tableau est généré à partir de la fiche de chaque outil, établie d'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », et non « non ».`,
           `Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'affichent aucune mise à jour dans les 90 jours précédant cette date ; ils sont listés dans la section suivante.`,
           `Chaque nom d'outil du tableau renvoie vers son propre avis PromptQuorum, où sont traités les étapes d'installation et les limites.`,
           `Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} la prise en charge des LLM locaux.`,
+          `Plusieurs outils, comme Onyx, Karakeep et Surf, relèvent de plusieurs types et apparaissent dans chacun.`,
         ],
       },
       quietProjects: {
@@ -972,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: 'Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda',
+    title: 'Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda',
     seoTitle: 'RAG local, chat con documentos y BD vectoriales 2026',
     intro:
       `Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks y pipelines RAG, apps de chat con documentos y PDF, bases de datos vectoriales, integraciones con apps de notas y herramientas locales de búsqueda e investigación — y ninguna lista de funciones única las compara de forma justa. Esta guía compara ${KR_TOTAL} herramientas gratuitas, freemium y de pago, un tipo cada vez, con una tabla comparativa generada a partir de los mismos datos que la reseña propia de cada herramienta en PromptQuorum, de modo que la tabla y las reseñas se basan en una sola fuente de datos.`,
@@ -996,7 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**El directorio de PromptQuorum recoge ${KR_TOTAL} herramientas locales de conocimiento y recuperación en cinco tipos que se comparan por separado: frameworks RAG, chat con documentos, bases vectoriales, integraciones con notas y búsqueda local.** Elige un tipo y compara sus herramientas en la tabla de abajo.`,
+      `**El directorio de PromptQuorum recoge ${KR_TOTAL} herramientas locales de conocimiento y recuperación en cinco tipos que se comparan por separado: frameworks RAG, chat con documentos, bases vectoriales, notas y búsqueda local.**`,
     quickAnswerTop: {
       en: {
         question: '¿Qué herramienta local de RAG o de chat con documentos debería usar?',
@@ -1044,11 +1047,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL} herramientas, cinco tipos: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS}), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos vectoriales (${KR_VECTOR_DATABASES}). Varias herramientas, como Onyx, Karakeep y Surf, pertenecen a más de un tipo y aparecen en cada uno.`,
+          `${KR_TOTAL} herramientas, cinco tipos: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS}), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos vectoriales (${KR_VECTOR_DATABASES}).`,
           'La tabla se genera a partir del registro de cada herramienta, basado en su README o sitio oficial; un guion significa «no indicado en la documentación», no «no».',
           `Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no muestran ninguna actualización en los 90 días anteriores a esa fecha y se listan en la sección siguiente.`,
           'Cada nombre de herramienta de la tabla enlaza con su propia reseña en PromptQuorum, donde se explican la instalación y los límites.',
           `Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} compatibilidad con LLM locales.`,
+          `Varias herramientas, como Onyx, Karakeep y Surf, pertenecen a más de un tipo y aparecen en cada uno.`,
         ],
       },
       quietProjects: {
@@ -1225,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda',
+      headline: 'Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda',
       description:
         `Compara ${KR_TOTAL} herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales, integraciones con notas y búsqueda, según la documentación oficial.`,
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
@@ -1340,11 +1344,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL}ツール、5つの種類:RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS})、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})。Onyx、Karakeep、Surfのように複数の種類にまたがるツールもあり、該当する種類のそれぞれに掲載されています。`,
+          `${KR_TOTAL}ツール、5つの種類:RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS})、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})。`,
           '表は各ツールのレコードから生成され、レコードは公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。',
           `GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうちGitHubで公開されている${QUIET_COUNT}ツールは、この日付までの90日間に更新が見られず、次のセクションに一覧しています。`,
           '表のツール名はそれぞれPromptQuorum内の個別レビューにリンクしており、インストール手順や制限事項はそちらで扱っています。',
           `ベクトルデータベースでは${KR_VECTOR_DATABASES}件中${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングを記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応を記載しています。`,
+          `Onyx、Karakeep、Surfのように複数の種類にまたがるツールもあり、該当する種類のそれぞれに掲載されています。`,
         ],
       },
       quietProjects: {
@@ -1636,11 +1641,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL}款工具,五种类型:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。Onyx、Karakeep和Surf等若干工具属于不止一种类型,并在每种类型中都会出现。`,
+          `${KR_TOTAL}款工具,五种类型:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。`,
           '表格由每款工具的记录生成,记录依据其官方README或网站;短横线表示“文档中未说明”,而不是“不支持”。',
           `据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中托管在GitHub上的${QUIET_COUNT}款工具在该日期之前的90天内没有更新,列在下一节。`,
           '表格中的每个工具名都链接到PromptQuorum上该工具自己的点评,安装步骤和限制都在点评中说明。',
           `向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了对本地LLM的支持。`,
+          `Onyx、Karakeep和Surf等若干工具属于不止一种类型,并在每种类型中都会出现。`,
         ],
       },
       quietProjects: {
@@ -1860,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
-    title: 'Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca',
+    title: 'Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca',
     seoTitle: 'RAG local, chat com documentos e bancos vetoriais 2026',
     intro:
       `As ferramentas que permitem a um modelo local trabalhar com os seus próprios documentos são de cinco tipos diferentes — frameworks e pipelines RAG, apps de chat com documentos e PDF, bancos de dados vetoriais, integrações com apps de notas e ferramentas locais de busca e pesquisa — e nenhuma lista de recursos única as compara de forma justa. Este guia compara ${KR_TOTAL} ferramentas gratuitas, freemium e pagas, um tipo de cada vez, com uma tabela comparativa gerada a partir dos mesmos dados que a análise própria de cada ferramenta na PromptQuorum, de modo que a tabela e as análises se baseiam em uma única fonte de dados.`,
@@ -1884,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**O diretório da PromptQuorum reúne ${KR_TOTAL} ferramentas locais de conhecimento e recuperação em cinco tipos comparados separadamente: frameworks RAG, chat com documentos, bancos vetoriais, integrações com notas e busca local.** Escolha um tipo e compare suas ferramentas na tabela abaixo.`,
+      `**O diretório da PromptQuorum reúne ${KR_TOTAL} ferramentas locais de conhecimento e recuperação em cinco tipos comparados separadamente: frameworks RAG, chat com documentos, bancos vetoriais, integrações com notas e busca local.**`,
     quickAnswerTop: {
       en: {
         question: 'Qual ferramenta local de RAG ou chat com documentos devo usar?',
@@ -1932,11 +1938,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL} ferramentas, cinco tipos: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS}), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais (${KR_VECTOR_DATABASES}). Várias ferramentas, como Onyx, Karakeep e Surf, pertencem a mais de um tipo e aparecem em cada um deles.`,
+          `${KR_TOTAL} ferramentas, cinco tipos: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS}), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais (${KR_VECTOR_DATABASES}).`,
           'A tabela é gerada a partir do registro de cada ferramenta, baseado no README ou no site oficial dela; um traço significa «não informado na documentação», e não «não».',
           `Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não mostram nenhuma atualização nos 90 dias anteriores a essa data e estão listadas na seção seguinte.`,
           'Cada nome de ferramenta na tabela leva à sua própria análise na PromptQuorum, onde são tratados os passos de instalação e os limites.',
           `Entre os bancos de dados vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} suporte a LLMs locais.`,
+          `Várias ferramentas, como Onyx, Karakeep e Surf, pertencem a mais de um tipo e aparecem em cada um deles.`,
         ],
       },
       quietProjects: {
@@ -2113,7 +2120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca',
+      headline: 'Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca',
       description:
         `Compare ${KR_TOTAL} ferramentas locais de conhecimento e recuperação lado a lado: frameworks RAG, chat com documentos, bancos de dados vetoriais, integrações com notas e busca, segundo a documentação oficial.`,
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
@@ -2228,11 +2235,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `${KR_TOTAL} أداة في خمسة أنواع: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS})، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES}). وتنتمي أدوات عدة، مثل Onyx وKarakeep وSurf، إلى أكثر من نوع وتظهر في كل نوع منها.`,
+          `${KR_TOTAL} أداة في خمسة أنواع: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS})، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES}).`,
           'يُولَّد الجدول من سجل كل أداة المبني على ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في الوثائق» وليس «غير مدعوم».',
           `بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي.`,
           'كل اسم أداة في الجدول يرتبط بمراجعتها الخاصة في PromptQuorum، حيث تُشرح خطوات التثبيت والحدود.',
           `من بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين، وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية بالبيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} أداة بناء مرئية وتوثّق ${RAGF.localLlm} دعم النماذج المحلية.`,
+          `وتنتمي أدوات عدة، مثل Onyx وKarakeep وSurf، إلى أكثر من نوع وتظهر في كل نوع منها.`,
         ],
       },
       quietProjects: {
@@ -2524,11 +2532,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          `도구 ${KR_TOTAL}개, 다섯 종류: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개). Onyx, Karakeep, Surf처럼 여러 종류에 속하는 도구는 각 종류에 모두 나타납니다.`,
+          `도구 ${KR_TOTAL}개, 다섯 종류: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개).`,
           `표는 각 도구의 레코드로 생성되며, 레코드는 공식 README 또는 사이트를 바탕으로 합니다. 대시는 '문서에 명시되지 않음'을 뜻하며 '지원 안 함'이 아닙니다.`,
           `GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 업데이트가 없으며, 다음 섹션에 나열했습니다.`,
           '표의 모든 도구 이름은 PromptQuorum의 해당 도구 리뷰로 연결되며, 설치 방법과 한계는 리뷰에서 다룹니다.',
           `벡터 데이터베이스는 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시합니다. RAG 프레임워크는 ${RAGF.visualBuilder}개가 비주얼 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 명시합니다.`,
+          `Onyx, Karakeep, Surf처럼 여러 종류에 속하는 도구는 각 종류에 모두 나타납니다.`,
         ],
       },
       quietProjects: {
