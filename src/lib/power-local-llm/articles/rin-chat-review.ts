@@ -1,11 +1,14 @@
 // Rin Chat Review: free desktop app for AI roleplay and character chat with encrypted cards, local backends or any OpenAI-compatible API
 // Slug: rin-chat-review
 // Companion to: risuai-review, agnai-review, backyard-ai-review-local-roleplay
-// Facts verified 2026-11-21 against rin.chat (home, download, changelog 1.0.4 dated 20 Nov 2026, features, quickstart, choosing-a-provider, privacy policy, terms effective 12 Nov 2026, license, contact).
-// No hands-on test by PromptQuorum. Stale-project warning is OFF (version 1.0.4 released 2026-11-20). HQ country US (Rin Chat LLC, Utah).
+// Facts first built 2026-11-21 against rin.chat (home, download, changelog, features, quickstart, choosing-a-provider, privacy policy, terms, license, contact).
+// Refresh 2026-12-23: changelog latest version 1.1.9 dated 23 Dec 2026 (seven releases 10-23 Dec); download page (Windows 10/11 installer not code-signed, Linux AppImage/.deb, macOS in progress,
+// no Android build, no "open beta" label any more); maker's SillyTavern comparison page (Android "in testing, not public yet", maker-listed limits, SillyTavern migration); privacy policy and terms
+// effective 13 Dec 2026 (optional account, relay in New York, Consul Hosting NL). Subscription: changelog mentions a Rin Chat subscription for accounts with a plan, homepage still says no subscription, no price page found.
+// No hands-on test by PromptQuorum. Stale-project warning is OFF (latest upstream update 2026-12-23). HQ country US (Rin Chat LLC, Utah).
 
 // 2026-11-22 maker round: the maker read the finished review, called it fair and careful and sent corrections (optional subscription, phones via Remote Access + Android closed testing,
-// seven languages, encryption check without source, memory, import formats) and a note (fromTheMaker, 9 locales). Founder-reviewed badge set on the tile. dateModified 2026-11-22.
+// seven languages, encryption check without source, memory, import formats) and a note (fromTheMaker, 9 locales). Founder-reviewed badge set on the tile. Those statements stay attributed and dated.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -15,14 +18,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-en.webp',
     title: 'Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat',
     seoTitle: 'Rin Chat Review: Free AI Roleplay App for Desktop',
     intro: "Rin Chat is a free desktop app for AI roleplay and character chat on Windows and Linux. It connects to a local backend such as Ollama, KoboldCpp or LM Studio, or to any OpenAI-compatible API, and it opens SillyTavern and AI Character Cards character cards and lorebooks directly. This review covers the downloads, features, privacy, limits and alternatives; PromptQuorum read the maker's pages but did not test the app.",
-    metaDescription: 'Rin Chat review: free Windows and Linux roleplay app with encrypted cards, game-master dice and a card forge, using Ollama or any API. Limits inside.',
+    metaDescription: 'Rin Chat review: free Windows and Linux roleplay app that opens SillyTavern cards. Unsigned installer, mandatory usage stats, closed source. Limits inside.',
     twitterDescription: 'Rin Chat review: a free desktop roleplay app for Windows and Linux with encrypted character cards, adventure dice and a card forge. Privacy, limits and alternatives.',
     audience: 'Roleplayers and character-chat users who want a ready-made desktop app instead of a self-hosted frontend, with local or cloud models — covers downloads, features, privacy, limits and alternatives.',
     readTime: '7 min read',
@@ -37,12 +40,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'roleplay app ollama koboldcpp',
       'encrypted ai roleplay app',
       'character card app lorebooks',
+      'is rin chat safe',
+      'rin chat vs sillytavern',
+      'rinchat',
     ],
     current_hardware_mentioned: [
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: "**Rin Chat is a free desktop app for Windows and Linux that runs AI roleplay and character chat on top of a model you connect, local or cloud.** It reads SillyTavern and AI Character Cards files, adds a game-master mode with dice and stats, and, per the maker, stores cards and chats encrypted on your computer. It is closed source and labelled an open beta, the terms say usage statistics cannot be switched off, and PromptQuorum did not test it.",
+    leadAnswerBlock: "**Rin Chat is a free Windows and Linux desktop app for AI roleplay and character chat on a model you connect; it opens SillyTavern cards, is closed source, has an unsigned Windows installer and, per its terms, mandatory usage statistics, and PromptQuorum did not test it.**",
     quickAnswerTop: {
       en: {
         question: 'Is Rin Chat a local AI roleplay app?',
@@ -50,10 +56,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'It opens V1, V2 and V3 character cards (also from PNG images and .charx bundles), lorebooks and its own .aicc bundles, per the maker.',
           'Cards and chats are stored with AES-256-GCM encryption on your computer, per the maker, who also describes a check that needs no source code.',
-          'Windows 10 or 11 and 64-bit Linux builds exist; macOS has no release date. Phones and tablets can use the app through its Remote Access, and the maker says an Android app is in closed testing on Google Play.',
+          'Windows 10 or 11 and 64-bit Linux builds exist; macOS has no release date. Phones and tablets can use the app through its Remote Access, and the maker\'s SillyTavern comparison page, read on 23 December 2026, says an Android app is in testing and not public yet.',
+          'The latest version is 1.1.9, dated 23 December 2026 in the maker\'s changelog.',
           'The app is closed source, so its claims cannot be checked in code.',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -93,9 +100,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Local claim: the app and its data stay on your computer; whether the chat itself stays local depends on the backend you choose.',
           'Maker: Rin Chat LLC, a company in Utah, United States, per its contact page.',
-          'Maintenance: version 1.0.4 is dated 20 November 2026, which shows active development, but the site still calls it an open beta.',
-          'Cost: free for personal, non-commercial use under a proprietary license.',
-          'Gaps: closed source, mandatory usage statistics, an unsigned Windows installer, no macOS build, an Android app that is still in closed testing, per the maker, and no hands-on test by PromptQuorum.',
+          'Maintenance: the latest version is 1.1.9, dated 23 December 2026 in the changelog, which lists seven releases between 10 and 23 December 2026, so development is active.',
+          'Cost: free for personal, non-commercial use under a proprietary license; the changelog also describes a Rin Chat subscription for accounts with a plan, and PromptQuorum found no price.',
+          'Gaps: closed source, mandatory usage statistics, an unsigned Windows installer, no macOS build, an Android app that the maker\'s comparison page says is in testing and not public yet, and no hands-on test by PromptQuorum.',
           'Maker review: the maker read this review on 22 November 2026, called it fair and careful and sent corrections, which are applied below.',
         ],
       },
@@ -121,7 +128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Platform: 'Phone and tablet',
-            'Get It': 'Remote Access serves the app to a phone browser; Android app in closed testing, per the maker',
+            'Get It': 'Remote Access in a phone browser; Android in testing',
           },
           {
             Platform: 'Website',
@@ -132,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Get It': '[Rin Chat privacy policy](https://rin.chat/privacy/)',
           },
         ],
-        note: 'The download page says the app is an open beta. No public source repository was found. The maker says the Android app should be public within about two weeks of 22 November 2026.',
+        note: 'No public source repository was found. On 22 November 2026 the maker said the Android app should be public within about two weeks; the download page, read on 23 December 2026, lists no Android build, and the maker\'s SillyTavern comparison page says the app is still in testing.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -147,6 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Attribute: 'Group chats', 'Rin Chat': 'Yes, per the maker' },
           { Attribute: 'Storage', 'Rin Chat': 'AES-256-GCM encrypted, on your computer' },
           { Attribute: 'Maker', 'Rin Chat': 'Rin Chat LLC (United States)' },
+          { Attribute: 'Latest version', 'Rin Chat': '1.1.9, dated 23 December 2026' },
         ],
         note: 'A missing statement on the maker\'s site means unknown, not unsupported.',
       },
@@ -154,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-rin-chat',
         title: 'What Rin Chat Is',
         content: [
-          '**Rin Chat is a desktop frontend for character chat and roleplay: it holds the characters, lorebooks and chat history, and a model you connect writes the replies.** It does not include a language model. The maker, Rin Chat LLC, also runs [AI Character Cards](https://aicharactercards.com/), a site where people share character cards, which the app can import from.',
+          '**Rin Chat, also written RinChat, is a desktop frontend for character chat and roleplay: it holds the characters, lorebooks and chat history, and a model you connect writes the replies.** It does not include a language model. The maker, Rin Chat LLC, also runs [AI Character Cards](https://aicharactercards.com/), a site where people share character cards, which the app can import from.',
           'It targets the same readers as SillyTavern, but as a packaged app with an installer, built-in updates and a guided backend setup instead of a self-hosted web interface.',
           'This review draws on the maker\'s website, policies and changelog. PromptQuorum did not install or test Rin Chat, so how well any feature works is the maker\'s statement.',
         ],
@@ -197,8 +205,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Card forge.** A conversational editor, run on your connected model, that helps you create and edit cards, lorebooks and other app elements.',
           '**Memory.** The maker lists rolling summaries, a memory tree for long chats, optional vector recall of older messages and pinned memories.',
           '**Groups, voice and images.** Group chats, bundled offline text-to-speech (Piper, Kokoro, Pocket TTS), offline dictation with Whisper, and image generation through tools such as Automatic1111, Forge, SwarmUI and ComfyUI.',
-          '**Reach.** A Discord bot, and Remote Access, which serves the app from your computer to the browser of a phone or tablet. The maker says an Android app is in closed testing on Google Play.',
-          '**Languages.** The maker says the app ships in seven interface languages: English, Simplified Chinese, Japanese, Spanish, German, French and Russian. The homepage FAQ said five; the maker says that was a mistake and is fixed.',
+          '**Reach.** A Discord bot, and Remote Access, which serves the app from your computer to the browser of a phone or tablet. The maker\'s SillyTavern comparison page says an Android app is in testing and not public yet.',
+          '**Newer additions.** The changelog lists multiplayer chats that friends join from their own Rin Chat, sync between your devices, an optional Rin Chat account, extensions, a tool that migrates a SillyTavern user folder, and a first-run guide that can download KoboldCpp and a model sized for your graphics card.',
+          '**Languages.** The maker says the app ships in seven interface languages: English, Simplified Chinese, Japanese, Spanish, German, French and Russian. The homepage FAQ said five; the maker says that was a mistake and is fixed. Korean is not on that list; the homepage FAQ says the language your characters write in depends on your cards and the model.',
         ],
       },
       backendsHardware: {
@@ -206,6 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Backends and Hardware',
         content: [
           '**Rin Chat ships no model; it needs a backend.** Local options are LM Studio, Ollama and KoboldCpp on their default local ports, and any OpenAI-compatible endpoint works with an API key. Presets exist for Z.AI, OpenRouter, NanoGPT, OpenAI, DeepSeek and xAI Grok.',
+          'The changelog says that on Windows and Linux the app can pick a local model for your graphics card, download KoboldCpp and that model, start it and connect it, and that a PC too weak for a good model is pointed to a cloud service instead (version 1.1.7, dated 19 December 2026). PromptQuorum did not try this.',
           'The site states no RAM or GPU minimum for the app itself, so the hardware you need depends on the model you run. PromptQuorum did not measure performance.',
         ],
       },
@@ -215,7 +225,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The maker says cards and chats are encrypted with AES-256-GCM on your computer, protected by your password or operating-system keychain, with a 24-word recovery phrase.** Per the privacy policy, requests go directly from your device to the provider you choose and do not pass through the maker\'s servers.',
           'The maker describes a way to check the encryption without the source code. The vault is a folder, by default the rin-chat folder inside Documents, in a subfolder named after your user name. Its index file, aicc.db, is SQLCipher-encrypted, so any SQLite tool reports "file is not a database", and every card, chat, image and setting is its own AES-256-GCM .blob file that reads as random bytes, with no PNG, JSON or plain text inside. Per the maker, nothing is readable until the vault is unlocked with a key held in your operating system\'s keychain. PromptQuorum did not run this check.',
-          'The terms say the app sends usage statistics at install and launch (a random installation ID, version, operating system, architecture, package format and language) and that this "cannot be switched off"; the policy says it never includes prompts or characters. Further statistics, such as providers used, are optional. The website uses Google Analytics, with consent in the EU, UK and Switzerland. The policy also mentions an optional Rin Chat subscription. The maker says it is not publicly announced yet: an optional service with hosted models, so you do not need your own API key, likely about a month away while it is tested. Per the maker it will never paywall any part of Rin Chat and will never be required, because every feature works with your own API key or a local model. PromptQuorum found no price.',
+          'The terms say the app sends usage statistics at install and launch (a random installation ID, version, operating system, architecture, package format and language) and that this "cannot be switched off"; the policy says it never includes prompts or characters. Further statistics, such as providers used, are optional. The website uses Google Analytics, with consent in the EU, UK and Switzerland. The changelog also describes a Rin Chat subscription: a Plan row and a Rin Chat provider with hosted models appear in the app for a signed-in account that has a plan. The homepage, read on 23 December 2026, still says every feature is unlocked, with no subscription and no message limits, and PromptQuorum found no price page. On 22 November 2026 the maker said the service would never paywall any part of Rin Chat and would never be required, because every feature works with your own API key or a local model.',
+          'The privacy policy, effective 13 December 2026, adds an optional Rin Chat account (email address, password hash and display name) and multiplayer and device sync through a relay server in New York that, per the policy, cannot read the encrypted content; encrypted sync content is deleted from the relay after three days. It names Consul Hosting in the Netherlands for the website, installers and accounts, and says prompts still go directly from your device to the provider. PromptQuorum could not confirm any of this.',
           'The license makes Rin Chat proprietary and free for personal, non-commercial use, and users must be at least 18. The app is closed source and PromptQuorum did not inspect its storage or network traffic, so none of this is verified.',
         ],
       },
@@ -257,8 +268,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Active development',
-            'What it means in real use': 'Version 1.0.4 is dated 20 November 2026.',
-            'Limitation / caveat': 'Still labelled an open beta, so expect rough edges.',
+            'What it means in real use': 'Version 1.1.9 is dated 23 December 2026.',
+            'Limitation / caveat': 'Frequent releases mean features change quickly.',
           },
         ],
       },
@@ -313,7 +324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'From the Maker',
         content: [
-          "The maker of Rin Chat read this review on 22 November 2026, called it fair and careful, and sent the corrections now applied here: the optional subscription, which is not publicly announced yet (the maker is fine with it being mentioned); phone and tablet access through Remote Access and the Android app in closed testing; seven interface languages instead of five; a way to check the encryption without the source code; the memory features; and the extra import formats. The note below is the maker's own words, not PromptQuorum's independent assessment.",
+          "The maker of Rin Chat read this review on 22 November 2026, called it fair and careful, and sent the corrections now applied here: the optional subscription, which was not publicly announced at the time (the maker was fine with it being mentioned); phone and tablet access through Remote Access and the Android app, then in closed testing; seven interface languages instead of five; a way to check the encryption without the source code; the memory features; and the extra import formats. The note below is the maker's own words, not PromptQuorum's independent assessment.",
           '"I started out moderating the SillyTavern Discord and Reddit and building the first simple installer for SillyTavern ([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)), then worked with the SillyTavern developers and DeffColony on the SillyTavern Launcher, a command-line installer and updater, before moving on to my own projects."',
           '"I built [aicharactercards.com](https://aicharactercards.com/), a site for sharing and grading AI character cards, and kept meeting people who wanted to use those cards but couldn\'t get a chat app running. So I built Rin Chat to fix that: easy to install, with a focus on privacy and security, and to push roleplay forward with a better card format, real memory, the Card Forge and Adventure Mode."',
           '"It\'s just me, self-funded. Next up: Android, macOS, and more immersive cards through document styles and card-carried chat styles."',
@@ -335,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Not Use Rin Chat',
         items: [
           '**Anyone who needs open-source code.** The app is proprietary.',
-          '**Mac users and anyone who needs a native phone app today.** No macOS build exists and the Android app is in closed testing, per the maker; Remote Access works from a phone or tablet browser.',
+          '**Mac users and anyone who needs a native phone app today.** No macOS build exists and, per the maker\'s comparison page, the Android app is in testing and not public yet; Remote Access works from a phone or tablet browser.',
           '**Commercial users.** The license covers personal, non-commercial use.',
           '**Anyone who needs zero telemetry.** The terms say the basic usage statistics cannot be switched off.',
         ],
@@ -350,7 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Rin Chat free?',
-            a: 'The homepage says every feature is unlocked with no trial or account. The maker says an optional hosted-model subscription, not yet announced, will never be required and will never paywall any part of Rin Chat; no price was found.',
+            a: 'The homepage, read on 23 December 2026, says every feature is unlocked with no trial, account or subscription. The changelog also describes a Rin Chat subscription for accounts with a plan, and no price page was found. On 22 November 2026 the maker said such a service would never be required and would never paywall any part of Rin Chat.',
           },
           {
             q: 'Can I use my SillyTavern cards?',
@@ -358,7 +369,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there a Mac or Android version?',
-            a: 'Not as a native app yet. The maker says macOS is in progress without a date and an Android app is in closed testing on Google Play, due to be public within about two weeks of 22 November 2026. Phones and tablets can already use Rin Chat through Remote Access, which serves the app from your computer to the phone browser.',
+            a: 'Not as a native app yet. The maker says macOS is in progress without a date. On 22 November 2026 it said the Android app would be public within about two weeks; the download page, read on 23 December 2026, lists no Android build, and the maker\'s SillyTavern comparison page says the app is in testing and not public yet. Phones and tablets can already use Rin Chat through Remote Access, which serves the app from your computer to the phone browser.',
+          },
+          {
+            q: 'Is Rin Chat safe to download?',
+            a: 'PromptQuorum did not scan or test the installer, so it cannot say. The maker\'s download page says the Windows installer is not code-signed yet, so Windows SmartScreen warns about an unknown publisher, and that a few antivirus tools have warned since multiplayer arrived in version 1.1.1. The maker says its Windows installer 1.1.2 came back clean from all 65 engines on VirusTotal and publishes a SHA-256 fingerprint for that file, so you can compare your download. The app is closed source, so its code cannot be inspected.',
+          },
+          {
+            q: 'How does Rin Chat compare with SillyTavern?',
+            a: 'Rin Chat is a packaged, closed-source desktop app that opens SillyTavern cards and, per the maker, can migrate a SillyTavern user folder (characters, chats, group chats, lorebooks, personas and presets; API keys are not copied). SillyTavern is a self-hosted, open-source frontend with deeper customization. The maker\'s own comparison page lists Rin Chat\'s limits: no macOS build, no on-phone app yet, a small extension catalog and a design built around chat-completion APIs rather than raw text completion. PromptQuorum did not test the migration and could not confirm these statements.',
           },
           {
             q: 'Who makes Rin Chat?',
@@ -370,8 +389,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'Rin Chat is a good fit if you want a packaged Windows or Linux app for character chat that opens SillyTavern and AI Character Cards files, keeps its data encrypted on your computer, and adds dice and stats. It shipped version 1.0.4 on 20 November 2026. Its maker has read this review and sent corrections, which are applied.',
-          'The caveats are closed source, mandatory usage statistics, an unsigned Windows installer, no Mac build, an Android app still in closed testing, an open-beta label and claims PromptQuorum could not check. Try it with one card and a local backend before moving a large library.',
+          'Rin Chat is a good fit if you want a packaged Windows or Linux app for character chat that opens SillyTavern and AI Character Cards files, keeps its data encrypted on your computer, and adds dice and stats. Its latest version, 1.1.9, is dated 23 December 2026. Its maker read this review on 22 November 2026 and sent corrections, which are applied.',
+          'The caveats are closed source, mandatory usage statistics, an unsigned Windows installer, no Mac build, an Android app that is not yet public, and claims PromptQuorum could not check. Try it with one card and a local backend before moving a large library.',
         ],
       },
       sources: {
@@ -380,9 +399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat website](https://rin.chat/) — overview, features and FAQ.',
           '[Download page](https://rin.chat/download/) — platforms and installers.',
-          '[Changelog](https://rin.chat/changelog) — version 1.0.4 and release dates.',
+          '[Changelog](https://rin.chat/changelog) — version 1.1.9, dated 23 December 2026, and release dates.',
           '[Features](https://rin.chat/features/) and [quickstart](https://rin.chat/quickstart/) — card formats, backends and setup.',
-          '[Privacy policy](https://rin.chat/privacy/), [terms](https://rin.chat/terms/) and [license](https://rin.chat/license/) — data handling, statistics, governing law and licensing.',
+          '[Privacy policy](https://rin.chat/privacy/), [terms](https://rin.chat/terms/) and [license](https://rin.chat/license/) — data handling, statistics, governing law and licensing; the privacy policy and terms are effective 13 December 2026.',
+          '[Rin Chat vs. SillyTavern](https://rin.chat/sillytavern-alternative/) — the maker\'s own comparison, including the limits it lists.',
           '[Contact page](https://rin.chat/contact/) — company details.',
         ],
       },
@@ -403,8 +423,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-de.webp',
     title: 'Rin Chat Rezension: Gratis-Desktop-App für KI-Rollenspiel und Charakter-Chat',
@@ -430,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**Rin Chat ist eine kostenlose Desktop-App für Windows und Linux, die KI-Rollenspiel und Charakter-Chat auf einem von Ihnen verbundenen Modell ausführt, lokal oder in der Cloud.** Sie liest Dateien von SillyTavern und AI Character Cards, ergänzt einen Spielleiter-Modus mit Würfeln und Werten und speichert Karten und Chats laut Hersteller verschlüsselt auf Ihrem Computer. Sie ist Closed Source und als offene Beta gekennzeichnet, laut den Nutzungsbedingungen lassen sich Nutzungsstatistiken nicht abschalten, und PromptQuorum hat sie nicht getestet.',
+    leadAnswerBlock: '**Rin Chat ist eine kostenlose Desktop-App für Windows und Linux für KI-Rollenspiel und Charakter-Chat mit einem von Ihnen verbundenen Modell; sie öffnet SillyTavern-Karten, ist Closed Source, hat einen nicht signierten Windows-Installer und laut Nutzungsbedingungen verpflichtende Nutzungsstatistiken, und PromptQuorum hat sie nicht getestet.**',
     quickAnswerTop: {
       de: {
         question: 'Ist Rin Chat eine lokale KI-Rollenspiel-App?',
@@ -438,10 +458,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Sie öffnet Charakterkarten der Versionen V1, V2 und V3 (auch aus PNG-Bildern und .charx-Bundles), Lorebooks und eigene .aicc-Bundles, laut Hersteller.',
           'Karten und Chats werden laut Hersteller mit AES-256-GCM verschlüsselt auf Ihrem Computer gespeichert; der Hersteller beschreibt zudem eine Prüfung ohne Quellcode.',
-          'Es gibt Builds für Windows 10 oder 11 und für 64-Bit-Linux; für macOS gibt es kein Veröffentlichungsdatum. Smartphones und Tablets nutzen die App über den Fernzugriff (Remote Access), und laut Hersteller befindet sich eine Android-App in der geschlossenen Testphase bei Google Play.',
+          'Es gibt Builds für Windows 10 oder 11 und für 64-Bit-Linux; für macOS gibt es kein Veröffentlichungsdatum. Smartphones und Tablets nutzen die App über den Fernzugriff (Remote Access), und laut der SillyTavern-Vergleichsseite des Herstellers (gelesen am 23. Dezember 2026) ist eine Android-App in der Testphase und noch nicht öffentlich.',
+          'Die aktuelle Version ist 1.1.9, laut Changelog des Herstellers vom 23. Dezember 2026.',
           'Die App ist Closed Source, ihre Aussagen lassen sich daher nicht im Code prüfen.',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -481,9 +502,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Lokal-Aussage: Die App und ihre Daten bleiben auf dem Computer; ob der Chat selbst lokal bleibt, hängt vom gewählten Backend ab.',
           'Hersteller: Rin Chat LLC, ein Unternehmen in Utah, USA, laut Kontaktseite.',
-          'Pflege: Version 1.0.4 stammt vom 20. November 2026, was auf aktive Entwicklung hindeutet, die Website nennt sie aber weiterhin eine offene Beta.',
-          'Kosten: kostenlos für die private, nichtkommerzielle Nutzung unter einer proprietären Lizenz.',
-          'Lücken: Closed Source, verpflichtende Nutzungsstatistiken, ein nicht signierter Windows-Installer, kein macOS-Build, eine Android-App, die laut Hersteller noch in der geschlossenen Testphase ist, und kein Praxistest durch PromptQuorum.',
+          'Pflege: Die aktuelle Version 1.1.9 stammt laut Changelog vom 23. Dezember 2026; er verzeichnet sieben Veröffentlichungen zwischen dem 10. und dem 23. Dezember 2026, die Entwicklung ist also aktiv.',
+          'Kosten: kostenlos für die private, nichtkommerzielle Nutzung unter einer proprietären Lizenz; der Changelog beschreibt außerdem ein Rin-Chat-Abonnement für Konten mit einem Tarif, einen Preis hat PromptQuorum nicht gefunden.',
+          'Lücken: Closed Source, verpflichtende Nutzungsstatistiken, ein nicht signierter Windows-Installer, kein macOS-Build, eine Android-App, die laut Vergleichsseite des Herstellers in der Testphase und noch nicht öffentlich ist, und kein Praxistest durch PromptQuorum.',
           'Rückmeldung des Herstellers: Er hat diese Rezension am 22. November 2026 gelesen, sie als fair und sorgfältig bezeichnet und Korrekturen geschickt, die unten umgesetzt sind.',
         ],
       },
@@ -509,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plattform: 'Smartphone und Tablet',
-            Bezugsquelle: 'Fernzugriff liefert die App an den Handy-Browser; Android-App im geschlossenen Test, laut Hersteller',
+            Bezugsquelle: 'Fernzugriff im Handy-Browser; Android in der Testphase',
           },
           {
             Plattform: 'Website',
@@ -520,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: '[Rin-Chat-Datenschutzerklärung](https://rin.chat/privacy/)',
           },
         ],
-        note: 'Die Download-Seite nennt die App eine offene Beta. Ein öffentliches Quellcode-Repository wurde nicht gefunden. Laut Hersteller soll die Android-App etwa zwei Wochen nach dem 22. November 2026 öffentlich sein.',
+        note: 'Ein öffentliches Quellcode-Repository wurde nicht gefunden. Am 22. November 2026 sagte der Hersteller, die Android-App solle innerhalb von etwa zwei Wochen öffentlich sein; die Download-Seite (gelesen am 23. Dezember 2026) nennt keinen Android-Build, und die SillyTavern-Vergleichsseite des Herstellers sagt, die App sei weiterhin in der Testphase.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -535,6 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Merkmal: 'Gruppenchats', 'Rin Chat': 'Ja, laut Hersteller' },
           { Merkmal: 'Speicher', 'Rin Chat': 'AES-256-GCM-verschlüsselt, auf Ihrem Computer' },
           { Merkmal: 'Hersteller', 'Rin Chat': 'Rin Chat LLC (USA)' },
+          { Merkmal: 'Aktuelle Version', 'Rin Chat': '1.1.9, vom 23. Dezember 2026' },
         ],
         note: 'Eine fehlende Angabe auf der Website des Herstellers bedeutet unbekannt, nicht nicht unterstützt.',
       },
@@ -585,8 +607,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Karten-Schmiede.** Ein dialogbasierter Editor, der auf Ihrem verbundenen Modell läuft und beim Erstellen und Bearbeiten von Karten, Lorebooks und anderen App-Elementen hilft.',
           '**Gedächtnis.** Der Hersteller nennt fortlaufende Zusammenfassungen, einen Gedächtnisbaum für lange Chats, optionalen Vektor-Abruf älterer Nachrichten und angeheftete Erinnerungen.',
           '**Gruppen, Sprache und Bilder.** Gruppenchats, mitgelieferte Offline-Sprachausgabe (Piper, Kokoro, Pocket TTS), Offline-Diktat mit Whisper und Bilderzeugung über Werkzeuge wie Automatic1111, Forge, SwarmUI und ComfyUI.',
-          '**Reichweite.** Ein Discord-Bot und der Fernzugriff (Remote Access), der die App von Ihrem Computer an den Browser eines Smartphones oder Tablets ausliefert. Laut Hersteller befindet sich eine Android-App in der geschlossenen Testphase bei Google Play.',
-          '**Sprachen.** Laut Hersteller erscheint die App in sieben Oberflächensprachen: Englisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Deutsch, Französisch und Russisch. Die FAQ der Startseite nannte fünf; laut Hersteller war das ein Fehler und ist behoben.',
+          '**Reichweite.** Ein Discord-Bot und der Fernzugriff (Remote Access), der die App von Ihrem Computer an den Browser eines Smartphones oder Tablets ausliefert. Laut der SillyTavern-Vergleichsseite des Herstellers ist eine Android-App in der Testphase und noch nicht öffentlich.',
+          '**Neuere Ergänzungen.** Der Changelog nennt Mehrspieler-Chats, denen Freunde aus ihrem eigenen Rin Chat beitreten, die Synchronisierung zwischen Ihren Geräten, ein optionales Rin-Chat-Konto, Erweiterungen, ein Werkzeug zum Übernehmen eines SillyTavern-Benutzerordners und eine Einrichtungshilfe beim ersten Start, die KoboldCpp und ein zu Ihrer Grafikkarte passendes Modell herunterladen kann.',
+          '**Sprachen.** Laut Hersteller erscheint die App in sieben Oberflächensprachen: Englisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Deutsch, Französisch und Russisch. Die FAQ der Startseite nannte fünf; laut Hersteller war das ein Fehler und ist behoben. Koreanisch gehört nicht dazu; laut der FAQ der Startseite hängt die Sprache, in der Ihre Charaktere schreiben, von Ihren Karten und dem Modell ab.',
         ],
       },
       backendsHardware: {
@@ -594,6 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Backends und Hardware',
         content: [
           '**Rin Chat bringt kein Modell mit; es braucht ein Backend.** Lokale Optionen sind LM Studio, Ollama und KoboldCpp auf ihren lokalen Standard-Ports, und jeder OpenAI-kompatible Endpunkt funktioniert mit einem API-Schlüssel. Voreinstellungen gibt es für Z.AI, OpenRouter, NanoGPT, OpenAI, DeepSeek und xAI Grok.',
+          'Laut Changelog kann die App unter Windows und Linux ein lokales Modell für Ihre Grafikkarte auswählen, KoboldCpp und dieses Modell herunterladen, starten und verbinden; ist der PC für ein gutes Modell zu schwach, verweist sie stattdessen auf einen Cloud-Dienst (Version 1.1.7 vom 19. Dezember 2026). PromptQuorum hat das nicht ausprobiert.',
           'Die Website nennt für die App selbst keine Mindestanforderung an RAM oder GPU; welche Hardware Sie brauchen, hängt also vom ausgeführten Modell ab. PromptQuorum hat keine Leistungswerte nachgemessen.',
         ],
       },
@@ -603,7 +627,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Hersteller werden Karten und Chats auf Ihrem Computer mit AES-256-GCM verschlüsselt, geschützt durch Ihr Passwort oder den Schlüsselbund des Betriebssystems, mit einer Wiederherstellungsphrase aus 24 Wörtern.** Laut Datenschutzerklärung gehen Anfragen direkt von Ihrem Gerät an den gewählten Anbieter und laufen nicht über die Server des Herstellers.',
           'Der Hersteller beschreibt, wie sich die Verschlüsselung ohne Quellcode prüfen lässt. Der Tresor ist ein Ordner, standardmäßig der Ordner „rin-chat“ in Dokumente, darin ein Unterordner mit Ihrem Benutzernamen. Seine Indexdatei aicc.db ist mit SQLCipher verschlüsselt, daher meldet jedes SQLite-Werkzeug „file is not a database“, und jede Karte, jeder Chat, jedes Bild und jede Einstellung ist eine eigene AES-256-GCM-.blob-Datei, die wie Zufallsdaten aussieht, ohne PNG, JSON oder Klartext darin. Laut Hersteller ist nichts lesbar, bis der Tresor mit einem im Schlüsselbund Ihres Betriebssystems gespeicherten Schlüssel entsperrt wird. PromptQuorum hat diese Prüfung nicht durchgeführt.',
-          'Die Nutzungsbedingungen sagen, die App sende bei Installation und Start Nutzungsstatistiken (eine zufällige Installations-ID, Version, Betriebssystem, Architektur, Paketformat und Sprache) und das lasse sich „nicht abschalten“; die Datenschutzerklärung sagt, dass sie nie Prompts oder Charaktere enthalten. Weitere Statistiken, etwa zu genutzten Anbietern, sind optional. Die Website nutzt Google Analytics, in der EU, im Vereinigten Königreich und in der Schweiz mit Einwilligung. Die Erklärung erwähnt zudem ein optionales Rin-Chat-Abonnement. Laut Hersteller ist es noch nicht öffentlich angekündigt: ein optionaler Dienst mit gehosteten Modellen, für den Sie keinen eigenen API-Schlüssel brauchen, voraussichtlich in etwa einem Monat, während er getestet wird. Laut Hersteller soll er nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen und nie Pflicht sein, denn jede Funktion läuft mit Ihrem eigenen API-Schlüssel oder einem lokalen Modell. PromptQuorum hat keinen Preis gefunden.',
+          'Die Nutzungsbedingungen sagen, die App sende bei Installation und Start Nutzungsstatistiken (eine zufällige Installations-ID, Version, Betriebssystem, Architektur, Paketformat und Sprache) und das lasse sich „nicht abschalten“; die Datenschutzerklärung sagt, dass sie nie Prompts oder Charaktere enthalten. Weitere Statistiken, etwa zu genutzten Anbietern, sind optional. Die Website nutzt Google Analytics, in der EU, im Vereinigten Königreich und in der Schweiz mit Einwilligung. Der Changelog beschreibt außerdem ein Rin-Chat-Abonnement: Eine Zeile „Tarif“ und ein Rin-Chat-Anbieter mit gehosteten Modellen erscheinen in der App für ein angemeldetes Konto mit einem Tarif. Die Startseite (gelesen am 23. Dezember 2026) sagt weiterhin, alle Funktionen seien freigeschaltet, ohne Abonnement und ohne Nachrichtenlimit, und PromptQuorum hat keine Preisseite gefunden. Am 22. November 2026 sagte der Hersteller, der Dienst werde nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen und nie Pflicht sein, denn jede Funktion läuft mit Ihrem eigenen API-Schlüssel oder einem lokalen Modell.',
+          'Die Datenschutzerklärung (gültig ab 13. Dezember 2026) ergänzt ein optionales Rin-Chat-Konto (E-Mail-Adresse, Passwort-Hash und Anzeigename) sowie Mehrspieler und Geräte-Synchronisierung über einen Relay-Server in New York, der verschlüsselte Inhalte laut Erklärung nicht lesen kann; verschlüsselte Sync-Inhalte werden auf dem Relay nach drei Tagen gelöscht. Sie nennt Consul Hosting in den Niederlanden für Website, Installer und Konten und sagt, dass Prompts weiterhin direkt von Ihrem Gerät zum Anbieter gehen. PromptQuorum konnte nichts davon bestätigen.',
           'Die Lizenz macht Rin Chat proprietär und kostenlos für die private, nichtkommerzielle Nutzung, und Nutzer müssen mindestens 18 Jahre alt sein. Die App ist Closed Source, und PromptQuorum hat weder ihre Speicherung noch ihren Netzwerkverkehr untersucht, nichts davon ist also überprüft.',
         ],
       },
@@ -645,8 +670,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Aktive Entwicklung',
-            'Bedeutung im Alltag': 'Version 1.0.4 stammt vom 20. November 2026.',
-            'Einschränkung / Hinweis': 'Noch offene Beta, Ecken und Kanten sind möglich.',
+            'Bedeutung im Alltag': 'Version 1.1.9 stammt vom 23. Dezember 2026.',
+            'Einschränkung / Hinweis': 'Häufige Veröffentlichungen, Funktionen ändern sich schnell.',
           },
         ],
       },
@@ -701,7 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Vom Hersteller',
         content: [
-          'Der Hersteller von Rin Chat hat diese Rezension am 22. November 2026 gelesen, sie als fair und sorgfältig bezeichnet und die hier nun umgesetzten Korrekturen geschickt: das optionale Abonnement, das noch nicht öffentlich angekündigt ist (der Hersteller hat nichts gegen die Erwähnung); der Zugriff per Smartphone und Tablet über den Fernzugriff und die Android-App in der geschlossenen Testphase; sieben Oberflächensprachen statt fünf; eine Möglichkeit, die Verschlüsselung ohne Quellcode zu prüfen; die Gedächtnis-Funktionen; und die zusätzlichen Importformate. Die folgende Notiz sind die eigenen Worte des Herstellers, keine unabhängige Einschätzung von PromptQuorum.',
+          'Der Hersteller von Rin Chat hat diese Rezension am 22. November 2026 gelesen, sie als fair und sorgfältig bezeichnet und die hier nun umgesetzten Korrekturen geschickt: das optionale Abonnement, das damals noch nicht öffentlich angekündigt war (der Hersteller hatte nichts gegen die Erwähnung); der Zugriff per Smartphone und Tablet über den Fernzugriff und die Android-App, damals in der geschlossenen Testphase; sieben Oberflächensprachen statt fünf; eine Möglichkeit, die Verschlüsselung ohne Quellcode zu prüfen; die Gedächtnis-Funktionen; und die zusätzlichen Importformate. Die folgende Notiz sind die eigenen Worte des Herstellers, keine unabhängige Einschätzung von PromptQuorum.',
           '„Ich habe angefangen, den SillyTavern-Discord und -Reddit zu moderieren und den ersten einfachen Installer für SillyTavern zu bauen ([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)), habe dann mit den SillyTavern-Entwicklern und DeffColony am SillyTavern Launcher gearbeitet, einem Kommandozeilen-Installer und -Updater, und mich danach eigenen Projekten zugewandt.“',
           '„Ich habe [aicharactercards.com](https://aicharactercards.com/) gebaut, eine Seite zum Teilen und Bewerten von KI-Charakterkarten, und traf immer wieder Menschen, die diese Karten nutzen wollten, aber keine Chat-App zum Laufen bekamen. Also habe ich Rin Chat gebaut, um das zu lösen: leicht zu installieren, mit Schwerpunkt auf Datenschutz und Sicherheit, und um das Rollenspiel voranzubringen – mit einem besseren Kartenformat, echtem Gedächtnis, der Karten-Schmiede und dem Abenteuer-Modus.“',
           '„Ich bin allein und finanziere alles selbst. Als Nächstes: Android, macOS und immersivere Karten durch Dokumentstile und Chat-Stile, die in der Karte stecken.“',
@@ -723,7 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen Rin Chat nicht geeignet ist',
         items: [
           '**Alle, die Open-Source-Code brauchen.** Die App ist proprietär.',
-          '**Mac-Nutzer und alle, die heute eine native Smartphone-App brauchen.** Es gibt keinen macOS-Build, und die Android-App ist laut Hersteller noch in der geschlossenen Testphase; der Fernzugriff funktioniert im Browser von Smartphone oder Tablet.',
+          '**Mac-Nutzer und alle, die heute eine native Smartphone-App brauchen.** Es gibt keinen macOS-Build, und laut Vergleichsseite des Herstellers ist die Android-App in der Testphase und noch nicht öffentlich; der Fernzugriff funktioniert im Browser von Smartphone oder Tablet.',
           '**Kommerzielle Nutzer.** Die Lizenz deckt die private, nichtkommerzielle Nutzung ab.',
           '**Alle, die keinerlei Telemetrie wollen.** Laut Nutzungsbedingungen lassen sich die grundlegenden Nutzungsstatistiken nicht abschalten.',
         ],
@@ -738,7 +763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Rin Chat kostenlos?',
-            a: 'Die Startseite sagt, alle Funktionen seien ohne Test und ohne Konto freigeschaltet. Laut Hersteller wird ein optionales, noch nicht angekündigtes Abonnement mit gehosteten Modellen nie Pflicht sein und nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen; ein Preis wurde nicht gefunden.',
+            a: 'Die Startseite (gelesen am 23. Dezember 2026) sagt, alle Funktionen seien ohne Test, Konto und Abonnement freigeschaltet. Der Changelog beschreibt außerdem ein Rin-Chat-Abonnement für Konten mit einem Tarif; eine Preisseite wurde nicht gefunden. Am 22. November 2026 sagte der Hersteller, ein solcher Dienst werde nie Pflicht sein und nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen.',
           },
           {
             q: 'Kann ich meine SillyTavern-Karten verwenden?',
@@ -746,7 +771,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es eine Mac- oder Android-Version?',
-            a: 'Noch nicht als native App. Laut Hersteller ist macOS in Arbeit, ohne Termin, und eine Android-App befindet sich in der geschlossenen Testphase bei Google Play und soll etwa zwei Wochen nach dem 22. November 2026 öffentlich sein. Smartphones und Tablets können Rin Chat schon jetzt über den Fernzugriff nutzen, der die App von Ihrem Computer an den Handy-Browser ausliefert.',
+            a: 'Noch nicht als native App. Laut Hersteller ist macOS in Arbeit, ohne Termin. Am 22. November 2026 sagte er, die Android-App solle innerhalb von etwa zwei Wochen öffentlich sein; die Download-Seite (gelesen am 23. Dezember 2026) nennt keinen Android-Build, und die SillyTavern-Vergleichsseite des Herstellers sagt, die App sei in der Testphase und noch nicht öffentlich. Smartphones und Tablets können Rin Chat schon jetzt über den Fernzugriff nutzen, der die App von Ihrem Computer an den Handy-Browser ausliefert.',
+          },
+          {
+            q: 'Ist Rin Chat sicher herunterzuladen?',
+            a: 'PromptQuorum hat den Installer weder gescannt noch getestet und kann das daher nicht beurteilen. Laut Download-Seite des Herstellers ist der Windows-Installer noch nicht code-signiert, weshalb Windows SmartScreen vor einem unbekannten Herausgeber warnt, und einige Virenscanner haben seit Version 1.1.1, die den Mehrspielermodus brachte, gewarnt. Der Hersteller sagt, sein Windows-Installer 1.1.2 sei bei allen 65 Engines von VirusTotal sauber gewesen, und veröffentlicht für diese Datei einen SHA-256-Fingerabdruck, mit dem Sie Ihren Download vergleichen können. Die App ist Closed Source, ihr Code lässt sich also nicht einsehen.',
+          },
+          {
+            q: 'Wie schneidet Rin Chat im Vergleich zu SillyTavern ab?',
+            a: 'Rin Chat ist eine fertig verpackte Desktop-App mit geschlossenem Quellcode, die SillyTavern-Karten öffnet und laut Hersteller einen SillyTavern-Benutzerordner übernehmen kann (Charaktere, Chats, Gruppenchats, Lorebooks, Personas und Voreinstellungen; API-Schlüssel werden nicht kopiert). SillyTavern ist ein selbst gehostetes Open-Source-Frontend mit tieferer Anpassung. Die eigene Vergleichsseite des Herstellers nennt als Grenzen von Rin Chat: keinen macOS-Build, noch keine App auf dem Telefon, einen kleinen Erweiterungskatalog und ein Design rund um Chat-Completion-APIs statt reiner Textvervollständigung. PromptQuorum hat die Übernahme nicht getestet und die Angaben nicht bestätigen können.',
           },
           {
             q: 'Wer macht Rin Chat?',
@@ -758,8 +791,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'Rin Chat passt, wenn Sie eine fertige Windows- oder Linux-App für Charakter-Chat wollen, die Dateien von SillyTavern und AI Character Cards öffnet, ihre Daten verschlüsselt auf Ihrem Computer hält und Würfel und Werte ergänzt. Am 20. November 2026 erschien Version 1.0.4. Der Hersteller hat diese Rezension gelesen und Korrekturen geschickt, die umgesetzt sind.',
-          'Die Vorbehalte sind Closed Source, verpflichtende Nutzungsstatistiken, ein nicht signierter Windows-Installer, kein Mac-Build, eine Android-App, die noch in der geschlossenen Testphase ist, die Kennzeichnung als offene Beta und Aussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie es mit einer Karte und einem lokalen Backend aus, bevor Sie eine große Bibliothek umziehen.',
+          'Rin Chat passt, wenn Sie eine fertige Windows- oder Linux-App für Charakter-Chat wollen, die Dateien von SillyTavern und AI Character Cards öffnet, ihre Daten verschlüsselt auf Ihrem Computer hält und Würfel und Werte ergänzt. Die aktuelle Version 1.1.9 stammt vom 23. Dezember 2026. Der Hersteller hat diese Rezension am 22. November 2026 gelesen und Korrekturen geschickt, die umgesetzt sind.',
+          'Die Vorbehalte sind Closed Source, verpflichtende Nutzungsstatistiken, ein nicht signierter Windows-Installer, kein Mac-Build, eine Android-App, die noch nicht öffentlich ist, und Aussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie es mit einer Karte und einem lokalen Backend aus, bevor Sie eine große Bibliothek umziehen.',
         ],
       },
       sources: {
@@ -768,9 +801,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin-Chat-Website](https://rin.chat/) — Überblick, Funktionen und FAQ.',
           '[Download-Seite](https://rin.chat/download/) — Plattformen und Installer.',
-          '[Changelog](https://rin.chat/changelog) — Version 1.0.4 und Veröffentlichungsdaten.',
+          '[Changelog](https://rin.chat/changelog) — Version 1.1.9 vom 23. Dezember 2026 und Veröffentlichungsdaten.',
           '[Funktionen](https://rin.chat/features/) und [Kurzanleitung](https://rin.chat/quickstart/) — Kartenformate, Backends und Einrichtung.',
-          '[Datenschutzerklärung](https://rin.chat/privacy/), [Nutzungsbedingungen](https://rin.chat/terms/) und [Lizenz](https://rin.chat/license/) — Datenverarbeitung, Statistiken, anwendbares Recht und Lizenzierung.',
+          '[Datenschutzerklärung](https://rin.chat/privacy/), [Nutzungsbedingungen](https://rin.chat/terms/) und [Lizenz](https://rin.chat/license/) — Datenverarbeitung, Statistiken, anwendbares Recht und Lizenzierung; Datenschutzerklärung und Nutzungsbedingungen gelten ab 13. Dezember 2026.',
+          '[Rin Chat vs. SillyTavern](https://rin.chat/sillytavern-alternative/) — der eigene Vergleich des Herstellers, einschließlich der dort genannten Grenzen.',
           '[Kontaktseite](https://rin.chat/contact/) — Unternehmensangaben.',
         ],
       },
@@ -791,22 +825,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-fr.webp',
-    title: 'Test de Rin Chat : application de bureau gratuite pour le jeu de rôle IA',
-    seoTitle: 'Test de Rin Chat : application gratuite de jeu de rôle IA',
-    intro: "Rin Chat est une application de bureau gratuite pour le jeu de rôle avec l'IA et la discussion avec des personnages, sous Windows et Linux. Elle se connecte à un backend local comme Ollama, KoboldCpp ou LM Studio, ou à toute API compatible OpenAI, et ouvre directement les cartes de personnage et les lorebooks de SillyTavern et d'AI Character Cards. Ce test couvre les téléchargements, les fonctionnalités, la confidentialité, les limites et les alternatives ; PromptQuorum a lu les pages de l'éditeur mais n'a pas testé l'application.",
-    metaDescription: "Test de Rin Chat : application gratuite de jeu de rôle pour Windows et Linux, cartes chiffrées, dés de maître du jeu et forge de cartes, avec Ollama.",
-    twitterDescription: "Test de Rin Chat : une application de bureau gratuite de jeu de rôle pour Windows et Linux, avec cartes de personnage chiffrées, dés d'aventure et forge de cartes. Confidentialité, limites et alternatives.",
+    title: 'Avis sur Rin Chat : application de bureau gratuite pour le jeu de rôle IA',
+    seoTitle: 'Avis sur Rin Chat : application gratuite de jeu de rôle IA',
+    intro: "Rin Chat est une application de bureau gratuite pour le jeu de rôle avec l'IA et la discussion avec des personnages, sous Windows et Linux. Elle se connecte à un backend local comme Ollama, KoboldCpp ou LM Studio, ou à toute API compatible OpenAI, et ouvre directement les cartes de personnage et les lorebooks de SillyTavern et d'AI Character Cards. Cet avis couvre les téléchargements, les fonctionnalités, la confidentialité, les limites et les alternatives ; PromptQuorum a lu les pages de l'éditeur mais n'a pas testé l'application.",
+    metaDescription: "Avis sur Rin Chat : app gratuite de jeu de rôle (Windows, Linux) ouvrant les cartes SillyTavern. Installateur non signé, statistiques imposées, limites.",
+    twitterDescription: "Avis sur Rin Chat : une application de bureau gratuite de jeu de rôle pour Windows et Linux, avec cartes de personnage chiffrées, dés d'aventure et forge de cartes. Confidentialité, limites et alternatives.",
     audience: "Joueurs de rôle et utilisateurs de discussions avec personnages qui veulent une application de bureau prête à l'emploi plutôt qu'une interface auto-hébergée, avec des modèles locaux ou cloud — couvre les téléchargements, les fonctionnalités, la confidentialité, les limites et les alternatives.",
     readTime: '7 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'Rin Chat review',
     targetKeywords: [
-      'test rin chat',
+      'avis rin chat',
       'rin chat jeu de rôle ia',
       'alternative sillytavern application de bureau',
       'discussion avec personnages ia windows linux',
@@ -818,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: "**Rin Chat est une application de bureau gratuite pour Windows et Linux qui fait tourner le jeu de rôle IA et la discussion avec des personnages sur un modèle que vous connectez, local ou cloud.** Elle lit les fichiers de SillyTavern et d'AI Character Cards, ajoute un mode maître du jeu avec dés et statistiques et, selon l'éditeur, stocke cartes et conversations chiffrées sur votre ordinateur. Elle est à code fermé et présentée comme une bêta ouverte, les conditions d'utilisation indiquent que les statistiques d'usage ne peuvent pas être désactivées, et PromptQuorum ne l'a pas testée.",
+    leadAnswerBlock: "**Rin Chat est une application de bureau gratuite pour Windows et Linux : jeu de rôle IA et discussion avec des personnages sur un modèle que vous connectez. Elle ouvre les cartes SillyTavern, est à code fermé, a un installateur Windows non signé, et PromptQuorum ne l'a pas testée.**",
     quickAnswerTop: {
       fr: {
         question: 'Rin Chat est-elle une application locale de jeu de rôle IA ?',
@@ -826,10 +860,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Elle ouvre les cartes de personnage V1, V2 et V3 (y compris depuis des images PNG et des paquets .charx), les lorebooks et ses propres paquets .aicc, selon l'éditeur.",
           "Cartes et conversations sont stockées avec un chiffrement AES-256-GCM sur votre ordinateur, selon l'éditeur, qui décrit aussi une vérification possible sans code source.",
-          "Des versions existent pour Windows 10 ou 11 et pour Linux 64 bits ; macOS n'a pas de date de sortie. Téléphones et tablettes peuvent utiliser l'application via son accès à distance (Remote Access), et l'éditeur indique qu'une application Android est en test fermé sur Google Play.",
+          "Des versions existent pour Windows 10 ou 11 et pour Linux 64 bits ; macOS n'a pas de date de sortie. Téléphones et tablettes peuvent utiliser l'application via son accès à distance (Remote Access), et la page de comparaison de l'éditeur avec SillyTavern (lue le 23 décembre 2026) indique qu'une application Android est en test et pas encore publique.",
+          "La dernière version est la 1.1.9, datée du 23 décembre 2026 dans le journal des modifications de l'éditeur.",
           "L'application est à code fermé : ses affirmations ne peuvent pas être vérifiées dans le code.",
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -869,9 +904,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Affirmation locale : l'application et ses données restent sur l'ordinateur ; que la conversation elle-même reste locale dépend du backend choisi.",
           "Éditeur : Rin Chat LLC, une société de l'Utah, aux États-Unis, selon sa page de contact.",
-          "Maintenance : la version 1.0.4 date du 20 novembre 2026, ce qui indique un développement actif, mais le site la présente toujours comme une bêta ouverte.",
-          "Coût : gratuit pour un usage personnel non commercial, sous licence propriétaire.",
-          "Lacunes : code fermé, statistiques d'usage obligatoires, installateur Windows non signé, pas de version macOS, une application Android encore en test fermé selon l'éditeur, et pas de test pratique par PromptQuorum.",
+          "Maintenance : la dernière version, la 1.1.9, date du 23 décembre 2026 dans le journal des modifications, qui compte sept publications entre le 10 et le 23 décembre 2026 ; le développement est donc actif.",
+          "Coût : gratuit pour un usage personnel non commercial, sous licence propriétaire ; le journal des modifications décrit aussi un abonnement Rin Chat pour les comptes avec un forfait, et PromptQuorum n'a trouvé aucun prix.",
+          "Lacunes : code fermé, statistiques d'usage obligatoires, installateur Windows non signé, pas de version macOS, une application Android qui, selon la page de comparaison de l'éditeur, est en test et pas encore publique, et pas de test pratique par PromptQuorum.",
           "Relecture de l'éditeur : il a lu cet article le 22 novembre 2026, l'a jugé juste et soigné et a envoyé des corrections, appliquées ci-dessous.",
         ],
       },
@@ -897,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plateforme: 'Téléphone et tablette',
-            'Où le trouver': "L'accès à distance sert l'app au navigateur ; Android en test fermé, selon l'éditeur",
+            'Où le trouver': "Accès à distance au navigateur ; Android en test",
           },
           {
             Plateforme: 'Site web',
@@ -908,7 +943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où le trouver': '[Confidentialité de Rin Chat](https://rin.chat/privacy/)',
           },
         ],
-        note: "La page de téléchargement indique que l'application est une bêta ouverte. Aucun dépôt de code source public n'a été trouvé. L'éditeur indique que l'application Android devrait être publique environ deux semaines après le 22 novembre 2026.",
+        note: "Aucun dépôt de code source public n'a été trouvé. Le 22 novembre 2026, l'éditeur a indiqué que l'application Android devrait être publique d'ici environ deux semaines ; la page de téléchargement (lue le 23 décembre 2026) ne propose aucune version Android, et la page de comparaison de l'éditeur avec SillyTavern dit que l'application est toujours en test.",
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -923,6 +958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Attribut: 'Discussions de groupe', 'Rin Chat': "Oui, selon l'éditeur" },
           { Attribut: 'Stockage', 'Rin Chat': 'Chiffré AES-256-GCM, sur votre ordinateur' },
           { Attribut: 'Éditeur', 'Rin Chat': 'Rin Chat LLC (États-Unis)' },
+          { Attribut: 'Dernière version', 'Rin Chat': '1.1.9, datée du 23 décembre 2026' },
         ],
         note: "Une absence de mention sur le site de l'éditeur signifie « inconnu », pas « non pris en charge ».",
       },
@@ -932,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**Rin Chat est une interface de bureau pour la discussion avec des personnages et le jeu de rôle : elle conserve les personnages, les lorebooks et l'historique des conversations, et un modèle que vous connectez écrit les réponses.** Elle n'inclut aucun modèle de langage. L'éditeur, Rin Chat LLC, exploite aussi [AI Character Cards](https://aicharactercards.com/), un site où l'on partage des cartes de personnage et depuis lequel l'application peut importer.",
           "Elle s'adresse aux mêmes lecteurs que SillyTavern, mais sous forme d'application toute prête, avec installateur, mises à jour intégrées et configuration guidée du backend, plutôt qu'une interface web auto-hébergée.",
-          "Ce test s'appuie sur le site, les politiques et le journal des modifications de l'éditeur. PromptQuorum n'a ni installé ni testé Rin Chat ; la qualité de chaque fonction est donc une déclaration de l'éditeur.",
+          "Cet avis s'appuie sur le site, les politiques et le journal des modifications de l'éditeur. PromptQuorum n'a ni installé ni testé Rin Chat ; la qualité de chaque fonction est donc une déclaration de l'éditeur.",
         ],
       },
       howToGetStarted: {
@@ -973,8 +1009,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Forge de cartes.** Un éditeur conversationnel, exécuté sur votre modèle connecté, qui aide à créer et modifier des cartes, des lorebooks et d'autres éléments de l'application.",
           "**Mémoire.** L'éditeur cite des résumés progressifs, un arbre de mémoire pour les longues conversations, un rappel vectoriel facultatif des anciens messages et des souvenirs épinglés.",
           "**Groupes, voix et images.** Discussions de groupe, synthèse vocale hors ligne incluse (Piper, Kokoro, Pocket TTS), dictée hors ligne avec Whisper et génération d'images via des outils comme Automatic1111, Forge, SwarmUI et ComfyUI.",
-          "**Portée.** Un bot Discord et l'accès à distance (Remote Access), qui sert l'application depuis votre ordinateur au navigateur d'un téléphone ou d'une tablette. L'éditeur indique qu'une application Android est en test fermé sur Google Play.",
-          "**Langues.** L'éditeur indique que l'application existe en sept langues d'interface : anglais, chinois simplifié, japonais, espagnol, allemand, français et russe. La FAQ de la page d'accueil en indiquait cinq ; l'éditeur dit qu'il s'agissait d'une erreur, corrigée.",
+          "**Portée.** Un bot Discord et l'accès à distance (Remote Access), qui sert l'application depuis votre ordinateur au navigateur d'un téléphone ou d'une tablette. Selon la page de comparaison de l'éditeur avec SillyTavern, une application Android est en test et pas encore publique.",
+          "**Ajouts récents.** Le journal des modifications mentionne des parties multijoueurs que des amis rejoignent depuis leur propre Rin Chat, la synchronisation entre vos appareils, un compte Rin Chat facultatif, des extensions, un outil de migration d'un dossier utilisateur SillyTavern et un assistant de premier lancement capable de télécharger KoboldCpp et un modèle adapté à votre carte graphique.",
+          "**Langues.** L'éditeur indique que l'application existe en sept langues d'interface : anglais, chinois simplifié, japonais, espagnol, allemand, français et russe. La FAQ de la page d'accueil en indiquait cinq ; l'éditeur dit qu'il s'agissait d'une erreur, corrigée. Le coréen n'en fait pas partie ; selon la FAQ de la page d'accueil, la langue dans laquelle écrivent vos personnages dépend de vos cartes et du modèle.",
         ],
       },
       backendsHardware: {
@@ -982,6 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Backends et matériel',
         content: [
           "**Rin Chat n'embarque aucun modèle ; il lui faut un backend.** Les options locales sont LM Studio, Ollama et KoboldCpp sur leurs ports locaux par défaut, et tout point d'accès compatible OpenAI fonctionne avec une clé d'API. Des préréglages existent pour Z.AI, OpenRouter, NanoGPT, OpenAI, DeepSeek et xAI Grok.",
+          "Selon le journal des modifications, sous Windows et Linux l'application peut choisir un modèle local pour votre carte graphique, télécharger KoboldCpp et ce modèle, le lancer et le connecter, et elle oriente vers un service cloud si le PC est trop faible pour un bon modèle (version 1.1.7, datée du 19 décembre 2026). PromptQuorum ne l'a pas essayé.",
           "Le site n'indique aucun minimum de RAM ou de GPU pour l'application elle-même ; le matériel nécessaire dépend donc du modèle que vous exécutez. PromptQuorum n'a pas mesuré les performances.",
         ],
       },
@@ -991,7 +1029,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**L'éditeur indique que cartes et conversations sont chiffrées avec AES-256-GCM sur votre ordinateur, protégées par votre mot de passe ou le trousseau du système, avec une phrase de récupération de 24 mots.** Selon la politique de confidentialité, les requêtes partent directement de votre appareil vers le fournisseur choisi et ne transitent pas par les serveurs de l'éditeur.",
           "L'éditeur décrit une vérification du chiffrement qui ne demande pas le code source. Le coffre est un dossier, par défaut le dossier « rin-chat » dans Documents, avec un sous-dossier à votre nom d'utilisateur. Son index, aicc.db, est chiffré avec SQLCipher : tout outil SQLite répond « file is not a database », et chaque carte, conversation, image et réglage est un fichier .blob AES-256-GCM distinct qui ressemble à des octets aléatoires, sans PNG, JSON ni texte brut à l'intérieur. Selon l'éditeur, rien n'est lisible tant que le coffre n'est pas déverrouillé avec la clé conservée dans le trousseau de votre système. PromptQuorum n'a pas effectué cette vérification.",
-          "Les conditions d'utilisation indiquent que l'application envoie des statistiques d'usage à l'installation et au lancement (un identifiant d'installation aléatoire, la version, le système d'exploitation, l'architecture, le format de paquet et la langue) et que cela « ne peut pas être désactivé » ; la politique précise qu'elles n'incluent jamais de prompts ni de personnages. D'autres statistiques, comme les fournisseurs utilisés, sont facultatives. Le site utilise Google Analytics, avec consentement dans l'UE, au Royaume-Uni et en Suisse. La politique mentionne aussi un abonnement Rin Chat facultatif. Selon l'éditeur, il n'est pas encore annoncé publiquement : un service facultatif de modèles hébergés, sans clé API personnelle, attendu dans environ un mois, le temps des tests. Toujours selon l'éditeur, il ne bloquera jamais aucune partie de Rin Chat derrière un paiement et ne sera jamais obligatoire, car chaque fonction marche avec votre propre clé API ou un modèle local. PromptQuorum n'en a trouvé aucun prix.",
+          "Les conditions d'utilisation indiquent que l'application envoie des statistiques d'usage à l'installation et au lancement (un identifiant d'installation aléatoire, la version, le système d'exploitation, l'architecture, le format de paquet et la langue) et que cela « ne peut pas être désactivé » ; la politique précise qu'elles n'incluent jamais de prompts ni de personnages. D'autres statistiques, comme les fournisseurs utilisés, sont facultatives. Le site utilise Google Analytics, avec consentement dans l'UE, au Royaume-Uni et en Suisse. Le journal des modifications décrit aussi un abonnement Rin Chat : une ligne Forfait et un fournisseur Rin Chat avec des modèles hébergés apparaissent dans l'application pour un compte connecté qui a un forfait. La page d'accueil (lue le 23 décembre 2026) dit toujours que toutes les fonctions sont débloquées, sans abonnement ni limite de messages, et PromptQuorum n'a trouvé aucune page de prix. Le 22 novembre 2026, l'éditeur a affirmé que ce service ne bloquerait jamais aucune partie de Rin Chat derrière un paiement et ne serait jamais obligatoire, car chaque fonction marche avec votre propre clé API ou un modèle local.",
+          "La politique de confidentialité (en vigueur le 13 décembre 2026) ajoute un compte Rin Chat facultatif (adresse e-mail, empreinte du mot de passe et nom affiché) ainsi que le multijoueur et la synchronisation entre appareils via un serveur relais à New York qui, selon la politique, ne peut pas lire le contenu chiffré ; le contenu de synchronisation chiffré est supprimé du relais après trois jours. Elle cite Consul Hosting, aux Pays-Bas, pour le site, les installateurs et les comptes, et précise que les prompts vont toujours directement de votre appareil au fournisseur. PromptQuorum n'a rien pu confirmer de tout cela.",
           "La licence rend Rin Chat propriétaire et gratuit pour un usage personnel non commercial, et les utilisateurs doivent avoir au moins 18 ans. L'application est à code fermé et PromptQuorum n'a inspecté ni son stockage ni son trafic réseau : rien de tout cela n'est vérifié.",
         ],
       },
@@ -1033,8 +1072,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Développement actif',
-            "En pratique": 'La version 1.0.4 date du 20 novembre 2026.',
-            'Limite / réserve': 'Encore une bêta ouverte : des aspérités possibles.',
+            "En pratique": 'La version 1.1.9 date du 23 décembre 2026.',
+            'Limite / réserve': 'Publications fréquentes : les fonctions évoluent vite.',
           },
         ],
       },
@@ -1089,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: "Mot de l'éditeur",
         content: [
-          "L'éditeur de Rin Chat a lu cet article le 22 novembre 2026, l'a jugé juste et soigné, et a envoyé les corrections désormais appliquées ici : l'abonnement facultatif, pas encore annoncé publiquement (l'éditeur accepte qu'il soit mentionné) ; l'accès depuis un téléphone ou une tablette via l'accès à distance et l'application Android en test fermé ; sept langues d'interface au lieu de cinq ; une manière de vérifier le chiffrement sans le code source ; les fonctions de mémoire ; et les formats d'import supplémentaires. La note ci-dessous reprend les propres mots de l'éditeur, et non une évaluation indépendante de PromptQuorum.",
+          "L'éditeur de Rin Chat a lu cet article le 22 novembre 2026, l'a jugé juste et soigné, et a envoyé les corrections désormais appliquées ici : l'abonnement facultatif, alors pas encore annoncé publiquement (l'éditeur acceptait qu'il soit mentionné) ; l'accès depuis un téléphone ou une tablette via l'accès à distance et l'application Android, alors en test fermé ; sept langues d'interface au lieu de cinq ; une manière de vérifier le chiffrement sans le code source ; les fonctions de mémoire ; et les formats d'import supplémentaires. La note ci-dessous reprend les propres mots de l'éditeur, et non une évaluation indépendante de PromptQuorum.",
           "« J'ai commencé par modérer le Discord et le Reddit de SillyTavern et par créer le premier installateur simple de SillyTavern ([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)), puis j'ai travaillé avec les développeurs de SillyTavern et DeffColony sur le SillyTavern Launcher, un installateur et outil de mise à jour en ligne de commande, avant de passer à mes propres projets. »",
           "« J'ai créé [aicharactercards.com](https://aicharactercards.com/), un site pour partager et noter des cartes de personnages IA, et je rencontrais sans cesse des gens qui voulaient utiliser ces cartes mais n'arrivaient pas à faire fonctionner une application de chat. J'ai donc créé Rin Chat pour y remédier : facile à installer, centré sur la confidentialité et la sécurité, et pour faire avancer le jeu de rôle avec un meilleur format de carte, une vraie mémoire, la Forge de cartes et le mode Aventure. »",
           "« Je suis seul et je m'autofinance. Prochaines étapes : Android, macOS, et des cartes plus immersives grâce aux styles de documents et aux styles de chat portés par la carte. »",
@@ -1111,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Pour qui Rin Chat n'est pas adapté",
         items: [
           "**Ceux qui ont besoin d'un code open source.** L'application est propriétaire.",
-          "**Les utilisateurs de Mac et ceux qui ont besoin aujourd'hui d'une application mobile native.** Il n'existe pas de version macOS, et l'application Android est encore en test fermé selon l'éditeur ; l'accès à distance fonctionne depuis le navigateur d'un téléphone ou d'une tablette.",
+          "**Les utilisateurs de Mac et ceux qui ont besoin aujourd'hui d'une application mobile native.** Il n'existe pas de version macOS et, selon la page de comparaison de l'éditeur, l'application Android est en test et pas encore publique ; l'accès à distance fonctionne depuis le navigateur d'un téléphone ou d'une tablette.",
           "**Les utilisateurs professionnels.** La licence couvre l'usage personnel non commercial.",
           "**Ceux qui veulent zéro télémétrie.** Les conditions d'utilisation indiquent que les statistiques d'usage de base ne peuvent pas être désactivées.",
         ],
@@ -1126,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rin Chat est-elle gratuite ?',
-            a: "La page d'accueil indique que toutes les fonctions sont débloquées, sans essai ni compte. Selon l'éditeur, un abonnement facultatif de modèles hébergés, pas encore annoncé, ne sera jamais obligatoire et ne bloquera aucune partie de Rin Chat derrière un paiement ; aucun prix n'a été trouvé.",
+            a: "La page d'accueil (lue le 23 décembre 2026) indique que toutes les fonctions sont débloquées, sans essai, compte ni abonnement. Le journal des modifications décrit aussi un abonnement Rin Chat pour les comptes avec un forfait, et aucune page de prix n'a été trouvée. Le 22 novembre 2026, l'éditeur a déclaré qu'un tel service ne serait jamais obligatoire et ne bloquerait jamais aucune partie de Rin Chat derrière un paiement.",
           },
           {
             q: 'Puis-je utiliser mes cartes SillyTavern ?',
@@ -1134,7 +1173,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il une version Mac ou Android ?',
-            a: "Pas encore en application native. Selon l'éditeur, macOS est en cours, sans date, et une application Android est en test fermé sur Google Play, avec une sortie publique prévue environ deux semaines après le 22 novembre 2026. Téléphones et tablettes peuvent déjà utiliser Rin Chat via l'accès à distance, qui sert l'application depuis votre ordinateur au navigateur du téléphone.",
+            a: "Pas encore en application native. Selon l'éditeur, macOS est en cours, sans date. Le 22 novembre 2026, il a indiqué que l'application Android serait publique d'ici environ deux semaines ; la page de téléchargement (lue le 23 décembre 2026) ne propose aucune version Android, et la page de comparaison de l'éditeur avec SillyTavern dit que l'application est en test et pas encore publique. Téléphones et tablettes peuvent déjà utiliser Rin Chat via l'accès à distance, qui sert l'application depuis votre ordinateur au navigateur du téléphone.",
+          },
+          {
+            q: 'Rin Chat est-il sûr à télécharger ?',
+            a: "PromptQuorum n'a ni analysé ni testé l'installateur et ne peut donc pas se prononcer. Selon la page de téléchargement de l'éditeur, l'installateur Windows n'est pas encore signé, si bien que Windows SmartScreen avertit d'un éditeur inconnu, et quelques antivirus ont émis des alertes depuis la version 1.1.1, qui a introduit le multijoueur. L'éditeur affirme que son installateur Windows 1.1.2 est ressorti propre des 65 moteurs de VirusTotal et publie une empreinte SHA-256 de ce fichier, que vous pouvez comparer à votre téléchargement. L'application est à code fermé : son code ne peut pas être consulté.",
+          },
+          {
+            q: 'Comment Rin Chat se compare-t-il à SillyTavern ?',
+            a: "Rin Chat est une application de bureau toute prête, à code fermé, qui ouvre les cartes SillyTavern et, selon l'éditeur, peut migrer un dossier utilisateur SillyTavern (personnages, conversations, discussions de groupe, lorebooks, personas et préréglages ; les clés d'API ne sont pas copiées). SillyTavern est une interface auto-hébergée et open source, personnalisable plus en profondeur. La page de comparaison de l'éditeur énumère elle-même les limites de Rin Chat : pas de version macOS, pas encore d'application sur téléphone, un petit catalogue d'extensions et une conception centrée sur les API de chat completion plutôt que sur la complétion de texte brute. PromptQuorum n'a pas testé la migration ni pu confirmer ces indications.",
           },
           {
             q: 'Qui édite Rin Chat ?',
@@ -1146,8 +1193,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          "Rin Chat convient si vous voulez une application Windows ou Linux toute prête pour discuter avec des personnages, qui ouvre les fichiers SillyTavern et AI Character Cards, garde ses données chiffrées sur votre ordinateur et ajoute dés et statistiques. Elle a publié la version 1.0.4 le 20 novembre 2026. L'éditeur a lu cet article et envoyé des corrections, qui sont appliquées.",
-          "Les réserves tiennent au code fermé, aux statistiques d'usage obligatoires, à l'installateur Windows non signé, à l'absence de version Mac, une application Android encore en test fermé, à l'étiquette de bêta ouverte et à des affirmations que PromptQuorum n'a pas pu vérifier. Essayez-la avec une carte et un backend local avant de déplacer une grande bibliothèque.",
+          "Rin Chat convient si vous voulez une application Windows ou Linux toute prête pour discuter avec des personnages, qui ouvre les fichiers SillyTavern et AI Character Cards, garde ses données chiffrées sur votre ordinateur et ajoute dés et statistiques. Sa dernière version, la 1.1.9, date du 23 décembre 2026. L'éditeur a lu cet avis le 22 novembre 2026 et envoyé des corrections, qui sont appliquées.",
+          "Les réserves tiennent au code fermé, aux statistiques d'usage obligatoires, à l'installateur Windows non signé, à l'absence de version Mac, à une application Android pas encore publique et à des affirmations que PromptQuorum n'a pas pu vérifier. Essayez-la avec une carte et un backend local avant de déplacer une grande bibliothèque.",
         ],
       },
       sources: {
@@ -1156,9 +1203,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Site de Rin Chat](https://rin.chat/) — présentation, fonctions et FAQ.",
           "[Page de téléchargement](https://rin.chat/download/) — plateformes et installateurs.",
-          "[Journal des modifications](https://rin.chat/changelog) — version 1.0.4 et dates de publication.",
+          "[Journal des modifications](https://rin.chat/changelog) — version 1.1.9, datée du 23 décembre 2026, et dates de publication.",
           "[Fonctionnalités](https://rin.chat/features/) et [guide de démarrage](https://rin.chat/quickstart/) — formats de cartes, backends et mise en route.",
-          "[Politique de confidentialité](https://rin.chat/privacy/), [conditions d'utilisation](https://rin.chat/terms/) et [licence](https://rin.chat/license/) — traitement des données, statistiques, droit applicable et licence.",
+          "[Politique de confidentialité](https://rin.chat/privacy/), [conditions d'utilisation](https://rin.chat/terms/) et [licence](https://rin.chat/license/) — traitement des données, statistiques, droit applicable et licence ; la politique de confidentialité et les conditions d'utilisation sont en vigueur le 13 décembre 2026.",
+          "[Rin Chat vs SillyTavern](https://rin.chat/sillytavern-alternative/) — la comparaison de l'éditeur, avec les limites qu'il énumère.",
           "[Page de contact](https://rin.chat/contact/) — coordonnées de l'entreprise.",
         ],
       },
@@ -1166,9 +1214,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          "[Test de RisuAI](/fr/power-local-llm/risuai-review) — une interface de jeu de rôle open source pour le web, le bureau et le mobile.",
-          "[Test d'Agnai](/fr/power-local-llm/agnai-review) — une interface de jeu de rôle multi-utilisateurs.",
-          "[Test de Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; le test explique ce qui s’est passé.",
+          "[Avis sur RisuAI](/fr/power-local-llm/risuai-review) — une interface de jeu de rôle open source pour le web, le bureau et le mobile.",
+          "[Avis sur Agnai](/fr/power-local-llm/agnai-review) — une interface de jeu de rôle multi-utilisateurs.",
+          "[Avis sur Backyard AI (fermé)](/fr/power-local-llm/backyard-ai-review-local-roleplay) — service fermé ; l'avis explique ce qui s’est passé.",
           "[SillyTavern vs Agnai vs RisuAI](/fr/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — les trois principales interfaces de jeu de rôle comparées.",
           "[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — un répertoire plus large des outils d'IA locale, toutes plateformes.",
         ],
@@ -1179,12 +1227,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-ja.webp',
     title: 'Rin Chat レビュー：AIロールプレイとキャラクターチャットの無料デスクトップアプリ',
-    seoTitle: 'Rin Chat レビュー：無料のAIロールプレイデスクトップアプリ',
+    seoTitle: 'Rin Chat レビュー：無料のAIロールプレイアプリ',
     intro: 'Rin Chatは、WindowsとLinuxで使える、AIロールプレイとキャラクターチャット向けの無料デスクトップアプリです。Ollama、KoboldCpp、LM Studioなどのローカルバックエンド、またはOpenAI互換のAPIに接続でき、SillyTavernとAI Character Cardsのキャラクターカードやロアブックをそのまま開けます。このレビューでは、ダウンロード、機能、プライバシー、制限、代替ツールをまとめます。PromptQuorumは開発元のページを読みましたが、アプリ自体は試していません。',
     metaDescription: 'Rin Chatのレビュー：暗号化カード、ダイス付きゲームマスター、カードフォージを備えた、Windows・Linux向けの無料ロールプレイアプリ。OllamaやAPIに対応。制限も解説。',
     twitterDescription: 'Rin Chatのレビュー：暗号化されたキャラクターカード、アドベンチャーのダイス、カードフォージを備えた、WindowsとLinux向けの無料デスクトップロールプレイアプリ。プライバシー、制限、代替ツールを解説します。',
@@ -1206,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**Rin Chatは、WindowsとLinux向けの無料デスクトップアプリで、ローカルまたはクラウドで接続したモデルを使って、AIロールプレイとキャラクターチャットを行います。** SillyTavernとAI Character Cardsのファイルを読み込み、ダイスとステータスを備えたゲームマスターモードを追加し、開発元によると、カードとチャットは暗号化してお使いのコンピューターに保存されます。クローズドソースでオープンベータと表示されており、利用規約には利用統計をオフにできないとあり、PromptQuorumは試していません。',
+    leadAnswerBlock: '**Rin Chatは、WindowsとLinux向けの無料デスクトップアプリで、接続したローカルまたはクラウドのモデルでAIロールプレイとキャラクターチャットを行います。SillyTavernのカードを開けますが、クローズドソースで、Windowsインストーラーにはコード署名がなく、PromptQuorumは試していません。**',
     quickAnswerTop: {
       ja: {
         question: 'Rin ChatはローカルのAIロールプレイアプリですか？',
@@ -1214,10 +1262,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '開発元によると、PNG画像や.charxバンドルのカードを含むV1、V2、V3のキャラクターカード、ロアブック、そして独自の.aiccバンドルを開けます。',
           '開発元によると、カードとチャットはAES-256-GCM暗号化で、お使いのコンピューターに保存されます。開発元は、ソースコードがなくても確認できる方法も説明しています。',
-          'Windows 10または11と64ビットLinuxのビルドがあります。macOSは公開日未定です。スマートフォンやタブレットからはリモートアクセス（Remote Access）で使え、開発元によるとAndroidアプリはGoogle Playでクローズドテスト中です。',
+          'Windows 10または11と64ビットLinuxのビルドがあります。macOSは公開日未定です。スマートフォンやタブレットからはリモートアクセス（Remote Access）で使え、開発元のSillyTavern比較ページ（2026年12月23日に読み取った内容）によると、Androidアプリはテスト中で、まだ公開されていません。',
+          '最新バージョンは1.1.9で、開発元の変更履歴では2026年12月23日付です。',
           'アプリはクローズドソースのため、その主張をコードで確認することはできません。',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1257,9 +1306,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'ローカルの主張：アプリとそのデータはコンピューター内にとどまります。チャット自体がローカルにとどまるかどうかは、選ぶバックエンド次第です。',
           '開発元：連絡先ページによると、米国ユタ州の企業Rin Chat LLCです。',
-          'メンテナンス：バージョン1.0.4は2026年11月20日付で、開発が活発であることがわかりますが、サイトはまだオープンベータと表示しています。',
-          '費用：プロプライエタリのライセンスで、個人の非商用利用なら無料です。',
-          '不足点：クローズドソースであること、必須の利用統計、署名のないWindowsインストーラー、macOS版がないこと、開発元によるとまだクローズドテスト中のAndroidアプリ、PromptQuorumによる実機テストがないことです。',
+          'メンテナンス：最新バージョン1.1.9は変更履歴で2026年12月23日付です。同履歴には2026年12月10日から23日までに7回のリリースが載っており、開発は活発です。',
+          '費用：プロプライエタリのライセンスで、個人の非商用利用なら無料です。変更履歴にはプランを持つアカウント向けのRin Chatサブスクリプションも記載されていますが、PromptQuorumは価格を見つけられませんでした。',
+          '不足点：クローズドソースであること、必須の利用統計、署名のないWindowsインストーラー、macOS版がないこと、開発元の比較ページによるとテスト中でまだ公開されていないAndroidアプリ、PromptQuorumによる実機テストがないことです。',
           '開発元のレビュー：開発元は2026年11月22日にこのレビューを読み、公平で丁寧だと評価したうえで訂正を送ってくれました。訂正は以下に反映済みです。',
         ],
       },
@@ -1285,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'スマホとタブレット',
-            '入手先': 'リモートアクセスでスマホのブラウザから利用可。Androidはクローズドテスト中（開発元）',
+            '入手先': 'リモートアクセスでスマホのブラウザから利用可。Androidはテスト中',
           },
           {
             'プラットフォーム': '公式サイト',
@@ -1296,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[Rin Chatのプライバシーポリシー](https://rin.chat/privacy/)',
           },
         ],
-        note: 'ダウンロードページには、アプリがオープンベータだと書かれています。公開されたソースリポジトリは見つかりませんでした。開発元によると、Android版は2026年11月22日から約2週間以内に公開される予定です。',
+        note: '公開されたソースリポジトリは見つかりませんでした。開発元は2026年11月22日に、Androidアプリは約2週間以内に公開される見込みだと述べていましたが、ダウンロードページ（2026年12月23日に読み取った内容）にAndroid版はなく、開発元のSillyTavern比較ページはアプリがまだテスト中だとしています。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1311,6 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'グループチャット', 'Rin Chat': '開発元によると対応' },
           { '項目': '保存', 'Rin Chat': 'AES-256-GCM暗号化、お使いのコンピューター内' },
           { '項目': '開発元', 'Rin Chat': 'Rin Chat LLC（米国）' },
+          { '項目': '最新バージョン', 'Rin Chat': '1.1.9（2026年12月23日付）' },
         ],
         note: '開発元のサイトに記載がない項目は、未対応ではなく不明という意味です。',
       },
@@ -1361,8 +1411,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**カードフォージ。** 接続したモデルで動く対話型のエディターで、カード、ロアブック、そのほかのアプリ要素の作成と編集を手伝います。',
           '**メモリー。** 開発元は、ローリング要約、長いチャット向けのメモリーツリー、古いメッセージを任意でベクトル検索する機能、ピン留めしたメモリーを挙げています。',
           '**グループ、音声、画像。** グループチャット、同梱のオフライン音声合成（Piper、Kokoro、Pocket TTS）、Whisperによるオフラインの音声入力、そしてAutomatic1111、Forge、SwarmUI、ComfyUIなどのツールを使った画像生成に対応します。',
-          '**利用範囲。** Discordボットと、お使いのコンピューターからスマートフォンやタブレットのブラウザへアプリを配信するリモートアクセス（Remote Access）。開発元によると、AndroidアプリはGoogle Playでクローズドテスト中です。',
-          '**言語。** 開発元によると、アプリのインターフェース言語は英語、簡体字中国語、日本語、スペイン語、ドイツ語、フランス語、ロシア語の7つです。ホームページのFAQは5つとしていましたが、開発元はそれが誤りで、すでに修正したと述べています。',
+          '**利用範囲。** Discordボットと、お使いのコンピューターからスマートフォンやタブレットのブラウザへアプリを配信するリモートアクセス（Remote Access）。開発元のSillyTavern比較ページによると、Androidアプリはテスト中で、まだ公開されていません。',
+          '**最近の追加機能。** 変更履歴には、友人が自分のRin Chatから参加できるマルチプレイヤーチャット、デバイス間の同期、任意のRin Chatアカウント、拡張機能、SillyTavernのユーザーフォルダーを移行するツール、そしてお使いのグラフィックスカードに合ったモデルとKoboldCppをダウンロードできる初回セットアップガイドが挙げられています。',
+          '**言語。** 開発元によると、アプリのインターフェース言語は英語、簡体字中国語、日本語、スペイン語、ドイツ語、フランス語、ロシア語の7つです。ホームページのFAQは5つとしていましたが、開発元はそれが誤りで、すでに修正したと述べています。日本語を含むこれらの言語は設定で切り替えられると、ホームページのFAQに書かれています。韓国語は含まれません。キャラクターが書く言語は、カードとモデルによって決まります。',
         ],
       },
       backendsHardware: {
@@ -1370,6 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'バックエンドとハードウェア',
         content: [
           '**Rin Chatにはモデルが付属せず、バックエンドが必要です。** ローカルの選択肢はLM Studio、Ollama、KoboldCppで、それぞれの既定のローカルポートに接続します。OpenAI互換のエンドポイントなら、APIキーで利用できます。Z.AI、OpenRouter、NanoGPT、OpenAI、DeepSeek、xAI Grok用のプリセットがあります。',
+          '変更履歴によると、WindowsとLinuxではアプリがお使いのグラフィックスカード向けのローカルモデルを選び、KoboldCppとそのモデルをダウンロードして起動・接続でき、PCの性能が足りない場合はクラウドサービスを案内します（2026年12月19日付のバージョン1.1.7）。PromptQuorumはこれを試していません。',
           'サイトにはアプリ自体に必要なRAMやGPUの最小要件が書かれていないため、必要なハードウェアは動かすモデル次第です。PromptQuorumは性能を測定していません。',
         ],
       },
@@ -1379,7 +1431,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**開発元によると、カードとチャットはAES-256-GCMで暗号化されてお使いのコンピューターに保存され、パスワードまたはOSのキーチェーンで保護され、24語のリカバリーフレーズが付きます。** ポリシーによると、リクエストはお使いのデバイスから選んだプロバイダーへ直接送られ、開発元のサーバーを経由しません。',
           '開発元は、ソースコードがなくても暗号化を確認できる方法を説明しています。保管庫（ボールト）はフォルダーで、標準ではドキュメント内のrin-chatフォルダーの下に、ユーザー名のサブフォルダーとして作られます。インデックスのaicc.dbはSQLCipherで暗号化されているため、どのSQLiteツールでも「file is not a database」と表示されます。カード、チャット、画像、設定はそれぞれ個別のAES-256-GCM形式の.blobファイルで、ランダムなバイト列にしか見えず、PNGやJSON、平文は含まれません。開発元によると、OSのキーチェーンに保管された鍵でボールトを解除するまで、何も読めません。PromptQuorumはこの確認を実施していません。',
-          '利用規約には、アプリはインストール時と起動時に利用統計（ランダムなインストールID、バージョン、オペレーティングシステム、アーキテクチャ、パッケージ形式、言語）を送信し、これは「オフにできない」と書かれています。ポリシーによると、プロンプトやキャラクターが含まれることはありません。使用したプロバイダーなどのさらなる統計は任意です。ウェブサイトではGoogle Analyticsを使っており、EU、英国、スイスでは同意を得ています。ポリシーには、任意のRin Chatのサブスクリプションにも触れられています。開発元によると、これはまだ公に発表されていません。ホスト型モデルを使う任意のサービスで、自分のAPIキーは不要です。テスト中のため、公開は約1か月先の見込みです。開発元は、Rin Chatのどの部分も有料化せず、必須にもならないと述べています。すべての機能は自分のAPIキーまたはローカルモデルで使えるためです。PromptQuorumは価格を見つけられませんでした。',
+          '利用規約には、アプリはインストール時と起動時に利用統計（ランダムなインストールID、バージョン、オペレーティングシステム、アーキテクチャ、パッケージ形式、言語）を送信し、これは「オフにできない」と書かれています。ポリシーによると、プロンプトやキャラクターが含まれることはありません。使用したプロバイダーなどのさらなる統計は任意です。ウェブサイトではGoogle Analyticsを使っており、EU、英国、スイスでは同意を得ています。変更履歴には、Rin Chatのサブスクリプションも記載されています。プランを持つサインイン済みアカウントには、アプリ内に「プラン」の行と、ホスト型モデルを使うRin Chatプロバイダーが表示されます。ホームページ（2026年12月23日に読み取った内容）は、すべての機能が解放済みで、サブスクリプションもメッセージ上限もないと今も述べており、PromptQuorumは料金ページを見つけられませんでした。開発元は2026年11月22日に、このサービスはRin Chatのどの部分も有料化せず、必須にもならないと述べています。すべての機能は自分のAPIキーまたはローカルモデルで使えるためです。',
+          'プライバシーポリシー（2026年12月13日施行）には、任意のRin Chatアカウント（メールアドレス、パスワードのハッシュ、表示名）と、ニューヨークのリレーサーバー経由のマルチプレイヤーおよびデバイス間同期が追加されています。ポリシーによると、リレーは暗号化された内容を読めず、暗号化された同期内容は3日後にリレーから削除されます。ウェブサイト、インストーラー、アカウントにはオランダのConsul Hostingを挙げ、プロンプトは引き続きお使いのデバイスからプロバイダーへ直接送られるとしています。PromptQuorumはこれらを確認できていません。',
           'ライセンス上、Rin Chatはプロプライエタリで、個人の非商用利用なら無料であり、利用者は18歳以上である必要があります。アプリはクローズドソースで、PromptQuorumはそのストレージもネットワーク通信も調べていないため、これらはいずれも未確認です。',
         ],
       },
@@ -1421,8 +1474,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '活発な開発',
-            '実際の使い勝手': 'バージョン1.0.4は2026年11月20日付です。',
-            '制限・注意点': 'まだオープンベータと表示されているため、粗い部分があると考えてください。',
+            '実際の使い勝手': 'バージョン1.1.9は2026年12月23日付です。',
+            '制限・注意点': 'リリースが頻繁で、機能は早く変わります。',
           },
         ],
       },
@@ -1477,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '開発元より',
         content: [
-          'Rin Chatの開発元は2026年11月22日にこのレビューを読み、公平で丁寧だと評価したうえで、ここに反映した訂正を送ってくれました。内容は、まだ公に発表されていない任意のサブスクリプション（言及してかまわないとのことです）、リモートアクセスによるスマホ・タブレットでの利用とクローズドテスト中のAndroidアプリ、5つではなく7つのインターフェース言語、ソースコードなしで暗号化を確認する方法、メモリー機能、追加のインポート形式です。以下は開発元自身の言葉であり、PromptQuorumの独立した評価ではありません。',
+          'Rin Chatの開発元は2026年11月22日にこのレビューを読み、公平で丁寧だと評価したうえで、ここに反映した訂正を送ってくれました。内容は、当時まだ公に発表されていなかった任意のサブスクリプション（言及してかまわないとのことでした）、リモートアクセスによるスマホ・タブレットでの利用と、当時クローズドテスト中だったAndroidアプリ、5つではなく7つのインターフェース言語、ソースコードなしで暗号化を確認する方法、メモリー機能、追加のインポート形式です。以下は開発元自身の言葉であり、PromptQuorumの独立した評価ではありません。',
           '「私はSillyTavernのDiscordとRedditのモデレーターとして活動を始め、SillyTavern用の最初のシンプルなインストーラー（[sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)）を作りました。その後、SillyTavernの開発者やDeffColonyと協力して、コマンドラインのインストーラー兼アップデーターであるSillyTavern Launcherを手がけ、自分のプロジェクトへ進みました。」',
           '「私は、AIキャラクターカードを共有・評価するサイト[aicharactercards.com](https://aicharactercards.com/)を作り、カードを使いたいのにチャットアプリを動かせない人たちに何度も出会いました。それを解決するためにRin Chatを作りました。簡単にインストールでき、プライバシーとセキュリティを重視し、より優れたカード形式、本格的なメモリー、カードフォージ、アドベンチャーモードでロールプレイを前進させます。」',
           '「開発は私ひとりで、自己資金です。次はAndroid、macOS、そしてドキュメントスタイルやカードに組み込むチャットスタイルによる、より没入感のあるカードです。」',
@@ -1499,7 +1552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Rin Chatが向いていない人',
         items: [
           '**オープンソースのコードが必要な人。** アプリはプロプライエタリです。',
-          '**Macのユーザーと、今すぐネイティブのスマホアプリが必要な人。** macOS版はなく、開発元によるとAndroidアプリはクローズドテスト中です。スマホやタブレットのブラウザからはリモートアクセスで使えます。',
+          '**Macのユーザーと、今すぐネイティブのスマホアプリが必要な人。** macOS版はなく、開発元の比較ページによるとAndroidアプリはテスト中でまだ公開されていません。スマホやタブレットのブラウザからはリモートアクセスで使えます。',
           '**商用で使いたい人。** ライセンスは個人の非商用利用が対象です。',
           '**テレメトリーをまったく送りたくない人。** 利用規約には、基本の利用統計はオフにできないと書かれています。',
         ],
@@ -1514,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rin Chatは無料ですか？',
-            a: 'ホームページには、体験版もアカウントもなくすべての機能が使えると書かれています。開発元によると、まだ発表されていないホスト型モデルの任意サブスクリプションは、必須にならず、Rin Chatのどの部分も有料化しません。価格は見つかりませんでした。',
+            a: 'ホームページ（2026年12月23日に読み取った内容）には、体験版、アカウント、サブスクリプションなしですべての機能が使えると書かれています。変更履歴にはプランを持つアカウント向けのRin Chatサブスクリプションも記載されていますが、料金ページは見つかりませんでした。開発元は2026年11月22日に、そのようなサービスは必須にならず、Rin Chatのどの部分も有料化しないと述べています。',
           },
           {
             q: 'SillyTavernのカードは使えますか？',
@@ -1522,7 +1575,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MacやAndroidのバージョンはありますか？',
-            a: 'ネイティブアプリとしてはまだありません。開発元によると、macOSは開発中で時期は未定です。AndroidアプリはGoogle Playでクローズドテスト中で、2026年11月22日から約2週間以内に公開される予定です。スマートフォンやタブレットでは、お使いのコンピューターからブラウザへアプリを配信するリモートアクセスで、すでにRin Chatを使えます。',
+            a: 'ネイティブアプリとしてはまだありません。開発元によると、macOSは開発中で時期は未定です。Androidアプリについて、開発元は2026年11月22日に約2週間以内に公開される予定だと述べていましたが、ダウンロードページ（2026年12月23日に読み取った内容）にAndroid版はなく、開発元のSillyTavern比較ページはアプリがテスト中でまだ公開されていないとしています。スマートフォンやタブレットでは、お使いのコンピューターからブラウザへアプリを配信するリモートアクセスで、すでにRin Chatを使えます。',
+          },
+          {
+            q: 'Rin Chatは安全にダウンロードできますか？',
+            a: 'PromptQuorumはインストーラーをスキャンもテストもしていないため、安全かどうかは判断できません。開発元のダウンロードページによると、Windowsインストーラーにはまだコード署名がなく、Windows SmartScreenが発行元不明の警告を出します。また、マルチプレイヤーが加わったバージョン1.1.1以降、一部のウイルス対策ソフトが警告を出したとしています。開発元は、Windowsインストーラーのバージョン1.1.2がVirusTotalの65のエンジンすべてで問題なしだったと述べ、そのファイルのSHA-256ハッシュを公開しているので、ダウンロードしたファイルと照合できます。アプリはクローズドソースのため、コードを確認することはできません。',
+          },
+          {
+            q: 'Rin ChatとSillyTavernはどう違いますか？',
+            a: 'Rin Chatはインストーラー付きのクローズドソースのデスクトップアプリで、SillyTavernのカードを開けます。開発元によると、SillyTavernのユーザーフォルダー（キャラクター、チャット、グループチャット、ロアブック、ペルソナ、プリセット）を移行することもでき、APIキーはコピーされません。SillyTavernはセルフホスト型のオープンソースのフロントエンドで、カスタマイズの自由度が高い点が違いです。開発元自身の比較ページは、Rin Chatの制限として、macOS版がないこと、スマホ向けアプリがまだないこと、拡張機能のカタログが小さいこと、生のテキスト補完ではなくチャット補完APIを前提とした設計であることを挙げています。PromptQuorumは移行機能を試しておらず、これらの記述も確認できていません。',
           },
           {
             q: 'Rin Chatは誰が作っていますか？',
@@ -1534,8 +1595,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content: [
-          'Rin Chatは、SillyTavernとAI Character Cardsのファイルを開け、データを暗号化してコンピューターに保存し、ダイスとステータスも使える、キャラクターチャット向けのパッケージ版WindowsまたはLinuxアプリがほしい方に向いています。2026年11月20日にバージョン1.0.4が公開されました。開発元はこのレビューを読み、訂正を送ってくれました。反映済みです。',
-          '注意点は、クローズドソースであること、必須の利用統計、署名のないWindowsインストーラー、Mac版がないこと、開発元によるとまだクローズドテスト中のAndroidアプリ、オープンベータという表示、そしてPromptQuorumが確認できなかった主張です。大きなライブラリを移す前に、まず1枚のカードとローカルのバックエンドで試してください。',
+          'Rin Chatは、SillyTavernとAI Character Cardsのファイルを開け、データを暗号化してコンピューターに保存し、ダイスとステータスも使える、キャラクターチャット向けのパッケージ版WindowsまたはLinuxアプリがほしい方に向いています。最新バージョン1.1.9は2026年12月23日付です。開発元は2026年11月22日にこのレビューを読み、訂正を送ってくれました。訂正は反映済みです。',
+          '注意点は、クローズドソースであること、必須の利用統計、署名のないWindowsインストーラー、Mac版がないこと、まだ公開されていないAndroidアプリ、そしてPromptQuorumが確認できなかった主張です。大きなライブラリを移す前に、まず1枚のカードとローカルのバックエンドで試してください。',
         ],
       },
       sources: {
@@ -1544,9 +1605,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat公式サイト](https://rin.chat/) — 概要、機能、FAQ。',
           '[ダウンロードページ](https://rin.chat/download/) — 対応プラットフォームとインストーラー。',
-          '[変更履歴](https://rin.chat/changelog) — バージョン1.0.4とリリース日。',
+          '[変更履歴](https://rin.chat/changelog) — 2026年12月23日付のバージョン1.1.9とリリース日。',
           '[機能ページ](https://rin.chat/features/)と[クイックスタート](https://rin.chat/quickstart/) — カード形式、バックエンド、セットアップ。',
-          '[プライバシーポリシー](https://rin.chat/privacy/)、[利用規約](https://rin.chat/terms/)、[ライセンス](https://rin.chat/license/) — データの扱い、利用統計、準拠法、ライセンス。',
+          '[プライバシーポリシー](https://rin.chat/privacy/)、[利用規約](https://rin.chat/terms/)、[ライセンス](https://rin.chat/license/) — データの扱い、利用統計、準拠法、ライセンス。プライバシーポリシーと利用規約は2026年12月13日施行です。',
+          '[Rin ChatとSillyTavernの比較](https://rin.chat/sillytavern-alternative/) — 開発元自身による比較で、挙げられている制限も載っています。',
           '[お問い合わせページ](https://rin.chat/contact/) — 企業情報。',
         ],
       },
@@ -1556,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAIレビュー](/ja/power-local-llm/risuai-review) — Web、デスクトップ、モバイル向けのオープンソースのロールプレイ用フロントエンド。',
           '[Agnaiレビュー](/ja/power-local-llm/agnai-review) — マルチユーザー対応のロールプレイ用フロントエンド。',
-          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています.",
+          "[Backyard AIレビュー (サービス終了)](/ja/power-local-llm/backyard-ai-review-local-roleplay) — サービスは終了しました。レビューで経緯を説明しています。",
           '[SillyTavern vs Agnai vs RisuAI](/ja/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 主要な3つのロールプレイ用フロントエンドの比較。',
           '[Local LLM Software Directory全体](/ja/directory) — プラットフォームを横断してローカルAIツールを集めた、より広いディレクトリ。',
         ],
@@ -1567,8 +1629,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-zh.webp',
     title: 'Rin Chat评测：用于AI角色扮演和角色聊天的免费桌面应用',
@@ -1594,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**Rin Chat是一款适用于Windows和Linux的免费桌面应用，基于你连接的本地或云端模型运行AI角色扮演和角色聊天。** 它能读取SillyTavern和AI Character Cards的文件，增加带骰子和属性的游戏主持模式，据开发者称，角色卡和聊天记录加密保存在你的电脑上。它是闭源的，并标注为公开测试版；条款称使用统计“无法关闭”，PromptQuorum没有测试这款应用。',
+    leadAnswerBlock: '**Rin Chat是一款适用于Windows和Linux的免费桌面应用，基于你连接的本地或云端模型运行AI角色扮演和角色聊天。它能打开SillyTavern角色卡，但闭源，Windows安装程序没有代码签名，PromptQuorum没有测试这款应用。**',
     quickAnswerTop: {
       zh: {
         question: 'Rin Chat是本地AI角色扮演应用吗？',
@@ -1602,10 +1664,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '据开发者称，它可以打开V1、V2和V3角色卡（包括来自PNG图片和.charx包的角色卡）、世界书以及自家的.aicc包。',
           '据开发者称，角色卡和聊天记录以AES-256-GCM加密保存在你的电脑上；开发者还介绍了一种无需源代码即可检查的方法。',
-          '提供Windows 10或11以及64位Linux版本；macOS没有发布日期。手机和平板可通过其远程访问（Remote Access）使用该应用，开发者称Android应用正在Google Play上进行封闭测试。',
+          '提供Windows 10或11以及64位Linux版本；macOS没有发布日期。手机和平板可通过其远程访问（Remote Access）使用该应用，开发者的SillyTavern对比页面（2026年12月23日读取）称Android应用正在测试，尚未公开。',
+          '最新版本是1.1.9，开发者更新日志中的日期为2026年12月23日。',
           '应用是闭源的，因此其说法无法通过代码核实。',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1645,9 +1708,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '本地说法：应用及其数据保留在你的电脑上；聊天本身是否留在本地，取决于你选择的后端。',
           '开发者：据其联系页面，为美国犹他州的公司Rin Chat LLC。',
-          '维护状态：版本1.0.4的日期为2026年11月20日，表明仍在积极开发，但官网仍称其为公开测试版。',
-          '费用：采用专有许可，个人非商业使用免费。',
-          '不足：闭源、强制的使用统计、未签名的Windows安装程序、没有macOS版本、据开发者称仍在封闭测试中的Android应用，以及PromptQuorum没有实测。',
+          '维护状态：最新版本1.1.9在更新日志中的日期为2026年12月23日，该日志列出了2026年12月10日至23日之间的七次发布，表明开发活跃。',
+          '费用：采用专有许可，个人非商业使用免费；更新日志还描述了面向有套餐账号的Rin Chat订阅，PromptQuorum没有找到价格。',
+          '不足：闭源、强制的使用统计、未签名的Windows安装程序、没有macOS版本、据开发者对比页面所述仍在测试且尚未公开的Android应用，以及PromptQuorum没有实测。',
           '开发者审阅：开发者于2026年11月22日阅读了这篇评测，称其公允、细致，并提供了更正，已在下文采纳。',
         ],
       },
@@ -1673,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': '手机和平板',
-            '获取方式': '远程访问可在手机浏览器中使用；Android应用封闭测试中（开发者称）',
+            '获取方式': '远程访问可在手机浏览器使用；Android测试中',
           },
           {
             '平台': '官网',
@@ -1684,7 +1747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[Rin Chat隐私政策](https://rin.chat/privacy/)',
           },
         ],
-        note: '下载页面称该应用为公开测试版。没有找到公开的源代码仓库。开发者称，Android应用应在2026年11月22日后约两周内公开。',
+        note: '没有找到公开的源代码仓库。开发者在2026年11月22日称，Android应用应在约两周内公开；下载页面（2026年12月23日读取）没有列出Android版本，开发者的SillyTavern对比页面则称该应用仍在测试。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1699,6 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '群聊', 'Rin Chat': '据开发者称支持' },
           { '属性': '存储', 'Rin Chat': 'AES-256-GCM加密，保存在你的电脑上' },
           { '属性': '开发者', 'Rin Chat': 'Rin Chat LLC（美国）' },
+          { '属性': '最新版本', 'Rin Chat': '1.1.9，日期为2026年12月23日' },
         ],
         note: '开发者网站上没有说明的项目表示未知，而不是不支持。',
       },
@@ -1749,8 +1813,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**角色卡工坊。** 一个基于你所连接模型运行的对话式编辑器，帮助你创建和编辑角色卡、世界书及其他应用元素。',
           '**记忆。** 开发者列出了滚动摘要、用于长聊天的记忆树、可选的旧消息向量召回，以及置顶记忆。',
           '**群聊、语音和图像。** 支持群聊、内置的离线文字转语音（Piper、Kokoro、Pocket TTS）、使用Whisper的离线听写，以及通过Automatic1111、Forge、SwarmUI和ComfyUI等工具生成图像。',
-          '**覆盖范围。** 提供Discord机器人，以及远程访问（Remote Access），可从你的电脑向手机或平板的浏览器提供该应用。开发者称Android应用正在Google Play上进行封闭测试。',
-          '**语言。** 开发者称，应用提供七种界面语言：英语、简体中文、日语、西班牙语、德语、法语和俄语。官网首页FAQ曾写五种；开发者称那是他们的错误，已经修正。',
+          '**覆盖范围。** 提供Discord机器人，以及远程访问（Remote Access），可从你的电脑向手机或平板的浏览器提供该应用。开发者的SillyTavern对比页面称Android应用正在测试，尚未公开。',
+          '**近期新增。** 更新日志列出了朋友可从自己的Rin Chat加入的多人聊天、设备之间的同步、可选的Rin Chat账号、扩展、迁移SillyTavern用户文件夹的工具，以及首次运行向导，后者可下载KoboldCpp和适合你显卡的模型。',
+          '**语言。** 开发者称，应用提供七种界面语言：英语、简体中文、日语、西班牙语、德语、法语和俄语。官网首页FAQ曾写五种；开发者称那是他们的错误，已经修正。韩语不在其中；首页FAQ称，角色使用的写作语言取决于你的角色卡和模型。',
         ],
       },
       backendsHardware: {
@@ -1758,6 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '后端与硬件',
         content: [
           '**Rin Chat不附带模型，需要后端。** 本地选项是使用默认本地端口的LM Studio、Ollama和KoboldCpp，任何兼容OpenAI的端点配合API密钥也可使用。内置了Z.AI、OpenRouter、NanoGPT、OpenAI、DeepSeek和xAI Grok的预设。',
+          '更新日志称，在Windows和Linux上，应用可为你的显卡挑选本地模型，下载KoboldCpp和该模型，启动并连接；如果电脑性能不足以运行好模型，则建议改用云服务（版本1.1.7，日期为2026年12月19日）。PromptQuorum没有试用。',
           '官网没有说明应用本身所需的最低内存或GPU，因此所需硬件取决于你运行的模型。PromptQuorum没有测量性能。',
         ],
       },
@@ -1767,7 +1833,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**开发者称，角色卡和聊天记录以AES-256-GCM加密保存在你的电脑上，由你的密码或操作系统钥匙串保护，并附带24个单词的恢复短语。** 据隐私政策，请求直接从你的设备发送到你选择的服务商，不经过开发者的服务器。',
           '开发者介绍了一种无需源代码即可检查加密的方法。保险库是一个文件夹，默认位于“文档”中的rin-chat文件夹下，以你的用户名命名的子文件夹里。其索引文件aicc.db使用SQLCipher加密，因此任何SQLite工具都会提示“file is not a database”；每张角色卡、每段聊天、每张图片和每项设置都是各自独立的AES-256-GCM格式.blob文件，看起来是随机字节，内部没有PNG、JSON或明文。开发者称，只有用保存在操作系统钥匙串中的密钥解锁保险库后，才能读取其中内容。PromptQuorum没有进行这项检查。',
-          '条款称，应用在安装和启动时会发送使用统计（随机的安装ID、版本、操作系统、架构、安装包格式和语言），并且这“无法关闭”；政策称其中绝不包含提示词或角色。其他统计（例如使用过的服务商）是可选的。网站使用Google Analytics，在欧盟、英国和瑞士需经同意。政策还提到一项可选的Rin Chat订阅。开发者称它尚未公开发布：这是一项使用托管模型的可选服务，因此无需自己的API密钥，由于仍在测试，预计还需约一个月。开发者称，它绝不会对Rin Chat的任何部分设置付费墙，也绝不会成为必需，因为所有功能都可使用你自己的API密钥或本地模型。PromptQuorum没有找到价格。',
+          '条款称，应用在安装和启动时会发送使用统计（随机的安装ID、版本、操作系统、架构、安装包格式和语言），并且这“无法关闭”；政策称其中绝不包含提示词或角色。其他统计（例如使用过的服务商）是可选的。网站使用Google Analytics，在欧盟、英国和瑞士需经同意。更新日志还描述了一项Rin Chat订阅：已登录且有套餐的账号会在应用中看到“套餐”一行和使用托管模型的Rin Chat提供商。首页（2026年12月23日读取）仍称所有功能均已解锁，没有订阅也没有消息数量限制，PromptQuorum没有找到价格页面。开发者在2026年11月22日称，该服务绝不会对Rin Chat的任何部分设置付费墙，也绝不会成为必需，因为所有功能都可使用你自己的API密钥或本地模型。',
+          '隐私政策（2026年12月13日生效）新增了可选的Rin Chat账号（电子邮箱、密码哈希和显示名称），以及经由纽约中继服务器的多人游戏和设备同步；政策称中继服务器无法读取加密内容，加密的同步内容在中继上三天后删除。政策提到网站、安装程序和账号由荷兰的Consul Hosting托管，并称提示词仍从你的设备直接发送给服务商。PromptQuorum无法确认其中任何一项。',
           '许可使Rin Chat成为专有软件，个人非商业使用免费，用户必须年满18岁。应用是闭源的，PromptQuorum没有检查其存储或网络流量，因此以上说法均未经核实。',
         ],
       },
@@ -1809,8 +1876,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '积极开发',
-            '实际使用中的意义': '版本1.0.4的日期为2026年11月20日。',
-            '局限 / 注意事项': '仍标注为公开测试版，可能有不完善之处。',
+            '实际使用中的意义': '版本1.1.9的日期为2026年12月23日。',
+            '局限 / 注意事项': '发布频繁，功能变化较快。',
           },
         ],
       },
@@ -1865,7 +1932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '开发者的话',
         content: [
-          'Rin Chat的开发者于2026年11月22日阅读了这篇评测，称其公允、细致，并提供了现已在此采纳的更正：尚未公开发布的可选订阅（开发者同意在此提及）；通过远程访问在手机和平板上使用，以及处于封闭测试中的Android应用；七种界面语言而不是五种；一种无需源代码即可检查加密的方法；记忆功能；以及额外的导入格式。以下内容是开发者本人的话，不是PromptQuorum的独立评估。',
+          'Rin Chat的开发者于2026年11月22日阅读了这篇评测，称其公允、细致，并提供了现已在此采纳的更正：当时尚未公开发布的可选订阅（开发者同意在此提及）；通过远程访问在手机和平板上使用，以及当时处于封闭测试中的Android应用；七种界面语言而不是五种；一种无需源代码即可检查加密的方法；记忆功能；以及额外的导入格式。以下内容是开发者本人的话，不是PromptQuorum的独立评估。',
           '“我最初是SillyTavern的Discord和Reddit的版主，并为SillyTavern制作了第一个简单的安装程序（[sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)），后来与SillyTavern开发者和DeffColony合作开发了SillyTavern Launcher（一个命令行安装与更新工具），然后转向自己的项目。”',
           '“我做了[aicharactercards.com](https://aicharactercards.com/)，一个用于分享和评分AI角色卡的网站，发现很多人想用这些角色卡，却没法把聊天应用跑起来。所以我做了Rin Chat来解决这个问题：易于安装，注重隐私与安全，并以更好的角色卡格式、真正的记忆、角色卡锻造（Card Forge）和冒险模式推动角色扮演向前发展。”',
           '“只有我一个人，自筹资金。接下来是：Android、macOS，以及通过文档样式和随卡携带的聊天样式实现更沉浸的角色卡。”',
@@ -1887,7 +1954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不适合使用Rin Chat的人',
         items: [
           '**需要开源代码的人。** 该应用是专有的。',
-          '**Mac用户，以及现在就需要原生手机应用的人。** 目前没有macOS版本，据开发者称Android应用仍在封闭测试；远程访问可在手机或平板的浏览器中使用。',
+          '**Mac用户，以及现在就需要原生手机应用的人。** 目前没有macOS版本，据开发者的对比页面，Android应用仍在测试且尚未公开；远程访问可在手机或平板的浏览器中使用。',
           '**商业用户。** 许可仅涵盖个人非商业使用。',
           '**需要零遥测的人。** 条款称基本的使用统计无法关闭。',
         ],
@@ -1902,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rin Chat是免费的吗？',
-            a: '首页称所有功能均已解锁，无需试用或账号。开发者称，尚未公布的可选托管模型订阅绝不会成为必需，也绝不会对Rin Chat的任何部分设置付费墙；未找到价格。',
+            a: '首页（2026年12月23日读取）称所有功能均已解锁，无需试用、账号或订阅。更新日志还描述了面向有套餐账号的Rin Chat订阅，但未找到价格页面。开发者在2026年11月22日称，这类服务绝不会成为必需，也绝不会对Rin Chat的任何部分设置付费墙。',
           },
           {
             q: '我可以使用SillyTavern的角色卡吗？',
@@ -1910,7 +1977,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '有Mac或Android版本吗？',
-            a: '还没有原生应用。开发者称，macOS正在开发，无日期；Android应用正在Google Play上进行封闭测试，应在2026年11月22日后约两周内公开。手机和平板现在就可以通过远程访问使用Rin Chat，它从你的电脑向手机浏览器提供该应用。',
+            a: '还没有原生应用。开发者称，macOS正在开发，无日期。开发者在2026年11月22日称Android应用将在约两周内公开；下载页面（2026年12月23日读取）没有列出Android版本，开发者的SillyTavern对比页面则称该应用仍在测试，尚未公开。手机和平板现在就可以通过远程访问使用Rin Chat，它从你的电脑向手机浏览器提供该应用。',
+          },
+          {
+            q: '下载Rin Chat安全吗？',
+            a: 'PromptQuorum没有扫描也没有测试过该安装程序，因此无法下结论。据开发者的下载页面，Windows安装程序尚未进行代码签名，所以Windows SmartScreen会提示发布者未知；自1.1.1版加入多人游戏以来，也有少数杀毒软件发出过警告。开发者称其Windows安装程序1.1.2版通过了VirusTotal全部65个引擎的检测且无报告，并公布了该文件的SHA-256指纹，你可以用它核对自己下载的文件。该应用闭源，因此无法查看其代码。',
+          },
+          {
+            q: 'Rin Chat与SillyTavern相比如何？',
+            a: 'Rin Chat是已经打包好的闭源桌面应用，可以打开SillyTavern的角色卡；据开发者称，它还能迁移SillyTavern用户文件夹（角色、聊天、群聊、世界书、用户设定和预设，API密钥不会被复制）。SillyTavern是自托管的开源前端，自定义程度更深。开发者自己的对比页面列出了Rin Chat的局限：没有macOS版本、还没有手机端应用、扩展目录较小，以及围绕聊天补全API而不是原始文本补全设计。PromptQuorum没有测试迁移功能，也无法确认这些说法。',
           },
           {
             q: 'Rin Chat是谁开发的？',
@@ -1922,8 +1997,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content: [
-          '如果你想要一款打包好的Windows或Linux角色聊天应用，能打开SillyTavern和AI Character Cards的文件，把数据加密保存在你的电脑上，并提供骰子和属性，那么Rin Chat是不错的选择。它于2026年11月20日发布了1.0.4版本。开发者阅读了这篇评测并提供了更正，均已采纳。',
-          '需要注意的是：闭源、强制的使用统计、未签名的Windows安装程序、没有Mac版本、Android应用仍在封闭测试、公开测试版的标注，以及PromptQuorum无法核实的说法。在迁移大型资料库之前，请先用一张角色卡和一个本地后端试用。',
+          '如果你想要一款打包好的Windows或Linux角色聊天应用，能打开SillyTavern和AI Character Cards的文件，把数据加密保存在你的电脑上，并提供骰子和属性，那么Rin Chat是不错的选择。最新版本1.1.9的日期为2026年12月23日。开发者于2026年11月22日阅读了这篇评测并提供了更正，均已采纳。',
+          '需要注意的是：闭源、强制的使用统计、未签名的Windows安装程序、没有Mac版本、尚未公开的Android应用，以及PromptQuorum无法核实的说法。在迁移大型资料库之前，请先用一张角色卡和一个本地后端试用。',
         ],
       },
       sources: {
@@ -1932,9 +2007,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat官网](https://rin.chat/) — 概览、功能和常见问题。',
           '[下载页面](https://rin.chat/download/) — 平台和安装程序。',
-          '[更新日志](https://rin.chat/changelog) — 版本1.0.4和发布日期。',
+          '[更新日志](https://rin.chat/changelog) — 日期为2026年12月23日的版本1.1.9和发布日期。',
           '[功能页面](https://rin.chat/features/)和[快速入门](https://rin.chat/quickstart/) — 角色卡格式、后端和设置。',
-          '[隐私政策](https://rin.chat/privacy/)、[条款](https://rin.chat/terms/)和[许可](https://rin.chat/license/) — 数据处理、使用统计、适用法律和许可。',
+          '[隐私政策](https://rin.chat/privacy/)、[条款](https://rin.chat/terms/)和[许可](https://rin.chat/license/) — 数据处理、使用统计、适用法律和许可；隐私政策和条款自2026年12月13日起生效。',
+          '[Rin Chat与SillyTavern对比](https://rin.chat/sillytavern-alternative/) — 开发者自己的对比，包括其中列出的局限。',
           '[联系页面](https://rin.chat/contact/) — 公司信息。',
         ],
       },
@@ -1944,7 +2020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[RisuAI评测](/zh/power-local-llm/risuai-review) — 适用于网页、桌面和移动端的开源角色扮演前端。',
           '[Agnai评测](/zh/power-local-llm/agnai-review) — 一款多用户角色扮演前端。',
-          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过.",
+          "[Backyard AI评测 (已停服)](/zh/power-local-llm/backyard-ai-review-local-roleplay) — 服务已终止；评测说明了事情经过。",
           '[SillyTavern vs Agnai vs RisuAI](/zh/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay) — 三大主要角色扮演前端的对比。',
           '[完整的Local LLM Software Directory](/zh/directory) — 涵盖多个平台的本地AI工具的更广泛目录。',
         ],
@@ -1955,8 +2031,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-es.webp',
     title: 'Reseña de Rin Chat: app de escritorio gratis para rol con IA y chat con personajes',
@@ -1982,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**Rin Chat es una app de escritorio gratis para Windows y Linux que ejecuta rol con IA y chat con personajes sobre un modelo que tú conectas, local o en la nube.** Lee archivos de SillyTavern y AI Character Cards, añade un modo de director de juego con dados y estadísticas y, según el fabricante, guarda las tarjetas y los chats cifrados en tu ordenador. Es de código cerrado y se presenta como una beta abierta, las condiciones dicen que las estadísticas de uso "no se pueden desactivar" y PromptQuorum no la probó.',
+    leadAnswerBlock: '**Rin Chat es una app de escritorio gratis para Windows y Linux que ejecuta rol con IA y chat con personajes sobre un modelo que tú conectas; abre tarjetas de SillyTavern, es de código cerrado, su instalador de Windows no está firmado y PromptQuorum no la probó.**',
     quickAnswerTop: {
       es: {
         question: '¿Es Rin Chat una app de rol con IA local?',
@@ -1990,10 +2066,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Abre tarjetas de personaje V1, V2 y V3 (también desde imágenes PNG y paquetes .charx), lorebooks y sus propios paquetes .aicc, según el fabricante.',
           'Las tarjetas y los chats se guardan con cifrado AES-256-GCM en tu ordenador, según el fabricante, que además describe una comprobación que no requiere el código fuente.',
-          'Existen versiones para Windows 10 u 11 y Linux de 64 bits; macOS no tiene fecha de lanzamiento. Los móviles y las tabletas pueden usar la app mediante su acceso remoto (Remote Access), y el fabricante dice que una app de Android está en pruebas cerradas en Google Play.',
+          'Existen versiones para Windows 10 u 11 y Linux de 64 bits; macOS no tiene fecha de lanzamiento. Los móviles y las tabletas pueden usar la app mediante su acceso remoto (Remote Access), y la página de comparación del fabricante con SillyTavern (leída el 23 de diciembre de 2026) dice que una app de Android está en pruebas y aún no es pública.',
+          'La última versión es la 1.1.9, fechada el 23 de diciembre de 2026 en el registro de cambios del fabricante.',
           'La app es de código cerrado, así que sus afirmaciones no se pueden comprobar en el código.',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2033,9 +2110,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Afirmación de uso local: la app y sus datos se quedan en tu ordenador; que el chat en sí sea local depende del backend que elijas.',
           'Fabricante: Rin Chat LLC, una empresa de Utah, Estados Unidos, según su página de contacto.',
-          'Mantenimiento: la versión 1.0.4 está fechada el 20 de noviembre de 2026, lo que indica desarrollo activo, pero el sitio sigue llamándola beta abierta.',
-          'Coste: gratis para uso personal y no comercial bajo una licencia propietaria.',
-          'Carencias: código cerrado, estadísticas de uso obligatorias, un instalador de Windows sin firmar, ninguna versión para macOS, una app de Android que según el fabricante sigue en pruebas cerradas y ninguna prueba práctica de PromptQuorum.',
+          'Mantenimiento: la última versión, la 1.1.9, está fechada el 23 de diciembre de 2026 en el registro de cambios, que recoge siete lanzamientos entre el 10 y el 23 de diciembre de 2026, así que el desarrollo es activo.',
+          'Coste: gratis para uso personal y no comercial bajo una licencia propietaria; el registro de cambios también describe una suscripción de Rin Chat para cuentas con un plan, y PromptQuorum no encontró ningún precio.',
+          'Carencias: código cerrado, estadísticas de uso obligatorias, un instalador de Windows sin firmar, ninguna versión para macOS, una app de Android que según la página de comparación del fabricante está en pruebas y aún no es pública, y ninguna prueba práctica de PromptQuorum.',
           'Revisión del fabricante: leyó esta reseña el 22 de noviembre de 2026, la calificó de justa y cuidadosa y envió correcciones, que se aplican más abajo.',
         ],
       },
@@ -2061,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Móvil y tableta',
-            'Dónde conseguirla': 'El acceso remoto sirve la app al navegador del móvil; Android en pruebas cerradas, según el fabricante',
+            'Dónde conseguirla': 'Acceso remoto en el móvil; Android en pruebas',
           },
           {
             Plataforma: 'Sitio web',
@@ -2072,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirla': '[Política de privacidad](https://rin.chat/privacy/)',
           },
         ],
-        note: 'La página de descarga dice que la app es una beta abierta. No se encontró ningún repositorio público de código fuente. El fabricante dice que la app de Android debería ser pública unas dos semanas después del 22 de noviembre de 2026.',
+        note: 'No se encontró ningún repositorio público de código fuente. El 22 de noviembre de 2026 el fabricante dijo que la app de Android debería ser pública en unas dos semanas; la página de descarga (leída el 23 de diciembre de 2026) no lista ninguna versión para Android, y la página de comparación del fabricante con SillyTavern dice que la app sigue en pruebas.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2087,6 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Chats de grupo', 'Rin Chat': 'Sí, según el fabricante' },
           { Atributo: 'Almacenamiento', 'Rin Chat': 'Cifrado AES-256-GCM, en tu ordenador' },
           { Atributo: 'Fabricante', 'Rin Chat': 'Rin Chat LLC (Estados Unidos)' },
+          { Atributo: 'Última versión', 'Rin Chat': '1.1.9, fechada el 23 de diciembre de 2026' },
         ],
         note: 'Que falte una afirmación en el sitio del fabricante significa desconocido, no no compatible.',
       },
@@ -2137,8 +2215,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Creador de tarjetas.** Un editor conversacional, ejecutado con el modelo que conectas, que te ayuda a crear y editar tarjetas, lorebooks y otros elementos de la app.',
           '**Memoria.** El fabricante menciona resúmenes progresivos, un árbol de memoria para chats largos, recuperación vectorial opcional de mensajes antiguos y recuerdos fijados.',
           '**Grupos, voz e imágenes.** Chats de grupo, texto a voz sin conexión incluido (Piper, Kokoro, Pocket TTS), dictado sin conexión con Whisper y generación de imágenes mediante herramientas como Automatic1111, Forge, SwarmUI y ComfyUI.',
-          '**Alcance.** Un bot de Discord y el acceso remoto (Remote Access), que sirve la app desde tu ordenador al navegador de un móvil o una tableta. El fabricante dice que una app de Android está en pruebas cerradas en Google Play.',
-          '**Idiomas.** El fabricante dice que la app viene en siete idiomas de interfaz: inglés, chino simplificado, japonés, español, alemán, francés y ruso. Las preguntas frecuentes de la página de inicio decían cinco; el fabricante dice que fue un error y ya está corregido.',
+          '**Alcance.** Un bot de Discord y el acceso remoto (Remote Access), que sirve la app desde tu ordenador al navegador de un móvil o una tableta. Según la página de comparación del fabricante con SillyTavern, una app de Android está en pruebas y aún no es pública.',
+          '**Novedades recientes.** El registro de cambios menciona partidas multijugador a las que se unen amigos desde su propio Rin Chat, sincronización entre tus dispositivos, una cuenta de Rin Chat opcional, extensiones, una herramienta que migra una carpeta de usuario de SillyTavern y una guía de primer inicio que puede descargar KoboldCpp y un modelo adecuado para tu tarjeta gráfica.',
+          '**Idiomas.** El fabricante dice que la app viene en siete idiomas de interfaz: inglés, chino simplificado, japonés, español, alemán, francés y ruso. Las preguntas frecuentes de la página de inicio decían cinco; el fabricante dice que fue un error y ya está corregido. El coreano no figura en esa lista; según las preguntas frecuentes de la página de inicio, el idioma en que escriben tus personajes depende de tus tarjetas y del modelo.',
         ],
       },
       backendsHardware: {
@@ -2146,6 +2225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Backends y hardware',
         content: [
           '**Rin Chat no incluye ningún modelo; necesita un backend.** Las opciones locales son LM Studio, Ollama y KoboldCpp en sus puertos locales por defecto, y cualquier endpoint compatible con OpenAI funciona con una clave de API. Hay preajustes para Z.AI, OpenRouter, NanoGPT, OpenAI, DeepSeek y xAI Grok.',
+          'Según el registro de cambios, en Windows y Linux la app puede elegir un modelo local para tu tarjeta gráfica, descargar KoboldCpp y ese modelo, iniciarlo y conectarlo, y remite a un servicio en la nube si el PC es demasiado débil para un buen modelo (versión 1.1.7, fechada el 19 de diciembre de 2026). PromptQuorum no lo probó.',
           'El sitio no indica un mínimo de RAM ni de GPU para la propia app, así que el hardware que necesitas depende del modelo que ejecutes. PromptQuorum no midió el rendimiento.',
         ],
       },
@@ -2155,7 +2235,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**El fabricante dice que las tarjetas y los chats se cifran con AES-256-GCM en tu ordenador, protegidos por tu contraseña o por el llavero del sistema operativo, con una frase de recuperación de 24 palabras.** Según la política de privacidad, las solicitudes van directamente desde tu dispositivo al proveedor que elijas y no pasan por los servidores del fabricante.',
           'El fabricante describe una forma de comprobar el cifrado sin el código fuente. La bóveda es una carpeta, por defecto la carpeta rin-chat dentro de Documentos, en una subcarpeta con tu nombre de usuario. Su archivo de índice, aicc.db, está cifrado con SQLCipher, así que cualquier herramienta de SQLite indica "file is not a database", y cada tarjeta, chat, imagen y ajuste es su propio archivo .blob AES-256-GCM que parece bytes aleatorios, sin PNG, JSON ni texto plano dentro. Según el fabricante, nada se puede leer hasta desbloquear la bóveda con una clave guardada en el llavero de tu sistema operativo. PromptQuorum no realizó esta comprobación.',
-          'Las condiciones dicen que la app envía estadísticas de uso al instalar y al iniciar (un identificador de instalación aleatorio, la versión, el sistema operativo, la arquitectura, el formato del paquete y el idioma) y que esto "no se puede desactivar"; la política dice que nunca incluye prompts ni personajes. Otras estadísticas, como los proveedores usados, son opcionales. El sitio web usa Google Analytics, con consentimiento en la UE, el Reino Unido y Suiza. La política también menciona una suscripción opcional de Rin Chat. El fabricante dice que aún no se ha anunciado públicamente: un servicio opcional con modelos alojados, para el que no necesitas tu propia clave de API, previsto dentro de aproximadamente un mes mientras se prueba. Según el fabricante, nunca pondrá ninguna parte de Rin Chat tras un muro de pago ni será obligatorio, porque todas las funciones van con tu propia clave de API o con un modelo local. PromptQuorum no encontró ningún precio.',
+          'Las condiciones dicen que la app envía estadísticas de uso al instalar y al iniciar (un identificador de instalación aleatorio, la versión, el sistema operativo, la arquitectura, el formato del paquete y el idioma) y que esto "no se puede desactivar"; la política dice que nunca incluye prompts ni personajes. Otras estadísticas, como los proveedores usados, son opcionales. El sitio web usa Google Analytics, con consentimiento en la UE, el Reino Unido y Suiza. El registro de cambios también describe una suscripción de Rin Chat: una fila Plan y un proveedor Rin Chat con modelos alojados aparecen en la app para una cuenta con sesión iniciada que tiene un plan. La página de inicio (leída el 23 de diciembre de 2026) sigue diciendo que todas las funciones están desbloqueadas, sin suscripción ni límite de mensajes, y PromptQuorum no encontró ninguna página de precios. El 22 de noviembre de 2026 el fabricante dijo que el servicio nunca pondría ninguna parte de Rin Chat tras un muro de pago ni sería obligatorio, porque todas las funciones van con tu propia clave de API o con un modelo local.',
+          'La política de privacidad (en vigor desde el 13 de diciembre de 2026) añade una cuenta de Rin Chat opcional (correo electrónico, hash de la contraseña y nombre visible) y el modo multijugador y la sincronización entre dispositivos mediante un servidor de retransmisión en Nueva York que, según la política, no puede leer el contenido cifrado; el contenido de sincronización cifrado se borra del servidor a los tres días. Nombra a Consul Hosting, en los Países Bajos, para el sitio web, los instaladores y las cuentas, y dice que los prompts siguen yendo directamente de tu dispositivo al proveedor. PromptQuorum no pudo confirmar nada de esto.',
           'La licencia hace que Rin Chat sea propietaria y gratis para uso personal y no comercial, y los usuarios deben tener al menos 18 años. La app es de código cerrado y PromptQuorum no inspeccionó su almacenamiento ni su tráfico de red, así que nada de esto está verificado.',
         ],
       },
@@ -2197,8 +2278,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Desarrollo activo',
-            'Qué implica en uso real': 'La versión 1.0.4 está fechada el 20 de noviembre de 2026.',
-            'Limitación / advertencia': 'Sigue como beta abierta, así que espera asperezas.',
+            'Qué implica en uso real': 'La versión 1.1.9 está fechada el 23 de diciembre de 2026.',
+            'Limitación / advertencia': 'Lanzamientos frecuentes: las funciones cambian rápido.',
           },
         ],
       },
@@ -2253,7 +2334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Del fabricante',
         content: [
-          'El fabricante de Rin Chat leyó esta reseña el 22 de noviembre de 2026, la calificó de justa y cuidadosa y envió las correcciones que ahora se aplican aquí: la suscripción opcional, aún sin anunciar públicamente (el fabricante está de acuerdo en que se mencione); el acceso desde móviles y tabletas mediante el acceso remoto y la app de Android en pruebas cerradas; siete idiomas de interfaz en lugar de cinco; una forma de comprobar el cifrado sin el código fuente; las funciones de memoria; y los formatos de importación adicionales. La nota siguiente son las palabras del propio fabricante, no una valoración independiente de PromptQuorum.',
+          'El fabricante de Rin Chat leyó esta reseña el 22 de noviembre de 2026, la calificó de justa y cuidadosa y envió las correcciones que ahora se aplican aquí: la suscripción opcional, entonces aún sin anunciar públicamente (el fabricante estaba de acuerdo en que se mencionara); el acceso desde móviles y tabletas mediante el acceso remoto y la app de Android, entonces en pruebas cerradas; siete idiomas de interfaz en lugar de cinco; una forma de comprobar el cifrado sin el código fuente; las funciones de memoria; y los formatos de importación adicionales. La nota siguiente son las palabras del propio fabricante, no una valoración independiente de PromptQuorum.',
           '«Empecé moderando el Discord y el Reddit de SillyTavern y creando el primer instalador sencillo de SillyTavern ([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)); después trabajé con los desarrolladores de SillyTavern y DeffColony en el SillyTavern Launcher, un instalador y actualizador de línea de comandos, antes de pasar a mis propios proyectos.»',
           '«Creé [aicharactercards.com](https://aicharactercards.com/), un sitio para compartir y valorar tarjetas de personajes de IA, y me encontraba con gente que quería usar esas tarjetas pero no conseguía poner en marcha una app de chat. Así que creé Rin Chat para arreglarlo: fácil de instalar, centrado en la privacidad y la seguridad, y para impulsar el rol con un mejor formato de tarjeta, memoria de verdad, la Forja de tarjetas y el Modo aventura.»',
           '«Soy solo yo, con financiación propia. Lo siguiente: Android, macOS y tarjetas más inmersivas mediante estilos de documento y estilos de chat que viajan en la propia tarjeta.»',
@@ -2275,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quién no debería usar Rin Chat',
         items: [
           '**Quien necesite código abierto.** La app es propietaria.',
-          '**Usuarios de Mac y quien necesite hoy una app móvil nativa.** No existe versión para macOS y la app de Android sigue en pruebas cerradas, según el fabricante; el acceso remoto funciona desde el navegador de un móvil o una tableta.',
+          '**Usuarios de Mac y quien necesite hoy una app móvil nativa.** No existe versión para macOS y, según la página de comparación del fabricante, la app de Android está en pruebas y aún no es pública; el acceso remoto funciona desde el navegador de un móvil o una tableta.',
           '**Usuarios comerciales.** La licencia cubre el uso personal y no comercial.',
           '**Quien necesite cero telemetría.** Las condiciones dicen que las estadísticas básicas de uso no se pueden desactivar.',
         ],
@@ -2290,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es gratis Rin Chat?',
-            a: 'La página de inicio dice que todas las funciones están desbloqueadas, sin prueba ni cuenta. El fabricante dice que una suscripción opcional con modelos alojados, aún sin anunciar, nunca será obligatoria ni pondrá ninguna parte de Rin Chat tras un muro de pago; no se encontró ningún precio.',
+            a: 'La página de inicio (leída el 23 de diciembre de 2026) dice que todas las funciones están desbloqueadas, sin prueba, cuenta ni suscripción. El registro de cambios también describe una suscripción de Rin Chat para cuentas con un plan, y no se encontró ninguna página de precios. El 22 de noviembre de 2026 el fabricante dijo que un servicio así nunca sería obligatorio ni pondría ninguna parte de Rin Chat tras un muro de pago.',
           },
           {
             q: '¿Puedo usar mis tarjetas de SillyTavern?',
@@ -2298,7 +2379,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hay una versión para Mac o Android?',
-            a: 'Todavía no como app nativa. El fabricante dice que macOS está en curso, sin fecha, y que una app de Android está en pruebas cerradas en Google Play y debería ser pública unas dos semanas después del 22 de noviembre de 2026. Los móviles y las tabletas ya pueden usar Rin Chat mediante el acceso remoto, que sirve la app desde tu ordenador al navegador del móvil.',
+            a: 'Todavía no como app nativa. El fabricante dice que macOS está en curso, sin fecha. El 22 de noviembre de 2026 dijo que la app de Android sería pública en unas dos semanas; la página de descarga (leída el 23 de diciembre de 2026) no lista ninguna versión para Android, y la página de comparación del fabricante con SillyTavern dice que la app está en pruebas y aún no es pública. Los móviles y las tabletas ya pueden usar Rin Chat mediante el acceso remoto, que sirve la app desde tu ordenador al navegador del móvil.',
+          },
+          {
+            q: '¿Es seguro descargar Rin Chat?',
+            a: 'PromptQuorum no analizó ni probó el instalador, así que no puede afirmarlo. Según la página de descarga del fabricante, el instalador de Windows aún no está firmado, por lo que Windows SmartScreen avisa de un editor desconocido, y algunos antivirus han dado avisos desde la versión 1.1.1, que introdujo el multijugador. El fabricante dice que su instalador de Windows 1.1.2 salió limpio en los 65 motores de VirusTotal y publica una huella SHA-256 de ese archivo, con la que puedes comparar tu descarga. La app es de código cerrado, así que su código no se puede inspeccionar.',
+          },
+          {
+            q: '¿Cómo se compara Rin Chat con SillyTavern?',
+            a: 'Rin Chat es una app de escritorio ya empaquetada y de código cerrado que abre tarjetas de SillyTavern y, según el fabricante, puede migrar una carpeta de usuario de SillyTavern (personajes, chats, chats grupales, lorebooks, personas y preajustes; las claves de API no se copian). SillyTavern es una interfaz autoalojada y de código abierto con una personalización más profunda. La propia página de comparación del fabricante enumera los límites de Rin Chat: sin versión para macOS, aún sin app en el teléfono, un catálogo de extensiones pequeño y un diseño centrado en las API de chat completion en lugar de la completación de texto en bruto. PromptQuorum no probó la migración ni pudo confirmar estas afirmaciones.',
           },
           {
             q: '¿Quién hace Rin Chat?',
@@ -2310,8 +2399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'Rin Chat es una buena opción si quieres una app empaquetada para Windows o Linux para chatear con personajes, que abre archivos de SillyTavern y AI Character Cards, guarda sus datos cifrados en tu ordenador y añade dados y estadísticas. Publicó la versión 1.0.4 el 20 de noviembre de 2026. El fabricante leyó esta reseña y envió correcciones, que están aplicadas.',
-          'Las advertencias son el código cerrado, las estadísticas de uso obligatorias, un instalador de Windows sin firmar, la ausencia de versión para Mac, una app de Android que sigue en pruebas cerradas, la etiqueta de beta abierta y afirmaciones que PromptQuorum no pudo comprobar. Pruébala con una tarjeta y un backend local antes de mover una biblioteca grande.',
+          'Rin Chat es una buena opción si quieres una app empaquetada para Windows o Linux para chatear con personajes, que abre archivos de SillyTavern y AI Character Cards, guarda sus datos cifrados en tu ordenador y añade dados y estadísticas. Su última versión, la 1.1.9, está fechada el 23 de diciembre de 2026. El fabricante leyó esta reseña el 22 de noviembre de 2026 y envió correcciones, que están aplicadas.',
+          'Las advertencias son el código cerrado, las estadísticas de uso obligatorias, un instalador de Windows sin firmar, la ausencia de versión para Mac, una app de Android que aún no es pública y afirmaciones que PromptQuorum no pudo comprobar. Pruébala con una tarjeta y un backend local antes de mover una biblioteca grande.',
         ],
       },
       sources: {
@@ -2320,9 +2409,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Sitio web de Rin Chat](https://rin.chat/) — resumen, funciones y preguntas frecuentes.',
           '[Página de descarga](https://rin.chat/download/) — plataformas e instaladores.',
-          '[Registro de cambios](https://rin.chat/changelog) — versión 1.0.4 y fechas de lanzamiento.',
+          '[Registro de cambios](https://rin.chat/changelog) — versión 1.1.9, fechada el 23 de diciembre de 2026, y fechas de lanzamiento.',
           '[Funciones](https://rin.chat/features/) y [inicio rápido](https://rin.chat/quickstart/) — formatos de tarjeta, backends y configuración.',
-          '[Política de privacidad](https://rin.chat/privacy/), [condiciones](https://rin.chat/terms/) y [licencia](https://rin.chat/license/) — tratamiento de datos, estadísticas, ley aplicable y licencia.',
+          '[Política de privacidad](https://rin.chat/privacy/), [condiciones](https://rin.chat/terms/) y [licencia](https://rin.chat/license/) — tratamiento de datos, estadísticas, ley aplicable y licencia; la política de privacidad y las condiciones están en vigor desde el 13 de diciembre de 2026.',
+          '[Rin Chat vs. SillyTavern](https://rin.chat/sillytavern-alternative/) — la comparación del propio fabricante, con los límites que enumera.',
           '[Página de contacto](https://rin.chat/contact/) — datos de la empresa.',
         ],
       },
@@ -2343,8 +2433,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-pt.webp',
     title: 'Análise do Rin Chat: app de desktop grátis para roleplay com IA e chat com personagens',
@@ -2370,7 +2460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**O Rin Chat é um app de desktop grátis para Windows e Linux que roda roleplay com IA e chat com personagens sobre um modelo que você conecta, local ou na nuvem.** Ele lê arquivos do SillyTavern e do AI Character Cards, adiciona um modo de mestre de jogo com dados e estatísticas e, segundo o fabricante, guarda os cartões e os chats criptografados no seu computador. É de código fechado e rotulado como beta aberto, os termos dizem que as estatísticas de uso "não podem ser desativadas" e o PromptQuorum não o testou.',
+    leadAnswerBlock: '**O Rin Chat é um app de desktop grátis para Windows e Linux que roda roleplay com IA e chat com personagens sobre um modelo que você conecta; abre cartões do SillyTavern, é de código fechado, tem instalador do Windows sem assinatura digital e o PromptQuorum não o testou.**',
     quickAnswerTop: {
       pt: {
         question: 'O Rin Chat é um app de roleplay com IA local?',
@@ -2378,10 +2468,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Abre cartões de personagem V1, V2 e V3 (também de imagens PNG e pacotes .charx), lorebooks e seus próprios pacotes .aicc, segundo o fabricante.',
           'Cartões e chats são guardados com criptografia AES-256-GCM no seu computador, segundo o fabricante, que também descreve uma verificação que dispensa o código-fonte.',
-          'Existem versões para Windows 10 ou 11 e Linux de 64 bits; o macOS não tem data de lançamento. Celulares e tablets podem usar o app pelo acesso remoto (Remote Access), e o fabricante diz que um app Android está em testes fechados no Google Play.',
+          'Existem versões para Windows 10 ou 11 e Linux de 64 bits; o macOS não tem data de lançamento. Celulares e tablets podem usar o app pelo acesso remoto (Remote Access), e a página de comparação do fabricante com o SillyTavern (lida em 23 de dezembro de 2026) diz que um app Android está em testes e ainda não é público.',
+          'A versão mais recente é a 1.1.9, datada de 23 de dezembro de 2026 no registro de alterações do fabricante.',
           'O app é de código fechado, então suas afirmações não podem ser verificadas no código.',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2421,9 +2512,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Afirmação de uso local: o app e seus dados ficam no seu computador; se o chat em si é local depende do backend que você escolher.',
           'Fabricante: Rin Chat LLC, uma empresa em Utah, nos Estados Unidos, segundo sua página de contato.',
-          'Manutenção: a versão 1.0.4 é datada de 20 de novembro de 2026, o que indica desenvolvimento ativo, mas o site ainda a chama de beta aberto.',
-          'Custo: grátis para uso pessoal e não comercial, sob uma licença proprietária.',
-          'Lacunas: código fechado, estatísticas de uso obrigatórias, um instalador do Windows sem assinatura, nenhuma versão para macOS, um app Android que, segundo o fabricante, ainda está em testes fechados, e nenhum teste prático do PromptQuorum.',
+          'Manutenção: a versão mais recente, a 1.1.9, é datada de 23 de dezembro de 2026 no registro de alterações, que lista sete lançamentos entre 10 e 23 de dezembro de 2026; portanto, o desenvolvimento é ativo.',
+          'Custo: grátis para uso pessoal e não comercial, sob uma licença proprietária; o registro de alterações também descreve uma assinatura do Rin Chat para contas com um plano, e o PromptQuorum não encontrou nenhum preço.',
+          'Lacunas: código fechado, estatísticas de uso obrigatórias, um instalador do Windows sem assinatura, nenhuma versão para macOS, um app Android que, segundo a página de comparação do fabricante, está em testes e ainda não é público, e nenhum teste prático do PromptQuorum.',
           'Revisão do fabricante: ele leu esta resenha em 22 de novembro de 2026, a considerou justa e cuidadosa e enviou correções, aplicadas abaixo.',
         ],
       },
@@ -2449,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Celular e tablet',
-            'Onde obter': 'O acesso remoto serve o app ao navegador do celular; Android em testes fechados, segundo o fabricante',
+            'Onde obter': 'Acesso remoto no celular; Android em testes',
           },
           {
             Plataforma: 'Site',
@@ -2460,7 +2551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[Política de privacidade](https://rin.chat/privacy/)',
           },
         ],
-        note: 'A página de download diz que o app é um beta aberto. Nenhum repositório público de código-fonte foi encontrado. O fabricante diz que o app Android deve ficar público cerca de duas semanas após 22 de novembro de 2026.',
+        note: 'Nenhum repositório público de código-fonte foi encontrado. Em 22 de novembro de 2026, o fabricante disse que o app Android deveria ficar público em cerca de duas semanas; a página de download (lida em 23 de dezembro de 2026) não lista nenhuma versão para Android, e a página de comparação do fabricante com o SillyTavern diz que o app continua em testes.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2475,6 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Chats em grupo', 'Rin Chat': 'Sim, segundo o fabricante' },
           { Atributo: 'Armazenamento', 'Rin Chat': 'Criptografado com AES-256-GCM, no seu computador' },
           { Atributo: 'Fabricante', 'Rin Chat': 'Rin Chat LLC (Estados Unidos)' },
+          { Atributo: 'Versão mais recente', 'Rin Chat': '1.1.9, datada de 23 de dezembro de 2026' },
         ],
         note: 'A ausência de uma afirmação no site do fabricante significa desconhecido, não sem suporte.',
       },
@@ -2525,8 +2617,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Criador de cartões.** Um editor conversacional, executado no modelo que você conectou, que ajuda a criar e editar cartões, lorebooks e outros elementos do app.',
           '**Memória.** O fabricante cita resumos contínuos, uma árvore de memória para chats longos, recuperação vetorial opcional de mensagens antigas e memórias fixadas.',
           '**Grupos, voz e imagens.** Chats em grupo, texto para fala offline incluído (Piper, Kokoro, Pocket TTS), ditado offline com Whisper e geração de imagens por ferramentas como Automatic1111, Forge, SwarmUI e ComfyUI.',
-          '**Alcance.** Um bot do Discord e o acesso remoto (Remote Access), que serve o app do seu computador ao navegador de um celular ou tablet. O fabricante diz que um app Android está em testes fechados no Google Play.',
-          '**Idiomas.** O fabricante diz que o app vem em sete idiomas de interface: inglês, chinês simplificado, japonês, espanhol, alemão, francês e russo. O FAQ da página inicial dizia cinco; o fabricante diz que foi um erro e já está corrigido.',
+          '**Alcance.** Um bot do Discord e o acesso remoto (Remote Access), que serve o app do seu computador ao navegador de um celular ou tablet. Segundo a página de comparação do fabricante com o SillyTavern, um app Android está em testes e ainda não é público.',
+          '**Novidades recentes.** O registro de alterações menciona partidas multijogador em que amigos entram a partir do próprio Rin Chat, sincronização entre os seus dispositivos, uma conta opcional do Rin Chat, extensões, uma ferramenta que migra uma pasta de usuário do SillyTavern e um guia de primeira execução que pode baixar o KoboldCpp e um modelo adequado à sua placa de vídeo.',
+          '**Idiomas.** O fabricante diz que o app vem em sete idiomas de interface: inglês, chinês simplificado, japonês, espanhol, alemão, francês e russo. O FAQ da página inicial dizia cinco; o fabricante diz que foi um erro e já está corrigido. O coreano não está nessa lista; segundo o FAQ da página inicial, o idioma em que seus personagens escrevem depende dos seus cartões e do modelo.',
         ],
       },
       backendsHardware: {
@@ -2534,6 +2627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Backends e hardware',
         content: [
           '**O Rin Chat não inclui modelo; ele precisa de um backend.** As opções locais são LM Studio, Ollama e KoboldCpp nas portas locais padrão, e qualquer endpoint compatível com OpenAI funciona com uma chave de API. Há predefinições para Z.AI, OpenRouter, NanoGPT, OpenAI, DeepSeek e xAI Grok.',
+          'Segundo o registro de alterações, no Windows e no Linux o app pode escolher um modelo local para a sua placa de vídeo, baixar o KoboldCpp e esse modelo, iniciá-lo e conectá-lo, e indica um serviço na nuvem se o PC for fraco demais para um bom modelo (versão 1.1.7, datada de 19 de dezembro de 2026). O PromptQuorum não testou isso.',
           'O site não informa um mínimo de RAM ou de GPU para o app em si, então o hardware de que você precisa depende do modelo que rodar. O PromptQuorum não mediu o desempenho.',
         ],
       },
@@ -2543,7 +2637,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O fabricante diz que cartões e chats são criptografados com AES-256-GCM no seu computador, protegidos pela sua senha ou pelo chaveiro do sistema operacional, com uma frase de recuperação de 24 palavras.** Segundo a política de privacidade, as requisições vão direto do seu dispositivo para o provedor que você escolher e não passam pelos servidores do fabricante.',
           'O fabricante descreve uma forma de verificar a criptografia sem o código-fonte. O cofre é uma pasta, por padrão a pasta rin-chat dentro de Documentos, em uma subpasta com o seu nome de usuário. Seu arquivo de índice, aicc.db, é criptografado com SQLCipher, então qualquer ferramenta SQLite informa "file is not a database", e cada cartão, chat, imagem e configuração é um arquivo .blob AES-256-GCM próprio que parece bytes aleatórios, sem PNG, JSON ou texto simples dentro. Segundo o fabricante, nada pode ser lido até o cofre ser desbloqueado com uma chave guardada no chaveiro do seu sistema operacional. O PromptQuorum não executou essa verificação.',
-          'Os termos dizem que o app envia estatísticas de uso na instalação e na abertura (um ID de instalação aleatório, versão, sistema operacional, arquitetura, formato do pacote e idioma) e que isso "não pode ser desativado"; a política diz que nunca inclui prompts nem personagens. Outras estatísticas, como os provedores usados, são opcionais. O site usa o Google Analytics, com consentimento na UE, no Reino Unido e na Suíça. A política também menciona uma assinatura opcional do Rin Chat. O fabricante diz que ela ainda não foi anunciada publicamente: um serviço opcional com modelos hospedados, para o qual você não precisa de uma chave de API própria, previsto para daqui a cerca de um mês, enquanto é testado. Segundo o fabricante, ela nunca vai colocar nenhuma parte do Rin Chat atrás de um paywall nem será obrigatória, porque todos os recursos funcionam com a sua própria chave de API ou com um modelo local. O PromptQuorum não encontrou nenhum preço.',
+          'Os termos dizem que o app envia estatísticas de uso na instalação e na abertura (um ID de instalação aleatório, versão, sistema operacional, arquitetura, formato do pacote e idioma) e que isso "não pode ser desativado"; a política diz que nunca inclui prompts nem personagens. Outras estatísticas, como os provedores usados, são opcionais. O site usa o Google Analytics, com consentimento na UE, no Reino Unido e na Suíça. O registro de alterações também descreve uma assinatura do Rin Chat: uma linha Plano e um provedor Rin Chat com modelos hospedados aparecem no app para uma conta conectada que tem um plano. A página inicial (lida em 23 de dezembro de 2026) continua dizendo que todos os recursos estão liberados, sem assinatura nem limite de mensagens, e o PromptQuorum não encontrou nenhuma página de preços. Em 22 de novembro de 2026, o fabricante disse que o serviço nunca colocaria nenhuma parte do Rin Chat atrás de um paywall nem seria obrigatório, porque todos os recursos funcionam com a sua própria chave de API ou com um modelo local.',
+          'A política de privacidade (em vigor desde 13 de dezembro de 2026) acrescenta uma conta opcional do Rin Chat (e-mail, hash da senha e nome de exibição) e o multijogador e a sincronização entre dispositivos por um servidor de retransmissão em Nova York que, segundo a política, não consegue ler o conteúdo criptografado; o conteúdo de sincronização criptografado é apagado do servidor após três dias. Ela cita a Consul Hosting, nos Países Baixos, para o site, os instaladores e as contas, e diz que os prompts continuam indo direto do seu dispositivo ao provedor. O PromptQuorum não conseguiu confirmar nada disso.',
           'A licença torna o Rin Chat proprietário e grátis para uso pessoal e não comercial, e os usuários devem ter pelo menos 18 anos. O app é de código fechado e o PromptQuorum não inspecionou seu armazenamento nem seu tráfego de rede, então nada disso foi verificado.',
         ],
       },
@@ -2585,8 +2680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vantagem: 'Desenvolvimento ativo',
-            'Significado na prática': 'A versão 1.0.4 é datada de 20 de novembro de 2026.',
-            'Limitação / ressalva': 'Ainda rotulado como beta aberto, então espere arestas.',
+            'Significado na prática': 'A versão 1.1.9 é datada de 23 de dezembro de 2026.',
+            'Limitação / ressalva': 'Lançamentos frequentes: os recursos mudam rápido.',
           },
         ],
       },
@@ -2641,7 +2736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'Do fabricante',
         content: [
-          'O fabricante do Rin Chat leu esta resenha em 22 de novembro de 2026, a considerou justa e cuidadosa e enviou as correções agora aplicadas aqui: a assinatura opcional, ainda não anunciada publicamente (o fabricante concorda que seja mencionada); o acesso por celular e tablet pelo acesso remoto e o app Android em testes fechados; sete idiomas de interface em vez de cinco; uma forma de verificar a criptografia sem o código-fonte; os recursos de memória; e os formatos de importação adicionais. A nota abaixo são as palavras do próprio fabricante, não uma avaliação independente do PromptQuorum.',
+          'O fabricante do Rin Chat leu esta resenha em 22 de novembro de 2026, a considerou justa e cuidadosa e enviou as correções agora aplicadas aqui: a assinatura opcional, então ainda não anunciada publicamente (o fabricante concordava que fosse mencionada); o acesso por celular e tablet pelo acesso remoto e o app Android, então em testes fechados; sete idiomas de interface em vez de cinco; uma forma de verificar a criptografia sem o código-fonte; os recursos de memória; e os formatos de importação adicionais. A nota abaixo são as palavras do próprio fabricante, não uma avaliação independente do PromptQuorum.',
           '“Comecei moderando o Discord e o Reddit do SillyTavern e criando o primeiro instalador simples do SillyTavern ([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher)); depois trabalhei com os desenvolvedores do SillyTavern e a DeffColony no SillyTavern Launcher, um instalador e atualizador de linha de comando, antes de partir para meus próprios projetos.”',
           '“Criei [aicharactercards.com](https://aicharactercards.com/), um site para compartilhar e avaliar cartões de personagens de IA, e vivia encontrando pessoas que queriam usar esses cartões, mas não conseguiam colocar um app de chat para funcionar. Então criei o Rin Chat para resolver isso: fácil de instalar, com foco em privacidade e segurança, e para levar o roleplay adiante com um formato de cartão melhor, memória de verdade, a Forja de cartões e o Modo aventura.”',
           '“Sou só eu, com recursos próprios. Os próximos passos: Android, macOS e cartões mais imersivos por meio de estilos de documento e de estilos de chat levados pelo próprio cartão.”',
@@ -2663,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o Rin Chat não serve',
         items: [
           '**Quem precisa de código aberto.** O app é proprietário.',
-          '**Usuários de Mac e quem precisa hoje de um app móvel nativo.** Não existe versão para macOS e o app Android ainda está em testes fechados, segundo o fabricante; o acesso remoto funciona no navegador de um celular ou tablet.',
+          '**Usuários de Mac e quem precisa hoje de um app móvel nativo.** Não existe versão para macOS e, segundo a página de comparação do fabricante, o app Android está em testes e ainda não é público; o acesso remoto funciona no navegador de um celular ou tablet.',
           '**Usuários comerciais.** A licença cobre uso pessoal e não comercial.',
           '**Quem precisa de zero telemetria.** Os termos dizem que as estatísticas básicas de uso não podem ser desativadas.',
         ],
@@ -2678,7 +2773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Rin Chat é grátis?',
-            a: 'A página inicial diz que todos os recursos estão liberados, sem teste nem conta. O fabricante diz que uma assinatura opcional com modelos hospedados, ainda não anunciada, nunca será obrigatória nem colocará nenhuma parte do Rin Chat atrás de um paywall; nenhum preço foi encontrado.',
+            a: 'A página inicial (lida em 23 de dezembro de 2026) diz que todos os recursos estão liberados, sem teste, conta nem assinatura. O registro de alterações também descreve uma assinatura do Rin Chat para contas com um plano, e nenhuma página de preços foi encontrada. Em 22 de novembro de 2026, o fabricante disse que um serviço assim nunca seria obrigatório nem colocaria nenhuma parte do Rin Chat atrás de um paywall.',
           },
           {
             q: 'Posso usar meus cartões do SillyTavern?',
@@ -2686,7 +2781,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe versão para Mac ou Android?',
-            a: 'Ainda não como app nativo. O fabricante diz que o macOS está em andamento, sem data, e que um app Android está em testes fechados no Google Play e deve ficar público cerca de duas semanas após 22 de novembro de 2026. Celulares e tablets já podem usar o Rin Chat pelo acesso remoto, que serve o app do seu computador ao navegador do celular.',
+            a: 'Ainda não como app nativo. O fabricante diz que o macOS está em andamento, sem data. Em 22 de novembro de 2026, disse que o app Android ficaria público em cerca de duas semanas; a página de download (lida em 23 de dezembro de 2026) não lista nenhuma versão para Android, e a página de comparação do fabricante com o SillyTavern diz que o app está em testes e ainda não é público. Celulares e tablets já podem usar o Rin Chat pelo acesso remoto, que serve o app do seu computador ao navegador do celular.',
+          },
+          {
+            q: 'O Rin Chat é seguro para baixar?',
+            a: 'O PromptQuorum não analisou nem testou o instalador, então não pode afirmar. Segundo a página de download do fabricante, o instalador do Windows ainda não tem assinatura de código, por isso o Windows SmartScreen avisa sobre um editor desconhecido, e algumas ferramentas antivírus emitiram alertas desde a versão 1.1.1, que trouxe o multijogador. O fabricante diz que o instalador 1.1.2 para Windows saiu limpo nos 65 mecanismos do VirusTotal e publica uma impressão digital SHA-256 desse arquivo, com a qual você pode comparar o seu download. O app é de código fechado, então o código não pode ser inspecionado.',
+          },
+          {
+            q: 'Como o Rin Chat se compara ao SillyTavern?',
+            a: 'O Rin Chat é um app de desktop já empacotado e de código fechado que abre cartões do SillyTavern e, segundo o fabricante, pode migrar uma pasta de usuário do SillyTavern (personagens, chats, chats em grupo, lorebooks, personas e predefinições; as chaves de API não são copiadas). O SillyTavern é uma interface auto-hospedada e de código aberto, com personalização mais profunda. A própria página de comparação do fabricante lista os limites do Rin Chat: sem versão para macOS, ainda sem app no celular, um catálogo de extensões pequeno e um design centrado em APIs de chat completion em vez de completação de texto bruto. O PromptQuorum não testou a migração nem conseguiu confirmar essas informações.',
           },
           {
             q: 'Quem faz o Rin Chat?',
@@ -2698,8 +2801,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O Rin Chat é uma boa escolha se você quer um app empacotado para Windows ou Linux para conversar com personagens, que abre arquivos do SillyTavern e do AI Character Cards, guarda seus dados criptografados no seu computador e acrescenta dados e estatísticas. Ele lançou a versão 1.0.4 em 20 de novembro de 2026. O fabricante leu esta resenha e enviou correções, que foram aplicadas.',
-          'As ressalvas são o código fechado, as estatísticas de uso obrigatórias, um instalador do Windows sem assinatura, a ausência de versão para Mac, um app Android que ainda está em testes fechados, o rótulo de beta aberto e afirmações que o PromptQuorum não pôde verificar. Teste com um cartão e um backend local antes de migrar uma biblioteca grande.',
+          'O Rin Chat é uma boa escolha se você quer um app empacotado para Windows ou Linux para conversar com personagens, que abre arquivos do SillyTavern e do AI Character Cards, guarda seus dados criptografados no seu computador e acrescenta dados e estatísticas. A versão mais recente, a 1.1.9, é datada de 23 de dezembro de 2026. O fabricante leu esta resenha em 22 de novembro de 2026 e enviou correções, que foram aplicadas.',
+          'As ressalvas são o código fechado, as estatísticas de uso obrigatórias, um instalador do Windows sem assinatura, a ausência de versão para Mac, um app Android que ainda não é público e afirmações que o PromptQuorum não pôde verificar. Teste com um cartão e um backend local antes de migrar uma biblioteca grande.',
         ],
       },
       sources: {
@@ -2708,9 +2811,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Site do Rin Chat](https://rin.chat/) — visão geral, recursos e perguntas frequentes.',
           '[Página de download](https://rin.chat/download/) — plataformas e instaladores.',
-          '[Registro de alterações](https://rin.chat/changelog) — versão 1.0.4 e datas de lançamento.',
+          '[Registro de alterações](https://rin.chat/changelog) — versão 1.1.9, datada de 23 de dezembro de 2026, e datas de lançamento.',
           '[Recursos](https://rin.chat/features/) e [início rápido](https://rin.chat/quickstart/) — formatos de cartão, backends e configuração.',
-          '[Política de privacidade](https://rin.chat/privacy/), [termos](https://rin.chat/terms/) e [licença](https://rin.chat/license/) — tratamento de dados, estatísticas, lei aplicável e licenciamento.',
+          '[Política de privacidade](https://rin.chat/privacy/), [termos](https://rin.chat/terms/) e [licença](https://rin.chat/license/) — tratamento de dados, estatísticas, lei aplicável e licenciamento; a política de privacidade e os termos estão em vigor desde 13 de dezembro de 2026.',
+          '[Rin Chat vs. SillyTavern](https://rin.chat/sillytavern-alternative/) — a comparação do próprio fabricante, com os limites que ele lista.',
           '[Página de contato](https://rin.chat/contact/) — dados da empresa.',
         ],
       },
@@ -2731,12 +2835,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-ar.webp',
     title: 'مراجعة Rin Chat: تطبيق مكتبي مجاني للعب الأدوار والمحادثة مع الشخصيات بالذكاء الاصطناعي',
-    seoTitle: 'مراجعة Rin Chat: تطبيق لعب أدوار مجاني بالذكاء الاصطناعي',
+    seoTitle: 'مراجعة Rin Chat: لعب أدوار مجاني بالذكاء الاصطناعي',
     intro: 'Rin Chat تطبيق مكتبي مجاني للعب الأدوار والمحادثة مع الشخصيات بالذكاء الاصطناعي على Windows وLinux. يتصل بواجهة خلفية محلية مثل Ollama أو KoboldCpp أو LM Studio، أو بأي واجهة API متوافقة مع OpenAI، ويفتح مباشرةً بطاقات الشخصيات وكتب المعرفة (lorebooks) الخاصة بـ SillyTavern وAI Character Cards. تغطي هذه المراجعة التنزيلات والميزات والخصوصية والقيود والبدائل؛ وقد قرأت PromptQuorum صفحات المطوّر لكنها لم تختبر التطبيق.',
     metaDescription: 'مراجعة Rin Chat: تطبيق مجاني للعب الأدوار على Windows وLinux ببطاقات مشفّرة ونرد لمدير اللعبة ومحرر بطاقات، مع Ollama أو أي API. القيود داخل المراجعة.',
     twitterDescription: 'مراجعة Rin Chat: تطبيق مكتبي مجاني للعب الأدوار على Windows وLinux ببطاقات شخصيات مشفّرة ونرد للمغامرات ومحرر بطاقات. الخصوصية والقيود والبدائل.',
@@ -2758,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**Rin Chat تطبيق مكتبي مجاني لأنظمة Windows وLinux يشغّل لعب الأدوار والمحادثة مع الشخصيات فوق نموذج تتصل به أنت، محلي أو سحابي.** يقرأ ملفات SillyTavern وAI Character Cards، ويضيف وضع مدير اللعبة بالنرد والإحصاءات، ويخزّن البطاقات والمحادثات مشفّرة على حاسوبك بحسب المطوّر. وهو مغلق المصدر ويوصف بأنه نسخة تجريبية مفتوحة، وتذكر الشروط أن إحصاءات الاستخدام «لا يمكن إيقافها»، ولم تختبره PromptQuorum.',
+    leadAnswerBlock: '**Rin Chat تطبيق مكتبي مجاني لنظامي Windows وLinux للعب الأدوار والمحادثة مع الشخصيات فوق نموذج تتصل به؛ يفتح بطاقات SillyTavern، وهو مغلق المصدر، ومثبّته على Windows غير موقَّع بالشيفرة، ولم تختبره PromptQuorum.**',
     quickAnswerTop: {
       ar: {
         question: 'هل Rin Chat تطبيق محلي للعب الأدوار بالذكاء الاصطناعي؟',
@@ -2766,10 +2870,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'يفتح بطاقات الشخصيات بصيغ V1 وV2 وV3 (ومنها المأخوذة من صور PNG وحِزم .charx) وكتب المعرفة (lorebooks) وحِزم .aicc الخاصة به، بحسب المطوّر.',
           'تُخزَّن البطاقات والمحادثات بتشفير AES-256-GCM على حاسوبك، بحسب المطوّر، الذي يصف أيضًا طريقة للتحقق لا تتطلب الشيفرة المصدرية.',
-          'تتوفر نسخ لنظام Windows 10 أو 11 ولنظام Linux بمعمارية 64 بت؛ ولا يوجد موعد لإصدار macOS. ويمكن للهواتف واللوحات استخدام التطبيق عبر الوصول عن بُعد (Remote Access)، ويقول المطوّر إن تطبيق Android في اختبار مغلق على Google Play.',
+          'تتوفر نسخ لنظام Windows 10 أو 11 ولنظام Linux بمعمارية 64 بت؛ ولا يوجد موعد لإصدار macOS. ويمكن للهواتف واللوحات استخدام التطبيق عبر الوصول عن بُعد (Remote Access)، وتقول صفحة المقارنة مع SillyTavern لدى المطوّر (قُرئت في 23 ديسمبر 2026) إن تطبيق Android في مرحلة الاختبار وليس عامًا بعد.',
+          'أحدث إصدار هو 1.1.9، مؤرخ في 23 ديسمبر 2026 في سجل تغييرات المطوّر.',
           'التطبيق مغلق المصدر، فلا يمكن التحقق من ادعاءاته في الشيفرة.',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2809,9 +2914,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الادعاء المحلي: يبقى التطبيق وبياناته على حاسوبك؛ أما بقاء المحادثة نفسها محليًا فيتوقف على الواجهة الخلفية التي تختارها.',
           'المطوّر: Rin Chat LLC، شركة في ولاية يوتا بالولايات المتحدة، بحسب صفحة التواصل لديها.',
-          'الصيانة: الإصدار 1.0.4 مؤرخ في 20 نوفمبر 2026، ما يدل على تطوير نشط، لكن الموقع ما زال يسميه نسخة تجريبية مفتوحة.',
-          'التكلفة: مجاني للاستخدام الشخصي غير التجاري بموجب رخصة مملوكة.',
-          'الثغرات: مغلق المصدر، وإحصاءات استخدام إلزامية، ومثبّت Windows غير موقَّع، ولا نسخة لـ macOS، وتطبيق Android لا يزال بحسب المطوّر في اختبار مغلق، ولا اختبار عملي من PromptQuorum.',
+          'الصيانة: أحدث إصدار 1.1.9 مؤرخ في 23 ديسمبر 2026 في سجل التغييرات، الذي يسرد سبعة إصدارات بين 10 و23 ديسمبر 2026، ما يدل على تطوير نشط.',
+          'التكلفة: مجاني للاستخدام الشخصي غير التجاري بموجب رخصة مملوكة؛ ويصف سجل التغييرات أيضًا اشتراكًا في Rin Chat للحسابات التي لديها خطة، ولم تجد PromptQuorum سعرًا.',
+          'الثغرات: مغلق المصدر، وإحصاءات استخدام إلزامية، ومثبّت Windows غير موقَّع، ولا نسخة لـ macOS، وتطبيق Android الذي تقول صفحة المقارنة لدى المطوّر إنه في مرحلة الاختبار وليس عامًا بعد، ولا اختبار عملي من PromptQuorum.',
           'مراجعة المطوّر: قرأ المطوّر هذه المراجعة في 22 نوفمبر 2026، ووصفها بأنها منصفة ودقيقة، وأرسل تصحيحات طُبِّقت أدناه.',
         ],
       },
@@ -2837,7 +2942,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'الهاتف واللوحي',
-            'مصدر الحصول': 'الوصول عن بُعد يعرض التطبيق في متصفح الهاتف؛ Android في اختبار مغلق، بحسب المطوّر',
+            'مصدر الحصول': 'الوصول عن بُعد في متصفح الهاتف؛ Android قيد الاختبار',
           },
           {
             'المنصة': 'الموقع',
@@ -2848,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مصدر الحصول': '[سياسة خصوصية Rin Chat](https://rin.chat/privacy/)',
           },
         ],
-        note: 'تقول صفحة التنزيل إن التطبيق نسخة تجريبية مفتوحة. ولم يُعثر على مستودع شيفرة عام. ويقول المطوّر إن تطبيق Android ينبغي أن يصبح عامًا خلال نحو أسبوعين من 22 نوفمبر 2026.',
+        note: 'لم يُعثر على مستودع شيفرة عام. وقال المطوّر في 22 نوفمبر 2026 إن تطبيق Android ينبغي أن يصبح عامًا خلال نحو أسبوعين؛ وصفحة التنزيل (قُرئت في 23 ديسمبر 2026) لا تدرج نسخة لنظام Android، وتقول صفحة مقارنة المطوّر مع SillyTavern إن التطبيق ما زال قيد الاختبار.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2863,6 +2968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'المحادثات الجماعية', 'Rin Chat': 'نعم، بحسب المطوّر' },
           { 'الخاصية': 'التخزين', 'Rin Chat': 'مشفّر بـ AES-256-GCM على حاسوبك' },
           { 'الخاصية': 'المطوّر', 'Rin Chat': 'Rin Chat LLC (الولايات المتحدة)' },
+          { 'الخاصية': 'أحدث إصدار', 'Rin Chat': '1.1.9، مؤرخ في 23 ديسمبر 2026' },
         ],
         note: 'غياب الذكر في موقع المطوّر يعني غير معروف، لا غير مدعوم.',
       },
@@ -2913,8 +3019,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**محرر البطاقات.** محرر حواري يعمل على النموذج الذي تتصل به، يساعدك على إنشاء البطاقات وكتب المعرفة وعناصر التطبيق الأخرى وتعديلها.',
           '**الذاكرة.** يذكر المطوّر ملخصات متجددة، وشجرة ذاكرة للمحادثات الطويلة، واسترجاعًا متجهيًّا اختياريًّا للرسائل القديمة، وذكريات مثبّتة.',
           '**المجموعات والصوت والصور.** محادثات جماعية، وتحويل نص إلى كلام مضمّن يعمل دون اتصال (Piper وKokoro وPocket TTS)، وإملاء دون اتصال بـ Whisper، وتوليد صور عبر أدوات مثل Automatic1111 وForge وSwarmUI وComfyUI.',
-          '**الانتشار.** بوت Discord، والوصول عن بُعد (Remote Access) الذي يعرض التطبيق من حاسوبك في متصفح هاتف أو لوحي. ويقول المطوّر إن تطبيق Android في اختبار مغلق على Google Play.',
-          '**اللغات.** يقول المطوّر إن التطبيق يأتي بسبع لغات للواجهة: الإنجليزية والصينية المبسّطة واليابانية والإسبانية والألمانية والفرنسية والروسية. وكانت الأسئلة الشائعة في الصفحة الرئيسية تذكر خمسًا؛ ويقول المطوّر إن ذلك كان خطأً وقد صُحِّح.',
+          '**الانتشار.** بوت Discord، والوصول عن بُعد (Remote Access) الذي يعرض التطبيق من حاسوبك في متصفح هاتف أو لوحي. وتقول صفحة المقارنة مع SillyTavern لدى المطوّر إن تطبيق Android في مرحلة الاختبار وليس عامًا بعد.',
+          '**إضافات حديثة.** يذكر سجل التغييرات محادثات متعددة اللاعبين ينضم إليها الأصدقاء من تطبيق Rin Chat الخاص بهم، ومزامنة بين أجهزتك، وحسابًا اختياريًّا في Rin Chat، وإضافات، وأداة لنقل مجلد مستخدم SillyTavern، ودليل إعداد عند التشغيل الأول يمكنه تنزيل KoboldCpp ونموذج يناسب بطاقة الرسوميات لديك.',
+          '**اللغات.** يقول المطوّر إن التطبيق يأتي بسبع لغات للواجهة: الإنجليزية والصينية المبسّطة واليابانية والإسبانية والألمانية والفرنسية والروسية. وكانت الأسئلة الشائعة في الصفحة الرئيسية تذكر خمسًا؛ ويقول المطوّر إن ذلك كان خطأً وقد صُحِّح. والكورية ليست ضمن هذه القائمة؛ وتقول الأسئلة الشائعة في الصفحة الرئيسية إن اللغة التي تكتب بها الشخصيات تعتمد على بطاقاتك والنموذج.',
         ],
       },
       backendsHardware: {
@@ -2922,6 +3029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الواجهات الخلفية والعتاد',
         content: [
           '**لا يأتي Rin Chat بأي نموذج؛ إنه يحتاج إلى واجهة خلفية.** الخيارات المحلية هي LM Studio وOllama وKoboldCpp على منافذها المحلية الافتراضية، ويعمل أي نقطة نهاية متوافقة مع OpenAI بمفتاح API. وتوجد إعدادات جاهزة لـ Z.AI وOpenRouter وNanoGPT وOpenAI وDeepSeek وxAI Grok.',
+          'يقول سجل التغييرات إن التطبيق يستطيع على Windows وLinux اختيار نموذج محلي يناسب بطاقة الرسوميات لديك، وتنزيل KoboldCpp وذلك النموذج وتشغيله وربطه، وإرشادك إلى خدمة سحابية إن كان الحاسوب أضعف من أن يشغّل نموذجًا جيدًا (الإصدار 1.1.7، المؤرخ في 19 ديسمبر 2026). ولم تجرّب PromptQuorum ذلك.',
           'لا يذكر الموقع حدًا أدنى للذاكرة RAM أو لوحدة GPU للتطبيق نفسه، لذا يتوقف العتاد الذي تحتاجه على النموذج الذي تشغّله. ولم تقِس PromptQuorum الأداء.',
         ],
       },
@@ -2931,7 +3039,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يقول المطوّر إن البطاقات والمحادثات مشفّرة بـ AES-256-GCM على حاسوبك، ومحمية بكلمة المرور أو بسلسلة مفاتيح نظام التشغيل، مع عبارة استرداد من 24 كلمة.** وبحسب سياسة الخصوصية، تنتقل الطلبات مباشرةً من جهازك إلى المزوّد الذي تختاره ولا تمر عبر خوادم المطوّر.',
           'يصف المطوّر طريقة للتحقق من التشفير دون الشيفرة المصدرية. الخزنة مجلد، وهو افتراضيًا مجلد rin-chat داخل المستندات، في مجلد فرعي باسم المستخدم. وملف الفهرس aicc.db مشفّر بـ SQLCipher، لذا تُبلغ أي أداة SQLite بالرسالة "file is not a database"، وكل بطاقة ومحادثة وصورة وإعداد هو ملف .blob مستقل بتشفير AES-256-GCM يبدو بايتات عشوائية، دون PNG أو JSON أو نص صريح بداخله. ويقول المطوّر إن شيئًا لا يُقرأ حتى تُفتح الخزنة بمفتاح محفوظ في سلسلة مفاتيح نظام التشغيل لديك. ولم تُجرِ PromptQuorum هذا الفحص.',
-          'تقول الشروط إن التطبيق يرسل إحصاءات استخدام عند التثبيت وعند التشغيل (معرّف تثبيت عشوائي والإصدار ونظام التشغيل والمعمارية وصيغة الحزمة واللغة) وإن هذا «لا يمكن إيقافه»؛ وتقول السياسة إنها لا تتضمن أبدًا الرسائل ولا الشخصيات. أما الإحصاءات الإضافية، مثل المزوّدين المستخدمين، فاختيارية. ويستخدم الموقع Google Analytics، بموافقة المستخدم في الاتحاد الأوروبي والمملكة المتحدة وسويسرا. وتذكر السياسة أيضًا اشتراكًا اختياريًّا في Rin Chat. ويقول المطوّر إنه لم يُعلن عنه علنًا بعد: خدمة اختيارية بنماذج مستضافة، فلا تحتاج إلى مفتاح API خاص بك، ويُتوقع أن تأتي بعد نحو شهر أثناء اختبارها. ويقول المطوّر إنها لن تضع أي جزء من Rin Chat خلف جدار دفع ولن تكون إلزامية، لأن كل ميزة تعمل بمفتاح API الخاص بك أو بنموذج محلي. ولم تجد PromptQuorum سعرًا.',
+          'تقول الشروط إن التطبيق يرسل إحصاءات استخدام عند التثبيت وعند التشغيل (معرّف تثبيت عشوائي والإصدار ونظام التشغيل والمعمارية وصيغة الحزمة واللغة) وإن هذا «لا يمكن إيقافه»؛ وتقول السياسة إنها لا تتضمن أبدًا الرسائل ولا الشخصيات. أما الإحصاءات الإضافية، مثل المزوّدين المستخدمين، فاختيارية. ويستخدم الموقع Google Analytics، بموافقة المستخدم في الاتحاد الأوروبي والمملكة المتحدة وسويسرا. ويصف سجل التغييرات أيضًا اشتراكًا في Rin Chat: يظهر في التطبيق صف «الخطة» ومزوّد Rin Chat بنماذج مستضافة للحساب المسجَّل دخوله الذي لديه خطة. وما زالت الصفحة الرئيسية (قُرئت في 23 ديسمبر 2026) تقول إن كل الميزات مفتوحة دون اشتراك ودون حد للرسائل، ولم تجد PromptQuorum صفحة أسعار. وقال المطوّر في 22 نوفمبر 2026 إن هذه الخدمة لن تضع أي جزء من Rin Chat خلف جدار دفع ولن تكون إلزامية، لأن كل ميزة تعمل بمفتاح API الخاص بك أو بنموذج محلي.',
+          'تضيف سياسة الخصوصية (سارية من 13 ديسمبر 2026) حسابًا اختياريًّا في Rin Chat (البريد الإلكتروني وبصمة كلمة المرور واسم العرض)، واللعب الجماعي ومزامنة الأجهزة عبر خادم ترحيل في نيويورك لا يستطيع بحسب السياسة قراءة المحتوى المشفّر؛ ويُحذف محتوى المزامنة المشفّر من الخادم بعد ثلاثة أيام. وتذكر السياسة شركة Consul Hosting في هولندا لاستضافة الموقع والمثبّتات والحسابات، وتقول إن الطلبات ما زالت تنتقل مباشرةً من جهازك إلى المزوّد. ولم تستطع PromptQuorum تأكيد أي من ذلك.',
           'تجعل الرخصة Rin Chat مملوكًا ومجانيًا للاستخدام الشخصي غير التجاري، ويجب ألا يقل عمر المستخدم عن 18 عامًا. والتطبيق مغلق المصدر ولم تفحص PromptQuorum تخزينه ولا حركة الشبكة فيه، لذا لا شيء من هذا موثّق.',
         ],
       },
@@ -2973,8 +3082,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'تطوير نشط',
-            'ما تعنيه في الاستخدام الفعلي': 'الإصدار 1.0.4 مؤرخ في 20 نوفمبر 2026.',
-            'القيد / التنبيه': 'ما زال موصوفًا بأنه نسخة تجريبية مفتوحة، فتوقّع بعض الخشونة.',
+            'ما تعنيه في الاستخدام الفعلي': 'الإصدار 1.1.9 مؤرخ في 23 ديسمبر 2026.',
+            'القيد / التنبيه': 'إصدارات متكررة، فتتغير الميزات بسرعة.',
           },
         ],
       },
@@ -3029,7 +3138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: 'من المطوّر',
         content: [
-          'قرأ مطوّر Rin Chat هذه المراجعة في 22 نوفمبر 2026، ووصفها بأنها منصفة ودقيقة، وأرسل التصحيحات المطبّقة هنا الآن: الاشتراك الاختياري الذي لم يُعلن عنه علنًا بعد (ولا مانع لدى المطوّر من ذكره)؛ والوصول من الهواتف واللوحات عبر الوصول عن بُعد وتطبيق Android في اختبار مغلق؛ وسبع لغات للواجهة بدل خمس؛ وطريقة للتحقق من التشفير دون الشيفرة المصدرية؛ وميزات الذاكرة؛ وصيغ الاستيراد الإضافية. والملاحظة التالية هي كلمات المطوّر نفسه، وليست تقييمًا مستقلًّا من PromptQuorum.',
+          'قرأ مطوّر Rin Chat هذه المراجعة في 22 نوفمبر 2026، ووصفها بأنها منصفة ودقيقة، وأرسل التصحيحات المطبّقة هنا الآن: الاشتراك الاختياري الذي لم يكن قد أُعلن عنه علنًا حينها (ولا مانع لدى المطوّر من ذكره)؛ والوصول من الهواتف واللوحات عبر الوصول عن بُعد وتطبيق Android الذي كان حينها في اختبار مغلق؛ وسبع لغات للواجهة بدل خمس؛ وطريقة للتحقق من التشفير دون الشيفرة المصدرية؛ وميزات الذاكرة؛ وصيغ الاستيراد الإضافية. والملاحظة التالية هي كلمات المطوّر نفسه، وليست تقييمًا مستقلًّا من PromptQuorum.',
           '«بدأت بإدارة ديسكورد وريديت الخاصين بـ SillyTavern وببناء أول مثبّت بسيط لـ SillyTavern ([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher))، ثم عملت مع مطوّري SillyTavern وفريق DeffColony على SillyTavern Launcher، وهو مثبّت ومحدّث بسطر الأوامر، قبل أن أنتقل إلى مشاريعي الخاصة.»',
           '«بنيت [aicharactercards.com](https://aicharactercards.com/)، وهو موقع لمشاركة بطاقات شخصيات الذكاء الاصطناعي وتقييمها، وظللت ألتقي بأشخاص يريدون استخدام هذه البطاقات لكنهم لا يستطيعون تشغيل تطبيق محادثة. فبنيت Rin Chat لحل ذلك: سهل التثبيت، مع تركيز على الخصوصية والأمان، ولدفع لعب الأدوار إلى الأمام بصيغة بطاقات أفضل وذاكرة حقيقية وCard Forge ووضع المغامرة.»',
           '«أنا وحدي، وبتمويل ذاتي. والخطوة التالية: Android وmacOS وبطاقات أكثر انغماسًا عبر أنماط المستندات وأنماط المحادثة التي تحملها البطاقة نفسها.»',
@@ -3051,7 +3160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن لا يناسب Rin Chat',
         items: [
           '**من يحتاجون إلى شيفرة مفتوحة المصدر.** التطبيق مملوك.',
-          '**مستخدمو Mac ومن يحتاجون إلى تطبيق هاتف أصلي اليوم.** لا توجد نسخة لـ macOS، وتطبيق Android في اختبار مغلق بحسب المطوّر؛ والوصول عن بُعد يعمل من متصفح الهاتف أو اللوحي.',
+          '**مستخدمو Mac ومن يحتاجون إلى تطبيق هاتف أصلي اليوم.** لا توجد نسخة لـ macOS، وتقول صفحة المقارنة لدى المطوّر إن تطبيق Android في مرحلة الاختبار وليس عامًا بعد؛ والوصول عن بُعد يعمل من متصفح الهاتف أو اللوحي.',
           '**المستخدمون التجاريون.** تغطي الرخصة الاستخدام الشخصي غير التجاري.',
           '**من يحتاجون إلى تتبّع صفري.** تقول الشروط إن إحصاءات الاستخدام الأساسية لا يمكن إيقافها.',
         ],
@@ -3066,7 +3175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Rin Chat مجاني؟',
-            a: 'تقول الصفحة الرئيسية إن كل الميزات مفتوحة دون فترة تجريبية أو حساب. ويقول المطوّر إن اشتراكًا اختياريًّا بنماذج مستضافة، لم يُعلن عنه بعد، لن يكون إلزاميًّا ولن يضع أي جزء من Rin Chat خلف جدار دفع؛ ولم يُعثر على سعر.',
+            a: 'تقول الصفحة الرئيسية (قُرئت في 23 ديسمبر 2026) إن كل الميزات مفتوحة دون فترة تجريبية أو حساب أو اشتراك. ويصف سجل التغييرات أيضًا اشتراكًا في Rin Chat للحسابات التي لديها خطة، ولم يُعثر على صفحة أسعار. وقال المطوّر في 22 نوفمبر 2026 إن خدمة كهذه لن تكون إلزامية ولن تضع أي جزء من Rin Chat خلف جدار دفع.',
           },
           {
             q: 'هل يمكنني استخدام بطاقات SillyTavern الخاصة بي؟',
@@ -3074,7 +3183,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل توجد نسخة لـ Mac أو Android؟',
-            a: 'ليس بعد كتطبيق أصلي. يقول المطوّر إن macOS قيد العمل بلا موعد، وإن تطبيق Android في اختبار مغلق على Google Play وينبغي أن يصبح عامًا خلال نحو أسبوعين من 22 نوفمبر 2026. ويمكن للهواتف واللوحات استخدام Rin Chat الآن عبر الوصول عن بُعد، الذي يعرض التطبيق من حاسوبك في متصفح الهاتف.',
+            a: 'ليس بعد كتطبيق أصلي. يقول المطوّر إن macOS قيد العمل بلا موعد. وقال في 22 نوفمبر 2026 إن تطبيق Android سيصبح عامًا خلال نحو أسبوعين؛ وصفحة التنزيل (قُرئت في 23 ديسمبر 2026) لا تدرج نسخة لنظام Android، وتقول صفحة مقارنة المطوّر مع SillyTavern إن التطبيق في مرحلة الاختبار وليس عامًا بعد. ويمكن للهواتف واللوحات استخدام Rin Chat الآن عبر الوصول عن بُعد، الذي يعرض التطبيق من حاسوبك في متصفح الهاتف.',
+          },
+          {
+            q: 'هل تنزيل Rin Chat آمن؟',
+            a: 'لم تفحص PromptQuorum المثبّت ولم تختبره، لذا لا تستطيع الحكم. تقول صفحة التنزيل لدى المطوّر إن مثبّت Windows غير موقَّع بالشيفرة بعد، ولذلك يحذّر Windows SmartScreen من ناشر غير معروف، وإن بعض برامج مكافحة الفيروسات أصدرت تحذيرات منذ الإصدار 1.1.1 الذي أضاف اللعب الجماعي. ويقول المطوّر إن مثبّت Windows الإصدار 1.1.2 خرج نظيفًا من محركات VirusTotal الخمسة والستين جميعها، وينشر بصمة SHA-256 لهذا الملف يمكنك مقارنتها بما نزّلته. والتطبيق مغلق المصدر، فلا يمكن فحص شيفرته.',
+          },
+          {
+            q: 'كيف يقارن Rin Chat بـ SillyTavern؟',
+            a: 'Rin Chat تطبيق مكتبي جاهز ومغلق المصدر يفتح بطاقات SillyTavern، ويمكنه بحسب المطوّر نقل مجلد مستخدم SillyTavern (الشخصيات والمحادثات والمحادثات الجماعية وكتب المعرفة وهويات المستخدم (personas) والإعدادات المسبقة؛ ولا تُنسخ مفاتيح API). أما SillyTavern فواجهة مستضافة ذاتيًا ومفتوحة المصدر وبتخصيص أعمق. وتذكر صفحة المقارنة لدى المطوّر نفسه حدود Rin Chat: لا نسخة لـ macOS، ولا تطبيق على الهاتف بعد، وكتالوج إضافات صغير، وتصميم مبني على واجهات chat completion بدل إكمال النص الخام. ولم تختبر PromptQuorum النقل ولم تستطع تأكيد هذه الأقوال.',
           },
           {
             q: 'من يصنع Rin Chat؟',
@@ -3086,8 +3203,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          'Rin Chat خيار جيد إن أردت تطبيقًا جاهزًا لنظام Windows أو Linux للمحادثة مع الشخصيات، يفتح ملفات SillyTavern وAI Character Cards ويُبقي بياناته مشفّرة على حاسوبك ويضيف النرد والإحصاءات. وقد صدر له الإصدار 1.0.4 في 20 نوفمبر 2026. وقد قرأ المطوّر هذه المراجعة وأرسل تصحيحات، وقد طُبِّقت.',
-          'التنبيهات هي: مغلق المصدر، وإحصاءات استخدام إلزامية، ومثبّت Windows غير موقَّع، ولا نسخة لـ Mac، وتطبيق Android لا يزال في اختبار مغلق، ووصف النسخة التجريبية المفتوحة، وادعاءات لم تستطع PromptQuorum التحقق منها. جرّبه ببطاقة واحدة وواجهة خلفية محلية قبل نقل مكتبة كبيرة.',
+          'Rin Chat خيار جيد إن أردت تطبيقًا جاهزًا لنظام Windows أو Linux للمحادثة مع الشخصيات، يفتح ملفات SillyTavern وAI Character Cards ويُبقي بياناته مشفّرة على حاسوبك ويضيف النرد والإحصاءات. وأحدث إصدار له، 1.1.9، مؤرخ في 23 ديسمبر 2026. وقد قرأ المطوّر هذه المراجعة في 22 نوفمبر 2026 وأرسل تصحيحات، طُبِّقت.',
+          'التنبيهات هي: مغلق المصدر، وإحصاءات استخدام إلزامية، ومثبّت Windows غير موقَّع، ولا نسخة لـ Mac، وتطبيق Android ليس عامًا بعد، وادعاءات لم تستطع PromptQuorum التحقق منها. جرّبه ببطاقة واحدة وواجهة خلفية محلية قبل نقل مكتبة كبيرة.',
         ],
       },
       sources: {
@@ -3096,9 +3213,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[موقع Rin Chat](https://rin.chat/) — نظرة عامة والميزات والأسئلة الشائعة.',
           '[صفحة التنزيل](https://rin.chat/download/) — المنصات والمثبّتات.',
-          '[سجل التغييرات](https://rin.chat/changelog) — الإصدار 1.0.4 وتواريخ الإصدارات.',
+          '[سجل التغييرات](https://rin.chat/changelog) — الإصدار 1.1.9 المؤرخ في 23 ديسمبر 2026 وتواريخ الإصدارات.',
           '[الميزات](https://rin.chat/features/) و[البدء السريع](https://rin.chat/quickstart/) — صيغ البطاقات والواجهات الخلفية والإعداد.',
-          '[سياسة الخصوصية](https://rin.chat/privacy/) و[الشروط](https://rin.chat/terms/) و[الرخصة](https://rin.chat/license/) — التعامل مع البيانات والإحصاءات والقانون الحاكم والترخيص.',
+          '[سياسة الخصوصية](https://rin.chat/privacy/) و[الشروط](https://rin.chat/terms/) و[الرخصة](https://rin.chat/license/) — التعامل مع البيانات والإحصاءات والقانون الحاكم والترخيص؛ وسياسة الخصوصية والشروط سارية من 13 ديسمبر 2026.',
+          '[Rin Chat مقابل SillyTavern](https://rin.chat/sillytavern-alternative/) — مقارنة المطوّر نفسه، بما فيها الحدود التي يذكرها.',
           '[صفحة التواصل](https://rin.chat/contact/) — بيانات الشركة.',
         ],
       },
@@ -3119,8 +3237,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-22',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Creative & Roleplay',
     heroImage: '/images/rin-chat-review-hero-ko.webp',
     title: 'Rin Chat 리뷰: AI 롤플레이와 캐릭터 채팅을 위한 무료 데스크톱 앱',
@@ -3146,7 +3264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux PC',
     ],
-    leadAnswerBlock: '**Rin Chat은 Windows와 Linux용 무료 데스크톱 앱으로, 사용자가 연결한 로컬 또는 클라우드 모델 위에서 AI 롤플레이와 캐릭터 채팅을 실행합니다.** SillyTavern과 AI Character Cards 파일을 읽고, 주사위와 능력치를 갖춘 게임 마스터 모드를 더하며, 개발사에 따르면 카드와 채팅을 컴퓨터에 암호화해 저장합니다. 비공개 소스이고 오픈 베타로 표시되어 있으며, 약관은 사용 통계를 "끌 수 없다"고 밝히고, PromptQuorum은 앱을 테스트하지 않았습니다.',
+    leadAnswerBlock: '**Rin Chat은 Windows와 Linux용 무료 데스크톱 앱으로, 사용자가 연결한 로컬 또는 클라우드 모델 위에서 AI 롤플레이와 캐릭터 채팅을 실행합니다. SillyTavern 카드를 열 수 있지만 비공개 소스이고 Windows 설치 파일에 코드 서명이 없으며, PromptQuorum은 앱을 테스트하지 않았습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'Rin Chat은 로컬 AI 롤플레이 앱입니까?',
@@ -3154,10 +3272,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '개발사에 따르면 PNG 이미지와 .charx 번들에서 가져온 카드를 포함한 V1, V2, V3 캐릭터 카드와 로어북, 그리고 자체 .aicc 번들을 엽니다.',
           '개발사에 따르면 카드와 채팅은 컴퓨터에 AES-256-GCM 암호화로 저장되며, 개발사는 소스 코드 없이도 확인할 수 있는 방법도 설명합니다.',
-          'Windows 10 또는 11과 64비트 Linux 빌드가 있으며, macOS는 출시일이 없습니다. 휴대폰과 태블릿에서는 원격 접속(Remote Access)으로 앱을 사용할 수 있고, 개발사에 따르면 Android 앱은 Google Play에서 비공개 테스트 중입니다.',
+          'Windows 10 또는 11과 64비트 Linux 빌드가 있으며, macOS는 출시일이 없습니다. 휴대폰과 태블릿에서는 원격 접속(Remote Access)으로 앱을 사용할 수 있고, 개발사의 SillyTavern 비교 페이지(2026년 12월 23일에 읽은 내용)는 Android 앱이 테스트 중이며 아직 공개되지 않았다고 밝힙니다.',
+          '최신 버전은 1.1.9이며, 개발사의 변경 기록에서 2026년 12월 23일자입니다.',
           '앱은 비공개 소스이므로 그 주장을 코드로 확인할 수 없습니다.',
         ],
-        updatedDate: '2026-11-22',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3197,9 +3316,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '로컬 주장: 앱과 데이터는 컴퓨터에 남으며, 채팅 자체가 로컬에 남는지는 선택한 백엔드에 달려 있습니다.',
           '개발사: 연락처 페이지에 따르면 미국 유타주의 회사인 Rin Chat LLC입니다.',
-          '유지보수: 버전 1.0.4가 2026년 11월 20일자로 개발이 활발함을 보여 주지만, 사이트는 여전히 오픈 베타라고 부릅니다.',
-          '비용: 독점 라이선스 아래 개인용, 비상업적 용도로 무료입니다.',
-          '공백: 비공개 소스, 필수 사용 통계, 서명되지 않은 Windows 설치 파일, macOS 빌드 없음, 개발사에 따르면 아직 비공개 테스트 중인 Android 앱, PromptQuorum의 직접 테스트 없음.',
+          '유지보수: 최신 버전 1.1.9는 변경 기록에서 2026년 12월 23일자이며, 이 기록에는 2026년 12월 10일부터 23일 사이에 일곱 번의 릴리스가 올라 있어 개발이 활발합니다.',
+          '비용: 독점 라이선스 아래 개인용, 비상업적 용도로 무료이며, 변경 기록에는 요금제가 있는 계정용 Rin Chat 구독도 나와 있지만 PromptQuorum은 가격을 찾지 못했습니다.',
+          '공백: 비공개 소스, 필수 사용 통계, 서명되지 않은 Windows 설치 파일, macOS 빌드 없음, 개발사의 비교 페이지에 따르면 테스트 중이며 아직 공개되지 않은 Android 앱, PromptQuorum의 직접 테스트 없음.',
           '개발사 검토: 개발사는 2026년 11월 22일에 이 리뷰를 읽고 공정하고 꼼꼼하다고 평가했으며 정정 사항을 보내 왔습니다. 정정 사항은 아래에 반영되었습니다.',
         ],
       },
@@ -3225,7 +3344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': '휴대폰과 태블릿',
-            '받는 곳': '원격 접속으로 휴대폰 브라우저에서 사용, Android는 비공개 테스트 중(개발사)',
+            '받는 곳': '원격 접속으로 휴대폰 브라우저 사용, Android는 테스트 중',
           },
           {
             '플랫폼': '공식 사이트',
@@ -3236,7 +3355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[Rin Chat 개인정보 처리방침](https://rin.chat/privacy/)',
           },
         ],
-        note: '다운로드 페이지는 앱을 오픈 베타라고 밝힙니다. 공개 소스 저장소는 찾지 못했습니다. 개발사에 따르면 Android 앱은 2026년 11월 22일부터 약 2주 안에 공개될 예정입니다.',
+        note: '공개 소스 저장소는 찾지 못했습니다. 개발사는 2026년 11월 22일에 Android 앱이 약 2주 안에 공개될 것이라고 밝혔지만, 다운로드 페이지(2026년 12월 23일에 읽은 내용)에는 Android 빌드가 없고 개발사의 SillyTavern 비교 페이지는 앱이 여전히 테스트 중이라고 밝힙니다.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -3251,6 +3370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '그룹 채팅', 'Rin Chat': '예, 개발사에 따름' },
           { '항목': '저장 방식', 'Rin Chat': '컴퓨터에 AES-256-GCM 암호화 저장' },
           { '항목': '개발사', 'Rin Chat': 'Rin Chat LLC(미국)' },
+          { '항목': '최신 버전', 'Rin Chat': '1.1.9(2026년 12월 23일자)' },
         ],
         note: '개발사 사이트에 언급이 없는 항목은 지원하지 않는다는 뜻이 아니라 알 수 없다는 뜻입니다.',
       },
@@ -3301,8 +3421,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**카드 포지.** 연결한 모델로 실행되는 대화형 편집기로, 카드, 로어북, 기타 앱 요소를 만들고 편집하도록 돕습니다.',
           '**메모리.** 개발사는 롤링 요약, 긴 채팅을 위한 메모리 트리, 이전 메시지의 선택형 벡터 회상, 고정 메모리를 소개합니다.',
           '**그룹, 음성, 이미지.** 그룹 채팅, 내장 오프라인 음성 합성(Piper, Kokoro, Pocket TTS), Whisper 기반 오프라인 받아쓰기, Automatic1111, Forge, SwarmUI, ComfyUI 같은 도구를 통한 이미지 생성을 지원합니다.',
-          '**접근성.** Discord 봇과, 사용자의 컴퓨터에서 휴대폰이나 태블릿 브라우저로 앱을 제공하는 원격 접속(Remote Access)을 지원합니다. 개발사에 따르면 Android 앱은 Google Play에서 비공개 테스트 중입니다.',
-          '**언어.** 개발사에 따르면 앱은 인터페이스 언어 일곱 가지(영어, 중국어 간체, 일본어, 스페인어, 독일어, 프랑스어, 러시아어)로 제공됩니다. 홈페이지 FAQ에는 다섯 가지로 적혀 있었으나, 개발사는 그것이 실수였으며 수정되었다고 밝힙니다.',
+          '**접근성.** Discord 봇과, 사용자의 컴퓨터에서 휴대폰이나 태블릿 브라우저로 앱을 제공하는 원격 접속(Remote Access)을 지원합니다. 개발사의 SillyTavern 비교 페이지에 따르면 Android 앱은 테스트 중이며 아직 공개되지 않았습니다.',
+          '**최근 추가된 기능.** 변경 기록에는 친구가 자신의 Rin Chat에서 참여하는 멀티플레이어 채팅, 기기 간 동기화, 선택형 Rin Chat 계정, 확장 기능, SillyTavern 사용자 폴더를 옮겨 오는 도구, 그리고 그래픽 카드에 맞는 모델과 KoboldCpp를 내려받을 수 있는 첫 실행 안내가 나와 있습니다.',
+          '**언어.** 개발사에 따르면 앱은 인터페이스 언어 일곱 가지(영어, 중국어 간체, 일본어, 스페인어, 독일어, 프랑스어, 러시아어)로 제공됩니다. 홈페이지 FAQ에는 다섯 가지로 적혀 있었으나, 개발사는 그것이 실수였으며 수정되었다고 밝힙니다. 한국어는 이 목록에 없으며, 개발사 홈페이지 FAQ에 따르면 캐릭터가 쓰는 언어는 카드와 모델에 따라 정해집니다.',
         ],
       },
       backendsHardware: {
@@ -3310,6 +3431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '백엔드와 하드웨어',
         content: [
           '**Rin Chat은 모델을 포함하지 않으므로 백엔드가 필요합니다.** 로컬 옵션은 기본 로컬 포트의 LM Studio, Ollama, KoboldCpp이며, OpenAI 호환 엔드포인트는 API 키와 함께 사용할 수 있습니다. Z.AI, OpenRouter, NanoGPT, OpenAI, DeepSeek, xAI Grok용 프리셋이 있습니다.',
+          '변경 기록에 따르면 Windows와 Linux에서 앱은 그래픽 카드에 맞는 로컬 모델을 골라 KoboldCpp와 그 모델을 내려받고 실행해 연결할 수 있으며, PC가 좋은 모델을 돌리기에 너무 약하면 대신 클라우드 서비스를 안내합니다(2026년 12월 19일자 버전 1.1.7). PromptQuorum은 이를 사용해 보지 않았습니다.',
           '사이트는 앱 자체에 필요한 RAM이나 GPU 최소 사양을 밝히지 않으므로, 필요한 하드웨어는 실행하는 모델에 따라 달라집니다. PromptQuorum은 성능을 측정하지 않았습니다.',
         ],
       },
@@ -3319,7 +3441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**개발사는 카드와 채팅이 컴퓨터에 AES-256-GCM으로 암호화되고, 비밀번호 또는 운영체제 키체인으로 보호되며, 24단어 복구 문구가 있다고 밝힙니다.** 방침에 따르면 요청은 기기에서 선택한 제공업체로 직접 전송되며 개발사의 서버를 거치지 않습니다.',
           '개발사는 소스 코드 없이 암호화를 확인하는 방법을 설명합니다. 볼트는 폴더이며, 기본적으로 문서 안의 rin-chat 폴더 아래에 사용자 이름으로 된 하위 폴더입니다. 색인 파일 aicc.db는 SQLCipher로 암호화되어 있어 어떤 SQLite 도구에서든 "file is not a database"라고 표시되고, 모든 카드, 채팅, 이미지, 설정은 각각 별도의 AES-256-GCM .blob 파일로 무작위 바이트처럼 보이며 PNG, JSON, 평문이 들어 있지 않습니다. 개발사에 따르면 운영체제 키체인에 보관된 키로 볼트를 잠금 해제하기 전에는 아무것도 읽을 수 없습니다. PromptQuorum은 이 확인을 수행하지 않았습니다.',
-          '약관에 따르면 앱은 설치 시와 실행 시 사용 통계(무작위 설치 ID, 버전, 운영체제, 아키텍처, 패키지 형식, 언어)를 보내며 이를 "끌 수 없습니다". 방침은 여기에 프롬프트나 캐릭터가 포함되지 않는다고 설명합니다. 사용 중인 제공업체 같은 추가 통계는 선택 사항입니다. 웹사이트는 Google Analytics를 사용하며, EU, 영국, 스위스에서는 동의를 받습니다. 방침에는 선택형 Rin Chat 구독도 언급되어 있습니다. 개발사에 따르면 아직 공개적으로 발표되지 않았으며, 호스팅 모델을 쓰는 선택형 서비스라 본인의 API 키가 필요 없고, 테스트 중이라 약 한 달 뒤가 될 전망입니다. 개발사는 Rin Chat의 어떤 부분도 유료화하지 않고 필수가 되지도 않을 것이라고 밝힙니다. 모든 기능이 본인의 API 키나 로컬 모델로 작동하기 때문입니다. PromptQuorum은 가격을 찾지 못했습니다.',
+          '약관에 따르면 앱은 설치 시와 실행 시 사용 통계(무작위 설치 ID, 버전, 운영체제, 아키텍처, 패키지 형식, 언어)를 보내며 이를 "끌 수 없습니다". 방침은 여기에 프롬프트나 캐릭터가 포함되지 않는다고 설명합니다. 사용 중인 제공업체 같은 추가 통계는 선택 사항입니다. 웹사이트는 Google Analytics를 사용하며, EU, 영국, 스위스에서는 동의를 받습니다. 변경 기록에는 Rin Chat 구독도 나와 있습니다. 요금제가 있는 로그인 계정에는 앱에 \'요금제\' 항목과 호스팅 모델을 쓰는 Rin Chat 제공업체가 표시됩니다. 홈페이지(2026년 12월 23일에 읽은 내용)는 여전히 모든 기능이 열려 있고 구독도 메시지 제한도 없다고 밝히며, PromptQuorum은 가격 페이지를 찾지 못했습니다. 개발사는 2026년 11월 22일에 이 서비스가 Rin Chat의 어떤 부분도 유료화하지 않고 필수가 되지도 않을 것이라고 밝혔습니다. 모든 기능이 본인의 API 키나 로컬 모델로 작동하기 때문입니다.',
+          '개인정보 처리방침(2026년 12월 13일 시행)에는 선택형 Rin Chat 계정(이메일 주소, 비밀번호 해시, 표시 이름)과, 뉴욕의 릴레이 서버를 거치는 멀티플레이어 및 기기 간 동기화가 추가되어 있습니다. 방침에 따르면 릴레이는 암호화된 내용을 읽을 수 없고, 암호화된 동기화 내용은 사흘 뒤 릴레이에서 삭제됩니다. 웹사이트, 설치 파일, 계정에는 네덜란드의 Consul Hosting을 명시하며, 프롬프트는 여전히 기기에서 제공업체로 직접 전송된다고 밝힙니다. PromptQuorum은 이 중 어느 것도 확인하지 못했습니다.',
           '라이선스상 Rin Chat은 독점 소프트웨어이며 개인용, 비상업적 용도로 무료이고, 사용자는 만 18세 이상이어야 합니다. 앱은 비공개 소스이고 PromptQuorum은 저장 방식이나 네트워크 트래픽을 점검하지 않았으므로, 이 중 어느 것도 확인된 것이 아닙니다.',
         ],
       },
@@ -3361,8 +3484,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '활발한 개발',
-            '실제 사용에서의 의미': '버전 1.0.4가 2026년 11월 20일자입니다.',
-            '한계 / 주의점': '여전히 오픈 베타로 표시되어 있어 미흡한 부분이 있을 수 있습니다.',
+            '실제 사용에서의 의미': '버전 1.1.9가 2026년 12월 23일자입니다.',
+            '한계 / 주의점': '릴리스가 잦아 기능이 빠르게 바뀝니다.',
           },
         ],
       },
@@ -3417,7 +3540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'from-the-maker',
         title: '개발사의 말',
         content: [
-          'Rin Chat 개발사는 2026년 11월 22일에 이 리뷰를 읽고 공정하고 꼼꼼하다고 평가했으며, 여기에 반영된 정정 사항을 보내 왔습니다. 아직 공개적으로 발표되지 않은 선택형 구독(언급해도 좋다고 합니다), 원격 접속을 통한 휴대폰·태블릿 사용과 비공개 테스트 중인 Android 앱, 다섯 가지가 아닌 일곱 가지 인터페이스 언어, 소스 코드 없이 암호화를 확인하는 방법, 메모리 기능, 추가 가져오기 형식입니다. 아래 글은 개발사 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.',
+          'Rin Chat 개발사는 2026년 11월 22일에 이 리뷰를 읽고 공정하고 꼼꼼하다고 평가했으며, 여기에 반영된 정정 사항을 보내 왔습니다. 당시 아직 공개적으로 발표되지 않았던 선택형 구독(언급해도 좋다고 했습니다), 원격 접속을 통한 휴대폰·태블릿 사용과 당시 비공개 테스트 중이던 Android 앱, 다섯 가지가 아닌 일곱 가지 인터페이스 언어, 소스 코드 없이 암호화를 확인하는 방법, 메모리 기능, 추가 가져오기 형식입니다. 아래 글은 개발사 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.',
           '“저는 SillyTavern의 Discord와 Reddit을 관리하고 SillyTavern용 첫 간단한 설치 프로그램([sillyTavernSimpleLauncher](https://github.com/blueprintCoding/sillyTavernSimpleLauncher))을 만드는 일로 시작했으며, 이후 SillyTavern 개발자들 및 DeffColony와 함께 명령줄 설치·업데이트 도구인 SillyTavern Launcher를 작업한 뒤 제 프로젝트로 넘어갔습니다.”',
           '“저는 AI 캐릭터 카드를 공유하고 평가하는 사이트 [aicharactercards.com](https://aicharactercards.com/)를 만들었고, 그 카드를 쓰고 싶지만 채팅 앱을 실행하지 못하는 사람들을 계속 만났습니다. 그래서 이를 해결하려고 Rin Chat을 만들었습니다. 설치가 쉽고, 개인정보 보호와 보안에 중점을 두며, 더 나은 카드 형식, 진짜 메모리, 카드 포지, 어드벤처 모드로 롤플레이를 앞으로 나아가게 합니다.”',
           '“저 혼자이며 자체 자금으로 운영합니다. 다음 계획은 Android, macOS, 그리고 문서 스타일과 카드에 담기는 채팅 스타일을 통한 더 몰입감 있는 카드입니다.”',
@@ -3439,7 +3562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Rin Chat을 쓰지 말아야 할 사용자',
         items: [
           '**오픈 소스 코드가 필요한 사용자.** 앱은 독점 소프트웨어입니다.',
-          '**Mac 사용자와 지금 당장 네이티브 휴대폰 앱이 필요한 사용자.** macOS 빌드가 없고 개발사에 따르면 Android 앱은 비공개 테스트 중입니다. 휴대폰이나 태블릿 브라우저에서는 원격 접속을 쓸 수 있습니다.',
+          '**Mac 사용자와 지금 당장 네이티브 휴대폰 앱이 필요한 사용자.** macOS 빌드가 없고 개발사의 비교 페이지에 따르면 Android 앱은 테스트 중이며 아직 공개되지 않았습니다. 휴대폰이나 태블릿 브라우저에서는 원격 접속을 쓸 수 있습니다.',
           '**상업적 사용자.** 라이선스는 개인용, 비상업적 용도만 허용합니다.',
           '**텔레메트리가 전혀 없어야 하는 사용자.** 약관은 기본 사용 통계를 끌 수 없다고 밝힙니다.',
         ],
@@ -3454,7 +3577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rin Chat은 무료입니까?',
-            a: '홈페이지는 체험판이나 계정 없이 모든 기능이 열려 있다고 밝힙니다. 개발사에 따르면 아직 발표되지 않은 호스팅 모델 선택형 구독은 필수가 되지 않으며 Rin Chat의 어떤 부분도 유료화하지 않습니다. 가격은 찾지 못했습니다.',
+            a: '홈페이지(2026년 12월 23일에 읽은 내용)는 체험판, 계정, 구독 없이 모든 기능이 열려 있다고 밝힙니다. 변경 기록에는 요금제가 있는 계정용 Rin Chat 구독도 나와 있지만 가격 페이지는 찾지 못했습니다. 개발사는 2026년 11월 22일에 그런 서비스는 필수가 되지 않으며 Rin Chat의 어떤 부분도 유료화하지 않는다고 밝혔습니다.',
           },
           {
             q: 'SillyTavern 카드를 쓸 수 있습니까?',
@@ -3462,7 +3585,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac이나 Android 버전이 있습니까?',
-            a: '네이티브 앱으로는 아직 없습니다. 개발사에 따르면 macOS는 일정 없이 작업 중이고, Android 앱은 Google Play에서 비공개 테스트 중이며 2026년 11월 22일부터 약 2주 안에 공개될 예정입니다. 휴대폰과 태블릿에서는 컴퓨터에서 휴대폰 브라우저로 앱을 제공하는 원격 접속으로 이미 Rin Chat을 쓸 수 있습니다.',
+            a: '네이티브 앱으로는 아직 없습니다. 개발사에 따르면 macOS는 일정 없이 작업 중입니다. Android 앱에 대해 개발사는 2026년 11월 22일에 약 2주 안에 공개될 것이라고 했지만, 다운로드 페이지(2026년 12월 23일에 읽은 내용)에는 Android 빌드가 없고 개발사의 SillyTavern 비교 페이지는 앱이 테스트 중이며 아직 공개되지 않았다고 밝힙니다. 휴대폰과 태블릿에서는 컴퓨터에서 휴대폰 브라우저로 앱을 제공하는 원격 접속으로 이미 Rin Chat을 쓸 수 있습니다.',
+          },
+          {
+            q: 'Rin Chat은 내려받아도 안전합니까?',
+            a: 'PromptQuorum은 설치 파일을 검사하거나 테스트하지 않았으므로 판단할 수 없습니다. 개발사의 다운로드 페이지에 따르면 Windows 설치 파일에는 아직 코드 서명이 없어 Windows SmartScreen이 알 수 없는 게시자라고 경고하며, 멀티플레이어가 추가된 버전 1.1.1부터 일부 백신 프로그램이 경고를 낸 적이 있습니다. 개발사는 Windows 설치 파일 1.1.2가 VirusTotal의 65개 엔진에서 모두 깨끗하게 나왔다고 밝히고, 그 파일의 SHA-256 해시를 공개해 내려받은 파일과 대조할 수 있게 합니다. 앱은 비공개 소스이므로 코드를 확인할 수 없습니다.',
+          },
+          {
+            q: 'Rin Chat과 SillyTavern은 어떻게 다릅니까?',
+            a: 'Rin Chat은 설치 파일로 제공되는 비공개 소스 데스크톱 앱으로 SillyTavern 카드를 열 수 있으며, 개발사에 따르면 SillyTavern 사용자 폴더(캐릭터, 채팅, 그룹 채팅, 로어북, 페르소나, 프리셋)를 옮겨 올 수도 있습니다. API 키는 복사되지 않습니다. SillyTavern은 직접 호스팅하는 오픈 소스 프런트엔드로 맞춤화가 더 깊습니다. 개발사의 비교 페이지는 Rin Chat의 한계로 macOS 빌드 없음, 아직 휴대폰용 앱 없음, 작은 확장 기능 목록, 원시 텍스트 완성이 아닌 채팅 완성 API 중심의 설계를 꼽습니다. PromptQuorum은 이전 기능을 테스트하지 않았고 이 설명도 확인하지 못했습니다.',
           },
           {
             q: 'Rin Chat은 누가 만듭니까?',
@@ -3474,8 +3605,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content: [
-          'Rin Chat은 SillyTavern과 AI Character Cards 파일을 열고, 데이터를 컴퓨터에 암호화해 보관하며, 주사위와 능력치까지 더한 캐릭터 채팅용 패키지 앱을 Windows나 Linux에서 쓰고 싶다면 잘 맞습니다. 2026년 11월 20일에 버전 1.0.4를 출시했습니다. 개발사가 이 리뷰를 읽고 정정 사항을 보내 왔으며, 모두 반영되었습니다.',
-          '주의할 점은 비공개 소스, 필수 사용 통계, 서명되지 않은 Windows 설치 파일, Mac 빌드 없음, 아직 비공개 테스트 중인 Android 앱, 오픈 베타 표시, 그리고 PromptQuorum이 확인하지 못한 주장입니다. 큰 라이브러리를 옮기기 전에 카드 하나와 로컬 백엔드로 먼저 써 보십시오.',
+          'Rin Chat은 SillyTavern과 AI Character Cards 파일을 열고, 데이터를 컴퓨터에 암호화해 보관하며, 주사위와 능력치까지 더한 캐릭터 채팅용 패키지 앱을 Windows나 Linux에서 쓰고 싶다면 잘 맞습니다. 최신 버전 1.1.9는 2026년 12월 23일자입니다. 개발사는 2026년 11월 22일에 이 리뷰를 읽고 정정 사항을 보내 왔으며, 정정은 반영되었습니다.',
+          '주의할 점은 비공개 소스, 필수 사용 통계, 서명되지 않은 Windows 설치 파일, Mac 빌드 없음, 아직 공개되지 않은 Android 앱, 그리고 PromptQuorum이 확인하지 못한 주장입니다. 큰 라이브러리를 옮기기 전에 카드 하나와 로컬 백엔드로 먼저 써 보십시오.',
         ],
       },
       sources: {
@@ -3484,9 +3615,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Rin Chat 웹사이트](https://rin.chat/) — 개요, 기능, FAQ.',
           '[다운로드 페이지](https://rin.chat/download/) — 플랫폼과 설치 파일.',
-          '[변경 기록](https://rin.chat/changelog) — 버전 1.0.4와 릴리스 날짜.',
+          '[변경 기록](https://rin.chat/changelog) — 2026년 12월 23일자 버전 1.1.9와 릴리스 날짜.',
           '[기능](https://rin.chat/features/) 및 [빠른 시작](https://rin.chat/quickstart/) — 카드 형식, 백엔드, 설정.',
-          '[개인정보 처리방침](https://rin.chat/privacy/), [약관](https://rin.chat/terms/), [라이선스](https://rin.chat/license/) — 데이터 처리, 통계, 준거법, 라이선스.',
+          '[개인정보 처리방침](https://rin.chat/privacy/), [약관](https://rin.chat/terms/), [라이선스](https://rin.chat/license/) — 데이터 처리, 통계, 준거법, 라이선스. 개인정보 처리방침과 약관은 2026년 12월 13일부터 시행됩니다.',
+          '[Rin Chat과 SillyTavern 비교](https://rin.chat/sillytavern-alternative/) — 개발사가 직접 쓴 비교로, 그곳에 적힌 한계도 담겨 있습니다.',
           '[문의 페이지](https://rin.chat/contact/) — 회사 정보.',
         ],
       },
