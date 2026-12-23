@@ -138796,5 +138796,163 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "80868fc8-be48-4c08-a040-2877b51fe9e0",
+    "slug": "balcony-solar/hoymiles-microinverter-balcony-solar",
+    "date": "2026-12-23T20:29:20.150Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Hoymiles: Balcony Solar Microinverter Company Profile",
+        "new": "Hoymiles: Balcony Solar Microinverter and Storage Company Profile"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Hoymiles Balcony Solar Microinverter Profile",
+        "new": "Hoymiles Profile: Balcony Solar Inverters and Storage"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Hoymiles: history, ownership, and microinverter product range for balcony solar.",
+        "new": "Hoymiles company profile for balcony solar: founding, STAR Market listing, microinverter and storage lineup, with sources read on 23 December 2026."
+      },
+      {
+        "field": "de.title",
+        "old": "Hoymiles: Firmenprofil zum Mikrowechselrichter für Balkonkraftwerke",
+        "new": "Hoymiles: Firmenprofil mit Mikrowechselrichtern und Speichern"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Hoymiles: Mikrowechselrichter-Profil für Balkonkraftwerke",
+        "new": "Hoymiles: Hersteller, Speicher und Mikrowechselrichter"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firmenprofil zu Hoymiles: Unternehmensgeschichte, Eigentümerstruktur und die Mikrowechselrichter-Produktpalette für Balkonkraftwerke im Überblick.",
+        "new": "Hoymiles-Profil: Hersteller, Mikrowechselrichter, Speicher und Partner für Balkonkraftwerke; Quellen gelesen am 23. Dezember 2026, ohne Händlerliste."
+      },
+      {
+        "field": "fr.title",
+        "old": "Hoymiles : profil d\\'entreprise du fabricant de micro-onduleurs solaires pour balcon",
+        "new": "Hoymiles : profil de l\\'entreprise, micro-onduleurs et stockage"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Profil Hoymiles : micro-onduleur solaire pour balcon",
+        "new": "Hoymiles : fabricant de micro-onduleurs et de stockage"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil d\\'entreprise Hoymiles : historique, actionnariat et gamme complète de micro-onduleurs solaires pour installations solaires de balcon.",
+        "new": "Profil de Hoymiles pour le solaire de balcon : fondation, cotation au STAR Market, micro-onduleurs et stockage, avec des sources lues le 23 décembre 2026."
+      },
+      {
+        "field": "ja.title",
+        "old": "Hoymiles(ホイマイルズ):ベランダ太陽光発電用マイクロインバーター企業プロファイル",
+        "new": "Hoymiles：マイクロインバーターと蓄電池の会社概要"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Hoymilesベランダ太陽光マイクロインバーター企業紹介",
+        "new": "Hoymiles会社概要：マイクロインバーターと蓄電池"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Hoymilesの企業プロファイルです。設立の経緯、株主構成、そしてベランダ太陽光発電向けマイクロインバーター製品ラインアップを詳しく解説します。",
+        "new": "ベランダ太陽光向けHoymilesの会社概要です。設立、STAR市場への上場、マイクロインバーターと蓄電池の製品群を、2026年12月23日に読み取った情報源で整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Hoymiles:阳台光伏微型逆变器企业简介",
+        "new": "Hoymiles：微型逆变器与储能公司简介"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Hoymiles阳台光伏微型逆变器公司简介",
+        "new": "Hoymiles简介：微型逆变器、储能系统与认证状态"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Hoymiles公司简介:成立历史、股权结构,以及面向阳台光伏发电的微型逆变器产品系列详细介绍,帮助读者全面了解这家逆变器制造商。",
+        "new": "阳台光伏方向的Hoymiles公司简介：成立时间、科创板上市、微型逆变器与储能产品线、UL 3700认证状态，资料均读取于2026年12月23日并注明来源。"
+      },
+      {
+        "field": "es.title",
+        "old": "Hoymiles: perfil de empresa del microinversor solar de balcón",
+        "new": "Hoymiles: perfil de la empresa, microinversores y almacenamiento"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Perfil de Hoymiles: microinversor solar de balcón",
+        "new": "Hoymiles: fabricante de microinversores y baterías"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de empresa de Hoymiles: historia, estructura de propiedad y la gama completa de microinversores para energía solar de balcón.",
+        "new": "Perfil de Hoymiles para energía solar de balcón: fundación, cotización, microinversores y almacenamiento, con fuentes leídas el 23 de diciembre de 2026."
+      },
+      {
+        "field": "pt.title",
+        "old": "Hoymiles: perfil da empresa de microinversores para energia solar de varanda",
+        "new": "Hoymiles: perfil da empresa, microinversores e armazenamento"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Perfil da Hoymiles: microinversor solar de varanda",
+        "new": "Hoymiles: fabricante de microinversores e baterias"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Hoymiles: histórico, estrutura societária e a linha completa de microinversores para sistemas de energia solar de varanda.",
+        "new": "Perfil da Hoymiles para energia solar de varanda: fundação, listagem, microinversores e armazenamento, com fontes lidas em 23 de dezembro de 2026."
+      },
+      {
+        "field": "ar.title",
+        "old": "Hoymiles: ملف الشركة المصنّعة لعاكسات الطاقة الشمسية الصغيرة للشرفات",
+        "new": "Hoymiles: نبذة عن الشركة والمحولات الدقيقة والتخزين"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "ملف شركة Hoymiles لعاكسات الطاقة الشمسية للشرفات",
+        "new": "نبذة عن Hoymiles: محولات دقيقة وتخزين للطاقة"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي بشركة Hoymiles: التاريخ، الملكية، ومجموعة منتجات عاكسات الطاقة الشمسية الصغيرة (Microinverter) للشرفات.",
+        "new": "نبذة عن شركة Hoymiles للطاقة الشمسية على الشرفات: سنة التأسيس والإدراج في STAR Market والمحولات الدقيقة والتخزين، بمصادر قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.title",
+        "old": "Hoymiles: 발코니 태양광용 마이크로인버터 기업 프로필",
+        "new": "Hoymiles: 마이크로인버터와 저장장치 기업 소개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Hoymiles 발코니 태양광 마이크로인버터 기업 프로필",
+        "new": "Hoymiles 기업 소개: 마이크로인버터와 저장장치"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Hoymiles의 기업 프로필입니다. 설립 연혁, 소유 구조, 그리고 발코니 태양광 발전용 마이크로인버터 제품 라인업을 자세히 정리했습니다.",
+        "new": "베란다 태양광용 Hoymiles 기업 소개입니다. 설립, STAR 시장 상장, 마이크로인버터와 저장장치 제품군을 2026년 12월 23일에 읽은 출처로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh from primary sources: pure-microinverter claim removed, storage and UL 3700 CSA certificate copy added, DE meta adapted to hersteller/speicher/grosshaendler/partner",
+    "queries": [
+      "hoymiles",
+      "hoymiles hersteller",
+      "hoymiles großhändler",
+      "hoymiles speicher",
+      "hoymiles partner"
+    ],
+    "baseline": {
+      "position": 7.66,
+      "impressions": 256,
+      "clicks": 2,
+      "ctr": 0.0078125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
