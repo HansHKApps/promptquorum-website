@@ -2719,6 +2719,11 @@
     "urlSlug": "moltis-review",
     "url": "/power-local-llm/moltis-review"
   },
+  "agenvoy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agenvoy-review",
+    "url": "/power-local-llm/agenvoy-review"
+  },
   "laya": {
     "cluster": "power-local-llm",
     "urlSlug": "laya-review",
