@@ -3873,6 +3873,24 @@
       ],
       "images": []
     },
+    "how-to-write-a-system-prompt": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": "2026-12-23",
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "gpt-claude-gemini-which-model": {
       "dateModified": null,
       "lastFactChecked": null,
@@ -6222,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 565 listed projects."
+          "title": "The 14 categories of the directory, covering 566 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -7403,7 +7421,7 @@
       "images": []
     },
     "animatediff-video-generation-guide-2026": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -17362,6 +17380,24 @@
       "images": []
     },
     "aipoch-open-science-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "munder-difflin-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
