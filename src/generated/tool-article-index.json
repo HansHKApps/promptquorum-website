@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 54,
+    "totalCount": 55,
     "capped": true
   },
   "Atlarix": {
@@ -3129,6 +3129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "wake-review",
         "title": "Wake Review: Search and Resume Your Coding-Agent Sessions",
         "url": "/power-local-llm/wake-review",
@@ -3166,17 +3174,9 @@
         "url": "/power-local-llm/solomd-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "longmemory-review",
-        "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
-        "url": "/power-local-llm/longmemory-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3552,7 +3552,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 50,
+    "totalCount": 51,
     "capped": true
   },
   "ShellGPT": {
@@ -9132,7 +9132,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 42,
+    "totalCount": 43,
     "capped": true
   },
   "MaxKB": {
@@ -15624,7 +15624,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 344,
+    "totalCount": 345,
     "capped": true
   },
   "Qdrant": {
@@ -22313,6 +22313,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "TabPilot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "opcode": {
     "articles": [
       {
@@ -22322,9 +22336,17 @@
         "url": "/power-local-llm/opcode-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Emdash": {
@@ -22339,6 +22361,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "rapr-ai-review",
         "title": "RAPR AI Review: Local Desktop Command Center for Ollama, Claude and Gemini",
         "url": "/power-local-llm/rapr-ai-review",
@@ -22346,7 +22376,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Sim": {
@@ -22357,6 +22387,14 @@
         "title": "Sim Review: Open-Source AI Agent Workflow Builder You Can Self-Host",
         "url": "/power-local-llm/sim-review",
         "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -22380,6 +22418,14 @@
         "slug": "kokoro-vs-elevenlabs",
         "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
         "url": "/power-local-llm/kokoro-vs-elevenlabs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       },
@@ -22414,25 +22460,9 @@
         "url": "/power-local-llm/best-ai-courses-certifications-2026",
         "dateModified": "2026-12-20",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "continue-dev-vs-cline-vs-aider-local",
-        "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
-        "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "unstructured-review",
-        "title": "Unstructured Review: Open-Source Document ETL Library for RAG",
-        "url": "/power-local-llm/unstructured-review",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 92,
+    "totalCount": 94,
     "capped": true
   },
   "Chatwoot": {

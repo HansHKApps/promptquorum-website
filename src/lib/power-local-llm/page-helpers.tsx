@@ -1139,6 +1139,7 @@ const HUB_THEMES: Array<{
       'local-operator-review',
       'browser-use-review',
       'nanobrowser-review',
+      'tabpilot-review',
       'pagegrok-review',
       'localmcp-review',
       'self-hosted-ai-starter-kit-review',

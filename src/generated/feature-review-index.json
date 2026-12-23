@@ -2849,6 +2849,11 @@
     "urlSlug": "typebot-review",
     "url": "/power-local-llm/typebot-review"
   },
+  "tabpilot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tabpilot-review",
+    "url": "/power-local-llm/tabpilot-review"
+  },
   "opcode": {
     "cluster": "power-local-llm",
     "urlSlug": "opcode-review",
