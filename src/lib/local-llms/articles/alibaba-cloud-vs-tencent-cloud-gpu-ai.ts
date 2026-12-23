@@ -22,14 +22,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AutoDL Pricing 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU',
     seoTitle: 'Alibaba Cloud GPU Pricing 2026 vs Tencent & AutoDL',
     metaDescription:
-      'Alibaba Cloud GPU pricing vs Tencent Cloud TI and AutoDL: A100, RTX 4090 and H100 rates in ¥ and USD, read on 23 December 2026, with price-rise notices.',
+      'Alibaba Cloud GPU pricing vs Tencent Cloud TI and AutoDL: A100, RTX 4090, H100 rates in ¥ and USD (AutoDL via a third-party tracker), plus price rises.',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-en.webp',
     twitterDescription:
-      'AutoDL has the lowest reported rates in this comparison; Alibaba Cloud PAI is tuned for Qwen; Tencent Cloud TI integrates with WeChat. Rates read on 23 December 2026.',
+      'AutoDL has the lowest reported rates in this comparison; Alibaba Cloud PAI is tuned for Qwen; Tencent Cloud TI integrates with WeChat. AutoDL rates come from a third-party tracker.',
     affiliateDisclosure: true,
     affiliatePage: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Get Alibaba Cloud offer →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'From ¥3.72/hr', label: 'Try Tencent Cloud →' },
     ],
@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI list price, one A100: ¥31.50/hr (~$4.69); one RTX 4090: ¥16.51/hr (~$2.46) (price page dated 26 November 2026)',
           'Alibaba Cloud: no per-GPU list price on the PAI and ECS pages read; its notice raises AI compute prices from 18 April 2026',
           'Data location follows the region you choose; products serving users in China should check PIPL transfer rules (see the Compliance section)',
-          'AutoDL top-ups: WeChat, Alipay or bank transfer; Alibaba Cloud International lists international cards (Alibaba\'s payment guide, read on 23 December 2026; availability varies by region). Foreigners can link a card to Alipay with a passport and a foreign phone number.',
+          'AutoDL top-ups: WeChat, Alipay or bank transfer; Alibaba Cloud International lists international cards (Alibaba\'s payment guide, read on 23 December 2026; availability varies by region). Alipay may accept a passport and a foreign phone number for linking a card; its in-app rules decide (see the FAQ).',
         ],
         updatedDate: '2026-12',
       },
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI Platform integrates with WeChat and the Tencent ecosystem; a fit for teams building WeChat Mini Programs with AI features.',
           'Tencent Cloud TI list prices (page dated 26 November 2026): one A100 ¥31.50/hr, one RTX 4090 ¥16.51/hr, one T4 ¥9.55/hr. The Alibaba Cloud pages read list no per-GPU price.',
           'Price rises: Alibaba Cloud\'s notice raises AI compute prices from 18 April 2026; Tencent Cloud\'s notice applies 5% to listed AI compute families from 9 May 2026.',
-          'For Western developers accessing Chinese cloud: Alibaba Cloud International lists international credit cards and an English-language console (Alibaba\'s payment guide, read on 23 December 2026; availability varies by region, prepaid cards excluded). AutoDL\'s top-up page lists WeChat, Alipay and bank transfer, and the China-domestic portals of Alibaba Cloud and Tencent Cloud expect a Chinese bank card or Alipay — but Alipay itself doesn\'t require a Chinese bank account (a passport, foreign phone number, and linked international card are enough).',
+          'For Western developers accessing Chinese cloud: Alibaba Cloud International lists international credit cards and an English-language console (Alibaba\'s payment guide, read on 23 December 2026; availability varies by region, prepaid cards excluded). AutoDL\'s top-up page lists WeChat, Alipay and bank transfer, and the China-domestic portals of Alibaba Cloud and Tencent Cloud expect a Chinese bank card or Alipay — Alipay may accept a passport, a foreign phone number and a linked international card instead; Alipay\'s in-app rules decide whether your card qualifies (see the FAQ).',
           'Data location follows the region you pick. Keeping data in mainland China does not by itself make a product PIPL- or GDPR-compliant and does not help EU-regulated workloads; see the Data Residency section.',
           'Free credit: AutoDL\'s documentation describes a 30-day membership for new users and a third-party tracker lists ¥10 credit; Alibaba Cloud and Tencent Cloud offers change, so read the signup page.',
         ],
@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Product links, no current affiliate relationship — PromptQuorum earns no commission on these clicks (see disclosure above). Rates read on 23 December 2026; AutoDL figures come from a third-party tracker last verified 21 April 2026.',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Get Alibaba Cloud offer →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'From ¥3.72/hr', label: 'Try Tencent Cloud →' },
         ],
@@ -129,14 +129,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com) reports the lowest per-GPU-hour rates in this comparison** — billed per second, no contract (AutoDL billing documentation, read on 23 December 2026). Best fit for budget-conscious developers and burst fine-tuning. The documentation read describes no datacenter SLA, which is the trade-off to weigh.',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com) offers Qwen-oriented inference tooling** — Alibaba\'s documentation (read on 23 December 2026) describes its [BladeLLM engine](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/) as developed by the Alibaba Cloud PAI team and optimized for the Qwen series, and PAI-EAS ran Qwen2.5-72B 20–30% faster than standard Ollama on the same hardware in the table below. Best fit for production Qwen inference and Alibaba-ecosystem teams.',
           '**[Tencent Cloud TI](https://cloud.tencent.com/product/gpu) integrates with WeChat and WeCom** — a fit for teams building WeChat Mini Programs or WeCom AI features. Its [pay-as-you-go list](https://cloud.tencent.com/document/product/851/41239) (page dated 26 November 2026) starts at ¥3.72/hr for a quarter T4 and reaches ¥31.50/hr for one A100.',
-          '**AutoDL ([autodl.com](https://www.autodl.com)):** Community GPU cloud used by individual researchers and startups. The [recharge page](https://www.autodl.com/docs/price/) (read on 23 December 2026) lists WeChat, Alipay and corporate bank transfer, with PayPal listed as coming soon. Offers RTX 3090/4090, A100 and H100 per the tracker. Console is Chinese-only.',
+          '**AutoDL ([autodl.com](https://www.autodl.com)):** Community GPU cloud used by individual researchers and startups. The [recharge page](https://www.autodl.com/docs/price/) (read on 23 December 2026) lists WeChat, Alipay and corporate bank transfer, with PayPal listed as coming soon. Offers RTX 3090/4090, A100 and H100 per the tracker. The AutoDL pages read were in Chinese only.',
           '**Alibaba Cloud PAI ([aliyun.com/product/bigdata/learn](https://www.aliyun.com/product/bigdata/learn)):** Enterprise-grade ML platform with Qwen-optimized inference. Owned by Alibaba Group — same company behind Qwen models. Integrates with the Alibaba ecosystem (DingTalk, OSS storage). International credit cards accepted via Alibaba Cloud International portal.',
           '**Tencent Cloud TI Platform ([cloud.tencent.com/product/tione](https://cloud.tencent.com/product/tione)):** ML platform integrated with WeChat and WeCom, for teams building consumer AI products in the Tencent ecosystem.',
           '**Baidu AI Cloud ([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)):** Integrated with ERNIE Bot and the Baidu search ecosystem. Relevant for document AI and search-augmented workflows; this page did not compare Baidu GPU rental prices, so confirm rates on Baidu\'s own pricing page before deciding.',
           '**Regions outside mainland China:** Alibaba Cloud\'s [regions page](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones) (dated 11 December 2026) lists Seoul (ap-northeast-2), Tokyo (ap-northeast-1), Frankfurt (eu-central-1) and Singapore (ap-southeast-1). GPU instance availability varies by region, so check the console for the family you need.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Get Alibaba Cloud offer →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'From ¥3.72/hr', label: 'Try Tencent Cloud →' },
         ],
@@ -149,8 +149,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL per-hour (¥)', 'USD approx.', 'Typical use'],
         rows: [
           { '0': 'RTX 3090', '1': '24 GB', '2': '¥1.68/hr', '3': '~$0.25', '4': '7B–13B inference, small fine-tunes' },
-          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3.49/hr', '3': '~$0.52', '4': 'Fastest single-card for 7B–32B, best value' },
-          { '0': 'A100', '1': '40 GB', '2': '¥3.45/hr (earlier listing, undated, not on tracker)', '3': '~$0.51', '4': 'Quantized 70B inference, mid-size fine-tuning' },
+          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3.49/hr', '3': '~$0.52', '4': 'Single card for 7B–32B inference and fine-tuning' },
+          { '0': 'A100', '1': '40 GB', '2': '¥3.45/hr (earlier listing, undated, not on tracker)', '3': '~$0.51', '4': 'Quantized models up to ~32B, mid-size fine-tuning' },
           { '0': 'A100', '1': '80 GB', '2': '¥5.98/hr', '3': '~$0.89', '4': '70B-class models at 4-bit, Qwen2.5-72B single-card' },
           { '0': 'H100', '1': '80 GB', '2': '¥12.98/hr', '3': '~$1.93', '4': 'High-throughput production inference' },
         ],
@@ -158,11 +158,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'These AutoDL figures come from a third-party tracker (yangmao.ai, which dates its data 21 April 2026), not from AutoDL\'s login-gated price list (the A100 40 GB rate is from an earlier undated AutoDL listing and is not on the tracker); confirm the live rate on [AutoDL\'s billing page](https://www.autodl.com/docs/price/), which points to the price shown on the site. Price rises elsewhere: Alibaba Cloud\'s [price notice](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef) raises AI compute prices from 18 April 2026 and [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/) (18 March 2026) reported increases of up to 34%; Tencent Cloud\'s [notice](https://www.tencentcloud.com/announce/detail/101085) applies 5% to listed AI compute families from 9 May 2026, with existing orders unchanged until renewal. → [Check current AutoDL GPU prices](https://www.autodl.com)',
         items: [
           '**Billing model:** Pay-as-you-go is billed per second while the instance is powered on, whether or not the GPU is busy, and the GPU is not reserved after shutdown. Prepaid day, week or month plans reserve the GPU (AutoDL billing documentation, read on 23 December 2026). Top-ups: WeChat, Alipay or corporate bank transfer. For new users, AutoDL\'s coupon documentation describes a 30-day membership and the tracker lists ¥10 credit.',
-          '**AutoDL vs similar compute platforms:** For Chinese workloads, Featurize and Hengyuan Cloud (恒源云) offer comparable per-minute billing and community images; 智星云 (Zhixingyun) is another community GPU rental; compare its current rates on its own site. For international access with card payment, Vast.ai (marketplace) and Runpod (pre-built templates) are the closest equivalents.',
+          '**AutoDL vs similar compute platforms:** Featurize, Hengyuan Cloud (恒源云) and 智星云 (Zhixingyun) are other community GPU rental platforms; compare their current billing terms and rates on their own sites. For international access with card payment, Vast.ai (marketplace) and Runpod (pre-built templates) are the closest equivalents.',
           '**When AutoDL fits:** development, burst fine-tuning and cost-sensitive batch inference, where powering an instance on and off per job matches the billing. For availability commitments, compare the service terms of Alibaba Cloud PAI and Tencent Cloud TI, which are managed platforms.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
         ],
       },
       pricing: {
@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Sources, read on 23 December 2026: AutoDL rates from the tracker yangmao.ai (last verified 21 April 2026; the A10 and A100 40 GB rates are from an earlier undated AutoDL listing and are not on the tracker); Tencent Cloud TI from its [pay-as-you-go list](https://cloud.tencent.com/document/product/851/41239) (page dated 26 November 2026); Alibaba Cloud from the PAI billing pages and the [ECS GPU instance families](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) page (dated 7 December 2026), which describe families and billing formulas without a per-GPU price. A user-contributed Alibaba Developer Community post (10 July 2026, not an official source) lists gn7i A10 at ¥8–12/hr and gn8v H100 at ¥80–120/hr. Tencent\'s RTX 3090 price covers an 8-card node. → [Compare pricing on AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Get Alibaba Cloud offer →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: 'From ¥3.72/hr', label: 'Try Tencent Cloud TI Platform →' },
         ],
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'If Qwen is your primary workload, the 20–30% speedup on Alibaba Cloud PAI may justify a higher hourly price; compare it with the rates in your own console. → [Get Alibaba Cloud offer](https://www.alibabacloud.com). If hourly cost is the primary concern and the speed difference does not matter for your use case, AutoDL running vLLM (19–24 tok/s in the table) is the lower-rate option on the figures above. → [Check AutoDL GPU prices](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Get Alibaba Cloud offer →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
         ],
       },
       compliance: {
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'AutoDL pay-as-you-go is billed while the instance is powered on; stop the instance to stop charges (the GPU is not reserved after shutdown). Prepaid plans reserve the GPU and are described as relatively cheaper in AutoDL billing documentation read on 23 December 2026. Want to start with a few hours instead of committing to a day or a week? → [Check current GPU availability on AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU availability →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU availability →' },
         ],
       },
       setup: {
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Each provider has a different onboarding flow.** The steps below cover all three. Already decided which provider fits your workload? → [Check AutoDL GPU prices](https://www.autodl.com) · Get Alibaba Cloud offer · Try Tencent Cloud — otherwise, follow the setup steps below.',
         numberedItems: [
-          { title: 'AutoDL: Register at [autodl.com](https://www.autodl.com) with Alipay/WeChat Pay → Select GPU instance → Clone Qwen environment from community Docker images', whyItMatters: 'AutoDL community hosts pre-built Qwen Docker images — saves 30+ minutes of environment setup. No Chinese bank account needed: foreigners can register Alipay directly with a passport, a foreign phone number, and an international Visa/Mastercard — see the FAQ below.' },
+          { title: 'AutoDL: Register at [autodl.com](https://www.autodl.com) with Alipay/WeChat Pay → Select GPU instance → Clone Qwen environment from community Docker images', whyItMatters: 'AutoDL community hosts pre-built Qwen Docker images — saves 30+ minutes of environment setup. Alipay may accept a passport, a foreign phone number and an international Visa/Mastercard instead of a Chinese bank account; Alipay\'s in-app rules decide — see the FAQ below.' },
           { title: 'Alibaba Cloud PAI: Register at [aliyun.com](https://www.aliyun.com) (or [intl.aliyun.com](https://www.alibabacloud.com) for international) → Activate PAI service → Launch DSW notebook → Select Qwen quick-start environment', whyItMatters: 'PAI offers a Qwen quick-start environment in the DSW notebook; check Alibaba\'s documentation for the current deployment options.' },
           { title: 'Tencent Cloud TI: Register at [cloud.tencent.com](https://cloud.tencent.com) → Activate TI Platform → Create notebook instance → Use Tencent\'s official Qwen/Hunyuan Jupyter templates', whyItMatters: 'Check Tencent\'s TI documentation for which official templates cover WeChat chatbot projects.' },
         ],
@@ -289,7 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr)', label: 'Check AutoDL GPU prices →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'From ¥1.68/hr (~$0.25/hr; tracker, 21 Apr 2026)', label: 'Check AutoDL GPU prices →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Get Alibaba Cloud offer →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'From ¥3.72/hr', label: 'Try Tencent Cloud →' },
         ],
@@ -312,9 +312,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Which Chinese cloud GPU provider is cheapest?', a: 'On the rates read, AutoDL: an A100 80 GB is ¥5.98/hr per a third-party tracker last verified 21 April 2026, against ¥31.50/hr for one A100 on Tencent Cloud TI\'s list (page dated 26 November 2026); Alibaba Cloud lists no per-GPU price on the pages read. The services differ — community GPU rental versus managed platforms — so the rates are not like for like. AutoDL bills per second with no contract. → [Check current AutoDL GPU prices](https://www.autodl.com)' },
           { q: 'Which Chinese cloud GPU provider is best for Qwen?', a: 'Alibaba Cloud PAI. In the table above, PAI-EAS ran Qwen models 20–30% faster than standard Ollama on the same hardware. Alibaba\'s BladeLLM documentation (read on 23 December 2026) describes an inference engine developed by the Alibaba Cloud PAI team and optimized for the Qwen series. → [Get Alibaba Cloud offer](https://www.alibabacloud.com)' },
-          { q: 'Can I use Alibaba Cloud GPU from outside China?', a: 'Yes. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lists international credit cards (Visa, Mastercard, American Express; per Alibaba\'s payment guide, read on 23 December 2026; availability varies by region) and provides an English-language console — in PromptQuorum\'s reading, the simplest onboarding of the three providers for non-Chinese users, since AutoDL\'s top-up page lists WeChat, Alipay and bank transfer and the domestic portals of Alibaba Cloud and Tencent Cloud expect a Chinese bank card or Alipay. The International portal and the China domestic portal use separate accounts and can have different prices. → [Get Alibaba Cloud offer](https://www.alibabacloud.com)' },
+          { q: 'Can I use Alibaba Cloud GPU from outside China?', a: 'Yes. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lists international credit cards (Visa, Mastercard, American Express; per Alibaba\'s payment guide, read on 23 December 2026; availability varies by region) and provides an English-language console — in PromptQuorum\'s reading, the simplest onboarding of the three providers for non-Chinese users, since AutoDL\'s top-up page lists WeChat, Alipay and bank transfer and the domestic portals of Alibaba Cloud and Tencent Cloud expect a Chinese bank card or Alipay. → [Get Alibaba Cloud offer](https://www.alibabacloud.com)' },
           { q: 'How does a foreigner without a Chinese bank account pay with Alipay for AutoDL or Tencent Cloud?', a: 'You don\'t need a Chinese bank account. Register in the Alipay app with a passport and a foreign phone number, then link an eligible international Visa or Mastercard directly; Alipay\'s current in-app rules decide whether your card qualifies. If direct linking fails for your card, Alipay\'s TourCard option lets you prepay from an international card into a 90-day Alipay balance instead. Once Alipay is set up this way, it works the same for AutoDL and Tencent Cloud\'s domestic checkout as a Chinese bank card would. This still only solves payment — it doesn\'t give you an English-language console; for that, use [Alibaba Cloud International](https://www.alibabacloud.com) instead.' },
-          { q: 'Is AutoDL reliable enough for production inference?', a: 'AutoDL positions itself for research and development. Its billing documentation (read on 23 December 2026) describes no SLA, and the GPU is not reserved after shutdown unless you buy a prepaid plan. For production inference with availability commitments, compare the service terms of Alibaba Cloud PAI or Tencent Cloud TI. AutoDL fits fine-tuning runs, development, and cost-sensitive batch processing where an interruption is acceptable.' },
+          { q: 'Is AutoDL reliable enough for production inference?', a: 'AutoDL\'s billing documentation (read on 23 December 2026) describes no SLA, and the GPU is not reserved after shutdown unless you buy a prepaid plan. For production inference with availability commitments, compare the service terms of Alibaba Cloud PAI or Tencent Cloud TI. AutoDL fits fine-tuning runs, development, and cost-sensitive batch processing where an interruption is acceptable.' },
           { q: 'How does Alibaba Cloud\'s Qwen inference compare to running Ollama myself?', a: 'Alibaba Cloud PAI-EAS runs Qwen 20–30% faster than standard Ollama on equivalent hardware, in community-reported benchmarks on the same A100 80 GB / Qwen2.5-72B configuration — not an independent PromptQuorum benchmark. Alibaba\'s BladeLLM documentation (read on 23 December 2026) describes an engine developed by the Alibaba Cloud PAI team and optimized for the Qwen series that "may achieve higher performance and lower GPU memory usage"; it gives no figures.' },
           { q: 'Is there a free tier for testing Chinese cloud GPU?', a: 'AutoDL\'s coupon documentation (read on 23 December 2026) describes a 30-day membership for new users, and a third-party tracker lists ¥10 credit. Alibaba Cloud and Tencent Cloud run new-account credit promotions from time to time (check the current offer on each provider\'s signup page — amounts change and are not guaranteed). The pages read describe no permanently free GPU tier; GPU usage is metered.' },
           { q: 'What is the best GPU for Qwen2.5-72B on Chinese cloud platforms?', a: 'A100 80 GB is the usual single-card choice for Qwen2.5-72B inference with 4-bit quantization (Q4_K_M weights are about 43.5 GB, plus KV cache); BF16 weights need roughly 145 GB, so two or more 80 GB cards. A 40 GB card cannot hold the Q4_K_M weights. H100 80 GB is 25–35% faster than A100 80 GB but costs 2–2.5× more per hour — only worth the premium for sustained high-throughput production workloads.' },
@@ -327,9 +327,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '2026-12-23: Full refresh. AutoDL rates now cite the third-party tracker yangmao.ai because AutoDL\'s own price list is login-gated; added Tencent Cloud TI list prices (page dated 26 November 2026) and the Alibaba and Tencent price notices; removed the AutoDL spot-instance and midnight-discount statements (AutoDL billing documentation describes none), the unsourced Alibaba and Tencent A100/H100 ranges and the DAMO Academy attribution; corrected the USD conversions to ¥6.71/USD and the 7-day A100 80 GB figure; added AutoDL billing and top-up rules, regions outside mainland China and a Tencent A100 cost row.',
           '2026-11-19: Full refresh. AutoDL pricing re-read against the AutoDL price page and an independent aggregator (yangmao.ai, last verified 2026-04-21): H100 80 GB rose from ¥11.98/hr to ¥12.98/hr (changed across the per-hour, per-24h and per-7-day tables); RTX 3090/4090 and A100 40/80 GB rates unchanged. Added sourced market context: Alibaba Cloud raised several compute offerings 5–34% effective 2026-04-18 and Tencent Cloud raised AI-compute list prices 5% effective 2026-05-09 (both via TrendForce, 2026-04-17). designSkin: hub set on all 9 locales. Title and meta description left unchanged.',
-          '2026-08-25 (second pass): Converted every inline "→ provider CTA" mention and bare-domain reference (autodl.com, aliyun.com, cloud.tencent.com, etc.) across all sections and all 9 languages into an actual clickable link — previously these rendered as plain text. Rewrote the three provider recommendation bullets to remove repetitive "🥇 Best X" ad-copy framing in favor of plain fact statements. Added nuance to the pricing comparison explaining that Alibaba Cloud PAI/Tencent Cloud TI don\'t rent consumer-grade cards (the "N/A" rows are a market-segment difference, not a price loss). Rewrote the Data Residency/PIPL section to clarify PIPL is scoped to individuals located in China and is not a substitute for GDPR — moving EU personal data to Chinese servers triggers GDPR\'s own cross-border transfer rules. Added a new FAQ (and matching setup-step note) on how a foreigner without a Chinese bank account can still pay via Alipay (passport + foreign phone number + linked international card, or TourCard as fallback). Re-verified pricing language from "July 2026" to "August 2026" — underlying rates unchanged.',
-          '2026-08-25 (first pass): Full structural refresh — added the Provider Comparison table, AutoDL/Alibaba/Tencent CTAs threaded through pricing, Qwen performance, setup, and verdict sections, a "Best option" column on the GPU pricing table, an hourly/24h/7-day cost projection section, and 2 new FAQ entries. Re-verified AutoDL pricing against two independent sources (AutoDL price-comparison articles, July 2026) — no material change to existing rates. Freshness tier corrected from semi_annual to monthly (GPU cloud pricing content). Confirmed Alibaba Cloud International is a genuine, distinct signup path with its own credit promotions.',
-          '2026-07-01: Added dedicated AutoDL pricing table (A100 80 GB ¥5.98/hr, RTX 4090 from ¥2.68/hr, RTX 3090 from ¥1.68/hr) and an AutoDL-vs-similar-platforms note. Refreshed all comparison pricing to July 2026 from the AutoDL price page.',
+          '2026-08-25 (second pass): Converted every inline "→ provider CTA" mention and bare-domain reference (autodl.com, aliyun.com, cloud.tencent.com, etc.) across all sections and all 9 languages into an actual clickable link — previously these rendered as plain text. Rewrote the three provider recommendation bullets to remove repetitive "🥇 Best X" ad-copy framing in favor of plain fact statements. Added nuance to the pricing comparison explaining that Alibaba Cloud PAI/Tencent Cloud TI don\'t rent consumer-grade cards (the "N/A" rows are a market-segment difference, not a price loss). Rewrote the Data Residency/PIPL section to clarify PIPL is scoped to individuals located in China and is not a substitute for GDPR — moving EU personal data to Chinese servers triggers GDPR\'s own cross-border transfer rules. Added a new FAQ (and matching setup-step note) on how a foreigner without a Chinese bank account can still pay via Alipay (passport + foreign phone number + linked international card, or TourCard as fallback). Changed the pricing-date wording from "July 2026" to "August 2026"; underlying rates unchanged.',
+          '2026-08-25 (first pass): Full structural refresh — added the Provider Comparison table, AutoDL/Alibaba/Tencent CTAs threaded through pricing, Qwen performance, setup, and verdict sections, a "Best option" column on the GPU pricing table, an hourly/24h/7-day cost projection section, and 2 new FAQ entries. Compared AutoDL pricing with two independent sources (AutoDL price-comparison articles, July 2026); no material change to existing rates. Freshness tier corrected from semi_annual to monthly (GPU cloud pricing content). Noted that Alibaba Cloud International is a distinct signup path with its own credit promotions.',
+          '2026-07-01: Added dedicated AutoDL pricing table (A100 80 GB ¥5.98/hr; RTX 4090 and RTX 3090 rates as listed then, since replaced by the tracker figures on this page) and an AutoDL-vs-similar-platforms note. Refreshed all comparison pricing to July 2026 from the AutoDL price page.',
           '2026-05-26: Initial publication. Pricing sourced from AutoDL, Alibaba Cloud, and Tencent Cloud consoles in May 2026. Performance benchmarks measured on A100 80 GB instances.',
           'Next review scheduled: 2027-04-01',
         ],
@@ -363,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'Yes. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lists international credit cards (Visa, Mastercard, American Express; per Alibaba\'s payment guide, read on 23 December 2026; availability varies by region) and provides an English-language console — in PromptQuorum\'s reading, the simplest onboarding of the three providers for non-Chinese users, since AutoDL\'s top-up page lists WeChat, Alipay and bank transfer and the domestic portals of Alibaba Cloud and Tencent Cloud expect a Chinese bank card or Alipay. The International portal and the China domestic portal use separate accounts and can have different prices. → [Get Alibaba Cloud offer](https://www.alibabacloud.com)',
+              'Yes. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lists international credit cards (Visa, Mastercard, American Express; per Alibaba\'s payment guide, read on 23 December 2026; availability varies by region) and provides an English-language console — in PromptQuorum\'s reading, the simplest onboarding of the three providers for non-Chinese users, since AutoDL\'s top-up page lists WeChat, Alipay and bank transfer and the domestic portals of Alibaba Cloud and Tencent Cloud expect a Chinese bank card or Alipay. → [Get Alibaba Cloud offer](https://www.alibabacloud.com)',
           },
         },
         {
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDL positions itself for research and development. Its billing documentation (read on 23 December 2026) describes no SLA, and the GPU is not reserved after shutdown unless you buy a prepaid plan. For production inference with availability commitments, compare the service terms of Alibaba Cloud PAI or Tencent Cloud TI. AutoDL fits fine-tuning runs, development, and cost-sensitive batch processing where an interruption is acceptable.',
+              'AutoDL\'s billing documentation (read on 23 December 2026) describes no SLA, and the GPU is not reserved after shutdown unless you buy a prepaid plan. For production inference with availability commitments, compare the service terms of Alibaba Cloud PAI or Tencent Cloud TI. AutoDL fits fine-tuning runs, development, and cost-sensitive batch processing where an interruption is acceptable.',
           },
         },
         {
@@ -474,11 +474,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Precios de AutoDL 2026: A100 80 GB vs Alibaba Cloud y Tencent GPU',
     seoTitle: 'Precios AutoDL 2026: A100 80GB vs Alibaba y Tencent',
     metaDescription:
-      'Precios de GPU de Alibaba Cloud frente a Tencent Cloud TI y AutoDL: A100, RTX 4090 y H100 en ¥ y USD, leídos el 23 de diciembre de 2026, y subidas.',
+      'Precios de GPU de Alibaba Cloud frente a Tencent Cloud TI y AutoDL: A100, RTX 4090 y H100 en ¥ y USD (AutoDL según un rastreador externo), y subidas.',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-es.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Obtén oferta de Alibaba Cloud →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'Desde ¥3,72/h', label: 'Prueba Tencent Cloud →' },
     ],
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen2.5-72B', 'DeepSeek-V3', 'Qwen2.5-Coder 32B', 'Llama 3.3 70B'],
     current_hardware_mentioned: ['NVIDIA A10 24 GB', 'NVIDIA A100 40 GB', 'NVIDIA A100 80 GB', 'NVIDIA H100 80 GB'],
     leadAnswerBlock:
-      '**El A100 80 GB de AutoDL cuesta ¥5,98/h (~$0,89) según un rastreador de terceros con última verificación el 21 de abril de 2026; Tencent Cloud TI lista ¥31,50/h por un A100 (leído el 23 de diciembre de 2026). Alibaba Cloud no muestra precio por GPU en las páginas leídas.**',
+      '**El A100 80 GB de AutoDL cuesta ¥5,98/h según un rastreador de terceros con última verificación el 21 de abril de 2026; Tencent Cloud TI lista ¥31,50/h por un A100 (leído el 23 de diciembre de 2026). Alibaba Cloud: sin precio por GPU en las páginas leídas.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué proveedor de GPU en la nube china es mejor para IA en 2026?',
@@ -509,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Precio de lista de Tencent Cloud TI, un A100: ¥31,50/h (~$4,69); una RTX 4090: ¥16,51/h (~$2,46) (página de precios actualizada el 26 de noviembre de 2026)',
           'Alibaba Cloud: sin precio de lista por GPU en las páginas de PAI y ECS leídas; su aviso sube los precios de cómputo de IA desde el 18 de abril de 2026',
           'La ubicación de los datos sigue la región que elijas; los productos para usuarios en China deben revisar las reglas de transferencia de la PIPL (ver la sección de cumplimiento)',
-          'Recarga de AutoDL: WeChat, Alipay o transferencia bancaria; Alibaba Cloud International lista tarjetas internacionales (guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región). Un extranjero puede vincular una tarjeta a Alipay con pasaporte y un teléfono extranjero.',
+          'Recarga de AutoDL: WeChat, Alipay o transferencia bancaria; Alibaba Cloud International lista tarjetas internacionales (guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región). Alipay puede aceptar pasaporte y un teléfono extranjero para vincular una tarjeta; sus reglas en la app deciden (véanse las preguntas frecuentes).',
         ],
         updatedDate: '2026-12',
       },
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI Platform se integra con WeChat y el ecosistema Tencent; encaja con equipos que crean mini programas de WeChat con funciones de IA.',
           'Precios de lista de Tencent Cloud TI (página actualizada el 26 de noviembre de 2026): un A100 ¥31,50/h, una RTX 4090 ¥16,51/h, una T4 ¥9,55/h. Las páginas de Alibaba Cloud leídas no muestran precio por GPU.',
           'Subidas de precio: el aviso de Alibaba Cloud sube los precios de cómputo de IA desde el 18 de abril de 2026; el aviso de Tencent Cloud aplica un 5 % a las familias de cómputo de IA listadas desde el 9 de mayo de 2026.',
-          'Para desarrolladores occidentales que acceden a la nube china: Alibaba Cloud International lista tarjetas de crédito internacionales y consola en inglés (guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región y se excluyen las tarjetas prepago). La página de recarga de AutoDL lista WeChat, Alipay y transferencia bancaria, y los portales nacionales de China de Alibaba Cloud y Tencent Cloud esperan una tarjeta bancaria china o Alipay — pero Alipay no exige cuenta bancaria china (bastan un pasaporte, un teléfono extranjero y una tarjeta internacional vinculada).',
+          'Para desarrolladores occidentales que acceden a la nube china: Alibaba Cloud International lista tarjetas de crédito internacionales y consola en inglés (guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región y se excluyen las tarjetas prepago). La página de recarga de AutoDL lista WeChat, Alipay y transferencia bancaria, y los portales nacionales de China de Alibaba Cloud y Tencent Cloud esperan una tarjeta bancaria china o Alipay — Alipay puede aceptar en su lugar un pasaporte, un teléfono extranjero y una tarjeta internacional vinculada; las reglas de Alipay en la app deciden si tu tarjeta es válida (véanse las preguntas frecuentes).',
           'La ubicación de los datos sigue la región que elijas. Mantener los datos en China no hace por sí solo que un producto cumpla la PIPL ni el RGPD y no ayuda a las cargas reguladas por la UE; ver la sección de residencia de datos.',
           'Crédito gratuito: la documentación de AutoDL describe una membresía de 30 días para usuarios nuevos y un rastreador de terceros indica ¥10 de crédito; las ofertas de Alibaba Cloud y Tencent Cloud cambian, lee la página de registro.',
         ],
@@ -557,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Enlaces de producto, sin relación de afiliación actual — PromptQuorum no gana comisión por estos clics (ver el aviso de arriba). Tarifas leídas el 23 de diciembre de 2026; las cifras de AutoDL proceden de un rastreador de terceros con última verificación el 21 de abril de 2026.',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Obtén oferta de Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'Desde ¥3,72/h', label: 'Prueba Tencent Cloud →' },
         ],
@@ -578,14 +578,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com) reporta las tarifas por hora de GPU más bajas de esta comparativa** — facturación por segundo, sin contrato (documentación de facturación de AutoDL, leída el 23 de diciembre de 2026). Encaja con desarrolladores atentos al coste y con fine-tuning puntual. La documentación leída no describe un SLA de centro de datos, que es la contrapartida a valorar.',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com) ofrece herramientas de inferencia orientadas a Qwen** — la documentación de Alibaba (leída el 23 de diciembre de 2026) describe su [motor BladeLLM](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/) como desarrollado por el equipo de Alibaba Cloud PAI y optimizado para la serie Qwen; PAI-EAS ejecutó Qwen2.5-72B 20–30 % más rápido que Ollama estándar con el mismo hardware en la tabla de abajo. Encaja con inferencia Qwen en producción y equipos del ecosistema Alibaba.',
           '**[Tencent Cloud TI](https://cloud.tencent.com/product/gpu) se integra con WeChat y WeCom** — encaja con equipos que crean mini programas de WeChat o funciones de IA de WeCom. Su [lista de pago por uso](https://cloud.tencent.com/document/product/851/41239) (página actualizada el 26 de noviembre de 2026) empieza en ¥3,72/h por un cuarto de T4 y llega a ¥31,50/h por un A100.',
-          '**AutoDL ([autodl.com](https://www.autodl.com)):** nube de GPU comunitaria para investigadores individuales y startups. La [página de recarga](https://www.autodl.com/docs/price/) (leída el 23 de diciembre de 2026) lista WeChat, Alipay y transferencia corporativa, con PayPal indicado como "próximamente". Ofrece RTX 3090/4090, A100 y H100 según el rastreador. Consola solo en chino.',
+          '**AutoDL ([autodl.com](https://www.autodl.com)):** nube de GPU comunitaria para investigadores individuales y startups. La [página de recarga](https://www.autodl.com/docs/price/) (leída el 23 de diciembre de 2026) lista WeChat, Alipay y transferencia corporativa, con PayPal indicado como "próximamente". Ofrece RTX 3090/4090, A100 y H100 según el rastreador. Las páginas de AutoDL leídas estaban solo en chino.',
           '**Alibaba Cloud PAI ([aliyun.com/product/bigdata/learn](https://www.aliyun.com/product/bigdata/learn)):** Plataforma de ML empresarial con inferencia optimizada para Qwen. Propiedad del Grupo Alibaba — la misma empresa detrás de los modelos Qwen. Se integra con el ecosistema Alibaba (DingTalk, almacenamiento OSS). Tarjetas de crédito internacionales aceptadas a través del portal internacional de Alibaba Cloud.',
           '**Tencent Cloud TI Platform ([cloud.tencent.com/product/tione](https://cloud.tencent.com/product/tione)):** Plataforma de ML integrada con WeChat y WeCom, para equipos que crean productos de IA para consumidores en el ecosistema Tencent.',
           '**Baidu AI Cloud ([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)):** integrada con ERNIE Bot y el ecosistema de búsqueda de Baidu. Relevante para IA documental y flujos con búsqueda; esta página no comparó los precios de alquiler de GPU de Baidu, así que confirma las tarifas en la página de precios de Baidu.',
           '**Regiones fuera de China continental:** la [página de regiones](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones) de Alibaba Cloud (actualizada el 11 de diciembre de 2026) lista Seúl (ap-northeast-2), Tokio (ap-northeast-1), Fráncfort (eu-central-1) y Singapur (ap-southeast-1). La disponibilidad de instancias GPU varía por región, así que revisa en la consola la familia que necesitas.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Obtén oferta de Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'Desde ¥3,72/h', label: 'Prueba Tencent Cloud →' },
         ],
@@ -598,8 +598,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL por hora (¥)', 'USD aprox.', 'Uso típico'],
         rows: [
           { '0': 'RTX 3090', '1': '24 GB', '2': '¥1,68/h', '3': '~$0,25', '4': 'Inferencia 7B–13B, ajustes finos pequeños' },
-          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3,49/h', '3': '~$0,52', '4': 'La monotarjeta más rápida para 7B–32B, mejor relación calidad-precio' },
-          { '0': 'A100', '1': '40 GB', '2': '¥3,45/h (lista anterior, sin fecha, no en el rastreador)', '3': '~$0,51', '4': 'Inferencia 70B cuantizada, ajuste fino de tamaño medio' },
+          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3,49/h', '3': '~$0,52', '4': 'Una tarjeta para inferencia y ajuste de 7B–32B' },
+          { '0': 'A100', '1': '40 GB', '2': '¥3,45/h (lista anterior, sin fecha, no en el rastreador)', '3': '~$0,51', '4': 'Modelos cuantizados hasta ~32B, ajuste fino medio' },
           { '0': 'A100', '1': '80 GB', '2': '¥5,98/h', '3': '~$0,89', '4': '70B a 4 bits, Qwen2.5-72B en una sola tarjeta' },
           { '0': 'H100', '1': '80 GB', '2': '¥12,98/h', '3': '~$1,93', '4': 'Inferencia de producción de alto rendimiento' },
         ],
@@ -607,11 +607,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Estas cifras de AutoDL proceden de un rastreador de terceros (yangmao.ai, que fecha sus datos el 21 de abril de 2026), no de la lista de precios de AutoDL protegida por inicio de sesión (la tarifa del A100 40 GB procede de una lista anterior de AutoDL sin fecha y no está en el rastreador); confirma la tarifa real en la [página de facturación de AutoDL](https://www.autodl.com/docs/price/), que remite al precio mostrado en el sitio. Subidas en otros sitios: el [aviso de precios](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef) de Alibaba Cloud sube los precios de cómputo de IA desde el 18 de abril de 2026 y [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/) (18 de marzo de 2026) informó de aumentos de hasta el 34 %; el [aviso](https://www.tencentcloud.com/announce/detail/101085) de Tencent Cloud aplica un 5 % a las familias de cómputo de IA listadas desde el 9 de mayo de 2026, y los pedidos existentes no cambian hasta la renovación. → [Ver los precios de GPU actuales de AutoDL](https://www.autodl.com)',
         items: [
           '**Modelo de facturación:** el pago por uso se factura por segundo mientras la instancia está encendida, esté o no ocupada la GPU, y la GPU no se reserva tras apagar. Los planes prepagados por día, semana o mes reservan la GPU (documentación de facturación de AutoDL, leída el 23 de diciembre de 2026). Recarga: WeChat, Alipay o transferencia corporativa. Para usuarios nuevos, la documentación de cupones de AutoDL describe una membresía de 30 días y el rastreador indica ¥10 de crédito.',
-          '**AutoDL frente a plataformas de cómputo similares:** para cargas de trabajo chinas, Featurize y Hengyuan Cloud (恒源云) ofrecen facturación por minuto comparable e imágenes de comunidad; 智星云 (Zhixingyun) es otro alquiler de GPU comunitario; compara sus tarifas actuales en su propio sitio. Para acceso internacional con pago con tarjeta, Vast.ai (mercado) y Runpod (plantillas prediseñadas) son los equivalentes más cercanos.',
+          '**AutoDL frente a plataformas de cómputo similares:** Featurize, Hengyuan Cloud (恒源云) y 智星云 (Zhixingyun) son otras plataformas de alquiler de GPU comunitario; compara sus condiciones de facturación y tarifas actuales en sus sitios. Para acceso internacional con pago con tarjeta, Vast.ai (mercado) y Runpod (plantillas prediseñadas) son los equivalentes más cercanos.',
           '**Cuándo encaja AutoDL:** desarrollo, fine-tuning puntual e inferencia por lotes sensible al coste, donde encender y apagar por trabajo encaja con la facturación. Para compromisos de disponibilidad, compara las condiciones de servicio de Alibaba Cloud PAI y Tencent Cloud TI, que son plataformas gestionadas.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
         ],
       },
       pricing: {
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Fuentes, leídas el 23 de diciembre de 2026: tarifas de AutoDL del rastreador yangmao.ai (última verificación el 21 de abril de 2026; las tarifas del A10 y del A100 40 GB proceden de una lista anterior de AutoDL sin fecha y no están en el rastreador); Tencent Cloud TI de su [lista de pago por uso](https://cloud.tencent.com/document/product/851/41239) (página actualizada el 26 de noviembre de 2026); Alibaba Cloud de las páginas de facturación de PAI y de la página de [familias de instancias GPU de ECS](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) (actualizada el 7 de diciembre de 2026), que describen familias y fórmulas de facturación sin precio por GPU. Una publicación de usuario en la Alibaba Developer Community (10 de julio de 2026, fuente no oficial) indica gn7i A10 a ¥8–12/h y gn8v H100 a ¥80–120/h. El precio de la RTX 3090 de Tencent corresponde a un nodo de 8 tarjetas. → [Comparar precios en AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Obtén oferta de Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: 'Desde ¥3,72/h', label: 'Prueba Tencent Cloud TI Platform →' },
         ],
@@ -665,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si Qwen es tu carga principal, la mejora del 20–30 % de Alibaba Cloud PAI puede justificar una tarifa por hora más alta; compárala con las tarifas de tu propia consola. → [Ver la oferta de Alibaba Cloud](https://www.alibabacloud.com). Si el coste por hora es lo principal y la diferencia de velocidad no importa, AutoDL con vLLM (19–24 tok/s en la tabla) es la opción de tarifa más baja según las cifras de arriba. → [Ver los precios de AutoDL](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Obtén oferta de Alibaba Cloud →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
         ],
       },
       compliance: {
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'El pago por uso de AutoDL se factura mientras la instancia está encendida; detén la instancia para detener el cobro (la GPU no se reserva tras apagar). Los planes prepagados reservan la GPU y se describen como relativamente más baratos en la documentación de facturación de AutoDL leída el 23 de diciembre de 2026. ¿Quieres empezar con unas horas en vez de un día o una semana? → [Ver la disponibilidad actual de GPU en AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta disponibilidad en AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta disponibilidad en AutoDL →' },
         ],
       },
       setup: {
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h)', label: 'Consulta precios de AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'Desde ¥1,68/h (~$0,25/h; rastreador, 21 abr 2026)', label: 'Consulta precios de AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Obtén oferta de Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'Desde ¥3,72/h', label: 'Prueba Tencent Cloud →' },
         ],
@@ -761,9 +761,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Qué proveedor de GPU en la nube china es el más barato?', a: 'Según las tarifas leídas, AutoDL: un A100 80 GB cuesta ¥5,98/h según un rastreador de terceros con última verificación el 21 de abril de 2026, frente a ¥31,50/h por un A100 en la lista de Tencent Cloud TI (página actualizada el 26 de noviembre de 2026); Alibaba Cloud no muestra precio por GPU en las páginas leídas. Los servicios difieren — alquiler de GPU comunitario frente a plataformas gestionadas —, así que las tarifas no son comparables tal cual. AutoDL factura por segundo y sin contrato. → [Ver los precios de GPU actuales de AutoDL](https://www.autodl.com)' },
           { q: '¿Qué proveedor de GPU en la nube china es el mejor para Qwen?', a: 'Alibaba Cloud PAI. En la tabla de arriba, PAI-EAS ejecutó los modelos Qwen 20–30 % más rápido que Ollama estándar con el mismo hardware. La documentación de BladeLLM de Alibaba (leída el 23 de diciembre de 2026) describe un motor de inferencia desarrollado por el equipo de Alibaba Cloud PAI y optimizado para la serie Qwen. → [Ver la oferta de Alibaba Cloud](https://www.alibabacloud.com)' },
-          { q: '¿Puedo usar Alibaba Cloud GPU desde fuera de China?', a: 'Sí. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista tarjetas de crédito internacionales (Visa, Mastercard, American Express; según la guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región) y ofrece una consola en inglés — en la lectura de PromptQuorum, la incorporación más sencilla de los tres proveedores para usuarios fuera de China, ya que la página de recarga de AutoDL lista WeChat, Alipay y transferencia bancaria y los portales nacionales de Alibaba Cloud y Tencent Cloud esperan una tarjeta bancaria china o Alipay. El portal International y el portal de China usan cuentas separadas y pueden tener precios distintos. → [Ver la oferta de Alibaba Cloud](https://www.alibabacloud.com)' },
+          { q: '¿Puedo usar Alibaba Cloud GPU desde fuera de China?', a: 'Sí. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista tarjetas de crédito internacionales (Visa, Mastercard, American Express; según la guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región) y ofrece una consola en inglés — en la lectura de PromptQuorum, la incorporación más sencilla de los tres proveedores para usuarios fuera de China, ya que la página de recarga de AutoDL lista WeChat, Alipay y transferencia bancaria y los portales nacionales de Alibaba Cloud y Tencent Cloud esperan una tarjeta bancaria china o Alipay. → [Ver la oferta de Alibaba Cloud](https://www.alibabacloud.com)' },
           { q: '¿Cómo paga con Alipay alguien sin cuenta bancaria china, para usar AutoDL o Tencent Cloud?', a: 'No necesitas una cuenta bancaria china. Regístrate en la app de Alipay con tu pasaporte y un número de teléfono extranjero, y vincula directamente una tarjeta Visa o Mastercard internacional elegible; las reglas actuales de Alipay en la app deciden si tu tarjeta es válida. Si la vinculación directa falla con tu tarjeta, la opción TourCard de Alipay permite prepagar desde una tarjeta internacional a un saldo de Alipay válido por 90 días. Una vez configurado así, Alipay funciona igual que una tarjeta bancaria china en el checkout doméstico de AutoDL y Tencent Cloud. Esto solo resuelve el pago — no te da una consola en inglés; para eso, usa [Alibaba Cloud International](https://www.alibabacloud.com).' },
-          { q: '¿Es AutoDL suficientemente fiable para inferencia en producción?', a: 'AutoDL se posiciona para investigación y desarrollo. Su documentación de facturación (leída el 23 de diciembre de 2026) no describe ningún SLA, y la GPU no se reserva tras apagar salvo que compres un plan prepagado. Para inferencia en producción con compromisos de disponibilidad, compara las condiciones de servicio de Alibaba Cloud PAI o Tencent Cloud TI. AutoDL encaja con fine-tuning, desarrollo y procesamiento por lotes sensible al coste donde una interrupción es aceptable.' },
+          { q: '¿Es AutoDL suficientemente fiable para inferencia en producción?', a: 'La documentación de facturación de AutoDL (leída el 23 de diciembre de 2026) no describe ningún SLA, y la GPU no se reserva tras apagar salvo que compres un plan prepagado. Para inferencia en producción con compromisos de disponibilidad, compara las condiciones de servicio de Alibaba Cloud PAI o Tencent Cloud TI. AutoDL encaja con fine-tuning, desarrollo y procesamiento por lotes sensible al coste donde una interrupción es aceptable.' },
           { q: '¿Cómo se compara la inferencia Qwen de Alibaba Cloud con ejecutar Ollama por mi cuenta?', a: 'Alibaba Cloud PAI-EAS ejecuta Qwen 20–30 % más rápido que Ollama estándar con hardware equivalente, en benchmarks reportados por la comunidad con la misma configuración A100 80 GB / Qwen2.5-72B — no es un benchmark independiente de PromptQuorum. La documentación de BladeLLM de Alibaba (leída el 23 de diciembre de 2026) describe un motor desarrollado por el equipo de Alibaba Cloud PAI y optimizado para la serie Qwen que "puede lograr mayor rendimiento y menor uso de memoria de GPU"; no da cifras.' },
           { q: '¿Existe un nivel gratuito para probar GPU en la nube china?', a: 'La documentación de cupones de AutoDL (leída el 23 de diciembre de 2026) describe una membresía de 30 días para usuarios nuevos, y un rastreador de terceros indica ¥10 de crédito. Alibaba Cloud y Tencent Cloud ofrecen de vez en cuando créditos para cuentas nuevas (lee la oferta actual en la página de registro — los importes cambian y no están garantizados). Las páginas leídas no describen un nivel de GPU gratuito permanente; el uso de GPU se factura.' },
           { q: '¿Qué GPU es mejor para Qwen2.5-72B en plataformas de nube china?', a: 'A100 80 GB es la opción habitual de una sola tarjeta para inferencia de Qwen2.5-72B con cuantización de 4 bits (los pesos Q4_K_M son unos 43,5 GB, más la caché KV); los pesos BF16 necesitan unos 145 GB, es decir, dos o más tarjetas de 80 GB. Una tarjeta de 40 GB no puede alojar los pesos Q4_K_M. H100 80 GB es un 25–35 % más rápido que A100 80 GB, pero cuesta 2–2,5 veces más por hora — solo vale la prima para cargas de trabajo de producción sostenida de alto rendimiento.' },
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'Sí. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista tarjetas de crédito internacionales (Visa, Mastercard, American Express; según la guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región) y ofrece una consola en inglés — en la lectura de PromptQuorum, la incorporación más sencilla de los tres proveedores para usuarios fuera de China, ya que la página de recarga de AutoDL lista WeChat, Alipay y transferencia bancaria y los portales nacionales de Alibaba Cloud y Tencent Cloud esperan una tarjeta bancaria china o Alipay. El portal International y el portal de China usan cuentas separadas y pueden tener precios distintos. → [Ver la oferta de Alibaba Cloud](https://www.alibabacloud.com)',
+              'Sí. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista tarjetas de crédito internacionales (Visa, Mastercard, American Express; según la guía de pago de Alibaba, leída el 23 de diciembre de 2026; la disponibilidad varía según la región) y ofrece una consola en inglés — en la lectura de PromptQuorum, la incorporación más sencilla de los tres proveedores para usuarios fuera de China, ya que la página de recarga de AutoDL lista WeChat, Alipay y transferencia bancaria y los portales nacionales de Alibaba Cloud y Tencent Cloud esperan una tarjeta bancaria china o Alipay. → [Ver la oferta de Alibaba Cloud](https://www.alibabacloud.com)',
           },
         },
         {
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDL se posiciona para investigación y desarrollo. Su documentación de facturación (leída el 23 de diciembre de 2026) no describe ningún SLA, y la GPU no se reserva tras apagar salvo que compres un plan prepagado. Para inferencia en producción con compromisos de disponibilidad, compara las condiciones de servicio de Alibaba Cloud PAI o Tencent Cloud TI. AutoDL encaja con fine-tuning, desarrollo y procesamiento por lotes sensible al coste donde una interrupción es aceptable.',
+              'La documentación de facturación de AutoDL (leída el 23 de diciembre de 2026) no describe ningún SLA, y la GPU no se reserva tras apagar salvo que compres un plan prepagado. Para inferencia en producción con compromisos de disponibilidad, compara las condiciones de servicio de Alibaba Cloud PAI o Tencent Cloud TI. AutoDL encaja con fine-tuning, desarrollo y procesamiento por lotes sensible al coste donde una interrupción es aceptable.',
           },
         },
         {
@@ -922,11 +922,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أسعار ⁨AutoDL⁩ ⁨2026⁩: ⁨A100 80 GB⁩ مقابل ⁨Alibaba Cloud⁩ و⁨Tencent GPU⁩',
     seoTitle: 'أسعار AutoDL 2026: A100 80GB مقابل Alibaba وTencent',
     metaDescription:
-      'أسعار GPU لدى Alibaba Cloud مقارنةً بـ Tencent Cloud TI وAutoDL: أسعار A100 وRTX 4090 وH100 بالساعة، قُرئت في 23 ديسمبر 2026.',
+      'أسعار GPU لدى Alibaba Cloud مقارنةً بـ Tencent Cloud TI وAutoDL: أسعار A100 وRTX 4090 وH100 بالساعة (AutoDL وفق متتبّع من طرف ثالث).',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-ar.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'احصل على عرض Alibaba Cloud ←' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥3.72/ساعة', label: 'جرّب Tencent Cloud ←' },
     ],
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'سعر قائمة Tencent Cloud TI لبطاقة A100 واحدة: ¥31.50/ساعة (نحو 4.69 دولار)؛ لبطاقة RTX 4090 واحدة: ¥16.51/ساعة (نحو 2.46 دولار) (صفحة الأسعار حُدِّثت في 26 نوفمبر 2026)',
         'Alibaba Cloud: لا يوجد سعر قائمة لكل GPU في صفحات PAI وECS المقروءة؛ ويرفع إشعارها أسعار حوسبة الذكاء الاصطناعي ابتداءً من 18 أبريل 2026',
         'موقع البيانات يتبع المنطقة التي تختارها؛ على المنتجات الموجّهة لمستخدمين في الصين مراجعة قواعد النقل في PIPL (انظر قسم الامتثال)',
-        'الشحن في AutoDL: WeChat أو Alipay أو تحويل مصرفي؛ وتُدرج Alibaba Cloud International البطاقات الدولية (دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة). يمكن للأجنبي ربط بطاقة بـ Alipay بجواز السفر ورقم هاتف أجنبي.',
+        'الشحن في AutoDL: WeChat أو Alipay أو تحويل مصرفي؛ وتُدرج Alibaba Cloud International البطاقات الدولية (دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة). قد يقبل Alipay جواز السفر ورقم هاتف أجنبي لربط بطاقة؛ وتحدد قواعده داخل التطبيق ذلك (انظر الأسئلة الشائعة).',
       ],
       updatedDate: '2026-12',
     },
@@ -984,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تتكامل Tencent Cloud TI Platform مع WeChat ومنظومة Tencent؛ وتناسب الفرق التي تبني برامج WeChat المصغّرة بميزات ذكاء اصطناعي.',
           'أسعار قائمة Tencent Cloud TI (الصفحة حُدِّثت في 26 نوفمبر 2026): بطاقة A100 واحدة ¥31.50/ساعة، وRTX 4090 واحدة ¥16.51/ساعة، وT4 واحدة ¥9.55/ساعة. لا تعرض صفحات Alibaba Cloud المقروءة سعرًا لكل GPU.',
           'رفع الأسعار: يرفع إشعار Alibaba Cloud أسعار حوسبة الذكاء الاصطناعي ابتداءً من 18 أبريل 2026؛ ويطبّق إشعار Tencent Cloud نسبة 5% على عائلات حوسبة الذكاء الاصطناعي المدرجة ابتداءً من 9 مايو 2026.',
-          'للمطورين الغربيين الذين يصلون إلى السحابة الصينية: تُدرج Alibaba Cloud International بطاقات الائتمان الدولية ووحدة تحكم بالإنجليزية (دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة وتُستبعد البطاقات المدفوعة مسبقًا). وتذكر صفحة الشحن لدى AutoDL WeChat وAlipay والتحويل المصرفي، وتتوقع البوابات المحلية الصينية لدى Alibaba Cloud وTencent Cloud بطاقة مصرفية صينية أو Alipay — لكن Alipay نفسه لا يتطلب حسابًا مصرفيًا صينيًا (يكفي جواز سفر ورقم هاتف أجنبي وبطاقة دولية مرتبطة).',
+          'للمطورين الغربيين الذين يصلون إلى السحابة الصينية: تُدرج Alibaba Cloud International بطاقات الائتمان الدولية ووحدة تحكم بالإنجليزية (دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة وتُستبعد البطاقات المدفوعة مسبقًا). وتذكر صفحة الشحن لدى AutoDL WeChat وAlipay والتحويل المصرفي، وتتوقع البوابات المحلية الصينية لدى Alibaba Cloud وTencent Cloud بطاقة مصرفية صينية أو Alipay — وقد يقبل Alipay بدلاً من ذلك جواز سفر ورقم هاتف أجنبي وبطاقة دولية مرتبطة؛ وتحدد قواعد Alipay داخل التطبيق ما إذا كانت بطاقتك مقبولة (انظر الأسئلة الشائعة).',
           'موقع البيانات يتبع المنطقة التي تختارها. إبقاء البيانات في الصين القارية لا يجعل المنتج وحده ممتثلًا لـ PIPL أو GDPR ولا يفيد أعباء العمل الخاضعة لتنظيم الاتحاد الأوروبي؛ انظر قسم إقامة البيانات.',
           'الرصيد المجاني: تصف وثائق AutoDL عضوية مدتها 30 يومًا للمستخدمين الجدد، ويذكر متتبّع الأسعار رصيدًا قدره ¥10؛ وتتغير عروض Alibaba Cloud وTencent Cloud، فاقرأ صفحة التسجيل.',
         ],
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'روابط منتجات، ولا توجد علاقة تسويق بالعمولة حاليًا — لا تتقاضى PromptQuorum عمولة على هذه النقرات (انظر الإفصاح أعلاه). الأسعار قُرئ في 23 ديسمبر 2026؛ وأرقام AutoDL مأخوذة من متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026).',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'احصل على عرض Alibaba Cloud ←' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥3.72/ساعة', label: 'جرّب Tencent Cloud ←' },
         ],
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       snippets: {
         id: 'snippets',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'سعر A100 80 GB لدى AutoDL ¥5.98/ساعة وفق متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026، مقابل ¥31.50/ساعة لبطاقة A100 واحدة في قائمة Tencent Cloud TI (قُرئ في 23 ديسمبر 2026); Alibaba Cloud PAI مبنية حول Qwen وTencent Cloud TI تتكامل مع WeChat.' },
+          { type: 'one-sentence', text: 'سعر A100 80 GB لدى AutoDL ¥5.98/ساعة وفق متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026) مقابل ¥31.50/ساعة لبطاقة A100 واحدة في قائمة Tencent Cloud TI (قُرئ في 23 ديسمبر 2026)؛ Alibaba Cloud PAI مبنية حول Qwen وTencent Cloud TI تتكامل مع WeChat.' },
           { type: 'plain-terms', text: 'سحابات GPU الصينية تعمل مثل AWS أو Google Cloud لكنها داخل الصين؛ وكونها أرخص يعتمد على البطاقة ومستوى الخدمة. إبقاء البيانات في الصين مسألة تخص PIPL، وليس ادعاء امتثال لـ GDPR/الاتحاد الأوروبي. AutoDL تأجير GPU مجتمعي؛ أما Alibaba Cloud وTencent Cloud فمنصتان مؤسسيتان مُدارتان.' },
         ],
       },
@@ -1024,14 +1024,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com) تُبلِّغ عن أدنى أسعار لكل ساعة GPU في هذه المقارنة** — فوترة بالثانية ودون عقد (وثائق الفوترة لدى AutoDL، قُرئ في 23 ديسمبر 2026). تناسب المطورين الحريصين على التكلفة وضبط النماذج الاندفاعي. لا تصف الوثائق المقروءة اتفاقية SLA لمركز بيانات، وهذه مقايضة ينبغي وزنها.',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com) تقدّم أدوات استدلال موجّهة لـ Qwen** — تصف وثائق Alibaba (قُرئ في 23 ديسمبر 2026) [محرك BladeLLM](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/) بأنه من تطوير فريق Alibaba Cloud PAI ومحسَّن لسلسلة Qwen؛ وفي الجدول أدناه شغّلت PAI-EAS نموذج Qwen2.5-72B أسرع بنسبة 20–30% من Ollama القياسي على العتاد نفسه. تناسب استدلال Qwen في الإنتاج وفرق منظومة Alibaba.',
           '**[Tencent Cloud TI](https://cloud.tencent.com/product/gpu) تتكامل مع WeChat وWeCom** — تناسب الفرق التي تبني برامج WeChat المصغّرة أو ميزات ذكاء اصطناعي في WeCom. تبدأ [قائمة الدفع حسب الاستخدام](https://cloud.tencent.com/document/product/851/41239) (الصفحة حُدِّثت في 26 نوفمبر 2026) من ¥3.72/ساعة لربع بطاقة T4 وتصل إلى ¥31.50/ساعة لبطاقة A100 واحدة.',
-          '**AutoDL ([autodl.com](https://www.autodl.com)):** سحابة GPU مجتمعية للباحثين الأفراد والشركات الناشئة. تذكر [صفحة الشحن](https://www.autodl.com/docs/price/) (قُرئ في 23 ديسمبر 2026) WeChat وAlipay والتحويل المصرفي للشركات، مع الإشارة إلى PayPal بوصفه "قريبًا". تقدّم RTX 3090/4090 وA100 وH100 وفق المتتبّع. وحدة التحكم بالصينية فقط.',
+          '**AutoDL ([autodl.com](https://www.autodl.com)):** سحابة GPU مجتمعية للباحثين الأفراد والشركات الناشئة. تذكر [صفحة الشحن](https://www.autodl.com/docs/price/) (قُرئ في 23 ديسمبر 2026) WeChat وAlipay والتحويل المصرفي للشركات، مع الإشارة إلى PayPal بوصفه "قريبًا". تقدّم RTX 3090/4090 وA100 وH100 وفق المتتبّع. كانت صفحات AutoDL المقروءة بالصينية فقط.',
           '**Alibaba Cloud PAI ([aliyun.com/product/bigdata/learn](https://www.aliyun.com/product/bigdata/learn)):** منصة تعلّم آلي مؤسسية باستدلال محسَّن لـ Qwen. مملوكة لمجموعة Alibaba — الشركة نفسها وراء نماذج Qwen. تتكامل مع منظومة Alibaba (DingTalk، تخزين OSS). تُقبل بطاقات الائتمان الدولية عبر بوابة Alibaba Cloud الدولية.',
           '**Tencent Cloud TI Platform ([cloud.tencent.com/product/tione](https://cloud.tencent.com/product/tione)):** منصة تعلّم آلي متكاملة مع WeChat وWeCom، للفرق التي تبني منتجات ذكاء اصطناعي موجَّهة للمستهلك في منظومة Tencent.',
           '**Baidu AI Cloud ([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)):** متكاملة مع ERNIE Bot ومنظومة بحث Baidu. مناسبة لذكاء المستندات وسير العمل المعزَّز بالبحث؛ ولم تقارن هذه الصفحة أسعار تأجير GPU لدى Baidu، فتأكد من الأسعار في صفحة أسعار Baidu نفسها.',
           '**مناطق خارج الصين القارية:** تُدرج [صفحة المناطق](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones) لدى Alibaba Cloud (حُدِّثت في 11 ديسمبر 2026) سيول (ap-northeast-2) وطوكيو (ap-northeast-1) وفرانكفورت (eu-central-1) وسنغافورة (ap-southeast-1). يختلف توفر نُسخ GPU بحسب المنطقة، فتحقق في وحدة التحكم من العائلة التي تحتاجها.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'احصل على عرض Alibaba Cloud ←' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥3.72/ساعة', label: 'جرّب Tencent Cloud ←' },
         ],
@@ -1044,8 +1044,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'سعر AutoDL بالساعة (¥)', 'الدولار تقريبًا', 'الاستخدام النموذجي'],
         rows: [
           { '0': 'RTX 3090', '1': '24 GB', '2': '¥1.68/ساعة', '3': 'نحو 0.25 دولار', '4': 'استدلال 7B–13B، ضبط دقيق صغير' },
-          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3.49/ساعة', '3': 'نحو 0.52 دولار', '4': 'أسرع كرت مفرد لـ 7B–32B، أفضل قيمة' },
-          { '0': 'A100', '1': '40 GB', '2': '¥3.45/ساعة (إدراج سابق، بلا تاريخ، ليس في المتتبّع)', '3': 'نحو 0.51 دولار', '4': 'استدلال 70B مكمَّم، ضبط دقيق متوسط الحجم' },
+          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3.49/ساعة', '3': 'نحو 0.52 دولار', '4': 'كرت مفرد لاستدلال 7B–32B وضبطه الدقيق' },
+          { '0': 'A100', '1': '40 GB', '2': '¥3.45/ساعة (إدراج سابق، بلا تاريخ، ليس في المتتبّع)', '3': 'نحو 0.51 دولار', '4': 'نماذج مكمَّمة حتى نحو 32B، ضبط دقيق متوسط الحجم' },
           { '0': 'A100', '1': '80 GB', '2': '¥5.98/ساعة', '3': 'نحو 0.89 دولار', '4': '70B بتكميم 4 بت، Qwen2.5-72B على كرت واحد' },
           { '0': 'H100', '1': '80 GB', '2': '¥12.98/ساعة', '3': 'نحو 1.93 دولار', '4': 'استدلال إنتاجي عالي الإنتاجية' },
         ],
@@ -1053,11 +1053,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'هذه الأرقام لـ AutoDL مأخوذة من متتبّع أسعار من طرف ثالث (yangmao.ai الذي يؤرخ بياناته في 21 أبريل 2026)، لا من قائمة أسعار AutoDL المحجوبة خلف تسجيل الدخول (سعر A100 40 GB مأخوذ من إدراج سابق لدى AutoDL بلا تاريخ وليس في المتتبّع)؛ فتأكد من السعر الحالي في [صفحة الفوترة لدى AutoDL](https://www.autodl.com/docs/price/) التي تحيل إلى السعر المعروض على الموقع. زيادات الأسعار لدى الآخرين: يرفع [إشعار الأسعار](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef) لدى Alibaba Cloud أسعار حوسبة الذكاء الاصطناعي ابتداءً من 18 أبريل 2026، وأفاد [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/) (18 مارس 2026) بزيادات تصل إلى 34%؛ ويطبّق [إشعار](https://www.tencentcloud.com/announce/detail/101085) Tencent Cloud نسبة 5% على عائلات حوسبة الذكاء الاصطناعي المدرجة ابتداءً من 9 مايو 2026، وتبقى الطلبات القائمة دون تغيير حتى التجديد. → [تحقق من أسعار GPU الحالية لدى AutoDL](https://www.autodl.com)',
         items: [
           '**نموذج الفوترة:** يُحاسَب الدفع حسب الاستخدام بالثانية طالما النسخة قيد التشغيل، سواء كانت البطاقة مشغولة أم لا، ولا تُحجز البطاقة بعد الإيقاف. تحجز الخطط المدفوعة مسبقًا (اليومية أو الأسبوعية أو الشهرية) البطاقة (وثائق الفوترة لدى AutoDL، قُرئ في 23 ديسمبر 2026). الشحن: WeChat أو Alipay أو تحويل مصرفي للشركات. وللمستخدمين الجدد تصف وثائق القسائم لدى AutoDL عضوية مدتها 30 يومًا، ويذكر المتتبّع رصيدًا قدره ¥10.',
-          '**AutoDL مقابل منصات الحوسبة المماثلة:** للأحمال الصينية، يقدّم Featurize وHengyuan Cloud (恒源云) فوترة بالدقيقة مماثلة وصور مجتمعية؛ و智星云 (Zhixingyun) تأجير GPU مجتمعي آخر؛ قارن أسعاره الحالية على موقعه الخاص. وللوصول الدولي بالدفع بالبطاقة، يُعد Vast.ai (سوق) وRunpod (قوالب جاهزة) أقرب المكافئات.',
+          '**AutoDL مقابل منصات الحوسبة المماثلة:** Featurize وHengyuan Cloud (恒源云) و智星云 (Zhixingyun) منصات أخرى لتأجير GPU المجتمعي؛ قارن شروط الفوترة والأسعار الحالية على مواقعها. وللوصول الدولي بالدفع بالبطاقة، يُعد Vast.ai (سوق) وRunpod (قوالب جاهزة) أقرب المكافئات.',
           '**متى تناسب AutoDL:** التطوير وضبط النماذج الاندفاعي والاستدلال الدفعي الحساس للتكلفة، حيث يتوافق تشغيل النسخة وإيقافها لكل مهمة مع طريقة الفوترة. وللحصول على التزامات توافر، قارن شروط الخدمة لدى Alibaba Cloud PAI وTencent Cloud TI، وهما منصتان مُدارتان.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
         ],
       },
       pricing: {
@@ -1084,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'المصادر (قُرئ في 23 ديسمبر 2026): أسعار AutoDL من المتتبّع yangmao.ai (آخر تحقق للمتتبّع: 21 أبريل 2026؛ وأسعار A10 وA100 40 GB مأخوذة من إدراج سابق لدى AutoDL بلا تاريخ وليست في المتتبّع)؛ وTencent Cloud TI من [قائمة الدفع حسب الاستخدام](https://cloud.tencent.com/document/product/851/41239) (الصفحة حُدِّثت في 26 نوفمبر 2026)؛ وAlibaba Cloud من صفحات فوترة PAI وصفحة [عائلات نُسخ GPU في ECS](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) (حُدِّثت في 7 ديسمبر 2026) التي تصف العائلات ومعادلات الفوترة دون سعر لكل GPU. وتذكر مشاركة مستخدم في Alibaba Developer Community (10 يوليو 2026، ليست مصدرًا رسميًا) أن gn7i A10 بـ ¥8–12/ساعة وgn8v H100 بـ ¥80–120/ساعة. وسعر RTX 3090 لدى Tencent يخص عقدة من 8 بطاقات. → [قارن الأسعار على AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'احصل على عرض Alibaba Cloud ←' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥3.72/ساعة', label: 'جرّب Tencent Cloud TI Platform ←' },
         ],
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'إذا كان Qwen عبء عملك الرئيسي، فقد يبرّر التسريع بنسبة 20–30% لدى Alibaba Cloud PAI سعرًا ساعيًا أعلى؛ قارنه بالأسعار في وحدة التحكم الخاصة بك. → [اطّلع على عرض Alibaba Cloud](https://www.alibabacloud.com). وإذا كانت التكلفة الساعية هي الأهم ولا يهمك فرق السرعة، فإن AutoDL مع vLLM (19–24 tok/s في الجدول) هي الخيار الأقل سعرًا وفق الأرقام أعلاه. → [اطّلع على أسعار AutoDL](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'احصل على عرض Alibaba Cloud ←' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
         ],
       },
       compliance: {
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'يُحاسَب الدفع حسب الاستخدام لدى AutoDL طالما النسخة قيد التشغيل؛ أوقف النسخة لتتوقف الرسوم (لا تُحجز البطاقة بعد الإيقاف). وتحجز الخطط المدفوعة مسبقًا البطاقة وتوصف بأنها أرخص نسبيًا في وثائق الفوترة لدى AutoDL (قُرئ في 23 ديسمبر 2026). هل تريد أن تبدأ بساعات قليلة بدلًا من يوم أو أسبوع؟ → [تحقق من توفر GPU الحالي لدى AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من توفر AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من توفر AutoDL ←' },
         ],
       },
       setup: {
@@ -1184,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة)', label: 'تحقّق من أسعار AutoDL ←' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥1.68/ساعة (نحو 0.25 دولار/ساعة؛ المتتبّع، 21 أبريل 2026)', label: 'تحقّق من أسعار AutoDL ←' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'احصل على عرض Alibaba Cloud ←' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ابتداءً من ¥3.72/ساعة', label: 'جرّب Tencent Cloud ←' },
         ],
@@ -1205,11 +1205,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'أي مزوّد GPU سحابي صيني هو الأرخص؟', a: 'وفق الأسعار المقروءة، AutoDL: A100 80 GB بـ ¥5.98/ساعة وفق متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026، مقابل ¥31.50/ساعة لبطاقة A100 واحدة في قائمة Tencent Cloud TI (الصفحة حُدِّثت في 26 نوفمبر 2026)؛ ولا تعرض Alibaba Cloud سعرًا لكل GPU في الصفحات المقروءة. الخدمات مختلفة — تأجير GPU مجتمعي مقابل منصات مُدارة — فلا تصح المقارنة المباشرة بين الأسعار. وتحاسب AutoDL بالثانية ودون عقد. → [تحقق من أسعار GPU الحالية لدى AutoDL](https://www.autodl.com)' },
+          { q: 'أي مزوّد GPU سحابي صيني هو الأرخص؟', a: 'وفق الأسعار المقروءة، AutoDL: A100 80 GB بـ ¥5.98/ساعة وفق متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026) مقابل ¥31.50/ساعة لبطاقة A100 واحدة في قائمة Tencent Cloud TI (الصفحة حُدِّثت في 26 نوفمبر 2026)؛ ولا تعرض Alibaba Cloud سعرًا لكل GPU في الصفحات المقروءة. الخدمات مختلفة — تأجير GPU مجتمعي مقابل منصات مُدارة — فلا تصح المقارنة المباشرة بين الأسعار. وتحاسب AutoDL بالثانية ودون عقد. → [تحقق من أسعار GPU الحالية لدى AutoDL](https://www.autodl.com)' },
           { q: 'أي مزوّد GPU سحابي صيني هو الأفضل لـ Qwen؟', a: 'Alibaba Cloud PAI. في الجدول أعلاه شغّلت PAI-EAS نماذج Qwen أسرع بنسبة 20–30% من Ollama القياسي على العتاد نفسه. وتصف وثائق BladeLLM لدى Alibaba (قُرئ في 23 ديسمبر 2026) محرك استدلال من تطوير فريق Alibaba Cloud PAI ومحسَّنًا لسلسلة Qwen. → [اطّلع على عرض Alibaba Cloud](https://www.alibabacloud.com)' },
-          { q: 'هل يمكنني استخدام Alibaba Cloud GPU من خارج الصين؟', a: 'نعم. تُدرج Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) بطاقات الائتمان الدولية (Visa وMastercard وAmerican Express؛ وفق دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة) وتوفر وحدة تحكم بالإنجليزية — وهي، بحسب قراءة PromptQuorum، أبسط بداية بين المزوّدين الثلاثة للمستخدمين خارج الصين، لأن صفحة الشحن لدى AutoDL تذكر WeChat وAlipay والتحويل المصرفي، وتتوقع البوابات المحلية لدى Alibaba Cloud وTencent Cloud بطاقة مصرفية صينية أو Alipay. وتستخدم البوابة الدولية وبوابة الصين المحلية حسابات منفصلة وقد تختلف أسعارهما. → [اطّلع على عرض Alibaba Cloud](https://www.alibabacloud.com)' },
+          { q: 'هل يمكنني استخدام Alibaba Cloud GPU من خارج الصين؟', a: 'نعم. تُدرج Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) بطاقات الائتمان الدولية (Visa وMastercard وAmerican Express؛ وفق دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة) وتوفر وحدة تحكم بالإنجليزية — وهي، بحسب قراءة PromptQuorum، أبسط بداية بين المزوّدين الثلاثة للمستخدمين خارج الصين، لأن صفحة الشحن لدى AutoDL تذكر WeChat وAlipay والتحويل المصرفي، وتتوقع البوابات المحلية لدى Alibaba Cloud وTencent Cloud بطاقة مصرفية صينية أو Alipay. → [اطّلع على عرض Alibaba Cloud](https://www.alibabacloud.com)' },
           { q: 'كيف يدفع شخص ليس لديه حساب مصرفي صيني عبر Alipay لاستخدام AutoDL أو Tencent Cloud؟', a: 'لا تحتاج إلى حساب مصرفي صيني. سجّل في تطبيق Alipay بجواز سفرك ورقم هاتف أجنبي، ثم اربط بطاقة Visa أو Mastercard دولية مؤهَّلة مباشرة؛ وتحدد قواعد Alipay الحالية داخل التطبيق ما إذا كانت بطاقتك مقبولة. إذا فشل الربط المباشر مع بطاقتك، يتيح لك خيار TourCard من Alipay الدفع المسبق من بطاقة دولية إلى رصيد Alipay صالح لمدة 90 يومًا. بمجرد إعداد Alipay بهذه الطريقة، يعمل عند الدفع المحلي لـ AutoDL وTencent Cloud مثل البطاقة المصرفية الصينية تمامًا. هذا يحل مشكلة الدفع فقط — ولا يمنحك لوحة تحكم بالإنجليزية؛ لذلك استخدم [Alibaba Cloud International](https://www.alibabacloud.com) بدلاً من ذلك.' },
-          { q: 'هل AutoDL موثوق بما يكفي للاستدلال في الإنتاج؟', a: 'تضع AutoDL نفسها للبحث والتطوير. ولا تصف وثائق الفوترة لديها (قُرئ في 23 ديسمبر 2026) أي SLA، ولا تُحجز البطاقة بعد الإيقاف ما لم تشترِ خطة مدفوعة مسبقًا. وللاستدلال في الإنتاج مع التزامات توافر، قارن شروط الخدمة لدى Alibaba Cloud PAI أو Tencent Cloud TI. وتناسب AutoDL ضبط النماذج والتطوير والمعالجة الدفعية الحساسة للتكلفة حيث يكون الانقطاع مقبولًا.' },
+          { q: 'هل AutoDL موثوق بما يكفي للاستدلال في الإنتاج؟', a: 'ولا تصف وثائق الفوترة لدى AutoDL (قُرئ في 23 ديسمبر 2026) أي SLA، ولا تُحجز البطاقة بعد الإيقاف ما لم تشترِ خطة مدفوعة مسبقًا. وللاستدلال في الإنتاج مع التزامات توافر، قارن شروط الخدمة لدى Alibaba Cloud PAI أو Tencent Cloud TI. وتناسب AutoDL ضبط النماذج والتطوير والمعالجة الدفعية الحساسة للتكلفة حيث يكون الانقطاع مقبولًا.' },
           { q: 'كيف يُقارن استدلال Qwen لدى Alibaba Cloud بتشغيل Ollama بنفسي؟', a: 'تشغّل Alibaba Cloud PAI-EAS نموذج Qwen أسرع بنسبة 20–30% من Ollama القياسي على عتاد مكافئ، وفق اختبارات أبلغ عنها المجتمع على الإعداد نفسه A100 80 GB / Qwen2.5-72B — وليست اختبارًا مستقلًا من PromptQuorum. وتصف وثائق BladeLLM لدى Alibaba (قُرئ في 23 ديسمبر 2026) محركًا من تطوير فريق Alibaba Cloud PAI ومحسَّنًا لسلسلة Qwen وقد "يحقق أداءً أعلى واستهلاكًا أقل لذاكرة GPU"؛ ولا تذكر أرقامًا.' },
           { q: 'هل توجد طبقة مجانية لتجربة GPU في السحابة الصينية؟', a: 'تصف وثائق القسائم لدى AutoDL (قُرئ في 23 ديسمبر 2026) عضوية مدتها 30 يومًا للمستخدمين الجدد، ويذكر متتبّع أسعار من طرف ثالث رصيدًا قدره ¥10. وتقدّم Alibaba Cloud وTencent Cloud أرصدة للحسابات الجديدة من حين لآخر (اقرأ العرض الحالي في صفحة التسجيل — تتغير المبالغ ولا تُضمن). ولا تصف الصفحات المقروءة طبقة GPU مجانية دائمة؛ إذ يُحاسَب استخدام GPU.' },
           { q: 'أي GPU أفضل لـ Qwen2.5-72B على منصات السحابة الصينية؟', a: 'A100 80 GB هو الخيار المعتاد لكرت واحد في استدلال Qwen2.5-72B بتكميم 4 بت (أوزان Q4_K_M نحو 43.5 GB، إضافةً إلى ذاكرة KV المؤقتة)؛ أما أوزان BF16 فتحتاج نحو 145 GB، أي بطاقتين أو أكثر من فئة 80 GB. ولا تتسع بطاقة 40 GB لأوزان Q4_K_M. H100 80 GB أسرع بنسبة 25–35% من A100 80 GB، لكنه يكلف 2–2.5 ضعفًا لكل ساعة — يستحق العلاوة فقط لأحمال الإنتاج المستدامة عالية الإنتاجية.' },
@@ -1222,7 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '2026-12-23: تحديث كامل. تستشهد أسعار AutoDL الآن بمتتبّع الأسعار من طرف ثالث yangmao.ai لأن قائمة أسعار AutoDL نفسها محجوبة خلف تسجيل الدخول؛ وأُضيفت أسعار قائمة Tencent Cloud TI (الصفحة حُدِّثت في 26 نوفمبر 2026) وإشعارا الأسعار لدى Alibaba وTencent؛ وحُذفت عبارات النُسخ المؤقتة والخصم الليلي لدى AutoDL (لا تصفها وثائق الفوترة)، ونطاقات أسعار A100/H100 لدى Alibaba وTencent التي بلا مصدر، ونسبة المحرك إلى DAMO Academy؛ وصُحِّحت تحويلات الدولار إلى ¥6.71/دولار ورقم A100 80 GB لسبعة أيام؛ وأُضيفت قواعد الفوترة والشحن لدى AutoDL والمناطق خارج الصين القارية وصف تكلفة A100 لدى Tencent.',
           '2026-08-25: تحديث هيكلي كامل — أُضيف جدول مقارنة المزوّدين، ودعوات AutoDL/Alibaba/Tencent عبر أقسام الأسعار وأداء Qwen والإعداد والحكم، وعمود "أفضل خيار" في جدول أسعار GPU، وقسم توقّع التكلفة بالساعة/24 ساعة/7 أيام، وسؤالان جديدان. صُحِّح مستوى التحديث من semi_annual إلى monthly.',
-          '2026-11-19: تحديث كامل. أُعيد التحقق من سعر AutoDL مقابل صفحته الرسمية ومجمِّع مستقل (yangmao.ai، تم التحقق في 2026-04-21) — ارتفع سعر H100 80 GB من ¥11.98 إلى ¥12.98 للساعة (حُدِّث في جداول السعر بالساعة و24 ساعة و7 أيام)؛ لم تتغيّر أسعار RTX 3090/4090 وA100 40/80 GB. أُضيف سياق سوق موثّق: رفعت Alibaba Cloud أسعار عدة خدمات حوسبة بنسبة 5–34% منذ 2026-04-18، ورفعت Tencent Cloud أسعار حوسبة الذكاء الاصطناعي بنسبة 5% منذ 2026-05-09 (عبر TrendForce، 2026-04-17)، مع ارتفاع مُسجَّل في أسعار تأجير H100 في الصين بنسبة 20–30% منذ أكتوبر 2025. تم تأكيد designSkin: hub في جميع اللغات التسع. مراجعة GSC: حجم الاستعلامات لهذه اللغة غير كافٍ لتغيير العنوان/الوصف المستند إلى البيانات — تُركت كما هي.',
+          '2026-11-19: تحديث كامل. قُرئ سعر AutoDL مجددًا مقابل صفحته الرسمية ومجمِّع مستقل (yangmao.ai، آخر تحقق للمتتبّع: 2026-04-21) — ارتفع سعر H100 80 GB من ¥11.98 إلى ¥12.98 للساعة (حُدِّث في جداول السعر بالساعة و24 ساعة و7 أيام)؛ لم تتغيّر أسعار RTX 3090/4090 وA100 40/80 GB. أُضيف سياق سوق موثّق: رفعت Alibaba Cloud أسعار عدة خدمات حوسبة بنسبة 5–34% منذ 2026-04-18، ورفعت Tencent Cloud أسعار حوسبة الذكاء الاصطناعي بنسبة 5% منذ 2026-05-09 (عبر TrendForce، 2026-04-17). ضُبط designSkin: hub في جميع اللغات التسع. مراجعة GSC: حجم الاستعلامات لهذه اللغة غير كافٍ لتغيير العنوان/الوصف المستند إلى البيانات — تُركت كما هي.',
           '2026-05-26: النشر الأولي. الأسعار مأخوذة من لوحات تحكم AutoDL وAlibaba Cloud وTencent Cloud في مايو 2026. الاختبارات المرجعية للأداء مُقاسة على نسخ A100 80 GB.',
           'المراجعة التالية المقررة: 2027-04-01',
         ],
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'وفق الأسعار المقروءة، AutoDL: A100 80 GB بـ ¥5.98/ساعة وفق متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026، مقابل ¥31.50/ساعة لبطاقة A100 واحدة في قائمة Tencent Cloud TI (الصفحة حُدِّثت في 26 نوفمبر 2026)؛ ولا تعرض Alibaba Cloud سعرًا لكل GPU في الصفحات المقروءة. الخدمات مختلفة — تأجير GPU مجتمعي مقابل منصات مُدارة — فلا تصح المقارنة المباشرة بين الأسعار. وتحاسب AutoDL بالثانية ودون عقد. → [تحقق من أسعار GPU الحالية لدى AutoDL](https://www.autodl.com)',
+              'وفق الأسعار المقروءة، AutoDL: A100 80 GB بـ ¥5.98/ساعة وفق متتبّع أسعار من طرف ثالث (آخر تحقق للمتتبّع: 21 أبريل 2026) مقابل ¥31.50/ساعة لبطاقة A100 واحدة في قائمة Tencent Cloud TI (الصفحة حُدِّثت في 26 نوفمبر 2026)؛ ولا تعرض Alibaba Cloud سعرًا لكل GPU في الصفحات المقروءة. الخدمات مختلفة — تأجير GPU مجتمعي مقابل منصات مُدارة — فلا تصح المقارنة المباشرة بين الأسعار. وتحاسب AutoDL بالثانية ودون عقد. → [تحقق من أسعار GPU الحالية لدى AutoDL](https://www.autodl.com)',
           },
         },
         {
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'نعم. تُدرج Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) بطاقات الائتمان الدولية (Visa وMastercard وAmerican Express؛ وفق دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة) وتوفر وحدة تحكم بالإنجليزية — وهي، بحسب قراءة PromptQuorum، أبسط بداية بين المزوّدين الثلاثة للمستخدمين خارج الصين، لأن صفحة الشحن لدى AutoDL تذكر WeChat وAlipay والتحويل المصرفي، وتتوقع البوابات المحلية لدى Alibaba Cloud وTencent Cloud بطاقة مصرفية صينية أو Alipay. وتستخدم البوابة الدولية وبوابة الصين المحلية حسابات منفصلة وقد تختلف أسعارهما. → [اطّلع على عرض Alibaba Cloud](https://www.alibabacloud.com)',
+              'نعم. تُدرج Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) بطاقات الائتمان الدولية (Visa وMastercard وAmerican Express؛ وفق دليل الدفع لدى Alibaba، قُرئ في 23 ديسمبر 2026؛ يختلف التوفر بحسب المنطقة) وتوفر وحدة تحكم بالإنجليزية — وهي، بحسب قراءة PromptQuorum، أبسط بداية بين المزوّدين الثلاثة للمستخدمين خارج الصين، لأن صفحة الشحن لدى AutoDL تذكر WeChat وAlipay والتحويل المصرفي، وتتوقع البوابات المحلية لدى Alibaba Cloud وTencent Cloud بطاقة مصرفية صينية أو Alipay. → [اطّلع على عرض Alibaba Cloud](https://www.alibabacloud.com)',
           },
         },
         {
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'تضع AutoDL نفسها للبحث والتطوير. ولا تصف وثائق الفوترة لديها (قُرئ في 23 ديسمبر 2026) أي SLA، ولا تُحجز البطاقة بعد الإيقاف ما لم تشترِ خطة مدفوعة مسبقًا. وللاستدلال في الإنتاج مع التزامات توافر، قارن شروط الخدمة لدى Alibaba Cloud PAI أو Tencent Cloud TI. وتناسب AutoDL ضبط النماذج والتطوير والمعالجة الدفعية الحساسة للتكلفة حيث يكون الانقطاع مقبولًا.',
+              'ولا تصف وثائق الفوترة لدى AutoDL (قُرئ في 23 ديسمبر 2026) أي SLA، ولا تُحجز البطاقة بعد الإيقاف ما لم تشترِ خطة مدفوعة مسبقًا. وللاستدلال في الإنتاج مع التزامات توافر، قارن شروط الخدمة لدى Alibaba Cloud PAI أو Tencent Cloud TI. وتناسب AutoDL ضبط النماذج والتطوير والمعالجة الدفعية الحساسة للتكلفة حيث يكون الانقطاع مقبولًا.',
           },
         },
         {
@@ -1366,11 +1366,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Preços do AutoDL 2026: A100 80 GB vs Alibaba Cloud e Tencent GPU',
     seoTitle: 'Preços AutoDL 2026: A100 80GB vs Alibaba e Tencent',
     metaDescription:
-      'Preços de GPU da Alibaba Cloud vs Tencent Cloud TI e AutoDL: A100, RTX 4090 e H100 em ¥ e US$, lidos em 23 de dezembro de 2026, com aumentos.',
+      'Preços de GPU da Alibaba Cloud vs Tencent Cloud TI e AutoDL: A100, RTX 4090 e H100 em ¥ e US$ (AutoDL via rastreador de terceiros), com aumentos.',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-pt.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Ver oferta do Alibaba Cloud →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥3,72/h', label: 'Experimentar Tencent Cloud →' },
     ],
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Qwen2.5-72B', 'DeepSeek-V3', 'Qwen2.5-Coder 32B', 'Llama 3.3 70B'],
     current_hardware_mentioned: ['NVIDIA A10 24 GB', 'NVIDIA A100 40 GB', 'NVIDIA A100 80 GB', 'NVIDIA H100 80 GB'],
     leadAnswerBlock:
-      '**O A100 80 GB do AutoDL custa ¥5,98/h (~US$ 0,89) segundo um rastreador de terceiros com última verificação em 21 de abril de 2026; o Tencent Cloud TI lista ¥31,50/h por um A100 (lido em 23 de dezembro de 2026). A Alibaba Cloud não mostra preço por GPU nas páginas lidas.**',
+      '**O A100 80 GB do AutoDL custa ¥5,98/h segundo um rastreador de terceiros com última verificação em 21 de abril de 2026; o Tencent Cloud TI lista ¥31,50/h por um A100 (lido em 23 de dezembro de 2026). Alibaba Cloud: sem preço por GPU nas páginas lidas.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual provedor de GPU em nuvem chinesa é melhor para IA em 2026?',
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preço de tabela do Tencent Cloud TI, um A100: ¥31,50/h (~US$ 4,69); uma RTX 4090: ¥16,51/h (~US$ 2,46) (página de preços atualizada em 26 de novembro de 2026)',
           'Alibaba Cloud: sem preço de tabela por GPU nas páginas de PAI e ECS lidas; o aviso aumenta os preços de computação de IA a partir de 18 de abril de 2026',
           'A localização dos dados segue a região escolhida; produtos para usuários na China devem verificar as regras de transferência da PIPL (veja a seção de conformidade)',
-          'Recarga no AutoDL: WeChat, Alipay ou transferência bancária; o Alibaba Cloud International lista cartões internacionais (guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região). Estrangeiros podem vincular um cartão ao Alipay com passaporte e telefone estrangeiro.',
+          'Recarga no AutoDL: WeChat, Alipay ou transferência bancária; o Alibaba Cloud International lista cartões internacionais (guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região). O Alipay pode aceitar passaporte e telefone estrangeiro para vincular um cartão; as regras do app decidem (veja as perguntas frequentes).',
         ],
         updatedDate: '2026-12',
       },
@@ -1430,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O Tencent Cloud TI Platform se integra ao WeChat e ao ecossistema Tencent; combina com equipes que criam mini programas do WeChat com recursos de IA.',
           'Preços de tabela do Tencent Cloud TI (página atualizada em 26 de novembro de 2026): um A100 ¥31,50/h, uma RTX 4090 ¥16,51/h, uma T4 ¥9,55/h. As páginas da Alibaba Cloud lidas não mostram preço por GPU.',
           'Aumentos de preço: o aviso da Alibaba Cloud aumenta os preços de computação de IA a partir de 18 de abril de 2026; o aviso da Tencent Cloud aplica 5% às famílias de computação de IA listadas a partir de 9 de maio de 2026.',
-          'Para desenvolvedores ocidentais que acessam a nuvem chinesa: o Alibaba Cloud International lista cartões de crédito internacionais e console em inglês (guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região e cartões pré-pagos são excluídos). A página de recarga do AutoDL lista WeChat, Alipay e transferência bancária, e os portais nacionais da China da Alibaba Cloud e da Tencent Cloud esperam cartão bancário chinês ou Alipay — mas o próprio Alipay não exige conta bancária chinesa (passaporte, telefone estrangeiro e cartão internacional vinculado bastam).',
+          'Para desenvolvedores ocidentais que acessam a nuvem chinesa: o Alibaba Cloud International lista cartões de crédito internacionais e console em inglês (guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região e cartões pré-pagos são excluídos). A página de recarga do AutoDL lista WeChat, Alipay e transferência bancária, e os portais nacionais da China da Alibaba Cloud e da Tencent Cloud esperam cartão bancário chinês ou Alipay — o Alipay pode aceitar, em vez disso, passaporte, telefone estrangeiro e cartão internacional vinculado; as regras do Alipay no app decidem se o seu cartão é aceito (veja as perguntas frequentes).',
           'A localização dos dados segue a região escolhida. Manter os dados na China não torna, por si só, um produto conforme à PIPL ou ao GDPR e não ajuda cargas reguladas pela UE; veja a seção de residência de dados.',
           'Crédito gratuito: a documentação do AutoDL descreve uma assinatura de 30 dias para novos usuários e um rastreador de terceiros indica ¥10 de crédito; as ofertas da Alibaba Cloud e da Tencent Cloud mudam, leia a página de cadastro.',
         ],
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Links de produtos, sem relação de afiliação atual — a PromptQuorum não ganha comissão por esses cliques (veja o aviso acima). Tarifas lidas em 23 de dezembro de 2026; os números do AutoDL vêm de um rastreador de terceiros com última verificação em 21 de abril de 2026.',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Ver oferta do Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥3,72/h', label: 'Experimentar Tencent Cloud →' },
         ],
@@ -1470,14 +1470,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O [AutoDL](https://www.autodl.com) reporta as menores tarifas por hora de GPU desta comparação** — cobrança por segundo, sem contrato (documentação de cobrança do AutoDL, lida em 23 de dezembro de 2026). Combina com desenvolvedores atentos a custo e fine-tuning pontual. A documentação lida não descreve SLA de data center, que é a troca a ponderar.',
           '**O [Alibaba Cloud PAI](https://www.alibabacloud.com) oferece ferramentas de inferência voltadas ao Qwen** — a documentação da Alibaba (lida em 23 de dezembro de 2026) descreve o [motor BladeLLM](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/) como desenvolvido pela equipe do Alibaba Cloud PAI e otimizado para a série Qwen; o PAI-EAS executou o Qwen2.5-72B 20–30% mais rápido que o Ollama padrão no mesmo hardware na tabela abaixo. Combina com inferência Qwen em produção e equipes do ecossistema Alibaba.',
           '**O [Tencent Cloud TI](https://cloud.tencent.com/product/gpu) se integra ao WeChat e ao WeCom** — combina com equipes que criam mini programas do WeChat ou recursos de IA do WeCom. A [tabela de pagamento por uso](https://cloud.tencent.com/document/product/851/41239) (página atualizada em 26 de novembro de 2026) começa em ¥3,72/h por um quarto de T4 e chega a ¥31,50/h por um A100.',
-          '**AutoDL ([autodl.com](https://www.autodl.com)):** nuvem de GPU comunitária para pesquisadores individuais e startups. A [página de recarga](https://www.autodl.com/docs/price/) (lida em 23 de dezembro de 2026) lista WeChat, Alipay e transferência corporativa, com o PayPal indicado como "em breve". Oferece RTX 3090/4090, A100 e H100 segundo o rastreador. Console apenas em chinês.',
+          '**AutoDL ([autodl.com](https://www.autodl.com)):** nuvem de GPU comunitária para pesquisadores individuais e startups. A [página de recarga](https://www.autodl.com/docs/price/) (lida em 23 de dezembro de 2026) lista WeChat, Alipay e transferência corporativa, com o PayPal indicado como "em breve". Oferece RTX 3090/4090, A100 e H100 segundo o rastreador. As páginas do AutoDL lidas estavam apenas em chinês.',
           '**Alibaba Cloud PAI ([aliyun.com/product/bigdata/learn](https://www.aliyun.com/product/bigdata/learn)):** Plataforma de ML empresarial com inferência otimizada para Qwen. Pertence ao Grupo Alibaba — a mesma empresa por trás dos modelos Qwen. Integra-se ao ecossistema Alibaba (DingTalk, armazenamento OSS). Cartões de crédito internacionais aceitos pelo portal internacional do Alibaba Cloud.',
           '**Tencent Cloud TI Platform ([cloud.tencent.com/product/tione](https://cloud.tencent.com/product/tione)):** Plataforma de ML integrada com WeChat e WeCom, para equipes que criam produtos de IA para o consumidor no ecossistema Tencent.',
           '**Baidu AI Cloud ([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)):** integrada ao ERNIE Bot e ao ecossistema de busca da Baidu. Relevante para IA de documentos e fluxos com busca; esta página não comparou os preços de aluguel de GPU da Baidu, então confirme as tarifas na página de preços da Baidu.',
           '**Regiões fora da China continental:** a [página de regiões](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones) da Alibaba Cloud (atualizada em 11 de dezembro de 2026) lista Seul (ap-northeast-2), Tóquio (ap-northeast-1), Frankfurt (eu-central-1) e Singapura (ap-southeast-1). A disponibilidade de instâncias GPU varia por região, então verifique no console a família de que você precisa.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Ver oferta do Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥3,72/h', label: 'Experimentar Tencent Cloud →' },
         ],
@@ -1490,8 +1490,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL por hora (¥)', 'USD aprox.', 'Uso típico'],
         rows: [
           { '0': 'RTX 3090', '1': '24 GB', '2': '¥1,68/h', '3': '~US$ 0,25', '4': 'Inferência 7B–13B, fine-tunes pequenos' },
-          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3,49/h', '3': '~US$ 0,52', '4': 'Placa única mais rápida para 7B–32B, melhor custo-benefício' },
-          { '0': 'A100', '1': '40 GB', '2': '¥3,45/h (lista anterior, sem data, fora do rastreador)', '3': '~US$ 0,51', '4': 'Inferência 70B quantizada, fine-tuning de médio porte' },
+          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3,49/h', '3': '~US$ 0,52', '4': 'Placa única para inferência e fine-tuning 7B–32B' },
+          { '0': 'A100', '1': '40 GB', '2': '¥3,45/h (lista anterior, sem data, fora do rastreador)', '3': '~US$ 0,51', '4': 'Modelos quantizados até ~32B, fine-tuning de médio porte' },
           { '0': 'A100', '1': '80 GB', '2': '¥5,98/h', '3': '~US$ 0,89', '4': '70B em 4 bits, Qwen2.5-72B em placa única' },
           { '0': 'H100', '1': '80 GB', '2': '¥12,98/h', '3': '~US$ 1,93', '4': 'Inferência de produção de alta vazão' },
         ],
@@ -1499,11 +1499,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Estes números do AutoDL vêm de um rastreador de terceiros (yangmao.ai, que data seus dados em 21 de abril de 2026), não da lista de preços do AutoDL protegida por login (a tarifa da A100 40 GB vem de uma lista anterior do AutoDL sem data e não está no rastreador); confirme a tarifa real na [página de cobrança do AutoDL](https://www.autodl.com/docs/price/), que remete ao preço exibido no site. Aumentos em outros lugares: o [aviso de preços](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef) da Alibaba Cloud aumenta os preços de computação de IA a partir de 18 de abril de 2026 e o [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/) (18 de março de 2026) relatou aumentos de até 34%; o [aviso](https://www.tencentcloud.com/announce/detail/101085) da Tencent Cloud aplica 5% às famílias de computação de IA listadas a partir de 9 de maio de 2026, e os pedidos existentes não mudam até a renovação. → [Ver os preços de GPU atuais do AutoDL](https://www.autodl.com)',
         items: [
           '**Modelo de cobrança:** o pagamento por uso é cobrado por segundo enquanto a instância está ligada, esteja a GPU ocupada ou não, e a GPU não fica reservada após o desligamento. Os planos pré-pagos diários, semanais ou mensais reservam a GPU (documentação de cobrança do AutoDL, lida em 23 de dezembro de 2026). Recarga: WeChat, Alipay ou transferência corporativa. Para novos usuários, a documentação de cupons do AutoDL descreve uma assinatura de 30 dias e o rastreador indica ¥10 de crédito.',
-          '**AutoDL frente a plataformas de computação similares:** para cargas de trabalho chinesas, Featurize e Hengyuan Cloud (恒源云) oferecem cobrança por minuto comparável e imagens de comunidade; o 智星云 (Zhixingyun) é outro aluguel de GPU comunitário; compare as tarifas atuais no site dele. Para acesso internacional com pagamento por cartão, Vast.ai (marketplace) e Runpod (templates prontos) são os equivalentes mais próximos.',
+          '**AutoDL frente a plataformas de computação similares:** Featurize, Hengyuan Cloud (恒源云) e 智星云 (Zhixingyun) são outras plataformas de aluguel de GPU comunitário; compare as condições de cobrança e as tarifas atuais nos sites delas. Para acesso internacional com pagamento por cartão, Vast.ai (marketplace) e Runpod (templates prontos) são os equivalentes mais próximos.',
           '**Quando o AutoDL combina:** desenvolvimento, fine-tuning pontual e inferência em lote sensível a custo, em que ligar e desligar por tarefa combina com a cobrança. Para compromissos de disponibilidade, compare os termos de serviço do Alibaba Cloud PAI e do Tencent Cloud TI, que são plataformas gerenciadas.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
         ],
       },
       pricing: {
@@ -1530,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Fontes, lidas em 23 de dezembro de 2026: tarifas do AutoDL do rastreador yangmao.ai (última verificação em 21 de abril de 2026; as tarifas da A10 e da A100 40 GB vêm de uma lista anterior do AutoDL sem data e não estão no rastreador); Tencent Cloud TI da sua [tabela de pagamento por uso](https://cloud.tencent.com/document/product/851/41239) (página atualizada em 26 de novembro de 2026); Alibaba Cloud das páginas de cobrança do PAI e da página de [famílias de instâncias GPU do ECS](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) (atualizada em 7 de dezembro de 2026), que descrevem famílias e fórmulas de cobrança sem preço por GPU. Uma publicação de usuário na Alibaba Developer Community (10 de julho de 2026, fonte não oficial) indica gn7i A10 a ¥8–12/h e gn8v H100 a ¥80–120/h. O preço da RTX 3090 da Tencent refere-se a um nó de 8 placas. → [Comparar preços no AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Ver oferta do Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥3,72/h', label: 'Experimente o Tencent Cloud TI Platform →' },
         ],
@@ -1557,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Se o Qwen é sua carga principal, o ganho de 20–30% do Alibaba Cloud PAI pode justificar uma tarifa por hora mais alta; compare com as tarifas do seu próprio console. → [Ver a oferta da Alibaba Cloud](https://www.alibabacloud.com). Se o custo por hora é o principal e a diferença de velocidade não importa, o AutoDL com vLLM (19–24 tok/s na tabela) é a opção de menor tarifa pelos números acima. → [Ver os preços do AutoDL](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Ver oferta do Alibaba Cloud →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
         ],
       },
       compliance: {
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'O pagamento por uso do AutoDL é cobrado enquanto a instância está ligada; pare a instância para parar a cobrança (a GPU não fica reservada após o desligamento). Os planos pré-pagos reservam a GPU e são descritos como relativamente mais baratos na documentação de cobrança do AutoDL lida em 23 de dezembro de 2026. Quer começar com algumas horas em vez de um dia ou uma semana? → [Ver a disponibilidade atual de GPU no AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver disponibilidade no AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver disponibilidade no AutoDL →' },
         ],
       },
       setup: {
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h)', label: 'Ver preços do AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥1,68/h (~US$ 0,25/h; rastreador, 21 abr 2026)', label: 'Ver preços do AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Ver oferta do Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'A partir de ¥3,72/h', label: 'Experimentar Tencent Cloud →' },
         ],
@@ -1653,9 +1653,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Qual provedor de GPU em nuvem chinesa é o mais barato?', a: 'Pelas tarifas lidas, o AutoDL: um A100 80 GB custa ¥5,98/h segundo um rastreador de terceiros com última verificação em 21 de abril de 2026, contra ¥31,50/h por um A100 na tabela do Tencent Cloud TI (página atualizada em 26 de novembro de 2026); a Alibaba Cloud não mostra preço por GPU nas páginas lidas. Os serviços são diferentes — aluguel de GPU comunitário versus plataformas gerenciadas —, então as tarifas não são comparáveis diretamente. O AutoDL cobra por segundo e sem contrato. → [Ver os preços de GPU atuais do AutoDL](https://www.autodl.com)' },
           { q: 'Qual provedor de GPU em nuvem chinesa é o melhor para Qwen?', a: 'Alibaba Cloud PAI. Na tabela acima, o PAI-EAS executou modelos Qwen 20–30% mais rápido que o Ollama padrão no mesmo hardware. A documentação do BladeLLM da Alibaba (lida em 23 de dezembro de 2026) descreve um motor de inferência desenvolvido pela equipe do Alibaba Cloud PAI e otimizado para a série Qwen. → [Ver a oferta da Alibaba Cloud](https://www.alibabacloud.com)' },
-          { q: 'Posso usar o Alibaba Cloud GPU de fora da China?', a: 'Sim. O Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista cartões de crédito internacionais (Visa, Mastercard, American Express; segundo o guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região) e oferece console em inglês — na leitura da PromptQuorum, a integração mais simples dos três provedores para usuários de fora da China, pois a página de recarga do AutoDL lista WeChat, Alipay e transferência bancária e os portais nacionais da Alibaba Cloud e da Tencent Cloud esperam cartão bancário chinês ou Alipay. O portal International e o portal da China usam contas separadas e podem ter preços diferentes. → [Ver a oferta da Alibaba Cloud](https://www.alibabacloud.com)' },
+          { q: 'Posso usar o Alibaba Cloud GPU de fora da China?', a: 'Sim. O Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista cartões de crédito internacionais (Visa, Mastercard, American Express; segundo o guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região) e oferece console em inglês — na leitura da PromptQuorum, a integração mais simples dos três provedores para usuários de fora da China, pois a página de recarga do AutoDL lista WeChat, Alipay e transferência bancária e os portais nacionais da Alibaba Cloud e da Tencent Cloud esperam cartão bancário chinês ou Alipay. → [Ver a oferta da Alibaba Cloud](https://www.alibabacloud.com)' },
           { q: 'Como alguém sem conta bancária chinesa paga com Alipay para usar AutoDL ou Tencent Cloud?', a: 'Você não precisa de conta bancária chinesa. Cadastre-se no app do Alipay com passaporte e um número de telefone estrangeiro, e vincule diretamente um cartão Visa ou Mastercard internacional elegível; as regras atuais do Alipay no app decidem se o seu cartão é aceito. Se a vinculação direta falhar com seu cartão, a opção TourCard do Alipay permite pré-pagar com um cartão internacional para um saldo Alipay válido por 90 dias. Depois de configurado assim, o Alipay funciona igual a um cartão bancário chinês no checkout doméstico do AutoDL e do Tencent Cloud. Isso resolve só o pagamento — não te dá um console em inglês; para isso, use o [Alibaba Cloud International](https://www.alibabacloud.com).' },
-          { q: 'O AutoDL é confiável o suficiente para inferência em produção?', a: 'O AutoDL se posiciona para pesquisa e desenvolvimento. A documentação de cobrança (lida em 23 de dezembro de 2026) não descreve nenhum SLA, e a GPU não fica reservada após o desligamento, salvo com um plano pré-pago. Para inferência em produção com compromissos de disponibilidade, compare os termos de serviço do Alibaba Cloud PAI ou do Tencent Cloud TI. O AutoDL combina com fine-tuning, desenvolvimento e processamento em lote sensível a custo, em que uma interrupção é aceitável.' },
+          { q: 'O AutoDL é confiável o suficiente para inferência em produção?', a: 'A documentação de cobrança do AutoDL (lida em 23 de dezembro de 2026) não descreve nenhum SLA, e a GPU não fica reservada após o desligamento, salvo com um plano pré-pago. Para inferência em produção com compromissos de disponibilidade, compare os termos de serviço do Alibaba Cloud PAI ou do Tencent Cloud TI. O AutoDL combina com fine-tuning, desenvolvimento e processamento em lote sensível a custo, em que uma interrupção é aceitável.' },
           { q: 'Como a inferência Qwen do Alibaba Cloud se compara a rodar o Ollama por conta própria?', a: 'O Alibaba Cloud PAI-EAS executa o Qwen 20–30% mais rápido que o Ollama padrão em hardware equivalente, em benchmarks relatados pela comunidade na mesma configuração A100 80 GB / Qwen2.5-72B — não é um benchmark independente da PromptQuorum. A documentação do BladeLLM da Alibaba (lida em 23 de dezembro de 2026) descreve um motor desenvolvido pela equipe do Alibaba Cloud PAI e otimizado para a série Qwen que "pode alcançar maior desempenho e menor uso de memória de GPU"; ela não traz números.' },
           { q: 'Existe um nível gratuito para testar GPU na nuvem chinesa?', a: 'A documentação de cupons do AutoDL (lida em 23 de dezembro de 2026) descreve uma assinatura de 30 dias para novos usuários, e um rastreador de terceiros indica ¥10 de crédito. A Alibaba Cloud e a Tencent Cloud oferecem de tempos em tempos créditos para novas contas (leia a oferta atual na página de cadastro — os valores mudam e não são garantidos). As páginas lidas não descrevem um nível de GPU gratuito permanente; o uso de GPU é cobrado.' },
           { q: 'Qual GPU é melhor para o Qwen2.5-72B em plataformas de nuvem chinesa?', a: 'A A100 80 GB é a escolha habitual de placa única para inferência do Qwen2.5-72B com quantização de 4 bits (os pesos Q4_K_M têm cerca de 43,5 GB, mais o cache KV); os pesos BF16 precisam de cerca de 145 GB, ou seja, duas ou mais placas de 80 GB. Uma placa de 40 GB não comporta os pesos Q4_K_M. A H100 80 GB é 25–35% mais rápida que a A100 80 GB, mas custa 2–2,5 vezes mais por hora — só vale o prêmio para cargas de produção sustentada de alta vazão.' },
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'Sim. O Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista cartões de crédito internacionais (Visa, Mastercard, American Express; segundo o guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região) e oferece console em inglês — na leitura da PromptQuorum, a integração mais simples dos três provedores para usuários de fora da China, pois a página de recarga do AutoDL lista WeChat, Alipay e transferência bancária e os portais nacionais da Alibaba Cloud e da Tencent Cloud esperam cartão bancário chinês ou Alipay. O portal International e o portal da China usam contas separadas e podem ter preços diferentes. → [Ver a oferta da Alibaba Cloud](https://www.alibabacloud.com)',
+              'Sim. O Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) lista cartões de crédito internacionais (Visa, Mastercard, American Express; segundo o guia de pagamento da Alibaba, lido em 23 de dezembro de 2026; a disponibilidade varia por região) e oferece console em inglês — na leitura da PromptQuorum, a integração mais simples dos três provedores para usuários de fora da China, pois a página de recarga do AutoDL lista WeChat, Alipay e transferência bancária e os portais nacionais da Alibaba Cloud e da Tencent Cloud esperam cartão bancário chinês ou Alipay. → [Ver a oferta da Alibaba Cloud](https://www.alibabacloud.com)',
           },
         },
         {
@@ -1721,7 +1721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'O AutoDL se posiciona para pesquisa e desenvolvimento. A documentação de cobrança (lida em 23 de dezembro de 2026) não descreve nenhum SLA, e a GPU não fica reservada após o desligamento, salvo com um plano pré-pago. Para inferência em produção com compromissos de disponibilidade, compare os termos de serviço do Alibaba Cloud PAI ou do Tencent Cloud TI. O AutoDL combina com fine-tuning, desenvolvimento e processamento em lote sensível a custo, em que uma interrupção é aceitável.',
+              'A documentação de cobrança do AutoDL (lida em 23 de dezembro de 2026) não descreve nenhum SLA, e a GPU não fica reservada após o desligamento, salvo com um plano pré-pago. Para inferência em produção com compromissos de disponibilidade, compare os termos de serviço do Alibaba Cloud PAI ou do Tencent Cloud TI. O AutoDL combina com fine-tuning, desenvolvimento e processamento em lote sensível a custo, em que uma interrupção é aceitável.',
           },
         },
         {
@@ -1813,11 +1813,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AutoDL-Preise 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU',
     seoTitle: 'AutoDL-Preise 2026: A100 80GB vs Alibaba & Tencent',
     metaDescription:
-      'Alibaba Cloud GPU-Preise im Vergleich zu Tencent Cloud TI und AutoDL: A100, RTX 4090 und H100 in ¥ und USD, gelesen am 23. Dezember 2026, plus Erhöhungen.',
+      'Alibaba Cloud GPU-Preise vs. Tencent Cloud TI und AutoDL: A100, RTX 4090 und H100 in ¥ und USD (AutoDL laut Drittanbieter-Tracker), plus Erhöhungen.',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-de.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba-Cloud-Angebot ansehen →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ab ¥3,72/Std.', label: 'Tencent Cloud testen →' },
     ],
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI Listenpreis, eine A100: ¥31,50/Std. (~4,69 $); eine RTX 4090: ¥16,51/Std. (~2,46 $) (Preisseite aktualisiert am 26. November 2026)',
           'Alibaba Cloud: auf den gelesenen PAI- und ECS-Seiten kein Listenpreis pro GPU; die Mitteilung erhöht KI-Compute-Preise ab 18. April 2026',
           'Der Datenstandort folgt der gewählten Region; Produkte für Nutzer in China sollten die PIPL-Übermittlungsregeln prüfen (siehe Abschnitt Compliance)',
-          'AutoDL-Aufladung: WeChat, Alipay oder Banküberweisung; Alibaba Cloud International listet internationale Karten (Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich). Ausländer können eine Karte mit Reisepass und ausländischer Telefonnummer mit Alipay verknüpfen.',
+          'AutoDL-Aufladung: WeChat, Alipay oder Banküberweisung; Alibaba Cloud International listet internationale Karten (Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich). Alipay akzeptiert für die Kartenverknüpfung möglicherweise Reisepass und ausländische Telefonnummer; die Regeln in der App entscheiden (siehe FAQ).',
         ],
         updatedDate: '2026-12',
       },
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI Platform ist mit WeChat und dem Tencent-Ökosystem integriert; passend für Teams, die WeChat-Mini-Programme mit KI-Funktionen bauen.',
           'Tencent Cloud TI Listenpreise (Seite aktualisiert am 26. November 2026): eine A100 ¥31,50/Std., eine RTX 4090 ¥16,51/Std., eine T4 ¥9,55/Std. Die gelesenen Alibaba-Cloud-Seiten nennen keinen Preis pro GPU.',
           'Preiserhöhungen: Alibaba Clouds Mitteilung erhöht KI-Compute-Preise ab 18. April 2026; Tencent Clouds Mitteilung wendet 5 % auf gelistete KI-Compute-Familien ab 9. Mai 2026 an.',
-          'Für westliche Entwickler mit Zugang zur chinesischen Cloud: Alibaba Cloud International listet internationale Kreditkarten und eine englischsprachige Konsole (Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich, Prepaid-Karten ausgeschlossen). Die Aufladeseite von AutoDL nennt WeChat, Alipay und Banküberweisung, und die Inlandsportale von Alibaba Cloud und Tencent Cloud in China erwarten eine chinesische Bankkarte oder Alipay — Alipay selbst braucht aber kein chinesisches Bankkonto (Reisepass, ausländische Telefonnummer und verknüpfte internationale Karte genügen).',
+          'Für westliche Entwickler mit Zugang zur chinesischen Cloud: Alibaba Cloud International listet internationale Kreditkarten und eine englischsprachige Konsole (Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich, Prepaid-Karten ausgeschlossen). Die Aufladeseite von AutoDL nennt WeChat, Alipay und Banküberweisung, und die Inlandsportale von Alibaba Cloud und Tencent Cloud in China erwarten eine chinesische Bankkarte oder Alipay — Alipay akzeptiert stattdessen möglicherweise Reisepass, ausländische Telefonnummer und eine verknüpfte internationale Karte; die Alipay-Regeln in der App entscheiden, ob Ihre Karte infrage kommt (siehe FAQ).',
           'Der Datenstandort folgt der gewählten Region. Daten in China zu halten macht ein Produkt für sich allein weder PIPL- noch DSGVO-konform und hilft bei EU-regulierten Workloads nicht; siehe Abschnitt Datenresidenz.',
           'Gratisguthaben: Die Dokumentation von AutoDL beschreibt eine 30-Tage-Mitgliedschaft für neue Nutzer, ein Drittanbieter-Tracker nennt ¥10 Guthaben; Angebote von Alibaba Cloud und Tencent Cloud ändern sich, lesen Sie die Anmeldeseite.',
         ],
@@ -1872,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Produktlinks, keine aktuelle Affiliate-Beziehung — PromptQuorum verdient an diesen Klicks nichts (siehe Hinweis oben). Sätze gelesen am 23. Dezember 2026; die AutoDL-Zahlen stammen von einem Drittanbieter-Tracker (zuletzt am 21. April 2026 verifiziert).',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba-Cloud-Angebot ansehen →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ab ¥3,72/Std.', label: 'Tencent Cloud testen →' },
         ],
@@ -1893,14 +1893,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com) meldet in diesem Vergleich die niedrigsten Sätze pro GPU-Stunde** — sekundengenaue Abrechnung, kein Vertrag (AutoDL-Abrechnungsdokumentation, gelesen am 23. Dezember 2026). Passend für kostenbewusste Entwickler und Burst-Fine-Tuning. Die gelesene Dokumentation beschreibt kein Rechenzentrums-SLA — das ist der Kompromiss, den man abwägen sollte.',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com) bietet Qwen-orientierte Inferenz-Werkzeuge** — die Dokumentation von Alibaba (gelesen am 23. Dezember 2026) beschreibt die [BladeLLM-Engine](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/) als vom Alibaba-Cloud-PAI-Team entwickelt und auf die Qwen-Serie optimiert; PAI-EAS führte Qwen2.5-72B in der Tabelle unten auf derselben Hardware 20–30 % schneller aus als Standard-Ollama. Passend für Qwen-Produktionsinferenz und Teams im Alibaba-Ökosystem.',
           '**[Tencent Cloud TI](https://cloud.tencent.com/product/gpu) ist mit WeChat und WeCom integriert** — passend für Teams, die WeChat-Mini-Programme oder WeCom-KI-Funktionen bauen. Die [Pay-as-you-go-Liste](https://cloud.tencent.com/document/product/851/41239) (Seite aktualisiert am 26. November 2026) beginnt bei ¥3,72/Std. für eine Viertel-T4 und reicht bis ¥31,50/Std. für eine A100.',
-          '**AutoDL ([autodl.com](https://www.autodl.com)):** Community-GPU-Cloud für Einzelforscher und Startups. Die [Aufladeseite](https://www.autodl.com/docs/price/) (gelesen am 23. Dezember 2026) nennt WeChat, Alipay und Firmenüberweisung; PayPal steht als „demnächst“. Laut Tracker RTX 3090/4090, A100 und H100. Konsole nur auf Chinesisch.',
+          '**AutoDL ([autodl.com](https://www.autodl.com)):** Community-GPU-Cloud für Einzelforscher und Startups. Die [Aufladeseite](https://www.autodl.com/docs/price/) (gelesen am 23. Dezember 2026) nennt WeChat, Alipay und Firmenüberweisung; PayPal steht als „demnächst“. Laut Tracker RTX 3090/4090, A100 und H100. Die gelesenen AutoDL-Seiten waren nur auf Chinesisch.',
           '**Alibaba Cloud PAI:** Enterprise-ML-Plattform mit Qwen-optimierter Inferenz. Gehört zur Alibaba Group — demselben Unternehmen hinter den Qwen-Modellen. Internationale Kreditkarten über das Alibaba Cloud International Portal.',
           '**Tencent Cloud TI Platform:** ML-Plattform integriert mit WeChat und WeCom.',
           '**Baidu AI Cloud ([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)):** Integriert mit ERNIE Bot und dem Baidu-Suchökosystem. Relevant für Dokumenten-KI und suchgestützte Workflows; diese Seite hat die GPU-Mietpreise von Baidu nicht verglichen — bestätigen Sie die Sätze auf Baidus eigener Preisseite.',
           '**Regionen außerhalb des chinesischen Festlands:** Die [Regionenseite](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones) von Alibaba Cloud (aktualisiert am 11. Dezember 2026) listet Seoul (ap-northeast-2), Tokio (ap-northeast-1), Frankfurt (eu-central-1) und Singapur (ap-southeast-1). Die Verfügbarkeit von GPU-Instanzen unterscheidet sich je Region — prüfen Sie in der Konsole die benötigte Familie.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba-Cloud-Angebot ansehen →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ab ¥3,72/Std.', label: 'Tencent Cloud testen →' },
         ],
@@ -1913,8 +1913,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL pro Stunde (¥)', 'USD ca.', 'Typische Nutzung'],
         rows: [
           { '0': 'RTX 3090', '1': '24 GB', '2': '¥1,68/Std.', '3': '~0,25 $', '4': '7B–13B-Inferenz, kleine Fine-Tunes' },
-          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3,49/Std.', '3': '~0,52 $', '4': 'Schnellste Einzelkarte für 7B–32B, bestes Preis-Leistungs-Verhältnis' },
-          { '0': 'A100', '1': '40 GB', '2': '¥3,45/Std. (frühere Liste, undatiert, nicht im Tracker)', '3': '~0,51 $', '4': 'Quantisierte 70B-Inferenz, mittelgroßes Fine-Tuning' },
+          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3,49/Std.', '3': '~0,52 $', '4': 'Einzelkarte für 7B–32B-Inferenz und Fine-Tuning' },
+          { '0': 'A100', '1': '40 GB', '2': '¥3,45/Std. (frühere Liste, undatiert, nicht im Tracker)', '3': '~0,51 $', '4': 'Quantisierte Modelle bis ~32B, mittelgroßes Fine-Tuning' },
           { '0': 'A100', '1': '80 GB', '2': '¥5,98/Std.', '3': '~0,89 $', '4': '70B in 4 Bit, Qwen2.5-72B auf einer Karte' },
           { '0': 'H100', '1': '80 GB', '2': '¥12,98/Std.', '3': '~1,93 $', '4': 'Produktions-Inferenz mit hohem Durchsatz' },
         ],
@@ -1922,11 +1922,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Diese AutoDL-Zahlen stammen von einem Drittanbieter-Tracker (yangmao.ai, der seine Daten auf den 21. April 2026 datiert), nicht aus der Login-geschützten Preisliste von AutoDL (der Satz für die A100 40 GB stammt aus einer früheren, undatierten AutoDL-Liste und steht nicht im Tracker); bestätigen Sie den Live-Satz auf der [Abrechnungsseite von AutoDL](https://www.autodl.com/docs/price/), die auf den Website-Preis verweist. Preiserhöhungen anderswo: Die [Preismitteilung](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef) von Alibaba Cloud erhöht KI-Compute-Preise ab 18. April 2026, [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/) (18. März 2026) berichtete von Erhöhungen bis zu 34 %; die [Mitteilung](https://www.tencentcloud.com/announce/detail/101085) von Tencent Cloud wendet 5 % auf gelistete KI-Compute-Familien ab 9. Mai 2026 an, bestehende Bestellungen bleiben bis zur Verlängerung unverändert. → [Aktuelle AutoDL-GPU-Preise prüfen](https://www.autodl.com)',
         items: [
           '**Abrechnungsmodell:** Pay-as-you-go wird sekundengenau abgerechnet, solange die Instanz eingeschaltet ist — unabhängig davon, ob die GPU ausgelastet ist; nach dem Herunterfahren wird die GPU nicht reserviert. Vorausbezahlte Tages-, Wochen- oder Monatspläne reservieren die GPU (AutoDL-Abrechnungsdokumentation, gelesen am 23. Dezember 2026). Aufladung: WeChat, Alipay oder Firmenüberweisung. Für neue Nutzer beschreibt die Gutschein-Dokumentation von AutoDL eine 30-Tage-Mitgliedschaft, der Tracker nennt ¥10 Guthaben.',
-          '**AutoDL im Vergleich zu ähnlichen Compute-Plattformen:** Für China-Workloads bieten Featurize und Hengyuan Cloud (恒源云, "Hengyuan Cloud") vergleichbare Minutenabrechnung und Community-Images; 智星云 (Zhixingyun) ist eine weitere Community-GPU-Miete; vergleichen Sie die aktuellen Sätze auf deren eigener Website. Für internationalen Zugang mit Kartenzahlung sind Vast.ai (Marktplatz) und Runpod (vorgefertigte Templates) die nächsten Entsprechungen.',
+          '**AutoDL im Vergleich zu ähnlichen Compute-Plattformen:** Featurize, Hengyuan Cloud (恒源云) und 智星云 (Zhixingyun) sind weitere Community-GPU-Mietplattformen; vergleichen Sie die aktuellen Abrechnungsbedingungen und Sätze auf deren Websites. Für internationalen Zugang mit Kartenzahlung sind Vast.ai (Marktplatz) und Runpod (vorgefertigte Templates) die nächsten Entsprechungen.',
           '**Wann AutoDL passt:** Entwicklung, Burst-Fine-Tuning und kostensensible Batch-Inferenz, bei der das Ein- und Ausschalten pro Job zur Abrechnung passt. Für Verfügbarkeitszusagen vergleichen Sie die Servicebedingungen von Alibaba Cloud PAI und Tencent Cloud TI, die verwaltete Plattformen sind.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
         ],
       },
       pricing: {
@@ -1953,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Quellen, gelesen am 23. Dezember 2026: AutoDL-Sätze vom Tracker yangmao.ai (zuletzt am 21. April 2026 verifiziert; die Sätze für A10 und A100 40 GB stammen aus einer früheren, undatierten AutoDL-Liste und stehen nicht im Tracker); Tencent Cloud TI aus der [Pay-as-you-go-Liste](https://cloud.tencent.com/document/product/851/41239) (Seite aktualisiert am 26. November 2026); Alibaba Cloud aus den PAI-Abrechnungsseiten und der Seite zu den [ECS-GPU-Instanzfamilien](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) (aktualisiert am 7. Dezember 2026), die Familien und Abrechnungsformeln ohne Preis pro GPU beschreiben. Ein nutzergenerierter Beitrag der Alibaba Developer Community (10. Juli 2026, keine offizielle Quelle) nennt gn7i A10 mit ¥8–12/Std. und gn8v H100 mit ¥80–120/Std. Der RTX-3090-Preis von Tencent gilt für einen 8-Karten-Knoten. → [Preise auf AutoDL vergleichen](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba-Cloud-Angebot ansehen →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: 'ab ¥3,72/Std.', label: 'Tencent Cloud TI Platform testen →' },
         ],
@@ -1978,7 +1978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Wenn Qwen Ihr primärer Workload ist, kann der 20–30 %ige Geschwindigkeitsvorteil auf Alibaba Cloud PAI einen höheren Stundenpreis rechtfertigen; vergleichen Sie ihn mit den Sätzen in Ihrer eigenen Konsole. → [Alibaba-Cloud-Angebot ansehen](https://www.alibabacloud.com). Wenn der Stundenpreis im Vordergrund steht und der Geschwindigkeitsunterschied keine Rolle spielt, ist AutoDL mit vLLM (19–24 tok/s in der Tabelle) nach den obigen Zahlen die Option mit dem niedrigeren Satz. → [AutoDL-Preise ansehen](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba-Cloud-Angebot ansehen →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-de.webp',
         imageCaption: 'Qwen-Inferenzgeschwindigkeit je Anbieter -- Qwen2.5-72B auf A100 80 GB',
@@ -2013,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'AutoDL Pay-as-you-go wird abgerechnet, solange die Instanz eingeschaltet ist; Instanz stoppen beendet die Kosten (die GPU wird nach dem Herunterfahren nicht reserviert). Vorausbezahlte Pläne reservieren die GPU und gelten laut AutoDL-Abrechnungsdokumentation (gelesen am 23. Dezember 2026) als vergleichsweise günstiger. Erst ein paar Stunden statt eines Tages oder einer Woche testen? → [Aktuelle GPU-Verfügbarkeit auf AutoDL prüfen](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Verfügbarkeit prüfen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Verfügbarkeit prüfen →' },
         ],
       },
       setup: {
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.)', label: 'AutoDL-Preise ansehen →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'ab ¥1,68/Std. (~0,25 $/Std.; Tracker, 21. Apr. 2026)', label: 'AutoDL-Preise ansehen →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba-Cloud-Angebot ansehen →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'ab ¥3,72/Std.', label: 'Tencent Cloud testen →' },
         ],
@@ -2064,9 +2064,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Welcher chinesische Cloud-GPU-Anbieter ist am günstigsten?', a: 'Nach den gelesenen Sätzen AutoDL: eine A100 80 GB kostet laut Drittanbieter-Tracker (zuletzt am 21. April 2026 verifiziert) ¥5,98/Std., eine A100 auf der Liste von Tencent Cloud TI ¥31,50/Std. (Seite aktualisiert am 26. November 2026); Alibaba Cloud nennt auf den gelesenen Seiten keinen Preis pro GPU. Die Dienste unterscheiden sich — Community-GPU-Miete gegenüber verwalteten Plattformen —, die Sätze sind daher nicht direkt vergleichbar. AutoDL rechnet sekundengenau ohne Vertrag ab. → [Aktuelle AutoDL-GPU-Preise prüfen](https://www.autodl.com)' },
           { q: 'Welcher chinesische Cloud-GPU-Anbieter ist am besten für Qwen?', a: 'Alibaba Cloud PAI. In der Tabelle oben führte PAI-EAS Qwen-Modelle auf derselben Hardware 20–30 % schneller aus als Standard-Ollama. Die BladeLLM-Dokumentation von Alibaba (gelesen am 23. Dezember 2026) beschreibt eine vom Alibaba-Cloud-PAI-Team entwickelte, auf die Qwen-Serie optimierte Inferenz-Engine. → [Alibaba-Cloud-Angebot ansehen](https://www.alibabacloud.com)' },
-          { q: 'Kann ich Alibaba Cloud GPU von außerhalb Chinas nutzen?', a: 'Ja. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) listet internationale Kreditkarten (Visa, Mastercard, American Express; laut Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich) und bietet eine englischsprachige Konsole — nach Lesart von PromptQuorum das einfachste Onboarding der drei Anbieter für Nutzer außerhalb Chinas, da die Aufladeseite von AutoDL WeChat, Alipay und Banküberweisung nennt und die Inlandsportale von Alibaba Cloud und Tencent Cloud eine chinesische Bankkarte oder Alipay erwarten. Das International-Portal und das China-Inlandsportal haben getrennte Konten und können unterschiedliche Preise haben. → [Alibaba-Cloud-Angebot ansehen](https://www.alibabacloud.com)' },
+          { q: 'Kann ich Alibaba Cloud GPU von außerhalb Chinas nutzen?', a: 'Ja. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) listet internationale Kreditkarten (Visa, Mastercard, American Express; laut Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich) und bietet eine englischsprachige Konsole — nach Lesart von PromptQuorum das einfachste Onboarding der drei Anbieter für Nutzer außerhalb Chinas, da die Aufladeseite von AutoDL WeChat, Alipay und Banküberweisung nennt und die Inlandsportale von Alibaba Cloud und Tencent Cloud eine chinesische Bankkarte oder Alipay erwarten. → [Alibaba-Cloud-Angebot ansehen](https://www.alibabacloud.com)' },
           { q: 'Wie zahlt jemand ohne chinesisches Bankkonto per Alipay für AutoDL oder Tencent Cloud?', a: 'Sie brauchen kein chinesisches Bankkonto. Registrieren Sie sich in der Alipay-App mit Reisepass und ausländischer Telefonnummer und verknüpfen Sie direkt eine berechtigte internationale Visa- oder Mastercard; die aktuellen Alipay-Regeln in der App entscheiden, ob Ihre Karte akzeptiert wird. Schlägt die direkte Verknüpfung fehl, erlaubt die TourCard-Option von Alipay das Aufladen eines 90 Tage gültigen Alipay-Guthabens von einer internationalen Karte aus. Einmal so eingerichtet, funktioniert Alipay beim inländischen Checkout von AutoDL und Tencent Cloud genauso wie eine chinesische Bankkarte. Das löst nur die Zahlung — für eine englischsprachige Konsole nutzen Sie stattdessen [Alibaba Cloud International](https://www.alibabacloud.com).' },
-          { q: 'Ist AutoDL zuverlässig genug für Produktions-Inferenz?', a: 'AutoDL positioniert sich für Forschung und Entwicklung. Die Abrechnungsdokumentation (gelesen am 23. Dezember 2026) beschreibt kein SLA, und die GPU wird nach dem Herunterfahren nicht reserviert, sofern Sie keinen vorausbezahlten Plan buchen. Für Produktions-Inferenz mit Verfügbarkeitszusagen vergleichen Sie die Servicebedingungen von Alibaba Cloud PAI oder Tencent Cloud TI. AutoDL eignet sich für Fine-Tuning, Entwicklung und kostensensible Batch-Verarbeitung, bei der eine Unterbrechung akzeptabel ist.' },
+          { q: 'Ist AutoDL zuverlässig genug für Produktions-Inferenz?', a: 'Die Abrechnungsdokumentation von AutoDL (gelesen am 23. Dezember 2026) beschreibt kein SLA, und die GPU wird nach dem Herunterfahren nicht reserviert, sofern Sie keinen vorausbezahlten Plan buchen. Für Produktions-Inferenz mit Verfügbarkeitszusagen vergleichen Sie die Servicebedingungen von Alibaba Cloud PAI oder Tencent Cloud TI. AutoDL eignet sich für Fine-Tuning, Entwicklung und kostensensible Batch-Verarbeitung, bei der eine Unterbrechung akzeptabel ist.' },
           { q: 'Wie vergleicht sich die Qwen-Inferenz von Alibaba Cloud mit eigenem Ollama-Betrieb?', a: 'Alibaba Cloud PAI-EAS führt Qwen auf vergleichbarer Hardware 20–30 % schneller aus als Standard-Ollama, in von der Community berichteten Benchmarks auf derselben A100-80-GB-/Qwen2.5-72B-Konfiguration — kein unabhängiger PromptQuorum-Benchmark. Die BladeLLM-Dokumentation von Alibaba (gelesen am 23. Dezember 2026) beschreibt eine vom Alibaba-Cloud-PAI-Team entwickelte, auf die Qwen-Serie optimierte Engine, die „höhere Leistung und geringeren GPU-Speicherbedarf“ erreichen kann; Zahlen nennt sie nicht.' },
           { q: 'Gibt es eine kostenlose Testmöglichkeit für chinesische Cloud-GPUs?', a: 'Die Gutschein-Dokumentation von AutoDL (gelesen am 23. Dezember 2026) beschreibt eine 30-Tage-Mitgliedschaft für neue Nutzer, ein Drittanbieter-Tracker nennt ¥10 Guthaben. Alibaba Cloud und Tencent Cloud bieten von Zeit zu Zeit Startguthaben für neue Konten (aktuelles Angebot auf der Anmeldeseite lesen — Beträge ändern sich und sind nicht garantiert). Die gelesenen Seiten beschreiben kein dauerhaft kostenloses GPU-Kontingent; GPU-Nutzung wird abgerechnet.' },
           { q: 'Welche GPU ist am besten für Qwen2.5-72B auf chinesischen Cloud-Plattformen?', a: 'Die A100 80 GB ist die übliche Ein-Karten-Wahl für Qwen2.5-72B-Inferenz mit 4-Bit-Quantisierung (die Q4_K_M-Gewichte umfassen etwa 43,5 GB, plus KV-Cache); BF16-Gewichte brauchen rund 145 GB, also zwei oder mehr 80-GB-Karten. Eine 40-GB-Karte kann die Q4_K_M-Gewichte nicht aufnehmen. Die H100 80 GB ist 25–35 % schneller als die A100 80 GB, kostet aber 2–2,5× mehr pro Stunde — nur bei dauerhaft hohem Durchsatz in der Produktion lohnt sich der Aufpreis.' },
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'Ja. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) listet internationale Kreditkarten (Visa, Mastercard, American Express; laut Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich) und bietet eine englischsprachige Konsole — nach Lesart von PromptQuorum das einfachste Onboarding der drei Anbieter für Nutzer außerhalb Chinas, da die Aufladeseite von AutoDL WeChat, Alipay und Banküberweisung nennt und die Inlandsportale von Alibaba Cloud und Tencent Cloud eine chinesische Bankkarte oder Alipay erwarten. Das International-Portal und das China-Inlandsportal haben getrennte Konten und können unterschiedliche Preise haben. → [Alibaba-Cloud-Angebot ansehen](https://www.alibabacloud.com)',
+              'Ja. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) listet internationale Kreditkarten (Visa, Mastercard, American Express; laut Zahlungsleitfaden von Alibaba, gelesen am 23. Dezember 2026; Verfügbarkeit je nach Region unterschiedlich) und bietet eine englischsprachige Konsole — nach Lesart von PromptQuorum das einfachste Onboarding der drei Anbieter für Nutzer außerhalb Chinas, da die Aufladeseite von AutoDL WeChat, Alipay und Banküberweisung nennt und die Inlandsportale von Alibaba Cloud und Tencent Cloud eine chinesische Bankkarte oder Alipay erwarten. → [Alibaba-Cloud-Angebot ansehen](https://www.alibabacloud.com)',
           },
         },
         {
@@ -2140,7 +2140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDL positioniert sich für Forschung und Entwicklung. Die Abrechnungsdokumentation (gelesen am 23. Dezember 2026) beschreibt kein SLA, und die GPU wird nach dem Herunterfahren nicht reserviert, sofern Sie keinen vorausbezahlten Plan buchen. Für Produktions-Inferenz mit Verfügbarkeitszusagen vergleichen Sie die Servicebedingungen von Alibaba Cloud PAI oder Tencent Cloud TI. AutoDL eignet sich für Fine-Tuning, Entwicklung und kostensensible Batch-Verarbeitung, bei der eine Unterbrechung akzeptabel ist.',
+              'Die Abrechnungsdokumentation von AutoDL (gelesen am 23. Dezember 2026) beschreibt kein SLA, und die GPU wird nach dem Herunterfahren nicht reserviert, sofern Sie keinen vorausbezahlten Plan buchen. Für Produktions-Inferenz mit Verfügbarkeitszusagen vergleichen Sie die Servicebedingungen von Alibaba Cloud PAI oder Tencent Cloud TI. AutoDL eignet sich für Fine-Tuning, Entwicklung und kostensensible Batch-Verarbeitung, bei der eine Unterbrechung akzeptabel ist.',
           },
         },
         {
@@ -2257,11 +2257,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Tarifs AutoDL 2026 : A100 80 Go vs Alibaba Cloud & Tencent GPU',
     seoTitle: 'Tarifs AutoDL 2026 : A100 80Go vs Alibaba & Tencent',
     metaDescription:
-      'Prix GPU Alibaba Cloud face à Tencent Cloud TI et AutoDL : A100, RTX 4090 et H100 en ¥ et en dollars, lus le 23 décembre 2026, avec les hausses de prix.',
+      'Prix GPU Alibaba Cloud face à Tencent Cloud TI et AutoDL : A100, RTX 4090 et H100 en ¥ et en dollars (AutoDL via un suivi tiers), avec les hausses de prix.',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-fr.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Voir l\'offre Alibaba Cloud →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'dès ¥3,72/h', label: 'Essayer Tencent Cloud →' },
     ],
@@ -2269,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience:
       'Développeurs en Chine ou avec des charges de travail orientées Chine, choisissant entre les fournisseurs cloud GPU chinois.',
     leadAnswerBlock:
-      '**L\'A100 80 Go d\'AutoDL coûte ¥5,98/h (~0,89 $) selon un suivi tiers (dernière vérification le 21 avril 2026) ; Tencent Cloud TI liste ¥31,50/h pour une A100 (lu le 23 décembre 2026). Alibaba Cloud n\'indique pas de prix par GPU sur les pages lues ; les services diffèrent.**',
+      '**L\'A100 80 Go d\'AutoDL coûte ¥5,98/h (~0,89 $) selon un suivi tiers (dernière vérification le 21 avril 2026) ; Tencent Cloud TI liste ¥31,50/h pour une A100 (lu le 23 décembre 2026). Alibaba Cloud : aucun prix par GPU sur les pages lues.**',
     quickAnswerTop: {
       fr: {
         question: 'Quel fournisseur cloud GPU chinois est le meilleur pour l\'IA en 2026 ?',
@@ -2281,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prix catalogue Tencent Cloud TI, une A100 : ¥31,50/h (~4,69 $) ; une RTX 4090 : ¥16,51/h (~2,46 $) (page de prix mise à jour le 26 novembre 2026)',
           'Alibaba Cloud : pas de prix catalogue par GPU sur les pages PAI et ECS lues ; son avis augmente les prix du calcul IA à partir du 18 avril 2026',
           'L\'emplacement des données suit la région choisie ; les produits destinés à des utilisateurs en Chine doivent vérifier les règles de transfert de la PIPL (voir la section Conformité)',
-          'Recharge AutoDL : WeChat, Alipay ou virement bancaire ; Alibaba Cloud International liste les cartes internationales (guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région). Un étranger peut lier une carte à Alipay avec un passeport et un numéro de téléphone étranger.',
+          'Recharge AutoDL : WeChat, Alipay ou virement bancaire ; Alibaba Cloud International liste les cartes internationales (guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région). Alipay peut accepter un passeport et un numéro de téléphone étranger pour lier une carte ; les règles de l\'app décident (voir la FAQ).',
         ],
         updatedDate: '2026-12',
       },
@@ -2297,7 +2297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI Platform s\'intègre à WeChat et à l\'écosystème Tencent ; adapté aux équipes qui créent des mini-programmes WeChat avec des fonctions d\'IA.',
           'Prix catalogue Tencent Cloud TI (page mise à jour le 26 novembre 2026) : une A100 ¥31,50/h, une RTX 4090 ¥16,51/h, une T4 ¥9,55/h. Les pages Alibaba Cloud lues n\'indiquent pas de prix par GPU.',
           'Hausses de prix : l\'avis d\'Alibaba Cloud augmente les prix du calcul IA à partir du 18 avril 2026 ; l\'avis de Tencent Cloud applique 5 % aux familles de calcul IA listées à partir du 9 mai 2026.',
-          'Pour les développeurs occidentaux qui accèdent au cloud chinois : Alibaba Cloud International liste les cartes bancaires internationales et propose une console en anglais (guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région, cartes prépayées exclues). La page de recharge d\'AutoDL indique WeChat, Alipay et virement bancaire, et les portails nationaux chinois d\'Alibaba Cloud et de Tencent Cloud attendent une carte bancaire chinoise ou Alipay — mais Alipay lui-même n\'exige pas de compte bancaire chinois (un passeport, un numéro de téléphone étranger et une carte internationale liée suffisent).',
+          'Pour les développeurs occidentaux qui accèdent au cloud chinois : Alibaba Cloud International liste les cartes bancaires internationales et propose une console en anglais (guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région, cartes prépayées exclues). La page de recharge d\'AutoDL indique WeChat, Alipay et virement bancaire, et les portails nationaux chinois d\'Alibaba Cloud et de Tencent Cloud attendent une carte bancaire chinoise ou Alipay — Alipay peut accepter à la place un passeport, un numéro de téléphone étranger et une carte internationale liée ; les règles d\'Alipay dans l\'app déterminent si votre carte est acceptée (voir la FAQ).',
           'L\'emplacement des données suit la région choisie. Garder les données en Chine ne rend pas à lui seul un produit conforme à la PIPL ou au RGPD et n\'aide pas les charges de travail soumises au droit de l\'UE ; voir la section Résidence des données.',
           'Crédit gratuit : la documentation d\'AutoDL décrit une adhésion de 30 jours pour les nouveaux utilisateurs et un suivi tiers indique ¥10 de crédit ; les offres d\'Alibaba Cloud et de Tencent Cloud changent, lisez la page d\'inscription.',
         ],
@@ -2316,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Liens produits, aucune relation d\'affiliation actuelle — PromptQuorum ne perçoit aucune commission sur ces clics (voir la mention ci-dessus). Tarifs lus le 23 décembre 2026 ; les chiffres AutoDL viennent d\'un suivi tiers (dernière vérification le 21 avril 2026).',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Voir l\'offre Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'dès ¥3,72/h', label: 'Essayer Tencent Cloud →' },
         ],
@@ -2337,14 +2337,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com) rapporte les tarifs par heure GPU les plus bas de ce comparatif** — facturation à la seconde, sans contrat (documentation de facturation d\'AutoDL, lue le 23 décembre 2026). Adapté aux développeurs attentifs aux coûts et au fine-tuning ponctuel. La documentation lue ne décrit aucun SLA de centre de données, ce qui est le compromis à peser.',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com) propose des outils d\'inférence orientés Qwen** — la documentation d\'Alibaba (lue le 23 décembre 2026) décrit le [moteur BladeLLM](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/) comme développé par l\'équipe Alibaba Cloud PAI et optimisé pour la série Qwen ; PAI-EAS a exécuté Qwen2.5-72B 20–30 % plus vite qu\'Ollama standard sur le même matériel dans le tableau ci-dessous. Adapté à l\'inférence Qwen en production et aux équipes de l\'écosystème Alibaba.',
           '**[Tencent Cloud TI](https://cloud.tencent.com/product/gpu) s\'intègre à WeChat et WeCom** — adapté aux équipes qui créent des mini-programmes WeChat ou des fonctions d\'IA WeCom. Son [catalogue à l\'usage](https://cloud.tencent.com/document/product/851/41239) (page mise à jour le 26 novembre 2026) commence à ¥3,72/h pour un quart de T4 et atteint ¥31,50/h pour une A100.',
-          '**AutoDL ([autodl.com](https://www.autodl.com)) :** cloud GPU communautaire pour chercheurs individuels et startups. La [page de recharge](https://www.autodl.com/docs/price/) (lue le 23 décembre 2026) indique WeChat, Alipay et virement d\'entreprise, PayPal étant annoncé comme « bientôt disponible ». RTX 3090/4090, A100 et H100 selon le suivi. Console uniquement en chinois.',
+          '**AutoDL ([autodl.com](https://www.autodl.com)) :** cloud GPU communautaire pour chercheurs individuels et startups. La [page de recharge](https://www.autodl.com/docs/price/) (lue le 23 décembre 2026) indique WeChat, Alipay et virement d\'entreprise, PayPal étant annoncé comme « bientôt disponible ». RTX 3090/4090, A100 et H100 selon le suivi. Les pages AutoDL lues étaient uniquement en chinois.',
           '**Alibaba Cloud PAI :** Plateforme ML entreprise avec inférence optimisée Qwen. Appartient au groupe Alibaba — la même entreprise derrière les modèles Qwen. Cartes internationales acceptées via le portail Alibaba Cloud International.',
           '**Tencent Cloud TI Platform :** Plateforme ML intégrée à WeChat et WeCom.',
           '**Baidu AI Cloud ([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)) :** intégré à ERNIE Bot et à l\'écosystème de recherche Baidu. Pertinent pour l\'IA documentaire et les flux enrichis par la recherche ; cette page n\'a pas comparé les prix de location GPU de Baidu — confirmez les tarifs sur la page de prix de Baidu.',
           '**Régions hors de Chine continentale :** la [page des régions](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones) d\'Alibaba Cloud (mise à jour le 11 décembre 2026) liste Séoul (ap-northeast-2), Tokyo (ap-northeast-1), Francfort (eu-central-1) et Singapour (ap-southeast-1). La disponibilité des instances GPU varie selon la région : vérifiez dans la console la famille voulue.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Voir l\'offre Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'dès ¥3,72/h', label: 'Essayer Tencent Cloud →' },
         ],
@@ -2357,8 +2357,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL à l\'heure (¥)', 'USD approx.', 'Usage typique'],
         rows: [
           { '0': 'RTX 3090', '1': '24 Go', '2': '¥1,68/h', '3': '~0,25 $', '4': 'Inférence 7B–13B, petits fine-tunings' },
-          { '0': 'RTX 4090', '1': '24 Go', '2': '¥3,49/h', '3': '~0,52 $', '4': 'Carte unique la plus rapide pour 7B–32B, meilleur rapport qualité-prix' },
-          { '0': 'A100', '1': '40 Go', '2': '¥3,45/h (liste antérieure, non datée, absente du suivi)', '3': '~0,51 $', '4': 'Inférence 70B quantifiée, fine-tuning de taille moyenne' },
+          { '0': 'RTX 4090', '1': '24 Go', '2': '¥3,49/h', '3': '~0,52 $', '4': 'Carte unique pour inférence et fine-tuning 7B–32B' },
+          { '0': 'A100', '1': '40 Go', '2': '¥3,45/h (liste antérieure, non datée, absente du suivi)', '3': '~0,51 $', '4': 'Modèles quantifiés jusqu\'à ~32B, fine-tuning moyen' },
           { '0': 'A100', '1': '80 Go', '2': '¥5,98/h', '3': '~0,89 $', '4': '70B en 4 bits, Qwen2.5-72B sur une seule carte' },
           { '0': 'H100', '1': '80 Go', '2': '¥12,98/h', '3': '~1,93 $', '4': 'Inférence de production à haut débit' },
         ],
@@ -2366,11 +2366,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ces chiffres AutoDL proviennent d\'un suivi tiers (yangmao.ai, qui date ses données du 21 avril 2026), pas de la liste de prix d\'AutoDL protégée par connexion (le tarif de l\'A100 40 Go vient d\'une liste AutoDL antérieure non datée et ne figure pas dans le suivi) ; confirmez le tarif en direct sur la [page de facturation d\'AutoDL](https://www.autodl.com/docs/price/), qui renvoie au prix affiché sur le site. Hausses ailleurs : l\'[avis de prix](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef) d\'Alibaba Cloud augmente les prix du calcul IA à partir du 18 avril 2026 et [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/) (18 mars 2026) a rapporté des hausses allant jusqu\'à 34 % ; l\'[avis](https://www.tencentcloud.com/announce/detail/101085) de Tencent Cloud applique 5 % aux familles de calcul IA listées à partir du 9 mai 2026, les commandes existantes restant inchangées jusqu\'au renouvellement. → [Voir les prix GPU actuels d\'AutoDL](https://www.autodl.com)',
         items: [
           '**Modèle de facturation :** la facturation à l\'usage se fait à la seconde tant que l\'instance est allumée, que le GPU soit sollicité ou non, et le GPU n\'est pas réservé après l\'arrêt. Les forfaits prépayés au jour, à la semaine ou au mois réservent le GPU (documentation de facturation d\'AutoDL, lue le 23 décembre 2026). Recharge : WeChat, Alipay ou virement d\'entreprise. Pour les nouveaux utilisateurs, la documentation des coupons d\'AutoDL décrit une adhésion de 30 jours et le suivi indique ¥10 de crédit.',
-          '**AutoDL face aux plateformes de calcul similaires :** pour les charges de travail chinoises, Featurize et Hengyuan Cloud (恒源云) offrent une facturation à la minute comparable et des images communautaires ; 智星云 (Zhixingyun) est une autre location GPU communautaire ; comparez ses tarifs actuels sur son propre site. Pour un accès international avec paiement par carte, Vast.ai (place de marché) et Runpod (modèles préconstruits) sont les équivalents les plus proches.',
+          '**AutoDL face aux plateformes de calcul similaires :** Featurize, Hengyuan Cloud (恒源云) et 智星云 (Zhixingyun) sont d\'autres plateformes de location GPU communautaire ; comparez leurs conditions de facturation et tarifs actuels sur leurs sites. Pour un accès international avec paiement par carte, Vast.ai (place de marché) et Runpod (modèles préconstruits) sont les équivalents les plus proches.',
           '**Quand AutoDL convient :** développement, fine-tuning ponctuel et inférence par lots sensible au coût, lorsque l\'allumage et l\'extinction par tâche correspondent à la facturation. Pour des engagements de disponibilité, comparez les conditions de service d\'Alibaba Cloud PAI et de Tencent Cloud TI, qui sont des plateformes gérées.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
         ],
       },
       pricing: {
@@ -2397,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'Sources, lues le 23 décembre 2026 : tarifs AutoDL du suivi yangmao.ai (dernière vérification le 21 avril 2026 ; les tarifs A10 et A100 40 Go viennent d\'une liste AutoDL antérieure non datée et ne figurent pas dans le suivi) ; Tencent Cloud TI dans son [catalogue à l\'usage](https://cloud.tencent.com/document/product/851/41239) (page mise à jour le 26 novembre 2026) ; Alibaba Cloud dans les pages de facturation PAI et la page des [familles d\'instances GPU ECS](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) (mise à jour le 7 décembre 2026), qui décrivent des familles et des formules de facturation sans prix par GPU. Un message d\'utilisateur de la communauté des développeurs d\'Alibaba (10 juillet 2026, source non officielle) indique gn7i A10 à ¥8–12/h et gn8v H100 à ¥80–120/h. Le prix de la RTX 3090 chez Tencent concerne un nœud de 8 cartes. → [Comparer les prix sur AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Voir l\'offre Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: 'dès ¥3,72/h', label: 'Essayer Tencent Cloud TI Platform →' },
         ],
@@ -2421,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si Qwen est votre charge principale, l\'avantage de 20–30 % d\'Alibaba Cloud PAI peut justifier un tarif horaire plus élevé ; comparez-le aux tarifs de votre propre console. → [Voir l\'offre Alibaba Cloud](https://www.alibabacloud.com). Si le coût horaire prime et que l\'écart de vitesse importe peu, AutoDL avec vLLM (19–24 tok/s dans le tableau) est l\'option au tarif le plus bas d\'après les chiffres ci-dessus. → [Voir les prix AutoDL](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Voir l\'offre Alibaba Cloud →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-fr.webp',
         imageCaption: 'Vitesse d\'inférence Qwen par fournisseur -- Qwen2.5-72B sur A100 80 Go',
@@ -2456,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'La facturation à l\'usage d\'AutoDL court tant que l\'instance est allumée ; arrêtez l\'instance pour arrêter les frais (le GPU n\'est pas réservé après l\'arrêt). Les forfaits prépayés réservent le GPU et sont décrits comme relativement moins chers dans la documentation de facturation d\'AutoDL lue le 23 décembre 2026. Envie de commencer par quelques heures plutôt qu\'un jour ou une semaine ? → [Voir la disponibilité GPU actuelle sur AutoDL](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Vérifier la disponibilité →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Vérifier la disponibilité →' },
         ],
       },
       setup: {
@@ -2496,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h)', label: 'Voir les prix AutoDL →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: 'dès ¥1,68/h (~0,25 $/h ; suivi tiers, 21 avr. 2026)', label: 'Voir les prix AutoDL →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Voir l\'offre Alibaba Cloud →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: 'dès ¥3,72/h', label: 'Essayer Tencent Cloud →' },
         ],
@@ -2507,9 +2507,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Quel fournisseur cloud GPU chinois est le moins cher ?', a: 'D\'après les tarifs lus, AutoDL : une A100 80 Go coûte ¥5,98/h selon un suivi tiers (dernière vérification le 21 avril 2026), contre ¥31,50/h pour une A100 au catalogue de Tencent Cloud TI (page mise à jour le 26 novembre 2026) ; Alibaba Cloud n\'indique pas de prix par GPU sur les pages lues. Les services diffèrent — location GPU communautaire contre plateformes gérées — donc les tarifs ne sont pas comparables tels quels. AutoDL facture à la seconde, sans contrat. → [Voir les prix GPU actuels d\'AutoDL](https://www.autodl.com)' },
           { q: 'Quel fournisseur cloud GPU chinois est le meilleur pour Qwen ?', a: 'Alibaba Cloud PAI. Dans le tableau ci-dessus, PAI-EAS a exécuté les modèles Qwen 20–30 % plus vite qu\'Ollama standard sur le même matériel. La documentation BladeLLM d\'Alibaba (lue le 23 décembre 2026) décrit un moteur d\'inférence développé par l\'équipe Alibaba Cloud PAI et optimisé pour la série Qwen. → [Voir l\'offre Alibaba Cloud](https://www.alibabacloud.com)' },
-          { q: 'Puis-je utiliser Alibaba Cloud GPU depuis l\'extérieur de la Chine ?', a: 'Oui. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) liste les cartes bancaires internationales (Visa, Mastercard, American Express ; selon le guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région) et propose une console en anglais — selon la lecture de PromptQuorum, l\'intégration la plus simple des trois fournisseurs pour les utilisateurs hors de Chine, car la page de recharge d\'AutoDL indique WeChat, Alipay et virement bancaire et les portails nationaux d\'Alibaba Cloud et de Tencent Cloud attendent une carte bancaire chinoise ou Alipay. Le portail International et le portail chinois utilisent des comptes séparés et peuvent avoir des prix différents. → [Voir l\'offre Alibaba Cloud](https://www.alibabacloud.com)' },
+          { q: 'Puis-je utiliser Alibaba Cloud GPU depuis l\'extérieur de la Chine ?', a: 'Oui. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) liste les cartes bancaires internationales (Visa, Mastercard, American Express ; selon le guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région) et propose une console en anglais — selon la lecture de PromptQuorum, l\'intégration la plus simple des trois fournisseurs pour les utilisateurs hors de Chine, car la page de recharge d\'AutoDL indique WeChat, Alipay et virement bancaire et les portails nationaux d\'Alibaba Cloud et de Tencent Cloud attendent une carte bancaire chinoise ou Alipay. → [Voir l\'offre Alibaba Cloud](https://www.alibabacloud.com)' },
           { q: 'Comment payer via Alipay sans compte bancaire chinois, pour utiliser AutoDL ou Tencent Cloud ?', a: 'Aucun compte bancaire chinois n\'est nécessaire. Inscrivez-vous dans l\'app Alipay avec un passeport et un numéro de téléphone étranger, puis liez directement une carte Visa ou Mastercard internationale éligible ; les règles actuelles d\'Alipay dans l\'app déterminent si votre carte est acceptée. Si la liaison directe échoue avec votre carte, l\'option TourCard d\'Alipay permet de prépayer depuis une carte internationale vers un solde Alipay valable 90 jours. Une fois configuré ainsi, Alipay fonctionne comme une carte bancaire chinoise au paiement domestique d\'AutoDL et de Tencent Cloud. Cela ne résout que le paiement — pas de console en anglais ; pour cela, utilisez plutôt [Alibaba Cloud International](https://www.alibabacloud.com).' },
-          { q: 'AutoDL est-il fiable pour la production ?', a: 'AutoDL se positionne pour la recherche et le développement. Sa documentation de facturation (lue le 23 décembre 2026) ne décrit aucun SLA, et le GPU n\'est pas réservé après l\'arrêt sauf avec un forfait prépayé. Pour une inférence en production avec engagements de disponibilité, comparez les conditions de service d\'Alibaba Cloud PAI ou de Tencent Cloud TI. AutoDL convient au fine-tuning, au développement et au traitement par lots sensible au coût où une interruption est acceptable.' },
+          { q: 'AutoDL est-il fiable pour la production ?', a: 'La documentation de facturation d\'AutoDL (lue le 23 décembre 2026) ne décrit aucun SLA, et le GPU n\'est pas réservé après l\'arrêt sauf avec un forfait prépayé. Pour une inférence en production avec engagements de disponibilité, comparez les conditions de service d\'Alibaba Cloud PAI ou de Tencent Cloud TI. AutoDL convient au fine-tuning, au développement et au traitement par lots sensible au coût où une interruption est acceptable.' },
           { q: 'Comment l\'inférence Qwen d\'Alibaba Cloud se compare-t-elle à Ollama exécuté soi-même ?', a: 'Alibaba Cloud PAI-EAS exécute Qwen 20–30 % plus vite qu\'Ollama standard sur un matériel équivalent, selon des benchmarks rapportés par la communauté sur la même configuration A100 80 Go / Qwen2.5-72B — pas un benchmark indépendant de PromptQuorum. La documentation BladeLLM d\'Alibaba (lue le 23 décembre 2026) décrit un moteur développé par l\'équipe Alibaba Cloud PAI et optimisé pour la série Qwen, qui « peut atteindre de meilleures performances et une consommation de mémoire GPU plus faible » ; elle ne donne aucun chiffre.' },
           { q: 'Y a-t-il un accès gratuit pour tester les GPU cloud chinois ?', a: 'La documentation des coupons d\'AutoDL (lue le 23 décembre 2026) décrit une adhésion de 30 jours pour les nouveaux utilisateurs, et un suivi tiers indique ¥10 de crédit. Alibaba Cloud et Tencent Cloud proposent de temps à autre des crédits aux nouveaux comptes (lisez l\'offre actuelle sur la page d\'inscription — les montants changent et ne sont pas garantis). Les pages lues ne décrivent aucun niveau GPU gratuit permanent ; l\'usage GPU est facturé.' },
           { q: 'Quel GPU choisir pour Qwen2.5-72B sur les plateformes cloud chinoises ?', a: 'L\'A100 80 Go est le choix habituel d\'une seule carte pour l\'inférence Qwen2.5-72B en quantification 4 bits (les poids Q4_K_M font environ 43,5 Go, plus le cache KV) ; les poids BF16 demandent environ 145 Go, soit deux cartes de 80 Go ou plus. Une carte de 40 Go ne peut pas contenir les poids Q4_K_M. La H100 80 Go est 25–35 % plus rapide que l\'A100 80 Go mais coûte 2 à 2,5 fois plus par heure — le surcoût ne vaut la peine que pour des charges de production à très haut débit soutenu.' },
@@ -2565,7 +2565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'Oui. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) liste les cartes bancaires internationales (Visa, Mastercard, American Express ; selon le guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région) et propose une console en anglais — selon la lecture de PromptQuorum, l\'intégration la plus simple des trois fournisseurs pour les utilisateurs hors de Chine, car la page de recharge d\'AutoDL indique WeChat, Alipay et virement bancaire et les portails nationaux d\'Alibaba Cloud et de Tencent Cloud attendent une carte bancaire chinoise ou Alipay. Le portail International et le portail chinois utilisent des comptes séparés et peuvent avoir des prix différents. → [Voir l\'offre Alibaba Cloud](https://www.alibabacloud.com)',
+              'Oui. Alibaba Cloud International ([alibabacloud.com](https://www.alibabacloud.com)) liste les cartes bancaires internationales (Visa, Mastercard, American Express ; selon le guide de paiement d\'Alibaba, lu le 23 décembre 2026 ; disponibilité variable selon la région) et propose une console en anglais — selon la lecture de PromptQuorum, l\'intégration la plus simple des trois fournisseurs pour les utilisateurs hors de Chine, car la page de recharge d\'AutoDL indique WeChat, Alipay et virement bancaire et les portails nationaux d\'Alibaba Cloud et de Tencent Cloud attendent une carte bancaire chinoise ou Alipay. → [Voir l\'offre Alibaba Cloud](https://www.alibabacloud.com)',
           },
         },
         {
@@ -2584,7 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDL se positionne pour la recherche et le développement. Sa documentation de facturation (lue le 23 décembre 2026) ne décrit aucun SLA, et le GPU n\'est pas réservé après l\'arrêt sauf avec un forfait prépayé. Pour une inférence en production avec engagements de disponibilité, comparez les conditions de service d\'Alibaba Cloud PAI ou de Tencent Cloud TI. AutoDL convient au fine-tuning, au développement et au traitement par lots sensible au coût où une interruption est acceptable.',
+              'La documentation de facturation d\'AutoDL (lue le 23 décembre 2026) ne décrit aucun SLA, et le GPU n\'est pas réservé après l\'arrêt sauf avec un forfait prépayé. Pour une inférence en production avec engagements de disponibilité, comparez les conditions de service d\'Alibaba Cloud PAI ou de Tencent Cloud TI. AutoDL convient au fine-tuning, au développement et au traitement par lots sensible au coût où une interruption est acceptable.',
           },
         },
         {
@@ -2700,11 +2700,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AutoDL料金2026：A100 80GB vs Alibaba Cloud・テンセントクラウドGPU',
     seoTitle: 'AutoDL料金2026：A100 80GB vs 阿里云・腾讯',
     metaDescription:
-      'Alibaba CloudのGPU料金をテンセントクラウドTI・AutoDLと比較。A100・RTX 4090・H100の料金を¥と米ドルで掲載（2026年12月23日に読み取った）。値上げ通知も解説。',
+      'Alibaba CloudのGPU料金をテンセントクラウドTI・AutoDLと比較。A100・RTX 4090・H100の料金を¥と米ドルで掲載（AutoDLは第三者トラッカー経由）。値上げ通知も解説。',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-ja.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloudの特典を見る →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/時間から', label: 'テンセントクラウドを試す →' },
     ],
@@ -2723,7 +2723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'テンセントクラウドTI定価、A100 1枚：¥31.50/時間（約4.69ドル）、RTX 4090 1枚：¥16.51/時間（約2.46ドル）（料金ページの更新日2026年11月26日）',
           'Alibaba Cloud：読み取ったPAI・ECSページにGPUごとの定価なし。通知により2026年4月18日からAIコンピュート料金が上がる',
           'データの所在地は選んだリージョンで決まります。中国のユーザー向け製品はPIPLの越境移転ルールを確認してください（コンプライアンスの節を参照）',
-          'AutoDLのチャージ：WeChat、Alipay、銀行振込。Alibaba Cloud Internationalは国際カードを掲載（Alibabaの支払いガイド、2026年12月23日に読み取った。提供状況はリージョンにより異なる）。外国人もパスポートと外国の電話番号でカードをAlipayに紐付けられます。',
+          'AutoDLのチャージ：WeChat、Alipay、銀行振込。Alibaba Cloud Internationalは国際カードを掲載（Alibabaの支払いガイド、2026年12月23日に読み取った。提供状況はリージョンにより異なる）。Alipayはカードの紐付けにパスポートと外国の電話番号を受け付ける場合があり、可否はアプリ内のルールで決まります（FAQ参照）。',
         ],
         updatedDate: '2026-12',
       },
@@ -2739,7 +2739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'テンセントクラウドTI PlatformはWeChatとテンセントのエコシステムと連携します。AI機能付きのWeChatミニプログラムを作るチーム向けです。',
           'テンセントクラウドTIの定価（ページの更新日2026年11月26日）：A100 1枚が¥31.50/時間、RTX 4090 1枚が¥16.51/時間、T4 1枚が¥9.55/時間。読み取ったAlibaba CloudのページにGPUごとの価格はありません。',
           '値上げ：Alibaba Cloudの通知により2026年4月18日からAIコンピュート料金が上がります。テンセントクラウドの通知は、記載されたAIコンピュートファミリーに2026年5月9日から5%を適用します。',
-          '海外の開発者が中国クラウドを使う場合：Alibaba Cloud Internationalは国際クレジットカードと英語コンソールを掲載しています（Alibabaの支払いガイド、2026年12月23日に読み取った。提供状況はリージョンにより異なり、プリペイドカードは対象外）。AutoDLのチャージページにはWeChat、Alipay、銀行振込が載り、Alibaba Cloudとテンセントクラウドの中国国内ポータルは中国の銀行カードまたはAlipayを想定していますが、Alipay自体に中国の銀行口座は不要です（パスポート、外国の電話番号、紐付けた国際カードで足ります）。',
+          '海外の開発者が中国クラウドを使う場合：Alibaba Cloud Internationalは国際クレジットカードと英語コンソールを掲載しています（Alibabaの支払いガイド、2026年12月23日に読み取った。提供状況はリージョンにより異なり、プリペイドカードは対象外）。AutoDLのチャージページにはWeChat、Alipay、銀行振込が載り、Alibaba Cloudとテンセントクラウドの中国国内ポータルは中国の銀行カードまたはAlipayを想定していますが、Alipayはパスポート、外国の電話番号、紐付けた国際カードで代用できる場合があります。カードが対象になるかはAlipayアプリ内のルールで決まります（FAQ参照）。',
           'データの所在地は選んだリージョンで決まります。データを中国本土に置くだけではPIPLにもGDPRにも準拠したことにならず、EU規制対象のワークロードの助けにもなりません。データ所在地の節を参照してください。',
           '無料クレジット：AutoDLのドキュメントは新規ユーザー向けの30日間メンバーシップを説明し、第三者トラッカーは¥10のクレジットを掲載しています。Alibaba Cloudとテンセントクラウドの特典は変わるため、登録ページを確認してください。',
         ],
@@ -2757,7 +2757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '製品リンクです。現在アフィリエイト関係はなく、PromptQuorumはこれらのクリックで報酬を得ません（上記の開示を参照）。料金は2026年12月23日に読み取った。AutoDLの数値は第三者トラッカー（最終確認日2026年4月21日）によります。',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloudの特典を見る →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/時間から', label: 'テンセントクラウドを試す →' },
         ],
@@ -2778,14 +2778,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com)はこの比較でGPU時間あたりの報告料金が最も低く**、秒単位課金で契約不要です（AutoDL課金ドキュメント、2026年12月23日に読み取った）。コスト重視の開発者やバースト型ファインチューニング向けです。読み取ったドキュメントにはデータセンターSLAの記載がなく、これが比較時のトレードオフです。',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com)はQwen向けの推論ツールを提供します** — Alibabaのドキュメント（2026年12月23日に読み取った）は[BladeLLMエンジン](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/)をAlibaba Cloud PAIチームが開発しQwenシリーズ向けに最適化したものと説明しており、下の表ではPAI-EASが同じハードウェアで標準OllamaよりQwen2.5-72Bを20〜30%高速に実行しました。Qwen本番推論やAlibabaエコシステムのチーム向けです。',
           '**[テンセントクラウドTI](https://cloud.tencent.com/product/gpu)はWeChatとWeComと連携します** — WeChatミニプログラムやWeComのAI機能を作るチーム向けです。[従量課金の定価表](https://cloud.tencent.com/document/product/851/41239)（ページの更新日2026年11月26日）は、T4の4分の1で¥3.72/時間から、A100 1枚で¥31.50/時間までです。',
-          '**AutoDL（[autodl.com](https://www.autodl.com)）：** 個人研究者やスタートアップ向けのコミュニティ型GPUクラウドです。[チャージのページ](https://www.autodl.com/docs/price/)（2026年12月23日に読み取った）にはWeChat、Alipay、法人向け銀行振込が載り、PayPalは「近日対応」とされています。トラッカーによればRTX 3090/4090、A100、H100を提供します。コンソールは中国語のみです。',
+          '**AutoDL（[autodl.com](https://www.autodl.com)）：** 個人研究者やスタートアップ向けのコミュニティ型GPUクラウドです。[チャージのページ](https://www.autodl.com/docs/price/)（2026年12月23日に読み取った）にはWeChat、Alipay、法人向け銀行振込が載り、PayPalは「近日対応」とされています。トラッカーによればRTX 3090/4090、A100、H100を提供します。読み取ったAutoDLのページは中国語のみでした。',
           '**Alibaba Cloud PAI：** Qwen最適化推論を備えたエンタープライズMLプラットフォーム。Alibabaグループが所有——Qwenモデルを開発する企業と同じです。Alibaba Cloud Internationalポータル経由で国際クレジットカードに対応。',
           '**テンセントクラウドTI Platform：** WeChatとWeComと統合されたMLプラットフォーム。',
           '**Baidu AI Cloud（[qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)）：** ERNIE BotとBaidu検索エコシステムに統合されています。ドキュメントAIや検索連携ワークフロー向けですが、このページではBaiduのGPUレンタル料金を比較していません。料金はBaiduの価格ページで確認してください。',
           '**中国本土以外のリージョン：** Alibaba Cloudの[リージョンのページ](https://www.alibabacloud.com/help/ja/ecs/product-overview/regions-and-zones)（2026年12月23日に読み取った）には、東京（ap-northeast-1）、ソウル（ap-northeast-2）、フランクフルト（eu-central-1）、シンガポール（ap-southeast-1）が載っています。日本のチームは東京リージョンを選べますが、GPUインスタンスの提供状況はリージョンごとに異なるため、必要なファミリーがあるかコンソールで確認してください。',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloudの特典を見る →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/時間から', label: 'テンセントクラウドを試す →' },
         ],
@@ -2798,8 +2798,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL時間単価（¥）', 'USD概算', '主な用途'],
         rows: [
           { '0': 'RTX 3090', '1': '24GB', '2': '¥1.68/時間', '3': '約0.25ドル', '4': '7B〜13B推論、小規模ファインチューニング' },
-          { '0': 'RTX 4090', '1': '24GB', '2': '¥3.49/時間', '3': '約0.52ドル', '4': '7B〜32Bで最速の単一カード、最良のコスパ' },
-          { '0': 'A100', '1': '40GB', '2': '¥3.45/時間（以前の掲載、日付なし、トラッカーに非掲載）', '3': '約0.51ドル', '4': '量子化70B推論、中規模ファインチューニング' },
+          { '0': 'RTX 4090', '1': '24GB', '2': '¥3.49/時間', '3': '約0.52ドル', '4': '7B〜32Bの推論・ファインチューニング向け単一カード' },
+          { '0': 'A100', '1': '40GB', '2': '¥3.45/時間（以前の掲載、日付なし、トラッカーに非掲載）', '3': '約0.51ドル', '4': '〜32B級の量子化モデル推論、中規模ファインチューニング' },
           { '0': 'A100', '1': '80GB', '2': '¥5.98/時間', '3': '約0.89ドル', '4': '70B級の4ビット、Qwen2.5-72Bを単一カードで' },
           { '0': 'H100', '1': '80GB', '2': '¥12.98/時間', '3': '約1.93ドル', '4': '高スループットの本番推論' },
         ],
@@ -2807,11 +2807,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'このAutoDLの数値は第三者トラッカー（yangmao.ai、データ日付は2026年4月21日）によるもので、ログインが必要なAutoDLの価格表から読み取ったものではありません（A100 40GBの料金は日付のない以前のAutoDL掲載によるもので、トラッカーには載っていません）。実際の料金はサイト上の価格を案内する[AutoDLの課金ページ](https://www.autodl.com/docs/price/)で確認してください。他社の値上げ：Alibaba Cloudの[価格通知](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef)は2026年4月18日からAIコンピュート料金を引き上げ、[The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/)（2026年3月18日）は最大34%の値上げを報じました。テンセントクラウドの[通知](https://www.tencentcloud.com/announce/detail/101085)は記載されたAIコンピュートファミリーに2026年5月9日から5%を適用し、既存の注文は更新まで変わりません。→ [AutoDLの現在のGPU料金を確認](https://www.autodl.com)',
         items: [
           '**課金モデル：** 従量課金は、GPUが使われているかどうかに関わらず、インスタンスの電源が入っている間は秒単位で課金され、シャットダウン後はGPUが確保されません。日・週・月単位の前払いプランはGPUを確保します（AutoDL課金ドキュメント、2026年12月23日に読み取った）。チャージ：WeChat、Alipay、法人向け銀行振込。新規ユーザーについては、AutoDLのクーポンドキュメントが30日間のメンバーシップを説明し、トラッカーは¥10のクレジットを掲載しています。',
-          '**AutoDLと類似コンピュートプラットフォームの比較：** 中国向けワークロードでは、Featurizeと恒源云（Hengyuan Cloud）が同等の分単位課金とコミュニティイメージを提供します。智星云（Zhixingyun）も別のコミュニティ型GPUレンタルで、現在の料金は同社サイトで比較してください。カード決済での国際アクセスには、Vast.ai（マーケットプレイス）とRunpod（事前構築済みテンプレート）が最も近い相当サービスです。',
+          '**AutoDLと類似コンピュートプラットフォームの比較：** Featurize、恒源云（Hengyuan Cloud）、智星云（Zhixingyun）も別のコミュニティ型GPUレンタルです。現在の課金条件と料金は各社サイトで比較してください。カード決済での国際アクセスには、Vast.ai（マーケットプレイス）とRunpod（事前構築済みテンプレート）が最も近い相当サービスです。',
           '**AutoDLが向く場面：** 開発、バースト型ファインチューニング、コスト重視のバッチ推論など、ジョブごとの電源オン・オフが課金に合うケースです。可用性の約束が必要な場合は、マネージドプラットフォームであるAlibaba Cloud PAIとテンセントクラウドTIのサービス条件を比較してください。',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
         ],
       },
       pricing: {
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           '出典（2026年12月23日に読み取った）：AutoDLの料金はトラッカーyangmao.ai（最終確認日2026年4月21日。A10とA100 40GBの料金は日付のない以前のAutoDL掲載によるもので、トラッカーには載っていません）、テンセントクラウドTIは[従量課金の定価表](https://cloud.tencent.com/document/product/851/41239)（ページの更新日2026年11月26日）、Alibaba CloudはPAI課金ページと[ECS GPUインスタンスファミリー](https://www.alibabacloud.com/help/ja/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1)のページ（更新日2026年12月8日）で、後者はファミリーと課金式を説明していますがGPUごとの価格はありません。Alibaba Developer Communityのユーザー投稿（2026年7月10日、公式情報ではありません）には、gn7i A10が¥8〜12/時間、gn8v H100が¥80〜120/時間とあります。テンセントのRTX 3090の価格は8枚ノードのものです。→ [AutoDLで料金を比較](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloudの特典を見る →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: '¥3.72/時間から', label: 'テンセントクラウドTI Platformを試す →' },
         ],
@@ -2855,7 +2855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Qwenが主なワークロードなら、Alibaba Cloud PAIの20〜30%の高速化は高めの時間料金を正当化する可能性があります。ご自身のコンソールの料金と比較してください。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)。時間あたりコストが最優先で速度差が重要でない場合、上記の数値ではvLLMを使うAutoDL（表では19〜24 tok/s）が料金の低い選択肢です。→ [AutoDLの料金を見る](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloudの特典を見る →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-ja.webp',
         imageCaption: 'プロバイダー別Qwen推論速度 -- A100 80GBでのQwen2.5-72B',
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'テンセントクラウドTI：SLA条件とデータ所在地の約束はテンセントのサービス契約に定められています。ワークロードに合わせて確認してください。WeChatデータとの連携には、別途WeChat Open Platform契約が必要です。',
           'データを国際リージョンに移すかどうかは設定上の選択です。デフォルトを前提にせず、各プロバイダーの条件と設定を確認してください。',
           '海外の開発者向け：Alibaba Cloud Internationalは、PromptQuorumの見方では、中国国外のユーザーにとって3社のうち最も簡単なオンボーディングで、英語コンソールと国際決済に対応しています。',
-          '**ユーザーや個人データがEU/EEA圏にある場合、PIPL準拠は役に立たず、むしろ不利に働くことがあります。** PIPLとGDPRは別個の法制度です：PIPLは中国国内にいる人の データを規律し、GDPRは処理場所を問わずEU/EEA圏内の人のデータを規律します。EUの個人データを中国本土のサーバーに移すことはGDPR準拠にはならず、むしろGDPR自体の越境移転ルール（第5章、44〜49条）が発動します。中国はEUの十分性認定を受けていないためです。実務上は、そのデータが合法的に中国のデータセンターに到達する前に標準契約条項（SCC）と移転影響評価が通常必要となり、さらに中国からのデータ流出を制限するPIPLの規定が追加の摩擦となります。GDPR規制対象のGPUワークロードには、このページの各社ではなく[EU GDPR クラウドGPUオプション 2026](/ja/local-llms/eu-cloud-gpu-gdpr-2026)と[LLMプロバイダーのGDPRリスク比較](/ja/local-llms/gdpr-llm-risk-comparison-2026)を参照してください。これは一般的な情報であり法的助言ではありません。ご自身の移転については、データ保護に詳しい弁護士にご相談ください。',
+          '**ユーザーや個人データがEU/EEA圏にある場合、PIPL準拠は役に立たず、むしろ不利に働くことがあります。** PIPLとGDPRは別個の法制度です：PIPLは中国国内にいる人のデータを規律し、GDPRは処理場所を問わずEU/EEA圏内の人のデータを規律します。EUの個人データを中国本土のサーバーに移すことはGDPR準拠にはならず、むしろGDPR自体の越境移転ルール（第5章、44〜49条）が発動します。中国はEUの十分性認定を受けていないためです。実務上は、そのデータが合法的に中国のデータセンターに到達する前に標準契約条項（SCC）と移転影響評価が通常必要となり、さらに中国からのデータ流出を制限するPIPLの規定が追加の摩擦となります。GDPR規制対象のGPUワークロードには、このページの各社ではなく[EU GDPR クラウドGPUオプション 2026](/ja/local-llms/eu-cloud-gpu-gdpr-2026)と[LLMプロバイダーのGDPRリスク比較](/ja/local-llms/gdpr-llm-risk-comparison-2026)を参照してください。これは一般的な情報であり法的助言ではありません。ご自身の移転については、データ保護に詳しい弁護士にご相談ください。',
         ],
       },
       costProjection: {
@@ -2890,7 +2890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'AutoDLの従量課金はインスタンスの電源が入っている間続きます。課金を止めるにはインスタンスを停止してください（シャットダウン後はGPUが確保されません）。前払いプランはGPUを確保し、2026年12月23日に読み取ったAutoDL課金ドキュメントでは比較的安いと説明されています。1日や1週間ではなく数時間から試したい場合は？→ [AutoDLのGPU空き状況を確認](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの空き状況を確認 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの空き状況を確認 →' },
         ],
       },
       setup: {
@@ -2930,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間）', label: 'AutoDLの料金を見る →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/時間から（約0.25ドル/時間、トラッカー、2026年4月21日）', label: 'AutoDLの料金を見る →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloudの特典を見る →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/時間から', label: 'テンセントクラウドを試す →' },
         ],
@@ -2941,9 +2941,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'どの中国クラウドGPUプロバイダーが最も安いですか？', a: '読み取った料金ではAutoDLです。A100 80GBは第三者トラッカー（最終確認日2026年4月21日）によると¥5.98/時間で、テンセントクラウドTIの定価ではA100 1枚が¥31.50/時間です（ページの更新日2026年11月26日）。Alibaba Cloudは読み取ったページにGPUごとの価格を載せていません。サービスの種類（コミュニティ型GPUレンタルとマネージドプラットフォーム）が異なるため、料金は単純比較できません。AutoDLは秒単位課金で契約不要です。→ [AutoDLの現在のGPU料金を確認](https://www.autodl.com)' },
           { q: 'どの中国クラウドGPUプロバイダーがQwenに最も適していますか？', a: 'Alibaba Cloud PAIです。上の表では、PAI-EASが同じハードウェアで標準OllamaよりQwenモデルを20〜30%高速に実行しました。AlibabaのBladeLLMドキュメント（2026年12月23日に読み取った）は、Alibaba Cloud PAIチームが開発しQwenシリーズ向けに最適化した推論エンジンを説明しています。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)' },
-          { q: '中国外からAlibaba Cloud GPUを使えますか？', a: 'はい。Alibaba Cloud International（[alibabacloud.com](https://www.alibabacloud.com)）は国際クレジットカード（Visa、Mastercard、American Express。Alibabaの支払いガイドによる、2026年12月23日に読み取った。提供状況はリージョンにより異なる）を掲載し、英語コンソールを提供します。AutoDLのチャージページにはWeChat、Alipay、銀行振込が載り、Alibaba Cloudとテンセントクラウドの国内ポータルは中国の銀行カードまたはAlipayを想定しているため、PromptQuorumの見方では、中国外のユーザーにとって3社で最も始めやすい選択肢です。Internationalポータルと中国国内ポータルはアカウントが別で、価格が異なる場合があります。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)' },
+          { q: '中国外からAlibaba Cloud GPUを使えますか？', a: 'はい。Alibaba Cloud International（[alibabacloud.com](https://www.alibabacloud.com)）は国際クレジットカード（Visa、Mastercard、American Express。Alibabaの支払いガイドによる、2026年12月23日に読み取った。提供状況はリージョンにより異なる）を掲載し、英語コンソールを提供します。AutoDLのチャージページにはWeChat、Alipay、銀行振込が載り、Alibaba Cloudとテンセントクラウドの国内ポータルは中国の銀行カードまたはAlipayを想定しているため、PromptQuorumの見方では、中国外のユーザーにとって3社で最も始めやすい選択肢です。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)' },
           { q: '中国の銀行口座を持たない外国人がAutoDLやテンセントクラウド利用のためAlipayで支払うにはどうすればいいですか？', a: '中国の銀行口座は不要です。パスポートと海外の電話番号でAlipayアプリに登録し、対応する海外発行のVisaまたはMastercardを直接紐付けます。カードが対象になるかどうかは、Alipayアプリ内の現在のルールで決まります。カードの直接紐付けに失敗した場合は、Alipayの「TourCard」オプションで海外カードから90日間有効なAlipay残高にチャージすることもできます。こうして設定したAlipayは、AutoDLやテンセントクラウドの国内決済で中国の銀行カードと同じように使えます。ただしこれは支払い手段の解決にすぎず、英語コンソールは得られません——それには代わりに[Alibaba Cloud International](https://www.alibabacloud.com)を利用してください。' },
-          { q: 'AutoDLは本番推論に使えますか？', a: 'AutoDLは研究・開発向けの位置づけです。課金ドキュメント（2026年12月23日に読み取った）にはSLAの記載がなく、前払いプランを購入しない限りシャットダウン後にGPUは確保されません。可用性の約束が必要な本番推論では、Alibaba Cloud PAIまたはテンセントクラウドTIのサービス条件を比較してください。AutoDLは、中断が許容できるファインチューニング、開発、コスト重視のバッチ処理に向いています。' },
+          { q: 'AutoDLは本番推論に使えますか？', a: 'AutoDLの課金ドキュメント（2026年12月23日に読み取った）にはSLAの記載がなく、前払いプランを購入しない限りシャットダウン後にGPUは確保されません。可用性の約束が必要な本番推論では、Alibaba Cloud PAIまたはテンセントクラウドTIのサービス条件を比較してください。AutoDLは、中断が許容できるファインチューニング、開発、コスト重視のバッチ処理に向いています。' },
           { q: 'Alibaba CloudのQwen推論は自分でOllamaを動かす場合と比べてどうですか？', a: 'Alibaba Cloud PAI-EASは、同等のハードウェアで標準OllamaよりQwenを20〜30%高速に実行します。これはA100 80GB / Qwen2.5-72Bの同一構成でコミュニティが報告したベンチマークによるもので、PromptQuorumの独立したベンチマークではありません。AlibabaのBladeLLMドキュメント（2026年12月23日に読み取った）は、Alibaba Cloud PAIチームが開発しQwenシリーズ向けに最適化したエンジンが「より高い性能とより低いGPUメモリ使用量を達成できる場合がある」と説明していますが、数値は示していません。' },
           { q: '中国クラウドGPUを無料で試す方法はありますか？', a: 'AutoDLのクーポンドキュメント（2026年12月23日に読み取った）は新規ユーザー向けの30日間メンバーシップを説明し、第三者トラッカーは¥10のクレジットを掲載しています。Alibaba Cloudとテンセントクラウドは随時、新規アカウント向けクレジットを提供します（登録ページで現在の特典を確認してください。金額は変動し保証されません）。読み取ったページには恒久的な無料GPUプランの記載はなく、GPUの利用は従量課金です。' },
           { q: '中国クラウドでQwen2.5-72Bに最適なGPUは？', a: 'Qwen2.5-72Bを1枚のカードで推論するなら、4ビット量子化でA100 80GBを使うのが一般的です（Q4_K_Mの重みは約43.5GBで、これにKVキャッシュが加わります）。BF16の重みは約145GBが必要で、80GBカード2枚以上になります。40GBカードにはQ4_K_Mの重みが収まりません。H100 80GBはA100 80GBより25〜35%高速ですが、1時間あたり2〜2.5倍のコストがかかるため、持続的な高スループットの本番ワークロードでのみ割増に見合います。' },
@@ -2999,7 +2999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'はい。Alibaba Cloud International（[alibabacloud.com](https://www.alibabacloud.com)）は国際クレジットカード（Visa、Mastercard、American Express。Alibabaの支払いガイドによる、2026年12月23日に読み取った。提供状況はリージョンにより異なる）を掲載し、英語コンソールを提供します。AutoDLのチャージページにはWeChat、Alipay、銀行振込が載り、Alibaba Cloudとテンセントクラウドの国内ポータルは中国の銀行カードまたはAlipayを想定しているため、PromptQuorumの見方では、中国外のユーザーにとって3社で最も始めやすい選択肢です。Internationalポータルと中国国内ポータルはアカウントが別で、価格が異なる場合があります。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)',
+              'はい。Alibaba Cloud International（[alibabacloud.com](https://www.alibabacloud.com)）は国際クレジットカード（Visa、Mastercard、American Express。Alibabaの支払いガイドによる、2026年12月23日に読み取った。提供状況はリージョンにより異なる）を掲載し、英語コンソールを提供します。AutoDLのチャージページにはWeChat、Alipay、銀行振込が載り、Alibaba Cloudとテンセントクラウドの国内ポータルは中国の銀行カードまたはAlipayを想定しているため、PromptQuorumの見方では、中国外のユーザーにとって3社で最も始めやすい選択肢です。→ [Alibaba Cloudのオファーを見る](https://www.alibabacloud.com)',
           },
         },
         {
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDLは研究・開発向けの位置づけです。課金ドキュメント（2026年12月23日に読み取った）にはSLAの記載がなく、前払いプランを購入しない限りシャットダウン後にGPUは確保されません。可用性の約束が必要な本番推論では、Alibaba Cloud PAIまたはテンセントクラウドTIのサービス条件を比較してください。AutoDLは、中断が許容できるファインチューニング、開発、コスト重視のバッチ処理に向いています。',
+              'AutoDLの課金ドキュメント（2026年12月23日に読み取った）にはSLAの記載がなく、前払いプランを購入しない限りシャットダウン後にGPUは確保されません。可用性の約束が必要な本番推論では、Alibaba Cloud PAIまたはテンセントクラウドTIのサービス条件を比較してください。AutoDLは、中断が許容できるファインチューニング、開発、コスト重視のバッチ処理に向いています。',
           },
         },
         {
@@ -3133,11 +3133,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AutoDL价格2026：A100 80GB对比阿里云与腾讯云GPU',
     seoTitle: 'AutoDL价格2026：A100对比阿里云与腾讯云',
     metaDescription:
-      '阿里云GPU价格对比腾讯云TI与AutoDL：A100、RTX 4090、H100每小时价格，以¥和美元列出（2026年12月23日读取），并附涨价通知与计费规则。',
+      '阿里云GPU价格对比腾讯云TI与AutoDL：A100、RTX 4090、H100每小时价格，以¥和美元列出（AutoDL来自第三方追踪站），并附涨价通知与计费规则。',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-zh.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: '查看阿里云优惠 →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/时起', label: '试用腾讯云 →' },
     ],
@@ -3156,7 +3156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '腾讯云TI刊例价，单张A100：¥31.50/时（约4.69美元）；单张RTX 4090：¥16.51/时（约2.46美元）（价格页更新于2026年11月26日）',
           '阿里云：已读的PAI和ECS页面未列出按GPU计的刊例价；其公告自2026年4月18日起上调AI算力价格',
           '数据所在地取决于所选区域；面向中国用户的产品应核对PIPL的跨境传输规则（见合规部分）',
-          'AutoDL充值方式：微信、支付宝或银行转账；阿里云国际版列有国际银行卡（阿里云付款指南，2026年12月23日读取；各区域可用性不同）。外国用户可凭护照和境外手机号将银行卡绑定到支付宝。',
+          'AutoDL充值方式：微信、支付宝或银行转账；阿里云国际版列有国际银行卡（阿里云付款指南，2026年12月23日读取；各区域可用性不同）。支付宝可能接受用护照和境外手机号绑定银行卡，是否可行以App内规则为准（见常见问题）。',
         ],
         updatedDate: '2026-12',
       },
@@ -3172,7 +3172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '腾讯云TI Platform与微信及腾讯生态集成，适合开发带AI功能的微信小程序的团队。',
           '腾讯云TI刊例价（页面更新于2026年11月26日）：单张A100 ¥31.50/时，单张RTX 4090 ¥16.51/时，单张T4 ¥9.55/时。已读的阿里云页面未列出按GPU计的价格。',
           '涨价：阿里云公告自2026年4月18日起上调AI算力价格；腾讯云公告自2026年5月9日起对所列AI算力规格上调5%。',
-          '境外开发者使用中国云：阿里云国际版列有国际信用卡和英文控制台（阿里云付款指南，2026年12月23日读取；各区域可用性不同，不接受预付卡）。AutoDL充值页面列出微信、支付宝和银行转账，阿里云和腾讯云国内站要求中国银行卡或支付宝——但支付宝本身不需要中国银行账户（护照、境外手机号和绑定的国际银行卡即可）。',
+          '境外开发者使用中国云：阿里云国际版列有国际信用卡和英文控制台（阿里云付款指南，2026年12月23日读取；各区域可用性不同，不接受预付卡）。AutoDL充值页面列出微信、支付宝和银行转账，阿里云和腾讯云国内站通常使用中国银行卡或支付宝——支付宝可能接受护照、境外手机号和绑定的国际银行卡作为替代，你的卡是否符合条件以支付宝App内的规则为准（见常见问题）。',
           '数据所在地取决于所选区域。把数据放在中国大陆本身并不使产品符合PIPL或GDPR，也无助于受欧盟监管的工作负载；见数据驻留部分。',
           '免费额度：AutoDL文档说明新用户可获30天会员，第三方追踪站列出¥10额度；阿里云和腾讯云的优惠会变化，请阅读注册页面。',
         ],
@@ -3189,7 +3189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '产品链接，目前没有联盟关系——PromptQuorum不会从这些点击中获得佣金（见上方披露）。价格于2026年12月23日读取；AutoDL数字来自第三方追踪站（最近核验日期2026年4月21日）。',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: '查看阿里云优惠 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/时起', label: '试用腾讯云 →' },
         ],
@@ -3210,14 +3210,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com)在本次对比中报告的每GPU小时价格最低**——按秒计费，无需合同（AutoDL计费文档，2026年12月23日读取）。适合注重成本的开发者和突发式微调。已读文档未描述数据中心SLA，这是需要权衡的取舍。',
           '**[阿里云PAI](https://www.alibabacloud.com)提供面向Qwen的推理工具**——阿里云文档（2026年12月23日读取）称[BladeLLM引擎](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/)由阿里云PAI团队开发并针对Qwen系列优化；在下表中，PAI-EAS在相同硬件上运行Qwen2.5-72B比标准Ollama快20-30%。适合Qwen生产推理和阿里生态团队。',
           '**[腾讯云TI](https://cloud.tencent.com/product/gpu)与微信和企业微信集成**——适合开发微信小程序或企业微信AI功能的团队。其[按量计费刊例价](https://cloud.tencent.com/document/product/851/41239)（页面更新于2026年11月26日）从四分之一张T4的¥3.72/时起，到单张A100的¥31.50/时。',
-          '**AutoDL（[autodl.com](https://www.autodl.com)）：** 面向个人研究者和初创团队的社区型GPU云。[充值页面](https://www.autodl.com/docs/price/)（2026年12月23日读取）列出微信、支付宝和对公转账，PayPal标注为"即将上线"。据追踪站，提供RTX 3090/4090、A100和H100。控制台仅有中文。',
+          '**AutoDL（[autodl.com](https://www.autodl.com)）：** 面向个人研究者和初创团队的社区型GPU云。[充值页面](https://www.autodl.com/docs/price/)（2026年12月23日读取）列出微信、支付宝和对公转账，PayPal标注为"即将上线"。据追踪站，提供RTX 3090/4090、A100和H100。已读取的AutoDL页面仅有中文。',
           '**阿里云PAI：** 具备Qwen优化推理的企业级机器学习平台。隶属阿里巴巴集团——与开发Qwen模型的公司相同。通过阿里云国际版门户接受国际信用卡。',
           '**腾讯云TI Platform：** 与微信和企业微信集成的机器学习平台。',
           '**百度智能云（[qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)）：** 与文心（ERNIE）和百度搜索生态集成。适合文档AI和搜索增强工作流；本页未对比百度的GPU租用价格，请以百度自己的价格页为准。',
           '**中国大陆以外的区域：** 阿里云[区域页面](https://www.alibabacloud.com/help/en/ecs/product-overview/regions-and-zones)（更新于2026年12月11日）列出首尔（ap-northeast-2）、东京（ap-northeast-1）、法兰克福（eu-central-1）和新加坡（ap-southeast-1）。各区域的GPU实例供应不同，请在控制台确认所需规格族。',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: '查看阿里云优惠 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/时起', label: '试用腾讯云 →' },
         ],
@@ -3230,8 +3230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', '显存', 'AutoDL每小时（¥）', '美元约算', '典型用途'],
         rows: [
           { '0': 'RTX 3090', '1': '24GB', '2': '¥1.68/时', '3': '约0.25美元', '4': '7B-13B推理、小规模微调' },
-          { '0': 'RTX 4090', '1': '24GB', '2': '¥3.49/时', '3': '约0.52美元', '4': '7B-32B最快单卡、性价比最优' },
-          { '0': 'A100', '1': '40GB', '2': '¥3.45/时（此前列出，无日期，追踪站未列）', '3': '约0.51美元', '4': '量化70B推理、中等规模微调' },
+          { '0': 'RTX 4090', '1': '24GB', '2': '¥3.49/时', '3': '约0.52美元', '4': '7B-32B推理与微调的单卡方案' },
+          { '0': 'A100', '1': '40GB', '2': '¥3.45/时（此前列出，无日期，追踪站未列）', '3': '约0.51美元', '4': '最大约32B的量化模型推理、中等规模微调' },
           { '0': 'A100', '1': '80GB', '2': '¥5.98/时', '3': '约0.89美元', '4': '70B级4位量化、Qwen2.5-72B单卡' },
           { '0': 'H100', '1': '80GB', '2': '¥12.98/时', '3': '约1.93美元', '4': '高吞吐生产推理' },
         ],
@@ -3239,11 +3239,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '这些AutoDL数字来自第三方追踪站（yangmao.ai，数据日期为2026年4月21日），而非需要登录的AutoDL价格表（A100 40GB价格来自AutoDL此前一份无日期的列表，追踪站未列出）；请在[AutoDL计费页面](https://www.autodl.com/docs/price/)确认实时价格，该页要求以网站显示的价格为准。其他平台的涨价：阿里云[价格公告](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef)自2026年4月18日起上调AI算力价格，[The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/)（2026年3月18日）报道涨幅最高达34%；腾讯云[公告](https://www.tencentcloud.com/announce/detail/101085)自2026年5月9日起对所列AI算力规格上调5%，现有订单在续费前不变。→ [查看AutoDL当前GPU价格](https://www.autodl.com)',
         items: [
           '**计费模式：** 按量计费在实例开机期间按秒计费，无论GPU是否繁忙，关机后GPU不会保留。按日、周、月的预付套餐会预留GPU（AutoDL计费文档，2026年12月23日读取）。充值：微信、支付宝或对公转账。对新用户，AutoDL优惠券文档说明为30天会员，追踪站列出¥10额度。',
-          '**AutoDL与同类算力平台对比：** 面向中国业务时，Featurize与恒源云提供相当的按分钟计费和社区镜像；智星云是另一家社区型GPU租用平台，请在其官网对比当前价格。面向国际、支持刷卡支付时，Vast.ai（市场模式）和Runpod（预置模板）是最接近的替代。',
+          '**AutoDL与同类算力平台对比：** Featurize、恒源云与智星云是另外几家社区型GPU租用平台，请在各自官网对比当前计费条款和价格。面向国际、支持刷卡支付时，Vast.ai（市场模式）和Runpod（预置模板）是最接近的替代。',
           '**AutoDL适合的场景：** 开发、突发式微调和对成本敏感的批量推理，即按任务开关机与计费方式相匹配的情况。如需可用性承诺，请对比阿里云PAI和腾讯云TI（均为托管平台）的服务条款。',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
         ],
       },
       pricing: {
@@ -3265,7 +3265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-zh.webp',
         imageCaption: '阿里云、腾讯云与AutoDL的GPU价格 -- AutoDL价格来自最近核验日期2026年4月21日的追踪站；腾讯云刊例价于2026年12月23日读取',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: '查看阿里云优惠 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: '¥3.72/时起', label: '试用腾讯云TI Platform →' },
         ],
@@ -3287,7 +3287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '如果Qwen是你的主要工作负载，阿里云PAI的20-30%提速可能值得更高的小时价格；请与你自己控制台中的价格对比。→ [查看阿里云优惠](https://www.alibabacloud.com)。如果小时成本是首要考虑且速度差异无关紧要，按上述数字，运行vLLM的AutoDL（表中19-24 tok/s）是价格更低的选择。→ [查看AutoDL价格](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: '查看阿里云优惠 →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
         ],
         image: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-zh.webp',
         imageCaption: '各服务商Qwen推理速度 -- A100 80GB上的Qwen2.5-72B',
@@ -3321,7 +3321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'AutoDL按量计费在实例开机期间持续计费；停止实例即可停止扣费（关机后GPU不会保留）。预付套餐会预留GPU，2026年12月23日读取的AutoDL计费文档称其相对更便宜。想先试几个小时，而不是一天或一周？→ [查看AutoDL当前GPU库存](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL库存 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL库存 →' },
         ],
       },
       setup: {
@@ -3361,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时）', label: '查看AutoDL价格 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/时起（约0.25美元/时，追踪站，2026年4月21日）', label: '查看AutoDL价格 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: '查看阿里云优惠 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/时起', label: '试用腾讯云 →' },
         ],
@@ -3372,9 +3372,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '哪家中国云GPU服务商最便宜？', a: '按已读价格是AutoDL：A100 80GB按第三方追踪站（最近核验日期2026年4月21日）为¥5.98/时，而腾讯云TI刊例价中单张A100为¥31.50/时（页面更新于2026年11月26日）；阿里云在已读页面上未列出按GPU计的价格。服务类型不同——社区型GPU租用与托管平台——因此价格不能直接对比。AutoDL按秒计费，无需合同。→ [查看AutoDL当前GPU价格](https://www.autodl.com)' },
           { q: '哪家中国云GPU服务商最适合Qwen？', a: '阿里云PAI。在上表中，PAI-EAS在相同硬件上运行Qwen模型比标准Ollama快20-30%。阿里云BladeLLM文档（2026年12月23日读取）描述了一个由阿里云PAI团队开发、针对Qwen系列优化的推理引擎。→ [查看阿里云优惠](https://www.alibabacloud.com)' },
-          { q: '海外用户能使用阿里云GPU吗？', a: '可以。阿里云国际版（[alibabacloud.com](https://www.alibabacloud.com)）列有国际信用卡（Visa、Mastercard、American Express；据阿里云付款指南，2026年12月23日读取；各区域可用性不同）并提供英文控制台——在PromptQuorum看来，对中国以外的用户来说是三家中最容易上手的，因为AutoDL充值页面列出微信、支付宝和银行转账，阿里云和腾讯云的国内站要求中国银行卡或支付宝。国际站和中国国内站使用独立账号，价格可能不同。→ [查看阿里云优惠](https://www.alibabacloud.com)' },
+          { q: '海外用户能使用阿里云GPU吗？', a: '可以。阿里云国际版（[alibabacloud.com](https://www.alibabacloud.com)）列有国际信用卡（Visa、Mastercard、American Express；据阿里云付款指南，2026年12月23日读取；各区域可用性不同）并提供英文控制台——在PromptQuorum看来，对中国以外的用户来说是三家中最容易上手的，因为AutoDL充值页面列出微信、支付宝和银行转账，阿里云和腾讯云的国内站通常使用中国银行卡或支付宝。→ [查看阿里云优惠](https://www.alibabacloud.com)' },
           { q: '没有中国银行账户的外国用户，如何用支付宝为AutoDL或腾讯云付款？', a: '不需要中国银行账户。用护照和境外手机号注册支付宝App，然后直接绑定符合条件的境外Visa或Mastercard卡；你的卡是否符合条件，以支付宝App内的当前规则为准。如果直接绑卡失败，支付宝的TourCard选项可以用境外卡预付充值到一个90天有效期的支付宝余额账户。这样设置好之后，支付宝在AutoDL和腾讯云的国内结账流程中，使用体验和中国银行卡完全一样。不过这只解决了支付问题——并不能获得英文控制台；如需英文控制台，请改用[阿里云国际版](https://www.alibabacloud.com)。' },
-          { q: 'AutoDL适合生产环境推理吗？', a: 'AutoDL定位于研究和开发。其计费文档（2026年12月23日读取）未描述SLA，除非购买预付套餐，否则关机后GPU不会保留。对于有可用性承诺的生产推理，请对比阿里云PAI或腾讯云TI的服务条款。AutoDL适合微调、开发和对成本敏感、可以接受中断的批量处理。' },
+          { q: 'AutoDL适合生产环境推理吗？', a: 'AutoDL的计费文档（2026年12月23日读取）未描述SLA，除非购买预付套餐，否则关机后GPU不会保留。对于有可用性承诺的生产推理，请对比阿里云PAI或腾讯云TI的服务条款。AutoDL适合微调、开发和对成本敏感、可以接受中断的批量处理。' },
           { q: '阿里云PAI比自己运行Ollama快多少？', a: '阿里云PAI-EAS在同等硬件上运行Qwen比标准Ollama快20-30%，依据是社区在相同A100 80GB / Qwen2.5-72B配置上报告的基准测试——并非PromptQuorum的独立基准测试。阿里云BladeLLM文档（2026年12月23日读取）描述了一个由阿里云PAI团队开发、针对Qwen系列优化的引擎，称其"可能实现更高性能和更低GPU显存占用"，但未给出数字。' },
           { q: '有免费试用中国云GPU的方式吗？', a: 'AutoDL优惠券文档（2026年12月23日读取）说明新用户可获30天会员，第三方追踪站列出¥10额度。阿里云和腾讯云会不时为新账户提供额度（请在注册页面阅读当前优惠——金额会变化且不作保证）。已读页面没有描述永久免费的GPU档位；GPU使用是计量收费的。' },
           { q: 'Qwen2.5-72B在中国云平台上用什么GPU最合适？', a: 'A100 80GB是单卡运行Qwen2.5-72B推理（4位量化）的常见选择（Q4_K_M权重约43.5GB，另加KV缓存）；BF16权重约需145GB，因此需要两张或更多80GB显卡。40GB显卡放不下Q4_K_M权重。H100 80GB比A100 80GB快25-35%，但每小时贵2-2.5倍——只有持续高吞吐的生产负载才值得为此多花钱。' },
@@ -3430,7 +3430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              '可以。阿里云国际版（[alibabacloud.com](https://www.alibabacloud.com)）列有国际信用卡（Visa、Mastercard、American Express；据阿里云付款指南，2026年12月23日读取；各区域可用性不同）并提供英文控制台——在PromptQuorum看来，对中国以外的用户来说是三家中最容易上手的，因为AutoDL充值页面列出微信、支付宝和银行转账，阿里云和腾讯云的国内站要求中国银行卡或支付宝。国际站和中国国内站使用独立账号，价格可能不同。→ [查看阿里云优惠](https://www.alibabacloud.com)',
+              '可以。阿里云国际版（[alibabacloud.com](https://www.alibabacloud.com)）列有国际信用卡（Visa、Mastercard、American Express；据阿里云付款指南，2026年12月23日读取；各区域可用性不同）并提供英文控制台——在PromptQuorum看来，对中国以外的用户来说是三家中最容易上手的，因为AutoDL充值页面列出微信、支付宝和银行转账，阿里云和腾讯云的国内站通常使用中国银行卡或支付宝。→ [查看阿里云优惠](https://www.alibabacloud.com)',
           },
         },
         {
@@ -3448,7 +3448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDL定位于研究和开发。其计费文档（2026年12月23日读取）未描述SLA，除非购买预付套餐，否则关机后GPU不会保留。对于有可用性承诺的生产推理，请对比阿里云PAI或腾讯云TI的服务条款。AutoDL适合微调、开发和对成本敏感、可以接受中断的批量处理。',
+              'AutoDL的计费文档（2026年12月23日读取）未描述SLA，除非购买预付套餐，否则关机后GPU不会保留。对于有可用性承诺的生产推理，请对比阿里云PAI或腾讯云TI的服务条款。AutoDL适合微调、开发和对成本敏感、可以接受中断的批量处理。',
           },
         },
         {
@@ -3557,11 +3557,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AutoDL 가격 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU',
     seoTitle: 'AutoDL 가격 2026 A100 vs Alibaba·Tencent',
     metaDescription:
-      'Alibaba Cloud GPU 가격을 Tencent Cloud TI, AutoDL과 비교: A100·RTX 4090·H100 시간당 요금(2026년 12월 23일에 읽은 값).',
+      'Alibaba Cloud GPU 가격을 Tencent Cloud TI, AutoDL과 비교: A100·RTX 4090·H100 시간당 요금(AutoDL은 제3자 추적 사이트 기준).',
     heroImage: '/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-ko.webp',
     affiliateDisclosure: true,
     affiliateLinks: [
-      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+      { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
       { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloud 혜택 보기 →' },
       { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/시간부터', label: 'Tencent Cloud 체험하기 →' },
     ],
@@ -3591,7 +3591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI 정가, A100 1장: ¥31.50/시간(~$4.69), RTX 4090 1장: ¥16.51/시간(~$2.46) (가격 페이지 갱신일 2026년 11월 26일)',
           'Alibaba Cloud: 읽은 PAI·ECS 페이지에 GPU별 정가 없음. 공지에 따라 2026년 4월 18일부터 AI 컴퓨팅 가격 인상',
           '데이터 위치는 선택한 리전에 따릅니다. 중국 사용자를 대상으로 하는 제품은 PIPL 국외 이전 규정을 확인해야 합니다(컴플라이언스 섹션 참고)',
-          'AutoDL 충전: WeChat, Alipay 또는 은행 송금. Alibaba Cloud International은 해외 카드를 게재합니다(Alibaba 결제 안내, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다름). 외국인도 여권과 해외 전화번호로 카드를 Alipay에 연결할 수 있습니다.',
+          'AutoDL 충전: WeChat, Alipay 또는 은행 송금. Alibaba Cloud International은 해외 카드를 게재합니다(Alibaba 결제 안내, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다름). Alipay는 카드 연결에 여권과 해외 전화번호를 받을 수 있으며, 가능 여부는 앱의 규칙에 따라 결정됩니다(FAQ 참조).',
         ],
         updatedDate: '2026-12',
       },
@@ -3620,7 +3620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Tencent Cloud TI Platform은 WeChat 및 Tencent 에코시스템과 연동되며, AI 기능을 갖춘 WeChat 미니 프로그램을 만드는 팀에 맞습니다.',
           'Tencent Cloud TI 정가(페이지 갱신일 2026년 11월 26일): A100 1장 ¥31.50/시간, RTX 4090 1장 ¥16.51/시간, T4 1장 ¥9.55/시간. 읽은 Alibaba Cloud 페이지에는 GPU별 가격이 없습니다.',
           '가격 인상: Alibaba Cloud 공지에 따라 2026년 4월 18일부터 AI 컴퓨팅 가격이 오르며, Tencent Cloud 공지는 목록에 오른 AI 컴퓨팅 계열에 2026년 5월 9일부터 5%를 적용합니다.',
-          '해외 개발자가 중국 클라우드를 사용하는 경우: Alibaba Cloud International은 해외 신용카드와 영어 콘솔을 게재합니다(Alibaba 결제 안내, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다르며 선불카드는 제외). AutoDL 충전 페이지에는 WeChat, Alipay, 은행 송금이 나오고, Alibaba Cloud와 Tencent Cloud의 중국 국내 포털은 중국 은행 카드나 Alipay를 전제로 하지만, Alipay 자체에는 중국 은행 계좌가 필요하지 않습니다(여권, 해외 전화번호, 연결한 해외 카드면 충분합니다).',
+          '해외 개발자가 중국 클라우드를 사용하는 경우: Alibaba Cloud International은 해외 신용카드와 영어 콘솔을 게재합니다(Alibaba 결제 안내, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다르며 선불카드는 제외). AutoDL 충전 페이지에는 WeChat, Alipay, 은행 송금이 나오고, Alibaba Cloud와 Tencent Cloud의 중국 국내 포털은 중국 은행 카드나 Alipay를 전제로 하지만 Alipay는 대신 여권, 해외 전화번호, 연결한 해외 카드를 받을 수 있으며, 카드가 사용 가능한지는 Alipay 앱의 규칙에 따라 정해집니다(FAQ 참조).',
           '데이터 위치는 선택한 리전에 따릅니다. 데이터를 중국 본토에 두는 것만으로는 제품이 PIPL이나 GDPR을 준수하게 되지 않으며 EU 규제 대상 워크로드에도 도움이 되지 않습니다. 데이터 레지던시 섹션을 참고하세요.',
           '무료 크레딧: AutoDL 문서는 신규 사용자에게 30일 멤버십을 설명하고 제3자 추적 사이트는 ¥10 크레딧을 싣고 있습니다. Alibaba Cloud와 Tencent Cloud의 혜택은 바뀌므로 가입 페이지를 확인하세요.',
         ],
@@ -3639,7 +3639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           '제품 링크이며 현재 제휴 관계는 없습니다. PromptQuorum은 이 클릭으로 수수료를 받지 않습니다(위의 고지 참고). 요금은 2026년 12월 23일에 읽은 값이며, AutoDL 수치는 제3자 추적 사이트(최근 확인일 2026년 4월 21일)에서 가져온 것입니다.',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloud 혜택 보기 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/시간부터', label: 'Tencent Cloud 체험하기 →' },
         ],
@@ -3660,14 +3660,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**[AutoDL](https://www.autodl.com)은 이번 비교에서 GPU 시간당 보고된 요금이 가장 낮습니다.** 초 단위 과금이며 계약이 필요 없습니다(2026년 12월 23일에 읽은 AutoDL 과금 문서). 비용에 민감한 개발자와 단기 파인튜닝에 맞습니다. 읽은 문서에는 데이터센터 SLA 설명이 없으며, 이것이 따져 봐야 할 절충점입니다.',
           '**[Alibaba Cloud PAI](https://www.alibabacloud.com)는 Qwen 지향 추론 도구를 제공합니다.** Alibaba 문서(2026년 12월 23일에 읽은 내용)는 [BladeLLM 엔진](https://help.aliyun.com/en/pai/user-guide/what-is-bladellm/)을 Alibaba Cloud PAI 팀이 개발하고 Qwen 시리즈에 최적화한 것으로 설명하며, 아래 표에서 PAI-EAS는 같은 하드웨어에서 Qwen2.5-72B를 표준 Ollama보다 20–30% 빠르게 실행했습니다. 프로덕션 Qwen 추론과 Alibaba 에코시스템 팀에 맞습니다.',
           '**[Tencent Cloud TI](https://cloud.tencent.com/product/gpu)는 WeChat 및 WeCom과 연동됩니다.** WeChat 미니 프로그램이나 WeCom AI 기능을 만드는 팀에 맞습니다. [종량제 정가표](https://cloud.tencent.com/document/product/851/41239)(페이지 갱신일 2026년 11월 26일)는 T4의 4분의 1이 ¥3.72/시간부터, A100 1장이 ¥31.50/시간까지입니다.',
-          '**AutoDL([autodl.com](https://www.autodl.com)):** 개인 연구자와 스타트업을 위한 커뮤니티형 GPU 클라우드입니다. [충전 페이지](https://www.autodl.com/docs/price/)(2026년 12월 23일에 읽은 내용)에는 WeChat, Alipay, 법인 은행 송금이 나와 있고 PayPal은 "곧 지원"으로 표시됩니다. 추적 사이트에 따르면 RTX 3090/4090, A100, H100을 제공합니다. 콘솔은 중국어만 지원합니다.',
+          '**AutoDL([autodl.com](https://www.autodl.com)):** 개인 연구자와 스타트업을 위한 커뮤니티형 GPU 클라우드입니다. [충전 페이지](https://www.autodl.com/docs/price/)(2026년 12월 23일에 읽은 내용)에는 WeChat, Alipay, 법인 은행 송금이 나와 있고 PayPal은 "곧 지원"으로 표시됩니다. 추적 사이트에 따르면 RTX 3090/4090, A100, H100을 제공합니다. 읽은 AutoDL 페이지는 중국어로만 되어 있었습니다.',
           '**Alibaba Cloud PAI ([aliyun.com/product/bigdata/learn](https://www.aliyun.com/product/bigdata/learn)):** Qwen 최적화 추론을 갖춘 기업급 ML 플랫폼입니다. Qwen 모델을 개발한 Alibaba 그룹 소유입니다. Alibaba 에코시스템(DingTalk, OSS 스토리지)과 통합됩니다. Alibaba Cloud International 포털을 통해 국제 신용카드 결제가 가능합니다.',
           '**Tencent Cloud TI Platform ([cloud.tencent.com/product/tione](https://cloud.tencent.com/product/tione)):** WeChat, WeCom과 통합된 ML 플랫폼으로, Tencent 에코시스템에서 소비자 AI 제품을 개발하는 팀에 맞습니다.',
           '**Baidu AI Cloud([qianfan.cloud.baidu.com](https://qianfan.cloud.baidu.com)):** ERNIE Bot과 Baidu 검색 에코시스템에 통합되어 있습니다. 문서 AI와 검색 연계 워크플로에 적합하지만 이 페이지에서는 Baidu의 GPU 대여 가격을 비교하지 않았으므로, 요금은 Baidu 가격 페이지에서 확인하세요.',
           '**중국 본토 밖 리전:** Alibaba Cloud [리전 페이지](https://www.alibabacloud.com/help/ko/ecs/product-overview/regions-and-zones)(2026년 12월 23일에 읽은 내용)에는 서울(ap-northeast-2), 도쿄(ap-northeast-1), 프랑크푸르트(eu-central-1), 싱가포르(ap-southeast-1)가 나와 있습니다. 한국 팀은 서울 리전을 선택할 수 있지만 GPU 인스턴스 제공 여부는 리전마다 다르므로 필요한 계열이 있는지 콘솔에서 확인하세요.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloud 혜택 보기 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/시간부터', label: 'Tencent Cloud 체험하기 →' },
         ],
@@ -3680,8 +3680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['GPU', 'VRAM', 'AutoDL 시간당 (¥)', 'USD 근사', '주요 용도'],
         rows: [
           { '0': 'RTX 3090', '1': '24 GB', '2': '¥1.68/시간', '3': '~$0.25', '4': '7B–13B 추론, 소규모 파인튜닝' },
-          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3.49/시간', '3': '~$0.52', '4': '7B–32B 최고속 단일 카드, 최고의 가성비' },
-          { '0': 'A100', '1': '40 GB', '2': '¥3.45/시간(이전 게재, 날짜 없음, 추적 사이트에 없음)', '3': '~$0.51', '4': '양자화 70B 추론, 중간 규모 파인튜닝' },
+          { '0': 'RTX 4090', '1': '24 GB', '2': '¥3.49/시간', '3': '~$0.52', '4': '7B–32B 추론·파인튜닝용 단일 카드' },
+          { '0': 'A100', '1': '40 GB', '2': '¥3.45/시간(이전 게재, 날짜 없음, 추적 사이트에 없음)', '3': '~$0.51', '4': '최대 ~32B급 양자화 모델 추론, 중간 규모 파인튜닝' },
           { '0': 'A100', '1': '80 GB', '2': '¥5.98/시간', '3': '~$0.89', '4': '70B급 4비트, Qwen2.5-72B 단일 카드' },
           { '0': 'H100', '1': '80 GB', '2': '¥12.98/시간', '3': '~$1.93', '4': '고처리량 프로덕션 추론' },
         ],
@@ -3689,11 +3689,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 AutoDL 수치는 제3자 추적 사이트(yangmao.ai, 데이터 날짜 2026년 4월 21일)에서 가져온 것이며, 로그인이 필요한 AutoDL 가격표에서 읽은 것이 아닙니다(A100 40 GB 요금은 날짜가 없는 이전 AutoDL 게재에서 가져온 것이며 추적 사이트에는 없습니다). 실제 요금은 사이트 표시 가격을 안내하는 [AutoDL 과금 페이지](https://www.autodl.com/docs/price/)에서 확인하세요. 다른 곳의 인상: Alibaba Cloud [가격 공지](https://www.alibabacloud.com/en/notice/notice_price_adjustment_for_ai_compute_and_storage_services_6ef)는 2026년 4월 18일부터 AI 컴퓨팅 가격을 올리며, [The Register](https://www.theregister.com/2026/03/18/alibaba_cloud_hikes_prices_by/)(2026년 3월 18일)는 최대 34% 인상을 보도했습니다. Tencent Cloud [공지](https://www.tencentcloud.com/announce/detail/101085)는 목록에 오른 AI 컴퓨팅 계열에 2026년 5월 9일부터 5%를 적용하며 기존 주문은 갱신 시까지 그대로입니다. → [AutoDL 현재 GPU 가격 확인](https://www.autodl.com)',
         items: [
           '**과금 모델:** 종량제는 GPU가 사용 중이든 아니든 인스턴스 전원이 켜져 있는 동안 초 단위로 과금되며, 종료 후에는 GPU가 확보되지 않습니다. 일·주·월 단위 선불 플랜은 GPU를 확보합니다(2026년 12월 23일에 읽은 AutoDL 과금 문서). 충전: WeChat, Alipay 또는 법인 은행 송금. 신규 사용자에 대해 AutoDL 쿠폰 문서는 30일 멤버십을 설명하고 추적 사이트는 ¥10 크레딧을 싣고 있습니다.',
-          '**AutoDL과 유사 컴퓨트 플랫폼 비교:** 중국 워크로드의 경우 Featurize와 Hengyuan Cloud(恒源云)가 유사한 분 단위 과금과 커뮤니티 이미지를 제공합니다. 智星云(Zhixingyun)도 또 다른 커뮤니티형 GPU 대여이므로 현재 요금은 해당 사이트에서 비교하세요. 카드 결제가 가능한 국제 접근에는 Vast.ai(마켓플레이스)와 Runpod(사전 구축 템플릿 제공)가 가장 가까운 대안입니다.',
+          '**AutoDL과 유사 컴퓨트 플랫폼 비교:** Featurize, Hengyuan Cloud(恒源云), 智星云(Zhixingyun)도 다른 커뮤니티형 GPU 대여 플랫폼이므로 현재 과금 조건과 요금은 각 사이트에서 비교하세요. 카드 결제가 가능한 국제 접근에는 Vast.ai(마켓플레이스)와 Runpod(사전 구축 템플릿 제공)가 가장 가까운 대안입니다.',
           '**AutoDL이 맞는 경우:** 개발, 단기 파인튜닝, 비용에 민감한 배치 추론처럼 작업별로 전원을 켜고 끄는 방식이 과금 방식과 맞는 경우입니다. 가용성 보장이 필요하다면 관리형 플랫폼인 Alibaba Cloud PAI와 Tencent Cloud TI의 서비스 약관을 비교하세요.',
         ],
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
         ],
       },
       pricing: {
@@ -3713,7 +3713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           '출처(2026년 12월 23일에 읽은 내용): AutoDL 요금은 추적 사이트 yangmao.ai(최근 확인일 2026년 4월 21일, A10과 A100 40 GB 요금은 날짜가 없는 이전 AutoDL 게재에서 가져온 것이며 추적 사이트에는 없음), Tencent Cloud TI는 [종량제 정가표](https://cloud.tencent.com/document/product/851/41239)(페이지 갱신일 2026년 11월 26일), Alibaba Cloud는 PAI 과금 페이지와 [ECS GPU 인스턴스 계열](https://www.alibabacloud.com/help/en/ecs/user-guide/gpu-accelerated-compute-optimized-and-vgpu-accelerated-instance-families-1) 페이지(갱신일 2026년 12월 7일)이며, 후자는 계열과 과금식을 설명하지만 GPU별 가격은 없습니다. Alibaba Developer Community의 사용자 게시물(2026년 7월 10일, 공식 출처 아님)에는 gn7i A10이 ¥8–12/시간, gn8v H100이 ¥80–120/시간으로 나와 있습니다. Tencent의 RTX 3090 가격은 8장 노드 기준입니다. → [AutoDL에서 가격 비교](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloud 혜택 보기 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud', productCategory: 'cloud-gpu', priceRange: '¥3.72/시간부터', label: 'Tencent Cloud TI Platform 체험하기 →' },
         ],
@@ -3739,7 +3739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Qwen이 주요 워크로드라면 Alibaba Cloud PAI의 20–30% 속도 향상이 더 높은 시간당 요금을 정당화할 수 있습니다. 본인 콘솔의 요금과 비교해 보세요. → [Alibaba Cloud 혜택 보기](https://www.alibabacloud.com). 시간당 비용이 최우선이고 속도 차이가 중요하지 않다면, 위 수치 기준으로 vLLM을 쓰는 AutoDL(표에서 19–24 tok/s)이 요금이 더 낮은 선택지입니다. → [AutoDL 가격 보기](https://www.autodl.com)',
         affiliateLinks: [
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloud 혜택 보기 →' },
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
         ],
       },
       compliance: {
@@ -3772,7 +3772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         note:
           'AutoDL 종량제는 인스턴스 전원이 켜져 있는 동안 과금되므로, 과금을 멈추려면 인스턴스를 중지하세요(종료 후에는 GPU가 확보되지 않습니다). 선불 플랜은 GPU를 확보하며, 2026년 12월 23일에 읽은 AutoDL 과금 문서에서 상대적으로 저렴하다고 설명됩니다. 하루나 일주일이 아니라 몇 시간만 먼저 써 보고 싶다면? → [AutoDL의 현재 GPU 재고 확인](https://www.autodl.com)',
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 재고 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 재고 확인하기 →' },
         ],
       },
       setup: {
@@ -3812,7 +3812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
         },
         affiliateLinks: [
-          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간)', label: 'AutoDL 가격 확인하기 →' },
+          { url: 'https://www.autodl.com', productName: 'AutoDL', productCategory: 'cloud-gpu', priceRange: '¥1.68/시간부터 (~$0.25/시간, 추적 사이트, 2026년 4월 21일)', label: 'AutoDL 가격 확인하기 →' },
           { url: 'https://www.alibabacloud.com', productName: 'Alibaba Cloud PAI', productCategory: 'cloud-gpu', label: 'Alibaba Cloud 혜택 보기 →' },
           { url: 'https://cloud.tencent.com/product/gpu', productName: 'Tencent Cloud TI Platform', productCategory: 'cloud-gpu', priceRange: '¥3.72/시간부터', label: 'Tencent Cloud 체험하기 →' },
         ],
@@ -3821,9 +3821,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'see-also',
         title: '관련 가이드',
         items: [
-          '서양 클라우드 GPU 비교: /local-llms/cloud-gpu-rental-comparison-2026',
-          'Qwen 배포 가이드: /power-local-llm/qwen-local-deployment-complete-guide-2026',
-          '비용 계산기 (직접 구축 vs 렌탈): /local-llms/local-llm-cost-calculator-build-vs-rent-2026',
+          '서양 클라우드 GPU 비교: /ko/local-llms/cloud-gpu-rental-comparison-2026',
+          'Qwen 배포 가이드: /ko/power-local-llm/qwen-local-deployment-complete-guide-2026',
+          '비용 계산기 (직접 구축 vs 렌탈): /ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026',
           '[EU GDPR 클라우드 GPU 옵션 2026](/ko/local-llms/eu-cloud-gpu-gdpr-2026) -- EU GDPR 클라우드 GPU 옵션',
           '[로컬 LLM vs 클라우드 GPU 비용 비교](/ko/local-llms/local-llm-vs-cloud-gpu-cost) -- 로컬 LLM vs 클라우드 GPU 비용',
           '[LLM 제공업체 GDPR 위험 비교 2026](/ko/local-llms/gdpr-llm-risk-comparison-2026) -- LLM 제공업체 GDPR 위험 비교',
@@ -3835,9 +3835,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '어떤 중국 클라우드 GPU 공급자가 가장 저렴합니까?', a: '읽은 요금 기준으로는 AutoDL입니다. A100 80 GB는 제3자 추적 사이트(최근 확인일 2026년 4월 21일) 기준 ¥5.98/시간이고, Tencent Cloud TI 정가에서는 A100 1장이 ¥31.50/시간입니다(페이지 갱신일 2026년 11월 26일). Alibaba Cloud는 읽은 페이지에 GPU별 가격을 싣지 않습니다. 서비스 유형(커뮤니티형 GPU 대여와 관리형 플랫폼)이 달라 요금을 그대로 비교할 수 없습니다. AutoDL은 초 단위로 과금하며 계약이 필요 없습니다. → [AutoDL 현재 GPU 가격 확인](https://www.autodl.com)' },
           { q: '어떤 중국 클라우드 GPU 공급자가 Qwen에 가장 적합합니까?', a: 'Alibaba Cloud PAI입니다. 위 표에서 PAI-EAS는 같은 하드웨어에서 Qwen 모델을 표준 Ollama보다 20–30% 빠르게 실행했습니다. Alibaba의 BladeLLM 문서(2026년 12월 23일에 읽은 내용)는 Alibaba Cloud PAI 팀이 개발하고 Qwen 시리즈에 최적화한 추론 엔진을 설명합니다. → [Alibaba Cloud 혜택 보기](https://www.alibabacloud.com)' },
-          { q: '중국 외부에서 Alibaba Cloud GPU를 사용할 수 있습니까?', a: '예. Alibaba Cloud International([alibabacloud.com](https://www.alibabacloud.com))은 해외 신용카드(Visa, Mastercard, American Express. Alibaba 결제 안내 기준, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다름)를 게재하고 영어 콘솔을 제공합니다. AutoDL 충전 페이지에는 WeChat, Alipay, 은행 송금이 나오고 Alibaba Cloud와 Tencent Cloud의 국내 포털은 중국 은행 카드나 Alipay를 전제로 하므로, PromptQuorum의 판단으로는 중국 밖 사용자에게 세 곳 중 가장 시작하기 쉽습니다. International 포털과 중국 국내 포털은 계정이 별개이며 가격이 다를 수 있습니다. → [Alibaba Cloud 혜택 보기](https://www.alibabacloud.com)' },
+          { q: '중국 외부에서 Alibaba Cloud GPU를 사용할 수 있습니까?', a: '예. Alibaba Cloud International([alibabacloud.com](https://www.alibabacloud.com))은 해외 신용카드(Visa, Mastercard, American Express. Alibaba 결제 안내 기준, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다름)를 게재하고 영어 콘솔을 제공합니다. AutoDL 충전 페이지에는 WeChat, Alipay, 은행 송금이 나오고 Alibaba Cloud와 Tencent Cloud의 국내 포털은 중국 은행 카드나 Alipay를 전제로 하므로, PromptQuorum의 판단으로는 중국 밖 사용자에게 세 곳 중 가장 시작하기 쉽습니다. → [Alibaba Cloud 혜택 보기](https://www.alibabacloud.com)' },
           { q: '중국 은행 계좌가 없는 외국인이 AutoDL이나 Tencent Cloud를 이용하려면 Alipay로 어떻게 결제합니까?', a: '중국 은행 계좌는 필요하지 않습니다. 여권과 해외 전화번호로 Alipay 앱에 가입한 뒤, 사용 가능한 해외 Visa 또는 Mastercard 카드를 직접 연결하면 됩니다. 카드가 사용 가능한지는 Alipay 앱의 현재 규칙에 따라 결정됩니다. 카드 직접 연결이 실패하는 경우, Alipay의 TourCard 옵션을 이용해 해외 카드로 90일간 유효한 Alipay 잔액을 충전할 수 있습니다. 이렇게 설정하면 Alipay는 AutoDL과 Tencent Cloud의 국내 결제에서 중국 은행 카드와 동일하게 작동합니다. 다만 이는 결제 문제만 해결할 뿐 영문 콘솔은 제공하지 않습니다 — 영문 콘솔이 필요하면 대신 [Alibaba Cloud International](https://www.alibabacloud.com)을 이용하십시오.' },
-          { q: 'AutoDL은 프로덕션 추론에 충분히 신뢰할 수 있습니까?', a: 'AutoDL은 연구와 개발용으로 자리매김하고 있습니다. 과금 문서(2026년 12월 23일에 읽은 내용)에는 SLA 설명이 없고, 선불 플랜을 구매하지 않으면 종료 후 GPU가 확보되지 않습니다. 가용성 보장이 필요한 프로덕션 추론에는 Alibaba Cloud PAI나 Tencent Cloud TI의 서비스 약관을 비교하세요. AutoDL은 중단이 허용되는 파인튜닝, 개발, 비용에 민감한 배치 처리에 맞습니다.' },
+          { q: 'AutoDL은 프로덕션 추론에 충분히 신뢰할 수 있습니까?', a: 'AutoDL의 과금 문서(2026년 12월 23일에 읽은 내용)에는 SLA 설명이 없고, 선불 플랜을 구매하지 않으면 종료 후 GPU가 확보되지 않습니다. 가용성 보장이 필요한 프로덕션 추론에는 Alibaba Cloud PAI나 Tencent Cloud TI의 서비스 약관을 비교하세요. AutoDL은 중단이 허용되는 파인튜닝, 개발, 비용에 민감한 배치 처리에 맞습니다.' },
           { q: 'Alibaba Cloud의 Qwen 추론은 직접 Ollama를 실행하는 것과 어떻게 다릅니까?', a: 'Alibaba Cloud PAI-EAS는 동급 하드웨어에서 Qwen을 표준 Ollama보다 20–30% 빠르게 실행합니다. 이는 동일한 A100 80 GB / Qwen2.5-72B 구성에서 커뮤니티가 보고한 벤치마크에 따른 것이며 PromptQuorum의 독립 벤치마크가 아닙니다. Alibaba의 BladeLLM 문서(2026년 12월 23일에 읽은 내용)는 Alibaba Cloud PAI 팀이 개발하고 Qwen 시리즈에 최적화한 엔진이 "더 높은 성능과 더 낮은 GPU 메모리 사용량을 달성할 수 있다"고 설명하지만 수치는 제시하지 않습니다.' },
           { q: '중국 클라우드 GPU를 테스트할 수 있는 무료 티어가 있습니까?', a: 'AutoDL 쿠폰 문서(2026년 12월 23일에 읽은 내용)는 신규 사용자에게 30일 멤버십을 설명하고, 제3자 추적 사이트는 ¥10 크레딧을 싣고 있습니다. Alibaba Cloud와 Tencent Cloud는 때때로 신규 계정용 크레딧을 제공합니다(가입 페이지에서 현재 혜택을 확인하세요. 금액은 바뀌며 보장되지 않습니다). 읽은 페이지에는 영구 무료 GPU 티어에 대한 설명이 없으며 GPU 사용은 종량제로 과금됩니다.' },
           { q: '중국 클라우드 플랫폼에서 Qwen2.5-72B에 가장 적합한 GPU는 무엇입니까?', a: '단일 카드 Qwen2.5-72B 추론에는 4비트 양자화로 A100 80 GB를 쓰는 것이 일반적입니다(Q4_K_M 가중치는 약 43.5 GB이며 KV 캐시가 추가됩니다). BF16 가중치는 약 145 GB가 필요해 80 GB 카드 2장 이상이 필요합니다. 40 GB 카드에는 Q4_K_M 가중치가 들어가지 않습니다. H100 80 GB는 A100 80 GB보다 25–35% 빠르지만 시간당 비용이 2–2.5배 더 높습니다 — 지속적인 고처리량 프로덕션 워크로드에만 프리미엄 가치가 있습니다.' },
@@ -3850,7 +3850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '2026-12-23: 전면 갱신. AutoDL 자체 가격표가 로그인을 요구하므로 AutoDL 요금은 제3자 추적 사이트 yangmao.ai를 출처로 바꿨습니다. Tencent Cloud TI 정가(페이지 갱신일 2026년 11월 26일)와 Alibaba·Tencent의 가격 공지를 추가했고, AutoDL 스팟 인스턴스와 심야 할인 서술(AutoDL 과금 문서에는 없음), 출처 없는 Alibaba·Tencent의 A100/H100 가격 범위, DAMO Academy 관련 서술을 삭제했습니다. USD 환산을 ¥6.71/USD로, A100 80 GB의 7일 수치를 바로잡았고 AutoDL 과금·충전 규칙, 중국 본토 밖 리전, Tencent A100 비용 행을 추가했습니다.',
           '2026-08-25: 전면 구조 개편 — 공급자 비교 표, 가격/Qwen 성능/설정/결론 섹션에 AutoDL·Alibaba·Tencent CTA 추가, GPU 가격표에 "최적 선택" 열 추가, 시간당/24시간/7일 비용 예상 섹션 추가, FAQ 2개 신규 추가. 업데이트 등급을 semi_annual에서 monthly로 수정.',
-          '2026-11-19: 전면 갱신. AutoDL 공식 가격 페이지 및 독립 집계 사이트(yangmao.ai, 2026-04-21 확인)와 가격을 재대조했습니다 — H100 80 GB가 ¥11.98/시간에서 ¥12.98/시간으로 상승(시간당/24시간/7일 표 모두 갱신); RTX 3090/4090과 A100 40/80 GB는 변동 없음. 출처가 확인된 시장 맥락을 추가했습니다: Alibaba Cloud가 2026-04-18부터 여러 컴퓨팅 상품 가격을 5–34% 인상했고, Tencent Cloud가 2026-05-09부터 AI 컴퓨팅 정가를 5% 인상했습니다(출처: TrendForce, 2026-04-17). 중국 H100 대여 가격은 2025년 10월 이후 20–30% 상승한 것으로 보고됩니다. 9개 언어 모두에서 designSkin: hub를 확인했습니다. GSC 검토: 이 언어의 검색 쿼리 볼륨이 데이터 기반 제목/메타 변경을 정당화하기에 부족하여 변경하지 않았습니다.',
+          '2026-11-19: 전면 갱신. AutoDL 공식 가격 페이지 및 독립 집계 사이트(yangmao.ai, 추적 사이트 최근 확인일 2026-04-21)와 가격을 재대조했습니다 — H100 80 GB가 ¥11.98/시간에서 ¥12.98/시간으로 상승(시간당/24시간/7일 표 모두 갱신); RTX 3090/4090과 A100 40/80 GB는 변동 없음. 출처가 있는 시장 맥락을 추가했습니다: Alibaba Cloud가 2026-04-18부터 여러 컴퓨팅 상품 가격을 5–34% 인상했고, Tencent Cloud가 2026-05-09부터 AI 컴퓨팅 정가를 5% 인상했습니다(출처: TrendForce, 2026-04-17). 9개 언어 모두에 designSkin: hub를 설정했습니다. GSC 검토: 이 언어의 검색 쿼리 볼륨이 데이터 기반 제목/메타 변경을 정당화하기에 부족하여 변경하지 않았습니다.',
           '2026-05-26: 최초 게시. 가격은 2026년 5월 AutoDL, Alibaba Cloud, Tencent Cloud 콘솔에서 수집되었습니다. 성능 벤치마크는 A100 80 GB 인스턴스에서 측정되었습니다.',
           '다음 검토 예정: 2027-04-01',
         ],
@@ -3885,7 +3885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              '예. Alibaba Cloud International([alibabacloud.com](https://www.alibabacloud.com))은 해외 신용카드(Visa, Mastercard, American Express. Alibaba 결제 안내 기준, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다름)를 게재하고 영어 콘솔을 제공합니다. AutoDL 충전 페이지에는 WeChat, Alipay, 은행 송금이 나오고 Alibaba Cloud와 Tencent Cloud의 국내 포털은 중국 은행 카드나 Alipay를 전제로 하므로, PromptQuorum의 판단으로는 중국 밖 사용자에게 세 곳 중 가장 시작하기 쉽습니다. International 포털과 중국 국내 포털은 계정이 별개이며 가격이 다를 수 있습니다. → [Alibaba Cloud 혜택 보기](https://www.alibabacloud.com)',
+              '예. Alibaba Cloud International([alibabacloud.com](https://www.alibabacloud.com))은 해외 신용카드(Visa, Mastercard, American Express. Alibaba 결제 안내 기준, 2026년 12월 23일에 읽은 내용, 제공 여부는 리전마다 다름)를 게재하고 영어 콘솔을 제공합니다. AutoDL 충전 페이지에는 WeChat, Alipay, 은행 송금이 나오고 Alibaba Cloud와 Tencent Cloud의 국내 포털은 중국 은행 카드나 Alipay를 전제로 하므로, PromptQuorum의 판단으로는 중국 밖 사용자에게 세 곳 중 가장 시작하기 쉽습니다. → [Alibaba Cloud 혜택 보기](https://www.alibabacloud.com)',
           },
         },
         {
@@ -3903,7 +3903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           acceptedAnswer: {
             '@type': 'Answer',
             text:
-              'AutoDL은 연구와 개발용으로 자리매김하고 있습니다. 과금 문서(2026년 12월 23일에 읽은 내용)에는 SLA 설명이 없고, 선불 플랜을 구매하지 않으면 종료 후 GPU가 확보되지 않습니다. 가용성 보장이 필요한 프로덕션 추론에는 Alibaba Cloud PAI나 Tencent Cloud TI의 서비스 약관을 비교하세요. AutoDL은 중단이 허용되는 파인튜닝, 개발, 비용에 민감한 배치 처리에 맞습니다.',
+              'AutoDL의 과금 문서(2026년 12월 23일에 읽은 내용)에는 SLA 설명이 없고, 선불 플랜을 구매하지 않으면 종료 후 GPU가 확보되지 않습니다. 가용성 보장이 필요한 프로덕션 추론에는 Alibaba Cloud PAI나 Tencent Cloud TI의 서비스 약관을 비교하세요. AutoDL은 중단이 허용되는 파인튜닝, 개발, 비용에 민감한 배치 처리에 맞습니다.',
           },
         },
         {

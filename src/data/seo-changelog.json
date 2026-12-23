@@ -127881,7 +127881,7 @@
       {
         "field": "metaDescription (en)",
         "old": "AutoDL GPU pricing 2026: A100 80GB from ¥5.98/hr (~$0.82), RTX 4090 from ¥2.68/hr — cheapest China GPU cloud vs Alibaba Cloud PAI and Tencent Cloud TI.",
-        "new": "Alibaba Cloud GPU pricing vs Tencent Cloud TI and AutoDL: A100, RTX 4090 and H100 rates in ¥ and USD, read on 23 December 2026, with price-rise notices."
+        "new": "Alibaba Cloud GPU pricing vs Tencent Cloud TI and AutoDL: A100, RTX 4090, H100 rates in ¥ and USD (AutoDL via a third-party tracker), plus price rises."
       },
       {
         "field": "seoTitle (zh)",
@@ -127889,7 +127889,7 @@
         "new": "AutoDL价格2026：A100对比阿里云与腾讯云"
       }
     ],
-    "reason": "Full refresh 2026-12-23: GSC en 28d 2,546 imp / 10 clicks / pos 5.87; top head queries 'alibaba cloud gpu pricing' (90d 100 imp, pos 7.9, 0 clicks) and 'alibaba gpu pricing' had the page title led by AutoDL. EN seoTitle now leads with Alibaba Cloud GPU pricing; meta carries the read date and price-rise notices. ZH: 'autodl 包年包月 规则 gpu 预留' (90d 350 imp, pos 6.7) now answered by a new billing FAQ. Prices replaced with dated read-forms; unsupported spot, credit and DAMO claims removed; 18 heroes replaced.",
+    "reason": "Full refresh 2026-12-23: GSC en 28d 2,546 imp / 10 clicks / pos 5.87; top head queries 'alibaba cloud gpu pricing' (90d 100 imp, pos 7.9, 0 clicks) and 'alibaba gpu pricing' had the page title led by AutoDL. EN seoTitle now leads with Alibaba Cloud GPU pricing; meta carries the price-rise notices and names the third-party tracker for AutoDL rates. ZH: 'autodl 包年包月 规则 gpu 预留' (90d 350 imp, pos 6.7) now answered by a new billing FAQ. Prices replaced with dated read-forms; unsupported spot, credit and DAMO claims removed; 18 heroes replaced.",
     "queries": [
       "alibaba cloud gpu pricing",
       "alibaba gpu pricing",
