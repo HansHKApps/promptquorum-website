@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: 'Which Home Assistant Integrations Exist for Balcony Solar Hardware?',
         content: [
-          '**Three integration styles are in use: a built-in Home Assistant integration (APsystems EZ-series Wi-Fi microinverters, local polling), a vendor-maintained local integration (Anker SOLIX, over Modbus TCP, selected products only), and community integrations installed through HACS (for example Zendure-HA, maintainer not confirmed by PromptQuorum) that may rely on an app token or on the vendor\'s cloud.** Which one applies depends on the exact product, so check the integration\'s own documentation before you buy.',
+          '**Three integration styles are in use: a built-in Home Assistant integration (APsystems EZ-series Wi-Fi microinverters, local polling), a vendor-maintained local integration (Anker SOLIX, over Modbus TCP, selected products only), and integrations installed through HACS (for example Zendure-HA, maintainer not confirmed by PromptQuorum) that may rely on an app token or on the vendor\'s cloud.** Which one applies depends on the exact product, so check the integration\'s own documentation before you buy.',
         ],
         items: [
           'APsystems: the [built-in Home Assistant integration](https://www.home-assistant.io/integrations/apsystems/) reads EZ-series Wi-Fi microinverters over your local network ("local polling"). The local API must be enabled and set to run continuously in the APsystems app first.',
@@ -268,7 +268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: 'Welche Home-Assistant-Integrationen gibt es für Balkonkraftwerk-Hardware?',
         content: [
-          '**Es sind drei Integrationsarten im Einsatz: eine in Home Assistant eingebaute Integration (WLAN-Mikrowechselrichter der APsystems-EZ-Serie, lokales Polling), eine vom Hersteller gepflegte lokale Integration (Anker SOLIX, über Modbus TCP, nur ausgewählte Produkte) und Community-Integrationen über HACS (zum Beispiel Zendure-HA, Betreuer von PromptQuorum nicht bestätigt), die auf ein App-Token oder die Hersteller-Cloud angewiesen sein können.** Welche Art zutrifft, hängt vom genauen Produkt ab; prüfen Sie daher vor dem Kauf die Dokumentation der jeweiligen Integration.',
+          '**Es sind drei Integrationsarten im Einsatz: eine in Home Assistant eingebaute Integration (WLAN-Mikrowechselrichter der APsystems-EZ-Serie, lokales Polling), eine vom Hersteller gepflegte lokale Integration (Anker SOLIX, über Modbus TCP, nur ausgewählte Produkte) und über HACS installierte Integrationen (zum Beispiel Zendure-HA, Betreuer von PromptQuorum nicht bestätigt), die auf ein App-Token oder die Hersteller-Cloud angewiesen sein können.** Welche Art zutrifft, hängt vom genauen Produkt ab; prüfen Sie daher vor dem Kauf die Dokumentation der jeweiligen Integration.',
         ],
         items: [
           'APsystems: Die [in Home Assistant eingebaute Integration](https://www.home-assistant.io/integrations/apsystems/) liest WLAN-Mikrowechselrichter der EZ-Serie über Ihr lokales Netzwerk aus („Local Polling"). Zuvor muss die lokale API in der APsystems-App aktiviert und auf Dauerbetrieb gestellt werden.',
@@ -438,7 +438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: '¿Qué integraciones de Home Assistant existen para el hardware de solar de balcón?',
         content: [
-          '**Hay tres tipos de integración en uso: una integración incluida en Home Assistant (microinversores Wi-Fi de la serie EZ de APsystems, sondeo local), una integración local mantenida por el fabricante (Anker SOLIX, por Modbus TCP, solo productos seleccionados) e integraciones de la comunidad instaladas con HACS (por ejemplo Zendure-HA, mantenedor no confirmado por PromptQuorum) que pueden depender de un token de la app o de la nube del fabricante.** Cuál se aplica depende del producto exacto, así que revisa la documentación de la integración antes de comprar.',
+          '**Hay tres tipos de integración en uso: una integración incluida en Home Assistant (microinversores Wi-Fi de la serie EZ de APsystems, sondeo local), una integración local mantenida por el fabricante (Anker SOLIX, por Modbus TCP, solo productos seleccionados) e integraciones instaladas con HACS (por ejemplo Zendure-HA, mantenedor no confirmado por PromptQuorum) que pueden depender de un token de la app o de la nube del fabricante.** Cuál se aplica depende del producto exacto, así que revisa la documentación de la integración antes de comprar.',
         ],
         items: [
           'APsystems: la [integración incluida en Home Assistant](https://www.home-assistant.io/integrations/apsystems/) lee los microinversores Wi-Fi de la serie EZ a través de tu red local («local polling»). Antes hay que activar la API local en la app de APsystems y configurarla para que funcione de forma continua.',
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: 'Quais integrações do Home Assistant existem para o hardware de energia solar de varanda?',
         content: [
-          '**Há três tipos de integração em uso: uma integração incluída no Home Assistant (microinversores Wi-Fi da série EZ da APsystems, polling local), uma integração local mantida pelo fabricante (Anker SOLIX, via Modbus TCP, apenas produtos selecionados) e integrações da comunidade instaladas pelo HACS (por exemplo, Zendure-HA, mantenedor não confirmado pela PromptQuorum) que podem depender de um token do app ou da nuvem do fabricante.** Qual delas vale depende do produto exato, então confira a documentação da integração antes de comprar.',
+          '**Há três tipos de integração em uso: uma integração incluída no Home Assistant (microinversores Wi-Fi da série EZ da APsystems, polling local), uma integração local mantida pelo fabricante (Anker SOLIX, via Modbus TCP, apenas produtos selecionados) e integrações instaladas pelo HACS (por exemplo, Zendure-HA, mantenedor não confirmado pela PromptQuorum) que podem depender de um token do app ou da nuvem do fabricante.** Qual delas vale depende do produto exato, então confira a documentação da integração antes de comprar.',
         ],
         items: [
           'APsystems: a [integração incluída no Home Assistant](https://www.home-assistant.io/integrations/apsystems/) lê os microinversores Wi-Fi da série EZ pela sua rede local ("local polling"). Antes, a API local precisa ser ativada no app da APsystems e configurada para funcionar continuamente.',
@@ -778,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: 'ما تكاملات Home Assistant المتاحة لأجهزة الطاقة الشمسية للشرفة؟',
         content: [
-          '**هناك ثلاثة أنواع من التكامل قيد الاستخدام: تكامل مدمج في Home Assistant (عاكسات APsystems الصغيرة من سلسلة EZ عبر Wi-Fi مع الاستعلام المحلي)، وتكامل محلي يتولى الصانع صيانته (Anker SOLIX عبر Modbus TCP لمنتجات محددة فقط)، وتكاملات المجتمع المثبّتة عبر HACS (مثل Zendure-HA، ولم تؤكد PromptQuorum الجهة المشرفة عليه) وقد تعتمد على رمز التطبيق أو على سحابة الصانع.** يعتمد النوع المنطبق على المنتج المحدد، لذا راجع وثائق التكامل نفسه قبل الشراء.',
+          '**هناك ثلاثة أنواع من التكامل قيد الاستخدام: تكامل مدمج في Home Assistant (عاكسات APsystems الصغيرة من سلسلة EZ عبر Wi-Fi مع الاستعلام المحلي)، وتكامل محلي يتولى الصانع صيانته (Anker SOLIX عبر Modbus TCP لمنتجات محددة فقط)، وتكاملات مثبّتة عبر HACS (مثل Zendure-HA، ولم تؤكد PromptQuorum الجهة المشرفة عليه) وقد تعتمد على رمز التطبيق أو على سحابة الصانع.** يعتمد النوع المنطبق على المنتج المحدد، لذا راجع وثائق التكامل نفسه قبل الشراء.',
         ],
         items: [
           'APsystems: [التكامل المدمج في Home Assistant](https://www.home-assistant.io/integrations/apsystems/) يقرأ عاكسات EZ الصغيرة عبر Wi-Fi من خلال شبكتك المحلية ("local polling"). يجب أولاً تفعيل واجهة API المحلية في تطبيق APsystems وضبطها على العمل المستمر.',
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: 'バルコニーソーラー機器向けにどんなHome Assistant連携がありますか？',
         content: [
-          '**連携の形は3種類です。Home Assistantに組み込まれた連携（APsystems EZシリーズのWi-Fiマイクロインバーター、ローカルポーリング）、メーカーが保守するローカル連携（Anker SOLIX、Modbus TCP経由、一部の製品のみ）、そしてHACS経由で導入するコミュニティ連携（例：Zendure-HA。メンテナーはPromptQuorumでは未確認）で、後者はアプリのトークンやメーカーのクラウドに依存する場合があります。** どれに当てはまるかは製品ごとに異なるため、購入前に各連携のドキュメントを確認してください。',
+          '**連携の形は3種類です。Home Assistantに組み込まれた連携（APsystems EZシリーズのWi-Fiマイクロインバーター、ローカルポーリング）、メーカーが保守するローカル連携（Anker SOLIX、Modbus TCP経由、一部の製品のみ）、そしてHACS経由で導入する連携（例：Zendure-HA。メンテナーはPromptQuorumでは未確認）で、後者はアプリのトークンやメーカーのクラウドに依存する場合があります。** どれに当てはまるかは製品ごとに異なるため、購入前に各連携のドキュメントを確認してください。',
         ],
         items: [
           'APsystems：[Home Assistant組み込みの連携](https://www.home-assistant.io/integrations/apsystems/)は、EZシリーズのWi-Fiマイクロインバーターをローカルネットワーク経由で読み取ります（「local polling」）。事前にAPsystemsアプリでローカルAPIを有効にし、常時動作に設定する必要があります。',
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: '阳台光伏设备有哪些Home Assistant集成？',
         content: [
-          '**目前有三种集成方式：Home Assistant内置集成（APsystems EZ系列Wi-Fi微型逆变器，本地轮询）、厂商维护的本地集成（Anker SOLIX，通过Modbus TCP，仅限部分产品），以及通过HACS安装的社区集成（例如Zendure-HA，维护者PromptQuorum未能确认），后者可能依赖应用令牌或厂商云。** 具体属于哪一种取决于产品型号，购买前请先查阅对应集成的文档。',
+          '**目前有三种集成方式：Home Assistant内置集成（APsystems EZ系列Wi-Fi微型逆变器，本地轮询）、厂商维护的本地集成（Anker SOLIX，通过Modbus TCP，仅限部分产品），以及通过HACS安装的集成（例如Zendure-HA，维护者PromptQuorum未能确认），后者可能依赖应用令牌或厂商云。** 具体属于哪一种取决于产品型号，购买前请先查阅对应集成的文档。',
         ],
         items: [
           'APsystems：[Home Assistant内置集成](https://www.home-assistant.io/integrations/apsystems/)通过本地网络读取EZ系列Wi-Fi微型逆变器（“local polling”）。需先在APsystems应用中启用本地API，并设为持续运行。',
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: 'Quelles intégrations Home Assistant existent pour le matériel de solaire de balcon ?',
         content: [
-          '**Trois types d\'intégration sont utilisés : une intégration native de Home Assistant (micro-onduleurs Wi-Fi de la série EZ d\'APsystems, interrogation locale), une intégration locale maintenue par le fabricant (Anker SOLIX, via Modbus TCP, produits sélectionnés uniquement) et des intégrations communautaires installées via HACS (par exemple Zendure-HA, mainteneur non confirmé par PromptQuorum) qui peuvent dépendre d\'un jeton d\'application ou du cloud du fabricant.** Le cas applicable dépend du produit exact ; consultez donc la documentation de l\'intégration avant d\'acheter.',
+          '**Trois types d\'intégration sont utilisés : une intégration native de Home Assistant (micro-onduleurs Wi-Fi de la série EZ d\'APsystems, interrogation locale), une intégration locale maintenue par le fabricant (Anker SOLIX, via Modbus TCP, produits sélectionnés uniquement) et des intégrations installées via HACS (par exemple Zendure-HA, mainteneur non confirmé par PromptQuorum) qui peuvent dépendre d\'un jeton d\'application ou du cloud du fabricant.** Le cas applicable dépend du produit exact ; consultez donc la documentation de l\'intégration avant d\'acheter.',
         ],
         items: [
           'APsystems : l\'[intégration native de Home Assistant](https://www.home-assistant.io/integrations/apsystems/) lit les micro-onduleurs Wi-Fi de la série EZ via votre réseau local (« local polling »). L\'API locale doit d\'abord être activée dans l\'application APsystems et réglée en fonctionnement continu.',
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'local-integrations',
         title: '발코니 태양광 장비에는 어떤 Home Assistant 연동이 있습니까?',
         content: [
-          '**현재 사용되는 연동 방식은 세 가지입니다. Home Assistant에 내장된 연동(APsystems EZ 시리즈 Wi-Fi 마이크로인버터, 로컬 폴링), 제조사가 유지보수하는 로컬 연동(Anker SOLIX, Modbus TCP 방식, 일부 제품만 해당), 그리고 HACS로 설치하는 커뮤니티 연동(예: Zendure-HA, 유지관리자는 PromptQuorum이 확인하지 못함)이며, 마지막 방식은 앱 토큰이나 제조사 클라우드에 의존할 수 있습니다.** 어느 방식에 해당하는지는 제품마다 다르므로 구매 전에 해당 연동의 문서를 확인하십시오.',
+          '**현재 사용되는 연동 방식은 세 가지입니다. Home Assistant에 내장된 연동(APsystems EZ 시리즈 Wi-Fi 마이크로인버터, 로컬 폴링), 제조사가 유지보수하는 로컬 연동(Anker SOLIX, Modbus TCP 방식, 일부 제품만 해당), 그리고 HACS로 설치하는 연동(예: Zendure-HA, 유지관리자는 PromptQuorum이 확인하지 못함)이며, 마지막 방식은 앱 토큰이나 제조사 클라우드에 의존할 수 있습니다.** 어느 방식에 해당하는지는 제품마다 다르므로 구매 전에 해당 연동의 문서를 확인하십시오.',
         ],
         items: [
           'APsystems: [Home Assistant 내장 연동](https://www.home-assistant.io/integrations/apsystems/)은 EZ 시리즈 Wi-Fi 마이크로인버터를 로컬 네트워크로 읽어 옵니다("local polling"). 먼저 APsystems 앱에서 로컬 API를 활성화하고 지속 동작으로 설정해야 합니다.',

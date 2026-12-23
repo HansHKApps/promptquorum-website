@@ -25,7 +25,7 @@
 export type LegalStatus =
   | 'Explicitly legal — dedicated simplified regime'
   | 'Legal — falls under general solar rules, no dedicated carve-out'
-  | 'No plug-in-specific regime in the BOE text'
+  | 'No plug-in-specific regime in BOE text (read 2026-12-23)'
   | 'Unregulated / nascent — no explicit permission or prohibition'
   | 'Varies by state/emirate/region';
 
@@ -284,7 +284,7 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Spain',
     code: 'es',
-    legalStatus: 'No plug-in-specific regime in the BOE text',
+    legalStatus: 'No plug-in-specific regime in BOE text (read 2026-12-23)',
     legalStatusNote:
       'The BOE text of RD 244/2019 (read by PromptQuorum on 23 December 2026, https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089) contains no plug-in-specific regime and does not use the words balcony or plug-in. It requires an anti-spill device for zero-export self-consumption (art. 4.1.a), exempts such generation from access and connection permits (art. 7.1.b.i) and sets 800 VA as the threshold above which zero-export generators connect through a dedicated circuit (ITC-BT-40 amendment). Art. 20.1 makes the autonomous communities responsible for registering installations. The text does not say whether a kit needs an installer certificate or a registry entry. General information, not legal advice.',
     powerLimitW: null,

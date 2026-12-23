@@ -133814,7 +133814,7 @@
       {
         "field": "en.metaDescription",
         "old": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market — verified against primary regulatory sources.",
-        "new": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market, read from primary regulatory sources."
+        "new": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market, with the source named for each rule."
       },
       {
         "field": "es.seoTitle",
@@ -133824,7 +133824,7 @@
       {
         "field": "es.metaDescription",
         "old": "Requisitos de registro de energía solar de balcón por país, además del tipo de enchufe y el costo típico del equipo por mercado, verificados con fuentes regulatorias primarias a julio de 2026.",
-        "new": "Requisitos de registro de solar de balcón por país, con tipo de enchufe y costo típico del equipo por mercado, leídos en fuentes regulatorias primarias."
+        "new": "Requisitos de registro de solar de balcón por país, con tipo de enchufe y costo típico del equipo por mercado, con la fuente indicada para cada regla."
       },
       {
         "field": "pt.seoTitle",
@@ -133834,17 +133834,17 @@
       {
         "field": "pt.metaDescription",
         "old": "Requisitos de registro de energia solar de varanda por país, além do tipo de plugue e custo típico do equipamento por mercado — verificados com fontes regulatórias primárias em julho de 2026.",
-        "new": "Requisitos de registro de energia solar de varanda por país, com tipo de plugue e custo típico do equipamento, lidos em fontes regulatórias primárias."
+        "new": "Requisitos de registro de energia solar de varanda por país, com tipo de plugue e custo típico do equipamento, com a fonte indicada para cada regra."
       },
       {
         "field": "ar.metaDescription",
         "old": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، إضافة إلى نوع القابس والتكلفة النموذجية للمعدات حسب السوق — تم التحقق منها مقابل مصادر تنظيمية أولية حتى يوليو 2026.",
-        "new": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، مع نوع القابس وتكلفة المعدات النموذجية لكل سوق، مقروءة من مصادر تنظيمية أولية."
+        "new": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، مع نوع القابس وتكلفة المعدات النموذجية لكل سوق، مع ذكر المصدر لكل قاعدة."
       },
       {
         "field": "ja.metaDescription",
         "old": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源に基づいて検証。",
-        "new": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源から読み取って整理した詳しい解説ガイドです。"
+        "new": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、ルールごとに出典を明記して整理した詳しい解説ガイドです。"
       },
       {
         "field": "zh.seoTitle",
@@ -133854,7 +133854,7 @@
       {
         "field": "zh.metaDescription",
         "old": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——已核对一手监管资料来源。",
-        "new": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——内容读取自各国一手监管资料,并按国家逐项整理成表,便于逐一对照查看各国的注册流程和费用。"
+        "new": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——每条规则均注明来源,并按国家逐项整理成表,便于逐一对照查看各国的注册流程和费用。"
       },
       {
         "field": "fr.seoTitle",
@@ -133864,17 +133864,17 @@
       {
         "field": "fr.metaDescription",
         "old": "Exigences d\\'enregistrement du solaire de balcon par pays, ainsi que le type de prise et le coût matériel habituel par marché — vérifiés auprès de sources réglementaires primaires en juillet 2026.",
-        "new": "Exigences d\\'enregistrement du solaire de balcon par pays, avec type de prise et coût matériel habituel par marché, lues dans des sources réglementaires."
+        "new": "Exigences d\\'enregistrement du solaire de balcon par pays, avec type de prise et coût matériel habituel par marché, source indiquée pour chaque règle."
       },
       {
         "field": "ko.metaDescription",
         "old": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형 및 일반적인 하드웨어 비용을 2026년 7월 기준 1차 규제 자료를 근거로 검증했습니다.",
-        "new": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형, 일반적인 하드웨어 비용을 1차 규제 자료에서 읽고 정리한 가이드입니다."
+        "new": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형, 일반적인 하드웨어 비용을 규칙마다 출처를 밝혀 정리한 가이드입니다."
       },
       {
         "field": "de.metaDescription",
         "old": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt — geprüft anhand primärer Regulierungsquellen.",
-        "new": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt, gelesen in primären Regulierungsquellen und Gesetzen."
+        "new": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt, mit genannter Quelle je Regel."
       }
     ],
     "reason": "trim over-budget titles/metas in all 9 locales, drop verified/month stamp wording",
@@ -134026,6 +134026,36 @@
       "ctr": 0.018910741301059002,
       "period": "28d to 2026-12-23"
     },
+    "deployedAt": null
+  },
+  {
+    "id": "64e18bc3-971d-4579-8ce7-d608374f2ccc",
+    "slug": "/es/balcony-solar/balcony-solar-sizing-yield-payback",
+    "date": "2026-12-23T15:13:29.450Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón por país: límites de panel e inversor, ejemplos de rendimiento con PVGIS y precios fechados.",
+        "new": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón por país: límites de panel e inversor, ejemplos con PVGIS y precios fechados."
+      }
+    ],
+    "reason": "trim over-budget meta description; Spain price-flag wording in body",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b198114f-fe0b-49a8-a1e5-128f60feb1f3",
+    "slug": "/fr/balcony-solar/balcony-solar-sizing-yield-payback",
+    "date": "2026-12-23T15:13:29.502Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Calculateur de dimensionnement et amortissement solaire de balcon (2026)",
+        "new": "Calculateur d'amortissement solaire de balcon (2026)"
+      }
+    ],
+    "reason": "trim over-budget seoTitle",
+    "baseline": null,
     "deployedAt": null
   }
 ]
