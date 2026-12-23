@@ -1381,6 +1381,7 @@ const HUB_THEMES: Array<{
       'notely-voice-review',
       'voiceink-review',
       'superwhisper-review',
+      'vibe-transcribe-review',
       'macparakeet-review',
       'dicta-actnow-review',
       'murmure-review',
