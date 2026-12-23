@@ -68,7 +68,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'The library is free under the MIT licence; the maker\'s [pricing page](https://xberg.io/pricing), read on 23 December 2026, also lists paid self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on request',
           'It is the rebrand of Kreuzberg, rebuilt under a new v1 line, so older Kreuzberg write-ups describe the same engine',
-          'It needs a terminal or code: there is no desktop installer, and the install is one command per language',
+          'It needs a terminal or code: per the installation guide and the v1.5.5 release assets, read on 23 December 2026, there is no desktop installer, and the install is one command per language',
           'Speed and accuracy rankings come from the maker\'s own benchmarks and were not reproduced by PromptQuorum',
           'The docs say some model weights download from Hugging Face on first use and that air-gapped use needs allow_network set to false with a pre-filled cache; they make no statement about telemetry sent to the maker',
         ],
@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Maker: the [imprint](https://xberg.io/imprint), read on 23 December 2026, says Xberg is a product of Kreuzberg, Inc., gives a Berlin, Germany address and names one person as responsible; it lists no registration number',
           'Maker benchmark: the [open-source page](https://xberg.io/open-source#benchmarks) reports a run of 9 October 2026 on 8 PDFs with embedded text and 4 scanned documents; on the text PDFs it lists Xberg at a 22 ms median and 0.987 text fidelity, against 14.5 s and 0.951 for Docling. These are developer-reported figures that PromptQuorum did not reproduce, and the maker notes that some engines have no recorded result',
         ],
-        note: 'The README and the maker\'s [benchmarks](https://xberg.io/open-source#benchmarks) call Xberg the fastest and most precise open-source PDF-to-Markdown engine. Those are vendor claims, not PromptQuorum measurements. The format counts disagree: the README and documentation say 116, the homepage, pricing and open-source pages say 112, and the GitHub description says "100+".',
+        note: 'The README calls Xberg "the fastest, most precise open-source document and PDF-to-Markdown engine"; the maker\'s [benchmark page](https://xberg.io/open-source#benchmarks) does not repeat this, and its own table for the run of 9 October 2026 lists another engine with a lower median time. These are vendor statements, not PromptQuorum measurements. The format counts disagree: the README and documentation say 116, the homepage, pricing and open-source pages say 112, and the GitHub description says "100+".',
       },
       features: {
         id: 'what-xberg-does',
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Get Xberg: Install Commands',
-        content: '**Xberg has no desktop installer: the easiest path is one command for your language or the CLI, and it needs a terminal.** Commands below are from the [installation guide](https://docs.xberg.io/getting-started/installation/).',
+        content: '**Per the installation guide and the v1.5.5 release assets, read on 23 December 2026, Xberg has no desktop installer: the easiest path is one command for your language or the CLI, and it needs a terminal.** Commands below are from the [installation guide](https://docs.xberg.io/getting-started/installation/).',
         columns: ['Option', 'Command or link'],
         rows: [
           { 'Option': 'Website', 'Command or link': '[xberg.io](https://xberg.io)' },
@@ -206,13 +206,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'Can Xberg run as an MCP server?', a: 'The README lists an MCP server next to the CLI and REST API. This review did not run it, so check the docs for the exact start command.' },
-          { q: 'Can I use Xberg in a browser?', a: 'Yes, through the WebAssembly package, which also targets Deno, Cloudflare Workers and Node.js 22 or later. It leaves out the LLM and VLM features.' },
+          { q: 'Can I use Xberg in a browser?', a: 'Per the docs, yes, through the WebAssembly package, which also targets Deno, Cloudflare Workers and Node.js 22 or later. It leaves out the LLM and VLM features. PromptQuorum did not run it in a browser.' },
           { q: 'Does it run on an Intel Mac?', a: 'No. The installation guide, read on 23 December 2026, says Intel Macs are not supported; it covers Apple Silicon (arm64).' },
           { q: 'Should I upload confidential files to the live demo?', a: 'Use a local install for anything sensitive. The maker\'s docs say the demo page processes files in your browser via WebAssembly and that your file never leaves your device; PromptQuorum did not test this or examine network traffic.' },
           { q: 'Is Xberg free to use?', a: 'The open-source library is MIT-licensed, which allows commercial use if you keep the copyright and permission notices (not legal advice; check the LICENSE file). The maker also sells self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on request, per its pricing page read on 23 December 2026.' },
           { q: 'Is Xberg the same as Kreuzberg?', a: 'Per the README, Xberg is the next iteration of Kreuzberg, rebuilt and rebranded under a fresh v1 line. The old kreuzberg-dev/kreuzberg address redirects to xberg-io/xberg, and the kreuzberg-lts repository is archived.' },
-          { q: 'Does Xberg do OCR, and for which languages?', a: 'Yes. The docs list Tesseract, PaddleOCR and other OCR backends. The CLI guide names Tesseract languages by ISO 639-3 code (for example jpn) and PaddleOCR languages by name (for example korean). The Docker guide says the images include Tesseract data for English, Spanish, French, German, Italian, Portuguese, Chinese (simplified and traditional), Japanese, Arabic, Russian and Hindi, and the -best images add jpn_vert, kor, osd and equ. PromptQuorum did not run OCR on Japanese or Korean files.' },
-          { q: 'Does Xberg read Korean HWP files?', a: 'The README lists Hangul .hwp and .hwpx among supported Office document formats, and PromptQuorum did not test them. A [post on braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) dated 3 December 2026 describes a benchmark by the OpenDocKit maintainers in which Kreuzberg, the earlier name, returned no text for any of 44 .hwp and 49 .hwpx test files; try your own files with the current version before relying on it.' },
+          { q: 'Does Xberg do OCR, and for which languages?', a: 'Per the docs, yes: Tesseract, PaddleOCR and other OCR backends are listed. The CLI guide names Tesseract languages by ISO 639-3 code (for example jpn) and PaddleOCR languages by name (for example korean). The Docker guide says the images include Tesseract data for English, Spanish, French, German, Italian, Portuguese, Chinese (simplified and traditional), Japanese, Arabic, Russian and Hindi, and the -best images add jpn_vert, kor, osd and equ. PromptQuorum did not run OCR on Japanese or Korean files.' },
+          { q: 'Does Xberg read Korean HWP files?', a: 'The README lists Hangul .hwp and .hwpx among supported Office document formats, and PromptQuorum did not test them. A [post on braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) dated 3 December 2026 describes a benchmark by the OpenDocKit maintainers in which Kreuzberg 4.10.4, the earlier name and the v4 line, returned no text for any of 44 .hwp and 49 .hwpx test files; PromptQuorum did not test Xberg 1.5.5, so try your own files with the current version before relying on it.' },
           { q: 'Can I use Xberg with Open WebUI?', a: 'A [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in the Open WebUI documentation, noted as not supported by the Open WebUI team, sets Xberg up as an external extraction engine and says it was tested with Xberg 1.5.5. It adds that, from version 1.5.0, Xberg will not accept connections on 0.0.0.0 unless an API token is set. PromptQuorum did not run this setup.' },
           { q: 'Which languages can call Xberg?', a: 'Python, TypeScript and Node.js, WebAssembly, Rust, Go, Java, Kotlin on Android, C#, Ruby, PHP, Elixir, Dart and Flutter, Swift, Zig and C through an FFI.' },
           { q: 'Has PromptQuorum tested Xberg?', a: 'No. This review is based on the official site, documentation, privacy policy, GitHub repository and release data, not on hands-on benchmarks.' },
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Die Bibliothek ist unter der MIT-Lizenz kostenlos; die [Preisseite](https://xberg.io/pricing) des Herstellers (gelesen am 23. Dezember 2026) nennt zusätzlich bezahlte Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US-Dollar pro Monat, jeweils jährlich abgerechnet, dazu Enterprise auf Anfrage',
           'Es ist das Rebranding von Kreuzberg, neu aufgebaut als v1-Linie, daher beschreiben ältere Kreuzberg-Artikel dieselbe Engine',
-          'Es braucht ein Terminal oder Code: Es gibt keinen Desktop-Installer, und die Installation ist ein Befehl pro Sprache',
+          'Es braucht ein Terminal oder Code: laut Installationsanleitung und Release-Dateien von v1.5.5, gelesen am 23. Dezember 2026, gibt es keinen Desktop-Installer, und die Installation ist ein Befehl pro Sprache',
           'Geschwindigkeits- und Genauigkeitsrankings stammen aus den eigenen Benchmarks des Herstellers und wurden von PromptQuorum nicht nachvollzogen',
           'Laut Dokumentation werden einige Modellgewichte bei der ersten Nutzung von Hugging Face geladen, und für den Betrieb ohne Netz muss allow_network auf false stehen und der Cache vorab gefüllt sein; zu Telemetrie an den Hersteller macht sie keine Aussage',
         ],
@@ -330,7 +330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Hersteller: Das [Impressum](https://xberg.io/imprint) (gelesen am 23. Dezember 2026) nennt Xberg ein Produkt von Kreuzberg, Inc., gibt eine Berliner Adresse in Deutschland an und benennt eine verantwortliche Person; eine Registernummer steht dort nicht',
           'Hersteller-Benchmark: Die [Open-Source-Seite](https://xberg.io/open-source#benchmarks) nennt einen Lauf vom 9. Oktober 2026 mit 8 PDFs mit eingebettetem Text und 4 gescannten Dokumenten; bei den Text-PDFs führt sie Xberg mit 22 ms Median und 0,987 Textgenauigkeit auf, Docling mit 14,5 s und 0,951. Das sind Herstellerangaben, die PromptQuorum nicht nachgemessen hat; der Hersteller vermerkt, dass für einige Engines kein Ergebnis vorliegt',
         ],
-        note: 'Das README und die [Benchmarks](https://xberg.io/open-source#benchmarks) des Herstellers bezeichnen Xberg als die schnellste und präziseste Open-Source-Engine für PDF-zu-Markdown. Das sind Herstellerangaben, keine Messungen von PromptQuorum. Die Formatzahlen widersprechen sich: README und Dokumentation nennen 116, Startseite, Preis- und Open-Source-Seite 112, die GitHub-Beschreibung „100+“.',
+        note: 'Das README nennt Xberg „die schnellste, präziseste Open-Source-Engine für Dokumente und PDF-zu-Markdown“; die [Benchmark-Seite](https://xberg.io/open-source#benchmarks) des Herstellers wiederholt das nicht, und ihre eigene Tabelle zum Lauf vom 9. Oktober 2026 führt eine andere Engine mit niedrigerem Median. Das sind Herstellerangaben, keine Messungen von PromptQuorum. Die Formatzahlen widersprechen sich: README und Dokumentation nennen 116, Startseite, Preis- und Open-Source-Seite 112, die GitHub-Beschreibung „100+“.',
       },
       features: {
         id: 'what-xberg-does',
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Xberg beziehen: Installationsbefehle',
-        content: '**Xberg hat keinen Desktop-Installer: Der einfachste Weg ist ein Befehl für Ihre Sprache oder die CLI, und dafür brauchen Sie ein Terminal.** Die Befehle unten stammen aus der [Installationsanleitung](https://docs.xberg.io/getting-started/installation/).',
+        content: '**Laut Installationsanleitung und Release-Dateien von v1.5.5, gelesen am 23. Dezember 2026, hat Xberg keinen Desktop-Installer: Der einfachste Weg ist ein Befehl für Ihre Sprache oder die CLI, und dafür brauchen Sie ein Terminal.** Die Befehle unten stammen aus der [Installationsanleitung](https://docs.xberg.io/getting-started/installation/).',
         columns: ['Option', 'Befehl oder Link'],
         rows: [
           { 'Option': 'Website', 'Befehl oder Link': '[xberg.io](https://xberg.io)' },
@@ -451,13 +451,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Kann Xberg als MCP-Server laufen?', a: 'Das README nennt einen MCP-Server neben CLI und REST-API. Diese Review hat ihn nicht ausgeführt, den genauen Startbefehl entnehmen Sie daher der Dokumentation.' },
-          { q: 'Kann ich Xberg im Browser nutzen?', a: 'Ja, über das WebAssembly-Paket, das auch Deno, Cloudflare Workers und Node.js 22 oder neuer unterstützt. Die LLM- und VLM-Funktionen fehlen dort.' },
+          { q: 'Kann ich Xberg im Browser nutzen?', a: 'Laut Dokumentation ja, über das WebAssembly-Paket, das auch Deno, Cloudflare Workers und Node.js 22 oder neuer unterstützt. Die LLM- und VLM-Funktionen fehlen dort. PromptQuorum hat es nicht im Browser ausgeführt.' },
           { q: 'Läuft es auf einem Intel-Mac?', a: 'Nein. Laut Installationsanleitung (gelesen am 23. Dezember 2026) werden Intel-Macs nicht unterstützt; sie deckt Apple Silicon (arm64) ab.' },
           { q: 'Sollte ich vertrauliche Dateien in die Live-Demo hochladen?', a: 'Nutzen Sie für Sensibles eine lokale Installation. Laut Dokumentation des Herstellers verarbeitet die Demo-Seite Dateien im Browser per WebAssembly, und Ihre Datei verlässt Ihr Gerät nicht; PromptQuorum hat das nicht getestet und den Netzwerkverkehr nicht untersucht.' },
           { q: 'Ist Xberg kostenlos nutzbar?', a: 'Die Open-Source-Bibliothek steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten (keine Rechtsberatung; prüfen Sie die LICENSE-Datei). Der Hersteller verkauft außerdem Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US-Dollar pro Monat, jeweils jährlich abgerechnet, dazu Enterprise auf Anfrage, laut Preisseite (gelesen am 23. Dezember 2026).' },
           { q: 'Ist Xberg dasselbe wie Kreuzberg?', a: 'Laut README ist Xberg die nächste Iteration von Kreuzberg, neu aufgebaut und unter einer frischen v1-Linie umbenannt. Die alte Adresse kreuzberg-dev/kreuzberg leitet auf xberg-io/xberg weiter, und das Repository kreuzberg-lts ist archiviert.' },
-          { q: 'Kann Xberg OCR, und für welche Sprachen?', a: 'Ja. Die Dokumentation nennt Tesseract, PaddleOCR und weitere OCR-Backends. Die CLI-Anleitung benennt Tesseract-Sprachen mit ISO-639-3-Codes (zum Beispiel jpn) und PaddleOCR-Sprachen mit Namen (zum Beispiel korean). Laut Docker-Anleitung enthalten die Images Tesseract-Daten für Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Chinesisch (vereinfacht und traditionell), Japanisch, Arabisch, Russisch und Hindi; die -best-Images ergänzen jpn_vert, kor, osd und equ. PromptQuorum hat kein OCR mit japanischen oder koreanischen Dateien ausgeführt.' },
-          { q: 'Liest Xberg koreanische HWP-Dateien?', a: 'Das README nennt Hangul .hwp und .hwpx unter den unterstützten Office-Formaten; PromptQuorum hat sie nicht getestet. Ein [Beitrag auf braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) vom 3. Dezember 2026 beschreibt einen Benchmark der OpenDocKit-Maintainer, in dem Kreuzberg, der frühere Name, für keine von 44 .hwp- und 49 .hwpx-Testdateien Text lieferte; probieren Sie Ihre eigenen Dateien mit der aktuellen Version aus, bevor Sie sich darauf verlassen.' },
+          { q: 'Kann Xberg OCR, und für welche Sprachen?', a: 'Laut Dokumentation ja: Tesseract, PaddleOCR und weitere OCR-Backends werden genannt. Die CLI-Anleitung benennt Tesseract-Sprachen mit ISO-639-3-Codes (zum Beispiel jpn) und PaddleOCR-Sprachen mit Namen (zum Beispiel korean). Laut Docker-Anleitung enthalten die Images Tesseract-Daten für Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Chinesisch (vereinfacht und traditionell), Japanisch, Arabisch, Russisch und Hindi; die -best-Images ergänzen jpn_vert, kor, osd und equ. PromptQuorum hat kein OCR mit japanischen oder koreanischen Dateien ausgeführt.' },
+          { q: 'Liest Xberg koreanische HWP-Dateien?', a: 'Das README nennt Hangul .hwp und .hwpx unter den unterstützten Office-Formaten; PromptQuorum hat sie nicht getestet. Ein [Beitrag auf braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) vom 3. Dezember 2026 beschreibt einen Benchmark der OpenDocKit-Maintainer, in dem Kreuzberg 4.10.4, der frühere Name und die v4-Linie, für keine von 44 .hwp- und 49 .hwpx-Testdateien Text lieferte; PromptQuorum hat Xberg 1.5.5 nicht getestet, probieren Sie also Ihre eigenen Dateien mit der aktuellen Version aus, bevor Sie sich darauf verlassen.' },
           { q: 'Kann ich Xberg mit Open WebUI nutzen?', a: 'Ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in der Open-WebUI-Dokumentation, das vom Open-WebUI-Team nicht unterstützt wird, richtet Xberg als externe Extraktions-Engine ein und nennt Xberg 1.5.5 als getestete Version. Es sagt außerdem, dass Xberg ab 1.5.0 das Lauschen auf 0.0.0.0 ohne API-Token verweigert. PromptQuorum hat dieses Setup nicht ausgeführt.' },
           { q: 'Aus welchen Sprachen lässt sich Xberg aufrufen?', a: 'Python, TypeScript und Node.js, WebAssembly, Rust, Go, Java, Kotlin unter Android, C#, Ruby, PHP, Elixir, Dart und Flutter, Swift, Zig sowie C über eine FFI.' },
           { q: 'Hat PromptQuorum Xberg getestet?', a: 'Nein. Diese Review beruht auf der offiziellen Website, der Dokumentation, der Datenschutzerklärung, dem GitHub-Repository und den Release-Daten, nicht auf eigenen Benchmarks.' },
@@ -558,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'La biblioteca es gratuita con licencia MIT; la [página de precios](https://xberg.io/pricing) del desarrollador (leída el 23 de diciembre de 2026) lista además planes de pago autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al mes, ambos facturados anualmente, y Enterprise bajo petición',
           'Es el cambio de marca de Kreuzberg, reconstruido bajo una nueva línea v1, así que los artículos antiguos sobre Kreuzberg describen el mismo motor',
-          'Requiere terminal o código: no hay instalador de escritorio y la instalación es un comando por lenguaje',
+          'Requiere terminal o código: según la guía de instalación y los archivos de la versión v1.5.5, leídos el 23 de diciembre de 2026, no hay instalador de escritorio y la instalación es un comando por lenguaje',
           'Los rankings de velocidad y precisión provienen de los benchmarks del propio desarrollador y PromptQuorum no los reprodujo',
           'Según la documentación, algunos pesos de modelos se descargan de Hugging Face en el primer uso, y el uso sin red requiere allow_network en false y una caché rellenada de antemano; no dice nada sobre telemetría enviada al desarrollador',
         ],
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desarrollador: el [aviso legal](https://xberg.io/imprint) (leído el 23 de diciembre de 2026) indica que Xberg es un producto de Kreuzberg, Inc., da una dirección en Berlín, Alemania, y nombra a una persona responsable; no figura número de registro',
           'Benchmark del desarrollador: la [página de código abierto](https://xberg.io/open-source#benchmarks) informa de una ejecución del 9 de octubre de 2026 con 8 PDF con texto incrustado y 4 documentos escaneados; en los PDF con texto indica para Xberg una mediana de 22 ms y una fidelidad de texto de 0,987, frente a 14,5 s y 0,951 de Docling. Son cifras del propio desarrollador que PromptQuorum no reprodujo, y este señala que algunos motores no tienen resultado registrado',
         ],
-        note: 'El README y los [benchmarks](https://xberg.io/open-source#benchmarks) del desarrollador califican a Xberg como el motor de código abierto de PDF a Markdown más rápido y preciso. Son afirmaciones del proveedor, no mediciones de PromptQuorum. Las cifras de formatos no coinciden: el README y la documentación indican 116, la página de inicio, la de precios y la de código abierto indican 112, y la descripción de GitHub dice «100+».',
+        note: 'El README presenta a Xberg como «el motor de código abierto de documentos y PDF a Markdown más rápido y preciso»; la [página de benchmarks](https://xberg.io/open-source#benchmarks) del desarrollador no lo repite y su propia tabla de la ejecución del 9 de octubre de 2026 muestra otro motor con una mediana menor. Son afirmaciones del proveedor, no mediciones de PromptQuorum. Las cifras de formatos no coinciden: el README y la documentación indican 116, la página de inicio, la de precios y la de código abierto indican 112, y la descripción de GitHub dice «100+».',
       },
       features: {
         id: 'what-xberg-does',
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Obtener Xberg: comandos de instalación',
-        content: '**Xberg no tiene instalador de escritorio: la vía más sencilla es un comando para tu lenguaje o la CLI, y requiere una terminal.** Los comandos siguientes proceden de la [guía de instalación](https://docs.xberg.io/getting-started/installation/).',
+        content: '**Según la guía de instalación y los archivos de la versión v1.5.5, leídos el 23 de diciembre de 2026, Xberg no tiene instalador de escritorio: la vía más sencilla es un comando para tu lenguaje o la CLI, y requiere una terminal.** Los comandos siguientes proceden de la [guía de instalación](https://docs.xberg.io/getting-started/installation/).',
         columns: ['Opción', 'Comando o enlace'],
         rows: [
           { 'Opción': 'Sitio web', 'Comando o enlace': '[xberg.io](https://xberg.io)' },
@@ -696,13 +696,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Puede Xberg funcionar como servidor MCP?', a: 'El README menciona un servidor MCP junto a la CLI y la API REST. Esta reseña no lo ejecutó, así que consulta la documentación para ver el comando de inicio exacto.' },
-          { q: '¿Puedo usar Xberg en un navegador?', a: 'Sí, mediante el paquete de WebAssembly, que también funciona en Deno, Cloudflare Workers y Node.js 22 o posterior. No incluye las funciones de LLM y VLM.' },
+          { q: '¿Puedo usar Xberg en un navegador?', a: 'Según la documentación, sí, mediante el paquete de WebAssembly, que también funciona en Deno, Cloudflare Workers y Node.js 22 o posterior. No incluye las funciones de LLM y VLM. PromptQuorum no lo ejecutó en un navegador.' },
           { q: '¿Funciona en un Mac con Intel?', a: 'No. La guía de instalación, leída el 23 de diciembre de 2026, dice que los Mac con Intel no son compatibles; cubre Apple Silicon (arm64).' },
           { q: '¿Debo subir archivos confidenciales a la demo en vivo?', a: 'Usa una instalación local para lo sensible. La documentación del desarrollador dice que la página de demo procesa los archivos en tu navegador con WebAssembly y que tu archivo no sale de tu dispositivo; PromptQuorum no lo probó ni examinó el tráfico de red.' },
           { q: '¿Se puede usar Xberg gratis?', a: 'La biblioteca de código abierto tiene licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso (no es asesoramiento jurídico; revisa el archivo LICENSE). El desarrollador también vende planes autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al mes, ambos facturados anualmente, y Enterprise bajo petición, según su página de precios leída el 23 de diciembre de 2026.' },
           { q: '¿Xberg es lo mismo que Kreuzberg?', a: 'Según el README, Xberg es la siguiente iteración de Kreuzberg, reconstruida y renombrada bajo una nueva línea v1. La antigua dirección kreuzberg-dev/kreuzberg redirige a xberg-io/xberg, y el repositorio kreuzberg-lts está archivado.' },
-          { q: '¿Xberg hace OCR y para qué idiomas?', a: 'Sí. La documentación lista Tesseract, PaddleOCR y otros motores de OCR. La guía de la CLI nombra los idiomas de Tesseract con códigos ISO 639-3 (por ejemplo jpn) y los de PaddleOCR por nombre (por ejemplo korean). Según la guía de Docker, las imágenes incluyen datos de Tesseract para inglés, español, francés, alemán, italiano, portugués, chino (simplificado y tradicional), japonés, árabe, ruso e hindi, y las imágenes -best añaden jpn_vert, kor, osd y equ. PromptQuorum no ejecutó OCR con archivos japoneses ni coreanos.' },
-          { q: '¿Xberg lee archivos HWP coreanos?', a: 'El README incluye Hangul .hwp y .hwpx entre los formatos de Office compatibles, y PromptQuorum no los probó. Una [publicación de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) del 3 de diciembre de 2026 describe un benchmark de los mantenedores de OpenDocKit en el que Kreuzberg, el nombre anterior, no devolvió texto en ninguno de los 44 archivos .hwp ni de los 49 archivos .hwpx de prueba; prueba tus propios archivos con la versión actual antes de fiarte.' },
+          { q: '¿Xberg hace OCR y para qué idiomas?', a: 'Según la documentación, sí: se listan Tesseract, PaddleOCR y otros motores de OCR. La guía de la CLI nombra los idiomas de Tesseract con códigos ISO 639-3 (por ejemplo jpn) y los de PaddleOCR por nombre (por ejemplo korean). Según la guía de Docker, las imágenes incluyen datos de Tesseract para inglés, español, francés, alemán, italiano, portugués, chino (simplificado y tradicional), japonés, árabe, ruso e hindi, y las imágenes -best añaden jpn_vert, kor, osd y equ. PromptQuorum no ejecutó OCR con archivos japoneses ni coreanos.' },
+          { q: '¿Xberg lee archivos HWP coreanos?', a: 'El README incluye Hangul .hwp y .hwpx entre los formatos de Office compatibles, y PromptQuorum no los probó. Una [publicación de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) del 3 de diciembre de 2026 describe un benchmark de los mantenedores de OpenDocKit en el que Kreuzberg 4.10.4, el nombre anterior y la línea v4, no devolvió texto en ninguno de los 44 archivos .hwp ni de los 49 archivos .hwpx de prueba; PromptQuorum no probó Xberg 1.5.5, así que prueba tus propios archivos con la versión actual antes de fiarte.' },
           { q: '¿Puedo usar Xberg con Open WebUI?', a: 'Un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg) en la documentación de Open WebUI, indicado como sin respaldo del equipo de Open WebUI, configura Xberg como motor de extracción externo y dice que se probó con Xberg 1.5.5. También dice que Xberg 1.5.0 o posterior se niega a escuchar en 0.0.0.0 sin un token de API. PromptQuorum no ejecutó esta configuración.' },
           { q: '¿Desde qué lenguajes se puede llamar a Xberg?', a: 'Python, TypeScript y Node.js, WebAssembly, Rust, Go, Java, Kotlin en Android, C#, Ruby, PHP, Elixir, Dart y Flutter, Swift, Zig y C mediante una FFI.' },
           { q: '¿Ha probado PromptQuorum Xberg?', a: 'No. Esta reseña se basa en el sitio oficial, la documentación, la política de privacidad, el repositorio de GitHub y los datos de versiones, no en benchmarks propios.' },
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'La bibliothèque est gratuite sous licence MIT ; la [page tarifs](https://xberg.io/pricing) de l\'éditeur (lue le 23 décembre 2026) liste aussi des formules payantes auto-hébergées : Early Stage à 99 $ US par mois et Pro à 890 $ US par mois, toutes deux facturées annuellement, plus Enterprise sur demande',
           'C\'est le changement de marque de Kreuzberg, reconstruit sous une nouvelle ligne v1 ; les anciens articles sur Kreuzberg décrivent donc le même moteur',
-          'Il faut un terminal ou du code : il n\'existe pas d\'installateur de bureau, et l\'installation tient en une commande par langage',
+          'Il faut un terminal ou du code : d\'après le guide d\'installation et les fichiers de la version v1.5.5, lus le 23 décembre 2026, il n\'existe pas d\'installateur de bureau, et l\'installation tient en une commande par langage',
           'Les classements de vitesse et de précision viennent des benchmarks de l\'éditeur et n\'ont pas été reproduits par PromptQuorum',
           'Selon la documentation, certains poids de modèles sont téléchargés depuis Hugging Face à la première utilisation, et un usage sans réseau exige allow_network à false et un cache rempli à l\'avance ; elle ne dit rien sur une télémétrie envoyée à l\'éditeur',
         ],
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Éditeur : les [mentions légales](https://xberg.io/imprint) (lues le 23 décembre 2026) indiquent que Xberg est un produit de Kreuzberg, Inc., donnent une adresse à Berlin, en Allemagne, et nomment une personne responsable ; aucun numéro d\'immatriculation n\'y figure',
           'Benchmark de l\'éditeur : la [page open source](https://xberg.io/open-source#benchmarks) rapporte une exécution du 9 octobre 2026 sur 8 PDF à texte intégré et 4 documents numérisés ; sur les PDF à texte, elle indique pour Xberg une médiane de 22 ms et une fidélité du texte de 0,987, contre 14,5 s et 0,951 pour Docling. Ces chiffres viennent de l\'éditeur et PromptQuorum ne les a pas reproduits ; l\'éditeur note que certains moteurs n\'ont pas de résultat enregistré',
         ],
-        note: 'Le README et les [benchmarks](https://xberg.io/open-source#benchmarks) de l\'éditeur présentent Xberg comme le moteur open source de PDF vers Markdown le plus rapide et le plus précis. Ce sont des affirmations de l\'éditeur, pas des mesures de PromptQuorum. Les nombres de formats divergent : le README et la documentation indiquent 116, la page d\'accueil, la page tarifs et la page open source indiquent 112, et la description GitHub dit « 100+ ».',
+        note: 'Le README présente Xberg comme « le moteur open source de documents et de PDF vers Markdown le plus rapide et le plus précis » ; la [page de benchmarks](https://xberg.io/open-source#benchmarks) de l\'éditeur ne le reprend pas, et son propre tableau de l\'exécution du 9 octobre 2026 place un autre moteur avec une médiane plus basse. Ce sont des affirmations de l\'éditeur, pas des mesures de PromptQuorum. Les nombres de formats divergent : le README et la documentation indiquent 116, la page d\'accueil, la page tarifs et la page open source indiquent 112, et la description GitHub dit « 100+ ».',
       },
       features: {
         id: 'what-xberg-does',
@@ -864,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Obtenir Xberg : commandes d\'installation',
-        content: '**Xberg n\'a pas d\'installateur de bureau : le chemin le plus simple est une commande pour votre langage ou la CLI, et il faut un terminal.** Les commandes ci-dessous proviennent du [guide d\'installation](https://docs.xberg.io/getting-started/installation/).',
+        content: '**D\'après le guide d\'installation et les fichiers de la version v1.5.5, lus le 23 décembre 2026, Xberg n\'a pas d\'installateur de bureau : le chemin le plus simple est une commande pour votre langage ou la CLI, et il faut un terminal.** Les commandes ci-dessous proviennent du [guide d\'installation](https://docs.xberg.io/getting-started/installation/).',
         columns: ['Option', 'Commande ou lien'],
         rows: [
           { 'Option': 'Site web', 'Commande ou lien': '[xberg.io](https://xberg.io)' },
@@ -941,13 +941,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Xberg peut-il fonctionner comme serveur MCP ?', a: 'Le README mentionne un serveur MCP à côté de la CLI et de l\'API REST. Cet avis ne l\'a pas exécuté ; consultez donc la documentation pour la commande de démarrage exacte.' },
-          { q: 'Puis-je utiliser Xberg dans un navigateur ?', a: 'Oui, via le paquet WebAssembly, qui cible aussi Deno, Cloudflare Workers et Node.js 22 ou plus récent. Il n\'inclut pas les fonctions LLM et VLM.' },
+          { q: 'Puis-je utiliser Xberg dans un navigateur ?', a: 'Selon la documentation, oui, via le paquet WebAssembly, qui cible aussi Deno, Cloudflare Workers et Node.js 22 ou plus récent. Il n\'inclut pas les fonctions LLM et VLM. PromptQuorum ne l\'a pas lancé dans un navigateur.' },
           { q: 'Fonctionne-t-il sur un Mac Intel ?', a: 'Non. Le guide d\'installation, lu le 23 décembre 2026, indique que les Mac Intel ne sont pas pris en charge ; il couvre Apple Silicon (arm64).' },
           { q: 'Dois-je envoyer des fichiers confidentiels à la démo en ligne ?', a: 'Utilisez une installation locale pour tout ce qui est sensible. La documentation de l\'éditeur dit que la page de démo traite les fichiers dans votre navigateur via WebAssembly et que votre fichier ne quitte pas votre appareil ; PromptQuorum ne l\'a pas testé et n\'a pas examiné le trafic réseau.' },
           { q: 'Xberg est-il gratuit ?', a: 'La bibliothèque open source est sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission (ce n\'est pas un conseil juridique ; lisez le fichier LICENSE). L\'éditeur vend aussi des formules auto-hébergées : Early Stage à 99 $ US par mois et Pro à 890 $ US par mois, toutes deux facturées annuellement, plus Enterprise sur demande, selon sa page tarifs lue le 23 décembre 2026.' },
           { q: 'Xberg est-il la même chose que Kreuzberg ?', a: 'Selon le README, Xberg est la prochaine itération de Kreuzberg, reconstruite et rebaptisée sous une nouvelle ligne v1. L\'ancienne adresse kreuzberg-dev/kreuzberg redirige vers xberg-io/xberg, et le dépôt kreuzberg-lts est archivé.' },
-          { q: 'Xberg fait-il de l\'OCR, et pour quelles langues ?', a: 'Oui. La documentation cite Tesseract, PaddleOCR et d\'autres moteurs d\'OCR. Le guide de la CLI nomme les langues Tesseract par code ISO 639-3 (par exemple jpn) et celles de PaddleOCR par nom (par exemple korean). Selon le guide Docker, les images contiennent des données Tesseract pour l\'anglais, l\'espagnol, le français, l\'allemand, l\'italien, le portugais, le chinois (simplifié et traditionnel), le japonais, l\'arabe, le russe et l\'hindi, et les images -best ajoutent jpn_vert, kor, osd et equ. PromptQuorum n\'a pas lancé d\'OCR sur des fichiers japonais ou coréens.' },
-          { q: 'Xberg lit-il les fichiers HWP coréens ?', a: 'Le README cite Hangul .hwp et .hwpx parmi les formats Office pris en charge, et PromptQuorum ne les a pas testés. Un [article de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) daté du 3 décembre 2026 décrit un benchmark des mainteneurs d\'OpenDocKit dans lequel Kreuzberg, l\'ancien nom, n\'a renvoyé aucun texte pour aucun des 44 fichiers .hwp et des 49 fichiers .hwpx de test ; essayez vos propres fichiers avec la version actuelle avant de vous y fier.' },
+          { q: 'Xberg fait-il de l\'OCR, et pour quelles langues ?', a: 'Selon la documentation, oui : Tesseract, PaddleOCR et d\'autres moteurs d\'OCR y sont cités. Le guide de la CLI nomme les langues Tesseract par code ISO 639-3 (par exemple jpn) et celles de PaddleOCR par nom (par exemple korean). Selon le guide Docker, les images contiennent des données Tesseract pour l\'anglais, l\'espagnol, le français, l\'allemand, l\'italien, le portugais, le chinois (simplifié et traditionnel), le japonais, l\'arabe, le russe et l\'hindi, et les images -best ajoutent jpn_vert, kor, osd et equ. PromptQuorum n\'a pas lancé d\'OCR sur des fichiers japonais ou coréens.' },
+          { q: 'Xberg lit-il les fichiers HWP coréens ?', a: 'Le README cite Hangul .hwp et .hwpx parmi les formats Office pris en charge, et PromptQuorum ne les a pas testés. Un [article de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) daté du 3 décembre 2026 décrit un benchmark des mainteneurs d\'OpenDocKit dans lequel Kreuzberg 4.10.4, l\'ancien nom et la ligne v4, n\'a renvoyé aucun texte pour aucun des 44 fichiers .hwp et des 49 fichiers .hwpx de test ; PromptQuorum n\'a pas testé Xberg 1.5.5, essayez donc vos propres fichiers avec la version actuelle avant de vous y fier.' },
           { q: 'Puis-je utiliser Xberg avec Open WebUI ?', a: 'Un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg) de la documentation d\'Open WebUI, signalé comme non pris en charge par l\'équipe Open WebUI, configure Xberg comme moteur d\'extraction externe et indique l\'avoir testé avec Xberg 1.5.5. Il dit aussi que Xberg 1.5.0 ou ultérieur refuse d\'écouter sur 0.0.0.0 sans jeton d\'API. PromptQuorum n\'a pas exécuté cette configuration.' },
           { q: 'Depuis quels langages peut-on appeler Xberg ?', a: 'Python, TypeScript et Node.js, WebAssembly, Rust, Go, Java, Kotlin sur Android, C#, Ruby, PHP, Elixir, Dart et Flutter, Swift, Zig et C via une FFI.' },
           { q: 'PromptQuorum a-t-il testé Xberg ?', a: 'Non. Cet avis s\'appuie sur le site officiel, la documentation, la politique de confidentialité, le dépôt GitHub et les données de version, pas sur des benchmarks réalisés en conditions réelles.' },
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'ライブラリはMITライセンスで無料です。開発元の[料金ページ](https://xberg.io/pricing)（2026年12月23日に読み取った）には、有料のセルフホスト版として月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）も掲載されています',
           'Kreuzbergをリブランドしたもので、v1系として作り直されているため、以前のKreuzbergの記事も同じエンジンを説明しています',
-          'ターミナルまたはコードが必要です。デスクトップ向けインストーラーはなく、導入は言語ごとに1コマンドです',
+          'ターミナルまたはコードが必要です。インストールガイドとv1.5.5のリリースファイルを2026年12月23日に読み取った限り、デスクトップ向けインストーラーはなく、導入は言語ごとに1コマンドです',
           '速度や精度のランキングは開発元自身のベンチマークによるもので、PromptQuorumは再現していません',
           'ドキュメントによると、一部のモデル重みは初回利用時にHugging Faceからダウンロードされ、ネットワークなしで使うにはallow_networkをfalseにして事前にキャッシュを用意する必要があります。開発元へのテレメトリ送信についての記載はありません',
         ],
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '開発元：[運営者情報](https://xberg.io/imprint)（2026年12月23日に読み取った）には、XbergはKreuzberg, Inc.の製品で、ドイツ・ベルリンの住所があり、責任者1名が記載されています。登録番号の記載はありません',
           '開発元のベンチマーク：[オープンソースのページ](https://xberg.io/open-source#benchmarks)は、2026年10月9日の実行について、埋め込みテキストのPDF 8件とスキャン文書4件で、テキストPDFではXbergが中央値22ミリ秒・テキスト忠実度0.987、Doclingが14.5秒・0.951と記載しています。開発元が報告した数値でPromptQuorumは再現しておらず、開発元は一部のエンジンには記録された結果がないと注記しています',
         ],
-        note: 'READMEと開発元の[ベンチマーク](https://xberg.io/open-source#benchmarks)は、Xbergを最速かつ最も精密なオープンソースのPDF→Markdownエンジンとしています。これは開発元の主張であり、PromptQuorumの測定ではありません。形式数は一致しません。READMEとドキュメントは116、トップページ、料金ページ、オープンソースのページは112、GitHubの説明は「100+」です。',
+        note: 'READMEはXbergを「最速かつ最も精密なオープンソースの文書・PDF→Markdownエンジン」としていますが、開発元の[ベンチマークのページ](https://xberg.io/open-source#benchmarks)には同じ記述がなく、2026年10月9日の実行の表では別のエンジンの中央値のほうが小さくなっています。これは開発元の主張であり、PromptQuorumの測定ではありません。形式数は一致しません。READMEとドキュメントは116、トップページ、料金ページ、オープンソースのページは112、GitHubの説明は「100+」です。',
       },
       features: {
         id: 'what-xberg-does',
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Xbergの入手方法：インストールコマンド',
-        content: '**Xbergにはデスクトップ向けインストーラーがありません。最も簡単なのは、お使いの言語向けまたはCLIの1コマンドで、ターミナルが必要です。** 以下のコマンドは[インストールガイド](https://docs.xberg.io/getting-started/installation/)に基づきます。',
+        content: '**インストールガイドとv1.5.5のリリースファイルを2026年12月23日に読み取った限り、Xbergにはデスクトップ向けインストーラーがありません。最も簡単なのは、お使いの言語向けまたはCLIの1コマンドで、ターミナルが必要です。** 以下のコマンドは[インストールガイド](https://docs.xberg.io/getting-started/installation/)に基づきます。',
         columns: ['項目', 'コマンドまたはリンク'],
         rows: [
           { '項目': 'ウェブサイト', 'コマンドまたはリンク': '[xberg.io](https://xberg.io)' },
@@ -1186,13 +1186,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'XbergはMCPサーバーとして動かせますか？', a: 'READMEには、CLIやREST APIと並んでMCPサーバーが記載されています。このレビューでは実行していないため、正確な起動コマンドはドキュメントで確認してください。' },
-          { q: 'Xbergをブラウザで使えますか？', a: 'はい。WebAssemblyパッケージを使います。Deno、Cloudflare Workers、Node.js 22以降にも対応しますが、LLMとVLMの機能は含まれません。' },
+          { q: 'Xbergをブラウザで使えますか？', a: 'ドキュメントによると、はい。WebAssemblyパッケージを使います。Deno、Cloudflare Workers、Node.js 22以降にも対応しますが、LLMとVLMの機能は含まれません。PromptQuorumはブラウザーで実行していません。' },
           { q: 'Intel Macで動きますか？', a: 'いいえ。2026年12月23日に読み取ったインストールガイドは、Intel Macを非対応としています。対応はApple Silicon（arm64）です。' },
           { q: '機密ファイルをライブデモにアップロードしてもよいですか？', a: '機密性の高いものにはローカルのインストールを使ってください。開発元のドキュメントは、デモページはファイルをブラウザ内でWebAssemblyにより処理し、ファイルは端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。' },
           { q: 'Xbergは無料で使えますか？', a: 'オープンソースのライブラリはMITライセンスで、著作権表示と許諾表示を残せば商用利用も認められます（法的助言ではありません。LICENSEファイルをご確認ください）。開発元はセルフホスト版プランも販売しており、2026年12月23日に読み取った料金ページによると、月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）があります。' },
           { q: 'XbergはKreuzbergと同じものですか？', a: 'READMEによると、XbergはKreuzbergの次の反復で、新しいv1系列で再構築・改名されたものです。旧kreuzberg-dev/kreuzbergのアドレスはxberg-io/xbergへリダイレクトされ、kreuzberg-ltsリポジトリはアーカイブ済みです。' },
-          { q: 'XbergはOCRに対応していますか。日本語は使えますか？', a: 'はい。ドキュメントはTesseract、PaddleOCRなどのOCRバックエンドを挙げています。CLIガイドはTesseractの言語をISO 639-3コード（日本語はjpn）、PaddleOCRの言語を名前（例：korean）で指定するとしています。Dockerガイドによると、すべてのイメージに日本語（jpn）を含むTesseractデータが入っており、縦書き用のjpn_vertは-bestイメージにのみ追加されます。-bestイメージにはkor、osd、equも入ります。PromptQuorumは日本語や韓国語のファイルでOCRを実行していません。' },
-          { q: 'Xbergは韓国のHWPファイルを読めますか？', a: 'READMEは、ハングルの.hwpと.hwpxを対応するOfficeドキュメント形式に挙げていますが、PromptQuorumはテストしていません。2026年12月3日付の[braindetox.krの記事](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)は、OpenDocKitのメンテナーによるベンチマークで、以前の名称であるKreuzbergが44件の.hwpと49件の.hwpxのテストファイルのどれにもテキストを返さなかったと伝えています。頼る前に、現行版で自分のファイルを試してください。' },
+          { q: 'XbergはOCRに対応していますか。日本語は使えますか？', a: 'ドキュメントによると、はい。Tesseract、PaddleOCRなどのOCRバックエンドが挙げられています。CLIガイドはTesseractの言語をISO 639-3コード（日本語はjpn）、PaddleOCRの言語を名前（例：korean）で指定するとしています。Dockerガイドによると、すべてのイメージに日本語（jpn）を含むTesseractデータが入っており、縦書き用のjpn_vertは-bestイメージにのみ追加されます。-bestイメージにはkor、osd、equも入ります。PromptQuorumは日本語や韓国語のファイルでOCRを実行していません。' },
+          { q: 'Xbergは韓国のHWPファイルを読めますか？', a: 'READMEは、ハングルの.hwpと.hwpxを対応するOfficeドキュメント形式に挙げていますが、PromptQuorumはテストしていません。2026年12月3日付の[braindetox.krの記事](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)は、OpenDocKitのメンテナーによるベンチマークで、以前の名称でありv4系列であるKreuzberg 4.10.4が44件の.hwpと49件の.hwpxのテストファイルのどれにもテキストを返さなかったと伝えています。PromptQuorumはXberg 1.5.5をテストしていないため、頼る前に、現行版で自分のファイルを試してください。' },
           { q: 'XbergをOpen WebUIと使えますか？', a: 'Open WebUIのドキュメントにある、Open WebUIチームのサポート対象外とされる[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)は、Xbergを外部の抽出エンジンとして設定し、Xberg 1.5.5でテストしたと述べています。また、Xberg 1.5.0以降はAPIトークンなしで0.0.0.0での待ち受けを拒否するとも述べています。PromptQuorumはこの構成を実行していません。' },
           { q: 'どの言語からXbergを呼び出せますか？', a: 'Python、TypeScriptとNode.js、WebAssembly、Rust、Go、Java、Android向けKotlin、C#、Ruby、PHP、Elixir、DartとFlutter、Swift、Zig、そしてFFI経由のCです。' },
           { q: 'PromptQuorumはXbergをテストしましたか？', a: 'いいえ。このレビューは、公式サイト、ドキュメント、プライバシーポリシー、GitHubリポジトリ、リリース情報に基づいており、実機でのベンチマークは行っていません。' },
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '该库采用MIT许可证，可免费使用；开发方的[价格页面](https://xberg.io/pricing)（于2026年12月23日读取）还列出了付费自托管方案：Early Stage每月99美元、Pro每月890美元（均按年计费），以及按需报价的Enterprise',
           '它是Kreuzberg的品牌更新版，以全新的v1系列重新构建，因此早期介绍Kreuzberg的文章描述的是同一个引擎',
-          '使用时需要终端或代码：没有桌面安装程序，每种语言只需一条安装命令',
+          '使用时需要终端或代码：据安装指南和v1.5.5发布文件（2026年12月23日读取），没有桌面安装程序，每种语言只需一条安装命令',
           '速度和准确率排名来自开发方自己的基准测试，PromptQuorum没有复现',
           '文档称，部分模型权重会在首次使用时从Hugging Face下载，离线使用需要把allow_network设为false并预先填充缓存；文档没有说明是否向开发方发送遥测数据',
         ],
@@ -1310,7 +1310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '开发方：[法律声明页面](https://xberg.io/imprint)（于2026年12月23日读取）称Xberg是Kreuzberg, Inc.的产品，给出了德国柏林的地址并列出一名负责人；页面未列出注册号',
           '开发方基准测试：[开源页面](https://xberg.io/open-source#benchmarks)报告了2026年10月9日的一次运行，使用8份带嵌入文本的PDF和4份扫描文档；在文本PDF上，Xberg的中位耗时为22毫秒、文本保真度为0.987，Docling为14.5秒、0.951。这些是开发方自报的数据，PromptQuorum没有复现，开发方还注明部分引擎没有记录结果',
         ],
-        note: 'README和开发方的[基准测试](https://xberg.io/open-source#benchmarks)称Xberg是最快、最精确的开源PDF转Markdown引擎。这些是厂商的说法，不是PromptQuorum的测量结果。格式数量并不一致：README和文档称116种，首页、价格页和开源页称112种，GitHub简介称“100+”。',
+        note: 'README称Xberg是“最快、最精确的开源文档和PDF转Markdown引擎”，但开发方的[基准测试页面](https://xberg.io/open-source#benchmarks)没有这样说，其2026年10月9日那次运行的表格中另有一款引擎的中位耗时更低。这些是厂商的说法，不是PromptQuorum的测量结果。格式数量并不一致：README和文档称116种，首页、价格页和开源页称112种，GitHub简介称“100+”。',
       },
       features: {
         id: 'what-xberg-does',
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: '获取Xberg：安装命令',
-        content: '**Xberg没有桌面安装程序：最简单的方式是用对应语言或命令行工具的一条命令安装，需要使用终端。** 下列命令取自[安装指南](https://docs.xberg.io/getting-started/installation/)。',
+        content: '**据安装指南和v1.5.5发布文件（2026年12月23日读取），Xberg没有桌面安装程序：最简单的方式是用对应语言或命令行工具的一条命令安装，需要使用终端。** 下列命令取自[安装指南](https://docs.xberg.io/getting-started/installation/)。',
         columns: ['选项', '命令或链接'],
         rows: [
           { '选项': '官方网站', '命令或链接': '[xberg.io](https://xberg.io)' },
@@ -1431,13 +1431,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'Xberg能作为MCP服务器运行吗？', a: 'README在命令行工具和REST API之外列出了MCP服务器。本评测没有运行过它，请在文档中确认具体的启动命令。' },
-          { q: '可以在浏览器中使用Xberg吗？', a: '可以，通过WebAssembly包使用，它同样支持Deno、Cloudflare Workers和Node.js 22及以上版本，但不包含LLM和VLM功能。' },
+          { q: '可以在浏览器中使用Xberg吗？', a: '据文档，可以，通过WebAssembly包使用，它同样支持Deno、Cloudflare Workers和Node.js 22及以上版本，但不包含LLM和VLM功能。PromptQuorum没有在浏览器中运行过。' },
           { q: '它能在Intel Mac上运行吗？', a: '不能。于2026年12月23日读取的安装指南称不支持Intel Mac；它涵盖的是Apple Silicon（arm64）。' },
           { q: '应该把机密文件上传到在线演示吗？', a: '处理敏感内容请使用本地安装。开发方的文档称演示页面在浏览器中通过WebAssembly处理文件，文件不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。' },
           { q: 'Xberg可以免费使用吗？', a: '开源库采用MIT许可证，只要保留版权和许可声明，即允许商业使用（这不是法律建议，请查看LICENSE文件）。开发方还销售自托管方案：据于2026年12月23日读取的价格页面，Early Stage每月99美元、Pro每月890美元（均按年计费），另有按需报价的Enterprise。' },
           { q: 'Xberg和Kreuzberg是同一个东西吗？', a: '据README，Xberg是Kreuzberg的下一次迭代，在全新的v1系列下重建并更名。旧地址kreuzberg-dev/kreuzberg会重定向到xberg-io/xberg，kreuzberg-lts仓库已归档。' },
-          { q: 'Xberg支持OCR吗？支持哪些语言？', a: '支持。文档列出了Tesseract、PaddleOCR等OCR后端。命令行指南用ISO 639-3代码指定Tesseract语言（例如jpn），用名称指定PaddleOCR语言（例如korean）。据Docker指南，镜像包含英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文（简体和繁体）、日语、阿拉伯语、俄语和印地语的Tesseract数据，-best镜像另外增加jpn_vert、kor、osd和equ。PromptQuorum没有对日语或韩语文件运行OCR。' },
-          { q: 'Xberg能读取韩文HWP文件吗？', a: 'README把韩文Hangul的.hwp和.hwpx列为受支持的Office文档格式，PromptQuorum没有测试。2026年12月3日的[braindetox.kr文章](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)介绍了OpenDocKit维护者做的基准测试，其中Kreuzberg（旧名称）对44个.hwp和49个.hwpx测试文件都没有返回文本；依赖之前，请先用当前版本试一试自己的文件。' },
+          { q: 'Xberg支持OCR吗？支持哪些语言？', a: '据文档，支持：列出了Tesseract、PaddleOCR等OCR后端。命令行指南用ISO 639-3代码指定Tesseract语言（例如jpn），用名称指定PaddleOCR语言（例如korean）。据Docker指南，镜像包含英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文（简体和繁体）、日语、阿拉伯语、俄语和印地语的Tesseract数据，-best镜像另外增加jpn_vert、kor、osd和equ。PromptQuorum没有对日语或韩语文件运行OCR。' },
+          { q: 'Xberg能读取韩文HWP文件吗？', a: 'README把韩文Hangul的.hwp和.hwpx列为受支持的Office文档格式，PromptQuorum没有测试。2026年12月3日的[braindetox.kr文章](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)介绍了OpenDocKit维护者做的基准测试，其中Kreuzberg 4.10.4（旧名称，即v4系列）对44个.hwp和49个.hwpx测试文件都没有返回文本；PromptQuorum没有测试Xberg 1.5.5，因此依赖之前，请先用当前版本试一试自己的文件。' },
           { q: '可以把Xberg和Open WebUI一起使用吗？', a: 'Open WebUI文档中有一篇注明不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎，并称已用Xberg 1.5.5测试。它还称Xberg 1.5.0及以上版本在没有API令牌时拒绝监听0.0.0.0。PromptQuorum没有运行这套配置。' },
           { q: '哪些语言可以调用Xberg？', a: 'Python、TypeScript和Node.js、WebAssembly、Rust、Go、Java、Android上的Kotlin、C#、Ruby、PHP、Elixir、Dart和Flutter、Swift、Zig，以及通过FFI调用的C。' },
           { q: 'PromptQuorum测试过Xberg吗？', a: '没有。本评测基于官网、文档、隐私政策、GitHub仓库和发布数据，而不是自行进行的基准测试。' },
@@ -1538,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'A biblioteca é gratuita com a licença MIT; a [página de preços](https://xberg.io/pricing) do desenvolvedor (lida em 23 de dezembro de 2026) também lista planos pagos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 por mês, ambos cobrados anualmente, além do Enterprise sob consulta',
           'É a mudança de marca do Kreuzberg, reconstruído sob uma nova linha v1, então textos antigos sobre o Kreuzberg descrevem o mesmo mecanismo',
-          'Exige terminal ou código: não há instalador de desktop e a instalação é um comando por linguagem',
+          'Exige terminal ou código: segundo o guia de instalação e os arquivos da versão v1.5.5, lidos em 23 de dezembro de 2026, não há instalador de desktop e a instalação é um comando por linguagem',
           'Os rankings de velocidade e precisão vêm dos benchmarks do próprio desenvolvedor e não foram reproduzidos pelo PromptQuorum',
           'Segundo a documentação, alguns pesos de modelos são baixados do Hugging Face no primeiro uso, e o uso sem rede exige allow_network em false e um cache preenchido antes; ela não diz nada sobre telemetria enviada ao desenvolvedor',
         ],
@@ -1555,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desenvolvedor: o [aviso legal](https://xberg.io/imprint) (lido em 23 de dezembro de 2026) diz que o Xberg é um produto da Kreuzberg, Inc., traz um endereço em Berlim, Alemanha, e nomeia uma pessoa responsável; não há número de registro',
           'Benchmark do desenvolvedor: a [página de código aberto](https://xberg.io/open-source#benchmarks) relata uma execução de 9 de outubro de 2026 com 8 PDFs com texto embutido e 4 documentos digitalizados; nos PDFs de texto, lista o Xberg com mediana de 22 ms e fidelidade de texto de 0,987, contra 14,5 s e 0,951 do Docling. São números informados pelo próprio desenvolvedor, que o PromptQuorum não reproduziu, e o desenvolvedor observa que alguns mecanismos não têm resultado registrado',
         ],
-        note: 'O README e os [benchmarks](https://xberg.io/open-source#benchmarks) do desenvolvedor chamam o Xberg de o mecanismo de código aberto mais rápido e preciso de PDF para Markdown. São afirmações do fornecedor, não medições do PromptQuorum. As contagens de formatos divergem: o README e a documentação dizem 116, a página inicial, a de preços e a de código aberto dizem 112, e a descrição do GitHub diz «100+».',
+        note: 'O README apresenta o Xberg como «o mecanismo de código aberto de documentos e PDF para Markdown mais rápido e preciso»; a [página de benchmarks](https://xberg.io/open-source#benchmarks) do desenvolvedor não repete isso e sua própria tabela da execução de 9 de outubro de 2026 mostra outro mecanismo com mediana menor. São afirmações do fornecedor, não medições do PromptQuorum. As contagens de formatos divergem: o README e a documentação dizem 116, a página inicial, a de preços e a de código aberto dizem 112, e a descrição do GitHub diz «100+».',
       },
       features: {
         id: 'what-xberg-does',
@@ -1599,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Como obter o Xberg: comandos de instalação',
-        content: '**O Xberg não tem instalador de desktop: o caminho mais fácil é um comando para a sua linguagem ou a CLI, e é preciso um terminal.** Os comandos abaixo vêm do [guia de instalação](https://docs.xberg.io/getting-started/installation/).',
+        content: '**Segundo o guia de instalação e os arquivos da versão v1.5.5, lidos em 23 de dezembro de 2026, o Xberg não tem instalador de desktop: o caminho mais fácil é um comando para a sua linguagem ou a CLI, e é preciso um terminal.** Os comandos abaixo vêm do [guia de instalação](https://docs.xberg.io/getting-started/installation/).',
         columns: ['Opção', 'Comando ou link'],
         rows: [
           { 'Opção': 'Site', 'Comando ou link': '[xberg.io](https://xberg.io)' },
@@ -1676,13 +1676,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O Xberg pode funcionar como servidor MCP?', a: 'O README lista um servidor MCP ao lado da CLI e da API REST. Esta análise não o executou, então consulte a documentação para ver o comando de inicialização exato.' },
-          { q: 'Posso usar o Xberg em um navegador?', a: 'Sim, por meio do pacote WebAssembly, que também funciona em Deno, Cloudflare Workers e Node.js 22 ou posterior. Ele deixa de fora os recursos de LLM e VLM.' },
+          { q: 'Posso usar o Xberg em um navegador?', a: 'Segundo a documentação, sim, por meio do pacote WebAssembly, que também funciona em Deno, Cloudflare Workers e Node.js 22 ou posterior. Ele deixa de fora os recursos de LLM e VLM. O PromptQuorum não o executou em um navegador.' },
           { q: 'Ele roda em um Mac com Intel?', a: 'Não. O guia de instalação, lido em 23 de dezembro de 2026, diz que Macs com Intel não são compatíveis; ele cobre o Apple Silicon (arm64).' },
           { q: 'Devo enviar arquivos confidenciais para a demonstração ao vivo?', a: 'Use uma instalação local para qualquer coisa sensível. A documentação do desenvolvedor diz que a página de demonstração processa os arquivos no seu navegador via WebAssembly e que o arquivo não sai do seu dispositivo; o PromptQuorum não testou isso nem examinou o tráfego de rede.' },
           { q: 'O Xberg é gratuito?', a: 'A biblioteca de código aberto tem licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão (não é aconselhamento jurídico; confira o arquivo LICENSE). O desenvolvedor também vende planos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 por mês, ambos cobrados anualmente, além do Enterprise sob consulta, segundo a página de preços lida em 23 de dezembro de 2026.' },
           { q: 'O Xberg é o mesmo que o Kreuzberg?', a: 'Segundo o README, o Xberg é a próxima iteração do Kreuzberg, reconstruída e renomeada sob uma nova linha v1. O endereço antigo kreuzberg-dev/kreuzberg redireciona para xberg-io/xberg, e o repositório kreuzberg-lts está arquivado.' },
-          { q: 'O Xberg faz OCR, e para quais idiomas?', a: 'Sim. A documentação lista Tesseract, PaddleOCR e outros mecanismos de OCR. O guia da CLI nomeia os idiomas do Tesseract por código ISO 639-3 (por exemplo, jpn) e os do PaddleOCR por nome (por exemplo, korean). Segundo o guia do Docker, as imagens incluem dados do Tesseract para inglês, espanhol, francês, alemão, italiano, português, chinês (simplificado e tradicional), japonês, árabe, russo e híndi, e as imagens -best acrescentam jpn_vert, kor, osd e equ. O PromptQuorum não executou OCR em arquivos japoneses nem coreanos.' },
-          { q: 'O Xberg lê arquivos HWP coreanos?', a: 'O README lista Hangul .hwp e .hwpx entre os formatos de Office compatíveis, e o PromptQuorum não os testou. Uma [publicação do braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) de 3 de dezembro de 2026 descreve um benchmark dos mantenedores do OpenDocKit em que o Kreuzberg, o nome anterior, não devolveu texto para nenhum dos 44 arquivos .hwp nem dos 49 arquivos .hwpx de teste; experimente seus próprios arquivos com a versão atual antes de confiar nisso.' },
+          { q: 'O Xberg faz OCR, e para quais idiomas?', a: 'Segundo a documentação, sim: são listados Tesseract, PaddleOCR e outros mecanismos de OCR. O guia da CLI nomeia os idiomas do Tesseract por código ISO 639-3 (por exemplo, jpn) e os do PaddleOCR por nome (por exemplo, korean). Segundo o guia do Docker, as imagens incluem dados do Tesseract para inglês, espanhol, francês, alemão, italiano, português, chinês (simplificado e tradicional), japonês, árabe, russo e híndi, e as imagens -best acrescentam jpn_vert, kor, osd e equ. O PromptQuorum não executou OCR em arquivos japoneses nem coreanos.' },
+          { q: 'O Xberg lê arquivos HWP coreanos?', a: 'O README lista Hangul .hwp e .hwpx entre os formatos de Office compatíveis, e o PromptQuorum não os testou. Uma [publicação do braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) de 3 de dezembro de 2026 descreve um benchmark dos mantenedores do OpenDocKit em que o Kreuzberg 4.10.4, o nome anterior e a linha v4, não devolveu texto para nenhum dos 44 arquivos .hwp nem dos 49 arquivos .hwpx de teste; o PromptQuorum não testou o Xberg 1.5.5, então experimente seus próprios arquivos com a versão atual antes de confiar nisso.' },
           { q: 'Posso usar o Xberg com o Open WebUI?', a: 'Um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg) na documentação do Open WebUI, indicado como sem suporte da equipe do Open WebUI, configura o Xberg como mecanismo de extração externo e diz que foi testado com o Xberg 1.5.5. Ele também diz que o Xberg 1.5.0 ou posterior se recusa a escutar em 0.0.0.0 sem um token de API. O PromptQuorum não executou essa configuração.' },
           { q: 'De quais linguagens é possível chamar o Xberg?', a: 'Python, TypeScript e Node.js, WebAssembly, Rust, Go, Java, Kotlin no Android, C#, Ruby, PHP, Elixir, Dart e Flutter, Swift, Zig e C por meio de uma FFI.' },
           { q: 'O PromptQuorum testou o Xberg?', a: 'Não. Esta análise se baseia no site oficial, na documentação, na política de privacidade, no repositório do GitHub e nos dados de versões, não em benchmarks próprios.' },
@@ -1783,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'المكتبة مجانية بترخيص MIT؛ وتسرد [صفحة الأسعار](https://xberg.io/pricing) لدى الجهة المطورة (قُرئت في 23 ديسمبر 2026) أيضًا خططًا مدفوعة للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إضافة إلى Enterprise عند الطلب',
           'هو إعادة تسمية لـ Kreuzberg أُعيد بناؤه ضمن خط v1 جديد، لذا فإن المقالات الأقدم عن Kreuzberg تصف المحرك نفسه',
-          'يحتاج إلى طرفية أو شيفرة: لا يوجد مثبّت لسطح المكتب، والتثبيت أمر واحد لكل لغة',
+          'يحتاج إلى طرفية أو شيفرة: بحسب دليل التثبيت وملفات الإصدار v1.5.5 التي قُرئت في 23 ديسمبر 2026، لا يوجد مثبّت لسطح المكتب، والتثبيت أمر واحد لكل لغة',
           'تصنيفات السرعة والدقة مصدرها اختبارات الجهة المطورة نفسها، ولم يُعِد PromptQuorum إنتاجها',
           'بحسب الوثائق تُنزَّل بعض أوزان النماذج من Hugging Face عند أول استخدام، ويتطلب التشغيل دون شبكة ضبط allow_network على false مع تعبئة الذاكرة المؤقتة مسبقًا؛ ولا تذكر الوثائق شيئًا عن بيانات قياس تُرسل إلى الجهة المطورة',
         ],
@@ -1800,7 +1800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الجهة المطورة: تذكر [صفحة البيانات القانونية](https://xberg.io/imprint) (قُرئت في 23 ديسمبر 2026) أن Xberg منتج من Kreuzberg, Inc.، وتعرض عنوانًا في برلين بألمانيا وتسمّي شخصًا مسؤولًا؛ ولا تذكر رقم تسجيل',
           'اختبار الجهة المطورة: تورد [صفحة المصدر المفتوح](https://xberg.io/open-source#benchmarks) تشغيلًا بتاريخ 9 أكتوبر 2026 على 8 ملفات PDF بنص مضمّن و4 مستندات ممسوحة ضوئيًا؛ وفي ملفات PDF النصية تذكر لـ Xberg وسيطًا قدره 22 ميلي ثانية ودقة نص 0.987، مقابل 14.5 ثانية و0.951 لـ Docling. هذه أرقام أعلنتها الجهة المطورة ولم يعد PromptQuorum إنتاجها، وتشير الجهة المطورة إلى أن بعض المحركات ليست لها نتيجة مسجلة',
         ],
-        note: 'يصف ملف README و[اختبارات](https://xberg.io/open-source#benchmarks) الجهة المطورة Xberg بأنه أسرع محرك مفتوح المصدر وأكثرها دقة لتحويل PDF إلى Markdown. هذه ادعاءات من المورّد وليست قياسات من PromptQuorum. وأعداد الصيغ غير متطابقة: يذكر README والوثائق 116، وتذكر الصفحة الرئيسية وصفحتا الأسعار والمصدر المفتوح 112، ويقول وصف GitHub «100+».',
+        note: 'يصف README المحرك Xberg بأنه «أسرع وأدق محرك مفتوح المصدر للمستندات وتحويل PDF إلى Markdown»، لكن [صفحة اختبارات](https://xberg.io/open-source#benchmarks) الجهة المطورة لا تكرر ذلك، ويُظهر جدولها الخاص لتشغيل 9 أكتوبر 2026 محركًا آخر بوسيط أقل. هذه ادعاءات من المورّد وليست قياسات من PromptQuorum. وأعداد الصيغ غير متطابقة: يذكر README والوثائق 116، وتذكر الصفحة الرئيسية وصفحتا الأسعار والمصدر المفتوح 112، ويقول وصف GitHub «100+».',
       },
       features: {
         id: 'what-xberg-does',
@@ -1844,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'الحصول على Xberg: أوامر التثبيت',
-        content: '**لا يوجد مثبّت لسطح المكتب لـ Xberg: أسهل مسار هو أمر واحد للغتك أو لأداة CLI، ويحتاج إلى طرفية.** الأوامر أدناه مأخوذة من [دليل التثبيت](https://docs.xberg.io/getting-started/installation/).',
+        content: '**بحسب دليل التثبيت وملفات الإصدار v1.5.5 التي قُرئت في 23 ديسمبر 2026، لا يوجد مثبّت لسطح المكتب لـ Xberg: أسهل مسار هو أمر واحد للغتك أو لأداة CLI، ويحتاج إلى طرفية.** الأوامر أدناه مأخوذة من [دليل التثبيت](https://docs.xberg.io/getting-started/installation/).',
         columns: ['الخيار', 'الأمر أو الرابط'],
         rows: [
           { 'الخيار': 'الموقع الإلكتروني', 'الأمر أو الرابط': '[xberg.io](https://xberg.io)' },
@@ -1921,13 +1921,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل يمكن تشغيل Xberg كخادم MCP؟', a: 'يسرد ملف README خادم MCP إلى جانب أداة CLI وواجهة REST API. لم تشغّله هذه المراجعة، لذا راجع الوثائق لمعرفة أمر التشغيل الدقيق.' },
-          { q: 'هل يمكنني استخدام Xberg في المتصفح؟', a: 'نعم، عبر حزمة WebAssembly التي تستهدف أيضًا Deno وCloudflare Workers وNode.js 22 أو أحدث. وهي تستبعد ميزات LLM وVLM.' },
+          { q: 'هل يمكنني استخدام Xberg في المتصفح؟', a: 'بحسب الوثائق، نعم، عبر حزمة WebAssembly التي تستهدف أيضًا Deno وCloudflare Workers وNode.js 22 أو أحدث. وهي تستبعد ميزات LLM وVLM. ولم يشغّله PromptQuorum في متصفح.' },
           { q: 'هل يعمل على Mac بمعالج Intel؟', a: 'لا. يذكر دليل التثبيت، الذي قُرئ في 23 ديسمبر 2026، أن أجهزة Mac بمعالج Intel غير مدعومة؛ وهو يغطي Apple Silicon (arm64).' },
           { q: 'هل أرفع ملفات سرية إلى العرض التجريبي الحي؟', a: 'استخدم تثبيتًا محليًا لكل ما هو حساس. تذكر وثائق الجهة المطورة أن صفحة العرض التجريبي تعالج الملفات في متصفحك عبر WebAssembly وأن ملفك لا يغادر جهازك؛ ولم يختبر PromptQuorum ذلك ولم يفحص حركة الشبكة.' },
           { q: 'هل يمكن استخدام Xberg مجانًا؟', a: 'المكتبة مفتوحة المصدر بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن (ليست استشارة قانونية؛ راجع ملف LICENSE). وتبيع الجهة المطورة أيضًا خططًا للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إضافة إلى Enterprise عند الطلب، بحسب صفحة الأسعار التي قُرئت في 23 ديسمبر 2026.' },
           { q: 'هل Xberg هو نفسه Kreuzberg؟', a: 'بحسب README، Xberg هو التكرار التالي لـ Kreuzberg، أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد. ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى xberg-io/xberg، ومستودع kreuzberg-lts مؤرشف.' },
-          { q: 'هل يدعم Xberg تقنية OCR ولأي لغات؟', a: 'نعم. تذكر الوثائق Tesseract وPaddleOCR وغيرهما من واجهات OCR الخلفية. يسمّي دليل CLI لغات Tesseract برموز ISO 639-3 (مثل jpn) ولغات PaddleOCR بأسمائها (مثل korean). وبحسب دليل Docker، تتضمن الصور بيانات Tesseract للإنجليزية والإسبانية والفرنسية والألمانية والإيطالية والبرتغالية والصينية (المبسطة والتقليدية) واليابانية والعربية والروسية والهندية، وتضيف صور -best الرموز jpn_vert وkor وosd وequ. ولم يشغّل PromptQuorum تقنية OCR على ملفات يابانية أو كورية.' },
-          { q: 'هل يقرأ Xberg ملفات HWP الكورية؟', a: 'يذكر README صيغتي Hangul بامتدادي .hwp و.hwpx ضمن صيغ Office المدعومة، ولم يختبرها PromptQuorum. ويصف [منشور على braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) بتاريخ 3 ديسمبر 2026 اختبارًا أجراه القائمون على OpenDocKit لم يُرجع فيه Kreuzberg، وهو الاسم السابق، أي نص لأي من 44 ملف .hwp و49 ملف .hwpx؛ فجرّب ملفاتك الخاصة بالإصدار الحالي قبل الاعتماد عليه.' },
+          { q: 'هل يدعم Xberg تقنية OCR ولأي لغات؟', a: 'بحسب الوثائق، نعم: تذكر Tesseract وPaddleOCR وغيرهما من واجهات OCR الخلفية. يسمّي دليل CLI لغات Tesseract برموز ISO 639-3 (مثل jpn) ولغات PaddleOCR بأسمائها (مثل korean). وبحسب دليل Docker، تتضمن الصور بيانات Tesseract للإنجليزية والإسبانية والفرنسية والألمانية والإيطالية والبرتغالية والصينية (المبسطة والتقليدية) واليابانية والعربية والروسية والهندية، وتضيف صور -best الرموز jpn_vert وkor وosd وequ. ولم يشغّل PromptQuorum تقنية OCR على ملفات يابانية أو كورية.' },
+          { q: 'هل يقرأ Xberg ملفات HWP الكورية؟', a: 'يذكر README صيغتي Hangul بامتدادي .hwp و.hwpx ضمن صيغ Office المدعومة، ولم يختبرها PromptQuorum. ويصف [منشور على braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) بتاريخ 3 ديسمبر 2026 اختبارًا أجراه القائمون على OpenDocKit لم يُرجع فيه Kreuzberg 4.10.4، وهو الاسم السابق وخط الإصدار v4، أي نص لأي من 44 ملف .hwp و49 ملف .hwpx؛ ولم يختبر PromptQuorum الإصدار Xberg 1.5.5، فجرّب ملفاتك الخاصة بالإصدار الحالي قبل الاعتماد عليه.' },
           { q: 'هل يمكنني استخدام Xberg مع Open WebUI؟', a: 'يضبط [شرح من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) في وثائق Open WebUI، مذكورٌ أن فريق Open WebUI لا يدعمه، أداة Xberg كمحرك استخراج خارجي ويقول إنه اختُبر مع Xberg 1.5.5. ويقول أيضًا إن Xberg بدءًا من 1.5.0 يرفض الاستماع على 0.0.0.0 دون رمز API. ولم يشغّل PromptQuorum هذا الإعداد.' },
           { q: 'ما اللغات التي تستطيع استدعاء Xberg؟', a: 'Python وTypeScript وNode.js وWebAssembly وRust وGo وJava وKotlin على Android وC# وRuby وPHP وElixir وDart وFlutter وSwift وZig ولغة C عبر FFI.' },
           { q: 'هل اختبر PromptQuorum أداة Xberg؟', a: 'لا. تستند هذه المراجعة إلى الموقع الرسمي والوثائق وسياسة الخصوصية ومستودع GitHub وبيانات الإصدارات، وليس إلى اختبارات عملية.' },
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '라이브러리는 MIT 라이선스로 무료입니다. 개발사의 [가격 페이지](https://xberg.io/pricing)(2026년 12월 23일에 읽은)에는 유료 자체 호스팅 플랜도 있습니다. Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다',
           'Kreuzberg를 새 v1 계열로 다시 만든 리브랜딩이므로, 이전 Kreuzberg 관련 글도 같은 엔진을 다룹니다',
-          '터미널이나 코드가 필요합니다. 데스크톱 설치 프로그램은 없고, 설치는 언어별 명령 한 줄입니다',
+          '터미널이나 코드가 필요합니다. 설치 가이드와 v1.5.5 릴리스 파일을 2026년 12월 23일에 읽은 바로는 데스크톱 설치 프로그램은 없고, 설치는 언어별 명령 한 줄입니다',
           '속도와 정확도 순위는 개발사 자체 벤치마크에서 나온 것이며 PromptQuorum이 재현하지 않았습니다',
           '문서에 따르면 일부 모델 가중치는 처음 사용할 때 Hugging Face에서 내려받으며, 네트워크 없이 쓰려면 allow_network를 false로 두고 캐시를 미리 채워야 합니다. 개발사로 전송되는 텔레메트리에 대한 언급은 없습니다',
         ],
@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '개발사: [사업자 정보 페이지](https://xberg.io/imprint)(2026년 12월 23일에 읽은)는 Xberg가 Kreuzberg, Inc.의 제품이라고 밝히고, 독일 베를린 주소와 책임자 한 명을 적었으며 등록 번호는 적지 않았습니다',
           '개발사 벤치마크: [오픈소스 페이지](https://xberg.io/open-source#benchmarks)는 2026년 10월 9일 실행 결과를 전하며, 텍스트가 내장된 PDF 8건과 스캔 문서 4건에서 텍스트 PDF 기준 Xberg는 중앙값 22ms, 텍스트 충실도 0.987, Docling은 14.5초, 0.951이라고 적었습니다. 개발사가 보고한 수치이며 PromptQuorum은 재현하지 않았고, 개발사는 일부 엔진에는 기록된 결과가 없다고 덧붙였습니다',
         ],
-        note: 'README와 개발사의 [벤치마크](https://xberg.io/open-source#benchmarks)는 Xberg를 가장 빠르고 정밀한 오픈소스 PDF-Markdown 엔진이라고 소개합니다. 이는 공급사의 주장이며 PromptQuorum의 측정이 아닙니다. 형식 수도 서로 다릅니다. README와 문서는 116가지, 홈페이지와 가격·오픈소스 페이지는 112가지, GitHub 설명은 「100+」입니다.',
+        note: 'README는 Xberg를 「가장 빠르고 정밀한 오픈소스 문서·PDF-Markdown 엔진」이라고 소개하지만, 개발사의 [벤치마크 페이지](https://xberg.io/open-source#benchmarks)에는 같은 표현이 없고 2026년 10월 9일 실행 표에는 중앙값이 더 낮은 다른 엔진이 있습니다. 이는 공급사의 주장이며 PromptQuorum의 측정이 아닙니다. 형식 수도 서로 다릅니다. README와 문서는 116가지, 홈페이지와 가격·오픈소스 페이지는 112가지, GitHub 설명은 「100+」입니다.',
       },
       features: {
         id: 'what-xberg-does',
@@ -2089,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       downloads: {
         id: 'download-links',
         title: 'Xberg 받기: 설치 명령',
-        content: '**Xberg에는 데스크톱 설치 프로그램이 없습니다. 가장 쉬운 방법은 사용 언어 또는 CLI용 명령 한 줄이며, 터미널이 필요합니다.** 아래 명령은 [설치 가이드](https://docs.xberg.io/getting-started/installation/)에서 가져왔습니다.',
+        content: '**설치 가이드와 v1.5.5 릴리스 파일을 2026년 12월 23일에 읽은 바로는 Xberg에는 데스크톱 설치 프로그램이 없습니다. 가장 쉬운 방법은 사용 언어 또는 CLI용 명령 한 줄이며, 터미널이 필요합니다.** 아래 명령은 [설치 가이드](https://docs.xberg.io/getting-started/installation/)에서 가져왔습니다.',
         columns: ['옵션', '명령 또는 링크'],
         rows: [
           { '옵션': '웹사이트', '명령 또는 링크': '[xberg.io](https://xberg.io)' },
@@ -2166,13 +2166,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: 'Xberg를 MCP 서버로 실행할 수 있나요?', a: 'README에는 CLI와 REST API와 함께 MCP 서버가 나열되어 있습니다. 이 리뷰에서는 실행해 보지 않았으므로 정확한 시작 명령은 문서에서 확인하십시오.' },
-          { q: '브라우저에서 Xberg를 사용할 수 있나요?', a: '예, WebAssembly 패키지로 가능하며 Deno, Cloudflare Workers, Node.js 22 이상도 지원합니다. LLM 및 VLM 기능은 제외됩니다.' },
+          { q: '브라우저에서 Xberg를 사용할 수 있나요?', a: '문서에 따르면 예, WebAssembly 패키지로 가능하며 Deno, Cloudflare Workers, Node.js 22 이상도 지원합니다. LLM 및 VLM 기능은 제외됩니다. PromptQuorum은 브라우저에서 실행하지 않았습니다.' },
           { q: 'Intel Mac에서 실행되나요?', a: '아니요. 2026년 12월 23일에 읽은 설치 가이드는 Intel Mac을 지원하지 않는다고 밝히며, 지원 대상은 Apple Silicon(arm64)입니다.' },
           { q: '기밀 파일을 라이브 데모에 업로드해도 되나요?', a: '민감한 자료는 로컬 설치로 처리하십시오. 개발사 문서는 데모 페이지가 파일을 브라우저에서 WebAssembly로 처리하며 파일이 기기 밖으로 나가지 않는다고 밝히지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다.' },
           { q: 'Xberg는 무료로 쓸 수 있나요?', a: '오픈소스 라이브러리는 MIT 라이선스이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다(법률 자문이 아니므로 LICENSE 파일을 확인하십시오). 개발사는 자체 호스팅 플랜도 판매합니다. 2026년 12월 23일에 읽은 가격 페이지에 따르면 Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다.' },
           { q: 'Xberg와 Kreuzberg는 같은 것인가요?', a: 'README에 따르면 Xberg는 Kreuzberg의 다음 반복으로, 새 v1 계열로 다시 만들고 이름을 바꾼 것입니다. 예전 kreuzberg-dev/kreuzberg 주소는 xberg-io/xberg로 리디렉션되고, kreuzberg-lts 저장소는 보관 처리되었습니다.' },
-          { q: 'Xberg는 OCR을 지원하나요? 한국어도 되나요?', a: '예. 문서는 Tesseract, PaddleOCR 등 OCR 백엔드를 나열합니다. CLI 가이드는 Tesseract 언어를 ISO 639-3 코드(예: jpn)로, PaddleOCR 언어를 이름(한국어는 korean)으로 지정한다고 설명합니다. Docker 가이드에 따르면 모든 이미지에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어(간체와 번체), 일본어, 아랍어, 러시아어, 힌디어용 Tesseract 데이터가 들어 있고, 한국어(kor)용 Tesseract 데이터는 -best 이미지에만 추가되며 jpn_vert, osd, equ도 함께 들어갑니다. PromptQuorum은 일본어나 한국어 파일에서 OCR을 실행하지 않았습니다.' },
-          { q: 'Xberg는 한국의 HWP 파일을 읽을 수 있나요?', a: 'README는 한글 .hwp와 .hwpx를 지원하는 Office 문서 형식으로 나열하며, PromptQuorum은 이를 테스트하지 않았습니다. 2026년 12월 3일자 [braindetox.kr 글](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)은 OpenDocKit 메인테이너들이 만든 벤치마크에서 이전 이름인 Kreuzberg가 .hwp 시험 파일 44건과 .hwpx 시험 파일 49건 어느 것에도 텍스트를 돌려주지 않았다고 전합니다. 의존하기 전에 현재 버전으로 자신의 파일을 시험해 보십시오.' },
+          { q: 'Xberg는 OCR을 지원하나요? 한국어도 되나요?', a: '문서에 따르면 예. Tesseract, PaddleOCR 등 OCR 백엔드가 나열되어 있습니다. CLI 가이드는 Tesseract 언어를 ISO 639-3 코드(예: jpn)로, PaddleOCR 언어를 이름(한국어는 korean)으로 지정한다고 설명합니다. Docker 가이드에 따르면 모든 이미지에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어(간체와 번체), 일본어, 아랍어, 러시아어, 힌디어용 Tesseract 데이터가 들어 있고, 한국어(kor)용 Tesseract 데이터는 -best 이미지에만 추가되며 jpn_vert, osd, equ도 함께 들어갑니다. PromptQuorum은 일본어나 한국어 파일에서 OCR을 실행하지 않았습니다.' },
+          { q: 'Xberg는 한국의 HWP 파일을 읽을 수 있나요?', a: 'README는 한글 .hwp와 .hwpx를 지원하는 Office 문서 형식으로 나열하며, PromptQuorum은 이를 테스트하지 않았습니다. 2026년 12월 3일자 [braindetox.kr 글](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)은 OpenDocKit 메인테이너들이 만든 벤치마크에서 이전 이름이자 v4 계열인 Kreuzberg 4.10.4가 .hwp 시험 파일 44건과 .hwpx 시험 파일 49건 어느 것에도 텍스트를 돌려주지 않았다고 전합니다. PromptQuorum은 Xberg 1.5.5를 테스트하지 않았으므로 의존하기 전에 현재 버전으로 자신의 파일을 시험해 보십시오.' },
           { q: 'Xberg를 Open WebUI와 함께 쓸 수 있나요?', a: 'Open WebUI 문서에 있는, Open WebUI 팀이 지원하지 않는다고 표시된 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)은 Xberg를 외부 추출 엔진으로 설정하며 Xberg 1.5.5로 테스트했다고 밝힙니다. 또한 Xberg 1.5.0 이상은 API 토큰 없이 0.0.0.0에서 수신하기를 거부한다고 설명합니다. PromptQuorum은 이 구성을 실행하지 않았습니다.' },
           { q: 'Xberg를 호출할 수 있는 언어는 무엇인가요?', a: 'Python, TypeScript와 Node.js, WebAssembly, Rust, Go, Java, Android용 Kotlin, C#, Ruby, PHP, Elixir, Dart와 Flutter, Swift, Zig, 그리고 FFI를 통한 C입니다.' },
           { q: 'PromptQuorum이 Xberg를 테스트했나요?', a: '아니요. 이 리뷰는 공식 사이트, 문서, 개인정보 처리방침, GitHub 저장소, 릴리스 데이터를 바탕으로 하며 자체 벤치마크에 근거하지 않았습니다.' },
