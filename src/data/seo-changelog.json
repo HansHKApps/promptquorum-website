@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -137702,6 +137702,79 @@
       "impressions": 580,
       "clicks": 2,
       "ctr": 0.0034482758620689655,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "48ba1fb6-ea0c-4c2a-a076-f7ad8ba79658",
+    "slug": "prompt-bites/is-balcony-solar-legal-utah",
+    "date": "2026-12-23T19:07:22.504Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Utah HB 340 has applied since May 7, 2025: plug-in solar up to 1,200 W, no utility approval or fees, UL or equivalent lab certification. Not legal advice.",
+        "new": "Per its text, Utah HB 340 has applied since May 7, 2025: plug-in solar to 1,200 W, no utility approval, UL or equal certification. H.B. 29 may change it."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Utah HB 340 gilt seit 7. Mai 2025: Steckersolar bis 1.200 W, ohne Genehmigung oder Gebühr, UL- oder gleichwertige Zertifizierung. Keine Rechtsberatung.",
+        "new": "Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Zustimmung des Versorgers, UL-Zertifizierung nötig. H.B. 29 kann das ändern."
+      },
+      {
+        "field": "fr.title",
+        "old": "Le solaire de balcon est-il légal dans l'Utah ?",
+        "new": "Le solaire de balcon est-il légal dans l’Utah ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La loi HB 340 de l\\'Utah s\\'applique depuis le 7 mai 2025 : solaire branchable jusqu\\'à 1 200 W, sans frais ni accord, certification UL ou équivalente.",
+        "new": "La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certifié UL. Le H.B. 29 peut changer."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認や手数料が不要で、UL等の認証が必要。法的助言ではありません。",
+        "new": "条文によると、ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認が不要で、UL等の認証が必要。H.B. 29で変わる可能性があります。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准或付费，需UL或等效实验室认证。本文非法律意见。",
+        "new": "据条文，犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准，需UL或等效实验室认证。H.B. 29可能带来变化。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La ley HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación ni tarifas, con certificación UL o equivalente.",
+        "new": "Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con certificación UL."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A lei HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação nem taxas da concessionária, certificação UL ou equivalente.",
+        "new": "Segundo o texto, a HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação da concessionária, certificação UL ou equivalente."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة أو رسوم من الشركة، مع اعتماد UL أو معادل. ليست استشارة قانونية.",
+        "new": "وفق نصه يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة الشركة، مع اعتماد UL أو معادل. وقد يغيّره H.B. 29."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인·수수료가 없고 UL 등 인증이 필요합니다. 법률 자문 아님.",
+        "new": "조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인이 없고 UL 등 인증이 필요합니다. H.B. 29가 바꿀 수 있습니다."
+      }
+    ],
+    "reason": "Full refresh: HB 340 attributed to enrolled text and Utah Code, H.B. 29 (2027) proposal added, certification sources (RMP, UL Solutions, Hoymiles/CSA claim) attributed, EIA rate economics, 9-locale parity, new heroes",
+    "queries": [
+      "balcony solar utah",
+      "utah balcony solar law",
+      "utah plug in solar law",
+      "is plug in solar legal in utah",
+      "utah plug in solar"
+    ],
+    "baseline": {
+      "position": 19.42,
+      "impressions": 103,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
