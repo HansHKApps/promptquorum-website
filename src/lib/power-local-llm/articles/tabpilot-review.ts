@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Weiterführende Artikel',
           items: [
-            '[Nanobrowser im Test](/de/power-local-llm/nanobrowser-review) — eine quelloffene Browser-Agent-Erweiterung mit eigenem Agenten.',
+            '[Nanobrowser Rezension](/de/power-local-llm/nanobrowser-review) — eine quelloffene Browser-Agent-Erweiterung mit eigenem Agenten.',
             '[Browser Use im Test](/de/power-local-llm/browser-use-review) — eine quelloffene Python-Bibliothek und CLI für Browser-Agenten.',
             '[WebBrain im Test](/de/power-local-llm/webbrain-review) — ein Browser-Agent, der lokale Modellserver nutzen kann.',
             '[Local Operator im Test](/de/power-local-llm/local-operator-review) — eine Desktop-Agent-App, die Code auf Ihrem Rechner ausführt.',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Lectures associées',
           items: [
-            '[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension d’agent de navigateur open source avec son propre agent.',
+            '[Avis sur Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension d’agent de navigateur open source avec son propre agent.',
             '[Test de Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque Python et CLI open source pour agents de navigateur.',
             '[Test de WebBrain](/fr/power-local-llm/webbrain-review) — un agent de navigateur utilisable avec des serveurs de modèles locaux.',
             '[Test de Local Operator](/fr/power-local-llm/local-operator-review) — une application d’agent de bureau qui exécute du code sur votre ordinateur.',
@@ -1539,7 +1539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Leituras relacionadas',
           items: [
-            '[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão de agente de navegador de código aberto com agente próprio.',
+            '[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão de agente de navegador de código aberto com agente próprio.',
             '[Análise do Browser Use](/pt/power-local-llm/browser-use-review) — uma biblioteca Python e CLI de código aberto para agentes de navegador.',
             '[Análise do WebBrain](/pt/power-local-llm/webbrain-review) — um agente de navegador que pode usar servidores de modelos locais.',
             '[Análise do Local Operator](/pt/power-local-llm/local-operator-review) — um app de agente de desktop que executa código no seu computador.',
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: '相关阅读',
           items: [
-            '[Nanobrowser 评测](/zh/power-local-llm/nanobrowser-review) — 自带智能体的开源浏览器智能体扩展。',
+            '[Nanobrowser 点评](/zh/power-local-llm/nanobrowser-review) — 自带智能体的开源浏览器智能体扩展。',
             '[Browser Use 评测](/zh/power-local-llm/browser-use-review) — 面向浏览器智能体的开源 Python 库和命令行工具。',
             '[WebBrain 评测](/zh/power-local-llm/webbrain-review) — 可使用本地模型服务器的浏览器智能体。',
             '[Local Operator 评测](/zh/power-local-llm/local-operator-review) — 在你的电脑上运行代码的桌面智能体应用。',

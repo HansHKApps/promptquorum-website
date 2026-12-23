@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -133678,6 +133678,499 @@
       "impressions": 468,
       "clicks": 6,
       "ctr": 0.01282051282051282,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "927aacea-d6f6-4db4-8fdb-437b1dc33a45",
+    "slug": "local-llms/local-llm-vs-cloud-gpu-cost",
+    "date": "2026-12-23T13:17:01.231Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Local GPU vs cloud GPU cost for LLMs: break-even hours using Runpod, Lambda and AWS prices read 22 November 2026, plus the formula to redo it.",
+        "new": "Local GPU vs cloud GPU cost for LLMs: break-even hours for an RTX 3090, 4090 and 5090 against Runpod rates read 23 December 2026, plus the formula."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "GPU local o en la nube para LLM: horas de equilibrio con precios de Runpod, Lambda y AWS del 22 de noviembre de 2026 y la fórmula para repetirlo.",
+        "new": "GPU local o en la nube para LLM: horas de equilibrio de RTX 3090, 4090 y 5090 frente a Runpod (leído el 23 de diciembre de 2026), más la fórmula."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "GPU محلية أم سحابية لـ LLM: ساعات التعادل بأسعار Runpod وLambda وAWS المقروءة في 22 نوفمبر 2026، مع المعادلة لإعادة الحساب.",
+        "new": "تكلفة GPU محلية مقابل سحابية لنماذج LLM: ساعات التعادل لبطاقات RTX 3090 و4090 و5090 مقابل Runpod (قُرئ في 23 ديسمبر 2026)، مع المعادلة."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "GPU local ou na nuvem para LLM: horas de equilíbrio com preços da Runpod, Lambda e AWS lidos em 22 de novembro de 2026, e a fórmula para refazer a conta.",
+        "new": "GPU local ou na nuvem para LLM: horas de equilíbrio de RTX 3090, 4090 e 5090 frente à Runpod (lido em 23 de dezembro de 2026), mais a fórmula."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale GPU oder Cloud-GPU für LLMs: Break-even-Stunden mit Runpod-, Lambda- und AWS-Preisen vom 22. November 2026 und die Formel zum Nachrechnen.",
+        "new": "Lokale GPU oder Cloud-GPU für LLMs: Break-even-Stunden für RTX 3090, 4090 und 5090 gegenüber Runpod-Preisen, gelesen am 23. Dezember 2026, plus Formel."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLM向けにローカルGPUとクラウドGPUを比較。2026年11月22日時点のRunpod・Lambda・AWSの料金で損益分岐の時間を算出し、計算式も示します。",
+        "new": "ローカルGPUとクラウドGPUのLLM費用比較。RTX 3090・4090・5090の損益分岐時間を、2026年12月23日に読み取ったRunpod料金と比べ、計算式も示します。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "GPU local ou cloud pour LLM : heures de rentabilité avec les prix Runpod, Lambda et AWS relevés le 22 novembre 2026, et la formule pour refaire le calcul.",
+        "new": "GPU local ou cloud pour LLM : heures de rentabilité d'une RTX 3090, 4090 et 5090 face aux tarifs Runpod lus le 23 décembre 2026, et la formule à refaire."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM用本地GPU还是云GPU更省钱：用2026年11月22日读取的Runpod、Lambda和AWS价格算出盈亏平衡小时数，并附计算公式供你自行重算。",
+        "new": "本地GPU与云GPU运行LLM的成本对比：RTX 3090、4090、5090对比Runpod价格（读取于2026年12月23日）的回本小时数，并附计算公式。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM에 로컬 GPU와 클라우드 GPU 중 무엇이 저렴한지, 2026년 11월 22일 확인한 Runpod·Lambda·AWS 가격으로 손익분기 시간을 계산하고 공식도 제공합니다.",
+        "new": "로컬 GPU와 클라우드 GPU의 LLM 비용 비교: RTX 3090·4090·5090의 손익분기 시간을 2026년 12월 23일에 읽은 Runpod 요금과 비교하고 계산식을 보여 줍니다."
+      }
+    ],
+    "reason": "Batch 5 refresh: Community Cloud rates removed, Secure Cloud prices re-read, break-even recomputed, usage tables added; metaDescription rewritten",
+    "queries": [
+      "cloud gpu for llm",
+      "best cloud gpu for llm",
+      "llm gpu costs unexpectedly high",
+      "ローカルllm クラウドgpu",
+      "cout serveur gpu llm"
+    ],
+    "baseline": {
+      "position": 18.63,
+      "impressions": 446,
+      "clicks": 2,
+      "ctr": 0.004484304932735426,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e82eccd1-a6a1-47a5-864b-2d7b3bb5ce2b",
+    "slug": "power-local-llm/anarlog-review",
+    "date": "2026-12-23T13:33:25.548Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test d’Anarlog : notes de réunion IA open source, ex-Hyprnote",
+        "new": "Avis sur Anarlog : notes de réunion IA open source, ex-Hyprnote"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test d’Anarlog : notes de réunion IA sans robot (Hyprnote)",
+        "new": "Avis sur Anarlog : notes de réunion IA (ex-Hyprnote)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé.",
+        "new": "Avis sur Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé."
+      },
+      {
+        "field": "zh.title",
+        "old": "Anarlog 评测：开源 AI 会议笔记，前身为 Hyprnote",
+        "new": "Anarlog 点评：开源 AI 会议笔记，前身为 Hyprnote"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Anarlog 评测：无机器人会议笔记（原Hyprnote）",
+        "new": "Anarlog 点评：无机器人会议笔记（原Hyprnote）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Anarlog 评测：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。",
+        "new": "Anarlog 点评：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "anarlog review; anarlog; anarlog github"
+    ],
+    "baseline": {
+      "position": 7.28,
+      "impressions": 808,
+      "clicks": 5,
+      "ctr": 0.006188118811881188,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "961dc8cc-78c8-4256-9ad9-950510c348a4",
+    "slug": "power-local-llm/presenton-review",
+    "date": "2026-12-23T13:33:25.721Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Presenton : générateur de présentations IA open source",
+        "new": "Avis sur Presenton : générateur de présentations IA open source"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Presenton : présentations IA open source",
+        "new": "Avis sur Presenton : présentations IA open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Presenton : générateur de présentations IA open source pour bureau et Docker. PPTX et PDF modifiables, modèles locaux ou cloud ; non testé.",
+        "new": "Avis sur Presenton : générateur de présentations IA open source pour bureau et Docker. PPTX et PDF modifiables, modèles locaux ou cloud ; non testé."
+      },
+      {
+        "field": "zh.title",
+        "old": "Presenton 评测：开源 AI 演示文稿生成器",
+        "new": "Presenton 点评：开源 AI 演示文稿生成器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Presenton 评测：开源 AI 演示文稿生成器（PPTX）",
+        "new": "Presenton 点评：开源 AI 演示文稿生成器（PPTX）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Presenton 评测：适用于桌面和 Docker 的开源 AI 演示文稿生成器，可生成可编辑的 PPTX 和 PDF，支持本地或云端模型，采用 Apache 2.0 许可证；未经实测。",
+        "new": "Presenton 点评：适用于桌面和 Docker 的开源 AI 演示文稿生成器，可生成可编辑的 PPTX 和 PDF，支持本地或云端模型，采用 Apache 2.0 许可证；未经实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "presenton; open source ai presentation generator; cloud api key"
+    ],
+    "baseline": {
+      "position": 9.5,
+      "impressions": 2105,
+      "clicks": 9,
+      "ctr": 0.004275534441805225,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8e73860b-b90a-4d80-b931-739dec0951e1",
+    "slug": "power-local-llm/kition-review",
+    "date": "2026-12-23T13:33:25.892Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "Kition 评测：面向 AI 智能体的开放专业套件",
+        "new": "Kition 点评：面向 AI 智能体的开放专业套件"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Kition 评测：面向智能体的开源 MCP 编辑器",
+        "new": "Kition 点评：面向智能体的开源 MCP 编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Kition 评测：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。",
+        "new": "Kition 点评：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "kition ai; kition; kition github"
+    ],
+    "baseline": {
+      "position": 6.09,
+      "impressions": 162,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d49e76b7-4c11-47f3-9c31-f48ad6b62678",
+    "slug": "power-local-llm/screenpipe-review",
+    "date": "2026-12-23T13:33:26.062Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Screenpipe-Test: Datenschutz, Preise, lokale Aufnahme, MCP",
+        "new": "Screenpipe-Rezension: Datenschutz, Preise, lokal, MCP"
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Screenpipe : mémoire locale de l'écran et de l'audio pour vous et vos agents IA",
+        "new": "Avis sur Screenpipe : mémoire locale de l'écran et de l'audio pour vous et vos agents IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Screenpipe : confidentialité, prix, local et MCP",
+        "new": "Avis sur Screenpipe : confidentialité, prix, local et MCP"
+      },
+      {
+        "field": "zh.title",
+        "old": "Screenpipe 评测：为你和 AI 智能体提供本地屏幕与音频记忆",
+        "new": "Screenpipe 点评：为你和 AI 智能体提供本地屏幕与音频记忆"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Screenpipe 评测：安全性、价格、本地录制与 MCP",
+        "new": "Screenpipe 点评：安全性、价格、本地录制与 MCP"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "screenpipe; is screenpipe safe"
+    ],
+    "baseline": {
+      "position": 9.77,
+      "impressions": 289,
+      "clicks": 2,
+      "ctr": 0.006920415224913495,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bf7629d5-953f-4ded-b51c-c20be0602f2f",
+    "slug": "power-local-llm/ai-notebook-review",
+    "date": "2026-12-23T13:33:26.238Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test d’AI Notebook : alternative libre et gratuite à NotebookLM",
+        "new": "Avis sur AI Notebook : alternative libre et gratuite à NotebookLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test d’AI Notebook : alternative libre à NotebookLM",
+        "new": "Avis sur AI Notebook : alternative libre à NotebookLM"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test d’AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique.",
+        "new": "Avis sur AI Notebook : alternative libre à NotebookLM pour Mac et Windows, réponses avec citations et IA locale via Ollama. Non testé en pratique."
+      },
+      {
+        "field": "zh.title",
+        "old": "AI Notebook评测：免费开源的NotebookLM替代方案",
+        "new": "AI Notebook点评：免费开源的NotebookLM替代方案"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "AI Notebook评测：开源的NotebookLM替代",
+        "new": "AI Notebook点评：开源的NotebookLM替代"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AI Notebook评测：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。",
+        "new": "AI Notebook点评：面向Mac和Windows的免费开源NotebookLM替代品，回答附带引用，可借助Ollama运行本地AI。本站未做实际测试。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "alike notebook review; ainotebook; ill notebook review"
+    ],
+    "baseline": {
+      "position": 14.54,
+      "impressions": 234,
+      "clicks": 1,
+      "ctr": 0.004273504273504274,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d5a6083d-578d-4bd0-9d22-0f52caf17276",
+    "slug": "power-local-llm/hillnote-review",
+    "date": "2026-12-23T13:33:26.414Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Hillnote : notes Markdown locales avec IA sur l’appareil",
+        "new": "Avis sur Hillnote : notes Markdown locales avec IA sur l’appareil"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Hillnote : notes Markdown locales avec IA",
+        "new": "Avis sur Hillnote : notes Markdown locales avec IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Hillnote : notes Markdown locales pour Mac, Windows, iPhone et Android, IA via Ollama, modèles cloud et synchro en option. Offre gratuite.",
+        "new": "Avis sur Hillnote : notes Markdown locales pour Mac, Windows, iPhone et Android, IA via Ollama, modèles cloud et synchro en option. Offre gratuite."
+      },
+      {
+        "field": "zh.title",
+        "old": "Hillnote 评测：带设备端 AI 的本地优先 Markdown 笔记",
+        "new": "Hillnote 点评：带设备端 AI 的本地优先 Markdown 笔记"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Hillnote 评测：本地 Markdown 笔记与 AI",
+        "new": "Hillnote 点评：本地 Markdown 笔记与 AI"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Hillnote 评测：适用于 Mac、Windows、iPhone 和 Android 的本地优先 Markdown 笔记，可通过 Ollama 使用本地 AI，云端模型与同步可选。有免费版，未实测。",
+        "new": "Hillnote 点评：适用于 Mac、Windows、iPhone 和 Android 的本地优先 Markdown 笔记，可通过 Ollama 使用本地 AI，云端模型与同步可选。有免费版，未实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "hillnote"
+    ],
+    "baseline": {
+      "position": 10.26,
+      "impressions": 218,
+      "clicks": 5,
+      "ctr": 0.022935779816513763,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "db144d3c-940f-4a04-b12f-5a4ec88f2bec",
+    "slug": "power-local-llm/trilium-notes-review",
+    "date": "2026-12-23T13:33:26.586Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Trilium Notes : notes hiérarchiques gratuites avec IA facultative",
+        "new": "Avis sur Trilium Notes : notes hiérarchiques gratuites avec IA facultative"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Trilium Notes : notes auto-hébergées et IA",
+        "new": "Avis sur Trilium Notes : notes auto-hébergées et IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud.",
+        "new": "Avis sur Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud."
+      },
+      {
+        "field": "zh.title",
+        "old": "Trilium Notes 评测：免费层级笔记与可选 AI",
+        "new": "Trilium Notes 点评：免费层级笔记与可选 AI"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Trilium Notes 评测：免费自托管笔记与 AI",
+        "new": "Trilium Notes 点评：免费自托管笔记与 AI"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Trilium Notes 评测：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。",
+        "new": "Trilium Notes 点评：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "trilium notes; trillium review"
+    ],
+    "baseline": {
+      "position": 8.62,
+      "impressions": 2259,
+      "clicks": 8,
+      "ctr": 0.0035413899955732625,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d46823f1-e80f-4454-befd-584cd1fa5d99",
+    "slug": "power-local-llm/meetily-review",
+    "date": "2026-12-23T13:33:26.761Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Meetily Test: Linux, GitHub-Download und Pro-Preis",
+        "new": "Meetily Review: Linux, GitHub-Download und Pro-Preis"
+      },
+      {
+        "field": "zh.title",
+        "old": "Meetily评测：本地化、隐私优先的AI会议记录",
+        "new": "Meetily点评：本地化、隐私优先的AI会议记录"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Meetily评测：Linux支持、GitHub下载与Pro价格",
+        "new": "Meetily点评：Linux支持、GitHub下载与Pro价格"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "(no query data in GSC export)"
+    ],
+    "baseline": {
+      "position": 8.21,
+      "impressions": 58,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c62e3232-e50f-4238-bc0f-4bb049a6be10",
+    "slug": "power-local-llm/macwhisper-review",
+    "date": "2026-12-23T13:33:26.932Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "MacWhisper评测:Mac本地语音转文字应用",
+        "new": "MacWhisper点评:Mac本地语音转文字应用"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MacWhisper评测:Mac本地STT应用",
+        "new": "MacWhisper点评:Mac本地STT应用"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MacWhisper评测2026:使用Whisper和Nvidia Parakeet模型的Mac本地语音转文字应用。免费版对比一次性64欧元的Pro版、App Store定价、下载链接,以及与whisper.cpp、faster-whisper的比较。",
+        "new": "MacWhisper点评2026:使用Whisper和Nvidia Parakeet模型的Mac本地语音转文字应用。免费版对比一次性64欧元的Pro版、App Store定价、下载链接,以及与whisper.cpp、faster-whisper的比较。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "macwhisper open source; goodsnooze gumroad com l macwhisper"
+    ],
+    "baseline": {
+      "position": 14.75,
+      "impressions": 781,
+      "clicks": 3,
+      "ctr": 0.0038412291933418692,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e55b82eb-fcb3-440b-a197-c79963623894",
+    "slug": "power-local-llm/myagents-review",
+    "date": "2026-12-23T13:33:27.098Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "MyAgents 评测：桌面端 Agent 工作台与任务系统",
+        "new": "MyAgents 点评：桌面端 Agent 工作台与任务系统"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MyAgents 评测：桌面 Agent 与任务系统",
+        "new": "MyAgents 点评：桌面 Agent 与任务系统"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MyAgents 评测：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。",
+        "new": "MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。"
+      }
+    ],
+    "reason": "label fix: Test/评测 -> Avis/点评/Rezension for an untested review page",
+    "queries": [
+      "my agents; agents anywhere; my dev agents"
+    ],
+    "baseline": {
+      "position": 13.52,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

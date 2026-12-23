@@ -1158,7 +1158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur local derrière l’une des options de reconnaissance vocale de Subtitle Edit.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une application Mac de transcription à achat unique.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une application Mac de transcription à achat unique.',
           '[Comparatif des outils voix et audio](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient ce test.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
           '[Test de pyVideoTrans](/fr/power-local-llm/pyvideotrans-review) — un outil gratuit sous GPL-3.0 qui va au-delà des sous-titres avec la traduction et le doublage par IA, avec des moteurs locaux ou cloud.',
@@ -2282,7 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — Subtitle Edit 其中一个语音转文字选项背后的本地引擎。',
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — 一次性买断的 Mac 转写应用。',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — 一次性买断的 Mac 转写应用。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本评测所属的类别对比。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
           '[pyVideoTrans评测](/zh/power-local-llm/pyvideotrans-review) — 免费的 GPL-3.0 工具，不止于字幕，还能翻译和 AI 配音，可使用本地或云端引擎。',

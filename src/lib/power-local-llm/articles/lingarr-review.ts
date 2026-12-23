@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[LibreTranslate Test](/de/power-local-llm/libretranslate-review) — eine selbst gehostete Übersetzungs-API.",
+          "[LibreTranslate Rezension](/de/power-local-llm/libretranslate-review) — eine selbst gehostete Übersetzungs-API.",
           "[Ollama Test](/de/power-local-llm/ollama-review) — ein lokaler Modellserver.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
@@ -1987,7 +1987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[LibreTranslate 评测](/zh/power-local-llm/libretranslate-review) — 自托管翻译 API。",
+          "[LibreTranslate 点评](/zh/power-local-llm/libretranslate-review) — 自托管翻译 API。",
           "[Ollama 评测](/zh/power-local-llm/ollama-review) — 本地模型服务器。",
           "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
         ]
