@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -127585,7 +127585,7 @@
       {
         "field": "metaDescription",
         "old": "Kokoro is a free, Apache-2.0 local TTS model (82M parameters, 54 voices, 8 languages). ElevenLabs is paid cloud with cloning and 90+ languages. Compared.",
-        "new": "Kokoro is free under Apache 2.0 (82M parameters, 54 voices). ElevenLabs is paid cloud; its local deployment is enterprise early access only."
+        "new": "Kokoro is free under Apache 2.0 (82M parameters, 54 voices). ElevenLabs is paid cloud; it lists on-premise and on-device as enterprise early access."
       },
       {
         "field": "seoTitle-ja",
