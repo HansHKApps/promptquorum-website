@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B (`gpt-oss:20b`)** — a 14 GB download with a 128K context window and the `tools` tag, the smallest download in this list. **Llama 3.3 70B (`llama3.3:70b`)** — a 43 GB download with 128K context and the `tools` tag; use it only if your hardware has more than 43 GB of GPU or unified memory plus room for the context.',
           '**Check the tag before you pull:** Ollama labels tool-capable models with `tools` on their library page. Third-party MCP guides report malformed or skipped tool calls from very small models; if a small model stalls, try a larger tagged model before you change the client.',
           'For structured prompting techniques that improve tool-call quality on any model, see [chain-of-thought prompting](/prompt-engineering/chain-of-thought-prompting).',
-          'For the head-to-head data, see [Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling-2026).',
+          'For the head-to-head data, see [Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling).',
         ],
       },
       mcpVsFunctionCalling: {
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Reading',
         items: [
           '[MCP 2026-07-28: What Changed and What It Means for Local AI Users](/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling-2026) — head-to-head benchmarks for the models recommended above (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling) — head-to-head benchmarks for the models recommended above (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Autonomous Local Agents Actually Work](/power-local-llm/autonomous-local-agents-actually-work) — a reality check on what a local MCP agent can and cannot reliably do over a long-running task.',
           '[Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026](/power-local-llm/continue-dev-vs-cline-vs-aider-local) — adjacent agent context for coding-shaped work; Cline and Continue.dev are also MCP clients.',
           '[Best Local LLMs in 2026](/local-llms/best-local-llms-2026) — model authority for the broader open-weights landscape.',
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B (`gpt-oss:20b`)** — ein Download von 14 GB mit 128K Kontextfenster und dem Tag `tools`, der kleinste Download dieser Liste. **Llama 3.3 70B (`llama3.3:70b`)** — ein Download von 43 GB mit 128K Kontext und dem Tag `tools`; nur einsetzen, wenn Ihre Hardware mehr als 43 GB GPU- oder Unified Memory plus Platz für den Kontext hat.',
           '**Prüfen Sie das Tag vor dem Download:** Ollama kennzeichnet toolfähige Modelle auf der Bibliotheksseite mit `tools`. Drittanbieter-MCP-Anleitungen berichten von fehlerhaften oder ausgelassenen Tool-Calls bei sehr kleinen Modellen; wenn ein kleines Modell hängt, probieren Sie ein größeres Modell mit Tag, bevor Sie den Client ändern.',
           'Für strukturierte Prompting-Techniken, die die Tool-Call-Qualität bei jedem Modell verbessern, siehe [Chain-of-Thought Prompting](/de/prompt-engineering/chain-of-thought-prompting).',
-          'Für Head-to-Head-Daten siehe [Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling-2026).',
+          'Für Head-to-Head-Daten siehe [Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling).',
         ],
       },
       mcpVsFunctionCalling: {
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Literatur',
         items: [
           '[MCP 2026-07-28: Was sich ändert und was das für lokale KI bedeutet](/de/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling-2026) — Head-to-Head-Benchmarks für die oben empfohlenen Modelle (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Beste lokale Modelle für Tool Calling 2026](/de/power-local-llm/best-local-models-tool-calling) — Head-to-Head-Benchmarks für die oben empfohlenen Modelle (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Autonome lokale Agenten funktionieren wirklich](/de/power-local-llm/autonomous-local-agents-actually-work) — ein Realitätscheck, was ein lokaler MCP-Agent über eine langlaufende Aufgabe zuverlässig kann und was nicht.',
           '[Continue.dev vs. Cline vs. Aider: Bester lokaler Coding-Agent 2026](/de/power-local-llm/continue-dev-vs-cline-vs-aider-local) — angrenzender Agent-Kontext für codeförmige Arbeit; Cline und Continue.dev sind ebenfalls MCP-Clients.',
           '[Beste lokale LLMs in 2026](/de/local-llms/best-local-llms-2026) — Modell-Autorität für die breitere Open-Weights-Landschaft.',
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**gpt-oss 20B (`gpt-oss:20b`)** — un téléchargement de 14 Go avec une fenêtre de contexte de 128K et le tag `tools`, le plus petit de cette liste. **Llama 3.3 70B (`llama3.3:70b`)** — un téléchargement de 43 Go avec un contexte de 128K et le tag `tools` ; à utiliser seulement si votre matériel dépasse 43 Go de mémoire GPU ou unifiée, plus la place du contexte.",
           "**Vérifiez le tag avant de télécharger :** Ollama signale les modèles capables d'appeler des outils par le tag `tools` sur leur page. Des guides MCP tiers signalent des appels malformés ou ignorés avec de très petits modèles ; si un petit modèle bloque, essayez un modèle plus grand portant le tag avant de changer de client.",
           "Pour des techniques de prompting structuré qui améliorent la qualité des appels d'outils sur n'importe quel modèle, voir [Chain-of-Thought Prompting](/fr/prompt-engineering/chain-of-thought-prompting).",
-          "Pour les benchmarks tête-à-tête, voir [Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling-2026).",
+          "Pour les benchmarks tête-à-tête, voir [Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling).",
         ],
       },
       mcpVsFunctionCalling: {
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures complémentaires',
         items: [
           '[MCP 2026-07-28 : ce qui change pour l’IA locale](/fr/power-local-llm/mcp-spec-changes-local-ai)',
-          "[Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling-2026) — benchmarks tête-à-tête pour les modèles recommandés ci-dessus (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).",
+          "[Meilleurs modèles locaux pour tool calling 2026](/fr/power-local-llm/best-local-models-tool-calling) — benchmarks tête-à-tête pour les modèles recommandés ci-dessus (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).",
           "[Les agents locaux autonomes fonctionnent vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) — un retour terrain sur ce qu'un agent MCP local peut et ne peut pas faire de manière fiable sur une tâche longue.",
           "[Continue.dev vs Cline vs Aider : meilleur agent de code local 2026](/fr/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexte agent adjacent pour le travail orienté code ; Cline et Continue.dev sont aussi des clients MCP.",
           '[Meilleurs LLMs locaux en 2026](/fr/local-llms/best-local-llms-2026) — autorité modèle pour le paysage open-weights plus large.',
@@ -1980,7 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B（`gpt-oss:20b`）** — ダウンロード 14 GB、コンテキスト 128K、`tools` タグ付きで、この一覧で最小のダウンロードです。**Llama 3.3 70B（`llama3.3:70b`）** — ダウンロード 43 GB、コンテキスト 128K、`tools` タグ付き。43 GB を超える GPU／ユニファイドメモリとコンテキスト分の余裕があるマシンでのみ使ってください。',
           '**pull する前にタグを確認：** Ollama は tool 対応モデルをライブラリページの `tools` タグで示しています。サードパーティーの MCP 解説では、ごく小さいモデルで形式不正または抜け落ちた tool call が報告されています。小さいモデルで止まる場合は、クライアントを変える前に、タグ付きのより大きいモデルを試してください。',
           '任意のモデルで tool call 品質を改善する構造化プロンプティング手法は、[Chain-of-Thought Prompting](/ja/prompt-engineering/chain-of-thought-prompting) を参照してください。',
-          '頭ごなしの比較データは、[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling-2026) を参照してください。',
+          '頭ごなしの比較データは、[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling) を参照してください。',
         ],
       },
       mcpVsFunctionCalling: {
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連資料',
         items: [
           '[MCP 2026-07-28：変更点とローカルAIユーザーへの影響](/ja/power-local-llm/mcp-spec-changes-local-ai)',
-          '[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling-2026) — 上記推奨モデル（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）の頭ごなしベンチマーク。',
+          '[2026 年のローカル tool calling 最強モデル](/ja/power-local-llm/best-local-models-tool-calling) — 上記推奨モデル（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）の頭ごなしベンチマーク。',
           '[自律ローカルエージェントは実際に動く](/ja/power-local-llm/autonomous-local-agents-actually-work) — 長時間タスクでローカル MCP エージェントが何を確実にこなし何ができないかの現実チェック。',
           '[Continue.dev vs Cline vs Aider：2026 年最強のローカルコーディングエージェント](/ja/power-local-llm/continue-dev-vs-cline-vs-aider-local) — コード形態作業のための隣接エージェント文脈；Cline と Continue.dev も MCP クライアント。',
           '[2026 年の最強ローカル LLM](/ja/local-llms/best-local-llms-2026) — より広い open-weights ランドスケープのモデル権威。',
@@ -2527,7 +2527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B (`gpt-oss:20b`)** —— 下载 14 GB，128K 上下文窗口，带 `tools` 标签，是这份列表里最小的下载。**Llama 3.3 70B (`llama3.3:70b`)** —— 下载 43 GB，128K 上下文，带 `tools` 标签；仅当你的硬件有超过 43 GB 的 GPU 或统一内存并留有上下文余量时再用。',
           '**拉取前先看标签：** Ollama 在模型库页面用 `tools` 标签标出支持工具调用的模型。第三方 MCP 指南报告很小的模型会输出格式错误或被跳过的 tool call；如果小模型卡住，请先换用带标签的更大模型，再考虑更换客户端。',
           '提升任何模型 tool call 质量的结构化提示工程方法，参见 [Chain-of-Thought Prompting](/zh/prompt-engineering/chain-of-thought-prompting)。',
-          '逐项基准对比，参见 [2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling-2026)。',
+          '逐项基准对比，参见 [2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling)。',
         ],
       },
       mcpVsFunctionCalling: {
@@ -2695,7 +2695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '延伸阅读',
         items: [
           '[MCP 2026-07-28：有哪些变化，对本地 AI 用户意味着什么](/zh/power-local-llm/mcp-spec-changes-local-ai)',
-          '[2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling-2026) —— 上面推荐模型（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）的逐项对比基准。',
+          '[2026 年最佳本地 tool calling 模型](/zh/power-local-llm/best-local-models-tool-calling) —— 上面推荐模型（Gemma 4、GLM-4.7、Qwen3、Llama 3.3）的逐项对比基准。',
           '[自治本地智能体确实可用](/zh/power-local-llm/autonomous-local-agents-actually-work) —— 本地 MCP 智能体在长任务上能可靠完成什么、不能做什么的现实检查。',
           '[Continue.dev vs Cline vs Aider：2026 年最佳本地编码智能体](/zh/power-local-llm/continue-dev-vs-cline-vs-aider-local) —— 代码形态工作的相邻智能体语境；Cline 与 Continue.dev 也是 MCP 客户端。',
           '[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms-2026) —— 更广 open-weights 生态的模型权威。',
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B (`gpt-oss:20b`)** — una descarga de 14 GB con ventana de contexto de 128K y la etiqueta `tools`, la descarga más pequeña de esta lista. **Llama 3.3 70B (`llama3.3:70b`)** — una descarga de 43 GB con contexto de 128K y la etiqueta `tools`; úsalo solo si tu hardware tiene más de 43 GB de memoria de GPU o unificada, más espacio para el contexto.',
           '**Comprueba la etiqueta antes de descargar:** Ollama marca los modelos con soporte de herramientas con `tools` en su página de la biblioteca. Guías de terceros sobre MCP informan de tool calls malformados o ausentes en modelos muy pequeños; si un modelo pequeño se atasca, prueba un modelo mayor con la etiqueta antes de cambiar de cliente.',
           'Para técnicas de prompting estructurado que mejoran la calidad del tool calling en cualquier modelo, consulta [Chain-of-thought prompting](/es/prompt-engineering/chain-of-thought-prompting).',
-          'Para los datos comparativos, consulta [Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling-2026).',
+          'Para los datos comparativos, consulta [Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling).',
         ],
       },
       mcpVsFunctionCalling: {
@@ -3212,7 +3212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lecturas relacionadas',
         items: [
           '[MCP 2026-07-28: qué cambió y qué significa para la IA local](/es/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling-2026) — benchmarks comparativos para los modelos recomendados arriba (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Mejores modelos locales para tool calling en 2026](/es/power-local-llm/best-local-models-tool-calling) — benchmarks comparativos para los modelos recomendados arriba (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Los agentes locales autónomos realmente funcionan](/es/power-local-llm/autonomous-local-agents-actually-work) — una verificación de la realidad sobre lo que un agente MCP local puede y no puede hacer de forma fiable en una tarea de larga duración.',
           '[Continue.dev vs Cline vs Aider: el mejor agente de código local en 2026](/es/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adyacente para trabajo orientado al código; Cline y Continue.dev también son clientes MCP.',
           '[Mejores LLMs locales en 2026](/es/local-llms/best-local-llms-2026) — referencia de modelos para el panorama más amplio de pesos abiertos.',
@@ -3601,7 +3601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B (`gpt-oss:20b`)** — um download de 14 GB com janela de contexto de 128K e a tag `tools`, o menor download desta lista. **Llama 3.3 70B (`llama3.3:70b`)** — um download de 43 GB com contexto de 128K e a tag `tools`; use apenas se o seu hardware tiver mais de 43 GB de memória de GPU ou unificada, mais espaço para o contexto.',
           '**Confira a tag antes de baixar:** o Ollama marca os modelos com suporte a ferramentas com `tools` na página da biblioteca. Guias de terceiros sobre MCP relatam tool calls malformados ou ausentes em modelos muito pequenos; se um modelo pequeno travar, tente um modelo maior com a tag antes de trocar de cliente.',
           'Para técnicas de prompting estruturado que melhoram a qualidade do tool calling em qualquer modelo, veja [chain-of-thought prompting](/pt/prompt-engineering/chain-of-thought-prompting).',
-          'Para os dados comparativos, veja [Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling-2026).',
+          'Para os dados comparativos, veja [Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling).',
         ],
       },
       mcpVsFunctionCalling: {
@@ -3742,7 +3742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leituras relacionadas',
         items: [
           '[MCP 2026-07-28: o que mudou e o que isso significa para IA local](/pt/power-local-llm/mcp-spec-changes-local-ai)',
-          '[Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling-2026) — benchmarks comparativos para os modelos recomendados acima (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
+          '[Melhores modelos locais para tool calling em 2026](/pt/power-local-llm/best-local-models-tool-calling) — benchmarks comparativos para os modelos recomendados acima (Gemma 4, GLM-4.7, Qwen3, Llama 3.3).',
           '[Os agentes locais autônomos realmente funcionam](/pt/power-local-llm/autonomous-local-agents-actually-work) — uma verificação da realidade sobre o que um agente MCP local pode e não pode fazer de forma confiável em uma tarefa de longa duração.',
           '[Continue.dev vs Cline vs Aider: o melhor agente de código local em 2026](/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local) — contexto de agente adjacente para trabalho orientado a código; Cline e Continue.dev também são clientes MCP.',
           '[Melhores LLMs locais em 2026](/pt/local-llms/best-local-llms-2026) — referência de modelos para o panorama mais amplo de pesos abertos.',
@@ -4127,7 +4127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B (`gpt-oss:20b`)** — تنزيل بحجم 14 GB، ونافذة سياق 128K، ووسم `tools`، وهو أصغر تنزيل في هذه القائمة. **Llama 3.3 70B (`llama3.3:70b`)** — تنزيل بحجم 43 GB، وسياق 128K، ووسم `tools`؛ استخدمه فقط إذا كان عتادك يملك أكثر من 43 GB من ذاكرة GPU أو الذاكرة الموحدة، إضافة إلى مساحة للسياق.',
           '**تحقق من الوسم قبل التنزيل:** يضع Ollama وسم `tools` على النماذج التي تدعم الأدوات في صفحة المكتبة. وتفيد أدلة MCP من أطراف ثالثة بوجود tool calls مشوّهة أو مفقودة في النماذج الصغيرة جداً؛ فإذا تعثّر نموذج صغير، جرّب نموذجاً أكبر يحمل الوسم قبل تغيير العميل.',
           'لتقنيات الصياغة المنظمة التي تحسّن جودة استدعاء الأدوات على أي نموذج، راجع [chain-of-thought prompting](/ar/prompt-engineering/chain-of-thought-prompting).',
-          'للبيانات المقارنة المباشرة، راجع [أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling-2026).',
+          'للبيانات المقارنة المباشرة، راجع [أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling).',
         ],
       },
       mcpVsFunctionCalling: {
@@ -4268,7 +4268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قراءة ذات صلة',
         items: [
           '[MCP 2026-07-28: ما الذي تغيّر وماذا يعني لمستخدمي الذكاء الاصطناعي المحلي](/ar/power-local-llm/mcp-spec-changes-local-ai)',
-          '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling-2026) — معايير مقارنة مباشرة للنماذج الموصى بها أعلاه (Gemma 4 وGLM-4.7 وQwen3 وLlama 3.3).',
+          '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling) — معايير مقارنة مباشرة للنماذج الموصى بها أعلاه (Gemma 4 وGLM-4.7 وQwen3 وLlama 3.3).',
           '[وكلاء الذكاء الاصطناعي المحلي الذاتيون يعملون فعلاً](/ar/power-local-llm/autonomous-local-agents-actually-work) — تحقق من الواقع حول ما يستطيع وكيل MCP المحلي وما لا يستطيع فعله بشكل موثوق في مهمة طويلة الأمد.',
           '[Continue.dev مقابل Cline مقابل Aider: أفضل وكيل برمجة محلي في 2026](/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local) — سياق وكيل مجاور للعمل المرتكز على الكود؛ Cline وContinue.dev أيضاً عملاء MCP.',
           '[أفضل نماذج لغوية محلية في 2026](/ar/local-llms/best-local-llms-2026) — مرجع النماذج لمشهد الأوزان المفتوحة الأشمل.',
@@ -4654,7 +4654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**gpt-oss 20B(`gpt-oss:20b`)** — 다운로드 14GB, 128K 컨텍스트 창, `tools` 태그이며 이 목록에서 가장 작은 다운로드입니다. **Llama 3.3 70B(`llama3.3:70b`)** — 다운로드 43GB, 128K 컨텍스트, `tools` 태그. 하드웨어에 43GB를 넘는 GPU 또는 통합 메모리와 컨텍스트 여유가 있을 때만 사용하십시오.',
           '**다운로드 전에 태그를 확인하십시오:** Ollama는 도구를 지원하는 모델에 라이브러리 페이지에서 `tools` 태그를 붙입니다. 서드파티 MCP 가이드는 아주 작은 모델에서 잘못되거나 빠진 tool call이 나온다고 보고합니다. 작은 모델이 막히면 클라이언트를 바꾸기 전에 태그가 있는 더 큰 모델을 시도하십시오.',
           '어떤 모델에서든 tool calling 품질을 높이는 구조적 프롬프팅 기법은 [Chain-of-thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting)을 참조하십시오.',
-          '비교 데이터는 [2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026)을 참조하십시오.',
+          '비교 데이터는 [2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling)을 참조하십시오.',
         ],
       },
       mcpVsFunctionCalling: {
@@ -4796,7 +4796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 읽기',
         items: [
           '[MCP 2026-07-28: 변경 사항과 로컬 AI 사용자에게 미치는 영향](/ko/power-local-llm/mcp-spec-changes-local-ai)',
-          '[2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026) — 위에서 권장한 모델(Gemma 4, GLM-4.7, Qwen3, Llama 3.3)에 대한 비교 벤치마크.',
+          '[2026년 tool calling을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling) — 위에서 권장한 모델(Gemma 4, GLM-4.7, Qwen3, Llama 3.3)에 대한 비교 벤치마크.',
           '[로컬 자율 에이전트가 실제로 작동합니다](/ko/power-local-llm/autonomous-local-agents-actually-work) — 장시간 작업에서 로컬 MCP 에이전트가 안정적으로 할 수 있는 것과 없는 것에 대한 현실 점검.',
           '[Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트](/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local) — 코드 중심 작업을 위한 인접 에이전트 맥락. Cline과 Continue.dev도 MCP 클라이언트입니다.',
           '[2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 더 넓은 오픈 웨이트 환경을 위한 모델 참조.',

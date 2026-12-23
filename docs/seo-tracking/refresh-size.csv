@@ -1490,6 +1490,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/perfect-memory-review,2299,3523,1431,207,62.2,9.0,0,81de98265,3cf8f8e85
 2026-12-22,batch3,/power-local-llm/pajdo-review,2576,3705,1362,233,52.9,9.0,0,7cd29941e,b39c90051
 2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2880,657,63,28.7,2.8,0,7cd29941e,9486f40e3
+2026-12-23,batch4,/power-local-llm/local-ai-image-generation-vs-cloud,4098,4909,1141,330,27.8,8.1,113,81ab84c12,b8c90a2e9
 2026-12-23,batch4,/power-local-llm/t3-code-review,2073,2826,928,175,44.8,8.4,122,81ab84c12,2c380ba28
 2026-12-23,batch3,/power-local-llm/local-ai-agents-business-workflows-eu-compliance,5431,6679,5080,3832,93.5,70.6,0,fe04b9130,01a783ac8
 2026-12-22,batch3,/smart-home/home-as-energy-microgrid,2278,3420,2328,1186,102.2,52.1,0,10b24a3c5,a489ee776
@@ -1498,3 +1499,11 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/prompt-bites/local-ai-trend-frontier-desktop-ai,2739,3654,1228,313,44.8,11.4,1,a144ec88d,0eaba707c
 2026-12-22,batch3,/prompt-bites/local-ai-trend-hybrid-local-cloud-routing,1621,2535,1238,324,76.4,20.0,1,a144ec88d,f7f95b5c5
 2026-12-23,batch4,/power-local-llm/local-ai-agents-with-mcp,7012,8701,2501,812,35.7,11.6,69,0b4b75a8c,ba8a9d745
+2026-12-23,batch4,/prompt-bites/best-14b-models-coding,1492,2392,1215,315,81.4,21.1,70,c221338f3,fb0a90182
+2026-12-23,batch4,/power-local-llm/ultimate-vocal-remover-review,2526,2924,1694,1296,67.1,51.3,85,ab60edc76,a7f471132
+2026-12-23,batch4,/prompt-bites/best-local-llm-for-translation,1413,2755,1361,19,96.3,1.3,84,60b14628f,43cd0c1ab
+2026-12-23,batch4,/power-local-llm/best-local-models-tool-calling-2026,5397,6614,1309,92,24.3,1.7,88,fab36f2cb,f005f7468
+2026-12-23,batch4,/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference,4123,4768,2659,2014,64.5,48.8,64,9b47fd756,9d192ef37
+2026-12-23,batch4,/local-llms/best-local-llms-business-writing,3101,4403,1356,54,43.7,1.7,48,f07cb34ff,a0b249832
+2026-12-23,batch4,/power-local-llm/voicestudio-review,2734,4099,1678,313,61.4,11.4,62,cb93ca665,a6ff0baf4
+2026-12-23,batch4,/prompt-bites/best-ollama-models-4gb-vram,1696,2348,677,25,39.9,1.5,68,a2457752b,cf3e024b0

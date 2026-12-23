@@ -674,7 +674,7 @@
   },
   {
     "id": "4a1d65cb-f8ab-43b9-a2c4-0198d06315d9",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
     "date": "2026-08-29T06:33:32.691Z",
     "fields": [
       {
@@ -6199,7 +6199,7 @@
   },
   {
     "id": "da4dac77-34e4-46a3-b94c-520cd69c5c61",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.091Z",
     "fields": [
       {
@@ -6224,7 +6224,7 @@
   },
   {
     "id": "1f213fa4-c0b5-4394-bcc3-e185cb19b705",
-    "slug": "/de/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/de/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.274Z",
     "fields": [
       {
@@ -6250,7 +6250,7 @@
   },
   {
     "id": "2d0de0c5-5dba-43a0-b2f3-485b92ec17ae",
-    "slug": "/fr/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/fr/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.402Z",
     "fields": [
       {
@@ -6276,7 +6276,7 @@
   },
   {
     "id": "2f3935ae-35c5-4320-a7cb-5542a7cb7a1d",
-    "slug": "/ja/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ja/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.526Z",
     "fields": [
       {
@@ -6302,7 +6302,7 @@
   },
   {
     "id": "31a4ac03-da5f-46ae-9eda-e567c0a6cf3a",
-    "slug": "/zh/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/zh/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.650Z",
     "fields": [
       {
@@ -6328,7 +6328,7 @@
   },
   {
     "id": "2681fa4c-3b9b-4980-b5a8-157cf2d06d56",
-    "slug": "/es/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/es/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.773Z",
     "fields": [
       {
@@ -6354,7 +6354,7 @@
   },
   {
     "id": "3d61545b-d1ee-41a0-96b0-b548563297e9",
-    "slug": "/pt/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/pt/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.895Z",
     "fields": [
       {
@@ -6380,7 +6380,7 @@
   },
   {
     "id": "038bd32d-193b-41d0-85b7-f4bc5f3958c2",
-    "slug": "/ar/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ar/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:18.027Z",
     "fields": [
       {
@@ -6406,7 +6406,7 @@
   },
   {
     "id": "960c0703-3a1e-47a2-a1de-d3b985e0216f",
-    "slug": "/ko/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ko/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:18.149Z",
     "fields": [
       {
@@ -126818,6 +126818,708 @@
       "period": "90d to 2026-12-22"
     },
     "deployedAt": null
+  },
+  {
+    "id": "a9f097b6-b200-4df1-89b5-7d636ec103e1",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
+    "date": "2026-12-22T23:54:19.755Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "Five local models tool-call reliably in 2026: Gemma 4 27B ... (128-word lead)",
+        "new": "Five local models tool-call reliably in PromptQuorum's MCP tests ... (44 words)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead shortened to 44 words, runtime-layer and other-tests sections, 3 FAQs (runtime setup, sub-7B, newer models), DE meta within budget, DE legal wording hedged",
+    "queries": [
+      "best local model for tool calling",
+      "best small model for tool calling",
+      "best local llm for tool calling",
+      "best tool calling platform",
+      "best tool calling local llm"
+    ],
+    "baseline": {
+      "position": 7.74,
+      "impressions": 8741,
+      "clicks": 56,
+      "ctr": 0.006406589635053197,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "68b22879-b4af-4119-9f45-e26be76f4479",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
+    "date": "2026-12-22T23:54:19.883Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQ on best platform and how to enable tool calling in Ollama, LM Studio, llama.cpp, vLLM; 2 more FAQs",
+    "queries": [
+      "best tool calling platform",
+      "best tool calling tools"
+    ],
+    "baseline": {
+      "position": 17.12,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27fde0f1-d7fa-43bd-a95b-4e2530274945",
+    "slug": "/power-local-llm/local-ai-image-generation-vs-cloud",
+    "date": "2026-12-22T23:54:58.334Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Run FLUX, SD 3.5 and Qwen-Image free on your own GPU, or use Adobe Firefly and getimg.ai in the cloud. VRAM, licenses and fine print compared.",
+        "new": "Compare FLUX, SD 3.5, Qwen-Image and Z-Image Turbo on your own GPU with Adobe Firefly and getimg.ai in the cloud: VRAM, licenses and prices."
+      }
+    ],
+    "reason": "batch4 full refresh 2026-12-23: Qwen-Image-2.1 licence correction, Z-Image Turbo, prices with read dates, interfaces and break-even sections, 9 new heroes, meta rewrites for KO/JA/ES/DE query coverage",
+    "queries": [
+      "로컬 ai 이미지 생성",
+      "로컬 이미지 생성 ai",
+      "로컬 ai 이미지 생성 모델",
+      "flux ai ローカル",
+      "画像生成ai ローカル 比較",
+      "hay algun modelo local para generacion de imagenes",
+      "flux lokal"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 5680,
+      "clicks": 113,
+      "ctr": 0.0199,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e82d0387-c67c-4015-abca-06e2120cc0ef",
+    "slug": "/power-local-llm/ultimate-vocal-remover-review",
+    "date": "2026-12-23T00:13:39.883Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ultimate Vocal Remover Review: Free Local Stem Splitter",
+        "new": "Ultimate Vocal Remover 6 Review: Free Stem Splitter"
+      }
+    ],
+    "reason": "Page refreshed for UVR 6 (released 2026-12-11, v6.0.3 2026-12-18): title/meta aligned to the 'ultimate vocal remover 6' and uvr6 queries, FAQ for Linux, safe download and installer choice, new heroes",
+    "queries": [
+      "ultimate vocal remover",
+      "ultimate vocal remover 6",
+      "uvr6",
+      "ultimate vocal remover linux",
+      "uvr"
+    ],
+    "baseline": {
+      "position": 9.72,
+      "impressions": 5026,
+      "clicks": 26,
+      "ctr": 0.005173099880620772,
+      "period": "2026-11-26..2026-12-23 (28d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fbb108e6-ef19-4df4-9e9e-fc4353904666",
+    "slug": "/power-local-llm/voicestudio-review",
+    "date": "2026-12-23T01:02:28.245Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "VoiceStudio review: free AGPL-3.0 local studio for voice cloning, video dubbing, dictation and transcription on Mac, Windows and Linux. Not tested.",
+        "new": "Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, license notes. Not tested."
+      }
+    ],
+    "reason": "batch4 refresh: GSC gaps (is voicestudio good, voicestudio pro, requirements, android apk, JA 日本語), 0.6.2 facts, Pro pricing, FAQ 6 to 10, FR title Test to Avis",
+    "queries": [
+      "voicestudio",
+      "is voicestudio good",
+      "voice studio github apk",
+      "voicestudio pro",
+      "voice studio requisitos",
+      "voicestudio 使い方",
+      "voicestudio 日本語"
+    ],
+    "baseline": {
+      "position": 8.85,
+      "impressions": 3027,
+      "clicks": 18,
+      "ctr": 0.005946481665014866,
+      "period": "2026-11-26..2026-12-23 (28d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9b7d9c8c-53d2-4013-b646-337d215acd9c",
+    "slug": "/local-llms/best-local-llms-business-writing",
+    "date": "2026-12-23T01:12:08.555Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Best local LLMs for writing emails and business documents: Mistral Small 3.2 24B for concise drafts, Qwen3.8-27B for proposals, Gemma 4 12B for laptops.",
+        "new": "Editorial picks of local LLMs for emails and business documents: Mistral Small 3.2 24B for drafts, Qwen3.8-27B for proposals, Gemma 4 12B for laptops."
+      }
+    ],
+    "reason": "b4-p12 refresh 2026-12-23: model cards re-read, Qwen4-35B-A3B and Mistral Small 4 options, thinking-mode and test-your-own FAQs, EN FAQ questions aligned to GSC queries, VRAM-based context default, 9 locales; meta softened from Best to Editorial picks",
+    "queries": [
+      "best llm for email writing",
+      "best llm for writing emails",
+      "local llm for business",
+      "best local llm for writing",
+      "writing style analysis",
+      "best private or self-hosted ai for business communications"
+    ],
+    "baseline": {
+      "position": 9.28,
+      "impressions": 1454,
+      "clicks": 20,
+      "ctr": 0.013755158184319119,
+      "period": "28d 2026-11-26 to 2026-12-23 (EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "07999cdd-2e23-49a4-a44e-eac57d2fd800",
+    "slug": "/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.100Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "A system prompt sets AI behavior for the whole session; a user prompt drives one request. See the difference, API examples, and debug patterns.",
+        "new": "System prompt vs user prompt: one sets standing rules, the other drives each request. See the field names for OpenAI, Anthropic and Gemini, and the limits."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt vs user prompt",
+      "what is system prompt and user prompt",
+      "difference between system prompt and user prompt"
+    ],
+    "baseline": {
+      "position": 6.71,
+      "impressions": 4386,
+      "clicks": 25,
+      "ctr": 0.005699954400364797,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0c045891-5830-4f89-b458-b3c506305579",
+    "slug": "/de/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.152Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "System Prompt vs User Prompt: Der Unterschied 2026",
+        "new": "Was ist ein System Prompt? Unterschied zum User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "System Prompts legen das KI-Verhalten fest; User Prompts steuern jede Anfrage. Unterschied, Interaktion und Beispiele für GPT-6 und Claude erklärt.",
+        "new": "Was ist ein System Prompt? Er setzt feste Regeln für die Sitzung, der User Prompt steuert jede Anfrage. Mit API-Feldern von OpenAI, Anthropic und Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt",
+      "system prompt erklärung",
+      "was ist ein system prompt"
+    ],
+    "baseline": {
+      "position": 6.22,
+      "impressions": 459,
+      "clicks": 5,
+      "ctr": 0.010893246187363835,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ca246236-14f6-494d-b195-970baaf9031e",
+    "slug": "/es/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.202Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "¿Qué Es un System Prompt? Diferencias con User Prompt",
+        "new": "¿Qué es un System Prompt? Diferencias con User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Un system prompt define cómo se comporta un modelo de IA en toda la sesión; el user prompt controla cada solicitud. Ejemplos y patrones de depuración.",
+        "new": "Qué es un system prompt y en qué se diferencia del user prompt: reglas fijas frente a la tarea de cada petición. Campos de OpenAI, Anthropic y Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt",
+      "que es un system prompt",
+      "partes de un system prompt en español"
+    ],
+    "baseline": {
+      "position": 6.41,
+      "impressions": 478,
+      "clicks": 4,
+      "ctr": 0.008368200836820083,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7df0e1cd-904f-4f60-9abc-843e95c4a19f",
+    "slug": "/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.252Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "系统提示词 vs 用户提示词：2026 区别",
+        "new": "系统提示词 vs 用户提示词：区别与字段名（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "系统提示词定义 AI 的行为。用户提示词处理每次请求。关键区别与 GPT-6 和 Claude 的示例。",
+        "new": "系统提示词设定整个会话的固定规则，用户提示词决定每次请求的任务。附 OpenAI、Anthropic 与 Gemini 的字段名对照及各自的局限。"
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "系统提示"
+    ],
+    "baseline": {
+      "position": 5.76,
+      "impressions": 154,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fdab36eb-63cc-4023-882f-b35ace31acad",
+    "slug": "/pt/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.302Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "System Prompt vs User Prompt: As Diferenças (2026)",
+        "new": "O que é um System Prompt? Diferença para o User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "System prompt define o comportamento da IA durante toda a sessão; user prompt controla cada solicitação. Diferenças, exemplos de API e depuração.",
+        "new": "O que é um system prompt e como ele difere do user prompt: regras fixas versus a tarefa de cada requisição. Com os campos da OpenAI, Anthropic e Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt"
+    ],
+    "baseline": {
+      "position": 6.66,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "89b6a3ba-92a1-4d77-9785-e88e18336556",
+    "slug": "/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.352Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompt Système vs Prompt Utilisateur : Différences 2026",
+        "new": "Prompt système vs prompt utilisateur : les différences"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Les prompts système définissent le comportement IA. Les prompts utilisateur gèrent chaque requête. Différences clés et exemples pour GPT-6 et Claude.",
+        "new": "Qu'est-ce qu'un prompt système ? Il fixe les règles permanentes, le prompt utilisateur pilote chaque requête. Champs d'OpenAI, Anthropic et Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt",
+      "prompt system"
+    ],
+    "baseline": {
+      "position": 6.57,
+      "impressions": 453,
+      "clicks": 3,
+      "ctr": 0.006622516556291391,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "96f03e26-62f9-465e-8792-842a3643a832",
+    "slug": "/ja/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.402Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "システムプロンプトとユーザープロンプトの違いとは",
+        "new": "システムプロンプトとは？ユーザープロンプトとの違い"
+      },
+      {
+        "field": "metaDescription",
+        "old": "システムプロンプトはセッション全体のAI挙動を設定し、ユーザープロンプトは1回のリクエストを指定します。違いとAPI実例、設計の原則を解説します。",
+        "new": "システムプロンプトとは何か。セッション全体の固定ルールを定め、ユーザープロンプトは毎回の依頼を指示します。OpenAI・Anthropic・Geminiのフィールド名と限界も解説。"
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "システムプロンプトとは"
+    ],
+    "baseline": {
+      "position": 6.82,
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f46f99ed-1d6f-4ddf-b343-b3b405460988",
+    "slug": "/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.453Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "⁨System Prompt⁩ مقابل ⁨User Prompt⁩: دور كل منهما",
+        "new": "ما هو System Prompt؟ الفرق بينه وبين User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "يحدد system prompt سلوك الذكاء الاصطناعي طوال الجلسة، بينما يدير user prompt كل طلب. الفرق بين GPT وClaude وOllama مع أمثلة API.",
+        "new": "System Prompt يضع قواعد ثابتة للجلسة كلها، وUser Prompt يحدد مهمة كل طلب. تعرّف على حقول OpenAI وAnthropic وGemini وعلى حدود كل منهما."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "when to use system prompts vs user prompts"
+    ],
+    "baseline": {
+      "position": 6.98,
+      "impressions": 97,
+      "clicks": 2,
+      "ctr": 0.020618556701030927,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ee71f74f-4c7a-4086-b632-5dfe70872833",
+    "slug": "/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.503Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "시스템 프롬프트 vs 사용자 프롬프트: 하나는 세션 전체의 AI 동작을 제어하고, 하나는 각 턴을 이끕니다. API 예제 및 디버그 패턴 포함.",
+        "new": "시스템 프롬프트란 무엇인가: 세션 전체의 고정 규칙을 정하고, 사용자 프롬프트는 매 요청의 작업을 정합니다. OpenAI·Anthropic·Gemini 필드와 한계를 정리했습니다."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "시스템 프롬프트",
+      "시스템프롬프트",
+      "시스템 프롬프트란"
+    ],
+    "baseline": {
+      "position": 3.7,
+      "impressions": 551,
+      "clicks": 24,
+      "ctr": 0.043557168784029036,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4a1d65cb-f8ab-43b9-a2c4-0198d06315d9",
+    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-08-29T06:33:32.691Z",
+    "fields": [
+      {
+        "field": "diagnosis",
+        "old": "not yet reviewed in this campaign",
+        "new": "reviewed, no change made -- diagnosis-E dominated"
+      }
+    ],
+    "reason": "14,215 impr, 0.89% CTR. Head queries ('best local model for tool calling', 'best local tool calling model') already convert well (15.5%-20.8% CTR at pos 2.2-2.4). The 0%-CTR segment is dominated by hyper-specific/technical queries at excellent positions -- 'open-weight llm tool calling reliability techniques failure modes' (59 impr, pos 2.2, 0%), 'reliable structured tool calling local llm without json schemas' (60 impr, pos 3.7, 0%), 'local llm agent 7b vs 14b tool calling benchmark 2026' (108 impr, pos 2.4, 0%) -- the same '+2026 qualifier kills CTR at an otherwise-identical position' pattern seen on best-amd-gpus-local-llm also repeats here ('best local llm for tool calling' 3% CTR pos 5.0 vs 'best local llm for tool calling 2026' 0% CTR pos 5.9). Checked the literal query 'cline hit repeated tool call failures. try guiding it with a new prompt.' (57 impr, pos 7.1, 0%) against the article -- Cline-specific failure modes and retry behavior are already covered in depth per model, no gap found. Checked TOC completeness across locales -- only DE has one extra entry vs the other 8, too marginal to chase without a query signal behind it (unlike the AMD page's proven-high-volume gap). No title/meta/content change made; diagnosis-E per campaign policy.",
+    "baseline": {
+      "impressions": 14215,
+      "clicks": 126,
+      "ctr": 0.008863876187126274,
+      "period": "last 90 days"
+    },
+    "results": [
+      {
+        "measuredAt": "2026-11-02",
+        "window": "28d",
+        "tPlus": "T+28",
+        "clicks": 70,
+        "impressions": 6055,
+        "ctr": 0.01156,
+        "position": 5.11,
+        "ctrDeltaPp": 0.27,
+        "z": 1.8,
+        "verdict": "no significant change",
+        "flags": [
+          "start date approximate (no deploy date logged)",
+          "window mismatch 90d vs 28d — compare per-day",
+          "no baseline position",
+          "2 logged changes on this page — effects not separable; first change measured"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da4dac77-34e4-46a3-b94c-520cd69c5c61",
+    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.091Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Best Local Tool-Calling Models 2026: Real MCP Benchmarks",
+        "new": "Best Small Local Models for Tool Calling 2026: MCP Tests"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compare Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, and Llama 3.3 70B for tool-calling reliability. Real MCP benchmarks, not leaderboard scores.",
+        "new": "Best small local LLM for tool calling? Gemma 4 27B runs in 16 GB VRAM at ~95% well-formed calls. Compared with Qwen3, GLM-4.7, Llama 3.3 on real MCP."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 3.3,
+      "impressions": 200,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "GSC query paste 2026-10-19"
+    }
+  },
+  {
+    "id": "1f213fa4-c0b5-4394-bcc3-e185cb19b705",
+    "slug": "/de/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.274Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Beste lokale Tool-Calling-Modelle 2026: MCP-Benchmarks",
+        "new": "Beste kleine lokale Modelle für Tool Calling 2026: MCP-Tests"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Vergleichen Sie Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder und Llama 3.3 für Zuverlässigkeit von Tool Calls. Echte MCP-Benchmarks, keine Leaderboard-Scores.",
+        "new": "Bestes kleines lokales LLM für Tool Calling? Gemma 4 27B: 16 GB VRAM, ca. 95 % wohlgeformte Aufrufe. Verglichen mit Qwen3, GLM-4.7, Llama 3.3 auf echtem MCP."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 4.04,
+      "impressions": 246,
+      "clicks": 4,
+      "ctr": 0.016260162601626018,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "2d0de0c5-5dba-43a0-b2f3-485b92ec17ae",
+    "slug": "/fr/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.402Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Modèles locaux pour le tool calling 2026 : Qwen, Llama",
+        "new": "Meilleurs petits modèles locaux pour tool calling 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Comparez Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder et Llama 3.3 pour la fiabilité du Tool Calling. Benchmarks MCP réels, pas des scores de classement.",
+        "new": "Meilleur petit LLM local pour le tool calling ? Gemma 4 27B : 16 GB de VRAM, ~95 % d'appels valides. Comparé à Qwen3, GLM-4.7 et Llama 3.3 sur MCP réel."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 5.04,
+      "impressions": 71,
+      "clicks": 2,
+      "ctr": 0.028169014084507043,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "2f3935ae-35c5-4320-a7cb-5542a7cb7a1d",
+    "slug": "/ja/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.526Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "ベストローカルツール呼び出しモデル2026 : 実MCP ベンチマーク",
+        "new": "小型ローカルLLMのツール呼び出し比較2026：MCP実測"
+      },
+      {
+        "field": "metaDescription",
+        "old": "2026年のツール呼び出しに最適なローカルLLM。Qwen3、Llama 3.3、Mistralを実機テスト。関数呼び出し精度、JSON出力の信頼性、エージェント対応を比較。",
+        "new": "ツール呼び出しに強い小型ローカルLLMは？Gemma 4 27BはVRAM約16 GBで整形式の呼び出し率約95%。Qwen3・GLM-4.7・Llama 3.3と実MCPサーバーで比較。"
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 6.31,
+      "impressions": 16,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "31a4ac03-da5f-46ae-9eda-e567c0a6cf3a",
+    "slug": "/zh/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.650Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "最佳本地工具调用模型2026：真实MCP基准",
+        "new": "最佳小型本地工具调用模型2026：MCP实测对比"
+      },
+      {
+        "field": "metaDescription",
+        "old": "比较Gemma 4、GLM-4.7、Qwen3、Qwen3-Coder和Llama 3.3的工具调用可靠性。真实MCP基准，而非排行榜分数。",
+        "new": "工具调用最佳小型本地模型？Gemma 4 27B 仅需约16 GB VRAM，格式正确率约95%。与Qwen3、GLM-4.7、Llama 3.3在真实MCP服务器上对比。"
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 5.45,
+      "impressions": 113,
+      "clicks": 4,
+      "ctr": 0.035398230088495575,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "2681fa4c-3b9b-4980-b5a8-157cf2d06d56",
+    "slug": "/es/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.773Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Mejores modelos locales para Tool Calling 2026: MCP real",
+        "new": "Mejores modelos pequeños para Tool Calling 2026: MCP real"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compara Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B y Llama 3.3 70B en fiabilidad de Tool Calling. Benchmarks MCP reales, no de leaderboard.",
+        "new": "¿Mejor LLM local pequeño para tool calling? Gemma 4 27B: 16 GB de VRAM y ~95 % de llamadas válidas. Comparado con Qwen3, GLM-4.7 y Llama 3.3 en MCP real."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 4.65,
+      "impressions": 86,
+      "clicks": 2,
+      "ctr": 0.023255813953488372,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "3d61545b-d1ee-41a0-96b0-b548563297e9",
+    "slug": "/pt/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:17.895Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Melhores modelos locais para Tool Calling 2026: MCP real",
+        "new": "Melhores modelos pequenos para Tool Calling 2026: MCP real"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Compare Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B e Llama 3.3 70B na confiabilidade de Tool Calling. Benchmarks MCP reais, não de leaderboard.",
+        "new": "Melhor LLM local pequeno para tool calling? Gemma 4 27B: 16 GB de VRAM e ~95% de chamadas válidas. Comparado a Qwen3, GLM-4.7 e Llama 3.3 em MCP real."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 4.27,
+      "impressions": 103,
+      "clicks": 3,
+      "ctr": 0.02912621359223301,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "038bd32d-193b-41d0-85b7-f4bc5f3958c2",
+    "slug": "/ar/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:18.027Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "نماذج استدعاء الأدوات المحلية ⁨2026⁩: ⁨Qwen3⁩ و⁨Gemma⁩",
+        "new": "أفضل نماذج استدعاء الأدوات المحلية الصغيرة ⁨2026⁩"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Qwen3 32B وGemma 4 27B وLlama 3.3 70B مُقيَّمة على سير عمل MCP حقيقية. موثوقية استدعاء الأدوات والفشل وVRAM لكل نموذج — لا نقاط لوحة صدارة.",
+        "new": "ما أفضل نموذج محلي صغير لاستدعاء الأدوات؟ يعمل Gemma 4 27B بنحو 16 GB من VRAM وبدقة ~95%. مقارنة مع Qwen3 وGLM-4.7 وLlama 3.3 على خوادم MCP حقيقية."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 10,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
+  },
+  {
+    "id": "960c0703-3a1e-47a2-a1de-d3b985e0216f",
+    "slug": "/ko/power-local-llm/best-local-models-tool-calling-2026",
+    "date": "2026-10-19T20:22:18.149Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "2026년 Tool Calling 최고 로컬 모델: 실제 MCP 벤치마크",
+        "new": "2026년 소형 로컬 Tool Calling 모델 추천: MCP 실측"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B의 Tool Calling 신뢰성 비교. 리더보드가 아닌 실제 MCP 벤치마크입니다.",
+        "new": "소형 로컬 Tool Calling 모델은? Gemma 4 27B는 VRAM 약 16 GB에서 올바른 호출 약 95%. Qwen3, GLM-4.7, Llama 3.3과 실제 MCP 서버로 비교."
+      }
+    ],
+    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
+    "baseline": {
+      "position": 4.27,
+      "impressions": 110,
+      "clicks": 5,
+      "ctr": 0.045454545454545456,
+      "period": "28d to 2026-10-18",
+      "source": "gsc-backfill"
+    }
   },
   {
     "id": "55fa3601-4b2c-4781-a222-868a31f1aabf",

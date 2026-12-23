@@ -1106,7 +1106,7 @@
     ]
   },
   {
-    "file": "src/lib/power-local-llm/articles/best-local-models-tool-calling-2026.ts",
+    "file": "src/lib/power-local-llm/articles/best-local-models-tool-calling.ts",
     "models": [
       "GLM-4.7 32B",
       "Gemma 4 27B",

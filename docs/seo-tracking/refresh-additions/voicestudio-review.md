@@ -1,0 +1,1324 @@
+
+## 2026-12-23 (vs origin/main)
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), also called "OmniVoice Studio" in the website\'s structured data) is an open-source desktop app that clones and designs voices, dubs video, transcribes speech, dictates text and narrates books, with models running on your own computer. The core 
+- Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, privacy fix. Not tested.
+- voicestudio system requirements
+- **VoiceStudio 0.6.2 (released 22 December 2026) is an AGPL-3.0 desktop studio that clones voices, dubs video, transcribes and dictates; its maker says the free app runs on your own machine without an account.** Sources: maker\'s website, release notes and GitHub, read on 23 December 2026.
+- Runs on macOS, Windows, Linux and in Docker, plus an iPhone app on the App Store and an Android APK, both labelled preview.
+- Maintenance: the latest stable release is 0.6.2 from 22 December 2026 and the main branch changed on the same day, so the last upstream update is 22 December 2026 and no stale-project warning applies.
+- Version: nine tagged builds, betas included, appeared between 8 and 22 December 2026, so releases move fast; 0.6.2 was the newest stable tag when PromptQuorum read the releases on 23 December 2026.
+- Cost: the app is free under AGPL-3.0; the closed-source Pro build is paid, per user per year or as a one-time Lifetime license, with prices in US dollars on the maker\'s Pro page.
+- Platforms: stable on macOS (Apple silicon), Windows and Linux plus Docker images; an iPhone app is on the App Store and an Android APK is attached to releases, both labelled preview.
+- Privacy: the 0.6.2 release notes say earlier macOS and Linux builds bundled a Microsoft runtime that reported usage data to Microsoft by default and that 0.6.2 turns this off; this is the maker\'s statement, not an audit.
+- Maker: the repository maintainers, with an individual developer named as creator in the site data; the terms fall under the law of India and the website gives no company imprint, while the App Store lists YUPCHA SOFTWARES PRIVATE LIMITED as seller.
+- This review is based on [voicestudio.sh](https://voicestudio.sh), its [privacy](https://voicestudio.sh/privacy), [terms](https://voicestudio.sh/terms) and [Pro](https://voicestudio.sh/pro) pages, the [GitHub repository](https://github.com/debpalash/VoiceStudio) with its releases and documentation, a
+- .dmg for Apple silicon, signed and notarized per the release notes (an Intel build exists with limits), or Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Setup .exe for x64 (and ARM, experimental), unsigned per the release notes so SmartScreen may warn, or a PowerShell one-liner: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb or AppImage for x64, also Snap and AUR; packages are not code-signed per the release notes: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK signed by the maker, from GitHub Releases, the F-Droid repo or Obtainium, labelled preview: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Free App Store listing "VoiceStudio: AI Voice & Dub", iOS 17+, labelled preview; releases also carry an unsigned IPA: [App Store](https://apps.apple.com/us/app/voicestudio-ai-voice-dub/id6825961700)
+- Version reviewed: 0.6.2, the latest stable release, published on 22 December 2026 per the [GitHub release page](https://github.com/debpalash/VoiceStudio/releases/latest) read on 23 December 2026. The last upstream update (newest release and commit) is dated 22 December 2026. GitHub is only the deliv
+- **The website says about 8 GB of RAM is enough to start and a GPU is optional but faster; the maker\'s OmniVoice guide advises about 6 GB of dedicated VRAM for the default engine.**
+- About 8 GB RAM to start per the website; the OmniVoice guide advises 6 GB of dedicated VRAM for the default engine, and says 4 GB cards render in minutes
+- About 10 GB free on macOS per the install guide; each model download needs its own size plus 2 GB free
+- The OmniVoice guide says an 8 GB Apple silicon Mac renders several times slower than real time; a GGUF variant targets low VRAM or CPU
+- 3 to 10 seconds of clean audio is the sweet spot; with a supplied transcript the clip is limited to 20 seconds
+- Android 10+ and iOS 17+ are labelled preview; iOS is on the App Store, and the IPA attached to releases is unsigned
+- PromptQuorum did not check which models run on which backend. For speed, ComputingForGeeks (page dated 30 November 2026, VoiceStudio 0.5.6 in Docker) reported a seven-second clip rendering in about 2.1 seconds on a rented RTX 3060 and in about four minutes on a CPU-only server; PromptQuorum measured
+- **Languages.** The app interface comes in 50 languages including German, Japanese and Korean, and the default OmniVoice engine lists 646 speech languages, German, Japanese and Korean among them; other engines have their own sets.
+- **The desktop app is free and open source under AGPL-3.0, and a separate closed-source VoiceStudio Pro build adds a paid commercial license; the Pro page lists prices in US dollars.**
+- $99 per user per year at launch pricing (list $199), one user on up to 3 devices
+- $199 one time at launch pricing (list $499), one user on up to 3 devices
+- 7-day free trial and 7-day full refund, no automatic renewal
+- Commercial License, batch dubbing, watch folders and remote GPU workers per the Pro page
+- Pro includes a Commercial License for VoiceStudio\'s own code; the default OmniVoice weights stay non-commercial (CC BY-NC)
+- Prices are those the maker\'s Pro page showed when PromptQuorum read it on 23 December 2026, billed by VoiceStudio in US dollars; launch prices can change. AGPL-3.0 obligations depend on how you use or distribute the software and are not summarized here; ask a lawyer before commercial use.
+- **The 0.6.2 release notes say macOS and Linux builds from 0.5.1 to 0.6.1 bundled Microsoft\'s ONNX Runtime, which by default reported usage data to Microsoft, including a permanent device ID, hardware details, the OS version and AI model file names.** The maker says it found no audio, text or voice 
+- On iPhone, the [App Store listing](https://apps.apple.com/us/app/voicestudio-ai-voice-dub/id6825961700) says local generation and transcription process content on the device, and it shows privacy labels declared by the developer (contact info and usage data linked to the user; audio, photos and diag
+- These are the maker\'s declarations, not audit results; the privacy page is dated 4 November 2026. PromptQuorum has not read the code or inspected the app\'s network traffic.
+- **Default weights are non-commercial.** The README says neither the AGPL-3.0 license nor the Pro Commercial License covers model weights and that the OmniVoice weights installed by default carry CC BY-NC; the model card on [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) gives the same licens
+- **Governing law and prohibited uses.** The terms, dated 7 December 2026, are governed by the law of India with the courts at Agartala, Tripura; they prohibit deceptive impersonation, fraud, harassment, defeating voice authentication and cloning a child\'s voice or the voice of anyone who cannot cons
+- **Output quality and speed.** PromptQuorum did not listen to cloned voices, check dubbing accuracy or time generation on any model. Third-party hands-on reports differ: [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 October 2026) found the default OmniVoice output distort
+- **Language coverage.** The 646-language figure is the maker\'s catalogue for the default engine, and PromptQuorum tested no language, so per-language quality is unknown.
+- **Free versus Pro.** The home and Pro pages list batch dubbing and watch folders as Pro features, while the README names watch folders under automation, so the exact free-versus-Pro split is unclear.
+- **Release stability.** Nine tagged builds, betas included, appeared between 8 and 22 December 2026, so the stable 0.6.2 build can differ from the newest beta shortly after this read.
+- **Installer signing.** The 0.6.2 release notes say the macOS builds are signed and notarized and that the Windows, Linux and iPhone IPA files are unsigned, and the maker\'s [signing policy](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) says an application to SignPat
+- **Telemetry settings.** The privacy page says Pro telemetry cannot be switched off, while andrew.ooo reports that analytics sit behind an opt-in prompt at first run; PromptQuorum did not reconcile the two.
+- PromptQuorum did not test it, so it cannot rate output quality. The maker documents a broad feature set, and third-party hands-on reports differ: MindStudio (18 October 2026) found the default voice distorted, while andrew.ooo (page dated 22 December 2026) rates it the most complete local voice stac
+- How much does VoiceStudio Pro cost?
+- The Pro page, read on 23 December 2026, lists $99 per user per year at launch pricing (list $199) and a $199 one-time Lifetime license (list $499), each for one user on up to 3 devices, with a 7-day free trial and a 7-day full refund. Prices are billed in US dollars and can change.
+- What are the system requirements?
+- The website says about 8 GB of RAM is enough to start. The maker\'s guides advise about 6 GB of dedicated VRAM for the default engine, about 10 GB of free disk on macOS and each model\'s size plus 2 GB for downloads; Intel Macs need a remote backend.
+- Can I use the output commercially?
+- Not automatically. The application\'s code carries AGPL-3.0, and Pro adds a Commercial License for it, but the README says neither covers model weights, and the OmniVoice weights installed by default are CC BY-NC (non-commercial). Check the license of every model you use and ask a lawyer before comm
+- Did VoiceStudio send usage data to Microsoft?
+- The 0.6.2 release notes say macOS and Linux builds from 0.5.1 to 0.6.1 bundled a Microsoft runtime that reported usage data by default, that 0.6.2 turns this off and that the phone apps were not affected. This is the maker\'s statement, not an audit.
+- Yes: the README lists a local API, a CLI and MCP support, and the documentation has an MCP section and an OpenAI-compatible audio endpoint. PromptQuorum did not test any of them.
+- The default engine lists 646 languages including German, Japanese and Korean, and the app interface comes in 50 languages including those three; the README also exists in 19 languages. PromptQuorum tested none of them.
+- The README says it runs on the CPU, just slower, and the website says about 8 GB of RAM is enough to start. ComputingForGeeks measured about 2.1 seconds on a rented RTX 3060 against about four minutes on a CPU-only server for one short clip; PromptQuorum measured no speed.
+- Partly: an iPhone app is on the App Store (iOS 17+) and an Android APK (10+) ships with releases, but the README labels both builds preview.
+- VoiceStudio is a fast-moving, AGPL-3.0 way to clone voices, dub video, transcribe and dictate on your own computer, with a local API and MCP support and a separate paid Pro build for commercial terms. Its local-first statements come from the maker\'s website and README rather than an independent aud
+- [VoiceStudio Pro page](https://voicestudio.sh/pro) — Pro and Lifetime prices, trial, refund and device limits.
+- [VoiceStudio privacy page](https://voicestudio.sh/privacy) — data handling for the free app, Pro and the website, dated 4 November 2026.
+- [VoiceStudio terms](https://voicestudio.sh/terms) — governing law and acceptable use, dated 7 December 2026.
+- [VoiceStudio 0.6.2 release notes](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — release date, the Microsoft runtime disclosure and the signing table.
+- [OmniVoice engine guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAM advice, low-end hardware and reference-clip length.
+- [macOS install guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — disk space and Intel Mac limits.
+- [Model inventory](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licenses of the model records.
+- [OmniVoice model card on Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — license of the default weights.
+- [Language picker guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) and [language guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — interface languages and the 646-language catalogue.
+- [VoiceStudio on the App Store](https://apps.apple.com/us/app/voicestudio-ai-voice-dub/id6825961700) — iPhone listing, version and developer-declared privacy labels.
+- [MindStudio comparison](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — secondary source: a third-party hands-on view dated 18 October 2026.
+- [andrew.ooo review](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — secondary source: a third-party review dated 22 December 2026.
+- [ComputingForGeeks install guide](https://computingforgeeks.com/install-voicestudio/) — secondary source: CPU and GPU timings for VoiceStudio 0.5.6 in Docker.
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), in den strukturierten Daten der Website auch „OmniVoice Studio“ genannt) ist eine quelloffene Desktop-App, die Stimmen klont und gestaltet, Videos synchronisiert, Sprache transkribiert, Text diktiert und Bücher vertont, mit Modellen auf Ihrem ei
+- Ist VoiceStudio gut? Kostenloses lokales Studio (AGPL-3.0) für Stimmklon und Video-Dubbing auf Mac, Windows, Linux. Pro-Preis, 6 GB VRAM. Ungetestet.
+- voicestudio systemanforderungen
+- **VoiceStudio 0.6.2 (veröffentlicht am 22. Dezember 2026) ist ein Desktop-Studio unter AGPL-3.0, das Stimmen klont, Videos synchronisiert, transkribiert und diktiert; laut Hersteller läuft die kostenlose App ohne Konto auf Ihrem Rechner.** Quellen: Hersteller-Website, Release-Notes und GitHub, geles
+- Läuft unter macOS, Windows, Linux und in Docker, dazu eine iPhone-App im App Store und eine Android-APK, beide als Vorschau gekennzeichnet.
+- Pflege: Das neueste stabile Release ist 0.6.2 vom 22. Dezember 2026, und der Hauptzweig wurde am selben Tag geändert; das letzte Upstream-Update ist daher der 22. Dezember 2026, und keine Warnung vor einem veralteten Projekt gilt.
+- Version: Zwischen dem 8. und 22. Dezember 2026 erschienen neun getaggte Builds, Betas eingeschlossen, die Releases folgen also schnell aufeinander; 0.6.2 war das neueste stabile Tag, als PromptQuorum die Releases am 23. Dezember 2026 las.
+- Kosten: Die App ist unter AGPL-3.0 kostenlos; die Closed-Source-Pro-Version ist kostenpflichtig, pro Nutzer und Jahr oder als einmalige Lifetime-Lizenz, mit Preisen in US-Dollar auf der Pro-Seite des Herstellers.
+- Plattformen: stabil unter macOS (Apple Silicon), Windows und Linux sowie als Docker-Images; eine iPhone-App ist im App Store, eine Android-APK hängt an den Releases, beide sind als Vorschau gekennzeichnet.
+- Datenschutz: Laut den Release-Notes von 0.6.2 enthielten frühere macOS- und Linux-Builds eine Microsoft-Laufzeit, die standardmäßig Nutzungsdaten an Microsoft meldete; 0.6.2 schaltet das ab. Das ist die Aussage des Herstellers, kein Audit.
+- Hersteller: die Repository-Maintainer, wobei die Website-Daten einen Einzelentwickler als Urheber nennen; die Bedingungen unterliegen indischem Recht, die Website nennt kein Firmenimpressum, der App-Store-Eintrag führt jedoch YUPCHA SOFTWARES PRIVATE LIMITED als Anbieter.
+- Diese Rezension stützt sich auf [voicestudio.sh](https://voicestudio.sh/de), die Seiten zu [Datenschutz](https://voicestudio.sh/de/privacy), [Nutzungsbedingungen](https://voicestudio.sh/de/terms) und [Pro](https://voicestudio.sh/de/pro), das [GitHub-Repository](https://github.com/debpalash/VoiceStud
+- .dmg für Apple Silicon, laut Release-Notes signiert und notarisiert (ein Intel-Build existiert mit Einschränkungen), oder Homebrew-Cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Setup-.exe für x64 (und ARM, experimentell), laut Release-Notes unsigniert, daher kann SmartScreen warnen, oder PowerShell-Einzeiler: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb oder AppImage für x64, außerdem Snap und AUR; die Pakete sind laut Release-Notes nicht codesigniert: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK, vom Hersteller signiert, über GitHub Releases, das F-Droid-Repo oder Obtainium, als Vorschau gekennzeichnet: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Kostenloser App-Store-Eintrag „VoiceStudio: AI Voice & Dub“, iOS 17+, als Vorschau gekennzeichnet; die Releases enthalten außerdem eine unsignierte IPA: [App Store](https://apps.apple.com/de/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/de)
+- [voicestudio.sh/privacy](https://voicestudio.sh/de/privacy)
+- Besprochene Version: 0.6.2, das neueste stabile Release, laut [GitHub-Release-Seite](https://github.com/debpalash/VoiceStudio/releases/latest) am 22. Dezember 2026 veröffentlicht und am 23. Dezember 2026 gelesen. Das letzte Upstream-Update (neuestes Release und neuester Commit) datiert vom 22. Dezem
+- **Laut Website genügen etwa 8 GB RAM zum Start, und eine GPU ist optional, aber schneller; die OmniVoice-Anleitung des Herstellers empfiehlt etwa 6 GB dedizierten VRAM für die Standard-Engine.**
+- Laut Website etwa 8 GB RAM zum Start; die OmniVoice-Anleitung empfiehlt 6 GB dedizierten VRAM für die Standard-Engine und nennt bei 4-GB-Karten Renderzeiten von Minuten
+- Laut Installationsanleitung etwa 10 GB frei unter macOS; jeder Modell-Download braucht seine Größe plus 2 GB frei
+- Laut OmniVoice-Anleitung rendert ein Apple-Silicon-Mac mit 8 GB mehrfach langsamer als in Echtzeit; eine GGUF-Variante zielt auf wenig VRAM oder CPU
+- 3 bis 10 Sekunden sauberes Audio sind ideal; mit mitgeliefertem Transkript ist der Clip auf 20 Sekunden begrenzt
+- Android 10+ und iOS 17+ sind als Vorschau gekennzeichnet; iOS gibt es im App Store, die an Releases hängende IPA ist unsigniert
+- PromptQuorum hat nicht geprüft, welche Modelle auf welchem Backend laufen. Zur Geschwindigkeit: ComputingForGeeks (Seite datiert 30. November 2026, VoiceStudio 0.5.6 in Docker) berichtete, dass ein siebensekündiger Clip auf einer gemieteten RTX 3060 in etwa 2,1 Sekunden und auf einem reinen CPU-Serv
+- **Sprachen.** Die App-Oberfläche gibt es in 50 Sprachen, darunter Deutsch, Japanisch und Koreanisch, und die Standard-Engine OmniVoice führt 646 Sprechsprachen auf, darunter Deutsch, Japanisch und Koreanisch; andere Engines haben eigene Sprachsätze.
+- **Die Desktop-App ist unter AGPL-3.0 kostenlos und quelloffen, und eine separate Closed-Source-Version, VoiceStudio Pro, ergänzt eine kostenpflichtige kommerzielle Lizenz; die Pro-Seite nennt Preise in US-Dollar.**
+- $99 pro Nutzer und Jahr zum Einführungspreis (Listenpreis $199), ein Nutzer auf bis zu 3 Geräten
+- $199 einmalig zum Einführungspreis (Listenpreis $499), ein Nutzer auf bis zu 3 Geräten
+- 7 Tage kostenlos testen und 7 Tage volle Erstattung, keine automatische Verlängerung
+- Commercial License, Batch-Dubbing, überwachte Ordner und entfernte GPU-Worker laut Pro-Seite
+- Pro enthält eine Commercial License für den eigenen Code von VoiceStudio; die Standardgewichte von OmniVoice bleiben nichtkommerziell (CC BY-NC)
+- Die Preise sind die, die die Pro-Seite des Herstellers zeigte, als PromptQuorum sie am 23. Dezember 2026 las, abgerechnet von VoiceStudio in US-Dollar; Einführungspreise können sich ändern. Die Pflichten der AGPL-3.0 hängen davon ab, wie Sie die Software nutzen oder weitergeben, und werden hier nich
+- **Laut den Release-Notes von 0.6.2 enthielten macOS- und Linux-Builds von 0.5.1 bis 0.6.1 Microsofts ONNX Runtime, die standardmäßig Nutzungsdaten an Microsoft meldete, darunter eine dauerhafte Geräte-ID, Hardwaredetails, die Betriebssystemversion und Dateinamen von KI-Modellen.** Der Hersteller sag
+- Auf dem iPhone sagt der [App-Store-Eintrag](https://apps.apple.com/de/app/voicestudio-ai-voice-dub/id6825961700), lokale Erzeugung und Transkription verarbeiteten Inhalte auf dem Gerät, und er zeigt vom Entwickler angegebene Datenschutzangaben (Kontaktdaten und Nutzungsdaten mit dem Nutzer verknüpft
+- Das sind Erklärungen des Herstellers, keine Audit-Ergebnisse; die Datenschutzseite trägt das Datum 4. November 2026. PromptQuorum hat weder den Code gelesen noch den Netzwerkverkehr der App untersucht.
+- **Standardgewichte sind nichtkommerziell.** Laut README deckt weder die Lizenz AGPL-3.0 noch die Pro Commercial License Modellgewichte ab, und die Standardgewichte von OmniVoice stehen unter CC BY-NC; die Modellkarte auf [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) nennt dieselbe Lizenz, 
+- **Geltendes Recht und verbotene Nutzungen.** Die Bedingungen mit dem Datum 7. Dezember 2026 unterliegen indischem Recht mit den Gerichten in Agartala, Tripura; sie verbieten täuschende Nachahmung, Betrug, Belästigung, das Umgehen der Stimmauthentifizierung und das Klonen der Stimme eines Kindes oder
+- **Ausgabequalität und Geschwindigkeit.** PromptQuorum hat geklonte Stimmen nicht angehört, die Dubbing-Genauigkeit nicht geprüft und die Erzeugung mit keinem Modell gemessen. Praxisberichte Dritter gehen auseinander: [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18. Oktober
+- **Sprachabdeckung.** Die Zahl von 646 Sprachen ist der Katalog des Herstellers für die Standard-Engine, und PromptQuorum hat keine Sprache getestet; die Qualität je Sprache ist daher unbekannt.
+- **Kostenlos gegenüber Pro.** Die Start- und die Pro-Seite führen Batch-Dubbing und überwachte Ordner als Pro-Funktionen auf, während die README überwachte Ordner unter Automatisierung nennt; die genaue Trennung zwischen kostenlos und Pro ist daher unklar.
+- **Release-Stabilität.** Zwischen dem 8. und 22. Dezember 2026 erschienen neun getaggte Builds, Betas eingeschlossen; der stabile Build 0.6.2 kann sich daher kurz nach diesem Lesen von der neuesten Beta unterscheiden.
+- **Signierung der Installer.** Laut den Release-Notes von 0.6.2 sind die macOS-Builds signiert und notarisiert, die Dateien für Windows, Linux und die iPhone-IPA unsigniert, und die [Signierrichtlinie](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) des Herstellers sag
+- **Telemetrie-Einstellungen.** Die Datenschutzseite sagt, die Pro-Telemetrie lasse sich nicht abschalten, während andrew.ooo berichtet, die Analyse liege beim ersten Start hinter einer Opt-in-Abfrage; PromptQuorum hat beides nicht abgeglichen.
+- PromptQuorum hat es nicht getestet und kann die Ausgabequalität daher nicht bewerten. Der Hersteller dokumentiert einen breiten Funktionsumfang, und Praxisberichte Dritter gehen auseinander: MindStudio (18. Oktober 2026) fand die Standardstimme verzerrt, während andrew.ooo (Seite datiert 22. Dezembe
+- Was kostet VoiceStudio Pro?
+- Die Pro-Seite nennt, gelesen am 23. Dezember 2026, $99 pro Nutzer und Jahr zum Einführungspreis (Listenpreis $199) und eine einmalige Lifetime-Lizenz für $199 (Listenpreis $499), jeweils für einen Nutzer auf bis zu 3 Geräten, mit 7 Tagen kostenloser Testphase und 7 Tagen voller Erstattung. Die Preis
+- Welche Systemanforderungen gelten?
+- Laut Website genügen etwa 8 GB RAM zum Start. Die Anleitungen des Herstellers empfehlen etwa 6 GB dedizierten VRAM für die Standard-Engine, etwa 10 GB freien Speicher unter macOS und je Download die Modellgröße plus 2 GB; Intel-Macs brauchen ein Remote-Backend.
+- Darf ich die Ausgabe kommerziell nutzen?
+- Nicht automatisch. Der App-Code steht unter AGPL-3.0, und Pro ergänzt dafür eine Commercial License, aber laut README deckt keine von beiden Modellgewichte ab, und die Standardgewichte von OmniVoice stehen unter CC BY-NC (nichtkommerziell). Prüfen Sie die Lizenz jedes verwendeten Modells und fragen 
+- Hat VoiceStudio Nutzungsdaten an Microsoft gesendet?
+- Laut den Release-Notes von 0.6.2 enthielten macOS- und Linux-Builds von 0.5.1 bis 0.6.1 eine Microsoft-Laufzeit, die standardmäßig Nutzungsdaten meldete; 0.6.2 schaltet das ab, und die Handy-Apps waren nicht betroffen. Das ist die Aussage des Herstellers, kein Audit.
+- Ja: Die README nennt eine lokale API, eine CLI und MCP-Unterstützung, und die Dokumentation hat einen MCP-Abschnitt und einen OpenAI-kompatiblen Audio-Endpunkt. PromptQuorum hat keinen davon getestet.
+- Die Standard-Engine führt 646 Sprachen auf, darunter Deutsch, Japanisch und Koreanisch, und die App-Oberfläche gibt es in 50 Sprachen, darunter diese drei; die README gibt es außerdem in 19 Sprachen. PromptQuorum hat keine davon getestet.
+- Die README sagt, es laufe auch auf der CPU, nur langsamer, und laut Website genügen etwa 8 GB RAM zum Start. ComputingForGeeks maß für einen kurzen Clip etwa 2,1 Sekunden auf einer gemieteten RTX 3060 gegenüber etwa vier Minuten auf einem reinen CPU-Server; PromptQuorum hat keine Geschwindigkeit gem
+- Teilweise: Eine iPhone-App ist im App Store (iOS 17+), eine Android-APK (10+) liegt den Releases bei, aber die README kennzeichnet beide Builds als Vorschau.
+- VoiceStudio ist ein schnell vorankommender Weg unter AGPL-3.0, Stimmen zu klonen, Videos zu synchronisieren, zu transkribieren und zu diktieren, und zwar auf Ihrem eigenen Computer, mit lokaler API und MCP-Unterstützung und einer separaten kostenpflichtigen Pro-Version für kommerzielle Bedingungen. 
+- [VoiceStudio-Website](https://voicestudio.sh/de) — Funktionen, Plattformen, Lizenz und Pro-Informationen.
+- [VoiceStudio-Pro-Seite](https://voicestudio.sh/de/pro) — Preise für Pro und Lifetime, Testphase, Erstattung und Gerätegrenzen.
+- [VoiceStudio-Datenschutzseite](https://voicestudio.sh/de/privacy) — Datenverarbeitung bei der kostenlosen App, bei Pro und auf der Website, Datum 4. November 2026.
+- [VoiceStudio-Nutzungsbedingungen](https://voicestudio.sh/de/terms) — geltendes Recht und zulässige Nutzung, Datum 7. Dezember 2026.
+- [VoiceStudio-0.6.2-Release-Notes](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — Veröffentlichungsdatum, die Offenlegung zur Microsoft-Laufzeit und die Signiertabelle.
+- [OmniVoice-Engine-Anleitung](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAM-Empfehlung, schwache Hardware und Länge des Referenzclips.
+- [macOS-Installationsanleitung](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — Speicherplatz und Einschränkungen für Intel-Macs.
+- [Modellinventar](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — Lizenzen der Modelleinträge.
+- [OmniVoice-Modellkarte auf Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — Lizenz der Standardgewichte.
+- [Anleitung zur Sprachauswahl](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) und [Sprachanleitung](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — Oberflächensprachen und der Katalog mit 646 Sprachen.
+- [VoiceStudio im App Store](https://apps.apple.com/de/app/voicestudio-ai-voice-dub/id6825961700) — iPhone-Eintrag, Version und vom Entwickler angegebene Datenschutzangaben.
+- [MindStudio-Vergleich](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — Sekundärquelle: Praxisbericht eines Dritten vom 18. Oktober 2026.
+- [andrew.ooo-Rezension](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — Sekundärquelle: Rezension eines Dritten, datiert 22. Dezember 2026.
+- [ComputingForGeeks-Installationsanleitung](https://computingforgeeks.com/install-voicestudio/) — Sekundärquelle: CPU- und GPU-Zeiten für VoiceStudio 0.5.6 in Docker.
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), llamado también «OmniVoice Studio» en los datos estructurados del sitio) es una aplicación de escritorio de código abierto que clona y diseña voces, dobla vídeos, transcribe voz, dicta texto y narra libros, con modelos que se ejecutan en tu prop
+- ¿Es bueno VoiceStudio? Estudio local gratuito (AGPL-3.0) para clonar voces y doblar vídeo en Mac, Windows y Linux. Precio Pro, 6 GB de VRAM. Sin probar.
+- voicestudio requisitos del sistema
+- **VoiceStudio 0.6.2 (versión del 22 de diciembre de 2026) es un estudio de escritorio AGPL-3.0 que clona voces, dobla vídeos, transcribe y dicta; según su creador, la app gratuita funciona sin cuenta en tu equipo.** Fuentes del creador (web, notas, GitHub), leídas el 23 de diciembre de 2026.
+- Funciona en macOS, Windows, Linux y Docker, además de una app para iPhone en la App Store y un APK de Android, ambos marcados como vista previa.
+- Lo que sigue sin confirmar
+- Mantenimiento: la última versión estable es la 0.6.2, del 22 de diciembre de 2026, y la rama principal cambió ese mismo día; la última actualización original es del 22 de diciembre de 2026 y no se aplica ningún aviso de proyecto abandonado.
+- Versión: entre el 8 y el 22 de diciembre de 2026 aparecieron nueve compilaciones etiquetadas, betas incluidas, así que las versiones se suceden rápido; la 0.6.2 era la etiqueta estable más reciente cuando PromptQuorum leyó las versiones el 23 de diciembre de 2026.
+- Coste: la app es gratuita con licencia AGPL-3.0; la versión Pro de código cerrado es de pago, por usuario y año o como licencia Lifetime de pago único, con precios en dólares estadounidenses en la página Pro del creador.
+- Plataformas: estable en macOS (Apple silicon), Windows y Linux, además de imágenes Docker; hay una app para iPhone en la App Store y un APK de Android adjunto a las versiones, ambos marcados como vista previa.
+- Privacidad: según las notas de la 0.6.2, las compilaciones anteriores de macOS y Linux incluían un componente de Microsoft que enviaba datos de uso a Microsoft por defecto, y la 0.6.2 lo desactiva; es una afirmación del creador, no una auditoría.
+- Creador: los mantenedores del repositorio, con un desarrollador individual como autor en los datos del sitio; los términos se rigen por la ley de la India y el sitio no ofrece aviso legal de empresa, mientras que la ficha de la App Store nombra a YUPCHA SOFTWARES PRIVATE LIMITED como vendedor.
+- Esta reseña se basa en [voicestudio.sh](https://voicestudio.sh/es), sus páginas de [privacidad](https://voicestudio.sh/es/privacy), [términos](https://voicestudio.sh/es/terms) y [Pro](https://voicestudio.sh/es/pro), el [repositorio de GitHub](https://github.com/debpalash/VoiceStudio) con sus version
+- .dmg para Apple silicon, firmado y notarizado según las notas de la versión (existe una compilación para Intel con límites), o Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .exe de instalación para x64 (y ARM, experimental), sin firmar según las notas de la versión, por lo que SmartScreen puede avisar, o un comando de una línea de PowerShell: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb o AppImage para x64, además de Snap y AUR; los paquetes no están firmados según las notas de la versión: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK firmado por el creador, desde GitHub Releases, el repositorio F-Droid u Obtainium, marcado como vista previa: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Ficha gratuita de la App Store «VoiceStudio: AI Voice & Dub», iOS 17+, marcada como vista previa; las versiones incluyen además un IPA sin firmar: [App Store](https://apps.apple.com/es/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/es)
+- [voicestudio.sh/privacy](https://voicestudio.sh/es/privacy)
+- Versión reseñada: 0.6.2, la última versión estable, publicada el 22 de diciembre de 2026 según la [página de versiones de GitHub](https://github.com/debpalash/VoiceStudio/releases/latest), leída el 23 de diciembre de 2026. La última actualización original (versión y commit más recientes) es del 22 d
+- **El sitio dice que unos 8 GB de RAM bastan para empezar y que una GPU es opcional pero más rápida; la guía de OmniVoice del creador recomienda unos 6 GB de VRAM dedicada para el motor predeterminado.**
+- Unos 8 GB de RAM para empezar según el sitio; la guía de OmniVoice recomienda 6 GB de VRAM dedicada para el motor predeterminado y dice que con 4 GB el renderizado tarda minutos
+- Unos 10 GB libres en macOS según la guía de instalación; cada descarga de modelo necesita su tamaño más 2 GB libres
+- Según la guía de OmniVoice, un Mac Apple silicon de 8 GB renderiza varias veces más lento que el tiempo real; una variante GGUF apunta a poca VRAM o CPU
+- Lo ideal son 3 a 10 segundos de audio limpio; con una transcripción aportada, el clip se limita a 20 segundos
+- Android 10+ e iOS 17+ están marcados como vista previa; iOS está en la App Store y el IPA adjunto a las versiones no está firmado
+- PromptQuorum no comprobó qué modelos funcionan en cada backend. Sobre la velocidad, ComputingForGeeks (página fechada el 30 de noviembre de 2026, VoiceStudio 0.5.6 en Docker) informó de que un clip de siete segundos se renderizó en unos 2,1 segundos en una RTX 3060 alquilada y en unos cuatro minutos
+- **Idiomas.** La interfaz de la app está en 50 idiomas, entre ellos alemán, japonés y coreano, y el motor OmniVoice predeterminado lista 646 idiomas de voz, entre ellos alemán, japonés y coreano; otros motores tienen sus propios conjuntos.
+- **La app de escritorio es gratuita y de código abierto con licencia AGPL-3.0, y una versión aparte de código cerrado, VoiceStudio Pro, añade una licencia comercial de pago; la página Pro indica los precios en dólares estadounidenses.**
+- $99 por usuario y año con precio de lanzamiento (lista $199), un usuario en hasta 3 dispositivos
+- $199 de pago único con precio de lanzamiento (lista $499), un usuario en hasta 3 dispositivos
+- 7 días de prueba gratuita y 7 días de reembolso completo, sin renovación automática
+- Commercial License, doblaje por lotes, carpetas vigiladas y trabajadores GPU remotos según la página Pro
+- Pro incluye una Commercial License para el código propio de VoiceStudio; los pesos OmniVoice predeterminados siguen siendo no comerciales (CC BY-NC)
+- Los precios son los que mostraba la página Pro del creador cuando PromptQuorum la leyó el 23 de diciembre de 2026, facturados por VoiceStudio en dólares estadounidenses; los precios de lanzamiento pueden cambiar. Las obligaciones de la AGPL-3.0 dependen de cómo uses o distribuyas el software y no se
+- **Según las notas de la 0.6.2, las compilaciones de macOS y Linux de la 0.5.1 a la 0.6.1 incluían el ONNX Runtime de Microsoft, que por defecto enviaba datos de uso a Microsoft, entre ellos un ID de dispositivo permanente, detalles del hardware, la versión del sistema operativo y nombres de archivos
+- En iPhone, la [ficha de la App Store](https://apps.apple.com/es/app/voicestudio-ai-voice-dub/id6825961700) dice que la generación y la transcripción locales procesan el contenido en el dispositivo, y muestra etiquetas de privacidad declaradas por el desarrollador (datos de contacto y de uso vinculad
+- Son declaraciones del creador, no resultados de una auditoría; la página de privacidad lleva la fecha del 4 de noviembre de 2026. PromptQuorum no ha leído el código ni ha inspeccionado el tráfico de red de la app.
+- **Los pesos predeterminados son no comerciales.** Según el README, ni la licencia AGPL-3.0 ni la Pro Commercial License cubren los pesos de los modelos, y los pesos OmniVoice predeterminados son CC BY-NC; la ficha del modelo en [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) indica la misma 
+- **Ley aplicable y usos prohibidos.** Los términos, con fecha del 7 de diciembre de 2026, se rigen por la ley de la India con los tribunales de Agartala, Tripura; prohíben la suplantación engañosa, el fraude, el acoso, burlar la autenticación por voz y clonar la voz de un menor o de quien no pueda da
+- Lo que sigue sin confirmar
+- **Calidad de salida y velocidad.** PromptQuorum no escuchó voces clonadas, no comprobó la precisión del doblaje ni midió el tiempo de generación con ningún modelo. Las pruebas prácticas de terceros difieren: [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 de octubre de 202
+- **Cobertura de idiomas.** La cifra de 646 idiomas es el catálogo del creador para el motor predeterminado y PromptQuorum no probó ningún idioma, así que se desconoce la calidad por idioma.
+- **Gratis frente a Pro.** La página de inicio y la página Pro listan el doblaje por lotes y las carpetas vigiladas como funciones Pro, mientras que el README sitúa las carpetas vigiladas en la automatización; el reparto exacto entre gratis y Pro no está claro.
+- **Estabilidad de las versiones.** Entre el 8 y el 22 de diciembre de 2026 aparecieron nueve compilaciones etiquetadas, betas incluidas; la compilación estable 0.6.2 puede diferir de la beta más reciente poco después de esta lectura.
+- **Firma de los instaladores.** Según las notas de la 0.6.2, las compilaciones de macOS están firmadas y notarizadas y los archivos de Windows, Linux y el IPA de iPhone no están firmados, y la [política de firma](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) del crea
+- **Ajustes de telemetría.** La página de privacidad dice que la telemetría de Pro no se puede desactivar, mientras que andrew.ooo informa de que el análisis queda tras una consulta de aceptación en el primer arranque; PromptQuorum no conciló ambas versiones.
+- PromptQuorum no lo probó, así que no puede valorar la calidad de salida. El creador documenta un amplio conjunto de funciones y las pruebas de terceros difieren: MindStudio (18 de octubre de 2026) encontró distorsionada la voz predeterminada, mientras que andrew.ooo (página fechada el 22 de diciembr
+- ¿Cuánto cuesta VoiceStudio Pro?
+- La página Pro, leída el 23 de diciembre de 2026, indica $99 por usuario y año con precio de lanzamiento (lista $199) y una licencia Lifetime de pago único de $199 (lista $499), cada una para un usuario en hasta 3 dispositivos, con 7 días de prueba gratuita y 7 días de reembolso completo. Los precios
+- ¿Cuáles son los requisitos del sistema?
+- El sitio dice que unos 8 GB de RAM bastan para empezar. Las guías del creador recomiendan unos 6 GB de VRAM dedicada para el motor predeterminado, unos 10 GB de disco libre en macOS y el tamaño de cada modelo más 2 GB para las descargas; los Mac con Intel necesitan un backend remoto.
+- ¿Puedo usar la salida con fines comerciales?
+- No automáticamente. El código de la app es AGPL-3.0 y Pro añade una Commercial License para él, pero el README dice que ninguna de las dos cubre los pesos de los modelos, y los pesos OmniVoice predeterminados son CC BY-NC (no comerciales). Revisa la licencia de cada modelo que uses y consulta a un a
+- ¿Envió VoiceStudio datos de uso a Microsoft?
+- Según las notas de la 0.6.2, las compilaciones de macOS y Linux de la 0.5.1 a la 0.6.1 incluían un componente de Microsoft que enviaba datos de uso por defecto; la 0.6.2 lo desactiva y las apps móviles no se vieron afectadas. Es una afirmación del creador, no una auditoría.
+- Sí: el README menciona una API local, una CLI y compatibilidad con MCP, y la documentación tiene una sección de MCP y un endpoint de audio compatible con OpenAI. PromptQuorum no probó ninguno.
+- El motor predeterminado lista 646 idiomas, entre ellos alemán, japonés y coreano, y la interfaz de la app está en 50 idiomas, entre ellos esos tres; el README existe además en 19 idiomas. PromptQuorum no probó ninguno.
+- ¿Funciona en un ordenador sin GPU?
+- El README dice que funciona en la CPU, solo que más lento, y el sitio dice que unos 8 GB de RAM bastan para empezar. ComputingForGeeks midió unos 2,1 segundos en una RTX 3060 alquilada frente a unos cuatro minutos en un servidor solo con CPU para un clip corto; PromptQuorum no midió ninguna velocida
+- ¿La app de Android o iPhone está lista para usar?
+- En parte: hay una app para iPhone en la App Store (iOS 17+) y un APK de Android (10+) acompaña a las versiones, pero el README marca ambas compilaciones como vista previa.
+- VoiceStudio es una vía de rápida evolución, con licencia AGPL-3.0, para clonar voces, doblar vídeos, transcribir y dictar en tu propio ordenador, con API local y compatibilidad con MCP, y una versión Pro de pago aparte para condiciones comerciales. Sus afirmaciones de funcionamiento local proceden d
+- [Sitio web de VoiceStudio](https://voicestudio.sh/es) — funciones, plataformas, licencia e información de Pro.
+- [Página Pro de VoiceStudio](https://voicestudio.sh/es/pro) — precios de Pro y Lifetime, prueba, reembolso y límites de dispositivos.
+- [Página de privacidad de VoiceStudio](https://voicestudio.sh/es/privacy) — tratamiento de datos de la app gratuita, de Pro y del sitio, con fecha del 4 de noviembre de 2026.
+- [Términos de VoiceStudio](https://voicestudio.sh/es/terms) — ley aplicable y uso aceptable, con fecha del 7 de diciembre de 2026.
+- [Notas de la versión 0.6.2 de VoiceStudio](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — fecha de publicación, la divulgación sobre el componente de Microsoft y la tabla de firmas.
+- [Guía del motor OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — recomendación de VRAM, hardware modesto y duración del clip de referencia.
+- [Guía de instalación en macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — espacio en disco y límites de los Mac con Intel.
+- [Inventario de modelos](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licencias de los registros de modelos.
+- [Ficha del modelo OmniVoice en Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — licencia de los pesos predeterminados.
+- [Guía del selector de idioma](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) y [guía de idiomas](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — idiomas de la interfaz y el catálogo de 646 idiomas.
+- [VoiceStudio en la App Store](https://apps.apple.com/es/app/voicestudio-ai-voice-dub/id6825961700) — ficha de iPhone, versión y etiquetas de privacidad declaradas por el desarrollador.
+- [Comparativa de MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — fuente secundaria: prueba práctica de un tercero del 18 de octubre de 2026.
+- [Reseña de andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — fuente secundaria: reseña de un tercero fechada el 22 de diciembre de 2026.
+- [Guía de instalación de ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — fuente secundaria: tiempos de CPU y GPU de VoiceStudio 0.5.6 en Docker.
+- Avis sur VoiceStudio : studio local gratuit de clonage vocal et de doublage
+- Avis sur VoiceStudio : clonage vocal et doublage local
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), aussi appelé « OmniVoice Studio » dans les données structurées du site) est une application de bureau open source qui clone et conçoit des voix, double des vidéos, transcrit la parole, dicte du texte et narre des livres, avec des modèles exécuté
+- VoiceStudio est-il bon ? Studio local gratuit (AGPL-3.0) de clonage vocal et de doublage vidéo sur Mac, Windows, Linux. Prix Pro, 6 Go de VRAM. Non testé.
+- voicestudio configuration requise
+- **VoiceStudio 0.6.2 (version du 22 décembre 2026) est un studio de bureau sous AGPL-3.0 qui clone des voix, double des vidéos, transcrit et dicte ; selon son auteur, l’application gratuite fonctionne sans compte sur votre machine.** Sources de l’auteur (site, notes, GitHub), lues le 23 décembre 2026
+- Fonctionne sous macOS, Windows, Linux et Docker, avec en plus une application iPhone sur l’App Store et un APK Android, tous deux signalés comme préversion.
+- Ce qui reste non confirmé
+- Maintenance : la dernière version stable est la 0.6.2 du 22 décembre 2026 et la branche principale a changé le même jour ; la dernière mise à jour en amont date donc du 22 décembre 2026 et aucun avertissement de projet abandonné ne s’applique.
+- Version : neuf builds étiquetés, bêtas comprises, sont apparus entre le 8 et le 22 décembre 2026, les versions se succèdent donc vite ; la 0.6.2 était la dernière étiquette stable quand PromptQuorum a lu les versions le 23 décembre 2026.
+- Coût : l’application est gratuite sous AGPL-3.0 ; la version Pro à code fermé est payante, par utilisateur et par an ou en licence Lifetime à paiement unique, avec des prix en dollars américains sur la page Pro de l’auteur.
+- Plateformes : stable sous macOS (Apple silicon), Windows et Linux, plus des images Docker ; une application iPhone est sur l’App Store et un APK Android est joint aux versions, tous deux signalés comme préversion.
+- Confidentialité : selon les notes de la 0.6.2, les builds macOS et Linux antérieurs embarquaient un composant Microsoft qui envoyait par défaut des données d’usage à Microsoft, et la 0.6.2 le désactive ; c’est une déclaration de l’auteur, pas un audit.
+- Auteur : les mainteneurs du dépôt, avec un développeur individuel cité comme créateur dans les données du site ; les conditions relèvent du droit indien et le site ne donne pas de mentions légales d’entreprise, tandis que la fiche de l’App Store désigne YUPCHA SOFTWARES PRIVATE LIMITED comme vendeur
+- Cet avis s’appuie sur [voicestudio.sh](https://voicestudio.sh/fr), ses pages de [confidentialité](https://voicestudio.sh/fr/privacy), de [conditions](https://voicestudio.sh/fr/terms) et [Pro](https://voicestudio.sh/fr/pro), le [dépôt GitHub](https://github.com/debpalash/VoiceStudio) avec ses version
+- .dmg pour Apple silicon, signé et notarisé selon les notes de version (un build Intel existe avec des limites), ou cask Homebrew : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .exe d’installation pour x64 (et ARM, expérimental), non signé selon les notes de version, SmartScreen peut donc avertir, ou commande PowerShell d’une ligne : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb ou AppImage pour x64, ainsi que Snap et AUR ; les paquets ne sont pas signés selon les notes de version : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK signé par l’auteur, depuis GitHub Releases, le dépôt F-Droid ou Obtainium, signalé comme préversion : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Fiche gratuite de l’App Store « VoiceStudio: AI Voice & Dub », iOS 17+, signalée comme préversion ; les versions contiennent aussi un IPA non signé : [App Store](https://apps.apple.com/fr/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/fr)
+- [voicestudio.sh/privacy](https://voicestudio.sh/fr/privacy)
+- Version examinée : 0.6.2, la dernière version stable, publiée le 22 décembre 2026 d’après la [page des versions GitHub](https://github.com/debpalash/VoiceStudio/releases/latest), lue le 23 décembre 2026. La dernière mise à jour en amont (version et commit les plus récents) date du 22 décembre 2026. 
+- **Le site indique qu’environ 8 Go de RAM suffisent pour démarrer et qu’un GPU est facultatif mais plus rapide ; le guide OmniVoice de l’auteur recommande environ 6 Go de VRAM dédiée pour le moteur par défaut.**
+- Environ 8 Go de RAM pour démarrer selon le site ; le guide OmniVoice recommande 6 Go de VRAM dédiée pour le moteur par défaut et dit qu’avec 4 Go le rendu prend des minutes
+- Environ 10 Go libres sous macOS selon le guide d’installation ; chaque téléchargement de modèle demande sa taille plus 2 Go libres
+- Selon le guide OmniVoice, un Mac Apple silicon de 8 Go rend plusieurs fois plus lentement que le temps réel ; une variante GGUF vise peu de VRAM ou le CPU
+- 3 à 10 secondes d’audio propre sont idéales ; avec une transcription fournie, l’extrait est limité à 20 secondes
+- Android 10+ et iOS 17+ sont signalés comme préversion ; iOS est sur l’App Store et l’IPA joint aux versions n’est pas signé
+- PromptQuorum n’a pas vérifié quels modèles tournent sur quel backend. Pour la vitesse, ComputingForGeeks (page datée du 30 novembre 2026, VoiceStudio 0.5.6 sous Docker) a relevé qu’un extrait de sept secondes était rendu en environ 2,1 secondes sur une RTX 3060 louée et en environ quatre minutes sur
+- **Langues.** L’interface de l’application existe en 50 langues, dont l’allemand, le japonais et le coréen, et le moteur OmniVoice par défaut liste 646 langues vocales, dont l’allemand, le japonais et le coréen ; les autres moteurs ont leurs propres jeux de langues.
+- L’API VoiceStudio Cloud hébergée est indiquée comme « bientôt disponible » ou en accès anticipé et n’est pas encore utilisable ; cet avis ne couvre donc que l’application locale.
+- **L’application de bureau est gratuite et open source sous AGPL-3.0, et une version distincte à code fermé, VoiceStudio Pro, ajoute une licence commerciale payante ; la page Pro indique des prix en dollars américains.**
+- $99 par utilisateur et par an au prix de lancement (catalogue $199), un utilisateur sur 3 appareils au plus
+- $199 en paiement unique au prix de lancement (catalogue $499), un utilisateur sur 3 appareils au plus
+- 7 jours d’essai gratuit et 7 jours de remboursement intégral, sans renouvellement automatique
+- Commercial License, doublage par lots, dossiers surveillés et workers GPU distants selon la page Pro
+- Pro inclut une Commercial License pour le code propre de VoiceStudio ; les poids OmniVoice par défaut restent non commerciaux (CC BY-NC)
+- Les prix sont ceux que montrait la page Pro de l’auteur quand PromptQuorum l’a lue le 23 décembre 2026, facturés par VoiceStudio en dollars américains ; les prix de lancement peuvent changer. Les obligations de l’AGPL-3.0 dépendent de la façon dont vous utilisez ou distribuez le logiciel et ne sont 
+- **Selon les notes de la 0.6.2, les builds macOS et Linux de la 0.5.1 à la 0.6.1 embarquaient l’ONNX Runtime de Microsoft, qui envoyait par défaut des données d’usage à Microsoft, dont un identifiant d’appareil permanent, des détails matériels, la version du système et des noms de fichiers de modèles
+- Sur iPhone, la [fiche de l’App Store](https://apps.apple.com/fr/app/voicestudio-ai-voice-dub/id6825961700) indique que la génération et la transcription locales traitent le contenu sur l’appareil, et elle affiche des étiquettes de confidentialité déclarées par le développeur (coordonnées et données 
+- Ce sont des déclarations de l’auteur, pas des résultats d’audit ; la page de confidentialité porte la date du 4 novembre 2026. PromptQuorum n’a pas lu le code ni inspecté le trafic réseau de l’application.
+- **Consentement et droit.** La légalité du clonage d’une voix dépend de la personne, de la finalité et du pays ; cet avis n’est pas un conseil juridique, et PromptQuorum n’a évalué aucune juridiction.
+- **Les poids par défaut sont non commerciaux.** Selon le README, ni la licence AGPL-3.0 ni la Pro Commercial License ne couvrent les poids des modèles, et les poids OmniVoice par défaut sont sous CC BY-NC ; la fiche du modèle sur [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) indique la même
+- **Droit applicable et usages interdits.** Les conditions, datées du 7 décembre 2026, relèvent du droit indien avec les tribunaux d’Agartala, Tripura ; elles interdisent l’usurpation trompeuse, la fraude, le harcèlement, le contournement de l’authentification vocale et le clonage de la voix d’un enfa
+- Ce qui reste non confirmé
+- **Qualité de sortie et vitesse.** PromptQuorum n’a pas écouté de voix clonées, n’a pas vérifié la précision du doublage et n’a chronométré la génération sur aucun modèle. Les essais pratiques de tiers divergent : [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 octobre 2026
+- **Couverture des langues.** Le chiffre de 646 langues est le catalogue de l’auteur pour le moteur par défaut, et PromptQuorum n’a testé aucune langue ; la qualité par langue est donc inconnue.
+- **Gratuit contre Pro.** La page d’accueil et la page Pro classent le doublage par lots et les dossiers surveillés parmi les fonctions Pro, alors que le README place les dossiers surveillés dans l’automatisation ; la répartition exacte entre gratuit et Pro n’est donc pas claire.
+- **Stabilité des versions.** Neuf builds étiquetés, bêtas comprises, sont apparus entre le 8 et le 22 décembre 2026 ; le build stable 0.6.2 peut différer de la bêta la plus récente peu après cette lecture.
+- **Signature des installateurs.** Selon les notes de la 0.6.2, les builds macOS sont signés et notarisés et les fichiers Windows, Linux et l’IPA iPhone ne sont pas signés, et la [politique de signature](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) de l’auteur dit qu
+- **Réglages de télémétrie.** La page de confidentialité dit que la télémétrie de Pro ne peut pas être désactivée, tandis qu’andrew.ooo rapporte que l’analyse est soumise à une demande d’accord au premier lancement ; PromptQuorum n’a pas concilié les deux.
+- PromptQuorum ne l’a pas testé et ne peut donc pas noter la qualité de sortie. L’auteur documente un large éventail de fonctions, et les essais pratiques de tiers divergent : MindStudio (18 octobre 2026) a trouvé la voix par défaut déformée, tandis qu’andrew.ooo (page datée du 22 décembre 2026) y voi
+- Combien coûte VoiceStudio Pro ?
+- La page Pro, lue le 23 décembre 2026, indique $99 par utilisateur et par an au prix de lancement (catalogue $199) et une licence Lifetime à paiement unique de $199 (catalogue $499), chacune pour un utilisateur sur 3 appareils au plus, avec 7 jours d’essai gratuit et 7 jours de remboursement intégral
+- Quelle configuration est requise ?
+- Le site indique qu’environ 8 Go de RAM suffisent pour démarrer. Les guides de l’auteur recommandent environ 6 Go de VRAM dédiée pour le moteur par défaut, environ 10 Go d’espace libre sous macOS et, par téléchargement, la taille du modèle plus 2 Go ; les Mac Intel ont besoin d’un backend distant.
+- Puis-je utiliser la sortie à des fins commerciales ?
+- Pas automatiquement. Le code de l’application est sous AGPL-3.0 et Pro y ajoute une Commercial License, mais le README dit que ni l’une ni l’autre ne couvre les poids des modèles, et les poids OmniVoice par défaut sont sous CC BY-NC (non commercial). Vérifiez la licence de chaque modèle utilisé et d
+- VoiceStudio a-t-il envoyé des données d’usage à Microsoft ?
+- Selon les notes de la 0.6.2, les builds macOS et Linux de la 0.5.1 à la 0.6.1 embarquaient un composant Microsoft qui envoyait des données d’usage par défaut ; la 0.6.2 le désactive et les applications mobiles n’étaient pas touchées. C’est une déclaration de l’auteur, pas un audit.
+- Oui : le README mentionne une API locale, une CLI et la prise en charge de MCP, et la documentation contient une section MCP et un point de terminaison audio compatible OpenAI. PromptQuorum n’en a testé aucun.
+- Le moteur par défaut liste 646 langues, dont l’allemand, le japonais et le coréen, et l’interface de l’application existe en 50 langues, dont ces trois-là ; le README existe aussi en 19 langues. PromptQuorum n’en a testé aucune.
+- Le README dit qu’il fonctionne sur le CPU, mais plus lentement, et le site indique qu’environ 8 Go de RAM suffisent pour démarrer. ComputingForGeeks a mesuré environ 2,1 secondes sur une RTX 3060 louée contre environ quatre minutes sur un serveur sans GPU pour un court extrait ; PromptQuorum n’a mes
+- En partie : une application iPhone est sur l’App Store (iOS 17+) et un APK Android (10+) accompagne les versions, mais le README signale les deux builds comme préversion.
+- VoiceStudio est une voie à évolution rapide, sous AGPL-3.0, pour cloner des voix, doubler des vidéos, transcrire et dicter sur votre propre ordinateur, avec une API locale, la prise en charge de MCP et une version Pro payante distincte pour les conditions commerciales. Ses affirmations de fonctionne
+- [Site web de VoiceStudio](https://voicestudio.sh/fr) — fonctions, plateformes, licence et informations sur Pro.
+- [Page Pro de VoiceStudio](https://voicestudio.sh/fr/pro) — prix de Pro et Lifetime, essai, remboursement et limites d’appareils.
+- [Page de confidentialité de VoiceStudio](https://voicestudio.sh/fr/privacy) — traitement des données de l’application gratuite, de Pro et du site, datée du 4 novembre 2026.
+- [Conditions de VoiceStudio](https://voicestudio.sh/fr/terms) — droit applicable et usage acceptable, datées du 7 décembre 2026.
+- [Notes de version 0.6.2 de VoiceStudio](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — date de publication, la divulgation sur le composant Microsoft et le tableau des signatures.
+- [Guide du moteur OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — recommandation de VRAM, matériel modeste et durée de l’extrait de référence.
+- [Guide d’installation macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — espace disque et limites des Mac Intel.
+- [Inventaire des modèles](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licences des fiches de modèles.
+- [Fiche du modèle OmniVoice sur Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — licence des poids par défaut.
+- [Guide du sélecteur de langue](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) et [guide des langues](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — langues de l’interface et catalogue de 646 langues.
+- [VoiceStudio sur l’App Store](https://apps.apple.com/fr/app/voicestudio-ai-voice-dub/id6825961700) — fiche iPhone, version et étiquettes de confidentialité déclarées par le développeur.
+- [Comparatif MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — source secondaire : essai pratique d’un tiers du 18 octobre 2026.
+- [Avis d’andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — source secondaire : avis d’un tiers daté du 22 décembre 2026.
+- [Guide d’installation de ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — source secondaire : durées CPU et GPU de VoiceStudio 0.5.6 sous Docker.
+- [Outils de voix et d’audio comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient cet avis.
+- VoiceStudio（[voicestudio.sh](https://voicestudio.sh)。サイトの構造化データでは「OmniVoice Studio」とも表記）は、声のクローンとデザイン、動画の吹き替え、音声の文字起こし、音声入力、書籍のナレーションを、お使いのコンピューター上のモデルで行うオープンソースのデスクトップアプリです。基本アプリはAGPL-3.0ライセンスで無料で、商用ライセンスを加えた有料のPro版は別ビルドです。ローカルAPI、コマンドライン、MCPにも対応しています。このレビューは、公式サイト、そのプライバシー・利用規約・Proの各ページ、GitHubリポジト
+- VoiceStudioは使える？AGPL-3.0の無料ローカル声クローン・動画吹き替えスタジオ。Mac・Windows・Linux対応、Pro価格、推奨VRAM 6 GB。未検証。
+- **VoiceStudio（安定版0.6.2、2026年12月22日公開）は、声のクローンとデザイン、動画の吹き替え、文字起こし、音声入力ができるAGPL-3.0のデスクトップスタジオで、開発者は無料アプリがアカウント不要でお使いのマシン上で動くと述べています。** ローカルAPI、CLI、MCP対応も備えており、このレビューの記述は開発者の公式サイト、リリースノート、GitHubリポジトリに基づき、2026年12月23日に読み取ったものです。
+- macOS、Windows、Linux、Dockerで動作し、App StoreのiPhoneアプリとAndroid用APKがあり、どちらもプレビューと表示されています。
+- メンテナンス：最新の安定版は2026年12月22日の0.6.2で、メインブランチも同日に更新されたため、最終更新は2026年12月22日で、放置プロジェクトの警告は該当しません。
+- バージョン：2026年12月8日から22日の間にベータ版を含む9つのタグ付きビルドが公開され、更新は速く、PromptQuorumが2026年12月23日にリリースを読み取った時点で0.6.2が最新の安定版タグでした。
+- 費用：アプリはAGPL-3.0で無料です。クローズドソースのPro版は有料で、ユーザーごとの年額または買い切りのLifetimeライセンスがあり、価格は開発者のProページに米ドルで表示されています。
+- 対応環境：macOS（Apple シリコン）、Windows、Linuxで安定版、Dockerイメージもあります。iPhoneアプリはApp Storeに、Android用APKはリリースに添付されており、どちらもプレビューと表示されています。
+- プライバシー：0.6.2のリリースノートによれば、以前のmacOS・Linux版にはMicrosoftのランタイムが同梱され、既定で利用データをMicrosoftに送信していましたが、0.6.2でこれをオフにしています。これは開発者の説明であり、監査ではありません。
+- 開発者：リポジトリのメンテナーで、サイトのデータには作成者として個人開発者の名前が挙げられています。利用規約はインド法に基づき、公式サイトに会社情報（インプリント）はありませんが、App Storeの掲載ページは販売元をYUPCHA SOFTWARES PRIVATE LIMITEDとしています。
+- このレビューは、[voicestudio.sh](https://voicestudio.sh)、その[プライバシー](https://voicestudio.sh/privacy)・[利用規約](https://voicestudio.sh/terms)・[Pro](https://voicestudio.sh/pro)の各ページ、[GitHubリポジトリ](https://github.com/debpalash/VoiceStudio)のリリースとドキュメント、[App Storeの掲載ページ](https://apps.apple.com/jp/app/voicestudio-ai-v
+- Apple シリコン用.dmg（リリースノートによれば署名・公証済み。制限付きのIntel版もあり）またはHomebrew cask：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64用セットアップ.exe（ARMは実験的）。リリースノートによれば未署名のためSmartScreenが警告する場合があり、PowerShellのワンライナーもあります：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64用.debまたはAppImage、Snap、AUR。リリースノートによればパッケージはコード署名されていません：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- 開発者が署名したAPK。GitHub Releases、F-Droidリポジトリ、Obtainiumから入手でき、プレビュー表示：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- App Storeの無料掲載「VoiceStudio: AI Voice & Dub」、iOS 17以降、プレビュー表示。リリースには未署名のIPAも添付：[App Store](https://apps.apple.com/jp/app/voicestudio-ai-voice-dub/id6825961700)
+- レビュー対象のバージョン：0.6.2。[GitHubのリリースページ](https://github.com/debpalash/VoiceStudio/releases/latest)によれば最新の安定版で、2026年12月22日に公開されています（2026年12月23日に読み取った）。最終更新（最新のリリースとコミット）は2026年12月22日です。GitHubはこれらのインストーラーの配布経路にすぎず、モデルは別途ダウンロードします。
+- **公式サイトによれば、始めるにはRAM約8 GBで足り、GPUは任意ですが高速になります。開発者のOmniVoiceガイドは、デフォルトエンジンに専用VRAM約6 GBを推奨しています。**
+- 公式サイトによれば始めるにはRAM約8 GB。OmniVoiceガイドはデフォルトエンジンに専用VRAM 6 GBを推奨し、4 GBのカードではレンダリングに数分かかるとしている
+- インストールガイドによればmacOSで空き約10 GB。各モデルのダウンロードにはそのサイズに加えて2 GBの空きが必要
+- OmniVoiceガイドによれば、8 GBのApple シリコンのMacはリアルタイムより数倍遅く、低VRAMやCPU向けにGGUF版がある
+- クリアな音声3～10秒が目安。文字起こしを付ける場合、クリップは20秒までに制限
+- Android 10以降とiOS 17以降はプレビュー表示。iOSはApp Storeにあり、リリースに添付のIPAは未署名
+- どのモデルがどのバックエンドで動くかは、PromptQuorumでは確認していません。速度については、ComputingForGeeks（2026年11月30日付のページ、DockerでのVoiceStudio 0.5.6）が、7秒のクリップのレンダリングに、レンタルのRTX 3060で約2.1秒、CPUのみのサーバーで約4分かかったと報告しています。PromptQuorum自身は速度を計測していません。
+- **言語。** アプリのインターフェースはドイツ語、日本語、韓国語を含む50言語で提供され、デフォルトのOmniVoiceエンジンはドイツ語、日本語、韓国語を含む646の音声言語を挙げています。他のエンジンにはそれぞれ独自の言語セットがあります。
+- **デスクトップアプリはAGPL-3.0で無料のオープンソースです。別ビルドのクローズドソース版VoiceStudio Proが有料の商用ライセンスを加え、Proページには価格が米ドルで表示されています。**
+- ローンチ価格でユーザーあたり年$99（定価$199）、1ユーザー・最大3台
+- ローンチ価格で買い切り$199（定価$499）、1ユーザー・最大3台
+- 7日間の無料トライアルと7日間の全額返金、自動更新なし
+- Proページによれば、商用ライセンス、バッチ吹き替え、監視フォルダー、リモートGPUワーカー
+- ProにはVoiceStudio自体のコードの商用ライセンスが含まれる。デフォルトのOmniVoiceの重みは非商用のまま（CC BY-NC）
+- 価格は、PromptQuorumが2026年12月23日に読み取った時点で開発者のProページに表示されていたもので、VoiceStudioが米ドルで請求します。ローンチ価格は変わることがあります。AGPL-3.0の義務はソフトウェアの使い方や配布の仕方によって変わるため、ここでは要約しません。商用利用の前に弁護士へご相談ください。
+- **0.6.2のリリースノートによれば、0.5.1から0.6.1までのmacOS・Linux版にはMicrosoftのONNX Runtimeが同梱され、既定で、恒久的なデバイスID、ハードウェアの詳細、OSのバージョン、AIモデルのファイル名を含む利用データをMicrosoftに送信していました。** 開発者は、調べたイベントに音声、テキスト、声の名前は見つからなかったこと、0.6.2で送信をオフにしたこと、スマートフォン用アプリは影響を受けなかったこと、残ったMicrosoft/DeveloperTools/.onnxruntimeフォルダーは削除できることを述べています。開発者の[Ele
+- iPhoneでは、[App Storeの掲載ページ](https://apps.apple.com/jp/app/voicestudio-ai-voice-dub/id6825961700)に、ローカルでの生成と文字起こしはコンテンツをデバイス上で処理するとあり、開発者が申告したプライバシーラベル（連絡先情報と利用データはユーザーに紐づく、音声・写真・診断データは紐づかない）が表示されています。Appleはこれを検証していません。
+- これらは開発者の表明であり、監査の結果ではありません。プライバシーページの日付は2026年11月4日です。PromptQuorumはコードを読んでおらず、アプリのネットワーク通信も検査していません。
+- **デフォルトの重みは非商用です。** READMEによれば、AGPL-3.0ライセンスもPro商用ライセンスもモデルの重みを対象とせず、デフォルトのOmniVoiceの重みはCC BY-NC（非商用）です。[Hugging Face](https://huggingface.co/k2-fsa/OmniVoice)のモデルカードも同じライセンスを示し、開発者の[モデル一覧](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md)には非商用のモデル記録が4件あります。
+- **準拠法と禁止される用途。** 2026年12月7日付の利用規約は、インド法を準拠法とし、トリプラ州アガルタラの裁判所を管轄としています。欺瞞的ななりすまし、詐欺、嫌がらせ、音声認証の回避、子どもや同意できない人の声のクローンを禁止しており、会社名や住所は記載されていません。
+- **出力品質と速度。** PromptQuorumはクローンした声を聴いておらず、吹き替えの精度も確認せず、どのモデルでも生成時間を計測していません。第三者の実機レポートは分かれています。[MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs)（2026年10月18日）はデフォルトのOmniVoiceの出力が歪んでおり、ElevenLabsの代わりにはならないとし、[andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-
+- **対応言語。** 646言語という数字はデフォルトエンジンについての開発者のカタログで、PromptQuorumはどの言語も試していないため、言語ごとの品質は不明です。
+- **無料版とPro版。** ホームページとProページはバッチ吹き替えと監視フォルダーをProの機能としていますが、READMEは監視フォルダーを自動化の項目に挙げており、無料版とPro版の正確な線引きははっきりしません。
+- **リリースの安定性。** 2026年12月8日から22日の間にベータ版を含む9つのタグ付きビルドが公開されたため、安定版0.6.2はこの読み取りの直後にも最新のベータ版と異なる可能性があります。
+- **インストーラーの署名。** 0.6.2のリリースノートによれば、macOS版は署名・公証済みで、Windows、Linux、iPhone用のIPAは未署名であり、開発者の[署名ポリシー](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md)はSignPathへの申請が保留中だと述べています。PromptQuorumは署名を検証していません。
+- **テレメトリー設定。** プライバシーページはProのテレメトリーはオフにできないとしていますが、第三者のandrew.oooは初回起動時のオプトイン確認の後ろに分析があると報告しています。PromptQuorumはこの2つを突き合わせていません。
+- PromptQuorumは試していないため、出力品質は評価できません。開発者は幅広い機能を文書化しており、第三者の実機レポートは分かれています。MindStudio（2026年10月18日）はデフォルトの声が歪んでいたとし、andrew.ooo（2026年12月22日付のページ）はローカル音声スタックとして最も完成度が高いがベータ版だと評価しています。頼る前にご自身の音声クリップで試してください。
+- VoiceStudio Proの価格はいくらですか。
+- 2026年12月23日に読み取ったProページには、ローンチ価格でユーザーあたり年$99（定価$199）と、買い切りのLifetimeライセンス$199（定価$499）が表示され、どちらも1ユーザー・最大3台で、7日間の無料トライアルと7日間の全額返金が付きます。価格は米ドルで請求され、変わることがあります。
+- 公式サイトによれば、始めるにはRAM約8 GBで足ります。開発者のガイドは、デフォルトエンジンに専用VRAM約6 GB、macOSで空きディスク約10 GB、ダウンロードごとにモデルのサイズ＋2 GBを挙げており、IntelのMacにはリモートバックエンドが必要です。
+- 自動的には使えません。アプリのコードはAGPL-3.0で、Proがそのコードの商用ライセンスを加えますが、READMEによればどちらもモデルの重みは対象外で、デフォルトのOmniVoiceの重みはCC BY-NC（非商用）です。使うモデルごとにライセンスを確認し、商用利用の前に弁護士へご相談ください。
+- VoiceStudioは利用データをMicrosoftに送信していましたか。
+- 0.6.2のリリースノートによれば、0.5.1から0.6.1までのmacOS・Linux版にはMicrosoftのランタイムが同梱され、既定で利用データを送信していましたが、0.6.2でオフになり、スマートフォン用アプリは影響を受けませんでした。これは開発者の説明であり、監査ではありません。
+- はい。READMEにローカルAPI、CLI、MCP対応の記載があり、ドキュメントにはMCPのセクションとOpenAI互換の音声エンドポイントがあります。いずれもPromptQuorumは試していません。
+- デフォルトエンジンはドイツ語、日本語、韓国語を含む646言語を挙げており、アプリのインターフェースもその3言語を含む50言語で提供されます。READMEは[日本語版](https://github.com/debpalash/VoiceStudio/blob/main/docs/readme/README_JA.md)を含む19言語で用意されています。PromptQuorumはいずれも試していません。
+- READMEはCPUでも動作するが遅いと述べ、公式サイトは始めるにはRAM約8 GBで足りるとしています。ComputingForGeeksは短いクリップで、レンタルのRTX 3060で約2.1秒、CPUのみのサーバーで約4分と計測しています。PromptQuorumは速度を計測していません。
+- 一部は使えます。iPhoneアプリはApp Store（iOS 17以降）にあり、Android用APK（10以降）はリリースに添付されていますが、READMEはどちらのビルドもプレビューと表示しています。
+- VoiceStudioは、お使いのコンピューターで声のクローン、動画吹き替え、文字起こし、音声入力ができる、更新の速いAGPL-3.0のツールで、ローカルAPIとMCPに対応し、商用条件向けに有料のPro版が別ビルドで用意されています。ローカル優先という記述は独立した監査ではなく公式サイトとREADMEに基づき、0.6.2のリリースノートは、以前のmacOS・Linux版が開発者がオフにするまで利用データをMicrosoftに送信していたことを明らかにしています。デフォルトのモデルの重みは非商用で、モバイルアプリはプレビューであり、品質と速度はここでは未検証で、第三者の実機レポートは分かれてい
+- [VoiceStudio Proページ](https://voicestudio.sh/pro) — ProとLifetimeの価格、トライアル、返金、デバイス数の上限。
+- [VoiceStudioのプライバシーページ](https://voicestudio.sh/privacy) — 無料アプリ、Pro、サイトのデータの扱い。2026年11月4日付。
+- [VoiceStudioの利用規約](https://voicestudio.sh/terms) — 準拠法と許容される利用。2026年12月7日付。
+- [VoiceStudio 0.6.2のリリースノート](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — 公開日、Microsoftランタイムに関する開示、署名の表。
+- [OmniVoiceエンジンガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAMの推奨、低スペックの環境、参照クリップの長さ。
+- [macOSインストールガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — ディスク容量とIntel Macの制限。
+- [モデル一覧](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — モデル記録のライセンス。
+- [Hugging FaceのOmniVoiceモデルカード](https://huggingface.co/k2-fsa/OmniVoice) — デフォルトの重みのライセンス。
+- [言語ピッカーのガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md)と[言語ガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — インターフェース言語と646言語のカタログ。
+- [App StoreのVoiceStudio](https://apps.apple.com/jp/app/voicestudio-ai-voice-dub/id6825961700) — iPhoneの掲載ページ、バージョン、開発者が申告したプライバシーラベル。
+- [MindStudioの比較記事](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — 二次情報：2026年10月18日付の第三者による実機レポート。
+- [andrew.oooのレビュー](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — 二次情報：2026年12月22日付の第三者によるレビュー。
+- [ComputingForGeeksのインストールガイド](https://computingforgeeks.com/install-voicestudio/) — 二次情報：DockerでのVoiceStudio 0.5.6のCPUとGPUの計測時間。
+- O VoiceStudio ([voicestudio.sh](https://voicestudio.sh), também chamado de «OmniVoice Studio» nos dados estruturados do site) é um app de desktop de código aberto que clona e cria vozes, dubla vídeos, transcreve fala, dita texto e narra livros, com modelos rodando no seu próprio computador. O app pr
+- O VoiceStudio é bom? Estúdio local gratuito (AGPL-3.0) para clonar voz e dublar vídeo no Mac, Windows e Linux. Preço do Pro, 6 GB de VRAM. Não testado.
+- **VoiceStudio 0.6.2 (22 de dezembro de 2026) é um estúdio desktop sob AGPL-3.0 que clona vozes, dubla vídeos, transcreve e dita; segundo o criador, o app gratuito roda na sua máquina sem conta.** Fontes do criador (site, notas, GitHub), lidas em 23 de dezembro de 2026.
+- Roda em macOS, Windows, Linux e Docker, além de um app para iPhone na App Store e um APK para Android, ambos marcados como prévia.
+- O que continua não confirmado
+- Manutenção: a última versão estável é a 0.6.2, de 22 de dezembro de 2026, e o ramo principal mudou no mesmo dia; a última atualização original é de 22 de dezembro de 2026 e nenhum aviso de projeto abandonado se aplica.
+- Versão: nove builds com tag, betas incluídas, surgiram entre 8 e 22 de dezembro de 2026, então as versões se sucedem rápido; a 0.6.2 era a tag estável mais recente quando a PromptQuorum leu as versões em 23 de dezembro de 2026.
+- Custo: o app é gratuito sob AGPL-3.0; a versão Pro de código fechado é paga, por usuário ao ano ou como licença Lifetime de pagamento único, com preços em dólares americanos na página Pro do criador.
+- Plataformas: estável em macOS (Apple silicon), Windows e Linux, além de imagens Docker; há um app para iPhone na App Store e um APK para Android anexado às versões, ambos marcados como prévia.
+- Privacidade: segundo as notas da 0.6.2, builds anteriores de macOS e Linux incluíam um componente da Microsoft que enviava dados de uso à Microsoft por padrão, e a 0.6.2 o desativa; é uma declaração do criador, não uma auditoria.
+- Criador: os mantenedores do repositório, com um desenvolvedor individual citado como autor nos dados do site; os termos seguem a lei da Índia e o site não traz aviso legal de empresa, enquanto a página da App Store indica a YUPCHA SOFTWARES PRIVATE LIMITED como vendedora.
+- Esta análise se baseia em [voicestudio.sh](https://voicestudio.sh/pt-BR), nas páginas de [privacidade](https://voicestudio.sh/pt-BR/privacy), de [termos](https://voicestudio.sh/pt-BR/terms) e do [Pro](https://voicestudio.sh/pt-BR/pro), no [repositório do GitHub](https://github.com/debpalash/VoiceStu
+- .dmg para Apple silicon, assinado e notarizado segundo as notas de versão (existe uma build para Intel com limites), ou cask do Homebrew: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .exe de instalação para x64 (e ARM, experimental), sem assinatura segundo as notas de versão, então o SmartScreen pode avisar, ou comando de uma linha no PowerShell: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb ou AppImage para x64, além de Snap e AUR; os pacotes não são assinados segundo as notas de versão: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK assinado pelo criador, pelo GitHub Releases, pelo repositório F-Droid ou pelo Obtainium, marcado como prévia: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Página gratuita na App Store «VoiceStudio: AI Voice & Dub», iOS 17+, marcada como prévia; as versões também trazem um IPA sem assinatura: [App Store](https://apps.apple.com/br/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/pt-BR)
+- [voicestudio.sh/privacy](https://voicestudio.sh/pt-BR/privacy)
+- Versão analisada: 0.6.2, a última versão estável, publicada em 22 de dezembro de 2026 segundo a [página de versões do GitHub](https://github.com/debpalash/VoiceStudio/releases/latest), lida em 23 de dezembro de 2026. A última atualização original (versão e commit mais recentes) é de 22 de dezembro d
+- **O site diz que cerca de 8 GB de RAM bastam para começar e que uma GPU é opcional, mas mais rápida; o guia do OmniVoice do criador recomenda cerca de 6 GB de VRAM dedicada para o mecanismo padrão.**
+- Cerca de 8 GB de RAM para começar segundo o site; o guia do OmniVoice recomenda 6 GB de VRAM dedicada para o mecanismo padrão e diz que, com 4 GB, a renderização leva minutos
+- Cerca de 10 GB livres no macOS segundo o guia de instalação; cada download de modelo exige o seu tamanho mais 2 GB livres
+- Segundo o guia do OmniVoice, um Mac Apple silicon de 8 GB renderiza várias vezes mais devagar que o tempo real; uma variante GGUF visa pouca VRAM ou CPU
+- O ideal são 3 a 10 segundos de áudio limpo; com uma transcrição fornecida, o trecho fica limitado a 20 segundos
+- Android 10+ e iOS 17+ são marcados como prévia; o iOS está na App Store e o IPA anexado às versões não é assinado
+- A PromptQuorum não verificou quais modelos rodam em qual backend. Sobre a velocidade, o ComputingForGeeks (página datada de 30 de novembro de 2026, VoiceStudio 0.5.6 no Docker) relatou que um trecho de sete segundos foi renderizado em cerca de 2,1 segundos em uma RTX 3060 alugada e em cerca de quatr
+- **Idiomas.** A interface do app vem em 50 idiomas, entre eles alemão, japonês e coreano, e o mecanismo OmniVoice padrão lista 646 idiomas de fala, entre eles alemão, japonês e coreano; outros mecanismos têm seus próprios conjuntos.
+- **O app de desktop é gratuito e de código aberto sob AGPL-3.0, e uma versão à parte de código fechado, o VoiceStudio Pro, acrescenta uma licença comercial paga; a página Pro lista os preços em dólares americanos.**
+- $99 por usuário ao ano no preço de lançamento (tabela $199), um usuário em até 3 dispositivos
+- $199 em pagamento único no preço de lançamento (tabela $499), um usuário em até 3 dispositivos
+- 7 dias de teste grátis e 7 dias de reembolso integral, sem renovação automática
+- Commercial License, dublagem em lote, pastas monitoradas e workers de GPU remotos segundo a página Pro
+- O Pro inclui uma Commercial License para o código próprio do VoiceStudio; os pesos OmniVoice padrão continuam não comerciais (CC BY-NC)
+- Os preços são os que a página Pro do criador mostrava quando a PromptQuorum a leu em 23 de dezembro de 2026, cobrados pelo VoiceStudio em dólares americanos; preços de lançamento podem mudar. As obrigações da AGPL-3.0 dependem de como você usa ou distribui o software e não são resumidas aqui; consul
+- **Segundo as notas da 0.6.2, as builds de macOS e Linux da 0.5.1 à 0.6.1 incluíam o ONNX Runtime da Microsoft, que por padrão enviava dados de uso à Microsoft, entre eles um ID de dispositivo permanente, detalhes do hardware, a versão do sistema operacional e nomes de arquivos de modelos de IA.** O 
+- No iPhone, a [página do app na App Store](https://apps.apple.com/br/app/voicestudio-ai-voice-dub/id6825961700) diz que a geração e a transcrição locais processam o conteúdo no dispositivo e mostra rótulos de privacidade declarados pelo desenvolvedor (dados de contato e de uso vinculados ao usuário; 
+- Estas são declarações do criador, não resultados de auditoria; a página de privacidade traz a data de 4 de novembro de 2026. A PromptQuorum não leu o código nem inspecionou o tráfego de rede do app.
+- **Os pesos padrão são não comerciais.** Segundo o README, nem a licença AGPL-3.0 nem a Pro Commercial License cobrem os pesos dos modelos, e os pesos OmniVoice padrão são CC BY-NC; o cartão do modelo no [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) traz a mesma licença, e o [inventário de 
+- **Lei aplicável e usos proibidos.** Os termos, datados de 7 de dezembro de 2026, seguem a lei da Índia, com os tribunais de Agartala, Tripura; proíbem a falsa identidade enganosa, a fraude, o assédio, burlar a autenticação por voz e clonar a voz de uma criança ou de quem não possa consentir, e não c
+- O que continua não confirmado
+- **Qualidade de saída e velocidade.** A PromptQuorum não ouviu vozes clonadas, não verificou a precisão da dublagem nem cronometrou a geração em nenhum modelo. Relatos práticos de terceiros divergem: o [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 de outubro de 2026) acho
+- **Cobertura de idiomas.** O número de 646 idiomas é o catálogo do criador para o mecanismo padrão, e a PromptQuorum não testou nenhum idioma; a qualidade por idioma é, portanto, desconhecida.
+- **Gratuito versus Pro.** A página inicial e a página Pro listam a dublagem em lote e as pastas monitoradas como recursos do Pro, enquanto o README coloca as pastas monitoradas na automação; a divisão exata entre gratuito e Pro não é clara.
+- **Estabilidade das versões.** Nove builds com tag, betas incluídas, surgiram entre 8 e 22 de dezembro de 2026; a build estável 0.6.2 pode diferir da beta mais recente pouco depois desta leitura.
+- **Assinatura dos instaladores.** Segundo as notas da 0.6.2, as builds de macOS são assinadas e notarizadas e os arquivos de Windows, Linux e o IPA do iPhone não são assinados, e a [política de assinatura](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) do criador diz 
+- **Configurações de telemetria.** A página de privacidade diz que a telemetria do Pro não pode ser desativada, enquanto o andrew.ooo relata que a análise fica atrás de uma consulta de adesão na primeira execução; a PromptQuorum não conciliou as duas versões.
+- A PromptQuorum não o testou e, por isso, não avalia a qualidade de saída. O criador documenta um amplo conjunto de recursos e os relatos práticos de terceiros divergem: o MindStudio (18 de outubro de 2026) achou a voz padrão distorcida, enquanto o andrew.ooo (página datada de 22 de dezembro de 2026)
+- Quanto custa o VoiceStudio Pro?
+- A página Pro, lida em 23 de dezembro de 2026, lista $99 por usuário ao ano no preço de lançamento (tabela $199) e uma licença Lifetime de pagamento único de $199 (tabela $499), cada uma para um usuário em até 3 dispositivos, com 7 dias de teste grátis e 7 dias de reembolso integral. Os preços são co
+- Quais são os requisitos do sistema?
+- O site diz que cerca de 8 GB de RAM bastam para começar. Os guias do criador recomendam cerca de 6 GB de VRAM dedicada para o mecanismo padrão, cerca de 10 GB de disco livre no macOS e, em cada download, o tamanho do modelo mais 2 GB; Macs Intel precisam de um backend remoto.
+- Posso usar a saída comercialmente?
+- Não automaticamente. O código do app é AGPL-3.0 e o Pro acrescenta uma Commercial License para ele, mas o README diz que nenhuma das duas cobre os pesos dos modelos, e os pesos OmniVoice padrão são CC BY-NC (não comerciais). Confira a licença de cada modelo que usar e consulte um advogado antes de q
+- O VoiceStudio enviou dados de uso à Microsoft?
+- Segundo as notas da 0.6.2, as builds de macOS e Linux da 0.5.1 à 0.6.1 incluíam um componente da Microsoft que enviava dados de uso por padrão; a 0.6.2 o desativa e os apps de celular não foram afetados. É uma declaração do criador, não uma auditoria.
+- Sim: o README cita uma API local, uma CLI e suporte a MCP, e a documentação tem uma seção de MCP e um endpoint de áudio compatível com a OpenAI. A PromptQuorum não testou nenhum deles.
+- O mecanismo padrão lista 646 idiomas, entre eles alemão, japonês e coreano, e a interface do app vem em 50 idiomas, entre eles esses três; o README também existe em 19 idiomas. A PromptQuorum não testou nenhum.
+- O README diz que roda na CPU, só que mais devagar, e o site diz que cerca de 8 GB de RAM bastam para começar. O ComputingForGeeks mediu cerca de 2,1 segundos em uma RTX 3060 alugada contra cerca de quatro minutos em um servidor apenas com CPU para um trecho curto; a PromptQuorum não mediu nenhuma ve
+- Em parte: há um app para iPhone na App Store (iOS 17+) e um APK para Android (10+) acompanha as versões, mas o README marca as duas builds como prévia.
+- O VoiceStudio é um caminho de evolução rápida, sob AGPL-3.0, para clonar vozes, dublar vídeos, transcrever e ditar no seu próprio computador, com API local e suporte a MCP, e uma versão Pro paga à parte para termos comerciais. Suas afirmações de funcionamento local vêm do site e do README, não de um
+- [Site do VoiceStudio](https://voicestudio.sh/pt-BR) — recursos, plataformas, licença e informações sobre o Pro.
+- [Página Pro do VoiceStudio](https://voicestudio.sh/pt-BR/pro) — preços do Pro e do Lifetime, teste, reembolso e limites de dispositivos.
+- [Página de privacidade do VoiceStudio](https://voicestudio.sh/pt-BR/privacy) — tratamento de dados do app gratuito, do Pro e do site, datada de 4 de novembro de 2026.
+- [Termos do VoiceStudio](https://voicestudio.sh/pt-BR/terms) — lei aplicável e uso aceitável, datados de 7 de dezembro de 2026.
+- [Notas da versão 0.6.2 do VoiceStudio](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — data de publicação, a divulgação sobre o componente da Microsoft e a tabela de assinaturas.
+- [Guia do mecanismo OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — recomendação de VRAM, hardware modesto e duração do trecho de referência.
+- [Guia de instalação no macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — espaço em disco e limites dos Macs Intel.
+- [Inventário de modelos](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licenças dos registros de modelos.
+- [Cartão do modelo OmniVoice no Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — licença dos pesos padrão.
+- [Guia do seletor de idioma](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) e [guia de idiomas](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — idiomas da interface e o catálogo de 646 idiomas.
+- [VoiceStudio na App Store](https://apps.apple.com/br/app/voicestudio-ai-voice-dub/id6825961700) — página do iPhone, versão e rótulos de privacidade declarados pelo desenvolvedor.
+- [Comparativo do MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — fonte secundária: relato prático de terceiros de 18 de outubro de 2026.
+- [Análise do andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — fonte secundária: análise de terceiros datada de 22 de dezembro de 2026.
+- [Guia de instalação do ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — fonte secundária: tempos de CPU e GPU do VoiceStudio 0.5.6 no Docker.
+- VoiceStudio ‏([voicestudio.sh](https://voicestudio.sh)، ويُكتب أيضًا «OmniVoice Studio» في البيانات المنظّمة للموقع) تطبيق مفتوح المصدر لسطح المكتب يستنسخ الأصوات ويصمّمها ويدبلج الفيديو وينسخ الكلام ويملي النصوص ويروي الكتب، بنماذج تعمل على جهازك. التطبيق الأساسي مجاني بترخيص AGPL-3.0، وتضيف نسخة P
+- هل VoiceStudio جيد؟ استوديو محلي مجاني (AGPL-3.0) لاستنساخ الصوت ودبلجة الفيديو على Mac وWindows وLinux، مع سعر Pro ونصيحة VRAM بحجم 6 GB. لم يُختبر.
+- **VoiceStudio (الإصدار 0.6.2 الصادر في 22 ديسمبر 2026) استوديو مكتبي بترخيص AGPL-3.0 يستنسخ الأصوات ويدبلج الفيديو وينسخ الكلام ويملي النصوص، ويقول مطوّره إن التطبيق المجاني يعمل على جهازك دون حساب.** المصادر: موقع المطوّر وملاحظات الإصدار وGitHub، قُرئت في 23 ديسمبر 2026.
+- يعمل على macOS وWindows وLinux وDocker، ويتوفر تطبيق iPhone في App Store وملف APK لـ Android، وكلاهما موصوف بأنه معاينة.
+- الصيانة: أحدث إصدار مستقر هو 0.6.2 بتاريخ 22 ديسمبر 2026 وتغيّر الفرع الرئيسي في اليوم نفسه، لذا فآخر تحديث للمشروع الأصلي في 22 ديسمبر 2026 ولا ينطبق تحذير المشروع المتوقف.
+- الإصدار: ظهرت تسعة إصدارات موسومة، بينها تجريبية، بين 8 و22 ديسمبر 2026، فالإصدارات تتوالى بسرعة؛ وكان 0.6.2 أحدث وسم مستقر عندما قرأت PromptQuorum الإصدارات في 23 ديسمبر 2026.
+- التكلفة: التطبيق مجاني بترخيص AGPL-3.0؛ أما نسخة Pro مغلقة المصدر فمدفوعة، لكل مستخدم سنويًا أو كترخيص Lifetime بدفعة واحدة، والأسعار بالدولار الأمريكي في صفحة Pro لدى المطوّر.
+- المنصات: مستقر على macOS (معالجات Apple) وWindows وLinux مع صور Docker؛ ويتوفر تطبيق iPhone في App Store وملف APK لـ Android مرفق بالإصدارات، وكلاهما موصوف بأنه معاينة.
+- الخصوصية: تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS وLinux السابقة ضمّت مكوّنًا من Microsoft كان يرسل بيانات الاستخدام إلى Microsoft افتراضيًا، وإن الإصدار 0.6.2 يوقف ذلك؛ وهذا تصريح من المطوّر وليس تدقيقًا.
+- المطوّر: مشرفو المستودع، مع مطوّر فرد مذكور كمنشئ في بيانات الموقع؛ وتخضع الشروط للقانون الهندي ولا يذكر الموقع بيانات قانونية لشركة، بينما تذكر صفحة App Store شركة YUPCHA SOFTWARES PRIVATE LIMITED بائعًا.
+- تستند هذه المراجعة إلى [voicestudio.sh](https://voicestudio.sh/ar) وصفحات [الخصوصية](https://voicestudio.sh/ar/privacy) و[الشروط](https://voicestudio.sh/ar/terms) و[Pro](https://voicestudio.sh/ar/pro) و[مستودع GitHub](https://github.com/debpalash/VoiceStudio) مع إصداراته ووثائقه و[صفحة التطبيق في Ap
+- ملف .dmg لمعالجات Apple، موقّع وموثّق بحسب ملاحظات الإصدار (توجد نسخة Intel بقيود)، أو Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- ملف إعداد .exe لمعمارية x64 (وARM تجريبي)، غير موقّع بحسب ملاحظات الإصدار فقد يحذّر SmartScreen، أو أمر PowerShell من سطر واحد: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- ملف .deb أو AppImage لمعمارية x64، وكذلك Snap وAUR؛ والحزم غير موقّعة بحسب ملاحظات الإصدار: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- ملف APK موقّع من المطوّر، عبر GitHub Releases أو مستودع F-Droid أو Obtainium، موصوف بأنه معاينة: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- صفحة مجانية في App Store باسم "VoiceStudio: AI Voice & Dub"، iOS 17+، موصوفة بأنها معاينة؛ وتتضمن الإصدارات أيضًا ملف IPA غير موقّع: [App Store](https://apps.apple.com/sa/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/ar)
+- [voicestudio.sh/privacy](https://voicestudio.sh/ar/privacy)
+- الإصدار الذي رُوجع: 0.6.2، وهو أحدث إصدار مستقر نُشر في 22 ديسمبر 2026 بحسب [صفحة إصدارات GitHub](https://github.com/debpalash/VoiceStudio/releases/latest)، وقد قُرئت في 23 ديسمبر 2026. وآخر تحديث للمشروع الأصلي (أحدث إصدار وأحدث إيداع) بتاريخ 22 ديسمبر 2026. GitHub مجرد قناة توزيع لهذه المثبّتات، و
+- **يقول الموقع إن نحو 8 GB من الذاكرة تكفي للبدء وإن بطاقة GPU اختيارية لكنها أسرع؛ ويوصي دليل OmniVoice لدى المطوّر بنحو 6 GB من VRAM المخصصة للمحرك الافتراضي.**
+- نحو 8 GB من الذاكرة للبدء بحسب الموقع؛ ويوصي دليل OmniVoice بـ 6 GB من VRAM المخصصة للمحرك الافتراضي ويقول إن بطاقات 4 GB تحتاج إلى دقائق للتصيير
+- نحو 10 GB فارغة على macOS بحسب دليل التثبيت؛ ويحتاج كل تنزيل نموذج إلى حجمه مضافًا إليه 2 GB فارغة
+- بحسب دليل OmniVoice، يصيّر جهاز Mac بمعالج Apple وذاكرة 8 GB أبطأ من الزمن الحقيقي عدة مرات؛ وتستهدف نسخة GGUF الذاكرة المنخفضة أو CPU
+- الأنسب من 3 إلى 10 ثوانٍ من الصوت النقي؛ ومع نص مرافق يُحدَّد المقطع بـ 20 ثانية
+- Android 10+ وiOS 17+ موصوفان بأنهما معاينة؛ وiOS متوفر في App Store، وملف IPA المرفق بالإصدارات غير موقّع
+- لم تتحقق PromptQuorum من النماذج التي تعمل على كل خلفية. وبخصوص السرعة، أفاد ComputingForGeeks (صفحة بتاريخ 30 نوفمبر 2026، VoiceStudio 0.5.6 في Docker) بأن مقطعًا مدته سبع ثوانٍ صُيّر في نحو 2.1 ثانية على RTX 3060 مستأجرة وفي نحو أربع دقائق على خادم بمعالج CPU فقط؛ ولم تقِس PromptQuorum أي سرعة.
+- **اللغات.** تتوفر واجهة التطبيق بـ 50 لغة منها الألمانية واليابانية والكورية، ويسرد محرك OmniVoice الافتراضي 646 لغة كلام منها الألمانية واليابانية والكورية؛ وللمحركات الأخرى مجموعاتها الخاصة.
+- **تطبيق سطح المكتب مجاني ومفتوح المصدر بترخيص AGPL-3.0، وتضيف نسخة منفصلة مغلقة المصدر هي VoiceStudio Pro ترخيصًا تجاريًا مدفوعًا؛ وتعرض صفحة Pro الأسعار بالدولار الأمريكي.**
+- $99 لكل مستخدم سنويًا بسعر الإطلاق (السعر المعلن $199)، لمستخدم واحد على حتى 3 أجهزة
+- $199 دفعة واحدة بسعر الإطلاق (السعر المعلن $499)، لمستخدم واحد على حتى 3 أجهزة
+- تجربة مجانية 7 أيام واسترداد كامل خلال 7 أيام، دون تجديد تلقائي
+- بحسب صفحة Pro: ترخيص تجاري ودبلجة دفعية ومجلدات مراقَبة وعمال GPU بعيدون
+- يتضمن Pro ترخيصًا تجاريًا لشيفرة VoiceStudio نفسها؛ وتبقى أوزان OmniVoice الافتراضية غير تجارية (CC BY-NC)
+- الأسعار هي ما عرضته صفحة Pro لدى المطوّر عندما قرأتها PromptQuorum في 23 ديسمبر 2026، وتفوترها VoiceStudio بالدولار الأمريكي؛ وقد تتغير أسعار الإطلاق. تعتمد التزامات AGPL-3.0 على كيفية استخدامك للبرنامج أو توزيعه ولا تُلخَّص هنا؛ استشر محاميًا قبل أي استخدام تجاري.
+- **تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS وLinux من 0.5.1 إلى 0.6.1 ضمّت ONNX Runtime من Microsoft، وكان يرسل افتراضيًا بيانات استخدام إلى Microsoft تشمل معرّف جهاز دائمًا وتفاصيل العتاد وإصدار نظام التشغيل وأسماء ملفات نماذج الذكاء الاصطناعي.** ويقول المطوّر إنه لم يجد صوتًا ولا نصوصًا ولا أسما
+- وعلى iPhone، تقول [صفحة التطبيق في App Store](https://apps.apple.com/sa/app/voicestudio-ai-voice-dub/id6825961700) إن التوليد والنسخ المحليين يعالجان المحتوى على الجهاز، وتعرض بطاقات خصوصية أعلنها المطوّر (معلومات الاتصال وبيانات الاستخدام مرتبطة بالمستخدم؛ والصوت والصور والتشخيص غير مرتبطة) لم تتحق
+- هذه تصريحات من المطوّر وليست نتائج تدقيق؛ وتحمل صفحة الخصوصية تاريخ 4 نوفمبر 2026. لم تقرأ PromptQuorum الشيفرة ولم تفحص حركة الشبكة للتطبيق.
+- **الأوزان الافتراضية غير تجارية.** يقول README إن لا ترخيص AGPL-3.0 ولا الترخيص التجاري لـ Pro يغطي أوزان النماذج، وإن أوزان OmniVoice الافتراضية بترخيص CC BY-NC؛ وتذكر بطاقة النموذج على [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) الترخيص نفسه، ويسرد [جرد النماذج](https://github.com/debp
+- **القانون الواجب التطبيق والاستخدامات المحظورة.** تخضع الشروط المؤرخة 7 ديسمبر 2026 للقانون الهندي مع محاكم أغارتالا في تريبورا؛ وتحظر الانتحال المضلّل والاحتيال والمضايقة وتجاوز التوثيق الصوتي واستنساخ صوت طفل أو صوت من لا يستطيع الموافقة، ولا تذكر اسم شركة أو عنوانًا.
+- **جودة المخرجات والسرعة.** لم تستمع PromptQuorum إلى أصوات مستنسخة ولم تتحقق من دقة الدبلجة ولم تقِس زمن التوليد في أي نموذج. وتتباين تقارير التجربة العملية من جهات خارجية: فقد وجد [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 أكتوبر 2026) أن مخرجات OmniVoice الافتراضية 
+- **تغطية اللغات.** رقم 646 لغة هو فهرس المطوّر للمحرك الافتراضي، ولم تختبر PromptQuorum أي لغة، لذا فجودة كل لغة غير معروفة.
+- **المجاني مقابل Pro.** تدرج الصفحة الرئيسية وصفحة Pro الدبلجة الدفعية والمجلدات المراقَبة ضمن ميزات Pro، بينما يضع README المجلدات المراقَبة تحت الأتمتة، لذا فالحد الدقيق بين المجاني وPro غير واضح.
+- **استقرار الإصدارات.** ظهرت تسعة إصدارات موسومة، بينها تجريبية، بين 8 و22 ديسمبر 2026، لذا قد يختلف الإصدار المستقر 0.6.2 عن أحدث نسخة تجريبية بعد هذه القراءة بوقت قصير.
+- **توقيع المثبّتات.** تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS موقّعة وموثّقة وإن ملفات Windows وLinux وملف IPA لـ iPhone غير موقّعة، وتقول [سياسة التوقيع](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) لدى المطوّر إن طلبًا إلى SignPath قيد الانتظار؛ ولم تتحقق Prom
+- **إعدادات القياس عن بُعد.** تقول صفحة الخصوصية إن القياس عن بُعد في Pro لا يمكن إيقافه، بينما يفيد andrew.ooo بأن التحليلات تأتي بعد سؤال موافقة عند أول تشغيل؛ ولم توفّق PromptQuorum بين الروايتين.
+- الكلام واستنساخ الصوت والموسيقى بالذكاء الاصطناعي مع CLI وخادم MCP؛ ولم يُعثر على نسخة Pro مدفوعة
+- لم تختبره PromptQuorum، لذلك لا تستطيع تقييم جودة المخرجات. يوثّق المطوّر مجموعة واسعة من الميزات، وتتباين تقارير التجربة العملية من جهات خارجية: فقد وجد MindStudio (18 أكتوبر 2026) الصوت الافتراضي مشوّهًا، بينما يعدّه andrew.ooo (صفحة بتاريخ 22 ديسمبر 2026) أكمل حزمة صوتية محلية لكنه نسخة تجريبية. 
+- كم يكلّف VoiceStudio Pro؟
+- تعرض صفحة Pro، التي قُرئت في 23 ديسمبر 2026، $99 لكل مستخدم سنويًا بسعر الإطلاق (السعر المعلن $199) وترخيص Lifetime بدفعة واحدة بسعر $199 (السعر المعلن $499)، لكل منهما مستخدم واحد على حتى 3 أجهزة، مع تجربة مجانية 7 أيام واسترداد كامل خلال 7 أيام. تُفوتَر الأسعار بالدولار الأمريكي وقد تتغير.
+- يقول الموقع إن نحو 8 GB من الذاكرة تكفي للبدء. وتوصي أدلة المطوّر بنحو 6 GB من VRAM المخصصة للمحرك الافتراضي ونحو 10 GB من القرص الفارغ على macOS وحجم النموذج مضافًا إليه 2 GB لكل تنزيل؛ وتحتاج أجهزة Mac بمعالج Intel إلى خلفية بعيدة.
+- هل يمكنني استخدام المخرجات تجاريًا؟
+- ليس تلقائيًا. شيفرة التطبيق بترخيص AGPL-3.0 ويضيف Pro ترخيصًا تجاريًا لها، لكن README يقول إن أيًّا منهما لا يغطي أوزان النماذج، وأوزان OmniVoice الافتراضية بترخيص CC BY-NC (غير تجاري). تحقّق من ترخيص كل نموذج تستخدمه واستشر محاميًا قبل أي استخدام تجاري.
+- هل أرسل VoiceStudio بيانات استخدام إلى Microsoft؟
+- تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS وLinux من 0.5.1 إلى 0.6.1 ضمّت مكوّنًا من Microsoft كان يرسل بيانات الاستخدام افتراضيًا، وإن الإصدار 0.6.2 يوقف ذلك وإن تطبيقات الجوال لم تتأثر. وهذا تصريح من المطوّر وليس تدقيقًا.
+- نعم: يذكر README واجهة API محلية وأداة CLI ودعمًا لـ MCP، وتحتوي الوثائق على قسم MCP ونقطة نهاية صوتية متوافقة مع OpenAI. ولم تختبر PromptQuorum أيًا منها.
+- يسرد المحرك الافتراضي 646 لغة منها الألمانية واليابانية والكورية، وتتوفر واجهة التطبيق بـ 50 لغة منها هذه الثلاث؛ ويتوفر README أيضًا بـ 19 لغة. ولم تختبر PromptQuorum أيًا منها.
+- يقول README إنه يعمل على CPU لكن أبطأ، ويقول الموقع إن نحو 8 GB من الذاكرة تكفي للبدء. وقاس ComputingForGeeks لمقطع قصير نحو 2.1 ثانية على RTX 3060 مستأجرة مقابل نحو أربع دقائق على خادم بمعالج CPU فقط؛ ولم تقِس PromptQuorum أي سرعة.
+- جزئيًا: يتوفر تطبيق iPhone في App Store (iOS 17+) ويرافق ملف APK لـ Android (10+) الإصدارات، لكن README يصف الإصدارين بأنهما معاينة.
+- VoiceStudio خيار سريع التطور بترخيص AGPL-3.0 لاستنساخ الأصوات ودبلجة الفيديو والنسخ والإملاء على جهازك، مع واجهة API محلية ودعم MCP ونسخة Pro مدفوعة منفصلة للشروط التجارية. وتأتي عباراته عن العمل المحلي من الموقع وREADME لا من تدقيق مستقل، وتكشف ملاحظات الإصدار 0.6.2 أن إصدارات macOS وLinux السابقة 
+- [موقع VoiceStudio](https://voicestudio.sh/ar) — الميزات والمنصات والترخيص ومعلومات Pro.
+- [صفحة Pro في VoiceStudio](https://voicestudio.sh/ar/pro) — أسعار Pro وLifetime والتجربة والاسترداد وحدود الأجهزة.
+- [صفحة خصوصية VoiceStudio](https://voicestudio.sh/ar/privacy) — معالجة البيانات في التطبيق المجاني وPro والموقع، بتاريخ 4 نوفمبر 2026.
+- [شروط VoiceStudio](https://voicestudio.sh/ar/terms) — القانون الواجب التطبيق والاستخدام المقبول، بتاريخ 7 ديسمبر 2026.
+- [ملاحظات إصدار VoiceStudio 0.6.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — تاريخ الصدور والإفصاح عن مكوّن Microsoft وجدول التوقيع.
+- [دليل محرك OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — توصية VRAM والعتاد المتواضع وطول المقطع المرجعي.
+- [دليل التثبيت على macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — مساحة القرص وقيود أجهزة Mac بمعالج Intel.
+- [جرد النماذج](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — تراخيص سجلات النماذج.
+- [بطاقة نموذج OmniVoice على Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — ترخيص الأوزان الافتراضية.
+- [دليل منتقي اللغة](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) و[دليل اللغات](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — لغات الواجهة وفهرس 646 لغة.
+- [VoiceStudio في App Store](https://apps.apple.com/sa/app/voicestudio-ai-voice-dub/id6825961700) — صفحة iPhone والإصدار وبطاقات الخصوصية التي أعلنها المطوّر.
+- [مقارنة MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — مصدر ثانوي: تقرير تجربة عملية من جهة خارجية بتاريخ 18 أكتوبر 2026.
+- [مراجعة andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — مصدر ثانوي: مراجعة من جهة خارجية بتاريخ 22 ديسمبر 2026.
+- [دليل التثبيت من ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — مصدر ثانوي: أزمنة CPU وGPU لـ VoiceStudio 0.5.6 في Docker.
+- VoiceStudio（[voicestudio.sh](https://voicestudio.sh)，网站结构化数据中也写作“OmniVoice Studio”）是一款开源桌面应用，可克隆和设计声音、为视频配音、转写语音、听写文本并朗读书籍，模型在您自己的电脑上运行。核心应用在 AGPL-3.0 许可证下免费，另有单独的付费 Pro 版本提供商业许可证，同时提供本地 API、命令行和 MCP 支持。本评测基于官网、其隐私、条款和 Pro 页面、GitHub 仓库及其发布版本与文档，以及 App Store 页面，均于 2026年12月23日读取；PromptQuorum 没有实际测试该应用
+- VoiceStudio 好用吗？AGPL-3.0 免费本地声音克隆与视频配音工具，支持 Mac、Windows、Linux。含 Pro 价格与 6 GB 显存建议，未经测试。
+- **VoiceStudio（稳定版 0.6.2，2026年12月22日发布）是采用 AGPL-3.0 许可证的桌面工作室，可克隆和设计声音、为视频配音、转写和听写，开发者称免费应用无需账号即可在您自己的机器上运行。** 它还提供本地 API、CLI 和 MCP 支持，本文的陈述来自开发者的官网、发布说明和 GitHub 仓库，读取日期为 2026年12月23日。
+- 可在 macOS、Windows、Linux 和 Docker 上运行，另有 App Store 上的 iPhone 应用和 Android APK，均标注为预览。
+- 维护情况：最新稳定版是 2026年12月22日发布的 0.6.2，主分支也在同一天有变更，因此最近一次上游更新是 2026年12月22日，不适用项目停更警告。
+- 版本：2026年12月8日至22日之间出现了九个带标签的构建（含测试版），发布节奏很快；PromptQuorum 于 2026年12月23日读取发布页时，0.6.2 是最新的稳定版标签。
+- 费用：应用在 AGPL-3.0 下免费；闭源的 Pro 版本需付费，按用户每年计费或一次性买断 Lifetime 许可证，价格以美元显示在开发者的 Pro 页面。
+- 平台：macOS（Apple 芯片）、Windows 和 Linux 上为稳定版，另有 Docker 镜像；App Store 上有 iPhone 应用，发布页附有 Android APK，均标注为预览。
+- 隐私：0.6.2 的发布说明称，此前的 macOS 和 Linux 版本捆绑了 Microsoft 的运行时，默认会向 Microsoft 上报使用数据，0.6.2 已将其关闭；这是开发者的说法，不是审计结果。
+- 开发者：仓库维护者，网站数据中将一位个人开发者列为创建者；条款适用印度法律，官网没有公司法律声明，而 App Store 页面将 YUPCHA SOFTWARES PRIVATE LIMITED 列为卖家。
+- 本评测基于 [voicestudio.sh](https://voicestudio.sh/zh)、其[隐私](https://voicestudio.sh/zh/privacy)、[条款](https://voicestudio.sh/zh/terms)和 [Pro](https://voicestudio.sh/zh/pro) 页面、[GitHub 仓库](https://github.com/debpalash/VoiceStudio)的发布版本与文档，以及 [App Store 页面](https://apps.apple.com/app/voicestudio-ai-voice-du
+- Apple 芯片版 .dmg，据发布说明已签名并公证（另有受限的 Intel 版本），或 Homebrew cask：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64 安装程序 .exe（ARM 为实验性），据发布说明未签名，因此 SmartScreen 可能提示警告；也可用 PowerShell 一行命令：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64 版 .deb 或 AppImage，另有 Snap 和 AUR；据发布说明，软件包未经代码签名：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- 由开发者签名的 APK，可从 GitHub Releases、F-Droid 仓库或 Obtainium 获取，标注为预览：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- App Store 免费页面“VoiceStudio: AI Voice & Dub”，iOS 17+，标注为预览；发布页另附未签名的 IPA：[App Store](https://apps.apple.com/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/zh)
+- [voicestudio.sh/privacy](https://voicestudio.sh/zh/privacy)
+- 评测版本：0.6.2，据 [GitHub 发布页面](https://github.com/debpalash/VoiceStudio/releases/latest)，这是最新稳定版，发布于 2026年12月22日，并于 2026年12月23日读取。最近一次上游更新（最新发布与最新提交）为 2026年12月22日。GitHub 只是这些安装程序的分发渠道，模型需另行下载。
+- **据官网所述，约 8 GB 内存即可开始使用，GPU 可选但更快；开发者的 OmniVoice 指南建议默认引擎配备约 6 GB 专用显存。**
+- 据官网，约 8 GB 内存即可开始；OmniVoice 指南建议默认引擎配备 6 GB 专用显存，并称 4 GB 显卡渲染需数分钟
+- 据安装指南，macOS 上约需 10 GB 可用空间；每次下载模型需要其大小再加 2 GB 可用空间
+- 据 OmniVoice 指南，8 GB 的 Apple 芯片 Mac 渲染速度比实时慢数倍；GGUF 变体面向低显存或 CPU
+- 3 到 10 秒的清晰音频最合适；若提供转写文本，片段限制为 20 秒
+- Android 10+ 和 iOS 17+ 标注为预览；iOS 版在 App Store 上，发布页附带的 IPA 未签名
+- PromptQuorum 没有核实哪些模型可在哪种后端上运行。关于速度，ComputingForGeeks（页面日期为 2026年11月30日，Docker 中的 VoiceStudio 0.5.6）报告称，一段七秒的片段在租用的 RTX 3060 上约 2.1 秒渲染完成，在仅有 CPU 的服务器上约需四分钟；PromptQuorum 没有测量任何速度。
+- **语言。** 应用界面提供 50 种语言，包括德语、日语和韩语；默认的 OmniVoice 引擎列出 646 种语音语言，其中包括德语、日语和韩语；其他引擎有各自的语言集。
+- **桌面应用在 AGPL-3.0 下免费开源，另有单独的闭源版本 VoiceStudio Pro 提供付费商业许可证；Pro 页面以美元标示价格。**
+- 发布价每用户每年 $99（标价 $199），一个用户最多 3 台设备
+- 发布价一次性 $199（标价 $499），一个用户最多 3 台设备
+- 据 Pro 页面：商业许可证、批量配音、监视文件夹和远程 GPU 工作节点
+- Pro 包含 VoiceStudio 自身代码的商业许可证；默认 OmniVoice 权重仍为非商业（CC BY-NC）
+- 价格是 PromptQuorum 于 2026年12月23日读取时开发者 Pro 页面所示的价格，由 VoiceStudio 以美元收取；发布价可能变化。AGPL-3.0 的义务取决于您如何使用或分发软件，此处不作概括；商业使用前请咨询律师。
+- **0.6.2 的发布说明称，0.5.1 至 0.6.1 的 macOS 和 Linux 版本捆绑了 Microsoft 的 ONNX Runtime，它默认会向 Microsoft 上报使用数据，包括永久设备 ID、硬件信息、操作系统版本和 AI 模型文件名。** 开发者称，在其检查的事件中没有发现音频、文本或声音名称，0.6.2 已关闭该上报，手机应用不受影响，遗留的 Microsoft/DeveloperTools/.onnxruntime 文件夹可以删除。开发者的 [Electron 隐私指南](https://github.com/debpalash/VoiceStudio/blob
+- 在 iPhone 上，[App Store 页面](https://apps.apple.com/app/voicestudio-ai-voice-dub/id6825961700)称本地生成和转写在设备上处理内容，并显示开发者自行申报的隐私标签（联系信息和使用数据与用户关联；音频、照片和诊断数据不与用户关联），Apple 未对此核实。
+- 这些是开发者的声明，不是审计结果；隐私页面的日期为 2026年11月4日。PromptQuorum 没有阅读代码，也没有检查该应用的网络流量。
+- **默认权重为非商业。** 据 README，AGPL-3.0 许可证和 Pro 商业许可证都不涵盖模型权重，默认的 OmniVoice 权重为 CC BY-NC；[Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) 上的模型卡给出相同许可证，开发者的[模型清单](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md)列有四条非商业模型记录。
+- **适用法律与禁止用途。** 日期为 2026年12月7日的条款受印度法律管辖，由特里普拉邦阿加尔塔拉的法院管辖；条款禁止欺骗性冒充、欺诈、骚扰、规避声音认证，以及克隆儿童或无法表示同意者的声音，且未给出公司名称或地址。
+- **输出质量与速度。** PromptQuorum 没有试听克隆的声音，没有检查配音准确度，也没有对任何模型的生成速度计时。第三方的实测报告并不一致：[MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs)（2026年10月18日）发现默认 OmniVoice 的输出失真，不能替代 ElevenLabs；[andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/)（页面日期 2026年12月22日）
+- **语言覆盖。** 646 种语言是开发者针对默认引擎给出的目录，PromptQuorum 没有测试任何语言，因此各语言的质量未知。
+- **免费版与 Pro 版。** 官网首页和 Pro 页面把批量配音和监视文件夹列为 Pro 功能，而 README 把监视文件夹归入自动化，因此免费版与 Pro 版的确切界限并不清楚。
+- **发布稳定性。** 2026年12月8日至22日之间出现了九个带标签的构建（含测试版），因此稳定版 0.6.2 在本次读取后不久就可能与最新测试版不同。
+- **安装程序签名。** 据 0.6.2 的发布说明，macOS 版本已签名并公证，Windows、Linux 和 iPhone IPA 文件未签名，开发者的[签名政策](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md)称向 SignPath 的申请仍在等待中；PromptQuorum 没有验证任何签名。
+- **遥测设置。** 隐私页面称 Pro 的遥测无法关闭，而 andrew.ooo 报告称分析功能在首次运行时需要用户选择加入；PromptQuorum 没有核对这两种说法。
+- PromptQuorum 没有测试，因此无法评价输出质量。开发者记录了丰富的功能，第三方实测报告并不一致：MindStudio（2026年10月18日）发现默认声音失真，而 andrew.ooo（页面日期 2026年12月22日）认为它是最完整的本地语音套件，但仍是测试版。在依赖它之前，请先用自己的片段试一试。
+- 2026年12月23日读取的 Pro 页面显示：发布价每用户每年 $99（标价 $199），以及一次性 Lifetime 许可证 $199（标价 $499），均为一个用户最多 3 台设备，附 7 天免费试用和 7 天全额退款。价格以美元收取，可能变化。
+- 据官网，约 8 GB 内存即可开始。开发者的指南建议默认引擎配备约 6 GB 专用显存，macOS 上约 10 GB 可用磁盘空间，每次下载为模型大小再加 2 GB；Intel Mac 需要远程后端。
+- 不能自动商用。应用代码为 AGPL-3.0，Pro 为其增加商业许可证，但 README 称两者都不涵盖模型权重，默认的 OmniVoice 权重为 CC BY-NC（非商业）。请核对您所用每个模型的许可证，商业使用前请咨询律师。
+- VoiceStudio 向 Microsoft 发送过使用数据吗？
+- 0.6.2 的发布说明称，0.5.1 至 0.6.1 的 macOS 和 Linux 版本捆绑了默认上报使用数据的 Microsoft 运行时，0.6.2 已将其关闭，手机应用不受影响。这是开发者的说法，不是审计结果。
+- 可以：README 列出了本地 API、CLI 和 MCP 支持，文档中有 MCP 部分和兼容 OpenAI 的音频端点。PromptQuorum 没有测试其中任何一项。
+- 默认引擎列出 646 种语言，包括德语、日语和韩语，应用界面提供 50 种语言，同样包括这三种；README 另有 19 种语言版本。PromptQuorum 没有测试其中任何一种。
+- README 称可在 CPU 上运行，只是更慢，官网称约 8 GB 内存即可开始。ComputingForGeeks 对一段短片段的测量是：租用的 RTX 3060 上约 2.1 秒，仅有 CPU 的服务器上约四分钟；PromptQuorum 没有测量任何速度。
+- 部分可以：App Store 上有 iPhone 应用（iOS 17+），发布页附有 Android APK（10+），但 README 将这两个版本都标注为预览。
+- VoiceStudio 是一个更新很快、采用 AGPL-3.0 的方案，可在您自己的电脑上克隆声音、为视频配音、转写和听写，提供本地 API 和 MCP 支持，并另有付费 Pro 版本满足商业条款需求。其本地优先的说法来自官网和 README，而非独立审计；0.6.2 的发布说明披露，此前的 macOS 和 Linux 版本曾向 Microsoft 上报使用数据，直到开发者将其关闭。默认模型权重为非商业，移动应用是预览，质量和速度在此均未经测试，第三方的实测看法也不一致。它适合想要免费本地语音工具的创作者和开发者；需要经过验证的输出质量、声音的商业使用权或经审核的数据政策的人，应先测试，并先阅
+- [VoiceStudio 官网](https://voicestudio.sh/zh) — 功能、平台、许可证和 Pro 信息。
+- [VoiceStudio Pro 页面](https://voicestudio.sh/zh/pro) — Pro 和 Lifetime 的价格、试用、退款和设备数量上限。
+- [VoiceStudio 隐私页面](https://voicestudio.sh/zh/privacy) — 免费应用、Pro 和网站的数据处理，日期 2026年11月4日。
+- [VoiceStudio 条款](https://voicestudio.sh/zh/terms) — 适用法律和可接受使用，日期 2026年12月7日。
+- [VoiceStudio 0.6.2 发布说明](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — 发布日期、关于 Microsoft 运行时的披露和签名表。
+- [OmniVoice 引擎指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — 显存建议、低配置硬件和参考片段长度。
+- [macOS 安装指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — 磁盘空间和 Intel Mac 的限制。
+- [模型清单](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — 各模型记录的许可证。
+- [Hugging Face 上的 OmniVoice 模型卡](https://huggingface.co/k2-fsa/OmniVoice) — 默认权重的许可证。
+- [语言选择器指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md)和[语言指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — 界面语言和 646 种语言的目录。
+- [App Store 上的 VoiceStudio](https://apps.apple.com/app/voicestudio-ai-voice-dub/id6825961700) — iPhone 页面、版本和开发者自行申报的隐私标签。
+- [MindStudio 对比文章](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — 次要来源：第三方 2026年10月18日的实测看法。
+- [andrew.ooo 的评测](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — 次要来源：第三方日期为 2026年12月22日的评测。
+- [ComputingForGeeks 安装指南](https://computingforgeeks.com/install-voicestudio/) — 次要来源：Docker 中 VoiceStudio 0.5.6 的 CPU 与 GPU 耗时。
+- VoiceStudio([voicestudio.sh](https://voicestudio.sh), 사이트의 구조화 데이터에는 "OmniVoice Studio"라고도 표기)는 사용자의 컴퓨터에서 실행되는 모델로 목소리를 복제·디자인하고, 영상을 더빙하고, 음성을 전사하고, 받아쓰기를 하고, 책을 낭독하는 오픈소스 데스크톱 앱입니다. 핵심 앱은 AGPL-3.0 라이선스로 무료이며, 상업용 라이선스를 더한 유료 Pro 버전은 별도 빌드입니다. 로컬 API, 명령줄, MCP 지원도 제공합니다. 이 리뷰는 공식 웹사이트, 개인정보·약관·Pro
+- VoiceStudio 쓸 만할까? AGPL-3.0 무료 로컬 음성 복제·영상 더빙 스튜디오. Mac·Windows·Linux, Pro 가격, VRAM 6 GB 권장. 미검증.
+- **VoiceStudio(안정 버전 0.6.2, 2026년 12월 22일 공개)는 목소리를 복제·디자인하고, 영상을 더빙하고, 전사와 받아쓰기를 하는 AGPL-3.0 데스크톱 스튜디오이며, 개발자는 무료 앱이 계정 없이 사용자의 기기에서 실행된다고 밝힙니다.** 로컬 API, CLI, MCP 지원도 제공하며, 이 리뷰의 서술은 개발자의 웹사이트, 릴리스 노트, GitHub 저장소에서 가져온 것으로 2026년 12월 23일에 읽은 내용입니다.
+- macOS, Windows, Linux, Docker에서 실행되며, App Store의 iPhone 앱과 Android APK가 있고 둘 다 미리 보기로 표시되어 있습니다.
+- 유지보수: 최신 안정 릴리스는 2026년 12월 22일의 0.6.2이고 메인 브랜치도 같은 날 변경되었으므로, 마지막 업스트림 업데이트는 2026년 12월 22일이며 방치된 프로젝트 경고는 해당되지 않습니다.
+- 버전: 2026년 12월 8일부터 22일 사이에 베타를 포함한 태그 빌드 9개가 나왔을 만큼 릴리스가 빠르며, PromptQuorum이 2026년 12월 23일에 릴리스를 읽었을 때 0.6.2가 최신 안정 태그였습니다.
+- 비용: 앱은 AGPL-3.0으로 무료입니다. 비공개 소스 Pro 버전은 유료이며 사용자당 연 단위 또는 일회성 Lifetime 라이선스가 있고, 가격은 개발자의 Pro 페이지에 미국 달러로 표시됩니다.
+- 플랫폼: macOS(Apple 실리콘), Windows, Linux에서 안정 버전이며 Docker 이미지도 있습니다. iPhone 앱은 App Store에, Android APK는 릴리스에 첨부되어 있고 둘 다 미리 보기로 표시됩니다.
+- 개인정보: 0.6.2 릴리스 노트에 따르면 이전 macOS·Linux 빌드에는 기본적으로 사용 데이터를 Microsoft에 보내는 Microsoft 런타임이 포함되어 있었고, 0.6.2에서 이를 끕니다. 이는 개발자의 설명이며 감사 결과가 아닙니다.
+- 개발자: 저장소 유지관리자이며, 사이트 데이터에는 개인 개발자가 제작자로 나와 있습니다. 약관은 인도 법을 따르고 웹사이트에는 회사 고지(임프린트)가 없지만, App Store 목록은 판매자를 YUPCHA SOFTWARES PRIVATE LIMITED로 표시합니다.
+- 이 리뷰는 [voicestudio.sh](https://voicestudio.sh/ko), [개인정보](https://voicestudio.sh/ko/privacy)·[약관](https://voicestudio.sh/ko/terms)·[Pro](https://voicestudio.sh/ko/pro) 페이지, [GitHub 저장소](https://github.com/debpalash/VoiceStudio)의 릴리스와 문서, [App Store 목록](https://apps.apple.com/kr/app/voicestudio-ai-vo
+- Apple 실리콘용 .dmg, 릴리스 노트에 따르면 서명·공증됨(제한이 있는 Intel 빌드도 있음) 또는 Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64용 설치 .exe(ARM은 실험적), 릴리스 노트에 따르면 서명되지 않아 SmartScreen이 경고할 수 있음, 또는 PowerShell 한 줄 명령: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64용 .deb 또는 AppImage, Snap과 AUR도 있음. 릴리스 노트에 따르면 패키지는 코드 서명되지 않음: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- 개발자가 서명한 APK, GitHub Releases·F-Droid 저장소·Obtainium으로 입수, 미리 보기로 표시: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- App Store 무료 목록 "VoiceStudio: AI Voice & Dub", iOS 17+, 미리 보기로 표시. 릴리스에는 서명되지 않은 IPA도 첨부: [App Store](https://apps.apple.com/kr/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/ko)
+- [voicestudio.sh/privacy](https://voicestudio.sh/ko/privacy)
+- 리뷰 대상 버전: 0.6.2. [GitHub 릴리스 페이지](https://github.com/debpalash/VoiceStudio/releases/latest)에 따르면 최신 안정 릴리스이며 2026년 12월 22일에 공개되었고, 2026년 12월 23일에 읽었습니다. 마지막 업스트림 업데이트(최신 릴리스와 커밋)는 2026년 12월 22일입니다. GitHub는 이 설치 프로그램의 배포 경로일 뿐이며, 모델은 별도로 내려받습니다.
+- **웹사이트에 따르면 시작하는 데 RAM 약 8 GB면 충분하고 GPU는 선택 사항이지만 더 빠릅니다. 개발자의 OmniVoice 가이드는 기본 엔진에 전용 VRAM 약 6 GB를 권장합니다.**
+- 웹사이트에 따르면 시작에 RAM 약 8 GB. OmniVoice 가이드는 기본 엔진에 전용 VRAM 6 GB를 권장하며 4 GB 카드는 렌더링에 몇 분이 걸린다고 함
+- 설치 가이드에 따르면 macOS에서 여유 약 10 GB. 모델 다운로드마다 그 크기에 2 GB를 더한 여유 공간 필요
+- OmniVoice 가이드에 따르면 8 GB Apple 실리콘 Mac은 실시간보다 몇 배 느리게 렌더링하며, 저VRAM이나 CPU용으로 GGUF 변형이 있음
+- 깨끗한 오디오 3~10초가 적당함. 전사본을 함께 제공하면 클립은 20초로 제한
+- Android 10+와 iOS 17+는 미리 보기로 표시. iOS는 App Store에 있고 릴리스에 첨부된 IPA는 서명되지 않음
+- PromptQuorum은 어떤 모델이 어떤 백엔드에서 실행되는지 확인하지 않았습니다. 속도에 대해서는 ComputingForGeeks(2026년 11월 30일자 페이지, Docker의 VoiceStudio 0.5.6)가 7초짜리 클립이 빌린 RTX 3060에서 약 2.1초, CPU만 있는 서버에서 약 4분에 렌더링되었다고 보고했습니다. PromptQuorum은 속도를 측정하지 않았습니다.
+- **언어.** 앱 인터페이스는 독일어, 일본어, 한국어를 포함한 50개 언어로 제공되며, 기본 OmniVoice 엔진은 독일어, 일본어, 한국어를 포함한 646개 음성 언어를 나열합니다. 다른 엔진에는 각자의 언어 집합이 있습니다.
+- **데스크톱 앱은 AGPL-3.0으로 무료 오픈소스이며, 별도의 비공개 소스 버전인 VoiceStudio Pro가 유료 상업용 라이선스를 더합니다. Pro 페이지에는 가격이 미국 달러로 표시됩니다.**
+- 출시 가격으로 사용자당 연 $99(정가 $199), 1명이 최대 3대 기기
+- 출시 가격으로 일회성 $199(정가 $499), 1명이 최대 3대 기기
+- 7일 무료 체험과 7일 전액 환불, 자동 갱신 없음
+- Pro 페이지에 따르면 상업용 라이선스, 일괄 더빙, 감시 폴더, 원격 GPU 워커
+- Pro에는 VoiceStudio 자체 코드의 상업용 라이선스가 포함됨. 기본 OmniVoice 가중치는 여전히 비상업용(CC BY-NC)
+- 가격은 PromptQuorum이 2026년 12월 23일에 읽었을 때 개발자의 Pro 페이지에 표시된 것으로, VoiceStudio가 미국 달러로 청구합니다. 출시 가격은 바뀔 수 있습니다. AGPL-3.0의 의무는 소프트웨어를 사용하거나 배포하는 방식에 따라 달라지므로 여기서 요약하지 않습니다. 상업적으로 사용하기 전에 변호사와 상담하십시오.
+- **0.6.2 릴리스 노트에 따르면 0.5.1부터 0.6.1까지의 macOS·Linux 빌드에는 Microsoft의 ONNX Runtime이 포함되어 있었고, 이는 기본적으로 영구 기기 ID, 하드웨어 정보, 운영체제 버전, AI 모델 파일 이름을 포함한 사용 데이터를 Microsoft에 보냈습니다.** 개발자는 확인한 이벤트에서 오디오, 텍스트, 목소리 이름은 찾지 못했고, 0.6.2에서 전송을 끄며, 휴대폰 앱은 영향을 받지 않았고, 남아 있는 Microsoft/DeveloperTools/.onnxruntime 폴더는 삭제해도 
+- iPhone에서는 [App Store 목록](https://apps.apple.com/kr/app/voicestudio-ai-voice-dub/id6825961700)이 로컬 생성과 전사가 콘텐츠를 기기에서 처리한다고 밝히고, 개발자가 직접 선언한 개인정보 라벨(연락처 정보와 사용 데이터는 사용자와 연결됨, 오디오·사진·진단 데이터는 연결되지 않음)을 보여 주며, Apple은 이를 검증하지 않았습니다.
+- 이는 개발자의 선언이며 감사 결과가 아닙니다. 개인정보 페이지의 날짜는 2026년 11월 4일입니다. PromptQuorum은 코드를 읽거나 앱의 네트워크 트래픽을 검사하지 않았습니다.
+- **기본 가중치는 비상업용입니다.** README에 따르면 AGPL-3.0 라이선스도 Pro 상업용 라이선스도 모델 가중치를 포함하지 않으며, 기본 OmniVoice 가중치는 CC BY-NC입니다. [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice)의 모델 카드도 같은 라이선스를 밝히고, 개발자의 [모델 목록](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md)에는 비상업용 모델 기록
+- **준거법과 금지된 사용.** 2026년 12월 7일자 약관은 인도 법을 준거법으로 하고 트리푸라주 아가르탈라의 법원을 관할로 합니다. 기만적 사칭, 사기, 괴롭힘, 음성 인증 우회, 아동이나 동의할 수 없는 사람의 목소리 복제를 금지하며, 회사 이름이나 주소는 나와 있지 않습니다.
+- **출력 품질과 속도.** PromptQuorum은 복제된 목소리를 듣지 않았고, 더빙 정확도를 확인하지 않았으며, 어떤 모델에서도 생성 시간을 측정하지 않았습니다. 제3자의 직접 사용 보고는 엇갈립니다. [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs)(2026년 10월 18일)는 기본 OmniVoice 출력이 왜곡되었고 ElevenLabs를 대체할 수준이 아니라고 했고, [andrew.ooo](https://andrew.ooo/posts/voicestu
+- **언어 지원 범위.** 646개 언어는 개발자가 기본 엔진에 대해 제시한 목록이며, PromptQuorum은 어떤 언어도 테스트하지 않았으므로 언어별 품질은 알 수 없습니다.
+- **무료 버전과 Pro 버전.** 홈페이지와 Pro 페이지는 일괄 더빙과 감시 폴더를 Pro 기능으로 나열하지만 README는 감시 폴더를 자동화 항목에 두고 있어, 무료와 Pro의 정확한 경계는 분명하지 않습니다.
+- **릴리스 안정성.** 2026년 12월 8일부터 22일 사이에 베타를 포함한 태그 빌드 9개가 나왔으므로, 안정 버전 0.6.2는 이 열람 직후에도 최신 베타와 다를 수 있습니다.
+- **설치 프로그램 서명.** 0.6.2 릴리스 노트에 따르면 macOS 빌드는 서명·공증되었고 Windows, Linux, iPhone용 IPA 파일은 서명되지 않았으며, 개발자의 [서명 정책](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md)은 SignPath 신청이 보류 중이라고 밝힙니다. PromptQuorum은 어떤 서명도 검증하지 않았습니다.
+- **텔레메트리 설정.** 개인정보 페이지는 Pro의 텔레메트리를 끌 수 없다고 하지만 andrew.ooo는 첫 실행 시 옵트인 확인 뒤에 분석이 있다고 보고합니다. PromptQuorum은 두 설명을 대조하지 않았습니다.
+- PromptQuorum은 테스트하지 않았으므로 출력 품질은 평가할 수 없습니다. 개발자는 폭넓은 기능을 문서화하고 있고, 제3자의 직접 사용 보고는 엇갈립니다. MindStudio(2026년 10월 18일)는 기본 음성이 왜곡되었다고 했고, andrew.ooo(2026년 12월 22일자 페이지)는 가장 완성도 높은 로컬 음성 스택이지만 베타라고 평가합니다. 의존하기 전에 직접 가진 클립으로 시험해 보시기 바랍니다.
+- VoiceStudio Pro의 가격은 얼마입니까?
+- 2026년 12월 23일에 읽은 Pro 페이지에는 출시 가격으로 사용자당 연 $99(정가 $199)와 일회성 Lifetime 라이선스 $199(정가 $499)가 표시되어 있으며, 둘 다 1명이 최대 3대 기기에서 사용하고 7일 무료 체험과 7일 전액 환불이 있습니다. 가격은 미국 달러로 청구되며 바뀔 수 있습니다.
+- 웹사이트에 따르면 시작에는 RAM 약 8 GB면 충분합니다. 개발자의 가이드는 기본 엔진에 전용 VRAM 약 6 GB, macOS에서 여유 디스크 약 10 GB, 다운로드마다 모델 크기에 2 GB를 더한 공간을 권장하며, Intel Mac에는 원격 백엔드가 필요합니다.
+- 자동으로는 아닙니다. 앱 코드는 AGPL-3.0이고 Pro가 그 코드의 상업용 라이선스를 더하지만, README에 따르면 둘 다 모델 가중치는 포함하지 않으며 기본 OmniVoice 가중치는 CC BY-NC(비상업용)입니다. 사용하는 모든 모델의 라이선스를 확인하고 상업적으로 사용하기 전에 변호사와 상담하십시오.
+- VoiceStudio가 사용 데이터를 Microsoft에 보냈습니까?
+- 0.6.2 릴리스 노트에 따르면 0.5.1부터 0.6.1까지의 macOS·Linux 빌드에는 기본적으로 사용 데이터를 보내는 Microsoft 런타임이 포함되어 있었고, 0.6.2에서 이를 끄며 휴대폰 앱은 영향을 받지 않았습니다. 이는 개발자의 설명이며 감사 결과가 아닙니다.
+- 예. README에 로컬 API, CLI, MCP 지원이 나와 있고 문서에는 MCP 섹션과 OpenAI 호환 오디오 엔드포인트가 있습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- 기본 엔진은 독일어, 일본어, 한국어를 포함한 646개 언어를 나열하고, 앱 인터페이스도 그 세 언어를 포함한 50개 언어로 제공됩니다. README는 [한국어판](https://github.com/debpalash/VoiceStudio/blob/main/docs/readme/README_KO.md)을 포함해 19개 언어로도 있습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- README는 CPU에서도 실행되지만 더 느리다고 하며, 웹사이트는 시작에 RAM 약 8 GB면 충분하다고 합니다. ComputingForGeeks는 짧은 클립에서 빌린 RTX 3060은 약 2.1초, CPU만 있는 서버는 약 4분으로 측정했습니다. PromptQuorum은 속도를 측정하지 않았습니다.
+- 일부는 가능합니다. iPhone 앱은 App Store(iOS 17+)에 있고 Android APK(10+)는 릴리스에 첨부되어 있지만, README는 두 빌드를 모두 미리 보기로 표시합니다.
+- VoiceStudio는 사용자의 컴퓨터에서 목소리를 복제하고, 영상을 더빙하고, 전사와 받아쓰기를 할 수 있는, 업데이트가 빠른 AGPL-3.0 도구로, 로컬 API와 MCP를 지원하며 상업 조건을 위한 유료 Pro 버전이 별도로 있습니다. 로컬 우선이라는 서술은 독립 감사가 아니라 웹사이트와 README에 근거하며, 0.6.2 릴리스 노트는 이전 macOS·Linux 빌드가 개발자가 끄기 전까지 사용 데이터를 Microsoft에 보냈다고 밝힙니다. 기본 모델 가중치는 비상업용이고, 모바일 앱은 미리 보기이며, 품질과 속도는 여기서
+- [VoiceStudio 웹사이트](https://voicestudio.sh/ko) — 기능, 플랫폼, 라이선스, Pro 정보.
+- [VoiceStudio Pro 페이지](https://voicestudio.sh/ko/pro) — Pro와 Lifetime 가격, 체험, 환불, 기기 수 한도.
+- [VoiceStudio 개인정보 페이지](https://voicestudio.sh/ko/privacy) — 무료 앱, Pro, 웹사이트의 데이터 처리, 2026년 11월 4일자.
+- [VoiceStudio 약관](https://voicestudio.sh/ko/terms) — 준거법과 허용되는 사용, 2026년 12월 7일자.
+- [VoiceStudio 0.6.2 릴리스 노트](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — 공개일, Microsoft 런타임에 관한 공개, 서명 표.
+- [OmniVoice 엔진 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAM 권장, 저사양 환경, 참조 클립 길이.
+- [macOS 설치 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — 디스크 공간과 Intel Mac의 제한.
+- [모델 목록](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — 모델 기록의 라이선스.
+- [Hugging Face의 OmniVoice 모델 카드](https://huggingface.co/k2-fsa/OmniVoice) — 기본 가중치의 라이선스.
+- [언어 선택기 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md)와 [언어 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — 인터페이스 언어와 646개 언어 목록.
+- [App Store의 VoiceStudio](https://apps.apple.com/kr/app/voicestudio-ai-voice-dub/id6825961700) — iPhone 목록, 버전, 개발자가 선언한 개인정보 라벨.
+- [MindStudio 비교 글](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — 2차 출처: 2026년 10월 18일자 제3자의 직접 사용 보고.
+- [andrew.ooo 리뷰](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — 2차 출처: 2026년 12월 22일자 제3자 리뷰.
+- [ComputingForGeeks 설치 가이드](https://computingforgeeks.com/install-voicestudio/) — 2차 출처: Docker에서의 VoiceStudio 0.5.6 CPU·GPU 소요 시간.
+
+## 2026-12-23 (vs origin/main)
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), also called "OmniVoice Studio" in the website\'s structured data) is an open-source desktop app that clones and designs voices, dubs video, transcribes speech, dictates text and narrates books, with models running on your own computer. The core 
+- Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, privacy fix. Not tested.
+- voicestudio system requirements
+- **VoiceStudio 0.6.2 (released 22 December 2026) is an AGPL-3.0 desktop studio that clones voices, dubs video, transcribes and dictates; its maker says the free app runs on your own machine without an account.** Sources: maker\'s website, release notes and GitHub, read on 23 December 2026.
+- Runs on macOS, Windows, Linux and in Docker, plus an iPhone app on the App Store and an Android APK, both labelled preview.
+- Maintenance: the latest stable release is 0.6.2 from 22 December 2026 and the main branch changed on the same day, so the last upstream update is 22 December 2026 and no stale-project warning applies.
+- Version: nine tagged builds, betas included, appeared between 8 and 22 December 2026, so releases move fast; 0.6.2 was the newest stable tag when PromptQuorum read the releases on 23 December 2026.
+- Cost: the app is free under AGPL-3.0; the closed-source Pro build is paid, per user per year or as a one-time Lifetime license, with prices in US dollars on the maker\'s Pro page.
+- Platforms: stable on macOS (Apple silicon), Windows and Linux plus Docker images; an iPhone app is on the App Store and an Android APK is attached to releases, both labelled preview.
+- Privacy: the 0.6.2 release notes say earlier macOS and Linux builds bundled a Microsoft runtime that reported usage data to Microsoft by default and that 0.6.2 turns this off; this is the maker\'s statement, not an audit.
+- Maker: the repository maintainers, with an individual developer named as creator in the site data; the terms fall under the law of India and the website gives no company imprint, while the App Store lists YUPCHA SOFTWARES PRIVATE LIMITED as seller.
+- This review is based on [voicestudio.sh](https://voicestudio.sh), its [privacy](https://voicestudio.sh/privacy), [terms](https://voicestudio.sh/terms) and [Pro](https://voicestudio.sh/pro) pages, the [GitHub repository](https://github.com/debpalash/VoiceStudio) with its releases and documentation, a
+- .dmg for Apple silicon, signed and notarized per the release notes (an Intel build exists with limits), or Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Setup .exe for x64 (and ARM, experimental), unsigned per the release notes so SmartScreen may warn, or a PowerShell one-liner: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb or AppImage for x64, also Snap and AUR; packages are not code-signed per the release notes: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK signed by the maker, from GitHub Releases, the F-Droid repo or Obtainium, labelled preview: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Free App Store listing "VoiceStudio: AI Voice & Dub", iOS 17+, labelled preview; releases also carry an unsigned IPA: [App Store](https://apps.apple.com/us/app/voicestudio-ai-voice-dub/id6825961700)
+- Version reviewed: 0.6.2, the latest stable release, published on 22 December 2026 per the [GitHub release page](https://github.com/debpalash/VoiceStudio/releases/latest) read on 23 December 2026. The last upstream update (newest release and commit) is dated 22 December 2026. GitHub is only the deliv
+- **The website says about 8 GB of RAM is enough to start and a GPU is optional but faster; the maker\'s OmniVoice guide advises about 6 GB of dedicated VRAM for the default engine.**
+- About 8 GB RAM to start per the website; the OmniVoice guide advises 6 GB of dedicated VRAM for the default engine, and says 4 GB cards render in minutes
+- About 10 GB free on macOS per the install guide; each model download needs its own size plus 2 GB free
+- The OmniVoice guide says an 8 GB Apple silicon Mac renders several times slower than real time; a GGUF variant targets low VRAM or CPU
+- 3 to 10 seconds of clean audio is the sweet spot; with a supplied transcript the clip is limited to 20 seconds
+- Android 10+ and iOS 17+ are labelled preview; iOS is on the App Store, and the IPA attached to releases is unsigned
+- PromptQuorum did not check which models run on which backend. For speed, ComputingForGeeks (page dated 30 November 2026, VoiceStudio 0.5.6 in Docker) reported a seven-second clip rendering in about 2.1 seconds on a rented RTX 3060 and in about four minutes on a CPU-only server; PromptQuorum measured
+- **Languages.** The app interface comes in 50 languages including German, Japanese and Korean, and the default OmniVoice engine lists 646 speech languages, German, Japanese and Korean among them; other engines have their own sets.
+- **The desktop app is free and open source under AGPL-3.0, and a separate closed-source VoiceStudio Pro build adds a paid commercial license; the Pro page lists prices in US dollars.**
+- $99 per user per year at launch pricing (list $199), one user on up to 3 devices
+- $199 one time at launch pricing (list $499), one user on up to 3 devices
+- 7-day free trial and 7-day full refund, no automatic renewal
+- Commercial License, batch dubbing, watch folders and remote GPU workers per the Pro page
+- Pro includes a Commercial License for VoiceStudio\'s own code; the default OmniVoice weights stay non-commercial (CC BY-NC)
+- Prices are those the maker\'s Pro page showed when PromptQuorum read it on 23 December 2026, billed by VoiceStudio in US dollars; launch prices can change. AGPL-3.0 obligations depend on how you use or distribute the software and are not summarized here; ask a lawyer before commercial use.
+- **The 0.6.2 release notes say macOS and Linux builds from 0.5.1 to 0.6.1 bundled Microsoft\'s ONNX Runtime, which by default reported usage data to Microsoft, including a permanent device ID, hardware details, the OS version and AI model file names.** The maker says it found no audio, text or voice 
+- On iPhone, the [App Store listing](https://apps.apple.com/us/app/voicestudio-ai-voice-dub/id6825961700) says local generation and transcription process content on the device, and it shows privacy labels declared by the developer (contact info and usage data linked to the user; audio, photos and diag
+- These are the maker\'s declarations, not audit results; the privacy page is dated 4 November 2026. PromptQuorum has not read the code or inspected the app\'s network traffic.
+- **Default weights are non-commercial.** The README says neither the AGPL-3.0 license nor the Pro Commercial License covers model weights and that the OmniVoice weights installed by default carry CC BY-NC; the model card on [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) gives the same licens
+- **Governing law and prohibited uses.** The terms, dated 7 December 2026, are governed by the law of India with the courts at Agartala, Tripura; they prohibit deceptive impersonation, fraud, harassment, defeating voice authentication and cloning a child\'s voice or the voice of anyone who cannot cons
+- **Output quality and speed.** PromptQuorum did not listen to cloned voices, check dubbing accuracy or time generation on any model. Third-party hands-on reports differ: [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 October 2026) found the default OmniVoice output distort
+- **Language coverage.** The 646-language figure is the maker\'s catalogue for the default engine, and PromptQuorum tested no language, so per-language quality is unknown.
+- **Free versus Pro.** The home and Pro pages list batch dubbing and watch folders as Pro features, while the README names watch folders under automation, so the exact free-versus-Pro split is unclear.
+- **Release stability.** Nine tagged builds, betas included, appeared between 8 and 22 December 2026, so the stable 0.6.2 build can differ from the newest beta shortly after this read.
+- **Installer signing.** The 0.6.2 release notes say the macOS builds are signed and notarized and that the Windows, Linux and iPhone IPA files are unsigned, and the maker\'s [signing policy](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) says an application to SignPat
+- **Telemetry settings.** The privacy page says Pro telemetry cannot be switched off, while andrew.ooo reports that analytics sit behind an opt-in prompt at first run; PromptQuorum did not reconcile the two.
+- PromptQuorum did not test it, so it cannot rate output quality. The maker documents a broad feature set, and third-party hands-on reports differ: MindStudio (18 October 2026) found the default voice distorted, while andrew.ooo (page dated 22 December 2026) rates it the most complete local voice stac
+- How much does VoiceStudio Pro cost?
+- The Pro page, read on 23 December 2026, lists $99 per user per year at launch pricing (list $199) and a $199 one-time Lifetime license (list $499), each for one user on up to 3 devices, with a 7-day free trial and a 7-day full refund. Prices are billed in US dollars and can change.
+- What are the system requirements?
+- The website says about 8 GB of RAM is enough to start. The maker\'s guides advise about 6 GB of dedicated VRAM for the default engine, about 10 GB of free disk on macOS and each model\'s size plus 2 GB for downloads; Intel Macs need a remote backend.
+- Can I use the output commercially?
+- Not automatically. The application\'s code carries AGPL-3.0, and Pro adds a Commercial License for it, but the README says neither covers model weights, and the OmniVoice weights installed by default are CC BY-NC (non-commercial). Check the license of every model you use and ask a lawyer before comm
+- Did VoiceStudio send usage data to Microsoft?
+- The 0.6.2 release notes say macOS and Linux builds from 0.5.1 to 0.6.1 bundled a Microsoft runtime that reported usage data by default, that 0.6.2 turns this off and that the phone apps were not affected. This is the maker\'s statement, not an audit.
+- Yes: the README lists a local API, a CLI and MCP support, and the documentation has an MCP section and an OpenAI-compatible audio endpoint. PromptQuorum did not test any of them.
+- The default engine lists 646 languages including German, Japanese and Korean, and the app interface comes in 50 languages including those three; the README also exists in 19 languages. PromptQuorum tested none of them.
+- The README says it runs on the CPU, just slower, and the website says about 8 GB of RAM is enough to start. ComputingForGeeks measured about 2.1 seconds on a rented RTX 3060 against about four minutes on a CPU-only server for one short clip; PromptQuorum measured no speed.
+- Partly: an iPhone app is on the App Store (iOS 17+) and an Android APK (10+) ships with releases, but the README labels both builds preview.
+- VoiceStudio is a fast-moving, AGPL-3.0 way to clone voices, dub video, transcribe and dictate on your own computer, with a local API and MCP support and a separate paid Pro build for commercial terms. Its local-first statements come from the maker\'s website and README rather than an independent aud
+- [VoiceStudio Pro page](https://voicestudio.sh/pro) — Pro and Lifetime prices, trial, refund and device limits.
+- [VoiceStudio privacy page](https://voicestudio.sh/privacy) — data handling for the free app, Pro and the website, dated 4 November 2026.
+- [VoiceStudio terms](https://voicestudio.sh/terms) — governing law and acceptable use, dated 7 December 2026.
+- [VoiceStudio 0.6.2 release notes](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — release date, the Microsoft runtime disclosure and the signing table.
+- [OmniVoice engine guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAM advice, low-end hardware and reference-clip length.
+- [macOS install guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — disk space and Intel Mac limits.
+- [Model inventory](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licenses of the model records.
+- [OmniVoice model card on Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — license of the default weights.
+- [Language picker guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) and [language guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — interface languages and the 646-language catalogue.
+- [VoiceStudio on the App Store](https://apps.apple.com/us/app/voicestudio-ai-voice-dub/id6825961700) — iPhone listing, version and developer-declared privacy labels.
+- [MindStudio comparison](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — secondary source: a third-party hands-on view dated 18 October 2026.
+- [andrew.ooo review](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — secondary source: a third-party review dated 22 December 2026.
+- [ComputingForGeeks install guide](https://computingforgeeks.com/install-voicestudio/) — secondary source: CPU and GPU timings for VoiceStudio 0.5.6 in Docker.
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), in den strukturierten Daten der Website auch „OmniVoice Studio“ genannt) ist eine quelloffene Desktop-App, die Stimmen klont und gestaltet, Videos synchronisiert, Sprache transkribiert, Text diktiert und Bücher vertont, mit Modellen auf Ihrem ei
+- Ist VoiceStudio gut? Kostenloses lokales Studio (AGPL-3.0) für Stimmklon und Video-Dubbing auf Mac, Windows, Linux. Pro-Preis, 6 GB VRAM. Ungetestet.
+- voicestudio systemanforderungen
+- **VoiceStudio 0.6.2 (veröffentlicht am 22. Dezember 2026) ist ein Desktop-Studio unter AGPL-3.0, das Stimmen klont, Videos synchronisiert, transkribiert und diktiert; laut Hersteller läuft die kostenlose App ohne Konto auf Ihrem Rechner.** Quellen: Hersteller-Website, Release-Notes und GitHub, geles
+- Läuft unter macOS, Windows, Linux und in Docker, dazu eine iPhone-App im App Store und eine Android-APK, beide als Vorschau gekennzeichnet.
+- Pflege: Das neueste stabile Release ist 0.6.2 vom 22. Dezember 2026, und der Hauptzweig wurde am selben Tag geändert; das letzte Upstream-Update ist daher der 22. Dezember 2026, und keine Warnung vor einem veralteten Projekt gilt.
+- Version: Zwischen dem 8. und 22. Dezember 2026 erschienen neun getaggte Builds, Betas eingeschlossen, die Releases folgen also schnell aufeinander; 0.6.2 war das neueste stabile Tag, als PromptQuorum die Releases am 23. Dezember 2026 las.
+- Kosten: Die App ist unter AGPL-3.0 kostenlos; die Closed-Source-Pro-Version ist kostenpflichtig, pro Nutzer und Jahr oder als einmalige Lifetime-Lizenz, mit Preisen in US-Dollar auf der Pro-Seite des Herstellers.
+- Plattformen: stabil unter macOS (Apple Silicon), Windows und Linux sowie als Docker-Images; eine iPhone-App ist im App Store, eine Android-APK hängt an den Releases, beide sind als Vorschau gekennzeichnet.
+- Datenschutz: Laut den Release-Notes von 0.6.2 enthielten frühere macOS- und Linux-Builds eine Microsoft-Laufzeit, die standardmäßig Nutzungsdaten an Microsoft meldete; 0.6.2 schaltet das ab. Das ist die Aussage des Herstellers, kein Audit.
+- Hersteller: die Repository-Maintainer, wobei die Website-Daten einen Einzelentwickler als Urheber nennen; die Bedingungen unterliegen indischem Recht, die Website nennt kein Firmenimpressum, der App-Store-Eintrag führt jedoch YUPCHA SOFTWARES PRIVATE LIMITED als Anbieter.
+- Diese Rezension stützt sich auf [voicestudio.sh](https://voicestudio.sh/de), die Seiten zu [Datenschutz](https://voicestudio.sh/de/privacy), [Nutzungsbedingungen](https://voicestudio.sh/de/terms) und [Pro](https://voicestudio.sh/de/pro), das [GitHub-Repository](https://github.com/debpalash/VoiceStud
+- .dmg für Apple Silicon, laut Release-Notes signiert und notarisiert (ein Intel-Build existiert mit Einschränkungen), oder Homebrew-Cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Setup-.exe für x64 (und ARM, experimentell), laut Release-Notes unsigniert, daher kann SmartScreen warnen, oder PowerShell-Einzeiler: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb oder AppImage für x64, außerdem Snap und AUR; die Pakete sind laut Release-Notes nicht codesigniert: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK, vom Hersteller signiert, über GitHub Releases, das F-Droid-Repo oder Obtainium, als Vorschau gekennzeichnet: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Kostenloser App-Store-Eintrag „VoiceStudio: AI Voice & Dub“, iOS 17+, als Vorschau gekennzeichnet; die Releases enthalten außerdem eine unsignierte IPA: [App Store](https://apps.apple.com/de/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/de)
+- [voicestudio.sh/privacy](https://voicestudio.sh/de/privacy)
+- Besprochene Version: 0.6.2, das neueste stabile Release, laut [GitHub-Release-Seite](https://github.com/debpalash/VoiceStudio/releases/latest) am 22. Dezember 2026 veröffentlicht und am 23. Dezember 2026 gelesen. Das letzte Upstream-Update (neuestes Release und neuester Commit) datiert vom 22. Dezem
+- **Laut Website genügen etwa 8 GB RAM zum Start, und eine GPU ist optional, aber schneller; die OmniVoice-Anleitung des Herstellers empfiehlt etwa 6 GB dedizierten VRAM für die Standard-Engine.**
+- Laut Website etwa 8 GB RAM zum Start; die OmniVoice-Anleitung empfiehlt 6 GB dedizierten VRAM für die Standard-Engine und nennt bei 4-GB-Karten Renderzeiten von Minuten
+- Laut Installationsanleitung etwa 10 GB frei unter macOS; jeder Modell-Download braucht seine Größe plus 2 GB frei
+- Laut OmniVoice-Anleitung rendert ein Apple-Silicon-Mac mit 8 GB mehrfach langsamer als in Echtzeit; eine GGUF-Variante zielt auf wenig VRAM oder CPU
+- 3 bis 10 Sekunden sauberes Audio sind ideal; mit mitgeliefertem Transkript ist der Clip auf 20 Sekunden begrenzt
+- Android 10+ und iOS 17+ sind als Vorschau gekennzeichnet; iOS gibt es im App Store, die an Releases hängende IPA ist unsigniert
+- PromptQuorum hat nicht geprüft, welche Modelle auf welchem Backend laufen. Zur Geschwindigkeit: ComputingForGeeks (Seite datiert 30. November 2026, VoiceStudio 0.5.6 in Docker) berichtete, dass ein siebensekündiger Clip auf einer gemieteten RTX 3060 in etwa 2,1 Sekunden und auf einem reinen CPU-Serv
+- **Sprachen.** Die App-Oberfläche gibt es in 50 Sprachen, darunter Deutsch, Japanisch und Koreanisch, und die Standard-Engine OmniVoice führt 646 Sprechsprachen auf, darunter Deutsch, Japanisch und Koreanisch; andere Engines haben eigene Sprachsätze.
+- **Die Desktop-App ist unter AGPL-3.0 kostenlos und quelloffen, und eine separate Closed-Source-Version, VoiceStudio Pro, ergänzt eine kostenpflichtige kommerzielle Lizenz; die Pro-Seite nennt Preise in US-Dollar.**
+- $99 pro Nutzer und Jahr zum Einführungspreis (Listenpreis $199), ein Nutzer auf bis zu 3 Geräten
+- $199 einmalig zum Einführungspreis (Listenpreis $499), ein Nutzer auf bis zu 3 Geräten
+- 7 Tage kostenlos testen und 7 Tage volle Erstattung, keine automatische Verlängerung
+- Commercial License, Batch-Dubbing, überwachte Ordner und entfernte GPU-Worker laut Pro-Seite
+- Pro enthält eine Commercial License für den eigenen Code von VoiceStudio; die Standardgewichte von OmniVoice bleiben nichtkommerziell (CC BY-NC)
+- Die Preise sind die, die die Pro-Seite des Herstellers zeigte, als PromptQuorum sie am 23. Dezember 2026 las, abgerechnet von VoiceStudio in US-Dollar; Einführungspreise können sich ändern. Die Pflichten der AGPL-3.0 hängen davon ab, wie Sie die Software nutzen oder weitergeben, und werden hier nich
+- **Laut den Release-Notes von 0.6.2 enthielten macOS- und Linux-Builds von 0.5.1 bis 0.6.1 Microsofts ONNX Runtime, die standardmäßig Nutzungsdaten an Microsoft meldete, darunter eine dauerhafte Geräte-ID, Hardwaredetails, die Betriebssystemversion und Dateinamen von KI-Modellen.** Der Hersteller sag
+- Auf dem iPhone sagt der [App-Store-Eintrag](https://apps.apple.com/de/app/voicestudio-ai-voice-dub/id6825961700), lokale Erzeugung und Transkription verarbeiteten Inhalte auf dem Gerät, und er zeigt vom Entwickler angegebene Datenschutzangaben (Kontaktdaten und Nutzungsdaten mit dem Nutzer verknüpft
+- Das sind Erklärungen des Herstellers, keine Audit-Ergebnisse; die Datenschutzseite trägt das Datum 4. November 2026. PromptQuorum hat weder den Code gelesen noch den Netzwerkverkehr der App untersucht.
+- **Standardgewichte sind nichtkommerziell.** Laut README deckt weder die Lizenz AGPL-3.0 noch die Pro Commercial License Modellgewichte ab, und die Standardgewichte von OmniVoice stehen unter CC BY-NC; die Modellkarte auf [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) nennt dieselbe Lizenz, 
+- **Geltendes Recht und verbotene Nutzungen.** Die Bedingungen mit dem Datum 7. Dezember 2026 unterliegen indischem Recht mit den Gerichten in Agartala, Tripura; sie verbieten täuschende Nachahmung, Betrug, Belästigung, das Umgehen der Stimmauthentifizierung und das Klonen der Stimme eines Kindes oder
+- **Ausgabequalität und Geschwindigkeit.** PromptQuorum hat geklonte Stimmen nicht angehört, die Dubbing-Genauigkeit nicht geprüft und die Erzeugung mit keinem Modell gemessen. Praxisberichte Dritter gehen auseinander: [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18. Oktober
+- **Sprachabdeckung.** Die Zahl von 646 Sprachen ist der Katalog des Herstellers für die Standard-Engine, und PromptQuorum hat keine Sprache getestet; die Qualität je Sprache ist daher unbekannt.
+- **Kostenlos gegenüber Pro.** Die Start- und die Pro-Seite führen Batch-Dubbing und überwachte Ordner als Pro-Funktionen auf, während die README überwachte Ordner unter Automatisierung nennt; die genaue Trennung zwischen kostenlos und Pro ist daher unklar.
+- **Release-Stabilität.** Zwischen dem 8. und 22. Dezember 2026 erschienen neun getaggte Builds, Betas eingeschlossen; der stabile Build 0.6.2 kann sich daher kurz nach diesem Lesen von der neuesten Beta unterscheiden.
+- **Signierung der Installer.** Laut den Release-Notes von 0.6.2 sind die macOS-Builds signiert und notarisiert, die Dateien für Windows, Linux und die iPhone-IPA unsigniert, und die [Signierrichtlinie](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) des Herstellers sag
+- **Telemetrie-Einstellungen.** Die Datenschutzseite sagt, die Pro-Telemetrie lasse sich nicht abschalten, während andrew.ooo berichtet, die Analyse liege beim ersten Start hinter einer Opt-in-Abfrage; PromptQuorum hat beides nicht abgeglichen.
+- PromptQuorum hat es nicht getestet und kann die Ausgabequalität daher nicht bewerten. Der Hersteller dokumentiert einen breiten Funktionsumfang, und Praxisberichte Dritter gehen auseinander: MindStudio (18. Oktober 2026) fand die Standardstimme verzerrt, während andrew.ooo (Seite datiert 22. Dezembe
+- Was kostet VoiceStudio Pro?
+- Die Pro-Seite nennt, gelesen am 23. Dezember 2026, $99 pro Nutzer und Jahr zum Einführungspreis (Listenpreis $199) und eine einmalige Lifetime-Lizenz für $199 (Listenpreis $499), jeweils für einen Nutzer auf bis zu 3 Geräten, mit 7 Tagen kostenloser Testphase und 7 Tagen voller Erstattung. Die Preis
+- Welche Systemanforderungen gelten?
+- Laut Website genügen etwa 8 GB RAM zum Start. Die Anleitungen des Herstellers empfehlen etwa 6 GB dedizierten VRAM für die Standard-Engine, etwa 10 GB freien Speicher unter macOS und je Download die Modellgröße plus 2 GB; Intel-Macs brauchen ein Remote-Backend.
+- Darf ich die Ausgabe kommerziell nutzen?
+- Nicht automatisch. Der App-Code steht unter AGPL-3.0, und Pro ergänzt dafür eine Commercial License, aber laut README deckt keine von beiden Modellgewichte ab, und die Standardgewichte von OmniVoice stehen unter CC BY-NC (nichtkommerziell). Prüfen Sie die Lizenz jedes verwendeten Modells und fragen 
+- Hat VoiceStudio Nutzungsdaten an Microsoft gesendet?
+- Laut den Release-Notes von 0.6.2 enthielten macOS- und Linux-Builds von 0.5.1 bis 0.6.1 eine Microsoft-Laufzeit, die standardmäßig Nutzungsdaten meldete; 0.6.2 schaltet das ab, und die Handy-Apps waren nicht betroffen. Das ist die Aussage des Herstellers, kein Audit.
+- Ja: Die README nennt eine lokale API, eine CLI und MCP-Unterstützung, und die Dokumentation hat einen MCP-Abschnitt und einen OpenAI-kompatiblen Audio-Endpunkt. PromptQuorum hat keinen davon getestet.
+- Die Standard-Engine führt 646 Sprachen auf, darunter Deutsch, Japanisch und Koreanisch, und die App-Oberfläche gibt es in 50 Sprachen, darunter diese drei; die README gibt es außerdem in 19 Sprachen. PromptQuorum hat keine davon getestet.
+- Die README sagt, es laufe auch auf der CPU, nur langsamer, und laut Website genügen etwa 8 GB RAM zum Start. ComputingForGeeks maß für einen kurzen Clip etwa 2,1 Sekunden auf einer gemieteten RTX 3060 gegenüber etwa vier Minuten auf einem reinen CPU-Server; PromptQuorum hat keine Geschwindigkeit gem
+- Teilweise: Eine iPhone-App ist im App Store (iOS 17+), eine Android-APK (10+) liegt den Releases bei, aber die README kennzeichnet beide Builds als Vorschau.
+- VoiceStudio ist ein schnell vorankommender Weg unter AGPL-3.0, Stimmen zu klonen, Videos zu synchronisieren, zu transkribieren und zu diktieren, und zwar auf Ihrem eigenen Computer, mit lokaler API und MCP-Unterstützung und einer separaten kostenpflichtigen Pro-Version für kommerzielle Bedingungen. 
+- [VoiceStudio-Website](https://voicestudio.sh/de) — Funktionen, Plattformen, Lizenz und Pro-Informationen.
+- [VoiceStudio-Pro-Seite](https://voicestudio.sh/de/pro) — Preise für Pro und Lifetime, Testphase, Erstattung und Gerätegrenzen.
+- [VoiceStudio-Datenschutzseite](https://voicestudio.sh/de/privacy) — Datenverarbeitung bei der kostenlosen App, bei Pro und auf der Website, Datum 4. November 2026.
+- [VoiceStudio-Nutzungsbedingungen](https://voicestudio.sh/de/terms) — geltendes Recht und zulässige Nutzung, Datum 7. Dezember 2026.
+- [VoiceStudio-0.6.2-Release-Notes](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — Veröffentlichungsdatum, die Offenlegung zur Microsoft-Laufzeit und die Signiertabelle.
+- [OmniVoice-Engine-Anleitung](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAM-Empfehlung, schwache Hardware und Länge des Referenzclips.
+- [macOS-Installationsanleitung](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — Speicherplatz und Einschränkungen für Intel-Macs.
+- [Modellinventar](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — Lizenzen der Modelleinträge.
+- [OmniVoice-Modellkarte auf Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — Lizenz der Standardgewichte.
+- [Anleitung zur Sprachauswahl](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) und [Sprachanleitung](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — Oberflächensprachen und der Katalog mit 646 Sprachen.
+- [VoiceStudio im App Store](https://apps.apple.com/de/app/voicestudio-ai-voice-dub/id6825961700) — iPhone-Eintrag, Version und vom Entwickler angegebene Datenschutzangaben.
+- [MindStudio-Vergleich](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — Sekundärquelle: Praxisbericht eines Dritten vom 18. Oktober 2026.
+- [andrew.ooo-Rezension](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — Sekundärquelle: Rezension eines Dritten, datiert 22. Dezember 2026.
+- [ComputingForGeeks-Installationsanleitung](https://computingforgeeks.com/install-voicestudio/) — Sekundärquelle: CPU- und GPU-Zeiten für VoiceStudio 0.5.6 in Docker.
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), llamado también «OmniVoice Studio» en los datos estructurados del sitio) es una aplicación de escritorio de código abierto que clona y diseña voces, dobla vídeos, transcribe voz, dicta texto y narra libros, con modelos que se ejecutan en tu prop
+- ¿Es bueno VoiceStudio? Estudio local gratuito (AGPL-3.0) para clonar voces y doblar vídeo en Mac, Windows y Linux. Precio Pro, 6 GB de VRAM. Sin probar.
+- voicestudio requisitos del sistema
+- **VoiceStudio 0.6.2 (versión del 22 de diciembre de 2026) es un estudio de escritorio AGPL-3.0 que clona voces, dobla vídeos, transcribe y dicta; según su creador, la app gratuita funciona sin cuenta en tu equipo.** Fuentes del creador (web, notas, GitHub), leídas el 23 de diciembre de 2026.
+- Funciona en macOS, Windows, Linux y Docker, además de una app para iPhone en la App Store y un APK de Android, ambos marcados como vista previa.
+- Lo que sigue sin confirmar
+- Mantenimiento: la última versión estable es la 0.6.2, del 22 de diciembre de 2026, y la rama principal cambió ese mismo día; la última actualización original es del 22 de diciembre de 2026 y no se aplica ningún aviso de proyecto abandonado.
+- Versión: entre el 8 y el 22 de diciembre de 2026 aparecieron nueve compilaciones etiquetadas, betas incluidas, así que las versiones se suceden rápido; la 0.6.2 era la etiqueta estable más reciente cuando PromptQuorum leyó las versiones el 23 de diciembre de 2026.
+- Coste: la app es gratuita con licencia AGPL-3.0; la versión Pro de código cerrado es de pago, por usuario y año o como licencia Lifetime de pago único, con precios en dólares estadounidenses en la página Pro del creador.
+- Plataformas: estable en macOS (Apple silicon), Windows y Linux, además de imágenes Docker; hay una app para iPhone en la App Store y un APK de Android adjunto a las versiones, ambos marcados como vista previa.
+- Privacidad: según las notas de la 0.6.2, las compilaciones anteriores de macOS y Linux incluían un componente de Microsoft que enviaba datos de uso a Microsoft por defecto, y la 0.6.2 lo desactiva; es una afirmación del creador, no una auditoría.
+- Creador: los mantenedores del repositorio, con un desarrollador individual como autor en los datos del sitio; los términos se rigen por la ley de la India y el sitio no ofrece aviso legal de empresa, mientras que la ficha de la App Store nombra a YUPCHA SOFTWARES PRIVATE LIMITED como vendedor.
+- Esta reseña se basa en [voicestudio.sh](https://voicestudio.sh/es), sus páginas de [privacidad](https://voicestudio.sh/es/privacy), [términos](https://voicestudio.sh/es/terms) y [Pro](https://voicestudio.sh/es/pro), el [repositorio de GitHub](https://github.com/debpalash/VoiceStudio) con sus version
+- .dmg para Apple silicon, firmado y notarizado según las notas de la versión (existe una compilación para Intel con límites), o Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .exe de instalación para x64 (y ARM, experimental), sin firmar según las notas de la versión, por lo que SmartScreen puede avisar, o un comando de una línea de PowerShell: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb o AppImage para x64, además de Snap y AUR; los paquetes no están firmados según las notas de la versión: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK firmado por el creador, desde GitHub Releases, el repositorio F-Droid u Obtainium, marcado como vista previa: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Ficha gratuita de la App Store «VoiceStudio: AI Voice & Dub», iOS 17+, marcada como vista previa; las versiones incluyen además un IPA sin firmar: [App Store](https://apps.apple.com/es/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/es)
+- [voicestudio.sh/privacy](https://voicestudio.sh/es/privacy)
+- Versión reseñada: 0.6.2, la última versión estable, publicada el 22 de diciembre de 2026 según la [página de versiones de GitHub](https://github.com/debpalash/VoiceStudio/releases/latest), leída el 23 de diciembre de 2026. La última actualización original (versión y commit más recientes) es del 22 d
+- **El sitio dice que unos 8 GB de RAM bastan para empezar y que una GPU es opcional pero más rápida; la guía de OmniVoice del creador recomienda unos 6 GB de VRAM dedicada para el motor predeterminado.**
+- Unos 8 GB de RAM para empezar según el sitio; la guía de OmniVoice recomienda 6 GB de VRAM dedicada para el motor predeterminado y dice que con 4 GB el renderizado tarda minutos
+- Unos 10 GB libres en macOS según la guía de instalación; cada descarga de modelo necesita su tamaño más 2 GB libres
+- Según la guía de OmniVoice, un Mac Apple silicon de 8 GB renderiza varias veces más lento que el tiempo real; una variante GGUF apunta a poca VRAM o CPU
+- Lo ideal son 3 a 10 segundos de audio limpio; con una transcripción aportada, el clip se limita a 20 segundos
+- Android 10+ e iOS 17+ están marcados como vista previa; iOS está en la App Store y el IPA adjunto a las versiones no está firmado
+- PromptQuorum no comprobó qué modelos funcionan en cada backend. Sobre la velocidad, ComputingForGeeks (página fechada el 30 de noviembre de 2026, VoiceStudio 0.5.6 en Docker) informó de que un clip de siete segundos se renderizó en unos 2,1 segundos en una RTX 3060 alquilada y en unos cuatro minutos
+- **Idiomas.** La interfaz de la app está en 50 idiomas, entre ellos alemán, japonés y coreano, y el motor OmniVoice predeterminado lista 646 idiomas de voz, entre ellos alemán, japonés y coreano; otros motores tienen sus propios conjuntos.
+- **La app de escritorio es gratuita y de código abierto con licencia AGPL-3.0, y una versión aparte de código cerrado, VoiceStudio Pro, añade una licencia comercial de pago; la página Pro indica los precios en dólares estadounidenses.**
+- $99 por usuario y año con precio de lanzamiento (lista $199), un usuario en hasta 3 dispositivos
+- $199 de pago único con precio de lanzamiento (lista $499), un usuario en hasta 3 dispositivos
+- 7 días de prueba gratuita y 7 días de reembolso completo, sin renovación automática
+- Commercial License, doblaje por lotes, carpetas vigiladas y trabajadores GPU remotos según la página Pro
+- Pro incluye una Commercial License para el código propio de VoiceStudio; los pesos OmniVoice predeterminados siguen siendo no comerciales (CC BY-NC)
+- Los precios son los que mostraba la página Pro del creador cuando PromptQuorum la leyó el 23 de diciembre de 2026, facturados por VoiceStudio en dólares estadounidenses; los precios de lanzamiento pueden cambiar. Las obligaciones de la AGPL-3.0 dependen de cómo uses o distribuyas el software y no se
+- **Según las notas de la 0.6.2, las compilaciones de macOS y Linux de la 0.5.1 a la 0.6.1 incluían el ONNX Runtime de Microsoft, que por defecto enviaba datos de uso a Microsoft, entre ellos un ID de dispositivo permanente, detalles del hardware, la versión del sistema operativo y nombres de archivos
+- En iPhone, la [ficha de la App Store](https://apps.apple.com/es/app/voicestudio-ai-voice-dub/id6825961700) dice que la generación y la transcripción locales procesan el contenido en el dispositivo, y muestra etiquetas de privacidad declaradas por el desarrollador (datos de contacto y de uso vinculad
+- Son declaraciones del creador, no resultados de una auditoría; la página de privacidad lleva la fecha del 4 de noviembre de 2026. PromptQuorum no ha leído el código ni ha inspeccionado el tráfico de red de la app.
+- **Los pesos predeterminados son no comerciales.** Según el README, ni la licencia AGPL-3.0 ni la Pro Commercial License cubren los pesos de los modelos, y los pesos OmniVoice predeterminados son CC BY-NC; la ficha del modelo en [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) indica la misma 
+- **Ley aplicable y usos prohibidos.** Los términos, con fecha del 7 de diciembre de 2026, se rigen por la ley de la India con los tribunales de Agartala, Tripura; prohíben la suplantación engañosa, el fraude, el acoso, burlar la autenticación por voz y clonar la voz de un menor o de quien no pueda da
+- Lo que sigue sin confirmar
+- **Calidad de salida y velocidad.** PromptQuorum no escuchó voces clonadas, no comprobó la precisión del doblaje ni midió el tiempo de generación con ningún modelo. Las pruebas prácticas de terceros difieren: [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 de octubre de 202
+- **Cobertura de idiomas.** La cifra de 646 idiomas es el catálogo del creador para el motor predeterminado y PromptQuorum no probó ningún idioma, así que se desconoce la calidad por idioma.
+- **Gratis frente a Pro.** La página de inicio y la página Pro listan el doblaje por lotes y las carpetas vigiladas como funciones Pro, mientras que el README sitúa las carpetas vigiladas en la automatización; el reparto exacto entre gratis y Pro no está claro.
+- **Estabilidad de las versiones.** Entre el 8 y el 22 de diciembre de 2026 aparecieron nueve compilaciones etiquetadas, betas incluidas; la compilación estable 0.6.2 puede diferir de la beta más reciente poco después de esta lectura.
+- **Firma de los instaladores.** Según las notas de la 0.6.2, las compilaciones de macOS están firmadas y notarizadas y los archivos de Windows, Linux y el IPA de iPhone no están firmados, y la [política de firma](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) del crea
+- **Ajustes de telemetría.** La página de privacidad dice que la telemetría de Pro no se puede desactivar, mientras que andrew.ooo informa de que el análisis queda tras una consulta de aceptación en el primer arranque; PromptQuorum no conciló ambas versiones.
+- PromptQuorum no lo probó, así que no puede valorar la calidad de salida. El creador documenta un amplio conjunto de funciones y las pruebas de terceros difieren: MindStudio (18 de octubre de 2026) encontró distorsionada la voz predeterminada, mientras que andrew.ooo (página fechada el 22 de diciembr
+- ¿Cuánto cuesta VoiceStudio Pro?
+- La página Pro, leída el 23 de diciembre de 2026, indica $99 por usuario y año con precio de lanzamiento (lista $199) y una licencia Lifetime de pago único de $199 (lista $499), cada una para un usuario en hasta 3 dispositivos, con 7 días de prueba gratuita y 7 días de reembolso completo. Los precios
+- ¿Cuáles son los requisitos del sistema?
+- El sitio dice que unos 8 GB de RAM bastan para empezar. Las guías del creador recomiendan unos 6 GB de VRAM dedicada para el motor predeterminado, unos 10 GB de disco libre en macOS y el tamaño de cada modelo más 2 GB para las descargas; los Mac con Intel necesitan un backend remoto.
+- ¿Puedo usar la salida con fines comerciales?
+- No automáticamente. El código de la app es AGPL-3.0 y Pro añade una Commercial License para él, pero el README dice que ninguna de las dos cubre los pesos de los modelos, y los pesos OmniVoice predeterminados son CC BY-NC (no comerciales). Revisa la licencia de cada modelo que uses y consulta a un a
+- ¿Envió VoiceStudio datos de uso a Microsoft?
+- Según las notas de la 0.6.2, las compilaciones de macOS y Linux de la 0.5.1 a la 0.6.1 incluían un componente de Microsoft que enviaba datos de uso por defecto; la 0.6.2 lo desactiva y las apps móviles no se vieron afectadas. Es una afirmación del creador, no una auditoría.
+- Sí: el README menciona una API local, una CLI y compatibilidad con MCP, y la documentación tiene una sección de MCP y un endpoint de audio compatible con OpenAI. PromptQuorum no probó ninguno.
+- El motor predeterminado lista 646 idiomas, entre ellos alemán, japonés y coreano, y la interfaz de la app está en 50 idiomas, entre ellos esos tres; el README existe además en 19 idiomas. PromptQuorum no probó ninguno.
+- ¿Funciona en un ordenador sin GPU?
+- El README dice que funciona en la CPU, solo que más lento, y el sitio dice que unos 8 GB de RAM bastan para empezar. ComputingForGeeks midió unos 2,1 segundos en una RTX 3060 alquilada frente a unos cuatro minutos en un servidor solo con CPU para un clip corto; PromptQuorum no midió ninguna velocida
+- ¿La app de Android o iPhone está lista para usar?
+- En parte: hay una app para iPhone en la App Store (iOS 17+) y un APK de Android (10+) acompaña a las versiones, pero el README marca ambas compilaciones como vista previa.
+- VoiceStudio es una vía de rápida evolución, con licencia AGPL-3.0, para clonar voces, doblar vídeos, transcribir y dictar en tu propio ordenador, con API local y compatibilidad con MCP, y una versión Pro de pago aparte para condiciones comerciales. Sus afirmaciones de funcionamiento local proceden d
+- [Sitio web de VoiceStudio](https://voicestudio.sh/es) — funciones, plataformas, licencia e información de Pro.
+- [Página Pro de VoiceStudio](https://voicestudio.sh/es/pro) — precios de Pro y Lifetime, prueba, reembolso y límites de dispositivos.
+- [Página de privacidad de VoiceStudio](https://voicestudio.sh/es/privacy) — tratamiento de datos de la app gratuita, de Pro y del sitio, con fecha del 4 de noviembre de 2026.
+- [Términos de VoiceStudio](https://voicestudio.sh/es/terms) — ley aplicable y uso aceptable, con fecha del 7 de diciembre de 2026.
+- [Notas de la versión 0.6.2 de VoiceStudio](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — fecha de publicación, la divulgación sobre el componente de Microsoft y la tabla de firmas.
+- [Guía del motor OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — recomendación de VRAM, hardware modesto y duración del clip de referencia.
+- [Guía de instalación en macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — espacio en disco y límites de los Mac con Intel.
+- [Inventario de modelos](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licencias de los registros de modelos.
+- [Ficha del modelo OmniVoice en Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — licencia de los pesos predeterminados.
+- [Guía del selector de idioma](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) y [guía de idiomas](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — idiomas de la interfaz y el catálogo de 646 idiomas.
+- [VoiceStudio en la App Store](https://apps.apple.com/es/app/voicestudio-ai-voice-dub/id6825961700) — ficha de iPhone, versión y etiquetas de privacidad declaradas por el desarrollador.
+- [Comparativa de MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — fuente secundaria: prueba práctica de un tercero del 18 de octubre de 2026.
+- [Reseña de andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — fuente secundaria: reseña de un tercero fechada el 22 de diciembre de 2026.
+- [Guía de instalación de ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — fuente secundaria: tiempos de CPU y GPU de VoiceStudio 0.5.6 en Docker.
+- Avis sur VoiceStudio : studio local gratuit de clonage vocal et de doublage
+- Avis sur VoiceStudio : clonage vocal et doublage local
+- VoiceStudio ([voicestudio.sh](https://voicestudio.sh), aussi appelé « OmniVoice Studio » dans les données structurées du site) est une application de bureau open source qui clone et conçoit des voix, double des vidéos, transcrit la parole, dicte du texte et narre des livres, avec des modèles exécuté
+- VoiceStudio est-il bon ? Studio local gratuit (AGPL-3.0) de clonage vocal et de doublage vidéo sur Mac, Windows, Linux. Prix Pro, 6 Go de VRAM. Non testé.
+- voicestudio configuration requise
+- **VoiceStudio 0.6.2 (version du 22 décembre 2026) est un studio de bureau sous AGPL-3.0 qui clone des voix, double des vidéos, transcrit et dicte ; selon son auteur, l’application gratuite fonctionne sans compte sur votre machine.** Sources de l’auteur (site, notes, GitHub), lues le 23 décembre 2026
+- Fonctionne sous macOS, Windows, Linux et Docker, avec en plus une application iPhone sur l’App Store et un APK Android, tous deux signalés comme préversion.
+- Ce qui reste non confirmé
+- Maintenance : la dernière version stable est la 0.6.2 du 22 décembre 2026 et la branche principale a changé le même jour ; la dernière mise à jour en amont date donc du 22 décembre 2026 et aucun avertissement de projet abandonné ne s’applique.
+- Version : neuf builds étiquetés, bêtas comprises, sont apparus entre le 8 et le 22 décembre 2026, les versions se succèdent donc vite ; la 0.6.2 était la dernière étiquette stable quand PromptQuorum a lu les versions le 23 décembre 2026.
+- Coût : l’application est gratuite sous AGPL-3.0 ; la version Pro à code fermé est payante, par utilisateur et par an ou en licence Lifetime à paiement unique, avec des prix en dollars américains sur la page Pro de l’auteur.
+- Plateformes : stable sous macOS (Apple silicon), Windows et Linux, plus des images Docker ; une application iPhone est sur l’App Store et un APK Android est joint aux versions, tous deux signalés comme préversion.
+- Confidentialité : selon les notes de la 0.6.2, les builds macOS et Linux antérieurs embarquaient un composant Microsoft qui envoyait par défaut des données d’usage à Microsoft, et la 0.6.2 le désactive ; c’est une déclaration de l’auteur, pas un audit.
+- Auteur : les mainteneurs du dépôt, avec un développeur individuel cité comme créateur dans les données du site ; les conditions relèvent du droit indien et le site ne donne pas de mentions légales d’entreprise, tandis que la fiche de l’App Store désigne YUPCHA SOFTWARES PRIVATE LIMITED comme vendeur
+- Cet avis s’appuie sur [voicestudio.sh](https://voicestudio.sh/fr), ses pages de [confidentialité](https://voicestudio.sh/fr/privacy), de [conditions](https://voicestudio.sh/fr/terms) et [Pro](https://voicestudio.sh/fr/pro), le [dépôt GitHub](https://github.com/debpalash/VoiceStudio) avec ses version
+- .dmg pour Apple silicon, signé et notarisé selon les notes de version (un build Intel existe avec des limites), ou cask Homebrew : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .exe d’installation pour x64 (et ARM, expérimental), non signé selon les notes de version, SmartScreen peut donc avertir, ou commande PowerShell d’une ligne : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb ou AppImage pour x64, ainsi que Snap et AUR ; les paquets ne sont pas signés selon les notes de version : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK signé par l’auteur, depuis GitHub Releases, le dépôt F-Droid ou Obtainium, signalé comme préversion : [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Fiche gratuite de l’App Store « VoiceStudio: AI Voice & Dub », iOS 17+, signalée comme préversion ; les versions contiennent aussi un IPA non signé : [App Store](https://apps.apple.com/fr/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/fr)
+- [voicestudio.sh/privacy](https://voicestudio.sh/fr/privacy)
+- Version examinée : 0.6.2, la dernière version stable, publiée le 22 décembre 2026 d’après la [page des versions GitHub](https://github.com/debpalash/VoiceStudio/releases/latest), lue le 23 décembre 2026. La dernière mise à jour en amont (version et commit les plus récents) date du 22 décembre 2026. 
+- **Le site indique qu’environ 8 Go de RAM suffisent pour démarrer et qu’un GPU est facultatif mais plus rapide ; le guide OmniVoice de l’auteur recommande environ 6 Go de VRAM dédiée pour le moteur par défaut.**
+- Environ 8 Go de RAM pour démarrer selon le site ; le guide OmniVoice recommande 6 Go de VRAM dédiée pour le moteur par défaut et dit qu’avec 4 Go le rendu prend des minutes
+- Environ 10 Go libres sous macOS selon le guide d’installation ; chaque téléchargement de modèle demande sa taille plus 2 Go libres
+- Selon le guide OmniVoice, un Mac Apple silicon de 8 Go rend plusieurs fois plus lentement que le temps réel ; une variante GGUF vise peu de VRAM ou le CPU
+- 3 à 10 secondes d’audio propre sont idéales ; avec une transcription fournie, l’extrait est limité à 20 secondes
+- Android 10+ et iOS 17+ sont signalés comme préversion ; iOS est sur l’App Store et l’IPA joint aux versions n’est pas signé
+- PromptQuorum n’a pas vérifié quels modèles tournent sur quel backend. Pour la vitesse, ComputingForGeeks (page datée du 30 novembre 2026, VoiceStudio 0.5.6 sous Docker) a relevé qu’un extrait de sept secondes était rendu en environ 2,1 secondes sur une RTX 3060 louée et en environ quatre minutes sur
+- **Langues.** L’interface de l’application existe en 50 langues, dont l’allemand, le japonais et le coréen, et le moteur OmniVoice par défaut liste 646 langues vocales, dont l’allemand, le japonais et le coréen ; les autres moteurs ont leurs propres jeux de langues.
+- L’API VoiceStudio Cloud hébergée est indiquée comme « bientôt disponible » ou en accès anticipé et n’est pas encore utilisable ; cet avis ne couvre donc que l’application locale.
+- **L’application de bureau est gratuite et open source sous AGPL-3.0, et une version distincte à code fermé, VoiceStudio Pro, ajoute une licence commerciale payante ; la page Pro indique des prix en dollars américains.**
+- $99 par utilisateur et par an au prix de lancement (catalogue $199), un utilisateur sur 3 appareils au plus
+- $199 en paiement unique au prix de lancement (catalogue $499), un utilisateur sur 3 appareils au plus
+- 7 jours d’essai gratuit et 7 jours de remboursement intégral, sans renouvellement automatique
+- Commercial License, doublage par lots, dossiers surveillés et workers GPU distants selon la page Pro
+- Pro inclut une Commercial License pour le code propre de VoiceStudio ; les poids OmniVoice par défaut restent non commerciaux (CC BY-NC)
+- Les prix sont ceux que montrait la page Pro de l’auteur quand PromptQuorum l’a lue le 23 décembre 2026, facturés par VoiceStudio en dollars américains ; les prix de lancement peuvent changer. Les obligations de l’AGPL-3.0 dépendent de la façon dont vous utilisez ou distribuez le logiciel et ne sont 
+- **Selon les notes de la 0.6.2, les builds macOS et Linux de la 0.5.1 à la 0.6.1 embarquaient l’ONNX Runtime de Microsoft, qui envoyait par défaut des données d’usage à Microsoft, dont un identifiant d’appareil permanent, des détails matériels, la version du système et des noms de fichiers de modèles
+- Sur iPhone, la [fiche de l’App Store](https://apps.apple.com/fr/app/voicestudio-ai-voice-dub/id6825961700) indique que la génération et la transcription locales traitent le contenu sur l’appareil, et elle affiche des étiquettes de confidentialité déclarées par le développeur (coordonnées et données 
+- Ce sont des déclarations de l’auteur, pas des résultats d’audit ; la page de confidentialité porte la date du 4 novembre 2026. PromptQuorum n’a pas lu le code ni inspecté le trafic réseau de l’application.
+- **Consentement et droit.** La légalité du clonage d’une voix dépend de la personne, de la finalité et du pays ; cet avis n’est pas un conseil juridique, et PromptQuorum n’a évalué aucune juridiction.
+- **Les poids par défaut sont non commerciaux.** Selon le README, ni la licence AGPL-3.0 ni la Pro Commercial License ne couvrent les poids des modèles, et les poids OmniVoice par défaut sont sous CC BY-NC ; la fiche du modèle sur [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) indique la même
+- **Droit applicable et usages interdits.** Les conditions, datées du 7 décembre 2026, relèvent du droit indien avec les tribunaux d’Agartala, Tripura ; elles interdisent l’usurpation trompeuse, la fraude, le harcèlement, le contournement de l’authentification vocale et le clonage de la voix d’un enfa
+- Ce qui reste non confirmé
+- **Qualité de sortie et vitesse.** PromptQuorum n’a pas écouté de voix clonées, n’a pas vérifié la précision du doublage et n’a chronométré la génération sur aucun modèle. Les essais pratiques de tiers divergent : [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 octobre 2026
+- **Couverture des langues.** Le chiffre de 646 langues est le catalogue de l’auteur pour le moteur par défaut, et PromptQuorum n’a testé aucune langue ; la qualité par langue est donc inconnue.
+- **Gratuit contre Pro.** La page d’accueil et la page Pro classent le doublage par lots et les dossiers surveillés parmi les fonctions Pro, alors que le README place les dossiers surveillés dans l’automatisation ; la répartition exacte entre gratuit et Pro n’est donc pas claire.
+- **Stabilité des versions.** Neuf builds étiquetés, bêtas comprises, sont apparus entre le 8 et le 22 décembre 2026 ; le build stable 0.6.2 peut différer de la bêta la plus récente peu après cette lecture.
+- **Signature des installateurs.** Selon les notes de la 0.6.2, les builds macOS sont signés et notarisés et les fichiers Windows, Linux et l’IPA iPhone ne sont pas signés, et la [politique de signature](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) de l’auteur dit qu
+- **Réglages de télémétrie.** La page de confidentialité dit que la télémétrie de Pro ne peut pas être désactivée, tandis qu’andrew.ooo rapporte que l’analyse est soumise à une demande d’accord au premier lancement ; PromptQuorum n’a pas concilié les deux.
+- PromptQuorum ne l’a pas testé et ne peut donc pas noter la qualité de sortie. L’auteur documente un large éventail de fonctions, et les essais pratiques de tiers divergent : MindStudio (18 octobre 2026) a trouvé la voix par défaut déformée, tandis qu’andrew.ooo (page datée du 22 décembre 2026) y voi
+- Combien coûte VoiceStudio Pro ?
+- La page Pro, lue le 23 décembre 2026, indique $99 par utilisateur et par an au prix de lancement (catalogue $199) et une licence Lifetime à paiement unique de $199 (catalogue $499), chacune pour un utilisateur sur 3 appareils au plus, avec 7 jours d’essai gratuit et 7 jours de remboursement intégral
+- Quelle configuration est requise ?
+- Le site indique qu’environ 8 Go de RAM suffisent pour démarrer. Les guides de l’auteur recommandent environ 6 Go de VRAM dédiée pour le moteur par défaut, environ 10 Go d’espace libre sous macOS et, par téléchargement, la taille du modèle plus 2 Go ; les Mac Intel ont besoin d’un backend distant.
+- Puis-je utiliser la sortie à des fins commerciales ?
+- Pas automatiquement. Le code de l’application est sous AGPL-3.0 et Pro y ajoute une Commercial License, mais le README dit que ni l’une ni l’autre ne couvre les poids des modèles, et les poids OmniVoice par défaut sont sous CC BY-NC (non commercial). Vérifiez la licence de chaque modèle utilisé et d
+- VoiceStudio a-t-il envoyé des données d’usage à Microsoft ?
+- Selon les notes de la 0.6.2, les builds macOS et Linux de la 0.5.1 à la 0.6.1 embarquaient un composant Microsoft qui envoyait des données d’usage par défaut ; la 0.6.2 le désactive et les applications mobiles n’étaient pas touchées. C’est une déclaration de l’auteur, pas un audit.
+- Oui : le README mentionne une API locale, une CLI et la prise en charge de MCP, et la documentation contient une section MCP et un point de terminaison audio compatible OpenAI. PromptQuorum n’en a testé aucun.
+- Le moteur par défaut liste 646 langues, dont l’allemand, le japonais et le coréen, et l’interface de l’application existe en 50 langues, dont ces trois-là ; le README existe aussi en 19 langues. PromptQuorum n’en a testé aucune.
+- Le README dit qu’il fonctionne sur le CPU, mais plus lentement, et le site indique qu’environ 8 Go de RAM suffisent pour démarrer. ComputingForGeeks a mesuré environ 2,1 secondes sur une RTX 3060 louée contre environ quatre minutes sur un serveur sans GPU pour un court extrait ; PromptQuorum n’a mes
+- En partie : une application iPhone est sur l’App Store (iOS 17+) et un APK Android (10+) accompagne les versions, mais le README signale les deux builds comme préversion.
+- VoiceStudio est une voie à évolution rapide, sous AGPL-3.0, pour cloner des voix, doubler des vidéos, transcrire et dicter sur votre propre ordinateur, avec une API locale, la prise en charge de MCP et une version Pro payante distincte pour les conditions commerciales. Ses affirmations de fonctionne
+- [Site web de VoiceStudio](https://voicestudio.sh/fr) — fonctions, plateformes, licence et informations sur Pro.
+- [Page Pro de VoiceStudio](https://voicestudio.sh/fr/pro) — prix de Pro et Lifetime, essai, remboursement et limites d’appareils.
+- [Page de confidentialité de VoiceStudio](https://voicestudio.sh/fr/privacy) — traitement des données de l’application gratuite, de Pro et du site, datée du 4 novembre 2026.
+- [Conditions de VoiceStudio](https://voicestudio.sh/fr/terms) — droit applicable et usage acceptable, datées du 7 décembre 2026.
+- [Notes de version 0.6.2 de VoiceStudio](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — date de publication, la divulgation sur le composant Microsoft et le tableau des signatures.
+- [Guide du moteur OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — recommandation de VRAM, matériel modeste et durée de l’extrait de référence.
+- [Guide d’installation macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — espace disque et limites des Mac Intel.
+- [Inventaire des modèles](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licences des fiches de modèles.
+- [Fiche du modèle OmniVoice sur Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — licence des poids par défaut.
+- [Guide du sélecteur de langue](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) et [guide des langues](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — langues de l’interface et catalogue de 646 langues.
+- [VoiceStudio sur l’App Store](https://apps.apple.com/fr/app/voicestudio-ai-voice-dub/id6825961700) — fiche iPhone, version et étiquettes de confidentialité déclarées par le développeur.
+- [Comparatif MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — source secondaire : essai pratique d’un tiers du 18 octobre 2026.
+- [Avis d’andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — source secondaire : avis d’un tiers daté du 22 décembre 2026.
+- [Guide d’installation de ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — source secondaire : durées CPU et GPU de VoiceStudio 0.5.6 sous Docker.
+- [Outils de voix et d’audio comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient cet avis.
+- VoiceStudio（[voicestudio.sh](https://voicestudio.sh)。サイトの構造化データでは「OmniVoice Studio」とも表記）は、声のクローンとデザイン、動画の吹き替え、音声の文字起こし、音声入力、書籍のナレーションを、お使いのコンピューター上のモデルで行うオープンソースのデスクトップアプリです。基本アプリはAGPL-3.0ライセンスで無料で、商用ライセンスを加えた有料のPro版は別ビルドです。ローカルAPI、コマンドライン、MCPにも対応しています。このレビューは、公式サイト、そのプライバシー・利用規約・Proの各ページ、GitHubリポジト
+- VoiceStudioは使える？AGPL-3.0の無料ローカル声クローン・動画吹き替えスタジオ。Mac・Windows・Linux対応、Pro価格、推奨VRAM 6 GB。未検証。
+- **VoiceStudio（安定版0.6.2、2026年12月22日公開）は、声のクローンとデザイン、動画の吹き替え、文字起こし、音声入力ができるAGPL-3.0のデスクトップスタジオで、開発者は無料アプリがアカウント不要でお使いのマシン上で動くと述べています。** ローカルAPI、CLI、MCP対応も備えており、このレビューの記述は開発者の公式サイト、リリースノート、GitHubリポジトリに基づき、2026年12月23日に読み取ったものです。
+- macOS、Windows、Linux、Dockerで動作し、App StoreのiPhoneアプリとAndroid用APKがあり、どちらもプレビューと表示されています。
+- メンテナンス：最新の安定版は2026年12月22日の0.6.2で、メインブランチも同日に更新されたため、最終更新は2026年12月22日で、放置プロジェクトの警告は該当しません。
+- バージョン：2026年12月8日から22日の間にベータ版を含む9つのタグ付きビルドが公開され、更新は速く、PromptQuorumが2026年12月23日にリリースを読み取った時点で0.6.2が最新の安定版タグでした。
+- 費用：アプリはAGPL-3.0で無料です。クローズドソースのPro版は有料で、ユーザーごとの年額または買い切りのLifetimeライセンスがあり、価格は開発者のProページに米ドルで表示されています。
+- 対応環境：macOS（Apple シリコン）、Windows、Linuxで安定版、Dockerイメージもあります。iPhoneアプリはApp Storeに、Android用APKはリリースに添付されており、どちらもプレビューと表示されています。
+- プライバシー：0.6.2のリリースノートによれば、以前のmacOS・Linux版にはMicrosoftのランタイムが同梱され、既定で利用データをMicrosoftに送信していましたが、0.6.2でこれをオフにしています。これは開発者の説明であり、監査ではありません。
+- 開発者：リポジトリのメンテナーで、サイトのデータには作成者として個人開発者の名前が挙げられています。利用規約はインド法に基づき、公式サイトに会社情報（インプリント）はありませんが、App Storeの掲載ページは販売元をYUPCHA SOFTWARES PRIVATE LIMITEDとしています。
+- このレビューは、[voicestudio.sh](https://voicestudio.sh)、その[プライバシー](https://voicestudio.sh/privacy)・[利用規約](https://voicestudio.sh/terms)・[Pro](https://voicestudio.sh/pro)の各ページ、[GitHubリポジトリ](https://github.com/debpalash/VoiceStudio)のリリースとドキュメント、[App Storeの掲載ページ](https://apps.apple.com/jp/app/voicestudio-ai-v
+- Apple シリコン用.dmg（リリースノートによれば署名・公証済み。制限付きのIntel版もあり）またはHomebrew cask：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64用セットアップ.exe（ARMは実験的）。リリースノートによれば未署名のためSmartScreenが警告する場合があり、PowerShellのワンライナーもあります：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64用.debまたはAppImage、Snap、AUR。リリースノートによればパッケージはコード署名されていません：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- 開発者が署名したAPK。GitHub Releases、F-Droidリポジトリ、Obtainiumから入手でき、プレビュー表示：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- App Storeの無料掲載「VoiceStudio: AI Voice & Dub」、iOS 17以降、プレビュー表示。リリースには未署名のIPAも添付：[App Store](https://apps.apple.com/jp/app/voicestudio-ai-voice-dub/id6825961700)
+- レビュー対象のバージョン：0.6.2。[GitHubのリリースページ](https://github.com/debpalash/VoiceStudio/releases/latest)によれば最新の安定版で、2026年12月22日に公開されています（2026年12月23日に読み取った）。最終更新（最新のリリースとコミット）は2026年12月22日です。GitHubはこれらのインストーラーの配布経路にすぎず、モデルは別途ダウンロードします。
+- **公式サイトによれば、始めるにはRAM約8 GBで足り、GPUは任意ですが高速になります。開発者のOmniVoiceガイドは、デフォルトエンジンに専用VRAM約6 GBを推奨しています。**
+- 公式サイトによれば始めるにはRAM約8 GB。OmniVoiceガイドはデフォルトエンジンに専用VRAM 6 GBを推奨し、4 GBのカードではレンダリングに数分かかるとしている
+- インストールガイドによればmacOSで空き約10 GB。各モデルのダウンロードにはそのサイズに加えて2 GBの空きが必要
+- OmniVoiceガイドによれば、8 GBのApple シリコンのMacはリアルタイムより数倍遅く、低VRAMやCPU向けにGGUF版がある
+- クリアな音声3～10秒が目安。文字起こしを付ける場合、クリップは20秒までに制限
+- Android 10以降とiOS 17以降はプレビュー表示。iOSはApp Storeにあり、リリースに添付のIPAは未署名
+- どのモデルがどのバックエンドで動くかは、PromptQuorumでは確認していません。速度については、ComputingForGeeks（2026年11月30日付のページ、DockerでのVoiceStudio 0.5.6）が、7秒のクリップのレンダリングに、レンタルのRTX 3060で約2.1秒、CPUのみのサーバーで約4分かかったと報告しています。PromptQuorum自身は速度を計測していません。
+- **言語。** アプリのインターフェースはドイツ語、日本語、韓国語を含む50言語で提供され、デフォルトのOmniVoiceエンジンはドイツ語、日本語、韓国語を含む646の音声言語を挙げています。他のエンジンにはそれぞれ独自の言語セットがあります。
+- **デスクトップアプリはAGPL-3.0で無料のオープンソースです。別ビルドのクローズドソース版VoiceStudio Proが有料の商用ライセンスを加え、Proページには価格が米ドルで表示されています。**
+- ローンチ価格でユーザーあたり年$99（定価$199）、1ユーザー・最大3台
+- ローンチ価格で買い切り$199（定価$499）、1ユーザー・最大3台
+- 7日間の無料トライアルと7日間の全額返金、自動更新なし
+- Proページによれば、商用ライセンス、バッチ吹き替え、監視フォルダー、リモートGPUワーカー
+- ProにはVoiceStudio自体のコードの商用ライセンスが含まれる。デフォルトのOmniVoiceの重みは非商用のまま（CC BY-NC）
+- 価格は、PromptQuorumが2026年12月23日に読み取った時点で開発者のProページに表示されていたもので、VoiceStudioが米ドルで請求します。ローンチ価格は変わることがあります。AGPL-3.0の義務はソフトウェアの使い方や配布の仕方によって変わるため、ここでは要約しません。商用利用の前に弁護士へご相談ください。
+- **0.6.2のリリースノートによれば、0.5.1から0.6.1までのmacOS・Linux版にはMicrosoftのONNX Runtimeが同梱され、既定で、恒久的なデバイスID、ハードウェアの詳細、OSのバージョン、AIモデルのファイル名を含む利用データをMicrosoftに送信していました。** 開発者は、調べたイベントに音声、テキスト、声の名前は見つからなかったこと、0.6.2で送信をオフにしたこと、スマートフォン用アプリは影響を受けなかったこと、残ったMicrosoft/DeveloperTools/.onnxruntimeフォルダーは削除できることを述べています。開発者の[Ele
+- iPhoneでは、[App Storeの掲載ページ](https://apps.apple.com/jp/app/voicestudio-ai-voice-dub/id6825961700)に、ローカルでの生成と文字起こしはコンテンツをデバイス上で処理するとあり、開発者が申告したプライバシーラベル（連絡先情報と利用データはユーザーに紐づく、音声・写真・診断データは紐づかない）が表示されています。Appleはこれを検証していません。
+- これらは開発者の表明であり、監査の結果ではありません。プライバシーページの日付は2026年11月4日です。PromptQuorumはコードを読んでおらず、アプリのネットワーク通信も検査していません。
+- **デフォルトの重みは非商用です。** READMEによれば、AGPL-3.0ライセンスもPro商用ライセンスもモデルの重みを対象とせず、デフォルトのOmniVoiceの重みはCC BY-NC（非商用）です。[Hugging Face](https://huggingface.co/k2-fsa/OmniVoice)のモデルカードも同じライセンスを示し、開発者の[モデル一覧](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md)には非商用のモデル記録が4件あります。
+- **準拠法と禁止される用途。** 2026年12月7日付の利用規約は、インド法を準拠法とし、トリプラ州アガルタラの裁判所を管轄としています。欺瞞的ななりすまし、詐欺、嫌がらせ、音声認証の回避、子どもや同意できない人の声のクローンを禁止しており、会社名や住所は記載されていません。
+- **出力品質と速度。** PromptQuorumはクローンした声を聴いておらず、吹き替えの精度も確認せず、どのモデルでも生成時間を計測していません。第三者の実機レポートは分かれています。[MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs)（2026年10月18日）はデフォルトのOmniVoiceの出力が歪んでおり、ElevenLabsの代わりにはならないとし、[andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-
+- **対応言語。** 646言語という数字はデフォルトエンジンについての開発者のカタログで、PromptQuorumはどの言語も試していないため、言語ごとの品質は不明です。
+- **無料版とPro版。** ホームページとProページはバッチ吹き替えと監視フォルダーをProの機能としていますが、READMEは監視フォルダーを自動化の項目に挙げており、無料版とPro版の正確な線引きははっきりしません。
+- **リリースの安定性。** 2026年12月8日から22日の間にベータ版を含む9つのタグ付きビルドが公開されたため、安定版0.6.2はこの読み取りの直後にも最新のベータ版と異なる可能性があります。
+- **インストーラーの署名。** 0.6.2のリリースノートによれば、macOS版は署名・公証済みで、Windows、Linux、iPhone用のIPAは未署名であり、開発者の[署名ポリシー](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md)はSignPathへの申請が保留中だと述べています。PromptQuorumは署名を検証していません。
+- **テレメトリー設定。** プライバシーページはProのテレメトリーはオフにできないとしていますが、第三者のandrew.oooは初回起動時のオプトイン確認の後ろに分析があると報告しています。PromptQuorumはこの2つを突き合わせていません。
+- PromptQuorumは試していないため、出力品質は評価できません。開発者は幅広い機能を文書化しており、第三者の実機レポートは分かれています。MindStudio（2026年10月18日）はデフォルトの声が歪んでいたとし、andrew.ooo（2026年12月22日付のページ）はローカル音声スタックとして最も完成度が高いがベータ版だと評価しています。頼る前にご自身の音声クリップで試してください。
+- VoiceStudio Proの価格はいくらですか。
+- 2026年12月23日に読み取ったProページには、ローンチ価格でユーザーあたり年$99（定価$199）と、買い切りのLifetimeライセンス$199（定価$499）が表示され、どちらも1ユーザー・最大3台で、7日間の無料トライアルと7日間の全額返金が付きます。価格は米ドルで請求され、変わることがあります。
+- 公式サイトによれば、始めるにはRAM約8 GBで足ります。開発者のガイドは、デフォルトエンジンに専用VRAM約6 GB、macOSで空きディスク約10 GB、ダウンロードごとにモデルのサイズ＋2 GBを挙げており、IntelのMacにはリモートバックエンドが必要です。
+- 自動的には使えません。アプリのコードはAGPL-3.0で、Proがそのコードの商用ライセンスを加えますが、READMEによればどちらもモデルの重みは対象外で、デフォルトのOmniVoiceの重みはCC BY-NC（非商用）です。使うモデルごとにライセンスを確認し、商用利用の前に弁護士へご相談ください。
+- VoiceStudioは利用データをMicrosoftに送信していましたか。
+- 0.6.2のリリースノートによれば、0.5.1から0.6.1までのmacOS・Linux版にはMicrosoftのランタイムが同梱され、既定で利用データを送信していましたが、0.6.2でオフになり、スマートフォン用アプリは影響を受けませんでした。これは開発者の説明であり、監査ではありません。
+- はい。READMEにローカルAPI、CLI、MCP対応の記載があり、ドキュメントにはMCPのセクションとOpenAI互換の音声エンドポイントがあります。いずれもPromptQuorumは試していません。
+- デフォルトエンジンはドイツ語、日本語、韓国語を含む646言語を挙げており、アプリのインターフェースもその3言語を含む50言語で提供されます。READMEは[日本語版](https://github.com/debpalash/VoiceStudio/blob/main/docs/readme/README_JA.md)を含む19言語で用意されています。PromptQuorumはいずれも試していません。
+- READMEはCPUでも動作するが遅いと述べ、公式サイトは始めるにはRAM約8 GBで足りるとしています。ComputingForGeeksは短いクリップで、レンタルのRTX 3060で約2.1秒、CPUのみのサーバーで約4分と計測しています。PromptQuorumは速度を計測していません。
+- 一部は使えます。iPhoneアプリはApp Store（iOS 17以降）にあり、Android用APK（10以降）はリリースに添付されていますが、READMEはどちらのビルドもプレビューと表示しています。
+- VoiceStudioは、お使いのコンピューターで声のクローン、動画吹き替え、文字起こし、音声入力ができる、更新の速いAGPL-3.0のツールで、ローカルAPIとMCPに対応し、商用条件向けに有料のPro版が別ビルドで用意されています。ローカル優先という記述は独立した監査ではなく公式サイトとREADMEに基づき、0.6.2のリリースノートは、以前のmacOS・Linux版が開発者がオフにするまで利用データをMicrosoftに送信していたことを明らかにしています。デフォルトのモデルの重みは非商用で、モバイルアプリはプレビューであり、品質と速度はここでは未検証で、第三者の実機レポートは分かれてい
+- [VoiceStudio Proページ](https://voicestudio.sh/pro) — ProとLifetimeの価格、トライアル、返金、デバイス数の上限。
+- [VoiceStudioのプライバシーページ](https://voicestudio.sh/privacy) — 無料アプリ、Pro、サイトのデータの扱い。2026年11月4日付。
+- [VoiceStudioの利用規約](https://voicestudio.sh/terms) — 準拠法と許容される利用。2026年12月7日付。
+- [VoiceStudio 0.6.2のリリースノート](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — 公開日、Microsoftランタイムに関する開示、署名の表。
+- [OmniVoiceエンジンガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAMの推奨、低スペックの環境、参照クリップの長さ。
+- [macOSインストールガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — ディスク容量とIntel Macの制限。
+- [モデル一覧](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — モデル記録のライセンス。
+- [Hugging FaceのOmniVoiceモデルカード](https://huggingface.co/k2-fsa/OmniVoice) — デフォルトの重みのライセンス。
+- [言語ピッカーのガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md)と[言語ガイド](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — インターフェース言語と646言語のカタログ。
+- [App StoreのVoiceStudio](https://apps.apple.com/jp/app/voicestudio-ai-voice-dub/id6825961700) — iPhoneの掲載ページ、バージョン、開発者が申告したプライバシーラベル。
+- [MindStudioの比較記事](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — 二次情報：2026年10月18日付の第三者による実機レポート。
+- [andrew.oooのレビュー](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — 二次情報：2026年12月22日付の第三者によるレビュー。
+- [ComputingForGeeksのインストールガイド](https://computingforgeeks.com/install-voicestudio/) — 二次情報：DockerでのVoiceStudio 0.5.6のCPUとGPUの計測時間。
+- O VoiceStudio ([voicestudio.sh](https://voicestudio.sh), também chamado de «OmniVoice Studio» nos dados estruturados do site) é um app de desktop de código aberto que clona e cria vozes, dubla vídeos, transcreve fala, dita texto e narra livros, com modelos rodando no seu próprio computador. O app pr
+- O VoiceStudio é bom? Estúdio local gratuito (AGPL-3.0) para clonar voz e dublar vídeo no Mac, Windows e Linux. Preço do Pro, 6 GB de VRAM. Não testado.
+- **VoiceStudio 0.6.2 (22 de dezembro de 2026) é um estúdio desktop sob AGPL-3.0 que clona vozes, dubla vídeos, transcreve e dita; segundo o criador, o app gratuito roda na sua máquina sem conta.** Fontes do criador (site, notas, GitHub), lidas em 23 de dezembro de 2026.
+- Roda em macOS, Windows, Linux e Docker, além de um app para iPhone na App Store e um APK para Android, ambos marcados como prévia.
+- O que continua não confirmado
+- Manutenção: a última versão estável é a 0.6.2, de 22 de dezembro de 2026, e o ramo principal mudou no mesmo dia; a última atualização original é de 22 de dezembro de 2026 e nenhum aviso de projeto abandonado se aplica.
+- Versão: nove builds com tag, betas incluídas, surgiram entre 8 e 22 de dezembro de 2026, então as versões se sucedem rápido; a 0.6.2 era a tag estável mais recente quando a PromptQuorum leu as versões em 23 de dezembro de 2026.
+- Custo: o app é gratuito sob AGPL-3.0; a versão Pro de código fechado é paga, por usuário ao ano ou como licença Lifetime de pagamento único, com preços em dólares americanos na página Pro do criador.
+- Plataformas: estável em macOS (Apple silicon), Windows e Linux, além de imagens Docker; há um app para iPhone na App Store e um APK para Android anexado às versões, ambos marcados como prévia.
+- Privacidade: segundo as notas da 0.6.2, builds anteriores de macOS e Linux incluíam um componente da Microsoft que enviava dados de uso à Microsoft por padrão, e a 0.6.2 o desativa; é uma declaração do criador, não uma auditoria.
+- Criador: os mantenedores do repositório, com um desenvolvedor individual citado como autor nos dados do site; os termos seguem a lei da Índia e o site não traz aviso legal de empresa, enquanto a página da App Store indica a YUPCHA SOFTWARES PRIVATE LIMITED como vendedora.
+- Esta análise se baseia em [voicestudio.sh](https://voicestudio.sh/pt-BR), nas páginas de [privacidade](https://voicestudio.sh/pt-BR/privacy), de [termos](https://voicestudio.sh/pt-BR/terms) e do [Pro](https://voicestudio.sh/pt-BR/pro), no [repositório do GitHub](https://github.com/debpalash/VoiceStu
+- .dmg para Apple silicon, assinado e notarizado segundo as notas de versão (existe uma build para Intel com limites), ou cask do Homebrew: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .exe de instalação para x64 (e ARM, experimental), sem assinatura segundo as notas de versão, então o SmartScreen pode avisar, ou comando de uma linha no PowerShell: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- .deb ou AppImage para x64, além de Snap e AUR; os pacotes não são assinados segundo as notas de versão: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- APK assinado pelo criador, pelo GitHub Releases, pelo repositório F-Droid ou pelo Obtainium, marcado como prévia: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- Página gratuita na App Store «VoiceStudio: AI Voice & Dub», iOS 17+, marcada como prévia; as versões também trazem um IPA sem assinatura: [App Store](https://apps.apple.com/br/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/pt-BR)
+- [voicestudio.sh/privacy](https://voicestudio.sh/pt-BR/privacy)
+- Versão analisada: 0.6.2, a última versão estável, publicada em 22 de dezembro de 2026 segundo a [página de versões do GitHub](https://github.com/debpalash/VoiceStudio/releases/latest), lida em 23 de dezembro de 2026. A última atualização original (versão e commit mais recentes) é de 22 de dezembro d
+- **O site diz que cerca de 8 GB de RAM bastam para começar e que uma GPU é opcional, mas mais rápida; o guia do OmniVoice do criador recomenda cerca de 6 GB de VRAM dedicada para o mecanismo padrão.**
+- Cerca de 8 GB de RAM para começar segundo o site; o guia do OmniVoice recomenda 6 GB de VRAM dedicada para o mecanismo padrão e diz que, com 4 GB, a renderização leva minutos
+- Cerca de 10 GB livres no macOS segundo o guia de instalação; cada download de modelo exige o seu tamanho mais 2 GB livres
+- Segundo o guia do OmniVoice, um Mac Apple silicon de 8 GB renderiza várias vezes mais devagar que o tempo real; uma variante GGUF visa pouca VRAM ou CPU
+- O ideal são 3 a 10 segundos de áudio limpo; com uma transcrição fornecida, o trecho fica limitado a 20 segundos
+- Android 10+ e iOS 17+ são marcados como prévia; o iOS está na App Store e o IPA anexado às versões não é assinado
+- A PromptQuorum não verificou quais modelos rodam em qual backend. Sobre a velocidade, o ComputingForGeeks (página datada de 30 de novembro de 2026, VoiceStudio 0.5.6 no Docker) relatou que um trecho de sete segundos foi renderizado em cerca de 2,1 segundos em uma RTX 3060 alugada e em cerca de quatr
+- **Idiomas.** A interface do app vem em 50 idiomas, entre eles alemão, japonês e coreano, e o mecanismo OmniVoice padrão lista 646 idiomas de fala, entre eles alemão, japonês e coreano; outros mecanismos têm seus próprios conjuntos.
+- **O app de desktop é gratuito e de código aberto sob AGPL-3.0, e uma versão à parte de código fechado, o VoiceStudio Pro, acrescenta uma licença comercial paga; a página Pro lista os preços em dólares americanos.**
+- $99 por usuário ao ano no preço de lançamento (tabela $199), um usuário em até 3 dispositivos
+- $199 em pagamento único no preço de lançamento (tabela $499), um usuário em até 3 dispositivos
+- 7 dias de teste grátis e 7 dias de reembolso integral, sem renovação automática
+- Commercial License, dublagem em lote, pastas monitoradas e workers de GPU remotos segundo a página Pro
+- O Pro inclui uma Commercial License para o código próprio do VoiceStudio; os pesos OmniVoice padrão continuam não comerciais (CC BY-NC)
+- Os preços são os que a página Pro do criador mostrava quando a PromptQuorum a leu em 23 de dezembro de 2026, cobrados pelo VoiceStudio em dólares americanos; preços de lançamento podem mudar. As obrigações da AGPL-3.0 dependem de como você usa ou distribui o software e não são resumidas aqui; consul
+- **Segundo as notas da 0.6.2, as builds de macOS e Linux da 0.5.1 à 0.6.1 incluíam o ONNX Runtime da Microsoft, que por padrão enviava dados de uso à Microsoft, entre eles um ID de dispositivo permanente, detalhes do hardware, a versão do sistema operacional e nomes de arquivos de modelos de IA.** O 
+- No iPhone, a [página do app na App Store](https://apps.apple.com/br/app/voicestudio-ai-voice-dub/id6825961700) diz que a geração e a transcrição locais processam o conteúdo no dispositivo e mostra rótulos de privacidade declarados pelo desenvolvedor (dados de contato e de uso vinculados ao usuário; 
+- Estas são declarações do criador, não resultados de auditoria; a página de privacidade traz a data de 4 de novembro de 2026. A PromptQuorum não leu o código nem inspecionou o tráfego de rede do app.
+- **Os pesos padrão são não comerciais.** Segundo o README, nem a licença AGPL-3.0 nem a Pro Commercial License cobrem os pesos dos modelos, e os pesos OmniVoice padrão são CC BY-NC; o cartão do modelo no [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) traz a mesma licença, e o [inventário de 
+- **Lei aplicável e usos proibidos.** Os termos, datados de 7 de dezembro de 2026, seguem a lei da Índia, com os tribunais de Agartala, Tripura; proíbem a falsa identidade enganosa, a fraude, o assédio, burlar a autenticação por voz e clonar a voz de uma criança ou de quem não possa consentir, e não c
+- O que continua não confirmado
+- **Qualidade de saída e velocidade.** A PromptQuorum não ouviu vozes clonadas, não verificou a precisão da dublagem nem cronometrou a geração em nenhum modelo. Relatos práticos de terceiros divergem: o [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 de outubro de 2026) acho
+- **Cobertura de idiomas.** O número de 646 idiomas é o catálogo do criador para o mecanismo padrão, e a PromptQuorum não testou nenhum idioma; a qualidade por idioma é, portanto, desconhecida.
+- **Gratuito versus Pro.** A página inicial e a página Pro listam a dublagem em lote e as pastas monitoradas como recursos do Pro, enquanto o README coloca as pastas monitoradas na automação; a divisão exata entre gratuito e Pro não é clara.
+- **Estabilidade das versões.** Nove builds com tag, betas incluídas, surgiram entre 8 e 22 de dezembro de 2026; a build estável 0.6.2 pode diferir da beta mais recente pouco depois desta leitura.
+- **Assinatura dos instaladores.** Segundo as notas da 0.6.2, as builds de macOS são assinadas e notarizadas e os arquivos de Windows, Linux e o IPA do iPhone não são assinados, e a [política de assinatura](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) do criador diz 
+- **Configurações de telemetria.** A página de privacidade diz que a telemetria do Pro não pode ser desativada, enquanto o andrew.ooo relata que a análise fica atrás de uma consulta de adesão na primeira execução; a PromptQuorum não conciliou as duas versões.
+- A PromptQuorum não o testou e, por isso, não avalia a qualidade de saída. O criador documenta um amplo conjunto de recursos e os relatos práticos de terceiros divergem: o MindStudio (18 de outubro de 2026) achou a voz padrão distorcida, enquanto o andrew.ooo (página datada de 22 de dezembro de 2026)
+- Quanto custa o VoiceStudio Pro?
+- A página Pro, lida em 23 de dezembro de 2026, lista $99 por usuário ao ano no preço de lançamento (tabela $199) e uma licença Lifetime de pagamento único de $199 (tabela $499), cada uma para um usuário em até 3 dispositivos, com 7 dias de teste grátis e 7 dias de reembolso integral. Os preços são co
+- Quais são os requisitos do sistema?
+- O site diz que cerca de 8 GB de RAM bastam para começar. Os guias do criador recomendam cerca de 6 GB de VRAM dedicada para o mecanismo padrão, cerca de 10 GB de disco livre no macOS e, em cada download, o tamanho do modelo mais 2 GB; Macs Intel precisam de um backend remoto.
+- Posso usar a saída comercialmente?
+- Não automaticamente. O código do app é AGPL-3.0 e o Pro acrescenta uma Commercial License para ele, mas o README diz que nenhuma das duas cobre os pesos dos modelos, e os pesos OmniVoice padrão são CC BY-NC (não comerciais). Confira a licença de cada modelo que usar e consulte um advogado antes de q
+- O VoiceStudio enviou dados de uso à Microsoft?
+- Segundo as notas da 0.6.2, as builds de macOS e Linux da 0.5.1 à 0.6.1 incluíam um componente da Microsoft que enviava dados de uso por padrão; a 0.6.2 o desativa e os apps de celular não foram afetados. É uma declaração do criador, não uma auditoria.
+- Sim: o README cita uma API local, uma CLI e suporte a MCP, e a documentação tem uma seção de MCP e um endpoint de áudio compatível com a OpenAI. A PromptQuorum não testou nenhum deles.
+- O mecanismo padrão lista 646 idiomas, entre eles alemão, japonês e coreano, e a interface do app vem em 50 idiomas, entre eles esses três; o README também existe em 19 idiomas. A PromptQuorum não testou nenhum.
+- O README diz que roda na CPU, só que mais devagar, e o site diz que cerca de 8 GB de RAM bastam para começar. O ComputingForGeeks mediu cerca de 2,1 segundos em uma RTX 3060 alugada contra cerca de quatro minutos em um servidor apenas com CPU para um trecho curto; a PromptQuorum não mediu nenhuma ve
+- Em parte: há um app para iPhone na App Store (iOS 17+) e um APK para Android (10+) acompanha as versões, mas o README marca as duas builds como prévia.
+- O VoiceStudio é um caminho de evolução rápida, sob AGPL-3.0, para clonar vozes, dublar vídeos, transcrever e ditar no seu próprio computador, com API local e suporte a MCP, e uma versão Pro paga à parte para termos comerciais. Suas afirmações de funcionamento local vêm do site e do README, não de um
+- [Site do VoiceStudio](https://voicestudio.sh/pt-BR) — recursos, plataformas, licença e informações sobre o Pro.
+- [Página Pro do VoiceStudio](https://voicestudio.sh/pt-BR/pro) — preços do Pro e do Lifetime, teste, reembolso e limites de dispositivos.
+- [Página de privacidade do VoiceStudio](https://voicestudio.sh/pt-BR/privacy) — tratamento de dados do app gratuito, do Pro e do site, datada de 4 de novembro de 2026.
+- [Termos do VoiceStudio](https://voicestudio.sh/pt-BR/terms) — lei aplicável e uso aceitável, datados de 7 de dezembro de 2026.
+- [Notas da versão 0.6.2 do VoiceStudio](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — data de publicação, a divulgação sobre o componente da Microsoft e a tabela de assinaturas.
+- [Guia do mecanismo OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — recomendação de VRAM, hardware modesto e duração do trecho de referência.
+- [Guia de instalação no macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — espaço em disco e limites dos Macs Intel.
+- [Inventário de modelos](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — licenças dos registros de modelos.
+- [Cartão do modelo OmniVoice no Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — licença dos pesos padrão.
+- [Guia do seletor de idioma](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) e [guia de idiomas](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — idiomas da interface e o catálogo de 646 idiomas.
+- [VoiceStudio na App Store](https://apps.apple.com/br/app/voicestudio-ai-voice-dub/id6825961700) — página do iPhone, versão e rótulos de privacidade declarados pelo desenvolvedor.
+- [Comparativo do MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — fonte secundária: relato prático de terceiros de 18 de outubro de 2026.
+- [Análise do andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — fonte secundária: análise de terceiros datada de 22 de dezembro de 2026.
+- [Guia de instalação do ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — fonte secundária: tempos de CPU e GPU do VoiceStudio 0.5.6 no Docker.
+- VoiceStudio ‏([voicestudio.sh](https://voicestudio.sh)، ويُكتب أيضًا «OmniVoice Studio» في البيانات المنظّمة للموقع) تطبيق مفتوح المصدر لسطح المكتب يستنسخ الأصوات ويصمّمها ويدبلج الفيديو وينسخ الكلام ويملي النصوص ويروي الكتب، بنماذج تعمل على جهازك. التطبيق الأساسي مجاني بترخيص AGPL-3.0، وتضيف نسخة P
+- هل VoiceStudio جيد؟ استوديو محلي مجاني (AGPL-3.0) لاستنساخ الصوت ودبلجة الفيديو على Mac وWindows وLinux، مع سعر Pro ونصيحة VRAM بحجم 6 GB. لم يُختبر.
+- **VoiceStudio (الإصدار 0.6.2 الصادر في 22 ديسمبر 2026) استوديو مكتبي بترخيص AGPL-3.0 يستنسخ الأصوات ويدبلج الفيديو وينسخ الكلام ويملي النصوص، ويقول مطوّره إن التطبيق المجاني يعمل على جهازك دون حساب.** المصادر: موقع المطوّر وملاحظات الإصدار وGitHub، قُرئت في 23 ديسمبر 2026.
+- يعمل على macOS وWindows وLinux وDocker، ويتوفر تطبيق iPhone في App Store وملف APK لـ Android، وكلاهما موصوف بأنه معاينة.
+- الصيانة: أحدث إصدار مستقر هو 0.6.2 بتاريخ 22 ديسمبر 2026 وتغيّر الفرع الرئيسي في اليوم نفسه، لذا فآخر تحديث للمشروع الأصلي في 22 ديسمبر 2026 ولا ينطبق تحذير المشروع المتوقف.
+- الإصدار: ظهرت تسعة إصدارات موسومة، بينها تجريبية، بين 8 و22 ديسمبر 2026، فالإصدارات تتوالى بسرعة؛ وكان 0.6.2 أحدث وسم مستقر عندما قرأت PromptQuorum الإصدارات في 23 ديسمبر 2026.
+- التكلفة: التطبيق مجاني بترخيص AGPL-3.0؛ أما نسخة Pro مغلقة المصدر فمدفوعة، لكل مستخدم سنويًا أو كترخيص Lifetime بدفعة واحدة، والأسعار بالدولار الأمريكي في صفحة Pro لدى المطوّر.
+- المنصات: مستقر على macOS (معالجات Apple) وWindows وLinux مع صور Docker؛ ويتوفر تطبيق iPhone في App Store وملف APK لـ Android مرفق بالإصدارات، وكلاهما موصوف بأنه معاينة.
+- الخصوصية: تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS وLinux السابقة ضمّت مكوّنًا من Microsoft كان يرسل بيانات الاستخدام إلى Microsoft افتراضيًا، وإن الإصدار 0.6.2 يوقف ذلك؛ وهذا تصريح من المطوّر وليس تدقيقًا.
+- المطوّر: مشرفو المستودع، مع مطوّر فرد مذكور كمنشئ في بيانات الموقع؛ وتخضع الشروط للقانون الهندي ولا يذكر الموقع بيانات قانونية لشركة، بينما تذكر صفحة App Store شركة YUPCHA SOFTWARES PRIVATE LIMITED بائعًا.
+- تستند هذه المراجعة إلى [voicestudio.sh](https://voicestudio.sh/ar) وصفحات [الخصوصية](https://voicestudio.sh/ar/privacy) و[الشروط](https://voicestudio.sh/ar/terms) و[Pro](https://voicestudio.sh/ar/pro) و[مستودع GitHub](https://github.com/debpalash/VoiceStudio) مع إصداراته ووثائقه و[صفحة التطبيق في Ap
+- ملف .dmg لمعالجات Apple، موقّع وموثّق بحسب ملاحظات الإصدار (توجد نسخة Intel بقيود)، أو Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- ملف إعداد .exe لمعمارية x64 (وARM تجريبي)، غير موقّع بحسب ملاحظات الإصدار فقد يحذّر SmartScreen، أو أمر PowerShell من سطر واحد: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- ملف .deb أو AppImage لمعمارية x64، وكذلك Snap وAUR؛ والحزم غير موقّعة بحسب ملاحظات الإصدار: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- ملف APK موقّع من المطوّر، عبر GitHub Releases أو مستودع F-Droid أو Obtainium، موصوف بأنه معاينة: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- صفحة مجانية في App Store باسم "VoiceStudio: AI Voice & Dub"، iOS 17+، موصوفة بأنها معاينة؛ وتتضمن الإصدارات أيضًا ملف IPA غير موقّع: [App Store](https://apps.apple.com/sa/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/ar)
+- [voicestudio.sh/privacy](https://voicestudio.sh/ar/privacy)
+- الإصدار الذي رُوجع: 0.6.2، وهو أحدث إصدار مستقر نُشر في 22 ديسمبر 2026 بحسب [صفحة إصدارات GitHub](https://github.com/debpalash/VoiceStudio/releases/latest)، وقد قُرئت في 23 ديسمبر 2026. وآخر تحديث للمشروع الأصلي (أحدث إصدار وأحدث إيداع) بتاريخ 22 ديسمبر 2026. GitHub مجرد قناة توزيع لهذه المثبّتات، و
+- **يقول الموقع إن نحو 8 GB من الذاكرة تكفي للبدء وإن بطاقة GPU اختيارية لكنها أسرع؛ ويوصي دليل OmniVoice لدى المطوّر بنحو 6 GB من VRAM المخصصة للمحرك الافتراضي.**
+- نحو 8 GB من الذاكرة للبدء بحسب الموقع؛ ويوصي دليل OmniVoice بـ 6 GB من VRAM المخصصة للمحرك الافتراضي ويقول إن بطاقات 4 GB تحتاج إلى دقائق للتصيير
+- نحو 10 GB فارغة على macOS بحسب دليل التثبيت؛ ويحتاج كل تنزيل نموذج إلى حجمه مضافًا إليه 2 GB فارغة
+- بحسب دليل OmniVoice، يصيّر جهاز Mac بمعالج Apple وذاكرة 8 GB أبطأ من الزمن الحقيقي عدة مرات؛ وتستهدف نسخة GGUF الذاكرة المنخفضة أو CPU
+- الأنسب من 3 إلى 10 ثوانٍ من الصوت النقي؛ ومع نص مرافق يُحدَّد المقطع بـ 20 ثانية
+- Android 10+ وiOS 17+ موصوفان بأنهما معاينة؛ وiOS متوفر في App Store، وملف IPA المرفق بالإصدارات غير موقّع
+- لم تتحقق PromptQuorum من النماذج التي تعمل على كل خلفية. وبخصوص السرعة، أفاد ComputingForGeeks (صفحة بتاريخ 30 نوفمبر 2026، VoiceStudio 0.5.6 في Docker) بأن مقطعًا مدته سبع ثوانٍ صُيّر في نحو 2.1 ثانية على RTX 3060 مستأجرة وفي نحو أربع دقائق على خادم بمعالج CPU فقط؛ ولم تقِس PromptQuorum أي سرعة.
+- **اللغات.** تتوفر واجهة التطبيق بـ 50 لغة منها الألمانية واليابانية والكورية، ويسرد محرك OmniVoice الافتراضي 646 لغة كلام منها الألمانية واليابانية والكورية؛ وللمحركات الأخرى مجموعاتها الخاصة.
+- **تطبيق سطح المكتب مجاني ومفتوح المصدر بترخيص AGPL-3.0، وتضيف نسخة منفصلة مغلقة المصدر هي VoiceStudio Pro ترخيصًا تجاريًا مدفوعًا؛ وتعرض صفحة Pro الأسعار بالدولار الأمريكي.**
+- $99 لكل مستخدم سنويًا بسعر الإطلاق (السعر المعلن $199)، لمستخدم واحد على حتى 3 أجهزة
+- $199 دفعة واحدة بسعر الإطلاق (السعر المعلن $499)، لمستخدم واحد على حتى 3 أجهزة
+- تجربة مجانية 7 أيام واسترداد كامل خلال 7 أيام، دون تجديد تلقائي
+- بحسب صفحة Pro: ترخيص تجاري ودبلجة دفعية ومجلدات مراقَبة وعمال GPU بعيدون
+- يتضمن Pro ترخيصًا تجاريًا لشيفرة VoiceStudio نفسها؛ وتبقى أوزان OmniVoice الافتراضية غير تجارية (CC BY-NC)
+- الأسعار هي ما عرضته صفحة Pro لدى المطوّر عندما قرأتها PromptQuorum في 23 ديسمبر 2026، وتفوترها VoiceStudio بالدولار الأمريكي؛ وقد تتغير أسعار الإطلاق. تعتمد التزامات AGPL-3.0 على كيفية استخدامك للبرنامج أو توزيعه ولا تُلخَّص هنا؛ استشر محاميًا قبل أي استخدام تجاري.
+- **تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS وLinux من 0.5.1 إلى 0.6.1 ضمّت ONNX Runtime من Microsoft، وكان يرسل افتراضيًا بيانات استخدام إلى Microsoft تشمل معرّف جهاز دائمًا وتفاصيل العتاد وإصدار نظام التشغيل وأسماء ملفات نماذج الذكاء الاصطناعي.** ويقول المطوّر إنه لم يجد صوتًا ولا نصوصًا ولا أسما
+- وعلى iPhone، تقول [صفحة التطبيق في App Store](https://apps.apple.com/sa/app/voicestudio-ai-voice-dub/id6825961700) إن التوليد والنسخ المحليين يعالجان المحتوى على الجهاز، وتعرض بطاقات خصوصية أعلنها المطوّر (معلومات الاتصال وبيانات الاستخدام مرتبطة بالمستخدم؛ والصوت والصور والتشخيص غير مرتبطة) لم تتحق
+- هذه تصريحات من المطوّر وليست نتائج تدقيق؛ وتحمل صفحة الخصوصية تاريخ 4 نوفمبر 2026. لم تقرأ PromptQuorum الشيفرة ولم تفحص حركة الشبكة للتطبيق.
+- **الأوزان الافتراضية غير تجارية.** يقول README إن لا ترخيص AGPL-3.0 ولا الترخيص التجاري لـ Pro يغطي أوزان النماذج، وإن أوزان OmniVoice الافتراضية بترخيص CC BY-NC؛ وتذكر بطاقة النموذج على [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) الترخيص نفسه، ويسرد [جرد النماذج](https://github.com/debp
+- **القانون الواجب التطبيق والاستخدامات المحظورة.** تخضع الشروط المؤرخة 7 ديسمبر 2026 للقانون الهندي مع محاكم أغارتالا في تريبورا؛ وتحظر الانتحال المضلّل والاحتيال والمضايقة وتجاوز التوثيق الصوتي واستنساخ صوت طفل أو صوت من لا يستطيع الموافقة، ولا تذكر اسم شركة أو عنوانًا.
+- **جودة المخرجات والسرعة.** لم تستمع PromptQuorum إلى أصوات مستنسخة ولم تتحقق من دقة الدبلجة ولم تقِس زمن التوليد في أي نموذج. وتتباين تقارير التجربة العملية من جهات خارجية: فقد وجد [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) (18 أكتوبر 2026) أن مخرجات OmniVoice الافتراضية 
+- **تغطية اللغات.** رقم 646 لغة هو فهرس المطوّر للمحرك الافتراضي، ولم تختبر PromptQuorum أي لغة، لذا فجودة كل لغة غير معروفة.
+- **المجاني مقابل Pro.** تدرج الصفحة الرئيسية وصفحة Pro الدبلجة الدفعية والمجلدات المراقَبة ضمن ميزات Pro، بينما يضع README المجلدات المراقَبة تحت الأتمتة، لذا فالحد الدقيق بين المجاني وPro غير واضح.
+- **استقرار الإصدارات.** ظهرت تسعة إصدارات موسومة، بينها تجريبية، بين 8 و22 ديسمبر 2026، لذا قد يختلف الإصدار المستقر 0.6.2 عن أحدث نسخة تجريبية بعد هذه القراءة بوقت قصير.
+- **توقيع المثبّتات.** تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS موقّعة وموثّقة وإن ملفات Windows وLinux وملف IPA لـ iPhone غير موقّعة، وتقول [سياسة التوقيع](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md) لدى المطوّر إن طلبًا إلى SignPath قيد الانتظار؛ ولم تتحقق Prom
+- **إعدادات القياس عن بُعد.** تقول صفحة الخصوصية إن القياس عن بُعد في Pro لا يمكن إيقافه، بينما يفيد andrew.ooo بأن التحليلات تأتي بعد سؤال موافقة عند أول تشغيل؛ ولم توفّق PromptQuorum بين الروايتين.
+- الكلام واستنساخ الصوت والموسيقى بالذكاء الاصطناعي مع CLI وخادم MCP؛ ولم يُعثر على نسخة Pro مدفوعة
+- لم تختبره PromptQuorum، لذلك لا تستطيع تقييم جودة المخرجات. يوثّق المطوّر مجموعة واسعة من الميزات، وتتباين تقارير التجربة العملية من جهات خارجية: فقد وجد MindStudio (18 أكتوبر 2026) الصوت الافتراضي مشوّهًا، بينما يعدّه andrew.ooo (صفحة بتاريخ 22 ديسمبر 2026) أكمل حزمة صوتية محلية لكنه نسخة تجريبية. 
+- كم يكلّف VoiceStudio Pro؟
+- تعرض صفحة Pro، التي قُرئت في 23 ديسمبر 2026، $99 لكل مستخدم سنويًا بسعر الإطلاق (السعر المعلن $199) وترخيص Lifetime بدفعة واحدة بسعر $199 (السعر المعلن $499)، لكل منهما مستخدم واحد على حتى 3 أجهزة، مع تجربة مجانية 7 أيام واسترداد كامل خلال 7 أيام. تُفوتَر الأسعار بالدولار الأمريكي وقد تتغير.
+- يقول الموقع إن نحو 8 GB من الذاكرة تكفي للبدء. وتوصي أدلة المطوّر بنحو 6 GB من VRAM المخصصة للمحرك الافتراضي ونحو 10 GB من القرص الفارغ على macOS وحجم النموذج مضافًا إليه 2 GB لكل تنزيل؛ وتحتاج أجهزة Mac بمعالج Intel إلى خلفية بعيدة.
+- هل يمكنني استخدام المخرجات تجاريًا؟
+- ليس تلقائيًا. شيفرة التطبيق بترخيص AGPL-3.0 ويضيف Pro ترخيصًا تجاريًا لها، لكن README يقول إن أيًّا منهما لا يغطي أوزان النماذج، وأوزان OmniVoice الافتراضية بترخيص CC BY-NC (غير تجاري). تحقّق من ترخيص كل نموذج تستخدمه واستشر محاميًا قبل أي استخدام تجاري.
+- هل أرسل VoiceStudio بيانات استخدام إلى Microsoft؟
+- تقول ملاحظات الإصدار 0.6.2 إن إصدارات macOS وLinux من 0.5.1 إلى 0.6.1 ضمّت مكوّنًا من Microsoft كان يرسل بيانات الاستخدام افتراضيًا، وإن الإصدار 0.6.2 يوقف ذلك وإن تطبيقات الجوال لم تتأثر. وهذا تصريح من المطوّر وليس تدقيقًا.
+- نعم: يذكر README واجهة API محلية وأداة CLI ودعمًا لـ MCP، وتحتوي الوثائق على قسم MCP ونقطة نهاية صوتية متوافقة مع OpenAI. ولم تختبر PromptQuorum أيًا منها.
+- يسرد المحرك الافتراضي 646 لغة منها الألمانية واليابانية والكورية، وتتوفر واجهة التطبيق بـ 50 لغة منها هذه الثلاث؛ ويتوفر README أيضًا بـ 19 لغة. ولم تختبر PromptQuorum أيًا منها.
+- يقول README إنه يعمل على CPU لكن أبطأ، ويقول الموقع إن نحو 8 GB من الذاكرة تكفي للبدء. وقاس ComputingForGeeks لمقطع قصير نحو 2.1 ثانية على RTX 3060 مستأجرة مقابل نحو أربع دقائق على خادم بمعالج CPU فقط؛ ولم تقِس PromptQuorum أي سرعة.
+- جزئيًا: يتوفر تطبيق iPhone في App Store (iOS 17+) ويرافق ملف APK لـ Android (10+) الإصدارات، لكن README يصف الإصدارين بأنهما معاينة.
+- VoiceStudio خيار سريع التطور بترخيص AGPL-3.0 لاستنساخ الأصوات ودبلجة الفيديو والنسخ والإملاء على جهازك، مع واجهة API محلية ودعم MCP ونسخة Pro مدفوعة منفصلة للشروط التجارية. وتأتي عباراته عن العمل المحلي من الموقع وREADME لا من تدقيق مستقل، وتكشف ملاحظات الإصدار 0.6.2 أن إصدارات macOS وLinux السابقة 
+- [موقع VoiceStudio](https://voicestudio.sh/ar) — الميزات والمنصات والترخيص ومعلومات Pro.
+- [صفحة Pro في VoiceStudio](https://voicestudio.sh/ar/pro) — أسعار Pro وLifetime والتجربة والاسترداد وحدود الأجهزة.
+- [صفحة خصوصية VoiceStudio](https://voicestudio.sh/ar/privacy) — معالجة البيانات في التطبيق المجاني وPro والموقع، بتاريخ 4 نوفمبر 2026.
+- [شروط VoiceStudio](https://voicestudio.sh/ar/terms) — القانون الواجب التطبيق والاستخدام المقبول، بتاريخ 7 ديسمبر 2026.
+- [ملاحظات إصدار VoiceStudio 0.6.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — تاريخ الصدور والإفصاح عن مكوّن Microsoft وجدول التوقيع.
+- [دليل محرك OmniVoice](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — توصية VRAM والعتاد المتواضع وطول المقطع المرجعي.
+- [دليل التثبيت على macOS](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — مساحة القرص وقيود أجهزة Mac بمعالج Intel.
+- [جرد النماذج](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — تراخيص سجلات النماذج.
+- [بطاقة نموذج OmniVoice على Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) — ترخيص الأوزان الافتراضية.
+- [دليل منتقي اللغة](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md) و[دليل اللغات](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — لغات الواجهة وفهرس 646 لغة.
+- [VoiceStudio في App Store](https://apps.apple.com/sa/app/voicestudio-ai-voice-dub/id6825961700) — صفحة iPhone والإصدار وبطاقات الخصوصية التي أعلنها المطوّر.
+- [مقارنة MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — مصدر ثانوي: تقرير تجربة عملية من جهة خارجية بتاريخ 18 أكتوبر 2026.
+- [مراجعة andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — مصدر ثانوي: مراجعة من جهة خارجية بتاريخ 22 ديسمبر 2026.
+- [دليل التثبيت من ComputingForGeeks](https://computingforgeeks.com/install-voicestudio/) — مصدر ثانوي: أزمنة CPU وGPU لـ VoiceStudio 0.5.6 في Docker.
+- VoiceStudio（[voicestudio.sh](https://voicestudio.sh)，网站结构化数据中也写作“OmniVoice Studio”）是一款开源桌面应用，可克隆和设计声音、为视频配音、转写语音、听写文本并朗读书籍，模型在您自己的电脑上运行。核心应用在 AGPL-3.0 许可证下免费，另有单独的付费 Pro 版本提供商业许可证，同时提供本地 API、命令行和 MCP 支持。本评测基于官网、其隐私、条款和 Pro 页面、GitHub 仓库及其发布版本与文档，以及 App Store 页面，均于 2026年12月23日读取；PromptQuorum 没有实际测试该应用
+- VoiceStudio 好用吗？AGPL-3.0 免费本地声音克隆与视频配音工具，支持 Mac、Windows、Linux。含 Pro 价格与 6 GB 显存建议，未经测试。
+- **VoiceStudio（稳定版 0.6.2，2026年12月22日发布）是采用 AGPL-3.0 许可证的桌面工作室，可克隆和设计声音、为视频配音、转写和听写，开发者称免费应用无需账号即可在您自己的机器上运行。** 它还提供本地 API、CLI 和 MCP 支持，本文的陈述来自开发者的官网、发布说明和 GitHub 仓库，读取日期为 2026年12月23日。
+- 可在 macOS、Windows、Linux 和 Docker 上运行，另有 App Store 上的 iPhone 应用和 Android APK，均标注为预览。
+- 维护情况：最新稳定版是 2026年12月22日发布的 0.6.2，主分支也在同一天有变更，因此最近一次上游更新是 2026年12月22日，不适用项目停更警告。
+- 版本：2026年12月8日至22日之间出现了九个带标签的构建（含测试版），发布节奏很快；PromptQuorum 于 2026年12月23日读取发布页时，0.6.2 是最新的稳定版标签。
+- 费用：应用在 AGPL-3.0 下免费；闭源的 Pro 版本需付费，按用户每年计费或一次性买断 Lifetime 许可证，价格以美元显示在开发者的 Pro 页面。
+- 平台：macOS（Apple 芯片）、Windows 和 Linux 上为稳定版，另有 Docker 镜像；App Store 上有 iPhone 应用，发布页附有 Android APK，均标注为预览。
+- 隐私：0.6.2 的发布说明称，此前的 macOS 和 Linux 版本捆绑了 Microsoft 的运行时，默认会向 Microsoft 上报使用数据，0.6.2 已将其关闭；这是开发者的说法，不是审计结果。
+- 开发者：仓库维护者，网站数据中将一位个人开发者列为创建者；条款适用印度法律，官网没有公司法律声明，而 App Store 页面将 YUPCHA SOFTWARES PRIVATE LIMITED 列为卖家。
+- 本评测基于 [voicestudio.sh](https://voicestudio.sh/zh)、其[隐私](https://voicestudio.sh/zh/privacy)、[条款](https://voicestudio.sh/zh/terms)和 [Pro](https://voicestudio.sh/zh/pro) 页面、[GitHub 仓库](https://github.com/debpalash/VoiceStudio)的发布版本与文档，以及 [App Store 页面](https://apps.apple.com/app/voicestudio-ai-voice-du
+- Apple 芯片版 .dmg，据发布说明已签名并公证（另有受限的 Intel 版本），或 Homebrew cask：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64 安装程序 .exe（ARM 为实验性），据发布说明未签名，因此 SmartScreen 可能提示警告；也可用 PowerShell 一行命令：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64 版 .deb 或 AppImage，另有 Snap 和 AUR；据发布说明，软件包未经代码签名：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- 由开发者签名的 APK，可从 GitHub Releases、F-Droid 仓库或 Obtainium 获取，标注为预览：[GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- App Store 免费页面“VoiceStudio: AI Voice & Dub”，iOS 17+，标注为预览；发布页另附未签名的 IPA：[App Store](https://apps.apple.com/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/zh)
+- [voicestudio.sh/privacy](https://voicestudio.sh/zh/privacy)
+- 评测版本：0.6.2，据 [GitHub 发布页面](https://github.com/debpalash/VoiceStudio/releases/latest)，这是最新稳定版，发布于 2026年12月22日，并于 2026年12月23日读取。最近一次上游更新（最新发布与最新提交）为 2026年12月22日。GitHub 只是这些安装程序的分发渠道，模型需另行下载。
+- **据官网所述，约 8 GB 内存即可开始使用，GPU 可选但更快；开发者的 OmniVoice 指南建议默认引擎配备约 6 GB 专用显存。**
+- 据官网，约 8 GB 内存即可开始；OmniVoice 指南建议默认引擎配备 6 GB 专用显存，并称 4 GB 显卡渲染需数分钟
+- 据安装指南，macOS 上约需 10 GB 可用空间；每次下载模型需要其大小再加 2 GB 可用空间
+- 据 OmniVoice 指南，8 GB 的 Apple 芯片 Mac 渲染速度比实时慢数倍；GGUF 变体面向低显存或 CPU
+- 3 到 10 秒的清晰音频最合适；若提供转写文本，片段限制为 20 秒
+- Android 10+ 和 iOS 17+ 标注为预览；iOS 版在 App Store 上，发布页附带的 IPA 未签名
+- PromptQuorum 没有核实哪些模型可在哪种后端上运行。关于速度，ComputingForGeeks（页面日期为 2026年11月30日，Docker 中的 VoiceStudio 0.5.6）报告称，一段七秒的片段在租用的 RTX 3060 上约 2.1 秒渲染完成，在仅有 CPU 的服务器上约需四分钟；PromptQuorum 没有测量任何速度。
+- **语言。** 应用界面提供 50 种语言，包括德语、日语和韩语；默认的 OmniVoice 引擎列出 646 种语音语言，其中包括德语、日语和韩语；其他引擎有各自的语言集。
+- **桌面应用在 AGPL-3.0 下免费开源，另有单独的闭源版本 VoiceStudio Pro 提供付费商业许可证；Pro 页面以美元标示价格。**
+- 发布价每用户每年 $99（标价 $199），一个用户最多 3 台设备
+- 发布价一次性 $199（标价 $499），一个用户最多 3 台设备
+- 据 Pro 页面：商业许可证、批量配音、监视文件夹和远程 GPU 工作节点
+- Pro 包含 VoiceStudio 自身代码的商业许可证；默认 OmniVoice 权重仍为非商业（CC BY-NC）
+- 价格是 PromptQuorum 于 2026年12月23日读取时开发者 Pro 页面所示的价格，由 VoiceStudio 以美元收取；发布价可能变化。AGPL-3.0 的义务取决于您如何使用或分发软件，此处不作概括；商业使用前请咨询律师。
+- **0.6.2 的发布说明称，0.5.1 至 0.6.1 的 macOS 和 Linux 版本捆绑了 Microsoft 的 ONNX Runtime，它默认会向 Microsoft 上报使用数据，包括永久设备 ID、硬件信息、操作系统版本和 AI 模型文件名。** 开发者称，在其检查的事件中没有发现音频、文本或声音名称，0.6.2 已关闭该上报，手机应用不受影响，遗留的 Microsoft/DeveloperTools/.onnxruntime 文件夹可以删除。开发者的 [Electron 隐私指南](https://github.com/debpalash/VoiceStudio/blob
+- 在 iPhone 上，[App Store 页面](https://apps.apple.com/app/voicestudio-ai-voice-dub/id6825961700)称本地生成和转写在设备上处理内容，并显示开发者自行申报的隐私标签（联系信息和使用数据与用户关联；音频、照片和诊断数据不与用户关联），Apple 未对此核实。
+- 这些是开发者的声明，不是审计结果；隐私页面的日期为 2026年11月4日。PromptQuorum 没有阅读代码，也没有检查该应用的网络流量。
+- **默认权重为非商业。** 据 README，AGPL-3.0 许可证和 Pro 商业许可证都不涵盖模型权重，默认的 OmniVoice 权重为 CC BY-NC；[Hugging Face](https://huggingface.co/k2-fsa/OmniVoice) 上的模型卡给出相同许可证，开发者的[模型清单](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md)列有四条非商业模型记录。
+- **适用法律与禁止用途。** 日期为 2026年12月7日的条款受印度法律管辖，由特里普拉邦阿加尔塔拉的法院管辖；条款禁止欺骗性冒充、欺诈、骚扰、规避声音认证，以及克隆儿童或无法表示同意者的声音，且未给出公司名称或地址。
+- **输出质量与速度。** PromptQuorum 没有试听克隆的声音，没有检查配音准确度，也没有对任何模型的生成速度计时。第三方的实测报告并不一致：[MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs)（2026年10月18日）发现默认 OmniVoice 的输出失真，不能替代 ElevenLabs；[andrew.ooo](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/)（页面日期 2026年12月22日）
+- **语言覆盖。** 646 种语言是开发者针对默认引擎给出的目录，PromptQuorum 没有测试任何语言，因此各语言的质量未知。
+- **免费版与 Pro 版。** 官网首页和 Pro 页面把批量配音和监视文件夹列为 Pro 功能，而 README 把监视文件夹归入自动化，因此免费版与 Pro 版的确切界限并不清楚。
+- **发布稳定性。** 2026年12月8日至22日之间出现了九个带标签的构建（含测试版），因此稳定版 0.6.2 在本次读取后不久就可能与最新测试版不同。
+- **安装程序签名。** 据 0.6.2 的发布说明，macOS 版本已签名并公证，Windows、Linux 和 iPhone IPA 文件未签名，开发者的[签名政策](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md)称向 SignPath 的申请仍在等待中；PromptQuorum 没有验证任何签名。
+- **遥测设置。** 隐私页面称 Pro 的遥测无法关闭，而 andrew.ooo 报告称分析功能在首次运行时需要用户选择加入；PromptQuorum 没有核对这两种说法。
+- PromptQuorum 没有测试，因此无法评价输出质量。开发者记录了丰富的功能，第三方实测报告并不一致：MindStudio（2026年10月18日）发现默认声音失真，而 andrew.ooo（页面日期 2026年12月22日）认为它是最完整的本地语音套件，但仍是测试版。在依赖它之前，请先用自己的片段试一试。
+- 2026年12月23日读取的 Pro 页面显示：发布价每用户每年 $99（标价 $199），以及一次性 Lifetime 许可证 $199（标价 $499），均为一个用户最多 3 台设备，附 7 天免费试用和 7 天全额退款。价格以美元收取，可能变化。
+- 据官网，约 8 GB 内存即可开始。开发者的指南建议默认引擎配备约 6 GB 专用显存，macOS 上约 10 GB 可用磁盘空间，每次下载为模型大小再加 2 GB；Intel Mac 需要远程后端。
+- 不能自动商用。应用代码为 AGPL-3.0，Pro 为其增加商业许可证，但 README 称两者都不涵盖模型权重，默认的 OmniVoice 权重为 CC BY-NC（非商业）。请核对您所用每个模型的许可证，商业使用前请咨询律师。
+- VoiceStudio 向 Microsoft 发送过使用数据吗？
+- 0.6.2 的发布说明称，0.5.1 至 0.6.1 的 macOS 和 Linux 版本捆绑了默认上报使用数据的 Microsoft 运行时，0.6.2 已将其关闭，手机应用不受影响。这是开发者的说法，不是审计结果。
+- 可以：README 列出了本地 API、CLI 和 MCP 支持，文档中有 MCP 部分和兼容 OpenAI 的音频端点。PromptQuorum 没有测试其中任何一项。
+- 默认引擎列出 646 种语言，包括德语、日语和韩语，应用界面提供 50 种语言，同样包括这三种；README 另有 19 种语言版本。PromptQuorum 没有测试其中任何一种。
+- README 称可在 CPU 上运行，只是更慢，官网称约 8 GB 内存即可开始。ComputingForGeeks 对一段短片段的测量是：租用的 RTX 3060 上约 2.1 秒，仅有 CPU 的服务器上约四分钟；PromptQuorum 没有测量任何速度。
+- 部分可以：App Store 上有 iPhone 应用（iOS 17+），发布页附有 Android APK（10+），但 README 将这两个版本都标注为预览。
+- VoiceStudio 是一个更新很快、采用 AGPL-3.0 的方案，可在您自己的电脑上克隆声音、为视频配音、转写和听写，提供本地 API 和 MCP 支持，并另有付费 Pro 版本满足商业条款需求。其本地优先的说法来自官网和 README，而非独立审计；0.6.2 的发布说明披露，此前的 macOS 和 Linux 版本曾向 Microsoft 上报使用数据，直到开发者将其关闭。默认模型权重为非商业，移动应用是预览，质量和速度在此均未经测试，第三方的实测看法也不一致。它适合想要免费本地语音工具的创作者和开发者；需要经过验证的输出质量、声音的商业使用权或经审核的数据政策的人，应先测试，并先阅
+- [VoiceStudio 官网](https://voicestudio.sh/zh) — 功能、平台、许可证和 Pro 信息。
+- [VoiceStudio Pro 页面](https://voicestudio.sh/zh/pro) — Pro 和 Lifetime 的价格、试用、退款和设备数量上限。
+- [VoiceStudio 隐私页面](https://voicestudio.sh/zh/privacy) — 免费应用、Pro 和网站的数据处理，日期 2026年11月4日。
+- [VoiceStudio 条款](https://voicestudio.sh/zh/terms) — 适用法律和可接受使用，日期 2026年12月7日。
+- [VoiceStudio 0.6.2 发布说明](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — 发布日期、关于 Microsoft 运行时的披露和签名表。
+- [OmniVoice 引擎指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — 显存建议、低配置硬件和参考片段长度。
+- [macOS 安装指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — 磁盘空间和 Intel Mac 的限制。
+- [模型清单](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — 各模型记录的许可证。
+- [Hugging Face 上的 OmniVoice 模型卡](https://huggingface.co/k2-fsa/OmniVoice) — 默认权重的许可证。
+- [语言选择器指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md)和[语言指南](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — 界面语言和 646 种语言的目录。
+- [App Store 上的 VoiceStudio](https://apps.apple.com/app/voicestudio-ai-voice-dub/id6825961700) — iPhone 页面、版本和开发者自行申报的隐私标签。
+- [MindStudio 对比文章](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — 次要来源：第三方 2026年10月18日的实测看法。
+- [andrew.ooo 的评测](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — 次要来源：第三方日期为 2026年12月22日的评测。
+- [ComputingForGeeks 安装指南](https://computingforgeeks.com/install-voicestudio/) — 次要来源：Docker 中 VoiceStudio 0.5.6 的 CPU 与 GPU 耗时。
+- VoiceStudio([voicestudio.sh](https://voicestudio.sh), 사이트의 구조화 데이터에는 "OmniVoice Studio"라고도 표기)는 사용자의 컴퓨터에서 실행되는 모델로 목소리를 복제·디자인하고, 영상을 더빙하고, 음성을 전사하고, 받아쓰기를 하고, 책을 낭독하는 오픈소스 데스크톱 앱입니다. 핵심 앱은 AGPL-3.0 라이선스로 무료이며, 상업용 라이선스를 더한 유료 Pro 버전은 별도 빌드입니다. 로컬 API, 명령줄, MCP 지원도 제공합니다. 이 리뷰는 공식 웹사이트, 개인정보·약관·Pro
+- VoiceStudio 쓸 만할까? AGPL-3.0 무료 로컬 음성 복제·영상 더빙 스튜디오. Mac·Windows·Linux, Pro 가격, VRAM 6 GB 권장. 미검증.
+- **VoiceStudio(안정 버전 0.6.2, 2026년 12월 22일 공개)는 목소리를 복제·디자인하고, 영상을 더빙하고, 전사와 받아쓰기를 하는 AGPL-3.0 데스크톱 스튜디오이며, 개발자는 무료 앱이 계정 없이 사용자의 기기에서 실행된다고 밝힙니다.** 로컬 API, CLI, MCP 지원도 제공하며, 이 리뷰의 서술은 개발자의 웹사이트, 릴리스 노트, GitHub 저장소에서 가져온 것으로 2026년 12월 23일에 읽은 내용입니다.
+- macOS, Windows, Linux, Docker에서 실행되며, App Store의 iPhone 앱과 Android APK가 있고 둘 다 미리 보기로 표시되어 있습니다.
+- 유지보수: 최신 안정 릴리스는 2026년 12월 22일의 0.6.2이고 메인 브랜치도 같은 날 변경되었으므로, 마지막 업스트림 업데이트는 2026년 12월 22일이며 방치된 프로젝트 경고는 해당되지 않습니다.
+- 버전: 2026년 12월 8일부터 22일 사이에 베타를 포함한 태그 빌드 9개가 나왔을 만큼 릴리스가 빠르며, PromptQuorum이 2026년 12월 23일에 릴리스를 읽었을 때 0.6.2가 최신 안정 태그였습니다.
+- 비용: 앱은 AGPL-3.0으로 무료입니다. 비공개 소스 Pro 버전은 유료이며 사용자당 연 단위 또는 일회성 Lifetime 라이선스가 있고, 가격은 개발자의 Pro 페이지에 미국 달러로 표시됩니다.
+- 플랫폼: macOS(Apple 실리콘), Windows, Linux에서 안정 버전이며 Docker 이미지도 있습니다. iPhone 앱은 App Store에, Android APK는 릴리스에 첨부되어 있고 둘 다 미리 보기로 표시됩니다.
+- 개인정보: 0.6.2 릴리스 노트에 따르면 이전 macOS·Linux 빌드에는 기본적으로 사용 데이터를 Microsoft에 보내는 Microsoft 런타임이 포함되어 있었고, 0.6.2에서 이를 끕니다. 이는 개발자의 설명이며 감사 결과가 아닙니다.
+- 개발자: 저장소 유지관리자이며, 사이트 데이터에는 개인 개발자가 제작자로 나와 있습니다. 약관은 인도 법을 따르고 웹사이트에는 회사 고지(임프린트)가 없지만, App Store 목록은 판매자를 YUPCHA SOFTWARES PRIVATE LIMITED로 표시합니다.
+- 이 리뷰는 [voicestudio.sh](https://voicestudio.sh/ko), [개인정보](https://voicestudio.sh/ko/privacy)·[약관](https://voicestudio.sh/ko/terms)·[Pro](https://voicestudio.sh/ko/pro) 페이지, [GitHub 저장소](https://github.com/debpalash/VoiceStudio)의 릴리스와 문서, [App Store 목록](https://apps.apple.com/kr/app/voicestudio-ai-vo
+- Apple 실리콘용 .dmg, 릴리스 노트에 따르면 서명·공증됨(제한이 있는 Intel 빌드도 있음) 또는 Homebrew cask: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64용 설치 .exe(ARM은 실험적), 릴리스 노트에 따르면 서명되지 않아 SmartScreen이 경고할 수 있음, 또는 PowerShell 한 줄 명령: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- x64용 .deb 또는 AppImage, Snap과 AUR도 있음. 릴리스 노트에 따르면 패키지는 코드 서명되지 않음: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- 개발자가 서명한 APK, GitHub Releases·F-Droid 저장소·Obtainium으로 입수, 미리 보기로 표시: [GitHub Releases](https://github.com/debpalash/VoiceStudio/releases/latest)
+- App Store 무료 목록 "VoiceStudio: AI Voice & Dub", iOS 17+, 미리 보기로 표시. 릴리스에는 서명되지 않은 IPA도 첨부: [App Store](https://apps.apple.com/kr/app/voicestudio-ai-voice-dub/id6825961700)
+- [voicestudio.sh](https://voicestudio.sh/ko)
+- [voicestudio.sh/privacy](https://voicestudio.sh/ko/privacy)
+- 리뷰 대상 버전: 0.6.2. [GitHub 릴리스 페이지](https://github.com/debpalash/VoiceStudio/releases/latest)에 따르면 최신 안정 릴리스이며 2026년 12월 22일에 공개되었고, 2026년 12월 23일에 읽었습니다. 마지막 업스트림 업데이트(최신 릴리스와 커밋)는 2026년 12월 22일입니다. GitHub는 이 설치 프로그램의 배포 경로일 뿐이며, 모델은 별도로 내려받습니다.
+- **웹사이트에 따르면 시작하는 데 RAM 약 8 GB면 충분하고 GPU는 선택 사항이지만 더 빠릅니다. 개발자의 OmniVoice 가이드는 기본 엔진에 전용 VRAM 약 6 GB를 권장합니다.**
+- 웹사이트에 따르면 시작에 RAM 약 8 GB. OmniVoice 가이드는 기본 엔진에 전용 VRAM 6 GB를 권장하며 4 GB 카드는 렌더링에 몇 분이 걸린다고 함
+- 설치 가이드에 따르면 macOS에서 여유 약 10 GB. 모델 다운로드마다 그 크기에 2 GB를 더한 여유 공간 필요
+- OmniVoice 가이드에 따르면 8 GB Apple 실리콘 Mac은 실시간보다 몇 배 느리게 렌더링하며, 저VRAM이나 CPU용으로 GGUF 변형이 있음
+- 깨끗한 오디오 3~10초가 적당함. 전사본을 함께 제공하면 클립은 20초로 제한
+- Android 10+와 iOS 17+는 미리 보기로 표시. iOS는 App Store에 있고 릴리스에 첨부된 IPA는 서명되지 않음
+- PromptQuorum은 어떤 모델이 어떤 백엔드에서 실행되는지 확인하지 않았습니다. 속도에 대해서는 ComputingForGeeks(2026년 11월 30일자 페이지, Docker의 VoiceStudio 0.5.6)가 7초짜리 클립이 빌린 RTX 3060에서 약 2.1초, CPU만 있는 서버에서 약 4분에 렌더링되었다고 보고했습니다. PromptQuorum은 속도를 측정하지 않았습니다.
+- **언어.** 앱 인터페이스는 독일어, 일본어, 한국어를 포함한 50개 언어로 제공되며, 기본 OmniVoice 엔진은 독일어, 일본어, 한국어를 포함한 646개 음성 언어를 나열합니다. 다른 엔진에는 각자의 언어 집합이 있습니다.
+- **데스크톱 앱은 AGPL-3.0으로 무료 오픈소스이며, 별도의 비공개 소스 버전인 VoiceStudio Pro가 유료 상업용 라이선스를 더합니다. Pro 페이지에는 가격이 미국 달러로 표시됩니다.**
+- 출시 가격으로 사용자당 연 $99(정가 $199), 1명이 최대 3대 기기
+- 출시 가격으로 일회성 $199(정가 $499), 1명이 최대 3대 기기
+- 7일 무료 체험과 7일 전액 환불, 자동 갱신 없음
+- Pro 페이지에 따르면 상업용 라이선스, 일괄 더빙, 감시 폴더, 원격 GPU 워커
+- Pro에는 VoiceStudio 자체 코드의 상업용 라이선스가 포함됨. 기본 OmniVoice 가중치는 여전히 비상업용(CC BY-NC)
+- 가격은 PromptQuorum이 2026년 12월 23일에 읽었을 때 개발자의 Pro 페이지에 표시된 것으로, VoiceStudio가 미국 달러로 청구합니다. 출시 가격은 바뀔 수 있습니다. AGPL-3.0의 의무는 소프트웨어를 사용하거나 배포하는 방식에 따라 달라지므로 여기서 요약하지 않습니다. 상업적으로 사용하기 전에 변호사와 상담하십시오.
+- **0.6.2 릴리스 노트에 따르면 0.5.1부터 0.6.1까지의 macOS·Linux 빌드에는 Microsoft의 ONNX Runtime이 포함되어 있었고, 이는 기본적으로 영구 기기 ID, 하드웨어 정보, 운영체제 버전, AI 모델 파일 이름을 포함한 사용 데이터를 Microsoft에 보냈습니다.** 개발자는 확인한 이벤트에서 오디오, 텍스트, 목소리 이름은 찾지 못했고, 0.6.2에서 전송을 끄며, 휴대폰 앱은 영향을 받지 않았고, 남아 있는 Microsoft/DeveloperTools/.onnxruntime 폴더는 삭제해도 
+- iPhone에서는 [App Store 목록](https://apps.apple.com/kr/app/voicestudio-ai-voice-dub/id6825961700)이 로컬 생성과 전사가 콘텐츠를 기기에서 처리한다고 밝히고, 개발자가 직접 선언한 개인정보 라벨(연락처 정보와 사용 데이터는 사용자와 연결됨, 오디오·사진·진단 데이터는 연결되지 않음)을 보여 주며, Apple은 이를 검증하지 않았습니다.
+- 이는 개발자의 선언이며 감사 결과가 아닙니다. 개인정보 페이지의 날짜는 2026년 11월 4일입니다. PromptQuorum은 코드를 읽거나 앱의 네트워크 트래픽을 검사하지 않았습니다.
+- **기본 가중치는 비상업용입니다.** README에 따르면 AGPL-3.0 라이선스도 Pro 상업용 라이선스도 모델 가중치를 포함하지 않으며, 기본 OmniVoice 가중치는 CC BY-NC입니다. [Hugging Face](https://huggingface.co/k2-fsa/OmniVoice)의 모델 카드도 같은 라이선스를 밝히고, 개발자의 [모델 목록](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md)에는 비상업용 모델 기록
+- **준거법과 금지된 사용.** 2026년 12월 7일자 약관은 인도 법을 준거법으로 하고 트리푸라주 아가르탈라의 법원을 관할로 합니다. 기만적 사칭, 사기, 괴롭힘, 음성 인증 우회, 아동이나 동의할 수 없는 사람의 목소리 복제를 금지하며, 회사 이름이나 주소는 나와 있지 않습니다.
+- **출력 품질과 속도.** PromptQuorum은 복제된 목소리를 듣지 않았고, 더빙 정확도를 확인하지 않았으며, 어떤 모델에서도 생성 시간을 측정하지 않았습니다. 제3자의 직접 사용 보고는 엇갈립니다. [MindStudio](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs)(2026년 10월 18일)는 기본 OmniVoice 출력이 왜곡되었고 ElevenLabs를 대체할 수준이 아니라고 했고, [andrew.ooo](https://andrew.ooo/posts/voicestu
+- **언어 지원 범위.** 646개 언어는 개발자가 기본 엔진에 대해 제시한 목록이며, PromptQuorum은 어떤 언어도 테스트하지 않았으므로 언어별 품질은 알 수 없습니다.
+- **무료 버전과 Pro 버전.** 홈페이지와 Pro 페이지는 일괄 더빙과 감시 폴더를 Pro 기능으로 나열하지만 README는 감시 폴더를 자동화 항목에 두고 있어, 무료와 Pro의 정확한 경계는 분명하지 않습니다.
+- **릴리스 안정성.** 2026년 12월 8일부터 22일 사이에 베타를 포함한 태그 빌드 9개가 나왔으므로, 안정 버전 0.6.2는 이 열람 직후에도 최신 베타와 다를 수 있습니다.
+- **설치 프로그램 서명.** 0.6.2 릴리스 노트에 따르면 macOS 빌드는 서명·공증되었고 Windows, Linux, iPhone용 IPA 파일은 서명되지 않았으며, 개발자의 [서명 정책](https://github.com/debpalash/VoiceStudio/blob/main/docs/code-signing-policy.md)은 SignPath 신청이 보류 중이라고 밝힙니다. PromptQuorum은 어떤 서명도 검증하지 않았습니다.
+- **텔레메트리 설정.** 개인정보 페이지는 Pro의 텔레메트리를 끌 수 없다고 하지만 andrew.ooo는 첫 실행 시 옵트인 확인 뒤에 분석이 있다고 보고합니다. PromptQuorum은 두 설명을 대조하지 않았습니다.
+- PromptQuorum은 테스트하지 않았으므로 출력 품질은 평가할 수 없습니다. 개발자는 폭넓은 기능을 문서화하고 있고, 제3자의 직접 사용 보고는 엇갈립니다. MindStudio(2026년 10월 18일)는 기본 음성이 왜곡되었다고 했고, andrew.ooo(2026년 12월 22일자 페이지)는 가장 완성도 높은 로컬 음성 스택이지만 베타라고 평가합니다. 의존하기 전에 직접 가진 클립으로 시험해 보시기 바랍니다.
+- VoiceStudio Pro의 가격은 얼마입니까?
+- 2026년 12월 23일에 읽은 Pro 페이지에는 출시 가격으로 사용자당 연 $99(정가 $199)와 일회성 Lifetime 라이선스 $199(정가 $499)가 표시되어 있으며, 둘 다 1명이 최대 3대 기기에서 사용하고 7일 무료 체험과 7일 전액 환불이 있습니다. 가격은 미국 달러로 청구되며 바뀔 수 있습니다.
+- 웹사이트에 따르면 시작에는 RAM 약 8 GB면 충분합니다. 개발자의 가이드는 기본 엔진에 전용 VRAM 약 6 GB, macOS에서 여유 디스크 약 10 GB, 다운로드마다 모델 크기에 2 GB를 더한 공간을 권장하며, Intel Mac에는 원격 백엔드가 필요합니다.
+- 자동으로는 아닙니다. 앱 코드는 AGPL-3.0이고 Pro가 그 코드의 상업용 라이선스를 더하지만, README에 따르면 둘 다 모델 가중치는 포함하지 않으며 기본 OmniVoice 가중치는 CC BY-NC(비상업용)입니다. 사용하는 모든 모델의 라이선스를 확인하고 상업적으로 사용하기 전에 변호사와 상담하십시오.
+- VoiceStudio가 사용 데이터를 Microsoft에 보냈습니까?
+- 0.6.2 릴리스 노트에 따르면 0.5.1부터 0.6.1까지의 macOS·Linux 빌드에는 기본적으로 사용 데이터를 보내는 Microsoft 런타임이 포함되어 있었고, 0.6.2에서 이를 끄며 휴대폰 앱은 영향을 받지 않았습니다. 이는 개발자의 설명이며 감사 결과가 아닙니다.
+- 예. README에 로컬 API, CLI, MCP 지원이 나와 있고 문서에는 MCP 섹션과 OpenAI 호환 오디오 엔드포인트가 있습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- 기본 엔진은 독일어, 일본어, 한국어를 포함한 646개 언어를 나열하고, 앱 인터페이스도 그 세 언어를 포함한 50개 언어로 제공됩니다. README는 [한국어판](https://github.com/debpalash/VoiceStudio/blob/main/docs/readme/README_KO.md)을 포함해 19개 언어로도 있습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- README는 CPU에서도 실행되지만 더 느리다고 하며, 웹사이트는 시작에 RAM 약 8 GB면 충분하다고 합니다. ComputingForGeeks는 짧은 클립에서 빌린 RTX 3060은 약 2.1초, CPU만 있는 서버는 약 4분으로 측정했습니다. PromptQuorum은 속도를 측정하지 않았습니다.
+- 일부는 가능합니다. iPhone 앱은 App Store(iOS 17+)에 있고 Android APK(10+)는 릴리스에 첨부되어 있지만, README는 두 빌드를 모두 미리 보기로 표시합니다.
+- VoiceStudio는 사용자의 컴퓨터에서 목소리를 복제하고, 영상을 더빙하고, 전사와 받아쓰기를 할 수 있는, 업데이트가 빠른 AGPL-3.0 도구로, 로컬 API와 MCP를 지원하며 상업 조건을 위한 유료 Pro 버전이 별도로 있습니다. 로컬 우선이라는 서술은 독립 감사가 아니라 웹사이트와 README에 근거하며, 0.6.2 릴리스 노트는 이전 macOS·Linux 빌드가 개발자가 끄기 전까지 사용 데이터를 Microsoft에 보냈다고 밝힙니다. 기본 모델 가중치는 비상업용이고, 모바일 앱은 미리 보기이며, 품질과 속도는 여기서
+- [VoiceStudio 웹사이트](https://voicestudio.sh/ko) — 기능, 플랫폼, 라이선스, Pro 정보.
+- [VoiceStudio Pro 페이지](https://voicestudio.sh/ko/pro) — Pro와 Lifetime 가격, 체험, 환불, 기기 수 한도.
+- [VoiceStudio 개인정보 페이지](https://voicestudio.sh/ko/privacy) — 무료 앱, Pro, 웹사이트의 데이터 처리, 2026년 11월 4일자.
+- [VoiceStudio 약관](https://voicestudio.sh/ko/terms) — 준거법과 허용되는 사용, 2026년 12월 7일자.
+- [VoiceStudio 0.6.2 릴리스 노트](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — 공개일, Microsoft 런타임에 관한 공개, 서명 표.
+- [OmniVoice 엔진 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/engines/omnivoice.md) — VRAM 권장, 저사양 환경, 참조 클립 길이.
+- [macOS 설치 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md) — 디스크 공간과 Intel Mac의 제한.
+- [모델 목록](https://github.com/debpalash/VoiceStudio/blob/main/docs/licensing/model-inventory.md) — 모델 기록의 라이선스.
+- [Hugging Face의 OmniVoice 모델 카드](https://huggingface.co/k2-fsa/OmniVoice) — 기본 가중치의 라이선스.
+- [언어 선택기 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-language-picker.md)와 [언어 가이드](https://github.com/debpalash/VoiceStudio/blob/main/docs/languages.md) — 인터페이스 언어와 646개 언어 목록.
+- [App Store의 VoiceStudio](https://apps.apple.com/kr/app/voicestudio-ai-voice-dub/id6825961700) — iPhone 목록, 버전, 개발자가 선언한 개인정보 라벨.
+- [MindStudio 비교 글](https://www.mindstudio.ai/blog/voicestudio-vs-elevenlabs) — 2차 출처: 2026년 10월 18일자 제3자의 직접 사용 보고.
+- [andrew.ooo 리뷰](https://andrew.ooo/posts/voicestudio-review-local-elevenlabs-alternative/) — 2차 출처: 2026년 12월 22일자 제3자 리뷰.
+- [ComputingForGeeks 설치 가이드](https://computingforgeeks.com/install-voicestudio/) — 2차 출처: Docker에서의 VoiceStudio 0.5.6 CPU·GPU 소요 시간.

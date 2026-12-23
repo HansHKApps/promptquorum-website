@@ -1,21 +1,22 @@
 // Local AI App Directory — VoiceStudio by Palash Debnath / the VoiceStudio repository maintainers (layer: desktop app + CLI + local API,
 // local voice cloning, voice design, video dubbing, dictation, transcription, audiobooks; also written "OmniVoice Studio" in the site's structured data)
-// Added 2026-11-19 at the owner's request from primary sources (NOT hands-on tested). No maker outreach — independent PromptQuorum entry; no founder-review badge.
-// Sources read 2026-11-19: website voicestudio.sh (home page, /download structured data, /privacy, /terms), GitHub repository debpalash/VoiceStudio (README, GitHub API:
+// Added 2026-11-19 at the owner's request from primary sources (NOT hands-on tested); refreshed 2026-12-23 (batch4) from primary sources, still not hands-on tested. No maker outreach — independent PromptQuorum entry; no founder-review badge.
+// Sources read 2026-11-19 and again 2026-12-23 (adds /pro, release notes 0.6.2, OmniVoice/macOS/model-inventory docs, App Store listing id6825961700): website voicestudio.sh (home page, /download structured data, /privacy, /terms), GitHub repository debpalash/VoiceStudio (README, GitHub API:
 // license AGPL-3.0, created 2026-04-09, pushed 2026-11-18, releases), localhosted.com/voicestudio (secondary, cross-check only).
 // Notes:
-// - Version: latest STABLE release v0.5.8 published 2026-11-12 (GitHub releases/latest). Newer pre-releases exist (v0.5.9-beta.6 published 2026-11-18); the tile and review
-//   name the stable version and mention the beta line. Stable assets seen: VoiceStudio-0.5.8-mac-arm64.dmg, -mac-x64.dmg, -win-x64.exe, -win-arm64.exe,
+// - Version: latest STABLE release v0.6.2 published 2026-12-22T14:22Z (GitHub releases/latest, read 2026-12-23); nine tagged builds (betas included) between 2026-12-08 and 2026-12-22.
+//   Earlier read 2026-11-19: v0.5.8 stable. Stable assets seen: VoiceStudio-0.5.8-mac-arm64.dmg, -mac-x64.dmg, -win-x64.exe, -win-arm64.exe,
 //   -linux-x64.AppImage, -linux-x64.deb, -android.apk/.aab, -ios-unsigned.ipa.
-// - License: AGPL-3.0 for the free desktop app (GitHub API + README). A separate closed-source "VoiceStudio Pro" build adds a paid commercial license (7-day trial; no prices
-//   on the pages read); model weights carry their own licenses. Hence price 'freemium'.
-// - HQ: the terms page (voicestudio.sh/terms) states "governed by the law of India (courts at Agartala, Tripura)"; no company name or address is given, so the flag rests on
-//   the governing-law clause only (owner rule 2026-11-15: governing law counts).
+// - License: AGPL-3.0 for the free desktop app (GitHub API + README). A separate closed-source "VoiceStudio Pro" build adds a paid commercial license (voicestudio.sh/pro read 2026-12-23: $99/user/year launch, list $199; Lifetime $199 launch, list $499; 7-day trial and refund);
+//   model weights carry their own licenses (default OmniVoice weights CC BY-NC). Hence price 'freemium'.
+// - HQ: the contact page (voicestudio.sh/contact, read 2026-12-23) names the operator Yupcha Softwares Private Limited, registered at 153 Banamalipur, Agartala, Tripura 799001, India;
+//   the terms (voicestudio.sh/terms) say the operating business is identified on the contact page and are governed by the law of India (courts at Agartala, Tripura).
 // - compare: languages unset on purpose (maker claims 646 languages but gives no per-engine breakdown); streaming unset (not stated); voiceCloning, cpuUsable ("runs on CPU, just
 //   slower", README) and apiServer (documented local API) set from the README.
 // - Platforms: stable on macOS (Apple silicon; Intel limited to a remote backend), Windows x64, Linux x64, Docker; Android (10+) and iOS (17+, unsigned IPA) are labelled preview and not listed in platforms.
 // - Website figures (82K stars snapshot dated 23 Oct 2026) are older than the GitHub API values; the tile uses the GitHub API star count.
-// Last upstream update: 2026-11-18 (GitHub API pushed_at; latest commit 2026-11-18T04:10Z; pre-release v0.5.9-beta.6 same day) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-22 (release v0.6.2 published 2026-12-22T14:22Z; latest commit 2026-12-22T18:55Z; API pushed_at 2026-12-23T00:05Z) → NOT stale (3-month rule).
+// 0.6.2 release notes (maker statement): macOS/Linux 0.5.1-0.6.1 bundled Microsoft ONNX Runtime that reported usage data by default; 0.6.2 turns it off. iPhone app (preview) is on the App Store; not added to installOn.
 
 import type { ToolRecord } from './types'
 
@@ -30,9 +31,9 @@ export const app: ToolRecord = {
   worksWith: ['Claude Code', 'Cursor', 'whisper.cpp', 'Docker'], // MCP support and whisper.cpp ASR named in the README/site; Docker image documented
   engine: 'builtin', // README: default engine k2-fsa/OmniVoice, Model Manager offers further engines; models downloaded inside the app
   license: 'AGPL-3.0',
-  price: 'freemium', // free AGPL-3.0 desktop app; separate paid VoiceStudio Pro build with commercial license (no price on the pages read)
+  price: 'freemium', // free AGPL-3.0 desktop app; separate paid VoiceStudio Pro build with commercial license (USD prices on voicestudio.sh/pro, read 2026-12-23)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true, variesByModel: true }, // site: "about 8 GB RAM to start, GPU optional"; README: runs on CPU, just slower
-  stars: 113833, // GitHub API read 2026-11-19
+  stars: 134175, // GitHub API read 2026-12-23
   addedDate: '2026-11-19',
   status: 'listed',
   uses: ['audio', 'agent'],
@@ -42,7 +43,7 @@ export const app: ToolRecord = {
     web: 'https://voicestudio.sh',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v0.5.8 (stable, 2026-11-12) checked 2026-11-19: VoiceStudio-0.5.8-mac-arm64.dmg, -mac-x64.dmg, -win-x64.exe, -win-arm64.exe, -linux-x64.AppImage and -linux-x64.deb assets; README also lists Homebrew cask, a PowerShell/curl one-liner, Snap, AUR and a Docker image (ghcr.io/debpalash/voicestudio:stable). Android APK and an unsigned iOS IPA are labelled preview.',
+  installEvidence: 'GitHub Releases v0.6.2 (stable, 2026-12-22) read 2026-12-23 (release notes: macOS builds signed and notarized, Windows and Linux packages unsigned); earlier v0.5.8 assets VoiceStudio-0.5.8-mac-arm64.dmg, -mac-x64.dmg, -win-x64.exe, -win-arm64.exe, -linux-x64.AppImage and -linux-x64.deb; README also lists Homebrew cask, a PowerShell/curl one-liner, Snap, AUR and a Docker image (ghcr.io/debpalash/voicestudio:stable). Android APK and an iPhone app (App Store, iOS 17+; an unsigned IPA is also attached to releases) are labelled preview.',
   installOn: ['mac', 'win', 'linux'],
   tagline: {
     en: 'AGPL-3.0 local voice studio that clones and designs voices, dubs video, transcribes and dictates, with a local API, CLI and MCP server; a separate paid Pro build adds a commercial license',
@@ -55,18 +56,18 @@ export const app: ToolRecord = {
     ar: 'استوديو صوت محلي بترخيص AGPL-3.0 يستنسخ الأصوات ويصمّمها ويدبلج الفيديو وينسخ الكلام ويملي النصوص، مع واجهة API محلية وCLI وخادم MCP؛ وتضيف نسخة Pro المدفوعة المنفصلة ترخيصًا تجاريًا',
     ko: '목소리를 복제·디자인하고, 영상을 더빙하며, 받아쓰기와 전사를 하고, 로컬 API·CLI·MCP 서버를 제공하는 AGPL-3.0 로컬 음성 스튜디오. 상업용 라이선스가 포함된 유료 Pro 버전은 별도 빌드',
   },
-  compare: { voiceCloning: true, cpuUsable: true, apiServer: true }, // README/site read 2026-11-19; languages unset on purpose (646 claimed, no per-engine breakdown); streaming not stated
+  compare: { voiceCloning: true, cpuUsable: true, apiServer: true }, // README/site read 2026-11-19 and 2026-12-23; languages unset on purpose (646 claimed, no per-engine breakdown); streaming not stated
   mcpSupport: true, // README: "MCP support"; site docs list an MCP section of the local API
   reviewSlug: 'voicestudio-review',
   pqReview: {
-    date: '2026-11-19',
-    version: '0.5.8',
+    date: '2026-12-23',
+    version: '0.6.2',
     versionSourceUrl: 'https://github.com/debpalash/VoiceStudio/releases/latest',
   },
-  verdict: 'Best for people who want voice cloning, video dubbing, dictation and transcription in one free local app with a local API and MCP server, and who accept an AGPL-3.0 core plus a separate paid Pro build; limited by Apple-silicon-only stable Mac support, preview-only mobile apps, pre-releases moving fast, model weights with their own licenses, and quality, speed and 646-language claims PromptQuorum could not test.',
+  verdict: 'Best for people who want voice cloning, video dubbing, dictation and transcription in one free local app with a local API and MCP server, and who accept an AGPL-3.0 core plus a separate paid Pro build; limited by Apple-silicon-only stable Mac support, preview-only mobile apps, fast-moving releases, default model weights that are non-commercial (CC BY-NC), a maker-disclosed Microsoft usage-data report in macOS and Linux builds before 0.6.2, and quality, speed and 646-language claims PromptQuorum could not test.',
   hqCountry: 'IN',
-  hqCountrySource: 'https://voicestudio.sh/terms', // governing law "the law of India (courts at Agartala, Tripura)"; no company name or address stated
-  lastVerifiedDate: '2026-11-19',
-  lastUpstreamUpdate: '2026-11-18', // GitHub API: pushed_at 2026-11-18T20:23Z, latest commit 2026-11-18, pre-release v0.5.9-beta.6 published 2026-11-18; latest stable v0.5.8 published 2026-11-12
+  hqCountrySource: 'https://voicestudio.sh/contact', // operator Yupcha Softwares Private Limited, registered address in Agartala, Tripura, India (read 2026-12-23); terms: law of India
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-22', // GitHub API read 2026-12-23: release v0.6.2 published 2026-12-22T14:22Z, latest commit 2026-12-22T18:55Z, pushed_at 2026-12-23T00:05Z
   lastUpstreamUpdateSource: 'https://github.com/debpalash/VoiceStudio/commits/main',
 }
