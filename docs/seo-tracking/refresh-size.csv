@@ -1527,3 +1527,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/power-local-llm/best-rag-tools-for-business-documents-2026,5470,7140,2374,704,43.4,12.9,16,414274e99,242c0c99b
 2026-12-23,batch4,/power-local-llm/alpaca-review,2143,2836,1803,1110,84.1,51.8,17,414274e99,e5808bc03
 2026-12-23,batch5,/local-llms/best-cpu-only-llm,5915,7333,1426,8,24.1,0.1,660,9f205858e,7ab34726b
+2026-12-23,batch5,/prompt-bites/best-rtx-4090-setup-70b-models,1350,2141,1040,249,77.0,18.4,7,411a46f76,52a05243a
