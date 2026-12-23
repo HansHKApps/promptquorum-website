@@ -126903,6 +126903,34 @@
     "deployedAt": null
   },
   {
+    "id": "e82d0387-c67c-4015-abca-06e2120cc0ef",
+    "slug": "/power-local-llm/ultimate-vocal-remover-review",
+    "date": "2026-12-23T00:13:39.883Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ultimate Vocal Remover Review: Free Local Stem Splitter",
+        "new": "Ultimate Vocal Remover 6 Review: Free Stem Splitter"
+      }
+    ],
+    "reason": "Page refreshed for UVR 6 (released 2026-12-11, v6.0.3 2026-12-18): title/meta aligned to the 'ultimate vocal remover 6' and uvr6 queries, FAQ for Linux, safe download and installer choice, new heroes",
+    "queries": [
+      "ultimate vocal remover",
+      "ultimate vocal remover 6",
+      "uvr6",
+      "ultimate vocal remover linux",
+      "uvr"
+    ],
+    "baseline": {
+      "position": 9.72,
+      "impressions": 5026,
+      "clicks": 26,
+      "ctr": 0.005173099880620772,
+      "period": "2026-11-26..2026-12-23 (28d)"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "fbb108e6-ef19-4df4-9e9e-fc4353904666",
     "slug": "/power-local-llm/voicestudio-review",
     "date": "2026-12-23T01:02:28.245Z",

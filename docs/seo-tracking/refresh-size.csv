@@ -1498,6 +1498,9 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/smart-home/sensor-fusion-smart-home,1866,3554,2071,383,111.0,20.5,0,a144ec88d,b31760a94
 2026-12-22,batch3,/prompt-bites/local-ai-trend-frontier-desktop-ai,2739,3654,1228,313,44.8,11.4,1,a144ec88d,0eaba707c
 2026-12-22,batch3,/prompt-bites/local-ai-trend-hybrid-local-cloud-routing,1621,2535,1238,324,76.4,20.0,1,a144ec88d,f7f95b5c5
+2026-12-23,batch4,/prompt-bites/best-14b-models-coding,1492,2392,1215,315,81.4,21.1,70,c221338f3,fb0a90182
+2026-12-23,batch4,/power-local-llm/ultimate-vocal-remover-review,2526,2924,1694,1296,67.1,51.3,85,ab60edc76,a7f471132
 2026-12-23,batch4,/prompt-bites/best-local-llm-for-translation,1413,2755,1361,19,96.3,1.3,84,60b14628f,43cd0c1ab
 2026-12-23,batch4,/power-local-llm/best-local-models-tool-calling-2026,5397,6614,1309,92,24.3,1.7,88,fab36f2cb,f005f7468
 2026-12-23,batch4,/power-local-llm/voicestudio-review,2734,4099,1678,313,61.4,11.4,62,cb93ca665,a6ff0baf4
+2026-12-23,batch4,/prompt-bites/best-ollama-models-4gb-vram,1696,2348,677,25,39.9,1.5,68,a2457752b,cf3e024b0
