@@ -988,6 +988,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'budibase-review',
   'tooljet-review',
   'kady-review',
+  'activepieces-review',
   'unstract-review',
   'pipeshub-review',
   'pandawiki-review',

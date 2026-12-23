@@ -668,6 +668,7 @@ import { article as a_nocobase_review } from './articles/nocobase-review'
 import { article as a_budibase_review } from './articles/budibase-review'
 import { article as a_tooljet_review } from './articles/tooljet-review'
 import { article as a_kady_review } from './articles/kady-review'
+import { article as a_activepieces_review } from './articles/activepieces-review'
 import { article as a_unstract_review } from './articles/unstract-review'
 import { article as a_pipeshub_review } from './articles/pipeshub-review'
 import { article as a_pandawiki_review } from './articles/pandawiki-review'
@@ -1407,6 +1408,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'budibase-review': a_budibase_review,
   'tooljet-review': a_tooljet_review,
   'kady-review': a_kady_review,
+  'activepieces-review': a_activepieces_review,
   'unstract-review': a_unstract_review,
   'pipeshub-review': a_pipeshub_review,
   'pandawiki-review': a_pandawiki_review,

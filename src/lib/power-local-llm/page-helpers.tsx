@@ -1405,6 +1405,7 @@ const HUB_THEMES: Array<{
       'budibase-review',
       'tooljet-review',
       'kady-review',
+      'activepieces-review',
       'unstract-review',
       'pipeshub-review',
       'localsr-review',
