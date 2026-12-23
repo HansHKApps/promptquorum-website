@@ -132734,5 +132734,98 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ea604c95-0ab2-434a-9ba3-b272a6bb2055",
+    "slug": "balcony-solar/balcony-solar-spain-latam",
+    "date": "2026-12-23T12:41:11.917Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Is balcony solar legal in Spain? The honest answer is unresolved — conflicting sources on an 800W exemption, explained. Plus Mexico\\'s no-exemption interconnection rules.",
+        "new": "Spain\\'s RD 244/2019 has no plug-in regime, but its BOE text sets anti-spill, 800 VA and kit-paperwork rules. Mexico: no permit under 0.7 MW."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es legal la energía solar de balcón en España? La respuesta honesta es: no resuelto — fuentes contradictorias sobre una exención de 800W, explicadas. Además, las reglas de interconexión sin exención de México.",
+        "new": "España no tiene régimen para kits enchufables en el RD 244/2019, pero su texto BOE fija antivertido, 800 VA y documentos. México: sin permiso bajo 0,7 MW."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal na Espanha? A resposta honesta é: não resolvido — fontes contraditórias sobre uma isenção de 800W, explicadas. Além das regras de interconexão sem isenção do México.",
+        "new": "A Espanha não tem regime plug-in no RD 244/2019, mas o texto do BOE fixa antivertido, 800 VA e documentação do kit. México: sem permissão abaixo de 0,7 MW."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفة قانونية: إسبانيا وأمريكا اللاتينية",
+        "new": "الطاقة الشمسية للشرفة: إسبانيا وأمريكا اللاتينية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل الطاقة الشمسية للشرفة قانونية في إسبانيا؟ الإجابة الصادقة هي: غير محسومة — مصادر متضاربة حول إعفاء 800 واط، مشروحة. بالإضافة إلى قواعد الربط بدون إعفاء في المكسيك.",
+        "new": "RD 244/2019 بلا نظام للتوصيل المباشر، لكن نص BOE يحدد منع التدفق العكسي و800 VA ووثائق الطقم. المكسيك: لا ترخيص دون 0.7 MW. ليست استشارة قانونية."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "スペインでバルコニーソーラーは合法？正直な答えは未解決 — 800Wの適用除外をめぐる矛盾する情報源を解説。加えてメキシコの適用除外なし系統連系ルールも。",
+        "new": "スペインの王令244/2019にプラグイン制度はなく、BOE条文は逆潮流防止・800 VA・キット書類を定める。メキシコは0.7 MW未満で許可不要。法的助言ではありません。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏法律状态：西班牙与拉丁美洲",
+        "new": "阳台光伏在西班牙合法吗？西班牙与拉丁美洲法律状态"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏在西班牙合法吗？诚实的答案是尚无定论——围绕800W豁免的相互矛盾的信息来源，已为你解析。另附墨西哥无豁免的并网规则。",
+        "new": "西班牙RD 244/2019没有即插即用制度，但BOE文本规定了防逆流、800 VA和套件文件要求。墨西哥：低于0.7 MW无需许可。不构成法律意见。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Statut légal du solaire de balcon : Espagne et Amérique latine",
+        "new": "Solaire de balcon légal : Espagne et Amérique latine"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon est-il légal en Espagne ? La réponse honnête est non résolue — sources contradictoires sur une exemption de 800 W, expliquées. Plus les règles d\\'interconnexion sans exemption du Mexique.",
+        "new": "L\\'Espagne n\\'a pas de régime plug-in dans le RD 244/2019, mais son texte BOE fixe antivertido, 800 VA et documents. Mexique : pas de permis sous 0,7 MW."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk Spanien rechtlich: Spanien und Lateinamerika",
+        "new": "Balkonkraftwerk in Spanien erlaubt? Rechtslage erklärt"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ist ein Balkonkraftwerk in Spanien legal? Die ehrliche Antwort lautet: ungeklärt – widersprüchliche Quellen zu einer 800-W-Ausnahme, erklärt. Plus Mexikos Einspeiseregelungen ohne Ausnahme.",
+        "new": "Balkonkraftwerk in Spanien erlaubt? RD 244/2019 kennt kein Steckersolar-Regime, verlangt aber Antivertido. Mexiko: unter 0,7 MW ohne Genehmigung."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 법적 상태: 스페인과 라틴아메리카",
+        "new": "발코니 태양광 법적 상태: 스페인과 라틴아메리카 규정"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "스페인에서 발코니 태양광은 합법인가요? 정직한 답은 미해결 — 800W 예외를 둘러싼 상충하는 출처를 설명합니다. 더불어 멕시코의 예외 없는 계통연계 규정도 다룹니다.",
+        "new": "스페인 RD 244/2019에는 플러그인 제도가 없으나 BOE 조문은 역조류 방지, 800 VA, 키트 서류를 정합니다. 멕시코는 0.7 MW 미만 허가 불필요. 법률 자문 아님."
+      }
+    ],
+    "reason": "Rewrite from BOE/DOF primary texts; titles/metas aligned to the new body (DE seoTitle and meta back inside budget, adds erlaubt); no month, no stronger than EN",
+    "queries": [
+      "balkonkraftwerk spanien",
+      "balkonkraftwerk in spanien erlaubt",
+      "balkonkraftwerk in spanien",
+      "is plug in solar legal in spain",
+      "plug in solar mexico"
+    ],
+    "baseline": {
+      "position": 6.6,
+      "impressions": 468,
+      "clicks": 6,
+      "ctr": 0.01282051282051282,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
