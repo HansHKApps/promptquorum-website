@@ -2683,5 +2683,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "openagent-review",
     "url": "/power-local-llm/openagent-review"
+  },
+  "moltis": {
+    "cluster": "power-local-llm",
+    "urlSlug": "moltis-review",
+    "url": "/power-local-llm/moltis-review"
   }
 }

@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 479,
+    "totalCount": 480,
     "capped": true
   },
   "llama.cpp": {
@@ -908,6 +908,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "moltis-review",
+        "title": "Moltis Review: Personal AI Agent Server with Local Model Support",
+        "url": "/power-local-llm/moltis-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/lm-mini-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lobsterai-review",
-        "title": "LobsterAI Review: Desktop AI Agent for Files and Tasks",
-        "url": "/power-local-llm/lobsterai-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 229,
+    "totalCount": 230,
     "capped": true
   },
   "Atomic Chat": {
@@ -5696,7 +5696,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 264,
+    "totalCount": 265,
     "capped": true
   },
   "Piper TTS": {
@@ -21396,6 +21396,36 @@
         "slug": "openagent-review",
         "title": "OpenAgent Review: Self-Hosted AI Assistant with Ollama Support",
         "url": "/power-local-llm/openagent-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Moltis": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "moltis-review",
+        "title": "Moltis Review: Personal AI Agent Server with Local Model Support",
+        "url": "/power-local-llm/moltis-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       },

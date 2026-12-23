@@ -1145,6 +1145,7 @@ const HUB_THEMES: Array<{
       'cindy-review',
       'lobsterai-review',
       'openagent-review',
+      'moltis-review',
     ],
   },
   {
