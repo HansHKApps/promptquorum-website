@@ -565,7 +565,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Modèle', 'Licence', 'Ce que dit la fiche'],
         rows: [
           { 'Modèle': 'TranslateGemma', 'Licence': 'Conditions d\'utilisation de Gemma', 'Ce que dit la fiche': 'Étiquette « gemma » ; accepter les conditions de Google' },
-          { 'Modèle': 'Hunyuan-MT-7B', 'Licence': 'Tencent Hunyuan Community License', 'Ce que dit la fiche': 'Texte : ne s\'applique pas dans l\'UE, au R.-U., en Corée du Sud' },
+          { 'Modèle': 'Hunyuan-MT-7B', 'Licence': 'Tencent Hunyuan Community License', 'Ce que dit la fiche': 'Texte : inapplicable dans l\'UE, au R.-U., en Corée du Sud' },
           { 'Modèle': 'Gemma 4', 'Licence': 'Apache 2.0', 'Ce que dit la fiche': 'Étiquette de licence « apache-2.0 »' },
           { 'Modèle': 'Qwen3 et Qwen3.5', 'Licence': 'Apache 2.0', 'Ce que dit la fiche': 'Étiquette de licence « apache-2.0 »' },
           { 'Modèle': 'Hy-MT2', 'Licence': 'Apache 2.0', 'Ce que dit la fiche': 'Étiquette de licence « apache-2.0 »' },
