@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -129992,6 +129992,154 @@
       "clicks": 0,
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f24a1b10-6c84-4726-b9ba-f5c0f9163284",
+    "slug": "/prompt-bites/runpod-vs-vastai-pricing",
+    "date": "2026-12-23T10:51:03.527Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Runpod vs Vast.ai pricing compared: managed cloud vs marketplace, hourly cost, reliability and ease of use, and which fits 70B models or fine-tuning.",
+        "new": "Runpod vs Vast.ai pricing: Runpod\\'s published GPU rates, Vast.ai\\'s host-set offers, plus billing, storage and data transfer. Pages read 2026-12-23."
+      },
+      {
+        "field": "de.title",
+        "old": "Runpod vs Vast.ai: Was sollten Sie 2026 nutzen?",
+        "new": "Runpod vs Vast.ai: Preise im Vergleich, was passt?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Runpod vs. Vast.ai 2026: Preise vergleichen, wählen",
+        "new": "Runpod vs. Vast.ai: Preise im Vergleich, Auswahl"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Runpod und Vast.ai im Vergleich 2026: Managed Cloud oder Marktplatz bei Preisen, Verfügbarkeit, Bedienung. Welche passt zu 70B-Modellen oder Fine-Tuning?",
+        "new": "Runpod vs Vast.ai: veröffentlichte Runpod-GPU-Preise, Vast.ai-Host-Angebote, dazu Abrechnung, Speicher und Datentransfer. Seiten gelesen 2026-12-23."
+      },
+      {
+        "field": "fr.title",
+        "old": "Runpod vs Vast.ai : lequel utiliser en 2026 ?",
+        "new": "Runpod vs Vast.ai : comparaison des prix, lequel choisir ?"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Runpod vs Vast.ai 2026 : comparer les prix et choisir",
+        "new": "Runpod vs Vast.ai : comparaison des prix et choix"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Runpod et Vast.ai comparés en 2026 : cloud géré ou place de marché, tarifs, disponibilité, simplicité. Lequel convient aux modèles 70B ou au fine-tuning ?",
+        "new": "Runpod vs Vast.ai : tarifs GPU publiés par Runpod, offres fixées par les hôtes de Vast.ai, facturation, stockage et transfert. Pages lues le 23/12/2026."
+      },
+      {
+        "field": "ja.title",
+        "old": "2026年、RunpodとVast.aiのどちらを使うべきですか？",
+        "new": "RunpodとVast.aiの料金を比較、どちらを選ぶか"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Runpod vs Vast.ai 2026｜料金比較と選び方",
+        "new": "Runpod vs Vast.ai 料金・価格比較と選び方"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RunpodとVast.aiを2026年版で比較。マネージド型とマーケットプレイス型の料金・稼働・使いやすさを整理し、70Bや微調整に合う方を判断。",
+        "new": "RunpodとVast.aiの料金・価格を比較。Runpodの公開GPU料金、Vast.aiのホスト提示オファー、課金・ストレージ・データ転送の違いを各公式ページ（2026-12-23読み取り）から整理。"
+      },
+      {
+        "field": "zh.title",
+        "old": "2026年Runpod与Vast.ai该用哪个？",
+        "new": "Runpod与Vast.ai价格对比：该选哪个"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Runpod与Vast.ai对比2026：价格与选择",
+        "new": "Runpod vs Vast.ai价格对比与选择"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年Runpod与Vast.ai对比：托管云与市场模式在价格、稳定性和易用性上的差异，并说明运行70B模型或做微调时该选哪一个，附决策建议。",
+        "new": "Runpod与Vast.ai价格对比：Runpod公布的GPU费率、Vast.ai主机自定的报价，以及计费、存储和数据传输规则。供应商页面读取于2026-12-23。"
+      },
+      {
+        "field": "pt.title",
+        "old": "Runpod vs Vast.ai: qual usar em 2026?",
+        "new": "Runpod vs Vast.ai: preços comparados e qual escolher"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Runpod vs Vast.ai 2026: compare preços e escolha",
+        "new": "Runpod vs Vast.ai: preços comparados, qual escolher"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Runpod e Vast.ai comparados em 2026: nuvem gerenciada ou marketplace em preços, disponibilidade e facilidade. Qual serve para modelos 70B ou fine-tuning?",
+        "new": "Runpod vs Vast.ai: tarifas de GPU da Runpod, ofertas de hosts da Vast.ai, além de cobrança, armazenamento e transferência. Páginas lidas 2026-12-23."
+      },
+      {
+        "field": "es.title",
+        "old": "Runpod vs Vast.ai: ¿cuál usar en 2026?",
+        "new": "Runpod vs Vast.ai: precios comparados y cuál elegir"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Runpod vs Vast.ai 2026: compara precios y elige uno",
+        "new": "Runpod vs Vast.ai: precios comparados, cuál elegir"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Runpod y Vast.ai comparados en 2026: nube gestionada o marketplace en precios, disponibilidad y facilidad. ¿Cuál encaja con modelos 70B o fine-tuning?",
+        "new": "Runpod vs Vast.ai: tarifas GPU de Runpod, ofertas de hosts de Vast.ai, más facturación, almacenamiento y transferencia. Páginas leídas 2026-12-23."
+      },
+      {
+        "field": "ar.title",
+        "old": "⁨Runpod⁩ مقابل ⁨Vast.ai⁩: أيهما تستخدم في ⁨2026⁩؟",
+        "new": "⁨Runpod⁩ مقابل ⁨Vast.ai⁩: مقارنة الأسعار وأيهما تختار"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨Runpod⁩ مقابل ⁨Vast.ai⁩ 2026: قارن الأسعار واختر",
+        "new": "⁨Runpod⁩ مقابل ⁨Vast.ai⁩: مقارنة الأسعار والاختيار"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ لعام 2026: السحابة المُدارة مقابل السوق في الأسعار والتوفر وسهولة الاستخدام، وأيهما يناسب نماذج 70B أو الضبط الدقيق.",
+        "new": "مقارنة أسعار Runpod وVast.ai: أسعار GPU المنشورة وعروض المضيفين والفوترة والتخزين ونقل البيانات. صفحات المزوّدين قُرئت في 2026-12-23."
+      },
+      {
+        "field": "ko.title",
+        "old": "Runpod 대 Vast.ai: 2026년에 어느 쪽을 사용해야 합니까?",
+        "new": "Runpod vs Vast.ai 가격 비교, 어느 쪽을 고를까요"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Runpod vs Vast.ai 2026: 가격 비교와 선택",
+        "new": "Runpod vs Vast.ai: 가격 비교와 선택"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 Runpod와 Vast.ai 비교: 관리형 클라우드와 마켓플레이스의 가격, 안정성, 사용성을 정리하고 70B 모델·파인튜닝에 맞는 쪽을 안내합니다.",
+        "new": "Runpod vs Vast.ai 가격 비교: Runpod가 공개한 GPU 요금, Vast.ai 호스트가 정한 제안, 과금·스토리지·데이터 전송 규정. 공급자 페이지를 2026-12-23에 읽음."
+      }
+    ],
+    "reason": "Refresh 2026-12-23: provider-sourced rates and rules, neutral comparison table, new meta in 9 locales, JA title and meta carry 価格, new heroes",
+    "queries": [
+      "runpod vs vast.ai",
+      "runpod / vast.ai",
+      "runpod 料金",
+      "vast.ai 料金",
+      "runpod 가격"
+    ],
+    "baseline": {
+      "position": 7.93,
+      "impressions": 482,
+      "clicks": 4,
+      "ctr": 0.008298755186721992,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
