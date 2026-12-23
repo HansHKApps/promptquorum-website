@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -137835,6 +137835,112 @@
     "baseline": {
       "position": 8.3,
       "impressions": 694,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c3f1413e-ffae-4987-be7e-662636f7a4ad",
+    "slug": "prompt-bites/is-balcony-solar-legal-maine",
+    "date": "2026-12-23T19:11:39.716Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Maine LD 1730, signed April 6, 2026: plug-in solar up to 1,200 W; an electrician and utility notice above 420 W, per PV Tech. Not legal advice.",
+        "new": "Maine\\'s LD 1730, signed April 6, 2026: plug-in solar up to 1,200 W; above 420 W an electrician and utility notice, per the statute. Not legal advice."
+      },
+      {
+        "field": "de.title",
+        "old": "Ist Balkonsolar in Maine legal?",
+        "new": "Ist ein Balkonkraftwerk in Maine legal?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Ist Balkonsolar in Maine legal? LD 1730 | Prompt Bites",
+        "new": "Balkonkraftwerk in Maine legal? LD 1730 | Prompt Bites"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Maine LD 1730, am 6. April 2026 unterzeichnet: Steckersolar bis 1.200 W; ab 420 W Elektriker und Meldung nötig (PV Tech). Keine Rechtsberatung.",
+        "new": "Maines LD 1730, am 6. April 2026 unterzeichnet: Steckersolar bis 1.200 W; über 420 W Elektrofachkraft und Meldung laut Text. Keine Rechtsberatung."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Maine LD 1730, signée le 6 avril 2026 : solaire branchable jusqu\\'à 1 200 W ; électricien et notification au-delà de 420 W (PV Tech). Pas un avis juridique.",
+        "new": "LD 1730 du Maine, signée le 6 avril 2026 : solaire enfichable jusqu\\'à 1 200 W ; au-delà de 420 W, électricien, avis selon le texte. Pas un avis juridique."
+      },
+      {
+        "field": "ja.title",
+        "old": "メイン州でバルコニーソーラーは合法ですか?",
+        "new": "メイン州でバルコニーソーラーは合法ですか？"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "メイン州バルコニーソーラー合法？ | Prompt Bites",
+        "new": "メイン州のベランダソーラーは合法？LD 1730"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "メイン州LD 1730は2026年4月6日に署名。1,200Wまでのプラグイン式ソーラー。420W超は電気技師と電力会社への通知が必要（PV Tech）。法的助言ではありません。",
+        "new": "メイン州LD 1730は2026年4月6日に署名。1,200Wまでのプラグイン式ソーラーを認め、420W超は電気技師と電力会社への届出が条文上必要。法的助言ではありません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "缅因州的阳台太阳能合法吗?",
+        "new": "缅因州的阳台太阳能合法吗？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "缅因州阳台太阳能合法吗？ | Prompt Bites",
+        "new": "缅因州阳台太阳能合法吗？LD 1730的条件与来源"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "缅因州LD 1730于2026年4月6日签署：1,200瓦以内插电式太阳能；超过420瓦须电工安装并通知电力公司（PV Tech）。本文非法律意见。",
+        "new": "缅因州LD 1730于2026年4月6日签署：允许1,200瓦以内插电式太阳能；超过420瓦须电工安装并通知电力公司（据法案文本）。本文非法律意见。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "¿Es legal el solar de balcón en Maine? | Prompt Bites",
+        "new": "¿Es legal la energía solar de balcón en Maine? LD 1730"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Maine LD 1730, firmada el 6 de abril de 2026: solar enchufable hasta 1200 W; electricista y aviso sobre 420 W (PV Tech). No es asesoría legal.",
+        "new": "LD 1730 de Maine, firmada el 6 de abril de 2026: solar enchufable hasta 1.200 W; sobre 420 W, electricista y aviso según el texto. No es asesoría."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Maine LD 1730, sancionada em 6 de abril de 2026: solar plug-in até 1.200 W; eletricista e aviso acima de 420 W (PV Tech). Não é aconselhamento jurídico.",
+        "new": "LD 1730 do Maine, sancionada em 6 de abril de 2026: solar plug-in até 1.200 W; acima de 420 W, eletricista e aviso à concessionária, segundo o texto."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "قانون LD 1730 في مين وُقّع في 6 أبريل 2026: طاقة شمسية قابلة للتوصيل حتى 1,200 واط؛ كهربائي وإخطار فوق 420 واط (PV Tech). ليست استشارة قانونية.",
+        "new": "قانون LD 1730 في مين وُقّع في 6 أبريل 2026: طاقة شمسية قابلة للتوصيل حتى 1,200 واط؛ فوق 420 واط كهربائي وإخطار لشركة الكهرباء. ليست استشارة قانونية."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "메인주 발코니 태양광은 합법? | Prompt Bites",
+        "new": "메인주 발코니 태양광 합법? LD 1730 | Prompt Bites"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "메인주 LD 1730은 2026년 4월 6일 서명. 1,200W 이하 플러그인 태양광, 420W 초과는 전기기사와 전력회사 통보 필요(PV Tech). 법률 자문 아님.",
+        "new": "메인주 LD 1730은 2026년 4월 6일 서명. 1,200W 이하 플러그인 태양광 허용, 420W 초과는 전기기사와 전력회사 통보가 필요합니다(조문 기준). 법률 자문이 아닙니다."
+      }
+    ],
+    "reason": "Refresh against chaptered LD 1730 text; meta rewritten (3 certification routes, effective-date source); no GSC-ranked query data (24 impressions, 28d)",
+    "queries": [
+      "maine balcony solar",
+      "is plug in solar legal in maine",
+      "maine plug in solar law"
+    ],
+    "baseline": {
+      "position": 26,
+      "impressions": 24,
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
