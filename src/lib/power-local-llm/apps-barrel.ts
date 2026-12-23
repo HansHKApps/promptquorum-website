@@ -536,6 +536,7 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_synfu } from './apps/synfu'
 import { app as app_voicely } from './apps/voicely'
 import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
@@ -545,15 +546,22 @@ import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
+import { app as app_wake } from './apps/wake'
+import { app as app_holaos } from './apps/holaos'
+import { app as app_terax } from './apps/terax'
 import { app as app_wren_ai } from './apps/wren-ai'
 import { app as app_bambooai } from './apps/bambooai'
 import { app as app_aipoch_open_science } from './apps/aipoch-open-science'
+import { app as app_munder_difflin } from './apps/munder-difflin'
 import { app as app_photonix } from './apps/photonix'
 import { app as app_subwave } from './apps/subwave'
 import { app as app_penecho } from './apps/penecho'
 import { app as app_meme_search } from './apps/meme-search'
 import { app as app_lingarr } from './apps/lingarr'
 import { app as app_weknora } from './apps/weknora'
+import { app as app_nocobase } from './apps/nocobase'
+import { app as app_budibase } from './apps/budibase'
+import { app as app_tooljet } from './apps/tooljet'
 import { app as app_kady } from './apps/kady'
 import { app as app_unstract } from './apps/unstract'
 import { app as app_pipeshub } from './apps/pipeshub'
@@ -580,6 +588,9 @@ import { app as app_typebot } from './apps/typebot'
 import { app as app_opcode } from './apps/opcode'
 import { app as app_emdash } from './apps/emdash'
 import { app as app_sim } from './apps/sim'
+import { app as app_chatwoot } from './apps/chatwoot'
+import { app as app_fastgpt } from './apps/fastgpt'
+import { app as app_langbot } from './apps/langbot'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1106,6 +1117,7 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_synfu,
   app_voicely,
   app_vow_ask_your_files,
   app_indie_ingenuity_compass,
@@ -1115,15 +1127,22 @@ export const localAiApps: ToolRecord[] = [
   app_fabric,
   app_bolt_diy,
   app_snapotter,
+  app_wake,
+  app_holaos,
+  app_terax,
   app_wren_ai,
   app_bambooai,
   app_aipoch_open_science,
+  app_munder_difflin,
   app_photonix,
   app_subwave,
   app_penecho,
   app_meme_search,
   app_lingarr,
   app_weknora,
+  app_nocobase,
+  app_budibase,
+  app_tooljet,
   app_kady,
   app_unstract,
   app_pipeshub,
@@ -1150,6 +1169,9 @@ export const localAiApps: ToolRecord[] = [
   app_opcode,
   app_emdash,
   app_sim,
+  app_chatwoot,
+  app_fastgpt,
+  app_langbot,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -2604,6 +2604,11 @@
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
   },
+  "synfu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synfu-review",
+    "url": "/power-local-llm/synfu-review"
+  },
   "voicely": {
     "cluster": "power-local-llm",
     "urlSlug": "voicely-review",
@@ -2649,6 +2654,21 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "wake": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wake-review",
+    "url": "/power-local-llm/wake-review"
+  },
+  "holaos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "holaos-review",
+    "url": "/power-local-llm/holaos-review"
+  },
+  "terax": {
+    "cluster": "power-local-llm",
+    "urlSlug": "terax-review",
+    "url": "/power-local-llm/terax-review"
+  },
   "wren-ai": {
     "cluster": "power-local-llm",
     "urlSlug": "wren-ai-review",
@@ -2663,6 +2683,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "aipoch-open-science-review",
     "url": "/power-local-llm/aipoch-open-science-review"
+  },
+  "munder-difflin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "munder-difflin-review",
+    "url": "/power-local-llm/munder-difflin-review"
   },
   "photonix": {
     "cluster": "power-local-llm",
@@ -2693,6 +2718,21 @@
     "cluster": "power-local-llm",
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
+  },
+  "nocobase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocobase-review",
+    "url": "/power-local-llm/nocobase-review"
+  },
+  "budibase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "budibase-review",
+    "url": "/power-local-llm/budibase-review"
+  },
+  "tooljet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tooljet-review",
+    "url": "/power-local-llm/tooljet-review"
   },
   "kady": {
     "cluster": "power-local-llm",
@@ -2823,5 +2863,20 @@
     "cluster": "power-local-llm",
     "urlSlug": "sim-review",
     "url": "/power-local-llm/sim-review"
+  },
+  "chatwoot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chatwoot-review",
+    "url": "/power-local-llm/chatwoot-review"
+  },
+  "fastgpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fastgpt-review",
+    "url": "/power-local-llm/fastgpt-review"
+  },
+  "langbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "langbot-review",
+    "url": "/power-local-llm/langbot-review"
   }
 }

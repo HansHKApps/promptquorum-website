@@ -41,6 +41,7 @@ import {
   HUB_QUICK_FACTS_HEADER,
   HUB_SOURCES_DATA,
   HUB_SOURCES_HEADER,
+  HUB_SOURCES_LOCAL,
   HUB_TLDR,
   SUBSECTION_LABELS,
   THEME_CALLOUTS,
@@ -241,12 +242,12 @@ export function PeHubTemplate({ lang, titlesMap, datesMap }: PeHubTemplateProps)
           {HUB_SOURCES_HEADER[lang] ?? HUB_SOURCES_HEADER.en}
         </h2>
         <ul className="space-y-3">
-          {HUB_SOURCES_DATA.map((source) => (
+          {[...(HUB_SOURCES_LOCAL[lang] ?? []), ...HUB_SOURCES_DATA].map((source) => (
             <li key={source.url} className="text-sm">
               <a href={source.url} target="_blank" rel="noopener noreferrer" className="font-medium text-primary hover:underline">
                 {source.title}
               </a>
-              <span className="text-text-secondary"> — {source.desc}</span>
+              <span className="text-text-secondary"> — {source.descI18n?.[lang] ?? source.desc}</span>
             </li>
           ))}
         </ul>
