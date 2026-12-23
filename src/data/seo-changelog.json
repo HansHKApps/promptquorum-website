@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -129462,6 +129462,41 @@
       "clicks": 9,
       "ctr": 0.026627218934911243,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "250c982e-8c06-41f4-9429-bb1c1854d336",
+    "slug": "/power-local-llm/oleafly-review",
+    "date": "2026-12-23T10:51:31.090Z",
+    "fields": [
+      {
+        "field": "ja.metaDescription",
+        "old": "OleaflyはLaTeX・Typst・Markdown向けの無料AGPL-3.0デスクトップエディター。Git、Zotero、自前サーバーでの共同編集、任意のAIエージェントに対応。確認できた内容を整理します。",
+        "new": "OleaflyはLaTeX・Typst・Markdown向けの無料AGPL-3.0デスクトップエディター。Git、Zotero、自前サーバーでの共同編集、任意のAIエージェントに対応。提供元の記載に基づく紹介です。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Oleafly 是免费的 AGPL-3.0 桌面编辑器，支持 LaTeX、Typst 和 Markdown，提供 Git、Zotero、自托管协作和可选 AI 智能体。已确认的内容。",
+        "new": "Oleafly 是免费的 AGPL-3.0 桌面编辑器，支持 LaTeX、Typst 和 Markdown，提供 Git、Zotero、自托管协作和可选 AI 智能体。基于厂商说明，未实测。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Oleafly محرر مكتبي مجاني بترخيص AGPL-3.0 لصيغ LaTeX وTypst وMarkdown مع Git وZotero وتعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين. ما تم تأكيده.",
+        "new": "Oleafly محرر مكتبي مجاني بترخيص AGPL-3.0 لصيغ LaTeX وTypst وMarkdown مع Git وZotero وتعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين. دون اختبار."
+      }
+    ],
+    "reason": "removed untested 'what is confirmed' stamp from meta (risk review)",
+    "queries": [
+      "oleafly",
+      "oleafly latex"
+    ],
+    "baseline": {
+      "position": 6.9,
+      "impressions": 648,
+      "clicks": 6,
+      "ctr": 0.009259259259259259,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
