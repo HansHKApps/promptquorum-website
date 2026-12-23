@@ -188,6 +188,10 @@
     "src/lib/power-local-llm/articles/inbox-zero-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan and extra-account prices set by Inbox Zero Inc. on its pricing page (Starter, Plus, Professional); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/firecrawl-review.ts": {
+      "reason": "All dollar amounts are Firecrawl hosted-plan prices that Firecrawl bills in USD only (pricing page states 'Prices in USD'): Free, Hobby, Standard, Growth, Scale and pay-as-you-go steps. No hardware, shop or retail prices appear.",
+      "date": "2026-12-23"
     }
   }
 }
