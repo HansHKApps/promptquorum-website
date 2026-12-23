@@ -9,8 +9,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     last_full_refresh: '2026-12-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-en.webp',
-    title: 'Best Local Reasoning Model 2026: DeepSeek-R1 Ranked',
-    seoTitle: 'Best Local Reasoning Model 2026: DeepSeek-R1 Ranked',
+    title: 'Best Local Reasoning Model 2026: DeepSeek-R1 Ranked by VRAM Fit',
+    seoTitle: 'Best Local Reasoning Model 2026: DeepSeek-R1 by VRAM Fit',
     intro: 'The full 671B DeepSeek-R1 needs datacenter hardware, so local use means one of its six official distills (1.5B to 70B) or DeepSeek-R1-0528-Qwen3-8B. PromptQuorum ranks them by one criterion: the largest model whose Q4_K_M file fits each VRAM tier with room left for context. DeepSeek\'s own published scores, the Ollama command and example GPUs are listed per tier.',
     metaDescription: 'DeepSeek-R1 distills ranked by the VRAM they need: 7B on 8 GB, 14B on 16 GB, 32B on 24 GB. Benchmark scores from DeepSeek, Ollama commands and GPU prices.',
     twitterDescription: 'DeepSeek-R1 distills for local reasoning, ranked by VRAM fit: 7B on 8 GB, 14B on 16 GB, 32B on 24 GB, 70B on 48 GB. Scores are DeepSeek\'s own.',
@@ -27,16 +27,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['best local reasoning model', 'deepseek r1 distill', 'deepseek r1 local', 'local reasoning model gpu', 'r1-0528-qwen3-8b'],
     ctaText: 'Running a DeepSeek-R1 distill locally? Dispatch the same reasoning prompt to your local model and to GPT-6.2 Sol, Claude, and Gemini in one shot with PromptQuorum — see exactly where the distill matches frontier reasoning and where it falls short.',
-    leadAnswerBlock: '**PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context: 7B or 8B on 8 GB, 14B on 16 GB, 32B on 24 GB with a shortened context, 70B on 48 GB.** Scores are DeepSeek\'s own, not PromptQuorum tests.',
+    leadAnswerBlock: '**PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context: 7B/8B on 8 GB, 14B on 16 GB, 32B on 24 GB, 70B on 48 GB, the last two with a shortened context.** Scores are DeepSeek\'s, not PromptQuorum tests.',
     quickAnswerTop: {
       en: {
         question: 'Which DeepSeek-R1 distill is the best local reasoning model for my GPU?',
-        answer: '"Best" here means the largest distill whose Q4_K_M file fits your VRAM with room for context: 8 GB runs the 7B or 8B, 16 GB the 14B, 24 GB the 32B with a shortened context, and the 70B needs 48 GB. DeepSeek\'s R1-0528-Qwen3-8B card reports 86.0% on AIME 2024 for the 8B, against 76.0% for Qwen3-8B.',
+        answer: '"Best" here means the largest distill whose Q4_K_M file fits your VRAM with room for context: 8 GB runs the 7B or 8B, 16 GB the 14B, 24 GB the 32B and 48 GB the 70B, the last two with a shortened context. DeepSeek\'s R1-0528-Qwen3-8B card reports 86.0% on AIME 2024 for the 8B, against 76.0% for Qwen3-8B.',
         bullets: [
           '8 GB VRAM: DeepSeek-R1-Distill-Qwen-7B (55.5% AIME 2024 on DeepSeek\'s card, 4.7 GB file) or DeepSeek-R1-0528-Qwen3-8B (86.0%, 5.2 GB file)',
           '16 GB VRAM: DeepSeek-R1-Distill-Qwen-14B (69.7%, 9.0 GB file); a 32K context adds about 6.4 GB in a 16-bit cache (PromptQuorum calculation)',
           '24 GB VRAM: DeepSeek-R1-Distill-Qwen-32B (72.6%, 20 GB file); keep the context short, see the context note below',
-          '48 GB (two 24 GB cards or one 48 GB card): DeepSeek-R1-Distill-Llama-70B (70.0%, 43 GB file)',
+          '48 GB (two 24 GB cards or one 48 GB card): DeepSeek-R1-Distill-Llama-70B (70.0%, 43 GB file); a 16K 16-bit cache adds about 5.4 GB, so keep the context near 8K (PromptQuorum calculation)',
           'Scores are pass@1 values from DeepSeek\'s model cards; the cards use different settings and PromptQuorum did not rerun them',
           'This page ranks reasoning only; for coding, see the DeepSeek vs Qwen coding guide',
         ],
@@ -67,7 +67,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'On DeepSeek\'s card the 14B (69.7%) and 32B (72.6%) score above o1-mini (63.6%) on AIME 2024; OpenAI shut o1-mini down on October 27, 2025, so it is a historical reference.',
           'The 70B has the highest MATH-500, GPQA Diamond and LiveCodeBench scores of the six, but not the highest AIME 2024 score: that is the 32B.',
           'DeepSeek-R1-0528-Qwen3-8B reports 86.0% on AIME 2024 on its card, 10 points above Qwen3-8B (76.0%); on GPQA Diamond it lists 61.1% against 62.0%.',
-          'Context costs VRAM: Ollama defaults to 4k tokens below 24 GiB of VRAM, and a 32B file plus a 32K cache exceeds 24 GB (see the config tip).',
+          'Context costs VRAM: Ollama defaults to 4k tokens below 24 GiB of VRAM, a 32B file plus a 32K cache exceeds 24 GB, and a 70B file plus a 16K cache exceeds 48 GB (see the config tip).',
           'Every distill installs with one command, for example `ollama run deepseek-r1:14b`; DeepSeek recommends temperature 0.6 and, for the original distills, no system prompt.',
           'R1 is no longer DeepSeek\'s current generation (DeepSeek-V4 is); the R1 distills are separate open-weight releases that still run locally. This page ranks reasoning only; for coding, see the DeepSeek vs Qwen coding guide.',
         ],
@@ -76,7 +76,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: 'What Is a Local Reasoning Model?',
         content: [
-          '**A reasoning model is an LLM trained to produce an explicit chain-of-thought before its final answer, which makes it far stronger at math, logic, and multi-step problems than a standard chat model of the same size.** DeepSeek-R1 distills are reasoning models: they "think out loud" inside the response, checking and revising steps before committing to an answer.',
+          '**A reasoning model is an LLM trained to produce an explicit chain-of-thought before its final answer, which typically makes it stronger on math, logic and multi-step problems than a standard chat model (DeepSeek\'s R1 card lists GPT-4o-0513 at 9.3% on AIME 2024 against 63.6% for o1-mini).** DeepSeek-R1 distills are reasoning models: they "think out loud" inside the response, checking and revising steps before committing to an answer.',
           'The trade-off is latency and verbosity. A reasoning model spends extra tokens working through the problem, so a single answer can take several seconds and hundreds of tokens of visible reasoning. For a math proof or a logic puzzle that is exactly what you want; for a quick factual lookup it is wasted time.',
           'The distinction that trips people up: DeepSeek-V3 was a chat model and DeepSeek-R1 the reasoning model. They share architecture lineage but were tuned for different jobs, and both are now a previous generation; the V4-Flash model card lists three reasoning-effort modes (Non-think, Think High, Think Max) in one model. For step-by-step problem solving on your own hardware, the R1 distills remain the practical route. PromptQuorum explains what the distillation keeps and loses in [DeepSeek-R1 vs the Distills](/power-local-llm/deepseek-r1-vs-distills-explained-2026).',
           '**Update:** DeepSeek\'s current generation is DeepSeek-V4 (Flash and Pro), released as open weights under the MIT license (preview: April 24, 2026). DeepSeek\'s API now serves V4: the deepseek-chat (V3-generation) and deepseek-reasoner (R1-generation) aliases were announced as fully retired after July 24, 2026. The R1 distills are separate open-weight releases that were not part of that notice, and they still run locally. V4 itself is not a consumer-GPU model: V4-Pro has 1.6T total parameters (49B active) and the original V4-Flash 284B (13B active), so even at 4-bit precision (parameter count × 0.5 byte) the weights alone need roughly 140 GB (Flash) to 800 GB (Pro), and DeepSeek\'s model cards list no GPU requirement. For reasoning on a single consumer GPU, the distills remain the practical pick.',
@@ -85,11 +85,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'A local reasoning model is an LLM that writes an explicit chain-of-thought before answering, making it stronger at math and logic than a same-size chat model.',
+            text: 'A local reasoning model is an LLM that writes an explicit chain-of-thought before answering, which typically makes it stronger at math and logic than a standard chat model.',
           },
           {
             type: 'plain-terms',
-            text: 'Think of a reasoning model as a student who shows their work. It is slower and writes more, but it gets multi-step problems right far more often than a model that blurts out an answer.',
+            text: 'Think of a reasoning model as a student who shows their work. It is slower and writes more, but it typically gets multi-step problems right more often than a model that blurts out an answer.',
           },
         ],
       },
@@ -105,11 +105,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Distill': 'DeepSeek-R1-Distill-Llama-8B', 'Base model': 'Llama-3.1-8B', 'File (Q4_K_M)': '~4.9 GB', 'VRAM tier': '8 GB', 'Licence': 'MIT (base: Llama 3.1 licence)' },
           { 'Distill': 'DeepSeek-R1-Distill-Qwen-14B', 'Base model': 'Qwen2.5-14B', 'File (Q4_K_M)': '~9.0 GB', 'VRAM tier': '16 GB', 'Licence': 'MIT (base: Apache 2.0)' },
           { 'Distill': 'DeepSeek-R1-Distill-Qwen-32B', 'Base model': 'Qwen2.5-32B', 'File (Q4_K_M)': '~20 GB', 'VRAM tier': '24 GB (short context)', 'Licence': 'MIT (base: Apache 2.0)' },
-          { 'Distill': 'DeepSeek-R1-Distill-Llama-70B', 'Base model': 'Llama-3.3-70B-Instruct', 'File (Q4_K_M)': '~43 GB', 'VRAM tier': '48 GB', 'Licence': 'MIT (base: Llama 3.3 licence)' },
+          { 'Distill': 'DeepSeek-R1-Distill-Llama-70B', 'Base model': 'Llama-3.3-70B-Instruct', 'File (Q4_K_M)': '~43 GB', 'VRAM tier': '48 GB (short context)', 'Licence': 'MIT (base: Llama 3.3 licence)' },
         ],
         note: 'On Ollama, the `deepseek-r1:8b` tag is DeepSeek-R1-0528-Qwen3-8B (5.2 GB, MIT, Qwen3-8B-Base); the Llama 8B distill is `deepseek-r1:8b-llama-distill-q4_K_M` (4.9 GB). Licences are as stated on DeepSeek\'s model cards; read the cards and the base-model licences before commercial use. This is not legal advice.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'DeepSeek-R1 distill VRAM tiers: 1.5B fits 4 GB or CPU, 7B and 8B need 8 GB, 14B needs 16 GB, 32B needs 24 GB with a short context, and 70B needs 48 GB across two GPUs.',
+        imageCaption: 'DeepSeek-R1 distill VRAM tiers: 1.5B fits 4 GB or CPU, 7B and 8B need 8 GB, 14B needs 16 GB, 32B needs 24 GB with a short context, and 70B needs 48 GB across two GPUs with a short context.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -134,14 +134,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'DeepSeek-R1 Distills Ranked by Hardware Tier',
-        content: 'The ranking criterion is the largest official distill whose Q4_K_M file fits the VRAM tier with room left for context. More parameters usually help reasoning only while the model stays in VRAM; spilling into system RAM slows generation sharply, and `ollama ps` shows the CPU/GPU split. Prices are used US sales read on December 23, 2026 (see the buying FAQ); context sizing is in the config tip below.',
+        content: 'The ranking criterion is the largest official distill whose Q4_K_M file fits the VRAM tier with room left for context. More parameters usually help reasoning only while the model stays in VRAM; spilling into system RAM slows generation sharply, and `ollama ps` shows the CPU/GPU split. Prices are US sales read on December 23, 2026: used for the RTX 3060, 3090 and 4090, new for the RTX 4060 Ti 16GB (see the buying FAQ); context sizing is in the config tip below.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'GPU tier to DeepSeek-R1 distill match: 8 GB runs the 7B (55.5% AIME 2024 on DeepSeek\'s card), 16 GB the 14B (69.7%), 24 GB the 32B (72.6%) with a short context, and 48 GB the 70B (70.0%).',
+        imageCaption: 'GPU tier to DeepSeek-R1 distill match: 8 GB runs the 7B (55.5% AIME 2024 on DeepSeek\'s card), 16 GB the 14B (69.7%), 24 GB the 32B (72.6%) with a short context, and 48 GB the 70B (70.0%) with a short context.',
         rankedItems: [
           {
             rank: 1,
             title: '8 GB VRAM → DeepSeek-R1-Distill-Qwen-7B (RTX 3060 12GB)',
-            content: 'The 7B distill is the entry point for local reasoning: a 4.7 GB file at Q4_K_M and 55.5% on AIME 2024 on DeepSeek\'s model card. A 32K cache adds about 1.9 GB (PromptQuorum calculation), so it fits 8 GB with room to spare. The RTX 3060 12GB is an example card: InsiderLLM reports a used median of $330 (209 eBay US sold listings, November 17-26, 2026, excluding shipping). Command: `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) is the newer alternative on the same card.',
+            content: 'The 7B distill is the entry point for local reasoning: a 4.7 GB file at Q4_K_M and 55.5% on AIME 2024 on DeepSeek\'s model card. A 32K cache adds about 1.9 GB (PromptQuorum calculation), so it fits 8 GB with room to spare. The RTX 3060 12GB is an example card: [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) reports a used median of $330 (209 eBay US sold listings, November 17-26, 2026, excluding shipping). Command: `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) is the newer alternative on the same card.',
             affiliateLinks: [
               { label: 'RTX 3060 12GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'RTX 3060 12GB on Newegg (product link · disclosed)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: '16 GB VRAM → DeepSeek-R1-Distill-Qwen-14B (RTX 4060 Ti 16GB)',
-            content: 'DeepSeek\'s card lists the 14B distill at 69.7% (AIME 2024) and 93.9% (MATH-500), above o1-mini\'s 63.6% and 90.0% in the same table. The file is 9.0 GB; a 32K 16-bit cache adds about 6.4 GB (PromptQuorum calculation), so 32K fills most of a 16 GB card and 16K is the safer setting. The RTX 4060 Ti 16GB is an example card: InsiderLLM describes used prices as stable at about $430-450 (tracker page read December 23, 2026). Command: `ollama run deepseek-r1:14b`.',
+            content: 'DeepSeek\'s card lists the 14B distill at 69.7% (AIME 2024) and 93.9% (MATH-500), above o1-mini\'s 63.6% and 90.0% in the same table. The file is 9.0 GB; a 32K 16-bit cache adds about 6.4 GB (PromptQuorum calculation), so 32K fills most of a 16 GB card and 16K is the safer setting. The RTX 4060 Ti 16GB is an example card: [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) lists it at about $449 new (page read December 23, 2026). Command: `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'RTX 4060 Ti 16GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'RTX 4060 Ti 16GB on Newegg (product link · disclosed)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: '24 GB VRAM → DeepSeek-R1-Distill-Qwen-32B (used RTX 3090 or RTX 4090)',
-            content: 'The 32B distill has the highest AIME 2024 score of the six on DeepSeek\'s card (72.6%) and is listed above o1-mini on AIME 2024, MATH-500, GPQA Diamond and LiveCodeBench. The 20 GB file plus a 32K cache (about 8.6 GB, PromptQuorum calculation) exceeds 24 GB, so shorten the context to about 8K tokens, or about 16K with a q8_0 cache. InsiderLLM reports used medians of $1,650 for the RTX 3090 (225 eBay US sold listings, November 13-23, 2026) and $2,860 for the RTX 4090 (216 listings, October 2026); both have 24 GB. Command: `ollama run deepseek-r1:32b`.',
+            content: 'The 32B distill has the highest AIME 2024 score of the six on DeepSeek\'s card (72.6%) and is listed above o1-mini on AIME 2024, MATH-500, GPQA Diamond and LiveCodeBench. The 20 GB file plus a 32K cache (about 8.6 GB, PromptQuorum calculation) exceeds 24 GB, so shorten the context to about 8K tokens, or about 16K with a q8_0 cache. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) reports a used median of $1,650 for the RTX 3090 (225 eBay US sold listings, November 13-23, 2026) and $2,860 for the RTX 4090 (216 listings, October 2026, per its [GPU price page](https://insiderllm.com/guides/nvidia-gpu-prices-rising/); its 3090 guide now lists about $3,000 used); both have 24 GB. Command: `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB on eBay (product link · disclosed)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'RTX 4090 24GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 GB → DeepSeek-R1-Distill-Llama-70B (two 24 GB GPUs or one 48 GB card)',
-            content: 'On DeepSeek\'s cards the 70B distill has the highest MATH-500 (94.5%), GPQA Diamond (65.2%) and LiveCodeBench (57.5%) scores of the six, but not the highest AIME 2024 score (70.0%, against 72.6% for the 32B). The 43 GB file does not fit one 24 GB card: use two 24 GB GPUs (for example two used RTX 3090) or one 48 GB workstation card, with the cache on top. Command: `ollama run deepseek-r1:70b`. It is worth it mainly when the extra MATH-500 and GPQA points matter for your task.',
+            content: 'On DeepSeek\'s cards the 70B distill has the highest MATH-500 (94.5%), GPQA Diamond (65.2%) and LiveCodeBench (57.5%) scores of the six, but not the highest AIME 2024 score (70.0%, against 72.6% for the 32B). The 43 GB file does not fit one 24 GB card: use two 24 GB GPUs (for example two used RTX 3090) or one 48 GB workstation card, with the cache on top. A 16-bit cache for the 70B is about 0.33 MB per token (PromptQuorum calculation from config.json), about 5.4 GB at 16K tokens, so on 48 GB keep the context near 8K or use a q8_0 cache. Command: `ollama run deepseek-r1:70b`. It is worth it mainly when the extra MATH-500 and GPQA points matter for your task.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB (dual-GPU build) on eBay (product link · disclosed)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: 'When Should You NOT Use a Reasoning Model?',
-        content: '**Avoid a reasoning model when the task is not a reasoning task — they are slower, more verbose, and no more accurate on simple retrieval or chat.** Use a standard chat model like Llama 3.3 instead.',
+        content: '**Avoid a reasoning model when the task is not a reasoning task — they are slower and more verbose, and the extra reasoning may add little on simple retrieval or chat.** Use a standard chat model like Llama 3.3 instead.',
         items: [
           'Avoid for quick factual lookups — the visible chain-of-thought wastes tokens and time on answers a chat model returns instantly.',
           'Avoid for open-ended conversation — reasoning models are tuned for problems with a correct answer, not dialogue.',
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DeepSeek\'s R1 model card recommends a temperature of 0.5-0.7 (0.6 suggested) and, for R1 and its distills, no system prompt: put every instruction in the user prompt.** The card says this avoids endless repetition and incoherent output. For math, it suggests adding "Please reason step by step, and put your final answer within \\boxed{}" to the prompt. DeepSeek\'s R1-0528 card says R1-0528 supports system prompts, so check the card of the exact model you run.',
           'Context is the second setting that matters. Ollama\'s default context length depends on VRAM: 4k tokens below 24 GiB, 32k from 24 to 48 GiB and 256k above (Ollama docs). A long reasoning trace can run past 4k tokens, and DeepSeek\'s evaluations allowed up to 32,768 generated tokens; set `OLLAMA_CONTEXT_LENGTH` to change it, for example `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`.',
-          'Every token also takes cache memory. PromptQuorum calculated it from each model\'s config.json for a 16-bit cache: about 57 kB per token for the 7B (1.9 GB at 32K tokens), 197 kB for the 14B (6.4 GB) and 262 kB for the 32B (8.6 GB). Setting `OLLAMA_KV_CACHE_TYPE=q8_0` roughly halves the cache (Ollama FAQ; it needs Flash Attention).',
+          'Every token also takes cache memory. PromptQuorum calculated it from each model\'s config.json for a 16-bit cache: about 57 kB per token for the 7B (1.9 GB at 32K tokens), 197 kB for the 14B (6.4 GB), 262 kB for the 32B (8.6 GB) and 328 kB for the 70B (10.7 GB). Setting `OLLAMA_KV_CACHE_TYPE=q8_0` roughly halves the cache (Ollama FAQ; it needs Flash Attention).',
         ],
         note: 'The temperature and system-prompt advice comes from the DeepSeek-R1 card and covers the six original distills; check the model card of DeepSeek-R1-0528-Qwen3-8B before reusing it. Cache sizes are calculations, not measurements.',
       },
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '16 GB GPU → DeepSeek-R1-Distill-Qwen-14B (the largest that fits with a 16K context)',
             '24 GB GPU → DeepSeek-R1-Distill-Qwen-32B (shorten the context or use a q8_0 cache)',
             '8 GB GPU → DeepSeek-R1-0528-Qwen3-8B or the 7B distill',
-            '48 GB (two GPUs or one workstation card) → DeepSeek-R1-Distill-Llama-70B',
+            '48 GB (two GPUs or one workstation card) → DeepSeek-R1-Distill-Llama-70B (shorten the context to about 8K or use a q8_0 cache)',
           ],
           cloudIf: [
             'You need reasoning beyond any distill → compare against GPT-6.2 Sol, Claude or Gemini via PromptQuorum',
@@ -268,17 +268,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'Is DeepSeek-R1 still DeepSeek\'s current model?', a: 'No. DeepSeek\'s current generation is DeepSeek-V4 (Flash and Pro). The deepseek-reasoner (R1-generation) and deepseek-chat (V3-generation) API aliases were announced as fully retired after July 24, 2026. The open-weight R1 distills are separate releases, were not part of that notice, and still run locally with Ollama.' },
-          { q: 'Can I run the full 671B DeepSeek-R1 locally?', a: 'No. The full DeepSeek-R1 is a 671B-parameter Mixture-of-Experts model (~37B active per token) and needs roughly 376–404 GB of VRAM at Q4 — datacenter hardware only. At home you run one of its distills (1.5B to 70B). An Unsloth 1.58-bit build (~131 GB) exists but runs at around 0.3 tokens/second, which is a curiosity rather than a usable setup.' },
+          { q: 'Can I run the full 671B DeepSeek-R1 locally?', a: 'No. The full DeepSeek-R1 is a 671B-parameter Mixture-of-Experts model (~37B active per token), and its Ollama file at the default Q4 setting is 404 GB, so it needs datacenter hardware. At home you run one of its distills (1.5B to 70B). [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) lists a 1.58-bit dynamic quantization of the full model (131 GB in its comparison table, 140 GB in the file listing); speed depends on the hardware and PromptQuorum has not measured it.' },
           { q: 'Which DeepSeek-R1 distill should I run?', a: 'It depends on your VRAM. PromptQuorum\'s criterion is the largest distill that fits with room for context: on 16 GB that is the 14B, on 24 GB the 32B with a shortened context. DeepSeek\'s card lists the 32B at 72.6% on AIME 2024, against 69.7% for the 14B and 63.6% for o1-mini.' },
           { q: 'What is the newest small DeepSeek reasoning model?', a: 'DeepSeek-R1-0528-Qwen3-8B: R1-0528 traces distilled onto Qwen3-8B-Base. DeepSeek\'s card reports 86.0% on AIME 2024 against 76.0% for Qwen3-8B (10 points more) and 61.1% against 62.0% on GPQA Diamond. The Ollama file is 5.2 GB, so it fits an 8 GB card with a short context.' },
           { q: 'Does DeepSeek-V4 replace the R1 distills for local reasoning on one GPU?', a: 'No. DeepSeek-V4 (Flash and Pro) is DeepSeek\'s current generation and ships as MIT-licensed open weights, but it is far too large for one consumer GPU: V4-Pro has 1.6T parameters (49B active) and the original V4-Flash 284B (13B active), so the weights alone need roughly 140–800 GB even at 4-bit precision. For local reasoning on one card, the R1 distills on this page remain the practical choice; V4 is for multi-GPU or datacenter hardware, or for DeepSeek\'s hosted API.' },
-          { q: 'Is the comparison with OpenAI o1-mini still meaningful?', a: 'As a fixed reference, yes: DeepSeek\'s published scores are unchanged, for example 63.6% on AIME 2024 for o1-mini against 72.6% for the 32B distill. As a live comparison, no: OpenAI\'s deprecations page lists o1-mini as shut down on October 27, 2025. OpenAI\'s current model IDs include gpt-6-luna and gpt-6.2-sol; for a current reference, run the same prompt on one of them.' },
-          { q: 'How much VRAM does each distill need?', a: 'The Ollama files at the default Q4_K_M are 1.1 GB (1.5B), 4.7 GB (7B), 5.2 GB (8B, R1-0528-Qwen3-8B), 9.0 GB (14B), 20 GB (32B) and 43 GB (70B). Add the context cache on top: about 1.9 GB for the 7B, 6.4 GB for the 14B and 8.6 GB for the 32B at 32K tokens (PromptQuorum calculation). The 8-bit 8B file is 8.9 GB and FP16 is 16 GB.' },
-          { q: 'Is DeepSeek-R1 good at coding?', a: 'This guide ranks reasoning (math, logic, multi-step) only. For code generation, the trade-offs are different — see our dedicated comparison at /power-local-llm/deepseek-vs-qwen-coding-local-2026 rather than choosing a reasoning distill for coding throughput.' },
+          { q: 'Is the comparison with OpenAI o1-mini still meaningful?', a: 'As a fixed reference, yes: DeepSeek\'s published scores are unchanged, for example 63.6% on AIME 2024 for o1-mini against 72.6% for the 32B distill. As a live comparison, no: [OpenAI\'s deprecations page](https://developers.openai.com/api/docs/deprecations) lists o1-mini as shut down on October 27, 2025. OpenAI\'s current model IDs include gpt-6-luna and gpt-6.2-sol; for a current reference, run the same prompt on one of them.' },
+          { q: 'How much VRAM does each distill need?', a: 'The [Ollama files](https://ollama.com/library/deepseek-r1/tags) at the default Q4_K_M are 1.1 GB (1.5B), 4.7 GB (7B), 5.2 GB (8B, R1-0528-Qwen3-8B), 9.0 GB (14B), 20 GB (32B) and 43 GB (70B). Add the context cache on top: about 1.9 GB for the 7B, 6.4 GB for the 14B and 8.6 GB for the 32B at 32K tokens (PromptQuorum calculation). The 8-bit 8B file is 8.9 GB and FP16 is 16 GB.' },
+          { q: 'Is DeepSeek-R1 good at coding?', a: 'This guide ranks reasoning (math, logic, multi-step) only. For code generation, the trade-offs are different — see the [DeepSeek vs Qwen coding comparison](/power-local-llm/deepseek-vs-qwen-coding-local-2026) rather than choosing a reasoning distill for coding throughput.' },
           { q: 'What is the difference between DeepSeek-V3 and DeepSeek-R1?', a: 'DeepSeek-V3 (December 2024) is a chat model tuned for conversation; DeepSeek-R1 (January 2025) is a reasoning model that produces an explicit chain-of-thought before answering. Both are now a previous generation: DeepSeek-V4 offers reasoning-effort modes (Non-think, Think High, Think Max, per the V4-Flash model card) in one model family. For local math and logic work on a consumer GPU, use an R1 distill.' },
           { q: 'Why does my DeepSeek-R1 distill loop or produce gibberish?', a: 'Often a configuration issue. Set temperature to 0.6 (0.5-0.7 is fine) and, for the original distills, remove any system prompt and put all instructions in the user message; DeepSeek\'s card says this avoids endless repetition and incoherent output. A context window shorter than the reasoning trace can also cut the answer off, so raise `OLLAMA_CONTEXT_LENGTH` if VRAM allows.' },
           { q: 'Which licences do the distills carry?', a: 'DeepSeek\'s model cards state that the DeepSeek-R1 repository and weights are MIT-licensed, and that each distill derives from a base model with its own licence: Qwen2.5 (Apache 2.0) for the Qwen-based models, Llama 3.1 for the 8B and Llama 3.3 for the 70B. DeepSeek-R1-0528-Qwen3-8B is MIT-licensed on its card. Read the cards and licence texts before commercial use; this is not legal advice.' },
-          { q: 'Which GPU should I buy for local reasoning: RTX 4060 Ti 16GB, used RTX 3090 or RTX 4090?', a: 'Choose by VRAM first: 16 GB runs the 14B, 24 GB the 32B with a shortened context. InsiderLLM reports used prices (read December 23, 2026): about $430-450 for the RTX 4060 Ti 16GB, a median of $1,650 for the RTX 3090 (eBay US sold listings, November 2026) and $2,860 for the RTX 4090 (October 2026). The 3090 and 4090 both have 24 GB, so the 32B tier costs less on the 3090; prices move, so check current listings.' },
+          { q: 'Which GPU should I buy for local reasoning: RTX 4060 Ti 16GB, used RTX 3090 or RTX 4090?', a: 'Choose by VRAM first: 16 GB runs the 14B, 24 GB the 32B with a shortened context. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) reports (pages read December 23, 2026): about $449 new for the RTX 4060 Ti 16GB, a used median of $1,650 for the RTX 3090 (eBay US sold listings, November 2026) and, on its [GPU price page](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), a used median of $2,860 for the RTX 4090 (October 2026; its 3090 guide now lists about $3,000). The 3090 and 4090 both have 24 GB, so the 32B tier costs less on the 3090; prices move, so check current listings.' },
           { q: 'Should I run an R1 distill or Qwen3 for local reasoning?', a: 'DeepSeek\'s R1-0528-Qwen3-8B card lists AIME 2024 scores of 86.0% for R1-0528-Qwen3-8B, 76.0% for Qwen3-8B and 81.4% for Qwen3-32B, and GPQA Diamond scores of 61.1%, 62.0% and 68.4%. These are developer-reported numbers from one card, and the Qwen3 models on Ollama list a 40K context against 128K for the distills. Neither family is better on every task, so test both on your own prompts.' },
           { q: 'Are there Japanese or Korean fine-tunes of the R1 distills?', a: 'Yes, two examples on Hugging Face: `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`, a Japanese fine-tune of the 14B distill (MIT, per its card), and `OLAIR/ko-r1-7b-v2.0.3`, a fine-tune of the 7B distill on Korean reasoning data (MIT). The OLAIR card warns that the model "is still vulnerable to Korean-related inputs, leading to endless loops of thinking". PromptQuorum has not run either model.' },
           { q: 'Can I run the distills without a terminal?', a: 'Yes. LM Studio\'s DeepSeek-R1 post lists the 1.5B, 7B, 8B, 14B, 32B and 70B distills, says 16 GB of RAM is enough for the 7B or 8B, and shows the reasoning in a collapsible section. Search for the model in the app, download a Q4 build and set the same temperature (0.6). Menu labels may differ by app version and display language.' },
@@ -303,7 +303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Update Log',
         items: [
           'Published 2026-06-19. Next review due 2027-06-23 (semi-annual freshness tier).',
-          'Sources read on December 23, 2026: DeepSeek model cards (DeepSeek-R1 and DeepSeek-R1-0528-Qwen3-8B), the Ollama library and documentation, OpenAI\'s deprecations page and InsiderLLM\'s GPU price pages.',
+          'Sources read on December 23, 2026: the DeepSeek model cards ([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) and [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)), the [Ollama library tags page](https://ollama.com/library/deepseek-r1/tags) and documentation, [OpenAI\'s deprecations page](https://developers.openai.com/api/docs/deprecations), [Unsloth\'s DeepSeek-R1-GGUF page](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) and InsiderLLM\'s GPU pages ([GPU prices](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) and [used RTX 3090 guide](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           'This version states the ranking criterion up front, lists DeepSeek\'s own scores for all six distills plus the 8B, adds Ollama context defaults and cache sizes, and dates each price.',
         ],
       },
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-de.webp',
-    title: 'Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking',
+    title: 'Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 nach VRAM geordnet',
     seoTitle: 'Bestes lokales Reasoning-Modell 2026: DeepSeek-R1',
     intro: 'Das vollständige DeepSeek-R1 mit 671B braucht Rechenzentrums-Hardware, daher bedeutet lokale Nutzung einen seiner sechs offiziellen Distills (1,5B bis 70B) oder DeepSeek-R1-0528-Qwen3-8B. PromptQuorum ordnet sie nach einem einzigen Kriterium: das größte Modell, dessen Q4_K_M-Datei in die jeweilige VRAM-Stufe passt und noch Platz für Kontext lässt. Pro Stufe stehen die von DeepSeek veröffentlichten Werte, der Ollama-Befehl und Beispiel-GPUs.',
     metaDescription: 'DeepSeek-R1-Distills nach VRAM-Bedarf geordnet: 7B auf 8 GB, 14B auf 16 GB, 32B auf 24 GB. AIME-Werte von DeepSeek, Ollama-Befehle und GPU-Preise.',
@@ -332,16 +332,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['bestes lokales reasoning-modell', 'deepseek r1 distill', 'deepseek r1 lokal', 'lokales reasoning-modell gpu', 'r1-0528-qwen3-8b'],
     ctaText: 'Sie betreiben einen DeepSeek-R1-Distill lokal? Schicken Sie denselben Reasoning-Prompt mit PromptQuorum in einem Zug an Ihr lokales Modell und an GPT-6.2 Sol, Claude und Gemini – und sehen Sie genau, wo der Distill an das Reasoning der Spitzenmodelle heranreicht und wo er zurückfällt.',
-    leadAnswerBlock: '**PromptQuorum ordnet DeepSeek-R1-Distills nach dem größten, der bei Q4_K_M mit Platz für Kontext in Ihren VRAM passt: 7B oder 8B auf 8 GB, 14B auf 16 GB, 32B auf 24 GB mit verkürztem Kontext, 70B auf 48 GB.** Die Werte stammen von DeepSeek, nicht aus PromptQuorum-Tests.',
+    leadAnswerBlock: '**PromptQuorum ordnet DeepSeek-R1-Distills nach dem größten, der bei Q4_K_M mit Platz für Kontext in Ihren VRAM passt: 7B/8B auf 8 GB, 14B auf 16 GB, 32B auf 24 GB, 70B auf 48 GB, die letzten beiden mit verkürztem Kontext.** Die Werte stammen von DeepSeek, nicht aus PromptQuorum-Tests.',
     quickAnswerTop: {
       de: {
         question: 'Welcher DeepSeek-R1-Distill ist das beste lokale Reasoning-Modell für meine GPU?',
-        answer: '„Am besten“ heißt hier: der größte Distill, dessen Q4_K_M-Datei mit Platz für Kontext in Ihren VRAM passt: 8 GB tragen den 7B oder 8B, 16 GB den 14B, 24 GB den 32B mit verkürztem Kontext, und der 70B braucht 48 GB. Die Karte von DeepSeek-R1-0528-Qwen3-8B nennt für den 8B 86,0 % bei AIME 2024, für Qwen3-8B 76,0 %.',
+        answer: '„Am besten“ heißt hier: der größte Distill, dessen Q4_K_M-Datei mit Platz für Kontext in Ihren VRAM passt: 8 GB tragen den 7B oder 8B, 16 GB den 14B, 24 GB den 32B und 48 GB den 70B, die letzten beiden mit verkürztem Kontext. Die Karte von DeepSeek-R1-0528-Qwen3-8B nennt für den 8B 86,0 % bei AIME 2024, für Qwen3-8B 76,0 %.',
         bullets: [
           '8 GB VRAM: DeepSeek-R1-Distill-Qwen-7B (55,5 % AIME 2024 laut DeepSeek-Karte, Datei 4,7 GB) oder DeepSeek-R1-0528-Qwen3-8B (86,0 %, Datei 5,2 GB)',
           '16 GB VRAM: DeepSeek-R1-Distill-Qwen-14B (69,7 %, Datei 9,0 GB); 32K Kontext fügen in einem 16-Bit-Cache etwa 6,4 GB hinzu (Berechnung von PromptQuorum)',
           '24 GB VRAM: DeepSeek-R1-Distill-Qwen-32B (72,6 %, Datei 20 GB); halten Sie den Kontext kurz, siehe Kontext-Hinweis unten',
-          '48 GB (zwei 24-GB-Karten oder eine 48-GB-Karte): DeepSeek-R1-Distill-Llama-70B (70,0 %, Datei 43 GB)',
+          '48 GB (zwei 24-GB-Karten oder eine 48-GB-Karte): DeepSeek-R1-Distill-Llama-70B (70,0 %, Datei 43 GB); ein 16K-Cache mit 16 Bit fügt etwa 5,4 GB hinzu, halten Sie den Kontext also bei etwa 8K (Berechnung von PromptQuorum)',
           'Die Werte sind pass@1-Werte aus den DeepSeek-Modellkarten; die Karten nutzen unterschiedliche Einstellungen, PromptQuorum hat sie nicht erneut gemessen',
           'Diese Seite bewertet ausschließlich Reasoning; für Coding siehe den DeepSeek-vs-Qwen-Coding-Leitfaden',
         ],
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Auf der Karte von DeepSeek liegen der 14B (69,7 %) und der 32B (72,6 %) bei AIME 2024 über o1-mini (63,6 %); OpenAI hat o1-mini am 27. Oktober 2025 abgeschaltet, es ist also ein historischer Referenzwert.',
           'Der 70B hat die höchsten Werte bei MATH-500, GPQA Diamond und LiveCodeBench der sechs, aber nicht bei AIME 2024: Dort liegt der 32B vorn.',
           'DeepSeek-R1-0528-Qwen3-8B nennt auf seiner Karte 86,0 % bei AIME 2024, 10 Punkte über Qwen3-8B (76,0 %); bei GPQA Diamond stehen 61,1 % gegen 62,0 %.',
-          'Kontext kostet VRAM: Ollama nutzt unter 24 GiB VRAM standardmäßig 4k Tokens, und eine 32B-Datei plus ein 32K-Cache übersteigt 24 GB (siehe Konfigurations-Profitipp).',
+          'Kontext kostet VRAM: Ollama nutzt unter 24 GiB VRAM standardmäßig 4k Tokens, und eine 32B-Datei plus ein 32K-Cache übersteigt 24 GB, eine 70B-Datei plus ein 16K-Cache übersteigt 48 GB (siehe Konfigurations-Profitipp).',
           'Jeder Distill installiert sich mit einem Befehl, zum Beispiel `ollama run deepseek-r1:14b`; DeepSeek empfiehlt Temperatur 0,6 und für die ursprünglichen Distills keinen System-Prompt.',
           'R1 ist nicht mehr die aktuelle Generation von DeepSeek (das ist DeepSeek-V4); die R1-Distills sind eigenständige Open-Weight-Releases und laufen weiterhin lokal. Diese Seite bewertet ausschließlich Reasoning; für Coding siehe den DeepSeek-vs-Qwen-Coding-Leitfaden.',
         ],
@@ -381,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: 'Was ist ein lokales Reasoning-Modell?',
         content: [
-          '**Ein Reasoning-Modell ist ein LLM, das darauf trainiert ist, vor seiner endgültigen Antwort eine explizite Gedankenkette (Chain-of-Thought) zu erzeugen, was es bei Mathe, Logik und mehrstufigen Problemen weit stärker macht als ein Standard-Chat-Modell gleicher Größe.** DeepSeek-R1-Distills sind Reasoning-Modelle: Sie „denken laut" innerhalb der Antwort, prüfen und überarbeiten Schritte, bevor sie sich auf eine Antwort festlegen.',
+          '**Ein Reasoning-Modell ist ein LLM, das darauf trainiert ist, vor seiner endgültigen Antwort eine explizite Gedankenkette (Chain-of-Thought) zu erzeugen, was es bei Mathe, Logik und mehrstufigen Problemen typischerweise stärker macht als ein Standard-Chat-Modell (die R1-Karte von DeepSeek nennt für GPT-4o-0513 9,3 % bei AIME 2024, für o1-mini 63,6 %).** DeepSeek-R1-Distills sind Reasoning-Modelle: Sie „denken laut" innerhalb der Antwort, prüfen und überarbeiten Schritte, bevor sie sich auf eine Antwort festlegen.',
           'Der Kompromiss sind Latenz und Wortfülle. Ein Reasoning-Modell verbraucht zusätzliche Tokens, um das Problem durchzuarbeiten, sodass eine einzelne Antwort mehrere Sekunden und Hunderte Tokens sichtbares Reasoning dauern kann. Für einen mathematischen Beweis oder ein Logikrätsel ist genau das gewünscht; für eine schnelle Faktenabfrage ist es verschwendete Zeit.',
           'Die Unterscheidung, über die Menschen stolpern: DeepSeek-V3 war ein Chat-Modell, DeepSeek-R1 das Reasoning-Modell. Sie teilen sich eine Architektur-Abstammung, waren aber für unterschiedliche Aufgaben abgestimmt, und beide gehören inzwischen zur Vorgängergeneration; die Modellkarte von V4-Flash nennt drei Reasoning-Stufen (Non-think, Think High, Think Max) in einem Modell. Für schrittweises Problemlösen auf eigener Hardware bleiben die R1-Distills der praktische Weg. PromptQuorum erklärt, was die Distillation behält und verliert, in [DeepSeek-R1 vs. die Distills](/de/power-local-llm/deepseek-r1-vs-distills-explained-2026).',
           '**Update:** Die aktuelle Generation von DeepSeek ist DeepSeek-V4 (Flash und Pro), veröffentlicht als Open Weights unter MIT-Lizenz (Preview: 24. April 2026). Die DeepSeek-API liefert jetzt V4: Die Aliase deepseek-chat (V3-Generation) und deepseek-reasoner (R1-Generation) wurden als nach dem 24. Juli 2026 vollständig abgeschaltet angekündigt. Die R1-Distills sind eigenständige Open-Weight-Releases, waren nicht Teil dieser Ankündigung und laufen weiterhin lokal. V4 selbst ist kein Modell für Consumer-GPUs: V4-Pro hat 1,6T Parameter insgesamt (49B aktiv), das ursprüngliche V4-Flash 284B (13B aktiv). Selbst bei 4-Bit-Präzision (Parameterzahl × 0,5 Byte) benötigen allein die Gewichte grob 140 GB (Flash) bis 800 GB (Pro); die Modellkarten von DeepSeek nennen keine GPU-Anforderung. Für Reasoning auf einer einzelnen Consumer-GPU bleiben die Distills die praktische Wahl.',
@@ -390,11 +390,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Ein lokales Reasoning-Modell ist ein LLM, das vor dem Antworten eine explizite Gedankenkette schreibt, was es bei Mathe und Logik stärker macht als ein Chat-Modell gleicher Größe.',
+            text: 'Ein lokales Reasoning-Modell ist ein LLM, das vor dem Antworten eine explizite Gedankenkette schreibt, was es bei Mathe und Logik typischerweise stärker macht als ein Standard-Chat-Modell.',
           },
           {
             type: 'plain-terms',
-            text: 'Stellen Sie sich ein Reasoning-Modell wie einen Schüler vor, der seinen Rechenweg zeigt. Es ist langsamer und schreibt mehr, aber es löst mehrstufige Probleme weit häufiger korrekt als ein Modell, das eine Antwort einfach herausplatzt.',
+            text: 'Stellen Sie sich ein Reasoning-Modell wie einen Schüler vor, der seinen Rechenweg zeigt. Es ist langsamer und schreibt mehr, aber es löst mehrstufige Probleme typischerweise häufiger korrekt als ein Modell, das eine Antwort einfach herausplatzt.',
           },
         ],
       },
@@ -410,11 +410,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Distill': 'DeepSeek-R1-Distill-Llama-8B', 'Basismodell': 'Llama-3.1-8B', 'Datei (Q4_K_M)': '~4,9 GB', 'VRAM-Stufe': '8 GB', 'Lizenz': 'MIT (Basis: Llama-3.1-Lizenz)' },
           { 'Distill': 'DeepSeek-R1-Distill-Qwen-14B', 'Basismodell': 'Qwen2.5-14B', 'Datei (Q4_K_M)': '~9,0 GB', 'VRAM-Stufe': '16 GB', 'Lizenz': 'MIT (Basis: Apache 2.0)' },
           { 'Distill': 'DeepSeek-R1-Distill-Qwen-32B', 'Basismodell': 'Qwen2.5-32B', 'Datei (Q4_K_M)': '~20 GB', 'VRAM-Stufe': '24 GB (kurzer Kontext)', 'Lizenz': 'MIT (Basis: Apache 2.0)' },
-          { 'Distill': 'DeepSeek-R1-Distill-Llama-70B', 'Basismodell': 'Llama-3.3-70B-Instruct', 'Datei (Q4_K_M)': '~43 GB', 'VRAM-Stufe': '48 GB', 'Lizenz': 'MIT (Basis: Llama-3.3-Lizenz)' },
+          { 'Distill': 'DeepSeek-R1-Distill-Llama-70B', 'Basismodell': 'Llama-3.3-70B-Instruct', 'Datei (Q4_K_M)': '~43 GB', 'VRAM-Stufe': '48 GB (kurzer Kontext)', 'Lizenz': 'MIT (Basis: Llama-3.3-Lizenz)' },
         ],
         note: 'In Ollama ist der Tag `deepseek-r1:8b` DeepSeek-R1-0528-Qwen3-8B (5,2 GB, MIT, Qwen3-8B-Base); der Llama-8B-Distill ist `deepseek-r1:8b-llama-distill-q4_K_M` (4,9 GB). Die Lizenzen entsprechen den Angaben auf den DeepSeek-Modellkarten; lesen Sie vor kommerzieller Nutzung die Karten und die Lizenzen der Basismodelle. Dies ist keine Rechtsberatung.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'VRAM-Stufen der DeepSeek-R1-Distills: 1,5B passt in 4 GB oder CPU, 7B und 8B brauchen 8 GB, 14B braucht 16 GB, 32B braucht 24 GB mit kurzem Kontext, und 70B braucht 48 GB über zwei GPUs.',
+        imageCaption: 'VRAM-Stufen der DeepSeek-R1-Distills: 1,5B passt in 4 GB oder CPU, 7B und 8B brauchen 8 GB, 14B braucht 16 GB, 32B braucht 24 GB mit kurzem Kontext, und 70B braucht 48 GB über zwei GPUs mit kurzem Kontext.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -439,14 +439,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'DeepSeek-R1-Distills nach Hardware-Stufe geordnet',
-        content: 'Das Rangkriterium ist der größte offizielle Distill, dessen Q4_K_M-Datei in die VRAM-Stufe passt und noch Platz für Kontext lässt. Mehr Parameter helfen beim Reasoning meist nur, solange das Modell im VRAM bleibt; das Auslagern in den System-RAM bremst die Generierung stark, und `ollama ps` zeigt die CPU/GPU-Aufteilung. Die Preise sind am 23. Dezember 2026 gelesene Gebrauchtmarktpreise aus den USA (siehe die Kauf-FAQ), die Kontext-Planung steht im Konfigurations-Profitipp unten. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+        content: 'Das Rangkriterium ist der größte offizielle Distill, dessen Q4_K_M-Datei in die VRAM-Stufe passt und noch Platz für Kontext lässt. Mehr Parameter helfen beim Reasoning meist nur, solange das Modell im VRAM bleibt; das Auslagern in den System-RAM bremst die Generierung stark, und `ollama ps` zeigt die CPU/GPU-Aufteilung. Die Preise sind am 23. Dezember 2026 gelesene US-Preise: gebraucht für RTX 3060, 3090 und 4090, neu für die RTX 4060 Ti 16GB (siehe die Kauf-FAQ), die Kontext-Planung steht im Konfigurations-Profitipp unten. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'Zuordnung GPU-Stufe zu DeepSeek-R1-Distill: 8 GB tragen den 7B (55,5 % AIME 2024 laut DeepSeek-Karte), 16 GB den 14B (69,7 %), 24 GB den 32B (72,6 %) mit kurzem Kontext und 48 GB den 70B (70,0 %).',
+        imageCaption: 'Zuordnung GPU-Stufe zu DeepSeek-R1-Distill: 8 GB tragen den 7B (55,5 % AIME 2024 laut DeepSeek-Karte), 16 GB den 14B (69,7 %), 24 GB den 32B (72,6 %) mit kurzem Kontext und 48 GB den 70B (70,0 %) mit kurzem Kontext.',
         rankedItems: [
           {
             rank: 1,
             title: '8 GB VRAM → DeepSeek-R1-Distill-Qwen-7B (RTX 3060 12GB)',
-            content: 'Der 7B-Distill ist der Einstieg ins lokale Reasoning: eine 4,7-GB-Datei bei Q4_K_M und 55,5 % bei AIME 2024 laut DeepSeek-Modellkarte. Ein 32K-Cache fügt etwa 1,9 GB hinzu (Berechnung von PromptQuorum), er passt also mit Reserve in 8 GB. Die RTX 3060 12GB ist eine Beispielkarte: InsiderLLM nennt einen Gebraucht-Median von $330 (209 verkaufte eBay-US-Angebote, 17.–26. November 2026, ohne Versand). Befehl: `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) ist die neuere Alternative auf derselben Karte.',
+            content: 'Der 7B-Distill ist der Einstieg ins lokale Reasoning: eine 4,7-GB-Datei bei Q4_K_M und 55,5 % bei AIME 2024 laut DeepSeek-Modellkarte. Ein 32K-Cache fügt etwa 1,9 GB hinzu (Berechnung von PromptQuorum), er passt also mit Reserve in 8 GB. Die RTX 3060 12GB ist eine Beispielkarte: [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) nennt einen Gebraucht-Median von $330 (209 verkaufte eBay-US-Angebote, 17.–26. November 2026, ohne Versand). Befehl: `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) ist die neuere Alternative auf derselben Karte.',
             affiliateLinks: [
               { label: 'RTX 3060 12GB auf Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'RTX 3060 12GB auf Newegg (Produktlink · offengelegt)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: '16 GB VRAM → DeepSeek-R1-Distill-Qwen-14B (RTX 4060 Ti 16GB)',
-            content: 'Auf der DeepSeek-Karte nennt der 14B-Distill 69,7 % bei AIME 2024 und 93,9 % bei MATH-500, über den 63,6 % und 90,0 % von o1-mini in derselben Tabelle. Die Datei ist 9,0 GB groß; ein 32K-Cache mit 16 Bit fügt etwa 6,4 GB hinzu (Berechnung von PromptQuorum), 32K füllen also den Großteil einer 16-GB-Karte, und 16K ist die sicherere Einstellung. Die RTX 4060 Ti 16GB ist eine Beispielkarte: InsiderLLM beschreibt die Gebrauchtpreise als stabil bei etwa $430–450 (Seite am 23. Dezember 2026 gelesen). Befehl: `ollama run deepseek-r1:14b`.',
+            content: 'Auf der DeepSeek-Karte nennt der 14B-Distill 69,7 % bei AIME 2024 und 93,9 % bei MATH-500, über den 63,6 % und 90,0 % von o1-mini in derselben Tabelle. Die Datei ist 9,0 GB groß; ein 32K-Cache mit 16 Bit fügt etwa 6,4 GB hinzu (Berechnung von PromptQuorum), 32K füllen also den Großteil einer 16-GB-Karte, und 16K ist die sicherere Einstellung. Die RTX 4060 Ti 16GB ist eine Beispielkarte: [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) nennt sie mit etwa $449 als Neuware (Seite am 23. Dezember 2026 gelesen). Befehl: `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'RTX 4060 Ti 16GB auf Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'RTX 4060 Ti 16GB auf Newegg (Produktlink · offengelegt)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -464,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: '24 GB VRAM → DeepSeek-R1-Distill-Qwen-32B (gebrauchte RTX 3090 oder RTX 4090)',
-            content: 'Der 32B-Distill hat auf der DeepSeek-Karte den höchsten AIME-2024-Wert der sechs (72,6 %) und steht bei AIME 2024, MATH-500, GPQA Diamond und LiveCodeBench über o1-mini. Die 20-GB-Datei plus ein 32K-Cache (etwa 8,6 GB, Berechnung von PromptQuorum) übersteigt 24 GB; verkürzen Sie den Kontext auf etwa 8K Tokens oder mit einem q8_0-Cache auf etwa 16K. InsiderLLM nennt Gebraucht-Mediane von $1.650 für die RTX 3090 (225 verkaufte eBay-US-Angebote, 13.–23. November 2026) und $2.860 für die RTX 4090 (216 Angebote, Oktober 2026); beide haben 24 GB. Befehl: `ollama run deepseek-r1:32b`.',
+            content: 'Der 32B-Distill hat auf der DeepSeek-Karte den höchsten AIME-2024-Wert der sechs (72,6 %) und steht bei AIME 2024, MATH-500, GPQA Diamond und LiveCodeBench über o1-mini. Die 20-GB-Datei plus ein 32K-Cache (etwa 8,6 GB, Berechnung von PromptQuorum) übersteigt 24 GB; verkürzen Sie den Kontext auf etwa 8K Tokens oder mit einem q8_0-Cache auf etwa 16K. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) nennt Gebraucht-Mediane von $1.650 für die RTX 3090 (225 verkaufte eBay-US-Angebote, 13.–23. November 2026) und $2.860 für die RTX 4090 (216 Angebote, Oktober 2026, laut der [GPU-Preisseite](https://insiderllm.com/guides/nvidia-gpu-prices-rising/); der 3090-Ratgeber nennt inzwischen etwa $3.000 gebraucht); beide haben 24 GB. Befehl: `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB auf eBay (Produktlink · offengelegt)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'RTX 4090 24GB auf Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 GB → DeepSeek-R1-Distill-Llama-70B (zwei 24-GB-GPUs oder eine 48-GB-Karte)',
-            content: 'Auf den DeepSeek-Karten hat der 70B-Distill die höchsten Werte bei MATH-500 (94,5 %), GPQA Diamond (65,2 %) und LiveCodeBench (57,5 %) der sechs, aber nicht den höchsten AIME-2024-Wert (70,0 % gegenüber 72,6 % beim 32B). Die 43-GB-Datei passt auf keine einzelne 24-GB-Karte: Nutzen Sie zwei 24-GB-GPUs (zum Beispiel zwei gebrauchte RTX 3090) oder eine 48-GB-Workstation-Karte, zuzüglich Cache. Befehl: `ollama run deepseek-r1:70b`. Er lohnt sich vor allem, wenn die zusätzlichen Punkte bei MATH-500 und GPQA für Ihre Aufgabe zählen.',
+            content: 'Auf den DeepSeek-Karten hat der 70B-Distill die höchsten Werte bei MATH-500 (94,5 %), GPQA Diamond (65,2 %) und LiveCodeBench (57,5 %) der sechs, aber nicht den höchsten AIME-2024-Wert (70,0 % gegenüber 72,6 % beim 32B). Die 43-GB-Datei passt auf keine einzelne 24-GB-Karte: Nutzen Sie zwei 24-GB-GPUs (zum Beispiel zwei gebrauchte RTX 3090) oder eine 48-GB-Workstation-Karte, zuzüglich Cache. Ein 16-Bit-Cache für den 70B beträgt etwa 0,33 MB pro Token (Berechnung von PromptQuorum aus der config.json), bei 16K Tokens also etwa 5,4 GB; auf 48 GB halten Sie den Kontext daher bei etwa 8K oder nutzen einen q8_0-Cache. Befehl: `ollama run deepseek-r1:70b`. Er lohnt sich vor allem, wenn die zusätzlichen Punkte bei MATH-500 und GPQA für Ihre Aufgabe zählen.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB (Dual-GPU-Build) auf eBay (Produktlink · offengelegt)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: 'Wann sollten Sie KEIN Reasoning-Modell nutzen?',
-        content: '**Vermeiden Sie ein Reasoning-Modell, wenn die Aufgabe keine Reasoning-Aufgabe ist – sie sind langsamer, wortreicher und bei einfacher Abfrage oder Chat nicht genauer.** Nutzen Sie stattdessen ein Standard-Chat-Modell wie Llama 3.3.',
+        content: '**Vermeiden Sie ein Reasoning-Modell, wenn die Aufgabe keine Reasoning-Aufgabe ist – sie sind langsamer und wortreicher, und das zusätzliche Reasoning bringt bei einfacher Abfrage oder Chat womöglich wenig.** Nutzen Sie stattdessen ein Standard-Chat-Modell wie Llama 3.3.',
         items: [
           'Vermeiden Sie es bei schnellen Faktenabfragen – die sichtbare Gedankenkette verschwendet Tokens und Zeit bei Antworten, die ein Chat-Modell sofort liefert.',
           'Vermeiden Sie es bei offener Konversation – Reasoning-Modelle sind auf Probleme mit einer korrekten Antwort abgestimmt, nicht auf Dialog.',
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Die DeepSeek-R1-Modellkarte empfiehlt eine Temperatur von 0,5–0,7 (0,6 vorgeschlagen) und für R1 und seine Distills keinen System-Prompt: Packen Sie jede Anweisung in den User-Prompt.** Laut Karte vermeidet das endlose Wiederholungen und inkohärente Ausgaben. Für Mathe schlägt sie vor, dem Prompt „Please reason step by step, and put your final answer within \\boxed{}“ anzufügen. Die R1-0528-Karte von DeepSeek sagt, R1-0528 unterstütze System-Prompts; prüfen Sie daher die Karte des Modells, das Sie ausführen.',
           'Kontext ist die zweite wichtige Einstellung. Die Standard-Kontextlänge von Ollama hängt vom VRAM ab: 4k Tokens unter 24 GiB, 32k von 24 bis 48 GiB und 256k darüber (Ollama-Dokumentation). Eine lange Reasoning-Spur kann über 4k Tokens hinausgehen, und DeepSeeks Auswertungen erlaubten bis zu 32.768 erzeugte Tokens; ändern Sie den Wert mit `OLLAMA_CONTEXT_LENGTH`, zum Beispiel `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`.',
-          'Jedes Token braucht außerdem Cache-Speicher. PromptQuorum hat ihn aus der config.json jedes Modells für einen 16-Bit-Cache berechnet: etwa 57 kB pro Token beim 7B (1,9 GB bei 32K Tokens), 197 kB beim 14B (6,4 GB) und 262 kB beim 32B (8,6 GB). `OLLAMA_KV_CACHE_TYPE=q8_0` halbiert den Cache grob (Ollama-FAQ; erfordert Flash Attention).',
+          'Jedes Token braucht außerdem Cache-Speicher. PromptQuorum hat ihn aus der config.json jedes Modells für einen 16-Bit-Cache berechnet: etwa 57 kB pro Token beim 7B (1,9 GB bei 32K Tokens), 197 kB beim 14B (6,4 GB), 262 kB beim 32B (8,6 GB) und 328 kB beim 70B (10,7 GB). `OLLAMA_KV_CACHE_TYPE=q8_0` halbiert den Cache grob (Ollama-FAQ; erfordert Flash Attention).',
         ],
         note: 'Die Hinweise zu Temperatur und System-Prompt stammen von der DeepSeek-R1-Karte und gelten für die sechs ursprünglichen Distills; prüfen Sie die Modellkarte von DeepSeek-R1-0528-Qwen3-8B, bevor Sie sie übernehmen. Die Cache-Größen sind Berechnungen, keine Messungen.',
       },
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '16-GB-GPU → DeepSeek-R1-Distill-Qwen-14B (der größte, der mit 16K Kontext passt)',
             '24-GB-GPU → DeepSeek-R1-Distill-Qwen-32B (Kontext verkürzen oder q8_0-Cache nutzen)',
             '8-GB-GPU → DeepSeek-R1-0528-Qwen3-8B oder der 7B-Distill',
-            '48 GB (zwei GPUs oder eine Workstation-Karte) → DeepSeek-R1-Distill-Llama-70B',
+            '48 GB (zwei GPUs oder eine Workstation-Karte) → DeepSeek-R1-Distill-Llama-70B (Kontext auf etwa 8K verkürzen oder q8_0-Cache nutzen)',
           ],
           cloudIf: [
             'Sie benötigen Reasoning jenseits jedes Distills → vergleichen Sie über PromptQuorum mit GPT-6.2 Sol, Claude oder Gemini',
@@ -573,17 +573,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Ist DeepSeek-R1 noch das aktuelle Modell von DeepSeek?', a: 'Nein. Die aktuelle Generation von DeepSeek ist DeepSeek-V4 (Flash und Pro). Die API-Aliase deepseek-reasoner (R1-Generation) und deepseek-chat (V3-Generation) wurden als nach dem 24. Juli 2026 vollständig abgeschaltet angekündigt. Die Open-Weight-R1-Distills sind eigenständige Releases, waren nicht Teil dieser Ankündigung und laufen weiterhin lokal mit Ollama.' },
-          { q: 'Kann ich das vollständige DeepSeek-R1 mit 671B lokal ausführen?', a: 'Nein. Das vollständige DeepSeek-R1 ist ein Mixture-of-Experts-Modell mit 671B Parametern (~37B aktiv pro Token) und braucht bei Q4 rund 376–404 GB VRAM – nur Rechenzentrums-Hardware. Zu Hause führen Sie einen seiner Distills aus (1.5B bis 70B). Ein Unsloth-1.58-Bit-Build (~131 GB) existiert, läuft aber mit rund 0.3 Tokens/Sekunde, was eher eine Kuriosität als ein nutzbares Setup ist.' },
+          { q: 'Kann ich das vollständige DeepSeek-R1 mit 671B lokal ausführen?', a: 'Nein. Das vollständige DeepSeek-R1 ist ein Mixture-of-Experts-Modell mit 671B Parametern (~37B aktiv pro Token), und seine Ollama-Datei mit dem Standard-Q4 ist 404 GB groß, es braucht also Rechenzentrums-Hardware. Zu Hause führen Sie einen seiner Distills aus (1,5B bis 70B). [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) nennt eine dynamische 1,58-Bit-Quantisierung des vollständigen Modells (131 GB in der Vergleichstabelle, 140 GB in der Dateiliste); die Geschwindigkeit hängt von der Hardware ab, und PromptQuorum hat sie nicht gemessen.' },
           { q: 'Welchen DeepSeek-R1-Distill sollte ich ausführen?', a: 'Das hängt von Ihrem VRAM ab. PromptQuorums Kriterium ist der größte Distill, der mit Platz für Kontext passt: auf 16 GB der 14B, auf 24 GB der 32B mit verkürztem Kontext. Die Karte von DeepSeek nennt für den 32B 72,6 % bei AIME 2024, gegenüber 69,7 % beim 14B und 63,6 % bei o1-mini.' },
           { q: 'Was ist das neueste kleine DeepSeek-Reasoning-Modell?', a: 'DeepSeek-R1-0528-Qwen3-8B: R1-0528-Spuren, destilliert auf Qwen3-8B-Base. Die Karte von DeepSeek nennt 86,0 % bei AIME 2024 gegenüber 76,0 % für Qwen3-8B (10 Punkte mehr) und 61,1 % gegenüber 62,0 % bei GPQA Diamond. Die Ollama-Datei ist 5,2 GB groß, er passt also mit kurzem Kontext auf eine 8-GB-Karte.' },
           { q: 'Ersetzt DeepSeek-V4 die R1-Distills für lokales Reasoning auf einer GPU?', a: 'Nein. DeepSeek-V4 (Flash und Pro) ist die aktuelle Generation von DeepSeek und erscheint als Open Weights unter MIT-Lizenz, ist aber für eine einzelne Consumer-GPU viel zu groß: V4-Pro hat 1,6T Parameter (49B aktiv), das ursprüngliche V4-Flash 284B (13B aktiv); allein die Gewichte benötigen selbst bei 4-Bit-Präzision grob 140–800 GB. Für lokales Reasoning auf einer Karte bleiben die R1-Distills auf dieser Seite die praktische Wahl; V4 ist für Multi-GPU- oder Rechenzentrums-Hardware oder für die gehostete DeepSeek-API gedacht.' },
-          { q: 'Ist der Vergleich mit OpenAI o1-mini noch aussagekräftig?', a: 'Als fester Referenzwert ja: Die von DeepSeek veröffentlichten Werte sind unverändert, zum Beispiel 63,6 % bei AIME 2024 für o1-mini gegenüber 72,6 % für den 32B-Distill. Als aktueller Vergleich nein: Laut Deprecation-Seite von OpenAI wurde o1-mini am 27. Oktober 2025 abgeschaltet. OpenAIs aktuelle Modell-IDs umfassen gpt-6-luna und gpt-6.2-sol; für eine aktuelle Referenz lassen Sie denselben Prompt auf einem davon laufen.' },
-          { q: 'Wie viel VRAM braucht jeder Distill?', a: 'Die Ollama-Dateien bei Standard-Q4_K_M sind 1,1 GB (1,5B), 4,7 GB (7B), 5,2 GB (8B, R1-0528-Qwen3-8B), 9,0 GB (14B), 20 GB (32B) und 43 GB (70B). Hinzu kommt der Kontext-Cache: etwa 1,9 GB beim 7B, 6,4 GB beim 14B und 8,6 GB beim 32B bei 32K Tokens (Berechnung von PromptQuorum). Die 8-Bit-Datei des 8B ist 8,9 GB groß, FP16 sind 16 GB.' },
-          { q: 'Ist DeepSeek-R1 gut im Coding?', a: 'Dieser Leitfaden bewertet ausschließlich Reasoning (Mathe, Logik, mehrstufig). Für Codegenerierung sind die Kompromisse anders – siehe unseren dedizierten Vergleich unter /de/power-local-llm/deepseek-vs-qwen-coding-local-2026, statt einen Reasoning-Distill für Coding-Durchsatz zu wählen.' },
+          { q: 'Ist der Vergleich mit OpenAI o1-mini noch aussagekräftig?', a: 'Als fester Referenzwert ja: Die von DeepSeek veröffentlichten Werte sind unverändert, zum Beispiel 63,6 % bei AIME 2024 für o1-mini gegenüber 72,6 % für den 32B-Distill. Als aktueller Vergleich nein: Laut der [Deprecation-Seite von OpenAI](https://developers.openai.com/api/docs/deprecations) wurde o1-mini am 27. Oktober 2025 abgeschaltet. OpenAIs aktuelle Modell-IDs umfassen gpt-6-luna und gpt-6.2-sol; für eine aktuelle Referenz lassen Sie denselben Prompt auf einem davon laufen.' },
+          { q: 'Wie viel VRAM braucht jeder Distill?', a: 'Die [Ollama-Dateien](https://ollama.com/library/deepseek-r1/tags) bei Standard-Q4_K_M sind 1,1 GB (1,5B), 4,7 GB (7B), 5,2 GB (8B, R1-0528-Qwen3-8B), 9,0 GB (14B), 20 GB (32B) und 43 GB (70B). Hinzu kommt der Kontext-Cache: etwa 1,9 GB beim 7B, 6,4 GB beim 14B und 8,6 GB beim 32B bei 32K Tokens (Berechnung von PromptQuorum). Die 8-Bit-Datei des 8B ist 8,9 GB groß, FP16 sind 16 GB.' },
+          { q: 'Ist DeepSeek-R1 gut im Coding?', a: 'Dieser Leitfaden bewertet ausschließlich Reasoning (Mathe, Logik, mehrstufig). Für Codegenerierung sind die Kompromisse anders – siehe den [Vergleich DeepSeek vs. Qwen für Coding](/de/power-local-llm/deepseek-vs-qwen-coding-local-2026), statt einen Reasoning-Distill für Coding-Durchsatz zu wählen.' },
           { q: 'Was ist der Unterschied zwischen DeepSeek-V3 und DeepSeek-R1?', a: 'DeepSeek-V3 (Dezember 2024) ist ein auf Konversation abgestimmtes Chat-Modell; DeepSeek-R1 (Januar 2025) ist ein Reasoning-Modell, das vor der Antwort eine explizite Gedankenkette erzeugt. Beide gehören inzwischen zur Vorgängergeneration: DeepSeek-V4 bietet Reasoning-Stufen (Non-think, Think High, Think Max laut Modellkarte von V4-Flash) in einer Modellfamilie. Für lokale Mathematik- und Logikaufgaben auf einer Consumer-GPU nutzen Sie einen R1-Distill.' },
           { q: 'Warum gerät mein DeepSeek-R1-Distill in eine Schleife oder produziert Kauderwelsch?', a: 'Häufig ein Konfigurationsproblem. Setzen Sie die Temperatur auf 0,6 (0,5–0,7 ist in Ordnung) und entfernen Sie bei den ursprünglichen Distills jeden System-Prompt; packen Sie alle Anweisungen in die User-Nachricht. Laut DeepSeek-Karte vermeidet das endlose Wiederholungen und inkohärente Ausgaben. Ein Kontextfenster, das kürzer als die Reasoning-Spur ist, kann die Antwort ebenfalls abschneiden; erhöhen Sie dann `OLLAMA_CONTEXT_LENGTH`, wenn der VRAM es zulässt.' },
           { q: 'Welche Lizenzen tragen die Distills?', a: 'Laut den DeepSeek-Modellkarten stehen das DeepSeek-R1-Repository und die Gewichte unter MIT-Lizenz, und jeder Distill leitet sich von einem Basismodell mit eigener Lizenz ab: Qwen2.5 (Apache 2.0) bei den Qwen-basierten Modellen, Llama 3.1 beim 8B und Llama 3.3 beim 70B. DeepSeek-R1-0528-Qwen3-8B steht auf seiner Karte unter MIT-Lizenz. Lesen Sie vor kommerzieller Nutzung die Karten und Lizenztexte; dies ist keine Rechtsberatung.' },
-          { q: 'Welche GPU sollte ich für lokales Reasoning kaufen: RTX 4060 Ti 16GB, gebrauchte RTX 3090 oder RTX 4090?', a: 'Entscheiden Sie zuerst nach VRAM: 16 GB tragen den 14B, 24 GB den 32B mit verkürztem Kontext. InsiderLLM nennt Gebrauchtpreise (am 23. Dezember 2026 gelesen): etwa $430–450 für die RTX 4060 Ti 16GB, einen Median von $1.650 für die RTX 3090 (verkaufte eBay-US-Angebote, November 2026) und $2.860 für die RTX 4090 (Oktober 2026). RTX 3090 und 4090 haben beide 24 GB, die 32B-Stufe kostet mit der 3090 also weniger; Preise ändern sich, prüfen Sie aktuelle Angebote.' },
+          { q: 'Welche GPU sollte ich für lokales Reasoning kaufen: RTX 4060 Ti 16GB, gebrauchte RTX 3090 oder RTX 4090?', a: 'Entscheiden Sie zuerst nach VRAM: 16 GB tragen den 14B, 24 GB den 32B mit verkürztem Kontext. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) nennt (Seiten am 23. Dezember 2026 gelesen): etwa $449 als Neuware für die RTX 4060 Ti 16GB, einen Gebraucht-Median von $1.650 für die RTX 3090 (verkaufte eBay-US-Angebote, November 2026) und, auf der [GPU-Preisseite](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), einen Gebraucht-Median von $2.860 für die RTX 4090 (Oktober 2026; der 3090-Ratgeber nennt inzwischen etwa $3.000). RTX 3090 und 4090 haben beide 24 GB, die 32B-Stufe kostet mit der 3090 also weniger; Preise ändern sich, prüfen Sie aktuelle Angebote.' },
           { q: 'Sollte ich einen R1-Distill oder Qwen3 für lokales Reasoning nutzen?', a: 'Die Karte von DeepSeek-R1-0528-Qwen3-8B nennt bei AIME 2024 86,0 % für R1-0528-Qwen3-8B, 76,0 % für Qwen3-8B und 81,4 % für Qwen3-32B, bei GPQA Diamond 61,1 %, 62,0 % und 68,4 %. Das sind vom Entwickler genannte Werte aus einer Karte, und die Qwen3-Modelle in Ollama nennen 40K Kontext gegenüber 128K bei den Distills. Keine der Familien ist bei jeder Aufgabe besser; testen Sie beide mit Ihren eigenen Prompts.' },
           { q: 'Gibt es japanische oder koreanische Feinabstimmungen der R1-Distills?', a: 'Ja, zwei Beispiele auf Hugging Face: `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`, eine japanische Feinabstimmung des 14B-Distills (MIT laut Karte), und `OLAIR/ko-r1-7b-v2.0.3`, eine Feinabstimmung des 7B-Distills auf koreanischen Reasoning-Daten (MIT). Die OLAIR-Karte warnt, das Modell „is still vulnerable to Korean-related inputs, leading to endless loops of thinking“. PromptQuorum hat keines der beiden Modelle ausgeführt.' },
           { q: 'Kann ich die Distills ohne Terminal ausführen?', a: 'Ja. Der DeepSeek-R1-Beitrag von LM Studio listet die Distills 1,5B, 7B, 8B, 14B, 32B und 70B, nennt 16 GB RAM als ausreichend für den 7B oder 8B und zeigt das Reasoning in einem einklappbaren Bereich. Suchen Sie das Modell in der App, laden Sie eine Q4-Variante und setzen Sie dieselbe Temperatur (0,6). Menübezeichnungen können je nach App-Version und Anzeigesprache abweichen.' },
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Update-Log',
         items: [
           'Veröffentlicht am 2026-06-19. Nächste Überprüfung fällig am 2027-06-23 (halbjährliche Freshness-Stufe).',
-          'Am 23. Dezember 2026 gelesene Quellen: DeepSeek-Modellkarten (DeepSeek-R1 und DeepSeek-R1-0528-Qwen3-8B), die Ollama-Bibliothek und -Dokumentation, die Deprecation-Seite von OpenAI und die GPU-Preisseiten von InsiderLLM.',
+          'Am 23. Dezember 2026 gelesene Quellen: die DeepSeek-Modellkarten ([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) und [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)), die [Tags-Seite der Ollama-Bibliothek](https://ollama.com/library/deepseek-r1/tags) und die Dokumentation, die [Deprecation-Seite von OpenAI](https://developers.openai.com/api/docs/deprecations), die [DeepSeek-R1-GGUF-Seite von Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) und die GPU-Seiten von InsiderLLM ([GPU-Preise](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [Kaufratgeber für gebrauchte GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) und [Ratgeber zur gebrauchten RTX 3090](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           'Diese Version nennt das Rangkriterium vorab, listet die Werte von DeepSeek für alle sechs Distills plus den 8B, ergänzt Ollama-Kontext-Standards und Cache-Größen und datiert jeden Preis.',
         ],
       },
@@ -620,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-fr.webp',
-    title: 'Meilleur modèle de raisonnement local 2026 : DeepSeek-R1 classé',
+    title: 'Meilleur modèle de raisonnement local 2026 : DeepSeek-R1 classé selon la VRAM',
     seoTitle: 'Meilleur modèle de raisonnement local 2026 : DeepSeek-R1',
     intro: 'Le DeepSeek-R1 complet de 671B exige du matériel de centre de données ; en local, on utilise donc l\'un de ses six distillés officiels (1,5B à 70B) ou DeepSeek-R1-0528-Qwen3-8B. PromptQuorum les classe selon un seul critère : le plus grand modèle dont le fichier Q4_K_M tient dans chaque palier de VRAM en laissant de la place pour le contexte. Pour chaque palier : les scores publiés par DeepSeek, la commande Ollama et des GPU en exemple.',
     metaDescription: 'Distillés DeepSeek-R1 classés selon la VRAM requise : 7B sur 8 Go, 14B sur 16 Go, 32B sur 24 Go. Scores AIME de DeepSeek, commandes Ollama et prix des GPU.',
@@ -637,16 +637,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['meilleur modèle de raisonnement local', 'deepseek r1 distill', 'deepseek r1 local', 'modèle raisonnement local gpu', 'r1-0528-qwen3-8b'],
     ctaText: "Vous exécutez un distillé DeepSeek-R1 en local ? Envoyez le même prompt de raisonnement à votre modèle local et à GPT-6.2 Sol, Claude et Gemini en une seule fois avec PromptQuorum — voyez précisément où le distillé égale le raisonnement de pointe et où il échoue.",
-    leadAnswerBlock: '**PromptQuorum classe les distillés DeepSeek-R1 selon le plus grand qui tient en VRAM en Q4_K_M avec de la place pour le contexte : 7B ou 8B sur 8 Go, 14B sur 16 Go, 32B sur 24 Go (contexte réduit), 70B sur 48 Go.** Scores de DeepSeek, pas de tests PromptQuorum.',
+    leadAnswerBlock: '**PromptQuorum classe les distillés DeepSeek-R1 par le plus grand qui tient en VRAM (Q4_K_M) avec marge pour le contexte : 7B/8B sur 8 Go, 14B sur 16 Go, 32B sur 24 Go, 70B sur 48 Go (contexte réduit pour ces deux).** Scores de DeepSeek, pas de tests PromptQuorum.',
     quickAnswerTop: {
       fr: {
         question: 'Quel distillé DeepSeek-R1 est le meilleur modèle de raisonnement local pour mon GPU ?',
-        answer: '« Meilleur » signifie ici le plus grand distillé dont le fichier Q4_K_M tient dans votre VRAM avec de la place pour le contexte : 8 Go font tourner le 7B ou le 8B, 16 Go le 14B, 24 Go le 32B avec un contexte réduit, et le 70B demande 48 Go. La fiche de DeepSeek-R1-0528-Qwen3-8B indique 86,0 % à AIME 2024 pour le 8B, contre 76,0 % pour Qwen3-8B.',
+        answer: '« Meilleur » signifie ici le plus grand distillé dont le fichier Q4_K_M tient dans votre VRAM avec de la place pour le contexte : 8 Go font tourner le 7B ou le 8B, 16 Go le 14B, 24 Go le 32B et 48 Go le 70B, ces deux derniers avec un contexte réduit. La fiche de DeepSeek-R1-0528-Qwen3-8B indique 86,0 % à AIME 2024 pour le 8B, contre 76,0 % pour Qwen3-8B.',
         bullets: [
           '8 Go de VRAM : DeepSeek-R1-Distill-Qwen-7B (55,5 % à AIME 2024 selon la fiche de DeepSeek, fichier de 4,7 Go) ou DeepSeek-R1-0528-Qwen3-8B (86,0 %, fichier de 5,2 Go)',
           '16 Go de VRAM : DeepSeek-R1-Distill-Qwen-14B (69,7 %, fichier de 9,0 Go) ; un contexte de 32K ajoute environ 6,4 Go dans un cache 16 bits (calcul de PromptQuorum)',
           '24 Go de VRAM : DeepSeek-R1-Distill-Qwen-32B (72,6 %, fichier de 20 Go) ; gardez un contexte court, voir la note sur le contexte plus bas',
-          '48 Go (deux cartes de 24 Go ou une carte de 48 Go) : DeepSeek-R1-Distill-Llama-70B (70,0 %, fichier de 43 Go)',
+          '48 Go (deux cartes de 24 Go ou une carte de 48 Go) : DeepSeek-R1-Distill-Llama-70B (70,0 %, fichier de 43 Go) ; un cache 16 bits de 16K ajoute environ 5,4 Go, gardez donc le contexte autour de 8K (calcul de PromptQuorum)',
           'Les scores sont des valeurs pass@1 issues des fiches de DeepSeek ; les fiches utilisent des réglages différents et PromptQuorum ne les a pas relancés',
           'Cette page classe uniquement le raisonnement ; pour le code, voir le guide DeepSeek vs Qwen pour le code',
         ],
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sur la fiche de DeepSeek, le 14B (69,7 %) et le 32B (72,6 %) dépassent o1-mini (63,6 %) à AIME 2024 ; OpenAI a arrêté o1-mini le 27 octobre 2025, c\'est donc une référence historique.',
           'Le 70B a les scores les plus élevés des six à MATH-500, GPQA Diamond et LiveCodeBench, mais pas à AIME 2024 : c\'est le 32B.',
           'DeepSeek-R1-0528-Qwen3-8B indique 86,0 % à AIME 2024 sur sa fiche, 10 points au-dessus de Qwen3-8B (76,0 %) ; à GPQA Diamond, 61,1 % contre 62,0 %.',
-          'Le contexte consomme de la VRAM : Ollama utilise 4k tokens par défaut sous 24 GiB de VRAM, et un fichier 32B plus un cache de 32K dépasse 24 Go (voir l\'astuce de config).',
+          'Le contexte consomme de la VRAM : Ollama utilise 4k tokens par défaut sous 24 GiB de VRAM, et un fichier 32B plus un cache de 32K dépasse 24 Go, un fichier 70B plus un cache de 16K dépasse 48 Go (voir l\'astuce de config).',
           'Chaque distillé s\'installe avec une commande, par exemple `ollama run deepseek-r1:14b` ; DeepSeek recommande une température de 0,6 et, pour les distillés d\'origine, aucun system prompt.',
           'R1 n\'est plus la génération actuelle de DeepSeek (c\'est DeepSeek-V4) ; les distillés R1 sont des publications open-weight distinctes qui tournent toujours en local. Cette page classe uniquement le raisonnement ; pour le code, voir le guide DeepSeek vs Qwen pour le code.',
         ],
@@ -686,20 +686,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: "Qu'est-ce qu'un modèle de raisonnement local ?",
         content: [
-          "**Un modèle de raisonnement est un LLM entraîné à produire une chaîne de pensée explicite avant sa réponse finale, ce qui le rend bien plus performant en maths, logique et problèmes multi-étapes qu'un modèle de chat standard de même taille.** Les distillés DeepSeek-R1 sont des modèles de raisonnement : ils « réfléchissent à voix haute » à l'intérieur de la réponse, vérifiant et révisant les étapes avant de s'engager sur une réponse.",
+          "**Un modèle de raisonnement est un LLM entraîné à produire une chaîne de pensée explicite avant sa réponse finale, ce qui le rend généralement plus performant en maths, logique et problèmes multi-étapes qu'un modèle de chat standard (la fiche R1 de DeepSeek indique 9,3 % à AIME 2024 pour GPT-4o-0513 contre 63,6 % pour o1-mini).** Les distillés DeepSeek-R1 sont des modèles de raisonnement : ils « réfléchissent à voix haute » à l'intérieur de la réponse, vérifiant et révisant les étapes avant de s'engager sur une réponse.",
           "Le compromis, c'est la latence et la verbosité. Un modèle de raisonnement dépense des tokens supplémentaires pour travailler le problème, donc une seule réponse peut prendre plusieurs secondes et des centaines de tokens de raisonnement visible. Pour une preuve mathématique ou une énigme logique, c'est exactement ce que vous voulez ; pour une simple recherche factuelle, c'est du temps perdu.",
           'La distinction qui piège : DeepSeek-V3 était un modèle de chat et DeepSeek-R1 le modèle de raisonnement. Ils partagent une lignée d\'architecture mais étaient réglés pour des tâches différentes, et tous deux appartiennent désormais à la génération précédente ; la fiche de V4-Flash décrit trois modes d\'effort de raisonnement (Non-think, Think High, Think Max) dans un même modèle. Pour la résolution pas à pas sur votre propre matériel, les distillés R1 restent la voie pratique. PromptQuorum explique ce que la distillation conserve et perd dans [DeepSeek-R1 vs les distillés](/fr/power-local-llm/deepseek-r1-vs-distills-explained-2026).',
-          "**Mise à jour :** la génération actuelle de DeepSeek est DeepSeek-V4 (Flash et Pro), publiée en poids ouverts sous licence MIT (préversion : 24 avril 2026). L'API de DeepSeek sert désormais V4 : les alias deepseek-chat (génération V3) et deepseek-reasoner (génération R1) ont été annoncés comme totalement retirés après le 24 juillet 2026. Les distillés R1 sont des publications open-weight distinctes, ne faisaient pas partie de cet avis et tournent toujours en local. V4 n'est pas un modèle pour GPU grand public : V4-Pro compte 1.6T de paramètres au total (49B actifs) et le V4-Flash d'origine 284B (13B actifs). Même en précision 4 bits (nombre de paramètres × 0.5 octet), les seuls poids demandent environ 140 Go (Flash) à 800 Go (Pro), et les fiches de modèle de DeepSeek n'indiquent aucune exigence GPU. Pour du raisonnement sur un seul GPU grand public, les distillés restent le choix pratique.",
+          "**Mise à jour :** la génération actuelle de DeepSeek est DeepSeek-V4 (Flash et Pro), publiée en poids ouverts sous licence MIT (préversion : 24 avril 2026). L'API de DeepSeek sert désormais V4 : les alias deepseek-chat (génération V3) et deepseek-reasoner (génération R1) ont été annoncés comme totalement retirés après le 24 juillet 2026. Les distillés R1 sont des publications open-weight distinctes, ne faisaient pas partie de cet avis et tournent toujours en local. V4 n'est pas un modèle pour GPU grand public : V4-Pro compte 1,6T de paramètres au total (49B actifs) et le V4-Flash d'origine 284B (13B actifs). Même en précision 4 bits (nombre de paramètres × 0,5 octet), les seuls poids demandent environ 140 Go (Flash) à 800 Go (Pro), et les fiches de modèle de DeepSeek n'indiquent aucune exigence GPU. Pour du raisonnement sur un seul GPU grand public, les distillés restent le choix pratique.",
           "Pour une introduction plus approfondie à l'exécution de ces modèles, commencez par le [Guide matériel LLM local](/fr/local-llms/local-llm-hardware-guide) et [La quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained), qui couvrent les calculs de VRAM sur lesquels repose ce guide.",
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: "Un modèle de raisonnement local est un LLM qui rédige une chaîne de pensée explicite avant de répondre, ce qui le rend plus fort en maths et en logique qu'un modèle de chat de même taille.",
+            text: "Un modèle de raisonnement local est un LLM qui rédige une chaîne de pensée explicite avant de répondre, ce qui le rend généralement plus performant en maths et en logique qu'un modèle de chat standard.",
           },
           {
             type: 'plain-terms',
-            text: "Voyez un modèle de raisonnement comme un élève qui montre son travail. Il est plus lent et écrit davantage, mais il résout bien plus souvent les problèmes multi-étapes qu'un modèle qui lâche une réponse au hasard.",
+            text: "Voyez un modèle de raisonnement comme un élève qui montre son travail. Il est plus lent et écrit davantage, mais il résout en général plus souvent les problèmes multi-étapes qu'un modèle qui lâche une réponse au hasard.",
           },
         ],
       },
@@ -715,11 +715,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Distillé': 'DeepSeek-R1-Distill-Llama-8B', 'Modèle de base': 'Llama-3.1-8B', 'Fichier (Q4_K_M)': '~4,9 Go', 'Palier VRAM': '8 Go', 'Licence': 'MIT (base : licence Llama 3.1)' },
           { 'Distillé': 'DeepSeek-R1-Distill-Qwen-14B', 'Modèle de base': 'Qwen2.5-14B', 'Fichier (Q4_K_M)': '~9,0 Go', 'Palier VRAM': '16 Go', 'Licence': 'MIT (base : Apache 2.0)' },
           { 'Distillé': 'DeepSeek-R1-Distill-Qwen-32B', 'Modèle de base': 'Qwen2.5-32B', 'Fichier (Q4_K_M)': '~20 Go', 'Palier VRAM': '24 Go (contexte court)', 'Licence': 'MIT (base : Apache 2.0)' },
-          { 'Distillé': 'DeepSeek-R1-Distill-Llama-70B', 'Modèle de base': 'Llama-3.3-70B-Instruct', 'Fichier (Q4_K_M)': '~43 Go', 'Palier VRAM': '48 Go', 'Licence': 'MIT (base : licence Llama 3.3)' },
+          { 'Distillé': 'DeepSeek-R1-Distill-Llama-70B', 'Modèle de base': 'Llama-3.3-70B-Instruct', 'Fichier (Q4_K_M)': '~43 Go', 'Palier VRAM': '48 Go (contexte court)', 'Licence': 'MIT (base : licence Llama 3.3)' },
         ],
         note: 'Dans Ollama, le tag `deepseek-r1:8b` correspond à DeepSeek-R1-0528-Qwen3-8B (5,2 Go, MIT, Qwen3-8B-Base) ; le distillé Llama 8B est `deepseek-r1:8b-llama-distill-q4_K_M` (4,9 Go). Les licences sont celles indiquées sur les fiches de DeepSeek ; lisez les fiches et les licences des modèles de base avant tout usage commercial. Ceci n\'est pas un avis juridique.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'Paliers de VRAM des distillés DeepSeek-R1 : le 1,5B tient dans 4 Go ou sur CPU, le 7B et le 8B demandent 8 Go, le 14B 16 Go, le 32B 24 Go avec un contexte court, et le 70B 48 Go sur deux GPU.',
+        imageCaption: 'Paliers de VRAM des distillés DeepSeek-R1 : le 1,5B tient dans 4 Go ou sur CPU, le 7B et le 8B demandent 8 Go, le 14B 16 Go, le 32B 24 Go avec un contexte court, et le 70B 48 Go sur deux GPU avec un contexte court.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -744,14 +744,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'Distillés DeepSeek-R1 classés par palier matériel',
-        content: 'Le critère de classement est le plus grand distillé officiel dont le fichier Q4_K_M tient dans le palier de VRAM en laissant de la place pour le contexte. Davantage de paramètres n\'aident le raisonnement que tant que le modèle reste en VRAM ; le débordement vers la RAM système ralentit fortement la génération, et `ollama ps` montre la répartition CPU/GPU. Les prix sont des ventes d\'occasion aux États-Unis lues le 23 décembre 2026 (voir la FAQ d\'achat) ; le dimensionnement du contexte figure dans l\'astuce de config plus bas. Prix en dollars US ; les prix en France peuvent varier.',
+        content: 'Le critère de classement est le plus grand distillé officiel dont le fichier Q4_K_M tient dans le palier de VRAM en laissant de la place pour le contexte. Davantage de paramètres n\'aident le raisonnement que tant que le modèle reste en VRAM ; le débordement vers la RAM système ralentit fortement la génération, et `ollama ps` montre la répartition CPU/GPU. Les prix sont des prix américains lus le 23 décembre 2026 : d\'occasion pour les RTX 3060, 3090 et 4090, neuf pour la RTX 4060 Ti 16GB (voir la FAQ d\'achat) ; le dimensionnement du contexte figure dans l\'astuce de config plus bas. Prix en dollars US ; les prix en France peuvent varier.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'Correspondance palier de GPU et distillé DeepSeek-R1 : 8 Go font tourner le 7B (55,5 % à AIME 2024 selon la fiche de DeepSeek), 16 Go le 14B (69,7 %), 24 Go le 32B (72,6 %) avec un contexte court, et 48 Go le 70B (70,0 %).',
+        imageCaption: 'Correspondance palier de GPU et distillé DeepSeek-R1 : 8 Go font tourner le 7B (55,5 % à AIME 2024 selon la fiche de DeepSeek), 16 Go le 14B (69,7 %), 24 Go le 32B (72,6 %) avec un contexte court, et 48 Go le 70B (70,0 %) avec un contexte court.',
         rankedItems: [
           {
             rank: 1,
             title: '8 Go de VRAM → DeepSeek-R1-Distill-Qwen-7B (RTX 3060 12GB)',
-            content: 'Le distillé 7B est le point d\'entrée du raisonnement local : un fichier de 4,7 Go en Q4_K_M et 55,5 % à AIME 2024 selon la fiche de DeepSeek. Un cache de 32K ajoute environ 1,9 Go (calcul de PromptQuorum), il tient donc dans 8 Go avec de la marge. La RTX 3060 12GB est une carte d\'exemple : InsiderLLM indique une médiane d\'occasion de 330 $ (209 annonces vendues sur eBay États-Unis, du 17 au 26 novembre 2026, hors livraison). Commande : `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) est l\'alternative plus récente sur la même carte.',
+            content: 'Le distillé 7B est le point d\'entrée du raisonnement local : un fichier de 4,7 Go en Q4_K_M et 55,5 % à AIME 2024 selon la fiche de DeepSeek. Un cache de 32K ajoute environ 1,9 Go (calcul de PromptQuorum), il tient donc dans 8 Go avec de la marge. La RTX 3060 12GB est une carte d\'exemple : [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) indique une médiane d\'occasion de 330 $ (209 annonces vendues sur eBay États-Unis, du 17 au 26 novembre 2026, hors livraison). Commande : `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) est l\'alternative plus récente sur la même carte.',
             affiliateLinks: [
               { label: 'RTX 3060 12GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'RTX 3060 12GB sur Newegg (lien produit · divulgué)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: '16 Go de VRAM → DeepSeek-R1-Distill-Qwen-14B (RTX 4060 Ti 16GB)',
-            content: 'Sur la fiche de DeepSeek, le distillé 14B indique 69,7 % à AIME 2024 et 93,9 % à MATH-500, au-dessus des 63,6 % et 90,0 % d\'o1-mini dans le même tableau. Le fichier fait 9,0 Go ; un cache 16 bits de 32K ajoute environ 6,4 Go (calcul de PromptQuorum), donc 32K occupent l\'essentiel d\'une carte de 16 Go et 16K est le réglage le plus sûr. La RTX 4060 Ti 16GB est une carte d\'exemple : InsiderLLM décrit les prix d\'occasion comme stables autour de 430–450 $ (page lue le 23 décembre 2026). Commande : `ollama run deepseek-r1:14b`.',
+            content: 'Sur la fiche de DeepSeek, le distillé 14B indique 69,7 % à AIME 2024 et 93,9 % à MATH-500, au-dessus des 63,6 % et 90,0 % d\'o1-mini dans le même tableau. Le fichier fait 9,0 Go ; un cache 16 bits de 32K ajoute environ 6,4 Go (calcul de PromptQuorum), donc 32K occupent l\'essentiel d\'une carte de 16 Go et 16K est le réglage le plus sûr. La RTX 4060 Ti 16GB est une carte d\'exemple : [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) l\'indique à environ 449 $ en neuf (page lue le 23 décembre 2026). Commande : `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'RTX 4060 Ti 16GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'RTX 4060 Ti 16GB sur Newegg (lien produit · divulgué)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: '24 Go de VRAM → DeepSeek-R1-Distill-Qwen-32B (RTX 3090 ou RTX 4090 d\'occasion)',
-            content: 'Le distillé 32B a le score AIME 2024 le plus élevé des six sur la fiche de DeepSeek (72,6 %) et figure au-dessus d\'o1-mini à AIME 2024, MATH-500, GPQA Diamond et LiveCodeBench. Le fichier de 20 Go plus un cache de 32K (environ 8,6 Go, calcul de PromptQuorum) dépasse 24 Go : réduisez le contexte à environ 8K tokens, ou à environ 16K avec un cache q8_0. InsiderLLM indique des médianes d\'occasion de 1 650 $ pour la RTX 3090 (225 annonces vendues sur eBay États-Unis, du 13 au 23 novembre 2026) et de 2 860 $ pour la RTX 4090 (216 annonces, octobre 2026) ; les deux ont 24 Go. Commande : `ollama run deepseek-r1:32b`.',
+            content: 'Le distillé 32B a le score AIME 2024 le plus élevé des six sur la fiche de DeepSeek (72,6 %) et figure au-dessus d\'o1-mini à AIME 2024, MATH-500, GPQA Diamond et LiveCodeBench. Le fichier de 20 Go plus un cache de 32K (environ 8,6 Go, calcul de PromptQuorum) dépasse 24 Go : réduisez le contexte à environ 8K tokens, ou à environ 16K avec un cache q8_0. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) indique des médianes d\'occasion de 1 650 $ pour la RTX 3090 (225 annonces vendues sur eBay États-Unis, du 13 au 23 novembre 2026) et de 2 860 $ pour la RTX 4090 (216 annonces, octobre 2026, d\'après sa [page de prix des GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) ; son guide de la 3090 indique désormais environ 3 000 $ d\'occasion) ; les deux ont 24 Go. Commande : `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB sur eBay (lien produit · divulgué)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'RTX 4090 24GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 Go → DeepSeek-R1-Distill-Llama-70B (deux GPU de 24 Go ou une carte de 48 Go)',
-            content: 'Sur les fiches de DeepSeek, le distillé 70B a les scores les plus élevés des six à MATH-500 (94,5 %), GPQA Diamond (65,2 %) et LiveCodeBench (57,5 %), mais pas le score AIME 2024 le plus élevé (70,0 % contre 72,6 % pour le 32B). Le fichier de 43 Go ne tient sur aucune carte de 24 Go : utilisez deux GPU de 24 Go (par exemple deux RTX 3090 d\'occasion) ou une carte workstation de 48 Go, cache en plus. Commande : `ollama run deepseek-r1:70b`. Il vaut surtout le coup si les points supplémentaires à MATH-500 et GPQA comptent pour votre tâche.',
+            content: 'Sur les fiches de DeepSeek, le distillé 70B a les scores les plus élevés des six à MATH-500 (94,5 %), GPQA Diamond (65,2 %) et LiveCodeBench (57,5 %), mais pas le score AIME 2024 le plus élevé (70,0 % contre 72,6 % pour le 32B). Le fichier de 43 Go ne tient sur aucune carte de 24 Go : utilisez deux GPU de 24 Go (par exemple deux RTX 3090 d\'occasion) ou une carte workstation de 48 Go, cache en plus. Un cache 16 bits pour le 70B représente environ 0,33 Mo par token (calcul de PromptQuorum d\'après le config.json), soit environ 5,4 Go à 16K tokens : sur 48 Go, gardez donc le contexte autour de 8K ou utilisez un cache q8_0. Commande : `ollama run deepseek-r1:70b`. Il vaut surtout le coup si les points supplémentaires à MATH-500 et GPQA comptent pour votre tâche.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB (configuration bi-GPU) sur eBay (lien produit · divulgué)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: 'Quand NE PAS utiliser un modèle de raisonnement ?',
-        content: "**Évitez un modèle de raisonnement quand la tâche n'en est pas une — ils sont plus lents, plus verbeux et pas plus précis sur la simple récupération d'information ou le chat.** Utilisez plutôt un modèle de chat standard comme Llama 3.3.",
+        content: "**Évitez un modèle de raisonnement quand la tâche n'en est pas une — ils sont plus lents et plus verbeux, et le raisonnement supplémentaire apporte parfois peu sur la simple récupération d'information ou le chat.** Utilisez plutôt un modèle de chat standard comme Llama 3.3.",
         items: [
           "À éviter pour les recherches factuelles rapides — la chaîne de pensée visible gaspille des tokens et du temps sur des réponses qu'un modèle de chat renvoie instantanément.",
           'À éviter pour la conversation libre — les modèles de raisonnement sont réglés pour des problèmes ayant une réponse correcte, pas pour le dialogue.',
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La fiche de DeepSeek-R1 recommande une température de 0,5–0,7 (0,6 suggéré) et, pour R1 et ses distillés, aucun system prompt : mettez toutes les instructions dans le prompt utilisateur.** Selon la fiche, cela évite les répétitions sans fin et les sorties incohérentes. Pour les maths, elle suggère d\'ajouter « Please reason step by step, and put your final answer within \\boxed{} » au prompt. La fiche R1-0528 de DeepSeek indique que R1-0528 prend en charge les system prompts ; vérifiez donc la fiche du modèle exact que vous utilisez.',
           'Le contexte est le deuxième réglage qui compte. La longueur de contexte par défaut d\'Ollama dépend de la VRAM : 4k tokens sous 24 GiB, 32k de 24 à 48 GiB et 256k au-delà (documentation Ollama). Une longue trace de raisonnement peut dépasser 4k tokens, et les évaluations de DeepSeek autorisaient jusqu\'à 32 768 tokens générés ; modifiez la valeur avec `OLLAMA_CONTEXT_LENGTH`, par exemple `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`.',
-          'Chaque token occupe aussi de la mémoire de cache. PromptQuorum l\'a calculée à partir du config.json de chaque modèle pour un cache 16 bits : environ 57 ko par token pour le 7B (1,9 Go à 32K tokens), 197 ko pour le 14B (6,4 Go) et 262 ko pour le 32B (8,6 Go). `OLLAMA_KV_CACHE_TYPE=q8_0` réduit le cache de moitié environ (FAQ Ollama ; nécessite Flash Attention).',
+          'Chaque token occupe aussi de la mémoire de cache. PromptQuorum l\'a calculée à partir du config.json de chaque modèle pour un cache 16 bits : environ 57 ko par token pour le 7B (1,9 Go à 32K tokens), 197 ko pour le 14B (6,4 Go), 262 ko pour le 32B (8,6 Go) et 328 ko pour le 70B (10,7 Go). `OLLAMA_KV_CACHE_TYPE=q8_0` réduit le cache de moitié environ (FAQ Ollama ; nécessite Flash Attention).',
         ],
         note: 'Les conseils sur la température et le system prompt viennent de la fiche DeepSeek-R1 et concernent les six distillés d\'origine ; consultez la fiche de DeepSeek-R1-0528-Qwen3-8B avant de les reprendre. Les tailles de cache sont des calculs, pas des mesures.',
       },
@@ -860,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'GPU de 16 Go → DeepSeek-R1-Distill-Qwen-14B (le plus grand qui tient avec un contexte de 16K)',
             'GPU de 24 Go → DeepSeek-R1-Distill-Qwen-32B (réduisez le contexte ou utilisez un cache q8_0)',
             'GPU de 8 Go → DeepSeek-R1-0528-Qwen3-8B ou le distillé 7B',
-            '48 Go (deux GPU ou une carte workstation) → DeepSeek-R1-Distill-Llama-70B',
+            '48 Go (deux GPU ou une carte workstation) → DeepSeek-R1-Distill-Llama-70B (réduire le contexte à environ 8K ou utiliser un cache q8_0)',
           ],
           cloudIf: [
             'Vous avez besoin d\'un raisonnement au-delà de tout distillé → comparez avec GPT-6.2 Sol, Claude ou Gemini via PromptQuorum',
@@ -878,17 +878,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'DeepSeek-R1 est-il toujours le modèle actuel de DeepSeek ?', a: 'Non. La génération actuelle de DeepSeek est DeepSeek-V4 (Flash et Pro). Les alias d\'API deepseek-reasoner (génération R1) et deepseek-chat (génération V3) ont été annoncés comme totalement retirés après le 24 juillet 2026. Les distillés R1 en poids ouverts sont des publications distinctes, ne faisaient pas partie de cet avis et tournent toujours en local avec Ollama.' },
-          { q: 'Puis-je exécuter le DeepSeek-R1 complet à 671B en local ?', a: "Non. Le DeepSeek-R1 complet est un modèle Mixture-of-Experts de 671B paramètres (~37B actifs par token) et nécessite environ 376–404 Go de VRAM en Q4 — matériel de datacenter uniquement. Chez vous, vous exécutez l'un de ses distillés (1.5B à 70B). Une version Unsloth en 1.58 bits (~131 Go) existe mais tourne à environ 0.3 token/seconde, une curiosité plutôt qu'une configuration utilisable." },
+          { q: 'Puis-je exécuter le DeepSeek-R1 complet à 671B en local ?', a: "Non. Le DeepSeek-R1 complet est un modèle Mixture-of-Experts de 671B paramètres (~37B actifs par token), et son fichier Ollama au réglage Q4 par défaut fait 404 Go : il faut donc du matériel de datacenter. Chez vous, vous exécutez l'un de ses distillés (1,5B à 70B). [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) indique une quantification dynamique 1,58 bit du modèle complet (131 Go dans son tableau comparatif, 140 Go dans la liste des fichiers) ; la vitesse dépend du matériel et PromptQuorum ne l'a pas mesurée." },
           { q: 'Quel distillé DeepSeek-R1 dois-je exécuter ?', a: 'Cela dépend de votre VRAM. Le critère de PromptQuorum est le plus grand distillé qui tient avec de la place pour le contexte : sur 16 Go, le 14B ; sur 24 Go, le 32B avec un contexte réduit. La fiche de DeepSeek indique 72,6 % à AIME 2024 pour le 32B, contre 69,7 % pour le 14B et 63,6 % pour o1-mini.' },
           { q: 'Quel est le modèle de raisonnement compact le plus récent de DeepSeek ?', a: 'DeepSeek-R1-0528-Qwen3-8B : des traces de R1-0528 distillées sur Qwen3-8B-Base. La fiche de DeepSeek indique 86,0 % à AIME 2024 contre 76,0 % pour Qwen3-8B (10 points de plus) et 61,1 % contre 62,0 % à GPQA Diamond. Le fichier Ollama fait 5,2 Go : il tient donc sur une carte de 8 Go avec un contexte court.' },
-          { q: 'DeepSeek-V4 remplace-t-il les distillés R1 pour le raisonnement local sur un seul GPU ?', a: "Non. DeepSeek-V4 (Flash et Pro) est la génération actuelle de DeepSeek et sort en poids ouverts sous licence MIT, mais il est bien trop volumineux pour un seul GPU grand public : V4-Pro compte 1.6T de paramètres (49B actifs) et le V4-Flash d'origine 284B (13B actifs), si bien que les seuls poids demandent environ 140 à 800 Go même en 4 bits. Pour du raisonnement local sur une seule carte, les distillés R1 de cette page restent le choix pratique ; V4 s'adresse au matériel multi-GPU ou de centre de données, ou à l'API hébergée de DeepSeek." },
-          { q: 'La comparaison avec OpenAI o1-mini a-t-elle encore un sens ?', a: 'Comme référence fixe, oui : les scores publiés par DeepSeek n\'ont pas changé, par exemple 63,6 % à AIME 2024 pour o1-mini contre 72,6 % pour le distillé 32B. Comme comparaison actuelle, non : la page de dépréciation d\'OpenAI indique que o1-mini a été arrêté le 27 octobre 2025. Les identifiants de modèles actuels d\'OpenAI incluent gpt-6-luna et gpt-6.2-sol ; pour une référence actuelle, lancez le même prompt sur l\'un d\'eux.' },
-          { q: 'De combien de VRAM chaque distillé a-t-il besoin ?', a: 'Les fichiers Ollama en Q4_K_M par défaut font 1,1 Go (1,5B), 4,7 Go (7B), 5,2 Go (8B, R1-0528-Qwen3-8B), 9,0 Go (14B), 20 Go (32B) et 43 Go (70B). Ajoutez le cache de contexte : environ 1,9 Go pour le 7B, 6,4 Go pour le 14B et 8,6 Go pour le 32B à 32K tokens (calcul de PromptQuorum). Le fichier 8 bits du 8B fait 8,9 Go et le FP16 16 Go.' },
-          { q: 'DeepSeek-R1 est-il bon pour le code ?', a: 'Ce guide ne classe que le raisonnement (maths, logique, multi-étapes). Pour la génération de code, les compromis diffèrent — voyez notre comparaison dédiée sur /fr/power-local-llm/deepseek-vs-qwen-coding-local-2026 plutôt que de choisir un distillé de raisonnement pour le débit de code.' },
+          { q: 'DeepSeek-V4 remplace-t-il les distillés R1 pour le raisonnement local sur un seul GPU ?', a: "Non. DeepSeek-V4 (Flash et Pro) est la génération actuelle de DeepSeek et sort en poids ouverts sous licence MIT, mais il est bien trop volumineux pour un seul GPU grand public : V4-Pro compte 1,6T de paramètres (49B actifs) et le V4-Flash d'origine 284B (13B actifs), si bien que les seuls poids demandent environ 140 à 800 Go même en 4 bits. Pour du raisonnement local sur une seule carte, les distillés R1 de cette page restent le choix pratique ; V4 s'adresse au matériel multi-GPU ou de centre de données, ou à l'API hébergée de DeepSeek." },
+          { q: 'La comparaison avec OpenAI o1-mini a-t-elle encore un sens ?', a: 'Comme référence fixe, oui : les scores publiés par DeepSeek n\'ont pas changé, par exemple 63,6 % à AIME 2024 pour o1-mini contre 72,6 % pour le distillé 32B. Comme comparaison actuelle, non : la [page de dépréciation d\'OpenAI](https://developers.openai.com/api/docs/deprecations) indique que o1-mini a été arrêté le 27 octobre 2025. Les identifiants de modèles actuels d\'OpenAI incluent gpt-6-luna et gpt-6.2-sol ; pour une référence actuelle, lancez le même prompt sur l\'un d\'eux.' },
+          { q: 'De combien de VRAM chaque distillé a-t-il besoin ?', a: 'Les [fichiers Ollama](https://ollama.com/library/deepseek-r1/tags) en Q4_K_M par défaut font 1,1 Go (1,5B), 4,7 Go (7B), 5,2 Go (8B, R1-0528-Qwen3-8B), 9,0 Go (14B), 20 Go (32B) et 43 Go (70B). Ajoutez le cache de contexte : environ 1,9 Go pour le 7B, 6,4 Go pour le 14B et 8,6 Go pour le 32B à 32K tokens (calcul de PromptQuorum). Le fichier 8 bits du 8B fait 8,9 Go et le FP16 16 Go.' },
+          { q: 'DeepSeek-R1 est-il bon pour le code ?', a: 'Ce guide ne classe que le raisonnement (maths, logique, multi-étapes). Pour la génération de code, les compromis diffèrent — voyez la [comparaison DeepSeek vs Qwen pour le code](/fr/power-local-llm/deepseek-vs-qwen-coding-local-2026) plutôt que de choisir un distillé de raisonnement pour le débit de code.' },
           { q: 'Quelle est la différence entre DeepSeek-V3 et DeepSeek-R1 ?', a: 'DeepSeek-V3 (décembre 2024) est un modèle de chat réglé pour la conversation ; DeepSeek-R1 (janvier 2025) est un modèle de raisonnement qui produit une chaîne de pensée explicite avant de répondre. Tous deux appartiennent désormais à la génération précédente : DeepSeek-V4 propose des modes d\'effort de raisonnement (Non-think, Think High, Think Max, selon la fiche de V4-Flash) dans une même famille. Pour les maths et la logique en local sur un GPU grand public, utilisez un distillé R1.' },
           { q: 'Pourquoi mon distillé DeepSeek-R1 boucle-t-il ou produit-il du charabia ?', a: 'Souvent un problème de configuration. Réglez la température sur 0,6 (0,5–0,7 convient) et, pour les distillés d\'origine, retirez tout system prompt ; mettez toutes les instructions dans le message utilisateur. Selon la fiche de DeepSeek, cela évite les répétitions sans fin et les sorties incohérentes. Une fenêtre de contexte plus courte que la trace de raisonnement peut aussi tronquer la réponse : augmentez alors `OLLAMA_CONTEXT_LENGTH` si la VRAM le permet.' },
           { q: 'Quelles licences portent les distillés ?', a: 'Selon les fiches de DeepSeek, le dépôt DeepSeek-R1 et les poids sont sous licence MIT, et chaque distillé dérive d\'un modèle de base avec sa propre licence : Qwen2.5 (Apache 2.0) pour les modèles basés sur Qwen, Llama 3.1 pour le 8B et Llama 3.3 pour le 70B. DeepSeek-R1-0528-Qwen3-8B est sous licence MIT sur sa fiche. Lisez les fiches et les textes de licence avant tout usage commercial ; ceci n\'est pas un avis juridique.' },
-          { q: 'Quel GPU acheter pour le raisonnement local : RTX 4060 Ti 16GB, RTX 3090 d\'occasion ou RTX 4090 ?', a: 'Choisissez d\'abord selon la VRAM : 16 Go font tourner le 14B, 24 Go le 32B avec un contexte réduit. InsiderLLM indique des prix d\'occasion (lus le 23 décembre 2026) : environ 430–450 $ pour la RTX 4060 Ti 16GB, une médiane de 1 650 $ pour la RTX 3090 (annonces vendues sur eBay États-Unis, novembre 2026) et 2 860 $ pour la RTX 4090 (octobre 2026). La 3090 et la 4090 ont toutes deux 24 Go : le palier 32B coûte donc moins cher avec la 3090 ; les prix évoluent, vérifiez les annonces actuelles.' },
+          { q: 'Quel GPU acheter pour le raisonnement local : RTX 4060 Ti 16GB, RTX 3090 d\'occasion ou RTX 4090 ?', a: 'Choisissez d\'abord selon la VRAM : 16 Go font tourner le 14B, 24 Go le 32B avec un contexte réduit. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) indique (pages lues le 23 décembre 2026) : environ 449 $ en neuf pour la RTX 4060 Ti 16GB, une médiane d\'occasion de 1 650 $ pour la RTX 3090 (annonces vendues sur eBay États-Unis, novembre 2026) et, sur sa [page de prix des GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), une médiane d\'occasion de 2 860 $ pour la RTX 4090 (octobre 2026 ; son guide de la 3090 indique désormais environ 3 000 $). La 3090 et la 4090 ont toutes deux 24 Go : le palier 32B coûte donc moins cher avec la 3090 ; les prix évoluent, vérifiez les annonces actuelles.' },
           { q: 'Faut-il exécuter un distillé R1 ou Qwen3 pour le raisonnement local ?', a: 'La fiche de DeepSeek-R1-0528-Qwen3-8B indique à AIME 2024 86,0 % pour R1-0528-Qwen3-8B, 76,0 % pour Qwen3-8B et 81,4 % pour Qwen3-32B, et à GPQA Diamond 61,1 %, 62,0 % et 68,4 %. Ce sont des chiffres communiqués par le développeur, issus d\'une seule fiche, et les modèles Qwen3 d\'Ollama affichent un contexte de 40K contre 128K pour les distillés. Aucune des deux familles n\'est meilleure sur toutes les tâches ; testez les deux avec vos propres prompts.' },
           { q: 'Existe-t-il des versions affinées en japonais ou en coréen des distillés R1 ?', a: 'Oui, deux exemples sur Hugging Face : `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`, un affinage en japonais du distillé 14B (MIT selon sa fiche), et `OLAIR/ko-r1-7b-v2.0.3`, un affinage du distillé 7B sur des données de raisonnement en coréen (MIT). La fiche d\'OLAIR avertit que le modèle « is still vulnerable to Korean-related inputs, leading to endless loops of thinking ». PromptQuorum n\'a exécuté aucun des deux modèles.' },
           { q: 'Puis-je exécuter les distillés sans terminal ?', a: 'Oui. L\'article de LM Studio sur DeepSeek-R1 liste les distillés 1,5B, 7B, 8B, 14B, 32B et 70B, indique que 16 Go de RAM suffisent pour le 7B ou le 8B et affiche le raisonnement dans une section repliable. Cherchez le modèle dans l\'application, téléchargez une variante Q4 et réglez la même température (0,6). Les libellés des menus peuvent varier selon la version de l\'application et la langue d\'affichage.' },
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Journal des mises à jour',
         items: [
           'Publié le 2026-06-19. Prochaine revue prévue le 2027-06-23 (palier de fraîcheur semestriel).',
-          'Sources lues le 23 décembre 2026 : fiches de modèle DeepSeek (DeepSeek-R1 et DeepSeek-R1-0528-Qwen3-8B), bibliothèque et documentation d\'Ollama, page de dépréciation d\'OpenAI et pages de prix de GPU d\'InsiderLLM.',
+          'Sources lues le 23 décembre 2026 : fiches de modèle DeepSeek ([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) et [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)), [page des tags de la bibliothèque Ollama](https://ollama.com/library/deepseek-r1/tags) et documentation, [page de dépréciation d\'OpenAI](https://developers.openai.com/api/docs/deprecations), [page DeepSeek-R1-GGUF d\'Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) et pages GPU d\'InsiderLLM ([prix des GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [guide d\'achat de GPU d\'occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) et [guide de la RTX 3090 d\'occasion](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           'Cette version énonce le critère de classement dès le début, liste les scores de DeepSeek pour les six distillés et le 8B, ajoute les valeurs par défaut du contexte Ollama et les tailles de cache, et date chaque prix.',
         ],
       },
@@ -925,8 +925,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-ja.webp',
-    title: 'ローカル推論モデル2026: DeepSeek-R1ディスティル比較',
-    seoTitle: 'DeepSeek-R1ローカル推論2026: ディスティル比較',
+    title: 'ローカル推論モデル2026: DeepSeek-R1ディスティルをVRAM別に比較',
+    seoTitle: 'DeepSeek-R1ローカル推論2026: VRAM別比較',
     intro: '671B版のDeepSeek-R1全体はデータセンター向けのハードウェアが必要なため、ローカルで使うのは6種類の公式ディスティル(1.5B〜70B)かDeepSeek-R1-0528-Qwen3-8Bのいずれかです。PromptQuorumは1つの基準で並べています。各VRAM帯にQ4_K_Mのファイルが収まり、コンテキスト用の余裕も残る最大のモデルです。各帯について、DeepSeekが公表したスコア、Ollamaのコマンド、例となるGPUを載せています。',
     metaDescription: 'DeepSeek-R1ディスティルを必要なVRAM別に整理。8GBは7B、16GBは14B、24GBは32B。DeepSeek公表のAIMEスコア、Ollamaコマンド、GPU価格を掲載。',
     twitterDescription: 'ローカル推論向けDeepSeek-R1ディスティルをVRAM別に整理: 8GBは7B、16GBは14B、24GBは32B、48GBは70B。スコアはDeepSeek公表値です。',
@@ -942,16 +942,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['ローカル推論モデル おすすめ', 'deepseek r1 ディスティル', 'deepseek r1 ローカル', 'ローカル推論モデル gpu', 'r1-0528-qwen3-8b'],
     ctaText: 'DeepSeek-R1ディスティルをローカルで動かしていますか? PromptQuorumを使えば、同じ推論プロンプトをローカルモデルとGPT-6.2 Sol・Claude・Geminiに一度に送信できます — ディスティルがフロンティアの推論にどこまで匹敵し、どこで及ばないかを正確に確認できます。',
-    leadAnswerBlock: '**PromptQuorumは、Q4_K_MでコンテキストのVRAM余裕も確保できる最大のDeepSeek-R1ディスティルを基準に並べています。8GBは7Bまたは8B、16GBは14B、24GBはコンテキストを短くした32B、48GBは70Bです。** スコアはDeepSeekの公表値で、PromptQuorumの測定ではありません。',
+    leadAnswerBlock: '**PromptQuorumは、Q4_K_MでコンテキストのVRAM余裕も確保できる最大のDeepSeek-R1ディスティルを基準に並べています。8GBは7Bまたは8B、16GBは14B、24GBはコンテキストを短くした32B、48GBもコンテキストを短くした70Bです。** スコアはDeepSeekの公表値で、PromptQuorumの測定ではありません。',
     quickAnswerTop: {
       ja: {
         question: '自分のGPUにとって最良のローカル推論モデルとなるDeepSeek-R1ディスティルはどれですか?',
-        answer: 'ここでの「最良」は、コンテキスト用の余裕を残してQ4_K_MのファイルがVRAMに収まる最大のディスティルを指します。8GBなら7Bか8B、16GBなら14B、24GBならコンテキストを短くした32Bで、70Bには48GBが必要です。DeepSeek-R1-0528-Qwen3-8Bのモデルカードでは、8BのAIME 2024が86.0%、Qwen3-8Bは76.0%と記載されています。',
+        answer: 'ここでの「最良」は、コンテキスト用の余裕を残してQ4_K_MのファイルがVRAMに収まる最大のディスティルを指します。8GBなら7Bか8B、16GBなら14B、24GBならコンテキストを短くした32B、48GBならコンテキストを短くした70Bです。DeepSeek-R1-0528-Qwen3-8Bのモデルカードでは、8BのAIME 2024が86.0%、Qwen3-8Bは76.0%と記載されています。',
         bullets: [
           'VRAM 8GB: DeepSeek-R1-Distill-Qwen-7B(DeepSeekのカードでAIME 2024は55.5%、ファイル4.7GB)またはDeepSeek-R1-0528-Qwen3-8B(86.0%、ファイル5.2GB)',
           'VRAM 16GB: DeepSeek-R1-Distill-Qwen-14B(69.7%、ファイル9.0GB)。32Kのコンテキストは16ビットのキャッシュで約6.4GB増えます(PromptQuorumの計算)',
           'VRAM 24GB: DeepSeek-R1-Distill-Qwen-32B(72.6%、ファイル20GB)。コンテキストは短めにします(下のコンテキストの注記を参照)',
-          '48GB(24GBのカード2枚または48GBのカード1枚): DeepSeek-R1-Distill-Llama-70B(70.0%、ファイル43GB)',
+          '48GB(24GBのカード2枚または48GBのカード1枚): DeepSeek-R1-Distill-Llama-70B(70.0%、ファイル43GB)。16Kの16ビットキャッシュで約5.4GB増えるため、コンテキストは8K前後に抑えます(PromptQuorumの計算)',
           'スコアはDeepSeekのモデルカードに記載されたpass@1の値です。カードごとに設定が異なり、PromptQuorumは再測定していません',
           'このページは推論のみを扱います。コーディングについてはDeepSeek対Qwenのコーディングガイドを参照してください',
         ],
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'DeepSeekのカードでは、AIME 2024で14B(69.7%)と32B(72.6%)がo1-mini(63.6%)を上回っています。OpenAIは2025年10月27日にo1-miniを終了したため、これは過去の参考値です。',
           '70BはMATH-500、GPQA Diamond、LiveCodeBenchで6種中最高ですが、AIME 2024で最高なのは32Bです。',
           'DeepSeek-R1-0528-Qwen3-8Bは自身のカードでAIME 2024が86.0%、Qwen3-8B(76.0%)より10ポイント高く、GPQA Diamondは61.1%対62.0%と記載されています。',
-          'コンテキストはVRAMを消費します。OllamaはVRAMが24GiB未満だと既定で4kトークンで、32Bのファイルに32Kのキャッシュを足すと24GBを超えます(設定の極意を参照)。',
+          'コンテキストはVRAMを消費します。OllamaはVRAMが24GiB未満だと既定で4kトークンで、32Bのファイルに32Kのキャッシュを足すと24GBを、70Bのファイルに16Kのキャッシュを足すと48GBを超えます(設定の極意を参照)。',
           'どのディスティルも1つのコマンドで入ります(例: `ollama run deepseek-r1:14b`)。DeepSeekは温度0.6を推奨し、最初の6種ではシステムプロンプトを使わないよう勧めています。',
           'R1はDeepSeekの現行世代ではなく(現行はDeepSeek-V4)、R1ディスティルは別のオープンウェイトとして公開され、今もローカルで動かせます。このページは推論のみを扱い、コーディングはDeepSeek対Qwenのコーディングガイドを参照してください。',
         ],
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: 'ローカル推論モデルとは?',
         content: [
-          '**推論モデルとは、最終回答の前に明示的な思考の連鎖(chain-of-thought)を生成するよう訓練されたLLMで、これにより同サイズの標準的なチャットモデルよりも数学・論理・多段階問題に格段に強くなります。** DeepSeek-R1ディスティルは推論モデルであり、回答の中で「声に出して考え」、回答を確定する前に各ステップを確認・修正します。',
+          '**推論モデルとは、最終回答の前に明示的な思考の連鎖(chain-of-thought)を生成するよう訓練されたLLMで、これにより、標準的なチャットモデルより数学・論理・多段階問題に強くなる傾向があります(DeepSeekのR1カードでは、AIME 2024でGPT-4o-0513が9.3%、o1-miniが63.6%)。** DeepSeek-R1ディスティルは推論モデルであり、回答の中で「声に出して考え」、回答を確定する前に各ステップを確認・修正します。',
           'トレードオフはレイテンシと冗長さです。推論モデルは問題を解くために余分なトークンを費やすため、1つの回答に数秒と数百トークンの可視的な推論がかかることがあります。数学の証明や論理パズルにはまさに求めるものですが、手早い事実検索には無駄な時間です。',
           '混同されやすい点として、DeepSeek-V3はチャットモデル、DeepSeek-R1は推論モデルです。アーキテクチャの系統は共通ですが調整の目的が異なり、どちらも現在は旧世代です。V4-Flashのモデルカードには、1つのモデルに3つの推論強度モード(Non-think、Think High、Think Max)が記載されています。手元のハードウェアで段階的に問題を解くなら、R1ディスティルが現実的な選択肢です。蒸留で何が残り何が失われるかは[DeepSeek-R1とディスティルの違い](/ja/power-local-llm/deepseek-r1-vs-distills-explained-2026)でPromptQuorumが解説しています。',
           '**更新:** DeepSeekの現在の世代はDeepSeek-V4(FlashおよびPro)で、MITライセンスのオープンウェイトとして公開されています(プレビュー版は2026年4月24日)。DeepSeekのAPIは現在V4を提供しており、deepseek-chat(V3世代)とdeepseek-reasoner(R1世代)のエイリアスは2026年7月24日以降に完全に廃止されると告知されました。R1の蒸留モデルは独立したオープンウェイトのリリースで、この告知の対象ではなく、引き続きローカルで動作します。V4自体はコンシューマーGPU向けのモデルではありません。V4-Proは総パラメータ1.6T(アクティブ49B)、当初のV4-Flashは284B(アクティブ13B)で、4ビット精度(パラメータ数×0.5バイト)でも重みだけでおよそ140 GB(Flash)から800 GB(Pro)が必要です。DeepSeekのモデルカードにGPU要件の記載はありません。コンシューマーGPU1枚での推論には、引き続き蒸留モデルが現実的な選択肢です。',
@@ -1000,11 +1000,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'ローカル推論モデルとは、回答の前に明示的な思考の連鎖を書くLLMであり、同サイズのチャットモデルよりも数学と論理に強くなります。',
+            text: 'ローカル推論モデルとは、回答の前に明示的な思考の連鎖を書くLLMであり、標準的なチャットモデルより数学と論理に強くなる傾向があります。',
           },
           {
             type: 'plain-terms',
-            text: '推論モデルは、途中の計算を見せる学生だと考えてください。遅くて書く量も多いですが、答えを口走るだけのモデルよりも多段階問題を格段に正しく解きます。',
+            text: '推論モデルは、途中の計算を見せる学生だと考えてください。遅くて書く量も多いですが、答えを口走るだけのモデルよりも、多段階問題を正しく解ける傾向があります。',
           },
         ],
       },
@@ -1020,11 +1020,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ディスティル': 'DeepSeek-R1-Distill-Llama-8B', 'ベースモデル': 'Llama-3.1-8B', 'ファイル (Q4_K_M)': '約4.9 GB', 'VRAM帯': '8 GB', 'ライセンス': 'MIT(ベース: Llama 3.1ライセンス)' },
           { 'ディスティル': 'DeepSeek-R1-Distill-Qwen-14B', 'ベースモデル': 'Qwen2.5-14B', 'ファイル (Q4_K_M)': '約9.0 GB', 'VRAM帯': '16 GB', 'ライセンス': 'MIT(ベース: Apache 2.0)' },
           { 'ディスティル': 'DeepSeek-R1-Distill-Qwen-32B', 'ベースモデル': 'Qwen2.5-32B', 'ファイル (Q4_K_M)': '約20 GB', 'VRAM帯': '24 GB(短いコンテキスト)', 'ライセンス': 'MIT(ベース: Apache 2.0)' },
-          { 'ディスティル': 'DeepSeek-R1-Distill-Llama-70B', 'ベースモデル': 'Llama-3.3-70B-Instruct', 'ファイル (Q4_K_M)': '約43 GB', 'VRAM帯': '48 GB', 'ライセンス': 'MIT(ベース: Llama 3.3ライセンス)' },
+          { 'ディスティル': 'DeepSeek-R1-Distill-Llama-70B', 'ベースモデル': 'Llama-3.3-70B-Instruct', 'ファイル (Q4_K_M)': '約43 GB', 'VRAM帯': '48 GB(短いコンテキスト)', 'ライセンス': 'MIT(ベース: Llama 3.3ライセンス)' },
         ],
         note: 'Ollamaでは、タグ`deepseek-r1:8b`はDeepSeek-R1-0528-Qwen3-8B(5.2GB、MIT、Qwen3-8B-Base)で、Llama 8Bのディスティルは`deepseek-r1:8b-llama-distill-q4_K_M`(4.9GB)です。ライセンスはDeepSeekのモデルカードの記載どおりです。商用利用の前に、カードとベースモデルのライセンスをお読みください。法的助言ではありません。',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'DeepSeek-R1ディスティルのVRAM帯: 1.5Bは4GBまたはCPU、7Bと8Bは8GB、14Bは16GB、32Bはコンテキストを短くして24GB、70Bは2枚のGPUで48GBが目安です。',
+        imageCaption: 'DeepSeek-R1ディスティルのVRAM帯: 1.5Bは4GBまたはCPU、7Bと8Bは8GB、14Bは16GB、32Bはコンテキストを短くして24GB、70Bは2枚のGPUでコンテキストを短くして48GBが目安です。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1049,14 +1049,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'ハードウェアティア別DeepSeek-R1ディスティルランキング',
-        content: '並べる基準は、Q4_K_MのファイルがそのVRAM帯に収まり、コンテキスト用の余裕も残る最大の公式ディスティルです。パラメータが多いほど推論に有利なのは、モデルがVRAMに収まっている間だけです。システムRAMにあふれると生成が大きく遅くなり、`ollama ps`でCPUとGPUの配分を確認できます。価格は2026年12月23日に読み取った米国の中古の販売実績です(購入のFAQを参照)。コンテキストの見積もりは下の設定の極意にあります。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+        content: '並べる基準は、Q4_K_MのファイルがそのVRAM帯に収まり、コンテキスト用の余裕も残る最大の公式ディスティルです。パラメータが多いほど推論に有利なのは、モデルがVRAMに収まっている間だけです。システムRAMにあふれると生成が大きく遅くなり、`ollama ps`でCPUとGPUの配分を確認できます。価格は2026年12月23日に読み取った米国の価格で、RTX 3060・3090・4090は中古、RTX 4060 Ti 16GBは新品です(購入のFAQを参照)。コンテキストの見積もりは下の設定の極意にあります。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'GPU帯とDeepSeek-R1ディスティルの対応: 8GBは7B(DeepSeekのカードでAIME 2024は55.5%)、16GBは14B(69.7%)、24GBはコンテキストを短くした32B(72.6%)、48GBは70B(70.0%)です。',
+        imageCaption: 'GPU帯とDeepSeek-R1ディスティルの対応: 8GBは7B(DeepSeekのカードでAIME 2024は55.5%)、16GBは14B(69.7%)、24GBはコンテキストを短くした32B(72.6%)、48GBはコンテキストを短くした70B(70.0%)です。',
         rankedItems: [
           {
             rank: 1,
             title: 'VRAM 8GB → DeepSeek-R1-Distill-Qwen-7B(RTX 3060 12GB)',
-            content: '7Bのディスティルはローカル推論の入口です。Q4_K_Mでファイルは4.7GB、DeepSeekのモデルカードでAIME 2024は55.5%です。32Kのキャッシュは約1.9GB増える計算(PromptQuorumの計算)なので、8GBに余裕を持って収まります。RTX 3060 12GBは例として挙げるカードで、InsiderLLMは中古の中央値を$330と記載しています(eBay米国の販売実績209件、2026年11月17日〜26日、送料別)。コマンド: `ollama run deepseek-r1:7b`。同じカードでは、より新しいDeepSeek-R1-0528-Qwen3-8B(`deepseek-r1:8b`)も選べます。',
+            content: '7Bのディスティルはローカル推論の入口です。Q4_K_Mでファイルは4.7GB、DeepSeekのモデルカードでAIME 2024は55.5%です。32Kのキャッシュは約1.9GB増える計算(PromptQuorumの計算)なので、8GBに余裕を持って収まります。RTX 3060 12GBは例として挙げるカードで、[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)は中古の中央値を$330と記載しています(eBay米国の販売実績209件、2026年11月17日〜26日、送料別)。コマンド: `ollama run deepseek-r1:7b`。同じカードでは、より新しいDeepSeek-R1-0528-Qwen3-8B(`deepseek-r1:8b`)も選べます。',
             affiliateLinks: [
               { label: 'Amazonで RTX 3060 12GB(製品リンク・開示済み)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'Neweggで RTX 3060 12GB(製品リンク・開示済み)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'VRAM 16GB → DeepSeek-R1-Distill-Qwen-14B(RTX 4060 Ti 16GB)',
-            content: 'DeepSeekのカードでは、14BのディスティルはAIME 2024が69.7%、MATH-500が93.9%で、同じ表のo1-mini(63.6%と90.0%)を上回っています。ファイルは9.0GBで、32Kの16ビットキャッシュは約6.4GB増える計算(PromptQuorumの計算)です。32Kでは16GBのほとんどを使うため、16Kのほうが安全です。RTX 4060 Ti 16GBは例として挙げるカードで、InsiderLLMは中古価格を約$430〜450で安定していると記載しています(2026年12月23日に読み取ったページ)。コマンド: `ollama run deepseek-r1:14b`。',
+            content: 'DeepSeekのカードでは、14BのディスティルはAIME 2024が69.7%、MATH-500が93.9%で、同じ表のo1-mini(63.6%と90.0%)を上回っています。ファイルは9.0GBで、32Kの16ビットキャッシュは約6.4GB増える計算(PromptQuorumの計算)です。32Kでは16GBのほとんどを使うため、16Kのほうが安全です。RTX 4060 Ti 16GBは例として挙げるカードで、[InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)は新品価格を約$449と記載しています(2026年12月23日に読み取ったページ)。コマンド: `ollama run deepseek-r1:14b`。',
             affiliateLinks: [
               { label: 'Amazonで RTX 4060 Ti 16GB(製品リンク・開示済み)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'Neweggで RTX 4060 Ti 16GB(製品リンク・開示済み)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -1074,7 +1074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: 'VRAM 24GB → DeepSeek-R1-Distill-Qwen-32B(中古のRTX 3090またはRTX 4090)',
-            content: '32Bのディスティルは、DeepSeekのカードで6種中AIME 2024が最高(72.6%)で、AIME 2024、MATH-500、GPQA Diamond、LiveCodeBenchのすべてでo1-miniより上に載っています。20GBのファイルに32Kのキャッシュ(約8.6GB、PromptQuorumの計算)を足すと24GBを超えるため、コンテキストは約8Kトークン、q8_0のキャッシュなら約16Kに抑えます。InsiderLLMは中古の中央値をRTX 3090が$1,650(eBay米国の販売実績225件、2026年11月13日〜23日)、RTX 4090が$2,860(216件、2026年10月)と記載しており、どちらも24GBです。コマンド: `ollama run deepseek-r1:32b`。',
+            content: '32Bのディスティルは、DeepSeekのカードで6種中AIME 2024が最高(72.6%)で、AIME 2024、MATH-500、GPQA Diamond、LiveCodeBenchのすべてでo1-miniより上に載っています。20GBのファイルに32Kのキャッシュ(約8.6GB、PromptQuorumの計算)を足すと24GBを超えるため、コンテキストは約8Kトークン、q8_0のキャッシュなら約16Kに抑えます。[InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)は中古の中央値をRTX 3090が$1,650(eBay米国の販売実績225件、2026年11月13日〜23日)、RTX 4090が$2,860(216件、2026年10月。[GPU価格のページ](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)による。3090のガイドでは現在、中古で約$3,000)と記載しており、どちらも24GBです。コマンド: `ollama run deepseek-r1:32b`。',
             affiliateLinks: [
               { label: 'eBayで RTX 3090 24GB(製品リンク・開示済み)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'Amazonで RTX 4090 24GB(製品リンク・開示済み)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -1084,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48GB → DeepSeek-R1-Distill-Llama-70B(24GBのGPU 2枚または48GBのカード1枚)',
-            content: 'DeepSeekのカードでは、70BのディスティルはMATH-500(94.5%)、GPQA Diamond(65.2%)、LiveCodeBench(57.5%)で6種中最高ですが、AIME 2024は70.0%で、32Bの72.6%より低くなっています。43GBのファイルは24GBのカード1枚には収まらないため、24GBのGPUを2枚(例: 中古のRTX 3090を2枚)か、48GBのワークステーション用カードを使い、キャッシュ分も見込みます。コマンド: `ollama run deepseek-r1:70b`。MATH-500やGPQAの上乗せ分が用途に効く場合に向いています。',
+            content: 'DeepSeekのカードでは、70BのディスティルはMATH-500(94.5%)、GPQA Diamond(65.2%)、LiveCodeBench(57.5%)で6種中最高ですが、AIME 2024は70.0%で、32Bの72.6%より低くなっています。43GBのファイルは24GBのカード1枚には収まらないため、24GBのGPUを2枚(例: 中古のRTX 3090を2枚)か、48GBのワークステーション用カードを使い、キャッシュ分も見込みます。70Bの16ビットキャッシュは1トークンあたり約0.33MB(PromptQuorumがconfig.jsonから計算)で、16Kトークンでは約5.4GBです。48GBではコンテキストを8K前後に抑えるか、q8_0のキャッシュを使います。コマンド: `ollama run deepseek-r1:70b`。MATH-500やGPQAの上乗せ分が用途に効く場合に向いています。',
             affiliateLinks: [
               { label: 'eBayで RTX 3090 24GB(デュアルGPU構成)(製品リンク・開示済み)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: '推論モデルを使うべきでないのはどんなときか?',
-        content: '**タスクが推論タスクでないときは推論モデルを避けてください — 遅く、より冗長で、単純な検索やチャットでは精度も変わりません。** 代わりにLlama 3.3のような標準的なチャットモデルを使ってください。',
+        content: '**タスクが推論タスクでないときは推論モデルを避けてください — 遅く、より冗長で、単純な検索やチャットでは追加の推論があまり効かない場合があります。** 代わりにLlama 3.3のような標準的なチャットモデルを使ってください。',
         items: [
           '手早い事実検索には避けてください — 可視的な思考の連鎖は、チャットモデルなら即座に返す回答に対してトークンと時間を浪費します。',
           'オープンエンドな会話には避けてください — 推論モデルは対話ではなく、正解のある問題向けにチューニングされています。',
@@ -1143,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DeepSeek-R1のモデルカードは、温度0.5〜0.7(0.6を推奨)とし、R1とそのディスティルではシステムプロンプトを使わず、指示をすべてユーザープロンプトに入れるよう勧めています。** カードによると、これで延々と続く繰り返しや支離滅裂な出力を避けられます。数学では「Please reason step by step, and put your final answer within \\boxed{}」をプロンプトに加えるよう提案しています。DeepSeekのR1-0528のカードにはR1-0528がシステムプロンプトに対応すると書かれているため、実際に使うモデルのカードを確認してください。',
           '2つ目に重要な設定がコンテキストです。Ollamaの既定のコンテキスト長はVRAMで決まり、24GiB未満は4kトークン、24〜48GiBは32k、それ以上は256kです(Ollamaのドキュメント)。長い推論は4kトークンを超えることがあり、DeepSeekの評価では最大32,768トークンの生成が許されていました。変更は`OLLAMA_CONTEXT_LENGTH`で行います(例: `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`)。',
-          'トークンごとにキャッシュのメモリも使います。PromptQuorumが各モデルのconfig.jsonから16ビットのキャッシュで計算した値は、7Bが1トークンあたり約57kB(32Kトークンで1.9GB)、14Bが197kB(6.4GB)、32Bが262kB(8.6GB)です。`OLLAMA_KV_CACHE_TYPE=q8_0`でキャッシュはおよそ半分になります(OllamaのFAQ。Flash Attentionが必要です)。',
+          'トークンごとにキャッシュのメモリも使います。PromptQuorumが各モデルのconfig.jsonから16ビットのキャッシュで計算した値は、7Bが1トークンあたり約57kB(32Kトークンで1.9GB)、14Bが197kB(6.4GB)、32Bが262kB(8.6GB)、70Bが328kB(10.7GB)です。`OLLAMA_KV_CACHE_TYPE=q8_0`でキャッシュはおよそ半分になります(OllamaのFAQ。Flash Attentionが必要です)。',
         ],
         note: '温度とシステムプロンプトの助言はDeepSeek-R1のカードに基づき、最初の6種のディスティルが対象です。DeepSeek-R1-0528-Qwen3-8Bに使う前に、そのモデルカードを確認してください。キャッシュのサイズは計算値で、測定値ではありません。',
       },
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '16GBのGPU → DeepSeek-R1-Distill-Qwen-14B(16Kのコンテキストで収まる最大のもの)',
             '24GBのGPU → DeepSeek-R1-Distill-Qwen-32B(コンテキストを短くするか、q8_0のキャッシュを使う)',
             '8GBのGPU → DeepSeek-R1-0528-Qwen3-8Bまたは7Bのディスティル',
-            '48GB(GPU 2枚またはワークステーション用カード1枚) → DeepSeek-R1-Distill-Llama-70B',
+            '48GB(GPU 2枚またはワークステーション用カード1枚) → DeepSeek-R1-Distill-Llama-70B(コンテキストを約8Kに抑えるか、q8_0のキャッシュを使う)',
           ],
           cloudIf: [
             'どのディスティルでも足りない推論が必要 → PromptQuorumでGPT-6.2 Sol、Claude、Geminiと比較する',
@@ -1183,17 +1183,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'DeepSeek-R1は今もDeepSeekの最新モデルですか?', a: 'いいえ。DeepSeekの現在の世代はDeepSeek-V4(FlashおよびPro)です。APIのエイリアスdeepseek-reasoner(R1世代)とdeepseek-chat(V3世代)は、2026年7月24日以降に完全に廃止されると告知されました。オープンウェイトのR1蒸留モデルは独立したリリースで、この告知の対象ではなく、引き続きOllamaでローカル実行できます。' },
-          { q: 'フル671BのDeepSeek-R1をローカルで動かせますか?', a: 'いいえ。フルのDeepSeek-R1は671BパラメータのMixture-of-Expertsモデル(トークンあたり約37Bがアクティブ)で、Q4で約376〜404 GBのVRAMを必要とします — データセンターのハードウェア専用です。自宅ではそのディスティルのいずれか(1.5B〜70B)を動かします。Unslothの1.58ビットビルド(約131 GB)は存在しますが、毎秒約0.3トークンで動作し、実用的なセットアップというより珍品です。' },
+          { q: 'フル671BのDeepSeek-R1をローカルで動かせますか?', a: 'いいえ。フルのDeepSeek-R1は671BパラメータのMixture-of-Expertsモデル(トークンあたり約37Bがアクティブ)で、OllamaのQ4既定ファイルは404 GBで、データセンター向けのハードウェアが必要です。自宅ではそのディスティルのいずれか(1.5B〜70B)を動かします。[Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)はフルモデルの1.58ビット動的量子化を掲載しています(比較表で131 GB、ファイル一覧で140 GB)。速度はハードウェアに依存し、PromptQuorumは測定していません。' },
           { q: 'どのDeepSeek-R1ディスティルを動かすべきですか?', a: 'VRAMによります。PromptQuorumの基準は、コンテキストの余裕を残して収まる最大のディスティルです。16GBなら14B、24GBならコンテキストを短くした32Bです。DeepSeekのカードでは、AIME 2024が32Bで72.6%、14Bで69.7%、o1-miniで63.6%と記載されています。' },
           { q: 'DeepSeekの最新の小型推論モデルは何ですか?', a: 'DeepSeek-R1-0528-Qwen3-8Bです。R1-0528の推論の過程をQwen3-8B-Baseに蒸留したものです。DeepSeekのカードでは、AIME 2024が86.0%(Qwen3-8Bは76.0%で10ポイント高い)、GPQA Diamondが61.1%対62.0%と記載されています。Ollamaのファイルは5.2GBなので、短いコンテキストなら8GBのカードに収まります。' },
           { q: 'DeepSeek-V4は、1枚のGPUでのローカル推論でR1ディスティルに取って代わりますか?', a: 'いいえ。DeepSeek-V4(FlashおよびPro)はDeepSeekの現在の世代で、MITライセンスのオープンウェイトとして公開されていますが、コンシューマーGPU1枚には大きすぎます。V4-Proは1.6Tパラメータ(アクティブ49B)、当初のV4-Flashは284B(アクティブ13B)で、4ビット精度でも重みだけでおよそ140〜800 GBが必要です。1枚のカードでのローカル推論には、このページのR1蒸留モデルが引き続き現実的な選択肢です。V4はマルチGPUやデータセンター向けのハードウェア、またはDeepSeekのホスト型APIで利用するモデルです。' },
-          { q: 'OpenAI o1-miniとの比較は今でも意味がありますか?', a: '固定された参考値としては意味があります。DeepSeekが公表したスコアは変わっておらず、たとえばAIME 2024でo1-miniが63.6%、32Bのディスティルが72.6%です。現在の比較としては意味がありません。OpenAIの廃止予定のページでは、o1-miniは2025年10月27日に終了したと記載されています。OpenAIの現行のモデルIDにはgpt-6-lunaやgpt-6.2-solがあります。現在の基準が欲しければ、同じプロンプトをそのどれかで実行してください。' },
-          { q: '各ディスティルにはどれだけのVRAMが必要ですか?', a: 'Ollamaの既定Q4_K_Mのファイルは、1.5Bが1.1GB、7Bが4.7GB、8B(R1-0528-Qwen3-8B)が5.2GB、14Bが9.0GB、32Bが20GB、70Bが43GBです。これにコンテキストのキャッシュが加わります。32Kトークンで7Bは約1.9GB、14Bは約6.4GB、32Bは約8.6GBです(PromptQuorumの計算)。8Bの8ビット版のファイルは8.9GB、FP16は16GBです。' },
-          { q: 'DeepSeek-R1はコーディングが得意ですか?', a: '本ガイドは推論(数学・論理・多段階)のみをランキングします。コード生成ではトレードオフが異なります — コーディングのスループットのために推論ディスティルを選ぶのではなく、/ja/power-local-llm/deepseek-vs-qwen-coding-local-2026 の専用比較を参照してください。' },
+          { q: 'OpenAI o1-miniとの比較は今でも意味がありますか?', a: '固定された参考値としては意味があります。DeepSeekが公表したスコアは変わっておらず、たとえばAIME 2024でo1-miniが63.6%、32Bのディスティルが72.6%です。現在の比較としては意味がありません。[OpenAIの廃止予定のページ](https://developers.openai.com/api/docs/deprecations)では、o1-miniは2025年10月27日に終了したと記載されています。OpenAIの現行のモデルIDにはgpt-6-lunaやgpt-6.2-solがあります。現在の基準が欲しければ、同じプロンプトをそのどれかで実行してください。' },
+          { q: '各ディスティルにはどれだけのVRAMが必要ですか?', a: '[Ollamaの既定Q4_K_Mのファイル](https://ollama.com/library/deepseek-r1/tags)は、1.5Bが1.1GB、7Bが4.7GB、8B(R1-0528-Qwen3-8B)が5.2GB、14Bが9.0GB、32Bが20GB、70Bが43GBです。これにコンテキストのキャッシュが加わります。32Kトークンで7Bは約1.9GB、14Bは約6.4GB、32Bは約8.6GBです(PromptQuorumの計算)。8Bの8ビット版のファイルは8.9GB、FP16は16GBです。' },
+          { q: 'DeepSeek-R1はコーディングが得意ですか?', a: '本ガイドは推論(数学・論理・多段階)のみをランキングします。コード生成ではトレードオフが異なります — コーディングのスループットのために推論ディスティルを選ぶのではなく、[DeepSeek vs Qwenのコーディング比較](/ja/power-local-llm/deepseek-vs-qwen-coding-local-2026)を参照してください。' },
           { q: 'DeepSeek-V3とDeepSeek-R1の違いは何ですか?', a: 'DeepSeek-V3(2024年12月)は会話向けに調整されたチャットモデルで、DeepSeek-R1(2025年1月)は答える前に明示的な思考の連鎖を出力する推論モデルです。どちらも現在は旧世代で、DeepSeek-V4は1つのモデルファミリーに推論強度のモード(V4-Flashのモデルカードによると Non-think、Think High、Think Max)を備えています。一般向けGPUでのローカルの数学や論理には、R1ディスティルを使ってください。' },
           { q: 'DeepSeek-R1ディスティルがループしたり意味不明な出力をしたりするのはなぜですか?', a: '設定の問題であることが多いです。温度を0.6(0.5〜0.7でも可)にし、最初の6種ではシステムプロンプトを外して、指示をすべてユーザーメッセージに入れてください。DeepSeekのカードによると、これで延々と続く繰り返しや支離滅裂な出力を避けられます。コンテキストが推論の長さより短いと、回答が途中で切れることもあります。VRAMに余裕があれば`OLLAMA_CONTEXT_LENGTH`を増やしてください。' },
           { q: 'ディスティルのライセンスは何ですか?', a: 'DeepSeekのモデルカードによると、DeepSeek-R1のリポジトリと重みはMITライセンスで、各ディスティルは独自のライセンスを持つベースモデルから派生しています。Qwenベースのモデルは Qwen2.5(Apache 2.0)、8BはLlama 3.1、70BはLlama 3.3です。DeepSeek-R1-0528-Qwen3-8Bは、カードでMITライセンスとされています。商用利用の前にカードとライセンス本文をお読みください。法的助言ではありません。' },
-          { q: 'ローカル推論にはどのGPUを買うべきですか? RTX 4060 Ti 16GB、中古のRTX 3090、RTX 4090?', a: 'まずVRAMで選びます。16GBは14B、24GBはコンテキストを短くした32Bです。InsiderLLMは中古価格を次のように記載しています(2026年12月23日に読み取り)。RTX 4060 Ti 16GBは約$430〜450、RTX 3090は中央値$1,650(eBay米国の販売実績、2026年11月)、RTX 4090は$2,860(2026年10月)です。3090と4090はどちらも24GBなので、32Bの帯は3090のほうが安く済みます。価格は変動するため、最新の出品を確認してください。' },
+          { q: 'ローカル推論にはどのGPUを買うべきですか? RTX 4060 Ti 16GB、中古のRTX 3090、RTX 4090?', a: 'まずVRAMで選びます。16GBは14B、24GBはコンテキストを短くした32Bです。[InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)は次のように記載しています(2026年12月23日に読み取り)。RTX 4060 Ti 16GBは新品で約$449、RTX 3090は中古の中央値$1,650(eBay米国の販売実績、2026年11月)、RTX 4090は[GPU価格のページ](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)で中古の中央値$2,860(2026年10月。3090のガイドでは現在約$3,000)です。3090と4090はどちらも24GBなので、32Bの帯は3090のほうが安く済みます。価格は変動するため、最新の出品を確認してください。' },
           { q: 'ローカル推論にはR1ディスティルとQwen3のどちらを使うべきですか?', a: 'DeepSeek-R1-0528-Qwen3-8Bのカードでは、AIME 2024が R1-0528-Qwen3-8Bで86.0%、Qwen3-8Bで76.0%、Qwen3-32Bで81.4%、GPQA Diamondが61.1%、62.0%、68.4%と記載されています。これは開発元が1枚のカードで示した数値で、OllamaのQwen3モデルのコンテキストは40K、ディスティルは128Kです。どちらのファミリーも全タスクで優れているわけではないため、自分のプロンプトで両方を試してください。' },
           { q: 'R1ディスティルを日本語や韓国語で追加学習したモデルはありますか?', a: 'はい。Hugging Faceに2つの例があります。`cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`は14Bのディスティルを日本語で追加学習したもの(カードによるとMIT)、`OLAIR/ko-r1-7b-v2.0.3`は7Bのディスティルを韓国語の推論データで追加学習したもの(MIT)です。OLAIRのカードには、このモデルが「is still vulnerable to Korean-related inputs, leading to endless loops of thinking」と注意書きがあります。PromptQuorumはどちらのモデルも実行していません。' },
           { q: 'ターミナルなしでディスティルを動かせますか?', a: 'はい。LM StudioのDeepSeek-R1の記事には、1.5B、7B、8B、14B、32B、70Bのディスティルが挙げられ、7Bや8Bには16GBのRAMで足りると書かれており、推論は折りたたみ表示になります。アプリでモデルを検索し、Q4のビルドをダウンロードして、同じ温度(0.6)に設定してください。メニューの表記は、アプリのバージョンや表示言語によって異なる場合があります。' },
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '更新ログ',
         items: [
           '2026-06-19に公開。次回の見直しは2027-06-23の予定です(半年ごとの更新区分)。',
-          '2026年12月23日に読み取った情報源: DeepSeekのモデルカード(DeepSeek-R1とDeepSeek-R1-0528-Qwen3-8B)、Ollamaのライブラリとドキュメント、OpenAIの廃止予定のページ、InsiderLLMのGPU価格のページ。',
+          '2026年12月23日に読み取った情報源: DeepSeekのモデルカード([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1)と[DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B))、[Ollamaライブラリのタグのページ](https://ollama.com/library/deepseek-r1/tags)とドキュメント、[OpenAIの廃止予定のページ](https://developers.openai.com/api/docs/deprecations)、[UnslothのDeepSeek-R1-GGUFのページ](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)、InsiderLLMのGPUのページ([GPU価格](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、[中古GPUの購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)、[中古RTX 3090のガイド](https://insiderllm.com/guides/used-rtx-3090-buying-guide/))。',
           'この版では、並べる基準を冒頭で示し、6種のディスティルと8BについてDeepSeekのスコアを掲載し、Ollamaの既定コンテキストとキャッシュのサイズを加え、各価格に日付を付けています。',
         ],
       },
@@ -1230,8 +1230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-zh.webp',
-    title: '2026 最佳本地推理模型：DeepSeek-R1 蒸馏版排名',
-    seoTitle: '2026 最佳本地推理模型：DeepSeek-R1 蒸馏版排名',
+    title: '2026 最佳本地推理模型：DeepSeek-R1 蒸馏版按显存排名',
+    seoTitle: '2026 最佳本地推理模型：DeepSeek-R1 按显存排名',
     intro: '完整的 671B DeepSeek-R1 需要数据中心级硬件，因此本地使用意味着选择它的 6 个官方蒸馏模型（1.5B 至 70B）之一，或 DeepSeek-R1-0528-Qwen3-8B。PromptQuorum 只用一个标准排序：Q4_K_M 文件能放进对应显存档位、并为上下文留出空间的最大模型。每个档位都列出 DeepSeek 公布的分数、Ollama 命令和示例 GPU。',
     metaDescription: '按所需显存排序 DeepSeek-R1 蒸馏模型：8 GB 用 7B，16 GB 用 14B，24 GB 用 32B。附 DeepSeek 公布的 AIME 分数、Ollama 命令与 GPU 价格。',
     twitterDescription: '按显存排序的本地推理 DeepSeek-R1 蒸馏模型：8 GB 用 7B，16 GB 用 14B，24 GB 用 32B，48 GB 用 70B。分数均为 DeepSeek 公布。',
@@ -1247,16 +1247,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['最佳本地推理模型', 'deepseek r1 蒸馏版', 'deepseek r1 本地运行', '本地推理模型 gpu', 'r1-0528-qwen3-8b'],
     ctaText: '正在本地运行 DeepSeek-R1 蒸馏版？用 PromptQuorum 一次性把同一个推理提示词发送给你的本地模型以及 GPT-6.2 Sol、Claude 和 Gemini——直观看到蒸馏版在哪里能比肩前沿推理，又在哪里力不从心。',
-    leadAnswerBlock: '**PromptQuorum 按“Q4_K_M 下能放进显存并为上下文留出空间的最大 DeepSeek-R1 蒸馏模型”排序：8 GB 用 7B 或 8B，16 GB 用 14B，24 GB 用缩短上下文的 32B，48 GB 用 70B。** 文中分数来自 DeepSeek，并非 PromptQuorum 的测试。',
+    leadAnswerBlock: '**PromptQuorum 按“Q4_K_M 下能放进显存并为上下文留出空间的最大 DeepSeek-R1 蒸馏模型”排序：8 GB 用 7B 或 8B，16 GB 用 14B，24 GB 用缩短上下文的 32B，48 GB 用同样缩短上下文的 70B。** 文中分数来自 DeepSeek，并非 PromptQuorum 的测试。',
     quickAnswerTop: {
       zh: {
         question: '哪个 DeepSeek-R1 蒸馏版是适合我 GPU 的最佳本地推理模型？',
-        answer: '这里的“最佳”指 Q4_K_M 文件能放进显存并为上下文留出空间的最大蒸馏模型：8 GB 运行 7B 或 8B，16 GB 运行 14B，24 GB 运行缩短上下文的 32B，70B 需要 48 GB。DeepSeek-R1-0528-Qwen3-8B 的模型卡给出 8B 的 AIME 2024 为 86.0%，Qwen3-8B 为 76.0%。',
+        answer: '这里的“最佳”指 Q4_K_M 文件能放进显存并为上下文留出空间的最大蒸馏模型：8 GB 运行 7B 或 8B，16 GB 运行 14B，24 GB 运行缩短上下文的 32B，48 GB 运行同样缩短上下文的 70B。DeepSeek-R1-0528-Qwen3-8B 的模型卡给出 8B 的 AIME 2024 为 86.0%，Qwen3-8B 为 76.0%。',
         bullets: [
           '8 GB 显存：DeepSeek-R1-Distill-Qwen-7B（DeepSeek 模型卡上 AIME 2024 为 55.5%，文件 4.7 GB）或 DeepSeek-R1-0528-Qwen3-8B（86.0%，文件 5.2 GB）',
           '16 GB 显存：DeepSeek-R1-Distill-Qwen-14B（69.7%，文件 9.0 GB）；32K 上下文在 16 位缓存下约增加 6.4 GB（PromptQuorum 计算）',
           '24 GB 显存：DeepSeek-R1-Distill-Qwen-32B（72.6%，文件 20 GB）；上下文要保持较短，见下方上下文说明',
-          '48 GB（两张 24 GB 显卡或一张 48 GB 显卡）：DeepSeek-R1-Distill-Llama-70B（70.0%，文件 43 GB）',
+          '48 GB（两张 24 GB 显卡或一张 48 GB 显卡）：DeepSeek-R1-Distill-Llama-70B（70.0%，文件 43 GB）；16K 的 16 位缓存约增加 5.4 GB，所以上下文应保持在 8K 左右（PromptQuorum 计算）',
           '分数是 DeepSeek 模型卡上的 pass@1 数值；各模型卡的设置不同，PromptQuorum 没有重新测试',
           '本页只排序推理能力；编程请看 DeepSeek 与 Qwen 本地编程指南',
         ],
@@ -1287,7 +1287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '在 DeepSeek 的模型卡上，14B（69.7%）和 32B（72.6%）的 AIME 2024 分数高于 o1-mini（63.6%）；OpenAI 已于 2025 年 10 月 27 日停用 o1-mini，因此这只是历史参照。',
           '6 个模型中，70B 在 MATH-500、GPQA Diamond 和 LiveCodeBench 上最高，但 AIME 2024 最高的是 32B。',
           'DeepSeek-R1-0528-Qwen3-8B 在自己的模型卡上给出 AIME 2024 为 86.0%，比 Qwen3-8B（76.0%）高 10 个百分点；GPQA Diamond 为 61.1%，对比 62.0%。',
-          '上下文也占显存：显存低于 24 GiB 时 Ollama 默认 4k token，32B 文件加 32K 缓存会超过 24 GB（见配置提示）。',
+          '上下文也占显存：显存低于 24 GiB 时 Ollama 默认 4k token，32B 文件加 32K 缓存会超过 24 GB，70B 文件加 16K 缓存会超过 48 GB（见配置提示）。',
           '每个蒸馏模型一条命令即可安装，例如 `ollama run deepseek-r1:14b`；DeepSeek 推荐温度 0.6，原始蒸馏模型不使用系统提示。',
           'R1 已不是 DeepSeek 的当前一代（当前是 DeepSeek-V4）；R1 蒸馏模型是独立发布的开放权重，仍可本地运行。本页只排序推理能力；编程请看 DeepSeek 与 Qwen 本地编程指南。',
         ],
@@ -1296,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: '什么是本地推理模型？',
         content: [
-          '**推理模型是一种经过训练、会在给出最终答案前先产出显式思维链的 LLM，这使它在数学、逻辑和多步问题上远强于同等规模的标准聊天模型。** DeepSeek-R1 蒸馏版就是推理模型：它们会在回复中“出声思考”，在确定答案前检查并修正各个步骤。',
+          '**推理模型是一种经过训练、会在给出最终答案前先产出显式思维链的 LLM，这通常使它在数学、逻辑和多步问题上强于标准聊天模型（DeepSeek 的 R1 模型卡上，AIME 2024 中 GPT-4o-0513 为 9.3%，o1-mini 为 63.6%）。** DeepSeek-R1 蒸馏版就是推理模型：它们会在回复中“出声思考”，在确定答案前检查并修正各个步骤。',
           '代价是延迟与冗长。推理模型会花费额外的 token 来推演问题，因此单个答案可能耗时数秒、并产生数百个可见的推理 token。对于一道数学证明题或逻辑谜题，这正是你想要的；但对于一次快速的事实查询，这就是浪费时间。',
           '容易混淆的一点：DeepSeek-V3 是聊天模型，DeepSeek-R1 是推理模型。两者架构同源，但针对不同任务调优，现在都已是上一代；V4-Flash 的模型卡在一个模型里列出了三种推理强度模式（Non-think、Think High、Think Max）。要在自己的硬件上逐步解题，R1 蒸馏模型仍是实用的选择。蒸馏保留和丢失了什么，PromptQuorum 在 [DeepSeek-R1 与蒸馏模型对比](/zh/power-local-llm/deepseek-r1-vs-distills-explained-2026) 中有说明。',
           '**更新：** DeepSeek 当前一代是 DeepSeek-V4（Flash 和 Pro），以 MIT 许可的开放权重发布（预览版：2026 年 4 月 24 日）。DeepSeek 的 API 现在提供 V4：deepseek-chat（V3 世代）和 deepseek-reasoner（R1 世代）别名已宣布在 2026 年 7 月 24 日之后完全停用。R1 蒸馏版是独立的开放权重发布，不在该通知范围内，仍可在本地运行。V4 本身并不是消费级 GPU 模型：V4-Pro 总参数 1.6T（激活 49B），最初的 V4-Flash 为 284B（激活 13B），即使按 4 位精度（参数量 × 0.5 字节）计算，仅权重就大约需要 140 GB（Flash）到 800 GB（Pro），而且 DeepSeek 的模型卡未列出 GPU 要求。若要在单张消费级 GPU 上做推理，蒸馏版仍是务实之选。',
@@ -1305,11 +1305,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '本地推理模型是一种在回答前先写出显式思维链的 LLM，这让它在数学和逻辑上比同等规模的聊天模型更强。',
+            text: '本地推理模型是一种在回答前先写出显式思维链的 LLM，这通常让它在数学和逻辑上比标准聊天模型更强。',
           },
           {
             type: 'plain-terms',
-            text: '把推理模型想象成一个会展示解题过程的学生。它更慢、写得更多，但在多步问题上比脱口而出答案的模型正确率高得多。',
+            text: '把推理模型想象成一个会展示解题过程的学生。它更慢、写得更多，但在多步问题上通常比脱口而出答案的模型正确率更高。',
           },
         ],
       },
@@ -1325,11 +1325,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '蒸馏模型': 'DeepSeek-R1-Distill-Llama-8B', '基础模型': 'Llama-3.1-8B', '文件 (Q4_K_M)': '约 4.9 GB', '显存档位': '8 GB', '许可证': 'MIT（基础：Llama 3.1 许可）' },
           { '蒸馏模型': 'DeepSeek-R1-Distill-Qwen-14B', '基础模型': 'Qwen2.5-14B', '文件 (Q4_K_M)': '约 9.0 GB', '显存档位': '16 GB', '许可证': 'MIT（基础：Apache 2.0）' },
           { '蒸馏模型': 'DeepSeek-R1-Distill-Qwen-32B', '基础模型': 'Qwen2.5-32B', '文件 (Q4_K_M)': '约 20 GB', '显存档位': '24 GB（短上下文）', '许可证': 'MIT（基础：Apache 2.0）' },
-          { '蒸馏模型': 'DeepSeek-R1-Distill-Llama-70B', '基础模型': 'Llama-3.3-70B-Instruct', '文件 (Q4_K_M)': '约 43 GB', '显存档位': '48 GB', '许可证': 'MIT（基础：Llama 3.3 许可）' },
+          { '蒸馏模型': 'DeepSeek-R1-Distill-Llama-70B', '基础模型': 'Llama-3.3-70B-Instruct', '文件 (Q4_K_M)': '约 43 GB', '显存档位': '48 GB（短上下文）', '许可证': 'MIT（基础：Llama 3.3 许可）' },
         ],
         note: '在 Ollama 中，标签 `deepseek-r1:8b` 对应 DeepSeek-R1-0528-Qwen3-8B（5.2 GB，MIT，基于 Qwen3-8B-Base）；Llama 8B 蒸馏模型是 `deepseek-r1:8b-llama-distill-q4_K_M`（4.9 GB）。许可证以 DeepSeek 模型卡所述为准；商用前请阅读模型卡和基础模型的许可证。本文不构成法律意见。',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'DeepSeek-R1 蒸馏模型的显存档位：1.5B 可用 4 GB 或 CPU，7B 和 8B 需要 8 GB，14B 需要 16 GB，32B 在短上下文下需要 24 GB，70B 需要两张 GPU 共 48 GB。',
+        imageCaption: 'DeepSeek-R1 蒸馏模型的显存档位：1.5B 可用 4 GB 或 CPU，7B 和 8B 需要 8 GB，14B 需要 16 GB，32B 在短上下文下需要 24 GB，70B 在短上下文下需要两张 GPU 共 48 GB。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1354,14 +1354,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'DeepSeek-R1 蒸馏版按硬件档位排名',
-        content: '排序标准是：Q4_K_M 文件能放进该显存档位并为上下文留出空间的最大官方蒸馏模型。参数更多通常只在模型留在显存内时才对推理有帮助；溢出到系统内存会让生成速度大幅下降，`ollama ps` 可以显示 CPU/GPU 的分配。价格是 2026 年 12 月 23 日读取的美国二手成交价（见购买常见问题）；上下文的估算见下方配置提示。',
+        content: '排序标准是：Q4_K_M 文件能放进该显存档位并为上下文留出空间的最大官方蒸馏模型。参数更多通常只在模型留在显存内时才对推理有帮助；溢出到系统内存会让生成速度大幅下降，`ollama ps` 可以显示 CPU/GPU 的分配。价格是 2026 年 12 月 23 日读取的美国价格：RTX 3060、3090 和 4090 为二手，RTX 4060 Ti 16GB 为新品（见购买常见问题）；上下文的估算见下方配置提示。价格以美元（USD）计。',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'GPU 档位与 DeepSeek-R1 蒸馏模型的对应：8 GB 运行 7B（DeepSeek 模型卡上 AIME 2024 为 55.5%），16 GB 运行 14B（69.7%），24 GB 在短上下文下运行 32B（72.6%），48 GB 运行 70B（70.0%）。',
+        imageCaption: 'GPU 档位与 DeepSeek-R1 蒸馏模型的对应：8 GB 运行 7B（DeepSeek 模型卡上 AIME 2024 为 55.5%），16 GB 运行 14B（69.7%），24 GB 在短上下文下运行 32B（72.6%），48 GB 在短上下文下运行 70B（70.0%）。',
         rankedItems: [
           {
             rank: 1,
             title: '8 GB 显存 → DeepSeek-R1-Distill-Qwen-7B（RTX 3060 12GB）',
-            content: '7B 蒸馏模型是本地推理的入门选择：Q4_K_M 下文件 4.7 GB，DeepSeek 模型卡上 AIME 2024 为 55.5%。32K 缓存约增加 1.9 GB（PromptQuorum 计算），所以 8 GB 内还有富余。RTX 3060 12GB 是示例显卡：InsiderLLM 给出二手价格中位数 $330（209 条 eBay 美国成交记录，2026 年 11 月 17 日至 26 日，不含运费）。命令：`ollama run deepseek-r1:7b`。同一张卡上也可以换用较新的 DeepSeek-R1-0528-Qwen3-8B（`deepseek-r1:8b`）。',
+            content: '7B 蒸馏模型是本地推理的入门选择：Q4_K_M 下文件 4.7 GB，DeepSeek 模型卡上 AIME 2024 为 55.5%。32K 缓存约增加 1.9 GB（PromptQuorum 计算），所以 8 GB 内还有富余。RTX 3060 12GB 是示例显卡：[InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) 给出二手价格中位数 $330（209 条 eBay 美国成交记录，2026 年 11 月 17 日至 26 日，不含运费）。命令：`ollama run deepseek-r1:7b`。同一张卡上也可以换用较新的 DeepSeek-R1-0528-Qwen3-8B（`deepseek-r1:8b`）。',
             affiliateLinks: [
               { label: '在亚马逊购买 RTX 3060 12GB（商品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: '在 Newegg 购买 RTX 3060 12GB（商品链接 · 已披露）', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: '16 GB 显存 → DeepSeek-R1-Distill-Qwen-14B（RTX 4060 Ti 16GB）',
-            content: '在 DeepSeek 的模型卡上，14B 蒸馏模型的 AIME 2024 为 69.7%、MATH-500 为 93.9%，高于同一张表中 o1-mini 的 63.6% 和 90.0%。文件 9.0 GB；32K 的 16 位缓存约增加 6.4 GB（PromptQuorum 计算），所以 32K 会占去 16 GB 显卡的大部分空间，16K 更稳妥。RTX 4060 Ti 16GB 是示例显卡：InsiderLLM 称二手价格稳定在约 $430–450（2026 年 12 月 23 日读取的页面）。命令：`ollama run deepseek-r1:14b`。',
+            content: '在 DeepSeek 的模型卡上，14B 蒸馏模型的 AIME 2024 为 69.7%、MATH-500 为 93.9%，高于同一张表中 o1-mini 的 63.6% 和 90.0%。文件 9.0 GB；32K 的 16 位缓存约增加 6.4 GB（PromptQuorum 计算），所以 32K 会占去 16 GB 显卡的大部分空间，16K 更稳妥。RTX 4060 Ti 16GB 是示例显卡：[InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) 给出的新品价格约为 $449（2026 年 12 月 23 日读取的页面）。命令：`ollama run deepseek-r1:14b`。',
             affiliateLinks: [
               { label: '在亚马逊购买 RTX 4060 Ti 16GB（商品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: '在 Newegg 购买 RTX 4060 Ti 16GB（商品链接 · 已披露）', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -1379,9 +1379,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: '24 GB 显存 → DeepSeek-R1-Distill-Qwen-32B（二手 RTX 3090 或 RTX 4090）',
-            content: '在 DeepSeek 的模型卡上，32B 蒸馏模型的 AIME 2024 是 6 个模型中最高的（72.6%），并且在 AIME 2024、MATH-500、GPQA Diamond 和 LiveCodeBench 上都排在 o1-mini 之上。20 GB 文件加 32K 缓存（约 8.6 GB，PromptQuorum 计算）会超过 24 GB，所以要把上下文缩短到约 8K token，或在 q8_0 缓存下约 16K。InsiderLLM 给出二手价格中位数：RTX 3090 为 $1,650（225 条 eBay 美国成交记录，2026 年 11 月 13 日至 23 日），RTX 4090 为 $2,860（216 条，2026 年 10 月）；两者都是 24 GB。命令：`ollama run deepseek-r1:32b`。',
+            content: '在 DeepSeek 的模型卡上，32B 蒸馏模型的 AIME 2024 是 6 个模型中最高的（72.6%），并且在 AIME 2024、MATH-500、GPQA Diamond 和 LiveCodeBench 上都排在 o1-mini 之上。20 GB 文件加 32K 缓存（约 8.6 GB，PromptQuorum 计算）会超过 24 GB，所以要把上下文缩短到约 8K token，或在 q8_0 缓存下约 16K。[InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) 给出二手价格中位数：RTX 3090 为 $1,650（225 条 eBay 美国成交记录，2026 年 11 月 13 日至 23 日），RTX 4090 为 $2,860（216 条，2026 年 10 月，来自其 [GPU 价格页面](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)；其 3090 指南现列出二手约 $3,000）；两者都是 24 GB。命令：`ollama run deepseek-r1:32b`。',
             affiliateLinks: [
-              { label: '在亚马逊购买 RTX 3090 24GB（商品链接 · 已披露）', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
+              { label: '在 eBay 购买 RTX 3090 24GB（商品链接 · 已披露）', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: '在亚马逊购买 RTX 4090 24GB（商品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
               { label: '在 Newegg 购买 RTX 4090 24GB（商品链接 · 已披露）', url: 'https://www.newegg.com/p/pl?d=RTX+4090+24GB' },
             ],
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 GB → DeepSeek-R1-Distill-Llama-70B（两张 24 GB GPU 或一张 48 GB 显卡）',
-            content: '在 DeepSeek 的模型卡上，70B 蒸馏模型的 MATH-500（94.5%）、GPQA Diamond（65.2%）和 LiveCodeBench（57.5%）是 6 个模型中最高的，但 AIME 2024 不是最高（70.0%，32B 为 72.6%）。43 GB 的文件放不进一张 24 GB 显卡：请用两张 24 GB GPU（例如两张二手 RTX 3090）或一张 48 GB 工作站显卡，并另留缓存空间。命令：`ollama run deepseek-r1:70b`。主要在 MATH-500 和 GPQA 上多出的分数对你的任务有意义时才值得。',
+            content: '在 DeepSeek 的模型卡上，70B 蒸馏模型的 MATH-500（94.5%）、GPQA Diamond（65.2%）和 LiveCodeBench（57.5%）是 6 个模型中最高的，但 AIME 2024 不是最高（70.0%，32B 为 72.6%）。43 GB 的文件放不进一张 24 GB 显卡：请用两张 24 GB GPU（例如两张二手 RTX 3090）或一张 48 GB 工作站显卡，并另留缓存空间。70B 的 16 位缓存每 token 约 0.33 MB（PromptQuorum 根据 config.json 计算），16K token 时约 5.4 GB，所以在 48 GB 上应把上下文保持在 8K 左右，或使用 q8_0 缓存。命令：`ollama run deepseek-r1:70b`。主要在 MATH-500 和 GPQA 上多出的分数对你的任务有意义时才值得。',
             affiliateLinks: [
               { label: '在 eBay 购买 RTX 3090 24GB（双 GPU 配置）（商品链接 · 已披露）', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -1433,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: '什么时候不该使用推理模型？',
-        content: '**当任务并非推理任务时，避免使用推理模型——它们更慢、更冗长，而在简单检索或聊天上并不更准确。** 改用 Llama 3.3 这样的标准聊天模型。',
+        content: '**当任务并非推理任务时，避免使用推理模型——它们更慢、更冗长，而在简单检索或聊天上，额外的推理可能收效甚微。** 改用 Llama 3.3 这样的标准聊天模型。',
         items: [
           '避免用于快速事实查询——可见的思维链会在聊天模型瞬间就能给出的答案上浪费 token 和时间。',
           '避免用于开放式对话——推理模型是为有标准答案的问题调优的，而非为对话。',
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DeepSeek-R1 模型卡建议温度设为 0.5–0.7（推荐 0.6），并且对 R1 及其蒸馏模型不使用系统提示：把所有指令都放进用户提示。** 模型卡称这样可以避免无休止的重复和不连贯的输出。做数学题时，它建议在提示中加入“Please reason step by step, and put your final answer within \\boxed{}”。DeepSeek 的 R1-0528 模型卡说 R1-0528 支持系统提示，所以请查看你实际运行的模型的模型卡。',
           '上下文是第二个重要设置。Ollama 的默认上下文长度取决于显存：低于 24 GiB 为 4k token，24 至 48 GiB 为 32k，更高为 256k（Ollama 文档）。较长的推理过程可能超过 4k token，而 DeepSeek 的评测允许最多生成 32,768 个 token；可通过 `OLLAMA_CONTEXT_LENGTH` 修改，例如 `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`。',
-          '每个 token 还会占用缓存内存。PromptQuorum 根据各模型的 config.json，按 16 位缓存计算：7B 每 token 约 57 kB（32K token 时 1.9 GB），14B 约 197 kB（6.4 GB），32B 约 262 kB（8.6 GB）。设置 `OLLAMA_KV_CACHE_TYPE=q8_0` 可把缓存大致减半（Ollama 常见问题；需要 Flash Attention）。',
+          '每个 token 还会占用缓存内存。PromptQuorum 根据各模型的 config.json，按 16 位缓存计算：7B 每 token 约 57 kB（32K token 时 1.9 GB），14B 约 197 kB（6.4 GB），32B 约 262 kB（8.6 GB），70B 约 328 kB（10.7 GB）。设置 `OLLAMA_KV_CACHE_TYPE=q8_0` 可把缓存大致减半（Ollama 常见问题；需要 Flash Attention）。',
         ],
         note: '温度和系统提示的建议来自 DeepSeek-R1 模型卡，适用于最初的 6 个蒸馏模型；用于 DeepSeek-R1-0528-Qwen3-8B 之前，请先查看它的模型卡。缓存大小是计算值，不是实测值。',
       },
@@ -1470,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '16 GB GPU → DeepSeek-R1-Distill-Qwen-14B（16K 上下文下能放下的最大模型）',
             '24 GB GPU → DeepSeek-R1-Distill-Qwen-32B（缩短上下文或使用 q8_0 缓存）',
             '8 GB GPU → DeepSeek-R1-0528-Qwen3-8B 或 7B 蒸馏模型',
-            '48 GB（两张 GPU 或一张工作站显卡）→ DeepSeek-R1-Distill-Llama-70B',
+            '48 GB（两张 GPU 或一张工作站显卡）→ DeepSeek-R1-Distill-Llama-70B（把上下文缩短到约 8K，或使用 q8_0 缓存）',
           ],
           cloudIf: [
             '需要超出任何蒸馏模型的推理能力 → 通过 PromptQuorum 与 GPT-6.2 Sol、Claude 或 Gemini 对比',
@@ -1488,17 +1488,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'DeepSeek-R1 仍是 DeepSeek 的当前模型吗？', a: '不是。DeepSeek 当前一代是 DeepSeek-V4（Flash 和 Pro）。API 别名 deepseek-reasoner（R1 世代）和 deepseek-chat（V3 世代）已宣布在 2026 年 7 月 24 日之后完全停用。开放权重的 R1 蒸馏版是独立发布，不在该通知范围内，仍可通过 Ollama 在本地运行。' },
-          { q: '我能在本地运行完整的 671B DeepSeek-R1 吗？', a: '不能。完整的 DeepSeek-R1 是一个 671B 参数的混合专家（MoE）模型（每个 token 约 37B 活跃参数），在 Q4 下需要大约 376–404 GB VRAM——只有数据中心硬件能胜任。在家里你运行的是它的某个蒸馏版（1.5B 到 70B）。存在一个 Unsloth 1.58 位构建（约 131 GB），但它以每秒约 0.3 个 token 的速度运行，这更像是个稀奇玩意儿，而非可用的方案。' },
+          { q: '我能在本地运行完整的 671B DeepSeek-R1 吗？', a: '不能。完整的 DeepSeek-R1 是一个 671B 参数的混合专家（MoE）模型（每个 token 约 37B 活跃参数），其 Ollama 文件在默认 Q4 下为 404 GB，因此需要数据中心级硬件。在家里你运行的是它的某个蒸馏版（1.5B 到 70B）。[Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) 列出了完整模型的 1.58 位动态量化（对比表中为 131 GB，文件列表中为 140 GB）；速度取决于硬件，PromptQuorum 未做测量。' },
           { q: '我应该运行哪个 DeepSeek-R1 蒸馏模型？', a: '取决于你的显存。PromptQuorum 的标准是能放下并为上下文留出空间的最大蒸馏模型：16 GB 用 14B，24 GB 用缩短上下文的 32B。DeepSeek 的模型卡给出 AIME 2024：32B 为 72.6%，14B 为 69.7%，o1-mini 为 63.6%。' },
           { q: 'DeepSeek 最新的小型推理模型是哪个？', a: 'DeepSeek-R1-0528-Qwen3-8B：把 R1-0528 的推理轨迹蒸馏到 Qwen3-8B-Base 上。DeepSeek 的模型卡给出 AIME 2024 为 86.0%（Qwen3-8B 为 76.0%，高 10 个百分点），GPQA Diamond 为 61.1%，对比 62.0%。Ollama 文件为 5.2 GB，因此在短上下文下可以放进 8 GB 显卡。' },
           { q: 'DeepSeek-V4 会取代 R1 蒸馏模型用于单张 GPU 的本地推理吗？', a: '不会。DeepSeek-V4（Flash 和 Pro）是 DeepSeek 的当前一代，以 MIT 许可的开放权重发布，但对单张消费级 GPU 来说太大了：V4-Pro 有 1.6T 参数（激活 49B），最初的 V4-Flash 为 284B（激活 13B），即使按 4 位精度，仅权重就大约需要 140–800 GB。若要在单张显卡上做本地推理，本页的 R1 蒸馏版仍是务实之选；V4 适用于多 GPU 或数据中心硬件，或 DeepSeek 的托管 API。' },
-          { q: '与 OpenAI o1-mini 的对比还有意义吗？', a: '作为固定参照，有意义：DeepSeek 公布的分数没有变，例如 AIME 2024 上 o1-mini 为 63.6%，32B 蒸馏模型为 72.6%。作为当前对比，没有意义：OpenAI 的弃用页面显示 o1-mini 已于 2025 年 10 月 27 日停用。OpenAI 当前的模型 ID 包括 gpt-6-luna 和 gpt-6.2-sol；想要当前参照，可以把同一提示词跑在其中之一上。' },
-          { q: '每个蒸馏模型需要多少显存？', a: 'Ollama 默认 Q4_K_M 的文件大小为：1.5B 是 1.1 GB，7B 是 4.7 GB，8B（R1-0528-Qwen3-8B）是 5.2 GB，14B 是 9.0 GB，32B 是 20 GB，70B 是 43 GB。再加上上下文缓存：32K token 时，7B 约 1.9 GB，14B 约 6.4 GB，32B 约 8.6 GB（PromptQuorum 计算）。8B 的 8 位文件为 8.9 GB，FP16 为 16 GB。' },
-          { q: 'DeepSeek-R1 擅长编程吗？', a: '本指南只对推理（数学、逻辑、多步）排名。代码生成的取舍不同——请参阅我们在 /zh/power-local-llm/deepseek-vs-qwen-coding-local-2026 的专门对比，而不要为了编程吞吐去选一个推理蒸馏版。' },
+          { q: '与 OpenAI o1-mini 的对比还有意义吗？', a: '作为固定参照，有意义：DeepSeek 公布的分数没有变，例如 AIME 2024 上 o1-mini 为 63.6%，32B 蒸馏模型为 72.6%。作为当前对比，没有意义：[OpenAI 的弃用页面](https://developers.openai.com/api/docs/deprecations)显示 o1-mini 已于 2025 年 10 月 27 日停用。OpenAI 当前的模型 ID 包括 gpt-6-luna 和 gpt-6.2-sol；想要当前参照，可以把同一提示词跑在其中之一上。' },
+          { q: '每个蒸馏模型需要多少显存？', a: '[Ollama 默认 Q4_K_M 的文件](https://ollama.com/library/deepseek-r1/tags)大小为：1.5B 是 1.1 GB，7B 是 4.7 GB，8B（R1-0528-Qwen3-8B）是 5.2 GB，14B 是 9.0 GB，32B 是 20 GB，70B 是 43 GB。再加上上下文缓存：32K token 时，7B 约 1.9 GB，14B 约 6.4 GB，32B 约 8.6 GB（PromptQuorum 计算）。8B 的 8 位文件为 8.9 GB，FP16 为 16 GB。' },
+          { q: 'DeepSeek-R1 擅长编程吗？', a: '本指南只对推理（数学、逻辑、多步）排名。代码生成的取舍不同——请参阅 [DeepSeek vs Qwen 编程对比](/zh/power-local-llm/deepseek-vs-qwen-coding-local-2026)，而不要为了编程吞吐去选一个推理蒸馏版。' },
           { q: 'DeepSeek-V3 和 DeepSeek-R1 有什么区别？', a: 'DeepSeek-V3（2024 年 12 月）是针对对话调优的聊天模型；DeepSeek-R1（2025 年 1 月）是推理模型，会在回答前生成明确的思维链。两者现在都是上一代：DeepSeek-V4 在一个模型家族中提供推理强度模式（按 V4-Flash 模型卡为 Non-think、Think High、Think Max）。在消费级 GPU 上做本地数学和逻辑任务，请使用 R1 蒸馏模型。' },
           { q: '为什么我的 DeepSeek-R1 蒸馏模型会陷入循环或输出乱码？', a: '通常是配置问题。把温度设为 0.6（0.5–0.7 均可），原始蒸馏模型不使用系统提示，把所有指令放进用户消息。DeepSeek 的模型卡称这样可以避免无休止的重复和不连贯的输出。上下文窗口比推理过程还短，也可能把回答截断；显存允许时请调大 `OLLAMA_CONTEXT_LENGTH`。' },
           { q: '这些蒸馏模型是什么许可证？', a: '按 DeepSeek 的模型卡，DeepSeek-R1 的代码仓库和权重采用 MIT 许可证，每个蒸馏模型又源自带有自己许可证的基础模型：基于 Qwen 的模型源自 Qwen2.5（Apache 2.0），8B 源自 Llama 3.1，70B 源自 Llama 3.3。DeepSeek-R1-0528-Qwen3-8B 在其模型卡上为 MIT 许可证。商用前请阅读模型卡和许可证文本；本文不构成法律意见。' },
-          { q: '本地推理应该买哪块 GPU：RTX 4060 Ti 16GB、二手 RTX 3090 还是 RTX 4090？', a: '先按显存选：16 GB 运行 14B，24 GB 运行缩短上下文的 32B。InsiderLLM 给出的二手价格（2026 年 12 月 23 日读取）：RTX 4060 Ti 16GB 约 $430–450，RTX 3090 中位数 $1,650（eBay 美国成交记录，2026 年 11 月），RTX 4090 为 $2,860（2026 年 10 月）。3090 和 4090 都是 24 GB，所以 32B 档位用 3090 更便宜；价格会变动，请查看当前挂牌。' },
+          { q: '本地推理应该买哪块 GPU：RTX 4060 Ti 16GB、二手 RTX 3090 还是 RTX 4090？', a: '先按显存选：16 GB 运行 14B，24 GB 运行缩短上下文的 32B。[InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) 给出的价格（2026 年 12 月 23 日读取）：RTX 4060 Ti 16GB 新品约 $449，RTX 3090 二手中位数 $1,650（eBay 美国成交记录，2026 年 11 月），RTX 4090 二手中位数 $2,860（见其 [GPU 价格页面](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，2026 年 10 月；其 3090 指南现列出约 $3,000）。3090 和 4090 都是 24 GB，所以 32B 档位用 3090 更便宜；价格会变动，请查看当前挂牌。' },
           { q: '本地推理应该选 R1 蒸馏模型还是 Qwen3？', a: 'DeepSeek-R1-0528-Qwen3-8B 的模型卡给出 AIME 2024：R1-0528-Qwen3-8B 为 86.0%，Qwen3-8B 为 76.0%，Qwen3-32B 为 81.4%；GPQA Diamond 分别为 61.1%、62.0% 和 68.4%。这些是开发者自报、来自同一张模型卡的数字，Ollama 上的 Qwen3 模型上下文为 40K，而蒸馏模型为 128K。两个系列都不是在所有任务上更好，请用自己的提示词测试两者。' },
           { q: '有针对日语或韩语微调的 R1 蒸馏模型吗？', a: '有，Hugging Face 上有两个例子：`cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese` 是 14B 蒸馏模型的日语微调版（模型卡标注 MIT），`OLAIR/ko-r1-7b-v2.0.3` 是用韩语推理数据微调的 7B 蒸馏模型（MIT）。OLAIR 的模型卡提醒该模型“is still vulnerable to Korean-related inputs, leading to endless loops of thinking”。PromptQuorum 没有运行过这两个模型。' },
           { q: '不用终端也能运行这些蒸馏模型吗？', a: '可以。LM Studio 的 DeepSeek-R1 文章列出了 1.5B、7B、8B、14B、32B 和 70B 蒸馏模型，说明 7B 或 8B 有 16 GB 内存就够，并把推理过程放在可折叠区域里。在应用中搜索模型，下载 Q4 版本，并设置同样的温度（0.6）。菜单名称可能因应用版本和显示语言而不同。' },
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '更新日志',
         items: [
           '2026-06-19 发布。下次复查计划在 2027-06-23（半年更新档）。',
-          '2026 年 12 月 23 日读取的来源：DeepSeek 模型卡（DeepSeek-R1 与 DeepSeek-R1-0528-Qwen3-8B）、Ollama 模型库与文档、OpenAI 弃用页面、InsiderLLM 的 GPU 价格页面。',
+          '2026 年 12 月 23 日读取的来源：DeepSeek 模型卡（[DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) 与 [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)）、[Ollama 模型库标签页](https://ollama.com/library/deepseek-r1/tags)与文档、[OpenAI 弃用页面](https://developers.openai.com/api/docs/deprecations)、[Unsloth 的 DeepSeek-R1-GGUF 页面](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)、InsiderLLM 的 GPU 页面（[GPU 价格](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、[二手 GPU 购买指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)、[二手 RTX 3090 指南](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)）。',
           '本版在开头说明排序标准，列出 DeepSeek 对 6 个蒸馏模型和 8B 的分数，补充了 Ollama 的默认上下文和缓存大小，并为每个价格标注日期。',
         ],
       },
@@ -1535,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-es.webp',
-    title: 'Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado',
+    title: 'Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado por VRAM',
     seoTitle: 'Mejor modelo de razonamiento local 2026: DeepSeek-R1',
     intro: 'El DeepSeek-R1 completo de 671B necesita hardware de centro de datos, así que en local se usa uno de sus seis destilados oficiales (1,5B a 70B) o DeepSeek-R1-0528-Qwen3-8B. PromptQuorum los ordena con un solo criterio: el modelo más grande cuyo archivo Q4_K_M cabe en cada nivel de VRAM y deja espacio para el contexto. Para cada nivel se indican las puntuaciones publicadas por DeepSeek, el comando de Ollama y GPU de ejemplo.',
     metaDescription: 'Destilados de DeepSeek-R1 por VRAM necesaria: 7B en 8 GB, 14B en 16 GB, 32B en 24 GB. Puntuaciones AIME de DeepSeek, comandos de Ollama y precios de GPU.',
@@ -1552,16 +1552,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['mejor modelo de razonamiento local', 'deepseek r1 distill', 'deepseek r1 local', 'modelo de razonamiento local gpu', 'r1-0528-qwen3-8b'],
     ctaText: '¿Ejecutas un destilado de DeepSeek-R1 en local? Envía el mismo prompt de razonamiento a tu modelo local y a GPT-6.2 Sol, Claude y Gemini de una sola vez con PromptQuorum: descubre exactamente dónde el destilado iguala al razonamiento de frontera y dónde se queda corto.',
-    leadAnswerBlock: '**PromptQuorum ordena los destilados de DeepSeek-R1 por el más grande que cabe en tu VRAM en Q4_K_M con espacio para contexto: 7B u 8B en 8 GB, 14B en 16 GB, 32B en 24 GB (contexto reducido), 70B en 48 GB.** Puntuaciones de DeepSeek, no pruebas de PromptQuorum.',
+    leadAnswerBlock: '**PromptQuorum ordena los destilados DeepSeek-R1 por el más grande que cabe en tu VRAM en Q4_K_M con margen de contexto: 7B/8B en 8 GB, 14B en 16 GB, 32B en 24 GB, 70B en 48 GB (contexto reducido en los dos últimos).** Puntuaciones de DeepSeek, no de PromptQuorum.',
     quickAnswerTop: {
       es: {
         question: '¿Qué destilado de DeepSeek-R1 es el mejor modelo de razonamiento local para mi GPU?',
-        answer: '«Mejor» significa aquí el destilado más grande cuyo archivo Q4_K_M quepa en tu VRAM con espacio para el contexto: 8 GB ejecutan el 7B o el 8B, 16 GB el 14B, 24 GB el 32B con un contexto reducido, y el 70B necesita 48 GB. La ficha de DeepSeek-R1-0528-Qwen3-8B indica 86,0 % en AIME 2024 para el 8B, frente a 76,0 % de Qwen3-8B.',
+        answer: '«Mejor» significa aquí el destilado más grande cuyo archivo Q4_K_M quepa en tu VRAM con espacio para el contexto: 8 GB ejecutan el 7B o el 8B, 16 GB el 14B, 24 GB el 32B y 48 GB el 70B, los dos últimos con un contexto reducido. La ficha de DeepSeek-R1-0528-Qwen3-8B indica 86,0 % en AIME 2024 para el 8B, frente a 76,0 % de Qwen3-8B.',
         bullets: [
           '8 GB de VRAM: DeepSeek-R1-Distill-Qwen-7B (55,5 % en AIME 2024 según la ficha de DeepSeek, archivo de 4,7 GB) o DeepSeek-R1-0528-Qwen3-8B (86,0 %, archivo de 5,2 GB)',
           '16 GB de VRAM: DeepSeek-R1-Distill-Qwen-14B (69,7 %, archivo de 9,0 GB); un contexto de 32K añade unos 6,4 GB en una caché de 16 bits (cálculo de PromptQuorum)',
           '24 GB de VRAM: DeepSeek-R1-Distill-Qwen-32B (72,6 %, archivo de 20 GB); mantén el contexto corto, consulta la nota sobre contexto más abajo',
-          '48 GB (dos tarjetas de 24 GB o una de 48 GB): DeepSeek-R1-Distill-Llama-70B (70,0 %, archivo de 43 GB)',
+          '48 GB (dos tarjetas de 24 GB o una de 48 GB): DeepSeek-R1-Distill-Llama-70B (70,0 %, archivo de 43 GB); una caché de 16K en 16 bits añade unos 5,4 GB, así que mantén el contexto en torno a 8K (cálculo de PromptQuorum)',
           'Las puntuaciones son valores pass@1 de las fichas de DeepSeek; las fichas usan ajustes distintos y PromptQuorum no las repitió',
           'Esta página ordena solo razonamiento; para programación, consulta la guía DeepSeek vs Qwen para código',
         ],
@@ -1592,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'En la ficha de DeepSeek, el 14B (69,7 %) y el 32B (72,6 %) superan a o1-mini (63,6 %) en AIME 2024; OpenAI cerró o1-mini el 27 de octubre de 2025, así que es una referencia histórica.',
           'El 70B tiene las puntuaciones más altas de los seis en MATH-500, GPQA Diamond y LiveCodeBench, pero no en AIME 2024: ahí gana el 32B.',
           'DeepSeek-R1-0528-Qwen3-8B indica 86,0 % en AIME 2024 en su ficha, 10 puntos por encima de Qwen3-8B (76,0 %); en GPQA Diamond figura 61,1 % frente a 62,0 %.',
-          'El contexto cuesta VRAM: Ollama usa 4k tokens por defecto por debajo de 24 GiB de VRAM, y un archivo de 32B más una caché de 32K supera los 24 GB (consulta el consejo de configuración).',
+          'El contexto cuesta VRAM: Ollama usa 4k tokens por defecto por debajo de 24 GiB de VRAM, y un archivo de 32B más una caché de 32K supera los 24 GB, y uno de 70B más una caché de 16K supera los 48 GB (consulta el consejo de configuración).',
           'Cada destilado se instala con un comando, por ejemplo `ollama run deepseek-r1:14b`; DeepSeek recomienda temperatura 0,6 y, para los destilados originales, ningún system prompt.',
           'R1 ya no es la generación actual de DeepSeek (lo es DeepSeek-V4); los destilados R1 son lanzamientos open-weight independientes que siguen funcionando en local. Esta página ordena solo razonamiento; para programación, consulta la guía DeepSeek vs Qwen para código.',
         ],
@@ -1601,20 +1601,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: '¿Qué es un modelo de razonamiento local?',
         content: [
-          '**Un modelo de razonamiento es un LLM entrenado para producir una cadena de pensamiento explícita antes de su respuesta final, lo que lo hace mucho más fuerte en matemáticas, lógica y problemas multipaso que un modelo de chat estándar del mismo tamaño.** Los destilados de DeepSeek-R1 son modelos de razonamiento: "piensan en voz alta" dentro de la respuesta, comprobando y revisando pasos antes de comprometerse con una respuesta.',
+          '**Un modelo de razonamiento es un LLM entrenado para producir una cadena de pensamiento explícita antes de su respuesta final, lo que normalmente lo hace más fuerte en matemáticas, lógica y problemas multipaso que un modelo de chat estándar (la ficha R1 de DeepSeek indica 9,3 % en AIME 2024 para GPT-4o-0513 frente a 63,6 % de o1-mini).** Los destilados de DeepSeek-R1 son modelos de razonamiento: "piensan en voz alta" dentro de la respuesta, comprobando y revisando pasos antes de comprometerse con una respuesta.',
           'La contrapartida es la latencia y la verbosidad. Un modelo de razonamiento gasta tokens adicionales trabajando el problema, así que una sola respuesta puede tardar varios segundos y cientos de tokens de razonamiento visible. Para una demostración matemática o un acertijo lógico eso es exactamente lo que quieres; para una consulta factual rápida es tiempo perdido.',
           'La distinción que confunde: DeepSeek-V3 era un modelo de chat y DeepSeek-R1 el modelo de razonamiento. Comparten linaje de arquitectura, pero se ajustaron para tareas distintas, y ambos son ya la generación anterior; la ficha de V4-Flash enumera tres modos de esfuerzo de razonamiento (Non-think, Think High, Think Max) en un solo modelo. Para resolver problemas paso a paso en tu propio hardware, los destilados R1 siguen siendo la vía práctica. PromptQuorum explica qué conserva y qué pierde la destilación en [DeepSeek-R1 vs los destilados](/es/power-local-llm/deepseek-r1-vs-distills-explained-2026).',
-          '**Actualización:** la generación actual de DeepSeek es DeepSeek-V4 (Flash y Pro), publicada como pesos abiertos con licencia MIT (versión preliminar: 24 de abril de 2026). La API de DeepSeek ya sirve V4: los alias deepseek-chat (generación V3) y deepseek-reasoner (generación R1) se anunciaron como totalmente retirados después del 24 de julio de 2026. Los destilados de R1 son lanzamientos de pesos abiertos independientes, no formaban parte de ese aviso y siguen ejecutándose en local. V4 no es un modelo para GPU de consumo: V4-Pro tiene 1.6T de parámetros en total (49B activos) y el V4-Flash original 284B (13B activos). Incluso con precisión de 4 bits (parámetros × 0.5 bytes), solo los pesos requieren unos 140 GB (Flash) a 800 GB (Pro), y las fichas de modelo de DeepSeek no indican ningún requisito de GPU. Para razonamiento en una sola GPU de consumo, los destilados siguen siendo la opción práctica.',
+          '**Actualización:** la generación actual de DeepSeek es DeepSeek-V4 (Flash y Pro), publicada como pesos abiertos con licencia MIT (versión preliminar: 24 de abril de 2026). La API de DeepSeek ya sirve V4: los alias deepseek-chat (generación V3) y deepseek-reasoner (generación R1) se anunciaron como totalmente retirados después del 24 de julio de 2026. Los destilados de R1 son lanzamientos de pesos abiertos independientes, no formaban parte de ese aviso y siguen ejecutándose en local. V4 no es un modelo para GPU de consumo: V4-Pro tiene 1,6T de parámetros en total (49B activos) y el V4-Flash original 284B (13B activos). Incluso con precisión de 4 bits (parámetros × 0,5 bytes), solo los pesos requieren unos 140 GB (Flash) a 800 GB (Pro), y las fichas de modelo de DeepSeek no indican ningún requisito de GPU. Para razonamiento en una sola GPU de consumo, los destilados siguen siendo la opción práctica.',
           'Para una introducción más a fondo sobre ejecutar estos modelos, empieza con la [Guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide) y [La cuantización de LLM explicada](/es/local-llms/llm-quantization-explained), que cubren las cuentas de VRAM en las que se basa esta guía.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Un modelo de razonamiento local es un LLM que escribe una cadena de pensamiento explícita antes de responder, lo que lo hace más fuerte en matemáticas y lógica que un modelo de chat del mismo tamaño.',
+            text: 'Un modelo de razonamiento local es un LLM que escribe una cadena de pensamiento explícita antes de responder, lo que normalmente lo hace más fuerte en matemáticas y lógica que un modelo de chat estándar.',
           },
           {
             type: 'plain-terms',
-            text: 'Piensa en un modelo de razonamiento como un estudiante que muestra su trabajo. Es más lento y escribe más, pero acierta los problemas multipaso mucho más a menudo que un modelo que suelta una respuesta sin pensar.',
+            text: 'Piensa en un modelo de razonamiento como un estudiante que muestra su trabajo. Es más lento y escribe más, pero normalmente acierta los problemas multipaso más a menudo que un modelo que suelta una respuesta sin pensar.',
           },
         ],
       },
@@ -1630,11 +1630,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Destilado': 'DeepSeek-R1-Distill-Llama-8B', 'Modelo base': 'Llama-3.1-8B', 'Archivo (Q4_K_M)': '~4,9 GB', 'Nivel de VRAM': '8 GB', 'Licencia': 'MIT (base: licencia Llama 3.1)' },
           { 'Destilado': 'DeepSeek-R1-Distill-Qwen-14B', 'Modelo base': 'Qwen2.5-14B', 'Archivo (Q4_K_M)': '~9,0 GB', 'Nivel de VRAM': '16 GB', 'Licencia': 'MIT (base: Apache 2.0)' },
           { 'Destilado': 'DeepSeek-R1-Distill-Qwen-32B', 'Modelo base': 'Qwen2.5-32B', 'Archivo (Q4_K_M)': '~20 GB', 'Nivel de VRAM': '24 GB (contexto corto)', 'Licencia': 'MIT (base: Apache 2.0)' },
-          { 'Destilado': 'DeepSeek-R1-Distill-Llama-70B', 'Modelo base': 'Llama-3.3-70B-Instruct', 'Archivo (Q4_K_M)': '~43 GB', 'Nivel de VRAM': '48 GB', 'Licencia': 'MIT (base: licencia Llama 3.3)' },
+          { 'Destilado': 'DeepSeek-R1-Distill-Llama-70B', 'Modelo base': 'Llama-3.3-70B-Instruct', 'Archivo (Q4_K_M)': '~43 GB', 'Nivel de VRAM': '48 GB (contexto corto)', 'Licencia': 'MIT (base: licencia Llama 3.3)' },
         ],
         note: 'En Ollama, la etiqueta `deepseek-r1:8b` es DeepSeek-R1-0528-Qwen3-8B (5,2 GB, MIT, Qwen3-8B-Base); el destilado Llama 8B es `deepseek-r1:8b-llama-distill-q4_K_M` (4,9 GB). Las licencias son las que indican las fichas de DeepSeek; lee las fichas y las licencias de los modelos base antes de un uso comercial. Esto no es asesoramiento legal.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'Niveles de VRAM de los destilados DeepSeek-R1: el 1,5B cabe en 4 GB o CPU, el 7B y el 8B necesitan 8 GB, el 14B 16 GB, el 32B 24 GB con un contexto corto, y el 70B 48 GB repartidos en dos GPU.',
+        imageCaption: 'Niveles de VRAM de los destilados DeepSeek-R1: el 1,5B cabe en 4 GB o CPU, el 7B y el 8B necesitan 8 GB, el 14B 16 GB, el 32B 24 GB con un contexto corto, y el 70B 48 GB repartidos en dos GPU con un contexto corto.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1659,14 +1659,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'Destilados de DeepSeek-R1 clasificados por nivel de hardware',
-        content: 'El criterio de ordenación es el destilado oficial más grande cuyo archivo Q4_K_M cabe en el nivel de VRAM y deja espacio para el contexto. Más parámetros suelen ayudar al razonamiento solo mientras el modelo se queda en VRAM; desbordar a la RAM del sistema frena mucho la generación, y `ollama ps` muestra el reparto CPU/GPU. Los precios son ventas de segunda mano en EE. UU. leídas el 23 de diciembre de 2026 (consulta la FAQ de compra); el dimensionado del contexto está en el consejo de configuración de abajo. Los precios en tu país pueden variar según impuestos locales.',
+        content: 'El criterio de ordenación es el destilado oficial más grande cuyo archivo Q4_K_M cabe en el nivel de VRAM y deja espacio para el contexto. Más parámetros suelen ayudar al razonamiento solo mientras el modelo se queda en VRAM; desbordar a la RAM del sistema frena mucho la generación, y `ollama ps` muestra el reparto CPU/GPU. Los precios son precios de EE. UU. leídos el 23 de diciembre de 2026: de segunda mano para las RTX 3060, 3090 y 4090, y nueva para la RTX 4060 Ti 16GB (consulta la FAQ de compra); el dimensionado del contexto está en el consejo de configuración de abajo. Precios en dólares estadounidenses (USD). Los precios en tu país pueden variar según impuestos locales.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'Correspondencia nivel de GPU y destilado DeepSeek-R1: 8 GB ejecutan el 7B (55,5 % en AIME 2024 según la ficha de DeepSeek), 16 GB el 14B (69,7 %), 24 GB el 32B (72,6 %) con un contexto corto, y 48 GB el 70B (70,0 %).',
+        imageCaption: 'Correspondencia nivel de GPU y destilado DeepSeek-R1: 8 GB ejecutan el 7B (55,5 % en AIME 2024 según la ficha de DeepSeek), 16 GB el 14B (69,7 %), 24 GB el 32B (72,6 %) con un contexto corto, y 48 GB el 70B (70,0 %) con un contexto corto.',
         rankedItems: [
           {
             rank: 1,
             title: '8 GB de VRAM → DeepSeek-R1-Distill-Qwen-7B (RTX 3060 12GB)',
-            content: 'El destilado 7B es la entrada al razonamiento local: un archivo de 4,7 GB en Q4_K_M y 55,5 % en AIME 2024 según la ficha de DeepSeek. Una caché de 32K añade unos 1,9 GB (cálculo de PromptQuorum), así que cabe en 8 GB con margen. La RTX 3060 12GB es una tarjeta de ejemplo: InsiderLLM indica una mediana de segunda mano de $330 (209 anuncios vendidos en eBay EE. UU., del 17 al 26 de noviembre de 2026, sin envío). Comando: `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) es la alternativa más reciente en la misma tarjeta.',
+            content: 'El destilado 7B es la entrada al razonamiento local: un archivo de 4,7 GB en Q4_K_M y 55,5 % en AIME 2024 según la ficha de DeepSeek. Una caché de 32K añade unos 1,9 GB (cálculo de PromptQuorum), así que cabe en 8 GB con margen. La RTX 3060 12GB es una tarjeta de ejemplo: [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) indica una mediana de segunda mano de $330 (209 anuncios vendidos en eBay EE. UU., del 17 al 26 de noviembre de 2026, sin envío). Comando: `ollama run deepseek-r1:7b`. DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) es la alternativa más reciente en la misma tarjeta.',
             affiliateLinks: [
               { label: 'RTX 3060 12GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'RTX 3060 12GB en Newegg (enlace de producto · divulgado)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: '16 GB de VRAM → DeepSeek-R1-Distill-Qwen-14B (RTX 4060 Ti 16GB)',
-            content: 'En la ficha de DeepSeek, el destilado 14B indica 69,7 % en AIME 2024 y 93,9 % en MATH-500, por encima del 63,6 % y 90,0 % de o1-mini en la misma tabla. El archivo pesa 9,0 GB; una caché de 32K en 16 bits añade unos 6,4 GB (cálculo de PromptQuorum), así que 32K ocupa casi toda una tarjeta de 16 GB y 16K es el ajuste más seguro. La RTX 4060 Ti 16GB es una tarjeta de ejemplo: InsiderLLM describe los precios de segunda mano como estables en torno a $430–450 (página leída el 23 de diciembre de 2026). Comando: `ollama run deepseek-r1:14b`.',
+            content: 'En la ficha de DeepSeek, el destilado 14B indica 69,7 % en AIME 2024 y 93,9 % en MATH-500, por encima del 63,6 % y 90,0 % de o1-mini en la misma tabla. El archivo pesa 9,0 GB; una caché de 32K en 16 bits añade unos 6,4 GB (cálculo de PromptQuorum), así que 32K ocupa casi toda una tarjeta de 16 GB y 16K es el ajuste más seguro. La RTX 4060 Ti 16GB es una tarjeta de ejemplo: [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) la indica en unos $449 nueva (página leída el 23 de diciembre de 2026). Comando: `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'RTX 4060 Ti 16GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'RTX 4060 Ti 16GB en Newegg (enlace de producto · divulgado)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -1684,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: '24 GB de VRAM → DeepSeek-R1-Distill-Qwen-32B (RTX 3090 o RTX 4090 de segunda mano)',
-            content: 'El destilado 32B tiene la puntuación AIME 2024 más alta de los seis en la ficha de DeepSeek (72,6 %) y figura por encima de o1-mini en AIME 2024, MATH-500, GPQA Diamond y LiveCodeBench. El archivo de 20 GB más una caché de 32K (unos 8,6 GB, cálculo de PromptQuorum) supera los 24 GB; reduce el contexto a unos 8K tokens, o a unos 16K con una caché q8_0. InsiderLLM indica medianas de segunda mano de $1.650 para la RTX 3090 (225 anuncios vendidos en eBay EE. UU., del 13 al 23 de noviembre de 2026) y $2.860 para la RTX 4090 (216 anuncios, octubre de 2026); ambas tienen 24 GB. Comando: `ollama run deepseek-r1:32b`.',
+            content: 'El destilado 32B tiene la puntuación AIME 2024 más alta de los seis en la ficha de DeepSeek (72,6 %) y figura por encima de o1-mini en AIME 2024, MATH-500, GPQA Diamond y LiveCodeBench. El archivo de 20 GB más una caché de 32K (unos 8,6 GB, cálculo de PromptQuorum) supera los 24 GB; reduce el contexto a unos 8K tokens, o a unos 16K con una caché q8_0. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) indica medianas de segunda mano de $1.650 para la RTX 3090 (225 anuncios vendidos en eBay EE. UU., del 13 al 23 de noviembre de 2026) y $2.860 para la RTX 4090 (216 anuncios, octubre de 2026, según su [página de precios de GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/); su guía de la 3090 indica ahora unos $3.000 de segunda mano); ambas tienen 24 GB. Comando: `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB en eBay (enlace de producto · divulgado)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'RTX 4090 24GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -1694,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 GB → DeepSeek-R1-Distill-Llama-70B (dos GPU de 24 GB o una tarjeta de 48 GB)',
-            content: 'En las fichas de DeepSeek, el destilado 70B tiene las puntuaciones más altas de los seis en MATH-500 (94,5 %), GPQA Diamond (65,2 %) y LiveCodeBench (57,5 %), pero no la más alta en AIME 2024 (70,0 % frente a 72,6 % del 32B). El archivo de 43 GB no cabe en una tarjeta de 24 GB: usa dos GPU de 24 GB (por ejemplo, dos RTX 3090 de segunda mano) o una tarjeta de estación de trabajo de 48 GB, más la caché. Comando: `ollama run deepseek-r1:70b`. Merece la pena sobre todo si los puntos extra en MATH-500 y GPQA importan para tu tarea.',
+            content: 'En las fichas de DeepSeek, el destilado 70B tiene las puntuaciones más altas de los seis en MATH-500 (94,5 %), GPQA Diamond (65,2 %) y LiveCodeBench (57,5 %), pero no la más alta en AIME 2024 (70,0 % frente a 72,6 % del 32B). El archivo de 43 GB no cabe en una tarjeta de 24 GB: usa dos GPU de 24 GB (por ejemplo, dos RTX 3090 de segunda mano) o una tarjeta de estación de trabajo de 48 GB, más la caché. Una caché de 16 bits para el 70B ronda los 0,33 MB por token (cálculo de PromptQuorum a partir del config.json), unos 5,4 GB con 16K tokens; en 48 GB, mantén el contexto en torno a 8K o usa una caché q8_0. Comando: `ollama run deepseek-r1:70b`. Merece la pena sobre todo si los puntos extra en MATH-500 y GPQA importan para tu tarea.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB (build de GPU dual) en eBay (enlace de producto · divulgado)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -1738,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: '¿Cuándo NO deberías usar un modelo de razonamiento?',
-        content: '**Evita un modelo de razonamiento cuando la tarea no sea de razonamiento: son más lentos, más verbosos y no más precisos en recuperación simple o chat.** Usa en su lugar un modelo de chat estándar como Llama 3.3.',
+        content: '**Evita un modelo de razonamiento cuando la tarea no sea de razonamiento: son más lentos y más verbosos, y el razonamiento extra puede aportar poco en recuperación simple o chat.** Usa en su lugar un modelo de chat estándar como Llama 3.3.',
         items: [
           'Evítalo para consultas factuales rápidas: la cadena de pensamiento visible desperdicia tokens y tiempo en respuestas que un modelo de chat devuelve al instante.',
           'Evítalo para conversación abierta: los modelos de razonamiento están ajustados para problemas con una respuesta correcta, no para el diálogo.',
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La ficha de DeepSeek-R1 recomienda una temperatura de 0,5–0,7 (se sugiere 0,6) y, para R1 y sus destilados, ningún system prompt: pon todas las instrucciones en el prompt del usuario.** Según la ficha, así se evitan repeticiones interminables y salidas incoherentes. Para matemáticas, sugiere añadir al prompt «Please reason step by step, and put your final answer within \\boxed{}». La ficha R1-0528 de DeepSeek dice que R1-0528 admite system prompts, así que revisa la ficha del modelo exacto que ejecutas.',
           'El contexto es el segundo ajuste importante. La longitud de contexto por defecto de Ollama depende de la VRAM: 4k tokens por debajo de 24 GiB, 32k de 24 a 48 GiB y 256k por encima (documentación de Ollama). Una traza de razonamiento larga puede superar los 4k tokens, y las evaluaciones de DeepSeek permitían hasta 32.768 tokens generados; cambia el valor con `OLLAMA_CONTEXT_LENGTH`, por ejemplo `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`.',
-          'Cada token también ocupa memoria de caché. PromptQuorum la calculó a partir del config.json de cada modelo para una caché de 16 bits: unos 57 kB por token en el 7B (1,9 GB con 32K tokens), 197 kB en el 14B (6,4 GB) y 262 kB en el 32B (8,6 GB). `OLLAMA_KV_CACHE_TYPE=q8_0` reduce la caché aproximadamente a la mitad (FAQ de Ollama; requiere Flash Attention).',
+          'Cada token también ocupa memoria de caché. PromptQuorum la calculó a partir del config.json de cada modelo para una caché de 16 bits: unos 57 kB por token en el 7B (1,9 GB con 32K tokens), 197 kB en el 14B (6,4 GB), 262 kB en el 32B (8,6 GB) y 328 kB en el 70B (10,7 GB). `OLLAMA_KV_CACHE_TYPE=q8_0` reduce la caché aproximadamente a la mitad (FAQ de Ollama; requiere Flash Attention).',
         ],
         note: 'Los consejos de temperatura y system prompt proceden de la ficha de DeepSeek-R1 y cubren los seis destilados originales; revisa la ficha de DeepSeek-R1-0528-Qwen3-8B antes de reutilizarlos. Los tamaños de caché son cálculos, no mediciones.',
       },
@@ -1775,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'GPU de 16 GB → DeepSeek-R1-Distill-Qwen-14B (el más grande que cabe con un contexto de 16K)',
             'GPU de 24 GB → DeepSeek-R1-Distill-Qwen-32B (reduce el contexto o usa una caché q8_0)',
             'GPU de 8 GB → DeepSeek-R1-0528-Qwen3-8B o el destilado 7B',
-            '48 GB (dos GPU o una tarjeta de estación de trabajo) → DeepSeek-R1-Distill-Llama-70B',
+            '48 GB (dos GPU o una tarjeta de estación de trabajo) → DeepSeek-R1-Distill-Llama-70B (reduce el contexto a unos 8K o usa una caché q8_0)',
           ],
           cloudIf: [
             'Necesitas razonamiento más allá de cualquier destilado → compara con GPT-6.2 Sol, Claude o Gemini mediante PromptQuorum',
@@ -1793,17 +1793,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Sigue siendo DeepSeek-R1 el modelo actual de DeepSeek?', a: 'No. La generación actual de DeepSeek es DeepSeek-V4 (Flash y Pro). Los alias de API deepseek-reasoner (generación R1) y deepseek-chat (generación V3) se anunciaron como totalmente retirados después del 24 de julio de 2026. Los destilados de R1 de pesos abiertos son lanzamientos independientes, no formaban parte de ese aviso y siguen ejecutándose en local con Ollama.' },
-          { q: '¿Puedo ejecutar el DeepSeek-R1 completo de 671B en local?', a: 'No. El DeepSeek-R1 completo es un modelo Mixture-of-Experts de 671B parámetros (~37B activos por token) y necesita aproximadamente 376–404 GB de VRAM en Q4 — solo hardware de centro de datos. En casa ejecutas uno de sus destilados (de 1.5B a 70B). Existe una build Unsloth de 1.58 bits (~131 GB) pero corre a alrededor de 0.3 tokens/segundo, lo que es una curiosidad más que una configuración usable.' },
+          { q: '¿Puedo ejecutar el DeepSeek-R1 completo de 671B en local?', a: 'No. El DeepSeek-R1 completo es un modelo Mixture-of-Experts de 671B parámetros (~37B activos por token), y su archivo de Ollama con el Q4 por defecto pesa 404 GB, así que necesita hardware de centro de datos. En casa ejecutas uno de sus destilados (de 1,5B a 70B). [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) lista una cuantización dinámica de 1,58 bits del modelo completo (131 GB en su tabla comparativa, 140 GB en el listado de archivos); la velocidad depende del hardware y PromptQuorum no la ha medido.' },
           { q: '¿Qué destilado de DeepSeek-R1 debería ejecutar?', a: 'Depende de tu VRAM. El criterio de PromptQuorum es el destilado más grande que cabe con espacio para el contexto: en 16 GB, el 14B; en 24 GB, el 32B con un contexto reducido. La ficha de DeepSeek indica 72,6 % en AIME 2024 para el 32B, frente a 69,7 % del 14B y 63,6 % de o1-mini.' },
           { q: '¿Cuál es el modelo de razonamiento pequeño más reciente de DeepSeek?', a: 'DeepSeek-R1-0528-Qwen3-8B: trazas de R1-0528 destiladas sobre Qwen3-8B-Base. La ficha de DeepSeek indica 86,0 % en AIME 2024 frente a 76,0 % de Qwen3-8B (10 puntos más) y 61,1 % frente a 62,0 % en GPQA Diamond. El archivo de Ollama pesa 5,2 GB, así que cabe en una tarjeta de 8 GB con un contexto corto.' },
-          { q: '¿DeepSeek-V4 reemplaza a los destilados R1 para razonamiento local en una sola GPU?', a: 'No. DeepSeek-V4 (Flash y Pro) es la generación actual de DeepSeek y se publica como pesos abiertos con licencia MIT, pero es demasiado grande para una sola GPU de consumo: V4-Pro tiene 1.6T de parámetros (49B activos) y el V4-Flash original 284B (13B activos), por lo que solo los pesos requieren unos 140–800 GB incluso con 4 bits. Para razonamiento local en una sola tarjeta, los destilados de R1 de esta página siguen siendo la opción práctica; V4 es para hardware multi-GPU o de centro de datos, o para la API alojada de DeepSeek.' },
-          { q: '¿Sigue siendo útil la comparación con OpenAI o1-mini?', a: 'Como referencia fija, sí: las puntuaciones que publicó DeepSeek no han cambiado, por ejemplo 63,6 % en AIME 2024 para o1-mini frente a 72,6 % del destilado 32B. Como comparación actual, no: la página de obsolescencia de OpenAI indica que o1-mini se cerró el 27 de octubre de 2025. Los identificadores de modelo actuales de OpenAI incluyen gpt-6-luna y gpt-6.2-sol; para una referencia actual, ejecuta el mismo prompt en uno de ellos.' },
-          { q: '¿Cuánta VRAM necesita cada destilado?', a: 'Los archivos de Ollama en el Q4_K_M por defecto son 1,1 GB (1,5B), 4,7 GB (7B), 5,2 GB (8B, R1-0528-Qwen3-8B), 9,0 GB (14B), 20 GB (32B) y 43 GB (70B). Suma la caché de contexto: unos 1,9 GB para el 7B, 6,4 GB para el 14B y 8,6 GB para el 32B con 32K tokens (cálculo de PromptQuorum). El archivo de 8 bits del 8B pesa 8,9 GB y el FP16 16 GB.' },
-          { q: '¿Es DeepSeek-R1 bueno programando?', a: 'Esta guía clasifica solo razonamiento (matemáticas, lógica, multipaso). Para generación de código, las contrapartidas son diferentes — consulta nuestra comparativa dedicada en /es/power-local-llm/deepseek-vs-qwen-coding-local-2026 en lugar de elegir un destilado de razonamiento para rendimiento de programación.' },
+          { q: '¿DeepSeek-V4 reemplaza a los destilados R1 para razonamiento local en una sola GPU?', a: 'No. DeepSeek-V4 (Flash y Pro) es la generación actual de DeepSeek y se publica como pesos abiertos con licencia MIT, pero es demasiado grande para una sola GPU de consumo: V4-Pro tiene 1,6T de parámetros (49B activos) y el V4-Flash original 284B (13B activos), por lo que solo los pesos requieren unos 140–800 GB incluso con 4 bits. Para razonamiento local en una sola tarjeta, los destilados de R1 de esta página siguen siendo la opción práctica; V4 es para hardware multi-GPU o de centro de datos, o para la API alojada de DeepSeek.' },
+          { q: '¿Sigue siendo útil la comparación con OpenAI o1-mini?', a: 'Como referencia fija, sí: las puntuaciones que publicó DeepSeek no han cambiado, por ejemplo 63,6 % en AIME 2024 para o1-mini frente a 72,6 % del destilado 32B. Como comparación actual, no: la [página de obsolescencia de OpenAI](https://developers.openai.com/api/docs/deprecations) indica que o1-mini se cerró el 27 de octubre de 2025. Los identificadores de modelo actuales de OpenAI incluyen gpt-6-luna y gpt-6.2-sol; para una referencia actual, ejecuta el mismo prompt en uno de ellos.' },
+          { q: '¿Cuánta VRAM necesita cada destilado?', a: 'Los [archivos de Ollama](https://ollama.com/library/deepseek-r1/tags) en el Q4_K_M por defecto son 1,1 GB (1,5B), 4,7 GB (7B), 5,2 GB (8B, R1-0528-Qwen3-8B), 9,0 GB (14B), 20 GB (32B) y 43 GB (70B). Suma la caché de contexto: unos 1,9 GB para el 7B, 6,4 GB para el 14B y 8,6 GB para el 32B con 32K tokens (cálculo de PromptQuorum). El archivo de 8 bits del 8B pesa 8,9 GB y el FP16 16 GB.' },
+          { q: '¿Es DeepSeek-R1 bueno programando?', a: 'Esta guía clasifica solo razonamiento (matemáticas, lógica, multipaso). Para generación de código, las contrapartidas son diferentes — consulta la [comparativa DeepSeek vs Qwen para programar](/es/power-local-llm/deepseek-vs-qwen-coding-local-2026) en lugar de elegir un destilado de razonamiento para rendimiento de programación.' },
           { q: '¿Cuál es la diferencia entre DeepSeek-V3 y DeepSeek-R1?', a: 'DeepSeek-V3 (diciembre de 2024) es un modelo de chat ajustado para conversación; DeepSeek-R1 (enero de 2025) es un modelo de razonamiento que produce una cadena de pensamiento explícita antes de responder. Ambos son ya la generación anterior: DeepSeek-V4 ofrece modos de esfuerzo de razonamiento (Non-think, Think High, Think Max, según la ficha de V4-Flash) en una misma familia. Para matemáticas y lógica en local en una GPU de consumo, usa un destilado R1.' },
           { q: '¿Por qué mi destilado DeepSeek-R1 entra en bucle o produce galimatías?', a: 'A menudo es un problema de configuración. Fija la temperatura en 0,6 (0,5–0,7 está bien) y, en los destilados originales, quita cualquier system prompt; pon todas las instrucciones en el mensaje del usuario. Según la ficha de DeepSeek, así se evitan repeticiones interminables y salidas incoherentes. Una ventana de contexto más corta que la traza de razonamiento también puede cortar la respuesta: sube `OLLAMA_CONTEXT_LENGTH` si la VRAM lo permite.' },
           { q: '¿Qué licencias tienen los destilados?', a: 'Según las fichas de DeepSeek, el repositorio de DeepSeek-R1 y los pesos tienen licencia MIT, y cada destilado deriva de un modelo base con su propia licencia: Qwen2.5 (Apache 2.0) en los modelos basados en Qwen, Llama 3.1 en el 8B y Llama 3.3 en el 70B. DeepSeek-R1-0528-Qwen3-8B tiene licencia MIT en su ficha. Lee las fichas y los textos de licencia antes de un uso comercial; esto no es asesoramiento legal.' },
-          { q: '¿Qué GPU debería comprar para razonamiento local: RTX 4060 Ti 16GB, RTX 3090 de segunda mano o RTX 4090?', a: 'Elige primero por VRAM: 16 GB ejecutan el 14B y 24 GB el 32B con un contexto reducido. InsiderLLM indica precios de segunda mano (leídos el 23 de diciembre de 2026): unos $430–450 para la RTX 4060 Ti 16GB, una mediana de $1.650 para la RTX 3090 (anuncios vendidos en eBay EE. UU., noviembre de 2026) y $2.860 para la RTX 4090 (octubre de 2026). La 3090 y la 4090 tienen ambas 24 GB, así que el nivel del 32B cuesta menos con la 3090; los precios cambian, revisa los anuncios actuales.' },
+          { q: '¿Qué GPU debería comprar para razonamiento local: RTX 4060 Ti 16GB, RTX 3090 de segunda mano o RTX 4090?', a: 'Elige primero por VRAM: 16 GB ejecutan el 14B y 24 GB el 32B con un contexto reducido. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) indica (páginas leídas el 23 de diciembre de 2026): unos $449 nueva para la RTX 4060 Ti 16GB, una mediana de segunda mano de $1.650 para la RTX 3090 (anuncios vendidos en eBay EE. UU., noviembre de 2026) y, en su [página de precios de GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), una mediana de segunda mano de $2.860 para la RTX 4090 (octubre de 2026; su guía de la 3090 indica ahora unos $3.000). La 3090 y la 4090 tienen ambas 24 GB, así que el nivel del 32B cuesta menos con la 3090; los precios cambian, revisa los anuncios actuales.' },
           { q: '¿Debería usar un destilado R1 o Qwen3 para razonamiento local?', a: 'La ficha de DeepSeek-R1-0528-Qwen3-8B indica en AIME 2024 86,0 % para R1-0528-Qwen3-8B, 76,0 % para Qwen3-8B y 81,4 % para Qwen3-32B, y en GPQA Diamond 61,1 %, 62,0 % y 68,4 %. Son cifras comunicadas por el desarrollador, de una sola ficha, y los modelos Qwen3 de Ollama indican un contexto de 40K frente a 128K de los destilados. Ninguna de las dos familias es mejor en todas las tareas; prueba ambas con tus propios prompts.' },
           { q: '¿Existen ajustes finos de los destilados R1 en japonés o coreano?', a: 'Sí, dos ejemplos en Hugging Face: `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`, un ajuste fino en japonés del destilado 14B (MIT según su ficha), y `OLAIR/ko-r1-7b-v2.0.3`, un ajuste fino del destilado 7B con datos de razonamiento en coreano (MIT). La ficha de OLAIR advierte de que el modelo «is still vulnerable to Korean-related inputs, leading to endless loops of thinking». PromptQuorum no ha ejecutado ninguno de los dos modelos.' },
           { q: '¿Puedo ejecutar los destilados sin terminal?', a: 'Sí. La publicación de LM Studio sobre DeepSeek-R1 enumera los destilados 1,5B, 7B, 8B, 14B, 32B y 70B, indica que 16 GB de RAM bastan para el 7B o el 8B y muestra el razonamiento en una sección plegable. Busca el modelo en la app, descarga una variante Q4 y fija la misma temperatura (0,6). Las etiquetas de los menús pueden variar según la versión de la app y el idioma de la interfaz.' },
@@ -1828,7 +1828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Registro de actualizaciones',
         items: [
           'Publicado el 2026-06-19. Próxima revisión prevista el 2027-06-23 (nivel de frescura semestral).',
-          'Fuentes leídas el 23 de diciembre de 2026: fichas de modelo de DeepSeek (DeepSeek-R1 y DeepSeek-R1-0528-Qwen3-8B), la biblioteca y la documentación de Ollama, la página de obsolescencia de OpenAI y las páginas de precios de GPU de InsiderLLM.',
+          'Fuentes leídas el 23 de diciembre de 2026: fichas de modelo de DeepSeek ([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) y [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)), la [página de etiquetas de la biblioteca de Ollama](https://ollama.com/library/deepseek-r1/tags) y su documentación, la [página de obsolescencia de OpenAI](https://developers.openai.com/api/docs/deprecations), la [página DeepSeek-R1-GGUF de Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) y las páginas de GPU de InsiderLLM ([precios de GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [guía de GPU de segunda mano](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) y [guía de la RTX 3090 de segunda mano](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           'Esta versión indica el criterio de ordenación desde el principio, lista las puntuaciones de DeepSeek de los seis destilados y del 8B, añade los valores de contexto por defecto de Ollama y los tamaños de caché, y fecha cada precio.',
         ],
       },
@@ -1840,7 +1840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-pt.webp',
-    title: 'Melhor Modelo de Raciocínio Local 2026: DeepSeek-R1',
+    title: 'Melhor Modelo de Raciocínio Local 2026: DeepSeek-R1 por VRAM',
     seoTitle: 'Melhor Modelo de Raciocínio Local 2026: DeepSeek-R1',
     intro: 'O DeepSeek-R1 completo de 671B exige hardware de data center, então o uso local significa um de seus seis destilados oficiais (1,5B a 70B) ou o DeepSeek-R1-0528-Qwen3-8B. A PromptQuorum os classifica por um único critério: o maior modelo cujo arquivo Q4_K_M cabe em cada faixa de VRAM e ainda deixa espaço para o contexto. Em cada faixa constam as pontuações publicadas pela DeepSeek, o comando do Ollama e placas de exemplo.',
     metaDescription: 'Destilados do DeepSeek-R1 por VRAM necessária: 7B em 8 GB, 14B em 16 GB, 32B em 24 GB. Pontuações AIME da DeepSeek, comandos do Ollama e preços de GPU.',
@@ -1857,16 +1857,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['melhor modelo de raciocínio local', 'deepseek r1 distill', 'deepseek r1 local', 'modelo de raciocínio local gpu', 'r1-0528-qwen3-8b'],
     ctaText: 'Rodando um destilado do DeepSeek-R1 localmente? Envie o mesmo prompt de raciocínio para o seu modelo local e para o GPT-6.2 Sol, Claude e Gemini de uma só vez com o PromptQuorum — veja exatamente onde o destilado se equipara ao raciocínio de fronteira e onde fica para trás.',
-    leadAnswerBlock: '**A PromptQuorum classifica os destilados do DeepSeek-R1 pelo maior que cabe na sua VRAM em Q4_K_M com espaço para contexto: 7B ou 8B em 8 GB, 14B em 16 GB, 32B em 24 GB (contexto reduzido), 70B em 48 GB.** Pontuações da DeepSeek, não testes da PromptQuorum.',
+    leadAnswerBlock: '**A PromptQuorum classifica os destilados do DeepSeek-R1 pelo maior que cabe na sua VRAM em Q4_K_M com espaço para contexto: 7B/8B em 8 GB, 14B em 16 GB, 32B em 24 GB, 70B em 48 GB (contexto reduzido nos dois últimos).** Pontuações da DeepSeek, não testes da PromptQuorum.',
     quickAnswerTop: {
       pt: {
         question: 'Qual destilado do DeepSeek-R1 é o melhor modelo de raciocínio local para a minha GPU?',
-        answer: '“Melhor” aqui significa o maior destilado cujo arquivo Q4_K_M caiba na sua VRAM com espaço para o contexto: 8 GB rodam o 7B ou o 8B, 16 GB o 14B, 24 GB o 32B com contexto reduzido, e o 70B precisa de 48 GB. A ficha do DeepSeek-R1-0528-Qwen3-8B informa 86,0% no AIME 2024 para o 8B, contra 76,0% do Qwen3-8B.',
+        answer: '“Melhor” aqui significa o maior destilado cujo arquivo Q4_K_M caiba na sua VRAM com espaço para o contexto: 8 GB rodam o 7B ou o 8B, 16 GB o 14B, 24 GB o 32B e 48 GB o 70B, os dois últimos com contexto reduzido. A ficha do DeepSeek-R1-0528-Qwen3-8B informa 86,0% no AIME 2024 para o 8B, contra 76,0% do Qwen3-8B.',
         bullets: [
           '8 GB de VRAM: DeepSeek-R1-Distill-Qwen-7B (55,5% no AIME 2024 segundo a ficha da DeepSeek, arquivo de 4,7 GB) ou DeepSeek-R1-0528-Qwen3-8B (86,0%, arquivo de 5,2 GB)',
           '16 GB de VRAM: DeepSeek-R1-Distill-Qwen-14B (69,7%, arquivo de 9,0 GB); um contexto de 32K acrescenta cerca de 6,4 GB em um cache de 16 bits (cálculo da PromptQuorum)',
           '24 GB de VRAM: DeepSeek-R1-Distill-Qwen-32B (72,6%, arquivo de 20 GB); mantenha o contexto curto, veja a nota sobre contexto abaixo',
-          '48 GB (duas placas de 24 GB ou uma de 48 GB): DeepSeek-R1-Distill-Llama-70B (70,0%, arquivo de 43 GB)',
+          '48 GB (duas placas de 24 GB ou uma de 48 GB): DeepSeek-R1-Distill-Llama-70B (70,0%, arquivo de 43 GB); um cache de 16K em 16 bits acrescenta cerca de 5,4 GB, então mantenha o contexto perto de 8K (cálculo da PromptQuorum)',
           'As pontuações são valores pass@1 das fichas da DeepSeek; as fichas usam configurações diferentes e a PromptQuorum não as repetiu',
           'Esta página classifica apenas raciocínio; para programação, veja o guia DeepSeek vs Qwen para código',
         ],
@@ -1897,7 +1897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Na ficha da DeepSeek, o 14B (69,7%) e o 32B (72,6%) superam o o1-mini (63,6%) no AIME 2024; a OpenAI encerrou o o1-mini em 27 de outubro de 2025, então ele é uma referência histórica.',
           'O 70B tem as maiores pontuações dos seis em MATH-500, GPQA Diamond e LiveCodeBench, mas não no AIME 2024: ali o maior é o 32B.',
           'O DeepSeek-R1-0528-Qwen3-8B informa 86,0% no AIME 2024 em sua ficha, 10 pontos acima do Qwen3-8B (76,0%); no GPQA Diamond consta 61,1% contra 62,0%.',
-          'Contexto custa VRAM: o Ollama usa 4k tokens por padrão abaixo de 24 GiB de VRAM, e um arquivo 32B mais um cache de 32K passa de 24 GB (veja a dica de configuração).',
+          'Contexto custa VRAM: o Ollama usa 4k tokens por padrão abaixo de 24 GiB de VRAM, e um arquivo 32B mais um cache de 32K passa de 24 GB, e um arquivo 70B mais um cache de 16K passa de 48 GB (veja a dica de configuração).',
           'Cada destilado se instala com um comando, por exemplo `ollama run deepseek-r1:14b`; a DeepSeek recomenda temperatura 0,6 e, para os destilados originais, nenhum system prompt.',
           'O R1 não é mais a geração atual da DeepSeek (a atual é o DeepSeek-V4); os destilados R1 são lançamentos open-weight separados que continuam rodando localmente. Esta página classifica apenas raciocínio; para programação, veja o guia DeepSeek vs Qwen para código.',
         ],
@@ -1906,20 +1906,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: 'O Que É um Modelo de Raciocínio Local?',
         content: [
-          '**Um modelo de raciocínio é um LLM treinado para produzir uma cadeia de pensamento explícita antes da resposta final, o que o torna muito mais forte em matemática, lógica e problemas de múltiplas etapas do que um modelo de chat padrão do mesmo tamanho.** Os destilados do DeepSeek-R1 são modelos de raciocínio: eles "pensam em voz alta" dentro da resposta, verificando e revisando etapas antes de se comprometer com uma resposta.',
+          '**Um modelo de raciocínio é um LLM treinado para produzir uma cadeia de pensamento explícita antes da resposta final, o que normalmente o torna mais forte em matemática, lógica e problemas de múltiplas etapas do que um modelo de chat padrão (a ficha do R1 da DeepSeek informa 9,3% no AIME 2024 para o GPT-4o-0513 contra 63,6% do o1-mini).** Os destilados do DeepSeek-R1 são modelos de raciocínio: eles "pensam em voz alta" dentro da resposta, verificando e revisando etapas antes de se comprometer com uma resposta.',
           'O custo é latência e verbosidade. Um modelo de raciocínio gasta tokens extras trabalhando no problema, então uma única resposta pode levar vários segundos e centenas de tokens de raciocínio visível. Para uma prova matemática ou um quebra-cabeça de lógica, é exatamente isso que você quer; para uma consulta factual rápida, é tempo desperdiçado.',
           'A distinção que confunde: o DeepSeek-V3 era um modelo de chat e o DeepSeek-R1 o modelo de raciocínio. Eles compartilham a linhagem de arquitetura, mas foram ajustados para tarefas diferentes, e ambos já são a geração anterior; a ficha do V4-Flash lista três modos de esforço de raciocínio (Non-think, Think High, Think Max) em um único modelo. Para resolver problemas passo a passo no seu próprio hardware, os destilados R1 continuam sendo o caminho prático. A PromptQuorum explica o que a destilação mantém e perde em [DeepSeek-R1 vs os destilados](/pt/power-local-llm/deepseek-r1-vs-distills-explained-2026).',
-          '**Atualização:** a geração atual da DeepSeek é o DeepSeek-V4 (Flash e Pro), publicado como pesos abertos sob licença MIT (prévia: 24 de abril de 2026). A API da DeepSeek agora serve o V4: os aliases deepseek-chat (geração V3) e deepseek-reasoner (geração R1) foram anunciados como totalmente desativados após 24 de julho de 2026. Os destilados do R1 são lançamentos de pesos abertos independentes, não faziam parte desse aviso e continuam rodando localmente. O V4 em si não é um modelo para GPU de consumo: o V4-Pro tem 1.6T de parâmetros no total (49B ativos) e o V4-Flash original 284B (13B ativos). Mesmo com precisão de 4 bits (parâmetros × 0.5 byte), só os pesos exigem cerca de 140 GB (Flash) a 800 GB (Pro), e as fichas de modelo da DeepSeek não listam nenhum requisito de GPU. Para raciocínio em uma única GPU de consumo, os destilados continuam sendo a escolha prática.',
+          '**Atualização:** a geração atual da DeepSeek é o DeepSeek-V4 (Flash e Pro), publicado como pesos abertos sob licença MIT (prévia: 24 de abril de 2026). A API da DeepSeek agora serve o V4: os aliases deepseek-chat (geração V3) e deepseek-reasoner (geração R1) foram anunciados como totalmente desativados após 24 de julho de 2026. Os destilados do R1 são lançamentos de pesos abertos independentes, não faziam parte desse aviso e continuam rodando localmente. O V4 em si não é um modelo para GPU de consumo: o V4-Pro tem 1,6T de parâmetros no total (49B ativos) e o V4-Flash original 284B (13B ativos). Mesmo com precisão de 4 bits (parâmetros × 0,5 byte), só os pesos exigem cerca de 140 GB (Flash) a 800 GB (Pro), e as fichas de modelo da DeepSeek não listam nenhum requisito de GPU. Para raciocínio em uma única GPU de consumo, os destilados continuam sendo a escolha prática.',
           'Para uma introdução mais aprofundada sobre como rodar esses modelos, comece com o [Guia de Hardware para LLM Local](/pt/local-llms/local-llm-hardware-guide) e o [Quantização de LLM Explicada](/pt/local-llms/llm-quantization-explained), que cobrem a matemática de VRAM em que este guia se baseia.',
         ],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Um modelo de raciocínio local é um LLM que escreve uma cadeia de pensamento explícita antes de responder, tornando-o mais forte em matemática e lógica do que um modelo de chat do mesmo tamanho.',
+            text: 'Um modelo de raciocínio local é um LLM que escreve uma cadeia de pensamento explícita antes de responder, o que normalmente o torna mais forte em matemática e lógica do que um modelo de chat padrão.',
           },
           {
             type: 'plain-terms',
-            text: 'Pense em um modelo de raciocínio como um estudante que mostra seu trabalho. Ele é mais lento e escreve mais, mas acerta problemas de múltiplas etapas com muito mais frequência do que um modelo que dispara uma resposta.',
+            text: 'Pense em um modelo de raciocínio como um estudante que mostra seu trabalho. Ele é mais lento e escreve mais, mas normalmente acerta problemas de múltiplas etapas com mais frequência do que um modelo que dispara uma resposta.',
           },
         ],
       },
@@ -1935,11 +1935,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Destilado': 'DeepSeek-R1-Distill-Llama-8B', 'Modelo base': 'Llama-3.1-8B', 'Arquivo (Q4_K_M)': '~4,9 GB', 'Faixa de VRAM': '8 GB', 'Licença': 'MIT (base: licença Llama 3.1)' },
           { 'Destilado': 'DeepSeek-R1-Distill-Qwen-14B', 'Modelo base': 'Qwen2.5-14B', 'Arquivo (Q4_K_M)': '~9,0 GB', 'Faixa de VRAM': '16 GB', 'Licença': 'MIT (base: Apache 2.0)' },
           { 'Destilado': 'DeepSeek-R1-Distill-Qwen-32B', 'Modelo base': 'Qwen2.5-32B', 'Arquivo (Q4_K_M)': '~20 GB', 'Faixa de VRAM': '24 GB (contexto curto)', 'Licença': 'MIT (base: Apache 2.0)' },
-          { 'Destilado': 'DeepSeek-R1-Distill-Llama-70B', 'Modelo base': 'Llama-3.3-70B-Instruct', 'Arquivo (Q4_K_M)': '~43 GB', 'Faixa de VRAM': '48 GB', 'Licença': 'MIT (base: licença Llama 3.3)' },
+          { 'Destilado': 'DeepSeek-R1-Distill-Llama-70B', 'Modelo base': 'Llama-3.3-70B-Instruct', 'Arquivo (Q4_K_M)': '~43 GB', 'Faixa de VRAM': '48 GB (contexto curto)', 'Licença': 'MIT (base: licença Llama 3.3)' },
         ],
         note: 'No Ollama, a tag `deepseek-r1:8b` é o DeepSeek-R1-0528-Qwen3-8B (5,2 GB, MIT, Qwen3-8B-Base); o destilado Llama 8B é `deepseek-r1:8b-llama-distill-q4_K_M` (4,9 GB). As licenças são as indicadas nas fichas da DeepSeek; leia as fichas e as licenças dos modelos base antes de uso comercial. Isto não é aconselhamento jurídico.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'Faixas de VRAM dos destilados DeepSeek-R1: o 1,5B cabe em 4 GB ou CPU, o 7B e o 8B precisam de 8 GB, o 14B de 16 GB, o 32B de 24 GB com contexto curto, e o 70B de 48 GB em duas GPUs.',
+        imageCaption: 'Faixas de VRAM dos destilados DeepSeek-R1: o 1,5B cabe em 4 GB ou CPU, o 7B e o 8B precisam de 8 GB, o 14B de 16 GB, o 32B de 24 GB com contexto curto, e o 70B de 48 GB em duas GPUs com contexto curto.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1964,14 +1964,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'Destilados do DeepSeek-R1 Classificados por Nível de Hardware',
-        content: 'O critério de classificação é o maior destilado oficial cujo arquivo Q4_K_M cabe na faixa de VRAM e ainda deixa espaço para o contexto. Mais parâmetros costumam ajudar o raciocínio só enquanto o modelo permanece na VRAM; transbordar para a RAM do sistema reduz muito a geração, e `ollama ps` mostra a divisão CPU/GPU. Os preços são vendas de usados nos EUA lidas em 23 de dezembro de 2026 (veja a FAQ de compra); o dimensionamento do contexto está na dica de configuração abaixo. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+        content: 'O critério de classificação é o maior destilado oficial cujo arquivo Q4_K_M cabe na faixa de VRAM e ainda deixa espaço para o contexto. Mais parâmetros costumam ajudar o raciocínio só enquanto o modelo permanece na VRAM; transbordar para a RAM do sistema reduz muito a geração, e `ollama ps` mostra a divisão CPU/GPU. Os preços são preços dos EUA lidos em 23 de dezembro de 2026: usados para as RTX 3060, 3090 e 4090, nova para a RTX 4060 Ti 16GB (veja a FAQ de compra); o dimensionamento do contexto está na dica de configuração abaixo. Preços em dólares americanos (USD); os preços no Brasil podem variar.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'Correspondência faixa de GPU e destilado DeepSeek-R1: 8 GB rodam o 7B (55,5% no AIME 2024 segundo a ficha da DeepSeek), 16 GB o 14B (69,7%), 24 GB o 32B (72,6%) com contexto curto, e 48 GB o 70B (70,0%).',
+        imageCaption: 'Correspondência faixa de GPU e destilado DeepSeek-R1: 8 GB rodam o 7B (55,5% no AIME 2024 segundo a ficha da DeepSeek), 16 GB o 14B (69,7%), 24 GB o 32B (72,6%) com contexto curto, e 48 GB o 70B (70,0%) com contexto curto.',
         rankedItems: [
           {
             rank: 1,
             title: '8 GB de VRAM → DeepSeek-R1-Distill-Qwen-7B (RTX 3060 12GB)',
-            content: 'O destilado 7B é a porta de entrada do raciocínio local: um arquivo de 4,7 GB em Q4_K_M e 55,5% no AIME 2024 segundo a ficha da DeepSeek. Um cache de 32K acrescenta cerca de 1,9 GB (cálculo da PromptQuorum), então ele cabe em 8 GB com folga. A RTX 3060 12GB é uma placa de exemplo: a InsiderLLM informa uma mediana de usados de US$ 330 (209 anúncios vendidos no eBay EUA, de 17 a 26 de novembro de 2026, sem frete). Comando: `ollama run deepseek-r1:7b`. O DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) é a alternativa mais recente na mesma placa.',
+            content: 'O destilado 7B é a porta de entrada do raciocínio local: um arquivo de 4,7 GB em Q4_K_M e 55,5% no AIME 2024 segundo a ficha da DeepSeek. Um cache de 32K acrescenta cerca de 1,9 GB (cálculo da PromptQuorum), então ele cabe em 8 GB com folga. A RTX 3060 12GB é uma placa de exemplo: a [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) informa uma mediana de usados de US$ 330 (209 anúncios vendidos no eBay EUA, de 17 a 26 de novembro de 2026, sem frete). Comando: `ollama run deepseek-r1:7b`. O DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`) é a alternativa mais recente na mesma placa.',
             affiliateLinks: [
               { label: 'RTX 3060 12GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'RTX 3060 12GB na Newegg (link de produto · divulgado)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -1980,7 +1980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: '16 GB de VRAM → DeepSeek-R1-Distill-Qwen-14B (RTX 4060 Ti 16GB)',
-            content: 'Na ficha da DeepSeek, o destilado 14B informa 69,7% no AIME 2024 e 93,9% no MATH-500, acima dos 63,6% e 90,0% do o1-mini na mesma tabela. O arquivo tem 9,0 GB; um cache de 32K em 16 bits acrescenta cerca de 6,4 GB (cálculo da PromptQuorum), então 32K ocupa quase toda uma placa de 16 GB e 16K é a configuração mais segura. A RTX 4060 Ti 16GB é uma placa de exemplo: a InsiderLLM descreve os preços de usados como estáveis em cerca de US$ 430–450 (página lida em 23 de dezembro de 2026). Comando: `ollama run deepseek-r1:14b`.',
+            content: 'Na ficha da DeepSeek, o destilado 14B informa 69,7% no AIME 2024 e 93,9% no MATH-500, acima dos 63,6% e 90,0% do o1-mini na mesma tabela. O arquivo tem 9,0 GB; um cache de 32K em 16 bits acrescenta cerca de 6,4 GB (cálculo da PromptQuorum), então 32K ocupa quase toda uma placa de 16 GB e 16K é a configuração mais segura. A RTX 4060 Ti 16GB é uma placa de exemplo: a [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) a informa a cerca de US$ 449 nova (página lida em 23 de dezembro de 2026). Comando: `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'RTX 4060 Ti 16GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'RTX 4060 Ti 16GB na Newegg (link de produto · divulgado)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -1989,7 +1989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: '24 GB de VRAM → DeepSeek-R1-Distill-Qwen-32B (RTX 3090 ou RTX 4090 usada)',
-            content: 'O destilado 32B tem a maior pontuação AIME 2024 dos seis na ficha da DeepSeek (72,6%) e aparece acima do o1-mini no AIME 2024, MATH-500, GPQA Diamond e LiveCodeBench. O arquivo de 20 GB mais um cache de 32K (cerca de 8,6 GB, cálculo da PromptQuorum) passa de 24 GB; reduza o contexto para cerca de 8K tokens, ou cerca de 16K com um cache q8_0. A InsiderLLM informa medianas de usados de US$ 1.650 para a RTX 3090 (225 anúncios vendidos no eBay EUA, de 13 a 23 de novembro de 2026) e US$ 2.860 para a RTX 4090 (216 anúncios, outubro de 2026); ambas têm 24 GB. Comando: `ollama run deepseek-r1:32b`.',
+            content: 'O destilado 32B tem a maior pontuação AIME 2024 dos seis na ficha da DeepSeek (72,6%) e aparece acima do o1-mini no AIME 2024, MATH-500, GPQA Diamond e LiveCodeBench. O arquivo de 20 GB mais um cache de 32K (cerca de 8,6 GB, cálculo da PromptQuorum) passa de 24 GB; reduza o contexto para cerca de 8K tokens, ou cerca de 16K com um cache q8_0. A [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) informa medianas de usados de US$ 1.650 para a RTX 3090 (225 anúncios vendidos no eBay EUA, de 13 a 23 de novembro de 2026) e US$ 2.860 para a RTX 4090 (216 anúncios, outubro de 2026, segundo a [página de preços de GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/); o guia da 3090 informa agora cerca de US$ 3.000 em usados); ambas têm 24 GB. Comando: `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB na eBay (link de produto · divulgado)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'RTX 4090 24GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -1999,7 +1999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 GB → DeepSeek-R1-Distill-Llama-70B (duas GPUs de 24 GB ou uma placa de 48 GB)',
-            content: 'Nas fichas da DeepSeek, o destilado 70B tem as maiores pontuações dos seis em MATH-500 (94,5%), GPQA Diamond (65,2%) e LiveCodeBench (57,5%), mas não a maior no AIME 2024 (70,0% contra 72,6% do 32B). O arquivo de 43 GB não cabe em uma placa de 24 GB: use duas GPUs de 24 GB (por exemplo, duas RTX 3090 usadas) ou uma placa de workstation de 48 GB, mais o cache. Comando: `ollama run deepseek-r1:70b`. Vale a pena principalmente se os pontos extras em MATH-500 e GPQA importarem para a sua tarefa.',
+            content: 'Nas fichas da DeepSeek, o destilado 70B tem as maiores pontuações dos seis em MATH-500 (94,5%), GPQA Diamond (65,2%) e LiveCodeBench (57,5%), mas não a maior no AIME 2024 (70,0% contra 72,6% do 32B). O arquivo de 43 GB não cabe em uma placa de 24 GB: use duas GPUs de 24 GB (por exemplo, duas RTX 3090 usadas) ou uma placa de workstation de 48 GB, mais o cache. Um cache de 16 bits para o 70B ocupa cerca de 0,33 MB por token (cálculo da PromptQuorum a partir do config.json), cerca de 5,4 GB com 16K tokens; em 48 GB, mantenha o contexto perto de 8K ou use um cache q8_0. Comando: `ollama run deepseek-r1:70b`. Vale a pena principalmente se os pontos extras em MATH-500 e GPQA importarem para a sua tarefa.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB (build dual-GPU) no eBay (link de produto · divulgado)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -2043,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: 'Quando Você NÃO Deve Usar um Modelo de Raciocínio?',
-        content: '**Evite um modelo de raciocínio quando a tarefa não for uma tarefa de raciocínio — eles são mais lentos, mais verbosos e não mais precisos em recuperação simples ou chat.** Use um modelo de chat padrão como o Llama 3.3 em vez disso.',
+        content: '**Evite um modelo de raciocínio quando a tarefa não for uma tarefa de raciocínio — eles são mais lentos e mais verbosos, e o raciocínio extra pode acrescentar pouco em recuperação simples ou chat.** Use um modelo de chat padrão como o Llama 3.3 em vez disso.',
         items: [
           'Evite para consultas factuais rápidas — a cadeia de pensamento visível desperdiça tokens e tempo em respostas que um modelo de chat retorna instantaneamente.',
           'Evite para conversas abertas — modelos de raciocínio são ajustados para problemas com uma resposta correta, não para diálogo.',
@@ -2058,7 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**A ficha do DeepSeek-R1 recomenda temperatura de 0,5–0,7 (sugere 0,6) e, para o R1 e seus destilados, nenhum system prompt: coloque todas as instruções no prompt do usuário.** Segundo a ficha, isso evita repetições sem fim e saídas incoerentes. Para matemática, ela sugere acrescentar ao prompt «Please reason step by step, and put your final answer within \\boxed{}». A ficha R1-0528 da DeepSeek diz que o R1-0528 aceita system prompts, então confira a ficha do modelo exato que você roda.',
           'O contexto é a segunda configuração que importa. O comprimento de contexto padrão do Ollama depende da VRAM: 4k tokens abaixo de 24 GiB, 32k de 24 a 48 GiB e 256k acima (documentação do Ollama). Um traço de raciocínio longo pode passar de 4k tokens, e as avaliações da DeepSeek permitiam até 32.768 tokens gerados; altere o valor com `OLLAMA_CONTEXT_LENGTH`, por exemplo `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`.',
-          'Cada token também ocupa memória de cache. A PromptQuorum a calculou a partir do config.json de cada modelo para um cache de 16 bits: cerca de 57 kB por token no 7B (1,9 GB com 32K tokens), 197 kB no 14B (6,4 GB) e 262 kB no 32B (8,6 GB). `OLLAMA_KV_CACHE_TYPE=q8_0` reduz o cache aproximadamente pela metade (FAQ do Ollama; requer Flash Attention).',
+          'Cada token também ocupa memória de cache. A PromptQuorum a calculou a partir do config.json de cada modelo para um cache de 16 bits: cerca de 57 kB por token no 7B (1,9 GB com 32K tokens), 197 kB no 14B (6,4 GB), 262 kB no 32B (8,6 GB) e 328 kB no 70B (10,7 GB). `OLLAMA_KV_CACHE_TYPE=q8_0` reduz o cache aproximadamente pela metade (FAQ do Ollama; requer Flash Attention).',
         ],
         note: 'As dicas de temperatura e system prompt vêm da ficha do DeepSeek-R1 e valem para os seis destilados originais; confira a ficha do DeepSeek-R1-0528-Qwen3-8B antes de reutilizá-las. Os tamanhos de cache são cálculos, não medições.',
       },
@@ -2080,7 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'GPU de 16 GB → DeepSeek-R1-Distill-Qwen-14B (o maior que cabe com contexto de 16K)',
             'GPU de 24 GB → DeepSeek-R1-Distill-Qwen-32B (reduza o contexto ou use um cache q8_0)',
             'GPU de 8 GB → DeepSeek-R1-0528-Qwen3-8B ou o destilado 7B',
-            '48 GB (duas GPUs ou uma placa de workstation) → DeepSeek-R1-Distill-Llama-70B',
+            '48 GB (duas GPUs ou uma placa de workstation) → DeepSeek-R1-Distill-Llama-70B (reduza o contexto para cerca de 8K ou use um cache q8_0)',
           ],
           cloudIf: [
             'Você precisa de raciocínio além de qualquer destilado → compare com GPT-6.2 Sol, Claude ou Gemini pela PromptQuorum',
@@ -2098,17 +2098,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O DeepSeek-R1 ainda é o modelo atual da DeepSeek?', a: 'Não. A geração atual da DeepSeek é o DeepSeek-V4 (Flash e Pro). Os aliases de API deepseek-reasoner (geração R1) e deepseek-chat (geração V3) foram anunciados como totalmente desativados após 24 de julho de 2026. Os destilados do R1 de pesos abertos são lançamentos independentes, não faziam parte desse aviso e continuam rodando localmente com o Ollama.' },
-          { q: 'Posso rodar o DeepSeek-R1 completo de 671B localmente?', a: 'Não. O DeepSeek-R1 completo é um modelo Mixture-of-Experts de 671B parâmetros (~37B ativos por token) e precisa de aproximadamente 376–404 GB de VRAM em Q4 — apenas hardware de datacenter. Em casa você roda um de seus destilados (1.5B a 70B). Existe uma build Unsloth de 1.58-bit (~131 GB), mas ela roda a cerca de 0.3 tokens/segundo, o que é uma curiosidade em vez de uma configuração utilizável.' },
+          { q: 'Posso rodar o DeepSeek-R1 completo de 671B localmente?', a: 'Não. O DeepSeek-R1 completo é um modelo Mixture-of-Experts de 671B parâmetros (~37B ativos por token), e seu arquivo do Ollama no Q4 padrão tem 404 GB, então ele exige hardware de datacenter. Em casa você roda um de seus destilados (1,5B a 70B). A [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) lista uma quantização dinâmica de 1,58 bit do modelo completo (131 GB na tabela comparativa, 140 GB na lista de arquivos); a velocidade depende do hardware e a PromptQuorum não a mediu.' },
           { q: 'Qual destilado do DeepSeek-R1 devo rodar?', a: 'Depende da sua VRAM. O critério da PromptQuorum é o maior destilado que cabe com espaço para o contexto: em 16 GB, o 14B; em 24 GB, o 32B com contexto reduzido. A ficha da DeepSeek informa 72,6% no AIME 2024 para o 32B, contra 69,7% do 14B e 63,6% do o1-mini.' },
           { q: 'Qual é o modelo de raciocínio pequeno mais recente da DeepSeek?', a: 'O DeepSeek-R1-0528-Qwen3-8B: traços do R1-0528 destilados sobre o Qwen3-8B-Base. A ficha da DeepSeek informa 86,0% no AIME 2024 contra 76,0% do Qwen3-8B (10 pontos a mais) e 61,1% contra 62,0% no GPQA Diamond. O arquivo do Ollama tem 5,2 GB, então cabe em uma placa de 8 GB com contexto curto.' },
-          { q: 'O DeepSeek-V4 substitui os destilados R1 para raciocínio local em uma única GPU?', a: 'Não. O DeepSeek-V4 (Flash e Pro) é a geração atual da DeepSeek e sai como pesos abertos sob licença MIT, mas é grande demais para uma única GPU de consumo: o V4-Pro tem 1.6T de parâmetros (49B ativos) e o V4-Flash original 284B (13B ativos), então só os pesos exigem cerca de 140–800 GB mesmo com 4 bits. Para raciocínio local em uma única placa, os destilados do R1 desta página continuam sendo a escolha prática; o V4 é para hardware multi-GPU ou de data center, ou para a API hospedada da DeepSeek.' },
-          { q: 'A comparação com o OpenAI o1-mini ainda faz sentido?', a: 'Como referência fixa, sim: as pontuações publicadas pela DeepSeek não mudaram, por exemplo 63,6% no AIME 2024 para o o1-mini contra 72,6% do destilado 32B. Como comparação atual, não: a página de descontinuações da OpenAI informa que o o1-mini foi encerrado em 27 de outubro de 2025. Os IDs de modelo atuais da OpenAI incluem gpt-6-luna e gpt-6.2-sol; para uma referência atual, rode o mesmo prompt em um deles.' },
-          { q: 'Quanta VRAM cada destilado precisa?', a: 'Os arquivos do Ollama no Q4_K_M padrão têm 1,1 GB (1,5B), 4,7 GB (7B), 5,2 GB (8B, R1-0528-Qwen3-8B), 9,0 GB (14B), 20 GB (32B) e 43 GB (70B). Some o cache de contexto: cerca de 1,9 GB para o 7B, 6,4 GB para o 14B e 8,6 GB para o 32B com 32K tokens (cálculo da PromptQuorum). O arquivo de 8 bits do 8B tem 8,9 GB e o FP16 tem 16 GB.' },
-          { q: 'O DeepSeek-R1 é bom em programação?', a: 'Este guia classifica apenas raciocínio (matemática, lógica, múltiplas etapas). Para geração de código, os trade-offs são diferentes — veja nossa comparação dedicada em /pt/power-local-llm/deepseek-vs-qwen-coding-local-2026 em vez de escolher um destilado de raciocínio para produtividade de programação.' },
+          { q: 'O DeepSeek-V4 substitui os destilados R1 para raciocínio local em uma única GPU?', a: 'Não. O DeepSeek-V4 (Flash e Pro) é a geração atual da DeepSeek e sai como pesos abertos sob licença MIT, mas é grande demais para uma única GPU de consumo: o V4-Pro tem 1,6T de parâmetros (49B ativos) e o V4-Flash original 284B (13B ativos), então só os pesos exigem cerca de 140–800 GB mesmo com 4 bits. Para raciocínio local em uma única placa, os destilados do R1 desta página continuam sendo a escolha prática; o V4 é para hardware multi-GPU ou de data center, ou para a API hospedada da DeepSeek.' },
+          { q: 'A comparação com o OpenAI o1-mini ainda faz sentido?', a: 'Como referência fixa, sim: as pontuações publicadas pela DeepSeek não mudaram, por exemplo 63,6% no AIME 2024 para o o1-mini contra 72,6% do destilado 32B. Como comparação atual, não: a [página de descontinuações da OpenAI](https://developers.openai.com/api/docs/deprecations) informa que o o1-mini foi encerrado em 27 de outubro de 2025. Os IDs de modelo atuais da OpenAI incluem gpt-6-luna e gpt-6.2-sol; para uma referência atual, rode o mesmo prompt em um deles.' },
+          { q: 'Quanta VRAM cada destilado precisa?', a: 'Os [arquivos do Ollama](https://ollama.com/library/deepseek-r1/tags) no Q4_K_M padrão têm 1,1 GB (1,5B), 4,7 GB (7B), 5,2 GB (8B, R1-0528-Qwen3-8B), 9,0 GB (14B), 20 GB (32B) e 43 GB (70B). Some o cache de contexto: cerca de 1,9 GB para o 7B, 6,4 GB para o 14B e 8,6 GB para o 32B com 32K tokens (cálculo da PromptQuorum). O arquivo de 8 bits do 8B tem 8,9 GB e o FP16 tem 16 GB.' },
+          { q: 'O DeepSeek-R1 é bom em programação?', a: 'Este guia classifica apenas raciocínio (matemática, lógica, múltiplas etapas). Para geração de código, os trade-offs são diferentes — veja a [comparação DeepSeek vs Qwen para programação](/pt/power-local-llm/deepseek-vs-qwen-coding-local-2026) em vez de escolher um destilado de raciocínio para produtividade de programação.' },
           { q: 'Qual é a diferença entre o DeepSeek-V3 e o DeepSeek-R1?', a: 'O DeepSeek-V3 (dezembro de 2024) é um modelo de chat ajustado para conversa; o DeepSeek-R1 (janeiro de 2025) é um modelo de raciocínio que produz uma cadeia de pensamento explícita antes de responder. Ambos já são a geração anterior: o DeepSeek-V4 oferece modos de esforço de raciocínio (Non-think, Think High, Think Max, segundo a ficha do V4-Flash) em uma única família. Para matemática e lógica local em uma GPU de consumo, use um destilado R1.' },
           { q: 'Por que meu destilado DeepSeek-R1 entra em loop ou produz texto sem sentido?', a: 'Muitas vezes é um problema de configuração. Defina a temperatura em 0,6 (0,5–0,7 serve) e, nos destilados originais, remova qualquer system prompt; coloque todas as instruções na mensagem do usuário. Segundo a ficha da DeepSeek, isso evita repetições sem fim e saídas incoerentes. Uma janela de contexto menor que o traço de raciocínio também pode cortar a resposta: aumente `OLLAMA_CONTEXT_LENGTH` se a VRAM permitir.' },
           { q: 'Quais licenças os destilados têm?', a: 'Segundo as fichas da DeepSeek, o repositório do DeepSeek-R1 e os pesos estão sob licença MIT, e cada destilado deriva de um modelo base com licença própria: Qwen2.5 (Apache 2.0) nos modelos baseados em Qwen, Llama 3.1 no 8B e Llama 3.3 no 70B. O DeepSeek-R1-0528-Qwen3-8B está sob licença MIT em sua ficha. Leia as fichas e os textos de licença antes de uso comercial; isto não é aconselhamento jurídico.' },
-          { q: 'Qual GPU devo comprar para raciocínio local: RTX 4060 Ti 16GB, RTX 3090 usada ou RTX 4090?', a: 'Escolha primeiro pela VRAM: 16 GB rodam o 14B e 24 GB o 32B com contexto reduzido. A InsiderLLM informa preços de usados (lidos em 23 de dezembro de 2026): cerca de US$ 430–450 pela RTX 4060 Ti 16GB, mediana de US$ 1.650 pela RTX 3090 (anúncios vendidos no eBay EUA, novembro de 2026) e US$ 2.860 pela RTX 4090 (outubro de 2026). A 3090 e a 4090 têm 24 GB, então a faixa do 32B custa menos com a 3090; os preços mudam, confira os anúncios atuais.' },
+          { q: 'Qual GPU devo comprar para raciocínio local: RTX 4060 Ti 16GB, RTX 3090 usada ou RTX 4090?', a: 'Escolha primeiro pela VRAM: 16 GB rodam o 14B e 24 GB o 32B com contexto reduzido. A [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) informa (páginas lidas em 23 de dezembro de 2026): cerca de US$ 449 pela RTX 4060 Ti 16GB nova, mediana de usados de US$ 1.650 pela RTX 3090 (anúncios vendidos no eBay EUA, novembro de 2026) e, na sua [página de preços de GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), mediana de usados de US$ 2.860 pela RTX 4090 (outubro de 2026; o guia da 3090 informa agora cerca de US$ 3.000). A 3090 e a 4090 têm 24 GB, então a faixa do 32B custa menos com a 3090; os preços mudam, confira os anúncios atuais.' },
           { q: 'Devo rodar um destilado R1 ou o Qwen3 para raciocínio local?', a: 'A ficha do DeepSeek-R1-0528-Qwen3-8B informa no AIME 2024 86,0% para o R1-0528-Qwen3-8B, 76,0% para o Qwen3-8B e 81,4% para o Qwen3-32B, e no GPQA Diamond 61,1%, 62,0% e 68,4%. São números informados pelo desenvolvedor, de uma única ficha, e os modelos Qwen3 no Ollama indicam contexto de 40K contra 128K dos destilados. Nenhuma das famílias é melhor em todas as tarefas; teste as duas com seus próprios prompts.' },
           { q: 'Existem ajustes finos dos destilados R1 em japonês ou coreano?', a: 'Sim, dois exemplos no Hugging Face: `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`, um ajuste fino em japonês do destilado 14B (MIT, segundo a ficha), e `OLAIR/ko-r1-7b-v2.0.3`, um ajuste fino do destilado 7B com dados de raciocínio em coreano (MIT). A ficha da OLAIR avisa que o modelo «is still vulnerable to Korean-related inputs, leading to endless loops of thinking». A PromptQuorum não executou nenhum dos dois modelos.' },
           { q: 'Posso rodar os destilados sem terminal?', a: 'Sim. A publicação do LM Studio sobre o DeepSeek-R1 lista os destilados 1,5B, 7B, 8B, 14B, 32B e 70B, diz que 16 GB de RAM bastam para o 7B ou o 8B e mostra o raciocínio em uma seção recolhível. Procure o modelo no app, baixe uma variante Q4 e defina a mesma temperatura (0,6). Os nomes dos menus podem variar conforme a versão do app e o idioma da interface.' },
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Registro de Atualizações',
         items: [
           'Publicado em 2026-06-19. Próxima revisão prevista para 2027-06-23 (faixa de atualização semestral).',
-          'Fontes lidas em 23 de dezembro de 2026: fichas de modelo da DeepSeek (DeepSeek-R1 e DeepSeek-R1-0528-Qwen3-8B), a biblioteca e a documentação do Ollama, a página de descontinuações da OpenAI e as páginas de preços de GPU da InsiderLLM.',
+          'Fontes lidas em 23 de dezembro de 2026: fichas de modelo da DeepSeek ([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) e [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)), a [página de tags da biblioteca do Ollama](https://ollama.com/library/deepseek-r1/tags) e a documentação, a [página de descontinuações da OpenAI](https://developers.openai.com/api/docs/deprecations), a [página DeepSeek-R1-GGUF da Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) e as páginas de GPU da InsiderLLM ([preços de GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [guia de GPUs usadas](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) e [guia da RTX 3090 usada](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           'Esta versão apresenta o critério de classificação logo no início, lista as pontuações da DeepSeek para os seis destilados e o 8B, acrescenta os padrões de contexto do Ollama e os tamanhos de cache, e data cada preço.',
         ],
       },
@@ -2147,7 +2147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-ar.webp',
     title: 'أفضل نموذج استدلال محلي ⁨2026⁩: تصنيف ⁨DeepSeek-R1⁩',
     seoTitle: 'أفضل نموذج استدلال محلي ⁨2026⁩: ⁨DeepSeek-R1⁩',
-    intro: 'يتطلب DeepSeek-R1 الكامل بحجم 671B عتادًا من فئة مراكز البيانات، لذا يعني الاستخدام المحلي اختيار أحد نماذجه المُقطّرة الرسمية الستة (من 1.5B إلى 70B) أو DeepSeek-R1-0528-Qwen3-8B. تُرتّبها PromptQuorum وفق معيار واحد: أكبر نموذج يتسع ملف Q4_K_M الخاص به في فئة VRAM مع ترك مساحة للسياق. نذكر لكل فئة الدرجات التي نشرتها DeepSeek وأمر Ollama وأمثلة لبطاقات GPU.',
+    intro: 'يتطلب DeepSeek-R1 الكامل بحجم 671B عتادًا من فئة مراكز البيانات، لذا يعني الاستخدام المحلي اختيار أحد نماذجه المُقطّرة الرسمية الستة (من 1.5B إلى 70B) أو DeepSeek-R1-0528-Qwen3-8B. تُرتّبها PromptQuorum وفق معيار واحد: أكبر نموذج يتسع ملف Q4_K_M الخاص به في فئة VRAM مع ترك مساحة للسياق. تُذكر لكل فئة الدرجات التي نشرتها DeepSeek وأمر Ollama وأمثلة لبطاقات GPU.',
     metaDescription: 'ترتيب نماذج DeepSeek-R1 المُقطّرة بحسب VRAM المطلوبة: 7B على 8 GB و14B على 16 GB و32B على 24 GB. درجات AIME من DeepSeek وأوامر Ollama وأسعار GPU.',
     twitterDescription: 'نماذج DeepSeek-R1 المُقطّرة للاستدلال المحلي بحسب VRAM: 7B على 8 GB و14B على 16 GB و32B على 24 GB و70B على 48 GB. الدرجات من DeepSeek.',
     publishDate: '2026-06-19',
@@ -2162,16 +2162,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['أفضل نموذج استدلال محلي', 'deepseek r1 distill', 'deepseek r1 محلي', 'نموذج استدلال محلي gpu', 'r1-0528-qwen3-8b'],
     ctaText: 'هل تشغّل أحد نماذج DeepSeek-R1 المُقطّرة محليًا؟ أرسل نفس مُوجّه الاستدلال إلى نموذجك المحلي وإلى GPT-6.2 Sol وClaude وGemini دفعةً واحدة باستخدام PromptQuorum — وشاهد بالضبط أين يجاري النموذج المُقطّر استدلال النماذج الرائدة وأين يقصّر.',
-    leadAnswerBlock: '**ترتّب PromptQuorum نماذج DeepSeek-R1 المُقطّرة بحسب أكبر نموذج يتسع في VRAM لديك عند Q4_K_M مع مساحة للسياق: 7B أو 8B على 8 GB، و14B على 16 GB، و32B على 24 GB بسياق مقلَّص، و70B على 48 GB.** الدرجات من DeepSeek وليست اختبارات أجرتها PromptQuorum.',
+    leadAnswerBlock: '**ترتّب PromptQuorum نماذج DeepSeek-R1 المُقطّرة بحسب أكبر نموذج يتسع في VRAM لديك عند Q4_K_M مع مساحة للسياق: 7B أو 8B على 8 GB، و14B على 16 GB، و32B على 24 GB، و70B على 48 GB، وكلا الأخيرين بسياق مقلَّص.** الدرجات من DeepSeek وليست اختبارات أجرتها PromptQuorum.',
     quickAnswerTop: {
       ar: {
         question: 'أيّ نموذج DeepSeek-R1 مُقطّر هو أفضل نموذج استدلال محلي لبطاقة GPU لديّ؟',
-        answer: 'المقصود بـ«الأفضل» هنا أكبر نموذج مُقطّر يتسع ملف Q4_K_M الخاص به في VRAM لديك مع مساحة للسياق: 8 GB تشغّل 7B أو 8B، و16 GB تشغّل 14B، و24 GB تشغّل 32B بسياق مقلَّص، ويحتاج 70B إلى 48 GB. تذكر بطاقة DeepSeek-R1-0528-Qwen3-8B أن النموذج 8B سجّل 86.0% في AIME 2024 مقابل 76.0% لـ Qwen3-8B.',
+        answer: 'المقصود بـ«الأفضل» هنا أكبر نموذج مُقطّر يتسع ملف Q4_K_M الخاص به في VRAM لديك مع مساحة للسياق: 8 GB تشغّل 7B أو 8B، و16 GB تشغّل 14B، و24 GB تشغّل 32B و48 GB تشغّل 70B، وكلا الأخيرين بسياق مقلَّص. تذكر بطاقة DeepSeek-R1-0528-Qwen3-8B أن النموذج 8B سجّل 86.0% في AIME 2024 مقابل 76.0% لـ Qwen3-8B.',
         bullets: [
           'VRAM بسعة 8 GB: DeepSeek-R1-Distill-Qwen-7B (55.5% في AIME 2024 بحسب بطاقة DeepSeek، حجم الملف 4.7 GB) أو DeepSeek-R1-0528-Qwen3-8B (86.0%، حجم الملف 5.2 GB)',
           'VRAM بسعة 16 GB: DeepSeek-R1-Distill-Qwen-14B (69.7%، حجم الملف 9.0 GB)؛ يضيف سياق 32K نحو 6.4 GB في ذاكرة تخزين مؤقتة بدقة 16 بت (حساب PromptQuorum)',
           'VRAM بسعة 24 GB: DeepSeek-R1-Distill-Qwen-32B (72.6%، حجم الملف 20 GB)؛ أبقِ السياق قصيرًا، راجع ملاحظة السياق أدناه',
-          '48 GB (بطاقتان بسعة 24 GB أو بطاقة واحدة بسعة 48 GB): DeepSeek-R1-Distill-Llama-70B (70.0%، حجم الملف 43 GB)',
+          '48 GB (بطاقتان بسعة 24 GB أو بطاقة واحدة بسعة 48 GB): DeepSeek-R1-Distill-Llama-70B (70.0%، حجم الملف 43 GB)؛ تضيف ذاكرة سياق 16K بدقة 16 بت نحو 5.4 GB، لذا أبقِ السياق قرب 8K (حساب PromptQuorum)',
           'الدرجات هي قيم pass@1 من بطاقات نماذج DeepSeek؛ تستخدم البطاقات إعدادات مختلفة ولم تعد PromptQuorum قياسها',
           'تُرتّب هذه الصفحة الاستدلال فقط؛ وللبرمجة راجع دليل DeepSeek مقابل Qwen للبرمجة',
         ],
@@ -2202,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'في بطاقة DeepSeek يتفوق 14B (69.7%) و32B (72.6%) على o1-mini (63.6%) في AIME 2024؛ وقد أوقفت OpenAI النموذج o1-mini في 27 أكتوبر 2025، لذا هو مرجع تاريخي.',
           'يحقق 70B أعلى درجات MATH-500 وGPQA Diamond وLiveCodeBench بين النماذج الستة، لكن أعلى درجة في AIME 2024 هي لـ 32B.',
           'تذكر بطاقة DeepSeek-R1-0528-Qwen3-8B أنه سجّل 86.0% في AIME 2024، أي أعلى بعشر نقاط من Qwen3-8B (76.0%)؛ وفي GPQA Diamond سجّل 61.1% مقابل 62.0%.',
-          'السياق يستهلك VRAM: يستخدم Ollama افتراضيًا 4k رمز عندما تقل VRAM عن 24 GiB، وملف 32B مع ذاكرة سياق 32K يتجاوز 24 GB (راجع نصيحة الإعداد).',
+          'السياق يستهلك VRAM: يستخدم Ollama افتراضيًا 4k رمز عندما تقل VRAM عن 24 GiB، وملف 32B مع ذاكرة سياق 32K يتجاوز 24 GB، وملف 70B مع ذاكرة سياق 16K يتجاوز 48 GB (راجع نصيحة الإعداد).',
           'يُثبَّت كل نموذج مُقطّر بأمر واحد، مثل `ollama run deepseek-r1:14b`؛ وتوصي DeepSeek بدرجة حرارة 0.6 وبعدم استخدام موجّه نظام مع النماذج المُقطّرة الأصلية.',
           'لم يعد R1 الجيل الحالي من DeepSeek (الجيل الحالي هو DeepSeek-V4)؛ والنماذج المُقطّرة من R1 إصدارات مفتوحة الأوزان منفصلة ما زالت تعمل محليًا. تُرتّب هذه الصفحة الاستدلال فقط؛ وللبرمجة راجع دليل DeepSeek مقابل Qwen للبرمجة.',
         ],
@@ -2211,7 +2211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: 'ما هو نموذج الاستدلال المحلي؟',
         content: [
-          '**نموذج الاستدلال هو نموذج لغوي مُدرَّب على إنتاج سلسلة تفكير صريحة (chain-of-thought) قبل إجابته النهائية، ما يجعله أقوى بكثير في الرياضيات والمنطق والمشكلات متعددة الخطوات من نموذج محادثة عادي بالحجم نفسه.** نماذج DeepSeek-R1 المُقطّرة هي نماذج استدلال: فهي "تفكّر بصوت عالٍ" داخل الإجابة، تتحقّق من الخطوات وتراجعها قبل الالتزام بإجابة.',
+          '**نموذج الاستدلال هو نموذج لغوي مُدرَّب على إنتاج سلسلة تفكير صريحة (chain-of-thought) قبل إجابته النهائية،  ما يجعله عادةً أقوى في الرياضيات والمنطق والمشكلات متعددة الخطوات من نموذج محادثة عادي (تذكر بطاقة R1 من DeepSeek أن GPT-4o-0513 سجّل 9.3% في AIME 2024 مقابل 63.6% لـ o1-mini).** نماذج DeepSeek-R1 المُقطّرة هي نماذج استدلال: فهي "تفكّر بصوت عالٍ" داخل الإجابة، تتحقّق من الخطوات وتراجعها قبل الالتزام بإجابة.',
           'المقايضة هي زمن الاستجابة والإسهاب. ينفق نموذج الاستدلال tokens إضافية في معالجة المشكلة، لذا قد تستغرق إجابة واحدة عدة ثوانٍ ومئات من tokens الاستدلال المرئي. لإثبات رياضي أو لغز منطقي هذا بالضبط ما تريده؛ أما للبحث السريع عن معلومة فهو وقت مهدور.',
           'الفارق الذي يربك كثيرين: كان DeepSeek-V3 نموذج محادثة وDeepSeek-R1 نموذج الاستدلال. يتشاركان نسب البنية المعمارية لكنهما ضُبطا لمهام مختلفة، وكلاهما اليوم من الجيل السابق؛ وتذكر بطاقة V4-Flash ثلاثة أوضاع لجهد الاستدلال (Non-think وThink High وThink Max) في نموذج واحد. ولحل المسائل خطوة بخطوة على عتادك الخاص تبقى نماذج R1 المُقطّرة الطريق العملي. تشرح PromptQuorum ما تحتفظ به عملية التقطير وما تفقده في [DeepSeek-R1 مقابل النماذج المُقطّرة](/ar/power-local-llm/deepseek-r1-vs-distills-explained-2026).',
           '**تحديث:** الجيل الحالي من DeepSeek هو DeepSeek-V4 (Flash وPro)، صدر بأوزان مفتوحة بترخيص MIT (النسخة التجريبية: 24 أبريل 2026). تقدّم واجهة DeepSeek البرمجية الآن V4: فقد أُعلن أن الاسمين المستعارين deepseek-chat (جيل V3) وdeepseek-reasoner (جيل R1) سيُوقفان نهائيًا بعد 24 يوليو 2026. نماذج R1 المُقطّرة إصدارات مستقلة بأوزان مفتوحة، ولم تكن ضمن هذا الإعلان، وما زالت تعمل محليًا. أما V4 نفسه فليس نموذجًا لبطاقات الرسوميات الاستهلاكية: يضم V4-Pro إجمالي 1.6T معامل (49B نشط)، ويضم V4-Flash الأصلي 284B (13B نشط)، وحتى بدقة 4 بت (عدد المعاملات × 0.5 بايت) تحتاج الأوزان وحدها إلى نحو 140 جيجابايت (Flash) حتى 800 جيجابايت (Pro)، ولا تذكر بطاقات نماذج DeepSeek أي متطلبات لوحدة GPU. وللاستدلال على بطاقة استهلاكية واحدة تبقى النماذج المُقطّرة الخيار العملي.',
@@ -2220,11 +2220,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'نموذج الاستدلال المحلي هو نموذج لغوي يكتب سلسلة تفكير صريحة قبل الإجابة، ما يجعله أقوى في الرياضيات والمنطق من نموذج محادثة بالحجم نفسه.',
+            text: 'نموذج الاستدلال المحلي هو نموذج لغوي يكتب سلسلة تفكير صريحة قبل الإجابة، ما يجعله عادةً أقوى في الرياضيات والمنطق من نموذج محادثة عادي.',
           },
           {
             type: 'plain-terms',
-            text: 'تخيّل نموذج الاستدلال كطالب يُظهر خطوات حلّه. إنه أبطأ ويكتب أكثر، لكنه يحلّ المشكلات متعددة الخطوات بشكل صحيح أكثر بكثير من نموذج يقذف الإجابة دفعةً واحدة.',
+            text: 'تخيّل نموذج الاستدلال كطالب يُظهر خطوات حلّه. إنه أبطأ ويكتب أكثر، لكنه يحلّ المشكلات متعددة الخطوات عادةً بشكل صحيح أكثر من نموذج يقذف الإجابة دفعةً واحدة.',
           },
         ],
       },
@@ -2240,11 +2240,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'النموذج المُقطّر': 'DeepSeek-R1-Distill-Llama-8B', 'النموذج الأساسي': 'Llama-3.1-8B', 'الملف (Q4_K_M)': '~4.9 GB', 'فئة VRAM': '8 GB', 'الترخيص': 'MIT (الأساس: ترخيص Llama 3.1)' },
           { 'النموذج المُقطّر': 'DeepSeek-R1-Distill-Qwen-14B', 'النموذج الأساسي': 'Qwen2.5-14B', 'الملف (Q4_K_M)': '~9.0 GB', 'فئة VRAM': '16 GB', 'الترخيص': 'MIT (الأساس: Apache 2.0)' },
           { 'النموذج المُقطّر': 'DeepSeek-R1-Distill-Qwen-32B', 'النموذج الأساسي': 'Qwen2.5-32B', 'الملف (Q4_K_M)': '~20 GB', 'فئة VRAM': '24 GB (سياق قصير)', 'الترخيص': 'MIT (الأساس: Apache 2.0)' },
-          { 'النموذج المُقطّر': 'DeepSeek-R1-Distill-Llama-70B', 'النموذج الأساسي': 'Llama-3.3-70B-Instruct', 'الملف (Q4_K_M)': '~43 GB', 'فئة VRAM': '48 GB', 'الترخيص': 'MIT (الأساس: ترخيص Llama 3.3)' },
+          { 'النموذج المُقطّر': 'DeepSeek-R1-Distill-Llama-70B', 'النموذج الأساسي': 'Llama-3.3-70B-Instruct', 'الملف (Q4_K_M)': '~43 GB', 'فئة VRAM': '48 GB (سياق قصير)', 'الترخيص': 'MIT (الأساس: ترخيص Llama 3.3)' },
         ],
         note: 'في Ollama، الوسم `deepseek-r1:8b` هو DeepSeek-R1-0528-Qwen3-8B (5.2 GB وترخيص MIT وأساسه Qwen3-8B-Base)؛ أما النموذج المُقطّر Llama 8B فهو `deepseek-r1:8b-llama-distill-q4_K_M` (4.9 GB). التراخيص كما وردت في بطاقات نماذج DeepSeek؛ اقرأ البطاقات وتراخيص النماذج الأساسية قبل أي استخدام تجاري. هذا ليس استشارة قانونية.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'فئات VRAM للنماذج المُقطّرة من DeepSeek-R1: يتسع 1.5B في 4 GB أو على CPU، ويحتاج 7B و8B إلى 8 GB، و14B إلى 16 GB، و32B إلى 24 GB بسياق قصير، و70B إلى 48 GB موزعة على بطاقتي GPU.',
+        imageCaption: 'فئات VRAM للنماذج المُقطّرة من DeepSeek-R1: يتسع 1.5B في 4 GB أو على CPU، ويحتاج 7B و8B إلى 8 GB، و14B إلى 16 GB، و32B إلى 24 GB بسياق قصير، و70B إلى 48 GB موزعة على بطاقتي GPU بسياق قصير.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2269,14 +2269,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: 'نماذج DeepSeek-R1 المُقطّرة مُصنّفة حسب فئة العتاد',
-        content: 'معيار الترتيب هو أكبر نموذج مُقطّر رسمي يتسع ملف Q4_K_M الخاص به في فئة VRAM مع ترك مساحة للسياق. زيادة المعاملات تفيد الاستدلال عادةً ما دام النموذج داخل VRAM؛ أما التسرّب إلى ذاكرة النظام فيبطئ التوليد كثيرًا، ويعرض الأمر `ollama ps` توزيع العمل بين CPU وGPU. الأسعار هي مبيعات مستعملة في الولايات المتحدة قُرئت في 23 ديسمبر 2026 (راجع أسئلة الشراء)، وتقدير السياق في نصيحة الإعداد أدناه. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية بحسب السوق والرسوم.',
+        content: 'معيار الترتيب هو أكبر نموذج مُقطّر رسمي يتسع ملف Q4_K_M الخاص به في فئة VRAM مع ترك مساحة للسياق. زيادة المعاملات تفيد الاستدلال عادةً ما دام النموذج داخل VRAM؛ أما التسرّب إلى ذاكرة النظام فيبطئ التوليد كثيرًا، ويعرض الأمر `ollama ps` توزيع العمل بين CPU وGPU. الأسعار هي أسعار أمريكية قُرئت في 23 ديسمبر 2026: مستعملة لبطاقات RTX 3060 وRTX 3090 وRTX 4090، وجديدة لبطاقة RTX 4060 Ti 16GB (راجع أسئلة الشراء)، وتقدير السياق في نصيحة الإعداد أدناه. الأسعار بالدولار الأمريكي وقد تختلف الأسعار المحلية بحسب السوق والرسوم.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'مطابقة فئة GPU مع نموذج DeepSeek-R1 المُقطّر: 8 GB تشغّل 7B (55.5% في AIME 2024 بحسب بطاقة DeepSeek)، و16 GB تشغّل 14B (69.7%)، و24 GB تشغّل 32B (72.6%) بسياق قصير، و48 GB تشغّل 70B (70.0%).',
+        imageCaption: 'مطابقة فئة GPU مع نموذج DeepSeek-R1 المُقطّر: 8 GB تشغّل 7B (55.5% في AIME 2024 بحسب بطاقة DeepSeek)، و16 GB تشغّل 14B (69.7%)، و24 GB تشغّل 32B (72.6%) بسياق قصير، و48 GB تشغّل 70B (70.0%) بسياق قصير.',
         rankedItems: [
           {
             rank: 1,
             title: 'VRAM بسعة 8 GB ← DeepSeek-R1-Distill-Qwen-7B (RTX 3060 12GB)',
-            content: 'النموذج المُقطّر 7B هو نقطة الدخول إلى الاستدلال المحلي: ملف بحجم 4.7 GB عند Q4_K_M و55.5% في AIME 2024 بحسب بطاقة DeepSeek. تضيف ذاكرة سياق 32K نحو 1.9 GB (حساب PromptQuorum)، فيتسع في 8 GB بهامش جيد. بطاقة RTX 3060 12GB مثال: تذكر InsiderLLM وسيطًا للمستعمل قدره $330 (209 إعلانات مباعة على eBay الأمريكي، من 17 إلى 26 نوفمبر 2026، دون الشحن). الأمر: `ollama run deepseek-r1:7b`. ويمكن على البطاقة نفسها اختيار الأحدث DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`).',
+            content: 'النموذج المُقطّر 7B هو نقطة الدخول إلى الاستدلال المحلي: ملف بحجم 4.7 GB عند Q4_K_M و55.5% في AIME 2024 بحسب بطاقة DeepSeek. تضيف ذاكرة سياق 32K نحو 1.9 GB (حساب PromptQuorum)، فيتسع في 8 GB بهامش جيد. بطاقة RTX 3060 12GB مثال: تذكر [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) وسيطًا للمستعمل قدره $330 (209 إعلانات مباعة على eBay الأمريكي، من 17 إلى 26 نوفمبر 2026، دون الشحن). الأمر: `ollama run deepseek-r1:7b`. ويمكن على البطاقة نفسها اختيار الأحدث DeepSeek-R1-0528-Qwen3-8B (`deepseek-r1:8b`).',
             affiliateLinks: [
               { label: 'RTX 3060 12GB على Amazon (رابط منتج · مُفصَح عنه)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'RTX 3060 12GB على Newegg (رابط منتج · مُفصَح عنه)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -2285,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'VRAM بسعة 16 GB ← DeepSeek-R1-Distill-Qwen-14B (RTX 4060 Ti 16GB)',
-            content: 'في بطاقة DeepSeek يسجّل النموذج المُقطّر 14B نسبة 69.7% في AIME 2024 و93.9% في MATH-500، أي أعلى من 63.6% و90.0% لـ o1-mini في الجدول نفسه. حجم الملف 9.0 GB؛ وتضيف ذاكرة سياق 32K بدقة 16 بت نحو 6.4 GB (حساب PromptQuorum)، فيستهلك 32K معظم بطاقة 16 GB ويكون 16K إعدادًا أكثر أمانًا. بطاقة RTX 4060 Ti 16GB مثال: تصف InsiderLLM أسعار المستعمل بأنها مستقرة عند نحو $430–450 (صفحة قُرئت في 23 ديسمبر 2026). الأمر: `ollama run deepseek-r1:14b`.',
+            content: 'في بطاقة DeepSeek يسجّل النموذج المُقطّر 14B نسبة 69.7% في AIME 2024 و93.9% في MATH-500، أي أعلى من 63.6% و90.0% لـ o1-mini في الجدول نفسه. حجم الملف 9.0 GB؛ وتضيف ذاكرة سياق 32K بدقة 16 بت نحو 6.4 GB (حساب PromptQuorum)، فيستهلك 32K معظم بطاقة 16 GB ويكون 16K إعدادًا أكثر أمانًا. بطاقة RTX 4060 Ti 16GB مثال: تذكر [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) سعرها الجديد بنحو $449 (صفحة قُرئت في 23 ديسمبر 2026). الأمر: `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'RTX 4060 Ti 16GB على Amazon (رابط منتج · مُفصَح عنه)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'RTX 4060 Ti 16GB على Newegg (رابط منتج · مُفصَح عنه)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: 'VRAM بسعة 24 GB ← DeepSeek-R1-Distill-Qwen-32B (RTX 3090 أو RTX 4090 مستعملة)',
-            content: 'يملك النموذج المُقطّر 32B أعلى درجة AIME 2024 بين النماذج الستة في بطاقة DeepSeek (72.6%)، ويظهر فوق o1-mini في AIME 2024 وMATH-500 وGPQA Diamond وLiveCodeBench. ملف 20 GB مع ذاكرة سياق 32K (نحو 8.6 GB، حساب PromptQuorum) يتجاوز 24 GB، لذا قلّص السياق إلى نحو 8K رمز، أو نحو 16K مع ذاكرة q8_0. تذكر InsiderLLM وسيطات للمستعمل قدرها $1,650 لبطاقة RTX 3090 (225 إعلانًا مباعًا على eBay الأمريكي، من 13 إلى 23 نوفمبر 2026) و$2,860 لبطاقة RTX 4090 (216 إعلانًا، أكتوبر 2026)؛ وسعة كل منهما 24 GB. الأمر: `ollama run deepseek-r1:32b`.',
+            content: 'يملك النموذج المُقطّر 32B أعلى درجة AIME 2024 بين النماذج الستة في بطاقة DeepSeek (72.6%)، ويظهر فوق o1-mini في AIME 2024 وMATH-500 وGPQA Diamond وLiveCodeBench. ملف 20 GB مع ذاكرة سياق 32K (نحو 8.6 GB، حساب PromptQuorum) يتجاوز 24 GB، لذا قلّص السياق إلى نحو 8K رمز، أو نحو 16K مع ذاكرة q8_0. تذكر [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) وسيطات للمستعمل قدرها $1,650 لبطاقة RTX 3090 (225 إعلانًا مباعًا على eBay الأمريكي، من 13 إلى 23 نوفمبر 2026) و$2,860 لبطاقة RTX 4090 (216 إعلانًا، أكتوبر 2026، بحسب [صفحة أسعار GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)؛ ويذكر دليل 3090 لديها الآن نحو $3,000 للمستعمل)؛ وسعة كل منهما 24 GB. الأمر: `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB على eBay (رابط منتج · مُفصَح عنه)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'RTX 4090 24GB على Amazon (رابط منتج · مُفصَح عنه)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48 GB ← DeepSeek-R1-Distill-Llama-70B (بطاقتا GPU بسعة 24 GB أو بطاقة واحدة بسعة 48 GB)',
-            content: 'في بطاقات DeepSeek يملك النموذج المُقطّر 70B أعلى درجات MATH-500 (94.5%) وGPQA Diamond (65.2%) وLiveCodeBench (57.5%) بين النماذج الستة، لكن ليس أعلى درجة AIME 2024 (70.0% مقابل 72.6% لـ 32B). ملف 43 GB لا يتسع في بطاقة واحدة بسعة 24 GB: استخدم بطاقتي GPU بسعة 24 GB (مثل بطاقتي RTX 3090 مستعملتين) أو بطاقة محطة عمل بسعة 48 GB، مع إضافة مساحة الذاكرة المؤقتة. الأمر: `ollama run deepseek-r1:70b`. يستحق ذلك أساسًا إذا كانت النقاط الإضافية في MATH-500 وGPQA مهمة لمهمتك.',
+            content: 'في بطاقات DeepSeek يملك النموذج المُقطّر 70B أعلى درجات MATH-500 (94.5%) وGPQA Diamond (65.2%) وLiveCodeBench (57.5%) بين النماذج الستة، لكن ليس أعلى درجة AIME 2024 (70.0% مقابل 72.6% لـ 32B). ملف 43 GB لا يتسع في بطاقة واحدة بسعة 24 GB: استخدم بطاقتي GPU بسعة 24 GB (مثل بطاقتي RTX 3090 مستعملتين) أو بطاقة محطة عمل بسعة 48 GB، مع إضافة مساحة الذاكرة المؤقتة. تبلغ ذاكرة 16 بت للنموذج 70B نحو 0.33 MB لكل رمز (حساب PromptQuorum من config.json)، أي نحو 5.4 GB عند 16K رمز، لذا أبقِ السياق قرب 8K على 48 GB أو استخدم ذاكرة q8_0. الأمر: `ollama run deepseek-r1:70b`. يستحق ذلك أساسًا إذا كانت النقاط الإضافية في MATH-500 وGPQA مهمة لمهمتك.',
             affiliateLinks: [
               { label: 'RTX 3090 24GB (تجميعة GPU مزدوجة) على eBay (رابط منتج · مُفصَح عنه)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -2348,7 +2348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: 'متى لا ينبغي أن تستخدم نموذج استدلال؟',
-        content: '**تجنّب نموذج الاستدلال عندما لا تكون المهمة مهمة استدلال — فهو أبطأ وأكثر إسهابًا وليس أدقّ في الاسترجاع البسيط أو المحادثة.** استخدم بدلًا منه نموذج محادثة عادي مثل Llama 3.3.',
+        content: '**تجنّب نموذج الاستدلال عندما لا تكون المهمة مهمة استدلال — فهو أبطأ وأكثر إسهابًا، وقد لا يضيف الاستدلال الإضافي كثيرًا في الاسترجاع البسيط أو المحادثة.** استخدم بدلًا منه نموذج محادثة عادي مثل Llama 3.3.',
         items: [
           'تجنّبه للبحث السريع عن المعلومات — سلسلة التفكير المرئية تهدر tokens ووقتًا على إجابات يُرجعها نموذج المحادثة فورًا.',
           'تجنّبه للمحادثة المفتوحة — نماذج الاستدلال مُضبَطة للمشكلات ذات الإجابة الصحيحة، لا للحوار.',
@@ -2363,7 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**توصي بطاقة DeepSeek-R1 بدرجة حرارة بين 0.5 و0.7 (يُقترح 0.6) وبعدم استخدام موجّه نظام مع R1 ونماذجه المُقطّرة: ضع كل التعليمات في مطالبة المستخدم.** وتذكر البطاقة أن ذلك يتجنب التكرار اللانهائي والمخرجات غير المترابطة. وفي الرياضيات تقترح إضافة العبارة "Please reason step by step, and put your final answer within \\boxed{}" إلى المطالبة. وتذكر بطاقة R1-0528 من DeepSeek أن R1-0528 يدعم موجّهات النظام، فراجع بطاقة النموذج الذي تشغّله بالتحديد.',
           'السياق هو الإعداد الثاني المهم. يعتمد طول السياق الافتراضي في Ollama على VRAM: 4k رمز تحت 24 GiB، و32k من 24 إلى 48 GiB، و256k فوق ذلك (وثائق Ollama). قد يتجاوز مسار الاستدلال الطويل 4k رمز، وقد سمحت تقييمات DeepSeek بتوليد حتى 32,768 رمزًا؛ غيّر القيمة عبر `OLLAMA_CONTEXT_LENGTH`، مثل `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`.',
-          'كل رمز يستهلك أيضًا ذاكرة مؤقتة. حسبتها PromptQuorum من ملف config.json لكل نموذج لذاكرة بدقة 16 بت: نحو 57 kB لكل رمز في 7B (1.9 GB عند 32K رمز)، و197 kB في 14B (6.4 GB)، و262 kB في 32B (8.6 GB). ويقلّص ضبط `OLLAMA_KV_CACHE_TYPE=q8_0` الذاكرة إلى النصف تقريبًا (أسئلة Ollama الشائعة؛ يتطلب Flash Attention).',
+          'كل رمز يستهلك أيضًا ذاكرة مؤقتة. حسبتها PromptQuorum من ملف config.json لكل نموذج لذاكرة بدقة 16 بت: نحو 57 kB لكل رمز في 7B (1.9 GB عند 32K رمز)، و197 kB في 14B (6.4 GB)، و262 kB في 32B (8.6 GB)، و328 kB في 70B (10.7 GB). ويقلّص ضبط `OLLAMA_KV_CACHE_TYPE=q8_0` الذاكرة إلى النصف تقريبًا (أسئلة Ollama الشائعة؛ يتطلب Flash Attention).',
         ],
         note: 'نصائح درجة الحرارة وموجّه النظام مأخوذة من بطاقة DeepSeek-R1 وتشمل النماذج المُقطّرة الأصلية الستة؛ راجع بطاقة DeepSeek-R1-0528-Qwen3-8B قبل تطبيقها عليه. أحجام الذاكرة المؤقتة حسابات وليست قياسات.',
       },
@@ -2385,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'GPU بسعة 16 GB ← DeepSeek-R1-Distill-Qwen-14B (الأكبر الذي يتسع مع سياق 16K)',
             'GPU بسعة 24 GB ← DeepSeek-R1-Distill-Qwen-32B (قلّص السياق أو استخدم ذاكرة q8_0)',
             'GPU بسعة 8 GB ← DeepSeek-R1-0528-Qwen3-8B أو النموذج المُقطّر 7B',
-            '48 GB (بطاقتا GPU أو بطاقة محطة عمل واحدة) ← DeepSeek-R1-Distill-Llama-70B',
+            '48 GB (بطاقتا GPU أو بطاقة محطة عمل واحدة) ← DeepSeek-R1-Distill-Llama-70B (قلّص السياق إلى نحو 8K أو استخدم ذاكرة q8_0)',
           ],
           cloudIf: [
             'تحتاج استدلالًا يتجاوز أي نموذج مُقطّر ← قارن مع GPT-6.2 Sol أو Claude أو Gemini عبر PromptQuorum',
@@ -2403,17 +2403,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل ما زال DeepSeek-R1 هو النموذج الحالي لدى DeepSeek؟', a: 'لا. الجيل الحالي من DeepSeek هو DeepSeek-V4 (Flash وPro). وقد أُعلن أن الاسمين المستعارين في الواجهة البرمجية deepseek-reasoner (جيل R1) وdeepseek-chat (جيل V3) سيُوقفان نهائيًا بعد 24 يوليو 2026. أما نماذج R1 المُقطّرة بأوزان مفتوحة فهي إصدارات مستقلة، ولم تكن ضمن هذا الإعلان، وما زالت تعمل محليًا عبر Ollama.' },
-          { q: 'هل يمكنني تشغيل النسخة الكاملة من DeepSeek-R1 بحجم 671B محليًا؟', a: 'لا. النسخة الكاملة من DeepSeek-R1 هي نموذج Mixture-of-Experts بحجم 671B معامل (نحو 37B نشطة لكل token) ويحتاج نحو 376–404 GB من VRAM عند Q4 — عتاد مراكز البيانات فقط. في المنزل تشغّل أحد نماذجه المُقطّرة (من 1.5B إلى 70B). توجد نسخة Unsloth بدقة 1.58-bit (نحو 131 GB) لكنها تعمل بنحو 0.3 token في الثانية، وهي طرافة لا إعداد قابل للاستخدام.' },
+          { q: 'هل يمكنني تشغيل النسخة الكاملة من DeepSeek-R1 بحجم 671B محليًا؟', a: 'لا. النسخة الكاملة من DeepSeek-R1 هي نموذج Mixture-of-Experts بحجم 671B معامل (نحو 37B نشطة لكل token)، وحجم ملفه في Ollama عند Q4 الافتراضي 404 GB، لذا يحتاج إلى عتاد مراكز البيانات. في المنزل تشغّل أحد نماذجه المُقطّرة (من 1.5B إلى 70B). تذكر [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF) تكميمًا ديناميكيًا بدقة 1.58 بت للنموذج الكامل (131 GB في جدول المقارنة و140 GB في قائمة الملفات)؛ والسرعة تعتمد على العتاد ولم تقِسها PromptQuorum.' },
           { q: 'أيّ نموذج DeepSeek-R1 مُقطّر ينبغي أن أشغّله؟', a: 'يعتمد ذلك على VRAM لديك. معيار PromptQuorum هو أكبر نموذج مُقطّر يتسع مع مساحة للسياق: على 16 GB هو 14B، وعلى 24 GB هو 32B بسياق مقلَّص. تذكر بطاقة DeepSeek نسبة 72.6% في AIME 2024 لـ 32B، مقابل 69.7% لـ 14B و63.6% لـ o1-mini.' },
           { q: 'ما أحدث نموذج استدلال صغير من DeepSeek؟', a: 'DeepSeek-R1-0528-Qwen3-8B: مسارات R1-0528 مُقطَّرة على Qwen3-8B-Base. تذكر بطاقة DeepSeek نسبة 86.0% في AIME 2024 مقابل 76.0% لـ Qwen3-8B (أعلى بعشر نقاط)، و61.1% مقابل 62.0% في GPQA Diamond. حجم ملف Ollama 5.2 GB، فيتسع في بطاقة 8 GB بسياق قصير.' },
           { q: 'هل يحل DeepSeek-V4 محل النماذج المقطّرة من R1 للاستدلال المحلي على بطاقة GPU واحدة؟', a: 'لا. DeepSeek-V4 (Flash وPro) هو الجيل الحالي من DeepSeek ويصدر بأوزان مفتوحة بترخيص MIT، لكنه أكبر بكثير من أن يعمل على بطاقة رسوميات استهلاكية واحدة: يضم V4-Pro نحو 1.6T معامل (49B نشط)، ويضم V4-Flash الأصلي 284B (13B نشط)، لذا تحتاج الأوزان وحدها إلى نحو 140–800 جيجابايت حتى بدقة 4 بت. وللاستدلال المحلي على بطاقة واحدة تبقى نماذج R1 المُقطّرة في هذه الصفحة الخيار العملي؛ أما V4 فهو لعتاد متعدد وحدات GPU أو مراكز البيانات، أو لواجهة DeepSeek البرمجية المستضافة.' },
-          { q: 'هل ما زالت المقارنة مع OpenAI o1-mini ذات معنى؟', a: 'كمرجع ثابت نعم: الدرجات التي نشرتها DeepSeek لم تتغير، مثل 63.6% لـ o1-mini في AIME 2024 مقابل 72.6% للنموذج المُقطّر 32B. وكمقارنة حالية لا: تذكر صفحة الإيقاف في OpenAI أن o1-mini أُوقف في 27 أكتوبر 2025. ومن معرّفات نماذج OpenAI الحالية gpt-6-luna وgpt-6.2-sol؛ وللحصول على مرجع حالي شغّل المطالبة نفسها على أحدهما.' },
-          { q: 'كم VRAM يحتاج كل نموذج مُقطّر؟', a: 'ملفات Ollama بتكميم Q4_K_M الافتراضي هي 1.1 GB (1.5B) و4.7 GB (7B) و5.2 GB (8B، R1-0528-Qwen3-8B) و9.0 GB (14B) و20 GB (32B) و43 GB (70B). أضف ذاكرة السياق: نحو 1.9 GB لـ 7B و6.4 GB لـ 14B و8.6 GB لـ 32B عند 32K رمز (حساب PromptQuorum). وملف 8B بدقة 8 بت بحجم 8.9 GB، وFP16 بحجم 16 GB.' },
-          { q: 'هل DeepSeek-R1 جيد في البرمجة؟', a: 'يصنّف هذا الدليل الاستدلال (الرياضيات والمنطق والمهام متعددة الخطوات) فقط. لتوليد الكود تختلف المقايضات — راجع مقارنتنا المخصصة على /ar/power-local-llm/deepseek-vs-qwen-coding-local-2026 بدلًا من اختيار نموذج استدلال مُقطّر لإنتاجية البرمجة.' },
+          { q: 'هل ما زالت المقارنة مع OpenAI o1-mini ذات معنى؟', a: 'كمرجع ثابت نعم: الدرجات التي نشرتها DeepSeek لم تتغير، مثل 63.6% لـ o1-mini في AIME 2024 مقابل 72.6% للنموذج المُقطّر 32B. وكمقارنة حالية لا: تذكر [صفحة الإيقاف في OpenAI](https://developers.openai.com/api/docs/deprecations) أن o1-mini أُوقف في 27 أكتوبر 2025. ومن معرّفات نماذج OpenAI الحالية gpt-6-luna وgpt-6.2-sol؛ وللحصول على مرجع حالي شغّل المطالبة نفسها على أحدهما.' },
+          { q: 'كم VRAM يحتاج كل نموذج مُقطّر؟', a: '[ملفات Ollama](https://ollama.com/library/deepseek-r1/tags) بتكميم Q4_K_M الافتراضي هي 1.1 GB (1.5B) و4.7 GB (7B) و5.2 GB (8B، R1-0528-Qwen3-8B) و9.0 GB (14B) و20 GB (32B) و43 GB (70B). أضف ذاكرة السياق: نحو 1.9 GB لـ 7B و6.4 GB لـ 14B و8.6 GB لـ 32B عند 32K رمز (حساب PromptQuorum). وملف 8B بدقة 8 بت بحجم 8.9 GB، وFP16 بحجم 16 GB.' },
+          { q: 'هل DeepSeek-R1 جيد في البرمجة؟', a: 'يصنّف هذا الدليل الاستدلال (الرياضيات والمنطق والمهام متعددة الخطوات) فقط. لتوليد الكود تختلف المقايضات — راجع [مقارنة DeepSeek مقابل Qwen في البرمجة](/ar/power-local-llm/deepseek-vs-qwen-coding-local-2026) بدلًا من اختيار نموذج استدلال مُقطّر لإنتاجية البرمجة.' },
           { q: 'ما الفرق بين DeepSeek-V3 وDeepSeek-R1؟', a: 'DeepSeek-V3 (ديسمبر 2024) نموذج محادثة مضبوط للحوار؛ وDeepSeek-R1 (يناير 2025) نموذج استدلال يولّد سلسلة تفكير صريحة قبل الإجابة. وكلاهما اليوم من الجيل السابق: يقدّم DeepSeek-V4 أوضاعًا لجهد الاستدلال (Non-think وThink High وThink Max بحسب بطاقة V4-Flash) في عائلة نماذج واحدة. وللمهام المحلية في الرياضيات والمنطق على GPU استهلاكية استخدم نموذج R1 مُقطّرًا.' },
           { q: 'لماذا يدخل نموذج DeepSeek-R1 المُقطّر في حلقة تكرار أو ينتج كلامًا غير مفهوم؟', a: 'غالبًا هي مشكلة إعدادات. اضبط درجة الحرارة على 0.6 (يصلح 0.5–0.7) وأزل أي موجّه نظام مع النماذج المُقطّرة الأصلية، وضع كل التعليمات في رسالة المستخدم. وتذكر بطاقة DeepSeek أن ذلك يتجنب التكرار اللانهائي والمخرجات غير المترابطة. وقد تقطع نافذة سياق أقصر من مسار الاستدلال الإجابة أيضًا، فارفع `OLLAMA_CONTEXT_LENGTH` إن سمحت VRAM.' },
           { q: 'ما تراخيص النماذج المُقطّرة؟', a: 'بحسب بطاقات DeepSeek فإن مستودع DeepSeek-R1 وأوزانه بترخيص MIT، وكل نموذج مُقطّر مشتق من نموذج أساسي له ترخيصه: Qwen2.5 (Apache 2.0) للنماذج القائمة على Qwen، وLlama 3.1 لنموذج 8B، وLlama 3.3 لنموذج 70B. وDeepSeek-R1-0528-Qwen3-8B بترخيص MIT في بطاقته. اقرأ البطاقات ونصوص التراخيص قبل أي استخدام تجاري؛ هذا ليس استشارة قانونية.' },
-          { q: 'أي GPU أشتري للاستدلال المحلي: RTX 4060 Ti 16GB أم RTX 3090 مستعملة أم RTX 4090؟', a: 'اختر بحسب VRAM أولًا: 16 GB تشغّل 14B و24 GB تشغّل 32B بسياق مقلَّص. تذكر InsiderLLM أسعار المستعمل (قُرئت في 23 ديسمبر 2026): نحو $430–450 لبطاقة RTX 4060 Ti 16GB، ووسيط $1,650 لبطاقة RTX 3090 (إعلانات مباعة على eBay الأمريكي، نوفمبر 2026)، و$2,860 لبطاقة RTX 4090 (أكتوبر 2026). سعة 3090 و4090 كلتيهما 24 GB، لذا تكلّف فئة 32B أقل مع 3090؛ والأسعار تتغير فراجع الإعلانات الحالية.' },
+          { q: 'أي GPU أشتري للاستدلال المحلي: RTX 4060 Ti 16GB أم RTX 3090 مستعملة أم RTX 4090؟', a: 'اختر بحسب VRAM أولًا: 16 GB تشغّل 14B و24 GB تشغّل 32B بسياق مقلَّص. تذكر [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/) (صفحات قُرئت في 23 ديسمبر 2026): نحو $449 للجديد لبطاقة RTX 4060 Ti 16GB، ووسيط للمستعمل قدره $1,650 لبطاقة RTX 3090 (إعلانات مباعة على eBay الأمريكي، نوفمبر 2026)، وفي [صفحة أسعار GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) وسيط للمستعمل قدره $2,860 لبطاقة RTX 4090 (أكتوبر 2026؛ ويذكر دليل 3090 الآن نحو $3,000). سعة 3090 و4090 كلتيهما 24 GB، لذا تكلّف فئة 32B أقل مع 3090؛ والأسعار تتغير فراجع الإعلانات الحالية.' },
           { q: 'هل أشغّل نموذج R1 مُقطّرًا أم Qwen3 للاستدلال المحلي؟', a: 'تذكر بطاقة DeepSeek-R1-0528-Qwen3-8B في AIME 2024 نسبة 86.0% لـ R1-0528-Qwen3-8B و76.0% لـ Qwen3-8B و81.4% لـ Qwen3-32B، وفي GPQA Diamond نسب 61.1% و62.0% و68.4%. وهذه أرقام أعلنها المطوّر من بطاقة واحدة، وتذكر نماذج Qwen3 في Ollama سياقًا بحجم 40K مقابل 128K للنماذج المُقطّرة. لا تتفوق إحدى العائلتين في كل المهام، فجرّب كلتيهما على مطالباتك.' },
           { q: 'هل توجد نماذج R1 مُقطّرة مضبوطة للغة اليابانية أو الكورية؟', a: 'نعم، مثالان على Hugging Face: `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese` وهو ضبط ياباني للنموذج المُقطّر 14B (MIT بحسب بطاقته)، و`OLAIR/ko-r1-7b-v2.0.3` وهو ضبط للنموذج المُقطّر 7B على بيانات استدلال كورية (MIT). وتحذّر بطاقة OLAIR من أن النموذج "is still vulnerable to Korean-related inputs, leading to endless loops of thinking". ولم تشغّل PromptQuorum أيًّا من النموذجين.' },
           { q: 'هل يمكنني تشغيل النماذج المُقطّرة دون طرفية؟', a: 'نعم. تذكر مقالة LM Studio عن DeepSeek-R1 النماذج المُقطّرة 1.5B و7B و8B و14B و32B و70B، وتقول إن 16 GB من الذاكرة تكفي لـ 7B أو 8B، وتعرض الاستدلال في قسم قابل للطي. ابحث عن النموذج في التطبيق ونزّل نسخة Q4 واضبط درجة الحرارة نفسها (0.6). قد تختلف تسميات القوائم بحسب إصدار التطبيق ولغة الواجهة.' },
@@ -2438,7 +2438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'سجل التحديثات',
         items: [
           'نُشرت في 2026-06-19. المراجعة التالية مقررة في 2027-06-23 (فئة التحديث نصف السنوية).',
-          'المصادر التي قُرئت في 23 ديسمبر 2026: بطاقات نماذج DeepSeek (DeepSeek-R1 وDeepSeek-R1-0528-Qwen3-8B)، ومكتبة Ollama ووثائقها، وصفحة الإيقاف في OpenAI، وصفحات أسعار GPU في InsiderLLM.',
+          'المصادر التي قُرئت في 23 ديسمبر 2026: بطاقات نماذج DeepSeek ([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1) و[DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B))، و[صفحة وسوم مكتبة Ollama](https://ollama.com/library/deepseek-r1/tags) ووثائقها، و[صفحة الإيقاف في OpenAI](https://developers.openai.com/api/docs/deprecations)، و[صفحة DeepSeek-R1-GGUF لدى Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)، وصفحات GPU في InsiderLLM ([أسعار GPU](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) و[دليل شراء GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/) و[دليل RTX 3090 المستعملة](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           'تذكر هذه النسخة معيار الترتيب في البداية، وتورد درجات DeepSeek للنماذج المُقطّرة الستة مع 8B، وتضيف القيم الافتراضية للسياق في Ollama وأحجام الذاكرة المؤقتة، وتؤرّخ كل سعر.',
         ],
       },
@@ -2450,8 +2450,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Models & Benchmarks',
     heroImage: '/images/best-local-reasoning-model-deepseek-r1-2026-overview-hero-ko.webp',
-    title: '2026년 최고의 로컬 추론 모델: DeepSeek-R1 순위',
-    seoTitle: '2026년 최고의 로컬 추론 모델: DeepSeek-R1',
+    title: '2026년 로컬 추론 모델: DeepSeek-R1 VRAM별 순위',
+    seoTitle: '2026년 로컬 추론 모델: DeepSeek-R1 VRAM별 순위',
     intro: '671B 규모의 DeepSeek-R1 전체 모델은 데이터센터급 하드웨어가 필요하므로, 로컬에서는 공식 증류 모델 6종(1.5B~70B) 중 하나나 DeepSeek-R1-0528-Qwen3-8B를 사용합니다. PromptQuorum은 하나의 기준으로 순위를 매겼습니다. 각 VRAM 구간에 Q4_K_M 파일이 들어가고 컨텍스트 여유도 남는 가장 큰 모델입니다. 구간마다 DeepSeek가 공개한 점수, Ollama 명령어, 예시 GPU를 함께 정리했습니다.',
     metaDescription: 'DeepSeek-R1 증류 모델을 VRAM별로 정리했습니다. 8GB는 7B, 16GB는 14B, 24GB는 32B. DeepSeek 공개 AIME 점수와 Ollama 명령어를 담았습니다.',
     twitterDescription: '로컬 추론용 DeepSeek-R1 증류 모델을 VRAM별로 정리: 8GB는 7B, 16GB는 14B, 24GB는 32B, 48GB는 70B. 점수는 DeepSeek 공개 수치입니다.',
@@ -2467,16 +2467,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_benchmarks_used: ['AIME 2024', 'MATH-500', 'GPQA Diamond', 'LiveCodeBench'],
     targetKeywords: ['최고의 로컬 추론 모델', 'deepseek r1 distill', 'deepseek r1 로컬', '로컬 추론 모델 gpu', 'r1-0528-qwen3-8b'],
     ctaText: 'DeepSeek-R1 증류 모델을 로컬에서 실행하고 계신가요? PromptQuorum으로 동일한 추론 프롬프트를 로컬 모델과 GPT-6.2 Sol, Claude, Gemini에 한 번에 보내, 증류 모델이 프런티어 추론을 어디에서 따라잡고 어디에서 부족한지 정확히 확인해 보십시오.',
-    leadAnswerBlock: '**PromptQuorum은 Q4_K_M에서 컨텍스트 여유까지 확보되는 가장 큰 DeepSeek-R1 증류 모델 기준으로 순위를 매깁니다. 8GB는 7B 또는 8B, 16GB는 14B, 24GB는 컨텍스트를 줄인 32B, 48GB는 70B입니다.** 점수는 DeepSeek 공개 수치이며 PromptQuorum의 테스트가 아닙니다.',
+    leadAnswerBlock: '**PromptQuorum은 Q4_K_M에서 컨텍스트 여유까지 확보되는 가장 큰 DeepSeek-R1 증류 모델 기준으로 순위를 매깁니다. 8GB는 7B 또는 8B, 16GB는 14B, 24GB는 컨텍스트를 줄인 32B, 48GB도 컨텍스트를 줄인 70B입니다.** 점수는 DeepSeek 공개 수치이며 PromptQuorum의 테스트가 아닙니다.',
     quickAnswerTop: {
       ko: {
         question: '제 GPU에 가장 적합한 로컬 추론 모델은 어떤 DeepSeek-R1 증류 모델입니까?',
-        answer: '여기서 \'최고\'는 컨텍스트 여유를 남기고 Q4_K_M 파일이 VRAM에 들어가는 가장 큰 증류 모델을 뜻합니다. 8GB는 7B 또는 8B, 16GB는 14B, 24GB는 컨텍스트를 줄인 32B를 실행하며, 70B에는 48GB가 필요합니다. DeepSeek-R1-0528-Qwen3-8B 모델 카드에는 8B의 AIME 2024가 86.0%, Qwen3-8B는 76.0%로 적혀 있습니다.',
+        answer: '여기서 \'최고\'는 컨텍스트 여유를 남기고 Q4_K_M 파일이 VRAM에 들어가는 가장 큰 증류 모델을 뜻합니다. 8GB는 7B 또는 8B, 16GB는 14B, 24GB는 컨텍스트를 줄인 32B, 48GB는 컨텍스트를 줄인 70B를 실행합니다. DeepSeek-R1-0528-Qwen3-8B 모델 카드에는 8B의 AIME 2024가 86.0%, Qwen3-8B는 76.0%로 적혀 있습니다.',
         bullets: [
           'VRAM 8GB: DeepSeek-R1-Distill-Qwen-7B(DeepSeek 카드 기준 AIME 2024 55.5%, 파일 4.7GB) 또는 DeepSeek-R1-0528-Qwen3-8B(86.0%, 파일 5.2GB)',
           'VRAM 16GB: DeepSeek-R1-Distill-Qwen-14B(69.7%, 파일 9.0GB). 32K 컨텍스트는 16비트 캐시에서 약 6.4GB를 더 사용합니다(PromptQuorum 계산)',
           'VRAM 24GB: DeepSeek-R1-Distill-Qwen-32B(72.6%, 파일 20GB). 컨텍스트는 짧게 유지하십시오(아래 컨텍스트 설명 참조)',
-          '48GB(24GB 카드 2장 또는 48GB 카드 1장): DeepSeek-R1-Distill-Llama-70B(70.0%, 파일 43GB)',
+          '48GB(24GB 카드 2장 또는 48GB 카드 1장): DeepSeek-R1-Distill-Llama-70B(70.0%, 파일 43GB). 16K 16비트 캐시는 약 5.4GB를 더 쓰므로 컨텍스트는 8K 안팎으로 유지하십시오(PromptQuorum 계산)',
           '점수는 DeepSeek 모델 카드에 적힌 pass@1 값입니다. 카드마다 설정이 다르며 PromptQuorum은 다시 측정하지 않았습니다',
           '이 페이지는 추론만 다룹니다. 코딩은 DeepSeek 대 Qwen 코딩 가이드를 참조하십시오',
         ],
@@ -2507,7 +2507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'DeepSeek 카드에서 AIME 2024는 14B(69.7%)와 32B(72.6%)가 o1-mini(63.6%)보다 높습니다. OpenAI는 2025년 10월 27일에 o1-mini를 종료했으므로 과거 기준값입니다.',
           '70B는 MATH-500, GPQA Diamond, LiveCodeBench에서 6종 중 가장 높지만, AIME 2024에서 가장 높은 것은 32B입니다.',
           'DeepSeek-R1-0528-Qwen3-8B는 자체 카드에서 AIME 2024가 86.0%로 Qwen3-8B(76.0%)보다 10포인트 높고, GPQA Diamond는 61.1%로 Qwen3-8B의 62.0%와 비교됩니다.',
-          '컨텍스트도 VRAM을 사용합니다. Ollama는 VRAM이 24GiB 미만이면 기본 4k 토큰이며, 32B 파일에 32K 캐시를 더하면 24GB를 넘습니다(설정 프로 팁 참조).',
+          '컨텍스트도 VRAM을 사용합니다. Ollama는 VRAM이 24GiB 미만이면 기본 4k 토큰이며, 32B 파일에 32K 캐시를 더하면 24GB를, 70B 파일에 16K 캐시를 더하면 48GB를 넘습니다(설정 프로 팁 참조).',
           '모든 증류 모델은 명령어 하나로 설치됩니다(예: `ollama run deepseek-r1:14b`). DeepSeek는 온도 0.6을 권장하며, 기존 증류 모델에는 시스템 프롬프트를 쓰지 말라고 안내합니다.',
           'R1은 더 이상 DeepSeek의 현행 세대가 아니며(현행은 DeepSeek-V4), R1 증류 모델은 별도로 공개된 오픈 웨이트라 지금도 로컬에서 실행됩니다. 이 페이지는 추론만 다루며, 코딩은 DeepSeek 대 Qwen 코딩 가이드를 참조하십시오.',
         ],
@@ -2516,7 +2516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-reasoning',
         title: '로컬 추론 모델이란 무엇입니까?',
         content: [
-          '**추론 모델은 최종 답변 전에 명시적인 사고의 연쇄(chain-of-thought)를 생성하도록 학습된 LLM으로, 같은 크기의 표준 채팅 모델보다 수학, 논리, 다단계 문제에서 훨씬 강력합니다.** DeepSeek-R1 증류 모델은 추론 모델입니다: 응답 안에서 "소리 내어 생각"하며, 답을 확정하기 전에 단계를 점검하고 수정합니다.',
+          '**추론 모델은 최종 답변 전에 명시적인 사고의 연쇄(chain-of-thought)를 생성하도록 학습된 LLM으로, 표준 채팅 모델보다 수학, 논리, 다단계 문제에서 대체로 더 강합니다(DeepSeek의 R1 카드에는 AIME 2024에서 GPT-4o-0513이 9.3%, o1-mini가 63.6%로 적혀 있습니다).** DeepSeek-R1 증류 모델은 추론 모델입니다: 응답 안에서 "소리 내어 생각"하며, 답을 확정하기 전에 단계를 점검하고 수정합니다.',
           '대가는 지연 시간과 장황함입니다. 추론 모델은 문제를 풀어 나가는 데 추가 token을 소비하므로, 답변 하나에 수 초와 수백 개의 가시적 추론 token이 걸릴 수 있습니다. 수학 증명이나 논리 퍼즐에는 바로 그것이 필요하지만, 빠른 사실 조회에는 시간 낭비입니다.',
           '헷갈리기 쉬운 점은 DeepSeek-V3가 채팅 모델이고 DeepSeek-R1이 추론 모델이라는 것입니다. 두 모델은 아키텍처 계보를 공유하지만 서로 다른 용도로 조정되었고, 지금은 둘 다 이전 세대입니다. V4-Flash 모델 카드에는 하나의 모델에 세 가지 추론 강도 모드(Non-think, Think High, Think Max)가 기재되어 있습니다. 내 하드웨어에서 단계별 문제 풀이를 하려면 R1 증류 모델이 여전히 현실적인 선택입니다. 증류로 무엇이 남고 무엇이 사라지는지는 [DeepSeek-R1과 증류 모델 비교](/ko/power-local-llm/deepseek-r1-vs-distills-explained-2026)에서 PromptQuorum이 설명합니다.',
           '**업데이트:** DeepSeek의 현재 세대는 DeepSeek-V4(Flash 및 Pro)이며, MIT 라이선스의 오픈 웨이트로 공개되었습니다(프리뷰: 2026년 4월 24일). DeepSeek API는 이제 V4를 제공합니다. deepseek-chat(V3 세대)과 deepseek-reasoner(R1 세대) 별칭은 2026년 7월 24일 이후 완전히 폐지된다고 공지되었습니다. R1 증류 모델은 독립적인 오픈 웨이트 릴리스로서 해당 공지의 대상이 아니었으며 여전히 로컬에서 실행됩니다. V4 자체는 소비자용 GPU 모델이 아닙니다. V4-Pro는 총 1.6T 파라미터(활성 49B), 최초의 V4-Flash는 284B(활성 13B)이며, 4비트 정밀도(파라미터 수 × 0.5바이트)로도 가중치만 약 140 GB(Flash)에서 800 GB(Pro)가 필요하고, DeepSeek 모델 카드에는 GPU 요구 사항이 명시되어 있지 않습니다. 소비자용 GPU 한 장에서의 추론에는 증류 모델이 여전히 현실적인 선택입니다.',
@@ -2525,11 +2525,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '로컬 추론 모델은 답하기 전에 명시적인 사고의 연쇄를 작성하는 LLM으로, 같은 크기의 채팅 모델보다 수학과 논리에서 더 강력합니다.',
+            text: '로컬 추론 모델은 답하기 전에 명시적인 사고의 연쇄를 작성하는 LLM으로, 일반 채팅 모델보다 수학과 논리에서 대체로 더 강합니다.',
           },
           {
             type: 'plain-terms',
-            text: '추론 모델을 풀이 과정을 보여 주는 학생이라고 생각하십시오. 더 느리고 더 많이 쓰지만, 답을 불쑥 내뱉는 모델보다 다단계 문제를 훨씬 더 자주 맞힙니다.',
+            text: '추론 모델을 풀이 과정을 보여 주는 학생이라고 생각하십시오. 더 느리고 더 많이 쓰지만, 답을 불쑥 내뱉는 모델보다 다단계 문제를 대체로 더 자주 맞힙니다.',
           },
         ],
       },
@@ -2545,11 +2545,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '증류 모델': 'DeepSeek-R1-Distill-Llama-8B', '기반 모델': 'Llama-3.1-8B', '파일 (Q4_K_M)': '약 4.9 GB', 'VRAM 구간': '8 GB', '라이선스': 'MIT(기반: Llama 3.1 라이선스)' },
           { '증류 모델': 'DeepSeek-R1-Distill-Qwen-14B', '기반 모델': 'Qwen2.5-14B', '파일 (Q4_K_M)': '약 9.0 GB', 'VRAM 구간': '16 GB', '라이선스': 'MIT(기반: Apache 2.0)' },
           { '증류 모델': 'DeepSeek-R1-Distill-Qwen-32B', '기반 모델': 'Qwen2.5-32B', '파일 (Q4_K_M)': '약 20 GB', 'VRAM 구간': '24 GB(짧은 컨텍스트)', '라이선스': 'MIT(기반: Apache 2.0)' },
-          { '증류 모델': 'DeepSeek-R1-Distill-Llama-70B', '기반 모델': 'Llama-3.3-70B-Instruct', '파일 (Q4_K_M)': '약 43 GB', 'VRAM 구간': '48 GB', '라이선스': 'MIT(기반: Llama 3.3 라이선스)' },
+          { '증류 모델': 'DeepSeek-R1-Distill-Llama-70B', '기반 모델': 'Llama-3.3-70B-Instruct', '파일 (Q4_K_M)': '약 43 GB', 'VRAM 구간': '48 GB(짧은 컨텍스트)', '라이선스': 'MIT(기반: Llama 3.3 라이선스)' },
         ],
         note: 'Ollama에서 태그 `deepseek-r1:8b`는 DeepSeek-R1-0528-Qwen3-8B(5.2GB, MIT, Qwen3-8B-Base)이며, Llama 8B 증류 모델은 `deepseek-r1:8b-llama-distill-q4_K_M`(4.9GB)입니다. 라이선스는 DeepSeek 모델 카드에 적힌 내용을 따랐습니다. 상업적으로 사용하기 전에 모델 카드와 기반 모델의 라이선스를 읽어 보십시오. 법률 자문이 아닙니다.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg',
-        imageCaption: 'DeepSeek-R1 증류 모델의 VRAM 구간: 1.5B는 4GB 또는 CPU, 7B와 8B는 8GB, 14B는 16GB, 32B는 짧은 컨텍스트에서 24GB, 70B는 GPU 2장에 걸쳐 48GB가 필요합니다.',
+        imageCaption: 'DeepSeek-R1 증류 모델의 VRAM 구간: 1.5B는 4GB 또는 CPU, 7B와 8B는 8GB, 14B는 16GB, 32B는 짧은 컨텍스트에서 24GB, 70B는 짧은 컨텍스트에서 GPU 2장에 걸쳐 48GB가 필요합니다.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2574,14 +2574,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rankedTiers: {
         id: 'ranked-tiers',
         title: '하드웨어 등급별로 순위를 매긴 DeepSeek-R1 증류 모델',
-        content: '순위 기준은 Q4_K_M 파일이 해당 VRAM 구간에 들어가고 컨텍스트 여유도 남는 가장 큰 공식 증류 모델입니다. 파라미터가 많을수록 추론에 유리한 것은 모델이 VRAM 안에 머무는 동안뿐입니다. 시스템 RAM으로 넘치면 생성 속도가 크게 떨어지며, `ollama ps`로 CPU와 GPU 분담을 확인할 수 있습니다. 가격은 2026년 12월 23일에 읽은 미국 중고 판매 기록입니다(구매 FAQ 참조). 컨텍스트 산정은 아래 설정 프로 팁에 있습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
+        content: '순위 기준은 Q4_K_M 파일이 해당 VRAM 구간에 들어가고 컨텍스트 여유도 남는 가장 큰 공식 증류 모델입니다. 파라미터가 많을수록 추론에 유리한 것은 모델이 VRAM 안에 머무는 동안뿐입니다. 시스템 RAM으로 넘치면 생성 속도가 크게 떨어지며, `ollama ps`로 CPU와 GPU 분담을 확인할 수 있습니다. 가격은 2026년 12월 23일에 읽은 미국 가격으로, RTX 3060, 3090, 4090은 중고, RTX 4060 Ti 16GB는 신품입니다(구매 FAQ 참조). 컨텍스트 산정은 아래 설정 프로 팁에 있습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
         image: '/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg',
-        imageCaption: 'GPU 구간과 DeepSeek-R1 증류 모델 대응: 8GB는 7B(DeepSeek 카드 기준 AIME 2024 55.5%), 16GB는 14B(69.7%), 24GB는 짧은 컨텍스트의 32B(72.6%), 48GB는 70B(70.0%)입니다.',
+        imageCaption: 'GPU 구간과 DeepSeek-R1 증류 모델 대응: 8GB는 7B(DeepSeek 카드 기준 AIME 2024 55.5%), 16GB는 14B(69.7%), 24GB는 짧은 컨텍스트의 32B(72.6%), 48GB는 짧은 컨텍스트의 70B(70.0%)입니다.',
         rankedItems: [
           {
             rank: 1,
             title: 'VRAM 8GB → DeepSeek-R1-Distill-Qwen-7B(RTX 3060 12GB)',
-            content: '7B 증류 모델은 로컬 추론의 입문 선택입니다. Q4_K_M에서 파일은 4.7GB이고, DeepSeek 모델 카드 기준 AIME 2024는 55.5%입니다. 32K 캐시는 약 1.9GB를 더 쓰므로(PromptQuorum 계산) 8GB에 여유 있게 들어갑니다. RTX 3060 12GB는 예시 카드이며, InsiderLLM은 중고 중앙값을 $330으로 제시합니다(eBay 미국 판매 기록 209건, 2026년 11월 17~26일, 배송비 제외). 명령어: `ollama run deepseek-r1:7b`. 같은 카드에서 더 새로운 DeepSeek-R1-0528-Qwen3-8B(`deepseek-r1:8b`)도 선택할 수 있습니다.',
+            content: '7B 증류 모델은 로컬 추론의 입문 선택입니다. Q4_K_M에서 파일은 4.7GB이고, DeepSeek 모델 카드 기준 AIME 2024는 55.5%입니다. 32K 캐시는 약 1.9GB를 더 쓰므로(PromptQuorum 계산) 8GB에 여유 있게 들어갑니다. RTX 3060 12GB는 예시 카드이며, [InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)은 중고 중앙값을 $330으로 제시합니다(eBay 미국 판매 기록 209건, 2026년 11월 17~26일, 배송비 제외). 명령어: `ollama run deepseek-r1:7b`. 같은 카드에서 더 새로운 DeepSeek-R1-0528-Qwen3-8B(`deepseek-r1:8b`)도 선택할 수 있습니다.',
             affiliateLinks: [
               { label: 'Amazon에서 RTX 3060 12GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
               { label: 'Newegg에서 RTX 3060 12GB (제품 링크 · 공개됨)', url: 'https://www.newegg.com/p/pl?d=RTX+3060+12GB' },
@@ -2590,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 2,
             title: 'VRAM 16GB → DeepSeek-R1-Distill-Qwen-14B(RTX 4060 Ti 16GB)',
-            content: 'DeepSeek 카드에서 14B 증류 모델은 AIME 2024 69.7%, MATH-500 93.9%로, 같은 표의 o1-mini(63.6%, 90.0%)보다 높습니다. 파일은 9.0GB이고, 32K 16비트 캐시는 약 6.4GB를 더 씁니다(PromptQuorum 계산). 32K는 16GB 카드 대부분을 차지하므로 16K가 더 안전한 설정입니다. RTX 4060 Ti 16GB는 예시 카드이며, InsiderLLM은 중고 가격이 약 $430~450에서 안정적이라고 설명합니다(2026년 12월 23일에 읽은 페이지). 명령어: `ollama run deepseek-r1:14b`.',
+            content: 'DeepSeek 카드에서 14B 증류 모델은 AIME 2024 69.7%, MATH-500 93.9%로, 같은 표의 o1-mini(63.6%, 90.0%)보다 높습니다. 파일은 9.0GB이고, 32K 16비트 캐시는 약 6.4GB를 더 씁니다(PromptQuorum 계산). 32K는 16GB 카드 대부분을 차지하므로 16K가 더 안전한 설정입니다. RTX 4060 Ti 16GB는 예시 카드이며, [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)은 신품 가격을 약 $449로 제시합니다(2026년 12월 23일에 읽은 페이지). 명령어: `ollama run deepseek-r1:14b`.',
             affiliateLinks: [
               { label: 'Amazon에서 RTX 4060 Ti 16GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
               { label: 'Newegg에서 RTX 4060 Ti 16GB (제품 링크 · 공개됨)', url: 'https://www.newegg.com/p/pl?d=RTX+4060+Ti+16GB' },
@@ -2599,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 3,
             title: 'VRAM 24GB → DeepSeek-R1-Distill-Qwen-32B(중고 RTX 3090 또는 RTX 4090)',
-            content: '32B 증류 모델은 DeepSeek 카드에서 6종 중 AIME 2024가 가장 높고(72.6%), AIME 2024, MATH-500, GPQA Diamond, LiveCodeBench 모두에서 o1-mini보다 위에 적혀 있습니다. 20GB 파일에 32K 캐시(약 8.6GB, PromptQuorum 계산)를 더하면 24GB를 넘으므로, 컨텍스트를 약 8K 토큰으로 줄이거나 q8_0 캐시로 약 16K까지 쓰십시오. InsiderLLM은 중고 중앙값을 RTX 3090 $1,650(eBay 미국 판매 기록 225건, 2026년 11월 13~23일), RTX 4090 $2,860(216건, 2026년 10월)으로 제시하며, 둘 다 24GB입니다. 명령어: `ollama run deepseek-r1:32b`.',
+            content: '32B 증류 모델은 DeepSeek 카드에서 6종 중 AIME 2024가 가장 높고(72.6%), AIME 2024, MATH-500, GPQA Diamond, LiveCodeBench 모두에서 o1-mini보다 위에 적혀 있습니다. 20GB 파일에 32K 캐시(약 8.6GB, PromptQuorum 계산)를 더하면 24GB를 넘으므로, 컨텍스트를 약 8K 토큰으로 줄이거나 q8_0 캐시로 약 16K까지 쓰십시오. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)은 중고 중앙값을 RTX 3090 $1,650(eBay 미국 판매 기록 225건, 2026년 11월 13~23일), RTX 4090 $2,860(216건, 2026년 10월, [GPU 가격 페이지](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 기준. 3090 가이드는 현재 중고 약 $3,000)로 제시하며, 둘 다 24GB입니다. 명령어: `ollama run deepseek-r1:32b`.',
             affiliateLinks: [
               { label: 'eBay에서 RTX 3090 24GB (제품 링크 · 공개됨)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
               { label: 'Amazon에서 RTX 4090 24GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
@@ -2609,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             rank: 4,
             title: '48GB → DeepSeek-R1-Distill-Llama-70B(24GB GPU 2장 또는 48GB 카드 1장)',
-            content: 'DeepSeek 카드에서 70B 증류 모델은 MATH-500(94.5%), GPQA Diamond(65.2%), LiveCodeBench(57.5%)가 6종 중 가장 높지만, AIME 2024(70.0%)는 32B(72.6%)보다 낮습니다. 43GB 파일은 24GB 카드 1장에 들어가지 않으므로 24GB GPU 2장(예: 중고 RTX 3090 2장)이나 48GB 워크스테이션 카드를 사용하고 캐시 공간을 더 확보해야 합니다. 명령어: `ollama run deepseek-r1:70b`. MATH-500과 GPQA에서 추가로 얻는 점수가 내 작업에 중요할 때 주로 가치가 있습니다.',
+            content: 'DeepSeek 카드에서 70B 증류 모델은 MATH-500(94.5%), GPQA Diamond(65.2%), LiveCodeBench(57.5%)가 6종 중 가장 높지만, AIME 2024(70.0%)는 32B(72.6%)보다 낮습니다. 43GB 파일은 24GB 카드 1장에 들어가지 않으므로 24GB GPU 2장(예: 중고 RTX 3090 2장)이나 48GB 워크스테이션 카드를 사용하고 캐시 공간을 더 확보해야 합니다. 70B의 16비트 캐시는 토큰당 약 0.33MB(PromptQuorum이 config.json으로 계산)이며 16K 토큰에서 약 5.4GB이므로, 48GB에서는 컨텍스트를 8K 안팎으로 유지하거나 q8_0 캐시를 사용하십시오. 명령어: `ollama run deepseek-r1:70b`. MATH-500과 GPQA에서 추가로 얻는 점수가 내 작업에 중요할 때 주로 가치가 있습니다.',
             affiliateLinks: [
               { label: 'eBay에서 RTX 3090 24GB (듀얼 GPU 빌드) (제품 링크 · 공개됨)', url: 'https://www.ebay.com/sch/i.html?_nkw=RTX+3090+24GB' },
             ],
@@ -2653,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whenNot: {
         id: 'when-not',
         title: '추론 모델을 사용하지 말아야 할 때는 언제입니까?',
-        content: '**작업이 추론 작업이 아닐 때는 추론 모델을 피하십시오 — 더 느리고 더 장황하며 단순 검색이나 채팅에서는 더 정확하지도 않습니다.** 대신 Llama 3.3 같은 표준 채팅 모델을 사용하십시오.',
+        content: '**작업이 추론 작업이 아닐 때는 추론 모델을 피하십시오 — 더 느리고 더 장황하며, 단순 검색이나 채팅에서는 추가 추론이 큰 도움이 되지 않을 수 있습니다.** 대신 Llama 3.3 같은 표준 채팅 모델을 사용하십시오.',
         items: [
           '빠른 사실 조회에는 피하십시오 — 가시적인 사고의 연쇄는 채팅 모델이 즉시 반환하는 답에 token과 시간을 낭비합니다.',
           '개방형 대화에는 피하십시오 — 추론 모델은 대화가 아니라 정답이 있는 문제에 맞춰 튜닝되어 있습니다.',
@@ -2668,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DeepSeek-R1 모델 카드는 온도 0.5~0.7(0.6 권장)을 제안하며, R1과 증류 모델에는 시스템 프롬프트를 쓰지 말고 모든 지시를 사용자 프롬프트에 넣으라고 안내합니다.** 카드에 따르면 이렇게 하면 끝없는 반복과 일관성 없는 출력을 피할 수 있습니다. 수학 문제에는 프롬프트에 "Please reason step by step, and put your final answer within \\boxed{}"를 추가하라고 제안합니다. DeepSeek의 R1-0528 카드는 R1-0528이 시스템 프롬프트를 지원한다고 하므로, 실제로 실행하는 모델의 카드를 확인하십시오.',
           '컨텍스트가 두 번째로 중요한 설정입니다. Ollama의 기본 컨텍스트 길이는 VRAM에 따라 정해집니다. 24GiB 미만은 4k 토큰, 24~48GiB는 32k, 그 이상은 256k입니다(Ollama 문서). 긴 추론 과정은 4k 토큰을 넘을 수 있고, DeepSeek의 평가에서는 최대 32,768 토큰까지 생성을 허용했습니다. `OLLAMA_CONTEXT_LENGTH`로 바꿀 수 있습니다(예: `OLLAMA_CONTEXT_LENGTH=8192 ollama serve`).',
-          '토큰마다 캐시 메모리도 사용합니다. PromptQuorum이 각 모델의 config.json으로 16비트 캐시 기준으로 계산한 값은 7B가 토큰당 약 57kB(32K 토큰에서 1.9GB), 14B가 197kB(6.4GB), 32B가 262kB(8.6GB)입니다. `OLLAMA_KV_CACHE_TYPE=q8_0`을 설정하면 캐시가 대략 절반으로 줄어듭니다(Ollama FAQ, Flash Attention 필요).',
+          '토큰마다 캐시 메모리도 사용합니다. PromptQuorum이 각 모델의 config.json으로 16비트 캐시 기준으로 계산한 값은 7B가 토큰당 약 57kB(32K 토큰에서 1.9GB), 14B가 197kB(6.4GB), 32B가 262kB(8.6GB), 70B가 328kB(10.7GB)입니다. `OLLAMA_KV_CACHE_TYPE=q8_0`을 설정하면 캐시가 대략 절반으로 줄어듭니다(Ollama FAQ, Flash Attention 필요).',
         ],
         note: '온도와 시스템 프롬프트 조언은 DeepSeek-R1 카드에서 가져온 것으로 기존 증류 모델 6종에 해당합니다. DeepSeek-R1-0528-Qwen3-8B에 적용하기 전에 해당 모델 카드를 확인하십시오. 캐시 크기는 계산값이며 측정값이 아닙니다.',
       },
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '16GB GPU → DeepSeek-R1-Distill-Qwen-14B(16K 컨텍스트로 들어가는 가장 큰 모델)',
             '24GB GPU → DeepSeek-R1-Distill-Qwen-32B(컨텍스트를 줄이거나 q8_0 캐시 사용)',
             '8GB GPU → DeepSeek-R1-0528-Qwen3-8B 또는 7B 증류 모델',
-            '48GB(GPU 2장 또는 워크스테이션 카드 1장) → DeepSeek-R1-Distill-Llama-70B',
+            '48GB(GPU 2장 또는 워크스테이션 카드 1장) → DeepSeek-R1-Distill-Llama-70B(컨텍스트를 약 8K로 줄이거나 q8_0 캐시 사용)',
           ],
           cloudIf: [
             '어떤 증류 모델로도 부족한 추론이 필요하다 → PromptQuorum으로 GPT-6.2 Sol, Claude, Gemini와 비교',
@@ -2708,17 +2708,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: 'DeepSeek-R1은 아직도 DeepSeek의 현재 모델입니까?', a: '아닙니다. DeepSeek의 현재 세대는 DeepSeek-V4(Flash 및 Pro)입니다. API 별칭 deepseek-reasoner(R1 세대)와 deepseek-chat(V3 세대)는 2026년 7월 24일 이후 완전히 폐지된다고 공지되었습니다. 오픈 웨이트 R1 증류 모델은 독립적인 릴리스로서 해당 공지의 대상이 아니었으며 여전히 Ollama로 로컬에서 실행됩니다.' },
-          { q: '671B 풀 DeepSeek-R1을 로컬에서 실행할 수 있습니까?', a: '아니요. 풀 DeepSeek-R1은 671B 파라미터 Mixture-of-Experts 모델(token당 약 37B 활성)이며 Q4에서 약 376–404 GB의 VRAM이 필요합니다 — 데이터센터 하드웨어 전용입니다. 집에서는 그 증류 모델(1.5B~70B) 중 하나를 실행합니다. Unsloth 1.58-bit 빌드(약 131 GB)가 존재하지만 초당 약 0.3 token으로 실행되어 사용 가능한 구성이라기보다 호기심거리에 가깝습니다.' },
+          { q: '671B 풀 DeepSeek-R1을 로컬에서 실행할 수 있습니까?', a: '아니요. 풀 DeepSeek-R1은 671B 파라미터 Mixture-of-Experts 모델(token당 약 37B 활성)이며 Ollama 기본 Q4 파일이 404 GB이므로 데이터센터 하드웨어가 필요합니다. 집에서는 그 증류 모델(1.5B~70B) 중 하나를 실행합니다. [Unsloth](https://huggingface.co/unsloth/DeepSeek-R1-GGUF)는 전체 모델의 1.58비트 동적 양자화를 제시합니다(비교표 131 GB, 파일 목록 140 GB). 속도는 하드웨어에 따라 다르며 PromptQuorum은 측정하지 않았습니다.' },
           { q: '어떤 DeepSeek-R1 증류 모델을 실행해야 하나요?', a: 'VRAM에 따라 다릅니다. PromptQuorum의 기준은 컨텍스트 여유를 남기고 들어가는 가장 큰 증류 모델입니다. 16GB에서는 14B, 24GB에서는 컨텍스트를 줄인 32B입니다. DeepSeek 카드에서 AIME 2024는 32B가 72.6%, 14B가 69.7%, o1-mini가 63.6%입니다.' },
           { q: 'DeepSeek의 가장 최근 소형 추론 모델은 무엇인가요?', a: 'DeepSeek-R1-0528-Qwen3-8B입니다. R1-0528의 추론 과정을 Qwen3-8B-Base에 증류한 모델입니다. DeepSeek 카드에는 AIME 2024가 86.0%(Qwen3-8B는 76.0%로 10포인트 높음), GPQA Diamond가 61.1% 대 62.0%로 적혀 있습니다. Ollama 파일은 5.2GB이므로 짧은 컨텍스트에서는 8GB 카드에 들어갑니다.' },
           { q: 'DeepSeek-V4가 GPU 한 장에서 하는 로컬 추론에서 R1 증류 모델을 대체하나요?', a: '아닙니다. DeepSeek-V4(Flash 및 Pro)는 DeepSeek의 현재 세대이며 MIT 라이선스 오픈 웨이트로 공개되지만, 소비자용 GPU 한 장에 올리기에는 너무 큽니다. V4-Pro는 1.6T 파라미터(활성 49B), 최초의 V4-Flash는 284B(활성 13B)이므로 4비트 정밀도에서도 가중치만 약 140–800 GB가 필요합니다. 카드 한 장으로 하는 로컬 추론에는 이 페이지의 R1 증류 모델이 여전히 현실적인 선택이며, V4는 멀티 GPU 또는 데이터센터 하드웨어, 혹은 DeepSeek의 호스팅 API를 위한 모델입니다.' },
-          { q: 'OpenAI o1-mini와의 비교는 아직 의미가 있나요?', a: '고정된 기준값으로는 의미가 있습니다. DeepSeek가 공개한 점수는 바뀌지 않았으며, 예를 들어 AIME 2024에서 o1-mini는 63.6%, 32B 증류 모델은 72.6%입니다. 현재의 비교로는 의미가 없습니다. OpenAI의 지원 종료 안내 페이지에 o1-mini는 2025년 10월 27일에 종료되었다고 적혀 있습니다. OpenAI의 현행 모델 ID에는 gpt-6-luna와 gpt-6.2-sol이 있으며, 현재 기준이 필요하면 같은 프롬프트를 그중 하나에서 실행하십시오.' },
-          { q: '각 증류 모델에는 VRAM이 얼마나 필요한가요?', a: 'Ollama 기본 Q4_K_M 파일은 1.5B가 1.1GB, 7B가 4.7GB, 8B(R1-0528-Qwen3-8B)가 5.2GB, 14B가 9.0GB, 32B가 20GB, 70B가 43GB입니다. 여기에 컨텍스트 캐시가 더해집니다. 32K 토큰에서 7B는 약 1.9GB, 14B는 약 6.4GB, 32B는 약 8.6GB입니다(PromptQuorum 계산). 8B의 8비트 파일은 8.9GB, FP16은 16GB입니다.' },
-          { q: 'DeepSeek-R1은 코딩에 좋습니까?', a: '이 가이드는 추론(수학, 논리, 다단계)만 순위화합니다. 코드 생성은 트레이드오프가 다릅니다 — 코딩 처리량을 위해 추론 증류 모델을 고르기보다 /ko/power-local-llm/deepseek-vs-qwen-coding-local-2026의 전용 비교를 참고하십시오.' },
+          { q: 'OpenAI o1-mini와의 비교는 아직 의미가 있나요?', a: '고정된 기준값으로는 의미가 있습니다. DeepSeek가 공개한 점수는 바뀌지 않았으며, 예를 들어 AIME 2024에서 o1-mini는 63.6%, 32B 증류 모델은 72.6%입니다. 현재의 비교로는 의미가 없습니다. [OpenAI의 지원 종료 안내 페이지](https://developers.openai.com/api/docs/deprecations)에 o1-mini는 2025년 10월 27일에 종료되었다고 적혀 있습니다. OpenAI의 현행 모델 ID에는 gpt-6-luna와 gpt-6.2-sol이 있으며, 현재 기준이 필요하면 같은 프롬프트를 그중 하나에서 실행하십시오.' },
+          { q: '각 증류 모델에는 VRAM이 얼마나 필요한가요?', a: '[Ollama 기본 Q4_K_M 파일](https://ollama.com/library/deepseek-r1/tags)은 1.5B가 1.1GB, 7B가 4.7GB, 8B(R1-0528-Qwen3-8B)가 5.2GB, 14B가 9.0GB, 32B가 20GB, 70B가 43GB입니다. 여기에 컨텍스트 캐시가 더해집니다. 32K 토큰에서 7B는 약 1.9GB, 14B는 약 6.4GB, 32B는 약 8.6GB입니다(PromptQuorum 계산). 8B의 8비트 파일은 8.9GB, FP16은 16GB입니다.' },
+          { q: 'DeepSeek-R1은 코딩에 좋습니까?', a: '이 가이드는 추론(수학, 논리, 다단계)만 순위화합니다. 코드 생성은 트레이드오프가 다릅니다 — 코딩 처리량을 위해 추론 증류 모델을 고르기보다 [DeepSeek vs Qwen 코딩 비교](/ko/power-local-llm/deepseek-vs-qwen-coding-local-2026)를 참고하십시오.' },
           { q: 'DeepSeek-V3와 DeepSeek-R1은 무엇이 다른가요?', a: 'DeepSeek-V3(2024년 12월)는 대화용으로 조정된 채팅 모델이고, DeepSeek-R1(2025년 1월)은 답하기 전에 명시적인 사고의 연쇄를 생성하는 추론 모델입니다. 둘 다 지금은 이전 세대이며, DeepSeek-V4는 하나의 모델 계열에서 추론 강도 모드(V4-Flash 모델 카드 기준 Non-think, Think High, Think Max)를 제공합니다. 일반 소비자용 GPU에서 로컬 수학과 논리 작업에는 R1 증류 모델을 사용하십시오.' },
           { q: '내 DeepSeek-R1 증류 모델이 반복 루프에 빠지거나 알 수 없는 말을 출력하는 이유는 무엇인가요?', a: '설정 문제인 경우가 많습니다. 온도를 0.6(0.5~0.7도 가능)으로 하고, 기존 증류 모델에서는 시스템 프롬프트를 제거한 뒤 모든 지시를 사용자 메시지에 넣으십시오. DeepSeek 카드에 따르면 이렇게 하면 끝없는 반복과 일관성 없는 출력을 피할 수 있습니다. 컨텍스트 창이 추론 과정보다 짧으면 답변이 잘릴 수도 있으므로, VRAM에 여유가 있으면 `OLLAMA_CONTEXT_LENGTH`를 늘리십시오.' },
           { q: '증류 모델의 라이선스는 무엇인가요?', a: 'DeepSeek 모델 카드에 따르면 DeepSeek-R1 저장소와 가중치는 MIT 라이선스이며, 각 증류 모델은 고유한 라이선스를 가진 기반 모델에서 파생됩니다. Qwen 기반 모델은 Qwen2.5(Apache 2.0), 8B는 Llama 3.1, 70B는 Llama 3.3입니다. DeepSeek-R1-0528-Qwen3-8B는 카드에서 MIT 라이선스로 표기됩니다. 상업적으로 사용하기 전에 카드와 라이선스 원문을 읽으십시오. 법률 자문이 아닙니다.' },
-          { q: '로컬 추론용으로 어떤 GPU를 사야 하나요? RTX 4060 Ti 16GB, 중고 RTX 3090, RTX 4090?', a: '먼저 VRAM으로 고르십시오. 16GB는 14B, 24GB는 컨텍스트를 줄인 32B를 실행합니다. InsiderLLM이 제시한 중고 가격(2026년 12월 23일에 읽음)은 RTX 4060 Ti 16GB가 약 $430~450, RTX 3090이 중앙값 $1,650(eBay 미국 판매 기록, 2026년 11월), RTX 4090이 $2,860(2026년 10월)입니다. 3090과 4090은 모두 24GB이므로 32B 구간은 3090이 더 저렴합니다. 가격은 변동하므로 현재 매물을 확인하십시오.' },
+          { q: '로컬 추론용으로 어떤 GPU를 사야 하나요? RTX 4060 Ti 16GB, 중고 RTX 3090, RTX 4090?', a: '먼저 VRAM으로 고르십시오. 16GB는 14B, 24GB는 컨텍스트를 줄인 32B를 실행합니다. [InsiderLLM](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)이 제시한 가격(2026년 12월 23일에 읽음)은 RTX 4060 Ti 16GB가 신품 약 $449, RTX 3090이 중고 중앙값 $1,650(eBay 미국 판매 기록, 2026년 11월), RTX 4090이 [GPU 가격 페이지](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) 기준 중고 중앙값 $2,860(2026년 10월, 3090 가이드는 현재 약 $3,000로 제시)입니다. 3090과 4090은 모두 24GB이므로 32B 구간은 3090이 더 저렴합니다. 가격은 변동하므로 현재 매물을 확인하십시오.' },
           { q: '로컬 추론에는 R1 증류 모델과 Qwen3 중 무엇을 써야 하나요?', a: 'DeepSeek-R1-0528-Qwen3-8B 카드에는 AIME 2024가 R1-0528-Qwen3-8B 86.0%, Qwen3-8B 76.0%, Qwen3-32B 81.4%, GPQA Diamond가 61.1%, 62.0%, 68.4%로 적혀 있습니다. 개발사가 한 카드에 제시한 수치이며, Ollama의 Qwen3 모델은 컨텍스트가 40K, 증류 모델은 128K로 표기됩니다. 어느 쪽도 모든 작업에서 더 낫지는 않으므로 내 프롬프트로 둘 다 시험해 보십시오.' },
           { q: 'R1 증류 모델을 일본어나 한국어로 미세 조정한 모델이 있나요?', a: '네, Hugging Face에 두 가지 예가 있습니다. `cyberagent/DeepSeek-R1-Distill-Qwen-14B-Japanese`는 14B 증류 모델을 일본어로 미세 조정한 것(카드 기준 MIT)이고, `OLAIR/ko-r1-7b-v2.0.3`은 7B 증류 모델을 한국어 추론 데이터로 미세 조정한 것(MIT)입니다. OLAIR 카드는 이 모델이 "is still vulnerable to Korean-related inputs, leading to endless loops of thinking"이라고 경고합니다. PromptQuorum은 두 모델 모두 실행하지 않았습니다.' },
           { q: '터미널 없이 증류 모델을 실행할 수 있나요?', a: '네. LM Studio의 DeepSeek-R1 글에는 1.5B, 7B, 8B, 14B, 32B, 70B 증류 모델이 나열되어 있고, 7B나 8B에는 RAM 16GB면 충분하다고 적혀 있으며, 추론 과정은 접을 수 있는 영역에 표시됩니다. 앱에서 모델을 검색해 Q4 빌드를 내려받고 같은 온도(0.6)로 설정하십시오. 메뉴 이름은 앱 버전과 표시 언어에 따라 다를 수 있습니다.' },
@@ -2743,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '업데이트 로그',
         items: [
           '2026-06-19에 공개했습니다. 다음 검토는 2027-06-23 예정입니다(반기 갱신 구분).',
-          '2026년 12월 23일에 읽은 자료: DeepSeek 모델 카드(DeepSeek-R1, DeepSeek-R1-0528-Qwen3-8B), Ollama 라이브러리와 문서, OpenAI의 지원 종료 안내 페이지, InsiderLLM의 GPU 가격 페이지.',
+          '2026년 12월 23일에 읽은 자료: DeepSeek 모델 카드([DeepSeek-R1](https://huggingface.co/deepseek-ai/DeepSeek-R1), [DeepSeek-R1-0528-Qwen3-8B](https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B)), [Ollama 라이브러리 태그 페이지](https://ollama.com/library/deepseek-r1/tags)와 문서, [OpenAI의 지원 종료 안내 페이지](https://developers.openai.com/api/docs/deprecations), [Unsloth의 DeepSeek-R1-GGUF 페이지](https://huggingface.co/unsloth/DeepSeek-R1-GGUF), InsiderLLM의 GPU 페이지([GPU 가격](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), [중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/), [중고 RTX 3090 가이드](https://insiderllm.com/guides/used-rtx-3090-buying-guide/)).',
           '이 버전은 순위 기준을 처음에 밝히고, 증류 모델 6종과 8B에 대한 DeepSeek의 점수를 싣고, Ollama의 기본 컨텍스트와 캐시 크기를 추가하며, 모든 가격에 날짜를 표기했습니다.',
         ],
       },
