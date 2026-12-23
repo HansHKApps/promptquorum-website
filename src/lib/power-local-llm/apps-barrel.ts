@@ -192,6 +192,7 @@ import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
+import { app as app_superwhisper } from './apps/superwhisper'
 import { app as app_macparakeet } from './apps/macparakeet'
 import { app as app_dicta_actnow } from './apps/dicta-actnow'
 import { app as app_murmure } from './apps/murmure'
@@ -1022,6 +1023,7 @@ export const localAiApps: ToolRecord[] = [
   app_docsgpt,
   app_notely_voice,
   app_voiceink,
+  app_superwhisper,
   app_macparakeet,
   app_dicta_actnow,
   app_murmure,

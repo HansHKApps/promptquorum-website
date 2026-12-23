@@ -5712,7 +5712,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 274,
+    "totalCount": 275,
     "capped": true
   },
   "Piper TTS": {
@@ -11255,6 +11255,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "superwhisper-review",
+        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
+        "url": "/power-local-llm/superwhisper-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voicestudio-review",
         "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
         "url": "/power-local-llm/voicestudio-review",
@@ -11268,17 +11276,9 @@
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "appflowy-review",
-        "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
-        "url": "/power-local-llm/appflowy-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 51,
+    "totalCount": 52,
     "capped": true
   },
   "FluidVoice": {
@@ -15648,7 +15648,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 353,
+    "totalCount": 354,
     "capped": true
   },
   "Qdrant": {
@@ -18485,6 +18485,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Superwhisper": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "superwhisper-review",
+        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
+        "url": "/power-local-llm/superwhisper-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "MacParakeet": {

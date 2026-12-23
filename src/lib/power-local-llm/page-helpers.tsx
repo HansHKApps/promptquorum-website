@@ -1380,6 +1380,7 @@ const HUB_THEMES: Array<{
       'docsgpt-review',
       'notely-voice-review',
       'voiceink-review',
+      'superwhisper-review',
       'macparakeet-review',
       'dicta-actnow-review',
       'murmure-review',
