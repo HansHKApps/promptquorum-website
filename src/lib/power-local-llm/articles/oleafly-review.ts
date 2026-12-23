@@ -1,10 +1,10 @@
 // Oleafly Review: Free Open-Source LaTeX and Typst Editor with AI Agents
 // Slug: oleafly-review
 // Companion to: open-science-desktop-review, papersgpt-review, solomd-review, local-deep-research-review
-// Sources (all read 2026-11-18, no hands-on testing): official website (home page, /privacy, /security = Oleafly Server security page), GitHub repository Oleafly/Oleafly
-// (API metadata, README, releases v0.4.11 and v0.4.12 with asset lists and the 0.4.12 notes, commits, org profile), Oleafly/oleafly-server (API metadata).
+// Sources (all read 2026-12-23, no hands-on testing): official website (home page, /privacy, /security = Oleafly Server security page), GitHub repository Oleafly/Oleafly
+// (API metadata, README, releases v0.4.11 to v0.5.0 with asset lists and the 0.4.12 and 0.5.0 notes, commits, org profile), Oleafly/oleafly-server (API metadata).
 // The request came from the site owner, not from the maker.
-// Last upstream update 2026-11-17 (last commit on main; latest release v0.4.12 on 2026-11-13) => no stale warning.
+// Last upstream update 2026-12-22 (last commit on main; latest release v0.5.0 on 2026-12-20) => no stale warning.
 // Theme: 'Local AI Agents & Tool Use' (as open-science-desktop-review). HQ flag: none (country not clear from a primary source; owner decision 2026-11-18).
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Oleafly is a free AGPL-3.0 desktop editor for LaTeX, Typst and Markdown papers with Git, Zotero, self-hosted collaboration and optional AI agents.',
     twitterDescription:
-      'Oleafly: a free open-source desktop editor for LaTeX, Typst and Markdown papers, with Git, Zotero, a self-hosted collaboration server and optional AI agents. Beta. What is confirmed.',
+      'Oleafly: a free open-source desktop editor for LaTeX, Typst and Markdown papers, with Git, Zotero, a self-hosted collaboration server and optional AI agents. Beta. Maker statements, untested.',
     audience:
       'Researchers and students who write papers or theses in LaTeX, Typst or Markdown, labs that want to host their own collaboration server, and anyone who wants AI help in a document editor without an Oleafly account',
     readTime: '7 min read',
@@ -50,8 +50,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly is a desktop editor for research writing, developed in the open on GitHub. It suits researchers and students who want source, PDF, citations and Git history in one place, with AI as an optional extra.',
         bullets: [
-          'Free and AGPL-3.0 licensed; installers for macOS, Windows and Linux; the README labels the project beta.',
-          'Writes LaTeX, Typst and Markdown; Tectonic, Typst and Pandoc are built in, so a new project compiles without a separate TeX install.',
+          'Free and AGPL-3.0 licensed, according to the README; installers for macOS, Windows and Linux; the README labels the project beta.',
+          'Writes LaTeX, Typst and Markdown; according to the README, Tectonic, Typst and Pandoc are built in, so a new project compiles without a separate TeX install; PromptQuorum did not test this.',
           'Live collaboration needs an Oleafly Server that you or your lab host; cloud sync can use Dropbox, Google Drive or S3-compatible storage.',
           'AI is optional: connect agents such as Claude Code or Codex, a hosted provider, any OpenAI-compatible endpoint or a local Ollama model.',
           'Repository created in July 2026; version 0.5.0 was released on 20 December 2026.',
@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Think of it as a writing workspace for a research paper: the text, the PDF, the references and the version history sit in one app on your computer. You can ask an AI agent for help, but you do not have to, and each change it proposes is shown as a diff.',
+            text: 'Think of it as a writing workspace for a research paper: the text, the PDF, the references and the version history sit in one app on your computer. You can ask an AI agent for help, but you do not have to, and, according to the README, each change it proposes is shown as a diff.',
           },
         ],
         items: [
@@ -289,7 +289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What licence is Oleafly under, and what does the contributor agreement say?',
-            a: 'GitHub shows AGPL-3.0 for the repository, and the README says AGPL-3.0-or-later. The CONTRIBUTING page, read on 23 December 2026, says that opening a pull request means you agree to the Contributor Licence Agreement, and that the agreement "also lets the maintainer license your contribution under other terms". The agreement names PrajwalS Venkateshmurthy as the Maintainer, says he intends to build commercial services around Oleafly, calls the grant irrevocable and covers "any licence terms the Maintainer chooses". It also says you keep your copyright. This is the maker\'s text, not PromptQuorum\'s reading of it and not legal advice; read the agreement before you contribute.',
+            a: 'GitHub shows AGPL-3.0 for the repository, and the README says AGPL-3.0-or-later. The CONTRIBUTING page, read on 23 December 2026, says that opening a pull request means you agree to the Contributor Licence Agreement, and that the agreement "also lets the maintainer license your contribution under other terms". The agreement names PrajwalS Venkateshmurthy as the Maintainer (the README credits Prajwal Murthy and CITATION.cff lists Prajwal S. Venkateshmurthy), says he intends to build commercial services around Oleafly, calls the grant irrevocable and covers "any licence terms the Maintainer chooses". It also says you keep your copyright. This is the maker\'s text, not PromptQuorum\'s reading of it and not legal advice; read the agreement before you contribute.',
           },
           {
             q: 'Which languages does Oleafly support?',
@@ -321,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CONTRIBUTING page](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — the contributor agreement notice, read on 23 December 2026.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — the agreement text, read on 23 December 2026.',
           '[Preflight guide](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — what the preflight checks can and cannot judge, read on 23 December 2026.',
-          'Third-party listings: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) and [Position Is Everything](https://positioniseverything.net/tools/oleafly), read on 23 December 2026; their figures are dated September and October 2026. Two further listing sites returned HTTP 403 and 429, so PromptQuorum could not verify what they say.',
+          'Third-party listings: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) and [Position Is Everything](https://positioniseverything.net/tools/oleafly), read on 23 December 2026; their figures are dated September and October 2026.',
         ],
       },
       relatedReading: {
@@ -352,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Oleafly ist ein kostenloser AGPL-3.0-Editor für LaTeX, Typst und Markdown mit Git, Zotero, selbst gehosteter Zusammenarbeit und optionalen KI-Agenten.',
     twitterDescription:
-      'Oleafly: kostenloser Open-Source-Desktop-Editor für LaTeX, Typst und Markdown mit Git, Zotero, selbst gehostetem Kollaborationsserver und optionalen KI-Agenten. Beta. Was belegt ist.',
+      'Oleafly: kostenloser Open-Source-Desktop-Editor für LaTeX, Typst und Markdown mit Git, Zotero, selbst gehostetem Kollaborationsserver und optionalen KI-Agenten. Beta. Herstellerangaben, nicht getestet.',
     audience:
       'Forschende und Studierende, die Arbeiten in LaTeX, Typst oder Markdown schreiben, Labore, die einen eigenen Kollaborationsserver betreiben möchten, und alle, die KI-Hilfe in einem Dokumenteditor ohne Oleafly-Konto wollen',
     readTime: '7 Min. Lesezeit',
@@ -376,8 +376,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly ist ein offen auf GitHub entwickelter Desktop-Editor für wissenschaftliches Schreiben. Er eignet sich für Forschende und Studierende, die Quelltext, PDF, Literaturverweise und Git-Verlauf an einem Ort wollen, mit KI als optionaler Zugabe.',
         bullets: [
-          'Kostenlos und AGPL-3.0-lizenziert; Installer für macOS, Windows und Linux; das README kennzeichnet das Projekt als Beta.',
-          'Schreibt LaTeX, Typst und Markdown; Tectonic, Typst und Pandoc sind eingebaut, ein neues Projekt kompiliert also ohne separate TeX-Installation.',
+          'Laut README kostenlos und AGPL-3.0-lizenziert; Installer für macOS, Windows und Linux; das README kennzeichnet das Projekt als Beta.',
+          'Schreibt LaTeX, Typst und Markdown; laut README sind Tectonic, Typst und Pandoc eingebaut, ein neues Projekt kompiliert also ohne separate TeX-Installation; PromptQuorum hat das nicht getestet.',
           'Live-Zusammenarbeit braucht einen Oleafly Server, den Sie oder Ihr Labor betreiben; die Cloud-Synchronisierung kann Dropbox, Google Drive oder S3-kompatiblen Speicher nutzen.',
           'KI ist optional: Verbinden Sie Agenten wie Claude Code oder Codex, einen gehosteten Anbieter, einen OpenAI-kompatiblen Endpunkt oder ein lokales Ollama-Modell.',
           'Repository im Juli 2026 angelegt; Version 0.5.0 erschien am 20. Dezember 2026.',
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Stellen Sie sich einen Schreibarbeitsplatz für eine wissenschaftliche Arbeit vor: Text, PDF, Literaturverweise und Versionsverlauf liegen in einer App auf Ihrem Rechner. Sie können einen KI-Agenten um Hilfe bitten, müssen es aber nicht, und jede vorgeschlagene Änderung wird als Diff angezeigt.',
+            text: 'Stellen Sie sich einen Schreibarbeitsplatz für eine wissenschaftliche Arbeit vor: Text, PDF, Literaturverweise und Versionsverlauf liegen in einer App auf Ihrem Rechner. Sie können einen KI-Agenten um Hilfe bitten, müssen es aber nicht, und laut README wird jede vorgeschlagene Änderung als Diff angezeigt.',
           },
         ],
         items: [
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Hersteller bleiben Dokumente auf Ihrer Festplatte, und das Netzwerk wird nur für Aktionen genutzt, die Sie wählen; PromptQuorum hat den Netzwerkverkehr nicht untersucht und kann das nicht bestätigen.**',
           'Die Datenschutzseite besagt, dass die App kein Konto braucht, keine Telemetrie hat und nicht nach Hause funkt und dass KI-Funktionen aus bleiben, bis Sie einen eigenen Schlüssel hinzufügen, wobei der Text von Ihrem Rechner zum gewählten Anbieter geht. Das README ergänzt, dass Release-Builds beim Start nach einem Update suchen, und nennt weitere Netzwerknutzungen: Teilen mit Ihrem Server, Cloud-Synchronisierung, Literatur- und DOI-Abfragen, GitHub, gehostete KI-Anbieter, verbundene MCP-Server sowie optionale Downloads von Engines, Paketen und Vorlagen.',
-          'Dieselbe Seite sagt (gelesen am 23. Dezember 2026), Dokumente müssten nie einen Server erreichen, und ein strikter Offline-Modus halte den Compiler vollständig vom Netzwerk fern. Die Netzwerk-FAQ im README endet mit: „A local model keeps AI traffic on your computer.“ PromptQuorum hat weder den Offline-Modus noch die Aussage zum lokalen Modell getestet.',
+          'Dieselbe Seite sagt (gelesen am 23. Dezember 2026), Dokumente müssten nie einen Server erreichen, und ein strikter Offline-Modus halte den Compiler vollständig vom Netzwerk fern. Die Netzwerk-FAQ im README endet mit: „A local model keeps AI traffic on your computer.“ (sinngemäß: Ein lokales Modell hält den KI-Verkehr auf Ihrem Rechner). PromptQuorum hat weder den Offline-Modus noch die Aussage zum lokalen Modell getestet.',
           'Wenn Sie einen gehosteten KI-Anbieter oder einen Cloud-Agenten nutzen, geht Ihr Text zu den Bedingungen dieses Anbieters dorthin; ein lokales Ollama-Modell hält den KI-Verkehr laut README auf Ihrem Rechner. Wenn Sie einen Kollaborationsserver nutzen, gehen Ihre Projektdateien an den Server Ihrer Organisation.',
           'Der Code ist AGPL-3.0-lizenziert und öffentlich, der Datenfluss lässt sich also prüfen. Die Sicherheitsseite zu Oleafly Server stammt vom Hersteller und führt geplante Funktionen getrennt auf; PromptQuorum hat ihre Sicherheitsaussagen und die erwähnten unabhängigen Prüfungen nicht verifiziert.',
         ],
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Oleafly kostenlos?',
-            a: 'Laut README ja: Dort steht "Free forever", einschließlich Echtzeit-Zusammenarbeit, Git-Sync, Zotero und KI, und der Code steht unter AGPL-3.0. Gehostete KI-Anbieter, die Sie anbinden, rechnen separat nach ihren eigenen Bedingungen ab, und die Live-Zusammenarbeit braucht einen Oleafly Server, den Sie selbst betreiben. PromptQuorum hat diese Angaben nicht überprüft.',
+            a: 'Laut README ja: Dort steht „Free forever“, einschließlich Echtzeit-Zusammenarbeit, Git-Sync, Zotero und KI, und der Code steht unter AGPL-3.0. Gehostete KI-Anbieter, die Sie anbinden, rechnen separat nach ihren eigenen Bedingungen ab, und die Live-Zusammenarbeit braucht einen Oleafly Server, den Sie selbst betreiben. PromptQuorum hat diese Angaben nicht überprüft.',
           },
           {
             q: 'Welche Betriebssysteme unterstützt Oleafly?',
@@ -615,7 +615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Unter welcher Lizenz steht Oleafly, und was sagt die Contributor-Vereinbarung?',
-            a: 'GitHub zeigt für das Repository AGPL-3.0, und das README nennt AGPL-3.0-or-later. Die Seite CONTRIBUTING (gelesen am 23. Dezember 2026) sagt, wer einen Pull Request öffnet, stimme dem Contributor Licence Agreement zu, und die Vereinbarung „also lets the maintainer license your contribution under other terms“ (sinngemäß: erlaubt dem Maintainer, Ihren Beitrag unter anderen Bedingungen zu lizenzieren). Sie nennt PrajwalS Venkateshmurthy als Maintainer, sagt, er wolle um Oleafly herum kommerzielle Dienste aufbauen, bezeichnet die Rechteeinräumung als unwiderruflich (irrevocable) und erfasst „any licence terms the Maintainer chooses“. Das Urheberrecht an Ihrem Beitrag behalten Sie nach der Vereinbarung. Das ist der Text des Herstellers, keine Auslegung durch PromptQuorum und keine Rechtsberatung; lesen Sie die Vereinbarung, bevor Sie beitragen.',
+            a: 'GitHub zeigt für das Repository AGPL-3.0, und das README nennt AGPL-3.0-or-later. Die Seite CONTRIBUTING (gelesen am 23. Dezember 2026) sagt, wer einen Pull Request öffnet, stimme dem Contributor Licence Agreement zu, und die Vereinbarung „also lets the maintainer license your contribution under other terms“ (sinngemäß: erlaubt dem Maintainer, Ihren Beitrag unter anderen Bedingungen zu lizenzieren). Sie nennt PrajwalS Venkateshmurthy als Maintainer (das README nennt Prajwal Murthy, CITATION.cff führt Prajwal S. Venkateshmurthy), sagt, er wolle um Oleafly herum kommerzielle Dienste aufbauen, bezeichnet die Rechteeinräumung als unwiderruflich (irrevocable) und erfasst „any licence terms the Maintainer chooses“. Das Urheberrecht an Ihrem Beitrag behalten Sie nach der Vereinbarung. Das ist der Text des Herstellers, keine Auslegung durch PromptQuorum und keine Rechtsberatung; lesen Sie die Vereinbarung, bevor Sie beitragen.',
           },
           {
             q: 'Welche Sprachen unterstützt Oleafly?',
@@ -647,7 +647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Seite CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — der Hinweis zur Contributor-Vereinbarung, gelesen am 23. Dezember 2026.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — der Text der Vereinbarung, gelesen am 23. Dezember 2026.',
           '[Preflight-Anleitung](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — was die Vorab-Prüfungen beurteilen können und was nicht, gelesen am 23. Dezember 2026.',
-          'Verzeichnisse von Drittanbietern: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) und [Position Is Everything](https://positioniseverything.net/tools/oleafly), gelesen am 23. Dezember 2026; ihre Angaben stammen vom September und Oktober 2026. Zwei weitere Verzeichnisse lieferten HTTP 403 und 429, PromptQuorum konnte daher nicht überprüfen, was dort steht.',
+          'Verzeichnisse von Drittanbietern: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) und [Position Is Everything](https://positioniseverything.net/tools/oleafly), gelesen am 23. Dezember 2026; ihre Angaben stammen vom September und Oktober 2026.',
         ],
       },
       relatedReading: {
@@ -678,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Oleafly est un éditeur de bureau gratuit (AGPL-3.0) pour LaTeX, Typst et Markdown : Git, Zotero, collaboration auto-hébergée et agents IA facultatifs.',
     twitterDescription:
-      'Oleafly : éditeur de bureau gratuit et open source pour LaTeX, Typst et Markdown, avec Git, Zotero, serveur de collaboration auto-hébergé et agents IA facultatifs. Bêta. Ce qui est confirmé.',
+      'Oleafly : éditeur de bureau gratuit et open source pour LaTeX, Typst et Markdown, avec Git, Zotero, serveur de collaboration auto-hébergé et agents IA facultatifs. Bêta. Déclarations de l\'éditeur, non testé.',
     audience:
       'Chercheurs et étudiants qui rédigent en LaTeX, Typst ou Markdown, laboratoires qui souhaitent héberger leur propre serveur de collaboration, et toute personne qui veut une aide IA dans un éditeur de documents sans compte Oleafly',
     readTime: '7 min de lecture',
@@ -702,8 +702,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly est un éditeur de bureau pour la rédaction scientifique, développé ouvertement sur GitHub. Il convient aux chercheurs et aux étudiants qui veulent réunir source, PDF, références et historique Git, avec l\'IA en option.',
         bullets: [
-          'Gratuit et sous licence AGPL-3.0 ; installateurs pour macOS, Windows et Linux ; le README qualifie le projet de bêta.',
-          'Écrit en LaTeX, Typst et Markdown ; Tectonic, Typst et Pandoc sont intégrés, donc un nouveau projet compile sans installation TeX séparée.',
+          'Gratuit et sous licence AGPL-3.0, d\'après le README ; installateurs pour macOS, Windows et Linux ; le README qualifie le projet de bêta.',
+          'Écrit en LaTeX, Typst et Markdown ; d\'après le README, Tectonic, Typst et Pandoc sont intégrés, donc un nouveau projet compile sans installation TeX séparée ; PromptQuorum ne l\'a pas testé.',
           'La collaboration en direct exige un Oleafly Server que vous ou votre laboratoire hébergez ; la synchronisation cloud peut utiliser Dropbox, Google Drive ou un stockage compatible S3.',
           'L\'IA est facultative : connectez des agents comme Claude Code ou Codex, un fournisseur hébergé, un point d\'accès compatible OpenAI ou un modèle Ollama local.',
           'Dépôt créé en juillet 2026 ; la version 0.5.0 est sortie le 20 décembre 2026.',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Voyez-le comme un poste de rédaction pour un article scientifique : le texte, le PDF, les références et l\'historique des versions se trouvent dans une seule application sur votre ordinateur. Vous pouvez demander l\'aide d\'un agent IA, sans y être obligé, et chaque modification proposée s\'affiche sous forme de diff.',
+            text: 'Voyez-le comme un poste de rédaction pour un article scientifique : le texte, le PDF, les références et l\'historique des versions se trouvent dans une seule application sur votre ordinateur. Vous pouvez demander l\'aide d\'un agent IA, sans y être obligé, et, d\'après le README, chaque modification proposée s\'affiche sous forme de diff.',
           },
         ],
         items: [
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon l\'éditeur, les documents restent sur votre disque et le réseau n\'est utilisé que pour les actions que vous choisissez ; PromptQuorum n\'a pas inspecté le trafic réseau et ne peut pas le confirmer.**',
           'La page de confidentialité indique que l\'application n\'exige aucun compte, n\'a pas de télémétrie et ne contacte pas son éditeur, et que les fonctions d\'IA restent désactivées tant que vous n\'ajoutez pas votre propre clé, le texte allant de votre machine au fournisseur choisi. Le README précise que les versions publiées vérifient la présence d\'une mise à jour au démarrage et énumère les autres usages du réseau : partage avec votre serveur, synchronisation cloud, recherches bibliographiques et DOI, GitHub, fournisseurs d\'IA hébergés, serveurs MCP que vous connectez et téléchargements facultatifs de moteurs, de paquets et de modèles.',
-          'La même page, lue le 23 décembre 2026, indique que les documents n\'ont jamais besoin d\'atteindre un serveur et qu\'un mode Hors ligne strict tient le compilateur entièrement à l\'écart du réseau. La FAQ réseau du README se termine par : « A local model keeps AI traffic on your computer. » PromptQuorum n\'a testé ni le mode Hors ligne ni l\'affirmation sur le modèle local.',
+          'La même page, lue le 23 décembre 2026, indique que les documents n\'ont jamais besoin d\'atteindre un serveur et qu\'un mode Hors ligne strict tient le compilateur entièrement à l\'écart du réseau. La FAQ réseau du README se termine par : « A local model keeps AI traffic on your computer. » (en substance : un modèle local garde le trafic IA sur votre ordinateur). PromptQuorum n\'a testé ni le mode Hors ligne ni l\'affirmation sur le modèle local.',
           'Si vous utilisez un fournisseur d\'IA hébergé ou un agent dans le cloud, votre texte lui est envoyé selon ses conditions ; un modèle Ollama local garde le trafic IA sur votre ordinateur, d\'après le README. Si vous utilisez un serveur de collaboration, vos fichiers de projet vont vers le serveur de votre organisation.',
           'Le code est sous licence AGPL-3.0 et public : le flux de données peut donc être audité. La page de sécurité d\'Oleafly Server est rédigée par l\'éditeur et présente les fonctions prévues à part ; PromptQuorum n\'a pas vérifié ses affirmations de sécurité ni les revues indépendantes qu\'elle mentionne.',
         ],
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sous quelle licence est Oleafly, et que dit l\'accord de contribution ?',
-            a: 'GitHub affiche AGPL-3.0 pour le dépôt, et le README indique AGPL-3.0-or-later. La page CONTRIBUTING (lue le 23 décembre 2026) indique qu\'ouvrir une pull request vaut acceptation du Contributor Licence Agreement, et que l\'accord « also lets the maintainer license your contribution under other terms » (en substance : permet au mainteneur de placer votre contribution sous d\'autres conditions de licence). Il nomme PrajwalS Venkateshmurthy comme Maintainer, dit qu\'il compte bâtir des services commerciaux autour d\'Oleafly, qualifie la concession d\'irrévocable (irrevocable) et couvre « any licence terms the Maintainer chooses ». Vous conservez le droit d\'auteur sur votre contribution, d\'après l\'accord. C\'est le texte de l\'éditeur, pas une interprétation de PromptQuorum ni un conseil juridique ; lisez l\'accord avant de contribuer.',
+            a: 'GitHub affiche AGPL-3.0 pour le dépôt, et le README indique AGPL-3.0-or-later. La page CONTRIBUTING (lue le 23 décembre 2026) indique qu\'ouvrir une pull request vaut acceptation du Contributor Licence Agreement, et que l\'accord « also lets the maintainer license your contribution under other terms » (en substance : permet au mainteneur de placer votre contribution sous d\'autres conditions de licence). Il nomme PrajwalS Venkateshmurthy comme Maintainer (le README cite Prajwal Murthy, CITATION.cff indique Prajwal S. Venkateshmurthy), dit qu\'il compte bâtir des services commerciaux autour d\'Oleafly, qualifie la concession d\'irrévocable (irrevocable) et couvre « any licence terms the Maintainer chooses ». Vous conservez le droit d\'auteur sur votre contribution, d\'après l\'accord. C\'est le texte de l\'éditeur, pas une interprétation de PromptQuorum ni un conseil juridique ; lisez l\'accord avant de contribuer.',
           },
           {
             q: 'Quelles langues Oleafly prend-il en charge ?',
@@ -973,7 +973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Page CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — l\'avis sur l\'accord de contribution, lu le 23 décembre 2026.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — le texte de l\'accord, lu le 23 décembre 2026.',
           '[Guide Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — ce que les contrôles préalables peuvent juger ou non, lu le 23 décembre 2026.',
-          'Fiches de sites tiers : [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) et [Position Is Everything](https://positioniseverything.net/tools/oleafly), lues le 23 décembre 2026 ; leurs données datent de septembre et d\'octobre 2026. Deux autres sites de fiches ont renvoyé HTTP 403 et 429 : PromptQuorum n\'a pas pu vérifier leur contenu.',
+          'Fiches de sites tiers : [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) et [Position Is Everything](https://positioniseverything.net/tools/oleafly), lues le 23 décembre 2026 ; leurs données datent de septembre et d\'octobre 2026.',
         ],
       },
       relatedReading: {
@@ -984,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis sur PapersGPT](/fr/power-local-llm/papersgpt-review) — une extension Zotero pour discuter avec votre bibliothèque d\'articles.',
           '[Avis sur SoloMD](/fr/power-local-llm/solomd-review) — des notes Markdown avec chat IA sur bureau et mobile.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d\'IA locale.',
-          '[Avis sur GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau gratuite et open source pour les fichiers Word, Excel et PowerPoint ; les appels IA vont par défaut vers un fournisseur cloud.',
+          '[Avis sur GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique gratuite et open source pour les fichiers Word, Excel et PowerPoint ; les appels IA vont par défaut vers un fournisseur cloud.',
         ],
       },
     },
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Oleafly es un editor de escritorio gratuito (AGPL-3.0) para LaTeX, Typst y Markdown con Git, Zotero, colaboración autoalojada y agentes de IA opcionales.',
     twitterDescription:
-      'Oleafly: editor de escritorio gratuito y de código abierto para LaTeX, Typst y Markdown, con Git, Zotero, servidor de colaboración autoalojado y agentes de IA opcionales. Beta. Qué está confirmado.',
+      'Oleafly: editor de escritorio gratuito y de código abierto para LaTeX, Typst y Markdown, con Git, Zotero, servidor de colaboración autoalojado y agentes de IA opcionales. Beta. Declaraciones del fabricante, sin probar.',
     audience:
       'Investigadores y estudiantes que escriben artículos o tesis en LaTeX, Typst o Markdown, laboratorios que quieren alojar su propio servidor de colaboración y quien busque ayuda de IA en un editor de documentos sin cuenta de Oleafly',
     readTime: '7 min de lectura',
@@ -1028,9 +1028,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly es un editor de escritorio para la escritura científica, desarrollado en abierto en GitHub. Encaja con investigadores y estudiantes que quieren reunir código fuente, PDF, referencias e historial de Git, con la IA como extra opcional.',
         bullets: [
-          'Gratuito y con licencia AGPL-3.0; instaladores para macOS, Windows y Linux; el README califica el proyecto de beta.',
-          'Escribe LaTeX, Typst y Markdown; Tectonic, Typst y Pandoc vienen integrados, así que un proyecto nuevo compila sin instalar TeX aparte.',
-          'La colaboración en vivo necesita un Oleafly Server que tú o tu laboratorio alojéis; la sincronización en la nube puede usar Dropbox, Google Drive o almacenamiento compatible con S3.',
+          'Gratuito y con licencia AGPL-3.0, según el README; instaladores para macOS, Windows y Linux; el README califica el proyecto de beta.',
+          'Escribe LaTeX, Typst y Markdown; según el README, Tectonic, Typst y Pandoc vienen integrados, así que un proyecto nuevo compila sin instalar TeX aparte; PromptQuorum no lo probó.',
+          'La colaboración en vivo necesita un Oleafly Server que alojas tú o aloja tu laboratorio; la sincronización en la nube puede usar Dropbox, Google Drive o almacenamiento compatible con S3.',
           'La IA es opcional: conecta agentes como Claude Code o Codex, un proveedor alojado, cualquier endpoint compatible con OpenAI o un modelo local de Ollama.',
           'Repositorio creado en julio de 2026; la versión 0.5.0 salió el 20 de diciembre de 2026.',
         ],
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Piensa en él como un espacio de escritura para un artículo científico: el texto, el PDF, las referencias y el historial de versiones están en una sola aplicación de tu equipo. Puedes pedir ayuda a un agente de IA, pero no es obligatorio, y cada cambio que propone se muestra como un diff.',
+            text: 'Piensa en él como un espacio de escritura para un artículo científico: el texto, el PDF, las referencias y el historial de versiones están en una sola aplicación de tu equipo. Puedes pedir ayuda a un agente de IA, pero no es obligatorio, y, según el README, cada cambio que propone se muestra como un diff.',
           },
         ],
         items: [
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según el fabricante, los documentos se quedan en tu disco y la red solo se usa para las acciones que eliges; PromptQuorum no inspeccionó el tráfico de red y no puede confirmarlo.**',
           'La página de privacidad afirma que la aplicación no necesita cuenta, no tiene telemetría y no se comunica con su fabricante, y que las funciones de IA siguen desactivadas hasta que añades tu propia clave, con el texto yendo de tu equipo al proveedor que elegiste. El README añade que las versiones publicadas buscan una actualización al arrancar y enumera qué más usa la red: compartir con tu servidor, sincronización en la nube, consultas bibliográficas y de DOI, GitHub, proveedores de IA alojados, servidores MCP que conectes y descargas opcionales de motores, paquetes y plantillas.',
-          'La misma página, leída el 23 de diciembre de 2026, dice que los documentos nunca tienen que llegar a un servidor y que un modo Sin conexión estricto mantiene el compilador totalmente fuera de la red. Las preguntas frecuentes sobre red del README terminan con: «A local model keeps AI traffic on your computer.» PromptQuorum no probó el modo Sin conexión ni la afirmación sobre el modelo local.',
+          'La misma página, leída el 23 de diciembre de 2026, dice que los documentos nunca tienen que llegar a un servidor y que un modo Sin conexión estricto mantiene el compilador totalmente fuera de la red. Las preguntas frecuentes sobre red del README terminan con: «A local model keeps AI traffic on your computer.» (en esencia: un modelo local mantiene el tráfico de IA en tu equipo). PromptQuorum no probó el modo Sin conexión ni la afirmación sobre el modelo local.',
           'Si usas un proveedor de IA alojado o un agente en la nube, tu texto va a ese proveedor según sus condiciones; un modelo local de Ollama mantiene el tráfico de IA en tu equipo, según el README. Si usas un servidor de colaboración, los archivos de tu proyecto van al servidor de tu organización.',
           'El código es AGPL-3.0 y público, así que el flujo de datos se puede auditar. La página de seguridad de Oleafly Server la escribe el fabricante y separa las funciones previstas; PromptQuorum no verificó sus afirmaciones de seguridad ni las revisiones independientes que menciona.',
         ],
@@ -1183,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'No encaja: quien necesite hoy un producto terminado y estable. El README califica el proyecto de beta y el repositorio se creó en julio de 2026.',
-          'No encaja: quien no tenga un servidor que alojar, porque la colaboración en vivo necesita un Oleafly Server que tú o tu organización administráis.',
+          'No encaja: quien no tenga un servidor que alojar, porque la colaboración en vivo necesita un Oleafly Server que administras tú o administra tu organización.',
           'No encaja: quien necesite un certificado formal de accesibilidad solo con la comprobación previa. La guía de Preflight del fabricante dice que no puede juzgar si un texto alternativo es significativo, si el orden de lectura tiene sentido ni si el contraste de color es suficiente, y remite a veraPDF o PAC 2024 para una declaración formal de conformidad.',
           'Sin verificar: calidad de compilación, velocidad del editor, comportamiento de la colaboración, fiabilidad de la sincronización y calidad de las ediciones de la IA. PromptQuorum no ejecutó la aplicación.',
           'Sin verificar: las afirmaciones de «sin telemetría» y «no se comunica con su fabricante» junto a la búsqueda de actualizaciones al arrancar; PromptQuorum no inspeccionó el tráfico de red.',
@@ -1219,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden varios autores editar el mismo artículo a la vez?',
-            a: 'Sí, según el fabricante, mediante un Oleafly Server que alojáis tú o tu organización, con cursores compartidos, comentarios y roles. PromptQuorum no probó la colaboración, y el servidor es un proyecto aparte.',
+            a: 'Sí, según el fabricante, mediante un Oleafly Server que alojas tú o aloja tu organización, con cursores compartidos, comentarios y roles. PromptQuorum no probó la colaboración, y el servidor es un proyecto aparte.',
           },
           {
             q: '¿Qué IA puede usar Oleafly?',
@@ -1235,7 +1235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es Oleafly gratuito?',
-            a: 'Según el README, sí: dice "Free forever", incluidas la colaboración en tiempo real, la sincronización con Git, Zotero y la IA, y el código es AGPL-3.0. Los proveedores de IA alojados que conectes facturan aparte según sus propias condiciones, y la colaboración en vivo necesita un Oleafly Server que alojes tú. PromptQuorum no verificó estas afirmaciones.',
+            a: 'Según el README, sí: dice «Free forever», incluidas la colaboración en tiempo real, la sincronización con Git, Zotero y la IA, y el código es AGPL-3.0. Los proveedores de IA alojados que conectes facturan aparte según sus propias condiciones, y la colaboración en vivo necesita un Oleafly Server que alojes tú. PromptQuorum no verificó estas afirmaciones.',
           },
           {
             q: '¿Qué sistemas operativos admite Oleafly?',
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Con qué licencia se publica Oleafly y qué dice el acuerdo de contribución?',
-            a: 'GitHub muestra AGPL-3.0 para el repositorio y el README indica AGPL-3.0-or-later. La página CONTRIBUTING (leída el 23 de diciembre de 2026) dice que abrir un pull request significa aceptar el Contributor Licence Agreement, y que el acuerdo «also lets the maintainer license your contribution under other terms» (en esencia: permite al responsable licenciar tu contribución bajo otros términos). Nombra a PrajwalS Venkateshmurthy como Maintainer, dice que quiere construir servicios comerciales en torno a Oleafly, califica la concesión de irrevocable (irrevocable) y abarca «any licence terms the Maintainer chooses». Según el acuerdo, conservas los derechos de autor de tu contribución. Es texto del fabricante, no una interpretación de PromptQuorum ni asesoramiento jurídico; lee el acuerdo antes de contribuir.',
+            a: 'GitHub muestra AGPL-3.0 para el repositorio y el README indica AGPL-3.0-or-later. La página CONTRIBUTING (leída el 23 de diciembre de 2026) dice que abrir un pull request significa aceptar el Contributor Licence Agreement, y que el acuerdo «also lets the maintainer license your contribution under other terms» (en esencia: permite al responsable licenciar tu contribución bajo otros términos). Nombra a PrajwalS Venkateshmurthy como Maintainer (el README cita a Prajwal Murthy y CITATION.cff indica a Prajwal S. Venkateshmurthy), dice que quiere construir servicios comerciales en torno a Oleafly, califica la concesión de irrevocable (irrevocable) y abarca «any licence terms the Maintainer chooses». Según el acuerdo, conservas los derechos de autor de tu contribución. Es texto del fabricante, no una interpretación de PromptQuorum ni asesoramiento jurídico; lee el acuerdo antes de contribuir.',
           },
           {
             q: '¿Qué idiomas admite Oleafly?',
@@ -1299,7 +1299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — el aviso sobre el acuerdo de contribución, leído el 23 de diciembre de 2026.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — el texto del acuerdo, leído el 23 de diciembre de 2026.',
           '[Guía de Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — qué pueden juzgar y qué no las comprobaciones previas, leída el 23 de diciembre de 2026.',
-          'Fichas de sitios de terceros: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) y [Position Is Everything](https://positioniseverything.net/tools/oleafly), leídas el 23 de diciembre de 2026; sus datos son de septiembre y octubre de 2026. Otros dos sitios de fichas devolvieron HTTP 403 y 429, así que PromptQuorum no pudo verificar lo que dicen.',
+          'Fichas de sitios de terceros: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) y [Position Is Everything](https://positioniseverything.net/tools/oleafly), leídas el 23 de diciembre de 2026; sus datos son de septiembre y octubre de 2026.',
         ],
       },
       relatedReading: {
@@ -1330,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'O Oleafly é um editor de desktop gratuito (AGPL-3.0) para LaTeX, Typst e Markdown com Git, Zotero, colaboração auto-hospedada e agentes de IA opcionais.',
     twitterDescription:
-      'Oleafly: editor de desktop gratuito e de código aberto para LaTeX, Typst e Markdown, com Git, Zotero, servidor de colaboração auto-hospedado e agentes de IA opcionais. Beta. O que está confirmado.',
+      'Oleafly: editor de desktop gratuito e de código aberto para LaTeX, Typst e Markdown, com Git, Zotero, servidor de colaboração auto-hospedado e agentes de IA opcionais. Beta. Declarações do fabricante, sem teste.',
     audience:
       'Pesquisadores e estudantes que escrevem artigos ou teses em LaTeX, Typst ou Markdown, laboratórios que querem hospedar o próprio servidor de colaboração e quem busca ajuda de IA em um editor de documentos sem conta do Oleafly',
     readTime: '7 min de leitura',
@@ -1354,8 +1354,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'O Oleafly é um editor de desktop para escrita científica, desenvolvido abertamente no GitHub. Serve para pesquisadores e estudantes que querem reunir código-fonte, PDF, referências e histórico do Git em um só lugar, com a IA como extra opcional.',
         bullets: [
-          'Gratuito e com licença AGPL-3.0; instaladores para macOS, Windows e Linux; o README classifica o projeto como beta.',
-          'Escreve LaTeX, Typst e Markdown; Tectonic, Typst e Pandoc vêm integrados, então um projeto novo compila sem instalar o TeX separadamente.',
+          'Gratuito e com licença AGPL-3.0, segundo o README; instaladores para macOS, Windows e Linux; o README classifica o projeto como beta.',
+          'Escreve LaTeX, Typst e Markdown; segundo o README, Tectonic, Typst e Pandoc vêm integrados, então um projeto novo compila sem instalar o TeX separadamente; a PromptQuorum não testou isso.',
           'A colaboração ao vivo exige um Oleafly Server que você ou seu laboratório hospedam; a sincronização na nuvem pode usar Dropbox, Google Drive ou armazenamento compatível com S3.',
           'A IA é opcional: conecte agentes como Claude Code ou Codex, um provedor hospedado, qualquer endpoint compatível com a OpenAI ou um modelo local do Ollama.',
           'Repositório criado em julho de 2026; a versão 0.5.0 foi lançada em 20 de dezembro de 2026.',
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Pense nele como um espaço de escrita para um artigo científico: o texto, o PDF, as referências e o histórico de versões ficam em um só aplicativo no seu computador. Você pode pedir ajuda a um agente de IA, mas não precisa, e cada alteração que ele propõe aparece como um diff.',
+            text: 'Pense nele como um espaço de escrita para um artigo científico: o texto, o PDF, as referências e o histórico de versões ficam em um só aplicativo no seu computador. Você pode pedir ajuda a um agente de IA, mas não precisa, e, segundo o README, cada alteração que ele propõe aparece como um diff.',
           },
         ],
         items: [
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo o fabricante, os documentos ficam no seu disco e a rede só é usada para ações que você escolhe; a PromptQuorum não inspecionou o tráfego de rede e não pode confirmar isso.**',
           'A página de privacidade afirma que o aplicativo não precisa de conta, não tem telemetria e não se comunica com o fabricante, e que os recursos de IA ficam desligados até você adicionar a sua própria chave, com o texto indo do seu computador para o provedor escolhido. O README acrescenta que as versões publicadas verificam se há atualização ao iniciar e lista o que mais usa a rede: compartilhar com o seu servidor, sincronização na nuvem, consultas bibliográficas e de DOI, GitHub, provedores de IA hospedados, servidores MCP que você conecta e downloads opcionais de motores, pacotes e modelos.',
-          'A mesma página, lida em 23 de dezembro de 2026, diz que os documentos nunca precisam chegar a um servidor e que um modo Offline estrito mantém o compilador totalmente fora da rede. As perguntas frequentes sobre rede do README terminam com: «A local model keeps AI traffic on your computer.» A PromptQuorum não testou o modo Offline nem a afirmação sobre o modelo local.',
+          'A mesma página, lida em 23 de dezembro de 2026, diz que os documentos nunca precisam chegar a um servidor e que um modo Offline estrito mantém o compilador totalmente fora da rede. As perguntas frequentes sobre rede do README terminam com: «A local model keeps AI traffic on your computer.» (em essência: um modelo local mantém o tráfego de IA no seu computador). A PromptQuorum não testou o modo Offline nem a afirmação sobre o modelo local.',
           'Se você usa um provedor de IA hospedado ou um agente na nuvem, o seu texto vai para esse provedor, sob os termos dele; um modelo local do Ollama mantém o tráfego de IA no seu computador, segundo o README. Se você usa um servidor de colaboração, os arquivos do projeto vão para o servidor da sua organização.',
           'O código é AGPL-3.0 e público, então o fluxo de dados pode ser auditado. A página de segurança do Oleafly Server é escrita pelo fabricante e separa os recursos planejados; a PromptQuorum não verificou as afirmações de segurança dela nem as revisões independentes que ela menciona.',
         ],
@@ -1561,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Oleafly é gratuito?',
-            a: 'Segundo o README, sim: ele diz "Free forever", incluindo colaboração em tempo real, sincronização com Git, Zotero e IA, e o código é AGPL-3.0. Os provedores de IA hospedados que você conectar cobram à parte, conforme os próprios termos, e a colaboração ao vivo exige um Oleafly Server hospedado por você. A PromptQuorum não verificou essas afirmações.',
+            a: 'Segundo o README, sim: ele diz «Free forever», incluindo colaboração em tempo real, sincronização com Git, Zotero e IA, e o código é AGPL-3.0. Os provedores de IA hospedados que você conectar cobram à parte, conforme os próprios termos, e a colaboração ao vivo exige um Oleafly Server hospedado por você. A PromptQuorum não verificou essas afirmações.',
           },
           {
             q: 'Quais sistemas operacionais o Oleafly suporta?',
@@ -1593,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sob qual licença o Oleafly é publicado, e o que diz o acordo de contribuição?',
-            a: 'O GitHub mostra AGPL-3.0 para o repositório, e o README indica AGPL-3.0-or-later. A página CONTRIBUTING (lida em 23 de dezembro de 2026) diz que abrir um pull request significa aceitar o Contributor Licence Agreement, e que o acordo «also lets the maintainer license your contribution under other terms» (em essência: permite ao mantenedor licenciar a sua contribuição sob outros termos). Ele nomeia PrajwalS Venkateshmurthy como Maintainer, diz que ele pretende construir serviços comerciais em torno do Oleafly, qualifica a concessão de irrevogável (irrevocable) e abrange «any licence terms the Maintainer chooses». Segundo o acordo, você mantém os direitos autorais da sua contribuição. É texto do fabricante, não uma interpretação da PromptQuorum nem aconselhamento jurídico; leia o acordo antes de contribuir.',
+            a: 'O GitHub mostra AGPL-3.0 para o repositório, e o README indica AGPL-3.0-or-later. A página CONTRIBUTING (lida em 23 de dezembro de 2026) diz que abrir um pull request significa aceitar o Contributor Licence Agreement, e que o acordo «also lets the maintainer license your contribution under other terms» (em essência: permite ao mantenedor licenciar a sua contribuição sob outros termos). Ele nomeia PrajwalS Venkateshmurthy como Maintainer (o README cita Prajwal Murthy e o CITATION.cff indica Prajwal S. Venkateshmurthy), diz que ele pretende construir serviços comerciais em torno do Oleafly, qualifica a concessão de irrevogável (irrevocable) e abrange «any licence terms the Maintainer chooses». Segundo o acordo, você mantém os direitos autorais da sua contribuição. É texto do fabricante, não uma interpretação da PromptQuorum nem aconselhamento jurídico; leia o acordo antes de contribuir.',
           },
           {
             q: 'Quais idiomas o Oleafly suporta?',
@@ -1625,7 +1625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — o aviso sobre o acordo de contribuição, lido em 23 de dezembro de 2026.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — o texto do acordo, lido em 23 de dezembro de 2026.',
           '[Guia do Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — o que as verificações prévias conseguem ou não julgar, lido em 23 de dezembro de 2026.',
-          'Fichas de sites de terceiros: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) e [Position Is Everything](https://positioniseverything.net/tools/oleafly), lidas em 23 de dezembro de 2026; os dados delas são de setembro e outubro de 2026. Outros dois sites de fichas retornaram HTTP 403 e 429, então a PromptQuorum não pôde verificar o que dizem.',
+          'Fichas de sites de terceiros: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) e [Position Is Everything](https://positioniseverything.net/tools/oleafly), lidas em 23 de dezembro de 2026; os dados delas são de setembro e outubro de 2026.',
         ],
       },
       relatedReading: {
@@ -1654,9 +1654,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Oleafly 0.5.0は、LaTeX、Typst、Markdownで研究論文を書くための無料のデスクトップエディターで、ライセンスはAGPL-3.0です。READMEによると、自分のパソコン上でコンパイルし、各プロジェクトをGitリポジトリで管理し、Zoteroから引用でき、自分でホストするサーバーを通じて共著者と同時に編集できます。Claude CodeやCodexなどのAIエージェント、またはローカルのOllamaモデルとも組み合わせられます。このレビューは公式サイト、GitHubリポジトリとリリースノート、Oleafly Serverのページに基づき、2026年12月23日に読み取りました。PromptQuorumはアプリを実際には試していません。',
     metaDescription:
-      'OleaflyはLaTeX・Typst・Markdown向けの無料AGPL-3.0デスクトップエディター。Git、Zotero、自前サーバーでの共同編集、任意のAIエージェントに対応。確認できた内容を整理します。',
+      'OleaflyはLaTeX・Typst・Markdown向けの無料AGPL-3.0デスクトップエディター。Git、Zotero、自前サーバーでの共同編集、任意のAIエージェントに対応。提供元の記載に基づく紹介です。',
     twitterDescription:
-      'Oleafly：LaTeX・Typst・Markdown向けの無料オープンソース・デスクトップエディター。Git、Zotero、自前サーバーでの共同編集、任意のAIエージェントに対応。ベータ版。確認できた内容。',
+      'Oleafly：LaTeX・Typst・Markdown向けの無料オープンソース・デスクトップエディター。Git、Zotero、自前サーバーでの共同編集、任意のAIエージェントに対応。ベータ版。提供元の記載に基づき、未検証。',
     audience:
       'LaTeX、Typst、Markdownで論文や学位論文を書く研究者と学生、自前の共同編集サーバーを運用したい研究室、OleaflyのアカウントなしでドキュメントエディターにAIの補助を求める人',
     readTime: '7分で読める',
@@ -1680,8 +1680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'OleaflyはGitHubで公開開発されている研究執筆用のデスクトップエディターです。ソース、PDF、引用、Git履歴を一か所にまとめたい研究者と学生に向いており、AIは任意の追加機能です。',
         bullets: [
-          '無料でAGPL-3.0ライセンス。macOS、Windows、Linux向けインストーラーがあり、READMEはプロジェクトをベータ版と表示しています。',
-          'LaTeX、Typst、Markdownで書けます。Tectonic、Typst、Pandocが組み込まれており、新規プロジェクトは別途TeXを入れなくてもコンパイルできます。',
+          '無料でAGPL-3.0ライセンス（READMEによる）。macOS、Windows、Linux向けインストーラーがあり、READMEはプロジェクトをベータ版と表示しています。',
+          'LaTeX、Typst、Markdownで書けます。READMEによると、Tectonic、Typst、Pandocが組み込まれており、新規プロジェクトは別途TeXを入れなくてもコンパイルできます。PromptQuorumは試していません。',
           'リアルタイム共同編集には、自分または研究室がホストするOleafly Serverが必要です。クラウド同期はDropbox、Google Drive、S3互換ストレージを使えます。',
           'AIは任意です。Claude CodeやCodexなどのエージェント、ホスト型プロバイダー、OpenAI互換エンドポイント、ローカルのOllamaモデルを接続できます。',
           'リポジトリは2026年7月に作成され、バージョン0.5.0は2026年12月20日に公開されました。',
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '研究論文の執筆用ワークスペースと考えてください。本文、PDF、参考文献、バージョン履歴が、パソコン上の1つのアプリにまとまります。AIエージェントに手伝いを頼むこともできますが、必須ではなく、提案された変更はすべて差分として表示されます。',
+            text: '研究論文の執筆用ワークスペースと考えてください。本文、PDF、参考文献、バージョン履歴が、パソコン上の1つのアプリにまとまります。AIエージェントに手伝いを頼むこともできますが、必須ではなく、READMEによると、提案された変更はすべて差分として表示されます。',
           },
         ],
         items: [
@@ -1809,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**提供元によると、文書はディスクに残り、ネットワークは自分が選んだ操作にだけ使われます。PromptQuorumはネットワーク通信を調べておらず、これを確認できません。**',
           'プライバシーのページには、アプリにアカウントは不要でテレメトリーもなく、提供元へ通信しないこと、AI機能は自分のキーを追加するまでオフで、テキストは自分のマシンから選んだプロバイダーへ送られることが書かれています。READMEには、リリースビルドが起動時に更新を確認すると補足され、ほかにネットワークを使うものとして、サーバーとの共有、クラウド同期、文献とDOIの検索、GitHub、ホスト型AIプロバイダー、接続したMCPサーバー、エンジン・パッケージ・テンプレートの任意ダウンロードが挙げられています。',
-          '同じページ（2026年12月23日に読み取りました）には、文書がサーバーに届く必要はなく、厳格なオフラインモードではコンパイラーがネットワークから完全に切り離されると書かれています。READMEのネットワークに関するFAQは「A local model keeps AI traffic on your computer.」で終わっています。PromptQuorumはオフラインモードもローカルモデルに関する記載も試していません。',
+          '同じページ（2026年12月23日に読み取りました）には、文書がサーバーに届く必要はなく、厳格なオフラインモードではコンパイラーがネットワークから完全に切り離されると書かれています。READMEのネットワークに関するFAQは「A local model keeps AI traffic on your computer.」（要旨：ローカルモデルならAIの通信は自分のコンピューター内にとどまる）で終わっています。PromptQuorumはオフラインモードもローカルモデルに関する記載も試していません。',
           'ホスト型AIプロバイダーやクラウドのエージェントを使うと、テキストはそのプロバイダーの規約のもとで送られます。READMEによれば、ローカルのOllamaモデルならAIの通信は自分のパソコン内にとどまります。共同編集サーバーを使う場合、プロジェクトのファイルは自分の組織が運用するサーバーへ送られます。',
           'コードはAGPL-3.0で公開されているため、データの流れは監査できます。Oleafly Serverのセキュリティのページは提供元が書いたもので、計画中の機能は別に記載されています。PromptQuorumは、その安全性の記述や、言及されている第三者レビューを検証していません。',
         ],
@@ -1842,7 +1842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未検証：macOSとWindowsのインストーラーがOSの署名や公証を受けているか、READMEの説明以上にAIエージェントがどう設定されるか。',
           '未検証：IntelのMac、Windows on ARM、古いLinux。第三者サイト2件は、IntelのMacとWindows on ARM向けのネイティブパッケージは載っておらず、Linuxにはglibc 2.39が必要だと書いています。リリースv0.5.0にはx64のDMGとx64のWindowsインストーラーが並び、READMEはglibc 2.35としており、PromptQuorumはこれらを試していません。',
           '未検証：提供元によるテンプレートや同梱スキルの数値と、サーバーのページにあるセキュリティの記述。',
-          '未検証：誰がプロジェクトを運営しているか、どの国に拠点があるか、何人が使っているか。2026年12月23日に読み取った範囲では会社、運営者情報、利用規約のページは見つからず、コントリビューター契約には管理者（Maintainer）の名前はあるものの、会社や国は書かれていません。',
+          '未検証：誰がプロジェクトを運営しているか、どの国に拠点があるか、何人が使っているか。2026年12月23日に読み取った範囲では会社、運営者情報、利用規約のページは見つからず、コントリビューター契約にはメンテナー（Maintainer）の名前はあるものの、会社や国は書かれていません。',
           'コードを提供する前の確認事項：コントリビューター契約により、メンテナーはあなたの貢献を別の条件でライセンスできます（ライセンスに関するFAQを参照）。提供元の文面であり、法的助言ではありません。',
         ],
       },
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'OleaflyのライセンスとContributor Licence Agreementには何が書かれていますか？',
-            a: 'GitHubではリポジトリにAGPL-3.0と表示され、READMEにはAGPL-3.0-or-laterとあります。CONTRIBUTINGのページ（2026年12月23日に読み取りました）には、プルリクエストを開くとContributor Licence Agreementに同意したことになり、契約は「also lets the maintainer license your contribution under other terms」（要旨：メンテナーが貢献を別の条件でライセンスできる）と書かれています。契約はPrajwalS VenkateshmurthyをMaintainerとし、Oleaflyを軸にした商用サービスを築くつもりだと述べ、許諾は取り消せない（irrevocable）もので「any licence terms the Maintainer chooses」を含みます。契約によれば、貢献の著作権は貢献者に残ります。これは提供元の文面であり、PromptQuorumの解釈でも法的助言でもありません。貢献する前に契約を読んでください。',
+            a: 'GitHubではリポジトリにAGPL-3.0と表示され、READMEにはAGPL-3.0-or-laterとあります。CONTRIBUTINGのページ（2026年12月23日に読み取りました）には、プルリクエストを開くとContributor Licence Agreementに同意したことになり、契約は「also lets the maintainer license your contribution under other terms」（要旨：メンテナーが貢献を別の条件でライセンスできる）と書かれています。契約はPrajwalS VenkateshmurthyをMaintainerとし（READMEはPrajwal Murthy、CITATION.cffはPrajwal S. Venkateshmurthyと記載）、Oleaflyを軸にした商用サービスを築くつもりだと述べ、許諾は取り消せない（irrevocable）もので「any licence terms the Maintainer chooses」を含みます。契約によれば、貢献の著作権は貢献者に残ります。これは提供元の文面であり、PromptQuorumの解釈でも法的助言でもありません。貢献する前に契約を読んでください。',
           },
           {
             q: '日本語の文書や日本語のインターフェースに対応していますか？',
@@ -1951,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CONTRIBUTINGのページ](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — コントリビューター契約についての案内。2026年12月23日に読み取りました。',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — 契約の本文。2026年12月23日に読み取りました。',
           '[Preflightガイド](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — プリフライトの判断できること・できないこと。2026年12月23日に読み取りました。',
-          '第三者サイトの紹介ページ：[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly)、[Position Is Everything](https://positioniseverything.net/tools/oleafly)。2026年12月23日に読み取りました。掲載データは2026年9月と10月のものです。ほかの紹介サイト2件はHTTP 403と429を返したため、内容を確認できませんでした。',
+          '第三者サイトの紹介ページ：[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly)、[Position Is Everything](https://positioniseverything.net/tools/oleafly)。2026年12月23日に読み取りました。掲載データは2026年9月と10月のものです。',
         ],
       },
       relatedReading: {
@@ -1980,9 +1980,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Oleafly 0.5.0 是一款免费的桌面编辑器，采用 AGPL-3.0 许可，用于以 LaTeX、Typst 和 Markdown 撰写研究论文。根据其 README，它在你自己的电脑上编译，把每个项目保存在 Git 仓库中，可从 Zotero 引用文献，并让合作者通过你自己托管的服务器共同编辑，还能配合 Claude Code、Codex 等 AI 智能体或本地 Ollama 模型使用。本解读基于官方网站、带发布说明的 GitHub 仓库以及 Oleafly Server 页面，阅读日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。',
     metaDescription:
-      'Oleafly 是免费的 AGPL-3.0 桌面编辑器，支持 LaTeX、Typst 和 Markdown，提供 Git、Zotero、自托管协作和可选 AI 智能体。已确认的内容。',
+      'Oleafly 是免费的 AGPL-3.0 桌面编辑器，支持 LaTeX、Typst 和 Markdown，提供 Git、Zotero、自托管协作和可选 AI 智能体。基于厂商说明，未实测。',
     twitterDescription:
-      'Oleafly：面向 LaTeX、Typst 和 Markdown 论文的免费开源桌面编辑器，提供 Git、Zotero、自托管协作服务器和可选 AI 智能体。测试版。已确认的内容。',
+      'Oleafly：面向 LaTeX、Typst 和 Markdown 论文的免费开源桌面编辑器，提供 Git、Zotero、自托管协作服务器和可选 AI 智能体。测试版。基于厂商说明，未实测。',
     audience:
       '用 LaTeX、Typst 或 Markdown 撰写论文的研究人员和学生，想自建协作服务器的实验室，以及希望在文档编辑器中使用 AI 辅助、又不想注册 Oleafly 账号的人',
     readTime: '阅读约7分钟',
@@ -2006,8 +2006,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly 是在 GitHub 上公开开发的科研写作桌面编辑器。它适合想把源文件、PDF、引用和 Git 历史放在一处的研究人员和学生，AI 只是可选的附加功能。',
         bullets: [
-          '免费，采用 AGPL-3.0 许可；提供 macOS、Windows 和 Linux 安装包；README 把项目标为测试版。',
-          '可写 LaTeX、Typst 和 Markdown；内置 Tectonic、Typst 和 Pandoc，新项目无需另装 TeX 即可编译。',
+          '根据 README，免费并采用 AGPL-3.0 许可；提供 macOS、Windows 和 Linux 安装包；README 把项目标为测试版。',
+          '可写 LaTeX、Typst 和 Markdown；根据 README，内置 Tectonic、Typst 和 Pandoc，新项目无需另装 TeX 即可编译；PromptQuorum 没有测试过。',
           '实时协作需要你或你的实验室托管的 Oleafly Server；云同步可使用 Dropbox、Google Drive 或兼容 S3 的存储。',
           'AI 为可选：可连接 Claude Code、Codex 等智能体、托管服务商、任何兼容 OpenAI 的端点或本地 Ollama 模型。',
           '仓库创建于 2026 年 7 月；0.5.0 版发布于 2026 年 12 月 20 日。',
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '可以把它看作论文写作工作台：正文、PDF、参考文献和版本历史都在你电脑上的同一个应用里。你可以请 AI 智能体帮忙，也可以完全不用，它提出的每项修改都会以差异（diff）的形式显示。',
+            text: '可以把它看作论文写作工作台：正文、PDF、参考文献和版本历史都在你电脑上的同一个应用里。你可以请 AI 智能体帮忙，也可以完全不用，根据 README，它提出的每项修改都会以差异（diff）的形式显示。',
           },
         ],
         items: [
@@ -2135,7 +2135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据厂商称，文档保存在你的磁盘上，网络只用于你选择的操作；PromptQuorum 没有检查网络流量，无法确认这一点。**',
           '隐私页面称，应用无需账号、没有遥测、不会向厂商回传，AI 功能在你添加自己的密钥之前保持关闭，文本从你的电脑发往你选择的服务商。README 补充说，发布版本在启动时会检查更新，并列出了其他使用网络的情形：与你的服务器共享、云同步、文献和 DOI 查询、GitHub、托管 AI 服务商、你连接的 MCP 服务器，以及可选的引擎、软件包和模板下载。',
-          '同一页面（阅读于 2026 年 12 月 23 日）称，文档无需到达服务器，严格的离线模式会让编译器完全不联网。README 的网络常见问题以这句结尾：“A local model keeps AI traffic on your computer.” PromptQuorum 没有测试离线模式，也没有测试本地模型的说法。',
+          '同一页面（阅读于 2026 年 12 月 23 日）称，文档无需到达服务器，严格的离线模式会让编译器完全不联网。README 的网络常见问题以这句结尾：“A local model keeps AI traffic on your computer.”（大意：本地模型会让 AI 流量留在你的电脑上）。PromptQuorum 没有测试离线模式，也没有测试本地模型的说法。',
           '如果你使用托管 AI 服务商或云端智能体，你的文本会按该服务商的条款发送给它；根据 README，本地 Ollama 模型能让 AI 流量留在你的电脑上。如果你使用协作服务器，项目文件会发往你所在组织运行的服务器。',
           '代码采用 AGPL-3.0 许可并公开，因此数据流向可以审计。Oleafly Server 的安全页面由厂商撰写，并把计划中的功能单独列出；PromptQuorum 没有核实其中的安全说法及其提到的独立审查。',
         ],
@@ -2245,7 +2245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Oleafly 采用什么许可证，贡献者协议写了什么？',
-            a: 'GitHub 显示仓库为 AGPL-3.0，README 写的是 AGPL-3.0-or-later。CONTRIBUTING 页面（阅读于 2026 年 12 月 23 日）称，提交拉取请求即表示你同意 Contributor Licence Agreement，且协议“also lets the maintainer license your contribution under other terms”（大意：允许维护者以其他条款授权你的贡献）。协议点名 PrajwalS Venkateshmurthy 为 Maintainer，称他打算围绕 Oleafly 建立商业服务，把授权描述为不可撤销（irrevocable），并涵盖“any licence terms the Maintainer chooses”。按协议，你保留自己贡献的版权。这是厂商的文本，不是 PromptQuorum 的解读，也不构成法律意见；贡献之前请先阅读协议。',
+            a: 'GitHub 显示仓库为 AGPL-3.0，README 写的是 AGPL-3.0-or-later。CONTRIBUTING 页面（阅读于 2026 年 12 月 23 日）称，提交拉取请求即表示你同意 Contributor Licence Agreement，且协议“also lets the maintainer license your contribution under other terms”（大意：允许维护者以其他条款授权你的贡献）。协议点名 PrajwalS Venkateshmurthy 为 Maintainer（README 署名 Prajwal Murthy，CITATION.cff 列为 Prajwal S. Venkateshmurthy），称他打算围绕 Oleafly 建立商业服务，把授权描述为不可撤销（irrevocable），并涵盖“any licence terms the Maintainer chooses”。按协议，你保留自己贡献的版权。这是厂商的文本，不是 PromptQuorum 的解读，也不构成法律意见；贡献之前请先阅读协议。',
           },
           {
             q: 'Oleafly 支持哪些语言？',
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CONTRIBUTING 页面](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — 关于贡献者协议的提示，阅读于 2026 年 12 月 23 日。',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — 协议文本，阅读于 2026 年 12 月 23 日。',
           '[Preflight 指南](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — 预检能判断和不能判断的内容，阅读于 2026 年 12 月 23 日。',
-          '第三方目录页面：[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly) 和 [Position Is Everything](https://positioniseverything.net/tools/oleafly)，阅读于 2026 年 12 月 23 日；其数据标注为 2026 年 9 月和 10 月。另有两个目录网站返回 HTTP 403 和 429，PromptQuorum 无法核实其内容。',
+          '第三方目录页面：[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly) 和 [Position Is Everything](https://positioniseverything.net/tools/oleafly)，阅读于 2026 年 12 月 23 日；其数据标注为 2026 年 9 月和 10 月。',
         ],
       },
       relatedReading: {
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'Oleafly는 LaTeX·Typst·Markdown용 무료 AGPL-3.0 편집기로 Git, Zotero, 자체 호스팅 공동 작업, 선택형 AI 에이전트를 지원합니다.',
     twitterDescription:
-      'Oleafly: LaTeX·Typst·Markdown 논문용 무료 오픈소스 데스크톱 편집기. Git, Zotero, 자체 호스팅 협업 서버, 선택형 AI 에이전트 지원. 베타. 확인된 내용.',
+      'Oleafly: LaTeX·Typst·Markdown 논문용 무료 오픈소스 데스크톱 편집기. Git, Zotero, 자체 호스팅 협업 서버, 선택형 AI 에이전트 지원. 베타. 제작사 설명 기반, 미검증.',
     audience:
       'LaTeX, Typst, Markdown으로 논문이나 학위 논문을 쓰는 연구자와 학생, 자체 협업 서버를 운영하려는 연구실, Oleafly 계정 없이 문서 편집기에서 AI의 도움을 받고 싶은 사람',
     readTime: '7분 읽기',
@@ -2332,8 +2332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly는 GitHub에서 공개 개발되는 연구 글쓰기용 데스크톱 편집기입니다. 소스, PDF, 인용, Git 기록을 한곳에 모으려는 연구자와 학생에게 적합하며, AI는 선택 사항입니다.',
         bullets: [
-          '무료이며 AGPL-3.0 라이선스입니다. macOS, Windows, Linux용 설치 파일이 있고 README는 프로젝트를 베타로 표기합니다.',
-          'LaTeX, Typst, Markdown을 지원합니다. Tectonic, Typst, Pandoc이 내장되어 있어 새 프로젝트는 TeX를 따로 설치하지 않아도 컴파일됩니다.',
+          'README에 따르면 무료이며 AGPL-3.0 라이선스입니다. macOS, Windows, Linux용 설치 파일이 있고 README는 프로젝트를 베타로 표기합니다.',
+          'LaTeX, Typst, Markdown을 지원합니다. README에 따르면 Tectonic, Typst, Pandoc이 내장되어 있어 새 프로젝트는 TeX를 따로 설치하지 않아도 컴파일됩니다. PromptQuorum은 테스트하지 않았습니다.',
           '실시간 공동 작업에는 사용자나 연구실이 호스팅하는 Oleafly Server가 필요하며, 클라우드 동기화는 Dropbox, Google Drive, S3 호환 저장소를 쓸 수 있습니다.',
           'AI는 선택 사항입니다. Claude Code나 Codex 같은 에이전트, 호스팅 제공업체, OpenAI 호환 엔드포인트, 로컬 Ollama 모델을 연결할 수 있습니다.',
           '저장소는 2026년 7월에 만들어졌고 버전 0.5.0은 2026년 12월 20일에 공개되었습니다.',
@@ -2368,7 +2368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '연구 논문을 위한 글쓰기 작업 공간이라고 생각하시면 됩니다. 본문, PDF, 참고문헌, 버전 기록이 컴퓨터의 앱 하나에 모입니다. AI 에이전트에게 도움을 요청할 수 있지만 필수는 아니며, 제안된 모든 변경은 diff로 표시됩니다.',
+            text: '연구 논문을 위한 글쓰기 작업 공간이라고 생각하시면 됩니다. 본문, PDF, 참고문헌, 버전 기록이 컴퓨터의 앱 하나에 모입니다. AI 에이전트에게 도움을 요청할 수 있지만 필수는 아니며, README에 따르면 제안된 모든 변경은 diff로 표시됩니다.',
           },
         ],
         items: [
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**제작사에 따르면 문서는 사용자의 디스크에 남고 네트워크는 사용자가 고른 동작에만 쓰입니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았으므로 이를 확인할 수 없습니다.**',
           '개인정보 페이지는 앱에 계정이 필요 없고 텔레메트리가 없으며 제작사로 연락하지 않는다고, 그리고 AI 기능은 사용자가 자신의 키를 추가하기 전까지 꺼져 있고 텍스트는 사용자의 기기에서 선택한 제공업체로 전달된다고 밝힙니다. README는 릴리스 빌드가 시작할 때 업데이트를 확인한다고 덧붙이며, 그 밖에 네트워크를 쓰는 항목으로 서버와의 공유, 클라우드 동기화, 문헌 및 DOI 조회, GitHub, 호스팅 AI 제공업체, 연결한 MCP 서버, 엔진·패키지·템플릿의 선택적 다운로드를 나열합니다.',
-          '같은 페이지(2026년 12월 23일에 읽음)는 문서가 서버에 닿을 필요가 없으며 엄격한 오프라인 모드에서는 컴파일러가 네트워크에서 완전히 분리된다고 밝힙니다. README의 네트워크 FAQ는 다음 문장으로 끝납니다: "A local model keeps AI traffic on your computer." PromptQuorum은 오프라인 모드와 로컬 모델에 관한 설명을 테스트하지 않았습니다.',
+          '같은 페이지(2026년 12월 23일에 읽음)는 문서가 서버에 닿을 필요가 없으며 엄격한 오프라인 모드에서는 컴파일러가 네트워크에서 완전히 분리된다고 밝힙니다. README의 네트워크 FAQ는 다음 문장으로 끝납니다: "A local model keeps AI traffic on your computer."(요지: 로컬 모델은 AI 트래픽을 사용자의 컴퓨터에 둡니다). PromptQuorum은 오프라인 모드와 로컬 모델에 관한 설명을 테스트하지 않았습니다.',
           '호스팅 AI 제공업체나 클라우드 에이전트를 쓰면 텍스트가 해당 업체의 약관에 따라 그쪽으로 전송됩니다. README에 따르면 로컬 Ollama 모델은 AI 트래픽을 사용자의 컴퓨터 안에 둡니다. 공동 작업 서버를 쓰면 프로젝트 파일이 소속 조직이 운영하는 서버로 전송됩니다.',
           '코드는 AGPL-3.0으로 공개되어 있으므로 데이터 흐름을 감사할 수 있습니다. Oleafly Server 보안 페이지는 제작사가 작성했고 계획 중인 기능을 따로 나열합니다. PromptQuorum은 그 보안 관련 주장과 언급된 독립 검토를 검증하지 않았습니다.',
         ],
@@ -2494,8 +2494,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '미확인: macOS와 Windows 설치 파일이 운영체제 기준으로 서명 또는 공증되었는지, 그리고 README의 설명 이상으로 AI 에이전트가 어떻게 설정되는지.',
           '미확인: Intel Mac, Windows on ARM, 오래된 Linux. 제3자 페이지 두 곳은 Intel Mac과 Windows on ARM용 기본 패키지가 나열되어 있지 않고 Linux에는 glibc 2.39가 필요하다고 설명합니다. v0.5.0 릴리스에는 x64 DMG와 x64 Windows 설치 파일이 있고 README는 glibc 2.35를 명시하며, PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.',
           '미확인: 템플릿과 번들 스킬에 대한 제작사의 수치, 그리고 서버 페이지의 보안 관련 주장.',
-          '미확인: 누가 프로젝트를 운영하는지, 어느 나라에 기반을 두는지, 몇 명이 쓰는지. 2026년 12월 23일에 읽은 범위에서는 회사, 사업자 정보, 이용 약관 페이지를 찾지 못했고, 기여자 계약에는 관리자(Maintainer)의 이름이 있으나 회사나 국가는 적혀 있지 않습니다.',
-          '코드를 기여하기 전 확인할 점: 기여자 계약은 관리자가 귀하의 기여를 다른 조건으로 라이선스하도록 허용합니다(라이선스 FAQ 참조). 제작사의 문구이며 법률 자문이 아닙니다.',
+          '미확인: 누가 프로젝트를 운영하는지, 어느 나라에 기반을 두는지, 몇 명이 쓰는지. 2026년 12월 23일에 읽은 범위에서는 회사, 사업자 정보, 이용 약관 페이지를 찾지 못했고, 기여자 계약에는 메인테이너(Maintainer)의 이름이 있으나 회사나 국가는 적혀 있지 않습니다.',
+          '코드를 기여하기 전 확인할 점: 기여자 계약은 메인테이너가 귀하의 기여를 다른 조건으로 라이선스하도록 허용합니다(라이선스 FAQ 참조). 제작사의 문구이며 법률 자문이 아닙니다.',
         ],
       },
       vsAlternatives: {
@@ -2571,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Oleafly의 라이선스와 기여자 계약에는 무엇이 적혀 있습니까?',
-            a: 'GitHub는 저장소에 AGPL-3.0을 표시하며 README는 AGPL-3.0-or-later라고 적습니다. CONTRIBUTING 페이지(2026년 12월 23일에 읽음)는 풀 리퀘스트를 열면 Contributor Licence Agreement에 동의하는 것이며 계약이 "also lets the maintainer license your contribution under other terms"(요지: 관리자가 기여를 다른 조건으로 라이선스할 수 있음)라고 밝힙니다. 계약은 PrajwalS Venkateshmurthy를 Maintainer로 지목하고, 그가 Oleafly를 중심으로 상용 서비스를 구축할 생각이라고 밝히며, 허여를 철회할 수 없는(irrevocable) 것으로 규정하고 "any licence terms the Maintainer chooses"를 포함합니다. 계약에 따르면 기여의 저작권은 기여자에게 남습니다. 이는 제작사의 문구이며 PromptQuorum의 해석도 법률 자문도 아닙니다. 기여하기 전에 계약을 읽으십시오.',
+            a: 'GitHub는 저장소에 AGPL-3.0을 표시하며 README는 AGPL-3.0-or-later라고 적습니다. CONTRIBUTING 페이지(2026년 12월 23일에 읽음)는 풀 리퀘스트를 열면 Contributor Licence Agreement에 동의하는 것이며 계약이 "also lets the maintainer license your contribution under other terms"(요지: 메인테이너가 기여를 다른 조건으로 라이선스할 수 있음)라고 밝힙니다. 계약은 PrajwalS Venkateshmurthy를 Maintainer로 지목하고(README는 Prajwal Murthy, CITATION.cff는 Prajwal S. Venkateshmurthy로 표기), 그가 Oleafly를 중심으로 상용 서비스를 구축할 생각이라고 밝히며, 허여를 철회할 수 없는(irrevocable) 것으로 규정하고 "any licence terms the Maintainer chooses"를 포함합니다. 계약에 따르면 기여의 저작권은 기여자에게 남습니다. 이는 제작사의 문구이며 PromptQuorum의 해석도 법률 자문도 아닙니다. 기여하기 전에 계약을 읽으십시오.',
           },
           {
             q: '한국어 인터페이스와 한국어 문서를 지원합니까?',
@@ -2585,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LaTeX나 Typst로 논문을 쓰면서 Git, Zotero, 선택형 AI 에이전트를 갖춘 무료 오픈소스 데스크톱 편집기를 원한다면 Oleafly는 살펴볼 만합니다.**',
           '지면상 폭넓게 다루며 개발도 활발합니다. 2026년 12월 20일에 버전 0.5.0, 2026년 12월 22일에 커밋이 있었습니다. AI는 선택 사항이고, README에 따르면 모든 변경은 되돌릴 수 있는 diff로 나타납니다.',
-          '절충점도 분명합니다. 프로젝트는 베타이고 몇 달밖에 되지 않았으며, 회사나 사업자 정보, 이용 약관 페이지는 찾지 못했고, 기여자 계약은 관리자가 기여를 다른 조건으로 라이선스하도록 허용하며(제작사의 문구이며 법률 자문이 아님), 실시간 공동 작업에는 직접 호스팅하는 서버가 필요하며, PromptQuorum은 아무것도 테스트하지 않았습니다. 의존하기 전에 프로젝트 사본으로 먼저 써 보고, 투고할 저널의 템플릿이 컴파일되는지 확인하십시오.',
+          '절충점도 분명합니다. 프로젝트는 베타이고 몇 달밖에 되지 않았으며, 회사나 사업자 정보, 이용 약관 페이지는 찾지 못했고, 기여자 계약은 메인테이너가 기여를 다른 조건으로 라이선스하도록 허용하며(제작사의 문구이며 법률 자문이 아님), 실시간 공동 작업에는 직접 호스팅하는 서버가 필요하며, PromptQuorum은 아무것도 테스트하지 않았습니다. 의존하기 전에 프로젝트 사본으로 먼저 써 보고, 투고할 저널의 템플릿이 컴파일되는지 확인하십시오.',
         ],
       },
       sources: {
@@ -2603,7 +2603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CONTRIBUTING 페이지](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — 기여자 계약 안내, 2026년 12월 23일에 읽음.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — 계약 본문, 2026년 12월 23일에 읽음.',
           '[Preflight 가이드](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — 프리플라이트가 판단할 수 있는 것과 없는 것, 2026년 12월 23일에 읽음.',
-          '제3자 소개 페이지: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly), [Position Is Everything](https://positioniseverything.net/tools/oleafly), 2026년 12월 23일에 읽음. 데이터는 2026년 9월과 10월 것입니다. 다른 소개 사이트 두 곳은 HTTP 403과 429를 반환해 PromptQuorum이 내용을 확인할 수 없었습니다.',
+          '제3자 소개 페이지: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly), [Position Is Everything](https://positioniseverything.net/tools/oleafly), 2026년 12월 23일에 읽음. 데이터는 2026년 9월과 10월 것입니다.',
         ],
       },
       relatedReading: {
@@ -2632,9 +2632,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Oleafly 0.5.0 محرر مكتبي مجاني بترخيص AGPL-3.0 لكتابة الأبحاث العلمية بصيغ LaTeX وTypst وMarkdown. وبحسب ملف README، يجمّع المستند على جهازك، ويحفظ كل مشروع في مستودع Git، ويتيح الاقتباس من Zotero، ويمكّن المؤلفين المشاركين من التحرير معًا عبر خادم تستضيفه بنفسك، ويمكنه العمل مع وكلاء ذكاء اصطناعي مثل Claude Code وCodex أو مع نموذج Ollama محلي. تستند هذه المراجعة إلى الموقع الرسمي ومستودع GitHub مع ملاحظات الإصدار وصفحة Oleafly Server، وقد قُرئت في 23 ديسمبر 2026. لم تختبر PromptQuorum التطبيق عمليًا.',
     metaDescription:
-      'Oleafly محرر مكتبي مجاني بترخيص AGPL-3.0 لصيغ LaTeX وTypst وMarkdown مع Git وZotero وتعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين. ما تم تأكيده.',
+      'Oleafly محرر مكتبي مجاني بترخيص AGPL-3.0 لصيغ LaTeX وTypst وMarkdown مع Git وZotero وتعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين. دون اختبار.',
     twitterDescription:
-      'Oleafly: محرر مكتبي مجاني ومفتوح المصدر لأبحاث LaTeX وTypst وMarkdown مع Git وZotero وخادم تعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين. نسخة تجريبية. ما تم تأكيده.',
+      'Oleafly: محرر مكتبي مجاني ومفتوح المصدر لأبحاث LaTeX وTypst وMarkdown مع Git وZotero وخادم تعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين. نسخة تجريبية. بحسب الجهة المطوِّرة، دون اختبار.',
     audience:
       'الباحثون والطلاب الذين يكتبون الأبحاث أو الرسائل بصيغ LaTeX أو Typst أو Markdown، والمختبرات التي تريد استضافة خادم التعاون الخاص بها، ومن يريد مساعدة الذكاء الاصطناعي في محرر مستندات دون حساب في Oleafly',
     readTime: '7 دقائق للقراءة',
@@ -2658,8 +2658,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer:
           'Oleafly محرر مكتبي للكتابة البحثية يُطوَّر علنًا على GitHub. يناسب الباحثين والطلاب الذين يريدون المصدر وملف PDF والمراجع وسجل Git في مكان واحد، مع الذكاء الاصطناعي كإضافة اختيارية.',
         bullets: [
-          'مجاني بترخيص AGPL-3.0؛ تتوفر مثبّتات لأنظمة macOS وWindows وLinux، ويصف ملف README المشروع بأنه تجريبي.',
-          'يكتب LaTeX وTypst وMarkdown؛ تأتي Tectonic وTypst وPandoc مدمجة، فيُجمَّع المشروع الجديد دون تثبيت TeX منفصل.',
+          'مجاني بترخيص AGPL-3.0 بحسب README؛ تتوفر مثبّتات لأنظمة macOS وWindows وLinux، ويصف ملف README المشروع بأنه تجريبي.',
+          'يكتب LaTeX وTypst وMarkdown؛ بحسب README، تأتي Tectonic وTypst وPandoc مدمجة، فيُجمَّع المشروع الجديد دون تثبيت TeX منفصل؛ ولم تختبر PromptQuorum ذلك.',
           'التعاون المباشر يحتاج إلى Oleafly Server تستضيفه أنت أو مختبرك؛ ويمكن للمزامنة السحابية استخدام Dropbox أو Google Drive أو تخزين متوافق مع S3.',
           'الذكاء الاصطناعي اختياري: صِل وكلاء مثل Claude Code أو Codex، أو مزوّدًا مستضافًا، أو أي نقطة اتصال متوافقة مع OpenAI، أو نموذج Ollama محليًا.',
           'أُنشئ المستودع في يوليو 2026، وصدر الإصدار 0.5.0 في 20 ديسمبر 2026.',
@@ -2694,7 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'تخيّله مساحة كتابة لبحث علمي: النص وملف PDF والمراجع وسجل الإصدارات كلها في تطبيق واحد على جهازك. يمكنك طلب المساعدة من وكيل ذكاء اصطناعي، لكن ذلك ليس إلزاميًا، ويظهر كل تعديل يقترحه على هيئة فروقات (diff).',
+            text: 'تخيّله مساحة كتابة لبحث علمي: النص وملف PDF والمراجع وسجل الإصدارات كلها في تطبيق واحد على جهازك. يمكنك طلب المساعدة من وكيل ذكاء اصطناعي، لكن ذلك ليس إلزاميًا، وبحسب README يظهر كل تعديل يقترحه على هيئة فروقات (diff).',
           },
         ],
         items: [
@@ -2787,7 +2787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب الجهة المطوِّرة، تبقى المستندات على قرصك ولا تُستخدم الشبكة إلا للإجراءات التي تختارها؛ ولم تفحص PromptQuorum حركة الشبكة ولا تستطيع تأكيد ذلك.**',
           'تذكر صفحة الخصوصية أن التطبيق لا يحتاج إلى حساب، وليس فيه قياس عن بُعد، ولا يتصل بالجهة المطوِّرة، وأن ميزات الذكاء الاصطناعي تبقى متوقفة حتى تضيف مفتاحك الخاص، وينتقل النص من جهازك إلى المزوّد الذي اخترته. ويضيف README أن نسخ الإصدار تتحقق من وجود تحديث عند بدء التشغيل، ويسرد ما يستخدم الشبكة أيضًا: المشاركة مع خادمك، والمزامنة السحابية، واستعلامات الأدبيات وDOI، وGitHub، ومزوّدو الذكاء الاصطناعي المستضافون، وخوادم MCP التي تصلها، وتنزيلات اختيارية للمحركات والحزم والقوالب.',
-          'وتقول الصفحة نفسها (قُرئت في 23 ديسمبر 2026) إن المستندات لا يُشترط أن تصل إلى خادم، وإن وضع «عدم الاتصال» الصارم يُبقي المُجمِّع خارج الشبكة تمامًا. وتنتهي الأسئلة الشائعة عن الشبكة في README بالعبارة: «A local model keeps AI traffic on your computer.» لم تختبر PromptQuorum وضع عدم الاتصال ولا ما قيل عن النموذج المحلي.',
+          'وتقول الصفحة نفسها (قُرئت في 23 ديسمبر 2026) إن المستندات لا يُشترط أن تصل إلى خادم، وإن وضع «عدم الاتصال» الصارم يُبقي المُجمِّع خارج الشبكة تمامًا. وتنتهي الأسئلة الشائعة عن الشبكة في README بالعبارة: «A local model keeps AI traffic on your computer.» (مضمونها: النموذج المحلي يُبقي حركة الذكاء الاصطناعي على حاسوبك). لم تختبر PromptQuorum وضع عدم الاتصال ولا ما قيل عن النموذج المحلي.',
           'إذا استخدمت مزوّد ذكاء اصطناعي مستضافًا أو وكيلًا سحابيًا، فإن نصك يذهب إلى ذلك المزوّد وفق شروطه؛ أما نموذج Ollama المحلي فيُبقي حركة الذكاء الاصطناعي على جهازك بحسب README. وإذا استخدمت خادم تعاون، فإن ملفات مشروعك تذهب إلى الخادم الذي تديره مؤسستك.',
           'الشيفرة بترخيص AGPL-3.0 وعلنية، ولذلك يمكن تدقيق تدفق البيانات. صفحة أمان Oleafly Server كتبتها الجهة المطوِّرة وتفصل الميزات المخطط لها؛ ولم تتحقق PromptQuorum من ادعاءات الأمان فيها ولا من المراجعات المستقلة التي تذكرها.',
         ],
@@ -2865,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Oleafly مجاني؟',
-            a: 'بحسب README، نعم: يذكر عبارة "Free forever" بما يشمل التعاون في الوقت الفعلي ومزامنة Git وZotero والذكاء الاصطناعي، والشيفرة بترخيص AGPL-3.0. أما مزودو الذكاء الاصطناعي المستضافون الذين تربطهم به فيحاسبونك بشكل منفصل وفق شروطهم، ويحتاج التعاون المباشر إلى Oleafly Server تستضيفه بنفسك. لم تتحقق PromptQuorum من هذه الادعاءات.',
+            a: 'بحسب README، نعم: يذكر عبارة «Free forever» بما يشمل التعاون في الوقت الفعلي ومزامنة Git وZotero والذكاء الاصطناعي، والشيفرة بترخيص AGPL-3.0. أما مزودو الذكاء الاصطناعي المستضافون الذين تربطهم به فيحاسبونك بشكل منفصل وفق شروطهم، ويحتاج التعاون المباشر إلى Oleafly Server تستضيفه بنفسك. لم تتحقق PromptQuorum من هذه الادعاءات.',
           },
           {
             q: 'ما أنظمة التشغيل التي يدعمها Oleafly؟',
@@ -2889,15 +2889,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Oleafly مستقر بما يكفي لكتابة رسالة علمية؟',
-            a: 'يصنّف README المشروع على أنه تجريبي (beta)، وأُنشئ المستودع في يوليو 2026، والإصدار 0.5.0 بتاريخ 20 ديسمبر 2026، لذا لا تستطيع PromptQuorum الجزم باستقراره. جرّبه أولًا على نسخة من مشروع، وتحقق من أن قالبك يُجمَّع، واحتفظ بنسخة احتياطية من سجل Git.',
+            a: 'يصنّف README المشروع على أنه تجريبي، وأُنشئ المستودع في يوليو 2026، والإصدار 0.5.0 بتاريخ 20 ديسمبر 2026، لذا لا تستطيع PromptQuorum الجزم باستقراره. جرّبه أولًا على نسخة من مشروع، وتحقق من أن قالبك يُجمَّع، واحتفظ بنسخة احتياطية من سجل Git.',
           },
           {
             q: 'من يطوّر Oleafly؟',
-            a: 'يذكر README الاسم Prajwal Murthy والمساهمين، والشيفرة علنية على GitHub. وكان آخر commit في الفرع main في 22 ديسمبر 2026. لم تجد PromptQuorum شركة أو بيانات قانونية أو صفحة شروط، فلا تستطيع القول في أي بلد يقع المشروع.',
+            a: 'يذكر README الاسم Prajwal Murthy والمساهمين، والشيفرة علنية على GitHub. وكان آخر إيداع في الفرع الرئيسي في 22 ديسمبر 2026. لم تجد PromptQuorum شركة أو بيانات قانونية أو صفحة شروط، فلا تستطيع القول في أي بلد يقع المشروع.',
           },
           {
             q: 'ما ترخيص Oleafly، وماذا تقول اتفاقية المساهمة؟',
-            a: 'يعرض GitHub الترخيص AGPL-3.0 للمستودع، ويذكر README الصيغة AGPL-3.0-or-later. وتقول صفحة CONTRIBUTING (قُرئت في 23 ديسمبر 2026) إن فتح طلب سحب يعني موافقتك على Contributor Licence Agreement، وإن الاتفاقية «also lets the maintainer license your contribution under other terms» (مضمونها: تتيح للمشرف ترخيص مساهمتك بشروط أخرى). وتسمّي الاتفاقية PrajwalS Venkateshmurthy مشرفًا (Maintainer)، وتقول إنه ينوي بناء خدمات تجارية حول Oleafly، وتصف المنح بأنه غير قابل للإلغاء (irrevocable) وتشمل «any licence terms the Maintainer chooses». وبحسب الاتفاقية تحتفظ بحقوق المؤلف في مساهمتك. هذا نص الجهة المطوِّرة وليس تفسيرًا من PromptQuorum ولا استشارة قانونية؛ اقرأ الاتفاقية قبل أن تساهم.',
+            a: 'يعرض GitHub الترخيص AGPL-3.0 للمستودع، ويذكر README الصيغة AGPL-3.0-or-later. وتقول صفحة CONTRIBUTING (قُرئت في 23 ديسمبر 2026) إن فتح طلب سحب يعني موافقتك على Contributor Licence Agreement، وإن الاتفاقية «also lets the maintainer license your contribution under other terms» (مضمونها: تتيح للمشرف ترخيص مساهمتك بشروط أخرى). وتسمّي الاتفاقية PrajwalS Venkateshmurthy مشرفًا (Maintainer؛ يذكر README الاسم Prajwal Murthy ويذكر CITATION.cff الاسم Prajwal S. Venkateshmurthy)، وتقول إنه ينوي بناء خدمات تجارية حول Oleafly، وتصف المنح بأنه غير قابل للإلغاء (irrevocable) وتشمل «any licence terms the Maintainer chooses». وبحسب الاتفاقية تحتفظ بحقوق المؤلف في مساهمتك. هذا نص الجهة المطوِّرة وليس تفسيرًا من PromptQuorum ولا استشارة قانونية؛ اقرأ الاتفاقية قبل أن تساهم.',
           },
           {
             q: 'ما اللغات التي يدعمها Oleafly؟',
@@ -2929,7 +2929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[صفحة CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — إشعار اتفاقية المساهمة، قُرئت في 23 ديسمبر 2026.',
           '[Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — نص الاتفاقية، قُرئ في 23 ديسمبر 2026.',
           '[دليل Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — ما تستطيع الفحوص المسبقة الحكم عليه وما لا تستطيع، قُرئ في 23 ديسمبر 2026.',
-          'صفحات من جهات خارجية: [TechBloat](https://techbloat.com/software/oleafly) و[TechYorker](https://techyorker.com/products/oleafly) و[Position Is Everything](https://positioniseverything.net/tools/oleafly)، قُرئت في 23 ديسمبر 2026؛ وبياناتها مؤرخة في سبتمبر وأكتوبر 2026. وأعاد موقعان آخران للقوائم الرمزين HTTP 403 وHTTP 429، لذلك لم تستطع PromptQuorum التحقق مما يقولانه.',
+          'صفحات من جهات خارجية: [TechBloat](https://techbloat.com/software/oleafly) و[TechYorker](https://techyorker.com/products/oleafly) و[Position Is Everything](https://positioniseverything.net/tools/oleafly)، قُرئت في 23 ديسمبر 2026؛ وبياناتها مؤرخة في سبتمبر وأكتوبر 2026.',
         ],
       },
       relatedReading: {
