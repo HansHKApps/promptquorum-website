@@ -1751,8 +1751,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Das hängt davon ab, was Ihnen bei Piper fehlt. Für Voice Cloning: XTTS v2 (17 Sprachen, nicht-kommerzielle Lizenz, GPU empfohlen). Für ein kleines kostenloses Modell mit 54 festen Stimmen in 8 Sprachen unter der freizügigen Apache-2.0-Lizenz: Kokoro-82M, dessen offizielles Repository allerdings seit dem 6. August 2025 nicht aktualisiert wurde (GitHub, gelesen am 23. Dezember 2026). Für einen gemanagten Dienst mit Cloning und 90+ Sprachen: ElevenLabs. Chatterbox steht unter MIT-Lizenz, doch sein Repository schreibt: „Chatterbox is retired research and is no longer maintained“.'
           },
           {
-            q: 'Welche lokale TTS hat deutsche, japanische oder koreanische Stimmen?',
-            a: 'Gelesen am 23. Dezember 2026: Die Stimmliste von Piper nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP; die Stimme braucht Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält keine deutschen oder koreanischen Stimmen.'
+            q: 'Welche Piper-Sprachmodelle und lokalen TTS-Stimmen gibt es für Deutsch, Japanisch oder Koreanisch?',
+            a: 'Gelesen am 23. Dezember 2026: Die Liste der Piper-Sprachmodelle (Stimmen) nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP; die Stimme braucht Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält keine deutschen oder koreanischen Stimmen.'
           },
           {
             q: 'Ist Piper schnell genug für einen Echtzeit-Sprachagenten?',
@@ -2109,10 +2109,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           '@type': 'Question',
-          'name': 'Welche lokale TTS hat deutsche, japanische oder koreanische Stimmen?',
+          'name': 'Welche Piper-Sprachmodelle und lokalen TTS-Stimmen gibt es für Deutsch, Japanisch oder Koreanisch?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Gelesen am 23. Dezember 2026: Die Stimmliste von Piper nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP; die Stimme braucht Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält keine deutschen oder koreanischen Stimmen.'
+            'text': 'Gelesen am 23. Dezember 2026: Die Liste der Piper-Sprachmodelle (Stimmen) nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP; die Stimme braucht Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält keine deutschen oder koreanischen Stimmen.'
           }
         },
         {
