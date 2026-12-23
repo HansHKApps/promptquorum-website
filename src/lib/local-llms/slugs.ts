@@ -189,7 +189,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-llm-lgpd-compliance-brazil-2026':        'local-llm-lgpd-compliance-brazil-2026',
   'best-local-llms-portuguese-language-2026':     'best-local-llms-portuguese-language-2026',
   // DeepSeek Series 2026-06-19
-  'best-local-reasoning-model-deepseek-r1-2026':  'best-local-reasoning-model-deepseek-r1-2026',
+  'best-local-reasoning-model-deepseek-r1':  'best-local-reasoning-model-deepseek-r1',
   'deepseek-local-china-data-privacy-2026':       'deepseek-local-china-data-privacy-2026',
   // Dev-tool comparison sprint 2026-08-27
   'best-llm-api-gateway':                    'best-llm-api-gateway-2026',

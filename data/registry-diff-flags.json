@@ -61,7 +61,7 @@
       "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
       "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
       "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-      "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts",
+      "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
       "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
       "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
     ]
@@ -748,7 +748,7 @@
     "notes": "Alias entry (company-prefixed spelling, matches this site's convention) for the same model registered bare as 'o1-mini'.",
     "fileCount": 1,
     "files": [
-      "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+      "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
     ]
   },
   {

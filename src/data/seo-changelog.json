@@ -127727,6 +127727,207 @@
     "deployedAt": null
   },
   {
+    "id": "47b73704-9e68-4196-9199-4cd9395fe113",
+    "slug": "/power-local-llm/local-llm-images-video-compared",
+    "date": "2026-12-23T02:21:09.241Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local Image, Video & Vision Tools Compared 2026",
+        "new": "Local AI Image, Video & Vision Tools Compared 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Compare {IV_TOTAL} local image tools side by side: image and video generation (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI and more) and vision and OCR models. Licenses, platforms, inpainting, extensions, API and more, from official documentation.",
+        "new": "Compare {IV_TOTAL} local image tools by job: image and video generation (ComfyUI, Fooocus, Draw Things) or vision, OCR and photo apps. Licenses, platforms, video."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 이미지·영상·비전 도구 비교 2026",
+        "new": "로컬 이미지 모델·영상 모델·비전 도구 비교 2026"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカル画像・動画・ビジョンツール比較2026",
+        "new": "ローカルLLMの画像・動画生成・ビジョンツール比較2026"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地图像、视频与视觉工具对比2026",
+        "new": "本地AI图像、视频与视觉工具对比2026:许可证、平台"
+      }
+    ],
+    "reason": "Full refresh: video-models section (licences, VRAM from model cards), derived licence/price/maintenance lists, hybrid-run caveat, read-form dates; titles/metas adapted to GSC queries",
+    "queries": [
+      "best local image to video model",
+      "로컬 이미지 모델",
+      "로컬 영상 모델",
+      "lokale llm bildgenerierung",
+      "ローカルllm 画像生成"
+    ],
+    "baseline": {
+      "position": 8.44,
+      "impressions": 1947,
+      "clicks": 29,
+      "ctr": 0.014894709809964048,
+      "period": "28d 2026-11-26 to 2026-12-23, all 9 locale URLs"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27af7c46-6995-4a4d-a4e1-8604986e1b7f",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1",
+    "date": "2026-12-23T02:05:51.182Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "The 6 DeepSeek-R1 distills ranked for local reasoning — which fits your GPU, published AIME 2024 scores, and the best small distill (R1-0528-Qwen3-8B).",
+        "new": "DeepSeek-R1 distills ranked by the VRAM they need: 7B on 8 GB, 14B on 16 GB, 32B on 24 GB. Benchmark scores from DeepSeek, Ollama commands and GPU prices."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: ranking criterion stated, DeepSeek-published benchmark table (AIME/MATH-500/GPQA/LiveCodeBench) for all distills plus 0528-Qwen3-8B and Qwen3 reference rows, Open-R1 re-run note, Ollama context defaults and KV-cache sizes, dated used-GPU prices, Qwen3, JA/KO fine-tune and LM Studio FAQs; GSC EN 28d: 9 clicks, 5440 impr, pos 8.3, top queries are 7B benchmark queries with 0 clicks (5844 impr at pos 7.5/6.9)",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e1638ffe-7158-4b06-8cbb-14d7a272fad6",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1",
+    "date": "2026-12-23T02:05:51.310Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "The best local reasoning model for most people in 2026 is DeepSeek-R1-Distill-Qwen-14B ... (about 120-word lead with status paragraph)",
+        "new": "PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context: 7B/8B on 8 GB, 14B on 16 GB, 32B on 24 GB, 70B on 48 GB, the last two with a shortened context. Scores are DeepSeek's, not PromptQuorum tests."
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local Reasoning Model 2026: DeepSeek-R1 Ranked",
+        "new": "Best Local Reasoning Model 2026: DeepSeek-R1 by VRAM Fit"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead answer shortened to 47 words (criterion first), status paragraph removed",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c0707ee9-99d6-4187-810b-d1ceffb9f1c8",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1",
+    "date": "2026-12-23T02:05:51.435Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "15 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQs on R1 distill vs Qwen3, JA/KO fine-tunes, LM Studio; benchmark table replaces placeholder table",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f76ff174-38aa-4969-b52a-0a22c46126ab",
+    "slug": "/power-local-llm/kokoro-vs-elevenlabs",
+    "date": "2026-12-23T02:32:02.394Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kokoro is a free, Apache-2.0 local TTS model (82M parameters, 54 voices, 8 languages). ElevenLabs is paid cloud with cloning and 90+ languages. Compared.",
+        "new": "Kokoro is free under Apache 2.0 (82M parameters, 54 voices). ElevenLabs is paid cloud; it lists on-premise and on-device as enterprise early access."
+      },
+      {
+        "field": "seoTitle-ja",
+        "old": "Kokoro vs ElevenLabs:無料ローカルTTS比較",
+        "new": "Kokoro vs ElevenLabs:無料とローカル比較"
+      }
+    ],
+    "reason": "Batch-4 full refresh: enterprise ElevenLabs local deployment, language coverage, new Kokoro voices and ElevenLabs local sections, FAQ 17 per locale",
+    "queries": [
+      "kokoro vs elevenlabs",
+      "is kokoro free",
+      "elevenlabs vs kokoro",
+      "elevenlabs local",
+      "elevenlabs local model",
+      "is kokoro tts free for commercial use",
+      "elevenlabs ローカル"
+    ],
+    "baseline": {
+      "position": 8.15,
+      "impressions": 1749,
+      "clicks": 11,
+      "ctr": 0.006289308176100629,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9131fe33-8ea7-43c5-9e23-982b143d500b",
+    "slug": "/prompt-bites/best-frontend-for-ollama",
+    "date": "2026-12-23T03:02:00.214Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Open WebUI is our top Ollama frontend pick: free, with RAG, on Linux and Windows. Jan, Chatbox and Page Assist need no Docker; SillyTavern suits roleplay.",
+        "new": "PromptQuorum's default Ollama web UI pick is Open WebUI: free to self-host, with RAG. Jan, Chatbox, Page Assist need no Docker; SillyTavern: roleplay."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new lead answer, 8-frontend table, licence clause, Open WebUI Desktop, Sources, 403 and no-connection FAQ, we/our removed from meta; GSC EN 28d: 16 clicks, 1262 impr, pos 6.26; top queries ollama frontend, best ollama frontend, ollama frontend linux, ollama front end",
+    "queries": [
+      "ollama frontend",
+      "best ollama frontend",
+      "ollama frontend linux",
+      "ollama front end",
+      "ollama frontends",
+      "best ui for ollama"
+    ],
+    "baseline": {
+      "position": 6.26,
+      "impressions": 1262,
+      "clicks": 16,
+      "ctr": 0.012678288431061807,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "c52bd058-26e1-4093-8085-31d4b06e9da0",
     "slug": "/power-local-llm/stirling-pdf-review",
     "date": "2026-12-23T03:08:41.218Z",
