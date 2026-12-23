@@ -136,6 +136,7 @@ import { article as a_kotaemon_review } from './articles/kotaemon-review'
 import { article as a_videolingo_review } from './articles/videolingo-review'
 import { article as a_witsy_review } from './articles/witsy-review'
 import { article as a_aloe_scribe_review } from './articles/aloe-scribe-review'
+import { article as a_synfu_review } from './articles/synfu-review'
 import { article as a_voicely_review } from './articles/voicely-review'
 import { article as a_vow_ask_your_files_review } from './articles/vow-ask-your-files-review'
 import { article as a_indie_ingenuity_compass_review } from './articles/indie-ingenuity-compass-review'
@@ -1078,6 +1079,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'videolingo-review': a_videolingo_review,
   'witsy-review': a_witsy_review,
   'aloe-scribe-review': a_aloe_scribe_review,
+  'synfu-review': a_synfu_review,
   'voicely-review': a_voicely_review,
   'vow-ask-your-files-review': a_vow_ask_your_files_review,
   'indie-ingenuity-compass-review': a_indie_ingenuity_compass_review,
