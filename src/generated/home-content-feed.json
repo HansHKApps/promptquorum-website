@@ -71930,7 +71930,7 @@
   {
     "lang": "en",
     "title": "Wren AI Review: Open-Source Semantic Layer for AI Agents",
-    "excerpt": "Wren AI is an Apache-2.0 open-core semantic layer with a CLI and MCP server that lets your own AI agents query 20+ data sources; the chat app is legacy.",
+    "excerpt": "Per its README, Wren AI is an Apache-2.0 semantic layer with a CLI and MCP server that lets your own AI agents query 20+ sources; the chat app is legacy.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/power-local-llm/wren-ai-review",
@@ -71939,7 +71939,7 @@
   {
     "lang": "de",
     "title": "Wren AI im Test: Open-Source-Semantikebene für KI-Agenten",
-    "excerpt": "Wren AI ist eine Open-Core-Semantikebene (Apache-2.0) mit CLI und MCP-Server, über die KI-Agenten 20+ Datenquellen abfragen; die Chat-App ist veraltet.",
+    "excerpt": "Laut README ist Wren AI eine Apache-2.0-Semantikebene mit CLI und MCP-Server, über die Ihre KI-Agenten 20+ Datenquellen abfragen; die Chat-App ist veraltet.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/de/power-local-llm/wren-ai-review",
@@ -71948,7 +71948,7 @@
   {
     "lang": "fr",
     "title": "Wren AI : couche sémantique open source pour agents IA",
-    "excerpt": "Wren AI est une couche sémantique open core (Apache-2.0) avec CLI et serveur MCP pour que vos agents interrogent 20+ sources ; l’appli chat est ancienne.",
+    "excerpt": "D’après son README, Wren AI est une couche sémantique Apache-2.0 avec CLI et serveur MCP pour que vos agents interrogent 20+ sources ; l’appli chat est ancienne.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/fr/power-local-llm/wren-ai-review",
@@ -71957,7 +71957,7 @@
   {
     "lang": "ja",
     "title": "Wren AIレビュー：AIエージェント向けオープンソースのセマンティックレイヤー",
-    "excerpt": "Wren AIはApache-2.0のオープンコア型セマンティックレイヤーで、CLIとMCPサーバーにより自分のAIエージェントが20以上のデータソースへ問い合わせます。旧チャットアプリは更新終了です。",
+    "excerpt": "READMEによると、Wren AIはApache-2.0のセマンティックレイヤーで、CLIとMCPサーバーにより自分のAIエージェントが20以上のデータソースへ問い合わせます。旧チャットアプリは更新終了です。",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ja/power-local-llm/wren-ai-review",
@@ -71966,7 +71966,7 @@
   {
     "lang": "zh",
     "title": "Wren AI 评测：面向 AI 智能体的开源语义层",
-    "excerpt": "Wren AI 是 Apache-2.0 的开放核心语义层，带 CLI 和 MCP 服务器，让你自己的 AI 智能体查询 20 多个数据源；旧的聊天应用已停止更新。",
+    "excerpt": "据其 README，Wren AI 是 Apache-2.0 的语义层，带 CLI 和 MCP 服务器，让你自己的 AI 智能体查询 20 多个数据源；旧的聊天应用已停止更新。",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/zh/power-local-llm/wren-ai-review",
@@ -71975,7 +71975,7 @@
   {
     "lang": "es",
     "title": "Wren AI: capa semántica de código abierto para agentes de IA",
-    "excerpt": "Wren AI es una capa semántica open core (Apache-2.0) con CLI y servidor MCP para que tus agentes de IA consulten 20+ fuentes; la app de chat es heredada.",
+    "excerpt": "Según su README, Wren AI es una capa semántica Apache-2.0 con CLI y servidor MCP para que tus agentes de IA consulten 20+ fuentes; la app de chat es heredada.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/es/power-local-llm/wren-ai-review",
@@ -71984,7 +71984,7 @@
   {
     "lang": "pt",
     "title": "Wren AI: camada semântica de código aberto para agentes de IA",
-    "excerpt": "O Wren AI é uma camada semântica open core (Apache-2.0) com CLI e servidor MCP para seus agentes de IA consultarem 20+ fontes; o app de chat é legado.",
+    "excerpt": "Segundo o README, o Wren AI é uma camada semântica Apache-2.0 com CLI e servidor MCP para seus agentes de IA consultarem 20+ fontes; o app de chat é legado.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/pt/power-local-llm/wren-ai-review",
@@ -71993,7 +71993,7 @@
   {
     "lang": "ar",
     "title": "مراجعة Wren AI: طبقة دلالية مفتوحة المصدر لوكلاء الذكاء الاصطناعي",
-    "excerpt": "Wren AI طبقة دلالية بنواة مفتوحة برخصة Apache-2.0 مع CLI وخادم MCP تتيح لوكلاء الذكاء الاصطناعي لديك الاستعلام من أكثر من 20 مصدرًا؛ وتطبيق المحادثة قديم.",
+    "excerpt": "وفق ملف README، Wren AI طبقة دلالية برخصة Apache-2.0 مع CLI وخادم MCP تتيح لوكلاء الذكاء الاصطناعي لديك الاستعلام من أكثر من 20 مصدرًا؛ وتطبيق المحادثة قديم.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ar/power-local-llm/wren-ai-review",
@@ -72002,7 +72002,7 @@
   {
     "lang": "ko",
     "title": "Wren AI 리뷰: AI 에이전트용 오픈소스 시맨틱 레이어",
-    "excerpt": "Wren AI는 Apache-2.0 오픈 코어 시맨틱 레이어로, CLI와 MCP 서버로 내 AI 에이전트가 20개 이상의 데이터 소스를 조회합니다. 예전 채팅 앱은 종료되었습니다.",
+    "excerpt": "README에 따르면 Wren AI는 Apache-2.0 시맨틱 레이어로, CLI와 MCP 서버로 내 AI 에이전트가 20개 이상의 데이터 소스를 조회합니다. 예전 채팅 앱은 종료되었습니다.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/wren-ai-review",
