@@ -35,14 +35,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'People who already use a cloud coding-agent subscription (Claude Code, Codex) and want one free desktop app to schedule recurring agent tasks, message agents through IM channels, and hand work between their own computers, plus anyone comparing desktop agent workbenches',
     primaryTerm: 'MyAgents',
     title: 'MyAgents Review: Desktop Agent Workbench and Task System',
     seoTitle: 'MyAgents Review: Desktop Agent Workbench & Tasks',
     intro: 'MyAgents ([myagents.io](https://myagents.io), source code at [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)) is a free, open-source (Apache-2.0), local-first desktop app for macOS and Windows that bills itself as an "Agent workbench and task system." It runs agent sessions through runtimes such as the built-in Claude Agent SDK, a built-in "DeepSeek Harness," and a managed Codex runtime, authenticated with a cloud AI subscription or a user\'s own API key; schedules recurring or condition-triggered agent tasks; connects agents to messaging apps like Feishu, DingTalk, and Telegram; and lets a user link their own computers into a peer-to-peer "AgentNet" so an agent on one machine can hand work to another. This review covers what MyAgents actually does, how its runtimes, tasks, and AgentNet work, its privacy and data-handling claims, its license and pricing, and where it sits next to other desktop agent tools.',
-    metaDescription: 'MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links computers via AgentNet.',
+    metaDescription: 'MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links PCs.',
     readTime: '9 min read',
     targetKeywords: [
       'MyAgents review',
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Get MyAgents',
-        content: '**MyAgents installs with a single downloaded installer on both supported operating systems** — a DMG on macOS and an EXE installer on Windows — per the v0.6.1 release assets, checked 2026-12-12.',
+        content: '**MyAgents installs with a single downloaded installer on both supported operating systems** — a DMG on macOS and an EXE installer on Windows — per the v0.6.1 release assets, read on 12 December 2026.',
         columns: ['Platform', 'How to get it'],
         rows: [
           { 'Platform': 'macOS (Apple Silicon or Intel)', 'How to get it': 'DMG from [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'Website', 'How to get it': '[myagents.io](https://myagents.io)' },
           { 'Platform': 'Source code (GitHub)', 'How to get it': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'The current version is **0.6.1**, per [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), checked 2026-12-12. No separate privacy-policy, terms, or company page distinct from the main site was found as of this check — see Privacy and Data Handling below.',
+        note: 'The current version is **0.6.1**, per [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), read on 12 December 2026. No separate privacy-policy, terms, or company page distinct from the main site was found as of that read — see Privacy and Data Handling below.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents vs. Other Desktop Agent Tools',
         content: 'MyAgents is one of several desktop tools built around running an AI agent rather than a plain chat window. Here is how it compares to others in the same general agent-workbench and orchestration segment — see the [Local AI Directory](/directory) for the full catalog.',
         items: [
-          '**[Askimo](https://askimo.chat)** — an AGPL-3.0, open-source desktop chat client for macOS, Windows, and Linux that also launches an external coding-agent CLI (Claude Code, Codex CLI, Antigravity CLI) as a subprocess, but is built first as a multi-provider chat client with RAG over a user\'s own files and a built-in local model option; MyAgents has no chat-client or RAG layer and no built-in local model, but adds task scheduling, IM-channel connections, and cross-device AgentNet that Askimo does not have. See the [Askimo review](/power-local-llm/askimo-review).',
+          '**[Askimo](https://askimo.chat)** — an AGPL-3.0, open-source desktop chat client for macOS, Windows, and Linux that also launches an external coding-agent CLI (Claude Code, Codex CLI, Antigravity CLI) as a subprocess, but is built first as a multi-provider chat client with RAG over a user\'s own files and a built-in local model option; MyAgents has no chat-client or RAG layer and no built-in local model, but adds task scheduling, IM-channel connections, and cross-device AgentNet; PromptQuorum did not find these three features in the Askimo documentation read on 23 December 2026. See the [Askimo review](/power-local-llm/askimo-review).',
           '**[Goose](https://block.github.io/goose/)** — an open-source, Linux Foundation-governed AI agent for coding, automation, and workflows that markets itself as local-first and supports a documented local-model path alongside cloud providers; unlike MyAgents, Goose does not ship a built-in task scheduler, IM-channel integrations, or a cross-device agent network. See the [Goose review](/power-local-llm/goose-review).',
           '**[CrewAI](https://www.crewai.com)** — an open-source Python framework for defining and orchestrating teams of AI agents in code, aimed at developers building multi-agent systems rather than at a GUI for day-to-day agent use; MyAgents is a desktop GUI with no coding required, at the cost of the fine-grained programmatic control CrewAI offers. See the [CrewAI review](/power-local-llm/crewai-review).',
         ],
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README (English)', description: 'Official English translation describing the workbench, runtimes, Task system, Channel IM, AgentNet, and Space features.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents Providers, Models, and Runtimes Guide', description: 'Bundled in-app documentation listing supported providers (Anthropic, Codex, Grok/xAI, Google Antigravity, generic API-key) and runtimes (Claude Agent SDK, DeepSeek Harness, system CLIs).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents Licensing Overview', description: 'Explains the Apache-2.0 license, third-party materials and trademark limits.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Confirms the current version (0.6.1), release assets per platform, and release history, checked 2026-12-12.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Confirms the current version (0.6.1), release assets per platform, and release history, read on 12 December 2026.' },
         ],
       },
       relatedReading: {
@@ -237,14 +237,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Menschen, die bereits ein Cloud-Abonnement für einen Coding-Agenten (Claude Code, Codex) nutzen und eine kostenlose Desktop-App möchten, um wiederkehrende Agenten-Aufgaben zu planen, Agenten über IM-Kanäle zu erreichen und Arbeit zwischen eigenen Computern zu übergeben, sowie alle, die Desktop-Agenten-Arbeitsbereiche vergleichen',
     primaryTerm: 'MyAgents',
-    title: 'MyAgents Review: Desktop-Agenten-Arbeitsbereich und Aufgabensystem',
-    seoTitle: 'MyAgents Review: Desktop-Agenten & Aufgaben',
+    title: 'MyAgents Rezension: Desktop-Agenten-Arbeitsbereich und Aufgabensystem',
+    seoTitle: 'MyAgents Rezension: Desktop-Agenten und Aufgabensystem',
     intro: 'MyAgents ([myagents.io](https://myagents.io), Quellcode unter [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)) ist eine kostenlose, quelloffene (Apache-2.0), local-first Desktop-App für macOS und Windows, die sich selbst als „Agent-Arbeitsbereich und Aufgabensystem" bezeichnet. Sie führt Agenten-Sitzungen über Runtimes wie das integrierte Claude Agent SDK, eine integrierte „DeepSeek Harness" und eine verwaltete Codex-Runtime aus, authentifiziert über ein Cloud-KI-Abonnement oder einen eigenen API-Schlüssel; plant wiederkehrende oder bedingungsgesteuerte Agenten-Aufgaben; verbindet Agenten mit Messaging-Apps wie Feishu, DingTalk und Telegram; und erlaubt es, eigene Computer zu einem Peer-to-Peer-„AgentNet" zu verbinden, sodass ein Agent auf einem Rechner Arbeit an einen anderen übergeben kann. Diese Review behandelt, was MyAgents tatsächlich tut, wie Runtimes, Aufgaben und AgentNet funktionieren, die Datenschutzaussagen, Lizenz und Preise, und wie es im Vergleich zu anderen Desktop-Agenten-Tools steht.',
-    metaDescription: 'MyAgents Review: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Arbeitsbereich für macOS und Windows. Führt Claude Agent SDK und Codex aus, plant Aufgaben, verbindet Computer über AgentNet.',
+    metaDescription: 'MyAgents Rezension: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Workbench für macOS und Windows. Claude Agent SDK, Codex, Aufgaben, AgentNet.',
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
       'MyAgents Review',
@@ -325,7 +325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'MyAgents bekommen',
-        content: '**MyAgents wird auf beiden unterstützten Betriebssystemen mit einem einzigen heruntergeladenen Installer installiert** — einer DMG unter macOS und einem EXE-Installer unter Windows, laut den v0.6.1-Release-Assets, geprüft am 12.12.2026.',
+        content: '**MyAgents wird auf beiden unterstützten Betriebssystemen mit einem einzigen heruntergeladenen Installer installiert** — einer DMG unter macOS und einem EXE-Installer unter Windows, laut den v0.6.1-Release-Assets, gelesen am 12. Dezember 2026.',
         columns: ['Plattform', 'So bekommen Sie es'],
         rows: [
           { 'Plattform': 'macOS (Apple Silicon oder Intel)', 'So bekommen Sie es': 'DMG aus den [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'Website', 'So bekommen Sie es': '[myagents.io](https://myagents.io)' },
           { 'Plattform': 'Quellcode (GitHub)', 'So bekommen Sie es': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'Die aktuelle Version ist **0.6.1**, laut [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), geprüft am 12.12.2026. Zum Zeitpunkt dieser Prüfung wurde keine eigene Datenschutzerklärung, keine Nutzungsbedingungen und keine Firmenseite getrennt von der Hauptseite gefunden — siehe Datenschutz und Datenverarbeitung unten.',
+        note: 'Die aktuelle Version ist **0.6.1**, laut [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), gelesen am 12. Dezember 2026. Zum Zeitpunkt dieser Lektüre wurde keine eigene Datenschutzerklärung, keine Nutzungsbedingungen und keine Firmenseite getrennt von der Hauptseite gefunden — siehe Datenschutz und Datenverarbeitung unten.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents im Vergleich zu anderen Desktop-Agenten-Tools',
         content: 'MyAgents ist eines von mehreren Desktop-Tools, die darauf aufgebaut sind, einen KI-Agenten auszuführen, statt nur ein Chat-Fenster zu bieten. So schneidet es im Vergleich zu anderen im selben Segment allgemeiner Agenten-Arbeitsbereiche und Orchestrierung ab — siehe das [Local AI Directory](/de/directory) für den vollständigen Katalog.',
         items: [
-          '**[Askimo](https://askimo.chat)** — ein quelloffener (AGPL-3.0) Desktop-Chat-Client für macOS, Windows und Linux, der ebenfalls eine externe Coding-Agenten-CLI (Claude Code, Codex CLI, Antigravity CLI) als Subprozess startet, aber zuerst als Multi-Provider-Chat-Client mit RAG über eigene Dateien und einer integrierten lokalen Modell-Option gebaut ist; MyAgents hat keine Chat-Client- oder RAG-Schicht und kein integriertes lokales Modell, fügt aber Aufgabenplanung, IM-Kanal-Verbindungen und geräteübergreifendes AgentNet hinzu, die Askimo nicht hat. Siehe die [Askimo-Review](/de/power-local-llm/askimo-review).',
+          '**[Askimo](https://askimo.chat)** — ein quelloffener (AGPL-3.0) Desktop-Chat-Client für macOS, Windows und Linux, der ebenfalls eine externe Coding-Agenten-CLI (Claude Code, Codex CLI, Antigravity CLI) als Subprozess startet, aber zuerst als Multi-Provider-Chat-Client mit RAG über eigene Dateien und einer integrierten lokalen Modell-Option gebaut ist; MyAgents hat keine Chat-Client- oder RAG-Schicht und kein integriertes lokales Modell, fügt aber Aufgabenplanung, IM-Kanal-Verbindungen und geräteübergreifendes AgentNet hinzu; PromptQuorum fand diese drei Funktionen nicht in der Askimo-Dokumentation (gelesen am 23. Dezember 2026). Siehe die [Askimo-Review](/de/power-local-llm/askimo-review).',
           '**[Goose](https://block.github.io/goose/)** — ein quelloffener, von der Linux Foundation getragener KI-Agent für Coding, Automatisierung und Workflows, der sich selbst als local-first vermarktet und einen dokumentierten lokalen Modellweg neben Cloud-Anbietern unterstützt; anders als MyAgents liefert Goose keinen integrierten Aufgabenplaner, keine IM-Kanal-Integrationen und kein geräteübergreifendes Agentennetzwerk. Siehe die [Goose-Review](/de/power-local-llm/goose-review).',
           '**[CrewAI](https://www.crewai.com)** — ein quelloffenes Python-Framework zum Definieren und Orchestrieren von Teams von KI-Agenten im Code, gedacht für Entwickler, die Multi-Agenten-Systeme bauen, statt für eine grafische Oberfläche für den täglichen Agenteneinsatz; MyAgents ist eine Desktop-GUI ohne nötigen Code, zum Preis der feingranularen programmatischen Kontrolle, die CrewAI bietet. Siehe die [CrewAI-Review](/de/power-local-llm/crewai-review).',
         ],
@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README (Englisch)', description: 'Offizielle englische Übersetzung, die den Arbeitsbereich, Runtimes, das Aufgabensystem, Channel-IM, AgentNet und Space-Funktionen beschreibt.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents-Leitfaden zu Providern, Modellen und Runtimes', description: 'Mitgelieferte In-App-Dokumentation mit unterstützten Providern (Anthropic, Codex, Grok/xAI, Google Antigravity, generischer API-Schlüssel) und Runtimes (Claude Agent SDK, DeepSeek Harness, System-CLIs).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents-Lizenzübersicht', description: 'Erläutert die Apache-2.0-Lizenz, Drittkomponenten und Markenrechte.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Bestätigt die aktuelle Version (0.6.1), die Release-Assets pro Plattform und die Release-Historie, geprüft am 12.12.2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Bestätigt die aktuelle Version (0.6.1), die Release-Assets pro Plattform und die Release-Historie, gelesen am 12. Dezember 2026.' },
         ],
       },
       relatedReading: {
@@ -439,14 +439,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Les personnes qui utilisent déjà un abonnement cloud pour un agent de codage (Claude Code, Codex) et veulent une application de bureau gratuite pour planifier des tâches d\'agent récurrentes, contacter des agents via des canaux de messagerie et transférer du travail entre leurs propres ordinateurs, ainsi que toute personne comparant les espaces de travail d\'agents de bureau',
     primaryTerm: 'MyAgents',
-    title: 'MyAgents Review : espace de travail et système de tâches pour agents de bureau',
-    seoTitle: 'MyAgents Review : agents de bureau & tâches',
+    title: 'Avis sur MyAgents : espace de travail et système de tâches pour agents de bureau',
+    seoTitle: 'Avis sur MyAgents : agents de bureau et système de tâches',
     intro: 'MyAgents ([myagents.io](https://myagents.io), code source sur [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)) est une application de bureau gratuite, open source (Apache-2.0) et local-first pour macOS et Windows, présentée comme un « espace de travail et système de tâches pour agents ». Elle exécute des sessions d\'agent via des runtimes comme le Claude Agent SDK intégré, un « DeepSeek Harness » intégré et un runtime Codex géré, authentifiés via un abonnement IA cloud ou une clé API personnelle ; planifie des tâches d\'agent récurrentes ou déclenchées par une condition ; connecte des agents à des applications de messagerie comme Feishu, DingTalk et Telegram ; et permet de relier ses propres ordinateurs en un « AgentNet » pair à pair, pour qu\'un agent sur une machine puisse transférer du travail à un autre. Cette revue couvre ce que fait réellement MyAgents, comment fonctionnent ses runtimes, ses tâches et AgentNet, ses déclarations sur la confidentialité et le traitement des données, sa licence et son prix, et comment il se situe par rapport aux autres outils d\'agents de bureau.',
-    metaDescription: 'MyAgents Review : espace de travail d\'agents de bureau gratuit et open source (Apache-2.0) pour macOS et Windows. Exécute Claude Agent SDK et Codex, planifie des tâches, relie les ordinateurs via AgentNet.',
+    metaDescription: 'Avis sur MyAgents : espace de travail d\'agents gratuit et open source (Apache-2.0) pour macOS et Windows. Claude Agent SDK, Codex, tâches, AgentNet.',
     readTime: '9 min de lecture',
     targetKeywords: [
       'MyAgents review',
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Obtenir MyAgents',
-        content: '**MyAgents s\'installe avec un seul installeur téléchargé sur les deux systèmes pris en charge** — un DMG sous macOS et un installeur EXE sous Windows, selon les ressources de la version v0.6.1, vérifié le 12/12/2026.',
+        content: '**MyAgents s\'installe avec un seul installeur téléchargé sur les deux systèmes pris en charge** — un DMG sous macOS et un installeur EXE sous Windows, selon les ressources de la version v0.6.1, lu le 12 décembre 2026.',
         columns: ['Plateforme', 'Comment l\'obtenir'],
         rows: [
           { 'Plateforme': 'macOS (Apple Silicon ou Intel)', 'Comment l\'obtenir': 'DMG depuis les [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'Site web', 'Comment l\'obtenir': '[myagents.io](https://myagents.io)' },
           { 'Plateforme': 'Code source (GitHub)', 'Comment l\'obtenir': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'La version actuelle est **0.6.1**, selon [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), vérifié le 12/12/2026. Aucune politique de confidentialité, conditions d\'utilisation ou page d\'entreprise distincte du site principal n\'a été trouvée au moment de cette vérification — voir Confidentialité et traitement des données ci-dessous.',
+        note: 'La version actuelle est **0.6.1**, selon [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), lu le 12 décembre 2026. Aucune politique de confidentialité, conditions d\'utilisation ou page d\'entreprise distincte du site principal n\'a été trouvée au moment de cette lecture — voir Confidentialité et traitement des données ci-dessous.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents face aux autres outils d\'agents de bureau',
         content: 'MyAgents fait partie de plusieurs outils de bureau construits autour de l\'exécution d\'un agent IA plutôt qu\'une simple fenêtre de chat. Voici comment il se compare à d\'autres dans le même segment d\'espaces de travail et d\'orchestration d\'agents généralistes — voir le [Local AI Directory](/fr/directory) pour le catalogue complet.',
         items: [
-          '**[Askimo](https://askimo.chat)** — un client de chat de bureau open source (AGPL-3.0) pour macOS, Windows et Linux qui lance aussi une CLI d\'agent de codage externe (Claude Code, Codex CLI, Antigravity CLI) en sous-processus, mais conçu d\'abord comme un client de chat multi-fournisseurs avec RAG sur les fichiers de l\'utilisateur et une option de modèle local intégré ; MyAgents n\'a pas de couche client de chat ni RAG ni de modèle local intégré, mais ajoute la planification de tâches, les connexions par canal IM et l\'AgentNet inter-appareils qu\'Askimo n\'a pas. Voir la [revue Askimo](/fr/power-local-llm/askimo-review).',
+          '**[Askimo](https://askimo.chat)** — un client de chat de bureau open source (AGPL-3.0) pour macOS, Windows et Linux qui lance aussi une CLI d\'agent de codage externe (Claude Code, Codex CLI, Antigravity CLI) en sous-processus, mais conçu d\'abord comme un client de chat multi-fournisseurs avec RAG sur les fichiers de l\'utilisateur et une option de modèle local intégré ; MyAgents n\'a pas de couche client de chat ni RAG ni de modèle local intégré, mais ajoute la planification de tâches, les connexions par canal IM et l\'AgentNet inter-appareils ; PromptQuorum n\'a pas trouvé ces trois fonctions dans la documentation d\'Askimo (lue le 23 décembre 2026). Voir la [revue Askimo](/fr/power-local-llm/askimo-review).',
           '**[Goose](https://block.github.io/goose/)** — un agent IA open source, gouverné par la Linux Foundation, pour le codage, l\'automatisation et les workflows, qui se présente comme local-first et prend en charge un chemin de modèle local documenté aux côtés de fournisseurs cloud ; contrairement à MyAgents, Goose ne fournit pas de planificateur de tâches intégré, d\'intégrations par canal IM, ni de réseau d\'agents inter-appareils. Voir la [revue Goose](/fr/power-local-llm/goose-review).',
           '**[CrewAI](https://www.crewai.com)** — un framework Python open source pour définir et orchestrer des équipes d\'agents IA en code, destiné aux développeurs construisant des systèmes multi-agents plutôt qu\'à une interface graphique pour un usage quotidien d\'agent ; MyAgents est une interface graphique de bureau sans code requis, au prix du contrôle programmatique fin qu\'offre CrewAI. Voir la [revue CrewAI](/fr/power-local-llm/crewai-review).',
         ],
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'README MyAgents (anglais)', description: 'Traduction anglaise officielle décrivant l\'espace de travail, les runtimes, le système de tâches, le Channel IM, AgentNet et les fonctionnalités Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'Guide MyAgents sur les fournisseurs, modèles et runtimes', description: 'Documentation intégrée fournie listant les fournisseurs pris en charge (Anthropic, Codex, Grok/xAI, Google Antigravity, clé API générique) et les runtimes (Claude Agent SDK, DeepSeek Harness, CLI système).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'Aperçu des licences MyAgents', description: 'Explique la licence Apache-2.0, les composants tiers et les limites liées à la marque.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirme la version actuelle (0.6.1), les ressources de version par plateforme et l\'historique des versions, vérifié le 12/12/2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirme la version actuelle (0.6.1), les ressources de version par plateforme et l\'historique des versions, lu le 12 décembre 2026.' },
         ],
       },
       relatedReading: {
@@ -641,14 +641,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Personas que ya usan una suscripción en la nube para un agente de codificación (Claude Code, Codex) y quieren una app de escritorio gratuita para programar tareas de agente recurrentes, contactar agentes por canales de mensajería y transferir trabajo entre sus propios equipos, además de cualquiera que compare espacios de trabajo de agentes de escritorio',
     primaryTerm: 'MyAgents',
-    title: 'MyAgents Review: espacio de trabajo y sistema de tareas para agentes de escritorio',
-    seoTitle: 'MyAgents Review: agentes de escritorio y tareas',
+    title: 'Reseña de MyAgents: espacio de trabajo y sistema de tareas para agentes de escritorio',
+    seoTitle: 'Reseña de MyAgents: agentes de escritorio y tareas',
     intro: 'MyAgents ([myagents.io](https://myagents.io), código fuente en [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)) es una app de escritorio gratuita, de código abierto (Apache-2.0) y local-first para macOS y Windows que se presenta como un "espacio de trabajo y sistema de tareas para agentes". Ejecuta sesiones de agente mediante runtimes como el Claude Agent SDK integrado, un "DeepSeek Harness" integrado y un runtime Codex gestionado, autenticados con una suscripción de IA en la nube o tu propia clave API; programa tareas de agente recurrentes o activadas por una condición; conecta agentes a apps de mensajería como Feishu, DingTalk y Telegram; y permite enlazar tus propios equipos en una "AgentNet" entre pares, para que un agente en una máquina pueda transferir trabajo a otra. Esta reseña cubre qué hace realmente MyAgents, cómo funcionan sus runtimes, tareas y AgentNet, sus afirmaciones sobre privacidad y manejo de datos, su licencia y precio, y cómo se posiciona frente a otras herramientas de agentes de escritorio.',
-    metaDescription: 'MyAgents review: espacio de trabajo de agentes de escritorio gratuito y de código abierto (Apache-2.0) para macOS y Windows. Ejecuta Claude Agent SDK y Codex, programa tareas, enlaza equipos vía AgentNet.',
+    metaDescription: 'Reseña de MyAgents: espacio de trabajo de agentes gratuito y open source (Apache-2.0) para macOS y Windows. Claude Agent SDK, Codex, tareas, AgentNet.',
     readTime: '9 min de lectura',
     targetKeywords: [
       'MyAgents review',
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Obtener MyAgents',
-        content: '**MyAgents se instala con un único instalador descargado en ambos sistemas operativos compatibles** — un DMG en macOS y un instalador EXE en Windows, según los recursos de la versión v0.6.1, verificado el 12/12/2026.',
+        content: '**MyAgents se instala con un único instalador descargado en ambos sistemas operativos compatibles** — un DMG en macOS y un instalador EXE en Windows, según los recursos de la versión v0.6.1, leído el 12 de diciembre de 2026.',
         columns: ['Plataforma', 'Cómo obtenerlo'],
         rows: [
           { 'Plataforma': 'macOS (Apple Silicon o Intel)', 'Cómo obtenerlo': 'DMG desde [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Sitio web', 'Cómo obtenerlo': '[myagents.io](https://myagents.io)' },
           { 'Plataforma': 'Código fuente (GitHub)', 'Cómo obtenerlo': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'La versión actual es **0.6.1**, según [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), verificado el 12/12/2026. No se encontró una política de privacidad, términos o página de empresa separada del sitio principal al momento de esta verificación — ver Privacidad y manejo de datos más abajo.',
+        note: 'La versión actual es **0.6.1**, según [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), leído el 12 de diciembre de 2026. No se encontró una política de privacidad, términos o página de empresa separada del sitio principal al momento de esta lectura — ver Privacidad y manejo de datos más abajo.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents frente a otras herramientas de agentes de escritorio',
         content: 'MyAgents es una de varias herramientas de escritorio construidas en torno a ejecutar un agente de IA en lugar de una simple ventana de chat. Así se compara con otras en el mismo segmento de espacios de trabajo y orquestación de agentes generales — ver el [Local AI Directory](/es/directory) para el catálogo completo.',
         items: [
-          '**[Askimo](https://askimo.chat)** — un cliente de chat de escritorio de código abierto (AGPL-3.0) para macOS, Windows y Linux que también lanza una CLI de agente de codificación externa (Claude Code, Codex CLI, Antigravity CLI) como subproceso, pero construido primero como un cliente de chat multiproveedor con RAG sobre los propios archivos del usuario y una opción de modelo local integrada; MyAgents no tiene capa de cliente de chat ni RAG ni modelo local integrado, pero añade programación de tareas, conexiones por canal IM y AgentNet entre dispositivos que Askimo no tiene. Ver la [reseña de Askimo](/es/power-local-llm/askimo-review).',
+          '**[Askimo](https://askimo.chat)** — un cliente de chat de escritorio de código abierto (AGPL-3.0) para macOS, Windows y Linux que también lanza una CLI de agente de codificación externa (Claude Code, Codex CLI, Antigravity CLI) como subproceso, pero construido primero como un cliente de chat multiproveedor con RAG sobre los propios archivos del usuario y una opción de modelo local integrada; MyAgents no tiene capa de cliente de chat ni RAG ni modelo local integrado, pero añade programación de tareas, conexiones por canal IM y AgentNet entre dispositivos; PromptQuorum no encontró estas tres funciones en la documentación de Askimo (leída el 23 de diciembre de 2026). Ver la [reseña de Askimo](/es/power-local-llm/askimo-review).',
           '**[Goose](https://block.github.io/goose/)** — un agente de IA de código abierto, gobernado por la Linux Foundation, para codificación, automatización y flujos de trabajo, que se presenta como local-first y admite una vía de modelo local documentada junto a proveedores en la nube; a diferencia de MyAgents, Goose no incluye un programador de tareas integrado, integraciones por canal IM, ni una red de agentes entre dispositivos. Ver la [reseña de Goose](/es/power-local-llm/goose-review).',
           '**[CrewAI](https://www.crewai.com)** — un framework de Python de código abierto para definir y orquestar equipos de agentes de IA en código, dirigido a desarrolladores que construyen sistemas multiagente en lugar de una interfaz gráfica para uso diario de agentes; MyAgents es una interfaz gráfica de escritorio sin necesidad de código, al costo del control programático fino que ofrece CrewAI. Ver la [reseña de CrewAI](/es/power-local-llm/crewai-review).',
         ],
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'README de MyAgents (inglés)', description: 'Traducción oficial al inglés que describe el espacio de trabajo, los runtimes, el sistema de tareas, Channel IM, AgentNet y las funciones de Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'Guía de MyAgents sobre proveedores, modelos y runtimes', description: 'Documentación integrada incluida con los proveedores compatibles (Anthropic, Codex, Grok/xAI, Google Antigravity, clave API genérica) y los runtimes (Claude Agent SDK, DeepSeek Harness, CLI del sistema).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'Resumen de licencias de MyAgents', description: 'Explica la licencia Apache-2.0, los componentes de terceros y los límites de marca.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirma la versión actual (0.6.1), los recursos de versión por plataforma y el historial de versiones, verificado el 12/12/2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirma la versión actual (0.6.1), los recursos de versión por plataforma y el historial de versiones, leído el 12 de diciembre de 2026.' },
         ],
       },
       relatedReading: {
@@ -843,14 +843,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'すでにクラウド型コーディングエージェントのサブスクリプション（Claude Code、Codex）を使っていて、定期的なエージェントタスクの予約、IMチャネル経由でのエージェントとのやり取り、自分の複数のコンピュータ間での作業の受け渡しを無料のデスクトップアプリで行いたい人、およびデスクトップ型エージェントワークベンチを比較検討しているすべての人',
     primaryTerm: 'MyAgents',
     title: 'MyAgentsレビュー：デスクトップ向けエージェント作業台＆タスクシステム',
     seoTitle: 'MyAgentsレビュー：デスクトップAgent＆タスク',
     intro: 'MyAgents（[myagents.io](https://myagents.io)、ソースコードは[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)）は、macOSとWindows向けの無料・オープンソース（Apache-2.0）、ローカルファースト型デスクトップアプリで、自らを「Agent作業台＆タスクシステム」と位置づけています。クラウドAIサブスクリプションまたは自分のAPIキーで認証した上で、組み込みのClaude Agent SDK、組み込みの「DeepSeek Harness」、マネージドのCodexランタイムなどのランタイムを通じてエージェントセッションを実行し、定期的または条件トリガー型のエージェントタスクをスケジュールし、Feishu・DingTalk・Telegramなどのメッセージングアプリにエージェントを接続し、自分の複数のコンピュータをピアツーピアの「AgentNet」で接続して、あるマシン上のエージェントが別のマシンに作業を引き渡せるようにします。本レビューでは、MyAgentsが実際に何をするのか、ランタイム・タスク・AgentNetの仕組み、プライバシーとデータ取り扱いに関する説明、ライセンスと価格、他のデスクトップ向けエージェントツールとの比較を扱います。',
-    metaDescription: 'MyAgentsレビュー：macOSとWindows向けの無料・オープンソース（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスクを予約し、AgentNet経由でコンピュータを接続。',
+    metaDescription: 'MyAgentsレビュー：macOSとWindows向けの無料OSS（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスク予約とAgentNet接続に対応。',
     readTime: '9分で読める',
     targetKeywords: [
       'MyAgents レビュー',
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'MyAgentsの入手方法',
-        content: '**MyAgentsは対応する両方のOSで単一のダウンロードインストーラでインストールできます**——macOSではDMG、WindowsではEXEインストーラです。v0.6.1のリリースアセットに基づき、2026年12月12日時点で確認。',
+        content: '**MyAgentsは対応する両方のOSで単一のダウンロードインストーラでインストールできます**——macOSではDMG、WindowsではEXEインストーラです。v0.6.1のリリースアセットに基づき、2026年12月12日に読み取り。',
         columns: ['プラットフォーム', '入手方法'],
         rows: [
           { 'プラットフォーム': 'macOS（Apple SiliconまたはIntel）', '入手方法': '[GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)からDMG' },
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': '公式サイト', '入手方法': '[myagents.io](https://myagents.io)' },
           { 'プラットフォーム': 'ソースコード（GitHub）', '入手方法': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: '現行バージョンは**0.6.1**、[github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)より、2026年12月12日時点で確認。本確認時点で、メインサイトとは別のプライバシーポリシー、利用規約、企業ページは見つかっていません——下記のプライバシーとデータの取り扱いを参照してください。',
+        note: '現行バージョンは**0.6.1**、[github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)より、2026年12月12日に読み取り。この読み取り時点で、メインサイトとは別のプライバシーポリシー、利用規約、企業ページは見つかっていません——下記のプライバシーとデータの取り扱いを参照してください。',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -997,7 +997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgentsと他のデスクトップ向けエージェントツールの比較',
         content: 'MyAgentsは、単なるチャットウィンドウではなくAIエージェントの実行を中心に構築された複数のデスクトップツールの一つです。同じ汎用エージェント作業台・オーケストレーションのセグメント内で他とどう比較されるかを以下に示します——完全なカタログは[Local AI Directory](/ja/directory)を参照してください。',
         items: [
-          '**[Askimo](https://askimo.chat)** — macOS、Windows、Linux向けのオープンソース（AGPL-3.0）デスクトップチャットクライアントで、外部コーディングエージェントCLI（Claude Code、Codex CLI、Antigravity CLI）もサブプロセスとして起動するが、まずユーザー自身のファイルに対するRAGと組み込みのローカルモデルオプションを持つマルチプロバイダー型チャットクライアントとして構築されている。MyAgentsにはチャットクライアント層やRAG層、組み込みローカルモデルはないが、Askimoにはないタスクスケジューリング、IMチャネル連携、デバイス間AgentNetを備えている。[Askimoレビュー](/ja/power-local-llm/askimo-review)を参照。',
+          '**[Askimo](https://askimo.chat)** — macOS、Windows、Linux向けのオープンソース（AGPL-3.0）デスクトップチャットクライアントで、外部コーディングエージェントCLI（Claude Code、Codex CLI、Antigravity CLI）もサブプロセスとして起動するが、まずユーザー自身のファイルに対するRAGと組み込みのローカルモデルオプションを持つマルチプロバイダー型チャットクライアントとして構築されている。MyAgentsにはチャットクライアント層やRAG層、組み込みローカルモデルはないが、タスクスケジューリング、IMチャネル連携、デバイス間AgentNetを備えている。PromptQuorumは、2026年12月23日に読み取ったAskimoのドキュメントでこの3機能を見つけられなかった。[Askimoレビュー](/ja/power-local-llm/askimo-review)を参照。',
           '**[Goose](https://block.github.io/goose/)** — Linux Foundationによって運営されるオープンソースのAIエージェントで、コーディング、自動化、ワークフロー向けにローカルファーストを謳い、クラウドプロバイダーと並んで文書化されたローカルモデル経路をサポートする。MyAgentsとは異なり、Gooseには組み込みのタスクスケジューラ、IMチャネル連携、デバイス間エージェントネットワークはない。[Gooseレビュー](/ja/power-local-llm/goose-review)を参照。',
           '**[CrewAI](https://www.crewai.com)** — コードでAIエージェントのチームを定義しオーケストレーションするためのオープンソースPythonフレームワークで、日常的なエージェント利用のためのGUIというより、マルチエージェントシステムを構築する開発者向けである。MyAgentsはコーディング不要のデスクトップGUIだが、その代わりにCrewAIが提供するようなきめ細かいプログラム的制御は持たない。[CrewAIレビュー](/ja/power-local-llm/crewai-review)を参照。',
         ],
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README（英語）', description: '作業台、ランタイム、タスクシステム、Channel IM、AgentNet、Space機能を説明する公式英語訳。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgentsのプロバイダー・モデル・ランタイムガイド', description: '対応プロバイダー（Anthropic、Codex、Grok／xAI、Google Antigravity、汎用APIキー）とランタイム（Claude Agent SDK、DeepSeek Harness、システムCLI）を列挙した同梱のアプリ内ドキュメント。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgentsライセンス概要', description: 'Apache-2.0ライセンス、サードパーティ素材、商標の制限を説明する。' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '現行バージョン（0.6.1）、プラットフォームごとのリリースアセット、リリース履歴を確認。2026年12月12日時点。' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '現行バージョン（0.6.1）、プラットフォームごとのリリースアセット、リリース履歴を確認（2026年12月12日に読み取り）。' },
         ],
       },
       relatedReading: {
@@ -1045,17 +1045,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: '已经在使用云端编程 Agent 订阅服务（Claude Code、Codex）、希望用一款免费桌面应用来调度周期性 Agent 任务、通过 IM 渠道联系 Agent 并在自己的多台电脑之间传递工作的人，以及正在比较桌面 Agent 工作台的所有人',
     primaryTerm: 'MyAgents',
     title: 'MyAgents 点评：桌面端 Agent 工作台与任务系统',
     seoTitle: 'MyAgents 点评：桌面 Agent 与任务系统',
-    intro: 'MyAgents（[myagents.io](https://myagents.io)，源代码见 [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)）是一款面向 macOS 和 Windows 的免费开源（Apache-2.0）、本地优先的桌面应用，自我定位为"Agent 工作台与任务系统"。它通过内置的 Claude Agent SDK、内置的"DeepSeek Harness"以及托管的 Codex Runtime 等多种 Runtime 运行 Agent 会话，并用云端 AI 订阅或用户自己的 API 密钥完成认证；可调度周期性或条件触发的 Agent 任务；可将 Agent 连接到飞书、钉钉、Telegram 等消息应用；还能将用户自己的多台电脑连成点对点的"AgentNet"，让一台机器上的 Agent 把工作交接给另一台机器。本评测涵盖 MyAgents 实际能做什么、其 Runtime、任务系统与 AgentNet 的工作方式、隐私与数据处理说明、许可证与定价，以及它与其他桌面 Agent 工具相比处于什么位置。',
-    metaDescription: 'MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。',
+    intro: 'MyAgents（[myagents.io](https://myagents.io)，源代码见 [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)）是一款面向 macOS 和 Windows 的免费开源（Apache-2.0）、本地优先的桌面应用，自我定位为"Agent 工作台与任务系统"。它通过内置的 Claude Agent SDK、内置的"DeepSeek Harness"以及托管的 Codex Runtime 等多种 Runtime 运行 Agent 会话，并用云端 AI 订阅或用户自己的 API 密钥完成认证；可调度周期性或条件触发的 Agent 任务；可将 Agent 连接到飞书、钉钉、Telegram 等消息应用；还能将用户自己的多台电脑连成点对点的"AgentNet"，让一台机器上的 Agent 把工作交接给另一台机器。本点评涵盖 MyAgents 实际能做什么、其 Runtime、任务系统与 AgentNet 的工作方式、隐私与数据处理说明、许可证与定价，以及它与其他桌面 Agent 工具相比处于什么位置。',
+    metaDescription: 'MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，经 AgentNet 连接电脑。',
     readTime: '阅读约9分钟',
     targetKeywords: [
       'MyAgents 评测',
+      'MyAgents 点评',
       'MyAgents AI',
       'MyAgents Agent 工作台',
       '桌面 AI Agent 任务调度',
@@ -1133,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: '获取 MyAgents',
-        content: '**MyAgents 在两个受支持的操作系统上都只需下载单个安装包即可安装**——macOS 为 DMG，Windows 为 EXE 安装程序；依据 v0.6.1 发行版的资源文件，核查于 2026 年 12 月 12 日。',
+        content: '**MyAgents 在两个受支持的操作系统上都只需下载单个安装包即可安装**——macOS 为 DMG，Windows 为 EXE 安装程序；依据 v0.6.1 发行版的资源文件，阅读于 2026 年 12 月 12 日。',
         columns: ['平台', '获取方式'],
         rows: [
           { '平台': 'macOS（Apple Silicon 或 Intel）', '获取方式': '来自 [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases) 的 DMG' },
@@ -1141,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '官方网站', '获取方式': '[myagents.io](https://myagents.io)' },
           { '平台': '源代码（GitHub）', '获取方式': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: '当前版本为 **0.6.1**，依据 [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)，核查于 2026 年 12 月 12 日。截至本次核查，未发现与主站点分开的隐私政策、条款或公司页面——详见下方隐私与数据处理部分。',
+        note: '当前版本为 **0.6.1**，依据 [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)，阅读于 2026 年 12 月 12 日。截至该次阅读，未发现与主站点分开的隐私政策、条款或公司页面——详见下方隐私与数据处理部分。',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1149,12 +1150,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'MyAgents 自己的宣传文案和 README 将其描述为"本地优先"：应用本身以及用户的文件、环境和任务历史应保留在用户自己的电脑上，不需要由 MyAgents 运营的服务器。',
         items: [
           '[README](https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md) 明确说明"不需要服务器"，数据、环境和 Agent 执行都运行在用户已有的电脑上',
-          'AgentNet 用于在用户自己的设备之间交接工作，据称其传输的任务内容与结果采用端到端加密——本评测无法仅凭查阅到的文档独立验证该加密的具体实现',
+          'AgentNet 用于在用户自己的设备之间交接工作，据称其传输的任务内容与结果采用端到端加密——本点评无法仅凭查阅到的文档独立验证该加密的具体实现',
           'MyAgents 本身不进行任何模型推理，因此一次对话的内容、Agent 读取的文件，或一个 Task 的结果，对于该会话所配置使用的云端 Provider（Anthropic、OpenAI／Codex、xAI／Grok 或 Google Antigravity）而言是可见的，并依据该 Provider 自身的隐私政策处理——MyAgents 的"本地优先"说法适用于应用本身及其自有数据，而不适用于所选云端 Provider 对请求的处理方式',
           'Channel IM 集成（飞书、钉钉、Telegram）意味着发往或来自 Agent 的消息也会经过相应的消息平台，并受该平台自身条款约束',
           '截至本次核查，未发现与主站点（单页应用）分开的专门隐私政策页面、条款页面或公司／关于页面，即便直接查阅了网站的原始 HTML 和 JSON-LD 也是如此',
         ],
-        note: '本评测无法从任何已查阅的页面或仓库文件中确认 MyAgents 背后的公司名称、注册地址或司法管辖区——仅发现许可证文档中的个人 GitHub 账号"hAcKlyc"和联系邮箱 myagents.io@gmail.com。',
+        note: '本点评无法从任何已查阅的页面或仓库文件中确认 MyAgents 背后的公司名称、注册地址或司法管辖区——仅发现许可证文档中的个人 GitHub 账号"hAcKlyc"和联系邮箱 myagents.io@gmail.com。',
       },
       pricingLicense: {
         id: 'myagents-pricing-license',
@@ -1166,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LICENSING.md](https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md) 说明，个人和组织在遵守 Apache-2.0 条款的前提下，可以使用、修改、分发、嵌入和托管 MyAgents（包括商业用途）；第三方组件仍适用各自的许可证，该许可证也不授予 MyAgents 名称或 Logo 的使用权（[TRADEMARKS.md](https://github.com/hAcKlyc/MyAgents/blob/main/TRADEMARKS.md)）',
           '运行 Agent 会话仍需承担 MyAgents 之外所选 AI 订阅或 API 密钥本身的费用——MyAgents 不对该使用量计费或计量',
         ],
-        note: '本评测核查范围内，没有任何地方给出公司名称、注册地址或总部所在地——只有 GitHub 账号"hAcKlyc"和 myagents.io 网站，没有单独的"关于我们"或公司页面。',
+        note: '本点评核查范围内，没有任何地方给出公司名称、注册地址或总部所在地——只有 GitHub 账号"hAcKlyc"和 myagents.io 网站，没有单独的"关于我们"或公司页面。',
       },
       whoShouldUse: {
         id: 'who-should-use-myagents',
@@ -1189,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '你需要 Agent Runtime 完全在自己的硬件上运行模型——MyAgents 在任何环节都不进行本地模型推理；可参阅下方的 [Askimo](https://askimo.chat) 或 [Goose](https://block.github.io/goose/)，它们提供有文档记载的本地模型路径',
               '你需要产品背后明确记载的公司、支持联系方式或法律管辖区域——截至本次核查均未公开',
               '你现在就需要官方支持的 Linux 版本——尽管源代码仓库中存在 Linux 构建脚本，但目前仅发布了 macOS 和 Windows 安装程序',
-              '在依赖 AgentNet 处理敏感的跨设备工作之前，你希望其端到端加密的说法经过独立审计——本评测无法验证其实现是否超出了项目自身的描述',
+              '在依赖 AgentNet 处理敏感的跨设备工作之前，你希望其端到端加密的说法经过独立审计——本点评无法验证其实现是否超出了项目自身的描述',
             ],
           },
         ],
@@ -1199,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents 与其他桌面 Agent 工具的对比',
         content: 'MyAgents 是围绕运行 AI Agent（而非单纯聊天窗口）构建的多款桌面工具之一。以下是它与同一通用 Agent 工作台与编排细分领域中其他工具的对比——完整目录见 [Local AI Directory](/zh/directory)。',
         items: [
-          '**[Askimo](https://askimo.chat)** — 一款面向 macOS、Windows 和 Linux 的开源（AGPL-3.0）桌面聊天客户端，也能以子进程方式启动外部编程 Agent CLI（Claude Code、Codex CLI、Antigravity CLI），但其首要定位是支持对用户自有文件进行 RAG、并内置本地模型选项的多 Provider 聊天客户端；MyAgents 没有聊天客户端层或 RAG 层，也没有内置本地模型，但增加了 Askimo 所不具备的任务调度、IM 渠道连接和跨设备 AgentNet。参见 [Askimo 点评](/zh/power-local-llm/askimo-review)。',
+          '**[Askimo](https://askimo.chat)** — 一款面向 macOS、Windows 和 Linux 的开源（AGPL-3.0）桌面聊天客户端，也能以子进程方式启动外部编程 Agent CLI（Claude Code、Codex CLI、Antigravity CLI），但其首要定位是支持对用户自有文件进行 RAG、并内置本地模型选项的多 Provider 聊天客户端；MyAgents 没有聊天客户端层或 RAG 层，也没有内置本地模型，但增加了任务调度、IM 渠道连接和跨设备 AgentNet；PromptQuorum 在 2026 年 12 月 23 日阅读的 Askimo 文档中未找到这三项功能。参见 [Askimo 点评](/zh/power-local-llm/askimo-review)。',
           '**[Goose](https://block.github.io/goose/)** — 一款由 Linux Foundation 治理的开源 AI Agent，面向编程、自动化和工作流，以本地优先自我定位，并在云端 Provider 之外支持有文档记载的本地模型路径；与 MyAgents 不同，Goose 并不自带任务调度器、IM 渠道集成或跨设备 Agent 网络。参见 [Goose 评测](/zh/power-local-llm/goose-review)。',
           '**[CrewAI](https://www.crewai.com)** — 一款用于以代码方式定义和编排多个 AI Agent 团队的开源 Python 框架，面向构建多 Agent 系统的开发者，而非面向日常使用 Agent 的 GUI；MyAgents 是一款无需编写代码的桌面 GUI，但也因此不具备 CrewAI 所提供的那种细粒度的编程控制。参见 [CrewAI 评测](/zh/power-local-llm/crewai-review)。',
         ],
@@ -1211,8 +1212,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'MyAgents 会在本地运行 AI 模型吗？', a: '不会。MyAgents 文档中列出的每一种 Runtime 和 Provider（Claude Agent SDK、Codex、DeepSeek Harness，以及 Anthropic／OpenAI／Grok／Antigravity 各 Provider）都调用云端订阅或 API 密钥。在已核查的范围内，没有提到 Ollama、LM Studio 或其他任何自托管模型后端。' },
           { q: 'MyAgents 可以免费使用吗？', a: '可以。依据网站自身的 JSON-LD 定价数据（价格"0"美元），在已核查的范围内也未发现任何付费应用层级。自 0.6.0 版本起，MyAgents 自有代码采用 Apache-2.0 许可，允许商业使用；此前的版本以 AGPL-3.0 发布。' },
-          { q: 'MyAgents 支持 Linux 吗？', a: '截至本评测，官方尚未支持。GitHub 上的 v0.6.1 发行版仅提供 macOS 的 DMG 和 Windows 的 EXE 安装程序；源代码仓库中存在 build_linux.sh 脚本，但并未发布 Linux 构建产物。' },
-          { q: 'AgentNet 是什么？', a: 'AgentNet 是 MyAgents 的一项功能，用于在同一账号下连接用户自己的多台电脑，使 Agent 之间可以互相交接工作、文件和上下文。README 将这部分流量描述为端到端加密，并说明无需任何由 MyAgents 运营的服务器；本评测无法独立验证该加密的具体实现。' },
+          { q: 'MyAgents 支持 Linux 吗？', a: '截至本点评，官方尚未支持。GitHub 上的 v0.6.1 发行版仅提供 macOS 的 DMG 和 Windows 的 EXE 安装程序；源代码仓库中存在 build_linux.sh 脚本，但并未发布 Linux 构建产物。' },
+          { q: 'AgentNet 是什么？', a: 'AgentNet 是 MyAgents 的一项功能，用于在同一账号下连接用户自己的多台电脑，使 Agent 之间可以互相交接工作、文件和上下文。README 将这部分流量描述为端到端加密，并说明无需任何由 MyAgents 运营的服务器；本点评无法独立验证该加密的具体实现。' },
           { q: 'MyAgents 和 DeepSeek Harness 是一回事吗？', a: '不是。"DeepSeek Harness"是 MyAgents 内置的三种 Agent Runtime 之一，另外两种是 Claude Agent SDK 和托管的 Codex Runtime。尽管名字如此，随附文档说明它适用于当前激活 Provider 的模型，并不限于 DeepSeek 模型。' },
         ],
       },
@@ -1225,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README（英文）', description: '官方英文译本，描述了工作台、Runtime、任务系统、Channel IM、AgentNet 和 Space 功能。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents Provider、模型与 Runtime 指南', description: '随附的应用内文档，列出受支持的 Provider（Anthropic、Codex、Grok／xAI、Google Antigravity、通用 API 密钥）和 Runtime（Claude Agent SDK、DeepSeek Harness、系统 CLI）。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents 许可证概览', description: '说明 Apache-2.0 许可证、第三方材料和商标限制。' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '确认当前版本（0.6.1）、各平台的发行资源和发行历史，核查于 2026 年 12 月 12 日。' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '确认当前版本（0.6.1）、各平台的发行资源和发行历史，阅读于 2026 年 12 月 12 日。' },
         ],
       },
       relatedReading: {
@@ -1247,14 +1248,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Pessoas que já usam uma assinatura em nuvem de um agente de codificação (Claude Code, Codex) e querem um app de desktop gratuito para agendar tarefas de agente recorrentes, falar com agentes por canais de mensagem e transferir trabalho entre os próprios computadores, além de qualquer pessoa comparando espaços de trabalho de agentes de desktop',
     primaryTerm: 'MyAgents',
-    title: 'MyAgents Review: espaço de trabalho e sistema de tarefas para agentes de desktop',
-    seoTitle: 'MyAgents Review: agentes de desktop e tarefas',
+    title: 'Análise do MyAgents: espaço de trabalho e sistema de tarefas para agentes de desktop',
+    seoTitle: 'Análise do MyAgents: agentes de desktop e tarefas',
     intro: 'MyAgents ([myagents.io](https://myagents.io), código-fonte em [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)) é um app de desktop gratuito, de código aberto (Apache-2.0) e local-first para macOS e Windows, apresentado como um "espaço de trabalho e sistema de tarefas para agentes". Ele executa sessões de agente por meio de runtimes como o Claude Agent SDK integrado, um "DeepSeek Harness" integrado e um runtime Codex gerenciado, autenticados com uma assinatura de IA em nuvem ou uma chave de API própria; agenda tarefas de agente recorrentes ou acionadas por condição; conecta agentes a apps de mensagem como Feishu, DingTalk e Telegram; e permite ligar os próprios computadores em uma "AgentNet" ponto a ponto, para que um agente em uma máquina transfira trabalho para outra. Esta review cobre o que o MyAgents realmente faz, como funcionam seus runtimes, tarefas e AgentNet, suas afirmações sobre privacidade e tratamento de dados, sua licença e preço, e como ele se posiciona frente a outras ferramentas de agentes de desktop.',
-    metaDescription: 'MyAgents review: espaço de trabalho de agentes de desktop gratuito e de código aberto (Apache-2.0) para macOS e Windows. Executa Claude Agent SDK e Codex, agenda tarefas, liga computadores via AgentNet.',
+    metaDescription: 'Análise do MyAgents: espaço de trabalho de agentes gratuito e open source (Apache-2.0) para macOS e Windows. Claude Agent SDK, Codex, tarefas, AgentNet.',
     readTime: '9 min de leitura',
     targetKeywords: [
       'MyAgents review',
@@ -1335,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Obter o MyAgents',
-        content: '**O MyAgents se instala com um único instalador baixado nos dois sistemas operacionais suportados** — um DMG no macOS e um instalador EXE no Windows, segundo os ativos da versão v0.6.1, verificado em 12/12/2026.',
+        content: '**O MyAgents se instala com um único instalador baixado nos dois sistemas operacionais suportados** — um DMG no macOS e um instalador EXE no Windows, segundo os ativos da versão v0.6.1, lido em 12 de dezembro de 2026.',
         columns: ['Plataforma', 'Como obter'],
         rows: [
           { 'Plataforma': 'macOS (Apple Silicon ou Intel)', 'Como obter': 'DMG em [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -1343,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Site oficial', 'Como obter': '[myagents.io](https://myagents.io)' },
           { 'Plataforma': 'Código-fonte (GitHub)', 'Como obter': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'A versão atual é a **0.6.1**, segundo [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), verificado em 12/12/2026. Nenhuma política de privacidade, termos ou página de empresa separada do site principal foi encontrada no momento desta verificação — veja Privacidade e tratamento de dados abaixo.',
+        note: 'A versão atual é a **0.6.1**, segundo [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), lido em 12 de dezembro de 2026. Nenhuma política de privacidade, termos ou página de empresa separada do site principal foi encontrada no momento desta leitura — veja Privacidade e tratamento de dados abaixo.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1401,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents vs. outras ferramentas de agentes de desktop',
         content: 'O MyAgents é uma de várias ferramentas de desktop construídas em torno de rodar um agente de IA em vez de uma simples janela de chat. Veja como ele se compara a outras no mesmo segmento de espaços de trabalho e orquestração de agentes de uso geral — veja o [Local AI Directory](/pt/directory) para o catálogo completo.',
         items: [
-          '**[Askimo](https://askimo.chat)** — um cliente de chat de desktop de código aberto (AGPL-3.0) para macOS, Windows e Linux que também inicia uma CLI de agente de codificação externa (Claude Code, Codex CLI, Antigravity CLI) como subprocesso, mas construído primeiro como um cliente de chat multiprovedor com RAG sobre os próprios arquivos do usuário e uma opção de modelo local integrada; o MyAgents não tem camada de cliente de chat nem RAG nem modelo local integrado, mas adiciona agendamento de tarefas, conexões por canal IM e AgentNet entre dispositivos que o Askimo não tem. Veja a [review do Askimo](/pt/power-local-llm/askimo-review).',
+          '**[Askimo](https://askimo.chat)** — um cliente de chat de desktop de código aberto (AGPL-3.0) para macOS, Windows e Linux que também inicia uma CLI de agente de codificação externa (Claude Code, Codex CLI, Antigravity CLI) como subprocesso, mas construído primeiro como um cliente de chat multiprovedor com RAG sobre os próprios arquivos do usuário e uma opção de modelo local integrada; o MyAgents não tem camada de cliente de chat nem RAG nem modelo local integrado, mas adiciona agendamento de tarefas, conexões por canal IM e AgentNet entre dispositivos; a PromptQuorum não encontrou esses três recursos na documentação do Askimo (lida em 23 de dezembro de 2026). Veja a [review do Askimo](/pt/power-local-llm/askimo-review).',
           '**[Goose](https://block.github.io/goose/)** — um agente de IA de código aberto, governado pela Linux Foundation, para codificação, automação e workflows, que se posiciona como local-first e suporta um caminho de modelo local documentado ao lado de provedores em nuvem; diferente do MyAgents, o Goose não vem com um agendador de tarefas integrado, integrações por canal IM, nem uma rede de agentes entre dispositivos. Veja a [review do Goose](/pt/power-local-llm/goose-review).',
           '**[CrewAI](https://www.crewai.com)** — um framework Python de código aberto para definir e orquestrar equipes de agentes de IA em código, voltado a desenvolvedores que constroem sistemas multiagente em vez de uma GUI para uso diário de agentes; o MyAgents é uma GUI de desktop sem necessidade de código, ao custo do controle programático refinado que o CrewAI oferece. Veja a [review do CrewAI](/pt/power-local-llm/crewai-review).',
         ],
@@ -1427,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'README do MyAgents (inglês)', description: 'Tradução oficial em inglês descrevendo o espaço de trabalho, os runtimes, o sistema de tarefas, o Channel IM, o AgentNet e os recursos de Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'Guia de provedores, modelos e runtimes do MyAgents', description: 'Documentação integrada incluída, listando provedores suportados (Anthropic, Codex, Grok/xAI, Google Antigravity, chave de API genérica) e runtimes (Claude Agent SDK, DeepSeek Harness, CLIs do sistema).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'Visão geral de licenciamento do MyAgents', description: 'Explica a licença Apache-2.0, os componentes de terceiros e os limites de marca.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases do MyAgents', description: 'Confirma a versão atual (0.6.1), os ativos de release por plataforma e o histórico de releases, verificado em 12/12/2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases do MyAgents', description: 'Confirma a versão atual (0.6.1), os ativos de release por plataforma e o histórico de releases, lido em 12 de dezembro de 2026.' },
         ],
       },
       relatedReading: {
@@ -1449,14 +1450,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'الأشخاص الذين يستخدمون بالفعل اشتراكًا سحابيًا لوكيل برمجي (Claude Code، Codex) ويريدون تطبيق سطح مكتب مجاني لجدولة مهام الوكلاء المتكررة، والتواصل مع الوكلاء عبر قنوات المراسلة، ونقل العمل بين أجهزة الكمبيوتر الخاصة بهم، بالإضافة إلى أي شخص يقارن بين بيئات عمل الوكلاء على سطح المكتب',
     primaryTerm: 'MyAgents',
     title: 'مراجعة MyAgents: بيئة عمل ونظام مهام للوكلاء على سطح المكتب',
     seoTitle: 'مراجعة MyAgents: وكلاء سطح المكتب والمهام',
     intro: 'MyAgents ([myagents.io](https://myagents.io)، والكود المصدري على [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)) هو تطبيق سطح مكتب مجاني ومفتوح المصدر (Apache-2.0) ومحلي أولاً لنظامي macOS وWindows، يُقدَّم على أنه "بيئة عمل ونظام مهام للوكلاء". يُشغّل جلسات الوكلاء عبر بيئات تشغيل (runtimes) مثل Claude Agent SDK المدمج، و"DeepSeek Harness" المدمج، وبيئة تشغيل Codex المُدارة، مع المصادقة عبر اشتراك ذكاء اصطناعي سحابي أو مفتاح API خاص؛ ويجدول مهام وكلاء متكررة أو مُشغَّلة بشرط؛ ويربط الوكلاء بتطبيقات مراسلة مثل Feishu وDingTalk وTelegram؛ ويتيح ربط أجهزة الكمبيوتر الخاصة بالمستخدم في شبكة "AgentNet" من نظير إلى نظير، بحيث يمكن لوكيل على جهاز واحد نقل العمل إلى جهاز آخر. تتناول هذه المراجعة ما يفعله MyAgents فعليًا، وكيفية عمل بيئات التشغيل والمهام وAgentNet، وتصريحاته حول الخصوصية ومعالجة البيانات، ورخصته وسعره، وموقعه مقارنة بأدوات الوكلاء الأخرى على سطح المكتب.',
-    metaDescription: 'مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex، وتجدول المهام، وتربط الأجهزة عبر AgentNet.',
+    metaDescription: 'مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex وتجدول المهام.',
     readTime: '9 دقائق للقراءة',
     targetKeywords: [
       'مراجعة MyAgents',
@@ -1537,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'الحصول على MyAgents',
-        content: '**يُثبَّت MyAgents بمثبّت واحد يُنزَّل على كلا نظامي التشغيل المدعومين** — ملف DMG على macOS ومثبّت EXE على Windows، وفقًا لأصول إصدار v0.6.1، تم التحقق منها بتاريخ 12 ديسمبر 2026.',
+        content: '**يُثبَّت MyAgents بمثبّت واحد يُنزَّل على كلا نظامي التشغيل المدعومين** — ملف DMG على macOS ومثبّت EXE على Windows، وفقًا لأصول إصدار v0.6.1، قُرئت في 12 ديسمبر 2026.',
         columns: ['المنصة', 'طريقة الحصول عليه'],
         rows: [
           { 'المنصة': 'macOS (Apple Silicon أو Intel)', 'طريقة الحصول عليه': 'ملف DMG من [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -1545,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'الموقع الرسمي', 'طريقة الحصول عليه': '[myagents.io](https://myagents.io)' },
           { 'المنصة': 'الكود المصدري (GitHub)', 'طريقة الحصول عليه': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'الإصدار الحالي هو **0.6.1**، وفقًا لـ [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)، تم التحقق منها بتاريخ 12 ديسمبر 2026. لم يُعثر على سياسة خصوصية أو شروط أو صفحة شركة منفصلة عن الموقع الرئيسي وقت هذا الفحص — انظر الخصوصية ومعالجة البيانات أدناه.',
+        note: 'الإصدار الحالي هو **0.6.1**، وفقًا لـ [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)، قُرئت في 12 ديسمبر 2026. لم يُعثر على سياسة خصوصية أو شروط أو صفحة شركة منفصلة عن الموقع الرئيسي وقت هذه القراءة — انظر الخصوصية ومعالجة البيانات أدناه.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1603,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents مقابل أدوات وكلاء سطح المكتب الأخرى',
         content: 'يُعدّ MyAgents واحدًا من عدة أدوات سطح مكتب مبنية حول تشغيل وكيل ذكاء اصطناعي بدلًا من مجرد نافذة دردشة. إليك كيف يقارَن بأدوات أخرى في نفس شريحة بيئات عمل الوكلاء العامة والتنسيق (orchestration) — انظر [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الكتالوج الكامل.',
         items: [
-          '**[Askimo](https://askimo.chat)** — عميل دردشة مفتوح المصدر (AGPL-3.0) لسطح المكتب على macOS وWindows وLinux، يُطلق أيضًا واجهة سطر أوامر خارجية لوكيل برمجي (Claude Code، Codex CLI، Antigravity CLI) كعملية فرعية، لكنه مبني أولًا كعميل دردشة متعدد المزوّدين مع RAG على ملفات المستخدم الخاصة وخيار نموذج محلي مدمج؛ لا يملك MyAgents طبقة عميل دردشة أو RAG أو نموذجًا محليًا مدمجًا، لكنه يضيف جدولة المهام، واتصالات قنوات المراسلة الفورية، وAgentNet بين الأجهزة التي لا يملكها Askimo. انظر [مراجعة Askimo](/ar/power-local-llm/askimo-review).',
+          '**[Askimo](https://askimo.chat)** — عميل دردشة مفتوح المصدر (AGPL-3.0) لسطح المكتب على macOS وWindows وLinux، يُطلق أيضًا واجهة سطر أوامر خارجية لوكيل برمجي (Claude Code، Codex CLI، Antigravity CLI) كعملية فرعية، لكنه مبني أولًا كعميل دردشة متعدد المزوّدين مع RAG على ملفات المستخدم الخاصة وخيار نموذج محلي مدمج؛ لا يملك MyAgents طبقة عميل دردشة أو RAG أو نموذجًا محليًا مدمجًا، لكنه يضيف جدولة المهام، واتصالات قنوات المراسلة الفورية، وAgentNet بين الأجهزة؛ ولم تجد PromptQuorum هذه الميزات الثلاث في وثائق Askimo (قُرئت في 23 ديسمبر 2026). انظر [مراجعة Askimo](/ar/power-local-llm/askimo-review).',
           '**[Goose](https://block.github.io/goose/)** — وكيل ذكاء اصطناعي مفتوح المصدر تحكمه Linux Foundation، للبرمجة والأتمتة وسير العمل، يُسوَّق على أنه محلي أولًا ويدعم مسار نموذج محلي موثّقًا إلى جانب مزوّدين سحابيين؛ وعلى عكس MyAgents، لا يأتي Goose مع مجدول مهام مدمج، أو تكاملات قنوات مراسلة فورية، أو شبكة وكلاء بين الأجهزة. انظر [مراجعة Goose](/ar/power-local-llm/goose-review).',
           '**[CrewAI](https://www.crewai.com)** — إطار عمل بايثون مفتوح المصدر لتعريف وتنسيق فرق من وكلاء الذكاء الاصطناعي في الكود، موجَّه للمطوّرين الذين يبنون أنظمة متعددة الوكلاء وليس لواجهة رسومية للاستخدام اليومي للوكلاء؛ MyAgents هو واجهة رسومية لسطح المكتب لا تتطلب كتابة كود، على حساب التحكم البرمجي الدقيق الذي يوفّره CrewAI. انظر [مراجعة CrewAI](/ar/power-local-llm/crewai-review).',
         ],
@@ -1629,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'ملف README الخاص بـ MyAgents (بالإنجليزية)', description: 'ترجمة إنجليزية رسمية تصف بيئة العمل، وبيئات التشغيل، ونظام المهام، وChannel IM، وAgentNet، وميزات Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'دليل MyAgents للمزوّدين والنماذج وبيئات التشغيل', description: 'وثائق مضمّنة داخل التطبيق تسرد المزوّدين المدعومين (Anthropic، Codex، Grok/xAI، Google Antigravity، مفتاح API عام) وبيئات التشغيل (Claude Agent SDK، DeepSeek Harness، واجهات سطر أوامر النظام).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'نظرة عامة على ترخيص MyAgents', description: 'تشرح رخصة Apache-2.0 ومواد الأطراف الثالثة وقيود العلامة التجارية.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'إصدارات MyAgents على GitHub', description: 'تؤكّد الإصدار الحالي (0.6.1)، وأصول الإصدار لكل منصة، وسجل الإصدارات، تم التحقق منها بتاريخ 12 ديسمبر 2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'إصدارات MyAgents على GitHub', description: 'تؤكّد الإصدار الحالي (0.6.1)، وأصول الإصدار لكل منصة، وسجل الإصدارات، قُرئت في 12 ديسمبر 2026.' },
         ],
       },
       relatedReading: {
@@ -1651,14 +1652,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-05-18',
     publishDate: '2026-11-18',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: '이미 클라우드 코딩 에이전트 구독(Claude Code, Codex)을 사용 중이며, 반복되는 에이전트 작업을 예약하고 메시징 채널로 에이전트와 소통하며 자신의 여러 컴퓨터 간에 작업을 전달할 수 있는 무료 데스크톱 앱을 원하는 사람들, 그리고 데스크톱 에이전트 워크벤치를 비교하는 모든 사람',
     primaryTerm: 'MyAgents',
     title: 'MyAgents 리뷰: 데스크톱 에이전트 워크벤치 및 태스크 시스템',
-    seoTitle: 'MyAgents 리뷰: 데스크톱 에이전트와 태스크',
+    seoTitle: 'MyAgents 리뷰: 데스크톱 에이전트와 태스크 시스템',
     intro: 'MyAgents([myagents.io](https://myagents.io), 소스 코드는 [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents))는 macOS와 Windows를 지원하는 무료 오픈소스(Apache-2.0) 로컬 퍼스트 데스크톱 앱으로, "에이전트 워크벤치 및 태스크 시스템"을 표방합니다. 클라우드 AI 구독이나 자체 API 키로 인증한 뒤, 내장된 Claude Agent SDK, 내장된 "DeepSeek Harness", 관리형 Codex 런타임 등의 런타임을 통해 에이전트 세션을 실행합니다. 반복적이거나 조건에 따라 트리거되는 에이전트 태스크를 예약하고, Feishu·DingTalk·Telegram 같은 메시징 앱에 에이전트를 연결하며, 자신의 여러 컴퓨터를 피어투피어 "AgentNet"으로 연결해 한 기기의 에이전트가 다른 기기로 작업을 넘길 수 있게 합니다. 이 리뷰는 MyAgents가 실제로 무엇을 하는지, 런타임·태스크·AgentNet이 어떻게 동작하는지, 개인정보 및 데이터 처리에 관한 설명, 라이선스와 가격, 그리고 다른 데스크톱 에이전트 도구와 비교했을 때 어떤 위치에 있는지를 다룹니다.',
-    metaDescription: 'MyAgents 리뷰: macOS와 Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK와 Codex를 실행하고, 태스크를 예약하며, AgentNet으로 컴퓨터를 연결합니다.',
+    metaDescription: 'MyAgents 리뷰: macOS·Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK·Codex, 태스크 예약, AgentNet 연결.',
     readTime: '9분 읽기',
     targetKeywords: [
       'MyAgents 리뷰',
@@ -1739,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'MyAgents 받기',
-        content: '**MyAgents는 지원되는 두 운영체제 모두에서 다운로드한 설치 프로그램 하나로 설치됩니다** — macOS용 DMG와 Windows용 EXE 설치 프로그램이며, v0.6.1 릴리스 자산 기준으로 2026년 12월 12일에 확인했습니다.',
+        content: '**MyAgents는 지원되는 두 운영체제 모두에서 다운로드한 설치 프로그램 하나로 설치됩니다** — macOS용 DMG와 Windows용 EXE 설치 프로그램이며, v0.6.1 릴리스 자산 기준으로 2026년 12월 12일에 읽었습니다.',
         columns: ['플랫폼', '받는 방법'],
         rows: [
           { '플랫폼': 'macOS(Apple Silicon 또는 Intel)', '받는 방법': '[GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)에서 DMG' },
@@ -1747,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '공식 웹사이트', '받는 방법': '[myagents.io](https://myagents.io)' },
           { '플랫폼': '소스 코드(GitHub)', '받는 방법': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: '현재 버전은 **0.6.1**이며, [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases) 기준으로 2026년 12월 12일에 확인했습니다. 이번 확인 시점에서 메인 사이트와 별도인 개인정보 처리방침, 이용약관, 또는 회사 페이지는 발견되지 않았습니다 — 아래 개인정보 및 데이터 처리를 참고하십시오.',
+        note: '현재 버전은 **0.6.1**이며, [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases) 기준으로 2026년 12월 12일에 읽었습니다. 이번에 읽은 시점에서 메인 사이트와 별도인 개인정보 처리방침, 이용약관, 또는 회사 페이지는 발견되지 않았습니다 — 아래 개인정보 및 데이터 처리를 참고하십시오.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1805,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents와 다른 데스크톱 에이전트 도구 비교',
         content: 'MyAgents는 단순한 채팅창이 아니라 AI 에이전트를 실행하는 것을 중심으로 만들어진 여러 데스크톱 도구 중 하나입니다. 동일한 범용 에이전트 워크벤치 및 오케스트레이션 세그먼트 내 다른 도구들과 비교하면 다음과 같습니다 — 전체 카탈로그는 [Local AI Directory](/ko/directory)를 참고하세요.',
         items: [
-          '**[Askimo](https://askimo.chat)** — macOS, Windows, Linux용 오픈소스(AGPL-3.0) 데스크톱 채팅 클라이언트로, 외부 코딩 에이전트 CLI(Claude Code, Codex CLI, Antigravity CLI)를 서브프로세스로 실행하기도 하지만, 사용자 자신의 파일에 대한 RAG와 내장 로컬 모델 옵션을 갖춘 멀티 공급자 채팅 클라이언트로 먼저 만들어졌습니다. MyAgents에는 채팅 클라이언트 계층이나 RAG, 내장 로컬 모델이 없지만, Askimo에는 없는 태스크 스케줄링, IM 채널 연결, 기기 간 AgentNet을 제공합니다. [Askimo 리뷰](/ko/power-local-llm/askimo-review)를 참고하세요.',
+          '**[Askimo](https://askimo.chat)** — macOS, Windows, Linux용 오픈소스(AGPL-3.0) 데스크톱 채팅 클라이언트로, 외부 코딩 에이전트 CLI(Claude Code, Codex CLI, Antigravity CLI)를 서브프로세스로 실행하기도 하지만, 사용자 자신의 파일에 대한 RAG와 내장 로컬 모델 옵션을 갖춘 멀티 공급자 채팅 클라이언트로 먼저 만들어졌습니다. MyAgents에는 채팅 클라이언트 계층이나 RAG, 내장 로컬 모델이 없지만, 태스크 스케줄링, IM 채널 연결, 기기 간 AgentNet을 제공합니다. PromptQuorum은 2026년 12월 23일에 읽은 Askimo 문서에서 이 세 가지 기능을 찾지 못했습니다. [Askimo 리뷰](/ko/power-local-llm/askimo-review)를 참고하세요.',
           '**[Goose](https://block.github.io/goose/)** — Linux Foundation이 관리하는 오픈소스 AI 에이전트로, 코딩·자동화·워크플로를 위해 로컬 퍼스트를 표방하며 클라우드 공급자와 함께 문서화된 로컬 모델 경로를 지원합니다. MyAgents와 달리 Goose에는 내장 태스크 스케줄러, IM 채널 통합, 기기 간 에이전트 네트워크가 없습니다. [Goose 리뷰](/ko/power-local-llm/goose-review)를 참고하세요.',
           '**[CrewAI](https://www.crewai.com)** — 코드로 AI 에이전트 팀을 정의하고 오케스트레이션하는 오픈소스 Python 프레임워크로, 일상적인 에이전트 사용을 위한 GUI라기보다 멀티 에이전트 시스템을 구축하는 개발자를 대상으로 합니다. MyAgents는 코드 작성이 필요 없는 데스크톱 GUI이지만, 그 대가로 CrewAI가 제공하는 것과 같은 세밀한 프로그래밍 제어는 갖추지 못했습니다. [CrewAI 리뷰](/ko/power-local-llm/crewai-review)를 참고하세요.',
         ],
@@ -1831,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README(영문)', description: '워크벤치, 런타임, 태스크 시스템, Channel IM, AgentNet, Space 기능을 설명하는 공식 영문 번역본.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents 공급자·모델·런타임 가이드', description: '지원되는 공급자(Anthropic, Codex, Grok/xAI, Google Antigravity, 범용 API 키)와 런타임(Claude Agent SDK, DeepSeek Harness, 시스템 CLI)을 나열한 번들 앱 내 문서.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents 라이선스 개요', description: 'Apache-2.0 라이선스, 서드파티 자료, 상표 제한을 설명합니다.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '현재 버전(0.6.1), 플랫폼별 릴리스 자산, 릴리스 이력을 확인합니다. 2026년 12월 12일 확인.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '현재 버전(0.6.1), 플랫폼별 릴리스 자산, 릴리스 이력을 확인합니다. 2026년 12월 12일에 읽음.' },
         ],
       },
       relatedReading: {

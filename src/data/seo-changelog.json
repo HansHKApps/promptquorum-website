@@ -134174,5 +134174,284 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "5a34e957-c6fb-49c3-b95e-56f03069c358",
+    "slug": "power-local-llm/sglang-explained",
+    "date": "2026-12-23T13:29:03.217Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
+        "new": "SGLang Explained: RadixAttention, Structured Output (2026)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "SGLang Explained: RadixAttention and Structured LLM Serving (2026)",
+        "new": "SGLang Explained: RadixAttention, Structured Output (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "SGLang is the free, Apache 2.0-licensed serving framework built around RadixAttention KV-cache reuse and engine-level structured output. What it is, how it compares to vLLM, and how to run it.",
+        "new": "SGLang is a free, Apache 2.0 serving framework built on RadixAttention KV-cache reuse and structured output. How it compares to vLLM and how to run it."
+      },
+      {
+        "field": "de.title",
+        "old": "SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)",
+        "new": "SGLang erklärt: RadixAttention & Structured Output (2026)"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)",
+        "new": "SGLang erklärt: RadixAttention & Structured Output (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "SGLang ist das kostenlose, Apache-2.0-lizenzierte Serving-Framework rund um RadixAttention-KV-Cache-Wiederverwendung und Structured Output auf Engine-Ebene. Was es ist, Vergleich zu vLLM, und wie man es betreibt.",
+        "new": "SGLang ist ein kostenloses Serving-Framework (Apache 2.0) mit RadixAttention-KV-Cache-Wiederverwendung und Structured Output. Vergleich mit vLLM, Betrieb."
+      },
+      {
+        "field": "fr.title",
+        "old": "SGLang expliqué : RadixAttention et serving LLM structuré (2026)",
+        "new": "SGLang expliqué : RadixAttention et sortie structurée"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "SGLang expliqué : RadixAttention et serving LLM structuré (2026)",
+        "new": "SGLang expliqué : RadixAttention et sortie structurée"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "SGLang est le framework de serving gratuit, sous licence Apache 2.0, construit autour de la réutilisation du cache KV RadixAttention et de la sortie structurée au niveau moteur. Ce que c\\'est, comparaison avec vLLM, et comment l\\'exécuter.",
+        "new": "SGLang est un framework de serving gratuit (Apache 2.0) fondé sur RadixAttention et la sortie structurée. Comparaison avec vLLM et mise en route."
+      },
+      {
+        "field": "es.title",
+        "old": "SGLang explicado: RadixAttention y serving estructurado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention y serving estructurado"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "SGLang explicado: RadixAttention y serving estructurado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention y serving estructurado"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "SGLang es el framework de serving gratuito, con licencia Apache 2.0, construido alrededor de la reutilización de caché KV con RadixAttention y salida estructurada a nivel de motor. Qué es, comparación con vLLM y cómo ejecutarlo.",
+        "new": "SGLang es un framework de serving gratuito (Apache 2.0) basado en RadixAttention y salida estructurada. Qué es, comparación con vLLM y cómo ejecutarlo."
+      },
+      {
+        "field": "pt.title",
+        "old": "SGLang explicado: RadixAttention e serving estruturado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention e serving estruturado"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "SGLang explicado: RadixAttention e serving estruturado de LLM (2026)",
+        "new": "SGLang explicado: RadixAttention e serving estruturado"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "SGLang é o framework de serving gratuito, licenciado sob Apache 2.0, construído em torno da reutilização de cache KV com RadixAttention e saída estruturada no nível do engine. O que é, comparação com vLLM e como executá-lo.",
+        "new": "SGLang é um framework de serving gratuito (Apache 2.0) baseado em RadixAttention e saída estruturada. O que é, comparação com vLLM e como executá-lo."
+      },
+      {
+        "field": "ja.title",
+        "old": "SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)",
+        "new": "SGLangとは:RadixAttentionと構造化出力"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)",
+        "new": "SGLangとは:RadixAttentionと構造化出力"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "SGLangは、RadixAttentionによるKVキャッシュ再利用とエンジンレベルの構造化出力を中核とする、無料・Apache 2.0ライセンスのサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。",
+        "new": "SGLangは、RadixAttentionのKVキャッシュ再利用と構造化出力を中核とする無料・Apache 2.0のサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)",
+        "new": "SGLang 详解:RadixAttention 与结构化输出"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)",
+        "new": "SGLang 详解:RadixAttention 与结构化输出"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "SGLang 是围绕 RadixAttention KV 缓存复用和引擎层结构化输出构建的免费、Apache 2.0 许可服务框架。介绍其原理、与 vLLM 的对比以及运行方法。",
+        "new": "SGLang 是围绕 RadixAttention KV 缓存复用和结构化输出构建的免费 Apache 2.0 服务框架。介绍其原理、与 vLLM 的对比及运行方法。"
+      },
+      {
+        "field": "ar.title",
+        "old": "شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)",
+        "new": "شرح SGLang: RadixAttention والمخرجات المُهيكلة (2026)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)",
+        "new": "شرح SGLang: RadixAttention والمخرجات المُهيكلة (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "SGLang هو إطار عمل الخدمة المجاني، المرخّص بموجب Apache 2.0، المبني حول إعادة استخدام ذاكرة KV عبر RadixAttention والمخرجات المُهيكلة على مستوى المحرك. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله.",
+        "new": "SGLang إطار عمل مجاني لخدمة النماذج (Apache 2.0) مبني على RadixAttention والمخرجات المُهيكلة. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله."
+      },
+      {
+        "field": "ko.title",
+        "old": "SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)",
+        "new": "SGLang 해설: RadixAttention과 구조화 출력"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)",
+        "new": "SGLang 해설: RadixAttention과 구조화 출력"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "SGLang은 RadixAttention 기반 KV 캐시 재사용과 엔진 수준 구조화된 출력을 중심으로 만들어진 무료, Apache 2.0 라이선스 서빙 프레임워크입니다. 무엇인지, vLLM과 어떻게 비교되는지, 실행 방법을 알아봅니다.",
+        "new": "SGLang은 RadixAttention 기반 KV 캐시 재사용과 구조화된 출력을 중심으로 한 무료 Apache 2.0 서빙 프레임워크입니다. 개념, vLLM 비교, 실행 방법을 알아봅니다."
+      }
+    ],
+    "reason": "Trim seoTitle/metaDescription to locale budgets (was over budget in all locales)",
+    "queries": [
+      "how does sglang work",
+      "radix attention",
+      "radixark sglang",
+      "efficiently programming large language models using sglang"
+    ],
+    "baseline": {
+      "position": 14.7,
+      "impressions": 1377,
+      "clicks": 1,
+      "ctr": 0.0007262164124909223,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "80aecc23-6c00-4d79-949a-11b114da8fe7",
+    "slug": "power-local-llm/myagents-review",
+    "date": "2026-12-23T13:29:03.403Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links computers via AgentNet.",
+        "new": "MyAgents review: free, open-source (Apache-2.0) desktop Agent workbench for macOS and Windows. Runs Claude Agent SDK and Codex, schedules tasks, links PCs."
+      },
+      {
+        "field": "de.title",
+        "old": "MyAgents Review: Desktop-Agenten-Arbeitsbereich und Aufgabensystem",
+        "new": "MyAgents Rezension: Desktop-Agenten-Arbeitsbereich und Aufgabensystem"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "MyAgents Review: Desktop-Agenten & Aufgaben",
+        "new": "MyAgents Rezension: Desktop-Agenten und Aufgabensystem"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "MyAgents Review: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Arbeitsbereich für macOS und Windows. Führt Claude Agent SDK und Codex aus, plant Aufgaben, verbindet Computer über AgentNet.",
+        "new": "MyAgents Rezension: kostenloser, quelloffener (Apache-2.0) Desktop-Agenten-Workbench für macOS und Windows. Claude Agent SDK, Codex, Aufgaben, AgentNet."
+      },
+      {
+        "field": "fr.title",
+        "old": "MyAgents Review : espace de travail et système de tâches pour agents de bureau",
+        "new": "Avis sur MyAgents : espace de travail et système de tâches pour agents de bureau"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "MyAgents Review : agents de bureau & tâches",
+        "new": "Avis sur MyAgents : agents de bureau et système de tâches"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "MyAgents Review : espace de travail d\\'agents de bureau gratuit et open source (Apache-2.0) pour macOS et Windows. Exécute Claude Agent SDK et Codex, planifie des tâches, relie les ordinateurs via AgentNet.",
+        "new": "Avis sur MyAgents : espace de travail d\\'agents gratuit et open source (Apache-2.0) pour macOS et Windows. Claude Agent SDK, Codex, tâches, AgentNet."
+      },
+      {
+        "field": "es.title",
+        "old": "MyAgents Review: espacio de trabajo y sistema de tareas para agentes de escritorio",
+        "new": "Reseña de MyAgents: espacio de trabajo y sistema de tareas para agentes de escritorio"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "MyAgents Review: agentes de escritorio y tareas",
+        "new": "Reseña de MyAgents: agentes de escritorio y tareas"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "MyAgents review: espacio de trabajo de agentes de escritorio gratuito y de código abierto (Apache-2.0) para macOS y Windows. Ejecuta Claude Agent SDK y Codex, programa tareas, enlaza equipos vía AgentNet.",
+        "new": "Reseña de MyAgents: espacio de trabajo de agentes gratuito y open source (Apache-2.0) para macOS y Windows. Claude Agent SDK, Codex, tareas, AgentNet."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "MyAgentsレビュー：macOSとWindows向けの無料・オープンソース（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスクを予約し、AgentNet経由でコンピュータを接続。",
+        "new": "MyAgentsレビュー：macOSとWindows向けの無料OSS（Apache-2.0）デスクトップAgent作業台。Claude Agent SDKとCodexを実行し、タスク予約とAgentNet接続に対応。"
+      },
+      {
+        "field": "zh.title",
+        "old": "MyAgents 评测：桌面端 Agent 工作台与任务系统",
+        "new": "MyAgents 点评：桌面端 Agent 工作台与任务系统"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "MyAgents 评测：桌面 Agent 与任务系统",
+        "new": "MyAgents 点评：桌面 Agent 与任务系统"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "MyAgents 评测：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。",
+        "new": "MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，经 AgentNet 连接电脑。"
+      },
+      {
+        "field": "pt.title",
+        "old": "MyAgents Review: espaço de trabalho e sistema de tarefas para agentes de desktop",
+        "new": "Análise do MyAgents: espaço de trabalho e sistema de tarefas para agentes de desktop"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "MyAgents Review: agentes de desktop e tarefas",
+        "new": "Análise do MyAgents: agentes de desktop e tarefas"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "MyAgents review: espaço de trabalho de agentes de desktop gratuito e de código aberto (Apache-2.0) para macOS e Windows. Executa Claude Agent SDK e Codex, agenda tarefas, liga computadores via AgentNet.",
+        "new": "Análise do MyAgents: espaço de trabalho de agentes gratuito e open source (Apache-2.0) para macOS e Windows. Claude Agent SDK, Codex, tarefas, AgentNet."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex، وتجدول المهام، وتربط الأجهزة عبر AgentNet.",
+        "new": "مراجعة MyAgents: بيئة عمل وكلاء مجانية ومفتوحة المصدر (Apache-2.0) لسطح المكتب على macOS وWindows. تشغّل Claude Agent SDK وCodex وتجدول المهام."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "MyAgents 리뷰: 데스크톱 에이전트와 태스크",
+        "new": "MyAgents 리뷰: 데스크톱 에이전트와 태스크 시스템"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "MyAgents 리뷰: macOS와 Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK와 Codex를 실행하고, 태스크를 예약하며, AgentNet으로 컴퓨터를 연결합니다.",
+        "new": "MyAgents 리뷰: macOS·Windows용 무료 오픈소스(Apache-2.0) 데스크톱 에이전트 워크벤치. Claude Agent SDK·Codex, 태스크 예약, AgentNet 연결."
+      }
+    ],
+    "reason": "Trim metaDescription to locale budgets; Review/评测 to Rezension/Avis sur/Reseña/Análise/点评 per untested-page convention",
+    "queries": [
+      "myagents",
+      "my agents",
+      "my dev agents",
+      "agents anywhere"
+    ],
+    "baseline": {
+      "position": 13.52,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
