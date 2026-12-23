@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -135057,6 +135057,98 @@
       "impressions": 267,
       "clicks": 2,
       "ctr": 0.00749063670411985,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "40a9c5bb-fc77-4a7d-b991-58aac76545f7",
+    "slug": "power-local-llm/labelme-review",
+    "date": "2026-12-23T15:33:33.805Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Labelme Review: Image Annotation App, Offline AI, MCP",
+        "new": "Labelme Review: Image Annotation Tool, Offline AI, MCP"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Labelme-Rezension: Annotations-App, Offline-KI, MCP",
+        "new": "Labelme-Rezension: Annotations-Tool, Offline-KI, MCP"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Labelme: app de anotación, IA offline, MCP",
+        "new": "Reseña de Labelme: anotación de imágenes, IA offline, MCP"
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Labelme : annotation d\\'images avec modèles d\\'IA hors ligne et accès pour agents IA",
+        "new": "Avis sur Labelme : annotation d\\'images avec modèles d\\'IA hors ligne et accès pour agents IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Labelme : annotation d\\'images, IA hors ligne, MCP",
+        "new": "Avis sur Labelme : annotation d\\'images, IA hors ligne, MCP"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Labelmeレビュー：画像アノテーションとオフラインAI",
+        "new": "Labelmeとは？レビュー・インストール・料金"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LabelmeはオフラインのSAM AIとAIエージェント向けMCP連携を備えた画像アノテーションツールです。オープンソース版と有料アプリのライセンス、価格、プライバシーを解説します。",
+        "new": "Labelmeとは何かを解説するレビュー。画像アノテーションツールのインストール方法（pipまたはアプリ）、JSON出力、料金、プライバシーを開発元の情報から整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Labelme 评测：支持离线 AI 模型和 AI 智能体接入的图像标注工具",
+        "new": "Labelme 点评：支持离线 AI 模型和 AI 智能体接入的图像标注工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Labelme 评测：图像标注工具、离线 AI 与 MCP",
+        "new": "Labelme 点评：图像标注工具、离线 AI 与 MCP"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Labelme 是支持离线 SAM AI 和 AI 智能体 MCP 接入的图像标注工具。本文解读开源包与付费应用两种形式的许可证、价格、隐私政策和已知局限。",
+        "new": "Labelme 点评：支持 Windows、macOS、Linux 的图像标注工具。介绍 pip 与应用安装方式、JSON 输出、开发者称的离线 AI 与 MCP 接入、价格和隐私政策，未实测。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال، MCP",
+        "new": "مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Labelme 리뷰: 이미지 어노테이션, 오프라인 AI",
+        "new": "Labelme 리뷰: 이미지 어노테이션, 설치, 오프라인 AI"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Labelme는 오프라인 SAM AI와 AI 에이전트용 MCP 연동을 갖춘 이미지 어노테이션 도구입니다. 오픈소스 패키지와 유료 앱의 라이선스, 가격, 개인정보를 정리했습니다.",
+        "new": "Labelme 리뷰: 이미지 어노테이션 도구의 pip·앱 설치, JSON 출력, 제작사가 밝힌 오프라인 AI, 가격, 개인정보. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Meta and title review (read-form dates, per-maker attribution, JA Labelmeとは title/meta, FR/ZH Test->Avis/点评), 3 new FAQs for install/JSON/COCO queries, V7 limits paragraph",
+    "queries": [
+      "labelme",
+      "label me",
+      "labelme software",
+      "labelme dataset",
+      "labelme annotation tool",
+      "pip install labelme",
+      "labelme json",
+      "labelme python",
+      "labelme windows"
+    ],
+    "baseline": {
+      "position": 16.56,
+      "impressions": 799,
+      "clicks": 1,
+      "ctr": 0.0012515644555694619,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
