@@ -4,6 +4,7 @@ import { translations } from '@/translations'
 import { PromptEngineeringHub } from '@/components/PromptEngineeringHub'
 import { PeHubTemplate, usesPeHubTemplate } from '@/lib/prompt-engineering/hub-template'
 import { buildPEHubData } from '@/lib/prompt-engineering/hub-data'
+import { buildPeHubJsonLd } from '@/lib/prompt-engineering/hub-jsonld'
 import { generateAlternates } from '@/lib/hreflang'
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -33,7 +34,15 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ZhPromptEngineeringPage() {
   const hubData = buildPEHubData('zh')
 
-  if (usesPeHubTemplate('zh')) return <PeHubTemplate lang="zh" {...hubData} />
+  const jsonLd = buildPeHubJsonLd('zh', hubData.titlesMap)
+
+  if (usesPeHubTemplate('zh'))
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <PeHubTemplate lang="zh" {...hubData} />
+      </>
+    )
 
   return <PromptEngineeringHub initialLang="zh" {...hubData} />
 }
