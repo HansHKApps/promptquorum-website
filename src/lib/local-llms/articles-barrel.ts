@@ -148,7 +148,7 @@ import { article as a_galaxy_vs_iphone_on_device_ai_2026 } from "./articles/gala
 import { article as a_galaxy_s26_local_ai_on_device_2026 } from "./articles/galaxy-s26-local-ai-on-device-2026";
 import { article as a_hbm_memory_on_device_ai_samsung_sk_hynix_2026 } from "./articles/hbm-memory-on-device-ai-samsung-sk-hynix-2026";
 // DeepSeek Series 2026-06-19
-import { article as a_best_local_reasoning_model_deepseek_r1_2026 } from "./articles/best-local-reasoning-model-deepseek-r1-2026";
+import { article as a_best_local_reasoning_model_deepseek_r1 } from "./articles/best-local-reasoning-model-deepseek-r1";
 import { article as a_deepseek_local_china_data_privacy_2026 } from "./articles/deepseek-local-china-data-privacy-2026";
 
 // Brazil Sprint 2026-06-14 — LGPD + Brazilian Portuguese
@@ -330,7 +330,7 @@ export const llmContent: Record<string, Partial<Record<Language, LLMArticle>>> =
   "galaxy-s26-local-ai-on-device-2026": a_galaxy_s26_local_ai_on_device_2026,
   "hbm-memory-on-device-ai-samsung-sk-hynix-2026": a_hbm_memory_on_device_ai_samsung_sk_hynix_2026,
   // DeepSeek Series 2026-06-19
-  "best-local-reasoning-model-deepseek-r1-2026": a_best_local_reasoning_model_deepseek_r1_2026,
+  "best-local-reasoning-model-deepseek-r1": a_best_local_reasoning_model_deepseek_r1,
   "deepseek-local-china-data-privacy-2026": a_deepseek_local_china_data_privacy_2026,
   // Dev-tool comparison sprint 2026-08-27
   "best-llm-api-gateway-2026": a_best_llm_api_gateway_2026,

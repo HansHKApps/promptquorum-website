@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 GB VRAM (RTX 4090 / M3 Max):** DS-R1-Distill-Qwen-32B Q4_K_M — 94.3% MATH-500, ahead of full V3 (90.2%) on that benchmark. For general chat use Qwen3-32B.',
           '**12–16 GB VRAM (RTX 3080 / M2 Pro):** DS-R1-Distill-Qwen-14B Q4_K_M — 93.9% MATH-500.',
           '**8 GB VRAM (RTX 3060 / M2 16 GB):** DS-R1-Distill-Qwen-7B Q4_K_M — 92.8% MATH-500.',
-          'For the full R1 reasoning family — hardware guide, benchmarks, and Ollama commands: [Best Local Reasoning Model 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [VRAM Cheatsheet](/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'For the full R1 reasoning family — hardware guide, benchmarks, and Ollama commands: [Best Local Reasoning Model 2026](/local-llms/best-local-reasoning-model-deepseek-r1) · [VRAM Cheatsheet](/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['Model', 'Parameters', 'Memory needed', 'Viable locally?'],
         rows: [
@@ -340,7 +340,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 GB VRAM (RTX 4090 / M3 Max):** DS-R1-Distill-Qwen-32B Q4_K_M — 94,3 % MATH-500, vor dem vollen V3 (90,2 %) in diesem Benchmark. Für allgemeinen Chat: Qwen3-32B.',
           '**12–16 GB VRAM (RTX 3080 / M2 Pro):** DS-R1-Distill-Qwen-14B Q4_K_M — 93,9 % MATH-500.',
           '**8 GB VRAM (RTX 3060 / M2 16 GB):** DS-R1-Distill-Qwen-7B Q4_K_M — 92,8 % MATH-500.',
-          'Für die vollständige R1-Reasoning-Familie — Hardware-Leitfaden, Benchmarks und Ollama-Befehle: [Bestes lokales Reasoning-Modell 2026](/de/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'Für die vollständige R1-Reasoning-Familie — Hardware-Leitfaden, Benchmarks und Ollama-Befehle: [Bestes lokales Reasoning-Modell 2026](/de/local-llms/best-local-reasoning-model-deepseek-r1) · [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['Modell', 'Parameter', 'Speicherbedarf', 'Lokal machbar?'],
         rows: [
@@ -550,7 +550,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 Go de VRAM (RTX 4090 / M3 Max) :** DS-R1-Distill-Qwen-32B Q4_K_M — 94,3 % MATH-500, devant V3 complet (90,2 %) sur ce benchmark. Pour le chat généraliste : Qwen3-32B.',
           '**12–16 Go de VRAM (RTX 3080 / M2 Pro) :** DS-R1-Distill-Qwen-14B Q4_K_M — 93,9 % MATH-500.',
           '**8 Go de VRAM (RTX 3060 / M2 16 Go) :** DS-R1-Distill-Qwen-7B Q4_K_M — 92,8 % MATH-500.',
-          'Pour la famille complète R1 reasoning — guide matériel, benchmarks et commandes Ollama : [Meilleur modèle de raisonnement local 2026](/fr/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [Antisèche VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'Pour la famille complète R1 reasoning — guide matériel, benchmarks et commandes Ollama : [Meilleur modèle de raisonnement local 2026](/fr/local-llms/best-local-reasoning-model-deepseek-r1) · [Antisèche VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['Modèle', 'Paramètres', 'Mémoire requise', 'Faisable en local ?'],
         rows: [
@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**VRAM 24 GB（RTX 4090／M3 Max）：**DS-R1-Distill-Qwen-32B Q4_K_M——MATH-500で94.3%と、フルV3（90.2%）を上回ります。一般的なチャットにはQwen3-32Bを。',
           '**VRAM 12〜16 GB（RTX 3080／M2 Pro）：**DS-R1-Distill-Qwen-14B Q4_K_M——MATH-500 93.9%。',
           '**VRAM 8 GB（RTX 3060／M2 16 GB）：**DS-R1-Distill-Qwen-7B Q4_K_M——MATH-500 92.8%。',
-          'R1推論ファミリー全体のガイド — ハードウェア選定、ベンチマーク、Ollamaコマンド：[2026年最高のローカル推論モデル](/ja/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'R1推論ファミリー全体のガイド — ハードウェア選定、ベンチマーク、Ollamaコマンド：[2026年最高のローカル推論モデル](/ja/local-llms/best-local-reasoning-model-deepseek-r1) · [VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['モデル', 'パラメーター', '必要メモリ', 'ローカル実行'],
         rows: [
@@ -970,7 +970,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 GB显存（RTX 4090／M3 Max）：**DS-R1-Distill-Qwen-32B Q4_K_M——MATH-500为94.3%，高于完整V3（90.2%）。通用对话请用Qwen3-32B。',
           '**12–16 GB显存（RTX 3080／M2 Pro）：**DS-R1-Distill-Qwen-14B Q4_K_M——MATH-500为93.9%。',
           '**8 GB显存（RTX 3060／M2 16 GB）：**DS-R1-Distill-Qwen-7B Q4_K_M——MATH-500为92.8%。',
-          'R1推理系列完整指南 — 硬件选择、基准测试与Ollama命令：[2026年最佳本地推理模型](/zh/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'R1推理系列完整指南 — 硬件选择、基准测试与Ollama命令：[2026年最佳本地推理模型](/zh/local-llms/best-local-reasoning-model-deepseek-r1) · [显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['模型', '参数量', '所需内存', '本地可行？'],
         rows: [
@@ -1187,7 +1187,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 GB de VRAM (RTX 4090 / M3 Max):** DS-R1-Distill-Qwen-32B Q4_K_M, 94,3% MATH-500, à frente do V3 completo (90,2%) nesse benchmark. Para chat geral use o Qwen3-32B.',
           '**12–16 GB de VRAM (RTX 3080 / M2 Pro):** DS-R1-Distill-Qwen-14B Q4_K_M, 93,9% MATH-500.',
           '**8 GB de VRAM (RTX 3060 / M2 16 GB):** DS-R1-Distill-Qwen-7B Q4_K_M, 92,8% MATH-500.',
-          'Para a família completa R1 de raciocínio — guia de hardware, benchmarks e comandos Ollama: [Melhor modelo de raciocínio local 2026](/pt/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [Guia de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'Para a família completa R1 de raciocínio — guia de hardware, benchmarks e comandos Ollama: [Melhor modelo de raciocínio local 2026](/pt/local-llms/best-local-reasoning-model-deepseek-r1) · [Guia de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['Modelo', 'Parâmetros', 'Memória necessária', 'Viável localmente?'],
         rows: [
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 GB de VRAM (RTX 4090 / M3 Max):** DS-R1-Distill-Qwen-32B Q4_K_M, 94,3 % MATH-500, por delante de V3 completo (90,2 %) en ese benchmark. Para chat general usa Qwen3-32B.',
           '**12–16 GB de VRAM (RTX 3080 / M2 Pro):** DS-R1-Distill-Qwen-14B Q4_K_M, 93,9 % MATH-500.',
           '**8 GB de VRAM (RTX 3060 / M2 16 GB):** DS-R1-Distill-Qwen-7B Q4_K_M, 92,8 % MATH-500.',
-          'Para la familia completa R1 reasoning — guía de hardware, benchmarks y comandos Ollama: [Mejor modelo de razonamiento local 2026](/es/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [Chuleta de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'Para la familia completa R1 reasoning — guía de hardware, benchmarks y comandos Ollama: [Mejor modelo de razonamiento local 2026](/es/local-llms/best-local-reasoning-model-deepseek-r1) · [Chuleta de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['Modelo', 'Parámetros', 'Memoria necesaria', '¿Viable en local?'],
         rows: [
@@ -1607,7 +1607,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**24 GB VRAM (RTX 4090 / M3 Max):** DS-R1-Distill-Qwen-32B Q4_K_M، بنسبة 94.3% في MATH-500، متقدماً على V3 الكامل (90.2%) في هذا الاختبار. وللمحادثة العامة استخدم Qwen3-32B.',
           '**12–16 GB VRAM (RTX 3080 / M2 Pro):** DS-R1-Distill-Qwen-14B Q4_K_M، بنسبة 93.9% في MATH-500.',
           '**8 GB VRAM (RTX 3060 / M2 16 GB):** DS-R1-Distill-Qwen-7B Q4_K_M، بنسبة 92.8% في MATH-500.',
-          'لعائلة R1 الاستدلالية الكاملة — دليل الأجهزة والمعايير وأوامر Ollama: [أفضل نموذج استدلال محلي 2026](/ar/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [جدول مرجعي VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'لعائلة R1 الاستدلالية الكاملة — دليل الأجهزة والمعايير وأوامر Ollama: [أفضل نموذج استدلال محلي 2026](/ar/local-llms/best-local-reasoning-model-deepseek-r1) · [جدول مرجعي VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['النموذج', 'المعاملات', 'الذاكرة المطلوبة', 'ممكن محلياً؟'],
         rows: [
@@ -1816,7 +1816,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**VRAM 24 GB(RTX 4090／M3 Max):** DS-R1-Distill-Qwen-32B Q4_K_M — MATH-500 94.3%로 전체 V3(90.2%)를 앞섭니다. 일반 대화에는 Qwen3-32B를 쓰세요.',
           '**VRAM 12–16 GB(RTX 3080／M2 Pro):** DS-R1-Distill-Qwen-14B Q4_K_M — MATH-500 93.9%.',
           '**VRAM 8 GB(RTX 3060／M2 16 GB):** DS-R1-Distill-Qwen-7B Q4_K_M — MATH-500 92.8%.',
-          'R1 추론 패밀리 완전 가이드 — 하드웨어 선택, 벤치마크 및 Ollama 명령어: [2026년 최고의 로컬 추론 모델](/ko/local-llms/best-local-reasoning-model-deepseek-r1-2026) · [VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
+          'R1 추론 패밀리 완전 가이드 — 하드웨어 선택, 벤치마크 및 Ollama 명령어: [2026년 최고의 로컬 추론 모델](/ko/local-llms/best-local-reasoning-model-deepseek-r1) · [VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)',
         ],
         columns: ['모델', '파라미터', '필요 메모리', '로컬 실행 가능?'],
         rows: [

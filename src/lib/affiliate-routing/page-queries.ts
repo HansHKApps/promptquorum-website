@@ -19,7 +19,7 @@ export const PAGE_QUERIES: Readonly<Record<string, string>> = {
   '/balcony-solar/allpowers-balcony-solar': 'balcony solar kit 800W',
   '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': 'cloud GPU server',
   '/local-llms/best-ai-agent-framework': 'AI agent framework',
-  '/local-llms/best-local-reasoning-model-deepseek-r1-2026': 'DeepSeek R1',
+  '/local-llms/best-local-reasoning-model-deepseek-r1': 'DeepSeek R1',
   '/local-llms/local-llm-cost-calculator-build-vs-rent-2026': 'RTX 4090 24GB',
   '/local-llms/local-llm-hardware-guide': 'DDR5 64GB',
   '/local-llms/soc2-iso27001-self-hosted-llm-compliance': 'SOC 2 compliance software',
