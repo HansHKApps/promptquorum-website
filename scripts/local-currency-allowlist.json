@@ -40,6 +40,10 @@
     "src/lib/power-local-llm/articles/voicestudio-review.ts": {
       "reason": "All dollar amounts are VoiceStudio Pro prices (yearly and Lifetime, launch and list) billed by the vendor in USD only and shown in USD on its Pro page; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/paperclip-review.ts": {
+      "reason": "The only dollar amounts are the maker's own estimates of model and API spend per month (quickstart: $5-20 to try, $20-100 for an active company), billed in USD by the model providers the user connects; Paperclip itself is free and no hardware or retail prices appear.",
+      "date": "2026-12-23"
     }
   }
 }
