@@ -1518,5 +1518,6 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/prompt-bites/best-frontend-for-ollama,926,1884,1081,123,116.7,13.3,28,25429d00f,c960d04ac
 2026-12-23,batch4,/power-local-llm/kokoro-vs-elevenlabs,5975,6422,2083,1636,34.9,27.4,29,cd4719288,021be7ae8
 2026-12-23,batch4,/power-local-llm/local-llm-images-video-compared,1700,2796,1344,248,79.1,14.6,29,0cebb6545,d55c2024b
+2026-12-23,batch4,/local-llms/apple-silicon-whisper-metal-benchmark,2318,3794,2205,729,95.1,31.4,19,5958b5ab7,2f09c5ddb
 2026-12-23,batch4,/power-local-llm/elevenlabs-vs-local-tts-piper-xtts,6657,7651,1314,320,19.7,4.8,24,db12a46aa,f6237a076
 2026-12-23,batch4,/power-local-llm/cozyclay-review,3103,4307,1618,414,52.1,13.3,20,48032d5e5,2d10a0460
