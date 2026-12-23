@@ -136344,5 +136344,71 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4bd2239f-1717-4314-a3f9-8d7dc83c8ed7",
+    "slug": "power-local-llm/aqbot-review",
+    "date": "2026-12-23T16:08:14.811Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What is confirmed.",
+        "new": "AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What the maker states."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows und Linux. Was belegt ist.",
+        "new": "AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows, Linux. Laut Hersteller."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce qui est confirmé, ou non.",
+        "new": "AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce que l’éditeur indique, sans test."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Qué está confirmado y qué no.",
+        "new": "AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Lo que indica el desarrollador."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que está confirmado.",
+        "new": "O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que o desenvolvedor informa."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。確認できたことと、できなかったことをまとめました。",
+        "new": "AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。開発元の説明と、確認できなかったことをまとめました。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。已确认和未确认的内容一览。",
+        "new": "AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。开发者的说明与未核实的内容一览。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 확인된 내용과 확인되지 않은 내용을 정리했습니다.",
+        "new": "AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 개발사의 설명과 확인하지 못한 내용을 정리했습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما الذي تأكد وما الذي لم يتأكد.",
+        "new": "AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما يقوله المطوّر وما لم يتأكد."
+      }
+    ],
+    "reason": "Refresh: meta descriptions now attribute to the maker (was 'what is confirmed'); no GSC data beyond brand queries",
+    "queries": [
+      "aqbot",
+      "abqtbot",
+      "aq bot"
+    ],
+    "baseline": {
+      "position": 9.3,
+      "impressions": 225,
+      "clicks": 2,
+      "ctr": 0.008888888888888889,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
