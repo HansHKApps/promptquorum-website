@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Plattform": "Linux",
-            "Bezugsquelle": "x86_64-.deb, -.rpm oder -.AppImage, oder AUR-Paket"
+            "Bezugsquelle": "x86_64: .deb, .rpm oder .AppImage, oder AUR-Paket"
           },
           {
             "Plattform": "Docker",
