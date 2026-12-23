@@ -130535,7 +130535,7 @@
       {
         "field": "en.seoTitle",
         "old": "Best Local LLM for Structured JSON Output | Prompt Bites",
-        "new": "Best Local LLM for Structured JSON 2026 | Prompt Bites"
+        "new": "Structured JSON Output from Local LLMs 2026 | Prompt Bites"
       },
       {
         "field": "en.metaDescription",
@@ -130561,6 +130561,21 @@
         "field": "fr.metaDescription",
         "old": "Obtenir un JSON fiable avec un LLM local : décodage contraint dans Ollama, llama.cpp et LM Studio, avec ses limites et les cas où le prompting suffit.",
         "new": "JSON fiable avec un LLM local : décodage contraint par schéma dans Ollama, llama.cpp, LM Studio et vLLM, limites documentées et cas où le prompting suffit."
+      },
+      {
+        "field": "en.title",
+        "old": "Best Local LLM for Reliable Structured JSON Output?",
+        "new": "Reliable Structured JSON Output from a Local LLM: What the Docs Say"
+      },
+      {
+        "field": "de.title",
+        "old": "Welches lokale LLM liefert zuverlässige strukturierte JSON-Ausgabe?",
+        "new": "So erhalten Sie zuverlässige strukturierte JSON-Ausgabe von einem lokalen LLM"
+      },
+      {
+        "field": "fr.title",
+        "old": "Quel LLM local fournit une sortie JSON structurée fiable ?",
+        "new": "Comment obtenir une sortie JSON structurée fiable avec un LLM local ?"
       },
       {
         "field": "ja.title",
@@ -130595,7 +130610,7 @@
       {
         "field": "es.title",
         "old": "¿Qué LLM local ofrece salida JSON estructurada fiable?",
-        "new": "¿Qué LLM local da una salida JSON estructurada fiable?"
+        "new": "¿Cómo conseguir una salida JSON estructurada fiable con un LLM local?"
       },
       {
         "field": "es.seoTitle",
@@ -130610,7 +130625,7 @@
       {
         "field": "pt.title",
         "old": "Qual LLM local oferece saída JSON estruturada confiável?",
-        "new": "Qual LLM local entrega uma saída JSON estruturada confiável?"
+        "new": "Como obter uma saída JSON estruturada confiável com um LLM local?"
       },
       {
         "field": "pt.seoTitle",
@@ -130625,7 +130640,7 @@
       {
         "field": "ar.title",
         "old": "ما هو أفضل نموذج لغوي محلي لإخراج JSON منظم وموثوق؟",
-        "new": "أي نموذج LLM محلي يعطي مخرجات JSON منظمة موثوقة؟"
+        "new": "كيف تحصل على مخرجات JSON منظمة موثوقة من نموذج LLM محلي؟"
       },
       {
         "field": "ar.seoTitle",
@@ -130640,7 +130655,7 @@
       {
         "field": "ko.title",
         "old": "신뢰할 수 있는 구조화된 JSON 출력에 가장 좋은 로컬 LLM은?",
-        "new": "안정적인 JSON 구조화 출력을 내는 로컬 LLM은?"
+        "new": "로컬 LLM에서 안정적인 JSON 구조화 출력을 얻는 방법"
       },
       {
         "field": "ko.seoTitle",

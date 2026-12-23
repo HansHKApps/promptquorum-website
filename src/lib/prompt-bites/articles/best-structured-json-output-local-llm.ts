@@ -6,8 +6,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-en.webp',
-    title: 'Best Local LLM for Reliable Structured JSON Output?',
-    seoTitle: 'Best Local LLM for Structured JSON 2026 | Prompt Bites',
+    title: 'Reliable Structured JSON Output from a Local LLM: What the Docs Say',
+    seoTitle: 'Structured JSON Output from Local LLMs 2026 | Prompt Bites',
     metaDescription:
       'Reliable JSON from a local LLM: schema-constrained decoding in Ollama, llama.cpp, LM Studio and vLLM, documented limits, and when prompting is enough.',
     publishDate: '2026-07-14',
@@ -75,7 +75,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Why Constrained Decoding Matters',
         content: [
           'Prompting a model to answer only in JSON does not remove malformed output, because the model still chooses each token itself: a stray comma, an unescaped quote or a missing closing brace breaks parsing. Constrained decoding changes the sampling step. The llama.cpp README describes grammars that "constrain model outputs", and the LM Studio documentation says that giving the endpoint a JSON schema "will cause the LLM to respond in valid JSON conforming to the schema provided". These are the tool makers\' statements; they depend on the tool supporting the schema features you use and on generation finishing before a token limit.',
-          'Constrained decoding constrains structure, not meaning: the model can still put a wrong value in a correctly formatted field. The LLMStructBench abstract says its strongest prompting strategies secure structural validity for smaller models while raising the count of semantic errors. Validate that field values make sense for your use case, not only that the JSON parses.',
+          'Constrained decoding constrains structure, not meaning: the model can still put a wrong value in a correctly formatted field. The LLMStructBench abstract says that choosing the right prompting strategy especially helps smaller or less reliable models produce structurally valid output, but increases the number of semantic errors. Validate that field values make sense for your use case, not only that the JSON parses.',
         ],
       },
       whenPromptingIsEnough: {
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:** set the `format` field of the API request to a JSON schema (or `"json"` for generic JSON). The Ollama documentation says it is ideal to also pass the schema as a string in the prompt, lists lowering the temperature (for example to 0) among its tips, and says structured outputs work through the OpenAI-compatible API via `response_format`. It also states that Ollama\'s cloud currently does not support structured outputs.',
-          '**llama.cpp:** the grammar README describes `-j` / `--json` with a schema on the command line (or `--grammar` / `--grammar-file` for a hand-written GBNF grammar); `llama-server` takes `json_schema` on completion endpoints and `response_format` on `/chat/completions`. The README says the schema only constrains the output and is not injected into the prompt (tool calling excepted), so describe the structure in the prompt too. It supports a subset of JSON Schema and says unsupported features are skipped silently, so inspect the generated grammar. A separate llama.cpp document describes an optional LLGuidance build in which, per that document, unsupported schemas return an error and no keywords are silently ignored.',
+          '**llama.cpp:** the grammar README describes `-j` / `--json` with a schema on the command line (or `--grammar` / `--grammar-file` for a hand-written GBNF grammar); `llama-server` takes `json_schema` on completion endpoints and `response_format` on `/chat/completions`. The README says the schema only constrains the output and is not injected into the prompt (tool calling excepted), so describe the structure in the prompt too. It supports a subset of JSON Schema and says unsupported features are skipped silently, so inspect the generated grammar. A separate llama.cpp document describes an optional LLGuidance build in which, per that document, unsupported schemas produce an error message and no keywords are silently ignored (the same document says errors are printed to stderr and generation continues).',
           '**LM Studio:** send `response_format` with `type` set to `json_schema` and a `json_schema` object (with `name` and `schema`) to the OpenAI-compatible `/v1/chat/completions` endpoint. The documentation says GGUF models use llama.cpp grammar-based sampling and MLX models use Outlines, and that "Not all models are capable of structured output, particularly LLMs below 7B parameters". It advises checking the model card README.',
           '**vLLM:** its documentation (developer-preview docs) says vLLM generates structured outputs with xgrammar or guidance as backends. On the OpenAI-compatible server, pass `response_format` with `json_schema`, or the `structured_outputs` extra parameter (`json`, `regex`, `choice`, `grammar` or `structural_tag`). The docs say the older `guided_json` family of fields was removed in v0.12.0, and that, while not strictly necessary, it is normally better to indicate the JSON schema and how fields should be populated in the prompt.',
         ],
@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Partial JSON Schema support:** the llama.cpp README lists nested `$ref` and `prefixItems` as broken, no `patternProperties`, `minimum` and `maximum` only for integers, patterns that must start with `^` and end with `$`, and no `uri` or `email` string formats. It also says `additionalProperties` defaults to `false`, unlike the JSON Schema specification, and that unsupported features are skipped silently. Test your schema on the tool you deploy.',
           '**Small or unsuited models:** LM Studio cautions about models below 7B parameters. Validate values in code and keep a retry path.',
           '**Reasoning models:** the vLLM documentation says that with Qwen3 Coder models and reasoning enabled, structured outputs might become disabled if the reasoning content is not parsed into the separate `reasoning` field (v0.11.2 and later), and names `--structured-outputs-config.enable_in_reasoning=True` to use both. It adds that custom grammars containing reasoning or tool-call boundary tokens may need token-level elements, while JSON schemas that constrain only the final answer are not affected.',
-          '**Wrong values:** in the LLMStructBench Table III, even the setting with the fewest parsing failures (18) recorded 20,652 mistakes (value deviations or extra keys) across all tests, counted separately from missing keys (1,169) and parsing failures. Parsing is not the same as correct.',
+          '**Wrong values:** in the LLMStructBench Table III, even the setting with the fewest parsing failures (18) recorded 20,652 mistakes (value deviations or extra keys) across all tests, counted separately from missing keys or values (1,169) and parsing failures. Parsing is not the same as correct.',
         ],
       },
       faq: {
@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Does the same schema work in Ollama, llama.cpp, LM Studio and vLLM?',
-            a: 'Not always. llama.cpp supports a subset of JSON Schema and skips unsupported features silently, while its optional LLGuidance build returns an error, per the llama.cpp document read. vLLM lets you choose a backend (xgrammar or guidance) and documents Rust-style regex syntax for its backends. The JSONSchemaBench paper reports coverage differences between frameworks. Keep schemas simple (flat objects, arrays, enums, typed fields) and test them on the tool you deploy.',
+            a: 'Not always. llama.cpp supports a subset of JSON Schema and skips unsupported features silently, while its optional LLGuidance build prints an error message instead, per the llama.cpp document read. vLLM lets you choose a backend (xgrammar or guidance) and documents Rust-style regex syntax for its backends. The JSONSchemaBench paper reports coverage differences between frameworks. Keep schemas simple (flat objects, arrays, enums, typed fields) and test them on the tool you deploy.',
           },
           {
             q: 'Does it work with reasoning models?',
@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-de.webp',
-    title: 'Welches lokale LLM liefert zuverlässige strukturierte JSON-Ausgabe?',
+    title: 'So erhalten Sie zuverlässige strukturierte JSON-Ausgabe von einem lokalen LLM',
     seoTitle: 'Lokales LLM für strukturiertes JSON 2026 | Prompt Bites',
     metaDescription:
       'Zuverlässiges JSON aus lokalem LLM: schemabeschränktes Dekodieren in Ollama, llama.cpp, LM Studio und vLLM, dokumentierte Grenzen, wann Prompting reicht.',
@@ -259,7 +259,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Warum beschränktes Dekodieren wichtig ist',
         content: [
           'Ein Modell zu bitten, nur in JSON zu antworten, beseitigt fehlerhafte Ausgaben nicht, denn das Modell wählt jedes Token weiterhin selbst: ein überzähliges Komma, ein nicht maskiertes Anführungszeichen oder eine fehlende schließende Klammer unterbricht das Parsing. Beschränktes Dekodieren ändert den Sampling-Schritt. Die llama.cpp-README beschreibt Grammatiken, die Modellausgaben beschränken, und die LM-Studio-Dokumentation sagt, ein an den Endpunkt übergebenes JSON-Schema veranlasse das LLM, mit gültigem JSON gemäß dem Schema zu antworten. Das sind Aussagen der Tool-Hersteller; sie setzen voraus, dass das Tool die genutzten Schema-Funktionen unterstützt und die Generierung vor einem Token-Limit endet.',
-          'Beschränktes Dekodieren beschränkt die Struktur, nicht die Bedeutung: Das Modell kann weiterhin einen falschen Wert in ein korrekt formatiertes Feld setzen. Laut Abstract von LLMStructBench sichern die besten Prompting-Strategien bei kleineren Modellen die strukturelle Gültigkeit, erhöhen aber die Zahl semantischer Fehler. Prüfen Sie, ob die Feldwerte für Ihren Anwendungsfall sinnvoll sind, nicht nur, ob das JSON geparst werden kann.',
+          'Beschränktes Dekodieren beschränkt die Struktur, nicht die Bedeutung: Das Modell kann weiterhin einen falschen Wert in ein korrekt formatiertes Feld setzen. Laut Abstract von LLMStructBench hilft die Wahl der richtigen Prompting-Strategie vor allem kleineren oder weniger zuverlässigen Modellen, strukturell gültige Ausgaben zu erzeugen, erhöht aber die Zahl semantischer Fehler. Prüfen Sie, ob die Feldwerte für Ihren Anwendungsfall sinnvoll sind, nicht nur, ob das JSON geparst werden kann.',
         ],
       },
       whenPromptingIsEnough: {
@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:** Setzen Sie das Feld `format` der API-Anfrage auf ein JSON-Schema (oder auf `"json"` für beliebiges JSON). Die Ollama-Dokumentation nennt es ideal, das Schema zusätzlich als Zeichenkette im Prompt zu übergeben, führt unter ihren Tipps eine niedrigere Temperatur (etwa 0) auf und sagt, strukturierte Ausgaben funktionierten auch über die OpenAI-kompatible API mit `response_format`. Außerdem steht dort, dass Ollamas Cloud strukturierte Ausgaben derzeit nicht unterstützt.',
-          '**llama.cpp:** Die Grammatik-README beschreibt `-j` / `--json` mit einem Schema auf der Kommandozeile (oder `--grammar` bzw. `--grammar-file` für eine selbst geschriebene GBNF-Grammatik); `llama-server` nimmt `json_schema` an den Completion-Endpunkten und `response_format` bei `/chat/completions` entgegen. Laut README beschränkt das Schema nur die Ausgabe und wird nicht in den Prompt eingefügt (Tool-Aufrufe ausgenommen); beschreiben Sie die Struktur daher auch im Prompt. Unterstützt wird eine Teilmenge von JSON Schema, nicht unterstützte Funktionen werden laut README stillschweigend übersprungen; prüfen Sie daher die erzeugte Grammatik. Ein separates llama.cpp-Dokument beschreibt einen optionalen LLGuidance-Build, bei dem laut diesem Dokument nicht unterstützte Schemas einen Fehler liefern und keine Schlüsselwörter stillschweigend ignoriert werden.',
+          '**llama.cpp:** Die Grammatik-README beschreibt `-j` / `--json` mit einem Schema auf der Kommandozeile (oder `--grammar` bzw. `--grammar-file` für eine selbst geschriebene GBNF-Grammatik); `llama-server` nimmt `json_schema` an den Completion-Endpunkten und `response_format` bei `/chat/completions` entgegen. Laut README beschränkt das Schema nur die Ausgabe und wird nicht in den Prompt eingefügt (Tool-Aufrufe ausgenommen); beschreiben Sie die Struktur daher auch im Prompt. Unterstützt wird eine Teilmenge von JSON Schema, nicht unterstützte Funktionen werden laut README stillschweigend übersprungen; prüfen Sie daher die erzeugte Grammatik. Ein separates llama.cpp-Dokument beschreibt einen optionalen LLGuidance-Build, bei dem laut diesem Dokument nicht unterstützte Schemas eine Fehlermeldung erzeugen und keine Schlüsselwörter stillschweigend ignoriert werden (dasselbe Dokument sagt, dass Fehler auf stderr ausgegeben werden und die Generierung fortgesetzt wird).',
           '**LM Studio:** Senden Sie `response_format` mit `type` gleich `json_schema` und einem `json_schema`-Objekt (mit `name` und `schema`) an den OpenAI-kompatiblen Endpunkt `/v1/chat/completions`. Laut Dokumentation nutzen GGUF-Modelle das grammatikbasierte Sampling von llama.cpp und MLX-Modelle Outlines; nicht alle Modelle beherrschten strukturierte Ausgaben, insbesondere Modelle unter 7B Parametern. Die Dokumentation rät, die README der Modellkarte zu prüfen.',
           '**vLLM:** Laut Dokumentation (Entwickler-Vorschau) erzeugt vLLM strukturierte Ausgaben mit xgrammar oder guidance als Backend. Auf dem OpenAI-kompatiblen Server übergeben Sie `response_format` mit `json_schema` oder den Zusatzparameter `structured_outputs` (`json`, `regex`, `choice`, `grammar` oder `structural_tag`). Die Dokumentation nennt die älteren `guided_json`-Felder als in v0.12.0 entfernt und sagt, es sei zwar nicht zwingend nötig, aber meist besser, das JSON-Schema und die Befüllung der Felder im Prompt anzugeben.',
         ],
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Teilweise JSON-Schema-Unterstützung:** Die llama.cpp-README führt verschachtelte `$ref` und `prefixItems` als defekt auf, kennt kein `patternProperties`, `minimum` und `maximum` nur für Ganzzahlen, Muster müssen mit `^` beginnen und mit `$` enden, und die String-Formate `uri` und `email` fehlen. Außerdem steht dort, dass `additionalProperties` standardmäßig `false` ist (anders als in der JSON-Schema-Spezifikation) und dass nicht unterstützte Funktionen stillschweigend übersprungen werden. Testen Sie Ihr Schema mit dem Tool, das Sie einsetzen.',
           '**Kleine oder ungeeignete Modelle:** LM Studio warnt vor Modellen unter 7B Parametern. Validieren Sie Werte im Code und halten Sie einen Wiederholungspfad bereit.',
           '**Reasoning-Modelle:** Laut vLLM-Dokumentation können strukturierte Ausgaben bei Qwen3-Coder-Modellen mit aktiviertem Reasoning deaktiviert werden, wenn der Reasoning-Inhalt nicht in das separate Feld `reasoning` geparst wird (ab v0.11.2); für beides zusammen nennt sie `--structured-outputs-config.enable_in_reasoning=True`. Eigene Grammatiken mit Reasoning- oder Tool-Call-Grenztoken könnten Elemente auf Token-Ebene brauchen, JSON-Schemas, die nur die endgültige Antwort beschränken, seien nicht betroffen.',
-          '**Falsche Werte:** In Tabelle III von LLMStructBench verzeichnete selbst die Einstellung mit den wenigsten Parsing-Fehlern (18) über alle Tests 20.652 Fehler (abweichende Werte oder zusätzliche Schlüssel), getrennt gezählt von fehlenden Schlüsseln (1.169) und Parsing-Fehlern. Parsbar ist nicht dasselbe wie korrekt.',
+          '**Falsche Werte:** In Tabelle III von LLMStructBench verzeichnete selbst die Einstellung mit den wenigsten Parsing-Fehlern (18) über alle Tests 20.652 Fehler (abweichende Werte oder zusätzliche Schlüssel), getrennt gezählt von fehlenden Schlüsseln oder Werten (1.169) und Parsing-Fehlern. Parsbar ist nicht dasselbe wie korrekt.',
         ],
       },
       faq: {
@@ -338,7 +338,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Funktioniert dasselbe Schema in Ollama, llama.cpp, LM Studio und vLLM?',
-            a: 'Nicht immer. llama.cpp unterstützt eine Teilmenge von JSON Schema und überspringt nicht unterstützte Funktionen stillschweigend, während der optionale LLGuidance-Build laut dem gelesenen llama.cpp-Dokument einen Fehler liefert. Bei vLLM wählen Sie ein Backend (xgrammar oder guidance), und die Dokumentation nennt für diese Backends eine Regex-Syntax im Rust-Stil. Das JSONSchemaBench-Paper berichtet Unterschiede in der Abdeckung zwischen Frameworks. Halten Sie Schemas einfach (flache Objekte, Arrays, Aufzählungen, typisierte Felder) und testen Sie sie mit dem Tool, das Sie einsetzen.',
+            a: 'Nicht immer. llama.cpp unterstützt eine Teilmenge von JSON Schema und überspringt nicht unterstützte Funktionen stillschweigend, während der optionale LLGuidance-Build laut dem gelesenen llama.cpp-Dokument stattdessen eine Fehlermeldung ausgibt. Bei vLLM wählen Sie ein Backend (xgrammar oder guidance), und die Dokumentation nennt für diese Backends eine Regex-Syntax im Rust-Stil. Das JSONSchemaBench-Paper berichtet Unterschiede in der Abdeckung zwischen Frameworks. Halten Sie Schemas einfach (flache Objekte, Arrays, Aufzählungen, typisierte Felder) und testen Sie sie mit dem Tool, das Sie einsetzen.',
           },
           {
             q: 'Funktioniert es mit Reasoning-Modellen?',
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-fr.webp',
-    title: 'Quel LLM local fournit une sortie JSON structurée fiable ?',
+    title: 'Comment obtenir une sortie JSON structurée fiable avec un LLM local ?',
     seoTitle: 'LLM local et sortie JSON structurée 2026 | Prompt Bites',
     metaDescription:
       'JSON fiable avec un LLM local : décodage contraint par schéma dans Ollama, llama.cpp, LM Studio et vLLM, limites documentées et cas où le prompting suffit.',
@@ -443,7 +443,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Pourquoi le décodage contraint compte',
         content: [
           'Demander à un modèle de répondre uniquement en JSON n\'élimine pas les sorties mal formées, car le modèle choisit toujours lui-même chaque token : une virgule superflue, un guillemet non échappé ou une accolade fermante manquante interrompt l\'analyse. Le décodage contraint modifie l\'étape d\'échantillonnage. Le README de llama.cpp décrit des grammaires qui contraignent les sorties du modèle, et la documentation de LM Studio indique que fournir un schéma JSON au point d\'accès amène le LLM à répondre en JSON valide conforme au schéma. Ce sont des déclarations des éditeurs des outils ; elles supposent que l\'outil prenne en charge les fonctions de schéma utilisées et que la génération se termine avant une limite de tokens.',
-          'Le décodage contraint contraint la structure, pas le sens : le modèle peut toujours placer une valeur erronée dans un champ correctement formaté. Selon le résumé de LLMStructBench, ses meilleures stratégies de prompting garantissent la validité structurelle des petits modèles mais augmentent le nombre d\'erreurs sémantiques. Vérifiez que les valeurs des champs ont du sens pour votre cas d\'usage, pas seulement que le JSON s\'analyse.',
+          'Le décodage contraint contraint la structure, pas le sens : le modèle peut toujours placer une valeur erronée dans un champ correctement formaté. Selon le résumé de LLMStructBench, le choix de la bonne stratégie de prompting aide surtout les modèles plus petits ou moins fiables à produire une sortie structurellement valide, mais augmente le nombre d\'erreurs sémantiques. Vérifiez que les valeurs des champs ont du sens pour votre cas d\'usage, pas seulement que le JSON s\'analyse.',
         ],
       },
       whenPromptingIsEnough: {
@@ -462,7 +462,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama :** définissez le champ `format` de la requête d\'API sur un schéma JSON (ou sur `"json"` pour un JSON quelconque). La documentation d\'Ollama juge idéal de transmettre aussi le schéma sous forme de chaîne dans le prompt, range une température plus basse (par exemple 0) parmi ses conseils et indique que les sorties structurées fonctionnent aussi via l\'API compatible OpenAI avec `response_format`. Elle précise également que le cloud d\'Ollama ne prend actuellement pas en charge les sorties structurées.',
-          '**llama.cpp :** le README sur les grammaires décrit `-j` / `--json` avec un schéma en ligne de commande (ou `--grammar` / `--grammar-file` pour une grammaire GBNF écrite à la main) ; `llama-server` accepte `json_schema` sur les points d\'accès de complétion et `response_format` sur `/chat/completions`. Selon le README, le schéma ne fait que contraindre la sortie et n\'est pas injecté dans le prompt (hors appel d\'outils) : décrivez donc aussi la structure dans le prompt. Un sous-ensemble de JSON Schema est pris en charge et, selon le README, les fonctions non prises en charge sont ignorées silencieusement ; inspectez donc la grammaire générée. Un document distinct de llama.cpp décrit une compilation LLGuidance facultative dans laquelle, selon ce document, les schémas non pris en charge renvoient une erreur et aucun mot-clé n\'est ignoré silencieusement.',
+          '**llama.cpp :** le README sur les grammaires décrit `-j` / `--json` avec un schéma en ligne de commande (ou `--grammar` / `--grammar-file` pour une grammaire GBNF écrite à la main) ; `llama-server` accepte `json_schema` sur les points d\'accès de complétion et `response_format` sur `/chat/completions`. Selon le README, le schéma ne fait que contraindre la sortie et n\'est pas injecté dans le prompt (hors appel d\'outils) : décrivez donc aussi la structure dans le prompt. Un sous-ensemble de JSON Schema est pris en charge et, selon le README, les fonctions non prises en charge sont ignorées silencieusement ; inspectez donc la grammaire générée. Un document distinct de llama.cpp décrit une compilation LLGuidance facultative dans laquelle, selon ce document, les schémas non pris en charge produisent un message d\'erreur et aucun mot-clé n\'est ignoré silencieusement (le même document indique que les erreurs sont affichées sur stderr et que la génération se poursuit).',
           '**LM Studio :** envoyez `response_format` avec `type` défini sur `json_schema` et un objet `json_schema` (avec `name` et `schema`) au point d\'accès compatible OpenAI `/v1/chat/completions`. Selon la documentation, les modèles GGUF utilisent l\'échantillonnage par grammaire de llama.cpp et les modèles MLX utilisent Outlines ; tous les modèles ne gèrent pas la sortie structurée, en particulier ceux de moins de 7B paramètres. La documentation conseille de consulter le README de la fiche du modèle.',
           '**vLLM :** selon sa documentation (documentation en préversion développeur), vLLM génère des sorties structurées avec xgrammar ou guidance comme backends. Sur le serveur compatible OpenAI, transmettez `response_format` avec `json_schema`, ou le paramètre supplémentaire `structured_outputs` (`json`, `regex`, `choice`, `grammar` ou `structural_tag`). La documentation indique que les anciens champs de la famille `guided_json` ont été supprimés dans la v0.12.0 et que, sans que ce soit strictement nécessaire, il est normalement préférable d\'indiquer dans le prompt le schéma JSON et la manière de remplir les champs.',
         ],
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'La documentation de LM Studio indique que tous les modèles ne gèrent pas la sortie structurée, en particulier ceux de moins de 7B paramètres, et renvoie au README de la fiche du modèle.',
           'Le preprint LLMStructBench (arXiv, soumis le 16 février 2026 ; 22 modèles à poids ouverts de 0,6B à 70B paramètres, exécutés via Ollama) écrit dans son résumé que le choix de la bonne stratégie de prompting compte plus que les attributs habituels comme la taille du modèle. Sa notation a favorisé des réglages différents selon les modèles : prompt seul avec schéma et exemple pour 11 modèles, schéma dans `format` plus prompt pour 8 et mode `"json"` plus prompt pour 3.',
-          'L\'article JSONSchemaBench (arXiv, version 3 du 27 février 2025) a comparé six cadres de décodage contraint (Guidance, Outlines, Llamacpp, XGrammar, OpenAI, Gemini) sur 10{N}000 schémas réels et signale des différences de vitesse, de couverture des fonctions de schéma et de qualité de sortie. Son code est publié dans l\'organisation GitHub guidance-ai, et Guidance est l\'un des six cadres testés : ce classement vient donc d\'une partie intéressée. Les essais avec llama.cpp utilisaient Llama-3.1-8B-Instruct.',
+          'L\'article JSONSchemaBench (arXiv, version 3 du 27 février 2025) a comparé six cadres de décodage contraint (Guidance, Outlines, Llamacpp, XGrammar, OpenAI, Gemini) sur 10 000 schémas réels et signale des différences de vitesse, de couverture des fonctions de schéma et de qualité de sortie. Son code est publié dans l\'organisation GitHub guidance-ai, et Guidance est l\'un des six cadres testés : ce classement vient donc d\'une partie intéressée. Les essais avec llama.cpp utilisaient Llama-3.1-8B-Instruct.',
           'Des guides tiers citent des modèles précis pour la sortie structurée. PromptQuorum ne les a pas testés et n\'en nomme aucun ici : testez deux ou trois modèles candidats sur votre propre schéma dans l\'environnement que vous déploierez.',
         ],
       },
@@ -493,7 +493,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Prise en charge partielle de JSON Schema :** le README de llama.cpp indique que les `$ref` imbriqués et `prefixItems` sont défectueux, qu\'il n\'y a pas de `patternProperties`, que `minimum` et `maximum` ne valent que pour les entiers, que les motifs doivent commencer par `^` et finir par `$`, et que les formats de chaîne `uri` et `email` manquent. Il précise aussi que `additionalProperties` vaut `false` par défaut, contrairement à la spécification JSON Schema, et que les fonctions non prises en charge sont ignorées silencieusement. Testez votre schéma sur l\'outil que vous déployez.',
           '**Petits modèles ou modèles inadaptés :** LM Studio met en garde contre les modèles de moins de 7B paramètres. Validez les valeurs dans le code et prévoyez une relance.',
           '**Modèles de raisonnement :** selon la documentation de vLLM, avec les modèles Qwen3 Coder et le raisonnement activé, les sorties structurées peuvent être désactivées si le contenu de raisonnement n\'est pas analysé dans le champ séparé `reasoning` (v0.11.2 et suivantes) ; elle cite `--structured-outputs-config.enable_in_reasoning=True` pour utiliser les deux. Des grammaires personnalisées contenant des jetons de frontière de raisonnement ou d\'appel d\'outil peuvent exiger des éléments au niveau des tokens, tandis que les schémas JSON qui ne contraignent que la réponse finale ne sont pas concernés.',
-          '**Valeurs fausses :** dans le tableau III de LLMStructBench, même le réglage avec le moins d\'échecs d\'analyse (18) a enregistré 20 652 erreurs (valeurs divergentes ou clés en trop) sur l\'ensemble des tests, comptées séparément des clés manquantes (1 169) et des échecs d\'analyse. Analysable ne veut pas dire correct.',
+          '**Valeurs fausses :** dans le tableau III de LLMStructBench, même le réglage avec le moins d\'échecs d\'analyse (18) a enregistré 20 652 erreurs (valeurs divergentes ou clés en trop) sur l\'ensemble des tests, comptées séparément des clés ou valeurs manquantes (1 169) et des échecs d\'analyse. Analysable ne veut pas dire correct.',
         ],
       },
       faq: {
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Le même schéma fonctionne-t-il dans Ollama, llama.cpp, LM Studio et vLLM ?',
-            a: 'Pas toujours. llama.cpp prend en charge un sous-ensemble de JSON Schema et ignore silencieusement les fonctions non prises en charge, alors que sa compilation LLGuidance facultative renvoie une erreur, selon le document llama.cpp lu. Avec vLLM, vous choisissez un backend (xgrammar ou guidance) et la documentation indique une syntaxe d\'expressions régulières de type Rust pour ses backends. L\'article JSONSchemaBench signale des différences de couverture entre cadres. Gardez des schémas simples (objets plats, tableaux, énumérations, champs typés) et testez-les sur l\'outil que vous déployez.',
+            a: 'Pas toujours. llama.cpp prend en charge un sous-ensemble de JSON Schema et ignore silencieusement les fonctions non prises en charge, alors que sa compilation LLGuidance facultative affiche plutôt un message d\'erreur, selon le document llama.cpp lu. Avec vLLM, vous choisissez un backend (xgrammar ou guidance) et la documentation indique une syntaxe d\'expressions régulières de type Rust pour ses backends. L\'article JSONSchemaBench signale des différences de couverture entre cadres. Gardez des schémas simples (objets plats, tableaux, énumérations, champs typés) et testez-les sur l\'outil que vous déployez.',
           },
           {
             q: 'Cela fonctionne-t-il avec les modèles de raisonnement ?',
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '制約付きデコーディングが重要な理由',
         content: [
           'モデルにJSONだけで答えるよう指示しても、各トークンを選ぶのはモデル自身なので、不正な出力はなくなりません。余分なカンマ、エスケープされていない引用符、閉じ括弧の欠落があれば解析は失敗します。制約付きデコーディングはサンプリングの段階を変えます。llama.cppのREADMEは、モデル出力を制約する文法について説明しており、LM Studioのドキュメントは、エンドポイントにJSONスキーマを渡すと、LLMはスキーマに従った有効なJSONで応答するようになると述べています。これらはツール開発元の記述であり、使うスキーマ機能にツールが対応していること、生成がトークン上限の前に終わることが前提です。',
-          '制約付きデコーディングが制約するのは構造であって意味ではなく、正しい形式のフィールドに誤った値が入ることはあり得ます。LLMStructBenchの要旨は、同論文で最良のプロンプト戦略は小さいモデルでも構造の有効性を確保する一方、意味的な誤りの数が増えると述べています。JSONが解析できるかだけでなく、各フィールドの値が用途に照らして妥当かも確認してください。',
+          '制約付きデコーディングが制約するのは構造であって意味ではなく、正しい形式のフィールドに誤った値が入ることはあり得ます。LLMStructBenchの要旨は、適切なプロンプト戦略を選ぶことが、特に小さいモデルや信頼性の低いモデルで構造的に有効な出力を得る助けになる一方、意味的な誤りの数が増えると述べています。JSONが解析できるかだけでなく、各フィールドの値が用途に照らして妥当かも確認してください。',
         ],
       },
       whenPromptingIsEnough: {
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:**APIリクエストの`format`フィールドにJSONスキーマ（任意のJSONでよければ`"json"`）を指定します。Ollamaのドキュメントは、スキーマを文字列としてプロンプトにも渡すのが望ましいとし、温度を下げる（例えば0にする）ことをヒントに挙げ、構造化出力はOpenAI互換APIの`response_format`でも使えると述べています。また、Ollamaのクラウドは現時点で構造化出力に対応していないとも記しています。',
-          '**llama.cpp:**文法のREADMEには、コマンドラインでスキーマを渡す`-j` / `--json`（手書きのGBNF文法なら`--grammar` / `--grammar-file`）が載っており、`llama-server`は補完エンドポイントでは`json_schema`、`/chat/completions`では`response_format`を受け付けます。READMEによれば、スキーマは出力を制約するだけでプロンプトには挿入されない（ツール呼び出しを除く）ため、プロンプトにも構造を書いてください。JSON Schemaの一部のみ対応し、非対応の機能は黙って無視されると記されているので、生成された文法を確認してください。READMEには、文法の終端記号はUnicodeの全範囲に対応すると書かれており、例として`hiragana ::= [ぁ-ゟ]`が挙げられています。また、READMEのスキーマ変換例で生成される文字列用のルール`char`は、`"`、`\\`、DEL、制御文字以外の任意の文字を許可するため、日本語の文字列値も文法上は排除されません。PromptQuorumは日本語の出力を自分では試していません。別のllama.cppドキュメントには、任意でビルドできるLLGuidance版が載っており、そこでは非対応のスキーマはエラーになり、キーワードが黙って無視されることはないとされています。',
+          '**llama.cpp:**文法のREADMEには、コマンドラインでスキーマを渡す`-j` / `--json`（手書きのGBNF文法なら`--grammar` / `--grammar-file`）が載っており、`llama-server`は補完エンドポイントでは`json_schema`、`/chat/completions`では`response_format`を受け付けます。READMEによれば、スキーマは出力を制約するだけでプロンプトには挿入されない（ツール呼び出しを除く）ため、プロンプトにも構造を書いてください。JSON Schemaの一部のみ対応し、非対応の機能は黙って無視されると記されているので、生成された文法を確認してください。READMEには、文法の終端記号はUnicodeの全範囲に対応すると書かれており、例として`hiragana ::= [ぁ-ゟ]`が挙げられています。また、READMEのスキーマ変換例で生成される文字列用のルール`char`は、`"`、`\\`、DEL、制御文字以外の任意の文字を許可するため、日本語の文字列値も文法上は排除されません。PromptQuorumは日本語の出力を自分では試していません。別のllama.cppドキュメントには、任意でビルドできるLLGuidance版が載っており、そこでは非対応のスキーマはエラーメッセージが出力され、キーワードが黙って無視されることはないとされています（同じドキュメントには、エラーはstderrに出力され、生成は続行されるとも書かれています）。',
           '**LM Studio:**OpenAI互換の`/v1/chat/completions`エンドポイントに、`type`を`json_schema`とした`response_format`と、`json_schema`オブジェクト（`name`と`schema`を含む）を送ります。ドキュメントによれば、GGUFモデルはllama.cppの文法ベースのサンプリング、MLXモデルはOutlinesを使います。また、特に7Bパラメータ未満のLLMなど、すべてのモデルが構造化出力に対応しているわけではないとされ、モデルカードのREADMEの確認を勧めています。',
           '**vLLM:**ドキュメント（開発者プレビュー版）によれば、vLLMはxgrammarまたはguidanceをバックエンドとして構造化出力を生成します。OpenAI互換サーバーでは、`json_schema`を指定した`response_format`か、追加パラメータ`structured_outputs`（`json`、`regex`、`choice`、`grammar`、`structural_tag`）を渡します。ドキュメントには、従来の`guided_json`系のフィールドはv0.12.0で削除されたこと、厳密には必須ではないが、JSONスキーマとフィールドの埋め方をプロンプトにも示すほうが通常は良いことが書かれています。',
         ],
@@ -677,7 +677,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**JSON Schemaの部分対応：**llama.cppのREADMEには、入れ子の`$ref`と`prefixItems`は動作しない、`patternProperties`はない、`minimum`と`maximum`は整数のみ、パターンは`^`で始まり`$`で終わる必要がある、文字列フォーマットの`uri`と`email`はない、と記載されています。また、`additionalProperties`はJSON Schemaの仕様とは異なり既定で`false`であること、非対応の機能は黙って無視されることも記されています。実際に使うツールで自分のスキーマを試してください。',
           '**小さいモデルや不向きなモデル：**LM Studioは7Bパラメータ未満のモデルに注意を促しています。値はコードで検証し、再試行の経路を残してください。',
           '**推論モデル：**vLLMのドキュメントによれば、Qwen3 Coder系のモデルで推論を有効にした場合、推論内容が別の`reasoning`フィールドに解析されないと構造化出力が無効になることがあります（v0.11.2以降）。両方を使うには`--structured-outputs-config.enable_in_reasoning=True`を使うとされています。さらに、推論やツール呼び出しの境界トークンを含むカスタム文法ではトークンレベルの要素が必要になる場合があり、最終回答だけを制約するJSONスキーマは影響を受けないと書かれています。',
-          '**誤った値：**LLMStructBenchの表IIIでは、解析失敗が最も少なかった設定（18件）でも、全テストで20,652件の誤り（値のずれや余分なキー）が記録されており、欠落キー（1,169件）や解析失敗とは別に数えられています。解析できることは、正しいことと同じではありません。',
+          '**誤った値：**LLMStructBenchの表IIIでは、解析失敗が最も少なかった設定（18件）でも、全テストで20,652件の誤り（値のずれや余分なキー）が記録されており、欠落キーまたは欠落値（1,169件）や解析失敗とは別に数えられています。解析できることは、正しいことと同じではありません。',
         ],
       },
       faq: {
@@ -706,7 +706,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '同じスキーマがOllama、llama.cpp、LM Studio、vLLMで動きますか？',
-            a: '必ずしもそうではありません。読んだllama.cppのドキュメントによれば、llama.cppはJSON Schemaの一部に対応し、非対応の機能は黙って無視しますが、任意のLLGuidance版はエラーを返します。vLLMではバックエンド（xgrammarまたはguidance）を選べ、ドキュメントにはバックエンド向けのRust風正規表現の構文が記載されています。JSONSchemaBenchの論文は、フレームワーク間で対応範囲に差があると報告しています。スキーマは単純に（フラットなオブジェクト、配列、列挙、型付きフィールド）保ち、使うツールで試してください。',
+            a: '必ずしもそうではありません。読んだllama.cppのドキュメントによれば、llama.cppはJSON Schemaの一部に対応し、非対応の機能は黙って無視しますが、任意のLLGuidance版は代わりにエラーメッセージを出力します。vLLMではバックエンド（xgrammarまたはguidance）を選べ、ドキュメントにはバックエンド向けのRust風正規表現の構文が記載されています。JSONSchemaBenchの論文は、フレームワーク間で対応範囲に差があると報告しています。スキーマは単純に（フラットなオブジェクト、配列、列挙、型付きフィールド）保ち、使うツールで試してください。',
           },
           {
             q: '推論モデルでも使えますか？',
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '约束解码为何重要',
         content: [
           '让模型只用JSON回答并不能消除格式错误的输出，因为每个token仍由模型自己选择：多余的逗号、未转义的引号或缺失的右花括号都会导致解析失败。约束解码改变的是采样这一步。llama.cpp的README描述了约束模型输出的语法，LM Studio的文档则说，向端点提供JSON Schema会让LLM以符合该Schema的有效JSON作答。这些是工具开发方的说法，前提是工具支持你用到的Schema功能，并且生成在达到token上限之前结束。',
-          '约束解码约束的是结构，而不是含义：模型仍可能在格式正确的字段中写入错误的值。LLMStructBench的摘要称，其最佳提示策略能保证较小模型的结构有效性，但会增加语义错误的数量。请检查字段取值在你的用例中是否合理，而不只是JSON能否解析。',
+          '约束解码约束的是结构，而不是含义：模型仍可能在格式正确的字段中写入错误的值。LLMStructBench的摘要称，选择合适的提示策略尤其有助于较小或不够可靠的模型得到结构有效的输出，但会增加语义错误的数量。请检查字段取值在你的用例中是否合理，而不只是JSON能否解析。',
         ],
       },
       whenPromptingIsEnough: {
@@ -829,8 +829,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Ollama、llama.cpp、LM Studio和vLLM都记载了用于约束生成的JSON Schema参数，因此很少需要手写语法。</strong>PromptQuorum于2026年12月23日读取了“来源”中列出的文档页面。请在请求中传入Schema，在提示词中同时描述预期字段，并在自己的代码中校验解析结果。',
         ],
         items: [
-          '**Ollama：**把API请求的`format`字段设为JSON Schema（若接受任意JSON，则设为`"json"`）。Ollama的文档称，最好同时把Schema作为字符串放进提示词，在提示中列出降低温度（例如设为0），并说明结构化输出也可通过OpenAI兼容API的`response_format`使用。文档还写明，Ollama的云服务目前不支持结构化输出。',
-          '**llama.cpp：**语法README描述了在命令行传入Schema的`-j` / `--json`（手写GBNF语法则用`--grammar` / `--grammar-file`）；`llama-server`在补全端点接受`json_schema`，在`/chat/completions`上接受`response_format`。README称，Schema只约束输出，不会注入提示词（工具调用除外），因此请在提示词中同时描述结构。它只支持JSON Schema的子集，并称不支持的功能会被静默跳过，所以请检查生成的语法。llama.cpp另有一份文档描述了可选的LLGuidance构建，据该文档所述，不支持的Schema会返回错误，不会有关键字被静默忽略。',
+          '**Ollama：**把API请求的`format`字段设为JSON Schema（若接受任意JSON，则设为`"json"`）。Ollama的文档称，最好同时把Schema作为字符串放进提示词，在其建议中列出降低温度（例如设为0），并说明结构化输出也可通过OpenAI兼容API的`response_format`使用。文档还写明，Ollama的云服务目前不支持结构化输出。',
+          '**llama.cpp：**语法README描述了在命令行传入Schema的`-j` / `--json`（手写GBNF语法则用`--grammar` / `--grammar-file`）；`llama-server`在补全端点接受`json_schema`，在`/chat/completions`上接受`response_format`。README称，Schema只约束输出，不会注入提示词（工具调用除外），因此请在提示词中同时描述结构。它只支持JSON Schema的子集，并称不支持的功能会被静默跳过，所以请检查生成的语法。llama.cpp另有一份文档描述了可选的LLGuidance构建，据该文档所述，不支持的Schema会产生错误信息，不会有关键字被静默忽略（同一文档还写明，错误会输出到stderr，生成继续进行）。',
           '**LM Studio：**向OpenAI兼容的`/v1/chat/completions`端点发送`response_format`，其中`type`为`json_schema`，并带有`json_schema`对象（含`name`和`schema`）。文档称，GGUF模型使用llama.cpp基于语法的采样，MLX模型使用Outlines，并指出并非所有模型都支持结构化输出，尤其是7B参数以下的LLM。文档建议查看模型卡的README。',
           '**vLLM：**其文档（开发者预览版文档）称，vLLM以xgrammar或guidance为后端生成结构化输出。在OpenAI兼容服务器上，可传入带`json_schema`的`response_format`，或额外参数`structured_outputs`（`json`、`regex`、`choice`、`grammar`或`structural_tag`）。文档称，旧的`guided_json`系列字段已在v0.12.0中移除，并且虽非严格必需，通常最好在提示词中同时说明JSON Schema以及各字段应如何填写。',
         ],
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**JSON Schema只部分支持：**llama.cpp的README列出：嵌套的`$ref`和`prefixItems`有问题，没有`patternProperties`，`minimum`和`maximum`只适用于整数，模式必须以`^`开头、以`$`结尾，没有`uri`和`email`字符串格式。它还称，与JSON Schema规范不同，`additionalProperties`默认为`false`，并且不支持的功能会被静默跳过。请在你部署的工具上测试自己的Schema。',
           '**小模型或不合适的模型：**LM Studio提醒7B参数以下的模型要谨慎。请在代码中校验取值，并保留重试路径。',
           '**推理模型：**vLLM文档称，对Qwen3 Coder系列模型启用推理时，如果推理内容没有被解析到单独的`reasoning`字段，结构化输出可能被禁用（v0.11.2及更高版本），并给出`--structured-outputs-config.enable_in_reasoning=True`以同时使用两者。文档还补充说，包含推理或工具调用边界token的自定义语法可能需要token级元素，而只约束最终回答的JSON Schema不受影响。',
-          '**错误的取值：**在LLMStructBench的表III中，即便是解析失败最少的设置（18次），在全部测试中也记录了20,652次错误（取值偏差或多余的键），这与缺失的键（1,169次）和解析失败是分开统计的。能解析并不等于正确。',
+          '**错误的取值：**在LLMStructBench的表III中，即便是解析失败最少的设置（18次），在全部测试中也记录了20,652次错误（取值偏差或多余的键），这与缺失的键或值（1,169次）和解析失败是分开统计的。能解析并不等于正确。',
         ],
       },
       faq: {
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '同一个Schema能在Ollama、llama.cpp、LM Studio和vLLM中通用吗？',
-            a: '不一定。据所读的llama.cpp文档，llama.cpp支持JSON Schema的子集并静默跳过不支持的功能，而它可选的LLGuidance构建则会返回错误。vLLM允许选择后端（xgrammar或guidance），并记载了其后端使用的Rust风格正则语法。JSONSchemaBench论文报告了各框架之间覆盖范围的差异。请保持Schema简单（扁平对象、数组、枚举、带类型字段），并在你部署的工具上测试。',
+            a: '不一定。据所读的llama.cpp文档，llama.cpp支持JSON Schema的子集并静默跳过不支持的功能，而它可选的LLGuidance构建则会改为输出错误信息。vLLM允许选择后端（xgrammar或guidance），并记载了其后端使用的Rust风格正则语法。JSONSchemaBench论文报告了各框架之间覆盖范围的差异。请保持Schema简单（扁平对象、数组、枚举、带类型字段），并在你部署的工具上测试。',
           },
           {
             q: '它适用于推理模型吗？',
@@ -926,7 +926,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-es.webp',
-    title: '¿Qué LLM local da una salida JSON estructurada fiable?',
+    title: '¿Cómo conseguir una salida JSON estructurada fiable con un LLM local?',
     seoTitle: 'LLM local para JSON estructurado 2026 | Prompt Bites',
     metaDescription:
       'JSON fiable con un LLM local: decodificación restringida por esquema en Ollama, llama.cpp, LM Studio y vLLM, límites documentados y cuándo basta el prompt.',
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Por qué importa la decodificación restringida',
         content: [
           'Pedirle a un modelo que responda solo en JSON no elimina la salida mal formada, porque el modelo sigue eligiendo cada token por sí mismo: una coma de más, una comilla sin escapar o una llave de cierre que falta rompen el análisis. La decodificación restringida cambia el paso de muestreo. El README de llama.cpp describe gramáticas que restringen las salidas del modelo, y la documentación de LM Studio dice que dar al endpoint un esquema JSON hace que el LLM responda con JSON válido conforme al esquema proporcionado. Son afirmaciones de los creadores de las herramientas; dependen de que la herramienta admita las funciones de esquema que usas y de que la generación termine antes de un límite de tokens.',
-          'La decodificación restringida restringe la estructura, no el significado: el modelo todavía puede poner un valor erróneo en un campo con el formato correcto. El resumen de LLMStructBench dice que sus mejores estrategias de prompt aseguran la validez estructural en modelos más pequeños, pero aumentan el número de errores semánticos. Comprueba que los valores de los campos tengan sentido para tu caso de uso, no solo que el JSON se analice.',
+          'La decodificación restringida restringe la estructura, no el significado: el modelo todavía puede poner un valor erróneo en un campo con el formato correcto. El resumen de LLMStructBench dice que elegir la estrategia de prompt adecuada ayuda sobre todo a los modelos más pequeños o menos fiables a producir una salida estructuralmente válida, pero aumenta el número de errores semánticos. Comprueba que los valores de los campos tengan sentido para tu caso de uso, no solo que el JSON se analice.',
         ],
       },
       whenPromptingIsEnough: {
@@ -1014,7 +1014,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:** define el campo `format` de la solicitud de API con un esquema JSON (o con `"json"` para JSON genérico). La documentación de Ollama dice que lo ideal es pasar también el esquema como cadena en el prompt, incluye bajar la temperatura (por ejemplo a 0) entre sus consejos y afirma que las salidas estructuradas funcionan a través de la API compatible con OpenAI mediante `response_format`. También indica que la nube de Ollama no admite por ahora las salidas estructuradas.',
-          '**llama.cpp:** el README de gramáticas describe `-j` / `--json` con un esquema en la línea de comandos (o `--grammar` / `--grammar-file` para una gramática GBNF escrita a mano); `llama-server` acepta `json_schema` en los endpoints de completado y `response_format` en `/chat/completions`. El README dice que el esquema solo restringe la salida y no se inyecta en el prompt (salvo en las llamadas a herramientas), así que describe también la estructura en el prompt. Admite un subconjunto de JSON Schema y dice que las funciones no admitidas se omiten en silencio, por lo que conviene inspeccionar la gramática generada. Otro documento de llama.cpp describe una compilación opcional con LLGuidance en la que, según ese documento, los esquemas no admitidos devuelven un error y no se ignora ninguna palabra clave en silencio.',
+          '**llama.cpp:** el README de gramáticas describe `-j` / `--json` con un esquema en la línea de comandos (o `--grammar` / `--grammar-file` para una gramática GBNF escrita a mano); `llama-server` acepta `json_schema` en los endpoints de completado y `response_format` en `/chat/completions`. El README dice que el esquema solo restringe la salida y no se inyecta en el prompt (salvo en las llamadas a herramientas), así que describe también la estructura en el prompt. Admite un subconjunto de JSON Schema y dice que las funciones no admitidas se omiten en silencio, por lo que conviene inspeccionar la gramática generada. Otro documento de llama.cpp describe una compilación opcional con LLGuidance en la que, según ese documento, los esquemas no admitidos producen un mensaje de error y no se ignora ninguna palabra clave en silencio (el mismo documento indica que los errores se imprimen en stderr y la generación continúa).',
           '**LM Studio:** envía `response_format` con `type` igual a `json_schema` y un objeto `json_schema` (con `name` y `schema`) al endpoint compatible con OpenAI `/v1/chat/completions`. La documentación dice que los modelos GGUF usan el muestreo basado en gramáticas de llama.cpp y los modelos MLX usan Outlines, y que no todos los modelos son capaces de producir salida estructurada, en particular los LLM de menos de 7B parámetros. Aconseja consultar el README de la ficha del modelo.',
           '**vLLM:** su documentación (documentación en vista previa para desarrolladores) dice que vLLM genera salidas estructuradas con xgrammar o guidance como backends. En el servidor compatible con OpenAI, pasa `response_format` con `json_schema`, o el parámetro adicional `structured_outputs` (`json`, `regex`, `choice`, `grammar` o `structural_tag`). La documentación dice que la familia de campos `guided_json` se eliminó en la v0.12.0 y que, aunque no es estrictamente necesario, normalmente es mejor indicar en el prompt el esquema JSON y cómo deben rellenarse los campos.',
         ],
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Compatibilidad parcial con JSON Schema:** el README de llama.cpp indica que `$ref` anidado y `prefixItems` no funcionan, que no hay `patternProperties`, que `minimum` y `maximum` solo valen para enteros, que los patrones deben empezar por `^` y terminar en `$`, y que faltan los formatos de cadena `uri` y `email`. También dice que `additionalProperties` es `false` por defecto, a diferencia de la especificación de JSON Schema, y que las funciones no admitidas se omiten en silencio. Prueba tu esquema en la herramienta que despliegues.',
           '**Modelos pequeños o inadecuados:** LM Studio advierte sobre los modelos de menos de 7B parámetros. Valida los valores en el código y mantén una vía de reintento.',
           '**Modelos de razonamiento:** la documentación de vLLM dice que con modelos Qwen3 Coder y el razonamiento activado, las salidas estructuradas pueden quedar desactivadas si el contenido de razonamiento no se analiza en el campo `reasoning` aparte (v0.11.2 y posteriores), y nombra `--structured-outputs-config.enable_in_reasoning=True` para usar ambos. Añade que las gramáticas personalizadas con tokens de frontera de razonamiento o de llamada a herramientas pueden necesitar elementos a nivel de token, mientras que los esquemas JSON que solo restringen la respuesta final no se ven afectados.',
-          '**Valores erróneos:** en la tabla III de LLMStructBench, incluso el ajuste con menos fallos de análisis (18) registró 20.652 errores (desviaciones de valores o claves de más) en el conjunto de pruebas, contados aparte de las claves que faltan (1.169) y de los fallos de análisis. Que se analice no es lo mismo que ser correcto.',
+          '**Valores erróneos:** en la tabla III de LLMStructBench, incluso el ajuste con menos fallos de análisis (18) registró 20.652 errores (desviaciones de valores o claves de más) en el conjunto de pruebas, contados aparte de las claves o valores que faltan (1.169) y de los fallos de análisis. Que se analice no es lo mismo que ser correcto.',
         ],
       },
       faq: {
@@ -1074,7 +1074,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Funciona el mismo esquema en Ollama, llama.cpp, LM Studio y vLLM?',
-            a: 'No siempre. Según el documento de llama.cpp leído, llama.cpp admite un subconjunto de JSON Schema y omite en silencio las funciones no admitidas, mientras que su compilación opcional con LLGuidance devuelve un error. vLLM permite elegir un backend (xgrammar o guidance) y documenta una sintaxis de expresiones regulares al estilo de Rust para sus backends. El artículo JSONSchemaBench informa de diferencias de cobertura entre marcos. Mantén los esquemas simples (objetos planos, arrays, enumeraciones, campos tipados) y pruébalos en la herramienta que despliegues.',
+            a: 'No siempre. Según el documento de llama.cpp leído, llama.cpp admite un subconjunto de JSON Schema y omite en silencio las funciones no admitidas, mientras que su compilación opcional con LLGuidance imprime en su lugar un mensaje de error. vLLM permite elegir un backend (xgrammar o guidance) y documenta una sintaxis de expresiones regulares al estilo de Rust para sus backends. El artículo JSONSchemaBench informa de diferencias de cobertura entre marcos. Mantén los esquemas simples (objetos planos, arrays, enumeraciones, campos tipados) y pruébalos en la herramienta que despliegues.',
           },
           {
             q: '¿Funciona con modelos de razonamiento?',
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-pt.webp',
-    title: 'Qual LLM local entrega uma saída JSON estruturada confiável?',
+    title: 'Como obter uma saída JSON estruturada confiável com um LLM local?',
     seoTitle: 'LLM local para JSON estruturado 2026 | Prompt Bites',
     metaDescription:
       'JSON confiável com um LLM local: decodificação restrita por esquema no Ollama, llama.cpp, LM Studio e vLLM, limites documentados e quando o prompt basta.',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Por que a decodificação restrita importa',
         content: [
           'Pedir a um modelo que responda apenas em JSON não elimina a saída malformada, porque o modelo ainda escolhe cada token sozinho: uma vírgula sobrando, uma aspa sem escape ou uma chave de fechamento ausente quebram a análise. A decodificação restrita muda a etapa de amostragem. O README do llama.cpp descreve gramáticas que restringem as saídas do modelo, e a documentação do LM Studio diz que fornecer um esquema JSON ao endpoint faz o LLM responder com JSON válido conforme o esquema fornecido. São afirmações dos criadores das ferramentas; dependem de a ferramenta aceitar os recursos de esquema que você usa e de a geração terminar antes de um limite de tokens.',
-          'A decodificação restrita restringe a estrutura, não o significado: o modelo ainda pode colocar um valor errado em um campo com o formato correto. O resumo do LLMStructBench diz que suas melhores estratégias de prompt garantem a validade estrutural em modelos menores, mas aumentam o número de erros semânticos. Verifique se os valores dos campos fazem sentido para o seu caso de uso, e não apenas se o JSON é analisado.',
+          'A decodificação restrita restringe a estrutura, não o significado: o modelo ainda pode colocar um valor errado em um campo com o formato correto. O resumo do LLMStructBench diz que escolher a estratégia de prompt certa ajuda principalmente modelos menores ou menos confiáveis a produzir uma saída estruturalmente válida, mas aumenta o número de erros semânticos. Verifique se os valores dos campos fazem sentido para o seu caso de uso, e não apenas se o JSON é analisado.',
         ],
       },
       whenPromptingIsEnough: {
@@ -1198,7 +1198,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:** defina o campo `format` da requisição de API com um esquema JSON (ou com `"json"` para JSON genérico). A documentação do Ollama diz que o ideal é passar também o esquema como string no prompt, inclui reduzir a temperatura (por exemplo, para 0) entre as dicas e afirma que as saídas estruturadas funcionam pela API compatível com OpenAI via `response_format`. Também informa que a nuvem do Ollama não aceita saídas estruturadas por enquanto.',
-          '**llama.cpp:** o README de gramáticas descreve `-j` / `--json` com um esquema na linha de comando (ou `--grammar` / `--grammar-file` para uma gramática GBNF escrita à mão); o `llama-server` aceita `json_schema` nos endpoints de completion e `response_format` em `/chat/completions`. O README diz que o esquema apenas restringe a saída e não é injetado no prompt (exceto em chamadas de ferramentas), então descreva a estrutura também no prompt. Ele aceita um subconjunto de JSON Schema e diz que recursos não aceitos são ignorados em silêncio, por isso vale inspecionar a gramática gerada. Outro documento do llama.cpp descreve uma compilação opcional com LLGuidance na qual, segundo esse documento, esquemas não aceitos retornam um erro e nenhuma palavra-chave é ignorada em silêncio.',
+          '**llama.cpp:** o README de gramáticas descreve `-j` / `--json` com um esquema na linha de comando (ou `--grammar` / `--grammar-file` para uma gramática GBNF escrita à mão); o `llama-server` aceita `json_schema` nos endpoints de completion e `response_format` em `/chat/completions`. O README diz que o esquema apenas restringe a saída e não é injetado no prompt (exceto em chamadas de ferramentas), então descreva a estrutura também no prompt. Ele aceita um subconjunto de JSON Schema e diz que recursos não aceitos são ignorados em silêncio, por isso vale inspecionar a gramática gerada. Outro documento do llama.cpp descreve uma compilação opcional com LLGuidance na qual, segundo esse documento, esquemas não aceitos geram uma mensagem de erro e nenhuma palavra-chave é ignorada em silêncio (o mesmo documento diz que os erros são impressos no stderr e a geração continua).',
           '**LM Studio:** envie `response_format` com `type` igual a `json_schema` e um objeto `json_schema` (com `name` e `schema`) ao endpoint compatível com OpenAI `/v1/chat/completions`. A documentação diz que os modelos GGUF usam a amostragem baseada em gramática do llama.cpp e os modelos MLX usam o Outlines, e que nem todos os modelos são capazes de produzir saída estruturada, em particular LLMs com menos de 7B de parâmetros. Ela aconselha consultar o README do cartão do modelo.',
           '**vLLM:** sua documentação (documentação em prévia para desenvolvedores) diz que o vLLM gera saídas estruturadas com xgrammar ou guidance como backends. No servidor compatível com OpenAI, passe `response_format` com `json_schema`, ou o parâmetro extra `structured_outputs` (`json`, `regex`, `choice`, `grammar` ou `structural_tag`). A documentação diz que a família de campos `guided_json` foi removida na v0.12.0 e que, embora não seja estritamente necessário, normalmente é melhor indicar no prompt o esquema JSON e como os campos devem ser preenchidos.',
         ],
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Suporte parcial a JSON Schema:** o README do llama.cpp lista `$ref` aninhado e `prefixItems` como quebrados, nenhum `patternProperties`, `minimum` e `maximum` só para inteiros, padrões que precisam começar com `^` e terminar com `$`, e a falta dos formatos de string `uri` e `email`. Também diz que `additionalProperties` é `false` por padrão, ao contrário da especificação de JSON Schema, e que recursos não aceitos são ignorados em silêncio. Teste seu esquema na ferramenta que você implanta.',
           '**Modelos pequenos ou inadequados:** o LM Studio alerta sobre modelos com menos de 7B de parâmetros. Valide os valores no código e mantenha um caminho de nova tentativa.',
           '**Modelos de raciocínio:** a documentação do vLLM diz que, com modelos Qwen3 Coder e o raciocínio ativado, as saídas estruturadas podem ficar desativadas se o conteúdo de raciocínio não for analisado no campo `reasoning` separado (v0.11.2 e posteriores), e cita `--structured-outputs-config.enable_in_reasoning=True` para usar os dois. Acrescenta que gramáticas personalizadas com tokens de fronteira de raciocínio ou de chamada de ferramenta podem precisar de elementos no nível de token, enquanto esquemas JSON que restringem apenas a resposta final não são afetados.',
-          '**Valores errados:** na tabela III do LLMStructBench, mesmo a configuração com menos falhas de análise (18) registrou 20.652 erros (desvios de valor ou chaves a mais) em todos os testes, contados à parte das chaves ausentes (1.169) e das falhas de análise. Ser analisável não é o mesmo que estar correto.',
+          '**Valores errados:** na tabela III do LLMStructBench, mesmo a configuração com menos falhas de análise (18) registrou 20.652 erros (desvios de valor ou chaves a mais) em todos os testes, contados à parte das chaves ou valores ausentes (1.169) e das falhas de análise. Ser analisável não é o mesmo que estar correto.',
         ],
       },
       faq: {
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O mesmo esquema funciona no Ollama, llama.cpp, LM Studio e vLLM?',
-            a: 'Nem sempre. Segundo o documento do llama.cpp lido, o llama.cpp aceita um subconjunto de JSON Schema e ignora em silêncio os recursos não aceitos, enquanto sua compilação opcional com LLGuidance retorna um erro. O vLLM permite escolher um backend (xgrammar ou guidance) e documenta uma sintaxe de expressões regulares no estilo Rust para seus backends. O artigo JSONSchemaBench relata diferenças de cobertura entre frameworks. Mantenha os esquemas simples (objetos planos, arrays, enums, campos tipados) e teste-os na ferramenta que você implanta.',
+            a: 'Nem sempre. Segundo o documento do llama.cpp lido, o llama.cpp aceita um subconjunto de JSON Schema e ignora em silêncio os recursos não aceitos, enquanto sua compilação opcional com LLGuidance imprime, em vez disso, uma mensagem de erro. O vLLM permite escolher um backend (xgrammar ou guidance) e documenta uma sintaxe de expressões regulares no estilo Rust para seus backends. O artigo JSONSchemaBench relata diferenças de cobertura entre frameworks. Mantenha os esquemas simples (objetos planos, arrays, enums, campos tipados) e teste-os na ferramenta que você implanta.',
           },
           {
             q: 'Funciona com modelos de raciocínio?',
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-ar.webp',
-    title: 'أي نموذج LLM محلي يعطي مخرجات JSON منظمة موثوقة؟',
+    title: 'كيف تحصل على مخرجات JSON منظمة موثوقة من نموذج LLM محلي؟',
     seoTitle: 'نموذج LLM محلي لمخرجات JSON المنظمة 2026 | Prompt Bites',
     metaDescription:
       'مخرجات JSON موثوقة من نموذج LLM محلي: فك ترميز مقيّد بمخطط في Ollama وllama.cpp وLM Studio وvLLM، والحدود الموثقة، ومتى يكفي الـ prompt وحده.',
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'لماذا يهم فك الترميز المقيّد',
         content: [
           'لا يزيل طلب الإجابة بصيغة JSON فقط المخرجات المشوهة، لأن النموذج ما زال يختار كل رمز بنفسه: فاصلة زائدة أو علامة اقتباس غير مُهرَّبة أو قوس إغلاق مفقود يفسد التحليل. يغيّر فك الترميز المقيّد خطوة أخذ العينات. يصف README الخاص بـ llama.cpp قواعد نحوية تقيّد مخرجات النموذج، وتقول وثائق LM Studio إن تزويد نقطة النهاية بمخطط JSON يجعل النموذج يستجيب بـ JSON صالح مطابق للمخطط المقدَّم. هذه أقوال مطوري الأدوات، وهي تفترض أن الأداة تدعم ميزات المخطط التي تستخدمها وأن التوليد ينتهي قبل بلوغ حد الرموز.',
-          'فك الترميز المقيّد يقيّد البنية لا المعنى: قد يضع النموذج قيمة خاطئة في حقل منسّق بشكل صحيح. ويقول ملخص LLMStructBench إن أفضل استراتيجيات الـ prompt فيه تضمن سلامة البنية للنماذج الأصغر لكنها تزيد عدد الأخطاء الدلالية. تحقق من أن قيم الحقول منطقية لحالتك، لا من أن JSON يُحلَّل فقط.',
+          'فك الترميز المقيّد يقيّد البنية لا المعنى: قد يضع النموذج قيمة خاطئة في حقل منسّق بشكل صحيح. ويقول ملخص LLMStructBench إن اختيار استراتيجية الـ prompt المناسبة يساعد خصوصًا النماذج الأصغر أو الأقل موثوقية على إنتاج مخرجات صالحة البنية، لكنه يزيد عدد الأخطاء الدلالية. تحقق من أن قيم الحقول منطقية لحالتك، لا من أن JSON يُحلَّل فقط.',
         ],
       },
       whenPromptingIsEnough: {
@@ -1382,7 +1382,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:** اضبط حقل `format` في طلب API على مخطط JSON (أو على `"json"` لأي JSON). تقول وثائق Ollama إن من الأفضل تمرير المخطط أيضًا كنص داخل الـ prompt، وتذكر خفض درجة الحرارة (مثلًا إلى 0) ضمن نصائحها، وتذكر أن المخرجات المنظمة تعمل عبر واجهة API المتوافقة مع OpenAI باستخدام `response_format`. كما تنص على أن سحابة Ollama لا تدعم المخرجات المنظمة حاليًا.',
-          '**llama.cpp:** يصف README الخاص بالقواعد النحوية الخيار `-j` / `--json` مع مخطط في سطر الأوامر (أو `--grammar` / `--grammar-file` لقواعد GBNF مكتوبة يدويًا)؛ ويقبل `llama-server` المعامل `json_schema` في نقاط نهاية الإكمال و`response_format` في `/chat/completions`. يقول README إن المخطط يقيّد المخرجات فقط ولا يُحقن في الـ prompt (باستثناء استدعاء الأدوات)، لذا صف البنية في الـ prompt أيضًا. وهو يدعم مجموعة جزئية من JSON Schema ويقول إن الميزات غير المدعومة تُتجاهل بصمت، فافحص القواعد النحوية المولَّدة. ويصف مستند آخر في llama.cpp بناءً اختياريًا باستخدام LLGuidance تعيد فيه المخططات غير المدعومة خطأً ولا تُتجاهل فيه أي كلمة مفتاحية بصمت، بحسب ذلك المستند.',
+          '**llama.cpp:** يصف README الخاص بالقواعد النحوية الخيار `-j` / `--json` مع مخطط في سطر الأوامر (أو `--grammar` / `--grammar-file` لقواعد GBNF مكتوبة يدويًا)؛ ويقبل `llama-server` المعامل `json_schema` في نقاط نهاية الإكمال و`response_format` في `/chat/completions`. يقول README إن المخطط يقيّد المخرجات فقط ولا يُحقن في الـ prompt (باستثناء استدعاء الأدوات)، لذا صف البنية في الـ prompt أيضًا. وهو يدعم مجموعة جزئية من JSON Schema ويقول إن الميزات غير المدعومة تُتجاهل بصمت، فافحص القواعد النحوية المولَّدة. ويصف مستند آخر في llama.cpp بناءً اختياريًا باستخدام LLGuidance تنتج فيه المخططات غير المدعومة رسالة خطأ ولا تُتجاهل فيه أي كلمة مفتاحية بصمت، بحسب ذلك المستند (ويذكر المستند نفسه أن الأخطاء تُطبع إلى stderr وأن التوليد يستمر).',
           '**LM Studio:** أرسل `response_format` مع `type` يساوي `json_schema` وكائن `json_schema` (يتضمن `name` و`schema`) إلى نقطة النهاية المتوافقة مع OpenAI `/v1/chat/completions`. تقول الوثائق إن نماذج GGUF تستخدم أخذ العينات المبني على القواعد النحوية في llama.cpp وإن نماذج MLX تستخدم Outlines، وإن ليست كل النماذج قادرة على المخرجات المنظمة، خصوصًا النماذج الأصغر من 7B معامل. وتنصح بالاطلاع على README في بطاقة النموذج.',
           '**vLLM:** تقول وثائقه (وثائق المعاينة للمطورين) إن vLLM يولّد المخرجات المنظمة باستخدام xgrammar أو guidance كواجهتين خلفيتين. على الخادم المتوافق مع OpenAI، مرّر `response_format` مع `json_schema`، أو المعامل الإضافي `structured_outputs` (`json` أو `regex` أو `choice` أو `grammar` أو `structural_tag`). وتقول الوثائق إن عائلة الحقول `guided_json` أُزيلت في v0.12.0، وإنه رغم أن ذلك ليس ضروريًا تمامًا فمن الأفضل عادةً الإشارة في الـ prompt إلى مخطط JSON وكيفية ملء الحقول.',
         ],
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**الدعم الجزئي لـ JSON Schema:** يذكر README الخاص بـ llama.cpp أن `$ref` المتداخل و`prefixItems` معطّلان، وأنه لا يوجد `patternProperties`، وأن `minimum` و`maximum` للأعداد الصحيحة فقط، وأن الأنماط يجب أن تبدأ بـ `^` وتنتهي بـ `$`، وأن صيغتي النصوص `uri` و`email` غير متاحتين. ويقول أيضًا إن `additionalProperties` تساوي `false` افتراضيًا خلافًا لمواصفة JSON Schema، وإن الميزات غير المدعومة تُتجاهل بصمت. اختبر مخططك على الأداة التي تنشرها.',
           '**النماذج الصغيرة أو غير المناسبة:** ينبّه LM Studio إلى النماذج الأصغر من 7B معامل. تحقق من القيم في الكود وأبقِ مسارًا لإعادة المحاولة.',
           '**نماذج الاستدلال:** تقول وثائق vLLM إنه مع نماذج Qwen3 Coder وتفعيل الاستدلال قد تتعطل المخرجات المنظمة إذا لم يُحلَّل محتوى الاستدلال في حقل `reasoning` المنفصل (الإصدار v0.11.2 وما بعده)، وتذكر `--structured-outputs-config.enable_in_reasoning=True` لاستخدام الاثنين معًا. وتضيف أن القواعد النحوية المخصصة التي تحتوي رموز حدود الاستدلال أو استدعاء الأدوات قد تحتاج عناصر على مستوى الرموز، بينما لا تتأثر مخططات JSON التي تقيّد الإجابة النهائية فقط.',
-          '**القيم الخاطئة:** في الجدول III من LLMStructBench، سجّل حتى الإعداد ذو أقل إخفاقات تحليل (18) ما مجموعه 20,652 خطأً (انحرافات في القيم أو مفاتيح زائدة) عبر جميع الاختبارات، وتُحصى منفصلة عن المفاتيح المفقودة (1,169) وإخفاقات التحليل. القابلية للتحليل ليست هي الصحة.',
+          '**القيم الخاطئة:** في الجدول III من LLMStructBench، سجّل حتى الإعداد ذو أقل إخفاقات تحليل (18) ما مجموعه 20,652 خطأً (انحرافات في القيم أو مفاتيح زائدة) عبر جميع الاختبارات، وتُحصى منفصلة عن المفاتيح أو القيم المفقودة (1,169) وإخفاقات التحليل. القابلية للتحليل ليست هي الصحة.',
         ],
       },
       faq: {
@@ -1434,7 +1434,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكنني تعريف مخطط متداخل أو معقد للتوليد المقيّد؟',
-            a: 'غالبًا نعم، مع حدود. يحوّل README الخاص بـ llama.cpp مخططًا مثاليًا يضم مصفوفة كائنات وحدودًا لطول النصوص ونطاقات للأعداد الصحيحة إلى قواعد نحوية، ويعدّد ميزات غير مدعومة أو معطلة: `$ref` المتداخل و`prefixItems` و`patternProperties` و`uniqueItems` و`contains` و`not` والشروط. اختبر المخططات شديدة التداخل أو الشرطية على الأداة التي تنشرها وبسّطها عند الحاجة.',
+            a: 'غالبًا نعم، مع حدود. يحوّل README الخاص بـ llama.cpp مخططًا توضيحيًا يضم مصفوفة كائنات وحدودًا لطول النصوص ونطاقات للأعداد الصحيحة إلى قواعد نحوية، ويعدّد ميزات غير مدعومة أو معطلة: `$ref` المتداخل و`prefixItems` و`patternProperties` و`uniqueItems` و`contains` و`not` والشروط. اختبر المخططات شديدة التداخل أو الشرطية على الأداة التي تنشرها وبسّطها عند الحاجة.',
           },
           {
             q: 'كيف أطلب مخرجات وفق مخطط JSON في Ollama؟',
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يعمل المخطط نفسه في Ollama وllama.cpp وLM Studio وvLLM؟',
-            a: 'ليس دائمًا. بحسب مستند llama.cpp المقروء، يدعم llama.cpp مجموعة جزئية من JSON Schema ويتجاهل الميزات غير المدعومة بصمت، بينما يعيد بناؤه الاختياري باستخدام LLGuidance خطأً. ويتيح vLLM اختيار واجهة خلفية (xgrammar أو guidance) ويوثّق صياغة تعابير نمطية على طريقة Rust لواجهاته الخلفية. وتذكر ورقة JSONSchemaBench فروقًا في التغطية بين الأطر. أبقِ المخططات بسيطة (كائنات مسطحة ومصفوفات وقيم معدودة وحقول ذات أنواع) واختبرها على الأداة التي تنشرها.',
+            a: 'ليس دائمًا. بحسب مستند llama.cpp المقروء، يدعم llama.cpp مجموعة جزئية من JSON Schema ويتجاهل الميزات غير المدعومة بصمت، بينما يطبع بناؤه الاختياري باستخدام LLGuidance رسالة خطأ بدلًا من ذلك. ويتيح vLLM اختيار واجهة خلفية (xgrammar أو guidance) ويوثّق صياغة تعابير نمطية على طريقة Rust لواجهاته الخلفية. وتذكر ورقة JSONSchemaBench فروقًا في التغطية بين الأطر. أبقِ المخططات بسيطة (كائنات مسطحة ومصفوفات وقيم معدودة وحقول ذات أنواع) واختبرها على الأداة التي تنشرها.',
           },
           {
             q: 'هل يعمل مع نماذج الاستدلال؟',
@@ -1478,7 +1478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/best-structured-json-output-local-llm-overview-hero-ko.webp',
-    title: '안정적인 JSON 구조화 출력을 내는 로컬 LLM은?',
+    title: '로컬 LLM에서 안정적인 JSON 구조화 출력을 얻는 방법',
     seoTitle: '로컬 LLM JSON 구조화 출력 2026 | Prompt Bites',
     metaDescription:
       '로컬 LLM에서 안정적인 JSON을 얻는 방법: Ollama, llama.cpp, LM Studio, vLLM의 스키마 제약 디코딩, 문서화된 한계, 프롬프트만으로 충분한 경우를 정리합니다.',
@@ -1547,7 +1547,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '제약 디코딩이 중요한 이유',
         content: [
           '모델에게 JSON으로만 답하라고 요청해도 잘못된 형식의 출력이 사라지지는 않습니다. 각 토큰을 고르는 것은 여전히 모델이기 때문입니다. 불필요한 쉼표, 이스케이프되지 않은 따옴표, 빠진 닫는 중괄호 하나만으로도 파싱이 깨집니다. 제약 디코딩은 샘플링 단계를 바꿉니다. llama.cpp README는 모델 출력을 제약하는 문법을 설명하고, LM Studio 문서는 엔드포인트에 JSON 스키마를 주면 LLM이 해당 스키마에 맞는 유효한 JSON으로 응답하게 된다고 말합니다. 이는 도구 개발사의 설명이며, 도구가 사용하는 스키마 기능을 지원하고 생성이 토큰 한도 전에 끝난다는 전제가 필요합니다.',
-          '제약 디코딩이 제약하는 것은 구조이지 의미가 아닙니다. 모델은 형식이 올바른 필드에 여전히 잘못된 값을 넣을 수 있습니다. LLMStructBench 초록은 이 논문의 최상위 프롬프트 전략이 작은 모델의 구조적 유효성은 보장하지만 의미 오류의 수는 늘린다고 말합니다. JSON이 파싱되는지만이 아니라 필드 값이 용도에 맞는지도 확인하십시오.',
+          '제약 디코딩이 제약하는 것은 구조이지 의미가 아닙니다. 모델은 형식이 올바른 필드에 여전히 잘못된 값을 넣을 수 있습니다. LLMStructBench 초록은 알맞은 프롬프트 전략을 고르면 특히 작거나 신뢰도가 낮은 모델이 구조적으로 유효한 출력을 내는 데 도움이 되지만 의미 오류의 수는 늘어난다고 말합니다. JSON이 파싱되는지만이 아니라 필드 값이 용도에 맞는지도 확인하십시오.',
         ],
       },
       whenPromptingIsEnough: {
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '**Ollama:** API 요청의 `format` 필드를 JSON 스키마로 지정합니다(아무 JSON이나 괜찮다면 `"json"`). Ollama 문서는 스키마를 문자열로 프롬프트에도 전달하는 것이 이상적이라고 하고, 온도를 낮추는 것(예: 0)을 팁으로 꼽으며, 구조화된 출력이 OpenAI 호환 API의 `response_format`으로도 동작한다고 설명합니다. 또한 Ollama 클라우드는 현재 구조화된 출력을 지원하지 않는다고 밝힙니다.',
-          '**llama.cpp:** 문법 README에는 명령줄에서 스키마를 주는 `-j` / `--json`(직접 작성한 GBNF 문법이라면 `--grammar` / `--grammar-file`)이 나와 있고, `llama-server`는 완성 엔드포인트에서 `json_schema`를, `/chat/completions`에서 `response_format`을 받습니다. README에 따르면 스키마는 출력만 제약하며 프롬프트에 주입되지 않으므로(도구 호출 제외) 프롬프트에도 구조를 설명하십시오. JSON Schema의 일부만 지원하고 지원하지 않는 기능은 조용히 건너뛴다고 하니, 생성된 문법을 확인하십시오. README에는 문법의 종단 기호가 유니코드 전체 범위를 지원한다고 적혀 있습니다. 또한 README의 스키마 변환 예시에서 생성되는 문자열 규칙 `char`는 `"`, `\\`, DEL, 제어 문자를 제외한 모든 문자를 허용하므로 한글 문자열 값도 문법상 배제되지 않습니다(README는 한글을 따로 언급하지 않습니다). PromptQuorum은 한국어 출력을 직접 시험하지 않았습니다. 다른 llama.cpp 문서에는 선택 사항인 LLGuidance 빌드가 나와 있으며, 그 문서에 따르면 지원하지 않는 스키마는 오류를 반환하고 조용히 무시되는 키워드는 없습니다.',
+          '**llama.cpp:** 문법 README에는 명령줄에서 스키마를 주는 `-j` / `--json`(직접 작성한 GBNF 문법이라면 `--grammar` / `--grammar-file`)이 나와 있고, `llama-server`는 완성 엔드포인트에서 `json_schema`를, `/chat/completions`에서 `response_format`을 받습니다. README에 따르면 스키마는 출력만 제약하며 프롬프트에 주입되지 않으므로(도구 호출 제외) 프롬프트에도 구조를 설명하십시오. JSON Schema의 일부만 지원하고 지원하지 않는 기능은 조용히 건너뛴다고 하니, 생성된 문법을 확인하십시오. README에는 문법의 종단 기호가 유니코드 전체 범위를 지원한다고 적혀 있습니다. 또한 README의 스키마 변환 예시에서 생성되는 문자열 규칙 `char`는 `"`, `\\`, DEL, 제어 문자를 제외한 모든 문자를 허용하므로 한글 문자열 값도 문법상 배제되지 않습니다(README는 한글을 따로 언급하지 않습니다). PromptQuorum은 한국어 출력을 직접 시험하지 않았습니다. 다른 llama.cpp 문서에는 선택 사항인 LLGuidance 빌드가 나와 있으며, 그 문서에 따르면 지원하지 않는 스키마는 오류 메시지를 출력하고 조용히 무시되는 키워드는 없습니다(같은 문서에는 오류가 stderr로 출력되고 생성이 계속된다고도 적혀 있습니다).',
           '**LM Studio:** OpenAI 호환 `/v1/chat/completions` 엔드포인트에 `type`을 `json_schema`로 한 `response_format`과 `json_schema` 객체(`name`과 `schema` 포함)를 보냅니다. 문서에 따르면 GGUF 모델은 llama.cpp의 문법 기반 샘플링을, MLX 모델은 Outlines를 사용하며, 특히 7B 파라미터 미만 LLM처럼 모든 모델이 구조화된 출력을 지원하는 것은 아닙니다. 문서는 모델 카드의 README를 확인하라고 권합니다.',
           '**vLLM:** 문서(개발자 미리보기 문서)에 따르면 vLLM은 xgrammar 또는 guidance를 백엔드로 구조화된 출력을 생성합니다. OpenAI 호환 서버에서는 `json_schema`를 담은 `response_format`이나 추가 매개변수 `structured_outputs`(`json`, `regex`, `choice`, `grammar`, `structural_tag`)를 전달합니다. 문서에는 이전의 `guided_json` 계열 필드가 v0.12.0에서 제거되었다는 내용과, 엄밀히 필수는 아니지만 JSON 스키마와 필드를 채우는 방법을 프롬프트에도 알려 주는 편이 보통 더 낫다는 내용이 있습니다.',
         ],
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**JSON Schema 부분 지원:** llama.cpp README는 중첩된 `$ref`와 `prefixItems`가 제대로 동작하지 않고, `patternProperties`가 없으며, `minimum`과 `maximum`은 정수에만 해당하고, 패턴은 `^`로 시작해 `$`로 끝나야 하며, 문자열 형식 `uri`와 `email`이 없다고 적고 있습니다. 또한 JSON Schema 사양과 달리 `additionalProperties`의 기본값이 `false`이고, 지원하지 않는 기능은 조용히 건너뛴다고 합니다. 배포할 도구에서 자신의 스키마를 시험하십시오.',
           '**작거나 맞지 않는 모델:** LM Studio는 7B 파라미터 미만 모델에 주의를 당부합니다. 값은 코드에서 검증하고 재시도 경로를 남겨 두십시오.',
           '**추론 모델:** vLLM 문서에 따르면 Qwen3 Coder 모델에서 추론을 켠 경우, 추론 내용이 별도의 `reasoning` 필드로 파싱되지 않으면 구조화된 출력이 비활성화될 수 있으며(v0.11.2 이후), 둘을 함께 쓰려면 `--structured-outputs-config.enable_in_reasoning=True`를 사용하라고 합니다. 또한 추론이나 도구 호출 경계 토큰을 포함하는 사용자 정의 문법에는 토큰 수준의 요소가 필요할 수 있지만, 최종 답변만 제약하는 JSON 스키마는 영향을 받지 않는다고 덧붙입니다.',
-          '**틀린 값:** LLMStructBench의 표 III에서는 파싱 실패가 가장 적은 설정(18건)도 전체 시험에서 20,652건의 오류(값 불일치나 불필요한 키)를 기록했으며, 이는 누락된 키(1,169건)나 파싱 실패와 따로 집계됩니다. 파싱된다고 해서 정확한 것은 아닙니다.',
+          '**틀린 값:** LLMStructBench의 표 III에서는 파싱 실패가 가장 적은 설정(18건)도 전체 시험에서 20,652건의 오류(값 불일치나 불필요한 키)를 기록했으며, 이는 누락된 키 또는 값(1,169건)나 파싱 실패와 따로 집계됩니다. 파싱된다고 해서 정확한 것은 아닙니다.',
         ],
       },
       faq: {
@@ -1626,7 +1626,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '같은 스키마가 Ollama, llama.cpp, LM Studio, vLLM에서 모두 동작하나요?',
-            a: '항상 그렇지는 않습니다. 읽은 llama.cpp 문서에 따르면 llama.cpp는 JSON Schema의 일부를 지원하고 지원하지 않는 기능은 조용히 건너뛰지만, 선택 사항인 LLGuidance 빌드는 오류를 반환합니다. vLLM은 백엔드(xgrammar 또는 guidance)를 고를 수 있고, 문서에는 백엔드용 Rust 방식 정규식 구문이 적혀 있습니다. JSONSchemaBench 논문은 프레임워크 간 지원 범위의 차이를 보고합니다. 스키마는 단순하게(평면 객체, 배열, 열거형, 형식이 지정된 필드) 유지하고, 배포할 도구에서 시험하십시오.',
+            a: '항상 그렇지는 않습니다. 읽은 llama.cpp 문서에 따르면 llama.cpp는 JSON Schema의 일부를 지원하고 지원하지 않는 기능은 조용히 건너뛰지만, 선택 사항인 LLGuidance 빌드는 대신 오류 메시지를 출력합니다. vLLM은 백엔드(xgrammar 또는 guidance)를 고를 수 있고, 문서에는 백엔드용 Rust 방식 정규식 구문이 적혀 있습니다. JSONSchemaBench 논문은 프레임워크 간 지원 범위의 차이를 보고합니다. 스키마는 단순하게(평면 객체, 배열, 열거형, 형식이 지정된 필드) 유지하고, 배포할 도구에서 시험하십시오.',
           },
           {
             q: '추론 모델에서도 동작하나요?',
