@@ -58,6 +58,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "fastest-local-llms-low-end-pcs",
+        "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
+        "url": "/local-llms/fastest-local-llms-low-end-pcs",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "agenvoy-review",
         "title": "Agenvoy Review: Local AI Agent in One Go Binary with MCP and Ollama",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-models-tool-calling",
-        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
-        "url": "/power-local-llm/best-local-models-tool-calling",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 490,
+    "totalCount": 492,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 237,
+    "totalCount": 238,
     "capped": true
   },
   "vLLM": {
@@ -186,6 +186,14 @@
         "slug": "best-local-models-tool-calling",
         "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
         "url": "/power-local-llm/best-local-models-tool-calling",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "bitterbot-review",
+        "title": "Bitterbot Review: Personal AI Agent with Persistent Memory",
+        "url": "/power-local-llm/bitterbot-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       },
@@ -244,17 +252,9 @@
         "url": "/power-local-llm/kilo-code-review",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-ai-engines-compared",
-        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
-        "url": "/local-llms/local-ai-engines-compared",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 133,
+    "totalCount": 134,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 235,
+    "totalCount": 236,
     "capped": true
   },
   "Atomic Chat": {
@@ -20377,6 +20377,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "deeix-chat-review",
+        "title": "DEEIX Chat Review: Self-Hosted Multi-User AI Workspace",
+        "url": "/power-local-llm/deeix-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kotaemon-review",
         "title": "Kotaemon Review: Open-Source Chat With Your Documents",
         "url": "/power-local-llm/kotaemon-review",
@@ -20398,17 +20406,9 @@
         "url": "/power-local-llm/mineru-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "surfsense-review",
-        "title": "SurfSense Review: Open-Source Desktop NotebookLM Alternative",
-        "url": "/power-local-llm/surfsense-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Marker": {
@@ -21589,6 +21589,48 @@
     "totalCount": 3,
     "capped": false
   },
+  "DEEIX Chat": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "deeix-chat-review",
+        "title": "DEEIX Chat Review: Self-Hosted Multi-User AI Workspace",
+        "url": "/power-local-llm/deeix-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Octop": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "octop-review",
+        "title": "Octop Review: Self-Hosted Multi-Agent AI Assistant",
+        "url": "/power-local-llm/octop-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Bitterbot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "bitterbot-review",
+        "title": "Bitterbot Review: Personal AI Agent with Persistent Memory",
+        "url": "/power-local-llm/bitterbot-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "ZeroClaw": {
     "articles": [
       {
@@ -21598,9 +21640,25 @@
         "url": "/power-local-llm/zeroclaw-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 3,
     "capped": false
   },
   "Olares": {

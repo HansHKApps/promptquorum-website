@@ -2719,6 +2719,21 @@
     "urlSlug": "moltis-review",
     "url": "/power-local-llm/moltis-review"
   },
+  "deeix-chat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "deeix-chat-review",
+    "url": "/power-local-llm/deeix-chat-review"
+  },
+  "octop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "octop-review",
+    "url": "/power-local-llm/octop-review"
+  },
+  "bitterbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bitterbot-review",
+    "url": "/power-local-llm/bitterbot-review"
+  },
   "zeroclaw": {
     "cluster": "power-local-llm",
     "urlSlug": "zeroclaw-review",
