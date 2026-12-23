@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127865,6 +127865,45 @@
       "clicks": 26,
       "ctr": 0.014672686230248307,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2c7a4c57-1e8f-4857-9e31-06ba850b38a4",
+    "slug": "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "date": "2026-12-23T04:28:02.158Z",
+    "fields": [
+      {
+        "field": "seoTitle (en)",
+        "old": "AutoDL GPU Pricing 2026: A100 vs Alibaba & Tencent",
+        "new": "Alibaba Cloud GPU Pricing 2026 vs Tencent & AutoDL"
+      },
+      {
+        "field": "metaDescription (en)",
+        "old": "AutoDL GPU pricing 2026: A100 80GB from ¥5.98/hr (~$0.82), RTX 4090 from ¥2.68/hr — cheapest China GPU cloud vs Alibaba Cloud PAI and Tencent Cloud TI.",
+        "new": "Alibaba Cloud GPU pricing vs Tencent Cloud TI and AutoDL: A100, RTX 4090 and H100 rates in ¥ and USD, read on 23 December 2026, with price-rise notices."
+      },
+      {
+        "field": "seoTitle (zh)",
+        "old": "AutoDL价格2026：A100 80GB vs 阿里云与腾讯云",
+        "new": "AutoDL价格2026：A100对比阿里云与腾讯云"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: GSC en 28d 2,546 imp / 10 clicks / pos 5.87; top head queries 'alibaba cloud gpu pricing' (90d 100 imp, pos 7.9, 0 clicks) and 'alibaba gpu pricing' had the page title led by AutoDL. EN seoTitle now leads with Alibaba Cloud GPU pricing; meta carries the read date and price-rise notices. ZH: 'autodl 包年包月 规则 gpu 预留' (90d 350 imp, pos 6.7) now answered by a new billing FAQ. Prices replaced with dated read-forms; unsupported spot, credit and DAMO claims removed; 18 heroes replaced.",
+    "queries": [
+      "alibaba cloud gpu pricing",
+      "alibaba gpu pricing",
+      "autodl gpu",
+      "autodl 价格",
+      "autodl 4090 价格 每小时 2026",
+      "autodl 包年包月 规则 gpu 预留"
+    ],
+    "baseline": {
+      "position": 5.87,
+      "impressions": 2546,
+      "clicks": 10,
+      "ctr": 0.003927729772191673,
+      "period": "2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
   }
