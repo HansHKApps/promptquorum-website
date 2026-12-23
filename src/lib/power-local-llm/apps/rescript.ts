@@ -15,7 +15,7 @@
 // - locality 'local' is the maker's statement (privacy page: media, transcripts, voices and exports never leave the device); optional telemetry and crash reports, an optional email sign-up,
 //   one-time model downloads and update checks do use the network. PromptQuorum did not inspect network traffic.
 // - Price: free for noncommercial use; commercial use requires a paid licence; the maker says optional paid server features may come later.
-// - HQ country: NOT set (2026-12-23, batch-6 rule: only a privacy policy, imprint, terms, about or contact page that names a country as the company's location counts). The terms name California law and courts as governing law only, the privacy page says its providers are US companies, the owner's GitHub profile lists San Francisco; no page names a company or operator location. The earlier flag (set 2026-11-18 from the governing-law clause) was removed.
+// - HQ country: US (kept 2026-12-23): the terms (https://www.getrescript.com/terms) name California law and courts as governing law; per the repo rule (CLAUDE.md, Company HQ flag) a governing-law country counts. No page names a company or operator address.
 // - Categories: speech-to-text first, then subtitles-dubbing (SRT/VTT export, transcript-first editing).
 // - Compare (speech-to-text segment): speakerLabels (pyannote diarization) and cpuUsable (WASM fallback, ffmpeg.wasm on CPU) are set from the README. languages, realtime and apiServer are not set:
 //   the README gives no language count, transcription is file-based, and no API is documented.
@@ -44,6 +44,8 @@ export const app: ToolRecord = {
     github: 'https://github.com/wassgha/rescript',
     web: 'https://getrescript.com',
   },
+  hqCountry: 'US',
+  hqCountrySource: 'https://www.getrescript.com/terms',
   installEffort: 'installer',
   installEvidence: 'On 2026-12-23 the GitHub release v1.2.6 listed Rescript-mac-arm64.dmg and Rescript-mac-x64.dmg (macOS), Rescript-Setup.exe (Windows), and Rescript-linux.AppImage and Rescript-linux.deb (Linux). The README and the website link the same downloads, and a browser version at app.getrescript.com needs no install. The README says desktop builds auto-update from GitHub Releases.',
   tagline: {
