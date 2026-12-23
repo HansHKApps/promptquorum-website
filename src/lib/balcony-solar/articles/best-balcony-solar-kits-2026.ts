@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'A complete balcony solar kit bundles the panel(s) and micro-inverter so you don\'t have to source components separately. State-by-state legality currently limits which kits actually ship where in the US — availability, not just price, is the first filter that matters.',
     metaDescription: 'The best balcony solar kits for 2026, compared on price, local-control support, and current US state availability — dated pricing and legal restrictions.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'US buyers shopping for a complete balcony solar kit',
@@ -28,15 +28,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'What is the best balcony solar kit to buy right now?',
-        answer: 'For most US buyers, the APsystems EZ1-LV-NA 1080W kit ($869, last read on ussolarsupplier.com on 2026-07-02) is the strongest overall pick — nationally shippable, and its EZ1 micro-inverter has a native local API. If you want battery storage, EcoFlow\'s STREAM Ultra has the largest storage capacity among the kits listed (1.92–11.52 kWh), but EcoFlow\'s US page currently lists it as out of stock and names only a few states for plug-in installation. No sub-$400 kit was verifiably found to include a fully certified micro-inverter — treat very cheap complete kits with caution.',
+        answer: 'For most US buyers, the APsystems EZ1-LV-NA 1080W kit ($869, last read on ussolarsupplier.com on 2026-07-02) is the strongest overall pick — nationally shippable, and its EZ1 micro-inverter has a native local API. If you want battery storage, EcoFlow\'s STREAM Ultra has the largest storage capacity among the kits listed (1.92–11.52 kWh), but EcoFlow\'s US page currently lists it as out of stock and names only a few states for plug-in installation. The lowest-priced complete kit on this page is Bright Saver\'s 180 W kit at $299 for members of its $29-a-year nonprofit membership ($399 without; read 2026-12-23). Bright Saver states its Hoymiles micro-inverter is UL 1741-certified, which PromptQuorum could not check, and the kit ships to seven states only — confirm certification and your state\'s rules before buying any very cheap complete kit.',
         bullets: [
           'Best overall: APsystems EZ1-LV-NA 1080W kit — $869, ships nationally with no purchase restriction (separate from whether your state confirms it legal to connect — check first)',
           'Best local-control: APsystems EZ1 micro-inverter — native local API and official-style Home Assistant integration',
-          'Best budget: APsystems EZ1 standalone micro-inverter ($325, pair with your own panels) — PromptQuorum found no verifiably certified complete kit under $400',
+          'Best budget: APsystems EZ1 standalone micro-inverter ($325, pair with your own panels) — the standalone route; for a complete kit see the Bright Saver bullet below',
+          'Lowest-priced complete kit: Bright Saver 180 W — $299 for members ($399 non-members), 360 W — $432 ($599), plus a $29/year membership; a nonprofit that says it sells at cost; ships to 7 states; inverter UL 1741-certified per the vendor (read 2026-12-23)',
           'Best with storage: EcoFlow STREAM Ultra — 1.92 kWh (expandable to 11.52 kWh), $1,399 listed on 2026-11-20 and $1,499 read on 23 December 2026 (restock then listed as March 2027), out of stock, no restock date read on 23 December 2026',
           'UL 3700: APsystems states its EZ1 is CSA-certified; Hoymiles\' HiFlow Pro is marketed as UL 3700-compliant, but an InsideEVs correction says UL Solutions has not certified it',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -58,10 +59,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Best overall: APsystems EZ1-LV-NA 1080W kit, $869 — the vendor ships it nationally with no purchase restriction, but that\'s not the same as your state confirming it legal to connect; check the state-by-state guide first.',
           'Best local-control: the APsystems EZ1 micro-inverter is among the few in this category confirmed to ship with a native local API and an official-style Home Assistant integration — verify the local-mode toggle at purchase, since one firmware version (1.1.2_b) reportedly removed it on some units.',
-          'Best budget: no sub-$400 complete kit was verifiably found to include a certified micro-inverter — the APsystems EZ1 standalone unit ($325, pair with your own panels) is the more defensible budget route.',
+          'Best budget, two routes: the APsystems EZ1 standalone unit ($325, pair with your own panels), or the lowest-priced complete kit on this page from the nonprofit Bright Saver — $299 (180 W) or $432 (360 W) for members of its $29-a-year membership, $399 and $599 without. Bright Saver states its Hoymiles micro-inverter is UL 1741-certified (a vendor claim PromptQuorum could not check) and ships to seven states (read 2026-12-23).',
           'Best with storage: EcoFlow STREAM Ultra (1.92 kWh, expandable to 11.52 kWh, $1,399 listed on 2026-11-20; $1,499 read on 23 December 2026) has the largest storage capacity among the kits listed, but EcoFlow\'s US page shows it out of stock until a listed March 2027 restock (read on 2026-11-20; no restock date read on 23 December 2026), and lists its plug-in installation states inconsistently (Utah only in one place; Utah, Maryland, Connecticut and Colorado in another).',
           'State legality is the first filter, not price — confirm your state allows balcony solar before shopping by price or spec (see the country/state legal guide).',
-          'Certification: UL 3700 was published as a standard in December 2025 and UL Solutions\' certification program launched in January 2026. APsystems\' US page states its EZ1 is "CSA Certified to UL3700 standards" (a vendor claim PromptQuorum could not check against a certification database); Hoymiles\' HiFlow Pro, announced in July 2026, is described as UL 3700-compliant, but an [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) correction notes UL Solutions has not certified it.',
+          'Certification: UL 3700 was published as a standard in December 2025 and UL Solutions\' certification program launched in January 2026. APsystems\' US page states its EZ1 is "CSA Certified to UL3700 standards" (a vendor claim PromptQuorum could not check against a certification database); Hoymiles\' HiFlow Pro, announced in July 2026, is described as UL 3700-compliant, but an [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) correction notes UL Solutions has not certified it. Bright Saver states the Hoymiles inverter in its kits earned a UL 3700 subassembly certification in July 2026, and that no whole-system UL 3700 kit has been achieved yet (both vendor claims PromptQuorum could not check).',
         ],
       },
       howWeChose: {
@@ -93,11 +94,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: 'Best Budget',
         content: [
-          '**PromptQuorum could not verify any complete kit under $400 that includes a certified micro-inverter.** The more defensible budget route is the APsystems EZ1 standalone micro-inverter at $325 (with free lower-48 shipping direct from APsystems), which you pair with your own compatible panels.',
+          '**The lowest-priced complete kit on this page is Bright Saver\'s 180 W kit: $299 for members of its $29-a-year membership ($328 in the first year), or $399 without membership.** Bright Saver is a 501(c)(3) nonprofit that says its member prices are set at cost. Its 360 W kit (two 180 W panels) is $432 for members and $599 without. Both kits use a Hoymiles HiFlow Pro LV micro-inverter, which Bright Saver states is UL 1741-certified — a vendor claim PromptQuorum could not check against a certification database. Mounting brackets are not included, shipping within the continental US is free, and monitoring runs through a Hoymiles smartphone app; no local API was stated. PromptQuorum read these details on brightsaver.org on 2026-12-23.',
+          '**Availability is limited to a few states: as of 2026-11-20, the date on Bright Saver\'s page, it ships to Colorado, Connecticut, Maryland, New Hampshire, New Jersey, Utah and Virginia, with California, Maine and Vermont listed as coming soon.** Bright Saver says those three states need a whole-system UL 3700-certified kit, which it hopes to start shipping in the first quarter of 2027 (statement dated 2026-12-14). Shipping to a state is not the same as that state confirming it legal to connect, and some of those states\' laws only take effect in 2027 — check the [state-by-state guide](/balcony-solar/balcony-solar-legal-us-states) first.',
+          'The standalone alternative is the APsystems EZ1 micro-inverter at $325 (with free lower-48 shipping direct from APsystems), which you pair with your own compatible panels.',
           'EcoFlow also sells a standalone STREAM Microinverter at $369 on sale, but its own product page states it is sold "only... within the state of Utah" under that state\'s specific legislation — not a nationally viable budget pick despite the attractive price. PromptQuorum read that price and restriction on 2026-07-02 and has not read them again.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Micro-inverter', priceRange: '$325', label: 'Check current price' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: 'Complete balcony solar kit', priceRange: '$299–$432 (members)', label: 'Check current price' },
         ],
       },
       bestWithStorage: {
@@ -120,6 +124,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { kit: 'APsystems EZ1-LV-NA 1080W', price: '$869', storage: 'None', control: 'Native local API', availability: 'Ships nationally' },
           { kit: 'APsystems EZ1 (standalone)', price: '$325', storage: 'None', control: 'Native local API', availability: 'Ships nationally' },
+          { kit: 'Bright Saver 180 W kit', price: '$299 members ($399 non-members) + $29/yr', storage: 'None', control: 'Hoymiles app (no local API stated)', availability: 'Ships to 7 states (as of 2026-11-20)' },
+          { kit: 'Bright Saver 360 W kit', price: '$432 members ($599 non-members) + $29/yr', storage: 'None', control: 'Hoymiles app (no local API stated)', availability: 'Ships to 7 states (as of 2026-11-20)' },
           { kit: 'EcoFlow STREAM Ultra', price: '$1,399 (listed 2026-11-20; $1,499 on 2026-12-23)', storage: '1.92–11.52 kWh', control: 'Cloud app (no documented local API read 2026-12-23)', availability: 'Out of stock (no restock date read 2026-12-23)' },
           { kit: 'BigBlue POWAFREE H1', price: 'Unverified', storage: '2,560 Wh', control: 'Unverified', availability: 'Unverified' },
         ],
@@ -134,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'State legality and any state-specific wattage cap — confirm before comparing kits',
-          'Certification status (UL 1741/IEEE 1547 today; UL 3700: APsystems states CSA certification for its EZ1, other brands unconfirmed)',
+          'Certification status (UL 1741/IEEE 1547 today; UL 3700: APsystems states CSA certification for its EZ1, other brands unconfirmed; Bright Saver states a UL 3700 subassembly certification for its inverter, not for the whole kit)',
           'Local vs. cloud monitoring, if that matters to you',
           'Whether storage is included, and whether that specific storage hardware is legal in your state',
         ],
@@ -155,8 +161,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'What is the best balcony solar kit overall?', a: 'The APsystems EZ1-LV-NA 1080W kit ($869) is the strongest overall pick for most US buyers — it ships nationally without the state-storage restrictions that limit battery-inclusive kits, and its micro-inverter has native local-control support.' },
           { q: 'Is there a balcony solar kit with battery storage that ships nationwide?', a: 'Not currently verified. EcoFlow\'s STREAM Ultra, the option with the largest listed storage capacity, was listed as out of stock (restock March 2027) on EcoFlow\'s US page on 2026-11-20 (no restock date read on 23 December 2026), and that page names either Utah only or Utah, Maryland, Connecticut and Colorado for plug-in installation, depending on the note. PromptQuorum could not verify BigBlue\'s POWAFREE H1 availability.' },
-          { q: 'Do any balcony solar kits have UL 3700 certification?', a: 'Not conclusively. APsystems states on its US page that its EZ1 is "CSA Certified to UL3700 standards" — a vendor claim PromptQuorum could not check against a certification database. Hoymiles\' HiFlow Pro, announced in July 2026, is marketed as UL 3700-compliant, but an InsideEVs correction says UL Solutions has not certified it. The standard itself was published in December 2025.' },
-          { q: 'What is the cheapest reliable balcony solar option?', a: 'The APsystems EZ1 standalone micro-inverter at $325 (paired with your own compatible panels) is the most defensible budget route PromptQuorum could verify — no complete kit under $400 was confirmed to include a certified micro-inverter.' },
+          { q: 'Do any balcony solar kits have UL 3700 certification?', a: 'Not conclusively. APsystems states on its US page that its EZ1 is "CSA Certified to UL3700 standards" — a vendor claim PromptQuorum could not check against a certification database. Hoymiles\' HiFlow Pro, announced in July 2026, is marketed as UL 3700-compliant, but an InsideEVs correction says UL Solutions has not certified it. The standard itself was published in December 2025. Bright Saver, a US nonprofit, states that the Hoymiles inverter in its kits earned a UL 3700 subassembly certification in July 2026, but also that a whole-system UL 3700 kit has not yet been achieved — both are vendor statements PromptQuorum could not check.' },
+          { q: 'What is the cheapest reliable balcony solar option?', a: 'The lowest-priced complete kit on this page is Bright Saver\'s 180 W kit at $299 for members of its $29-a-year nonprofit membership ($399 without), but its UL 1741 certification is a vendor claim PromptQuorum could not check and it ships to seven states. The APsystems EZ1 standalone micro-inverter at $325 (paired with your own compatible panels) is the other budget route on this page.' },
+          { q: 'What is Bright Saver\'s balcony solar kit, and where does it ship?', a: 'Bright Saver is a 501(c)(3) nonprofit that sells a 180 W kit ($299 for members, $399 without) and a 360 W kit ($432 for members, $599 without), plus a $29 annual membership; both use a Hoymiles HiFlow Pro LV micro-inverter, and the vendor says member prices are set at cost. As of 2026-11-20 it ships to Colorado, Connecticut, Maryland, New Hampshire, New Jersey, Utah and Virginia, with California, Maine and Vermont listed as coming soon. Prices were read on brightsaver.org on 2026-12-23; confirm your state\'s rules before buying.' },
           { q: 'Which balcony solar kit works best with Home Assistant?', a: 'Kits built around the APsystems EZ1 micro-inverter, which has a native local API and an official-style open-source Home Assistant integration requiring no cloud account.' },
           { q: 'Are balcony solar kit prices rising?', a: 'Not clearly. China removed a PV-component export VAT rebate effective April 1, 2026 and wholesale module prices jumped beforehand, but the OPIS benchmark for Chinese TOPCon modules eased from about $0.119/W to $0.108/W between April 7 and September 22. Retail kit prices were not verified market by market.' },
           { q: 'Can I add a battery to a panel-only kit later?', a: 'This depends on your micro-inverter and battery compatibility — check the specific product\'s expansion options before assuming a panel-only kit can be upgraded with storage later.' },
@@ -170,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Best Balcony Solar Kits (2026): Complete Plug-In Solar Systems Compared',
       description: 'The best balcony solar kits for 2026, compared on price, local-control support, and current US state availability — dated pricing and legal restrictions.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -186,12 +193,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'Best overall — $869, ships nationally, native local API.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'Best local-control and budget pick — $325, native local API.' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Best with storage — $1,399 listed, 1.92–11.52 kWh, out of stock per EcoFlow\'s US page (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Alternative storage pick; price and state availability unverified.' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Lowest-priced complete kit on this page — $299 (180 W) and $432 (360 W) for members of a $29/year nonprofit membership; ships to 7 states.' },
       ],
     },
   },
@@ -204,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Un kit solar de balcón completo incluye el panel (o paneles) y el microinversor, así que no tienes que buscar los componentes por separado. En Estados Unidos, la legalidad varía según el estado y actualmente limita qué kits realmente se pueden enviar a cada lugar — la disponibilidad, no solo el precio, es el primer filtro que importa.',
     metaDescription: 'Kit solar de balcón en EE. UU. (2026): comparativa de kits enchufables por precio con fecha de lectura, control local, batería y disponibilidad por estado.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores en EE. UU. que buscan un kit solar de balcón completo',
@@ -214,15 +222,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Cuál es el mejor kit solar de balcón para comprar ahora mismo?',
-        answer: 'Para la mayoría de los compradores de EE. UU., el kit APsystems EZ1-LV-NA de 1080W ($869, leído por última vez el 2026-07-02 en ussolarsupplier.com) es la mejor opción general — se envía a todo el país, y su microinversor EZ1 tiene una API local nativa. Si quieres almacenamiento con batería, el STREAM Ultra de EcoFlow tiene la mayor capacidad de almacenamiento entre los kits listados (1.92–11.52 kWh), pero la página de EcoFlow en EE. UU. lo muestra ahora agotado y nombra solo unos pocos estados para la instalación enchufable. No se pudo verificar ningún kit de menos de $400 que incluya un microinversor plenamente certificado — ten cuidado con los kits completos muy baratos.',
+        answer: 'Para la mayoría de los compradores de EE. UU., el kit APsystems EZ1-LV-NA de 1080W ($869, leído por última vez el 2026-07-02 en ussolarsupplier.com) es la mejor opción general — se envía a todo el país, y su microinversor EZ1 tiene una API local nativa. Si quieres almacenamiento con batería, el STREAM Ultra de EcoFlow tiene la mayor capacidad de almacenamiento entre los kits listados (1.92–11.52 kWh), pero la página de EcoFlow en EE. UU. lo muestra ahora agotado y nombra solo unos pocos estados para la instalación enchufable. El kit completo más barato de esta página es el kit de 180 W de Bright Saver, a $299 para los socios de su membresía sin ánimo de lucro de $29 al año ($399 sin ella; leído el 2026-12-23). Bright Saver indica que su microinversor Hoymiles tiene certificación UL 1741, algo que PromptQuorum no pudo comprobar, y el kit solo se envía a siete estados — confirma la certificación y las reglas de tu estado antes de comprar cualquier kit completo muy barato.',
         bullets: [
           'Mejor en general: kit APsystems EZ1-LV-NA de 1080W — $869, se envía a nivel nacional sin restricción de compra (distinto de si tu estado confirma que es legal conectarlo — verifica primero)',
           'Mejor control local: microinversor APsystems EZ1 — API local nativa e integración con Home Assistant de estilo oficial',
-          'Mejor opción económica: microinversor independiente APsystems EZ1 ($325, se combina con tus propios paneles) — PromptQuorum no encontró ningún kit completo por debajo de $400 verificablemente certificado',
+          'Mejor opción económica: microinversor independiente APsystems EZ1 ($325, se combina con tus propios paneles) — la ruta independiente; para un kit completo, mira el punto de Bright Saver más abajo',
+          'Kit completo más barato: Bright Saver 180 W — $299 para socios ($399 sin ser socio), 360 W — $432 ($599), más una membresía de $29 al año; organización sin ánimo de lucro que dice vender a precio de coste; se envía a 7 estados; microinversor con certificación UL 1741 según el fabricante (leído el 2026-12-23)',
           'Mejor con almacenamiento: EcoFlow STREAM Ultra — 1.92 kWh (ampliable a 11.52 kWh), $1,399 publicado el 2026-11-20 y $1,499 leído el 23 de diciembre de 2026 (entonces con reposición indicada para marzo de 2027), agotado, sin fecha de reposición leída el 23 de diciembre de 2026',
           'UL 3700: APsystems indica que su EZ1 está certificado por CSA; el HiFlow Pro de Hoymiles se comercializa como conforme con UL 3700, pero según una corrección de InsideEVs, UL Solutions no lo ha certificado',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -244,10 +253,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Mejor en general: el kit APsystems EZ1-LV-NA de 1080W, $869 — el fabricante lo envía a nivel nacional sin restricción de compra, pero eso no es lo mismo que tu estado confirme que es legal conectarlo; consulta primero la guía estado por estado.',
           'Mejor control local: el microinversor APsystems EZ1 es uno de los pocos de esta categoría confirmados que incluyen una API local nativa y una integración con Home Assistant de estilo oficial — verifica el interruptor de modo local al comprar, ya que una versión de firmware (1.1.2_b) reportadamente lo eliminó en algunas unidades.',
-          'Mejor opción económica: no se encontró de forma verificable ningún kit completo por debajo de $400 que incluya un microinversor certificado — el microinversor independiente APsystems EZ1 ($325, se combina con tus propios paneles) es la opción económica más defendible.',
+          'Mejor opción económica, dos rutas: el microinversor independiente APsystems EZ1 ($325, se combina con tus propios paneles) o el kit completo más barato de esta página, de la organización sin ánimo de lucro Bright Saver — $299 (180 W) o $432 (360 W) para socios de su membresía de $29 al año, y $399 y $599 sin ella. Bright Saver indica que su microinversor Hoymiles tiene certificación UL 1741 (una declaración del fabricante que PromptQuorum no pudo comprobar) y se envía a siete estados (leído el 2026-12-23).',
           'Mejor con almacenamiento: el EcoFlow STREAM Ultra (1.92 kWh, ampliable a 11.52 kWh, $1,399 publicado el 2026-11-20; $1,499 leído el 23 de diciembre de 2026) tiene la mayor capacidad de almacenamiento entre los kits listados, pero la página de EcoFlow en EE. UU. lo muestra agotado hasta una reposición indicada para marzo de 2027 (leído el 2026-11-20; sin fecha de reposición leída el 23 de diciembre de 2026) y enumera de forma incoherente los estados de instalación enchufable (solo Utah en un lugar; Utah, Maryland, Connecticut y Colorado en otro).',
           'La legalidad estatal es el primer filtro, no el precio — confirma que tu estado permite la energía solar de balcón antes de comprar por precio o especificaciones (consulta la guía legal por país/estado).',
-          'Certificación: UL 3700 se publicó como norma en diciembre de 2025 y el programa de certificación de UL Solutions arrancó en enero de 2026. La página de APsystems en EE. UU. indica que el EZ1 es «CSA Certified to UL3700 standards» (declaración del fabricante que PromptQuorum no pudo contrastar con una base de datos de certificación); el HiFlow Pro de Hoymiles, anunciado en julio de 2026, se describe como conforme con UL 3700, pero una corrección de [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) señala que UL Solutions no lo ha certificado.',
+          'Certificación: UL 3700 se publicó como norma en diciembre de 2025 y el programa de certificación de UL Solutions arrancó en enero de 2026. La página de APsystems en EE. UU. indica que el EZ1 es «CSA Certified to UL3700 standards» (declaración del fabricante que PromptQuorum no pudo contrastar con una base de datos de certificación); el HiFlow Pro de Hoymiles, anunciado en julio de 2026, se describe como conforme con UL 3700, pero una corrección de [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) señala que UL Solutions no lo ha certificado. Bright Saver indica que el inversor Hoymiles de sus kits obtuvo en julio de 2026 una certificación UL 3700 de subconjunto y que aún no se ha logrado ningún kit con UL 3700 de sistema completo (ambas son declaraciones del fabricante que PromptQuorum no pudo comprobar).',
         ],
       },
       howWeChose: {
@@ -279,11 +288,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: 'Mejor Opción Económica',
         content: [
-          '**PromptQuorum no pudo verificar ningún kit completo por debajo de $400 que incluya un microinversor certificado.** La ruta económica más defendible es el microinversor independiente APsystems EZ1 a $325 (con envío gratuito a los 48 estados continentales directamente desde APsystems), que se combina con tus propios paneles compatibles.',
+          '**El kit completo más barato de esta página es el kit de 180 W de Bright Saver: $299 para socios de su membresía de $29 al año ($328 el primer año), o $399 sin membresía.** Bright Saver es una organización sin ánimo de lucro 501(c)(3) que dice fijar sus precios para socios a precio de coste. Su kit de 360 W (dos paneles de 180 W) cuesta $432 para socios y $599 sin membresía. Ambos kits usan un microinversor Hoymiles HiFlow Pro LV, que según Bright Saver tiene certificación UL 1741 — una declaración del fabricante que PromptQuorum no pudo contrastar con una base de datos de certificación. Los soportes de montaje no están incluidos, el envío dentro de EE. UU. continental es gratuito y la monitorización se hace con una aplicación móvil de Hoymiles; no se indicó ninguna API local. PromptQuorum leyó estos datos en brightsaver.org el 2026-12-23.',
+          '**La disponibilidad se limita a unos pocos estados: a 2026-11-20, la fecha que figura en la página de Bright Saver, se envía a Colorado, Connecticut, Maryland, New Hampshire, Nueva Jersey, Utah y Virginia, y California, Maine y Vermont figuran como «próximamente».** Bright Saver dice que esos tres estados requieren un kit con certificación UL 3700 de sistema completo, cuyo envío espera iniciar en el primer trimestre de 2027 (declaración fechada el 2026-12-14). Que se envíe a un estado no equivale a que ese estado confirme que es legal conectarlo, y las leyes de algunos de esos estados solo entran en vigor en 2027 — consulta primero la [guía estado por estado](/balcony-solar/balcony-solar-legal-us-states).',
+          'La alternativa independiente es el microinversor APsystems EZ1 a $325 (con envío gratuito a los 48 estados continentales directamente desde APsystems), que se combina con tus propios paneles compatibles.',
           'EcoFlow también vende un microinversor STREAM independiente a $369 en oferta, pero la propia página del producto indica que se vende "solo... dentro del estado de Utah" bajo la legislación específica de ese estado — no es una opción económica viable a nivel nacional a pesar del precio atractivo. PromptQuorum leyó ese precio y esa restricción el 2026-07-02 y no los ha vuelto a leer.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Microinversor', priceRange: '$325', label: 'Ver precio actual' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: 'Kit solar de balcón completo', priceRange: '$299–$432 (socios)', label: 'Ver precio actual' },
         ],
       },
       bestWithStorage: {
@@ -306,6 +318,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Kit: 'APsystems EZ1-LV-NA 1080W', Precio: '$869', Almacenamiento: 'Ninguno', Control: 'API local nativa', Disponibilidad: 'Envío a nivel nacional' },
           { Kit: 'APsystems EZ1 (independiente)', Precio: '$325', Almacenamiento: 'Ninguno', Control: 'API local nativa', Disponibilidad: 'Envío a nivel nacional' },
+          { Kit: 'Kit Bright Saver de 180 W', Precio: '$299 socios ($399 sin ser socio) + $29/año', Almacenamiento: 'Ninguno', Control: 'App de Hoymiles (sin API local indicada)', Disponibilidad: 'Envío a 7 estados (a 2026-11-20)' },
+          { Kit: 'Kit Bright Saver de 360 W', Precio: '$432 socios ($599 sin ser socio) + $29/año', Almacenamiento: 'Ninguno', Control: 'App de Hoymiles (sin API local indicada)', Disponibilidad: 'Envío a 7 estados (a 2026-11-20)' },
           { Kit: 'EcoFlow STREAM Ultra', Precio: '$1,399 (publicado 2026-11-20; $1,499 el 2026-12-23)', Almacenamiento: '1.92–11.52 kWh', Control: 'App en la nube (sin API local verificada)', Disponibilidad: 'Agotado (sin fecha de reposición leída 2026-12-23)' },
           { Kit: 'BigBlue POWAFREE H1', Precio: 'Sin verificar', Almacenamiento: '2,560 Wh', Control: 'No verificado', Disponibilidad: 'Sin verificar' },
         ],
@@ -320,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Legalidad estatal y cualquier límite de vataje específico del estado — confirma antes de comparar kits',
-          'Estado de certificación (hoy UL 1741/IEEE 1547; UL 3700: APsystems indica certificación CSA para su EZ1, otras marcas sin confirmar)',
+          'Estado de certificación (hoy UL 1741/IEEE 1547; UL 3700: APsystems indica certificación CSA para su EZ1, otras marcas sin confirmar; Bright Saver indica una certificación UL 3700 de subconjunto para su inversor, no para el kit completo)',
           'Monitoreo local frente a monitoreo en la nube, si eso te importa',
           'Si el almacenamiento está incluido, y si ese hardware de almacenamiento específico es legal en tu estado',
         ],
@@ -341,8 +355,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Cuál es el mejor kit solar de balcón en general?', a: 'El kit APsystems EZ1-LV-NA de 1080W ($869) es la mejor opción en general para la mayoría de los compradores en EE. UU. — se envía a nivel nacional sin las restricciones estatales de almacenamiento que limitan a los kits con batería incluida, y su microinversor tiene soporte de control local nativo.' },
           { q: '¿Existe un kit solar de balcón con almacenamiento de batería que se envíe a todo el país?', a: 'Actualmente no verificado. El STREAM Ultra de EcoFlow, la opción con la mayor capacidad de almacenamiento listada, figuraba agotado (reposición marzo de 2027) en la página de EcoFlow en EE. UU. el 2026-11-20 (sin fecha de reposición leída el 23 de diciembre de 2026), y esa página nombra, según la nota, solo Utah o bien Utah, Maryland, Connecticut y Colorado para la instalación enchufable. PromptQuorum no pudo verificar la disponibilidad del POWAFREE H1 de BigBlue.' },
-          { q: '¿Algún kit solar de balcón tiene certificación UL 3700?', a: 'No de forma concluyente. APsystems indica en su página de EE. UU. que el EZ1 es «CSA Certified to UL3700 standards» — una declaración del fabricante que PromptQuorum no pudo contrastar con una base de datos de certificación. El HiFlow Pro de Hoymiles, anunciado en julio de 2026, se comercializa como conforme con UL 3700, pero una corrección de InsideEVs indica que UL Solutions no lo ha certificado. La propia norma se publicó en diciembre de 2025.' },
-          { q: '¿Cuál es la opción solar de balcón confiable más económica?', a: 'El microinversor independiente APsystems EZ1 a $325 (combinado con tus propios paneles compatibles) es la ruta económica más defendible que PromptQuorum pudo verificar — ningún kit completo por debajo de $400 se confirmó que incluyera un microinversor certificado.' },
+          { q: '¿Algún kit solar de balcón tiene certificación UL 3700?', a: 'No de forma concluyente. APsystems indica en su página de EE. UU. que el EZ1 es «CSA Certified to UL3700 standards» — una declaración del fabricante que PromptQuorum no pudo contrastar con una base de datos de certificación. El HiFlow Pro de Hoymiles, anunciado en julio de 2026, se comercializa como conforme con UL 3700, pero una corrección de InsideEVs indica que UL Solutions no lo ha certificado. La propia norma se publicó en diciembre de 2025. Bright Saver, una organización estadounidense sin ánimo de lucro, indica que el inversor Hoymiles de sus kits obtuvo en julio de 2026 una certificación UL 3700 de subconjunto, pero también que aún no se ha logrado un kit con UL 3700 de sistema completo — ambas son declaraciones del fabricante que PromptQuorum no pudo comprobar.' },
+          { q: '¿Cuál es la opción solar de balcón confiable más económica?', a: 'El kit completo más barato de esta página es el kit de 180 W de Bright Saver, a $299 para los socios de su membresía sin ánimo de lucro de $29 al año ($399 sin ella), pero su certificación UL 1741 es una declaración del fabricante que PromptQuorum no pudo comprobar y solo se envía a siete estados. El microinversor independiente APsystems EZ1 a $325 (combinado con tus propios paneles compatibles) es la otra ruta económica de esta página.' },
+          { q: '¿Qué es el kit solar de balcón de Bright Saver y adónde se envía?', a: 'Bright Saver es una organización sin ánimo de lucro 501(c)(3) que vende un kit de 180 W ($299 para socios, $399 sin serlo) y un kit de 360 W ($432 para socios, $599 sin serlo), además de una membresía anual de $29; ambos usan un microinversor Hoymiles HiFlow Pro LV, y el fabricante dice que los precios para socios se fijan a precio de coste. A 2026-11-20 se envía a Colorado, Connecticut, Maryland, New Hampshire, Nueva Jersey, Utah y Virginia, y California, Maine y Vermont figuran como «próximamente». Los precios se leyeron en brightsaver.org el 2026-12-23; confirma las reglas de tu estado antes de comprar.' },
           { q: '¿Qué kit solar de balcón funciona mejor con Home Assistant?', a: 'Los kits construidos alrededor del microinversor APsystems EZ1, que tiene una API local nativa y una integración de Home Assistant de código abierto y estilo oficial que no requiere cuenta en la nube.' },
           { q: '¿Están subiendo los precios de los kits solares de balcón?', a: 'No está claro. China eliminó el reembolso del IVA de exportación de componentes fotovoltaicos el 1 de abril de 2026 y los precios mayoristas de los módulos subieron antes, pero el índice OPIS de módulos TOPCon chinos bajó de unos $0.119/W a $0.108/W entre el 7 de abril y el 22 de septiembre. Los precios minoristas de los kits no se verificaron mercado por mercado.' },
           { q: '¿Puedo añadir una batería a un kit de solo paneles más adelante?', a: 'Esto depende de la compatibilidad de tu microinversor y batería — verifica las opciones de expansión del producto específico antes de asumir que un kit de solo paneles se puede actualizar con almacenamiento más adelante.' },
@@ -356,7 +371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Los Mejores Kits Solares de Balcón (2026): Sistemas Solares Enchufables Completos Comparados',
       description: 'Los mejores kits solares de balcón para 2026 en EE. UU., comparados por precio, soporte de control local y disponibilidad actual por estado — precios y restricciones legales.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -379,13 +394,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'es',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'El mejor en general — $869, envío a nivel nacional, API local nativa.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'Mejor control local y opción económica — $325, API local nativa.' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Mejor con almacenamiento — $1,399 publicado, 1.92–11.52 kWh, agotado según la página de EcoFlow en EE. UU. (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Opción alternativa de almacenamiento; precio y disponibilidad por estado sin verificar.' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Kit completo más barato de esta página — $299 (180 W) y $432 (360 W) para socios de una membresía de $29 al año; se envía a 7 estados.' },
       ],
     },
   },
@@ -398,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Um kit de energia solar para varanda completo já vem com o(s) painel(is) e o microinversor, então você não precisa buscar os componentes separadamente. A legalidade varia por estado nos EUA e atualmente limita quais kits realmente podem ser enviados para cada lugar — a disponibilidade, não só o preço, é o primeiro filtro que importa.',
     metaDescription: 'Kits solares de varanda nos EUA em 2026: compare preços com data de leitura, controle local, opções com bateria e disponibilidade em cada estado.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores nos EUA em busca de um kit de energia solar para varanda completo',
@@ -408,15 +424,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor kit de energia solar para varanda para comprar agora?',
-        answer: 'Para a maioria dos compradores dos EUA, o kit APsystems EZ1-LV-NA de 1080W ($869, lido pela última vez em 2026-07-02 em ussolarsupplier.com) é a melhor escolha geral — enviado para todo o país, e seu microinversor EZ1 tem API local nativa. Se você quer armazenamento em bateria, o STREAM Ultra da EcoFlow tem a maior capacidade de armazenamento entre os kits listados (1.92–11.52 kWh), mas a página da EcoFlow nos EUA o mostra atualmente esgotado e cita apenas poucos estados para a instalação plug-in. Nenhum kit abaixo de $400 pôde ser verificado como incluindo um microinversor totalmente certificado — tenha cuidado com kits completos muito baratos.',
+        answer: 'Para a maioria dos compradores dos EUA, o kit APsystems EZ1-LV-NA de 1080W ($869, lido pela última vez em 2026-07-02 em ussolarsupplier.com) é a melhor escolha geral — enviado para todo o país, e seu microinversor EZ1 tem API local nativa. Se você quer armazenamento em bateria, o STREAM Ultra da EcoFlow tem a maior capacidade de armazenamento entre os kits listados (1.92–11.52 kWh), mas a página da EcoFlow nos EUA o mostra atualmente esgotado e cita apenas poucos estados para a instalação plug-in. O kit completo mais barato desta página é o kit de 180 W da Bright Saver, a $299 para membros de sua associação sem fins lucrativos de $29 por ano ($399 sem ela; lido em 2026-12-23). A Bright Saver informa que seu microinversor Hoymiles tem certificação UL 1741, algo que a PromptQuorum não conseguiu verificar, e o kit só é enviado para sete estados — confirme a certificação e as regras do seu estado antes de comprar qualquer kit completo muito barato.',
         bullets: [
           'Melhor opção geral: kit APsystems EZ1-LV-NA de 1080W — $869, enviado nacionalmente sem restrição de compra (diferente de seu estado confirmar que é legal conectá-lo — confira antes)',
           'Melhor controle local: microinversor APsystems EZ1 — API local nativa e integração com o Home Assistant em estilo oficial',
-          'Melhor opção econômica: microinversor avulso APsystems EZ1 ($325, combinado com seus próprios painéis) — a PromptQuorum não encontrou nenhum kit completo abaixo de $400 comprovadamente certificado',
+          'Melhor opção econômica: microinversor avulso APsystems EZ1 ($325, combinado com seus próprios painéis) — a rota avulsa; para um kit completo, veja o item da Bright Saver abaixo',
+          'Kit completo mais barato: Bright Saver 180 W — $299 para membros ($399 sem ser membro), 360 W — $432 ($599), mais uma anuidade de $29; organização sem fins lucrativos que diz vender a preço de custo; envia para 7 estados; microinversor com certificação UL 1741 segundo o fabricante (lido em 2026-12-23)',
           'Melhor com armazenamento: EcoFlow STREAM Ultra — 1.92 kWh (expansível a 11.52 kWh), $1,399 listado em 2026-11-20 e $1,499 lido em 23 de dezembro de 2026 (então com reposição indicada para março de 2027), esgotado, sem data de reposição lida em 23 de dezembro de 2026',
           'UL 3700: a APsystems informa que seu EZ1 é certificado pela CSA; o HiFlow Pro da Hoymiles é divulgado como compatível com a UL 3700, mas, segundo uma correção do InsideEVs, a UL Solutions não o certificou',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -438,10 +455,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Melhor opção geral: o kit APsystems EZ1-LV-NA de 1080W, $869 — o fabricante o envia nacionalmente sem restrição de compra, mas isso não é o mesmo que seu estado confirmar que é legal conectá-lo; confira primeiro o guia estado por estado.',
           'Melhor controle local: o microinversor APsystems EZ1 é um dos poucos desta categoria confirmados com API local nativa e integração com o Home Assistant em estilo oficial — verifique a opção de modo local na compra, já que uma versão de firmware (1.1.2_b) supostamente a removeu em algumas unidades.',
-          'Melhor opção econômica: nenhum kit completo abaixo de $400 foi comprovadamente encontrado com microinversor certificado — o microinversor avulso APsystems EZ1 ($325, combinado com seus próprios painéis) é a rota econômica mais defensável.',
+          'Melhor opção econômica, duas rotas: o microinversor avulso APsystems EZ1 ($325, combinado com seus próprios painéis) ou o kit completo mais barato desta página, da organização sem fins lucrativos Bright Saver — $299 (180 W) ou $432 (360 W) para membros da associação de $29 por ano, e $399 e $599 sem ela. A Bright Saver informa que seu microinversor Hoymiles tem certificação UL 1741 (uma declaração do fabricante que a PromptQuorum não conseguiu verificar) e envia para sete estados (lido em 2026-12-23).',
           'Melhor com armazenamento: o EcoFlow STREAM Ultra (1.92 kWh, expansível a 11.52 kWh, $1,399 listado em 2026-11-20; $1,499 lido em 23 de dezembro de 2026) tem a maior capacidade de armazenamento entre os kits listados, mas a página da EcoFlow nos EUA o mostra esgotado até uma reposição indicada para março de 2027 (lido em 2026-11-20; sem data de reposição lida em 23 de dezembro de 2026) e lista de forma inconsistente os estados de instalação plug-in (só Utah em um ponto; Utah, Maryland, Connecticut e Colorado em outro).',
           'A legalidade estadual é o primeiro filtro, não o preço — confirme se seu estado permite energia solar de varanda antes de comprar por preço ou especificações (veja o guia legal por país/estado).',
-          'Certificação: a UL 3700 foi publicada como norma em dezembro de 2025 e o programa de certificação da UL Solutions começou em janeiro de 2026. A página da APsystems nos EUA informa que o EZ1 é "CSA Certified to UL3700 standards" (declaração do fabricante que a PromptQuorum não conseguiu confrontar com um banco de dados de certificação); o HiFlow Pro da Hoymiles, anunciado em julho de 2026, é descrito como compatível com a UL 3700, mas uma correção do [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) observa que a UL Solutions não o certificou.',
+          'Certificação: a UL 3700 foi publicada como norma em dezembro de 2025 e o programa de certificação da UL Solutions começou em janeiro de 2026. A página da APsystems nos EUA informa que o EZ1 é "CSA Certified to UL3700 standards" (declaração do fabricante que a PromptQuorum não conseguiu confrontar com um banco de dados de certificação); o HiFlow Pro da Hoymiles, anunciado em julho de 2026, é descrito como compatível com a UL 3700, mas uma correção do [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) observa que a UL Solutions não o certificou. A Bright Saver informa que o inversor Hoymiles de seus kits obteve em julho de 2026 uma certificação UL 3700 de subconjunto e que nenhum kit com UL 3700 de sistema completo foi alcançado ainda (ambas são declarações do fabricante que a PromptQuorum não conseguiu verificar).',
         ],
       },
       howWeChose: {
@@ -473,11 +490,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: 'Melhor Opção Econômica',
         content: [
-          '**A PromptQuorum não conseguiu verificar nenhum kit completo abaixo de $400 que inclua um microinversor certificado.** A rota econômica mais defensável é o microinversor avulso APsystems EZ1 por $325 (com frete grátis para os 48 estados contíguos direto da APsystems), que você combina com seus próprios painéis compatíveis.',
+          '**O kit completo mais barato desta página é o kit de 180 W da Bright Saver: $299 para membros da associação de $29 por ano ($328 no primeiro ano), ou $399 sem associação.** A Bright Saver é uma organização sem fins lucrativos 501(c)(3) que diz fixar seus preços para membros a preço de custo. O kit de 360 W (dois painéis de 180 W) custa $432 para membros e $599 sem associação. Ambos os kits usam um microinversor Hoymiles HiFlow Pro LV, que, segundo a Bright Saver, tem certificação UL 1741 — uma declaração do fabricante que a PromptQuorum não conseguiu confrontar com um banco de dados de certificação. Os suportes de montagem não estão incluídos, o frete dentro dos EUA continentais é grátis e o monitoramento é feito por um aplicativo de celular da Hoymiles; nenhuma API local foi informada. A PromptQuorum leu esses dados em brightsaver.org em 2026-12-23.',
+          '**A disponibilidade se limita a poucos estados: em 2026-11-20, a data que consta na página da Bright Saver, ela envia para Colorado, Connecticut, Maryland, New Hampshire, Nova Jersey, Utah e Virgínia, e Califórnia, Maine e Vermont aparecem como «em breve».** A Bright Saver diz que esses três estados exigem um kit com certificação UL 3700 de sistema completo, cujo envio espera iniciar no primeiro trimestre de 2027 (declaração datada de 2026-12-14). Enviar para um estado não é o mesmo que esse estado confirmar que é legal conectá-lo, e as leis de alguns desses estados só entram em vigor em 2027 — confira primeiro o [guia estado por estado](/balcony-solar/balcony-solar-legal-us-states).',
+          'A alternativa avulsa é o microinversor APsystems EZ1 por $325 (com frete grátis para os 48 estados contíguos direto da APsystems), que você combina com seus próprios painéis compatíveis.',
           'A EcoFlow também vende um microinversor STREAM avulso por $369 em promoção, mas a própria página do produto informa que ele é vendido "somente... dentro do estado de Utah", sob a legislação específica daquele estado — não é uma opção econômica viável nacionalmente, apesar do preço atrativo. A PromptQuorum leu esse preço e essa restrição em 2026-07-02 e não os leu de novo.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Microinversor', priceRange: '$325', label: 'Ver preço atual' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: 'Kit solar de varanda completo', priceRange: '$299–$432 (membros)', label: 'Ver preço atual' },
         ],
       },
       bestWithStorage: {
@@ -500,6 +520,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Kit: 'APsystems EZ1-LV-NA 1080W', Preço: '$869', Armazenamento: 'Nenhum', Controle: 'API local nativa', Disponibilidade: 'Envio nacional' },
           { Kit: 'APsystems EZ1 (avulso)', Preço: '$325', Armazenamento: 'Nenhum', Controle: 'API local nativa', Disponibilidade: 'Envio nacional' },
+          { Kit: 'Kit Bright Saver de 180 W', Preço: '$299 membros ($399 sem ser membro) + $29/ano', Armazenamento: 'Nenhum', Controle: 'App da Hoymiles (sem API local informada)', Disponibilidade: 'Envia para 7 estados (em 2026-11-20)' },
+          { Kit: 'Kit Bright Saver de 360 W', Preço: '$432 membros ($599 sem ser membro) + $29/ano', Armazenamento: 'Nenhum', Controle: 'App da Hoymiles (sem API local informada)', Disponibilidade: 'Envia para 7 estados (em 2026-11-20)' },
           { Kit: 'EcoFlow STREAM Ultra', Preço: '$1,399 (listado 2026-11-20; $1,499 em 2026-12-23)', Armazenamento: '1.92–11.52 kWh', Controle: 'App na nuvem (sem API local verificada)', Disponibilidade: 'Esgotado (sem data de reposição lida 2026-12-23)' },
           { Kit: 'BigBlue POWAFREE H1', Preço: 'Não verificado', Armazenamento: '2,560 Wh', Controle: 'Não verificado', Disponibilidade: 'Não verificado' },
         ],
@@ -514,7 +536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Legalidade estadual e qualquer limite de potência específico do estado — confirme antes de comparar kits',
-          'Status de certificação (hoje UL 1741/IEEE 1547; UL 3700: a APsystems informa certificação CSA para o EZ1, outras marcas não confirmadas)',
+          'Status de certificação (hoje UL 1741/IEEE 1547; UL 3700: a APsystems informa certificação CSA para o EZ1, outras marcas não confirmadas; a Bright Saver informa uma certificação UL 3700 de subconjunto para seu inversor, não para o kit completo)',
           'Monitoramento local versus na nuvem, se isso importa para você',
           'Se o armazenamento está incluído, e se esse hardware de armazenamento específico é legal no seu estado',
         ],
@@ -535,8 +557,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Qual é o melhor kit de energia solar para varanda em geral?', a: 'O kit APsystems EZ1-LV-NA de 1080W ($869) é a melhor opção geral para a maioria dos compradores nos EUA — é enviado nacionalmente sem as restrições estaduais de armazenamento que limitam kits com bateria incluída, e seu microinversor tem suporte nativo a controle local.' },
           { q: 'Existe um kit de energia solar para varanda com armazenamento em bateria que seja enviado para todo o país?', a: 'Atualmente não verificado. O STREAM Ultra da EcoFlow, a opção com a maior capacidade de armazenamento listada, estava esgotado (reposição em março de 2027) na página da EcoFlow nos EUA em 2026-11-20 (sem data de reposição lida em 23 de dezembro de 2026), e essa página cita, conforme a nota, só Utah ou então Utah, Maryland, Connecticut e Colorado para a instalação plug-in. A PromptQuorum não conseguiu verificar a disponibilidade do POWAFREE H1 da BigBlue.' },
-          { q: 'Algum kit de energia solar para varanda tem certificação UL 3700?', a: 'Não de forma conclusiva. A APsystems informa em sua página dos EUA que o EZ1 é "CSA Certified to UL3700 standards" — uma declaração do fabricante que a PromptQuorum não conseguiu confrontar com um banco de dados de certificação. O HiFlow Pro da Hoymiles, anunciado em julho de 2026, é divulgado como compatível com a UL 3700, mas uma correção do InsideEVs informa que a UL Solutions não o certificou. A norma em si foi publicada em dezembro de 2025.' },
-          { q: 'Qual é a opção solar de varanda confiável mais barata?', a: 'O microinversor avulso APsystems EZ1 por $325 (combinado com seus próprios painéis compatíveis) é a rota econômica mais defensável que a PromptQuorum conseguiu verificar — nenhum kit completo abaixo de $400 foi confirmado com microinversor certificado.' },
+          { q: 'Algum kit de energia solar para varanda tem certificação UL 3700?', a: 'Não de forma conclusiva. A APsystems informa em sua página dos EUA que o EZ1 é "CSA Certified to UL3700 standards" — uma declaração do fabricante que a PromptQuorum não conseguiu confrontar com um banco de dados de certificação. O HiFlow Pro da Hoymiles, anunciado em julho de 2026, é divulgado como compatível com a UL 3700, mas uma correção do InsideEVs informa que a UL Solutions não o certificou. A norma em si foi publicada em dezembro de 2025. A Bright Saver, uma organização americana sem fins lucrativos, informa que o inversor Hoymiles de seus kits obteve em julho de 2026 uma certificação UL 3700 de subconjunto, mas também que um kit com UL 3700 de sistema completo ainda não foi alcançado — ambas são declarações do fabricante que a PromptQuorum não conseguiu verificar.' },
+          { q: 'Qual é a opção solar de varanda confiável mais barata?', a: 'O kit completo mais barato desta página é o kit de 180 W da Bright Saver, a $299 para membros da associação sem fins lucrativos de $29 por ano ($399 sem ela), mas sua certificação UL 1741 é uma declaração do fabricante que a PromptQuorum não conseguiu verificar e ele só é enviado para sete estados. O microinversor avulso APsystems EZ1 por $325 (combinado com seus próprios painéis compatíveis) é a outra rota econômica desta página.' },
+          { q: 'O que é o kit solar de varanda da Bright Saver e para onde ele é enviado?', a: 'A Bright Saver é uma organização sem fins lucrativos 501(c)(3) que vende um kit de 180 W ($299 para membros, $399 sem ser membro) e um kit de 360 W ($432 para membros, $599 sem ser membro), além de uma anuidade de $29; ambos usam um microinversor Hoymiles HiFlow Pro LV, e o fabricante diz que os preços para membros são fixados a preço de custo. Em 2026-11-20 ela envia para Colorado, Connecticut, Maryland, New Hampshire, Nova Jersey, Utah e Virgínia, e Califórnia, Maine e Vermont aparecem como «em breve». Os preços foram lidos em brightsaver.org em 2026-12-23; confirme as regras do seu estado antes de comprar.' },
           { q: 'Qual kit de energia solar para varanda funciona melhor com o Home Assistant?', a: 'Kits construídos em torno do microinversor APsystems EZ1, que tem API local nativa e uma integração de código aberto para Home Assistant em estilo oficial que não exige conta na nuvem.' },
           { q: 'Os preços dos kits de energia solar para varanda estão subindo?', a: 'Não está claro. A China eliminou o reembolso do imposto de exportação de componentes fotovoltaicos em 1º de abril de 2026 e os preços de módulos no atacado subiram antes, mas o índice OPIS de módulos TOPCon chineses caiu de cerca de $0.119/W para $0.108/W entre 7 de abril e 22 de setembro. Os preços de varejo dos kits não foram verificados mercado a mercado.' },
           { q: 'Posso adicionar uma bateria a um kit apenas com painel depois?', a: 'Isso depende da compatibilidade do seu microinversor e da bateria — verifique as opções de expansão do produto específico antes de presumir que um kit apenas com painel pode ser atualizado com armazenamento depois.' },
@@ -550,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Os Melhores Kits de Energia Solar para Varanda (2026): Sistemas Solares Plug-and-Play Completos Comparados',
       description: 'Os melhores kits de energia solar para varanda em 2026 nos EUA, comparados por preço, suporte a controle local e disponibilidade atual por estado — preços e restrições legais.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -573,13 +596,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'pt-BR',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'Melhor opção geral — $869, envio nacional, API local nativa.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'Melhor controle local e opção econômica — $325, API local nativa.' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Melhor com armazenamento — $1,399 listado, 1.92–11.52 kWh, esgotado segundo a página da EcoFlow nos EUA (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Opção alternativa de armazenamento; preço e disponibilidade por estado não verificados.' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Kit completo mais barato desta página — $299 (180 W) e $432 (360 W) para membros da associação de $29 por ano; envia para 7 estados.' },
       ],
     },
   },
@@ -592,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'يجمع طقم الطاقة الشمسية الكامل للشرفة بين اللوح (أو الألواح) والعاكس الصغير (microinverter) بحيث لا تحتاج إلى شراء المكونات بشكل منفصل. تختلف القوانين حاليًا من ولاية إلى أخرى في الولايات المتحدة، وهذا يحدّ من الأطقم التي يمكن شحنها فعليًا إلى كل مكان — التوفر، وليس السعر فقط، هو أول معيار مهم.',
     metaDescription: 'قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار مؤرخة، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'مشترون في الولايات المتحدة يبحثون عن طقم طاقة شمسية كامل للشرفة',
@@ -602,15 +626,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل طقم طاقة شمسية للشرفة يمكن شراؤه الآن؟',
-        answer: 'بالنسبة لمعظم المشترين في الولايات المتحدة، يُعد طقم APsystems EZ1-LV-NA بقدرة 1080W (سعره $869، قُرئ آخر مرة في 2026-07-02 على ussolarsupplier.com) الخيار الأقوى بشكل عام — قابل للشحن إلى جميع أنحاء البلاد، ويمتلك عاكسه الصغير EZ1 واجهة برمجة تطبيقات محلية أصلية. وإذا أردت تخزين البطارية، فإن STREAM Ultra من EcoFlow يملك أكبر سعة تخزين بين الأطقم المدرجة (1.92–11.52 kWh)، لكن صفحة EcoFlow الأمريكية تعرضه حاليًا نافدًا من المخزون ولا تذكر سوى عدد قليل من الولايات للتركيب القابل للتوصيل. لم تتمكن PromptQuorum من التحقق من وجود أي طقم بأقل من $400 يتضمن عاكسًا صغيرًا معتمدًا بالكامل — تعامل بحذر مع الأطقم الكاملة الرخيصة جدًا.',
+        answer: 'بالنسبة لمعظم المشترين في الولايات المتحدة، يُعد طقم APsystems EZ1-LV-NA بقدرة 1080W (سعره $869، قُرئ آخر مرة في 2026-07-02 على ussolarsupplier.com) الخيار الأقوى بشكل عام — قابل للشحن إلى جميع أنحاء البلاد، ويمتلك عاكسه الصغير EZ1 واجهة برمجة تطبيقات محلية أصلية. وإذا أردت تخزين البطارية، فإن STREAM Ultra من EcoFlow يملك أكبر سعة تخزين بين الأطقم المدرجة (1.92–11.52 kWh)، لكن صفحة EcoFlow الأمريكية تعرضه حاليًا نافدًا من المخزون ولا تذكر سوى عدد قليل من الولايات للتركيب القابل للتوصيل. أرخص طقم كامل في هذه الصفحة هو طقم Bright Saver بقدرة 180 واط بسعر $299 لأعضاء عضويتها غير الربحية البالغة $29 سنويًا ($399 بدونها؛ قُرئ في 2026-12-23). تذكر Bright Saver أن عاكسها الصغير من Hoymiles حاصل على اعتماد UL 1741، وهو ما لم تتمكن PromptQuorum من التحقق منه، ولا يُشحن الطقم إلا إلى سبع ولايات — تأكد من الاعتماد ومن قواعد ولايتك قبل شراء أي طقم كامل رخيص جدًا.',
         bullets: [
           'الأفضل بشكل عام: طقم APsystems EZ1-LV-NA بقدرة 1080W — $869، يُشحن على مستوى البلاد دون قيود على الشراء (يختلف عن تأكيد ولايتك أنه قانوني لتوصيله — تحقق أولًا)',
           'أفضل تحكم محلي: عاكس APsystems EZ1 الصغير — واجهة برمجة تطبيقات محلية أصلية وتكامل شبه رسمي مع Home Assistant',
-          'الأفضل من حيث السعر: عاكس APsystems EZ1 المستقل ($325، يُستخدم مع ألواحك الخاصة) — لم تجد PromptQuorum طقمًا كاملًا بسعر أقل من $400 معتمدًا بشكل موثَّق',
+          'الأفضل من حيث السعر: عاكس APsystems EZ1 المستقل ($325، يُستخدم مع ألواحك الخاصة) — مسار المكوّن المستقل؛ وللحصول على طقم كامل راجع بند Bright Saver أدناه',
+          'أرخص طقم كامل: Bright Saver بقدرة 180 واط — $299 للأعضاء ($399 لغير الأعضاء)، وبقدرة 360 واط — $432 ($599)، إضافة إلى عضوية سنوية بـ$29؛ جهة غير ربحية تقول إنها تبيع بسعر التكلفة؛ تشحن إلى 7 ولايات؛ العاكس حاصل على اعتماد UL 1741 بحسب الشركة المصنِّعة (قُرئ في 2026-12-23)',
           'الأفضل مع التخزين: EcoFlow STREAM Ultra — 1.92 kWh (قابل للتوسيع إلى 11.52 kWh)، السعر المعروض $1,399 في 2026-11-20 و$1,499 في 23 ديسمبر 2026 (وإعادة التوفير مذكورة حينها لشهر مارس 2027)، نافد من المخزون، ولم يُقرأ موعد لإعادة التوفير في 23 ديسمبر 2026',
           'UL 3700: تذكر APsystems أن جهاز EZ1 لديها حاصل على اعتماد CSA؛ ويُسوَّق HiFlow Pro من Hoymiles على أنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع InsideEVs يفيد بأن UL Solutions لم تعتمده',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -632,10 +657,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الأفضل بشكل عام: طقم APsystems EZ1-LV-NA بقدرة 1080W بسعر $869 — يقوم البائع بشحنه على مستوى البلاد دون قيود على الشراء، لكن هذا لا يعني أن ولايتك تؤكد أنه قانوني لتوصيله؛ راجع أولًا الدليل الخاص بكل ولاية.',
           'أفضل تحكم محلي: عاكس APsystems EZ1 الصغير هو من القلائل في هذه الفئة المؤكَّد أنها تأتي بواجهة برمجة تطبيقات محلية أصلية وتكامل شبه رسمي مع Home Assistant — تحقق من وجود خيار الوضع المحلي عند الشراء، إذ تشير التقارير إلى أن إصدار البرنامج الثابت (1.1.2_b) أزاله من بعض الوحدات.',
-          'الأفضل من حيث السعر: لم تتمكن PromptQuorum من التحقق من وجود أي طقم كامل بسعر أقل من $400 يتضمن عاكسًا صغيرًا معتمدًا — عاكس APsystems EZ1 المستقل بسعر $325 (يُستخدم مع ألواحك الخاصة) هو الخيار الاقتصادي الأكثر منطقية.',
+          'الأفضل من حيث السعر، مساران: عاكس APsystems EZ1 المستقل ($325، يُستخدم مع ألواحك الخاصة)، أو أرخص طقم كامل في هذه الصفحة من الجهة غير الربحية Bright Saver — $299 (180 واط) أو $432 (360 واط) لأعضاء عضويتها البالغة $29 سنويًا، و$399 و$599 بدونها. تذكر Bright Saver أن عاكسها الصغير من Hoymiles حاصل على اعتماد UL 1741 (ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من التحقق منه) وتشحن إلى سبع ولايات (قُرئ في 2026-12-23).',
           'الأفضل مع التخزين: يُعد EcoFlow STREAM Ultra (1.92 kWh، قابل للتوسيع إلى 11.52 kWh، السعر المعروض $1,399 في 2026-11-20 و$1,499 في 23 ديسمبر 2026) أكبر سعة تخزين بين الأطقم المدرجة، لكن صفحة EcoFlow الأمريكية تعرضه نافدًا من المخزون حتى إعادة توفير مذكورة لشهر مارس 2027 (قُرئ في 2026-11-20؛ ولم يُقرأ موعد لإعادة التوفير في 23 ديسمبر 2026)، وتذكر الولايات المسموح فيها بالتركيب القابل للتوصيل بصورة غير متسقة (ولاية يوتاه فقط في موضع؛ ويوتاه وميريلاند وكونيتيكت وكولورادو في موضع آخر).',
           'قانونية الولاية هي المعيار الأول، وليس السعر — تأكد من أن ولايتك تسمح بالطاقة الشمسية للشرفة قبل الشراء بناءً على السعر أو المواصفات (راجع الدليل القانوني حسب الدولة/الولاية).',
-          'الاعتماد: صدر معيار UL 3700 في ديسمبر 2025 وبدأ برنامج الاعتماد لدى UL Solutions في يناير 2026. تذكر صفحة APsystems الأمريكية أن EZ1 "CSA Certified to UL3700 standards" (ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من مطابقته مع قاعدة بيانات اعتماد)؛ أما HiFlow Pro من Hoymiles الذي أُعلن عنه في يوليو 2026 فيُوصف بأنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) يشير إلى أن UL Solutions لم تعتمده.',
+          'الاعتماد: صدر معيار UL 3700 في ديسمبر 2025 وبدأ برنامج الاعتماد لدى UL Solutions في يناير 2026. تذكر صفحة APsystems الأمريكية أن EZ1 "CSA Certified to UL3700 standards" (ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من مطابقته مع قاعدة بيانات اعتماد)؛ أما HiFlow Pro من Hoymiles الذي أُعلن عنه في يوليو 2026 فيُوصف بأنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) يشير إلى أن UL Solutions لم تعتمده. تذكر Bright Saver أن عاكس Hoymiles في أطقمها حصل في يوليو 2026 على اعتماد UL 3700 للمكوّن الفرعي، وأنه لم يتحقق بعد أي طقم معتمد وفق UL 3700 كنظام كامل (ادعاءان من الشركة المصنِّعة لم تتمكن PromptQuorum من التحقق منهما).',
         ],
       },
       howWeChose: {
@@ -667,11 +692,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: 'الأفضل من حيث السعر',
         content: [
-          '**لم تتمكن PromptQuorum من التحقق من وجود أي طقم كامل بسعر أقل من $400 يتضمن عاكسًا صغيرًا معتمدًا.** الخيار الاقتصادي الأكثر منطقية هو عاكس APsystems EZ1 المستقل بسعر $325 (مع شحن مجاني إلى الولايات الـ48 المتجاورة مباشرة من APsystems)، والذي تستخدمه مع ألواحك المتوافقة الخاصة.',
+          '**أرخص طقم كامل في هذه الصفحة هو طقم Bright Saver بقدرة 180 واط: $299 لأعضاء عضويتها البالغة $29 سنويًا ($328 في السنة الأولى)، أو $399 بدون عضوية.** Bright Saver جهة غير ربحية من النوع 501(c)(3) تقول إن أسعار الأعضاء لديها محددة بسعر التكلفة. وطقمها بقدرة 360 واط (لوحان بقدرة 180 واط) بسعر $432 للأعضاء و$599 بدون عضوية. يستخدم الطقمان عاكسًا صغيرًا Hoymiles HiFlow Pro LV تذكر Bright Saver أنه حاصل على اعتماد UL 1741 — وهو ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من مطابقته مع قاعدة بيانات اعتماد. حوامل التثبيت غير مشمولة، والشحن داخل الولايات المتحدة القارية مجاني، وتتم المراقبة عبر تطبيق Hoymiles للهاتف؛ ولم تُذكر واجهة برمجة تطبيقات محلية. قرأت PromptQuorum هذه التفاصيل على brightsaver.org في 2026-12-23.',
+          '**التوفر مقتصر على بضع ولايات: حتى 2026-11-20، وهو التاريخ المذكور في صفحة Bright Saver، تشحن إلى كولورادو وكونيتيكت وميريلاند ونيوهامبشير ونيوجيرسي ويوتاه وفيرجينيا، وتُدرج كاليفورنيا ومين وفيرمونت «قريبًا».** تقول Bright Saver إن هذه الولايات الثلاث تتطلب طقمًا معتمدًا وفق UL 3700 كنظام كامل، وتأمل أن تبدأ شحنه في الربع الأول من 2027 (بيان مؤرخ في 2026-12-14). الشحن إلى ولاية لا يعني أن الولاية تؤكد قانونية التوصيل، كما أن قوانين بعض هذه الولايات لا تسري إلا في 2027 — راجع أولًا [الدليل الخاص بكل ولاية](/balcony-solar/balcony-solar-legal-us-states).',
+          'والبديل كمكوّن مستقل هو عاكس APsystems EZ1 الصغير بسعر $325 (مع شحن مجاني إلى الولايات الـ48 المتجاورة مباشرة من APsystems)، والذي تستخدمه مع ألواحك المتوافقة الخاصة.',
           'تبيع EcoFlow أيضًا عاكسًا صغيرًا مستقلًا من طراز STREAM بسعر $369 ضمن عرض، لكن صفحة المنتج نفسها تذكر أنه يُباع "فقط... داخل ولاية يوتاه" بموجب تشريعات تلك الولاية تحديدًا — وهو ليس خيارًا اقتصاديًا قابلًا للتطبيق على مستوى البلاد رغم سعره الجذاب. قرأت PromptQuorum هذا السعر وهذا القيد في 2026-07-02 ولم تقرأهما مجددًا.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'عاكس صغير (Micro-inverter)', priceRange: '$325', label: 'تحقق من السعر الحالي' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: 'طقم طاقة شمسية كامل للشرفة', priceRange: '$299–$432 (للأعضاء)', label: 'تحقق من السعر الحالي' },
         ],
       },
       bestWithStorage: {
@@ -694,6 +722,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الطقم': 'APsystems EZ1-LV-NA 1080W', 'السعر': '$869', 'التخزين': 'لا يوجد', 'التحكم': 'واجهة برمجة تطبيقات محلية أصلية', 'التوفر': 'شحن على مستوى البلاد' },
           { 'الطقم': 'APsystems EZ1 (مستقل)', 'السعر': '$325', 'التخزين': 'لا يوجد', 'التحكم': 'واجهة برمجة تطبيقات محلية أصلية', 'التوفر': 'شحن على مستوى البلاد' },
+          { 'الطقم': 'طقم Bright Saver بقدرة 180 واط', 'السعر': '$299 للأعضاء ($399 لغيرهم) + $29/سنة', 'التخزين': 'لا يوجد', 'التحكم': 'تطبيق Hoymiles (دون ذكر واجهة محلية)', 'التوفر': 'يُشحن إلى 7 ولايات (حتى 2026-11-20)' },
+          { 'الطقم': 'طقم Bright Saver بقدرة 360 واط', 'السعر': '$432 للأعضاء ($599 لغيرهم) + $29/سنة', 'التخزين': 'لا يوجد', 'التحكم': 'تطبيق Hoymiles (دون ذكر واجهة محلية)', 'التوفر': 'يُشحن إلى 7 ولايات (حتى 2026-11-20)' },
           { 'الطقم': 'EcoFlow STREAM Ultra', 'السعر': '$1,399 (معروض 2026-11-20؛ $1,499 في 2026-12-23)', 'التخزين': '1.92–11.52 kWh', 'التحكم': 'تطبيق سحابي (بدون واجهة برمجة تطبيقات محلية مؤكدة)', 'التوفر': 'نافد (لا موعد لإعادة التوفير في 2026-12-23)' },
           { 'الطقم': 'BigBlue POWAFREE H1', 'السعر': 'غير مؤكد', 'التخزين': '2,560 Wh', 'التحكم': 'غير مؤكَّد', 'التوفر': 'غير مؤكد' },
         ],
@@ -708,7 +738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'قانونية الولاية وأي حد أقصى للقدرة الكهربائية خاص بالولاية — تأكد قبل مقارنة الأطقم',
-          'حالة الاعتماد (اليوم UL 1741/IEEE 1547؛ UL 3700: تذكر APsystems اعتماد CSA لجهاز EZ1، والعلامات الأخرى غير مؤكدة)',
+          'حالة الاعتماد (اليوم UL 1741/IEEE 1547؛ UL 3700: تذكر APsystems اعتماد CSA لجهاز EZ1، والعلامات الأخرى غير مؤكدة؛ وتذكر Bright Saver اعتماد UL 3700 للمكوّن الفرعي لعاكسها، وليس للطقم كاملًا)',
           'المراقبة المحلية مقابل المراقبة السحابية، إن كان ذلك مهمًا لك',
           'ما إذا كان التخزين مشمولًا، وما إذا كان جهاز التخزين هذا تحديدًا قانونيًا في ولايتك',
         ],
@@ -729,8 +759,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'ما هو أفضل طقم طاقة شمسية للشرفة بشكل عام؟', a: 'طقم APsystems EZ1-LV-NA بقدرة 1080W (بسعر $869) هو الخيار الأقوى بشكل عام لمعظم المشترين في الولايات المتحدة — يُشحن على مستوى البلاد دون قيود التخزين الخاصة بالولايات التي تحدّ من الأطقم التي تتضمن بطارية، ويتمتع عاكسه الصغير بدعم تحكم محلي أصلي.' },
           { q: 'هل يوجد طقم طاقة شمسية للشرفة يتضمن تخزينًا بالبطارية ويُشحن على مستوى البلاد؟', a: 'غير مؤكد حاليًا. كان STREAM Ultra من EcoFlow، وهو الخيار ذو أكبر سعة تخزين مدرجة، معروضًا نافدًا من المخزون (إعادة التوفير مارس 2027) في صفحة EcoFlow الأمريكية بتاريخ 2026-11-20 (ولم يُقرأ موعد لإعادة التوفير في 23 ديسمبر 2026)، وتذكر تلك الصفحة، بحسب الملاحظة، إما يوتاه فقط أو يوتاه وميريلاند وكونيتيكت وكولورادو للتركيب القابل للتوصيل. لم تتمكن PromptQuorum من التحقق من توفر BigBlue POWAFREE H1.' },
-          { q: 'هل يحمل أي طقم طاقة شمسية للشرفة شهادة UL 3700؟', a: 'ليس بشكل قاطع. تذكر APsystems في صفحتها الأمريكية أن EZ1 "CSA Certified to UL3700 standards" — وهو ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من مطابقته مع قاعدة بيانات اعتماد. أما HiFlow Pro من Hoymiles الذي أُعلن عنه في يوليو 2026 فيُسوَّق على أنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع InsideEVs يفيد بأن UL Solutions لم تعتمده. وقد صدر المعيار نفسه في ديسمبر 2025.' },
-          { q: 'ما هو أرخص خيار موثوق للطاقة الشمسية للشرفة؟', a: 'عاكس APsystems EZ1 الصغير المستقل بسعر $325 (مع ألواحك المتوافقة الخاصة) هو الخيار الاقتصادي الأكثر منطقية الذي تمكنت PromptQuorum من التحقق منه — لم يتم تأكيد أي طقم كامل بسعر أقل من $400 يتضمن عاكسًا صغيرًا معتمدًا.' },
+          { q: 'هل يحمل أي طقم طاقة شمسية للشرفة شهادة UL 3700؟', a: 'ليس بشكل قاطع. تذكر APsystems في صفحتها الأمريكية أن EZ1 "CSA Certified to UL3700 standards" — وهو ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من مطابقته مع قاعدة بيانات اعتماد. أما HiFlow Pro من Hoymiles الذي أُعلن عنه في يوليو 2026 فيُسوَّق على أنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع InsideEVs يفيد بأن UL Solutions لم تعتمده. وقد صدر المعيار نفسه في ديسمبر 2025. وتذكر Bright Saver، وهي جهة أمريكية غير ربحية، أن عاكس Hoymiles في أطقمها حصل في يوليو 2026 على اعتماد UL 3700 للمكوّن الفرعي، لكنها تذكر أيضًا أنه لم يتحقق بعد طقم معتمد وفق UL 3700 كنظام كامل — وكلاهما ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من التحقق منه.' },
+          { q: 'ما هو أرخص خيار موثوق للطاقة الشمسية للشرفة؟', a: 'أرخص طقم كامل في هذه الصفحة هو طقم Bright Saver بقدرة 180 واط بسعر $299 لأعضاء عضويتها غير الربحية البالغة $29 سنويًا ($399 بدونها)، لكن اعتماد UL 1741 الخاص به ادعاء من الشركة المصنِّعة لم تتمكن PromptQuorum من التحقق منه، ولا يُشحن إلا إلى سبع ولايات. أما عاكس APsystems EZ1 الصغير المستقل بسعر $325 (مع ألواحك المتوافقة الخاصة) فهو مسار الميزانية الآخر في هذه الصفحة.' },
+          { q: 'ما هو طقم الطاقة الشمسية للشرفة من Bright Saver وإلى أين يُشحن؟', a: 'Bright Saver جهة غير ربحية من النوع 501(c)(3) تبيع طقمًا بقدرة 180 واط ($299 للأعضاء و$399 لغيرهم) وطقمًا بقدرة 360 واط ($432 للأعضاء و$599 لغيرهم)، إضافة إلى عضوية سنوية بـ$29؛ ويستخدم الطقمان عاكسًا صغيرًا Hoymiles HiFlow Pro LV، وتقول الشركة إن أسعار الأعضاء محددة بسعر التكلفة. حتى 2026-11-20 تشحن إلى كولورادو وكونيتيكت وميريلاند ونيوهامبشير ونيوجيرسي ويوتاه وفيرجينيا، وتُدرج كاليفورنيا ومين وفيرمونت «قريبًا». قُرئت الأسعار على brightsaver.org في 2026-12-23؛ تأكد من قواعد ولايتك قبل الشراء.' },
           { q: 'أي طقم طاقة شمسية للشرفة يعمل بشكل أفضل مع Home Assistant؟', a: 'الأطقم المبنية حول عاكس APsystems EZ1 الصغير، الذي يتوفر بواجهة برمجة تطبيقات محلية أصلية وتكامل مفتوح المصدر شبه رسمي مع Home Assistant لا يتطلب حساب سحابة.' },
           { q: 'هل ترتفع أسعار أطقم الطاقة الشمسية للشرفة؟', a: 'ليس بوضوح. ألغت الصين استرداد ضريبة القيمة المضافة على تصدير مكونات الخلايا الشمسية اعتبارًا من 1 أبريل 2026 وقفزت أسعار الوحدات بالجملة قبل ذلك، لكن مؤشر OPIS لوحدات TOPCon الصينية انخفض من نحو $0.119/W إلى $0.108/W بين 7 أبريل و22 سبتمبر. ولم يتم التحقق من أسعار الأطقم بالتجزئة سوقًا بسوق.' },
           { q: 'هل يمكنني إضافة بطارية إلى طقم يحتوي على لوح فقط لاحقًا؟', a: 'يعتمد هذا على توافق العاكس الصغير الخاص بك مع البطارية — تحقق من خيارات التوسعة الخاصة بالمنتج قبل افتراض أن طقمًا يحتوي على لوح فقط يمكن ترقيته بإضافة تخزين لاحقًا.' },
@@ -744,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'أفضل أطقم الطاقة الشمسية للشرفة (2026): مقارنة كاملة لأنظمة الطاقة الشمسية الجاهزة للتوصيل',
       description: 'أفضل أطقم الطاقة الشمسية للشرفة لعام 2026 في الولايات المتحدة، مقارنة من حيث السعر ودعم التحكم المحلي والتوفر الحالي حسب الولاية — الأسعار والقيود القانونية مع تواريخ القراءة.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -766,13 +797,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'ar',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'الأفضل بشكل عام — $869، شحن على مستوى البلاد، واجهة برمجة تطبيقات محلية أصلية.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'أفضل تحكم محلي وخيار اقتصادي — $325، واجهة برمجة تطبيقات محلية أصلية.' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'الأفضل مع التخزين — السعر المعروض $1,399، 1.92–11.52 kWh، نافد من المخزون وفق صفحة EcoFlow الأمريكية (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'خيار تخزين بديل؛ السعر والتوفر حسب الولاية غير مؤكدين.' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'أرخص طقم كامل في هذه الصفحة — $299 (180 واط) و$432 (360 واط) لأعضاء عضوية بـ$29 سنويًا؛ يُشحن إلى 7 ولايات.' },
       ],
     },
   },
@@ -785,7 +817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '完全なバルコニーソーラーキットには、パネルとマイクロインバーターがセットになっているため、部品を個別に探す必要がありません。米国では州ごとに合法性が異なり、現在どのキットが実際にどこへ発送できるかを左右しています——価格だけでなく入手可能性こそが最初に確認すべき条件です。',
     metaDescription: '2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '約10分',
     educationalLevel: 'Intermediate',
     audience: 'バルコニーソーラーの完全キットを探している米国の購入者',
@@ -795,15 +827,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: '今すぐ買うべきベストなバルコニーソーラーキットは?',
-        answer: 'ほとんどの米国の購入者には、APsystems EZ1-LV-NA 1080Wキット($869、ussolarsupplier.comで2026-07-02に最後に読み取り)が総合的に最も有力な選択肢です——全米に出荷可能で、EZ1マイクロインバーターにはネイティブのローカルAPIがあります。蓄電池が必要な場合、EcoFlowのSTREAM Ultraは掲載キットの中で蓄電容量が最大(1.92〜11.52kWh)ですが、EcoFlowの米国ページでは現在在庫切れで、プラグイン設置が可能な州も少数しか記載されていません。完全に認証されたマイクロインバーターを含む$400未満のキットは確認できませんでした——非常に安価なフルキットには注意してください。',
+        answer: 'ほとんどの米国の購入者には、APsystems EZ1-LV-NA 1080Wキット($869、ussolarsupplier.comで2026-07-02に最後に読み取り)が総合的に最も有力な選択肢です——全米に出荷可能で、EZ1マイクロインバーターにはネイティブのローカルAPIがあります。蓄電池が必要な場合、EcoFlowのSTREAM Ultraは掲載キットの中で蓄電容量が最大(1.92〜11.52kWh)ですが、EcoFlowの米国ページでは現在在庫切れで、プラグイン設置が可能な州も少数しか記載されていません。このページで最も安い完成キットは、Bright Saverの180Wキットで、年会費$29の非営利会員向けに$299です(非会員は$399。2026-12-23に読み取り)。Bright Saverは同社のHoymilesマイクロインバーターがUL 1741認証済みと表明していますが、PromptQuorumは確認できておらず、キットの出荷先は7州のみです——非常に安価な完成キットを購入する前に、認証とお住まいの州の規則を確認してください。',
         bullets: [
           '総合ベスト:APsystems EZ1-LV-NA 1080Wキット——$869、購入制限なく全米発送(あなたの州で接続が合法と確認されているかは別問題——まず確認を)',
           'ベストなローカル制御:APsystems EZ1マイクロインバーター——ネイティブローカルAPIと公式スタイルのHome Assistant連携',
-          'ベストな予算:APsystems EZ1単体マイクロインバーター($325、手持ちのパネルと組み合わせ)——PromptQuorumは認証を確認できる400ドル未満の完全キットを見つけられませんでした',
+          'ベストな予算:APsystems EZ1単体マイクロインバーター($325、手持ちのパネルと組み合わせ)——単体ルート。完成キットについては下のBright Saverの項目を参照',
+          '最も安い完成キット:Bright Saver 180W——会員$299(非会員$399)、360W——$432($599)、別途年会費$29。同社は原価で販売する非営利団体と説明。出荷先は7州。インバーターはメーカー表明でUL 1741認証済み(2026-12-23に読み取り)',
           '蓄電込みで最適:EcoFlow STREAM Ultra——1.92kWh(11.52kWhまで拡張可能)、2026-11-20の表示価格$1,399、2026年12月23日に読み取った価格$1,499(当時の再入荷表示は2027年3月)、在庫切れ、2026年12月23日には再入荷日の記載なし',
           'UL 3700:APsystemsはEZ1がCSA認証済みと表明。HoymilesのHiFlow ProはUL 3700準拠として販売されているが、InsideEVsの訂正記事によればUL Solutionsは認証していない',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -825,10 +858,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '総合ベスト:APsystems EZ1-LV-NA 1080Wキット、$869——メーカーは購入制限なく全米へ発送していますが、これはあなたの州が接続を合法と確認していることと同じではありません。まず州別ガイドを確認してください。',
           'ベストなローカル制御:APsystems EZ1マイクロインバーターは、このカテゴリーでネイティブローカルAPIと公式スタイルのHome Assistant連携が確認されている数少ない製品の一つです——あるファームウェアバージョン(1.1.2_b)が一部のユニットでこの機能を削除したと報告されているため、購入時にローカルモードの切り替えがあるか確認してください。',
-          'ベストな予算:認証済みマイクロインバーターを含む400ドル未満の完全キットは検証可能な形では見つかっていません——APsystems EZ1単体ユニット($325、手持ちのパネルと組み合わせ)がより堅実な予算ルートです。',
+          'ベストな予算、2つのルート:APsystems EZ1単体($325、手持ちのパネルと組み合わせ)、またはこのページで最も安い完成キットである非営利団体Bright Saverのキット——年会費$29の会員は$299(180W)または$432(360W)、非会員は$399と$599。Bright Saverは同社のHoymilesマイクロインバーターがUL 1741認証済みと表明しており(PromptQuorumが確認できなかったメーカーの主張)、出荷先は7州です(2026-12-23に読み取り)。',
           '蓄電込みで最適:EcoFlow STREAM Ultra(1.92kWh、11.52kWhまで拡張可能、2026-11-20時点の表示価格$1,399、2026年12月23日に読み取った価格$1,499)は掲載キットの中で蓄電容量が最大ですが、EcoFlowの米国ページでは2027年3月と表示された再入荷まで在庫切れで(2026-11-20に読み取った。2026年12月23日には再入荷日の記載なし)、プラグイン設置が可能な州の記載も一貫していません(ある箇所ではユタ州のみ、別の箇所ではユタ州・メリーランド州・コネチカット州・コロラド州)。',
           '州の合法性は価格より先に確認すべき最初のフィルターです——価格やスペックで比較する前に、あなたの州がバルコニーソーラーを許可しているか確認してください(国・州別の法的ガイドを参照)。',
-          '認証:UL 3700は2025年12月に規格として公開され、UL Solutionsの認証プログラムは2026年1月に開始されました。APsystemsの米国ページはEZ1が「CSA Certified to UL3700 standards」であると記載しています(PromptQuorumが認証データベースで確認できなかったメーカーの主張)。2026年7月に発表されたHoymilesのHiFlow ProはUL 3700準拠と説明されていますが、[InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/)の訂正記事ではUL Solutionsは認証していないとされています。',
+          '認証:UL 3700は2025年12月に規格として公開され、UL Solutionsの認証プログラムは2026年1月に開始されました。APsystemsの米国ページはEZ1が「CSA Certified to UL3700 standards」であると記載しています(PromptQuorumが認証データベースで確認できなかったメーカーの主張)。2026年7月に発表されたHoymilesのHiFlow ProはUL 3700準拠と説明されていますが、[InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/)の訂正記事ではUL Solutionsは認証していないとされています。Bright Saverは、同社キットのHoymilesインバーターが2026年7月にUL 3700のサブアセンブリ認証を取得したこと、また完成システム全体でのUL 3700キットはまだ実現していないことを表明しています(いずれもPromptQuorumが確認できなかったメーカーの主張)。',
         ],
       },
       howWeChose: {
@@ -860,11 +893,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: '予算ベスト',
         content: [
-          '**認証済みマイクロインバーターを含む400ドル未満の完全キットは検証できませんでした。**より堅実な予算ルートは、APsystems EZ1単体マイクロインバーター($325、APsystemsから米国本土48州への送料無料)で、手持ちの互換パネルと組み合わせて使用します。',
+          '**このページで最も安い完成キットは、Bright Saverの180Wキットです。年会費$29の会員は$299(初年度は$328)、会員でない場合は$399です。**Bright Saverは501(c)(3)の非営利団体で、会員価格は原価に設定していると説明しています。360Wキット(180Wパネル2枚)は会員$432、非会員$599です。どちらのキットもHoymiles HiFlow Pro LVマイクロインバーターを使用しており、Bright Saverは同機がUL 1741認証済みと表明しています——PromptQuorumが認証データベースで確認できなかったメーカーの主張です。取り付け金具は付属せず、米国本土内の送料は無料で、監視はHoymilesのスマートフォンアプリで行います。ローカルAPIの記載はありませんでした。PromptQuorumは2026-12-23にbrightsaver.orgでこれらの内容を読み取りました。',
+          '**提供は一部の州に限られます。Bright Saverのページに記載された2026-11-20時点で、コロラド、コネチカット、メリーランド、ニューハンプシャー、ニュージャージー、ユタ、バージニアの各州に出荷し、カリフォルニア、メイン、バーモントは「近日対応」とされています。**Bright Saverは、この3州には完成システム全体でUL 3700認証を受けたキットが必要だと説明しており、その出荷を2027年第1四半期に開始したいとしています(2026-12-14付の記述)。州への出荷は、その州が接続を合法と確認していることを意味せず、これらの州の一部の法律は2027年にならないと施行されません——まず[州別ガイド](/balcony-solar/balcony-solar-legal-us-states)を確認してください。',
+          '単体の代替策は、APsystems EZ1マイクロインバーター($325、APsystemsから米国本土48州への送料無料)で、手持ちの互換パネルと組み合わせて使用します。',
           'EcoFlowもセール価格$369でSTREAM単体マイクロインバーターを販売していますが、同社の製品ページ自体に、その州固有の法律のもと「ユタ州内でのみ」販売されると記載されています——魅力的な価格にもかかわらず、全米で実用的な予算向け選択肢ではありません。この価格と制限はPromptQuorumが2026-07-02に読み取ったもので、再度は読み取っていません。',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'マイクロインバーター', priceRange: '$325', label: '現在の価格を確認' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: '完全バルコニーソーラーキット', priceRange: '$299〜$432(会員)', label: '現在の価格を確認' },
         ],
       },
       bestWithStorage: {
@@ -887,6 +923,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'キット': 'APsystems EZ1-LV-NA 1080W', '価格': '$869', '蓄電容量': 'なし', '制御': 'ネイティブローカルAPI', '入手可能性': '全米発送' },
           { 'キット': 'APsystems EZ1(単体)', '価格': '$325', '蓄電容量': 'なし', '制御': 'ネイティブローカルAPI', '入手可能性': '全米発送' },
+          { 'キット': 'Bright Saver 180Wキット', '価格': '会員$299(非会員$399)+年会費$29', '蓄電容量': 'なし', '制御': 'Hoymilesアプリ(ローカルAPIの記載なし)', '入手可能性': '7州に出荷(2026-11-20時点)' },
+          { 'キット': 'Bright Saver 360Wキット', '価格': '会員$432(非会員$599)+年会費$29', '蓄電容量': 'なし', '制御': 'Hoymilesアプリ(ローカルAPIの記載なし)', '入手可能性': '7州に出荷(2026-11-20時点)' },
           { 'キット': 'EcoFlow STREAM Ultra', '価格': '$1,399(2026-11-20表示。2026-12-23は$1,499)', '蓄電容量': '1.92〜11.52kWh', '制御': 'クラウドアプリ(検証済みローカルAPIなし)', '入手可能性': '在庫切れ(2026-12-23時点で再入荷日の記載なし)' },
           { 'キット': 'BigBlue POWAFREE H1', '価格': '未確認', '蓄電容量': '2,560Wh', '制御': '未検証', '入手可能性': '未確認' },
         ],
@@ -901,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '州の合法性と州固有の出力上限——キットを比較する前に確認する',
-          '認証状況(現時点ではUL 1741/IEEE 1547。UL 3700:APsystemsはEZ1のCSA認証を表明、他ブランドは未確認)',
+          '認証状況(現時点ではUL 1741/IEEE 1547。UL 3700:APsystemsはEZ1のCSA認証を表明、他ブランドは未確認。Bright Saverは自社インバーターについてUL 3700のサブアセンブリ認証を表明(キット全体ではない))',
           'ローカルモニタリングかクラウドモニタリングか、重要であれば確認する',
           '蓄電が含まれているか、そしてその特定の蓄電ハードウェアがあなたの州で合法かどうか',
         ],
@@ -922,8 +960,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '総合的に最も優れたバルコニーソーラーキットは?', a: 'APsystems EZ1-LV-NA 1080Wキット($869)は、ほとんどの米国購入者にとって総合的に最も強力な選択肢です——バッテリー内蔵キットを制限する州の蓄電規制なしに全米発送されており、そのマイクロインバーターはネイティブのローカル制御に対応しています。' },
           { q: '全米発送のバッテリー蓄電付きバルコニーソーラーキットはありますか?', a: '現時点では確認できていません。掲載中で蓄電容量が最大の選択肢であるEcoFlowのSTREAM Ultraは、2026-11-20時点でEcoFlowの米国ページに在庫切れ(再入荷2027年3月)と表示され(2026年12月23日には再入荷日の記載なし)、同ページは注記によってユタ州のみ、またはユタ州・メリーランド州・コネチカット州・コロラド州をプラグイン設置の対象として挙げています。BigBlueのPOWAFREE H1の入手可能性は確認できませんでした。' },
-          { q: 'UL 3700認証を取得しているバルコニーソーラーキットはありますか?', a: '確定的にはいえません。APsystemsは米国ページでEZ1が「CSA Certified to UL3700 standards」であると記載しています——PromptQuorumが認証データベースで確認できなかったメーカーの主張です。2026年7月に発表されたHoymilesのHiFlow ProはUL 3700準拠として販売されていますが、InsideEVsの訂正記事ではUL Solutionsは認証していないとされています。規格自体は2025年12月に公開されました。' },
-          { q: '最も安価で信頼できるバルコニーソーラーの選択肢は?', a: 'APsystems EZ1単体マイクロインバーター($325、手持ちの互換パネルと組み合わせ)が、PromptQuorumが検証できた最も堅実な予算ルートです——認証済みマイクロインバーターを含む400ドル未満の完全キットは確認されていません。' },
+          { q: 'UL 3700認証を取得しているバルコニーソーラーキットはありますか?', a: '確定的にはいえません。APsystemsは米国ページでEZ1が「CSA Certified to UL3700 standards」であると記載しています——PromptQuorumが認証データベースで確認できなかったメーカーの主張です。2026年7月に発表されたHoymilesのHiFlow ProはUL 3700準拠として販売されていますが、InsideEVsの訂正記事ではUL Solutionsは認証していないとされています。規格自体は2025年12月に公開されました。Bright Saver(米国の非営利団体)は、同社キットのHoymilesインバーターが2026年7月にUL 3700のサブアセンブリ認証を取得したと表明していますが、完成システム全体でのUL 3700キットはまだ実現していないとも述べています——いずれもPromptQuorumが確認できなかったメーカーの主張です。' },
+          { q: '最も安価で信頼できるバルコニーソーラーの選択肢は?', a: 'このページで最も安い完成キットは、Bright Saverの180Wキットで、年会費$29の非営利会員向けに$299です(非会員は$399)。ただしUL 1741認証はPromptQuorumが確認できなかったメーカーの主張で、出荷先は7州です。APsystems EZ1単体マイクロインバーター($325、手持ちの互換パネルと組み合わせ)は、このページのもう一つの予算ルートです。' },
+          { q: 'Bright Saverのバルコニーソーラーキットとは何で、どこに出荷されますか?', a: 'Bright Saverは501(c)(3)の非営利団体で、180Wキット(会員$299、非会員$399)と360Wキット(会員$432、非会員$599)を販売し、別途年会費$29がかかります。どちらもHoymiles HiFlow Pro LVマイクロインバーターを使用し、メーカーは会員価格を原価に設定していると説明しています。2026-11-20時点で、コロラド、コネチカット、メリーランド、ニューハンプシャー、ニュージャージー、ユタ、バージニアの各州に出荷し、カリフォルニア、メイン、バーモントは「近日対応」とされています。価格は2026-12-23にbrightsaver.orgで読み取りました。購入前にお住まいの州の規則を確認してください。' },
           { q: 'Home Assistantと最も相性の良いバルコニーソーラーキットは?', a: 'ネイティブローカルAPIとクラウドアカウント不要の公式スタイルのオープンソースHome Assistant連携を備えたAPsystems EZ1マイクロインバーターを中心に構成されたキットです。' },
           { q: 'バルコニーソーラーキットの価格は上昇していますか?', a: '明確ではありません。中国は2026年4月1日付で太陽光発電部品の輸出VAT還付を撤廃し、その前にモジュールの卸売価格が急騰しましたが、中国製TOPConモジュールのOPISベンチマークは4月7日から9月22日の間に約$0.119/Wから$0.108/Wに低下しました。キットの小売価格は市場ごとには確認していません。' },
           { q: 'パネルのみのキットに後からバッテリーを追加できますか?', a: 'これはお使いのマイクロインバーターとバッテリーの互換性によります——パネルのみのキットに後から蓄電を追加できると想定する前に、特定の製品の拡張オプションを確認してください。' },
@@ -937,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '【2026年】おすすめバルコニーソーラーキット完全比較:プラグイン式太陽光発電システム',
       description: '2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -959,13 +998,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'ja',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: '総合ベスト——$869、全米発送、ネイティブローカルAPI。' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: 'ベストなローカル制御と予算選択——$325、ネイティブローカルAPI。' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '蓄電込みで最適——表示価格$1,399、1.92〜11.52kWh、EcoFlowの米国ページでは在庫切れ(2026-11-20)。' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: '代替の蓄電オプション。価格と州ごとの入手可能性は未確認。' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'このページで最も安い完成キット——年会費$29の会員は$299(180W)・$432(360W)。出荷先は7州。' },
       ],
     },
   },
@@ -978,7 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '一套完整的阳台光伏套装会把面板和微型逆变器打包在一起,这样你就不用单独采购各个部件。目前美国各州的合法性存在差异,这直接决定了哪些套装实际能发货到你所在的地方——可购买性,而不仅仅是价格,才是首先要考虑的筛选条件。',
     metaDescription: '对比2026年美国市场的阳台光伏套装:附读取日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '约10分钟',
     educationalLevel: 'Intermediate',
     audience: '正在寻找完整阳台光伏套装的美国买家',
@@ -988,15 +1028,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '现在应该买哪款最好的阳台光伏套装?',
-        answer: '对大多数美国买家而言,APsystems EZ1-LV-NA 1080W套装(价格$869,最后读取于2026-07-02,来源ussolarsupplier.com)是综合最强的选择——可发货至全美,其EZ1微型逆变器带有原生本地API。如果您需要电池储能,EcoFlow STREAM Ultra在所列套装中储能容量最大(1.92–11.52 kWh),但EcoFlow美国页面目前显示其缺货,且仅列出少数几个允许插电式安装的州。PromptQuorum未能核实任何低于$400且包含完整认证微型逆变器的套装——请谨慎对待价格极低的完整套装。',
+        answer: '对大多数美国买家而言,APsystems EZ1-LV-NA 1080W套装(价格$869,最后读取于2026-07-02,来源ussolarsupplier.com)是综合最强的选择——可发货至全美,其EZ1微型逆变器带有原生本地API。如果您需要电池储能,EcoFlow STREAM Ultra在所列套装中储能容量最大(1.92–11.52 kWh),但EcoFlow美国页面目前显示其缺货,且仅列出少数几个允许插电式安装的州。本页最便宜的完整套装是Bright Saver的180W套装,年费$29的非营利会员价$299(非会员$399;读取于2026-12-23)。Bright Saver称其Hoymiles微型逆变器已通过UL 1741认证,PromptQuorum无法核实该说法,且该套装仅发往七个州——购买任何价格极低的完整套装之前,请先确认认证情况和你所在州的规定。',
         bullets: [
           '综合最佳:APsystems EZ1-LV-NA 1080W套装——$869,全美发货且无购买限制(这与你所在州是否确认接入合法是两回事——请先自行核实)',
           '本地控制最佳:APsystems EZ1微型逆变器——原生本地API,并提供官方风格的Home Assistant集成',
-          '预算最佳:APsystems EZ1独立微型逆变器($325,可搭配自有面板使用)——PromptQuorum未找到经验证认证、售价低于400美元的完整套装',
+          '预算最佳:APsystems EZ1独立微型逆变器($325,可搭配自有面板使用)——独立部件路线;如需完整套装,请看下方Bright Saver条目',
+          '最便宜的完整套装:Bright Saver 180W——会员$299(非会员$399),360W——$432($599),另需年费$29;非营利机构,称按成本价销售;发往7个州;据厂商称逆变器已通过UL 1741认证(读取于2026-12-23)',
           '储能最佳:EcoFlow STREAM Ultra——1.92 kWh(可扩展至11.52 kWh),2026-11-20标价$1,399、2026年12月23日读取为$1,499(当时补货标注为2027年3月),缺货,2026年12月23日未读到补货日期',
           'UL 3700:APsystems声称其EZ1已获CSA认证;Hoymiles HiFlow Pro被宣传为符合UL 3700,但据InsideEVs的更正说明,UL Solutions并未对其认证',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1018,10 +1059,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '综合最佳:APsystems EZ1-LV-NA 1080W套装,$869——厂商全美发货且不设购买限制,但这不等于你所在州已确认接入合法;请先查阅各州法规指南。',
           '本地控制最佳:APsystems EZ1微型逆变器是该品类中少数被确认自带原生本地API和官方风格Home Assistant集成的产品——购买时请核实本地模式开关是否存在,因为据报道某个固件版本(1.1.2_b)在部分设备上移除了该功能。',
-          '预算最佳:PromptQuorum未能在验证过程中找到任何一款低于400美元、且带认证微型逆变器的完整套装——APsystems EZ1独立单元($325,搭配自有面板)是更稳妥的预算路线。',
+          '预算最佳,两条路线:APsystems EZ1独立微型逆变器($325,可搭配自有面板使用),或本页最便宜的完整套装——非营利机构Bright Saver的套装:年费$29的会员价$299(180W)或$432(360W),非会员为$399和$599。Bright Saver称其Hoymiles微型逆变器已通过UL 1741认证(厂商声明,PromptQuorum无法核实),并发往七个州(读取于2026-12-23)。',
           '储能最佳:EcoFlow STREAM Ultra(1.92 kWh,可扩展至11.52 kWh,2026-11-20标价$1,399,2026年12月23日读取为$1,499)在所列套装中储能容量最大,但EcoFlow美国页面显示其缺货,标注2027年3月补货(2026-11-20读取;2026年12月23日未读到补货日期),且对可插电式安装的州的表述前后不一(一处仅犹他州;另一处为犹他州、马里兰州、康涅狄格州和科罗拉多州)。',
           '州法合规性是首要筛选条件,而不是价格——在按价格或规格比较之前,请先确认你所在州是否允许阳台光伏(参见各国/各州法规指南)。',
-          '认证:UL 3700于2025年12月作为标准发布,UL Solutions的认证项目于2026年1月启动。APsystems美国页面称其EZ1为“CSA Certified to UL3700 standards”(厂商声明,PromptQuorum无法在认证数据库中核实);Hoymiles于2026年7月发布的HiFlow Pro被描述为符合UL 3700,但[InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/)的更正说明称UL Solutions并未对其认证。',
+          '认证:UL 3700于2025年12月作为标准发布,UL Solutions的认证项目于2026年1月启动。APsystems美国页面称其EZ1为“CSA Certified to UL3700 standards”(厂商声明,PromptQuorum无法在认证数据库中核实);Hoymiles于2026年7月发布的HiFlow Pro被描述为符合UL 3700,但[InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/)的更正说明称UL Solutions并未对其认证。Bright Saver称其套装中的Hoymiles逆变器已于2026年7月获得UL 3700子组件认证,并称目前尚无整套系统通过UL 3700认证的套装(均为厂商声明,PromptQuorum无法核实)。',
         ],
       },
       howWeChose: {
@@ -1053,11 +1094,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: '预算最佳',
         content: [
-          '**PromptQuorum未能验证任何一款低于400美元、且带认证微型逆变器的完整套装。**更稳妥的预算路线是APsystems EZ1独立微型逆变器,售价$325(APsystems直发,美国本土48州免运费),搭配你自己的兼容面板使用。',
+          '**本页最便宜的完整套装是Bright Saver的180W套装:年费$29的会员价$299(首年$328),不加入会员则为$399。**Bright Saver是501(c)(3)非营利机构,称其会员价按成本价设定。其360W套装(两块180W面板)会员价$432,非会员$599。两款套装均使用Hoymiles HiFlow Pro LV微型逆变器,Bright Saver称其已通过UL 1741认证——这是厂商声明,PromptQuorum无法在认证数据库中核实。安装支架不包含在内,美国本土境内免运费,监控通过Hoymiles手机应用进行;未提及本地API。PromptQuorum于2026-12-23在brightsaver.org读取了这些信息。',
+          '**供货仅限少数几个州:截至2026-11-20(Bright Saver页面上的日期),发往科罗拉多、康涅狄格、马里兰、新罕布什尔、新泽西、犹他和弗吉尼亚,加利福尼亚、缅因和佛蒙特列为“即将开放”。**Bright Saver称这三个州需要整套系统通过UL 3700认证的套装,并希望在2027年第一季度开始发货(2026-12-14的声明)。发往某个州并不等于该州确认接入合法,其中部分州的法律要到2027年才生效——请先查阅[各州法规指南](/balcony-solar/balcony-solar-legal-us-states)。',
+          '独立部件的替代方案是APsystems EZ1微型逆变器,售价$325(APsystems直发,美国本土48州免运费),搭配你自己的兼容面板使用。',
           'EcoFlow也以促销价$369出售独立的STREAM微型逆变器,但其产品页面本身注明该产品"仅在犹他州境内"根据该州专门立法销售——尽管价格颇具吸引力,但并非全国范围内可行的预算选择。该价格和限制由PromptQuorum读取于2026-07-02,此后未再次读取。',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: '微型逆变器', priceRange: '$325', label: '查看当前价格' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: '完整阳台光伏套装', priceRange: '$299–$432(会员价)', label: '查看当前价格' },
         ],
       },
       bestWithStorage: {
@@ -1080,6 +1124,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '套装': 'APsystems EZ1-LV-NA 1080W', '价格': '$869', '储能': '无', '控制方式': '原生本地API', '可购买性': '全美发货' },
           { '套装': 'APsystems EZ1(独立款)', '价格': '$325', '储能': '无', '控制方式': '原生本地API', '可购买性': '全美发货' },
+          { '套装': 'Bright Saver 180W套装', '价格': '会员$299(非会员$399)+年费$29', '储能': '无', '控制方式': 'Hoymiles应用(未提及本地API)', '可购买性': '发往7个州(截至2026-11-20)' },
+          { '套装': 'Bright Saver 360W套装', '价格': '会员$432(非会员$599)+年费$29', '储能': '无', '控制方式': 'Hoymiles应用(未提及本地API)', '可购买性': '发往7个州(截至2026-11-20)' },
           { '套装': 'EcoFlow STREAM Ultra', '价格': '$1,399(2026-11-20标价;2026-12-23为$1,499)', '储能': '1.92–11.52 kWh', '控制方式': '云端App(无经验证的本地API)', '可购买性': '缺货(2026-12-23未读到补货日期)' },
           { '套装': 'BigBlue POWAFREE H1', '价格': '未核实', '储能': '2,560 Wh', '控制方式': '未验证', '可购买性': '未核实' },
         ],
@@ -1094,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '州法合规性以及任何州特定的功率上限——在比较套装之前先确认',
-          '认证状态(目前为UL 1741/IEEE 1547;UL 3700:APsystems称其EZ1已获CSA认证,其他品牌未经证实)',
+          '认证状态(目前为UL 1741/IEEE 1547;UL 3700:APsystems称其EZ1已获CSA认证,其他品牌未经证实;Bright Saver称其逆变器获得UL 3700子组件认证,而非整套系统)',
           '本地监控还是云端监控,如果这对你重要的话',
           '是否含有储能,以及该特定储能硬件在你所在州是否合法',
         ],
@@ -1115,8 +1161,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '综合来看最好的阳台光伏套装是哪一款?', a: 'APsystems EZ1-LV-NA 1080W套装($869)是大多数美国买家综合最强的选择——它可全美发货,不受限制含电池套装的各州储能法规约束,其微型逆变器也支持原生本地控制。' },
           { q: '是否有可全美发货且带电池储能的阳台光伏套装?', a: '目前未能确认。所列选项中储能容量最大的EcoFlow STREAM Ultra在2026-11-20的EcoFlow美国页面上显示缺货(2027年3月补货;2026年12月23日未读到补货日期),该页面依备注不同,列出的插电式安装州要么仅为犹他州,要么为犹他州、马里兰州、康涅狄格州和科罗拉多州。PromptQuorum未能核实BigBlue POWAFREE H1的供货情况。' },
-          { q: '有没有阳台光伏套装取得了UL 3700认证?', a: '尚无定论。APsystems在其美国页面称EZ1为“CSA Certified to UL3700 standards”——这是厂商声明,PromptQuorum无法在认证数据库中核实。Hoymiles于2026年7月发布的HiFlow Pro被宣传为符合UL 3700,但InsideEVs的更正说明称UL Solutions并未对其认证。该标准本身于2025年12月发布。' },
-          { q: '最便宜且可靠的阳台光伏选择是什么?', a: 'APsystems EZ1独立微型逆变器,售价$325(搭配你自己的兼容面板),是PromptQuorum能够验证的最稳妥预算路线——没有任何低于400美元的完整套装被确认带有经认证的微型逆变器。' },
+          { q: '有没有阳台光伏套装取得了UL 3700认证?', a: '尚无定论。APsystems在其美国页面称EZ1为“CSA Certified to UL3700 standards”——这是厂商声明,PromptQuorum无法在认证数据库中核实。Hoymiles于2026年7月发布的HiFlow Pro被宣传为符合UL 3700,但InsideEVs的更正说明称UL Solutions并未对其认证。该标准本身于2025年12月发布。Bright Saver(美国非营利机构)称其套装中的Hoymiles逆变器已于2026年7月获得UL 3700子组件认证,但同时称整套系统通过UL 3700认证的套装尚未实现——两者均为厂商声明,PromptQuorum无法核实。' },
+          { q: '最便宜且可靠的阳台光伏选择是什么?', a: '本页最便宜的完整套装是Bright Saver的180W套装,年费$29的非营利会员价$299(非会员$399),但其UL 1741认证是PromptQuorum无法核实的厂商声明,且仅发往七个州。APsystems EZ1独立微型逆变器,售价$325(搭配你自己的兼容面板),是本页另一条预算路线。' },
+          { q: 'Bright Saver的阳台光伏套装是什么,发往哪些地方?', a: 'Bright Saver是501(c)(3)非营利机构,销售180W套装(会员$299,非会员$399)和360W套装(会员$432,非会员$599),另收年费$29;两款均使用Hoymiles HiFlow Pro LV微型逆变器,厂商称会员价按成本价设定。截至2026-11-20,发往科罗拉多、康涅狄格、马里兰、新罕布什尔、新泽西、犹他和弗吉尼亚,加利福尼亚、缅因和佛蒙特列为“即将开放”。价格读取于2026-12-23的brightsaver.org;购买前请确认你所在州的规定。' },
           { q: '哪款阳台光伏套装与Home Assistant配合最好?', a: '围绕APsystems EZ1微型逆变器搭建的套装,该逆变器具备原生本地API,并提供无需云端账号的官方风格开源Home Assistant集成。' },
           { q: '阳台光伏套装价格在上涨吗?', a: '并不明确。中国于2026年4月1日取消光伏组件出口增值税退税,此前组件批发价格曾大幅上涨,但中国TOPCon组件的OPIS基准价在4月7日至9月22日期间从约$0.119/W降至$0.108/W。套装零售价格未逐个市场核实。' },
           { q: '以后能给纯面板套装加装电池吗?', a: '这取决于你的微型逆变器与电池的兼容性——在假设纯面板套装以后可以升级加装储能之前,请先核实具体产品的扩展选项。' },
@@ -1130,7 +1177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '2026年最佳阳台光伏套装:插电式太阳能系统完整对比',
       description: '2026年最佳阳台光伏套装对比,涵盖价格、本地控制支持以及当前美国各州的可购买情况——价格与法律限制均标注读取日期。',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -1152,13 +1199,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'zh',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: '综合最佳——$869,全美发货,原生本地API。' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: '本地控制与预算双重最佳——$325,原生本地API。' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '储能最佳——标价$1,399,1.92–11.52 kWh,EcoFlow美国页面显示缺货(2026-11-20)。' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: '备选储能方案;价格及各州供货情况未经核实。' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: '本页最便宜的完整套装——年费$29的会员价$299(180W)和$432(360W);发往7个州。' },
       ],
     },
   },
@@ -1171,7 +1219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: "Un kit solaire de balcon complet regroupe le ou les panneaux et le micro-onduleur, ce qui évite d'avoir à chercher les composants séparément. Aux États-Unis, la légalité varie actuellement d'un État à l'autre et détermine quels kits peuvent réellement être expédiés à un endroit donné — la disponibilité, et pas seulement le prix, est le premier critère qui compte.",
     metaDescription: 'Kits solaires de balcon aux États-Unis en 2026 : comparatif des prix datés, du contrôle local, du stockage et de la disponibilité selon chaque État.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: "Acheteurs américains à la recherche d'un kit solaire de balcon complet",
@@ -1181,15 +1229,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: "Quel est le meilleur kit solaire de balcon à acheter en ce moment ?",
-        answer: "Pour la plupart des acheteurs américains, le kit APsystems EZ1-LV-NA 1080 W (869 $, lu pour la dernière fois le 2026-07-02 sur ussolarsupplier.com) est le meilleur choix global — livrable dans tout le pays, et son micro-onduleur EZ1 dispose d'une API locale native. Si vous voulez du stockage sur batterie, le STREAM Ultra d'EcoFlow offre la plus grande capacité de stockage parmi les kits listés (1,92–11,52 kWh), mais la page américaine d'EcoFlow le signale actuellement en rupture de stock et ne cite que quelques États pour l'installation enfichable. Aucun kit à moins de 400 $ n'a pu être vérifié comme incluant un micro-onduleur pleinement certifié — méfiez-vous des kits complets très bon marché.",
+        answer: "Pour la plupart des acheteurs américains, le kit APsystems EZ1-LV-NA 1080 W (869 $, lu pour la dernière fois le 2026-07-02 sur ussolarsupplier.com) est le meilleur choix global — livrable dans tout le pays, et son micro-onduleur EZ1 dispose d'une API locale native. Si vous voulez du stockage sur batterie, le STREAM Ultra d'EcoFlow offre la plus grande capacité de stockage parmi les kits listés (1,92–11,52 kWh), mais la page américaine d'EcoFlow le signale actuellement en rupture de stock et ne cite que quelques États pour l'installation enfichable. Le kit complet le moins cher de cette page est le kit 180 W de Bright Saver, à 299 $ pour les membres de son adhésion à but non lucratif de 29 $ par an (399 $ sans ; lu le 2026-12-23). Bright Saver indique que son micro-onduleur Hoymiles est certifié UL 1741, ce que PromptQuorum n'a pas pu vérifier, et le kit n'est expédié que dans sept États — vérifiez la certification et les règles de votre État avant d'acheter un kit complet très bon marché.",
         bullets: [
           "Meilleur choix global : kit APsystems EZ1-LV-NA 1080W — 869 $, expédié dans tout le pays sans restriction d'achat (ce qui est distinct du fait que votre État confirme la légalité du branchement — vérifiez d'abord)",
           "Meilleur contrôle local : micro-onduleur APsystems EZ1 — API locale native et intégration Home Assistant de style officiel",
-          "Meilleur choix économique : micro-onduleur autonome APsystems EZ1 (325 $, à associer à vos propres panneaux) — PromptQuorum n'a trouvé aucun kit complet vérifiablement certifié à moins de 400 $",
+          "Meilleur choix économique : micro-onduleur autonome APsystems EZ1 (325 $, à associer à vos propres panneaux) — la route autonome ; pour un kit complet, voir le point Bright Saver ci-dessous",
+          "Kit complet le moins cher : Bright Saver 180 W — 299 $ pour les membres (399 $ sans adhésion), 360 W — 432 $ (599 $), plus une adhésion de 29 $ par an ; organisation à but non lucratif qui dit vendre à prix coûtant ; expédié dans 7 États ; micro-onduleur certifié UL 1741 selon le fabricant (lu le 2026-12-23)",
           "Meilleur avec stockage : EcoFlow STREAM Ultra — 1,92 kWh (extensible à 11,52 kWh), 1 399 $ affiché le 2026-11-20 et 1 499 $ lu le 23 décembre 2026 (réassort alors indiqué pour mars 2027), en rupture de stock, aucune date de réassort lue le 23 décembre 2026",
           "UL 3700 : APsystems indique que son EZ1 est certifié CSA ; le HiFlow Pro de Hoymiles est présenté comme conforme à UL 3700, mais d'après un correctif d'InsideEVs, UL Solutions ne l'a pas certifié",
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1211,10 +1260,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Meilleur choix global : le kit APsystems EZ1-LV-NA 1080W, 869 $ — le fabricant l'expédie dans tout le pays sans restriction d'achat, mais cela ne signifie pas que votre État confirme la légalité du branchement ; consultez d'abord le guide État par État.",
           "Meilleur contrôle local : le micro-onduleur APsystems EZ1 est l'un des rares de cette catégorie confirmés pour intégrer une API locale native et une intégration Home Assistant de style officiel — vérifiez la présence du mode local à l'achat, car une version de firmware (1.1.2_b) l'aurait retirée sur certaines unités.",
-          "Meilleur choix économique : aucun kit complet à moins de 400 $ n'a pu être vérifié comme incluant un micro-onduleur certifié — le micro-onduleur autonome APsystems EZ1 (325 $, à associer à vos propres panneaux) est la route économique la plus défendable.",
+          "Meilleur choix économique, deux routes : le micro-onduleur autonome APsystems EZ1 (325 $, à associer à vos propres panneaux) ou le kit complet le moins cher de cette page, de l'organisation à but non lucratif Bright Saver — 299 $ (180 W) ou 432 $ (360 W) pour les membres de son adhésion à 29 $ par an, 399 $ et 599 $ sans adhésion. Bright Saver indique que son micro-onduleur Hoymiles est certifié UL 1741 (une déclaration du fabricant que PromptQuorum n'a pas pu vérifier) et expédie dans sept États (lu le 2026-12-23).",
           "Meilleur avec stockage : l'EcoFlow STREAM Ultra (1,92 kWh, extensible à 11,52 kWh, 1 399 $ affiché le 2026-11-20 ; 1 499 $ lu le 23 décembre 2026) offre la plus grande capacité de stockage parmi les kits listés, mais la page américaine d'EcoFlow le signale en rupture de stock jusqu'à un réassort indiqué pour mars 2027 (lu le 2026-11-20 ; aucune date de réassort lue le 23 décembre 2026) et cite de façon contradictoire les États où l'installation enfichable est possible (Utah seul à un endroit ; Utah, Maryland, Connecticut et Colorado à un autre).",
           "La légalité selon l'État est le premier filtre, pas le prix — vérifiez que votre État autorise le solaire de balcon avant de comparer par prix ou par caractéristiques techniques (voir le guide légal par pays/État).",
-          "Certification : UL 3700 a été publiée comme norme en décembre 2025 et le programme de certification d'UL Solutions a démarré en janvier 2026. La page américaine d'APsystems indique que l'EZ1 est « CSA Certified to UL3700 standards » (déclaration du fabricant que PromptQuorum n'a pas pu recouper avec une base de certification) ; le HiFlow Pro de Hoymiles, annoncé en juillet 2026, est décrit comme conforme à UL 3700, mais un correctif d'[InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) précise qu'UL Solutions ne l'a pas certifié.",
+          "Certification : UL 3700 a été publiée comme norme en décembre 2025 et le programme de certification d'UL Solutions a démarré en janvier 2026. La page américaine d'APsystems indique que l'EZ1 est « CSA Certified to UL3700 standards » (déclaration du fabricant que PromptQuorum n'a pas pu recouper avec une base de certification) ; le HiFlow Pro de Hoymiles, annoncé en juillet 2026, est décrit comme conforme à UL 3700, mais un correctif d'[InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) précise qu'UL Solutions ne l'a pas certifié. Bright Saver indique que l'onduleur Hoymiles de ses kits a obtenu en juillet 2026 une certification UL 3700 de sous-ensemble et qu'aucun kit UL 3700 en système complet n'a encore été obtenu (deux déclarations du fabricant que PromptQuorum n'a pas pu vérifier).",
         ],
       },
       howWeChose: {
@@ -1246,11 +1295,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: 'Meilleur choix économique',
         content: [
-          "**PromptQuorum n'a pu vérifier aucun kit complet à moins de 400 $ incluant un micro-onduleur certifié.** La route économique la plus défendable est le micro-onduleur autonome APsystems EZ1 à 325 $ (livraison gratuite dans les 48 États contigus directement depuis APsystems), à associer à vos propres panneaux compatibles.",
+          "**Le kit complet le moins cher de cette page est le kit 180 W de Bright Saver : 299 $ pour les membres de son adhésion à 29 $ par an (328 $ la première année), ou 399 $ sans adhésion.** Bright Saver est une organisation à but non lucratif 501(c)(3) qui dit fixer ses prix membres au prix coûtant. Son kit 360 W (deux panneaux de 180 W) coûte 432 $ pour les membres et 599 $ sans adhésion. Les deux kits utilisent un micro-onduleur Hoymiles HiFlow Pro LV, que Bright Saver déclare certifié UL 1741 — une déclaration du fabricant que PromptQuorum n'a pas pu confronter à une base de données de certification. Les supports de montage ne sont pas inclus, la livraison dans les États-Unis continentaux est gratuite et le suivi passe par une application mobile Hoymiles ; aucune API locale n'est mentionnée. PromptQuorum a lu ces informations sur brightsaver.org le 2026-12-23.",
+          "**La disponibilité se limite à quelques États : au 2026-11-20, date indiquée sur la page de Bright Saver, le kit est expédié dans le Colorado, le Connecticut, le Maryland, le New Hampshire, le New Jersey, l'Utah et la Virginie, et la Californie, le Maine et le Vermont sont annoncés « bientôt ».** Bright Saver dit que ces trois États exigent un kit UL 3700 certifié en système complet, dont elle espère commencer l'expédition au premier trimestre 2027 (déclaration datée du 2026-12-14). Une expédition vers un État ne signifie pas que cet État confirme la légalité du branchement, et les lois de certains de ces États n'entrent en vigueur qu'en 2027 — consultez d'abord le [guide État par État](/balcony-solar/balcony-solar-legal-us-states).",
+          "L'alternative autonome est le micro-onduleur APsystems EZ1 à 325 $ (livraison gratuite dans les 48 États contigus directement depuis APsystems), à associer à vos propres panneaux compatibles.",
           "EcoFlow vend également un micro-onduleur STREAM autonome à 369 $ en promotion, mais sa propre page produit indique qu'il est vendu « uniquement... dans l'État de l'Utah » en vertu de la législation spécifique de cet État — ce n'est donc pas une option économique viable à l'échelle nationale malgré son prix attractif. PromptQuorum a lu ce prix et cette restriction le 2026-07-02 et ne les a pas relus.",
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Micro-onduleur', priceRange: '325 $', label: 'Voir le prix actuel' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: 'Kit solaire de balcon complet', priceRange: '299–432 $ (membres)', label: 'Voir le prix actuel' },
         ],
       },
       bestWithStorage: {
@@ -1273,6 +1325,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Kit: 'APsystems EZ1-LV-NA 1080W', Prix: '869 $', Stockage: 'Aucun', Contrôle: 'API locale native', Disponibilité: 'Expédition nationale' },
           { Kit: 'APsystems EZ1 (autonome)', Prix: '325 $', Stockage: 'Aucun', Contrôle: 'API locale native', Disponibilité: 'Expédition nationale' },
+          { Kit: 'Kit Bright Saver 180 W', Prix: '299 $ membres (399 $ sans) + 29 $/an', Stockage: 'Aucun', Contrôle: 'Appli Hoymiles (aucune API locale mentionnée)', Disponibilité: 'Expédié dans 7 États (au 2026-11-20)' },
+          { Kit: 'Kit Bright Saver 360 W', Prix: '432 $ membres (599 $ sans) + 29 $/an', Stockage: 'Aucun', Contrôle: 'Appli Hoymiles (aucune API locale mentionnée)', Disponibilité: 'Expédié dans 7 États (au 2026-11-20)' },
           { Kit: 'EcoFlow STREAM Ultra', Prix: '1 399 $ (affiché 2026-11-20 ; 1 499 $ le 2026-12-23)', Stockage: '1,92–11,52 kWh', Contrôle: 'Application cloud (pas d\'API locale vérifiée)', Disponibilité: 'En rupture (aucune date de réassort lue 2026-12-23)' },
           { Kit: 'BigBlue POWAFREE H1', Prix: 'Non vérifié', Stockage: '2 560 Wh', Contrôle: 'Non vérifié', Disponibilité: 'Non vérifié' },
         ],
@@ -1287,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "La légalité selon l'État et toute limite de puissance spécifique à l'État — à vérifier avant de comparer les kits",
-          "Statut de certification (UL 1741/IEEE 1547 aujourd'hui ; UL 3700 : APsystems indique une certification CSA pour son EZ1, autres marques non confirmées)",
+          "Statut de certification (UL 1741/IEEE 1547 aujourd'hui ; UL 3700 : APsystems indique une certification CSA pour son EZ1, autres marques non confirmées; Bright Saver indique une certification UL 3700 de sous-ensemble pour son onduleur, pas pour le kit complet)",
           "Le suivi local ou cloud, si cela compte pour vous",
           "Si le stockage est inclus, et si ce matériel de stockage précis est légal dans votre État",
         ],
@@ -1308,8 +1362,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: "Quel est le meilleur kit solaire de balcon dans l'ensemble ?", a: "Le kit APsystems EZ1-LV-NA 1080W (869 $) est le choix le plus solide dans l'ensemble pour la plupart des acheteurs américains — il est expédié dans tout le pays sans les restrictions de stockage propres à certains États qui limitent les kits avec batterie intégrée, et son micro-onduleur prend en charge le contrôle local natif." },
           { q: "Existe-t-il un kit solaire de balcon avec stockage par batterie expédié dans tout le pays ?", a: "Non confirmé actuellement. Le STREAM Ultra d'EcoFlow, l'option à la plus grande capacité de stockage listée, était signalé en rupture de stock (réassort mars 2027) sur la page américaine d'EcoFlow le 2026-11-20 (aucune date de réassort lue le 23 décembre 2026), et cette page cite, selon la note, soit l'Utah seul, soit l'Utah, le Maryland, le Connecticut et le Colorado pour l'installation enfichable. PromptQuorum n'a pas pu vérifier la disponibilité du POWAFREE H1 de BigBlue." },
-          { q: "Un kit solaire de balcon dispose-t-il de la certification UL 3700 ?", a: "Pas de façon concluante. APsystems indique sur sa page américaine que l'EZ1 est « CSA Certified to UL3700 standards » — une déclaration du fabricant que PromptQuorum n'a pas pu recouper avec une base de certification. Le HiFlow Pro de Hoymiles, annoncé en juillet 2026, est présenté comme conforme à UL 3700, mais un correctif d'InsideEVs indique qu'UL Solutions ne l'a pas certifié. La norme elle-même a été publiée en décembre 2025." },
-          { q: "Quelle est l'option solaire de balcon fiable la moins chère ?", a: "Le micro-onduleur autonome APsystems EZ1 à 325 $ (associé à vos propres panneaux compatibles) est la route économique la plus défendable que PromptQuorum a pu vérifier — aucun kit complet à moins de 400 $ n'a été confirmé comme incluant un micro-onduleur certifié." },
+          { q: "Un kit solaire de balcon dispose-t-il de la certification UL 3700 ?", a: "Pas de façon concluante. APsystems indique sur sa page américaine que l'EZ1 est « CSA Certified to UL3700 standards » — une déclaration du fabricant que PromptQuorum n'a pas pu recouper avec une base de certification. Le HiFlow Pro de Hoymiles, annoncé en juillet 2026, est présenté comme conforme à UL 3700, mais un correctif d'InsideEVs indique qu'UL Solutions ne l'a pas certifié. La norme elle-même a été publiée en décembre 2025. Bright Saver, une organisation américaine à but non lucratif, indique que l'onduleur Hoymiles de ses kits a obtenu en juillet 2026 une certification UL 3700 de sous-ensemble, mais aussi qu'aucun kit UL 3700 en système complet n'a encore été obtenu — deux déclarations du fabricant que PromptQuorum n'a pas pu vérifier." },
+          { q: "Quelle est l'option de solaire de balcon fiable la moins chère ?", a: "Le kit complet le moins cher de cette page est le kit 180 W de Bright Saver, à 299 $ pour les membres de son adhésion à but non lucratif de 29 $ par an (399 $ sans), mais sa certification UL 1741 est une déclaration du fabricant que PromptQuorum n'a pas pu vérifier et il n'est expédié que dans sept États. Le micro-onduleur autonome APsystems EZ1 à 325 $ (associé à vos propres panneaux compatibles) est l'autre route économique de cette page." },
+          { q: "Qu'est-ce que le kit de solaire de balcon de Bright Saver et où est-il expédié ?", a: "Bright Saver est une organisation à but non lucratif 501(c)(3) qui vend un kit 180 W (299 $ pour les membres, 399 $ sans) et un kit 360 W (432 $ pour les membres, 599 $ sans), plus une adhésion annuelle de 29 $ ; les deux utilisent un micro-onduleur Hoymiles HiFlow Pro LV, et le fabricant dit que les prix membres sont fixés au prix coûtant. Au 2026-11-20, il est expédié dans le Colorado, le Connecticut, le Maryland, le New Hampshire, le New Jersey, l'Utah et la Virginie, et la Californie, le Maine et le Vermont sont annoncés « bientôt ». Les prix ont été lus sur brightsaver.org le 2026-12-23 ; vérifiez les règles de votre État avant d'acheter." },
           { q: "Quel kit solaire de balcon fonctionne le mieux avec Home Assistant ?", a: "Les kits construits autour du micro-onduleur APsystems EZ1, qui dispose d'une API locale native et d'une intégration Home Assistant open source de style officiel ne nécessitant aucun compte cloud." },
           { q: "Les prix des kits solaires de balcon augmentent-ils ?", a: "Pas clairement. La Chine a supprimé le remboursement de TVA à l'exportation des composants photovoltaïques au 1er avril 2026 et les prix de gros des modules ont bondi auparavant, mais l'indice OPIS des modules TOPCon chinois est passé d'environ 0,119 $/W à 0,108 $/W entre le 7 avril et le 22 septembre. Les prix de détail des kits n'ont pas été vérifiés marché par marché." },
           { q: "Puis-je ajouter une batterie à un kit uniquement composé de panneaux plus tard ?", a: "Cela dépend de la compatibilité de votre micro-onduleur avec la batterie — vérifiez les options d'extension du produit spécifique avant de supposer qu'un kit uniquement composé de panneaux pourra être mis à niveau avec du stockage plus tard." },
@@ -1323,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: "Meilleurs kits solaires de balcon (2026) : comparatif complet des systèmes solaires prêts à brancher",
       description: "Les meilleurs kits solaires de balcon pour 2026 aux États-Unis, comparés selon le prix, la prise en charge du contrôle local et la disponibilité actuelle par État — prix et restrictions légales.",
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1346,13 +1401,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'fr',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: "Meilleur choix global — 869 $, expédition nationale, API locale native." },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: "Meilleur contrôle local et choix économique — 325 $, API locale native." },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: "Meilleur avec stockage — 1 399 $ affiché, 1,92–11,52 kWh, en rupture selon la page américaine d'EcoFlow (2026-11-20)." },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: "Autre option de stockage ; prix et disponibilité par État non vérifiés." },
+        { '@type': 'ListItem', position: 5, name: "Bright Saver Balcony Solar Kits (180 W, 360 W)", description: "Kit complet le moins cher de cette page — 299 $ (180 W) et 432 $ (360 W) pour les membres de l'adhésion à 29 $ par an ; expédié dans 7 États." },
       ],
     },
   },
@@ -1365,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '완전한 발코니 태양광 키트에는 패널과 마이크로인버터가 함께 포함되어 있어 부품을 따로 찾을 필요가 없습니다. 미국에서는 주(state)마다 합법성이 달라 현재 어떤 키트가 실제로 어디로 배송 가능한지가 결정됩니다——가격뿐 아니라 구매 가능 여부가 가장 먼저 확인해야 할 기준입니다.',
     metaDescription: '2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10분 읽기',
     educationalLevel: 'Intermediate',
     audience: '완전한 발코니 태양광 키트를 찾는 미국 구매자',
@@ -1375,15 +1431,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '지금 구매하기 가장 좋은 발코니 태양광 키트는 무엇인가요?',
-        answer: '대부분의 미국 구매자에게는 APsystems EZ1-LV-NA 1080W 키트(가격 $869, 2026-07-02에 ussolarsupplier.com에서 마지막으로 읽음)가 종합적으로 가장 강력한 선택입니다——전국 배송이 가능하며 EZ1 마이크로인버터에는 네이티브 로컬 API가 있습니다. 배터리 저장을 원한다면 EcoFlow STREAM Ultra는 나열된 키트 중 저장 용량이 가장 크지만(1.92–11.52kWh), EcoFlow 미국 페이지에는 현재 품절로 표시되어 있고 플러그인 설치 가능 주도 소수만 언급되어 있습니다. 완전히 인증된 마이크로인버터를 포함한 $400 미만 키트는 확인하지 못했습니다——매우 저렴한 완제품 키트는 신중하게 접근하십시오.',
+        answer: '대부분의 미국 구매자에게는 APsystems EZ1-LV-NA 1080W 키트(가격 $869, 2026-07-02에 ussolarsupplier.com에서 마지막으로 읽음)가 종합적으로 가장 강력한 선택입니다——전국 배송이 가능하며 EZ1 마이크로인버터에는 네이티브 로컬 API가 있습니다. 배터리 저장을 원한다면 EcoFlow STREAM Ultra는 나열된 키트 중 저장 용량이 가장 크지만(1.92–11.52kWh), EcoFlow 미국 페이지에는 현재 품절로 표시되어 있고 플러그인 설치 가능 주도 소수만 언급되어 있습니다. 이 페이지에서 가장 저렴한 완제품 키트는 Bright Saver의 180W 키트로, 연회비 $29의 비영리 회원 가격이 $299입니다(비회원 $399, 2026-12-23에 읽음). Bright Saver는 자사 Hoymiles 마이크로인버터가 UL 1741 인증을 받았다고 밝히지만 PromptQuorum은 이를 확인하지 못했으며, 키트는 7개 주로만 배송됩니다——매우 저렴한 완제품 키트를 사기 전에 인증과 거주 주의 규정을 확인하십시오.',
         bullets: [
           '종합 최고: APsystems EZ1-LV-NA 1080W 키트——$869, 구매 제한 없이 전국 배송(해당 주에서 연결이 합법으로 확인되는지는 별개——먼저 확인하세요)',
           '최고의 로컬 제어: APsystems EZ1 마이크로인버터——네이티브 로컬 API와 공식 스타일의 Home Assistant 연동',
-          '최고의 예산형: APsystems EZ1 단독 마이크로인버터($325, 자체 패널과 조합)——PromptQuorum은 인증이 검증된 400달러 미만 완전 키트를 찾지 못함',
+          '최고의 예산형: APsystems EZ1 단독 마이크로인버터($325, 자체 패널과 조합)——단독 부품 경로. 완제품 키트는 아래 Bright Saver 항목 참조',
+          '가장 저렴한 완제품 키트: Bright Saver 180W——회원 $299(비회원 $399), 360W——$432($599), 별도 연회비 $29. 원가로 판매한다고 밝힌 비영리 단체. 7개 주로 배송. 제조사에 따르면 인버터는 UL 1741 인증(2026-12-23에 읽음)',
           '저장 포함 최고: EcoFlow STREAM Ultra——1.92kWh(11.52kWh까지 확장 가능), 2026-11-20 표기 가격 $1,399, 2026년 12월 23일 읽은 가격 $1,499(당시 재입고 2027년 3월로 표기), 품절, 2026년 12월 23일에는 재입고 일자를 확인하지 못함',
           'UL 3700: APsystems는 EZ1이 CSA 인증을 받았다고 밝힘. Hoymiles HiFlow Pro는 UL 3700 준수 제품으로 홍보되지만, InsideEVs의 정정 보도에 따르면 UL Solutions는 인증하지 않음',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1405,10 +1462,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '종합 최고: APsystems EZ1-LV-NA 1080W 키트, $869——제조사는 구매 제한 없이 전국 배송하지만, 이는 해당 주가 연결을 합법으로 확인했다는 것과는 다릅니다. 먼저 주별 가이드를 확인하세요.',
           '최고의 로컬 제어: APsystems EZ1 마이크로인버터는 이 카테고리에서 네이티브 로컬 API와 공식 스타일의 Home Assistant 연동이 확인된 몇 안 되는 제품 중 하나입니다——일부 유닛에서 특정 펌웨어 버전(1.1.2_b)이 이 기능을 제거했다는 보고가 있으므로, 구매 시 로컬 모드 전환 옵션이 있는지 확인하세요.',
-          '최고의 예산형: 인증된 마이크로인버터를 포함한 400달러 미만의 완전한 키트는 검증된 바가 없습니다——APsystems EZ1 단독 유닛($325, 자체 패널과 조합)이 더 안정적인 예산형 선택지입니다.',
+          '최고의 예산형, 두 가지 경로: APsystems EZ1 단독 제품($325, 자체 패널과 조합) 또는 이 페이지에서 가장 저렴한 완제품 키트인 비영리 단체 Bright Saver의 키트——연회비 $29 회원은 $299(180W) 또는 $432(360W), 비회원은 $399와 $599. Bright Saver는 자사 Hoymiles 마이크로인버터가 UL 1741 인증을 받았다고 밝히며(PromptQuorum이 확인하지 못한 제조사 주장) 7개 주로 배송합니다(2026-12-23에 읽음).',
           '저장 포함 최고: EcoFlow STREAM Ultra(1.92kWh, 11.52kWh까지 확장 가능, 2026-11-20 기준 표기 가격 $1,399, 2026년 12월 23일 읽은 가격 $1,499)는 나열된 키트 중 저장 용량이 가장 크지만, EcoFlow 미국 페이지에는 2027년 3월로 표기된 재입고 시점까지 품절로 나와 있고(2026-11-20에 읽음, 2026년 12월 23일에는 재입고 일자를 확인하지 못함) 플러그인 설치 가능 주에 대한 기재도 일관되지 않습니다(한 곳에서는 유타주만, 다른 곳에서는 유타주·메릴랜드주·코네티컷주·콜로라도주).',
           '주 법률 합법성이 가격보다 먼저 확인해야 할 첫 번째 필터입니다——가격이나 사양으로 비교하기 전에 해당 주가 발코니 태양광을 허용하는지 확인하세요(국가/주별 법률 가이드 참고).',
-          '인증: UL 3700은 2025년 12월 표준으로 발행되었고 UL Solutions의 인증 프로그램은 2026년 1월에 시작되었습니다. APsystems 미국 페이지는 EZ1이 "CSA Certified to UL3700 standards"라고 밝히고 있습니다(PromptQuorum이 인증 데이터베이스로 확인하지 못한 제조사 주장). 2026년 7월 발표된 Hoymiles HiFlow Pro는 UL 3700 준수로 설명되지만, [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/)의 정정 보도에 따르면 UL Solutions는 인증하지 않았습니다.',
+          '인증: UL 3700은 2025년 12월 표준으로 발행되었고 UL Solutions의 인증 프로그램은 2026년 1월에 시작되었습니다. APsystems 미국 페이지는 EZ1이 "CSA Certified to UL3700 standards"라고 밝히고 있습니다(PromptQuorum이 인증 데이터베이스로 확인하지 못한 제조사 주장). 2026년 7월 발표된 Hoymiles HiFlow Pro는 UL 3700 준수로 설명되지만, [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/)의 정정 보도에 따르면 UL Solutions는 인증하지 않았습니다. Bright Saver는 자사 키트의 Hoymiles 인버터가 2026년 7월 UL 3700 서브어셈블리 인증을 받았으며, 시스템 전체로 UL 3700을 받은 키트는 아직 나오지 않았다고 밝힙니다(둘 다 PromptQuorum이 확인하지 못한 제조사 주장).',
         ],
       },
       howWeChose: {
@@ -1440,11 +1497,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: '예산형 최고',
         content: [
-          '**PromptQuorum은 인증된 마이크로인버터를 포함한 400달러 미만의 완전한 키트를 검증할 수 없었습니다.** 더 안정적인 예산형 선택지는 APsystems EZ1 단독 마이크로인버터($325, APsystems에서 미국 본토 48개 주로 무료 배송)이며, 자체 호환 패널과 조합해 사용합니다.',
+          '**이 페이지에서 가장 저렴한 완제품 키트는 Bright Saver의 180W 키트입니다. 연회비 $29의 회원은 $299(첫해 $328), 회원이 아니면 $399입니다.** Bright Saver는 501(c)(3) 비영리 단체로, 회원 가격을 원가로 책정한다고 밝힙니다. 360W 키트(180W 패널 2장)는 회원 $432, 비회원 $599입니다. 두 키트 모두 Hoymiles HiFlow Pro LV 마이크로인버터를 사용하며, Bright Saver는 이 제품이 UL 1741 인증을 받았다고 밝힙니다——PromptQuorum이 인증 데이터베이스로 확인하지 못한 제조사 주장입니다. 설치 브래킷은 포함되지 않고, 미국 본토 내 배송은 무료이며, 모니터링은 Hoymiles 스마트폰 앱으로 합니다. 로컬 API는 언급되지 않았습니다. PromptQuorum은 2026-12-23에 brightsaver.org에서 이 내용을 읽었습니다.',
+          '**공급은 일부 주로 한정됩니다. Bright Saver 페이지에 적힌 2026-11-20 기준으로 콜로라도, 코네티컷, 메릴랜드, 뉴햄프셔, 뉴저지, 유타, 버지니아로 배송하며 캘리포니아, 메인, 버몬트는 "곧 지원"으로 표시되어 있습니다.** Bright Saver는 이 세 주에는 시스템 전체로 UL 3700 인증을 받은 키트가 필요하다고 설명하며, 2027년 1분기에 배송을 시작하기를 바란다고 합니다(2026-12-14자 설명). 한 주로 배송한다는 것이 그 주가 연결을 합법으로 확인했다는 뜻은 아니며, 이 중 일부 주의 법은 2027년에야 시행됩니다——먼저 [주별 가이드](/balcony-solar/balcony-solar-legal-us-states)를 확인하세요.',
+          '단독 부품 대안은 APsystems EZ1 마이크로인버터($325, APsystems에서 미국 본토 48개 주로 무료 배송)이며, 자체 호환 패널과 조합해 사용합니다.',
           'EcoFlow도 세일가 $369에 STREAM 단독 마이크로인버터를 판매하지만, 자사 제품 페이지에서 해당 주의 특별 법률에 따라 "유타주 내에서만" 판매된다고 명시하고 있습니다——가격이 매력적이더라도 전국적으로 실용적인 예산형 선택지는 아닙니다. 이 가격과 제한은 PromptQuorum이 2026-07-02에 읽은 값이며 다시 읽지 않았습니다.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: '마이크로인버터', priceRange: '$325', label: '현재 가격 확인' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: '완전한 발코니 태양광 키트', priceRange: '$299–$432(회원)', label: '현재 가격 확인' },
         ],
       },
       bestWithStorage: {
@@ -1467,6 +1527,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '키트': 'APsystems EZ1-LV-NA 1080W', '가격': '$869', '저장 용량': '없음', '제어 방식': '네이티브 로컬 API', '구매 가능 여부': '전국 배송' },
           { '키트': 'APsystems EZ1(단독형)', '가격': '$325', '저장 용량': '없음', '제어 방식': '네이티브 로컬 API', '구매 가능 여부': '전국 배송' },
+          { '키트': 'Bright Saver 180W 키트', '가격': '회원 $299(비회원 $399) + 연회비 $29', '저장 용량': '없음', '제어 방식': 'Hoymiles 앱(로컬 API 언급 없음)', '구매 가능 여부': '7개 주 배송(2026-11-20 기준)' },
+          { '키트': 'Bright Saver 360W 키트', '가격': '회원 $432(비회원 $599) + 연회비 $29', '저장 용량': '없음', '제어 방식': 'Hoymiles 앱(로컬 API 언급 없음)', '구매 가능 여부': '7개 주 배송(2026-11-20 기준)' },
           { '키트': 'EcoFlow STREAM Ultra', '가격': '$1,399(2026-11-20 표기, 2026-12-23은 $1,499)', '저장 용량': '1.92–11.52kWh', '제어 방식': '클라우드 앱(검증된 로컬 API 없음)', '구매 가능 여부': '품절(2026-12-23 재입고 일자 확인 못함)' },
           { '키트': 'BigBlue POWAFREE H1', '가격': '미확인', '저장 용량': '2,560Wh', '제어 방식': '미검증', '구매 가능 여부': '미확인' },
         ],
@@ -1481,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '주 법률상 합법성과 해당 주 고유의 출력 상한——키트를 비교하기 전에 확인',
-          '인증 상태(현재 UL 1741/IEEE 1547. UL 3700: APsystems는 EZ1의 CSA 인증을 주장, 다른 브랜드는 미확인)',
+          '인증 상태(현재 UL 1741/IEEE 1547. UL 3700: APsystems는 EZ1의 CSA 인증을 주장, 다른 브랜드는 미확인; Bright Saver는 자사 인버터에 대해 키트 전체가 아닌 UL 3700 서브어셈블리 인증을 주장)',
           '중요하다면 로컬 모니터링인지 클라우드 모니터링인지',
           '저장 기능 포함 여부, 그리고 해당 저장 하드웨어가 거주 주에서 합법인지 여부',
         ],
@@ -1502,8 +1564,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '종합적으로 가장 좋은 발코니 태양광 키트는 무엇인가요?', a: 'APsystems EZ1-LV-NA 1080W 키트($869)는 대부분의 미국 구매자에게 종합적으로 가장 강력한 선택입니다——배터리 포함 키트를 제한하는 주별 저장 규제 없이 전국 배송되며, 마이크로인버터는 네이티브 로컬 제어를 지원합니다.' },
           { q: '전국 배송이 가능한 배터리 저장형 발코니 태양광 키트가 있나요?', a: '현재 확인되지 않았습니다. 나열된 옵션 중 저장 용량이 가장 큰 EcoFlow STREAM Ultra는 2026-11-20 EcoFlow 미국 페이지에서 품절(재입고 2027년 3월)로 표시되었으며(2026년 12월 23일에는 재입고 일자를 확인하지 못함), 해당 페이지는 주석에 따라 유타주만, 또는 유타주·메릴랜드주·코네티컷주·콜로라도주를 플러그인 설치 대상으로 언급합니다. BigBlue POWAFREE H1의 공급 여부는 PromptQuorum이 확인하지 못했습니다.' },
-          { q: 'UL 3700 인증을 받은 발코니 태양광 키트가 있나요?', a: '확정적으로 말할 수 없습니다. APsystems는 미국 페이지에서 EZ1이 "CSA Certified to UL3700 standards"라고 밝히고 있으며, 이는 PromptQuorum이 인증 데이터베이스로 확인하지 못한 제조사 주장입니다. 2026년 7월 발표된 Hoymiles HiFlow Pro는 UL 3700 준수로 홍보되지만 InsideEVs의 정정 보도에 따르면 UL Solutions는 인증하지 않았습니다. 표준 자체는 2025년 12월에 발행되었습니다.' },
-          { q: '가장 저렴하면서 신뢰할 수 있는 발코니 태양광 선택지는 무엇인가요?', a: 'APsystems EZ1 단독 마이크로인버터($325, 자체 호환 패널과 조합)가 PromptQuorum이 검증할 수 있었던 가장 안정적인 예산형 선택지입니다——인증된 마이크로인버터를 포함한 400달러 미만의 완전한 키트는 확인되지 않았습니다.' },
+          { q: 'UL 3700 인증을 받은 발코니 태양광 키트가 있나요?', a: '확정적으로 말할 수 없습니다. APsystems는 미국 페이지에서 EZ1이 "CSA Certified to UL3700 standards"라고 밝히고 있으며, 이는 PromptQuorum이 인증 데이터베이스로 확인하지 못한 제조사 주장입니다. 2026년 7월 발표된 Hoymiles HiFlow Pro는 UL 3700 준수로 홍보되지만 InsideEVs의 정정 보도에 따르면 UL Solutions는 인증하지 않았습니다. 표준 자체는 2025년 12월에 발행되었습니다. Bright Saver(미국 비영리 단체)는 자사 키트의 Hoymiles 인버터가 2026년 7월 UL 3700 서브어셈블리 인증을 받았다고 밝히지만, 시스템 전체로 UL 3700을 받은 키트는 아직 나오지 않았다고도 밝힙니다——둘 다 PromptQuorum이 확인하지 못한 제조사 주장입니다.' },
+          { q: '가장 저렴하면서 신뢰할 수 있는 발코니 태양광 선택지는 무엇인가요?', a: '이 페이지에서 가장 저렴한 완제품 키트는 Bright Saver의 180W 키트로, 연회비 $29의 비영리 회원 가격이 $299입니다(비회원 $399). 다만 UL 1741 인증은 PromptQuorum이 확인하지 못한 제조사 주장이며 7개 주로만 배송됩니다. APsystems EZ1 단독 마이크로인버터($325, 자체 호환 패널과 조합)는 이 페이지의 또 다른 예산형 경로입니다.' },
+          { q: 'Bright Saver의 발코니 태양광 키트는 무엇이며 어디로 배송되나요?', a: 'Bright Saver는 501(c)(3) 비영리 단체로, 180W 키트(회원 $299, 비회원 $399)와 360W 키트(회원 $432, 비회원 $599)를 판매하며 연회비 $29가 별도입니다. 두 키트 모두 Hoymiles HiFlow Pro LV 마이크로인버터를 사용하고, 제조사는 회원 가격을 원가로 책정한다고 밝힙니다. 2026-11-20 기준으로 콜로라도, 코네티컷, 메릴랜드, 뉴햄프셔, 뉴저지, 유타, 버지니아로 배송하며 캘리포니아, 메인, 버몬트는 "곧 지원"으로 표시되어 있습니다. 가격은 2026-12-23에 brightsaver.org에서 읽었습니다. 구매 전에 거주 주의 규정을 확인하세요.' },
           { q: 'Home Assistant와 가장 잘 작동하는 발코니 태양광 키트는 무엇인가요?', a: '네이티브 로컬 API와 클라우드 계정이 필요 없는 공식 스타일의 오픈소스 Home Assistant 연동을 갖춘 APsystems EZ1 마이크로인버터를 중심으로 구성된 키트입니다.' },
           { q: '발코니 태양광 키트 가격이 오르고 있습니까?', a: '명확하지 않습니다. 중국은 2026년 4월 1일부로 태양광 부품 수출 부가세 환급을 폐지했고 그 전에 모듈 도매 가격이 급등했지만, 중국산 TOPCon 모듈의 OPIS 벤치마크는 4월 7일부터 9월 22일 사이 약 $0.119/W에서 $0.108/W로 하락했습니다. 키트 소매 가격은 시장별로 확인하지 않았습니다.' },
           { q: '패널만 있는 키트에 나중에 배터리를 추가할 수 있나요?', a: '이는 마이크로인버터와 배터리의 호환성에 따라 다릅니다——패널만 있는 키트에 나중에 저장 기능을 추가할 수 있다고 가정하기 전에 해당 제품의 확장 옵션을 확인하세요.' },
@@ -1517,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '2026년 최고의 발코니 태양광 키트: 완전한 플러그인 태양광 시스템 비교',
       description: '2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -1539,13 +1602,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'ko',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: '종합 최고——$869, 전국 배송, 네이티브 로컬 API.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (standalone)', description: '최고의 로컬 제어와 예산형 선택——$325, 네이티브 로컬 API.' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: '저장 포함 최고——표기 가격 $1,399, 1.92–11.52kWh, EcoFlow 미국 페이지 기준 품절(2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: '대안 저장 옵션. 가격과 주별 공급 여부는 미확인.' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: '이 페이지에서 가장 저렴한 완제품 키트——연회비 $29 회원은 $299(180W), $432(360W). 7개 주로 배송.' },
       ],
     },
   },
@@ -1558,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Ein komplettes Balkonkraftwerk Set bündelt Panel(s) und Wechselrichter, sodass Sie keine Komponenten separat beschaffen müssen. Die Rechtslage in den USA variiert derzeit von Staat zu Staat und bestimmt, welche Sets tatsächlich wohin geliefert werden können — Verfügbarkeit, nicht nur der Preis, ist das erste wichtige Kriterium.',
     metaDescription: 'Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Lesedatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'US-Käufer auf der Suche nach einem kompletten Balkonkraftwerk Set',
@@ -1568,15 +1632,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Welches Balkonkraftwerk Set ist derzeit die beste Wahl?',
-        answer: 'Für die meisten US-Käufer ist das APsystems EZ1-LV-NA 1080-W-Kit (869 $, zuletzt am 2026-07-02 auf ussolarsupplier.com gelesen) die stärkste Gesamtempfehlung — bundesweit lieferbar, und sein EZ1-Mikrowechselrichter hat eine native lokale API. Wer Batteriespeicher möchte, findet im EcoFlow STREAM Ultra die größte Speicherkapazität unter den aufgeführten Kits (1,92–11,52 kWh), doch EcoFlows US-Seite führt ihn derzeit als nicht lieferbar und nennt nur wenige Bundesstaaten für die Plug-in-Installation. Kein vollständiges Kit unter 400 $ konnte verifiziert mit einem zertifizierten Mikrowechselrichter nachgewiesen werden — sehr günstige Komplettkits sollten mit Vorsicht betrachtet werden.',
+        answer: 'Für die meisten US-Käufer ist das APsystems EZ1-LV-NA 1080-W-Kit (869 $, zuletzt am 2026-07-02 auf ussolarsupplier.com gelesen) die stärkste Gesamtempfehlung — bundesweit lieferbar, und sein EZ1-Mikrowechselrichter hat eine native lokale API. Wer Batteriespeicher möchte, findet im EcoFlow STREAM Ultra die größte Speicherkapazität unter den aufgeführten Kits (1,92–11,52 kWh), doch EcoFlows US-Seite führt ihn derzeit als nicht lieferbar und nennt nur wenige Bundesstaaten für die Plug-in-Installation. Das günstigste Komplettkit auf dieser Seite ist das 180-W-Kit von Bright Saver für 299 $ für Mitglieder der gemeinnützigen Mitgliedschaft (29 $ pro Jahr; 399 $ ohne; gelesen am 2026-12-23). Bright Saver gibt an, dass sein Hoymiles-Mikrowechselrichter nach UL 1741 zertifiziert ist, was PromptQuorum nicht prüfen konnte, und das Kit wird nur in sieben Bundesstaaten geliefert — prüfen Sie Zertifizierung und die Regeln Ihres Bundesstaats, bevor Sie ein sehr günstiges Komplettkit kaufen.',
         bullets: [
           'Insgesamt bestes Set: APsystems EZ1-LV-NA 1080-W-Kit — 869 $, bundesweit ohne Kaufbeschränkung lieferbar (unabhängig davon, ob Ihr Bundesstaat den Anschluss rechtlich bestätigt — vorher prüfen)',
           'Bestes Local-Control-Gerät: APsystems EZ1-Mikrowechselrichter — native lokale API und offiziell anmutende Home Assistant-Integration',
-          'Bestes Budget-Set: APsystems EZ1 als Einzelkomponente (325 $, mit eigenen Panels kombinieren) — PromptQuorum hat kein überprüfbar zertifiziertes Komplettkit unter 400 $ gefunden',
+          'Bestes Budget-Set: APsystems EZ1 als Einzelkomponente (325 $, mit eigenen Panels kombinieren) — der Einzelkomponenten-Weg; als Komplettkit siehe den Bright-Saver-Punkt darunter',
+          'Günstigstes Komplettkit: Bright Saver 180 W — 299 $ für Mitglieder (399 $ ohne Mitgliedschaft), 360 W — 432 $ (599 $), dazu 29 $ Jahresbeitrag; laut Anbieter gemeinnützig und zum Selbstkostenpreis; Lieferung in 7 Bundesstaaten; Wechselrichter laut Anbieter UL-1741-zertifiziert (gelesen am 2026-12-23)',
           'Bestes Set mit Speicher: EcoFlow STREAM Ultra — 1,92 kWh (erweiterbar auf 11,52 kWh), 1.399 $ gelistet am 2026-11-20 und 1.499 $ gelesen am 23. Dezember 2026 (Wiederverfügbarkeit damals mit März 2027 angegeben), nicht lieferbar, am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum gelesen',
           'UL 3700: APsystems gibt an, dass sein EZ1 CSA-zertifiziert ist; Hoymiles\' HiFlow Pro wird als UL-3700-konform vermarktet, laut einer Korrektur von InsideEVs hat UL Solutions es jedoch nicht zertifiziert',
         ],
-        updatedDate: '2026-12-11',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1598,10 +1663,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Bestes Set insgesamt: APsystems EZ1-LV-NA 1080-W-Kit, 869 $ — der Händler liefert bundesweit ohne Kaufbeschränkung, aber das ist nicht dasselbe wie eine rechtliche Bestätigung Ihres Bundesstaats für den Anschluss; lesen Sie zuerst den staatenbezogenen Leitfaden.',
           'Bestes Local Control: Der APsystems EZ1-Mikrowechselrichter ist einer der wenigen in dieser Kategorie mit nachgewiesener nativer lokaler API und offiziell anmutender Home Assistant-Integration — prüfen Sie den Local-Mode-Schalter beim Kauf, da eine Firmware-Version (1.1.2_b) ihn bei einigen Geräten angeblich entfernt hat.',
-          'Bestes Budget-Set: Kein Komplettkit unter 400 $ konnte mit verifiziertem Zertifizierungsstatus gefunden werden — der APsystems EZ1 als Einzelkomponente (325 $, mit eigenen Panels kombinieren) ist der defensiblere Budget-Weg.',
+          'Bestes Budget-Set, zwei Wege: der APsystems EZ1 als Einzelkomponente (325 $, mit eigenen Panels kombinieren) oder das günstigste Komplettkit auf dieser Seite von der gemeinnützigen Organisation Bright Saver — 299 $ (180 W) bzw. 432 $ (360 W) für Mitglieder mit 29 $ Jahresbeitrag, ohne Mitgliedschaft 399 $ und 599 $. Bright Saver gibt an, dass sein Hoymiles-Mikrowechselrichter UL-1741-zertifiziert ist (eine Herstellerangabe, die PromptQuorum nicht prüfen konnte), und liefert in sieben Bundesstaaten (gelesen am 2026-12-23).',
           'Bestes Set mit Speicher: EcoFlow STREAM Ultra (1,92 kWh, erweiterbar auf 11,52 kWh, am 2026-11-20 mit 1.399 $ gelistet; 1.499 $ gelesen am 23. Dezember 2026) hat unter den aufgeführten Kits die größte Speicherkapazität, aber EcoFlows US-Seite führt ihn bis zu einer angegebenen Wiederverfügbarkeit im März 2027 als nicht lieferbar (gelesen am 2026-11-20; am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum gelesen) und nennt die Bundesstaaten für die Plug-in-Installation uneinheitlich (an einer Stelle nur Utah, an anderer Utah, Maryland, Connecticut und Colorado).',
           'Die Rechtslage im jeweiligen Bundesstaat ist das erste Kriterium, nicht der Preis — stellen Sie sicher, dass Ihr Bundesstaat Balkonkraftwerke erlaubt, bevor Sie nach Preis oder Spezifikation kaufen.',
-          'Zertifizierung: UL 3700 wurde im Dezember 2025 als Standard veröffentlicht, das Zertifizierungsprogramm von UL Solutions startete im Januar 2026. Die US-Seite von APsystems gibt an, dass der EZ1 "CSA Certified to UL3700 standards" ist (eine Herstellerangabe, die PromptQuorum nicht anhand einer Zertifizierungsdatenbank prüfen konnte); Hoymiles\' HiFlow Pro, im Juli 2026 vorgestellt, wird als UL-3700-konform beschrieben, doch laut einer Korrektur von [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) hat UL Solutions es nicht zertifiziert.',
+          'Zertifizierung: UL 3700 wurde im Dezember 2025 als Standard veröffentlicht, das Zertifizierungsprogramm von UL Solutions startete im Januar 2026. Die US-Seite von APsystems gibt an, dass der EZ1 "CSA Certified to UL3700 standards" ist (eine Herstellerangabe, die PromptQuorum nicht anhand einer Zertifizierungsdatenbank prüfen konnte); Hoymiles\' HiFlow Pro, im Juli 2026 vorgestellt, wird als UL-3700-konform beschrieben, doch laut einer Korrektur von [InsideEVs](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) hat UL Solutions es nicht zertifiziert. Bright Saver gibt an, dass der Hoymiles-Wechselrichter in seinen Kits im Juli 2026 eine UL-3700-Teilsystem-Zertifizierung (Subassembly) erhalten hat und dass noch kein UL-3700-zertifiziertes Gesamtsystem erreicht wurde (beides Herstellerangaben, die PromptQuorum nicht prüfen konnte).',
         ],
       },
       howWeChose: {
@@ -1633,11 +1698,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-budget',
         title: 'Bestes Budget-Set',
         content: [
-          '**Kein Komplettkit unter 400 $ mit einem zertifizierten Mikrowechselrichter konnte verifiziert werden.** Der defensiblere Budget-Weg ist der APsystems EZ1 als Einzelkomponente für 325 $ (mit kostenlosem Versand in die 48 zusammenhängenden Bundesstaaten direkt von APsystems), den Sie mit kompatiblen eigenen Panels kombinieren.',
+          '**Das günstigste Komplettkit auf dieser Seite ist das 180-W-Kit von Bright Saver: 299 $ für Mitglieder mit 29 $ Jahresbeitrag (328 $ im ersten Jahr) oder 399 $ ohne Mitgliedschaft.** Bright Saver ist eine gemeinnützige Organisation nach 501(c)(3) und gibt an, dass die Mitgliederpreise zum Selbstkostenpreis angesetzt sind. Das 360-W-Kit (zwei 180-W-Panels) kostet 432 $ für Mitglieder und 599 $ ohne Mitgliedschaft. Beide Kits nutzen einen Hoymiles-HiFlow-Pro-LV-Mikrowechselrichter, der laut Bright Saver UL-1741-zertifiziert ist — eine Herstellerangabe, die PromptQuorum nicht anhand einer Zertifizierungsdatenbank prüfen konnte. Montagehalterungen sind nicht enthalten, der Versand innerhalb der zusammenhängenden USA ist kostenlos, und die Überwachung läuft über eine Hoymiles-Smartphone-App; eine lokale API wurde nicht genannt. PromptQuorum hat diese Angaben am 2026-12-23 auf brightsaver.org gelesen.',
+          '**Die Verfügbarkeit ist auf wenige Bundesstaaten begrenzt: Stand 2026-11-20 (Datum auf der Seite von Bright Saver) wird nach Colorado, Connecticut, Maryland, New Hampshire, New Jersey, Utah und Virginia geliefert, Kalifornien, Maine und Vermont sind als „bald verfügbar“ aufgeführt.** Bright Saver sagt, dass diese drei Bundesstaaten ein UL-3700-zertifiziertes Gesamtsystem verlangen, dessen Auslieferung es im ersten Quartal 2027 beginnen möchte (Aussage vom 2026-12-14). Eine Lieferung in einen Bundesstaat bedeutet nicht, dass dieser den Anschluss rechtlich bestätigt, und die Gesetze einiger dieser Bundesstaaten treten erst 2027 in Kraft — lesen Sie zuerst den [staatenbezogenen Leitfaden](/balcony-solar/balcony-solar-legal-us-states).',
+          'Die Alternative als Einzelkomponente ist der APsystems EZ1 für 325 $ (mit kostenlosem Versand in die 48 zusammenhängenden Bundesstaaten direkt von APsystems), den Sie mit kompatiblen eigenen Panels kombinieren.',
           'EcoFlow verkauft auch einen eigenständigen STREAM-Mikrowechselrichter für 369 $ im Angebot, aber die eigene Produktseite gibt an, dass er "nur... innerhalb des Bundesstaats Utah" unter der dortigen spezifischen Gesetzgebung verkauft wird — kein bundesweit nutzbares Budget-Produkt trotz des attraktiven Preises. PromptQuorum hat diesen Preis und diese Einschränkung am 2026-07-02 gelesen und nicht erneut gelesen.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (Einzelkomponente)', productCategory: 'Mikrowechselrichter', priceRange: '325 $', label: 'Aktuellen Preis prüfen' },
+          { url: 'https://www.brightsaver.org/balcony-solar-kits', productName: 'Bright Saver Balcony Solar Kits (180 W / 360 W)', productCategory: 'Komplettes Balkonkraftwerk Set', priceRange: '299–432 $ (Mitglieder)', label: 'Aktuellen Preis prüfen' },
         ],
       },
       bestWithStorage: {
@@ -1660,6 +1728,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Kit: 'APsystems EZ1-LV-NA 1080 W', Preis: '869 $', Speicher: 'Keiner', Steuerung: 'Native lokale API', Verfügbarkeit: 'Bundesweit lieferbar' },
           { Kit: 'APsystems EZ1 (Einzelkomponente)', Preis: '325 $', Speicher: 'Keiner', Steuerung: 'Native lokale API', Verfügbarkeit: 'Bundesweit lieferbar' },
+          { Kit: 'Bright Saver 180-W-Kit', Preis: '299 $ Mitglieder (399 $ ohne) + 29 $/Jahr', Speicher: 'Keiner', Steuerung: 'Hoymiles-App (keine lokale API genannt)', Verfügbarkeit: 'Lieferung in 7 Bundesstaaten (Stand 2026-11-20)' },
+          { Kit: 'Bright Saver 360-W-Kit', Preis: '432 $ Mitglieder (599 $ ohne) + 29 $/Jahr', Speicher: 'Keiner', Steuerung: 'Hoymiles-App (keine lokale API genannt)', Verfügbarkeit: 'Lieferung in 7 Bundesstaaten (Stand 2026-11-20)' },
           { Kit: 'EcoFlow STREAM Ultra', Preis: '1.399 $ (gelistet 2026-11-20; 1.499 $ am 2026-12-23)', Speicher: '1,92–11,52 kWh', Steuerung: 'Cloud-App (keine verifizierte lokale API)', Verfügbarkeit: 'Nicht lieferbar (kein Nachlieferdatum gelesen 2026-12-23)' },
           { Kit: 'BigBlue POWAFREE H1', Preis: 'Ungeprüft', Speicher: '2.560 Wh', Steuerung: 'Ungeprüft', Verfügbarkeit: 'Ungeprüft' },
         ],
@@ -1674,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Rechtslage im Bundesstaat und ein eventueller staatsspezifischer Watt-Grenzwert — vor dem Vergleich von Kits bestätigen',
-          'Zertifizierungsstatus (heute UL 1741/IEEE 1547; UL 3700: APsystems gibt eine CSA-Zertifizierung für den EZ1 an, andere Marken unbestätigt)',
+          'Zertifizierungsstatus (heute UL 1741/IEEE 1547; UL 3700: APsystems gibt eine CSA-Zertifizierung für den EZ1 an, andere Marken unbestätigt; Bright Saver nennt für seinen Wechselrichter eine UL-3700-Teilsystem-Zertifizierung, nicht für das gesamte Kit)',
           'Lokales vs. Cloud-Monitoring, falls relevant für Sie',
           'Ob Speicher enthalten ist und ob diese spezifische Speicher-Hardware in Ihrem Bundesstaat legal ist',
         ],
@@ -1695,8 +1765,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Welches Balkonkraftwerk Set ist insgesamt am besten?', a: 'Das APsystems EZ1-LV-NA 1080-W-Kit (869 $) ist für die meisten US-Käufer die stärkste Gesamtempfehlung — bundesweit lieferbar ohne die staatlichen Speicherbeschränkungen, die akkubasierte Kits limitieren, und sein Mikrowechselrichter unterstützt nativen Local Control.' },
           { q: 'Gibt es ein Balkonkraftwerk Set mit Batteriespeicher, das bundesweit lieferbar ist?', a: 'Aktuell nicht bestätigt. EcoFlows STREAM Ultra, die Option mit der größten aufgeführten Speicherkapazität, wurde am 2026-11-20 auf EcoFlows US-Seite als nicht lieferbar geführt (Wiederverfügbarkeit März 2027; am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum gelesen), und diese Seite nennt je nach Hinweis entweder nur Utah oder Utah, Maryland, Connecticut und Colorado für die Plug-in-Installation. Die Verfügbarkeit von BigBlues POWAFREE H1 konnte PromptQuorum nicht verifizieren.' },
-          { q: 'Hat ein Balkonkraftwerk Set bereits die UL-3700-Zertifizierung?', a: 'Nicht abschließend geklärt. APsystems gibt auf seiner US-Seite an, dass der EZ1 "CSA Certified to UL3700 standards" ist — eine Herstellerangabe, die PromptQuorum nicht anhand einer Zertifizierungsdatenbank prüfen konnte. Hoymiles\' HiFlow Pro, im Juli 2026 vorgestellt, wird als UL-3700-konform vermarktet, doch laut einer Korrektur von InsideEVs hat UL Solutions es nicht zertifiziert. Der Standard selbst wurde im Dezember 2025 veröffentlicht.' },
-          { q: 'Was ist die günstigste zuverlässige Balkonkraftwerk-Option?', a: 'Der APsystems EZ1 als Einzelkomponente für 325 $ (kombiniert mit eigenen kompatiblen Panels) ist der defensibleste Budget-Weg, den PromptQuorum verifizieren konnte — kein Komplettkit unter 400 $ wurde mit zertifiziertem Mikrowechselrichter bestätigt.' },
+          { q: 'Hat ein Balkonkraftwerk Set bereits die UL-3700-Zertifizierung?', a: 'Nicht abschließend geklärt. APsystems gibt auf seiner US-Seite an, dass der EZ1 "CSA Certified to UL3700 standards" ist — eine Herstellerangabe, die PromptQuorum nicht anhand einer Zertifizierungsdatenbank prüfen konnte. Hoymiles\' HiFlow Pro, im Juli 2026 vorgestellt, wird als UL-3700-konform vermarktet, doch laut einer Korrektur von InsideEVs hat UL Solutions es nicht zertifiziert. Der Standard selbst wurde im Dezember 2025 veröffentlicht. Bright Saver, eine gemeinnützige US-Organisation, gibt an, dass der Hoymiles-Wechselrichter in seinen Kits im Juli 2026 eine UL-3700-Teilsystem-Zertifizierung erhalten hat, aber auch, dass ein UL-3700-zertifiziertes Gesamtsystem noch nicht erreicht wurde — beides Herstellerangaben, die PromptQuorum nicht prüfen konnte.' },
+          { q: 'Was ist die günstigste zuverlässige Balkonkraftwerk-Option?', a: 'Das günstigste Komplettkit auf dieser Seite ist das 180-W-Kit von Bright Saver für 299 $ für Mitglieder der gemeinnützigen Mitgliedschaft (29 $ pro Jahr; 399 $ ohne), doch seine UL-1741-Zertifizierung ist eine Herstellerangabe, die PromptQuorum nicht prüfen konnte, und es wird in sieben Bundesstaaten geliefert. Der APsystems EZ1 als Einzelkomponente für 325 $ (kombiniert mit eigenen kompatiblen Panels) ist der andere Budget-Weg auf dieser Seite.' },
+          { q: 'Was ist das Balkonkraftwerk-Kit von Bright Saver, und wohin wird es geliefert?', a: 'Bright Saver ist eine gemeinnützige Organisation nach 501(c)(3), die ein 180-W-Kit (299 $ für Mitglieder, 399 $ ohne) und ein 360-W-Kit (432 $ für Mitglieder, 599 $ ohne) verkauft, dazu kommt ein Jahresbeitrag von 29 $; beide nutzen einen Hoymiles-HiFlow-Pro-LV-Mikrowechselrichter, und laut Anbieter sind die Mitgliederpreise zum Selbstkostenpreis angesetzt. Stand 2026-11-20 wird nach Colorado, Connecticut, Maryland, New Hampshire, New Jersey, Utah und Virginia geliefert, Kalifornien, Maine und Vermont sind als „bald verfügbar“ aufgeführt. Die Preise wurden am 2026-12-23 auf brightsaver.org gelesen; prüfen Sie vor dem Kauf die Regeln Ihres Bundesstaats.' },
           { q: 'Welches Balkonkraftwerk Set funktioniert am besten mit Home Assistant?', a: 'Kits, die auf dem APsystems EZ1-Mikrowechselrichter aufbauen, der eine native lokale API und eine offiziell anmutende Open-Source-Home-Assistant-Integration besitzt, die kein Cloud-Konto benötigt.' },
           { q: 'Steigen die Preise für Balkonkraftwerk Sets?', a: 'Nicht eindeutig. China hat die Umsatzsteuererstattung für PV-Komponentenexporte zum 1. April 2026 gestrichen, und die Großhandelspreise für Module sprangen zuvor an, doch der OPIS-Richtwert für chinesische TOPCon-Module sank zwischen dem 7. April und dem 22. September von etwa 0,119 $/W auf 0,108 $/W. Endkundenpreise für Kits wurden nicht Markt für Markt überprüft.' },
           { q: 'Kann ich einem reinen Panel-Kit später einen Akku hinzufügen?', a: 'Das hängt von der Kompatibilität Ihres Mikrowechselrichters und des Akkus ab — prüfen Sie die Erweiterungsoptionen des jeweiligen Produkts, bevor Sie davon ausgehen, dass ein reines Panel-Kit später mit Speicher aufgerüstet werden kann.' },
@@ -1710,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Beste Balkonkraftwerk Sets (2026): Komplette Steckersolar-Systeme im Vergleich',
       description: 'Die besten Balkonkraftwerk Sets für 2026 in den USA, verglichen nach Preis, Local-Control-Unterstützung und aktueller Verfügbarkeit je Bundesstaat — Preise mit Lesedatum und rechtliche Einschränkungen.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-23',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -1733,13 +1804,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      numberOfItems: 4,
+      numberOfItems: 5,
       inLanguage: 'de',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'APsystems EZ1-LV-NA 1080W Kit', description: 'Insgesamt am besten — 869 $, bundesweiter Versand, native lokale API.' },
         { '@type': 'ListItem', position: 2, name: 'APsystems EZ1 (Einzelkomponente)', description: 'Beste lokale Steuerung und Budgetoption — 325 $, native lokale API.' },
         { '@type': 'ListItem', position: 3, name: 'EcoFlow STREAM Ultra', description: 'Beste Option mit Speicher — 1.399 $ gelistet, 1,92–11,52 kWh, laut EcoFlows US-Seite nicht lieferbar (2026-11-20).' },
         { '@type': 'ListItem', position: 4, name: 'BigBlue POWAFREE H1', description: 'Alternative Speicheroption; Preis und Verfügbarkeit je Bundesstaat ungeprüft.' },
+        { '@type': 'ListItem', position: 5, name: 'Bright Saver Balcony Solar Kits (180 W, 360 W)', description: 'Günstigstes Komplettkit auf dieser Seite — 299 $ (180 W) und 432 $ (360 W) für Mitglieder mit 29 $ Jahresbeitrag; Lieferung in 7 Bundesstaaten.' },
       ],
     },
   },
