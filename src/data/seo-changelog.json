@@ -137539,7 +137539,7 @@
       {
         "field": "es.metaDescription",
         "old": "Los LLMs locales cuestan $0/token tras el hardware; las APIs cloud, $0.15–$60/1M tokens. Comparación 2026 de privacidad, costo, velocidad y calidad.",
-        "new": "¿LLM local o API en la nube? Compara costo, privacidad, velocidad y calidad en 8 factores, con precios de proveedores y pruebas de velocidad de 2026."
+        "new": "¿LLM local o API en la nube? Compara costo, privacidad, velocidad y calidad en 8 factores, con precios de proveedores y pruebas de la comunidad de 2026."
       },
       {
         "field": "ar.title",
@@ -137554,7 +137554,7 @@
       {
         "field": "ar.metaDescription",
         "old": "⁨LLM⁩ المحلية تكلّف ⁨0⁩$/رمز بعد العتاد؛ ⁨API⁩ السحابية بين ⁨0.15⁩$ و⁨60⁩$/مليون رمز. مقارنة ⁨2026⁩ عبر ⁨8⁩ عوامل: الخصوصية والتكلفة والسرعة والجودة.",
-        "new": "LLM محلي أم API سحابي؟ قارن التكلفة والخصوصية والسرعة والجودة في 8 عوامل، مع أسعار المزوّدين واختبارات سرعة من 2026."
+        "new": "LLM محلي أم API سحابي؟ قارن التكلفة والخصوصية والسرعة والجودة في 8 عوامل، مع أسعار المزوّدين واختبارات سرعة من المجتمع لعام 2026."
       },
       {
         "field": "pt.title",
@@ -137569,7 +137569,7 @@
       {
         "field": "pt.metaDescription",
         "old": "LLMs locais custam $0/token após o hardware; APIs na nuvem custam $0,15–$60/1M tokens. Comparação 2026 de privacidade, custo, velocidade e qualidade.",
-        "new": "LLM local ou API na nuvem? Compare custo, privacidade, velocidade e qualidade em 8 fatores, com preços de provedores e testes de velocidade de 2026."
+        "new": "LLM local ou API na nuvem? Compare custo, privacidade, velocidade e qualidade em 8 fatores, com preços de provedores e testes da comunidade de 2026."
       },
       {
         "field": "de.seoTitle",
@@ -137579,7 +137579,7 @@
       {
         "field": "de.metaDescription",
         "old": "Lokale LLMs kosten $0/Token nach Hardware; Cloud-APIs $0,15-$60/1 Mio. Tokens. 2026-Vergleich über 8 Faktoren: Datenschutz, Kosten, Qualität.",
-        "new": "Lokales LLM oder Cloud-API? Vergleich von Kosten, Datenschutz, Geschwindigkeit und Qualität in 8 Faktoren, mit Anbieterpreisen und Tempotests 2026."
+        "new": "Lokales LLM oder Cloud-API? Vergleich von Kosten, Datenschutz, Tempo und Qualität in 8 Faktoren, mit Anbieterpreisen und Community-Tempotests 2026."
       },
       {
         "field": "fr.title",
@@ -137594,7 +137594,7 @@
       {
         "field": "fr.metaDescription",
         "old": "LLMs locaux : $0/token après le matériel ; APIs cloud : $0,15-$60/1M tokens. Comparaison 2026 : confidentialité, coûts, qualité sur 8 facteurs.",
-        "new": "LLM local ou API cloud ? Comparaison des coûts, de la confidentialité, de la vitesse et de la qualité sur 8 facteurs, avec tarifs et tests datés de 2026."
+        "new": "LLM local ou API cloud ? Comparez coûts, confidentialité, vitesse et qualité sur 8 facteurs, avec tarifs des fournisseurs et tests communautaires de 2026."
       },
       {
         "field": "ja.seoTitle",
