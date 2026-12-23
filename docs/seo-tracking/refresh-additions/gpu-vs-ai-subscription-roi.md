@@ -1,0 +1,695 @@
+
+## 2026-12-23 (vs origin/main)
+- GPU vs ChatGPT Plus 2026: Break-Even Takes About 3 Years
+- According to BuySellRAM asking prices read on 23 December 2026, a new 16 GB RTX 5060 Ti costs about $775. Against ChatGPT Plus ($240/year) that card breaks even after roughly 39-40 months. Against a $100 plan ($1,200/year), a heavy user can save up to about $4,800 over 5 years if a local model is go
+- A new RTX 5060 Ti 16 GB (about $775) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months. Break-even tables for Plus and a $100 plan.
+- **PromptQuorum calculated from prices read on 23 December 2026: a new 16 GB RTX 5060 Ti (about $775, BuySellRAM asking price) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months, and a used RTX 4090 against a $100 plan in about 29 months.**
+- A new RTX 5060 Ti 16 GB (about $775, BuySellRAM asking price read on 23 December 2026) breaks even against ChatGPT Plus ($240/year) in roughly 39-40 months, and a heavy user can save up to about $4,800 over five years against a $100 plan if a local model is good enough for the work.
+- GPU purchase: RTX 5060 Ti 16 GB (about $775 new, lowest new asking price in BuySellRAM data collected 10-11 December 2026; read on 23 December 2026) plus about $10-20/year electricity at 5-10 hours a week.
+- ChatGPT Plus: $240/year ($20/month, per OpenAI\'s Plus help page read on 23 December 2026; OpenAI lists no annual billing). A $100 plan: $1,200/year (US list price reported by Omni Calculator for 1 November 2026; OpenAI\'s pricing page read from an EU location showed euro prices only).
+- Breakeven with Plus: about 39-40 months for a $775 GPU. Breakeven with a $100 plan: about 29 months for a used RTX 4090 at the $2,860 median sold price (purchase price only).
+- 5-year cost at 5 hrs/week: GPU $824 (incl. power) vs ChatGPT Plus $1,200 = $376 difference.
+- 5-year cost at 10 hrs/week: GPU $874 vs ChatGPT Plus $1,200 = $326 difference.
+- 5-year cost at 40 hrs/week: GPU $1,170 vs a $100 plan ($6,000) = $4,830 difference, only if a local model meets your needs.
+- **GPU upfront cost:** about $775 (RTX 5060 Ti 16 GB new, lowest new asking price per BuySellRAM, collected 10-11 December 2026; NVIDIA launch MSRP $429) to $2,575-3,010 (RTX 4090 used, sold listings through October 2026, InsiderLLM tracker page dated 27 November 2026)
+- **GPU annual operating cost:** about $10-20/year electricity at 5-10 hours a week and $0.19/kWh (GPU only, illustrative)
+- **Subscription cost:** $240/year ($20/month) for ChatGPT Plus; Claude Pro is $20/month billed monthly or $17/month billed annually ($200 up front), per [claude.com/pricing](https://claude.com/pricing) read on 23 December 2026
+- **Breakeven point:** about 39-40 months for a $775 GPU vs ChatGPT Plus; about 29 months for a used RTX 4090 vs a $100 plan
+- **5-year totals (5 hrs/week):** GPU $824 vs ChatGPT Plus $1,200, excluding resale value
+- **ChatGPT price points used on this page (US list prices; OpenAI\'s pricing page read on 23 December 2026 from an EU location showed euro prices only, so the dollar amounts below come from OpenAI\'s Plus help page and secondary reports):**
+- OpenAI Plus help page; no annual billing
+- USD per Omni Calculator; OpenAI lists €103
+- USD per MindStudio; OpenAI lists €229
+- A $100 plan costs $1,200/year and is the figure used for the heavy-user comparison on this page. OpenAI\'s Pro help page, read on 23 December 2026, lists the Pro tiers in euros and describes them as billed monthly. Usage limits differ by tier and change over time; check the vendor page.
+- According to [claude.com/pricing](https://claude.com/pricing) (read on 23 December 2026), Claude Pro is $20/month billed monthly or $17/month billed annually ($200 up front), and Claude Max is $100/month with "5x Pro usage". Compare on the same terms. OpenAI\'s pricing page also lists a cheaper Go t
+- **RTX 5060 Ti 16 GB new: about $775 (lowest new asking price, BuySellRAM, collected 10-11 December 2026; retail new $840, used $725), runs models up to about 14B comfortably**
+- **RTX 3090 used (24 GB): $1,500-1,725 sold (median $1,650, 225 eBay US sold listings, 13-23 November 2026, per InsiderLLM, read on 23 December 2026), runs ~32B-class models at Q4**
+- **RTX 4090 used (24 GB): $2,575-3,010 sold through October 2026 (InsiderLLM tracker, page dated 27 November 2026); BuySellRAM\'s lowest used asking price on 10-11 December 2026 was $2,789.99. Runs ~32B-class models at Q4**
+- **RTX 5090 new (32 GB): sources differ widely. InsiderLLM (page dated 27 November 2026) lists about $4,500-4,700 at most retailers; BuySellRAM asking prices on 10-11 December 2026 were $5,900 (used) to $7,099.99 (retail new). NVIDIA launch MSRP $1,999. Runs ~32B-class models at Q5-Q6**
+- **Annual operating cost:** about $10-20/year electricity at 5-10 hours a week and $0.19/kWh. EIA reported a US residential average of 18.64 cents/kWh for October 2026 (preliminary, released 22 December 2026). Use your own local rate.
+- **RTX 5060 Ti ($775) vs ChatGPT Plus ($240/year): $775 / $240 = 3.2 years (about 39 months) on purchase price, about 40 months with about $10/year of electricity (5 hours a week). At BuySellRAM\'s used asking price of $725 it is about 36-37 months, at the $840 retail price about 42-43 months.**
+- Against a $100 plan ($1,200/year): a used RTX 4090 at the $2,860 median sold price breaks even in about 29 months on purchase price alone (about 26-30 months across the $2,575-3,010 range). A used RTX 3090 at the $1,650 median sold price breaks even in about 16-17 months (about 15-17 months across $
+- A new RTX 5090 breaks even against a $100 plan in about 45-47 months at InsiderLLM\'s $4,500-4,700, and in about 59-71 months at BuySellRAM\'s $5,900-7,100 asking prices, on purchase price alone.
+- **Light user (2 hrs/week):** GPU $775 + $20 power = $795 vs ChatGPT Plus $1,200. A free tier may be enough, in which case the subscription costs $0.
+- **Casual user (5 hrs/week):** GPU $775 + $49 power = $824 vs ChatGPT Plus $1,200. The GPU is $376 cheaper.
+- **Regular user (10 hrs/week):** GPU $775 + $99 power = $874 vs ChatGPT Plus $1,200. The GPU is $326 cheaper.
+- **Power user (20 hrs/week):** GPU $775 + $198 power = $973 vs ChatGPT Plus $1,200. The GPU is $227 cheaper.
+- **Heavy user (40+ hrs/week):** GPU $775 + $395 power = $1,170. If you would otherwise need a $100 plan ($1,200/year × 5 = $6,000), the GPU is $4,830 cheaper, but only if a local model meets your needs.
+- Power is estimated at about 200 W for the GPU under load: 0.2 kW × $0.19/kWh = $0.038 per hour, so about $1.98/year per weekly hour of use (× 52 weeks; for example 5 hrs/week ≈ $10/year, 40 hrs/week ≈ $79/year). Five-year power = hours per week × $1.98 × 5 (illustrative; your GPU load and tariff var
+- **GPU hidden costs:** setup and troubleshooting time, electricity, possible cooling or power-supply upgrades, and replacement after several years. A Danawa community test of a small local model against ChatGPT Plus (read on 23 December 2026) found faster local answers but more corrections in transla
+- **Electricity prices:** the $10-20/year operating cost assumes $0.19/kWh, rounded from the EIA US residential average of 18.64 cents for October 2026. Many countries in Europe and Asia have higher residential rates, which lengthens the breakeven; use your own tariff. For US reference data, see the [
+- At twice the rate used here (about $0.38/kWh), a $10/year electricity cost (5 hours a week) becomes about $20/year, which moves the Plus breakeven from about 40 to about 42 months. Use your own tariff.
+- Yes. Used RTX 4090 sold listings were $2,575-3,010 in the InsiderLLM tracker (page dated 27 November 2026, sold listings through October 2026), and BuySellRAM\'s RTX 5060 Ti 16 GB asking price was about $775 new on 10-11 December 2026 against a $429 launch MSRP. Payback therefore depends heavily on 
+- Should I buy a $100 ChatGPT plan instead of a GPU?
+- A $100 plan costs $1,200/year, so a used RTX 4090 (median sold price $2,860) pays back against it in about 29 months on purchase price alone. A single 24 GB card cannot hold a 70B model at Q4 (about 43 GB), so this assumes a model up to about 32B. If you need the strongest cloud model and no hardwar
+- According to [apple.com/mac-mini](https://www.apple.com/mac-mini/) (read on 23 December 2026), the Mac mini now comes with the M6 (up to 32 GB unified memory) and the M5 Pro (up to 64 GB); the page listed no starting price. This page does not include independent tok/sec benchmarks or prices for the 
+- Should I count my whole subscription bill or only the part a local model can replace?
+- Count only the part you would actually cancel. ZimaSpace\'s home AI server guide (read on 23 December 2026) gives the example of $263 a month in subscriptions of which about $120 a month could realistically move to local models, and argues the return should be calculated on the $120. Apply the same 
+- Does a cheaper plan or a free tier change the answer?
+- Yes. OpenAI\'s pricing page, read on 23 December 2026 from an EU location, lists a Go tier at €8 a month ("may include ads") and a free tier. Against a cheaper plan the same card takes much longer to pay back, and a free tier costs nothing, so a GPU cannot pay back against it on cost alone. The case
+- Assuming electricity is negligible. A 100 W draw 24/7 is about $166/year at $0.19/kWh.
+- [EIA: Electric Power Monthly, Table 5.6.A average retail price of electricity](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- US residential 18.64 cents/kWh for October 2026 (preliminary, released 22 December 2026), read on 23 December 2026.
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- RTX 4090 sold-listing range through October 2026 and RTX 5090 retail range; page page dated 27 November 2026, read on 23 December 2026.
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- used RTX 3090 sold-listing range (page dated 23 November 2026) and the ~100 W system overhead, read on 23 December 2026.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- RTX 5060 Ti 16 GB, RTX 4090 and RTX 5090 asking prices collected 10-11 December 2026 (asking prices, not completed sales), read on 23 December 2026.
+- [OpenAI: ChatGPT pricing](https://chatgpt.com/pricing) -- read on 23 December 2026 from an EU location (euro prices).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- $20/month, read on 23 December 2026.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100 at €103 and Pro 200 at €229 per month, billed monthly; read on 23 December 2026.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- US list prices for ChatGPT Pro at $100 dated 1 November 2026, read on 23 December 2026.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- $100, $200 and $500 monthly tiers, read on 23 December 2026.
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- the replaceable-spend example, read on 23 December 2026 (Korean edition).
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- local vs ChatGPT Plus test, read on 23 December 2026.
+- [Anthropic: Claude plans and pricing](https://claude.com/pricing) -- read on 23 December 2026.
+- [Ollama: llama3.3 model library](https://ollama.com/library/llama3.3) -- 70B download size 43 GB, read on 23 December 2026.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- M6 and M5 Pro options, read on 23 December 2026.
+- A new RTX 5060 Ti 16 GB (about $775) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months. Break-even tables for Plus and a $100 plan.
+- At twice the rate used here (about $0.38/kWh), a $10/year electricity cost (5 hours a week) becomes about $20/year, which moves the Plus breakeven from about 40 to about 42 months. Use your own tariff.
+- Yes. Used RTX 4090 sold listings were $2,575-3,010 in the InsiderLLM tracker (page dated 27 November 2026, sold listings through October 2026), and BuySellRAM\'s RTX 5060 Ti 16 GB asking price was about $775 new on 10-11 December 2026 against a $429 launch MSRP. Payback therefore depends heavily on 
+- Should I buy a $100 ChatGPT plan instead of a GPU?
+- A $100 plan costs $1,200/year, so a used RTX 4090 (median sold price $2,860) pays back against it in about 29 months on purchase price alone. A single 24 GB card cannot hold a 70B model at Q4 (about 43 GB), so this assumes a model up to about 32B. If you need the strongest cloud model and no hardwar
+- According to apple.com/mac-mini (read on 23 December 2026), the Mac mini now comes with the M6 (up to 32 GB unified memory) and the M5 Pro (up to 64 GB); the page listed no starting price. This page does not include independent tok/sec benchmarks or prices for the new chips. By memory alone: a 64 GB
+- Should I count my whole subscription bill or only the part a local model can replace?
+- Count only the part you would actually cancel. ZimaSpace\'s home AI server guide (read on 23 December 2026) gives the example of $263 a month in subscriptions of which about $120 a month could realistically move to local models, and argues the return should be calculated on the $120. Apply the same 
+- Does a cheaper plan or a free tier change the answer?
+- Yes. OpenAI\'s pricing page, read on 23 December 2026 from an EU location, lists a Go tier at €8 a month ("may include ads") and a free tier. Against a cheaper plan the same card takes much longer to pay back, and a free tier costs nothing, so a GPU cannot pay back against it on cost alone. The case
+- GPU $795 total vs ChatGPT Plus $1,200. A free tier may be enough for light use.
+- GPU $824 total vs ChatGPT Plus $1,200. GPU is $376 cheaper. Breakeven: about 39-40 months.
+- GPU $874 total vs ChatGPT Plus $1,200. GPU is $326 cheaper.
+- GPU $973 total vs ChatGPT Plus $1,200. GPU is $227 cheaper.
+- GPU $1,170 vs a $100 plan ($6,000 over 5 years). GPU is $4,830 cheaper if a local model meets your needs.
+- GPU vs ChatGPT Plus 2026: equilibrio en unos 3 años
+- Según los precios de oferta de BuySellRAM leídos el 23 de diciembre de 2026, una RTX 5060 Ti de 16 GB nueva cuesta unos $775. Frente a ChatGPT Plus ($240/año), esa tarjeta alcanza el punto de equilibrio en unos 39-40 meses. Frente a un plan de $100 ($1,200/año), un usuario intensivo puede ahorrar ha
+- Una RTX 5060 Ti de 16 GB (unos $775) iguala a ChatGPT Plus ($240/año) en 39-40 meses. Tablas de equilibrio frente a Plus y a un plan de $100 en USD.
+- **PromptQuorum calculó con precios leídos el 23 de diciembre de 2026: una RTX 5060 Ti de 16 GB nueva (unos $775, precio de oferta de BuySellRAM) alcanza el punto de equilibrio con ChatGPT Plus ($240/año) en unos 39-40 meses.**
+- Una RTX 5060 Ti de 16 GB nueva (unos $775, precio de oferta de BuySellRAM leído el 23 de diciembre de 2026) alcanza el punto de equilibrio frente a ChatGPT Plus ($240/año) en unos 39-40 meses, y un usuario intensivo puede ahorrar hasta unos $4,800 en cinco años frente a un plan de $100 si un modelo 
+- Compra de GPU: RTX 5060 Ti de 16 GB (unos $775 nueva, precio de oferta nuevo más bajo en los datos de BuySellRAM recogidos el 10-11 de diciembre de 2026; leídos el 23 de diciembre de 2026) más unos $10-20/año de electricidad con 5-10 horas a la semana.
+- ChatGPT Plus: $240/año ($20/mes, según la página de ayuda de Plus de OpenAI leída el 23 de diciembre de 2026; OpenAI no ofrece facturación anual). Un plan de $100: $1,200/año (precio de lista en EE. UU. que Omni Calculator indica para el 1 de noviembre de 2026; la página de precios de OpenAI, leída 
+- Punto de equilibrio con Plus: unos 39-40 meses para una GPU de $775. Con un plan de $100: unos 29 meses para una RTX 4090 usada al precio medio de venta de $2,860 (solo precio de compra).
+- Coste a 5 años con 5 h/semana: GPU $824 (con electricidad) vs ChatGPT Plus $1,200 = $376 de diferencia.
+- Coste a 5 años con 10 h/semana: GPU $874 vs ChatGPT Plus $1,200 = $326 de diferencia.
+- Coste a 5 años con 40 h/semana: GPU $1,170 vs un plan de $100 ($6,000) = $4,830 de diferencia, solo si un modelo local cubre tus necesidades.
+- **Coste inicial de la GPU:** unos $775 (RTX 5060 Ti de 16 GB nueva, precio de oferta nuevo más bajo según BuySellRAM, recogido el 10-11 de diciembre de 2026; PVPR de lanzamiento de NVIDIA $429) hasta $2,575-3,010 (RTX 4090 usada, ventas realizadas a octubre de 2026, seguimiento de InsiderLLM actuali
+- **Coste anual de funcionamiento:** unos $10-20/año de electricidad con 5-10 horas a la semana y $0.19/kWh (solo la GPU, orientativo)
+- **Coste de la suscripción:** $240/año ($20/mes) para ChatGPT Plus; Claude Pro cuesta $20/mes con facturación mensual o $17/mes con facturación anual ($200 por adelantado), según [claude.com/pricing](https://claude.com/pricing) leído el 23 de diciembre de 2026
+- **Punto de equilibrio:** unos 39-40 meses para una GPU de $775 frente a ChatGPT Plus; unos 29 meses para una RTX 4090 usada frente a un plan de $100
+- **Totales a 5 años (5 h/semana):** GPU $824 vs ChatGPT Plus $1,200, sin contar el valor de reventa
+- **Precios de ChatGPT usados en esta página (precios de lista en EE. UU.; la página de precios de OpenAI, leída el 23 de diciembre de 2026 desde una ubicación de la UE, mostraba solo precios en euros, así que los importes en dólares proceden de la página de ayuda de Plus de OpenAI y de informes secun
+- Ayuda de Plus de OpenAI; sin pago anual
+- USD según Omni Calculator; OpenAI indica 103 €
+- USD según MindStudio; OpenAI indica 229 €
+- Un plan de $100 cuesta $1,200/año y es la cifra que se usa en la comparación para usuarios intensivos. La página de ayuda de Pro de OpenAI, leída el 23 de diciembre de 2026, indica los planes Pro en euros y los describe como facturados mensualmente. Los límites de uso varían según el plan y cambian 
+- Según [claude.com/pricing](https://claude.com/pricing) (leído el 23 de diciembre de 2026), Claude Pro cuesta $20/mes con facturación mensual o $17/mes con facturación anual ($200 por adelantado), y Claude Max cuesta $100/mes con "5x Pro usage". Compáralo en las mismas condiciones. La página de preci
+- **RTX 5060 Ti de 16 GB nueva: unos $775 (precio de oferta nuevo más bajo, BuySellRAM, recogido el 10-11 de diciembre de 2026; venta minorista nueva $840, usada $725), ejecuta cómodamente modelos de hasta unos 14B**
+- **RTX 3090 usada (24 GB): $1,500-1,725 en ventas realizadas (mediana $1,650, 225 anuncios vendidos en eBay EE. UU., 13-23 de noviembre de 2026, según InsiderLLM, leído el 23 de diciembre de 2026), ejecuta modelos de clase ~32B en Q4**
+- **RTX 4090 usada (24 GB): $2,575-3,010 en ventas realizadas a octubre de 2026 (seguimiento de InsiderLLM, actualizado el 27 de noviembre de 2026); el precio de oferta usado más bajo de BuySellRAM el 10-11 de diciembre de 2026 fue $2,789.99. Ejecuta modelos de clase ~32B en Q4**
+- **RTX 5090 nueva (32 GB): las fuentes difieren mucho. InsiderLLM (actualizado el 27 de noviembre de 2026) indica unos $4,500-4,700 en la mayoría de tiendas; los precios de oferta de BuySellRAM del 10-11 de diciembre de 2026 iban de $5,900 (usada) a $7,099.99 (tienda, nueva). PVPR de lanzamiento de N
+- **Coste anual de funcionamiento:** unos $10-20/año de electricidad con 5-10 horas a la semana y $0.19/kWh. La EIA indicó una media residencial de EE. UU. de 18.64 centavos/kWh para octubre de 2026 (preliminar, publicada el 22 de diciembre de 2026). Usa tu tarifa local.
+- **RTX 5060 Ti ($775) vs ChatGPT Plus ($240/año): $775 / $240 = 3.2 años (unos 39 meses) solo con el precio de compra, unos 40 meses con unos $10/año de electricidad (5 horas a la semana). Con el precio de oferta usado de BuySellRAM ($725) son unos 36-37 meses; con el precio de tienda ($840), unos 42
+- Frente a un plan de $100 ($1,200/año): una RTX 4090 usada al precio medio de venta de $2,860 se amortiza en unos 29 meses solo con el precio de compra (unos 26-30 meses en el rango de $2,575-3,010). Una RTX 3090 usada al precio medio de venta de $1,650 se amortiza en unos 16-17 meses (unos 15-17 mes
+- Una RTX 5090 nueva se amortiza frente a un plan de $100 en unos 45-47 meses con los $4,500-4,700 de InsiderLLM, y en unos 59-71 meses con los precios de oferta de BuySellRAM de $5,900-7,100, solo con el precio de compra.
+- **Usuario ligero (2 h/semana):** GPU $775 + $20 de electricidad = $795 vs ChatGPT Plus $1,200. Un plan gratuito puede bastar; en ese caso la suscripción cuesta $0.
+- **Usuario ocasional (5 h/semana):** GPU $775 + $49 de electricidad = $824 vs ChatGPT Plus $1,200. La GPU es $376 más barata.
+- **Usuario regular (10 h/semana):** GPU $775 + $99 de electricidad = $874 vs ChatGPT Plus $1,200. La GPU es $326 más barata.
+- **Usuario avanzado (20 h/semana):** GPU $775 + $198 de electricidad = $973 vs ChatGPT Plus $1,200. La GPU es $227 más barata.
+- **Usuario intensivo (40+ h/semana):** GPU $775 + $395 de electricidad = $1,170. Si de otro modo necesitarías un plan de $100 ($1,200/año × 5 = $6,000), la GPU es $4,830 más barata, pero solo si un modelo local cubre tus necesidades.
+- La electricidad de la GPU se estima en unos 200 W bajo carga: 0.2 kW × $0.19/kWh = $0.038 por hora, es decir, unos $1.98/año por cada hora semanal de uso (× 52 semanas; por ejemplo, 5 h/semana ≈ $10/año, 40 h/semana ≈ $79/año). La electricidad a 5 años = horas/semana × $1.98 × 5 (orientativo; la car
+- **Costes ocultos de la GPU:** tiempo de configuración y resolución de problemas, electricidad, posibles mejoras de refrigeración o fuente de alimentación y sustitución tras varios años. Una prueba de la comunidad Danawa con un modelo local pequeño frente a ChatGPT Plus (leída el 23 de diciembre de 2
+- **Precios de electricidad:** el coste de funcionamiento de $10-20/año supone $0.19/kWh, redondeado de la media residencial de EE. UU. de la EIA de 18.64 centavos en octubre de 2026. Muchos países de Europa y Asia tienen tarifas residenciales más altas, lo que alarga el punto de equilibrio; usa tu pr
+- Al doble de la tarifa usada aquí (unos $0.38/kWh), un coste de $10/año (5 horas a la semana) pasa a ser de unos $20/año, lo que mueve el punto de equilibrio con Plus de unos 40 a unos 42 meses. Usa tu propia tarifa.
+- Sí. Las ventas realizadas de RTX 4090 usadas estuvieron en $2,575-3,010 en el seguimiento de InsiderLLM (actualizado el 27 de noviembre de 2026, ventas a octubre de 2026), y el precio de oferta de la RTX 5060 Ti de 16 GB en BuySellRAM era de unos $775 nueva el 10-11 de diciembre de 2026, frente a un
+- ¿Debería comprar un plan de ChatGPT de $100 en lugar de una GPU?
+- Un plan de $100 cuesta $1,200/año, así que una RTX 4090 usada (precio medio de venta $2,860) se amortiza frente a él en unos 29 meses solo con el precio de compra. Una sola tarjeta de 24 GB no cabe un modelo de 70B en Q4 (unos 43 GB), así que esto supone un modelo de hasta unos 32B. Si necesitas el 
+- Según [apple.com/mac-mini](https://www.apple.com/mac-mini/) (leído el 23 de diciembre de 2026), el Mac mini se ofrece ahora con el M6 (hasta 32 GB de memoria unificada) y el M5 Pro (hasta 64 GB); la página no mostraba un precio inicial. Esta página no incluye benchmarks independientes de tok/s ni pr
+- ¿Debo contar toda mi factura de suscripciones o solo la parte que un modelo local puede sustituir?
+- Cuenta solo la parte que realmente cancelarías. La guía de servidores de IA domésticos de ZimaSpace (leída el 23 de diciembre de 2026) pone el ejemplo de $263 al mes en suscripciones, de los cuales unos $120 al mes podrían pasar de forma realista a modelos locales, y defiende calcular el retorno sob
+- ¿Cambia la respuesta un plan más barato o un plan gratuito?
+- Sí. La página de precios de OpenAI, leída el 23 de diciembre de 2026 desde una ubicación de la UE, muestra un plan Go a 8 € al mes ("may include ads") y un plan gratuito. Frente a un plan más barato la misma tarjeta tarda mucho más en amortizarse, y un plan gratuito no cuesta nada, así que una GPU n
+- Suponer que la electricidad es despreciable. Un consumo de 100 W las 24 h son unos $166/año a $0.19/kWh.
+- [EIA: Electric Power Monthly, tabla 5.6.A de precio medio minorista de la electricidad](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- residencial de EE. UU. 18.64 centavos/kWh en octubre de 2026 (preliminar, publicado el 22 de diciembre de 2026), leído el 23 de dicie
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- rango de ventas realizadas de RTX 4090 a octubre de 2026 y rango de tienda de RTX 5090; página actualizada el 27 de noviembre de 2026, leída el 23 de diciembre de 2026.
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- rango de ventas realizadas de RTX 3090 usada (actualizado el 23 de noviembre de 2026) y unos 100 W de consumo del resto del equipo, leído el 23 de diciembre de 2026.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- precios de oferta de RTX 5060 Ti de 16 GB, RTX 4090 y RTX 5090 recogidos el 10-11 de diciembre de 2026 (precios de oferta, no ventas realizadas), leídos el 23 de diciembre de 2026.
+- [OpenAI: precios de ChatGPT](https://chatgpt.com/pricing) -- leído el 23 de diciembre de 2026 desde una ubicación de la UE (precios en euros).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- $20/mes, leído el 23 de diciembre de 2026.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100 a 103 € y Pro 200 a 229 € al mes, facturación mensual; leído el 23 de diciembre de 2026.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- precios de lista en EE. UU. de ChatGPT Pro a $100 a 1 de noviembre de 2026, leído el 23 de diciembre de 2026.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- planes mensuales de $100, $200 y $500, leído el 23 de diciembre de 2026.
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- el ejemplo del gasto sustituible, leído el 23 de diciembre de 2026 (edición coreana).
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- prueba de modelo local frente a ChatGPT Plus, leída el 23 de diciembre de 2026.
+- [Anthropic: planes y precios de Claude](https://claude.com/pricing) -- leído el 23 de diciembre de 2026.
+- [Ollama: biblioteca del modelo llama3.3](https://ollama.com/library/llama3.3) -- tamaño de descarga de 70B: 43 GB, leído el 23 de diciembre de 2026.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- opciones M6 y M5 Pro, leído el 23 de diciembre de 2026.
+- Una RTX 5060 Ti de 16 GB (unos $775) iguala a ChatGPT Plus ($240/año) en 39-40 meses. Tablas de equilibrio frente a Plus y a un plan de $100 en USD.
+- Al doble de la tarifa usada aquí (unos $0.38/kWh), un coste de $10/año (5 horas a la semana) pasa a ser de unos $20/año, lo que mueve el punto de equilibrio con Plus de unos 40 a unos 42 meses. Usa tu propia tarifa.
+- Sí. Las ventas realizadas de RTX 4090 usadas estuvieron en $2,575-3,010 en el seguimiento de InsiderLLM (actualizado el 27 de noviembre de 2026, ventas a octubre de 2026), y el precio de oferta de la RTX 5060 Ti de 16 GB en BuySellRAM era de unos $775 nueva el 10-11 de diciembre de 2026, frente a un
+- ¿Debería comprar un plan de ChatGPT de $100 en lugar de una GPU?
+- Un plan de $100 cuesta $1,200/año, así que una RTX 4090 usada (precio medio de venta $2,860) se amortiza frente a él en unos 29 meses solo con el precio de compra. Una sola tarjeta de 24 GB no cabe un modelo de 70B en Q4 (unos 43 GB), así que esto supone un modelo de hasta unos 32B. Si necesitas el 
+- Según apple.com/mac-mini (leído el 23 de diciembre de 2026), el Mac mini se ofrece ahora con el M6 (hasta 32 GB de memoria unificada) y el M5 Pro (hasta 64 GB); la página no mostraba un precio inicial. Esta página no incluye benchmarks independientes de tok/s ni precios de los nuevos chips. Solo por
+- ¿Debo contar toda mi factura de suscripciones o solo la parte que un modelo local puede sustituir?
+- Cuenta solo la parte que realmente cancelarías. La guía de servidores de IA domésticos de ZimaSpace (leída el 23 de diciembre de 2026) pone el ejemplo de $263 al mes en suscripciones, de los cuales unos $120 al mes podrían pasar de forma realista a modelos locales, y defiende calcular el retorno sob
+- ¿Cambia la respuesta un plan más barato o un plan gratuito?
+- Sí. La página de precios de OpenAI, leída el 23 de diciembre de 2026 desde una ubicación de la UE, muestra un plan Go a 8 € al mes ("may include ads") y un plan gratuito. Frente a un plan más barato la misma tarjeta tarda mucho más en amortizarse, y un plan gratuito no cuesta nada, así que una GPU n
+- GPU $795 en total vs ChatGPT Plus $1,200. Un plan gratuito puede bastar para un uso ligero.
+- GPU $824 en total vs ChatGPT Plus $1,200. La GPU es $376 más barata. Punto de equilibrio: unos 39-40 meses.
+- GPU $874 en total vs ChatGPT Plus $1,200. La GPU es $326 más barata.
+- GPU $973 en total vs ChatGPT Plus $1,200. La GPU es $227 más barata.
+- GPU $1,170 vs un plan de $100 ($6,000 en 5 años). La GPU es $4,830 más barata si un modelo local cubre tus necesidades.
+- GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو 3 سنوات
+- وفق أسعار العرض لدى BuySellRAM التي قُرئت في 23 ديسمبر 2026، تبلغ كلفة بطاقة RTX 5060 Ti جديدة بسعة 16 GB نحو $775. وبالمقارنة مع ChatGPT Plus ($240/year) تصل هذه البطاقة إلى نقطة التعادل خلال نحو 39 إلى 40 شهرًا. وبالمقارنة مع خطة بسعر $100 ($1,200/year) يمكن للمستخدم المكثّف توفير ما يصل إلى نحو $
+- RTX 5060 Ti بسعة 16 GB (نحو $775) تتعادل مع ChatGPT Plus ($240/year) خلال 39 إلى 40 شهرًا. جداول التعادل مقابل Plus وخطة $100 بالدولار.
+- **حسبت PromptQuorum من أسعار قُرئت في 23 ديسمبر 2026: تصل بطاقة RTX 5060 Ti جديدة بسعة 16 GB (نحو $775، سعر العرض لدى BuySellRAM) إلى التعادل مع ChatGPT Plus ($240/year) خلال نحو 39 إلى 40 شهرًا، وبطاقة RTX 4090 مستعملة مقابل خطة $100 خلال نحو 29 شهرًا.**
+- تصل بطاقة RTX 5060 Ti جديدة بسعة 16 GB (نحو $775، سعر العرض لدى BuySellRAM الذي قُرئ في 23 ديسمبر 2026) إلى نقطة التعادل مع ChatGPT Plus ($240/year) خلال نحو 39 إلى 40 شهرًا، ويمكن للمستخدم المكثّف توفير ما يصل إلى نحو $4,800 خلال خمس سنوات مقابل خطة بسعر $100 إذا كان النموذج المحلي كافيًا لعمله.
+- شراء GPU: بطاقة RTX 5060 Ti بسعة 16 GB (نحو $775 جديدة، أدنى سعر عرض للجديد في بيانات BuySellRAM التي جُمعت في 10-11 ديسمبر 2026 وقُرئت في 23 ديسمبر 2026) إضافة إلى نحو $10-20 سنويًا للكهرباء عند 5 إلى 10 ساعات أسبوعيًا.
+- ChatGPT Plus: $240/year ($20/month، وفق صفحة مساعدة Plus لدى OpenAI التي قُرئت في 23 ديسمبر 2026؛ ولا تعرض OpenAI دفعًا سنويًا). خطة بسعر $100: $1,200/year (سعر القائمة الأمريكي كما أورده Omni Calculator ليوم 1 نوفمبر 2026؛ أما صفحة أسعار OpenAI التي قُرئت من موقع في الاتحاد الأوروبي فعرضت أسعارًا ب
+- التعادل مع Plus: نحو 39 إلى 40 شهرًا لبطاقة بسعر $775. التعادل مع خطة $100: نحو 29 شهرًا لبطاقة RTX 4090 مستعملة بسعر البيع الوسيط $2,860 (سعر الشراء فقط).
+- التكلفة على 5 سنوات عند 5 ساعات أسبوعيًا: GPU $824 (شاملة الكهرباء) مقابل ChatGPT Plus $1,200 = فرق $376.
+- التكلفة على 5 سنوات عند 10 ساعات أسبوعيًا: GPU $874 مقابل ChatGPT Plus $1,200 = فرق $326.
+- التكلفة على 5 سنوات عند 40 ساعة أسبوعيًا: GPU $1,170 مقابل خطة $100 ($6,000) = فرق $4,830، فقط إذا لبّى نموذج محلي احتياجك.
+- **التكلفة الأولية لـ GPU:** نحو $775 (RTX 5060 Ti بسعة 16 GB جديدة، أدنى سعر عرض للجديد وفق BuySellRAM، جُمع في 10-11 ديسمبر 2026؛ السعر المقترح عند إطلاق NVIDIA $429) إلى $2,575-3,010 (RTX 4090 مستعملة، عمليات بيع فعلية حتى أكتوبر 2026، متتبّع InsiderLLM المحدّث في 27 نوفمبر 2026)
+- **تكلفة تشغيل GPU السنوية:** نحو $10-20 سنويًا للكهرباء عند 5 إلى 10 ساعات أسبوعيًا وسعر $0.19/kWh (لوحدة GPU فقط، سعر تقريبي)
+- **تكلفة الاشتراك:** $240/year ($20/month) لـ ChatGPT Plus؛ وClaude Pro بسعر $20/month عند الدفع الشهري أو $17/month عند الدفع السنوي ($200 مقدمًا)، وفق [claude.com/pricing](https://claude.com/pricing) الذي قُرئ في 23 ديسمبر 2026
+- **نقطة التعادل:** نحو 39 إلى 40 شهرًا لبطاقة بسعر $775 مقابل ChatGPT Plus؛ ونحو 29 شهرًا لبطاقة RTX 4090 مستعملة مقابل خطة $100
+- **الإجماليات على 5 سنوات (5 ساعات أسبوعيًا):** GPU $824 مقابل ChatGPT Plus $1,200، دون احتساب قيمة إعادة البيع
+- **أسعار ChatGPT المستخدمة في هذه الصفحة (أسعار القائمة في الولايات المتحدة؛ عرضت صفحة أسعار OpenAI التي قُرئت في 23 ديسمبر 2026 من موقع في الاتحاد الأوروبي أسعارًا باليورو فقط، لذا تأتي المبالغ بالدولار من صفحة مساعدة Plus لدى OpenAI ومن تقارير ثانوية):**
+- مساعدة Plus لدى OpenAI؛ بلا دفع سنوي
+- بالدولار وفق Omni Calculator؛ OpenAI تعرض €103
+- بالدولار وفق MindStudio؛ OpenAI تعرض €229
+- تكلّف خطة بسعر $100 مبلغ $1,200 سنويًا، وهو الرقم المستخدم في مقارنة المستخدمين المكثّفين في هذه الصفحة. تعرض صفحة مساعدة Pro لدى OpenAI، التي قُرئت في 23 ديسمبر 2026، خطط Pro باليورو وتصفها بأنها تُحاسَب شهريًا. تختلف حدود الاستخدام باختلاف الخطة وتتغير مع الوقت؛ راجع صفحة المزوّد.
+- وفق [claude.com/pricing](https://claude.com/pricing) (قُرئ في 23 ديسمبر 2026) يكلّف Claude Pro مبلغ $20/month عند الدفع الشهري أو $17/month عند الدفع السنوي ($200 مقدمًا)، ويكلّف Claude Max مبلغ $100/month مع "5x Pro usage". قارن بالشروط نفسها. وتعرض صفحة أسعار OpenAI أيضًا خطة Go أرخص (€8 شهريًا، و
+- **RTX 5060 Ti بسعة 16 GB جديدة: نحو $775 (أدنى سعر عرض للجديد، BuySellRAM، جُمع في 10-11 ديسمبر 2026؛ سعر التجزئة للجديد $840 وللمستعمل $725)، تشغّل بسهولة نماذج حتى نحو 14B**
+- **RTX 3090 مستعملة (24 GB): $1,500-1,725 عمليات بيع فعلية (الوسيط $1,650، و225 عملية بيع على eBay الولايات المتحدة بين 13 و23 نوفمبر 2026، وفق InsiderLLM الذي قُرئ في 23 ديسمبر 2026)، تشغّل نماذج من فئة ~32B بصيغة Q4**
+- **RTX 4090 مستعملة (24 GB): $2,575-3,010 عمليات بيع فعلية حتى أكتوبر 2026 (متتبّع InsiderLLM، محدّث في 27 نوفمبر 2026)؛ وكان أدنى سعر عرض للمستعمل لدى BuySellRAM في 10-11 ديسمبر 2026 هو $2,789.99. تشغّل نماذج من فئة ~32B بصيغة Q4**
+- **RTX 5090 جديدة (32 GB): تتباعد المصادر كثيرًا. يذكر InsiderLLM (محدّث في 27 نوفمبر 2026) نحو $4,500-4,700 لدى معظم المتاجر؛ وكانت أسعار العرض لدى BuySellRAM في 10-11 ديسمبر 2026 بين $5,900 (مستعملة) و$7,099.99 (جديدة من متجر). السعر المقترح عند إطلاق NVIDIA $1,999. تشغّل نماذج من فئة ~32B بصيغتي Q
+- **تكلفة التشغيل السنوية:** نحو $10-20 سنويًا للكهرباء عند 5 إلى 10 ساعات أسبوعيًا وسعر $0.19/kWh. أوردت EIA متوسطًا سكنيًا أمريكيًا قدره 18.64 سنتًا/kWh لشهر أكتوبر 2026 (أولي، نُشر في 22 ديسمبر 2026). استخدم سعر منطقتك.
+- **RTX 5060 Ti ($775) مقابل ChatGPT Plus ($240/year): $775 / $240 = 3.2 سنة (نحو 39 شهرًا) بسعر الشراء وحده، ونحو 40 شهرًا مع نحو $10 سنويًا للكهرباء (5 ساعات أسبوعيًا). وعند سعر العرض للمستعمل لدى BuySellRAM ($725) يصبح نحو 36 إلى 37 شهرًا، وعند سعر المتجر ($840) نحو 42 إلى 43 شهرًا.**
+- مقابل خطة $100 ($1,200/year): تتعادل RTX 4090 مستعملة بسعر البيع الوسيط $2,860 خلال نحو 29 شهرًا بسعر الشراء وحده (نحو 26 إلى 30 شهرًا ضمن نطاق $2,575-3,010). وتتعادل RTX 3090 مستعملة بسعر البيع الوسيط $1,650 خلال نحو 16 إلى 17 شهرًا (نحو 15 إلى 17 شهرًا ضمن نطاق $1,500-1,725)، لكنها تحتاج مقابل Plu
+- تتعادل RTX 5090 جديدة مع خطة $100 خلال نحو 45 إلى 47 شهرًا عند أسعار InsiderLLM البالغة $4,500-4,700، وخلال نحو 59 إلى 71 شهرًا عند أسعار العرض لدى BuySellRAM البالغة $5,900-7,100، بسعر الشراء وحده.
+- **مستخدم خفيف (ساعتان أسبوعيًا):** GPU $775 + $20 كهرباء = $795 مقابل ChatGPT Plus $1,200. قد تكفي الخطة المجانية، وعندها تكون تكلفة الاشتراك $0.
+- **مستخدم عرضي (5 ساعات أسبوعيًا):** GPU $775 + $49 كهرباء = $824 مقابل ChatGPT Plus $1,200. GPU أرخص بمقدار $376.
+- **مستخدم منتظم (10 ساعات أسبوعيًا):** GPU $775 + $99 كهرباء = $874 مقابل ChatGPT Plus $1,200. GPU أرخص بمقدار $326.
+- **مستخدم متقدم (20 ساعة أسبوعيًا):** GPU $775 + $198 كهرباء = $973 مقابل ChatGPT Plus $1,200. GPU أرخص بمقدار $227.
+- **مستخدم مكثّف (أكثر من 40 ساعة أسبوعيًا):** GPU $775 + $395 كهرباء = $1,170. إذا كنت ستحتاج خطة $100 ($1,200/year × 5 = $6,000) فإن GPU أرخص بمقدار $4,830، لكن فقط إذا لبّى نموذج محلي احتياجك.
+- تُقدَّر كهرباء وحدة GPU بنحو 200 واط تحت الحمل: 0.2 kW × $0.19/kWh = $0.038 في الساعة، أي نحو $1.98 سنويًا لكل ساعة استخدام أسبوعية (× 52 أسبوعًا؛ مثلًا 5 ساعات أسبوعيًا ≈ $10 سنويًا و40 ساعة أسبوعيًا ≈ $79 سنويًا). كهرباء 5 سنوات = ساعات الأسبوع × $1.98 × 5 (سعر تقريبي؛ يختلف حمل GPU والتعرفة؛ تنشر
+- **التكاليف الخفية لـ GPU:** وقت الإعداد واستكشاف الأخطاء، والكهرباء، وإمكانية ترقية التبريد أو مزوّد الطاقة، والاستبدال بعد سنوات. وجد اختبار في مجتمع Danawa لنموذج محلي صغير مقابل ChatGPT Plus (قُرئ في 23 ديسمبر 2026) أن الإجابات المحلية أسرع لكنها تحتاج تصحيحات أكثر في الترجمة، وينبّه إلى أن جداول
+- **أسعار الكهرباء:** تفترض تكلفة التشغيل البالغة $10-20 سنويًا سعر $0.19/kWh، مقرّبًا من المتوسط السكني الأمريكي لدى EIA البالغ 18.64 سنتًا لشهر أكتوبر 2026. لدى دول كثيرة في أوروبا وآسيا أسعار منزلية أعلى مما يطيل نقطة التعادل؛ استخدم تعرفتك الخاصة. للمرجع الأمريكي راجع [جدول متوسط أسعار التجزئة لدى
+- بضعف السعر المستخدم هنا (نحو $0.38/kWh) تصبح تكلفة $10 سنويًا (5 ساعات أسبوعيًا) نحو $20 سنويًا، مما ينقل نقطة التعادل مع Plus من نحو 40 إلى نحو 42 شهرًا. استخدم تعرفتك الخاصة.
+- نعم. بلغت عمليات بيع RTX 4090 المستعملة $2,575-3,010 في متتبّع InsiderLLM (محدّث في 27 نوفمبر 2026، وعمليات البيع حتى أكتوبر 2026)، وكان سعر العرض لبطاقة RTX 5060 Ti بسعة 16 GB لدى BuySellRAM نحو $775 للجديدة في 10-11 ديسمبر 2026 مقابل سعر مقترح عند الإطلاق قدره $429. لذا يعتمد الاسترداد كثيرًا على 
+- هل أشتري خطة ChatGPT بسعر $100 بدلًا من GPU؟
+- تكلّف خطة بسعر $100 مبلغ $1,200 سنويًا، لذا تسترد RTX 4090 مستعملة (سعر البيع الوسيط $2,860) تكلفتها مقابله خلال نحو 29 شهرًا بسعر الشراء وحده. لا تتسع بطاقة واحدة بسعة 24 GB لنموذج 70B بصيغة Q4 (نحو 43 GB)، لذا يفترض هذا الحساب نموذجًا حتى نحو 32B. إذا كنت تحتاج أقوى نموذج سحابي ولا تريد التعامل مع
+- وفق [apple.com/mac-mini](https://www.apple.com/mac-mini/) (قُرئ في 23 ديسمبر 2026) يُعرض Mac mini الآن بشريحة M6 (ذاكرة موحّدة تصل إلى 32 GB) وشريحة M5 Pro (حتى 64 GB)؛ ولم تعرض الصفحة سعرًا مبدئيًا. لا تتضمن هذه الصفحة معايير tok/sec مستقلة ولا أسعارًا للرقائق الجديدة. من حيث الذاكرة فقط: تكفي إعدا
+- هل أحسب فاتورة اشتراكاتي كلها أم الجزء الذي يستطيع نموذج محلي استبداله فقط؟
+- احسب الجزء الذي ستلغيه فعلًا فقط. يعرض دليل ZimaSpace لخوادم الذكاء الاصطناعي المنزلية (قُرئ في 23 ديسمبر 2026) مثالًا باشتراكات قدرها $263 شهريًا يمكن نقل نحو $120 منها شهريًا إلى نماذج محلية بصورة واقعية، ويرى أن العائد يجب أن يُحسب على مبلغ $120. طبّق الاختبار نفسه هنا: إذا كنت ستُبقي على ChatGPT
+- هل تغيّر الخطة الأرخص أو الخطة المجانية الجواب؟
+- نعم. تعرض صفحة أسعار OpenAI، التي قُرئت في 23 ديسمبر 2026 من موقع في الاتحاد الأوروبي، خطة Go بسعر €8 شهريًا ("may include ads") وخطة مجانية. ومقابل خطة أرخص تحتاج البطاقة نفسها وقتًا أطول بكثير لتسترد كلفتها، والخطة المجانية لا تكلّف شيئًا فلا يمكن لـ GPU أن تسترد كلفتها مقابلها من حيث التكلفة وحده
+- افتراض أن الكهرباء ضئيلة. استهلاك 100 W على مدار الساعة يعادل نحو $166 سنويًا عند $0.19/kWh.
+- [EIA: Electric Power Monthly، الجدول 5.6.A لمتوسط سعر الكهرباء بالتجزئة](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- القطاع السكني الأمريكي 18.64 سنتًا/kWh لشهر أكتوبر 2026 (أولي، نُشر في 22 ديسمبر 2026)، قُرئ في 23 ديسمبر 2026.
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- نطاق عمليات البيع الفعلية لـ RTX 4090 حتى أكتوبر 2026 ونطاق أسعار RTX 5090 لدى المتاجر؛ الصفحة محدّثة في 27 نوفمبر 2026 وقُرئت في 23 ديسمبر 2026.
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- نطاق عمليات البيع الفعلية لـ RTX 3090 المستعملة (محدّث في 23 نوفمبر 2026) ونحو 100 واط لبقية الحاسوب، قُرئ في 23 ديسمبر 2026.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- أسعار العرض لـ RTX 5060 Ti بسعة 16 GB وRTX 4090 وRTX 5090 التي جُمعت في 10-11 ديسمبر 2026 (أسعار عرض لا عمليات بيع مكتملة)، قُرئت في 23 ديسمبر 2026.
+- [OpenAI: أسعار ChatGPT](https://chatgpt.com/pricing) -- قُرئ في 23 ديسمبر 2026 من موقع في الاتحاد الأوروبي (أسعار باليورو).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- $20/month، قُرئ في 23 ديسمبر 2026.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100 بسعر €103 وPro 200 بسعر €229 شهريًا مع دفع شهري؛ قُرئ في 23 ديسمبر 2026.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- سعر القائمة الأمريكي لـ ChatGPT Pro بمبلغ $100 ليوم 1 نوفمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- خطط شهرية بمبالغ $100 و$200 و$500، قُرئ في 23 ديسمبر 2026.
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- مثال الإنفاق القابل للاستبدال، قُرئ في 23 ديسمبر 2026 (النسخة الكورية).
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- اختبار نموذج محلي مقابل ChatGPT Plus، قُرئ في 23 ديسمبر 2026.
+- [Anthropic: خطط Claude وأسعارها](https://claude.com/pricing) -- قُرئ في 23 ديسمبر 2026.
+- [Ollama: مكتبة نموذج llama3.3](https://ollama.com/library/llama3.3) -- حجم تنزيل 70B: 43 GB، قُرئ في 23 ديسمبر 2026.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- خياران M6 وM5 Pro، قُرئا في 23 ديسمبر 2026.
+- RTX 5060 Ti بسعة 16 GB (نحو $775) تتعادل مع ChatGPT Plus ($240/year) خلال 39 إلى 40 شهرًا. جداول التعادل مقابل Plus وخطة $100 بالدولار.
+- بضعف السعر المستخدم هنا (نحو $0.38/kWh) تصبح تكلفة $10 سنويًا (5 ساعات أسبوعيًا) نحو $20 سنويًا، مما ينقل نقطة التعادل مع Plus من نحو 40 إلى نحو 42 شهرًا. استخدم تعرفتك الخاصة.
+- نعم. بلغت عمليات بيع RTX 4090 المستعملة $2,575-3,010 في متتبّع InsiderLLM (محدّث في 27 نوفمبر 2026، وعمليات البيع حتى أكتوبر 2026)، وكان سعر العرض لبطاقة RTX 5060 Ti بسعة 16 GB لدى BuySellRAM نحو $775 للجديدة في 10-11 ديسمبر 2026 مقابل سعر مقترح عند الإطلاق قدره $429. لذا يعتمد الاسترداد كثيرًا على 
+- هل أشتري خطة ChatGPT بسعر $100 بدلًا من GPU؟
+- تكلّف خطة بسعر $100 مبلغ $1,200 سنويًا، لذا تسترد RTX 4090 مستعملة (سعر البيع الوسيط $2,860) تكلفتها مقابله خلال نحو 29 شهرًا بسعر الشراء وحده. لا تتسع بطاقة واحدة بسعة 24 GB لنموذج 70B بصيغة Q4 (نحو 43 GB)، لذا يفترض هذا الحساب نموذجًا حتى نحو 32B. إذا كنت تحتاج أقوى نموذج سحابي ولا تريد التعامل مع
+- وفق apple.com/mac-mini (قُرئ في 23 ديسمبر 2026) يُعرض Mac mini الآن بشريحة M6 (ذاكرة موحّدة تصل إلى 32 GB) وشريحة M5 Pro (حتى 64 GB)؛ ولم تعرض الصفحة سعرًا مبدئيًا. لا تتضمن هذه الصفحة معايير tok/sec مستقلة ولا أسعارًا للرقائق الجديدة. من حيث الذاكرة فقط: تكفي إعدادات 64 GB لنموذج 70B بصيغة Q4 (نحو 
+- هل أحسب فاتورة اشتراكاتي كلها أم الجزء الذي يستطيع نموذج محلي استبداله فقط؟
+- احسب الجزء الذي ستلغيه فعلًا فقط. يعرض دليل ZimaSpace لخوادم الذكاء الاصطناعي المنزلية (قُرئ في 23 ديسمبر 2026) مثالًا باشتراكات قدرها $263 شهريًا يمكن نقل نحو $120 منها شهريًا إلى نماذج محلية بصورة واقعية، ويرى أن العائد يجب أن يُحسب على مبلغ $120. طبّق الاختبار نفسه هنا: إذا كنت ستُبقي على ChatGPT
+- هل تغيّر الخطة الأرخص أو الخطة المجانية الجواب؟
+- نعم. تعرض صفحة أسعار OpenAI، التي قُرئت في 23 ديسمبر 2026 من موقع في الاتحاد الأوروبي، خطة Go بسعر €8 شهريًا ("may include ads") وخطة مجانية. ومقابل خطة أرخص تحتاج البطاقة نفسها وقتًا أطول بكثير لتسترد كلفتها، والخطة المجانية لا تكلّف شيئًا فلا يمكن لـ GPU أن تسترد كلفتها مقابلها من حيث التكلفة وحده
+- GPU إجمالي $795 مقابل ChatGPT Plus $1,200. قد تكفي الخطة المجانية للاستخدام الخفيف.
+- GPU إجمالي $824 مقابل ChatGPT Plus $1,200. GPU أرخص بمقدار $376. التعادل: نحو 39 إلى 40 شهرًا.
+- GPU إجمالي $874 مقابل ChatGPT Plus $1,200. GPU أرخص بمقدار $326.
+- GPU إجمالي $973 مقابل ChatGPT Plus $1,200. GPU أرخص بمقدار $227.
+- GPU $1,170 مقابل خطة $100 ($6,000 خلال 5 سنوات). GPU أرخص بمقدار $4,830 إذا لبّى نموذج محلي احتياجك.
+- GPU vs ChatGPT Plus 2026: equilíbrio em cerca de 3 anos
+- Segundo os preços pedidos da BuySellRAM lidos em 23 de dezembro de 2026, uma RTX 5060 Ti de 16 GB nova custa cerca de US$ 775 e atinge o ponto de equilíbrio com o ChatGPT Plus (US$ 240/ano) em cerca de 39 a 40 meses. Em comparação com um plano de US$ 100 (US$ 1.200/ano), um usuário intensivo pode ec
+- Uma RTX 5060 Ti de 16 GB (cerca de US$ 775) empata com o ChatGPT Plus (US$ 240/ano) em 39 a 40 meses. Tabelas de equilíbrio com Plus e plano de US$ 100.
+- **A PromptQuorum calculou com preços lidos em 23 de dezembro de 2026: uma RTX 5060 Ti de 16 GB nova (cerca de US$ 775, preço pedido na BuySellRAM) empata com o ChatGPT Plus (US$ 240/ano) em cerca de 39 a 40 meses.**
+- Segundo a BuySellRAM (preço pedido lido em 23 de dezembro de 2026), uma RTX 5060 Ti de 16 GB nova (cerca de US$ 775) atinge o ponto de equilíbrio contra o ChatGPT Plus (US$ 240/ano) em cerca de 39 a 40 meses, e um usuário intensivo pode economizar até cerca de US$ 4.800 em cinco anos contra um plano
+- Compra da GPU: RTX 5060 Ti de 16 GB (cerca de US$ 775 nova, menor preço pedido novo nos dados da BuySellRAM coletados em 10-11 de dezembro de 2026 e lidos em 23 de dezembro de 2026) mais cerca de US$ 10-20/ano de eletricidade com 5 a 10 horas por semana.
+- ChatGPT Plus: US$ 240/ano (US$ 20/mês, segundo a página de ajuda do Plus da OpenAI lida em 23 de dezembro de 2026; a OpenAI não lista cobrança anual). Plano de US$ 100: US$ 1.200/ano (preço de tabela nos EUA segundo a Omni Calculator em 1º de novembro de 2026; a página de preços da OpenAI, lida de u
+- Ponto de equilíbrio com o Plus: cerca de 39 a 40 meses para uma GPU de US$ 775. Com um plano de US$ 100: cerca de 29 meses para uma RTX 4090 usada ao preço mediano de venda de US$ 2.860 (apenas preço de compra).
+- Custo em 5 anos com 5 h/semana: GPU US$ 824 (com energia) vs ChatGPT Plus US$ 1.200 = US$ 376 de diferença.
+- Custo em 5 anos com 10 h/semana: GPU US$ 874 vs ChatGPT Plus US$ 1.200 = US$ 326 de diferença.
+- Custo em 5 anos com 40 h/semana: GPU US$ 1.170 vs plano de US$ 100 (US$ 6.000) = US$ 4.830 de diferença, só se um modelo local atender às suas necessidades.
+- **Custo inicial da GPU:** cerca de US$ 775 (RTX 5060 Ti de 16 GB nova, menor preço pedido novo segundo a BuySellRAM, coletado em 10-11 de dezembro de 2026; preço sugerido de lançamento da NVIDIA US$ 429) a US$ 2.575-3.010 (RTX 4090 usada, vendas realizadas até outubro de 2026, levantamento da Inside
+- **Custo anual de operação:** cerca de US$ 10-20/ano de eletricidade com 5 a 10 horas por semana a US$ 0,19/kWh (só a GPU; ilustrativo)
+- **Custo da assinatura:** US$ 240/ano (US$ 20/mês) no ChatGPT Plus; o Claude Pro custa US$ 20/mês no pagamento mensal ou US$ 17/mês no anual (US$ 200 adiantados), segundo [claude.com/pricing](https://claude.com/pricing) lido em 23 de dezembro de 2026
+- **Ponto de equilíbrio:** cerca de 39 a 40 meses para uma GPU de US$ 775 contra o ChatGPT Plus; cerca de 29 meses para uma RTX 4090 usada contra um plano de US$ 100
+- **Totais em 5 anos (5 h/semana):** GPU US$ 824 vs ChatGPT Plus US$ 1.200, sem contar o valor de revenda
+- **Preços do ChatGPT usados nesta página (preços de tabela nos EUA; a página de preços da OpenAI, lida em 23 de dezembro de 2026 de um local na UE, mostrou só preços em euros, então os valores em dólar vêm da página de ajuda do Plus da OpenAI e de relatos de terceiros):**
+- Ajuda do Plus da OpenAI; sem anual
+- USD segundo Omni Calculator; OpenAI lista €103
+- USD segundo MindStudio; OpenAI lista €229
+- Um plano de US$ 100 custa US$ 1.200/ano e é o valor usado na comparação para usuários intensivos. A página de ajuda do Pro da OpenAI, lida em 23 de dezembro de 2026, mostra planos Pro em euros e os descreve com cobrança mensal. Os limites de uso variam por plano e mudam com o tempo; confira a página
+- Segundo [claude.com/pricing](https://claude.com/pricing) (lido em 23 de dezembro de 2026), o Claude Pro custa US$ 20/mês no pagamento mensal ou US$ 17/mês no anual (US$ 200 adiantados), e o Claude Max custa US$ 100/mês com "5x Pro usage". Compare nas mesmas condições. A página de preços da OpenAI ta
+- **RTX 5060 Ti de 16 GB nova: cerca de US$ 775 (menor preço pedido novo, BuySellRAM, coletado em 10-11 de dezembro de 2026; varejo novo US$ 840 e usada US$ 725), roda com folga modelos de até cerca de 14B**
+- **RTX 3090 usada (24 GB): US$ 1.500-1.725 em vendas realizadas (mediana US$ 1.650; 225 vendas no eBay dos EUA entre 13 e 23 de novembro de 2026, segundo a InsiderLLM lida em 23 de dezembro de 2026), roda modelos da classe ~32B em Q4**
+- **RTX 4090 usada (24 GB): US$ 2.575-3.010 em vendas realizadas até outubro de 2026 (levantamento da InsiderLLM, atualizado em 27 de novembro de 2026); o menor preço pedido usado na BuySellRAM em 10-11 de dezembro de 2026 foi US$ 2.789,99. Roda modelos da classe ~32B em Q4**
+- **RTX 5090 nova (32 GB): as fontes divergem muito. A InsiderLLM (atualizada em 27 de novembro de 2026) cita cerca de US$ 4.500-4.700 na maioria das lojas; os preços pedidos da BuySellRAM em 10-11 de dezembro de 2026 iam de US$ 5.900 (usada) a US$ 7.099,99 (nova em loja). Preço sugerido de lançamento
+- **Custo anual de operação:** cerca de US$ 10-20/ano de eletricidade com 5 a 10 horas por semana a US$ 0,19/kWh. A EIA registrou média residencial dos EUA de 18,64 centavos/kWh em outubro de 2026 (preliminar, publicada em 22 de dezembro de 2026). Use a sua tarifa local.
+- **RTX 5060 Ti (US$ 775) vs ChatGPT Plus (US$ 240/ano): US$ 775 / US$ 240 = 3,2 anos (cerca de 39 meses) só pelo preço de compra, cerca de 40 meses com cerca de US$ 10/ano de eletricidade (5 horas por semana). Ao preço pedido usado da BuySellRAM (US$ 725) são cerca de 36 a 37 meses, e ao preço de loj
+- Contra um plano de US$ 100 (US$ 1.200/ano): uma RTX 4090 usada ao preço mediano de venda de US$ 2.860 se paga em cerca de 29 meses só pelo preço de compra (cerca de 26 a 30 meses na faixa de US$ 2.575-3.010). Uma RTX 3090 usada ao preço mediano de venda de US$ 1.650 se paga em cerca de 16 a 17 meses
+- Uma RTX 5090 nova se paga contra um plano de US$ 100 em cerca de 45 a 47 meses aos preços da InsiderLLM de US$ 4.500-4.700, e em cerca de 59 a 71 meses aos preços pedidos da BuySellRAM de US$ 5.900-7.100, só pelo preço de compra.
+- **Usuário leve (2 h/semana):** GPU US$ 775 + US$ 20 de energia = US$ 795 vs ChatGPT Plus US$ 1.200. Um plano gratuito pode bastar; nesse caso a assinatura custa US$ 0.
+- **Usuário ocasional (5 h/semana):** GPU US$ 775 + US$ 49 de energia = US$ 824 vs ChatGPT Plus US$ 1.200. A GPU sai US$ 376 mais barata.
+- **Usuário regular (10 h/semana):** GPU US$ 775 + US$ 99 de energia = US$ 874 vs ChatGPT Plus US$ 1.200. A GPU sai US$ 326 mais barata.
+- **Usuário avançado (20 h/semana):** GPU US$ 775 + US$ 198 de energia = US$ 973 vs ChatGPT Plus US$ 1.200. A GPU sai US$ 227 mais barata.
+- **Usuário intensivo (40+ h/semana):** GPU US$ 775 + US$ 395 de energia = US$ 1.170. Se você precisasse de um plano de US$ 100 (US$ 1.200/ano × 5 = US$ 6.000), a GPU sai US$ 4.830 mais barata, mas só se um modelo local atender às suas necessidades.
+- A energia da GPU é estimada em cerca de 200 W sob carga: 0,2 kW × US$ 0,19/kWh = US$ 0,038 por hora, ou seja, cerca de US$ 1,98/ano por hora semanal de uso (× 52 semanas; por exemplo, 5 h/semana ≈ US$ 10/ano e 40 h/semana ≈ US$ 79/ano). Energia em 5 anos = horas/semana × US$ 1,98 × 5 (ilustrativo; a
+- **Custos ocultos da GPU:** tempo de configuração e resolução de problemas, eletricidade, possíveis upgrades de refrigeração ou fonte e substituição após alguns anos. Um teste da comunidade Danawa com um modelo local pequeno contra o ChatGPT Plus (lido em 23 de dezembro de 2026) achou as respostas lo
+- **Preços de eletricidade:** o custo de operação de US$ 10-20/ano pressupõe US$ 0,19/kWh, perto da média residencial dos EUA da EIA de 18,64 centavos em outubro de 2026. Muitos países têm tarifas residenciais mais altas, o que alonga o ponto de equilíbrio; use a sua tarifa. Como referência dos EUA, v
+- Com o dobro da tarifa usada aqui (cerca de US$ 0,38/kWh), um custo de US$ 10/ano (5 horas por semana) vira cerca de US$ 20/ano, o que move o ponto de equilíbrio com o Plus de cerca de 40 para cerca de 42 meses. Use a sua própria tarifa.
+- Sim. As vendas realizadas de RTX 4090 usadas ficaram em US$ 2.575-3.010 no levantamento da InsiderLLM (atualizado em 27 de novembro de 2026, com vendas até outubro de 2026), e o preço pedido da RTX 5060 Ti de 16 GB na BuySellRAM era cerca de US$ 775 novo em 10-11 de dezembro de 2026, contra um preço
+- Devo comprar um plano de US$ 100 do ChatGPT em vez de uma GPU?
+- Um plano de US$ 100 custa US$ 1.200/ano, então uma RTX 4090 usada (preço mediano de venda US$ 2.860) se paga contra ele em cerca de 29 meses só pelo preço de compra. Uma única placa de 24 GB não comporta um modelo de 70B em Q4 (cerca de 43 GB), então isso pressupõe um modelo de até cerca de 32B. Se 
+- Segundo [apple.com/mac-mini](https://www.apple.com/mac-mini/) (lido em 23 de dezembro de 2026), o Mac mini hoje é oferecido com chip M6 (até 32 GB de memória unificada) e M5 Pro (até 64 GB); a página não mostrou preço inicial. Esta página não inclui benchmarks independentes de tok/s nem preços dos n
+- Devo contar toda a minha conta de assinaturas ou só a parte que um modelo local pode substituir?
+- Conte só a parte que você realmente cancelaria. O guia de servidores de IA domésticos da ZimaSpace (lido em 23 de dezembro de 2026) dá o exemplo de US$ 263 por mês em assinaturas, dos quais cerca de US$ 120 por mês poderiam passar de forma realista para modelos locais, e calcula o retorno sobre os U
+- Um plano mais barato ou o plano gratuito mudam a resposta?
+- Sim. A página de preços da OpenAI, lida em 23 de dezembro de 2026 de um local na UE, lista um plano Go por €8 por mês ("may include ads") e um plano gratuito. Contra um plano mais barato, a mesma placa demora bem mais para se pagar, e o plano gratuito não custa nada, então uma GPU não consegue se pa
+- Achar que a eletricidade é desprezível. Um consumo de 100 W 24 h por dia dá cerca de US$ 166/ano a US$ 0,19/kWh.
+- [EIA: Electric Power Monthly, tabela 5.6.A de preço médio de varejo da eletricidade](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- residencial dos EUA 18,64 centavos/kWh em outubro de 2026 (preliminar, publicada em 22 de dezembro de 2026), lida em 23 de dezembro de 2
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- faixa de vendas realizadas da RTX 4090 até outubro de 2026 e faixa de preços da RTX 5090 nas lojas; página atualizada em 27 de novembro de 2026 e lida em 23 de dezembro de 2026.
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- faixa de vendas realizadas da RTX 3090 usada (atualizado em 23 de novembro de 2026) e cerca de 100 W para o resto do computador, lido em 23 de dezembro de 2026.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- preços pedidos da RTX 5060 Ti de 16 GB, RTX 4090 e RTX 5090 coletados em 10-11 de dezembro de 2026 (preços pedidos, não vendas concluídas), lidos em 23 de dezembro de 2026.
+- [OpenAI: preços do ChatGPT](https://chatgpt.com/pricing) -- lido em 23 de dezembro de 2026 de um local na UE (preços em euros).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- US$ 20/mês, lido em 23 de dezembro de 2026.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100 a €103 e Pro 200 a €229 por mês com cobrança mensal; lido em 23 de dezembro de 2026.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- preço de tabela nos EUA do ChatGPT Pro de US$ 100 em 1º de novembro de 2026, lido em 23 de dezembro de 2026.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- planos mensais de US$ 100, US$ 200 e US$ 500, lido em 23 de dezembro de 2026.
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- exemplo de gasto substituível, lido em 23 de dezembro de 2026 (versão coreana).
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- teste de modelo local vs ChatGPT Plus, lido em 23 de dezembro de 2026.
+- [Anthropic: planos e preços do Claude](https://claude.com/pricing) -- lido em 23 de dezembro de 2026.
+- [Ollama: biblioteca do modelo llama3.3](https://ollama.com/library/llama3.3) -- tamanho do download de 70B: 43 GB, lido em 23 de dezembro de 2026.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- opções M6 e M5 Pro, lidas em 23 de dezembro de 2026.
+- Uma RTX 5060 Ti de 16 GB (cerca de US$ 775) empata com o ChatGPT Plus (US$ 240/ano) em 39 a 40 meses. Tabelas de equilíbrio com Plus e plano de US$ 100.
+- Com o dobro da tarifa usada aqui (cerca de US$ 0,38/kWh), um custo de US$ 10/ano (5 horas por semana) vira cerca de US$ 20/ano, o que move o ponto de equilíbrio com o Plus de cerca de 40 para cerca de 42 meses. Use a sua própria tarifa.
+- Sim. As vendas realizadas de RTX 4090 usadas ficaram em US$ 2.575-3.010 no levantamento da InsiderLLM (atualizado em 27 de novembro de 2026, com vendas até outubro de 2026), e o preço pedido da RTX 5060 Ti de 16 GB na BuySellRAM era cerca de US$ 775 novo em 10-11 de dezembro de 2026, contra um preço
+- Devo comprar um plano de US$ 100 do ChatGPT em vez de uma GPU?
+- Um plano de US$ 100 custa US$ 1.200/ano, então uma RTX 4090 usada (preço mediano de venda US$ 2.860) se paga contra ele em cerca de 29 meses só pelo preço de compra. Uma única placa de 24 GB não comporta um modelo de 70B em Q4 (cerca de 43 GB), então isso pressupõe um modelo de até cerca de 32B. Se 
+- Segundo apple.com/mac-mini (lido em 23 de dezembro de 2026), o Mac mini hoje é oferecido com chip M6 (até 32 GB de memória unificada) e M5 Pro (até 64 GB); a página não mostrou preço inicial. Esta página não inclui benchmarks independentes de tok/s nem preços dos novos chips. Só pela memória: uma co
+- Devo contar toda a minha conta de assinaturas ou só a parte que um modelo local pode substituir?
+- Conte só a parte que você realmente cancelaria. O guia de servidores de IA domésticos da ZimaSpace (lido em 23 de dezembro de 2026) dá o exemplo de US$ 263 por mês em assinaturas, dos quais cerca de US$ 120 por mês poderiam passar de forma realista para modelos locais, e calcula o retorno sobre os U
+- Um plano mais barato ou o plano gratuito mudam a resposta?
+- Sim. A página de preços da OpenAI, lida em 23 de dezembro de 2026 de um local na UE, lista um plano Go por €8 por mês ("may include ads") e um plano gratuito. Contra um plano mais barato, a mesma placa demora bem mais para se pagar, e o plano gratuito não custa nada, então uma GPU não consegue se pa
+- GPU US$ 795 no total vs ChatGPT Plus US$ 1.200. Um plano gratuito pode bastar para uso leve.
+- GPU US$ 824 no total vs ChatGPT Plus US$ 1.200. A GPU sai US$ 376 mais barata. Ponto de equilíbrio: cerca de 39 a 40 meses.
+- GPU US$ 874 no total vs ChatGPT Plus US$ 1.200. A GPU sai US$ 326 mais barata.
+- GPU US$ 973 no total vs ChatGPT Plus US$ 1.200. A GPU sai US$ 227 mais barata.
+- GPU US$ 1.170 vs plano de US$ 100 (US$ 6.000 em 5 anos). A GPU sai US$ 4.830 mais barata se um modelo local atender às suas necessidades.
+- GPU vs. ChatGPT Plus 2026: Break-even nach etwa 3 Jahren
+- Laut den am 23. Dezember 2026 gelesenen BuySellRAM-Angebotspreisen kostet eine neue RTX 5060 Ti mit 16 GB rund 775 $ und erreicht den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach etwa 39 bis 40 Monaten. Gegenüber einem 100-$-Tarif (1.200 $/Jahr) können Vielnutzer über 5 Jahre bis zu etwa 4.80
+- Eine neue RTX 5060 Ti 16 GB (rund 775 $) hat gegenüber ChatGPT Plus (240 $/Jahr) nach 39 bis 40 Monaten den Break-even. Tabellen zu Plus und 100-$-Tarif.
+- **PromptQuorum hat mit am 23. Dezember 2026 gelesenen Preisen gerechnet: Eine neue RTX 5060 Ti mit 16 GB (rund 775 $, Angebotspreis bei BuySellRAM) erreicht den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach etwa 39 bis 40 Monaten.**
+- Laut BuySellRAM (Angebotspreis, gelesen am 23. Dezember 2026) erreicht eine neue RTX 5060 Ti 16 GB (rund 775 $) den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach etwa 39 bis 40 Monaten, und Vielnutzer können über fünf Jahre bis zu etwa 4.800 $ gegenüber einem 100-$-Tarif sparen, wenn ein lokal
+- GPU-Kauf: RTX 5060 Ti 16 GB (rund 775 $ neu, niedrigster Neu-Angebotspreis in den BuySellRAM-Daten vom 10.-11. Dezember 2026, gelesen am 23. Dezember 2026) plus etwa 10-20 $/Jahr Strom bei 5 bis 10 Stunden pro Woche.
+- ChatGPT Plus: 240 $/Jahr (20 $/Monat, laut OpenAI-Hilfeartikel zu Plus, gelesen am 23. Dezember 2026; OpenAI nennt keine Jahreszahlung). 100-$-Tarif: 1.200 $/Jahr (US-Listenpreis laut Omni Calculator vom 1. November 2026; die OpenAI-Preisseite zeigte beim Lesen von einem EU-Standort nur Euro-Preise)
+- Break-even gegenüber Plus: etwa 39 bis 40 Monate bei einer GPU für 775 $. Gegenüber einem 100-$-Tarif: etwa 29 Monate bei einer gebrauchten RTX 4090 zum Median-Verkaufspreis von 2.860 $ (nur Kaufpreis).
+- 5-Jahres-Kosten bei 5 Std./Woche: GPU 824 $ (inkl. Strom) vs. ChatGPT Plus 1.200 $ = 376 $ Differenz.
+- 5-Jahres-Kosten bei 10 Std./Woche: GPU 874 $ vs. ChatGPT Plus 1.200 $ = 326 $ Differenz.
+- 5-Jahres-Kosten bei 40 Std./Woche: GPU 1.170 $ vs. 100-$-Tarif (6.000 $) = 4.830 $ Differenz, nur wenn ein lokales Modell Ihren Bedarf deckt.
+- **GPU-Anschaffungskosten:** rund 775 $ (RTX 5060 Ti 16 GB neu, niedrigster Neu-Angebotspreis laut BuySellRAM, erhoben am 10.-11. Dezember 2026; NVIDIA-UVP zum Start 429 $) bis 2.575-3.010 $ (RTX 4090 gebraucht, tatsächliche Verkäufe bis Oktober 2026, InsiderLLM-Tracker, aktualisiert am 27. November 
+- **Jährliche Betriebskosten der GPU:** etwa 10-20 $/Jahr Strom bei 5 bis 10 Stunden pro Woche und 0,19 $/kWh (nur die GPU; Richtwert)
+- **Abokosten:** 240 $/Jahr (20 $/Monat) für ChatGPT Plus; Claude Pro kostet bei monatlicher Zahlung 20 $/Monat oder bei jährlicher Zahlung 17 $/Monat (200 $ im Voraus), laut [claude.com/pricing](https://claude.com/pricing), gelesen am 23. Dezember 2026
+- **Break-even:** etwa 39 bis 40 Monate bei einer GPU für 775 $ gegenüber ChatGPT Plus; etwa 29 Monate bei einer gebrauchten RTX 4090 gegenüber einem 100-$-Tarif
+- **5-Jahres-Summen (5 Std./Woche):** GPU 824 $ vs. ChatGPT Plus 1.200 $, ohne Wiederverkaufswert
+- **ChatGPT-Preise, die auf dieser Seite verwendet werden (US-Listenpreise; die OpenAI-Preisseite zeigte beim Lesen am 23. Dezember 2026 von einem EU-Standort nur Euro-Preise, die Dollar-Werte stammen daher aus dem OpenAI-Hilfeartikel zu Plus und aus Berichten Dritter):**
+- OpenAI-Hilfe Plus; keine Jahreszahlung
+- USD laut Omni Calculator; OpenAI: 103 €
+- USD laut MindStudio; OpenAI: 229 €
+- Ein 100-$-Tarif kostet 1.200 $/Jahr und ist der Wert für den Vergleich mit Vielnutzern auf dieser Seite. Der OpenAI-Hilfeartikel zu Pro (gelesen am 23. Dezember 2026) nennt Pro-Tarife in Euro und beschreibt sie als monatlich abgerechnet. Nutzungslimits unterscheiden sich je Tarif und ändern sich im 
+- Laut [claude.com/pricing](https://claude.com/pricing) (gelesen am 23. Dezember 2026) kostet Claude Pro bei monatlicher Zahlung 20 $/Monat oder bei jährlicher Zahlung 17 $/Monat (200 $ im Voraus), Claude Max 100 $/Monat mit "5x Pro usage". Vergleichen Sie unter gleichen Bedingungen. Die OpenAI-Preiss
+- **RTX 5060 Ti 16 GB neu: etwa 775 $ (niedrigster Neu-Angebotspreis, BuySellRAM, erhoben am 10.-11. Dezember 2026; im Einzelhandel neu 840 $, gebraucht 725 $), führt Modelle bis etwa 14B komfortabel aus**
+- **RTX 3090 gebraucht (24 GB): 1.500-1.725 $ tatsächliche Verkäufe (Median 1.650 $; 225 Verkäufe auf eBay US zwischen dem 13. und 23. November 2026, laut InsiderLLM, gelesen am 23. Dezember 2026), führt Modelle der ~32B-Klasse in Q4 aus**
+- **RTX 4090 gebraucht (24 GB): 2.575-3.010 $ tatsächliche Verkäufe bis Oktober 2026 (InsiderLLM-Tracker, aktualisiert am 27. November 2026); der niedrigste Angebotspreis gebraucht bei BuySellRAM lag am 10.-11. Dezember 2026 bei 2.789,99 $. Führt Modelle der ~32B-Klasse in Q4 aus**
+- **RTX 5090 neu (32 GB): Die Quellen liegen weit auseinander. InsiderLLM (aktualisiert am 27. November 2026) nennt etwa 4.500-4.700 $ bei den meisten Händlern; die BuySellRAM-Angebotspreise vom 10.-11. Dezember 2026 reichten von 5.900 $ (gebraucht) bis 7.099,99 $ (neu im Handel). NVIDIA-UVP zum Start
+- **Jährliche Betriebskosten:** etwa 10-20 $/Jahr Strom bei 5 bis 10 Stunden pro Woche und 0,19 $/kWh. Die EIA nennt für Oktober 2026 einen US-Haushaltsdurchschnitt von 18,64 Cent/kWh (vorläufig, veröffentlicht am 22. Dezember 2026). Setzen Sie Ihren eigenen Tarif an.
+- **RTX 5060 Ti (775 $) vs. ChatGPT Plus (240 $/Jahr): 775 $ / 240 $ = 3,2 Jahre (etwa 39 Monate) allein beim Kaufpreis, etwa 40 Monate mit etwa 10 $/Jahr Strom (5 Stunden pro Woche). Beim BuySellRAM-Angebotspreis gebraucht (725 $) sind es etwa 36 bis 37 Monate, beim Händlerpreis (840 $) etwa 42 bis 4
+- Gegenüber einem 100-$-Tarif (1.200 $/Jahr): Eine gebrauchte RTX 4090 zum Median-Verkaufspreis von 2.860 $ erreicht den Break-even nach etwa 29 Monaten allein beim Kaufpreis (etwa 26-30 Monate im Bereich 2.575-3.010 $). Eine gebrauchte RTX 3090 zum Median-Verkaufspreis von 1.650 $ erreicht ihn nach e
+- Eine neue RTX 5090 erreicht den Break-even gegenüber einem 100-$-Tarif nach etwa 45 bis 47 Monaten bei den InsiderLLM-Preisen von 4.500-4.700 $ und nach etwa 59 bis 71 Monaten bei den BuySellRAM-Angebotspreisen von 5.900-7.100 $, jeweils allein beim Kaufpreis.
+- **Wenignutzer (2 Std./Woche):** GPU 775 $ + 20 $ Strom = 795 $ vs. ChatGPT Plus 1.200 $. Ein kostenloser Tarif kann genügen, dann kostet das Abo 0 $.
+- **Gelegenheitsnutzer (5 Std./Woche):** GPU 775 $ + 49 $ Strom = 824 $ vs. ChatGPT Plus 1.200 $. Die GPU ist 376 $ günstiger.
+- **Regelmäßiger Nutzer (10 Std./Woche):** GPU 775 $ + 99 $ Strom = 874 $ vs. ChatGPT Plus 1.200 $. Die GPU ist 326 $ günstiger.
+- **Poweruser (20 Std./Woche):** GPU 775 $ + 198 $ Strom = 973 $ vs. ChatGPT Plus 1.200 $. Die GPU ist 227 $ günstiger.
+- **Vielnutzer (40+ Std./Woche):** GPU 775 $ + 395 $ Strom = 1.170 $. Würden Sie sonst einen 100-$-Tarif benötigen (1.200 $/Jahr × 5 = 6.000 $), ist die GPU 4.830 $ günstiger, aber nur wenn ein lokales Modell Ihren Bedarf deckt.
+- Der Strom der GPU ist mit etwa 200 W unter Last geschätzt: 0,2 kW × 0,19 $/kWh = 0,038 $ pro Stunde, also etwa 1,98 $/Jahr je Wochenstunde Nutzung (× 52 Wochen; zum Beispiel 5 Std./Woche ≈ 10 $/Jahr, 40 Std./Woche ≈ 79 $/Jahr). Strom über 5 Jahre = Stunden/Woche × 1,98 $ × 5 (Richtwert; GPU-Last und
+- **Versteckte GPU-Kosten:** Einrichtungs- und Fehlersuchaufwand, Strom, mögliche Upgrades bei Kühlung oder Netzteil und Ersatz nach einigen Jahren. Ein Test der Danawa-Community mit einem kleinen lokalen Modell gegen ChatGPT Plus (gelesen am 23. Dezember 2026) fand lokale Antworten schneller, aber mi
+- **Strompreise:** Die Betriebskosten von 10-20 $/Jahr setzen 0,19 $/kWh voraus, nahe am US-Haushaltsdurchschnitt der EIA von 18,64 Cent im Oktober 2026. Viele Länder in Europa und Asien haben höhere Haushaltstarife, was den Break-even verlängert; ein Bericht von Netzwelt (über [borncity.com](https://
+- **Währung und Preise:** Alle Preise auf dieser Seite sind US-Dollar zu US-Listen- oder Marktpreisen. Preise in US-Dollar; die Preise in Deutschland können abweichen. In Deutschland, Österreich und der Schweiz weichen die Preise wegen Steuern, Zöllen und Verfügbarkeit ab. Eine Umrechnung in Euro erfo
+- Beim doppelten hier angesetzten Tarif (etwa 0,38 $/kWh) werden aus 10 $/Jahr (5 Stunden pro Woche) etwa 20 $/Jahr, was den Break-even gegenüber Plus von etwa 40 auf etwa 42 Monate verschiebt. Setzen Sie Ihren eigenen Tarif an.
+- Ja. Die tatsächlichen Verkäufe gebrauchter RTX 4090 lagen im InsiderLLM-Tracker (aktualisiert am 27. November 2026, Verkäufe bis Oktober 2026) bei 2.575-3.010 $, und der BuySellRAM-Angebotspreis für eine neue RTX 5060 Ti 16 GB lag am 10.-11. Dezember 2026 bei etwa 775 $ gegenüber einer NVIDIA-UVP vo
+- Sollte ich einen 100-$-Tarif von ChatGPT statt einer GPU kaufen?
+- Ein 100-$-Tarif kostet 1.200 $/Jahr, eine gebrauchte RTX 4090 (Median-Verkaufspreis 2.860 $) amortisiert sich dagegen nach etwa 29 Monaten allein beim Kaufpreis. Eine einzelne 24-GB-Karte fasst ein 70B-Modell in Q4 (etwa 43 GB) nicht, die Rechnung setzt also ein Modell bis etwa 32B voraus. Wenn Sie 
+- Laut [apple.com/mac-mini](https://www.apple.com/mac-mini/) (gelesen am 23. Dezember 2026) gibt es den Mac mini jetzt mit M6 (bis zu 32 GB Unified Memory) und M5 Pro (bis zu 64 GB); die Seite nannte keinen Einstiegspreis. Diese Seite enthält weder unabhängige tok/s-Benchmarks noch Preise für die neue
+- Sollte ich meine gesamte Abo-Rechnung ansetzen oder nur den Teil, den ein lokales Modell ersetzen kann?
+- Setzen Sie nur den Teil an, den Sie tatsächlich kündigen würden. Der Ratgeber von ZimaSpace zu KI-Heimservern (gelesen am 23. Dezember 2026) nennt ein Beispiel mit 263 $ Abos pro Monat, von denen sich etwa 120 $ pro Monat realistisch auf lokale Modelle verlagern ließen, und rechnet die Amortisation 
+- Ändern ein günstigerer Tarif oder ein kostenloser Tarif die Antwort?
+- Ja. Die OpenAI-Preisseite, gelesen am 23. Dezember 2026 von einem EU-Standort, nennt einen Tarif Go für 8 € pro Monat ("may include ads") und einen kostenlosen Tarif. Gegenüber einem günstigeren Tarif braucht dieselbe Karte deutlich länger, um sich zu amortisieren, und ein kostenloser Tarif kostet n
+- Strom für vernachlässigbar halten. Eine Leistungsaufnahme von 100 W rund um die Uhr kostet bei 0,19 $/kWh etwa 166 $/Jahr.
+- [EIA: Electric Power Monthly, Tabelle 5.6.A zum durchschnittlichen Endkundenpreis für Strom](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- US-Haushalte 18,64 Cent/kWh im Oktober 2026 (vorläufig, veröffentlicht am 22. Dezember 2026), gelesen am 23. Dezember 2026.
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- Spanne tatsächlicher Verkäufe der RTX 4090 bis Oktober 2026 und Preisspanne der RTX 5090 bei Händlern; Seite aktualisiert am 27. November 2026, gelesen am 23. Dezember 2026.
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- Spanne tatsächlicher Verkäufe der gebrauchten RTX 3090 (aktualisiert am 23. November 2026) und etwa 100 W für den übrigen Rechner, gelesen am 23. Dezember 2026.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- Angebotspreise für RTX 5060 Ti 16 GB, RTX 4090 und RTX 5090, erhoben am 10.-11. Dezember 2026 (Angebotspreise, keine abgeschlossenen Verkäufe), gelesen am 23. Dezember 2026.
+- [OpenAI: ChatGPT-Preise](https://chatgpt.com/pricing) -- gelesen am 23. Dezember 2026 von einem EU-Standort (Preise in Euro).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- 20 $/Monat, gelesen am 23. Dezember 2026.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100 für 103 € und Pro 200 für 229 € pro Monat bei monatlicher Abrechnung; gelesen am 23. Dezember 2026.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- US-Listenpreis von ChatGPT Pro 100 $ am 1. November 2026, gelesen am 23. Dezember 2026.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- Monatstarife von 100 $, 200 $ und 500 $, gelesen am 23. Dezember 2026.
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- Beispiel für ersetzbare Ausgaben, gelesen am 23. Dezember 2026 (koreanische Fassung).
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- Test eines lokalen Modells gegen ChatGPT Plus, gelesen am 23. Dezember 2026.
+- [borncity.com: Netzwelt-Bericht zu lokaler KI mit 8 GB VRAM](https://borncity.com/news/lokale-ki-mit-8-gb-vram-bis-zu-275-euro-chatgpt-kosten-im-jahr-sparen/) -- Bericht von Netzwelt mit etwa 40 Cent/kWh, gelesen am 23. Dezember 2026.
+- [Anthropic: Claude-Tarife und Preise](https://claude.com/pricing) -- gelesen am 23. Dezember 2026.
+- [Ollama: Modellbibliothek llama3.3](https://ollama.com/library/llama3.3) -- Downloadgröße von 70B: 43 GB, gelesen am 23. Dezember 2026.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- Optionen M6 und M5 Pro, gelesen am 23. Dezember 2026.
+- Eine neue RTX 5060 Ti 16 GB (rund 775 $) hat gegenüber ChatGPT Plus (240 $/Jahr) nach 39 bis 40 Monaten den Break-even. Tabellen zu Plus und 100-$-Tarif.
+- Beim doppelten hier angesetzten Tarif (etwa 0,38 $/kWh) werden aus 10 $/Jahr (5 Stunden pro Woche) etwa 20 $/Jahr, was den Break-even gegenüber Plus von etwa 40 auf etwa 42 Monate verschiebt. Setzen Sie Ihren eigenen Tarif an.
+- Ja. Die tatsächlichen Verkäufe gebrauchter RTX 4090 lagen im InsiderLLM-Tracker (aktualisiert am 27. November 2026, Verkäufe bis Oktober 2026) bei 2.575-3.010 $, und der BuySellRAM-Angebotspreis für eine neue RTX 5060 Ti 16 GB lag am 10.-11. Dezember 2026 bei etwa 775 $ gegenüber einer NVIDIA-UVP vo
+- Sollte ich einen 100-$-Tarif von ChatGPT statt einer GPU kaufen?
+- Ein 100-$-Tarif kostet 1.200 $/Jahr, eine gebrauchte RTX 4090 (Median-Verkaufspreis 2.860 $) amortisiert sich dagegen nach etwa 29 Monaten allein beim Kaufpreis. Eine einzelne 24-GB-Karte fasst ein 70B-Modell in Q4 (etwa 43 GB) nicht, die Rechnung setzt also ein Modell bis etwa 32B voraus. Wenn Sie 
+- Laut apple.com/mac-mini (gelesen am 23. Dezember 2026) gibt es den Mac mini jetzt mit M6 (bis zu 32 GB Unified Memory) und M5 Pro (bis zu 64 GB); die Seite nannte keinen Einstiegspreis. Diese Seite enthält weder unabhängige tok/s-Benchmarks noch Preise für die neuen Chips. Allein nach Speicher: Eine
+- Sollte ich meine gesamte Abo-Rechnung ansetzen oder nur den Teil, den ein lokales Modell ersetzen kann?
+- Setzen Sie nur den Teil an, den Sie tatsächlich kündigen würden. Der Ratgeber von ZimaSpace zu KI-Heimservern (gelesen am 23. Dezember 2026) nennt ein Beispiel mit 263 $ Abos pro Monat, von denen sich etwa 120 $ pro Monat realistisch auf lokale Modelle verlagern ließen, und rechnet die Amortisation 
+- Ändern ein günstigerer Tarif oder ein kostenloser Tarif die Antwort?
+- Ja. Die OpenAI-Preisseite, gelesen am 23. Dezember 2026 von einem EU-Standort, nennt einen Tarif Go für 8 € pro Monat ("may include ads") und einen kostenlosen Tarif. Gegenüber einem günstigeren Tarif braucht dieselbe Karte deutlich länger, um sich zu amortisieren, und ein kostenloser Tarif kostet n
+- GPU 795 $ gesamt vs. ChatGPT Plus 1.200 $. Für leichte Nutzung kann ein kostenloser Tarif genügen.
+- GPU 824 $ gesamt vs. ChatGPT Plus 1.200 $. Die GPU ist 376 $ günstiger. Break-even: etwa 39 bis 40 Monate.
+- GPU 874 $ gesamt vs. ChatGPT Plus 1.200 $. Die GPU ist 326 $ günstiger.
+- GPU 973 $ gesamt vs. ChatGPT Plus 1.200 $. Die GPU ist 227 $ günstiger.
+- GPU 1.170 $ vs. 100-$-Tarif (6.000 $ über 5 Jahre). Die GPU ist 4.830 $ günstiger, wenn ein lokales Modell Ihren Bedarf deckt.
+- GPU vs ChatGPT Plus 2026 : rentabilisé en 3 ans environ
+- Selon les prix demandés de BuySellRAM lus le 23 décembre 2026, une RTX 5060 Ti de 16 Go neuve coûte environ 775 $ et atteint le seuil de rentabilité face à ChatGPT Plus (240 $/an) en 39 à 40 mois environ. Face à une offre à 100 $ (1 200 $/an), un utilisateur intensif peut économiser jusqu\'à 4 800 $
+- Une RTX 5060 Ti 16 Go (environ 775 $) rentabilise ChatGPT Plus (240 $/an) en 39 à 40 mois. Tableaux de rentabilité face à Plus et à une offre à 100 $.
+- **PromptQuorum a calculé avec des prix lus le 23 décembre 2026 : une RTX 5060 Ti de 16 Go neuve (environ 775 $, prix demandé chez BuySellRAM) atteint le seuil de rentabilité face à ChatGPT Plus (240 $/an) en 39 à 40 mois environ.**
+- Selon BuySellRAM (prix demandé lu le 23 décembre 2026), une RTX 5060 Ti 16 Go neuve (environ 775 $) atteint le seuil de rentabilité face à ChatGPT Plus (240 $/an) en 39 à 40 mois environ, et un utilisateur intensif peut économiser jusqu\'à 4 800 $ environ sur cinq ans face à une offre à 100 $ si un 
+- Achat d\'un GPU : RTX 5060 Ti 16 Go (environ 775 $ neuve, prix demandé neuf le plus bas dans les données BuySellRAM relevées les 10 et 11 décembre 2026 et lues le 23 décembre 2026) plus environ 10-20 $/an d\'électricité pour 5 à 10 heures par semaine.
+- ChatGPT Plus : 240 $/an (20 $/mois, selon l\'article d\'aide Plus d\'OpenAI lu le 23 décembre 2026 ; OpenAI n\'indique pas de paiement annuel). Offre à 100 $ : 1 200 $/an (prix catalogue américain selon Omni Calculator au 1er novembre 2026 ; la page tarifs d\'OpenAI, lue depuis un lieu de l\'UE, n\'
+- Seuil de rentabilité face à Plus : 39 à 40 mois environ pour un GPU à 775 $. Face à une offre à 100 $ : environ 29 mois pour une RTX 4090 d\'occasion au prix de vente médian de 2 860 $ (prix d\'achat seul).
+- Coût sur 5 ans à 5 h/semaine : GPU 824 $ (électricité comprise) vs ChatGPT Plus 1 200 $ = 376 $ d\'écart.
+- Coût sur 5 ans à 10 h/semaine : GPU 874 $ vs ChatGPT Plus 1 200 $ = 326 $ d\'écart.
+- Coût sur 5 ans à 40 h/semaine : GPU 1 170 $ vs offre à 100 $ (6 000 $) = 4 830 $ d\'écart, seulement si un modèle local répond à vos besoins.
+- **Coût initial du GPU :** environ 775 $ (RTX 5060 Ti 16 Go neuve, prix demandé neuf le plus bas selon BuySellRAM, relevé les 10 et 11 décembre 2026 ; prix conseillé NVIDIA au lancement 429 $) à 2 575-3 010 $ (RTX 4090 d\'occasion, ventes réalisées jusqu\'en octobre 2026, suivi InsiderLLM mis à jour 
+- **Coût annuel d\'exploitation du GPU :** environ 10-20 $/an d\'électricité pour 5 à 10 heures par semaine à 0,19 $/kWh (GPU seul ; indicatif)
+- **Coût de l\'abonnement :** 240 $/an (20 $/mois) pour ChatGPT Plus ; Claude Pro coûte 20 $/mois en paiement mensuel ou 17 $/mois en paiement annuel (200 $ à l\'avance), selon [claude.com/pricing](https://claude.com/pricing) lu le 23 décembre 2026
+- **Seuil de rentabilité :** 39 à 40 mois environ pour un GPU à 775 $ face à ChatGPT Plus ; environ 29 mois pour une RTX 4090 d\'occasion face à une offre à 100 $
+- **Totaux sur 5 ans (5 h/semaine) :** GPU 824 $ vs ChatGPT Plus 1 200 $, hors valeur de revente
+- **Prix ChatGPT utilisés sur cette page (prix catalogue américains ; la page tarifs d\'OpenAI, lue le 23 décembre 2026 depuis un lieu de l\'UE, n\'affichait que des prix en euros ; les montants en dollars viennent donc de l\'article d\'aide Plus d\'OpenAI et de comptes rendus de tiers) :**
+- Aide Plus d\'OpenAI ; pas d\'annuel
+- USD selon Omni Calculator ; OpenAI : 103 €
+- USD selon MindStudio ; OpenAI : 229 €
+- Une offre à 100 $ coûte 1 200 $/an et sert de référence pour la comparaison des utilisateurs intensifs sur cette page. L\'article d\'aide Pro d\'OpenAI, lu le 23 décembre 2026, indique les offres Pro en euros et les décrit comme facturées au mois. Les limites d\'usage varient selon l\'offre et évolu
+- Selon [claude.com/pricing](https://claude.com/pricing) (lu le 23 décembre 2026), Claude Pro coûte 20 $/mois en paiement mensuel ou 17 $/mois en paiement annuel (200 $ à l\'avance), et Claude Max 100 $/mois avec "5x Pro usage". Comparez dans les mêmes conditions. La page tarifs d\'OpenAI indique auss
+- **RTX 5060 Ti 16 Go neuve : environ 775 $ (prix demandé neuf le plus bas, BuySellRAM, relevé les 10 et 11 décembre 2026 ; prix de détail neuf 840 $ et occasion 725 $), exécute confortablement des modèles jusqu\'à 14B environ**
+- **RTX 3090 d\'occasion (24 Go) : 1 500-1 725 $ en ventes réalisées (médiane 1 650 $ ; 225 ventes eBay États-Unis du 13 au 23 novembre 2026, selon InsiderLLM lu le 23 décembre 2026), exécute des modèles de classe ~32B en Q4**
+- **RTX 4090 d\'occasion (24 Go) : 2 575-3 010 $ en ventes réalisées jusqu\'en octobre 2026 (suivi InsiderLLM, mis à jour le 27 novembre 2026) ; le prix demandé d\'occasion le plus bas chez BuySellRAM était de 2 789,99 $ les 10 et 11 décembre 2026. Exécute des modèles de classe ~32B en Q4**
+- **RTX 5090 neuve (32 Go) : les sources divergent beaucoup. InsiderLLM (mis à jour le 27 novembre 2026) cite environ 4 500-4 700 $ chez la plupart des revendeurs ; les prix demandés BuySellRAM des 10 et 11 décembre 2026 allaient de 5 900 $ (occasion) à 7 099,99 $ (neuve en magasin). Prix conseillé NV
+- **Coût annuel d\'exploitation :** environ 10-20 $/an d\'électricité pour 5 à 10 heures par semaine à 0,19 $/kWh. L\'EIA indique une moyenne résidentielle américaine de 18,64 cents/kWh en octobre 2026 (provisoire, publiée le 22 décembre 2026). Utilisez votre tarif local.
+- **RTX 5060 Ti (775 $) vs ChatGPT Plus (240 $/an) : 775 $ / 240 $ = 3,2 ans (environ 39 mois) sur le seul prix d\'achat, environ 40 mois avec environ 10 $/an d\'électricité (5 heures par semaine). Au prix demandé d\'occasion de BuySellRAM (725 $), cela donne environ 36 à 37 mois, et au prix de détail
+- Face à une offre à 100 $ (1 200 $/an) : une RTX 4090 d\'occasion au prix de vente médian de 2 860 $ s\'amortit en 29 mois environ sur le seul prix d\'achat (26 à 30 mois environ sur la fourchette 2 575-3 010 $). Une RTX 3090 d\'occasion au prix de vente médian de 1 650 $ s\'amortit en 16 à 17 mois e
+- Une RTX 5090 neuve s\'amortit face à une offre à 100 $ en 45 à 47 mois environ aux prix InsiderLLM de 4 500-4 700 $, et en 59 à 71 mois environ aux prix demandés BuySellRAM de 5 900-7 100 $, sur le seul prix d\'achat.
+- **Utilisateur léger (2 h/semaine) :** GPU 775 $ + 20 $ d\'électricité = 795 $ vs ChatGPT Plus 1 200 $. Une offre gratuite peut suffire ; l\'abonnement coûte alors 0 $.
+- **Utilisateur occasionnel (5 h/semaine) :** GPU 775 $ + 49 $ d\'électricité = 824 $ vs ChatGPT Plus 1 200 $. Le GPU coûte 376 $ de moins.
+- **Utilisateur régulier (10 h/semaine) :** GPU 775 $ + 99 $ d\'électricité = 874 $ vs ChatGPT Plus 1 200 $. Le GPU coûte 326 $ de moins.
+- **Utilisateur avancé (20 h/semaine) :** GPU 775 $ + 198 $ d\'électricité = 973 $ vs ChatGPT Plus 1 200 $. Le GPU coûte 227 $ de moins.
+- **Utilisateur intensif (40+ h/semaine) :** GPU 775 $ + 395 $ d\'électricité = 1 170 $. Si vous auriez sinon besoin d\'une offre à 100 $ (1 200 $/an × 5 = 6 000 $), le GPU coûte 4 830 $ de moins, mais seulement si un modèle local répond à vos besoins.
+- L\'électricité du GPU est estimée à environ 200 W en charge : 0,2 kW × 0,19 $/kWh = 0,038 $ par heure, soit environ 1,98 $/an par heure hebdomadaire d\'utilisation (× 52 semaines ; par exemple 5 h/semaine ≈ 10 $/an, 40 h/semaine ≈ 79 $/an). Électricité sur 5 ans = heures/semaine × 1,98 $ × 5 (indica
+- **Coûts cachés du GPU :** temps de configuration et de dépannage, électricité, éventuelles améliorations du refroidissement ou de l\'alimentation, et remplacement après quelques années. Un test de la communauté Danawa avec un petit modèle local face à ChatGPT Plus (lu le 23 décembre 2026) a trouvé l
+- **Prix de l\'électricité :** le coût d\'exploitation de 10-20 $/an suppose 0,19 $/kWh, proche de la moyenne résidentielle américaine de l\'EIA de 18,64 cents en octobre 2026. De nombreux pays d\'Europe et d\'Asie ont des tarifs résidentiels plus élevés, ce qui allonge le seuil de rentabilité ; utili
+- **Devise et prix :** tous les prix de cette page sont en dollars américains, aux prix catalogue ou de marché américains. Les prix en France varient selon les taxes, les droits de douane et la disponibilité ; aucune conversion en euros n\'est faite ici. Prix en dollars US ; les prix en France peuvent
+- Au double du tarif retenu ici (environ 0,38 $/kWh), un coût de 10 $/an (5 heures par semaine) passe à environ 20 $/an, ce qui déplace le seuil face à Plus de 40 à 42 mois environ. Utilisez votre propre tarif.
+- Oui. Les ventes réalisées de RTX 4090 d\'occasion se situaient à 2 575-3 010 $ dans le suivi InsiderLLM (mis à jour le 27 novembre 2026, ventes jusqu\'en octobre 2026), et le prix demandé d\'une RTX 5060 Ti 16 Go neuve chez BuySellRAM était d\'environ 775 $ les 10 et 11 décembre 2026, contre un prix
+- Dois-je acheter une offre ChatGPT à 100 $ plutôt qu\'un GPU ?
+- Une offre à 100 $ coûte 1 200 $/an ; une RTX 4090 d\'occasion (prix de vente médian 2 860 $) s\'amortit donc face à lui en 29 mois environ sur le seul prix d\'achat. Une seule carte de 24 Go ne peut pas contenir un modèle 70B en Q4 (environ 43 Go) ; ce calcul suppose donc un modèle jusqu\'à 32B envi
+- Selon [apple.com/mac-mini](https://www.apple.com/mac-mini/) (lu le 23 décembre 2026), le Mac mini est désormais proposé avec la puce M6 (jusqu\'à 32 Go de mémoire unifiée) et la puce M5 Pro (jusqu\'à 64 Go) ; la page n\'indiquait pas de prix de départ. Cette page ne contient ni benchmarks indépendan
+- Dois-je compter toute ma facture d\'abonnements ou seulement la part qu\'un modèle local peut remplacer ?
+- Comptez seulement la part que vous résilieriez réellement. Le guide de ZimaSpace sur les serveurs IA domestiques (lu le 23 décembre 2026) donne l\'exemple de 263 $ d\'abonnements par mois, dont environ 120 $ par mois pourraient réalistement passer sur des modèles locaux, et calcule le retour sur ces
+- Une offre moins chère ou l\'offre gratuite changent-elles la réponse ?
+- Oui. La page tarifs d\'OpenAI, lue le 23 décembre 2026 depuis un lieu de l\'UE, indique une offre Go à 8 € par mois ("may include ads") et une offre gratuite. Face à une offre moins chère, la même carte met bien plus longtemps à s\'amortir, et l\'offre gratuite ne coûte rien : un GPU ne peut donc pa
+- Croire l\'électricité négligeable. Une consommation de 100 W en continu coûte environ 166 $/an à 0,19 $/kWh.
+- [EIA : Electric Power Monthly, tableau 5.6.A du prix moyen de détail de l\'électricité](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- ménages américains 18,64 cents/kWh en octobre 2026 (provisoire, publié le 22 décembre 2026), lu le 23 décembre 2026.
+- [InsiderLLM : NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- fourchette des ventes réalisées de la RTX 4090 jusqu\'en octobre 2026 et fourchette de prix de la RTX 5090 chez les revendeurs ; page mise à jour le 27 novembre 2026 et lue le 23 décembre 2026.
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- fourchette des ventes réalisées de la RTX 3090 d\'occasion (mise à jour le 23 novembre 2026) et environ 100 W pour le reste de l\'ordinateur, lu le 23 décembre 2026.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- prix demandés de la RTX 5060 Ti 16 Go, de la RTX 4090 et de la RTX 5090 relevés les 10 et 11 décembre 2026 (prix demandés, pas des ventes conclues), lus le 23 décembre 2026.
+- [OpenAI : tarifs ChatGPT](https://chatgpt.com/pricing) -- lu le 23 décembre 2026 depuis un lieu de l\'UE (prix en euros).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- 20 $/mois, lu le 23 décembre 2026.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100 à 103 € et Pro 200 à 229 € par mois en facturation mensuelle ; lu le 23 décembre 2026.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- prix catalogue américain de ChatGPT Pro à 100 $ au 1er novembre 2026, lu le 23 décembre 2026.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- offres mensuelles à 100 $, 200 $ et 500 $, lu le 23 décembre 2026.
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- exemple de dépense remplaçable, lu le 23 décembre 2026 (version coréenne).
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- test d\'un modèle local face à ChatGPT Plus, lu le 23 décembre 2026.
+- [Anthropic : offres et tarifs Claude](https://claude.com/pricing) -- lu le 23 décembre 2026.
+- [Ollama : bibliothèque du modèle llama3.3](https://ollama.com/library/llama3.3) -- taille du téléchargement 70B : 43 Go, lu le 23 décembre 2026.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- options M6 et M5 Pro, lues le 23 décembre 2026.
+- Une RTX 5060 Ti 16 Go (environ 775 $) rentabilise ChatGPT Plus (240 $/an) en 39 à 40 mois. Tableaux de rentabilité face à Plus et à une offre à 100 $.
+- Au double du tarif retenu ici (environ 0,38 $/kWh), un coût de 10 $/an (5 heures par semaine) passe à environ 20 $/an, ce qui déplace le seuil face à Plus de 40 à 42 mois environ. Utilisez votre propre tarif.
+- Oui. Les ventes réalisées de RTX 4090 d\'occasion se situaient à 2 575-3 010 $ dans le suivi InsiderLLM (mis à jour le 27 novembre 2026, ventes jusqu\'en octobre 2026), et le prix demandé d\'une RTX 5060 Ti 16 Go neuve chez BuySellRAM était d\'environ 775 $ les 10 et 11 décembre 2026, contre un prix
+- Dois-je acheter une offre ChatGPT à 100 $ plutôt qu\'un GPU ?
+- Une offre à 100 $ coûte 1 200 $/an ; une RTX 4090 d\'occasion (prix de vente médian 2 860 $) s\'amortit donc face à lui en 29 mois environ sur le seul prix d\'achat. Une seule carte de 24 Go ne peut pas contenir un modèle 70B en Q4 (environ 43 Go) ; ce calcul suppose donc un modèle jusqu\'à 32B envi
+- Selon apple.com/mac-mini (lu le 23 décembre 2026), le Mac mini est désormais proposé avec la puce M6 (jusqu\'à 32 Go de mémoire unifiée) et la puce M5 Pro (jusqu\'à 64 Go) ; la page n\'indiquait pas de prix de départ. Cette page ne contient ni benchmarks indépendants en tok/s ni prix pour les nouvel
+- Dois-je compter toute ma facture d\'abonnements ou seulement la part qu\'un modèle local peut remplacer ?
+- Comptez seulement la part que vous résilieriez réellement. Le guide de ZimaSpace sur les serveurs IA domestiques (lu le 23 décembre 2026) donne l\'exemple de 263 $ d\'abonnements par mois, dont environ 120 $ par mois pourraient réalistement passer sur des modèles locaux, et calcule le retour sur ces
+- Une offre moins chère ou l\'offre gratuite changent-elles la réponse ?
+- Oui. La page tarifs d\'OpenAI, lue le 23 décembre 2026 depuis un lieu de l\'UE, indique une offre Go à 8 € par mois ("may include ads") et une offre gratuite. Face à une offre moins chère, la même carte met bien plus longtemps à s\'amortir, et l\'offre gratuite ne coûte rien : un GPU ne peut donc pa
+- GPU 795 $ au total vs ChatGPT Plus 1 200 $. Une offre gratuite peut suffire pour un usage léger.
+- GPU 824 $ au total vs ChatGPT Plus 1 200 $. Le GPU coûte 376 $ de moins. Seuil de rentabilité : 39 à 40 mois environ.
+- GPU 874 $ au total vs ChatGPT Plus 1 200 $. Le GPU coûte 326 $ de moins.
+- GPU 973 $ au total vs ChatGPT Plus 1 200 $. Le GPU coûte 227 $ de moins.
+- GPU 1 170 $ vs offre à 100 $ (6 000 $ sur 5 ans). Le GPU coûte 4 830 $ de moins si un modèle local répond à vos besoins.
+- GPU vs ChatGPT Plus 2026: 約3年で回収
+- 2026年12月23日に読み取ったBuySellRAMの提示価格によると、新品のRTX 5060 Ti 16 GBは約$775で、ChatGPT Plus($240/年)に対して約39〜40か月で損益分岐に達します。$100のプラン($1,200/年)と比べると、ローカルモデルで足りる場合、ヘビーユーザーは5年で最大約$4,800を節約できます。16 GBのカードは約14Bパラメータまでのモデル、RTX 4090のような24 GBのカードはQ4で~32Bクラスのモデルを動かせます。70BモデルのQ4は約43 GB必要なため、24 GBのカード2枚か48 GBクラスの構成が必要です。クラウドモデ
+- RTX 5060 Ti 16 GB(約$775)はChatGPT Plus($240/年)と約39〜40か月で損益分岐。Plusと$100プランの損益分岐表をUSDで解説します。
+- **PromptQuorumが2026年12月23日に読み取った価格で計算すると、新品のRTX 5060 Ti 16 GB(約$775、BuySellRAMの提示価格)は、ChatGPT Plus($240/年)に対して約39〜40か月で損益分岐に達します。**
+- BuySellRAMの提示価格(2026年12月23日に読み取り)によると、新品のRTX 5060 Ti 16 GB(約$775)は、ChatGPT Plus($240/年)に対して約39〜40か月で損益分岐に達し、ローカルモデルで足りる場合、ヘビーユーザーは$100のプランに対して5年で最大約$4,800を節約できます。
+- GPU購入: RTX 5060 Ti 16 GB(新品で約$775、2026年12月10〜11日に収集され12月23日に読み取ったBuySellRAMのデータにおける新品の最安提示価格)に加え、週5〜10時間で電気代が年約$10〜20。
+- ChatGPT Plus: $240/年($20/月。2026年12月23日に読み取ったOpenAIのPlusヘルプ記事による。OpenAIは年払いを掲載していません)。$100のプラン: $1,200/年(2026年11月1日付の米国の定価としてOmni Calculatorが報告。EUの場所から読み取ったOpenAIの料金ページはユーロ価格のみでした)。
+- Plusとの損益分岐: $775のGPUで約39〜40か月。$100のプランとの損益分岐: 中央値の販売価格$2,860の中古RTX 4090で約29か月(購入価格のみ)。
+- 週5時間での5年間コスト: GPU $824(電気代込み)vs ChatGPT Plus $1,200 = $376の差。
+- 週10時間での5年間コスト: GPU $874 vs ChatGPT Plus $1,200 = $326の差。
+- 週40時間での5年間コスト: GPU $1,170 vs $100のプラン($6,000)= $4,830の差。ただしローカルモデルで足りる場合に限ります。
+- **GPUの初期費用:** 約$775(RTX 5060 Ti 16 GB新品、BuySellRAM調べの新品の最安提示価格、2026年12月10〜11日に収集。NVIDIAの発売時希望小売価格$429)〜$2,575〜3,010(中古RTX 4090、2026年10月までの成約価格、InsiderLLMトラッカー 2026年11月27日更新)
+- **GPUの年間運用コスト:** 週5〜10時間、$0.19/kWhで電気代が年約$10〜20(GPUのみ。目安)
+- **サブスクのコスト:** ChatGPT Plusは$240/年($20/月)。Claude Proは月払いで$20/月、年払いで$17/月(前払い$200)(2026年12月23日に読み取ったclaude.com/pricingによる)
+- **損益分岐点:** $775のGPUでChatGPT Plusに対して約39〜40か月。中古RTX 4090で$100のプランに対して約29か月
+- **5年間の合計(週5時間):** GPU $824 vs ChatGPT Plus $1,200(売却益は含まず)
+- **このページで使うChatGPTの価格(米国の定価。2026年12月23日にEUの場所から読み取ったOpenAIの料金ページはユーロ価格のみだったため、ドルの金額はOpenAIのPlusヘルプ記事と第三者の報告によります):**
+- USDはOmni Calculator。OpenAIは€103
+- USDはMindStudio。OpenAIは€229
+- $100のプランは年$1,200で、このページのヘビーユーザー比較に使う金額です。2026年12月23日に読み取ったOpenAIのProヘルプ記事は、Proプランをユーロ建て・月単位の課金として説明しています。利用上限はプランごとに異なり、時間とともに変わります。提供元のページで確認してください。
+- [claude.com/pricing](https://claude.com/pricing)(2026年12月23日に読み取り)によると、Claude Proは月払い$20/月、年払い$17/月(前払い$200)で、Claude Maxは$100/月(「5x Pro usage」)です。同じ条件で比較してください。OpenAIの料金ページには、より安いGoプラン(月€8、ページによれば「may include ads」)もあります。安いプランでは回収期間が延びます。
+- **RTX 5060 Ti 16 GB 新品: 約$775(新品の最安提示価格、BuySellRAM、2026年12月10〜11日に収集。小売の新品は$840、中古は$725)、約14Bまでのモデルを余裕で実行**
+- **RTX 3090 中古(24 GB): 成約$1,500〜1,725(中央値$1,650。2026年11月13〜23日の米国eBay成約225件、2026年12月23日に読み取ったInsiderLLMによる)、Q4で~32Bクラスのモデルを実行**
+- **日本での価格の例:** 価格.com(kakaku.com)のグラフィックボード一覧で読み取った範囲(2026年12月23日)では、RTX 5060 Ti 16 GBの最安は¥143,800(PNY製)でした。
+- **RTX 4090 中古(24 GB): 2026年10月までの成約$2,575〜3,010(InsiderLLMトラッカー、2026年11月27日更新)。BuySellRAMの中古最安提示価格は2026年12月10〜11日に$2,789.99でした。Q4で~32Bクラスのモデルを実行**
+- **RTX 5090 新品(32 GB): 情報源で大きく開きがあります。InsiderLLM(2026年11月27日更新)は多くの販売店で約$4,500〜4,700としています。BuySellRAMの提示価格(2026年12月10〜11日)は$5,900(中古)〜$7,099.99(店頭の新品)でした。NVIDIAの発売時希望小売価格は$1,999。Q5〜Q6で~32Bクラスのモデルを実行**
+- **年間運用コスト:** 週5〜10時間、$0.19/kWhで年約$10〜20。EIAは2026年10月の米国家庭向け平均を18.64セント/kWh(速報値、2026年12月22日公表)としています。お住まいの地域の料金を使ってください。
+- **RTX 5060 Ti($775)vs ChatGPT Plus($240/年): $775 / $240 = 3.2年(約39か月)が購入価格のみ、電気代年約$10（週5時間）を含めると約40か月。BuySellRAMの中古の提示価格($725)なら約36〜37か月、小売価格($840)なら約42〜43か月です。**
+- $100のプラン($1,200/年)に対して: 中央値の販売価格$2,860の中古RTX 4090は、購入価格のみで約29か月で損益分岐に達します($2,575〜3,010の範囲で約26〜30か月)。中央値の販売価格$1,650の中古RTX 3090は約16〜17か月($1,500〜1,725の範囲で約15〜17か月)ですが、Plusに対しては80か月以上かかります。
+- 新品のRTX 5090は、購入価格のみで$100のプランに対して、InsiderLLMの$4,500〜4,700なら約45〜47か月、BuySellRAMの提示価格$5,900〜7,100なら約59〜71か月で損益分岐に達します。
+- **ライトユーザー(週2時間):** GPU $775 + 電気代$20 = $795 vs ChatGPT Plus $1,200。無料プランで足りる場合、サブスクは$0です。
+- **カジュアルユーザー(週5時間):** GPU $775 + 電気代$49 = $824 vs ChatGPT Plus $1,200。GPUが$376安くなります。
+- **通常ユーザー(週10時間):** GPU $775 + 電気代$99 = $874 vs ChatGPT Plus $1,200。GPUが$326安くなります。
+- **パワーユーザー(週20時間):** GPU $775 + 電気代$198 = $973 vs ChatGPT Plus $1,200。GPUが$227安くなります。
+- **ヘビーユーザー(週40時間以上):** GPU $775 + 電気代$395 = $1,170。本来$100のプランが必要になる場合($1,200/年 × 5 = $6,000)、GPUは$4,830安くなりますが、ローカルモデルで足りる場合に限ります。
+- GPUの電気代は、負荷時約200 Wとして見積もっています：0.2 kW × $0.19/kWh = 1時間あたり$0.038で、週1時間の利用あたり年約$1.98です（× 52週。例：週5時間 ≈ 年$10、週40時間 ≈ 年$79）。5年間の電気代 = 週あたり時間 × $1.98 × 5（目安。GPUの負荷や料金により異なります。NVIDIAは各製品ページで総グラフィックス電力を公表しており、RTX 5060 Tiは200 W未満、RTX 4090はそれ以上です）。$0.19/kWhは、EIAの2026年10月の米国家庭向け平均18.64セントに近い値です。InsiderLLMのコストガ
+- **GPUの隠れたコスト:** セットアップとトラブルシューティングの手間、電気代、冷却や電源の増強が必要になる可能性、数年後の買い替え。Danawaコミュニティの小型ローカルモデルとChatGPT Plusの比較テスト(2026年12月23日に読み取り)では、ローカルのほうが速い一方で翻訳の修正が増えたとされ、表にはレビューと手直しの時間が含まれないと注意しています。ローカルモデルの出力を確認する時間も見込んでください。
+- **電気料金:** 年約$10〜20の運用コストは、EIAの2026年10月の米国家庭向け平均18.64セントに近い$0.19/kWhを前提にしています。欧州やアジアの多くの国では家庭向け料金が高く、損益分岐が延びます。ご自身の料金を使ってください。日本ではWEELの記事[WEEL](https://weel.co.jp/?p=138267)が31円/kWhの目安単価を挙げています(2026年12月23日に読み取り)。米国の参考データは[EIAの平均小売価格表](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=ep
+- **通貨と価格:** このページの価格はすべて米ドルで、米国の定価または市場価格です。日本での価格は、税、輸入関税、入手性により異なります。円への換算は行っていません。価格.com([kakaku.com](https://kakaku.com/pc/videocard/itemlist.aspx))のグラフィックボード一覧で読み取った範囲(2026年12月23日)では、RTX 5060 Ti 16 GBの最安は¥143,800(PNY製)でした。
+- ここで使う料金の2倍(約$0.38/kWh)なら、年約$10（週5時間）の電気代は年約$20になり、Plusとの損益分岐は約40か月から約42か月に延びます。ご自身の料金を使ってください。
+- はい。中古RTX 4090の成約価格はInsiderLLMトラッカー(2026年11月27日更新、成約は2026年10月まで)で$2,575〜3,010でした。また、BuySellRAMの新品RTX 5060 Ti 16 GBの提示価格は2026年12月10〜11日に約$775で、NVIDIAの発売時希望小売価格は$429でした。回収期間は購入時期に大きく左右され、価格はどちらにも動きます。
+- GPUの代わりに$100のChatGPTプランを買うべきですか?
+- $100のプランは年$1,200なので、中古RTX 4090(中央値の販売価格$2,860)は購入価格のみで約29か月でこれに対して回収できます。24 GBのカード1枚では70BモデルのQ4(約43 GB)は収まらないため、約32Bまでのモデルを前提とした計算です。最強のクラウドモデルが必要でハードウェアの手間を避けたいなら、そのプランのほうが合うかもしれません。自分のタスクで両方を比べてください。
+- [apple.com/mac-mini](https://www.apple.com/mac-mini/)(2026年12月23日に読み取り)によると、Mac miniは現在M6(最大32 GBのユニファイドメモリ)とM5 Pro(最大64 GB)で提供されており、ページに開始価格の記載はありませんでした。本ページには新チップの独立したtok/sベンチマークも価格も掲載していません。メモリだけで見ると、64 GB構成ならQ4の70Bモデル(約43 GB)に足り、32 GB構成はより小さなモデル向きです。[apple.com](https://www.apple.com/)で最新の仕様と価格を確
+- サブスク代の全額を数えるべきですか、それともローカルモデルで置き換えられる分だけですか?
+- 実際に解約する分だけを数えてください。ZimaSpaceの家庭用AIサーバーのガイド(2026年12月23日に読み取り)は、月$263のサブスクのうち月約$120が現実的にローカルモデルへ移せる例を挙げ、その$120に対して回収を計算しています。ここでも同じ見方をしてください。ウェブ検索や画像機能のためにChatGPT Plusを残すなら、避けられる費用は小さくなり、損益分岐は遠くなります。
+- はい。EUの場所から2026年12月23日に読み取ったOpenAIの料金ページには、月€8のGoプラン(「may include ads」)と無料プランが載っています。より安いプランに対しては、同じカードでも回収にずっと時間がかかり、無料プランは費用がかからないため、GPUは費用だけでは回収できません。その場合、GPUを買う理由はプライバシー、オフライン利用、利用上限の少なさになります。
+- 電気代を無視できると考える。100 Wを24時間使うと、$0.19/kWhで年約$166です。
+- [EIA: Electric Power Monthly、電力の平均小売価格の表5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- 2026年10月の米国家庭向け18.64セント/kWh(速報値、2026年12月22日公表)。2026年12月23日に読み取り。
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- 2026年10月までのRTX 4090の成約価格帯と、販売店でのRTX 5090の価格帯(ページは2026年11月27日更新、2026年12月23日に読み取り)。
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- 中古RTX 3090の成約価格帯(2026年11月23日更新)とPC本体の分の約100 W。2026年12月23日に読み取り。
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- 2026年12月10〜11日に収集したRTX 5060 Ti 16 GB、RTX 4090、RTX 5090の提示価格(提示価格であり成約価格ではありません)。2026年12月23日に読み取り。
+- [OpenAI: ChatGPTの料金](https://chatgpt.com/pricing) -- 2026年12月23日にEUの場所から読み取り(ユーロ価格)。
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- $20/月。2026年12月23日に読み取り。
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100が月€103、Pro 200が月€229で月払い。2026年12月23日に読み取り。
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- 2026年11月1日付のChatGPT Pro $100の米国の定価。2026年12月23日に読み取り。
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- $100・$200・$500の月額プラン。2026年12月23日に読み取り。
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- 置き換え可能な支出の例。2026年12月23日に読み取り(韓国語版)。
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- ローカルモデルとChatGPT Plusの比較テスト。2026年12月23日に読み取り。
+- [WEEL: ローカルLLMの費用相場](https://weel.co.jp/?p=138267) -- 電力単価の目安31円/kWh。2026年12月23日に読み取り。
+- [価格.com: グラフィックボード一覧](https://kakaku.com/pc/videocard/itemlist.aspx) -- RTX 5060 Ti 16 GBの最安¥143,800。2026年12月23日に読み取り。
+- [Anthropic: Claudeのプランと料金](https://claude.com/pricing) -- 2026年12月23日に読み取り。
+- [Ollama: llama3.3モデルライブラリ](https://ollama.com/library/llama3.3) -- 70Bのダウンロードサイズ: 43 GB。2026年12月23日に読み取り。
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- M6とM5 Proの構成。2026年12月23日に読み取り。
+- RTX 5060 Ti 16 GB(約$775)はChatGPT Plus($240/年)と約39〜40か月で損益分岐。Plusと$100プランの損益分岐表をUSDで解説します。
+- ここで使う料金の2倍(約$0.38/kWh)なら、年約$10（週5時間）の電気代は年約$20になり、Plusとの損益分岐は約40か月から約42か月に延びます。ご自身の料金を使ってください。
+- はい。中古RTX 4090の成約価格はInsiderLLMトラッカー(2026年11月27日更新、成約は2026年10月まで)で$2,575〜3,010でした。また、BuySellRAMの新品RTX 5060 Ti 16 GBの提示価格は2026年12月10〜11日に約$775で、NVIDIAの発売時希望小売価格は$429でした。回収期間は購入時期に大きく左右され、価格はどちらにも動きます。
+- GPUの代わりに$100のChatGPTプランを買うべきですか?
+- $100のプランは年$1,200なので、中古RTX 4090(中央値の販売価格$2,860)は購入価格のみで約29か月でこれに対して回収できます。24 GBのカード1枚では70BモデルのQ4(約43 GB)は収まらないため、約32Bまでのモデルを前提とした計算です。最強のクラウドモデルが必要でハードウェアの手間を避けたいなら、そのプランのほうが合うかもしれません。自分のタスクで両方を比べてください。
+- apple.com/mac-mini(2026年12月23日に読み取り)によると、Mac miniは現在M6(最大32 GBのユニファイドメモリ)とM5 Pro(最大64 GB)で提供されており、ページに開始価格の記載はありませんでした。本ページには新チップの独立したtok/sベンチマークも価格も掲載していません。メモリだけで見ると、64 GB構成ならQ4の70Bモデル(約43 GB)に足り、32 GB構成はより小さなモデル向きです。apple.comで最新の仕様と価格を確認し、そのうえで本ページの損益分岐の計算式(価格÷年間サブスク費用)を当てはめてください。
+- サブスク代の全額を数えるべきですか、それともローカルモデルで置き換えられる分だけですか?
+- 実際に解約する分だけを数えてください。ZimaSpaceの家庭用AIサーバーのガイド(2026年12月23日に読み取り)は、月$263のサブスクのうち月約$120が現実的にローカルモデルへ移せる例を挙げ、その$120に対して回収を計算しています。ここでも同じ見方をしてください。ウェブ検索や画像機能のためにChatGPT Plusを残すなら、避けられる費用は小さくなり、損益分岐は遠くなります。
+- はい。EUの場所から2026年12月23日に読み取ったOpenAIの料金ページには、月€8のGoプラン(「may include ads」)と無料プランが載っています。より安いプランに対しては、同じカードでも回収にずっと時間がかかり、無料プランは費用がかからないため、GPUは費用だけでは回収できません。その場合、GPUを買う理由はプライバシー、オフライン利用、利用上限の少なさになります。
+- GPU合計$795 vs ChatGPT Plus $1,200。軽い利用なら無料プランで足りるかもしれません。
+- GPU合計$824 vs ChatGPT Plus $1,200。GPUが$376安い。損益分岐: 約39〜40か月。
+- GPU合計$874 vs ChatGPT Plus $1,200。GPUが$326安い。
+- GPU合計$973 vs ChatGPT Plus $1,200。GPUが$227安い。
+- GPU $1,170 vs $100のプラン(5年で$6,000)。ローカルモデルで足りるなら、GPUが$4,830安い。
+- GPU vs ChatGPT Plus 2026:约3年回本
+- 根据BuySellRAM挂牌价(读取于2026年12月23日),全新16 GB RTX 5060 Ti约$775,相对ChatGPT Plus($240/年)约39至40个月回本。与$100方案($1,200/年)相比,若本地模型足以胜任工作,重度用户5年最多可节省约$4,800。16 GB显卡可运行约14B参数以内的模型,RTX 4090这类24 GB显卡可在Q4下运行~32B级模型。70B模型在Q4下约需43 GB,因此需要两张24 GB显卡或48 GB级配置。云端模型与本地模型质量不同,购买前请用自己的任务测试。
+- 全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本。附Plus与$100方案的回本对照表(美元)。
+- **PromptQuorum按读取于2026年12月23日的价格计算:全新16 GB RTX 5060 Ti(约$775,BuySellRAM挂牌价)相对ChatGPT Plus($240/年)约39至40个月回本。**
+- 根据BuySellRAM挂牌价(读取于2026年12月23日),全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本;若本地模型足以胜任工作,重度用户相对$100方案五年最多可节省约$4,800。
+- 购买GPU:RTX 5060 Ti 16 GB(全新约$775,BuySellRAM数据中全新的最低挂牌价,收集于2026年12月10至11日,读取于2026年12月23日)加每周5至10小时每年约$10-20电费。
+- ChatGPT Plus:$240/年($20/月,据OpenAI的Plus帮助文章,读取于2026年12月23日;OpenAI未列出年付)。$100方案:$1,200/年(据Omni Calculator报告的2026年11月1日美国标价;从欧盟地点读取的OpenAI定价页面只显示欧元价格)。
+- 相对Plus的回本:$775的GPU约39至40个月。相对$100方案的回本:按$2,860的成交中位价购买二手RTX 4090,约29个月(仅计购买价格)。
+- 每周5小时的5年成本:GPU $824(含电费)vs ChatGPT Plus $1,200 = 相差$376。
+- 每周10小时的5年成本:GPU $874 vs ChatGPT Plus $1,200 = 相差$326。
+- 每周40小时的5年成本:GPU $1,170 vs $100方案($6,000)= 相差$4,830,前提是本地模型满足你的需求。
+- **GPU前期成本:**约$775(全新RTX 5060 Ti 16 GB,BuySellRAM全新最低挂牌价,收集于2026年12月10至11日;NVIDIA发布时建议零售价$429)至$2,575-3,010(二手RTX 4090,截至2026年10月的实际成交,InsiderLLM追踪器2026年11月27日更新)
+- **GPU年运行成本:**每周5至10小时、$0.19/kWh时约每年$10-20电费(仅GPU;仅供参考)
+- **订阅成本:**ChatGPT Plus为$240/年($20/月);Claude Pro按月付费为$20/月,按年付费为$17/月(预付$200),据claude.com/pricing(读取于2026年12月23日)
+- **回本点:**$775的GPU相对ChatGPT Plus约39至40个月;二手RTX 4090相对$100方案约29个月
+- **5年合计(每周5小时):**GPU $824 vs ChatGPT Plus $1,200,不含转售价值
+- **本页使用的ChatGPT价格(美国标价;从欧盟地点于2026年12月23日读取的OpenAI定价页面只显示欧元价格,因此美元金额来自OpenAI的Plus帮助文章和第三方报告):**
+- 美元据Omni Calculator;OpenAI列€103
+- 美元据MindStudio;OpenAI列€229
+- $100方案为$1,200/年,是本页重度用户对比所用的金额。OpenAI的Pro帮助文章(读取于2026年12月23日)以欧元列出Pro方案,并称按月计费。使用上限因方案而异且会随时间变化,请查看供应商页面。
+- 据claude.com/pricing(读取于2026年12月23日),Claude Pro按月付费为$20/月,按年付费为$17/月(预付$200),Claude Max为$100/月("5x Pro usage");请在相同条件下比较。OpenAI定价页面还列出更便宜的Go方案(每月€8,据页面"may include ads");方案越便宜,回本越慢。
+- **RTX 5060 Ti 16 GB全新:约$775(全新最低挂牌价,BuySellRAM,收集于2026年12月10至11日;零售全新$840,二手$725),可流畅运行约14B以内的模型**
+- **RTX 3090二手(24 GB):实际成交$1,500-1,725(中位价$1,650;2026年11月13至23日美国eBay共225笔成交,据InsiderLLM,读取于2026年12月23日),可在Q4下运行~32B级模型**
+- **RTX 4090二手(24 GB):截至2026年10月的实际成交$2,575-3,010(InsiderLLM追踪器,2026年11月27日更新);BuySellRAM二手最低挂牌价在2026年12月10至11日为$2,789.99。可在Q4下运行~32B级模型**
+- **RTX 5090全新(32 GB):各来源差距很大。InsiderLLM(2026年11月27日更新)给出多数商家约$4,500-4,700;BuySellRAM在2026年12月10至11日的挂牌价从$5,900(二手)到$7,099.99(商店全新)。NVIDIA发布时建议零售价$1,999。可在Q5-Q6下运行~32B级模型**
+- **年运行成本:**每周5至10小时、$0.19/kWh时约每年$10-20。EIA给出2026年10月美国居民平均电价为18.64美分/kWh(初步数据,2026年12月22日发布)。请使用你所在地的电价。
+- **RTX 5060 Ti($775)vs ChatGPT Plus($240/年):$775 / $240 = 3.2年(约39个月)仅按购买价格计,含每年约$10电费（每周5小时）约40个月。按BuySellRAM二手挂牌价($725)约36至37个月,按商店价($840)约42至43个月。**
+- 相对$100方案($1,200/年):按$2,860的成交中位价购买二手RTX 4090,仅按购买价格约29个月回本($2,575-3,010区间约26至30个月)。按$1,650的成交中位价购买二手RTX 3090约16至17个月回本($1,500-1,725区间约15至17个月),但相对Plus需要80个月以上。
+- 全新RTX 5090仅按购买价格相对$100方案回本:按InsiderLLM的$4,500-4,700约45至47个月,按BuySellRAM挂牌价$5,900-7,100约59至71个月。
+- **轻度用户(每周2小时):**GPU $775 + 电费$20 = $795 vs ChatGPT Plus $1,200。免费版可能就够用,这时订阅费用为$0。
+- **休闲用户(每周5小时):**GPU $775 + 电费$49 = $824 vs ChatGPT Plus $1,200。GPU便宜$376。
+- **常规用户(每周10小时):**GPU $775 + 电费$99 = $874 vs ChatGPT Plus $1,200。GPU便宜$326。
+- **高级用户(每周20小时):**GPU $775 + 电费$198 = $973 vs ChatGPT Plus $1,200。GPU便宜$227。
+- **重度用户(每周40小时以上):**GPU $775 + 电费$395 = $1,170。如果你本来需要$100方案($1,200/年 × 5 = $6,000),GPU便宜$4,830,但前提是本地模型满足你的需求。
+- GPU电费按负载时约200 W估算:0.2 kW × $0.19/kWh = 每小时$0.038,即每周每小时使用约每年$1.98(× 52周;例如每周5小时 ≈ 每年$10,每周40小时 ≈ 每年$79)。5年电费 = 每周小时数 × $1.98 × 5(仅供参考;GPU负载和电价会有差异;NVIDIA在各产品页公布总显卡功耗,RTX 5060 Ti低于200 W,RTX 4090高于200 W)。$0.19/kWh接近EIA给出的2026年10月美国居民平均18.64美分。InsiderLLM的成本指南(读取于2026年12月23日)为电脑其余部分另加约100 W,这会把每周5小时的电费从
+- **GPU的隐性成本:**配置和排错的时间、电费、可能需要升级散热或电源,以及几年后的更换。Danawa社区一项小型本地模型对比ChatGPT Plus的测试(读取于2026年12月23日)发现本地回答更快,但翻译需要更多修改,并提醒其表格不含审阅和返工时间;请为审阅本地模型的输出留出时间。
+- **电价:**每年$10-20的运行成本按$0.19/kWh计算,接近EIA给出的2026年10月美国居民平均18.64美分。欧洲和亚洲许多国家的居民电价更高,会拉长回本时间;请使用你自己的电价。美国参考数据见[EIA平均零售电价表](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)。
+- 电价为本页采用电价的两倍(约$0.38/kWh)时,每年约$10（每周5小时）的电费变为约$20,相对Plus的回本时间从约40个月延长到约42个月。请使用你自己的电价。
+- 会。二手RTX 4090的实际成交价在InsiderLLM追踪器(2026年11月27日更新,成交截至2026年10月)中为$2,575-3,010,而BuySellRAM的全新RTX 5060 Ti 16 GB挂牌价在2026年12月10至11日约为$775,NVIDIA发布时建议零售价为$429。因此回本时间很大程度上取决于购买时机,价格可能朝任一方向变动。
+- 我应该买$100的ChatGPT方案而不是GPU吗?
+- $100方案为$1,200/年,所以二手RTX 4090(成交中位价$2,860)仅按购买价格约29个月即可相对它回本。单张24 GB显卡装不下Q4的70B模型(约43 GB),因此这一计算假设使用约32B以内的模型。如果你需要最强的云端模型且不想折腾硬件,该方案可能更合适。请用自己的任务对两者做比较。
+- 据apple.com/mac-mini(读取于2026年12月23日),Mac mini目前提供M6(最高32 GB统一内存)和M5 Pro(最高64 GB)版本,页面没有列出起售价。本页没有这些新芯片的独立tok/s基准测试,也没有价格。仅就内存而言,64 GB配置足以运行Q4的70B模型(约43 GB),32 GB配置则适合较小的模型。请在[apple.com](https://www.apple.com/)核实最新规格和价格,然后套用本页的回本公式(价格除以每年订阅费用)。
+- 我应该把全部订阅账单都算进去,还是只算本地模型能替代的部分?
+- 只算你真正会取消的部分。ZimaSpace的家用AI服务器指南(读取于2026年12月23日)举了每月$263订阅费的例子,其中每月约$120可以现实地转到本地模型,并据这$120计算回本。这里也用同样的检验:如果你为了联网搜索或图像功能保留ChatGPT Plus,避免的成本更少,回本点更远。
+- 会。OpenAI定价页面(读取于2026年12月23日,从欧盟地点读取)列出每月€8的Go方案("may include ads")和免费版。相对更便宜的方案,同一张显卡回本要慢得多;免费版不花钱,所以GPU仅按成本无法相对它回本。这时买GPU的理由来自隐私、离线使用或更少的使用上限。
+- 以为电费可以忽略。按$0.19/kWh计,100 W全天候运行约每年$166。
+- [EIA:Electric Power Monthly,表5.6.A电力平均零售价格](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- 2026年10月美国居民18.64美分/kWh(初步数据,2026年12月22日发布),读取于2026年12月23日。
+- [InsiderLLM:NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- 截至2026年10月的RTX 4090成交价区间与商家RTX 5090价格区间(页面2026年11月27日更新,读取于2026年12月23日)。
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- 二手RTX 3090成交价区间(2026年11月23日更新)以及电脑其余部分约100 W,读取于2026年12月23日。
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- 收集于2026年12月10至11日的RTX 5060 Ti 16 GB、RTX 4090和RTX 5090挂牌价(挂牌价,非成交价),读取于2026年12月23日。
+- [OpenAI:ChatGPT定价](https://chatgpt.com/pricing) -- 读取于2026年12月23日,从欧盟地点读取(欧元价格)。
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- $20/月,读取于2026年12月23日。
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100为每月€103,Pro 200为每月€229,按月计费;读取于2026年12月23日。
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- 2026年11月1日ChatGPT Pro $100的美国标价,读取于2026年12月23日。
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- $100、$200和$500的月度方案,读取于2026年12月23日。
+- [ZimaSpace: Home AI server vs AI subscriptions](https://shop.zimaspace.com/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- 可替代支出示例,读取于2026年12月23日(韩语版)。
+- [Danawa community: AI subscription or your own PC?](https://dpg.danawa.com/board/ai/6081037) -- 本地模型对比ChatGPT Plus的测试,读取于2026年12月23日。
+- [Anthropic:Claude方案与定价](https://claude.com/pricing) -- 读取于2026年12月23日。
+- [Ollama:llama3.3模型库](https://ollama.com/library/llama3.3) -- 70B下载大小:43 GB,读取于2026年12月23日。
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- M6和M5 Pro配置,读取于2026年12月23日。
+- 全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本。附Plus与$100方案的回本对照表(美元)。
+- 电价为本页采用电价的两倍(约$0.38/kWh)时,每年约$10（每周5小时）的电费变为约$20,相对Plus的回本时间从约40个月延长到约42个月。请使用你自己的电价。
+- 会。二手RTX 4090的实际成交价在InsiderLLM追踪器(2026年11月27日更新,成交截至2026年10月)中为$2,575-3,010,而BuySellRAM的全新RTX 5060 Ti 16 GB挂牌价在2026年12月10至11日约为$775,NVIDIA发布时建议零售价为$429。因此回本时间很大程度上取决于购买时机,价格可能朝任一方向变动。
+- 我应该买$100的ChatGPT方案而不是GPU吗?
+- $100方案为$1,200/年,所以二手RTX 4090(成交中位价$2,860)仅按购买价格约29个月即可相对它回本。单张24 GB显卡装不下Q4的70B模型(约43 GB),因此这一计算假设使用约32B以内的模型。如果你需要最强的云端模型且不想折腾硬件,该方案可能更合适。请用自己的任务对两者做比较。
+- 据apple.com/mac-mini(读取于2026年12月23日),Mac mini目前提供M6(最高32 GB统一内存)和M5 Pro(最高64 GB)版本,页面没有列出起售价。本页没有这些新芯片的独立tok/s基准测试,也没有价格。仅就内存而言,64 GB配置足以运行Q4的70B模型(约43 GB),32 GB配置则适合较小的模型。请在apple.com核实最新规格和价格,然后套用本页的回本公式(价格除以每年订阅费用)。
+- 我应该把全部订阅账单都算进去,还是只算本地模型能替代的部分?
+- 只算你真正会取消的部分。ZimaSpace的家用AI服务器指南(读取于2026年12月23日)举了每月$263订阅费的例子,其中每月约$120可以现实地转到本地模型,并据这$120计算回本。这里也用同样的检验:如果你为了联网搜索或图像功能保留ChatGPT Plus,避免的成本更少,回本点更远。
+- 会。OpenAI定价页面(读取于2026年12月23日,从欧盟地点读取)列出每月€8的Go方案("may include ads")和免费版。相对更便宜的方案,同一张显卡回本要慢得多;免费版不花钱,所以GPU仅按成本无法相对它回本。这时买GPU的理由来自隐私、离线使用或更少的使用上限。
+- GPU合计$795 vs ChatGPT Plus $1,200。轻度使用时免费版可能就够用。
+- GPU合计$824 vs ChatGPT Plus $1,200。GPU便宜$376。回本:约39至40个月。
+- GPU合计$874 vs ChatGPT Plus $1,200。GPU便宜$326。
+- GPU合计$973 vs ChatGPT Plus $1,200。GPU便宜$227。
+- GPU $1,170 vs $100方案(5年$6,000)。若本地模型满足需求,GPU便宜$4,830。
+- GPU vs ChatGPT Plus 2026: 약 3년 만에 손익분기
+- 2026년 12월 23일에 읽은 BuySellRAM 호가에 따르면 새 RTX 5060 Ti 16 GB는 약 $775이며, ChatGPT Plus($240/년) 대비 약 39~40개월에 손익분기에 도달합니다. $100 요금제($1,200/년)와 비교하면, 로컬 모델로 충분한 경우 헤비 유저는 5년간 최대 약 $4,800를 절약할 수 있습니다. 16 GB 카드는 약 14B 파라미터까지, RTX 4090 같은 24 GB 카드는 Q4에서 ~32B급 모델을 실행합니다. 70B 모델은 Q4에서 약 43 GB가 필요하므로 24 GB 카드 두 장
+- 새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT 구독료(Plus $240/년) 대비 약 39~40개월에 손익분기에 도달합니다. Plus와 $100 요금제 비교표(USD).
+- **PromptQuorum이 2026년 12월 23일에 읽은 가격으로 계산하면, 새 RTX 5060 Ti 16 GB(약 $775, BuySellRAM 호가)는 ChatGPT Plus($240/년) 대비 약 39~40개월에 손익분기에 도달합니다.**
+- BuySellRAM 호가(2026년 12월 23일에 읽음)에 따르면 새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT Plus($240/년) 대비 약 39~40개월에 손익분기에 도달하며, 로컬 모델로 충분한 경우 헤비 유저는 $100 요금제 대비 5년간 최대 약 $4,800를 절약할 수 있습니다.
+- GPU 구매: RTX 5060 Ti 16 GB(신품 약 $775, 2026년 12월 10~11일에 수집하고 12월 23일에 읽은 BuySellRAM 데이터의 신품 최저 호가)에 주 5~10시간 기준 연간 약 $10~20의 전기 요금.
+- ChatGPT Plus: $240/년($20/월, 2026년 12월 23일에 읽은 OpenAI Plus 도움말 기준이며 OpenAI는 연간 결제를 게시하지 않습니다). $100 요금제: $1,200/년(Omni Calculator가 보고한 2026년 11월 1일 미국 정가이며, EU 위치에서 읽은 OpenAI 요금 페이지에는 유로 가격만 표시됨).
+- Plus 대비 손익분기: $775 GPU 기준 약 39~40개월. $100 요금제 대비 손익분기: 중앙 판매가 $2,860의 중고 RTX 4090 기준 약 29개월(구매 가격만).
+- 주 5시간 기준 5년 비용: GPU $824(전기 요금 포함) vs ChatGPT Plus $1,200 = $376 차이.
+- 주 10시간 기준 5년 비용: GPU $874 vs ChatGPT Plus $1,200 = $326 차이.
+- 주 40시간 기준 5년 비용: GPU $1,170 vs $100 요금제($6,000) = $4,830 차이, 로컬 모델이 필요를 충족하는 경우에 한합니다.
+- **GPU 초기 비용:** 약 $775(RTX 5060 Ti 16 GB 신품, BuySellRAM 신품 최저 호가, 2026년 12월 10~11일 수집, NVIDIA 출시 권장 소비자가 $429)에서 $2,575~3,010(중고 RTX 4090, 2026년 10월까지의 실제 거래가, InsiderLLM 트래커 2026년 11월 27일 갱신)
+- **GPU 연간 운영 비용:** 주 5~10시간, $0.19/kWh 기준 연간 약 $10~20의 전기 요금(GPU만, 참고용)
+- **구독 비용:** ChatGPT Plus는 $240/년($20/월). Claude Pro는 월 결제 시 $20/월, 연 결제 시 $17/월(선결제 $200)(2026년 12월 23일에 읽은 [claude.com/pricing](https://claude.com/pricing) 기준)
+- **손익분기점:** $775 GPU 기준 ChatGPT Plus 대비 약 39~40개월. 중고 RTX 4090 기준 $100 요금제 대비 약 29개월
+- **5년 합계(주 5시간):** GPU $824 vs ChatGPT Plus $1,200, 재판매 가치 제외
+- **이 페이지에서 사용하는 ChatGPT 가격(미국 정가. 2026년 12월 23일에 EU 위치에서 읽은 OpenAI 요금 페이지에는 유로 가격만 표시되어, 달러 금액은 OpenAI Plus 도움말과 제3자 보고에서 가져왔습니다):**
+- USD는 Omni Calculator. OpenAI는 €103
+- USD는 MindStudio. OpenAI는 €229
+- $100 요금제는 연 $1,200이며, 이 페이지의 헤비 유저 비교에 사용하는 금액입니다. 2026년 12월 23일에 읽은 OpenAI Pro 도움말은 Pro 요금제를 유로로 표시하고 월 단위로 결제한다고 설명합니다. 사용 한도는 요금제마다 다르고 시간이 지나며 바뀝니다. 제공업체 페이지를 확인하십시오.
+- [claude.com/pricing](https://claude.com/pricing)(2026년 12월 23일에 읽음)에 따르면 Claude Pro는 월 결제 시 $20/월, 연 결제 시 $17/월(선결제 $200)이고 Claude Max는 $100/월("5x Pro usage")입니다. 같은 조건으로 비교하십시오. OpenAI 요금 페이지에는 더 저렴한 Go 요금제(월 €8, 페이지에 따르면 "may include ads")도 있으며, 더 저렴한 요금제에서는 회수 기간이 길어집니다.
+- **RTX 5060 Ti 16 GB 신품: 약 $775(신품 최저 호가, BuySellRAM, 2026년 12월 10~11일 수집. 소매 신품 $840, 중고 $725), 약 14B까지의 모델을 여유 있게 실행**
+- **RTX 3090 중고(24 GB): 실제 거래가 $1,500~1,725(중앙값 $1,650. 2026년 11월 13~23일 미국 eBay 거래 225건, 2026년 12월 23일에 읽은 InsiderLLM 기준), Q4에서 ~32B급 모델 실행**
+- **RTX 4090 중고(24 GB): 2026년 10월까지의 실제 거래가 $2,575~3,010(InsiderLLM 트래커, 2026년 11월 27일 갱신). BuySellRAM의 중고 최저 호가는 2026년 12월 10~11일에 $2,789.99였습니다. Q4에서 ~32B급 모델 실행**
+- **RTX 5090 신품(32 GB): 출처마다 차이가 큽니다. InsiderLLM(2026년 11월 27일 갱신)은 대부분의 판매점에서 약 $4,500~4,700로 보고하며, BuySellRAM의 호가(2026년 12월 10~11일)는 $5,900(중고)에서 $7,099.99(매장 신품)까지였습니다. NVIDIA 출시 권장 소비자가는 $1,999. Q5~Q6에서 ~32B급 모델 실행**
+- **연간 운영 비용:** 주 5~10시간, $0.19/kWh 기준 연간 약 $10~20의 전기 요금. EIA는 2026년 10월 미국 가정용 평균을 18.64센트/kWh(잠정치, 2026년 12월 22일 발표)로 제시합니다. 거주 지역의 요금을 사용하십시오.
+- **RTX 5060 Ti($775) vs ChatGPT Plus($240/년): $775 / $240 = 3.2년(약 39개월), 구매 가격만 기준. 연 약 $10 전기 요금(주 5시간)을 포함하면 약 40개월. BuySellRAM 중고 호가($725)라면 약 36~37개월, 소매가($840)라면 약 42~43개월입니다.**
+- $100 요금제($1,200/년) 대비: 중앙 판매가 $2,860의 중고 RTX 4090은 구매 가격만으로 약 29개월에 손익분기에 도달합니다($2,575~3,010 범위에서 약 26~30개월). 중앙 판매가 $1,650의 중고 RTX 3090은 약 16~17개월($1,500~1,725 범위에서 약 15~17개월)이지만 Plus 대비로는 80개월이 넘게 걸립니다.
+- 신품 RTX 5090은 구매 가격만으로 $100 요금제 대비 InsiderLLM의 $4,500~4,700 기준 약 45~47개월, BuySellRAM의 호가 $5,900~7,100 기준 약 59~71개월에 손익분기에 도달합니다.
+- **라이트 유저(주 2시간):** GPU $775 + 전기 요금 $20 = $795 vs ChatGPT Plus $1,200. 무료 요금제로 충분하다면 구독 비용은 $0입니다.
+- **캐주얼 유저(주 5시간):** GPU $775 + 전기 요금 $49 = $824 vs ChatGPT Plus $1,200. GPU가 $376 저렴합니다.
+- **일반 유저(주 10시간):** GPU $775 + 전기 요금 $99 = $874 vs ChatGPT Plus $1,200. GPU가 $326 저렴합니다.
+- **파워 유저(주 20시간):** GPU $775 + 전기 요금 $198 = $973 vs ChatGPT Plus $1,200. GPU가 $227 저렴합니다.
+- **헤비 유저(주 40시간 이상):** GPU $775 + 전기 요금 $395 = $1,170. 원래 $100 요금제가 필요했다면($1,200/년 × 5 = $6,000) GPU가 $4,830 저렴하지만, 로컬 모델이 필요를 충족하는 경우에 한합니다.
+- GPU 전기 요금은 부하 시 약 200 W로 추정했습니다: 0.2 kW × $0.19/kWh = 시간당 $0.038로, 주당 사용 1시간당 연 약 $1.98입니다(× 52주. 예: 주 5시간 ≈ 연 $10, 주 40시간 ≈ 연 $79). 5년 전기 요금 = 주당 시간 × $1.98 × 5(참고용. GPU 부하와 요금에 따라 다릅니다. NVIDIA는 각 제품 페이지에 총 그래픽 전력을 게시하며, RTX 5060 Ti는 200 W보다 낮고 RTX 4090은 더 높습니다). $0.19/kWh는 EIA의 2026년 10월 미국 가정용 평균
+- **GPU의 숨은 비용:** 설정과 문제 해결에 드는 시간, 전기 요금, 냉각이나 파워서플라이 업그레이드 가능성, 몇 년 뒤 교체. 다나와 커뮤니티의 소형 로컬 모델 대 ChatGPT Plus 비교 테스트(2026년 12월 23일에 읽음)는 로컬 쪽이 더 빠르지만 번역 수정이 더 필요했다고 전하며, 표에는 검토와 재작업 시간이 포함되지 않았다고 주의합니다. 로컬 모델 출력을 검토할 시간도 감안하십시오.
+- **전기 요금:** 연 $10~20의 운영 비용은 EIA의 2026년 10월 미국 가정용 평균 18.64센트에 가까운 $0.19/kWh를 전제로 합니다. 유럽과 아시아의 많은 나라는 가정용 요금이 더 높아 손익분기가 길어집니다. 본인의 요금을 사용하십시오. 미국 참고 자료는 [EIA 평균 소매 가격표](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)를 참조하십시오.
+- 여기서 쓴 요금의 두 배(약 $0.38/kWh)라면 연 약 $10(주 5시간)의 전기 요금은 연 약 $20가 되어 Plus 대비 손익분기가 약 40개월에서 약 42개월로 늘어납니다. 본인의 요금을 사용하십시오.
+- 그렇습니다. 중고 RTX 4090의 실제 거래가는 InsiderLLM 트래커(2026년 11월 27일 갱신, 거래는 2026년 10월까지)에서 $2,575~3,010였고, BuySellRAM의 새 RTX 5060 Ti 16 GB 호가는 2026년 12월 10~11일에 약 $775로 NVIDIA 출시 권장 소비자가 $429보다 높았습니다. 회수 기간은 구매 시점에 크게 좌우되며, 가격은 어느 방향으로든 움직일 수 있습니다.
+- GPU 대신 $100 ChatGPT 요금제를 사야 합니까?
+- $100 요금제는 연 $1,200이므로, 중고 RTX 4090(중앙 판매가 $2,860)은 구매 가격만으로 약 29개월에 이를 상대로 회수됩니다. 24 GB 카드 한 장에는 70B 모델 Q4(약 43 GB)가 들어가지 않으므로, 이 계산은 약 32B까지의 모델을 가정합니다. 가장 강력한 클라우드 모델이 필요하고 하드웨어 작업을 원하지 않는다면 그 요금제가 더 맞을 수 있습니다. 직접 작업으로 둘을 비교하십시오.
+- [apple.com/mac-mini](https://www.apple.com/mac-mini/)(2026년 12월 23일에 읽음)에 따르면 Mac mini는 현재 M6(최대 32 GB 통합 메모리)와 M5 Pro(최대 64 GB)로 제공되며, 페이지에는 시작 가격이 없었습니다. 이 페이지에는 새 칩의 독립적인 tok/s 벤치마크와 가격이 없습니다. 메모리만 놓고 보면 64 GB 구성은 Q4의 70B 모델(약 43 GB)에 충분하고, 32 GB 구성은 더 작은 모델에 맞습니다. [apple.com](https://www.apple.c
+- 구독료 전체를 계산해야 합니까, 아니면 로컬 모델로 대체할 수 있는 부분만 계산해야 합니까?
+- 실제로 해지할 부분만 계산하십시오. ZimaSpace의 가정용 AI 서버 가이드(2026년 12월 23일에 읽음)는 월 $263의 구독료 중 월 약 $120를 현실적으로 로컬 모델로 옮길 수 있는 예를 들고, 그 $120를 기준으로 회수를 계산합니다. 여기서도 같은 기준을 적용하십시오. 웹 검색이나 이미지 기능 때문에 ChatGPT Plus를 유지한다면 줄어드는 비용이 적어지고 손익분기는 멀어집니다.
+- 더 저렴한 요금제나 무료 요금제를 쓰면 답이 달라집니까?
+- 그렇습니다. EU 위치에서 2026년 12월 23일에 읽은 OpenAI 요금 페이지에는 월 €8의 Go 요금제("may include ads")와 무료 요금제가 있습니다. 더 저렴한 요금제 대비로는 같은 카드의 회수 기간이 훨씬 길어지고, 무료 요금제는 비용이 들지 않으므로 GPU는 비용만으로는 이를 상대로 회수될 수 없습니다. 이 경우 GPU를 사는 이유는 프라이버시, 오프라인 사용, 사용 한도 부담 감소가 됩니다.
+- 전기 요금을 무시해도 된다고 가정함. 100 W를 24시간 쓰면 $0.19/kWh 기준 연 약 $166입니다.
+- [EIA: Electric Power Monthly, 전력 평균 소매 가격 표 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) -- 2026년 10월 미국 가정용 18.64센트/kWh(잠정치, 2026년 12월 22일 발표), 2026년 12월 23일에 읽음.
+- [InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) -- 2026년 10월까지의 RTX 4090 실거래가 범위와 판매점별 RTX 5090 가격 범위(페이지는 2026년 11월 27일 갱신, 2026년 12월 23일에 읽음).
+- [InsiderLLM: cost to run LLMs locally](https://insiderllm.com/guides/cost-to-run-llms-locally/) -- 중고 RTX 3090 실거래가 범위(2026년 11월 23일 갱신)와 PC 나머지 부품 몫 약 100 W, 2026년 12월 23일에 읽음.
+- [BuySellRAM: NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) -- 2026년 12월 10~11일에 수집한 RTX 5060 Ti 16 GB, RTX 4090, RTX 5090 호가(호가이며 체결 가격이 아닙니다), 2026년 12월 23일에 읽음.
+- [OpenAI: ChatGPT 요금](https://chatgpt.com/pricing) -- 2026년 12월 23일에 EU 위치에서 읽음(유로 가격).
+- [OpenAI Help: What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) -- $20/월, 2026년 12월 23일에 읽음.
+- [OpenAI Help: ChatGPT Pro](https://help.openai.com/en/articles/9793128) -- Pro 100은 월 €103, Pro 200은 월 €229이며 월 결제. 2026년 12월 23일에 읽음.
+- [Omni Calculator: AI computer vs ChatGPT cost](https://www.omnicalculator.com/insights/technology/is-an-ai-computer-worth-it-instead-of-chatgpt-we-did-the-math) -- 2026년 11월 1일 ChatGPT Pro $100 미국 정가, 2026년 12월 23일에 읽음.
+- [MindStudio: Is local AI worth it?](https://www.mindstudio.ai/blog/local-ai-vs-cloud-ai-cost-math) -- $100, $200, $500 월간 요금제, 2026년 12월 23일에 읽음.
+- [ZimaSpace: 홈 AI 서버 vs AI 구독](https://shop.zimaspace.com/ko/blogs/buying-guide/home-ai-server-vs-ai-subscriptions-cost) -- 대체 가능한 지출 예시, 2026년 12월 23일에 읽음.
+- [다나와 커뮤니티: AI 구독이냐 내 PC냐](https://dpg.danawa.com/board/ai/6081037) -- 로컬 모델 대 ChatGPT Plus 비교 테스트와 약 258원/kWh 가정, 2026년 12월 23일에 읽음.
+- [Anthropic: Claude 요금제와 가격](https://claude.com/pricing) -- 2026년 12월 23일에 읽음.
+- [Ollama: llama3.3 모델 라이브러리](https://ollama.com/library/llama3.3) -- 70B 다운로드 크기: 43 GB, 2026년 12월 23일에 읽음.
+- [Apple: Mac mini](https://www.apple.com/mac-mini/) -- M6와 M5 Pro 구성, 2026년 12월 23일에 읽음.
+- 새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT 구독료(Plus $240/년) 대비 약 39~40개월에 손익분기에 도달합니다. Plus와 $100 요금제 비교표(USD).
+- 여기서 쓴 요금의 두 배(약 $0.38/kWh)라면 연 약 $10(주 5시간)의 전기 요금은 연 약 $20가 되어 Plus 대비 손익분기가 약 40개월에서 약 42개월로 늘어납니다. 본인의 요금을 사용하십시오.
+- 그렇습니다. 중고 RTX 4090의 실제 거래가는 InsiderLLM 트래커(2026년 11월 27일 갱신, 거래는 2026년 10월까지)에서 $2,575~3,010였고, BuySellRAM의 새 RTX 5060 Ti 16 GB 호가는 2026년 12월 10~11일에 약 $775로 NVIDIA 출시 권장 소비자가 $429보다 높았습니다. 회수 기간은 구매 시점에 크게 좌우되며, 가격은 어느 방향으로든 움직일 수 있습니다.
+- GPU 대신 $100 ChatGPT 요금제를 사야 합니까?
+- $100 요금제는 연 $1,200이므로, 중고 RTX 4090(중앙 판매가 $2,860)은 구매 가격만으로 약 29개월에 이를 상대로 회수됩니다. 24 GB 카드 한 장에는 70B 모델 Q4(약 43 GB)가 들어가지 않으므로, 이 계산은 약 32B까지의 모델을 가정합니다. 가장 강력한 클라우드 모델이 필요하고 하드웨어 작업을 원하지 않는다면 그 요금제가 더 맞을 수 있습니다. 직접 작업으로 둘을 비교하십시오.
+- apple.com/mac-mini(2026년 12월 23일에 읽음)에 따르면 Mac mini는 현재 M6(최대 32 GB 통합 메모리)와 M5 Pro(최대 64 GB)로 제공되며, 페이지에는 시작 가격이 없었습니다. 이 페이지에는 새 칩의 독립적인 tok/s 벤치마크와 가격이 없습니다. 메모리만 놓고 보면 64 GB 구성은 Q4의 70B 모델(약 43 GB)에 충분하고, 32 GB 구성은 더 작은 모델에 맞습니다. apple.com에서 최신 사양과 가격을 확인한 뒤 이 페이지의 손익분기 공식(가격 ÷ 연간 구독 비용)을 적용하십시오
+- 구독료 전체를 계산해야 합니까, 아니면 로컬 모델로 대체할 수 있는 부분만 계산해야 합니까?
+- 실제로 해지할 부분만 계산하십시오. ZimaSpace의 가정용 AI 서버 가이드(2026년 12월 23일에 읽음)는 월 $263의 구독료 중 월 약 $120를 현실적으로 로컬 모델로 옮길 수 있는 예를 들고, 그 $120를 기준으로 회수를 계산합니다. 여기서도 같은 기준을 적용하십시오. 웹 검색이나 이미지 기능 때문에 ChatGPT Plus를 유지한다면 줄어드는 비용이 적어지고 손익분기는 멀어집니다.
+- 더 저렴한 요금제나 무료 요금제를 쓰면 답이 달라집니까?
+- 그렇습니다. EU 위치에서 2026년 12월 23일에 읽은 OpenAI 요금 페이지에는 월 €8의 Go 요금제("may include ads")와 무료 요금제가 있습니다. 더 저렴한 요금제 대비로는 같은 카드의 회수 기간이 훨씬 길어지고, 무료 요금제는 비용이 들지 않으므로 GPU는 비용만으로는 이를 상대로 회수될 수 없습니다. 이 경우 GPU를 사는 이유는 프라이버시, 오프라인 사용, 사용 한도 부담 감소가 됩니다.
+- GPU 합계 $795 vs ChatGPT Plus $1,200. 가벼운 사용에는 무료 요금제로 충분할 수 있습니다.
+- GPU 합계 $824 vs ChatGPT Plus $1,200. GPU가 $376 저렴합니다. 손익분기: 약 39~40개월.
+- GPU 합계 $874 vs ChatGPT Plus $1,200. GPU가 $326 저렴합니다.
+- GPU 합계 $973 vs ChatGPT Plus $1,200. GPU가 $227 저렴합니다.
+- GPU $1,170 vs $100 요금제(5년 $6,000). 로컬 모델이 필요를 충족하면 GPU가 $4,830 저렴합니다.

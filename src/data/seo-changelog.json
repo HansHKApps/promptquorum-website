@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -137551,6 +137551,839 @@
     "baseline": {
       "position": 25.03,
       "impressions": 616,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "633ca7de-1b14-4ac1-babc-96f8f64a1dbb",
+    "slug": "power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
+    "date": "2026-12-23T18:19:21.359Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama for enterprise LLM inference: multi-GPU, Kubernetes, licensing cost, and why TGI is now in maintenance mode.",
+        "new": "vLLM, TGI, NVIDIA NIM and Ollama compared for enterprise LLM inference: multi-GPU, Kubernetes, licensing, vLLM alternatives and TGI maintenance mode."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama für Enterprise-Inferenz: Multi-GPU-Betrieb, Kubernetes, Lizenzkosten und warum TGI jetzt im Wartungsmodus ist.",
+        "new": "vLLM, TGI, NVIDIA NIM und Ollama im Vergleich für Enterprise-LLM-Inferenz: Multi-GPU, Kubernetes, Lizenzierung, vLLM-Alternativen und TGI im Wartungsmodus."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence en entreprise : multi-GPU, Kubernetes, coût des licences et pourquoi TGI est en mode maintenance.",
+        "new": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence LLM en entreprise : multi-GPU, Kubernetes, licences, alternatives à vLLM et TGI en maintenance."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia empresarial: multi-GPU, Kubernetes, coste de licencias y por qué TGI está en modo de mantenimiento.",
+        "new": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia LLM empresarial: multi-GPU, Kubernetes, licencias, alternativas a vLLM y TGI en mantenimiento."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM e Ollama para inferência corporativa: multi-GPU, Kubernetes, custo de licenças e por que o TGI está em modo de manutenção.",
+        "new": "vLLM, TGI, NVIDIA NIM e Ollama para inferência LLM empresarial: multi-GPU, Kubernetes, licenciamento, alternativas ao vLLM e TGI em manutenção."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM、Ollamaをエンタープライズ推論で比較。マルチGPU、Kubernetes、ライセンス費用、TGIがメンテナンスモードである理由。",
+        "new": "vLLM、TGI、NVIDIA NIM、Ollamaを企業向けLLM推論で比較。マルチGPU、Kubernetes、ライセンス、vLLMの代替、メンテナンスモードのTGI。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业推理对比：多 GPU、Kubernetes、许可成本，以及 TGI 为何进入维护模式。",
+        "new": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业级 LLM 推理对比：多 GPU、Kubernetes、许可、vLLM 替代方案与维护模式的 TGI。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة vLLM وTGI وNVIDIA NIM وOllama للاستدلال المؤسسي: عدة GPU وKubernetes وتكلفة التراخيص ولماذا دخل TGI وضع الصيانة.",
+        "new": "مقارنة vLLM وTGI وNVIDIA NIM وOllama لاستدلال LLM في المؤسسات: عدة GPU وKubernetes والترخيص وبدائل vLLM وTGI في وضع الصيانة."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "엔터프라이즈 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스 비용, TGI가 유지보수 모드인 이유.",
+        "new": "엔터프라이즈 LLM 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스, vLLM 대안, 유지보수 모드의 TGI."
+      }
+    ],
+    "reason": "Refresh: attributed vendor claims, vLLM alternatives (SGLang, Red Hat AI Inference) and TGI maintenance mode in meta description, all 9 locales",
+    "queries": [
+      "vllm vs tgi",
+      "nvidia nim vs vllm",
+      "tgi vs vllm",
+      "enterprise llm inference",
+      "vllm alternatives"
+    ],
+    "baseline": {
+      "position": 12.05,
+      "impressions": 1478,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "64901aea-044c-40c3-a4f8-f223405c33de",
+    "slug": "power-local-llm/local-multimodal-pipeline-voice-vision-text",
+    "date": "2026-12-23T17:55:33.873Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
+        "new": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Run a GPT-4V alternative fully on-device in 2026: whisper.cpp, Gemma 4, Qwen3-VL, Ollama and Piper TTS. Full Python orchestrator, no cloud.",
+        "new": "Build an on-device alternative to GPT-4V in 2026: whisper.cpp, Gemma 4, Qwen3-VL, Ollama and Piper TTS, with sizes, hardware tiers and Python code."
+      },
+      {
+        "field": "de.title",
+        "old": "Lokale multimodale KI-Pipeline 2026: Sprache, Vision und Text-Modelle offline kombinieren",
+        "new": "Lokale multimodale KI-Pipeline 2026: Sprache, Bild und Text offline kombinieren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale multimodale KI-Pipeline 2026: whisper.cpp (Sprache), Gemma 4 E4B (Vision), Ollama (Text) und Piper TTS. Architektur, Hardware-Tiers und Code. Offline.",
+        "new": "On-Device-Alternative zu GPT-4V 2026 aufbauen: whisper.cpp, Gemma 4, Qwen3-VL, Ollama und Piper TTS, mit Modellgrößen, Hardware-Stufen und Python-Code."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Construire un pipeline IA multimodal local en 2026 : whisper.cpp pour la saisie vocale, Gemma 4 E4B pour la vision, Ollama pour le raisonnement textuel, Piper TTS pour la sortie vocale. Architecture, niveaux matériels, cas d\\'usage et code Python de l\\'orchestrateur. Entièrement hors ligne.",
+        "new": "Construire en 2026 une alternative locale à GPT-4V : whisper.cpp, Gemma 4, Qwen3-VL, Ollama et Piper TTS, avec tailles, niveaux de matériel et code Python."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルマルチモーダルAIパイプライン2026：音声+ビジョン+テキストをオフラインで",
+        "new": "ローカルマルチモーダルAI 2026：音声・画像・テキスト"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年にローカルマルチモーダルAIパイプラインを構築：音声入力にwhisper.cpp、ビジョンにGemma 4 E4B、テキスト推論にOllama、音声出力にPiper TTS。アーキテクチャ、ハードウェア階層、ユースケース、Pythonオーケストレーターコード。完全オフライン対応。",
+        "new": "2026年版GPT-4Vのオンデバイス代替を構築：whisper.cpp、Gemma 4、Qwen3-VL、Ollama、Piper TTS。モデルサイズ、ハードウェア階層、Pythonコード付き。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年构建本地多模态AI流水线：语音输入用whisper.cpp，视觉用Gemma 4 E4B，文本推理用Ollama，语音输出用Piper TTS。包含架构设计、硬件配置层级、使用场景和Python编排器代码。完全离线运行。",
+        "new": "2026年搭建GPT-4V的设备端替代方案：whisper.cpp、Gemma 4、Qwen3-VL、Ollama 和 Piper TTS，附模型大小、硬件层级和 Python 代码。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Ejecuta IA de voz, visión y texto en local en 2026 con whisper.cpp, Gemma 4 E4B, Ollama y Piper TTS. Orquestador Python completo, sin nube ni claves de API.",
+        "new": "Construye en 2026 una alternativa local a GPT-4V: whisper.cpp, Gemma 4, Qwen3-VL, Ollama y Piper TTS, con tamaños, niveles de hardware y código Python."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Rode IA de voz, visão e texto localmente em 2026 com whisper.cpp, Gemma 4 E4B, Ollama e Piper TTS. Orquestrador Python completo, sem nuvem nem chaves de API.",
+        "new": "Monte em 2026 uma alternativa local ao GPT-4V: whisper.cpp, Gemma 4, Qwen3-VL, Ollama e Piper TTS, com tamanhos, níveis de hardware e código Python."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "خط أنابيب بدون اتصال: whisper.cpp للصوت وGemma 4 E4B للرؤية وOllama للنص وPiper TTS للإخراج. منسِّق Python غير متزامن مع 5 حالات استخدام عملية محلية.",
+        "new": "ابنِ في 2026 بديلًا محليًا لـ GPT-4V: whisper.cpp وGemma 4 وQwen3-VL وOllama وPiper TTS، مع أحجام النماذج ومستويات الأجهزة وشيفرة Python."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 whisper.cpp, Gemma 4 E4B, Ollama, Piper TTS로 음성·비전·텍스트 AI를 로컬에서 실행하세요. 완전한 Python 오케스트레이터 코드 포함, 클라우드나 API 키 불필요.",
+        "new": "2026년 GPT-4V의 온디바이스 대안 구축: whisper.cpp, Gemma 4, Qwen3-VL, Ollama, Piper TTS. 모델 크기, 하드웨어 등급, Python 코드 포함."
+      }
+    ],
+    "reason": "full refresh: sourced sizes, prices, hardware tiers; data-free meta review (GSC too sparse per locale); EN/DE titles shortened for mobile first screen",
+    "queries": [
+      "how to use llm with computer vision pipeline",
+      "i want to build a proactive ai assistant that continuously understands live camera and microphone input",
+      "best realtime voice and video understanding models for edge devices?"
+    ],
+    "baseline": {
+      "position": 12.3,
+      "impressions": 580,
+      "clicks": 2,
+      "ctr": 0.0034482758620689655,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4d65f316-6e61-4e9c-b427-f6af7b8bee22",
+    "slug": "local-llms/local-llms-vs-cloud-apis",
+    "date": "2026-12-23T18:26:17.016Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local LLMs vs Cloud APIs 2026: Privacy, Cost, and Quality",
+        "new": "Local LLM vs Cloud LLM API 2026: Cost, Privacy, Speed"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Local LLMs cost $0/token after hardware; cloud APIs cost $0.15-$60/1M tokens. Full 2026 comparison: privacy, cost, speed, quality across 8 factors.",
+        "new": "Local LLM or cloud LLM API? Compare cost, privacy, speed and quality across 8 factors, with provider prices and community speed tests, all dated 2026."
+      },
+      {
+        "field": "es.title",
+        "old": "LLMs locales vs APIs en la nube: ¿Cuál deberías usar en 2026?",
+        "new": "LLMs locales vs APIs en la nube: ¿cuál deberías usar en 2026?"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLMs locales vs APIs cloud 2026: privacidad, costo, calidad",
+        "new": "LLM local vs API en la nube 2026: costo y privacidad"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Los LLMs locales cuestan $0/token tras el hardware; las APIs cloud, $0.15–$60/1M tokens. Comparación 2026 de privacidad, costo, velocidad y calidad.",
+        "new": "¿LLM local o API en la nube? Compara costo, privacidad, velocidad y calidad en 8 factores, con precios de proveedores y pruebas de la comunidad de 2026."
+      },
+      {
+        "field": "ar.title",
+        "old": "نماذج ⁨LLM⁩ المحلية مقابل واجهات ⁨API⁩ السحابية: أيهما يجب أن تستخدم في ⁨2026⁩؟",
+        "new": "نماذج LLM المحلية مقابل واجهات API السحابية: أيهما تختار في 2026؟"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLM⁩ محلي مقابل ⁨API⁩ السحابية ⁨2026⁩: ⁨8⁩ عوامل للمقارنة",
+        "new": "LLM محلي مقابل API سحابي 2026: التكلفة والخصوصية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨LLM⁩ المحلية تكلّف ⁨0⁩$/رمز بعد العتاد؛ ⁨API⁩ السحابية بين ⁨0.15⁩$ و⁨60⁩$/مليون رمز. مقارنة ⁨2026⁩ عبر ⁨8⁩ عوامل: الخصوصية والتكلفة والسرعة والجودة.",
+        "new": "LLM محلي أم API سحابي؟ قارن التكلفة والخصوصية والسرعة والجودة في 8 عوامل، مع أسعار المزوّدين واختبارات سرعة من المجتمع لعام 2026."
+      },
+      {
+        "field": "pt.title",
+        "old": "LLMs Locais vs APIs na Nuvem: Qual Usar em 2026?",
+        "new": "LLMs locais vs APIs na nuvem: qual usar em 2026?"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLMs Locais vs APIs na Nuvem 2026: privacidade, custo, qualidade",
+        "new": "LLM local vs API na nuvem 2026: custo e privacidade"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "LLMs locais custam $0/token após o hardware; APIs na nuvem custam $0,15–$60/1M tokens. Comparação 2026 de privacidade, custo, velocidade e qualidade.",
+        "new": "LLM local ou API na nuvem? Compare custo, privacidade, velocidade e qualidade em 8 fatores, com preços de provedores e testes da comunidade de 2026."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale LLMs vs. Cloud-APIs 2026: Datenschutz und Kosten",
+        "new": "Lokales LLM vs. Cloud-API 2026: Kosten, Datenschutz, Tempo"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale LLMs kosten $0/Token nach Hardware; Cloud-APIs $0,15-$60/1 Mio. Tokens. 2026-Vergleich über 8 Faktoren: Datenschutz, Kosten, Qualität.",
+        "new": "Lokales LLM oder Cloud-API? Vergleich von Kosten, Datenschutz, Tempo und Qualität in 8 Faktoren, mit Anbieterpreisen und Community-Tempotests 2026."
+      },
+      {
+        "field": "fr.title",
+        "old": "LLMs locaux vs APIs cloud : Que choisir en 2026 ?",
+        "new": "LLMs locaux vs APIs cloud : que choisir en 2026 ?"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LLMs locaux vs APIs cloud 2026 : Confidentialité et coûts",
+        "new": "LLM local vs API cloud 2026 : coûts et confidentialité"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LLMs locaux : $0/token après le matériel ; APIs cloud : $0,15-$60/1M tokens. Comparaison 2026 : confidentialité, coûts, qualité sur 8 facteurs.",
+        "new": "LLM local ou API cloud ? Comparez coûts, confidentialité, vitesse et qualité sur 8 facteurs, avec tarifs des fournisseurs et tests communautaires de 2026."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルLLM vs クラウドAPI 2026：プライバシーとコスト比較",
+        "new": "ローカルLLMとクラウドAPI比較2026：コスト・速度"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ローカルLLMはハードウェア投資後$0/トークン；クラウドAPIは$0.15〜$60/100万トークン。プライバシー・コスト・品質を8つの要素で2026年完全比較。",
+        "new": "ローカルLLMとクラウドAPIを比較します。コスト、プライバシー、速度、品質を8要素で整理し、2026年の料金と速度データを出典付きで示します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地LLM vs 云端API 2026：隐私与成本全面对比",
+        "new": "本地LLM与云端API对比2026：成本、隐私、速度"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "本地LLM硬件投资后每token费用为$0；云端API费用为$0.15-$60/百万token。2026年完整对比：隐私、成本、质量8大因素。",
+        "new": "本地LLM还是云端API？从成本、隐私、速度和质量等8个因素对比，并附带2026年的厂商价格与速度测试数据及出处，帮助你按数据敏感度和用量做选择。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 LLM vs 클라우드 API 2026: 프라이버시, 비용, 품질 비교",
+        "new": "로컬 LLM vs 클라우드 LLM API 2026: 비용·속도"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "로컬 LLM은 하드웨어 투자 후 토큰당 $0입니다. 클라우드 API는 1M 토큰당 $0.15~$60입니다. 2026년 전체 비교: 프라이버시, 비용, 속도, 품질 8가지 요소.",
+        "new": "로컬 LLM과 클라우드 LLM API의 비용, 프라이버시, 속도, 품질을 8가지 요소로 비교하고, 2026년 제공사 가격과 속도 테스트 결과를 출처와 함께 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh in 9 locales: new seoTitle/meta/lead with dated provider prices, attributed privacy terms, break-even and REST API FAQs, sourced speed and quality figures; DE/JA/KO wording adapted to GSC queries",
+    "queries": [
+      "cloud for llm",
+      "llm api vs rest api",
+      "cloud llms",
+      "cloud llm",
+      "lokales llm",
+      "ローカルllm クラウドapi 比較 自社インフラ",
+      "로컬 llm 비용"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 694,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "01f96b02-db0f-48cc-bc9c-82385e51fb2f",
+    "slug": "power-local-llm/gpu-server-hosting-cudo-cherry-database-mart",
+    "date": "2026-12-23T18:40:48.672Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (and LumaDock GPU VPS)",
+        "new": "Dedicated GPU Server Hosting 2026: CUDO, Cherry, Database Mart"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "GPU Server Hosting 2026: CUDO, Cherry, Database Mart",
+        "new": "Dedicated GPU Server Hosting 2026: Cherry, Database Mart"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "GPU server hosting 2026: CUDO says it closed on-demand, Cherry lists A100 from $2.362/hr, Database Mart H100 $1,039.60/mo first term (renews $2,599).",
+        "new": "Dedicated GPU server hosting compared: Cherry Servers A100 from $2.160/hr, Database Mart (GPU Mart) H100 from $2,099/mo, CUDO now clusters only."
+      },
+      {
+        "field": "de.title",
+        "old": "GPU-Server-Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (und LumaDock GPU VPS)",
+        "new": "GPU-Server mieten 2026: CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GPU-Server-Hosting 2026: CUDO, Cherry, Database Mart",
+        "new": "GPU-Server mieten 2026: Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "GPU-Server-Hosting 2026: CUDO nach eigenen Angaben ohne On-Demand, Cherry A100 ab 2,362 $/Std., Database Mart H100 1.039,60 $/Mo. im 1. Term (danach 2.599 $).",
+        "new": "GPU-Server mieten im Vergleich: Cherry Servers A100 ab 2,160 $/Std., Database Mart (GPU Mart) H100 ab 2.099 $/Monat, CUDO nur noch Cluster ab 128 GPUs."
+      },
+      {
+        "field": "fr.title",
+        "old": "Hébergement de serveurs GPU 2026 : CUDO Compute, Cherry Servers, Database Mart (et LumaDock GPU VPS)",
+        "new": "Serveur GPU dédié 2026 : CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Serveurs GPU dédiés 2026 : CUDO, Cherry, Database Mart",
+        "new": "Serveur GPU dédié 2026 : Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Serveurs GPU 2026 : CUDO indique avoir fermé son offre à la demande, Cherry propose l\\'A100 dès 2,362 $/h, Database Mart H100 à 1 039,60 $/mois (puis 2 599 $).",
+        "new": "Serveur GPU dédié comparé : Cherry Servers A100 dès 2,160 $/h, Database Mart (GPU Mart) H100 dès 2 099 $/mois, CUDO réservé aux clusters de 128 GPU."
+      },
+      {
+        "field": "es.title",
+        "old": "Alojamiento de servidores con GPU 2026: CUDO Compute, Cherry Servers, Database Mart (y GPU VPS de LumaDock)",
+        "new": "Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Servidores con GPU 2026: CUDO, Cherry y Database Mart",
+        "new": "Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Servidores con GPU 2026: CUDO indica que cerró el on-demand, Cherry A100 desde US$ 2,362/h, Database Mart H100 US$ 1.039,60/mes (renueva US$ 2.599).",
+        "new": "Servidor GPU dedicado comparado: Cherry Servers A100 desde 2,160 $/h, Database Mart (GPU Mart) H100 desde 2.099 $/mes, CUDO solo clústeres de 128 GPU."
+      },
+      {
+        "field": "ja.title",
+        "old": "GPUサーバーホスティング（2026）：CUDO Compute、Cherry Servers、Database Mart（とLumaDock GPU VPS）",
+        "new": "専用GPUサーバーホスティング2026：CUDO、Cherry Servers、Database Mart"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GPUサーバーホスティング比較2026：CUDOなど",
+        "new": "GPUサーバー ホスティング 2026：CUDO Compute"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUサーバーホスティング2026：CUDOは公式にオンデマンド終了と表示、CherryはA100が1時間2.362ドルから、Database MartはH100が初回月1,039.60ドル（更新後2,599ドル）。",
+        "new": "GPUサーバーホスティングを比較。Cherry ServersはA100が1時間2.160ドルから、Database Mart（GPU Mart）はH100が月2,099ドルから。CUDOは128GPU以上向けです。"
+      },
+      {
+        "field": "zh.title",
+        "old": "GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（及 LumaDock GPU VPS）",
+        "new": "GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GPU服务器托管2026：CUDO、Cherry等",
+        "new": "GPU服务器托管2026：Cherry Servers等对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "GPU 服务器托管 2026：CUDO 称已关闭按需平台，Cherry A100 每小时 $2.362 起，Database Mart H100 首期每月 $1,039.60（续费 $2,599）。",
+        "new": "GPU服务器托管对比：Cherry Servers A100 每小时 $2.160 起，Database Mart（GPU Mart）H100 每月 $2,099 起，CUDO 仅提供集群。"
+      },
+      {
+        "field": "ko.title",
+        "old": "GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart (및 LumaDock GPU VPS)",
+        "new": "전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GPU 서버 호스팅 2026: CUDO·Cherry 등",
+        "new": "GPU 서버 호스팅 2026: Cherry·Database Mart"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU 서버 호스팅 2026: CUDO는 온디맨드를 종료했다고 밝힘, Cherry A100 시간당 $2.362부터, Database Mart H100 첫 약정 월 $1,039.60(갱신 $2,599).",
+        "new": "GPU 서버 호스팅 비교: Cherry Servers A100은 시간당 $2.160부터, Database Mart(GPU Mart) H100은 월 $2,099부터, CUDO는 클러스터 전용입니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Hospedagem de Servidor GPU 2026: CUDO Compute, Cherry Servers, Database Mart (e GPU VPS da LumaDock)",
+        "new": "Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Hospedagem de GPU 2026: CUDO, Cherry, Database Mart",
+        "new": "Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Hospedagem de GPU 2026: a CUDO diz ter encerrado o sob demanda, Cherry A100 a partir de US$ 2,362/h, Database Mart H100 US$ 1.039,60/mês (renova US$ 2.599).",
+        "new": "Servidor GPU dedicado comparado: Cherry Servers A100 desde US$ 2,160/h, Database Mart (GPU Mart) H100 desde US$ 2.099/mês, CUDO só clusters de 128 GPUs."
+      },
+      {
+        "field": "ar.title",
+        "old": "استضافة خوادم GPU 2026: CUDO Compute وCherry Servers وDatabase Mart (وLumaDock GPU VPS)",
+        "new": "استضافة خوادم GPU 2026: CUDO، Cherry، Database Mart"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "استضافة خوادم GPU 2026: CUDO وCherry وDatabase Mart",
+        "new": "استضافة خوادم GPU المخصصة 2026: Cherry وDatabase Mart"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "استضافة خوادم GPU 2026: CUDO تذكر أنها أغلقت الطلب الفوري، وCherry تُدرج A100 من $2.362/ساعة، وDatabase Mart H100 بـ $1,039.60/شهر أولًا (يتجدد $2,599).",
+        "new": "مقارنة استضافة خوادم GPU: A100 لدى Cherry Servers من $2.160 للساعة، وH100 لدى Database Mart (GPU Mart) من $2,099 شهريًا، وCUDO عناقيد فقط."
+      }
+    ],
+    "reason": "Full refresh: provider pages read 2026-12-23, new EN title/meta/lead from GSC queries (dedicated gpu server hosting, gpu mart), per-term prices, risk section, local examples",
+    "queries": [
+      "dedicated gpu server hosting",
+      "gpu server hosting",
+      "gpu mart",
+      "gpu-mart",
+      "gpumart",
+      "lumadock"
+    ],
+    "baseline": {
+      "position": 28.85,
+      "impressions": 328,
+      "clicks": 1,
+      "ctr": 0.003048780487804878,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "48ba1fb6-ea0c-4c2a-a076-f7ad8ba79658",
+    "slug": "prompt-bites/is-balcony-solar-legal-utah",
+    "date": "2026-12-23T19:07:22.504Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Utah HB 340 has applied since May 7, 2025: plug-in solar up to 1,200 W, no utility approval or fees, UL or equivalent lab certification. Not legal advice.",
+        "new": "Per its text, Utah HB 340 has applied since May 7, 2025: plug-in solar to 1,200 W, no utility approval, UL or equal certification. H.B. 29 may change it."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Utah HB 340 gilt seit 7. Mai 2025: Steckersolar bis 1.200 W, ohne Genehmigung oder Gebühr, UL- oder gleichwertige Zertifizierung. Keine Rechtsberatung.",
+        "new": "Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Versorger-Zustimmung, UL- oder gleichwertige Zertifizierung. H.B. 29 offen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Le solaire de balcon est-il légal dans l'Utah ?",
+        "new": "Le solaire de balcon est-il légal dans l’Utah ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La loi HB 340 de l\\'Utah s\\'applique depuis le 7 mai 2025 : solaire branchable jusqu\\'à 1 200 W, sans frais ni accord, certification UL ou équivalente.",
+        "new": "La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certification UL ou équivalente."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認や手数料が不要で、UL等の認証が必要。法的助言ではありません。",
+        "new": "条文によると、ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認が不要で、UL等の認証が必要。H.B. 29で変わる可能性があります。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准或付费，需UL或等效实验室认证。本文非法律意见。",
+        "new": "据条文，犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准，需UL或等效实验室认证。H.B. 29可能带来变化。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La ley HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación ni tarifas, con certificación UL o equivalente.",
+        "new": "Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con UL o equivalente."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A lei HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação nem taxas da concessionária, certificação UL ou equivalente.",
+        "new": "Segundo o texto, a HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação da concessionária, certificação UL ou equivalente."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة أو رسوم من الشركة، مع اعتماد UL أو معادل. ليست استشارة قانونية.",
+        "new": "وفق نصه يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة الشركة، مع اعتماد UL أو معادل. وقد يغيّره H.B. 29."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인·수수료가 없고 UL 등 인증이 필요합니다. 법률 자문 아님.",
+        "new": "조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용. 1,200W 이하 플러그인 태양광은 전력회사 승인 불필요, UL 또는 동등 인증 필요. H.B. 29로 변경 가능."
+      }
+    ],
+    "reason": "Full refresh: HB 340 attributed to enrolled text and Utah Code, H.B. 29 (2027) proposal added, certification sources (RMP, UL Solutions, Hoymiles/CSA claim) attributed, EIA rate economics, 9-locale parity, new heroes",
+    "queries": [
+      "balcony solar utah",
+      "utah balcony solar law",
+      "utah plug in solar law",
+      "is plug in solar legal in utah",
+      "utah plug in solar"
+    ],
+    "baseline": {
+      "position": 19.42,
+      "impressions": 103,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c3f1413e-ffae-4987-be7e-662636f7a4ad",
+    "slug": "prompt-bites/is-balcony-solar-legal-maine",
+    "date": "2026-12-23T19:11:39.716Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Maine LD 1730, signed April 6, 2026: plug-in solar up to 1,200 W; an electrician and utility notice above 420 W, per PV Tech. Not legal advice.",
+        "new": "Maine\\'s LD 1730, signed April 6, 2026: plug-in solar up to 1,200 W; above 420 W an electrician and utility notice, per the statute. Not legal advice."
+      },
+      {
+        "field": "de.title",
+        "old": "Ist Balkonsolar in Maine legal?",
+        "new": "Ist ein Balkonkraftwerk in Maine legal?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Ist Balkonsolar in Maine legal? LD 1730 | Prompt Bites",
+        "new": "Balkonkraftwerk in Maine legal? LD 1730 | Prompt Bites"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Maine LD 1730, am 6. April 2026 unterzeichnet: Steckersolar bis 1.200 W; ab 420 W Elektriker und Meldung nötig (PV Tech). Keine Rechtsberatung.",
+        "new": "Maines LD 1730, am 6. April 2026 unterzeichnet: Steckersolar bis 1.200 W; über 420 W Elektrofachkraft und Meldung laut Text. Keine Rechtsberatung."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Maine LD 1730, signée le 6 avril 2026 : solaire branchable jusqu\\'à 1 200 W ; électricien et notification au-delà de 420 W (PV Tech). Pas un avis juridique.",
+        "new": "LD 1730 du Maine, signée le 6 avril 2026 : solaire enfichable jusqu\\'à 1 200 W ; au-delà de 420 W, électricien, avis selon le texte. Pas un avis juridique."
+      },
+      {
+        "field": "ja.title",
+        "old": "メイン州でバルコニーソーラーは合法ですか?",
+        "new": "メイン州でバルコニーソーラーは合法ですか？"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "メイン州バルコニーソーラー合法？ | Prompt Bites",
+        "new": "メイン州のベランダソーラーは合法？LD 1730"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "メイン州LD 1730は2026年4月6日に署名。1,200Wまでのプラグイン式ソーラー。420W超は電気技師と電力会社への通知が必要（PV Tech）。法的助言ではありません。",
+        "new": "メイン州LD 1730は2026年4月6日に署名。1,200Wまでのプラグイン式ソーラーを認め、420W超は電気技師と電力会社への届出が条文上必要。法的助言ではありません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "缅因州的阳台太阳能合法吗?",
+        "new": "缅因州的阳台太阳能合法吗？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "缅因州阳台太阳能合法吗？ | Prompt Bites",
+        "new": "缅因州阳台太阳能合法吗？LD 1730的条件与来源"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "缅因州LD 1730于2026年4月6日签署：1,200瓦以内插电式太阳能；超过420瓦须电工安装并通知电力公司（PV Tech）。本文非法律意见。",
+        "new": "缅因州LD 1730于2026年4月6日签署：允许1,200瓦以内插电式太阳能；超过420瓦须电工安装并通知电力公司（据法案文本）。本文非法律意见。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "¿Es legal el solar de balcón en Maine? | Prompt Bites",
+        "new": "¿Es legal la energía solar de balcón en Maine? LD 1730"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Maine LD 1730, firmada el 6 de abril de 2026: solar enchufable hasta 1200 W; electricista y aviso sobre 420 W (PV Tech). No es asesoría legal.",
+        "new": "LD 1730 de Maine, firmada el 6 de abril de 2026: solar enchufable hasta 1.200 W; sobre 420 W, electricista y aviso según el texto. No es asesoría."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Maine LD 1730, sancionada em 6 de abril de 2026: solar plug-in até 1.200 W; eletricista e aviso acima de 420 W (PV Tech). Não é aconselhamento jurídico.",
+        "new": "LD 1730 do Maine, sancionada em 6 de abril de 2026: solar plug-in até 1.200 W; acima de 420 W, eletricista e aviso à concessionária, segundo o texto."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "قانون LD 1730 في مين وُقّع في 6 أبريل 2026: طاقة شمسية قابلة للتوصيل حتى 1,200 واط؛ كهربائي وإخطار فوق 420 واط (PV Tech). ليست استشارة قانونية.",
+        "new": "قانون LD 1730 في مين وُقّع في 6 أبريل 2026: طاقة شمسية قابلة للتوصيل حتى 1,200 واط؛ فوق 420 واط كهربائي وإخطار لشركة الكهرباء. ليست استشارة قانونية."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "메인주 발코니 태양광은 합법? | Prompt Bites",
+        "new": "메인주 발코니 태양광 합법? LD 1730 | Prompt Bites"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "메인주 LD 1730은 2026년 4월 6일 서명. 1,200W 이하 플러그인 태양광, 420W 초과는 전기기사와 전력회사 통보 필요(PV Tech). 법률 자문 아님.",
+        "new": "메인주 LD 1730은 2026년 4월 6일 서명. 1,200W 이하 플러그인 태양광 허용, 420W 초과는 전기기사와 전력회사 통보가 필요합니다(조문 기준). 법률 자문이 아닙니다."
+      }
+    ],
+    "reason": "Refresh against chaptered LD 1730 text; meta rewritten (3 certification routes, effective-date source); no GSC-ranked query data (24 impressions, 28d)",
+    "queries": [
+      "maine balcony solar",
+      "is plug in solar legal in maine",
+      "maine plug in solar law"
+    ],
+    "baseline": {
+      "position": 26,
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "281ec607-4269-49be-89c5-b142e792c2e0",
+    "slug": "local-llms/gpu-vs-ai-subscription-roi",
+    "date": "2026-12-23T19:16:03.340Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 2 Years",
+        "new": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 3.3 Years"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "A new RTX 5060 Ti 16 GB (about $618) breaks even with ChatGPT Plus ($240/year) in roughly 31-32 months. Break-even tables for Plus and Pro $100.",
+        "new": "A new RTX 5060 Ti 16 GB (about $775) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months. Break-even tables for Plus and a $100 plan."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: punto de equilibrio en 2 años",
+        "new": "GPU vs ChatGPT Plus 2026: equilibrio en unos 3,3 años"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una RTX 5060 Ti de 16 GB (unos $618) iguala a ChatGPT Plus ($240/año) en 31-32 meses. Tablas de punto de equilibrio frente a Plus y Pro $100 en USD.",
+        "new": "Una RTX 5060 Ti de 16 GB (unos $775) iguala a ChatGPT Plus ($240/año) en 39-40 meses. Tablas de equilibrio frente a Plus y a un plan de $100 en USD."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو سنتين",
+        "new": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو 3.3 سنوات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "RTX 5060 Ti بسعة 16 GB (نحو $618) تتعادل مع ChatGPT Plus ($240/year) خلال 31 إلى 32 شهرًا. جداول التعادل مقابل Plus وPro $100 بالدولار.",
+        "new": "RTX 5060 Ti بسعة 16 GB (نحو $775) تتعادل مع ChatGPT Plus ($240/year) خلال 39 إلى 40 شهرًا. جداول التعادل مقابل Plus وخطة $100 بالدولار."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: ponto de equilíbrio em 2 anos",
+        "new": "GPU vs ChatGPT Plus 2026: equilíbrio em cerca de 3,3 anos"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 618) empata com o ChatGPT Plus (US$ 240/ano) em 31 a 32 meses. Tabelas de equilíbrio com Plus e Pro US$ 100.",
+        "new": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 775) empata com o ChatGPT Plus (US$ 240/ano) em 39 a 40 meses. Tabelas de equilíbrio com Plus e plano de US$ 100."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 2 Jahren",
+        "new": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 3,3 Jahren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine neue RTX 5060 Ti 16 GB (rund 618 $) erreicht den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach 31 bis 32 Monaten. Tabellen zu Plus und Pro.",
+        "new": "Eine neue RTX 5060 Ti 16 GB (rund 775 $) hat gegenüber ChatGPT Plus (240 $/Jahr) nach 39 bis 40 Monaten den Break-even. Tabellen zu Plus und 100-$-Tarif."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026 : rentabilisé en 2 ans environ",
+        "new": "GPU vs ChatGPT Plus 2026 : rentabilisé en 3,3 ans environ"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une RTX 5060 Ti 16 Go (environ 618 $) rentabilise ChatGPT Plus (240 $/an) en 31 à 32 mois. Tableaux de seuil de rentabilité face à Plus et Pro 100 $.",
+        "new": "Une RTX 5060 Ti 16 Go (environ 775 $) rentabilise ChatGPT Plus (240 $/an) en 39 à 40 mois. Tableaux de rentabilité face à Plus et à une offre à 100 $."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 2年で回収",
+        "new": "GPU vs ChatGPT Plus 2026:3.3年で回収"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 5060 Ti 16 GB(約$618)はChatGPT Plus($240/年)と約31〜32か月で損益分岐。PlusとPro $100の損益分岐表をUSDで解説します。",
+        "new": "RTX 5060 Ti 16 GB(約$775)はChatGPT Plus($240/年)と約39〜40か月で損益分岐。Plusと$100プランの損益分岐表をUSDで解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026:约2年回本",
+        "new": "GPU vs ChatGPT Plus 2026:约3.3年回本"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "全新RTX 5060 Ti 16 GB(约$618)相对ChatGPT Plus($240/年)约31至32个月回本。附Plus与Pro $100的回本对照表(美元)。",
+        "new": "全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本。附Plus与$100方案的回本对照表(美元)。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 약 2년 만에 손익분기",
+        "new": "GPU vs ChatGPT Plus 2026: 약 3.3년에 손익분기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "새 RTX 5060 Ti 16 GB(약 $618)는 ChatGPT Plus($240/년) 대비 약 31~32개월에 손익분기에 도달합니다. Plus와 Pro $100 비교표(USD).",
+        "new": "새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT 구독료(Plus $240/년) 대비 약 39~40개월에 손익분기에 도달합니다. Plus와 $100 요금제 비교표(USD)."
+      }
+    ],
+    "reason": "Full refresh: current prices, sources, 9-locale titles and metas re-reviewed (no clear query target in GSC)",
+    "queries": [
+      "gpu lease vs buy",
+      "ai storage",
+      "chatgpt 구독료",
+      "gpu plus",
+      "chat gpt gpu"
+    ],
+    "baseline": {
+      "position": 6.17,
+      "impressions": 398,
+      "clicks": 3,
+      "ctr": 0.007537688442211055,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "cc4e0e29-289b-48d9-ab09-d4e632550e94",
+    "slug": "balcony-solar/what-is-balcony-solar",
+    "date": "2026-12-23T19:37:00.674Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar plugs a small panel and micro-inverter into a wall outlet to offset home electricity use — no roof, no electrician, no long-term contract required.",
+        "new": "Balcony solar is a small panel and micro-inverter kit that plugs into a household outlet to offset power use — no roof needed. Safety and legal rules vary."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Energía Solar de Balcón: Cómo Funcionan los Paneles Enchufables",
+        "new": "Energía solar de balcón: cómo funcionan los kits"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La energía solar de balcón conecta un pequeño panel y un microinversor a un enchufe de pared para reducir el consumo eléctrico del hogar — sin tejado, sin electricista, sin contrato a largo plazo.",
+        "new": "La energía solar de balcón es un kit enchufable de panel y microinversor, sin tejado. Normas y requisitos de seguridad varían según el país."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia Solar de Varanda: Como Funcionam os Painéis Plugáveis",
+        "new": "Energia solar de varanda: como funcionam os kits plug-in"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda conecta um pequeno painel e um microinversor a uma tomada de parede para reduzir o consumo de eletricidade da casa — sem telhado, sem eletricista, sem contrato de longo prazo.",
+        "new": "A energia solar de varanda é um kit plug-in com painel e microinversor para o circuito da casa, sem telhado. Regras e segurança variam conforme o país."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة توصل لوحًا صغيرًا وعاكسًا دقيقًا (micro-inverter) بمقبس حائط لتقليل استهلاك الكهرباء في المنزل — دون سطح، ودون كهربائي، ودون عقد طويل الأجل.",
+        "new": "الطاقة الشمسية للشرفة مجموعة صغيرة قابلة للتوصيل من لوح وعاكس دقيق بدارة المنزل — دون سطح. تختلف القواعد ومتطلبات السلامة حسب البلد."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー解説:差し込み式ソーラーパネルの仕組み",
+        "new": "バルコニー発電所とは?差し込み式ソーラーの仕組み"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラーは小型パネルとマイクロインバーターを壁のコンセントに差し込み、家庭の電力使用量を削減します——屋根工事も電気工事士も長期契約も不要です。",
+        "new": "バルコニーソーラー(バルコニー発電所)は、小型パネルとマイクロインバーターを家庭の回路に接続するプラグイン式キットで、屋根は不要です。ルールと安全要件は国により異なります。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏详解:插电式太阳能板的工作原理",
+        "new": "阳台光伏详解:插电式太阳能板的原理、规则与安全要点"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏将小型太阳能板和微型逆变器插入墙壁插座,从而降低家庭用电量——无需屋顶施工、无需电工、无需长期合同。",
+        "new": "阳台光伏是由小型光伏板和微型逆变器组成的插电式套件,通过插头接入家庭回路,无需屋顶。本文说明工作原理、安全检查要点,以及各国规则与费用的来源。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Solaire de Balcon Expliqué : Comment Fonctionnent les Panneaux Enfichables",
+        "new": "Panneau solaire balcon : fonctionnement, règles, coûts"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon branche un petit panneau et un micro-onduleur sur une prise murale pour réduire la consommation électrique du foyer — sans toit, sans électricien, sans contrat de longue durée.",
+        "new": "Le solaire de balcon est un kit enfichable (panneau et micro-onduleur) relié au circuit du logement, sans toit. Règles et sécurité varient selon le pays."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "베란다 태양광은 소형 패널과 마이크로인버터를 벽면 콘센트에 꽂아 가정 전력 사용량을 줄여줍니다 — 지붕 공사도, 전기 기사도, 장기 계약도 필요 없습니다.",
+        "new": "베란다 태양광은 소형 패널과 마이크로인버터를 플러그로 가정 회로에 연결하는 플러그인 키트로, 지붕이 필요 없습니다. 규정과 안전 요건은 나라마다 다릅니다."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk erklärt: Wie Steckersolaranlagen funktionieren",
+        "new": "Balkonkraftwerk erklärt: Steckersolar-Sets und Regeln"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ein Balkonkraftwerk verbindet ein kleines Panel und einen Mikrowechselrichter mit der Steckdose, um den Strombezug aus dem Netz zu senken — kein Dach, kein Elektriker, kein Langzeitvertrag nötig.",
+        "new": "Ein Balkonkraftwerk ist ein Steckersolar-Set aus Panel und Mikrowechselrichter für die Steckdose, ohne Dach. Regeln und Sicherheit variieren je nach Land."
+      }
+    ],
+    "reason": "Refresh: removed unsourced no-electrician and zero-export claims, attributed legal/safety/price reads (23 Dec 2026), added safety section and 10 FAQs; meta: FR/JA title query alignment, meta length budgets",
+    "queries": [
+      "balcony solar",
+      "balcony solar panels",
+      "balcony solar power",
+      "what is balcony solar",
+      "how does balcony solar work"
+    ],
+    "baseline": {
+      "position": 28.76,
+      "impressions": 615,
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
