@@ -1,0 +1,1081 @@
+
+## 2026-12-23 (vs origin/main)
+- Kokoro is an 82-million-parameter, Apache-2.0-licensed open-weight text-to-speech model you download and run yourself, for free, and it can run without an internet connection once the model and voices are downloaded. ElevenLabs is a paid cloud platform with a larger hosted voice library and instant 
+- Kokoro is free under Apache 2.0 (82M parameters, 54 voices). ElevenLabs is paid cloud; its local deployment is enterprise early access only.
+- Kokoro is free, local and fixed-voice. ElevenLabs is paid cloud with cloning; its local deployment is enterprise early access. Plans read 23 December 2026.
+- **Choose Kokoro for free, offline, fixed-voice text-to-speech you run yourself; choose ElevenLabs for voice cloning, 90+ languages or hosted generation with no setup.** Kokoro is an 82M-parameter, Apache-2.0 model with no official update since August 2025.
+- Kokoro is a free, open-weight 82-million-parameter local TTS model (Apache 2.0, by hexgrad) that community runtimes run on CPU or GPU, with 54 preset voices across 8 languages and no built-in voice cloning. ElevenLabs is a paid cloud platform with a larger voice catalog, Instant and Professional Voi
+- Read on 23 December 2026: ElevenLabs released Eleven v4 (90+ languages) on 28 September 2026, and its plan prices match the list below. Kokoro-82M is still v1.0 (published 27 January 2025) and the latest commit in the official hexgrad repository dates from 6 August 2025, more than 16 months ago; com
+- Kokoro: 82M parameters, Apache 2.0 license, StyleTTS2-derived architecture, free to run locally, 54 built-in voices, no official voice cloning.
+- ElevenLabs (read on 23 December 2026, USD, excluding taxes): Free $0 (10,000 credits/month, no commercial license), Starter $6/month (30,000 credits, commercial license, Instant Voice Cloning), Creator $22/month (121,000 credits, Professional Voice Cloning), Pro $99/month (600,000 credits), Scale $2
+- Credits per character: Text to Speech costs 1 credit per character on the ElevenLabs website; in the API, Eleven v4, v3 and Multilingual v2 cost 1 credit per character, and Turbo, Flash and v3 Conversational cost 0.5.
+- Languages: Kokoro ships voices for 8 languages (English, Spanish, French, Hindi, Italian, Japanese, Portuguese, Chinese) and none for German, Korean or Polish; ElevenLabs lists 90+ languages for Eleven v4 on its [models page](https://elevenlabs.io/docs/overview/models).
+- Offline: Kokoro can generate speech without a network once the model, voices and dependencies are installed; ElevenLabs self-serve plans need a connection. ElevenLabs lists [on-premise](https://elevenlabs.io/on-prem-deployments) and [on-device](https://elevenlabs.io/on-device-deployments) deployment
+- If you need a cloned voice today: try the ElevenLabs Free plan with your own script. If you want a free, self-hosted engine with a fixed voice set and no per-character fee: start with Kokoro and budget for your own hardware and setup time.
+- Kokoro Languages and Voices
+- ElevenLabs Local Deployment
+- Community runtimes such as Kokoro-FastAPI run it on CPU or GPU; once the model, voice packs and dependencies are installed, generation does not need an internet connection.
+- ElevenLabs: paid cloud platform, Free plan (10,000 credits/month, no commercial license) through Business ($990/month, 6,000,000 credits); prices read on 23 December 2026 from the [ElevenLabs pricing page](https://elevenlabs.io/pricing) (USD, excluding taxes) and subject to change.
+- ElevenLabs lists Instant Voice Cloning from the Starter plan and Professional Voice Cloning from the Creator plan; Kokoro does not include cloning out of the box.
+- ElevenLabs lists on-premise and on-device deployments for enterprises as early access, through a contact form, not as a self-serve download.
+- Kokoro has had no official update since 6 August 2025 (hexgrad repository, more than 16 months ago; model v1.0 published 27 January 2025, model card last changed 10 April 2025). The project may be unmaintained — check before relying on it. Community wrappers such as Kokoro-FastAPI are still updated.
+- PromptQuorum read the Kokoro-82M model card, the hexgrad repository and ElevenLabs\' pricing page on 23 December 2026. Both can change — verify current terms before committing to either.
+- Kokoro is an open-weight text-to-speech model released by the pseudonymous developer hexgrad. At 82 million parameters, it is small compared to most modern TTS systems, yet independent write-ups and community benchmarks on Hugging Face describe it as punching above its parameter count on perceived a
+- **Free, offline text-to-speech you operate yourself:** Kokoro fits — an 82M-parameter, Apache-2.0 model with no per-character fee (you supply the hardware and the setup time).\n**Voice cloning:** ElevenLabs fits — it lists Instant Voice Cloning from Starter and Professional Voice Cloning from Creato
+- You need a language Kokoro does not ship, such as German, Korean or Polish.
+- You want generation with no per-character billing; you pay for hardware and setup instead.
+- For voice cloning or hosted output with zero setup: ElevenLabs fits.
+- For free, offline, fixed-voice generation: Kokoro fits.
+- For high-volume generation where per-character cloud pricing adds up: Kokoro can be cheaper once running — calculate with your own volume.
+- Community runtimes need no network once installed.
+- Lists 90+ languages for Eleven v4; Kokoro lists 8.
+- **License:** Apache 2.0 for the model weights — permissive, allows commercial use, modification, and redistribution without the copyleft requirements of a license like GPL. The inference code needs espeak-ng, which GitHub lists as GPL-3.0, so check how you ship it. This is not legal advice.
+- **Voices:** 54 built-in voice packs shipped with the model, spanning 8 languages (English, Spanish, French, Hindi, Italian, Japanese, Portuguese, Chinese) at the model level; the next section lists the count per language.
+- Because Kokoro is just model weights plus inference code, "using Kokoro" always means running it yourself — on your own machine, a server you control, or a cloud GPU instance you rent. The model card and README list no first-party hosted API from hexgrad; any hosted Kokoro endpoint you find is a thi
+- Kokoro Ships 54 Voices, With Uneven Grades From Its Maker
+- Kokoro v1.0 ships 54 voices in 8 languages, and the maker\'s own [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) grades them unevenly. The grades are the maker\'s estimates of training-data quality and quantity, not listening-test scores, and PromptQuorum ran no listening 
+- Highest grade: af_heart (A)
+- Lower grades than American English
+- Needs the misaki[ja] extra
+- Needs the misaki[zh] extra
+- VOICES.md says support for non-English languages may be absent or thin because of weak grapheme-to-phoneme conversion and limited training data. It also reports weaker output on very short inputs (under roughly 10 to 20 tokens) and a tendency to rush on long ones (over roughly 400 tokens); it sugges
+- For languages Kokoro does not ship, test other models with your own text. Qwen3-TTS-12Hz-0.6B-Base (Apache-2.0, 10 languages including German and Korean, voice cloning) and the community fine-tune Thorsten-Voice/Kokoro (German, Apache-2.0, a community project) exist; PromptQuorum has not tested eith
+- ElevenLabs lists (read on 23 December 2026, USD, excluding taxes): Free ($0, 10,000 credits/month, no commercial license), Starter ($6/month, 30,000 credits, commercial license and Instant Voice Cloning), Creator ($22/month, 121,000 credits, Professional Voice Cloning), Pro ($99/month, 600,000 credi
+- **Need a cloned voice or hosted generation with no local setup?** Test ElevenLabs\' Free plan (10,000 monthly credits) with your own script. [Try ElevenLabs for free →](https://elevenlabs.io/pricing)
+- ElevenLabs Lists Local Deployment for Enterprises, in Early Access
+- ElevenLabs self-serve plans generate audio on its servers. Separately, ElevenLabs lists [on-premise](https://elevenlabs.io/on-prem-deployments) and [on-device](https://elevenlabs.io/on-device-deployments) deployments as early access, reached through a contact form, and its [April 2026 blog post](htt
+- Text to Speech and Speech to Text on your servers
+- Early access, contact sales
+- Pre-built voices on edge and embedded hardware
+- Early access, per-device pricing
+- Hosted in your AWS or GCP cloud account
+- Available now, per its blog
+- PromptQuorum read these pages on 23 December 2026 and has not tested either option. The blog post expected initial on-premise and on-device releases in the first half of 2026; PromptQuorum found no general-availability announcement.
+- The on-premise page says pricing is case by case, typically an annual license fee plus a usage-based part, and lists GPU-enabled enterprise servers with Confidential Computing support. The on-device page lists a fixed set of pre-built voices and says instant voice cloning is not supported on-device.
+- ElevenLabs says that in a standard on-premise deployment no customer data, personal data or audio leaves the environment; the only optional outside connections are license validation and basic telemetry, and fully offline setups can be discussed in scoping.
+- You install a Python environment, espeak-ng, the inference code or a wrapper (Japanese and Chinese need extra misaki packages), and download the model and voice packs
+- The model card and README list no hexgrad-run endpoint; you either self-host or use a third-party provider running the same open weights
+- Not needed once installed
+- Needed on self-serve plans
+- CPU or GPU via community runtimes
+- Not built in; unofficial add-ons exist
+- Instant (Starter+), Professional (Creator+)
+- 8 languages; no German, Korean, Polish
+- Text and audio can stay on your device
+- Provider terms; enterprise on-prem in early access
+- Self-host: download weights, run them yourself
+- Enterprise on-prem/on-device, early access
+- Commercial license from the Starter plan
+- Free, offline, fixed-voice TTS you run
+- Cloning, hosted output, no setup
+- These are directional guidelines, not benchmarks — PromptQuorum has not benchmarked Kokoro on this hardware, and actual throughput depends on the specific inference runtime (PyTorch, ONNX, GGUF), batching, and concurrent load. Test with your own scripts before buying hardware.
+- Fits once model and voices are installed locally
+- Kokoro fits (offline requirement)
+- **Check the platform\'s consent and verification requirements.** ElevenLabs\' [Prohibited Use Policy](https://elevenlabs.io/use-policy) (the page shows 9 October 2026 as its last change) prohibits cloning, synthesizing or impersonating the voice of a living individual without explicit and informed c
+- **Kokoro\'s fixed voice set avoids the cloning-consent question for the voices it ships** — it has no built-in cloning. That changes if you add an unofficial third-party cloning layer on top of it, which then carries the same consent obligations as any other cloning tool.
+- You want text-to-speech with no subscription or per-character billing, and you can supply the hardware.
+- You need a language outside Kokoro\'s 8 model-level languages — German, Korean and Polish are not among them.
+- You need a first-party hosted API with support and SLAs — the model card and README list no official hosted endpoint.
+- You need hosted voice generation this week, not after a setup project.
+- ElevenLabs lists a Free plan with 10,000 credits per month. Test with your own script before you pay.
+- You need offline operation on a self-serve plan (on-premise and on-device options are enterprise early access).
+- Your text and audio cannot leave your own infrastructure, and an enterprise on-premise deployment does not fit.
+- If this is you, start with [Kokoro-82M on Hugging Face →](https://huggingface.co/hexgrad/Kokoro-82M) instead — free under Apache 2.0, and community runtimes run it on CPU or a modest GPU.
+- Neither is better in general. Kokoro fits free, offline, fixed-voice generation: no per-character fee and full control over the model, in exchange for your own hardware and setup. ElevenLabs fits voice cloning, wider language coverage or output with zero local setup. Kokoro is a model you run yourse
+- Kokoro-82M is released under the Apache 2.0 license, which permits commercial use, modification, and redistribution of the model weights, and the model card says Kokoro has been deployed in commercial APIs. Check three things yourself: the inference code needs espeak-ng, which GitHub lists as GPL-3.
+- Kokoro-82M has 82 million parameters — small compared to most modern TTS systems, which is part of why community runtimes can run it on CPU or a modest GPU rather than a dedicated accelerator.
+- Kokoro v1.0 ships 54 voices in 8 languages, per the maker\'s VOICES.md: American English (20), British English (8), Japanese (5), Mandarin Chinese (8), Spanish (3), French (1), Hindi (4), Italian (2) and Portuguese (3). Japanese and Chinese need the misaki[ja] or misaki[zh] extras, and the maker war
+- Not necessarily. The model card states no hardware requirements, and community runtimes such as Kokoro-FastAPI publish CPU images as well as NVIDIA GPU images. A GPU can speed up generation and concurrent requests; test on your own hardware.
+- ElevenLabs lists (read on 23 December 2026, USD, excluding taxes) a Free plan ($0, 10,000 credits/month, no commercial license) and paid plans from Starter ($6/month) to Business ($990/month, 6,000,000 credits), plus custom Enterprise pricing. Confirm current figures on the ElevenLabs pricing page, 
+- Yes, with conditions. After the model weights, voice packs and dependencies (including espeak-ng) are installed, Kokoro can generate speech without a network connection; installing and the first download need one. ElevenLabs self-serve plans need connectivity, and its enterprise on-premise deploymen
+- Can ElevenLabs run locally?
+- Not on its self-serve plans: every generation there goes through ElevenLabs servers. For enterprises, ElevenLabs lists on-premise and on-device deployments as early access through a contact form, and VPC deployments in your own cloud account as available now (per its [April 2026 blog post](https://e
+- No. Kokoro-82M v1.0 ships 54 voices in 8 languages and none for German, Korean or Polish. Options to test: a cloud service (ElevenLabs lists 90+ languages for Eleven v4); Qwen3-TTS-12Hz-0.6B-Base, an Apache-2.0 model that lists 10 languages including German and Korean; or, for German, the community 
+- Does Kokoro support Japanese?
+- Partly. Kokoro v1.0 ships 5 Japanese voices (4 female, 1 male), which the maker grades C- to C+ in VOICES.md, and the README says Japanese needs the misaki[ja] extra on top of the base install. The maker warns that non-English support may be thin, so test your own sentences, names and numbers. Eleve
+- How many credits does ElevenLabs Text to Speech use per character?
+- On the ElevenLabs website, Text to Speech uses 1 credit per character. In the API, Eleven v4, v3 and Multilingual v2 use 1 credit per character, and Turbo, Flash and v3 Conversational use 0.5 (read on 23 December 2026). The web app limits one generation to 10,000 characters on v4 and 5,000 on other 
+- How can I compare Kokoro and ElevenLabs on my own script?
+- Use one script for both, with short lines, long paragraphs, names, dates and numbers, because VOICES.md says Kokoro is weaker on very short and very long inputs. Generate with the same text in both, match the loudness before listening, label each file with the voice ID and settings, and listen witho
+- **If you need a cloned voice, broad language coverage, or hosted output with no setup, start with ElevenLabs.** Its Free plan (10,000 credits/month) lets you test your own script before paying, and paid plans add a commercial license and cloning.\n\n**If you want offline-capable text-to-speech with 
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- The maker\'s per-language voice list, grades and usage caveats.
+- https://github.com/hexgrad/kokoro
+- Apache-2.0 inference code and README with the espeak-ng and misaki setup; last commit 6 August 2025.
+- https://github.com/remsky/Kokoro-FastAPI
+- Community server with OpenAI-compatible endpoints and CPU and NVIDIA GPU images.
+- https://elevenlabs.io/docs/overview/models
+- Model list with language support and per-model details for Eleven v4.
+- https://elevenlabs.io/on-prem-deployments
+- ElevenLabs On-Premise Deployments
+- Early-access page for on-premise Text to Speech and Speech to Text.
+- https://elevenlabs.io/on-device-deployments
+- ElevenLabs On-Device Deployments
+- Early-access page for on-device deployment on edge and embedded hardware.
+- https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- Blog post on on-premise, on-device and VPC deployment options.
+- https://elevenlabs.io/blog/eleven-v4
+- Announcement of Eleven v4 and its language coverage.
+- https://elevenlabs.io/use-policy
+- ElevenLabs Prohibited Use Policy
+- The rules on voice cloning, consent and impersonation.
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- Model card of an Apache-2.0 text-to-speech model with 10 listed languages.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Community German fine-tune of Kokoro on Hugging Face.
+- /power-local-llm/piper-vs-kokoro-tts
+- Two local voice engines compared: Piper and Kokoro.
+- /power-local-llm/chatterbox-vs-elevenlabs
+- A free open-source voice-cloning model compared with ElevenLabs.
+- Kokoro ist ein Open-Weight-Text-to-Speech-Modell mit 82 Millionen Parametern unter Apache-2.0-Lizenz, das Sie herunterladen und kostenlos selbst betreiben; nach dem Download von Modell und Stimmen kann es ohne Internetverbindung laufen. ElevenLabs ist eine kostenpflichtige Cloud-Plattform mit einer 
+- Kokoro ist kostenlos unter Apache 2.0 (82M Parameter, 54 Stimmen). ElevenLabs ist Cloud; lokaler Betrieb nur für Unternehmen im Early Access.
+- Kokoro ist kostenlos, lokal und hat feste Stimmen. ElevenLabs ist Cloud mit Stimmenklonen; lokaler Betrieb nur für Unternehmen. Pläne gelesen am 23. Dezember 2026.
+- **Wählen Sie Kokoro für kostenlose, offline nutzbare Sprachsynthese mit festen Stimmen, die Sie selbst betreiben; wählen Sie ElevenLabs für Stimmenklonen, 90+ Sprachen oder gehostete Erzeugung ohne Einrichtung.** Kokoro hat 82M Parameter, steht unter Apache 2.0 und wurde seit August 2025 nicht offiz
+- Kokoro ist ein kostenloses lokales TTS-Modell mit offenen Gewichten und 82 Millionen Parametern (Apache 2.0, von hexgrad), das Community-Laufzeiten auf CPU oder GPU ausführen; es bringt 54 feste Stimmen in 8 Sprachen mit und hat kein eingebautes Stimmenklonen. ElevenLabs ist eine kostenpflichtige Cl
+- Gelesen am 23. Dezember 2026: ElevenLabs hat Eleven v4 (90+ Sprachen) am 28. September 2026 veröffentlicht, und die Planpreise entsprechen der Liste unten. Kokoro-82M ist weiterhin v1.0 (veröffentlicht am 27. Januar 2025); das offizielle hexgrad-Repository wurde zuletzt am 6. August 2025 aktualisier
+- Kokoro: 82M Parameter, Apache-2.0-Lizenz, von StyleTTS2 abgeleitete Architektur, kostenlos lokal nutzbar, 54 integrierte Stimmen, kein offizielles Stimmenklonen.
+- ElevenLabs (gelesen am 23. Dezember 2026, USD, ohne Steuern): Kostenlos 0 $ (10.000 Credits/Monat, keine kommerzielle Lizenz), Starter 6 $/Monat (30.000 Credits, kommerzielle Lizenz, sofortiges Stimmenklonen), Creator 22 $/Monat (121.000 Credits, professionelles Stimmenklonen), Pro 99 $/Monat (600.0
+- Credits pro Zeichen: Text to Speech kostet auf der ElevenLabs-Website 1 Credit pro Zeichen; in der API kosten Eleven v4, v3 und Multilingual v2 je 1 Credit pro Zeichen, Turbo, Flash und v3 Conversational je 0,5.
+- Sprachen: Kokoro liefert Stimmen für 8 Sprachen (Englisch, Spanisch, Französisch, Hindi, Italienisch, Japanisch, Portugiesisch, Chinesisch), aber keine für Deutsch, Koreanisch oder Polnisch; ElevenLabs nennt 90+ Sprachen für Eleven v4 auf seiner [Modellseite](https://elevenlabs.io/docs/overview/mode
+- Offline: Kokoro kann Sprache ohne Netzwerk erzeugen, sobald Modell, Stimmen und Abhängigkeiten installiert sind; die Self-Serve-Pläne von ElevenLabs brauchen eine Verbindung. ElevenLabs führt [On-Premise](https://elevenlabs.io/de/on-prem-deployments)- und [On-Device](https://elevenlabs.io/de/on-devi
+- Wenn Sie heute eine geklonte Stimme brauchen: Testen Sie den kostenlosen ElevenLabs-Plan mit Ihrem eigenen Skript. Wenn Sie eine kostenlose, selbst gehostete Engine mit festem Stimmenset und ohne Gebühr pro Zeichen möchten: Starten Sie mit Kokoro und planen Sie eigene Hardware und Einrichtungszeit e
+- Kokoro: Sprachen und Stimmen
+- ElevenLabs lokal betreiben
+- Community-Laufzeiten wie Kokoro-FastAPI führen es auf CPU oder GPU aus; sobald Modell, Stimmpakete und Abhängigkeiten installiert sind, braucht die Erzeugung keine Internetverbindung.
+- ElevenLabs: kostenpflichtige Cloud-Plattform, kostenloser Plan (10.000 Credits/Monat, keine kommerzielle Lizenz) bis Business (990 $/Monat, 6.000.000 Credits); Preise gelesen am 23. Dezember 2026 auf der [ElevenLabs-Preisseite](https://elevenlabs.io/de/pricing) (USD, ohne Steuern), Änderungen vorbeh
+- ElevenLabs führt sofortiges Stimmenklonen ab dem Plan Starter und professionelles Stimmenklonen ab dem Plan Creator; Kokoro enthält von Haus aus kein Klonen.
+- ElevenLabs führt On-Premise- und On-Device-Bereitstellungen für Unternehmen als Early Access über ein Kontaktformular, nicht als Self-Serve-Download.
+- Kokoro hat seit dem 6. August 2025 kein offizielles Update erhalten (hexgrad-Repository, vor mehr als 16 Monaten; Modell v1.0 veröffentlicht am 27. Januar 2025, Modellkarte zuletzt am 10. April 2025 geändert). Das Projekt wird möglicherweise nicht mehr gepflegt – prüfen Sie dies, bevor Sie sich dara
+- PromptQuorum hat die Kokoro-82M-Modellkarte, das hexgrad-Repository und die Preisseite von ElevenLabs am 23. Dezember 2026 gelesen. Beides kann sich ändern – prüfen Sie die aktuellen Bedingungen, bevor Sie sich für eines von beiden entscheiden.
+- Kokoro ist ein Open-Weight-Text-to-Speech-Modell des pseudonymen Entwicklers hexgrad. Mit 82 Millionen Parametern ist es im Vergleich zu den meisten modernen TTS-Systemen klein; unabhängige Berichte und Community-Benchmarks auf Hugging Face beschreiben es dennoch als überdurchschnittlich gut für sei
+- **Kostenlose, offline nutzbare Sprachsynthese, die Sie selbst betreiben:** Kokoro passt – ein Modell mit 82M Parametern unter Apache 2.0, ohne Gebühr pro Zeichen (Hardware und Einrichtungszeit stellen Sie selbst).\n**Stimmenklonen:** ElevenLabs passt – es führt sofortiges Stimmenklonen ab Starter un
+- Sie brauchen eine Sprache, die Kokoro nicht mitliefert, etwa Deutsch, Koreanisch oder Polnisch.
+- Sie möchten Erzeugung ohne Abrechnung pro Zeichen; stattdessen zahlen Sie für Hardware und Einrichtung.
+- Für Stimmenklonen oder gehostete Ausgabe ohne Einrichtung: ElevenLabs passt.
+- Für kostenlose, offline nutzbare Erzeugung mit festen Stimmen: Kokoro passt.
+- Für große Mengen, bei denen Cloud-Preise pro Zeichen ins Gewicht fallen: Kokoro kann im laufenden Betrieb günstiger sein – rechnen Sie mit Ihrem eigenen Volumen.
+- Community-Laufzeiten brauchen nach Installation kein Netz.
+- Nennt 90+ Sprachen für Eleven v4; Kokoro nennt 8.
+- **Lizenz:** Apache 2.0 für die Modellgewichte – freizügig, erlaubt kommerzielle Nutzung, Änderung und Weitergabe ohne die Copyleft-Pflichten einer Lizenz wie der GPL. Der Inferenzcode braucht espeak-ng, das GitHub als GPL-3.0 führt; prüfen Sie daher, wie Sie es ausliefern. Das ist keine Rechtsberatu
+- **Stimmen:** 54 integrierte Stimmpakete, die mit dem Modell ausgeliefert werden und auf Modellebene 8 Sprachen abdecken (Englisch, Spanisch, Französisch, Hindi, Italienisch, Japanisch, Portugiesisch, Chinesisch); der nächste Abschnitt nennt die Anzahl je Sprache.
+- Weil Kokoro nur aus Modellgewichten und Inferenzcode besteht, bedeutet „Kokoro nutzen“ immer, es selbst zu betreiben – auf dem eigenen Rechner, einem Server unter Ihrer Kontrolle oder einer gemieteten Cloud-GPU-Instanz. Modellkarte und README nennen keine erstanbieterseitige gehostete API von hexgra
+- Kokoro liefert 54 Stimmen mit ungleichen Noten des Entwicklers
+- Kokoro v1.0 liefert 54 Stimmen in 8 Sprachen, und die [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) des Entwicklers bewertet sie ungleich. Die Noten sind Schätzungen des Entwicklers zu Qualität und Menge der Trainingsdaten, keine Hörtest-Ergebnisse; PromptQuorum hat kein
+- Niedrigere Noten als Amerikanisch
+- Braucht das Extra misaki[ja]
+- Braucht das Extra misaki[zh]
+- Keine Note vom Entwickler
+- Keine Note vom Entwickler
+- Laut VOICES.md kann die Unterstützung für andere Sprachen als Englisch fehlen oder dünn sein, wegen schwacher Graphem-Phonem-Umsetzung und begrenzter Trainingsdaten. Die Datei nennt außerdem schwächere Ausgabe bei sehr kurzen Eingaben (unter etwa 10 bis 20 Tokens) und eine Tendenz zum Hetzen bei lan
+- Für Sprachen, die Kokoro nicht mitliefert, testen Sie andere Modelle mit Ihrem eigenen Text. Es gibt Qwen3-TTS-12Hz-0.6B-Base (Apache 2.0, 10 Sprachen einschließlich Deutsch und Koreanisch, Stimmenklonen) und das Community-Fine-Tuning Thorsten-Voice/Kokoro (Deutsch, Apache 2.0, ein Community-Projekt
+- ElevenLabs führt (gelesen am 23. Dezember 2026, USD, ohne Steuern): Kostenlos (0 $, 10.000 Credits/Monat, keine kommerzielle Lizenz), Starter (6 $/Monat, 30.000 Credits, kommerzielle Lizenz und sofortiges Stimmenklonen), Creator (22 $/Monat, 121.000 Credits, professionelles Stimmenklonen), Pro (99 $
+- **Sie brauchen eine geklonte Stimme oder gehostete Erzeugung ohne lokale Einrichtung?** Testen Sie den kostenlosen ElevenLabs-Plan (10.000 Credits pro Monat) mit Ihrem eigenen Skript. [ElevenLabs kostenlos testen →](https://elevenlabs.io/de/pricing)
+- ElevenLabs führt lokalen Betrieb nur für Unternehmen, im Early Access
+- Die Self-Serve-Pläne von ElevenLabs erzeugen Audio auf dessen Servern. Davon getrennt führt ElevenLabs [On-Premise](https://elevenlabs.io/de/on-prem-deployments)- und [On-Device](https://elevenlabs.io/de/on-device-deployments)-Bereitstellungen als Early Access, erreichbar über ein Kontaktformular, u
+- Text to Speech und Speech to Text auf Ihren Servern
+- Early Access, Vertrieb kontaktieren
+- Vorgefertigte Stimmen auf Edge- und Embedded-Hardware
+- Early Access, Preis pro Gerät
+- Gehostet in Ihrem AWS- oder GCP-Cloud-Konto
+- PromptQuorum hat diese Seiten am 23. Dezember 2026 gelesen und keine der Optionen getestet. Der Blogbeitrag erwartete erste On-Premise- und On-Device-Releases im ersten Halbjahr 2026; PromptQuorum hat keine Ankündigung der allgemeinen Verfügbarkeit gefunden.
+- Die On-Premise-Seite nennt Preise im Einzelfall, typischerweise eine jährliche Lizenzgebühr plus einen nutzungsabhängigen Teil, und führt GPU-fähige Unternehmensserver mit Confidential-Computing-Unterstützung auf. Die On-Device-Seite nennt ein festes Set vorgefertigter Stimmen und sagt, dass soforti
+- ElevenLabs sagt, dass bei einer Standard-On-Premise-Bereitstellung keine Kundendaten, personenbezogenen Daten oder Audiodaten die Umgebung verlassen; die einzigen optionalen externen Verbindungen sind die Lizenzprüfung und grundlegende Telemetrie, und vollständig offline betriebene Konfigurationen l
+- Sie installieren eine Python-Umgebung, espeak-ng, den Inferenzcode oder einen Wrapper (Japanisch und Chinesisch brauchen zusätzliche misaki-Pakete) und laden Modell und Stimmpakete herunter
+- Keine erstanbieterseitige gehostete API
+- Modellkarte und README nennen keinen von hexgrad betriebenen Endpunkt; Sie hosten selbst oder nutzen einen Drittanbieter, der dieselben offenen Gewichte ausführt
+- Nach Installation nicht nötig
+- Bei Self-Serve-Plänen nötig
+- CPU oder GPU über Community-Laufzeiten
+- Nicht integriert; inoffizielle Add-ons
+- Sofort (Starter+), professionell (Creator+)
+- 8 Sprachen; kein Deutsch, Koreanisch, Polnisch
+- 90+ Sprachen für Eleven v4 (laut ElevenLabs-Doku)
+- Text und Audio können auf Ihrem Gerät bleiben
+- Anbieterbedingungen; On-Prem im Early Access
+- Selbst hosten: Gewichte laden, selbst ausführen
+- Für Unternehmen: On-Prem/On-Device, Early Access
+- Apache 2.0 erlaubt kommerzielle Nutzung des Modells
+- Kommerzielle Lizenz ab Plan Starter
+- Kostenlose, offline nutzbare TTS mit festen Stimmen
+- Klonen, gehostete Ausgabe, keine Einrichtung
+- Das sind Richtwerte, keine Benchmarks – PromptQuorum hat Kokoro auf dieser Hardware nicht gemessen, und der tatsächliche Durchsatz hängt von der Inferenz-Laufzeit (PyTorch, ONNX, GGUF), vom Batching und von der gleichzeitigen Last ab. Testen Sie mit eigenen Skripten, bevor Sie Hardware kaufen.
+- Passt, sobald Modell und Stimmen lokal installiert sind
+- Kokoro passt (Offline-Anforderung)
+- **Prüfen Sie die Einwilligungs- und Verifizierungsanforderungen der Plattform.** Die [Prohibited Use Policy](https://elevenlabs.io/de/use-policy) von ElevenLabs (laut Seite zuletzt am 9. Oktober 2026 aktualisiert) untersagt, die Stimme einer lebenden Person ohne ausdrückliche, informierte Einwilligu
+- **Das feste Stimmenset von Kokoro umgeht die Frage der Klon-Einwilligung für die mitgelieferten Stimmen**, weil es kein eingebautes Klonen gibt. Das ändert sich, wenn Sie eine inoffizielle Klon-Ebene eines Drittanbieters darüberlegen, für die dann dieselben Einwilligungspflichten gelten wie für jede
+- Sie möchten Text-to-Speech ohne Abonnement oder Abrechnung pro Zeichen und können die Hardware selbst stellen.
+- Sie brauchen eine Sprache außerhalb der 8 Sprachen von Kokoro – Deutsch, Koreanisch und Polnisch gehören nicht dazu.
+- Sie brauchen eine erstanbieterseitige gehostete API mit Support und SLAs – Modellkarte und README nennen keinen offiziellen gehosteten Endpunkt.
+- Sie brauchen diese Woche gehostete Spracherzeugung, nicht erst nach einem Einrichtungsprojekt.
+- ElevenLabs führt einen kostenlosen Plan mit 10.000 Credits pro Monat. Testen Sie mit Ihrem eigenen Skript, bevor Sie zahlen.
+- Sie brauchen Offline-Betrieb mit einem Self-Serve-Plan (On-Premise- und On-Device-Optionen gibt es nur für Unternehmen im Early Access).
+- Ihr Text und Ihr Audio dürfen Ihre eigene Infrastruktur nicht verlassen, und eine On-Premise-Bereitstellung für Unternehmen kommt nicht infrage.
+- In diesem Fall starten Sie stattdessen mit [Kokoro-82M auf Hugging Face →](https://huggingface.co/hexgrad/Kokoro-82M) – kostenlos unter Apache 2.0, und Community-Laufzeiten führen es auf CPU oder moderater GPU aus.
+- Keines von beiden ist allgemein besser. Kokoro passt zu kostenloser, offline nutzbarer Erzeugung mit festen Stimmen: keine Gebühr pro Zeichen und volle Kontrolle über das Modell, dafür eigene Hardware und Einrichtung. ElevenLabs passt zu Stimmenklonen, breiterer Sprachabdeckung oder Ergebnissen ohne
+- Kokoro-82M wird unter Apache 2.0 veröffentlicht; diese Lizenz erlaubt die kommerzielle Nutzung, Änderung und Weitergabe der Modellgewichte, und laut Modellkarte wird Kokoro in kommerziellen APIs eingesetzt. Prüfen Sie drei Dinge selbst: Der Inferenzcode braucht espeak-ng, das GitHub als GPL-3.0 führ
+- Kokoro-82M hat 82 Millionen Parameter – klein im Vergleich zu den meisten modernen TTS-Systemen, was mit ein Grund ist, warum Community-Laufzeiten es auf einer CPU oder moderaten GPU statt auf einem eigenen Beschleuniger ausführen können.
+- Kokoro v1.0 liefert laut VOICES.md des Entwicklers 54 Stimmen in 8 Sprachen: Amerikanisches Englisch (20), Britisches Englisch (8), Japanisch (5), Mandarin-Chinesisch (8), Spanisch (3), Französisch (1), Hindi (4), Italienisch (2) und Portugiesisch (3). Japanisch und Chinesisch brauchen die Extras mi
+- Nicht unbedingt. Die Modellkarte nennt keine Hardwareanforderungen, und Community-Laufzeiten wie Kokoro-FastAPI veröffentlichen CPU-Images ebenso wie NVIDIA-GPU-Images. Eine GPU kann Erzeugung und gleichzeitige Anfragen beschleunigen; testen Sie auf Ihrer eigenen Hardware.
+- ElevenLabs führt (gelesen am 23. Dezember 2026, USD, ohne Steuern) einen kostenlosen Plan (0 $, 10.000 Credits/Monat, keine kommerzielle Lizenz) und bezahlte Pläne von Starter (6 $/Monat) bis Business (990 $/Monat, 6.000.000 Credits) sowie individuelle Enterprise-Preise. Prüfen Sie die aktuellen Zah
+- Kann ich Kokoro komplett offline betreiben?
+- Ja, unter Bedingungen. Sobald Modellgewichte, Stimmpakete und Abhängigkeiten (einschließlich espeak-ng) installiert sind, kann Kokoro Sprache ohne Netzwerkverbindung erzeugen; Installation und erster Download brauchen eine. Die Self-Serve-Pläne von ElevenLabs brauchen eine Verbindung, und die On-Pre
+- Kann ElevenLabs lokal laufen?
+- Nicht mit den Self-Serve-Plänen: Dort läuft jede Erzeugung über ElevenLabs-Server. Für Unternehmen führt ElevenLabs On-Premise- und On-Device-Bereitstellungen als Early Access über ein Kontaktformular und VPC-Bereitstellungen im eigenen Cloud-Konto als verfügbar (laut [Blogbeitrag vom April 2026](ht
+- Nein. Kokoro-82M v1.0 liefert 54 Stimmen in 8 Sprachen und keine für Deutsch, Koreanisch oder Polnisch. Optionen zum Testen: ein Cloud-Dienst (ElevenLabs nennt 90+ Sprachen für Eleven v4); Qwen3-TTS-12Hz-0.6B-Base, ein Apache-2.0-Modell mit 10 genannten Sprachen, darunter Deutsch und Koreanisch; ode
+- Unterstützt Kokoro Japanisch?
+- Teilweise. Kokoro v1.0 liefert 5 japanische Stimmen (4 weiblich, 1 männlich), die der Entwickler in VOICES.md mit C- bis C+ bewertet, und laut README braucht Japanisch zusätzlich zur Basisinstallation das Extra misaki[ja]. Der Entwickler warnt, dass die Unterstützung für andere Sprachen als Englisch
+- Wie viele Credits verbraucht ElevenLabs Text to Speech pro Zeichen?
+- Auf der ElevenLabs-Website verbraucht Text to Speech 1 Credit pro Zeichen. In der API verbrauchen Eleven v4, v3 und Multilingual v2 je 1 Credit pro Zeichen, Turbo, Flash und v3 Conversational je 0,5 (gelesen am 23. Dezember 2026). Die Web-App begrenzt eine Erzeugung auf 10.000 Zeichen bei v4 und 5.0
+- Wie vergleiche ich Kokoro und ElevenLabs mit meinem eigenen Skript?
+- Nutzen Sie für beide dasselbe Skript, mit kurzen Zeilen, langen Absätzen, Namen, Daten und Zahlen, denn laut VOICES.md ist Kokoro bei sehr kurzen und sehr langen Eingaben schwächer. Erzeugen Sie mit demselben Text in beiden, gleichen Sie die Lautstärke an, bevor Sie hören, beschriften Sie jede Datei
+- **Wenn Sie eine geklonte Stimme, breite Sprachabdeckung oder gehostete Ausgabe ohne Einrichtung brauchen, starten Sie mit ElevenLabs.** Der kostenlose Plan (10.000 Credits/Monat) lässt Sie Ihr eigenes Skript testen, bevor Sie zahlen, und bezahlte Pläne ergänzen kommerzielle Lizenz und Klonen.\n\n**W
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- Stimmenliste, Noten und Nutzungshinweise des Entwicklers je Sprache.
+- https://github.com/hexgrad/kokoro
+- hexgrad/kokoro auf GitHub
+- Apache-2.0-Inferenzcode und README mit espeak-ng- und misaki-Einrichtung; letzter Commit am 6. August 2025.
+- https://github.com/remsky/Kokoro-FastAPI
+- Community-Server mit OpenAI-kompatiblen Endpunkten sowie CPU- und NVIDIA-GPU-Images.
+- https://elevenlabs.io/docs/overview/models
+- Modellliste mit Sprachunterstützung und Details je Modell für Eleven v4.
+- https://elevenlabs.io/de/on-prem-deployments
+- ElevenLabs On-Premise-Bereitstellung
+- Early-Access-Seite für On-Premise Text to Speech und Speech to Text.
+- https://elevenlabs.io/de/on-device-deployments
+- ElevenLabs On-Device-Bereitstellung
+- Early-Access-Seite für die Bereitstellung auf Edge- und Embedded-Hardware.
+- https://elevenlabs.io/de/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- Blogbeitrag zu On-Premise-, On-Device- und VPC-Optionen.
+- https://elevenlabs.io/de/blog/eleven-v4
+- Ankündigung von Eleven v4 und seiner Sprachabdeckung.
+- https://elevenlabs.io/de/use-policy
+- ElevenLabs Prohibited Use Policy
+- Regeln zu Stimmenklonen, Einwilligung und Nachahmung.
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- Modellkarte eines Apache-2.0-Sprachsynthesemodells mit 10 genannten Sprachen.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Deutsches Community-Fine-Tuning von Kokoro auf Hugging Face.
+- /de/power-local-llm/piper-vs-kokoro-tts
+- Zwei lokale Sprach-Engines im Vergleich: Piper und Kokoro.
+- /de/power-local-llm/chatterbox-vs-elevenlabs
+- Ein kostenloses Open-Source-Modell zum Stimmenklonen im Vergleich mit ElevenLabs.
+- Kokoro est un modèle de synthèse vocale à poids ouverts de 82 millions de paramètres, sous licence Apache 2.0, que vous téléchargez et exploitez vous-même gratuitement ; il peut fonctionner sans connexion Internet une fois le modèle et les voix téléchargés. ElevenLabs est une plateforme cloud payant
+- Kokoro est gratuit sous Apache 2.0 (82M de paramètres, 54 voix). ElevenLabs est un cloud payant ; le déploiement local est réservé aux entreprises.
+- Kokoro est gratuit, local et à voix fixes. ElevenLabs est un cloud payant avec clonage ; son déploiement local est réservé aux entreprises. Forfaits lus le 23 décembre 2026.
+- **Choisissez Kokoro pour une synthèse vocale gratuite, hors ligne et à voix fixes que vous exploitez vous-même ; choisissez ElevenLabs pour le clonage vocal, 90+ langues ou une génération hébergée sans installation.** Kokoro (82M de paramètres, Apache 2.0) n\'a reçu aucune mise à jour officielle dep
+- Kokoro est un modèle TTS local gratuit à poids ouverts de 82 millions de paramètres (Apache 2.0, par hexgrad) que des environnements d\'exécution communautaires font tourner sur CPU ou GPU ; il propose 54 voix prédéfinies en 8 langues et n\'intègre pas de clonage vocal. ElevenLabs est une plateforme
+- Lu le 23 décembre 2026 : ElevenLabs a publié Eleven v4 (90+ langues) le 28 septembre 2026, et ses prix de forfaits correspondent à la liste ci-dessous. Kokoro-82M est toujours en v1.0 (publiée le 27 janvier 2025) et le dépôt officiel de hexgrad a été mis à jour pour la dernière fois le 6 août 2025, 
+- Kokoro : 82M de paramètres, licence Apache 2.0, architecture dérivée de StyleTTS2, gratuit en local, 54 voix intégrées, pas de clonage vocal officiel.
+- ElevenLabs (lu le 23 décembre 2026, USD, hors taxes) : palier gratuit 0 $ (10 000 crédits/mois, sans licence commerciale), Starter 6 $/mois (30 000 crédits, licence commerciale, clonage vocal instantané), Creator 22 $/mois (121 000 crédits, clonage vocal professionnel), Pro 99 $/mois (600 000 crédit
+- Crédits par caractère : la synthèse vocale coûte 1 crédit par caractère sur le site d\'ElevenLabs ; via l\'API, Eleven v4, v3 et Multilingual v2 coûtent 1 crédit par caractère, Turbo, Flash et v3 Conversational 0,5.
+- Langues : Kokoro fournit des voix pour 8 langues (anglais, espagnol, français, hindi, italien, japonais, portugais, chinois) et aucune pour l\'allemand, le coréen ou le polonais ; ElevenLabs annonce 90+ langues pour Eleven v4 sur sa [page des modèles](https://elevenlabs.io/docs/overview/models).
+- Hors ligne : Kokoro peut générer de la voix sans réseau une fois le modèle, les voix et les dépendances installés ; les forfaits en libre-service d\'ElevenLabs exigent une connexion. ElevenLabs propose des déploiements [sur site](https://elevenlabs.io/fr/on-prem-deployments) et [sur appareil](https:
+- Si vous avez besoin d\'une voix clonée dès aujourd\'hui : essayez le forfait gratuit d\'ElevenLabs avec votre propre script. Si vous voulez un moteur gratuit, auto-hébergé, à jeu de voix fixe et sans frais par caractère : commencez par Kokoro et prévoyez votre matériel et votre temps d\'installation
+- Des environnements d\'exécution communautaires comme Kokoro-FastAPI le font tourner sur CPU ou GPU ; une fois le modèle, les packs de voix et les dépendances installés, la génération n\'exige pas de connexion Internet.
+- ElevenLabs : plateforme cloud payante, du forfait gratuit (10 000 crédits/mois, sans licence commerciale) à Business (990 $/mois, 6 000 000 crédits) ; prix lus le 23 décembre 2026 sur la [page tarifaire d\'ElevenLabs](https://elevenlabs.io/fr/pricing) (USD, hors taxes), sous réserve de modification.
+- ElevenLabs propose le clonage vocal instantané à partir du forfait Starter et le clonage vocal professionnel à partir du forfait Creator ; Kokoro n\'inclut pas de clonage d\'origine.
+- ElevenLabs propose des déploiements sur site et sur appareil pour les entreprises en accès anticipé, via un formulaire de contact, et non en téléchargement libre-service.
+- Kokoro n\'a reçu aucune mise à jour officielle depuis le 6 août 2025 (dépôt hexgrad, il y a plus de 16 mois ; modèle v1.0 publié le 27 janvier 2025, fiche du modèle modifiée pour la dernière fois le 10 avril 2025). Le projet n\'est peut-être plus maintenu — vérifiez avant de vous y fier. Des wrapper
+- PromptQuorum a lu la fiche du modèle Kokoro-82M, le dépôt hexgrad et la page tarifaire d\'ElevenLabs le 23 décembre 2026. Les deux peuvent changer — vérifiez les conditions actuelles avant de vous engager.
+- Kokoro est un modèle de synthèse vocale à poids ouverts publié par le développeur pseudonyme hexgrad. Avec 82 millions de paramètres, il est petit comparé à la plupart des systèmes TTS modernes ; des analyses indépendantes et des benchmarks communautaires sur Hugging Face le décrivent néanmoins comm
+- **Synthèse vocale gratuite, hors ligne, que vous exploitez vous-même :** Kokoro convient — un modèle de 82M de paramètres sous Apache 2.0, sans frais par caractère (vous fournissez le matériel et le temps d\'installation).\n**Clonage vocal :** ElevenLabs convient — il propose le clonage vocal instan
+- Vous avez besoin d\'une langue que Kokoro ne fournit pas, comme l\'allemand, le coréen ou le polonais.
+- Vous voulez une génération sans facturation par caractère ; vous payez à la place le matériel et l\'installation.
+- Pour le clonage vocal ou une sortie hébergée sans installation : ElevenLabs convient.
+- Pour une génération gratuite, hors ligne et à voix fixes : Kokoro convient.
+- Pour un gros volume où le tarif cloud par caractère s\'additionne : Kokoro peut coûter moins cher une fois en service — calculez avec votre propre volume.
+- Aucun réseau requis une fois installé.
+- 90+ langues pour Eleven v4 ; Kokoro en annonce 8.
+- **Licence :** Apache 2.0 pour les poids du modèle — permissive, autorise l\'usage commercial, la modification et la redistribution sans les exigences de copyleft d\'une licence comme la GPL. Le code d\'inférence requiert espeak-ng, que GitHub indique comme GPL-3.0 ; vérifiez donc comment vous le liv
+- **Voix :** 54 packs de voix intégrés livrés avec le modèle, couvrant 8 langues (anglais, espagnol, français, hindi, italien, japonais, portugais, chinois) au niveau du modèle ; la section suivante donne le nombre par langue.
+- Comme Kokoro n\'est que des poids de modèle plus du code d\'inférence, « utiliser Kokoro » signifie toujours l\'exécuter vous-même — sur votre machine, sur un serveur que vous contrôlez ou sur une instance GPU cloud louée. La fiche du modèle et le README ne mentionnent aucune API hébergée de premièr
+- Kokoro livre 54 voix, avec des notes inégales de son auteur
+- Kokoro v1.0 livre 54 voix en 8 langues, et le fichier [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) de l\'auteur les note de façon inégale. Ces notes sont les estimations de l\'auteur sur la qualité et la quantité des données d\'entraînement, et non des résultats de test
+- Meilleure note : af_heart (A)
+- Notes plus basses qu\'en américain
+- Nécessite l\'extra misaki[ja]
+- Nécessite l\'extra misaki[zh]
+- Selon VOICES.md, la prise en charge des langues autres que l\'anglais peut être absente ou limitée, en raison d\'une conversion graphèmes-phonèmes faible et de données d\'entraînement réduites. Le fichier signale aussi une sortie plus faible sur des entrées très courtes (moins d\'environ 10 à 20 jet
+- Pour les langues que Kokoro ne fournit pas, testez d\'autres modèles avec votre propre texte. Qwen3-TTS-12Hz-0.6B-Base (Apache 2.0, 10 langues dont l\'allemand et le coréen, clonage vocal) et l\'affinage communautaire Thorsten-Voice/Kokoro (allemand, Apache 2.0, projet communautaire) existent ; Prom
+- ElevenLabs indique (lu le 23 décembre 2026, USD, hors taxes) : Free (0 $, 10 000 crédits/mois, sans licence commerciale), Starter (6 $/mois, 30 000 crédits, licence commerciale et clonage vocal instantané), Creator (22 $/mois, 121 000 crédits, clonage vocal professionnel), Pro (99 $/mois, 600 000 cr
+- **Besoin d\'une voix clonée ou d\'une génération hébergée sans installation locale ?** Testez le forfait gratuit d\'ElevenLabs (10 000 crédits par mois) avec votre propre script. [Essayer ElevenLabs gratuitement →](https://elevenlabs.io/fr/pricing)
+- ElevenLabs propose le déploiement local aux entreprises, en accès anticipé
+- Les forfaits en libre-service d\'ElevenLabs génèrent l\'audio sur ses serveurs. Par ailleurs, ElevenLabs propose des déploiements [sur site](https://elevenlabs.io/fr/on-prem-deployments) et [sur appareil](https://elevenlabs.io/fr/on-device-deployments) en accès anticipé, via un formulaire de contact
+- Ce qu\'ElevenLabs indique
+- Ce qu\'ElevenLabs indique
+- Synthèse et reconnaissance vocales sur vos serveurs
+- Accès anticipé, contact commercial
+- Ce qu\'ElevenLabs indique
+- Voix prédéfinies sur matériel embarqué
+- Accès anticipé, prix par appareil
+- Ce qu\'ElevenLabs indique
+- Hébergé dans votre compte cloud AWS ou GCP
+- Disponible, selon son blog
+- PromptQuorum a lu ces pages le 23 décembre 2026 et n\'a testé aucune des deux options. L\'article de blog prévoyait les premières versions sur site et sur appareil au premier semestre 2026 ; PromptQuorum n\'a trouvé aucune annonce de disponibilité générale.
+- La page sur site indique une tarification au cas par cas, généralement une licence annuelle plus une part liée à l\'usage, et mentionne des serveurs d\'entreprise avec GPU et prise en charge du Confidential Computing. La page sur appareil mentionne un jeu fixe de voix prédéfinies et indique que le c
+- ElevenLabs indique que, dans un déploiement sur site standard, aucune donnée client, donnée personnelle ni contenu audio ne quitte l\'environnement ; les seules connexions externes facultatives sont la validation de licence et une télémétrie de base, et des configurations entièrement hors ligne peuv
+- Vous installez un environnement Python, espeak-ng, le code d\'inférence ou un wrapper (le japonais et le chinois exigent des paquets misaki supplémentaires) et vous téléchargez le modèle et les packs de voix
+- Pas d\'API hébergée de première partie
+- La fiche du modèle et le README ne mentionnent aucun point d\'accès exploité par hexgrad ; vous l\'hébergez vous-même ou vous passez par un tiers qui exécute les mêmes poids ouverts
+- Inutile une fois installé
+- Requis sur les forfaits libre-service
+- CPU ou GPU via runtimes communautaires
+- Non intégré ; modules non officiels
+- Instantané (Starter+), pro (Creator+)
+- 8 langues ; ni allemand, coréen, polonais
+- 90+ langues pour Eleven v4 (selon la doc ElevenLabs)
+- Texte et audio peuvent rester sur votre appareil
+- Conditions du fournisseur ; sur site en accès anticipé
+- Auto-hébergement : télécharger les poids, l\'exécuter
+- Entreprises : sur site/appareil, accès anticipé
+- Apache 2.0 autorise l\'usage commercial du modèle
+- Licence commerciale à partir de Starter
+- TTS gratuit, hors ligne, à voix fixes
+- Clonage, sortie hébergée, sans installation
+- Ces repères sont indicatifs, ce ne sont pas des benchmarks — PromptQuorum n\'a pas mesuré Kokoro sur ce matériel, et le débit réel dépend du runtime d\'inférence (PyTorch, ONNX, GGUF), du traitement par lots et de la charge simultanée. Testez avec vos propres scripts avant d\'acheter du matériel.
+- Convient une fois modèle et voix installés en local
+- Kokoro convient (exigence hors ligne)
+- **Vérifiez les exigences de consentement et de vérification de la plateforme.** La [Prohibited Use Policy](https://elevenlabs.io/fr/use-policy) d\'ElevenLabs (mise à jour le 9 octobre 2026, selon la page) interdit de cloner, de synthétiser ou d\'imiter la voix d\'une personne vivante sans consenteme
+- **Le jeu de voix fixe de Kokoro évite la question du consentement au clonage pour les voix qu\'il fournit**, puisqu\'il n\'a pas de clonage intégré. Cela change si vous ajoutez par-dessus une couche de clonage tierce non officielle, qui entraîne alors les mêmes obligations de consentement que tout a
+- Vous voulez de la synthèse vocale sans abonnement ni facturation par caractère, et vous pouvez fournir le matériel.
+- Vous avez besoin d\'une langue en dehors des 8 langues de Kokoro — l\'allemand, le coréen et le polonais n\'en font pas partie.
+- Vous avez besoin d\'une API hébergée de première partie avec support et SLA — la fiche du modèle et le README ne mentionnent aucun point d\'accès hébergé officiel.
+- Vous avez besoin d\'une génération vocale hébergée cette semaine, pas après un projet d\'installation.
+- ElevenLabs propose un forfait gratuit de 10 000 crédits par mois. Testez avec votre propre script avant de payer.
+- Vous avez besoin d\'un fonctionnement hors ligne avec un forfait libre-service (les options sur site et sur appareil sont réservées aux entreprises en accès anticipé).
+- Votre texte et votre audio ne peuvent pas quitter votre propre infrastructure, et un déploiement sur site pour entreprise ne convient pas.
+- Si c\'est votre cas, commencez plutôt par [Kokoro-82M sur Hugging Face →](https://huggingface.co/hexgrad/Kokoro-82M) — gratuit sous Apache 2.0, et des environnements d\'exécution communautaires le font tourner sur CPU ou GPU modeste.
+- Aucun des deux n\'est meilleur en général. Kokoro convient à une génération gratuite, hors ligne et à voix fixes : pas de frais par caractère et un contrôle total du modèle, en échange de votre propre matériel et de l\'installation. ElevenLabs convient au clonage vocal, à une couverture linguistique
+- Kokoro-82M est publié sous licence Apache 2.0, qui autorise l\'usage commercial, la modification et la redistribution des poids du modèle, et la fiche du modèle indique que Kokoro a été déployé dans des API commerciales. Vérifiez vous-même trois points : le code d\'inférence requiert espeak-ng, que 
+- Combien de paramètres Kokoro compte-t-il ?
+- Kokoro-82M compte 82 millions de paramètres — peu comparé à la plupart des systèmes TTS modernes, ce qui explique en partie que des environnements d\'exécution communautaires le fassent tourner sur CPU ou GPU modeste plutôt que sur un accélérateur dédié.
+- Kokoro v1.0 livre 54 voix en 8 langues, selon le VOICES.md de l\'auteur : anglais américain (20), anglais britannique (8), japonais (5), chinois mandarin (8), espagnol (3), français (1), hindi (4), italien (2) et portugais (3). Le japonais et le chinois exigent les extras misaki[ja] ou misaki[zh], e
+- Pas forcément. La fiche du modèle n\'indique aucune exigence matérielle, et des environnements communautaires comme Kokoro-FastAPI publient des images CPU en plus d\'images GPU NVIDIA. Un GPU peut accélérer la génération et les requêtes simultanées ; testez sur votre propre matériel.
+- ElevenLabs indique (lu le 23 décembre 2026, USD, hors taxes) un forfait gratuit (0 $, 10 000 crédits/mois, sans licence commerciale) et des forfaits payants de Starter (6 $/mois) à Business (990 $/mois, 6 000 000 crédits), plus une tarification Enterprise sur devis. Vérifiez les chiffres actuels sur
+- Puis-je utiliser Kokoro entièrement hors ligne ?
+- Oui, sous conditions. Une fois les poids du modèle, les packs de voix et les dépendances (dont espeak-ng) installés, Kokoro peut générer de la voix sans connexion réseau ; l\'installation et le premier téléchargement en exigent une. Les forfaits en libre-service d\'ElevenLabs exigent une connexion, 
+- ElevenLabs peut-il fonctionner en local ?
+- Pas avec ses forfaits en libre-service : chaque génération y passe par les serveurs d\'ElevenLabs. Pour les entreprises, ElevenLabs propose des déploiements sur site et sur appareil en accès anticipé via un formulaire de contact, et des déploiements VPC dans votre propre compte cloud comme disponibl
+- Non. Kokoro-82M v1.0 livre 54 voix en 8 langues, aucune pour l\'allemand, le coréen ou le polonais. Pistes à tester : un service cloud (ElevenLabs annonce 90+ langues pour Eleven v4) ; Qwen3-TTS-12Hz-0.6B-Base, un modèle Apache 2.0 qui annonce 10 langues dont l\'allemand et le coréen ; ou, pour l\'a
+- Kokoro prend-il en charge le japonais ?
+- En partie. Kokoro v1.0 livre 5 voix japonaises (4 féminines, 1 masculine), que l\'auteur note de C- à C+ dans VOICES.md, et le README indique que le japonais exige l\'extra misaki[ja] en plus de l\'installation de base. L\'auteur avertit que la prise en charge hors anglais peut être limitée ; testez
+- Combien de crédits la synthèse vocale d\'ElevenLabs consomme-t-elle par caractère ?
+- Sur le site d\'ElevenLabs, la synthèse vocale consomme 1 crédit par caractère. Via l\'API, Eleven v4, v3 et Multilingual v2 consomment 1 crédit par caractère, et Turbo, Flash et v3 Conversational 0,5 (lu le 23 décembre 2026). L\'application web limite une génération à 10 000 caractères sur v4 et à 5
+- Comment comparer Kokoro et ElevenLabs avec mon propre script ?
+- Utilisez le même script pour les deux, avec des lignes courtes, de longs paragraphes, des noms, des dates et des chiffres, car VOICES.md indique que Kokoro est plus faible sur les entrées très courtes et très longues. Générez avec le même texte dans les deux, égalisez le volume avant d\'écouter, éti
+- **Si vous avez besoin d\'une voix clonée, d\'une large couverture linguistique ou d\'une sortie hébergée sans installation, commencez par ElevenLabs.** Son forfait gratuit (10 000 crédits/mois) vous permet de tester votre propre script avant de payer, et les forfaits payants ajoutent la licence comm
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- Liste des voix par langue, notes et réserves d\'usage de l\'auteur.
+- https://github.com/hexgrad/kokoro
+- hexgrad/kokoro sur GitHub
+- Code d\'inférence Apache 2.0 et README avec l\'installation d\'espeak-ng et de misaki ; dernier commit le 6 août 2025.
+- https://github.com/remsky/Kokoro-FastAPI
+- Serveur communautaire avec points d\'accès compatibles OpenAI et images CPU et GPU NVIDIA.
+- https://elevenlabs.io/docs/overview/models
+- Liste des modèles avec langues prises en charge et détails par modèle pour Eleven v4.
+- https://elevenlabs.io/fr/on-prem-deployments
+- ElevenLabs : déploiements sur site
+- Page en accès anticipé pour la synthèse et la reconnaissance vocales sur site.
+- https://elevenlabs.io/fr/on-device-deployments
+- ElevenLabs : déploiements sur appareil
+- Page en accès anticipé pour le déploiement sur matériel embarqué.
+- https://elevenlabs.io/fr/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs : Enterprise Voice AI Deployed Locally
+- Article de blog sur les options sur site, sur appareil et VPC.
+- https://elevenlabs.io/fr/blog/eleven-v4
+- Annonce d\'Eleven v4 et de sa couverture linguistique.
+- https://elevenlabs.io/fr/use-policy
+- ElevenLabs Prohibited Use Policy
+- Règles sur le clonage vocal, le consentement et l\'usurpation.
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- Fiche d\'un modèle de synthèse vocale Apache 2.0 annonçant 10 langues.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Affinage communautaire allemand de Kokoro sur Hugging Face.
+- /fr/power-local-llm/piper-vs-kokoro-tts
+- Deux moteurs vocaux locaux comparés : Piper et Kokoro.
+- /fr/power-local-llm/chatterbox-vs-elevenlabs
+- Un modèle libre et gratuit de clonage vocal comparé à ElevenLabs.
+- Kokoro es un modelo de texto a voz de pesos abiertos con 82 millones de parámetros y licencia Apache 2.0 que descargas y ejecutas tú mismo, gratis, y que puede funcionar sin conexión a internet una vez descargados el modelo y las voces. ElevenLabs es una plataforma en la nube de pago con una bibliot
+- Kokoro es gratis con Apache 2.0 (82M de parámetros, 54 voces). ElevenLabs es nube de pago; su despliegue local es solo para empresas, en acceso anticipado.
+- Kokoro es gratis, local y de voces fijas. ElevenLabs es nube de pago con clonación; su despliegue local es solo para empresas. Planes leídos el 23 de diciembre de 2026.
+- **Elige Kokoro para texto a voz gratuito, sin conexión y con voces fijas que tú mismo ejecutas; elige ElevenLabs para clonación de voz, más de 90 idiomas o generación alojada sin instalar nada.** Kokoro (82M de parámetros, Apache 2.0) no recibe actualizaciones oficiales desde agosto de 2025.
+- Kokoro es un modelo TTS local gratuito de pesos abiertos con 82 millones de parámetros (Apache 2.0, de hexgrad) que entornos de ejecución de la comunidad ejecutan en CPU o GPU; incluye 54 voces predefinidas en 8 idiomas y no tiene clonación de voz integrada. ElevenLabs es una plataforma en la nube d
+- Leído el 23 de diciembre de 2026: ElevenLabs lanzó Eleven v4 (más de 90 idiomas) el 28 de septiembre de 2026, y los precios de sus planes coinciden con la lista de abajo. Kokoro-82M sigue en la v1.0 (publicada el 27 de enero de 2025) y el repositorio oficial de hexgrad se actualizó por última vez el
+- Kokoro: 82M de parámetros, licencia Apache 2.0, arquitectura derivada de StyleTTS2, gratis para ejecutar en local, 54 voces integradas, sin clonación de voz oficial.
+- ElevenLabs (leído el 23 de diciembre de 2026, USD, sin impuestos): nivel gratuito 0 $ (10.000 créditos/mes, sin licencia comercial), Starter 6 $/mes (30.000 créditos, licencia comercial, clonación de voz instantánea), Creator 22 $/mes (121.000 créditos, clonación de voz profesional), Pro 99 $/mes (6
+- Créditos por carácter: el texto a voz cuesta 1 crédito por carácter en el sitio web de ElevenLabs; en la API, Eleven v4, v3 y Multilingual v2 cuestan 1 crédito por carácter, y Turbo, Flash y v3 Conversational 0,5.
+- Idiomas: Kokoro incluye voces para 8 idiomas (inglés, español, francés, hindi, italiano, japonés, portugués, chino) y ninguna para alemán, coreano o polaco; ElevenLabs indica más de 90 idiomas para Eleven v4 en su [página de modelos](https://elevenlabs.io/docs/overview/models).
+- Sin conexión: Kokoro puede generar voz sin red una vez instalados el modelo, las voces y las dependencias; los planes de autoservicio de ElevenLabs necesitan conexión. ElevenLabs ofrece despliegues [en servidores propios](https://elevenlabs.io/es/on-prem-deployments) y [en dispositivo](https://eleve
+- Si necesitas hoy una voz clonada: prueba el plan gratuito de ElevenLabs con tu propio guion. Si quieres un motor gratuito y autoalojado con un conjunto de voces fijo y sin coste por carácter: empieza con Kokoro y cuenta con tu propio hardware y tiempo de instalación.
+- Entornos de ejecución de la comunidad como Kokoro-FastAPI lo ejecutan en CPU o GPU; una vez instalados el modelo, los paquetes de voces y las dependencias, la generación no necesita conexión a internet.
+- ElevenLabs: plataforma en la nube de pago, desde el plan gratuito (10.000 créditos/mes, sin licencia comercial) hasta Business (990 $/mes, 6.000.000 créditos); precios leídos el 23 de diciembre de 2026 en la [página de precios de ElevenLabs](https://elevenlabs.io/es/pricing) (USD, sin impuestos) y s
+- ElevenLabs ofrece clonación de voz instantánea desde el plan Starter y clonación de voz profesional desde el plan Creator; Kokoro no incluye clonación de serie.
+- ElevenLabs ofrece despliegues en servidores propios y en dispositivo para empresas en acceso anticipado, mediante un formulario de contacto, no como descarga de autoservicio.
+- Kokoro no recibe actualizaciones oficiales desde el 6 de agosto de 2025 (repositorio de hexgrad, hace más de 16 meses; modelo v1.0 publicado el 27 de enero de 2025, ficha del modelo modificada por última vez el 10 de abril de 2025). Es posible que el proyecto ya no tenga mantenimiento: compruébalo a
+- PromptQuorum leyó la ficha del modelo Kokoro-82M, el repositorio de hexgrad y la página de precios de ElevenLabs el 23 de diciembre de 2026. Ambos pueden cambiar: verifica las condiciones actuales antes de comprometerte con cualquiera de los dos.
+- Kokoro es un modelo de texto a voz de pesos abiertos publicado por el desarrollador seudónimo hexgrad. Con 82 millones de parámetros es pequeño comparado con la mayoría de los sistemas TTS modernos; reseñas independientes y pruebas comparativas de la comunidad en Hugging Face lo describen, aun así, 
+- **Texto a voz gratuito y sin conexión que operas tú mismo:** Kokoro encaja — un modelo de 82M de parámetros con Apache 2.0, sin coste por carácter (tú pones el hardware y el tiempo de instalación).\n**Clonación de voz:** ElevenLabs encaja — ofrece clonación de voz instantánea desde Starter y clonaci
+- Necesitas un idioma que Kokoro no incluye, como alemán, coreano o polaco.
+- Quieres generar sin facturación por carácter; a cambio pagas el hardware y la instalación.
+- Para clonación de voz o salida alojada sin instalación: ElevenLabs encaja.
+- Para generación gratuita, sin conexión y con voces fijas: Kokoro encaja.
+- Para grandes volúmenes en los que el precio por carácter de la nube se acumula: Kokoro puede resultar más barato una vez en marcha — calcula con tu propio volumen.
+- Sin red una vez instalado, con runtimes comunitarios.
+- Indica más de 90 idiomas en Eleven v4; Kokoro, 8.
+- **Licencia:** Apache 2.0 para los pesos del modelo — permisiva, permite uso comercial, modificación y redistribución sin los requisitos de copyleft de una licencia como la GPL. El código de inferencia necesita espeak-ng, que GitHub indica como GPL-3.0, así que revisa cómo lo distribuyes. Esto no es 
+- **Voces:** 54 paquetes de voz integrados que se entregan con el modelo y cubren 8 idiomas (inglés, español, francés, hindi, italiano, japonés, portugués, chino) a nivel de modelo; la siguiente sección indica la cantidad por idioma.
+- Como Kokoro son solo pesos de modelo más código de inferencia, «usar Kokoro» siempre significa ejecutarlo tú mismo: en tu propio equipo, en un servidor que controlas o en una instancia GPU en la nube que alquilas. La ficha del modelo y el README no mencionan ninguna API alojada propia de hexgrad; cu
+- Kokoro incluye 54 voces, con notas desiguales de su autor
+- Kokoro v1.0 incluye 54 voces en 8 idiomas, y el [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) del propio autor las puntúa de forma desigual. Las notas son estimaciones del autor sobre la calidad y la cantidad de los datos de entrenamiento, no resultados de pruebas de esc
+- Notas más bajas que el americano
+- Requiere el extra misaki[ja]
+- Requiere el extra misaki[zh]
+- Según VOICES.md, el soporte de idiomas distintos del inglés puede faltar o ser escaso por una conversión de grafemas a fonemas débil y por pocos datos de entrenamiento. El archivo también indica una salida más débil con entradas muy cortas (menos de unos 10 a 20 tokens) y tendencia a acelerar en las
+- Para los idiomas que Kokoro no incluye, prueba otros modelos con tu propio texto. Existen Qwen3-TTS-12Hz-0.6B-Base (Apache 2.0, 10 idiomas incluidos alemán y coreano, clonación de voz) y el ajuste fino comunitario Thorsten-Voice/Kokoro (alemán, Apache 2.0, proyecto de la comunidad); PromptQuorum no 
+- ElevenLabs indica (leído el 23 de diciembre de 2026, USD, sin impuestos): Free (0 $, 10.000 créditos/mes, sin licencia comercial), Starter (6 $/mes, 30.000 créditos, licencia comercial y clonación de voz instantánea), Creator (22 $/mes, 121.000 créditos, clonación de voz profesional), Pro (99 $/mes,
+- **¿Necesitas una voz clonada o generación alojada sin configuración local?** Prueba el plan gratuito de ElevenLabs (10.000 créditos al mes) con tu propio guion. [Probar ElevenLabs gratis →](https://elevenlabs.io/es/pricing)
+- ElevenLabs ofrece despliegue local solo a empresas, en acceso anticipado
+- Los planes de autoservicio de ElevenLabs generan el audio en sus servidores. Por separado, ElevenLabs ofrece despliegues [en servidores propios](https://elevenlabs.io/es/on-prem-deployments) y [en dispositivo](https://elevenlabs.io/es/on-device-deployments) en acceso anticipado, mediante un formular
+- Texto a voz y voz a texto en tus servidores
+- Acceso anticipado, contactar con ventas
+- Voces predefinidas en hardware embebido
+- Acceso anticipado, precio por dispositivo
+- Alojado en tu cuenta cloud de AWS o GCP
+- Disponible, según su blog
+- PromptQuorum leyó estas páginas el 23 de diciembre de 2026 y no ha probado ninguna de las dos opciones. La entrada de blog esperaba las primeras versiones en servidores propios y en dispositivo en el primer semestre de 2026; PromptQuorum no encontró ningún anuncio de disponibilidad general.
+- La página de servidores propios dice que el precio se fija caso por caso, normalmente una cuota de licencia anual más una parte por uso, y menciona servidores empresariales con GPU y compatibilidad con Confidential Computing. La página de dispositivo menciona un conjunto fijo de voces predefinidas y
+- ElevenLabs dice que en un despliegue estándar en servidores propios ningún dato de clientes, dato personal ni audio sale del entorno; las únicas conexiones externas opcionales son la validación de licencia y telemetría básica, y las configuraciones totalmente sin conexión pueden tratarse en la fase 
+- Instalas un entorno de Python, espeak-ng, el código de inferencia o un wrapper (el japonés y el chino necesitan paquetes misaki adicionales) y descargas el modelo y los paquetes de voces
+- La ficha del modelo y el README no mencionan ningún endpoint operado por hexgrad; lo alojas tú o usas a un tercero que ejecuta los mismos pesos abiertos
+- No hace falta tras instalar
+- Necesaria en planes de autoservicio
+- CPU o GPU con runtimes comunitarios
+- No integrada; complementos no oficiales
+- Instantánea (Starter+), profesional (Creator+)
+- 8 idiomas; sin alemán, coreano ni polaco
+- Más de 90 idiomas en Eleven v4 (según la documentación)
+- Texto y audio pueden quedarse en tu equipo
+- Condiciones del proveedor; servidores propios en acceso anticipado
+- Autoalojado: descargas los pesos y los ejecutas
+- Empresas: servidores propios o dispositivo, acceso anticipado
+- Apache 2.0 permite uso comercial del modelo
+- Licencia comercial desde el plan Starter
+- TTS gratuito, sin conexión, voces fijas
+- Clonación, salida alojada, sin instalación
+- Son pautas orientativas, no pruebas de rendimiento — PromptQuorum no ha medido Kokoro en este hardware, y el rendimiento real depende del runtime de inferencia (PyTorch, ONNX, GGUF), del procesamiento por lotes y de la carga simultánea. Prueba con tus propios scripts antes de comprar hardware.
+- Encaja una vez instalados modelo y voces en local
+- Kokoro encaja (requisito sin conexión)
+- **Revisa los requisitos de consentimiento y verificación de la plataforma.** La [Prohibited Use Policy](https://elevenlabs.io/es/use-policy) de ElevenLabs (actualizada el 9 de octubre de 2026, según la página) prohíbe clonar, sintetizar o imitar la voz de una persona viva sin consentimiento explícit
+- **El conjunto de voces fijo de Kokoro evita la cuestión del consentimiento de clonación para las voces que incluye**, ya que no tiene clonación integrada. Eso cambia si añades por encima una capa de clonación no oficial de terceros, que entonces conlleva las mismas obligaciones de consentimiento que
+- Quieres texto a voz sin suscripción ni facturación por carácter y puedes aportar el hardware.
+- Necesitas un idioma fuera de los 8 de Kokoro — el alemán, el coreano y el polaco no están entre ellos.
+- Necesitas una API alojada propia con soporte y SLA — la ficha del modelo y el README no mencionan ningún endpoint alojado oficial.
+- Necesitas generación de voz alojada esta semana, no después de un proyecto de instalación.
+- ElevenLabs ofrece un plan gratuito con 10.000 créditos al mes. Prueba con tu propio guion antes de pagar.
+- Necesitas funcionamiento sin conexión con un plan de autoservicio (las opciones en servidores propios y en dispositivo son solo para empresas, en acceso anticipado).
+- Tu texto y tu audio no pueden salir de tu propia infraestructura, y un despliegue empresarial en servidores propios no encaja.
+- Si es tu caso, empieza mejor con [Kokoro-82M en Hugging Face →](https://huggingface.co/hexgrad/Kokoro-82M): gratis con Apache 2.0, y entornos de ejecución de la comunidad lo ejecutan en CPU o GPU modesta.
+- Ninguno es mejor en general. Kokoro encaja para generación gratuita, sin conexión y con voces fijas: sin coste por carácter y con control total del modelo, a cambio de tu propio hardware y de la instalación. ElevenLabs encaja para clonación de voz, mayor cobertura de idiomas o un resultado sin insta
+- ¿Es Kokoro gratis para uso comercial?
+- Kokoro-82M se publica con licencia Apache 2.0, que permite el uso comercial, la modificación y la redistribución de los pesos del modelo, y la ficha del modelo dice que Kokoro se ha desplegado en API comerciales. Comprueba tú mismo tres cosas: el código de inferencia necesita espeak-ng, que GitHub i
+- Kokoro-82M tiene 82 millones de parámetros: pocos comparado con la mayoría de los sistemas TTS modernos, lo que explica en parte que entornos de ejecución de la comunidad puedan ejecutarlo en una CPU o una GPU modesta en lugar de un acelerador dedicado.
+- Kokoro v1.0 incluye 54 voces en 8 idiomas, según el VOICES.md del autor: inglés americano (20), inglés británico (8), japonés (5), chino mandarín (8), español (3), francés (1), hindi (4), italiano (2) y portugués (3). El japonés y el chino necesitan los extras misaki[ja] o misaki[zh], y el autor adv
+- ¿Necesita Kokoro una GPU?
+- No necesariamente. La ficha del modelo no indica requisitos de hardware, y entornos de la comunidad como Kokoro-FastAPI publican imágenes para CPU además de imágenes para GPU NVIDIA. Una GPU puede acelerar la generación y las peticiones simultáneas; prueba en tu propio hardware.
+- ElevenLabs indica (leído el 23 de diciembre de 2026, USD, sin impuestos) un plan gratuito (0 $, 10.000 créditos/mes, sin licencia comercial) y planes de pago desde Starter (6 $/mes) hasta Business (990 $/mes, 6.000.000 créditos), además de precios Enterprise personalizados. Confirma las cifras actua
+- Sí, con condiciones. Una vez instalados los pesos del modelo, los paquetes de voces y las dependencias (incluido espeak-ng), Kokoro puede generar voz sin conexión de red; la instalación y la primera descarga la necesitan. Los planes de autoservicio de ElevenLabs necesitan conexión, y su despliegue e
+- ¿Puede ElevenLabs funcionar en local?
+- No con sus planes de autoservicio: allí cada generación pasa por los servidores de ElevenLabs. Para empresas, ElevenLabs ofrece despliegues en servidores propios y en dispositivo en acceso anticipado mediante un formulario de contacto, y despliegues VPC en tu propia cuenta cloud como disponibles ya 
+- ¿Admite Kokoro alemán, coreano o polaco?
+- No. Kokoro-82M v1.0 incluye 54 voces en 8 idiomas y ninguna para alemán, coreano ni polaco. Opciones que probar: un servicio en la nube (ElevenLabs indica más de 90 idiomas para Eleven v4); Qwen3-TTS-12Hz-0.6B-Base, un modelo Apache 2.0 que indica 10 idiomas, entre ellos alemán y coreano; o, para al
+- En parte. Kokoro v1.0 incluye 5 voces en japonés (4 femeninas, 1 masculina), que el autor puntúa de C- a C+ en VOICES.md, y el README dice que el japonés necesita el extra misaki[ja] además de la instalación base. El autor advierte de que el soporte de idiomas distintos del inglés puede ser escaso, 
+- ¿Cuántos créditos consume el texto a voz de ElevenLabs por carácter?
+- En el sitio web de ElevenLabs, el texto a voz consume 1 crédito por carácter. En la API, Eleven v4, v3 y Multilingual v2 consumen 1 crédito por carácter, y Turbo, Flash y v3 Conversational 0,5 (leído el 23 de diciembre de 2026). La aplicación web limita cada generación a 10.000 caracteres en v4 y a 
+- ¿Cómo comparo Kokoro y ElevenLabs con mi propio guion?
+- Usa el mismo guion en ambos, con líneas cortas, párrafos largos, nombres, fechas y cifras, porque VOICES.md indica que Kokoro es más débil con entradas muy cortas y muy largas. Genera con el mismo texto en ambos, iguala el volumen antes de escuchar, etiqueta cada archivo con el ID de voz y los ajust
+- **Si necesitas una voz clonada, amplia cobertura de idiomas o salida alojada sin instalación, empieza con ElevenLabs.** Su plan gratuito (10.000 créditos/mes) te permite probar tu propio guion antes de pagar, y los planes de pago añaden licencia comercial y clonación.\n\n**Si quieres texto a voz uti
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- Lista de voces por idioma, notas y advertencias de uso del autor.
+- https://github.com/hexgrad/kokoro
+- Código de inferencia Apache 2.0 y README con la instalación de espeak-ng y misaki; último commit el 6 de agosto de 2025.
+- https://github.com/remsky/Kokoro-FastAPI
+- Servidor comunitario con endpoints compatibles con OpenAI e imágenes para CPU y GPU NVIDIA.
+- https://elevenlabs.io/docs/overview/models
+- Lista de modelos con idiomas admitidos y detalles por modelo de Eleven v4.
+- https://elevenlabs.io/es/on-prem-deployments
+- ElevenLabs: despliegues en servidores propios
+- Página en acceso anticipado de texto a voz y voz a texto en servidores propios.
+- https://elevenlabs.io/es/on-device-deployments
+- ElevenLabs: despliegues en dispositivo
+- Página en acceso anticipado del despliegue en hardware embebido.
+- https://elevenlabs.io/es/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- Entrada de blog sobre las opciones en servidores propios, en dispositivo y VPC.
+- https://elevenlabs.io/es/blog/eleven-v4
+- Anuncio de Eleven v4 y su cobertura de idiomas.
+- https://elevenlabs.io/es/use-policy
+- ElevenLabs Prohibited Use Policy
+- Reglas sobre clonación de voz, consentimiento y suplantación.
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- Ficha de un modelo de texto a voz Apache 2.0 con 10 idiomas indicados.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Ajuste fino comunitario de Kokoro en alemán, en Hugging Face.
+- /es/power-local-llm/piper-vs-kokoro-tts
+- Dos motores de voz locales comparados: Piper y Kokoro.
+- /es/power-local-llm/chatterbox-vs-elevenlabs
+- Un modelo gratuito de código abierto con clonación de voz comparado con ElevenLabs.
+- Kokoro vs ElevenLabs:無料とローカル比較
+- Kokoroは、82Mパラメータ・Apache 2.0ライセンスのオープンウェイト音声合成モデルで、自分でダウンロードして無料で動かせます。モデルと音声をダウンロードした後は、インターネット接続なしでも動作させられます。ElevenLabsは有料のクラウドプラットフォームで、ホスティングされた音声ライブラリが大きく、短い音声サンプルからの即時音声クローンにも対応します。どちらが単体で良く聞こえるかではなく、無料でオフライン対応の固定音声エンジンを自分で運用するか、有料でクローン対応のホスト型サービスを借りるかが判断の分かれ目です。
+- Kokoroは無料(Apache 2.0、82Mパラメータ、54音声)。ElevenLabsは有料クラウドで、ローカル実行は企業向けの早期アクセスのみ。
+- Kokoroは無料・ローカル・固定音声。ElevenLabsは音声クローン付きの有料クラウドで、ローカル実行は企業向け。料金は2026年12月23日に読み取り。
+- **自分で動かす無料・オフライン・固定音声の音声合成ならKokoro、音声クローン・90以上の言語・セットアップ不要のホスト型生成ならElevenLabsを選びます。** Kokoroは82Mパラメータ・Apache 2.0で、2025年8月以降公式の更新はありません。
+- Kokoroは、コミュニティのランタイムがCPUまたはGPUで動かす無料のオープンウェイト・ローカルTTSモデル(82Mパラメータ、Apache 2.0、hexgrad製)で、8言語・54のプリセット音声を備えますが、音声クローンは内蔵していません。ElevenLabsは有料のクラウドプラットフォームで、音声カタログが大きく、有料プランでは即時・プロの音声クローン、Eleven v4では90以上の言語に対応します。その代わりサブスクリプションが必要で、テキストを第三者サーバーに送ることになります。オンプレミスとオンデバイスの提供は企業向けの早期アクセスです。無料・オフライン・固定音声にはKok
+- 2026年12月23日に読み取った内容:ElevenLabsは2026年9月28日にEleven v4(90以上の言語)を公開し、プラン料金は下記のとおりです。Kokoro-82Mは引き続きv1.0(2025年1月27日公開)で、公式のhexgradリポジトリの最終更新は2025年8月6日と、16か月以上前です。Kokoro-FastAPI(2026年11月8日のリリースv0.10.0)などのコミュニティ製ラッパーは更新が続いています。
+- Kokoro:82Mパラメータ、Apache 2.0ライセンス、StyleTTS2由来のアーキテクチャ、ローカルで無料実行、54の内蔵音声、公式の音声クローンなし。
+- ElevenLabs(2026年12月23日に読み取り、USD、税別):無料枠0ドル(月10,000クレジット、商用ライセンスなし)、Starter月6ドル(30,000クレジット、商用ライセンス、即時音声クローン)、Creator月22ドル(121,000クレジット、プロ向け音声クローン)、Pro月99ドル(600,000クレジット)、Scale月299ドル(1,800,000クレジット)、Business月990ドル(6,000,000クレジット)。プランとクレジット割り当ては変更されるため、決定前に[ElevenLabsの料金ページ](https://elevenlabs.io/ja/p
+- 1文字あたりのクレジット:ElevenLabsのウェブサイトでは、音声合成は1文字につき1クレジットです。APIではEleven v4、v3、Multilingual v2が1文字につき1クレジット、Turbo、Flash、v3 Conversationalが0.5クレジットです。
+- 言語:Kokoroは8言語(英語、スペイン語、フランス語、ヒンディー語、イタリア語、日本語、ポルトガル語、中国語)の音声を備え、ドイツ語、韓国語、ポーランド語の音声はありません。ElevenLabsは[モデルのページ](https://elevenlabs.io/docs/overview/models)でEleven v4の90以上の言語を挙げています。
+- オフライン:Kokoroは、モデル、音声、依存パッケージをインストールした後はネットワークなしで音声を生成できます。ElevenLabsのセルフサーブプランは接続が必要です。ElevenLabsは企業向けに[オンプレミス](https://elevenlabs.io/ja/on-prem-deployments)と[オンデバイス](https://elevenlabs.io/ja/on-device-deployments)の提供を早期アクセスとして掲げており、問い合わせフォームから申し込みます。
+- 今すぐクローン音声が必要なら、ElevenLabsの無料プランで自分の台本を試してください。無料でセルフホストでき、固定音声セットで1文字ごとの料金がないエンジンが欲しければ、Kokoroから始め、自前のハードウェアとセットアップ時間を見込んでください。
+- Kokoro-FastAPIなどのコミュニティ製ランタイムがCPUまたはGPUで動かします。モデル、音声パック、依存パッケージをインストールした後は、生成にインターネット接続は不要です。
+- ElevenLabs:有料クラウドプラットフォームで、無料プラン(月10,000クレジット、商用ライセンスなし)からBusiness(月990ドル、6,000,000クレジット)まであります。料金は2026年12月23日に[ElevenLabsの料金ページ](https://elevenlabs.io/ja/pricing)から読み取ったもの(USD、税別)で、変更される場合があります。
+- ElevenLabsはStarterプランから即時音声クローン、Creatorプランからプロ向け音声クローンを掲げています。Kokoroは標準では音声クローンを備えていません。
+- ElevenLabsは企業向けにオンプレミスとオンデバイスの提供を早期アクセスとして掲げており、セルフサーブのダウンロードではなく問い合わせフォームから申し込みます。
+- Kokoroは2025年8月6日以降、公式の更新がありません(hexgradリポジトリ、16か月以上前。モデルv1.0は2025年1月27日公開、モデルカードの最終変更は2025年4月10日)。プロジェクトが保守されていない可能性があるため、依存する前に確認してください。Kokoro-FastAPIなどのコミュニティ製ラッパーは更新が続いています。2026年12月23日に読み取りました。
+- PromptQuorumは、Kokoro-82Mのモデルカード、hexgradのリポジトリ、ElevenLabsの料金ページを2026年12月23日に読み取りました。どちらも変更される可能性があるため、決める前に最新の条件を確認してください。
+- Kokoroは、匿名の開発者hexgradが公開したオープンウェイトの音声合成モデルです。82Mパラメータは最近のTTSシステムの多くと比べて小さいものの、独立した解説記事やHugging Face上のコミュニティのベンチマークでは、パラメータ数のわりに知覚される音質が高いと評されています。ただしPromptQuorumは独自のブラインド試聴テストを行っていないため、品質の比較は測定値ではなく目安として扱ってください。アーキテクチャはStyleTTS 2に由来し、ISTFTNet型のボコーダーをデコーダーのみの設計と組み合わせています。このため、コミュニティ製のランタイムでは大型のアクセラレー
+- **自分で運用する無料のオフライン音声合成:**Kokoroが向きます。82Mパラメータ・Apache 2.0のモデルで、1文字ごとの料金はありません(ハードウェアとセットアップ時間は自前です)。\n**音声クローン:**ElevenLabsが向きます。Starterから即時音声クローン、Creatorからプロ向け音声クローンを掲げています。Kokoroにはクローンが付属しません。\n**セットアップ不要のホスト型生成:**ElevenLabs。\n**CPUのみ、または控えめなGPU:**Kokoro。CPUとGPUに対応するコミュニティ製ランタイムを使います。\n**テキストと音声を第三者
+- ドイツ語、韓国語、ポーランド語など、Kokoroが備えていない言語が必要。
+- 1文字ごとの課金がない生成を求めている。代わりにハードウェアとセットアップの費用がかかります。
+- 音声クローンやセットアップ不要のホスト型出力ならElevenLabsが向きます。
+- 無料・オフライン・固定音声の生成ならKokoroが向きます。
+- クラウドの1文字ごとの料金がかさむ大量生成では、Kokoroは稼働後に安くなる場合があります。自分の生成量で計算してください。
+- インストール後はネットワーク不要(コミュニティ製ランタイム)。
+- Eleven v4は90以上の言語、Kokoroは8言語。
+- **ライセンス:**モデルの重みはApache 2.0です。寛容なライセンスで、GPLのようなコピーレフトの要件なしに商用利用・改変・再配布ができます。推論コードにはespeak-ngが必要で、GitHubはこれをGPL-3.0と表示しているため、配布方法を確認してください。これは法的助言ではありません。
+- **音声:**モデルに付属する54の内蔵音声パックで、モデルレベルで8言語(英語、スペイン語、フランス語、ヒンディー語、イタリア語、日本語、ポルトガル語、中国語)にわたります。言語別の数は次のセクションにあります。
+- Kokoroはモデルの重みと推論コードだけなので、「Kokoroを使う」とは常に自分で動かすことを意味します。自分のマシン、管理するサーバー、借りたクラウドGPUインスタンスのいずれかです。モデルカードとREADMEにはhexgrad公式のホスト型APIの記載がありません。見つかるホスト型のKokoroエンドポイントは、第三者がオープンな重みをあなたの代わりに動かしているものです。モデルカードは、Kokoroの名前を使う一部のサイトはプロジェクトと無関係だと警告しています。
+- Kokoroは54音声を備え、開発者の評価は音声ごとにばらつきがある
+- Kokoro v1.0は8言語・54音声を備えており、開発者自身の[VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)は音声ごとに評価を変えています。この評価は学習データの質と量についての開発者の見積もりで、試聴テストの結果ではありません。PromptQuorumは試聴テストを行っていません。ドイツ語、韓国語、ポーランド語は対象言語に含まれません。
+- VOICES.mdによると、英語以外の言語のサポートは、書記素から音素への変換が弱く学習データも限られるため、欠けていたり薄かったりする場合があります。また、非常に短い入力(約10〜20トークン未満)では出力が弱く、長い入力(約400トークン超)では急ぎ足になる傾向があると記されており、1回あたり約100〜200トークンを勧めています。PromptQuorumはこれらの限界を検証していません。
+- Kokoroが備えていない言語は、自分の文章で別のモデルを試してください。Qwen3-TTS-12Hz-0.6B-Base(Apache 2.0、ドイツ語と韓国語を含む10言語、音声クローン対応)と、コミュニティによるファインチューニングのThorsten-Voice/Kokoro(ドイツ語、Apache 2.0、コミュニティのプロジェクト)があります。PromptQuorumはどちらも試していません。
+- ElevenLabsは次の料金を掲げています(2026年12月23日に読み取り、USD、税別):Free(0ドル、月10,000クレジット、商用ライセンスなし)、Starter(月6ドル、30,000クレジット、商用ライセンスと即時音声クローン)、Creator(月22ドル、121,000クレジット、プロ向け音声クローン)、Pro(月99ドル、600,000クレジット、API経由で44.1 kHz PCM出力)、Scale(月299ドル、1,800,000クレジット)、Business(月990ドル、6,000,000クレジット)。Enterpriseは個別見積もりです。年払いはStarter
+- **クローン音声や、ローカル設定なしのホスト型生成が必要ですか?**ElevenLabsの無料プラン(月10,000クレジット)で自分の台本を試してください。[ElevenLabsを無料で試す →](https://elevenlabs.io/ja/pricing)
+- ElevenLabsのローカル提供は企業向けで、早期アクセスの段階
+- ElevenLabsのセルフサーブプランは、同社のサーバーで音声を生成します。これとは別に、ElevenLabsは[オンプレミス](https://elevenlabs.io/ja/on-prem-deployments)と[オンデバイス](https://elevenlabs.io/ja/on-device-deployments)の提供を早期アクセスとして掲げており、問い合わせフォームから申し込みます。[2026年4月のブログ記事](https://elevenlabs.io/ja/blog/enterprise-voice-ai-deployed-locally)では、VPC提供はすでに
+- PromptQuorumはこれらのページを2026年12月23日に読み取りましたが、どちらの選択肢も試していません。ブログ記事は、オンプレミスとオンデバイスの初回リリースを2026年上半期と見込んでいました。PromptQuorumは一般提供の発表を見つけていません。
+- オンプレミスのページには、価格は個別対応で、通常は年間ライセンス料に従量部分を加えたものと記載されており、Confidential Computing対応のGPU搭載エンタープライズサーバーが挙げられています。オンデバイスのページには、固定のプリセット音声のセットが挙げられ、即時音声クローンはオンデバイスではサポートされないと記載されています。
+- ElevenLabsは、標準的なオンプレミス提供では顧客データ、個人データ、音声データが環境の外に出ないと述べています。任意の外部接続はライセンス検証と基本的なテレメトリのみで、完全オフラインの構成はスコープ確認の際に相談できるとしています。
+- Python環境、espeak-ng、推論コードまたはラッパー(日本語と中国語は追加のmisakiパッケージが必要)をインストールし、モデルと音声パックをダウンロードします
+- モデルカードとREADMEにはhexgradが運用するエンドポイントの記載がなく、自分でホストするか、同じオープンな重みを動かす第三者サービスを使います
+- 即時(Starter以上)、プロ(Creator以上)
+- Eleven v4で90以上(ElevenLabsのドキュメント)
+- 企業向けオンプレミス/オンデバイス(早期アクセス)
+- これらは目安であり、ベンチマークではありません。PromptQuorumはこのハードウェア上でKokoroを計測しておらず、実際のスループットは推論ランタイム(PyTorch、ONNX、GGUF)、バッチ処理、同時負荷によって変わります。ハードウェアを買う前に、自分のスクリプトで試してください。
+- **プラットフォームの同意・本人確認の要件を確認してください。**ElevenLabsの[Prohibited Use Policy](https://elevenlabs.io/ja/use-policy)(ページ上の更新日は2026年10月9日)は、存命の個人の声を、明示的で十分な説明に基づく同意またはその他の有効な権限なしにクローン、合成、模倣することを禁じています。商用利用のために声をクローンする前に、自分自身の声であっても、最新の規約を確認してください。
+- **Kokoroの固定音声セットは、付属の音声については音声クローンの同意の問題を避けられます。**クローン機能が内蔵されていないためです。ただし、非公式の第三者製クローン機能を上に重ねると状況が変わり、ほかのクローンツールと同じ同意の義務が生じます。
+- サブスクリプションや1文字ごとの課金なしで音声合成を使いたく、ハードウェアを自分で用意できる。
+- Kokoroの8言語以外の言語が必要。ドイツ語、韓国語、ポーランド語は含まれません。
+- サポートとSLAが付くホスト型の公式APIが必要。モデルカードとREADMEには公式のホスト型エンドポイントの記載がありません。
+- セットアップのプロジェクトを待たず、今週中にホスト型の音声生成が必要。
+- ElevenLabsは月10,000クレジットの無料プランを掲げています。支払う前に自分の台本で試してください。
+- セルフサーブプランでオフライン運用が必要(オンプレミスとオンデバイスは企業向けの早期アクセスです)。
+- テキストと音声を自社のインフラの外に出せず、企業向けのオンプレミス提供も合わない。
+- 該当する場合は、代わりに[Hugging FaceのKokoro-82M →](https://huggingface.co/hexgrad/Kokoro-82M)から始めてください。Apache 2.0で無料、コミュニティ製ランタイムがCPUや控えめなGPUで動かします。
+- どちらが一般的に優れているということはありません。Kokoroは無料でオフライン対応の固定音声の生成に向きます。1文字ごとの料金がなく、モデルを自分で制御できる代わりに、ハードウェアとセットアップは自前です。ElevenLabsは音声クローン、より広い言語対応、ローカル設定なしの出力に向きます。Kokoroは自分で動かすモデル、ElevenLabsはホスト型サービスです。
+- Kokoro-82MはApache 2.0ライセンスで公開されており、モデルの重みの商用利用、改変、再配布が認められています。モデルカードには、Kokoroが商用APIに展開されていると記載されています。次の3点は自分で確認してください。推論コードにはespeak-ngが必要で、GitHubはこれをGPL-3.0と表示しています。モデルカードには、CC BYの学習用音声(Koniwa、SIWIS)が含まれると記載されています。ライセンスは変更される場合があります。これは法的助言ではありません。
+- Kokoro-82Mのパラメータ数は82Mで、最近のTTSシステムの多くと比べて小さく、このためコミュニティ製ランタイムでは専用アクセラレーターではなくCPUや控えめなGPUでも動かせます。
+- Kokoro v1.0は、開発者のVOICES.mdによると8言語で54音声を備えます。アメリカ英語(20)、イギリス英語(8)、日本語(5)、中国語・北京語(8)、スペイン語(3)、フランス語(1)、ヒンディー語(4)、イタリア語(2)、ポルトガル語(3)です。日本語と中国語にはそれぞれmisaki[ja]、misaki[zh]の追加パッケージが必要で、開発者は英語以外のサポートは薄い場合があると警告しています。ドイツ語、韓国語、ポーランド語の音声はありません。
+- 必ずしも必要ではありません。モデルカードにはハードウェア要件の記載がなく、Kokoro-FastAPIなどのコミュニティ製ランタイムはNVIDIA GPU向けイメージに加えてCPU向けイメージも公開しています。GPUは生成と同時リクエストを速める場合があります。自分のハードウェアで試してください。
+- ElevenLabsは(2026年12月23日に読み取り、USD、税別)、無料プラン(0ドル、月10,000クレジット、商用ライセンスなし)と、Starter(月6ドル)からBusiness(月990ドル、6,000,000クレジット)までの有料プラン、および個別見積もりのEnterpriseを掲げています。プランとクレジットの消費量は変わるため、ElevenLabsの料金ページで最新の数値を確認してください。
+- 条件付きで可能です。モデルの重み、音声パック、依存パッケージ(espeak-ngを含む)をインストールした後は、Kokoroはネットワーク接続なしで音声を生成できます。インストールと最初のダウンロードには接続が必要です。ElevenLabsのセルフサーブプランは接続が必要で、企業向けのオンプレミス提供は早期アクセスです。オフラインとみなす前に、自分の環境を確認してください。
+- セルフサーブプランでは動かせません。生成はすべてElevenLabsのサーバーを通ります。企業向けには、オンプレミスとオンデバイスの提供を問い合わせフォーム経由の早期アクセスとして、自社クラウドアカウント内のVPC提供を提供中として掲げています([2026年4月のブログ記事](https://elevenlabs.io/ja/blog/enterprise-voice-ai-deployed-locally)、2026年12月23日に読み取り)。価格は個別対応で、オンデバイス提供にはプリセット音声があり、即時音声クローンはありません。個人向けの最も近いローカルの選択肢は、Kokoro-82M(
+- いいえ。Kokoro-82M v1.0は8言語で54音声を備え、ドイツ語、韓国語、ポーランド語の音声はありません。試せる選択肢は次のとおりです。クラウドサービス(ElevenLabsはEleven v4で90以上の言語を挙げています)、ドイツ語と韓国語を含む10言語を挙げるApache 2.0のQwen3-TTS-12Hz-0.6B-Base、ドイツ語ならコミュニティのファインチューニングThorsten-Voice/Kokoro(Apache 2.0、PromptQuorum未検証のコミュニティプロジェクト)。別のローカルエンジンPiperには、de_DE-thorsten-mediumなど
+- 一部対応しています。Kokoro v1.0には日本語の音声が5つ(女性4、男性1)あり、開発者はVOICES.mdでC-からC+と評価しています。READMEによると、日本語には基本インストールに加えて追加パッケージmisaki[ja]が必要です。開発者は英語以外のサポートは薄い場合があると警告しているため、漢字の固有名詞、日付、数字を含む自分の文章で試してください。ElevenLabsはEleven v4の90以上の言語に日本語を含めています。
+- ElevenLabsの音声合成は1文字あたり何クレジットですか?
+- ElevenLabsのウェブサイトでは、音声合成は1文字につき1クレジットです。APIではEleven v4、v3、Multilingual v2が1文字につき1クレジット、Turbo、Flash、v3 Conversationalが0.5クレジットです(2026年12月23日に読み取り)。ウェブアプリは1回の生成をv4で10,000文字、ほかのモデルで5,000文字までに制限しているため、1,000文字の台本は無料プランの10,000クレジットのうち約1,000クレジットを使います。
+- 自分の台本でKokoroとElevenLabsを比べるにはどうすればよいですか?
+- 両方に同じ台本を使い、短い行、長い段落、固有名詞、日付、数字を入れてください。VOICES.mdによると、Kokoroは非常に短い入力と非常に長い入力で弱くなるためです。同じテキストで両方に生成し、聴く前に音量をそろえ、各ファイルに音声IDと設定を付け、どれがどれか分からない状態で聴いてください。ElevenLabsの無料プランで短いテストはできます。Kokoroでかかるのは自分のセットアップ時間です。
+- **クローン音声、広い言語対応、セットアップ不要のホスト型出力が必要なら、ElevenLabsから始めてください。**無料プラン(月10,000クレジット)で、支払う前に自分の台本を試せます。有料プランでは商用ライセンスとクローンが加わります。\n\n**1文字ごとの料金なし・クローンなしで、オフライン対応の音声合成を求めるなら、まずKokoroを試す価値があります。**82MパラメータでApache 2.0、54の内蔵音声を備えたモデルで、コミュニティ製ランタイムがCPUや控えめなGPUで動かします。\n\n本当の判断は「どちらが良く聞こえるか」ではなく、クローンと広い対応範囲を持つホスト型
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- 開発者による言語別の音声一覧、評価、使用上の注意。
+- https://github.com/hexgrad/kokoro
+- Apache 2.0の推論コードと、espeak-ngおよびmisakiの設定を含むREADME。最終コミットは2025年8月6日。
+- https://github.com/remsky/Kokoro-FastAPI
+- OpenAI互換エンドポイントとCPU・NVIDIA GPU向けイメージを備えたコミュニティ製サーバー。
+- https://elevenlabs.io/docs/overview/models
+- Eleven v4を含むモデル一覧、対応言語、モデルごとの詳細。
+- https://elevenlabs.io/ja/on-prem-deployments
+- オンプレミスの音声合成・音声認識の早期アクセスページ。
+- https://elevenlabs.io/ja/on-device-deployments
+- 組み込み機器向けオンデバイス提供の早期アクセスページ。
+- https://elevenlabs.io/ja/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- オンプレミス、オンデバイス、VPCの選択肢についてのブログ記事。
+- https://elevenlabs.io/ja/blog/eleven-v4
+- https://elevenlabs.io/ja/use-policy
+- ElevenLabs Prohibited Use Policy
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- 10言語を挙げるApache 2.0の音声合成モデルのモデルカード。
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Hugging Face上のKokoroのドイツ語コミュニティ版ファインチューニング。
+- /ja/power-local-llm/piper-vs-kokoro-tts
+- 2つのローカル音声エンジン、PiperとKokoroの比較。
+- /ja/power-local-llm/chatterbox-vs-elevenlabs
+- 無料のオープンソース音声クローンモデルとElevenLabsの比較。
+- Kokoro vs ElevenLabs：免费与本地对比
+- Kokoro 是一个 8200 万参数、Apache 2.0 许可的开放权重语音合成模型，你可以自行下载并免费运行；模型和语音下载完成后，可以在没有网络连接的情况下运行。ElevenLabs 是付费云平台，托管的语音库更大，并支持用一小段音频样本进行即时声音克隆。关键不在于哪个单独听起来更好，而在于你想自己运营一个免费、可离线、语音固定的引擎，还是租用一个付费、托管、支持克隆的服务。
+- Kokoro是什么？免费本地TTS模型(Apache 2.0、82M参数、54个语音)。ElevenLabs是付费云端，本地部署仅限企业早期访问。
+- Kokoro 免费、本地、语音固定；ElevenLabs 是支持克隆的付费云端，本地部署仅限企业。方案于 2026年12月23日读取。
+- **想自己运行免费、可离线、语音固定的语音合成，选 Kokoro；需要声音克隆、90 多种语言或免安装的托管生成，选 ElevenLabs。** Kokoro 为 82M 参数、Apache 2.0 许可，自 2025 年 8 月起没有官方更新。
+- Kokoro 是免费的开放权重本地 TTS 模型(82M 参数，Apache 2.0，作者 hexgrad)，社区运行时可在 CPU 或 GPU 上运行它，提供 8 种语言的 54 个预设语音，没有内置声音克隆。ElevenLabs 是付费云平台，语音目录更大，付费方案提供即时和专业声音克隆，Eleven v4 支持 90 多种语言，代价是订阅费用，以及把文本发送到第三方服务器；其本地部署和设备端部署仅限企业，处于早期访问阶段。Kokoro 适合免费、可离线、语音固定的使用；ElevenLabs 适合声音克隆、更广的语言覆盖，或免安装的托管生成。
+- 2026年12月23日读取：ElevenLabs 于 2026年9月28日发布 Eleven v4(90 多种语言)，方案价格与下方列表一致。Kokoro-82M 仍是 v1.0(2025年1月27日发布)，官方 hexgrad 仓库最后更新于 2025年8月6日，距今已超过 16 个月；Kokoro-FastAPI(2026年11月8日发布 v0.10.0)等社区封装仍在更新。
+- Kokoro：82M 参数，Apache 2.0 许可，源自 StyleTTS2 的架构，可免费本地运行，54 个内置语音，没有官方声音克隆。
+- ElevenLabs(2026年12月23日读取，美元，不含税)：免费 0 美元(每月 10,000 积分，无商用许可)，Starter 每月 6 美元(30,000 积分，商用许可，即时声音克隆)，Creator 每月 22 美元(121,000 积分，专业声音克隆)，Pro 每月 99 美元(600,000 积分)，Scale 每月 299 美元(1,800,000 积分)，Business 每月 990 美元(6,000,000 积分)。方案和积分额度会变化，决定前请查看 [ElevenLabs 定价页面](https://elevenlabs.io/zh/pricing)。
+- 每个字符的积分：在 ElevenLabs 网站上，文本转语音每个字符消耗 1 积分；通过 API，Eleven v4、v3 和 Multilingual v2 每个字符消耗 1 积分，Turbo、Flash 和 v3 Conversational 消耗 0.5 积分。
+- 语言：Kokoro 提供 8 种语言(英语、西班牙语、法语、印地语、意大利语、日语、葡萄牙语、中文)的语音，没有德语、韩语或波兰语；ElevenLabs 在其[模型页面](https://elevenlabs.io/docs/overview/models)上列出 Eleven v4 支持 90 多种语言。
+- 离线：Kokoro 在模型、语音和依赖项安装完成后可以不联网生成语音；ElevenLabs 的自助方案需要联网。ElevenLabs 为企业提供[本地服务器部署](https://elevenlabs.io/zh/on-prem-deployments)和[设备端部署](https://elevenlabs.io/zh/on-device-deployments)，处于早期访问阶段，通过联系表单申请。
+- 如果你现在就需要克隆的声音：用你自己的脚本试用 ElevenLabs 免费方案。如果你想要一个免费、自托管、语音集固定且不按字符收费的引擎：从 Kokoro 开始，并预留自己的硬件和部署时间。
+- Kokoro-FastAPI 等社区运行时可在 CPU 或 GPU 上运行它；模型、语音包和依赖项安装完成后，生成不需要网络连接。
+- ElevenLabs：付费云平台，从免费方案(每月 10,000 积分，无商用许可)到 Business(每月 990 美元，6,000,000 积分)；价格于 2026年12月23日从 [ElevenLabs 定价页面](https://elevenlabs.io/zh/pricing)读取(美元，不含税)，可能变化。
+- ElevenLabs 从 Starter 方案起提供即时声音克隆，从 Creator 方案起提供专业声音克隆；Kokoro 开箱不含声音克隆。
+- ElevenLabs 为企业提供本地服务器部署和设备端部署，处于早期访问阶段，通过联系表单申请，不是自助下载。
+- Kokoro 自 2025年8月6日起没有官方更新(hexgrad 仓库，距今已超过 16 个月；模型 v1.0 于 2025年1月27日发布，模型卡最后修改于 2025年4月10日)。该项目可能已无人维护，依赖前请先确认。Kokoro-FastAPI 等社区封装仍在更新。2026年12月23日读取。
+- PromptQuorum 于 2026年12月23日读取了 Kokoro-82M 模型卡、hexgrad 仓库和 ElevenLabs 定价页面。两者都可能变化，决定前请核实最新条款。
+- Kokoro 是由匿名开发者 hexgrad 发布的开放权重语音合成模型。它只有 8200 万参数，与大多数现代 TTS 系统相比很小，但独立评测文章和 Hugging Face 上的社区基准测试称，就感知音质而言它的表现超出参数规模——不过 PromptQuorum 没有做过自己的盲听测试，因此质量对比只能作为参考，不是实测结果。其架构源自 StyleTTS 2，在仅解码器的设计中搭配 ISTFTNet 风格的声码器，这也是社区运行时能在 CPU 或中端 GPU 上运行它、而不需要大型加速器的原因之一。\n\nElevenLabs 是托管的语音平台。其方案把文本转语音与其他语音和媒体功能打包
+- **自己运行的免费离线语音合成：**Kokoro 适合——82M 参数、Apache 2.0 的模型，不按字符收费(硬件和部署时间由你承担)。\n**声音克隆：**ElevenLabs 适合——Starter 起提供即时声音克隆，Creator 起提供专业声音克隆；Kokoro 不带克隆。\n**免安装的托管生成：**ElevenLabs。\n**只有 CPU 或中低端 GPU：**Kokoro，通过支持 CPU 和 GPU 的社区运行时。\n**让文本和音频不经过第三方服务器：**离线运行的 Kokoro；ElevenLabs 为企业提供本地服务器部署，处于早期访问阶段。\n**语言覆盖：*
+- 你需要 Kokoro 没有提供的语言，例如德语、韩语或波兰语。
+- 你想要不按字符计费的生成；代价是自己承担硬件和部署成本。
+- 需要声音克隆或免安装的托管输出：ElevenLabs 适合。
+- 需要免费、可离线、语音固定的生成：Kokoro 适合。
+- 需要大批量生成、云端按字符计费会累积：Kokoro 运行起来后可能更便宜——请用你自己的用量计算。
+- Eleven v4 列出 90 多种语言，Kokoro 为 8 种。
+- **许可：**模型权重为 Apache 2.0——宽松许可，允许商用、修改和再分发，没有 GPL 之类许可的传染性要求。推理代码需要 espeak-ng，GitHub 将其标为 GPL-3.0，所以请确认你如何分发它。这不是法律意见。
+- **语音：**随模型提供 54 个内置语音包，在模型层面覆盖 8 种语言(英语、西班牙语、法语、印地语、意大利语、日语、葡萄牙语、中文)；下一节列出各语言的数量。
+- 因为 Kokoro 只是模型权重加推理代码，“使用 Kokoro”始终意味着自己运行它——在你自己的机器、你控制的服务器或租用的云 GPU 实例上。模型卡和 README 没有列出 hexgrad 官方的托管 API；你找到的任何托管 Kokoro 端点，都是第三方替你运行开放权重，而且模型卡警告说，一些使用 Kokoro 名称的网站与该项目无关。
+- Kokoro 提供 54 个语音，作者给出的评级参差不齐
+- Kokoro v1.0 提供 8 种语言的 54 个语音，作者自己的 [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) 对它们的评级并不均衡。这些评级是作者对训练数据质量和数量的估计，不是听感测试分数；PromptQuorum 没有做听感测试。德语、韩语和波兰语不在这些语言之列。
+- VOICES.md 指出，由于字素到音素的转换较弱、训练数据有限，非英语语言的支持可能缺失或较薄弱。它还提到，输入很短(约 10 到 20 个 token 以下)时输出较弱，输入很长(约 400 个 token 以上)时有赶速度的倾向，并建议每次调用约 100 到 200 个 token。PromptQuorum 没有测试这些限制。
+- 对于 Kokoro 没有提供的语言，请用你自己的文本测试其他模型。有 Qwen3-TTS-12Hz-0.6B-Base(Apache 2.0，10 种语言，包括德语和韩语，支持声音克隆)，以及社区微调版 Thorsten-Voice/Kokoro(德语，Apache 2.0，社区项目)；PromptQuorum 没有测试过这两个。
+- ElevenLabs 列出(2026年12月23日读取，美元，不含税)：Free(0 美元，每月 10,000 积分，无商用许可)，Starter(每月 6 美元，30,000 积分，商用许可和即时声音克隆)，Creator(每月 22 美元，121,000 积分，专业声音克隆)，Pro(每月 99 美元，600,000 积分，API 支持 44.1 kHz PCM 输出)，Scale(每月 299 美元，1,800,000 积分)和 Business(每月 990 美元，6,000,000 积分)。Enterprise 方案为定制报价。按年计费，Starter 到 Business 分别列为
+- **需要克隆的声音，或不想在本地部署的托管生成？**用你自己的脚本试用 ElevenLabs 免费方案(每月 10,000 积分)。[免费试用 ElevenLabs →](https://elevenlabs.io/zh/pricing)
+- ElevenLabs 的本地部署仅面向企业，处于早期访问阶段
+- ElevenLabs 的自助方案在其服务器上生成音频。另外，ElevenLabs 为企业提供[本地服务器部署](https://elevenlabs.io/zh/on-prem-deployments)和[设备端部署](https://elevenlabs.io/zh/on-device-deployments)，处于早期访问阶段，通过联系表单申请；其[2026年4月的博客文章](https://elevenlabs.io/zh/blog/enterprise-voice-ai-deployed-locally)称 VPC 部署现已可用。
+- PromptQuorum 于 2026年12月23日读取了这些页面，没有测试其中任何一种选项。该博客文章预计本地服务器和设备端的首批版本在 2026 年上半年发布；PromptQuorum 没有找到正式全面上市的公告。
+- 本地服务器页面称价格按个案协商，通常是年度许可费加按用量计费的部分，并列出了支持 Confidential Computing 的带 GPU 的企业服务器。设备端页面列出了一组固定的预置语音，并称设备端不支持即时声音克隆。
+- ElevenLabs 称，在标准的本地服务器部署中，客户数据、个人数据和音频内容不会离开该环境；唯一可选的外部连接是许可验证和基本遥测，完全离线的配置可以在范围确认时讨论。
+- 你需要安装 Python 环境、espeak-ng、推理代码或封装(日语和中文需要额外的 misaki 包)，并下载模型和语音包
+- 模型卡和 README 没有列出 hexgrad 运营的端点；你要么自行托管，要么使用运行同一套开放权重的第三方服务
+- 即时(Starter 起)、专业(Creator 起)
+- Eleven v4 支持 90 多种(据官方文档)
+- 这些只是方向性参考，不是基准测试——PromptQuorum 没有在这些硬件上测试过 Kokoro，实际吞吐量取决于具体的推理运行时(PyTorch、ONNX、GGUF)、批处理和并发负载。购买硬件前请用你自己的脚本测试。
+- **核实平台的同意和验证要求。**ElevenLabs 的[禁止使用政策](https://elevenlabs.io/zh/use-policy)(页面显示更新于 2026年10月9日)禁止在没有明确知情同意或其他有效授权的情况下克隆、合成或模仿在世个人的声音。在商用克隆任何声音之前，包括你自己的声音，请先查看最新条款。
+- **Kokoro 的固定语音集对其自带的语音避开了克隆同意问题**，因为它没有内置克隆。如果你在其上叠加非官方的第三方克隆层，情况就会改变，此时需要承担与其他克隆工具相同的同意义务。
+- 你想要不需订阅、不按字符计费的语音合成，并且能自己提供硬件。
+- 你需要 Kokoro 这 8 种语言之外的语言——德语、韩语和波兰语不在其中。
+- 你需要带支持和 SLA 的官方托管 API——模型卡和 README 没有列出官方托管端点。
+- 你这周就需要托管的语音生成，而不是等一个部署项目完成。
+- ElevenLabs 列出了每月 10,000 积分的免费方案。付费前请先用你自己的脚本试用。
+- 你需要在自助方案下离线运行(本地服务器和设备端选项仅限企业，处于早期访问阶段)。
+- 你的文本和音频不能离开自己的基础设施，而企业本地服务器部署又不适合。
+- 如果是这样，请改从 [Hugging Face 上的 Kokoro-82M →](https://huggingface.co/hexgrad/Kokoro-82M) 开始——Apache 2.0 免费，社区运行时可在 CPU 或中低端 GPU 上运行它。
+- 两者没有普遍意义上的优劣。Kokoro 适合免费、可离线、语音固定的生成：不按字符收费，并且对模型有完全控制，代价是自己的硬件和部署。ElevenLabs 适合声音克隆、更广的语言覆盖，或无需本地部署的输出。Kokoro 是你自己运行的模型；ElevenLabs 是托管服务。
+- Kokoro-82M 以 Apache 2.0 许可发布，允许对模型权重进行商用、修改和再分发，模型卡称 Kokoro 已部署在商业 API 中。请自行核实三点：推理代码需要 espeak-ng，GitHub 将其标为 GPL-3.0；模型卡列出了部分 CC BY 许可的训练音频(Koniwa、SIWIS)；许可条款可能变化。这不是法律意见。
+- Kokoro-82M 有 8200 万参数——与大多数现代 TTS 系统相比很小，这也是社区运行时能在 CPU 或中低端 GPU 上运行它、而不需要专用加速器的原因之一。
+- 据作者的 VOICES.md，Kokoro v1.0 提供 8 种语言的 54 个语音：美式英语(20)、英式英语(8)、日语(5)、普通话(8)、西班牙语(3)、法语(1)、印地语(4)、意大利语(2)和葡萄牙语(3)。日语和中文需要额外安装 misaki[ja] 或 misaki[zh]，作者警告说非英语语言的支持可能较薄弱。没有德语、韩语或波兰语语音。
+- 不一定。模型卡没有列出硬件要求，Kokoro-FastAPI 等社区运行时既发布 NVIDIA GPU 镜像，也发布 CPU 镜像。GPU 可以加快生成和并发请求；请在你自己的硬件上测试。
+- ElevenLabs 列出(2026年12月23日读取，美元，不含税)免费方案(0 美元，每月 10,000 积分，无商用许可)，以及从 Starter(每月 6 美元)到 Business(每月 990 美元，6,000,000 积分)的付费方案，另有定制报价的 Enterprise。方案和积分消耗会变化，请在 ElevenLabs 定价页面核实最新数据。
+- 有条件地可以。安装好模型权重、语音包和依赖项(包括 espeak-ng)之后，Kokoro 可以在没有网络连接的情况下生成语音；安装和首次下载需要联网。ElevenLabs 的自助方案需要联网，其企业本地服务器部署处于早期访问阶段。在把某个部署视为离线之前，请先核实你自己的配置。
+- 自助方案不能：那里的每次生成都经过 ElevenLabs 的服务器。对企业，ElevenLabs 把本地服务器部署和设备端部署列为通过联系表单申请的早期访问，把在你自己云账户中的 VPC 部署列为现已可用(据其[2026年4月的博客文章](https://elevenlabs.io/zh/blog/enterprise-voice-ai-deployed-locally)，2026年12月23日读取)。价格按个案协商，设备端部署提供预置语音，不含即时声音克隆。对个人而言，最接近的本地选项是 Kokoro-82M(Apache 2.0，54 个固定语音)、Piper 或 XTTS v2 这类开放
+- 不支持。Kokoro-82M v1.0 提供 8 种语言的 54 个语音，没有德语、韩语或波兰语。可以测试的选项：云服务(ElevenLabs 列出 Eleven v4 支持 90 多种语言)；Qwen3-TTS-12Hz-0.6B-Base，一个 Apache 2.0 模型，列出 10 种语言，包括德语和韩语；或者对德语，社区微调版 Thorsten-Voice/Kokoro(Apache 2.0，PromptQuorum 未测试的社区项目)。Piper 是另一个本地引擎，提供 de_DE-thorsten-medium 等德语语音，以及一个数据集许可为非商用的韩语语音；每个 Piper 语
+- 部分支持。Kokoro v1.0 提供 5 个日语语音(4 个女声，1 个男声)，作者在 VOICES.md 中评为 C- 到 C+，README 说日语在基础安装之外还需要 misaki[ja]。作者警告说非英语语言的支持可能较薄弱，所以请用你自己的句子、姓名和数字测试。ElevenLabs 把日语列在 Eleven v4 的 90 多种语言中。
+- ElevenLabs 文本转语音每个字符消耗多少积分？
+- 在 ElevenLabs 网站上，文本转语音每个字符消耗 1 积分。通过 API，Eleven v4、v3 和 Multilingual v2 每个字符消耗 1 积分，Turbo、Flash 和 v3 Conversational 消耗 0.5 积分(2026年12月23日读取)。网页应用把单次生成限制在 v4 的 10,000 个字符和其他模型的 5,000 个字符，所以一个 1,000 字符的脚本大约消耗免费方案 10,000 积分中的 1,000 积分。
+- 如何用我自己的脚本比较 Kokoro 和 ElevenLabs？
+- 两边使用同一个脚本，包含短句、长段落、姓名、日期和数字，因为 VOICES.md 指出 Kokoro 在很短和很长的输入上较弱。用相同文本分别生成，听之前先把响度调到一致，给每个文件标注语音 ID 和设置，并在不知道哪个文件是哪个的情况下盲听。ElevenLabs 免费方案足以做一次简短测试；Kokoro 的成本是你自己的部署时间。
+- **如果你需要克隆的声音、广泛的语言覆盖或免安装的托管输出，请从 ElevenLabs 开始。**它的免费方案(每月 10,000 积分)让你在付费前先用自己的脚本测试，付费方案则增加商用许可和克隆。\n\n**如果你想要可离线使用、不按字符收费、不需要克隆的语音合成，Kokoro 是值得先试的选项。**这是一个 82M 参数、Apache 2.0 的模型，带 54 个内置语音，社区运行时可在 CPU 或中低端 GPU 上运行它。\n\n真正的决定不是“哪个听起来更好”，而是你更愿意租用一个带克隆和更广覆盖的托管语音平台，还是自己下载并运行一个小型、免费、语音固定的模型。对有具体离线或大批量需
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- https://github.com/hexgrad/kokoro
+- Apache 2.0 推理代码，README 含 espeak-ng 和 misaki 的安装说明；最后一次提交为 2025年8月6日。
+- https://github.com/remsky/Kokoro-FastAPI
+- 社区服务器，提供兼容 OpenAI 的端点以及 CPU 和 NVIDIA GPU 镜像。
+- https://elevenlabs.io/docs/overview/models
+- 模型列表，含 Eleven v4 的语言支持和各模型详情。
+- https://elevenlabs.io/zh/on-prem-deployments
+- https://elevenlabs.io/zh/on-device-deployments
+- https://elevenlabs.io/zh/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- 关于本地服务器、设备端和 VPC 部署选项的博客文章。
+- https://elevenlabs.io/zh/blog/eleven-v4
+- https://elevenlabs.io/zh/use-policy
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- 列出 10 种语言的 Apache 2.0 语音合成模型的模型卡。
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Hugging Face 上 Kokoro 的德语社区微调版。
+- /zh/power-local-llm/piper-vs-kokoro-tts
+- 两个本地语音引擎对比：Piper 与 Kokoro。
+- /zh/power-local-llm/chatterbox-vs-elevenlabs
+- 免费开源声音克隆模型与 ElevenLabs 的对比。
+- O Kokoro é um modelo de texto para fala de pesos abertos, com 82 milhões de parâmetros e licença Apache 2.0, que você baixa e executa por conta própria, de graça, e que pode funcionar sem conexão com a internet depois que o modelo e as vozes forem baixados. O ElevenLabs é uma plataforma paga na nuve
+- O Kokoro é grátis com Apache 2.0 (82M de parâmetros, 54 vozes). O ElevenLabs é nuvem paga; a implantação local é só para empresas, em acesso antecipado.
+- O Kokoro é grátis, local e de vozes fixas. O ElevenLabs é nuvem paga com clonagem; a implantação local é só para empresas. Planos lidos em 23 de dezembro de 2026.
+- **Escolha o Kokoro para texto para fala gratuito, offline e com vozes fixas que você mesmo executa; escolha o ElevenLabs para clonagem de voz, mais de 90 idiomas ou geração hospedada sem instalação.** O Kokoro (82M de parâmetros, Apache 2.0) não recebe atualização oficial desde agosto de 2025.
+- O Kokoro é um modelo TTS local gratuito de pesos abertos com 82 milhões de parâmetros (Apache 2.0, da hexgrad) que ambientes de execução da comunidade rodam em CPU ou GPU; traz 54 vozes predefinidas em 8 idiomas e não tem clonagem de voz integrada. O ElevenLabs é uma plataforma paga na nuvem, com ca
+- Lido em 23 de dezembro de 2026: o ElevenLabs lançou o Eleven v4 (mais de 90 idiomas) em 28 de setembro de 2026, e os preços dos planos coincidem com a lista abaixo. O Kokoro-82M continua na v1.0 (publicada em 27 de janeiro de 2025) e o repositório oficial da hexgrad foi atualizado pela última vez em
+- Kokoro: 82M de parâmetros, licença Apache 2.0, arquitetura derivada do StyleTTS2, gratuito para rodar localmente, 54 vozes integradas, sem clonagem de voz oficial.
+- ElevenLabs (lido em 23 de dezembro de 2026, USD, sem impostos): plano gratuito US$ 0 (10.000 créditos/mês, sem licença comercial), Starter US$ 6/mês (30.000 créditos, licença comercial, clonagem de voz instantânea), Creator US$ 22/mês (121.000 créditos, clonagem de voz profissional), Pro US$ 99/mês 
+- Créditos por caractere: o texto para fala custa 1 crédito por caractere no site do ElevenLabs; na API, Eleven v4, v3 e Multilingual v2 custam 1 crédito por caractere, e Turbo, Flash e v3 Conversational custam 0,5.
+- Idiomas: o Kokoro traz vozes para 8 idiomas (inglês, espanhol, francês, hindi, italiano, japonês, português, chinês) e nenhuma para alemão, coreano ou polonês; o ElevenLabs indica mais de 90 idiomas para o Eleven v4 na sua [página de modelos](https://elevenlabs.io/docs/overview/models).
+- Offline: o Kokoro pode gerar fala sem rede depois que o modelo, as vozes e as dependências estiverem instalados; os planos de autoatendimento do ElevenLabs exigem conexão. O ElevenLabs oferece implantações [on-premises](https://elevenlabs.io/pt/on-prem-deployments) e [no dispositivo](https://elevenl
+- Se você precisa de uma voz clonada hoje: teste o plano gratuito do ElevenLabs com o seu próprio roteiro. Se você quer um motor gratuito e auto-hospedado, com conjunto de vozes fixo e sem custo por caractere: comece pelo Kokoro e conte com seu próprio hardware e tempo de instalação.
+- ElevenLabs rodando localmente
+- Ambientes de execução da comunidade como o Kokoro-FastAPI o rodam em CPU ou GPU; depois que o modelo, os pacotes de vozes e as dependências estão instalados, a geração não exige conexão com a internet.
+- ElevenLabs: plataforma paga na nuvem, do plano gratuito (10.000 créditos/mês, sem licença comercial) ao Business (US$ 990/mês, 6.000.000 créditos); preços lidos em 23 de dezembro de 2026 na [página de preços do ElevenLabs](https://elevenlabs.io/pt/pricing) (USD, sem impostos), sujeitos a alteração.
+- O ElevenLabs oferece clonagem de voz instantânea a partir do plano Starter e clonagem de voz profissional a partir do plano Creator; o Kokoro não inclui clonagem de fábrica.
+- O ElevenLabs oferece implantações on-premises e no dispositivo para empresas em acesso antecipado, por formulário de contato, e não como download de autoatendimento.
+- O Kokoro não recebe atualização oficial desde 6 de agosto de 2025 (repositório da hexgrad, há mais de 16 meses; modelo v1.0 publicado em 27 de janeiro de 2025, ficha do modelo alterada pela última vez em 10 de abril de 2025). O projeto pode estar sem manutenção — confira antes de depender dele. Wrap
+- A PromptQuorum leu a ficha do modelo Kokoro-82M, o repositório da hexgrad e a página de preços do ElevenLabs em 23 de dezembro de 2026. Ambos podem mudar — verifique as condições atuais antes de se comprometer com qualquer um dos dois.
+- O Kokoro é um modelo de texto para fala de pesos abertos lançado pelo desenvolvedor pseudônimo hexgrad. Com 82 milhões de parâmetros, é pequeno comparado à maioria dos sistemas TTS modernos; análises independentes e benchmarks da comunidade no Hugging Face o descrevem, mesmo assim, como melhor do qu
+- **Texto para fala gratuito e offline que você mesmo opera:** o Kokoro serve — um modelo de 82M de parâmetros com Apache 2.0, sem taxa por caractere (você fornece o hardware e o tempo de instalação).\n**Clonagem de voz:** o ElevenLabs serve — oferece clonagem de voz instantânea a partir do Starter e 
+- Você precisa de um idioma que o Kokoro não traz, como alemão, coreano ou polonês.
+- Você quer gerar sem cobrança por caractere; em troca, paga pelo hardware e pela instalação.
+- Para clonagem de voz ou saída hospedada sem instalação: o ElevenLabs serve.
+- Para geração gratuita, offline e com vozes fixas: o Kokoro serve.
+- Para grande volume em que o preço por caractere da nuvem pesa: o Kokoro pode sair mais barato depois de rodando — calcule com o seu próprio volume.
+- Sem rede depois de instalado, com runtimes comunitários.
+- Indica mais de 90 idiomas no Eleven v4; o Kokoro, 8.
+- **Licença:** Apache 2.0 para os pesos do modelo — permissiva, permite uso comercial, modificação e redistribuição sem as exigências de copyleft de uma licença como a GPL. O código de inferência precisa do espeak-ng, que o GitHub indica como GPL-3.0; por isso, confira como você o distribui. Isto não 
+- **Vozes:** 54 pacotes de voz integrados que acompanham o modelo e cobrem 8 idiomas (inglês, espanhol, francês, hindi, italiano, japonês, português, chinês) no nível do modelo; a próxima seção mostra a quantidade por idioma.
+- Como o Kokoro é apenas pesos de modelo mais código de inferência, «usar o Kokoro» sempre significa executá-lo você mesmo — na sua própria máquina, em um servidor que você controla ou em uma instância de GPU na nuvem que você aluga. A ficha do modelo e o README não mencionam nenhuma API hospedada pró
+- O Kokoro traz 54 vozes, com notas desiguais do seu autor
+- O Kokoro v1.0 traz 54 vozes em 8 idiomas, e o [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) do próprio autor as avalia de forma desigual. As notas são estimativas do autor sobre a qualidade e a quantidade dos dados de treinamento, não resultados de testes de audição; a P
+- Melhor nota: af_heart (A)
+- Notas menores que o americano
+- Segundo o VOICES.md, o suporte a idiomas além do inglês pode estar ausente ou ser limitado, por causa de uma conversão de grafemas em fonemas fraca e de poucos dados de treinamento. O arquivo também aponta saída mais fraca em entradas muito curtas (menos de cerca de 10 a 20 tokens) e tendência a ace
+- Para os idiomas que o Kokoro não traz, teste outros modelos com o seu próprio texto. Existem o Qwen3-TTS-12Hz-0.6B-Base (Apache 2.0, 10 idiomas, incluindo alemão e coreano, clonagem de voz) e o ajuste fino da comunidade Thorsten-Voice/Kokoro (alemão, Apache 2.0, projeto comunitário); a PromptQuorum 
+- O ElevenLabs indica (lido em 23 de dezembro de 2026, USD, sem impostos): Free (US$ 0, 10.000 créditos/mês, sem licença comercial), Starter (US$ 6/mês, 30.000 créditos, licença comercial e clonagem de voz instantânea), Creator (US$ 22/mês, 121.000 créditos, clonagem de voz profissional), Pro (US$ 99/
+- **Precisa de uma voz clonada ou de geração hospedada sem configuração local?** Teste o plano gratuito do ElevenLabs (10.000 créditos por mês) com o seu próprio roteiro. [Experimentar o ElevenLabs de graça →](https://elevenlabs.io/pt/pricing)
+- O ElevenLabs oferece implantação local só a empresas, em acesso antecipado
+- Os planos de autoatendimento do ElevenLabs geram o áudio nos servidores dele. Separadamente, o ElevenLabs oferece implantações [on-premises](https://elevenlabs.io/pt/on-prem-deployments) e [no dispositivo](https://elevenlabs.io/pt/on-device-deployments) em acesso antecipado, por formulário de contat
+- O que o ElevenLabs indica
+- O que o ElevenLabs indica
+- Texto para fala e fala para texto nos seus servidores
+- Acesso antecipado, falar com vendas
+- O que o ElevenLabs indica
+- Vozes predefinidas em hardware embarcado
+- Acesso antecipado, preço por dispositivo
+- O que o ElevenLabs indica
+- Hospedado na sua conta de nuvem AWS ou GCP
+- Disponível, segundo o blog
+- A PromptQuorum leu essas páginas em 23 de dezembro de 2026 e não testou nenhuma das duas opções. O post do blog esperava as primeiras versões on-premises e no dispositivo no primeiro semestre de 2026; a PromptQuorum não encontrou nenhum anúncio de disponibilidade geral.
+- A página on-premises diz que o preço é definido caso a caso, normalmente uma licença anual mais uma parte por uso, e cita servidores empresariais com GPU e suporte a Confidential Computing. A página de dispositivo cita um conjunto fixo de vozes predefinidas e diz que a clonagem de voz instantânea nã
+- O ElevenLabs diz que, em uma implantação on-premises padrão, nenhum dado de cliente, dado pessoal ou áudio sai do ambiente; as únicas conexões externas opcionais são a validação de licença e telemetria básica, e configurações totalmente offline podem ser discutidas na definição de escopo.
+- Você instala um ambiente Python, o espeak-ng, o código de inferência ou um wrapper (japonês e chinês exigem pacotes misaki adicionais) e baixa o modelo e os pacotes de vozes
+- Sem API hospedada própria
+- A ficha do modelo e o README não mencionam nenhum endpoint operado pela hexgrad; você hospeda por conta própria ou usa um terceiro que roda os mesmos pesos abertos
+- Desnecessária após instalar
+- Necessária nos planos de autoatendimento
+- CPU ou GPU via runtimes comunitários
+- Não integrada; extras não oficiais
+- Instantânea (Starter+), profissional (Creator+)
+- 8 idiomas; sem alemão, coreano nem polonês
+- Mais de 90 idiomas no Eleven v4 (segundo a documentação)
+- Texto e áudio podem ficar no seu dispositivo
+- Termos do provedor; on-premises em acesso antecipado
+- Auto-hospedado: baixe os pesos e execute
+- Empresas: on-premises ou dispositivo, acesso antecipado
+- Apache 2.0 permite uso comercial do modelo
+- Licença comercial a partir do plano Starter
+- TTS gratuito, offline, vozes fixas
+- Clonagem, saída hospedada, sem instalação
+- São orientações indicativas, não benchmarks — a PromptQuorum não mediu o Kokoro nesse hardware, e o desempenho real depende do runtime de inferência (PyTorch, ONNX, GGUF), do processamento em lote e da carga simultânea. Teste com seus próprios scripts antes de comprar hardware.
+- Serve depois de modelo e vozes instalados localmente
+- O Kokoro serve (requisito offline)
+- **Confira os requisitos de consentimento e verificação da plataforma.** A [Prohibited Use Policy](https://elevenlabs.io/pt/use-policy) do ElevenLabs (atualizada em 9 de outubro de 2026, segundo a página) proíbe clonar, sintetizar ou imitar a voz de uma pessoa viva sem consentimento explícito e infor
+- **O conjunto de vozes fixo do Kokoro evita a questão do consentimento de clonagem para as vozes que ele traz**, já que não há clonagem integrada. Isso muda se você acrescentar por cima uma camada de clonagem não oficial de terceiros, que passa a ter as mesmas obrigações de consentimento de qualquer 
+- Você quer texto para fala sem assinatura nem cobrança por caractere e pode fornecer o hardware.
+- Você precisa de um idioma fora dos 8 do Kokoro — alemão, coreano e polonês não estão entre eles.
+- Você precisa de uma API hospedada própria, com suporte e SLA — a ficha do modelo e o README não mencionam nenhum endpoint hospedado oficial.
+- Você precisa de geração de voz hospedada esta semana, não depois de um projeto de instalação.
+- O ElevenLabs oferece um plano gratuito com 10.000 créditos por mês. Teste com o seu próprio roteiro antes de pagar.
+- Você precisa de operação offline com um plano de autoatendimento (as opções on-premises e no dispositivo são só para empresas, em acesso antecipado).
+- Seu texto e seu áudio não podem sair da sua própria infraestrutura, e uma implantação empresarial on-premises não se encaixa.
+- Se este é o seu caso, comece pelo [Kokoro-82M no Hugging Face →](https://huggingface.co/hexgrad/Kokoro-82M) — gratuito sob Apache 2.0, e ambientes de execução da comunidade o rodam em CPU ou GPU modesta.
+- Nenhum dos dois é melhor em geral. O Kokoro serve para geração gratuita, offline e com vozes fixas: sem taxa por caractere e com controle total do modelo, em troca do seu próprio hardware e da instalação. O ElevenLabs serve para clonagem de voz, maior cobertura de idiomas ou resultado sem instalação
+- O Kokoro-82M é publicado sob a licença Apache 2.0, que permite uso comercial, modificação e redistribuição dos pesos do modelo, e a ficha do modelo diz que o Kokoro já foi implantado em APIs comerciais. Confira você mesmo três pontos: o código de inferência precisa do espeak-ng, que o GitHub indica 
+- O Kokoro-82M tem 82 milhões de parâmetros — pouco comparado à maioria dos sistemas TTS modernos, o que explica em parte por que ambientes de execução da comunidade conseguem rodá-lo em uma CPU ou GPU modesta em vez de um acelerador dedicado.
+- O Kokoro v1.0 traz 54 vozes em 8 idiomas, segundo o VOICES.md do autor: inglês americano (20), inglês britânico (8), japonês (5), chinês mandarim (8), espanhol (3), francês (1), hindi (4), italiano (2) e português (3). Japonês e chinês exigem os extras misaki[ja] ou misaki[zh], e o autor avisa que o
+- Não necessariamente. A ficha do modelo não indica requisitos de hardware, e ambientes da comunidade como o Kokoro-FastAPI publicam imagens para CPU além de imagens para GPU NVIDIA. Uma GPU pode acelerar a geração e as requisições simultâneas; teste no seu próprio hardware.
+- O ElevenLabs indica (lido em 23 de dezembro de 2026, USD, sem impostos) um plano gratuito (US$ 0, 10.000 créditos/mês, sem licença comercial) e planos pagos do Starter (US$ 6/mês) ao Business (US$ 990/mês, 6.000.000 créditos), além de preços Enterprise personalizados. Confirme os valores atuais na p
+- Posso rodar o Kokoro totalmente offline?
+- Sim, com condições. Depois que os pesos do modelo, os pacotes de vozes e as dependências (incluindo o espeak-ng) estão instalados, o Kokoro pode gerar fala sem conexão de rede; a instalação e o primeiro download a exigem. Os planos de autoatendimento do ElevenLabs exigem conexão, e a implantação on-
+- O ElevenLabs pode rodar localmente?
+- Não com os planos de autoatendimento: neles, toda geração passa pelos servidores do ElevenLabs. Para empresas, o ElevenLabs oferece implantações on-premises e no dispositivo em acesso antecipado, por formulário de contato, e implantações em VPC na sua própria conta de nuvem como disponíveis agora (s
+- Não. O Kokoro-82M v1.0 traz 54 vozes em 8 idiomas e nenhuma para alemão, coreano ou polonês. Opções para testar: um serviço em nuvem (o ElevenLabs indica mais de 90 idiomas para o Eleven v4); o Qwen3-TTS-12Hz-0.6B-Base, um modelo Apache 2.0 que indica 10 idiomas, incluindo alemão e coreano; ou, para
+- O Kokoro suporta japonês?
+- Em parte. O Kokoro v1.0 traz 5 vozes em japonês (4 femininas, 1 masculina), que o autor avalia de C- a C+ no VOICES.md, e o README diz que o japonês exige o extra misaki[ja] além da instalação básica. O autor avisa que o suporte a idiomas além do inglês pode ser limitado; por isso, teste suas própri
+- Quantos créditos o texto para fala do ElevenLabs consome por caractere?
+- No site do ElevenLabs, o texto para fala consome 1 crédito por caractere. Na API, Eleven v4, v3 e Multilingual v2 consomem 1 crédito por caractere, e Turbo, Flash e v3 Conversational 0,5 (lido em 23 de dezembro de 2026). O aplicativo web limita cada geração a 10.000 caracteres no v4 e a 5.000 nos ou
+- Como comparo o Kokoro e o ElevenLabs com o meu próprio roteiro?
+- Use o mesmo roteiro nos dois, com linhas curtas, parágrafos longos, nomes, datas e números, porque o VOICES.md indica que o Kokoro é mais fraco com entradas muito curtas e muito longas. Gere com o mesmo texto nos dois, iguale o volume antes de ouvir, rotule cada arquivo com o ID da voz e as configur
+- **Se você precisa de uma voz clonada, ampla cobertura de idiomas ou saída hospedada sem instalação, comece pelo ElevenLabs.** O plano gratuito (10.000 créditos/mês) permite testar o seu próprio roteiro antes de pagar, e os planos pagos acrescentam licença comercial e clonagem.\n\n**Se você quer text
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- Lista de vozes por idioma, notas e ressalvas de uso do autor.
+- https://github.com/hexgrad/kokoro
+- Código de inferência Apache 2.0 e README com a instalação do espeak-ng e do misaki; último commit em 6 de agosto de 2025.
+- https://github.com/remsky/Kokoro-FastAPI
+- Servidor comunitário com endpoints compatíveis com a OpenAI e imagens para CPU e GPU NVIDIA.
+- https://elevenlabs.io/docs/overview/models
+- Lista de modelos com idiomas suportados e detalhes por modelo do Eleven v4.
+- https://elevenlabs.io/pt/on-prem-deployments
+- ElevenLabs: implantações on-premises
+- Página em acesso antecipado de texto para fala e fala para texto on-premises.
+- https://elevenlabs.io/pt/on-device-deployments
+- ElevenLabs: implantações no dispositivo
+- Página em acesso antecipado da implantação em hardware embarcado.
+- https://elevenlabs.io/pt/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- Post de blog sobre as opções on-premises, no dispositivo e VPC.
+- https://elevenlabs.io/pt/blog/eleven-v4
+- Anúncio do Eleven v4 e da sua cobertura de idiomas.
+- https://elevenlabs.io/pt/use-policy
+- ElevenLabs Prohibited Use Policy
+- Regras sobre clonagem de voz, consentimento e imitação.
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- Ficha de um modelo de texto para fala Apache 2.0 com 10 idiomas indicados.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Ajuste fino comunitário do Kokoro em alemão, no Hugging Face.
+- /pt/power-local-llm/piper-vs-kokoro-tts
+- Dois motores de voz locais comparados: Piper e Kokoro.
+- /pt/power-local-llm/chatterbox-vs-elevenlabs
+- Um modelo gratuito de código aberto com clonagem de voz comparado ao ElevenLabs.
+- Kokoro نموذج مفتوح الأوزان لتحويل النص إلى كلام، بحجم 82 مليون معامل وبرخصة Apache 2.0، تنزّله وتشغّله بنفسك مجانًا، ويمكن أن يعمل دون اتصال بالإنترنت بعد تنزيل النموذج والأصوات. أما ElevenLabs فمنصة سحابية مدفوعة بمكتبة أصوات مستضافة أكبر واستنساخ صوتي فوري من عيّنة صوتية قصيرة. القرار ليس أيّهما ي
+- Kokoro مجاني برخصة Apache 2.0 (82 مليون معامل، 54 صوتًا). ElevenLabs سحابي مدفوع، والنشر المحلي للشركات فقط ضمن الوصول المبكر.
+- Kokoro مجاني ومحلي بأصوات ثابتة. ElevenLabs سحابي مدفوع مع استنساخ، والنشر المحلي للشركات فقط. الخطط قُرئت في 23 ديسمبر 2026.
+- **اختر Kokoro لتحويل نص إلى كلام مجاني ودون اتصال بأصوات ثابتة تشغّله بنفسك؛ واختر ElevenLabs لاستنساخ الصوت وأكثر من 90 لغة أو توليد مستضاف دون إعداد.** نموذج Kokoro بحجم 82M معامل برخصة Apache 2.0 ولم يتلقَّ تحديثًا رسميًا منذ أغسطس 2025.
+- Kokoro نموذج TTS محلي مجاني مفتوح الأوزان بحجم 82 مليون معامل (برخصة Apache 2.0 من hexgrad) تشغّله بيئات تشغيل مجتمعية على المعالج المركزي أو بطاقة الرسوميات، ويضم 54 صوتًا جاهزًا في 8 لغات دون استنساخ صوتي مدمج. أما ElevenLabs فمنصة سحابية مدفوعة بكتالوج أصوات أكبر واستنساخ صوتي فوري واحترافي في ال
+- قُرئ في 23 ديسمبر 2026: أصدرت ElevenLabs نموذج Eleven v4 (أكثر من 90 لغة) في 28 سبتمبر 2026، وأسعار خططها تطابق القائمة أدناه. ما زال Kokoro-82M بالإصدار v1.0 (نُشر في 27 يناير 2025) وآخر تحديث لمستودع hexgrad الرسمي كان في 6 أغسطس 2025، أي قبل أكثر من 16 شهرًا؛ أما الأغلفة المجتمعية مثل Kokoro-Fast
+- Kokoro: 82M معامل، رخصة Apache 2.0، معمارية مشتقة من StyleTTS2، مجاني للتشغيل محليًا، 54 صوتًا مدمجًا، دون استنساخ صوتي رسمي.
+- ElevenLabs (قُرئ في 23 ديسمبر 2026، بالدولار الأمريكي، دون ضرائب): المستوى المجاني 0 دولار (10,000 رصيد/شهر، دون ترخيص تجاري)، Starter بـ6 دولارات/شهر (30,000 رصيد، ترخيص تجاري، استنساخ صوتي فوري)، Creator بـ22 دولارًا/شهر (121,000 رصيد، استنساخ صوتي احترافي)، Pro بـ99 دولارًا/شهر (600,000 رصيد)، Sc
+- الرصيد لكل حرف: يكلّف تحويل النص إلى كلام رصيدًا واحدًا لكل حرف على موقع ElevenLabs؛ وفي واجهة API يكلّف Eleven v4 وv3 وMultilingual v2 رصيدًا واحدًا لكل حرف، ويكلّف Turbo وFlash وv3 Conversational نصف رصيد.
+- اللغات: يضم Kokoro أصواتًا لـ8 لغات (الإنجليزية والإسبانية والفرنسية والهندية والإيطالية واليابانية والبرتغالية والصينية) ولا صوت للألمانية أو الكورية أو البولندية؛ وتذكر ElevenLabs أكثر من 90 لغة لـEleven v4 في [صفحة النماذج](https://elevenlabs.io/docs/overview/models).
+- دون اتصال: يستطيع Kokoro توليد الكلام دون شبكة بعد تثبيت النموذج والأصوات والاعتماديات؛ وخطط الخدمة الذاتية في ElevenLabs تحتاج إلى اتصال. وتقدّم ElevenLabs للشركات النشر [داخل المنشأة](https://elevenlabs.io/on-prem-deployments) و[على الجهاز](https://elevenlabs.io/on-device-deployments) ضمن الوصول ا
+- إن كنت تحتاج صوتًا مستنسخًا اليوم: جرّب الخطة المجانية في ElevenLabs بنصّك الخاص. وإن أردت محرّكًا مجانيًا مستضافًا ذاتيًا بمجموعة أصوات ثابتة ودون رسوم لكل حرف: ابدأ بـKokoro واحسب عتادك ووقت الإعداد.
+- تشغّله بيئات مجتمعية مثل Kokoro-FastAPI على المعالج المركزي أو بطاقة الرسوميات؛ وبعد تثبيت النموذج وحزم الأصوات والاعتماديات لا يحتاج التوليد إلى اتصال بالإنترنت.
+- ElevenLabs: منصة سحابية مدفوعة، من الخطة المجانية (10,000 رصيد/شهر، دون ترخيص تجاري) إلى Business (990 دولارًا/شهر، 6,000,000 رصيد)؛ الأسعار قُرئت في 23 ديسمبر 2026 من [صفحة أسعار ElevenLabs](https://elevenlabs.io/pricing) (بالدولار الأمريكي، دون ضرائب) وقابلة للتغيير.
+- تذكر ElevenLabs الاستنساخ الصوتي الفوري ابتداءً من خطة Starter والاستنساخ الصوتي الاحترافي ابتداءً من خطة Creator؛ ولا يتضمن Kokoro الاستنساخ افتراضيًا.
+- تقدّم ElevenLabs للشركات النشر داخل المنشأة وعلى الجهاز ضمن الوصول المبكر عبر نموذج تواصل، لا كتنزيل بالخدمة الذاتية.
+- لم يتلقَّ Kokoro تحديثًا رسميًا منذ 6 أغسطس 2025 (مستودع hexgrad، قبل أكثر من 16 شهرًا؛ النموذج v1.0 نُشر في 27 يناير 2025، وبطاقة النموذج عُدّلت آخر مرة في 10 أبريل 2025). قد يكون المشروع غير مُصان — تحقّق قبل الاعتماد عليه. الأغلفة المجتمعية مثل Kokoro-FastAPI ما زالت تُحدَّث. قُرئ في 23 ديسمبر 20
+- قرأت PromptQuorum بطاقة نموذج Kokoro-82M ومستودع hexgrad وصفحة أسعار ElevenLabs في 23 ديسمبر 2026. قد يتغيّر الاثنان — تحقّق من الشروط الحالية قبل الالتزام بأيٍّ منهما.
+- Kokoro نموذج مفتوح الأوزان لتحويل النص إلى كلام أصدره المطوّر مجهول الهوية hexgrad. وبحجم 82 مليون معامل فهو صغير مقارنةً بمعظم أنظمة TTS الحديثة، غير أن مراجعات مستقلة ومقاييس مجتمعية على Hugging Face تصفه بأنه يتفوق على حجمه في جودة الصوت المُدرَكة — لكن PromptQuorum لم تُجرِ اختبارات استماع أعمى 
+- **تحويل نص إلى كلام مجاني ودون اتصال تشغّله بنفسك:** يناسب Kokoro — نموذج Apache 2.0 بحجم 82M معامل دون رسوم لكل حرف (العتاد ووقت الإعداد عليك).\n**الاستنساخ الصوتي:** يناسب ElevenLabs — تذكر الاستنساخ الصوتي الفوري ابتداءً من Starter والاحترافي ابتداءً من Creator؛ ولا يتضمن Kokoro الاستنساخ.\n**تول
+- تحتاج إلى لغة لا يضمّها Kokoro، مثل الألمانية أو الكورية أو البولندية.
+- تريد توليدًا دون فوترة لكل حرف؛ وتدفع بدلًا من ذلك مقابل العتاد والإعداد.
+- للاستنساخ الصوتي أو مخرجات مستضافة دون إعداد: يناسب ElevenLabs.
+- لتوليد مجاني ودون اتصال بأصوات ثابتة: يناسب Kokoro.
+- للأحجام الكبيرة التي تتراكم فيها أسعار السحابة لكل حرف: قد يكون Kokoro أرخص بعد التشغيل — احسب بحجمك الفعلي.
+- لا حاجة للشبكة بعد التثبيت (بيئات مجتمعية).
+- Eleven v4 يذكر أكثر من 90 لغة؛ وKokoro 8.
+- **الرخصة:** Apache 2.0 لأوزان النموذج — متساهلة، تتيح الاستخدام التجاري والتعديل وإعادة التوزيع دون متطلبات الـcopyleft في رخصة مثل GPL. يحتاج كود الاستدلال إلى espeak-ng الذي يصنّفه GitHub بأنه GPL-3.0، فتحقّق من كيفية توزيعه. هذا ليس استشارة قانونية.
+- **الأصوات:** 54 حزمة صوت مدمجة تأتي مع النموذج وتغطي 8 لغات (الإنجليزية والإسبانية والفرنسية والهندية والإيطالية واليابانية والبرتغالية والصينية) على مستوى النموذج؛ ويبيّن القسم التالي العدد لكل لغة.
+- لأن Kokoro ليس سوى أوزان نموذج وكود استدلال، فإن «استخدام Kokoro» يعني دائمًا تشغيله بنفسك — على جهازك أو على خادم تتحكم به أو على نسخة GPU سحابية تستأجرها. لا تذكر بطاقة النموذج وملف README واجهة API مستضافة رسمية من hexgrad؛ وأي نقطة نهاية مستضافة لـKokoro تجدها هي طرف ثالث يشغّل الأوزان المفتوحة 
+- يضم Kokoro 54 صوتًا بتقييمات متفاوتة من مطوّره
+- يضم Kokoro v1.0 أربعة وخمسين صوتًا في 8 لغات، ويقيّمها ملف [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md) الخاص بالمطوّر بدرجات متفاوتة. التقييمات هي تقديرات المطوّر لجودة بيانات التدريب وكميتها، لا نتائج اختبارات استماع؛ ولم تُجرِ PromptQuorum اختبارات استماع. الألمانية 
+- تحتاج إلى الإضافة misaki[ja]
+- تحتاج إلى الإضافة misaki[zh]
+- يذكر VOICES.md أن دعم اللغات غير الإنجليزية قد يكون غائبًا أو ضعيفًا بسبب ضعف تحويل الحروف إلى أصوات وقلة بيانات التدريب. ويذكر أيضًا ضعف المخرجات مع المدخلات القصيرة جدًا (أقل من نحو 10 إلى 20 رمزًا) وميلًا إلى التسارع مع الطويلة (أكثر من نحو 400 رمز)، ويقترح نحو 100 إلى 200 رمز لكل استدعاء. لم تخت
+- للغات التي لا يضمّها Kokoro، جرّب نماذج أخرى بنصّك الخاص. هناك Qwen3-TTS-12Hz-0.6B-Base (برخصة Apache 2.0، 10 لغات منها الألمانية والكورية، مع استنساخ صوتي) والنسخة المجتمعية المضبوطة Thorsten-Voice/Kokoro (الألمانية، Apache 2.0، مشروع مجتمعي)؛ ولم تختبر PromptQuorum أيًّا منهما.
+- تذكر ElevenLabs (قُرئ في 23 ديسمبر 2026، بالدولار الأمريكي، دون ضرائب): المجانية (0 دولار، 10,000 رصيد/شهر، دون ترخيص تجاري)، وStarter (6 دولارات/شهر، 30,000 رصيد، ترخيص تجاري واستنساخ صوتي فوري)، وCreator (22 دولارًا/شهر، 121,000 رصيد، استنساخ صوتي احترافي)، وPro (99 دولارًا/شهر، 600,000 رصيد، مخرج
+- **تحتاج صوتًا مستنسخًا أو توليدًا مستضافًا دون إعداد محلي؟** جرّب الخطة المجانية في ElevenLabs (10,000 رصيد شهريًا) بنصّك الخاص. [جرّب ElevenLabs مجانًا ←](https://elevenlabs.io/pricing)
+- ElevenLabs تتيح النشر المحلي للشركات فقط، ضمن الوصول المبكر
+- تولّد خطط الخدمة الذاتية في ElevenLabs الصوت على خوادمها. وبشكل منفصل، تقدّم ElevenLabs النشر [داخل المنشأة](https://elevenlabs.io/on-prem-deployments) و[على الجهاز](https://elevenlabs.io/on-device-deployments) ضمن الوصول المبكر عبر نموذج تواصل، وتقول [مدونتها في أبريل 2026](https://elevenlabs.io/bl
+- تحويل النص إلى كلام والعكس على خوادمك
+- وصول مبكر، تواصل مع المبيعات
+- أصوات جاهزة على أجهزة الحافة والمضمّنة
+- مستضاف في حساب AWS أو GCP الخاص بك
+- قرأت PromptQuorum هذه الصفحات في 23 ديسمبر 2026 ولم تختبر أيًّا من الخيارين. توقعت المدونة أولى إصدارات النشر داخل المنشأة وعلى الجهاز في النصف الأول من 2026؛ ولم تجد PromptQuorum إعلانًا عن التوافر العام.
+- تقول صفحة النشر داخل المنشأة إن التسعير يُحدَّد لكل حالة، وعادةً رسم ترخيص سنوي مع جزء قائم على الاستخدام، وتذكر خوادم مؤسسية مزوّدة ببطاقات GPU مع دعم Confidential Computing. وتذكر صفحة الجهاز مجموعة ثابتة من الأصوات الجاهزة وتقول إن الاستنساخ الصوتي الفوري غير مدعوم على الجهاز.
+- تقول ElevenLabs إنه في النشر القياسي داخل المنشأة لا تغادر البيئةَ أي بيانات عملاء أو بيانات شخصية أو محتوى صوتي؛ وإن الاتصالات الخارجية الاختيارية الوحيدة هي التحقق من الترخيص وقياس عن بُعد أساسي، وإنه يمكن مناقشة الإعدادات العاملة دون اتصال بالكامل عند تحديد النطاق.
+- تثبّت بيئة Python وespeak-ng وكود الاستدلال أو غلافًا (تحتاج اليابانية والصينية إلى حزم misaki إضافية) وتنزّل النموذج وحزم الأصوات
+- لا واجهة API مستضافة رسمية
+- لا تذكر بطاقة النموذج وملف README أي نقطة نهاية تشغّلها hexgrad؛ إما أن تستضيف بنفسك أو تستخدم طرفًا ثالثًا يشغّل الأوزان المفتوحة نفسها
+- لازم في خطط الخدمة الذاتية
+- معالج مركزي أو GPU عبر بيئات مجتمعية
+- غير مدمج؛ إضافات غير رسمية
+- فوري (Starter+)، احترافي (Creator+)
+- 8 لغات؛ لا ألمانية ولا كورية ولا بولندية
+- أكثر من 90 لغة لـEleven v4 (حسب وثائقها)
+- يمكن بقاء النص والصوت على جهازك
+- شروط المزوّد؛ داخل المنشأة وصول مبكر
+- استضافة ذاتية: نزّل الأوزان وشغّلها
+- للشركات: داخل المنشأة/على الجهاز، وصول مبكر
+- Apache 2.0 تتيح الاستخدام التجاري للنموذج
+- ترخيص تجاري ابتداءً من خطة Starter
+- TTS مجاني ودون اتصال بأصوات ثابتة
+- استنساخ ومخرجات مستضافة دون إعداد
+- هذه إرشادات تقريبية وليست اختبارات أداء — لم تقِس PromptQuorum أداء Kokoro على هذا العتاد، ويعتمد الأداء الفعلي على بيئة الاستدلال (PyTorch وONNX وGGUF) والمعالجة بالدفعات والحِمل المتزامن. جرّب بنصوصك الخاصة قبل شراء العتاد.
+- يناسب بعد تثبيت النموذج والأصوات محليًا
+- يناسب Kokoro (شرط العمل دون اتصال)
+- **تحقّق من متطلبات الموافقة والتحقق في المنصة.** تحظر [سياسة الاستخدام المحظور](https://elevenlabs.io/use-policy) لدى ElevenLabs (محدَّثة في 9 أكتوبر 2026 بحسب الصفحة) استنساخ صوت شخص حي أو تركيبه أو انتحاله دون موافقة صريحة ومستنيرة أو تفويض صالح آخر. راجع الشروط الحالية قبل استنساخ أي صوت، بما فيه
+- **مجموعة الأصوات الثابتة في Kokoro تتجنب مسألة موافقة الاستنساخ للأصوات التي يضمّها**، إذ لا استنساخ مدمجًا فيه. ويتغيّر ذلك إن أضفت فوقه طبقة استنساخ غير رسمية من طرف ثالث، فتترتب عليها عندئذ التزامات الموافقة نفسها كأي أداة استنساخ أخرى.
+- تريد تحويل نص إلى كلام دون اشتراك أو فوترة لكل حرف، ويمكنك توفير العتاد.
+- تحتاج إلى لغة خارج لغات Kokoro الثماني — الألمانية والكورية والبولندية ليست منها.
+- تحتاج إلى واجهة API مستضافة رسمية مع دعم واتفاقيات مستوى خدمة — لا تذكر بطاقة النموذج وملف README أي نقطة نهاية مستضافة رسمية.
+- تحتاج إلى توليد صوت مستضاف هذا الأسبوع، لا بعد مشروع إعداد.
+- تذكر ElevenLabs خطة مجانية بـ10,000 رصيد شهريًا. جرّب بنصّك الخاص قبل أن تدفع.
+- تحتاج إلى العمل دون اتصال في خطة خدمة ذاتية (خيارا النشر داخل المنشأة وعلى الجهاز للشركات فقط ضمن الوصول المبكر).
+- لا يجوز أن يغادر نصّك وصوتك بنيتك التحتية، ولا يناسبك نشر مؤسسي داخل المنشأة.
+- إن كان هذا حالك، فابدأ بدلًا من ذلك بـ[Kokoro-82M على Hugging Face ←](https://huggingface.co/hexgrad/Kokoro-82M) — مجاني برخصة Apache 2.0، وتشغّله بيئات تشغيل مجتمعية على المعالج المركزي أو بطاقة رسوميات متواضعة.
+- لا أحد منهما أفضل بوجه عام. يناسب Kokoro التوليد المجاني دون اتصال بأصوات ثابتة: دون رسوم لكل حرف ومع تحكم كامل بالنموذج، مقابل عتادك وإعدادك. ويناسب ElevenLabs الاستنساخ الصوتي أو تغطية لغوية أوسع أو مخرجات دون إعداد محلي. Kokoro نموذج تشغّله بنفسك؛ وElevenLabs خدمة مستضافة.
+- يُصدَر Kokoro-82M برخصة Apache 2.0 التي تتيح الاستخدام التجاري وتعديل أوزان النموذج وإعادة توزيعها، وتذكر بطاقة النموذج أن Kokoro نُشر في واجهات API تجارية. تحقّق بنفسك من ثلاثة أمور: يحتاج كود الاستدلال إلى espeak-ng الذي يصنّفه GitHub بأنه GPL-3.0؛ وتذكر بطاقة النموذج بعض صوت التدريب بترخيص CC BY 
+- يضم Kokoro-82M ‏82 مليون معامل — صغير مقارنةً بمعظم أنظمة TTS الحديثة، وهذا أحد أسباب قدرة بيئات التشغيل المجتمعية على تشغيله على معالج مركزي أو بطاقة رسوميات متواضعة بدل مسرّع مخصص.
+- يضم Kokoro v1.0 أربعة وخمسين صوتًا في 8 لغات بحسب VOICES.md لدى المطوّر: الإنجليزية الأمريكية (20) والإنجليزية البريطانية (8) واليابانية (5) والصينية الماندرين (8) والإسبانية (3) والفرنسية (1) والهندية (4) والإيطالية (2) والبرتغالية (3). تحتاج اليابانية والصينية إلى الإضافتين misaki[ja] أو misaki[zh
+- هل يحتاج Kokoro إلى بطاقة رسوميات؟
+- ليس بالضرورة. لا تذكر بطاقة النموذج متطلبات عتاد، وتنشر بيئات مجتمعية مثل Kokoro-FastAPI صور تشغيل للمعالج المركزي إضافةً إلى صور لبطاقات NVIDIA. قد تسرّع بطاقة الرسوميات التوليد والطلبات المتزامنة؛ فجرّب على عتادك.
+- تذكر ElevenLabs (قُرئ في 23 ديسمبر 2026، بالدولار الأمريكي، دون ضرائب) خطة مجانية (0 دولار، 10,000 رصيد/شهر، دون ترخيص تجاري) وخططًا مدفوعة من Starter (6 دولارات/شهر) إلى Business (990 دولارًا/شهر، 6,000,000 رصيد)، إضافةً إلى تسعير Enterprise مخصص. تأكد من الأرقام الحالية في صفحة أسعار ElevenLabs، ف
+- هل يمكنني تشغيل Kokoro دون اتصال تمامًا؟
+- نعم، بشروط. بعد تثبيت أوزان النموذج وحزم الأصوات والاعتماديات (ومنها espeak-ng) يستطيع Kokoro توليد الكلام دون اتصال بالشبكة؛ أما التثبيت والتنزيل الأول فيحتاجان إلى اتصال. وخطط الخدمة الذاتية في ElevenLabs تحتاج إلى اتصال، والنشر المؤسسي داخل المنشأة لديها ضمن الوصول المبكر. تحقّق من إعدادك قبل اعت
+- هل يمكن تشغيل ElevenLabs محليًا؟
+- ليس في خطط الخدمة الذاتية: كل توليد فيها يمر عبر خوادم ElevenLabs. وللشركات، تذكر ElevenLabs النشر داخل المنشأة وعلى الجهاز ضمن الوصول المبكر عبر نموذج تواصل، والنشر عبر VPC في حسابك السحابي متاحًا الآن (بحسب [مدونتها في أبريل 2026](https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally)، ق
+- لا. يضم Kokoro-82M v1.0 أربعة وخمسين صوتًا في 8 لغات ولا صوت للألمانية أو الكورية أو البولندية. خيارات للتجربة: خدمة سحابية (تذكر ElevenLabs أكثر من 90 لغة لـEleven v4)؛ أو Qwen3-TTS-12Hz-0.6B-Base وهو نموذج برخصة Apache 2.0 يذكر 10 لغات منها الألمانية والكورية؛ أو للألمانية النسخة المجتمعية المضبوط
+- هل يدعم Kokoro اللغة اليابانية؟
+- جزئيًا. يضم Kokoro v1.0 خمسة أصوات يابانية (أربعة نسائية وواحد رجالي) يقيّمها المطوّر من C- إلى C+ في VOICES.md، ويقول README إن اليابانية تحتاج إلى الإضافة misaki[ja] فوق التثبيت الأساسي. ويحذّر المطوّر من أن دعم اللغات غير الإنجليزية قد يكون ضعيفًا، فجرّب جملك وأسماءك وأرقامك. وتذكر ElevenLabs الي
+- كم رصيدًا يستهلك تحويل النص إلى كلام في ElevenLabs لكل حرف؟
+- على موقع ElevenLabs يستهلك تحويل النص إلى كلام رصيدًا واحدًا لكل حرف. وفي API يستهلك Eleven v4 وv3 وMultilingual v2 رصيدًا واحدًا لكل حرف، ويستهلك Turbo وFlash وv3 Conversational نصف رصيد (قُرئ في 23 ديسمبر 2026). يحدّ تطبيق الويب كل عملية توليد بـ10,000 حرف في v4 و5,000 حرف في النماذج الأخرى؛ فنصّ 
+- كيف أقارن Kokoro وElevenLabs بنصّي الخاص؟
+- استخدم النص نفسه للاثنين، بأسطر قصيرة وفقرات طويلة وأسماء وتواريخ وأرقام، لأن VOICES.md يذكر أن Kokoro أضعف مع المدخلات القصيرة جدًا والطويلة جدًا. ولّد بالنص نفسه في الاثنين، وسوِّ مستوى الصوت قبل الاستماع، ووسِم كل ملف بمعرّف الصوت والإعدادات، واستمع دون أن تعرف أي ملف هو أي نظام. تكفي الخطة المجا
+- **إن كنت تحتاج صوتًا مستنسخًا أو تغطية لغوية واسعة أو مخرجات مستضافة دون إعداد، فابدأ بـElevenLabs.** تتيح لك خطتها المجانية (10,000 رصيد/شهر) تجربة نصّك قبل الدفع، وتضيف الخطط المدفوعة الترخيص التجاري والاستنساخ.\n\n**وإن أردت تحويل نص إلى كلام يعمل دون اتصال، دون رسوم لكل حرف ودون استنساخ، فـKokor
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- قائمة الأصوات لكل لغة وتقييماتها وتنبيهات الاستخدام لدى المطوّر.
+- https://github.com/hexgrad/kokoro
+- hexgrad/kokoro على GitHub
+- كود الاستدلال برخصة Apache 2.0 وملف README مع إعداد espeak-ng وmisaki؛ آخر إيداع في 6 أغسطس 2025.
+- https://github.com/remsky/Kokoro-FastAPI
+- خادم مجتمعي بنقاط نهاية متوافقة مع OpenAI وصور للمعالج المركزي وبطاقات NVIDIA.
+- https://elevenlabs.io/docs/overview/models
+- قائمة النماذج مع اللغات المدعومة وتفاصيل كل نموذج لـEleven v4.
+- https://elevenlabs.io/on-prem-deployments
+- ElevenLabs: النشر داخل المنشأة
+- صفحة الوصول المبكر لتحويل النص إلى كلام والعكس داخل المنشأة.
+- https://elevenlabs.io/on-device-deployments
+- ElevenLabs: النشر على الجهاز
+- صفحة الوصول المبكر للنشر على الأجهزة المضمّنة.
+- https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- مقال مدونة عن خيارات النشر داخل المنشأة وعلى الجهاز وعبر VPC.
+- https://elevenlabs.io/blog/eleven-v4
+- إعلان Eleven v4 وتغطيته اللغوية.
+- https://elevenlabs.io/use-policy
+- سياسة الاستخدام المحظور لدى ElevenLabs
+- قواعد الاستنساخ الصوتي والموافقة والانتحال.
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- بطاقة نموذج تحويل نص إلى كلام برخصة Apache 2.0 يذكر 10 لغات.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- نسخة مجتمعية ألمانية مضبوطة من Kokoro على Hugging Face.
+- /ar/power-local-llm/piper-vs-kokoro-tts
+- مقارنة بين محرّكي صوت محليين: Piper وKokoro.
+- /ar/power-local-llm/chatterbox-vs-elevenlabs
+- Chatterbox مقابل ElevenLabs
+- مقارنة نموذج استنساخ صوتي مفتوح المصدر ومجاني مع ElevenLabs.
+- Kokoro는 파라미터 82M, Apache 2.0 라이선스의 오픈 웨이트 음성 합성 모델로, 직접 내려받아 무료로 실행할 수 있으며 모델과 음성을 내려받은 뒤에는 인터넷 연결 없이도 동작할 수 있습니다. ElevenLabs는 호스팅된 음성 라이브러리가 더 크고 짧은 오디오 샘플로 즉시 음성 복제를 지원하는 유료 클라우드 플랫폼입니다. 어느 쪽이 단독으로 더 좋게 들리는지가 아니라, 무료이고 오프라인으로 쓸 수 있는 고정 음성 엔진을 직접 운영할 것인지, 유료이고 복제를 지원하는 호스팅 서비스를 빌릴 것인지가 핵심입니다.
+- Kokoro는 무료(Apache 2.0, 54개 음성)이지만 한국어는 지원하지 않습니다. ElevenLabs는 유료 클라우드이며 로컬 배포는 기업 한정입니다.
+- Kokoro는 무료·로컬·고정 음성이며 한국어는 지원하지 않습니다. ElevenLabs는 복제를 지원하는 유료 클라우드이며 로컬 배포는 기업용입니다. 요금은 2026년 12월 23일에 읽었습니다.
+- **직접 운영하는 무료·오프라인·고정 음성 TTS가 필요하면 Kokoro를, 음성 복제·90개 이상 언어·설치 없는 호스팅 생성이 필요하면 ElevenLabs를 선택합니다.** Kokoro는 82M 파라미터, Apache 2.0이며 2025년 8월 이후 공식 업데이트가 없습니다.
+- Kokoro는 커뮤니티 런타임이 CPU 또는 GPU에서 실행하는 무료 오픈 웨이트 로컬 TTS 모델(82M 파라미터, Apache 2.0, hexgrad 제작)로, 8개 언어의 프리셋 음성 54개를 제공하지만 내장 음성 복제는 없습니다. ElevenLabs는 음성 카탈로그가 더 크고, 유료 플랜에서 즉시 음성 복제와 전문 음성 복제를 제공하며, Eleven v4에서 90개 이상 언어를 지원하는 유료 클라우드 플랫폼입니다. 대신 구독이 필요하고 텍스트를 제3자 서버로 보내게 됩니다. 온프레미스와 온디바이스 옵션은 기업 대상 얼리 액세
+- 2026년 12월 23일에 읽은 내용: ElevenLabs는 2026년 9월 28일에 Eleven v4(90개 이상 언어)를 공개했으며 플랜 가격은 아래 목록과 같습니다. Kokoro-82M은 여전히 v1.0(2025년 1월 27일 공개)이고 공식 hexgrad 저장소의 마지막 업데이트는 2025년 8월 6일로 16개월 넘게 지났습니다. Kokoro-FastAPI(2026년 11월 8일 릴리스 v0.10.0) 같은 커뮤니티 래퍼는 계속 업데이트됩니다.
+- Kokoro: 82M 파라미터, Apache 2.0 라이선스, StyleTTS2 기반 아키텍처, 로컬에서 무료 실행, 내장 음성 54개, 공식 음성 복제 없음.
+- ElevenLabs(2026년 12월 23일에 읽음, USD, 세금 별도): 무료 0달러(월 10,000크레딧, 상업용 라이선스 없음), Starter 월 6달러(30,000크레딧, 상업용 라이선스, 즉시 음성 복제), Creator 월 22달러(121,000크레딧, 전문 음성 복제), Pro 월 99달러(600,000크레딧), Scale 월 299달러(1,800,000크레딧), Business 월 990달러(6,000,000크레딧). 플랜과 크레딧 할당량은 변경되므로 결정하기 전에 [ElevenLabs 요금제 페이지](https:
+- 글자당 크레딧: ElevenLabs 웹사이트에서 텍스트 음성 변환은 글자당 1크레딧이 듭니다. API에서는 Eleven v4, v3, Multilingual v2가 글자당 1크레딧, Turbo, Flash, v3 Conversational이 0.5크레딧입니다.
+- 언어: Kokoro는 8개 언어(영어, 스페인어, 프랑스어, 힌디어, 이탈리아어, 일본어, 포르투갈어, 중국어)의 음성을 제공하며 독일어, 한국어, 폴란드어 음성은 없습니다. ElevenLabs는 [모델 페이지](https://elevenlabs.io/docs/overview/models)에서 Eleven v4가 90개 이상 언어를 지원한다고 밝힙니다.
+- 오프라인: Kokoro는 모델, 음성, 의존성을 설치한 뒤에는 네트워크 없이 음성을 생성할 수 있고, ElevenLabs 셀프서비스 플랜은 연결이 필요합니다. ElevenLabs는 기업용 [온프레미스](https://elevenlabs.io/ko/on-prem-deployments)와 [온디바이스](https://elevenlabs.io/ko/on-device-deployments) 배포를 얼리 액세스로 제공하며 문의 양식으로 신청합니다.
+- 지금 복제된 음성이 필요하면 ElevenLabs 무료 플랜을 자신의 대본으로 시험해 보십시오. 글자당 요금이 없는 무료 셀프 호스팅 고정 음성 엔진을 원하면 Kokoro로 시작하되 자체 하드웨어와 설치 시간을 감안하십시오.
+- Kokoro-FastAPI 같은 커뮤니티 런타임이 CPU 또는 GPU에서 실행하며, 모델·음성 팩·의존성을 설치한 뒤에는 생성에 인터넷 연결이 필요하지 않습니다.
+- ElevenLabs: 유료 클라우드 플랫폼으로, 무료 플랜(월 10,000크레딧, 상업용 라이선스 없음)부터 Business(월 990달러, 6,000,000크레딧)까지 있습니다. 가격은 2026년 12월 23일에 [ElevenLabs 요금제 페이지](https://elevenlabs.io/ko/pricing)에서 읽은 것이며(USD, 세금 별도) 변경될 수 있습니다.
+- ElevenLabs는 Starter 플랜부터 즉시 음성 복제, Creator 플랜부터 전문 음성 복제를 제공합니다. Kokoro는 기본으로 음성 복제를 포함하지 않습니다.
+- ElevenLabs는 기업용 온프레미스와 온디바이스 배포를 얼리 액세스로 제공하며, 셀프서비스 다운로드가 아니라 문의 양식으로 신청합니다.
+- Kokoro는 2025년 8월 6일 이후 공식 업데이트가 없습니다(hexgrad 저장소, 16개월 넘게 경과, 모델 v1.0은 2025년 1월 27일 공개, 모델 카드 마지막 변경은 2025년 4월 10일). 프로젝트가 유지보수되지 않을 수 있으므로 의존하기 전에 확인하십시오. Kokoro-FastAPI 같은 커뮤니티 래퍼는 계속 업데이트됩니다. 2026년 12월 23일에 읽었습니다.
+- PromptQuorum은 2026년 12월 23일에 Kokoro-82M 모델 카드, hexgrad 저장소, ElevenLabs 요금제 페이지를 읽었습니다. 둘 다 바뀔 수 있으므로 결정하기 전에 최신 조건을 확인하십시오.
+- Kokoro는 가명 개발자 hexgrad가 공개한 오픈 웨이트 음성 합성 모델입니다. 파라미터 82M은 대부분의 최신 TTS 시스템에 비해 작지만, 독립적인 평가 글과 Hugging Face의 커뮤니티 벤치마크는 체감 음질이 파라미터 수에 비해 뛰어나다고 평가합니다. 다만 PromptQuorum은 자체 블라인드 청취 테스트를 하지 않았으므로 품질 비교는 측정값이 아니라 참고용으로만 보십시오. 아키텍처는 StyleTTS 2에서 파생되었고 디코더 전용 설계에 ISTFTNet 방식의 보코더를 결합했습니다. 이 덕분에 커뮤니티 런타임이 대
+- **직접 운영하는 무료 오프라인 음성 합성:** Kokoro가 맞습니다. 82M 파라미터, Apache 2.0 모델로 글자당 요금이 없습니다(하드웨어와 설치 시간은 직접 부담합니다).\n**음성 복제:** ElevenLabs가 맞습니다. Starter부터 즉시 음성 복제, Creator부터 전문 음성 복제를 제공하며 Kokoro에는 복제가 포함되지 않습니다.\n**설치 없는 호스팅 생성:** ElevenLabs.\n**CPU만 있거나 GPU가 약한 환경:** Kokoro. CPU와 GPU를 지원하는 커뮤니티 런타임을 사용합니다.\n
+- 독일어, 한국어, 폴란드어처럼 Kokoro가 제공하지 않는 언어가 필요합니다.
+- 글자당 과금 없이 생성하고 싶습니다. 대신 하드웨어와 설치 비용을 부담합니다.
+- 음성 복제나 설치 없는 호스팅 출력이 필요하면 ElevenLabs가 맞습니다.
+- 무료·오프라인·고정 음성 생성이 필요하면 Kokoro가 맞습니다.
+- 클라우드의 글자당 요금이 쌓이는 대량 생성에서는 Kokoro가 가동 후 더 저렴할 수 있습니다. 자신의 생성량으로 계산하십시오.
+- Eleven v4는 90개 이상, Kokoro는 8개 언어.
+- **라이선스:** 모델 가중치는 Apache 2.0입니다. 허용적 라이선스로 GPL 같은 카피레프트 요건 없이 상업적 이용, 수정, 재배포가 가능합니다. 추론 코드에는 espeak-ng가 필요하며 GitHub는 이를 GPL-3.0으로 표시하므로 배포 방식을 확인하십시오. 법률 자문이 아닙니다.
+- **음성:** 모델과 함께 제공되는 내장 음성 팩 54개로, 모델 수준에서 8개 언어(영어, 스페인어, 프랑스어, 힌디어, 이탈리아어, 일본어, 포르투갈어, 중국어)에 걸쳐 있습니다. 언어별 개수는 다음 섹션에 있습니다.
+- Kokoro는 모델 가중치와 추론 코드일 뿐이므로 “Kokoro를 사용한다”는 것은 언제나 직접 실행한다는 뜻입니다. 자신의 컴퓨터, 직접 관리하는 서버, 임대한 클라우드 GPU 인스턴스 중 하나입니다. 모델 카드와 README에는 hexgrad의 공식 호스팅 API가 나와 있지 않으며, 찾을 수 있는 호스팅 Kokoro 엔드포인트는 제3자가 공개 가중치를 대신 실행하는 것입니다. 모델 카드는 Kokoro 이름을 쓰는 일부 사이트가 프로젝트와 무관하다고 경고합니다.
+- Kokoro는 54개 음성을 제공하며, 제작자의 등급은 고르지 않다
+- Kokoro v1.0은 8개 언어의 음성 54개를 제공하며, 제작자의 [VOICES.md](https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md)는 이를 고르지 않게 평가합니다. 이 등급은 학습 데이터의 질과 양에 대한 제작자의 추정이며 청취 테스트 점수가 아닙니다. PromptQuorum은 청취 테스트를 하지 않았습니다. 독일어, 한국어, 폴란드어는 이 언어에 포함되지 않습니다.
+- VOICES.md에 따르면 영어 이외 언어의 지원은 약한 자소-음소 변환과 제한된 학습 데이터 때문에 없거나 빈약할 수 있습니다. 또한 매우 짧은 입력(대략 10~20토큰 미만)에서는 출력이 약하고 긴 입력(대략 400토큰 초과)에서는 서두르는 경향이 있다고 하며, 호출당 대략 100~200토큰을 권장합니다. PromptQuorum은 이 한계를 시험하지 않았습니다.
+- Kokoro가 제공하지 않는 언어는 자신의 텍스트로 다른 모델을 시험해 보십시오. Qwen3-TTS-12Hz-0.6B-Base(Apache 2.0, 독일어와 한국어를 포함한 10개 언어, 음성 복제 지원)와 커뮤니티 파인튜닝인 Thorsten-Voice/Kokoro(독일어, Apache 2.0, 커뮤니티 프로젝트)가 있습니다. PromptQuorum은 둘 다 시험하지 않았습니다.
+- ElevenLabs가 표시하는 가격(2026년 12월 23일에 읽음, USD, 세금 별도)은 다음과 같습니다. Free(0달러, 월 10,000크레딧, 상업용 라이선스 없음), Starter(월 6달러, 30,000크레딧, 상업용 라이선스와 즉시 음성 복제), Creator(월 22달러, 121,000크레딧, 전문 음성 복제), Pro(월 99달러, 600,000크레딧, API로 44.1kHz PCM 출력), Scale(월 299달러, 1,800,000크레딧), Business(월 990달러, 6,000,000크레딧). Enterp
+- **복제된 음성이나 로컬 설정 없는 호스팅 생성이 필요합니까?** ElevenLabs 무료 플랜(월 10,000크레딧)을 자신의 대본으로 시험해 보십시오. [ElevenLabs 무료로 시작하기 →](https://elevenlabs.io/ko/pricing)
+- ElevenLabs의 로컬 배포는 기업 한정이며 얼리 액세스 단계
+- ElevenLabs 셀프서비스 플랜은 자사 서버에서 오디오를 생성합니다. 이와 별개로 ElevenLabs는 [온프레미스](https://elevenlabs.io/ko/on-prem-deployments)와 [온디바이스](https://elevenlabs.io/ko/on-device-deployments) 배포를 얼리 액세스로 제공하며 문의 양식으로 신청합니다. [2026년 4월 블로그 글](https://elevenlabs.io/ko/blog/enterprise-voice-ai-deployed-locally)은 VPC 배포를 지금 
+- PromptQuorum은 이 페이지들을 2026년 12월 23일에 읽었으며 두 옵션을 모두 시험하지 않았습니다. 블로그 글은 온프레미스와 온디바이스의 첫 릴리스를 2026년 상반기로 예상했으며, PromptQuorum은 정식 출시 발표를 찾지 못했습니다.
+- 온프레미스 페이지는 가격을 건별로 정하며 보통 연간 라이선스 비용에 사용량 기반 부분이 더해진다고 밝히고, Confidential Computing을 지원하는 GPU 탑재 기업용 서버를 제시합니다. 온디바이스 페이지는 고정된 사전 제작 음성 세트를 제시하며 즉시 음성 복제는 온디바이스에서 지원되지 않는다고 밝힙니다.
+- ElevenLabs는 표준 온프레미스 배포에서 고객 데이터, 개인 데이터, 오디오가 환경 밖으로 나가지 않으며, 선택적 외부 연결은 라이선스 검증과 기본 텔레메트리뿐이고, 완전 오프라인 구성은 범위 협의 때 논의할 수 있다고 밝힙니다.
+- Python 환경, espeak-ng, 추론 코드 또는 래퍼(일본어와 중국어는 추가 misaki 패키지 필요)를 설치하고 모델과 음성 팩을 내려받습니다
+- 모델 카드와 README에는 hexgrad가 운영하는 엔드포인트가 나와 있지 않으며, 직접 호스팅하거나 같은 공개 가중치를 실행하는 제3자를 이용합니다
+- 즉시(Starter~), 전문(Creator~)
+- Eleven v4 90개 이상(공식 문서 기준)
+- Apache 2.0은 모델의 상업적 이용 허용
+- 이 수치는 벤치마크가 아니라 방향을 보여 주는 지침입니다. PromptQuorum은 이 하드웨어에서 Kokoro를 측정하지 않았으며, 실제 처리량은 추론 런타임(PyTorch, ONNX, GGUF), 배치 처리, 동시 부하에 따라 달라집니다. 하드웨어를 구입하기 전에 자신의 스크립트로 시험하십시오.
+- **플랫폼의 동의 및 확인 요건을 점검하십시오.** ElevenLabs의 [Prohibited Use Policy](https://elevenlabs.io/ko/use-policy)(페이지 기준 2026년 10월 9일 갱신)는 생존 인물의 목소리를 명시적이고 충분한 설명에 따른 동의 또는 다른 유효한 권한 없이 복제, 합성, 모방하는 것을 금지합니다. 상업적 용도로 어떤 음성이든, 본인의 음성이라도 복제하기 전에 최신 약관을 확인하십시오.
+- **Kokoro의 고정 음성 세트는 함께 제공되는 음성에 대해서는 복제 동의 문제를 피할 수 있습니다.** 내장 복제 기능이 없기 때문입니다. 그 위에 비공식 제3자 복제 계층을 얹으면 달라지며, 그 경우 다른 복제 도구와 같은 동의 의무가 따릅니다.
+- 구독이나 글자당 과금 없이 음성 합성을 쓰고 싶고 하드웨어를 직접 마련할 수 있습니다.
+- Kokoro의 8개 언어 밖의 언어가 필요합니다. 독일어, 한국어, 폴란드어는 포함되지 않습니다.
+- 지원과 SLA가 있는 공식 호스팅 API가 필요합니다. 모델 카드와 README에는 공식 호스팅 엔드포인트가 나와 있지 않습니다.
+- 설치 프로젝트를 기다리지 않고 이번 주에 호스팅 음성 생성이 필요합니다.
+- ElevenLabs는 월 10,000크레딧의 무료 플랜을 제공합니다. 결제하기 전에 자신의 대본으로 시험하십시오.
+- 셀프서비스 플랜에서 오프라인 운영이 필요합니다(온프레미스와 온디바이스 옵션은 기업용 얼리 액세스입니다).
+- 텍스트와 오디오가 자체 인프라를 벗어날 수 없고, 기업용 온프레미스 배포도 맞지 않습니다.
+- 이 경우에는 [Hugging Face의 Kokoro-82M →](https://huggingface.co/hexgrad/Kokoro-82M)으로 시작하십시오. Apache 2.0으로 무료이며 커뮤니티 런타임이 CPU나 보통 수준의 GPU에서 실행합니다.
+- 일반적으로 어느 쪽이 더 낫다고 할 수 없습니다. Kokoro는 글자당 요금이 없고 모델을 완전히 통제할 수 있는 무료·오프라인·고정 음성 생성에 맞으며, 대신 자체 하드웨어와 설치가 필요합니다. ElevenLabs는 음성 복제, 더 넓은 언어 지원, 로컬 설치 없는 결과물에 맞습니다. Kokoro는 직접 실행하는 모델이고 ElevenLabs는 호스팅 서비스입니다.
+- Kokoro-82M은 Apache 2.0 라이선스로 공개되어 모델 가중치의 상업적 이용, 수정, 재배포가 허용되며, 모델 카드에는 Kokoro가 상용 API에 배포되었다고 적혀 있습니다. 세 가지는 직접 확인하십시오. 추론 코드에는 espeak-ng가 필요하며 GitHub는 이를 GPL-3.0으로 표시합니다. 모델 카드는 CC BY 학습 오디오(Koniwa, SIWIS)가 포함되어 있다고 밝힙니다. 라이선스는 바뀔 수 있습니다. 법률 자문이 아닙니다.
+- Kokoro-82M의 파라미터는 82M으로 대부분의 최신 TTS 시스템에 비해 작으며, 이 덕분에 커뮤니티 런타임이 전용 가속기 없이 CPU나 보통 수준의 GPU에서 실행할 수 있습니다.
+- 제작자의 VOICES.md에 따르면 Kokoro v1.0은 8개 언어에 걸쳐 음성 54개를 제공합니다. 미국 영어(20), 영국 영어(8), 일본어(5), 중국어 표준어(8), 스페인어(3), 프랑스어(1), 힌디어(4), 이탈리아어(2), 포르투갈어(3)입니다. 일본어와 중국어에는 각각 misaki[ja], misaki[zh] 추가 설치가 필요하며, 제작자는 영어 이외 언어의 지원이 빈약할 수 있다고 경고합니다. 독일어, 한국어, 폴란드어 음성은 없습니다.
+- 반드시 그렇지는 않습니다. 모델 카드에는 하드웨어 요건이 나와 있지 않고, Kokoro-FastAPI 같은 커뮤니티 런타임은 NVIDIA GPU 이미지와 함께 CPU 이미지도 공개합니다. GPU는 생성과 동시 요청을 빠르게 할 수 있으므로 자신의 하드웨어에서 시험하십시오.
+- ElevenLabs는(2026년 12월 23일에 읽음, USD, 세금 별도) 무료 플랜(0달러, 월 10,000크레딧, 상업용 라이선스 없음)과 Starter(월 6달러)부터 Business(월 990달러, 6,000,000크레딧)까지의 유료 플랜, 그리고 맞춤 가격의 Enterprise를 제시합니다. 플랜과 크레딧 비용은 바뀔 수 있으므로 ElevenLabs 요금제 페이지에서 최신 수치를 확인하십시오.
+- Kokoro를 완전히 오프라인으로 실행할 수 있습니까?
+- 조건부로 가능합니다. 모델 가중치, 음성 팩, 의존성(espeak-ng 포함)을 설치한 뒤에는 Kokoro가 네트워크 연결 없이 음성을 생성할 수 있으며, 설치와 첫 다운로드에는 연결이 필요합니다. ElevenLabs 셀프서비스 플랜은 연결이 필요하고 기업용 온프레미스 배포는 얼리 액세스입니다. 배포를 오프라인으로 간주하기 전에 자신의 환경을 확인하십시오.
+- ElevenLabs를 로컬에서 실행할 수 있습니까?
+- 셀프서비스 플랜에서는 안 됩니다. 그곳의 모든 생성은 ElevenLabs 서버를 거칩니다. 기업에는 온프레미스와 온디바이스 배포를 문의 양식을 통한 얼리 액세스로, 자체 클라우드 계정의 VPC 배포를 지금 이용 가능으로 제시합니다([2026년 4월 블로그 글](https://elevenlabs.io/ko/blog/enterprise-voice-ai-deployed-locally) 기준, 2026년 12월 23일에 읽음). 가격은 건별로 정하며 온디바이스 배포는 즉시 음성 복제 없이 사전 제작 음성을 제공합니다. 개인에게 가장 가까운
+- Kokoro는 독일어, 한국어, 폴란드어를 지원합니까?
+- 아니요. Kokoro-82M v1.0은 8개 언어에 걸쳐 음성 54개를 제공하며 독일어, 한국어, 폴란드어 음성은 없습니다. 시험해 볼 만한 선택지는 다음과 같습니다. 클라우드 서비스(ElevenLabs는 Eleven v4에서 90개 이상 언어를 밝힘), 독일어와 한국어를 포함한 10개 언어를 밝히는 Apache 2.0 모델 Qwen3-TTS-12Hz-0.6B-Base, 독일어의 경우 커뮤니티 파인튜닝 Thorsten-Voice/Kokoro(Apache 2.0, PromptQuorum이 시험하지 않은 커뮤니티 프로젝트). 별도의 로
+- 부분적으로 지원합니다. Kokoro v1.0에는 일본어 음성이 5개(여성 4, 남성 1) 있으며 제작자는 VOICES.md에서 C-~C+로 평가합니다. README에 따르면 일본어에는 기본 설치 외에 misaki[ja] 추가 설치가 필요합니다. 제작자는 영어 이외 언어의 지원이 빈약할 수 있다고 경고하므로 자신의 문장, 이름, 숫자로 시험하십시오. ElevenLabs는 Eleven v4의 90개 이상 언어에 일본어를 포함합니다.
+- ElevenLabs 텍스트 음성 변환은 글자당 몇 크레딧이 듭니까?
+- ElevenLabs 웹사이트에서 텍스트 음성 변환은 글자당 1크레딧입니다. API에서는 Eleven v4, v3, Multilingual v2가 글자당 1크레딧, Turbo, Flash, v3 Conversational이 0.5크레딧입니다(2026년 12월 23일에 읽음). 웹 앱은 1회 생성을 v4에서 10,000자, 다른 모델에서 5,000자로 제한하므로 1,000자 대본은 무료 플랜 10,000크레딧 중 약 1,000크레딧을 씁니다.
+- 내 대본으로 Kokoro와 ElevenLabs를 어떻게 비교합니까?
+- 두 쪽에 같은 대본을 쓰고, 짧은 줄, 긴 단락, 이름, 날짜, 숫자를 넣으십시오. VOICES.md는 Kokoro가 매우 짧거나 매우 긴 입력에서 약하다고 밝힙니다. 같은 텍스트로 양쪽에서 생성하고, 듣기 전에 음량을 맞추고, 파일마다 음성 ID와 설정을 적고, 어느 파일인지 모른 채 들으십시오. Kokoro는 한국어 음성이 없으므로 한국어 문장은 ElevenLabs와 한국어를 지원하는 모델(예: Qwen3-TTS)에서만 시험할 수 있습니다. ElevenLabs 무료 플랜으로 짧은 시험은 충분하며, Kokoro의 비용은 자신의 설
+- **복제된 음성, 넓은 언어 지원, 설치 없는 호스팅 출력이 필요하면 ElevenLabs로 시작하십시오.** 무료 플랜(월 10,000크레딧)으로 결제하기 전에 자신의 대본을 시험할 수 있고, 유료 플랜은 상업용 라이선스와 복제를 추가합니다.\n\n**글자당 요금이 없고 복제가 필요 없는 오프라인용 음성 합성을 원하면 Kokoro를 먼저 시험해 볼 만합니다.** 82M 파라미터, Apache 2.0 모델로 내장 음성 54개를 제공하며 커뮤니티 런타임이 CPU나 보통 수준의 GPU에서 실행합니다. 한국어 음성은 없습니다.\n\n진짜 
+- https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- 제작자의 언어별 음성 목록, 등급, 사용상 주의.
+- https://github.com/hexgrad/kokoro
+- Apache 2.0 추론 코드와 espeak-ng, misaki 설치가 담긴 README. 마지막 커밋은 2025년 8월 6일.
+- https://github.com/remsky/Kokoro-FastAPI
+- OpenAI 호환 엔드포인트와 CPU, NVIDIA GPU 이미지를 제공하는 커뮤니티 서버.
+- https://elevenlabs.io/docs/overview/models
+- Eleven v4의 지원 언어와 모델별 세부 정보가 있는 모델 목록.
+- https://elevenlabs.io/ko/on-prem-deployments
+- 온프레미스 음성 합성·인식의 얼리 액세스 페이지.
+- https://elevenlabs.io/ko/on-device-deployments
+- 임베디드 기기 온디바이스 배포의 얼리 액세스 페이지.
+- https://elevenlabs.io/ko/blog/enterprise-voice-ai-deployed-locally
+- ElevenLabs: Enterprise Voice AI Deployed Locally
+- 온프레미스, 온디바이스, VPC 배포 옵션에 관한 블로그 글.
+- https://elevenlabs.io/ko/blog/eleven-v4
+- https://elevenlabs.io/ko/use-policy
+- ElevenLabs Prohibited Use Policy
+- https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base
+- 10개 언어를 밝히는 Apache 2.0 음성 합성 모델의 모델 카드.
+- https://huggingface.co/Thorsten-Voice/Kokoro
+- Hugging Face의 Kokoro 독일어 커뮤니티 파인튜닝.
+- /ko/power-local-llm/piper-vs-kokoro-tts
+- 로컬 음성 엔진 Piper와 Kokoro 비교.
+- /ko/power-local-llm/chatterbox-vs-elevenlabs
+- 무료 오픈소스 음성 복제 모델과 ElevenLabs 비교.
