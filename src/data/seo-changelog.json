@@ -135902,5 +135902,147 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "a0e3c3e8-f241-4c4a-b36e-2968d57b53d2",
+    "slug": "power-local-llm/lexora-review",
+    "date": "2026-12-23T15:46:46.691Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Lexora Review: The Open-Source Desktop AI Agent",
+        "new": "Lexora Review: Open-Source Desktop AI Agent"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Lexora Review: Open-Source Desktop AI Agent",
+        "new": "Lexora Review: Open-Source Desktop AI Agent (AGPL-3.0)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Lexora is a free, open-source (AGPL-3.0) desktop AI agent for Windows, macOS, and Linux that chats and carries out tasks using your own model service or local models.",
+        "new": "Lexora review from its website, README and release notes: AGPL-3.0-only desktop AI agent, Android client, own or local models, optional relay. Not tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Lexora Review: Der quelloffene Desktop-KI-Agent",
+        "new": "Lexora Rezension: Quelloffener Desktop-KI-Agent"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lexora Review: Quelloffener Desktop-KI-Agent",
+        "new": "Lexora Rezension: Quelloffener KI-Agent für den Desktop"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lexora ist ein kostenloser, quelloffener (AGPL-3.0) Desktop-KI-Agent für Windows, macOS und Linux, der chattet und Aufgaben mit Ihrem Modelldienst oder lokalen Modellen übernimmt.",
+        "new": "Lexora-Rezension nach Website, README und Release-Notes: Desktop-KI-Agent (AGPL-3.0-only), Android-Client, eigene oder lokale Modelle. Ungetestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Lexora : l\\'agent IA de bureau open source",
+        "new": "Avis sur Lexora : agent IA de bureau open source"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Lexora : agent IA de bureau open source",
+        "new": "Avis sur Lexora : agent IA de bureau open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Lexora est un agent IA de bureau gratuit et open source (AGPL-3.0) pour Windows, macOS et Linux, qui discute et exécute des tâches avec votre service de modèle ou des modèles locaux.",
+        "new": "Avis sur Lexora d\\'après son site, son README et ses notes de version : agent IA de bureau (AGPL-3.0-only), client Android, modèles locaux. Non testé."
+      },
+      {
+        "field": "es.title",
+        "old": "Lexora: el agente de IA de escritorio de código abierto",
+        "new": "Reseña de Lexora: agente de IA de escritorio de código abierto"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Lexora: agente de IA de escritorio open source",
+        "new": "Reseña de Lexora: agente de IA de escritorio open source"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Lexora es un agente de IA de escritorio gratuito y de código abierto (AGPL-3.0) para Windows, macOS y Linux que conversa y realiza tareas con tu servicio de modelo o modelos locales.",
+        "new": "Reseña de Lexora según su web, README y notas de versión: agente de IA de escritorio (AGPL-3.0-only), cliente Android, modelos locales. No probado."
+      },
+      {
+        "field": "pt.title",
+        "old": "Lexora: o agente de IA de desktop de código aberto",
+        "new": "Resenha do Lexora: agente de IA de desktop de código aberto"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Lexora: agente de IA de desktop open source",
+        "new": "Resenha do Lexora: agente de IA de desktop open source"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Lexora é um agente de IA de desktop gratuito e de código aberto (AGPL-3.0) para Windows, macOS e Linux, que conversa e executa tarefas com seu serviço de modelo ou modelos locais.",
+        "new": "Resenha do Lexora conforme site, README e notas de versão: agente de IA de desktop (AGPL-3.0-only), cliente Android, modelos locais. Não testado."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Lexora: وكيل الذكاء الاصطناعي المكتبي مفتوح المصدر",
+        "new": "مراجعة Lexora: وكيل ذكاء اصطناعي مكتبي مفتوح المصدر"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Lexora وكيل ذكاء اصطناعي مكتبي مجاني ومفتوح المصدر (AGPL-3.0) لأنظمة Windows و macOS و Linux، يتحدث وينفذ مهامًا باستخدام خدمة نموذجك أو نماذج محلية.",
+        "new": "مراجعة Lexora وفق موقعه وREADME وملاحظات الإصدارات: وكيل ذكاء اصطناعي مكتبي (AGPL-3.0-only)، عميل Android، نماذج خاصة أو محلية، ومرحّل اختياري."
+      },
+      {
+        "field": "ja.title",
+        "old": "Lexoraレビュー：オープンソースのデスクトップAIエージェント",
+        "new": "Lexoraとは？オープンソースのデスクトップAIエージェントをレビュー"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Lexoraレビュー：オープンソースAIエージェント",
+        "new": "Lexoraとは？デスクトップAIエージェントのレビュー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LexoraはWindows・macOS・Linux向けの無料でオープンソース（AGPL-3.0）のデスクトップAIエージェント。自分のモデルサービスやローカルモデルでチャットとタスク実行を行える。",
+        "new": "Lexoraとは？公式サイト・README・リリースノートに基づくレビュー。AGPL-3.0-onlyのデスクトップAIエージェント、Androidクライアント、自前またはローカルのモデル、任意のリレー。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Lexora 评测：开源桌面 AI 智能体",
+        "new": "Lexora 点评：开源桌面 AI 智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Lexora 评测：开源桌面 AI 智能体",
+        "new": "Lexora 点评：开源桌面 AI 智能体（AGPL-3.0）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Lexora 是一款面向 Windows、macOS 和 Linux 的免费开源（AGPL-3.0）桌面 AI 智能体，可用你自己的模型服务或本地模型聊天并完成任务。",
+        "new": "Lexora 点评，依据官网、README 和发布说明：AGPL-3.0-only 桌面 AI 智能体、Android 客户端、自选或本地模型、可选中继。未经实测。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Lexora는 Windows, macOS, Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 AI 에이전트로, 자신의 모델 서비스나 로컬 모델로 대화하고 작업을 수행할 수 있습니다.",
+        "new": "공식 사이트와 릴리스 노트 기준 Lexora 리뷰: AGPL-3.0-only 데스크톱 AI 에이전트, Android 클라이언트. 직접 테스트하지 않음."
+      }
+    ],
+    "reason": "Refresh: new titles and meta in 9 locales, sourced read-date wording, Android client and relay section, JA FAQ for the meaning query",
+    "queries": [
+      "lexora",
+      "lexora app",
+      "lexora 意味",
+      "lexora ai"
+    ],
+    "baseline": {
+      "position": 10.17,
+      "impressions": 231,
+      "clicks": 3,
+      "ctr": 0.012987012987012988,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
