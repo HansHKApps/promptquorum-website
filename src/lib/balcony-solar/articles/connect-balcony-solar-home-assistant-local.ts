@@ -29,7 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'hoymiles opendtu home assistant',
       'zendure solarflow local api',
     ],
-    leadAnswerBlock: '**Three protocol paths cover almost every balcony solar brand: Modbus TCP (direct register access over Ethernet, works offline), MQTT bridge (pub/sub via a local broker, usually requires an adapter script or HACS integration), and Local REST API (HTTP calls to the device or its gateway).** Which path is available depends on the specific product, not just the brand — verify the exact model before buying.',
+    leadAnswerBlock: '**Three protocol paths cover most balcony solar brands: Modbus TCP (direct register access over Ethernet, works offline), an MQTT bridge (via a local broker) and a local REST API (HTTP calls to the device). Which path exists depends on the exact model, not just the brand.**',
     quickAnswerTop: {
       question: 'How do I connect balcony solar to Home Assistant without cloud?',
       answer: 'Choose Modbus TCP if the device or its gateway exposes it (Anker SOLIX, Hoymiles DTU-Pro, Growatt, Sungrow, Victron, Deye) — it is the most reliable offline path. Use a local MQTT bridge for Zendure SolarFlow 800 Pro and Marstek. Avoid EcoFlow PowerStream for local-only setups: it is cloud-dependent in the sources read on 2026-07-03.',
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Hoymiles OpenDTU Home Assistant',
       'Zendure SolarFlow lokale API',
     ],
-    leadAnswerBlock: '**Drei Protokollwege decken fast alle Balkonkraftwerk-Marken ab: Modbus TCP (direkter Registerzugriff über Ethernet, funktioniert offline), MQTT-Brücke (Pub/Sub über einen lokalen Broker, meist per Adapterskript oder HACS-Integration) und lokale REST-API (HTTP-Aufrufe an das Gerät oder sein Gateway).** Welcher Weg verfügbar ist, hängt vom konkreten Produktmodell ab — vor dem Kauf anhand des genauen Modells prüfen.',
+    leadAnswerBlock: '**Drei Protokollwege decken die meisten Balkonkraftwerk-Marken ab: Modbus TCP (direkter Registerzugriff über Ethernet, offline nutzbar), MQTT-Brücke (über einen lokalen Broker) und lokale REST-API (HTTP-Aufrufe ans Gerät). Welcher Weg verfügbar ist, hängt vom genauen Modell ab, nicht nur von der Marke.**',
     quickAnswerTop: {
       question: 'Wie verbinde ich ein Balkonkraftwerk ohne Cloud mit Home Assistant?',
       answer: 'Modbus TCP wählen, wenn das Gerät oder sein Gateway dies unterstützt (Anker SOLIX, Hoymiles DTU-Pro, Growatt, Sungrow, Victron, Deye) — das ist der zuverlässigste Offline-Weg. MQTT-Brücke für Zendure SolarFlow 800 Pro und Marstek verwenden. EcoFlow PowerStream für lokale Setups meiden: es ist laut den am 2026-07-03 gelesenen Quellen cloudabhängig.',
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Utilisateurs Home Assistant intégrant ou choisissant du matériel solaire balcon',
     primaryTerm: 'solaire balcon Home Assistant intégration locale',
     targetKeywords: ['solaire balcon home assistant', 'balcon solaire modbus tcp', 'balcon solaire mqtt local', 'anker solix home assistant', 'hoymiles opendtu home assistant'],
-    leadAnswerBlock: '**Trois chemins protocolaires couvrent presque toutes les marques de solaire balcon : Modbus TCP (accès direct aux registres via Ethernet, fonctionne hors ligne), pont MQTT (pub/sub via un broker local) et API REST locale (requêtes HTTP vers l\'appareil ou sa passerelle).** Le chemin disponible dépend du modèle exact, pas seulement de la marque.',
+    leadAnswerBlock: '**Trois chemins protocolaires couvrent la plupart des marques de solaire balcon : Modbus TCP (accès direct aux registres via Ethernet, hors ligne), pont MQTT (via un broker local) et API REST locale (requêtes HTTP vers l\'appareil). Le chemin disponible dépend du modèle, pas seulement de la marque.**',
     quickAnswerTop: {
       question: 'Comment connecter un panneau solaire balcon à Home Assistant sans cloud ?',
       answer: 'Choisir Modbus TCP si l\'appareil ou sa passerelle l\'expose (Anker SOLIX, Hoymiles DTU-Pro, Growatt, Sungrow, Victron, Deye). Utiliser un pont MQTT local pour Zendure SolarFlow 800 Pro et Marstek. Éviter EcoFlow PowerStream pour les configurations locales : dépendant du cloud selon les sources lues le 2026-07-03.',
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'ベランダ太陽光ハードウェアを選定・統合しているHome Assistantユーザー',
     primaryTerm: 'ベランダ太陽光 Home Assistant ローカル統合',
     targetKeywords: ['ベランダ太陽光 Home Assistant', 'ベランダ太陽光 Modbus TCP', 'ベランダ太陽光 MQTT ローカル'],
-    leadAnswerBlock: '**3つのプロトコルパスがほぼすべてのベランダ太陽光ブランドをカバーします：Modbus TCP（Ethernet経由の直接レジスタアクセス、オフライン動作可）、MQTTブリッジ（ローカルブローカー経由のpub/sub）、ローカルREST API（デバイスへのHTTP呼び出し）。** 利用可能なパスはブランドではなく具体的な製品モデルによって決まります。**',
+    leadAnswerBlock: '**3つのプロトコルパスがほぼすべてのベランダ太陽光ブランドをカバーします：Modbus TCP（Ethernet経由の直接レジスタアクセス、オフライン動作可）、MQTTブリッジ（ローカルブローカー経由のpub/sub）、ローカルREST API（デバイスへのHTTP呼び出し）。利用可能なパスはブランドではなく具体的な製品モデルによって決まります。**',
     quickAnswerTop: {
       question: 'クラウドなしでベランダ太陽光をHome Assistantに接続するには？',
       answer: 'デバイスまたはゲートウェイがサポートしている場合はModbus TCPを選択してください（Anker SOLIX、Hoymiles DTU-Pro、Growatt、Sungrow、Victron、Deye）。Zendure SolarFlow 800 ProとMarstekにはローカルMQTTブリッジを使用します。EcoFlow PowerStreamはクラウド依存のため、ローカルのみのセットアップには不向きです。',
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '正在选择或集成阳台光伏硬件的Home Assistant用户',
     primaryTerm: '阳台光伏 Home Assistant 本地集成',
     targetKeywords: ['阳台光伏 Home Assistant', '阳台光伏 Modbus TCP', '阳台光伏 MQTT 本地'],
-    leadAnswerBlock: '**三种协议路径覆盖了几乎所有阳台光伏品牌：Modbus TCP（通过以太网直接访问寄存器，可离线工作）、MQTT桥接（通过本地代理的发布/订阅）和本地REST API（向设备发出HTTP调用）。** 可用路径取决于具体产品型号，而非仅取决于品牌。',
+    leadAnswerBlock: '**三种协议路径覆盖了几乎所有阳台光伏品牌：Modbus TCP（通过以太网直接访问寄存器，可离线工作）、MQTT桥接（通过本地代理的发布/订阅）和本地REST API（向设备发出HTTP调用）。可用路径取决于具体产品型号，而非仅取决于品牌。**',
     quickAnswerTop: {
       question: '如何在不使用云端的情况下将阳台光伏连接到Home Assistant？',
       answer: '如果设备或其网关支持，优先选择Modbus TCP（Anker SOLIX、Hoymiles DTU-Pro、Growatt、Sungrow、Victron、Deye）——这是最可靠的离线路径。对Zendure SolarFlow 800 Pro和Marstek使用本地MQTT桥接。避免将EcoFlow PowerStream用于纯本地设置：据2026-07-03读取的来源仍依赖云端。',
@@ -1033,7 +1033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Usuarios de Home Assistant que integran o seleccionan hardware solar de balcón',
     primaryTerm: 'solar balcón Home Assistant integración local',
     targetKeywords: ['solar balcón home assistant', 'solar balcón modbus tcp', 'solar balcón mqtt local'],
-    leadAnswerBlock: '**Tres rutas de protocolo cubren casi todas las marcas de solar de balcón: Modbus TCP (acceso directo a registros por Ethernet, funciona sin conexión), puente MQTT (pub/sub mediante broker local) y API REST local (llamadas HTTP al dispositivo o su pasarela).** La ruta disponible depende del modelo exacto, no solo de la marca.',
+    leadAnswerBlock: '**Tres rutas de protocolo cubren la mayoría de las marcas: Modbus TCP (acceso directo a registros por Ethernet, sin conexión), puente MQTT (con broker local) y API REST local (llamadas HTTP al dispositivo). La ruta disponible depende del modelo exacto, no solo de la marca.**',
     quickAnswerTop: {
       question: '¿Cómo conecto el solar de balcón a Home Assistant sin nube?',
       answer: 'Elegir Modbus TCP si el dispositivo o su pasarela lo expone (Anker SOLIX, Hoymiles DTU-Pro, Growatt, Sungrow, Victron, Deye). Usar puente MQTT local para Zendure SolarFlow 800 Pro y Marstek. Evitar EcoFlow PowerStream para configuraciones solo locales: dependiente de la nube según las fuentes leídas el 2026-07-03.',
@@ -1203,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Utilizadores do Home Assistant que integram ou selecionam hardware de solar de varanda',
     primaryTerm: 'solar varanda Home Assistant integração local',
     targetKeywords: ['solar varanda home assistant', 'solar varanda modbus tcp', 'solar varanda mqtt local'],
-    leadAnswerBlock: '**Três rotas de protocolo cobrem quase todas as marcas de solar de varanda: Modbus TCP (acesso direto a registros por Ethernet, funciona offline), ponte MQTT (pub/sub via broker local) e API REST local (chamadas HTTP ao dispositivo ou ao seu gateway).** A rota disponível depende do modelo exato, não apenas da marca.',
+    leadAnswerBlock: '**Três rotas de protocolo cobrem a maioria das marcas de solar de varanda: Modbus TCP (acesso direto a registros por Ethernet, funciona offline), ponte MQTT (via broker local) e API REST local (chamadas HTTP ao dispositivo). A rota disponível depende do modelo exato, não apenas da marca.**',
     quickAnswerTop: {
       question: 'Como conectar solar de varanda ao Home Assistant sem nuvem?',
       answer: 'Escolher Modbus TCP se o dispositivo ou o seu gateway o expõe (Anker SOLIX, Hoymiles DTU-Pro, Growatt, Sungrow, Victron, Deye). Usar ponte MQTT local para Zendure SolarFlow 800 Pro e Marstek. Evitar EcoFlow PowerStream para configurações apenas locais: dependente da nuvem segundo as fontes lidas em 2026-07-03.',

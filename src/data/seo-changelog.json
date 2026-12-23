@@ -133776,9 +133776,24 @@
         "field": "ko.metaDescription",
         "old": "2026년 미국 태양광 구매자를 위한 최고의 홈 배터리 및 포터블 파워 스테이션: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP 대 NMC, 로컬 제어, 검증된 미국 판매 여부.",
         "new": "2026년 미국 태양광 구매자를 위한 홈 배터리와 포터블 파워 스테이션: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP 대 NMC, 로컬 제어, 미국 판매 여부."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleures batteries domestiques et stations électriques portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti et plus",
+        "new": "Meilleures batteries et stations portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti"
+      },
+      {
+        "field": "es.title",
+        "old": "Mejor batería doméstica y estaciones de energía portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti y más",
+        "new": "Mejor batería doméstica y estaciones portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti"
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhores Baterias Domésticas e Estações Portáteis de Energia para Solar nos EUA (2026): EcoFlow, Bluetti e Outras",
+        "new": "Melhores Baterias Domésticas e Estações Portáteis para Solar nos EUA (2026): EcoFlow, Bluetti"
       }
     ],
-    "reason": "trim over-budget titles/metas in all 9 locales, drop verified wording",
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified wording; shorten fr/es/pt H1 titles so the first bullet fits above the fold",
     "queries": [
       "best home battery us, portable power station solar, 便携储能"
     ],

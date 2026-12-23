@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**For US buyers, the clearest path to home solar storage in 2026 is a portable power station or expandable home battery — not a grid-tied balcony kit, which faces legal patchwork across states and UL 1741 interconnection requirements that vary by utility.** EcoFlow\'s Delta Pro and Delta Pro Ultra lead on raw specs and solar-input capacity; Bluetti\'s AC300+B300 stack wins on LFP expandability and modular pricing; Jackery dominates Amazon sales volume with its NMC Explorer line; Anker SOLIX portable units (the F2000 and F3800) give a strong LFP alternative. All four are widely available on Amazon and through brand direct channels in the US — pricing shifts significantly due to Section 301 tariff exposure, so check current price rather than relying on any number published here.',
+    leadAnswerBlock: '**For US buyers in 2026, the clearest route to home solar storage is a portable power station or expandable home battery, not a grid-tied balcony kit. Tariffs move prices, so check current ones.**',
     quickAnswerTop: {
       en: {
         question: 'Which home battery or power station should a US buyer choose for solar backup in 2026?',
@@ -111,7 +111,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'US buyers rarely use plug-in balcony kits for solar — the US has no federal framework for them, and state-by-state rules plus UL 1741 utility interconnection requirements limit their legal use (this is an evidence-based assumption, not a measured market fact).',
+          'US buyers rarely use plug-in balcony kits for solar (an evidence-based assumption, not a measured market fact).',
+          'The US has no federal framework for plug-in balcony kits, and state-by-state rules plus UL 1741 utility interconnection requirements limit their legal use.',
           'The US revenue path for balcony solar brands is portable power stations and expandable home batteries — EcoFlow, Bluetti, Jackery, and Anker SOLIX portable units — which pair cleanly with panels without grid interconnection.',
           'LFP (lithium iron phosphate) battery chemistry is strongly preferred over NMC for home backup: longer cycle life (~3,000–6,000 cycles vs. ~500–1,000), safer at high temperatures, and less degradation at partial charge — EcoFlow Delta Pro, Bluetti AC300+B300, and Anker SOLIX F3800 all use LFP.',
           'Jackery\'s Explorer Pro series historically used NMC — useful for portable applications but less ideal for a unit that will cycle daily at home (verify current chemistry per model before buying).',
@@ -537,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**Für US-Käufer ist der klarste Weg zum solaren Heimspeicher im Jahr 2026 eine tragbare Powerstation oder ein erweiterbarer Heimspeicher — kein netzgekoppeltes Balkon-Kit, das mit einem Flickenteppich einzelstaatlicher Regelungen und je nach Versorger unterschiedlichen UL-1741-Anforderungen an die Netzeinbindung konfrontiert ist.** EcoFlows Delta Pro und Delta Pro Ultra führen bei reinen Spezifikationen und Solar-Eingangskapazität; Bluettis AC300+B300-Stack punktet mit LFP-Erweiterbarkeit und modularem Preismodell; Jackery dominiert das Amazon-Verkaufsvolumen mit seiner NMC-Explorer-Reihe; Ankers tragbare SOLIX-Einheiten (die F2000 und F3800) bieten eine starke LFP-Alternative. Alle vier sind in den USA breit über Amazon und die Direktkanäle der Marken verfügbar — die Preise schwanken erheblich durch die Belastung mit Section-301-Zöllen, prüfen Sie daher den aktuellen Preis, statt sich auf eine hier veröffentlichte Zahl zu verlassen.',
+    leadAnswerBlock: '**Für US-Käufer ist 2026 eine tragbare Powerstation oder ein erweiterbarer Heimspeicher der klarste Weg zum Solarspeicher, kein netzgekoppeltes Balkon-Kit. Preise schwanken, daher vor dem Kauf aktuelle Preise prüfen.**',
     quickAnswerTop: {
       de: {
         question: 'Welchen Heimspeicher oder welche Powerstation sollte ein US-Käufer 2026 für die solare Notstromversorgung wählen?',
@@ -584,7 +585,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'US-Käufer nutzen für Solar nur selten Plug-in-Balkon-Kits — die USA haben kein bundesweites Rahmenwerk dafür, und einzelstaatliche Regeln plus die UL-1741-Anforderungen der Versorger an die Netzeinbindung begrenzen deren legale Nutzung (dies ist eine evidenzbasierte Annahme, keine gemessene Marktrealität).',
+          'US-Käufer nutzen Plug-in-Balkon-Kits für Solar nur selten (eine evidenzbasierte Annahme, keine gemessene Marktrealität).',
+          'Die USA haben kein bundesweites Rahmenwerk für Plug-in-Balkon-Kits, und einzelstaatliche Regeln plus die UL-1741-Anforderungen der Versorger an die Netzeinbindung begrenzen deren legale Nutzung.',
           'Der US-Umsatzweg für Balkon-Solar-Marken sind tragbare Powerstations und erweiterbare Heimspeicher — tragbare Einheiten von EcoFlow, Bluetti, Jackery und Anker SOLIX —, die sich sauber mit Panels kombinieren lassen, ohne Netzeinbindung.',
           'Die LFP-Batteriechemie (Lithium-Eisenphosphat) wird für die Heim-Notstromversorgung gegenüber NMC deutlich bevorzugt: längere Zyklenlebensdauer (~3,000–6,000 Zyklen vs. ~500–1,000), sicherer bei hohen Temperaturen und weniger Degradation bei Teilladung — EcoFlow Delta Pro, Bluetti AC300+B300 und Anker SOLIX F3800 verwenden alle LFP.',
           'Jackerys Explorer-Pro-Serie nutzte historisch NMC — nützlich für tragbare Anwendungen, aber weniger ideal für eine Einheit, die zu Hause täglich zyklisiert wird (prüfen Sie vor dem Kauf die aktuelle Chemie je Modell).',
@@ -982,7 +984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Jackery Explorer 2000 Pro sur Amazon.com',
       },
     ],
-    title: 'Meilleures batteries domestiques et stations électriques portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti et plus',
+    title: 'Meilleures batteries et stations portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti',
     seoTitle: 'Meilleure batterie maison US 2026 : EcoFlow, Bluetti',
     intro: 'Aux États-Unis, le « solaire de balcon » fonctionne très différemment de l\'Europe : pas de cadre fédéral pour le plug-in, des règles disparates selon les États et un public d\'acheteurs qui se tourne déjà vers les stations électriques portables et les batteries domestiques pour l\'alimentation de secours, les coupures et le solaire partiel. Ce guide couvre ce que les acheteurs américains achètent réellement : les systèmes portables EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer et Anker SOLIX, qui se marient parfaitement avec des panneaux sans jamais toucher au réseau.',
     metaDescription: 'Meilleures batteries domestiques et stations portables pour le solaire aux États-Unis 2026 : EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC.',
@@ -1001,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**Pour les acheteurs américains, la voie la plus claire vers le stockage solaire domestique en 2026 est une station électrique portable ou une batterie domestique extensible — et non un kit de balcon raccordé au réseau, confronté à un patchwork juridique d\'un État à l\'autre et à des exigences d\'interconnexion UL 1741 qui varient selon le fournisseur d\'électricité.** Les Delta Pro et Delta Pro Ultra d\'EcoFlow dominent sur les specs brutes et la capacité d\'entrée solaire ; la combinaison AC300+B300 de Bluetti l\'emporte sur l\'extensibilité LFP et la tarification modulaire ; Jackery domine le volume de ventes sur Amazon avec sa gamme Explorer en NMC ; les unités portables Anker SOLIX (les F2000 et F3800) offrent une solide alternative LFP. Les quatre sont largement disponibles sur Amazon et via les canaux directs des marques aux États-Unis — les prix évoluent fortement en raison de l\'exposition aux droits de douane de la Section 301, alors vérifiez le prix actuel plutôt que de vous fier à un chiffre publié ici.',
+    leadAnswerBlock: '**Aux États-Unis en 2026, une station portable ou une batterie extensible est la voie la plus claire vers le stockage solaire, pas un kit de balcon raccordé au réseau. Vérifiez les prix.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle batterie domestique ou station électrique un acheteur américain devrait-il choisir pour le secours solaire en 2026 ?',
@@ -1048,7 +1050,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Les acheteurs américains utilisent rarement des kits de balcon plug-in pour le solaire — les États-Unis n\'ont pas de cadre fédéral pour cela, et les règles État par État ainsi que les exigences d\'interconnexion UL 1741 des fournisseurs d\'électricité limitent leur usage légal (il s\'agit d\'une hypothèse fondée sur des indices, pas d\'un fait de marché mesuré).',
+          'Les kits de balcon plug-in sont rarement utilisés aux États-Unis (hypothèse fondée sur des indices, pas un fait mesuré).',
+          'Les États-Unis n\'ont pas de cadre fédéral pour ces kits, et les règles État par État ainsi que les exigences d\'interconnexion UL 1741 des fournisseurs d\'électricité limitent leur usage légal.',
           'Aux États-Unis, la source de revenus des marques de solaire de balcon, ce sont les stations électriques portables et les batteries domestiques extensibles — les unités portables EcoFlow, Bluetti, Jackery et Anker SOLIX — qui s\'appairent proprement avec des panneaux sans interconnexion au réseau.',
           'La chimie LFP (lithium fer phosphate) est nettement préférée à la NMC pour le secours domestique : durée de vie en cycles plus longue (~3 000–6 000 cycles contre ~500–1 000), plus sûre à haute température et moins de dégradation à charge partielle — l\'EcoFlow Delta Pro, la Bluetti AC300+B300 et l\'Anker SOLIX F3800 utilisent toutes du LFP.',
           'La série Explorer Pro de Jackery utilisait historiquement de la NMC — utile pour les applications portables mais moins idéale pour une unité qui va cycler quotidiennement à la maison (vérifiez la chimie actuelle de chaque modèle avant l\'achat).',
@@ -1477,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**米国の購入者にとって、2026年に家庭用ソーラー蓄電へ進む最も明快な道は、系統連系型のベランダ発電キットではなく、ポータブル電源か拡張可能な家庭用バッテリーです。** 系統連系キットは州ごとに法制度がまちまちで、電力会社によって異なる UL 1741 の連系要件にも直面します。EcoFlow の Delta Pro と Delta Pro Ultra は素のスペックとソーラー入力容量でリードし、Bluetti の AC300＋B300 構成は LFP の拡張性とモジュール式の価格設定で優れ、Jackery は NMC の Explorer シリーズで Amazon の販売数量を席巻し、Anker SOLIX のポータブル機（F2000 と F3800）は強力な LFP の代替肢を提供します。4ブランドとも米国では Amazon とブランド公式チャネルで広く入手できます。ただし Section 301 の関税影響で価格は大きく変動するため、本稿に記載の数値を当てにせず、購入時点の現在価格を確認してください。',
+    leadAnswerBlock: '**米国の購入者にとって、2026年に家庭用ソーラー蓄電へ進む最も明快な道は、系統連系型のベランダ発電キットではなく、ポータブル電源か拡張可能な家庭用バッテリーです。価格は関税で変動するため、現在価格を確認してください。**',
     quickAnswerTop: {
       ja: {
         question: '2026年に米国の購入者がソーラー用の非常用電源として選ぶべき家庭用バッテリーやポータブル電源はどれですか？',
@@ -1524,7 +1527,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '米国の購入者がソーラー用にプラグイン式ベランダ発電キットを使うことはまれです。連邦レベルの仕組みが存在せず、州ごとのルールに加えて UL 1741 の電力会社連系要件が合法的な利用を制限します（これは実測された市場事実ではなく、根拠に基づく前提です）。',
+          '米国の購入者がソーラー用にプラグイン式ベランダ発電キットを使うことはまれです（実測された市場事実ではなく、根拠に基づく前提です）。',
+          '連邦レベルの仕組みが存在せず、州ごとのルールに加えて UL 1741 の電力会社連系要件が合法的な利用を制限します。',
           '米国におけるベランダ発電ブランドの収益経路は、ポータブル電源と拡張可能な家庭用バッテリーです。EcoFlow、Bluetti、Jackery、Anker SOLIX のポータブル機は、系統連系なしにパネルと素直に組み合わせられます。',
           'LFP（リン酸鉄リチウム）電池は家庭用バックアップにおいて NMC より強く好まれます。サイクル寿命が長く（約3,000〜6,000サイクル対約500〜1,000）、高温でも安全性が高く、部分充電での劣化が少ないためです。EcoFlow Delta Pro、Bluetti AC300＋B300、Anker SOLIX F3800 はいずれも LFP を採用しています。',
           'Jackery の Explorer Pro シリーズは従来 NMC を採用してきました。ポータブル用途には有用ですが、自宅で毎日充放電する機器には理想的とは言えません（購入前にモデルごとの現行化学組成を確認してください）。',
@@ -1953,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**对美国买家而言，2026 年通向家庭太阳能储能最清晰的路径是便携式电源或可扩展家用电池，而不是并网阳台套件——后者在各州面临法规拼盘，且 UL 1741 并网要求因公用事业公司而异。** EcoFlow 的 Delta Pro 和 Delta Pro Ultra 在硬指标和太阳能输入能力上领先；Bluetti 的 AC300+B300 组合凭借 LFP 可扩展性和模块化定价胜出；Jackery 凭借其 NMC Explorer 系列在亚马逊销量上占据主导；Anker SOLIX 便携机型（F2000 和 F3800）提供了强劲的 LFP 替代选择。这四家品牌在美国均可通过亚马逊及品牌官方渠道广泛购买——由于受 Section 301 关税影响，价格波动显著，因此请查询当前实时价格，而不要依赖本文所载的任何数字。',
+    leadAnswerBlock: '**对美国买家而言，2026 年通向家庭太阳能储能最清晰的路径是便携式电源或可扩展家用电池，而不是并网阳台套件——后者面临各州不同的规定，且 UL 1741 并网要求因公用事业公司而异。Section 301 关税会影响价格，请查询当前价格。**',
     quickAnswerTop: {
       zh: {
         question: '2026 年美国买家该选哪款家用电池或电源做太阳能备电？',
@@ -2000,7 +2004,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '美国买家很少用即插式阳台套件做太阳能——美国没有针对它们的联邦框架，各州规则加上 UL 1741 公用事业并网要求限制了它们的合法使用（这是基于证据的推断，并非实测的市场事实）。',
+          '美国买家很少用即插式阳台套件做太阳能（这是基于证据的推断，并非实测的市场事实）。',
+          '美国没有针对它们的联邦框架，各州规则加上 UL 1741 公用事业并网要求限制了它们的合法使用。',
           '在美国，阳台太阳能品牌的营收路径是便携式电源和可扩展家用电池——EcoFlow、Bluetti、Jackery 和 Anker SOLIX 的便携机型——它们能与太阳能板顺畅配对，无需并网。',
           '对家庭备电而言，LFP（磷酸铁锂）电芯明显优于 NMC：循环寿命更长（约 3,000–6,000 次循环 vs. 约 500–1,000 次）、高温下更安全、部分充电状态下衰减更小——EcoFlow Delta Pro、Bluetti AC300+B300 和 Anker SOLIX F3800 都采用 LFP。',
           'Jackery 的 Explorer Pro 系列历来采用 NMC——适合便携应用，但对于会在家中每日循环的机型不太理想（购买前请按型号核实当前电芯化学）。',
@@ -2401,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Jackery Explorer 2000 Pro en Amazon.com',
       },
     ],
-    title: 'Mejor batería doméstica y estaciones de energía portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti y más',
+    title: 'Mejor batería doméstica y estaciones portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti',
     seoTitle: 'Mejor batería doméstica EE. UU. 2026: EcoFlow, Bluetti',
     intro: 'En EE. UU., la "solar de balcón" funciona de forma muy distinta a Europa: no hay un marco federal para sistemas enchufables, las normas estatales son un mosaico, y una base de compradores que ya recurre a estaciones de energía portátiles y baterías domésticas para energía de respaldo, cortes de luz y solar parcial. Esta guía cubre lo que los compradores estadounidenses realmente compran: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer y los sistemas portátiles Anker SOLIX que se emparejan limpiamente con paneles sin tocar la red eléctrica.',
     metaDescription: 'Mejores baterías domésticas y estaciones portátiles para solar en EE. UU. 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, control local.',
@@ -2420,7 +2425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**Para los compradores de EE. UU., el camino más claro hacia el almacenamiento solar doméstico en 2026 es una estación de energía portátil o una batería doméstica expandible, no un kit de balcón conectado a la red, que se enfrenta a un mosaico legal entre estados y a requisitos de interconexión UL 1741 que varían según la compañía eléctrica.** El Delta Pro y el Delta Pro Ultra de EcoFlow lideran en especificaciones brutas y capacidad de entrada solar; el conjunto AC300+B300 de Bluetti gana en expandibilidad LFP y precios modulares; Jackery domina el volumen de ventas en Amazon con su línea NMC Explorer; las unidades portátiles Anker SOLIX (la F2000 y la F3800) ofrecen una sólida alternativa LFP. Las cuatro están ampliamente disponibles en Amazon y a través de los canales directos de las marcas en EE. UU. — los precios cambian de forma significativa debido a la exposición a los aranceles de la Sección 301, así que consulta el precio actual en lugar de fiarte de cualquier cifra publicada aquí.',
+    leadAnswerBlock: '**Para EE. UU. en 2026, una estación portátil o una batería ampliable es la vía más clara hacia el almacenamiento solar, no un kit de balcón conectado a la red. Consulta los precios actuales.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué batería doméstica o estación de energía debería elegir un comprador de EE. UU. para respaldo solar en 2026?',
@@ -2467,7 +2472,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Los compradores de EE. UU. rara vez usan kits de balcón enchufables para solar — EE. UU. no tiene un marco federal para ellos, y las normas estado por estado más los requisitos de interconexión UL 1741 de las compañías eléctricas limitan su uso legal (esto es un supuesto basado en evidencia, no un hecho de mercado medido).',
+          'Los compradores de EE. UU. rara vez usan kits de balcón enchufables para solar (un supuesto basado en evidencia, no un hecho de mercado medido).',
+          'EE. UU. no tiene un marco federal para estos kits, y las normas estado por estado más los requisitos de interconexión UL 1741 de las compañías eléctricas limitan su uso legal.',
           'La vía de ingresos en EE. UU. para las marcas de solar de balcón son las estaciones de energía portátiles y las baterías domésticas expandibles — EcoFlow, Bluetti, Jackery y las unidades portátiles Anker SOLIX — que se emparejan limpiamente con paneles sin interconexión a la red.',
           'La química de batería LFP (fosfato de hierro y litio) es muy preferida sobre la NMC para respaldo doméstico: mayor vida útil de ciclos (~3,000–6,000 ciclos frente a ~500–1,000), más segura a altas temperaturas y menor degradación con carga parcial — el EcoFlow Delta Pro, el Bluetti AC300+B300 y el Anker SOLIX F3800 usan todos LFP.',
           'La serie Explorer Pro de Jackery ha usado históricamente NMC — útil para aplicaciones portátiles pero menos ideal para una unidad que ciclará a diario en casa (verifica la química actual por modelo antes de comprar).',
@@ -2877,7 +2883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         label: 'Jackery Explorer 2000 Pro na Amazon.com',
       },
     ],
-    title: 'Melhores Baterias Domésticas e Estações Portáteis de Energia para Solar nos EUA (2026): EcoFlow, Bluetti e Outras',
+    title: 'Melhores Baterias Domésticas e Estações Portáteis para Solar nos EUA (2026): EcoFlow, Bluetti',
     seoTitle: 'Melhor bateria doméstica EUA 2026: EcoFlow, Bluetti',
     intro: 'Nos EUA, a "energia solar de sacada" funciona de forma muito diferente da Europa — não há um marco regulatório federal para sistemas plug-and-play, as regras variam de estado para estado e o público comprador já recorre a estações portáteis de energia e baterias domésticas para energia de backup, quedas de energia e solar parcial. Este guia cobre o que os compradores nos EUA realmente compram: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer e sistemas portáteis Anker SOLIX que combinam de forma limpa com painéis sem tocar na rede elétrica.',
     metaDescription: 'Melhores baterias domésticas e estações portáteis para solar nos EUA em 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, controle local.',
@@ -2896,7 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**Para compradores nos EUA, o caminho mais claro para o armazenamento solar doméstico em 2026 é uma estação portátil de energia ou uma bateria doméstica expansível — não um kit de sacada conectado à rede, que enfrenta um mosaico de regras legais entre os estados e requisitos de interconexão UL 1741 que variam por concessionária.** O Delta Pro e o Delta Pro Ultra da EcoFlow lideram em especificações brutas e capacidade de entrada solar; o conjunto AC300+B300 da Bluetti se destaca pela expansibilidade LFP e pela precificação modular; a Jackery domina o volume de vendas na Amazon com sua linha NMC Explorer; as unidades portáteis Anker SOLIX (a F2000 e a F3800) oferecem uma forte alternativa LFP. Todas as quatro estão amplamente disponíveis na Amazon e pelos canais diretos das marcas nos EUA — os preços variam significativamente devido à exposição às tarifas da Seção 301, então verifique o preço atual em vez de confiar em qualquer número publicado aqui.',
+    leadAnswerBlock: '**Nos EUA em 2026, uma estação portátil ou uma bateria expansível é o caminho mais claro para o armazenamento solar, não um kit de sacada conectado à rede. Verifique os preços atuais.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual bateria doméstica ou estação de energia um comprador nos EUA deve escolher para backup solar em 2026?',
@@ -2943,7 +2949,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Compradores nos EUA raramente usam kits de sacada plug-and-play para energia solar — os EUA não têm um marco federal para eles, e as regras estado a estado somadas aos requisitos de interconexão UL 1741 das concessionárias limitam seu uso legal (esta é uma suposição baseada em evidências, não um fato de mercado medido).',
+          'Compradores nos EUA raramente usam kits de sacada plug-and-play para energia solar (uma suposição baseada em evidências, não um fato de mercado medido).',
+          'Os EUA não têm um marco federal para esses kits, e as regras estado a estado somadas aos requisitos de interconexão UL 1741 das concessionárias limitam seu uso legal.',
           'O caminho de receita nos EUA para as marcas de solar de sacada são as estações portáteis de energia e as baterias domésticas expansíveis — unidades portáteis EcoFlow, Bluetti, Jackery e Anker SOLIX — que combinam de forma limpa com painéis sem interconexão com a rede.',
           'A química de bateria LFP (fosfato de ferro-lítio) é fortemente preferida em relação à NMC para backup doméstico: maior vida útil em ciclos (~3.000–6.000 ciclos vs. ~500–1.000), mais segura em altas temperaturas e menor degradação em carga parcial — EcoFlow Delta Pro, Bluetti AC300+B300 e Anker SOLIX F3800 usam LFP.',
           'A série Explorer Pro da Jackery historicamente usou NMC — útil para aplicações portáteis, mas menos ideal para uma unidade que fará ciclos diariamente em casa (verifique a química atual de cada modelo antes de comprar).',
@@ -3372,7 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'طاقة احتياطية منزلية دون ربط بالشبكة',
       'EcoFlow مقابل Bluetti مقابل Jackery',
     ],
-    leadAnswerBlock: '**بالنسبة للمشترين في الولايات المتحدة، فإن أوضح مسار لتخزين الطاقة الشمسية المنزلية في 2026 هو محطة طاقة محمولة أو بطارية منزلية قابلة للتوسعة — وليس طقم شرفة موصولاً بالشبكة، الذي يواجه تبايناً قانونياً بين الولايات ومتطلبات ربط بالشبكة وفق UL 1741 تختلف حسب شركة المرافق.** يتصدر EcoFlow Delta Pro وDelta Pro Ultra من حيث المواصفات الخام وسعة إدخال الطاقة الشمسية؛ ويتفوق مكدس Bluetti AC300+B300 في قابلية التوسعة بتقنية LFP والتسعير المعياري؛ ويهيمن Jackery على حجم مبيعات Amazon بخط Explorer المعتمد على NMC؛ وتقدّم وحدات Anker SOLIX المحمولة (F2000 وF3800) بديلاً قوياً من نوع LFP. الماركات الأربع جميعها متوفرة على نطاق واسع على Amazon ومن خلال القنوات المباشرة للعلامات التجارية في الولايات المتحدة — وتتغير الأسعار بشكل كبير بسبب التعرض لرسوم القسم 301 الجمركية، لذا تحقق من السعر الحالي بدلاً من الاعتماد على أي رقم منشور هنا.',
+    leadAnswerBlock: '**بالنسبة للمشترين في الولايات المتحدة، أوضح مسار لتخزين الطاقة الشمسية المنزلية في 2026 هو محطة طاقة محمولة أو بطارية منزلية قابلة للتوسعة، وليس طقم شرفة موصولاً بالشبكة تحكمه قواعد كل ولاية ومتطلبات UL 1741. تؤثر رسوم القسم 301 على الأسعار، فتحقق منها.**',
     quickAnswerTop: {
       ar: {
         question: 'ما البطارية المنزلية أو محطة الطاقة التي ينبغي أن يختارها المشتري الأمريكي للطاقة الاحتياطية الشمسية في 2026؟',
@@ -3419,7 +3426,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'نادراً ما يستخدم المشترون الأمريكيون أطقم الشرفات الموصولة للطاقة الشمسية — إذ لا يوجد في الولايات المتحدة إطار اتحادي لها، وتحدّ القواعد المتباينة بين الولايات إلى جانب متطلبات الربط بشبكة المرافق وفق UL 1741 من استخدامها القانوني (هذا افتراض قائم على الأدلة، وليس واقعاً سوقياً مقاساً).',
+          'نادراً ما يستخدم المشترون الأمريكيون أطقم الشرفات الموصولة للطاقة الشمسية (افتراض قائم على الأدلة، وليس واقعاً سوقياً مقاساً).',
+          'لا يوجد في الولايات المتحدة إطار اتحادي لها، وتحدّ القواعد المتباينة بين الولايات إلى جانب متطلبات الربط بشبكة المرافق وفق UL 1741 من استخدامها القانوني.',
           'مسار الإيرادات الأمريكي لعلامات الطاقة الشمسية للشرفات هو محطات الطاقة المحمولة وبطاريات المنازل القابلة للتوسعة — وحدات EcoFlow وBluetti وJackery وAnker SOLIX المحمولة — التي تقترن بسلاسة مع الألواح دون ربط بالشبكة.',
           'يُفضَّل بقوة استخدام كيمياء بطارية LFP (فوسفات حديد الليثيوم) على NMC للطاقة الاحتياطية المنزلية: عمر دورات أطول (~3,000–6,000 دورة مقابل ~500–1,000)، وأمان أعلى في درجات الحرارة المرتفعة، وتدهور أقل عند الشحن الجزئي — وتستخدم EcoFlow Delta Pro وBluetti AC300+B300 وAnker SOLIX F3800 جميعها كيمياء LFP.',
           'استخدمت سلسلة Jackery Explorer Pro تاريخياً كيمياء NMC — وهي مفيدة للتطبيقات المحمولة لكنها أقل مثالية لوحدة ستعمل بشكل يومي في المنزل (تحقق من الكيمياء الحالية لكل طراز قبل الشراء).',
@@ -3845,7 +3853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'home battery backup without grid tie',
       'ecoflow vs bluetti vs jackery',
     ],
-    leadAnswerBlock: '**미국 구매자에게 2026년 가정용 태양광 저장으로 가는 가장 명확한 길은 그리드 연결형 발코니 키트가 아니라 포터블 파워 스테이션 또는 확장 가능한 홈 배터리입니다. 발코니 키트는 주마다 제각각인 법적 환경과 유틸리티별로 다른 UL 1741 계통 연계 요건에 직면하기 때문입니다.** EcoFlow의 Delta Pro와 Delta Pro Ultra는 순수 사양과 태양광 입력 용량에서 앞서고, Bluetti의 AC300+B300 조합은 LFP 확장성과 모듈식 가격 책정에서 우위이며, Jackery는 NMC 기반 Explorer 라인으로 Amazon 판매량을 주도하고, Anker SOLIX 포터블 유닛(F2000과 F3800)은 강력한 LFP 대안을 제공합니다. 이 네 브랜드 모두 미국에서 Amazon과 브랜드 직판 채널을 통해 널리 판매됩니다. 다만 Section 301 관세 노출로 가격이 크게 변동하므로, 여기에 게시된 어떤 수치에도 의존하지 말고 현재 가격을 확인하십시오.',
+    leadAnswerBlock: '**미국 구매자에게 2026년 가정용 태양광 저장으로 가는 가장 명확한 길은 그리드 연결형 발코니 키트가 아니라 포터블 파워 스테이션 또는 확장 가능한 홈 배터리입니다. 키트는 주별 규정과 유틸리티별로 다른 UL 1741 요건을 따라야 합니다. Section 301 관세로 가격이 변동하니 현재 가격을 확인하세요.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 태양광 백업을 위해 미국 구매자는 어떤 홈 배터리 또는 파워 스테이션을 선택해야 합니까?',
@@ -3892,7 +3900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '미국 구매자는 태양광에 플러그인 발코니 키트를 거의 사용하지 않습니다. 미국에는 이를 위한 연방 제도가 없고, 주별 규정과 UL 1741 유틸리티 계통 연계 요건이 합법적 사용을 제한합니다(이는 측정된 시장 사실이 아니라 증거 기반 가정입니다).',
+          '미국 구매자는 태양광에 플러그인 발코니 키트를 거의 사용하지 않습니다(측정된 시장 사실이 아니라 증거 기반 가정입니다).',
+          '미국에는 이를 위한 연방 제도가 없고, 주별 규정과 UL 1741 유틸리티 계통 연계 요건이 합법적 사용을 제한합니다.',
           '발코니 태양광 브랜드의 미국 매출 경로는 포터블 파워 스테이션과 확장 가능한 홈 배터리입니다. EcoFlow, Bluetti, Jackery, Anker SOLIX 포터블 유닛은 그리드 계통 연계 없이 패널과 깔끔하게 결합됩니다.',
           'LFP(리튬인산철) 배터리 화학 방식은 홈 백업에서 NMC보다 크게 선호됩니다. 사이클 수명이 더 길고(약 3,000–6,000 사이클 대 약 500–1,000), 고온에서 더 안전하며, 부분 충전 상태에서 열화가 덜합니다. EcoFlow Delta Pro, Bluetti AC300+B300, Anker SOLIX F3800 모두 LFP를 사용합니다.',
           'Jackery의 Explorer Pro 시리즈는 역사적으로 NMC를 사용했습니다. 포터블 용도에는 유용하지만 집에서 매일 사이클을 도는 유닛에는 덜 이상적입니다(구매 전 모델별 현재 화학 방식을 확인하십시오).',
