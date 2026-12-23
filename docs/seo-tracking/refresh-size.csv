@@ -1509,3 +1509,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/power-local-llm/voicestudio-review,2734,4099,1678,313,61.4,11.4,62,cb93ca665,a6ff0baf4
 2026-12-23,batch4,/prompt-bites/best-ollama-models-4gb-vram,1696,2348,677,25,39.9,1.5,68,a2457752b,cf3e024b0
 2026-12-23,batch4,/power-local-llm/local-llm-chat-assistants-compared,1887,2267,536,156,28.4,8.3,47,9128941a2,8fc5f29a0
+2026-12-23,batch4,/power-local-llm/local-llm-images-video-compared,1700,2796,1344,248,79.1,14.6,29,0cebb6545,d55c2024b
