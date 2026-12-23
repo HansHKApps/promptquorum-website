@@ -22,15 +22,15 @@ const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([
 const iso = (t) => t.replace('مراجعة Browser Use: وكيل متصفح بالذكاء الاصطناعي مفتوح المصدر لـ Python', 'مراجعة وكيل المتصفح مفتوح المصدر Browser Use')
 
 const L = {
-  en: { hl: ['AI drives a real browser', 'Free MIT-licensed Python library', 'Local Ollama model possible'], price: 'Price', priceV: 'Free + paid cloud', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Python, CLI, cloud', footer: 'PromptQuorum Guide' },
-  de: { hl: ['KI steuert einen echten Browser', 'Kostenlose Python-Bibliothek, MIT', 'Lokales Ollama-Modell möglich'], price: 'Preis', priceV: 'Gratis + Cloud', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Python, CLI, Cloud', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Une IA pilote un vrai navigateur', 'Bibliothèque Python gratuite, MIT', 'Modèle Ollama local possible'], price: 'Prix', priceV: 'Gratuit + cloud', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Python, CLI, cloud', footer: 'Guide PromptQuorum' },
-  es: { hl: ['La IA maneja un navegador real', 'Biblioteca Python gratuita, MIT', 'Posible con Ollama local'], price: 'Precio', priceV: 'Gratis + nube', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Python, CLI, nube', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['AIが実際のブラウザを操作', '無料のMIT Pythonライブラリ', 'ローカルOllamaも利用可'], price: '価格', priceV: '無料＋有料クラウド', lic: 'ライセンス', licV: 'MIT', plat: '対応環境', platV: 'Python/CLI/クラウド', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['AI 操控真实浏览器', '免费 MIT 许可 Python 库', '可搭配本地 Ollama'], price: '价格', priceV: '免费＋付费云端', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Python/CLI/云端', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['A IA controla um navegador real', 'Biblioteca Python grátis, MIT', 'Possível com Ollama local'], price: 'Preço', priceV: 'Grátis + nuvem', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Python, CLI, nuvem', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['ذكاء اصطناعي يشغّل متصفحًا حقيقيًا', 'مكتبة Python مجانية برخصة MIT', 'ممكن مع Ollama محلي'], price: 'السعر', priceV: 'مجاني + سحابة', lic: 'الرخصة', licV: 'MIT', plat: 'المنصات', platV: 'Python وCLI وسحابة', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['AI가 실제 브라우저를 조작', '무료 MIT Python 라이브러리', '로컬 Ollama 사용 가능'], price: '가격', priceV: '무료 + 유료 클라우드', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Python, CLI, 클라우드', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['AI drives a real browser', 'MIT license per its README', 'README shows local Ollama'], price: 'Cloud', priceV: 'Pay as you go', lic: 'License', licV: 'MIT per README', plat: 'Platforms', platV: 'Python, CLI, cloud', footer: 'PromptQuorum Guide' },
+  de: { hl: ['KI steuert einen echten Browser', 'Lizenz MIT laut README', 'README zeigt lokales Ollama'], price: 'Cloud', priceV: 'Nach Nutzung', lic: 'Lizenz', licV: 'MIT laut README', plat: 'Plattformen', platV: 'Python, CLI, Cloud', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Une IA pilote un vrai navigateur', 'Licence MIT selon le README', 'Le README montre Ollama local'], price: 'Cloud', priceV: 'À l’usage', lic: 'Licence', licV: 'MIT selon le README', plat: 'Plateformes', platV: 'Python, CLI, cloud', footer: 'Guide PromptQuorum' },
+  es: { hl: ['La IA maneja un navegador real', 'Licencia MIT según el README', 'El README muestra Ollama local'], price: 'Nube', priceV: 'Pago por uso', lic: 'Licencia', licV: 'MIT según el README', plat: 'Plataformas', platV: 'Python, CLI, nube', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['AIが実際のブラウザを操作', 'READMEではMITライセンス', 'READMEにOllama例あり'], price: 'クラウド', priceV: '従量課金', lic: 'ライセンス', licV: 'READMEではMIT', plat: '対応環境', platV: 'Python/CLI/クラウド', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['AI 操控真实浏览器', '据README为MIT许可证', '据README可用Ollama'], price: '云端', priceV: '按用量付费', lic: '许可证', licV: '据README为MIT', plat: '支持平台', platV: 'Python/CLI/云端', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['A IA controla um navegador real', 'Licença MIT segundo o README', 'README mostra Ollama local'], price: 'Nuvem', priceV: 'Pagamento por uso', lic: 'Licença', licV: 'MIT segundo o README', plat: 'Plataformas', platV: 'Python, CLI, nuvem', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['ذكاء اصطناعي يشغّل متصفحًا حقيقيًا', 'رخصة MIT وفق README', 'README يعرض Ollama محليًا'], price: 'السحابة', priceV: 'بحسب الاستخدام', lic: 'الرخصة', licV: 'MIT وفق README', plat: 'المنصات', platV: 'Python وCLI وسحابة', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['AI가 실제 브라우저를 조작', 'README상 MIT 라이선스', 'README 로컬 Ollama'], price: '클라우드', priceV: '사용량 과금', lic: '라이선스', licV: 'README상 MIT', plat: '플랫폼', platV: 'Python, CLI, 클라우드', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
