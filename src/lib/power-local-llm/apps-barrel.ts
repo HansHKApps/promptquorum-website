@@ -562,6 +562,12 @@ import { app as app_moltis } from './apps/moltis'
 import { app as app_deeix_chat } from './apps/deeix-chat'
 import { app as app_octop } from './apps/octop'
 import { app as app_bitterbot } from './apps/bitterbot'
+import { app as app_zeroclaw } from './apps/zeroclaw'
+import { app as app_olares } from './apps/olares'
+import { app as app_onlyoffice_docs } from './apps/onlyoffice-docs'
+import { app as app_agenvoy } from './apps/agenvoy'
+import { app as app_laya } from './apps/laya'
+import { app as app_super_agent_party } from './apps/super-agent-party'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1114,6 +1120,12 @@ export const localAiApps: ToolRecord[] = [
   app_deeix_chat,
   app_octop,
   app_bitterbot,
+  app_zeroclaw,
+  app_olares,
+  app_onlyoffice_docs,
+  app_agenvoy,
+  app_laya,
+  app_super_agent_party,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

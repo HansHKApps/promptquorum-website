@@ -1,0 +1,332 @@
+
+## 2026-12-23 (vs origin/main)
+- Newer and Larger Models on a CPU
+- **Among the five models compared here, Phi-4 Mini (3.8B, Q4_K_M) is the best all-round CPU-only pick in 2026: an estimated 15–25 tok/s on dual-channel RAM from a 2.5 GB file.** The table lists the five models by file size, RAM need and estimated speed. Speeds are PromptQuorum\'s own estimates, deriv
+- Which Newer and Larger Models Can a CPU Handle?
+- **Beyond the five dense models above, Ollama lists newer small models and mixture-of-experts (MoE) models with files of about 3 to 19 GB, but PromptQuorum has not estimated or measured their CPU speed.** Qwen3.5 4B (3.3–4.0 GB, 256K context) and Gemma 4 E4B (6.6 GB in the `e4b-it-q4_K_M` tag, 128K c
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- Small, effective-parameter
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- 30.5B total / 3.3B active
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- 25.2B total / 3.8B active
+- **CPU inference is typically 5–10× slower than a discrete GPU or more, because the GPU has 7–20× the memory bandwidth: dual-channel DDR4-3200 delivers 51.2 GB/s, an RTX 3060 12 GB 360 GB/s and an RTX 4090 1,008 GB/s.** The table applies the bandwidth rule (ceiling = bandwidth ÷ file size) to the 2.5
+- **Rule of thumb: model file size + about 500 MB overhead = minimum RAM, plus more for a long context.** A 2.0 GB file needs roughly 2.5–3 GB of free system RAM. File sizes are the Ollama downloads listed on ollama.com (read on 23 December 2026); context lengths are the maximums Ollama lists, while O
+- **Watch reasoning output** — models that the Ollama library marks as thinking models (DeepSeek-R1, Qwen3, Qwen3.5) can spend many tokens on a reasoning trace before the answer, and at CPU speed each token adds waiting time. Ollama\'s API accepts `"think": false` to request no thinking; a model that 
+- **Check the speed after several minutes on a laptop** — laptops and small PCs can slow down when heat builds up, so a first answer can be faster than a long session. A Korean llama.cpp tuning guide on tilnote.io (read on 23 December 2026) lists thermal throttling as a cause and suggests judging a se
+- Quality drops quickly below about 2B parameters. Llama 3.2 3B (2.0 GB file) and Phi-4 Mini (3.8B, 2.5 GB) are the smallest picks in this guide and give usable chat on 8 GB RAM. For even smaller files, see the [fastest local LLMs for low-end PCs](/local-llms/fastest-local-llms-low-end-pcs) guide. On 
+- Can a CPU run a mixture-of-experts model such as Qwen3 30B-A3B or gpt-oss 20B?
+- Yes, if the whole file fits in RAM. Ollama lists qwen3:30b at 19 GB (a 30.5B-parameter MoE model with 3.3B activated per token, according to Qwen\'s model card) and gpt-oss:20b at 14 GB, which Ollama says can run on systems with as little as 16 GB of memory. Because each token reads only the active 
+- Do reasoning models such as DeepSeek-R1 or Qwen3 run well on a CPU?
+- They can be slow in practice. Ollama marks DeepSeek-R1, Qwen3 and Qwen3.5 as thinking models, so they may generate a reasoning trace before the answer, and at CPU speeds those extra tokens add waiting time. A Japanese test on a Core i3-14100T with 7.4 GB of RAM (Qiita, 20 March 2026) reported 300-se
+- [Best Ollama Models for CPU Only](/prompt-bites/best-ollama-models-cpu-only) — a short guide to small models on a CPU.
+- [Ollama library: qwen3.5 — tags from 0.8B to 122B, 4B file 3.3–4.0 GB, 256K context, thinking model](https://ollama.com/library/qwen3.5)
+- [Ollama library: gpt-oss — 20b file 14 GB, MoE weights in MXFP4, runs on 16 GB of memory](https://ollama.com/library/gpt-oss)
+- [Ollama library: gemma4 tags — e2b-it-q4_K_M 4.6 GB, e4b-it-q4_K_M 6.6 GB, 26b with 3.8B active](https://ollama.com/library/gemma4/tags)
+- [Ollama documentation: thinking — the think setting](https://docs.ollama.com/capabilities/thinking)
+- [Qwen3-30B-A3B model card — 30.5B total, 3.3B activated, 8 of 128 experts](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Mixtral of Experts paper — 47B parameters, 13B active per token](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — eight local LLMs tested without a GPU on an Intel i5 laptop (third-party test)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp (cloud.config Tech Blog) — llama.cpp test on a laptop without a GPU, in Japanese (third-party test)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — five small models on a CPU-only Core i3, in Japanese (third-party test)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — llama.cpp performance tuning chapter, in Korean (third-party guide)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026 (third-party guide)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- Quality drops quickly below about 2B parameters. Llama 3.2 3B (2.0 GB file) and Phi-4 Mini (3.8B, 2.5 GB) are the smallest picks in this guide and give usable chat on 8 GB RAM. For even smaller files, see the [fastest local LLMs for low-end PCs](/local-llms/fastest-local-llms-low-end-pcs) guide. On 
+- Can a CPU run a mixture-of-experts model such as Qwen3 30B-A3B or gpt-oss 20B?
+- Yes, if the whole file fits in RAM. Ollama lists qwen3:30b at 19 GB (a 30.5B-parameter MoE model with 3.3B activated per token, according to Qwen\'s model card) and gpt-oss:20b at 14 GB, which Ollama says can run on systems with as little as 16 GB of memory. Because each token reads only the active 
+- Do reasoning models such as DeepSeek-R1 or Qwen3 run well on a CPU?
+- They can be slow in practice. Ollama marks DeepSeek-R1, Qwen3 and Qwen3.5 as thinking models, so they may generate a reasoning trace before the answer, and at CPU speeds those extra tokens add waiting time. A Japanese test on a Core i3-14100T with 7.4 GB of RAM (Qiita, 20 March 2026) reported 300-se
+- Modelos más nuevos y grandes en CPU
+- **Entre los cinco modelos comparados aquí, Phi-4 Mini (3,8B, Q4_K_M) es la mejor opción general solo CPU en 2026: unos 15–25 tok/s estimados con RAM de doble canal a partir de un archivo de 2,5 GB.** La tabla lista los cinco modelos por tamaño de archivo, RAM necesaria y velocidad estimada. Las velo
+- ¿Qué modelos más nuevos y más grandes puede manejar una CPU?
+- **Además de los cinco modelos densos de arriba, Ollama lista modelos pequeños más nuevos y modelos de mezcla de expertos (MoE) con archivos de unos 3 a 19 GB, pero PromptQuorum no ha estimado ni medido su velocidad en CPU.** Qwen3.5 4B (3,3–4,0 GB, contexto de 256K) y Gemma 4 E4B (6,6 GB en la etiqu
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- Pequeño, etiqueta thinking
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- Pequeño, parámetros efectivos
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- 30,5B total / 3,3B activos
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- 25,2B total / 3,8B activos
+- **La inferencia en CPU suele ser 5–10× más lenta que en una GPU dedicada, o más, porque la GPU tiene 7–20× el ancho de banda de memoria: DDR4-3200 de doble canal ofrece 51,2 GB/s, una RTX 3060 de 12 GB 360 GB/s y una RTX 4090 1.008 GB/s.** La tabla aplica la regla del ancho de banda (techo = ancho d
+- **Regla general: tamaño del archivo del modelo + unos 500 MB de sobrecarga = RAM mínima, y más si el contexto es largo.** Un archivo de 2,0 GB necesita aproximadamente 2,5–3 GB de RAM del sistema libre. Los tamaños de archivo son las descargas de Ollama que figuran en ollama.com (leído el 23 de dici
+- **Vigila la salida de razonamiento** — los modelos que la biblioteca de Ollama marca como modelos con razonamiento (thinking), como DeepSeek-R1, Qwen3 y Qwen3.5, pueden gastar muchos tokens en una cadena de razonamiento antes de la respuesta, y a la velocidad de una CPU cada token añade espera. La A
+- **Comprueba la velocidad pasados unos minutos en una laptop** — las laptops y los PC pequeños pueden ir más lentos cuando se acumula calor, así que una primera respuesta puede ser más rápida que una sesión larga. Una guía coreana de ajuste de llama.cpp en tilnote.io (leído el 23 de diciembre de 2026
+- La calidad cae rápido por debajo de unos 2B de parámetros. Llama 3.2 3B (archivo de 2,0 GB) y Phi-4 Mini (3,8B, 2,5 GB) son las opciones más pequeñas de esta guía y ofrecen un chat usable con 8 GB de RAM. Para archivos aún más pequeños, consulta la guía de [LLM locales más rápidos para PC de gama ba
+- ¿Puede una CPU ejecutar un modelo de mezcla de expertos como Qwen3 30B-A3B o gpt-oss 20B?
+- Sí, si el archivo completo cabe en la RAM. Ollama lista qwen3:30b con 19 GB (un modelo MoE de 30,5B parámetros con 3,3B activados por token, según la ficha del modelo de Qwen) y gpt-oss:20b con 14 GB, que según Ollama puede funcionar en sistemas con tan solo 16 GB de memoria. Como cada token lee sol
+- ¿Funcionan bien en CPU los modelos de razonamiento como DeepSeek-R1 o Qwen3?
+- En la práctica pueden ser lentos. Ollama marca DeepSeek-R1, Qwen3 y Qwen3.5 como modelos con razonamiento (thinking), así que pueden generar una cadena de razonamiento antes de la respuesta, y a la velocidad de una CPU esos tokens adicionales alargan la espera. Una prueba japonesa en un Core i3-1410
+- [Mejores modelos de Ollama solo para CPU](/es/prompt-bites/best-ollama-models-cpu-only) — una guía breve sobre modelos pequeños en CPU.
+- [Biblioteca de Ollama: qwen3.5 — etiquetas de 0,8B a 122B, archivo de 4B de 3,3–4,0 GB, contexto de 256K, modelo con razonamiento](https://ollama.com/library/qwen3.5)
+- [Biblioteca de Ollama: gpt-oss — archivo 20b de 14 GB, pesos MoE en MXFP4, funciona con 16 GB de memoria](https://ollama.com/library/gpt-oss)
+- [Biblioteca de Ollama: etiquetas de gemma4 — e2b-it-q4_K_M 4,6 GB, e4b-it-q4_K_M 6,6 GB, 26b con 3,8B activos](https://ollama.com/library/gemma4/tags)
+- [Documentación de Ollama: thinking — el ajuste think](https://docs.ollama.com/capabilities/thinking)
+- [Ficha del modelo Qwen3-30B-A3B — 30,5B en total, 3,3B activados, 8 de 128 expertos](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Artículo de Mixtral of Experts — 47B parámetros, 13B activos por token](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — ocho LLM locales probados sin GPU en una laptop Intel i5 (prueba de terceros, en inglés)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp (cloud.config Tech Blog) — prueba de llama.cpp en una laptop sin GPU, en japonés (prueba de terceros)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — cinco modelos pequeños en un Core i3 solo CPU, en japonés (prueba de terceros)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — capítulo sobre ajuste de rendimiento de llama.cpp, en coreano (guía de terceros)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026 (guía de terceros, en inglés)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- La calidad cae rápido por debajo de unos 2B de parámetros. Llama 3.2 3B (archivo de 2,0 GB) y Phi-4 Mini (3,8B, 2,5 GB) son las opciones más pequeñas de esta guía y ofrecen un chat usable con 8 GB de RAM. Para archivos aún más pequeños, consulta la guía de [LLM locales más rápidos para PC de gama ba
+- ¿Puede una CPU ejecutar un modelo de mezcla de expertos como Qwen3 30B-A3B o gpt-oss 20B?
+- Sí, si el archivo completo cabe en la RAM. Ollama lista qwen3:30b con 19 GB (un modelo MoE de 30,5B parámetros con 3,3B activados por token, según la ficha del modelo de Qwen) y gpt-oss:20b con 14 GB, que según Ollama puede funcionar en sistemas con tan solo 16 GB de memoria. Como cada token lee sol
+- ¿Funcionan bien en CPU los modelos de razonamiento como DeepSeek-R1 o Qwen3?
+- En la práctica pueden ser lentos. Ollama marca DeepSeek-R1, Qwen3 y Qwen3.5 como modelos con razonamiento (thinking), así que pueden generar una cadena de razonamiento antes de la respuesta, y a la velocidad de una CPU esos tokens adicionales alargan la espera. Una prueba japonesa en un Core i3-1410
+- **من بين النماذج الخمسة المقارَنة هنا، يُعد Phi-4 Mini (3.8B، Q4_K_M) الخيار العام الأفضل على CPU فقط في 2026: سرعة مقدّرة 15–25 tok/s على ذاكرة ثنائية القناة من ملف حجمه 2.5 GB.** يعرض الجدول النماذج الخمسة بحسب حجم الملف والحاجة إلى RAM والسرعة المقدّرة. السرعات تقديرات خاصة بـ PromptQuorum مشتقة 
+- ما النماذج الأحدث والأكبر التي يمكن لـ CPU التعامل معها؟
+- **إلى جانب النماذج الكثيفة الخمسة أعلاه، تعرض Ollama نماذج صغيرة أحدث ونماذج مزيج الخبراء (MoE) بملفات يتراوح حجمها بين نحو 3 و19 GB، لكن PromptQuorum لم تقدّر سرعتها على CPU ولم تقِسها.** يُعد Qwen3.5 4B (3.3–4.0 GB، سياق 256K) وGemma 4 E4B (6.6 GB في الوسم `e4b-it-q4_K_M`، سياق 128K) خيارين صغيرين
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- **الاستدلال على CPU عادةً أبطأ بمقدار 5–10× أو أكثر من GPU منفصل، لأن GPU يملك عرض نطاق ترددي أكبر بمقدار 7–20×: تقدّم DDR4-3200 ثنائية القناة 51.2 GB/s، وبطاقة RTX 3060 12 GB تقدّم 360 GB/s، وبطاقة RTX 4090 تقدّم 1,008 GB/s.** يطبّق الجدول قاعدة عرض النطاق (الحد الأقصى = عرض النطاق ÷ حجم الملف) على
+- **القاعدة العامة: حجم ملف النموذج + نحو 500 MB عبء = الحد الأدنى من RAM، ويزيد ذلك مع السياق الطويل.** يحتاج ملف بحجم 2.0 GB إلى نحو 2.5–3 GB من ذاكرة النظام الحرة. أحجام الملفات هي تنزيلات Ollama المدرجة على ollama.com (قُرئت في 23 ديسمبر 2026)؛ وأطوال السياق هي القيم القصوى التي يدرجها Ollama، بين
+- **انتبه لمخرجات الاستدلال** — قد تستهلك النماذج التي تصنّفها مكتبة Ollama على أنها نماذج تفكير (thinking)، مثل DeepSeek-R1 وQwen3 وQwen3.5، توكنات كثيرة في سلسلة استدلال قبل الإجابة، وبسرعة CPU يضيف كل توكن وقت انتظار. تقبل واجهة Ollama البرمجية `"think": false` لطلب عدم التفكير؛ والنموذج الذي لا يم
+- **تحقق من السرعة بعد بضع دقائق على الحاسوب المحمول** — قد تبطؤ الحواسيب المحمولة والأجهزة الصغيرة عند تراكم الحرارة، فقد تكون الإجابة الأولى أسرع من جلسة طويلة. ويذكر دليل كوري لضبط llama.cpp على tilnote.io (قُرئ في 23 ديسمبر 2026) الاختناق الحراري سببًا، ويقترح الحكم على أي إعداد بمدى احتفاظه بسرعت
+- تنخفض الجودة بسرعة دون نحو 2B معامل. يُعد Llama 3.2 3B (ملف 2.0 GB) وPhi-4 Mini (3.8B، 2.5 GB) أصغر خيارات هذا الدليل، ويقدّمان دردشة صالحة للاستخدام على ذاكرة 8 GB. وللاطلاع على ملفات أصغر، راجع دليل [أسرع نماذج LLM المحلية للأجهزة منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs). ع
+- هل يمكن لـ CPU تشغيل نموذج مزيج الخبراء مثل Qwen3 30B-A3B أو gpt-oss 20B؟
+- نعم، إذا اتسع الملف كله في RAM. تدرج Ollama النموذج qwen3:30b بحجم 19 GB (نموذج MoE بـ 30.5B معامل منها 3.3B مفعّلة لكل توكن بحسب بطاقة نموذج Qwen) والنموذج gpt-oss:20b بحجم 14 GB، وتقول Ollama إنه يمكن تشغيله على أنظمة بذاكرة 16 GB فقط. وبما أن كل توكن يقرأ الخبراء النشطين فقط، فقد يكون سقف عرض الن
+- هل تعمل نماذج الاستدلال مثل DeepSeek-R1 أو Qwen3 جيدًا على CPU؟
+- قد تكون بطيئة عمليًا. تصنّف Ollama نماذج DeepSeek-R1 وQwen3 وQwen3.5 على أنها نماذج تفكير (thinking)، فقد تولّد سلسلة استدلال قبل الإجابة، وبسرعة CPU تطيل هذه التوكنات الإضافية وقت الانتظار. وأفاد اختبار ياباني على Core i3-14100T بذاكرة 7.4 GB (Qiita، 20 مارس 2026) بانتهاء مهلة 300 ثانية في عدة طلبا
+- [أفضل نماذج Ollama لـ CPU فقط](/ar/prompt-bites/best-ollama-models-cpu-only) — دليل قصير عن النماذج الصغيرة على CPU.
+- [مكتبة Ollama: qwen3.5 — وسوم من 0.8B إلى 122B، ملف 4B بحجم 3.3–4.0 GB، سياق 256K، نموذج تفكير](https://ollama.com/library/qwen3.5)
+- [مكتبة Ollama: gpt-oss — ملف 20b بحجم 14 GB، أوزان MoE بصيغة MXFP4، يعمل بذاكرة 16 GB](https://ollama.com/library/gpt-oss)
+- [مكتبة Ollama: وسوم gemma4 — e2b-it-q4_K_M بحجم 4.6 GB، e4b-it-q4_K_M بحجم 6.6 GB، و26b بـ 3.8B نشطة](https://ollama.com/library/gemma4/tags)
+- [توثيق Ollama: التفكير (thinking) — إعداد think](https://docs.ollama.com/capabilities/thinking)
+- [بطاقة نموذج Qwen3-30B-A3B — إجمالي 30.5B، مفعّل 3.3B، 8 خبراء من 128](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [ورقة Mixtral of Experts — 47B معامل، 13B نشطة لكل توكن](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — اختبار ثمانية نماذج LLM محلية بلا GPU على حاسوب محمول Intel i5 (اختبار طرف ثالث، بالإنجليزية)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp (cloud.config Tech Blog) — اختبار llama.cpp على حاسوب محمول بلا GPU، باليابانية (اختبار طرف ثالث)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — خمسة نماذج صغيرة على Core i3 بـ CPU فقط، باليابانية (اختبار طرف ثالث)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — فصل ضبط أداء llama.cpp، بالكورية (دليل طرف ثالث)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026 (دليل طرف ثالث، بالإنجليزية)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- تنخفض الجودة بسرعة دون نحو 2B معامل. يُعد Llama 3.2 3B (ملف 2.0 GB) وPhi-4 Mini (3.8B، 2.5 GB) أصغر خيارات هذا الدليل، ويقدّمان دردشة صالحة للاستخدام على ذاكرة 8 GB. وللاطلاع على ملفات أصغر، راجع دليل [أسرع نماذج LLM المحلية للأجهزة منخفضة المواصفات](/ar/local-llms/fastest-local-llms-low-end-pcs). ع
+- هل يمكن لـ CPU تشغيل نموذج مزيج الخبراء مثل Qwen3 30B-A3B أو gpt-oss 20B؟
+- نعم، إذا اتسع الملف كله في RAM. تدرج Ollama النموذج qwen3:30b بحجم 19 GB (نموذج MoE بـ 30.5B معامل منها 3.3B مفعّلة لكل توكن بحسب بطاقة نموذج Qwen) والنموذج gpt-oss:20b بحجم 14 GB، وتقول Ollama إنه يمكن تشغيله على أنظمة بذاكرة 16 GB فقط. وبما أن كل توكن يقرأ الخبراء النشطين فقط، فقد يكون سقف عرض الن
+- هل تعمل نماذج الاستدلال مثل DeepSeek-R1 أو Qwen3 جيدًا على CPU؟
+- قد تكون بطيئة عمليًا. تصنّف Ollama نماذج DeepSeek-R1 وQwen3 وQwen3.5 على أنها نماذج تفكير (thinking)، فقد تولّد سلسلة استدلال قبل الإجابة، وبسرعة CPU تطيل هذه التوكنات الإضافية وقت الانتظار. وأفاد اختبار ياباني على Core i3-14100T بذاكرة 7.4 GB (Qiita، 20 مارس 2026) بانتهاء مهلة 300 ثانية في عدة طلبا
+- Modelos mais novos e maiores na CPU
+- **Entre os cinco modelos comparados aqui, o Phi-4 Mini (3,8B, Q4_K_M) é a melhor escolha geral só com CPU em 2026: cerca de 15–25 tok/s estimados em RAM dual-channel, a partir de um arquivo de 2,5 GB.** A tabela lista os cinco modelos por tamanho de arquivo, RAM necessária e velocidade estimada. As 
+- Quais Modelos Mais Novos e Maiores uma CPU Consegue Rodar?
+- **Além dos cinco modelos densos acima, o Ollama lista modelos pequenos mais novos e modelos de mistura de especialistas (MoE) com arquivos de cerca de 3 a 19 GB, mas a PromptQuorum não estimou nem mediu a velocidade deles na CPU.** O Qwen3.5 4B (3,3–4,0 GB, contexto de 256K) e o Gemma 4 E4B (6,6 GB 
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- Pequeno, parâmetros efetivos
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- 30,5B total / 3,3B ativos
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- 25,2B total / 3,8B ativos
+- **A inferência na CPU costuma ser 5–10× mais lenta que numa GPU dedicada ou mais, porque a GPU tem 7–20× a largura de banda de memória: DDR4-3200 dual-channel entrega 51,2 GB/s, uma RTX 3060 12 GB entrega 360 GB/s e uma RTX 4090 entrega 1.008 GB/s.** A tabela aplica a regra da largura de banda (teto
+- **Regra prática: tamanho do arquivo do modelo + cerca de 500 MB de overhead = RAM mínima, mais um pouco para um contexto longo.** Um arquivo de 2,0 GB precisa de aproximadamente 2,5–3 GB de RAM livre do sistema. Os tamanhos de arquivo são os downloads do Ollama listados em ollama.com (lido em 23 de 
+- **Fique de olho na saída de raciocínio** — modelos que a biblioteca do Ollama marca como modelos com raciocínio (thinking), como DeepSeek-R1, Qwen3 e Qwen3.5, podem gastar muitos tokens em uma cadeia de raciocínio antes da resposta, e na velocidade de uma CPU cada token aumenta a espera. A API do Ol
+- **Confira a velocidade depois de alguns minutos em um notebook** — notebooks e PCs pequenos podem ficar mais lentos quando o calor se acumula, então a primeira resposta pode ser mais rápida que uma sessão longa. Um guia coreano de ajuste do llama.cpp no tilnote.io (lido em 23 de dezembro de 2026) ci
+- A qualidade cai rápido abaixo de cerca de 2B de parâmetros. O Llama 3.2 3B (arquivo de 2,0 GB) e o Phi-4 Mini (3,8B, 2,5 GB) são as menores escolhas deste guia e dão um chat utilizável com 8 GB de RAM. Para arquivos ainda menores, veja o guia de [LLMs locais mais rápidos para PCs básicos](/pt/local-
+- Uma CPU consegue rodar um modelo de mistura de especialistas como o Qwen3 30B-A3B ou o gpt-oss 20B?
+- Sim, se o arquivo inteiro couber na RAM. O Ollama lista o qwen3:30b com 19 GB (um modelo MoE de 30,5B parâmetros com 3,3B ativados por token, segundo a ficha do modelo da Qwen) e o gpt-oss:20b com 14 GB, que, segundo o Ollama, pode rodar em sistemas com apenas 16 GB de memória. Como cada token lê só
+- Modelos de raciocínio como o DeepSeek-R1 ou o Qwen3 rodam bem em CPU?
+- Na prática, podem ser lentos. O Ollama marca DeepSeek-R1, Qwen3 e Qwen3.5 como modelos com raciocínio (thinking), então eles podem gerar uma cadeia de raciocínio antes da resposta, e na velocidade de uma CPU esses tokens extras aumentam a espera. Um teste japonês em um Core i3-14100T com 7,4 GB de R
+- [Melhores Modelos do Ollama Só com CPU](/pt/prompt-bites/best-ollama-models-cpu-only) — um guia curto sobre modelos pequenos na CPU.
+- [Biblioteca do Ollama: qwen3.5 — tags de 0,8B a 122B, arquivo de 4B com 3,3–4,0 GB, contexto de 256K, modelo com raciocínio](https://ollama.com/library/qwen3.5)
+- [Biblioteca do Ollama: gpt-oss — arquivo 20b de 14 GB, pesos MoE em MXFP4, roda com 16 GB de memória](https://ollama.com/library/gpt-oss)
+- [Biblioteca do Ollama: tags do gemma4 — e2b-it-q4_K_M 4,6 GB, e4b-it-q4_K_M 6,6 GB, 26b com 3,8B ativos](https://ollama.com/library/gemma4/tags)
+- [Documentação do Ollama: thinking — a configuração think](https://docs.ollama.com/capabilities/thinking)
+- [Ficha do modelo Qwen3-30B-A3B — 30,5B no total, 3,3B ativados, 8 de 128 especialistas](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Artigo Mixtral of Experts — 47B parâmetros, 13B ativos por token](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — oito LLMs locais testados sem GPU em um notebook Intel i5 (teste de terceiros, em inglês)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp (cloud.config Tech Blog) — teste do llama.cpp em um notebook sem GPU, em japonês (teste de terceiros)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — cinco modelos pequenos em um Core i3 só com CPU, em japonês (teste de terceiros)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — capítulo sobre ajuste de desempenho do llama.cpp, em coreano (guia de terceiros)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026 (guia de terceiros, em inglês)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- A qualidade cai rápido abaixo de cerca de 2B de parâmetros. O Llama 3.2 3B (arquivo de 2,0 GB) e o Phi-4 Mini (3,8B, 2,5 GB) são as menores escolhas deste guia e dão um chat utilizável com 8 GB de RAM. Para arquivos ainda menores, veja o guia de [LLMs locais mais rápidos para PCs básicos](/pt/local-
+- Uma CPU consegue rodar um modelo de mistura de especialistas como o Qwen3 30B-A3B ou o gpt-oss 20B?
+- Sim, se o arquivo inteiro couber na RAM. O Ollama lista o qwen3:30b com 19 GB (um modelo MoE de 30,5B parâmetros com 3,3B ativados por token, segundo a ficha do modelo da Qwen) e o gpt-oss:20b com 14 GB, que, segundo o Ollama, pode rodar em sistemas com apenas 16 GB de memória. Como cada token lê só
+- Modelos de raciocínio como o DeepSeek-R1 ou o Qwen3 rodam bem em CPU?
+- Na prática, podem ser lentos. O Ollama marca DeepSeek-R1, Qwen3 e Qwen3.5 como modelos com raciocínio (thinking), então eles podem gerar uma cadeia de raciocínio antes da resposta, e na velocidade de uma CPU esses tokens extras aumentam a espera. Um teste japonês em um Core i3-14100T com 7,4 GB de R
+- Neuere und größere Modelle auf der CPU
+- **Unter den fünf hier verglichenen Modellen ist Phi-4 Mini (3,8B, Q4_K_M) 2026 die beste Allround-Wahl für reinen CPU-Betrieb: geschätzt 15–25 Tok/s bei Dual-Channel-RAM aus einer 2,5 GB großen Datei.** Die Tabelle listet die fünf Modelle nach Dateigröße, RAM-Bedarf und geschätzter Geschwindigkeit. 
+- Welche neueren und größeren Modelle schafft eine CPU?
+- **Über die fünf dichten Modelle oben hinaus listet Ollama neuere kleine Modelle und Mixture-of-Experts-Modelle (MoE) mit Dateien von etwa 3 bis 19 GB, doch PromptQuorum hat deren CPU-Geschwindigkeit weder geschätzt noch gemessen.** Qwen3.5 4B (3,3–4,0 GB, 256K Kontext) und Gemma 4 E4B (6,6 GB im Tag
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- Klein, effektive Parameter
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- 30,5B gesamt / 3,3B aktiv
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- 25,2B gesamt / 3,8B aktiv
+- **CPU-Inferenz ist typischerweise 5–10-mal langsamer als eine dedizierte GPU oder mehr, weil die GPU die 7–20-fache Speicherbandbreite hat: Dual-Channel-DDR4-3200 liefert 51,2 GB/s, eine RTX 3060 12 GB 360 GB/s und eine RTX 4090 1.008 GB/s.** Die Tabelle wendet die Bandbreitenregel (Obergrenze = Ban
+- **Faustregel: Modelldateigröße + etwa 500 MB Overhead = minimaler RAM, plus mehr bei langem Kontext.** Eine 2,0 GB große Datei braucht grob 2,5–3 GB freien Arbeitsspeicher. Die Dateigrößen sind die auf ollama.com aufgeführten Ollama-Downloads (gelesen am 23. Dezember 2026); die Kontextlängen sind di
+- **Reasoning-Ausgabe beachten** — Modelle, die die Ollama-Bibliothek als Thinking-Modelle kennzeichnet (DeepSeek-R1, Qwen3, Qwen3.5), können vor der Antwort viele Token für eine Gedankenkette verbrauchen, und bei CPU-Tempo kostet jedes Token Wartezeit. Die Ollama-API akzeptiert `"think": false`, um k
+- **Auf dem Laptop die Geschwindigkeit nach einigen Minuten prüfen** — Laptops und kleine PCs können langsamer werden, wenn sich Wärme staut, daher kann die erste Antwort schneller kommen als eine lange Sitzung. Ein koreanischer llama.cpp-Tuning-Leitfaden auf tilnote.io (gelesen am 23. Dezember 2026) 
+- Unterhalb von etwa 2B Parametern sinkt die Qualität schnell. Llama 3.2 3B (2,0 GB Datei) und Phi-4 Mini (3,8B, 2,5 GB) sind die kleinsten Empfehlungen in diesem Leitfaden und liefern brauchbaren Chat mit 8 GB RAM. Für noch kleinere Dateien siehe den Leitfaden zu den [schnellsten lokalen LLMs für Low
+- Kann eine CPU ein Mixture-of-Experts-Modell wie Qwen3 30B-A3B oder gpt-oss 20B ausführen?
+- Ja, wenn die ganze Datei in den RAM passt. Ollama listet qwen3:30b mit 19 GB (ein MoE-Modell mit 30,5B Parametern, von denen laut Modellkarte von Qwen 3,3B pro Token aktiviert werden) und gpt-oss:20b mit 14 GB, das laut Ollama auf Systemen mit nur 16 GB Speicher laufen kann. Weil jedes Token nur die
+- Laufen Reasoning-Modelle wie DeepSeek-R1 oder Qwen3 gut auf einer CPU?
+- In der Praxis können sie langsam sein. Ollama kennzeichnet DeepSeek-R1, Qwen3 und Qwen3.5 als Thinking-Modelle, sie können also vor der Antwort eine Gedankenkette erzeugen, und bei CPU-Tempo verlängern diese zusätzlichen Token die Wartezeit. Ein japanischer Test auf einem Core i3-14100T mit 7,4 GB R
+- [Beste Ollama-Modelle nur für die CPU](/de/prompt-bites/best-ollama-models-cpu-only) — ein Kurzleitfaden zu kleinen Modellen auf der CPU.
+- [Ollama-Bibliothek: qwen3.5 — Tags von 0,8B bis 122B, 4B-Datei 3,3–4,0 GB, 256K Kontext, Thinking-Modell](https://ollama.com/library/qwen3.5)
+- [Ollama-Bibliothek: gpt-oss — 20b-Datei 14 GB, MoE-Gewichte in MXFP4, läuft mit 16 GB Speicher](https://ollama.com/library/gpt-oss)
+- [Ollama-Bibliothek: gemma4-Tags — e2b-it-q4_K_M 4,6 GB, e4b-it-q4_K_M 6,6 GB, 26b mit 3,8B aktiv](https://ollama.com/library/gemma4/tags)
+- [Ollama-Dokumentation: Thinking — die Einstellung think](https://docs.ollama.com/capabilities/thinking)
+- [Modellkarte Qwen3-30B-A3B — 30,5B gesamt, 3,3B aktiviert, 8 von 128 Experten](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Mixtral-of-Experts-Paper — 47B Parameter, 13B pro Token aktiv](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — acht lokale LLMs ohne GPU auf einem Intel-i5-Laptop getestet (Drittanbieter-Test, Englisch)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp (cloud.config Tech Blog) — llama.cpp-Test auf einem Laptop ohne GPU, Japanisch (Drittanbieter-Test)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — fünf kleine Modelle auf einer reinen CPU (Core i3), Japanisch (Drittanbieter-Test)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — Kapitel zum llama.cpp-Tuning, Koreanisch (Drittanbieter-Leitfaden)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026 (Drittanbieter-Leitfaden, Englisch)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- Unterhalb von etwa 2B Parametern sinkt die Qualität schnell. Llama 3.2 3B (2,0 GB Datei) und Phi-4 Mini (3,8B, 2,5 GB) sind die kleinsten Empfehlungen in diesem Leitfaden und liefern brauchbaren Chat mit 8 GB RAM. Für noch kleinere Dateien siehe den Leitfaden zu den [schnellsten lokalen LLMs für Low
+- Kann eine CPU ein Mixture-of-Experts-Modell wie Qwen3 30B-A3B oder gpt-oss 20B ausführen?
+- Ja, wenn die ganze Datei in den RAM passt. Ollama listet qwen3:30b mit 19 GB (ein MoE-Modell mit 30,5B Parametern, von denen laut Modellkarte von Qwen 3,3B pro Token aktiviert werden) und gpt-oss:20b mit 14 GB, das laut Ollama auf Systemen mit nur 16 GB Speicher laufen kann. Weil jedes Token nur die
+- Laufen Reasoning-Modelle wie DeepSeek-R1 oder Qwen3 gut auf einer CPU?
+- In der Praxis können sie langsam sein. Ollama kennzeichnet DeepSeek-R1, Qwen3 und Qwen3.5 als Thinking-Modelle, sie können also vor der Antwort eine Gedankenkette erzeugen, und bei CPU-Tempo verlängern diese zusätzlichen Token die Wartezeit. Ein japanischer Test auf einem Core i3-14100T mit 7,4 GB R
+- Modèles plus récents et plus grands sur CPU
+- **Parmi les cinq modèles comparés ici, Phi-4 Mini (3,8B, Q4_K_M) est le meilleur choix polyvalent sur CPU seul en 2026 : environ 15–25 tok/s estimés avec une RAM double canal, pour un fichier de 2,5 GB.** Le tableau classe les cinq modèles par taille de fichier, RAM requise et vitesse estimée. Les v
+- Quels modèles plus récents et plus grands un CPU peut-il gérer ?
+- **Au-delà des cinq modèles denses ci-dessus, Ollama propose des petits modèles plus récents et des modèles mixture-of-experts (MoE) avec des fichiers d\'environ 3 à 19 GB, mais PromptQuorum n\'a ni estimé ni mesuré leur vitesse sur CPU.** Qwen3.5 4B (3,3–4,0 GB, contexte 256K) et Gemma 4 E4B (6,6 GB
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- Petit, paramètres effectifs
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- 30,5B total / 3,3B actifs
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- 25,2B total / 3,8B actifs
+- **L\'inférence sur CPU est généralement 5–10× plus lente qu\'avec un GPU dédié, voire davantage, car le GPU a une bande passante mémoire 7–20× supérieure : la DDR4-3200 double canal offre 51,2 GB/s, une RTX 3060 12 GB 360 GB/s et une RTX 4090 1 008 GB/s.** Le tableau applique la règle de la bande pa
+- **Règle pratique : taille du fichier du modèle + environ 500 MB de surcharge = RAM minimale, plus davantage pour un long contexte.** Un fichier de 2,0 GB demande environ 2,5–3 GB de RAM système libre. Les tailles de fichier sont celles des téléchargements Ollama indiqués sur ollama.com (lu le 23 déc
+- **Surveillez la sortie de raisonnement** — les modèles que la bibliothèque Ollama signale comme modèles à raisonnement (thinking), comme DeepSeek-R1, Qwen3 et Qwen3.5, peuvent consacrer de nombreux tokens à une chaîne de raisonnement avant la réponse, et à la vitesse d\'un CPU chaque token ajoute de
+- **Vérifiez la vitesse après quelques minutes sur un portable** — les portables et les petits PC peuvent ralentir quand la chaleur s\'accumule, si bien qu\'une première réponse peut être plus rapide qu\'une longue session. Un guide coréen de réglage de llama.cpp sur tilnote.io (lu le 23 décembre 2026
+- La qualité chute vite en dessous d\'environ 2B de paramètres. Llama 3.2 3B (fichier de 2,0 GB) et Phi-4 Mini (3,8B, 2,5 GB) sont les choix les plus petits de ce guide et offrent un chat utilisable avec 8 GB de RAM. Pour des fichiers encore plus petits, consultez le guide des [LLM locaux les plus rap
+- Un CPU peut-il exécuter un modèle mixture-of-experts comme Qwen3 30B-A3B ou gpt-oss 20B ?
+- Oui, si le fichier entier tient en RAM. Ollama propose qwen3:30b à 19 GB (un modèle MoE de 30,5B paramètres dont 3,3B activés par token, selon la fiche du modèle de Qwen) et gpt-oss:20b à 14 GB, qui peut fonctionner, selon Ollama, sur des systèmes avec seulement 16 GB de mémoire. Comme chaque token 
+- Les modèles à raisonnement comme DeepSeek-R1 ou Qwen3 fonctionnent-ils bien sur CPU ?
+- En pratique, ils peuvent être lents. Ollama signale DeepSeek-R1, Qwen3 et Qwen3.5 comme des modèles à raisonnement (thinking) : ils peuvent donc produire une chaîne de raisonnement avant la réponse, et à la vitesse d\'un CPU ces tokens supplémentaires allongent l\'attente. Un test japonais sur un Co
+- [Meilleurs modèles Ollama pour CPU seul](/fr/prompt-bites/best-ollama-models-cpu-only) — un guide court sur les petits modèles sur CPU.
+- [Bibliothèque Ollama : qwen3.5 — tags de 0,8B à 122B, fichier 4B de 3,3–4,0 GB, contexte 256K, modèle à raisonnement](https://ollama.com/library/qwen3.5)
+- [Bibliothèque Ollama : gpt-oss — fichier 20b de 14 GB, poids MoE en MXFP4, fonctionne avec 16 GB de mémoire](https://ollama.com/library/gpt-oss)
+- [Bibliothèque Ollama : tags gemma4 — e2b-it-q4_K_M 4,6 GB, e4b-it-q4_K_M 6,6 GB, 26b avec 3,8B actifs](https://ollama.com/library/gemma4/tags)
+- [Documentation Ollama : thinking — le réglage think](https://docs.ollama.com/capabilities/thinking)
+- [Fiche du modèle Qwen3-30B-A3B — 30,5B au total, 3,3B activés, 8 experts sur 128](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Article Mixtral of Experts — 47B paramètres, 13B actifs par token](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — huit LLM locaux testés sans GPU sur un portable Intel i5 (test tiers, en anglais)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp (cloud.config Tech Blog) — test de llama.cpp sur un portable sans GPU, en japonais (test tiers)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — cinq petits modèles sur un Core i3 en CPU seul, en japonais (test tiers)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — chapitre sur le réglage des performances de llama.cpp, en coréen (guide tiers)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026 (guide tiers, en anglais)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- La qualité chute vite en dessous d\'environ 2B de paramètres. Llama 3.2 3B (fichier de 2,0 GB) et Phi-4 Mini (3,8B, 2,5 GB) sont les choix les plus petits de ce guide et offrent un chat utilisable avec 8 GB de RAM. Pour des fichiers encore plus petits, consultez le guide des [LLM locaux les plus rap
+- Un CPU peut-il exécuter un modèle mixture-of-experts comme Qwen3 30B-A3B ou gpt-oss 20B ?
+- Oui, si le fichier entier tient en RAM. Ollama propose qwen3:30b à 19 GB (un modèle MoE de 30,5B paramètres dont 3,3B activés par token, selon la fiche du modèle de Qwen) et gpt-oss:20b à 14 GB, qui peut fonctionner, selon Ollama, sur des systèmes avec seulement 16 GB de mémoire. Comme chaque token 
+- Les modèles à raisonnement comme DeepSeek-R1 ou Qwen3 fonctionnent-ils bien sur CPU ?
+- En pratique, ils peuvent être lents. Ollama signale DeepSeek-R1, Qwen3 et Qwen3.5 comme des modèles à raisonnement (thinking) : ils peuvent donc produire une chaîne de raisonnement avant la réponse, et à la vitesse d\'un CPU ces tokens supplémentaires allongent l\'attente. Un test japonais sur un Co
+- **ここで比較する 5 モデルのうち、Phi-4 Mini（3.8B、Q4_K_M）は 2026 年の CPU のみで使える総合的な最有力候補で、2.5 GB のファイルからデュアルチャネル RAM で推定 15～25 トークン/秒です。** 表は 5 モデルを、ファイルサイズ、必要 RAM、推定速度の順に並べています。速度は PromptQuorum 独自の推定値で、メモリ帯域の上限（デュアルチャネル DDR4-3200 = 51.2 GB/s、DDR5-5600 = 89.6 GB/s を Ollama のファイルサイズで割った値）から、16 GB のデュアルチャネル デスクトップ PC 
+- **上の 5 つの密なモデルのほかに、Ollama にはファイルが約 3～19 GB の新しい小型モデルや MoE（Mixture of Experts）モデルも掲載されていますが、PromptQuorum はそれらの CPU での速度を推定も測定もしていません。** Qwen3.5 4B（3.3～4.0 GB、256K コンテキスト）と Gemma 4 E4B（`e4b-it-q4_K_M` タグで 6.6 GB、128K コンテキスト）は新しい小型の選択肢で、Ollama ライブラリは Qwen3.5 ファミリーを thinking モデルとして示しています（下の推論出力に関するヒントを参
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- **CPU 推論は単体 GPU より通常 5～10 倍以上遅くなります。GPU のメモリ帯域が 7～20 倍あるためで、デュアルチャネル DDR4-3200 は 51.2 GB/s、RTX 3060 12 GB は 360 GB/s、RTX 4090 は 1,008 GB/s です。** 表では、この帯域の法則（上限 = 帯域 ÷ ファイルサイズ）を 2.5 GB の Phi-4 Mini ファイルに当てはめています。上限はあくまで理論上の最大値で、推定速度は PromptQuorum の近似値（正常な環境で上限のおよそ 75～100%）であり、実験室での測定値ではありません。GPU の帯域の
+- **経験則：モデルのファイルサイズ + 約 500 MB のオーバーヘッド = 最小 RAM。長いコンテキストを使う場合はさらに必要です。** 2.0 GB のファイルなら、空きシステム RAM は約 2.5～3 GB 必要です。ファイルサイズは ollama.com に記載された Ollama のダウンロードサイズです（2026年12月23日に読み取った）。コンテキスト長は Ollama に記載された最大値で、Ollama の既定のコンテキストは `OLLAMA_CONTEXT_LENGTH` を設定しない限り 4096 トークンです。
+- **推論の出力量に注意する** — Ollama ライブラリが thinking モデルとして示すモデル（DeepSeek-R1、Qwen3、Qwen3.5）は、回答の前に推論の過程で多くのトークンを使うことがあり、CPU の速度では 1 トークンごとに待ち時間が増えます。Ollama の API は `"think": false` で thinking を要求しない指定ができ、無効にできないモデルは対応する最も低いレベルを使います。
+- **ノート PC では数分後の速度も確認する** — ノート PC や小型 PC は熱がこもると速度が落ちることがあり、最初の回答のほうが長いセッションより速い場合があります。tilnote.io の韓国語の llama.cpp チューニングガイド（2026年12月23日に読み取った）は、熱によるスロットリングを原因の 1 つとして挙げ、設定は 30 分後も速度を保てるかで判断するよう勧めています。
+- パラメータ数がおよそ 2B を下回ると、品質は急速に低下します。このガイドで最小の候補は Llama 3.2 3B（ファイル 2.0 GB）と Phi-4 Mini（3.8B、2.5 GB）で、8 GB RAM でも実用的なチャットができます。さらに小さいファイルについては、[低スペック PC 向け最速ローカル LLM](/ja/local-llms/fastest-local-llms-low-end-pcs) のガイドをご覧ください。 RAM 約 12 GB の Intel Core i5 ノート PC で、It\'s FOSS（2026年12月23日に読み取った）は Qwen 3 0.6
+- ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～25 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。 日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あた
+- CPU で Qwen3 30B-A3B や gpt-oss 20B のような MoE モデルは実行できますか？
+- はい、ファイル全体が RAM に収まれば可能です。Ollama には qwen3:30b が 19 GB（Qwen のモデルカードによると 30.5B パラメータの MoE で、1 トークンあたり 3.3B が有効）、gpt-oss:20b が 14 GB（Ollama によると 16 GB のメモリのシステムでも動作可能）と記載されています。各トークンでは有効なエキスパートだけを読むため、同じファイルサイズの密なモデルより帯域の上限が高くなる可能性がありますが、PromptQuorum はこれらのモデルを CPU で測定していません。ライブチャットで頼る前に、`ollama run <mod
+- DeepSeek-R1 や Qwen3 のような推論モデルは CPU でも快適に動きますか？
+- 実際には遅くなることがあります。Ollama は DeepSeek-R1、Qwen3、Qwen3.5 を thinking モデルとして示しており、回答の前に推論の過程を生成することがあるため、CPU の速度ではその分だけ待ち時間が延びます。RAM 7.4 GB の Core i3-14100T での日本語の検証（Qiita、2026年3月20日）では、thinking の出力が原因で、Qwen3.5 0.8B と 2B が複数のプロンプトで 300 秒のタイムアウトとなった一方、Qwen2.5 1.5B は回答したと報告されています。Ollama の API には `think` の設定があ
+- [CPU のみ向け最適な Ollama モデル](/ja/prompt-bites/best-ollama-models-cpu-only) — CPU で動かす小型モデルの短いガイド。
+- [Ollama ライブラリ：qwen3.5 — 0.8B～122B のタグ、4B のファイル 3.3～4.0 GB、256K コンテキスト、thinking モデル](https://ollama.com/library/qwen3.5)
+- [Ollama ライブラリ：gpt-oss — 20b のファイル 14 GB、MXFP4 の MoE 重み、16 GB のメモリで動作](https://ollama.com/library/gpt-oss)
+- [Ollama ライブラリ：gemma4 のタグ — e2b-it-q4_K_M 4.6 GB、e4b-it-q4_K_M 6.6 GB、26b は有効 3.8B](https://ollama.com/library/gemma4/tags)
+- [Ollama ドキュメント：thinking — think の設定](https://docs.ollama.com/capabilities/thinking)
+- [Qwen3-30B-A3B モデルカード — 合計 30.5B、有効 3.3B、128 エキスパート中 8](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Mixtral of Experts 論文 — 47B パラメータ、1 トークンあたり 13B が有効](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — Intel Core i5 ノート PC で GPU なしの 8 つのローカル LLM を検証（第三者の検証、英語）](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp（cloud.config Tech Blog）— GPU なしノート PC での llama.cpp 検証（第三者の検証）](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — CPU のみの Core i3 で小型 5 モデルを検証（第三者の検証）](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — llama.cpp の性能チューニングの章、韓国語（第三者のガイド）](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026（第三者のガイド、英語）](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- パラメータ数がおよそ 2B を下回ると、品質は急速に低下します。このガイドで最小の候補は Llama 3.2 3B（ファイル 2.0 GB）と Phi-4 Mini（3.8B、2.5 GB）で、8 GB RAM でも実用的なチャットができます。さらに小さいファイルについては、[低スペック PC 向け最速ローカル LLM](/ja/local-llms/fastest-local-llms-low-end-pcs) のガイドをご覧ください。 RAM 約 12 GB の Intel Core i5 ノート PC で、It\'s FOSS（2026年12月23日に読み取った）は Qwen 3 0.6
+- ここで比較したモデルのうち、Phi-4 Mini（3.8B、ファイル 2.5 GB）が推定 15～25 トークン/秒の総合的な最有力候補です。最小のファイルなら Llama 3.2 3B（2.0 GB、推定 18～30 トークン/秒）、16 GB RAM での品質なら Qwen3 8B（5.2 GB、推定 8～15 トークン/秒）です。Gemma 4 E2B はダウンロードが 4.6 GB あるため、速度重視の選択肢ではありません。 日本語で使う場合、ASCII.jp 掲載の cloud.config Tech Blog の検証（2026年12月23日に読み取った）では、日本語は 1 文字あた
+- CPU で Qwen3 30B-A3B や gpt-oss 20B のような MoE モデルは実行できますか？
+- はい、ファイル全体が RAM に収まれば可能です。Ollama には qwen3:30b が 19 GB（Qwen のモデルカードによると 30.5B パラメータの MoE で、1 トークンあたり 3.3B が有効）、gpt-oss:20b が 14 GB（Ollama によると 16 GB のメモリのシステムでも動作可能）と記載されています。各トークンでは有効なエキスパートだけを読むため、同じファイルサイズの密なモデルより帯域の上限が高くなる可能性がありますが、PromptQuorum はこれらのモデルを CPU で測定していません。ライブチャットで頼る前に、`ollama run <mod
+- DeepSeek-R1 や Qwen3 のような推論モデルは CPU でも快適に動きますか？
+- 実際には遅くなることがあります。Ollama は DeepSeek-R1、Qwen3、Qwen3.5 を thinking モデルとして示しており、回答の前に推論の過程を生成することがあるため、CPU の速度ではその分だけ待ち時間が延びます。RAM 7.4 GB の Core i3-14100T での日本語の検証（Qiita、2026年3月20日）では、thinking の出力が原因で、Qwen3.5 0.8B と 2B が複数のプロンプトで 300 秒のタイムアウトとなった一方、Qwen2.5 1.5B は回答したと報告されています。Ollama の API には `think` の設定があ
+- **在本文比较的五款模型中，Phi-4 Mini（3.8B，Q4_K_M）是 2026 年最均衡的纯 CPU 选择：2.5 GB 的文件在双通道内存下估算可达 15–25 tok/s。** 下表按文件大小、内存需求和估算速度列出这五款模型。速度是 PromptQuorum 自己的估值，由内存带宽上限（双通道 DDR4-3200 = 51.2 GB/s，DDR5-5600 = 89.6 GB/s，除以 Ollama 文件大小）推算，对应一台 16 GB 双通道台式机，并非实验室实测。单通道内存会让结果减半。Gemma 4 E2B 的估值最不确定，因为其文件中有一部分是嵌入表，而 4.6 GB 对
+- **除了上面五款稠密模型，Ollama 还列出了文件约 3 到 19 GB 的更新的小模型和混合专家（MoE）模型，但 PromptQuorum 没有估算或实测它们在 CPU 上的速度。** Qwen3.5 4B（3.3–4.0 GB，256K 上下文）和 Gemma 4 E4B（`e4b-it-q4_K_M` 标签 6.6 GB，128K 上下文）是更新的小模型选择，Ollama 库把 Qwen3.5 系列标为 thinking 模型（见下文关于推理输出的提示）。MoE 模型存储大量参数，但每个 token 只用其中一小部分：Qwen3-30B-A3B 的模型卡列出总计 30.5B 参数、其
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- **CPU 推理通常比独立 GPU 慢 5–10 倍甚至更多，因为 GPU 的内存带宽高出 7–20 倍：双通道 DDR4-3200 为 51.2 GB/s，RTX 3060 12 GB 为 360 GB/s，RTX 4090 为 1,008 GB/s。** 下表将带宽规则（上限 = 带宽 ÷ 文件大小）应用于 2.5 GB 的 Phi-4 Mini 文件。上限只是理论上界；估算速度是 PromptQuorum 的近似值（在正常安装下约为上限的 75–100%），并非实验室实测。GPU 带宽数据来自 NVIDIA 公布的规格。表中未列出 Apple Silicon，因为 Ollama 在 Ma
+- **经验法则：模型文件大小 + 约 500 MB 开销 = 最低内存，长上下文还需要更多。** 一个 2.0 GB 的文件大约需要 2.5–3 GB 的可用系统内存。文件大小为 ollama.com 上列出的 Ollama 下载大小（2026年12月23日读取）；上下文长度为 Ollama 列出的最大值，而 Ollama 的默认上下文是 4096 个 token，除非你设置 `OLLAMA_CONTEXT_LENGTH`：
+- **留意推理输出** — Ollama 库标为 thinking 的模型（DeepSeek-R1、Qwen3、Qwen3.5）可能在回答前用大量 token 输出推理过程，而在 CPU 速度下每个 token 都会增加等待时间。Ollama 的 API 接受 `"think": false` 来请求不进行推理；无法关闭的模型会使用其支持的最低级别。
+- **在笔记本上几分钟后再看一次速度** — 笔记本和小型 PC 在积热后可能变慢，所以第一次回答可能比长时间使用更快。tilnote.io 上一篇韩语的 llama.cpp 调优指南（2026年12月23日读取）把热降频列为原因之一，并建议用 30 分钟后是否仍保持速度来评判一项设置。
+- 参数量低于约 2B 时，质量会迅速下降。Llama 3.2 3B（文件 2.0 GB）和 Phi-4 Mini（3.8B，2.5 GB）是本文中最小的选择，在 8 GB 内存上即可流畅聊天。如需更小的文件，请参阅[低配电脑上最快的本地 LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)指南。 在约 12 GB 内存的 Intel i5 笔记本上，It\'s FOSS（2026年12月23日读取）实测 Qwen 3 0.6B 约 34–36 tok/s，Gemma 3 1B 约 18.6 tok/s，而 Phi 4 Mini 约 6.9 tok
+- CPU 能运行 Qwen3 30B-A3B 或 gpt-oss 20B 这样的混合专家模型吗？
+- 可以，前提是整个文件能装入内存。Ollama 列出 qwen3:30b 为 19 GB（根据 Qwen 的模型卡，这是一个 30.5B 参数的 MoE 模型，每个 token 激活 3.3B），gpt-oss:20b 为 14 GB，Ollama 称其可在只有 16 GB 内存的系统上运行。由于每个 token 只读取被激活的专家，带宽上限可能高于同样文件大小的稠密模型；但 PromptQuorum 没有在 CPU 上实测过这些模型，所以在把它们用于实时聊天前，请先用 `ollama run <model> --verbose` 试一试。
+- DeepSeek-R1 或 Qwen3 这样的推理模型在 CPU 上表现好吗？
+- 实际使用中它们可能很慢。Ollama 把 DeepSeek-R1、Qwen3 和 Qwen3.5 标为 thinking 模型，所以它们可能在回答前先生成一段推理过程，在 CPU 速度下这些额外的 token 会拉长等待时间。一项在 7.4 GB 内存的 Core i3-14100T 上进行的日语测试（Qiita，2026年3月20日）报告称，由于 thinking 输出，Qwen3.5 0.8B 和 2B 在多个提示上出现 300 秒超时，而 Qwen2.5 1.5B 给出了回答。Ollama 的 API 有 `think` 设置：`false` 表示请求不进行推理，无法关闭的模型会使用其支
+- [纯 CPU 最佳 Ollama 模型](/zh/prompt-bites/best-ollama-models-cpu-only) — 一份关于 CPU 上小模型的简短指南。
+- [Ollama 库：qwen3.5 — 0.8B 到 122B 的标签，4B 文件 3.3–4.0 GB，256K 上下文，thinking 模型](https://ollama.com/library/qwen3.5)
+- [Ollama 库：gpt-oss — 20b 文件 14 GB，MXFP4 的 MoE 权重，可在 16 GB 内存上运行](https://ollama.com/library/gpt-oss)
+- [Ollama 库：gemma4 标签 — e2b-it-q4_K_M 4.6 GB，e4b-it-q4_K_M 6.6 GB，26b 激活 3.8B](https://ollama.com/library/gemma4/tags)
+- [Ollama 文档：thinking — think 设置](https://docs.ollama.com/capabilities/thinking)
+- [Qwen3-30B-A3B 模型卡 — 总计 30.5B，激活 3.3B，128 个专家中的 8 个](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Mixtral of Experts 论文 — 47B 参数，每个 token 激活 13B](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — 在 Intel i5 笔记本上无 GPU 测试八个本地 LLM（第三方测试，英文）](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp（cloud.config Tech Blog）— 无 GPU 笔记本上的 llama.cpp 测试，日文（第三方测试）](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — 纯 CPU 的 Core i3 上测试五个小模型，日文（第三方测试）](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — llama.cpp 性能调优一章，韩文（第三方指南）](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026（第三方指南，英文）](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- 参数量低于约 2B 时，质量会迅速下降。Llama 3.2 3B（文件 2.0 GB）和 Phi-4 Mini（3.8B，2.5 GB）是本文中最小的选择，在 8 GB 内存上即可流畅聊天。如需更小的文件，请参阅[低配电脑上最快的本地 LLM](/zh/local-llms/fastest-local-llms-low-end-pcs)指南。 在约 12 GB 内存的 Intel i5 笔记本上，It\'s FOSS（2026年12月23日读取）实测 Qwen 3 0.6B 约 34–36 tok/s，Gemma 3 1B 约 18.6 tok/s，而 Phi 4 Mini 约 6.9 tok
+- CPU 能运行 Qwen3 30B-A3B 或 gpt-oss 20B 这样的混合专家模型吗？
+- 可以，前提是整个文件能装入内存。Ollama 列出 qwen3:30b 为 19 GB（根据 Qwen 的模型卡，这是一个 30.5B 参数的 MoE 模型，每个 token 激活 3.3B），gpt-oss:20b 为 14 GB，Ollama 称其可在只有 16 GB 内存的系统上运行。由于每个 token 只读取被激活的专家，带宽上限可能高于同样文件大小的稠密模型；但 PromptQuorum 没有在 CPU 上实测过这些模型，所以在把它们用于实时聊天前，请先用 `ollama run <model> --verbose` 试一试。
+- DeepSeek-R1 或 Qwen3 这样的推理模型在 CPU 上表现好吗？
+- 实际使用中它们可能很慢。Ollama 把 DeepSeek-R1、Qwen3 和 Qwen3.5 标为 thinking 模型，所以它们可能在回答前先生成一段推理过程，在 CPU 速度下这些额外的 token 会拉长等待时间。一项在 7.4 GB 内存的 Core i3-14100T 上进行的日语测试（Qiita，2026年3月20日）报告称，由于 thinking 输出，Qwen3.5 0.8B 和 2B 在多个提示上出现 300 秒超时，而 Qwen2.5 1.5B 给出了回答。Ollama 的 API 有 `think` 设置：`false` 表示请求不进行推理，无法关闭的模型会使用其支
+- **여기서 비교한 5개 모델 중 Phi-4 Mini(3.8B, Q4_K_M)가 2026년 기준 가장 균형 잡힌 CPU 전용 선택입니다. 2.5 GB 파일로 듀얼 채널 RAM에서 추정 15–25 tok/s를 냅니다.** 표는 5개 모델을 파일 크기, 필요 RAM, 추정 속도로 정리한 것입니다. 속도는 메모리 대역폭 상한(듀얼 채널 DDR4-3200 = 51.2 GB/s, DDR5-5600 = 89.6 GB/s를 Ollama 파일 크기로 나눈 값)에서 도출한 PromptQuorum 자체 추정치이며, 16 GB 듀얼 채널 데스크톱 기준입
+- CPU로 실행할 수 있는 최신 모델과 더 큰 모델은 무엇입니까?
+- **위의 밀집(dense) 모델 5개 외에도 Ollama에는 파일 크기가 약 3~19 GB인 최신 소형 모델과 전문가 혼합(MoE) 모델이 올라와 있지만, PromptQuorum은 이들의 CPU 속도를 추정하거나 측정하지 않았습니다.** Qwen3.5 4B(3.3–4.0 GB, 256K 컨텍스트)와 Gemma 4 E4B(`e4b-it-q4_K_M` 태그 6.6 GB, 128K 컨텍스트)는 최신 소형 선택지이며, Ollama 라이브러리는 Qwen3.5 계열을 thinking 모델로 표시합니다(아래의 추론 출력 팁 참고). MoE 모델
+- [Qwen3.5 4B](https://ollama.com/library/qwen3.5)
+- [Gemma 4 E4B](https://ollama.com/library/gemma4)
+- [Qwen3 30B-A3B](https://ollama.com/library/qwen3)
+- [gpt-oss 20B](https://ollama.com/library/gpt-oss)
+- [Gemma 4 26B A4B](https://ollama.com/library/gemma4)
+- **CPU 추론은 GPU의 메모리 대역폭이 7–20배 높기 때문에 외장 GPU보다 보통 5–10배 이상 느립니다. 듀얼 채널 DDR4-3200은 51.2 GB/s, RTX 3060 12 GB는 360 GB/s, RTX 4090은 1,008 GB/s입니다.** 표는 대역폭 규칙(상한 = 대역폭 ÷ 파일 크기)을 2.5 GB Phi-4 Mini 파일에 적용한 것입니다. 상한은 이론적인 최댓값이며, 추정 속도는 정상 설치에서 상한의 대략 75–100%로 본 PromptQuorum의 근사치로 실험실 측정값이 아닙니다. GPU 대역폭 수치는
+- **경험칙: 모델 파일 크기 + 약 500 MB 오버헤드 = 최소 RAM이며, 컨텍스트가 길면 더 필요합니다.** 2.0 GB 파일에는 여유 시스템 RAM이 대략 2.5–3 GB 필요합니다. 파일 크기는 ollama.com에 표시된 Ollama 다운로드 기준(2026년 12월 23일에 읽은 내용)이고, 컨텍스트 길이는 Ollama가 표시하는 최댓값입니다. Ollama의 기본 컨텍스트는 `OLLAMA_CONTEXT_LENGTH`를 설정하지 않으면 4096 토큰입니다.
+- **추론 출력량 주의하기** — Ollama 라이브러리가 thinking 모델로 표시한 모델(DeepSeek-R1, Qwen3, Qwen3.5)은 답변 전에 추론 과정에 많은 토큰을 쓸 수 있고, CPU 속도에서는 토큰마다 대기 시간이 늘어납니다. Ollama의 API는 `"think": false`로 thinking을 요청하지 않을 수 있으며, 끌 수 없는 모델은 지원하는 가장 낮은 수준을 사용합니다.
+- **노트북에서는 몇 분 뒤 속도도 확인하기** — 노트북과 소형 PC는 열이 쌓이면 느려질 수 있어, 첫 답변이 긴 세션보다 빠를 수 있습니다. tilnote.io의 한국어 llama.cpp 튜닝 가이드(2026년 12월 23일에 읽은 내용)는 열 스로틀링을 원인으로 들고, 설정은 30분 뒤에도 속도를 유지하는지로 판단하라고 권합니다.
+- 대략 2B 파라미터 아래에서는 품질이 급격히 떨어집니다. Llama 3.2 3B(파일 2.0 GB)와 Phi-4 Mini(3.8B, 2.5 GB)가 이 가이드에서 가장 작은 선택이며 8 GB RAM에서 쓸 만한 채팅을 제공합니다. 더 작은 파일이 필요하면 [저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs) 가이드를 참고하십시오. RAM 약 12 GB의 Intel i5 노트북에서 It\'s FOSS(2026년 12월 23일에 읽은 내용)는 Qwen 3 0.6B를
+- 여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–25 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이
+- CPU로 Qwen3 30B-A3B나 gpt-oss 20B 같은 전문가 혼합 모델을 실행할 수 있습니까?
+- 예, 파일 전체가 RAM에 들어간다면 가능합니다. Ollama에는 qwen3:30b가 19 GB(Qwen 모델 카드에 따르면 30.5B 파라미터 MoE이며 토큰당 3.3B 활성), gpt-oss:20b가 14 GB(Ollama에 따르면 16 GB 메모리 시스템에서도 실행 가능)로 올라와 있습니다. 토큰마다 활성 전문가만 읽으므로 같은 파일 크기의 밀집 모델보다 대역폭 상한이 높을 수 있지만, PromptQuorum은 이 모델들을 CPU에서 측정하지 않았습니다. 실시간 채팅에 의존하기 전에 `ollama run <model> --ve
+- DeepSeek-R1이나 Qwen3 같은 추론 모델은 CPU에서 잘 동작합니까?
+- 실제로는 느릴 수 있습니다. Ollama는 DeepSeek-R1, Qwen3, Qwen3.5를 thinking 모델로 표시하므로 답변 전에 추론 과정을 생성할 수 있고, CPU 속도에서는 그 추가 토큰만큼 대기 시간이 늘어납니다. RAM 7.4 GB의 Core i3-14100T에서 진행한 일본어 테스트(Qiita, 2026년 3월 20일)는 thinking 출력 때문에 Qwen3.5 0.8B와 2B가 여러 프롬프트에서 300초 시간 초과가 났고, Qwen2.5 1.5B는 답변했다고 보고했습니다. Ollama의 API에는 `think
+- [CPU 전용 최고의 Ollama 모델](/ko/prompt-bites/best-ollama-models-cpu-only) — CPU에서 쓰는 소형 모델을 짧게 정리한 가이드.
+- [Ollama 라이브러리: qwen3.5 — 0.8B~122B 태그, 4B 파일 3.3–4.0 GB, 256K 컨텍스트, thinking 모델](https://ollama.com/library/qwen3.5)
+- [Ollama 라이브러리: gpt-oss — 20b 파일 14 GB, MXFP4 MoE 가중치, 16 GB 메모리에서 실행](https://ollama.com/library/gpt-oss)
+- [Ollama 라이브러리: gemma4 태그 — e2b-it-q4_K_M 4.6 GB, e4b-it-q4_K_M 6.6 GB, 26b는 활성 3.8B](https://ollama.com/library/gemma4/tags)
+- [Ollama 라이브러리: exaone3.5 — LG AI Research의 영어·한국어 이중언어 모델, 2.4B 파일 1.6 GB, 7.8B 파일 4.8 GB](https://ollama.com/library/exaone3.5)
+- [Ollama 문서: thinking — think 설정](https://docs.ollama.com/capabilities/thinking)
+- [Qwen3-30B-A3B 모델 카드 — 전체 30.5B, 활성 3.3B, 128개 중 8개 전문가](https://huggingface.co/Qwen/Qwen3-30B-A3B)
+- [Mixtral of Experts 논문 — 47B 파라미터, 토큰당 13B 활성](https://arxiv.org/abs/2401.04088)
+- [It\'s FOSS — Intel i5 노트북에서 GPU 없이 로컬 LLM 8개를 테스트(제3자 테스트, 영어)](https://itsfoss.com/testing-local-llms-without-gpu)
+- [ASCII.jp(cloud.config Tech Blog) — GPU 없는 노트북의 llama.cpp 테스트, 일본어(제3자 테스트)](https://ascii.jp/elem/000/004/382/4382312/)
+- [Qiita — CPU 전용 Core i3에서 소형 모델 5개 테스트, 일본어(제3자 테스트)](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8)
+- [tilnote.io — llama.cpp 성능 최적화 장, 한국어(제3자 가이드)](https://tilnote.io/pages/69e8aba3386b8a80e74838e7)
+- [popularai.org — Best CPU-only local LLMs in 2026(제3자 가이드, 영어)](https://www.popularai.org/p/best-cpu-only-local-llm-2026)
+- 대략 2B 파라미터 아래에서는 품질이 급격히 떨어집니다. Llama 3.2 3B(파일 2.0 GB)와 Phi-4 Mini(3.8B, 2.5 GB)가 이 가이드에서 가장 작은 선택이며 8 GB RAM에서 쓸 만한 채팅을 제공합니다. 더 작은 파일이 필요하면 [저사양 PC용 가장 빠른 로컬 LLM](/ko/local-llms/fastest-local-llms-low-end-pcs) 가이드를 참고하십시오. RAM 약 12 GB의 Intel i5 노트북에서 It\'s FOSS(2026년 12월 23일에 읽은 내용)는 Qwen 3 0.6B를
+- 여기서 비교한 모델 중 Phi-4 Mini(3.8B, 파일 2.5 GB)가 추정 15–25 tok/s로 가장 균형 잡힌 선택입니다. 가장 작은 파일은 Llama 3.2 3B(2.0 GB, 추정 18–30 tok/s)입니다. 16 GB RAM에서의 품질은 Qwen3 8B(5.2 GB, 추정 8–15 tok/s)입니다. Gemma 4 E2B는 다운로드가 4.6 GB이므로 속도 중심 선택은 아닙니다. 한국어 중심으로 쓴다면 Ollama 라이브러리(2026년 12월 23일에 읽은 내용)에 LG AI Research가 개발한 영어·한국어 이
+- CPU로 Qwen3 30B-A3B나 gpt-oss 20B 같은 전문가 혼합 모델을 실행할 수 있습니까?
+- 예, 파일 전체가 RAM에 들어간다면 가능합니다. Ollama에는 qwen3:30b가 19 GB(Qwen 모델 카드에 따르면 30.5B 파라미터 MoE이며 토큰당 3.3B 활성), gpt-oss:20b가 14 GB(Ollama에 따르면 16 GB 메모리 시스템에서도 실행 가능)로 올라와 있습니다. 토큰마다 활성 전문가만 읽으므로 같은 파일 크기의 밀집 모델보다 대역폭 상한이 높을 수 있지만, PromptQuorum은 이 모델들을 CPU에서 측정하지 않았습니다. 실시간 채팅에 의존하기 전에 `ollama run <model> --ve
+- DeepSeek-R1이나 Qwen3 같은 추론 모델은 CPU에서 잘 동작합니까?
+- 실제로는 느릴 수 있습니다. Ollama는 DeepSeek-R1, Qwen3, Qwen3.5를 thinking 모델로 표시하므로 답변 전에 추론 과정을 생성할 수 있고, CPU 속도에서는 그 추가 토큰만큼 대기 시간이 늘어납니다. RAM 7.4 GB의 Core i3-14100T에서 진행한 일본어 테스트(Qiita, 2026년 3월 20일)는 thinking 출력 때문에 Qwen3.5 0.8B와 2B가 여러 프롬프트에서 300초 시간 초과가 났고, Qwen2.5 1.5B는 답변했다고 보고했습니다. Ollama의 API에는 `think

@@ -128380,5 +128380,185 @@
       "period": "2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "85177298-4fe7-47b9-aee2-a2662250c853",
+    "slug": "/local-llms/best-cpu-only-llm",
+    "date": "2026-12-23T07:28:20.164Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "CPU-Only LLM 2026: Phi-4 Mini Est. 15–25 tok/s, No GPU",
+        "new": "CPU-Only LLM 2026: Phi-4 Mini Est. 15–32 tok/s, No GPU"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-25 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.",
+        "new": "Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-32 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM solo CPU 2026: Phi-4 Mini est. 15–25 tok/s, sin GPU",
+        "new": "LLM solo CPU 2026: Phi-4 Mini est. 15–32 tok/s, sin GPU"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-25 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM.",
+        "new": "Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-32 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "LLM على CPU فقط 2026: Phi-4 Mini بتقدير 15–25 tok/s",
+        "new": "LLM على CPU فقط 2026: Phi-4 Mini بتقدير 15–32 tok/s"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-25 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM.",
+        "new": "أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-32 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM só com CPU 2026: Phi-4 Mini est. 15–25 tok/s, sem GPU",
+        "new": "LLM só com CPU 2026: Phi-4 Mini est. 15–32 tok/s, sem GPU"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-25 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária.",
+        "new": "Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-32 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "CPU-LLM 2026: Phi-4 Mini geschätzt 15–25 Tok/s, ohne GPU",
+        "new": "CPU-LLM 2026: Phi-4 Mini geschätzt 15–32 Tok/s, ohne GPU"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–25 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf.",
+        "new": "Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–32 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LLM sur CPU 2026 : Phi-4 Mini est. 15–25 tok/s, sans GPU",
+        "new": "LLM sur CPU 2026 : Phi-4 Mini est. 15–32 tok/s, sans GPU"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-25 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse.",
+        "new": "Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-32 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "CPU専用LLM：Phi-4 Mini推定15～25トークン/秒",
+        "new": "CPU専用LLM：Phi-4 Mini推定15～32トークン/秒"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～25トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。",
+        "new": "GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～32トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "无GPU跑LLM：Phi-4 Mini估算15–25 tok/s",
+        "new": "无GPU跑LLM：Phi-4 Mini估算15–32 tok/s"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "无需GPU也能跑大模型：Phi-4 Mini估算15-25 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。",
+        "new": "无需GPU也能跑大模型：Phi-4 Mini估算15-32 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s",
+        "new": "CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내.",
+        "new": "GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내."
+      }
+    ],
+    "reason": "Batch 5 refresh: CPU-only env vars (ROCm), newer/MoE models section, 15-32 tok/s headline aligned with table",
+    "queries": [
+      "cpu llm",
+      "cpu only llm",
+      "llm on cpu",
+      "cpu based llm"
+    ],
+    "baseline": {
+      "position": 5.94,
+      "impressions": 24839,
+      "clicks": 660,
+      "ctr": 0.026571117999919482,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7ae094dc-0229-4637-84f9-11ab6b57c415",
+    "slug": "/local-llms/fastest-local-llms-low-end-pcs",
+    "date": "2026-12-23T07:34:46.584Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Fastest local AI model with no GPU: Qwen3 1.7B at an estimated 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB.",
+        "new": "Among the fastest local AI models with no GPU: Qwen3 1.7B, est. 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El LLM local más rápido sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB.",
+        "new": "De los LLM locales más rápidos sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أسرع LLM محلي بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لذاكرة 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت.",
+        "new": "من أسرع LLM محلية بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لرام 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Schnellstes lokales LLM ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Modelle für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB.",
+        "new": "Eines der schnellsten lokalen LLMs ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LLM local le plus rapide sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Choix pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go.",
+        "new": "Un des LLM locaux les plus rapides sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "低スペックPC向け最速ローカルLLM（2026）：GPU不要",
+        "new": "軽量ローカルLLM（2026）：低スペックPC・GPU不要で最速"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUなしで最速のローカルLLMはQwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。",
+        "new": "GPUなしで最速クラスの軽量ローカルLLM：Qwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "低配电脑无GPU最快的本地LLM：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。",
+        "new": "低配电脑无GPU下速度最快的本地LLM之一：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "저사양 PC용 가장 빠른 로컬 LLM: CPU 전용, GPU 불필요. Qwen3 1.7B 추정 초당 25–40 토큰, RAM 4–16GB 추천 모델과 RAM 2GB 로컬 RAG.",
+        "new": "저사양 PC용 가장 빠른 선택지 중 하나: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG."
+      }
+    ],
+    "reason": "Batch 5 refresh: JA 軽量/GPUなし title+meta, KO 最小 사양 meta, scoped 'fastest' meta claims in all locales, 5 new FAQs, independent benchmark items",
+    "queries": [
+      "fastest local llm",
+      "local llm for low end pc",
+      "fastest local ai",
+      "軽量llm",
+      "ローカルllm 軽量"
+    ],
+    "baseline": {
+      "position": 7.49,
+      "impressions": 33727,
+      "clicks": 381,
+      "ctr": 0.011296587303940463,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

@@ -670,6 +670,12 @@ import { article as a_moltis_review } from './articles/moltis-review'
 import { article as a_deeix_chat_review } from './articles/deeix-chat-review'
 import { article as a_octop_review } from './articles/octop-review'
 import { article as a_bitterbot_review } from './articles/bitterbot-review'
+import { article as a_zeroclaw_review } from './articles/zeroclaw-review'
+import { article as a_olares_review } from './articles/olares-review'
+import { article as a_onlyoffice_docs_review } from './articles/onlyoffice-docs-review'
+import { article as a_agenvoy_review } from './articles/agenvoy-review'
+import { article as a_laya_review } from './articles/laya-review'
+import { article as a_super_agent_party_review } from './articles/super-agent-party-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1379,6 +1385,12 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'deeix-chat-review': a_deeix_chat_review,
   'octop-review': a_octop_review,
   'bitterbot-review': a_bitterbot_review,
+  'zeroclaw-review': a_zeroclaw_review,
+  'olares-review': a_olares_review,
+  'onlyoffice-docs-review': a_onlyoffice_docs_review,
+  'agenvoy-review': a_agenvoy_review,
+  'laya-review': a_laya_review,
+  'super-agent-party-review': a_super_agent_party_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
