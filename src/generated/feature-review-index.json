@@ -2679,6 +2679,11 @@
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
   },
+  "nocobase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocobase-review",
+    "url": "/power-local-llm/nocobase-review"
+  },
   "pandawiki": {
     "cluster": "power-local-llm",
     "urlSlug": "pandawiki-review",

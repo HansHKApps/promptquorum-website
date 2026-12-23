@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 492,
+    "totalCount": 493,
     "capped": true
   },
   "llama.cpp": {
@@ -658,6 +658,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "rin-chat-review",
+        "title": "Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat",
+        "url": "/power-local-llm/rin-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "sillytavern-review",
         "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
@@ -712,14 +720,6 @@
         "url": "/power-local-llm/locally-uncensored-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ramen-review",
-        "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
-        "url": "/power-local-llm/ramen-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
     "totalCount": 21,
@@ -2465,6 +2465,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "rin-chat-review",
+        "title": "Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat",
+        "url": "/power-local-llm/rin-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "castmates-review",
         "title": "Castmates Review: Offline AI Character Chat for iPhone",
         "url": "/power-local-llm/castmates-review",
@@ -2524,14 +2532,6 @@
         "slug": "open-webui-vs-sillytavern",
         "title": "Open WebUI vs SillyTavern: Best Chat UI for Local LLMs",
         "url": "/local-llms/open-webui-vs-sillytavern",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "text-generation-webui-review",
-        "title": "text-generation-webui in 2026: How Oobabooga's Local LLM UI Became \"TextGen\"",
-        "url": "/local-llms/text-generation-webui-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -3937,22 +3937,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "super-agent-party-review",
-        "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
-        "url": "/power-local-llm/super-agent-party-review",
+        "slug": "nocobase-review",
+        "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
+        "url": "/power-local-llm/nocobase-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-12-22",
+        "slug": "super-agent-party-review",
+        "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
+        "url": "/power-local-llm/super-agent-party-review",
+        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Flowise": {
@@ -9683,14 +9683,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "spiritbox-ultimate-review",
-        "title": "SpiritBox Ultimate Review: Windows Early Access Local AI App",
-        "url": "/power-local-llm/spiritbox-ultimate-review",
-        "dateModified": "2026-12-15",
+        "slug": "nocobase-review",
+        "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
+        "url": "/power-local-llm/nocobase-review",
+        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Docker Model Runner": {
@@ -15584,7 +15584,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 332,
+    "totalCount": 333,
     "capped": true
   },
   "Qdrant": {
@@ -20166,7 +20166,7 @@
         "slug": "rin-chat-review",
         "title": "Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat",
         "url": "/power-local-llm/rin-chat-review",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -21397,6 +21397,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "NocoBase": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nocobase-review",
+        "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
+        "url": "/power-local-llm/nocobase-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "PandaWiki": {
     "articles": [
       {
@@ -21598,9 +21612,17 @@
         "url": "/power-local-llm/deeix-chat-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Octop": {
@@ -21612,9 +21634,25 @@
         "url": "/power-local-llm/octop-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 3,
     "capped": false
   },
   "Bitterbot": {
@@ -21626,9 +21664,25 @@
         "url": "/power-local-llm/bitterbot-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 3,
     "capped": false
   },
   "ZeroClaw": {

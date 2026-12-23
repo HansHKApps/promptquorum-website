@@ -656,6 +656,7 @@ import { article as a_penecho_review } from './articles/penecho-review'
 import { article as a_meme_search_review } from './articles/meme-search-review'
 import { article as a_lingarr_review } from './articles/lingarr-review'
 import { article as a_weknora_review } from './articles/weknora-review'
+import { article as a_nocobase_review } from './articles/nocobase-review'
 import { article as a_pandawiki_review } from './articles/pandawiki-review'
 import { article as a_notediscovery_review } from './articles/notediscovery-review'
 import { article as a_brave_leo_review } from './articles/brave-leo-review'
@@ -1371,6 +1372,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'meme-search-review': a_meme_search_review,
   'lingarr-review': a_lingarr_review,
   'weknora-review': a_weknora_review,
+  'nocobase-review': a_nocobase_review,
   'pandawiki-review': a_pandawiki_review,
   'notediscovery-review': a_notediscovery_review,
   'brave-leo-review': a_brave_leo_review,
