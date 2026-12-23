@@ -168,40 +168,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "At a Glance",
         "columns": [
           "Attribute",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "Attribute": "Version",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "Attribute": "Last updated",
-            "SnapOtter": "22 December 2026"
+            "NocoDB": "22 December 2026"
           },
           {
             "Attribute": "License",
-            "SnapOtter": "Sustainable Use License (fair-code)"
+            "NocoDB": "Sustainable Use License (fair-code)"
           },
           {
             "Attribute": "Platform",
-            "SnapOtter": "Docker on Linux, macOS, Windows; iPhone and iPad app"
+            "NocoDB": "Docker on Linux, macOS, Windows; iPhone and iPad app"
           },
           {
             "Attribute": "Hardware",
-            "SnapOtter": "Minimum 2 vCPU, 2 GB RAM, 10 GB disk, without a model"
+            "NocoDB": "Minimum 2 vCPU, 2 GB RAM, 10 GB disk, without a model"
           },
           {
             "Attribute": "GPU",
-            "SnapOtter": "Not used by NocoDB; a local model needs its own"
+            "NocoDB": "Not used by NocoDB; a local model needs its own"
           },
           {
             "Attribute": "Price",
-            "SnapOtter": "Community edition free; paid self-hosted plans per seat"
+            "NocoDB": "Community edition free; paid self-hosted plans per seat"
           },
           {
             "Attribute": "Company",
-            "SnapOtter": "NocoDB Inc, Delaware (United States)"
+            "NocoDB": "NocoDB Inc, Delaware (United States)"
           }
         ]
       },
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacy and Limits",
         "content": [
-          "**On a self-hosted install your records stay in your own database; whether prompts leave it depends on the model endpoint you configure.** PromptQuorum did not inspect the traffic, and the docs do not say what NocoDB sends to the endpoint."
+          "**According to the docs, a self-hosted install keeps records in the database you connect; whether prompts leave it depends on the model endpoint you configure.** PromptQuorum did not inspect the traffic, and the docs do not say what NocoDB sends to the endpoint."
         ],
         "items": [
           "Telemetry is on by default; the environment-variable docs say NC_DISABLE_TELE turns it off, and ask users to leave it on.",
@@ -508,40 +508,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Auf einen Blick",
         "columns": [
           "Merkmal",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "Merkmal": "Version",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "Merkmal": "Letztes Update",
-            "SnapOtter": "22. Dezember 2026"
+            "NocoDB": "22. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
-            "SnapOtter": "Sustainable Use License (Fair-Code)"
+            "NocoDB": "Sustainable Use License (Fair-Code)"
           },
           {
             "Merkmal": "Plattform",
-            "SnapOtter": "Docker unter Linux, macOS, Windows; App für iPhone und iPad"
+            "NocoDB": "Docker unter Linux, macOS, Windows; App für iPhone und iPad"
           },
           {
             "Merkmal": "Hardware",
-            "SnapOtter": "Mindestens 2 vCPU, 2 GB RAM, 10 GB Speicher, ohne Modell"
+            "NocoDB": "Mindestens 2 vCPU, 2 GB RAM, 10 GB Speicher, ohne Modell"
           },
           {
             "Merkmal": "GPU",
-            "SnapOtter": "Von NocoDB nicht genutzt; ein lokales Modell braucht eigene"
+            "NocoDB": "Von NocoDB nicht genutzt; ein lokales Modell braucht eigene"
           },
           {
             "Merkmal": "Preis",
-            "SnapOtter": "Community-Edition kostenlos; bezahlte Selfhosted-Tarife pro Platz"
+            "NocoDB": "Community-Edition kostenlos; bezahlte Selfhosted-Tarife pro Platz"
           },
           {
             "Merkmal": "Firma",
-            "SnapOtter": "NocoDB Inc, Delaware (USA)"
+            "NocoDB": "NocoDB Inc, Delaware (USA)"
           }
         ]
       },
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Datenschutz und Grenzen",
         "content": [
-          "**Bei einer selbst gehosteten Installation bleiben Ihre Datensätze in Ihrer eigenen Datenbank; ob Prompts sie verlassen, hängt vom konfigurierten Modell-Endpunkt ab.** PromptQuorum hat den Datenverkehr nicht geprüft, und die Doku sagt nicht, was NocoDB an den Endpunkt sendet."
+          "**Laut Doku liegen die Datensätze bei einer selbst gehosteten Installation in der von Ihnen angebundenen Datenbank; ob Prompts sie verlassen, hängt vom konfigurierten Modell-Endpunkt ab.** PromptQuorum hat den Datenverkehr nicht geprüft, und die Doku sagt nicht, was NocoDB an den Endpunkt sendet."
         ],
         "items": [
           "Telemetrie ist standardmäßig aktiv; laut Doku zu den Umgebungsvariablen schaltet NC_DISABLE_TELE sie ab, und sie bittet, sie eingeschaltet zu lassen.",
@@ -848,40 +848,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "De un vistazo",
         "columns": [
           "Atributo",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "Atributo": "Versión",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "Atributo": "Última actualización",
-            "SnapOtter": "22 de diciembre de 2026"
+            "NocoDB": "22 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
-            "SnapOtter": "Sustainable Use License (fair-code)"
+            "NocoDB": "Sustainable Use License (fair-code)"
           },
           {
             "Atributo": "Plataforma",
-            "SnapOtter": "Docker en Linux, macOS, Windows; app para iPhone y iPad"
+            "NocoDB": "Docker en Linux, macOS, Windows; app para iPhone y iPad"
           },
           {
             "Atributo": "Hardware",
-            "SnapOtter": "Mínimo 2 vCPU, 2 GB de RAM y 10 GB de disco, sin modelo"
+            "NocoDB": "Mínimo 2 vCPU, 2 GB de RAM y 10 GB de disco, sin modelo"
           },
           {
             "Atributo": "GPU",
-            "SnapOtter": "NocoDB no la usa; un modelo local necesita la suya"
+            "NocoDB": "NocoDB no la usa; un modelo local necesita la suya"
           },
           {
             "Atributo": "Precio",
-            "SnapOtter": "Edición Community gratis; planes autoalojados de pago por usuario"
+            "NocoDB": "Edición Community gratis; planes autoalojados de pago por usuario"
           },
           {
             "Atributo": "Empresa",
-            "SnapOtter": "NocoDB Inc, Delaware (Estados Unidos)"
+            "NocoDB": "NocoDB Inc, Delaware (Estados Unidos)"
           }
         ]
       },
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidad y límites",
         "content": [
-          "**En una instalación autoalojada, tus registros permanecen en tu propia base de datos; que los prompts salgan de ella depende del endpoint de modelo que configures.** PromptQuorum no inspeccionó el tráfico, y la documentación no dice qué envía NocoDB al endpoint."
+          "**Según la documentación, una instalación autoalojada guarda los registros en la base de datos que conectas; que los prompts salgan de ella depende del endpoint de modelo que configures.** PromptQuorum no inspeccionó el tráfico, y la documentación no dice qué envía NocoDB al endpoint."
         ],
         "items": [
           "La telemetría viene activada por defecto; según la documentación de variables de entorno, NC_DISABLE_TELE la desactiva, y pide mantenerla activada.",
@@ -1188,40 +1188,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "En bref",
         "columns": [
           "Critère",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "Critère": "Version",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "Critère": "Dernière mise à jour",
-            "SnapOtter": "22 décembre 2026"
+            "NocoDB": "22 décembre 2026"
           },
           {
             "Critère": "Licence",
-            "SnapOtter": "Sustainable Use License (fair-code)"
+            "NocoDB": "Sustainable Use License (fair-code)"
           },
           {
             "Critère": "Plateforme",
-            "SnapOtter": "Docker sous Linux, macOS, Windows ; application iPhone et iPad"
+            "NocoDB": "Docker sous Linux, macOS, Windows ; application iPhone et iPad"
           },
           {
             "Critère": "Matériel",
-            "SnapOtter": "Minimum 2 vCPU, 2 Go de RAM, 10 Go de disque, sans modèle"
+            "NocoDB": "Minimum 2 vCPU, 2 Go de RAM, 10 Go de disque, sans modèle"
           },
           {
             "Critère": "GPU",
-            "SnapOtter": "Non utilisé par NocoDB ; un modèle local a besoin du sien"
+            "NocoDB": "Non utilisé par NocoDB ; un modèle local a besoin du sien"
           },
           {
             "Critère": "Prix",
-            "SnapOtter": "Édition Community gratuite ; offres auto-hébergées payantes par utilisateur"
+            "NocoDB": "Édition Community gratuite ; offres auto-hébergées payantes par utilisateur"
           },
           {
             "Critère": "Société",
-            "SnapOtter": "NocoDB Inc, Delaware (États-Unis)"
+            "NocoDB": "NocoDB Inc, Delaware (États-Unis)"
           }
         ]
       },
@@ -1273,7 +1273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Confidentialité et limites",
         "content": [
-          "**Sur une installation auto-hébergée, vos enregistrements restent dans votre propre base ; que les prompts la quittent dépend du point d’accès de modèle que vous configurez.** PromptQuorum n’a pas inspecté le trafic, et la documentation ne dit pas ce que NocoDB envoie au point d’accès."
+          "**Selon la documentation, une installation auto-hébergée conserve les enregistrements dans la base que vous connectez ; que les prompts la quittent dépend du point d’accès de modèle que vous configurez.** PromptQuorum n’a pas inspecté le trafic, et la documentation ne dit pas ce que NocoDB envoie au point d’accès."
         ],
         "items": [
           "La télémétrie est activée par défaut ; selon la documentation des variables d’environnement, NC_DISABLE_TELE la désactive, et elle demande de la laisser active.",
@@ -1528,40 +1528,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "概要表",
         "columns": [
           "項目",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "項目": "バージョン",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "項目": "最終更新",
-            "SnapOtter": "2026年12月22日"
+            "NocoDB": "2026年12月22日"
           },
           {
             "項目": "ライセンス",
-            "SnapOtter": "Sustainable Use License（フェアコード）"
+            "NocoDB": "Sustainable Use License（フェアコード）"
           },
           {
             "項目": "対応環境",
-            "SnapOtter": "DockerでLinux・macOS・Windows、iPhone・iPad用アプリ"
+            "NocoDB": "DockerでLinux・macOS・Windows、iPhone・iPad用アプリ"
           },
           {
             "項目": "必要環境",
-            "SnapOtter": "モデルなしで最低2 vCPU・RAM 2 GB・ディスク10 GB"
+            "NocoDB": "モデルなしで最低2 vCPU・RAM 2 GB・ディスク10 GB"
           },
           {
             "項目": "GPU",
-            "SnapOtter": "NocoDBは使用せず、ローカルモデルには別途必要"
+            "NocoDB": "NocoDBは使用せず、ローカルモデルには別途必要"
           },
           {
             "項目": "料金",
-            "SnapOtter": "Communityエディションは無料、セルフホストの有料プランは1席ごと"
+            "NocoDB": "Communityエディションは無料、セルフホストの有料プランは1席ごと"
           },
           {
             "項目": "運営会社",
-            "SnapOtter": "NocoDB Inc（米国デラウェア州）"
+            "NocoDB": "NocoDB Inc（米国デラウェア州）"
           }
         ]
       },
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "プライバシーと制限",
         "content": [
-          "**セルフホスト環境では、レコードは自分のデータベースに残ります。プロンプトがそこから出るかどうかは、設定したモデルのエンドポイント次第です。** PromptQuorumは通信内容を検査しておらず、NocoDBがエンドポイントに何を送るかはドキュメントに書かれていません。"
+          "**ドキュメントによれば、セルフホスト環境ではレコードは自分で接続したデータベースに保存されます。プロンプトがそこから出るかどうかは、設定したモデルのエンドポイント次第です。** PromptQuorumは通信内容を検査しておらず、NocoDBがエンドポイントに何を送るかはドキュメントに書かれていません。"
         ],
         "items": [
           "テレメトリは初期状態で有効です。環境変数のドキュメントによればNC_DISABLE_TELEで無効にでき、有効のままにするよう求めています。",
@@ -1868,40 +1868,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "概览",
         "columns": [
           "项目",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "项目": "版本",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "项目": "最后更新",
-            "SnapOtter": "2026年12月22日"
+            "NocoDB": "2026年12月22日"
           },
           {
             "项目": "许可证",
-            "SnapOtter": "Sustainable Use License（fair-code）"
+            "NocoDB": "Sustainable Use License（fair-code）"
           },
           {
             "项目": "平台",
-            "SnapOtter": "Docker（Linux、macOS、Windows）；iPhone 和 iPad 应用"
+            "NocoDB": "Docker（Linux、macOS、Windows）；iPhone 和 iPad 应用"
           },
           {
             "项目": "硬件",
-            "SnapOtter": "不含模型时至少 2 vCPU、2 GB 内存、10 GB 磁盘"
+            "NocoDB": "不含模型时至少 2 vCPU、2 GB 内存、10 GB 磁盘"
           },
           {
             "项目": "GPU",
-            "SnapOtter": "NocoDB 不使用；本地模型需自备"
+            "NocoDB": "NocoDB 不使用；本地模型需自备"
           },
           {
             "项目": "价格",
-            "SnapOtter": "Community 版免费；自托管付费方案按席位计费"
+            "NocoDB": "Community 版免费；自托管付费方案按席位计费"
           },
           {
             "项目": "公司",
-            "SnapOtter": "NocoDB Inc（美国特拉华州）"
+            "NocoDB": "NocoDB Inc（美国特拉华州）"
           }
         ]
       },
@@ -1953,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "隐私与限制",
         "content": [
-          "**自托管时，你的记录保存在自己的数据库中；提示词是否离开，取决于你配置的模型接口。** PromptQuorum 未检查网络流量，文档也没有说明 NocoDB 会向接口发送什么。"
+          "**据文档，自托管安装把记录保存在你接入的数据库中；提示词是否离开，取决于你配置的模型接口。** PromptQuorum 未检查网络流量，文档也没有说明 NocoDB 会向接口发送什么。"
         ],
         "items": [
           "遥测默认开启；据环境变量文档，NC_DISABLE_TELE 可将其关闭，文档同时请用户保持开启。",
@@ -2208,40 +2208,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Visão geral",
         "columns": [
           "Atributo",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "Atributo": "Versão",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "Atributo": "Última atualização",
-            "SnapOtter": "22 de dezembro de 2026"
+            "NocoDB": "22 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
-            "SnapOtter": "Sustainable Use License (fair-code)"
+            "NocoDB": "Sustainable Use License (fair-code)"
           },
           {
             "Atributo": "Plataforma",
-            "SnapOtter": "Docker em Linux, macOS, Windows; app para iPhone e iPad"
+            "NocoDB": "Docker em Linux, macOS, Windows; app para iPhone e iPad"
           },
           {
             "Atributo": "Hardware",
-            "SnapOtter": "Mínimo de 2 vCPU, 2 GB de RAM e 10 GB de disco, sem modelo"
+            "NocoDB": "Mínimo de 2 vCPU, 2 GB de RAM e 10 GB de disco, sem modelo"
           },
           {
             "Atributo": "GPU",
-            "SnapOtter": "Não usada pelo NocoDB; um modelo local precisa da sua"
+            "NocoDB": "Não usada pelo NocoDB; um modelo local precisa da sua"
           },
           {
             "Atributo": "Preço",
-            "SnapOtter": "Edição Community grátis; planos auto-hospedados pagos por usuário"
+            "NocoDB": "Edição Community grátis; planos auto-hospedados pagos por usuário"
           },
           {
             "Atributo": "Empresa",
-            "SnapOtter": "NocoDB Inc, Delaware (Estados Unidos)"
+            "NocoDB": "NocoDB Inc, Delaware (Estados Unidos)"
           }
         ]
       },
@@ -2293,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "Privacidade e limites",
         "content": [
-          "**Em uma instalação auto-hospedada, seus registros ficam no seu próprio banco de dados; se os prompts saem dele depende do endpoint de modelo que você configurar.** O PromptQuorum não inspecionou o tráfego, e a documentação não diz o que o NocoDB envia ao endpoint."
+          "**Segundo a documentação, uma instalação auto-hospedada guarda os registros no banco de dados que você conecta; se os prompts saem dele depende do endpoint de modelo que você configurar.** O PromptQuorum não inspecionou o tráfego, e a documentação não diz o que o NocoDB envia ao endpoint."
         ],
         "items": [
           "A telemetria vem ativada por padrão; segundo a documentação das variáveis de ambiente, NC_DISABLE_TELE a desativa, e pede que ela seja mantida ativa.",
@@ -2548,40 +2548,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "نظرة سريعة",
         "columns": [
           "البند",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "البند": "الإصدار",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "البند": "آخر تحديث",
-            "SnapOtter": "22 ديسمبر 2026"
+            "NocoDB": "22 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
-            "SnapOtter": "Sustainable Use License (fair-code)"
+            "NocoDB": "Sustainable Use License (fair-code)"
           },
           {
             "البند": "المنصة",
-            "SnapOtter": "Docker على Linux وmacOS وWindows؛ تطبيق iPhone وiPad"
+            "NocoDB": "Docker على Linux وmacOS وWindows؛ تطبيق iPhone وiPad"
           },
           {
             "البند": "العتاد",
-            "SnapOtter": "حدّ أدنى 2 vCPU و2 GB ذاكرة و10 GB قرص، دون نموذج"
+            "NocoDB": "حدّ أدنى 2 vCPU و2 GB ذاكرة و10 GB قرص، دون نموذج"
           },
           {
             "البند": "GPU",
-            "SnapOtter": "لا يستخدمها NocoDB؛ والنموذج المحلي يحتاج وحدة خاصة به"
+            "NocoDB": "لا يستخدمها NocoDB؛ والنموذج المحلي يحتاج وحدة خاصة به"
           },
           {
             "البند": "السعر",
-            "SnapOtter": "إصدار Community مجاني؛ خطط الاستضافة الذاتية المدفوعة لكل مقعد"
+            "NocoDB": "إصدار Community مجاني؛ خطط الاستضافة الذاتية المدفوعة لكل مقعد"
           },
           {
             "البند": "الشركة",
-            "SnapOtter": "NocoDB Inc، ديلاوير (الولايات المتحدة)"
+            "NocoDB": "NocoDB Inc، ديلاوير (الولايات المتحدة)"
           }
         ]
       },
@@ -2633,7 +2633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "الخصوصية والقيود",
         "content": [
-          "**في التثبيت ذاتي الاستضافة تبقى سجلاتك في قاعدة بياناتك؛ وخروج المطالبات منها يعتمد على نقطة وصول النموذج التي تضبطها.** لم تفحص PromptQuorum حركة الشبكة، ولا يوضح التوثيق ما الذي يرسله NocoDB إلى نقطة الوصول."
+          "**بحسب التوثيق، يحفظ التثبيت ذاتي الاستضافة السجلات في قاعدة البيانات التي تربطها؛ وخروج المطالبات منها يعتمد على نقطة وصول النموذج التي تضبطها.** لم تفحص PromptQuorum حركة الشبكة، ولا يوضح التوثيق ما الذي يرسله NocoDB إلى نقطة الوصول."
         ],
         "items": [
           "القياس عن بُعد مفعّل افتراضيًا؛ وبحسب توثيق متغيرات البيئة يوقفه NC_DISABLE_TELE، ويطلب إبقاءه مفعّلًا.",
@@ -2888,40 +2888,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "한눈에 보기",
         "columns": [
           "항목",
-          "SnapOtter"
+          "NocoDB"
         ],
         "rows": [
           {
             "항목": "버전",
-            "SnapOtter": "2026.12.0"
+            "NocoDB": "2026.12.0"
           },
           {
             "항목": "최근 업데이트",
-            "SnapOtter": "2026년 12월 22일"
+            "NocoDB": "2026년 12월 22일"
           },
           {
             "항목": "라이선스",
-            "SnapOtter": "Sustainable Use License(fair-code)"
+            "NocoDB": "Sustainable Use License(fair-code)"
           },
           {
             "항목": "플랫폼",
-            "SnapOtter": "Docker(Linux, macOS, Windows), iPhone·iPad 앱"
+            "NocoDB": "Docker(Linux, macOS, Windows), iPhone·iPad 앱"
           },
           {
             "항목": "사양",
-            "SnapOtter": "모델 제외 최소 2 vCPU, RAM 2 GB, 디스크 10 GB"
+            "NocoDB": "모델 제외 최소 2 vCPU, RAM 2 GB, 디스크 10 GB"
           },
           {
             "항목": "GPU",
-            "SnapOtter": "NocoDB는 사용하지 않음, 로컬 모델은 별도 필요"
+            "NocoDB": "NocoDB는 사용하지 않음, 로컬 모델은 별도 필요"
           },
           {
             "항목": "가격",
-            "SnapOtter": "Community 에디션 무료, 자체 호스팅 유료 플랜은 좌석당"
+            "NocoDB": "Community 에디션 무료, 자체 호스팅 유료 플랜은 좌석당"
           },
           {
             "항목": "회사",
-            "SnapOtter": "NocoDB Inc(미국 델라웨어주)"
+            "NocoDB": "NocoDB Inc(미국 델라웨어주)"
           }
         ]
       },
@@ -2973,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "privacy",
         "title": "개인정보와 한계",
         "content": [
-          "**자체 호스팅 설치에서는 레코드가 내 데이터베이스에 남으며, 프롬프트가 밖으로 나가는지는 설정한 모델 엔드포인트에 달려 있습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았으며, NocoDB가 엔드포인트로 무엇을 보내는지는 문서에 나와 있지 않습니다."
+          "**문서에 따르면 자체 호스팅 설치는 레코드를 연결한 데이터베이스에 저장하며, 프롬프트가 밖으로 나가는지는 설정한 모델 엔드포인트에 달려 있습니다.** PromptQuorum은 네트워크 트래픽을 검사하지 않았으며, NocoDB가 엔드포인트로 무엇을 보내는지는 문서에 나와 있지 않습니다."
         ],
         "items": [
           "텔레메트리는 기본으로 켜져 있습니다. 환경 변수 문서에 따르면 NC_DISABLE_TELE로 끌 수 있으며, 문서는 켜 두기를 권합니다.",

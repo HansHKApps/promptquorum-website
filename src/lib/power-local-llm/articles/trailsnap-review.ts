@@ -171,40 +171,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "At a Glance",
         "columns": [
           "Attribute",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "Attribute": "Version",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "Attribute": "Last updated",
-            "SnapOtter": "23 December 2026"
+            "TrailSnap": "23 December 2026"
           },
           {
             "Attribute": "License",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "Attribute": "Platform",
-            "SnapOtter": "Windows, macOS (Apple Silicon), Linux; Docker and fnOS NAS; Android client"
+            "TrailSnap": "Windows, macOS (Apple Silicon), Linux; Docker and fnOS NAS; Android client"
           },
           {
             "Attribute": "Hardware",
-            "SnapOtter": "Docs give no RAM or disk figures"
+            "TrailSnap": "Docs give no RAM or disk figures"
           },
           {
             "Attribute": "GPU",
-            "SnapOtter": "Optional NVIDIA CUDA or Intel OpenVINO on Windows"
+            "TrailSnap": "Optional NVIDIA CUDA or Intel OpenVINO on Windows"
           },
           {
             "Attribute": "Price",
-            "SnapOtter": "Free"
+            "TrailSnap": "Free"
           },
           {
             "Attribute": "Company",
-            "SnapOtter": "No company named on the site"
+            "TrailSnap": "No company named on the site"
           }
         ]
       },
@@ -514,40 +514,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Auf einen Blick",
         "columns": [
           "Merkmal",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "Merkmal": "Version",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "Merkmal": "Letztes Update",
-            "SnapOtter": "23. Dezember 2026"
+            "TrailSnap": "23. Dezember 2026"
           },
           {
             "Merkmal": "Lizenz",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "Merkmal": "Plattform",
-            "SnapOtter": "Windows, macOS (Apple Silicon), Linux; Docker und fnOS-NAS; Android-Client"
+            "TrailSnap": "Windows, macOS (Apple Silicon), Linux; Docker und fnOS-NAS; Android-Client"
           },
           {
             "Merkmal": "Hardware",
-            "SnapOtter": "Dokumentation nennt keine RAM- oder Speicherwerte"
+            "TrailSnap": "Dokumentation nennt keine RAM- oder Speicherwerte"
           },
           {
             "Merkmal": "GPU",
-            "SnapOtter": "Optional NVIDIA CUDA oder Intel OpenVINO unter Windows"
+            "TrailSnap": "Optional NVIDIA CUDA oder Intel OpenVINO unter Windows"
           },
           {
             "Merkmal": "Preis",
-            "SnapOtter": "Kostenlos"
+            "TrailSnap": "Kostenlos"
           },
           {
             "Merkmal": "Firma",
-            "SnapOtter": "Auf der Website ist keine Firma genannt"
+            "TrailSnap": "Auf der Website ist keine Firma genannt"
           }
         ]
       },
@@ -857,40 +857,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "De un vistazo",
         "columns": [
           "Atributo",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "Atributo": "Versión",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "Atributo": "Última actualización",
-            "SnapOtter": "23 de diciembre de 2026"
+            "TrailSnap": "23 de diciembre de 2026"
           },
           {
             "Atributo": "Licencia",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "Atributo": "Plataforma",
-            "SnapOtter": "Windows, macOS (Apple Silicon), Linux; Docker y NAS fnOS; cliente Android"
+            "TrailSnap": "Windows, macOS (Apple Silicon), Linux; Docker y NAS fnOS; cliente Android"
           },
           {
             "Atributo": "Hardware",
-            "SnapOtter": "La documentación no da cifras de RAM ni de disco"
+            "TrailSnap": "La documentación no da cifras de RAM ni de disco"
           },
           {
             "Atributo": "GPU",
-            "SnapOtter": "NVIDIA CUDA o Intel OpenVINO opcionales en Windows"
+            "TrailSnap": "NVIDIA CUDA o Intel OpenVINO opcionales en Windows"
           },
           {
             "Atributo": "Precio",
-            "SnapOtter": "Gratis"
+            "TrailSnap": "Gratis"
           },
           {
             "Atributo": "Empresa",
-            "SnapOtter": "El sitio no nombra ninguna empresa"
+            "TrailSnap": "El sitio no nombra ninguna empresa"
           }
         ]
       },
@@ -1200,40 +1200,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "En bref",
         "columns": [
           "Critère",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "Critère": "Version",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "Critère": "Dernière mise à jour",
-            "SnapOtter": "23 décembre 2026"
+            "TrailSnap": "23 décembre 2026"
           },
           {
             "Critère": "Licence",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "Critère": "Plateforme",
-            "SnapOtter": "Windows, macOS (Apple Silicon), Linux ; Docker et NAS fnOS ; client Android"
+            "TrailSnap": "Windows, macOS (Apple Silicon), Linux ; Docker et NAS fnOS ; client Android"
           },
           {
             "Critère": "Matériel",
-            "SnapOtter": "La documentation ne donne ni RAM ni espace disque"
+            "TrailSnap": "La documentation ne donne ni RAM ni espace disque"
           },
           {
             "Critère": "GPU",
-            "SnapOtter": "NVIDIA CUDA ou Intel OpenVINO en option sous Windows"
+            "TrailSnap": "NVIDIA CUDA ou Intel OpenVINO en option sous Windows"
           },
           {
             "Critère": "Prix",
-            "SnapOtter": "Gratuit"
+            "TrailSnap": "Gratuit"
           },
           {
             "Critère": "Société",
-            "SnapOtter": "Aucune société nommée sur le site"
+            "TrailSnap": "Aucune société nommée sur le site"
           }
         ]
       },
@@ -1543,40 +1543,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "概要表",
         "columns": [
           "項目",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "項目": "バージョン",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "項目": "最終更新",
-            "SnapOtter": "2026年12月23日"
+            "TrailSnap": "2026年12月23日"
           },
           {
             "項目": "ライセンス",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "項目": "対応環境",
-            "SnapOtter": "Windows、macOS（Apple Silicon）、Linux、Docker、fnOS NAS、Androidクライアント"
+            "TrailSnap": "Windows、macOS（Apple Silicon）、Linux、Docker、fnOS NAS、Androidクライアント"
           },
           {
             "項目": "必要環境",
-            "SnapOtter": "ドキュメントにRAMやディスク容量の記載なし"
+            "TrailSnap": "ドキュメントにRAMやディスク容量の記載なし"
           },
           {
             "項目": "GPU",
-            "SnapOtter": "WindowsではNVIDIA CUDAまたはIntel OpenVINOを任意で使用"
+            "TrailSnap": "WindowsではNVIDIA CUDAまたはIntel OpenVINOを任意で使用"
           },
           {
             "項目": "料金",
-            "SnapOtter": "無料"
+            "TrailSnap": "無料"
           },
           {
             "項目": "運営会社",
-            "SnapOtter": "サイトに運営会社の記載なし"
+            "TrailSnap": "サイトに運営会社の記載なし"
           }
         ]
       },
@@ -1886,40 +1886,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "概览",
         "columns": [
           "项目",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "项目": "版本",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "项目": "最后更新",
-            "SnapOtter": "2026年12月23日"
+            "TrailSnap": "2026年12月23日"
           },
           {
             "项目": "许可证",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "项目": "平台",
-            "SnapOtter": "Windows、macOS（Apple 芯片）、Linux；Docker 和 fnOS NAS；Android 客户端"
+            "TrailSnap": "Windows、macOS（Apple 芯片）、Linux；Docker 和 fnOS NAS；Android 客户端"
           },
           {
             "项目": "硬件",
-            "SnapOtter": "文档未给出内存和磁盘数据"
+            "TrailSnap": "文档未给出内存和磁盘数据"
           },
           {
             "项目": "GPU",
-            "SnapOtter": "Windows 上可选 NVIDIA CUDA 或 Intel OpenVINO"
+            "TrailSnap": "Windows 上可选 NVIDIA CUDA 或 Intel OpenVINO"
           },
           {
             "项目": "价格",
-            "SnapOtter": "免费"
+            "TrailSnap": "免费"
           },
           {
             "项目": "公司",
-            "SnapOtter": "官网未写明公司"
+            "TrailSnap": "官网未写明公司"
           }
         ]
       },
@@ -2229,40 +2229,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Visão geral",
         "columns": [
           "Atributo",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "Atributo": "Versão",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "Atributo": "Última atualização",
-            "SnapOtter": "23 de dezembro de 2026"
+            "TrailSnap": "23 de dezembro de 2026"
           },
           {
             "Atributo": "Licença",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "Atributo": "Plataforma",
-            "SnapOtter": "Windows, macOS (Apple Silicon), Linux; Docker e NAS fnOS; cliente Android"
+            "TrailSnap": "Windows, macOS (Apple Silicon), Linux; Docker e NAS fnOS; cliente Android"
           },
           {
             "Atributo": "Hardware",
-            "SnapOtter": "A documentação não traz valores de RAM nem de disco"
+            "TrailSnap": "A documentação não traz valores de RAM nem de disco"
           },
           {
             "Atributo": "GPU",
-            "SnapOtter": "NVIDIA CUDA ou Intel OpenVINO opcionais no Windows"
+            "TrailSnap": "NVIDIA CUDA ou Intel OpenVINO opcionais no Windows"
           },
           {
             "Atributo": "Preço",
-            "SnapOtter": "Grátis"
+            "TrailSnap": "Grátis"
           },
           {
             "Atributo": "Empresa",
-            "SnapOtter": "O site não cita nenhuma empresa"
+            "TrailSnap": "O site não cita nenhuma empresa"
           }
         ]
       },
@@ -2572,40 +2572,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "نظرة سريعة",
         "columns": [
           "البند",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "البند": "الإصدار",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "البند": "آخر تحديث",
-            "SnapOtter": "23 ديسمبر 2026"
+            "TrailSnap": "23 ديسمبر 2026"
           },
           {
             "البند": "الرخصة",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "البند": "المنصة",
-            "SnapOtter": "Windows وmacOS (Apple Silicon) وLinux؛ Docker وNAS من نوع fnOS؛ عميل Android"
+            "TrailSnap": "Windows وmacOS (Apple Silicon) وLinux؛ Docker وNAS من نوع fnOS؛ عميل Android"
           },
           {
             "البند": "العتاد",
-            "SnapOtter": "لا يذكر التوثيق أرقام الذاكرة أو القرص"
+            "TrailSnap": "لا يذكر التوثيق أرقام الذاكرة أو القرص"
           },
           {
             "البند": "GPU",
-            "SnapOtter": "NVIDIA CUDA أو Intel OpenVINO اختياريان على Windows"
+            "TrailSnap": "NVIDIA CUDA أو Intel OpenVINO اختياريان على Windows"
           },
           {
             "البند": "السعر",
-            "SnapOtter": "مجاني"
+            "TrailSnap": "مجاني"
           },
           {
             "البند": "الشركة",
-            "SnapOtter": "لا يذكر الموقع اسم شركة"
+            "TrailSnap": "لا يذكر الموقع اسم شركة"
           }
         ]
       },
@@ -2915,40 +2915,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "한눈에 보기",
         "columns": [
           "항목",
-          "SnapOtter"
+          "TrailSnap"
         ],
         "rows": [
           {
             "항목": "버전",
-            "SnapOtter": "0.22.5"
+            "TrailSnap": "0.22.5"
           },
           {
             "항목": "최근 업데이트",
-            "SnapOtter": "2026년 12월 23일"
+            "TrailSnap": "2026년 12월 23일"
           },
           {
             "항목": "라이선스",
-            "SnapOtter": "AGPL-3.0"
+            "TrailSnap": "AGPL-3.0"
           },
           {
             "항목": "플랫폼",
-            "SnapOtter": "Windows, macOS(Apple Silicon), Linux, Docker, fnOS NAS, Android 클라이언트"
+            "TrailSnap": "Windows, macOS(Apple Silicon), Linux, Docker, fnOS NAS, Android 클라이언트"
           },
           {
             "항목": "사양",
-            "SnapOtter": "문서에 RAM·디스크 수치 없음"
+            "TrailSnap": "문서에 RAM·디스크 수치 없음"
           },
           {
             "항목": "GPU",
-            "SnapOtter": "Windows에서 NVIDIA CUDA 또는 Intel OpenVINO 선택 사용"
+            "TrailSnap": "Windows에서 NVIDIA CUDA 또는 Intel OpenVINO 선택 사용"
           },
           {
             "항목": "가격",
-            "SnapOtter": "무료"
+            "TrailSnap": "무료"
           },
           {
             "항목": "회사",
-            "SnapOtter": "사이트에 회사 이름 없음"
+            "TrailSnap": "사이트에 회사 이름 없음"
           }
         ]
       },
