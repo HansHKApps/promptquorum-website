@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -138951,6 +138951,159 @@
       "impressions": 256,
       "clicks": 2,
       "ctr": 0.0078125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6e5876c5-a3fa-4ab3-8331-a1603a6fb6a9",
+    "slug": "balcony-solar/deye-microinverter-balcony-solar",
+    "date": "2026-12-23T21:42:10.104Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Deye Balcony Solar Microinverter Profile",
+        "new": "Deye Profile: Balcony Solar Microinverters and Storage"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Deye: history, ownership, and microinverter product range for balcony solar.",
+        "new": "Deye profile for balcony solar: Shanghai listing, microinverter lineup, the 2023 German relay case and local data access; sources read 23 December 2026."
+      },
+      {
+        "field": "de.title",
+        "old": "Deye: Firmenprofil zum Mikrowechselrichter für Balkonkraftwerke",
+        "new": "Deye Balkonkraftwerk: Firmenprofil und Mikrowechselrichter"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Deye Balkonkraftwerk-Mikrowechselrichter im Profil",
+        "new": "Deye Balkonkraftwerk: Hersteller, Wechselrichter, Speicher"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firmenprofil zu Deye: Geschichte, Eigentümerstruktur und Mikrowechselrichter-Produktpalette für Balkonkraftwerke.",
+        "new": "Deye-Profil für Balkonkraftwerke: Börsennotierung, Mikrowechselrichter, Relais-Fall 2023 und lokaler Datenzugriff; Quellen gelesen am 23. Dezember 2026."
+      },
+      {
+        "field": "fr.title",
+        "old": "Deye : profil d\\'entreprise du micro-onduleur solaire de balcon",
+        "new": "Deye : profil du fabricant de micro-onduleurs et de stockage"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Profil Deye : micro-onduleur solaire balcon",
+        "new": "Micro-onduleur Deye : profil, gamme et stockage balcon"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de l\\'entreprise Deye : historique, actionnariat et gamme de micro-onduleurs pour le solaire de balcon.",
+        "new": "Profil Deye pour le solaire de balcon : cotation à Shanghai, micro-onduleurs, cas du relais de 2023 et accès local ; sources lues le 23 décembre 2026."
+      },
+      {
+        "field": "ja.title",
+        "old": "Deye:バルコニー太陽光用マイクロインバーター企業プロフィール",
+        "new": "Deye：マイクロインバーターと蓄電システムの企業プロフィール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Deyeバルコニー太陽光マイクロインバーター企業情報",
+        "new": "Deye企業プロフィール：マイクロインバーターと蓄電"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Deye社の企業プロフィールです。沿革、株主構成、バルコニー太陽光向けマイクロインバーター製品ラインナップを紹介します。",
+        "new": "ベランダソーラー向けDeyeの企業プロフィールです。上海上場、マイクロインバーターの製品群、2023年のドイツのリレー問題、ローカルデータ接続を2026年12月23日に読み取った出典で整理しました。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Deye(德业):阳台光伏微型逆变器企业概况",
+        "new": "Deye：微型逆变器与储能企业概况"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Deye阳台光伏微型逆变器企业概况",
+        "new": "Deye企业概况：阳台光伏微型逆变器、储能与德国继电器事件"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Deye企业概况:历史沿革、股权结构及阳台光伏微型逆变器产品线介绍。",
+        "new": "Deye阳台光伏企业概况：上海上市情况、微型逆变器产品线、2023年德国继电器事件、本地数据访问与质保，资料均读取于2026年12月23日。"
+      },
+      {
+        "field": "es.title",
+        "old": "Deye: perfil de la empresa de microinversores para solar de balcón",
+        "new": "Deye: perfil del fabricante de microinversores y almacenamiento"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Deye: perfil de microinversores solares de balcón",
+        "new": "Perfil de Deye: microinversores y almacenamiento"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de la empresa Deye: historia, propiedad y gama de productos de microinversores para energía solar de balcón.",
+        "new": "Perfil de Deye para solar de balcón: cotización en Shanghái, microinversores, relé de 2023 y acceso local; fuentes leídas el 23 de diciembre de 2026."
+      },
+      {
+        "field": "pt.title",
+        "old": "Deye: perfil da empresa de microinversores para energia solar de varanda",
+        "new": "Deye: perfil do fabricante de microinversores e armazenamento"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Deye: perfil de microinversores solares de varanda",
+        "new": "Perfil da Deye: microinversores e armazenamento solar"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Deye: histórico, propriedade e linha de produtos de microinversores para energia solar de varanda.",
+        "new": "Perfil da Deye para solar de varanda: listagem em Xangai, microinversores, o caso do relé de 2023 e acesso local; fontes lidas em 23 de dezembro de 2026."
+      },
+      {
+        "field": "ar.title",
+        "old": "Deye: ملف الشركة الخاص بالميكرو إنفرتر للطاقة الشمسية على الشرفة",
+        "new": "Deye: نبذة عن الشركة والمحولات الدقيقة والتخزين"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "ملف شركة Deye لميكرو إنفرتر الشرفة الشمسية",
+        "new": "نبذة عن Deye: محولات دقيقة وتخزين للشرفات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي لشركة Deye: التاريخ والملكية ومجموعة منتجات الميكرو إنفرتر للطاقة الشمسية على الشرفة.",
+        "new": "نبذة عن Deye للطاقة الشمسية على الشرفات: الإدراج في شنغهاي والمحولات الدقيقة وقضية المرحّل عام 2023 والوصول المحلي، بمصادر قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.title",
+        "old": "Deye: 발코니 태양광 마이크로인버터 기업 프로필",
+        "new": "Deye: 마이크로인버터와 저장장치 기업 소개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Deye 발코니 태양광 마이크로인버터 프로필",
+        "new": "Deye 기업 소개: 베란다 마이크로인버터와 저장장치"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Deye 기업 프로필: 연혁, 소유 구조, 발코니 태양광용 마이크로인버터 제품 라인업을 소개합니다.",
+        "new": "베란다 태양광용 Deye 기업 소개입니다. 상하이 상장, 마이크로인버터 제품군, 2023년 독일 릴레이 사례, 로컬 데이터 접근을 2026년 12월 23일에 읽은 출처로 정리했습니다."
+      }
+    ],
+    "reason": "Full primary-source refresh: company profile rewritten in 9 locales, relay case, datasheets, sources; DE/FR titles aligned to deye balkonkraftwerk / micro onduleur deye",
+    "queries": [
+      "deye balkonkraftwerk",
+      "balkonkraftwerk deye",
+      "micro onduleur deye",
+      "deye balcony",
+      "deye microinverter"
+    ],
+    "baseline": {
+      "position": 12,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
