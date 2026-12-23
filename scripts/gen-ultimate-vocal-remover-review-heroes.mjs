@@ -30,6 +30,9 @@ const L = {
   ko: { hl: ['무료, 코드는 MIT 라이선스', 'Windows·Mac 지원', '내 PC에서 직접 실행'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT (코드)', plat: '플랫폼', platV: 'Windows, Mac', footer: 'PromptQuorum 가이드' },
 }
 
+// Hero-only title overrides: the full article title wrapped mid-word (ja, ko) or rendered a stray space before the colon (ar).
+const HERO_TITLE = { ja: 'UVR 6 レビュー', ko: 'Ultimate Vocal Remover 6 리뷰', ar: 'مراجعة Ultimate Vocal Remover 6' }
+
 let generated = 0
 const failures = []
 const only = process.env.LANGS ? process.env.LANGS.split(',') : null
@@ -38,7 +41,7 @@ for (const lang of Object.keys(L)) {
   const t = L[lang]
   const spec = {
     lang,
-    title: stripMd(article[lang].title),
+    title: HERO_TITLE[lang] || stripMd(article[lang].title),
     highlights: t.hl,
     facts: [
       { label: t.price, value: t.priceV },

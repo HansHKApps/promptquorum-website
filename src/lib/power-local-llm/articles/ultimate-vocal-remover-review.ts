@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Ultimate Vocal Remover 6 is a free, MIT-licensed desktop app that separates vocals, instruments and stems on your own computer;** the maker released UVR 6 on 11 December 2026 and version 6.0.3 on 18 December, with Windows and Mac builds and Linux still to come.',
+      '**Ultimate Vocal Remover 6 is a free desktop app with MIT-licensed code that separates vocals, instruments and stems on your own computer;** the maker released UVR 6 on 11 December 2026 and version 6.0.3 on 18 December, with Windows and Mac builds and Linux still to come.',
     quickAnswerTop: {
       en: {
         question: 'What is Ultimate Vocal Remover and who is it for?',
@@ -95,13 +95,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'UVR 6, a complete rebuild, was released for Windows on 11 December 2026; version 6.0.3 of 18 December added macOS builds for Apple Silicon and Intel.',
           'Windows has four installers by graphics card (NVIDIA, RTX 50, AMD Radeon, DirectML); the standard one also runs on the CPU.',
           'Linux is not in UVR 6 yet; the maker points Linux users to UVR 5.6 (September 2023), which needs a manual setup.',
-          'The Windows and Mac installers are not signed, so both systems show a warning on first start; the maker lists checksums and three official websites.',
+          'The Windows and Mac installers are not signed, so both systems may show a warning on first start; the maker lists checksums and three official websites.',
           'PromptQuorum has not tested the app, so no claim here covers separation quality or speed.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Songs and recordings are usually protected by copyright. Separating stems for private practice is different from publishing, sampling or selling the result, so check the rights before you share anything. This is general information, not legal advice.',
+            text: 'Songs and recordings are usually protected by copyright. Whether separating a recording is allowed, even for private use, depends on the country and the rights holders\' terms; publishing, sampling or selling the result generally needs permission. Check the rights before you share anything. This is general information, not legal advice.',
           },
         ],
       },
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', 'How to get it': 'UVR 5.6 with manual Python setup; UVR 6 follows' },
           { 'Platform': '[Source code](https://github.com/Anjok07/ultimatevocalremovergui)', 'How to get it': 'GitHub repository (MIT license for the code)' },
         ],
-        note: 'On a Mac, the maker\'s guide says to open the .dmg, drag the app into Applications, open it once, then choose Open Anyway under System Settings, Privacy & Security.',
+        note: 'On a Mac, the maker\'s guide says to open the .dmg, drag the app into Applications, open it once, then choose Open Anyway under System Settings, Privacy & Security. The maker\'s guide advises comparing each file with the checksums on the release page. PromptQuorum cannot judge whether unsigned software is safe.',
       },
       requirements: {
         id: 'requirements',
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Not a fit: Linux users who want UVR 6 now. The maker says Linux follows the Mac version without giving a date.',
           'Not a fit: people who need signed installers. The maker says the Windows and Mac installers are not signed yet.',
-          'Unverified: separation quality and speed. PromptQuorum ran no tests. MusicRadar\'s test of 11 stem tools, published on 7 January 2026 before UVR 6, placed UVR fifth of its top five (13/20); it called the MDX-Net vocal separation "exceptional and entirely lossless" and the Demucs mode "decent for a free tool".',
+          'Unverified: separation quality and speed. PromptQuorum ran no tests. MusicRadar\'s test of 11 stem tools, published on 7 January 2026 before UVR 6, placed UVR fifth of its top five (13/20); it called the MDX-Net vocal separation "exceptional and entirely lossless" and the Demucs mode "decent for a free tool but not a threat to paid-for tools".',
           'Unverified: system RAM, video memory and disk needs for UVR 6, beyond the installer sizes.',
           'Unverified: network behaviour. The README\'s list of online requests is the maker\'s statement; PromptQuorum did not capture traffic.',
           'Unverified: the maker\'s location or legal entity. The developers are listed by GitHub handles and no page read names a company, so the directory shows no headquarters flag.',
@@ -232,7 +232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Ultimate Vocal Remover free?',
-            a: 'Yes. The app is free and open source, and the website and README link a donation page for people who want to support the project. The sources describe no paid tier. The README says other sites that use the UVR name or charge for it are not the maker\'s, and names one independent exception, UVR Online.',
+            a: 'The README calls the app free and open source, and the website and README link a donation page for people who want to support the project. The sources describe no paid tier. The README says other sites that use the UVR name or charge for it are not the maker\'s, and names one independent exception, UVR Online.',
           },
           {
             q: 'Is UVR 6 released, and which version is current?',
@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Ultimate Vocal Remover safe to download?',
-            a: 'PromptQuorum cannot judge safety. The maker names three official websites and the GitHub release page, publishes SHA-256 checksums for each file, and warns that other sites using the name are not his. Windows and macOS warn on first start because the installers are not signed.',
+            a: 'PromptQuorum cannot judge safety. The maker names three official websites and the GitHub release page, publishes SHA-256 checksums for each file, and warns that other sites using the name are not the maker\'s. Windows and macOS can warn on first start because the installers are not signed.',
           },
           {
             q: 'Do I need a graphics card?',
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ultimate Vocal Remover 6 is worth trying if you want free, local stem separation on Windows or Mac and can accept unsigned installers and a technical interface.**',
           'On paper it covers a lot: classic and newer model families, ensembles, a model Download Center, a results player, a command-line tool and four installers matched to graphics cards. The GitHub release page shows four releases in the first week, and the README lists in detail what the app fetches online.',
-          'The trade-offs are clear. UVR 6 is two weeks old, Linux users must stay on UVR 5, no privacy policy page or company is named, and hardware needs beyond the graphics-card list are unstated. PromptQuorum has not tested separation quality. Try it on a few songs you have the rights to use, and read the release notes before you update.',
+          'The trade-offs are clear. UVR 6 was released on 11 December 2026, Linux users must stay on UVR 5, no privacy policy page or company is named, and hardware needs beyond the graphics-card list are unstated. PromptQuorum has not tested separation quality. Try it on a few songs you have the rights to use, and read the release notes before you update.',
         ],
       },
       sources: {
@@ -381,13 +381,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'UVR 6, eine komplette Neuentwicklung, erschien am 11. Dezember 2026 für Windows; Version 6.0.3 vom 18. Dezember brachte macOS-Builds für Apple Silicon und Intel.',
           'Windows hat vier Installer je nach Grafikkarte (NVIDIA, RTX 50, AMD Radeon, DirectML); der Standard-Installer läuft auch auf der CPU.',
           'Linux ist in UVR 6 noch nicht enthalten; der Hersteller verweist Linux-Nutzer auf UVR 5.6 (September 2023), das eine manuelle Einrichtung braucht.',
-          'Die Installer für Windows und Mac sind nicht signiert, daher warnen beide Systeme beim ersten Start; der Hersteller nennt Prüfsummen und drei offizielle Websites.',
+          'Die Installer für Windows und Mac sind nicht signiert, daher können beide Systeme beim ersten Start warnen; der Hersteller nennt Prüfsummen und drei offizielle Websites.',
           'PromptQuorum hat die App nicht getestet; keine Aussage hier betrifft Trennqualität oder Geschwindigkeit.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Songs und Aufnahmen sind in der Regel urheberrechtlich geschützt. Stems für das private Üben zu trennen ist etwas anderes, als das Ergebnis zu veröffentlichen, zu samplen oder zu verkaufen; klären Sie die Rechte, bevor Sie etwas weitergeben. Dies ist eine allgemeine Information, keine Rechtsberatung.',
+            text: 'Songs und Aufnahmen sind in der Regel urheberrechtlich geschützt. Ob das Trennen einer Aufnahme erlaubt ist, auch für den privaten Gebrauch, hängt vom Land und von den Bedingungen der Rechteinhaber ab; das Veröffentlichen, Samplen oder Verkaufen des Ergebnisses braucht in der Regel eine Erlaubnis. Klären Sie die Rechte, bevor Sie etwas weitergeben. Dies ist eine allgemeine Information, keine Rechtsberatung.',
           },
         ],
       },
@@ -419,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', 'So bekommen Sie die App': 'UVR 5.6 mit manueller Python-Einrichtung; UVR 6 folgt' },
           { 'Plattform': '[Quellcode](https://github.com/Anjok07/ultimatevocalremovergui)', 'So bekommen Sie die App': 'GitHub-Repository (MIT-Lizenz für den Code)' },
         ],
-        note: 'Am Mac gilt laut Anleitung des Herstellers: die .dmg öffnen, die App in „Programme“ ziehen, einmal öffnen und dann unter Systemeinstellungen, Datenschutz & Sicherheit „Dennoch öffnen“ wählen.',
+        note: 'Am Mac gilt laut Anleitung des Herstellers: die .dmg öffnen, die App in „Programme“ ziehen, einmal öffnen und dann unter Systemeinstellungen, Datenschutz & Sicherheit „Dennoch öffnen“ wählen. Die Anleitung des Herstellers rät, jede Datei mit den Prüfsummen auf der Release-Seite zu vergleichen. PromptQuorum kann nicht beurteilen, ob unsignierte Software sicher ist.',
       },
       requirements: {
         id: 'requirements',
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Nicht geeignet: Linux-Nutzer, die UVR 6 jetzt wollen. Laut Hersteller folgt Linux auf die Mac-Version, ohne Datum.',
           'Nicht geeignet: Menschen, die signierte Installer brauchen. Laut Hersteller sind die Installer für Windows und Mac noch nicht signiert.',
-          'Nicht überprüft: Trennqualität und Geschwindigkeit. PromptQuorum hat keine Tests durchgeführt. Der Test von MusicRadar mit 11 Stem-Werkzeugen, veröffentlicht am 7. Januar 2026 vor UVR 6, setzte UVR auf Platz fünf seiner Top Five (13/20); die Trennung des Gesangs mit MDX-Net nannte er „exceptional and entirely lossless“ und den Demucs-Modus „decent for a free tool“.',
+          'Nicht überprüft: Trennqualität und Geschwindigkeit. PromptQuorum hat keine Tests durchgeführt. Der Test von MusicRadar mit 11 Stem-Werkzeugen, veröffentlicht am 7. Januar 2026 vor UVR 6, setzte UVR auf Platz fünf seiner Top Five (13/20); die Trennung des Gesangs mit MDX-Net nannte er „exceptional and entirely lossless“ und den Demucs-Modus „decent for a free tool but not a threat to paid-for tools“.',
           'Nicht überprüft: Arbeitsspeicher-, Grafikspeicher- und Platzbedarf von UVR 6 über die Größe der Installer hinaus.',
           'Nicht überprüft: das Netzwerkverhalten. Die Liste der Online-Anfragen im README ist eine Aussage des Herstellers; PromptQuorum hat keinen Datenverkehr mitgeschnitten.',
           'Nicht überprüft: Standort oder Rechtsträger des Herstellers. Die Entwickler sind mit GitHub-Namen aufgeführt, und keine gelesene Seite nennt eine Firma; daher zeigt das Verzeichnis keine Länderflagge.',
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Ultimate Vocal Remover kostenlos?',
-            a: 'Ja. Die App ist kostenlos und quelloffen, und Website und README verlinken eine Spendenseite für alle, die das Projekt unterstützen möchten. Die Quellen beschreiben keine Bezahlstufe. Laut README gehören andere Seiten, die den Namen UVR verwenden oder dafür Geld verlangen, nicht zum Hersteller; eine unabhängige Ausnahme, UVR Online, wird genannt.',
+            a: 'Laut README ist die App kostenlos und quelloffen, und Website und README verlinken eine Spendenseite für alle, die das Projekt unterstützen möchten. Die Quellen beschreiben keine Bezahlstufe. Laut README gehören andere Seiten, die den Namen UVR verwenden oder dafür Geld verlangen, nicht zum Hersteller; eine unabhängige Ausnahme, UVR Online, wird genannt.',
           },
           {
             q: 'Ist UVR6 erschienen, und welche Version ist aktuell?',
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Ultimate Vocal Remover sicher herunterzuladen?',
-            a: 'PromptQuorum kann die Sicherheit nicht beurteilen. Der Hersteller nennt drei offizielle Websites und die GitHub-Release-Seite, veröffentlicht SHA-256-Prüfsummen für jede Datei und warnt, dass andere Seiten mit dem Namen nicht von ihm stammen. Windows und macOS warnen beim ersten Start, weil die Installer nicht signiert sind.',
+            a: 'PromptQuorum kann die Sicherheit nicht beurteilen. Der Hersteller nennt drei offizielle Websites und die GitHub-Release-Seite, veröffentlicht SHA-256-Prüfsummen für jede Datei und warnt, dass andere Seiten mit dem Namen nicht vom Hersteller stammen. Windows und macOS können beim ersten Start warnen, weil die Installer nicht signiert sind.',
           },
           {
             q: 'Brauche ich eine Grafikkarte?',
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ultimate Vocal Remover 6 lohnt einen Versuch, wenn Sie kostenlose lokale Stem-Trennung unter Windows oder Mac wollen und unsignierte Installer sowie eine technische Oberfläche in Kauf nehmen.**',
           'Auf dem Papier deckt es viel ab: klassische und neuere Modellfamilien, Ensembles, ein Download-Center für Modelle, einen Ergebnis-Player, ein Kommandozeilenwerkzeug und vier auf Grafikkarten abgestimmte Installer. Die GitHub-Release-Seite zeigt vier Releases in der ersten Woche, und das README listet genau auf, was die App online abruft.',
-          'Die Abstriche sind klar. UVR 6 ist zwei Wochen alt, Linux-Nutzer müssen bei UVR 5 bleiben, eine Datenschutzerklärung und eine Firma sind nicht genannt, und der Hardwarebedarf jenseits der Grafikkartenliste ist offen. PromptQuorum hat die Trennqualität nicht getestet. Probieren Sie es an einigen Songs, deren Rechte Sie besitzen, und lesen Sie vor einem Update die Release-Notes.',
+          'Die Abstriche sind klar. UVR 6 wurde am 11. Dezember 2026 veröffentlicht, Linux-Nutzer müssen bei UVR 5 bleiben, eine Datenschutzerklärung und eine Firma sind nicht genannt, und der Hardwarebedarf jenseits der Grafikkartenliste ist offen. PromptQuorum hat die Trennqualität nicht getestet. Probieren Sie es an einigen Songs, deren Rechte Sie besitzen, und lesen Sie vor einem Update die Release-Notes.',
         ],
       },
       sources: {
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Ultimate Vocal Remover 6 es una app de escritorio gratuita, con código bajo licencia MIT, que separa voz, instrumentos y stems en tu PC;** UVR 6 salió el 11 de diciembre de 2026 y la versión 6.0.3 el 18 de diciembre, con Windows y Mac; Linux sigue pendiente.',
+      '**Ultimate Vocal Remover 6 es una app de escritorio gratuita, con código bajo licencia MIT, que separa voz, instrumentos y stems en tu PC;** UVR 6 salió el 11 de diciembre de 2026 y la 6.0.3 el 18 de diciembre, con Windows y Mac; Linux sigue pendiente.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Ultimate Vocal Remover y para quién es?',
@@ -667,13 +667,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'UVR 6, una reconstrucción completa, salió para Windows el 11 de diciembre de 2026; la versión 6.0.3 del 18 de diciembre añadió compilaciones para macOS con Apple Silicon e Intel.',
           'Windows tiene cuatro instaladores según la tarjeta gráfica (NVIDIA, RTX 50, AMD Radeon, DirectML); el estándar también funciona con la CPU.',
           'Linux aún no está en UVR 6; el desarrollador remite a los usuarios de Linux a UVR 5.6 (septiembre de 2023), que requiere una configuración manual.',
-          'Los instaladores de Windows y Mac no están firmados, así que ambos sistemas muestran un aviso en el primer arranque; el desarrollador publica sumas de comprobación y tres sitios oficiales.',
+          'Los instaladores de Windows y Mac no están firmados, así que ambos sistemas pueden mostrar un aviso en el primer arranque; el desarrollador publica sumas de comprobación y tres sitios oficiales.',
           'PromptQuorum no ha probado la app, así que ninguna afirmación de aquí se refiere a la calidad ni a la velocidad de la separación.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Las canciones y grabaciones suelen estar protegidas por derechos de autor. Separar stems para practicar en privado no es lo mismo que publicar, samplear o vender el resultado, así que comprueba los derechos antes de compartir nada. Es información general, no asesoramiento jurídico.',
+            text: 'Las canciones y grabaciones suelen estar protegidas por derechos de autor. Si se permite separar una grabación, incluso para uso privado, depende del país y de las condiciones de los titulares de los derechos; publicar, samplear o vender el resultado suele requerir permiso. Comprueba los derechos antes de compartir nada. Es información general, no asesoramiento jurídico.',
           },
         ],
       },
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', 'Cómo conseguirla': 'UVR 5.6 con configuración manual en Python; UVR 6 llegará' },
           { 'Plataforma': '[Código fuente](https://github.com/Anjok07/ultimatevocalremovergui)', 'Cómo conseguirla': 'Repositorio de GitHub (licencia MIT para el código)' },
         ],
-        note: 'En Mac, la guía del desarrollador indica abrir el .dmg, arrastrar la app a Aplicaciones, abrirla una vez y elegir «Abrir igualmente» en Ajustes del Sistema, Privacidad y seguridad.',
+        note: 'En Mac, la guía del desarrollador indica abrir el .dmg, arrastrar la app a Aplicaciones, abrirla una vez y elegir «Abrir igualmente» en Ajustes del Sistema, Privacidad y seguridad. La guía del desarrollador aconseja comparar cada archivo con las sumas de comprobación de la página de versiones. PromptQuorum no puede juzgar si el software sin firmar es seguro.',
       },
       requirements: {
         id: 'requirements',
@@ -772,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'No encaja: usuarios de Linux que quieren UVR 6 ya. El desarrollador dice que Linux llegará después de la versión para Mac, sin fecha.',
           'No encaja: quien necesita instaladores firmados. El desarrollador dice que los instaladores de Windows y Mac aún no están firmados.',
-          'Sin verificar: calidad y velocidad de la separación. PromptQuorum no hizo pruebas. La prueba de MusicRadar con 11 herramientas de stems, publicada el 7 de enero de 2026, antes de UVR 6, situó a UVR quinto de sus cinco primeros (13/20); calificó la separación de voz con MDX-Net de «exceptional and entirely lossless» y el modo Demucs de «decent for a free tool».',
+          'Sin verificar: calidad y velocidad de la separación. PromptQuorum no hizo pruebas. La prueba de MusicRadar con 11 herramientas de stems, publicada el 7 de enero de 2026, antes de UVR 6, situó a UVR quinto de sus cinco primeros (13/20); calificó la separación de voz con MDX-Net de «exceptional and entirely lossless» y el modo Demucs de «decent for a free tool but not a threat to paid-for tools».',
           'Sin verificar: necesidades de RAM, memoria de vídeo y disco de UVR 6, más allá del tamaño de los instaladores.',
           'Sin verificar: el comportamiento de red. La lista de peticiones en línea del README es una afirmación del desarrollador; PromptQuorum no capturó tráfico.',
           'Sin verificar: la ubicación o la entidad legal del desarrollador. Los desarrolladores aparecen con usuarios de GitHub y ninguna página leída nombra una empresa, por eso el directorio no muestra bandera de sede.',
@@ -804,7 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis Ultimate Vocal Remover?',
-            a: 'Sí. La app es gratuita y de código abierto, y el sitio web y el README enlazan una página de donaciones para quien quiera apoyar el proyecto. Las fuentes no describen ningún nivel de pago. El README dice que otros sitios que usan el nombre UVR o cobran por él no son del desarrollador, y nombra una excepción independiente, UVR Online.',
+            a: 'Según el README, la app es gratuita y de código abierto, y el sitio web y el README enlazan una página de donaciones para quien quiera apoyar el proyecto. Las fuentes no describen ningún nivel de pago. El README dice que otros sitios que usan el nombre UVR o cobran por él no son del desarrollador, y nombra una excepción independiente, UVR Online.',
           },
           {
             q: '¿Ya se publicó UVR 6 y cuál es la versión actual?',
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es seguro descargar Ultimate Vocal Remover?',
-            a: 'PromptQuorum no puede juzgar la seguridad. El desarrollador nombra tres sitios oficiales y la página de versiones de GitHub, publica sumas de comprobación SHA-256 de cada archivo y advierte de que otros sitios con el nombre no son suyos. Windows y macOS avisan en el primer arranque porque los instaladores no están firmados.',
+            a: 'PromptQuorum no puede juzgar la seguridad. El desarrollador nombra tres sitios oficiales y la página de versiones de GitHub, publica sumas de comprobación SHA-256 de cada archivo y advierte de que otros sitios con el nombre no son del desarrollador. Windows y macOS pueden avisar en el primer arranque porque los instaladores no están firmados.',
           },
           {
             q: '¿Necesito tarjeta gráfica?',
@@ -838,7 +838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ultimate Vocal Remover 6 merece la pena si quieres separar stems en local y gratis en Windows o Mac y aceptas instaladores sin firmar y una interfaz técnica.**',
           'Sobre el papel cubre mucho: familias de modelos clásicas y nuevas, ensembles, un Download Center de modelos, un reproductor de resultados, una herramienta de línea de comandos y cuatro instaladores adaptados a las tarjetas gráficas. La página de versiones de GitHub muestra cuatro versiones en la primera semana, y el README detalla lo que la app descarga en línea.',
-          'Las contrapartidas son claras. UVR 6 tiene dos semanas, los usuarios de Linux deben seguir con UVR 5, no se nombra ninguna política de privacidad ni empresa, y los requisitos de hardware más allá de la lista de tarjetas gráficas no se indican. PromptQuorum no ha probado la calidad de la separación. Pruébalo con unas pocas canciones cuyos derechos tengas y lee las notas de versión antes de actualizar.',
+          'Las contrapartidas son claras. UVR 6 salió el 11 de diciembre de 2026, los usuarios de Linux deben seguir con UVR 5, no se nombra ninguna política de privacidad ni empresa, y los requisitos de hardware más allá de la lista de tarjetas gráficas no se indican. PromptQuorum no ha probado la calidad de la separación. Pruébalo con unas pocas canciones cuyos derechos tengas y lee las notas de versión antes de actualizar.',
         ],
       },
       sources: {
@@ -903,7 +903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Ultimate Vocal Remover 6 est une application de bureau gratuite, au code sous licence MIT, qui sépare voix, instruments et stems sur votre PC ;** UVR 6 est sorti le 11 décembre 2026, la version 6.0.3 le 18 décembre, avec Windows et Mac ; Linux reste à venir.',
+      '**Ultimate Vocal Remover 6 est une application de bureau gratuite, au code sous licence MIT, qui sépare voix, instruments et stems sur votre PC ;** UVR 6 est sorti le 11 décembre 2026, la 6.0.3 le 18 décembre, avec Windows et Mac ; Linux reste à venir.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'Ultimate Vocal Remover et à qui s\'adresse-t-il ?',
@@ -953,13 +953,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'UVR 6, une refonte complète, est sorti pour Windows le 11 décembre 2026 ; la version 6.0.3 du 18 décembre a ajouté des versions macOS pour Apple Silicon et Intel.',
           'Windows propose quatre installeurs selon la carte graphique (NVIDIA, RTX 50, AMD Radeon, DirectML) ; l\'installeur standard fonctionne aussi sur le processeur.',
           'Linux n\'est pas encore dans UVR 6 ; le développeur renvoie les utilisateurs Linux vers UVR 5.6 (septembre 2023), qui demande une installation manuelle.',
-          'Les installeurs Windows et Mac ne sont pas signés, donc les deux systèmes affichent un avertissement au premier lancement ; le développeur publie des sommes de contrôle et trois sites officiels.',
+          'Les installeurs Windows et Mac ne sont pas signés, donc les deux systèmes peuvent afficher un avertissement au premier lancement ; le développeur publie des sommes de contrôle et trois sites officiels.',
           'PromptQuorum n\'a pas testé l\'application : aucune affirmation ici ne porte sur la qualité ou la vitesse de séparation.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Les morceaux et enregistrements sont généralement protégés par le droit d\'auteur. Séparer des stems pour s\'entraîner en privé n\'est pas la même chose que publier, échantillonner ou vendre le résultat ; vérifiez les droits avant de partager quoi que ce soit. Il s\'agit d\'une information générale, pas d\'un conseil juridique.',
+            text: 'Les morceaux et enregistrements sont généralement protégés par le droit d\'auteur. La possibilité de séparer un enregistrement, même pour un usage privé, dépend du pays et des conditions des ayants droit ; publier, échantillonner ou vendre le résultat nécessite généralement une autorisation. Vérifiez les droits avant de partager quoi que ce soit. Il s\'agit d\'une information générale, pas d\'un conseil juridique.',
           },
         ],
       },
@@ -991,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', 'Comment l\'obtenir': 'UVR 5.6 avec installation Python manuelle ; UVR 6 suivra' },
           { 'Plateforme': '[Code source](https://github.com/Anjok07/ultimatevocalremovergui)', 'Comment l\'obtenir': 'Dépôt GitHub (licence MIT pour le code)' },
         ],
-        note: 'Sur Mac, le guide du développeur indique d\'ouvrir le .dmg, de glisser l\'application dans Applications, de l\'ouvrir une fois, puis de choisir « Ouvrir quand même » dans Réglages Système, Confidentialité et sécurité.',
+        note: 'Sur Mac, le guide du développeur indique d\'ouvrir le .dmg, de glisser l\'application dans Applications, de l\'ouvrir une fois, puis de choisir « Ouvrir quand même » dans Réglages Système, Confidentialité et sécurité. Le guide du développeur conseille de comparer chaque fichier aux sommes de contrôle de la page des versions. PromptQuorum ne peut pas juger si un logiciel non signé est sûr.',
       },
       requirements: {
         id: 'requirements',
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Ne convient pas : les utilisateurs Linux qui veulent UVR 6 tout de suite. Le développeur indique que Linux suivra la version Mac, sans date.',
           'Ne convient pas : ceux qui ont besoin d\'installeurs signés. Le développeur indique que les installeurs Windows et Mac ne sont pas encore signés.',
-          'Non vérifié : qualité et vitesse de séparation. PromptQuorum n\'a mené aucun test. Le test de MusicRadar sur 11 outils de stems, publié le 7 janvier 2026 avant UVR 6, a classé UVR cinquième de son top cinq (13/20) ; il a qualifié la séparation vocale MDX-Net de « exceptional and entirely lossless » et le mode Demucs de « decent for a free tool ».',
+          'Non vérifié : qualité et vitesse de séparation. PromptQuorum n\'a mené aucun test. Le test de MusicRadar sur 11 outils de stems, publié le 7 janvier 2026 avant UVR 6, a classé UVR cinquième de son top cinq (13/20) ; il a qualifié la séparation vocale MDX-Net de « exceptional and entirely lossless » et le mode Demucs de « decent for a free tool but not a threat to paid-for tools ».',
           'Non vérifié : besoins en RAM, en mémoire vidéo et en disque d\'UVR 6, au-delà de la taille des installeurs.',
           'Non vérifié : le comportement réseau. La liste des requêtes en ligne du README est une déclaration du développeur ; PromptQuorum n\'a pas capturé de trafic.',
           'Non vérifié : la localisation ou l\'entité juridique du développeur. Les développeurs sont cités par pseudos GitHub et aucune page lue ne nomme de société, d\'où l\'absence de drapeau de siège dans l\'annuaire.',
@@ -1090,7 +1090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ultimate Vocal Remover est-il gratuit ?',
-            a: 'Oui. L\'application est gratuite et open source, et le site et le README renvoient vers une page de dons pour ceux qui veulent soutenir le projet. Les sources ne décrivent aucune offre payante. Le README indique que les autres sites qui utilisent le nom UVR ou le font payer ne sont pas ceux du développeur, et cite une exception indépendante, UVR Online.',
+            a: 'Selon le README, l\'application est gratuite et open source, et le site et le README renvoient vers une page de dons pour ceux qui veulent soutenir le projet. Les sources ne décrivent aucune offre payante. Le README indique que les autres sites qui utilisent le nom UVR ou le font payer ne sont pas ceux du développeur, et cite une exception indépendante, UVR Online.',
           },
           {
             q: 'UVR 6 est-il sorti, et quelle est la version actuelle ?',
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Peut-on télécharger Ultimate Vocal Remover en sécurité ?',
-            a: 'PromptQuorum ne peut pas juger de la sécurité. Le développeur cite trois sites officiels et la page des versions GitHub, publie des sommes de contrôle SHA-256 pour chaque fichier et prévient que les autres sites portant le nom ne sont pas les siens. Windows et macOS avertissent au premier lancement parce que les installeurs ne sont pas signés.',
+            a: 'PromptQuorum ne peut pas juger de la sécurité. Le développeur cite trois sites officiels et la page des versions GitHub, publie des sommes de contrôle SHA-256 pour chaque fichier et prévient que les autres sites portant le nom ne sont pas ceux du développeur. Windows et macOS peuvent avertir au premier lancement parce que les installeurs ne sont pas signés.',
           },
           {
             q: 'Faut-il une carte graphique ?',
@@ -1124,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ultimate Vocal Remover 6 vaut l\'essai si vous voulez séparer des stems en local et gratuitement sous Windows ou Mac et acceptez des installeurs non signés et une interface technique.**',
           'Sur le papier, il couvre beaucoup : familles de modèles classiques et récentes, ensembles, un Download Center de modèles, un lecteur de résultats, un outil en ligne de commande et quatre installeurs adaptés aux cartes graphiques. La page des versions GitHub montre quatre versions la première semaine, et le README détaille ce que l\'application récupère en ligne.',
-          'Les compromis sont clairs. UVR 6 a deux semaines, les utilisateurs Linux doivent rester sur UVR 5, aucune politique de confidentialité ni société n\'est nommée, et les besoins matériels au-delà de la liste des cartes graphiques ne sont pas indiqués. PromptQuorum n\'a pas testé la qualité de séparation. Essayez-le sur quelques morceaux dont vous détenez les droits et lisez les notes de version avant de mettre à jour.',
+          'Les compromis sont clairs. UVR 6 est sorti le 11 décembre 2026, les utilisateurs Linux doivent rester sur UVR 5, aucune politique de confidentialité ni société n\'est nommée, et les besoins matériels au-delà de la liste des cartes graphiques ne sont pas indiqués. PromptQuorum n\'a pas testé la qualité de séparation. Essayez-le sur quelques morceaux dont vous détenez les droits et lisez les notes de version avant de mettre à jour.',
         ],
       },
       sources: {
@@ -1239,13 +1239,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '全面的に作り直したUVR 6は、2026年12月11日にWindows向けに公開されました。12月18日のバージョン6.0.3でApple SiliconとIntel向けのmacOSビルドが加わりました。',
           'Windowsにはグラフィックスカードごとに4種類のインストーラーがあります（NVIDIA、RTX 50、AMD Radeon、DirectML）。標準のインストーラーはCPUでも動作します。',
           'UVR 6のLinux版はまだありません。開発者はLinux利用者にUVR 5.6（2023年9月）を案内しており、手動セットアップが必要です。',
-          'WindowsとMacのインストーラーは署名されていないため、初回起動時にどちらのOSも警告を表示します。開発者はチェックサムと3つの公式サイトを示しています。',
+          'WindowsとMacのインストーラーは署名されていないため、初回起動時にどちらのOSも警告を表示することがあります。開発者はチェックサムと3つの公式サイトを示しています。',
           'PromptQuorumはこのアプリを試していないため、ここでの記述は分離の品質や速度には触れていません。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '曲や録音は通常、著作権で保護されています。個人的な練習のためにステムを分離することと、結果を公開、サンプリング、販売することは別の問題です。共有する前に権利を確認してください。これは一般的な情報であり、法的助言ではありません。',
+            text: '曲や録音は通常、著作権で保護されています。録音を分離してよいかどうかは、私的利用であっても、国や権利者の条件によって異なります。結果を公開、サンプリング、販売する場合は、一般に許可が必要です。共有する前に権利を確認してください。これは一般的な情報であり、法的助言ではありません。',
           },
         ],
       },
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', '入手方法': 'UVR 5.6をPythonで手動セットアップ。UVR 6は後日' },
           { 'プラットフォーム': '[ソースコード](https://github.com/Anjok07/ultimatevocalremovergui)', '入手方法': 'GitHubリポジトリ（コードはMITライセンス）' },
         ],
-        note: 'Macでは、開発者のガイドによると、.dmgを開いてアプリを「アプリケーション」へドラッグし、一度開いてから、システム設定の「プライバシーとセキュリティ」で「このまま開く」を選びます。',
+        note: 'Macでは、開発者のガイドによると、.dmgを開いてアプリを「アプリケーション」へドラッグし、一度開いてから、システム設定の「プライバシーとセキュリティ」で「このまま開く」を選びます。開発者のガイドは、各ファイルをリリースページのチェックサムと照合するよう勧めています。PromptQuorumは、署名のないソフトウェアが安全かどうかを判断できません。',
       },
       requirements: {
         id: 'requirements',
@@ -1344,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '向かない人：今すぐUVR 6をLinuxで使いたい人。開発者は、LinuxはMac版の後になると述べていますが、日付は示していません。',
           '向かない人：署名済みのインストーラーが必要な人。開発者は、WindowsとMacのインストーラーはまだ署名されていないと述べています。',
-          '未確認：分離の品質と速度。PromptQuorumはテストをしていません。UVR 6より前の2026年1月7日にMusicRadarが公開した11種類のステム分離ツールのテストでは、UVRは上位5つの5位（13/20）で、MDX-Netでのボーカル分離を「exceptional and entirely lossless」、Demucsモードを「decent for a free tool」と評しました。',
+          '未確認：分離の品質と速度。PromptQuorumはテストをしていません。UVR 6より前の2026年1月7日にMusicRadarが公開した11種類のステム分離ツールのテストでは、UVRは上位5つの5位（13/20）で、MDX-Netでのボーカル分離を「exceptional and entirely lossless」、Demucsモードを「decent for a free tool but not a threat to paid-for tools」と評しました。',
           '未確認：インストーラーのサイズ以外の、UVR 6に必要なメインメモリ、ビデオメモリ、ディスク容量。',
           '未確認：ネットワークの挙動。READMEにあるオンラインリクエストの一覧は開発者の記述であり、PromptQuorumは通信を取得していません。',
           '未確認：開発者の所在地や法人。開発者はGitHubのアカウント名で示され、読んだどのページにも会社名がないため、ディレクトリには本社の国旗を表示していません。',
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ultimate Vocal Removerは無料ですか？',
-            a: 'はい。アプリは無料のオープンソースで、ウェブサイトとREADMEには支援したい人向けの寄付ページへのリンクがあります。情報源に有料プランの記載はありません。READMEは、UVRの名前を使う、または料金を取る他のサイトは開発者のものではないと述べ、独立した例外としてUVR Onlineを挙げています。',
+            a: 'READMEはアプリを無料のオープンソースとしており、ウェブサイトとREADMEには支援したい人向けの寄付ページへのリンクがあります。情報源に有料プランの記載はありません。READMEは、UVRの名前を使う、または料金を取る他のサイトは開発者のものではないと述べ、独立した例外としてUVR Onlineを挙げています。',
           },
           {
             q: 'UVR6は公開されていますか。現在のバージョンは？',
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ultimate Vocal Removerは安全にダウンロードできますか？',
-            a: 'PromptQuorumは安全性を判断できません。開発者は3つの公式サイトとGitHubのリリースページを示し、各ファイルのSHA-256チェックサムを公開し、同じ名前を使う他のサイトは自分のものではないと注意しています。インストーラーが署名されていないため、WindowsとmacOSは初回起動時に警告します。',
+            a: 'PromptQuorumは安全性を判断できません。開発者は3つの公式サイトとGitHubのリリースページを示し、各ファイルのSHA-256チェックサムを公開し、同じ名前を使う他のサイトは開発者のものではないと注意しています。インストーラーが署名されていないため、WindowsとmacOSは初回起動時に警告することがあります。',
           },
           {
             q: 'グラフィックスカードは必要ですか？',
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ultimate Vocal Remover 6は、WindowsまたはMacで無料のローカルステム分離をしたく、署名のないインストーラーや技術的な画面を受け入れられる人なら、試す価値があります。**',
           '紙面上は幅広くそろっています。従来と新しいモデルファミリー、アンサンブル、モデルのDownload Center、結果プレーヤー、コマンドラインツール、グラフィックスカードに合わせた4つのインストーラーです。GitHubのリリースページには最初の1週間で4つのリリースが載っており、READMEにはアプリがオンラインで取得するものが詳しく書かれています。',
-          'トレードオフははっきりしています。UVR 6は公開から2週間ほどで、Linuxの利用者はUVR 5にとどまる必要があり、プライバシーポリシーのページも会社名もなく、グラフィックスカードの一覧以外のハードウェア要件は示されていません。PromptQuorumは分離の品質を試していません。権利を持つ曲で何曲か試し、更新の前にリリースノートを読んでください。',
+          'トレードオフははっきりしています。UVR 6は2026年12月11日に公開されたもので、Linuxの利用者はUVR 5にとどまる必要があり、プライバシーポリシーのページも会社名もなく、グラフィックスカードの一覧以外のハードウェア要件は示されていません。PromptQuorumは分離の品質を試していません。権利を持つ曲で何曲か試し、更新の前にリリースノートを読んでください。',
         ],
       },
       sources: {
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**O Ultimate Vocal Remover 6 é um app de desktop gratuito, com código sob licença MIT, que separa vocais, instrumentos e stems localmente;** o UVR 6 saiu em 11 de dezembro de 2026, a versão 6.0.3 em 18 de dezembro, com Windows e Mac; Linux ainda por vir.',
+      '**O Ultimate Vocal Remover 6 é um app de desktop gratuito, com código sob licença MIT, que separa vocais, instrumentos e stems localmente;** o UVR 6 saiu em 11 de dezembro de 2026, a 6.0.3 em 18 de dezembro, com Windows e Mac; Linux ainda por vir.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Ultimate Vocal Remover e para quem ele serve?',
@@ -1525,13 +1525,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O UVR 6, uma reconstrução completa, saiu para Windows em 11 de dezembro de 2026; a versão 6.0.3, de 18 de dezembro, trouxe builds para macOS em Apple Silicon e Intel.',
           'O Windows tem quatro instaladores conforme a placa de vídeo (NVIDIA, RTX 50, AMD Radeon, DirectML); o instalador padrão também roda na CPU.',
           'O Linux ainda não está no UVR 6; o desenvolvedor indica o UVR 5.6 (setembro de 2023) para usuários de Linux, que exige configuração manual.',
-          'Os instaladores de Windows e Mac não são assinados, então os dois sistemas mostram um aviso na primeira abertura; o desenvolvedor publica checksums e três sites oficiais.',
+          'Os instaladores de Windows e Mac não são assinados, então os dois sistemas podem mostrar um aviso na primeira abertura; o desenvolvedor publica checksums e três sites oficiais.',
           'A PromptQuorum não testou o app, então nenhuma afirmação aqui trata de qualidade ou velocidade de separação.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Músicas e gravações costumam ser protegidas por direitos autorais. Separar stems para praticar em particular é diferente de publicar, samplear ou vender o resultado; confira os direitos antes de compartilhar qualquer coisa. Esta é uma informação geral, não aconselhamento jurídico.',
+            text: 'Músicas e gravações costumam ser protegidas por direitos autorais. Se é permitido separar uma gravação, mesmo para uso privado, depende do país e dos termos dos titulares dos direitos; publicar, samplear ou vender o resultado geralmente exige permissão. Confira os direitos antes de compartilhar qualquer coisa. Esta é uma informação geral, não aconselhamento jurídico.',
           },
         ],
       },
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', 'Como obter': 'UVR 5.6 com configuração manual em Python; UVR 6 virá' },
           { 'Plataforma': '[Código-fonte](https://github.com/Anjok07/ultimatevocalremovergui)', 'Como obter': 'Repositório do GitHub (licença MIT para o código)' },
         ],
-        note: 'No Mac, o guia do desenvolvedor manda abrir o .dmg, arrastar o app para Aplicativos, abri-lo uma vez e escolher «Abrir Mesmo Assim» em Ajustes do Sistema, Privacidade e Segurança.',
+        note: 'No Mac, o guia do desenvolvedor manda abrir o .dmg, arrastar o app para Aplicativos, abri-lo uma vez e escolher «Abrir Mesmo Assim» em Ajustes do Sistema, Privacidade e Segurança. O guia do desenvolvedor aconselha comparar cada arquivo com os checksums da página de versões. A PromptQuorum não pode avaliar se um software sem assinatura é seguro.',
       },
       requirements: {
         id: 'requirements',
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Não combina: usuários de Linux que querem o UVR 6 agora. O desenvolvedor diz que o Linux vem depois da versão para Mac, sem data.',
           'Não combina: quem precisa de instaladores assinados. O desenvolvedor diz que os instaladores de Windows e Mac ainda não são assinados.',
-          'Não verificado: qualidade e velocidade da separação. A PromptQuorum não fez testes. O teste da MusicRadar com 11 ferramentas de stems, publicado em 7 de janeiro de 2026, antes do UVR 6, colocou o UVR em quinto entre os cinco primeiros (13/20); chamou a separação de vocais com MDX-Net de «exceptional and entirely lossless» e o modo Demucs de «decent for a free tool».',
+          'Não verificado: qualidade e velocidade da separação. A PromptQuorum não fez testes. O teste da MusicRadar com 11 ferramentas de stems, publicado em 7 de janeiro de 2026, antes do UVR 6, colocou o UVR em quinto entre os cinco primeiros (13/20); chamou a separação de vocais com MDX-Net de «exceptional and entirely lossless» e o modo Demucs de «decent for a free tool but not a threat to paid-for tools».',
           'Não verificado: necessidades de RAM, memória de vídeo e disco do UVR 6, além do tamanho dos instaladores.',
           'Não verificado: o comportamento de rede. A lista de requisições on-line do README é uma afirmação do desenvolvedor; a PromptQuorum não capturou tráfego.',
           'Não verificado: a localização ou a entidade jurídica do desenvolvedor. Os desenvolvedores aparecem por nomes do GitHub e nenhuma página lida cita uma empresa, por isso o diretório não mostra bandeira de sede.',
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Ultimate Vocal Remover é grátis?',
-            a: 'Sim. O app é gratuito e de código aberto, e o site e o README ligam a uma página de doações para quem quiser apoiar o projeto. As fontes não descrevem nenhum plano pago. O README diz que outros sites que usam o nome UVR ou cobram por ele não são do desenvolvedor e cita uma exceção independente, o UVR Online.',
+            a: 'Segundo o README, o app é gratuito e de código aberto, e o site e o README ligam a uma página de doações para quem quiser apoiar o projeto. As fontes não descrevem nenhum plano pago. O README diz que outros sites que usam o nome UVR ou cobram por ele não são do desenvolvedor e cita uma exceção independente, o UVR Online.',
           },
           {
             q: 'O UVR 6 já foi lançado e qual é a versão atual?',
@@ -1678,7 +1678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'É seguro baixar o Ultimate Vocal Remover?',
-            a: 'A PromptQuorum não pode avaliar a segurança. O desenvolvedor cita três sites oficiais e a página de versões do GitHub, publica checksums SHA-256 de cada arquivo e avisa que outros sites com o nome não são dele. Windows e macOS avisam na primeira abertura porque os instaladores não são assinados.',
+            a: 'A PromptQuorum não pode avaliar a segurança. O desenvolvedor cita três sites oficiais e a página de versões do GitHub, publica checksums SHA-256 de cada arquivo e avisa que outros sites com o nome não são do desenvolvedor. Windows e macOS podem avisar na primeira abertura porque os instaladores não são assinados.',
           },
           {
             q: 'Preciso de placa de vídeo?',
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Ultimate Vocal Remover 6 vale a tentativa se você quer separar stems localmente e de graça no Windows ou no Mac e aceita instaladores sem assinatura e uma interface técnica.**',
           'No papel ele cobre muito: famílias de modelos clássicas e novas, ensembles, um Download Center de modelos, um player de resultados, uma ferramenta de linha de comando e quatro instaladores adequados às placas de vídeo. A página de versões do GitHub mostra quatro versões na primeira semana, e o README detalha o que o app busca on-line.',
-          'As contrapartidas são claras. O UVR 6 tem duas semanas, usuários de Linux precisam ficar no UVR 5, nenhuma política de privacidade nem empresa é citada, e as necessidades de hardware além da lista de placas de vídeo não são informadas. A PromptQuorum não testou a qualidade da separação. Experimente com algumas músicas cujos direitos você tenha e leia as notas de versão antes de atualizar.',
+          'As contrapartidas são claras. O UVR 6 saiu em 11 de dezembro de 2026, usuários de Linux precisam ficar no UVR 5, nenhuma política de privacidade nem empresa é citada, e as necessidades de hardware além da lista de placas de vídeo não são informadas. A PromptQuorum não testou a qualidade da separação. Experimente com algumas músicas cujos direitos você tenha e leia as notas de versão antes de atualizar.',
         ],
       },
       sources: {
@@ -1811,13 +1811,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '全面重写的 UVR 6 于 2026 年 12 月 11 日发布 Windows 版；12 月 18 日的 6.0.3 版增加了适用于 Apple Silicon 和 Intel 的 macOS 版本。',
           'Windows 按显卡分为四个安装包（NVIDIA、RTX 50、AMD Radeon、DirectML）；标准安装包也可只用 CPU 运行。',
           'UVR 6 暂无 Linux 版；开发者建议 Linux 用户使用 UVR 5.6（2023 年 9 月），需要手动设置。',
-          'Windows 和 Mac 安装包均未签名，因此两个系统首次启动时都会弹出警告；开发者提供校验和以及三个官方网站。',
+          'Windows 和 Mac 安装包均未签名，因此两个系统首次启动时都可能弹出警告；开发者提供校验和以及三个官方网站。',
           'PromptQuorum 没有测试该应用，因此这里的内容不涉及分离质量或速度。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '歌曲和录音通常受版权保护。为个人练习而分离音轨，与发布、采样或出售分离结果是两回事；分享任何内容之前请先确认权利。以上为一般性信息，不构成法律意见。',
+            text: '歌曲和录音通常受版权保护。是否允许分离一段录音，即使是个人使用，也取决于所在国家和权利人的条款；发布、采样或出售分离结果通常需要获得许可。分享任何内容之前请先确认权利。以上为一般性信息，不构成法律意见。',
           },
         ],
       },
@@ -1849,7 +1849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', '获取方式': 'UVR 5.6，手动配置 Python；UVR 6 稍后' },
           { '平台': '[源代码](https://github.com/Anjok07/ultimatevocalremovergui)', '获取方式': 'GitHub 仓库（代码为 MIT 许可证）' },
         ],
-        note: '在 Mac 上，开发者的指南是：打开 .dmg，把应用拖入“应用程序”，先打开一次，再在“系统设置”的“隐私与安全性”中选择“仍要打开”。',
+        note: '在 Mac 上，开发者的指南是：打开 .dmg，把应用拖入“应用程序”，先打开一次，再在“系统设置”的“隐私与安全性”中选择“仍要打开”。开发者的指南建议把每个文件与发布页上的校验和对照。PromptQuorum 无法判断未签名软件是否安全。',
       },
       requirements: {
         id: 'requirements',
@@ -1916,7 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '不适合：现在就想在 Linux 上用 UVR 6 的人。开发者称 Linux 版排在 Mac 版之后，没有给出日期。',
           '不适合：需要已签名安装包的人。开发者称 Windows 和 Mac 安装包尚未签名。',
-          '未核实：分离质量和速度。PromptQuorum 没有做测试。MusicRadar 在 UVR 6 之前的 2026 年 1 月 7 日发布了对 11 款音轨分离工具的测试，把 UVR 排在其前五名的第五位（13/20）；文章称 MDX-Net 的人声分离“exceptional and entirely lossless”，Demucs 模式“decent for a free tool”。',
+          '未核实：分离质量和速度。PromptQuorum 没有做测试。MusicRadar 在 UVR 6 之前的 2026 年 1 月 7 日发布了对 11 款音轨分离工具的测试，把 UVR 排在其前五名的第五位（13/20）；文章称 MDX-Net 的人声分离“exceptional and entirely lossless”，Demucs 模式“decent for a free tool but not a threat to paid-for tools”。',
           '未核实：除安装包大小之外，UVR 6 对内存、显存和磁盘空间的需求。',
           '未核实：网络行为。README 中列出的在线请求是开发者的说法；PromptQuorum 没有抓取流量。',
           '未核实：开发者所在地或法律实体。开发者以 GitHub 用户名列出，读到的页面均未提及公司，因此目录中不显示总部旗帜。',
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ultimate Vocal Remover 免费吗？',
-            a: '免费。应用免费且开源，网站和 README 为想支持项目的人提供了捐赠页面链接。资料中没有提到付费档位。README 称，其他使用 UVR 名称或为此收费的网站并非开发者所有，并列出了一个独立例外：UVR Online。',
+            a: '根据 README，应用免费且开源，网站和 README 为想支持项目的人提供了捐赠页面链接。资料中没有提到付费档位。README 称，其他使用 UVR 名称或为此收费的网站并非开发者所有，并列出了一个独立例外：UVR Online。',
           },
           {
             q: 'UVR 6 发布了吗，当前是哪个版本？',
@@ -1964,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '下载 Ultimate Vocal Remover 安全吗？',
-            a: 'PromptQuorum 无法判断安全性。开发者列出三个官方网站和 GitHub 发布页，为每个文件公布 SHA-256 校验和，并提醒其他使用该名称的网站不是他们的。由于安装包未签名，Windows 和 macOS 首次启动时会发出警告。',
+            a: 'PromptQuorum 无法判断安全性。开发者列出三个官方网站和 GitHub 发布页，为每个文件公布 SHA-256 校验和，并提醒其他使用该名称的网站并非开发者所有。由于安装包未签名，Windows 和 macOS 首次启动时可能会发出警告。',
           },
           {
             q: '需要显卡吗？',
@@ -1982,7 +1982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**如果您想在 Windows 或 Mac 上免费进行本地音轨分离，并能接受未签名的安装包和偏技术的界面，Ultimate Vocal Remover 6 值得一试。**',
           '从纸面上看，它涵盖很多：经典和较新的模型系列、集成、模型 Download Center、结果播放器、命令行工具，以及四个按显卡划分的安装包。GitHub 发布页显示第一周发布了四个版本，README 详细列出了应用在线获取的内容。',
-          '取舍也很明确。UVR 6 才发布两周，Linux 用户只能继续用 UVR 5，没有隐私政策页面，也没有提及公司，显卡列表之外的硬件需求未说明。PromptQuorum 没有测试分离质量。请用几首您拥有使用权的歌曲试用，并在更新前阅读发布说明。',
+          '取舍也很明确。UVR 6 于 2026 年 12 月 11 日发布，Linux 用户只能继续用 UVR 5，没有隐私政策页面，也没有提及公司，显卡列表之外的硬件需求未说明。PromptQuorum 没有测试分离质量。请用几首您拥有使用权的歌曲试用，并在更新前阅读发布说明。',
         ],
       },
       sources: {
@@ -2097,13 +2097,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'صدر UVR 6، وهو إعادة بناء كاملة، لنظام Windows في 11 ديسمبر 2026؛ وأضافت النسخة 6.0.3 في 18 ديسمبر إصدارات macOS لمعالجات Apple Silicon وIntel.',
           'لنظام Windows أربعة مثبّتات بحسب بطاقة الرسوميات (NVIDIA وRTX 50 وAMD Radeon وDirectML)؛ ويعمل المثبّت القياسي أيضًا على المعالج.',
           'لا يتوفر Linux في UVR 6 بعد؛ ويحيل المطوّر مستخدمي Linux إلى UVR 5.6 (سبتمبر 2023) الذي يحتاج إلى إعداد يدوي.',
-          'مثبّتات Windows وMac غير موقّعة، لذلك يعرض النظامان تحذيرًا عند أول تشغيل؛ وينشر المطوّر مجاميع تحقق وثلاثة مواقع رسمية.',
+          'مثبّتات Windows وMac غير موقّعة، لذلك قد يعرض النظامان تحذيرًا عند أول تشغيل؛ وينشر المطوّر مجاميع تحقق وثلاثة مواقع رسمية.',
           'لم تختبر PromptQuorum التطبيق، لذا لا يتعلق أي ادعاء هنا بجودة الفصل أو سرعته.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'الأغاني والتسجيلات محمية عادةً بحقوق النشر. فصل المسارات للتدرّب الخاص يختلف عن نشر النتيجة أو أخذ عينات منها أو بيعها، فتحقق من الحقوق قبل مشاركة أي شيء. هذه معلومات عامة وليست استشارة قانونية.',
+            text: 'الأغاني والتسجيلات محمية عادةً بحقوق النشر. يعتمد جواز فصل تسجيل ما، حتى للاستخدام الخاص، على البلد وعلى شروط أصحاب الحقوق؛ أما نشر النتيجة أو أخذ عينات منها أو بيعها فيحتاج عادةً إلى إذن. فتحقق من الحقوق قبل مشاركة أي شيء. هذه معلومات عامة وليست استشارة قانونية.',
           },
         ],
       },
@@ -2135,7 +2135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', 'كيفية الحصول عليه': 'UVR 5.6 بإعداد Python يدوي؛ وUVR 6 لاحقًا' },
           { 'المنصة': '[الشيفرة المصدرية](https://github.com/Anjok07/ultimatevocalremovergui)', 'كيفية الحصول عليه': 'مستودع GitHub (ترخيص MIT للشيفرة)' },
         ],
-        note: 'على Mac يقول دليل المطوّر: افتح ملف .dmg واسحب التطبيق إلى Applications وافتحه مرة واحدة، ثم اختر Open Anyway من إعدادات النظام ثم Privacy & Security.',
+        note: 'على Mac يقول دليل المطوّر: افتح ملف .dmg واسحب التطبيق إلى Applications وافتحه مرة واحدة، ثم اختر Open Anyway من إعدادات النظام ثم Privacy & Security. يوصي دليل المطوّر بمقارنة كل ملف بمجاميع التحقق في صفحة الإصدارات. ولا تستطيع PromptQuorum الحكم على أمان البرامج غير الموقّعة.',
       },
       requirements: {
         id: 'requirements',
@@ -2202,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'غير مناسب: مستخدمو Linux الذين يريدون UVR 6 الآن. يقول المطوّر إن Linux يأتي بعد نسخة Mac، دون تحديد موعد.',
           'غير مناسب: من يحتاج إلى مثبّتات موقّعة. يقول المطوّر إن مثبّتات Windows وMac غير موقّعة بعد.',
-          'غير مؤكد: جودة الفصل وسرعته. لم تُجرِ PromptQuorum أي اختبار. اختبار MusicRadar لـ 11 أداة فصل مسارات، المنشور في 7 يناير 2026 قبل UVR 6، وضع UVR في المركز الخامس من أفضل خمس أدوات (13/20)؛ ووصف فصل الصوت الغنائي بـ MDX-Net بأنه "exceptional and entirely lossless" ووصف وضع Demucs بأنه "decent for a free tool".',
+          'غير مؤكد: جودة الفصل وسرعته. لم تُجرِ PromptQuorum أي اختبار. اختبار MusicRadar لـ 11 أداة فصل مسارات، المنشور في 7 يناير 2026 قبل UVR 6، وضع UVR في المركز الخامس من أفضل خمس أدوات (13/20)؛ ووصف فصل الصوت الغنائي بـ MDX-Net بأنه "exceptional and entirely lossless" ووصف وضع Demucs بأنه "decent for a free tool but not a threat to paid-for tools".',
           'غير مؤكد: احتياجات UVR 6 من الذاكرة العشوائية وذاكرة الفيديو والقرص بعد أحجام المثبّتات.',
           'غير مؤكد: سلوك الشبكة. قائمة الطلبات عبر الإنترنت في README هي أقوال المطوّر؛ ولم تلتقط PromptQuorum حركة الشبكة.',
           'غير مؤكد: موقع المطوّر أو كيانه القانوني. يُذكر المطوّرون بأسماء GitHub ولا تذكر أي صفحة قُرئت شركة، لذلك لا يعرض الدليل علمًا للمقر.',
@@ -2234,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Ultimate Vocal Remover مجاني؟',
-            a: 'نعم. التطبيق مجاني ومفتوح المصدر، ويربط الموقع وREADME بصفحة تبرعات لمن يريد دعم المشروع. ولا تصف المصادر أي مستوى مدفوع. ويقول README إن المواقع الأخرى التي تستخدم اسم UVR أو تتقاضى مالًا عليه ليست للمطوّر، ويذكر استثناءً مستقلًا واحدًا هو UVR Online.',
+            a: 'يصف README التطبيق بأنه مجاني ومفتوح المصدر، ويربط الموقع وREADME بصفحة تبرعات لمن يريد دعم المشروع. ولا تصف المصادر أي مستوى مدفوع. ويقول README إن المواقع الأخرى التي تستخدم اسم UVR أو تتقاضى مالًا عليه ليست للمطوّر، ويذكر استثناءً مستقلًا واحدًا هو UVR Online.',
           },
           {
             q: 'هل صدر UVR 6 وما النسخة الحالية؟',
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تنزيل Ultimate Vocal Remover آمن؟',
-            a: 'لا تستطيع PromptQuorum الحكم على الأمان. يذكر المطوّر ثلاثة مواقع رسمية وصفحة الإصدارات على GitHub، وينشر مجاميع تحقق SHA-256 لكل ملف، ويحذّر من أن المواقع الأخرى التي تحمل الاسم ليست له. ويحذّر Windows وmacOS عند أول تشغيل لأن المثبّتات غير موقّعة.',
+            a: 'لا تستطيع PromptQuorum الحكم على الأمان. يذكر المطوّر ثلاثة مواقع رسمية وصفحة الإصدارات على GitHub، وينشر مجاميع تحقق SHA-256 لكل ملف، ويحذّر من أن المواقع الأخرى التي تحمل الاسم ليست للمطوّر. وقد يحذّر Windows وmacOS عند أول تشغيل لأن المثبّتات غير موقّعة.',
           },
           {
             q: 'هل أحتاج إلى بطاقة رسوميات؟',
@@ -2268,7 +2268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يستحق Ultimate Vocal Remover 6 التجربة إذا أردت فصل مسارات محلي ومجاني على Windows أو Mac وتقبلت مثبّتات غير موقّعة وواجهة تقنية.**',
           'على الورق يغطي الكثير: عائلات نماذج كلاسيكية وأحدث، وتجميعات، ومركز تنزيل للنماذج، ومشغّل للنتائج، وأداة سطر أوامر، وأربعة مثبّتات مطابقة لبطاقات الرسوميات. وتعرض صفحة الإصدارات على GitHub أربعة إصدارات في الأسبوع الأول، ويفصّل README ما يجلبه التطبيق عبر الإنترنت.',
-          'المقايضات واضحة. عمر UVR 6 أسبوعان، ويضطر مستخدمو Linux إلى البقاء على UVR 5، ولا تُذكر صفحة سياسة خصوصية ولا شركة، ولا تُذكر احتياجات العتاد خارج قائمة بطاقات الرسوميات. لم تختبر PromptQuorum جودة الفصل. جرّبه على بضع أغانٍ تملك حقوق استخدامها، واقرأ ملاحظات الإصدار قبل التحديث.',
+          'المقايضات واضحة. صدر UVR 6 في 11 ديسمبر 2026، ويضطر مستخدمو Linux إلى البقاء على UVR 5، ولا تُذكر صفحة سياسة خصوصية ولا شركة، ولا تُذكر احتياجات العتاد خارج قائمة بطاقات الرسوميات. لم تختبر PromptQuorum جودة الفصل. جرّبه على بضع أغانٍ تملك حقوق استخدامها، واقرأ ملاحظات الإصدار قبل التحديث.',
         ],
       },
       sources: {
@@ -2383,13 +2383,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '전면 재작성된 UVR 6는 2026년 12월 11일에 Windows용으로 공개되었고, 12월 18일의 6.0.3 버전에서 Apple Silicon과 Intel용 macOS 빌드가 추가되었습니다.',
           'Windows에는 그래픽 카드별로 설치 파일이 네 가지(NVIDIA, RTX 50, AMD Radeon, DirectML) 있으며, 기본 설치 파일은 CPU에서도 실행됩니다.',
           'UVR 6에는 아직 Linux 버전이 없습니다. 개발자는 Linux 사용자에게 수동 설정이 필요한 UVR 5.6(2023년 9월)을 안내합니다.',
-          'Windows와 Mac 설치 파일은 서명되지 않아 두 운영체제 모두 첫 실행 때 경고를 표시합니다. 개발자는 체크섬과 공식 웹사이트 세 곳을 제시합니다.',
+          'Windows와 Mac 설치 파일은 서명되지 않아 두 운영체제 모두 첫 실행 때 경고를 표시할 수 있습니다. 개발자는 체크섬과 공식 웹사이트 세 곳을 제시합니다.',
           'PromptQuorum은 이 앱을 테스트하지 않았으므로 여기의 내용은 분리 품질이나 속도를 다루지 않습니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '노래와 녹음물은 대개 저작권으로 보호됩니다. 개인 연습을 위해 스템을 분리하는 것과 결과물을 공개, 샘플링, 판매하는 것은 다른 문제이므로, 공유하기 전에 권리를 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+            text: '노래와 녹음물은 대개 저작권으로 보호됩니다. 녹음물을 분리하는 것이 허용되는지는 개인적인 사용이라 하더라도 국가와 권리자의 조건에 따라 달라지며, 결과물을 공개, 샘플링, 판매하려면 일반적으로 허락이 필요합니다. 공유하기 전에 권리를 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
           },
         ],
       },
@@ -2421,7 +2421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '[Linux](https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6)', '받는 방법': 'UVR 5.6을 Python으로 수동 설정, UVR 6는 추후' },
           { '플랫폼': '[소스 코드](https://github.com/Anjok07/ultimatevocalremovergui)', '받는 방법': 'GitHub 저장소(코드는 MIT 라이선스)' },
         ],
-        note: 'Mac에서는 개발자의 가이드에 따라 .dmg를 열어 앱을 응용 프로그램 폴더로 끌어다 놓고 한 번 실행한 뒤, 시스템 설정의 개인정보 보호 및 보안에서 Open Anyway를 선택합니다.',
+        note: 'Mac에서는 개발자의 가이드에 따라 .dmg를 열어 앱을 응용 프로그램 폴더로 끌어다 놓고 한 번 실행한 뒤, 시스템 설정의 개인정보 보호 및 보안에서 Open Anyway를 선택합니다. 개발자의 가이드는 각 파일을 릴리스 페이지의 체크섬과 대조하라고 안내합니다. PromptQuorum은 서명되지 않은 소프트웨어가 안전한지 판단할 수 없습니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2455,7 +2455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ensemble 모드는 한 곡에 여러 모델을 섞으며, 1~10의 모델 가중치로 Average 알고리즘에서 특정 모델의 비중을 높일 수 있습니다.',
           '14개의 Audio Tools에는 Time Stretch, Matchering, Apollo Restore, Audio to MIDI 등이 있습니다. Audio to MIDI 모델은 사용자가 직접 준비합니다.',
           'UVR_CLI.exe는 Windows에서 스크립트로 Separation과 Ensemble을 실행하며, 앱과 같은 모델과 설정을 씁니다.',
-          '앱은 한국어를 포함한 7개 언어(도움말 포함)를 지원하며, 한국어 번역은 KB-FW가 풀 리퀘스트 2498로 제공했다고 README의 크레딧에 적혀 있습니다. Windows에서는 UVR 안에서 업데이트를 설치할 수 있습니다.',
+          '앱은 한국어를 포함한 7개 언어(도움말 포함)를 지원하며, 한국어 번역은 KB-FW가 맡았다고 README의 크레딧에 적혀 있습니다. Windows에서는 UVR 안에서 업데이트를 설치할 수 있습니다.',
         ],
       },
       privacy: {
@@ -2488,7 +2488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '적합하지 않음: 지금 바로 Linux에서 UVR 6를 쓰고 싶은 분. 개발자는 Linux가 Mac 버전 다음이라고 하면서 날짜는 밝히지 않았습니다.',
           '적합하지 않음: 서명된 설치 파일이 필요한 분. 개발자는 Windows와 Mac 설치 파일이 아직 서명되지 않았다고 밝힙니다.',
-          '미확인: 분리 품질과 속도. PromptQuorum은 테스트를 하지 않았습니다. UVR 6 이전인 2026년 1월 7일에 MusicRadar가 게시한 11개 스템 분리 도구 테스트는 UVR을 상위 5개 중 5위(13/20)로 두었고, MDX-Net 보컬 분리를 "exceptional and entirely lossless", Demucs 모드를 "decent for a free tool"이라고 평했습니다.',
+          '미확인: 분리 품질과 속도. PromptQuorum은 테스트를 하지 않았습니다. UVR 6 이전인 2026년 1월 7일에 MusicRadar가 게시한 11개 스템 분리 도구 테스트는 UVR을 상위 5개 중 5위(13/20)로 두었고, MDX-Net 보컬 분리를 "exceptional and entirely lossless", Demucs 모드를 "decent for a free tool but not a threat to paid-for tools"이라고 평했습니다.',
           '미확인: 설치 파일 크기 외에 UVR 6에 필요한 시스템 메모리, 비디오 메모리, 디스크 용량.',
           '미확인: 네트워크 동작. README의 온라인 요청 목록은 개발자의 진술이며, PromptQuorum은 트래픽을 캡처하지 않았습니다.',
           '미확인: 개발자의 소재지나 법인. 개발자는 GitHub 계정 이름으로만 표시되고 읽은 어느 페이지에도 회사명이 없어서 디렉터리에는 본사 국기를 표시하지 않습니다.',
@@ -2520,7 +2520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ultimate Vocal Remover는 무료입니까?',
-            a: '예. 앱은 무료 오픈 소스이며, 웹사이트와 README에 프로젝트를 후원하려는 분을 위한 후원 페이지 링크가 있습니다. 자료에는 유료 요금제가 나와 있지 않습니다. README는 UVR 이름을 쓰거나 그 이름으로 요금을 받는 다른 사이트는 개발자의 것이 아니라고 하며, 독립적인 예외로 UVR Online을 듭니다.',
+            a: 'README는 앱을 무료 오픈 소스라고 설명하며, 웹사이트와 README에 프로젝트를 후원하려는 분을 위한 후원 페이지 링크가 있습니다. 자료에는 유료 요금제가 나와 있지 않습니다. README는 UVR 이름을 쓰거나 그 이름으로 요금을 받는 다른 사이트는 개발자의 것이 아니라고 하며, 독립적인 예외로 UVR Online을 듭니다.',
           },
           {
             q: 'UVR 6는 출시되었고 현재 버전은 무엇입니까?',
@@ -2536,7 +2536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ultimate Vocal Remover를 내려받아도 안전합니까?',
-            a: 'PromptQuorum은 안전성을 판단할 수 없습니다. 개발자는 공식 웹사이트 세 곳과 GitHub 릴리스 페이지를 밝히고, 각 파일의 SHA-256 체크섬을 공개하며, 같은 이름을 쓰는 다른 사이트는 자신의 것이 아니라고 경고합니다. 설치 파일이 서명되지 않아 Windows와 macOS는 첫 실행 때 경고를 표시합니다.',
+            a: 'PromptQuorum은 안전성을 판단할 수 없습니다. 개발자는 공식 웹사이트 세 곳과 GitHub 릴리스 페이지를 밝히고, 각 파일의 SHA-256 체크섬을 공개하며, 같은 이름을 쓰는 다른 사이트는 개발자의 것이 아니라고 경고합니다. 설치 파일이 서명되지 않아 Windows와 macOS는 첫 실행 때 경고를 표시할 수 있습니다.',
           },
           {
             q: '그래픽 카드가 필요합니까?',
@@ -2554,7 +2554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ultimate Vocal Remover 6는 Windows나 Mac에서 무료 로컬 스템 분리를 원하고 서명되지 않은 설치 파일과 기술적인 화면을 받아들일 수 있다면 써 볼 만합니다.**',
           '문서상으로는 폭이 넓습니다. 기존과 새 모델 계열, 앙상블, 모델 Download Center, 결과 플레이어, 명령줄 도구, 그래픽 카드에 맞춘 설치 파일 네 가지가 있습니다. GitHub 릴리스 페이지에는 첫 주에 릴리스가 네 번 올라왔고, README에는 앱이 온라인에서 가져오는 것이 자세히 적혀 있습니다.',
-          '절충점도 분명합니다. UVR 6는 공개된 지 2주 남짓이고, Linux 사용자는 UVR 5에 머물러야 하며, 개인정보 처리방침 페이지도 회사명도 없고, 그래픽 카드 목록 밖의 하드웨어 요건은 제시되어 있지 않습니다. PromptQuorum은 분리 품질을 테스트하지 않았습니다. 사용 권리를 가진 몇 곡으로 시험해 보시고, 업데이트하기 전에 릴리스 노트를 읽으십시오.',
+          '절충점도 분명합니다. UVR 6는 2026년 12월 11일에 공개되었고, Linux 사용자는 UVR 5에 머물러야 하며, 개인정보 처리방침 페이지도 회사명도 없고, 그래픽 카드 목록 밖의 하드웨어 요건은 제시되어 있지 않습니다. PromptQuorum은 분리 품질을 테스트하지 않았습니다. 사용 권리를 가진 몇 곡으로 시험해 보시고, 업데이트하기 전에 릴리스 노트를 읽으십시오.',
         ],
       },
       sources: {
