@@ -126818,5 +126818,33 @@
       "period": "90d to 2026-12-22"
     },
     "deployedAt": null
+  },
+  {
+    "id": "55fa3601-4b2c-4781-a222-868a31f1aabf",
+    "slug": "/power-local-llm/local-ai-agents-with-mcp",
+    "date": "2026-12-23T01:02:59.647Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "How to use MCP with Ollama: connect a local model to files, Postgres, a browser and GitHub via Goose. Working config, maintained servers, safe permissions.",
+        "new": "Ollama has no built-in MCP client. Pair it with Goose to reach files, Postgres, a browser and GitHub, with working config and safe permissions."
+      }
+    ],
+    "reason": "b4-p07 refresh 2026-12-23: Ollama has no built-in MCP client (dated read), 64,000 token context, current server versions, new clients and troubleshooting sections, 3 FAQs, 9 locales; meta and lead rewritten around the no-built-in-client answer",
+    "queries": [
+      "ollama mcp",
+      "connect local ai to files mcp",
+      "add mcp to ollama",
+      "does ollama support mcp",
+      "connect mcp to ollama"
+    ],
+    "baseline": {
+      "position": 7.53,
+      "impressions": 4308,
+      "clicks": 21,
+      "ctr": 0.004874651810584958,
+      "period": "28d 2026-11-26 to 2026-12-23 (EN)"
+    },
+    "deployedAt": null
   }
 ]
