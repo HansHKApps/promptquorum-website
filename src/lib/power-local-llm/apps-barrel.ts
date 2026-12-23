@@ -559,6 +559,9 @@ import { app as app_morphic } from './apps/morphic'
 import { app as app_cindy } from './apps/cindy'
 import { app as app_openagent } from './apps/openagent'
 import { app as app_moltis } from './apps/moltis'
+import { app as app_deeix_chat } from './apps/deeix-chat'
+import { app as app_octop } from './apps/octop'
+import { app as app_bitterbot } from './apps/bitterbot'
 import { app as app_zeroclaw } from './apps/zeroclaw'
 import { app as app_olares } from './apps/olares'
 import { app as app_onlyoffice_docs } from './apps/onlyoffice-docs'
@@ -1114,6 +1117,9 @@ export const localAiApps: ToolRecord[] = [
   app_cindy,
   app_openagent,
   app_moltis,
+  app_deeix_chat,
+  app_octop,
+  app_bitterbot,
   app_zeroclaw,
   app_olares,
   app_onlyoffice_docs,
