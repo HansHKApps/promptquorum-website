@@ -128389,7 +128389,7 @@
       {
         "field": "metaDescription",
         "old": "Nativ is a free MIT Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents. Install, limits.",
-        "new": "Nativ is a free Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents. Setup and limits."
+        "new": "Per the maker, Nativ is a free Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents."
       }
     ],
     "reason": "Refresh 2026-12-23: meta + new FAQs (safe, Nativ Pro/Nativpro, memory, Nativ Connect) for query gaps",
