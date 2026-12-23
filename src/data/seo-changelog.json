@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127924,6 +127924,42 @@
       "clicks": 16,
       "ctr": 0.012678288431061807,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2aa335d3-ac7f-4457-94a1-1d0c91fc14b4",
+    "slug": "/power-local-llm/openwork-review",
+    "date": "2026-12-23T03:47:46.192Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "OpenWork is a free desktop AI agent app built on OpenCode that works with your own model keys or Ollama. License, pricing, privacy and limits explained.",
+        "new": "OpenWork is a free MIT desktop AI agent app built on OpenCode, using your own model keys or Ollama. License, pricing, privacy, safety and limits explained."
+      },
+      {
+        "field": "faq",
+        "old": "4 FAQs",
+        "new": "9 FAQs (safe/legit, OpenAI, OpenCode, GitHub, Cloud added)"
+      }
+    ],
+    "reason": "Refresh: v0.18.83 facts, Enterprise price, privacy recipients, safe/legit, OpenAI, OpenCode, GitHub and Cloud FAQs; GSC page 28d: top queries are brand variants of openwork",
+    "queries": [
+      "openwork",
+      "openwork ai",
+      "openwork github",
+      "is openwork safe",
+      "is openwork legit",
+      "openwork openai",
+      "openwork cloud",
+      "openwork vs opencode"
+    ],
+    "baseline": {
+      "position": 8.83,
+      "impressions": 3934,
+      "clicks": 9,
+      "ctr": 0.002287747839349263,
+      "period": "2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
   }
