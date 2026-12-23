@@ -74,7 +74,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Against a marketplace rate of $0.45/hour (aliteq's typical Vast.ai RTX 4090 offer, 18 December 2026): about 5,200 hours, or about 215 days running 24/7",
           "Other cards, same method: a used RTX 3090 (example $1,650) against Runpod's $0.50/hour breaks even after about 3,700 hours; an RTX 5090 (example $4,500) against $1.39/hour after about 3,400 hours",
           "Runpod's pricing page lists no Community Cloud rates and its docs say Community Cloud no longer accepts new hosts, so this page compares against Pod rates and marketplace listings",
-          "Cloud wins for bursts, for hardware most buyers cannot get (H100, B200) and when you do not want to tie up capital",
+          "Cloud tends to win for short bursts, for data-centre GPUs such as the H100 and when you do not want to tie up capital",
           "Per token, a third-party NoctHost measurement of Llama 3.1 8B gives about 322k tokens per $1 on an RTX 4000 Ada ($0.73/hour) and about 157k on an L4 ($1.16/hour), measured 15 November 2026",
           "The purchase price, wattage and electricity rate are example inputs, not market data: replace them with your own"
         ]
@@ -85,8 +85,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**A local GPU costs its electricity per hour plus its purchase price spread over the hours you use it.** Electricity per hour = power draw in kW × your price per kWh.",
           "Example inputs (replace with your own): an RTX 4090 draws 450 W (NVIDIA total graphics power), at $0.14/kWh that is 0.45 × 0.14 = $0.063/hour. An RTX 3090 draws 350 W ($0.049/hour) and an RTX 5090 575 W ($0.0805/hour), both NVIDIA total graphics power.",
-          "Example purchase prices come from [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), whose page is dated 27 November 2026 (read 23 December 2026): new RTX 4090 listings at $2,000-3,000+ against a $1,599 MSRP (the example uses the $2,000 low end), used RTX 3090 sold listings at a $1,650 median (225 eBay listings, 13-23 November 2026), and new RTX 5090 listings at about $4,500-4,700 against a $1,999 MSRP (the example uses $4,500). PromptQuorum could not read Newegg or B&H listings on 23 December 2026 (access refused), so these are third-party figures. Break-even hours grow in proportion to the price you actually pay.",
-          "Cloud: Runpod's pricing page (dated 15 December 2026, read 23 December 2026) lists the RTX 3090 (24 GB) at $0.50/hour, the RTX 4090 (24 GB) at $0.89/hour and the RTX 5090 (32 GB) at $1.39/hour per Pod. The page shows no Community Cloud rates, and Runpod's docs say it is no longer accepting new Community Cloud hosts.",
+          "Example purchase prices come from [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), whose page is dated 27 November 2026 (read 23 December 2026): new RTX 4090 listings at $2,000-3,000+ against a $1,599 MSRP (the example uses the $2,000 low end), used RTX 3090 sold listings at a $1,650 median (225 eBay listings, 13-23 November 2026), and new RTX 5090 listings at about $4,500-4,700 (an undated retail figure on that page, which dates new cards at about $4,500 in August 2026; its November 2026 data covers used cards at $5,660-6,200) against a $1,999 MSRP (the example uses $4,500). PromptQuorum could not read Newegg or B&H listings on 23 December 2026 (access refused), so these are third-party figures. Break-even hours grow in proportion to the price you actually pay.",
+          "Cloud: Runpod's pricing page (dated 15 December 2026, read 23 December 2026) lists the RTX 3090 (24 GB) at $0.50/hour, the RTX 4090 (24 GB) at $0.89/hour and the RTX 5090 (32 GB) at $1.39/hour per Pod; aliteq calls the $0.89 RTX 4090 rate Runpod's Secure Cloud price, and the page's FAQ quotes several other GPU prices as Secure Cloud prices. The page shows no Community Cloud rates, and Runpod's docs say it is no longer accepting new Community Cloud hosts.",
           "Lambda's pricing page lists an A6000 (48 GB) at $1.09/hour and an A100 (40 GB) at $1.99/hour per GPU, read on 23 December 2026.",
           "Cloud prices can change at any time, so check the provider page before you decide."
         ]
@@ -97,7 +97,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Break-even hours = purchase price ÷ (cloud price per hour − local electricity per hour).**",
           "RTX 4090 bought for $2,000 vs Runpod's RTX 4090 Pod ($0.89/hour): 2,000 ÷ (0.89 − 0.063) = about 2,400 hours (2,418 unrounded), or about 121 weeks at 20 hours a week.",
-          "The same card vs a marketplace rate of $0.45/hour (aliteq's typical Vast.ai on-demand RTX 4090 offer in its feed of 18 December 2026; hosts set these prices and they move): 2,000 ÷ (0.45 − 0.063) = about 5,200 hours (5,168 unrounded), or about 258 weeks at 20 hours a week.",
+          "The same card vs a marketplace rate of $0.45/hour (aliteq's typical Vast.ai on-demand RTX 4090 offer in its feed of 18 December 2026; aliteq is an affiliate review site whose page says it earns a commission through referral links; hosts set these prices and they move, so check Vast.ai's live listings): 2,000 ÷ (0.45 − 0.063) = about 5,200 hours (5,168 unrounded), or about 258 weeks at 20 hours a week.",
           "Running 24/7, those figures become about 101 days (Runpod) and about 215 days (marketplace).",
           "Other cards use the same formula: a used RTX 3090 at $1,650 vs Runpod's $0.50/hour gives 1,650 ÷ (0.50 − 0.049) = about 3,700 hours; an RTX 5090 at $4,500 vs $1.39/hour gives 4,500 ÷ (1.39 − 0.0805) = about 3,400 hours (table below).",
           "Electricity and purchase price move the result: at $0.30/kWh the example card costs 0.45 × 0.30 = $0.135/hour and the Runpod break-even becomes 2,000 ÷ (0.89 − 0.135) = about 2,650 hours; paying $4,000 instead of $2,000 gives 4,000 ÷ 0.827 = about 4,800 hours.",
@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Runpod Pods (pricing page dated 15 December 2026): RTX 3090 24 GB $0.50/hour; RTX 4090 24 GB $0.89/hour; RTX A6000 48 GB $0.69/hour; L40S 48 GB $1.09/hour; RTX 5090 32 GB $1.39/hour; A100 PCIe 80 GB $2.09/hour; H100 SXM 80 GB $4.39/hour. The page lists no Community Cloud rates.",
           "Lambda (single-GPU rows): A6000 48 GB $1.09/hour; A100 40 GB $1.99/hour; H100 PCIe 80 GB $3.79/hour; H100 SXM 80 GB $4.89/hour. The page shows no date.",
           "DigitalOcean GPU Droplets: RTX 4000 Ada 20 GB $0.76/hour; RTX 6000 Ada 48 GB $1.57/hour; L40S 48 GB $1.57/hour; H100 80 GB $4.41/hour. The page says prices are subject to change and new pricing is effective from 1 August 2026.",
-          "AWS EC2 g4dn.2xlarge (one NVIDIA T4, 16 GiB, us-east-1, Linux): $0.752/hour on demand, $0.474/hour with a 1-year reservation and $0.339/hour spot, as listed by the third-party index Vantage. A T4 has 16 GiB against 24 GB on an RTX 4090, so this is not a like-for-like comparison.",
+          "AWS EC2 g4dn.2xlarge (one NVIDIA T4, 16 GiB, Linux, Vantage's default region listing): $0.752/hour on demand, $0.474/hour with a 1-year reservation and $0.339/hour spot, as listed by the third-party index Vantage. A T4 has 16 GiB against 24 GB on an RTX 4090, so this is not a like-for-like comparison.",
           "An hourly price leaves out storage. Runpod's docs, read on 23 December 2026, list container disk at $0.10 per GB per month while a Pod runs (not charged while it is stopped), volume disk at $0.10 per GB per month running and $0.20 stopped, network volumes at $0.09 per GB per month, and no ingress or egress fees. A 100 GB network volume costs 100 × $0.09 = $9.00 a month whether or not a Pod runs.",
           "To rent instead of buy, [compare cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) and read the [Runpod review](/power-local-llm/runpod-review), the [Vast.ai review](/power-local-llm/vast-ai-review) and the [Clore.ai review](/power-local-llm/clore-ai-review)."
         ]
@@ -233,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "What if my local GPU fails mid-inference?",
-            "a": "You have downtime until it is replaced. Cloud capacity can serve as a fallback, which is a common reason to keep a small cloud budget next to a local GPU."
+            "a": "You have downtime until it is replaced. Cloud capacity can serve as a fallback, so some people keep a small cloud budget next to a local GPU."
           },
           {
             "q": "Does cost decide everything if my data must stay on my own premises?",
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "What about EU customers with GDPR requirements?",
-            "a": "Compliance changes which providers you can use. The [EU GDPR cloud GPU comparison →](/local-llms/eu-cloud-gpu-gdpr-2026) covers Hetzner, Scaleway and OVHcloud."
+            "a": "Compliance changes which providers you can use. The [EU GDPR cloud GPU comparison →](/local-llms/eu-cloud-gpu-gdpr-2026) covers Hetzner, Scaleway and OVHcloud. This is not legal advice; ask a lawyer or your data protection officer about your own case."
           }
         ]
       },
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lambda GPU pricing](https://lambda.com/pricing), read 23 December 2026",
           "[DigitalOcean GPU Droplet pricing](https://www.digitalocean.com/pricing/gpu-droplets), read 23 December 2026",
           "[AWS EC2 g4dn.2xlarge price listing (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), third-party index, read 23 December 2026",
-          "[aliteq: Vast.ai review](https://aliteq.com/vast-ai-review), third-party hourly feed of 18 December 2026, read 23 December 2026",
+          "[aliteq: Vast.ai review](https://aliteq.com/vast-ai-review), third-party affiliate review site (its page says it earns a commission through referral links), hourly feed of 18 December 2026, read 23 December 2026",
           "NVIDIA specifications: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) and [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), read 23 December 2026",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), RTX 3090, 4090 and 5090 new and used price ranges for the purchase-price examples (page dated 27 November 2026), read 23 December 2026",
           "[NoctHost: GPU LLM speed table](https://nocthost.com/gpu-llm-speed), third-party vendor benchmark, measured 15 November 2026, read 23 December 2026"
@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "What if my local GPU fails mid-inference?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You have downtime until it is replaced. Cloud capacity can serve as a fallback, which is a common reason to keep a small cloud budget next to a local GPU."
+            "text": "You have downtime until it is replaced. Cloud capacity can serve as a fallback, so some people keep a small cloud budget next to a local GPU."
           }
         },
         {
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "What about EU customers with GDPR requirements?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Compliance changes which providers you can use. The EU GDPR cloud GPU comparison covers Hetzner, Scaleway and OVHcloud."
+            "text": "Compliance changes which providers you can use. The EU GDPR cloud GPU comparison covers Hetzner, Scaleway and OVHcloud. This is not legal advice; ask a lawyer or your data protection officer about your own case."
           }
         }
       ]
@@ -481,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 en Vast.ai según aliteq, 18 de diciembre de 2026): unas 5.200 horas, o unos 215 días en uso continuo",
           "Otras tarjetas, mismo método: una RTX 3090 usada (ejemplo 1.650 $) frente a los 0,50 $/hora de Runpod se amortiza tras unas 3.700 horas; una RTX 5090 (ejemplo 4.500 $) frente a 1,39 $/hora, tras unas 3.400 horas",
           "La página de precios de Runpod no muestra tarifas de Community Cloud y sus docs dicen que Community Cloud ya no acepta nuevos anfitriones; por eso esta página compara con las tarifas de los Pods y con ofertas de mercados de GPU",
-          "La nube gana en picos de carga, con hardware que la mayoría de los compradores no puede conseguir (H100, B200) y cuando no quieres inmovilizar capital",
+          "La nube suele ganar en picos de carga breves, con GPU de centro de datos como la H100 y cuando no quieres inmovilizar capital",
           "Por token, una medición de terceros de NoctHost con Llama 3.1 8B da unos 322.000 tokens por dólar en una RTX 4000 Ada (0,73 $/hora) y unos 157.000 en una L4 (1,16 $/hora), medida el 15 de noviembre de 2026",
           "El precio de compra, la potencia y la tarifa eléctrica son valores de ejemplo, no datos de mercado: sustitúyelos por los tuyos"
         ]
@@ -492,8 +492,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Una GPU local cuesta su electricidad por hora más su precio de compra repartido entre las horas que la uses.** Electricidad por hora = consumo en kW × tu precio por kWh.",
           "Valores de ejemplo (sustitúyelos por los tuyos): una RTX 4090 consume 450 W (potencia gráfica total según NVIDIA); a 0,14 $/kWh son 0,45 × 0,14 = 0,063 $/hora. Una RTX 3090 consume 350 W (0,049 $/hora) y una RTX 5090 575 W (0,0805 $/hora), ambas según la potencia gráfica total de NVIDIA.",
-          "Los precios de compra de ejemplo proceden de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), cuya página está fechada el 27 de noviembre de 2026 (leída el 23 de diciembre de 2026): RTX 4090 nuevas a 2.000-3.000 $ o más frente a un PVP de 1.599 $ (el ejemplo usa el límite inferior de 2.000 $), RTX 3090 usadas vendidas con una mediana de 1.650 $ (225 anuncios de eBay, 13-23 de noviembre de 2026) y RTX 5090 nuevas a unos 4.500-4.700 $ frente a un PVP de 1.999 $ (el ejemplo usa 4.500 $). PromptQuorum no pudo leer los anuncios de Newegg ni de B&H el 23 de diciembre de 2026 (acceso denegado), así que son cifras de terceros. Los precios en tu país pueden variar según impuestos locales. Las horas de equilibrio crecen en proporción al precio que pagues de verdad.",
-          "Nube: la página de precios de Runpod (fechada el 15 de diciembre de 2026, leída el 23 de diciembre de 2026) indica la RTX 3090 (24 GB) a 0,50 $/hora, la RTX 4090 (24 GB) a 0,89 $/hora y la RTX 5090 (32 GB) a 1,39 $/hora por Pod. La página no muestra tarifas de Community Cloud, y los docs de Runpod dicen que ya no acepta nuevos anfitriones de Community Cloud.",
+          "Los precios de compra de ejemplo proceden de [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), cuya página está fechada el 27 de noviembre de 2026 (leída el 23 de diciembre de 2026): RTX 4090 nuevas a 2.000-3.000 $ o más frente a un PVP de 1.599 $ (el ejemplo usa el límite inferior de 2.000 $), RTX 3090 usadas vendidas con una mediana de 1.650 $ (225 anuncios de eBay, 13-23 de noviembre de 2026) y RTX 5090 nuevas a unos 4.500-4.700 $ (una cifra minorista sin fecha en esa página, que sitúa las tarjetas nuevas en unos 4.500 $ en agosto de 2026; sus datos de noviembre de 2026 corresponden a tarjetas usadas, de 5.660 a 6.200 $) frente a un PVP de 1.999 $ (el ejemplo usa 4.500 $). PromptQuorum no pudo leer los anuncios de Newegg ni de B&H el 23 de diciembre de 2026 (acceso denegado), así que son cifras de terceros. Los precios en tu país pueden variar según impuestos locales. Las horas de equilibrio crecen en proporción al precio que pagues de verdad.",
+          "Nube: la página de precios de Runpod (fechada el 15 de diciembre de 2026, leída el 23 de diciembre de 2026) indica la RTX 3090 (24 GB) a 0,50 $/hora, la RTX 4090 (24 GB) a 0,89 $/hora y la RTX 5090 (32 GB) a 1,39 $/hora por Pod; aliteq llama a la tarifa de 0,89 $/hora de la RTX 4090 el precio de Secure Cloud de Runpod, y las preguntas frecuentes de la página citan varias otras GPU como precios de Secure Cloud. La página no muestra tarifas de Community Cloud, y los docs de Runpod dicen que ya no acepta nuevos anfitriones de Community Cloud.",
           "La página de precios de Lambda indica una A6000 (48 GB) a 1,09 $/hora y una A100 (40 GB) a 1,99 $/hora por GPU, leída el 23 de diciembre de 2026.",
           "Los precios de la nube pueden cambiar en cualquier momento; revisa la página del proveedor antes de decidir."
         ]
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Horas de equilibrio = precio de compra ÷ (precio por hora en la nube − electricidad local por hora).**",
           "RTX 4090 comprada por 2.000 $ frente al Pod RTX 4090 de Runpod (0,89 $/hora): 2.000 ÷ (0,89 − 0,063) = unas 2.400 horas (2.418 sin redondear), o unas 121 semanas a 20 horas por semana.",
-          "La misma tarjeta frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 bajo demanda en Vast.ai en el feed de aliteq del 18 de diciembre de 2026; los anfitriones fijan estos precios y cambian): 2.000 ÷ (0,45 − 0,063) = unas 5.200 horas (5.168 sin redondear), o unas 258 semanas a 20 horas por semana.",
+          "La misma tarjeta frente a una tarifa de mercado de 0,45 $/hora (oferta típica de RTX 4090 bajo demanda en Vast.ai en el feed de aliteq del 18 de diciembre de 2026; aliteq es un sitio de reseñas con enlaces de afiliado cuya página dice que gana una comisión por ellos; los anfitriones fijan estos precios y cambian, así que consulta los anuncios en vivo de Vast.ai): 2.000 ÷ (0,45 − 0,063) = unas 5.200 horas (5.168 sin redondear), o unas 258 semanas a 20 horas por semana.",
           "En uso continuo 24/7, esas cifras pasan a ser unos 101 días (Runpod) y unos 215 días (mercado).",
           "Las demás tarjetas usan la misma fórmula: una RTX 3090 usada a 1.650 $ frente a los 0,50 $/hora de Runpod da 1.650 ÷ (0,50 − 0,049) = unas 3.700 horas; una RTX 5090 a 4.500 $ frente a 1,39 $/hora da 4.500 ÷ (1,39 − 0,0805) = unas 3.400 horas (tabla siguiente).",
           "La electricidad y el precio de compra mueven el resultado: a 0,30 $/kWh la tarjeta de ejemplo cuesta 0,45 × 0,30 = 0,135 $/hora y el equilibrio frente a Runpod pasa a 2.000 ÷ (0,89 − 0,135) = unas 2.650 horas; pagar 4.000 $ en lugar de 2.000 $ da 4.000 ÷ 0,827 = unas 4.800 horas.",
@@ -549,7 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Pods de Runpod (página de precios fechada el 15 de diciembre de 2026): RTX 3090 24 GB 0,50 $/hora; RTX 4090 24 GB 0,89 $/hora; RTX A6000 48 GB 0,69 $/hora; L40S 48 GB 1,09 $/hora; RTX 5090 32 GB 1,39 $/hora; A100 PCIe 80 GB 2,09 $/hora; H100 SXM 80 GB 4,39 $/hora. La página no muestra tarifas de Community Cloud.",
           "Lambda (filas de una sola GPU): A6000 48 GB 1,09 $/hora; A100 40 GB 1,99 $/hora; H100 PCIe 80 GB 3,79 $/hora; H100 SXM 80 GB 4,89 $/hora. La página no muestra fecha.",
           "DigitalOcean GPU Droplets: RTX 4000 Ada 20 GB 0,76 $/hora; RTX 6000 Ada 48 GB 1,57 $/hora; L40S 48 GB 1,57 $/hora; H100 80 GB 4,41 $/hora. La página indica que los precios pueden cambiar y que los nuevos precios rigen desde el 1 de agosto de 2026.",
-          "AWS EC2 g4dn.2xlarge (una NVIDIA T4, 16 GiB, us-east-1, Linux): 0,752 $/hora bajo demanda, 0,474 $/hora con reserva de 1 año y 0,339 $/hora en spot, según el índice de terceros Vantage. Una T4 tiene 16 GiB frente a los 24 GB de una RTX 4090, así que la comparación no es equivalente.",
+          "AWS EC2 g4dn.2xlarge (una NVIDIA T4, 16 GiB, Linux, región predeterminada del listado de Vantage): 0,752 $/hora bajo demanda, 0,474 $/hora con reserva de 1 año y 0,339 $/hora en spot, según el índice de terceros Vantage. Una T4 tiene 16 GiB frente a los 24 GB de una RTX 4090, así que la comparación no es equivalente.",
           "Un precio por hora deja fuera el almacenamiento. Los docs de Runpod, leídos el 23 de diciembre de 2026, indican el disco de contenedor a 0,10 $ por GB al mes mientras un Pod funciona (no se cobra detenido), el disco de volumen a 0,10 $ por GB al mes en marcha y 0,20 $ detenido, los volúmenes de red a 0,09 $ por GB al mes y ninguna tarifa de entrada ni de salida de datos. Un volumen de red de 100 GB cuesta 100 × 0,09 $ = 9,00 $ al mes, haya o no un Pod en marcha.",
           "Para alquilar en lugar de comprar, [compara proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y lee la [reseña de Runpod](/es/power-local-llm/runpod-review), la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review) y la [reseña de Clore.ai](/es/power-local-llm/clore-ai-review)."
         ]
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué pasa si mi GPU local falla en mitad de la inferencia?",
-            "a": "Tienes tiempo de inactividad hasta que se reemplace. La capacidad en la nube puede servir de respaldo, y es una razón habitual para mantener un pequeño presupuesto en la nube junto a una GPU local."
+            "a": "Tienes tiempo de inactividad hasta que se reemplace. La capacidad en la nube puede servir de respaldo, por lo que algunas personas mantienen un pequeño presupuesto en la nube junto a una GPU local."
           },
           {
             "q": "¿Decide todo el coste si mis datos deben quedarse en mis instalaciones?",
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué pasa con los clientes de la UE con requisitos del RGPD?",
-            "a": "El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr-2026) cubre Hetzner, Scaleway y OVHcloud."
+            "a": "El cumplimiento cambia qué proveedores puedes usar. La [comparativa de GPU en la nube para el RGPD →](/es/local-llms/eu-cloud-gpu-gdpr-2026) cubre Hetzner, Scaleway y OVHcloud. Esto no es asesoramiento jurídico; consulta a un abogado o a tu delegado de protección de datos sobre tu caso."
           }
         ]
       },
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Precios de GPU de Lambda](https://lambda.com/pricing), leídos el 23 de diciembre de 2026",
           "[Precios de GPU Droplets de DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets), leídos el 23 de diciembre de 2026",
           "[Lista de precios de AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), índice de terceros, leída el 23 de diciembre de 2026",
-          "[aliteq: reseña de Vast.ai](https://aliteq.com/vast-ai-review), feed horario de terceros del 18 de diciembre de 2026, leído el 23 de diciembre de 2026",
+          "[aliteq: reseña de Vast.ai](https://aliteq.com/vast-ai-review), sitio de reseñas de terceros con enlaces de afiliado (su página dice que gana una comisión por ellos), feed horario del 18 de diciembre de 2026, leído el 23 de diciembre de 2026",
           "Especificaciones de NVIDIA: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) y [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), leídas el 23 de diciembre de 2026",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), rangos de precios de RTX 3090, 4090 y 5090 nuevas y usadas para los ejemplos de precio de compra (página fechada el 27 de noviembre de 2026), leída el 23 de diciembre de 2026",
           "[NoctHost: tabla de velocidad de GPU para LLM](https://nocthost.com/gpu-llm-speed), benchmark de proveedor de terceros, medido el 15 de noviembre de 2026, leído el 23 de diciembre de 2026"
@@ -780,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Qué pasa si mi GPU local falla en mitad de la inferencia?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tienes tiempo de inactividad hasta que se reemplace. La capacidad en la nube puede servir de respaldo, y es una razón habitual para mantener un pequeño presupuesto en la nube junto a una GPU local."
+            "text": "Tienes tiempo de inactividad hasta que se reemplace. La capacidad en la nube puede servir de respaldo, por lo que algunas personas mantienen un pequeño presupuesto en la nube junto a una GPU local."
           }
         },
         {
@@ -796,7 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "¿Qué pasa con los clientes de la UE con requisitos del RGPD?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "El cumplimiento cambia qué proveedores puedes usar. La comparativa de GPU en la nube para el RGPD cubre Hetzner, Scaleway y OVHcloud."
+            "text": "El cumplimiento cambia qué proveedores puedes usar. La comparativa de GPU en la nube para el RGPD cubre Hetzner, Scaleway y OVHcloud. Esto no es asesoramiento jurídico; consulta a un abogado o a tu delegado de protección de datos sobre tu caso."
           }
         }
       ]
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد لبطاقة RTX 4090 بحسب aliteq، 18 ديسمبر 2026): نحو 5,200 ساعة، أو نحو 215 يومًا عند التشغيل المتواصل",
           "بطاقات أخرى بالطريقة نفسها: بطاقة RTX 3090 مستعملة (مثال 1,650 دولار) مقابل 0.50 دولار/ساعة لدى Runpod تتعادل بعد نحو 3,700 ساعة؛ وبطاقة RTX 5090 (مثال 4,500 دولار) مقابل 1.39 دولار/ساعة بعد نحو 3,400 ساعة",
           "لا تعرض صفحة أسعار Runpod أسعار Community Cloud، وتذكر وثائقها أن Community Cloud لم تعد تقبل مضيفين جددًا؛ لذلك تقارن هذه الصفحة بأسعار Pod وبعروض الأسواق المفتوحة",
-          "تتفوق السحابة في ذروات الحمل، وفي العتاد الذي لا يستطيع معظم المشترين الحصول عليه (H100 وB200)، وعندما لا تريد تجميد رأس المال",
+          "تميل السحابة إلى التفوق في ذروات الحمل القصيرة، ومع وحدات GPU لمراكز البيانات مثل H100، وعندما لا تريد تجميد رأس المال",
           "من حيث التكلفة لكل رمز، يعطي قياس من جهة خارجية هي NoctHost لنموذج Llama 3.1 8B نحو 322 ألف رمز لكل 1 دولار على RTX 4000 Ada (0.73 دولار/ساعة) ونحو 157 ألفًا على L4 (1.16 دولار/ساعة)، وقد أُجري القياس في 15 نوفمبر 2026",
           "سعر الشراء والقدرة الكهربائية وسعر الكهرباء مدخلات مثال وليست بيانات سوق: استبدل بها قيمك الخاصة"
         ]
@@ -899,8 +899,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**تكلفة وحدة GPU المحلية هي كهرباؤها في الساعة مضافًا إليها سعر الشراء موزعًا على ساعات استخدامك.** الكهرباء في الساعة = القدرة بالكيلوواط × سعر الكيلوواط ساعة لديك.",
           "مدخلات المثال (استبدل بها قيمك): تستهلك بطاقة RTX 4090 قدرة 450 واط (إجمالي قدرة البطاقة الرسومية بحسب NVIDIA)، وعند 0.14 دولار/kWh يكون الناتج 0.45 × 0.14 = 0.063 دولار/ساعة. وتستهلك RTX 3090 قدرة 350 واط (0.049 دولار/ساعة) وRTX 5090 قدرة 575 واط (0.0805 دولار/ساعة)، وكلاهما بحسب إجمالي قدرة البطاقة الرسومية لدى NVIDIA.",
-          "أسعار الشراء في المثال مصدرها [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، وصفحتها مؤرخة في 27 نوفمبر 2026 (قُرئت في 23 ديسمبر 2026): عروض RTX 4090 الجديدة بين 2,000 و3,000 دولار فأكثر مقابل سعر تجزئة مقترح 1,599 دولار (يستخدم المثال الحد الأدنى 2,000 دولار)، وRTX 3090 المستعملة المباعة بوسيط 1,650 دولار (225 عرضًا على eBay بين 13 و23 نوفمبر 2026)، وعروض RTX 5090 الجديدة بنحو 4,500 إلى 4,700 دولار مقابل سعر تجزئة مقترح 1,999 دولار (يستخدم المثال 4,500 دولار). لم تتمكن PromptQuorum من قراءة عروض Newegg وB&H في 23 ديسمبر 2026 (رُفض الوصول)، لذا فهذه أرقام من جهات خارجية. تنمو ساعات التعادل بالتناسب مع السعر الذي تدفعه فعلًا.",
-          "السحابة: تعرض صفحة أسعار Runpod (مؤرخة في 15 ديسمبر 2026 وقُرئت في 23 ديسمبر 2026) لكل Pod بطاقة RTX 3090 (24 GB) بسعر 0.50 دولار/ساعة، وRTX 4090 (24 GB) بسعر 0.89 دولار/ساعة، وRTX 5090 (32 GB) بسعر 1.39 دولار/ساعة. ولا تعرض الصفحة أسعار Community Cloud، وتذكر وثائق Runpod أنها لم تعد تقبل مضيفين جددًا في Community Cloud.",
+          "أسعار الشراء في المثال مصدرها [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، وصفحتها مؤرخة في 27 نوفمبر 2026 (قُرئت في 23 ديسمبر 2026): عروض RTX 4090 الجديدة بين 2,000 و3,000 دولار فأكثر مقابل سعر تجزئة مقترح 1,599 دولار (يستخدم المثال الحد الأدنى 2,000 دولار)، وRTX 3090 المستعملة المباعة بوسيط 1,650 دولار (225 عرضًا على eBay بين 13 و23 نوفمبر 2026)، وعروض RTX 5090 الجديدة بنحو 4,500 إلى 4,700 دولار (رقم تجزئة غير مؤرخ في تلك الصفحة، وهي تؤرخ سعر البطاقات الجديدة بنحو 4,500 دولار في أغسطس 2026؛ أما بيانات نوفمبر 2026 فتخص البطاقات المستعملة بين 5,660 و6,200 دولار) مقابل سعر تجزئة مقترح 1,999 دولار (يستخدم المثال 4,500 دولار). لم تتمكن PromptQuorum من قراءة عروض Newegg وB&H في 23 ديسمبر 2026 (رُفض الوصول)، لذا فهذه أرقام من جهات خارجية. الأسعار بالدولار الأمريكي؛ وقد تختلف الأسعار في بلدك بسبب الضرائب وقنوات البيع. تنمو ساعات التعادل بالتناسب مع السعر الذي تدفعه فعلًا.",
+          "السحابة: تعرض صفحة أسعار Runpod (مؤرخة في 15 ديسمبر 2026 وقُرئت في 23 ديسمبر 2026) لكل Pod بطاقة RTX 3090 (24 GB) بسعر 0.50 دولار/ساعة، وRTX 4090 (24 GB) بسعر 0.89 دولار/ساعة، وRTX 5090 (32 GB) بسعر 1.39 دولار/ساعة. وتصف aliteq سعر RTX 4090 البالغ 0.89 دولار/ساعة بأنه سعر Secure Cloud لدى Runpod، وتذكر الأسئلة الشائعة في الصفحة أسعار عدة وحدات GPU أخرى على أنها أسعار Secure Cloud. ولا تعرض الصفحة أسعار Community Cloud، وتذكر وثائق Runpod أنها لم تعد تقبل مضيفين جددًا في Community Cloud.",
           "تعرض صفحة أسعار Lambda بطاقة A6000 (48 GB) بسعر 1.09 دولار/ساعة وبطاقة A100 (40 GB) بسعر 1.99 دولار/ساعة لكل GPU، وقد قُرئت في 23 ديسمبر 2026.",
           "قد تتغير أسعار السحابة في أي وقت، فراجع صفحة المزوّد قبل أن تقرر."
         ]
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**ساعات التعادل = سعر الشراء ÷ (سعر السحابة في الساعة − كهرباء الجهاز المحلي في الساعة).**",
           "بطاقة RTX 4090 مشتراة بـ 2,000 دولار مقابل Pod بطاقة RTX 4090 لدى Runpod (0.89 دولار/ساعة): 2,000 ÷ (0.89 − 0.063) = نحو 2,400 ساعة (2,418 قبل التقريب)، أي نحو 121 أسبوعًا عند 20 ساعة أسبوعيًا.",
-          "البطاقة نفسها مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد عند الطلب لبطاقة RTX 4090 في بيانات aliteq بتاريخ 18 ديسمبر 2026؛ يحدد المضيفون هذه الأسعار وهي تتغير): 2,000 ÷ (0.45 − 0.063) = نحو 5,200 ساعة (5,168 قبل التقريب)، أي نحو 258 أسبوعًا عند 20 ساعة أسبوعيًا.",
+          "البطاقة نفسها مقابل سعر سوق مفتوحة قدره 0.45 دولار/ساعة (عرض Vast.ai المعتاد عند الطلب لبطاقة RTX 4090 في بيانات aliteq بتاريخ 18 ديسمبر 2026؛ وaliteq موقع مراجعات بروابط إحالة تذكر صفحته أنه يكسب عمولة منها؛ يحدد المضيفون هذه الأسعار وهي تتغير، لذا راجع قوائم Vast.ai الحية): 2,000 ÷ (0.45 − 0.063) = نحو 5,200 ساعة (5,168 قبل التقريب)، أي نحو 258 أسبوعًا عند 20 ساعة أسبوعيًا.",
           "عند التشغيل المتواصل 24/7 تصبح هذه الأرقام نحو 101 يوم (Runpod) ونحو 215 يومًا (السوق المفتوحة).",
           "البطاقات الأخرى تستخدم المعادلة نفسها: RTX 3090 مستعملة بـ 1,650 دولار مقابل 0.50 دولار/ساعة لدى Runpod تعطي 1,650 ÷ (0.50 − 0.049) = نحو 3,700 ساعة؛ وRTX 5090 بـ 4,500 دولار مقابل 1.39 دولار/ساعة تعطي 4,500 ÷ (1.39 − 0.0805) = نحو 3,400 ساعة (الجدول أدناه).",
           "تغيّر الكهرباء وسعر الشراء النتيجة: عند 0.30 دولار/kWh تكلّف بطاقة المثال 0.45 × 0.30 = 0.135 دولار/ساعة ويصبح تعادلها مقابل Runpod 2,000 ÷ (0.89 − 0.135) = نحو 2,650 ساعة؛ ودفع 4,000 دولار بدل 2,000 دولار يعطي 4,000 ÷ 0.827 = نحو 4,800 ساعة.",
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Pods لدى Runpod (صفحة الأسعار مؤرخة في 15 ديسمبر 2026): RTX 3090 24 GB بسعر 0.50 دولار/ساعة؛ RTX 4090 24 GB بسعر 0.89 دولار/ساعة؛ RTX A6000 48 GB بسعر 0.69 دولار/ساعة؛ L40S 48 GB بسعر 1.09 دولار/ساعة؛ RTX 5090 32 GB بسعر 1.39 دولار/ساعة؛ A100 PCIe 80 GB بسعر 2.09 دولار/ساعة؛ H100 SXM 80 GB بسعر 4.39 دولار/ساعة. لا تعرض الصفحة أسعار Community Cloud.",
           "Lambda (صفوف وحدة GPU واحدة): A6000 48 GB بسعر 1.09 دولار/ساعة؛ A100 40 GB بسعر 1.99 دولار/ساعة؛ H100 PCIe 80 GB بسعر 3.79 دولار/ساعة؛ H100 SXM 80 GB بسعر 4.89 دولار/ساعة. لا تعرض الصفحة تاريخًا.",
           "DigitalOcean GPU Droplets: RTX 4000 Ada 20 GB بسعر 0.76 دولار/ساعة؛ RTX 6000 Ada 48 GB بسعر 1.57 دولار/ساعة؛ L40S 48 GB بسعر 1.57 دولار/ساعة؛ H100 80 GB بسعر 4.41 دولار/ساعة. تذكر الصفحة أن الأسعار قابلة للتغيير وأن الأسعار الجديدة سارية من 1 أغسطس 2026.",
-          "AWS EC2 g4dn.2xlarge (بطاقة NVIDIA T4 واحدة، 16 GiB، us-east-1، Linux): 0.752 دولار/ساعة عند الطلب، و0.474 دولار/ساعة مع حجز لمدة سنة، و0.339 دولار/ساعة سعر Spot، بحسب الفهرس الخارجي Vantage. تملك T4 ذاكرة 16 GiB مقابل 24 GB في RTX 4090، لذا فهي مقارنة غير متكافئة.",
+          "AWS EC2 g4dn.2xlarge (بطاقة NVIDIA T4 واحدة، 16 GiB، Linux، المنطقة الافتراضية في قائمة Vantage): 0.752 دولار/ساعة عند الطلب، و0.474 دولار/ساعة مع حجز لمدة سنة، و0.339 دولار/ساعة سعر Spot، بحسب الفهرس الخارجي Vantage. تملك T4 ذاكرة 16 GiB مقابل 24 GB في RTX 4090، لذا فهي مقارنة غير متكافئة.",
           "السعر بالساعة لا يشمل التخزين. تذكر وثائق Runpod، التي قُرئت في 23 ديسمبر 2026، قرص الحاوية بسعر 0.10 دولار لكل GB شهريًا أثناء تشغيل Pod (ولا يُحاسَب أثناء إيقافه)، وقرص الحجم بسعر 0.10 دولار لكل GB شهريًا أثناء التشغيل و0.20 دولار أثناء الإيقاف، وأحجام الشبكة بسعر 0.09 دولار لكل GB شهريًا، ولا رسوم على البيانات الداخلة أو الخارجة. وحجم شبكة بسعة 100 GB يكلّف 100 × 0.09 دولار = 9.00 دولارات شهريًا سواء كان Pod يعمل أم لا.",
           "للاستئجار بدل الشراء، [قارن مزوّدي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers) واقرأ [مراجعة Runpod](/ar/power-local-llm/runpod-review) و[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review) و[مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)."
         ]
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ماذا لو تعطلت GPU المحلية أثناء الاستدلال؟",
-            "a": "ستتوقف عن العمل إلى أن تُستبدل. ويمكن أن تكون السعة السحابية بديلًا احتياطيًا، وهذا سبب شائع للاحتفاظ بميزانية سحابية صغيرة إلى جانب GPU محلية."
+            "a": "ستتوقف عن العمل إلى أن تُستبدل. ويمكن أن تكون السعة السحابية بديلًا احتياطيًا، ولهذا يحتفظ بعض الأشخاص بميزانية سحابية صغيرة إلى جانب GPU محلية."
           },
           {
             "q": "هل تحسم التكلفة كل شيء إذا كان يجب أن تبقى بياناتي داخل مقرّي؟",
@@ -1055,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ماذا عن عملاء الاتحاد الأوروبي الذين لديهم متطلبات GDPR؟",
-            "a": "يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) كلًّا من Hetzner وScaleway وOVHcloud."
+            "a": "يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي [مقارنة GPU السحابية لمتطلبات GDPR ←](/ar/local-llms/eu-cloud-gpu-gdpr-2026) كلًّا من Hetzner وScaleway وOVHcloud. هذا ليس استشارة قانونية؛ اسأل محاميًا أو مسؤول حماية البيانات لديك عن حالتك."
           }
         ]
       },
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[أسعار GPU لدى Lambda](https://lambda.com/pricing)، قُرئت في 23 ديسمبر 2026",
           "[أسعار GPU Droplets لدى DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets)، قُرئت في 23 ديسمبر 2026",
           "[قائمة أسعار AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge)، فهرس من جهة خارجية، قُرئت في 23 ديسمبر 2026",
-          "[aliteq: مراجعة Vast.ai](https://aliteq.com/vast-ai-review)، بيانات ساعية من جهة خارجية بتاريخ 18 ديسمبر 2026، قُرئت في 23 ديسمبر 2026",
+          "[aliteq: مراجعة Vast.ai](https://aliteq.com/vast-ai-review)، موقع مراجعات خارجي بروابط إحالة (تذكر صفحته أنه يكسب عمولة منها)، بيانات ساعية بتاريخ 18 ديسمبر 2026، قُرئت في 23 ديسمبر 2026",
           "مواصفات NVIDIA: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) و[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) و[RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/)، قُرئت في 23 ديسمبر 2026",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، نطاقات أسعار RTX 3090 وRTX 4090 وRTX 5090 الجديدة والمستعملة لأمثلة سعر الشراء (الصفحة مؤرخة في 27 نوفمبر 2026)، قُرئت في 23 ديسمبر 2026",
           "[NoctHost: جدول سرعة GPU لنماذج LLM](https://nocthost.com/gpu-llm-speed)، اختبار أداء من مزوّد خارجي، أُجري القياس في 15 نوفمبر 2026، وقُرئ في 23 ديسمبر 2026"
@@ -1187,7 +1187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "ماذا لو تعطلت GPU المحلية أثناء الاستدلال؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ستتوقف عن العمل إلى أن تُستبدل. ويمكن أن تكون السعة السحابية بديلًا احتياطيًا، وهذا سبب شائع للاحتفاظ بميزانية سحابية صغيرة إلى جانب GPU محلية."
+            "text": "ستتوقف عن العمل إلى أن تُستبدل. ويمكن أن تكون السعة السحابية بديلًا احتياطيًا، ولهذا يحتفظ بعض الأشخاص بميزانية سحابية صغيرة إلى جانب GPU محلية."
           }
         },
         {
@@ -1203,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "ماذا عن عملاء الاتحاد الأوروبي الذين لديهم متطلبات GDPR؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي مقارنة GPU السحابية لمتطلبات GDPR كلًّا من Hetzner وScaleway وOVHcloud."
+            "text": "يغيّر الامتثال المزوّدين الذين يمكنك استخدامهم. تغطي مقارنة GPU السحابية لمتطلبات GDPR كلًّا من Hetzner وScaleway وOVHcloud. هذا ليس استشارة قانونية؛ اسأل محاميًا أو مسؤول حماية البيانات لديك عن حالتك."
           }
         }
       ]
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 na Vast.ai segundo a aliteq, 18 de dezembro de 2026): cerca de 5.200 horas, ou cerca de 215 dias em uso contínuo",
           "Outras placas, mesmo método: uma RTX 3090 usada (exemplo US$ 1.650) frente aos US$ 0,50/hora da Runpod se paga em cerca de 3.700 horas; uma RTX 5090 (exemplo US$ 4.500) frente a US$ 1,39/hora, em cerca de 3.400 horas",
           "A página de preços da Runpod não mostra tarifas da Community Cloud e seus docs dizem que a Community Cloud não aceita mais novos hosts; por isso esta página compara com as tarifas dos Pods e com ofertas de marketplaces",
-          "A nuvem ganha em picos de carga, com hardware que a maioria dos compradores não consegue (H100, B200) e quando você não quer imobilizar capital",
+          "A nuvem costuma ganhar em picos de carga curtos, com GPUs de data center como a H100 e quando você não quer imobilizar capital",
           "Por token, uma medição de terceiros da NoctHost com o Llama 3.1 8B dá cerca de 322 mil tokens por dólar em uma RTX 4000 Ada (US$ 0,73/hora) e cerca de 157 mil em uma L4 (US$ 1,16/hora), medida em 15 de novembro de 2026",
           "O preço de compra, a potência e a tarifa de energia são valores de exemplo, não dados de mercado: troque-os pelos seus"
         ]
@@ -1306,8 +1306,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Uma GPU local custa a eletricidade por hora mais o preço de compra diluído nas horas em que você a usa.** Eletricidade por hora = consumo em kW × seu preço por kWh.",
           "Valores de exemplo (troque pelos seus): uma RTX 4090 consome 450 W (potência gráfica total segundo a NVIDIA); a US$ 0,14/kWh isso dá 0,45 × 0,14 = US$ 0,063/hora. Uma RTX 3090 consome 350 W (US$ 0,049/hora) e uma RTX 5090 575 W (US$ 0,0805/hora), ambas segundo a potência gráfica total da NVIDIA.",
-          "Os preços de compra de exemplo vêm da [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), cuja página é datada de 27 de novembro de 2026 (lida em 23 de dezembro de 2026): RTX 4090 novas a US$ 2.000-3.000 ou mais, frente a um preço sugerido de US$ 1.599 (o exemplo usa o limite inferior de US$ 2.000), RTX 3090 usadas vendidas com mediana de US$ 1.650 (225 anúncios do eBay, 13 a 23 de novembro de 2026) e RTX 5090 novas a cerca de US$ 4.500-4.700, frente a um preço sugerido de US$ 1.999 (o exemplo usa US$ 4.500). A PromptQuorum não conseguiu ler os anúncios da Newegg nem da B&H em 23 de dezembro de 2026 (acesso recusado), então são números de terceiros. Os preços no Brasil podem variar bastante devido a impostos de importação. As horas de equilíbrio crescem na proporção do preço que você de fato paga.",
-          "Nuvem: a página de preços da Runpod (datada de 15 de dezembro de 2026, lida em 23 de dezembro de 2026) mostra a RTX 3090 (24 GB) a US$ 0,50/hora, a RTX 4090 (24 GB) a US$ 0,89/hora e a RTX 5090 (32 GB) a US$ 1,39/hora por Pod. A página não mostra tarifas da Community Cloud, e os docs da Runpod dizem que ela não aceita mais novos hosts da Community Cloud.",
+          "Os preços de compra de exemplo vêm da [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), cuja página é datada de 27 de novembro de 2026 (lida em 23 de dezembro de 2026): RTX 4090 novas a US$ 2.000-3.000 ou mais, frente a um preço sugerido de US$ 1.599 (o exemplo usa o limite inferior de US$ 2.000), RTX 3090 usadas vendidas com mediana de US$ 1.650 (225 anúncios do eBay, 13 a 23 de novembro de 2026) e RTX 5090 novas a cerca de US$ 4.500-4.700 (um valor de varejo sem data nessa página, que situa as placas novas em cerca de US$ 4.500 em agosto de 2026; os dados de novembro de 2026 dela são de placas usadas, de US$ 5.660 a 6.200), frente a um preço sugerido de US$ 1.999 (o exemplo usa US$ 4.500). A PromptQuorum não conseguiu ler os anúncios da Newegg nem da B&H em 23 de dezembro de 2026 (acesso recusado), então são números de terceiros. Os preços no Brasil podem variar bastante devido a impostos de importação. As horas de equilíbrio crescem na proporção do preço que você de fato paga.",
+          "Nuvem: a página de preços da Runpod (datada de 15 de dezembro de 2026, lida em 23 de dezembro de 2026) mostra a RTX 3090 (24 GB) a US$ 0,50/hora, a RTX 4090 (24 GB) a US$ 0,89/hora e a RTX 5090 (32 GB) a US$ 1,39/hora por Pod; a aliteq chama a tarifa de US$ 0,89/hora da RTX 4090 de preço Secure Cloud da Runpod, e o FAQ da página cita várias outras GPUs como preços da Secure Cloud. A página não mostra tarifas da Community Cloud, e os docs da Runpod dizem que ela não aceita mais novos hosts da Community Cloud.",
           "A página de preços da Lambda mostra uma A6000 (48 GB) a US$ 1,09/hora e uma A100 (40 GB) a US$ 1,99/hora por GPU, lida em 23 de dezembro de 2026.",
           "Os preços da nuvem podem mudar a qualquer momento; confira a página do provedor antes de decidir."
         ]
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Horas de equilíbrio = preço de compra ÷ (preço da nuvem por hora − eletricidade local por hora).**",
           "RTX 4090 comprada por US$ 2.000 frente ao Pod RTX 4090 da Runpod (US$ 0,89/hora): 2.000 ÷ (0,89 − 0,063) = cerca de 2.400 horas (2.418 sem arredondar), ou cerca de 121 semanas a 20 horas por semana.",
-          "A mesma placa frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 sob demanda na Vast.ai no feed da aliteq de 18 de dezembro de 2026; os hosts definem esses preços e eles oscilam): 2.000 ÷ (0,45 − 0,063) = cerca de 5.200 horas (5.168 sem arredondar), ou cerca de 258 semanas a 20 horas por semana.",
+          "A mesma placa frente a uma tarifa de marketplace de US$ 0,45/hora (oferta típica de RTX 4090 sob demanda na Vast.ai no feed da aliteq de 18 de dezembro de 2026; a aliteq é um site de análises com links de afiliado e sua página diz que ganha comissão por eles; os hosts definem esses preços e eles oscilam, então consulte as ofertas ao vivo da Vast.ai): 2.000 ÷ (0,45 − 0,063) = cerca de 5.200 horas (5.168 sem arredondar), ou cerca de 258 semanas a 20 horas por semana.",
           "Em uso contínuo 24/7, esses números viram cerca de 101 dias (Runpod) e cerca de 215 dias (marketplace).",
           "As outras placas usam a mesma fórmula: uma RTX 3090 usada a US$ 1.650 frente aos US$ 0,50/hora da Runpod dá 1.650 ÷ (0,50 − 0,049) = cerca de 3.700 horas; uma RTX 5090 a US$ 4.500 frente a US$ 1,39/hora dá 4.500 ÷ (1,39 − 0,0805) = cerca de 3.400 horas (tabela abaixo).",
           "A energia e o preço de compra mudam o resultado: a US$ 0,30/kWh a placa de exemplo custa 0,45 × 0,30 = US$ 0,135/hora e o equilíbrio frente à Runpod passa a 2.000 ÷ (0,89 − 0,135) = cerca de 2.650 horas; pagar US$ 4.000 em vez de US$ 2.000 dá 4.000 ÷ 0,827 = cerca de 4.800 horas.",
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Pods da Runpod (página de preços datada de 15 de dezembro de 2026): RTX 3090 24 GB US$ 0,50/hora; RTX 4090 24 GB US$ 0,89/hora; RTX A6000 48 GB US$ 0,69/hora; L40S 48 GB US$ 1,09/hora; RTX 5090 32 GB US$ 1,39/hora; A100 PCIe 80 GB US$ 2,09/hora; H100 SXM 80 GB US$ 4,39/hora. A página não mostra tarifas da Community Cloud.",
           "Lambda (linhas de uma única GPU): A6000 48 GB US$ 1,09/hora; A100 40 GB US$ 1,99/hora; H100 PCIe 80 GB US$ 3,79/hora; H100 SXM 80 GB US$ 4,89/hora. A página não mostra data.",
           "DigitalOcean GPU Droplets: RTX 4000 Ada 20 GB US$ 0,76/hora; RTX 6000 Ada 48 GB US$ 1,57/hora; L40S 48 GB US$ 1,57/hora; H100 80 GB US$ 4,41/hora. A página diz que os preços estão sujeitos a alteração e que os novos preços valem a partir de 1º de agosto de 2026.",
-          "AWS EC2 g4dn.2xlarge (uma NVIDIA T4, 16 GiB, us-east-1, Linux): US$ 0,752/hora sob demanda, US$ 0,474/hora com reserva de 1 ano e US$ 0,339/hora em spot, segundo o índice de terceiros Vantage. Uma T4 tem 16 GiB contra 24 GB de uma RTX 4090, então a comparação não é equivalente.",
+          "AWS EC2 g4dn.2xlarge (uma NVIDIA T4, 16 GiB, Linux, região padrão da listagem da Vantage): US$ 0,752/hora sob demanda, US$ 0,474/hora com reserva de 1 ano e US$ 0,339/hora em spot, segundo o índice de terceiros Vantage. Uma T4 tem 16 GiB contra 24 GB de uma RTX 4090, então a comparação não é equivalente.",
           "Um preço por hora deixa o armazenamento de fora. Os docs da Runpod, lidos em 23 de dezembro de 2026, listam o disco de contêiner a US$ 0,10 por GB ao mês enquanto um Pod roda (não cobrado quando parado), o disco de volume a US$ 0,10 por GB ao mês em execução e US$ 0,20 parado, os volumes de rede a US$ 0,09 por GB ao mês e nenhuma taxa de entrada ou saída de dados. Um volume de rede de 100 GB custa 100 × US$ 0,09 = US$ 9,00 por mês, com ou sem Pod em execução.",
           "Para alugar em vez de comprar, [compare provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e leia a [análise da Runpod](/pt/power-local-llm/runpod-review), a [análise da Vast.ai](/pt/power-local-llm/vast-ai-review) e a [análise da Clore.ai](/pt/power-local-llm/clore-ai-review)."
         ]
@@ -1454,7 +1454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "E se minha GPU local falhar no meio da inferência?",
-            "a": "Você fica parado até a substituição. A capacidade na nuvem pode servir de reserva, o que é um motivo comum para manter um pequeno orçamento de nuvem ao lado de uma GPU local."
+            "a": "Você fica parado até a substituição. A capacidade na nuvem pode servir de reserva, e por isso algumas pessoas mantêm um pequeno orçamento de nuvem ao lado de uma GPU local."
           },
           {
             "q": "O custo decide tudo se meus dados precisam ficar nas minhas instalações?",
@@ -1462,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "E clientes da UE com requisitos do GDPR?",
-            "a": "A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) cobre Hetzner, Scaleway e OVHcloud."
+            "a": "A conformidade muda quais provedores você pode usar. A [comparação de GPUs na nuvem para o GDPR →](/pt/local-llms/eu-cloud-gpu-gdpr-2026) cobre Hetzner, Scaleway e OVHcloud. Isto não é aconselhamento jurídico; consulte um advogado ou o seu encarregado de proteção de dados sobre o seu caso."
           }
         ]
       },
@@ -1501,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Preços de GPU da Lambda](https://lambda.com/pricing), lidos em 23 de dezembro de 2026",
           "[Preços de GPU Droplets da DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets), lidos em 23 de dezembro de 2026",
           "[Lista de preços do AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), índice de terceiros, lida em 23 de dezembro de 2026",
-          "[aliteq: análise da Vast.ai](https://aliteq.com/vast-ai-review), feed horário de terceiros de 18 de dezembro de 2026, lido em 23 de dezembro de 2026",
+          "[aliteq: análise da Vast.ai](https://aliteq.com/vast-ai-review), site de análises de terceiros com links de afiliado (a página diz que ganha comissão por eles), feed horário de 18 de dezembro de 2026, lido em 23 de dezembro de 2026",
           "Especificações da NVIDIA: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) e [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), lidas em 23 de dezembro de 2026",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), faixas de preço de RTX 3090, 4090 e 5090 novas e usadas para os exemplos de preço de compra (página datada de 27 de novembro de 2026), lida em 23 de dezembro de 2026",
           "[NoctHost: tabela de velocidade de GPU para LLM](https://nocthost.com/gpu-llm-speed), benchmark de fornecedor de terceiros, medido em 15 de novembro de 2026, lido em 23 de dezembro de 2026"
@@ -1594,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "E se minha GPU local falhar no meio da inferência?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Você fica parado até a substituição. A capacidade na nuvem pode servir de reserva, o que é um motivo comum para manter um pequeno orçamento de nuvem ao lado de uma GPU local."
+            "text": "Você fica parado até a substituição. A capacidade na nuvem pode servir de reserva, e por isso algumas pessoas mantêm um pequeno orçamento de nuvem ao lado de uma GPU local."
           }
         },
         {
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "E clientes da UE com requisitos do GDPR?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A conformidade muda quais provedores você pode usar. A comparação de GPUs na nuvem para o GDPR cobre Hetzner, Scaleway e OVHcloud."
+            "text": "A conformidade muda quais provedores você pode usar. A comparação de GPUs na nuvem para o GDPR cobre Hetzner, Scaleway e OVHcloud. Isto não é aconselhamento jurídico; consulte um advogado ou o seu encarregado de proteção de dados sobre o seu caso."
           }
         }
       ]
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-Angebot für die RTX 4090 laut aliteq, 18. Dezember 2026): rund 5.200 Stunden bzw. rund 215 Tage im Dauerbetrieb",
           "Andere Karten, gleiche Methode: Eine gebrauchte RTX 3090 (Beispiel 1.650 $) gegenüber Runpods 0,50 $/Stunde rechnet sich nach rund 3.700 Stunden; eine RTX 5090 (Beispiel 4.500 $) gegenüber 1,39 $/Stunde nach rund 3.400 Stunden",
           "Runpods Preisseite führt keine Community-Cloud-Preise auf, und laut den Docs nimmt die Community Cloud keine neuen Hosts mehr auf; diese Seite vergleicht deshalb mit Pod-Preisen und Marktplatzangeboten",
-          "Die Cloud gewinnt bei Lastspitzen, bei Hardware, die die meisten Käufer nicht bekommen (H100, B200), und wenn Sie kein Kapital binden wollen",
+          "Die Cloud gewinnt tendenziell bei kurzen Lastspitzen, bei Rechenzentrums-GPUs wie der H100 und wenn Sie kein Kapital binden wollen",
           "Pro Token: Eine Messung des Drittanbieters NoctHost mit Llama 3.1 8B ergab rund 322.000 Token pro Dollar auf einer RTX 4000 Ada (0,73 $/Stunde) und rund 157.000 auf einer L4 (1,16 $/Stunde), gemessen am 15. November 2026",
           "Kaufpreis, Leistungsaufnahme und Strompreis sind Beispielwerte, keine Marktdaten: Ersetzen Sie sie durch Ihre eigenen"
         ]
@@ -1713,8 +1713,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Eine lokale GPU kostet pro Stunde Strom plus ihren Kaufpreis, verteilt auf die Stunden, die Sie sie nutzen.** Stromkosten pro Stunde = Leistungsaufnahme in kW × Ihr Preis pro kWh.",
           "Beispielwerte (durch eigene ersetzen): Eine RTX 4090 nimmt 450 W auf (NVIDIA Total Graphics Power); bei 0,14 $/kWh sind das 0,45 × 0,14 = 0,063 $/Stunde. Eine RTX 3090 nimmt 350 W auf (0,049 $/Stunde), eine RTX 5090 575 W (0,0805 $/Stunde), jeweils laut NVIDIA Total Graphics Power.",
-          "Die beispielhaften Kaufpreise stammen von [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), dessen Seite auf den 27. November 2026 datiert ist (gelesen am 23. Dezember 2026): neue RTX-4090-Angebote zu 2.000-3.000 $ und mehr bei einer UVP von 1.599 $ (das Beispiel nutzt die untere Grenze von 2.000 $), verkaufte gebrauchte RTX 3090 mit einem Median von 1.650 $ (225 eBay-Angebote, 13.-23. November 2026) und neue RTX-5090-Angebote zu rund 4.500-4.700 $ bei einer UVP von 1.999 $ (das Beispiel nutzt 4.500 $). PromptQuorum konnte die Angebote von Newegg und B&H am 23. Dezember 2026 nicht lesen (Zugriff verweigert); es sind also Drittanbieter-Zahlen. Preise in US-Dollar; die Preise in Deutschland können abweichen. Der Break-even in Stunden wächst im Verhältnis zum tatsächlich gezahlten Preis.",
-          "Cloud: Runpods Preisseite (datiert auf den 15. Dezember 2026, gelesen am 23. Dezember 2026) listet die RTX 3090 (24 GB) mit 0,50 $/Stunde, die RTX 4090 (24 GB) mit 0,89 $/Stunde und die RTX 5090 (32 GB) mit 1,39 $/Stunde pro Pod. Die Seite zeigt keine Community-Cloud-Preise, und laut Runpods Docs nimmt Runpod keine neuen Community-Cloud-Hosts mehr auf.",
+          "Die beispielhaften Kaufpreise stammen von [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), dessen Seite auf den 27. November 2026 datiert ist (gelesen am 23. Dezember 2026): neue RTX-4090-Angebote zu 2.000-3.000 $ und mehr bei einer UVP von 1.599 $ (das Beispiel nutzt die untere Grenze von 2.000 $), verkaufte gebrauchte RTX 3090 mit einem Median von 1.650 $ (225 eBay-Angebote, 13.-23. November 2026) und neue RTX-5090-Angebote zu rund 4.500-4.700 $ (eine undatierte Einzelhandelsangabe auf dieser Seite, die neue Karten im August 2026 bei rund 4.500 $ verortet; ihre Daten vom November 2026 betreffen gebrauchte Karten zu 5.660-6.200 $) bei einer UVP von 1.999 $ (das Beispiel nutzt 4.500 $). PromptQuorum konnte die Angebote von Newegg und B&H am 23. Dezember 2026 nicht lesen (Zugriff verweigert); es sind also Drittanbieter-Zahlen. Preise in US-Dollar; die Preise in Deutschland können abweichen. Der Break-even in Stunden wächst im Verhältnis zum tatsächlich gezahlten Preis.",
+          "Cloud: Runpods Preisseite (datiert auf den 15. Dezember 2026, gelesen am 23. Dezember 2026) listet die RTX 3090 (24 GB) mit 0,50 $/Stunde, die RTX 4090 (24 GB) mit 0,89 $/Stunde und die RTX 5090 (32 GB) mit 1,39 $/Stunde pro Pod; aliteq nennt den RTX-4090-Preis von 0,89 $/Stunde Runpods Secure-Cloud-Preis, und die FAQ der Seite nennt mehrere andere GPU-Preise als Secure-Cloud-Preise. Die Seite zeigt keine Community-Cloud-Preise, und laut Runpods Docs nimmt Runpod keine neuen Community-Cloud-Hosts mehr auf.",
           "Lambdas Preisseite listet eine A6000 (48 GB) mit 1,09 $/Stunde und eine A100 (40 GB) mit 1,99 $/Stunde pro GPU, gelesen am 23. Dezember 2026.",
           "Cloud-Preise können sich jederzeit ändern; prüfen Sie die Seite des Anbieters, bevor Sie entscheiden."
         ]
@@ -1725,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Break-even-Stunden = Kaufpreis ÷ (Cloud-Preis pro Stunde − lokale Stromkosten pro Stunde).**",
           "RTX 4090 für 2.000 $ gegenüber Runpods RTX-4090-Pod (0,89 $/Stunde): 2.000 ÷ (0,89 − 0,063) = rund 2.400 Stunden (2.418 ungerundet) bzw. rund 121 Wochen bei 20 Stunden pro Woche.",
-          "Dieselbe Karte gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-On-Demand-Angebot für die RTX 4090 im aliteq-Feed vom 18. Dezember 2026; die Hosts legen diese Preise fest, und sie schwanken): 2.000 ÷ (0,45 − 0,063) = rund 5.200 Stunden (5.168 ungerundet) bzw. rund 258 Wochen bei 20 Stunden pro Woche.",
+          "Dieselbe Karte gegenüber einem Marktplatzpreis von 0,45 $/Stunde (typisches Vast.ai-On-Demand-Angebot für die RTX 4090 im aliteq-Feed vom 18. Dezember 2026; aliteq ist eine Bewertungsseite mit Affiliate-Links, auf der laut eigener Angabe eine Provision verdient wird; die Hosts legen diese Preise fest, und sie schwanken, prüfen Sie daher die Live-Angebote von Vast.ai): 2.000 ÷ (0,45 − 0,063) = rund 5.200 Stunden (5.168 ungerundet) bzw. rund 258 Wochen bei 20 Stunden pro Woche.",
           "Im Dauerbetrieb werden daraus rund 101 Tage (Runpod) und rund 215 Tage (Marktplatz).",
           "Andere Karten nutzen dieselbe Formel: Eine gebrauchte RTX 3090 für 1.650 $ gegenüber Runpods 0,50 $/Stunde ergibt 1.650 ÷ (0,50 − 0,049) = rund 3.700 Stunden; eine RTX 5090 für 4.500 $ gegenüber 1,39 $/Stunde ergibt 4.500 ÷ (1,39 − 0,0805) = rund 3.400 Stunden (Tabelle unten).",
           "Strompreis und Kaufpreis verschieben das Ergebnis: Bei 0,30 $/kWh kostet die Beispielkarte 0,45 × 0,30 = 0,135 $/Stunde, und der Runpod-Break-even liegt bei 2.000 ÷ (0,89 − 0,135) = rund 2.650 Stunden; wer 4.000 $ statt 2.000 $ zahlt, kommt auf 4.000 ÷ 0,827 = rund 4.800 Stunden.",
@@ -1770,7 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Runpod-Pods (Preisseite datiert auf den 15. Dezember 2026): RTX 3090 24 GB 0,50 $/Stunde; RTX 4090 24 GB 0,89 $/Stunde; RTX A6000 48 GB 0,69 $/Stunde; L40S 48 GB 1,09 $/Stunde; RTX 5090 32 GB 1,39 $/Stunde; A100 PCIe 80 GB 2,09 $/Stunde; H100 SXM 80 GB 4,39 $/Stunde. Die Seite führt keine Community-Cloud-Preise auf.",
           "Lambda (Zeilen für einzelne GPUs): A6000 48 GB 1,09 $/Stunde; A100 40 GB 1,99 $/Stunde; H100 PCIe 80 GB 3,79 $/Stunde; H100 SXM 80 GB 4,89 $/Stunde. Die Seite nennt kein Datum.",
           "DigitalOcean GPU Droplets: RTX 4000 Ada 20 GB 0,76 $/Stunde; RTX 6000 Ada 48 GB 1,57 $/Stunde; L40S 48 GB 1,57 $/Stunde; H100 80 GB 4,41 $/Stunde. Laut Seite können sich die Preise ändern; die neuen Preise gelten ab dem 1. August 2026.",
-          "AWS EC2 g4dn.2xlarge (eine NVIDIA T4, 16 GiB, us-east-1, Linux): 0,752 $/Stunde On-Demand, 0,474 $/Stunde mit 1-Jahres-Reservierung und 0,339 $/Stunde Spot, laut dem Drittanbieter-Index Vantage. Eine T4 hat 16 GiB gegenüber 24 GB bei einer RTX 4090, der Vergleich hinkt also.",
+          "AWS EC2 g4dn.2xlarge (eine NVIDIA T4, 16 GiB, Linux, Standardregion der Vantage-Liste): 0,752 $/Stunde On-Demand, 0,474 $/Stunde mit 1-Jahres-Reservierung und 0,339 $/Stunde Spot, laut dem Drittanbieter-Index Vantage. Eine T4 hat 16 GiB gegenüber 24 GB bei einer RTX 4090, der Vergleich hinkt also.",
           "Ein Stundenpreis lässt Speicher außen vor. Runpods Docs, gelesen am 23. Dezember 2026, nennen für den Container-Datenträger 0,10 $ pro GB und Monat, solange ein Pod läuft (im gestoppten Zustand nicht berechnet), für den Volume-Datenträger 0,10 $ pro GB und Monat im Betrieb und 0,20 $ im gestoppten Zustand, für Netzwerk-Volumes 0,09 $ pro GB und Monat sowie keine Ingress- oder Egress-Gebühren. Ein Netzwerk-Volume mit 100 GB kostet 100 × 0,09 $ = 9,00 $ im Monat, ob ein Pod läuft oder nicht.",
           "Wer lieber mietet als kauft, kann [Cloud-GPU-Anbieter vergleichen](/de/power-local-llm/best-cloud-gpu-providers) und die [Runpod-Bewertung](/de/power-local-llm/runpod-review), die [Vast.ai-Bewertung](/de/power-local-llm/vast-ai-review) sowie die [Clore.ai-Bewertung](/de/power-local-llm/clore-ai-review) lesen."
         ]
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was passiert, wenn meine lokale GPU mitten in der Inferenz ausfällt?",
-            "a": "Bis zum Ersatz haben Sie Ausfallzeit. Cloud-Kapazität kann als Ausweichlösung dienen, was ein häufiger Grund ist, neben einer lokalen GPU ein kleines Cloud-Budget zu behalten."
+            "a": "Bis zum Ersatz haben Sie Ausfallzeit. Cloud-Kapazität kann als Ausweichlösung dienen, weshalb manche neben einer lokalen GPU ein kleines Cloud-Budget behalten."
           },
           {
             "q": "Entscheiden allein die Kosten, wenn meine Daten in meinen eigenen Räumen bleiben müssen?",
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Was gilt für EU-Kunden mit DSGVO-Anforderungen?",
-            "a": "Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr-2026) behandelt Hetzner, Scaleway und OVHcloud."
+            "a": "Compliance bestimmt, welche Anbieter Sie nutzen können. Der [Vergleich von Cloud-GPUs für die DSGVO →](/de/local-llms/eu-cloud-gpu-gdpr-2026) behandelt Hetzner, Scaleway und OVHcloud. Das ist keine Rechtsberatung; wenden Sie sich für Ihren Fall an einen Anwalt oder Ihren Datenschutzbeauftragten."
           }
         ]
       },
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lambda GPU-Preise](https://lambda.com/pricing), gelesen am 23. Dezember 2026",
           "[DigitalOcean GPU-Droplet-Preise](https://www.digitalocean.com/pricing/gpu-droplets), gelesen am 23. Dezember 2026",
           "[AWS EC2 g4dn.2xlarge Preisliste (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), Drittanbieter-Index, gelesen am 23. Dezember 2026",
-          "[aliteq: Vast.ai-Bewertung](https://aliteq.com/vast-ai-review), stündlicher Drittanbieter-Feed vom 18. Dezember 2026, gelesen am 23. Dezember 2026",
+          "[aliteq: Vast.ai-Bewertung](https://aliteq.com/vast-ai-review), Bewertungsseite eines Dritten mit Affiliate-Links (laut eigener Seite mit Provision), stündlicher Feed vom 18. Dezember 2026, gelesen am 23. Dezember 2026",
           "NVIDIA-Spezifikationen: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) und [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), gelesen am 23. Dezember 2026",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Preisspannen für neue und gebrauchte RTX 3090, 4090 und 5090 für die Kaufpreis-Beispiele (Seite datiert auf den 27. November 2026), gelesen am 23. Dezember 2026",
           "[NoctHost: GPU-LLM-Geschwindigkeitstabelle](https://nocthost.com/gpu-llm-speed), Hersteller-Benchmark eines Drittanbieters, gemessen am 15. November 2026, gelesen am 23. Dezember 2026"
@@ -2001,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Was passiert, wenn meine lokale GPU mitten in der Inferenz ausfällt?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Bis zum Ersatz haben Sie Ausfallzeit. Cloud-Kapazität kann als Ausweichlösung dienen, was ein häufiger Grund ist, neben einer lokalen GPU ein kleines Cloud-Budget zu behalten."
+            "text": "Bis zum Ersatz haben Sie Ausfallzeit. Cloud-Kapazität kann als Ausweichlösung dienen, weshalb manche neben einer lokalen GPU ein kleines Cloud-Budget behalten."
           }
         },
         {
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Was gilt für EU-Kunden mit DSGVO-Anforderungen?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Compliance bestimmt, welche Anbieter Sie nutzen können. Der Vergleich von Cloud-GPUs für die DSGVO behandelt Hetzner, Scaleway und OVHcloud."
+            "text": "Compliance bestimmt, welche Anbieter Sie nutzen können. Der Vergleich von Cloud-GPUs für die DSGVO behandelt Hetzner, Scaleway und OVHcloud. Das ist keine Rechtsberatung; wenden Sie sich für Ihren Fall an einen Anwalt oder Ihren Datenschutzbeauftragten."
           }
         }
       ]
@@ -2109,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "0.45ドル/時間のマーケットプレイス料金（aliteqによるVast.aiの一般的なRTX 4090の提示価格、2026年12月18日）に対して：約5,200時間、連続運転なら約215日",
           "他のカードも同じ方法で：中古のRTX 3090（例1,650ドル）はRunpodの0.50ドル/時間に対して約3,700時間、RTX 5090（例4,500ドル）は1.39ドル/時間に対して約3,400時間で元が取れます",
           "Runpodの料金ページにCommunity Cloudの料金はなく、ドキュメントにはCommunity Cloudが新しいホストの受け付けを終了したとあります。そのため本ページはPod料金とマーケットプレイスの提示価格と比べます",
-          "クラウドが有利なのは、短期のピーク、多くの購入者が入手できないハードウェア（H100、B200）、資金を拘束したくない場合です",
+          "クラウドが有利になりやすいのは、短期のピーク、H100のようなデータセンター向けGPU、資金を拘束したくない場合です",
           "トークン単価では、第三者のNoctHostによるLlama 3.1 8Bの測定で、RTX 4000 Ada（0.73ドル/時間）が1ドルあたり約32.2万トークン、L4（1.16ドル/時間）が約15.7万トークンでした（2026年11月15日測定）",
           "購入価格、消費電力、電気料金は例の入力値であり市場データではありません。ご自身の値に置き換えてください"
         ]
@@ -2120,9 +2120,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**ローカルGPUの費用は、1時間あたりの電気代に、購入価格を使用時間で割った分を足したものです。** 1時間あたりの電気代＝消費電力（kW）×1kWhあたりの単価。",
           "例の入力値（ご自身の値に置き換えてください）：RTX 4090の消費電力は450W（NVIDIAのTotal Graphics Power）で、0.14ドル/kWhなら0.45 × 0.14＝0.063ドル/時間です。RTX 3090は350W（0.049ドル/時間）、RTX 5090は575W（0.0805ドル/時間）で、いずれもNVIDIAのTotal Graphics Powerです。",
-          "例の購入価格は[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)のものです。同ページの日付は2026年11月27日で、2026年12月23日に読み取りました。新品のRTX 4090は2,000〜3,000ドル以上（メーカー希望価格は1,599ドル。例では下限の2,000ドルを使用）、売却済みの中古RTX 3090は中央値1,650ドル（eBayの225件、2026年11月13〜23日）、新品のRTX 5090は約4,500〜4,700ドル（メーカー希望価格は1,999ドル。例では4,500ドルを使用）です。PromptQuorumは2026年12月23日にNewegg・B&Hの掲載を読み取れなかった（アクセス拒否）ため、これらは第三者の数値です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。損益分岐の時間は、実際に支払う価格に比例して増えます。",
-          "日本の価格の例：価格.comの検索結果（2026年12月23日に読み取った）では、RTX 4090搭載カードの最安は¥704,409（GIGABYTE GV-N4090AERO OC-24GD、Amazon.co.jp）で、1ページ目の多くは¥954,980〜¥1,198,800でした。支払う価格が上がれば、損益分岐の時間も同じ割合で増えます。",
-          "クラウド：Runpodの料金ページ（日付は2026年12月15日、2026年12月23日に読み取った）では、Podあたり、RTX 3090（24GB）が0.50ドル/時間、RTX 4090（24GB）が0.89ドル/時間、RTX 5090（32GB）が1.39ドル/時間です。ページにCommunity Cloudの料金はなく、Runpodのドキュメントには、Community Cloudの新規ホストの受け付けを終了したとあります。",
+          "例の購入価格は[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)のものです。同ページの日付は2026年11月27日で、2026年12月23日に読み取りました。新品のRTX 4090は2,000〜3,000ドル以上（メーカー希望価格は1,599ドル。例では下限の2,000ドルを使用）、売却済みの中古RTX 3090は中央値1,650ドル（eBayの225件、2026年11月13〜23日）、新品のRTX 5090は約4,500〜4,700ドル（同ページで日付のない小売価格の記述で、同ページは新品を2026年8月に約4,500ドルとしています。2026年11月のデータは中古カードの5,660〜6,200ドルです。メーカー希望価格は1,999ドル。例では4,500ドルを使用）です。PromptQuorumは2026年12月23日にNewegg・B&Hの掲載を読み取れなかった（アクセス拒否）ため、これらは第三者の数値です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。損益分岐の時間は、実際に支払う価格に比例して増えます。",
+          "日本の価格の例：価格.comの検索結果（2026年12月23日に読み取った）では、RTX 4090搭載カードの1ページ目に載った最も安い例の一つは¥704,409（GIGABYTE GV-N4090AERO OC-24GD、Amazon.co.jp掲載）で、1ページ目の多くは¥954,980〜¥1,198,800でした。価格は販売店と時期で変わります。支払う価格が上がれば、損益分岐の時間も同じ割合で増えます。",
+          "クラウド：Runpodの料金ページ（日付は2026年12月15日、2026年12月23日に読み取った）では、Podあたり、RTX 3090（24GB）が0.50ドル/時間、RTX 4090（24GB）が0.89ドル/時間、RTX 5090（32GB）が1.39ドル/時間です。aliteqはRTX 4090の0.89ドル/時間をRunpodのSecure Cloud価格と呼んでおり、同ページのFAQも他のいくつかのGPUの価格をSecure Cloud価格として示しています。ページにCommunity Cloudの料金はなく、Runpodのドキュメントには、Community Cloudの新規ホストの受け付けを終了したとあります。",
           "Lambdaの料金ページでは、GPUあたり、A6000（48GB）が1.09ドル/時間、A100（40GB）が1.99ドル/時間です（2026年12月23日に読み取った）。",
           "クラウドの料金はいつでも変わる可能性があります。決める前に各社のページを確認してください。"
         ]
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**損益分岐時間＝購入価格 ÷（クラウドの1時間あたり料金 − ローカルの1時間あたり電気代）。**",
           "2,000ドルで買ったRTX 4090とRunpodのRTX 4090 Pod（0.89ドル/時間）の比較：2,000 ÷（0.89 − 0.063）＝約2,400時間（端数処理前は2,418時間）、週20時間なら約121週です。",
-          "同じカードと0.45ドル/時間のマーケットプレイス料金（aliteqの2026年12月18日のフィードにあるVast.aiの一般的なオンデマンドRTX 4090の提示価格。ホストが価格を決めており、変動します）の比較：2,000 ÷（0.45 − 0.063）＝約5,200時間（端数処理前は5,168時間）、週20時間なら約258週です。",
+          "同じカードと0.45ドル/時間のマーケットプレイス料金（aliteqの2026年12月18日のフィードにあるVast.aiの一般的なオンデマンドRTX 4090の提示価格。aliteqは紹介リンク経由で手数料を得るとページに記載しているアフィリエイト型のレビューサイトです。ホストが価格を決めており、変動するため、Vast.aiの最新の掲載も確認してください）の比較：2,000 ÷（0.45 − 0.063）＝約5,200時間（端数処理前は5,168時間）、週20時間なら約258週です。",
           "連続運転では、これが約101日（Runpod）と約215日（マーケットプレイス）になります。",
           "他のカードも同じ式です。1,650ドルの中古RTX 3090とRunpodの0.50ドル/時間なら1,650 ÷（0.50 − 0.049）＝約3,700時間、4,500ドルのRTX 5090と1.39ドル/時間なら4,500 ÷（1.39 − 0.0805）＝約3,400時間です（下の表）。",
           "電気料金と購入価格で結果は動きます。0.30ドル/kWhなら例のカードは0.45 × 0.30＝0.135ドル/時間で、Runpodとの損益分岐は2,000 ÷（0.89 − 0.135）＝約2,650時間になります。2,000ドルではなく4,000ドルを払うと4,000 ÷ 0.827＝約4,800時間です。",
@@ -2178,7 +2178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "RunpodのPod（料金ページの日付は2026年12月15日）：RTX 3090 24GBが0.50ドル/時間、RTX 4090 24GBが0.89ドル/時間、RTX A6000 48GBが0.69ドル/時間、L40S 48GBが1.09ドル/時間、RTX 5090 32GBが1.39ドル/時間、A100 PCIe 80GBが2.09ドル/時間、H100 SXM 80GBが4.39ドル/時間。ページにCommunity Cloudの料金はありません。",
           "Lambda（GPU1基の行）：A6000 48GBが1.09ドル/時間、A100 40GBが1.99ドル/時間、H100 PCIe 80GBが3.79ドル/時間、H100 SXM 80GBが4.89ドル/時間。ページに日付の表示はありません。",
           "DigitalOceanのGPU Droplet：RTX 4000 Ada 20GBが0.76ドル/時間、RTX 6000 Ada 48GBが1.57ドル/時間、L40S 48GBが1.57ドル/時間、H100 80GBが4.41ドル/時間。ページには、料金は変更されることがあり、新料金は2026年8月1日から適用とあります。",
-          "AWS EC2 g4dn.2xlarge（NVIDIA T4を1基、16GiB、us-east-1、Linux）：オンデマンドが0.752ドル/時間、1年予約が0.474ドル/時間、スポットが0.339ドル/時間（第三者の価格インデックスVantageによる）。T4は16GiBで、RTX 4090の24GBより小さいため、同じ条件での比較ではありません。",
+          "AWS EC2 g4dn.2xlarge（NVIDIA T4を1基、16GiB、Linux、Vantageの既定のリージョン表示）：オンデマンドが0.752ドル/時間、1年予約が0.474ドル/時間、スポットが0.339ドル/時間（第三者の価格インデックスVantageによる）。T4は16GiBで、RTX 4090の24GBより小さいため、同じ条件での比較ではありません。",
           "時間料金にはストレージが含まれません。Runpodのドキュメント（2026年12月23日に読み取った）では、コンテナディスクはPod稼働中に1GBあたり月0.10ドル（停止中は課金なし）、ボリュームディスクは稼働中が1GBあたり月0.10ドル、停止中が0.20ドル、ネットワークボリュームは1GBあたり月0.09ドルで、データの受信・送信料金はありません。100GBのネットワークボリュームは、Podの稼働にかかわらず100 × 0.09ドル＝月9.00ドルです。",
           "買わずに借りる場合は、[クラウドGPUプロバイダーを比較](/ja/power-local-llm/best-cloud-gpu-providers)し、[Runpodのレビュー](/ja/power-local-llm/runpod-review)、[Vast.aiのレビュー](/ja/power-local-llm/vast-ai-review)、[Clore.aiのレビュー](/ja/power-local-llm/clore-ai-review)をご覧ください。"
         ]
@@ -2269,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "推論の途中でローカルGPUが故障したらどうなりますか？",
-            "a": "交換するまで使えません。クラウドの容量を予備にできるため、ローカルGPUの横に少額のクラウド予算を残すのはよくある理由です。"
+            "a": "交換するまで使えません。クラウドの容量を予備にできるため、ローカルGPUとは別に少額のクラウド予算を残す人もいます。"
           },
           {
             "q": "データを自社の外に出せない場合、費用だけで決まりますか？",
@@ -2277,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "GDPRの要件があるEUの利用者はどうなりますか？",
-            "a": "コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)でHetzner、Scaleway、OVHcloudを扱っています。"
+            "a": "コンプライアンスにより、使えるプロバイダーが変わります。[EU GDPR対応のクラウドGPU比較 →](/ja/local-llms/eu-cloud-gpu-gdpr-2026)でHetzner、Scaleway、OVHcloudを扱っています。法的助言ではありません。ご自身のケースは弁護士またはデータ保護責任者に確認してください。"
           }
         ]
       },
@@ -2316,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lambda GPU料金](https://lambda.com/pricing)、2026年12月23日に読み取った",
           "[DigitalOcean GPU Dropletの料金](https://www.digitalocean.com/pricing/gpu-droplets)、2026年12月23日に読み取った",
           "[AWS EC2 g4dn.2xlargeの価格一覧（Vantage）](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge)、第三者のインデックス、2026年12月23日に読み取った",
-          "[aliteq：Vast.aiのレビュー](https://aliteq.com/vast-ai-review)、第三者の2026年12月18日の時間別フィード、2026年12月23日に読み取った",
+          "[aliteq：Vast.aiのレビュー](https://aliteq.com/vast-ai-review)、第三者のアフィリエイト型レビューサイト（紹介リンクで手数料を得るとページに記載）、2026年12月18日の時間別フィード、2026年12月23日に読み取った",
           "[価格.com：RTX 4090の検索結果](https://search.kakaku.com/RTX%204090/)、2026年12月23日に読み取った",
           "NVIDIAの仕様：[GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)、[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)、[RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/)、2026年12月23日に読み取った",
           "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、購入価格の例に使ったRTX 3090・4090・5090の新品・中古の価格帯（ページの日付は2026年11月27日）、2026年12月23日に読み取った",
@@ -2410,7 +2410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "推論の途中でローカルGPUが故障したらどうなりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "交換するまで使えません。クラウドの容量を予備にできるため、ローカルGPUの横に少額のクラウド予算を残すのはよくある理由です。"
+            "text": "交換するまで使えません。クラウドの容量を予備にできるため、ローカルGPUとは別に少額のクラウド予算を残す人もいます。"
           }
         },
         {
@@ -2426,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "GDPRの要件があるEUの利用者はどうなりますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "コンプライアンスにより、使えるプロバイダーが変わります。EU GDPR対応のクラウドGPU比較でHetzner、Scaleway、OVHcloudを扱っています。"
+            "text": "コンプライアンスにより、使えるプロバイダーが変わります。EU GDPR対応のクラウドGPU比較でHetzner、Scaleway、OVHcloudを扱っています。法的助言ではありません。ご自身のケースは弁護士またはデータ保護責任者に確認してください。"
           }
         }
       ]
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 sur Vast.ai selon aliteq, 18 décembre 2026) : environ 5 200 heures, soit environ 215 jours en continu",
           "Autres cartes, même méthode : une RTX 3090 d'occasion (exemple 1 650 $) face aux 0,50 $/heure de Runpod est rentabilisée après environ 3 700 heures ; une RTX 5090 (exemple 4 500 $) face à 1,39 $/heure après environ 3 400 heures",
           "La page de prix de Runpod n'indique aucun tarif Community Cloud et ses docs disent que Community Cloud n'accepte plus de nouveaux hôtes ; cette page compare donc avec les tarifs des Pods et les offres des places de marché",
-          "Le cloud l'emporte pour les pointes de charge, pour le matériel que la plupart des acheteurs ne peuvent pas obtenir (H100, B200) et quand vous ne voulez pas immobiliser de capital",
+          "Le cloud l'emporte plutôt pour les pointes de charge brèves, pour les GPU de centre de données comme le H100 et quand vous ne voulez pas immobiliser de capital",
           "Par token, une mesure de NoctHost (tiers) avec Llama 3.1 8B donne environ 322 000 tokens par dollar sur une RTX 4000 Ada (0,73 $/heure) et environ 157 000 sur une L4 (1,16 $/heure), mesurée le 15 novembre 2026",
           "Le prix d'achat, la puissance et le tarif de l'électricité sont des valeurs d'exemple, pas des données de marché : remplacez-les par les vôtres"
         ]
@@ -2529,8 +2529,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Un GPU local coûte son électricité par heure plus son prix d'achat réparti sur les heures d'usage.** Électricité par heure = puissance en kW × votre prix du kWh.",
           "Valeurs d'exemple (à remplacer par les vôtres) : une RTX 4090 consomme 450 W (puissance graphique totale selon NVIDIA) ; à 0,14 $/kWh, cela donne 0,45 × 0,14 = 0,063 $/heure. Une RTX 3090 consomme 350 W (0,049 $/heure) et une RTX 5090 575 W (0,0805 $/heure), toutes deux selon la puissance graphique totale de NVIDIA.",
-          "Les prix d'achat d'exemple viennent d'[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), dont la page est datée du 27 novembre 2026 (lue le 23 décembre 2026) : RTX 4090 neuves à 2 000-3 000 $ et plus pour un prix conseillé de 1 599 $ (l'exemple prend la borne basse de 2 000 $), RTX 3090 d'occasion vendues avec une médiane de 1 650 $ (225 annonces eBay, 13-23 novembre 2026) et RTX 5090 neuves à environ 4 500-4 700 $ pour un prix conseillé de 1 999 $ (l'exemple prend 4 500 $). PromptQuorum n'a pas pu lire les annonces de Newegg ni de B&H le 23 décembre 2026 (accès refusé) : ce sont donc des chiffres de tiers. Prix en dollars US ; les prix en France peuvent varier. Les heures de rentabilité augmentent proportionnellement au prix réellement payé.",
-          "Cloud : la page de prix de Runpod (datée du 15 décembre 2026, lue le 23 décembre 2026) indique la RTX 3090 (24 Go) à 0,50 $/heure, la RTX 4090 (24 Go) à 0,89 $/heure et la RTX 5090 (32 Go) à 1,39 $/heure par Pod. La page ne montre aucun tarif Community Cloud, et les docs de Runpod disent que Runpod n'accepte plus de nouveaux hôtes Community Cloud.",
+          "Les prix d'achat d'exemple viennent d'[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), dont la page est datée du 27 novembre 2026 (lue le 23 décembre 2026) : RTX 4090 neuves à 2 000-3 000 $ et plus pour un prix conseillé de 1 599 $ (l'exemple prend la borne basse de 2 000 $), RTX 3090 d'occasion vendues avec une médiane de 1 650 $ (225 annonces eBay, 13-23 novembre 2026) et RTX 5090 neuves à environ 4 500-4 700 $ (chiffre de détail non daté sur cette page, qui situe les cartes neuves à environ 4 500 $ en août 2026 ; ses données de novembre 2026 portent sur des cartes d'occasion à 5 660-6 200 $) pour un prix conseillé de 1 999 $ (l'exemple prend 4 500 $). PromptQuorum n'a pas pu lire les annonces de Newegg ni de B&H le 23 décembre 2026 (accès refusé) : ce sont donc des chiffres de tiers. Prix en dollars US ; les prix en France peuvent varier. Les heures de rentabilité augmentent proportionnellement au prix réellement payé.",
+          "Cloud : la page de prix de Runpod (datée du 15 décembre 2026, lue le 23 décembre 2026) indique la RTX 3090 (24 Go) à 0,50 $/heure, la RTX 4090 (24 Go) à 0,89 $/heure et la RTX 5090 (32 Go) à 1,39 $/heure par Pod ; aliteq appelle le tarif de 0,89 $/heure de la RTX 4090 le prix Secure Cloud de Runpod, et la FAQ de la page cite plusieurs autres GPU comme des prix Secure Cloud. La page ne montre aucun tarif Community Cloud, et les docs de Runpod disent que Runpod n'accepte plus de nouveaux hôtes Community Cloud.",
           "La page de prix de Lambda indique un A6000 (48 Go) à 1,09 $/heure et un A100 (40 Go) à 1,99 $/heure par GPU, lue le 23 décembre 2026.",
           "Les prix du cloud peuvent changer à tout moment : consultez la page du fournisseur avant de décider."
         ]
@@ -2541,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**Heures de rentabilité = prix d'achat ÷ (prix cloud par heure − électricité locale par heure).**",
           "RTX 4090 achetée 2 000 $ face au Pod RTX 4090 de Runpod (0,89 $/heure) : 2 000 ÷ (0,89 − 0,063) = environ 2 400 heures (2 418 sans arrondi), soit environ 121 semaines à 20 heures par semaine.",
-          "La même carte face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 à la demande sur Vast.ai dans le flux d'aliteq du 18 décembre 2026 ; les hôtes fixent ces prix et ils varient) : 2 000 ÷ (0,45 − 0,063) = environ 5 200 heures (5 168 sans arrondi), soit environ 258 semaines à 20 heures par semaine.",
+          "La même carte face à un tarif de place de marché de 0,45 $/heure (offre typique de RTX 4090 à la demande sur Vast.ai dans le flux d'aliteq du 18 décembre 2026 ; aliteq est un site d'avis à liens d'affiliation, dont la page indique qu'il perçoit une commission ; les hôtes fixent ces prix et ils varient, vérifiez donc les offres en direct de Vast.ai) : 2 000 ÷ (0,45 − 0,063) = environ 5 200 heures (5 168 sans arrondi), soit environ 258 semaines à 20 heures par semaine.",
           "En continu 24/7, ces chiffres deviennent environ 101 jours (Runpod) et environ 215 jours (place de marché).",
           "Les autres cartes suivent la même formule : une RTX 3090 d'occasion à 1 650 $ face aux 0,50 $/heure de Runpod donne 1 650 ÷ (0,50 − 0,049) = environ 3 700 heures ; une RTX 5090 à 4 500 $ face à 1,39 $/heure donne 4 500 ÷ (1,39 − 0,0805) = environ 3 400 heures (tableau ci-dessous).",
           "Le prix de l'électricité et le prix d'achat déplacent le résultat : à 0,30 $/kWh, la carte d'exemple coûte 0,45 × 0,30 = 0,135 $/heure et le seuil face à Runpod devient 2 000 ÷ (0,89 − 0,135) = environ 2 650 heures ; payer 4 000 $ au lieu de 2 000 $ donne 4 000 ÷ 0,827 = environ 4 800 heures.",
@@ -2586,7 +2586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Pods Runpod (page de prix datée du 15 décembre 2026) : RTX 3090 24 Go 0,50 $/heure ; RTX 4090 24 Go 0,89 $/heure ; RTX A6000 48 Go 0,69 $/heure ; L40S 48 Go 1,09 $/heure ; RTX 5090 32 Go 1,39 $/heure ; A100 PCIe 80 Go 2,09 $/heure ; H100 SXM 80 Go 4,39 $/heure. La page n'indique aucun tarif Community Cloud.",
           "Lambda (lignes à un seul GPU) : A6000 48 Go 1,09 $/heure ; A100 40 Go 1,99 $/heure ; H100 PCIe 80 Go 3,79 $/heure ; H100 SXM 80 Go 4,89 $/heure. La page n'affiche aucune date.",
           "DigitalOcean GPU Droplets : RTX 4000 Ada 20 Go 0,76 $/heure ; RTX 6000 Ada 48 Go 1,57 $/heure ; L40S 48 Go 1,57 $/heure ; H100 80 Go 4,41 $/heure. La page indique que les prix peuvent changer et que les nouveaux prix s'appliquent à partir du 1er août 2026.",
-          "AWS EC2 g4dn.2xlarge (un NVIDIA T4, 16 GiB, us-east-1, Linux) : 0,752 $/heure à la demande, 0,474 $/heure avec une réservation d'un an et 0,339 $/heure en spot, selon l'index tiers Vantage. Un T4 a 16 GiB contre 24 Go pour une RTX 4090 : la comparaison n'est donc pas équivalente.",
+          "AWS EC2 g4dn.2xlarge (un NVIDIA T4, 16 GiB, Linux, région par défaut de la liste Vantage) : 0,752 $/heure à la demande, 0,474 $/heure avec une réservation d'un an et 0,339 $/heure en spot, selon l'index tiers Vantage. Un T4 a 16 GiB contre 24 Go pour une RTX 4090 : la comparaison n'est donc pas équivalente.",
           "Un prix horaire laisse de côté le stockage. Les docs de Runpod, lues le 23 décembre 2026, indiquent le disque conteneur à 0,10 $ par Go et par mois tant qu'un Pod tourne (non facturé à l'arrêt), le disque de volume à 0,10 $ par Go et par mois en fonctionnement et 0,20 $ à l'arrêt, les volumes réseau à 0,09 $ par Go et par mois, et aucun frais d'entrée ou de sortie de données. Un volume réseau de 100 Go coûte 100 × 0,09 $ = 9,00 $ par mois, qu'un Pod tourne ou non.",
           "Pour louer plutôt qu'acheter, [comparez les fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) et lisez l'[avis sur Runpod](/fr/power-local-llm/runpod-review), l'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review) et l'[avis sur Clore.ai](/fr/power-local-llm/clore-ai-review)."
         ]
@@ -2677,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Que se passe-t-il si mon GPU local tombe en panne pendant une inférence ?",
-            "a": "Vous êtes à l'arrêt jusqu'au remplacement. La capacité cloud peut servir de solution de repli, ce qui est une raison courante de garder un petit budget cloud à côté d'un GPU local."
+            "a": "Vous êtes à l'arrêt jusqu'au remplacement. La capacité cloud peut servir de solution de repli, c'est pourquoi certains gardent un petit budget cloud à côté d'un GPU local."
           },
           {
             "q": "Le coût décide-t-il de tout si mes données doivent rester dans mes locaux ?",
@@ -2685,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Et pour les clients de l'UE soumis au RGPD ?",
-            "a": "La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) couvre Hetzner, Scaleway et OVHcloud."
+            "a": "La conformité change les fournisseurs que vous pouvez utiliser. La [comparaison des GPU cloud pour le RGPD →](/fr/local-llms/eu-cloud-gpu-gdpr-2026) couvre Hetzner, Scaleway et OVHcloud. Ceci n'est pas un conseil juridique ; interrogez un avocat ou votre délégué à la protection des données pour votre cas."
           }
         ]
       },
@@ -2724,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Tarifs GPU de Lambda](https://lambda.com/pricing), lus le 23 décembre 2026",
           "[Tarifs des GPU Droplets de DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets), lus le 23 décembre 2026",
           "[Liste de prix AWS EC2 g4dn.2xlarge (Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), index tiers, lu le 23 décembre 2026",
-          "[aliteq : avis sur Vast.ai](https://aliteq.com/vast-ai-review), flux horaire tiers du 18 décembre 2026, lu le 23 décembre 2026",
+          "[aliteq : avis sur Vast.ai](https://aliteq.com/vast-ai-review), site d'avis tiers à liens d'affiliation (sa page indique percevoir une commission), flux horaire du 18 décembre 2026, lu le 23 décembre 2026",
           "Spécifications NVIDIA : [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) et [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), lues le 23 décembre 2026",
           "[InsiderLLM : NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), fourchettes de prix RTX 3090, 4090 et 5090 neuves et d'occasion pour les exemples de prix d'achat (page datée du 27 novembre 2026), lue le 23 décembre 2026",
           "[NoctHost : tableau de vitesse GPU LLM](https://nocthost.com/gpu-llm-speed), benchmark de fournisseur tiers, mesuré le 15 novembre 2026, lu le 23 décembre 2026"
@@ -2817,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Que se passe-t-il si mon GPU local tombe en panne pendant une inférence ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vous êtes à l'arrêt jusqu'au remplacement. La capacité cloud peut servir de solution de repli, ce qui est une raison courante de garder un petit budget cloud à côté d'un GPU local."
+            "text": "Vous êtes à l'arrêt jusqu'au remplacement. La capacité cloud peut servir de solution de repli, c'est pourquoi certains gardent un petit budget cloud à côté d'un GPU local."
           }
         },
         {
@@ -2833,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "Et pour les clients de l'UE soumis au RGPD ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La conformité change les fournisseurs que vous pouvez utiliser. La comparaison des GPU cloud pour le RGPD couvre Hetzner, Scaleway et OVHcloud."
+            "text": "La conformité change les fournisseurs que vous pouvez utiliser. La comparaison des GPU cloud pour le RGPD couvre Hetzner, Scaleway et OVHcloud. Ceci n'est pas un conseil juridique ; interrogez un avocat ou votre délégué à la protection des données pour votre cas."
           }
         }
       ]
@@ -2925,7 +2925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "对比0.45美元/小时的市场平台价格（aliteq给出的Vast.ai典型RTX 4090报价，2026年12月18日）：约5,200小时，全天候运行约215天",
           "其他显卡用同样的方法：二手RTX 3090（示例1,650美元）对比Runpod的0.50美元/小时，约3,700小时回本；RTX 5090（示例4,500美元）对比1.39美元/小时，约3,400小时回本",
           "Runpod的价格页没有列出Community Cloud价格，其文档称Community Cloud不再接受新的主机；因此本页对比的是Pod价格和市场平台报价",
-          "云端更适合短期高峰、大多数买家买不到的硬件（H100、B200），以及不想占用资金的情况",
+          "云端往往更适合短期高峰、H100这类数据中心GPU，以及不想占用资金的情况",
           "按Token计算，第三方NoctHost对Llama 3.1 8B的测量显示：RTX 4000 Ada（0.73美元/小时）每1美元约32.2万个Token，L4（1.16美元/小时）约15.7万个，测量于2026年11月15日",
           "购买价格、功耗和电价都是示例输入，不是市场数据：请替换为你自己的数值"
         ]
@@ -2936,8 +2936,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**本地GPU的成本是每小时电费，加上把购买价格摊到你的使用小时数上的部分。** 每小时电费＝功耗（千瓦）× 每千瓦时电价。",
           "示例输入（请替换为你自己的数值）：RTX 4090功耗450 W（NVIDIA总显卡功耗），按0.14美元/千瓦时是0.45 × 0.14＝0.063美元/小时。RTX 3090为350 W（0.049美元/小时），RTX 5090为575 W（0.0805美元/小时），均为NVIDIA总显卡功耗。",
-          "示例购买价格来自[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，该页面日期为2026年11月27日（读取于2026年12月23日）：新RTX 4090报价为2,000-3,000美元以上（建议零售价1,599美元，示例取下限2,000美元），已成交的二手RTX 3090中位价1,650美元（225条eBay成交记录，2026年11月13-23日），新RTX 5090报价约4,500-4,700美元（建议零售价1,999美元，示例取4,500美元）。PromptQuorum在2026年12月23日无法读取Newegg和B&H的商品页（访问被拒绝），因此这些是第三方数据。回本小时数与你实际支付的价格成正比。",
-          "云端：Runpod的价格页（日期为2026年12月15日，读取于2026年12月23日）列出每个Pod的价格：RTX 3090（24 GB）0.50美元/小时，RTX 4090（24 GB）0.89美元/小时，RTX 5090（32 GB）1.39美元/小时。该页面没有显示Community Cloud价格，Runpod文档称其不再接受新的Community Cloud主机。",
+          "示例购买价格来自[InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，该页面日期为2026年11月27日（读取于2026年12月23日）：新RTX 4090报价为2,000-3,000美元以上（建议零售价1,599美元，示例取下限2,000美元），已成交的二手RTX 3090中位价1,650美元（225条eBay成交记录，2026年11月13-23日），新RTX 5090报价约4,500-4,700美元（该页面中未标注日期的零售数字，页面称新卡在2026年8月约为4,500美元，其2026年11月的数据针对二手卡，为5,660-6,200美元；建议零售价1,999美元，示例取4,500美元）。PromptQuorum在2026年12月23日无法读取Newegg和B&H的商品页（访问被拒绝），因此这些是第三方数据。价格以美元计；你所在地区的价格可能因税费和销售渠道而不同。回本小时数与你实际支付的价格成正比。",
+          "云端：Runpod的价格页（日期为2026年12月15日，读取于2026年12月23日）列出每个Pod的价格：RTX 3090（24 GB）0.50美元/小时，RTX 4090（24 GB）0.89美元/小时，RTX 5090（32 GB）1.39美元/小时。aliteq称0.89美元/小时的RTX 4090价格为Runpod的Secure Cloud价格，该页面的FAQ也将其他几款GPU的价格列为Secure Cloud价格。该页面没有显示Community Cloud价格，Runpod文档称其不再接受新的Community Cloud主机。",
           "Lambda的价格页列出每个GPU：A6000（48 GB）1.09美元/小时，A100（40 GB）1.99美元/小时，读取于2026年12月23日。",
           "云端价格随时可能变动，决定前请查看服务商页面。"
         ]
@@ -2948,7 +2948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**回本小时数＝购买价格 ÷（云端每小时价格 − 本地每小时电费）。**",
           "以2,000美元购买的RTX 4090对比Runpod的RTX 4090 Pod（0.89美元/小时）：2,000 ÷（0.89 − 0.063）＝约2,400小时（未取整为2,418小时），每周20小时约121周。",
-          "同一张卡对比0.45美元/小时的市场平台价格（aliteq在2026年12月18日的数据中给出的Vast.ai典型按需RTX 4090报价；价格由主机方设定且会波动）：2,000 ÷（0.45 − 0.063）＝约5,200小时（未取整为5,168小时），每周20小时约258周。",
+          "同一张卡对比0.45美元/小时的市场平台价格（aliteq在2026年12月18日的数据中给出的Vast.ai典型按需RTX 4090报价；aliteq是带推荐链接的评测网站，其页面称会因此获得佣金；价格由主机方设定且会波动，请查看Vast.ai的实时报价）：2,000 ÷（0.45 − 0.063）＝约5,200小时（未取整为5,168小时），每周20小时约258周。",
           "全天候运行时，上述数字变为约101天（Runpod）和约215天（市场平台）。",
           "其他显卡使用同样的公式：1,650美元的二手RTX 3090对比Runpod的0.50美元/小时，1,650 ÷（0.50 − 0.049）＝约3,700小时；4,500美元的RTX 5090对比1.39美元/小时，4,500 ÷（1.39 − 0.0805）＝约3,400小时（见下表）。",
           "电价和购买价格会改变结果：按0.30美元/千瓦时，示例显卡为0.45 × 0.30＝0.135美元/小时，对比Runpod的回本变为2,000 ÷（0.89 − 0.135）＝约2,650小时；若支付4,000美元而不是2,000美元，则为4,000 ÷ 0.827＝约4,800小时。",
@@ -2993,7 +2993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Runpod Pod（价格页日期为2026年12月15日）：RTX 3090 24 GB 0.50美元/小时；RTX 4090 24 GB 0.89美元/小时；RTX A6000 48 GB 0.69美元/小时；L40S 48 GB 1.09美元/小时；RTX 5090 32 GB 1.39美元/小时；A100 PCIe 80 GB 2.09美元/小时；H100 SXM 80 GB 4.39美元/小时。该页面没有列出Community Cloud价格。",
           "Lambda（单GPU行）：A6000 48 GB 1.09美元/小时；A100 40 GB 1.99美元/小时；H100 PCIe 80 GB 3.79美元/小时；H100 SXM 80 GB 4.89美元/小时。页面没有显示日期。",
           "DigitalOcean GPU Droplet：RTX 4000 Ada 20 GB 0.76美元/小时；RTX 6000 Ada 48 GB 1.57美元/小时；L40S 48 GB 1.57美元/小时；H100 80 GB 4.41美元/小时。页面称价格可能变动，新价格自2026年8月1日起生效。",
-          "AWS EC2 g4dn.2xlarge（一块NVIDIA T4，16 GiB，us-east-1，Linux）：按需0.752美元/小时，1年预留0.474美元/小时，竞价0.339美元/小时，来自第三方索引Vantage。T4为16 GiB，而RTX 4090为24 GB，因此并非同等条件的比较。",
+          "AWS EC2 g4dn.2xlarge（一块NVIDIA T4，16 GiB，Linux，Vantage默认显示的区域）：按需0.752美元/小时，1年预留0.474美元/小时，竞价0.339美元/小时，来自第三方索引Vantage。T4为16 GiB，而RTX 4090为24 GB，因此并非同等条件的比较。",
           "小时价格不包含存储。Runpod文档（读取于2026年12月23日）列出：容器磁盘在Pod运行时为每GB每月0.10美元（停止时不收费），卷磁盘运行时每GB每月0.10美元、停止时0.20美元，网络卷每GB每月0.09美元，数据流入和流出不收费。100 GB的网络卷无论Pod是否运行，每月都是100 × 0.09美元＝9.00美元。",
           "如果想租用而不是购买，请[对比云GPU服务商](/zh/power-local-llm/best-cloud-gpu-providers)，并阅读[Runpod评测](/zh/power-local-llm/runpod-review)、[Vast.ai评测](/zh/power-local-llm/vast-ai-review)和[Clore.ai评测](/zh/power-local-llm/clore-ai-review)。"
         ]
@@ -3084,7 +3084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "本地GPU在推理中途故障怎么办？",
-            "a": "更换之前你会有停机时间。云端算力可以作为备用，这是在本地GPU旁保留少量云预算的常见原因。"
+            "a": "更换之前你会有停机时间。云端算力可以作为备用，因此有些人会在本地GPU之外保留少量云预算。"
           },
           {
             "q": "如果数据必须留在自己场所内，成本就能决定一切吗？",
@@ -3092,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "有GDPR要求的欧盟客户怎么办？",
-            "a": "合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)涵盖Hetzner、Scaleway和OVHcloud。"
+            "a": "合规要求会改变你能使用的服务商。[欧盟GDPR云GPU对比 →](/zh/local-llms/eu-cloud-gpu-gdpr-2026)涵盖Hetzner、Scaleway和OVHcloud。这不构成法律建议；你的具体情况请咨询律师或数据保护官。"
           }
         ]
       },
@@ -3131,7 +3131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lambda GPU价格](https://lambda.com/pricing)，读取于2026年12月23日",
           "[DigitalOcean GPU Droplet价格](https://www.digitalocean.com/pricing/gpu-droplets)，读取于2026年12月23日",
           "[AWS EC2 g4dn.2xlarge价格列表（Vantage）](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge)，第三方索引，读取于2026年12月23日",
-          "[aliteq：Vast.ai评测](https://aliteq.com/vast-ai-review)，第三方2026年12月18日的按小时数据，读取于2026年12月23日",
+          "[aliteq：Vast.ai评测](https://aliteq.com/vast-ai-review)，第三方评测网站（其页面称通过推荐链接获得佣金），2026年12月18日的按小时数据，读取于2026年12月23日",
           "NVIDIA规格：[GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)、[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)和[RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/)，读取于2026年12月23日",
           "[InsiderLLM：NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，用于购买价格示例的RTX 3090、4090和5090新品与二手价格区间（页面日期为2026年11月27日），读取于2026年12月23日",
           "[NoctHost：GPU LLM速度表](https://nocthost.com/gpu-llm-speed)，第三方厂商基准测试，测量于2026年11月15日，读取于2026年12月23日"
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "本地GPU在推理中途故障怎么办？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "更换之前你会有停机时间。云端算力可以作为备用，这是在本地GPU旁保留少量云预算的常见原因。"
+            "text": "更换之前你会有停机时间。云端算力可以作为备用，因此有些人会在本地GPU之外保留少量云预算。"
           }
         },
         {
@@ -3240,7 +3240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "有GDPR要求的欧盟客户怎么办？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "合规要求会改变你能使用的服务商。欧盟GDPR云GPU对比涵盖Hetzner、Scaleway和OVHcloud。"
+            "text": "合规要求会改变你能使用的服务商。欧盟GDPR云GPU对比涵盖Hetzner、Scaleway和OVHcloud。这不构成法律建议；你的具体情况请咨询律师或数据保护官。"
           }
         }
       ]
@@ -3332,7 +3332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "0.45달러/시간의 마켓플레이스 요금(aliteq가 제시한 Vast.ai의 일반적인 RTX 4090 제시가, 2026년 12월 18일) 대비: 약 5,200시간, 상시 가동 시 약 215일",
           "다른 카드도 같은 방법: 중고 RTX 3090(예시 1,650달러)은 Runpod의 0.50달러/시간 대비 약 3,700시간, RTX 5090(예시 4,500달러)은 1.39달러/시간 대비 약 3,400시간이면 본전",
           "Runpod 요금 페이지에는 Community Cloud 요금이 없고 문서에는 Community Cloud가 새 호스트를 더 받지 않는다고 나와 있습니다. 그래서 이 페이지는 Pod 요금과 마켓플레이스 제시가와 비교합니다",
-          "클라우드가 유리한 경우는 일시적인 사용 급증, 대부분의 구매자가 구하기 어려운 하드웨어(H100, B200), 자본을 묶어 두고 싶지 않을 때입니다",
+          "클라우드가 유리한 경우가 많은 때는 일시적인 사용 급증, H100 같은 데이터센터용 GPU, 자본을 묶어 두고 싶지 않을 때입니다",
           "토큰당 비용으로는, 제3자 NoctHost의 Llama 3.1 8B 측정에서 RTX 4000 Ada(0.73달러/시간)가 1달러당 약 32.2만 토큰, L4(1.16달러/시간)가 약 15.7만 토큰이었습니다(2026년 11월 15일 측정)",
           "구매 가격, 소비 전력, 전기 요금은 예시 입력값이며 시장 데이터가 아닙니다. 본인의 값으로 바꿔 넣으십시오"
         ]
@@ -3343,9 +3343,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**로컬 GPU의 비용은 시간당 전기료에, 구매 가격을 사용 시간으로 나눈 몫을 더한 것입니다.** 시간당 전기료 = 소비 전력(kW) × kWh당 단가.",
           "예시 입력값(본인의 값으로 바꿔 넣으십시오): RTX 4090의 소비 전력은 450 W(NVIDIA Total Graphics Power)이며, 0.14달러/kWh이면 0.45 × 0.14 = 0.063달러/시간입니다. RTX 3090은 350 W(0.049달러/시간), RTX 5090은 575 W(0.0805달러/시간)이며, 모두 NVIDIA Total Graphics Power 기준입니다.",
-          "예시 구매 가격은 [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)의 것입니다. 이 페이지의 날짜는 2026년 11월 27일이고 2026년 12월 23일에 읽었습니다. 신품 RTX 4090은 2,000~3,000달러 이상(권장 소비자가 1,599달러, 예시는 하한인 2,000달러 사용), 판매 완료된 중고 RTX 3090은 중앙값 1,650달러(eBay 225건, 2026년 11월 13~23일), 신품 RTX 5090은 약 4,500~4,700달러(권장 소비자가 1,999달러, 예시는 4,500달러 사용)입니다. PromptQuorum은 2026년 12월 23일에 Newegg와 B&H의 목록을 읽지 못했으므로(접근 거부) 이 값들은 제3자 수치입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 손익분기 시간은 실제로 지불하는 가격에 비례해 늘어납니다.",
+          "예시 구매 가격은 [InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)의 것입니다. 이 페이지의 날짜는 2026년 11월 27일이고 2026년 12월 23일에 읽었습니다. 신품 RTX 4090은 2,000~3,000달러 이상(권장 소비자가 1,599달러, 예시는 하한인 2,000달러 사용), 판매 완료된 중고 RTX 3090은 중앙값 1,650달러(eBay 225건, 2026년 11월 13~23일), 신품 RTX 5090은 약 4,500~4,700달러(해당 페이지에서 날짜가 없는 소매가 수치이며, 같은 페이지는 신품을 2026년 8월 약 4,500달러로 적고 2026년 11월 데이터는 중고 카드 5,660~6,200달러입니다. 권장 소비자가 1,999달러, 예시는 4,500달러 사용)입니다. PromptQuorum은 2026년 12월 23일에 Newegg와 B&H의 목록을 읽지 못했으므로(접근 거부) 이 값들은 제3자 수치입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 손익분기 시간은 실제로 지불하는 가격에 비례해 늘어납니다.",
           "한국 가격 예시: 다나와 검색 결과(2026년 12월 23일에 읽음)에서 RTX 4090 신품의 최저가는 MSI Gaming GeForce RTX 4090 24GB로 ₩5,143,000(G마켓, 배송비 ₩10,000 별도)이었습니다. 지불하는 가격이 올라가면 손익분기 시간도 같은 비율로 늘어납니다.",
-          "클라우드: Runpod 요금 페이지(날짜는 2026년 12월 15일, 2026년 12월 23일에 읽음)에는 Pod당 RTX 3090(24 GB) 0.50달러/시간, RTX 4090(24 GB) 0.89달러/시간, RTX 5090(32 GB) 1.39달러/시간이 나와 있습니다. 페이지에 Community Cloud 요금은 없고, Runpod 문서에는 Community Cloud의 새 호스트를 더 받지 않는다고 나와 있습니다.",
+          "클라우드: Runpod 요금 페이지(날짜는 2026년 12월 15일, 2026년 12월 23일에 읽음)에는 Pod당 RTX 3090(24 GB) 0.50달러/시간, RTX 4090(24 GB) 0.89달러/시간, RTX 5090(32 GB) 1.39달러/시간이 나와 있습니다. aliteq는 RTX 4090의 0.89달러/시간을 Runpod의 Secure Cloud 가격이라고 부르며, 같은 페이지의 FAQ도 다른 여러 GPU 가격을 Secure Cloud 가격으로 제시합니다. 페이지에 Community Cloud 요금은 없고, Runpod 문서에는 Community Cloud의 새 호스트를 더 받지 않는다고 나와 있습니다.",
           "Lambda 요금 페이지에는 GPU당 A6000(48 GB) 1.09달러/시간, A100(40 GB) 1.99달러/시간이 나와 있습니다(2026년 12월 23일에 읽음).",
           "클라우드 요금은 언제든 바뀔 수 있으므로, 결정하기 전에 각 업체의 페이지를 확인하십시오."
         ]
@@ -3356,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "content": [
           "**손익분기 시간 = 구매 가격 ÷ (클라우드 시간당 요금 − 로컬 시간당 전기료).**",
           "2,000달러에 산 RTX 4090과 Runpod의 RTX 4090 Pod(0.89달러/시간) 비교: 2,000 ÷ (0.89 − 0.063) = 약 2,400시간(반올림 전 2,418시간), 주 20시간이면 약 121주입니다.",
-          "같은 카드와 0.45달러/시간의 마켓플레이스 요금(aliteq의 2026년 12월 18일 피드에 나온 Vast.ai의 일반적인 온디맨드 RTX 4090 제시가이며, 호스트가 가격을 정하고 수시로 변동합니다) 비교: 2,000 ÷ (0.45 − 0.063) = 약 5,200시간(반올림 전 5,168시간), 주 20시간이면 약 258주입니다.",
+          "같은 카드와 0.45달러/시간의 마켓플레이스 요금(aliteq의 2026년 12월 18일 피드에 나온 Vast.ai의 일반적인 온디맨드 RTX 4090 제시가이며, aliteq는 추천 링크로 수수료를 받는다고 페이지에 밝힌 제휴형 리뷰 사이트이며, 호스트가 가격을 정하고 수시로 변동하므로 Vast.ai의 실시간 목록도 확인하세요) 비교: 2,000 ÷ (0.45 − 0.063) = 약 5,200시간(반올림 전 5,168시간), 주 20시간이면 약 258주입니다.",
           "상시 가동하면 이 수치는 약 101일(Runpod)과 약 215일(마켓플레이스)이 됩니다.",
           "다른 카드도 같은 공식을 씁니다. 1,650달러의 중고 RTX 3090과 Runpod의 0.50달러/시간이면 1,650 ÷ (0.50 − 0.049) = 약 3,700시간, 4,500달러의 RTX 5090과 1.39달러/시간이면 4,500 ÷ (1.39 − 0.0805) = 약 3,400시간입니다(아래 표).",
           "전기 요금과 구매 가격에 따라 결과가 움직입니다. 0.30달러/kWh이면 예시 카드는 0.45 × 0.30 = 0.135달러/시간이고, Runpod 대비 손익분기는 2,000 ÷ (0.89 − 0.135) = 약 2,650시간이 됩니다. 2,000달러 대신 4,000달러를 내면 4,000 ÷ 0.827 = 약 4,800시간입니다.",
@@ -3401,7 +3401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Runpod Pod(요금 페이지 날짜 2026년 12월 15일): RTX 3090 24 GB 0.50달러/시간, RTX 4090 24 GB 0.89달러/시간, RTX A6000 48 GB 0.69달러/시간, L40S 48 GB 1.09달러/시간, RTX 5090 32 GB 1.39달러/시간, A100 PCIe 80 GB 2.09달러/시간, H100 SXM 80 GB 4.39달러/시간. 페이지에 Community Cloud 요금은 없습니다.",
           "Lambda(GPU 1개 행): A6000 48 GB 1.09달러/시간, A100 40 GB 1.99달러/시간, H100 PCIe 80 GB 3.79달러/시간, H100 SXM 80 GB 4.89달러/시간. 페이지에 날짜 표시는 없습니다.",
           "DigitalOcean GPU Droplet: RTX 4000 Ada 20 GB 0.76달러/시간, RTX 6000 Ada 48 GB 1.57달러/시간, L40S 48 GB 1.57달러/시간, H100 80 GB 4.41달러/시간. 페이지에는 요금이 변경될 수 있으며 새 요금은 2026년 8월 1일부터 적용된다고 나와 있습니다.",
-          "AWS EC2 g4dn.2xlarge(NVIDIA T4 1개, 16 GiB, us-east-1, Linux): 온디맨드 0.752달러/시간, 1년 예약 0.474달러/시간, 스팟 0.339달러/시간(제3자 가격 색인 Vantage 기준). T4는 16 GiB로 RTX 4090의 24 GB보다 작아, 같은 조건의 비교가 아닙니다.",
+          "AWS EC2 g4dn.2xlarge(NVIDIA T4 1개, 16 GiB, Linux, Vantage 기본 지역 표시): 온디맨드 0.752달러/시간, 1년 예약 0.474달러/시간, 스팟 0.339달러/시간(제3자 가격 색인 Vantage 기준). T4는 16 GiB로 RTX 4090의 24 GB보다 작아, 같은 조건의 비교가 아닙니다.",
           "시간당 요금에는 스토리지가 들어 있지 않습니다. Runpod 문서(2026년 12월 23일에 읽음)에는 컨테이너 디스크가 Pod 실행 중 GB당 월 0.10달러(중지 중에는 과금 없음), 볼륨 디스크가 실행 중 GB당 월 0.10달러, 중지 중 0.20달러, 네트워크 볼륨이 GB당 월 0.09달러이며 데이터 수신·송신 요금은 없다고 나와 있습니다. 100 GB 네트워크 볼륨은 Pod 실행 여부와 관계없이 100 × 0.09달러 = 월 9.00달러입니다.",
           "사는 대신 빌리려면 [클라우드 GPU 제공업체를 비교](/ko/power-local-llm/best-cloud-gpu-providers)하고 [Runpod 리뷰](/ko/power-local-llm/runpod-review), [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review), [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)를 읽어 보십시오."
         ]
@@ -3492,7 +3492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "추론 도중 로컬 GPU가 고장 나면 어떻게 됩니까?",
-            "a": "교체될 때까지 중단됩니다. 클라우드 용량을 대체 수단으로 쓸 수 있어서, 로컬 GPU 옆에 소액의 클라우드 예산을 남겨 두는 경우가 흔합니다."
+            "a": "교체될 때까지 중단됩니다. 클라우드 용량을 대체 수단으로 쓸 수 있어서, 로컬 GPU와 별도로 소액의 클라우드 예산을 남겨 두는 사람도 있습니다."
           },
           {
             "q": "데이터를 사업장 안에 두어야 한다면 비용만으로 결정됩니까?",
@@ -3500,7 +3500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "GDPR 요건이 있는 EU 고객은 어떻게 합니까?",
-            "a": "컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)에서 Hetzner, Scaleway, OVHcloud를 다룹니다."
+            "a": "컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. [EU GDPR 클라우드 GPU 비교 →](/ko/local-llms/eu-cloud-gpu-gdpr-2026)에서 Hetzner, Scaleway, OVHcloud를 다룹니다. 법률 자문이 아니므로, 본인 사례는 변호사나 개인정보 보호책임자에게 문의하세요."
           }
         ]
       },
@@ -3539,7 +3539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Lambda GPU 요금](https://lambda.com/pricing), 2026년 12월 23일에 읽음",
           "[DigitalOcean GPU Droplet 요금](https://www.digitalocean.com/pricing/gpu-droplets), 2026년 12월 23일에 읽음",
           "[AWS EC2 g4dn.2xlarge 가격 목록(Vantage)](https://instances.vantage.sh/aws/ec2/g4dn.2xlarge), 제3자 색인, 2026년 12월 23일에 읽음",
-          "[aliteq: Vast.ai 리뷰](https://aliteq.com/vast-ai-review), 제3자의 2026년 12월 18일 시간별 피드, 2026년 12월 23일에 읽음",
+          "[aliteq: Vast.ai 리뷰](https://aliteq.com/vast-ai-review), 제3자 제휴형 리뷰 사이트(페이지에 추천 링크로 수수료를 받는다고 밝힘), 2026년 12월 18일 시간별 피드, 2026년 12월 23일에 읽음",
           "[다나와: RTX 4090 검색 결과](https://search.danawa.com/dsearch.php?query=RTX+4090), 2026년 12월 23일에 읽음",
           "NVIDIA 사양: [GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), [RTX 3090](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/), 2026년 12월 23일에 읽음",
           "[InsiderLLM: NVIDIA GPU Prices Are Rising](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 구매 가격 예시에 쓴 RTX 3090·4090·5090의 신품·중고 가격대(페이지 날짜 2026년 11월 27일), 2026년 12월 23일에 읽음",
@@ -3633,7 +3633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "추론 도중 로컬 GPU가 고장 나면 어떻게 됩니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "교체될 때까지 중단됩니다. 클라우드 용량을 대체 수단으로 쓸 수 있어서, 로컬 GPU 옆에 소액의 클라우드 예산을 남겨 두는 경우가 흔합니다."
+            "text": "교체될 때까지 중단됩니다. 클라우드 용량을 대체 수단으로 쓸 수 있어서, 로컬 GPU와 별도로 소액의 클라우드 예산을 남겨 두는 사람도 있습니다."
           }
         },
         {
@@ -3649,7 +3649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "name": "GDPR 요건이 있는 EU 고객은 어떻게 합니까?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. EU GDPR 클라우드 GPU 비교에서 Hetzner, Scaleway, OVHcloud를 다룹니다."
+            "text": "컴플라이언스에 따라 쓸 수 있는 제공업체가 달라집니다. EU GDPR 클라우드 GPU 비교에서 Hetzner, Scaleway, OVHcloud를 다룹니다. 법률 자문이 아니므로, 본인 사례는 변호사나 개인정보 보호책임자에게 문의하세요."
           }
         }
       ]
