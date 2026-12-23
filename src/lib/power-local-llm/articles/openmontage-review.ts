@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage is a free, open-source toolkit that your AI coding assistant drives to produce finished videos, from research and script to final render.** It is aimed at people comfortable with a terminal and API keys. It is not a standalone app: the assistant and most media generators are cloud services, so only editing and rendering are guaranteed to run on your machine.',
+    leadAnswerBlock: '**OpenMontage is a free, open-source toolkit that your AI coding assistant drives to produce finished videos, from research and script to final render.** It is aimed at people comfortable with a terminal and API keys. It is not a standalone app: the assistant and most media generators are cloud services, so only editing and rendering run on your machine, per the README.',
     quickAnswerTop: {
       en: {
         question: 'Who makes OpenMontage and when was it last updated?',
@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': 'OpenMontage', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, AGPL-3.0', 'Best For': 'Agent-run finished videos' },
           { 'Tool': '[ComfyUI](/power-local-llm/comfyui-review)', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, GPL-3.0', 'Best For': 'Node-based generation workflows' },
-          { 'Tool': '[AnimateDiff](/power-local-llm/animatediff-video-generation-guide-2026)', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, Apache 2.0', 'Best For': 'Clips from text prompts' },
+          { 'Tool': '[AnimateDiff](/power-local-llm/animatediff-video-generation-guide)', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, Apache 2.0', 'Best For': 'Clips from text prompts' },
           { 'Tool': '[Locally Uncensored](/power-local-llm/locally-uncensored-review)', 'Platforms': 'Windows/Linux', 'Price': 'Free, optional cloud', 'Best For': 'One-installer chat and media' },
         ],
         note: 'Pick OpenMontage when you want the whole production managed by an assistant; pick ComfyUI or AnimateDiff when you only need to generate clips.',
@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage ist ein kostenloses Open-Source-Toolkit, das Ihr KI-Coding-Assistent steuert, um fertige Videos zu produzieren – von Recherche und Skript bis zum finalen Render.** Es richtet sich an Personen, die mit Terminal und API-Schlüsseln vertraut sind. Es ist keine eigenständige App: Assistent und die meisten Medien-Generatoren sind Cloud-Dienste, sodass nur Schnitt und Rendering garantiert auf Ihrem Rechner laufen.',
+    leadAnswerBlock: '**OpenMontage ist ein kostenloses Open-Source-Toolkit, das Ihr KI-Coding-Assistent steuert, um fertige Videos zu produzieren – von Recherche und Skript bis zum finalen Render.** Es richtet sich an Personen, die mit Terminal und API-Schlüsseln vertraut sind. Es ist keine eigenständige App: Assistent und die meisten Medien-Generatoren sind Cloud-Dienste, sodass laut README nur Schnitt und Rendering auf Ihrem Rechner laufen.',
     quickAnswerTop: {
       de: {
         question: 'Wer entwickelt OpenMontage, und wann gab es das letzte Update?',
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': 'OpenMontage', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, AGPL-3.0', 'Am besten für': 'Fertige Videos per Agent' },
           { 'Tool': '[ComfyUI](/de/power-local-llm/comfyui-review)', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, GPL-3.0', 'Am besten für': 'Knotenbasierte Workflows' },
-          { 'Tool': '[AnimateDiff](/de/power-local-llm/animatediff-video-generation-guide-2026)', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, Apache 2.0', 'Am besten für': 'Clips aus Textprompts' },
+          { 'Tool': '[AnimateDiff](/de/power-local-llm/animatediff-video-generation-guide)', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, Apache 2.0', 'Am besten für': 'Clips aus Textprompts' },
           { 'Tool': '[Locally Uncensored](/de/power-local-llm/locally-uncensored-review)', 'Plattformen': 'Windows/Linux', 'Preis': 'Kostenlos, optionale Cloud', 'Am besten für': 'Chat und Medien, ein Installer' },
         ],
         note: 'Wählen Sie OpenMontage, wenn ein Assistent die gesamte Produktion steuern soll; wählen Sie ComfyUI oder AnimateDiff, wenn Sie nur Clips erzeugen müssen.',
@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage est une boîte à outils gratuite et open source que votre assistant de code IA pilote pour produire des vidéos finies, de la recherche et du script jusqu’au rendu final.** Elle s’adresse aux personnes à l’aise avec un terminal et des clés d’API. Ce n’est pas une application autonome : l’assistant et la plupart des générateurs de médias sont des services cloud, seuls le montage et le rendu sont donc assurés de tourner sur votre machine.',
+    leadAnswerBlock: '**OpenMontage est une boîte à outils gratuite et open source que votre assistant de code IA pilote pour produire des vidéos finies, de la recherche et du script jusqu’au rendu final.** Elle s’adresse aux personnes à l’aise avec un terminal et des clés d’API. Ce n’est pas une application autonome : l’assistant et la plupart des générateurs de médias sont des services cloud, seuls le montage et le rendu tournent donc sur votre machine, selon le README.',
     quickAnswerTop: {
       fr: {
         question: 'Qui développe OpenMontage et quand a-t-il été mis à jour pour la dernière fois ?',
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Outil': 'OpenMontage', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, AGPL-3.0', 'Idéal pour': 'Vidéos finies par agent' },
           { 'Outil': '[ComfyUI](/fr/power-local-llm/comfyui-review)', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, GPL-3.0', 'Idéal pour': 'Workflows à nœuds' },
-          { 'Outil': '[AnimateDiff](/fr/power-local-llm/animatediff-video-generation-guide-2026)', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, Apache 2.0', 'Idéal pour': 'Clips depuis du texte' },
+          { 'Outil': '[AnimateDiff](/fr/power-local-llm/animatediff-video-generation-guide)', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, Apache 2.0', 'Idéal pour': 'Clips depuis du texte' },
           { 'Outil': '[Locally Uncensored](/fr/power-local-llm/locally-uncensored-review)', 'Plateformes': 'Windows/Linux', 'Prix': 'Gratuit, cloud en option', 'Idéal pour': 'Chat et médias, un installateur' },
         ],
         note: 'Choisissez OpenMontage si vous voulez qu’un assistant gère toute la production ; choisissez ComfyUI ou AnimateDiff si vous n’avez qu’à générer des clips.',
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage es un kit gratuito y de código abierto que tu asistente de programación con IA maneja para producir vídeos terminados, desde la investigación y el guion hasta el renderizado final.** Está pensado para quienes se manejan con la terminal y las claves de API. No es una aplicación independiente: el asistente y la mayoría de los generadores de medios son servicios en la nube, así que solo la edición y el renderizado se ejecutan con seguridad en tu equipo.',
+    leadAnswerBlock: '**OpenMontage es un kit gratuito y de código abierto que tu asistente de programación con IA maneja para producir vídeos terminados, desde la investigación y el guion hasta el renderizado final.** Está pensado para quienes se manejan con la terminal y las claves de API. No es una aplicación independiente: el asistente y la mayoría de los generadores de medios son servicios en la nube, así que según el README, solo la edición y el renderizado se ejecutan en tu equipo.',
     quickAnswerTop: {
       es: {
         question: '¿Quién desarrolla OpenMontage y cuándo se actualizó por última vez?',
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Herramienta': 'OpenMontage', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, AGPL-3.0', 'Ideal para': 'Vídeos terminados por agente' },
           { 'Herramienta': '[ComfyUI](/es/power-local-llm/comfyui-review)', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, GPL-3.0', 'Ideal para': 'Flujos basados en nodos' },
-          { 'Herramienta': '[AnimateDiff](/es/power-local-llm/animatediff-video-generation-guide-2026)', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, Apache 2.0', 'Ideal para': 'Clips desde texto' },
+          { 'Herramienta': '[AnimateDiff](/es/power-local-llm/animatediff-video-generation-guide)', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, Apache 2.0', 'Ideal para': 'Clips desde texto' },
           { 'Herramienta': '[Locally Uncensored](/es/power-local-llm/locally-uncensored-review)', 'Plataformas': 'Windows/Linux', 'Precio': 'Gratis, nube opcional', 'Ideal para': 'Chat y medios, un instalador' },
         ],
         note: 'Elige OpenMontage si quieres que un asistente gestione toda la producción; elige ComfyUI o AnimateDiff si solo necesitas generar clips.',
@@ -1005,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontageは、AIコーディングアシスタントが操作して、リサーチと脚本から最終レンダリングまで完成した動画を作る、無料のオープンソースツールキットです。** ターミナルやAPIキーに慣れた人向けです。単体のアプリではありません。アシスタントと多くのメディア生成サービスはクラウド側にあるため、お使いのPCで確実に動くのは編集とレンダリングだけです。',
+    leadAnswerBlock: '**OpenMontageは、AIコーディングアシスタントが操作して、リサーチと脚本から最終レンダリングまで完成した動画を作る、無料のオープンソースツールキットです。** ターミナルやAPIキーに慣れた人向けです。単体のアプリではありません。アシスタントと多くのメディア生成サービスはクラウド側にあるため、READMEによると、お使いのPCで動くのは編集とレンダリングだけです。',
     quickAnswerTop: {
       ja: {
         question: 'OpenMontageは誰が開発していて、最後に更新されたのはいつですか？',
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'ツール': 'OpenMontage', '対応': 'Windows/macOS/Linux', '価格': '無料、AGPL-3.0', '向いている用途': 'エージェントによる完成動画' },
           { 'ツール': '[ComfyUI](/ja/power-local-llm/comfyui-review)', '対応': 'Windows/macOS/Linux', '価格': '無料、GPL-3.0', '向いている用途': 'ノード式の生成ワークフロー' },
-          { 'ツール': '[AnimateDiff](/ja/power-local-llm/animatediff-video-generation-guide-2026)', '対応': 'Windows/macOS/Linux', '価格': '無料、Apache 2.0', '向いている用途': 'テキストからのクリップ' },
+          { 'ツール': '[AnimateDiff](/ja/power-local-llm/animatediff-video-generation-guide)', '対応': 'Windows/macOS/Linux', '価格': '無料、Apache 2.0', '向いている用途': 'テキストからのクリップ' },
           { 'ツール': '[Locally Uncensored](/ja/power-local-llm/locally-uncensored-review)', '対応': 'Windows/Linux', '価格': '無料、クラウドは任意', '向いている用途': '1つのインストーラーでチャットとメディア' },
         ],
         note: '制作全体をアシスタントに任せたいならOpenMontage、クリップを生成するだけならComfyUIかAnimateDiffを選んでください。',
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage 是一个免费的开源工具包，由 AI 编程助手驱动，从调研、脚本到最终渲染，产出完整的视频。** 它面向熟悉终端和 API 密钥的用户。它不是独立应用：助手和大多数媒体生成服务都在云端，只有剪辑和渲染一定在你的电脑上运行。',
+    leadAnswerBlock: '**OpenMontage 是一个免费的开源工具包，由 AI 编程助手驱动，从调研、脚本到最终渲染，产出完整的视频。** 它面向熟悉终端和 API 密钥的用户。它不是独立应用：助手和大多数媒体生成服务都在云端，据 README，只有剪辑和渲染在你的电脑上运行。',
     quickAnswerTop: {
       zh: {
         question: 'OpenMontage 由谁开发，最近一次更新是什么时候？',
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '工具': 'OpenMontage', '平台': 'Windows/macOS/Linux', '价格': '免费，AGPL-3.0', '最适合': '智能体制作成片' },
           { '工具': '[ComfyUI](/zh/power-local-llm/comfyui-review)', '平台': 'Windows/macOS/Linux', '价格': '免费，GPL-3.0', '最适合': '节点式生成工作流' },
-          { '工具': '[AnimateDiff](/zh/power-local-llm/animatediff-video-generation-guide-2026)', '平台': 'Windows/macOS/Linux', '价格': '免费，Apache 2.0', '最适合': '由文本提示生成片段' },
+          { '工具': '[AnimateDiff](/zh/power-local-llm/animatediff-video-generation-guide)', '平台': 'Windows/macOS/Linux', '价格': '免费，Apache 2.0', '最适合': '由文本提示生成片段' },
           { '工具': '[Locally Uncensored](/zh/power-local-llm/locally-uncensored-review)', '平台': 'Windows/Linux', '价格': '免费，云端可选', '最适合': '一个安装包搞定聊天和媒体' },
         ],
         note: '想让助手管理整个制作流程就选 OpenMontage；只需要生成片段则选 ComfyUI 或 AnimateDiff。',
@@ -1487,7 +1487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**O OpenMontage é um kit gratuito e de código aberto que seu assistente de programação com IA comanda para produzir vídeos prontos, da pesquisa e do roteiro até a renderização final.** Ele é voltado a quem se sente à vontade com o terminal e com chaves de API. Não é um aplicativo independente: o assistente e a maioria dos geradores de mídia são serviços na nuvem, então só a edição e a renderização rodam com certeza no seu computador.',
+    leadAnswerBlock: '**O OpenMontage é um kit gratuito e de código aberto que seu assistente de programação com IA comanda para produzir vídeos prontos, da pesquisa e do roteiro até a renderização final.** Ele é voltado a quem se sente à vontade com o terminal e com chaves de API. Não é um aplicativo independente: o assistente e a maioria dos geradores de mídia são serviços na nuvem, então segundo o README, só a edição e a renderização rodam no seu computador.',
     quickAnswerTop: {
       pt: {
         question: 'Quem desenvolve o OpenMontage e quando foi a última atualização?',
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ferramenta': 'OpenMontage', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, AGPL-3.0', 'Ideal para': 'Vídeos prontos por agente' },
           { 'Ferramenta': '[ComfyUI](/pt/power-local-llm/comfyui-review)', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, GPL-3.0', 'Ideal para': 'Fluxos baseados em nós' },
-          { 'Ferramenta': '[AnimateDiff](/pt/power-local-llm/animatediff-video-generation-guide-2026)', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, Apache 2.0', 'Ideal para': 'Clipes a partir de texto' },
+          { 'Ferramenta': '[AnimateDiff](/pt/power-local-llm/animatediff-video-generation-guide)', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, Apache 2.0', 'Ideal para': 'Clipes a partir de texto' },
           { 'Ferramenta': '[Locally Uncensored](/pt/power-local-llm/locally-uncensored-review)', 'Plataformas': 'Windows/Linux', 'Preço': 'Grátis, nuvem opcional', 'Ideal para': 'Chat e mídia, um instalador' },
         ],
         note: 'Escolha o OpenMontage se quiser que um assistente gerencie toda a produção; escolha o ComfyUI ou o AnimateDiff se só precisar gerar clipes.',
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage مجموعة أدوات مجانية ومفتوحة المصدر يقودها مساعد البرمجة بالذكاء الاصطناعي لإنتاج فيديوهات جاهزة، من البحث والسيناريو حتى التصيير النهائي.** وهي موجّهة لمن يرتاح للطرفية ومفاتيح API. وهي ليست تطبيقًا مستقلًا: فالمساعد ومعظم مولّدات الوسائط خدمات سحابية، لذا لا يُضمن تشغيله على جهازك إلا المونتاج والتصيير.',
+    leadAnswerBlock: '**OpenMontage مجموعة أدوات مجانية ومفتوحة المصدر يقودها مساعد البرمجة بالذكاء الاصطناعي لإنتاج فيديوهات جاهزة، من البحث والسيناريو حتى التصيير النهائي.** وهي موجّهة لمن يرتاح للطرفية ومفاتيح API. وهي ليست تطبيقًا مستقلًا: فالمساعد ومعظم مولّدات الوسائط خدمات سحابية، لذا لا يعمل على جهازك، بحسب README، إلا المونتاج والتصيير.',
     quickAnswerTop: {
       ar: {
         question: 'من يطوّر OpenMontage ومتى كان آخر تحديث له؟',
@@ -1895,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الأداة': 'OpenMontage', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، AGPL-3.0', 'الأنسب لـ': 'فيديوهات جاهزة بالوكيل' },
           { 'الأداة': '[ComfyUI](/ar/power-local-llm/comfyui-review)', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، GPL-3.0', 'الأنسب لـ': 'مسارات توليد بالعقد' },
-          { 'الأداة': '[AnimateDiff](/ar/power-local-llm/animatediff-video-generation-guide-2026)', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، Apache 2.0', 'الأنسب لـ': 'مقاطع من أوامر نصية' },
+          { 'الأداة': '[AnimateDiff](/ar/power-local-llm/animatediff-video-generation-guide)', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، Apache 2.0', 'الأنسب لـ': 'مقاطع من أوامر نصية' },
           { 'الأداة': '[Locally Uncensored](/ar/power-local-llm/locally-uncensored-review)', 'المنصات': 'Windows/Linux', 'السعر': 'مجاني، سحابة اختيارية', 'الأنسب لـ': 'دردشة ووسائط بمثبّت واحد' },
         ],
         note: 'اختر OpenMontage إذا أردت أن يدير مساعد الإنتاج بأكمله؛ واختر ComfyUI أو AnimateDiff إذا كنت تحتاج فقط إلى توليد المقاطع.',
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage는 AI 코딩 어시스턴트가 조작해 조사와 대본부터 최종 렌더링까지 완성된 영상을 만드는 무료 오픈소스 툴킷입니다.** 터미널과 API 키에 익숙한 사용자를 위한 도구입니다. 독립 실행형 앱이 아닙니다. 어시스턴트와 대부분의 미디어 생성기는 클라우드 서비스이므로, 사용자의 컴퓨터에서 확실히 실행되는 것은 편집과 렌더링뿐입니다.',
+    leadAnswerBlock: '**OpenMontage는 AI 코딩 어시스턴트가 조작해 조사와 대본부터 최종 렌더링까지 완성된 영상을 만드는 무료 오픈소스 툴킷입니다.** 터미널과 API 키에 익숙한 사용자를 위한 도구입니다. 독립 실행형 앱이 아닙니다. 어시스턴트와 대부분의 미디어 생성기는 클라우드 서비스이므로, README에 따르면 사용자의 컴퓨터에서 실행되는 것은 편집과 렌더링뿐입니다.',
     quickAnswerTop: {
       ko: {
         question: 'OpenMontage는 누가 만들며 마지막 업데이트는 언제입니까?',
@@ -2136,7 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '도구': 'OpenMontage', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, AGPL-3.0', '적합한 용도': '에이전트가 완성하는 영상' },
           { '도구': '[ComfyUI](/ko/power-local-llm/comfyui-review)', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, GPL-3.0', '적합한 용도': '노드 기반 생성 워크플로' },
-          { '도구': '[AnimateDiff](/ko/power-local-llm/animatediff-video-generation-guide-2026)', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, Apache 2.0', '적합한 용도': '텍스트 프롬프트 기반 클립' },
+          { '도구': '[AnimateDiff](/ko/power-local-llm/animatediff-video-generation-guide)', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, Apache 2.0', '적합한 용도': '텍스트 프롬프트 기반 클립' },
           { '도구': '[Locally Uncensored](/ko/power-local-llm/locally-uncensored-review)', '플랫폼': 'Windows/Linux', '가격': '무료, 클라우드는 선택', '적합한 용도': '설치 한 번으로 채팅과 미디어' },
         ],
         note: '어시스턴트가 제작 전체를 관리하기를 원하면 OpenMontage를, 클립만 생성하면 된다면 ComfyUI나 AnimateDiff를 선택하십시오.',
