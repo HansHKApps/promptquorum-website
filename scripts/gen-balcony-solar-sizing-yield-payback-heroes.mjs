@@ -18,9 +18,9 @@ const SPECS = {
   es: { title: 'Solar de balcón: rendimiento y amortización', highlights: ['PVGIS: Stuttgart ~1.130 kWh/kWp', 'Estudio de Tokio: 29–40 años', 'Precios leídos 23 dic. 2026'] },
   pt: { title: 'Solar de varanda: rendimento e retorno', highlights: ['PVGIS: Stuttgart ~1.130 kWh/kWp', 'Estudo de Tóquio: 29–40 anos', 'Preços lidos 23 dez. 2026'] },
   ar: { title: 'إنتاج الطاقة الشمسية للشرفات — مدة الاسترداد', highlights: ['PVGIS شتوتغارت نحو 1,130 kWh/kWp', 'دراسة طوكيو من 29 إلى 40 سنة', 'أسعار قُرئت 23 ديسمبر 2026'] },
-  ja: { title: 'バルコニーソーラーの発電量と回収期間', highlights: ['PVGIS:年約1,130kWh', '東京都調査:29〜40年', '価格読取 12月23日'] },
-  zh: { title: '阳台光伏回本周期', highlights: ['PVGIS:约1,130kWh/kWp', '东京都研究:29–40年', '价格读取于12月23日'] },
-  ko: { title: '베란다 태양광 회수 기간', highlights: ['PVGIS: 연 약 1,130kWh', '도쿄도 연구: 29~40년', '가격 12월 23일에 읽음'] },
+  ja: { title: 'バルコニーソーラーの発電量と回収期間', highlights: ['シュトゥットガルト:年約1,130kWh', '東京都調査:29〜40年', '価格読取 12月23日'] },
+  zh: { title: '阳台光伏回本周期', highlights: ['PVGIS斯图加特:约1,130kWh', '东京都研究:29–40年', '价格读取于12月23日'] },
+  ko: { title: '베란다 태양광 회수 기간', highlights: ['슈투트가르트: 연 약 1,130kWh', '도쿄도 연구: 29~40년', '가격 12월 23일에 읽음'] },
 }
 
 async function main() {
