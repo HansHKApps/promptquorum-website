@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127771,6 +127771,41 @@
       "clicks": 29,
       "ctr": 0.014894709809964048,
       "period": "28d 2026-11-26 to 2026-12-23, all 9 locale URLs"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6615e026-95f3-4de1-9c26-60b08858b1a6",
+    "slug": "/power-local-llm/elevenlabs-vs-local-tts-piper-xtts",
+    "date": "2026-12-23T03:14:19.779Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "There is no local ElevenLabs, but Piper (free, CPU-friendly, GPL-3.0) and XTTS v2 (voice cloning, non-commercial licence) come close. Which to pick?",
+        "new": "ElevenLabs lists on-premise and on-device as early access. Local alternatives: Piper (free, CPU, GPL-3.0) and XTTS v2 (cloning, non-commercial)."
+      },
+      {
+        "field": "leadAnswerBlock",
+        "old": "For most people ElevenLabs is the easiest choice: a managed cloud service with a free 10,000-credit tier and no local version.",
+        "new": "ElevenLabs is the easiest choice: managed cloud with a free 10,000-credit tier; it lists on-premise and on-device versions as early access."
+      }
+    ],
+    "reason": "Replace 'no local ElevenLabs' absolute with attributed dated on-prem early access statement in 9 locales; refresh prices, Piper/XTTS facts, licence chain, add German/Japanese/Korean voice and latency FAQs; new hero images",
+    "queries": [
+      "elevenlabs local model",
+      "local elevenlabs",
+      "elevenlabs local",
+      "local elevenlabs alternative",
+      "piper tts alternative",
+      "piper alternative",
+      "local eleven labs"
+    ],
+    "baseline": {
+      "position": 9.26,
+      "impressions": 835,
+      "clicks": 6,
+      "ctr": 0.00718562874251497,
+      "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
   }
