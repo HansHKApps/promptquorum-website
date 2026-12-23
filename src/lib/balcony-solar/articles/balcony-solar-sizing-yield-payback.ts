@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cálculos de referência do PVGIS (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, 20 de novembro de 2026): Stuttgart cerca de 1.130 kWh por ano, Nicósia cerca de 1.630, ou seja, cerca de 44 % a mais em Chipre. O PVGIS estava indisponível em 23 de dezembro de 2026, então esses dois cálculos não foram repetidos.',
+          'PVGIS (1 kWp, 35° ao sul, 14 % de perdas, 20 de novembro de 2026): Stuttgart cerca de 1.130 kWh por ano, Nicósia cerca de 1.630, cerca de 44 % a mais. Em 23 de dezembro de 2026 o PVGIS estava indisponível; sem novo cálculo.',
           'Uma instalação vertical no guarda-corpo rende menos: segundo a Verbraucherzentrale, um módulo vertical de 400 W numa varanda voltada ao sul rende cerca de 280 kWh por ano, e o estudo de Tóquio modela 245 kWh para um módulo de 230 W a 90° sul contra 333 kWh a 60° sul.',
           'Os preços de kits lidos em 23 de dezembro de 2026 variam muito: 200–300 € mais suporte na Alemanha, 899 € por 400 W na Espanha, 918,90 € com instalação em Portugal, ¥217.340 com instalação no estudo de Tóquio. A PromptQuorum buscou preços de kits plug-in pequenos em BRL, MXN e AED e não achou resultados.',
           'O retorno simples (preço do kit dividido pela economia anual) vai de cerca de 2,5–4,2 anos na Alemanha (dados da Verbraucherzentrale) a 29,2–39,9 anos para módulos voltados ao sul no estudo de Tóquio; preço do kit, número de módulos e tarifa mudam em cada caso.',
@@ -1631,7 +1631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'PVGIS-Referenzrechnungen (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, 20. November 2026): Stuttgart rund 1.130 kWh pro Jahr, Nikosia rund 1.630, also etwa 44 % mehr auf Zypern. PVGIS war am 23. Dezember 2026 nicht erreichbar, daher wurden beide Rechnungen nicht wiederholt.',
+          'PVGIS (1 kWp, 35° Süd, 14 % Verluste, 20. November 2026): Stuttgart rund 1.130 kWh pro Jahr, Nikosia rund 1.630, etwa 44 % mehr. Am 23. Dezember 2026 war PVGIS nicht erreichbar; keine Wiederholung.',
           'Eine senkrechte Geländermontage liefert weniger: Laut Verbraucherzentrale bringt ein senkrechtes 400-W-Modul an einem Südbalkon etwa 280 kWh pro Jahr, und die Tokioter Studie modelliert 245 kWh für ein 230-W-Modul bei 90° Süd gegenüber 333 kWh bei 60° Süd.',
           'Kitpreise, gelesen am 23. Dezember 2026, weichen stark ab: 200–300 € plus Montage in Deutschland, 899 € für 400 W in Spanien, 918,90 € inklusive Installation in Portugal, ¥217.340 inklusive Installation in der Tokioter Studie. PromptQuorum fand keinen Preis für ein kleines Steckerkit in BRL, MXN oder AED.',
           'Die einfache Amortisationszeit (Kitpreis geteilt durch jährliche Ersparnis) reicht von etwa 2,5–4,2 Jahren in Deutschland (Eingaben der Verbraucherzentrale) bis zu 29,2–39,9 Jahren für nach Süden ausgerichtete Module in der Tokioter Studie; Kitpreis, Modulzahl und Tarif unterscheiden sich jeweils.',
