@@ -129994,5 +129994,537 @@
       "period": "2026-09-25..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c5bff7f4-a30c-4e63-9848-7c0829d4a6b7",
+    "slug": "/power-local-llm",
+    "date": "2026-12-23T09:33:47.294Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLM Software Hub: Guides by Use Case — Coding, RAG, Agents (2026)",
+        "new": "Local LLM Software Hub: Use Cases, Apps & Guides 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "The local LLM software hub: guides and comparisons by use case — coding, RAG, agents, mobile, creative writing — plus the complete ${toolCount}-tool directory. Tested workflows, 2026 stack.",
+        "new": "Local LLM software by use case: coding, RAG, agents, mobile, voice and images. Setup guides, app reviews and a directory of ${toolCount} local AI tools."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "llm software",
+      "local llm",
+      "local llm use cases"
+    ],
+    "baseline": {
+      "position": 20.64,
+      "impressions": 1875,
+      "clicks": 5,
+      "ctr": 0.0026666666666666666,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "de64161a-4d03-43e2-8cf4-3a947ef83290",
+    "slug": "/de/power-local-llm",
+    "date": "2026-12-23T09:33:47.437Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Lokale LLM-Software-Hub: Guides nach Anwendungsfall — Coding, RAG, Agenten (2026)",
+        "new": "Lokale LLM-Software 2026: Apps, Guides und Verzeichnis"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Der Hub für lokale LLM-Software: Guides und Vergleiche nach Anwendungsfall — Coding, RAG, Agenten, Mobile, kreatives Schreiben — plus das vollständige Verzeichnis mit ${toolCount} Tools. Getestete Workflows, 2026er Stack.",
+        "new": "Lokale LLM-Software nach Anwendungsfall: Coding, RAG, Agenten, Mobile und Sprache. Setup-Guides, App-Reviews, DSGVO-Hinweise und ${toolCount} Tools im Verzeichnis."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "lokale llm software"
+    ],
+    "baseline": {
+      "position": 9.47,
+      "impressions": 287,
+      "clicks": 3,
+      "ctr": 0.010452961672473868,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fce79a5e-4e10-4ace-8e8d-ba516cdaf907",
+    "slug": "/fr/power-local-llm",
+    "date": "2026-12-23T09:33:47.577Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Hub Logiciels LLM Locaux : Guides par Cas d'Usage — Code, RAG, Agents (2026)",
+        "new": "Logiciels LLM locaux 2026 : applis, guides et annuaire"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Le hub des logiciels LLM locaux : guides et comparatifs par cas d'usage — code, RAG, agents, mobile, écriture créative — plus l'annuaire complet de ${toolCount} outils. Workflows testés, stack 2026.",
+        "new": "Logiciels LLM locaux par cas d'usage : code, RAG, agents, mobile et voix. Guides d'installation, avis d'applis, repères RGPD et annuaire de ${toolCount} outils."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "logiciel llm local"
+    ],
+    "baseline": {
+      "position": 27.24,
+      "impressions": 203,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1687803a-62f8-4e7d-8afc-de3e3be11a34",
+    "slug": "/es/power-local-llm",
+    "date": "2026-12-23T09:33:47.715Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Hub de Software LLM Local: Guías por Caso de Uso — Código, RAG, Agentes (2026)",
+        "new": "LLM local y privado 2026: software, apps y guías por uso"
+      },
+      {
+        "field": "metaDescription",
+        "old": "El hub de software LLM local: guías y comparativas por caso de uso — código, RAG, agentes, móvil, escritura creativa — más el directorio completo de ${toolCount} herramientas. Flujos de trabajo probados, stack 2026.",
+        "new": "Software de LLM local y privado por caso de uso: código, RAG, agentes, móvil y voz. Guías, reseñas de apps, RGPD y un directorio de ${toolCount} herramientas."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "llm local",
+      "llm privado"
+    ],
+    "baseline": {
+      "position": 27.38,
+      "impressions": 230,
+      "clicks": 1,
+      "ctr": 0.004347826086956522,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7650610e-1633-4c89-ab8b-c7e3c8d13a10",
+    "slug": "/ja/power-local-llm",
+    "date": "2026-12-23T09:33:47.862Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカルLLMソフトウェアハブ：用途別ガイド — コーディング・RAG・エージェント (2026)",
+        "new": "ローカルLLMソフトウェアハブ2026：用途別おすすめアプリ"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ローカルLLMソフトウェアハブ：コーディング、RAG、エージェント、モバイル、創作など用途別ガイドと比較、さらに${toolCount}件のツールを網羅した完全ディレクトリ。検証済みワークフロー、2026年版スタック。",
+        "new": "コーディング、RAG、エージェント、スマホ、音声、画像などの用途別に、ローカルLLMのおすすめアプリ、導入ガイド、レビュー、${toolCount}件のツールディレクトリをまとめたハブです。"
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "local llm hub",
+      "ローカルllm おすすめ"
+    ],
+    "baseline": {
+      "position": 11,
+      "impressions": 464,
+      "clicks": 6,
+      "ctr": 0.01293103448275862,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e79d8057-b7ea-4411-8905-e03201722f3f",
+    "slug": "/ko/power-local-llm",
+    "date": "2026-12-23T09:33:48.006Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "로컬 LLM 소프트웨어 허브: 용도별 가이드 — 코딩·RAG·에이전트 (2026)",
+        "new": "로컬 LLM 활용 가이드 2026: 용도별 앱 추천과 도구"
+      },
+      {
+        "field": "metaDescription",
+        "old": "로컬 LLM 소프트웨어 허브: 코딩, RAG, 에이전트, 모바일, 창작 등 용도별 가이드와 비교, 그리고 ${toolCount}개 도구를 아우르는 전체 디렉터리까지. 검증된 워크플로, 2026 스택.",
+        "new": "코딩, RAG, 에이전트, 모바일, 음성, 이미지 등 용도별 로컬 LLM 활용법과 앱 추천, 설치 가이드, 리뷰, ${toolCount}개 도구 디렉터리를 한곳에 모았습니다."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "로컬 llm 활용",
+      "llm 앱 추천"
+    ],
+    "baseline": {
+      "position": 17.48,
+      "impressions": 161,
+      "clicks": 1,
+      "ctr": 0.006211180124223602,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "04c59993-a9de-49f0-98a4-16e1b5a3c475",
+    "slug": "/zh/power-local-llm",
+    "date": "2026-12-23T09:33:48.169Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "本地 LLM 软件中心：按用例分类的指南 — 编码、RAG、代理（2026）",
+        "new": "本地 LLM 软件 2026：按用途选应用、指南与工具目录"
+      },
+      {
+        "field": "metaDescription",
+        "old": "本地 LLM 软件中心：按用例分类的指南与对比——编码、RAG、代理、移动端、创意写作——以及完整的 ${toolCount} 款工具目录。经过测试的工作流程，2026 年技术栈。",
+        "new": "按编程、RAG、智能体、手机、语音和图像等用途整理本地 LLM 软件：安装指南、应用评测、各地区数据合规要点，以及收录 ${toolCount} 款工具的目录。"
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "local llm"
+    ],
+    "baseline": {
+      "position": 38.36,
+      "impressions": 653,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "821368cb-b9c0-482f-8312-8d26a27c0269",
+    "slug": "/pt/power-local-llm",
+    "date": "2026-12-23T09:33:48.315Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Hub de Software LLM Local: Guias por Caso de Uso — Código, RAG, Agentes (2026)",
+        "new": "LLM local 2026: software, apps e guias por caso de uso"
+      },
+      {
+        "field": "metaDescription",
+        "old": "O hub de software LLM local: guias e comparativos por caso de uso — código, RAG, agentes, mobile, escrita criativa — mais o diretório completo com ${toolCount} ferramentas. Fluxos de trabalho testados, stack 2026.",
+        "new": "Software de LLM local por caso de uso: código, RAG, agentes, celular e voz. Guias de instalação, análises de apps, LGPD e um diretório com ${toolCount} ferramentas."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "llm local"
+    ],
+    "baseline": {
+      "position": 13.09,
+      "impressions": 91,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "892d2197-fd1b-41cf-9253-6b77b5e3f965",
+    "slug": "/ar/power-local-llm",
+    "date": "2026-12-23T09:33:48.469Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "مركز برمجيات LLM المحلية: أدلة حسب حالة الاستخدام — البرمجة وRAG والوكلاء (2026)",
+        "new": "برمجيات LLM المحلية 2026: تطبيقات وأدلة حسب الاستخدام"
+      },
+      {
+        "field": "metaDescription",
+        "old": "مركز برمجيات LLM المحلية: أدلة ومقارنات حسب حالة الاستخدام — البرمجة وRAG والوكلاء والهاتف المحمول والكتابة الإبداعية — بالإضافة إلى الدليل الكامل المكوّن من ${toolCount} أداة. سير عمل مُختبَر، ومكدس 2026.",
+        "new": "برمجيات LLM المحلية حسب حالة الاستخدام: البرمجة وRAG والوكلاء والهاتف والصوت والصور. أدلة إعداد ومراجعات تطبيقات ودليل يضم ${toolCount} أداة."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, risk fixes",
+    "queries": [
+      "برمجيات llm المحلية"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "908adad2-b132-4a32-a9a3-401783aced67",
+    "slug": "/prompt-bites",
+    "date": "2026-12-23T09:33:48.639Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLM Tips: {{count}} Answers on VRAM, Ollama & GPUs",
+        "new": "Which Local LLM Fits Your VRAM? {{count}} Quick Answers"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Local LLM Tips: {{count}} Answers on VRAM, Ollama & GPUs",
+        "new": "Which Local LLM Fits Your VRAM? {{count}} Quick Answers"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "best local llm for 8gb vram",
+      "what gpu/vram do i need to run open models locally?",
+      "how to choose a model in ollama"
+    ],
+    "baseline": {
+      "position": 13.69,
+      "impressions": 1996,
+      "clicks": 1,
+      "ctr": 0.000501002004008016,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e628f89b-419a-47a7-b981-560021a6f3fe",
+    "slug": "/de/prompt-bites",
+    "date": "2026-12-23T09:33:48.803Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Lokale LLM Tipps: {{count}} Antworten zu VRAM, Ollama & GPUs",
+        "new": "Lokales LLM: {{count}} Kurzantworten zu VRAM, Ollama & GPUs"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Lokale LLM Tipps: {{count}} Antworten zu VRAM, Ollama & GPUs",
+        "new": "Lokales LLM: {{count}} Kurzantworten zu VRAM, Ollama & GPUs"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "lokales llm",
+      "lokale llm",
+      "lokale ki modelle"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 442,
+      "clicks": 1,
+      "ctr": 0.0022624434389140274,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e5c6b6b9-10ab-49d8-a82a-7491852b6854",
+    "slug": "/fr/prompt-bites",
+    "date": "2026-12-23T09:33:48.977Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Conseils LLM Local: {{count}} Réponses VRAM, Ollama & GPU",
+        "new": "LLM local : {{count}} réponses rapides sur VRAM, Ollama, GPU"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Conseils LLM Local: {{count}} Réponses VRAM, Ollama & GPU",
+        "new": "LLM local : {{count}} réponses rapides sur VRAM, Ollama, GPU"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "local llm"
+    ],
+    "baseline": {
+      "position": 8.36,
+      "impressions": 163,
+      "clicks": 2,
+      "ctr": 0.012269938650306749,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "09d30b12-3a23-409d-aaca-96e3eeafbd08",
+    "slug": "/ja/prompt-bites",
+    "date": "2026-12-23T09:33:49.159Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカル LLM：{{count}} の VRAM・Ollama・GPU の質問と回答",
+        "new": "ローカルLLM早わかり：VRAM・Ollama・GPUの{{count}}問"
+      },
+      {
+        "field": "metaDescription",
+        "old": "ローカル LLM：{{count}} の VRAM・Ollama・GPU の質問と回答",
+        "new": "ローカルLLM早わかり：VRAM・Ollama・GPUの{{count}}問"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ローカルllm vram 8gb"
+    ],
+    "baseline": {
+      "position": 9.66,
+      "impressions": 122,
+      "clicks": 2,
+      "ctr": 0.01639344262295082,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "562ee879-d880-4a2e-8ee0-567b556a6c7d",
+    "slug": "/zh/prompt-bites",
+    "date": "2026-12-23T09:33:49.343Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "本地 LLM：{{count}} 个 VRAM、Ollama 和 GPU 的问答",
+        "new": "本地 LLM 速答：显存、Ollama、GPU {{count}} 问"
+      },
+      {
+        "field": "metaDescription",
+        "old": "本地 LLM：{{count}} 个 VRAM、Ollama 和 GPU 的问答",
+        "new": "本地 LLM 速答：显存、Ollama、GPU {{count}} 问"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ollama 用途"
+    ],
+    "baseline": {
+      "position": 6.73,
+      "impressions": 430,
+      "clicks": 1,
+      "ctr": 0.002325581395348837,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e19b4a27-4f10-44cf-9cbe-4b688de4801b",
+    "slug": "/es/prompt-bites",
+    "date": "2026-12-23T09:33:49.551Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Consejos LLM Local: {{count}} Respuestas sobre VRAM, Ollama y GPU",
+        "new": "LLM local: {{count}} respuestas rápidas sobre VRAM, Ollama y GPU"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Consejos LLM Local: {{count}} Respuestas sobre VRAM, Ollama y GPU",
+        "new": "LLM local: {{count}} respuestas rápidas sobre VRAM, Ollama y GPU"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "vram llm"
+    ],
+    "baseline": {
+      "position": 9.11,
+      "impressions": 161,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1c443b4e-0105-4a0f-a5b3-538795d6e3da",
+    "slug": "/pt/prompt-bites",
+    "date": "2026-12-23T09:33:49.817Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Dicas de LLM Local: {{count}} Respostas sobre VRAM, Ollama e GPU",
+        "new": "LLM local: {{count}} respostas rápidas sobre VRAM, Ollama e GPU"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Dicas de LLM Local: {{count}} Respostas sobre VRAM, Ollama e GPU",
+        "new": "LLM local: {{count}} respostas rápidas sobre VRAM, Ollama e GPU"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ollama requisitos"
+    ],
+    "baseline": {
+      "position": 8.76,
+      "impressions": 301,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1566210c-e017-457c-88ff-0d9bb3099c76",
+    "slug": "/ar/prompt-bites",
+    "date": "2026-12-23T09:33:50.023Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "نصائح LLM محلية: {{count}} إجابة عن VRAM وOllama وGPU",
+        "new": "إجابات سريعة عن LLM المحلي: {{count}} سؤالاً عن VRAM وOllama"
+      },
+      {
+        "field": "metaDescription",
+        "old": "نصائح LLM محلية: {{count}} إجابة عن VRAM وOllama وGPU",
+        "new": "إجابات سريعة عن LLM المحلي: {{count}} سؤالاً عن VRAM وOllama"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "llm محلي"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "74dc471a-3c51-4d9f-aaa5-0ebaa18f3a81",
+    "slug": "/ko/prompt-bites",
+    "date": "2026-12-23T09:33:50.212Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "로컬 LLM 팁: VRAM, Ollama, GPU에 대한 {{count}}개 답변",
+        "new": "로컬 LLM 빠른 답변: VRAM·Ollama·GPU 질문 {{count}}개"
+      },
+      {
+        "field": "metaDescription",
+        "old": "로컬 LLM 팁: VRAM, Ollama, GPU에 대한 {{count}}개 답변",
+        "new": "로컬 LLM 빠른 답변: VRAM·Ollama·GPU 질문 {{count}}개"
+      }
+    ],
+    "reason": "hub refresh: locale query wording, local start cards",
+    "queries": [
+      "ollama vram",
+      "ollama 용량"
+    ],
+    "baseline": {
+      "position": 7.6,
+      "impressions": 159,
+      "clicks": 2,
+      "ctr": 0.012578616352201259,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

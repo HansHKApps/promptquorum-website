@@ -68,7 +68,14 @@ interface HubTemplateCopy {
   summary: { label: string; text: string }[]
   flow: { title: string; caption: string; ariaLabel: string; columns: { label: string; tone: HubTone; chips: string[] }[] }
   jump: { label: string; start: string; explore: string; why: string; latest: string; deeper: string; faq: string }
-  start: { title: string; intro: string; badge: string; goals: Record<keyof typeof START_SLUGS, string> }
+  start: {
+    title: string
+    intro: string
+    badge: string
+    goals: Record<keyof typeof START_SLUGS, string>
+    /** Optional per-locale bite behind a card (a local-market answer), defaults to START_SLUGS. */
+    slugs?: Partial<Record<keyof typeof START_SLUGS, string>>
+  }
   explore: {
     title: string
     /** `{tiles}` and `{pages}` are computed. */
@@ -92,12 +99,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'Prompt Bites',
     title: 'Quick Answers to Local LLM Questions',
     titleHighlight: 'Local LLM',
-    intro: '{count} short-answer guides. VRAM requirements, Ollama picks, hardware comparisons and setup tips, answered in **60 seconds or less**.',
+    intro: 'Prompt Bites answers {count} local LLM questions in **60 seconds or less**: which model fits your VRAM, Ollama or LM Studio, which quantization to pick and which GPU suits your budget. Each answer links to a deeper guide.',
     primaryCta: 'Start with the VRAM guide',
     secondaryCta: 'See all topics',
     summary: [
       { label: 'In one sentence', text: 'A Prompt Bite is a **short-answer guide** to one local LLM question, such as how much VRAM you need or which Ollama model to run.' },
-      { label: 'In plain terms', text: 'Every page gives the answer first, in **60 seconds or less**. Pick a topic below and open the question you have.' },
+      { label: 'In plain terms', text: 'Every page puts the answer first, in **60 seconds or less**, so pick a topic below and open your question.' },
     ],
     flow: {
       title: 'How it fits together',
@@ -128,8 +135,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': 'GPU picks by budget, mini PCs, SSDs, cloud GPUs and eGPUs.',
         'quick-answers': 'Yes/no and one-number answers: RAM limits, laptop picks.',
         'prompt-engineering': 'Quick definitions and best-of lists for prompt engineering.',
-        'privacy-compliance': 'GDPR compliance, data sovereignty and privacy-safe local AI.',
-        'balcony-solar-regulation': 'State-by-state rules for plug-in solar in the US.',
+        'privacy-compliance': 'GDPR and other data-protection laws, data sovereignty and privacy-friendly local AI. General information, not legal advice.',
+        'balcony-solar-regulation': 'State-by-state rules for plug-in solar in the US. General information, not legal advice.',
         [MORE_TILE_ID]: 'More short answers on local AI, trends and regulation.',
       },
       moreTitle: 'More answers',
@@ -162,12 +169,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'Prompt-Häppchen',
     title: 'Schnelle Antworten zu lokalen LLM-Fragen',
     titleHighlight: 'lokalen LLM',
-    intro: '{count} Kurzantwort-Leitfäden. VRAM-Anforderungen, Ollama-Empfehlungen, Hardware-Vergleiche und Setup-Tipps, beantwortet in **60 Sekunden oder weniger**.',
+    intro: 'Prompt Bites beantwortet {count} Fragen zu lokalen LLMs in **60 Sekunden oder weniger**: welches lokale LLM in Ihren VRAM passt, Ollama oder LM Studio, welche Quantisierung sinnvoll ist und welche GPU zum Budget passt. Jede Antwort verlinkt einen vertiefenden Leitfaden.',
     primaryCta: 'Mit dem VRAM-Leitfaden starten',
     secondaryCta: 'Alle Themen ansehen',
     summary: [
       { label: 'In einem Satz', text: 'Ein Prompt Bite ist ein **Kurzantwort-Leitfaden** zu genau einer Frage über lokale LLMs, etwa wie viel VRAM Sie brauchen oder welches Ollama-Modell passt.' },
-      { label: 'In einfachen Worten', text: 'Jede Seite nennt zuerst die Antwort, in **60 Sekunden oder weniger**. Wählen Sie unten ein Thema und öffnen Sie Ihre Frage.' },
+      { label: 'In einfachen Worten', text: 'Jede Seite nennt zuerst die Antwort, in **60 Sekunden oder weniger**; wählen Sie unten ein Thema und öffnen Sie Ihre Frage.' },
     ],
     flow: {
       title: 'So hängt es zusammen',
@@ -198,8 +205,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': 'GPU-Empfehlungen nach Budget, Mini-PCs, SSDs, Cloud-GPUs und eGPUs.',
         'quick-answers': 'Ja/Nein- und Ein-Zahl-Antworten: RAM-Grenzen, Laptop-Empfehlungen.',
         'prompt-engineering': 'Kurze Definitionen und Bestenlisten rund um Prompt Engineering.',
-        'privacy-compliance': 'DSGVO-Konformität, Datensouveränität und datenschutzfreundliche lokale KI.',
-        'balcony-solar-regulation': 'Regeln für Steckersolar in den USA, Bundesstaat für Bundesstaat.',
+        'privacy-compliance': 'DSGVO und Datenschutzrecht, Datensouveränität und datenschutzfreundliche lokale KI. Allgemeine Informationen, keine Rechtsberatung.',
+        'balcony-solar-regulation': 'Regeln für Steckersolar in den USA, Bundesstaat für Bundesstaat. Allgemeine Informationen, keine Rechtsberatung.',
         [MORE_TILE_ID]: 'Weitere Kurzantworten zu lokaler KI, Trends und Regulierung.',
       },
       moreTitle: 'Weitere Antworten',
@@ -232,12 +239,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'Prompts en bref',
     title: 'Réponses rapides aux questions sur les LLM locaux',
     titleHighlight: 'LLM locaux',
-    intro: '{count} guides à réponse rapide. Besoins en VRAM, choix Ollama, comparaisons matérielles et conseils de configuration, avec une réponse en **60 secondes ou moins**.',
+    intro: 'Prompt Bites répond à {count} questions sur les LLM locaux en **60 secondes ou moins** : quel modèle tient dans votre VRAM, Ollama ou LM Studio, quelle quantification choisir et quel GPU selon votre budget. Chaque réponse renvoie à un guide approfondi.',
     primaryCta: 'Commencer par le guide VRAM',
     secondaryCta: 'Voir tous les sujets',
     summary: [
       { label: 'En une phrase', text: 'Un Prompt Bite est un **guide à réponse rapide** sur une seule question concernant les LLM locaux, par exemple la quantité de VRAM nécessaire ou le modèle Ollama à lancer.' },
-      { label: 'En termes simples', text: 'Chaque page donne d\'abord la réponse, en **60 secondes ou moins**. Choisissez un sujet ci-dessous et ouvrez votre question.' },
+      { label: 'En termes simples', text: 'Chaque page donne d\'abord la réponse, en **60 secondes ou moins** ; choisissez un sujet ci-dessous et ouvrez votre question.' },
     ],
     flow: {
       title: 'Comment tout s\'articule',
@@ -268,8 +275,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': 'GPU par budget, mini PC, SSD, GPU cloud et eGPU.',
         'quick-answers': 'Réponses oui/non et en un chiffre : limites de RAM, choix de portables.',
         'prompt-engineering': 'Définitions rapides et sélections pour le prompt engineering.',
-        'privacy-compliance': 'Conformité RGPD, souveraineté des données et IA locale respectueuse de la vie privée.',
-        'balcony-solar-regulation': 'Règles du solaire branchable aux États-Unis, État par État.',
+        'privacy-compliance': 'RGPD et recommandations de la CNIL, souveraineté des données et IA locale respectueuse de la vie privée. Information générale, pas un conseil juridique.',
+        'balcony-solar-regulation': 'Règles du solaire branchable aux États-Unis, État par État. Information générale, pas un conseil juridique.',
         [MORE_TILE_ID]: 'Autres réponses courtes sur l\'IA locale, les tendances et la réglementation.',
       },
       moreTitle: 'Autres réponses',
@@ -302,12 +309,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'プロンプト早わかり',
     title: 'ローカルLLMの質問への迅速な回答',
     titleHighlight: 'ローカルLLM',
-    intro: '{count}の短答ガイド。VRAM要件、Ollamaのおすすめ、ハードウェア比較、セットアップのヒントに、**60秒以内**で答えます。',
+    intro: 'Prompt BitesはローカルLLMの{count}の質問に**60秒以内**で答えます。VRAMに合うモデル、OllamaとLM Studio、量子化、GPU選びから、日本語に強いモデルや日本の価格まで扱います。',
     primaryCta: 'VRAMガイドから始める',
     secondaryCta: 'すべてのトピックを見る',
     summary: [
       { label: 'ひとことで', text: 'Prompt Bitesは、必要なVRAM量や動かすOllamaモデルなど、ローカルLLMの質問を1つ取り上げた**短答ガイド**です。' },
-      { label: 'かんたんに言うと', text: 'どのページも、まず答えを**60秒以内**で示します。下のトピックから知りたい質問を開いてください。' },
+      { label: 'かんたんに言うと', text: 'どのページもまず答えを**60秒以内**で示すので、下のトピックから知りたい質問を開いてください。' },
     ],
     flow: {
       title: '全体のつながり',
@@ -324,7 +331,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       title: 'ここから始める',
       intro: 'よくある4つの質問です。当てはまるものを選んでください。',
       badge: 'ここから始める',
-      goals: { quant: '量子化を理解する', tool: 'OllamaかLM Studioを選ぶ', models: 'おすすめのOllamaモデルを探す', hw: 'ローカルLLM向けのミニPCを選ぶ' },
+      goals: { quant: '量子化を理解する', tool: 'OllamaかLM Studioを選ぶ', models: '日本語に強いローカルLLMを探す', hw: '日本の価格でGPUを選ぶ' },
+      slugs: { models: 'best-japanese-language-models-local', hw: 'best-gpu-local-llm-japan-price' },
     },
     explore: {
       title: 'トピックから探す',
@@ -338,8 +346,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': '予算別のGPU、ミニPC、SSD、クラウドGPU、eGPU。',
         'quick-answers': 'はい・いいえや数字ひとつで答える質問：RAMの上限、ノートPCの選び方。',
         'prompt-engineering': 'プロンプトエンジニアリングの用語の要点とおすすめまとめ。',
-        'privacy-compliance': 'GDPR対応、データ主権、プライバシーに配慮したローカルAI。',
-        'balcony-solar-regulation': '米国のプラグイン式ソーラーの州別ルール。',
+        'privacy-compliance': '個人情報保護法（APPI）やGDPR、データ主権、プライバシーに配慮したローカルAI。一般的な情報であり、法的助言ではありません。',
+        'balcony-solar-regulation': '米国のプラグイン式ソーラーの州別ルール。一般的な情報であり、法的助言ではありません。',
         [MORE_TILE_ID]: 'ローカルAI、トレンド、規制に関するその他の短答。',
       },
       moreTitle: 'その他の回答',
@@ -372,12 +380,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: '提示词速答',
     title: '本地LLM问题的快速解答',
     titleHighlight: '本地LLM',
-    intro: '{count}篇简答指南。显存要求、Ollama推荐、硬件对比和设置技巧，**60秒内**解答。',
+    intro: 'Prompt Bites 用**60秒内**回答 {count} 个本地 LLM 问题。涵盖显存能跑哪些模型、Ollama 与 LM Studio、量化选择、按预算选 GPU，以及中国大陆部署与中文提示词。',
     primaryCta: '从显存指南开始',
     secondaryCta: '查看全部主题',
     summary: [
       { label: '一句话说明', text: 'Prompt Bites 是针对一个本地 LLM 问题的**简答指南**，例如需要多少显存，或该运行哪个 Ollama 模型。' },
-      { label: '通俗地说', text: '每个页面都先给出答案，用时**60秒内**。在下方选择主题，打开您关心的问题。' },
+      { label: '通俗地说', text: '每个页面都先在**60秒内**给出答案，请在下方选择主题并打开您关心的问题。' },
     ],
     flow: {
       title: '整体如何连接',
@@ -394,7 +402,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       title: '从这里开始',
       intro: '四个常见问题，选择最适合您的一个。',
       badge: '从这里开始',
-      goals: { quant: '了解量化', tool: '选择 Ollama 还是 LM Studio', models: '找到最佳 Ollama 模型', hw: '为本地 LLM 选一台迷你主机' },
+      goals: { quant: '了解量化', tool: '选择 Ollama 还是 LM Studio', models: '为中国大陆部署选择本地 LLM', hw: '为本地 LLM 选一台迷你主机' },
+      slugs: { models: 'best-china-compliant-local-llm' },
     },
     explore: {
       title: '按主题浏览',
@@ -408,8 +417,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': '按预算选 GPU、迷你主机、SSD、云 GPU 和外置显卡。',
         'quick-answers': '是否类和单个数字的答案：内存上限、笔记本推荐。',
         'prompt-engineering': '提示词工程的快速定义与精选清单。',
-        'privacy-compliance': 'GDPR 合规、数据主权与注重隐私的本地 AI。',
-        'balcony-solar-regulation': '美国各州对即插即用太阳能的规定。',
+        'privacy-compliance': '《个人信息保护法》（PIPL）与 GDPR、数据主权与注重隐私的本地 AI。仅供一般参考，不构成法律意见。',
+        'balcony-solar-regulation': '美国各州对即插即用太阳能的规定。仅供一般参考，不构成法律意见。',
         [MORE_TILE_ID]: '关于本地 AI、趋势与监管的更多简答。',
       },
       moreTitle: '更多解答',
@@ -442,12 +451,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'Prompts en breve',
     title: 'Respuestas rápidas a preguntas sobre LLM locales',
     titleHighlight: 'LLM locales',
-    intro: '{count} guías de respuesta rápida. Requisitos de VRAM, recomendaciones de Ollama, comparativas de hardware y consejos de configuración, respondidos en **60 segundos o menos**.',
+    intro: 'Prompt Bites responde {count} preguntas sobre LLM local en **60 segundos o menos**: qué modelo cabe en tu VRAM, Ollama o LM Studio, qué cuantización elegir y qué GPU encaja con tu presupuesto. Cada respuesta enlaza una guía a fondo.',
     primaryCta: 'Empezar con la guía de VRAM',
     secondaryCta: 'Ver todos los temas',
     summary: [
       { label: 'En una frase', text: 'Un Prompt Bite es una **guía de respuesta rápida** sobre una sola pregunta de LLM locales, como cuánta VRAM necesitas o qué modelo de Ollama ejecutar.' },
-      { label: 'En palabras sencillas', text: 'Cada página da primero la respuesta, en **60 segundos o menos**. Elige un tema abajo y abre la pregunta que tengas.' },
+      { label: 'En palabras sencillas', text: 'Cada página da primero la respuesta, en **60 segundos o menos**; elige un tema abajo y abre la pregunta que tengas.' },
     ],
     flow: {
       title: 'Cómo encaja todo',
@@ -478,8 +487,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': 'GPU por presupuesto, mini PC, SSD, GPU en la nube y eGPU.',
         'quick-answers': 'Respuestas de sí/no y de una cifra: límites de RAM, portátiles recomendados.',
         'prompt-engineering': 'Definiciones rápidas y listas de lo mejor sobre ingeniería de prompts.',
-        'privacy-compliance': 'Cumplimiento del RGPD, soberanía de datos e IA local respetuosa con la privacidad.',
-        'balcony-solar-regulation': 'Normas del solar enchufable en EE. UU., estado por estado.',
+        'privacy-compliance': 'RGPD y criterios de la AEPD, soberanía de datos e IA local respetuosa con la privacidad. Información general, no asesoramiento jurídico.',
+        'balcony-solar-regulation': 'Normas del solar enchufable en EE. UU., estado por estado. Información general, no asesoramiento jurídico.',
         [MORE_TILE_ID]: 'Más respuestas cortas sobre IA local, tendencias y regulación.',
       },
       moreTitle: 'Más respuestas',
@@ -512,12 +521,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'Prompts em resumo',
     title: 'Respostas rápidas para perguntas sobre LLMs locais',
     titleHighlight: 'LLMs locais',
-    intro: '{count} guias de resposta rápida. Requisitos de VRAM, recomendações de Ollama, comparações de hardware e dicas de configuração, respondidos em **60 segundos ou menos**.',
+    intro: 'Prompt Bites responde {count} perguntas sobre LLM local em **60 segundos ou menos**: qual modelo cabe na sua VRAM, Ollama ou LM Studio, qual quantização escolher e qual GPU cabe no seu orçamento. Cada resposta leva a um guia aprofundado.',
     primaryCta: 'Começar pelo guia de VRAM',
     secondaryCta: 'Ver todos os temas',
     summary: [
       { label: 'Em uma frase', text: 'Um Prompt Bite é um **guia de resposta rápida** sobre uma única pergunta de LLM local, como quanta VRAM você precisa ou qual modelo do Ollama executar.' },
-      { label: 'Em termos simples', text: 'Cada página dá a resposta primeiro, em **60 segundos ou menos**. Escolha um tema abaixo e abra a pergunta que você tem.' },
+      { label: 'Em termos simples', text: 'Cada página dá a resposta primeiro, em **60 segundos ou menos**; escolha um tema abaixo e abra a pergunta que você tem.' },
     ],
     flow: {
       title: 'Como tudo se encaixa',
@@ -548,8 +557,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': 'GPUs por orçamento, mini PCs, SSDs, GPUs na nuvem e eGPUs.',
         'quick-answers': 'Respostas de sim/não e de um número: limites de RAM, notebooks recomendados.',
         'prompt-engineering': 'Definições rápidas e listas dos melhores sobre engenharia de prompts.',
-        'privacy-compliance': 'Conformidade com o GDPR, soberania de dados e IA local que protege a privacidade.',
-        'balcony-solar-regulation': 'Regras da energia solar plug-and-play nos EUA, estado a estado.',
+        'privacy-compliance': 'LGPD e GDPR, soberania de dados e IA local que protege a privacidade. Informação geral, não é aconselhamento jurídico.',
+        'balcony-solar-regulation': 'Regras da energia solar plug-and-play nos EUA, estado a estado. Informação geral, não é aconselhamento jurídico.',
         [MORE_TILE_ID]: 'Mais respostas curtas sobre IA local, tendências e regulamentação.',
       },
       moreTitle: 'Mais respostas',
@@ -582,12 +591,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: 'Prompt Bites',
     title: 'إجابات سريعة على أسئلة النماذج اللغوية المحلية',
     titleHighlight: 'النماذج اللغوية المحلية',
-    intro: '{count} دليل للإجابات القصيرة. متطلبات VRAM، وأفضل نماذج Ollama، ومقارنات الأجهزة، ونصائح الإعداد، بإجابات في **60 ثانية أو أقل**.',
+    intro: 'يجيب Prompt Bites عن {count} سؤالاً حول نماذج LLM المحلية في **60 ثانية أو أقل**: أي نموذج يناسب ذاكرة VRAM لديك، وOllama أم LM Studio، وأي تكميم تختار، وأي GPU يناسب ميزانيتك. وتقود كل إجابة إلى دليل أعمق.',
     primaryCta: 'ابدأ بدليل VRAM',
     secondaryCta: 'عرض كل المواضيع',
     summary: [
       { label: 'في جملة واحدة', text: 'Prompt Bite هو **دليل إجابة قصيرة** عن سؤال واحد حول النماذج اللغوية المحلية، مثل حجم VRAM الذي تحتاجه أو نموذج Ollama الذي تشغّله.' },
-      { label: 'بعبارات بسيطة', text: 'تعرض كل صفحة الإجابة أولًا، في **60 ثانية أو أقل**. اختر موضوعًا أدناه وافتح السؤال الذي يهمك.' },
+      { label: 'بعبارات بسيطة', text: 'تعرض كل صفحة الإجابة أولًا، في **60 ثانية أو أقل**، فاختر موضوعًا أدناه وافتح السؤال الذي يهمك.' },
     ],
     flow: {
       title: 'كيف تترابط الأجزاء',
@@ -604,7 +613,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       title: 'ابدأ هنا',
       intro: 'أربعة أسئلة شائعة. اختر ما يناسبك.',
       badge: 'ابدأ هنا',
-      goals: { quant: 'فهم التكميم', tool: 'الاختيار بين Ollama وLM Studio', models: 'العثور على أفضل نماذج Ollama', hw: 'اختيار جهاز مصغّر للنماذج اللغوية المحلية' },
+      goals: { quant: 'فهم التكميم', tool: 'الاختيار بين Ollama وLM Studio', models: 'العثور على أفضل نماذج Ollama', hw: 'اختيار GPU بأسعار الإمارات والخليج' },
+      slugs: { hw: 'best-gpu-local-llm-uae-price' },
     },
     explore: {
       title: 'استكشف حسب الموضوع',
@@ -618,8 +628,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': 'بطاقات GPU حسب الميزانية، والأجهزة المصغّرة، وSSD، وGPU السحابية، وeGPU.',
         'quick-answers': 'إجابات بنعم/لا أو برقم واحد: حدود الذاكرة RAM، وأجهزة لابتوب موصى بها.',
         'prompt-engineering': 'تعريفات سريعة وقوائم مختارة عن هندسة الأوامر.',
-        'privacy-compliance': 'الامتثال للائحة GDPR، وسيادة البيانات، وذكاء اصطناعي محلي يحترم الخصوصية.',
-        'balcony-solar-regulation': 'قواعد الطاقة الشمسية القابلة للتوصيل في الولايات المتحدة، ولاية بولاية.',
+        'privacy-compliance': 'نظام حماية البيانات الشخصية السعودي (PDPL) واللائحة العامة لحماية البيانات (GDPR)، وسيادة البيانات، وذكاء اصطناعي محلي يحترم الخصوصية. معلومات عامة وليست استشارة قانونية.',
+        'balcony-solar-regulation': 'قواعد الطاقة الشمسية القابلة للتوصيل في الولايات المتحدة، ولاية بولاية. معلومات عامة وليست استشارة قانونية.',
         [MORE_TILE_ID]: 'مزيد من الإجابات القصيرة عن الذكاء الاصطناعي المحلي والاتجاهات والتنظيم.',
       },
       moreTitle: 'مزيد من الإجابات',
@@ -652,12 +662,12 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: '프롬프트 요점',
     title: '로컬 LLM 질문에 대한 빠른 답변',
     titleHighlight: '로컬 LLM',
-    intro: '{count}편 단답 가이드. VRAM 요구 사항, Ollama 추천, 하드웨어 비교, 설정 팁을 **60초 이하**로 답변합니다.',
+    intro: 'Prompt Bites는 로컬 LLM 질문 {count}개에 **60초 이하**로 답합니다. VRAM에 맞는 모델, Ollama와 LM Studio, 양자화, 예산별 GPU부터 한국어에 강한 모델까지 다룹니다.',
     primaryCta: 'VRAM 가이드로 시작하기',
     secondaryCta: '모든 주제 보기',
     summary: [
       { label: '한 문장으로', text: 'Prompt Bites는 필요한 VRAM 용량이나 실행할 Ollama 모델처럼 로컬 LLM 질문 하나에 답하는 **단답 가이드**입니다.' },
-      { label: '쉽게 말하면', text: '모든 페이지가 답을 먼저, **60초 이하**로 알려 줍니다. 아래에서 주제를 고르고 궁금한 질문을 열어 보세요.' },
+      { label: '쉽게 말하면', text: '모든 페이지가 답을 **60초 이하**로 먼저 알려 주니, 아래에서 주제를 고르고 궁금한 질문을 열어 보세요.' },
     ],
     flow: {
       title: '전체 구성',
@@ -674,7 +684,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
       title: '여기서 시작',
       intro: '자주 찾는 네 가지 질문입니다. 맞는 것을 고르세요.',
       badge: '여기서 시작',
-      goals: { quant: '양자화 이해하기', tool: 'Ollama와 LM Studio 중 고르기', models: '최고의 Ollama 모델 찾기', hw: '로컬 LLM용 미니 PC 고르기' },
+      goals: { quant: '양자화 이해하기', tool: 'Ollama와 LM Studio 중 고르기', models: '한국어에 강한 로컬 LLM 찾기', hw: '로컬 LLM용 미니 PC 고르기' },
+      slugs: { models: 'best-korean-language-models-local' },
     },
     explore: {
       title: '주제별로 살펴보기',
@@ -688,8 +699,8 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
         'hardware-specific': '예산별 GPU, 미니 PC, SSD, 클라우드 GPU, eGPU.',
         'quick-answers': '예/아니오와 숫자 하나로 답하는 질문: RAM 한계, 노트북 추천.',
         'prompt-engineering': '프롬프트 엔지니어링의 간단한 정의와 추천 목록.',
-        'privacy-compliance': 'GDPR 준수, 데이터 주권, 개인정보를 지키는 로컬 AI.',
-        'balcony-solar-regulation': '미국 플러그인 태양광의 주별 규정.',
+        'privacy-compliance': '개인정보 보호법(PIPA)과 GDPR, 데이터 주권, 개인정보를 지키는 로컬 AI. 일반 정보이며 법률 자문이 아닙니다.',
+        'balcony-solar-regulation': '미국 플러그인 태양광의 주별 규정. 일반 정보이며 법률 자문이 아닙니다.',
         [MORE_TILE_ID]: '로컬 AI, 트렌드, 규제에 대한 추가 단답.',
       },
       moreTitle: '추가 답변',
@@ -740,6 +751,17 @@ function quickAnswerOf(slug: string, lang: Lang): { question: string; answer: st
   const qa = article?.quickAnswerTop?.[lang] ?? article?.quickAnswerTop?.en
   if (!qa?.question || !qa.answer) return undefined
   return { question: qa.question, answer: qa.answer, bullets: qa.bullets }
+}
+
+/**
+ * The visible hub FAQ (quick answers of FAQ_SLUGS, published only). The page's FAQPage JSON-LD uses the
+ * same list, so every schema question is also visible on the page.
+ */
+export function promptBitesHubFaq(lang: Lang): { q: string; a: string; bullets?: string[] }[] {
+  return FAQ_SLUGS.filter((slug) => PROMPT_BITES_PUBLISHED_SLUGS.has(slug))
+    .map((slug) => quickAnswerOf(slug, lang))
+    .filter((qa): qa is NonNullable<typeof qa> => Boolean(qa))
+    .map((qa) => ({ q: qa.question, a: qa.answer, bullets: qa.bullets && qa.bullets.length > 0 ? qa.bullets : undefined }))
 }
 
 export function PromptBitesHubTemplate({ lang, data, homeLabel }: PromptBitesHubTemplateSource) {
@@ -793,11 +815,12 @@ export function PromptBitesHubTemplate({ lang, data, homeLabel }: PromptBitesHub
 
   const startTones: HubTone[] = ['violet', 'azure', 'rose', 'indigo']
   const startIcons: HubStartCard['icon'][] = ['package', 'shield', 'trend', 'home']
-  const startKeys = (Object.keys(START_SLUGS) as (keyof typeof START_SLUGS)[]).filter((key) => isLive(START_SLUGS[key]))
+  const startSlug = (key: keyof typeof START_SLUGS): string => copy.start.slugs?.[key] ?? START_SLUGS[key]
+  const startKeys = (Object.keys(START_SLUGS) as (keyof typeof START_SLUGS)[]).filter((key) => isLive(startSlug(key)))
   const startCards: HubStartCard[] = startKeys.map((key, i) => ({
-    href: promptBitesArticlePath(lang, START_SLUGS[key]),
+    href: promptBitesArticlePath(lang, startSlug(key)),
     goal: copy.start.goals[key],
-    title: data.articles[START_SLUGS[key]].title,
+    title: data.articles[startSlug(key)].title,
     tone: startTones[i],
     icon: startIcons[i],
     badge: i === 0 ? copy.start.badge : undefined,
@@ -841,10 +864,7 @@ export function PromptBitesHubTemplate({ lang, data, homeLabel }: PromptBitesHub
   })
 
   // Visible FAQ = the quick answers of a few key bites; each is also part of the page's FAQPage JSON-LD.
-  const faqItems: HubFaqItem[] = FAQ_SLUGS.filter(isLive)
-    .map((slug) => quickAnswerOf(slug, lang))
-    .filter((qa): qa is NonNullable<typeof qa> => Boolean(qa))
-    .map((qa) => ({ q: qa.question, a: qa.answer, bullets: qa.bullets && qa.bullets.length > 0 ? qa.bullets : undefined }))
+  const faqItems: HubFaqItem[] = promptBitesHubFaq(lang)
 
   // Per-category deep-dive links to the long-form cluster articles (kept from the old hub; plain server-rendered links).
   const deepDiveLinks = DEEPDIVE_LINKS[lang] ?? DEEPDIVE_LINKS.en ?? {}
