@@ -29,7 +29,7 @@ export const AFF_BANNER_ROLLOUT: Readonly<Record<string, RolloutEntry>> = {
   '/local-llms/best-llm-api-gateway': { offers: ['dev-ai-tools'], words: 5472 },
   '/local-llms/best-llm-evaluation-tools': { offers: ['dev-ai-tools'], words: 5639 },
   '/local-llms/best-llm-observability-tools': { offers: ['dev-ai-tools'], words: 5935 },
-  '/local-llms/best-local-reasoning-model-deepseek-r1-2026': { offers: ['software'], words: 3983 },
+  '/local-llms/best-local-reasoning-model-deepseek-r1': { offers: ['software'], words: 3983 },
   '/local-llms/best-mini-pcs-local-llm': { offers: ['mini-pc'], more: 'memory-storage', words: 5116 },
   '/local-llms/best-vector-database': { offers: ['dev-ai-tools'], words: 7722 },
   '/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark': { offers: ['mini-pc'], words: 3405 },

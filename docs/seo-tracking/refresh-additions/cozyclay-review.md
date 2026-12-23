@@ -1,0 +1,597 @@
+
+## 2026-12-23 (vs origin/main)
+- CozyClay is a free, open-source 3D previs studio that runs in a browser tab. You block a scene, pose characters, set the camera and cuts, and export the shot for an AI video model as a reference video with a prompt, a depth video or an mp4. This review is based on the maker\'s website, the GitHub re
+- Free, open-source 3D previs studio on GitHub, also written Cozy Clay, with an MCP server. Covers 3.3, install, privacy, limits and Studio vs Desktop.
+- **CozyClay is a free, open-source (AGPL) 3D previs studio that runs in a Chromium browser and prepares shots for AI video models.** It has an MCP server for assistants such as Claude Code. This review covers the Studio, not CozyClay Desktop, and PromptQuorum has not tested it.
+- Exports an AI video reference (a zip with a reference video and prompt), a depth video and an mp4; holding Alt also gives a keyframe pack, still images of depth and normals, a storyboard sheet plus an OTIO list of cuts.
+- Usage analytics, which the maker describes as anonymous, are on by default and can be turned off; the hosted web studio also records masked session replays.
+- What PromptQuorum Could Not Verify
+- Free and open source under AGPL-3.0-or-later; the maker\'s home page calls the Studio free and open source, and PromptQuorum found no paid Studio plan on the maker\'s pages.
+- Runs in a Chromium browser. macOS gets a .dmg, Windows an .exe installer, every platform can run npx cozyclay with Node.js 22.19 or newer; a hosted web studio is also open at [cozyclay.org/app](https://cozyclay.org/app/).
+- Usage analytics, which the maker describes as anonymous, are on by default; opt out with cclay telemetry off or DO_NOT_TRACK=1. The hosted web studio also records masked session replays.
+- PromptQuorum has not tested the app. The project is young (repository created in July 2026, latest release 3.3.10 on 14 December 2026) and the maker\'s own comparison page says to expect rough edges.
+- The project is made by Doyun (GitHub user HaD0Yun); the README credits "Made by Doyun Ha". It is published under AGPL-3.0-or-later. Release 3.3.10 came out on 14 December 2026 and the last commit on main was on 22 December 2026, so development is ongoing and no stale-project warning applies. The rep
+- This review covers CozyClay Studio, the free open-source editor in this repository. The README and the maker\'s home page describe CozyClay Desktop as a separate Mac app with a canvas, an agent and your existing AI video accounts; the home page lists it as early access, Mac only and limited to 200 c
+- The maker describes a four-step flow. Stage: build the set from buildings, props, lights and cube-figure actors, by hand or by telling the agent. Move: say what happens in a sentence, and the agent turns it into motion and tests that the feet do not slide and the hands stay on what they hold; per th
+- The README says File › Export gives three files: an AI video reference (a zip with a reference video made of light mosaic frames and blur, plus a prompt that describes each shot\'s action), a depth video and an mp4. Holding Alt also gives a keyframe pack, still images of depth and normals, a storybo
+- According to the changelog, release 3.3.0 (24 November 2026) added the AI video reference export, a cube figure in place of the earlier X Bot mesh and the toon look by default, and removed Storyboard projects. The README says a video model copies whatever the reference shows, stiff cube-figure poses
+- The maker\'s site offers CozyClay.dmg for macOS (macOS 12 or later; the macOS release page says it is signed and notarized) and CozyClay-Setup.exe for Windows. The first start downloads CozyClay and can take a few minutes. The Windows installer is not code-signed, so Windows shows "Windows protected
+- [Hosted web studio](https://cozyclay.org/app/)
+- Open the studio in a tab, no install
+- The README documents the npx route for Linux, and the maker\'s install dialog has a Linux tab with Node.js and npx; no Linux installer is listed. The hosted web studio is the maker\'s online copy of the studio; per the privacy page it records masked session replays (see Privacy and Data Flow).
+- Build the set from buildings, props, lights and cube-figure actors, by hand or by telling the agent.
+- Say what happens in a sentence; per the README the agent turns it into motion and tests that the feet do not slide and the hands stay on what they hold. The changelog says a motion writer model writes the spec and a deterministic engine makes every frame.
+- Place shots on the timeline, run the camera along a rail or have it follow an actor, and frame each one through the lens.
+- Export an AI video reference (a zip with a reference video made of light mosaic frames and blur, plus a prompt that describes each shot\'s action), a depth video and an mp4; holding Alt also gives a keyframe pack, still images of depth and normals, a storyboard sheet plus an OTIO list of cuts.
+- Viewport controls, per the Studio page: right-drag to look around, right mouse button plus W, A, S, D to walk and Q or E to crane down or up, middle-drag to pan, Alt-drag to orbit the selection, scroll to dolly, W, E and R for the move, rotate and scale tools, F to frame the selection.
+- According to the privacy page (effective 18 November 2026), the website uses PostHog (US Cloud) and Cloudflare Web Analytics, with no cookies, and it respects Do-Not-Track. The hosted web studio (/app/) records masked anonymous session replays: the screen with the 3D viewport sampled at a low frame 
+- Agent and model features send your requests to the provider you connect, under that provider\'s terms. The privacy page names PostHog (US Cloud) and Cloudflare (Web Analytics) for the website and, for a hosted motion demo, Google sign-in, Cloudflare R2 storage and Cloudflare Turnstile; the demo keep
+- What PromptQuorum Could Not Verify
+- Unverified: motion quality, collision checks and export quality, including the 3.3 motion writer; the changelog itself lists known limits, such as a motion taking minutes. PromptQuorum has not run the app.
+- Unverified: which version the installers run. The Windows release notes say the installer always starts the newest CozyClay.
+- Unverified: the company or country behind the project. PromptQuorum found no company name, address or governing law on the maker\'s home, Studio, privacy, comparison and guide pages, in the README, LICENSING.md or CLA.md (read on 23 December 2026); the README credits "Made by Doyun Ha".
+- Unverified: independent reviews or user numbers. The third-party pages PromptQuorum read ([Stork](https://www.stork.ai/en/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) and a README mirror on [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) predate rele
+- Unverified: how stiff motion looks in video models. A [Stork blog post](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) warns that feeding rigid 3D proxy animation into video models can give stiff, robotic motion, and the README says the 3.3 reference export hides the figure
+- Note: contributors sign a CLA that, per LICENSING.md and CLA.md, lets the maintainer offer additional license terms; the code stays open under the AGPL.
+- Free tier and paid plans; browser; 2D overhead blocking
+- Yes, for the Studio. CozyClay Studio is free and open source under AGPL-3.0-or-later, the maker\'s home page calls it free and open source, and PromptQuorum found no paid Studio plan on the maker\'s pages. The AI video model you hand shots to is separate and may charge per generation, the agent pane
+- Download CozyClay.dmg for macOS or CozyClay-Setup.exe for Windows from the maker\'s site, run npx cozyclay in a Chromium browser with Node.js 22.19 or newer, or open the hosted web studio at [cozyclay.org/app](https://cozyclay.org/app/). The Windows installer is not code-signed, so Windows shows a w
+- By default it collects bucketed usage analytics through PostHog, which the maker describes as anonymous, with a random installation identifier, and says it never collects prompt text, file names or project content. The hosted web studio also records masked session replays. You can opt out of the npm
+- Per the README, File › Export gives an AI video reference (a zip with a reference video made of light mosaic frames and blur, plus a prompt that describes each shot\'s action), a depth video and an mp4. Holding Alt also gives a keyframe pack, still images of depth and normals, a storyboard sheet plu
+- AGPL-3.0-or-later, per LICENSING.md. Modified versions offered over a network must provide their source, so ask your legal team if your organization restricts AGPL software. Contributors sign a CLA that lets the maintainer offer additional license terms.
+- Release 3.3.10 appeared on 14 December 2026 and the last commit on main was on 22 December 2026 (read on 23 December 2026). The repository was created in July 2026, and the maker\'s comparison page says to expect rough edges.
+- How do I move the camera in CozyClay Studio?
+- Per the maker\'s Studio page: right-drag to look around, hold the right mouse button and press W, A, S or D to walk and Q or E to crane down or up, middle-drag to pan, Alt-drag to orbit the selection, scroll to dolly and F to frame the selection. W, E and R switch between the move, rotate and scale 
+- What is the difference between CozyClay Studio and CozyClay Desktop?
+- Studio is the free open-source 3D previs editor that runs in a Chromium browser and is the subject of this review. According to the README and the maker\'s home page, Desktop is a separate Mac app with a canvas, an agent and your existing AI video accounts; it is in early access, limited to 200 crea
+- Where is the CozyClay GitHub repository, and is Cozy Clay the same project?
+- The repository is [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) on GitHub, under AGPL-3.0, and the README credits Doyun Ha. The maker writes the name as one word, CozyClay; pages that write it as Cozy Clay, such as the [MindStudio article](https://www.mindstudio.ai/blog/cozy-clay-free-3d-p
+- What changed in CozyClay 3.0 and 3.3?
+- According to the changelog, release 3.0.0 (19 October 2026) replaced generated motion with a motion spec that a deterministic compiler bakes frame by frame, and removed the earlier motion-generation backend. Release 3.3.0 (24 November 2026) added the AI video reference export, a motion writer model 
+- On paper it covers a lot for a free tool: a 3D stage, an agent that turns a sentence into motion, shots and camera rails, an AI video reference export, an agent panel, an MCP server and installers for macOS and Windows. Development is active, with release 3.3.10 on 14 December 2026 and a commit on 2
+- The trade-offs are real. According to the maker, the project is young, runs in Chromium browsers only and produces flat clay-style output on purpose; it also relies on an external video model for the final result. Usage analytics, described by the maker as anonymous, are on by default, the hosted we
+- [CozyClay website](https://cozyclay.org) — Studio and Desktop, install options, early access, read on 23 December 2026.
+- [CozyClay Studio page](https://cozyclay.org/studio/) — viewport controls and Studio features, read on 23 December 2026.
+- [CozyClay privacy page](https://cozyclay.org/privacy/) — analytics, session replays, opt-out, what is not collected, hosted demo, effective 18 November 2026, read on 23 December 2026.
+- [CozyClay previs-software comparison](https://cozyclay.org/previs-software/) — maker\'s comparison of previs tools and stated limits, read on 23 December 2026.
+- [CozyClay GitHub repository](https://github.com/HaD0Yun/CozyClay) — repository, license, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — quick start, features, export, agent surfaces and MCP configuration, read on 23 December 2026.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — releases 3.0.0 to 3.3.10, removed features and known limits, read on 23 December 2026.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later and the earlier GPL-3.0-or-later history, read on 23 December 2026.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — contributor license agreement, read on 23 December 2026.
+- [Analytics and privacy disclosure](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — full list of collected events, read on 23 December 2026.
+- [MCP README](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — live and no-editor MCP modes, read on 23 December 2026.
+- [Release v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — latest release and its date, read on 23 December 2026.
+- [Windows installer release](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe and the code-signing note, read on 23 December 2026.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, read on 23 December 2026.
+- [npm package](https://www.npmjs.com/package/cozyclay) — latest published version, read on 23 December 2026.
+- [Stork: CozyClay 3.0](https://www.stork.ai/en/cozyclay-3-0) — third-party product page, read on 23 December 2026; not treated as an independent test.
+- [Stork blog: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — third-party article on stiff proxy motion, read on 23 December 2026.
+- [MindStudio: CozyClay, a free 3D previz tool](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — third-party article from October 2026, read on 23 December 2026.
+- CozyClay ist ein kostenloses Open-Source-3D-Previs-Studio, das in einem Browser-Tab läuft. Sie blocken eine Szene, posieren Figuren, setzen Kamera und Schnitte und exportieren den Shot für ein KI-Videomodell als Referenzvideo mit Prompt, als Tiefenvideo oder als mp4. Diese Rezension stützt sich auf 
+- **CozyClay ist ein kostenloses Open-Source-3D-Previs-Studio (AGPL), das in einem Chromium-Browser läuft und Shots für KI-Videomodelle vorbereitet.** Es hat einen MCP-Server für Assistenten wie Claude Code. Diese Rezension behandelt das Studio, nicht CozyClay Desktop, und PromptQuorum hat es nicht ge
+- Exportiert eine KI-Video-Referenz (ZIP mit Referenzvideo und Prompt), ein Tiefenvideo und eine mp4; mit gedrückter Alt-Taste kommen Keyframe-Paket, Tiefen- und Normalenbilder, ein Storyboard-Bogen und eine OTIO-Schnittliste hinzu.
+- Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an und lässt sich abschalten; das gehostete Web-Studio zeichnet zusätzlich maskierte Sitzungen auf.
+- Was PromptQuorum nicht überprüfen konnte
+- Kostenlos und Open Source unter AGPL-3.0-or-later; die Startseite des Entwicklers nennt das Studio kostenlos und Open Source, und PromptQuorum fand auf den Seiten des Entwicklers keinen kostenpflichtigen Studio-Tarif.
+- Läuft in einem Chromium-Browser. Für macOS gibt es eine .dmg, für Windows einen .exe-Installer, auf jeder Plattform funktioniert npx cozyclay mit Node.js 22.19 oder neuer, und ein gehostetes Web-Studio ist unter [cozyclay.org/app](https://cozyclay.org/app/) offen.
+- Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an; Abschalten mit cclay telemetry off oder DO_NOT_TRACK=1. Das gehostete Web-Studio zeichnet zusätzlich maskierte Sitzungen auf.
+- PromptQuorum hat die App nicht getestet. Das Projekt ist jung (Repository im Juli 2026 angelegt, aktuelles Release 3.3.10 am 14. Dezember 2026), und die Vergleichsseite des Entwicklers weist selbst auf Ecken und Kanten hin.
+- Das Projekt stammt von Doyun (GitHub-Nutzer HaD0Yun); das README nennt „Made by Doyun Ha“. Es steht unter AGPL-3.0-or-later. Release 3.3.10 erschien am 14. Dezember 2026, und der letzte Commit auf main stammt vom 22. Dezember 2026; die Entwicklung läuft also weiter, und eine Warnung vor einem veralt
+- Diese Rezension behandelt CozyClay Studio, den kostenlosen Open-Source-Editor in diesem Repository. README und Startseite des Entwicklers beschreiben CozyClay Desktop als getrennte Mac-App mit Canvas, Agent und Ihren bestehenden KI-Video-Konten; die Startseite führt sie als Early Access, nur für Mac
+- Der Entwickler beschreibt einen vierstufigen Ablauf. Bühne: Das Set aus Gebäuden, Requisiten, Lichtern und Würfelfiguren-Darstellern bauen, von Hand oder per Auftrag an den Agenten. Bewegung: In einem Satz sagen, was passiert; der Agent macht daraus Bewegung und prüft, dass die Füße am Boden bleiben
+- Laut README liefert Datei › Export drei Dateien: eine KI-Video-Referenz (ZIP mit einem Referenzvideo aus Mosaik und Unschärfe und einem Prompt mit der Aktion jedes Shots), ein Tiefenvideo und eine mp4. Mit gedrückter Alt-Taste kommen ein Keyframe-Paket, Tiefen- und Normalenbilder, ein Storyboard-Bog
+- Laut Changelog brachte Release 3.3.0 (24. November 2026) den KI-Video-Referenz-Export, eine Würfelfigur anstelle des früheren X-Bot-Meshs und den Toon-Look als Standard, und entfernte Storyboard-Projekte. Das README sagt, ein Videomodell kopiere alles, was die Referenz zeigt, auch steife Würfelfigur
+- Die Website des Entwicklers bietet CozyClay.dmg für macOS (macOS 12 oder neuer; laut Release-Seite signiert und notarisiert) und CozyClay-Setup.exe für Windows an. Beim ersten Start wird CozyClay heruntergeladen, das kann einige Minuten dauern. Der Windows-Installer ist nicht code-signiert, daher ze
+- [Gehostetes Web-Studio](https://cozyclay.org/app/)
+- Studio im Tab öffnen, ohne Installation
+- Das README beschreibt den npx-Weg für Linux, und der Installationsdialog des Entwicklers hat einen Linux-Tab mit Node.js und npx; ein Linux-Installer wird nicht aufgeführt. Das gehostete Web-Studio ist die Online-Kopie des Studios auf der Website des Entwicklers; laut Datenschutzseite zeichnet es ma
+- Das Set aus Gebäuden, Requisiten, Lichtern und Würfelfiguren-Darstellern bauen, von Hand oder per Auftrag an den Agenten.
+- In einem Satz sagen, was passiert; laut README macht der Agent daraus Bewegung und prüft, dass die Füße am Boden bleiben und die Hände an dem, was sie halten. Laut Changelog schreibt ein Bewegungs-Modell die Spezifikation, und eine deterministische Engine erzeugt jedes Bild.
+- Shots auf die Zeitleiste legen, eine Schiene für die Kamera verlegen oder einem Darsteller folgen und durch das Objektiv blicken, um jeden Shot einzurichten.
+- Eine KI-Video-Referenz exportieren (ZIP mit einem Referenzvideo aus Mosaik und Unschärfe und einem Prompt mit der Aktion jedes Shots), dazu ein Tiefenvideo und eine mp4; mit gedrückter Alt-Taste kommen Keyframe-Paket, Tiefen- und Normalenbilder, ein Storyboard-Bogen und eine OTIO-Schnittliste hinzu.
+- Viewport-Steuerung laut Studio-Seite: Rechtsklick-Ziehen zum Umsehen, rechte Maustaste plus W, A, S, D zum Gehen und Q oder E zum Absenken oder Anheben (Kran), Ziehen mit der mittleren Taste zum Schwenken, Alt-Ziehen zum Umkreisen der Auswahl, Scrollen für den Dolly, W, E und R für Verschieben, Dreh
+- Laut Datenschutzseite (gültig ab 18. November 2026) nutzt die Website PostHog (US Cloud) und Cloudflare Web Analytics, ohne Cookies, und sie beachtet Do-Not-Track. Das gehostete Web-Studio (/app/) zeichnet maskierte anonyme Sitzungen auf: den Bildschirminhalt mit dem 3D-Viewport in niedriger Bildrat
+- Agenten- und Modellfunktionen senden Ihre Anfragen an den Anbieter, den Sie verbinden, nach dessen Bedingungen. Die Datenschutzseite nennt für die Website PostHog (US Cloud) und Cloudflare (Web Analytics) und für eine gehostete Bewegungs-Demo Google-Anmeldung, Cloudflare R2 als Speicher und Cloudfla
+- Was PromptQuorum nicht überprüfen konnte
+- Ungeprüft: Bewegungsqualität, Kollisionsprüfungen und Exportqualität, einschließlich des Bewegungs-Modells von 3.3; der Changelog nennt selbst bekannte Grenzen, etwa dass eine Bewegung Minuten dauert. PromptQuorum hat die App nicht ausgeführt.
+- Ungeprüft: welche Version die Installer ausführen. Die Windows-Release-Notizen sagen, der Installer starte immer das neueste CozyClay.
+- Ungeprüft: die Firma oder das Land hinter dem Projekt. PromptQuorum fand auf den Start-, Studio-, Datenschutz-, Vergleichs- und Ratgeberseiten des Entwicklers, im README, in LICENSING.md und in CLA.md keinen Firmennamen, keine Adresse und kein anwendbares Recht (gelesen am 23. Dezember 2026); das RE
+- Ungeprüft: unabhängige Rezensionen oder Nutzerzahlen. Die Drittseiten, die PromptQuorum gelesen hat ([Stork](https://www.stork.ai/de/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) und eine README-Kopie auf [ai-tldr.dev](https://ai-tldr.dev/de/tools/cozycla
+- Ungeprüft: wie steif Bewegung in Videomodellen wirkt. Ein [Stork-Blogbeitrag](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) warnt, starre 3D-Proxy-Animation in Videomodellen könne steife, roboterhafte Bewegung ergeben, und das README sagt, der Referenz-Export von 3.3 bl
+- Hinweis: Mitwirkende unterzeichnen eine CLA, die laut LICENSING.md und CLA.md dem Maintainer erlaubt, zusätzliche Lizenzbedingungen anzubieten; der Code bleibt unter der AGPL offen.
+- Gratisstufe und Bezahltarife; Browser; 2D-Draufsicht
+- Ja, für das Studio. CozyClay Studio ist kostenlos und Open Source unter AGPL-3.0-or-later, die Startseite des Entwicklers nennt es kostenlos und Open Source, und PromptQuorum fand auf den Seiten des Entwicklers keinen kostenpflichtigen Studio-Tarif. Das KI-Videomodell, an das Sie Shots übergeben, is
+- Laden Sie CozyClay.dmg für macOS oder CozyClay-Setup.exe für Windows von der Website des Entwicklers herunter, führen Sie npx cozyclay mit Node.js 22.19 oder neuer und einem Chromium-Browser aus oder öffnen Sie das gehostete Web-Studio unter [cozyclay.org/app](https://cozyclay.org/app/). Der Windows
+- Standardmäßig erfasst es gebündelte Nutzungsstatistik über PostHog, die der Entwickler als anonym beschreibt, mit einer zufälligen Installationskennung, und nach eigener Aussage nie Prompt-Text, Dateinamen oder Projektinhalt. Das gehostete Web-Studio zeichnet zusätzlich maskierte Sitzungen auf. Die 
+- Laut README liefert Datei › Export eine KI-Video-Referenz (ZIP mit einem Referenzvideo aus Mosaik und Unschärfe und einem Prompt mit der Aktion jedes Shots), ein Tiefenvideo und eine mp4. Mit gedrückter Alt-Taste kommen ein Keyframe-Paket, Tiefen- und Normalenbilder, ein Storyboard-Bogen und eine OT
+- AGPL-3.0-or-later, laut LICENSING.md. Über ein Netzwerk angebotene geänderte Versionen müssen ihren Quellcode bereitstellen; fragen Sie Ihre Rechtsabteilung, wenn Ihre Organisation AGPL-Software einschränkt. Mitwirkende unterzeichnen eine CLA, die dem Maintainer erlaubt, zusätzliche Lizenzbedingunge
+- Release 3.3.10 erschien am 14. Dezember 2026, und der letzte Commit auf main stammt vom 22. Dezember 2026 (gelesen am 23. Dezember 2026). Das Repository wurde im Juli 2026 angelegt, und die Vergleichsseite des Entwicklers weist auf Ecken und Kanten hin.
+- Wie bewege ich die Kamera in CozyClay Studio?
+- Laut Studio-Seite des Entwicklers: Rechtsklick-Ziehen zum Umsehen, rechte Maustaste halten und W, A, S oder D zum Gehen sowie Q oder E zum Absenken oder Anheben, Ziehen mit der mittleren Taste zum Schwenken, Alt-Ziehen zum Umkreisen der Auswahl, Scrollen für den Dolly und F zum Einpassen der Auswahl
+- Was ist der Unterschied zwischen CozyClay Studio und CozyClay Desktop?
+- Studio ist der kostenlose Open-Source-3D-Previs-Editor, der in einem Chromium-Browser läuft und Gegenstand dieser Rezension ist. Laut README und Startseite des Entwicklers ist Desktop eine getrennte Mac-App mit Canvas, Agent und Ihren bestehenden KI-Video-Konten; sie ist im Early Access, auf 200 Kre
+- Wo liegt das CozyClay-GitHub-Repository, und ist Cozy Clay dasselbe Projekt?
+- Das Repository ist [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) auf GitHub unter AGPL-3.0, und das README nennt Doyun Ha. Der Entwickler schreibt den Namen in einem Wort, CozyClay; Seiten, die Cozy Clay mit Leerzeichen schreiben, etwa der [MindStudio-Artikel](https://www.mindstudio.ai/blo
+- Was änderte sich in CozyClay 3.0 und 3.3?
+- Laut Changelog ersetzte Release 3.0.0 (19. Oktober 2026) generierte Bewegung durch eine Bewegungsspezifikation, die ein deterministischer Compiler Bild für Bild berechnet, und entfernte das frühere Bewegungs-Generierungs-Backend. Release 3.3.0 (24. November 2026) brachte den KI-Video-Referenz-Export
+- Auf dem Papier deckt es für ein kostenloses Werkzeug viel ab: eine 3D-Bühne, einen Agenten, der aus einem Satz Bewegung macht, Shots und Kameraschienen, einen KI-Video-Referenz-Export, ein Agenten-Panel, einen MCP-Server und Installer für macOS und Windows. Die Entwicklung ist aktiv, mit Release 3.3
+- Die Abstriche sind real. Laut Entwickler ist das Projekt jung, läuft nur in Chromium-Browsern und erzeugt absichtlich flache Ton-Optik; für das Endergebnis ist zudem ein externes Videomodell nötig. Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an, das gehostete Web-S
+- [CozyClay-Website](https://cozyclay.org) — Studio und Desktop, Installationsoptionen, Early Access, gelesen am 23. Dezember 2026.
+- [CozyClay-Studio-Seite](https://cozyclay.org/studio/) — Viewport-Steuerung und Studio-Funktionen, gelesen am 23. Dezember 2026.
+- [CozyClay-Datenschutzseite](https://cozyclay.org/privacy/) — Statistik, Sitzungsaufzeichnung, Abschalten, was nicht erfasst wird, gehostete Demo, gültig ab 18. November 2026, gelesen am 23. Dezember 2026.
+- [Previs-Software im Vergleich](https://cozyclay.org/previs-software/) — Vergleich von Previs-Werkzeugen durch den Entwickler und genannte Grenzen, gelesen am 23. Dezember 2026.
+- [CozyClay-GitHub-Repository](https://github.com/HaD0Yun/CozyClay) — Repository, Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — Schnellstart, Funktionen, Export, Agenten-Zugänge und MCP-Konfiguration, gelesen am 23. Dezember 2026.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — Releases 3.0.0 bis 3.3.10, entfernte Funktionen und bekannte Grenzen, gelesen am 23. Dezember 2026.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later und die frühere GPL-3.0-or-later-Historie, gelesen am 23. Dezember 2026.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — Mitwirkenden-Lizenzvereinbarung, gelesen am 23. Dezember 2026.
+- [Offenlegung zu Statistik und Datenschutz](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — vollständige Liste der erfassten Ereignisse, gelesen am 23. Dezember 2026.
+- [MCP-README](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — MCP-Modi mit und ohne Editor, gelesen am 23. Dezember 2026.
+- [Release v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — neuestes Release und sein Datum, gelesen am 23. Dezember 2026.
+- [Windows-Installer-Release](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe und der Hinweis auf fehlende Code-Signatur, gelesen am 23. Dezember 2026.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, gelesen am 23. Dezember 2026.
+- [npm-Paket](https://www.npmjs.com/package/cozyclay) — neueste veröffentlichte Version, gelesen am 23. Dezember 2026.
+- [Stork: CozyClay 3.0](https://www.stork.ai/de/cozyclay-3-0) — Produktseite eines Dritten, gelesen am 23. Dezember 2026; nicht als unabhängiger Test gewertet.
+- [Stork-Blog: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) — Artikel eines Dritten zu steifer Proxy-Bewegung, gelesen am 23. Dezember 2026.
+- [MindStudio: CozyClay, ein kostenloses 3D-Previz-Werkzeug](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — Artikel eines Dritten vom Oktober 2026, gelesen am 23. Dezember 2026.
+- CozyClay es un estudio de previs 3D gratuito y de código abierto que funciona en una pestaña del navegador. Bloqueas una escena, posas personajes, ajustas la cámara y los cortes, y exportas el plano para un modelo de vídeo con IA como vídeo de referencia con prompt, como vídeo de profundidad o como 
+- **CozyClay es un estudio de previs 3D gratuito y de código abierto (AGPL) que funciona en un navegador Chromium y prepara planos para modelos de vídeo con IA.** Tiene un servidor MCP para asistentes. Esta reseña trata el Studio, no Desktop, y PromptQuorum no lo ha probado.
+- Exporta una referencia de vídeo con IA (un zip con vídeo de referencia y prompt), un vídeo de profundidad y un mp4; con Alt se añaden un paquete de fotogramas clave, imágenes de profundidad y de normales, una hoja de storyboard y una lista de cortes OTIO.
+- Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada y se pueden desactivar; el estudio web alojado además graba sesiones enmascaradas.
+- Lo que PromptQuorum no pudo verificar
+- Gratuito y de código abierto bajo AGPL-3.0-or-later; la página de inicio del desarrollador llama al Studio gratuito y de código abierto, y PromptQuorum no encontró ningún plan de pago del Studio en las páginas del desarrollador.
+- Funciona en un navegador Chromium. macOS tiene un .dmg, Windows un instalador .exe, cualquier plataforma puede ejecutar npx cozyclay con Node.js 22.19 o posterior, y hay un estudio web alojado en [cozyclay.org/app](https://cozyclay.org/app/).
+- Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada; para desactivarlas usa cclay telemetry off o DO_NOT_TRACK=1. El estudio web alojado además graba sesiones enmascaradas.
+- PromptQuorum no ha probado la aplicación. El proyecto es joven (repositorio creado en julio de 2026, última versión 3.3.10 el 14 de diciembre de 2026) y la propia página de comparación del desarrollador avisa de que puede haber asperezas.
+- El proyecto lo crea Doyun (usuario de GitHub HaD0Yun); el README indica «Made by Doyun Ha». Se publica bajo AGPL-3.0-or-later. La versión 3.3.10 salió el 14 de diciembre de 2026 y el último commit en main es del 22 de diciembre de 2026, así que el desarrollo continúa y no se aplica ninguna advertenc
+- Esta reseña trata CozyClay Studio, el editor gratuito y de código abierto de este repositorio. El README y la página de inicio del desarrollador describen CozyClay Desktop como una aplicación de Mac aparte, con lienzo, agente y tus cuentas existentes de vídeo con IA; la página de inicio la presenta 
+- El desarrollador describe un flujo de cuatro pasos. Escenario: construir el set con edificios, objetos, luces y actores con figura de cubo, a mano o encargándoselo al agente. Movimiento: decir en una frase lo que ocurre; el agente lo convierte en movimiento y comprueba que los pies sigan apoyados y 
+- Según el README, Archivo › Exportar da tres archivos: una referencia de vídeo con IA (un zip con un vídeo de referencia de mosaico y desenfoque y un prompt con la acción de cada plano), un vídeo de profundidad y un mp4. Con Alt se añaden un paquete de fotogramas clave, imágenes de profundidad y de n
+- Según el registro de cambios, la versión 3.3.0 (24 de noviembre de 2026) añadió la exportación de referencia de vídeo con IA, una figura de cubo en lugar de la malla X Bot anterior y el aspecto toon por defecto, y eliminó los proyectos Storyboard. El README dice que un modelo de vídeo copia todo lo 
+- El sitio del desarrollador ofrece CozyClay.dmg para macOS (macOS 12 o posterior; según su página de versión, firmado y notarizado) y CozyClay-Setup.exe para Windows. El primer inicio descarga CozyClay y puede tardar unos minutos. El instalador de Windows no está firmado, así que Windows muestra «Win
+- [Estudio web alojado](https://cozyclay.org/app/)
+- Abre el estudio en una pestaña, sin instalar
+- El README documenta la vía npx para Linux, y el diálogo de instalación del desarrollador tiene una pestaña de Linux con Node.js y npx; no se indica ningún instalador para Linux. El estudio web alojado es la copia en línea del estudio en el sitio del desarrollador; según la página de privacidad, grab
+- Construir el set con edificios, objetos, luces y actores con figura de cubo, a mano o encargándoselo al agente.
+- Decir en una frase lo que ocurre; según el README, el agente lo convierte en movimiento y comprueba que los pies sigan apoyados y las manos sobre lo que sujetan. Según el registro de cambios, un modelo redactor de movimiento escribe la especificación y un motor determinista genera cada fotograma.
+- Añadir planos a la línea de tiempo, tender un raíl para la cámara o seguir a un actor y mirar a través del objetivo para encuadrar cada plano.
+- Exportar una referencia de vídeo con IA (un zip con un vídeo de referencia de mosaico y desenfoque y un prompt con la acción de cada plano), un vídeo de profundidad y un mp4; con Alt se añaden un paquete de fotogramas clave, imágenes de profundidad y de normales, una hoja de storyboard y una lista d
+- Controles del visor según la página del Studio: arrastrar con el botón derecho para mirar alrededor, botón derecho más W, A, S, D para caminar y Q o E para bajar o subir la grúa, arrastrar con el botón central para desplazar, Alt y arrastrar para orbitar la selección, rueda para el dolly, W, E y R p
+- Según la página de privacidad (en vigor desde el 18 de noviembre de 2026), el sitio usa PostHog (US Cloud) y Cloudflare Web Analytics, sin cookies, y respeta Do-Not-Track. El estudio web alojado (/app/) graba sesiones anónimas enmascaradas: la pantalla con el visor 3D muestreado a baja frecuencia de
+- Las funciones de agente y de modelo envían tus peticiones al proveedor que conectes, según los términos de ese proveedor. La página de privacidad nombra PostHog (US Cloud) y Cloudflare (Web Analytics) para el sitio y, para una demo de movimiento alojada, el inicio de sesión de Google, el almacenamie
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: la calidad del movimiento, las comprobaciones de colisión y la calidad de la exportación, incluido el modelo redactor de movimiento de la 3.3; el propio registro de cambios enumera límites conocidos, como que un movimiento tarda minutos. PromptQuorum no ha ejecutado la aplicación.
+- Sin verificar: qué versión ejecutan los instaladores. Las notas de la versión de Windows dicen que el instalador siempre inicia el CozyClay más reciente.
+- Sin verificar: la empresa o el país detrás del proyecto. PromptQuorum no encontró nombre de empresa, dirección ni ley aplicable en las páginas de inicio, Studio, privacidad, comparación y guías del desarrollador, ni en el README, LICENSING.md o CLA.md (leído el 23 de diciembre de 2026); el README in
+- Sin verificar: reseñas independientes o cifras de usuarios. Las páginas de terceros que PromptQuorum leyó ([Stork](https://www.stork.ai/es/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) y una copia del README en [ai-tldr.dev](https://ai-tldr.dev/tools/cozy
+- Sin verificar: qué tan rígido se ve el movimiento en los modelos de vídeo. Una [entrada del blog de Stork](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) advierte de que alimentar un modelo de vídeo con animación 3D rígida puede dar un movimiento tieso y robótico, y el R
+- Nota: quienes contribuyen firman un CLA que, según LICENSING.md y CLA.md, permite al mantenedor ofrecer condiciones de licencia adicionales; el código sigue abierto bajo la AGPL.
+- Nivel gratuito y planes de pago; navegador; vista cenital 2D
+- Sí, para el Studio. CozyClay Studio es gratuito y de código abierto bajo AGPL-3.0-or-later, la página de inicio del desarrollador lo llama gratuito y de código abierto, y PromptQuorum no encontró ningún plan de pago del Studio en las páginas del desarrollador. El modelo de vídeo con IA al que entreg
+- Descarga CozyClay.dmg para macOS o CozyClay-Setup.exe para Windows desde el sitio del desarrollador, ejecuta npx cozyclay con Node.js 22.19 o posterior y un navegador Chromium, o abre el estudio web alojado en [cozyclay.org/app](https://cozyclay.org/app/). El instalador de Windows no está firmado, a
+- De forma predeterminada recoge estadísticas de uso agrupadas mediante PostHog, que el desarrollador describe como anónimas, con un identificador de instalación aleatorio, y afirma que nunca recoge texto de prompts, nombres de archivo ni contenido de proyectos. El estudio web alojado además graba ses
+- Según el README, Archivo › Exportar da una referencia de vídeo con IA (un zip con un vídeo de referencia de mosaico y desenfoque y un prompt con la acción de cada plano), un vídeo de profundidad y un mp4. Con Alt se añaden un paquete de fotogramas clave, imágenes de profundidad y de normales, una ho
+- AGPL-3.0-or-later, según LICENSING.md. Las versiones modificadas ofrecidas por una red deben facilitar su código fuente, así que consulta a tu equipo legal si tu organización restringe el software AGPL. Quienes contribuyen firman un CLA que permite al mantenedor ofrecer condiciones de licencia adici
+- La versión 3.3.10 apareció el 14 de diciembre de 2026 y el último commit en main es del 22 de diciembre de 2026 (leído el 23 de diciembre de 2026). El repositorio se creó en julio de 2026, y la página de comparación del desarrollador avisa de que puede haber asperezas.
+- ¿Cómo muevo la cámara en CozyClay Studio?
+- Según la página del Studio del desarrollador: arrastra con el botón derecho para mirar alrededor, mantén el botón derecho y pulsa W, A, S o D para caminar y Q o E para bajar o subir la grúa, arrastra con el botón central para desplazar, Alt y arrastrar para orbitar la selección, usa la rueda para el
+- ¿Qué diferencia hay entre CozyClay Studio y CozyClay Desktop?
+- Studio es el editor de previs 3D gratuito y de código abierto que funciona en un navegador Chromium y es el tema de esta reseña. Según el README y la página de inicio del desarrollador, Desktop es una aplicación de Mac aparte, con lienzo, agente y tus cuentas existentes de vídeo con IA; está en acce
+- ¿Dónde está el repositorio de CozyClay en GitHub y es Cozy Clay el mismo proyecto?
+- El repositorio es [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) en GitHub, bajo AGPL-3.0, y el README menciona a Doyun Ha. El desarrollador escribe el nombre en una sola palabra, CozyClay; las páginas que lo escriben como Cozy Clay, como el [artículo de MindStudio](https://www.mindstudio.a
+- ¿Qué cambió en CozyClay 3.0 y 3.3?
+- Según el registro de cambios, la versión 3.0.0 (19 de octubre de 2026) sustituyó el movimiento generado por una especificación de movimiento que un compilador determinista calcula fotograma a fotograma, y eliminó el backend anterior de generación de movimiento. La versión 3.3.0 (24 de noviembre de 2
+- Sobre el papel cubre mucho para una herramienta gratuita: un escenario 3D, un agente que convierte una frase en movimiento, planos y raíles de cámara, una exportación de referencia de vídeo con IA, un panel de agente, un servidor MCP e instaladores para macOS y Windows. El desarrollo es activo, con 
+- Las contrapartidas son reales. Según el desarrollador, el proyecto es joven, solo funciona en navegadores Chromium y produce a propósito un resultado plano tipo arcilla; además depende de un modelo de vídeo externo para el resultado final. Las estadísticas de uso, que el desarrollador describe como 
+- [Sitio de CozyClay](https://cozyclay.org) — Studio y Desktop, opciones de instalación, acceso anticipado, leído el 23 de diciembre de 2026.
+- [Página de CozyClay Studio](https://cozyclay.org/studio/) — controles del visor y funciones del Studio, leído el 23 de diciembre de 2026.
+- [Página de privacidad de CozyClay](https://cozyclay.org/privacy/) — estadísticas, grabación de sesiones, desactivación, lo que no se recoge, demo alojada, en vigor desde el 18 de noviembre de 2026, leído el 23 de diciembre de 2026.
+- [Software de previs comparado](https://cozyclay.org/previs-software/) — comparación de herramientas de previs por el desarrollador y límites indicados, leído el 23 de diciembre de 2026.
+- [Repositorio de CozyClay en GitHub](https://github.com/HaD0Yun/CozyClay) — repositorio, licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — inicio rápido, funciones, exportación, accesos de agente y configuración de MCP, leído el 23 de diciembre de 2026.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — versiones 3.0.0 a 3.3.10, funciones eliminadas y límites conocidos, leído el 23 de diciembre de 2026.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later y el historial anterior de GPL-3.0-or-later, leído el 23 de diciembre de 2026.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — acuerdo de licencia de colaboradores, leído el 23 de diciembre de 2026.
+- [Divulgación de estadísticas y privacidad](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — lista completa de eventos recogidos, leído el 23 de diciembre de 2026.
+- [README de MCP](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — modos MCP con y sin editor, leído el 23 de diciembre de 2026.
+- [Versión v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — última versión y su fecha, leído el 23 de diciembre de 2026.
+- [Versión del instalador de Windows](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe y la nota sobre la falta de firma, leído el 23 de diciembre de 2026.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, leído el 23 de diciembre de 2026.
+- [Paquete npm](https://www.npmjs.com/package/cozyclay) — última versión publicada, leído el 23 de diciembre de 2026.
+- [Stork: CozyClay 3.0](https://www.stork.ai/es/cozyclay-3-0) — página de producto de un tercero, leído el 23 de diciembre de 2026; no se trató como prueba independiente.
+- [Blog de Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) — artículo de un tercero sobre el movimiento rígido de proxys, leído el 23 de diciembre de 2026.
+- [MindStudio: CozyClay, una herramienta de previz 3D gratuita](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — artículo de un tercero de octubre de 2026, leído el 23 de diciembre de 2026.
+- CozyClay est un studio de previs 3D gratuit et open source qui fonctionne dans un onglet de navigateur. Vous bloquez une scène, placez les personnages, réglez la caméra et les coupes, puis exportez le plan pour un modèle vidéo IA sous forme de vidéo de référence avec prompt, de vidéo de profondeur o
+- **CozyClay est un studio de previs 3D gratuit et open source (AGPL) qui fonctionne dans un navigateur Chromium et prépare des plans pour des modèles vidéo IA.** Il a un serveur MCP. Cet avis porte sur le Studio, pas sur Desktop, et PromptQuorum ne l\'a pas testé.
+- Exporte une référence vidéo IA (un zip avec vidéo de référence et prompt), une vidéo de profondeur et un mp4 ; avec Alt, il ajoute un pack d\'images clés, des images de profondeur et de normales, une planche de storyboard et une liste de coupes OTIO.
+- Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut et peuvent être désactivées ; le studio web hébergé enregistre en plus des sessions masquées.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Gratuit et open source sous AGPL-3.0-or-later ; la page d\'accueil de l\'éditeur qualifie le Studio de gratuit et open source, et PromptQuorum n\'a trouvé aucune offre payante du Studio sur les pages de l\'éditeur.
+- Fonctionne dans un navigateur Chromium. macOS dispose d\'un .dmg, Windows d\'un installateur .exe, toutes les plateformes peuvent lancer npx cozyclay avec Node.js 22.19 ou plus récent, et un studio web hébergé est ouvert sur [cozyclay.org/app](https://cozyclay.org/app/).
+- Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut ; désactivation avec cclay telemetry off ou DO_NOT_TRACK=1. Le studio web hébergé enregistre en plus des sessions masquées.
+- PromptQuorum n\'a pas testé l\'application. Le projet est jeune (dépôt créé en juillet 2026, dernière version 3.3.10 le 14 décembre 2026) et la page de comparaison de l\'éditeur annonce elle-même des aspérités.
+- Le projet est réalisé par Doyun (utilisateur GitHub HaD0Yun) ; le README mentionne « Made by Doyun Ha ». Il est publié sous AGPL-3.0-or-later. La version 3.3.10 est sortie le 14 décembre 2026 et le dernier commit sur main date du 22 décembre 2026 : le développement se poursuit et aucun avertissement
+- Cet avis porte sur CozyClay Studio, l\'éditeur gratuit et open source de ce dépôt. Le README et la page d\'accueil de l\'éditeur décrivent CozyClay Desktop comme une application Mac distincte, avec canevas, agent et vos comptes vidéo IA existants ; la page d\'accueil la présente en accès anticipé, r
+- L\'éditeur décrit un flux en quatre étapes. Scène : construire le décor avec des bâtiments, des accessoires, des lumières et des acteurs en forme de cube, à la main ou en le demandant à l\'agent. Mouvement : dire en une phrase ce qui se passe ; l\'agent en fait un mouvement et vérifie que les pieds 
+- Selon le README, Fichier › Exporter donne trois fichiers : une référence vidéo IA (un zip avec une vidéo de référence en mosaïque et flou et un prompt avec l\'action de chaque plan), une vidéo de profondeur et un mp4. Avec Alt, il ajoute un pack d\'images clés, des images de profondeur et de normale
+- Selon le journal des modifications, la version 3.3.0 (24 novembre 2026) a ajouté l\'export de référence vidéo IA, une figure en cube à la place de l\'ancien maillage X Bot et le rendu toon par défaut, et a supprimé les projets Storyboard. Le README indique qu\'un modèle vidéo copie tout ce que montr
+- Le site de l\'éditeur propose CozyClay.dmg pour macOS (macOS 12 ou plus récent ; selon sa page de version, signé et notarisé) et CozyClay-Setup.exe pour Windows. Le premier lancement télécharge CozyClay et peut prendre quelques minutes. L\'installateur Windows n\'est pas signé : Windows affiche « Wi
+- [Studio web hébergé](https://cozyclay.org/app/)
+- Ouvrir le studio dans un onglet, sans installation
+- Le README décrit la voie npx pour Linux, et la boîte de dialogue d\'installation de l\'éditeur propose un onglet Linux avec Node.js et npx ; aucun installateur Linux n\'est indiqué. Le studio web hébergé est la copie en ligne du studio sur le site de l\'éditeur ; selon la page de confidentialité, il
+- Construire le décor avec des bâtiments, des accessoires, des lumières et des acteurs en forme de cube, à la main ou en le demandant à l\'agent.
+- Dire en une phrase ce qui se passe ; selon le README, l\'agent en fait un mouvement et vérifie que les pieds restent posés et que les mains restent sur ce qu\'elles tiennent. Selon le journal des modifications, un modèle rédacteur de mouvement écrit la spécification et un moteur déterministe génère 
+- Placer des plans sur la timeline, poser un rail pour la caméra ou suivre un acteur et regarder à travers l\'objectif pour cadrer chaque plan.
+- Exporter une référence vidéo IA (un zip avec une vidéo de référence en mosaïque et flou et un prompt avec l\'action de chaque plan), une vidéo de profondeur et un mp4 ; avec Alt, un pack d\'images clés, des images de profondeur et de normales, une planche de storyboard et une liste de coupes OTIO s\
+- Commandes de la vue selon la page du Studio : clic droit et glisser pour regarder autour, bouton droit plus W, A, S, D pour marcher et Q ou E pour descendre ou monter la grue, glisser avec le bouton central pour panoramiquer, Alt et glisser pour orbiter autour de la sélection, molette pour le travel
+- Selon la page de confidentialité (en vigueur depuis le 18 novembre 2026), le site utilise PostHog (US Cloud) et Cloudflare Web Analytics, sans cookies, et respecte Do-Not-Track. Le studio web hébergé (/app/) enregistre des sessions anonymes masquées : l\'écran avec la vue 3D échantillonnée à faible 
+- Les fonctions d\'agent et de modèle envoient vos requêtes au fournisseur que vous connectez, selon ses conditions. La page de confidentialité cite PostHog (US Cloud) et Cloudflare (Web Analytics) pour le site et, pour une démo de mouvement hébergée, la connexion Google, le stockage Cloudflare R2 et 
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Non vérifié : la qualité du mouvement, les contrôles de collision et la qualité des exports, y compris le modèle rédacteur de mouvement de la 3.3 ; le journal des modifications cite lui-même des limites connues, comme un mouvement qui prend des minutes. PromptQuorum n\'a pas exécuté l\'application.
+- Non vérifié : quelle version les installateurs exécutent. Les notes de version de Windows indiquent que l\'installateur lance toujours le CozyClay le plus récent.
+- Non vérifié : la société ou le pays derrière le projet. PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni droit applicable sur les pages d\'accueil, Studio, confidentialité, comparaison et guides de l\'éditeur, ni dans le README, LICENSING.md ou CLA.md (lu le 23 décembre 2026) ; le README m
+- Non vérifié : avis indépendants ou nombre d\'utilisateurs. Les pages tierces que PromptQuorum a lues ([Stork](https://www.stork.ai/fr/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) et une copie du README sur [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay
+- Non vérifié : la raideur du mouvement dans les modèles vidéo. Un [article du blog Stork](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) avertit que nourrir un modèle vidéo d\'une animation 3D rigide peut donner un mouvement raide et robotique, et le README indique que l\
+- Note : les contributeurs signent un CLA qui, selon LICENSING.md et CLA.md, permet au mainteneur de proposer des conditions de licence supplémentaires ; le code reste ouvert sous l\'AGPL.
+- Offre gratuite et payante ; navigateur ; vue 2D de dessus
+- Oui, pour le Studio. CozyClay Studio est gratuit et open source sous AGPL-3.0-or-later, la page d\'accueil de l\'éditeur le qualifie de gratuit et open source, et PromptQuorum n\'a trouvé aucune offre payante du Studio sur les pages de l\'éditeur. Le modèle vidéo IA auquel vous confiez les plans est
+- Téléchargez CozyClay.dmg pour macOS ou CozyClay-Setup.exe pour Windows sur le site de l\'éditeur, lancez npx cozyclay avec Node.js 22.19 ou plus récent et un navigateur Chromium, ou ouvrez le studio web hébergé sur [cozyclay.org/app](https://cozyclay.org/app/). L\'installateur Windows n\'est pas sig
+- Par défaut, il collecte des statistiques d\'usage regroupées via PostHog, que l\'éditeur décrit comme anonymes, avec un identifiant d\'installation aléatoire, et affirme ne jamais collecter le texte des prompts, les noms de fichiers ni le contenu des projets. Le studio web hébergé enregistre en plus
+- Selon le README, Fichier › Exporter donne une référence vidéo IA (un zip avec une vidéo de référence en mosaïque et flou et un prompt avec l\'action de chaque plan), une vidéo de profondeur et un mp4. Avec Alt, un pack d\'images clés, des images de profondeur et de normales, une planche de storyboar
+- AGPL-3.0-or-later, selon LICENSING.md. Les versions modifiées proposées via un réseau doivent fournir leur code source ; demandez à votre service juridique si votre organisation restreint les logiciels AGPL. Les contributeurs signent un CLA qui permet au mainteneur de proposer des conditions de lice
+- La version 3.3.10 est sortie le 14 décembre 2026 et le dernier commit sur main date du 22 décembre 2026 (lu le 23 décembre 2026). Le dépôt a été créé en juillet 2026, et la page de comparaison de l\'éditeur annonce des aspérités.
+- Comment déplacer la caméra dans CozyClay Studio ?
+- Selon la page du Studio de l\'éditeur : clic droit et glisser pour regarder autour, maintenir le bouton droit et appuyer sur W, A, S ou D pour marcher et sur Q ou E pour descendre ou monter la grue, glisser avec le bouton central pour panoramiquer, Alt et glisser pour orbiter autour de la sélection,
+- Quelle différence entre CozyClay Studio et CozyClay Desktop ?
+- Studio est l\'éditeur de previs 3D gratuit et open source qui fonctionne dans un navigateur Chromium et fait l\'objet de cet avis. Selon le README et la page d\'accueil de l\'éditeur, Desktop est une application Mac distincte, avec canevas, agent et vos comptes vidéo IA existants ; elle est en accès
+- Où se trouve le dépôt GitHub de CozyClay, et Cozy Clay est-il le même projet ?
+- Le dépôt est [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) sur GitHub, sous AGPL-3.0, et le README mentionne Doyun Ha. L\'éditeur écrit le nom en un seul mot, CozyClay ; les pages qui l\'écrivent Cozy Clay, comme l\'[article de MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-p
+- Qu\'est-ce qui a changé dans CozyClay 3.0 et 3.3 ?
+- Selon le journal des modifications, la version 3.0.0 (19 octobre 2026) a remplacé le mouvement généré par une spécification de mouvement qu\'un compilateur déterministe calcule image par image, et supprimé l\'ancien moteur de génération de mouvement. La version 3.3.0 (24 novembre 2026) a ajouté l\'e
+- Sur le papier, il couvre beaucoup pour un outil gratuit : une scène 3D, un agent qui transforme une phrase en mouvement, des plans et des rails de caméra, un export de référence vidéo IA, un panneau d\'agent, un serveur MCP et des installateurs macOS et Windows. Le développement est actif, avec la v
+- Les compromis sont réels. Selon l\'éditeur, le projet est jeune, ne fonctionne que dans des navigateurs Chromium et produit volontairement un rendu plat façon argile ; il dépend aussi d\'un modèle vidéo externe pour le résultat final. Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, 
+- [Site de CozyClay](https://cozyclay.org) — Studio et Desktop, options d\'installation, accès anticipé, lu le 23 décembre 2026.
+- [Page CozyClay Studio](https://cozyclay.org/studio/) — commandes de la vue et fonctions du Studio, lu le 23 décembre 2026.
+- [Page de confidentialité de CozyClay](https://cozyclay.org/privacy/) — statistiques, enregistrement de sessions, désactivation, ce qui n\'est pas collecté, démo hébergée, en vigueur depuis le 18 novembre 2026, lu le 23 décembre 2026.
+- [Logiciels de previs comparés](https://cozyclay.org/previs-software/) — comparaison d\'outils de previs par l\'éditeur et limites indiquées, lu le 23 décembre 2026.
+- [Dépôt GitHub de CozyClay](https://github.com/HaD0Yun/CozyClay) — dépôt, licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — démarrage rapide, fonctions, export, accès d\'agent et configuration MCP, lu le 23 décembre 2026.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — versions 3.0.0 à 3.3.10, fonctions supprimées et limites connues, lu le 23 décembre 2026.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later et l\'historique GPL-3.0-or-later antérieur, lu le 23 décembre 2026.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — accord de licence de contributeur, lu le 23 décembre 2026.
+- [Divulgation des statistiques et de la confidentialité](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — liste complète des événements collectés, lu le 23 décembre 2026.
+- [README MCP](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — modes MCP avec et sans éditeur, lu le 23 décembre 2026.
+- [Version v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — dernière version et sa date, lu le 23 décembre 2026.
+- [Version de l\'installateur Windows](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe et la note sur l\'absence de signature, lu le 23 décembre 2026.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, lu le 23 décembre 2026.
+- [Paquet npm](https://www.npmjs.com/package/cozyclay) — dernière version publiée, lu le 23 décembre 2026.
+- [Stork : CozyClay 3.0](https://www.stork.ai/fr/cozyclay-3-0) — page produit d\'un tiers, lu le 23 décembre 2026 ; non traité comme test indépendant.
+- [Blog Stork : The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) — article d\'un tiers sur le mouvement raide des proxys, lu le 23 décembre 2026.
+- [MindStudio : CozyClay, un outil de previz 3D gratuit](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — article d\'un tiers d\'octobre 2026, lu le 23 décembre 2026.
+- CozyClayは、ブラウザのタブで動く無料のオープンソース3Dプリビズスタジオです。シーンを組み、キャラクターにポーズを付け、カメラとカットを設定し、そのショットをAI動画モデル向けに、プロンプト付きの参照動画、深度動画、またはmp4として書き出せます。このレビューは、開発者のサイト、GitHubリポジトリ、リリースページ、プライバシーページを2026年12月23日に読み取った内容に基づいており、対象は無料のStudioで、別アプリのCozyClay Desktopは含みません。PromptQuorumはこのアプリを実際には試していません。
+- **CozyClayは、Chromiumブラウザで動き、AI動画モデル向けにショットを準備する無料のオープンソース（AGPL）3Dプリビズスタジオです。** Claude Codeなどのアシスタント向けにMCPサーバーを備えています。このレビューの対象はStudioで、CozyClay Desktopは含みません。PromptQuorumはテストしていません。
+- AI動画参照（参照動画とプロンプトのzip）、深度動画、mp4を書き出します。Altを押すと、キーフレームパック、深度・法線の静止画、ストーリーボードシート、OTIOカットリストが加わります。
+- 開発者が匿名と説明する利用統計は既定でオンですが、オフにできます。ホスト型のウェブスタジオはマスク済みのセッションリプレイも記録します。
+- AGPL-3.0-or-laterの無料オープンソースです。開発者のホームページはStudioを無料のオープンソースとしており、PromptQuorumは開発者のページでStudioの有料プランを見つけられませんでした。
+- Chromiumブラウザで動きます。macOSには.dmg、Windowsには.exeインストーラーがあり、どのプラットフォームでもNode.js 22.19以降でnpx cozyclayを実行できます。ホスト型のウェブスタジオは[cozyclay.org/app](https://cozyclay.org/app/)で開けます。
+- 開発者が匿名と説明する利用統計は既定でオンです。オフにするにはcclay telemetry offまたはDO_NOT_TRACK=1を使います。ホスト型のウェブスタジオはマスク済みのセッションリプレイも記録します。
+- PromptQuorumはこのアプリをテストしていません。プロジェクトは新しく（リポジトリは2026年7月作成、最新リリース3.3.10は2026年12月14日）、開発者自身の比較ページも粗い部分があることを前提としています。
+- プロジェクトはDoyun（GitHubユーザーHaD0Yun）が開発しており、READMEには「Made by Doyun Ha」とあります。AGPL-3.0-or-laterで公開されています。リリース3.3.10は2026年12月14日に公開され、mainの最新コミットは2026年12月22日だったため、開発は継続中で、放置プロジェクトの警告は該当しません。リポジトリは2026年7月に作成されました。
+- このレビューが扱うのは、このリポジトリにある無料のオープンソースエディタ、CozyClay Studioです。READMEと開発者のホームページは、CozyClay Desktopをキャンバス、エージェント、既存のAI動画アカウントを備えた別のMacアプリと説明しており、ホームページではMac限定で200人のクリエイターに限ったアーリーアクセスとされています。PromptQuorumはそれらのページを読みましたが、Desktopはレビューしていません。
+- 開発者は4段階の流れを説明しています。ステージ：建物、小道具、ライト、キューブ型のキャラクターでセットを組みます。手作業でも、エージェントに頼んでも構いません。モーション：何が起きるかを一文で伝えると、エージェントがそれを動きにし、足が接地したままで手が持っているものから離れないかを確認します。変更履歴によれば、モーションライターモデルが仕様を書き、決定論的エンジンが各フレームを生成します。撮影：ショットをタイムラインに置き、カメラ用のレールを敷くか俳優を追従させ、レンズ越しに確認します。書き出し：ショットを動画モデルに渡します。
+- READMEによると、ファイル › 書き出しで3つのファイルができます。AI動画参照（モザイクとぼかしの参照動画と、各ショットの動作を書いたプロンプトをまとめたzip）、深度動画、mp4です。Altを押すと、キーフレームパック、深度・法線の静止画、ストーリーボードシート、OTIOカットリストが加わります。エージェントによる変更を含め、すべての編集は元に戻す操作1回分です。
+- 変更履歴によると、リリース3.3.0（2026年11月24日）でAI動画参照の書き出し、従来のX Botメッシュに代わるキューブ型の人形、既定のトゥーンルックが加わり、Storyboardプロジェクトは削除されました。READMEは、動画モデルは参照に映るものをそのまま真似するため、硬いキューブ型の人形のポーズも写してしまうと述べており、参照ではこの人形を隠し、カメラ、カット、ブロッキングだけを残します。
+- 開発者のサイトでは、macOS（macOS 12以降、リリースページによれば署名と公証済み）向けにCozyClay.dmg、Windows向けにCozyClay-Setup.exeを提供しています。初回起動時にCozyClayをダウンロードするため、数分かかることがあります。Windows版インストーラーはコード署名されていないため、「Windows によってPCが保護されました」と表示されます。「詳細情報」を選び、「実行」を押してください。リリースページによれば、現在のユーザー向けにインストールされ、専用のNode.jsを同梱しています。スタジオはブラウザでローカルアドレスに開きます（npx
+- [ホスト型ウェブスタジオ](https://cozyclay.org/app/)
+- READMEはLinuxではnpx経由の方法を説明しており、開発者のインストール画面にはNode.jsとnpxを使うLinuxタブがあります。Linux用インストーラーは記載がありません。ホスト型ウェブスタジオは開発者のサイト上のオンライン版で、プライバシーページによればマスク済みのセッションリプレイを記録します（「プライバシーとデータの流れ」を参照）。
+- 建物、小道具、ライト、キューブ型のキャラクターでセットを組みます。手作業でも、エージェントに頼んでも構いません。
+- 何が起きるかを一文で伝えると、READMEによればエージェントがそれを動きにし、足が接地したままで手が持っているものから離れないかを確認します。変更履歴によれば、モーションライターモデルが仕様を書き、決定論的エンジンが各フレームを生成します。
+- ショットをタイムラインに置き、カメラ用のレールを敷くか俳優を追従させ、レンズ越しに各ショットのフレーミングを確認します。
+- AI動画参照（モザイクとぼかしの参照動画と各ショットの動作を書いたプロンプトのzip）、深度動画、mp4を書き出します。Altを押すと、キーフレームパック、深度・法線の静止画、ストーリーボードシート、OTIOカットリストが加わります。
+- Studioページによるビューポート操作：右ドラッグで見回し、右ボタンを押しながらW・A・S・Dで移動、Q・Eでクレーンの下げ・上げ、中ボタンドラッグでパン、Altドラッグで選択物の周りを周回、スクロールでドリー、W・E・Rで移動・回転・拡縮ツール、Fで選択物にフレームを合わせます。
+- プライバシーページ（2026年11月18日施行）によれば、サイトはPostHog（US Cloud）とCloudflare Web Analyticsを使い、Cookieは使わず、Do-Not-Trackを尊重します。ホスト型のウェブスタジオ（/app/）は、マスク済みの匿名セッションリプレイを記録します。3Dビューポートを低いフレームレートで取り込んだ画面で、入力欄とエージェントとの会話はマスクされ、コンソールやネットワークの内容は記録されません。ランディングページとnpmパッケージはリプレイを一切記録しません。npmパッケージはランダムなインストール識別子をローカルの状態ファイルに保存し、
+- エージェントとモデルの機能は、接続したプロバイダーの利用条件のもとで、リクエストをそのプロバイダーに送ります。プライバシーページは、サイトについてはPostHog（US Cloud）とCloudflare（Web Analytics）を挙げ、ホスト型のモーションデモについてはGoogleサインイン、Cloudflare R2の保存領域、Cloudflare Turnstileを挙げています。デモはプロンプトと生成結果を最長30日間保持し、同ページによれば現在は一般公開されていません。PromptQuorumは、開発者のページとREADMEで会社名、住所、準拠法を見つけられませんでした（2026
+- 未確認：モーションの品質、衝突チェック、書き出しの品質（3.3のモーションライターを含む）。変更履歴自体が、モーションに数分かかるなどの既知の制限を挙げています。PromptQuorumはアプリを実行していません。
+- 未確認：インストーラーが実行するバージョン。Windowsのリリースノートは、インストーラーが常に最新のCozyClayを起動すると述べています。
+- 未確認：プロジェクトの背後にある会社や国。PromptQuorumは、開発者のホーム、Studio、プライバシー、比較、ガイドの各ページ、README、LICENSING.md、CLA.mdで会社名、住所、準拠法を見つけられませんでした（2026年12月23日に読み取り）。READMEには「Made by Doyun Ha」とあります。
+- 未確認：独立したレビューやユーザー数。PromptQuorumが読んだ第三者のページ（[Stork](https://www.stork.ai/ja/cozyclay-3-0)、[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)、[ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)にあるREADMEの写し）は、リリース3.3.0より前のものか開発者の資料の繰り返しのため、現行バージョンの独立したテストとは数えませんでした。開発者自身の比較ページも独
+- 未確認：動画モデルでの動きの硬さ。[Storkのブログ記事](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos)は、硬い3Dプロキシのアニメーションを動画モデルに入れると硬くロボットのような動きになりうると警告しており、READMEは3.3の参照書き出しがそのために人形を隠すと述べています。PromptQuorumはどちらの主張もテストしていません。
+- 注記：コントリビューターはCLAに署名します。LICENSING.mdとCLA.mdによれば、これによりメンテナーは追加のライセンス条件を提示できますが、コードはAGPLのもとで公開されたままです。
+- 無料枠と有料プラン、ブラウザ、2D俯瞰ブロッキング
+- はい、Studioについては無料です。CozyClay StudioはAGPL-3.0-or-laterの無料オープンソースで、開発者のホームページも無料のオープンソースとしており、PromptQuorumは開発者のページでStudioの有料プランを見つけられませんでした。ショットを渡すAI動画モデルは別で、生成ごとに料金がかかる場合があり、エージェントパネルにはモデルプロバイダーのアカウントまたはキーが必要で、CozyClay Desktopは別の製品です。
+- 開発者のサイトからmacOS用のCozyClay.dmgまたはWindows用のCozyClay-Setup.exeをダウンロードするか、Node.js 22.19以降とChromiumブラウザでnpx cozyclayを実行するか、ホスト型のウェブスタジオ[cozyclay.org/app](https://cozyclay.org/app/)を開きます。Windows版インストーラーはコード署名がなく、Windowsが警告を表示します。
+- 既定では、PostHogを通じて、開発者が匿名と説明する区分化された利用統計を、ランダムなインストール識別子とともに収集し、プロンプトのテキスト、ファイル名、プロジェクトの内容は収集しないとしています。ホスト型のウェブスタジオはマスク済みのセッションリプレイも記録します。npmパッケージの統計はcclay telemetry offまたはDO_NOT_TRACK=1でオフにできます。
+- READMEによると、ファイル › 書き出しでAI動画参照（モザイクとぼかしの参照動画と各ショットの動作を書いたプロンプトのzip）、深度動画、mp4ができます。Altを押すと、キーフレームパック、深度・法線の静止画、ストーリーボードシート、OTIOカットリストが加わります。Storyboardプロジェクトはリリース3.3.0で削除されました。
+- LICENSING.mdによればAGPL-3.0-or-laterです。ネットワーク経由で提供する改変版はソースを提供する必要があるため、組織がAGPLソフトウェアを制限している場合は法務部門に確認してください。コントリビューターはCLAに署名し、これによりメンテナーは追加のライセンス条件を提示できます。
+- リリース3.3.10は2026年12月14日に公開され、mainの最新コミットは2026年12月22日でした（2026年12月23日に読み取り）。リポジトリは2026年7月に作成されており、開発者の比較ページも粗い部分があることを前提としています。
+- CozyClay Studioでカメラはどう動かしますか？
+- 開発者のStudioページによれば、右ドラッグで見回し、右ボタンを押しながらW・A・S・Dで移動、Q・Eでクレーンの下げ・上げ、中ボタンドラッグでパン、Altドラッグで選択物の周りを周回、スクロールでドリー、Fで選択物にフレームを合わせます。W・E・Rで移動・回転・拡縮ツールを切り替え、Ctrl/Cmd+Zで元に戻します。
+- CozyClay StudioとCozyClay Desktopの違いは何ですか？
+- Studioは、Chromiumブラウザで動く無料のオープンソース3Dプリビズエディタで、このレビューの対象です。READMEと開発者のホームページによれば、Desktopはキャンバス、エージェント、既存のAI動画アカウントを備えた別のMacアプリで、200人のクリエイターに限ったアーリーアクセスで、Windows版は予定されています。PromptQuorumはDesktopをレビューしていません。
+- CozyClayのGitHubリポジトリはどこですか？Cozy Clayは同じプロジェクトですか？
+- リポジトリはGitHubの[HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay)で、AGPL-3.0、READMEにはDoyun Haの名があります。開発者は名称を1語のCozyClayと書いていますが、[MindStudioの記事](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)のようにCozy Clayと書くページも、同じツールを説明しています。[github.com/NomaDamas/CozyClay](https://github.com/NomaDa
+- CozyClay 3.0と3.3では何が変わりましたか？
+- 変更履歴によると、リリース3.0.0（2026年10月19日）は、生成されたモーションを、決定論的コンパイラがフレームごとに計算するモーション仕様に置き換え、従来のモーション生成バックエンドを削除しました。リリース3.3.0（2026年11月24日）は、AI動画参照の書き出し、決定論的エンジンを持つモーションライターモデル、X Botメッシュに代わるキューブ型の人形、既定のトゥーンルックを加え、Storyboardプロジェクトを削除しました。最新リリースは3.3.10（2026年12月14日）です。
+- 無料のツールとしては資料上かなり多くをカバーしています。3Dステージ、一文を動きにするエージェント、ショットとカメラレール、AI動画参照の書き出し、エージェントパネル、MCPサーバー、macOSとWindows用インストーラーです。開発は活発で、2026年12月14日にリリース3.3.10、2026年12月22日にコミットがありました。
+- トレードオフは現実的です。開発者によれば、プロジェクトは新しく、Chromiumブラウザでしか動かず、出力は意図的に平坦なクレイ調で、最終結果は外部の動画モデルにも依存します。開発者が匿名と説明する統計は既定でオンで、ホスト型のウェブスタジオはマスク済みのセッションリプレイを記録し、PromptQuorumは背後にある会社や国を見つけられませんでした。PromptQuorumはアプリをテストしていないため、小さなシーンで試し、頼る前に動画モデルでの書き出し結果を確認してください。
+- [CozyClayウェブサイト](https://cozyclay.org) — StudioとDesktop、インストール方法、アーリーアクセス、2026年12月23日に読み取り。
+- [CozyClay Studioページ](https://cozyclay.org/studio/) — ビューポート操作とStudioの機能、2026年12月23日に読み取り。
+- [CozyClayプライバシーページ](https://cozyclay.org/privacy/) — 統計、セッションリプレイ、オプトアウト、収集しないもの、ホスト型デモ、2026年11月18日施行、2026年12月23日に読み取り。
+- [プリビズソフトの比較](https://cozyclay.org/previs-software/) — 開発者によるプリビズツールの比較と明記された制限、2026年12月23日に読み取り。
+- [CozyClay GitHubリポジトリ](https://github.com/HaD0Yun/CozyClay) — リポジトリ、ライセンス、作成日、最新コミット、2026年12月23日に読み取り。
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — クイックスタート、機能、書き出し、エージェントの入口、MCP設定、2026年12月23日に読み取り。
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — リリース3.0.0から3.3.10、削除された機能、既知の制限、2026年12月23日に読み取り。
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-laterと以前のGPL-3.0-or-laterの経緯、2026年12月23日に読み取り。
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — コントリビューターライセンス契約、2026年12月23日に読み取り。
+- [統計とプライバシーの開示](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — 収集されるイベントの全一覧、2026年12月23日に読み取り。
+- [MCP README](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — エディタありとなしのMCPモード、2026年12月23日に読み取り。
+- [リリースv3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — 最新リリースとその日付、2026年12月23日に読み取り。
+- [Windowsインストーラーのリリース](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exeとコード署名なしの注記、2026年12月23日に読み取り。
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg、2026年12月23日に読み取り。
+- [npmパッケージ](https://www.npmjs.com/package/cozyclay) — 最新の公開バージョン、2026年12月23日に読み取り。
+- [Stork：CozyClay 3.0](https://www.stork.ai/ja/cozyclay-3-0) — 第三者の製品ページ、2026年12月23日に読み取り。独立したテストとは扱っていません。
+- [Storkブログ：The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos) — 硬いプロキシの動きに関する第三者の記事、2026年12月23日に読み取り。
+- [MindStudio：CozyClay、無料の3Dプリビズツール](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — 2026年10月の第三者の記事、2026年12月23日に読み取り。
+- O CozyClay é um estúdio de previs 3D gratuito e de código aberto que roda em uma aba do navegador. Você bloqueia uma cena, posiciona personagens, ajusta a câmera e os cortes e exporta o plano para um modelo de vídeo com IA como vídeo de referência com prompt, vídeo de profundidade ou mp4. Esta análi
+- **O CozyClay é um estúdio de previs 3D gratuito e de código aberto (AGPL) que roda em um navegador Chromium e prepara planos para modelos de vídeo com IA.** Tem servidor MCP. Esta análise trata do Studio, não do Desktop, e a PromptQuorum não o testou.
+- Exporta uma referência de vídeo com IA (um zip com vídeo de referência e prompt), um vídeo de profundidade e um mp4; com Alt entram um pacote de quadros-chave, imagens de profundidade e de normais, uma folha de storyboard e uma lista de cortes OTIO.
+- As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão e podem ser desativadas; o estúdio web hospedado também grava sessões mascaradas.
+- O que a PromptQuorum não conseguiu verificar
+- Gratuito e de código aberto sob AGPL-3.0-or-later; a página inicial do desenvolvedor chama o Studio de gratuito e de código aberto, e a PromptQuorum não encontrou nenhum plano pago do Studio nas páginas do desenvolvedor.
+- Roda em um navegador Chromium. O macOS tem um .dmg, o Windows um instalador .exe, todas as plataformas podem executar npx cozyclay com Node.js 22.19 ou mais recente, e há um estúdio web hospedado em [cozyclay.org/app](https://cozyclay.org/app/).
+- As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão; para desativar, use cclay telemetry off ou DO_NOT_TRACK=1. O estúdio web hospedado também grava sessões mascaradas.
+- A PromptQuorum não testou o app. O projeto é jovem (repositório criado em julho de 2026, versão mais recente 3.3.10 em 14 de dezembro de 2026) e a própria página de comparação do desenvolvedor avisa que há arestas.
+- O projeto é feito por Doyun (usuário do GitHub HaD0Yun); o README traz «Made by Doyun Ha». Ele é publicado sob AGPL-3.0-or-later. A versão 3.3.10 saiu em 14 de dezembro de 2026 e o último commit na main é de 22 de dezembro de 2026; portanto, o desenvolvimento continua e nenhum aviso de projeto aband
+- Esta análise trata do CozyClay Studio, o editor gratuito e de código aberto deste repositório. O README e a página inicial do desenvolvedor descrevem o CozyClay Desktop como um app de Mac separado, com canvas, agente e suas contas existentes de vídeo com IA; a página inicial o apresenta como acesso 
+- O desenvolvedor descreve um fluxo de quatro etapas. Palco: montar o cenário com prédios, objetos, luzes e atores em forma de cubo, à mão ou pedindo ao agente. Movimento: dizer em uma frase o que acontece; o agente transforma isso em movimento e confere se os pés ficam apoiados e as mãos ficam no que
+- Segundo o README, Arquivo › Exportar gera três arquivos: uma referência de vídeo com IA (um zip com um vídeo de referência em mosaico e desfoque e um prompt com a ação de cada plano), um vídeo de profundidade e um mp4. Com Alt entram um pacote de quadros-chave, imagens de profundidade e de normais, 
+- Segundo o changelog, a versão 3.3.0 (24 de novembro de 2026) trouxe a exportação de referência de vídeo com IA, uma figura em cubo no lugar da antiga malha X Bot e o visual toon como padrão, e removeu os projetos Storyboard. O README diz que um modelo de vídeo copia tudo o que a referência mostra, i
+- O site do desenvolvedor oferece CozyClay.dmg para macOS (macOS 12 ou mais recente; segundo a página da versão, assinado e notarizado) e CozyClay-Setup.exe para Windows. A primeira inicialização baixa o CozyClay e pode levar alguns minutos. O instalador do Windows não é assinado, então o Windows most
+- [Estúdio web hospedado](https://cozyclay.org/app/)
+- Abrir o estúdio em uma aba, sem instalar
+- O README documenta o caminho npx para Linux, e a caixa de instalação do desenvolvedor tem uma aba de Linux com Node.js e npx; nenhum instalador para Linux é listado. O estúdio web hospedado é a cópia online do estúdio no site do desenvolvedor; segundo a página de privacidade, ele grava sessões masca
+- Montar o cenário com prédios, objetos, luzes e atores em forma de cubo, à mão ou pedindo ao agente.
+- Dizer em uma frase o que acontece; segundo o README, o agente transforma isso em movimento e confere se os pés ficam apoiados e as mãos ficam no que seguram. Segundo o changelog, um modelo redator de movimento escreve a especificação e um motor determinístico gera cada quadro.
+- Colocar planos na linha do tempo, estender um trilho para a câmera ou seguir um ator e olhar pela lente para enquadrar cada plano.
+- Exportar uma referência de vídeo com IA (um zip com um vídeo de referência em mosaico e desfoque e um prompt com a ação de cada plano), um vídeo de profundidade e um mp4; com Alt entram um pacote de quadros-chave, imagens de profundidade e de normais, uma folha de storyboard e uma lista de cortes OT
+- Controles da viewport segundo a página do Studio: arrastar com o botão direito para olhar ao redor, botão direito mais W, A, S, D para andar e Q ou E para descer ou subir a grua, arrastar com o botão do meio para deslocar, Alt e arrastar para orbitar a seleção, rolar para o dolly, W, E e R para as f
+- Segundo a página de privacidade (em vigor desde 18 de novembro de 2026), o site usa PostHog (US Cloud) e Cloudflare Web Analytics, sem cookies, e respeita o Do-Not-Track. O estúdio web hospedado (/app/) grava sessões anônimas mascaradas: a tela com a viewport 3D amostrada em baixa taxa de quadros, c
+- Os recursos de agente e de modelo enviam suas solicitações ao provedor que você conectar, sob os termos desse provedor. A página de privacidade cita PostHog (US Cloud) e Cloudflare (Web Analytics) para o site e, para uma demo de movimento hospedada, o login do Google, o armazenamento Cloudflare R2 e
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: qualidade do movimento, verificações de colisão e qualidade das exportações, incluindo o modelo redator de movimento da 3.3; o próprio changelog lista limites conhecidos, como um movimento levar minutos. A PromptQuorum não executou o app.
+- Não verificado: qual versão os instaladores executam. As notas de versão do Windows dizem que o instalador sempre inicia o CozyClay mais recente.
+- Não verificado: a empresa ou o país por trás do projeto. A PromptQuorum não encontrou nome de empresa, endereço nem legislação aplicável nas páginas inicial, do Studio, de privacidade, de comparação e de guias do desenvolvedor, nem no README, no LICENSING.md ou no CLA.md (lido em 23 de dezembro de 2
+- Não verificado: análises independentes ou números de usuários. As páginas de terceiros que a PromptQuorum leu ([Stork](https://www.stork.ai/pt/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) e uma cópia do README em [ai-tldr.dev](https://ai-tldr.dev/tools/c
+- Não verificado: quão rígido fica o movimento em modelos de vídeo. Um [post do blog da Stork](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) avisa que alimentar um modelo de vídeo com animação 3D rígida pode dar movimento duro e robótico, e o README diz que a exportação d
+- Nota: quem contribui assina um CLA que, segundo o LICENSING.md e o CLA.md, permite ao mantenedor oferecer condições de licença adicionais; o código continua aberto sob a AGPL.
+- Plano gratuito e pagos; navegador; vista 2D de cima
+- Sim, para o Studio. O CozyClay Studio é gratuito e de código aberto sob AGPL-3.0-or-later, a página inicial do desenvolvedor o chama de gratuito e de código aberto, e a PromptQuorum não encontrou nenhum plano pago do Studio nas páginas do desenvolvedor. O modelo de vídeo com IA a que você entrega os
+- Baixe CozyClay.dmg para macOS ou CozyClay-Setup.exe para Windows no site do desenvolvedor, execute npx cozyclay com Node.js 22.19 ou mais recente e um navegador Chromium, ou abra o estúdio web hospedado em [cozyclay.org/app](https://cozyclay.org/app/). O instalador do Windows não é assinado, então o
+- Por padrão, coleta estatísticas de uso agrupadas via PostHog, que o desenvolvedor descreve como anônimas, com um identificador de instalação aleatório, e afirma que nunca coleta texto de prompts, nomes de arquivos nem conteúdo de projetos. O estúdio web hospedado também grava sessões mascaradas. Voc
+- Segundo o README, Arquivo › Exportar gera uma referência de vídeo com IA (um zip com um vídeo de referência em mosaico e desfoque e um prompt com a ação de cada plano), um vídeo de profundidade e um mp4. Com Alt entram um pacote de quadros-chave, imagens de profundidade e de normais, uma folha de st
+- AGPL-3.0-or-later, conforme o LICENSING.md. Versões modificadas oferecidas por uma rede precisam fornecer o código-fonte; consulte seu jurídico se sua organização restringe software AGPL. Quem contribui assina um CLA que permite ao mantenedor oferecer condições de licença adicionais.
+- A versão 3.3.10 saiu em 14 de dezembro de 2026 e o último commit na main é de 22 de dezembro de 2026 (lido em 23 de dezembro de 2026). O repositório foi criado em julho de 2026, e a página de comparação do desenvolvedor avisa que pode haver arestas.
+- Como movo a câmera no CozyClay Studio?
+- Segundo a página do Studio do desenvolvedor: arraste com o botão direito para olhar ao redor, segure o botão direito e use W, A, S ou D para andar e Q ou E para descer ou subir a grua, arraste com o botão do meio para deslocar, Alt e arrastar para orbitar a seleção, role para o dolly e F para enquad
+- Qual é a diferença entre o CozyClay Studio e o CozyClay Desktop?
+- O Studio é o editor de previs 3D gratuito e de código aberto que roda em um navegador Chromium e é o tema desta análise. Segundo o README e a página inicial do desenvolvedor, o Desktop é um app de Mac separado, com canvas, agente e suas contas existentes de vídeo com IA; está em acesso antecipado, l
+- Onde fica o repositório do CozyClay no GitHub, e Cozy Clay é o mesmo projeto?
+- O repositório é [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) no GitHub, sob AGPL-3.0, e o README cita Doyun Ha. O desenvolvedor escreve o nome em uma palavra só, CozyClay; páginas que escrevem Cozy Clay, como o [artigo da MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz
+- O que mudou no CozyClay 3.0 e 3.3?
+- Segundo o changelog, a versão 3.0.0 (19 de outubro de 2026) trocou o movimento gerado por uma especificação de movimento que um compilador determinístico calcula quadro a quadro, e removeu o antigo backend de geração de movimento. A versão 3.3.0 (24 de novembro de 2026) trouxe a exportação de referê
+- No papel, ele cobre muito para uma ferramenta gratuita: um palco 3D, um agente que transforma uma frase em movimento, planos e trilhos de câmera, uma exportação de referência de vídeo com IA, um painel de agente, um servidor MCP e instaladores para macOS e Windows. O desenvolvimento é ativo, com a v
+- As contrapartidas são reais. Segundo o desenvolvedor, o projeto é jovem, só roda em navegadores Chromium e produz de propósito uma saída plana estilo argila; além disso, depende de um modelo de vídeo externo para o resultado final. As estatísticas de uso, que o desenvolvedor descreve como anônimas, 
+- [Site do CozyClay](https://cozyclay.org) — Studio e Desktop, opções de instalação, acesso antecipado, lido em 23 de dezembro de 2026.
+- [Página do CozyClay Studio](https://cozyclay.org/studio/) — controles da viewport e recursos do Studio, lido em 23 de dezembro de 2026.
+- [Página de privacidade do CozyClay](https://cozyclay.org/privacy/) — estatísticas, gravação de sessões, desativação, dados não coletados, demo hospedada, em vigor desde 18 de novembro de 2026, lido em 23 de dezembro de 2026.
+- [Software de previs comparado](https://cozyclay.org/previs-software/) — comparação de ferramentas de previs pelo desenvolvedor e limites declarados, lido em 23 de dezembro de 2026.
+- [Repositório do CozyClay no GitHub](https://github.com/HaD0Yun/CozyClay) — repositório, licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — início rápido, recursos, exportação, acessos de agente e configuração MCP, lido em 23 de dezembro de 2026.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — versões 3.0.0 a 3.3.10, recursos removidos e limites conhecidos, lido em 23 de dezembro de 2026.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later e o histórico anterior GPL-3.0-or-later, lido em 23 de dezembro de 2026.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — acordo de licença de contribuidores, lido em 23 de dezembro de 2026.
+- [Divulgação de estatísticas e privacidade](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — lista completa de eventos coletados, lido em 23 de dezembro de 2026.
+- [README do MCP](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — modos MCP com e sem editor, lido em 23 de dezembro de 2026.
+- [Versão v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — versão mais recente e sua data, lido em 23 de dezembro de 2026.
+- [Versão do instalador do Windows](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe e a nota sobre a falta de assinatura, lido em 23 de dezembro de 2026.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, lido em 23 de dezembro de 2026.
+- [Pacote npm](https://www.npmjs.com/package/cozyclay) — última versão publicada, lido em 23 de dezembro de 2026.
+- [Stork: CozyClay 3.0](https://www.stork.ai/pt/cozyclay-3-0) — página de produto de terceiros, lido em 23 de dezembro de 2026; não tratado como teste independente.
+- [Blog da Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) — artigo de terceiros sobre movimento rígido de proxies, lido em 23 de dezembro de 2026.
+- [MindStudio: CozyClay, uma ferramenta de previz 3D gratuita](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — artigo de terceiros de outubro de 2026, lido em 23 de dezembro de 2026.
+- CozyClay 是一款在浏览器标签页中运行的免费开源 3D 预演（previs）工作室。你可以布置场景、摆放角色姿势、设置镜头和剪辑点，再把镜头导出给 AI 视频模型，形式为带提示词的参考视频、深度视频或 mp4。本解读基于开发者网站、GitHub 仓库、发布页面和隐私页面，读取于 2026年12月23日，内容针对免费的 Studio，不包括另一款应用 CozyClay Desktop。PromptQuorum 没有亲自上手测试这款应用。
+- **CozyClay 是一款免费开源（AGPL）的 3D 预演工作室，在 Chromium 浏览器中运行，为 AI 视频模型准备镜头。** 它带有面向 Claude Code 等助手的 MCP 服务器。本解读针对 Studio，不包括 CozyClay Desktop，PromptQuorum 也没有测试过它。
+- 可导出 AI 视频参考（含参考视频和提示词的 zip）、深度视频和 mp4；按住 Alt 还会加上关键帧包、深度与法线静态图、分镜表和 OTIO 剪辑列表。
+- 开发者称为匿名的使用统计默认开启，可以关闭；托管的网页版工作室还会录制经过遮罩的会话回放。
+- 免费开源，采用 AGPL-3.0-or-later；开发者主页称 Studio 免费开源，PromptQuorum 在开发者页面上没有找到 Studio 的付费方案。
+- 在 Chromium 浏览器中运行。macOS 有 .dmg，Windows 有 .exe 安装包，所有平台都可在 Node.js 22.19 或更高版本下运行 npx cozyclay，另有托管的网页版工作室，地址是 [cozyclay.org/app](https://cozyclay.org/app/)。
+- 开发者称为匿名的使用统计默认开启；可用 cclay telemetry off 或 DO_NOT_TRACK=1 关闭。托管的网页版工作室还会录制经过遮罩的会话回放。
+- PromptQuorum 没有测试过这款应用。项目较新（仓库创建于 2026年7月，最新版本 3.3.10 发布于 2026年12月14日），开发者自己的对比页面也提醒会有不够完善之处。
+- 该项目由 Doyun（GitHub 用户 HaD0Yun）开发，README 署名“Made by Doyun Ha”，采用 AGPL-3.0-or-later 发布。3.3.10 版发布于 2026年12月14日，main 分支最近一次提交在 2026年12月22日，因此开发仍在进行，不适用项目停更警告。仓库创建于 2026年7月。
+- 本解读针对 CozyClay Studio，即该仓库中免费开源的编辑器。README 和开发者主页把 CozyClay Desktop 描述为另一款 Mac 应用，带画布、智能体和你已有的 AI 视频账号；主页将其列为仅限 Mac、限 200 名创作者的抢先体验。PromptQuorum 读过这些页面，但不评测 Desktop。
+- 开发者描述了四个步骤。布景：用建筑、道具、灯光和立方体人偶演员搭建场景，可以亲手搭，也可以让智能体来做。动作：用一句话说明发生了什么，智能体把它变成动作，并检查脚是否落地、手是否留在所握之物上；据更新日志，由动作撰写模型编写规格，确定性引擎生成每一帧。拍摄：把镜头放到时间线上，为摄像机铺设轨道或跟随某个演员，并通过镜头取景。导出：把镜头交给视频模型。
+- 据 README，文件 › 导出会生成三个文件：AI 视频参考（一个 zip，内含马赛克加模糊的参考视频，以及写明每个镜头动作的提示词）、深度视频和 mp4。按住 Alt 还会加上关键帧包、深度与法线静态图、分镜表和 OTIO 剪辑列表。每次编辑，包括智能体所做的每项更改，都是一步撤销。
+- 据更新日志，3.3.0 版（2026年11月24日）新增了 AI 视频参考导出，用立方体人偶取代了此前的 X Bot 网格，并把 toon 外观设为默认，同时移除了 Storyboard 项目。README 称视频模型会照搬参考中看到的一切，包括僵硬的立方体人偶姿势，因此参考导出会隐藏人偶，只保留摄像机、剪辑点和调度。
+- 开发者网站提供适用于 macOS（macOS 12 或更高版本，据发布页面已签名并经过公证）的 CozyClay.dmg 和适用于 Windows 的 CozyClay-Setup.exe。首次启动会下载 CozyClay，可能需要几分钟。Windows 安装包没有代码签名，因此 Windows 会显示“Windows 已保护你的电脑”，请选择“更多信息”，再选择“仍要运行”；据其发布页面，它为当前用户安装，并自带 Node.js。工作室会在浏览器中以本地地址打开（npx 方式为 127.0.0.1:5180/app/）。仅当你信任下载来源时才运行安装包；PromptQuorum 没有扫描或运
+- [托管网页版工作室](https://cozyclay.org/app/)
+- README 记载了 Linux 上的 npx 方式，开发者的安装对话框也有使用 Node.js 和 npx 的 Linux 标签页；没有列出 Linux 安装包。托管网页版工作室是开发者网站上的在线版本；据隐私页面，它会录制经过遮罩的会话回放（见“隐私与数据流向”）。
+- 用建筑、道具、灯光和立方体人偶演员搭建场景，可以亲手搭，也可以让智能体来做。
+- 用一句话说明发生了什么；据 README，智能体会把它变成动作，并检查脚是否落地、手是否留在所握之物上。据更新日志，由动作撰写模型编写规格，确定性引擎生成每一帧。
+- 把镜头放到时间线上，为摄像机铺设轨道或跟随某个演员，并通过镜头取景。
+- 导出 AI 视频参考（内含马赛克加模糊的参考视频和写明每个镜头动作的提示词的 zip）、深度视频和 mp4；按住 Alt 还会加上关键帧包、深度与法线静态图、分镜表和 OTIO 剪辑列表。
+- 据 Studio 页面，视口操作如下：右键拖动环顾四周，按住右键加 W、A、S、D 行走，加 Q 或 E 降低或升高摇臂，中键拖动平移，Alt 加拖动围绕所选对象旋转，滚轮推拉，W、E、R 切换移动、旋转和缩放工具，F 键对准所选对象取景。
+- 据隐私页面（2026年11月18日起生效），网站使用 PostHog（US Cloud）和 Cloudflare Web Analytics，没有 Cookie，并尊重 Do-Not-Track。托管的网页版工作室（/app/）会录制经过遮罩的匿名会话回放：画面中的 3D 视口以较低帧率采样，输入框和与智能体的对话被遮罩，不记录控制台和网络内容。落地页和 npm 包从不录制回放。npm 包会在本地状态文件中保存一个随机安装标识符，并发送分桶事件，如首次启动、会话时长和操作次数。据该页面，不收集提示词文本、素材名和文件名、项目内容及本地路径；对发给智能体的提示词，只有长度区间和相对上一条提示词的
+- 智能体和模型功能会按你所连接提供商的条款，把请求发送给该提供商。隐私页面列出：网站使用 PostHog（US Cloud）和 Cloudflare（Web Analytics）；托管动作演示使用 Google 登录、Cloudflare R2 存储和 Cloudflare Turnstile，演示会把你的提示词和生成结果保存最长 30 天，页面称该演示目前不对公众开放。PromptQuorum 在开发者页面和 README 中没有找到公司名称、地址或适用法律（读取于 2026年12月23日）。
+- 未核实：动作质量、碰撞检查和导出质量，包括 3.3 的动作撰写模型；更新日志本身列出了已知限制，例如一次动作需要几分钟。PromptQuorum 没有运行这款应用。
+- 未核实：安装包运行的是哪个版本。Windows 发布说明称安装包总是启动最新的 CozyClay。
+- 未核实：项目背后的公司或国家。PromptQuorum 在开发者的主页、Studio、隐私、对比和指南页面，以及 README、LICENSING.md 和 CLA.md 中都没有找到公司名称、地址或适用法律（读取于 2026年12月23日）；README 署名“Made by Doyun Ha”。
+- 未核实：独立评测或用户数量。PromptQuorum 读过的第三方页面（[Stork](https://www.stork.ai/en/cozyclay-3-0)、[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)，以及 [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/) 上的 README 副本）要么早于 3.3.0 版，要么重复开发者的资料，因此都不算对当前版本的独立测试；开发者自己的对比页面也不被视为独立来源。
+- 未核实：视频模型中动作有多僵硬。[Stork 的博客文章](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos)提醒，把僵硬的 3D 代理动画直接喂给视频模型，可能得到僵硬、机器人般的动作；README 称 3.3 的参考导出正是为此隐藏人偶。PromptQuorum 没有测试这两种说法。
+- 说明：贡献者需签署 CLA，据 LICENSING.md 和 CLA.md，它允许维护者提供额外的许可条款；代码仍以 AGPL 开源。
+- 是，指 Studio。CozyClay Studio 免费开源，采用 AGPL-3.0-or-later，开发者主页称其免费开源，PromptQuorum 在开发者页面上没有找到 Studio 的付费方案。你把镜头交给的 AI 视频模型是另外的，可能按次收费；智能体面板需要模型提供商的账号或密钥；CozyClay Desktop 是另一款产品。
+- 从开发者网站下载 macOS 版 CozyClay.dmg 或 Windows 版 CozyClay-Setup.exe，或在 Node.js 22.19 或更高版本和 Chromium 浏览器下运行 npx cozyclay，也可以打开托管的网页版工作室 [cozyclay.org/app](https://cozyclay.org/app/)。Windows 安装包没有代码签名，因此 Windows 会显示警告。
+- 默认通过 PostHog 收集分桶的使用统计（开发者称其为匿名），并使用随机安装标识符；称从不收集提示词文本、文件名或项目内容。托管的网页版工作室还会录制经过遮罩的会话回放。npm 包的统计可用 cclay telemetry off 或 DO_NOT_TRACK=1 关闭。
+- 据 README，文件 › 导出会生成 AI 视频参考（一个 zip，内含马赛克加模糊的参考视频，以及写明每个镜头动作的提示词）、深度视频和 mp4。按住 Alt 还会加上关键帧包、深度与法线静态图、分镜表和 OTIO 剪辑列表。Storyboard 项目已在 3.3.0 版中移除。
+- 据 LICENSING.md，为 AGPL-3.0-or-later。通过网络提供的修改版本必须提供其源代码；如果你所在的组织限制使用 AGPL 软件，请咨询法务。贡献者需签署 CLA，它允许维护者提供额外的许可条款。
+- 3.3.10 版于 2026年12月14日发布，main 分支最近一次提交在 2026年12月22日（读取于 2026年12月23日）。仓库创建于 2026年7月，开发者的对比页面也提示可能存在不完善之处。
+- 在 CozyClay Studio 里怎么移动摄像机？
+- 据开发者的 Studio 页面：右键拖动环顾四周，按住右键并按 W、A、S、D 行走，按 Q 或 E 降低或升高摇臂，中键拖动平移，Alt 加拖动围绕所选对象旋转，滚轮推拉，F 键对准所选对象取景。W、E、R 在移动、旋转和缩放工具之间切换，Ctrl 或 Cmd 加 Z 撤销。
+- CozyClay Studio 和 CozyClay Desktop 有什么区别？
+- Studio 是在 Chromium 浏览器中运行的免费开源 3D 预演编辑器，也是本解读的对象。据 README 和开发者主页，Desktop 是另一款 Mac 应用，带画布、智能体和你已有的 AI 视频账号；它处于抢先体验阶段，限 200 名创作者，Windows 版在计划中。PromptQuorum 没有评测 Desktop。
+- CozyClay 的 GitHub 仓库在哪里？Cozy Clay 是同一个项目吗？
+- 仓库是 GitHub 上的 [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay)，采用 AGPL-3.0，README 署名 Doyun Ha。开发者把名称写成一个词 CozyClay；把它写成 Cozy Clay 的页面，例如 [MindStudio 的文章](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)，介绍的是同一个工具。地址 [github.com/NomaDamas/CozyClay](https://github.com/NomaDamas/Co
+- CozyClay 3.0 和 3.3 有什么变化？
+- 据更新日志，3.0.0 版（2026年10月19日）把生成式动作换成了由确定性编译器逐帧计算的动作规格，并移除了此前的动作生成后端。3.3.0 版（2026年11月24日）新增了 AI 视频参考导出、带确定性引擎的动作撰写模型，用立方体人偶取代 X Bot 网格，并把 toon 外观设为默认，同时移除了 Storyboard 项目。最新版本是 3.3.10（2026年12月14日）。
+- 就资料而言，作为免费工具它涵盖很多：3D 舞台、能把一句话变成动作的智能体、镜头与摄影轨、AI 视频参考导出、智能体面板、MCP 服务器，以及 macOS 和 Windows 安装包。开发活跃，3.3.10 版发布于 2026年12月14日，并在 2026年12月22日有提交。
+- 代价也很实际。据开发者称，项目较新，只能在 Chromium 浏览器中运行，输出有意采用平面的黏土风格；最终结果还依赖外部视频模型。开发者称为匿名的统计默认开启，托管的网页版工作室会录制经过遮罩的会话回放，PromptQuorum 也没有找到背后的公司或国家。PromptQuorum 没有测试过这款应用，请先用小场景试用，并在你的视频模型中检查导出效果，再决定是否依赖它。
+- [CozyClay 网站](https://cozyclay.org) — Studio 与 Desktop、安装方式、抢先体验，读取于 2026年12月23日。
+- [CozyClay Studio 页面](https://cozyclay.org/studio/) — 视口操作和 Studio 功能，读取于 2026年12月23日。
+- [CozyClay 隐私页面](https://cozyclay.org/privacy/) — 统计、会话回放、退出方式、不收集的内容、托管演示，2026年11月18日起生效，读取于 2026年12月23日。
+- [预演软件对比](https://cozyclay.org/previs-software/) — 开发者对预演工具的对比及其所述局限，读取于 2026年12月23日。
+- [CozyClay GitHub 仓库](https://github.com/HaD0Yun/CozyClay) — 仓库、许可证、创建日期和最近提交，读取于 2026年12月23日。
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — 快速开始、功能、导出、智能体接入和 MCP 配置，读取于 2026年12月23日。
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — 3.0.0 至 3.3.10 版、已移除的功能和已知限制，读取于 2026年12月23日。
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later 以及此前 GPL-3.0-or-later 的历史，读取于 2026年12月23日。
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — 贡献者许可协议，读取于 2026年12月23日。
+- [统计与隐私披露](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — 所收集事件的完整列表，读取于 2026年12月23日。
+- [MCP README](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — 有编辑器和无编辑器两种 MCP 模式，读取于 2026年12月23日。
+- [发布版 v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — 最新版本及其日期，读取于 2026年12月23日。
+- [Windows 安装包发布页](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe 及未签名说明，读取于 2026年12月23日。
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg，读取于 2026年12月23日。
+- [npm 包](https://www.npmjs.com/package/cozyclay) — 最新发布版本，读取于 2026年12月23日。
+- [Stork：CozyClay 3.0](https://www.stork.ai/en/cozyclay-3-0) — 第三方产品页面，读取于 2026年12月23日；不视为独立测试。
+- [Stork 博客：The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — 第三方关于代理动作僵硬的文章，读取于 2026年12月23日。
+- [MindStudio：CozyClay，免费的 3D 预演工具](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — 2026年10月的第三方文章，读取于 2026年12月23日。
+- CozyClay استوديو مجاني ومفتوح المصدر للمعاينة المسبقة (previs) ثلاثية الأبعاد يعمل في تبويب المتصفح. ترتّب المشهد وتضع الشخصيات في أوضاعها وتحدد الكاميرا والقطعات، ثم تصدّر اللقطة لنموذج فيديو بالذكاء الاصطناعي كفيديو مرجعي مع prompt أو كفيديو عمق أو كملف mp4. تستند هذه المراجعة إلى موقع المطوّر ومس
+- **CozyClay استوديو مجاني ومفتوح المصدر (AGPL) للمعاينة المسبقة ثلاثية الأبعاد يعمل في متصفح Chromium ويجهّز اللقطات لنماذج فيديو الذكاء الاصطناعي.** ويتضمن خادم MCP لمساعدين مثل Claude Code. تتناول هذه المراجعة Studio لا CozyClay Desktop، ولم تختبره PromptQuorum.
+- يصدّر مرجع فيديو بالذكاء الاصطناعي (ملف zip فيه فيديو مرجعي وprompt) وفيديو عمق وملف mp4؛ وبالضغط على Alt تُضاف حزمة إطارات مفتاحية وصور ثابتة للعمق والمتجهات العمودية وورقة ستوريبورد وقائمة قطع OTIO.
+- إحصاءات الاستخدام التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا ويمكن إيقافها؛ ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات مقنّعة.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- مجاني ومفتوح المصدر بترخيص AGPL-3.0-or-later؛ تصف الصفحة الرئيسية للمطوّر Studio بأنه مجاني ومفتوح المصدر، ولم تجد PromptQuorum خطة مدفوعة لـ Studio في صفحات المطوّر.
+- يعمل في متصفح Chromium. يتوفر ملف .dmg لنظام macOS ومثبّت .exe لنظام Windows، ويمكن تشغيل npx cozyclay على كل المنصات مع Node.js 22.19 أو أحدث، كما يوجد استوديو ويب مستضاف على [cozyclay.org/app](https://cozyclay.org/app/).
+- إحصاءات الاستخدام التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا؛ ويمكن إيقافها بالأمر cclay telemetry off أو DO_NOT_TRACK=1. ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات مقنّعة.
+- لم تختبر PromptQuorum التطبيق. المشروع حديث (أُنشئ المستودع في يوليو 2026 وأحدث إصدار 3.3.10 في 14 ديسمبر 2026) وصفحة المقارنة الخاصة بالمطوّر تنبّه هي نفسها إلى وجود جوانب غير مصقولة.
+- يطوّر المشروع Doyun (مستخدم GitHub باسم HaD0Yun) ويذكر README «Made by Doyun Ha»، ويُنشر بترخيص AGPL-3.0-or-later. صدر الإصدار 3.3.10 في 14 ديسمبر 2026 وكان آخر commit على main في 22 ديسمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المهجور. أُنشئ المستودع في يوليو 2026.
+- تغطي هذه المراجعة CozyClay Studio، المحرّر المجاني المفتوح المصدر في هذا المستودع. يصف README والصفحة الرئيسية للمطوّر تطبيق CozyClay Desktop بأنه تطبيق Mac منفصل بلوحة عمل ووكيل وحساباتك الحالية لفيديو الذكاء الاصطناعي؛ وتدرجه الصفحة الرئيسية كوصول مبكر لنظام Mac فقط ومحدود بـ 200 صانع محتوى. قرأت 
+- يصف المطوّر مسارًا من أربع خطوات. المسرح: بناء الديكور من مبانٍ وأدوات وإضاءة وممثلين على شكل مكعبات، يدويًا أو بطلب من الوكيل. الحركة: تقول بجملة ما يحدث فيحوّله الوكيل إلى حركة ويتحقق من بقاء القدمين على الأرض وبقاء اليدين على ما تمسكان به؛ وبحسب سجل التغييرات يكتب نموذج كاتب الحركة المواصفة ويولّ
+- بحسب README، يعطي الأمر ملف › تصدير ثلاثة ملفات: مرجع فيديو بالذكاء الاصطناعي (ملف zip فيه فيديو مرجعي بالفسيفساء والضبابية وprompt بحركة كل لقطة) وفيديو عمق وملف mp4. وبالضغط على Alt تُضاف حزمة إطارات مفتاحية وصور ثابتة للعمق والمتجهات العمودية وورقة ستوريبورد وقائمة قطع OTIO. كل تعديل، بما فيه كل 
+- بحسب سجل التغييرات، أضاف الإصدار 3.3.0 (24 نوفمبر 2026) تصدير مرجع فيديو بالذكاء الاصطناعي ودمية مكعبة بدل شبكة X Bot السابقة ومظهر toon افتراضيًا، وأزال مشاريع Storyboard. ويقول README إن نموذج الفيديو ينسخ كل ما يعرضه المرجع بما فيه أوضاع الدمية المكعبة المتصلبة، لذا يخفي المرجع الدمية ويبقي الكام
+- يقدّم موقع المطوّر CozyClay.dmg لنظام macOS (macOS 12 أو أحدث، وهو موقّع وموثّق بحسب صفحة الإصدار) وCozyClay-Setup.exe لنظام Windows. يقوم أول تشغيل بتنزيل CozyClay وقد يستغرق بضع دقائق. مثبّت Windows غير موقّع رقميًا، لذلك يعرض Windows رسالة «قام Windows بحماية جهاز الكمبيوتر»؛ اختر «مزيد من المعلو
+- [استوديو الويب المستضاف](https://cozyclay.org/app/)
+- افتح الاستوديو في تبويب دون تثبيت
+- يوثّق README طريقة npx لنظام Linux، ولنافذة التثبيت لدى المطوّر تبويب Linux يستخدم Node.js وnpx؛ ولا يُذكر مثبّت لنظام Linux. استوديو الويب المستضاف هو النسخة الإلكترونية من الاستوديو على موقع المطوّر؛ وبحسب صفحة الخصوصية يسجّل إعادات جلسات مقنّعة (انظر الخصوصية وتدفق البيانات).
+- بناء الديكور من مبانٍ وأدوات وإضاءة وممثلين على شكل مكعبات، يدويًا أو بطلب من الوكيل.
+- تقول بجملة ما يحدث؛ وبحسب README يحوّله الوكيل إلى حركة ويتحقق من بقاء القدمين على الأرض وبقاء اليدين على ما تمسكان به. وبحسب سجل التغييرات يكتب نموذج كاتب الحركة المواصفة ويولّد محرّك حتمي كل إطار.
+- وضع اللقطات على الخط الزمني ومدّ سكة للكاميرا أو تتبّع ممثل والنظر عبر العدسة لتأطير كل لقطة.
+- تصدير مرجع فيديو بالذكاء الاصطناعي (ملف zip فيه فيديو مرجعي بالفسيفساء والضبابية وprompt بحركة كل لقطة) وفيديو عمق وملف mp4؛ وبالضغط على Alt تُضاف حزمة إطارات مفتاحية وصور ثابتة للعمق والمتجهات العمودية وورقة ستوريبورد وقائمة قطع OTIO.
+- عناصر التحكم في منفذ العرض بحسب صفحة Studio: السحب بالزر الأيمن للنظر حولك، والزر الأيمن مع W وA وS وD للمشي ومع Q أو E لخفض الرافعة أو رفعها، والسحب بالزر الأوسط للتحريك الجانبي، وAlt مع السحب للدوران حول المحدد، والتمرير للتقريب والتبعيد (dolly)، وW وE وR لأدوات النقل والتدوير والتحجيم، وF لتأطير 
+- بحسب صفحة الخصوصية (سارية منذ 18 نوفمبر 2026) يستخدم الموقع PostHog (US Cloud) وCloudflare Web Analytics، دون ملفات تعريف ارتباط، ويحترم Do-Not-Track. ويسجّل استوديو الويب المستضاف (/app/) إعادات جلسات مجهولة ومقنّعة: الشاشة مع منفذ العرض ثلاثي الأبعاد بمعدل إطارات منخفض، مع إخفاء المدخلات ومحادثة ا
+- ترسل ميزات الوكيل والنماذج طلباتك إلى المزوّد الذي تربطه، وفق شروط ذلك المزوّد. تذكر صفحة الخصوصية PostHog (US Cloud) وCloudflare (Web Analytics) للموقع، وللعرض التجريبي المستضاف للحركة تسجيل دخول Google وتخزين Cloudflare R2 وCloudflare Turnstile؛ ويحتفظ العرض بالـ prompt والنتيجة حتى 30 يومًا، وتقو
+- ما لم تتمكن PromptQuorum من التحقق منه
+- لم يُتحقق منه: جودة الحركة وفحوص التصادم وجودة التصدير، بما فيها نموذج كاتب الحركة في 3.3؛ ويذكر سجل التغييرات نفسه حدودًا معروفة، منها أن الحركة الواحدة تستغرق دقائق. لم تشغّل PromptQuorum التطبيق.
+- لم يُتحقق منه: أي نماذج فيديو تتبع اللقطات المصدّرة جيدًا. يعرض موقع المطوّر أمثلة بـ Seedance 2.5 ويقول إن التصديرات مصمّمة لـ Seedance وKling وVeo؛ ولم تجد PromptQuorum اختبارًا مستقلًا.
+- لم يُتحقق منه: أي إصدار تشغّله المثبّتات. تقول ملاحظات إصدار Windows إن المثبّت يشغّل دائمًا أحدث CozyClay.
+- لم يُتحقق منه: الشركة أو البلد وراء المشروع. لم تجد PromptQuorum اسم شركة ولا عنوانًا ولا قانونًا واجب التطبيق في الصفحة الرئيسية للمطوّر وصفحات Studio والخصوصية والمقارنة والأدلة، ولا في README وLICENSING.md وCLA.md (قُرئ في 23 ديسمبر 2026)؛ ويذكر README «Made by Doyun Ha».
+- لم يُتحقق منه: مراجعات مستقلة أو أعداد المستخدمين. الصفحات الخارجية التي قرأتها PromptQuorum ([Stork](https://www.stork.ai/en/cozyclay-3-0) و[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) ونسخة من README على [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) سابقة للإصد
+- لم يُتحقق منه: مدى تصلّب الحركة في نماذج الفيديو. تحذّر [مقالة في مدونة Stork](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) من أن تغذية نماذج الفيديو بحركة ثلاثية الأبعاد صلبة قد تعطي حركة متصلبة تشبه الروبوت، ويقول README إن تصدير المرجع في 3.3 يخفي الدمية لهذا السبب. لم
+- ملاحظة: يوقّع المساهمون اتفاقية CLA تتيح للمشرف، بحسب LICENSING.md وCLA.md، تقديم شروط ترخيص إضافية؛ ويبقى الكود مفتوحًا بترخيص AGPL.
+- طبقة مجانية وخطط مدفوعة؛ متصفح؛ تخطيط علوي ثنائي الأبعاد
+- نعم، بالنسبة إلى Studio. CozyClay Studio مجاني ومفتوح المصدر بترخيص AGPL-3.0-or-later، وتصفه الصفحة الرئيسية للمطوّر بأنه مجاني ومفتوح المصدر، ولم تجد PromptQuorum خطة مدفوعة لـ Studio في صفحات المطوّر. أما نموذج فيديو الذكاء الاصطناعي الذي تسلّمه اللقطات فمنفصل وقد يتقاضى رسومًا لكل توليد، وتحتاج ل
+- نزّل CozyClay.dmg لنظام macOS أو CozyClay-Setup.exe لنظام Windows من موقع المطوّر، أو شغّل npx cozyclay مع Node.js 22.19 أو أحدث ومتصفح Chromium، أو افتح استوديو الويب المستضاف على [cozyclay.org/app](https://cozyclay.org/app/). مثبّت Windows غير موقّع رقميًا، لذلك يعرض Windows تحذيرًا.
+- يجمع افتراضيًا إحصاءات استخدام مجمّعة في فئات عبر PostHog يصفها المطوّر بأنها مجهولة، مع معرّف تثبيت عشوائي، ويقول إنه لا يجمع أبدًا نصوص الـ prompt ولا أسماء الملفات ولا محتوى المشاريع. ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات مقنّعة. يمكنك إيقاف إحصاءات حزمة npm عبر cclay telemetry off أو 
+- بحسب README، يعطي الأمر ملف › تصدير مرجع فيديو بالذكاء الاصطناعي (ملف zip فيه فيديو مرجعي بالفسيفساء والضبابية وprompt بحركة كل لقطة) وفيديو عمق وملف mp4. وبالضغط على Alt تُضاف حزمة إطارات مفتاحية وصور ثابتة للعمق والمتجهات العمودية وورقة ستوريبورد وقائمة قطع OTIO. أُزيلت مشاريع Storyboard في الإصدا
+- AGPL-3.0-or-later بحسب ملف LICENSING.md. يجب أن توفّر النسخ المعدّلة المقدَّمة عبر الشبكة شيفرتها المصدرية؛ استشر فريقك القانوني إذا كانت مؤسستك تقيّد برامج AGPL. يوقّع المساهمون اتفاقية CLA تتيح للمشرف تقديم شروط ترخيص إضافية.
+- صدر الإصدار 3.3.10 في 14 ديسمبر 2026 وكان آخر commit على main في 22 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). أُنشئ المستودع في يوليو 2026، وتنبّه صفحة المقارنة لدى المطوّر إلى وجود جوانب غير مصقولة.
+- كيف أحرّك الكاميرا في CozyClay Studio؟
+- بحسب صفحة Studio لدى المطوّر: اسحب بالزر الأيمن للنظر حولك، واضغط الزر الأيمن مع W أو A أو S أو D للمشي ومع Q أو E لخفض الرافعة أو رفعها، واسحب بالزر الأوسط للتحريك الجانبي، واستخدم Alt مع السحب للدوران حول المحدد، ومرّر العجلة للتقريب والتبعيد (dolly)، واضغط F لتأطير المحدد. تبدّل W وE وR بين أدوات
+- ما الفرق بين CozyClay Studio وCozyClay Desktop؟
+- Studio هو محرّر المعاينة المسبقة ثلاثية الأبعاد المجاني والمفتوح المصدر الذي يعمل في متصفح Chromium وهو موضوع هذه المراجعة. وبحسب README والصفحة الرئيسية للمطوّر، Desktop تطبيق Mac منفصل بلوحة عمل ووكيل وحساباتك الحالية لفيديو الذكاء الاصطناعي؛ وهو في وصول مبكر محدود بـ 200 صانع محتوى، مع نسخة Windo
+- أين مستودع CozyClay على GitHub، وهل Cozy Clay هو المشروع نفسه؟
+- المستودع هو [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay) على GitHub بترخيص AGPL-3.0، ويذكر README اسم Doyun Ha. يكتب المطوّر الاسم كلمة واحدة CozyClay؛ والصفحات التي تكتبه Cozy Clay، مثل [مقالة MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)، تصف الأداة نفسها. و
+- ما الذي تغيّر في CozyClay 3.0 و3.3؟
+- بحسب سجل التغييرات، استبدل الإصدار 3.0.0 (19 أكتوبر 2026) الحركة المولَّدة بمواصفة حركة يحسبها مترجم حتمي إطارًا بإطار، وأزال الواجهة الخلفية السابقة لتوليد الحركة. وأضاف الإصدار 3.3.0 (24 نوفمبر 2026) تصدير مرجع فيديو بالذكاء الاصطناعي ونموذج كاتب حركة مع محرّك حتمي ودمية مكعبة بدل شبكة X Bot ومظهر
+- على الورق يغطي الكثير لأداة مجانية: مسرحًا ثلاثي الأبعاد ووكيلًا يحوّل جملة إلى حركة ولقطات وسكك كاميرا وتصدير مرجع فيديو بالذكاء الاصطناعي ولوحة وكيل وخادم MCP ومثبّتات لنظامي macOS وWindows. التطوير نشط، مع الإصدار 3.3.10 في 14 ديسمبر 2026 وcommit في 22 ديسمبر 2026.
+- المقايضات حقيقية. بحسب المطوّر، المشروع حديث، ويعمل فقط في متصفحات Chromium، وينتج عمدًا مخرجات مسطّحة بنمط الطين؛ كما يعتمد على نموذج فيديو خارجي للنتيجة النهائية. الإحصاءات التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا، ويسجّل استوديو الويب المستضاف إعادات جلسات مقنّعة، ولم تجد PromptQuorum شرك
+- [موقع CozyClay](https://cozyclay.org) — Studio وDesktop وخيارات التثبيت والوصول المبكر، قُرئ في 23 ديسمبر 2026.
+- [صفحة CozyClay Studio](https://cozyclay.org/studio/) — عناصر التحكم في منفذ العرض وميزات Studio، قُرئ في 23 ديسمبر 2026.
+- [صفحة خصوصية CozyClay](https://cozyclay.org/privacy/) — الإحصاءات وإعادات الجلسات والانسحاب وما لا يُجمع والعرض التجريبي المستضاف، سارية منذ 18 نوفمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [مقارنة برامج المعاينة المسبقة](https://cozyclay.org/previs-software/) — مقارنة المطوّر لأدوات المعاينة المسبقة والحدود التي ذكرها، قُرئ في 23 ديسمبر 2026.
+- [مستودع CozyClay على GitHub](https://github.com/HaD0Yun/CozyClay) — المستودع والترخيص وتاريخ الإنشاء وآخر commit، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — البدء السريع والميزات والتصدير ومنافذ الوكيل وإعداد MCP، قُرئ في 23 ديسمبر 2026.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — الإصدارات 3.0.0 إلى 3.3.10 والميزات المزالة والحدود المعروفة، قُرئ في 23 ديسمبر 2026.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later وتاريخ GPL-3.0-or-later السابق، قُرئ في 23 ديسمبر 2026.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — اتفاقية ترخيص المساهمين، قُرئ في 23 ديسمبر 2026.
+- [الإفصاح عن الإحصاءات والخصوصية](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — القائمة الكاملة للأحداث المجمّعة، قُرئ في 23 ديسمبر 2026.
+- [README الخاص بـ MCP](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — وضعا MCP مع المحرّر ودونه، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — أحدث إصدار وتاريخه، قُرئ في 23 ديسمبر 2026.
+- [إصدار مثبّت Windows](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe وملاحظة عدم التوقيع الرقمي، قُرئ في 23 ديسمبر 2026.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg، قُرئ في 23 ديسمبر 2026.
+- [حزمة npm](https://www.npmjs.com/package/cozyclay) — آخر إصدار منشور، قُرئ في 23 ديسمبر 2026.
+- [Stork: CozyClay 3.0](https://www.stork.ai/en/cozyclay-3-0) — صفحة منتج من طرف ثالث، قُرئ في 23 ديسمبر 2026؛ لم تُعامل كاختبار مستقل.
+- [مدونة Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — مقالة من طرف ثالث عن حركة الدمى الوسيطة (proxy) المتصلبة، قُرئ في 23 ديسمبر 2026.
+- [MindStudio: CozyClay، أداة معاينة مسبقة ثلاثية الأبعاد مجانية](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — مقالة من طرف ثالث من أكتوبر 2026، قُرئ في 23 ديسمبر 2026.
+- CozyClay는 브라우저 탭에서 실행되는 무료 오픈소스 3D 프리비즈(previs) 스튜디오입니다. 장면을 배치하고, 캐릭터에 포즈를 주고, 카메라와 컷을 설정한 뒤, 그 샷을 AI 영상 모델용으로 프롬프트가 있는 참조 영상, 깊이 영상, 또는 mp4로 내보낼 수 있습니다. 이 리뷰는 개발자 웹사이트, GitHub 저장소, 릴리스 페이지, 개인정보 페이지를 2026년 12월 23일에 읽은 내용을 바탕으로 하며, 무료 Studio를 다루고 별도 앱인 CozyClay Desktop은 다루지 않습니다. PromptQuorum은 이 앱을
+- **CozyClay는 Chromium 브라우저에서 실행되며 AI 영상 모델용 샷을 준비해 주는 무료 오픈소스(AGPL) 3D 프리비즈 스튜디오입니다.** Claude Code 같은 어시스턴트를 위한 MCP 서버가 있습니다. 이 리뷰는 Studio를 다루며 CozyClay Desktop은 다루지 않고, PromptQuorum은 테스트하지 않았습니다.
+- AI 영상 참조(참조 영상과 프롬프트가 든 zip), 깊이 영상, mp4를 내보냅니다. Alt를 누르면 키프레임 팩, 깊이·노멀 정지 이미지, 스토리보드 시트, OTIO 컷 리스트가 추가됩니다.
+- 개발자가 익명이라고 설명하는 사용 통계는 기본으로 켜져 있으며 끌 수 있습니다. 호스팅되는 웹 스튜디오는 마스킹된 세션 리플레이도 기록합니다.
+- AGPL-3.0-or-later 무료 오픈소스이며, 개발자 홈페이지는 Studio를 무료 오픈소스로 소개하고 PromptQuorum은 개발자 페이지에서 Studio의 유료 요금제를 찾지 못했습니다.
+- Chromium 브라우저에서 실행됩니다. macOS는 .dmg, Windows는 .exe 설치 프로그램이 있고, 모든 플랫폼에서 Node.js 22.19 이상으로 npx cozyclay를 실행할 수 있으며, 호스팅되는 웹 스튜디오는 [cozyclay.org/app](https://cozyclay.org/app/)에서 열 수 있습니다.
+- 개발자가 익명이라고 설명하는 사용 통계는 기본으로 켜져 있으며 cclay telemetry off 또는 DO_NOT_TRACK=1로 끌 수 있습니다. 호스팅되는 웹 스튜디오는 마스킹된 세션 리플레이도 기록합니다.
+- PromptQuorum은 이 앱을 테스트하지 않았습니다. 프로젝트는 새롭고(저장소는 2026년 7월 생성, 최신 릴리스 3.3.10은 2026년 12월 14일) 개발자의 비교 페이지도 거친 부분이 있을 수 있다고 안내합니다.
+- 이 프로젝트는 Doyun(GitHub 사용자 HaD0Yun)이 만들었고 README에는 "Made by Doyun Ha"라고 적혀 있으며 AGPL-3.0-or-later로 공개되어 있습니다. 릴리스 3.3.10은 2026년 12월 14일에 나왔고 main의 마지막 커밋은 2026년 12월 22일이므로 개발이 계속되고 있으며 방치된 프로젝트 경고는 해당되지 않습니다. 저장소는 2026년 7월에 생성되었습니다.
+- 이 리뷰는 이 저장소의 무료 오픈소스 에디터인 CozyClay Studio를 다룹니다. README와 개발자 홈페이지는 CozyClay Desktop을 캔버스, 에이전트, 기존 AI 영상 계정을 갖춘 별도의 Mac 앱으로 설명하며, 홈페이지는 이를 Mac 전용이고 200명의 크리에이터로 제한된 얼리 액세스로 안내합니다. PromptQuorum은 해당 페이지를 읽었지만 Desktop은 리뷰하지 않습니다.
+- 개발자는 4단계 흐름을 설명합니다. 스테이지: 건물, 소품, 조명, 큐브 형태의 배우로 세트를 만듭니다. 직접 만들어도 되고 에이전트에게 맡겨도 됩니다. 모션: 무슨 일이 일어나는지 한 문장으로 말하면 에이전트가 이를 움직임으로 만들고 발이 땅에 붙어 있는지, 손이 쥔 물체에서 떨어지지 않는지 확인합니다. 변경 로그에 따르면 모션 작성 모델이 사양을 쓰고 결정론적 엔진이 모든 프레임을 만듭니다. 촬영: 샷을 타임라인에 올리고, 카메라가 타고 갈 레일을 깔거나 배우를 따라가게 하고, 렌즈를 통해 확인합니다. 내보내기: 샷을 영상 모델
+- README에 따르면 파일 › 내보내기는 세 개의 파일을 만듭니다. AI 영상 참조(모자이크와 블러가 적용된 참조 영상과 각 샷의 동작이 담긴 프롬프트가 든 zip), 깊이 영상, mp4입니다. Alt를 누르면 키프레임 팩, 깊이·노멀 정지 이미지, 스토리보드 시트, OTIO 컷 리스트가 추가됩니다. 에이전트가 하는 변경을 포함해 모든 편집은 실행 취소 한 단계입니다.
+- 변경 로그에 따르면 릴리스 3.3.0(2026년 11월 24일)에서 AI 영상 참조 내보내기가 추가되었고, 이전의 X Bot 메시 대신 큐브 인형이 쓰이며 툰 룩이 기본이 되었고, Storyboard 프로젝트는 삭제되었습니다. README는 영상 모델이 참조에 보이는 것을 그대로 따라 하므로 뻣뻣한 큐브 인형 포즈도 따라 한다고 설명하며, 그래서 참조는 인형을 숨기고 카메라, 컷, 블로킹만 남깁니다.
+- 개발자 사이트는 macOS(macOS 12 이상, 릴리스 페이지에 따르면 서명 및 공증됨)용 CozyClay.dmg와 Windows용 CozyClay-Setup.exe를 제공합니다. 처음 실행하면 CozyClay를 내려받으며 몇 분 걸릴 수 있습니다. Windows 설치 프로그램은 코드 서명이 되어 있지 않아 Windows가 "Windows의 PC 보호"를 표시합니다. "추가 정보"를 선택한 다음 "실행"을 누르십시오. 릴리스 페이지에 따르면 현재 사용자용으로 설치되며 자체 Node.js를 포함합니다. 스튜디오는 브라우저에서 로컬 
+- [호스팅 웹 스튜디오](https://cozyclay.org/app/)
+- README는 Linux에서 npx 방식을 설명하며, 개발자의 설치 대화상자에는 Node.js와 npx를 쓰는 Linux 탭이 있습니다. Linux 설치 프로그램은 나와 있지 않습니다. 호스팅 웹 스튜디오는 개발자 사이트의 온라인 사본이며, 개인정보 페이지에 따르면 마스킹된 세션 리플레이를 기록합니다(개인정보 보호와 데이터 흐름 참조).
+- 건물, 소품, 조명, 큐브 형태의 배우로 세트를 만듭니다. 직접 만들어도 되고 에이전트에게 맡겨도 됩니다.
+- 무슨 일이 일어나는지 한 문장으로 말하면 README에 따라 에이전트가 이를 움직임으로 만들고 발이 땅에 붙어 있는지, 손이 쥔 물체에서 떨어지지 않는지 확인합니다. 변경 로그에 따르면 모션 작성 모델이 사양을 쓰고 결정론적 엔진이 모든 프레임을 만듭니다.
+- 샷을 타임라인에 올리고, 카메라가 타고 갈 레일을 깔거나 배우를 따라가게 하고, 렌즈를 통해 각 샷의 구도를 잡습니다.
+- AI 영상 참조(모자이크와 블러가 적용된 참조 영상과 각 샷의 동작이 담긴 프롬프트가 든 zip), 깊이 영상, mp4를 내보냅니다. Alt를 누르면 키프레임 팩, 깊이·노멀 정지 이미지, 스토리보드 시트, OTIO 컷 리스트가 추가됩니다.
+- Studio 페이지에 따른 뷰포트 조작: 오른쪽 버튼 드래그로 둘러보기, 오른쪽 버튼을 누른 채 W, A, S, D로 이동하고 Q 또는 E로 크레인 하강·상승, 가운데 버튼 드래그로 이동(팬), Alt 드래그로 선택 대상 주위 회전, 스크롤로 달리, W, E, R로 이동·회전·크기 도구, F로 선택 대상에 맞춰 보기.
+- 개인정보 페이지(2026년 11월 18일 시행)에 따르면 웹사이트는 PostHog(US Cloud)와 Cloudflare Web Analytics를 사용하며 쿠키는 없고 Do-Not-Track을 존중합니다. 호스팅 웹 스튜디오(/app/)는 마스킹된 익명 세션 리플레이를 기록합니다. 3D 뷰포트를 낮은 프레임 속도로 샘플링한 화면이며, 입력란과 에이전트와의 대화는 마스킹되고 콘솔과 네트워크 내용은 기록하지 않습니다. 랜딩 페이지와 npm 패키지는 리플레이를 기록하지 않습니다. npm 패키지는 무작위 설치 식별자를 로컬 상태 파일에 
+- 에이전트와 모델 기능은 연결한 제공자의 약관에 따라 요청을 그 제공자에게 보냅니다. 개인정보 페이지는 웹사이트에 대해 PostHog(US Cloud)와 Cloudflare(Web Analytics)를, 호스팅 모션 데모에 대해 Google 로그인, Cloudflare R2 저장소, Cloudflare Turnstile을 명시합니다. 데모는 프롬프트와 생성 결과를 최대 30일 보관하며, 해당 페이지에 따르면 현재 일반에 공개되어 있지 않습니다. PromptQuorum은 개발자 페이지와 README에서 회사 이름, 주소, 준거법을 찾지
+- 확인하지 못함: 모션 품질, 충돌 검사, 내보내기 품질(3.3의 모션 작성 모델 포함). 변경 로그 자체가 모션 하나에 몇 분이 걸린다는 등 알려진 한계를 적고 있습니다. PromptQuorum은 앱을 실행하지 않았습니다.
+- 확인하지 못함: 설치 프로그램이 실행하는 버전. Windows 릴리스 노트는 설치 프로그램이 항상 최신 CozyClay를 시작한다고 적고 있습니다.
+- 확인하지 못함: 프로젝트 뒤의 회사나 국가. PromptQuorum은 개발자의 홈, Studio, 개인정보, 비교, 가이드 페이지와 README, LICENSING.md, CLA.md에서 회사 이름, 주소, 준거법을 찾지 못했습니다(2026년 12월 23일에 읽음). README에는 "Made by Doyun Ha"라고 적혀 있습니다.
+- 확인하지 못함: 독립적인 리뷰나 사용자 수. PromptQuorum이 읽은 제3자 페이지([Stork](https://www.stork.ai/ko/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/), [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)의 README 사본)는 릴리스 3.3.0 이전이거나 개발자 자료를 되풀이하므로 현재 버전의 독립적인 테스트로 보지 않았고, 개발자 본인
+- 확인하지 못함: 영상 모델에서 움직임이 얼마나 뻣뻣해 보이는지. [Stork 블로그 글](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos)은 뻣뻣한 3D 프록시 애니메이션을 영상 모델에 넣으면 뻣뻣하고 로봇 같은 움직임이 나올 수 있다고 경고하며, README는 3.3의 참조 내보내기가 그 때문에 인형을 숨긴다고 설명합니다. PromptQuorum은 두 주장 모두 테스트하지 않았습니다.
+- 참고: 기여자는 CLA에 서명하며, LICENSING.md와 CLA.md에 따르면 이를 통해 메인테이너가 추가 라이선스 조건을 제공할 수 있습니다. 코드는 계속 AGPL로 공개됩니다.
+- 무료 등급과 유료 요금제, 브라우저, 2D 조감 배치
+- 예, Studio는 무료입니다. CozyClay Studio는 AGPL-3.0-or-later 무료 오픈소스이며 개발자 홈페이지도 무료 오픈소스로 소개하고, PromptQuorum은 개발자 페이지에서 Studio의 유료 요금제를 찾지 못했습니다. 샷을 넘기는 AI 영상 모델은 별개이며 생성마다 요금이 부과될 수 있고, 에이전트 패널에는 모델 제공자의 계정이나 키가 필요하며, CozyClay Desktop은 별도 제품입니다.
+- 개발자 사이트에서 macOS용 CozyClay.dmg 또는 Windows용 CozyClay-Setup.exe를 내려받거나, Node.js 22.19 이상과 Chromium 브라우저에서 npx cozyclay를 실행하거나, 호스팅 웹 스튜디오 [cozyclay.org/app](https://cozyclay.org/app/)을 엽니다. Windows 설치 프로그램은 코드 서명이 없어 Windows가 경고를 표시합니다.
+- 기본으로 PostHog를 통해 무작위 설치 식별자와 함께 개발자가 익명이라고 설명하는 구간화된 사용 통계를 수집하며, 프롬프트 텍스트, 파일 이름, 프로젝트 내용은 수집하지 않는다고 밝힙니다. 호스팅 웹 스튜디오는 마스킹된 세션 리플레이도 기록합니다. npm 패키지의 통계는 cclay telemetry off 또는 DO_NOT_TRACK=1로 끌 수 있습니다.
+- README에 따르면 파일 › 내보내기는 AI 영상 참조(모자이크와 블러가 적용된 참조 영상과 각 샷의 동작이 담긴 프롬프트가 든 zip), 깊이 영상, mp4를 만듭니다. Alt를 누르면 키프레임 팩, 깊이·노멀 정지 이미지, 스토리보드 시트, OTIO 컷 리스트가 추가됩니다. Storyboard 프로젝트는 릴리스 3.3.0에서 삭제되었습니다.
+- LICENSING.md에 따르면 AGPL-3.0-or-later입니다. 네트워크로 제공되는 수정본은 소스 코드를 공개해야 하므로, 조직에서 AGPL 소프트웨어를 제한한다면 법무팀에 문의하십시오. 기여자는 메인테이너가 추가 라이선스 조건을 제공할 수 있게 하는 CLA에 서명합니다.
+- 릴리스 3.3.10은 2026년 12월 14일에 나왔고 main의 마지막 커밋은 2026년 12월 22일입니다(2026년 12월 23일에 읽음). 저장소는 2026년 7월에 만들어졌으며, 개발자의 비교 페이지도 다듬어지지 않은 부분이 있을 수 있다고 안내합니다.
+- CozyClay Studio에서 카메라는 어떻게 움직입니까?
+- 개발자의 Studio 페이지에 따르면 오른쪽 버튼 드래그로 둘러보고, 오른쪽 버튼을 누른 채 W, A, S, D로 이동하고 Q 또는 E로 크레인을 내리거나 올리며, 가운데 버튼 드래그로 팬, Alt 드래그로 선택 대상 주위를 회전, 스크롤로 달리, F로 선택 대상에 맞춰 봅니다. W, E, R은 이동·회전·크기 도구를 전환하고 Ctrl 또는 Cmd+Z는 실행 취소입니다.
+- CozyClay Studio와 CozyClay Desktop은 무엇이 다릅니까?
+- Studio는 Chromium 브라우저에서 실행되는 무료 오픈소스 3D 프리비즈 에디터이며 이 리뷰의 대상입니다. README와 개발자 홈페이지에 따르면 Desktop은 캔버스, 에이전트, 기존 AI 영상 계정을 갖춘 별도의 Mac 앱이며, 200명의 크리에이터로 제한된 얼리 액세스이고 Windows는 예정되어 있습니다. PromptQuorum은 Desktop을 리뷰하지 않았습니다.
+- CozyClay의 GitHub 저장소는 어디이고, Cozy Clay는 같은 프로젝트입니까?
+- 저장소는 GitHub의 [HaD0Yun/CozyClay](https://github.com/HaD0Yun/CozyClay)이며 AGPL-3.0이고 README에는 Doyun Ha가 적혀 있습니다. 개발자는 이름을 한 단어 CozyClay로 쓰지만, [MindStudio 글](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)처럼 Cozy Clay로 쓰는 페이지도 같은 도구를 설명합니다. [github.com/NomaDamas/CozyClay](https://github.c
+- CozyClay 3.0과 3.3에서 무엇이 바뀌었습니까?
+- 변경 로그에 따르면 릴리스 3.0.0(2026년 10월 19일)은 생성형 모션을 결정론적 컴파일러가 프레임 단위로 계산하는 모션 사양으로 바꾸고 이전의 모션 생성 백엔드를 삭제했습니다. 릴리스 3.3.0(2026년 11월 24일)은 AI 영상 참조 내보내기, 결정론적 엔진을 가진 모션 작성 모델, X Bot 메시를 대체하는 큐브 인형, 기본 툰 룩을 추가하고 Storyboard 프로젝트를 삭제했습니다. 최신 릴리스는 3.3.10(2026년 12월 14일)입니다.
+- 무료 도구치고 자료상 많은 것을 갖추고 있습니다. 3D 스테이지, 한 문장을 움직임으로 만드는 에이전트, 샷과 카메라 레일, AI 영상 참조 내보내기, 에이전트 패널, MCP 서버, macOS와 Windows 설치 프로그램입니다. 개발은 활발하여 2026년 12월 14일에 릴리스 3.3.10, 2026년 12월 22일에 커밋이 있었습니다.
+- 절충점도 분명합니다. 개발자에 따르면 프로젝트가 새롭고, Chromium 브라우저에서만 실행되며, 출력은 의도적으로 평면 클레이 스타일입니다. 최종 결과는 외부 영상 모델에도 의존합니다. 개발자가 익명이라고 설명하는 통계는 기본으로 켜져 있고, 호스팅 웹 스튜디오는 마스킹된 세션 리플레이를 기록하며, PromptQuorum은 그 뒤의 회사나 국가를 찾지 못했습니다. PromptQuorum은 앱을 테스트하지 않았으므로, 작은 장면으로 먼저 시도하고 영상 모델에서 내보내기 결과를 확인한 뒤에 의존하시기 바랍니다.
+- [CozyClay 웹사이트](https://cozyclay.org) — Studio와 Desktop, 설치 방법, 얼리 액세스, 2026년 12월 23일에 읽음.
+- [CozyClay Studio 페이지](https://cozyclay.org/studio/) — 뷰포트 조작과 Studio 기능, 2026년 12월 23일에 읽음.
+- [CozyClay 개인정보 페이지](https://cozyclay.org/privacy/) — 통계, 세션 리플레이, 거부 방법, 수집하지 않는 항목, 호스팅 데모, 2026년 11월 18일 시행, 2026년 12월 23일에 읽음.
+- [프리비즈 소프트웨어 비교](https://cozyclay.org/previs-software/) — 개발자의 프리비즈 도구 비교와 밝힌 한계, 2026년 12월 23일에 읽음.
+- [CozyClay GitHub 저장소](https://github.com/HaD0Yun/CozyClay) — 저장소, 라이선스, 생성일, 마지막 커밋, 2026년 12월 23일에 읽음.
+- [README](https://github.com/HaD0Yun/CozyClay#readme) — 빠른 시작, 기능, 내보내기, 에이전트 연동, MCP 설정, 2026년 12월 23일에 읽음.
+- [CHANGELOG](https://github.com/HaD0Yun/CozyClay/blob/main/CHANGELOG.md) — 릴리스 3.0.0부터 3.3.10까지, 삭제된 기능과 알려진 한계, 2026년 12월 23일에 읽음.
+- [LICENSING.md](https://github.com/HaD0Yun/CozyClay/blob/main/LICENSING.md) — AGPL-3.0-or-later와 이전 GPL-3.0-or-later 이력, 2026년 12월 23일에 읽음.
+- [CLA](https://github.com/HaD0Yun/CozyClay/blob/main/CLA.md) — 기여자 라이선스 계약, 2026년 12월 23일에 읽음.
+- [통계 및 개인정보 공개 문서](https://github.com/HaD0Yun/CozyClay/blob/main/docs/privacy.md) — 수집 이벤트 전체 목록, 2026년 12월 23일에 읽음.
+- [MCP README](https://github.com/HaD0Yun/CozyClay/blob/main/mcp/README.md) — 에디터가 있을 때와 없을 때의 MCP 모드, 2026년 12월 23일에 읽음.
+- [릴리스 v3.3.10](https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10) — 최신 릴리스와 날짜, 2026년 12월 23일에 읽음.
+- [Windows 설치 프로그램 릴리스](https://github.com/HaD0Yun/CozyClay/releases/tag/windows-installer) — CozyClay-Setup.exe와 코드 서명 없음 안내, 2026년 12월 23일에 읽음.
+- [CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, 2026년 12월 23일에 읽음.
+- [npm 패키지](https://www.npmjs.com/package/cozyclay) — 최신 게시 버전, 2026년 12월 23일에 읽음.
+- [Stork: CozyClay 3.0](https://www.stork.ai/ko/cozyclay-3-0) — 제3자 제품 페이지, 2026년 12월 23일에 읽음. 독립적인 테스트로 보지 않음.
+- [Stork 블로그: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos) — 뻣뻣한 프록시 모션에 관한 제3자 글, 2026년 12월 23일에 읽음.
+- [MindStudio: CozyClay, 무료 3D 프리비즈 도구](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — 2026년 10월의 제3자 글, 2026년 12월 23일에 읽음.

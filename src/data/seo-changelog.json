@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -127250,278 +127250,6 @@
     "deployedAt": null
   },
   {
-    "id": "4a1d65cb-f8ab-43b9-a2c4-0198d06315d9",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-08-29T06:33:32.691Z",
-    "fields": [
-      {
-        "field": "diagnosis",
-        "old": "not yet reviewed in this campaign",
-        "new": "reviewed, no change made -- diagnosis-E dominated"
-      }
-    ],
-    "reason": "14,215 impr, 0.89% CTR. Head queries ('best local model for tool calling', 'best local tool calling model') already convert well (15.5%-20.8% CTR at pos 2.2-2.4). The 0%-CTR segment is dominated by hyper-specific/technical queries at excellent positions -- 'open-weight llm tool calling reliability techniques failure modes' (59 impr, pos 2.2, 0%), 'reliable structured tool calling local llm without json schemas' (60 impr, pos 3.7, 0%), 'local llm agent 7b vs 14b tool calling benchmark 2026' (108 impr, pos 2.4, 0%) -- the same '+2026 qualifier kills CTR at an otherwise-identical position' pattern seen on best-amd-gpus-local-llm also repeats here ('best local llm for tool calling' 3% CTR pos 5.0 vs 'best local llm for tool calling 2026' 0% CTR pos 5.9). Checked the literal query 'cline hit repeated tool call failures. try guiding it with a new prompt.' (57 impr, pos 7.1, 0%) against the article -- Cline-specific failure modes and retry behavior are already covered in depth per model, no gap found. Checked TOC completeness across locales -- only DE has one extra entry vs the other 8, too marginal to chase without a query signal behind it (unlike the AMD page's proven-high-volume gap). No title/meta/content change made; diagnosis-E per campaign policy.",
-    "baseline": {
-      "impressions": 14215,
-      "clicks": 126,
-      "ctr": 0.008863876187126274,
-      "period": "last 90 days"
-    },
-    "results": [
-      {
-        "measuredAt": "2026-11-02",
-        "window": "28d",
-        "tPlus": "T+28",
-        "clicks": 70,
-        "impressions": 6055,
-        "ctr": 0.01156,
-        "position": 5.11,
-        "ctrDeltaPp": 0.27,
-        "z": 1.8,
-        "verdict": "no significant change",
-        "flags": [
-          "start date approximate (no deploy date logged)",
-          "window mismatch 90d vs 28d — compare per-day",
-          "no baseline position",
-          "2 logged changes on this page — effects not separable; first change measured"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "da4dac77-34e4-46a3-b94c-520cd69c5c61",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.091Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "Best Local Tool-Calling Models 2026: Real MCP Benchmarks",
-        "new": "Best Small Local Models for Tool Calling 2026: MCP Tests"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Compare Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, and Llama 3.3 70B for tool-calling reliability. Real MCP benchmarks, not leaderboard scores.",
-        "new": "Best small local LLM for tool calling? Gemma 4 27B runs in 16 GB VRAM at ~95% well-formed calls. Compared with Qwen3, GLM-4.7, Llama 3.3 on real MCP."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 3.3,
-      "impressions": 200,
-      "clicks": 0,
-      "ctr": 0,
-      "period": "GSC query paste 2026-10-19"
-    }
-  },
-  {
-    "id": "1f213fa4-c0b5-4394-bcc3-e185cb19b705",
-    "slug": "/de/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.274Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "Beste lokale Tool-Calling-Modelle 2026: MCP-Benchmarks",
-        "new": "Beste kleine lokale Modelle für Tool Calling 2026: MCP-Tests"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Vergleichen Sie Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder und Llama 3.3 für Zuverlässigkeit von Tool Calls. Echte MCP-Benchmarks, keine Leaderboard-Scores.",
-        "new": "Bestes kleines lokales LLM für Tool Calling? Gemma 4 27B: 16 GB VRAM, ca. 95 % wohlgeformte Aufrufe. Verglichen mit Qwen3, GLM-4.7, Llama 3.3 auf echtem MCP."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 4.04,
-      "impressions": 246,
-      "clicks": 4,
-      "ctr": 0.016260162601626018,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "2d0de0c5-5dba-43a0-b2f3-485b92ec17ae",
-    "slug": "/fr/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.402Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "Modèles locaux pour le tool calling 2026 : Qwen, Llama",
-        "new": "Meilleurs petits modèles locaux pour tool calling 2026"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Comparez Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder et Llama 3.3 pour la fiabilité du Tool Calling. Benchmarks MCP réels, pas des scores de classement.",
-        "new": "Meilleur petit LLM local pour le tool calling ? Gemma 4 27B : 16 GB de VRAM, ~95 % d'appels valides. Comparé à Qwen3, GLM-4.7 et Llama 3.3 sur MCP réel."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 5.04,
-      "impressions": 71,
-      "clicks": 2,
-      "ctr": 0.028169014084507043,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "2f3935ae-35c5-4320-a7cb-5542a7cb7a1d",
-    "slug": "/ja/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.526Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "ベストローカルツール呼び出しモデル2026 : 実MCP ベンチマーク",
-        "new": "小型ローカルLLMのツール呼び出し比較2026：MCP実測"
-      },
-      {
-        "field": "metaDescription",
-        "old": "2026年のツール呼び出しに最適なローカルLLM。Qwen3、Llama 3.3、Mistralを実機テスト。関数呼び出し精度、JSON出力の信頼性、エージェント対応を比較。",
-        "new": "ツール呼び出しに強い小型ローカルLLMは？Gemma 4 27BはVRAM約16 GBで整形式の呼び出し率約95%。Qwen3・GLM-4.7・Llama 3.3と実MCPサーバーで比較。"
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 6.31,
-      "impressions": 16,
-      "clicks": 0,
-      "ctr": 0,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "31a4ac03-da5f-46ae-9eda-e567c0a6cf3a",
-    "slug": "/zh/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.650Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "最佳本地工具调用模型2026：真实MCP基准",
-        "new": "最佳小型本地工具调用模型2026：MCP实测对比"
-      },
-      {
-        "field": "metaDescription",
-        "old": "比较Gemma 4、GLM-4.7、Qwen3、Qwen3-Coder和Llama 3.3的工具调用可靠性。真实MCP基准，而非排行榜分数。",
-        "new": "工具调用最佳小型本地模型？Gemma 4 27B 仅需约16 GB VRAM，格式正确率约95%。与Qwen3、GLM-4.7、Llama 3.3在真实MCP服务器上对比。"
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 5.45,
-      "impressions": 113,
-      "clicks": 4,
-      "ctr": 0.035398230088495575,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "2681fa4c-3b9b-4980-b5a8-157cf2d06d56",
-    "slug": "/es/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.773Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "Mejores modelos locales para Tool Calling 2026: MCP real",
-        "new": "Mejores modelos pequeños para Tool Calling 2026: MCP real"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Compara Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B y Llama 3.3 70B en fiabilidad de Tool Calling. Benchmarks MCP reales, no de leaderboard.",
-        "new": "¿Mejor LLM local pequeño para tool calling? Gemma 4 27B: 16 GB de VRAM y ~95 % de llamadas válidas. Comparado con Qwen3, GLM-4.7 y Llama 3.3 en MCP real."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 4.65,
-      "impressions": 86,
-      "clicks": 2,
-      "ctr": 0.023255813953488372,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "3d61545b-d1ee-41a0-96b0-b548563297e9",
-    "slug": "/pt/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:17.895Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "Melhores modelos locais para Tool Calling 2026: MCP real",
-        "new": "Melhores modelos pequenos para Tool Calling 2026: MCP real"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Compare Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B e Llama 3.3 70B na confiabilidade de Tool Calling. Benchmarks MCP reais, não de leaderboard.",
-        "new": "Melhor LLM local pequeno para tool calling? Gemma 4 27B: 16 GB de VRAM e ~95% de chamadas válidas. Comparado a Qwen3, GLM-4.7 e Llama 3.3 em MCP real."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 4.27,
-      "impressions": 103,
-      "clicks": 3,
-      "ctr": 0.02912621359223301,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "038bd32d-193b-41d0-85b7-f4bc5f3958c2",
-    "slug": "/ar/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:18.027Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "نماذج استدعاء الأدوات المحلية ⁨2026⁩: ⁨Qwen3⁩ و⁨Gemma⁩",
-        "new": "أفضل نماذج استدعاء الأدوات المحلية الصغيرة ⁨2026⁩"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Qwen3 32B وGemma 4 27B وLlama 3.3 70B مُقيَّمة على سير عمل MCP حقيقية. موثوقية استدعاء الأدوات والفشل وVRAM لكل نموذج — لا نقاط لوحة صدارة.",
-        "new": "ما أفضل نموذج محلي صغير لاستدعاء الأدوات؟ يعمل Gemma 4 27B بنحو 16 GB من VRAM وبدقة ~95%. مقارنة مع Qwen3 وGLM-4.7 وLlama 3.3 على خوادم MCP حقيقية."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 10,
-      "impressions": 1,
-      "clicks": 0,
-      "ctr": 0,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
-    "id": "960c0703-3a1e-47a2-a1de-d3b985e0216f",
-    "slug": "/ko/power-local-llm/best-local-models-tool-calling-2026",
-    "date": "2026-10-19T20:22:18.149Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "2026년 Tool Calling 최고 로컬 모델: 실제 MCP 벤치마크",
-        "new": "2026년 소형 로컬 Tool Calling 모델 추천: MCP 실측"
-      },
-      {
-        "field": "metaDescription",
-        "old": "Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B의 Tool Calling 신뢰성 비교. 리더보드가 아닌 실제 MCP 벤치마크입니다.",
-        "new": "소형 로컬 Tool Calling 모델은? Gemma 4 27B는 VRAM 약 16 GB에서 올바른 호출 약 95%. Qwen3, GLM-4.7, Llama 3.3과 실제 MCP 서버로 비교."
-      }
-    ],
-    "reason": "geo-meta-optimizer: diagnosis-A, small-model queries (0 clicks at pos 1-3); title/meta now lead with small-model answer; +2 FAQs (best small model, benchmark how-to)",
-    "baseline": {
-      "position": 4.27,
-      "impressions": 110,
-      "clicks": 5,
-      "ctr": 0.045454545454545456,
-      "period": "28d to 2026-10-18",
-      "source": "gsc-backfill"
-    }
-  },
-  {
     "id": "55fa3601-4b2c-4781-a222-868a31f1aabf",
     "slug": "/power-local-llm/local-ai-agents-with-mcp",
     "date": "2026-12-23T01:02:59.647Z",
@@ -127771,6 +127499,405 @@
       "clicks": 29,
       "ctr": 0.014894709809964048,
       "period": "28d 2026-11-26 to 2026-12-23, all 9 locale URLs"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27af7c46-6995-4a4d-a4e1-8604986e1b7f",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1",
+    "date": "2026-12-23T02:05:51.182Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "The 6 DeepSeek-R1 distills ranked for local reasoning — which fits your GPU, published AIME 2024 scores, and the best small distill (R1-0528-Qwen3-8B).",
+        "new": "DeepSeek-R1 distills ranked by the VRAM they need: 7B on 8 GB, 14B on 16 GB, 32B on 24 GB. Benchmark scores from DeepSeek, Ollama commands and GPU prices."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: ranking criterion stated, DeepSeek-published benchmark table (AIME/MATH-500/GPQA/LiveCodeBench) for all distills plus 0528-Qwen3-8B and Qwen3 reference rows, Open-R1 re-run note, Ollama context defaults and KV-cache sizes, dated used-GPU prices, Qwen3, JA/KO fine-tune and LM Studio FAQs; GSC EN 28d: 9 clicks, 5440 impr, pos 8.3, top queries are 7B benchmark queries with 0 clicks (5844 impr at pos 7.5/6.9)",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e1638ffe-7158-4b06-8cbb-14d7a272fad6",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1",
+    "date": "2026-12-23T02:05:51.310Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "The best local reasoning model for most people in 2026 is DeepSeek-R1-Distill-Qwen-14B ... (about 120-word lead with status paragraph)",
+        "new": "PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context: 7B/8B on 8 GB, 14B on 16 GB, 32B on 24 GB, 70B on 48 GB, the last two with a shortened context. Scores are DeepSeek's, not PromptQuorum tests."
+      },
+      {
+        "field": "seoTitle",
+        "old": "Best Local Reasoning Model 2026: DeepSeek-R1 Ranked",
+        "new": "Best Local Reasoning Model 2026: DeepSeek-R1 by VRAM Fit"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead answer shortened to 47 words (criterion first), status paragraph removed",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c0707ee9-99d6-4187-810b-d1ceffb9f1c8",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1",
+    "date": "2026-12-23T02:05:51.435Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "15 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQs on R1 distill vs Qwen3, JA/KO fine-tunes, LM Studio; benchmark table replaces placeholder table",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f76ff174-38aa-4969-b52a-0a22c46126ab",
+    "slug": "/power-local-llm/kokoro-vs-elevenlabs",
+    "date": "2026-12-23T02:32:02.394Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kokoro is a free, Apache-2.0 local TTS model (82M parameters, 54 voices, 8 languages). ElevenLabs is paid cloud with cloning and 90+ languages. Compared.",
+        "new": "Kokoro is free under Apache 2.0 (82M parameters, 54 voices). ElevenLabs is paid cloud; it lists on-premise and on-device as enterprise early access."
+      },
+      {
+        "field": "seoTitle-ja",
+        "old": "Kokoro vs ElevenLabs:無料ローカルTTS比較",
+        "new": "Kokoro vs ElevenLabs:無料とローカル比較"
+      }
+    ],
+    "reason": "Batch-4 full refresh: enterprise ElevenLabs local deployment, language coverage, new Kokoro voices and ElevenLabs local sections, FAQ 17 per locale",
+    "queries": [
+      "kokoro vs elevenlabs",
+      "is kokoro free",
+      "elevenlabs vs kokoro",
+      "elevenlabs local",
+      "elevenlabs local model",
+      "is kokoro tts free for commercial use",
+      "elevenlabs ローカル"
+    ],
+    "baseline": {
+      "position": 8.15,
+      "impressions": 1749,
+      "clicks": 11,
+      "ctr": 0.006289308176100629,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9131fe33-8ea7-43c5-9e23-982b143d500b",
+    "slug": "/prompt-bites/best-frontend-for-ollama",
+    "date": "2026-12-23T03:02:00.214Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Open WebUI is our top Ollama frontend pick: free, with RAG, on Linux and Windows. Jan, Chatbox and Page Assist need no Docker; SillyTavern suits roleplay.",
+        "new": "PromptQuorum's default Ollama web UI pick is Open WebUI: free to self-host, with RAG. Jan, Chatbox, Page Assist need no Docker; SillyTavern: roleplay."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new lead answer, 8-frontend table, licence clause, Open WebUI Desktop, Sources, 403 and no-connection FAQ, we/our removed from meta; GSC EN 28d: 16 clicks, 1262 impr, pos 6.26; top queries ollama frontend, best ollama frontend, ollama frontend linux, ollama front end",
+    "queries": [
+      "ollama frontend",
+      "best ollama frontend",
+      "ollama frontend linux",
+      "ollama front end",
+      "ollama frontends",
+      "best ui for ollama"
+    ],
+    "baseline": {
+      "position": 6.26,
+      "impressions": 1262,
+      "clicks": 16,
+      "ctr": 0.012678288431061807,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c52bd058-26e1-4093-8085-31d4b06e9da0",
+    "slug": "/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.218Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDF Review: Features, Install, Privacy",
+        "new": "Stirling PDF Review: Features, Installation, Privacy"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Factual review of Stirling PDF, an open-core PDF editor and API that runs on desktop, Docker or Kubernetes. Install options, license limits and open questions.",
+        "new": "Review of Stirling PDF, an open-core PDF editor for desktop, browser or self-hosting: plans, license limits, install options and maker privacy claims."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf review",
+      "stirling pdf reviews",
+      "is stirling pdf free",
+      "is stirling pdf safe"
+    ],
+    "baseline": {
+      "position": 13.35,
+      "impressions": 1377,
+      "clicks": 7,
+      "ctr": 0.005083514887436456,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "eeae5cc9-1078-4774-ab9d-e85d0ca8ff32",
+    "slug": "/de/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.349Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDF im Überblick: Funktionen, Installation, Datenschutz",
+        "new": "Stirling PDF Überblick: Preise, Datenschutz, Installation"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sachlicher Überblick über Stirling PDF, einen Open-Core-PDF-Editor mit API für Desktop, Docker und Kubernetes. Installation, Lizenzgrenzen und offene Fragen.",
+        "new": "Überblick über Stirling PDF, einen Open-Core-PDF-Editor für Desktop, Browser oder Self-Hosting: Tarife, Lizenzgrenzen, Installation, Datenschutz."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf deutsch",
+      "stirlingpdf",
+      "stirling pdf"
+    ],
+    "baseline": {
+      "position": 7.84,
+      "impressions": 593,
+      "clicks": 3,
+      "ctr": 0.00505902192242833,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "917ade44-3d57-420f-bc86-ccdd226991e9",
+    "slug": "/fr/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.476Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Avis Stirling PDF : fonctions, installation, vie privée",
+        "new": "Avis Stirling PDF : fonctions, installation, vie privée"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Avis factuel sur Stirling PDF, éditeur PDF open-core sur poste, Docker ou Kubernetes : installation, limites de licence et points non vérifiés.",
+        "new": "Avis sur Stirling PDF, éditeur PDF open-core pour poste, navigateur ou auto-hébergement : offres, limites de licence, installation et vie privée."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf avis",
+      "stirling pdf"
+    ],
+    "baseline": {
+      "position": 7.93,
+      "impressions": 205,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7960ae99-3a88-4ec5-ba1b-f0bd376c7dda",
+    "slug": "/ja/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.615Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDFレビュー：機能・導入・プライバシー",
+        "new": "Stirling PDFレビュー：機能・導入・プライバシー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "デスクトップ、Docker、Kubernetesで動くオープンコアのPDFエディタ兼APIであるStirling PDFの事実ベースのレビュー。導入方法、ライセンスの制約、未確認事項を整理します。",
+        "new": "オープンコアのPDFエディタStirling PDFのレビュー。デスクトップ、ブラウザ、セルフホストで使えます。料金、ライセンスの制限、導入方法、プライバシーを解説します。"
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf",
+      "stirling-pdf"
+    ],
+    "baseline": {
+      "position": 7.9,
+      "impressions": 354,
+      "clicks": 2,
+      "ctr": 0.005649717514124294,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0627ce6e-b37a-47ab-82cd-6b074b44e3ec",
+    "slug": "/es/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.746Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Reseña de Stirling PDF: funciones, instalación y privacidad",
+        "new": "Reseña de Stirling PDF: funciones, instalación, privacidad"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Reseña factual de Stirling PDF, un editor y API de PDF open-core para escritorio, Docker o Kubernetes. Opciones de instalación, límites de licencia y dudas abiertas.",
+        "new": "Reseña de Stirling PDF, editor PDF open-core para escritorio, navegador o autoalojamiento: planes, límites de licencia, instalación y privacidad."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf",
+      "stirling pdf español"
+    ],
+    "baseline": {
+      "position": 7.65,
+      "impressions": 748,
+      "clicks": 4,
+      "ctr": 0.0053475935828877,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7f381cb1-4f17-4070-8ce2-c966f64effed",
+    "slug": "/ko/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.876Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDF 리뷰: 기능·설치·개인정보",
+        "new": "Stirling PDF 리뷰: 기능, 설치, 개인정보"
+      },
+      {
+        "field": "metaDescription",
+        "old": "데스크톱, Docker, Kubernetes에서 실행되는 오픈코어 PDF 편집기이자 API인 Stirling PDF의 사실 기반 리뷰. 설치 방법, 라이선스 제한, 미확인 사항.",
+        "new": "오픈코어 PDF 편집기 Stirling PDF 리뷰입니다. 데스크톱, 브라우저, 셀프 호스팅 사용 방식과 요금제, 라이선스 제한, 개인정보에 관한 제작사 설명을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf",
+      "stirling-pdf",
+      "stirling pdf 사용법"
+    ],
+    "baseline": {
+      "position": 6.63,
+      "impressions": 185,
+      "clicks": 3,
+      "ctr": 0.016216216216216217,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2b8ad78a-6f7d-43fb-983f-768592d9a480",
+    "slug": "power-local-llm/newelle-review",
+    "date": "2026-12-23T03:00:18.621Z",
+    "fields": [
+      {
+        "field": "body+faq+sources",
+        "old": "version 1.6.1, 13 FAQ, checked-stamps, we-headings, lead 51-67 words, no demo API / MCP guide / press",
+        "new": "version 1.6.2, 16 FAQ (distro, size, UI languages), demo API + provider docs + MCP host note, press quotes attributed, read-forms 23 Dec 2026, leads <=48 words, fr+zh heroes regenerated"
+      }
+    ],
+    "queries": [
+      "newelle",
+      "newelle ai",
+      "newelle ai linux",
+      "newelle linux",
+      "linux assistant download deutsch",
+      "linux ki assistent",
+      "linux ai 無料"
+    ],
+    "baseline": {
+      "position": 6.74,
+      "impressions": 1772,
+      "clicks": 26,
+      "ctr": 0.014672686230248307,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1bc01420-196d-4fbf-9367-70fa499b959e",
+    "slug": "/power-local-llm/cozyclay-review",
+    "date": "2026-12-23T03:20:51.628Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "CozyClay is a free, open-source 3D previs studio for the browser that exports shots to AI video models, with an MCP server. Install, privacy, limits.",
+        "new": "Free, open-source 3D previs studio on GitHub, also written Cozy Clay, with an MCP server. Covers 3.3, install, privacy, limits and Studio vs Desktop."
+      },
+      {
+        "field": "faq",
+        "old": "12 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23 to release 3.3.10: Studio vs Desktop, new export, hosted-studio session replays, camera controls/GitHub/3.0-3.3 FAQs, read dates; EN meta targets cozy clay / github queries",
+    "queries": [
+      "cozyclay",
+      "cozy clay github",
+      "cozyclay github",
+      "cozy clay 3.0",
+      "cozy clay ai"
+    ],
+    "baseline": {
+      "position": 7.71,
+      "impressions": 577,
+      "clicks": 4,
+      "ctr": 0.006932409012131715,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   },
