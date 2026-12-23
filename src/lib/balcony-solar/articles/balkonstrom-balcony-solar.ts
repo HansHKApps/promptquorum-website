@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         reviews: {
           title: 'Was Bewertungsplattformen und Presse sagen',
           content: [
-            'Trusted Shops (Seite gelesen am 23. Dezember 2026) zeigt für balkonstrom.com 4,91 aus insgesamt 1.222 Bewertungen, davon 91 % mit fünf Sternen, und führt den Shop als zertifiziert seit dem 25. April 2024. Die Zusammenfassung im Profil, die laut Trusted Shops von einem KI-System aus Nutzerbewertungen erstellt wurde, nennt schnelle Lieferung, freundlichen Service und faire Preise und sagt, einige Kunden wünschten sich mehr Informationen zur Installation.',
+            'Trusted Shops (Seite gelesen am 23. Dezember 2026) zeigt für balkonstrom.com 4,91 aus insgesamt 1.222 Bewertungen und führt den Shop als zertifiziert seit dem 25. April 2024; laut Seite vergeben 91 % der Bewertenden die Höchstnote mit fünf Sternen. Die Zusammenfassung im Profil, die laut Trusted Shops von einem KI-System aus Nutzerbewertungen erstellt wurde, nennt schnelle Lieferung, freundlichen Service und faire Preise und sagt, einige Kunden wünschten sich mehr Informationen zur Installation.',
             'Die Trustpilot-Seite konnte PromptQuorum am 23. Dezember 2026 nicht lesen, weil sie automatisierte Zugriffe blockierte; eine Google-Bewertung hat PromptQuorum nicht gelesen.',
             'Smart Home Fox, eine deutsche Bewertungsseite, die Affiliate-Provisionen offenlegt, schrieb auf einer zuletzt am 6. Dezember 2025 aktualisierten Seite, sie habe ein 900-W-Set bestellt und innerhalb von fünf Tagen erhalten. Sie berichtet außerdem, Bewertungsportale kritisierten am häufigsten die Spediteurlieferung, auch nach Österreich, und gelegentlich fehlende Teile. PromptQuorum hat kein Set getestet.',
             'Laut der Seite „Testsieger“ von balkonstrom.com nannte energie-solar-erfahrungen.de das Unternehmen in einem Vergleich vom 11/2025 „Bester Anbieter“ und Energiemagazin.com vergab (03/2025) „Sehr gut“; PromptQuorum hat diese Beiträge nicht geöffnet. Dieselbe Seite sagt, das TÜV-SÜD-Zeichen beziehe sich auf CMS Standard 80, Produkt EE01; PromptQuorum hat kein TÜV-SÜD-Zertifikat gelesen und kann das Zeichen keinen bestimmten Produkten zuordnen.',
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         reviews: {
           title: 'レビュー・プラットフォームと報道の記載',
           content: [
-            'Trusted Shops（ページは2026年12月23日に読み取り）はbalkonstrom.comについて、評価合計1,222件で4.91、うち91％が星5つと表示し、2024年4月25日から認証済みとしています。プロフィールの要約は、Trusted Shopsによればユーザーレビューからシステムが自動生成したもので、迅速な配送、親切な対応、適正な価格に触れ、設置についてもっと情報を望む顧客もいるとしています。',
+            'Trusted Shops（ページは2026年12月23日に読み取り）はbalkonstrom.comについて、評価合計1,222件で4.91と表示し、2024年4月25日から認証済みとしています。同ページによると、評価の91％が最高点の星5つです。プロフィールの要約は、Trusted Shopsによればユーザーレビューからシステムが自動生成したもので、迅速な配送、親切な対応、適正な価格に触れ、設置についてもっと情報を望む顧客もいるとしています。',
             'Trustpilotのページは自動アクセスを遮断したため、PromptQuorumは2026年12月23日に読み取れず、Googleの評価も読み取っていません。',
             'ドイツのレビューサイトSmart Home Foxは、アフィリエイト報酬を得ていると明記したうえで、最終更新2025年12月6日のページで、900 Wセットを注文して5日以内に受け取ったと書いています。また、レビューサイトでは運送会社便の配送（オーストリア向けを含む）と、ときどき部品が欠けていることへの指摘が最も多いと報告しています。PromptQuorumはどのセットもテストしていません。',
             'balkonstrom.comの「Testsieger」ページによると、energie-solar-erfahrungen.deは2025年11月付の比較で同社を最良の事業者とし、Energiemagazin.comは2025年3月に「Sehr gut」を付けたとされています。PromptQuorumはこれらの記事を開いていません。同ページはTÜV SÜDのマークがCMS Standard 80、製品EE01に関するものだと述べています。PromptQuorumはTÜV SÜDの証明書を読み取っておらず、マークを特定の製品に結び付けることはできません。',
@@ -665,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         reviews: {
           title: '评价平台与媒体的说法',
           content: [
-            'Trusted Shops（页面读取于2026年12月23日）显示balkonstrom.com共1,222条评价、评分4.91，其中91%为五星，并列其自2024年4月25日起获认证。其资料页的摘要据Trusted Shops称由AI系统根据用户评价生成，提到配送快、服务友好和价格合理，并称部分客户希望获得更多安装信息。',
+            'Trusted Shops（页面读取于2026年12月23日）显示balkonstrom.com共1,222条评价、评分4.91，并列其自2024年4月25日起获认证。该页面称，其中91%的评价为最高的五星。其资料页的摘要据Trusted Shops称由AI系统根据用户评价生成，提到配送快、服务友好和价格合理，并称部分客户希望获得更多安装信息。',
             'Trustpilot页面屏蔽了自动访问，PromptQuorum于2026年12月23日未能读取，也没有读取任何Google评分。',
             '德国评测网站Smart Home Fox声明会获得联盟佣金，它在最后更新于2025年12月6日的页面中写道，自己订购了一套900 W套装并在五天内收到。它还称，评价平台上最常见的批评涉及货运配送（包括发往奥地利）和偶尔缺少部件。PromptQuorum没有测试任何套装。',
             '据balkonstrom.com的“Testsieger”页面，energie-solar-erfahrungen.de在日期为2025年11月的对比中将其评为最佳供应商，Energiemagazin.com在2025年3月给出“Sehr gut”；PromptQuorum没有打开这些评价。同一页面称TÜV SÜD标志指向CMS Standard 80、产品EE01；PromptQuorum没有读取任何TÜV SÜD证书，无法把该标志对应到具体产品。',
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         reviews: {
           title: 'ما تقوله منصات التقييم والصحافة',
           content: [
-            'تعرض Trusted Shops (صفحة قُرئت في 23 ديسمبر 2026) لـ balkonstrom.com تقييم 4.91 من 1,222 تقييمًا إجمالًا، منها 91 % بخمس نجوم، وتدرج المتجر كمعتمد منذ 25 أبريل 2024. ويذكر ملخص الملف، الذي أُنشئ بحسب Trusted Shops بنظام ذكاء اصطناعي من تقييمات المستخدمين، التوصيل السريع والخدمة الودية والأسعار العادلة، ويقول إن بعض العملاء أرادوا معلومات أكثر عن التركيب.',
+            'تعرض Trusted Shops (صفحة قُرئت في 23 ديسمبر 2026) لـ balkonstrom.com تقييم 4.91 من 1,222 تقييمًا إجمالًا، وتدرج المتجر كمعتمد منذ 25 أبريل 2024. وتقول الصفحة إن 91 % من التقييمات بالدرجة القصوى، أي خمس نجوم. ويذكر ملخص الملف، الذي أُنشئ بحسب Trusted Shops بنظام ذكاء اصطناعي من تقييمات المستخدمين، التوصيل السريع والخدمة الودية والأسعار العادلة، ويقول إن بعض العملاء أرادوا معلومات أكثر عن التركيب.',
             'لم تستطع PromptQuorum قراءة صفحة Trustpilot في 23 ديسمبر 2026 لأنها حظرت الوصول الآلي، ولم تقرأ أي تقييمات من Google.',
             'كتب Smart Home Fox، وهو موقع مراجعات ألماني يعلن عن عمولات الإحالة، في صفحة حُدّثت آخر مرة في 6 ديسمبر 2025 أنه طلب حزمة بقدرة 900 واط واستلمها خلال خمسة أيام. ويذكر أيضًا أن بوابات التقييم تنتقد في الغالب التوصيل بشركة الشحن الثقيل، بما في ذلك إلى النمسا، وأحيانًا نقص القطع. لم تختبر PromptQuorum أي حزمة.',
             'بحسب صفحة «Testsieger» في balkonstrom.com، سمّاه energie-solar-erfahrungen.de أفضل مزوّد في مقارنة 11/2025 ومنحه Energiemagazin.com تقدير «Sehr gut» (03/2025)؛ ولم تفتح PromptQuorum تلك المراجعات. وتقول الصفحة نفسها إن ختم TÜV SÜD يشير إلى CMS Standard 80، المنتج EE01؛ ولم تقرأ PromptQuorum أي شهادة من TÜV SÜD ولا تستطيع ربط الختم بمنتجات محددة.',

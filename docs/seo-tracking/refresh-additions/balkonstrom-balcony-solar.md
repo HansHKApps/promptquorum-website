@@ -895,3 +895,900 @@
 - SWK Stadtwerke Kaiserslautern: 베란다 발전소 페이지
 - https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
 - Smart Home Fox: Balkonstrom 페이지
+
+## 2026-12-23 (vs origin/main)
+- Balkonstrom GmbH (balkonstrom.com): Company Profile
+- Balkonstrom GmbH: balkonstrom.com Company Profile
+- Balkonstrom GmbH profile: Uettingen register entry, delivery to Germany and Austria, storage brands and shop terms, from sources read on 23 December 2026.
+- Readers researching Balkonstrom GmbH (balkonstrom.com) as a company, distinct from buying-comparison intent
+- According to the Impressum of balkonstrom.com, read on 23 December 2026, the shop is run by Balkonstrom GmbH in Uettingen near Würzburg, with Markus Hemrich named as managing director. This profile sets out what the company\'s own pages, a review platform, a supplier\'s partner article and a review 
+- **According to its Impressum (read on 23 December 2026), balkonstrom.com is run by Balkonstrom GmbH in Uettingen near Würzburg (HRB 16881, Amtsgericht Würzburg). Its FAQ says it delivers to Germany and Austria only. PromptQuorum did not test any product.**
+- Balkonstrom GmbH: Key Facts
+- According to its Impressum (read on 23 December 2026), the operator of balkonstrom.com is Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, entered at the Amtsgericht Würzburg as HRB 16881; Markus Hemrich is named as managing director.
+- The directory companyhouse.de lists 3 August 2023 as the register entry date; PromptQuorum could not re-open that page on 23 December 2026 (HTTP 403). The company\'s story page says "since 2020", and a Jurchen Technology partner article of 20 December 2023 says the company was founded in 2021.
+- According to its FAQ (read on 23 December 2026), balkonstrom.com ships to Germany and Austria; other countries are currently not possible. The showroom page names Uettingen, visits by appointment only.
+- On its homepage (read on 23 December 2026), balkonstrom.com listed three bestseller bundles from 1,149 to 1,599 euros with Anker, Hoymiles and SunEnergyXT storage; its menu also lists EcoFlow, Zendure and Marstek.
+- Trusted Shops shows 4.91 from 1,222 ratings for balkonstrom.com, certified since 25 April 2024 (page read on 23 December 2026). PromptQuorum could not read Trustpilot, which blocked automated access.
+- The company\'s own figures of over 50,000 customers and over 100,000 installed modules are marketing claims that PromptQuorum could not verify.
+- Balkonstrom GmbH: Company Snapshot
+- Every entry below is as stated by the named source and was read on 23 December 2026, except where noted. The register entry date comes from a directory that PromptQuorum could not re-open; PromptQuorum read no register extract itself.
+- According to its Impressum (read on 23 December 2026), balkonstrom.com is run by Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, HRB 16881 at the Amtsgericht Würzburg.
+- Balkonstrom GmbH sells balcony solar sets and storage online and from a showroom near Würzburg; its own pages, a directory and a review platform supply the facts below. PromptQuorum did not test its products.
+- Balkonstrom GmbH (Impressum)
+- Wertheimer Str. 8, 97292 Uettingen
+- Amtsgericht Würzburg, HRB 16881 (Impressum)
+- Markus Hemrich (Impressum)
+- 3 August 2023 (companyhouse.de, not re-opened)
+- Germany and Austria (FAQ)
+- Uettingen, by appointment only (showroom page)
+- 50,000+ customers (own claim, not verified)
+- Balkonstrom GmbH Timeline
+- The dates below are as stated by each named source, read on 23 December 2026. They do not agree, and PromptQuorum read no register extract.
+- 2020: the story page of balkonstrom.com says "balcony expert since 2020".
+- 2021: a Jurchen Technology partner article says Balkonstrom was founded in 2021 and sold plug-in systems with about three megawatts in total in its first year; PromptQuorum read no sales record.
+- 3 August 2023: entry date listed by companyhouse.de (page not re-opened on 23 December 2026, HTTP 403).
+- 20 December 2023: date of the Jurchen Technology partner article.
+- 25 April 2024: Trusted Shops lists balkonstrom.com as certified since this date.
+- April 2026: a company blog post (edit date shown: 26 November 2026) says a showroom in Munich opens in April 2026; the showroom pages PromptQuorum read name only Uettingen.
+- Bundles and Prices as Listed by the Shop
+- According to the homepage of balkonstrom.com (read on 23 December 2026), three bestseller bundles were listed. Prices are in euros as shown by the shop, with its own regular price in brackets. PromptQuorum did not test these sets.
+- The shop\'s price footnote says the prices carry 0% VAT after an operator declaration under § 12(3) UStG; its terms (AGB, § 12) apply this to customers resident in Germany. Company pages name modules from SunPro, Hyundai, JA Solar and Bauer Solar for the Basic, Max and Premium series and do not agre
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- Storage Brands the Shop Lists
+- According to the FAQ of balkonstrom.com (read on 23 December 2026), the shop lists storage from Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles and Marstek, and storage from Anker, Hoymiles and Zendure can be retrofitted to an existing system because those units include an inverter. Its homepage show
+- Delivery, Returns and Terms as Stated by the Shop
+- Delivery: according to the payment and shipping page (read on 23 December 2026), delivery covers Germany (excluding German islands) and Austria, usually in 2 to 5 working days. Balcony power plants ship by freight, listed at 69 euros in Germany and 139 euros in Austria for 1 to 4 modules; storage in
+- Returns: the withdrawal notice (read on 23 December 2026) gives 14 days from receipt of the last item and says the customer bears the direct return costs. For returns by freight it lists 25, 75 and 150 euros (parcel, half pallet, pallet) for Germany and 30, 90 and 199 euros for Austria. The FAQ desc
+- Warranty: the FAQ says the manufacturers provide the warranties and Balkonstrom handles the process with them, and that Balkonstrom itself gives 10 years on its MC-4 extension cables and AC connection cables.
+- Contract: the AGB (read on 23 December 2026) say the contract language is German and German law applies, with the mandatory consumer-protection rules of the buyer\'s country of residence unaffected.
+- What Review Platforms and Press Say
+- Trusted Shops (page read on 23 December 2026) shows 4.91 from 1,222 ratings in total for balkonstrom.com, with 91% five-star ratings, and lists the shop as certified since 25 April 2024. Its profile summary, which Trusted Shops says was generated by an AI system from user reviews, mentions fast deli
+- PromptQuorum could not read the Trustpilot page on 23 December 2026 because it blocked automated access, and read no Google rating.
+- Smart Home Fox, a German review site that discloses affiliate commissions, wrote on a page dated 6 December 2025 that it ordered a 900 W set and received it within five days. It also reports that review portals most often criticise freight delivery, including to Austria, and occasionally missing par
+- According to the test-winner page of balkonstrom.com, energie-solar-erfahrungen.de named it best provider in a comparison dated 11/2025 and Energiemagazin.com gave it "Sehr gut" in 03/2025; PromptQuorum did not open those reviews. The same page says the TÜV SÜD mark refers to CMS Standard 80, produc
+- Where balkonstrom.com Sits in the Balcony Solar Chain
+- balkonstrom.com sells sets that combine modules, inverters and storage from other makers; its homepage names Hoymiles inverters and the storage brands above. The story page says its cables are made in Germany by a German partner, and Jurchen Technology\'s partner article names Jurchen as the cable m
+- The FAQ of balkonstrom.com says delivery goes to Germany and Austria and that other countries are currently not possible, so readers elsewhere should assume the shop does not ship to them until it states otherwise. The showroom pages name Uettingen, visits by appointment only, and the FAQ says walk-
+- This profile summarises public information and is not legal, tax or purchasing advice. Terms, prices and delivery rules can change; check the shop\'s own pages before ordering.
+- Frequently Asked Questions
+- Who runs balkonstrom.com?
+- According to its Impressum (read on 23 December 2026), balkonstrom.com is run by Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, entered at the Amtsgericht Würzburg as HRB 16881, with Markus Hemrich as managing director. PromptQuorum read no register extract.
+- When was Balkonstrom founded?
+- The sources differ. The company\'s story page says "since 2020", a Jurchen Technology partner article of 20 December 2023 says 2021, and companyhouse.de lists 3 August 2023 as the register entry date (page not re-opened on 23 December 2026). PromptQuorum cannot say which start date is right.
+- Does balkonstrom.com deliver outside Germany and Austria?
+- According to its FAQ (read on 23 December 2026), delivery goes to Germany and Austria and other countries are currently not possible. Its payment and shipping page excludes German islands.
+- Which storage brands does balkonstrom.com sell?
+- According to its FAQ (read on 23 December 2026), the shop lists Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles and Marstek storage. The FAQ says Anker, Hoymiles and Zendure units can be retrofitted because they include an inverter.
+- How long does delivery take and what does freight cost?
+- According to its payment and shipping page (read on 23 December 2026), delivery usually takes 2 to 5 working days. Freight for 1 to 4 modules is listed at 69 euros in Germany and 139 euros in Austria; storage parcels of up to 9 units are listed as free.
+- What are the return terms at balkonstrom.com?
+- According to its withdrawal notice (read on 23 December 2026), the withdrawal period is 14 days from receipt of the last item and the customer bears the direct return costs, listed for freight returns from 25 euros in Germany and 30 euros in Austria. Read the notice itself before ordering.
+- Does balkonstrom.com sell to businesses?
+- According to its B2B page (read on 23 December 2026), the company offers solutions for resellers, trades, energy advisers and larger projects and gives b2b@balkonstrom.com as the contact. PromptQuorum read no price list or terms for business customers.
+- What do reviews say about balkonstrom.com?
+- Trusted Shops shows 4.91 from 1,222 ratings in total (page read on 23 December 2026) and its AI-generated summary of user reviews mentions fast delivery and some wishes for more installation information. Smart Home Fox, which discloses affiliate links, reports freight delivery issues in some reviews
+- What does the TÜV SÜD mark on balkonstrom.com refer to?
+- According to the test-winner page of balkonstrom.com (read on 23 December 2026), the mark refers to CMS Standard 80, product EE01, which the company calls a supporting trust signal. PromptQuorum read no TÜV SÜD certificate and cannot tie the mark to specific products.
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom: showroom Uettingen
+- https://www.balkonstrom.com/pages/showroom
+- Balkonstrom: showroom overview
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- Balkonstrom: payment and shipping
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- Balkonstrom: withdrawal notice
+- https://www.balkonstrom.com/pages/agb
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom: pickup in Uettingen
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom: test-winner page
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom: blog on German providers
+- https://www.balkonstrom.com/
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops: balkonstrom.com profile
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology: partner article, 20 December 2023
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de: Balkonstrom GmbH (HTTP 403 on 23 December 2026)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern: balcony power station page
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox: Balkonstrom review page
+- Balkonstrom GmbH (balkonstrom.com): Firmenprofil
+- Balkonstrom GmbH: Firmenprofil zu balkonstrom.com
+- Firmenprofil Balkonstrom GmbH: Sitz Uettingen, Lieferung nach Deutschland und Österreich, Speichermarken, Shop-Bedingungen, gelesen am 23. Dezember 2026.
+- Leser, die sich über die Balkonstrom GmbH (balkonstrom.com) als Unternehmen informieren, unabhängig von einer Kaufentscheidung
+- Laut Impressum von balkonstrom.com (gelesen am 23. Dezember 2026) betreibt die Balkonstrom GmbH in Uettingen bei Würzburg den Shop; als Geschäftsführer ist Markus Hemrich genannt. Dieses Profil stellt dar, was die eigenen Seiten des Unternehmens, eine Bewertungsplattform, ein Partnerartikel eines Li
+- **Laut Impressum (gelesen am 23. Dezember 2026) wird balkonstrom.com von der Balkonstrom GmbH in Uettingen bei Würzburg betrieben (HRB 16881, Amtsgericht Würzburg). Laut FAQ wird nur nach Deutschland und Österreich geliefert. PromptQuorum hat kein Produkt getestet.**
+- Balkonstrom GmbH: Die wichtigsten Fakten
+- Laut Impressum (gelesen am 23. Dezember 2026) ist Betreiber von balkonstrom.com die Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, eingetragen beim Amtsgericht Würzburg unter HRB 16881; als Geschäftsführer ist Markus Hemrich genannt.
+- Das Verzeichnis companyhouse.de nennt den 3. August 2023 als Eintragungsdatum; PromptQuorum konnte die Seite am 23. Dezember 2026 nicht erneut öffnen (HTTP 403). Die Story-Seite des Unternehmens sagt „seit 2020“, ein Partnerartikel von Jurchen Technology vom 20. Dezember 2023 nennt 2021 als Gründung
+- Laut FAQ (gelesen am 23. Dezember 2026) liefert balkonstrom.com nach Deutschland und Österreich; andere Länder sind derzeit nicht möglich. Die Showroom-Seite nennt Uettingen, Besuch nur nach Terminvereinbarung.
+- Auf der Startseite (gelesen am 23. Dezember 2026) nannte balkonstrom.com drei Bestseller-Sets von 1.149 bis 1.599 Euro mit Speichern von Anker, Hoymiles und SunEnergyXT; im Menü stehen zudem EcoFlow, Zendure und Marstek.
+- Trusted Shops zeigt für balkonstrom.com 4,91 aus 1.222 Bewertungen, zertifiziert seit dem 25. April 2024 (Seite gelesen am 23. Dezember 2026). Die Trustpilot-Seite konnte PromptQuorum nicht lesen, weil sie automatisierte Zugriffe blockierte.
+- Die eigenen Angaben des Unternehmens von über 50.000 Kunden und über 100.000 installierten Modulen sind Marketingaussagen, die PromptQuorum nicht überprüfen konnte.
+- Balkonstrom GmbH: Unternehmensüberblick
+- Jede Angabe unten stammt von der genannten Quelle und wurde am 23. Dezember 2026 gelesen, sofern nichts anderes steht. Das Eintragungsdatum stammt aus einem Verzeichnis, das PromptQuorum nicht erneut öffnen konnte; einen Registerauszug hat PromptQuorum nicht gelesen.
+- Laut Impressum (gelesen am 23. Dezember 2026) wird balkonstrom.com von der Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, betrieben, HRB 16881 beim Amtsgericht Würzburg.
+- Die Balkonstrom GmbH verkauft Balkonkraftwerk-Sets und Speicher online und über einen Showroom bei Würzburg; die Fakten unten stammen von den eigenen Seiten, einem Verzeichnis und einer Bewertungsplattform. PromptQuorum hat die Produkte nicht getestet.
+- Balkonstrom GmbH (Impressum)
+- Wertheimer Str. 8, 97292 Uettingen
+- Amtsgericht Würzburg, HRB 16881 (Impressum)
+- Markus Hemrich (Impressum)
+- 3. August 2023 (companyhouse.de, nicht erneut geöffnet)
+- Deutschland und Österreich (FAQ)
+- Uettingen, nur nach Termin (Showroom-Seite)
+- 50.000+ Kunden (eigene Angabe, nicht geprüft)
+- Zeitleiste der Balkonstrom GmbH
+- Die Daten unten stammen von der jeweils genannten Quelle (gelesen am 23. Dezember 2026). Sie stimmen nicht überein, und PromptQuorum hat keinen Registerauszug gelesen.
+- 2020: Die Story-Seite von balkonstrom.com sagt „Balkonkraftwerk-Experte seit 2020“.
+- 2021: Ein Partnerartikel von Jurchen Technology nennt 2021 als Gründungsjahr und sagt, Balkonstrom habe im ersten Jahr Steckersolargeräte mit insgesamt rund drei Megawatt verkauft; einen Verkaufsnachweis hat PromptQuorum nicht gelesen.
+- 3. August 2023: Eintragungsdatum laut companyhouse.de (Seite am 23. Dezember 2026 nicht erneut geöffnet, HTTP 403).
+- 20. Dezember 2023: Datum des Partnerartikels von Jurchen Technology.
+- 25. April 2024: Seit diesem Datum führt Trusted Shops balkonstrom.com als zertifiziert.
+- April 2026: Ein Blogbeitrag des Unternehmens (aktualisiert am 26. November 2026) sagt, ab April 2026 öffne ein Showroom in München; die von PromptQuorum gelesenen Showroom-Seiten nennen nur Uettingen.
+- Sets und Preise laut Shop
+- Auf der Startseite von balkonstrom.com (gelesen am 23. Dezember 2026) waren drei Bestseller-Sets aufgeführt. Die Preise stehen in Euro, wie der Shop sie zeigt, der reguläre Preis des Shops in Klammern. PromptQuorum hat diese Sets nicht getestet.
+- Laut Preisfußnote des Shops enthalten die Preise nach einer Betreibererklärung gemäß § 12 Abs. 3 UStG 0 % Mehrwertsteuer; die AGB (§ 12) wenden das auf Kunden mit Wohnsitz in Deutschland an. Seiten des Unternehmens nennen Module von SunPro, Hyundai, JA Solar und Bauer Solar für die Serien Basic, Max
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- 1.149 € (regulär 1.349 €)
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- 1.299 € (regulär 1.899 €)
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- 1.599 € (regulär 1.899 €)
+- Laut FAQ von balkonstrom.com (gelesen am 23. Dezember 2026) führt der Shop Speicher von Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles und Marstek; Speicher von Anker, Hoymiles und Zendure lassen sich laut FAQ nachrüsten, weil diese Geräte einen Wechselrichter enthalten. Auf der Startseite waren als
+- Lieferung, Rückgabe und Bedingungen laut Shop
+- Lieferung: Laut Seite „Zahlung und Versand“ (gelesen am 23. Dezember 2026) wird nach Deutschland (ohne deutsche Inseln) und Österreich geliefert, in der Regel in 2 bis 5 Werktagen. Balkonkraftwerke gehen per Spedition, aufgeführt mit 69 Euro in Deutschland und 139 Euro in Österreich für 1 bis 4 Modu
+- Rückgabe: Die Widerrufsbelehrung (gelesen am 23. Dezember 2026) nennt 14 Tage ab Erhalt der letzten Ware und sagt, der Kunde trage die unmittelbaren Rücksendekosten. Für Rücksendungen per Spedition nennt sie 25, 75 und 150 Euro (Paket, Halbpalette, Palette) für Deutschland und 30, 90 und 199 Euro fü
+- Garantie: Laut FAQ geben die Hersteller die Garantien und Balkonstrom wickelt den Vorgang mit ihnen ab; Balkonstrom selbst gebe 10 Jahre auf seine MC-4-Verlängerungskabel und AC-Anschlusskabel.
+- Vertrag: Laut AGB (gelesen am 23. Dezember 2026) ist die Vertragssprache Deutsch und es gilt deutsches Recht, wobei zwingende Verbraucherschutzvorschriften des Wohnsitzstaats des Käufers unberührt bleiben.
+- Was Bewertungsplattformen und Presse sagen
+- Trusted Shops (Seite gelesen am 23. Dezember 2026) zeigt für balkonstrom.com 4,91 aus insgesamt 1.222 Bewertungen und führt den Shop als zertifiziert seit dem 25. April 2024; laut Seite vergeben 91 % der Bewertenden die Höchstnote mit fünf Sternen. Die Zusammenfassung im Profil, die laut Trusted Sho
+- Die Trustpilot-Seite konnte PromptQuorum am 23. Dezember 2026 nicht lesen, weil sie automatisierte Zugriffe blockierte; eine Google-Bewertung hat PromptQuorum nicht gelesen.
+- Smart Home Fox, eine deutsche Bewertungsseite, die Affiliate-Provisionen offenlegt, schrieb auf einer zuletzt am 6. Dezember 2025 aktualisierten Seite, sie habe ein 900-W-Set bestellt und innerhalb von fünf Tagen erhalten. Sie berichtet außerdem, Bewertungsportale kritisierten am häufigsten die Sped
+- Laut der Seite „Testsieger“ von balkonstrom.com nannte energie-solar-erfahrungen.de das Unternehmen in einem Vergleich vom 11/2025 „Bester Anbieter“ und Energiemagazin.com vergab (03/2025) „Sehr gut“; PromptQuorum hat diese Beiträge nicht geöffnet. Dieselbe Seite sagt, das TÜV-SÜD-Zeichen beziehe si
+- Wo balkonstrom.com in der Balkonkraftwerk-Kette steht
+- balkonstrom.com verkauft Sets, die Module, Wechselrichter und Speicher anderer Hersteller kombinieren; die Startseite nennt Hoymiles-Wechselrichter und die oben genannten Speichermarken. Die Story-Seite sagt, die Kabel würden von einem deutschen Partner in Deutschland hergestellt, und der Partnerart
+- Die FAQ von balkonstrom.com sagt, dass nach Deutschland und Österreich geliefert wird und andere Länder derzeit nicht möglich sind; Leser anderswo sollten daher davon ausgehen, dass der Shop sie nicht beliefert, bis er etwas anderes angibt. Die Showroom-Seiten nennen Uettingen, Besuch nur nach Termi
+- Dieses Profil fasst öffentliche Informationen zusammen und ist keine Rechts-, Steuer- oder Kaufberatung. Bedingungen, Preise und Lieferregeln können sich ändern; vor einer Bestellung die Seiten des Shops lesen.
+- Wer betreibt balkonstrom.com?
+- Laut Impressum (gelesen am 23. Dezember 2026) betreibt die Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, balkonstrom.com; sie ist beim Amtsgericht Würzburg unter HRB 16881 eingetragen, Geschäftsführer ist Markus Hemrich. Einen Registerauszug hat PromptQuorum nicht gelesen.
+- Wann wurde Balkonstrom gegründet?
+- Die Quellen weichen ab. Die Story-Seite des Unternehmens sagt „seit 2020“, ein Partnerartikel von Jurchen Technology vom 20. Dezember 2023 nennt 2021, und companyhouse.de führt den 3. August 2023 als Eintragungsdatum (Seite am 23. Dezember 2026 nicht erneut geöffnet). PromptQuorum kann nicht sagen, 
+- Liefert balkonstrom.com auch außerhalb von Deutschland und Österreich?
+- Laut FAQ (gelesen am 23. Dezember 2026) wird nach Deutschland und Österreich geliefert; andere Länder sind derzeit nicht möglich. Die Seite „Zahlung und Versand“ schließt deutsche Inseln aus.
+- Welche Speichermarken verkauft balkonstrom.com?
+- Laut FAQ (gelesen am 23. Dezember 2026) führt der Shop Speicher von Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles und Marstek. Laut FAQ lassen sich Geräte von Anker, Hoymiles und Zendure nachrüsten, weil sie einen Wechselrichter enthalten.
+- Wie lange dauert die Lieferung und was kostet die Spedition?
+- Laut Seite „Zahlung und Versand“ (gelesen am 23. Dezember 2026) dauert die Lieferung in der Regel 2 bis 5 Werktage. Die Spedition für 1 bis 4 Module ist mit 69 Euro in Deutschland und 139 Euro in Österreich aufgeführt; Speicherpakete bis 9 Stück sind als kostenlos aufgeführt.
+- Wie sind die Rückgabebedingungen bei balkonstrom.com?
+- Laut Widerrufsbelehrung (gelesen am 23. Dezember 2026) beträgt die Widerrufsfrist 14 Tage ab Erhalt der letzten Ware, und der Kunde trägt die unmittelbaren Rücksendekosten, für Speditionsrücksendungen ab 25 Euro in Deutschland und 30 Euro in Österreich aufgeführt. Vor der Bestellung die Belehrung se
+- Verkauft balkonstrom.com auch an Unternehmen?
+- Laut B2B-Seite (gelesen am 23. Dezember 2026) bietet das Unternehmen Lösungen für Wiederverkäufer, Handwerksbetriebe, Energieberater und größere Projekte an und nennt b2b@balkonstrom.com als Kontakt. Eine Preisliste oder Bedingungen für Geschäftskunden hat PromptQuorum nicht gelesen.
+- Was sagen Bewertungen über balkonstrom.com?
+- Trusted Shops zeigt 4,91 aus insgesamt 1.222 Bewertungen (Seite gelesen am 23. Dezember 2026); die KI-erstellte Zusammenfassung der Nutzerbewertungen nennt schnelle Lieferung und einzelne Wünsche nach mehr Installationsinformationen. Smart Home Fox, das Affiliate-Links offenlegt, berichtet in einige
+- Worauf bezieht sich das TÜV-SÜD-Zeichen auf balkonstrom.com?
+- Laut Seite „Testsieger“ von balkonstrom.com (gelesen am 23. Dezember 2026) bezieht sich das Zeichen auf CMS Standard 80, Produkt EE01, das das Unternehmen als ergänzendes Vertrauenssignal bezeichnet. PromptQuorum hat kein TÜV-SÜD-Zertifikat gelesen und kann das Zeichen keinen bestimmten Produkten zu
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom: Showroom Uettingen
+- https://www.balkonstrom.com/pages/showroom
+- Balkonstrom: Showroom-Übersicht
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- Balkonstrom: Zahlung und Versand
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- Balkonstrom: Widerrufsbelehrung
+- https://www.balkonstrom.com/pages/agb
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom: Abholung in Uettingen
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom: Seite „Testsieger“
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom: Blogbeitrag zu deutschen Anbietern
+- https://www.balkonstrom.com/
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops: Profil von balkonstrom.com
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology: Partnerartikel vom 20. Dezember 2023
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de: Balkonstrom GmbH (HTTP 403 am 23. Dezember 2026)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern: Seite zum Balkonkraftwerk
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox: Seite zu Balkonstrom
+- Balkonstrom GmbH (balkonstrom.com) : profil de l\'entreprise
+- Balkonstrom GmbH : profil de l\'entreprise balkonstrom.com
+- Profil de Balkonstrom GmbH : siège à Uettingen, livraison Allemagne et Autriche, marques de stockage et conditions de la boutique, lu le 23 décembre 2026.
+- Lecteurs qui se renseignent sur Balkonstrom GmbH (balkonstrom.com) comme entreprise, sans intention de comparaison d\'achat
+- D\'après les mentions légales (Impressum) de balkonstrom.com, lues le 23 décembre 2026, la boutique est exploitée par Balkonstrom GmbH à Uettingen, près de Wurtzbourg, avec Markus Hemrich comme gérant. Ce profil expose ce que disent les pages de l\'entreprise, une plateforme d\'avis, l\'article d\'u
+- **D\'après ses mentions légales (lues le 23 décembre 2026), balkonstrom.com est exploité par Balkonstrom GmbH à Uettingen, près de Wurtzbourg (HRB 16881, Amtsgericht Würzburg). Sa FAQ indique une livraison en Allemagne et en Autriche uniquement. PromptQuorum n\'a testé aucun produit.**
+- Balkonstrom GmbH : points clés
+- D\'après ses mentions légales (lues le 23 décembre 2026), l\'exploitant de balkonstrom.com est Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, inscrite à l\'Amtsgericht Würzburg sous le numéro HRB 16881 ; Markus Hemrich y figure comme gérant.
+- L\'annuaire companyhouse.de indique le 3 août 2023 comme date d\'inscription ; PromptQuorum n\'a pas pu rouvrir cette page le 23 décembre 2026 (HTTP 403). La page « histoire » de l\'entreprise dit « depuis 2020 », et un article partenaire de Jurchen Technology du 20 décembre 2023 indique une fondati
+- D\'après sa FAQ (lue le 23 décembre 2026), balkonstrom.com livre en Allemagne et en Autriche ; les autres pays ne sont pas possibles pour le moment. La page du showroom cite Uettingen, visite sur rendez-vous uniquement.
+- Sur sa page d\'accueil (lue le 23 décembre 2026), balkonstrom.com présentait trois kits les plus vendus de 1 149 à 1 599 euros avec du stockage Anker, Hoymiles et SunEnergyXT ; son menu cite aussi EcoFlow, Zendure et Marstek.
+- Trusted Shops affiche 4,91 sur 1 222 évaluations pour balkonstrom.com, certifié depuis le 25 avril 2024 (page lue le 23 décembre 2026). PromptQuorum n\'a pas pu lire Trustpilot, qui bloquait les accès automatisés.
+- Les chiffres de l\'entreprise elle-même, plus de 50 000 clients et plus de 100 000 modules installés, sont des allégations commerciales que PromptQuorum n\'a pas pu vérifier.
+- Balkonstrom GmbH : aperçu de l\'entreprise
+- Chaque entrée ci-dessous reprend la source citée et a été lue le 23 décembre 2026, sauf mention contraire. La date d\'inscription provient d\'un annuaire que PromptQuorum n\'a pas pu rouvrir ; PromptQuorum n\'a lu aucun extrait de registre.
+- D\'après ses mentions légales (lues le 23 décembre 2026), balkonstrom.com est exploité par Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, HRB 16881 à l\'Amtsgericht Würzburg.
+- Balkonstrom GmbH vend des kits solaires de balcon et du stockage en ligne et dans un showroom près de Wurtzbourg ; les faits ci-dessous viennent de ses propres pages, d\'un annuaire et d\'une plateforme d\'avis. PromptQuorum n\'a pas testé ses produits.
+- Balkonstrom GmbH (mentions légales)
+- Wertheimer Str. 8, 97292 Uettingen
+- Amtsgericht Würzburg, HRB 16881 (mentions légales)
+- Markus Hemrich (mentions légales)
+- 3 août 2023 (companyhouse.de, non rouvert)
+- Allemagne et Autriche (FAQ)
+- Uettingen, sur rendez-vous (page du showroom)
+- 50 000+ clients (déclaration propre, non vérifiée)
+- Chronologie de Balkonstrom GmbH
+- Les dates ci-dessous viennent de la source citée (lue le 23 décembre 2026). Elles ne concordent pas, et PromptQuorum n\'a lu aucun extrait de registre.
+- 2020 : la page « histoire » de balkonstrom.com dit « expert du balcon solaire depuis 2020 ».
+- 2021 : un article partenaire de Jurchen Technology indique une fondation en 2021 et dit que Balkonstrom a vendu, la première année, des systèmes enfichables totalisant environ trois mégawatts ; PromptQuorum n\'a lu aucun justificatif de ventes.
+- 3 août 2023 : date d\'inscription indiquée par companyhouse.de (page non rouverte le 23 décembre 2026, HTTP 403).
+- 20 décembre 2023 : date de l\'article partenaire de Jurchen Technology.
+- 25 avril 2024 : Trusted Shops indique balkonstrom.com comme certifié depuis cette date.
+- Avril 2026 : un article de blog de l\'entreprise (mis à jour le 26 novembre 2026) dit qu\'un showroom ouvre à Munich à partir d\'avril 2026 ; les pages de showroom lues par PromptQuorum ne citent qu\'Uettingen.
+- Kits et prix tels qu\'affichés par la boutique
+- Sur la page d\'accueil de balkonstrom.com (lue le 23 décembre 2026), trois kits les plus vendus étaient affichés. Les prix sont en euros, tels que la boutique les montre, avec son prix habituel entre parenthèses. PromptQuorum n\'a pas testé ces kits.
+- La note de bas de page sur les prix indique qu\'ils comprennent une TVA de 0 % après une déclaration de l\'exploitant selon le § 12 al. 3 UStG ; les CGV (§ 12) l\'appliquent aux clients résidant en Allemagne. Les pages de l\'entreprise citent des modules SunPro, Hyundai, JA Solar et Bauer Solar pour
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- 1 149 € (habituel 1 349 €)
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- 1 299 € (habituel 1 899 €)
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- 1 599 € (habituel 1 899 €)
+- Marques de stockage listées par la boutique
+- D\'après la FAQ de balkonstrom.com (lue le 23 décembre 2026), la boutique propose du stockage Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles et Marstek, et le stockage Anker, Hoymiles et Zendure peut être ajouté à une installation existante parce que ces appareils intègrent un onduleur. Sa page d\'a
+- Livraison, retours et conditions selon la boutique
+- Livraison : d\'après la page « paiement et expédition » (lue le 23 décembre 2026), la livraison couvre l\'Allemagne (hors îles allemandes) et l\'Autriche, en général en 2 à 5 jours ouvrés. Les centrales de balcon partent par transporteur, indiquées à 69 euros en Allemagne et 139 euros en Autriche po
+- Retours : l\'information sur la rétractation (lue le 23 décembre 2026) donne 14 jours à compter de la réception du dernier article et précise que le client supporte les frais directs de retour. Pour les retours par transporteur, elle indique 25, 75 et 150 euros (colis, demi-palette, palette) pour l\
+- Garantie : d\'après la FAQ, les fabricants fournissent les garanties et Balkonstrom gère la démarche avec eux, et Balkonstrom donne lui-même 10 ans sur ses rallonges MC-4 et ses câbles de raccordement AC.
+- Contrat : selon les CGV (lues le 23 décembre 2026), la langue du contrat est l\'allemand et le droit allemand s\'applique, sans porter atteinte aux règles impératives de protection des consommateurs du pays de résidence de l\'acheteur.
+- Ce que disent les plateformes d\'avis et la presse
+- Trusted Shops (page lue le 23 décembre 2026) affiche pour balkonstrom.com 4,91 sur 1 222 évaluations au total, dont 91 % à cinq étoiles, et indique la boutique comme certifiée depuis le 25 avril 2024. Le résumé du profil, que Trusted Shops dit généré par un système d\'IA à partir des avis des utilis
+- PromptQuorum n\'a pas pu lire la page Trustpilot le 23 décembre 2026, car elle bloquait les accès automatisés, et n\'a lu aucune note Google.
+- Smart Home Fox, un site allemand d\'avis qui déclare percevoir des commissions d\'affiliation, a écrit, sur une page mise à jour pour la dernière fois le 6 décembre 2025, avoir commandé un kit de 900 W et l\'avoir reçu en cinq jours. Il rapporte aussi que les portails d\'avis critiquent le plus souv
+- D\'après la page « Testsieger » de balkonstrom.com, energie-solar-erfahrungen.de a désigné l\'entreprise meilleur fournisseur dans une comparaison datée de 11/2025 et Energiemagazin.com lui a attribué « Sehr gut » (03/2025) ; PromptQuorum n\'a pas ouvert ces avis. La même page dit que le sigle TÜV S
+- Place de balkonstrom.com dans la chaîne du solaire de balcon
+- balkonstrom.com vend des kits qui combinent modules, onduleurs et stockage d\'autres fabricants ; sa page d\'accueil cite des onduleurs Hoymiles et les marques de stockage ci-dessus. La page « histoire » dit que ses câbles sont fabriqués en Allemagne par un partenaire allemand, et l\'article partena
+- La FAQ de balkonstrom.com indique que la livraison se fait en Allemagne et en Autriche et que les autres pays ne sont pas possibles pour le moment ; les lecteurs d\'autres pays doivent donc considérer que la boutique ne les livre pas tant qu\'elle n\'indique pas le contraire. Les pages de showroom c
+- Ce profil résume des informations publiques et ne constitue ni un conseil juridique, fiscal ou d\'achat. Les conditions, les prix et les règles de livraison peuvent changer ; lisez les pages de la boutique avant de commander.
+- Qui exploite balkonstrom.com ?
+- D\'après ses mentions légales (lues le 23 décembre 2026), balkonstrom.com est exploité par Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, inscrite à l\'Amtsgericht Würzburg sous le numéro HRB 16881, avec Markus Hemrich comme gérant. PromptQuorum n\'a lu aucun extrait de registre.
+- Quand Balkonstrom a-t-elle été fondée ?
+- Les sources divergent. La page « histoire » de l\'entreprise dit « depuis 2020 », un article partenaire de Jurchen Technology du 20 décembre 2023 indique 2021, et companyhouse.de cite le 3 août 2023 comme date d\'inscription (page non rouverte le 23 décembre 2026). PromptQuorum ne peut pas dire quel
+- balkonstrom.com livre-t-il en dehors de l\'Allemagne et de l\'Autriche ?
+- D\'après sa FAQ (lue le 23 décembre 2026), la livraison se fait en Allemagne et en Autriche et les autres pays ne sont pas possibles pour le moment. Sa page « paiement et expédition » exclut les îles allemandes.
+- Quelles marques de stockage balkonstrom.com propose-t-il ?
+- D\'après sa FAQ (lue le 23 décembre 2026), la boutique propose du stockage Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles et Marstek. La FAQ indique que les appareils Anker, Hoymiles et Zendure peuvent être ajoutés après coup parce qu\'ils intègrent un onduleur.
+- Quel est le délai de livraison et que coûte le transport ?
+- D\'après sa page « paiement et expédition » (lue le 23 décembre 2026), la livraison prend en général 2 à 5 jours ouvrés. Le transport pour 1 à 4 modules est indiqué à 69 euros en Allemagne et 139 euros en Autriche ; les colis de stockage jusqu\'à 9 unités sont indiqués comme gratuits.
+- Quelles sont les conditions de retour chez balkonstrom.com ?
+- D\'après son information sur la rétractation (lue le 23 décembre 2026), le délai est de 14 jours à compter de la réception du dernier article et le client supporte les frais directs de retour, indiqués à partir de 25 euros en Allemagne et de 30 euros en Autriche pour les retours par transporteur. Li
+- balkonstrom.com vend-il aux entreprises ?
+- D\'après sa page B2B (lue le 23 décembre 2026), l\'entreprise propose des solutions pour revendeurs, artisans, conseillers en énergie et projets de plus grande ampleur et donne b2b@balkonstrom.com comme contact. PromptQuorum n\'a lu aucun tarif ni aucune condition pour les clients professionnels.
+- Que disent les avis sur balkonstrom.com ?
+- Trusted Shops affiche 4,91 sur 1 222 évaluations au total (page lue le 23 décembre 2026), et son résumé généré par IA des avis mentionne une livraison rapide et quelques souhaits de plus d\'informations sur l\'installation. Smart Home Fox, qui déclare ses liens d\'affiliation, rapporte des problèmes
+- À quoi renvoie le sigle TÜV SÜD sur balkonstrom.com ?
+- D\'après la page « Testsieger » de balkonstrom.com (lue le 23 décembre 2026), le sigle renvoie à la norme CMS Standard 80, produit EE01, que l\'entreprise présente comme un signal de confiance complémentaire. PromptQuorum n\'a lu aucun certificat TÜV SÜD et ne peut pas rattacher le sigle à des produ
+- https://www.balkonstrom.com/pages/impressum
+- Balkonstrom : mentions légales
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- Balkonstrom : page histoire
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom : showroom d\'Uettingen
+- https://www.balkonstrom.com/pages/showroom
+- Balkonstrom : aperçu des showrooms
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- Balkonstrom : paiement et expédition
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- Balkonstrom : information sur la rétractation
+- https://www.balkonstrom.com/pages/agb
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom : retrait à Uettingen
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom : page Testsieger
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom : blog sur les fournisseurs allemands
+- https://www.balkonstrom.com/
+- Balkonstrom : page d\'accueil
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops : profil de balkonstrom.com
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology : article partenaire du 20 décembre 2023
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de : Balkonstrom GmbH (HTTP 403 le 23 décembre 2026)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern : page sur la centrale de balcon
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox : page sur Balkonstrom
+- Balkonstrom GmbH（balkonstrom.com）の会社概要
+- Balkonstrom GmbH会社概要とショップ条件
+- Balkonstrom GmbHの会社概要です。ウエッティンゲンの登記、ドイツとオーストリアへの配送、蓄電池ブランド、販売条件を、2026年12月23日に読み取った情報源で整理します。
+- 購入比較ではなく、企業としてのBalkonstrom GmbH（balkonstrom.com）を調べている読者向け
+- 2026年12月23日に読み取ったbalkonstrom.comのImpressum（法的表示）によると、このショップはヴュルツブルク近郊ウエッティンゲンのBalkonstrom GmbHが運営し、代表取締役としてMarkus Hemrich氏が記載されています。本記事では、同社自身のページ、レビュー・プラットフォーム、供給元のパートナー記事、レビューサイトが述べている内容を整理します。PromptQuorumはBalkonstromの製品をテストも購入もしていません。
+- **Impressum（2026年12月23日に読み取り）によると、balkonstrom.comはヴュルツブルク近郊ウエッティンゲンのBalkonstrom GmbH（HRB 16881、ヴュルツブルク区裁判所）が運営しています。FAQでは配送先はドイツとオーストリアのみとされています。PromptQuorumは製品をテストしていません。**
+- Impressum（2026年12月23日に読み取り）によると、balkonstrom.comの運営者はBalkonstrom GmbH（Wertheimer Str. 8、97292 Uettingen）で、ヴュルツブルク区裁判所にHRB 16881として登記されており、代表取締役としてMarkus Hemrich氏が記載されています。
+- ディレクトリサイトcompanyhouse.deは登記日を2023年8月3日としていますが、PromptQuorumは2026年12月23日にそのページを開き直せませんでした（HTTP 403）。同社のストーリーページは「2020年から」と述べ、Jurchen Technologyの2023年12月20日付パートナー記事は2021年設立としています。
+- FAQ（2026年12月23日に読み取り）によると、balkonstrom.comはドイツとオーストリアに配送し、他の国は現在不可とされています。ショールームのページはウエッティンゲンを挙げ、見学は予約制のみとしています。
+- トップページ（2026年12月23日に読み取り）では、AnkerやHoymiles、SunEnergyXTの蓄電池を組み合わせた売れ筋セット3種が1,149〜1,599ユーロで掲載されていました。メニューにはEcoFlow、Zendure、Marstekも挙がっています。
+- Trusted Shopsはbalkonstrom.comについて1,222件の評価で4.91を表示し、2024年4月25日から認証済みとしています（ページは2026年12月23日に読み取り）。TrustpilotはPromptQuorumの自動アクセスを遮断したため、読み取れませんでした。
+- 同社自身が述べる5万人以上の顧客と10万枚以上の設置モジュールという数字は宣伝上の主張であり、PromptQuorumは裏付けとなる資料を読み取っていません。
+- 以下の各項目は、特記がない限り、挙げた情報源の記載を2026年12月23日に読み取ったものです。登記日は、PromptQuorumが開き直せなかったディレクトリサイトの記載で、登記簿抄本そのものは読み取っていません。
+- Impressum（2026年12月23日に読み取り）によると、balkonstrom.comはWertheimer Str. 8、97292 UettingenのBalkonstrom GmbH（ヴュルツブルク区裁判所HRB 16881）が運営しています。
+- Balkonstrom GmbHはバルコニー向けソーラーセットと蓄電池をオンラインとヴュルツブルク近郊のショールームで販売しています。以下の事実は同社のページ、ディレクトリ、レビュー・プラットフォームによるもので、PromptQuorumは製品をテストしていません。
+- Balkonstrom GmbH（Impressum）
+- Wertheimer Str. 8、97292 Uettingen
+- ヴュルツブルク区裁判所 HRB 16881（Impressum）
+- Markus Hemrich氏（Impressum）
+- 2023年8月3日（companyhouse.de、再度開けず）
+- ウエッティンゲン、予約制のみ（ショールームのページ）
+- 以下の日付は、挙げた情報源の記載を2026年12月23日に読み取ったものです。内容は一致しておらず、PromptQuorumは登記簿抄本を読み取っていません。
+- 2020年：balkonstrom.comのストーリーページに「2020年からバルコニー発電の専門家」とあります。
+- 2021年：Jurchen Technologyのパートナー記事は2021年設立としており、Balkonstromは初年度に合計約3メガワットのプラグイン式システムを販売したと述べています。PromptQuorumは販売記録を読み取っていません。
+- 2023年8月3日：companyhouse.deが示す登記日です（2026年12月23日にページを開き直せず、HTTP 403）。
+- 2023年12月20日：Jurchen Technologyのパートナー記事の日付です。
+- 2024年4月25日：Trusted Shopsはこの日付からbalkonstrom.comを認証済みとしています。
+- 2026年4月：同社のブログ記事（2026年11月26日更新）は、2026年4月からミュンヘンでショールームを開くと述べています。PromptQuorumが読み取ったショールームのページにはウエッティンゲンしかありません。
+- balkonstrom.comのトップページ（2026年12月23日に読み取り）には、売れ筋セット3種が掲載されていました。価格はショップ表示のユーロ建てで、括弧内は同店の通常価格です。PromptQuorumはこれらのセットをテストしていません。
+- 価格の注記には、事業者としての申告に基づき、価格に消費税0％が適用されるとあります（§ 12 Abs. 3 UStG）。利用規約（AGB § 12）は、これをドイツ国内に居住する顧客に適用するとしています。同社の各ページはBasic、Max、PremiumシリーズのモジュールとしてSunPro、Hyundai、JA Solar、Bauer Solarを挙げていますが、どのブランドがどのシリーズかは一致していません。個別のセットの商品ページをお読みください。
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- balkonstrom.comのFAQ（2026年12月23日に読み取り）によると、同店はAnker、EcoFlow、SunEnergyXT、Zendure、Hoymiles、Marstekの蓄電池を扱っており、Anker、Hoymiles、Zendureの蓄電池はインバーターを内蔵しているため既存システムに後付けできるとされています。トップページには新着としてAnker SOLIX Solarbank 4 E5000 PRO（5,000 Wh、1,399ユーロ、通常1,899）とHoymiles HiBattery 4020 X（4,020 Wh、859ユーロ、通常1,099）が掲載されてい
+- 配送：支払いと配送のページ（2026年12月23日に読み取り）によると、配送先はドイツ（ドイツの島を除く）とオーストリアで、通常2〜5営業日です。バルコニー発電セットは運送会社便で、モジュール1〜4枚の場合ドイツ69ユーロ、オーストリア139ユーロと記載されています。9個までの蓄電池の宅配便は両国とも無料と記載され、ウエッティンゲンでの受け取りは予約制で無料です。
+- 返品：撤回に関する案内（2026年12月23日に読み取り）は、最後の商品を受け取った日から14日間とし、返送の直接費用は顧客が負担するとしています。運送会社便での返送費用は、ドイツが25、75、150ユーロ（宅配便、ハーフパレット、パレット）、オーストリアが30、90、199ユーロと記載されています。FAQには、未使用のアクセサリー向けに60日間の任意交換があり、バルコニー発電セット、蓄電池、セット商品は対象外とあります。
+- 保証：FAQによると、保証はメーカーが提供し、Balkonstromがメーカーとの手続きを担います。また、Balkonstrom自身がMC-4延長ケーブルとAC接続ケーブルに10年を付けるとされています。
+- 契約：AGB（2026年12月23日に読み取り）によると、契約言語はドイツ語で、ドイツ法が適用されます。ただし、購入者の居住国の強行的な消費者保護規定は影響を受けません。
+- Trusted Shops（ページは2026年12月23日に読み取り）はbalkonstrom.comについて、評価合計1,222件で4.91と表示し、2024年4月25日から認証済みとしています。同ページによると、評価の91％が最高点の星5つです。プロフィールの要約は、Trusted Shopsによればユーザーレビューからシステムが自動生成したもので、迅速な配送、親切な対応、適正な価格に触れ、設置についてもっと情報を望む顧客もいるとしています。
+- Trustpilotのページは自動アクセスを遮断したため、PromptQuorumは2026年12月23日に読み取れず、Googleの評価も読み取っていません。
+- ドイツのレビューサイトSmart Home Foxは、アフィリエイト報酬を得ていると明記したうえで、最終更新2025年12月6日のページで、900 Wセットを注文して5日以内に受け取ったと書いています。また、レビューサイトでは運送会社便の配送（オーストリア向けを含む）と、ときどき部品が欠けていることへの指摘が最も多いと報告しています。PromptQuorumはどのセットもテストしていません。
+- balkonstrom.comの「Testsieger」ページによると、energie-solar-erfahrungen.deは2025年11月付の比較で同社を最良の事業者とし、Energiemagazin.comは2025年3月に「Sehr gut」を付けたとされています。PromptQuorumはこれらの記事を開いていません。同ページはTÜV SÜDのマークがCMS Standard 80、製品EE01に関するものだと述べています。PromptQuorumはTÜV SÜDの証明書を読み取っておらず、マークを特定の製品に結び付けることはできません。
+- バルコニーソーラーの流通でのbalkonstrom.comの位置
+- balkonstrom.comは、他社のモジュール、インバーター、蓄電池を組み合わせたセットを販売しており、トップページにはHoymilesのインバーターと上記の蓄電池ブランドが挙がっています。ストーリーページはケーブルをドイツのパートナーがドイツ国内で製造していると述べ、Jurchen Technologyのパートナー記事はJurchenをケーブルメーカーとして挙げています。同社のB2Bページは、再販業者、工事業者、エネルギーアドバイザー、プロジェクト向けの供給を案内しています。公益事業者SWK Stadtwerke Kaiserslauternのページは、Balkonstromブランドを紹
+- balkonstrom.comのFAQは、配送先がドイツとオーストリアで、他の国は現在不可と述べています。このため、日本から注文できるとは記載されておらず、同店が別途明記するまでは日本への配送はないものと考えるのが妥当です。ショールームのページはウエッティンゲンを挙げ、予約制のみで、FAQは予約なしの来店はできないとしています。同社のブログ記事は2026年4月からミュンヘンでショールームを開くと述べていますが、PromptQuorumが読み取ったページにミュンヘンの住所は見つかりませんでした。
+- 本記事は公開情報の要約であり、法律・税務・購入に関する助言ではありません。条件、価格、配送ルールは変わる場合があります。注文前にショップ自身のページをお読みください。
+- balkonstrom.comを運営しているのは誰ですか？
+- Impressum（2026年12月23日に読み取り）によると、balkonstrom.comはWertheimer Str. 8、97292 UettingenのBalkonstrom GmbHが運営し、ヴュルツブルク区裁判所にHRB 16881として登記されており、代表取締役はMarkus Hemrich氏です。PromptQuorumは登記簿抄本を読み取っていません。
+- 情報源によって異なります。同社のストーリーページは「2020年から」、Jurchen Technologyの2023年12月20日付パートナー記事は2021年とし、companyhouse.deは登記日を2023年8月3日としています（2026年12月23日にページを開き直せませんでした）。どの開始時期が正しいか、PromptQuorumには判断できません。
+- balkonstrom.comはドイツとオーストリア以外にも配送しますか？
+- FAQ（2026年12月23日に読み取り）によると、配送先はドイツとオーストリアで、他の国は現在不可とされています。支払いと配送のページはドイツの島を除外しています。
+- balkonstrom.comはどの蓄電池ブランドを扱っていますか？
+- FAQ（2026年12月23日に読み取り）によると、Anker、EcoFlow、SunEnergyXT、Zendure、Hoymiles、Marstekの蓄電池を扱っています。FAQは、Anker、Hoymiles、Zendureの製品はインバーターを内蔵しているため後付けできるとしています。
+- 配送にはどのくらいかかり、運送会社便の費用はいくらですか？
+- 支払いと配送のページ（2026年12月23日に読み取り）によると、配送は通常2〜5営業日です。モジュール1〜4枚の運送会社便はドイツ69ユーロ、オーストリア139ユーロと記載され、9個までの蓄電池の宅配便は無料と記載されています。
+- balkonstrom.comの返品条件はどうなっていますか？
+- 撤回に関する案内（2026年12月23日に読み取り）によると、撤回期間は最後の商品を受け取った日から14日間で、返送の直接費用は顧客負担です。運送会社便での返送費用はドイツで25ユーロから、オーストリアで30ユーロからと記載されています。注文前に案内そのものをお読みください。
+- balkonstrom.comは法人にも販売しますか？
+- B2Bページ（2026年12月23日に読み取り）によると、同社は再販業者、工事業者、エネルギーアドバイザー、大規模プロジェクト向けのソリューションを案内し、連絡先としてb2b@balkonstrom.comを挙げています。PromptQuorumは法人向けの価格表や条件を読み取っていません。
+- balkonstrom.comのレビューではどう言われていますか？
+- Trusted Shopsは評価合計1,222件で4.91を表示し（ページは2026年12月23日に読み取り）、ユーザーレビューの自動要約は迅速な配送と、設置情報をもっと望む声に触れています。アフィリエイトリンクを明記するSmart Home Foxは、一部のレビューに運送会社便の配送問題があると報告しています。PromptQuorumはTrustpilotやGoogleのページを読み取っていません。
+- balkonstrom.comのTÜV SÜDマークは何を指していますか？
+- balkonstrom.comの「Testsieger」ページ（2026年12月23日に読み取り）によると、このマークはCMS Standard 80、製品EE01を指し、同社は補足的な信頼の目印と位置づけています。PromptQuorumはTÜV SÜDの証明書を読み取っておらず、マークを特定の製品に結び付けることはできません。
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom：ウエッティンゲンのショールーム
+- https://www.balkonstrom.com/pages/showroom
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- https://www.balkonstrom.com/pages/agb
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom：ウエッティンゲンでの受け取り
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom：Testsieger ページ
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom：ドイツの事業者に関するブログ
+- https://www.balkonstrom.com/
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops：balkonstrom.comのプロフィール
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology：2023年12月20日付パートナー記事
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de：Balkonstrom GmbH（2026年12月23日にHTTP 403）
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern：バルコニー発電のページ
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox：Balkonstromのページ
+- Balkonstrom GmbH（balkonstrom.com）公司简介
+- Balkonstrom GmbH公司简介与店铺条款
+- Balkonstrom GmbH公司简介：乌廷根的登记信息、德国与奥地利配送、储能品牌及店铺条款，资料均读取于2026年12月23日并注明来源。
+- 想了解Balkonstrom GmbH（balkonstrom.com）公司背景、而非比较选购的读者
+- 根据balkonstrom.com的Impressum（法律声明，读取于2026年12月23日），该店铺由维尔茨堡附近乌廷根的Balkonstrom GmbH运营，Markus Hemrich被列为董事总经理。本文梳理该公司自身页面、一个评价平台、供应商的合作文章和一个测评网站的说法。PromptQuorum没有测试或购买任何Balkonstrom产品。
+- **据Impressum（读取于2026年12月23日），balkonstrom.com由维尔茨堡附近乌廷根的Balkonstrom GmbH运营（HRB 16881，维尔茨堡地方法院）。其FAQ称仅配送至德国和奥地利。PromptQuorum没有测试任何产品。**
+- 据Impressum（读取于2026年12月23日），balkonstrom.com的运营方是Balkonstrom GmbH（Wertheimer Str. 8，97292 Uettingen），在维尔茨堡地方法院登记为HRB 16881；Markus Hemrich被列为董事总经理。
+- 名录网站companyhouse.de将登记日期列为2023年8月3日；PromptQuorum于2026年12月23日未能再次打开该页面（HTTP 403）。公司的故事页面称“自2020年起”，Jurchen Technology于2023年12月20日发布的合作文章称公司成立于2021年。
+- 据其FAQ（读取于2026年12月23日），balkonstrom.com配送至德国和奥地利，其他国家目前无法配送。展厅页面列出乌廷根，仅限预约参观。
+- 在首页（读取于2026年12月23日），balkonstrom.com列出三款热销套装，价格1,149至1,599欧元，搭配Anker、Hoymiles和SunEnergyXT储能；菜单中还列有EcoFlow、Zendure和Marstek。
+- Trusted Shops显示balkonstrom.com共有1,222条评价、评分4.91，自2024年4月25日起获认证（页面读取于2026年12月23日）。Trustpilot屏蔽了自动访问，PromptQuorum未能读取。
+- 公司自称拥有5万以上客户、10万以上已安装组件，这些是营销说法，PromptQuorum没有读取到可佐证的资料。
+- 除特别说明外，下列每一项均来自所列来源，读取于2026年12月23日。登记日期来自PromptQuorum未能再次打开的名录网站；PromptQuorum没有读取任何登记册摘录。
+- 据Impressum（读取于2026年12月23日），balkonstrom.com由Balkonstrom GmbH（Wertheimer Str. 8，97292 Uettingen，维尔茨堡地方法院HRB 16881）运营。
+- Balkonstrom GmbH通过线上渠道和维尔茨堡附近的展厅销售阳台光伏套装与储能；下列事实来自其自身页面、一个名录网站和一个评价平台。PromptQuorum没有测试其产品。
+- Balkonstrom GmbH（Impressum）
+- Wertheimer Str. 8，97292 Uettingen
+- 维尔茨堡地方法院，HRB 16881（Impressum）
+- Markus Hemrich（Impressum）
+- 2023年8月3日（companyhouse.de，未能再次打开）
+- 下列日期来自各自所列来源，读取于2026年12月23日。它们并不一致，PromptQuorum没有读取登记册摘录。
+- 2020年：balkonstrom.com的故事页面称“自2020年起的阳台光伏专家”。
+- 2021年：Jurchen Technology的合作文章称Balkonstrom成立于2021年，并称其首年销售的插电式系统总容量约三兆瓦；PromptQuorum没有读取销售记录。
+- 2023年8月3日：companyhouse.de列出的登记日期（2026年12月23日未能再次打开该页面，HTTP 403）。
+- 2023年12月20日：Jurchen Technology合作文章的日期。
+- 2024年4月25日：Trusted Shops自此日期起将balkonstrom.com列为已认证。
+- 2026年4月：公司博客文章（2026年11月26日更新）称慕尼黑展厅自2026年4月起开业；PromptQuorum读取的展厅页面只列出乌廷根。
+- 在balkonstrom.com首页（读取于2026年12月23日），列出了三款热销套装。价格为店铺显示的欧元价格，括号内为其自身的常规价。PromptQuorum没有测试这些套装。
+- 店铺的价格脚注称，在经营者声明后，价格适用0%增值税（§ 12 Abs. 3 UStG）；其条款（AGB § 12）将此适用于居住在德国的客户。公司页面为Basic、Max和Premium系列列出了SunPro、Hyundai、JA Solar和Bauer Solar的组件，对各品牌属于哪个系列说法不一致，因此请阅读具体套装的产品页面。
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- 据balkonstrom.com的FAQ（读取于2026年12月23日），店铺列出Anker、EcoFlow、SunEnergyXT、Zendure、Hoymiles和Marstek的储能产品，其中Anker、Hoymiles和Zendure的储能因内置逆变器而可加装到现有系统。首页将Anker SOLIX Solarbank 4 E5000 PRO（5,000 Wh，1,399欧元，常规价1,899）和Hoymiles HiBattery 4020 X（4,020 Wh，859欧元，常规价1,099）列为新品。列出某个品牌只是销售事实，并不说明供货协议；PromptQuorum没有测试这些产
+- 配送：据付款与配送页面（读取于2026年12月23日），配送范围为德国（不含德国岛屿）和奥地利，通常2至5个工作日。阳台光伏套装通过货运配送，1至4块组件列为德国69欧元、奥地利139欧元；最多9件的储能包裹在两国均列为免运费；在乌廷根自提需预约，免费。
+- 退货：撤销权说明（读取于2026年12月23日）给出自收到最后一件商品起14天，并称客户承担直接退货费用。货运退货费用列为德国25、75和150欧元（包裹、半托盘、托盘），奥地利30、90和199欧元。FAQ描述了针对未使用配件的60天自愿换货，并将阳台光伏套装、储能和成套产品排除在外。
+- 保修：据FAQ，保修由制造商提供，Balkonstrom负责与制造商办理手续，并称Balkonstrom自身对其MC-4延长线和交流连接线提供10年保修。
+- 合同：据AGB（读取于2026年12月23日），合同语言为德语，适用德国法律，买方居住国的强制性消费者保护规定不受影响。
+- Trusted Shops（页面读取于2026年12月23日）显示balkonstrom.com共1,222条评价、评分4.91，并列其自2024年4月25日起获认证。该页面称，其中91%的评价为最高的五星。其资料页的摘要据Trusted Shops称由AI系统根据用户评价生成，提到配送快、服务友好和价格合理，并称部分客户希望获得更多安装信息。
+- Trustpilot页面屏蔽了自动访问，PromptQuorum于2026年12月23日未能读取，也没有读取任何Google评分。
+- 德国评测网站Smart Home Fox声明会获得联盟佣金，它在最后更新于2025年12月6日的页面中写道，自己订购了一套900 W套装并在五天内收到。它还称，评价平台上最常见的批评涉及货运配送（包括发往奥地利）和偶尔缺少部件。PromptQuorum没有测试任何套装。
+- 据balkonstrom.com的“Testsieger”页面，energie-solar-erfahrungen.de在日期为2025年11月的对比中将其评为最佳供应商，Energiemagazin.com在2025年3月给出“Sehr gut”；PromptQuorum没有打开这些评价。同一页面称TÜV SÜD标志指向CMS Standard 80、产品EE01；PromptQuorum没有读取任何TÜV SÜD证书，无法把该标志对应到具体产品。
+- balkonstrom.com在阳台光伏链条中的位置
+- balkonstrom.com销售由其他厂商的组件、逆变器和储能组合而成的套装；首页列出Hoymiles逆变器和上述储能品牌。故事页面称其线缆由德国合作伙伴在德国制造，Jurchen Technology的合作文章将Jurchen列为线缆制造商。公司的B2B页面提供面向经销商、施工企业、能源顾问和项目的供货。公用事业公司SWK Stadtwerke Kaiserslautern的一个页面介绍了Balkonstrom品牌，并将购买按钮链接到balkonstrom.com。PromptQuorum没有读取任何供货合同或经销商名单。
+- balkonstrom.com的FAQ称配送至德国和奥地利，其他国家目前无法配送，因此其他地区的读者在店铺另行说明之前应假定该店不向其配送。展厅页面列出乌廷根，仅限预约参观，FAQ称不接受无预约到访。公司博客文章称慕尼黑展厅自2026年4月起开业；PromptQuorum在读取的页面上没有找到慕尼黑地址。
+- 本文汇总公开信息，不构成法律、税务或购买建议。条款、价格和配送规则可能变化；下单前请阅读店铺自身页面。
+- 据Impressum（读取于2026年12月23日），balkonstrom.com由Balkonstrom GmbH（Wertheimer Str. 8，97292 Uettingen）运营，在维尔茨堡地方法院登记为HRB 16881，董事总经理为Markus Hemrich。PromptQuorum没有读取登记册摘录。
+- 各来源不一致。公司的故事页面称“自2020年起”，Jurchen Technology于2023年12月20日发布的合作文章称2021年，companyhouse.de列出的登记日期为2023年8月3日（2026年12月23日未能再次打开该页面）。PromptQuorum无法判断哪个起始时间正确。
+- balkonstrom.com会配送到德国和奥地利以外吗？
+- 据其FAQ（读取于2026年12月23日），配送至德国和奥地利，其他国家目前无法配送。其付款与配送页面不含德国岛屿。
+- 据其FAQ（读取于2026年12月23日），店铺列出Anker、EcoFlow、SunEnergyXT、Zendure、Hoymiles和Marstek的储能产品。FAQ称Anker、Hoymiles和Zendure的产品因内置逆变器而可后加装。
+- 据其付款与配送页面（读取于2026年12月23日），配送通常需要2至5个工作日。1至4块组件的货运费用列为德国69欧元、奥地利139欧元；最多9件的储能包裹列为免运费。
+- 据其撤销权说明（读取于2026年12月23日），撤销期为自收到最后一件商品起14天，客户承担直接退货费用，货运退货费用列为德国起25欧元、奥地利起30欧元。下单前请阅读该说明本身。
+- 据其B2B页面（读取于2026年12月23日），公司提供面向经销商、施工企业、能源顾问和较大项目的方案，并给出b2b@balkonstrom.com作为联系方式。PromptQuorum没有读取面向企业客户的价格表或条款。
+- Trusted Shops显示共1,222条评价、评分4.91（页面读取于2026年12月23日），其AI生成的用户评价摘要提到配送快，也有人希望获得更多安装信息。声明联盟链接的Smart Home Fox称部分评价提到货运配送问题。PromptQuorum没有读取Trustpilot或Google页面。
+- balkonstrom.com上的TÜV SÜD标志指什么？
+- 据balkonstrom.com的“Testsieger”页面（读取于2026年12月23日），该标志指向CMS Standard 80、产品EE01，公司称其为补充性的信任信号。PromptQuorum没有读取任何TÜV SÜD证书，无法把该标志对应到具体产品。
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- https://www.balkonstrom.com/pages/showroom
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- https://www.balkonstrom.com/pages/agb
+- https://www.balkonstrom.com/pages/werksabholung
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- https://www.balkonstrom.com/
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops：balkonstrom.com资料页
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology：2023年12月20日合作文章
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de：Balkonstrom GmbH（2026年12月23日HTTP 403）
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern：阳台光伏页面
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox：Balkonstrom页面
+- Balkonstrom GmbH (balkonstrom.com): perfil de la empresa
+- Balkonstrom GmbH: perfil de la empresa balkonstrom.com
+- Perfil de Balkonstrom GmbH: sede en Uettingen, envíos a Alemania y Austria, marcas de baterías y condiciones de tienda, leído el 23 de diciembre de 2026.
+- Lectores que investigan Balkonstrom GmbH (balkonstrom.com) como empresa, sin intención de comparar para comprar
+- Según el Impressum (aviso legal) de balkonstrom.com, leído el 23 de diciembre de 2026, la tienda está gestionada por Balkonstrom GmbH en Uettingen, cerca de Wurzburgo, con Markus Hemrich como gerente. Este perfil recoge lo que dicen las páginas de la propia empresa, una plataforma de opiniones, el a
+- **Según su Impressum (leído el 23 de diciembre de 2026), balkonstrom.com está gestionada por Balkonstrom GmbH en Uettingen, cerca de Wurzburgo (HRB 16881, Amtsgericht Würzburg). Su FAQ indica envíos solo a Alemania y Austria. PromptQuorum no probó ningún producto.**
+- Balkonstrom GmbH: puntos clave
+- Según su Impressum (leído el 23 de diciembre de 2026), el operador de balkonstrom.com es Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, inscrita en el Amtsgericht Würzburg con el número HRB 16881; Markus Hemrich figura como gerente.
+- El directorio companyhouse.de indica el 3 de agosto de 2023 como fecha de inscripción; PromptQuorum no pudo volver a abrir esa página el 23 de diciembre de 2026 (HTTP 403). La página de historia de la empresa dice «desde 2020», y un artículo de socio de Jurchen Technology del 20 de diciembre de 2023
+- Según su FAQ (leída el 23 de diciembre de 2026), balkonstrom.com envía a Alemania y Austria; otros países no son posibles por ahora. La página del showroom cita Uettingen, visita solo con cita previa.
+- En su página de inicio (leída el 23 de diciembre de 2026), balkonstrom.com mostraba tres kits más vendidos de 1.149 a 1.599 euros con almacenamiento de Anker, Hoymiles y SunEnergyXT; su menú cita también EcoFlow, Zendure y Marstek.
+- Trusted Shops muestra 4,91 con 1.222 valoraciones para balkonstrom.com, certificada desde el 25 de abril de 2024 (página leída el 23 de diciembre de 2026). PromptQuorum no pudo leer Trustpilot, que bloqueó el acceso automatizado.
+- Las cifras de la propia empresa, más de 50.000 clientes y más de 100.000 módulos instalados, son afirmaciones de marketing que PromptQuorum no pudo verificar.
+- Balkonstrom GmbH: resumen de la empresa
+- Cada dato de abajo procede de la fuente citada y se leyó el 23 de diciembre de 2026, salvo que se indique otra cosa. La fecha de inscripción procede de un directorio que PromptQuorum no pudo volver a abrir; PromptQuorum no leyó ningún extracto del registro.
+- Según su Impressum (leído el 23 de diciembre de 2026), balkonstrom.com está gestionada por Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, HRB 16881 en el Amtsgericht Würzburg.
+- Balkonstrom GmbH vende kits solares de balcón y almacenamiento en línea y en un showroom cerca de Wurzburgo; los datos de abajo proceden de sus propias páginas, un directorio y una plataforma de opiniones. PromptQuorum no probó sus productos.
+- Balkonstrom GmbH (Impressum)
+- Wertheimer Str. 8, 97292 Uettingen
+- Amtsgericht Würzburg, HRB 16881 (Impressum)
+- Markus Hemrich (Impressum)
+- 3 ago 2023 (companyhouse.de, sin reabrir)
+- Uettingen, solo con cita previa (página del showroom)
+- 50.000+ clientes (propia, sin verificar)
+- Cronología de Balkonstrom GmbH
+- Las fechas de abajo proceden de la fuente citada en cada caso (leída el 23 de diciembre de 2026). No coinciden, y PromptQuorum no leyó ningún extracto del registro.
+- 2020: la página de historia de balkonstrom.com dice «experto en balcones solares desde 2020».
+- 2021: un artículo de socio de Jurchen Technology indica que Balkonstrom se fundó en 2021 y que en su primer año vendió sistemas enchufables por unos tres megavatios en total; PromptQuorum no leyó ningún registro de ventas.
+- 3 de agosto de 2023: fecha de inscripción indicada por companyhouse.de (página no reabierta el 23 de diciembre de 2026, HTTP 403).
+- 20 de diciembre de 2023: fecha del artículo de socio de Jurchen Technology.
+- 25 de abril de 2024: Trusted Shops indica balkonstrom.com como certificada desde esta fecha.
+- Abril de 2026: una entrada del blog de la empresa (actualizada el 26 de noviembre de 2026) dice que a partir de abril de 2026 abre un showroom en Múnich; las páginas de showroom que leyó PromptQuorum citan solo Uettingen.
+- Kits y precios según la tienda
+- En la página de inicio de balkonstrom.com (leída el 23 de diciembre de 2026) aparecían tres kits más vendidos. Los precios están en euros, tal como los muestra la tienda, con su precio habitual entre paréntesis. PromptQuorum no probó estos kits.
+- La nota al pie de precios indica que incluyen un 0 % de IVA tras una declaración del operador según el § 12 apdo. 3 UStG; sus condiciones (AGB, § 12) lo aplican a clientes residentes en Alemania. Las páginas de la empresa citan módulos de SunPro, Hyundai, JA Solar y Bauer Solar para las series Basic
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- 1.149 € (habitual 1.349 €)
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- 1.299 € (habitual 1.899 €)
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- 1.599 € (habitual 1.899 €)
+- Marcas de almacenamiento que lista la tienda
+- Según la FAQ de balkonstrom.com (leída el 23 de diciembre de 2026), la tienda lista almacenamiento de Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles y Marstek, y el de Anker, Hoymiles y Zendure se puede añadir a una instalación existente porque esos equipos incluyen un inversor. Su página de inicio 
+- Envío, devoluciones y condiciones según la tienda
+- Envío: según la página de pago y envío (leída el 23 de diciembre de 2026), el envío cubre Alemania (sin las islas alemanas) y Austria, normalmente en 2 a 5 días laborables. Las centrales de balcón se envían por transporte de mercancías, indicadas a 69 euros en Alemania y 139 euros en Austria para 1 
+- Devoluciones: el aviso de desistimiento (leído el 23 de diciembre de 2026) da 14 días desde la recepción del último artículo y dice que el cliente asume los costes directos de la devolución. Para devoluciones por transporte de mercancías indica 25, 75 y 150 euros (paquete, media palé, palé) para Ale
+- Garantía: según la FAQ, los fabricantes dan las garantías y Balkonstrom gestiona el trámite con ellos, y Balkonstrom da por sí misma 10 años en sus alargadores MC-4 y cables de conexión AC.
+- Contrato: según las AGB (leídas el 23 de diciembre de 2026), el idioma del contrato es el alemán y se aplica el derecho alemán, sin afectar a las normas imperativas de protección del consumidor del país de residencia del comprador.
+- Lo que dicen las plataformas de opiniones y la prensa
+- Trusted Shops (página leída el 23 de diciembre de 2026) muestra para balkonstrom.com 4,91 con 1.222 valoraciones en total, el 91 % de cinco estrellas, y lista la tienda como certificada desde el 25 de abril de 2024. El resumen de su perfil, que según Trusted Shops lo genera un sistema de IA a partir
+- PromptQuorum no pudo leer la página de Trustpilot el 23 de diciembre de 2026 porque bloqueó el acceso automatizado, y no leyó ninguna valoración de Google.
+- Smart Home Fox, un sitio alemán de reseñas que declara comisiones de afiliación, escribió en una página actualizada por última vez el 6 de diciembre de 2025 que pidió un kit de 900 W y lo recibió en cinco días. También indica que los portales de opiniones critican con más frecuencia la entrega por t
+- Según la página «Testsieger» de balkonstrom.com, energie-solar-erfahrungen.de la nombró mejor proveedor en una comparativa fechada en 11/2025 y Energiemagazin.com le dio «Sehr gut» (03/2025); PromptQuorum no abrió esas reseñas. La misma página dice que el sello TÜV SÜD se refiere a CMS Standard 80, 
+- Dónde encaja balkonstrom.com en la cadena del solar de balcón
+- balkonstrom.com vende kits que combinan módulos, inversores y almacenamiento de otros fabricantes; su página de inicio cita inversores Hoymiles y las marcas de almacenamiento anteriores. La página de historia dice que sus cables los fabrica en Alemania un socio alemán, y el artículo de socio de Jurc
+- La FAQ de balkonstrom.com dice que el envío va a Alemania y Austria y que otros países no son posibles por ahora, así que los lectores de otros lugares deben suponer que la tienda no les envía mientras no indique lo contrario. Las páginas de showroom citan Uettingen, visita solo con cita previa, y l
+- Este perfil resume información pública y no es asesoramiento legal, fiscal ni de compra. Las condiciones, los precios y las reglas de envío pueden cambiar; lee las páginas de la tienda antes de pedir.
+- ¿Quién gestiona balkonstrom.com?
+- Según su Impressum (leído el 23 de diciembre de 2026), balkonstrom.com está gestionada por Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, inscrita en el Amtsgericht Würzburg con el número HRB 16881, con Markus Hemrich como gerente. PromptQuorum no leyó ningún extracto del registro.
+- ¿Cuándo se fundó Balkonstrom?
+- Las fuentes difieren. La página de historia de la empresa dice «desde 2020», un artículo de socio de Jurchen Technology del 20 de diciembre de 2023 indica 2021, y companyhouse.de da el 3 de agosto de 2023 como fecha de inscripción (página no reabierta el 23 de diciembre de 2026). PromptQuorum no pue
+- ¿balkonstrom.com envía fuera de Alemania y Austria?
+- Según su FAQ (leída el 23 de diciembre de 2026), el envío va a Alemania y Austria y otros países no son posibles por ahora. Su página de pago y envío excluye las islas alemanas.
+- ¿Qué marcas de almacenamiento vende balkonstrom.com?
+- Según su FAQ (leída el 23 de diciembre de 2026), la tienda lista almacenamiento de Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles y Marstek. La FAQ dice que los equipos de Anker, Hoymiles y Zendure se pueden añadir después porque incluyen un inversor.
+- ¿Cuánto tarda el envío y cuánto cuesta el transporte?
+- Según su página de pago y envío (leída el 23 de diciembre de 2026), el envío suele tardar de 2 a 5 días laborables. El transporte para 1 a 4 módulos figura a 69 euros en Alemania y 139 euros en Austria; los paquetes de almacenamiento de hasta 9 unidades figuran como gratuitos.
+- ¿Cuáles son las condiciones de devolución de balkonstrom.com?
+- Según su aviso de desistimiento (leído el 23 de diciembre de 2026), el plazo es de 14 días desde la recepción del último artículo y el cliente asume los costes directos de devolución, que para devoluciones por transporte de mercancías figuran desde 25 euros en Alemania y 30 euros en Austria. Lee el 
+- ¿balkonstrom.com vende a empresas?
+- Según su página B2B (leída el 23 de diciembre de 2026), la empresa ofrece soluciones para revendedores, instaladores, asesores energéticos y proyectos mayores y da b2b@balkonstrom.com como contacto. PromptQuorum no leyó ninguna tarifa ni condiciones para clientes empresariales.
+- ¿Qué dicen las opiniones sobre balkonstrom.com?
+- Trusted Shops muestra 4,91 con 1.222 valoraciones en total (página leída el 23 de diciembre de 2026), y su resumen de opiniones generado por IA menciona entrega rápida y algunos deseos de más información sobre la instalación. Smart Home Fox, que declara enlaces de afiliación, indica problemas de ent
+- ¿A qué se refiere el sello TÜV SÜD de balkonstrom.com?
+- Según la página «Testsieger» de balkonstrom.com (leída el 23 de diciembre de 2026), el sello se refiere a CMS Standard 80, producto EE01, que la empresa llama señal de confianza complementaria. PromptQuorum no leyó ningún certificado de TÜV SÜD y no puede vincular el sello a productos concretos.
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- Balkonstrom: página de historia
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom: showroom de Uettingen
+- https://www.balkonstrom.com/pages/showroom
+- Balkonstrom: resumen de showrooms
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- Balkonstrom: pago y envío
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- Balkonstrom: aviso de desistimiento
+- https://www.balkonstrom.com/pages/agb
+- Balkonstrom: condiciones (AGB)
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom: recogida en Uettingen
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom: página Testsieger
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom: blog sobre proveedores alemanes
+- https://www.balkonstrom.com/
+- Balkonstrom: página de inicio
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops: perfil de balkonstrom.com
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology: artículo de socio del 20 de diciembre de 2023
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de: Balkonstrom GmbH (HTTP 403 el 23 de diciembre de 2026)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern: página de la central de balcón
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox: página sobre Balkonstrom
+- Balkonstrom GmbH (balkonstrom.com): perfil da empresa
+- Balkonstrom GmbH: perfil da empresa balkonstrom.com
+- Perfil da Balkonstrom GmbH: sede em Uettingen, entrega na Alemanha e Áustria, marcas de armazenamento e condições da loja, lido em 23 de dezembro de 2026.
+- Leitores que pesquisam a Balkonstrom GmbH (balkonstrom.com) como empresa, sem intenção de comparar para comprar
+- Segundo o Impressum (aviso legal) do balkonstrom.com, lido em 23 de dezembro de 2026, a loja é operada pela Balkonstrom GmbH em Uettingen, perto de Würzburg, com Markus Hemrich como diretor-gerente. Este perfil mostra o que dizem as páginas da própria empresa, uma plataforma de avaliações, o artigo 
+- **Segundo o Impressum (lido em 23 de dezembro de 2026), o balkonstrom.com é operado pela Balkonstrom GmbH em Uettingen, perto de Würzburg (HRB 16881, Amtsgericht Würzburg). O FAQ diz que a entrega é só para Alemanha e Áustria. A PromptQuorum não testou nenhum produto.**
+- Balkonstrom GmbH: pontos principais
+- Segundo o Impressum (lido em 23 de dezembro de 2026), a operadora do balkonstrom.com é a Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, registrada no Amtsgericht Würzburg sob o número HRB 16881; Markus Hemrich consta como diretor-gerente.
+- O diretório companyhouse.de indica 3 de agosto de 2023 como data de registro; a PromptQuorum não conseguiu abrir de novo essa página em 23 de dezembro de 2026 (HTTP 403). A página de história da empresa diz «desde 2020», e um artigo de parceiro da Jurchen Technology de 20 de dezembro de 2023 diz que
+- Segundo o FAQ (lido em 23 de dezembro de 2026), o balkonstrom.com entrega na Alemanha e na Áustria; outros países não são possíveis por enquanto. A página do showroom cita Uettingen, visita somente com hora marcada.
+- Na página inicial (lida em 23 de dezembro de 2026), o balkonstrom.com listava três kits mais vendidos de 1.149 a 1.599 euros com armazenamento da Anker, Hoymiles e SunEnergyXT; o menu cita também EcoFlow, Zendure e Marstek.
+- A Trusted Shops mostra 4,91 com 1.222 avaliações para o balkonstrom.com, certificado desde 25 de abril de 2024 (página lida em 23 de dezembro de 2026). A PromptQuorum não conseguiu ler o Trustpilot, que bloqueou o acesso automatizado.
+- Os números da própria empresa, mais de 50.000 clientes e mais de 100.000 módulos instalados, são afirmações de marketing que a PromptQuorum não conseguiu verificar.
+- Balkonstrom GmbH: visão geral da empresa
+- Cada item abaixo vem da fonte citada e foi lido em 23 de dezembro de 2026, salvo indicação em contrário. A data de registro vem de um diretório que a PromptQuorum não conseguiu abrir de novo; a PromptQuorum não leu nenhum extrato do registro.
+- Segundo o Impressum (lido em 23 de dezembro de 2026), o balkonstrom.com é operado pela Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, HRB 16881 no Amtsgericht Würzburg.
+- A Balkonstrom GmbH vende kits de energia solar de varanda e armazenamento on-line e em um showroom perto de Würzburg; os fatos abaixo vêm das próprias páginas, de um diretório e de uma plataforma de avaliações. A PromptQuorum não testou seus produtos.
+- Balkonstrom GmbH (Impressum)
+- Wertheimer Str. 8, 97292 Uettingen
+- Amtsgericht Würzburg, HRB 16881 (Impressum)
+- Markus Hemrich (Impressum)
+- 3 ago 2023 (companyhouse.de, não reaberto)
+- Uettingen, só com hora marcada (página do showroom)
+- 50.000+ clientes (própria, sem verificação)
+- Linha do tempo da Balkonstrom GmbH
+- As datas abaixo vêm da fonte citada em cada caso (lida em 23 de dezembro de 2026). Elas não coincidem, e a PromptQuorum não leu nenhum extrato do registro.
+- 2020: a página de história do balkonstrom.com diz «especialista em energia solar de varanda desde 2020».
+- 2021: um artigo de parceiro da Jurchen Technology diz que a Balkonstrom foi fundada em 2021 e que, no primeiro ano, vendeu sistemas plug-in com cerca de três megawatts no total; a PromptQuorum não leu nenhum registro de vendas.
+- 3 de agosto de 2023: data de registro indicada pelo companyhouse.de (página não reaberta em 23 de dezembro de 2026, HTTP 403).
+- 20 de dezembro de 2023: data do artigo de parceiro da Jurchen Technology.
+- 25 de abril de 2024: a Trusted Shops lista o balkonstrom.com como certificado desde esta data.
+- Abril de 2026: uma postagem do blog da empresa (atualizada em 26 de novembro de 2026) diz que um showroom em Munique abre a partir de abril de 2026; as páginas de showroom lidas pela PromptQuorum citam só Uettingen.
+- Kits e preços conforme a loja
+- Na página inicial do balkonstrom.com (lida em 23 de dezembro de 2026), três kits mais vendidos estavam listados. Os preços estão em euros, como a loja os mostra, com o preço normal entre parênteses. A PromptQuorum não testou esses kits.
+- A nota de rodapé dos preços diz que eles incluem 0 % de IVA após uma declaração do operador conforme o § 12 Abs. 3 UStG; os termos (AGB, § 12) aplicam isso a clientes residentes na Alemanha. As páginas da empresa citam módulos da SunPro, Hyundai, JA Solar e Bauer Solar para as séries Basic, Max e Pr
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- Marcas de armazenamento listadas pela loja
+- Segundo o FAQ do balkonstrom.com (lido em 23 de dezembro de 2026), a loja lista armazenamento da Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles e Marstek, e o armazenamento da Anker, Hoymiles e Zendure pode ser adicionado a um sistema existente porque essas unidades incluem um inversor. A página ini
+- Entrega, devoluções e condições conforme a loja
+- Entrega: segundo a página de pagamento e envio (lida em 23 de dezembro de 2026), a entrega cobre a Alemanha (sem as ilhas alemãs) e a Áustria, normalmente em 2 a 5 dias úteis. Os kits de varanda seguem por transportadora de carga, listados a 69 euros na Alemanha e 139 euros na Áustria para 1 a 4 mód
+- Devoluções: o aviso de arrependimento (lido em 23 de dezembro de 2026) dá 14 dias a partir do recebimento do último item e diz que o cliente arca com os custos diretos da devolução. Para devoluções por transportadora de carga, lista 25, 75 e 150 euros (pacote, meio palete, palete) para a Alemanha e 
+- Garantia: segundo o FAQ, os fabricantes dão as garantias e a Balkonstrom cuida do processo com eles, e a própria Balkonstrom dá 10 anos nos seus cabos de extensão MC-4 e cabos de conexão AC.
+- Contrato: segundo as AGB (lidas em 23 de dezembro de 2026), o idioma do contrato é o alemão e vale o direito alemão, sem afetar as normas obrigatórias de proteção ao consumidor do país de residência do comprador.
+- O que dizem as plataformas de avaliação e a imprensa
+- A Trusted Shops (página lida em 23 de dezembro de 2026) mostra para o balkonstrom.com 4,91 com 1.222 avaliações no total, 91 % com cinco estrelas, e lista a loja como certificada desde 25 de abril de 2024. O resumo do perfil, que segundo a Trusted Shops foi gerado por um sistema de IA a partir de av
+- A PromptQuorum não conseguiu ler a página do Trustpilot em 23 de dezembro de 2026 porque ela bloqueou o acesso automatizado, e não leu nenhuma avaliação do Google.
+- A Smart Home Fox, um site alemão de resenhas que declara comissões de afiliados, escreveu em uma página atualizada pela última vez em 6 de dezembro de 2025 que pediu um kit de 900 W e o recebeu em cinco dias. Também relata que os portais de avaliação criticam com mais frequência a entrega por transp
+- Segundo a página «Testsieger» do balkonstrom.com, o energie-solar-erfahrungen.de a nomeou melhor fornecedora em uma comparação de 11/2025 e o Energiemagazin.com deu «Sehr gut» (03/2025); a PromptQuorum não abriu essas resenhas. A mesma página diz que o selo TÜV SÜD se refere ao CMS Standard 80, prod
+- Onde o balkonstrom.com se encaixa na cadeia da energia solar de varanda
+- O balkonstrom.com vende kits que combinam módulos, inversores e armazenamento de outros fabricantes; a página inicial cita inversores Hoymiles e as marcas de armazenamento acima. A página de história diz que os cabos são fabricados na Alemanha por um parceiro alemão, e o artigo de parceiro da Jurche
+- O FAQ do balkonstrom.com diz que a entrega vai para a Alemanha e a Áustria e que outros países não são possíveis por enquanto; leitores de outros lugares devem supor que a loja não entrega para eles enquanto não disser o contrário. As páginas de showroom citam Uettingen, visita somente com hora marc
+- Este perfil resume informações públicas e não é aconselhamento jurídico, fiscal nem de compra. Condições, preços e regras de entrega podem mudar; leia as páginas da própria loja antes de pedir.
+- Quem opera o balkonstrom.com?
+- Segundo o Impressum (lido em 23 de dezembro de 2026), o balkonstrom.com é operado pela Balkonstrom GmbH, Wertheimer Str. 8, 97292 Uettingen, registrada no Amtsgericht Würzburg sob o número HRB 16881, com Markus Hemrich como diretor-gerente. A PromptQuorum não leu nenhum extrato do registro.
+- Quando a Balkonstrom foi fundada?
+- As fontes divergem. A página de história da empresa diz «desde 2020», um artigo de parceiro da Jurchen Technology de 20 de dezembro de 2023 diz 2021, e o companyhouse.de indica 3 de agosto de 2023 como data de registro (página não reaberta em 23 de dezembro de 2026). A PromptQuorum não consegue dize
+- O balkonstrom.com entrega fora da Alemanha e da Áustria?
+- Segundo o FAQ (lido em 23 de dezembro de 2026), a entrega vai para a Alemanha e a Áustria e outros países não são possíveis por enquanto. A página de pagamento e envio exclui as ilhas alemãs.
+- Quais marcas de armazenamento o balkonstrom.com vende?
+- Segundo o FAQ (lido em 23 de dezembro de 2026), a loja lista armazenamento da Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles e Marstek. O FAQ diz que as unidades da Anker, Hoymiles e Zendure podem ser adicionadas depois porque incluem um inversor.
+- Quanto tempo leva a entrega e quanto custa o frete?
+- Segundo a página de pagamento e envio (lida em 23 de dezembro de 2026), a entrega costuma levar de 2 a 5 dias úteis. O frete para 1 a 4 módulos aparece a 69 euros na Alemanha e 139 euros na Áustria; pacotes de armazenamento de até 9 unidades aparecem como gratuitos.
+- Quais são as condições de devolução do balkonstrom.com?
+- Segundo o aviso de arrependimento (lido em 23 de dezembro de 2026), o prazo é de 14 dias a partir do recebimento do último item e o cliente arca com os custos diretos da devolução, listados para devoluções por transportadora de carga a partir de 25 euros na Alemanha e 30 euros na Áustria. Leia o pró
+- O balkonstrom.com vende para empresas?
+- Segundo a página B2B (lida em 23 de dezembro de 2026), a empresa oferece soluções para revendedores, instaladores, consultores de energia e projetos maiores e informa b2b@balkonstrom.com como contato. A PromptQuorum não leu nenhuma tabela de preços nem condições para clientes empresariais.
+- O que dizem as avaliações sobre o balkonstrom.com?
+- A Trusted Shops mostra 4,91 com 1.222 avaliações no total (página lida em 23 de dezembro de 2026), e seu resumo de avaliações gerado por IA menciona entrega rápida e alguns pedidos de mais informações sobre a instalação. A Smart Home Fox, que declara links de afiliados, relata problemas de entrega p
+- A que se refere o selo TÜV SÜD no balkonstrom.com?
+- Segundo a página «Testsieger» do balkonstrom.com (lida em 23 de dezembro de 2026), o selo se refere ao CMS Standard 80, produto EE01, que a empresa chama de sinal de confiança complementar. A PromptQuorum não leu nenhum certificado da TÜV SÜD e não consegue ligar o selo a produtos específicos.
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- Balkonstrom: página de história
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom: showroom de Uettingen
+- https://www.balkonstrom.com/pages/showroom
+- Balkonstrom: visão geral dos showrooms
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- Balkonstrom: pagamento e envio
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- Balkonstrom: aviso de arrependimento
+- https://www.balkonstrom.com/pages/agb
+- Balkonstrom: termos (AGB)
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom: retirada em Uettingen
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom: página Testsieger
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom: blog sobre fornecedores alemães
+- https://www.balkonstrom.com/
+- Balkonstrom: página inicial
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops: perfil do balkonstrom.com
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology: artigo de parceiro de 20 de dezembro de 2023
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de: Balkonstrom GmbH (HTTP 403 em 23 de dezembro de 2026)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern: página da usina de varanda
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox: página sobre a Balkonstrom
+- Balkonstrom GmbH (balkonstrom.com): ملف الشركة
+- Balkonstrom GmbH: ملف شركة balkonstrom.com
+- ملف شركة Balkonstrom GmbH: السجل في Uettingen، والتوصيل إلى ألمانيا والنمسا، وعلامات التخزين وشروط المتجر، من مصادر قُرئت في 23 ديسمبر 2026.
+- قراء يبحثون عن شركة Balkonstrom GmbH (balkonstrom.com) كشركة، دون نية مقارنة للشراء
+- بحسب بيانات الـ Impressum (الإشعار القانوني) في balkonstrom.com التي قُرئت في 23 ديسمبر 2026، يديرها المتجر شركة Balkonstrom GmbH في Uettingen قرب Würzburg، ويظهر Markus Hemrich مديرًا عامًا. يعرض هذا الملف ما تقوله صفحات الشركة نفسها ومنصة تقييمات ومقالة لمورّد وموقع مراجعات. لم تختبر PromptQuorum 
+- **بحسب الـ Impressum (قُرئ في 23 ديسمبر 2026)، تدير Balkonstrom GmbH الموقع balkonstrom.com من Uettingen قرب Würzburg (HRB 16881، Amtsgericht Würzburg). وتقول صفحة الأسئلة الشائعة إن التوصيل إلى ألمانيا والنمسا فقط. لم تختبر PromptQuorum أي منتج.**
+- Balkonstrom GmbH: أهم النقاط
+- بحسب الـ Impressum (قُرئ في 23 ديسمبر 2026)، الجهة المشغّلة لـ balkonstrom.com هي Balkonstrom GmbH، Wertheimer Str. 8، 97292 Uettingen، المسجلة في Amtsgericht Würzburg برقم HRB 16881، ويظهر Markus Hemrich مديرًا عامًا.
+- يذكر دليل companyhouse.de تاريخ تسجيل هو 3 أغسطس 2023؛ ولم تستطع PromptQuorum فتح تلك الصفحة مجددًا في 23 ديسمبر 2026 (HTTP 403). وتقول صفحة قصة الشركة «منذ 2020»، وتقول مقالة شريك من Jurchen Technology بتاريخ 20 ديسمبر 2023 إن الشركة تأسست عام 2021.
+- بحسب الأسئلة الشائعة (قُرئت في 23 ديسمبر 2026)، يوصّل balkonstrom.com إلى ألمانيا والنمسا، وبقية الدول غير ممكنة حاليًا. وتذكر صفحة صالة العرض Uettingen، والزيارة بموعد مسبق فقط.
+- في الصفحة الرئيسية (قُرئت في 23 ديسمبر 2026) عرض balkonstrom.com ثلاث حزم الأكثر مبيعًا من 1,149 إلى 1,599 يورو مع تخزين من Anker وHoymiles وSunEnergyXT، وتذكر الأسئلة الشائعة أيضًا EcoFlow وZendure وMarstek.
+- تعرض Trusted Shops تقييم 4.91 من 1,222 تقييمًا لـ balkonstrom.com، مع شهادة منذ 25 أبريل 2024 (صفحة قُرئت في 23 ديسمبر 2026). ولم تستطع PromptQuorum قراءة Trustpilot لأنه حظر الوصول الآلي.
+- أرقام الشركة نفسها، أي أكثر من 50,000 عميل وأكثر من 100,000 وحدة مركّبة، ادعاءات تسويقية لم تستطع PromptQuorum التحقق منها.
+- Balkonstrom GmbH: نظرة عامة على الشركة
+- كل بند أدناه مأخوذ من المصدر المذكور وقُرئ في 23 ديسمبر 2026 ما لم يُذكر خلاف ذلك. تاريخ التسجيل مأخوذ من دليل لم تستطع PromptQuorum فتحه مجددًا، ولم تقرأ PromptQuorum أي مستخرج من السجل التجاري.
+- بحسب الـ Impressum (قُرئ في 23 ديسمبر 2026)، تدير Balkonstrom GmbH الموقع balkonstrom.com، وعنوانها Wertheimer Str. 8، 97292 Uettingen، وسجلها HRB 16881 في Amtsgericht Würzburg.
+- تبيع Balkonstrom GmbH حزم الطاقة الشمسية للشرفات والتخزين عبر الإنترنت وفي صالة عرض قرب Würzburg؛ والوقائع أدناه من صفحاتها ومن دليل ومنصة تقييمات. لم تختبر PromptQuorum منتجاتها.
+- Balkonstrom GmbH (Impressum)
+- Wertheimer Str. 8، 97292 Uettingen
+- Amtsgericht Würzburg، HRB 16881 (Impressum)
+- Markus Hemrich (Impressum)
+- 3 أغسطس 2023 (companyhouse.de، لم يُفتح مجددًا)
+- ألمانيا والنمسا (الأسئلة الشائعة)
+- Uettingen، بموعد فقط (صفحة صالة العرض)
+- أكثر من 50,000 عميل (ادعاء ذاتي، لم يُتحقق منه)
+- الجدول الزمني لـ Balkonstrom GmbH
+- التواريخ أدناه من المصدر المذكور في كل حالة (قُرئ في 23 ديسمبر 2026). وهي لا تتفق مع بعضها، ولم تقرأ PromptQuorum أي مستخرج من السجل التجاري.
+- 2020: تقول صفحة قصة balkonstrom.com «متخصصون في الطاقة الشمسية للشرفات منذ 2020».
+- 2021: تقول مقالة شريك من Jurchen Technology إن Balkonstrom تأسست عام 2021 وباعت في السنة الأولى أنظمة توصيل مباشر بنحو ثلاثة ميغاواط إجمالًا؛ ولم تقرأ PromptQuorum أي سجل مبيعات.
+- 3 أغسطس 2023: تاريخ التسجيل الذي يذكره companyhouse.de (لم تُفتح الصفحة مجددًا في 23 ديسمبر 2026، HTTP 403).
+- 20 ديسمبر 2023: تاريخ مقالة الشريك من Jurchen Technology.
+- 25 أبريل 2024: تدرج Trusted Shops الموقع balkonstrom.com كمعتمد منذ هذا التاريخ.
+- أبريل 2026: تقول مدونة الشركة (حُدّثت في 26 نوفمبر 2026) إن صالة عرض في ميونخ تفتح في أبريل 2026؛ أما صفحات صالة العرض التي قرأتها PromptQuorum فتذكر Uettingen فقط.
+- الحزم والأسعار بحسب المتجر
+- في الصفحة الرئيسية لـ balkonstrom.com (قُرئت في 23 ديسمبر 2026) كانت ثلاث حزم الأكثر مبيعًا معروضة. الأسعار باليورو كما يعرضها المتجر، والسعر المعتاد بين قوسين. لم تختبر PromptQuorum هذه الحزم.
+- يقول تذييل الأسعار إنها تشمل ضريبة قيمة مضافة بنسبة 0 % بعد إقرار من المشغّل وفق § 12 Abs. 3 UStG؛ وتطبّق الشروط (AGB، § 12) ذلك على العملاء المقيمين في ألمانيا. وتذكر صفحات الشركة ألواحًا من SunPro وHyundai وJA Solar وBauer Solar لسلاسل Basic وMax وPremium ولا تتفق على أي علامة في أي سلسلة، لذا اقر
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- 1,149 € (المعتاد 1,349 €)
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- 1,299 € (المعتاد 1,899 €)
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- 1,599 € (المعتاد 1,899 €)
+- علامات التخزين التي يدرجها المتجر
+- بحسب الأسئلة الشائعة في balkonstrom.com (قُرئت في 23 ديسمبر 2026)، يدرج المتجر تخزينًا من Anker وEcoFlow وSunEnergyXT وZendure وHoymiles وMarstek، ويمكن إضافة تخزين Anker وHoymiles وZendure إلى نظام قائم لأن هذه الوحدات تتضمن عاكسًا. وعرضت الصفحة الرئيسية كوصول جديد Anker SOLIX Solarbank 4 E5000 PRO
+- التوصيل والإرجاع وشروط المتجر
+- التوصيل: بحسب صفحة الدفع والشحن (قُرئت في 23 ديسمبر 2026)، يشمل التوصيل ألمانيا (دون الجزر الألمانية) والنمسا، وعادة خلال 2 إلى 5 أيام عمل. تُشحن حزم الشرفات بشركة شحن بضائع ثقيلة، ومدرجة بسعر 69 يورو في ألمانيا و139 يورو في النمسا لما بين 1 و4 ألواح؛ ويظهر شحن طرود التخزين حتى 9 قطع مجانًا في البلد
+- الإرجاع: يمنح إشعار الانسحاب (قُرئ في 23 ديسمبر 2026) مدة 14 يومًا من استلام آخر قطعة، ويقول إن العميل يتحمل تكاليف الإرجاع المباشرة. وللإرجاع بشركة شحن البضائع الثقيلة يذكر 25 و75 و150 يورو (طرد ونصف منصة ومنصة) لألمانيا و30 و90 و199 يورو للنمسا. وتصف الأسئلة الشائعة استبدالًا طوعيًا لمدة 60 يومًا 
+- الضمان: بحسب الأسئلة الشائعة، تقدّم الجهات المصنّعة الضمانات وتتولى Balkonstrom التعامل معها، وتمنح Balkonstrom نفسها 10 سنوات على كابلات التمديد MC-4 وكابلات التوصيل AC الخاصة بها.
+- العقد: بحسب الشروط (AGB، قُرئت في 23 ديسمبر 2026)، لغة العقد هي الألمانية ويسري القانون الألماني دون المساس بقواعد حماية المستهلك الإلزامية في بلد إقامة المشتري.
+- ما تقوله منصات التقييم والصحافة
+- تعرض Trusted Shops (صفحة قُرئت في 23 ديسمبر 2026) لـ balkonstrom.com تقييم 4.91 من 1,222 تقييمًا إجمالًا، وتدرج المتجر كمعتمد منذ 25 أبريل 2024. وتقول الصفحة إن 91 % من التقييمات بالدرجة القصوى، أي خمس نجوم. ويذكر ملخص الملف، الذي أُنشئ بحسب Trusted Shops بنظام ذكاء اصطناعي من تقييمات المستخدمين، ال
+- لم تستطع PromptQuorum قراءة صفحة Trustpilot في 23 ديسمبر 2026 لأنها حظرت الوصول الآلي، ولم تقرأ أي تقييمات من Google.
+- كتب Smart Home Fox، وهو موقع مراجعات ألماني يعلن عن عمولات الإحالة، في صفحة حُدّثت آخر مرة في 6 ديسمبر 2025 أنه طلب حزمة بقدرة 900 واط واستلمها خلال خمسة أيام. ويذكر أيضًا أن بوابات التقييم تنتقد في الغالب التوصيل بشركة الشحن الثقيل، بما في ذلك إلى النمسا، وأحيانًا نقص القطع. لم تختبر PromptQuorum أ
+- بحسب صفحة «Testsieger» في balkonstrom.com، سمّاه energie-solar-erfahrungen.de أفضل مزوّد في مقارنة 11/2025 ومنحه Energiemagazin.com تقدير «Sehr gut» (03/2025)؛ ولم تفتح PromptQuorum تلك المراجعات. وتقول الصفحة نفسها إن ختم TÜV SÜD يشير إلى CMS Standard 80، المنتج EE01؛ ولم تقرأ PromptQuorum أي شهادة
+- موقع balkonstrom.com في سلسلة الطاقة الشمسية للشرفات
+- يبيع balkonstrom.com حزمًا تجمع ألواحًا وعاكسات وتخزينًا من مصنّعين آخرين؛ وتذكر الصفحة الرئيسية عاكسات Hoymiles وعلامات التخزين المذكورة أعلاه. وتقول صفحة القصة إن الكابلات تُصنع في ألمانيا لدى شريك ألماني، وتذكر مقالة الشريك من Jurchen Technology أن Jurchen هي مصنّعة الكابلات. وتعرض صفحة B2B للشرك
+- تقول الأسئلة الشائعة في balkonstrom.com إن التوصيل إلى ألمانيا والنمسا وإن بقية الدول غير ممكنة حاليًا؛ وعلى القراء في أماكن أخرى افتراض أن المتجر لا يوصّل إليهم ما لم يذكر خلاف ذلك. وتذكر صفحات صالة العرض Uettingen، والزيارة بموعد مسبق فقط، وتقول الأسئلة الشائعة إن الزيارة دون حجز غير ممكنة. وتقول 
+- يلخّص هذا الملف معلومات عامة وليس استشارة قانونية أو ضريبية أو شرائية. قد تتغير الشروط والأسعار وقواعد التوصيل؛ اقرأ صفحات المتجر نفسها قبل الطلب.
+- بحسب الـ Impressum (قُرئ في 23 ديسمبر 2026)، تدير الموقع Balkonstrom GmbH، Wertheimer Str. 8، 97292 Uettingen، المسجلة في Amtsgericht Würzburg برقم HRB 16881، ويظهر Markus Hemrich مديرًا عامًا. لم تقرأ PromptQuorum أي مستخرج من السجل التجاري.
+- المصادر تتباين. تقول صفحة قصة الشركة «منذ 2020»، وتقول مقالة شريك من Jurchen Technology بتاريخ 20 ديسمبر 2023 إنه 2021، ويذكر companyhouse.de تاريخ تسجيل هو 3 أغسطس 2023 (صفحة لم تُفتح مجددًا في 23 ديسمبر 2026). ولا تستطيع PromptQuorum القول أي تاريخ بداية هو الصحيح.
+- هل يوصّل balkonstrom.com خارج ألمانيا والنمسا؟
+- بحسب الأسئلة الشائعة (قُرئت في 23 ديسمبر 2026)، التوصيل إلى ألمانيا والنمسا وبقية الدول غير ممكنة حاليًا. وتستثني صفحة الدفع والشحن الجزر الألمانية.
+- ما علامات التخزين التي يبيعها balkonstrom.com؟
+- بحسب الأسئلة الشائعة (قُرئت في 23 ديسمبر 2026)، يدرج المتجر تخزينًا من Anker وEcoFlow وSunEnergyXT وZendure وHoymiles وMarstek. وتقول الأسئلة الشائعة إن وحدات Anker وHoymiles وZendure يمكن إضافتها لاحقًا لأنها تتضمن عاكسًا.
+- كم يستغرق التوصيل وكم تبلغ تكلفة الشحن؟
+- بحسب صفحة الدفع والشحن (قُرئت في 23 ديسمبر 2026)، يستغرق التوصيل عادة من 2 إلى 5 أيام عمل. ويظهر الشحن لما بين 1 و4 ألواح بسعر 69 يورو في ألمانيا و139 يورو في النمسا، وتظهر طرود التخزين حتى 9 قطع مجانًا.
+- ما شروط الإرجاع في balkonstrom.com؟
+- بحسب إشعار الانسحاب (قُرئ في 23 ديسمبر 2026)، المدة 14 يومًا من استلام آخر قطعة ويتحمل العميل تكاليف الإرجاع المباشرة، وهي مدرجة للإرجاع بشركة الشحن الثقيل ابتداءً من 25 يورو في ألمانيا و30 يورو في النمسا. اقرأ الإشعار نفسه قبل الطلب.
+- هل يبيع balkonstrom.com للشركات؟
+- بحسب صفحة B2B (قُرئت في 23 ديسمبر 2026)، تعرض الشركة حلولًا للموزعين والمركّبين ومستشاري الطاقة والمشاريع الأكبر وتذكر b2b@balkonstrom.com للتواصل. لم تقرأ PromptQuorum أي قائمة أسعار ولا شروط لعملاء الأعمال.
+- ماذا تقول التقييمات عن balkonstrom.com؟
+- تعرض Trusted Shops تقييم 4.91 من 1,222 تقييمًا إجمالًا (صفحة قُرئت في 23 ديسمبر 2026)، ويذكر ملخصها المُنشأ بالذكاء الاصطناعي التوصيل السريع وبعض الطلبات لمعلومات أكثر عن التركيب. ويذكر Smart Home Fox، الذي يعلن عن روابط الإحالة، مشكلات توصيل بشركة الشحن الثقيل في بعض التقييمات. لم تقرأ PromptQuorum
+- إلى ماذا يشير ختم TÜV SÜD في balkonstrom.com؟
+- بحسب صفحة «Testsieger» في balkonstrom.com (قُرئت في 23 ديسمبر 2026)، يشير الختم إلى CMS Standard 80، المنتج EE01، وتصفه الشركة بعلامة ثقة إضافية. لم تقرأ PromptQuorum أي شهادة من TÜV SÜD ولا تستطيع ربط الختم بمنتجات محددة.
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- Balkonstrom: الأسئلة الشائعة
+- https://www.balkonstrom.com/pages/unsere-story
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom: صالة عرض Uettingen
+- https://www.balkonstrom.com/pages/showroom
+- Balkonstrom: نظرة عامة على صالات العرض
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- Balkonstrom: الدفع والشحن
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- Balkonstrom: إشعار الانسحاب
+- https://www.balkonstrom.com/pages/agb
+- Balkonstrom: الشروط (AGB)
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom: الاستلام من Uettingen
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom: صفحة Testsieger
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom: مدونة عن الموردين الألمان
+- https://www.balkonstrom.com/
+- Balkonstrom: الصفحة الرئيسية
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops: ملف balkonstrom.com
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology: مقالة الشريك بتاريخ 20 ديسمبر 2023
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de: Balkonstrom GmbH (HTTP 403 في 23 ديسمبر 2026)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern: صفحة محطة الشرفة
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox: صفحة عن Balkonstrom
+- Balkonstrom GmbH(balkonstrom.com): 회사 프로필
+- Balkonstrom GmbH 회사 프로필과 쇼핑몰 조건
+- Balkonstrom GmbH의 등기, 독일·오스트리아 배송, 저장 장치 브랜드와 쇼핑몰 조건을 2026년 12월 23일에 읽은 출처로 정리했습니다.
+- 구매 비교가 아니라 Balkonstrom GmbH(balkonstrom.com)라는 회사 자체를 알아보려는 독자
+- 2026년 12월 23일에 읽은 balkonstrom.com의 Impressum(법적 고지)에 따르면 이 쇼핑몰은 뷔르츠부르크 근처 Uettingen의 Balkonstrom GmbH가 운영하며 Markus Hemrich가 대표이사로 표시됩니다. 이 프로필은 회사 자체 페이지, 리뷰 플랫폼, 공급업체의 기사, 리뷰 사이트가 말하는 내용을 정리합니다. PromptQuorum은 Balkonstrom의 제품을 시험하거나 구매하지 않았습니다.
+- **Impressum(2026년 12월 23일에 읽음)에 따르면 balkonstrom.com은 뷔르츠부르크 근처 Uettingen의 Balkonstrom GmbH(HRB 16881, Amtsgericht Würzburg)가 운영합니다. FAQ는 배송을 독일과 오스트리아로 한정합니다. PromptQuorum은 어떤 제품도 시험하지 않았습니다.**
+- Impressum(2026년 12월 23일에 읽음)에 따르면 balkonstrom.com의 운영사는 Balkonstrom GmbH(Wertheimer Str. 8, 97292 Uettingen)이며 Amtsgericht Würzburg의 HRB 16881로 등록되어 있고 Markus Hemrich가 대표이사로 표시됩니다.
+- companyhouse.de는 등록일을 2023년 8월 3일로 표시하지만, PromptQuorum은 2026년 12월 23일에 그 페이지를 다시 열지 못했습니다(HTTP 403). 회사 소개 페이지는 \'2020년부터\'라고 하고, Jurchen Technology의 2023년 12월 20일 파트너 기사는 2021년에 설립되었다고 합니다.
+- FAQ(2026년 12월 23일에 읽음)에 따르면 balkonstrom.com은 독일과 오스트리아로 배송하며 그 밖의 국가는 현재 불가능합니다. 쇼룸 페이지는 Uettingen을 언급하며 방문은 예약제입니다.
+- 홈페이지(2026년 12월 23일에 읽음)에서 balkonstrom.com은 Anker, Hoymiles, SunEnergyXT 저장 장치가 붙은 인기 키트 3종을 1,149~1,599유로에 올렸고, FAQ는 EcoFlow, Zendure, Marstek도 언급합니다.
+- Trusted Shops는 balkonstrom.com에 평점 4.91(리뷰 1,222건)을 표시하고 2024년 4월 25일부터 인증된 쇼핑몰로 올립니다(2026년 12월 23일에 읽은 페이지). Trustpilot는 자동 접근을 차단해서 PromptQuorum은 읽지 못했습니다.
+- 회사 스스로 밝힌 수치, 즉 고객 50,000명 이상과 설치 모듈 100,000개 이상은 마케팅상의 주장이며 PromptQuorum은 검증하지 못했습니다.
+- 아래 항목은 별도 표시가 없는 한 명시된 출처에서 2026년 12월 23일에 읽은 내용입니다. 등록일은 PromptQuorum이 다시 열지 못한 디렉터리에서 가져왔으며, PromptQuorum은 상업등기부 발췌본을 읽지 않았습니다.
+- Impressum(2026년 12월 23일에 읽음)에 따르면 balkonstrom.com은 Balkonstrom GmbH(Wertheimer Str. 8, 97292 Uettingen, Amtsgericht Würzburg HRB 16881)가 운영합니다.
+- Balkonstrom GmbH는 베란다 태양광 키트와 저장 장치를 온라인과 뷔르츠부르크 근처 쇼룸에서 판매합니다. 아래 사실은 회사 페이지, 디렉터리, 리뷰 플랫폼에서 가져왔으며 PromptQuorum은 제품을 시험하지 않았습니다.
+- Balkonstrom GmbH(Impressum)
+- Wertheimer Str. 8, 97292 Uettingen
+- Amtsgericht Würzburg, HRB 16881(Impressum)
+- Markus Hemrich(Impressum)
+- 2023년 8월 3일(companyhouse.de, 재열람 못함)
+- 아래 날짜는 각 항목에 명시된 출처에서 가져왔고 2026년 12월 23일에 읽었습니다. 날짜끼리 서로 맞지 않으며 PromptQuorum은 상업등기부 발췌본을 읽지 않았습니다.
+- 2020년: balkonstrom.com의 소개 페이지는 \'2020년부터 베란다 태양광 전문\'이라고 합니다.
+- 2021년: Jurchen Technology의 파트너 기사는 Balkonstrom이 2021년에 설립되었고 첫해에 합계 약 3메가와트의 플러그인 시스템을 판매했다고 하며, PromptQuorum은 판매 기록을 읽지 않았습니다.
+- 2023년 8월 3일: companyhouse.de가 표시하는 등록일입니다(2026년 12월 23일에 페이지를 다시 열지 못함, HTTP 403).
+- 2023년 12월 20일: Jurchen Technology 파트너 기사의 날짜입니다.
+- 2024년 4월 25일: Trusted Shops는 이 날짜부터 balkonstrom.com을 인증된 쇼핑몰로 올립니다.
+- 2026년 4월: 회사 블로그 글(2026년 11월 26일 갱신)은 2026년 4월부터 뮌헨 쇼룸이 열린다고 하지만, PromptQuorum이 읽은 쇼룸 페이지는 Uettingen만 언급합니다.
+- balkonstrom.com 홈페이지(2026년 12월 23일에 읽음)에는 인기 키트 3종이 올라와 있었습니다. 가격은 쇼핑몰이 표시한 유로 금액이며 괄호 안은 정상가입니다. PromptQuorum은 이 키트를 시험하지 않았습니다.
+- 가격 각주는 운영자 신고(§ 12 Abs. 3 UStG)에 따라 부가세 0%가 포함된다고 하며, 약관(AGB § 12)은 이를 독일 거주 고객에게 적용합니다. 회사 페이지는 Basic, Max, Premium 시리즈에 SunPro, Hyundai, JA Solar, Bauer Solar 모듈을 언급하지만 어느 브랜드가 어느 시리즈인지는 서로 다르므로 해당 키트 페이지를 직접 읽으시기 바랍니다.
+- Basic 910 bifazial Pro + Anker SOLIX Solarbank 3 E2700 Pro
+- Max 2000 bifazial Pro + Hoymiles HiBattery 4020 X
+- Max 2000 bifazial Pro + SunEnergyXT 500 Pro
+- balkonstrom.com FAQ(2026년 12월 23일에 읽음)에 따르면 쇼핑몰은 Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles, Marstek의 저장 장치를 올리며, Anker, Hoymiles, Zendure 제품은 인버터가 내장되어 있어 기존 시스템에 추가할 수 있다고 합니다. 홈페이지는 신제품으로 Anker SOLIX Solarbank 4 E5000 PRO(5,000 Wh, 1,399유로, 정상가 1,899유로)와 Hoymiles HiBattery 4020 X(4,020 Wh, 85
+- 배송: 결제·배송 페이지(2026년 12월 23일에 읽음)에 따르면 배송은 독일(독일의 섬 제외)과 오스트리아이며 보통 영업일 2~5일이 걸립니다. 베란다 키트는 화물 운송사로 보내며 모듈 1~4장 기준 독일 69유로, 오스트리아 139유로로 올라 있고, 9개까지의 저장 장치 소포는 두 나라 모두 무료로 표시되며, Uettingen 방문 수령은 예약 시 무료입니다.
+- 반품: 청약철회 안내(2026년 12월 23일에 읽음)는 마지막 상품을 받은 날부터 14일이며 고객이 직접 반품 비용을 부담한다고 합니다. 화물 운송사 반품 비용으로 독일은 25, 75, 150유로(소포, 반 팔레트, 팔레트), 오스트리아는 30, 90, 199유로를 올립니다. FAQ는 사용하지 않은 액세서리에 대한 60일 자발적 교환을 설명하며 베란다 키트, 저장 장치, 세트는 제외합니다.
+- 보증: FAQ에 따르면 보증은 제조사가 제공하고 Balkonstrom이 제조사와의 절차를 처리하며, Balkonstrom 자체 MC-4 연장 케이블과 AC 연결 케이블에는 10년을 제공합니다.
+- 계약: 약관(AGB, 2026년 12월 23일에 읽음)에 따르면 계약 언어는 독일어이고 독일 법이 적용되며, 구매자 거주국의 강행 소비자 보호 규정에는 영향이 없습니다.
+- Trusted Shops(2026년 12월 23일에 읽은 페이지)는 balkonstrom.com에 총 1,222건의 리뷰에서 평점 4.91을 표시하고 별 다섯 개가 91%이며, 2024년 4월 25일부터 인증된 쇼핑몰로 올립니다. Trusted Shops에 따르면 사용자 리뷰를 바탕으로 AI 시스템이 만든 프로필 요약은 빠른 배송, 친절한 응대, 공정한 가격을 언급하고 일부 고객은 설치 정보를 더 원했다고 합니다.
+- PromptQuorum은 2026년 12월 23일에 Trustpilot 페이지가 자동 접근을 차단해서 읽지 못했고, Google 리뷰도 읽지 않았습니다.
+- 제휴 수수료를 공개하는 독일 리뷰 사이트 Smart Home Fox는 2025년 12월 6일에 마지막으로 갱신된 페이지에서 900 W 키트를 주문해 5일 만에 받았다고 썼습니다. 또한 리뷰 포털에서는 오스트리아 포함 화물 운송 배송과 가끔 누락된 부품이 가장 자주 비판받는다고 전합니다. PromptQuorum은 어떤 키트도 시험하지 않았습니다.
+- balkonstrom.com의 \'Testsieger\' 페이지에 따르면 energie-solar-erfahrungen.de가 2025년 11월 비교에서 최고 공급업체로 꼽았고 Energiemagazin.com은 \'Sehr gut\'(2025년 3월)을 주었으며, PromptQuorum은 그 리뷰들을 열지 않았습니다. 같은 페이지는 TÜV SÜD 마크가 CMS Standard 80, 제품 EE01을 가리킨다고 하는데, PromptQuorum은 TÜV SÜD 인증서를 읽지 않았고 마크를 특정 제품과 연결할 수 없습니다.
+- balkonstrom.com이 베란다 태양광 공급망에서 차지하는 위치
+- balkonstrom.com은 다른 제조사의 모듈, 인버터, 저장 장치를 묶은 키트를 판매하며, 홈페이지는 Hoymiles 인버터와 위의 저장 장치 브랜드를 언급합니다. 회사 소개 페이지는 케이블을 독일의 파트너가 독일에서 제조한다고 하고, Jurchen Technology의 파트너 기사는 Jurchen을 케이블 제조사로 꼽습니다. 회사의 B2B 페이지는 재판매업체, 설치업체, 에너지 컨설턴트, 프로젝트에 대한 공급을 제안합니다. 지역 공익기업 SWK Stadtwerke Kaiserslautern의 페이지는 Balkonstrom 브
+- balkonstrom.com FAQ는 배송을 독일과 오스트리아로 하며 그 밖의 국가는 현재 불가능하다고 합니다. 따라서 한국에서 주문할 수 있다고는 적혀 있지 않으며, 한국 독자는 쇼핑몰이 달리 밝히기 전까지 배송 대상이 아니라고 보시는 편이 맞습니다. 쇼룸 페이지는 Uettingen을 언급하며 방문은 예약제이고, FAQ는 예약 없는 방문은 불가능하다고 합니다. 회사 블로그는 2026년 4월부터 뮌헨 쇼룸이 열린다고 하지만, PromptQuorum이 읽은 페이지에서는 뮌헨 주소를 찾지 못했습니다.
+- 이 프로필은 공개된 정보를 정리한 것이며 법률, 세무, 구매 조언이 아닙니다. 조건, 가격, 배송 규정은 바뀔 수 있으므로 주문 전에 쇼핑몰 페이지를 직접 읽으시기 바랍니다.
+- balkonstrom.com은 누가 운영합니까?
+- Impressum(2026년 12월 23일에 읽음)에 따르면 Balkonstrom GmbH(Wertheimer Str. 8, 97292 Uettingen, Amtsgericht Würzburg HRB 16881)가 운영하며 Markus Hemrich가 대표이사로 표시됩니다. PromptQuorum은 상업등기부 발췌본을 읽지 않았습니다.
+- 출처마다 다릅니다. 회사 소개 페이지는 \'2020년부터\', Jurchen Technology의 2023년 12월 20일 파트너 기사는 2021년, companyhouse.de는 등록일 2023년 8월 3일이라고 합니다(2026년 12월 23일에 페이지를 다시 열지 못함). PromptQuorum은 어느 시작 시점이 맞는지 말할 수 없습니다.
+- balkonstrom.com은 독일과 오스트리아 밖으로도 배송합니까?
+- FAQ(2026년 12월 23일에 읽음)에 따르면 배송은 독일과 오스트리아이며 그 밖의 국가는 현재 불가능합니다. 결제·배송 페이지는 독일의 섬을 제외합니다.
+- balkonstrom.com은 어떤 저장 장치 브랜드를 판매합니까?
+- FAQ(2026년 12월 23일에 읽음)에 따르면 쇼핑몰은 Anker, EcoFlow, SunEnergyXT, Zendure, Hoymiles, Marstek의 저장 장치를 올립니다. FAQ는 Anker, Hoymiles, Zendure 제품은 인버터가 내장되어 있어 나중에 추가할 수 있다고 합니다.
+- 결제·배송 페이지(2026년 12월 23일에 읽음)에 따르면 배송은 보통 영업일 2~5일이 걸립니다. 모듈 1~4장의 배송비는 독일 69유로, 오스트리아 139유로로 올라 있고, 9개까지의 저장 장치 소포는 무료로 표시됩니다.
+- balkonstrom.com의 반품 조건은 무엇입니까?
+- 청약철회 안내(2026년 12월 23일에 읽음)에 따르면 기간은 마지막 상품을 받은 날부터 14일이며 고객이 직접 반품 비용을 부담합니다. 화물 운송사 반품 비용은 독일 25유로, 오스트리아 30유로부터 올라 있습니다. 주문 전에 안내문을 직접 읽으시기 바랍니다.
+- balkonstrom.com은 기업에도 판매합니까?
+- B2B 페이지(2026년 12월 23일에 읽음)에 따르면 회사는 재판매업체, 설치업체, 에너지 컨설턴트, 대형 프로젝트를 위한 솔루션을 제안하고 b2b@balkonstrom.com을 연락처로 올립니다. PromptQuorum은 기업 고객용 가격표나 조건을 읽지 않았습니다.
+- 리뷰는 balkonstrom.com에 대해 무엇을 말합니까?
+- Trusted Shops는 총 1,222건의 리뷰에서 평점 4.91을 표시하며(2026년 12월 23일에 읽은 페이지), AI가 만든 리뷰 요약은 빠른 배송과 설치 정보를 더 원하는 일부 요청을 언급합니다. 제휴 링크를 공개하는 Smart Home Fox는 일부 리뷰에서 화물 운송 배송 문제를 전합니다. PromptQuorum은 Trustpilot나 Google 페이지를 읽지 않았습니다.
+- balkonstrom.com의 TÜV SÜD 마크는 무엇을 가리킵니까?
+- balkonstrom.com의 \'Testsieger\' 페이지(2026년 12월 23일에 읽음)에 따르면 이 마크는 CMS Standard 80, 제품 EE01을 가리키며 회사는 이를 추가 신뢰 표시라고 부릅니다. PromptQuorum은 TÜV SÜD 인증서를 읽지 않았고 마크를 특정 제품과 연결할 수 없습니다.
+- https://www.balkonstrom.com/pages/impressum
+- https://www.balkonstrom.com/pages/faq
+- https://www.balkonstrom.com/pages/unsere-story
+- https://www.balkonstrom.com/pages/showroom-wuerzburg
+- Balkonstrom: Uettingen 쇼룸
+- https://www.balkonstrom.com/pages/showroom
+- https://www.balkonstrom.com/pages/zahlung-und-versand
+- https://www.balkonstrom.com/pages/widerrufsrecht
+- https://www.balkonstrom.com/pages/agb
+- https://www.balkonstrom.com/pages/werksabholung
+- Balkonstrom: Uettingen 방문 수령
+- https://www.balkonstrom.com/pages/b2b-partner-fuer-balkonkraftwerke
+- https://www.balkonstrom.com/pages/testsieger
+- Balkonstrom: Testsieger 페이지
+- https://www.balkonstrom.com/blogs/news/die-besten-anbieter-fur-balkonkraftwerke-made-in-germany
+- Balkonstrom: 독일 공급업체 블로그 글
+- https://www.balkonstrom.com/
+- https://www.trustedshops.de/bewertung/info_XE12BC4BA1CD3FBF983286612B28E38ED.html
+- Trusted Shops: balkonstrom.com 프로필
+- https://www.jurchen-technology.com/wir-stellen-vor-balkonstrom-der-experte-fur-balkonkraftwerke-aus-mainfranken/
+- Jurchen Technology: 2023년 12월 20일 파트너 기사
+- https://www.companyhouse.de/Balkonstrom-GmbH-Uettingen
+- companyhouse.de: Balkonstrom GmbH(2026년 12월 23일 HTTP 403)
+- https://www.swk-kl.de/en/swk-home/balkonkraftwerk
+- SWK Stadtwerke Kaiserslautern: 베란다 발전소 페이지
+- https://www.smart-home-fox.de/balkonstrom-erfahrungen-test-balkonkraftwerk
+- Smart Home Fox: Balkonstrom 페이지
