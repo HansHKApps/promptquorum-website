@@ -188,6 +188,10 @@
     "src/lib/power-local-llm/articles/inbox-zero-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan and extra-account prices set by Inbox Zero Inc. on its pricing page (Starter, Plus, Professional); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/novita-ai-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices: Novita AI per-token model API rates, Agent Sandbox per-second rates, top-up thresholds and rate-limit tiers, plus Together AI and Fireworks per-token list rates; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
