@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Local file work needs no OpenWork account, according to the maker\'s desktop page; automations and shared team features need a sign-in.',
           'Skills, Claude-compatible plugins and MCP servers can be shared with teammates in one click, per the maker.',
-          'The maker\'s roadmap lists picking up work on any device and a native iPhone app as still being built; a built-in browser, computer use and live artifacts sit outside its Building and Coming soon groups, so they are apparently available.',
+          'The maker\'s roadmap lists picking up work on any device as still being built, and its homepage lists a native iPhone app as building; a built-in browser, computer use and live artifacts sit outside the roadmap\'s Building and Coming soon groups, so they are apparently available.',
           'Releases come every few days: 18 releases from v0.18.64 on 3 November 2026 to v0.18.83 on 23 December 2026.',
           'PromptQuorum has not tested the app, and the maker states no hardware requirements.',
         ],
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Für die Arbeit mit lokalen Dateien braucht es laut der Desktop-Seite des Herstellers kein OpenWork-Konto; Automatisierungen und gemeinsame Team-Funktionen erfordern eine Anmeldung.',
           'Skills, Claude-kompatible Plugins und MCP-Server lassen sich laut Hersteller mit einem Klick mit Kolleginnen und Kollegen teilen.',
-          'Die Roadmap des Herstellers führt das Weiterarbeiten auf jedem Gerät und eine native iPhone-App als noch in Arbeit auf; ein eingebauter Browser, Computer-Steuerung und Live-Artefakte stehen außerhalb der Gruppen „In Arbeit“ und „Bald verfügbar“ und sind damit offenbar bereits verfügbar.',
+          'Die Roadmap des Herstellers führt das Weiterarbeiten auf jedem Gerät als noch in Arbeit auf, und seine Startseite führt eine native iPhone-App als „in Arbeit“; ein eingebauter Browser, Computer-Steuerung und Live-Artefakte stehen außerhalb der Roadmap-Gruppen „In Arbeit“ und „Bald verfügbar“ und sind damit offenbar bereits verfügbar.',
           'Releases erscheinen alle paar Tage: 18 Releases von v0.18.64 am 3. November 2026 bis v0.18.83 am 23. Dezember 2026.',
           'PromptQuorum hat die App nicht getestet, und der Hersteller nennt keine Hardware-Anforderungen.',
         ],
@@ -728,7 +728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Para trabajar con archivos locales no hace falta una cuenta de OpenWork, según la página de escritorio del fabricante; las automatizaciones y las funciones de equipo compartidas exigen iniciar sesión.',
           'Según el fabricante, las skills, los plugins compatibles con Claude y los servidores MCP se comparten con compañeros con un clic.',
-          'La hoja de ruta del fabricante lista retomar el trabajo en cualquier dispositivo y una app nativa para iPhone como aún en desarrollo; un navegador integrado, el uso del ordenador y los artefactos en vivo quedan fuera de sus grupos «En desarrollo» y «Próximamente» y, por tanto, parecen estar ya disponibles.',
+          'La hoja de ruta del fabricante lista retomar el trabajo en cualquier dispositivo como aún en desarrollo, y su página de inicio lista una app nativa para iPhone como «en desarrollo»; un navegador integrado, el uso del ordenador y los artefactos en vivo quedan fuera de los grupos «En desarrollo» y «Próximamente» de la hoja de ruta y, por tanto, parecen estar ya disponibles.',
           'Las versiones salen cada pocos días: 18 versiones desde la v0.18.64 del 3 de noviembre de 2026 hasta la v0.18.83 del 23 de diciembre de 2026.',
           'PromptQuorum no ha probado la app, y el fabricante no indica requisitos de hardware.',
         ],
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Le travail sur des fichiers locaux ne demande pas de compte OpenWork, selon la page Desktop de l\'éditeur ; les automatisations et les fonctions d\'équipe partagées demandent une connexion.',
           'Selon l\'éditeur, compétences, plugins compatibles Claude et serveurs MCP se partagent avec des collègues en un clic.',
-          'La feuille de route de l\'éditeur classe la reprise du travail sur n\'importe quel appareil et une application iPhone native comme encore en construction ; un navigateur intégré, le contrôle de l\'ordinateur et les artefacts dynamiques figurent hors de ses groupes « En construction » et « Bientôt », et semblent donc déjà disponibles.',
+          'La feuille de route de l\'éditeur classe la reprise du travail sur n\'importe quel appareil comme encore en construction, et sa page d\'accueil indique une application iPhone native comme « en construction » ; un navigateur intégré, le contrôle de l\'ordinateur et les artefacts dynamiques figurent hors des groupes « En construction » et « Bientôt » de la feuille de route, et semblent donc déjà disponibles.',
           'Les versions sortent tous les quelques jours : 18 versions de la v0.18.64 du 3 novembre 2026 à la v0.18.83 du 23 décembre 2026.',
           'PromptQuorum n\'a pas testé l\'application, et l\'éditeur n\'indique aucune configuration matérielle requise.',
         ],
@@ -1360,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '提供元のデスクトップ版ページによると、ローカルファイルの作業にOpenWorkのアカウントは不要です。自動化とチーム共有機能にはサインインが必要です。',
           '提供元によると、スキル、Claude互換プラグイン、MCPサーバーはワンクリックでチームメイトと共有できます。',
-          '提供元のロードマップでは、どの端末でも作業を引き継ぐ機能とネイティブiPhoneアプリは開発中とされ、内蔵ブラウザ、コンピューター操作、ライブアーティファクトは「開発中」「近日公開」の区分の外にあり、提供済みとみられます。',
+          '提供元のロードマップでは、どの端末でも作業を引き継ぐ機能は開発中とされ、トップページではネイティブiPhoneアプリが「開発中」と記載されています。内蔵ブラウザ、コンピューター操作、ライブアーティファクトはロードマップの「開発中」「近日公開」の区分の外にあり、提供済みとみられます。',
           'リリースは数日おきです。2026年11月3日のv0.18.64から2026年12月23日のv0.18.83までに18回でした。',
           'PromptQuorumはこのアプリを試しておらず、提供元はハードウェア要件を示していません。',
         ],
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O trabalho com arquivos locais não exige conta no OpenWork, segundo a página de desktop do fabricante; automações e recursos de equipe compartilhados exigem login.',
           'Segundo o fabricante, skills, plugins compatíveis com o Claude e servidores MCP podem ser compartilhados com colegas com um clique.',
-          'O roteiro do fabricante lista retomar o trabalho em qualquer dispositivo e um app nativo para iPhone como ainda em construção; navegador integrado, controle do computador e artefatos ao vivo ficam fora dos seus grupos “Em construção” e “Em breve” e, portanto, parecem já estar disponíveis.',
+          'O roteiro do fabricante lista retomar o trabalho em qualquer dispositivo como ainda em construção, e a página inicial lista um app nativo para iPhone como “em construção”; navegador integrado, controle do computador e artefatos ao vivo ficam fora dos grupos “Em construção” e “Em breve” do roteiro e, portanto, parecem já estar disponíveis.',
           'As versões saem a cada poucos dias: 18 versões, da v0.18.64 de 3 de novembro de 2026 à v0.18.83 de 23 de dezembro de 2026.',
           'A PromptQuorum não testou o app, e o fabricante não informa requisitos de hardware.',
         ],
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '根据厂商的桌面版页面，处理本地文件不需要 OpenWork 账户；自动化和团队共享功能需要登录。',
           '据厂商称，技能、兼容 Claude 的插件和 MCP 服务器可一键与队友共享。',
-          '厂商路线图把跨设备接续工作和原生 iPhone 应用列为仍在开发中；内置浏览器、电脑操作和实时工件不在“开发中”和“即将推出”分组内，因此看起来已可使用。',
+          '厂商路线图把跨设备接续工作列为仍在开发中，其主页则把原生 iPhone 应用标为“开发中”；内置浏览器、电脑操作和实时工件不在路线图的“开发中”和“即将推出”分组内，因此看起来已可使用。',
           '版本每隔几天发布一次：从 2026 年 11 月 3 日的 v0.18.64 到 2026 年 12 月 23 日的 v0.18.83，共 18 个版本。',
           'PromptQuorum 没有测试过该应用，厂商也没有给出硬件要求。',
         ],
@@ -2011,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '该应用由 Different AI, Inc.（以 OpenWork 名义经营）开发。其隐私政策给出了加利福尼亚州旧金山的地址，厂商主页提到 Y Combinator 的支持；[Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork)将 OpenWork 列在 2026 年春季批次，所在地为旧金山。PromptQuorum 没有读到任何投资条款。0.18.83 版发布于 2026 年 12 月 23 日，同一天仓库也有提交，因此开发仍在进行，不适用项目停更警告。',
           '据 README，OpenWork 基于 OpenCode 构建，支持 50 多个模型提供商：您自己的 API 密钥、ChatGPT 登录，或通过 Ollama 或任何兼容 OpenAI 的服务器使用本地模型。',
           '面向团队，厂商介绍了共享的技能、插件和 MCP 服务器，以及一个 MCP 端点，让 Codex、Claude Code 和 Cursor 等智能体复用同一套配置。这些都是厂商的说法。PromptQuorum 没有运行该应用，也没有测量其速度、准确度或资源占用。',
-          '这个名称还被其他产品使用。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，该文把它描述为 macOS 上的电脑操作智能体，未点名厂商，是另一个产品；另外，名为 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) 的仓库也使用这个名称。根据 [Composio 的对比](https://composio.dev/content/best-claude-cowrk-alternatives)，[OpenWorker](https://github.com/andrewyng/openworker) 是另一个团队的独立项目。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)也链接了与本文相同的 GitHub 仓库（[different-ai/openwork](https://github.com/different-ai/openwork)），并明确指出，它所介绍的项目与几天前介绍的 Openwork 是不同的项目。',
+          '这个名称还被其他产品使用。厂商仓库中的一个拉取请求称，名为 openwork 的 npm 包是一个无关的项目。另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，该文把它描述为 macOS 上的电脑操作智能体，未点名厂商，是另一个产品；另外，名为 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) 的仓库也使用这个名称。根据 [Composio 的对比](https://composio.dev/content/best-claude-cowrk-alternatives)，[OpenWorker](https://github.com/andrewyng/openworker) 是另一个团队的独立项目。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)也链接了与本文相同的 GitHub 仓库（[different-ai/openwork](https://github.com/different-ai/openwork)），并明确指出，它所介绍的项目与几天前介绍的 Openwork 是不同的项目。',
         ],
       },
       getIt: {
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这个 OpenWork 与 npm 包或其他名为 Openwork 的应用是同一个吗？',
-            a: '不是。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，该文把它描述为 macOS 上的电脑操作智能体，未点名厂商，是另一个产品；名为 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) 的仓库也使用这个名称；据 [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) 来自另一个团队的 [OpenWorker](https://github.com/andrewyng/openworker) 项目也是另一个产品。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)链接了与本文相同的 GitHub 仓库，并说明它所介绍的项目与几天前介绍的 Openwork 是不同的项目。本评测涵盖 Different AI, Inc. 在 [openworklabs.com](https://openworklabs.com) 提供的桌面应用。',
+            a: '不是。厂商仓库中的一个拉取请求称，名为 openwork 的 npm 包是一个无关的项目。另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，该文把它描述为 macOS 上的电脑操作智能体，未点名厂商，是另一个产品；名为 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) 的仓库也使用这个名称；据 [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) 来自另一个团队的 [OpenWorker](https://github.com/andrewyng/openworker) 项目也是另一个产品。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)链接了与本文相同的 GitHub 仓库，并说明它所介绍的项目与几天前介绍的 Openwork 是不同的项目。本评测涵盖 Different AI, Inc. 在 [openworklabs.com](https://openworklabs.com) 提供的桌面应用。',
           },
           {
             q: '我可以把 Claude Cowork 的配置迁移到 OpenWork 吗？',
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'العمل على الملفات المحلية لا يتطلب حساب OpenWork بحسب صفحة سطح المكتب لدى الجهة المطوّرة؛ أما الأتمتة وميزات الفريق المشتركة فتتطلب تسجيل الدخول.',
           'تقول الجهة المطوّرة إن المهارات والإضافات المتوافقة مع Claude وخوادم MCP تُشارَك مع الزملاء بنقرة واحدة.',
-          'تُدرج خارطة طريق الجهة المطوّرة مواصلة العمل على أي جهاز وتطبيق iPhone أصلي على أنهما لا يزالان قيد البناء؛ أما المتصفح المدمج والتحكم في الحاسوب والعناصر الحيّة فتقع خارج مجموعتي «قيد البناء» و«قريبًا»، فهي إذن متاحة على الأرجح.',
+          'تُدرج خارطة طريق الجهة المطوّرة مواصلة العمل على أي جهاز على أنها لا تزال قيد البناء، وتدرج صفحتها الرئيسية تطبيق iPhone أصليًا على أنه «قيد البناء»؛ أما المتصفح المدمج والتحكم في الحاسوب والعناصر الحيّة فتقع خارج مجموعتي «قيد البناء» و«قريبًا» في خارطة الطريق، فهي إذن متاحة على الأرجح.',
           'تصدر الإصدارات كل بضعة أيام: 18 إصدارًا من v0.18.64 في 3 نوفمبر 2026 إلى v0.18.83 في 23 ديسمبر 2026.',
           'لم تختبر PromptQuorum التطبيق، ولا تذكر الجهة المطوّرة متطلبات للعتاد.',
         ],
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '제작사의 데스크톱 페이지에 따르면 로컬 파일 작업에는 OpenWork 계정이 필요 없으며, 자동화와 팀 공유 기능에는 로그인이 필요합니다.',
           '제작사에 따르면 스킬, Claude 호환 플러그인, MCP 서버를 한 번의 클릭으로 팀원과 공유할 수 있습니다.',
-          '제작사 로드맵은 어느 기기에서든 작업 이어가기와 네이티브 iPhone 앱을 개발 중으로 분류하고, 내장 브라우저, 컴퓨터 제어, 라이브 아티팩트는 "개발 중"과 "곧 공개" 구분 밖에 있어 이미 제공 중인 것으로 보입니다.',
+          '제작사 로드맵은 어느 기기에서든 작업 이어가기를 개발 중으로 분류하고, 홈페이지는 네이티브 iPhone 앱을 "개발 중"으로 표시합니다. 내장 브라우저, 컴퓨터 제어, 라이브 아티팩트는 로드맵의 "개발 중"과 "곧 공개" 구분 밖에 있어 이미 제공 중인 것으로 보입니다.',
           '릴리스는 며칠에 한 번씩 나옵니다. 2026년 11월 3일의 v0.18.64부터 2026년 12월 23일의 v0.18.83까지 18개입니다.',
           'PromptQuorum은 이 앱을 테스트하지 않았으며, 제작사는 하드웨어 요구 사항을 밝히지 않습니다.',
         ],
@@ -2643,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 앱은 Different AI, Inc.(OpenWork라는 이름으로 영업)가 만듭니다. 개인정보 처리방침에는 캘리포니아주 샌프란시스코 주소가 있고, 제작사 홈페이지는 Y Combinator의 후원을 밝힙니다. [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치, 샌프란시스코로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다. 0.18.83 버전은 2026년 12월 23일에 공개되었고 같은 날 저장소에 커밋도 있었으므로, 개발은 계속되고 있으며 방치된 프로젝트 경고는 해당하지 않습니다.',
           'README에 따르면 OpenWork는 OpenCode를 기반으로 하며 50개 이상의 모델 제공업체와 함께 작동합니다. 직접 마련한 API 키, ChatGPT 로그인, 또는 Ollama나 OpenAI 호환 서버를 통한 로컬 모델을 쓸 수 있습니다.',
           '팀을 위해 제작사는 공유 스킬, 플러그인, MCP 서버와 함께 Codex, Claude Code, Cursor 같은 에이전트가 같은 설정을 재사용할 수 있는 MCP 엔드포인트를 설명합니다. 이는 제작사의 설명입니다. PromptQuorum은 앱을 실행하지 않았고 속도, 정확도, 리소스 사용량을 측정하지 않았습니다.',
-          '이 이름은 다른 제품과도 겹칩니다. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. 다른 Openwork 앱은 [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 macOS용 컴퓨터 사용 에이전트로 소개되며 제작사는 밝혀져 있지 않은 별개의 제품이고, [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)라는 이름의 저장소도 같은 이름으로 존재합니다. [Composio의 비교](https://composio.dev/content/best-claude-cowrk-alternatives)에 따르면 [OpenWorker](https://github.com/andrewyng/openworker)는 다른 팀의 별도 프로젝트입니다. [PyTorchKR의 2026년 1월 22일 글](https://discuss.pytorch.kr/t/openwork-opencode/8784)는 이 리뷰와 같은 GitHub 저장소([different-ai/openwork](https://github.com/different-ai/openwork))를 링크하며, 다루는 프로젝트가 며칠 전에 소개한 Openwork와는 다른 프로젝트라고 분명히 적습니다.',
+          '이 이름은 다른 제품과도 겹칩니다. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. 다른 Openwork 앱은 [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 macOS용 컴퓨터 사용 에이전트로 소개되며 제작사는 밝혀져 있지 않은 별개의 제품이고, [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)라는 이름의 저장소도 같은 이름으로 존재합니다. [Composio의 비교](https://composio.dev/content/best-claude-cowrk-alternatives)에 따르면 [OpenWorker](https://github.com/andrewyng/openworker)는 다른 팀의 별도 프로젝트입니다. [PyTorchKR의 2026년 1월 22일 글](https://discuss.pytorch.kr/t/openwork-opencode/8784)은 이 리뷰와 같은 GitHub 저장소([different-ai/openwork](https://github.com/different-ai/openwork))를 링크하며, 다루는 프로젝트가 며칠 전에 소개한 Openwork와는 다른 프로젝트라고 분명히 적습니다.',
         ],
       },
       getIt: {
