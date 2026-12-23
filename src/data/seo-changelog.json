@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -137996,6 +137996,298 @@
       "impressions": 328,
       "clicks": 1,
       "ctr": 0.003048780487804878,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "48ba1fb6-ea0c-4c2a-a076-f7ad8ba79658",
+    "slug": "prompt-bites/is-balcony-solar-legal-utah",
+    "date": "2026-12-23T19:07:22.504Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Utah HB 340 has applied since May 7, 2025: plug-in solar up to 1,200 W, no utility approval or fees, UL or equivalent lab certification. Not legal advice.",
+        "new": "Per its text, Utah HB 340 has applied since May 7, 2025: plug-in solar to 1,200 W, no utility approval, UL or equal certification. H.B. 29 may change it."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Utah HB 340 gilt seit 7. Mai 2025: Steckersolar bis 1.200 W, ohne Genehmigung oder Gebühr, UL- oder gleichwertige Zertifizierung. Keine Rechtsberatung.",
+        "new": "Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Versorger-Zustimmung, UL- oder gleichwertige Zertifizierung. H.B. 29 offen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Le solaire de balcon est-il légal dans l'Utah ?",
+        "new": "Le solaire de balcon est-il légal dans l’Utah ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La loi HB 340 de l\\'Utah s\\'applique depuis le 7 mai 2025 : solaire branchable jusqu\\'à 1 200 W, sans frais ni accord, certification UL ou équivalente.",
+        "new": "La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certification UL ou équivalente."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認や手数料が不要で、UL等の認証が必要。法的助言ではありません。",
+        "new": "条文によると、ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認が不要で、UL等の認証が必要。H.B. 29で変わる可能性があります。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准或付费，需UL或等效实验室认证。本文非法律意见。",
+        "new": "据条文，犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准，需UL或等效实验室认证。H.B. 29可能带来变化。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La ley HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación ni tarifas, con certificación UL o equivalente.",
+        "new": "Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con UL o equivalente."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A lei HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação nem taxas da concessionária, certificação UL ou equivalente.",
+        "new": "Segundo o texto, a HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação da concessionária, certificação UL ou equivalente."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة أو رسوم من الشركة، مع اعتماد UL أو معادل. ليست استشارة قانونية.",
+        "new": "وفق نصه يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة الشركة، مع اعتماد UL أو معادل. وقد يغيّره H.B. 29."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인·수수료가 없고 UL 등 인증이 필요합니다. 법률 자문 아님.",
+        "new": "조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용. 1,200W 이하 플러그인 태양광은 전력회사 승인 불필요, UL 또는 동등 인증 필요. H.B. 29로 변경 가능."
+      }
+    ],
+    "reason": "Full refresh: HB 340 attributed to enrolled text and Utah Code, H.B. 29 (2027) proposal added, certification sources (RMP, UL Solutions, Hoymiles/CSA claim) attributed, EIA rate economics, 9-locale parity, new heroes",
+    "queries": [
+      "balcony solar utah",
+      "utah balcony solar law",
+      "utah plug in solar law",
+      "is plug in solar legal in utah",
+      "utah plug in solar"
+    ],
+    "baseline": {
+      "position": 19.42,
+      "impressions": 103,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c3f1413e-ffae-4987-be7e-662636f7a4ad",
+    "slug": "prompt-bites/is-balcony-solar-legal-maine",
+    "date": "2026-12-23T19:11:39.716Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Maine LD 1730, signed April 6, 2026: plug-in solar up to 1,200 W; an electrician and utility notice above 420 W, per PV Tech. Not legal advice.",
+        "new": "Maine\\'s LD 1730, signed April 6, 2026: plug-in solar up to 1,200 W; above 420 W an electrician and utility notice, per the statute. Not legal advice."
+      },
+      {
+        "field": "de.title",
+        "old": "Ist Balkonsolar in Maine legal?",
+        "new": "Ist ein Balkonkraftwerk in Maine legal?"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Ist Balkonsolar in Maine legal? LD 1730 | Prompt Bites",
+        "new": "Balkonkraftwerk in Maine legal? LD 1730 | Prompt Bites"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Maine LD 1730, am 6. April 2026 unterzeichnet: Steckersolar bis 1.200 W; ab 420 W Elektriker und Meldung nötig (PV Tech). Keine Rechtsberatung.",
+        "new": "Maines LD 1730, am 6. April 2026 unterzeichnet: Steckersolar bis 1.200 W; über 420 W Elektrofachkraft und Meldung laut Text. Keine Rechtsberatung."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Maine LD 1730, signée le 6 avril 2026 : solaire branchable jusqu\\'à 1 200 W ; électricien et notification au-delà de 420 W (PV Tech). Pas un avis juridique.",
+        "new": "LD 1730 du Maine, signée le 6 avril 2026 : solaire enfichable jusqu\\'à 1 200 W ; au-delà de 420 W, électricien, avis selon le texte. Pas un avis juridique."
+      },
+      {
+        "field": "ja.title",
+        "old": "メイン州でバルコニーソーラーは合法ですか?",
+        "new": "メイン州でバルコニーソーラーは合法ですか？"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "メイン州バルコニーソーラー合法？ | Prompt Bites",
+        "new": "メイン州のベランダソーラーは合法？LD 1730"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "メイン州LD 1730は2026年4月6日に署名。1,200Wまでのプラグイン式ソーラー。420W超は電気技師と電力会社への通知が必要（PV Tech）。法的助言ではありません。",
+        "new": "メイン州LD 1730は2026年4月6日に署名。1,200Wまでのプラグイン式ソーラーを認め、420W超は電気技師と電力会社への届出が条文上必要。法的助言ではありません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "缅因州的阳台太阳能合法吗?",
+        "new": "缅因州的阳台太阳能合法吗？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "缅因州阳台太阳能合法吗？ | Prompt Bites",
+        "new": "缅因州阳台太阳能合法吗？LD 1730的条件与来源"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "缅因州LD 1730于2026年4月6日签署：1,200瓦以内插电式太阳能；超过420瓦须电工安装并通知电力公司（PV Tech）。本文非法律意见。",
+        "new": "缅因州LD 1730于2026年4月6日签署：允许1,200瓦以内插电式太阳能；超过420瓦须电工安装并通知电力公司（据法案文本）。本文非法律意见。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "¿Es legal el solar de balcón en Maine? | Prompt Bites",
+        "new": "¿Es legal la energía solar de balcón en Maine? LD 1730"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Maine LD 1730, firmada el 6 de abril de 2026: solar enchufable hasta 1200 W; electricista y aviso sobre 420 W (PV Tech). No es asesoría legal.",
+        "new": "LD 1730 de Maine, firmada el 6 de abril de 2026: solar enchufable hasta 1.200 W; sobre 420 W, electricista y aviso según el texto. No es asesoría."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Maine LD 1730, sancionada em 6 de abril de 2026: solar plug-in até 1.200 W; eletricista e aviso acima de 420 W (PV Tech). Não é aconselhamento jurídico.",
+        "new": "LD 1730 do Maine, sancionada em 6 de abril de 2026: solar plug-in até 1.200 W; acima de 420 W, eletricista e aviso à concessionária, segundo o texto."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "قانون LD 1730 في مين وُقّع في 6 أبريل 2026: طاقة شمسية قابلة للتوصيل حتى 1,200 واط؛ كهربائي وإخطار فوق 420 واط (PV Tech). ليست استشارة قانونية.",
+        "new": "قانون LD 1730 في مين وُقّع في 6 أبريل 2026: طاقة شمسية قابلة للتوصيل حتى 1,200 واط؛ فوق 420 واط كهربائي وإخطار لشركة الكهرباء. ليست استشارة قانونية."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "메인주 발코니 태양광은 합법? | Prompt Bites",
+        "new": "메인주 발코니 태양광 합법? LD 1730 | Prompt Bites"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "메인주 LD 1730은 2026년 4월 6일 서명. 1,200W 이하 플러그인 태양광, 420W 초과는 전기기사와 전력회사 통보 필요(PV Tech). 법률 자문 아님.",
+        "new": "메인주 LD 1730은 2026년 4월 6일 서명. 1,200W 이하 플러그인 태양광 허용, 420W 초과는 전기기사와 전력회사 통보가 필요합니다(조문 기준). 법률 자문이 아닙니다."
+      }
+    ],
+    "reason": "Refresh against chaptered LD 1730 text; meta rewritten (3 certification routes, effective-date source); no GSC-ranked query data (24 impressions, 28d)",
+    "queries": [
+      "maine balcony solar",
+      "is plug in solar legal in maine",
+      "maine plug in solar law"
+    ],
+    "baseline": {
+      "position": 26,
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "281ec607-4269-49be-89c5-b142e792c2e0",
+    "slug": "local-llms/gpu-vs-ai-subscription-roi",
+    "date": "2026-12-23T19:16:03.340Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 2 Years",
+        "new": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 3.3 Years"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "A new RTX 5060 Ti 16 GB (about $618) breaks even with ChatGPT Plus ($240/year) in roughly 31-32 months. Break-even tables for Plus and Pro $100.",
+        "new": "A new RTX 5060 Ti 16 GB (about $775) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months. Break-even tables for Plus and a $100 plan."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: punto de equilibrio en 2 años",
+        "new": "GPU vs ChatGPT Plus 2026: equilibrio en unos 3,3 años"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una RTX 5060 Ti de 16 GB (unos $618) iguala a ChatGPT Plus ($240/año) en 31-32 meses. Tablas de punto de equilibrio frente a Plus y Pro $100 en USD.",
+        "new": "Una RTX 5060 Ti de 16 GB (unos $775) iguala a ChatGPT Plus ($240/año) en 39-40 meses. Tablas de equilibrio frente a Plus y a un plan de $100 en USD."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو سنتين",
+        "new": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو 3.3 سنوات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "RTX 5060 Ti بسعة 16 GB (نحو $618) تتعادل مع ChatGPT Plus ($240/year) خلال 31 إلى 32 شهرًا. جداول التعادل مقابل Plus وPro $100 بالدولار.",
+        "new": "RTX 5060 Ti بسعة 16 GB (نحو $775) تتعادل مع ChatGPT Plus ($240/year) خلال 39 إلى 40 شهرًا. جداول التعادل مقابل Plus وخطة $100 بالدولار."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: ponto de equilíbrio em 2 anos",
+        "new": "GPU vs ChatGPT Plus 2026: equilíbrio em cerca de 3,3 anos"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 618) empata com o ChatGPT Plus (US$ 240/ano) em 31 a 32 meses. Tabelas de equilíbrio com Plus e Pro US$ 100.",
+        "new": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 775) empata com o ChatGPT Plus (US$ 240/ano) em 39 a 40 meses. Tabelas de equilíbrio com Plus e plano de US$ 100."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 2 Jahren",
+        "new": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 3,3 Jahren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine neue RTX 5060 Ti 16 GB (rund 618 $) erreicht den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach 31 bis 32 Monaten. Tabellen zu Plus und Pro.",
+        "new": "Eine neue RTX 5060 Ti 16 GB (rund 775 $) hat gegenüber ChatGPT Plus (240 $/Jahr) nach 39 bis 40 Monaten den Break-even. Tabellen zu Plus und 100-$-Tarif."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026 : rentabilisé en 2 ans environ",
+        "new": "GPU vs ChatGPT Plus 2026 : rentabilisé en 3,3 ans environ"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une RTX 5060 Ti 16 Go (environ 618 $) rentabilise ChatGPT Plus (240 $/an) en 31 à 32 mois. Tableaux de seuil de rentabilité face à Plus et Pro 100 $.",
+        "new": "Une RTX 5060 Ti 16 Go (environ 775 $) rentabilise ChatGPT Plus (240 $/an) en 39 à 40 mois. Tableaux de rentabilité face à Plus et à une offre à 100 $."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 2年で回収",
+        "new": "GPU vs ChatGPT Plus 2026:3.3年で回収"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 5060 Ti 16 GB(約$618)はChatGPT Plus($240/年)と約31〜32か月で損益分岐。PlusとPro $100の損益分岐表をUSDで解説します。",
+        "new": "RTX 5060 Ti 16 GB(約$775)はChatGPT Plus($240/年)と約39〜40か月で損益分岐。Plusと$100プランの損益分岐表をUSDで解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026:约2年回本",
+        "new": "GPU vs ChatGPT Plus 2026:约3.3年回本"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "全新RTX 5060 Ti 16 GB(约$618)相对ChatGPT Plus($240/年)约31至32个月回本。附Plus与Pro $100的回本对照表(美元)。",
+        "new": "全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本。附Plus与$100方案的回本对照表(美元)。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 약 2년 만에 손익분기",
+        "new": "GPU vs ChatGPT Plus 2026: 약 3.3년에 손익분기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "새 RTX 5060 Ti 16 GB(약 $618)는 ChatGPT Plus($240/년) 대비 약 31~32개월에 손익분기에 도달합니다. Plus와 Pro $100 비교표(USD).",
+        "new": "새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT 구독료(Plus $240/년) 대비 약 39~40개월에 손익분기에 도달합니다. Plus와 $100 요금제 비교표(USD)."
+      }
+    ],
+    "reason": "Full refresh: current prices, sources, 9-locale titles and metas re-reviewed (no clear query target in GSC)",
+    "queries": [
+      "gpu lease vs buy",
+      "ai storage",
+      "chatgpt 구독료",
+      "gpu plus",
+      "chat gpt gpu"
+    ],
+    "baseline": {
+      "position": 6.17,
+      "impressions": 398,
+      "clicks": 3,
+      "ctr": 0.007537688442211055,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
