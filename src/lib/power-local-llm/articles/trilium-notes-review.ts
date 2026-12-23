@@ -1372,16 +1372,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-fr.webp",
-    "title": "Test de Trilium Notes : notes hiérarchiques gratuites avec IA facultative",
-    "seoTitle": "Test de Trilium Notes : notes auto-hébergées et IA",
+    "title": "Avis sur Trilium Notes : notes hiérarchiques gratuites avec IA facultative",
+    "seoTitle": "Avis sur Trilium Notes : notes auto-hébergées et IA",
     "intro": "Trilium Notes est une appli de notes et une base de connaissances personnelle, gratuite et open source, qui fonctionne comme appli de bureau sur Mac, Windows et Linux ou comme serveur auto-hébergé ouvert dans un navigateur. Les notes s’organisent en arborescence, une même note peut figurer à plusieurs endroits, et un assistant IA facultatif peut dialoguer avec vos notes via un modèle local comme Ollama ou LM Studio, ou via un fournisseur cloud de votre choix. Ce test présente ce que l’on télécharge, ce que l’IA peut faire, où vont vos données et ce que les sources laissent ouvert.",
-    "metaDescription": "Test de Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud.",
-    "twitterDescription": "Test de Trilium Notes : notes open source gratuites sur votre ordinateur ou votre serveur, avec IA facultative via Ollama, LM Studio ou le cloud. Ce que les sources confirment ou non.",
+    "metaDescription": "Avis sur Trilium Notes : notes hiérarchiques gratuites (AGPL-3.0) pour Mac, Windows, Linux et serveur, avec IA facultative via Ollama, LM Studio ou cloud.",
+    "twitterDescription": "Avis sur Trilium Notes : notes open source gratuites sur votre ordinateur ou votre serveur, avec IA facultative via Ollama, LM Studio ou le cloud. Ce que les sources confirment ou non.",
     "audience": "Utilisateurs de notes et auto-hébergeurs qui veulent savoir ce que coûte Trilium Notes, comment l’installer, ce que son IA facultative peut toucher et quelles affirmations les sources laissent ouvertes.",
     "readTime": "8 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "test Trilium Notes",
+    "primaryTerm": "avis Trilium Notes",
     "targetKeywords": [
       "test trilium notes",
       "appli trilium notes",
@@ -1784,9 +1784,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Logseq](/fr/power-local-llm/logseq-review) — un outliner open source, local d’abord, avec serveur MCP facultatif.",
-          "[Test de SiYuan](/fr/power-local-llm/siyuan-review) — un espace de connaissances auto-hébergé avec agent d’IA intégré.",
-          "[Test de Tolaria](/fr/power-local-llm/tolaria-review) — une appli de notes de bureau gratuite avec fichiers Markdown dans un coffre géré par Git.",
+          "[Avis sur Logseq](/fr/power-local-llm/logseq-review) — un outliner open source, local d’abord, avec serveur MCP facultatif.",
+          "[Avis sur SiYuan](/fr/power-local-llm/siyuan-review) — un espace de connaissances auto-hébergé avec agent d’IA intégré.",
+          "[Avis sur Tolaria](/fr/power-local-llm/tolaria-review) — une appli de notes de bureau gratuite avec fichiers Markdown dans un coffre géré par Git.",
           "[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale."
         ]
       }
@@ -3080,16 +3080,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-05-03",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/trilium-notes-review-hero-zh.webp",
-    "title": "Trilium Notes 评测：免费层级笔记与可选 AI",
-    "seoTitle": "Trilium Notes 评测：免费自托管笔记与 AI",
+    "title": "Trilium Notes 点评：免费层级笔记与可选 AI",
+    "seoTitle": "Trilium Notes 点评：免费自托管笔记与 AI",
     "intro": "Trilium Notes 是一款免费开源的笔记应用和个人知识库，既可作为 Mac、Windows 和 Linux 上的桌面应用运行，也可作为你自己托管、在浏览器中打开的服务器运行。笔记以层级树的形式组织，同一条笔记可以放在多个位置；可选的 AI 助手可以通过 Ollama、LM Studio 等本地模型或你自选的云端提供商与你的笔记对话。本评测说明下载什么、AI 能做什么、你的数据流向哪里，以及哪些内容资料没有证实。",
-    "metaDescription": "Trilium Notes 评测：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。",
-    "twitterDescription": "Trilium Notes 评测：免费开源笔记，可用于桌面端或你自己的服务器，可选通过 Ollama、LM Studio 或云端提供商使用 AI。资料证实了什么，没有证实什么。",
+    "metaDescription": "Trilium Notes 点评：免费 AGPL-3.0 层级笔记，支持 Mac、Windows、Linux 和自托管服务器，可选通过 Ollama、LM Studio 或云端使用 AI，未实测。",
+    "twitterDescription": "Trilium Notes 点评：免费开源笔记，可用于桌面端或你自己的服务器，可选通过 Ollama、LM Studio 或云端提供商使用 AI。资料证实了什么，没有证实什么。",
     "audience": "想了解 Trilium Notes 费用、安装方式、可选 AI 能接触哪些内容，以及哪些说法资料没有证实的笔记用户和自托管用户。",
     "readTime": "阅读约8分钟",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "Trilium Notes 评测",
+    "primaryTerm": "Trilium Notes 点评",
     "targetKeywords": [
       "trilium notes 评测",
       "trilium notes 应用",
@@ -3492,7 +3492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Logseq 评测](/zh/power-local-llm/logseq-review) — 带可选 MCP 服务器的开源本地优先大纲笔记。",
           "[SiYuan 评测](/zh/power-local-llm/siyuan-review) — 带内置 AI 智能体的自托管知识工作区。",
-          "[Tolaria 评测](/zh/power-local-llm/tolaria-review) — 免费桌面笔记应用，Markdown 文件保存在 Git 管理的库中。",
+          "[Tolaria 解析](/zh/power-local-llm/tolaria-review) — 免费桌面笔记应用，Markdown 文件保存在 Git 管理的库中。",
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。"
         ]
       }

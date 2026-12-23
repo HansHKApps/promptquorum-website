@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[GenOffice Test](/de/power-local-llm/genoffice-review) — eine Desktop-Office-Suite mit eingebautem KI-Agenten.",
-          "[Presenton Test](/de/power-local-llm/presenton-review) — KI-Foliensätze mit lokalen Modellen.",
+          "[Presenton-Rezension](/de/power-local-llm/presenton-review) — KI-Foliensätze mit lokalen Modellen.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lectures associées",
         "items": [
           "[Test de GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau avec agent d’IA intégré.",
-          "[Test de Presenton](/fr/power-local-llm/presenton-review) — présentations générées par IA avec des modèles locaux.",
+          "[Avis sur Presenton](/fr/power-local-llm/presenton-review) — présentations générées par IA avec des modèles locaux.",
           "[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1945,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "相关阅读",
         "items": [
           "[GenOffice 评测](/zh/power-local-llm/genoffice-review) — 内置 AI 智能体的桌面办公套件。",
-          "[Presenton 评测](/zh/power-local-llm/presenton-review) — 使用本地模型生成 AI 幻灯片。",
+          "[Presenton 点评](/zh/power-local-llm/presenton-review) — 使用本地模型生成 AI 幻灯片。",
           "[本地AI应用目录](/zh/directory) — 更多本地 AI 工具。"
         ]
       }

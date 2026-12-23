@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Test de Handy](/fr/power-local-llm/handy-review) — une appli de dictée gratuite sous licence MIT, en appui-pour-parler, qui s’exécute sur votre propre ordinateur.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une appli Mac de transcription locale avec Whisper et Parakeet.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une appli Mac de transcription locale avec Whisper et Parakeet.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le portage C++ de Whisper sur lequel reposent beaucoup d’outils de dictée locaux.',
           '[Outils vocaux et audio comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — la comparaison de catégorie à laquelle appartient ce test.',
           '[Répertoire des logiciels de LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
@@ -2980,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Handy 评测](/zh/power-local-llm/handy-review) — 一款在自己电脑上运行、MIT 许可的免费按键说话听写应用。',
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — 用 Whisper 和 Parakeet 做本地转写的 Mac 应用。',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — 用 Whisper 和 Parakeet 做本地转写的 Mac 应用。',
           '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — 许多本地听写工具所基于的 Whisper C++ 移植版。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本评测所属的类别对比。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',

@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': 'whisper.cpp', 'Best known for': '免费、MIT 许可证的 OpenAI Whisper C/C++ 移植版,用于设备端转录', 'Link': '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review)' },
           { 'Tool': 'faster-whisper', 'Best known for': '基于 CTranslate2 的 Whisper 重新实现,针对 GPU/CPU 速度做了优化', 'Link': '[Faster-Whisper 评测](/zh/power-local-llm/faster-whisper-review)' },
-          { 'Tool': 'MacWhisper', 'Best known for': '基于 Whisper 模型构建的精致原生 macOS 转录应用', 'Link': '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review)' },
+          { 'Tool': 'MacWhisper', 'Best known for': '基于 Whisper 模型构建的精致原生 macOS 转录应用', 'Link': '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review)' },
         ],
         columns: ['Tool', 'Best known for', 'Link'],
         note: '此列表反映的是转录方面常与 FunClip 比较的工具,并非 PromptQuorum 的独立排名——选择前请确认各工具当前的功能集。这三款工具都没有 FunClip 的 LLM 辅助片段选择和视频导出能力;它们是转录引擎/应用,而不是剪辑工具。另请参见上方 [FunClip 对比 Whisper.cpp](#funclip-vs-whisper-cpp) 的详细比较。',
@@ -1374,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — 免费、MIT 许可证的 OpenAI Whisper C/C++ 移植版,用于设备端语音转文本,可与 FunClip 的完整剪辑流程对比。',
           '[Faster-Whisper 评测](/zh/power-local-llm/faster-whisper-review) — 基于 CTranslate2、针对速度优化的 Whisper 重新实现。',
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — 基于 Whisper 模型构建的精致原生 macOS 转录应用。',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — 基于 Whisper 模型构建的精致原生 macOS 转录应用。',
           '[Local LLM Software Directory 2026](/zh/directory) — 本文所属的本地 AI 工具完整目录。',
           '[OpenShorts评测](/zh/power-local-llm/openshorts-review) — 开源剪辑工具，生成带字幕的竖屏短视频；默认由 Google Gemini 挑选精彩片段，本地模型只能替换这一步。',
         ],

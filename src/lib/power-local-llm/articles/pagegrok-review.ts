@@ -1790,7 +1790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Leia também",
         items: [
           "[Análise do Page Assist](/pt/local-llms/page-assist-review) — barra lateral de código aberto para modelos locais.",
-          "[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — agente de navegador com IA de código aberto.",
+          "[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — agente de navegador com IA de código aberto.",
           "[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local."
         ]
       }
@@ -2386,7 +2386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "相关阅读",
         items: [
           "[Page Assist 评测](/zh/local-llms/page-assist-review) — 面向本地模型的开源侧边栏。",
-          "[Nanobrowser 评测](/zh/power-local-llm/nanobrowser-review) — 开源 AI 浏览器智能体。",
+          "[Nanobrowser 点评](/zh/power-local-llm/nanobrowser-review) — 开源 AI 浏览器智能体。",
           "[本地 LLM 软件目录](/zh/directory) — 完整的本地 AI 工具清单。"
         ]
       }

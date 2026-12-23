@@ -2353,9 +2353,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Screenpipe 评测](/zh/power-local-llm/screenpipe-review) — 带有面向 AI 智能体的 MCP 服务器的屏幕与音频记忆应用。',
-          '[Anarlog 评测](/zh/power-local-llm/anarlog-review) — 可选本地或云端 AI 的开源会议笔记应用。',
-          '[Meetily 评测](/zh/power-local-llm/meetily-review) — 支持本地摘要的自托管会议记录工具。',
+          '[Screenpipe 点评](/zh/power-local-llm/screenpipe-review) — 带有面向 AI 智能体的 MCP 服务器的屏幕与音频记忆应用。',
+          '[Anarlog 点评](/zh/power-local-llm/anarlog-review) — 可选本地或云端 AI 的开源会议笔记应用。',
+          '[Meetily 点评](/zh/power-local-llm/meetily-review) — 支持本地摘要的自托管会议记录工具。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 转写工具的分类对比。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
           '[Dayflow 评测](/zh/power-local-llm/dayflow-review) — 一款提供免费版的 Mac 应用，把截屏整理成工作日时间线，分析可使用 Ollama、LM Studio 或你自己的 API 密钥。',

@@ -9,14 +9,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Platform engineers, ML infrastructure teams, and developers building structured-output or agentic LLM pipelines — not single-user local-chat users comparing point-and-click desktop apps',
     primaryTerm: 'SGLang',
-    title: 'SGLang Explained: RadixAttention and Structured LLM Serving (2026)',
-    seoTitle: 'SGLang Explained: RadixAttention and Structured LLM Serving (2026)',
+    title: 'SGLang Explained: RadixAttention, Structured Output (2026)',
+    seoTitle: 'SGLang Explained: RadixAttention, Structured Output (2026)',
     intro: 'SGLang is a free, Apache 2.0-licensed serving framework for large language models and vision-language models, originated by researchers connected to [UC Berkeley](https://github.com/sgl-project/sglang), Stanford, and the LMSYS organization behind Chatbot Arena. Its headline technical contribution is RadixAttention, a technique for automatic, fine-grained KV-cache reuse across multiple generation calls that share a common prefix — such as a repeated system prompt, few-shot examples, or a multi-turn conversation. SGLang pairs that backend with a Python-embedded frontend language for writing multi-call LLM programs and with engine-level structured-output support (JSON schemas and regex constraints enforced during decoding), positioning it as a serving engine built around structured generation and agentic workloads as much as raw throughput.',
-    metaDescription: 'SGLang is the free, Apache 2.0-licensed serving framework built around RadixAttention KV-cache reuse and engine-level structured output. What it is, how it compares to vLLM, and how to run it.',
+    metaDescription: 'SGLang is a free, Apache 2.0 serving framework built on RadixAttention KV-cache reuse and structured output. How it compares to vLLM and how to run it.',
     readTime: '13 min read',
     targetKeywords: [
       'SGLang explained',
@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A Python-embedded frontend DSL (`sgl.gen`, `sgl.select`) for writing multi-call LLM programs',
           'Built-in OpenAI-compatible server via `python -m sglang.launch_server`; NVIDIA GPUs are the primary, best-supported hardware target',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -64,7 +64,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang is a free, Apache 2.0-licensed serving framework for LLMs and vision-language models, originated by researchers connected to UC Berkeley, Stanford, and LMSYS, that uses RadixAttention to automatically reuse KV-cache state across requests sharing a common prefix and enforces structured output inside the decoding loop.' },
-          { type: 'plain-terms', text: 'Instead of a desktop chat app, SGLang is server software built for two things at once: serving many concurrent requests efficiently — especially ones that repeat a system prompt or conversation history — and guaranteeing the model\'s output actually matches a JSON schema or pattern you specify.' },
+          { type: 'plain-terms', text: 'Instead of a desktop chat app, SGLang is server software built for two things at once: serving many concurrent requests efficiently — especially ones that repeat a system prompt or conversation history — and constraining the model\'s output to a JSON schema, regular expression or grammar you specify. According to the SGLang documentation (read on 23 December 2026), the output then follows that constraint.' },
         ],
         items: [
           'Free and Apache 2.0-licensed open-source, originated by researchers connected to [UC Berkeley](https://github.com/sgl-project/sglang), Stanford, and LMSYS',
@@ -83,7 +83,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'What Is SGLang?',
-        content: 'SGLang is a free, Apache 2.0-licensed serving framework for large language models and vision-language models. It originated from research connecting [UC Berkeley](https://github.com/sgl-project/sglang), Stanford, and the LMSYS organization — the same community behind Chatbot Arena — and is now developed under the `sgl-project` GitHub organization. Unlike tools built primarily around a single user chatting with a model locally, SGLang targets two overlapping problems: serving many concurrent requests efficiently, and guaranteeing that a model\'s output conforms to a structured format such as JSON, which matters for function calling, agent pipelines, and other machine-consumed outputs.',
+        content: 'SGLang is a free, Apache 2.0-licensed serving framework for large language models and vision-language models. It originated from research connecting [UC Berkeley](https://github.com/sgl-project/sglang), Stanford, and the LMSYS organization — the same community behind Chatbot Arena — and is now developed under the `sgl-project` GitHub organization. Unlike tools built primarily around a single user chatting with a model locally, SGLang targets two overlapping problems: serving many concurrent requests efficiently, and constraining a model\'s output to a structured format such as JSON, which matters for function calling, agent pipelines, and other machine-consumed outputs. According to the SGLang documentation (read on 23 December 2026), output constrained with a JSON schema, regular expression or EBNF grammar follows that constraint. PromptQuorum ran no tests of its own: how well a given schema works can depend on the grammar backend (the documentation lists XGrammar, Outlines and llguidance, with different support) and on the max_tokens limit, so validate the parsed result in your own code.',
         items: [
           'Originated from research connecting [UC Berkeley](https://github.com/sgl-project/sglang), Stanford, and LMSYS; developed today under the `sgl-project` open-source organization',
           'Apache 2.0-licensed: source code is publicly available for use, modification, and redistribution under the license terms',
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Do I need a GPU to run SGLang?', a: 'For anything beyond testing, yes — SGLang\'s primary and best-supported target is NVIDIA GPUs. The project documents other accelerator backends, but they are not the main, best-supported deployment path.' },
-          { q: 'Can I get guaranteed JSON output from SGLang?', a: 'Yes — pass a JSON schema in the structured-output parameters of your request, and SGLang enforces it during decoding by masking tokens that would violate the schema, rather than just asking the model to produce JSON in the prompt.' },
+          { q: 'Can SGLang enforce a JSON schema on the output?', a: 'Yes, SGLang can constrain output to a JSON schema: pass the schema in the structured-output parameters of your request, and the server masks tokens that would violate the schema during decoding rather than only asking for JSON in the prompt. According to the SGLang documentation (read on 23 December 2026), the output then follows the given constraint, and the documentation also advises describing the desired format in the prompt. PromptQuorum ran no tests; a response cut off at the max_tokens limit can still be incomplete, so validate the parsed result in your own code.' },
         ],
       },
       vsVllm: {
@@ -219,7 +219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Use SGLang if',
             list: [
               'You are deploying an LLM behind an API that many users or downstream services will call concurrently, especially with repeated system prompts, few-shot examples, or multi-turn conversations',
-              'Your application requires guaranteed JSON-schema-conformant or regex-conformant output — function calling, tool-use agents, or structured data extraction',
+              'Your application needs output constrained to a JSON schema or regular expression — function calling, tool-use agents, or structured data extraction (the SGLang documentation describes both, read on 23 December 2026)',
               'You want to author multi-step LLM programs (branching generations, parallel sub-calls) using a Python-embedded DSL rather than orchestrating separate API calls yourself',
               'You have access to one or more NVIDIA GPUs (or a supported AMD/Intel/TPU deployment) and want an OpenAI-compatible API server you self-host',
               'You are comfortable with a Python environment, command-line configuration, and GPU/CUDA setup',
@@ -289,14 +289,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What is SGLang?', a: 'SGLang is a free, Apache 2.0-licensed serving framework for large language models and vision-language models, originated by researchers connected to UC Berkeley, Stanford, and the LMSYS organization behind Chatbot Arena. It is best known for RadixAttention, a technique for automatic KV-cache reuse across requests sharing a common prefix.' },
           { q: 'Is SGLang free?', a: 'Yes. SGLang is free, open-source software released under the Apache 2.0 license, with no subscription or account requirement to run it yourself.' },
           { q: 'What is RadixAttention?', a: 'RadixAttention is SGLang\'s technique for storing the attention KV cache from completed and in-flight requests in a radix tree, so that new requests sharing a token-sequence prefix — a system prompt, few-shot examples, or earlier conversation turns — can automatically reuse the matching cache instead of recomputing it.' },
-          { q: 'Does SGLang guarantee valid JSON output?', a: 'When a request includes a JSON schema in SGLang\'s structured-output parameters, the engine masks out tokens that would violate the schema at each decoding step, which is designed to make the output conform to the schema by construction rather than by post-hoc validation. Simply asking for JSON in the prompt text without using these parameters does not get this guarantee.' },
+          { q: 'What does SGLang document about valid JSON output?', a: 'The SGLang documentation (read on 23 December 2026) says that when a request includes a JSON schema, regular expression or EBNF constraint, the output follows that constraint; the engine masks tokens that would violate the schema at each decoding step. That is the project\'s own statement and PromptQuorum ran no tests. In practice, whether a response is complete and valid can depend on the schema, the grammar backend (XGrammar is the default; the documentation lists JSON schema and regular expression constraints for Outlines, and EBNF for XGrammar and llguidance) and the max_tokens limit, because generation cut off at the limit can end mid-structure. Asking for JSON only in the prompt text does not apply the constraint; validate the parsed result in your own code.' },
           { q: 'Does SGLang need a GPU?', a: 'For any real workload, yes — SGLang\'s primary and best-supported target is NVIDIA GPUs. The project documents AMD, Intel, and other accelerator backends, but they are not the main deployment path, and there is no first-class Apple Silicon support.' },
           { q: 'What quantization formats does SGLang support?', a: 'SGLang supports several formats including FP8, FP4 on newer hardware, AWQ, GPTQ, and INT4, with many pre-quantized models in these formats published on Hugging Face.' },
           { q: 'Is SGLang better than vLLM?', a: 'Neither project\'s own benchmarks are a neutral verdict on this — both publish results favorable to themselves. SGLang emphasizes RadixAttention\'s prefix-sharing cache reuse and engine-level structured output as its headline features; vLLM emphasizes PagedAttention\'s memory efficiency. Which is a better fit depends on your workload\'s prefix-sharing pattern and whether structured output is a hard requirement — see the comparison table above.' },
           { q: 'Does SGLang have an OpenAI-compatible API?', a: 'Yes. Running `python -m sglang.launch_server` starts a server implementing the OpenAI API protocol, so many applications built for the OpenAI API can point at a self-hosted SGLang instance with only a base-URL and model-name change.' },
           { q: 'What is the SGLang frontend DSL used for?', a: 'It is a set of Python primitives — including `sgl.gen`, `sgl.select`, and `sgl.fork` — for writing multi-step LLM programs, such as branching into several parallel sub-generations and merging the results, as ordinary Python code rather than manually orchestrating separate API calls.' },
-          { q: 'Who created SGLang, and what is RadixArk?', a: 'SGLang originated from research connecting UC Berkeley, Stanford, and the LMSYS organization behind Chatbot Arena. In 2026, SGLang co-creator Ying Sheng and Banghua Zhu founded RadixArk, an AI infrastructure startup that raised $100 million in seed funding led by Accel to commercialize services around SGLang while continuing its open-source development — the core framework remains Apache 2.0 and free.' },
-          { q: "What is the latest version of SGLang?", a: "The latest release of SGLang on GitHub is 1.0.0, published on 4 December 2026, according to the [project Releases page](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) (checked 12 December 2026). PromptQuorum has not tested this version." },
+          { q: 'Who created SGLang, and what is RadixArk?', a: 'SGLang originated from research connecting UC Berkeley, Stanford, and the LMSYS organization behind Chatbot Arena. According to RadixArk\'s launch announcement as published by [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/) (read on 23 December 2026), Ying Sheng and Banghua Zhu founded RadixArk, an AI infrastructure company that says it raised $100 million in seed funding led by Accel and names the open-source Miles framework. PromptQuorum has not verified the funding figure independently. The SGLang repository itself is Apache 2.0 licensed on GitHub.' },
+          { q: "What is the latest version of SGLang?", a: "The latest release of SGLang on GitHub is 1.0.1, published on 22 December 2026, according to the [project Releases page](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) (read on 23 December 2026). PromptQuorum has not tested this version." },
         ],
       },
       sources: {
@@ -331,14 +331,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Platform-Engineers, ML-Infrastruktur-Teams und Entwickler, die Structured-Output- oder Agenten-Pipelines mit LLMs bauen — nicht Einzelnutzer, die Desktop-Apps zum Anklicken vergleichen',
     primaryTerm: 'SGLang',
-    title: 'SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)',
-    seoTitle: 'SGLang erklärt: RadixAttention und strukturiertes LLM-Serving (2026)',
+    title: 'SGLang erklärt: RadixAttention & Structured Output (2026)',
+    seoTitle: 'SGLang erklärt: RadixAttention & Structured Output (2026)',
     intro: 'SGLang ist ein kostenloses, Apache-2.0-lizenziertes Serving-Framework für große Sprachmodelle und Vision-Language-Modelle, entstanden aus Forschung mit Bezug zur [UC Berkeley](https://github.com/sgl-project/sglang), Stanford und der LMSYS-Organisation hinter Chatbot Arena. Der zentrale technische Beitrag ist RadixAttention, eine Technik zur automatischen, feingranularen Wiederverwendung des KV-Caches über mehrere Generierungsaufrufe hinweg, die ein gemeinsames Präfix teilen — etwa einen wiederholten System-Prompt, Few-Shot-Beispiele oder ein mehrstufiges Gespräch. SGLang kombiniert dieses Backend mit einer in Python eingebetteten Frontend-Sprache zum Schreiben mehrstufiger LLM-Programme und mit Structured-Output-Unterstützung auf Engine-Ebene (JSON-Schemas und Regex-Constraints, die während der Dekodierung durchgesetzt werden) — damit positioniert sich SGLang ebenso als Engine für strukturierte Generierung und agentische Workloads wie als reine Durchsatz-Engine.',
-    metaDescription: 'SGLang ist das kostenlose, Apache-2.0-lizenzierte Serving-Framework rund um RadixAttention-KV-Cache-Wiederverwendung und Structured Output auf Engine-Ebene. Was es ist, Vergleich zu vLLM, und wie man es betreibt.',
+    metaDescription: 'SGLang ist ein kostenloses Serving-Framework (Apache 2.0) mit RadixAttention-KV-Cache-Wiederverwendung und Structured Output. Vergleich mit vLLM, Betrieb.',
     readTime: '13 Min. Lesezeit',
     targetKeywords: [
       'SGLang erklärt',
@@ -360,7 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Eine in Python eingebettete Frontend-DSL (`sgl.gen`, `sgl.select`) zum Schreiben mehrstufiger LLM-Programme',
           'Eingebauter OpenAI-kompatibler Server über `python -m sglang.launch_server`; NVIDIA-GPUs sind das primäre, am besten unterstützte Hardware-Ziel',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang ist ein kostenloses, Apache-2.0-lizenziertes Serving-Framework für LLMs und Vision-Language-Modelle, entstanden aus Forschung mit Bezug zur UC Berkeley, Stanford und LMSYS, das mit RadixAttention den KV-Cache automatisch über Anfragen mit gemeinsamem Präfix wiederverwendet und Structured Output in der Dekodierschleife durchsetzt.' },
-          { type: 'plain-terms', text: 'Statt einer Desktop-Chat-App ist SGLang Server-Software, die zwei Dinge gleichzeitig leistet: viele gleichzeitige Anfragen effizient bedienen — besonders solche, die einen System-Prompt oder Gesprächsverlauf wiederholen — und garantieren, dass die Ausgabe des Modells tatsächlich einem angegebenen JSON-Schema oder Muster entspricht.' },
+          { type: 'plain-terms', text: 'Statt einer Desktop-Chat-App ist SGLang Server-Software, die zwei Dinge gleichzeitig leistet: viele gleichzeitige Anfragen effizient bedienen — besonders solche, die einen System-Prompt oder Gesprächsverlauf wiederholen — und die Ausgabe des Modells auf ein angegebenes JSON-Schema, einen regulären Ausdruck oder eine Grammatik beschränken. Laut SGLang-Dokumentation (gelesen am 23. Dezember 2026) folgt die Ausgabe dann dieser Vorgabe.' },
         ],
         items: [
           'Kostenlos und Apache-2.0-lizenziert quelloffen, entstanden aus Forschung mit Bezug zur [UC Berkeley](https://github.com/sgl-project/sglang), Stanford und LMSYS',
@@ -405,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'Was ist SGLang?',
-        content: 'SGLang ist ein kostenloses, Apache-2.0-lizenziertes Serving-Framework für große Sprachmodelle und Vision-Language-Modelle. Es entstand aus Forschung mit Bezug zur [UC Berkeley](https://github.com/sgl-project/sglang), Stanford und der LMSYS-Organisation — derselben Community hinter Chatbot Arena — und wird heute unter der GitHub-Organisation `sgl-project` weiterentwickelt. Anders als Tools, die vor allem für einen einzelnen Nutzer gebaut sind, der lokal mit einem Modell chattet, zielt SGLang auf zwei überlappende Probleme: viele gleichzeitige Anfragen effizient bedienen, und garantieren, dass die Ausgabe eines Modells einem strukturierten Format wie JSON entspricht — relevant für Function Calling, Agenten-Pipelines und andere maschinell weiterverarbeitete Ausgaben.',
+        content: 'SGLang ist ein kostenloses, Apache-2.0-lizenziertes Serving-Framework für große Sprachmodelle und Vision-Language-Modelle. Es entstand aus Forschung mit Bezug zur [UC Berkeley](https://github.com/sgl-project/sglang), Stanford und der LMSYS-Organisation — derselben Community hinter Chatbot Arena — und wird heute unter der GitHub-Organisation `sgl-project` weiterentwickelt. Anders als Tools, die vor allem für einen einzelnen Nutzer gebaut sind, der lokal mit einem Modell chattet, zielt SGLang auf zwei überlappende Probleme: viele gleichzeitige Anfragen effizient bedienen, und die Ausgabe eines Modells auf ein strukturiertes Format wie JSON beschränken — relevant für Function Calling, Agenten-Pipelines und andere maschinell weiterverarbeitete Ausgaben. Laut SGLang-Dokumentation (gelesen am 23. Dezember 2026) folgt eine mit JSON-Schema, regulärem Ausdruck oder EBNF-Grammatik eingeschränkte Ausgabe dieser Vorgabe. PromptQuorum hat nichts selbst getestet: Wie gut ein bestimmtes Schema funktioniert, kann vom Grammatik-Backend (die Dokumentation nennt XGrammar, Outlines und llguidance mit unterschiedlicher Unterstützung) und vom Limit max_tokens abhängen; prüfen Sie das geparste Ergebnis daher im eigenen Code.',
         items: [
           'Entstanden aus Forschung mit Bezug zur [UC Berkeley](https://github.com/sgl-project/sglang), Stanford und LMSYS; heute unter der Open-Source-Organisation `sgl-project` weiterentwickelt',
           'Apache-2.0-lizenziert: der Quellcode ist öffentlich verfügbar zur Nutzung, Änderung und Weitergabe gemäß den Lizenzbedingungen',
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Brauche ich eine GPU, um SGLang auszuführen?', a: 'Für alles über bloßes Testen hinaus ja — SGLangs primäres, am besten unterstütztes Ziel sind NVIDIA-GPUs. Das Projekt dokumentiert weitere Beschleuniger-Backends, diese sind aber nicht der Haupt-Bereitstellungspfad.' },
-          { q: 'Kann ich garantiert JSON-Ausgaben von SGLang bekommen?', a: 'Ja — ein JSON-Schema in den Structured-Output-Parametern der Anfrage übergeben, und SGLang setzt es während der Dekodierung durch, indem es Tokens maskiert, die das Schema verletzen würden, statt das Modell im Prompt nur um JSON zu bitten.' },
+          { q: 'Kann SGLang ein JSON-Schema für die Ausgabe durchsetzen?', a: 'Ja, SGLang kann die Ausgabe auf ein JSON-Schema beschränken: Übergeben Sie das Schema in den Structured-Output-Parametern der Anfrage, dann maskiert der Server beim Dekodieren Tokens, die das Schema verletzen würden, statt das Modell nur im Prompt um JSON zu bitten. Laut SGLang-Dokumentation (gelesen am 23. Dezember 2026) folgt die Ausgabe dann der angegebenen Vorgabe; die Dokumentation rät außerdem, das gewünschte Format im Prompt zu beschreiben. PromptQuorum hat nichts getestet; eine am max_tokens-Limit abgebrochene Antwort kann dennoch unvollständig sein, prüfen Sie das geparste Ergebnis daher im eigenen Code.' },
         ],
       },
       vsVllm: {
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'SGLang nutzen, wenn',
             list: [
               'Sie ein LLM hinter einer API bereitstellen, die viele Nutzer oder nachgelagerte Dienste gleichzeitig aufrufen — besonders mit wiederholten System-Prompts, Few-Shot-Beispielen oder mehrstufigen Gesprächen',
-              'Ihre Anwendung garantiert JSON-Schema- oder Regex-konforme Ausgaben benötigt — Function Calling, Tool-Use-Agenten oder strukturierte Datenextraktion',
+              'Ihre Anwendung auf JSON-Schema- oder Regex-beschränkte Ausgaben angewiesen ist — Function Calling, Tool-Use-Agenten oder strukturierte Datenextraktion (die SGLang-Dokumentation beschreibt beides, gelesen am 23. Dezember 2026)',
               'Sie mehrstufige LLM-Programme (verzweigende Generierungen, parallele Teilaufrufe) über eine in Python eingebettete DSL schreiben möchten, statt einzelne API-Aufrufe selbst zu orchestrieren',
               'Sie Zugriff auf eine oder mehrere NVIDIA-GPUs (oder eine unterstützte AMD-/Intel-/TPU-Bereitstellung) haben und einen selbst gehosteten, OpenAI-kompatiblen API-Server möchten',
               'Sie mit Python-Umgebungen, Kommandozeilen-Konfiguration und GPU-/CUDA-Setup vertraut sind',
@@ -611,14 +611,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was ist SGLang?', a: 'SGLang ist ein kostenloses, Apache-2.0-lizenziertes Serving-Framework für große Sprachmodelle und Vision-Language-Modelle, entstanden aus Forschung mit Bezug zur UC Berkeley, Stanford und der LMSYS-Organisation hinter Chatbot Arena. Es ist vor allem für RadixAttention bekannt, eine Technik zur automatischen KV-Cache-Wiederverwendung über Anfragen mit gemeinsamem Präfix.' },
           { q: 'Ist SGLang kostenlos?', a: 'Ja. SGLang ist kostenlose, quelloffene Software unter der Apache-2.0-Lizenz, ohne Abonnement oder Kontopflicht für den Eigenbetrieb.' },
           { q: 'Was ist RadixAttention?', a: 'RadixAttention ist SGLangs Technik, den Attention-KV-Cache abgeschlossener und laufender Anfragen in einem Radix-Baum zu speichern, sodass neue Anfragen mit gemeinsamem Token-Sequenz-Präfix — System-Prompt, Few-Shot-Beispiele oder frühere Gesprächsabschnitte — den passenden Cache automatisch wiederverwenden können, statt ihn neu zu berechnen.' },
-          { q: 'Garantiert SGLang gültige JSON-Ausgaben?', a: 'Enthält eine Anfrage ein JSON-Schema in SGLangs Structured-Output-Parametern, maskiert die Engine bei jedem Dekodierschritt Tokens, die das Schema verletzen würden — das soll die Ausgabe durch Konstruktion statt durch nachträgliche Validierung schemakonform machen. Nur im Prompt-Text um JSON zu bitten, ohne diese Parameter zu nutzen, bietet diese Garantie nicht.' },
+          { q: 'Was sagt die SGLang-Dokumentation zu gültigen JSON-Ausgaben?', a: 'Laut SGLang-Dokumentation (gelesen am 23. Dezember 2026) folgt die Ausgabe der Vorgabe, wenn die Anfrage ein JSON-Schema, einen regulären Ausdruck oder eine EBNF-Grammatik enthält; die Engine maskiert dabei in jedem Dekodierschritt Tokens, die das Schema verletzen würden. Das ist die Aussage des Projekts selbst, PromptQuorum hat nichts getestet. In der Praxis kann es vom Schema, vom Grammatik-Backend (Standard ist XGrammar; die Dokumentation führt für Outlines JSON-Schema- und Regex-Vorgaben auf, EBNF dagegen für XGrammar und llguidance) und vom max_tokens-Limit abhängen, ob eine Antwort vollständig und gültig ist, denn eine am Limit abgebrochene Generierung kann mitten in der Struktur enden. Nur im Prompt-Text um JSON zu bitten, wendet die Vorgabe nicht an; prüfen Sie das geparste Ergebnis im eigenen Code.' },
           { q: 'Braucht SGLang eine GPU?', a: 'Für jede reale Workload ja — SGLangs primäres, am besten unterstütztes Ziel sind NVIDIA-GPUs. Das Projekt dokumentiert AMD-, Intel- und weitere Beschleuniger-Backends, diese sind aber nicht der Haupt-Bereitstellungspfad, und es gibt keine erstklassige Apple-Silicon-Unterstützung.' },
           { q: 'Welche Quantisierungsformate unterstützt SGLang?', a: 'SGLang unterstützt mehrere Formate, darunter FP8, FP4 auf neuerer Hardware, AWQ, GPTQ und INT4, mit vielen vorquantisierten Modellen in diesen Formaten auf Hugging Face.' },
           { q: 'Ist SGLang besser als vLLM?', a: 'Die eigenen Benchmarks keines der beiden Projekte sind ein neutrales Urteil dazu — beide veröffentlichen für sich selbst günstige Ergebnisse. SGLang stellt RadixAttentions präfixbasierte Cache-Wiederverwendung und Structured Output auf Engine-Ebene als Kernmerkmale heraus; vLLM stellt die Speichereffizienz von PagedAttention heraus. Was besser passt, hängt vom Präfix-Teilungsmuster der eigenen Workload und davon ab, ob Structured Output eine harte Anforderung ist — siehe die Vergleichstabelle oben.' },
           { q: 'Hat SGLang eine OpenAI-kompatible API?', a: 'Ja. Der Befehl `python -m sglang.launch_server` startet einen Server, der das OpenAI-API-Protokoll implementiert, sodass viele für die OpenAI-API gebaute Anwendungen nur mit einer Änderung von Basis-URL und Modellname auf eine selbst gehostete SGLang-Instanz zeigen können.' },
           { q: 'Wofür wird die SGLang-Frontend-DSL genutzt?', a: 'Es handelt sich um eine Reihe von Python-Primitiven — darunter `sgl.gen`, `sgl.select` und `sgl.fork` — zum Schreiben mehrstufiger LLM-Programme, etwa Verzweigen in mehrere parallele Teilgenerierungen und Zusammenführen der Ergebnisse, als gewöhnlicher Python-Code statt manueller Orchestrierung einzelner API-Aufrufe.' },
-          { q: 'Wer hat SGLang entwickelt, und was ist RadixArk?', a: 'SGLang entstand aus Forschung, die UC Berkeley, Stanford und die LMSYS-Organisation hinter Chatbot Arena verbindet. 2026 gruendeten SGLang-Mitentwickler Ying Sheng und Banghua Zhu das KI-Infrastruktur-Startup RadixArk, das unter Fuehrung von Accel eine Seed-Finanzierung von 100 Millionen US-Dollar erhielt, um Dienstleistungen rund um SGLang zu kommerzialisieren — das Kern-Framework bleibt dabei Apache-2.0-lizenziert und kostenlos.' },
-          { q: "Was ist die neueste Version von SGLang?", a: "Die neueste Version von SGLang auf GitHub ist 1.0.0, veröffentlicht am 4. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) (geprüft am 12. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
+          { q: 'Wer hat SGLang entwickelt, und was ist RadixArk?', a: 'SGLang entstand aus Forschung, die UC Berkeley, Stanford und die LMSYS-Organisation hinter Chatbot Arena verbindet. Laut der Startmitteilung von RadixArk, wie sie von [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/) veröffentlicht wurde (gelesen am 23. Dezember 2026), haben Ying Sheng und Banghua Zhu RadixArk gegründet, ein KI-Infrastrukturunternehmen, das nach eigenen Angaben 100 Millionen US-Dollar Seed-Finanzierung unter Führung von Accel erhalten hat und das Open-Source-Framework Miles nennt. PromptQuorum hat die Finanzierungssumme nicht unabhängig überprüft. Das SGLang-Repository selbst steht auf GitHub unter der Apache-2.0-Lizenz.' },
+          { q: "Was ist die neueste Version von SGLang?", a: "Die neueste Version von SGLang auf GitHub ist 1.0.1, veröffentlicht am 22. Dezember 2026, laut der [Releases-Seite des Projekts](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) (gelesen am 23. Dezember 2026). PromptQuorum hat diese Version nicht getestet." },
         ],
       },
       sources: {
@@ -653,14 +653,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Ingénieurs plateforme, équipes d\'infrastructure ML et développeurs construisant des pipelines LLM à sortie structurée ou agentiques — pas les utilisateurs individuels comparant des apps de bureau à installer en un clic',
     primaryTerm: 'SGLang',
-    title: 'SGLang expliqué : RadixAttention et serving LLM structuré (2026)',
-    seoTitle: 'SGLang expliqué : RadixAttention et serving LLM structuré (2026)',
+    title: 'SGLang expliqué : RadixAttention et sortie structurée',
+    seoTitle: 'SGLang expliqué : RadixAttention et sortie structurée',
     intro: 'SGLang est un framework de serving gratuit, sous licence Apache 2.0, pour les grands modèles de langage et les modèles vision-langage, issu de recherches liées à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford et l\'organisation LMSYS derrière Chatbot Arena. Sa contribution technique phare est RadixAttention, une technique de réutilisation automatique et fine du cache KV entre plusieurs appels de génération partageant un préfixe commun — comme un prompt système répété, des exemples few-shot ou une conversation multi-tours. SGLang associe ce backend à un langage frontend intégré à Python pour écrire des programmes LLM multi-appels et à une prise en charge de la sortie structurée au niveau du moteur (schémas JSON et contraintes regex appliquées pendant le décodage), le positionnant autant comme moteur de génération structurée et de charges de travail agentiques que comme moteur de débit brut.',
-    metaDescription: 'SGLang est le framework de serving gratuit, sous licence Apache 2.0, construit autour de la réutilisation du cache KV RadixAttention et de la sortie structurée au niveau moteur. Ce que c\'est, comparaison avec vLLM, et comment l\'exécuter.',
+    metaDescription: 'SGLang est un framework de serving gratuit (Apache 2.0) fondé sur RadixAttention et la sortie structurée. Comparaison avec vLLM et mise en route.',
     readTime: '13 min de lecture',
     targetKeywords: [
       'SGLang expliqué',
@@ -682,7 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Un DSL frontend intégré à Python (`sgl.gen`, `sgl.select`) pour écrire des programmes LLM multi-appels',
           'Serveur compatible OpenAI intégré via `python -m sglang.launch_server` ; les GPU NVIDIA sont la cible matérielle principale et la mieux prise en charge',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -708,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang est un framework de serving gratuit, sous licence Apache 2.0, pour LLM et modèles vision-langage, issu de recherches liées à UC Berkeley, Stanford et LMSYS, qui utilise RadixAttention pour réutiliser automatiquement l\'état du cache KV entre requêtes partageant un préfixe commun et applique la sortie structurée dans la boucle de décodage.' },
-          { type: 'plain-terms', text: 'Au lieu d\'une app de chat de bureau, SGLang est un logiciel serveur conçu pour deux choses à la fois : servir efficacement de nombreuses requêtes simultanées — notamment celles qui répètent un prompt système ou un historique de conversation — et garantir que la sortie du modèle correspond réellement à un schéma JSON ou un motif spécifié.' },
+          { type: 'plain-terms', text: 'Au lieu d\'une app de chat de bureau, SGLang est un logiciel serveur conçu pour deux choses à la fois : servir efficacement de nombreuses requêtes simultanées — notamment celles qui répètent un prompt système ou un historique de conversation — et restreindre la sortie du modèle à un schéma JSON, une expression régulière ou une grammaire que vous spécifiez. Selon la documentation de SGLang (lue le 23 décembre 2026), la sortie respecte alors cette contrainte.' },
         ],
         items: [
           'Gratuit et open source sous licence Apache 2.0, issu de recherches liées à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford et LMSYS',
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'Qu\'est-ce que SGLang ?',
-        content: 'SGLang est un framework de serving gratuit, sous licence Apache 2.0, pour les grands modèles de langage et les modèles vision-langage. Il est issu de recherches liées à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford et l\'organisation LMSYS — la même communauté derrière Chatbot Arena — et est aujourd\'hui développé sous l\'organisation GitHub `sgl-project`. Contrairement aux outils conçus principalement pour un utilisateur unique discutant localement avec un modèle, SGLang cible deux problèmes qui se recoupent : servir efficacement de nombreuses requêtes simultanées, et garantir que la sortie d\'un modèle respecte un format structuré comme JSON, ce qui compte pour le function calling, les pipelines d\'agents et d\'autres sorties consommées par des machines.',
+        content: 'SGLang est un framework de serving gratuit, sous licence Apache 2.0, pour les grands modèles de langage et les modèles vision-langage. Il est issu de recherches liées à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford et l\'organisation LMSYS — la même communauté derrière Chatbot Arena — et est aujourd\'hui développé sous l\'organisation GitHub `sgl-project`. Contrairement aux outils conçus principalement pour un utilisateur unique discutant localement avec un modèle, SGLang cible deux problèmes qui se recoupent : servir efficacement de nombreuses requêtes simultanées, et restreindre la sortie d\'un modèle à un format structuré comme JSON, ce qui compte pour le function calling, les pipelines d\'agents et d\'autres sorties consommées par des machines. Selon la documentation de SGLang (lue le 23 décembre 2026), une sortie contrainte par un schéma JSON, une expression régulière ou une grammaire EBNF respecte cette contrainte. PromptQuorum n\'a rien testé lui-même : le résultat pour un schéma donné peut dépendre du backend de grammaire (la documentation cite XGrammar, Outlines et llguidance, avec une prise en charge différente) et de la limite max_tokens ; validez donc le résultat analysé dans votre propre code.',
         items: [
           'Issu de recherches liées à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford et LMSYS ; développé aujourd\'hui sous l\'organisation open source `sgl-project`',
           'Sous licence Apache 2.0 : le code source est disponible publiquement pour usage, modification et redistribution selon les termes de la licence',
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Ai-je besoin d\'un GPU pour exécuter SGLang ?', a: 'Pour tout usage au-delà des tests, oui — la cible principale et la mieux prise en charge de SGLang est le GPU NVIDIA. Le projet documente d\'autres backends d\'accélérateurs, mais ce n\'est pas le chemin de déploiement principal.' },
-          { q: 'Puis-je obtenir une sortie JSON garantie avec SGLang ?', a: 'Oui — passez un schéma JSON dans les paramètres de sortie structurée de votre requête, et SGLang l\'applique pendant le décodage en masquant les tokens qui violeraient le schéma, plutôt que de simplement demander au modèle de produire du JSON dans le prompt.' },
+          { q: 'SGLang peut-il imposer un schéma JSON à la sortie ?', a: 'Oui, SGLang peut restreindre la sortie à un schéma JSON : passez le schéma dans les paramètres de sortie structurée de votre requête, et le serveur masque pendant le décodage les tokens qui violeraient le schéma, plutôt que de simplement demander du JSON dans le prompt. Selon la documentation de SGLang (lue le 23 décembre 2026), la sortie respecte alors la contrainte donnée ; la documentation conseille aussi de décrire le format souhaité dans le prompt. PromptQuorum n\'a rien testé ; une réponse coupée à la limite max_tokens peut rester incomplète, validez donc le résultat analysé dans votre propre code.' },
         ],
       },
       vsVllm: {
@@ -863,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Utilisez SGLang si',
             list: [
               'Vous déployez un LLM derrière une API que de nombreux utilisateurs ou services en aval appelleront simultanément, notamment avec des prompts système répétés, des exemples few-shot ou des conversations multi-tours',
-              'Votre application exige une sortie garantie conforme à un schéma JSON ou une regex — function calling, agents utilisant des outils, ou extraction de données structurées',
+              'Votre application exige une sortie contrainte par un schéma JSON ou une regex — function calling, agents utilisant des outils, ou extraction de données structurées (la documentation de SGLang décrit les deux, lue le 23 décembre 2026)',
               'Vous souhaitez écrire des programmes LLM multi-étapes (générations ramifiées, sous-appels parallèles) via un DSL intégré à Python plutôt que d\'orchestrer vous-même des appels API séparés',
               'Vous disposez d\'un ou plusieurs GPU NVIDIA (ou d\'un déploiement AMD/Intel/TPU pris en charge) et souhaitez un serveur API compatible OpenAI auto-hébergé',
               'Vous êtes à l\'aise avec un environnement Python, la configuration en ligne de commande et la mise en place GPU/CUDA',
@@ -933,14 +933,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qu\'est-ce que SGLang ?', a: 'SGLang est un framework de serving gratuit, sous licence Apache 2.0, pour les grands modèles de langage et les modèles vision-langage, issu de recherches liées à UC Berkeley, Stanford et l\'organisation LMSYS derrière Chatbot Arena. Il est surtout connu pour RadixAttention, une technique de réutilisation automatique du cache KV entre requêtes partageant un préfixe commun.' },
           { q: 'SGLang est-il gratuit ?', a: 'Oui. SGLang est un logiciel gratuit et open source publié sous licence Apache 2.0, sans abonnement ni compte requis pour l\'exécuter soi-même.' },
           { q: 'Qu\'est-ce que RadixAttention ?', a: 'RadixAttention est la technique de SGLang consistant à stocker le cache KV d\'attention des requêtes terminées et en cours dans un arbre radix, afin que les nouvelles requêtes partageant un préfixe de séquence de tokens — prompt système, exemples few-shot ou tours de conversation antérieurs — puissent réutiliser automatiquement le cache correspondant au lieu de le recalculer.' },
-          { q: 'SGLang garantit-il une sortie JSON valide ?', a: 'Lorsqu\'une requête inclut un schéma JSON dans les paramètres de sortie structurée de SGLang, le moteur masque à chaque étape de décodage les tokens qui violeraient le schéma, ce qui est conçu pour rendre la sortie conforme au schéma par construction plutôt que par validation a posteriori. Demander simplement du JSON dans le texte du prompt sans utiliser ces paramètres n\'offre pas cette garantie.' },
+          { q: 'Que dit la documentation de SGLang sur une sortie JSON valide ?', a: 'Selon la documentation de SGLang (lue le 23 décembre 2026), lorsqu\'une requête contient un schéma JSON, une expression régulière ou une grammaire EBNF, la sortie respecte cette contrainte ; le moteur masque à chaque étape de décodage les tokens qui violeraient le schéma. C\'est la déclaration du projet lui-même et PromptQuorum n\'a rien testé. En pratique, qu\'une réponse soit complète et valide peut dépendre du schéma, du backend de grammaire (XGrammar par défaut ; la documentation indique pour Outlines les contraintes de schéma JSON et d\'expression régulière, et EBNF pour XGrammar et llguidance) et de la limite max_tokens, car une génération coupée à la limite peut s\'arrêter au milieu de la structure. Demander simplement du JSON dans le texte du prompt n\'applique pas la contrainte ; validez le résultat analysé dans votre propre code.' },
           { q: 'SGLang a-t-il besoin d\'un GPU ?', a: 'Pour toute charge de travail réelle, oui — la cible principale et la mieux prise en charge de SGLang est le GPU NVIDIA. Le projet documente des backends AMD, Intel et autres accélérateurs, mais ce n\'est pas le chemin de déploiement principal, et il n\'y a pas de support Apple Silicon de premier ordre.' },
           { q: 'Quels formats de quantification SGLang prend-il en charge ?', a: 'SGLang prend en charge plusieurs formats dont FP8, FP4 sur du matériel récent, AWQ, GPTQ et INT4, avec de nombreux modèles pré-quantifiés dans ces formats publiés sur Hugging Face.' },
           { q: 'SGLang est-il meilleur que vLLM ?', a: 'Les benchmarks propres d\'aucun des deux projets ne constituent un verdict neutre sur ce point — les deux publient des résultats qui les avantagent. SGLang met en avant la réutilisation de cache basée sur les préfixes de RadixAttention et la sortie structurée au niveau moteur comme fonctionnalités phares ; vLLM met en avant l\'efficacité mémoire de PagedAttention. Le meilleur choix dépend du schéma de partage de préfixes de votre charge de travail et du fait que la sortie structurée soit une exigence stricte — voir le tableau comparatif ci-dessus.' },
           { q: 'SGLang a-t-il une API compatible OpenAI ?', a: 'Oui. Exécuter `python -m sglang.launch_server` démarre un serveur implémentant le protocole de l\'API OpenAI, de sorte que de nombreuses applications construites pour l\'API OpenAI puissent pointer vers une instance SGLang auto-hébergée en ne changeant que l\'URL de base et le nom du modèle.' },
           { q: 'À quoi sert le DSL frontend de SGLang ?', a: 'Il s\'agit d\'un ensemble de primitives Python — dont `sgl.gen`, `sgl.select` et `sgl.fork` — pour écrire des programmes LLM multi-étapes, comme se ramifier en plusieurs sous-générations parallèles et fusionner les résultats, sous forme de code Python ordinaire plutôt qu\'en orchestrant manuellement des appels API séparés.' },
-          { q: 'Qui a cree SGLang, et qu\'est-ce que RadixArk ?', a: 'SGLang est ne de recherches reliant UC Berkeley, Stanford et l\'organisation LMSYS a l\'origine de Chatbot Arena. En 2026, les co-createurs de SGLang Ying Sheng et Banghua Zhu ont fonde RadixArk, une startup d\'infrastructure IA ayant leve 100 millions de dollars en financement d\'amorcage mene par Accel pour commercialiser des services autour de SGLang, tout en poursuivant son developpement open source — le framework central reste sous licence Apache 2.0 et gratuit.' },
-          { q: "Quelle est la dernière version de SGLang ?", a: "La dernière version de SGLang sur GitHub est la 1.0.0, publiée le 4 décembre 2026, selon la [page des Releases du projet](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
+          { q: 'Qui a créé SGLang, et qu\'est-ce que RadixArk ?', a: 'SGLang est né de recherches reliant UC Berkeley, Stanford et l\'organisation LMSYS à l\'origine de Chatbot Arena. Selon l\'annonce de lancement de RadixArk, publiée par [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/) (lue le 23 décembre 2026), Ying Sheng et Banghua Zhu ont fondé RadixArk, une entreprise d\'infrastructure IA qui indique avoir levé 100 millions de dollars en financement d\'amorçage mené par Accel et cite le framework open source Miles. PromptQuorum n\'a pas vérifié ce montant de façon indépendante. Le dépôt SGLang lui-même est sous licence Apache 2.0 sur GitHub.' },
+          { q: "Quelle est la dernière version de SGLang ?", a: "La dernière version de SGLang sur GitHub est la 1.0.1, publiée le 22 décembre 2026, selon la [page des Releases du projet](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) (lu le 23 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
       },
       sources: {
@@ -975,14 +975,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Ingenieros de plataforma, equipos de infraestructura de ML y desarrolladores que construyen pipelines de LLM con salida estructurada o agénticos — no usuarios individuales comparando apps de escritorio de instalación sencilla',
     primaryTerm: 'SGLang',
-    title: 'SGLang explicado: RadixAttention y serving estructurado de LLM (2026)',
-    seoTitle: 'SGLang explicado: RadixAttention y serving estructurado de LLM (2026)',
+    title: 'SGLang explicado: RadixAttention y serving estructurado',
+    seoTitle: 'SGLang explicado: RadixAttention y serving estructurado',
     intro: 'SGLang es un framework de serving gratuito y con licencia Apache 2.0 para modelos de lenguaje grandes y modelos de visión-lenguaje, originado a partir de investigación vinculada a [UC Berkeley](https://github.com/sgl-project/sglang), Stanford y la organización LMSYS detrás de Chatbot Arena. Su aporte técnico principal es RadixAttention, una técnica de reutilización automática y detallada de la caché KV entre múltiples llamadas de generación que comparten un prefijo común — como un prompt del sistema repetido, ejemplos few-shot o una conversación de varios turnos. SGLang combina ese backend con un lenguaje frontend embebido en Python para escribir programas de LLM con múltiples llamadas, y con soporte de salida estructurada a nivel de motor (esquemas JSON y restricciones regex aplicadas durante la decodificación), posicionándolo tanto como un motor centrado en la generación estructurada y cargas de trabajo agénticas como en el rendimiento bruto.',
-    metaDescription: 'SGLang es el framework de serving gratuito, con licencia Apache 2.0, construido alrededor de la reutilización de caché KV con RadixAttention y salida estructurada a nivel de motor. Qué es, comparación con vLLM y cómo ejecutarlo.',
+    metaDescription: 'SGLang es un framework de serving gratuito (Apache 2.0) basado en RadixAttention y salida estructurada. Qué es, comparación con vLLM y cómo ejecutarlo.',
     readTime: '13 min de lectura',
     targetKeywords: [
       'SGLang explicado',
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Un DSL frontend embebido en Python (`sgl.gen`, `sgl.select`) para escribir programas de LLM con múltiples llamadas',
           'Servidor compatible con OpenAI integrado vía `python -m sglang.launch_server`; las GPU NVIDIA son el objetivo de hardware principal y mejor soportado',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1030,7 +1030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang es un framework de serving gratuito, con licencia Apache 2.0, para LLM y modelos de visión-lenguaje, originado a partir de investigación vinculada a UC Berkeley, Stanford y LMSYS, que usa RadixAttention para reutilizar automáticamente el estado de la caché KV entre solicitudes que comparten un prefijo común y aplica salida estructurada dentro del bucle de decodificación.' },
-          { type: 'plain-terms', text: 'En lugar de una app de chat de escritorio, SGLang es software de servidor diseñado para dos cosas a la vez: servir eficientemente muchas solicitudes concurrentes — especialmente las que repiten un prompt del sistema o un historial de conversación — y garantizar que la salida del modelo realmente coincida con un esquema JSON o patrón especificado.' },
+          { type: 'plain-terms', text: 'En lugar de una app de chat de escritorio, SGLang es software de servidor diseñado para dos cosas a la vez: servir eficientemente muchas solicitudes concurrentes — especialmente las que repiten un prompt del sistema o un historial de conversación — y restringir la salida del modelo a un esquema JSON, una expresión regular o una gramática que usted especifique. Según la documentación de SGLang (leída el 23 de diciembre de 2026), la salida cumple entonces esa restricción.' },
         ],
         items: [
           'Gratuito y de código abierto con licencia Apache 2.0, originado a partir de investigación vinculada a [UC Berkeley](https://github.com/sgl-project/sglang), Stanford y LMSYS',
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: '¿Qué es SGLang?',
-        content: 'SGLang es un framework de serving gratuito, con licencia Apache 2.0, para modelos de lenguaje grandes y modelos de visión-lenguaje. Se originó a partir de investigación vinculada a [UC Berkeley](https://github.com/sgl-project/sglang), Stanford y la organización LMSYS — la misma comunidad detrás de Chatbot Arena — y hoy se desarrolla bajo la organización de GitHub `sgl-project`. A diferencia de herramientas construidas principalmente para un único usuario que conversa localmente con un modelo, SGLang apunta a dos problemas superpuestos: servir eficientemente muchas solicitudes concurrentes, y garantizar que la salida de un modelo cumpla un formato estructurado como JSON, algo relevante para function calling, pipelines de agentes y otras salidas consumidas por máquinas.',
+        content: 'SGLang es un framework de serving gratuito, con licencia Apache 2.0, para modelos de lenguaje grandes y modelos de visión-lenguaje. Se originó a partir de investigación vinculada a [UC Berkeley](https://github.com/sgl-project/sglang), Stanford y la organización LMSYS — la misma comunidad detrás de Chatbot Arena — y hoy se desarrolla bajo la organización de GitHub `sgl-project`. A diferencia de herramientas construidas principalmente para un único usuario que conversa localmente con un modelo, SGLang apunta a dos problemas superpuestos: servir eficientemente muchas solicitudes concurrentes, y restringir la salida de un modelo a un formato estructurado como JSON, algo relevante para function calling, pipelines de agentes y otras salidas consumidas por máquinas. Según la documentación de SGLang (leída el 23 de diciembre de 2026), una salida restringida con un esquema JSON, una expresión regular o una gramática EBNF cumple esa restricción. PromptQuorum no realizó pruebas propias: el resultado con un esquema concreto puede depender del backend de gramática (la documentación menciona XGrammar, Outlines y llguidance, con distinto soporte) y del límite max_tokens, así que valide el resultado analizado en su propio código.',
         items: [
           'Originado a partir de investigación vinculada a [UC Berkeley](https://github.com/sgl-project/sglang), Stanford y LMSYS; desarrollado hoy bajo la organización de código abierto `sgl-project`',
           'Con licencia Apache 2.0: el código fuente está disponible públicamente para su uso, modificación y redistribución según los términos de la licencia',
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: '¿Necesito una GPU para ejecutar SGLang?', a: 'Para cualquier cosa más allá de pruebas, sí — el objetivo principal y mejor soportado de SGLang son las GPU NVIDIA. El proyecto documenta otros backends de aceleradores, pero no son la vía de despliegue principal.' },
-          { q: '¿Puedo obtener salida JSON garantizada de SGLang?', a: 'Sí — pase un esquema JSON en los parámetros de salida estructurada de su solicitud, y SGLang lo aplica durante la decodificación enmascarando tokens que violarían el esquema, en lugar de simplemente pedirle al modelo que produzca JSON en el prompt.' },
+          { q: '¿Puede SGLang imponer un esquema JSON a la salida?', a: 'Sí, SGLang puede restringir la salida a un esquema JSON: pase el esquema en los parámetros de salida estructurada de su solicitud y el servidor enmascara durante la decodificación los tokens que violarían el esquema, en lugar de simplemente pedir JSON en el prompt. Según la documentación de SGLang (leída el 23 de diciembre de 2026), la salida cumple entonces la restricción indicada; la documentación también aconseja describir el formato deseado en el prompt. PromptQuorum no realizó pruebas; una respuesta cortada en el límite max_tokens puede quedar incompleta, así que valide el resultado analizado en su propio código.' },
         ],
       },
       vsVllm: {
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Use SGLang si',
             list: [
               'Está desplegando un LLM detrás de una API que muchos usuarios o servicios posteriores llamarán concurrentemente, especialmente con prompts del sistema repetidos, ejemplos few-shot o conversaciones multi-turno',
-              'Su aplicación requiere salida garantizada conforme a un esquema JSON o regex — function calling, agentes que usan herramientas, o extracción de datos estructurados',
+              'Su aplicación requiere salida restringida a un esquema JSON o regex — function calling, agentes que usan herramientas, o extracción de datos estructurados (la documentación de SGLang describe ambos, leída el 23 de diciembre de 2026)',
               'Quiere escribir programas de LLM de varios pasos (generaciones ramificadas, sub-llamadas paralelas) usando un DSL embebido en Python en lugar de orquestar usted mismo llamadas de API separadas',
               'Tiene acceso a una o más GPU NVIDIA (o un despliegue AMD/Intel/TPU soportado) y quiere un servidor de API compatible con OpenAI autoalojado',
               'Se siente cómodo con un entorno Python, configuración por línea de comandos y configuración de GPU/CUDA',
@@ -1255,14 +1255,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué es SGLang?', a: 'SGLang es un framework de serving gratuito, con licencia Apache 2.0, para modelos de lenguaje grandes y modelos de visión-lenguaje, originado a partir de investigación vinculada a UC Berkeley, Stanford y la organización LMSYS detrás de Chatbot Arena. Es más conocido por RadixAttention, una técnica de reutilización automática de caché KV entre solicitudes que comparten un prefijo común.' },
           { q: '¿SGLang es gratuito?', a: 'Sí. SGLang es software gratuito y de código abierto publicado bajo la licencia Apache 2.0, sin necesidad de suscripción ni cuenta para ejecutarlo usted mismo.' },
           { q: '¿Qué es RadixAttention?', a: 'RadixAttention es la técnica de SGLang para almacenar la caché KV de atención de solicitudes completadas y en curso en un árbol radix, de modo que las nuevas solicitudes que comparten un prefijo de secuencia de tokens — prompt del sistema, ejemplos few-shot o turnos de conversación anteriores — puedan reutilizar automáticamente la caché correspondiente en lugar de recalcularla.' },
-          { q: '¿SGLang garantiza salida JSON válida?', a: 'Cuando una solicitud incluye un esquema JSON en los parámetros de salida estructurada de SGLang, el motor enmascara en cada paso de decodificación los tokens que violarían el esquema, lo cual está diseñado para hacer que la salida cumpla el esquema por construcción en lugar de por validación posterior. Simplemente pedir JSON en el texto del prompt sin usar estos parámetros no ofrece esta garantía.' },
+          { q: '¿Qué dice la documentación de SGLang sobre la salida JSON válida?', a: 'Según la documentación de SGLang (leída el 23 de diciembre de 2026), cuando una solicitud incluye un esquema JSON, una expresión regular o una gramática EBNF, la salida cumple esa restricción; el motor enmascara en cada paso de decodificación los tokens que violarían el esquema. Es la afirmación del propio proyecto y PromptQuorum no realizó pruebas. En la práctica, que una respuesta sea completa y válida puede depender del esquema, del backend de gramática (XGrammar por defecto; la documentación indica para Outlines las restricciones de esquema JSON y expresión regular, y EBNF para XGrammar y llguidance) y del límite max_tokens, porque una generación cortada en el límite puede terminar a mitad de la estructura. Pedir JSON solo en el texto del prompt no aplica la restricción; valide el resultado analizado en su propio código.' },
           { q: '¿SGLang necesita una GPU?', a: 'Para cualquier carga de trabajo real, sí — el objetivo principal y mejor soportado de SGLang son las GPU NVIDIA. El proyecto documenta backends de AMD, Intel y otros aceleradores, pero no son la vía de despliegue principal, y no hay soporte de Apple Silicon de primera clase.' },
           { q: '¿Qué formatos de cuantización soporta SGLang?', a: 'SGLang soporta varios formatos incluyendo FP8, FP4 en hardware más nuevo, AWQ, GPTQ e INT4, con muchos modelos precuantizados en estos formatos publicados en Hugging Face.' },
           { q: '¿Es SGLang mejor que vLLM?', a: 'Los benchmarks propios de ninguno de los dos proyectos son un veredicto neutral sobre esto — ambos publican resultados favorables a sí mismos. SGLang destaca la reutilización de caché basada en prefijos de RadixAttention y la salida estructurada a nivel de motor como sus características principales; vLLM destaca la eficiencia de memoria de PagedAttention. Cuál encaja mejor depende del patrón de compartición de prefijos de su carga de trabajo y de si la salida estructurada es un requisito estricto — vea la tabla comparativa anterior.' },
           { q: '¿SGLang tiene una API compatible con OpenAI?', a: 'Sí. Ejecutar `python -m sglang.launch_server` inicia un servidor que implementa el protocolo de la API de OpenAI, de modo que muchas aplicaciones construidas para la API de OpenAI pueden apuntar a una instancia de SGLang autoalojada cambiando solo la URL base y el nombre del modelo.' },
           { q: '¿Para qué se usa el DSL frontend de SGLang?', a: 'Es un conjunto de primitivas de Python — incluyendo `sgl.gen`, `sgl.select` y `sgl.fork` — para escribir programas de LLM de varios pasos, como ramificarse en varias sub-generaciones paralelas y combinar los resultados, como código Python normal en lugar de orquestar manualmente llamadas de API separadas.' },
-          { q: '¿Quien creo SGLang, y que es RadixArk?', a: 'SGLang surgio de investigaciones que conectan UC Berkeley, Stanford y la organizacion LMSYS detras de Chatbot Arena. En 2026, los cocreadores de SGLang Ying Sheng y Banghua Zhu fundaron RadixArk, una startup de infraestructura de IA que recaudo 100 millones de dolares en financiacion semilla liderada por Accel para comercializar servicios en torno a SGLang, mientras continua su desarrollo de codigo abierto — el framework central sigue siendo Apache 2.0 y gratuito.' },
-          { q: "¿Cuál es la última versión de SGLang?", a: "La última versión de SGLang en GitHub es la 1.0.0, publicada el 4 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
+          { q: '¿Quién creó SGLang y qué es RadixArk?', a: 'SGLang surgió de investigaciones que conectan UC Berkeley, Stanford y la organización LMSYS detrás de Chatbot Arena. Según el anuncio de lanzamiento de RadixArk, publicado por [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/) (leído el 23 de diciembre de 2026), Ying Sheng y Banghua Zhu fundaron RadixArk, una empresa de infraestructura de IA que afirma haber recaudado 100 millones de dólares en financiación semilla liderada por Accel y menciona el framework de código abierto Miles. PromptQuorum no ha verificado la cifra de forma independiente. El repositorio de SGLang tiene licencia Apache 2.0 en GitHub.' },
+          { q: "¿Cuál es la última versión de SGLang?", a: "La última versión de SGLang en GitHub es la 1.0.1, publicada el 22 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) (leído el 23 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
       },
       sources: {
@@ -1297,14 +1297,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'Engenheiros de plataforma, times de infraestrutura de ML e desenvolvedores construindo pipelines de LLM com saída estruturada ou agênticos — não usuários individuais comparando apps de desktop de instalação simples',
     primaryTerm: 'SGLang',
-    title: 'SGLang explicado: RadixAttention e serving estruturado de LLM (2026)',
-    seoTitle: 'SGLang explicado: RadixAttention e serving estruturado de LLM (2026)',
+    title: 'SGLang explicado: RadixAttention e serving estruturado',
+    seoTitle: 'SGLang explicado: RadixAttention e serving estruturado',
     intro: 'SGLang é um framework de serving gratuito, licenciado sob Apache 2.0, para modelos de linguagem grandes e modelos de visão-linguagem, originado de pesquisas ligadas à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford e à organização LMSYS por trás do Chatbot Arena. Sua principal contribuição técnica é o RadixAttention, uma técnica de reutilização automática e granular do cache KV entre múltiplas chamadas de geração que compartilham um prefixo comum — como um prompt de sistema repetido, exemplos few-shot ou uma conversa de vários turnos. O SGLang combina esse backend com uma linguagem frontend embutida em Python para escrever programas de LLM com múltiplas chamadas, e com suporte a saída estruturada no nível do engine (esquemas JSON e restrições regex aplicadas durante a decodificação), posicionando-o tanto como um engine voltado à geração estruturada e cargas de trabalho agênticas quanto ao throughput bruto.',
-    metaDescription: 'SGLang é o framework de serving gratuito, licenciado sob Apache 2.0, construído em torno da reutilização de cache KV com RadixAttention e saída estruturada no nível do engine. O que é, comparação com vLLM e como executá-lo.',
+    metaDescription: 'SGLang é um framework de serving gratuito (Apache 2.0) baseado em RadixAttention e saída estruturada. O que é, comparação com vLLM e como executá-lo.',
     readTime: '13 min de leitura',
     targetKeywords: [
       'SGLang explicado',
@@ -1326,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Um DSL frontend embutido em Python (`sgl.gen`, `sgl.select`) para escrever programas de LLM com múltiplas chamadas',
           'Servidor compatível com OpenAI embutido via `python -m sglang.launch_server`; GPUs NVIDIA são o alvo de hardware principal e mais bem suportado',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang é um framework de serving gratuito, licenciado sob Apache 2.0, para LLMs e modelos de visão-linguagem, originado de pesquisas ligadas à UC Berkeley, Stanford e LMSYS, que usa RadixAttention para reutilizar automaticamente o estado do cache KV entre requisições que compartilham um prefixo comum e aplica saída estruturada dentro do loop de decodificação.' },
-          { type: 'plain-terms', text: 'Em vez de um app de chat de desktop, o SGLang é um software de servidor feito para duas coisas ao mesmo tempo: atender com eficiência muitas requisições simultâneas — especialmente as que repetem um prompt de sistema ou histórico de conversa — e garantir que a saída do modelo realmente corresponda a um esquema JSON ou padrão especificado.' },
+          { type: 'plain-terms', text: 'Em vez de um app de chat de desktop, o SGLang é um software de servidor feito para duas coisas ao mesmo tempo: atender com eficiência muitas requisições simultâneas — especialmente as que repetem um prompt de sistema ou histórico de conversa — e restringir a saída do modelo a um esquema JSON, uma expressão regular ou uma gramática que você especificar. Segundo a documentação do SGLang (lida em 23 de dezembro de 2026), a saída segue então essa restrição.' },
         ],
         items: [
           'Gratuito e de código aberto sob licença Apache 2.0, originado de pesquisas ligadas à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford e LMSYS',
@@ -1371,7 +1371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'O que é o SGLang?',
-        content: 'SGLang é um framework de serving gratuito, licenciado sob Apache 2.0, para modelos de linguagem grandes e modelos de visão-linguagem. Ele se originou de pesquisas ligadas à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford e à organização LMSYS — a mesma comunidade por trás do Chatbot Arena — e hoje é desenvolvido sob a organização `sgl-project` no GitHub. Diferentemente de ferramentas construídas principalmente para um único usuário conversando localmente com um modelo, o SGLang mira em dois problemas sobrepostos: atender com eficiência muitas requisições simultâneas, e garantir que a saída de um modelo siga um formato estruturado como JSON, o que importa para function calling, pipelines de agentes e outras saídas consumidas por máquinas.',
+        content: 'SGLang é um framework de serving gratuito, licenciado sob Apache 2.0, para modelos de linguagem grandes e modelos de visão-linguagem. Ele se originou de pesquisas ligadas à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford e à organização LMSYS — a mesma comunidade por trás do Chatbot Arena — e hoje é desenvolvido sob a organização `sgl-project` no GitHub. Diferentemente de ferramentas construídas principalmente para um único usuário conversando localmente com um modelo, o SGLang mira em dois problemas sobrepostos: atender com eficiência muitas requisições simultâneas, e restringir a saída de um modelo a um formato estruturado como JSON, o que importa para function calling, pipelines de agentes e outras saídas consumidas por máquinas. Segundo a documentação do SGLang (lida em 23 de dezembro de 2026), uma saída restringida por esquema JSON, expressão regular ou gramática EBNF segue essa restrição. A PromptQuorum não fez testes próprios: o resultado com um esquema específico pode depender do backend de gramática (a documentação cita XGrammar, Outlines e llguidance, com suporte diferente) e do limite max_tokens; por isso, valide o resultado analisado no seu próprio código.',
         items: [
           'Originado de pesquisas ligadas à [UC Berkeley](https://github.com/sgl-project/sglang), Stanford e LMSYS; desenvolvido hoje sob a organização de código aberto `sgl-project`',
           'Licenciado sob Apache 2.0: o código-fonte está publicamente disponível para uso, modificação e redistribuição conforme os termos da licença',
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'Preciso de uma GPU para executar o SGLang?', a: 'Para qualquer coisa além de testes, sim — o alvo principal e mais bem suportado do SGLang são as GPUs NVIDIA. O projeto documenta outros backends de aceleradores, mas eles não são o caminho de implantação principal.' },
-          { q: 'Posso obter saída JSON garantida do SGLang?', a: 'Sim — passe um esquema JSON nos parâmetros de saída estruturada da sua requisição, e o SGLang o aplica durante a decodificação mascarando tokens que violariam o esquema, em vez de apenas pedir ao modelo que produza JSON no prompt.' },
+          { q: 'O SGLang consegue impor um esquema JSON à saída?', a: 'Sim, o SGLang pode restringir a saída a um esquema JSON: passe o esquema nos parâmetros de saída estruturada da requisição e o servidor mascara durante a decodificação os tokens que violariam o esquema, em vez de apenas pedir JSON no prompt. Segundo a documentação do SGLang (lida em 23 de dezembro de 2026), a saída segue então a restrição indicada; a documentação também recomenda descrever o formato desejado no prompt. A PromptQuorum não fez testes; uma resposta cortada no limite max_tokens pode ficar incompleta, então valide o resultado analisado no seu próprio código.' },
         ],
       },
       vsVllm: {
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'Use o SGLang se',
             list: [
               'Você está implantando um LLM atrás de uma API que muitos usuários ou serviços downstream chamarão simultaneamente, especialmente com prompts de sistema repetidos, exemplos few-shot ou conversas multi-turno',
-              'Sua aplicação exige saída garantidamente conforme a um esquema JSON ou regex — function calling, agentes que usam ferramentas, ou extração de dados estruturados',
+              'Sua aplicação exige saída restringida a um esquema JSON ou regex — function calling, agentes que usam ferramentas, ou extração de dados estruturados (a documentação do SGLang descreve ambos, lida em 23 de dezembro de 2026)',
               'Você quer escrever programas de LLM de múltiplas etapas (gerações ramificadas, sub-chamadas paralelas) usando um DSL embutido em Python em vez de orquestrar você mesmo chamadas de API separadas',
               'Você tem acesso a uma ou mais GPUs NVIDIA (ou uma implantação AMD/Intel/TPU suportada) e quer um servidor de API compatível com OpenAI auto-hospedado',
               'Você está confortável com um ambiente Python, configuração via linha de comando e configuração de GPU/CUDA',
@@ -1577,14 +1577,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O que é o SGLang?', a: 'SGLang é um framework de serving gratuito, licenciado sob Apache 2.0, para modelos de linguagem grandes e modelos de visão-linguagem, originado de pesquisas ligadas à UC Berkeley, Stanford e à organização LMSYS por trás do Chatbot Arena. É mais conhecido pelo RadixAttention, uma técnica de reutilização automática de cache KV entre requisições que compartilham um prefixo comum.' },
           { q: 'O SGLang é gratuito?', a: 'Sim. O SGLang é software gratuito e de código aberto, lançado sob a licença Apache 2.0, sem necessidade de assinatura ou conta para executá-lo você mesmo.' },
           { q: 'O que é o RadixAttention?', a: 'RadixAttention é a técnica do SGLang para armazenar o cache KV de atenção de requisições concluídas e em andamento em uma árvore radix, de forma que novas requisições que compartilham um prefixo de sequência de tokens — prompt de sistema, exemplos few-shot ou turnos de conversa anteriores — possam reutilizar automaticamente o cache correspondente em vez de recalculá-lo.' },
-          { q: 'O SGLang garante saída JSON válida?', a: 'Quando uma requisição inclui um esquema JSON nos parâmetros de saída estruturada do SGLang, o engine mascara em cada passo de decodificação os tokens que violariam o esquema, o que é projetado para tornar a saída conforme ao esquema por construção em vez de por validação posterior. Simplesmente pedir JSON no texto do prompt sem usar esses parâmetros não oferece essa garantia.' },
+          { q: 'O que a documentação do SGLang diz sobre saída JSON válida?', a: 'Segundo a documentação do SGLang (lida em 23 de dezembro de 2026), quando uma requisição inclui um esquema JSON, uma expressão regular ou uma gramática EBNF, a saída segue essa restrição; o engine mascara em cada passo de decodificação os tokens que violariam o esquema. Essa é a afirmação do próprio projeto e a PromptQuorum não fez testes. Na prática, se uma resposta é completa e válida pode depender do esquema, do backend de gramática (XGrammar é o padrão; a documentação lista para o Outlines as restrições de esquema JSON e expressão regular, e EBNF para XGrammar e llguidance) e do limite max_tokens, pois uma geração cortada no limite pode terminar no meio da estrutura. Pedir JSON apenas no texto do prompt não aplica a restrição; valide o resultado analisado no seu próprio código.' },
           { q: 'O SGLang precisa de uma GPU?', a: 'Para qualquer carga de trabalho real, sim — o alvo principal e mais bem suportado do SGLang são as GPUs NVIDIA. O projeto documenta backends AMD, Intel e outros aceleradores, mas eles não são o caminho de implantação principal, e não há suporte de primeira classe para Apple Silicon.' },
           { q: 'Quais formatos de quantização o SGLang suporta?', a: 'O SGLang suporta vários formatos incluindo FP8, FP4 em hardware mais novo, AWQ, GPTQ e INT4, com muitos modelos pré-quantizados nesses formatos publicados no Hugging Face.' },
           { q: 'O SGLang é melhor que o vLLM?', a: 'Os benchmarks próprios de nenhum dos dois projetos são um veredito neutro sobre isso — ambos publicam resultados favoráveis a si mesmos. O SGLang destaca a reutilização de cache baseada em prefixo do RadixAttention e a saída estruturada no nível do engine como seus recursos principais; o vLLM destaca a eficiência de memória do PagedAttention. Qual se encaixa melhor depende do padrão de compartilhamento de prefixo da sua carga de trabalho e de se a saída estruturada é um requisito rígido — veja a tabela comparativa acima.' },
           { q: 'O SGLang tem uma API compatível com OpenAI?', a: 'Sim. Executar `python -m sglang.launch_server` inicia um servidor que implementa o protocolo da API da OpenAI, de forma que muitas aplicações construídas para a API da OpenAI podem apontar para uma instância do SGLang auto-hospedada mudando apenas a URL base e o nome do modelo.' },
           { q: 'Para que serve o DSL frontend do SGLang?', a: 'É um conjunto de primitivas Python — incluindo `sgl.gen`, `sgl.select` e `sgl.fork` — para escrever programas de LLM de múltiplas etapas, como ramificar em várias sub-gerações paralelas e combinar os resultados, como código Python comum em vez de orquestrar manualmente chamadas de API separadas.' },
-          { q: 'Quem criou o SGLang, e o que e a RadixArk?', a: 'O SGLang surgiu de pesquisas que conectam a UC Berkeley, Stanford e a organizacao LMSYS por tras do Chatbot Arena. Em 2026, os cocriadores do SGLang Ying Sheng e Banghua Zhu fundaram a RadixArk, uma startup de infraestrutura de IA que captou US$ 100 milhoes em uma rodada seed liderada pela Accel para comercializar servicos em torno do SGLang, mantendo seu desenvolvimento open source — o framework principal continua sob licenca Apache 2.0 e gratuito.' },
-          { q: "Qual é a versão mais recente do SGLang?", a: "A versão mais recente do SGLang no GitHub é a 1.0.0, publicada em 4 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
+          { q: 'Quem criou o SGLang, e o que é a RadixArk?', a: 'O SGLang surgiu de pesquisas que conectam a UC Berkeley, Stanford e a organização LMSYS por trás do Chatbot Arena. Segundo o anúncio de lançamento da RadixArk, publicado pelo [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/) (lido em 23 de dezembro de 2026), Ying Sheng e Banghua Zhu fundaram a RadixArk, uma empresa de infraestrutura de IA que afirma ter captado US$ 100 milhões em uma rodada seed liderada pela Accel e menciona o framework open source Miles. A PromptQuorum não verificou o valor de forma independente. O repositório do SGLang em si tem licença Apache 2.0 no GitHub.' },
+          { q: "Qual é a versão mais recente do SGLang?", a: "A versão mais recente do SGLang no GitHub é a 1.0.1, publicada em 22 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) (lido em 23 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
       },
       sources: {
@@ -1619,14 +1619,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: '構造化出力やエージェント型LLMパイプラインを構築するプラットフォームエンジニア、ML基盤チーム、開発者向け。ワンクリック型デスクトップアプリを比較する個人ユーザー向けではない',
     primaryTerm: 'SGLang',
-    title: 'SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)',
-    seoTitle: 'SGLangとは:RadixAttentionと構造化LLMサービング解説(2026)',
+    title: 'SGLangとは:RadixAttentionと構造化出力',
+    seoTitle: 'SGLangとは:RadixAttentionと構造化出力',
     intro: 'SGLangは、大規模言語モデルとビジョン言語モデル向けの無料・Apache 2.0ライセンスのサービングフレームワークで、[UC Berkeley](https://github.com/sgl-project/sglang)、スタンフォード、Chatbot Arenaを運営するLMSYS組織に関連する研究から生まれました。中心的な技術的貢献はRadixAttentionです。これは、共通のプレフィックス(繰り返されるシステムプロンプト、Few-shot例、複数ターンの会話など)を共有する複数の生成呼び出し間でKVキャッシュを自動的かつきめ細かく再利用する技術です。SGLangはこのバックエンドに、複数呼び出しのLLMプログラムを書くためのPython埋め込み型フロントエンド言語と、エンジンレベルでの構造化出力サポート(デコード中に適用されるJSONスキーマと正規表現制約)を組み合わせており、純粋なスループットだけでなく構造化生成とエージェント型ワークロード向けのエンジンとしても位置づけられています。',
-    metaDescription: 'SGLangは、RadixAttentionによるKVキャッシュ再利用とエンジンレベルの構造化出力を中核とする、無料・Apache 2.0ライセンスのサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。',
+    metaDescription: 'SGLangは、RadixAttentionのKVキャッシュ再利用と構造化出力を中核とする無料・Apache 2.0のサービングフレームワークです。概要、vLLMとの比較、実行方法を解説します。',
     readTime: '13分で読了',
     targetKeywords: [
       'SGLang とは',
@@ -1648,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '複数呼び出しLLMプログラムを書くためのPython埋め込み型フロントエンドDSL(`sgl.gen`、`sgl.select`)',
           '`python -m sglang.launch_server`による組み込みOpenAI互換サーバー。NVIDIA GPUが主要かつ最もサポートされたハードウェアターゲット',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLangは、UC Berkeley、スタンフォード、LMSYSに関連する研究から生まれた、LLMおよびビジョン言語モデル向けの無料・Apache 2.0ライセンスのサービングフレームワークで、RadixAttentionにより共通プレフィックスを共有するリクエスト間でKVキャッシュ状態を自動的に再利用し、デコードループ内で構造化出力を強制する。' },
-          { type: 'plain-terms', text: 'デスクトップチャットアプリではなく、SGLangは同時に2つのことを行うサーバーソフトウェアだ。システムプロンプトや会話履歴を繰り返すものを中心に多数の同時リクエストを効率的に処理することと、モデルの出力が指定したJSONスキーマやパターンに実際に一致することを保証することだ。' },
+          { type: 'plain-terms', text: 'デスクトップチャットアプリではなく、SGLangは同時に2つのことを行うサーバーソフトウェアだ。システムプロンプトや会話履歴を繰り返すものを中心に多数の同時リクエストを効率的に処理することと、モデルの出力を指定したJSONスキーマ、正規表現、文法に制約することだ。SGLangのドキュメント（2026年12月23日に読み取り）によれば、出力はその制約に従う。' },
         ],
         items: [
           '無料・Apache 2.0ライセンスのオープンソースで、[UC Berkeley](https://github.com/sgl-project/sglang)、スタンフォード、LMSYSに関連する研究から誕生',
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'SGLangとは何か',
-        content: 'SGLangは、大規模言語モデルとビジョン言語モデル向けの無料・Apache 2.0ライセンスのサービングフレームワークである。[UC Berkeley](https://github.com/sgl-project/sglang)、スタンフォード、Chatbot Arenaを運営する同じコミュニティであるLMSYS組織に関連する研究から生まれ、現在はGitHub組織`sgl-project`のもとで開発されている。ローカルでモデルとチャットする単一ユーザー向けに主に構築されたツールとは異なり、SGLangは重なり合う2つの課題をターゲットにしている。多数の同時リクエストを効率的に処理すること、そしてモデルの出力がJSONのような構造化フォーマットに準拠することを保証することで、これはファンクションコーリング、エージェントパイプライン、その他機械が消費する出力にとって重要である。',
+        content: 'SGLangは、大規模言語モデルとビジョン言語モデル向けの無料・Apache 2.0ライセンスのサービングフレームワークである。[UC Berkeley](https://github.com/sgl-project/sglang)、スタンフォード、Chatbot Arenaを運営する同じコミュニティであるLMSYS組織に関連する研究から生まれ、現在はGitHub組織`sgl-project`のもとで開発されている。ローカルでモデルとチャットする単一ユーザー向けに主に構築されたツールとは異なり、SGLangは重なり合う2つの課題をターゲットにしている。多数の同時リクエストを効率的に処理すること、そしてモデルの出力をJSONのような構造化フォーマットに制約することで、これはファンクションコーリング、エージェントパイプライン、その他機械が消費する出力にとって重要である。SGLangのドキュメント（2026年12月23日に読み取り）によれば、JSONスキーマ、正規表現、EBNF文法で制約した出力はその制約に従う。PromptQuorumは独自のテストを行っていない。特定のスキーマでの結果は、文法バックエンド（ドキュメントはXGrammar、Outlines、llguidanceを挙げ、対応範囲が異なる）やmax_tokensの上限に左右されうるため、解析結果は自分のコードで検証すること。',
         items: [
           '[UC Berkeley](https://github.com/sgl-project/sglang)、スタンフォード、LMSYSに関連する研究から誕生し、現在は`sgl-project`オープンソース組織のもとで開発',
           'Apache 2.0ライセンス:ソースコードはライセンス条項のもとで利用、改変、再配布のために公開されている',
@@ -1789,7 +1789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'SGLangの実行にGPUは必要か?', a: 'テスト以上の用途では必要である — SGLangの主要かつ最もサポートされたターゲットはNVIDIA GPUである。プロジェクトは他のアクセラレーターバックエンドも文書化しているが、それらは主要なデプロイ経路ではない。' },
-          { q: 'SGLangから保証されたJSON出力を得られるか?', a: '得られる — リクエストの構造化出力パラメーターにJSONスキーマを渡すと、SGLangはデコード中にスキーマに違反するトークンをマスクすることでそれを強制する。プロンプト内でモデルにJSONの生成を求めるだけではこの保証は得られない。' },
+          { q: 'SGLangは出力にJSONスキーマを強制できるか?', a: 'できる — SGLangは出力をJSONスキーマに制約できる。リクエストの構造化出力パラメーターにスキーマを渡すと、サーバーはプロンプトで単にJSONを求めるのではなく、デコード中にスキーマに違反するトークンをマスクする。SGLangのドキュメント（2026年12月23日に読み取り）によれば、出力はその制約に従い、ドキュメントは望ましい形式をプロンプトにも記述することを勧めている。PromptQuorumはテストを行っていない。max_tokensの上限で打ち切られた応答は不完全なままになりうるため、解析結果は自分のコードで検証すること。' },
         ],
       },
       vsVllm: {
@@ -1829,7 +1829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'SGLangを使うべき場合',
             list: [
               '多数のユーザーやダウンストリームサービスが同時に呼び出すAPIの背後にLLMをデプロイする場合、特に繰り返されるシステムプロンプト、Few-shot例、複数ターンの会話がある場合',
-              'アプリケーションがJSONスキーマや正規表現に確実に準拠した出力を必要とする場合 — ファンクションコーリング、ツール利用エージェント、構造化データ抽出など',
+              'アプリケーションがJSONスキーマや正規表現で制約された出力を必要とする場合 — ファンクションコーリング、ツール利用エージェント、構造化データ抽出など（SGLangのドキュメントは両方を記載、2026年12月23日に読み取り）',
               '個別のAPI呼び出しを自分でオーケストレーションするのではなく、Python埋め込み型DSLを使って複数ステップのLLMプログラム(分岐する生成、並列サブ呼び出し)を書きたい場合',
               '1つ以上のNVIDIA GPU(またはサポートされるAMD/Intel/TPUデプロイ)にアクセスでき、自己ホストのOpenAI互換APIサーバーが欲しい場合',
               'Python環境、コマンドライン設定、GPU/CUDAセットアップに慣れている場合',
@@ -1899,14 +1899,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'SGLangとは何ですか?', a: 'SGLangは、UC Berkeley、スタンフォード、Chatbot Arenaを運営するLMSYS組織に関連する研究から生まれた、大規模言語モデルとビジョン言語モデル向けの無料・Apache 2.0ライセンスのサービングフレームワークです。共通のプレフィックスを共有するリクエスト間でKVキャッシュを自動的に再利用する技術であるRadixAttentionで最もよく知られています。' },
           { q: 'SGLangは無料ですか?', a: 'はい。SGLangはApache 2.0ライセンスの下でリリースされた無料のオープンソースソフトウェアで、自分で実行するのにサブスクリプションやアカウントは不要です。' },
           { q: 'RadixAttentionとは何ですか?', a: 'RadixAttentionは、完了済みおよび実行中のリクエストのアテンションKVキャッシュをradixツリーに格納するSGLangの技術です。これにより、システムプロンプト、Few-shot例、以前の会話ターンなどトークンシーケンスのプレフィックスを共有する新しいリクエストが、再計算する代わりに一致するキャッシュを自動的に再利用できます。' },
-          { q: 'SGLangは有効なJSON出力を保証しますか?', a: 'リクエストにSGLangの構造化出力パラメーターでJSONスキーマが含まれる場合、エンジンは各デコードステップでスキーマに違反するトークンをマスクします。これにより、事後検証ではなく構造上、出力がスキーマに準拠するよう設計されています。これらのパラメーターを使わずプロンプトテキストで単にJSONを求めるだけでは、この保証は得られません。' },
+          { q: 'SGLangのドキュメントは有効なJSON出力についてどう述べていますか?', a: 'SGLangのドキュメント（2026年12月23日に読み取り）によれば、リクエストにJSONスキーマ、正規表現、EBNF文法が含まれる場合、出力はその制約に従います。エンジンは各デコードステップでスキーマに違反するトークンをマスクします。これはプロジェクト自身の記述であり、PromptQuorumはテストを行っていません。実際には、応答が完全で有効かどうかは、スキーマ、文法バックエンド（既定はXGrammar。ドキュメントはOutlinesについてJSONスキーマと正規表現の制約を挙げ、EBNFはXGrammarとllguidanceについて挙げている）、max_tokensの上限に左右されることがあります。上限で打ち切られた生成は構造の途中で終わりうるためです。プロンプトテキストで単にJSONを求めるだけでは制約は適用されません。解析結果は自分のコードで検証してください。' },
           { q: 'SGLangにGPUは必要ですか?', a: '実際のワークロードには必要です — SGLangの主要かつ最もサポートされたターゲットはNVIDIA GPUです。プロジェクトはAMD、Intel、その他のアクセラレーターバックエンドも文書化していますが、これらは主要なデプロイ経路ではなく、ファーストクラスのApple Siliconサポートもありません。' },
           { q: 'SGLangはどの量子化フォーマットに対応していますか?', a: 'SGLangは、新しいハードウェア向けのFP8、FP4、AWQ、GPTQ、INT4を含む複数のフォーマットに対応しており、これらのフォーマットの事前量子化済みモデルの多くがHugging Faceで公開されています。' },
           { q: 'SGLangはvLLMより優れていますか?', a: 'どちらのプロジェクトの独自ベンチマークもこの点について中立な評決とは言えません — 両者とも自らに有利な結果を公開しています。SGLangはRadixAttentionのプレフィックスベースのキャッシュ再利用とエンジンレベルの構造化出力を主要な機能として強調し、vLLMはPagedAttentionのメモリ効率を強調しています。どちらがより適しているかは、ワークロードのプレフィックス共有パターンと構造化出力が厳格な要件かどうかによります — 上記の比較表を参照してください。' },
           { q: 'SGLangにはOpenAI互換のAPIがありますか?', a: 'あります。`python -m sglang.launch_server`を実行するとOpenAI APIプロトコルを実装したサーバーが起動するため、OpenAI API向けに構築された多くのアプリケーションは、ベースURLとモデル名だけを変更して自己ホストのSGLangインスタンスを指すことができます。' },
           { q: 'SGLangのフロントエンドDSLは何に使われますか?', a: 'これは、複数ステップのLLMプログラム(例えば複数の並列サブ生成に分岐して結果をマージするなど)を、個別のAPI呼び出しを手動でオーケストレーションするのではなく通常のPythonコードとして書くための、`sgl.gen`、`sgl.select`、`sgl.fork`などを含む一連のPythonプリミティブです。' },
-          { q: 'SGLangは誰が作ったのか、RadixArkとは何か?', a: 'SGLangはUC Berkeley、Stanford、そしてChatbot Arenaを運営するLMSYS組織を結ぶ研究から生まれました。2026年、SGLangの共同開発者であるYing ShengとBanghua ZhuがAIインフラ企業RadixArkを設立し、Accelが主導するシード資金1億ドルを調達してSGLang関連サービスの商業化を進めています。中核となるフレームワーク自体は引き続きApache 2.0ライセンスの無料ソフトウェアです。' },
-          { q: "SGLangの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)によれば、GitHub上のSGLangの最新リリースは1.0.0で、2026年12月4日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
+          { q: 'SGLangは誰が作ったのか、RadixArkとは何か?', a: 'SGLangはUC Berkeley、Stanford、そしてChatbot Arenaを運営するLMSYS組織を結ぶ研究から生まれました。[The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/)が掲載したRadixArkのローンチ発表（2026年12月23日に読み取り）によれば、Ying ShengとBanghua ZhuがAIインフラ企業RadixArkを設立しました。同社はAccel主導のシード資金1億ドルを調達したとしており、オープンソースのMilesフレームワークに言及しています。PromptQuorumはこの金額を独自に確認していません。SGLangのリポジトリ自体は、GitHub上でApache 2.0ライセンスです。' },
+          { q: "SGLangの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)によれば、GitHub上のSGLangの最新リリースは1.0.1で、2026年12月22日に公開されています（2026年12月23日に読み取り）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
       },
       sources: {
@@ -1941,14 +1941,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: '构建结构化输出或智能体LLM流水线的平台工程师、ML基础设施团队和开发者——而非比较一键式桌面应用的个人用户',
     primaryTerm: 'SGLang',
-    title: 'SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)',
-    seoTitle: 'SGLang 详解:RadixAttention 与结构化 LLM 服务(2026)',
+    title: 'SGLang 详解:RadixAttention 与结构化输出',
+    seoTitle: 'SGLang 详解:RadixAttention 与结构化输出',
     intro: 'SGLang 是一个面向大语言模型和视觉语言模型的免费、Apache 2.0 许可的服务框架,源自与[加州大学伯克利分校](https://github.com/sgl-project/sglang)、斯坦福大学以及运营 Chatbot Arena 的 LMSYS 组织相关的研究。其核心技术贡献是 RadixAttention,这是一种在共享相同前缀(如重复的系统提示词、少样本示例或多轮对话)的多次生成调用之间自动、细粒度地复用 KV 缓存的技术。SGLang 将该后端与一种嵌入 Python 的前端语言相结合,用于编写多调用 LLM 程序,并在引擎层面支持结构化输出(在解码过程中强制执行 JSON 模式和正则表达式约束),这使它既是面向结构化生成和智能体工作负载的引擎,也是追求原始吞吐量的引擎。',
-    metaDescription: 'SGLang 是围绕 RadixAttention KV 缓存复用和引擎层结构化输出构建的免费、Apache 2.0 许可服务框架。介绍其原理、与 vLLM 的对比以及运行方法。',
+    metaDescription: 'SGLang 是围绕 RadixAttention KV 缓存复用和结构化输出构建的免费 Apache 2.0 服务框架。介绍其原理、与 vLLM 的对比及运行方法。',
     readTime: '13 分钟阅读',
     targetKeywords: [
       'SGLang 详解',
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '一种嵌入 Python 的前端 DSL(`sgl.gen`、`sgl.select`),用于编写多调用 LLM 程序',
           '通过 `python -m sglang.launch_server` 提供内置的兼容 OpenAI 服务器;NVIDIA GPU 是主要且支持最完善的硬件目标',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1996,7 +1996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang 是一个源自与加州大学伯克利分校、斯坦福大学和 LMSYS 相关研究的免费、Apache 2.0 许可服务框架,面向 LLM 和视觉语言模型,通过 RadixAttention 在共享共同前缀的请求间自动复用 KV 缓存状态,并在解码循环内强制执行结构化输出。' },
-          { type: 'plain-terms', text: 'SGLang 不是桌面聊天应用,而是服务器软件,同时做两件事:高效地处理大量并发请求——特别是那些重复系统提示词或对话历史的请求——并确保模型的输出真正符合你指定的 JSON 模式或模式。' },
+          { type: 'plain-terms', text: 'SGLang 不是桌面聊天应用,而是服务器软件,同时做两件事:高效地处理大量并发请求——特别是那些重复系统提示词或对话历史的请求——并将模型的输出限制在你指定的 JSON 模式、正则表达式或语法之内。根据 SGLang 文档(2026 年 12 月 23 日阅读),输出随后会遵循该约束。' },
         ],
         items: [
           '免费且以 Apache 2.0 许可开源,源自与[加州大学伯克利分校](https://github.com/sgl-project/sglang)、斯坦福大学和 LMSYS 相关的研究',
@@ -2015,7 +2015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'SGLang 是什么?',
-        content: 'SGLang 是一个面向大语言模型和视觉语言模型的免费、Apache 2.0 许可服务框架。它源自与[加州大学伯克利分校](https://github.com/sgl-project/sglang)、斯坦福大学以及 LMSYS 组织相关的研究——正是运营 Chatbot Arena 的同一社区——如今在 GitHub 的 `sgl-project` 组织下开发。与主要为单个用户在本地与模型聊天而构建的工具不同,SGLang 针对两个相互重叠的问题:高效地处理大量并发请求,以及确保模型输出符合 JSON 等结构化格式,这对函数调用、智能体流水线以及其他机器消费的输出而言至关重要。',
+        content: 'SGLang 是一个面向大语言模型和视觉语言模型的免费、Apache 2.0 许可服务框架。它源自与[加州大学伯克利分校](https://github.com/sgl-project/sglang)、斯坦福大学以及 LMSYS 组织相关的研究——正是运营 Chatbot Arena 的同一社区——如今在 GitHub 的 `sgl-project` 组织下开发。与主要为单个用户在本地与模型聊天而构建的工具不同,SGLang 针对两个相互重叠的问题:高效地处理大量并发请求,以及将模型输出限制为 JSON 等结构化格式,这对函数调用、智能体流水线以及其他机器消费的输出而言至关重要。根据 SGLang 文档(2026 年 12 月 23 日阅读),用 JSON 模式、正则表达式或 EBNF 语法约束的输出会遵循该约束。PromptQuorum 未做自己的测试:具体模式的效果可能取决于语法后端(文档列出 XGrammar、Outlines 和 llguidance,支持范围不同)以及 max_tokens 上限,因此请在自己的代码中验证解析后的结果。',
         items: [
           '源自与[加州大学伯克利分校](https://github.com/sgl-project/sglang)、斯坦福大学和 LMSYS 相关的研究;如今在开源组织 `sgl-project` 下开发',
           '采用 Apache 2.0 许可:源代码根据许可条款公开可用于使用、修改和再分发',
@@ -2111,7 +2111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: '运行 SGLang 需要 GPU 吗?', a: '除了测试用途外,是需要的——SGLang 的主要且支持最完善的目标是 NVIDIA GPU。该项目记录了其他加速器后端,但它们不是主要的部署路径。' },
-          { q: '我能从 SGLang 获得有保证的 JSON 输出吗?', a: '可以——在你请求的结构化输出参数中传入一个 JSON 模式,SGLang 会在解码期间通过屏蔽会违反该模式的 token 来强制执行,而不仅仅是在提示词中要求模型生成 JSON。' },
+          { q: '我能让 SGLang 对输出强制执行 JSON 模式吗?', a: '可以——SGLang 可以把输出限制在某个 JSON 模式内:在请求的结构化输出参数中传入该模式,服务器会在解码期间屏蔽会违反该模式的 token,而不是仅仅在提示词中要求生成 JSON。根据 SGLang 文档(2026 年 12 月 23 日阅读),输出随后会遵循给定的约束,文档也建议在提示词中描述期望的格式。PromptQuorum 未做测试;在 max_tokens 上限处被截断的回复可能仍不完整,因此请在自己的代码中验证解析后的结果。' },
         ],
       },
       vsVllm: {
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '在以下情况下使用 SGLang',
             list: [
               '你正在将 LLM 部署在一个会被大量用户或下游服务并发调用的 API 之后,尤其是涉及重复的系统提示词、少样本示例或多轮对话',
-              '你的应用需要保证符合 JSON 模式或正则表达式的输出——函数调用、使用工具的智能体,或结构化数据提取',
+              '你的应用需要受 JSON 模式或正则表达式约束的输出——函数调用、使用工具的智能体,或结构化数据提取(SGLang 文档对两者均有说明,2026 年 12 月 23 日阅读)',
               '你想使用嵌入 Python 的 DSL 来编写多步骤 LLM 程序(分支生成、并行子调用),而不是自己编排各个独立的 API 调用',
               '你可以使用一块或多块 NVIDIA GPU(或受支持的 AMD/Intel/TPU 部署),并希望自托管一个兼容 OpenAI 的 API 服务器',
               '你熟悉 Python 环境、命令行配置以及 GPU/CUDA 的搭建',
@@ -2221,14 +2221,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'SGLang 是什么?', a: 'SGLang 是一个面向大语言模型和视觉语言模型的免费、Apache 2.0 许可服务框架,源自与加州大学伯克利分校、斯坦福大学以及运营 Chatbot Arena 的 LMSYS 组织相关的研究。它最广为人知的是 RadixAttention,一种在共享共同前缀的请求间自动复用 KV 缓存的技术。' },
           { q: 'SGLang 是免费的吗?', a: '是的。SGLang 是根据 Apache 2.0 许可发布的免费开源软件,自行运行无需订阅或账号。' },
           { q: 'RadixAttention 是什么?', a: 'RadixAttention 是 SGLang 用于将已完成和正在进行的请求的注意力 KV 缓存存储在一棵基数树中的技术,使共享 token 序列前缀(系统提示词、少样本示例或较早的对话轮次)的新请求能够自动复用匹配的缓存,而不是重新计算。' },
-          { q: 'SGLang 能保证有效的 JSON 输出吗?', a: '当请求在 SGLang 的结构化输出参数中包含 JSON 模式时,引擎会在每个解码步骤屏蔽会违反该模式的 token,这样的设计使输出从构造上就符合该模式,而不是依靠事后验证。仅在提示词文本中要求 JSON 而不使用这些参数,并不能获得这种保证。' },
+          { q: 'SGLang 文档对有效的 JSON 输出是怎么说的?', a: '根据 SGLang 文档(2026 年 12 月 23 日阅读),当请求包含 JSON 模式、正则表达式或 EBNF 语法时,输出会遵循该约束;引擎在每个解码步骤屏蔽会违反该模式的 token。这是项目自己的说法,PromptQuorum 未做测试。实际上,一个回复是否完整且有效,可能取决于模式、语法后端(默认为 XGrammar;文档为 Outlines 列出 JSON 模式和正则表达式约束,为 XGrammar 和 llguidance 列出 EBNF)以及 max_tokens 上限,因为在上限处被截断的生成可能在结构中途结束。仅在提示词文本中要求 JSON 并不会应用该约束;请在自己的代码中验证解析后的结果。' },
           { q: 'SGLang 需要 GPU 吗?', a: '对于任何实际工作负载,都需要——SGLang 的主要且支持最完善的目标是 NVIDIA GPU。该项目记录了 AMD、Intel 及其他加速器后端,但它们不是主要的部署路径,也没有一流的 Apple Silicon 支持。' },
           { q: 'SGLang 支持哪些量化格式?', a: 'SGLang 支持多种格式,包括 FP8、面向较新硬件的 FP4、AWQ、GPTQ 和 INT4,这些格式的许多预量化模型已发布在 Hugging Face 上。' },
           { q: 'SGLang 比 vLLM 更好吗?', a: '这两个项目各自的基准测试都不能算作对此的中立裁决——两者都发布了对自身有利的结果。SGLang 将 RadixAttention 基于前缀的缓存复用和引擎层结构化输出作为其核心功能加以强调;vLLM 则强调 PagedAttention 的内存效率。哪一个更合适取决于你工作负载的前缀共享模式,以及结构化输出是否是硬性要求——请参见上方的对比表。' },
           { q: 'SGLang 有兼容 OpenAI 的 API 吗?', a: '有。运行 `python -m sglang.launch_server` 会启动一个实现 OpenAI API 协议的服务器,因此许多为 OpenAI API 构建的应用程序只需更改基础 URL 和模型名称,就可以指向自托管的 SGLang 实例。' },
           { q: 'SGLang 的前端 DSL 有什么用?', a: '它是一组 Python 原语——包括 `sgl.gen`、`sgl.select` 和 `sgl.fork`——用于将多步骤 LLM 程序(例如分支为多个并行子生成并合并结果)编写为普通的 Python 代码,而不是手动编排各个独立的 API 调用。' },
-          { q: 'SGLang是谁创建的?RadixArk是什么?', a: 'SGLang源自连接加州大学伯克利分校、斯坦福大学以及Chatbot Arena背后的LMSYS组织的研究。 2026年，SGLang联合创建者Ying Sheng和Banghua Zhu创立了AI基础设施公司RadixArk，在Accel领投下获得1亿美元种子轮融资，用于围绕SGLang商业化服务，同时继续其开源开发——核心框架仍保持Apache 2.0许可且免费。' },
-          { q: "SGLang的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)，SGLang在GitHub上的最新版本为1.0.0，发布于2026年12月4日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
+          { q: 'SGLang是谁创建的？RadixArk是什么？', a: 'SGLang源自连接加州大学伯克利分校、斯坦福大学以及Chatbot Arena背后的LMSYS组织的研究。据[The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/)刊载的RadixArk发布公告（读取于2026年12月23日），Ying Sheng和Banghua Zhu创立了AI基础设施公司RadixArk，该公司称其在Accel领投下获得1亿美元种子轮融资，并提到了开源Miles框架。PromptQuorum未独立核实该融资金额。SGLang代码仓库本身在GitHub上采用Apache 2.0许可。' },
+          { q: "SGLang的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)，SGLang在GitHub上的最新版本为1.0.1，发布于2026年12月22日（读取于2026年12月23日）。PromptQuorum未测试此版本。" },
         ],
       },
       sources: {
@@ -2263,14 +2263,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: 'مهندسو المنصات، وفرق البنية التحتية لتعلم الآلة، والمطورون الذين يبنون خطوط معالجة لنماذج لغوية كبيرة بمخرجات مُهيكلة أو عاملات ذكية — وليس المستخدمين الأفراد الذين يقارنون تطبيقات سطح المكتب سهلة التثبيت',
     primaryTerm: 'SGLang',
-    title: 'شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)',
-    seoTitle: 'شرح SGLang: RadixAttention وخدمة النماذج اللغوية المُهيكلة (2026)',
+    title: 'شرح SGLang: RadixAttention والمخرجات المُهيكلة (2026)',
+    seoTitle: 'شرح SGLang: RadixAttention والمخرجات المُهيكلة (2026)',
     intro: 'SGLang هو إطار عمل مجاني لخدمة الاستدلال، مرخّص بموجب Apache 2.0، مخصص للنماذج اللغوية الكبيرة ونماذج الرؤية واللغة، ونشأ من أبحاث مرتبطة بـ[جامعة كاليفورنيا في بيركلي](https://github.com/sgl-project/sglang) وستانفورد ومنظمة LMSYS التي تدير Chatbot Arena. أهم إسهام تقني له هو RadixAttention، وهي تقنية لإعادة استخدام ذاكرة التخزين المؤقت KV تلقائيًا وبدقة عالية بين استدعاءات توليد متعددة تتشارك بادئة مشتركة — مثل موجّه نظام متكرر، أو أمثلة قليلة اللقطات، أو محادثة متعددة الأدوار. يجمع SGLang هذا المحرك الخلفي مع لغة واجهة أمامية مضمّنة في Python لكتابة برامج نماذج لغوية متعددة الاستدعاءات، ومع دعم للمخرجات المُهيكلة على مستوى المحرك (فرض مخططات JSON وقيود التعبيرات النمطية أثناء فك الترميز)، ما يجعله محركًا موجّهًا نحو التوليد المُهيكل وأحمال العمل العاملة بقدر ما هو موجّه نحو الإنتاجية الخام.',
-    metaDescription: 'SGLang هو إطار عمل الخدمة المجاني، المرخّص بموجب Apache 2.0، المبني حول إعادة استخدام ذاكرة KV عبر RadixAttention والمخرجات المُهيكلة على مستوى المحرك. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله.',
+    metaDescription: 'SGLang إطار عمل مجاني لخدمة النماذج (Apache 2.0) مبني على RadixAttention والمخرجات المُهيكلة. ما هو، ومقارنته بـ vLLM، وكيفية تشغيله.',
     readTime: '13 دقيقة قراءة',
     targetKeywords: [
       'شرح SGLang',
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لغة DSL أمامية مضمّنة في Python (`sgl.gen`، `sgl.select`) لكتابة برامج نماذج لغوية متعددة الاستدعاءات',
           'خادم مدمج متوافق مع OpenAI عبر `python -m sglang.launch_server`؛ وحدات معالجة الرسوميات NVIDIA هي الهدف الأساسي والأفضل دعمًا من حيث العتاد',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang هو إطار عمل مجاني، مرخّص بموجب Apache 2.0، لخدمة النماذج اللغوية ونماذج الرؤية واللغة، نشأ من أبحاث مرتبطة بجامعة كاليفورنيا في بيركلي وستانفورد وLMSYS، يستخدم RadixAttention لإعادة استخدام حالة ذاكرة KV تلقائيًا عبر الطلبات التي تتشارك بادئة مشتركة، ويفرض المخرجات المُهيكلة داخل حلقة فك الترميز.' },
-          { type: 'plain-terms', text: 'بدلاً من تطبيق دردشة لسطح المكتب، SGLang هو برنامج خادم مصمم لأمرين في آن واحد: خدمة عدد كبير من الطلبات المتزامنة بكفاءة — خاصة تلك التي تكرر موجّه نظام أو سجل محادثة — وضمان أن مخرجات النموذج تطابق فعليًا مخطط JSON أو النمط المحدد.' },
+          { type: 'plain-terms', text: 'بدلاً من تطبيق دردشة لسطح المكتب، SGLang هو برنامج خادم مصمم لأمرين في آن واحد: خدمة عدد كبير من الطلبات المتزامنة بكفاءة — خاصة تلك التي تكرر موجّه نظام أو سجل محادثة — وتقييد مخرجات النموذج بمخطط JSON أو تعبير نمطي أو قواعد لغوية تحددها. وبحسب وثائق SGLang (قُرئت في 23 ديسمبر 2026) تلتزم المخرجات حينئذٍ بهذا القيد.' },
         ],
         items: [
           'مجاني ومفتوح المصدر بموجب رخصة Apache 2.0، نشأ من أبحاث مرتبطة بـ[جامعة كاليفورنيا في بيركلي](https://github.com/sgl-project/sglang) وستانفورد وLMSYS',
@@ -2337,7 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'ما هو SGLang؟',
-        content: 'SGLang هو إطار عمل مجاني، مرخّص بموجب Apache 2.0، لخدمة النماذج اللغوية الكبيرة ونماذج الرؤية واللغة. نشأ من أبحاث مرتبطة بـ[جامعة كاليفورنيا في بيركلي](https://github.com/sgl-project/sglang) وستانفورد ومنظمة LMSYS — المجتمع نفسه الذي يدير Chatbot Arena — ويُطوَّر اليوم تحت منظمة `sgl-project` على GitHub. على عكس الأدوات المبنية أساسًا لمستخدم واحد يتحدث محليًا مع نموذج، يستهدف SGLang مشكلتين متداخلتين: خدمة عدد كبير من الطلبات المتزامنة بكفاءة، وضمان أن مخرجات النموذج تلتزم بصيغة مُهيكلة مثل JSON، وهو أمر مهم لاستدعاء الدوال، وخطوط معالجة العوامل الذكية، ومخرجات أخرى تستهلكها الآلات.',
+        content: 'SGLang هو إطار عمل مجاني، مرخّص بموجب Apache 2.0، لخدمة النماذج اللغوية الكبيرة ونماذج الرؤية واللغة. نشأ من أبحاث مرتبطة بـ[جامعة كاليفورنيا في بيركلي](https://github.com/sgl-project/sglang) وستانفورد ومنظمة LMSYS — المجتمع نفسه الذي يدير Chatbot Arena — ويُطوَّر اليوم تحت منظمة `sgl-project` على GitHub. على عكس الأدوات المبنية أساسًا لمستخدم واحد يتحدث محليًا مع نموذج، يستهدف SGLang مشكلتين متداخلتين: خدمة عدد كبير من الطلبات المتزامنة بكفاءة، وتقييد مخرجات النموذج بصيغة مُهيكلة مثل JSON، وهو أمر مهم لاستدعاء الدوال، وخطوط معالجة العوامل الذكية، ومخرجات أخرى تستهلكها الآلات. وبحسب وثائق SGLang (قُرئت في 23 ديسمبر 2026)، تلتزم المخرجات المقيّدة بمخطط JSON أو تعبير نمطي أو قواعد EBNF بهذا القيد. لم تجرِ PromptQuorum اختبارات خاصة بها: قد تعتمد نتيجة مخطط معيّن على واجهة القواعد الخلفية (تذكر الوثائق XGrammar وOutlines وllguidance بدعم مختلف) وعلى حدّ max_tokens، لذا تحقّق من النتيجة المحلَّلة في شيفرتك.',
         items: [
           'نشأ من أبحاث مرتبطة بـ[جامعة كاليفورنيا في بيركلي](https://github.com/sgl-project/sglang) وستانفورد وLMSYS؛ يُطوَّر اليوم تحت منظمة `sgl-project` مفتوحة المصدر',
           'مرخّص بموجب Apache 2.0: الشيفرة المصدرية متاحة للجمهور للاستخدام والتعديل وإعادة التوزيع وفق شروط الرخصة',
@@ -2433,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'هل أحتاج إلى وحدة معالجة رسوميات لتشغيل SGLang؟', a: 'نعم، لأي استخدام يتجاوز الاختبار — الهدف الأساسي والأفضل دعمًا لـSGLang هو وحدات معالجة الرسوميات NVIDIA. يوثّق المشروع محركات خلفية أخرى للمسرّعات، لكنها ليست مسار النشر الأساسي.' },
-          { q: 'هل يمكنني الحصول على مخرجات JSON مضمونة من SGLang؟', a: 'نعم — مرّر مخطط JSON في معلمات المخرجات المُهيكلة لطلبك، ويفرضه SGLang أثناء فك الترميز عبر إخفاء الرموز التي قد تنتهك المخطط، بدلاً من مجرد الطلب من النموذج إنتاج JSON في الموجّه.' },
+          { q: 'هل يمكن لـSGLang فرض مخطط JSON على المخرجات؟', a: 'نعم — يمكن لـSGLang تقييد المخرجات بمخطط JSON: مرّر المخطط في معلمات المخرجات المُهيكلة لطلبك، فيخفي الخادم أثناء فك الترميز الرموز التي قد تنتهك المخطط بدلاً من مجرد طلب JSON في الموجّه. وبحسب وثائق SGLang (قُرئت في 23 ديسمبر 2026) تلتزم المخرجات حينئذٍ بالقيد المحدد، وتنصح الوثائق أيضًا بوصف الصيغة المطلوبة في الموجّه. لم تجرِ PromptQuorum اختبارات؛ وقد تظل الاستجابة المقطوعة عند حدّ max_tokens ناقصة، لذا تحقّق من النتيجة المحلَّلة في شيفرتك.' },
         ],
       },
       vsVllm: {
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: 'استخدم SGLang إذا',
             list: [
               'كنت تنشر نموذجًا لغويًا خلف واجهة برمجة تطبيقات سيستدعيها عدد كبير من المستخدمين أو الخدمات التابعة بشكل متزامن، خاصة مع موجّهات نظام متكررة أو أمثلة قليلة اللقطات أو محادثات متعددة الأدوار',
-              'كان تطبيقك يتطلب مخرجات مضمونة الالتزام بمخطط JSON أو تعبير نمطي — استدعاء دوال، أو عوامل ذكية تستخدم أدوات، أو استخراج بيانات مُهيكلة',
+              'كان تطبيقك يتطلب مخرجات مقيّدة بمخطط JSON أو تعبير نمطي — استدعاء دوال، أو عوامل ذكية تستخدم أدوات، أو استخراج بيانات مُهيكلة (تصف وثائق SGLang كليهما، قُرئت في 23 ديسمبر 2026)',
               'أردت كتابة برامج نماذج لغوية متعددة الخطوات (توليدات متفرعة، استدعاءات فرعية متوازية) باستخدام لغة DSL مضمّنة في Python بدلاً من تنسيق استدعاءات واجهة برمجة تطبيقات منفصلة بنفسك',
               'كان لديك إمكانية الوصول إلى وحدة معالجة رسوميات NVIDIA واحدة أو أكثر (أو نشر مدعوم من AMD/Intel/TPU) وأردت خادم واجهة برمجة تطبيقات متوافق مع OpenAI تستضيفه بنفسك',
               'كنت مرتاحًا مع بيئة Python، والتهيئة عبر سطر الأوامر، وإعداد وحدة معالجة الرسوميات/CUDA',
@@ -2543,14 +2543,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما هو SGLang؟', a: 'SGLang هو إطار عمل مجاني، مرخّص بموجب Apache 2.0، لخدمة النماذج اللغوية الكبيرة ونماذج الرؤية واللغة، نشأ من أبحاث مرتبطة بجامعة كاليفورنيا في بيركلي وستانفورد ومنظمة LMSYS التي تدير Chatbot Arena. يُعرف بشكل أساسي بـRadixAttention، وهي تقنية لإعادة استخدام ذاكرة KV تلقائيًا عبر الطلبات التي تتشارك بادئة مشتركة.' },
           { q: 'هل SGLang مجاني؟', a: 'نعم. SGLang برنامج مجاني ومفتوح المصدر صادر بموجب رخصة Apache 2.0، دون الحاجة لاشتراك أو حساب لتشغيله بنفسك.' },
           { q: 'ما هو RadixAttention؟', a: 'RadixAttention هي تقنية SGLang لتخزين ذاكرة KV الخاصة بالانتباه للطلبات المكتملة والجارية في شجرة راديكس، بحيث يمكن للطلبات الجديدة التي تتشارك بادئة تسلسل رموز — موجّه نظام، أو أمثلة قليلة اللقطات، أو أدوار محادثة سابقة — إعادة استخدام الذاكرة المؤقتة المطابقة تلقائيًا بدلاً من إعادة حسابها.' },
-          { q: 'هل يضمن SGLang مخرجات JSON صالحة؟', a: 'عندما يتضمن الطلب مخطط JSON في معلمات المخرجات المُهيكلة لـSGLang، يخفي المحرك في كل خطوة فك ترميز الرموز التي قد تنتهك المخطط، وهو ما صُمم لجعل المخرجات متوافقة مع المخطط بحكم البنية بدلاً من التحقق اللاحق. مجرد طلب JSON في نص الموجّه دون استخدام هذه المعلمات لا يوفر هذا الضمان.' },
+          { q: 'ماذا تذكر وثائق SGLang عن مخرجات JSON الصالحة؟', a: 'بحسب وثائق SGLang (قُرئت في 23 ديسمبر 2026)، عندما يتضمن الطلب مخطط JSON أو تعبيرًا نمطيًا أو قواعد EBNF تلتزم المخرجات بهذا القيد؛ ويخفي المحرك في كل خطوة فك ترميز الرموز التي قد تنتهك المخطط. هذا ما يقوله المشروع نفسه، ولم تجرِ PromptQuorum اختبارات. عمليًا، قد يعتمد اكتمال الاستجابة وصلاحيتها على المخطط وعلى واجهة القواعد الخلفية (XGrammar هي الافتراضية؛ وتذكر الوثائق لـ Outlines قيود مخطط JSON والتعبيرات النمطية، وتذكر EBNF لـ XGrammar وllguidance) وعلى حدّ max_tokens، لأن التوليد المقطوع عند الحد قد ينتهي في منتصف البنية. طلب JSON في نص الموجّه فقط لا يطبّق القيد؛ تحقّق من النتيجة المحلَّلة في شيفرتك.' },
           { q: 'هل يحتاج SGLang إلى وحدة معالجة رسوميات؟', a: 'نعم، لأي حِمل عمل حقيقي — الهدف الأساسي والأفضل دعمًا لـSGLang هو وحدات معالجة الرسوميات NVIDIA. يوثّق المشروع محركات خلفية من AMD وIntel ومسرّعات أخرى، لكنها ليست مسار النشر الأساسي، ولا يوجد دعم من الدرجة الأولى لـApple Silicon.' },
           { q: 'ما صيغ التكميم التي يدعمها SGLang؟', a: 'يدعم SGLang عدة صيغ منها FP8، وFP4 على العتاد الأحدث، وAWQ، وGPTQ، وINT4، مع نشر العديد من النماذج المُكمَّمة مسبقًا بهذه الصيغ على Hugging Face.' },
           { q: 'هل SGLang أفضل من vLLM؟', a: 'لا تُعد اختبارات الأداء الخاصة بأي من المشروعين حكمًا محايدًا في هذا الشأن — فكلاهما ينشر نتائج تخدم مصلحته. يبرز SGLang إعادة استخدام الذاكرة المؤقتة القائمة على البادئات في RadixAttention والمخرجات المُهيكلة على مستوى المحرك كميزاته الرئيسية؛ بينما يبرز vLLM كفاءة ذاكرة PagedAttention. يعتمد الأنسب على نمط تشارك البادئات في حِمل عملك وما إذا كانت المخرجات المُهيكلة متطلبًا صارمًا — راجع جدول المقارنة أعلاه.' },
           { q: 'هل لدى SGLang واجهة برمجة تطبيقات متوافقة مع OpenAI؟', a: 'نعم. يؤدي تشغيل `python -m sglang.launch_server` إلى تشغيل خادم ينفّذ بروتوكول واجهة برمجة تطبيقات OpenAI، بحيث يمكن للعديد من التطبيقات المبنية لواجهة برمجة تطبيقات OpenAI الإشارة إلى نسخة SGLang مستضافة ذاتيًا بمجرد تغيير عنوان URL الأساسي واسم النموذج.' },
           { q: 'ما الغرض من لغة الواجهة الأمامية DSL في SGLang؟', a: 'هي مجموعة من العناصر البدائية في Python — بما في ذلك `sgl.gen` و`sgl.select` و`sgl.fork` — لكتابة برامج نماذج لغوية متعددة الخطوات، مثل التفرّع إلى عدة توليدات فرعية متوازية ودمج النتائج، كشيفرة Python عادية بدلاً من تنسيق استدعاءات واجهة برمجة تطبيقات منفصلة يدويًا.' },
-          { q: 'من أنشأ SGLang، وما هي RadixArk؟', a: 'نشأت SGLang من أبحاث تربط بين جامعة كاليفورنيا في بيركلي وستانفورد ومنظمة LMSYS التي تقف وراء Chatbot Arena. في عام 2026، أسّس المشاركان في إنشاء SGLang، Ying Sheng وBanghua Zhu، شركة RadixArk الناشئة للبنية التحتية للذكاء الاصطناعي، والتي جمعت 100 مليون دولار في جولة تمويل أولية بقيادة Accel لتسويق خدمات حول SGLang مع الاستمرار في تطويره مفتوح المصدر — ويبقى الإطار الأساسي مرخصًا بموجب Apache 2.0 ومجانًا.' },
-          { q: "ما أحدث إصدار من SGLang؟", a: "أحدث إصدار من SGLang على GitHub هو 1.0.0، نُشر في 4 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
+          { q: 'من أنشأ SGLang، وما هي RadixArk؟', a: 'نشأت SGLang من أبحاث تربط بين جامعة كاليفورنيا في بيركلي وستانفورد ومنظمة LMSYS التي تقف وراء Chatbot Arena. وبحسب إعلان إطلاق RadixArk كما نشره [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/) (قُرئ في 23 ديسمبر 2026)، أسّس Ying Sheng وBanghua Zhu شركة RadixArk للبنية التحتية للذكاء الاصطناعي، وتقول الشركة إنها جمعت 100 مليون دولار في جولة تمويل أولية بقيادة Accel، وتذكر إطار Miles مفتوح المصدر. لم تتحقق PromptQuorum من هذا المبلغ بشكل مستقل. أما مستودع SGLang نفسه فمرخّص بموجب Apache 2.0 على GitHub.' },
+          { q: "ما أحدث إصدار من SGLang؟", a: "أحدث إصدار من SGLang على GitHub هو 1.0.1، نُشر في 22 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) (قُرئ في 23 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
       },
       sources: {
@@ -2585,14 +2585,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-06',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-23',
     educationalLevel: 'Intermediate',
     audience: '구조화된 출력이나 에이전트형 LLM 파이프라인을 구축하는 플랫폼 엔지니어, ML 인프라 팀, 개발자 대상 — 원클릭 데스크톱 앱을 비교하는 개인 사용자 대상이 아님',
     primaryTerm: 'SGLang',
-    title: 'SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)',
-    seoTitle: 'SGLang 완벽 해설: RadixAttention과 구조화 LLM 서빙 (2026)',
+    title: 'SGLang 해설: RadixAttention과 구조화 출력',
+    seoTitle: 'SGLang 해설: RadixAttention과 구조화 출력',
     intro: 'SGLang은 대규모 언어 모델과 비전-언어 모델을 위한 무료, Apache 2.0 라이선스 서빙 프레임워크로, [UC 버클리](https://github.com/sgl-project/sglang), 스탠퍼드, 그리고 Chatbot Arena를 운영하는 LMSYS 조직과 관련된 연구에서 시작되었다. 가장 대표적인 기술적 기여는 RadixAttention으로, 반복되는 시스템 프롬프트나 퓨샷 예시, 여러 턴의 대화처럼 공통 접두사를 공유하는 여러 생성 호출 간에 KV 캐시를 자동으로 세밀하게 재사용하는 기술이다. SGLang은 이 백엔드에 여러 호출로 이루어진 LLM 프로그램을 작성하기 위한 파이썬 임베디드 프런트엔드 언어와, 디코딩 중에 강제되는 엔진 수준의 구조화된 출력(JSON 스키마와 정규식 제약) 지원을 결합함으로써, 순수 처리량뿐 아니라 구조화된 생성과 에이전트형 워크로드에도 초점을 맞춘 엔진으로 자리매김한다.',
-    metaDescription: 'SGLang은 RadixAttention 기반 KV 캐시 재사용과 엔진 수준 구조화된 출력을 중심으로 만들어진 무료, Apache 2.0 라이선스 서빙 프레임워크입니다. 무엇인지, vLLM과 어떻게 비교되는지, 실행 방법을 알아봅니다.',
+    metaDescription: 'SGLang은 RadixAttention 기반 KV 캐시 재사용과 구조화된 출력을 중심으로 한 무료 Apache 2.0 서빙 프레임워크입니다. 개념, vLLM 비교, 실행 방법을 알아봅니다.',
     readTime: '13분 소요',
     targetKeywords: [
       'SGLang 해설',
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '여러 호출 LLM 프로그램 작성을 위한 파이썬 임베디드 프런트엔드 DSL(`sgl.gen`, `sgl.select`)',
           '`python -m sglang.launch_server`를 통한 내장 OpenAI 호환 서버; NVIDIA GPU가 주력이자 가장 잘 지원되는 하드웨어 대상',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2640,7 +2640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'SGLang은 UC 버클리, 스탠퍼드, LMSYS와 관련된 연구에서 시작된, LLM과 비전-언어 모델을 위한 무료, Apache 2.0 라이선스 서빙 프레임워크로, RadixAttention을 통해 공통 접두사를 공유하는 요청 간 KV 캐시 상태를 자동으로 재사용하고 디코딩 루프 내에서 구조화된 출력을 강제한다.' },
-          { type: 'plain-terms', text: 'SGLang은 데스크톱 채팅 앱이 아니라, 두 가지를 동시에 해내도록 만들어진 서버 소프트웨어다. 시스템 프롬프트나 대화 이력을 반복하는 경우를 포함해 많은 동시 요청을 효율적으로 처리하는 것, 그리고 모델의 출력이 지정한 JSON 스키마나 패턴에 실제로 일치하도록 보장하는 것이다.' },
+          { type: 'plain-terms', text: 'SGLang은 데스크톱 채팅 앱이 아니라, 두 가지를 동시에 해내도록 만들어진 서버 소프트웨어다. 시스템 프롬프트나 대화 이력을 반복하는 경우를 포함해 많은 동시 요청을 효율적으로 처리하는 것, 그리고 모델의 출력을 지정한 JSON 스키마, 정규식 또는 문법으로 제약하는 것이다. SGLang 문서(2026년 12월 23일에 읽음)에 따르면 출력은 그 제약을 따른다.' },
         ],
         items: [
           '무료·오픈소스로 Apache 2.0 라이선스이며, [UC 버클리](https://github.com/sgl-project/sglang), 스탠퍼드, LMSYS와 관련된 연구에서 탄생',
@@ -2659,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-sglang',
         title: 'SGLang이란 무엇인가',
-        content: 'SGLang은 대규모 언어 모델과 비전-언어 모델을 위한 무료, Apache 2.0 라이선스 서빙 프레임워크다. [UC 버클리](https://github.com/sgl-project/sglang), 스탠퍼드, 그리고 Chatbot Arena를 운영하는 바로 그 커뮤니티인 LMSYS 조직과 관련된 연구에서 시작되었으며, 현재는 GitHub 조직 `sgl-project` 아래에서 개발되고 있다. 로컬에서 모델과 대화하는 단일 사용자를 위해 주로 만들어진 도구와 달리, SGLang은 서로 겹치는 두 가지 문제를 겨냥한다. 많은 동시 요청을 효율적으로 처리하는 것, 그리고 모델의 출력이 JSON과 같은 구조화된 형식을 따르도록 보장하는 것으로, 이는 함수 호출, 에이전트 파이프라인, 기타 기계가 소비하는 출력에 중요하다.',
+        content: 'SGLang은 대규모 언어 모델과 비전-언어 모델을 위한 무료, Apache 2.0 라이선스 서빙 프레임워크다. [UC 버클리](https://github.com/sgl-project/sglang), 스탠퍼드, 그리고 Chatbot Arena를 운영하는 바로 그 커뮤니티인 LMSYS 조직과 관련된 연구에서 시작되었으며, 현재는 GitHub 조직 `sgl-project` 아래에서 개발되고 있다. 로컬에서 모델과 대화하는 단일 사용자를 위해 주로 만들어진 도구와 달리, SGLang은 서로 겹치는 두 가지 문제를 겨냥한다. 많은 동시 요청을 효율적으로 처리하는 것, 그리고 모델의 출력을 JSON과 같은 구조화된 형식으로 제약하는 것으로, 이는 함수 호출, 에이전트 파이프라인, 기타 기계가 소비하는 출력에 중요하다. SGLang 문서(2026년 12월 23일에 읽음)에 따르면 JSON 스키마, 정규식 또는 EBNF 문법으로 제약한 출력은 그 제약을 따른다. PromptQuorum은 자체 테스트를 하지 않았다. 특정 스키마의 결과는 문법 백엔드(문서는 XGrammar, Outlines, llguidance를 나열하며 지원 범위가 다르다)와 max_tokens 한도에 좌우될 수 있으므로, 파싱된 결과는 직접 작성한 코드에서 검증해야 한다.',
         items: [
           '[UC 버클리](https://github.com/sgl-project/sglang), 스탠퍼드, LMSYS와 관련된 연구에서 탄생했으며, 현재는 오픈소스 조직 `sgl-project` 아래에서 개발됨',
           'Apache 2.0 라이선스: 소스 코드는 라이선스 조건에 따라 사용, 수정, 재배포를 위해 공개되어 있음',
@@ -2755,7 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         faqs: [
           { q: 'SGLang을 실행하려면 GPU가 필요한가?', a: '테스트 이상의 용도라면 필요하다 — SGLang의 주력이자 가장 잘 지원되는 대상은 NVIDIA GPU다. 프로젝트는 다른 가속기 백엔드도 문서화하고 있지만, 이들은 주요 배포 경로가 아니다.' },
-          { q: 'SGLang에서 보장된 JSON 출력을 얻을 수 있는가?', a: '가능하다 — 요청의 구조화된 출력 파라미터에 JSON 스키마를 전달하면, SGLang은 프롬프트에서 단순히 모델에 JSON 생성을 요청하는 대신 스키마를 위반할 토큰을 마스킹함으로써 디코딩 중에 이를 강제한다.' },
+          { q: 'SGLang은 출력에 JSON 스키마를 강제할 수 있는가?', a: '가능하다 — SGLang은 출력을 JSON 스키마로 제약할 수 있다. 요청의 구조화된 출력 파라미터에 스키마를 전달하면, 서버는 프롬프트에서 단순히 JSON을 요청하는 대신 디코딩 중에 스키마를 위반할 토큰을 마스킹한다. SGLang 문서(2026년 12월 23일에 읽음)에 따르면 출력은 이후 주어진 제약을 따르며, 문서는 원하는 형식을 프롬프트에도 설명하라고 권한다. PromptQuorum은 테스트를 하지 않았다. max_tokens 한도에서 잘린 응답은 여전히 불완전할 수 있으므로, 파싱된 결과는 직접 작성한 코드에서 검증해야 한다.' },
         ],
       },
       vsVllm: {
@@ -2795,7 +2795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             title: '다음의 경우 SGLang을 사용하라',
             list: [
               '많은 사용자나 다운스트림 서비스가 동시에 호출할 API 뒤에 LLM을 배포하는 경우, 특히 반복되는 시스템 프롬프트, 퓨샷 예시, 여러 턴의 대화가 있는 경우',
-              '애플리케이션이 JSON 스키마나 정규식을 확실히 준수하는 출력을 요구하는 경우 — 함수 호출, 도구를 사용하는 에이전트, 구조화된 데이터 추출 등',
+              '애플리케이션이 JSON 스키마나 정규식으로 제약된 출력을 요구하는 경우 — 함수 호출, 도구를 사용하는 에이전트, 구조화된 데이터 추출 등(SGLang 문서는 둘 다 설명, 2026년 12월 23일에 읽음)',
               '개별 API 호출을 직접 오케스트레이션하는 대신 파이썬 임베디드 DSL을 사용해 여러 단계 LLM 프로그램(분기하는 생성, 병렬 하위 호출)을 작성하고 싶은 경우',
               '하나 이상의 NVIDIA GPU(또는 지원되는 AMD/Intel/TPU 배포)에 접근할 수 있고 자체 호스팅 OpenAI 호환 API 서버를 원하는 경우',
               '파이썬 환경, 커맨드라인 설정, GPU/CUDA 구성에 익숙한 경우',
@@ -2865,14 +2865,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'SGLang이란 무엇인가?', a: 'SGLang은 UC 버클리, 스탠퍼드, Chatbot Arena를 운영하는 LMSYS 조직과 관련된 연구에서 시작된, 대규모 언어 모델과 비전-언어 모델을 위한 무료, Apache 2.0 라이선스 서빙 프레임워크다. 공통 접두사를 공유하는 요청 간에 KV 캐시를 자동으로 재사용하는 기술인 RadixAttention으로 가장 잘 알려져 있다.' },
           { q: 'SGLang은 무료인가?', a: '그렇다. SGLang은 Apache 2.0 라이선스로 배포되는 무료 오픈소스 소프트웨어로, 직접 실행하는 데 구독이나 계정이 필요하지 않다.' },
           { q: 'RadixAttention이란 무엇인가?', a: 'RadixAttention은 완료되거나 진행 중인 요청의 어텐션 KV 캐시를 radix 트리에 저장하는 SGLang의 기술로, 시스템 프롬프트, 퓨샷 예시, 이전 대화 턴 등 토큰 시퀀스 접두사를 공유하는 새로운 요청이 재계산 대신 일치하는 캐시를 자동으로 재사용할 수 있게 한다.' },
-          { q: 'SGLang은 유효한 JSON 출력을 보장하는가?', a: '요청에 SGLang의 구조화된 출력 파라미터로 JSON 스키마가 포함되면, 엔진은 각 디코딩 단계마다 스키마를 위반할 토큰을 마스킹하며, 이는 사후 검증이 아니라 구조적으로 출력이 스키마를 준수하도록 설계된 것이다. 이러한 파라미터를 사용하지 않고 프롬프트 텍스트에서 단순히 JSON을 요청하는 것만으로는 이 보장을 얻을 수 없다.' },
+          { q: 'SGLang 문서는 유효한 JSON 출력에 대해 무엇이라고 하는가?', a: 'SGLang 문서(2026년 12월 23일에 읽음)에 따르면 요청에 JSON 스키마, 정규식 또는 EBNF 문법이 포함되면 출력은 그 제약을 따르며, 엔진은 각 디코딩 단계마다 스키마를 위반할 토큰을 마스킹한다. 이는 프로젝트 자체의 설명이며 PromptQuorum은 테스트를 하지 않았다. 실제로는 응답이 완전하고 유효한지는 스키마, 문법 백엔드(기본값은 XGrammar이며, 문서는 Outlines에 대해 JSON 스키마와 정규식 제약을, XGrammar와 llguidance에 대해 EBNF를 명시한다), max_tokens 한도에 좌우될 수 있다. 한도에서 잘린 생성은 구조 중간에서 끝날 수 있기 때문이다. 프롬프트 텍스트에서 JSON만 요청하는 것으로는 제약이 적용되지 않으므로, 파싱된 결과는 직접 작성한 코드에서 검증해야 한다.' },
           { q: 'SGLang에는 GPU가 필요한가?', a: '실제 워크로드라면 필요하다 — SGLang의 주력이자 가장 잘 지원되는 대상은 NVIDIA GPU다. 프로젝트는 AMD, Intel 및 기타 가속기 백엔드도 문서화하고 있지만 이들은 주요 배포 경로가 아니며, 일급 Apple Silicon 지원도 없다.' },
           { q: 'SGLang은 어떤 양자화 포맷을 지원하는가?', a: 'SGLang은 FP8, 최신 하드웨어용 FP4, AWQ, GPTQ, INT4를 포함한 여러 포맷을 지원하며, 이러한 포맷의 사전 양자화된 모델 다수가 Hugging Face에 공개되어 있다.' },
           { q: 'SGLang이 vLLM보다 나은가?', a: '두 프로젝트 어느 쪽의 자체 벤치마크도 이에 대한 중립적인 판정이 될 수 없다 — 둘 다 자사에 유리한 결과를 발표한다. SGLang은 RadixAttention의 접두사 기반 캐시 재사용과 엔진 수준 구조화된 출력을 대표 기능으로 강조하고, vLLM은 PagedAttention의 메모리 효율성을 강조한다. 어느 쪽이 더 적합한지는 워크로드의 접두사 공유 패턴과 구조화된 출력이 엄격한 요구사항인지에 달려 있다 — 위 비교표를 참조하라.' },
           { q: 'SGLang에는 OpenAI 호환 API가 있는가?', a: '있다. `python -m sglang.launch_server`를 실행하면 OpenAI API 프로토콜을 구현한 서버가 시작되며, OpenAI API용으로 만들어진 많은 애플리케이션이 베이스 URL과 모델명만 바꿔서 자체 호스팅된 SGLang 인스턴스를 가리킬 수 있다.' },
           { q: 'SGLang의 프런트엔드 DSL은 무엇에 쓰이는가?', a: '여러 병렬 하위 생성으로 분기하고 결과를 병합하는 것과 같은 여러 단계 LLM 프로그램을, 개별 API 호출을 수동으로 오케스트레이션하는 대신 일반 파이썬 코드로 작성하기 위한 `sgl.gen`, `sgl.select`, `sgl.fork` 등을 포함한 일련의 파이썬 프리미티브다.' },
-          { q: 'SGLang은 누가 만들었으며, RadixArk는 무엇인가?', a: 'SGLang은 UC버클리, 스탠퍼드, 그리고 Chatbot Arena를 운영하는 LMSYS 조직을 잋는 연구에서 시작되었습니다. 2026년 SGLang 공동 개발자인 Ying Sheng과 Banghua Zhu가 AI 인프라 스타트업 RadixArk를 설립했으며, Accel 주도로 시드 자금 1억 달러를 유치해 SGLang 관련 서비스를 상용화하면서도 오픈소스 개발을 계속하고 있습니다 — 핵심 프레임워크는 여전히 Apache 2.0 라이선스의 무료 소프트웨어입니다.' },
-          { q: "SGLang의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/sgl-project/sglang/releases/tag/v1.0.0)에 따르면 GitHub의 SGLang 최신 릴리스는 2026년 12월 4일에 공개된 1.0.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
+          { q: 'SGLang은 누가 만들었으며, RadixArk는 무엇인가?', a: 'SGLang은 UC 버클리, 스탠퍼드, 그리고 Chatbot Arena를 운영하는 LMSYS 조직을 잇는 연구에서 시작되었습니다. [The AI Insider](https://theaiinsider.tech/2026/05/06/radixark-launches-with-100m-in-seed-funding-led-by-accel-to-grow-sglang-and-democratize-frontier-ai-infrastructure/)가 게재한 RadixArk 출범 발표(2026년 12월 23일에 읽음)에 따르면 Ying Sheng과 Banghua Zhu가 AI 인프라 기업 RadixArk를 설립했으며, 이 회사는 Accel 주도로 시드 자금 1억 달러를 유치했다고 밝히고 오픈소스 Miles 프레임워크를 언급합니다. PromptQuorum은 이 금액을 독립적으로 확인하지 않았습니다. SGLang 저장소 자체는 GitHub에서 Apache 2.0 라이선스입니다.' },
+          { q: "SGLang의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/sgl-project/sglang/releases/tag/v1.0.1)에 따르면 GitHub의 SGLang 최신 릴리스는 2026년 12월 22일에 공개된 1.0.1입니다(2026년 12월 23일에 읽음). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
       },
       sources: {

@@ -1372,8 +1372,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Test de Whisper Notes](/fr/power-local-llm/whisper-notes-review) — reconnaissance vocale hors ligne pour iPhone, iPad et Mac.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — transcription locale avec Whisper et Parakeet sur Mac.',
-          '[Test de Meetily](/fr/power-local-llm/meetily-review) — notes de réunion open source avec modèles locaux.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — transcription locale avec Whisper et Parakeet sur Mac.',
+          '[Avis sur Meetily](/fr/power-local-llm/meetily-review) — notes de réunion open source avec modèles locaux.',
           '[Test de Castmates](/fr/power-local-llm/castmates-review) — une application de chat de personnages hors ligne pour iPhone, du même vendeur App Store.',
           '[Avis sur Pajdo](/fr/power-local-llm/pajdo-review) — un compagnon Apple Santé du même développeur, dont les questions sont traitées sur l\'iPhone.',
           '[Comparatif des outils voix et audio](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient ce test.',
@@ -2712,8 +2712,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Whisper Notes 评测](/zh/power-local-llm/whisper-notes-review) — 适用于 iPhone、iPad 和 Mac 的离线语音转文字。',
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — 在 Mac 上进行本地 Whisper 和 Parakeet 转录。',
-          '[Meetily 评测](/zh/power-local-llm/meetily-review) — 使用本地模型的开源会议笔记。',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — 在 Mac 上进行本地 Whisper 和 Parakeet 转录。',
+          '[Meetily 点评](/zh/power-local-llm/meetily-review) — 使用本地模型的开源会议笔记。',
           '[Castmates 评测](/zh/power-local-llm/castmates-review) — 来自同一 App Store 销售者的 iPhone 离线角色聊天应用。',
           '[Pajdo 评测](/zh/power-local-llm/pajdo-review) — 同一开发者推出的 Apple 健康助手，问题在 iPhone 上回答。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本评测所属类别的对比文章。',

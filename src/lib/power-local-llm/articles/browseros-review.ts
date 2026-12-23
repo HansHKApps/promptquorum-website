@@ -1793,7 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de LastBrowser](/fr/power-local-llm/lastbrowser-review) — un navigateur IA pour Windows avec barre latérale Sidekick pouvant utiliser Ollama.",
           "[Test de Page Assist](/fr/local-llms/page-assist-review) — une barre latérale sous forme d'extension de navigateur qui fonctionne avec Ollama.",
           "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.",
-          "[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension gratuite et open source pour Chrome et Edge dont l'agent clique et saisit du texte dans votre propre navigateur, avec un modèle cloud ou un modèle local Ollama ou LM Studio."
+          "[Avis sur Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension gratuite et open source pour Chrome et Edge dont l'agent clique et saisit du texte dans votre propre navigateur, avec un modèle cloud ou un modèle local Ollama ou LM Studio."
         ]
       }
     }
@@ -2649,7 +2649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do LastBrowser](/pt/power-local-llm/lastbrowser-review) — um navegador de IA para Windows com barra lateral Sidekick que pode usar o Ollama.",
           "[Análise do Page Assist](/pt/local-llms/page-assist-review) — uma barra lateral em forma de extensão de navegador que funciona com o Ollama.",
           "[Diretório de software de LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local.",
-          "[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão gratuita e de código aberto para Chrome e Edge cujo agente clica e digita no seu próprio navegador, com um modelo na nuvem ou um modelo local do Ollama ou do LM Studio."
+          "[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão gratuita e de código aberto para Chrome e Edge cujo agente clica e digita no seu próprio navegador, com um modelo na nuvem ou um modelo local do Ollama ou do LM Studio."
         ]
       }
     }
@@ -3505,7 +3505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[LastBrowser 评测](/zh/power-local-llm/lastbrowser-review) — 带有可使用 Ollama 的 Sidekick 侧边栏的 Windows AI 浏览器。",
           "[Page Assist 评测](/zh/local-llms/page-assist-review) — 可搭配 Ollama 使用的浏览器扩展侧边栏。",
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。",
-          "[Nanobrowser评测](/zh/power-local-llm/nanobrowser-review) — 适用于 Chrome 和 Edge 的免费开源扩展，其智能体在您自己的浏览器中点击和输入，可搭配云端模型或本地 Ollama、LM Studio 模型。"
+          "[Nanobrowser点评](/zh/power-local-llm/nanobrowser-review) — 适用于 Chrome 和 Edge 的免费开源扩展，其智能体在您自己的浏览器中点击和输入，可搭配云端模型或本地 Ollama、LM Studio 模型。"
         ]
       }
     }
