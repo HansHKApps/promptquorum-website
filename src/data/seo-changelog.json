@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -133746,6 +133746,73 @@
       "impressions": 446,
       "clicks": 2,
       "ctr": 0.004484304932735426,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f52ba006-bdea-4f6b-9ab2-30b3872d384c",
+    "slug": "power-local-llm/sokuji-review",
+    "date": "2026-12-23T14:08:20.406Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Sokuji is an open-source live speech translation app for bilingual meetings, with cloud providers or on-device models. What is confirmed and what is not.",
+        "new": "Sokuji is an open-source live speech translation app for bilingual meetings, using cloud AI or on-device models. What the maker says, what is unverified."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Sokuji ist eine quelloffene App für Live-Sprachübersetzung in zweisprachigen Meetings, per Cloud oder auf dem Gerät. Was belegt ist und was nicht.",
+        "new": "Sokuji: quelloffene App für Live-Sprachübersetzung in zweisprachigen Meetings, per Cloud oder auf dem Gerät. Was der Hersteller sagt, was offen ist."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Sokuji, application open source de traduction vocale en direct pour réunions bilingues, avec cloud ou modèles sur l’appareil. Ce qui est confirmé.",
+        "new": "Sokuji : appli open source de traduction vocale en direct pour réunions bilingues, cloud ou sur l’appareil. Ce que dit l’éditeur, ce qui reste ouvert."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Sokuji es una app de código abierto de traducción de voz en directo para reuniones bilingües, en la nube o en el dispositivo. Qué está confirmado.",
+        "new": "Sokuji: app de código abierto de traducción de voz en directo para reuniones bilingües, en la nube o en el dispositivo. Lo que dice el desarrollador."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Sokuji é um app de código aberto de tradução de voz ao vivo para reuniões bilíngues, na nuvem ou no dispositivo. O que está confirmado.",
+        "new": "Sokuji: app de código aberto de tradução de fala ao vivo em reuniões bilíngues, na nuvem ou no dispositivo. O que o desenvolvedor diz e o que falta."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Sokujiはバイリンガル会議向けのオープンソースのリアルタイム音声翻訳アプリで、クラウドまたはオンデバイスモデルで動きます。確認できたことと未確認の点をまとめました。",
+        "new": "Sokujiはバイリンガル会議向けのオープンソースのリアルタイム音声翻訳アプリで、クラウドまたはオンデバイスモデルで動きます。開発元の説明と未確認の点をまとめました。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Sokuji 是面向双语会议的开源实时语音翻译应用，可用云端服务商或设备端模型。梳理哪些信息已由官方来源确认、哪些尚未核实，并说明隐私与数据流向。",
+        "new": "Sokuji 是面向双语会议的开源实时语音翻译应用，可用云端服务商或设备端模型。梳理开发者的说法、尚未核实的内容，并说明安装方式、隐私与数据流向。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Sokuji는 이중 언어 회의를 위한 오픈소스 실시간 음성 번역 앱으로, 클라우드 또는 기기 내 모델을 지원합니다. 확인된 내용과 미확인 내용을 정리했습니다.",
+        "new": "Sokuji는 이중 언어 회의를 위한 오픈소스 실시간 음성 번역 앱으로, 클라우드 또는 기기 내 모델을 지원합니다. 개발사의 설명과 미확인 내용을 정리했습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Sokuji تطبيق مفتوح المصدر للترجمة الصوتية الفورية في الاجتماعات ثنائية اللغة، بمزوّدين سحابيين أو نماذج على الجهاز. ما تأكد وما لم يتأكد.",
+        "new": "Sokuji تطبيق مفتوح المصدر للترجمة الصوتية الفورية في الاجتماعات ثنائية اللغة، بمزوّدين سحابيين أو نماذج على الجهاز. ما يقوله المطوّر وما بقي مفتوحًا."
+      }
+    ],
+    "reason": "Full refresh: v0.59.0, mobile apps, privacy policy 21 Nov 2026, GitHub/download/name FAQs for brand queries, platform built-ins comparison, 9 heroes",
+    "queries": [
+      "sokuji",
+      "sokuji app",
+      "kizuna-ai-lab/sokuji",
+      "sokuji github"
+    ],
+    "baseline": {
+      "position": 7.37,
+      "impressions": 591,
+      "clicks": 2,
+      "ctr": 0.00338409475465313,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
