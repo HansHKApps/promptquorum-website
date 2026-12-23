@@ -30,7 +30,7 @@ export const app: ToolRecord = {
     web: 'https://askloci.ai/download/',
   },
   installEffort: 'installer',
-  installEvidence: 'askloci.ai (read 2026-10-23, re-read 2026-11-08): App Store listing (iOS 18+), Google Play app.lociai.loci, direct Mac download (/api/mac-download) and Mac App Store listing id6768186318 (v2.0.0, macOS 26.2+, free), Windows x64/ARM64 installer marked beta (askloci.ai/windows)',
+  installEvidence: 'askloci.ai (read 2026-10-23, re-read 2026-12-23): App Store listing (iOS 18+), Google Play app.lociai.loci, direct Mac download (/api/mac-download) and Mac App Store listing id6768186318 (v2.1.9, macOS 26.2+, free), Windows x64/ARM64 installer marked beta (askloci.ai/windows)',
   tagline: {
     en: 'Offline AI assistant for iPhone, Android, iPad, Mac and Windows',
     de: 'Offline-KI-Assistent für iPhone, Android, iPad, Mac und Windows',
@@ -45,12 +45,12 @@ export const app: ToolRecord = {
   reviewSlug: 'loci-ai-review-offline-local-ai', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true },
-  lastVerifiedDate: '2026-11-08',
-  lastUpstreamUpdate: '2026-11-25', // Apple iTunes lookup: iOS v1.3.45 and Mac App Store v2.1.9, both 2026-11-25, read 2026-12-12
-  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/loci/id6762100748',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-21', // Google Play listing app.lociai.loci updated 2026-12-21 (iOS v1.3.45 and Mac App Store v2.1.9: 2026-11-25), read 2026-12-23
+  lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=app.lociai.loci',
   pqReview: {
-    date: '2026-11-08',
-    version: '1.3.40',
+    date: '2026-12-23',
+    version: '1.3.45',
     versionSourceUrl: 'https://apps.apple.com/us/app/loci-private-local-ai/id6762100748', // iOS build; Mac/Windows/Android builds publish no version number
   },
   founder: {
