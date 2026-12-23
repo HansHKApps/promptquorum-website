@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -130524,6 +130524,73 @@
       "clicks": 2,
       "ctr": 0.012578616352201259,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "db71ecef-eafa-4e8a-886b-bd72b862b8ce",
+    "slug": "/power-local-llm/humla-review",
+    "date": "2026-12-23T11:33:11.322Z",
+    "fields": [
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Humla: notas de reuniones con IA gratuitas y de código abierto para Mac con Apple Silicon. Graba sin bot y funciona sin conexión; sin probar.",
+        "new": "Reseña de Humla: notas de reuniones con IA gratuitas y de código abierto para Mac Apple Silicon. Graba sin bot y puede funcionar sin conexión; sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Humla : notes de réunion IA open source et gratuites pour Mac",
+        "new": "Avis sur Humla : notes de réunion IA open source et gratuites pour Mac"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Humla : notes de réunion IA open source, Mac",
+        "new": "Avis sur Humla : notes de réunion IA open source, Mac"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Humla : notes de réunion IA gratuites et open source pour Mac Apple Silicon. Enregistre sans robot, hors ligne avec Whisper et Ollama ; non testé.",
+        "new": "Avis sur Humla : notes de réunion IA gratuites et open source pour Mac Apple Silicon. Enregistre sans robot, peut tourner hors ligne ; non testé."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Humla: notas de reuniões com IA gratuitas e de código aberto para Macs Apple Silicon. Grava sem bot e funciona offline; não testado.",
+        "new": "Análise do Humla: notas de reuniões com IA gratuitas e de código aberto para Macs Apple Silicon. Grava sem bot e pode funcionar offline; não testado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Humla: ملاحظات اجتماعات مجانية ومفتوحة المصدر لأجهزة Mac بمعالج Apple Silicon. يسجّل دون بوت ويعمل دون إنترنت مع Whisper وOllama؛ لم يُختبر عمليًا.",
+        "new": "مراجعة Humla: ملاحظات اجتماعات مجانية ومفتوحة المصدر لـ Mac بمعالج Apple Silicon. يسجّل دون بوت ويمكن أن يعمل دون إنترنت؛ لم يُختبر عمليًا."
+      },
+      {
+        "field": "zh.title",
+        "old": "Humla 评测：适用于 Mac 的免费开源 AI 会议笔记",
+        "new": "Humla 点评：适用于 Mac 的免费开源 AI 会议笔记"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Humla 评测：Mac 版免费开源 AI 会议笔记应用",
+        "new": "Humla 点评：Mac 版免费开源 AI 会议笔记应用"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Humla 评测：适用于 Apple Silicon Mac 的免费开源 AI 会议笔记。无需机器人即可录音，可用 Whisper 和 Ollama 离线运行；未经实测。",
+        "new": "Humla 点评：适用于 Apple Silicon Mac 的免费开源 AI 会议笔记。无需机器人即可录音，可用 Whisper 和 Ollama 离线运行；未经实测。"
+      }
+    ],
+    "reason": "Refresh: version 0.88.0, meeting detection, Parakeet, consent glossary, GitHub FAQ; FR title Test->Avis sur, ZH 评测->点评, ES/PT/AR meta softened offline claim",
+    "queries": [
+      "humla",
+      "humla ai",
+      "humla github",
+      "humla app"
+    ],
+    "baseline": {
+      "position": 10.31,
+      "impressions": 269,
+      "clicks": 4,
+      "ctr": 0.01486988847583643,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
