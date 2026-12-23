@@ -1,7 +1,7 @@
 // Alpaca Review: free, open-source (GPL-3.0) GNOME/GTK4 desktop chat client for Ollama, Linux only.
 // Slug: alpaca-review
 // Facts verified 2026-11-18 against jeffser.com/alpaca, github.com/Jeffser/Alpaca (README + GitHub API),
-// and flathub.org/apps/com.jeffser.Alpaca. Not hands-on tested. No company/HQ found — solo developer
+// and flathub.org/apps/com.jeffser.Alpaca. Not hands-on tested. No company/HQ found — mainly one maintainer
 // "Jeffser"; no privacy policy or imprint exists anywhere checked, so hqCountry stays unset. Stale-project
 // warning is OFF (last upstream update 2026-10-02, 47 days before this check — under the 90-day threshold).
 
@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Install: from Flathub; the project\'s SECURITY.md says only Flatpak is officially supported',
           'Privacy: chats, API keys and tokens are kept unencrypted in a local SQLite3 file, according to SECURITY.md',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -88,8 +88,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Core function: a native GTK4/Libadwaita chat interface that sends requests to a model backend and renders the reply',
           'Instances: the [documentation](https://jeffser.com/alpaca/sections/instances.html) says one instance is active at a time; Ollama (Managed) runs an Ollama that Alpaca detects, or the one from the Flatpak extension, and the documentation calls it the recommended instance',
           'Other Ollama instances: Ollama (External) connects to an Ollama server you run yourself, with Docker suggested in the documentation, and Ollama (Cloud) needs an API key from an Ollama account',
-          'Cloud providers: OpenAI-compatible instances; the documentation marks OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud and Qwen (DashScope) as tested and working, Anthropic, OpenRouter, Fireworks AI, Mistral AI and Llama API as "inconsistent functionality", and the rest as untested',
-          'Developer: a single maintainer who publishes under the name Jeffser on [GitHub](https://github.com/Jeffser); Flathub lists the developer as Jeffry Samuel Eduarte Rojas',
+          'Cloud providers: OpenAI-compatible instances; Alpaca\'s documentation, read on 23 December 2026, marks OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud and Qwen (DashScope) as tested and working, Anthropic, OpenRouter, Fireworks AI, Mistral AI and Llama API as "inconsistent functionality" in Alpaca\'s own integration (not a statement about the providers\' services), and the rest as untested',
+          'Developer: mainly one maintainer who publishes under the name Jeffser on [GitHub](https://github.com/Jeffser) (more than 60 people have contributed); Flathub lists the developer as Jeffry Samuel Eduarte Rojas',
           'Independence: the README and the Flathub listing both state that the project is not affiliated with Ollama',
         ],
       },
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca Pricing, License, and Privacy',
         content: 'Alpaca is free to use: PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. The project page states that models have no direct internet access and that the app works offline once a model has been downloaded.',
         items: [
-          'License: GPL-3.0. The repository\'s COPYING file is the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later; some third-party articles describe Alpaca as MIT-licensed, and PromptQuorum found MIT in neither source',
+          'License: GPL-3.0. The repository\'s COPYING file is the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later; [FOSS Force\'s article of August 2025](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/) describes Alpaca as MIT-licensed (read on 23 December 2026), while PromptQuorum found MIT in neither the repository\'s COPYING file nor the Flathub listing',
           'Storage: according to [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), user data is kept in an unencrypted SQLite3 (.db) file that holds chat metadata, messages, attachments, API keys, bearer tokens, model metadata and preferences',
           'Telemetry: SECURITY.md states that Alpaca does not upload user data or usage data to the internet',
           'Network traffic: a cloud provider or Ollama\'s cloud receives the messages you send to it, and the web-search tool, the built-in browser and website or YouTube attachments fetch pages from the internet; the browser\'s search engine can be set to Startpage, DuckDuckGo, Google or a custom one',
@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Who Should Use Alpaca?',
-        content: 'Whether Alpaca fits depends on whether you run Linux, want Ollama or cloud models behind a native app, and are comfortable with a one-developer project that has no stated company or privacy policy.',
+        content: 'Whether Alpaca fits depends on whether you run Linux, want Ollama or cloud models behind a native app, and are comfortable with a project led mainly by one developer that has no stated company or privacy policy.',
         subsections: [
           {
             title: 'Use Alpaca if',
@@ -203,9 +203,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Does Alpaca run on Windows or macOS?', a: 'PromptQuorum found no Windows or macOS download on jeffser.com, the GitHub README or Flathub on 23 December 2026. Alpaca is distributed as a Flatpak for aarch64 and x86_64, and the project\'s SECURITY.md says only Flatpak is officially supported.' },
           { q: 'Does Alpaca work on Ubuntu, Fedora and other Linux distributions?', a: 'Alpaca\'s installation guide says it is distributed through Flatpak and Flathub, so a distribution with Flatpak and the Flathub repository enabled can install it. On Ubuntu, Flathub\'s setup guide lists `sudo apt install flatpak`, adding the Flathub repository and a restart; then run `flatpak install flathub com.jeffser.Alpaca`.' },
           { q: 'Do I need to install Ollama separately?', a: 'Not necessarily. The documentation says the Ollama (Managed) instance runs Ollama itself when Alpaca detects an Ollama installation or the Flatpak extension is installed, and calls it the recommended instance. You can instead connect to an Ollama server you run yourself or to Ollama\'s cloud.' },
-          { q: 'Which AI backends work with Alpaca?', a: 'Ollama (managed, external or cloud) is the main one. Other providers are handled as OpenAI-compatible instances; the documentation marks ChatGPT, Gemini, DeepSeek, Groq Cloud and Qwen as tested and working, and several others as untested or inconsistent.' },
+          { q: 'Which AI backends work with Alpaca?', a: 'Ollama (managed, external or cloud) is the main one. Other providers are handled as OpenAI-compatible instances; Alpaca\'s documentation, read on 23 December 2026, marks ChatGPT, Gemini, DeepSeek, Groq Cloud and Qwen as tested and working, and several others as untested or "inconsistent functionality" in Alpaca\'s own integration (not a statement about the providers\' services).' },
           { q: 'Are my chats in Alpaca private and encrypted?', a: 'According to SECURITY.md, chats, attachments, API keys and bearer tokens are stored locally in an unencrypted SQLite3 file, and Alpaca does not upload user or usage data. Messages sent to a cloud provider go to that provider.' },
-          { q: 'Which license does Alpaca use?', a: 'GPL-3.0. The repository\'s COPYING file contains the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later, both read on 23 December 2026. Some third-party articles call Alpaca MIT-licensed; PromptQuorum found no MIT license in either source.' },
+          { q: 'Which license does Alpaca use?', a: 'GPL-3.0. The repository\'s COPYING file contains the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later, both read on 23 December 2026. FOSS Force\'s article of August 2025 describes Alpaca as MIT-licensed (read on 23 December 2026); PromptQuorum found no MIT license in the repository\'s COPYING file or the Flathub listing.' },
           { q: 'Is Alpaca still being updated?', a: 'The latest GitHub release is 9.2.5 from 3 August 2026, and the last push to the repository was on 2 October 2026, both read on 23 December 2026. Six releases appeared between 19 February and 3 August 2026.' },
         ],
       },
@@ -272,7 +272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Installation: über Flathub; laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt',
           'Datenschutz: Chats, API-Schlüssel und Tokens liegen laut SECURITY.md unverschlüsselt in einer lokalen SQLite3-Datei',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -311,8 +311,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kernfunktion: eine native GTK4/Libadwaita-Chat-Oberfläche, die Anfragen an ein Modell-Backend schickt und die Antwort darstellt',
           'Instanzen: Laut [Dokumentation](https://jeffser.com/alpaca/sections/instances.html) ist jeweils eine Instanz aktiv; Ollama (Managed) startet einen von Alpaca erkannten Ollama oder den aus der Flatpak-Erweiterung, und die Dokumentation nennt sie die empfohlene Instanz',
           'Weitere Ollama-Instanzen: Ollama (External) verbindet sich mit einem selbst betriebenen Ollama-Server, wobei die Dokumentation Docker vorschlägt; Ollama (Cloud) braucht einen API-Schlüssel eines Ollama-Kontos',
-          'Cloud-Anbieter: OpenAI-kompatible Instanzen; die Dokumentation markiert OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud und Qwen (DashScope) als getestet und funktionsfähig, Anthropic, OpenRouter, Fireworks AI, Mistral AI und Llama API als „inconsistent functionality“, den Rest als ungetestet',
-          'Entwickler: ein einzelner Maintainer, der unter dem Namen Jeffser auf [GitHub](https://github.com/Jeffser) veröffentlicht; Flathub nennt als Entwickler Jeffry Samuel Eduarte Rojas',
+          'Cloud-Anbieter: OpenAI-kompatible Instanzen; die Dokumentation von Alpaca, gelesen am 23. Dezember 2026, markiert OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud und Qwen (DashScope) als getestet und funktionsfähig, Anthropic, OpenRouter, Fireworks AI, Mistral AI und Llama API als „inconsistent functionality“ in Alpacas eigener Anbindung (keine Aussage über die Dienste der Anbieter), den Rest als ungetestet',
+          'Entwickler: im Wesentlichen ein Maintainer, der unter dem Namen Jeffser auf [GitHub](https://github.com/Jeffser) veröffentlicht (mehr als 60 Personen haben beigetragen); Flathub nennt als Entwickler Jeffry Samuel Eduarte Rojas',
           'Unabhängigkeit: README und Flathub-Eintrag stellen beide klar, dass das Projekt nicht mit Ollama verbunden ist',
         ],
       },
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca: Preise, Lizenz und Datenschutz',
         content: 'Alpaca ist kostenlos nutzbar: PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Die Projektseite gibt an, dass Modelle keinen direkten Internetzugriff haben und die App offline funktioniert, sobald ein Modell heruntergeladen ist.',
         items: [
-          'Lizenz: GPL-3.0. Die Datei COPYING im Repository ist die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later; einige Drittartikel beschreiben Alpaca als MIT-lizenziert, PromptQuorum fand MIT in keiner der beiden Quellen',
+          'Lizenz: GPL-3.0. Die Datei COPYING im Repository ist die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later; der [Artikel von FOSS Force vom August 2025](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/) beschreibt Alpaca als MIT-lizenziert (gelesen am 23. Dezember 2026), PromptQuorum fand MIT aber weder in der COPYING-Datei des Repositorys noch im Flathub-Eintrag',
           'Speicherung: Laut [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) liegen die Nutzerdaten in einer unverschlüsselten SQLite3-Datei (.db), die Chat-Metadaten, Nachrichten, Anhänge, API-Schlüssel, Bearer-Tokens, Modell-Metadaten und Einstellungen enthält',
           'Telemetrie: SECURITY.md gibt an, dass Alpaca keine Nutzer- oder Nutzungsdaten ins Internet hochlädt',
           'Netzwerkverkehr: Ein Cloud-Anbieter oder die Ollama-Cloud erhält die Nachrichten, die Sie dorthin senden, und die Websuche, der eingebaute Browser sowie Webseiten- oder YouTube-Anhänge rufen Seiten aus dem Internet ab; die Suchmaschine des Browsers lässt sich auf Startpage, DuckDuckGo, Google oder eine eigene einstellen',
@@ -383,7 +383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Für wen eignet sich Alpaca?',
-        content: 'Ob Alpaca passt, hängt davon ab, ob Sie Linux nutzen, Ollama- oder Cloud-Modelle hinter einer nativen App wollen und mit einem Ein-Entwickler-Projekt ohne genannte Firma und ohne Datenschutzerklärung leben können.',
+        content: 'Ob Alpaca passt, hängt davon ab, ob Sie Linux nutzen, Ollama- oder Cloud-Modelle hinter einer nativen App wollen und mit einem Projekt, das im Wesentlichen von einer Person entwickelt wird, ohne genannte Firma und ohne Datenschutzerklärung leben können.',
         subsections: [
           {
             title: 'Nutzen Sie Alpaca, wenn',
@@ -426,9 +426,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Läuft Alpaca unter Windows oder macOS?', a: 'PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, in der GitHub-README und auf Flathub keinen Windows- oder macOS-Download. Alpaca wird als Flatpak für aarch64 und x86_64 verteilt, und laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt.' },
           { q: 'Läuft Alpaca unter Ubuntu, Fedora und anderen Linux-Distributionen?', a: 'Laut Installationsanleitung wird Alpaca über Flatpak und Flathub verteilt; eine Distribution mit aktiviertem Flatpak und Flathub-Repository kann es also installieren. Unter Ubuntu nennt die Flathub-Einrichtung `sudo apt install flatpak`, das Hinzufügen des Flathub-Repositorys und einen Neustart; danach `flatpak install flathub com.jeffser.Alpaca` ausführen.' },
           { q: 'Muss ich Ollama separat installieren?', a: 'Nicht unbedingt. Laut Dokumentation startet die Instanz Ollama (Managed) Ollama selbst, wenn Alpaca eine Ollama-Installation erkennt oder die Flatpak-Erweiterung installiert ist, und gilt als empfohlene Instanz. Alternativ verbinden Sie sich mit einem selbst betriebenen Ollama-Server oder mit der Ollama-Cloud.' },
-          { q: 'Welche KI-Backends funktionieren mit Alpaca?', a: 'Ollama (verwaltet, extern oder Cloud) ist das wichtigste. Andere Anbieter laufen als OpenAI-kompatible Instanzen; die Dokumentation markiert ChatGPT, Gemini, DeepSeek, Groq Cloud und Qwen als getestet und funktionsfähig, mehrere andere als ungetestet oder inkonsistent.' },
+          { q: 'Welche KI-Backends funktionieren mit Alpaca?', a: 'Ollama (verwaltet, extern oder Cloud) ist das wichtigste. Andere Anbieter laufen als OpenAI-kompatible Instanzen; die Dokumentation von Alpaca, gelesen am 23. Dezember 2026, markiert ChatGPT, Gemini, DeepSeek, Groq Cloud und Qwen als getestet und funktionsfähig, mehrere andere als ungetestet oder „inconsistent functionality“ in Alpacas eigener Anbindung (keine Aussage über die Dienste der Anbieter).' },
           { q: 'Sind meine Chats in Alpaca privat und verschlüsselt?', a: 'Laut SECURITY.md werden Chats, Anhänge, API-Schlüssel und Bearer-Tokens lokal in einer unverschlüsselten SQLite3-Datei gespeichert, und Alpaca lädt keine Nutzer- oder Nutzungsdaten hoch. Nachrichten an einen Cloud-Anbieter gehen an diesen Anbieter.' },
-          { q: 'Welche Lizenz hat Alpaca?', a: 'GPL-3.0. Die Datei COPYING im Repository enthält die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later, beides gelesen am 23. Dezember 2026. Einige Drittartikel nennen Alpaca MIT-lizenziert; PromptQuorum fand in keiner der beiden Quellen eine MIT-Lizenz.' },
+          { q: 'Welche Lizenz hat Alpaca?', a: 'GPL-3.0. Die Datei COPYING im Repository enthält die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later, beides gelesen am 23. Dezember 2026. Der Artikel von FOSS Force vom August 2025 beschreibt Alpaca als MIT-lizenziert (gelesen am 23. Dezember 2026); PromptQuorum fand in der COPYING-Datei des Repositorys und im Flathub-Eintrag keine MIT-Lizenz.' },
           { q: 'Wird Alpaca noch aktualisiert?', a: 'Die neueste GitHub-Version ist 9.2.5 vom 3. August 2026, der letzte Push ins Repository erfolgte am 2. Oktober 2026, beides gelesen am 23. Dezember 2026. Zwischen dem 19. Februar und dem 3. August 2026 erschienen sechs Versionen.' },
         ],
       },
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Installation : depuis Flathub ; le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge',
           'Confidentialité : discussions, clés d\'API et jetons sont stockés sans chiffrement dans un fichier SQLite3 local, selon SECURITY.md',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -534,8 +534,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Fonction principale : une interface de chat GTK4/Libadwaita native qui envoie les requêtes à un moteur de modèles et affiche la réponse',
           'Instances : d\'après la [documentation](https://jeffser.com/alpaca/sections/instances.html), une seule instance est active à la fois ; Ollama (Managed) lance un Ollama détecté par Alpaca ou celui de l\'extension Flatpak, et la documentation la recommande',
           'Autres instances Ollama : Ollama (External) se connecte à un serveur Ollama que vous gérez vous-même, Docker étant suggéré dans la documentation, et Ollama (Cloud) exige une clé d\'API d\'un compte Ollama',
-          'Fournisseurs cloud : instances compatibles OpenAI ; la documentation indique OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud et Qwen (DashScope) comme testés et fonctionnels, Anthropic, OpenRouter, Fireworks AI, Mistral AI et Llama API comme « inconsistent functionality », et les autres comme non testés',
-          'Développeur : un seul mainteneur qui publie sous le nom Jeffser sur [GitHub](https://github.com/Jeffser) ; Flathub indique Jeffry Samuel Eduarte Rojas comme développeur',
+          'Fournisseurs cloud : instances compatibles OpenAI ; la documentation d\'Alpaca, lue le 23 décembre 2026, indique OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud et Qwen (DashScope) comme testés et fonctionnels, Anthropic, OpenRouter, Fireworks AI, Mistral AI et Llama API comme « inconsistent functionality » dans l\'intégration propre d\'Alpaca (pas une déclaration sur les services des fournisseurs), et les autres comme non testés',
+          'Développeur : un mainteneur principal qui publie sous le nom Jeffser sur [GitHub](https://github.com/Jeffser) (plus de 60 personnes ont contribué) ; Flathub indique Jeffry Samuel Eduarte Rojas comme développeur',
           'Indépendance : le README et la fiche Flathub précisent tous deux que le projet n\'est pas affilié à Ollama',
         ],
       },
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca : prix, licence et confidentialité',
         content: 'Alpaca est gratuit : PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. La page du projet indique que les modèles n\'ont pas d\'accès direct à Internet et que l\'application fonctionne hors ligne une fois un modèle téléchargé.',
         items: [
-          'Licence : GPL-3.0. Le fichier COPYING du dépôt est la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later ; certains articles tiers décrivent Alpaca comme sous licence MIT, et PromptQuorum n\'a trouvé MIT dans aucune des deux sources',
+          'Licence : GPL-3.0. Le fichier COPYING du dépôt est la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later ; l\'[article de FOSS Force d\'août 2025](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/) décrit Alpaca comme sous licence MIT (lu le 23 décembre 2026), alors que PromptQuorum n\'a trouvé MIT ni dans le fichier COPYING du dépôt ni dans la fiche Flathub',
           'Stockage : d\'après [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), les données utilisateur sont conservées dans un fichier SQLite3 (.db) non chiffré qui contient les métadonnées des discussions, les messages, les pièces jointes, les clés d\'API, les jetons d\'accès, les métadonnées des modèles et les préférences',
           'Télémétrie : SECURITY.md indique qu\'Alpaca ne téléverse sur Internet ni données utilisateur ni données d\'usage',
           'Trafic réseau : un fournisseur cloud ou le cloud d\'Ollama reçoit les messages que vous lui envoyez, et l\'outil de recherche web, le navigateur intégré et les pièces jointes de sites web ou YouTube récupèrent des pages sur Internet ; le moteur de recherche du navigateur peut être réglé sur Startpage, DuckDuckGo, Google ou un moteur personnalisé',
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Qui devrait utiliser Alpaca ?',
-        content: 'Alpaca convient ou non selon que vous utilisez Linux, que vous voulez des modèles Ollama ou cloud derrière une application native et que vous acceptez un projet porté par un seul développeur, sans société ni politique de confidentialité indiquées.',
+        content: 'Alpaca convient ou non selon que vous utilisez Linux, que vous voulez des modèles Ollama ou cloud derrière une application native et que vous acceptez un projet porté surtout par un seul développeur, sans société ni politique de confidentialité indiquées.',
         subsections: [
           {
             title: 'Utilisez Alpaca si',
@@ -649,9 +649,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Alpaca fonctionne-t-il sous Windows ou macOS ?', a: 'PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS sur jeffser.com, dans le README GitHub ou sur Flathub le 23 décembre 2026. Alpaca est distribué en Flatpak pour aarch64 et x86_64, et le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge.' },
           { q: 'Alpaca fonctionne-t-il sous Ubuntu, Fedora et d\'autres distributions Linux ?', a: 'Le guide d\'installation d\'Alpaca indique une distribution via Flatpak et Flathub ; une distribution où Flatpak et le dépôt Flathub sont activés peut donc l\'installer. Sous Ubuntu, le guide de Flathub indique `sudo apt install flatpak`, l\'ajout du dépôt Flathub et un redémarrage ; exécutez ensuite `flatpak install flathub com.jeffser.Alpaca`.' },
           { q: 'Dois-je installer Ollama séparément ?', a: 'Pas forcément. D\'après la documentation, l\'instance Ollama (Managed) lance Ollama elle-même quand Alpaca détecte une installation d\'Ollama ou que l\'extension Flatpak est installée, et elle est présentée comme l\'instance recommandée. Vous pouvez aussi vous connecter à un serveur Ollama que vous gérez ou au cloud d\'Ollama.' },
-          { q: 'Quels moteurs d\'IA fonctionnent avec Alpaca ?', a: 'Ollama (géré, externe ou cloud) est le principal. Les autres fournisseurs sont gérés comme des instances compatibles OpenAI ; la documentation indique ChatGPT, Gemini, DeepSeek, Groq Cloud et Qwen comme testés et fonctionnels, et plusieurs autres comme non testés ou incohérents.' },
+          { q: 'Quels moteurs d\'IA fonctionnent avec Alpaca ?', a: 'Ollama (géré, externe ou cloud) est le principal. Les autres fournisseurs sont gérés comme des instances compatibles OpenAI ; la documentation d\'Alpaca, lue le 23 décembre 2026, indique ChatGPT, Gemini, DeepSeek, Groq Cloud et Qwen comme testés et fonctionnels, et plusieurs autres comme non testés ou « inconsistent functionality » dans l\'intégration propre d\'Alpaca (pas une déclaration sur les services des fournisseurs).' },
           { q: 'Mes discussions dans Alpaca sont-elles privées et chiffrées ?', a: 'D\'après SECURITY.md, les discussions, pièces jointes, clés d\'API et jetons d\'accès sont stockés localement dans un fichier SQLite3 non chiffré, et Alpaca ne téléverse ni données utilisateur ni données d\'usage. Les messages envoyés à un fournisseur cloud vont à ce fournisseur.' },
-          { q: 'Quelle licence utilise Alpaca ?', a: 'GPL-3.0. Le fichier COPYING du dépôt contient la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later, tous deux lus le 23 décembre 2026. Certains articles tiers parlent d\'une licence MIT ; PromptQuorum n\'a trouvé de licence MIT dans aucune des deux sources.' },
+          { q: 'Quelle licence utilise Alpaca ?', a: 'GPL-3.0. Le fichier COPYING du dépôt contient la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later, tous deux lus le 23 décembre 2026. L\'article de FOSS Force d\'août 2025 décrit Alpaca comme sous licence MIT (lu le 23 décembre 2026) ; PromptQuorum n\'a trouvé de licence MIT ni dans le fichier COPYING du dépôt ni dans la fiche Flathub.' },
           { q: 'Alpaca est-il toujours mis à jour ?', a: 'La dernière version GitHub est la 9.2.5 du 3 août 2026, et le dernier push dans le dépôt date du 2 octobre 2026, tous deux lus le 23 décembre 2026. Six versions sont sorties entre le 19 février et le 3 août 2026.' },
         ],
       },
@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Instalación: desde Flathub; el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak',
           'Privacidad: los chats, las claves de API y los tokens se guardan sin cifrar en un archivo SQLite3 local, según SECURITY.md',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -757,8 +757,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Función principal: una interfaz de chat nativa GTK4/Libadwaita que envía solicitudes a un motor de modelos y muestra la respuesta',
           'Instancias: según la [documentación](https://jeffser.com/alpaca/sections/instances.html), solo hay una instancia activa a la vez; Ollama (Managed) ejecuta un Ollama que Alpaca detecta o el de la extensión de Flatpak, y la documentación la recomienda',
           'Otras instancias de Ollama: Ollama (External) se conecta a un servidor Ollama que ejecutas tú, con Docker como sugerencia de la documentación, y Ollama (Cloud) requiere una clave de API de una cuenta de Ollama',
-          'Proveedores en la nube: instancias compatibles con OpenAI; la documentación marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud y Qwen (DashScope) como probados y funcionales, Anthropic, OpenRouter, Fireworks AI, Mistral AI y Llama API como «inconsistent functionality», y el resto como sin probar',
-          'Desarrollador: un único mantenedor que publica con el nombre Jeffser en [GitHub](https://github.com/Jeffser); Flathub indica como desarrollador a Jeffry Samuel Eduarte Rojas',
+          'Proveedores en la nube: instancias compatibles con OpenAI; la documentación de Alpaca, leída el 23 de diciembre de 2026, marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud y Qwen (DashScope) como probados y funcionales, Anthropic, OpenRouter, Fireworks AI, Mistral AI y Llama API como «inconsistent functionality» en la integración propia de Alpaca (no una afirmación sobre los servicios de los proveedores), y el resto como sin probar',
+          'Desarrollador: un mantenedor principal que publica con el nombre Jeffser en [GitHub](https://github.com/Jeffser) (han contribuido más de 60 personas); Flathub indica como desarrollador a Jeffry Samuel Eduarte Rojas',
           'Independencia: el README y la ficha de Flathub aclaran que el proyecto no está afiliado a Ollama',
         ],
       },
@@ -818,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca: precio, licencia y privacidad',
         content: 'Alpaca es gratis: PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. La página del proyecto afirma que los modelos no tienen acceso directo a internet y que la app funciona sin conexión una vez descargado un modelo.',
         items: [
-          'Licencia: GPL-3.0. El archivo COPYING del repositorio es la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later; algunos artículos de terceros describen Alpaca como de licencia MIT, y PromptQuorum no encontró MIT en ninguna de las dos fuentes',
+          'Licencia: GPL-3.0. El archivo COPYING del repositorio es la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later; el [artículo de FOSS Force de agosto de 2025](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/) describe Alpaca como de licencia MIT (leído el 23 de diciembre de 2026), mientras que PromptQuorum no encontró MIT ni en el archivo COPYING del repositorio ni en la ficha de Flathub',
           'Almacenamiento: según [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), los datos de usuario se guardan en un archivo SQLite3 (.db) sin cifrar que contiene metadatos de chats, mensajes, adjuntos, claves de API, tokens de acceso, metadatos de modelos y preferencias',
           'Telemetría: SECURITY.md afirma que Alpaca no sube datos de usuario ni de uso a internet',
           'Tráfico de red: un proveedor en la nube o la nube de Ollama recibe los mensajes que le envías, y la herramienta de búsqueda web, el navegador integrado y los adjuntos de sitios web o de YouTube descargan páginas de internet; el buscador del navegador se puede fijar en Startpage, DuckDuckGo, Google o uno personalizado',
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: '¿Quién debería usar Alpaca?',
-        content: 'Que Alpaca encaje depende de si usas Linux, quieres modelos de Ollama o de la nube detrás de una app nativa y te sientes cómodo con un proyecto de un solo desarrollador, sin empresa ni política de privacidad indicadas.',
+        content: 'Que Alpaca encaje depende de si usas Linux, quieres modelos de Ollama o de la nube detrás de una app nativa y te sientes cómodo con un proyecto desarrollado sobre todo por una persona, sin empresa ni política de privacidad indicadas.',
         subsections: [
           {
             title: 'Usa Alpaca si',
@@ -872,9 +872,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Funciona Alpaca en Windows o macOS?', a: 'PromptQuorum no encontró descarga para Windows ni macOS en jeffser.com, el README de GitHub o Flathub el 23 de diciembre de 2026. Alpaca se distribuye como Flatpak para aarch64 y x86_64, y el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak.' },
           { q: '¿Funciona Alpaca en Ubuntu, Fedora y otras distribuciones de Linux?', a: 'La guía de instalación de Alpaca dice que se distribuye mediante Flatpak y Flathub, así que una distribución con Flatpak y el repositorio de Flathub activados puede instalarlo. En Ubuntu, la guía de Flathub indica `sudo apt install flatpak`, añadir el repositorio de Flathub y reiniciar; después ejecuta `flatpak install flathub com.jeffser.Alpaca`.' },
           { q: '¿Tengo que instalar Ollama por separado?', a: 'No necesariamente. Según la documentación, la instancia Ollama (Managed) ejecuta Ollama por sí misma cuando Alpaca detecta una instalación de Ollama o la extensión de Flatpak está instalada, y la presenta como la instancia recomendada. También puedes conectarte a un servidor Ollama que ejecutes tú o a la nube de Ollama.' },
-          { q: '¿Qué motores de IA funcionan con Alpaca?', a: 'Ollama (gestionado, externo o en la nube) es el principal. Los demás proveedores se tratan como instancias compatibles con OpenAI; la documentación marca ChatGPT, Gemini, DeepSeek, Groq Cloud y Qwen como probados y funcionales, y varios otros como sin probar o inconsistentes.' },
+          { q: '¿Qué motores de IA funcionan con Alpaca?', a: 'Ollama (gestionado, externo o en la nube) es el principal. Los demás proveedores se tratan como instancias compatibles con OpenAI; la documentación de Alpaca, leída el 23 de diciembre de 2026, marca ChatGPT, Gemini, DeepSeek, Groq Cloud y Qwen como probados y funcionales, y varios otros como sin probar o «inconsistent functionality» en la integración propia de Alpaca (no una afirmación sobre los servicios de los proveedores).' },
           { q: '¿Son privados y cifrados mis chats en Alpaca?', a: 'Según SECURITY.md, los chats, adjuntos, claves de API y tokens de acceso se guardan localmente en un archivo SQLite3 sin cifrar, y Alpaca no sube datos de usuario ni de uso. Los mensajes enviados a un proveedor en la nube van a ese proveedor.' },
-          { q: '¿Qué licencia usa Alpaca?', a: 'GPL-3.0. El archivo COPYING del repositorio contiene la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later, ambos leídos el 23 de diciembre de 2026. Algunos artículos de terceros hablan de licencia MIT; PromptQuorum no encontró licencia MIT en ninguna de las dos fuentes.' },
+          { q: '¿Qué licencia usa Alpaca?', a: 'GPL-3.0. El archivo COPYING del repositorio contiene la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later, ambos leídos el 23 de diciembre de 2026. El artículo de FOSS Force de agosto de 2025 describe Alpaca como de licencia MIT (leído el 23 de diciembre de 2026); PromptQuorum no encontró licencia MIT ni en el archivo COPYING del repositorio ni en la ficha de Flathub.' },
           { q: '¿Se sigue actualizando Alpaca?', a: 'La última versión en GitHub es la 9.2.5 del 3 de agosto de 2026, y el último push al repositorio fue el 2 de octubre de 2026, ambos leídos el 23 de diciembre de 2026. Entre el 19 de febrero y el 3 de agosto de 2026 aparecieron seis versiones.' },
         ],
       },
@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Instalação: pelo Flathub; o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial',
           'Privacidade: conversas, chaves de API e tokens ficam sem criptografia em um arquivo SQLite3 local, segundo o SECURITY.md',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -980,8 +980,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Função principal: uma interface de chat nativa GTK4/Libadwaita que envia solicitações a um motor de modelos e exibe a resposta',
           'Instâncias: segundo a [documentação](https://jeffser.com/alpaca/sections/instances.html), só uma instância fica ativa por vez; Ollama (Managed) executa um Ollama que o Alpaca detecta ou o da extensão do Flatpak, e a documentação a recomenda',
           'Outras instâncias do Ollama: Ollama (External) conecta-se a um servidor Ollama que você mesmo executa, com Docker sugerido na documentação, e Ollama (Cloud) exige uma chave de API de uma conta do Ollama',
-          'Provedores de nuvem: instâncias compatíveis com a OpenAI; a documentação marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud e Qwen (DashScope) como testados e funcionando, Anthropic, OpenRouter, Fireworks AI, Mistral AI e Llama API como "inconsistent functionality", e o restante como não testado',
-          'Desenvolvedor: um único mantenedor que publica com o nome Jeffser no [GitHub](https://github.com/Jeffser); o Flathub lista Jeffry Samuel Eduarte Rojas como desenvolvedor',
+          'Provedores de nuvem: instâncias compatíveis com a OpenAI; a documentação do Alpaca, lida em 23 de dezembro de 2026, marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud e Qwen (DashScope) como testados e funcionando, Anthropic, OpenRouter, Fireworks AI, Mistral AI e Llama API como "inconsistent functionality" na integração própria do Alpaca (não uma afirmação sobre os serviços dos provedores), e o restante como não testado',
+          'Desenvolvedor: um mantenedor principal que publica com o nome Jeffser no [GitHub](https://github.com/Jeffser) (mais de 60 pessoas contribuíram); o Flathub lista Jeffry Samuel Eduarte Rojas como desenvolvedor',
           'Independência: o README e a página do Flathub afirmam que o projeto não é afiliado ao Ollama',
         ],
       },
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca: preço, licença e privacidade',
         content: 'O Alpaca é gratuito: a PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. A página do projeto afirma que os modelos não têm acesso direto à internet e que o app funciona offline depois que um modelo é baixado.',
         items: [
-          'Licença: GPL-3.0. O arquivo COPYING do repositório é a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later; alguns artigos de terceiros descrevem o Alpaca como licenciado sob MIT, e a PromptQuorum não encontrou MIT em nenhuma das duas fontes',
+          'Licença: GPL-3.0. O arquivo COPYING do repositório é a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later; o [artigo da FOSS Force de agosto de 2025](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/) descreve o Alpaca como licenciado sob MIT (lido em 23 de dezembro de 2026), enquanto a PromptQuorum não encontrou MIT nem no arquivo COPYING do repositório nem na página do Flathub',
           'Armazenamento: segundo o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), os dados do usuário ficam em um arquivo SQLite3 (.db) sem criptografia que guarda metadados de conversas, mensagens, anexos, chaves de API, tokens de acesso, metadados de modelos e preferências',
           'Telemetria: o SECURITY.md afirma que o Alpaca não envia dados do usuário nem de uso para a internet',
           'Tráfego de rede: um provedor de nuvem ou a nuvem do Ollama recebe as mensagens que você envia a ele, e a ferramenta de busca na web, o navegador integrado e os anexos de sites ou do YouTube buscam páginas na internet; o mecanismo de busca do navegador pode ser definido como Startpage, DuckDuckGo, Google ou um personalizado',
@@ -1052,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Quem deve usar o Alpaca?',
-        content: 'Se o Alpaca serve depende de você usar Linux, querer modelos do Ollama ou de nuvem por trás de um app nativo e aceitar um projeto de um único desenvolvedor, sem empresa nem política de privacidade indicadas.',
+        content: 'Se o Alpaca serve depende de você usar Linux, querer modelos do Ollama ou de nuvem por trás de um app nativo e aceitar um projeto desenvolvido principalmente por uma pessoa, sem empresa nem política de privacidade indicadas.',
         subsections: [
           {
             title: 'Use o Alpaca se',
@@ -1095,9 +1095,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O Alpaca roda no Windows ou no macOS?', a: 'A PromptQuorum não encontrou download para Windows nem macOS em jeffser.com, no README do GitHub ou no Flathub em 23 de dezembro de 2026. O Alpaca é distribuído como Flatpak para aarch64 e x86_64, e o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial.' },
           { q: 'O Alpaca funciona no Ubuntu, no Fedora e em outras distribuições Linux?', a: 'O guia de instalação do Alpaca diz que ele é distribuído via Flatpak e Flathub, então uma distribuição com Flatpak e o repositório do Flathub ativados pode instalá-lo. No Ubuntu, o guia do Flathub lista `sudo apt install flatpak`, a adição do repositório do Flathub e uma reinicialização; depois execute `flatpak install flathub com.jeffser.Alpaca`.' },
           { q: 'Preciso instalar o Ollama separadamente?', a: 'Não necessariamente. Segundo a documentação, a instância Ollama (Managed) executa o próprio Ollama quando o Alpaca detecta uma instalação do Ollama ou a extensão do Flatpak está instalada, e é apresentada como a instância recomendada. Você também pode se conectar a um servidor Ollama que você mesmo executa ou à nuvem do Ollama.' },
-          { q: 'Quais motores de IA funcionam com o Alpaca?', a: 'O Ollama (gerenciado, externo ou na nuvem) é o principal. Os demais provedores são tratados como instâncias compatíveis com a OpenAI; a documentação marca ChatGPT, Gemini, DeepSeek, Groq Cloud e Qwen como testados e funcionando, e vários outros como não testados ou inconsistentes.' },
+          { q: 'Quais motores de IA funcionam com o Alpaca?', a: 'O Ollama (gerenciado, externo ou na nuvem) é o principal. Os demais provedores são tratados como instâncias compatíveis com a OpenAI; a documentação do Alpaca, lida em 23 de dezembro de 2026, marca ChatGPT, Gemini, DeepSeek, Groq Cloud e Qwen como testados e funcionando, e vários outros como não testados ou "inconsistent functionality" na integração própria do Alpaca (não uma afirmação sobre os serviços dos provedores).' },
           { q: 'As minhas conversas no Alpaca são privadas e criptografadas?', a: 'Segundo o SECURITY.md, conversas, anexos, chaves de API e tokens de acesso ficam armazenados localmente em um arquivo SQLite3 sem criptografia, e o Alpaca não envia dados do usuário nem de uso. As mensagens enviadas a um provedor de nuvem vão para esse provedor.' },
-          { q: 'Qual licença o Alpaca usa?', a: 'GPL-3.0. O arquivo COPYING do repositório contém a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later, ambos lidos em 23 de dezembro de 2026. Alguns artigos de terceiros falam em licença MIT; a PromptQuorum não encontrou licença MIT em nenhuma das duas fontes.' },
+          { q: 'Qual licença o Alpaca usa?', a: 'GPL-3.0. O arquivo COPYING do repositório contém a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later, ambos lidos em 23 de dezembro de 2026. O artigo da FOSS Force de agosto de 2025 descreve o Alpaca como licenciado sob MIT (lido em 23 de dezembro de 2026); a PromptQuorum não encontrou licença MIT nem no arquivo COPYING do repositório nem na página do Flathub.' },
           { q: 'O Alpaca ainda recebe atualizações?', a: 'A versão mais recente no GitHub é a 9.2.5, de 3 de agosto de 2026, e o último push no repositório foi em 2 de outubro de 2026, ambos lidos em 23 de dezembro de 2026. Seis versões saíram entre 19 de fevereiro e 3 de agosto de 2026.' },
         ],
       },
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '導入：Flathubから。プロジェクトのSECURITY.mdによると、公式にサポートされるのはFlatpakのみ',
           'プライバシー：SECURITY.mdによると、チャット、APIキー、トークンは暗号化されていないローカルのSQLite3ファイルに保存される',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1204,8 +1204,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '中核機能：モデルのバックエンドにリクエストを送り、返答を表示するGTK4/Libadwaita製のネイティブチャット画面',
           'インスタンス：[ドキュメント](https://jeffser.com/alpaca/sections/instances.html)によると、同時に有効なインスタンスは1つです。Ollama (Managed)は、Alpacaが検出したOllamaまたはFlatpak拡張機能のOllamaを実行し、ドキュメントは推奨のインスタンスとしています',
           'そのほかのOllamaインスタンス：Ollama (External)は自分で運用するOllamaサーバーに接続します(ドキュメントはDockerを提案)。Ollama (Cloud)にはOllamaアカウントのAPIキーが必要です',
-          'クラウドサービス：OpenAI互換のインスタンスです。ドキュメントは、OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud、Qwen (DashScope)を動作確認済み、Anthropic、OpenRouter、Fireworks AI、Mistral AI、Llama APIを「inconsistent functionality」、残りを未検証としています',
-          '開発者：[GitHub](https://github.com/Jeffser)でJeffserの名前で公開している1人のメンテナーです。Flathubは開発者をJeffry Samuel Eduarte Rojasと記載しています',
+          'クラウドサービス：OpenAI互換のインスタンスです。2026年12月23日に読み取ったAlpacaのドキュメントは、OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud、Qwen (DashScope)を動作確認済み、Anthropic、OpenRouter、Fireworks AI、Mistral AI、Llama APIをAlpaca自身の連携で「inconsistent functionality」（各サービスそのものについての評価ではありません）、残りを未検証としています',
+          '開発者：[GitHub](https://github.com/Jeffser)でJeffserの名前で公開しており、主にJeffser1人がメンテナーを務めています（貢献者は60人超）。Flathubは開発者をJeffry Samuel Eduarte Rojasと記載しています',
           '独立性：READMEとFlathubの掲載ページはどちらも、このプロジェクトがOllamaとは無関係だと明記しています',
         ],
       },
@@ -1265,7 +1265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpacaの料金、ライセンス、プライバシー',
         content: 'Alpacaは無料で使えます。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。プロジェクトページは、モデルが直接インターネットにアクセスすることはなく、モデルをダウンロードした後はアプリがオフラインで動作すると述べています。',
         items: [
-          'ライセンス：GPL-3.0です。リポジトリのCOPYINGファイルはGNU General Public License第3版で、Flathubのメタデータには GPL-3.0-or-later と記載されています。一部の第三者記事はAlpacaをMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITを見つけられませんでした',
+          'ライセンス：GPL-3.0です。リポジトリのCOPYINGファイルはGNU General Public License第3版で、Flathubのメタデータには GPL-3.0-or-later と記載されています。2025年8月の[FOSS Forceの記事](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/)はAlpacaをMITライセンスと書いています（2026年12月23日に読み取りました）が、PromptQuorumはリポジトリのCOPYINGファイルにもFlathubの掲載ページにもMITを見つけられませんでした',
           '保存：[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)によると、ユーザーデータは暗号化されていないSQLite3(.db)ファイルに保存され、チャットのメタデータ、メッセージ、添付ファイル、APIキー、ベアラートークン、モデルのメタデータ、設定が含まれます',
           'テレメトリ：SECURITY.mdは、Alpacaがユーザーデータや利用データをインターネットへアップロードしないと述べています',
           'ネットワーク通信：クラウドサービスやOllamaのクラウドには送信したメッセージが渡り、Web検索ツール、内蔵ブラウザ、WebサイトやYouTubeの添付はインターネットからページを取得します。ブラウザの検索エンジンはStartpage、DuckDuckGo、Google、または独自のものに設定できます',
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Alpacaが向いている人',
-        content: 'Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていない1人開発のプロジェクトで構わないかによります。',
+        content: 'Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていないほぼ1人で開発されているプロジェクトで構わないかによります。',
         subsections: [
           {
             title: 'Alpacaを使うとよい場合',
@@ -1317,11 +1317,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'AlpacaはOllamaのGUIですか。Ollamaとの違いは何ですか？', a: 'Ollamaがモデルを実行し、Alpacaはその上のグラフィカルなチャットクライアントです。プロジェクトのドキュメントによると、Alpacaは検出したOllamaを起動し、別の場所で動くOllamaに接続し、クラウドサービスも使えます。さらに、GNOMEネイティブのウィンドウでモデルのダウンロード、複数のチャット、添付、インポートとエクスポートを提供します。' },
           { q: 'Alpacaは無料ですか？', a: 'はい。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。接続するクラウドAPIのキーは、そのサービスが課金します。' },
           { q: 'AlpacaはWindowsやmacOSで動きますか？', a: 'PromptQuorumは2026年12月23日に、jeffser.com、GitHubのREADME、FlathubでWindowsとmacOS向けのダウンロードを見つけられませんでした。Alpacaはaarch64とx86_64向けのFlatpakとして配布され、プロジェクトのSECURITY.mdは公式にサポートされるのはFlatpakのみと述べています。' },
-          { q: 'AlpacaはUbuntu、Fedoraなど他のLinuxディストリビューションで使えますか？', a: 'Alpacaのインストールガイドは、FlatpakとFlathubで配布していると述べています。そのためFlatpakとFlathubリポジトリが有効なディストリビューションならインストールできます。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しており、その後`flatpak install flathub com.jeffser.Alpaca`を実行します。日本語の解説としては、gihyo.jpの「Ubuntu Weekly Recipe」[第841回](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0841)と[第849回](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0849)がUbuntu 24.04での導入を扱っています。ただし、取り上げているバージョンは2.9.0と4.0.0で、現在の9.2.5より古いものです。' },
+          { q: 'AlpacaはUbuntu、Fedoraなど他のLinuxディストリビューションで使えますか？', a: 'Alpacaのインストールガイドは、FlatpakとFlathubで配布していると述べています。そのためFlatpakとFlathubリポジトリが有効なディストリビューションならインストールできます。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しており、その後`flatpak install flathub com.jeffser.Alpaca`を実行します。日本語の解説としては、gihyo.jpの「Ubuntu Weekly Recipe」では、[第841回](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0841)はUbuntu 24.04での導入を、[第849回](https://gihyo.jp/admin/serial/01/ubuntu-recipe/0849)はAMD Radeonでの利用を扱っています。ただし、取り上げているバージョンは2.9.0と4.0.0で、現在の9.2.5より古いものです。' },
           { q: 'Ollamaを別にインストールする必要はありますか？', a: '必ずしも必要ではありません。ドキュメントによると、AlpacaがOllamaのインストールを検出した場合、またはFlatpak拡張機能をインストールした場合は、Ollama (Managed)インスタンスがOllamaを自分で実行し、推奨のインスタンスとされています。自分で運用するOllamaサーバーやOllamaのクラウドに接続することもできます。' },
-          { q: 'Alpacaで使えるAIバックエンドは何ですか？', a: '主なものはOllama(管理型、外部、クラウド)です。ほかのサービスはOpenAI互換のインスタンスとして扱われ、ドキュメントはChatGPT、Gemini、DeepSeek、Groq Cloud、Qwenを動作確認済み、そのほかの複数を未検証または動作が不安定としています。' },
+          { q: 'Alpacaで使えるAIバックエンドは何ですか？', a: '主なものはOllama(管理型、外部、クラウド)です。ほかのサービスはOpenAI互換のインスタンスとして扱われ、2026年12月23日に読み取ったAlpacaのドキュメントは、ChatGPT、Gemini、DeepSeek、Groq Cloud、Qwenを動作確認済み、そのほかの複数を未検証またはAlpaca自身の連携で「inconsistent functionality」（各サービスそのものについての評価ではありません）としています。' },
           { q: 'Alpacaのチャットは非公開で暗号化されていますか？', a: 'SECURITY.mdによると、チャット、添付、APIキー、ベアラートークンは暗号化されていないSQLite3ファイルにローカル保存され、Alpacaはユーザーデータや利用データをアップロードしません。クラウドサービスに送ったメッセージは、そのサービスに渡ります。' },
-          { q: 'Alpacaのライセンスは何ですか？', a: 'GPL-3.0です。リポジトリのCOPYINGファイルにはGNU General Public License第3版が含まれ、Flathubのメタデータには GPL-3.0-or-later と記載されています。どちらも2026年12月23日に読み取りました。一部の第三者記事はMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITライセンスを見つけられませんでした。' },
+          { q: 'Alpacaのライセンスは何ですか？', a: 'GPL-3.0です。リポジトリのCOPYINGファイルにはGNU General Public License第3版が含まれ、Flathubのメタデータには GPL-3.0-or-later と記載されています。どちらも2026年12月23日に読み取りました。2025年8月のFOSS Forceの記事はAlpacaをMITライセンスと書いています（2026年12月23日に読み取りました）が、PromptQuorumはリポジトリのCOPYINGファイルにもFlathubの掲載ページにもMITライセンスを見つけられませんでした。' },
           { q: 'Alpacaはまだ更新されていますか？', a: 'GitHubの最新リリースは2026年8月3日の9.2.5で、リポジトリへの最新プッシュは2026年10月2日です。どちらも2026年12月23日に読み取りました。2026年2月19日から8月3日の間に6つのリリースが出ています。' },
         ],
       },
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '安装：通过 Flathub；该项目的 SECURITY.md 表示官方只支持 Flatpak',
           '隐私：据 SECURITY.md，聊天记录、API 密钥和令牌以未加密形式保存在本地 SQLite3 文件中',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1429,8 +1429,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '核心功能：原生 GTK4/Libadwaita 聊天界面，把请求发送给模型后端并显示回复',
           '实例：据[文档](https://jeffser.com/alpaca/sections/instances.html)，同一时间只有一个实例处于活动状态；Ollama (Managed) 会运行 Alpaca 检测到的 Ollama 或 Flatpak 扩展中的 Ollama，文档称其为推荐实例',
           '其他 Ollama 实例：Ollama (External) 连接到你自己运行的 Ollama 服务器（文档建议使用 Docker），Ollama (Cloud) 需要 Ollama 账户的 API 密钥',
-          '云端服务商：兼容 OpenAI 的实例；文档把 OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud 和 Qwen (DashScope) 标为已测试可用，把 Anthropic、OpenRouter、Fireworks AI、Mistral AI 和 Llama API 标为“inconsistent functionality”，其余标为未测试',
-          '开发者：一位以 Jeffser 名义在 [GitHub](https://github.com/Jeffser) 发布的维护者；Flathub 将开发者列为 Jeffry Samuel Eduarte Rojas',
+          '云端服务商：兼容 OpenAI 的实例；2026年12月23日读取的 Alpaca 文档把 OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud 和 Qwen (DashScope) 标为已测试可用，把 Anthropic、OpenRouter、Fireworks AI、Mistral AI 和 Llama API 标为“inconsistent functionality”（指 Alpaca 自身的集成，并非对这些服务本身的评价），其余标为未测试',
+          '开发者：主要由一位维护者负责，以 Jeffser 名义在 [GitHub](https://github.com/Jeffser) 发布（贡献者超过 60 人）；Flathub 将开发者列为 Jeffry Samuel Eduarte Rojas',
           '独立性：README 和 Flathub 页面都说明该项目与 Ollama 没有隶属关系',
         ],
       },
@@ -1490,7 +1490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca 的价格、许可证与隐私',
         content: 'Alpaca 可免费使用：PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。项目页面称模型不能直接访问互联网，下载模型后应用可离线运行。',
         items: [
-          '许可证：GPL-3.0。仓库的 COPYING 文件是 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later；一些第三方文章称 Alpaca 采用 MIT 许可证，PromptQuorum 在这两个来源中都没有找到 MIT',
+          '许可证：GPL-3.0。仓库的 COPYING 文件是 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later；2025 年 8 月的 [FOSS Force 文章](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/)称 Alpaca 采用 MIT 许可证（2026年12月23日读取），但 PromptQuorum 在仓库的 COPYING 文件和 Flathub 页面中都没有找到 MIT',
           '存储：据 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)，用户数据保存在未加密的 SQLite3（.db）文件中，其中包含聊天元数据、消息、附件、API 密钥、承载令牌、模型元数据和偏好设置',
           '遥测：SECURITY.md 称 Alpaca 不会向互联网上传用户数据或使用数据',
           '网络流量：云端服务商或 Ollama 云会收到你发送给它的消息，网页搜索工具、内置浏览器以及网站或 YouTube 附件会从互联网获取页面；浏览器的搜索引擎可设为 Startpage、DuckDuckGo、Google 或自定义',
@@ -1501,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: '谁适合使用 Alpaca？',
-        content: 'Alpaca 是否适合你，取决于你是否使用 Linux、是否想在原生应用背后使用 Ollama 或云端模型，以及你能否接受一个没有公布公司或隐私政策的单人开发项目。',
+        content: 'Alpaca 是否适合你，取决于你是否使用 Linux、是否想在原生应用背后使用 Ollama 或云端模型，以及你能否接受一个没有公布公司或隐私政策、主要由一人开发的项目。',
         subsections: [
           {
             title: '适合使用 Alpaca 的情况',
@@ -1544,9 +1544,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Alpaca 能在 Windows 或 macOS 上运行吗？', a: 'PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub README 或 Flathub 上找到 Windows 或 macOS 下载。Alpaca 以面向 aarch64 和 x86_64 的 Flatpak 分发，该项目的 SECURITY.md 称官方只支持 Flatpak。' },
           { q: 'Alpaca 能在 Ubuntu、Fedora 等其他 Linux 发行版上使用吗？', a: 'Alpaca 的安装指南称它通过 Flatpak 和 Flathub 分发，所以启用了 Flatpak 和 Flathub 仓库的发行版都可以安装。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启；然后运行 `flatpak install flathub com.jeffser.Alpaca`。' },
           { q: '我需要单独安装 Ollama 吗？', a: '不一定。据文档，当 Alpaca 检测到 Ollama 安装或已安装 Flatpak 扩展时，Ollama (Managed) 实例会自行运行 Ollama，并被列为推荐实例。你也可以改为连接到自己运行的 Ollama 服务器或 Ollama 云。' },
-          { q: 'Alpaca 支持哪些 AI 后端？', a: '主要是 Ollama（托管、外部或云端）。其他服务商按兼容 OpenAI 的实例处理；文档把 ChatGPT、Gemini、DeepSeek、Groq Cloud 和 Qwen 标为已测试可用，把另外几个标为未测试或表现不一致。' },
+          { q: 'Alpaca 支持哪些 AI 后端？', a: '主要是 Ollama（托管、外部或云端）。其他服务商按兼容 OpenAI 的实例处理；2026年12月23日读取的 Alpaca 文档把 ChatGPT、Gemini、DeepSeek、Groq Cloud 和 Qwen 标为已测试可用，把另外几个标为未测试，或在 Alpaca 自身的集成中标为“inconsistent functionality”（并非对这些服务本身的评价）。' },
           { q: '我在 Alpaca 中的聊天是私密且加密的吗？', a: '据 SECURITY.md，聊天记录、附件、API 密钥和承载令牌以未加密形式保存在本地 SQLite3 文件中，Alpaca 不会上传用户数据或使用数据。发送给云端服务商的消息会交给该服务商。' },
-          { q: 'Alpaca 使用什么许可证？', a: 'GPL-3.0。仓库的 COPYING 文件包含 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later，两者均于 2026年12月23日读取。一些第三方文章称其为 MIT 许可证；PromptQuorum 在这两个来源中都没有找到 MIT 许可证。' },
+          { q: 'Alpaca 使用什么许可证？', a: 'GPL-3.0。仓库的 COPYING 文件包含 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later，两者均于 2026年12月23日读取。2025 年 8 月的 FOSS Force 文章称 Alpaca 采用 MIT 许可证（2026年12月23日读取）；PromptQuorum 在仓库的 COPYING 文件和 Flathub 页面中都没有找到 MIT 许可证。' },
           { q: 'Alpaca 还在更新吗？', a: 'GitHub 上的最新版本是 2026年8月3日的 9.2.5，仓库最近一次推送是 2026年10月2日，两者均于 2026年12月23日读取。2026年2月19日至8月3日间发布了六个版本。' },
         ],
       },
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'التثبيت: من Flathub؛ ويذكر ملف SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا',
           'الخصوصية: تُحفظ المحادثات ومفاتيح API والرموز دون تشفير في ملف SQLite3 محلي، بحسب SECURITY.md',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1652,8 +1652,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الوظيفة الأساسية: واجهة محادثة أصلية بـ GTK4/Libadwaita ترسل الطلبات إلى خلفية النماذج وتعرض الرد',
           'النُّسخ (Instances): بحسب [الوثائق](https://jeffser.com/alpaca/sections/instances.html)، تكون نسخة واحدة فقط نشطة في كل مرة؛ وتشغّل Ollama (Managed) نسخة Ollama التي يكتشفها Alpaca أو تلك الموجودة في إضافة Flatpak، وتصفها الوثائق بأنها النسخة الموصى بها',
           'نسخ Ollama الأخرى: تتصل Ollama (External) بخادم Ollama تشغّله بنفسك مع اقتراح Docker في الوثائق، وتحتاج Ollama (Cloud) إلى مفتاح API من حساب Ollama',
-          'المزوّدون السحابيون: نسخ متوافقة مع OpenAI؛ تصنّف الوثائق OpenAI ChatGPT وGoogle Gemini وDeepSeek وGroq Cloud وQwen (DashScope) على أنها مُختبرة وتعمل، وAnthropic وOpenRouter وFireworks AI وMistral AI وLlama API على أنها "inconsistent functionality"، وما عداها على أنه غير مُختبر',
-          'المطوّر: مشرف واحد ينشر باسم Jeffser على [GitHub](https://github.com/Jeffser)؛ ويذكر Flathub المطوّر باسم Jeffry Samuel Eduarte Rojas',
+          'المزوّدون السحابيون: نسخ متوافقة مع OpenAI؛ تصنّف وثائق Alpaca، التي قُرئت في 23 ديسمبر 2026، OpenAI ChatGPT وGoogle Gemini وDeepSeek وGroq Cloud وQwen (DashScope) على أنها مُختبرة وتعمل، وAnthropic وOpenRouter وFireworks AI وMistral AI وLlama API على أنها "inconsistent functionality" في تكامل Alpaca نفسه (وليس حكمًا على خدمات هؤلاء المزوّدين)، وما عداها على أنه غير مُختبر',
+          'المطوّر: مشرف رئيسي واحد ينشر باسم Jeffser على [GitHub](https://github.com/Jeffser) (ساهم أكثر من 60 شخصًا)؛ ويذكر Flathub المطوّر باسم Jeffry Samuel Eduarte Rojas',
           'الاستقلال: يوضح README وصفحة Flathub كلاهما أن المشروع غير تابع لـ Ollama',
         ],
       },
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'سعر Alpaca وترخيصه وخصوصيته',
         content: 'Alpaca مجاني الاستخدام: لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. وتذكر صفحة المشروع أن النماذج لا تملك وصولًا مباشرًا إلى الإنترنت وأن التطبيق يعمل دون اتصال بعد تنزيل نموذج.',
         items: [
-          'الترخيص: GPL-3.0. ملف COPYING في المستودع هو رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later؛ وتصف بعض المقالات الخارجية Alpaca بأنه بترخيص MIT، ولم تجد PromptQuorum MIT في أي من المصدرين',
+          'الترخيص: GPL-3.0. ملف COPYING في المستودع هو رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later؛ وتصف [مقالة FOSS Force الصادرة في أغسطس 2025](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/) Alpaca بأنه بترخيص MIT (قُرئت في 23 ديسمبر 2026)، ولم تجد PromptQuorum MIT لا في ملف COPYING في المستودع ولا في صفحة Flathub',
           'التخزين: بحسب [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)، تُحفظ بيانات المستخدم في ملف SQLite3 (.db) غير مشفّر يضم بيانات المحادثات الوصفية والرسائل والمرفقات ومفاتيح API ورموز الوصول وبيانات النماذج الوصفية والتفضيلات',
           'القياس عن بعد: يذكر SECURITY.md أن Alpaca لا يرفع بيانات المستخدم أو بيانات الاستخدام إلى الإنترنت',
           'حركة الشبكة: يتلقى المزوّد السحابي أو سحابة Ollama الرسائل التي ترسلها إليه، وتجلب أداة بحث الويب والمتصفح المدمج ومرفقات المواقع أو YouTube صفحات من الإنترنت؛ ويمكن ضبط محرك بحث المتصفح على Startpage أو DuckDuckGo أو Google أو محرك مخصص',
@@ -1724,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'لمن يناسب Alpaca؟',
-        content: 'يعتمد ملاءمة Alpaca على كونك تستخدم Linux، وتريد نماذج Ollama أو سحابية خلف تطبيق أصلي، وتقبل بمشروع يطوّره شخص واحد دون شركة أو سياسة خصوصية معلنة.',
+        content: 'يعتمد ملاءمة Alpaca على كونك تستخدم Linux، وتريد نماذج Ollama أو سحابية خلف تطبيق أصلي، وتقبل بمشروع يطوّره في الأساس شخص واحد دون شركة أو سياسة خصوصية معلنة.',
         subsections: [
           {
             title: 'استخدم Alpaca إذا',
@@ -1767,9 +1767,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل يعمل Alpaca على Windows أو macOS؟', a: 'لم تجد PromptQuorum تنزيلًا لـ Windows أو macOS على jeffser.com أو في README على GitHub أو على Flathub في 23 ديسمبر 2026. يُوزَّع Alpaca بصيغة Flatpak لمعماريتي aarch64 وx86_64، ويذكر SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا.' },
           { q: 'هل يعمل Alpaca على Ubuntu وFedora وتوزيعات Linux الأخرى؟', a: 'يذكر دليل تثبيت Alpaca أنه يُوزَّع عبر Flatpak وFlathub، لذا يمكن لتوزيعة مفعَّل فيها Flatpak ومستودع Flathub تثبيته. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo apt install flatpak` وإضافة مستودع Flathub وإعادة التشغيل؛ ثم شغّل `flatpak install flathub com.jeffser.Alpaca`.' },
           { q: 'هل أحتاج إلى تثبيت Ollama بشكل منفصل؟', a: 'ليس بالضرورة. بحسب الوثائق، تشغّل نسخة Ollama (Managed) برنامج Ollama بنفسها عندما يكتشف Alpaca تثبيتًا لـ Ollama أو تكون إضافة Flatpak مثبتة، وتصفها الوثائق بأنها النسخة الموصى بها. ويمكنك بدلًا من ذلك الاتصال بخادم Ollama تشغّله بنفسك أو بسحابة Ollama.' },
-          { q: 'ما خلفيات الذكاء الاصطناعي التي تعمل مع Alpaca؟', a: 'Ollama (مُدار أو خارجي أو سحابي) هو الأساس. أما المزوّدون الآخرون فيُعاملون كنسخ متوافقة مع OpenAI؛ وتصنّف الوثائق ChatGPT وGemini وDeepSeek وGroq Cloud وQwen على أنها مُختبرة وتعمل، وعدة مزوّدين آخرين على أنهم غير مُختبرين أو غير متسقين.' },
+          { q: 'ما خلفيات الذكاء الاصطناعي التي تعمل مع Alpaca؟', a: 'Ollama (مُدار أو خارجي أو سحابي) هو الأساس. أما المزوّدون الآخرون فيُعاملون كنسخ متوافقة مع OpenAI؛ وتصنّف وثائق Alpaca، التي قُرئت في 23 ديسمبر 2026، ChatGPT وGemini وDeepSeek وGroq Cloud وQwen على أنها مُختبرة وتعمل، وعدة مزوّدين آخرين على أنهم غير مُختبرين أو "inconsistent functionality" في تكامل Alpaca نفسه (وليس حكمًا على خدمات هؤلاء المزوّدين).' },
           { q: 'هل محادثاتي في Alpaca خاصة ومشفّرة؟', a: 'بحسب SECURITY.md، تُخزَّن المحادثات والمرفقات ومفاتيح API ورموز الوصول محليًا في ملف SQLite3 غير مشفّر، ولا يرفع Alpaca بيانات المستخدم أو بيانات الاستخدام. أما الرسائل المرسلة إلى مزوّد سحابي فتذهب إلى ذلك المزوّد.' },
-          { q: 'ما الترخيص الذي يستخدمه Alpaca؟', a: 'GPL-3.0. يتضمن ملف COPYING في المستودع رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later، وقد قُرئ كلاهما في 23 ديسمبر 2026. تصف بعض المقالات الخارجية Alpaca بترخيص MIT؛ ولم تجد PromptQuorum ترخيص MIT في أي من المصدرين.' },
+          { q: 'ما الترخيص الذي يستخدمه Alpaca؟', a: 'GPL-3.0. يتضمن ملف COPYING في المستودع رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later، وقد قُرئ كلاهما في 23 ديسمبر 2026. تصف مقالة FOSS Force الصادرة في أغسطس 2025 Alpaca بأنه بترخيص MIT (قُرئت في 23 ديسمبر 2026)؛ ولم تجد PromptQuorum ترخيص MIT لا في ملف COPYING في المستودع ولا في صفحة Flathub.' },
           { q: 'هل ما زال Alpaca يُحدَّث؟', a: 'أحدث إصدار على GitHub هو 9.2.5 بتاريخ 3 أغسطس 2026، وآخر دفع إلى المستودع كان في 2 أكتوبر 2026، وقد قُرئ كلاهما في 23 ديسمبر 2026. وصدرت ستة إصدارات بين 19 فبراير و3 أغسطس 2026.' },
         ],
       },
@@ -1836,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '설치: Flathub에서 설치하며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힘',
           '개인정보: SECURITY.md에 따르면 채팅, API 키, 토큰이 암호화되지 않은 로컬 SQLite3 파일에 저장됨',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1875,8 +1875,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '핵심 기능: 모델 백엔드에 요청을 보내고 응답을 보여 주는 GTK4/Libadwaita 네이티브 채팅 화면',
           '인스턴스: [문서](https://jeffser.com/alpaca/sections/instances.html)에 따르면 한 번에 하나의 인스턴스만 활성화됩니다. Ollama (Managed)는 Alpaca가 찾은 Ollama나 Flatpak 확장 기능의 Ollama를 실행하며, 문서는 이를 권장 인스턴스로 설명합니다',
           '그 밖의 Ollama 인스턴스: Ollama (External)는 직접 운영하는 Ollama 서버에 연결하며 문서는 Docker를 제안합니다. Ollama (Cloud)에는 Ollama 계정의 API 키가 필요합니다',
-          '클라우드 서비스: OpenAI 호환 인스턴스입니다. 문서는 OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud, Qwen (DashScope)을 테스트를 마치고 동작하는 것으로, Anthropic, OpenRouter, Fireworks AI, Mistral AI, Llama API를 "inconsistent functionality"로, 나머지를 미테스트로 표시합니다',
-          '개발자: [GitHub](https://github.com/Jeffser)에서 Jeffser라는 이름으로 공개하는 메인테이너 한 명입니다. Flathub는 개발자를 Jeffry Samuel Eduarte Rojas로 표기합니다',
+          '클라우드 서비스: OpenAI 호환 인스턴스입니다. 2026년 12월 23일에 읽은 Alpaca 문서는 OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud, Qwen (DashScope)을 테스트를 마치고 동작하는 것으로, Anthropic, OpenRouter, Fireworks AI, Mistral AI, Llama API를 Alpaca 자체 연동에서 "inconsistent functionality"로(각 서비스 자체에 대한 평가가 아님), 나머지를 미테스트로 표시합니다',
+          '개발자: 주로 한 명의 메인테이너가 [GitHub](https://github.com/Jeffser)에서 Jeffser라는 이름으로 공개합니다(기여자 60명 이상). Flathub는 개발자를 Jeffry Samuel Eduarte Rojas로 표기합니다',
           '독립성: README와 Flathub 등록 페이지 모두 이 프로젝트가 Ollama와 관련이 없다고 밝힙니다',
         ],
       },
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Alpaca 가격, 라이선스, 개인정보',
         content: 'Alpaca는 무료로 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 프로젝트 페이지는 모델이 인터넷에 직접 접근하지 않으며 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다.',
         items: [
-          '라이선스: GPL-3.0입니다. 저장소의 COPYING 파일은 GNU General Public License 3판이며 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있습니다. 일부 제3자 기사는 Alpaca를 MIT 라이선스라고 설명하지만, PromptQuorum은 두 출처 어디에서도 MIT를 찾지 못했습니다',
+          '라이선스: GPL-3.0입니다. 저장소의 COPYING 파일은 GNU General Public License 3판이며 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있습니다. 2025년 8월 [FOSS Force 기사](https://fossforce.com/2025/08/alpaca-makes-running-ollama-on-linux-a-breeze/)는 Alpaca를 MIT 라이선스라고 설명하지만(2026년 12월 23일에 읽음), PromptQuorum은 저장소의 COPYING 파일과 Flathub 페이지 어디에서도 MIT를 찾지 못했습니다',
           '저장: [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)에 따르면 사용자 데이터는 암호화되지 않은 SQLite3(.db) 파일에 저장되며, 채팅 메타데이터, 메시지, 첨부 파일, API 키, 베어러 토큰, 모델 메타데이터, 설정이 들어 있습니다',
           '텔레메트리: SECURITY.md는 Alpaca가 사용자 데이터나 사용 데이터를 인터넷에 업로드하지 않는다고 밝힙니다',
           '네트워크 통신: 클라우드 서비스나 Ollama 클라우드는 보낸 메시지를 받고, 웹 검색 도구, 내장 브라우저, 웹사이트·YouTube 첨부는 인터넷에서 페이지를 가져옵니다. 브라우저의 검색 엔진은 Startpage, DuckDuckGo, Google 또는 직접 지정한 엔진으로 설정할 수 있습니다',
@@ -1947,7 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Alpaca가 맞는 사람',
-        content: 'Alpaca가 맞는지는 Linux를 쓰는지, 네이티브 앱 뒤에서 Ollama나 클라우드 모델을 쓰고 싶은지, 회사나 개인정보 처리방침이 표시되지 않은 1인 개발 프로젝트를 받아들일 수 있는지에 달려 있습니다.',
+        content: 'Alpaca가 맞는지는 Linux를 쓰는지, 네이티브 앱 뒤에서 Ollama나 클라우드 모델을 쓰고 싶은지, 회사나 개인정보 처리방침이 표시되지 않은 주로 한 사람이 개발하는 프로젝트를 받아들일 수 있는지에 달려 있습니다.',
         subsections: [
           {
             title: 'Alpaca를 쓰면 좋은 경우',
@@ -1990,9 +1990,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Alpaca는 Windows나 macOS에서 실행되나요?', a: 'PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub README, Flathub에서 Windows나 macOS용 다운로드를 찾지 못했습니다. Alpaca는 aarch64와 x86_64용 Flatpak으로 배포되며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힙니다.' },
           { q: 'Alpaca는 Ubuntu, Fedora 등 다른 Linux 배포판에서 쓸 수 있나요?', a: 'Alpaca의 설치 가이드는 Flatpak과 Flathub로 배포한다고 밝히므로, Flatpak과 Flathub 저장소가 켜진 배포판이라면 설치할 수 있습니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내하며, 그 뒤 `flatpak install flathub com.jeffser.Alpaca`를 실행합니다.' },
           { q: 'Ollama를 따로 설치해야 하나요?', a: '꼭 그렇지는 않습니다. 문서에 따르면 Alpaca가 Ollama 설치를 찾았거나 Flatpak 확장 기능이 설치되어 있으면 Ollama (Managed) 인스턴스가 Ollama를 직접 실행하며, 이를 권장 인스턴스로 설명합니다. 직접 운영하는 Ollama 서버나 Ollama 클라우드에 연결할 수도 있습니다.' },
-          { q: 'Alpaca에서 어떤 AI 백엔드가 동작하나요?', a: '주된 백엔드는 Ollama(관리형, 외부, 클라우드)입니다. 다른 서비스는 OpenAI 호환 인스턴스로 처리되며, 문서는 ChatGPT, Gemini, DeepSeek, Groq Cloud, Qwen을 테스트를 마치고 동작하는 것으로, 그 밖의 여러 서비스를 미테스트 또는 일관성 없는 것으로 표시합니다.' },
+          { q: 'Alpaca에서 어떤 AI 백엔드가 동작하나요?', a: '주된 백엔드는 Ollama(관리형, 외부, 클라우드)입니다. 다른 서비스는 OpenAI 호환 인스턴스로 처리되며, 2026년 12월 23일에 읽은 Alpaca 문서는 ChatGPT, Gemini, DeepSeek, Groq Cloud, Qwen을 테스트를 마치고 동작하는 것으로, 그 밖의 여러 서비스를 미테스트 또는 Alpaca 자체 연동에서 "inconsistent functionality"로 표시합니다(각 서비스 자체에 대한 평가가 아님).' },
           { q: 'Alpaca의 채팅은 비공개이고 암호화되나요?', a: 'SECURITY.md에 따르면 채팅, 첨부, API 키, 베어러 토큰은 암호화되지 않은 SQLite3 파일에 로컬로 저장되며, Alpaca는 사용자 데이터나 사용 데이터를 업로드하지 않습니다. 클라우드 서비스로 보낸 메시지는 해당 서비스로 전달됩니다.' },
-          { q: 'Alpaca는 어떤 라이선스를 쓰나요?', a: 'GPL-3.0입니다. 저장소의 COPYING 파일에는 GNU General Public License 3판이 들어 있고 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있으며, 둘 다 2026년 12월 23일에 읽었습니다. 일부 제3자 기사는 MIT 라이선스라고 쓰지만, PromptQuorum은 두 출처 어디에서도 MIT 라이선스를 찾지 못했습니다.' },
+          { q: 'Alpaca는 어떤 라이선스를 쓰나요?', a: 'GPL-3.0입니다. 저장소의 COPYING 파일에는 GNU General Public License 3판이 들어 있고 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있으며, 둘 다 2026년 12월 23일에 읽었습니다. 2025년 8월 FOSS Force 기사는 Alpaca를 MIT 라이선스라고 설명하지만(2026년 12월 23일에 읽음), PromptQuorum은 저장소의 COPYING 파일과 Flathub 페이지 어디에서도 MIT 라이선스를 찾지 못했습니다.' },
           { q: 'Alpaca는 아직 업데이트되고 있나요?', a: 'GitHub의 최신 릴리스는 2026년 8월 3일의 9.2.5이고, 저장소의 마지막 푸시는 2026년 10월 2일이며, 둘 다 2026년 12월 23일에 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스가 나왔습니다.' },
           { q: 'Alpaca는 한국어 화면을 지원하나요?', a: 'README의 번역자 표에는 2026년 12월 23일에 읽은 기준으로 24개 언어가 있지만 한국어 행은 없었습니다. 번역 표에 한국어가 없다는 점만 확인했으며, 실제 앱에서 한국어가 어떻게 표시되는지는 PromptQuorum이 직접 확인하지 않았습니다.' },
         ],
