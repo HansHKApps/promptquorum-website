@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 479,
+    "totalCount": 480,
     "capped": true
   },
   "llama.cpp": {
@@ -13092,6 +13092,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "morphic-review",
+        "title": "Morphic Review: Open-Source AI Answer Engine You Can Self-Host with Ollama and SearXNG",
+        "url": "/power-local-llm/morphic-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
@@ -13154,17 +13162,9 @@
         "url": "/power-local-llm/mercury-cli-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "zero1llm-review",
-        "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
-        "url": "/power-local-llm/zero1llm-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 18,
+    "totalCount": 19,
     "capped": true
   },
   "Linkwarden": {
@@ -14797,6 +14797,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "morphic-review",
+        "title": "Morphic Review: Open-Source AI Answer Engine You Can Self-Host with Ollama and SearXNG",
+        "url": "/power-local-llm/morphic-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "weknora-review",
         "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
         "url": "/power-local-llm/weknora-review",
@@ -14836,7 +14844,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "little-coder": {
@@ -21388,6 +21396,20 @@
         "slug": "taxhacker-review",
         "title": "TaxHacker Review: Self-Hosted Receipt and Invoice Extraction with a Local-Model Option",
         "url": "/power-local-llm/taxhacker-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Morphic": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "morphic-review",
+        "title": "Morphic Review: Open-Source AI Answer Engine You Can Self-Host with Ollama and SearXNG",
+        "url": "/power-local-llm/morphic-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
