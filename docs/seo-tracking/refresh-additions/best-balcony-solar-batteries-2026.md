@@ -1,0 +1,2472 @@
+
+## 2026-12-23 (vs origin/main)
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
+- Balcony Solar Batteries 2026: US Stock and Local Control
+- A battery lets a balcony solar system keep daytime surplus for the evening instead of exporting it. It is optional. This page compares four battery families on what their own vendors state, read on 23 December 2026; PromptQuorum did not test any of them.
+- Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
+- powafree balcony solar h1
+- top 10 balcony solar storage brands
+- balcony solar energy storage comparison
+- ecoflow stream ultra balcony solar
+- **EcoFlow\'s US page, read on 23 December 2026, lists the STREAM Ultra at $1,499 and sold out; PromptQuorum found no Solarbank on Anker\'s US storefront and a 404 on Zendure\'s US kit page. PromptQuorum did not test these batteries.**
+- Which balcony solar battery can I buy in the US, and do I need one?
+- A battery is optional. On the vendors\' own pages, read on 23 December 2026, EcoFlow\'s STREAM Ultra is listed at $1,499 and sold out, BigBlue\'s POWAFREE H1 is listed at $699.99 with an Add To Cart button, Anker\'s US storefront shows no Solarbank and Zendure\'s US kit page returned 404. PromptQuor
+- EcoFlow STREAM Ultra: $1,499 on EcoFlow\'s US page, sold out, no restock date
+- BigBlue POWAFREE H1: $699.99 on BigBlue\'s store against a listed $1,399
+- Zendure SolarFlow: local interface documented; US kit page returned 404
+- Anker SOLIX Solarbank: no Solarbank on the US storefront; €1,999 EU launch list price
+- Local control is documented per model, not per brand
+- How PromptQuorum Compared Them
+- EcoFlow STREAM Ultra: US Page, Price and Stock
+- BigBlue POWAFREE Balcony Solar H1: Listed Price and Specs
+- Local Control: What Each Vendor Documents
+- Models Reviewed Elsewhere but Not Listed for the US
+- Capacity Sizing: Three Published Rules
+- Frequently Asked Questions
+- A battery is optional. EnergySage (updated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month; whether storage pays back depends on your tariff.
+- EcoFlow STREAM Ultra: $1,499 on EcoFlow\'s US page (regular price $1,599), shown as sold out and as a pre-order item with no restock date, read on 23 December 2026.
+- EcoFlow\'s US page names Utah, Maryland, Connecticut and Colorado for plug-in installation in one note, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340); the two statements differ.
+- BigBlue\'s store lists the POWAFREE Balcony Solar H1 (2,560 Wh) at $699.99 against a listed $1,399.00, with Add To Cart, read on 23 December 2026; the page states no US state rules and no local API.
+- Local control is documented per model: Anker for the Solarbank 4 E5000 Pro (Modbus TCP), EcoFlow for the STREAM 5000 series, Zendure through zenSDK for the SolarFlow 800 to 2400 families (HTTP off by default).
+- Anker\'s US storefront listed no Solarbank on 23 December 2026; Notebookcheck (15 May 2026) gives the Solarbank 4 E5000 Pro a €1,999 launch list price in Europe. Zendure\'s US SolarFlow Kit page returned 404.
+- PromptQuorum did not test these batteries; the comparison rests on vendor pages and the linked reviews, each read on 23 December 2026.
+- Only inside a 5000-series Local Mode session
+- Sold out; pre-order; no restock date
+- $699.99 sale ($1,399 listed)
+- Wi-Fi app; no local API stated
+- Add To Cart on BigBlue\'s store
+- No US price; kit page 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP off by default)
+- Anker SOLIX Solarbank 4 E5000 Pro
+- No US price; €1,999 EU launch list
+- Modbus TCP; official Home Assistant integration
+- No Solarbank on US storefront
+- Read on 23 December 2026 from the vendors\' own pages and the sources below. Prices change with promotions; €1,999 is Anker\'s European launch list price (MSRP), not a US price.
+- **A battery is optional.** Without one, a balcony system feeds its surplus into the home and the grid; with one, the surplus is kept for the evening. EnergySage (updated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month ([EnergySage](ht
+- Whether storage pays back depends on what your utility credits for exports and what you pay to import; no single threshold fits every tariff (see [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar)). Verbraucherzentrale Niedersachsen (read on 23 December 20
+- A balcony solar battery is worth considering only when your utility credits exported power well below what it charges you to import.
+- If your utility gives you close to full credit for surplus power, a battery solves a problem you do not have.
+- How PromptQuorum Compared Them
+- **PromptQuorum read each vendor\'s own page on 23 December 2026 and compared four things: whether the product is on sale in the US, the listed price and store, the vendor-stated capacity and the local control the vendor documents.** PromptQuorum did not test any of these batteries; where a statement
+- EcoFlow STREAM Ultra: US Page, Price and Stock
+- **EcoFlow\'s US page, read on 23 December 2026, lists the STREAM Ultra at $1,499 (regular price $1,599) and shows it as sold out, as a pre-order item shipped when it is in stock; no restock date is given.** EcoFlow states 1.92–11.52 kWh of capacity, 1,200 W grid-tied AC output, four MPPT inputs for 
+- On installation rules the same page says two things: one note says plug-in installation is currently permitted in Utah, Maryland, Connecticut and Colorado, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340). EcoFlow also states that full features need t
+- BigBlue POWAFREE Balcony Solar H1: Listed Price and Specs
+- **BigBlue\'s own store, read on 23 December 2026, lists the POWAFREE Balcony Solar H1 bundle (R800 + C2500) at $699.99 against a listed price of $1,399.00, with an Add To Cart button.** BigBlue states 2,560 Wh of LiFePO4 storage, 800 W input and output, an IP65 battery, an IP67 panel, an operating r
+- The spec table gives a 3-year warranty, while a 2024 campaign note on the same page mentions a 10-year base warranty; PromptQuorum could not reconcile the two, so ask BigBlue which applies. The page states no US state rules, no UL listing and no local API. Its FAQ says a microinverter is not include
+- Local Control: What Each Vendor Documents
+- **Local control is documented per model, not per brand.** All statements below were read on 23 December 2026.
+- Zendure: the [zenSDK](https://github.com/Zendure/zenSDK) offers a local HTTP REST API, mDNS and MQTT for the SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ and 2400 Pro. Zendure states that under EN 18031 HTTP requests are not supported by default and that the local API is enabled by 
+- EcoFlow: Local Mode ([EcoFlow post](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), dated 26 November 2026) is built into the STREAM 5000 and STREAM AC 5000; the STREAM Ultra, Ultra X, Max, AC and AC Pro cannot activate it alone, only inside a 5000-series session. It is off by default and n
+- Anker: the [official Home Assistant integration](https://github.com/anker-charging/ha-anker-solix-official) (MIT licence) states that it works “via local Modbus TCP. No cloud required” and lists the Solarbank Max AC, Max, 4 E5000 Pro and the Power Dock; Modbus TCP must first be enabled in the Anker 
+- Bluetti: Home Assistant\'s [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) page states that the integration works over the local network with no account, API key or cloud service, and lists the Balco 260 among devices reported to work; Modbus TCP is off by default and is
+- If local control is a hard requirement, check the exact model against the vendor\'s own list before buying: documented support differs between models of the same brand.
+- Models Reviewed Elsewhere but Not Listed for the US
+- TechRadar\'s review of the STREAM Ultra X (published 9 June 2026) describes a 3.84 kWh product at £1,499 / €1,427 and says the reviewer could not find it on sale in the US; it also notes that some AI features need a paid app subscription ([TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultr
+- Independent tests exist for products sold in Germany. home&smart (state of 23 December 2026) names the Anker SOLIX Solarbank 4 E5000 Pro as its single-test winner (91/100, tested in July 2026) and the Zendure SolarFlow 800 Pro as its field-test winner (seven storage units, each with one 500 W module
+- Capacity Sizing: Three Published Rules
+- **Published rules of thumb differ, and none is a vendor sizing formula.** Verbraucherzentrale Niedersachsen suggests about 1 kWh of storage per 1,000 kWh of yearly consumption. netzwelt cites a recommendation from HTW Berlin of at most 1.5 kWh per kWp, which PromptQuorum multiplies out to about 1.2 
+- This guide is general information, not legal, tax or electrical advice. Plug-in solar rules and product safety requirements differ by state, utility and landlord or HOA; check them before you buy or install anything.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Price, stock, installation states, read on 23 December 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Price, specifications, warranty, read on 23 December 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Mode models and conditions, read on 23 December 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Supported models, read on 23 December 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Supported models and setup, read on 23 December 2026
+- https://github.com/Zendure/zenSDK
+- Local interface, read on 23 December 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Setup and supported devices, read on 23 December 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Local Modbus TCP and tested devices, read on 23 December 2026
+- Anker SOLIX US storefront
+- Home page product categories, read on 23 December 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Launch banner and 404 status, read on 23 December 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Launch list price and capacity, read on 23 December 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Availability and European price, read on 23 December 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Review of the STREAM Ultra X, read on 23 December 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Price, availability and release dates, read on 23 December 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Production and savings estimates, read on 23 December 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Sizing rule and cost range, read on 23 December 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Sizing advice, read on 23 December 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- German single and field tests, read on 23 December 2026
+- No, it is optional. EnergySage (updated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month; a battery pays back only if your utility credits exports well below the import rate. Verbraucherzentrale Niedersachsen gives 200–400 € per kWh as
+- Which balcony solar batteries are listed for sale in the US?
+- Read on 23 December 2026: [EcoFlow\'s US page](https://us.ecoflow.com/products/stream-ultra) lists the STREAM Ultra at $1,499 and sold out; [BigBlue\'s store](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) lists the POWAFREE H1 bundle at $699.99 with Add To Cart; the home page of [
+- Which balcony battery can be controlled locally from Home Assistant?
+- Per the vendors\' own pages, read on 23 December 2026: Anker documents local Modbus TCP for the Solarbank 4 E5000 Pro, Max AC and Max; EcoFlow\'s official integration covers the STREAM 5000 and STREAM AC 5000; Zendure\'s zenSDK covers the SolarFlow 800 to 2400 families with HTTP off by default. Home
+- Can I buy Anker SOLIX Solarbank for balcony solar in the US?
+- The home page of Anker\'s US storefront ([ankersolix.com](https://ankersolix.com)) listed no Solarbank on 23 December 2026. For Europe, Notebookcheck (15 May 2026) gives the Solarbank 4 E5000 Pro a €1,999 launch list price (MSRP), and The Gadgeteer reports no US release date from Anker for the Solar
+- How much battery capacity does an 800 W balcony system need?
+- Published rules differ. Verbraucherzentrale Niedersachsen suggests about 1 kWh per 1,000 kWh of yearly consumption; netzwelt cites HTW Berlin\'s at most 1.5 kWh per kWp (about 1.2 kWh for 800 W by PromptQuorum\'s multiplication) and advises starting at 2–3 kWh if the storage is expandable. No vendor
+- Is EcoFlow\'s STREAM Ultra available outside Utah?
+- EcoFlow\'s US page (read on 23 December 2026) says in one note that plug-in installation is currently permitted in Utah, Maryland, Connecticut and Colorado, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340). The two statements differ, so ask EcoFlow an
+- Does the Bluetti Balco work locally with Home Assistant?
+- Home Assistant\'s [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) page (read on 23 December 2026) states that the integration works over the local network with no account, API key or cloud service and lists the Balco 260 among devices reported to work; the Balco 500 is n
+- [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — local control and store status brand by brand
+- [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — when storage pays back and when it does not
+- [Is Plug-In (Balcony) Solar Legal in My State? US State Guide](/balcony-solar/balcony-solar-legal-us-states) — state-by-state rules for plug-in solar
+- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules and entry prices
+- [Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — local monitoring and automation hardware
+- Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
+- Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
+- Listed at $1,499 and sold out on EcoFlow\'s US page, read on 23 December 2026.
+- Listed at $699.99 against $1,399 on BigBlue\'s store, read on 23 December 2026.
+- Local HTTP, mDNS and MQTT interface (zenSDK); US kit page returned 404.
+- Official Home Assistant integration over local Modbus TCP; no Solarbank on the US storefront.
+- Baterías solares de balcón comparadas (2026): stock en EE. UU., precios y control local
+- Baterías solares de balcón 2026: stock y control local
+- Una batería permite que un sistema solar de balcón guarde el excedente del día para la noche en lugar de exportarlo. Es opcional. Esta página compara cuatro familias de baterías según lo que declaran sus propios fabricantes, leído el 23 de diciembre de 2026; PromptQuorum no probó ninguna.
+- Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
+- batería para solar de balcón
+- powafree balcony solar h1
+- batería de almacenamiento para balcón
+- ranking baterías solares de balcón
+- comparativa almacenamiento solar de balcón
+- ecoflow stream ultra balcón
+- **La página de EcoFlow en EE. UU., leída el 23 de diciembre de 2026, lista el STREAM Ultra a 1.499 USD y agotado; PromptQuorum no halló Solarbank en la tienda estadounidense de Anker y la página de kits de Zendure da un 404. PromptQuorum no las probó.**
+- ¿Qué batería solar de balcón se puede comprar en EE. UU. y la necesito?
+- Una batería es opcional. En las páginas de los propios fabricantes, leídas el 23 de diciembre de 2026, el STREAM Ultra de EcoFlow figura a 1.499 USD y agotado, el POWAFREE H1 de BigBlue a 699,99 USD con botón de compra, la tienda de Anker para EE. UU. no muestra ningún Solarbank y la página de kits 
+- EcoFlow STREAM Ultra: 1.499 USD en la página de EcoFlow para EE. UU., agotado, sin fecha de reposición
+- BigBlue POWAFREE H1: 699,99 USD en la tienda de BigBlue frente a 1.399 USD de precio publicado
+- Zendure SolarFlow: interfaz local documentada; la página de kits para EE. UU. devolvió un 404
+- Anker SOLIX Solarbank: sin Solarbank en la tienda de EE. UU.; precio de lanzamiento en la UE de 1.999 €
+- El control local se documenta por modelo, no por marca
+- Cómo los comparó PromptQuorum
+- EcoFlow STREAM Ultra: página de EE. UU., precio y stock
+- BigBlue POWAFREE Balcony Solar H1: precio publicado y especificaciones
+- Control local: lo que documenta cada fabricante
+- Modelos reseñados en otros sitios pero no listados para EE. UU.
+- Dimensionado de la capacidad: tres reglas publicadas
+- Una batería es opcional. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al mes; que el almacenamiento se amortice depende de tu tarifa.
+- EcoFlow STREAM Ultra: 1.499 USD en la página de EcoFlow para EE. UU. (precio habitual 1.599 USD), figura como agotado y como artículo de reserva sin fecha de reposición, leído el 23 de diciembre de 2026.
+- La página de EcoFlow para EE. UU. nombra Utah, Maryland, Connecticut y Colorado para la instalación enchufable en una nota, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 340); las dos afirmaciones difieren.
+- La tienda de BigBlue lista el POWAFREE Balcony Solar H1 (2.560 Wh) a 699,99 USD frente a 1.399,00 USD de precio publicado, con botón de compra, leído el 23 de diciembre de 2026; la página no indica normas estatales de EE. UU. ni API local.
+- El control local se documenta por modelo: Anker para la Solarbank 4 E5000 Pro (Modbus TCP), EcoFlow para la serie STREAM 5000 y Zendure mediante zenSDK para las familias SolarFlow 800 a 2400 (HTTP desactivado por defecto).
+- La tienda de Anker para EE. UU. no listaba ningún Solarbank el 23 de diciembre de 2026; Notebookcheck (15 de mayo de 2026) da a la Solarbank 4 E5000 Pro un precio de lanzamiento de 1.999 € en Europa. La página del SolarFlow Kit de Zendure para EE. UU. devolvió un 404.
+- PromptQuorum no probó estas baterías; la comparación se basa en las páginas de los fabricantes y en las reseñas enlazadas, leídas el 23 de diciembre de 2026.
+- 1.499 USD (habitual 1.599 USD)
+- Solo dentro de una sesión Local Mode de la serie 5000
+- Disponibilidad en EE. UU.
+- Agotado; reserva; sin fecha de reposición
+- 699,99 USD oferta (1.399 USD publicado)
+- App por Wi-Fi; sin API local indicada
+- Disponibilidad en EE. UU.
+- Botón de compra en la tienda de BigBlue
+- Sin precio en EE. UU.; kit 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP desactivado)
+- Disponibilidad en EE. UU.
+- Página de kits para EE. UU.: 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Sin precio en EE. UU.; 1.999 € en la UE
+- Modbus TCP; integración oficial de Home Assistant
+- Disponibilidad en EE. UU.
+- Sin Solarbank en la tienda de EE. UU.
+- Disponibilidad en EE. UU.
+- Leído el 23 de diciembre de 2026 en las páginas de los propios fabricantes y en las fuentes de abajo. Los precios cambian con las promociones; 1.999 € es el precio de lista de lanzamiento de Anker en Europa (PVPR), no un precio de EE. UU. Los precios en tu país pueden variar según impuestos locales.
+- **Una batería es opcional.** Sin ella, un sistema de balcón cede el excedente a la vivienda y a la red; con ella, el excedente se guarda para la noche. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al
+- Que el almacenamiento se amortice depende de lo que tu compañía abona por la energía exportada y de lo que pagas por importar; ningún umbral único sirve para todas las tarifas (consulta [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar)).
+- Una batería solar de balcón solo merece la pena cuando tu compañía abona la energía exportada muy por debajo de lo que cobra por importarla.
+- Si tu compañía te abona casi el precio completo por el excedente, una batería resuelve un problema que no tienes.
+- Cómo los comparó PromptQuorum
+- **PromptQuorum leyó la página de cada fabricante el 23 de diciembre de 2026 y comparó cuatro cosas: si el producto se vende en EE. UU., el precio publicado y la tienda, la capacidad indicada por el fabricante y el control local que documenta.** PromptQuorum no probó ninguna de estas baterías; cuando
+- EcoFlow STREAM Ultra: página de EE. UU., precio y stock
+- **La página de EcoFlow para EE. UU., leída el 23 de diciembre de 2026, lista el STREAM Ultra a 1.499 USD (precio habitual 1.599 USD) y lo muestra como agotado, como artículo de reserva que se envía cuando haya stock; no da fecha de reposición.** EcoFlow indica una capacidad de 1,92–11,52 kWh, 1.200 
+- Sobre las normas de instalación, la misma página dice dos cosas: una nota afirma que la instalación enchufable está permitida actualmente en Utah, Maryland, Connecticut y Colorado, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 34
+- BigBlue POWAFREE Balcony Solar H1: precio publicado y especificaciones
+- **La tienda propia de BigBlue, leída el 23 de diciembre de 2026, lista el paquete POWAFREE Balcony Solar H1 (R800 + C2500) a 699,99 USD frente a un precio publicado de 1.399,00 USD, con botón de compra.** BigBlue indica 2.560 Wh de almacenamiento LiFePO4, 800 W de entrada y salida, batería IP65, pan
+- La tabla de especificaciones indica 3 años de garantía, mientras que una nota de campaña de 2024 en la misma página menciona 10 años de garantía base; PromptQuorum no pudo conciliar ambas, así que pregunta a BigBlue cuál se aplica. La página no indica normas estatales de EE. UU., ni certificación UL
+- Control local: lo que documenta cada fabricante
+- **El control local se documenta por modelo, no por marca.** Todas las afirmaciones de abajo se leyeron el 23 de diciembre de 2026.
+- Zendure: el [zenSDK](https://github.com/Zendure/zenSDK) ofrece una API REST HTTP local, mDNS y MQTT para los SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ y 2400 Pro. Zendure indica que, según la norma EN 18031, las solicitudes HTTP no se admiten por defecto y que la API local se act
+- EcoFlow: Local Mode ([publicación de EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), fechada el 26 de noviembre de 2026) está integrado en el STREAM 5000 y el STREAM AC 5000; el STREAM Ultra, Ultra X, Max, AC y AC Pro no pueden activarlo por sí solos, solo dentro de una sesión de l
+- Anker: la [integración oficial de Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licencia MIT) afirma que funciona mediante Modbus TCP local, sin necesidad de la nube, y lista la Solarbank Max AC, Max, 4 E5000 Pro y el Power Dock; Modbus TCP debe activarse primero en la 
+- Bluetti: la página de Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) indica que la integración funciona en la red local sin cuenta, clave de API ni servicio en la nube, y lista el Balco 260 entre los dispositivos con funcionamiento notificado; Modbu
+- Si el control local es imprescindible, comprueba el modelo exacto en la lista del propio fabricante antes de comprar: la compatibilidad documentada difiere entre modelos de la misma marca.
+- Modelos reseñados en otros sitios pero no listados para EE. UU.
+- La reseña de TechRadar del STREAM Ultra X (publicada el 9 de junio de 2026) describe un producto de 3,84 kWh a 1.499 £ / 1.427 € y dice que el autor no lo encontró a la venta en EE. UU.; también señala que algunas funciones de IA requieren una suscripción de pago a la app ([TechRadar](https://www.te
+- Existen pruebas independientes de productos vendidos en Alemania. home&smart (estado del 23 de diciembre de 2026) nombra la Anker SOLIX Solarbank 4 E5000 Pro ganadora de su prueba individual (91/100, probada en julio de 2026) y el Zendure SolarFlow 800 Pro ganador de su prueba de campo (siete unidad
+- Dimensionado de la capacidad: tres reglas publicadas
+- **Las reglas prácticas publicadas difieren y ninguna es una fórmula de dimensionado de un fabricante.** Verbraucherzentrale Niedersachsen sugiere aproximadamente 1 kWh de almacenamiento por cada 1.000 kWh de consumo anual. netzwelt cita una recomendación de la HTW Berlin de como máximo 1,5 kWh por k
+- Esta guía es información general, no asesoramiento jurídico, fiscal ni eléctrico. Las normas de energía solar enchufable y los requisitos de seguridad de los productos difieren según el estado, la compañía eléctrica y el propietario o la comunidad de vecinos; compruébalos antes de comprar o instalar
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Precio, stock y estados de instalación, leído el 23 de diciembre de 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Precio, especificaciones y garantía, leído el 23 de diciembre de 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modelos y condiciones de Local Mode, leído el 23 de diciembre de 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Modelos compatibles, leído el 23 de diciembre de 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Modelos compatibles y configuración, leído el 23 de diciembre de 2026
+- https://github.com/Zendure/zenSDK
+- Interfaz local, leído el 23 de diciembre de 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Configuración y dispositivos compatibles, leído el 23 de diciembre de 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP local y dispositivos probados, leído el 23 de diciembre de 2026
+- Anker SOLIX US storefront
+- Categorías de producto de la página de inicio, leído el 23 de diciembre de 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Aviso de lanzamiento y estado 404, leído el 23 de diciembre de 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Precio de lista de lanzamiento y capacidad, leído el 23 de diciembre de 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Disponibilidad y precio europeo, leído el 23 de diciembre de 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Reseña del STREAM Ultra X, leído el 23 de diciembre de 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Precio, disponibilidad y fechas de lanzamiento, leído el 23 de diciembre de 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Estimaciones de producción y ahorro, leído el 23 de diciembre de 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Regla de dimensionado y rango de costes, leído el 23 de diciembre de 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Consejos de dimensionado, leído el 23 de diciembre de 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Pruebas individuales y de campo alemanas, leído el 23 de diciembre de 2026
+- ¿Necesito una batería para la energía solar de balcón?
+- No, es opcional. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al mes; una batería solo se amortiza si tu compañía abona las exportaciones muy por debajo del precio de importación. Verbraucherzentrale
+- ¿Qué baterías solares de balcón figuran a la venta en EE. UU.?
+- Leído el 23 de diciembre de 2026: la [página de EcoFlow para EE. UU.](https://us.ecoflow.com/products/stream-ultra) lista el STREAM Ultra a 1.499 USD y agotado; la [tienda de BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) lista el paquete POWAFREE H1 a 699,99 USD con botón
+- ¿Qué batería de balcón se puede controlar localmente desde Home Assistant?
+- Según las páginas de los propios fabricantes, leídas el 23 de diciembre de 2026: Anker documenta Modbus TCP local para la Solarbank 4 E5000 Pro, Max AC y Max; la integración oficial de EcoFlow cubre el STREAM 5000 y el STREAM AC 5000; el zenSDK de Zendure cubre las familias SolarFlow 800 a 2400 con 
+- ¿Puedo comprar Anker SOLIX Solarbank para energía solar de balcón en EE. UU.?
+- La página de inicio de la tienda de Anker para EE. UU. ([ankersolix.com](https://ankersolix.com)) no listaba ningún Solarbank el 23 de diciembre de 2026. Para Europa, Notebookcheck (15 de mayo de 2026) da a la Solarbank 4 E5000 Pro un precio de lista de lanzamiento (PVPR) de 1.999 €, y The Gadgeteer
+- ¿Cuánta capacidad de batería necesita un sistema de balcón de 800 W?
+- Las reglas publicadas difieren. Verbraucherzentrale Niedersachsen sugiere aproximadamente 1 kWh por cada 1.000 kWh de consumo anual; netzwelt cita como máximo 1,5 kWh por kWp de la HTW Berlin (unos 1,2 kWh para 800 W según la multiplicación de PromptQuorum) y aconseja empezar con 2–3 kWh si el almac
+- ¿Está disponible el STREAM Ultra de EcoFlow fuera de Utah?
+- La página de EcoFlow para EE. UU. (leída el 23 de diciembre de 2026) dice en una nota que la instalación enchufable está permitida actualmente en Utah, Maryland, Connecticut y Colorado, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.
+- ¿Funciona el Bluetti Balco en local con Home Assistant?
+- La página de Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (leída el 23 de diciembre de 2026) indica que la integración funciona en la red local sin cuenta, clave de API ni servicio en la nube y lista el Balco 260 entre los dispositivos con funcion
+- [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — control local y estado de las tiendas, marca por marca
+- [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — cuándo se amortiza el almacenamiento y cuándo no
+- [¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — normas estatales para la energía solar enchufable
+- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento y precios de entrada
+- [Mejores Mini PC para Home Assistant + IA Local (2026)](/es/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitorización y automatización
+- Baterías solares de balcón comparadas (2026): stock en EE. UU., precios y control local
+- Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
+- Listado a 1.499 USD y agotado en la página de EcoFlow para EE. UU., leído el 23 de diciembre de 2026.
+- Listado a 699,99 USD frente a 1.399 USD en la tienda de BigBlue, leído el 23 de diciembre de 2026.
+- Interfaz local HTTP, mDNS y MQTT (zenSDK); la página de kits para EE. UU. devolvió un 404.
+- Integración oficial de Home Assistant mediante Modbus TCP local; sin Solarbank en la tienda de EE. UU.
+- Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local
+- Baterias solares de varanda 2026: estoque e controle local
+- Uma bateria permite que um sistema solar de varanda guarde o excedente do dia para a noite em vez de exportá-lo. Ela é opcional. Esta página compara quatro famílias de baterias pelo que os próprios fabricantes declaram, lido em 23 de dezembro de 2026; a PromptQuorum não testou nenhuma delas.
+- Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
+- Compradores nos EUA que avaliam armazenamento em bateria para um sistema solar de varanda
+- bateria para energia solar de varanda
+- powafree balcony solar h1
+- bateria de armazenamento para varanda
+- ranking baterias solares de varanda
+- comparativo armazenamento solar de varanda
+- ecoflow stream ultra varanda
+- preciso de bateria para energia solar de varanda
+- **A página da EcoFlow nos EUA, lida em 23 de dezembro de 2026, lista o STREAM Ultra a US$ 1.499 e esgotado; a PromptQuorum não achou Solarbank na loja americana da Anker e a página de kits da Zendure dá 404. A PromptQuorum não testou estas baterias.**
+- Qual bateria solar de varanda dá para comprar nos EUA e eu preciso de uma?
+- Uma bateria é opcional. Nas páginas dos próprios fabricantes, lidas em 23 de dezembro de 2026, o STREAM Ultra da EcoFlow aparece a US$ 1.499 e esgotado, o POWAFREE H1 da BigBlue a US$ 699,99 com botão de compra, a loja da Anker nos EUA não mostra nenhum Solarbank e a página de kits da Zendure nos EU
+- EcoFlow STREAM Ultra: US$ 1.499 na página da EcoFlow nos EUA, esgotado, sem data de reposição
+- BigBlue POWAFREE H1: US$ 699,99 na loja da BigBlue contra US$ 1.399 de preço listado
+- Zendure SolarFlow: interface local documentada; a página de kits nos EUA deu 404
+- Anker SOLIX Solarbank: sem Solarbank na loja dos EUA; preço de lista de lançamento na UE de 1.999 €
+- O controle local é documentado por modelo, não por marca
+- Como a PromptQuorum comparou
+- EcoFlow STREAM Ultra: página nos EUA, preço e estoque
+- BigBlue POWAFREE Balcony Solar H1: preço listado e especificações
+- Controle local: o que cada fabricante documenta
+- Modelos analisados em outros sites, mas não listados para os EUA
+- Dimensionamento da capacidade: três regras publicadas
+- Uma bateria é opcional. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês; se o armazenamento se paga depende da sua tarifa.
+- EcoFlow STREAM Ultra: US$ 1.499 na página da EcoFlow nos EUA (preço regular US$ 1.599), exibido como esgotado e como item de pré-venda sem data de reposição, lido em 23 de dezembro de 2026.
+- A página da EcoFlow nos EUA cita Utah, Maryland, Connecticut e Colorado para a instalação plug-in em uma nota, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340); as duas afirmações diferem.
+- A loja da BigBlue lista o POWAFREE Balcony Solar H1 (2.560 Wh) a US$ 699,99 contra um preço listado de US$ 1.399,00, com botão de compra, lido em 23 de dezembro de 2026; a página não informa regras estaduais dos EUA nem API local.
+- O controle local é documentado por modelo: a Anker para a Solarbank 4 E5000 Pro (Modbus TCP), a EcoFlow para a série STREAM 5000 e a Zendure por meio do zenSDK para as famílias SolarFlow 800 a 2400 (HTTP desativado por padrão).
+- A loja da Anker nos EUA não listava nenhum Solarbank em 23 de dezembro de 2026; o Notebookcheck (15 de maio de 2026) informa para a Solarbank 4 E5000 Pro um preço de lista de lançamento de 1.999 € na Europa. A página do SolarFlow Kit da Zendure nos EUA deu 404.
+- A PromptQuorum não testou estas baterias; a comparação se baseia nas páginas dos fabricantes e nas análises vinculadas, todas lidas em 23 de dezembro de 2026.
+- US$ 1.499 (regular US$ 1.599)
+- Só dentro de uma sessão Local Mode da série 5000
+- Esgotado; pré-venda; sem data de reposição
+- US$ 699,99 promo (US$ 1.399 listado)
+- App por Wi-Fi; sem API local informada
+- Botão de compra na loja da BigBlue
+- Sem preço nos EUA; kit com 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP desativado)
+- Página de kits nos EUA: 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Sem preço nos EUA; 1.999 € na UE
+- Modbus TCP; integração oficial do Home Assistant
+- Sem Solarbank na loja dos EUA
+- Lido em 23 de dezembro de 2026 nas páginas dos próprios fabricantes e nas fontes abaixo. Os preços mudam com promoções; 1.999 € é o preço de lista de lançamento da Anker na Europa (MSRP), não um preço dos EUA. Os preços no Brasil podem variar bastante devido a impostos de importação. Os valores estã
+- **Uma bateria é opcional.** Sem ela, um sistema de varanda entrega o excedente à casa e à rede; com ela, o excedente é guardado para a noite. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês 
+- Se o armazenamento se paga depende do que a sua distribuidora credita pela energia exportada e do que você paga para importar; nenhum limite único serve para todas as tarifas (veja [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar)). A
+- Uma bateria solar de varanda só vale a pena quando a sua distribuidora credita a energia exportada bem abaixo do que cobra para importá-la.
+- Se a sua distribuidora paga quase o valor cheio pelo excedente, uma bateria resolve um problema que você não tem.
+- Como a PromptQuorum comparou
+- **A PromptQuorum leu a página de cada fabricante em 23 de dezembro de 2026 e comparou quatro pontos: se o produto é vendido nos EUA, o preço listado e a loja, a capacidade informada pelo fabricante e o controle local que ele documenta.** A PromptQuorum não testou nenhuma destas baterias; quando uma 
+- EcoFlow STREAM Ultra: página nos EUA, preço e estoque
+- **A página da EcoFlow nos EUA, lida em 23 de dezembro de 2026, lista o STREAM Ultra a US$ 1.499 (preço regular US$ 1.599) e o mostra como esgotado, como item de pré-venda enviado quando houver estoque; não há data de reposição.** A EcoFlow informa capacidade de 1,92–11,52 kWh, saída CA de 1.200 W co
+- Sobre as regras de instalação, a mesma página diz duas coisas: uma nota afirma que a instalação plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340). A EcoFlow 
+- BigBlue POWAFREE Balcony Solar H1: preço listado e especificações
+- **A loja própria da BigBlue, lida em 23 de dezembro de 2026, lista o pacote POWAFREE Balcony Solar H1 (R800 + C2500) a US$ 699,99 contra um preço listado de US$ 1.399,00, com botão de compra.** A BigBlue informa 2.560 Wh de armazenamento LiFePO4, 800 W de entrada e saída, bateria IP65, painel IP67, 
+- A tabela de especificações indica 3 anos de garantia, enquanto uma nota de campanha de 2024 na mesma página menciona 10 anos de garantia básica; a PromptQuorum não conseguiu conciliar as duas, então pergunte à BigBlue qual vale. A página não informa regras estaduais dos EUA, certificação UL nem API 
+- Controle local: o que cada fabricante documenta
+- **O controle local é documentado por modelo, não por marca.** Todas as afirmações abaixo foram lidas em 23 de dezembro de 2026.
+- Zendure: o [zenSDK](https://github.com/Zendure/zenSDK) oferece uma API REST HTTP local, mDNS e MQTT para os SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ e 2400 Pro. A Zendure informa que, conforme a EN 18031, as solicitações HTTP não são aceitas por padrão e que a API local é ativad
+- EcoFlow: o Local Mode ([publicação da EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), datada de 26 de novembro de 2026) está integrado ao STREAM 5000 e ao STREAM AC 5000; o STREAM Ultra, Ultra X, Max, AC e AC Pro não conseguem ativá-lo sozinhos, apenas dentro de uma sessão da série
+- Anker: a [integração oficial do Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licença MIT) afirma que funciona via Modbus TCP local, sem necessidade de nuvem, e lista a Solarbank Max AC, Max, 4 E5000 Pro e o Power Dock; o Modbus TCP precisa ser ativado primeiro no app d
+- Bluetti: a página do Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) informa que a integração funciona na rede local sem conta, chave de API ou serviço em nuvem e lista o Balco 260 entre os dispositivos com funcionamento relatado; o Modbus TCP vem de
+- Se o controle local é indispensável, confira o modelo exato na lista do próprio fabricante antes de comprar: o suporte documentado difere entre modelos da mesma marca.
+- Modelos analisados em outros sites, mas não listados para os EUA
+- A análise do STREAM Ultra X pelo TechRadar (publicada em 9 de junho de 2026) descreve um produto de 3,84 kWh a £ 1.499 / € 1.427 e diz que o autor não o encontrou à venda nos EUA; também observa que alguns recursos de IA exigem assinatura paga do app ([TechRadar](https://www.techradar.com/pro/ecoflo
+- Existem testes independentes de produtos vendidos na Alemanha. O home&smart (estado de 23 de dezembro de 2026) nomeia a Anker SOLIX Solarbank 4 E5000 Pro como vencedora do teste individual (91/100, testada em julho de 2026) e o Zendure SolarFlow 800 Pro como vencedor do teste de campo (sete unidades
+- Dimensionamento da capacidade: três regras publicadas
+- **As regras práticas publicadas diferem e nenhuma é uma fórmula de dimensionamento de fabricante.** A Verbraucherzentrale Niedersachsen sugere cerca de 1 kWh de armazenamento para cada 1.000 kWh de consumo anual. A netzwelt cita uma recomendação da HTW Berlin de no máximo 1,5 kWh por kWp, que a Prom
+- Este guia é informação geral, não aconselhamento jurídico, fiscal ou elétrico. As regras de energia solar plug-in e os requisitos de segurança dos produtos diferem conforme o estado, a distribuidora e o proprietário ou condomínio; confira-os antes de comprar ou instalar qualquer coisa.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Preço, estoque e estados de instalação, lido em 23 de dezembro de 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Preço, especificações e garantia, lido em 23 de dezembro de 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modelos e condições do Local Mode, lido em 23 de dezembro de 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Modelos compatíveis, lido em 23 de dezembro de 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Modelos compatíveis e configuração, lido em 23 de dezembro de 2026
+- https://github.com/Zendure/zenSDK
+- Interface local, lido em 23 de dezembro de 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Configuração e dispositivos compatíveis, lido em 23 de dezembro de 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP local e dispositivos testados, lido em 23 de dezembro de 2026
+- Anker SOLIX US storefront
+- Categorias de produto da página inicial, lido em 23 de dezembro de 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Aviso de lançamento e status 404, lido em 23 de dezembro de 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Preço de lista de lançamento e capacidade, lido em 23 de dezembro de 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Disponibilidade e preço europeu, lido em 23 de dezembro de 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Análise do STREAM Ultra X, lido em 23 de dezembro de 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Preço, disponibilidade e datas de lançamento, lido em 23 de dezembro de 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Estimativas de produção e economia, lido em 23 de dezembro de 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Regra de dimensionamento e faixa de custo, lido em 23 de dezembro de 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Orientação de dimensionamento, lido em 23 de dezembro de 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Testes individuais e de campo alemães, lido em 23 de dezembro de 2026
+- Não, é opcional. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês; uma bateria só se paga se a sua distribuidora credita as exportações bem abaixo do preço de importação. A Verbraucherzentral
+- Quais baterias solares de varanda estão à venda nos EUA?
+- Lido em 23 de dezembro de 2026: a [página da EcoFlow nos EUA](https://us.ecoflow.com/products/stream-ultra) lista o STREAM Ultra a US$ 1.499 e esgotado; a [loja da BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) lista o pacote POWAFREE H1 a US$ 699,99 com botão de compra; a
+- Qual bateria de varanda pode ser controlada localmente pelo Home Assistant?
+- Segundo as páginas dos próprios fabricantes, lidas em 23 de dezembro de 2026: a Anker documenta Modbus TCP local para a Solarbank 4 E5000 Pro, Max AC e Max; a integração oficial da EcoFlow cobre o STREAM 5000 e o STREAM AC 5000; o zenSDK da Zendure cobre as famílias SolarFlow 800 a 2400, com HTTP de
+- Posso comprar a Anker SOLIX Solarbank para energia solar de varanda nos EUA?
+- A página inicial da loja da Anker nos EUA ([ankersolix.com](https://ankersolix.com)) não listava nenhum Solarbank em 23 de dezembro de 2026. Para a Europa, o Notebookcheck (15 de maio de 2026) informa para a Solarbank 4 E5000 Pro um preço de lista de lançamento (MSRP) de 1.999 €, e o The Gadgeteer r
+- Quanta capacidade de bateria um sistema de varanda de 800 W precisa?
+- As regras publicadas diferem. A Verbraucherzentrale Niedersachsen sugere cerca de 1 kWh para cada 1.000 kWh de consumo anual; a netzwelt cita no máximo 1,5 kWh por kWp da HTW Berlin (cerca de 1,2 kWh para 800 W pela multiplicação da PromptQuorum) e aconselha começar com 2–3 kWh se o armazenamento fo
+- O STREAM Ultra da EcoFlow está disponível fora de Utah?
+- A página da EcoFlow nos EUA (lida em 23 de dezembro de 2026) diz em uma nota que a instalação plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340). As duas afir
+- O Bluetti Balco funciona localmente com o Home Assistant?
+- A página do Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (lida em 23 de dezembro de 2026) informa que a integração funciona na rede local sem conta, chave de API ou serviço em nuvem e lista o Balco 260 entre os dispositivos com funcionamento relat
+- [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — controle local e status das lojas, marca por marca
+- [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — quando o armazenamento se paga e quando não
+- [A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — regras estaduais para energia solar plug-in
+- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento e preços de entrada
+- [Melhores Mini PCs para Home Assistant + IA Local (2026)](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitoramento e automação
+- Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local
+- Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
+- Compradores nos EUA que avaliam armazenamento em bateria para um sistema solar de varanda
+- Listado a US$ 1.499 e esgotado na página da EcoFlow nos EUA, lido em 23 de dezembro de 2026.
+- Listado a US$ 699,99 contra US$ 1.399 na loja da BigBlue, lido em 23 de dezembro de 2026.
+- Interface local HTTP, mDNS e MQTT (zenSDK); a página de kits nos EUA deu 404.
+- Integração oficial do Home Assistant via Modbus TCP local; sem Solarbank na loja dos EUA.
+- مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
+- بطاريات الشرفة الشمسية 2026: المخزون والتحكم المحلي
+- تتيح البطارية لنظام الطاقة الشمسية للشرفة أن يحتفظ بفائض النهار لمساء اليوم بدلًا من تصديره. والبطارية اختيارية. تقارن هذه الصفحة أربع عائلات من البطاريات استنادًا إلى ما تذكره الشركات المصنعة نفسها، وقد قُرئ في 23 ديسمبر 2026؛ ولم تختبر PromptQuorum أيًّا منها.
+- مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
+- مشترون في الولايات المتحدة يدرسون تخزين الطاقة بالبطارية لنظام طاقة شمسية للشرفة
+- powafree balcony solar h1
+- مقارنة بطاريات الطاقة الشمسية للشرفة
+- **تعرض صفحة EcoFlow الأمريكية، التي قُرئت في 23 ديسمبر 2026، جهاز STREAM Ultra بسعر 1,499 دولار مع إشارة نفاد المخزون؛ ولم تجد PromptQuorum أي Solarbank في متجر Anker الأمريكي، وأعادت صفحة حزم Zendure الخطأ 404. لم تختبر PromptQuorum هذه البطاريات.**
+- أي بطارية للطاقة الشمسية للشرفة يمكن شراؤها في أمريكا، وهل أحتاج إلى واحدة؟
+- البطارية اختيارية. في صفحات الشركات المصنعة نفسها، التي قُرئت في 23 ديسمبر 2026، يظهر STREAM Ultra من EcoFlow بسعر 1,499 دولار وقد نفد من المخزون، وPOWAFREE H1 من BigBlue بسعر 699.99 دولار مع زر شراء، ولا يعرض متجر Anker الأمريكي أي Solarbank، وأعادت صفحة حزم Zendure الأمريكية الخطأ 404. لم تختبر Pr
+- EcoFlow STREAM Ultra: 1,499 دولار في الصفحة الأمريكية، نفد من المخزون، بلا موعد لإعادة التوفير
+- BigBlue POWAFREE H1: 699.99 دولار في متجر BigBlue مقابل سعر معروض 1,399 دولار
+- Zendure SolarFlow: واجهة محلية موثّقة؛ صفحة الحزم الأمريكية أعادت 404
+- Anker SOLIX Solarbank: لا Solarbank في المتجر الأمريكي؛ سعر الإطلاق في الاتحاد الأوروبي 1,999 يورو
+- يُوثَّق التحكم المحلي لكل طراز وليس لكل علامة تجارية
+- هل تحتاج فعلًا إلى بطارية؟
+- كيف أجرت PromptQuorum المقارنة
+- EcoFlow STREAM Ultra: الصفحة الأمريكية والسعر والمخزون
+- BigBlue POWAFREE Balcony Solar H1: السعر المعروض والمواصفات
+- التحكم المحلي: ما توثّقه كل شركة
+- طرازات جرت مراجعتها في مواضع أخرى لكنها غير معروضة في أمريكا
+- تحديد السعة: ثلاث قواعد منشورة
+- البطارية اختيارية. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا؛ وتعتمد جدوى التخزين على تعرفة الكهرباء لديك.
+- EcoFlow STREAM Ultra: 1,499 دولار في صفحة EcoFlow الأمريكية (السعر المعتاد 1,599 دولار)، يظهر منتهي المخزون وكمنتج حجز مسبق بلا موعد لإعادة التوفير، قُرئ في 23 ديسمبر 2026.
+- تذكر صفحة EcoFlow الأمريكية في ملاحظة واحدة أوتا وماريلاند وكونيتيكت وكولورادو للتركيب بالتوصيل المباشر، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340)؛ والعبارتان مختلفتان.
+- يعرض متجر BigBlue حزمة POWAFREE Balcony Solar H1 (2,560 واط ساعة) بسعر 699.99 دولار مقابل سعر معروض 1,399.00 دولار مع زر شراء، قُرئ في 23 ديسمبر 2026؛ ولا تذكر الصفحة قواعد الولايات الأمريكية ولا واجهة برمجة محلية.
+- يُوثَّق التحكم المحلي لكل طراز: لدى Anker لطراز Solarbank 4 E5000 Pro (Modbus TCP)، ولدى EcoFlow لسلسلة STREAM 5000، ولدى Zendure عبر zenSDK لعائلات SolarFlow من 800 إلى 2400 (HTTP معطّل افتراضيًا).
+- لم يعرض متجر Anker الأمريكي أي Solarbank في 23 ديسمبر 2026؛ وتذكر Notebookcheck (15 مايو 2026) سعر إطلاق إرشاديًا قدره 1,999 يورو لطراز Solarbank 4 E5000 Pro في أوروبا. وأعادت صفحة SolarFlow Kit الأمريكية لدى Zendure الخطأ 404.
+- لم تختبر PromptQuorum هذه البطاريات؛ وتستند المقارنة إلى صفحات الشركات المصنعة والمراجعات المرتبطة، وقد قُرئت جميعها في 23 ديسمبر 2026.
+- 1,499 دولار (المعتاد 1,599 دولار)
+- داخل جلسة Local Mode لسلسلة 5000 فقط
+- نفد؛ حجز مسبق؛ بلا موعد توفير
+- 699.99 دولار عرض (المعروض 1,399 دولار)
+- تطبيق Wi-Fi؛ لا واجهة محلية مذكورة
+- لا سعر أمريكي؛ صفحة الحزم 404
+- zenSDK: HTTP وmDNS وMQTT (HTTP معطّل)
+- صفحة الحزم الأمريكية: 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- لا سعر أمريكي؛ 1,999 يورو في أوروبا
+- Modbus TCP؛ تكامل رسمي مع Home Assistant
+- لا Solarbank في المتجر الأمريكي
+- قُرئ في 23 ديسمبر 2026 من صفحات الشركات المصنعة نفسها والمصادر أدناه. تتغير الأسعار مع العروض؛ و1,999 يورو هو سعر إطلاق Anker الإرشادي في أوروبا، وليس سعرًا أمريكيًا. الأسعار بالدولار الأمريكي واليورو.
+- هل تحتاج فعلًا إلى بطارية؟
+- **البطارية اختيارية.** من دونها يمرّ فائض نظام الشرفة إلى أحمال المنزل والشبكة؛ ومعها يُحفظ الفائض لمساء اليوم. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا ([EnergySage](https://www.energy
+- تعتمد جدوى التخزين على ما تحتسبه شركة الكهرباء مقابل الطاقة المصدَّرة وعلى ما تدفعه للاستيراد، ولا توجد عتبة واحدة تناسب كل التعرفات (راجع [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar)). ويذكر مركز المستهلك في ساكسونيا السفلى بألمانيا (قُرئ في 23
+- لا تستحق بطارية الشرفة الشمسية النظر إلا إذا كانت شركة الكهرباء تحتسب الطاقة المصدَّرة بأقل بكثير مما تتقاضاه على الاستيراد.
+- إذا كانت شركتك تحتسب الفائض بما يقارب السعر الكامل، فالبطارية تحلّ مشكلة لا تعاني منها.
+- كيف أجرت PromptQuorum المقارنة
+- **قرأت PromptQuorum صفحة كل شركة مصنِّعة في 23 ديسمبر 2026 وقارنت أربعة أمور: هل يُباع المنتج في الولايات المتحدة، والسعر المعروض والمتجر، والسعة التي تذكرها الشركة، والتحكم المحلي الذي توثّقه.** لم تختبر PromptQuorum أيًّا من هذه البطاريات؛ وحين يأتي بيان من مراجعة يسمّيها النص. ويعكس ترتيب الأقسام
+- EcoFlow STREAM Ultra: الصفحة الأمريكية والسعر والمخزون
+- **تعرض صفحة EcoFlow الأمريكية، التي قُرئت في 23 ديسمبر 2026، جهاز STREAM Ultra بسعر 1,499 دولار (السعر المعتاد 1,599 دولار) وتُظهره منتهي المخزون، كمنتج حجز مسبق يُشحن عند توفره؛ ولا تذكر موعدًا لإعادة التوفير.** وتذكر EcoFlow سعة 1.92–11.52 kWh، وخرج تيار متردد متصلًا بالشبكة بقدرة 1,200 واط، وأربع
+- وبشأن قواعد التركيب تقول الصفحة نفسها أمرين: تقول ملاحظة إن التركيب بالتوصيل المباشر مسموح حاليًا في أوتا وماريلاند وكونيتيكت وكولورادو، بينما تقول الحواشي إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340). وتذكر EcoFlow أيضًا أن الميزات الكاملة تتطلب تطبيق EcoFlow وWi-Fi، وأن الاتصال
+- BigBlue POWAFREE Balcony Solar H1: السعر المعروض والمواصفات
+- **يعرض متجر BigBlue نفسه، الذي قُرئ في 23 ديسمبر 2026، حزمة POWAFREE Balcony Solar H1 (R800 + C2500) بسعر 699.99 دولار مقابل سعر معروض 1,399.00 دولار، مع زر شراء.** وتذكر BigBlue تخزينًا بسعة 2,560 واط ساعة من LiFePO4، ودخلًا وخرجًا بقدرة 800 واط، وبطارية IP65، ولوحًا IP67، ونطاق تشغيل من −20 إلى 45
+- يذكر جدول المواصفات ضمان 3 سنوات، بينما تشير ملاحظة حملة من عام 2024 في الصفحة نفسها إلى ضمان أساسي 10 سنوات؛ ولم تتمكن PromptQuorum من التوفيق بينهما، فاسأل BigBlue أيهما ينطبق. ولا تذكر الصفحة قواعد الولايات الأمريكية ولا اعتماد UL ولا واجهة برمجة محلية. وتقول الأسئلة الشائعة إن العاكس الصغير غير 
+- التحكم المحلي: ما توثّقه كل شركة
+- **يُوثَّق التحكم المحلي لكل طراز وليس لكل علامة تجارية.** قُرئت جميع العبارات أدناه في 23 ديسمبر 2026.
+- Zendure: يوفّر [zenSDK](https://github.com/Zendure/zenSDK) واجهة REST محلية عبر HTTP وmDNS وMQTT لطرازات SolarFlow 800 و800 Plus و800 Pro و1600 AC+ و2400 AC و2400 AC+ و2400 Pro. وتذكر Zendure أن طلبات HTTP غير مدعومة افتراضيًا بموجب EN 18031، وأن الواجهة المحلية تُفعَّل بإضافة HEMS في التطبيق. ولا ي
+- EcoFlow: وضع Local Mode ([منشور EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)، بتاريخ 26 نوفمبر 2026) مدمج في STREAM 5000 وSTREAM AC 5000؛ أما STREAM Ultra وUltra X وMax وAC وAC Pro فلا تستطيع تفعيله بمفردها، بل داخل جلسة من سلسلة 5000 فقط. وهو معطّل افتراضيًا ويتطلب عدادًا ذكيًا 
+- Anker: يذكر [التكامل الرسمي مع Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (رخصة MIT) أنه يعمل عبر Modbus TCP المحلي دون حاجة إلى السحابة ويدرج Solarbank Max AC وMax و4 E5000 Pro وPower Dock؛ ويجب تفعيل Modbus TCP أولًا في تطبيق Anker.
+- Bluetti: تذكر صفحة Home Assistant الخاصة بـ [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) أن التكامل يعمل عبر الشبكة المحلية دون حساب أو مفتاح API أو خدمة سحابية، وتدرج Balco 260 ضمن الأجهزة المبلَّغ عن عملها؛ وModbus TCP معطّل افتراضيًا ويُفعَّل من صفحة الويب الخاصة ب
+- إذا كان التحكم المحلي شرطًا لازمًا، فتحقق من الطراز بالضبط في قائمة الشركة المصنعة قبل الشراء: يختلف الدعم الموثّق بين طرازات العلامة نفسها.
+- طرازات جرت مراجعتها في مواضع أخرى لكنها غير معروضة في أمريكا
+- تصف مراجعة TechRadar لجهاز STREAM Ultra X (نُشرت في 9 يونيو 2026) منتجًا بسعة 3.84 kWh بسعر 1,499 جنيهًا إسترلينيًا / 1,427 يورو، وتقول إن الكاتب لم يجده معروضًا للبيع في الولايات المتحدة؛ كما تشير إلى أن بعض ميزات الذكاء الاصطناعي تتطلب اشتراكًا مدفوعًا في التطبيق ([TechRadar](https://www.techradar
+- توجد اختبارات مستقلة لمنتجات تُباع في ألمانيا. يسمّي موقع home&smart (حتى 23 ديسمبر 2026) طراز Anker SOLIX Solarbank 4 E5000 Pro فائزًا في اختبار الوحدة المنفردة (91/100، اختُبر في يوليو 2026) وطراز Zendure SolarFlow 800 Pro فائزًا في الاختبار الميداني (سبع وحدات تخزين، لكل منها لوح بقدرة 500 واط)، 
+- تحديد السعة: ثلاث قواعد منشورة
+- **تختلف القواعد التقريبية المنشورة، وليست أيٌّ منها معادلة تحديد سعة صادرة عن شركة مصنِّعة.** يقترح مركز المستهلك في ساكسونيا السفلى نحو 1 kWh من التخزين لكل 1,000 kWh من الاستهلاك السنوي. وتنقل netzwelt توصية من HTW Berlin بحد أقصى 1.5 kWh لكل kWp، وهو ما تضربه PromptQuorum لنظام 800 واط فيعطي نحو 
+- هذا الدليل معلومات عامة وليس استشارة قانونية أو ضريبية أو كهربائية. تختلف قواعد الطاقة الشمسية بالتوصيل المباشر ومتطلبات سلامة المنتجات حسب الولاية وشركة الكهرباء والمالك أو اتحاد الملاك؛ تحقق منها قبل الشراء أو التركيب.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- السعر والمخزون وولايات التركيب، قُرئ في 23 ديسمبر 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- السعر والمواصفات والضمان، قُرئ في 23 ديسمبر 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- طرازات Local Mode وشروطه، قُرئ في 23 ديسمبر 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- الطرازات المدعومة، قُرئ في 23 ديسمبر 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- الطرازات المدعومة والإعداد، قُرئ في 23 ديسمبر 2026
+- https://github.com/Zendure/zenSDK
+- الواجهة المحلية، قُرئ في 23 ديسمبر 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- الإعداد والأجهزة المدعومة، قُرئ في 23 ديسمبر 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP المحلي والأجهزة المختبرة، قُرئ في 23 ديسمبر 2026
+- Anker SOLIX US storefront
+- فئات المنتجات في الصفحة الرئيسية، قُرئ في 23 ديسمبر 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- لافتة الإطلاق وحالة 404، قُرئ في 23 ديسمبر 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- سعر الإطلاق الإرشادي والسعة، قُرئ في 23 ديسمبر 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- التوفر والسعر الأوروبي، قُرئ في 23 ديسمبر 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- مراجعة STREAM Ultra X، قُرئ في 23 ديسمبر 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- السعر والتوفر وتواريخ الإطلاق، قُرئ في 23 ديسمبر 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- تقديرات الإنتاج والتوفير، قُرئ في 23 ديسمبر 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- قاعدة تحديد السعة ونطاق التكلفة، قُرئ في 23 ديسمبر 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- نصائح تحديد السعة، قُرئ في 23 ديسمبر 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- الاختبارات الألمانية المنفردة والميدانية، قُرئ في 23 ديسمبر 2026
+- هل أحتاج إلى بطارية للطاقة الشمسية للشرفة؟
+- لا، فهي اختيارية. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا؛ ولا تُسترد كلفة البطارية إلا إذا كانت شركة الكهرباء تحتسب الصادرات بأقل بكثير من سعر الاستيراد. ويذكر مركز المستهلك في ساكسون
+- أي بطاريات للطاقة الشمسية للشرفة معروضة للبيع في أمريكا؟
+- قُرئ في 23 ديسمبر 2026: تعرض [صفحة EcoFlow الأمريكية](https://us.ecoflow.com/products/stream-ultra) جهاز STREAM Ultra بسعر 1,499 دولار وقد نفد من المخزون؛ ويعرض [متجر BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) حزمة POWAFREE H1 بسعر 699.99 دولار مع زر شراء؛ ولم تُظهر ال
+- أي بطارية للشرفة يمكن التحكم بها محليًا من Home Assistant؟
+- بحسب صفحات الشركات المصنعة نفسها، التي قُرئت في 23 ديسمبر 2026: توثّق Anker التحكم المحلي عبر Modbus TCP لطرازات Solarbank 4 E5000 Pro وMax AC وMax؛ ويغطي تكامل EcoFlow الرسمي طرازي STREAM 5000 وSTREAM AC 5000؛ ويغطي zenSDK من Zendure عائلات SolarFlow من 800 إلى 2400 مع تعطيل HTTP افتراضيًا. وتدرج و
+- هل يمكنني شراء Anker SOLIX Solarbank للطاقة الشمسية للشرفة في أمريكا؟
+- لم تُدرج الصفحة الرئيسية لمتجر Anker الأمريكي ([ankersolix.com](https://ankersolix.com)) أي Solarbank في 23 ديسمبر 2026. وبالنسبة لأوروبا، تذكر Notebookcheck (15 مايو 2026) سعر إطلاق إرشاديًا قدره 1,999 يورو لطراز Solarbank 4 E5000 Pro، وتفيد The Gadgeteer بأن Anker لم تحدد موعد إطلاق أمريكيًا لطراز
+- ما سعة البطارية التي يحتاجها نظام شرفة بقدرة 800 واط؟
+- تختلف القواعد المنشورة. يقترح مركز المستهلك في ساكسونيا السفلى نحو 1 kWh لكل 1,000 kWh من الاستهلاك السنوي؛ وتنقل netzwelt عن HTW Berlin حدًا أقصى 1.5 kWh لكل kWp (نحو 1.2 kWh لنظام 800 واط بحسب ضرب PromptQuorum) وتنصح بالبدء بسعة 2–3 kWh إذا كان التخزين قابلًا للتوسعة. ولا تنشر أي شركة مصنِّعة معاد
+- هل STREAM Ultra من EcoFlow متاح خارج ولاية أوتا؟
+- تقول صفحة EcoFlow الأمريكية (قُرئت في 23 ديسمبر 2026) في ملاحظة إن التركيب بالتوصيل المباشر مسموح حاليًا في أوتا وماريلاند وكونيتيكت وكولورادو، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340). والعبارتان مختلفتان، فاسأل EcoFlow وراجع قواعد ولايتك؛ وهذا ليس استشارة
+- هل يعمل Bluetti Balco محليًا مع Home Assistant؟
+- تذكر صفحة Home Assistant الخاصة بـ [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (قُرئت في 23 ديسمبر 2026) أن التكامل يعمل عبر الشبكة المحلية دون حساب أو مفتاح API أو خدمة سحابية، وتدرج Balco 260 ضمن الأجهزة المبلَّغ عن عملها؛ أما Balco 500 فليس في تلك الصفحة. وتفيد Th
+- [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — التحكم المحلي وحالة المتاجر علامةً علامةً
+- [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — متى يُجدي التخزين ومتى لا يُجدي
+- [هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى](/ar/balcony-solar/balcony-solar-legal-us-states) — قواعد الولايات للطاقة الشمسية بالتوصيل المباشر
+- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول
+- [أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — عتاد محلي للمراقبة والأتمتة
+- مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
+- مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
+- مشترون في الولايات المتحدة يدرسون تخزين الطاقة بالبطارية لنظام طاقة شمسية للشرفة
+- 1,499 دولار وقد نفد من المخزون في صفحة EcoFlow الأمريكية، قُرئ في 23 ديسمبر 2026.
+- 699.99 دولار مقابل 1,399 دولار في متجر BigBlue، قُرئ في 23 ديسمبر 2026.
+- واجهة محلية عبر HTTP وmDNS وMQTT (zenSDK)؛ صفحة الحزم الأمريكية أعادت 404.
+- تكامل رسمي مع Home Assistant عبر Modbus TCP محلي؛ لا Solarbank في المتجر الأمريكي.
+- バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
+- バルコニーソーラー蓄電池比較2026：在庫とローカル制御
+- バッテリーを使うと、バルコニーソーラーの日中の余剰電力を逆潮流させずに夜まで蓄えられます。導入は任意です。このページでは4つのバッテリーを各メーカー自身の記載に基づいて比較しています（2026年12月23日閲覧）。PromptQuorumはいずれも試験していません。
+- バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
+- バルコニーソーラーへの蓄電池導入を検討している米国の購入者
+- powafree balcony solar h1
+- **EcoFlowの米国ページ（2026年12月23日閲覧）はSTREAM Ultraを1,499ドルで売り切れと表示しています。PromptQuorumはAnkerの米国ストアでSolarbankを見つけられず、ZendureのキットページはHTTP 404でした。PromptQuorumはこれらのバッテリーを試験していません。**
+- 米国で買えるバルコニーソーラー用バッテリーはどれですか。そもそも必要ですか。
+- バッテリーは任意です。各メーカーのページ（2026年12月23日閲覧）では、EcoFlowのSTREAM Ultraは1,499ドルで売り切れ、BigBlueのPOWAFREE H1は699.99ドルで購入ボタンが表示され、Ankerの米国ストアにSolarbankはなく、Zendureの米国キットページは404でした。PromptQuorumはこれらのバッテリーを試験していません。
+- EcoFlow STREAM Ultra：米国ページで1,499ドル、売り切れ、再入荷日の記載なし
+- BigBlue POWAFREE H1：BigBlueストアで699.99ドル（掲載価格は1,399ドル）
+- Zendure SolarFlow：ローカル用インターフェースを記載、米国キットページは404
+- Anker SOLIX Solarbank：米国ストアにSolarbankなし、EU発売時の希望小売価格は1,999ユーロ
+- ローカル制御はブランド単位ではなく機種単位で記載されています
+- EcoFlow STREAM Ultra：米国ページ、価格、在庫
+- BigBlue POWAFREE Balcony Solar H1：掲載価格と仕様
+- 他のサイトで取り上げられているが米国では掲載のないモデル
+- バッテリーは任意です。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています。蓄電が元を取れるかは電気料金プラン次第です。
+- EcoFlow STREAM Ultra：EcoFlowの米国ページで1,499ドル（通常価格1,599ドル）、売り切れかつ予約注文扱いで、再入荷日の記載はありません（2026年12月23日閲覧）。
+- EcoFlowの米国ページは、注記ではプラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。2つの記載は一致しません。
+- BigBlueのストアはPOWAFREE Balcony Solar H1（2,560 Wh）を掲載価格1,399.00ドルに対し699.99ドルで表示し、購入ボタンがあります（2026年12月23日閲覧）。米国の州規則やローカルAPIについての記載はありません。
+- ローカル制御は機種ごとに記載されています。AnkerはSolarbank 4 E5000 Pro（Modbus TCP）、EcoFlowはSTREAM 5000シリーズ、ZendureはzenSDKでSolarFlow 800～2400系（HTTPは初期設定でオフ）です。
+- Ankerの米国ストアは2026年12月23日時点でSolarbankを掲載していません。Notebookcheck（2026年5月15日）はSolarbank 4 E5000 Proの欧州発売時の希望小売価格を1,999ユーロとしています。ZendureのSolarFlow Kit米国ページは404でした。
+- PromptQuorumはこれらのバッテリーを試験していません。比較はメーカーのページとリンク先のレビューに基づき、いずれも2026年12月23日に閲覧した内容です。
+- 5000シリーズのLocal Modeセッション内のみ
+- zenSDK：HTTP、mDNS、MQTT（HTTPは初期オフ）
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Modbus TCP、公式Home Assistant連携
+- メーカー自身のページと下記の情報源を2026年12月23日に閲覧した内容です。価格はセールで変わります。1,999ユーロはAnkerの欧州発売時の希望小売価格で、米国の価格ではありません。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。ユーロ表記はAnkerの欧州発売価格です。
+- **バッテリーは任意です。** なければ、バルコニーシステムの余剰電力は家庭内の負荷と電力網に流れます。あれば、余剰分を夜まで蓄えられます。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています（[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)）。
+- 蓄電が元を取れるかは、電力会社が逆潮流分に支払う額と購入単価の差で決まり、すべての料金プランに合う単一の基準はありません（[バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)を参照）。ドイツのニーダーザクセン州消費者センター（2026年12月23日閲覧）は、蓄電容量1 kWhあたり200～400ユーロを多い費用帯とし、パネル2枚の小規模システムは採算性が低いとしています（[Verbraucherzentrale Niedersachsen](https://www.verbraucherzent
+- バルコニーソーラー用バッテリーが検討に値するのは、電力会社の買取額が購入単価を大きく下回る場合だけです。
+- 余剰電力がほぼ購入単価どおりに評価されるなら、バッテリーは存在しない問題への出費になります。
+- **PromptQuorumは2026年12月23日に各メーカー自身のページを読み、4点を比較しました。米国で販売されているか、掲載価格と販売ストア、メーカー記載の容量、メーカーが記載するローカル制御です。** PromptQuorumはこれらのバッテリーを試験していません。レビューに由来する記述は、本文で出典を示しています。セクションの順序は、米国の購入者が最初に知りたい点（在庫と価格）についてのPromptQuorumの判断であり、性能の順位ではありません。完成したキットは[おすすめバルコニーソーラーキット完全比較](/ja/balcony-solar/best-balcony-solar
+- EcoFlow STREAM Ultra：米国ページ、価格、在庫
+- **EcoFlowの米国ページ（2026年12月23日閲覧）は、STREAM Ultraを1,499ドル（通常価格1,599ドル）で掲載し、売り切れ、入荷次第発送の予約注文扱いと表示しています。再入荷日の記載はありません。** EcoFlowは容量1.92～11.52 kWh、系統連系AC出力1,200 W、最大2,000 W分の太陽光を受ける4系統のMPPT入力、10年保証、容量70％までの6,000サイクルを記載しています（[EcoFlow US](https://us.ecoflow.com/products/stream-ultra)）。
+- 設置規則については、同じページに2つの記載があります。注記ではプラグイン設置が現在ユタ、メリーランド、コネチカット、コロラドで認められているとし、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。EcoFlowはまた、全機能にはEcoFlowアプリとWi-Fiが必要で、BluetoothまたはLANのみの接続ではアプリの自動化などの機能が制限されると記載しています。これは法的助言ではありません。購入前に[お住まいの州の規則](/ja/balcony-solar/balcony-solar-legal-us-states)と電力会社を確認してください。
+- BigBlue POWAFREE Balcony Solar H1：掲載価格と仕様
+- **BigBlueの公式ストア（2026年12月23日閲覧）は、POWAFREE Balcony Solar H1のセット（R800 + C2500）を掲載価格1,399.00ドルに対し699.99ドルで表示し、購入ボタンがあります。** BigBlueは、LiFePO4の2,560 Wh、入出力800 W、IP65のバッテリー、IP67のパネル、動作温度−20～45 ℃、6,000サイクル以上、CE・RoHS・TÜVの認証を記載しています（[BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)）。
+- 仕様表には保証3年とありますが、同じページの2024年のキャンペーン更新には基本保証10年の記載もあります。PromptQuorumは両者を整合できなかったため、どちらが適用されるかはBigBlueに確認してください。ページには米国の州規則、UL認証、ローカルAPIの記載はありません。FAQにはマイクロインバーターは付属せずAPsystemsまたはDeyeを推奨するとありますが、セットのどの部分を指すかは書かれていません。アプリはWi-Fi接続で、Self-Storage、Self-Consumption、Customizationのモードがあります。The Gadgeteer（2026年11
+- **ローカル制御はブランド単位ではなく機種単位で記載されています。** 以下の記述はすべて2026年12月23日に閲覧した内容です。
+- Zendure：[zenSDK](https://github.com/Zendure/zenSDK)は、SolarFlow 800、800 Plus、800 Pro、1600 AC+、2400 AC、2400 AC+、2400 Pro向けにローカルのHTTP REST API、mDNS、MQTTを提供します。ZendureはEN 18031に基づきHTTPリクエストは初期設定では非対応で、アプリでHEMSを追加するとローカルAPIが有効になると記載しています。READMEにはクラウドアカウントが必要かどうかの記載はありません。Home Assistant連携の[Zendure-HA](htt
+- EcoFlow：Local Mode（[EcoFlowの投稿](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)、2026年11月26日付）はSTREAM 5000とSTREAM AC 5000に内蔵されています。STREAM Ultra、Ultra X、Max、AC、AC Proは単独では有効にできず、5000シリーズのセッション内でのみ使えます。初期設定ではオフで、対応するスマートメーターとSelf-poweredモードが必要です。EcoFlowは、リモート操作はなく、新たなデータはクラウドにアップロードされず、ローカルの履歴も
+- Anker：[公式Home Assistant連携](https://github.com/anker-charging/ha-anker-solix-official)（MITライセンス）はローカルのModbus TCPで、クラウド不要で動作すると記載し、Solarbank Max AC、Max、4 E5000 Pro、Power Dockを挙げています。Modbus TCPは先にAnkerアプリで有効にする必要があります。
+- Bluetti：Home Assistantの[Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/)のページは、この連携がアカウント、APIキー、クラウドサービスなしでローカルネットワーク上で動作すると記載し、動作報告のある機器にBalco 260を挙げています。Modbus TCPは初期設定ではオフで、機器のWebページで有効にします。Balco 500はそのページに載っていません。
+- ローカル制御が必須条件なら、購入前にメーカー自身の一覧で正確な機種を確認してください。同じブランドでも機種によって記載されている対応状況が異なります。
+- 他のサイトで取り上げられているが米国では掲載のないモデル
+- TechRadarのSTREAM Ultra Xのレビュー（2026年6月9日公開）は、3.84 kWh、1,499ポンド／1,427ユーロの製品とし、筆者は米国で販売されているのを確認できなかったと述べています。一部のAI機能にはアプリの有料サブスクリプションが必要とも記しています（[TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review)）。The Gadgeteer（2026年11月5日更新）は、AnkerがSolarbank 4の米国発売日を示していないこと
+- 日本向けの例として、EcoFlow Japanのトップページ（[jp.ecoflow.com](https://jp.ecoflow.com)）にSTREAMシリーズの製品は表示されていませんでした（2026年12月23日閲覧）。日本語の解説記事は、バルコニー向けの構成として折りたたみ式パネルとポータブル電源の組み合わせを紹介するものが目立ち（[Jackery Japan](https://www.jackery.jp/blogs/solar-power/solar-power-on-balcony)、[my-best](https://my-best.com/25632)）、系統連系型のプラ
+- ドイツ国内で販売されている製品には独立したテストがあります。home&smart（2026年12月23日時点）は、単体テストの勝者をAnker SOLIX Solarbank 4 E5000 Pro（91/100、2026年7月テスト）、実地テストの勝者をZendure SolarFlow 800 Pro（蓄電ユニット7台、それぞれ500 Wのモジュール1枚）とし、Jackery SolarVault 3 ProとEcoFlow STREAM Ultra Xがその後に続きます。サイトは、2つの勝者がテスト時期と方法の異なるものだと注記しています（[home&smart](https://www
+- **公表されている経験則は一致せず、どれもメーカーの容量算定式ではありません。** ニーダーザクセン州消費者センターは、年間消費電力1,000 kWhあたり蓄電容量およそ1 kWhを目安としています。netzweltはHTWベルリンの推奨として1 kWpあたり最大1.5 kWhを挙げ、PromptQuorumが800 Wに当てはめるとおよそ1.2 kWhです。拡張可能な蓄電池なら2～3 kWhから始めることも勧めています（[netzwelt](https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speich
+- このガイドは一般的な情報であり、法務・税務・電気工事に関する助言ではありません。プラグイン式太陽光の規則や製品の安全要件は、州、電力会社、貸主や管理組合によって異なります。購入や設置の前に確認してください。
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- 価格、在庫、設置可能な州、2026年12月23日閲覧
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Modeの対象機種と条件、2026年12月23日閲覧
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- https://github.com/Zendure/zenSDK
+- ローカル用インターフェース、2026年12月23日閲覧
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- ローカルModbus TCPと動作報告のある機器、2026年12月23日閲覧
+- Anker SOLIX US storefront
+- トップページの製品カテゴリ、2026年12月23日閲覧
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- 発売予告バナーと404の状態、2026年12月23日閲覧
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- 発売時の希望小売価格と容量、2026年12月23日閲覧
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- STREAM Ultra Xのレビュー、2026年12月23日閲覧
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- 価格、入手可否、発売日、2026年12月23日閲覧
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- 発電量と節約額の見積もり、2026年12月23日閲覧
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- 容量の目安に関する助言、2026年12月23日閲覧
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- ドイツの単体テストと実地テスト、2026年12月23日閲覧
+- いいえ、任意です。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています。バッテリーが元を取れるのは、電力会社の逆潮流分の評価が購入単価を大きく下回る場合だけです。ニーダーザクセン州消費者センターは、蓄電1 kWhあたり200～400ユーロを多い費用帯としています。[バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)も参照してください。
+- 米国で販売されているバルコニーソーラー用バッテリーはどれですか。
+- 2026年12月23日閲覧：[EcoFlowの米国ページ](https://us.ecoflow.com/products/stream-ultra)はSTREAM Ultraを1,499ドルで売り切れと表示しています。[BigBlueのストア](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)はPOWAFREE H1のセットを699.99ドルで購入ボタン付きで表示しています。[Ankerの米国ストア](https://ankersolix.com)のトップページにSolarbankは表示されていませんでした。Ze
+- Home Assistantからローカルで制御できるバルコニー用バッテリーはどれですか。
+- メーカー自身のページ（2026年12月23日閲覧）によると、AnkerはSolarbank 4 E5000 Pro、Max AC、Max向けにローカルModbus TCPを記載しています。EcoFlowの公式連携はSTREAM 5000とSTREAM AC 5000が対象です。ZendureのzenSDKはSolarFlow 800～2400系が対象で、HTTPは初期設定でオフです。Home Assistantのドキュメントには、動作報告のある機器としてBluetti Balco 260が挙がっています。PromptQuorumはいずれも試験していません。
+- 米国でAnker SOLIX Solarbankを買えますか。
+- Ankerの米国ストア（[ankersolix.com](https://ankersolix.com)）のトップページに、2026年12月23日時点でSolarbankは掲載されていませんでした。欧州についてNotebookcheck（2026年5月15日）はSolarbank 4 E5000 Proの発売時の希望小売価格を1,999ユーロとし、The GadgeteerはAnkerがSolarbank 4の米国発売日を示していないと伝えています。
+- 800 Wのバルコニーシステムにはどのくらいの容量が必要ですか。
+- 公表されている目安は一致しません。ニーダーザクセン州消費者センターは年間消費電力1,000 kWhあたり約1 kWh、netzweltはHTWベルリンの1 kWpあたり最大1.5 kWh（PromptQuorumの計算で800 Wなら約1.2 kWh）を挙げ、拡張可能なら2～3 kWhから始めることを勧めています。メーカーが容量算定式を公表している例はありません。
+- EcoFlowのSTREAM Ultraはユタ州以外でも買えますか。
+- EcoFlowの米国ページ（2026年12月23日閲覧）は、注記ではプラグイン設置が現在ユタ、メリーランド、コネチカット、コロラドで認められているとし、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。2つの記載は一致しないため、EcoFlowに確認し、お住まいの州の規則も確認してください。これは法的助言ではありません。[バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states)を参照してください。
+- Bluetti BalcoはHome Assistantでローカル動作しますか。
+- Home Assistantの[Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/)のページ（2026年12月23日閲覧）は、この連携がアカウント、APIキー、クラウドサービスなしでローカルネットワーク上で動作すると記載し、動作報告のある機器にBalco 260を挙げています。Balco 500はそのページに載っていません。The Gadgeteerは、Balcoの米国価格は未定と伝えています。
+- [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — ブランド別のローカル制御とストアの状況
+- [バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — 蓄電が元を取れる場合とそうでない場合
+- [バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states) — プラグイン式太陽光の州別規則
+- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則と入門価格
+- [Home Assistant + ローカルAIにおすすめのミニPC（2026）](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — 監視と自動化のためのローカルハードウェア
+- バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
+- バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
+- バルコニーソーラーへの蓄電池導入を検討している米国の購入者
+- EcoFlowの米国ページで1,499ドル、売り切れ（2026年12月23日閲覧）。
+- BigBlueストアで掲載価格1,399ドルに対し699.99ドル（2026年12月23日閲覧）。
+- ローカルのHTTP、mDNS、MQTTインターフェース（zenSDK）。米国キットページは404。
+- ローカルModbus TCP経由の公式Home Assistant連携。米国ストアにSolarbankなし。
+- 阳台光伏电池对比（2026）：美国库存、价格与本地控制
+- 阳台光伏电池对比2026：美国库存、价格与本地控制
+- 电池可以把阳台光伏白天的剩余电量留到晚上使用，而不是并入电网。电池是可选项。本页按各厂商自己的说明对比四个电池系列，信息于2026年12月23日读取；PromptQuorum没有测试其中任何一款。
+- 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
+- powafree balcony solar h1
+- **EcoFlow 美国页面（2026年12月23日读取）将 STREAM Ultra 标价1,499美元并显示售罄；PromptQuorum 在 Anker 美国商店未找到 Solarbank，Zendure 美国套装页面返回404。PromptQuorum 没有测试这些电池。**
+- 电池是可选项。在各厂商自己的页面上（2026年12月23日读取），EcoFlow STREAM Ultra 标价1,499美元且售罄，BigBlue POWAFREE H1 标价699.99美元并有购买按钮，Anker 美国商店未显示 Solarbank，Zendure 美国套装页面返回404。PromptQuorum 没有测试这些电池。
+- EcoFlow STREAM Ultra：美国页面标价1,499美元，售罄，未给出补货日期
+- BigBlue POWAFREE H1：BigBlue 商店699.99美元，标价1,399美元
+- Zendure SolarFlow：说明了本地接口；美国套装页面返回404
+- Anker SOLIX Solarbank：美国商店无 Solarbank；欧盟发售标价1,999欧元
+- EcoFlow STREAM Ultra：美国页面、价格与库存
+- BigBlue POWAFREE Balcony Solar H1：标价与规格
+- 电池是可选项。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元；储能是否回本取决于你的电价方案。
+- EcoFlow STREAM Ultra：EcoFlow 美国页面标价1,499美元（常规价1,599美元），显示售罄并按预订商品处理，未给出补货日期（2026年12月23日读取）。
+- EcoFlow 美国页面在一条注释中列出犹他、马里兰、康涅狄格和科罗拉多可进行插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）；两处说法不一致。
+- BigBlue 商店将 POWAFREE Balcony Solar H1（2,560 Wh）标为699.99美元，对比标价1,399.00美元，并有购买按钮（2026年12月23日读取）；页面未说明美国各州规则，也未提到本地 API。
+- 本地控制按型号说明：Anker 针对 Solarbank 4 E5000 Pro（Modbus TCP），EcoFlow 针对 STREAM 5000 系列，Zendure 通过 zenSDK 支持 SolarFlow 800 至 2400 系列（HTTP 默认关闭）。
+- Anker 美国商店在2026年12月23日未列出 Solarbank；Notebookcheck（2026年5月15日）给出 Solarbank 4 E5000 Pro 在欧洲的发售标价为1,999欧元。Zendure 的 SolarFlow Kit 美国页面返回404。
+- PromptQuorum 没有测试这些电池；对比依据是厂商页面和所链接的评测，均于2026年12月23日读取。
+- zenSDK：HTTP、mDNS、MQTT（HTTP 默认关）
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Modbus TCP；官方 Home Assistant 集成
+- 于2026年12月23日读取自厂商自己的页面和下列来源。价格会随促销变化；1,999欧元是 Anker 在欧洲的发售标价（建议零售价），不是美国价格。价格以美元和欧元标示。
+- **电池是可选项。** 没有电池时，阳台系统的剩余电量流向家中负载和电网；有电池时，剩余电量留到晚上使用。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元（[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)）。
+- 储能是否回本，取决于电力公司对上网电量的补偿和你的购电价格，没有适用于所有电价方案的单一门槛（参见[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)）。德国下萨克森州消费者中心（2026年12月23日读取）给出每千瓦时储能200–400欧元的常见成本区间，并称两块组件的小型系统经济性较差（[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-e
+- 只有当电力公司对上网电量的补偿远低于购电价格时，阳台光伏电池才值得考虑。
+- 如果电力公司几乎按全价补偿剩余电量，电池解决的就是一个你并不存在的问题。
+- **PromptQuorum 于2026年12月23日阅读了各厂商自己的页面，并比较四点：产品是否在美国销售、标价与商店、厂商给出的容量，以及厂商文档中说明的本地控制。** PromptQuorum 没有测试这些电池；某项说法来自评测时，正文会注明。各部分的顺序反映 PromptQuorum 对美国买家最先关心的问题（库存和价格）的判断，而不是性能排名。完整套装请参见[2026年最佳阳台光伏套装](/zh/balcony-solar/best-balcony-solar-kits-2026)；按品牌查看本地控制请参见[EcoFlow vs. Anker vs. Zendure](/zh/bal
+- EcoFlow STREAM Ultra：美国页面、价格与库存
+- **EcoFlow 美国页面（2026年12月23日读取）将 STREAM Ultra 标价1,499美元（常规价1,599美元），显示售罄，并注明为有货后发货的预订商品；未给出补货日期。** EcoFlow 标注容量1.92–11.52 kWh、1,200 W 并网交流输出、四路 MPPT 输入最高2,000 W 光伏、10年质保以及6,000次循环后保持70%容量（[EcoFlow 美国](https://us.ecoflow.com/products/stream-ultra)）。
+- 关于安装规则，同一页面有两种说法：一条注释称目前犹他、马里兰、康涅狄格和科罗拉多允许插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）。EcoFlow 还说明完整功能需要 EcoFlow 应用和 Wi-Fi，仅用蓝牙或局域网会限制应用自动化等功能。这不是法律意见；购买前请查看[你所在州的规则](/zh/balcony-solar/balcony-solar-legal-us-states)并咨询电力公司。
+- BigBlue POWAFREE Balcony Solar H1：标价与规格
+- **BigBlue 官方商店（2026年12月23日读取）将 POWAFREE Balcony Solar H1 套装（R800 + C2500）标为699.99美元，对比标价1,399.00美元，并有购买按钮。** BigBlue 标注2,560 Wh 磷酸铁锂储能、800 W 输入与输出、IP65 电池、IP67 组件、工作温度−20至45 °C、6,000次以上循环，以及 CE、RoHS 和 TÜV 证书（[BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)）。
+- 规格表写明质保3年，而同一页面2024年的活动更新提到10年基础质保；PromptQuorum 无法使二者一致，请向 BigBlue 询问适用哪一种。页面未说明美国各州规则、UL 认证或本地 API。其常见问题称微型逆变器不包含，并推荐 APsystems 或 Deye，但未说明指的是套装的哪一部分。应用通过 Wi-Fi 工作，有 Self-Storage、Self-Consumption 和 Customization 模式。The Gadgeteer（2026年11月5日更新）列出同样的699.99美元，对比1,399美元建议零售价，并称这是较新的产品，独立测试数据较少（[The Gadg
+- **本地控制按型号说明，而不是按品牌。** 以下所有说法均于2026年12月23日读取。
+- Zendure：[zenSDK](https://github.com/Zendure/zenSDK) 为 SolarFlow 800、800 Plus、800 Pro、1600 AC+、2400 AC、2400 AC+ 和 2400 Pro 提供本地 HTTP REST API、mDNS 和 MQTT。Zendure 称，按 EN 18031，HTTP 请求默认不受支持，需要在应用中添加 HEMS 才能启用本地 API。README 没有说明是否需要云账户。Home Assistant 集成 [Zendure-HA](https://github.com/Zendure/Zendure-HA
+- EcoFlow：Local Mode（[EcoFlow 文章](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)，日期为2026年11月26日）内置于 STREAM 5000 和 STREAM AC 5000；STREAM Ultra、Ultra X、Max、AC 和 AC Pro 不能单独启用，只能在5000系列的会话中使用。它默认关闭，需要兼容的智能电表和 Self-powered 模式。EcoFlow 称没有远程控制，不会向云端上传新数据，也没有本地历史记录。[官方 Home Assistant 集成](https://git
+- Anker：[官方 Home Assistant 集成](https://github.com/anker-charging/ha-anker-solix-official)（MIT 许可）称其通过本地 Modbus TCP 工作、无需云服务，并列出 Solarbank Max AC、Max、4 E5000 Pro 和 Power Dock；需先在 Anker 应用中启用 Modbus TCP。
+- Bluetti：Home Assistant 的 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 页面称该集成在本地网络中工作，无需账户、API 密钥或云服务，并把 Balco 260 列为有工作报告的设备；Modbus TCP 默认关闭，需在设备网页上启用。Balco 500 不在该页面上。
+- 如果本地控制是硬性要求，购买前请在厂商自己的列表中核对确切型号：同一品牌不同型号的文档支持情况并不相同。
+- TechRadar 对 STREAM Ultra X 的评测（2026年6月9日发布）描述了一款3.84 kWh、1,499英镑 / 1,427欧元的产品，并称作者未能找到其在美国销售；评测还提到部分 AI 功能需要付费订阅应用（[TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review)）。The Gadgeteer（2026年11月5日更新）称 Anker 未给出 Solarbank 4 的美国发售日期，将 Jackery HomePower 2000 Ultra
+- 德国销售的产品有独立测试。home&smart（截至2026年12月23日）将 Anker SOLIX Solarbank 4 E5000 Pro 列为单品测试第一（91/100，2026年7月测试），将 Zendure SolarFlow 800 Pro 列为实地测试第一（七套储能，各配一块500 W 组件），排在 Jackery SolarVault 3 Pro 和 EcoFlow STREAM Ultra X 之前；该网站注明两个第一名来自不同的测试时间和方法（[home&smart](https://www.homeandsmart.de/balkonkraftwerk-speiche
+- **已公布的经验规则各不相同，也没有一条是厂商的配置公式。** 下萨克森州消费者中心建议每1,000 kWh 年用电量配约1 kWh 储能。netzwelt 引述柏林应用技术大学（HTW Berlin）的建议：每 kWp 最多1.5 kWh，PromptQuorum 据此对800 W 系统计算得约1.2 kWh；若储能可扩展，建议从2–3 kWh 起步（[netzwelt](https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.h
+- 本指南为一般性信息，不构成法律、税务或电气方面的建议。插电式光伏规则和产品安全要求因州、电力公司以及房东或业主委员会而异；购买或安装前请先核实。
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Mode 的型号与条件，2026年12月23日读取
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- https://github.com/Zendure/zenSDK
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- 本地 Modbus TCP 与测试设备，2026年12月23日读取
+- Anker SOLIX US storefront
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- STREAM Ultra X 评测，2026年12月23日读取
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- 德国单品测试与实地测试，2026年12月23日读取
+- 不需要，电池是可选项。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元；只有当电力公司对上网电量的补偿远低于购电价格时，电池才会回本。下萨克森州消费者中心给出每千瓦时储能200–400欧元的常见成本区间。另见[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。
+- 于2026年12月23日读取：[EcoFlow 美国页面](https://us.ecoflow.com/products/stream-ultra)将 STREAM Ultra 标价1,499美元并显示售罄；[BigBlue 商店](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)将 POWAFREE H1 套装标为699.99美元并有购买按钮；[Anker 美国商店](https://ankersolix.com)首页未显示 Solarbank；Zendure 的[美国套装页面](https://us.zend
+- 哪款阳台电池可以通过 Home Assistant 本地控制？
+- 据厂商自己的页面（2026年12月23日读取）：Anker 为 Solarbank 4 E5000 Pro、Max AC 和 Max 记录了本地 Modbus TCP；EcoFlow 的官方集成支持 STREAM 5000 和 STREAM AC 5000；Zendure 的 zenSDK 支持 SolarFlow 800 至 2400 系列，HTTP 默认关闭。Home Assistant 文档列出了 Bluetti Balco 260。PromptQuorum 没有测试其中任何一款。
+- 在美国能买到 Anker SOLIX Solarbank 用于阳台光伏吗？
+- Anker 美国商店（[ankersolix.com](https://ankersolix.com)）首页在2026年12月23日未列出 Solarbank。就欧洲而言，Notebookcheck（2026年5月15日）给出 Solarbank 4 E5000 Pro 的发售标价（建议零售价）为1,999欧元，The Gadgeteer 称 Anker 未给出 Solarbank 4 的美国发售日期。
+- 已公布的规则各不相同。下萨克森州消费者中心建议每1,000 kWh 年用电量配约1 kWh；netzwelt 引述 HTW Berlin 的每 kWp 最多1.5 kWh（按 PromptQuorum 的乘法，800 W 约为1.2 kWh），并建议储能可扩展时从2–3 kWh 起步。没有厂商公布配置公式。
+- EcoFlow STREAM Ultra 在犹他州以外能买到吗？
+- EcoFlow 美国页面（2026年12月23日读取）在一条注释中称目前犹他、马里兰、康涅狄格和科罗拉多允许插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）。两处说法不一致，请向 EcoFlow 询问并查看你所在州的规则；这不是法律意见。参见[阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states)。
+- Bluetti Balco 能通过 Home Assistant 本地工作吗？
+- Home Assistant 的 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 页面（2026年12月23日读取）称该集成在本地网络中工作，无需账户、API 密钥或云服务，并把 Balco 260 列为有工作报告的设备；Balco 500 不在该页面上。The Gadgeteer 称 Balco 的美国价格尚未公布。
+- [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 按品牌查看本地控制与商店状态
+- [阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 储能何时回本，何时不回本
+- [阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states) — 各州的插电式光伏规则
+- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则与入门价格
+- [Home Assistant + 本地 AI 的最佳迷你 PC（2026）](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 本地监控与自动化硬件
+- 阳台光伏电池对比（2026）：美国库存、价格与本地控制
+- 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
+- EcoFlow 美国页面标价1,499美元并显示售罄（2026年12月23日读取）。
+- BigBlue 商店标价699.99美元，对比1,399美元（2026年12月23日读取）。
+- 本地 HTTP、mDNS 和 MQTT 接口（zenSDK）；美国套装页面返回404。
+- 通过本地 Modbus TCP 的官方 Home Assistant 集成；美国商店无 Solarbank。
+- Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local
+- Batteries solaires de balcon 2026 : stock, contrôle local
+- Une batterie permet à un système solaire de balcon de conserver le surplus de la journée pour la soirée au lieu de l\'exporter. Elle est facultative. Cette page compare quatre familles de batteries d\'après ce qu\'indiquent leurs fabricants, lu le 23 décembre 2026 ; PromptQuorum n\'en a testé aucune
+- Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
+- Acheteurs aux États-Unis qui envisagent une batterie de stockage pour un système solaire de balcon
+- batterie pour solaire de balcon
+- powafree balcony solar h1
+- batterie de stockage pour balcon
+- comparatif batteries solaires de balcon
+- stockage solaire de balcon comparatif
+- ecoflow stream ultra balcon
+- faut-il une batterie pour le solaire de balcon
+- **La page américaine d\'EcoFlow, lue le 23 décembre 2026, affiche le STREAM Ultra à 1 499 $US, en rupture ; PromptQuorum n\'a trouvé aucun Solarbank sur la boutique américaine d\'Anker et la page kits de Zendure renvoie une 404. PromptQuorum n\'a pas testé ces batteries.**
+- Quelle batterie solaire de balcon peut-on acheter aux États-Unis, et en faut-il une ?
+- Une batterie est facultative. Sur les pages des fabricants, lues le 23 décembre 2026, le STREAM Ultra d\'EcoFlow est affiché à 1 499 $US et en rupture de stock, le POWAFREE H1 de BigBlue à 699,99 $US avec un bouton d\'achat, la boutique américaine d\'Anker ne montre aucun Solarbank et la page kits a
+- EcoFlow STREAM Ultra : 1 499 $US sur la page américaine d\'EcoFlow, en rupture, sans date de réapprovisionnement
+- BigBlue POWAFREE H1 : 699,99 $US sur la boutique BigBlue contre 1 399 $US de prix affiché
+- Zendure SolarFlow : interface locale documentée ; la page kits américaine a renvoyé une 404
+- Anker SOLIX Solarbank : aucun Solarbank sur la boutique américaine ; prix de lancement de 1 999 € dans l\'UE
+- Le contrôle local est documenté par modèle, pas par marque
+- Comment PromptQuorum a comparé
+- EcoFlow STREAM Ultra : page américaine, prix et stock
+- BigBlue POWAFREE Balcony Solar H1 : prix affiché et caractéristiques
+- Contrôle local : ce que chaque fabricant documente
+- Modèles testés ailleurs mais non listés pour les États-Unis
+- Dimensionnement de la capacité : trois règles publiées
+- Une batterie est facultative. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à 13–21 $US par mois ; l\'amortissement du stockage dépend de votre tarif.
+- EcoFlow STREAM Ultra : 1 499 $US sur la page américaine d\'EcoFlow (prix habituel 1 599 $US), affiché en rupture de stock et en précommande sans date de réapprovisionnement, lu le 23 décembre 2026.
+- La page américaine d\'EcoFlow cite l\'Utah, le Maryland, le Connecticut et le Colorado pour l\'installation plug-in dans une note, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponibles qu\'en Utah (H.B. 340) ; les deux affirmations diffèrent.
+- La boutique de BigBlue affiche le POWAFREE Balcony Solar H1 (2 560 Wh) à 699,99 $US contre 1 399,00 $US de prix affiché, avec un bouton d\'achat, lu le 23 décembre 2026 ; la page n\'indique ni règles d\'État américaines ni API locale.
+- Le contrôle local est documenté par modèle : Anker pour la Solarbank 4 E5000 Pro (Modbus TCP), EcoFlow pour la série STREAM 5000 et Zendure via zenSDK pour les familles SolarFlow 800 à 2400 (HTTP désactivé par défaut).
+- La boutique américaine d\'Anker ne listait aucun Solarbank le 23 décembre 2026 ; Notebookcheck (15 mai 2026) donne à la Solarbank 4 E5000 Pro un prix de lancement de 1 999 € en Europe. La page SolarFlow Kit américaine de Zendure a renvoyé une 404.
+- PromptQuorum n\'a pas testé ces batteries ; la comparaison repose sur les pages des fabricants et les tests liés, tous lus le 23 décembre 2026.
+- 1 499 $US (habituel 1 599 $US)
+- Seulement dans une session Local Mode série 5000
+- Rupture ; précommande ; pas de date
+- 699,99 $US promo (1 399 $US affiché)
+- App Wi-Fi ; pas d\'API locale indiquée
+- Bouton d\'achat sur la boutique BigBlue
+- Pas de prix US ; page kits 404
+- zenSDK : HTTP, mDNS, MQTT (HTTP désactivé)
+- Page kits américaine : 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Pas de prix US ; 1 999 € dans l\'UE
+- Modbus TCP ; intégration Home Assistant officielle
+- Aucun Solarbank sur la boutique US
+- Lu le 23 décembre 2026 sur les pages des fabricants et dans les sources ci-dessous. Les prix changent avec les promotions ; 1 999 € est le prix de lancement d\'Anker en Europe (PDSF), pas un prix américain. Prix en dollars US ; les prix en France peuvent varier. Le montant en euros est le prix de la
+- **Une batterie est facultative.** Sans elle, un système de balcon envoie son surplus vers le logement et le réseau ; avec elle, le surplus est conservé pour la soirée. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à
+- L\'amortissement du stockage dépend de ce que votre fournisseur crédite pour l\'énergie exportée et de ce que vous payez pour l\'importer ; aucun seuil unique ne convient à tous les tarifs (voir [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-ba
+- Une batterie solaire de balcon ne vaut la peine que si votre fournisseur crédite l\'énergie exportée bien en dessous du prix qu\'il facture à l\'import.
+- Si votre fournisseur crédite presque le prix complet du surplus, une batterie résout un problème que vous n\'avez pas.
+- Comment PromptQuorum a comparé
+- **PromptQuorum a lu la page de chaque fabricant le 23 décembre 2026 et comparé quatre points : si le produit est vendu aux États-Unis, le prix affiché et la boutique, la capacité indiquée par le fabricant et le contrôle local qu\'il documente.** PromptQuorum n\'a testé aucune de ces batteries ; lors
+- EcoFlow STREAM Ultra : page américaine, prix et stock
+- **La page américaine d\'EcoFlow, lue le 23 décembre 2026, affiche le STREAM Ultra à 1 499 $US (prix habituel 1 599 $US) et en rupture de stock, comme article en précommande expédié dès qu\'il est disponible ; aucune date de réapprovisionnement n\'est donnée.** EcoFlow indique une capacité de 1,92–11
+- Sur les règles d\'installation, la même page dit deux choses : une note indique que l\'installation plug-in est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponib
+- BigBlue POWAFREE Balcony Solar H1 : prix affiché et caractéristiques
+- **La boutique de BigBlue, lue le 23 décembre 2026, affiche le pack POWAFREE Balcony Solar H1 (R800 + C2500) à 699,99 $US contre un prix affiché de 1 399,00 $US, avec un bouton d\'achat.** BigBlue indique 2 560 Wh de stockage LiFePO4, 800 W en entrée et en sortie, une batterie IP65, un panneau IP67, 
+- Le tableau des caractéristiques indique 3 ans de garantie, alors qu\'une note de campagne de 2024 sur la même page mentionne 10 ans de garantie de base ; PromptQuorum n\'a pas pu concilier les deux, demandez donc à BigBlue laquelle s\'applique. La page n\'indique ni règles d\'État américaines, ni ce
+- Contrôle local : ce que chaque fabricant documente
+- **Le contrôle local est documenté par modèle, pas par marque.** Toutes les affirmations ci-dessous ont été lues le 23 décembre 2026.
+- Zendure : le [zenSDK](https://github.com/Zendure/zenSDK) propose une API REST HTTP locale, mDNS et MQTT pour les SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ et 2400 Pro. Zendure indique que, selon la norme EN 18031, les requêtes HTTP ne sont pas prises en charge par défaut et que l
+- EcoFlow : le Local Mode ([article d\'EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), daté du 26 novembre 2026) est intégré au STREAM 5000 et au STREAM AC 5000 ; les STREAM Ultra, Ultra X, Max, AC et AC Pro ne peuvent pas l\'activer seuls, uniquement dans une session de la série 500
+- Anker : l\'[intégration Home Assistant officielle](https://github.com/anker-charging/ha-anker-solix-official) (licence MIT) indique qu\'elle fonctionne via Modbus TCP local, sans cloud, et liste la Solarbank Max AC, Max, 4 E5000 Pro et le Power Dock ; Modbus TCP doit d\'abord être activé dans l\'app
+- Bluetti : la page Home Assistant sur [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) indique que l\'intégration fonctionne sur le réseau local sans compte, clé d\'API ni service cloud, et liste le Balco 260 parmi les appareils signalés comme fonctionnels ; Modbus TCP est
+- Si le contrôle local est une exigence ferme, vérifiez le modèle exact dans la liste du fabricant avant d\'acheter : la prise en charge documentée diffère entre modèles d\'une même marque.
+- Modèles testés ailleurs mais non listés pour les États-Unis
+- Le test du STREAM Ultra X par TechRadar (publié le 9 juin 2026) décrit un produit de 3,84 kWh à 1 499 £ / 1 427 € et indique que l\'auteur ne l\'a pas trouvé en vente aux États-Unis ; il note aussi que certaines fonctions d\'IA exigent un abonnement payant à l\'app ([TechRadar](https://www.techradar
+- Des tests indépendants existent pour des produits vendus en Allemagne. home&smart (état au 23 décembre 2026) désigne la Anker SOLIX Solarbank 4 E5000 Pro vainqueur de son test individuel (91/100, testée en juillet 2026) et le Zendure SolarFlow 800 Pro vainqueur de son test de terrain (sept unités de
+- Dimensionnement de la capacité : trois règles publiées
+- **Les règles pratiques publiées diffèrent et aucune n\'est une formule de dimensionnement d\'un fabricant.** Verbraucherzentrale Niedersachsen suggère environ 1 kWh de stockage pour 1 000 kWh de consommation annuelle. netzwelt cite une recommandation de la HTW Berlin d\'au plus 1,5 kWh par kWc, que 
+- Ce guide est une information générale, pas un conseil juridique, fiscal ou électrique. Les règles du solaire plug-in et les exigences de sécurité des produits diffèrent selon l\'État, le fournisseur d\'électricité et le propriétaire ou la copropriété ; vérifiez-les avant d\'acheter ou d\'installer q
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Prix, stock et États d\'installation, lu le 23 décembre 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Prix, caractéristiques et garantie, lu le 23 décembre 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modèles et conditions du Local Mode, lu le 23 décembre 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Modèles pris en charge, lu le 23 décembre 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Modèles pris en charge et installation, lu le 23 décembre 2026
+- https://github.com/Zendure/zenSDK
+- Interface locale, lu le 23 décembre 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Installation et appareils pris en charge, lu le 23 décembre 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP local et appareils testés, lu le 23 décembre 2026
+- Anker SOLIX US storefront
+- Catégories de produits de la page d\'accueil, lu le 23 décembre 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Bandeau de lancement et statut 404, lu le 23 décembre 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Prix de lancement et capacité, lu le 23 décembre 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Disponibilité et prix européen, lu le 23 décembre 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Test du STREAM Ultra X, lu le 23 décembre 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Prix, disponibilité et dates de sortie, lu le 23 décembre 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Estimations de production et d\'économies, lu le 23 décembre 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Règle de dimensionnement et fourchette de coût, lu le 23 décembre 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Conseils de dimensionnement, lu le 23 décembre 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Tests allemands individuels et de terrain, lu le 23 décembre 2026
+- Non, elle est facultative. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à 13–21 $US par mois ; une batterie ne s\'amortit que si votre fournisseur crédite les exportations bien en dessous du prix d\'import. Verbrau
+- Quelles batteries solaires de balcon sont en vente aux États-Unis ?
+- Lu le 23 décembre 2026 : la [page américaine d\'EcoFlow](https://us.ecoflow.com/products/stream-ultra) affiche le STREAM Ultra à 1 499 $US et en rupture de stock ; la [boutique BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) affiche le pack POWAFREE H1 à 699,99 $US avec un 
+- Quelle batterie de balcon se pilote en local depuis Home Assistant ?
+- D\'après les pages des fabricants, lues le 23 décembre 2026 : Anker documente Modbus TCP local pour la Solarbank 4 E5000 Pro, Max AC et Max ; l\'intégration officielle d\'EcoFlow couvre le STREAM 5000 et le STREAM AC 5000 ; le zenSDK de Zendure couvre les familles SolarFlow 800 à 2400 avec HTTP désa
+- Puis-je acheter la Anker SOLIX Solarbank pour le solaire de balcon aux États-Unis ?
+- La page d\'accueil de la boutique américaine d\'Anker ([ankersolix.com](https://ankersolix.com)) ne listait aucun Solarbank le 23 décembre 2026. Pour l\'Europe, Notebookcheck (15 mai 2026) donne à la Solarbank 4 E5000 Pro un prix de lancement (PDSF) de 1 999 €, et The Gadgeteer rapporte qu\'Anker ne
+- De quelle capacité de batterie un système de balcon de 800 W a-t-il besoin ?
+- Les règles publiées diffèrent. Verbraucherzentrale Niedersachsen suggère environ 1 kWh pour 1 000 kWh de consommation annuelle ; netzwelt cite au plus 1,5 kWh par kWc de la HTW Berlin (environ 1,2 kWh pour 800 W selon la multiplication de PromptQuorum) et conseille de commencer à 2–3 kWh si le stock
+- Le STREAM Ultra d\'EcoFlow est-il disponible hors de l\'Utah ?
+- La page américaine d\'EcoFlow (lue le 23 décembre 2026) indique dans une note que l\'installation plug-in est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponible
+- Le Bluetti Balco fonctionne-t-il en local avec Home Assistant ?
+- La page Home Assistant sur [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (lue le 23 décembre 2026) indique que l\'intégration fonctionne sur le réseau local sans compte, clé d\'API ni service cloud et liste le Balco 260 parmi les appareils signalés comme fonctionnels ;
+- [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — contrôle local et état des boutiques, marque par marque
+- [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — quand le stockage s\'amortit et quand il ne s\'amortit pas
+- [Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis](/fr/balcony-solar/balcony-solar-legal-us-states) — règles des États pour le solaire plug-in
+- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes de stockage et prix d\'entrée
+- [Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — matériel local de supervision et d\'automatisation
+- Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local
+- Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
+- Acheteurs aux États-Unis qui envisagent une batterie de stockage pour un système solaire de balcon
+- Affiché à 1 499 $US et en rupture de stock sur la page américaine d\'EcoFlow, lu le 23 décembre 2026.
+- Affiché à 699,99 $US contre 1 399 $US sur la boutique BigBlue, lu le 23 décembre 2026.
+- Interface locale HTTP, mDNS et MQTT (zenSDK) ; la page kits américaine a renvoyé une 404.
+- Intégration Home Assistant officielle via Modbus TCP local ; aucun Solarbank sur la boutique américaine.
+- 발코니 태양광 배터리 비교(2026): 미국 재고, 가격, 로컬 제어
+- 발코니 태양광 배터리 비교 2026: 재고와 로컬 제어
+- 배터리를 쓰면 발코니 태양광의 낮 시간 잉여 전력을 계통으로 내보내지 않고 저녁까지 저장할 수 있습니다. 배터리는 선택 사항입니다. 이 페이지는 네 가지 배터리를 각 제조사가 직접 밝힌 내용으로 비교하며, 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
+- 발코니 태양광 시스템에 배터리 저장 장치를 고려하는 미국 구매자
+- powafree balcony solar h1
+- **2026년 12월 23일에 읽은 EcoFlow 미국 페이지는 STREAM Ultra를 1,499달러에 품절로 표시합니다. PromptQuorum은 Anker 미국 스토어에서 Solarbank를 찾지 못했고, Zendure 미국 키트 페이지는 404였습니다. PromptQuorum은 이 배터리들을 테스트하지 않았습니다.**
+- 미국에서 살 수 있는 발코니 태양광 배터리는 무엇이며, 꼭 필요합니까?
+- 배터리는 선택 사항입니다. 2026년 12월 23일에 읽은 각 제조사 페이지에서 EcoFlow STREAM Ultra는 1,499달러에 품절, BigBlue POWAFREE H1은 699.99달러에 구매 버튼이 있었고, Anker 미국 스토어에는 Solarbank가 없었으며, Zendure 미국 키트 페이지는 404였습니다. PromptQuorum은 이 배터리들을 테스트하지 않았습니다.
+- EcoFlow STREAM Ultra: 미국 페이지 1,499달러, 품절, 재입고 일정 없음
+- BigBlue POWAFREE H1: BigBlue 스토어 699.99달러(표시 가격 1,399달러)
+- Zendure SolarFlow: 로컬 인터페이스 문서화, 미국 키트 페이지는 404
+- Anker SOLIX Solarbank: 미국 스토어에 Solarbank 없음, EU 출시 권장가 1,999유로
+- 로컬 제어는 브랜드가 아니라 모델별로 문서화되어 있습니다
+- EcoFlow STREAM Ultra: 미국 페이지, 가격, 재고
+- BigBlue POWAFREE Balcony Solar H1: 표시 가격과 사양
+- 다른 곳에서 리뷰되었지만 미국에는 올라 있지 않은 모델
+- 배터리는 선택 사항입니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다. 저장 장치가 비용을 회수하는지는 전기 요금제에 따라 달라집니다.
+- EcoFlow STREAM Ultra: EcoFlow 미국 페이지에서 1,499달러(정가 1,599달러), 품절이며 예약 주문 품목으로 표시되고 재입고 일정은 없습니다(2026년 12월 23일에 읽음).
+- EcoFlow 미국 페이지는 한 주석에서 유타, 메릴랜드, 코네티컷, 콜로라도에서 플러그인 설치가 가능하다고 하지만, 각주에서는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). 두 설명은 서로 다릅니다.
+- BigBlue 스토어는 POWAFREE Balcony Solar H1(2,560 Wh)을 표시 가격 1,399.00달러 대비 699.99달러로 올려 두었고 구매 버튼이 있습니다(2026년 12월 23일에 읽음). 이 페이지에는 미국 주별 규정이나 로컬 API에 대한 설명이 없습니다.
+- 로컬 제어는 모델별로 문서화되어 있습니다. Anker는 Solarbank 4 E5000 Pro(Modbus TCP), EcoFlow는 STREAM 5000 시리즈, Zendure는 zenSDK로 SolarFlow 800~2400 계열을 문서화합니다(HTTP는 기본 꺼짐).
+- Anker 미국 스토어는 2026년 12월 23일에 Solarbank를 올려 두지 않았습니다. Notebookcheck(2026년 5월 15일)는 Solarbank 4 E5000 Pro의 유럽 출시 권장가를 1,999유로로 제시합니다. Zendure의 SolarFlow Kit 미국 페이지는 404였습니다.
+- PromptQuorum은 이 배터리들을 테스트하지 않았습니다. 비교는 제조사 페이지와 링크한 리뷰에 근거하며, 모두 2026년 12월 23일에 읽은 내용입니다.
+- 5000 시리즈 Local Mode 세션 안에서만
+- zenSDK: HTTP, mDNS, MQTT(HTTP 기본 꺼짐)
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Modbus TCP, 공식 Home Assistant 연동
+- 제조사 자체 페이지와 아래 출처를 2026년 12월 23일에 읽은 내용입니다. 가격은 프로모션에 따라 바뀝니다. 1,999유로는 Anker의 유럽 출시 권장가(MSRP)이며 미국 가격이 아닙니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 유로 금액은 Anker의 유럽 출시 가격입니다.
+- **배터리는 선택 사항입니다.** 배터리가 없으면 발코니 시스템의 잉여 전력은 가정 내 부하와 전력망으로 흘러가고, 있으면 잉여분을 저녁까지 저장합니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다([EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)).
+- 저장 장치가 비용을 회수하는지는 전력 회사가 역송 전력에 지급하는 금액과 구매 단가의 차이에 달려 있으며, 모든 요금제에 맞는 단일 기준은 없습니다([발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) 참고). 독일 니더작센주 소비자센터(2026년 12월 23일에 읽음)는 저장 용량 1 kWh당 200–400유로를 흔한 비용 범위로 제시하고, 패널 두 장의 소형 시스템은 경제성이 낮다고 설명합니다([Verbraucherzentrale Nieders
+- 발코니 태양광 배터리는 전력 회사가 역송 전력을 구매 단가보다 크게 낮게 쳐줄 때에만 고려할 만합니다.
+- 잉여 전력을 거의 전액으로 쳐준다면, 배터리는 없는 문제를 해결하는 데 돈을 쓰는 셈입니다.
+- **PromptQuorum은 2026년 12월 23일에 각 제조사의 자체 페이지를 읽고 네 가지를 비교했습니다. 미국에서 판매되는지, 표시 가격과 판매처, 제조사가 밝힌 용량, 제조사가 문서로 밝힌 로컬 제어입니다.** PromptQuorum은 이 배터리들을 테스트하지 않았으며, 리뷰에서 나온 내용은 본문에 출처를 밝혔습니다. 섹션 순서는 미국 구매자가 가장 먼저 묻는 사항(재고와 가격)에 대한 PromptQuorum의 판단일 뿐 성능 순위가 아닙니다. 완제품 키트는 [2026년 최고의 발코니 태양광 키트](/ko/balcony-s
+- EcoFlow STREAM Ultra: 미국 페이지, 가격, 재고
+- **2026년 12월 23일에 읽은 EcoFlow 미국 페이지는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며, 품절이고 재고가 들어오면 배송하는 예약 주문 품목이라고 밝힙니다. 재입고 일정은 없습니다.** EcoFlow는 용량 1.92–11.52 kWh, 계통 연계 AC 출력 1,200 W, 최대 2,000 W 태양광을 받는 MPPT 입력 4개, 10년 보증, 용량 70%까지 6,000회 사이클을 밝힙니다([EcoFlow US](https://us.ecoflow.com/products/stream-ultr
+- 설치 규정에 대해 같은 페이지는 두 가지를 말합니다. 한 주석은 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 하고, 각주는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). EcoFlow는 또한 모든 기능에 EcoFlow 앱과 Wi-Fi가 필요하며, 블루투스나 LAN만 쓰면 앱 자동화 같은 기능이 제한된다고 밝힙니다. 이것은 법률 자문이 아닙니다. 구매 전에 [거주 주의 규정](/ko/balcony-solar/balcony-solar-legal-us-states)과 전력 회
+- BigBlue POWAFREE Balcony Solar H1: 표시 가격과 사양
+- **2026년 12월 23일에 읽은 BigBlue 자체 스토어는 POWAFREE Balcony Solar H1 번들(R800 + C2500)을 표시 가격 1,399.00달러 대비 699.99달러로 올려 두었고 구매 버튼이 있습니다.** BigBlue는 LiFePO4 2,560 Wh, 입출력 800 W, IP65 배터리, IP67 패널, 작동 온도 −20~45 °C, 6,000회 이상 사이클, CE·RoHS·TÜV 인증을 밝힙니다([BigBlue](https://www.bigblue-tech.com/products/powafree-b
+- 사양표에는 보증 3년으로 되어 있으나, 같은 페이지의 2024년 캠페인 업데이트에는 기본 보증 10년이 언급되어 있습니다. PromptQuorum은 두 내용을 맞출 수 없었으므로 어느 쪽이 적용되는지 BigBlue에 문의하십시오. 이 페이지에는 미국 주별 규정, UL 인증, 로컬 API에 대한 설명이 없습니다. FAQ는 마이크로인버터가 포함되지 않으며 APsystems 또는 Deye를 권장한다고 하지만 번들의 어느 부분을 가리키는지는 밝히지 않습니다. 앱은 Wi-Fi로 작동하며 Self-Storage, Self-Consumption
+- **로컬 제어는 브랜드가 아니라 모델별로 문서화되어 있습니다.** 아래 내용은 모두 2026년 12월 23일에 읽은 것입니다.
+- Zendure: [zenSDK](https://github.com/Zendure/zenSDK)는 SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+, 2400 Pro용으로 로컬 HTTP REST API, mDNS, MQTT를 제공합니다. Zendure는 EN 18031에 따라 HTTP 요청이 기본적으로 지원되지 않으며, 앱에서 HEMS를 추가해야 로컬 API가 활성화된다고 밝힙니다. README에는 클라우드 계정이 필요한지에 대한 언급이 없습니다. Home Assistant
+- EcoFlow: Local Mode([EcoFlow 게시물](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), 2026년 11월 26일자)는 STREAM 5000과 STREAM AC 5000에 내장되어 있습니다. STREAM Ultra, Ultra X, Max, AC, AC Pro는 단독으로 활성화할 수 없고 5000 시리즈 세션 안에서만 사용할 수 있습니다. 기본값은 꺼짐이며 호환되는 스마트 미터와 Self-powered 모드가 필요합니다. EcoFlow는 원격 제어가 없고, 새
+- Anker: [공식 Home Assistant 연동](https://github.com/anker-charging/ha-anker-solix-official)(MIT 라이선스)은 로컬 Modbus TCP로 클라우드 없이 작동한다고 밝히며 Solarbank Max AC, Max, 4 E5000 Pro와 Power Dock을 나열합니다. Modbus TCP는 먼저 Anker 앱에서 활성화해야 합니다.
+- Bluetti: Home Assistant의 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 페이지는 이 연동이 계정, API 키, 클라우드 서비스 없이 로컬 네트워크에서 작동한다고 밝히고, 작동이 보고된 기기로 Balco 260을 나열합니다. Modbus TCP는 기본값이 꺼짐이며 기기의 웹 페이지에서 활성화합니다. Balco 500은 해당 페이지에 없습니다.
+- 로컬 제어가 필수 조건이라면 구매 전에 제조사 자체 목록에서 정확한 모델을 확인하십시오. 같은 브랜드라도 모델마다 문서화된 지원 범위가 다릅니다.
+- 다른 곳에서 리뷰되었지만 미국에는 올라 있지 않은 모델
+- TechRadar의 STREAM Ultra X 리뷰(2026년 6월 9일 게재)는 3.84 kWh, 1,499파운드 / 1,427유로 제품을 설명하며 필자가 미국에서 판매 중인 것을 확인하지 못했다고 씁니다. 일부 AI 기능에는 유료 앱 구독이 필요하다고도 적었습니다([TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review)). The Gadgeteer(2026년 11월 5일 업데이트)는 Anker가 Solarbank 4의
+- 한국 시장의 예로, EcoFlow Korea 홈페이지([kr.ecoflow.com](https://kr.ecoflow.com))에는 STREAM 시리즈 제품이 보이지 않았습니다(2026년 12월 23일에 읽음). 한국어 자료는 보조금 지원 대상 베란다 태양광 보도([에너지데일리](https://www.energydaily.co.kr/news/articleView.html?idxno=203607))와 ESS 기본 설명([Ufine Battery](https://www.ufinebattery.com/ko/blog/solar-panel-
+- 독일에서 판매되는 제품에는 독립 테스트가 있습니다. home&smart(2026년 12월 23일 기준)는 개별 테스트 우승 제품으로 Anker SOLIX Solarbank 4 E5000 Pro(91/100, 2026년 7월 테스트)를, 현장 테스트 우승 제품으로 Zendure SolarFlow 800 Pro(저장 장치 7대, 각각 500 W 모듈 1장)를 꼽았고, Jackery SolarVault 3 Pro와 EcoFlow STREAM Ultra X가 그 뒤를 이었습니다. 사이트는 두 우승 제품이 서로 다른 테스트 시기와 방법에서 
+- **공개된 경험칙은 서로 다르며, 어느 것도 제조사의 용량 산정 공식이 아닙니다.** 니더작센주 소비자센터는 연간 소비 전력 1,000 kWh당 저장 용량 약 1 kWh를 제안합니다. netzwelt는 HTW 베를린의 권고로 kWp당 최대 1.5 kWh를 인용하며, PromptQuorum이 800 W에 곱하면 약 1.2 kWh입니다. 저장 장치를 확장할 수 있다면 2–3 kWh로 시작하라고도 조언합니다([netzwelt](https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkr
+- 이 가이드는 일반 정보이며 법률, 세무, 전기 공사에 관한 자문이 아닙니다. 플러그인 태양광 규정과 제품 안전 요건은 주, 전력 회사, 임대인이나 입주자 단체에 따라 다르므로 구매나 설치 전에 확인하십시오.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- 가격, 재고, 설치 가능 주, 2026년 12월 23일에 읽음
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- 가격, 사양, 보증, 2026년 12월 23일에 읽음
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Mode 대상 모델과 조건, 2026년 12월 23일에 읽음
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- 지원 모델과 설정, 2026년 12월 23일에 읽음
+- https://github.com/Zendure/zenSDK
+- 로컬 인터페이스, 2026년 12월 23일에 읽음
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- 설정과 지원 기기, 2026년 12월 23일에 읽음
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- 로컬 Modbus TCP와 테스트된 기기, 2026년 12월 23일에 읽음
+- Anker SOLIX US storefront
+- 홈페이지 제품 범주, 2026년 12월 23일에 읽음
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- 출시 예고 배너와 404 상태, 2026년 12월 23일에 읽음
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- 출시 권장가와 용량, 2026년 12월 23일에 읽음
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- 판매 여부와 유럽 가격, 2026년 12월 23일에 읽음
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- STREAM Ultra X 리뷰, 2026년 12월 23일에 읽음
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- 가격, 판매 여부, 출시일, 2026년 12월 23일에 읽음
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- 발전량과 절감액 추정, 2026년 12월 23일에 읽음
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- 산정 규칙과 비용 범위, 2026년 12월 23일에 읽음
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- 용량 산정 조언, 2026년 12월 23일에 읽음
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- 독일 개별 테스트와 현장 테스트, 2026년 12월 23일에 읽음
+- 아니요, 선택 사항입니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다. 배터리는 전력 회사가 역송 전력을 구매 단가보다 크게 낮게 쳐줄 때에만 비용을 회수합니다. 니더작센주 소비자센터는 저장 용량 1 kWh당 200–400유로를 흔한 비용 범위로 제시합니다. [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)도 참고하십시
+- 미국에서 판매 중인 발코니 태양광 배터리는 무엇입니까?
+- 2026년 12월 23일에 읽은 내용입니다. [EcoFlow 미국 페이지](https://us.ecoflow.com/products/stream-ultra)는 STREAM Ultra를 1,499달러에 품절로 표시합니다. [BigBlue 스토어](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)는 POWAFREE H1 번들을 699.99달러에 구매 버튼과 함께 표시합니다. [Anker 미국 스토어](https://ankersolix.com) 홈페이지에는 Solarban
+- Home Assistant에서 로컬로 제어할 수 있는 발코니 배터리는 무엇입니까?
+- 2026년 12월 23일에 읽은 제조사 자체 페이지에 따르면, Anker는 Solarbank 4 E5000 Pro, Max AC, Max의 로컬 Modbus TCP를 문서화합니다. EcoFlow의 공식 연동은 STREAM 5000과 STREAM AC 5000을 지원합니다. Zendure의 zenSDK는 SolarFlow 800~2400 계열을 지원하며 HTTP는 기본 꺼짐입니다. Home Assistant 문서는 Bluetti Balco 260을 나열합니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- 미국에서 발코니 태양광용 Anker SOLIX Solarbank를 살 수 있습니까?
+- Anker 미국 스토어([ankersolix.com](https://ankersolix.com))의 홈페이지에는 2026년 12월 23일에 Solarbank가 올라 있지 않았습니다. 유럽에 대해서는 Notebookcheck(2026년 5월 15일)가 Solarbank 4 E5000 Pro의 출시 권장가(MSRP)를 1,999유로로 제시하고, The Gadgeteer는 Anker가 Solarbank 4의 미국 출시일을 밝히지 않았다고 전합니다.
+- 800 W 발코니 시스템에는 배터리 용량이 얼마나 필요합니까?
+- 공개된 규칙은 서로 다릅니다. 니더작센주 소비자센터는 연간 소비 전력 1,000 kWh당 약 1 kWh를 제안하고, netzwelt는 HTW 베를린의 kWp당 최대 1.5 kWh(PromptQuorum의 곱셈으로 800 W는 약 1.2 kWh)를 인용하며 확장 가능하면 2–3 kWh로 시작하라고 조언합니다. 용량 산정 공식을 공개한 제조사는 없습니다.
+- EcoFlow STREAM Ultra는 유타 외 지역에서도 살 수 있습니까?
+- EcoFlow 미국 페이지(2026년 12월 23일에 읽음)는 한 주석에서 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 하지만, 각주에서는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). 두 설명이 서로 다르므로 EcoFlow에 문의하고 거주 주의 규정을 확인하십시오. 이것은 법률 자문이 아닙니다. [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states)를 참고하십시오.
+- Bluetti Balco는 Home Assistant에서 로컬로 작동합니까?
+- Home Assistant의 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 페이지(2026년 12월 23일에 읽음)는 이 연동이 계정, API 키, 클라우드 서비스 없이 로컬 네트워크에서 작동한다고 밝히고, 작동이 보고된 기기로 Balco 260을 나열합니다. Balco 500은 해당 페이지에 없습니다. The Gadgeteer는 Balco의 미국 가격이 미정이라고 전합니다.
+- [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 브랜드별 로컬 제어와 스토어 상태
+- [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 저장 장치가 비용을 회수하는 경우와 그렇지 않은 경우
+- [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states) — 플러그인 태양광의 주별 규정
+- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 독일의 저장 규정과 진입 가격
+- [Home Assistant + 로컬 AI 미니 PC 추천 (2026)](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 모니터링과 자동화를 위한 로컬 하드웨어
+- 발코니 태양광 배터리 비교(2026): 미국 재고, 가격, 로컬 제어
+- 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
+- 발코니 태양광 시스템에 배터리 저장 장치를 고려하는 미국 구매자
+- EcoFlow 미국 페이지에서 1,499달러, 품절(2026년 12월 23일에 읽음).
+- BigBlue 스토어에서 표시 가격 1,399달러 대비 699.99달러(2026년 12월 23일에 읽음).
+- 로컬 HTTP, mDNS, MQTT 인터페이스(zenSDK). 미국 키트 페이지는 404.
+- 로컬 Modbus TCP 기반 공식 Home Assistant 연동. 미국 스토어에 Solarbank 없음.
+- Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung
+- Balkonkraftwerk-Speicher 2026: Bestand, lokale Steuerung
+- Ein Speicher lässt ein Balkonkraftwerk den Tagesüberschuss für den Abend aufbewahren, statt ihn einzuspeisen. Er ist optional. Diese Seite vergleicht vier Speicherfamilien nach den Angaben ihrer Hersteller, gelesen am 23. Dezember 2026; PromptQuorum hat keinen davon getestet.
+- Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.
+- Leser in Deutschland, die Speicher für Balkonkraftwerke vergleichen (US-Angebote und deutsche Tests)
+- powafree balcony solar h1
+- Balkonkraftwerk Speicher USA
+- Top Balkonkraftwerk Speicher Marken
+- Balkonkraftwerk Speicher Vergleich 2026
+- EcoFlow STREAM Ultra Balkonkraftwerk
+- **EcoFlows US-Seite, gelesen am 23. Dezember 2026, führt den STREAM Ultra mit 1.499 US-Dollar und ausverkauft; PromptQuorum fand keine Solarbank im US-Shop von Anker und eine 404 auf Zendures US-Kit-Seite. PromptQuorum hat diese Speicher nicht getestet.**
+- Welchen Balkonkraftwerk-Speicher gibt es in den USA zu kaufen, und brauche ich einen?
+- Ein Speicher ist optional. Auf den Seiten der Hersteller, gelesen am 23. Dezember 2026, steht EcoFlows STREAM Ultra mit 1.499 US-Dollar und ausverkauft, BigBlues POWAFREE H1 mit 699,99 US-Dollar und Warenkorb-Button, Ankers US-Shop zeigt keine Solarbank und Zendures US-Kit-Seite lieferte eine 404. P
+- EcoFlow STREAM Ultra: 1.499 $ auf EcoFlows US-Seite, ausverkauft, kein Termin für Nachschub
+- BigBlue POWAFREE H1: 699,99 $ im BigBlue-Shop gegenüber 1.399 $ gelistetem Preis
+- Zendure SolarFlow: lokale Schnittstelle dokumentiert; US-Kit-Seite lieferte eine 404
+- Anker SOLIX Solarbank: keine Solarbank im US-Shop; 1.999 € Listenpreis zum Start in der EU
+- Lokale Steuerung ist je Modell dokumentiert, nicht je Marke
+- So hat PromptQuorum verglichen
+- EcoFlow STREAM Ultra: US-Seite, Preis und Bestand
+- BigBlue POWAFREE Balcony Solar H1: gelisteter Preis und Daten
+- Lokale Steuerung: was jeder Hersteller dokumentiert
+- Anderswo getestete Modelle, die nicht für die USA gelistet sind
+- Kapazität auslegen: drei veröffentlichte Faustregeln
+- Ein Speicher ist optional. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 13–21 US-Dollar im Monat; ob sich ein Speicher lohnt, hängt von Ihrem Tarif ab.
+- EcoFlow STREAM Ultra: 1.499 US-Dollar auf EcoFlows US-Seite (regulärer Preis 1.599 US-Dollar), als ausverkauft und als Vorbestellartikel ohne Nachschubtermin angezeigt, gelesen am 23. Dezember 2026.
+- EcoFlows US-Seite nennt in einem Hinweis Utah, Maryland, Connecticut und Colorado für die Plug-in-Installation, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340); die beiden Angaben unterscheiden sich.
+- BigBlues Shop führt das POWAFREE Balcony Solar H1 (2.560 Wh) mit 699,99 US-Dollar gegenüber einem gelisteten Preis von 1.399,00 US-Dollar und Warenkorb-Button, gelesen am 23. Dezember 2026; die Seite nennt weder US-Bundesstaatsregeln noch eine lokale API.
+- Lokale Steuerung ist je Modell dokumentiert: bei Anker für die Solarbank 4 E5000 Pro (Modbus TCP), bei EcoFlow für die STREAM-5000-Serie und bei Zendure über das zenSDK für die SolarFlow-Familien 800 bis 2400 (HTTP standardmäßig aus).
+- Ankers US-Shop führte am 23. Dezember 2026 keine Solarbank; Notebookcheck (15. Mai 2026) nennt für die Solarbank 4 E5000 Pro einen Einführungs-Listenpreis von 1.999 € in Europa. Zendures US-Seite zum SolarFlow Kit lieferte eine 404.
+- PromptQuorum hat diese Speicher nicht getestet; der Vergleich beruht auf Herstellerseiten und den verlinkten Tests, alle gelesen am 23. Dezember 2026.
+- 1.499 $ (regulär 1.599 $)
+- Nur in einer Local-Mode-Sitzung der 5000er-Serie
+- Ausverkauft; Vorbestellung; kein Termin
+- 699,99 $ Aktion (1.399 $ gelistet)
+- WLAN-App; keine lokale API genannt
+- Warenkorb-Button im BigBlue-Shop
+- Kein US-Preis; Kit-Seite 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP standardmäßig aus)
+- US-Kit-Seite lieferte 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Kein US-Preis; 1.999 € in der EU
+- Modbus TCP; offizielle Home-Assistant-Integration
+- Keine Solarbank im US-Shop
+- Gelesen am 23. Dezember 2026 auf den Seiten der Hersteller und in den Quellen unten. Preise ändern sich mit Aktionen; 1.999 € ist Ankers europäischer Einführungs-Listenpreis (UVP), kein US-Preis. Preise in US-Dollar; die Preise in Deutschland können abweichen. Der Eurobetrag ist Ankers europäischer 
+- **Ein Speicher ist optional.** Ohne ihn gibt ein Balkonkraftwerk den Überschuss an Haushalt und Netz ab; mit ihm wird der Überschuss für den Abend aufbewahrt. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 
+- Ob sich ein Speicher lohnt, hängt davon ab, was Ihr Netzbetreiber für eingespeisten Strom vergütet und was Sie für den Bezug zahlen; keine einzelne Schwelle passt zu jedem Tarif (siehe [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar)). Die Verbrau
+- Ein Balkonkraftwerk-Speicher kommt nur in Frage, wenn Ihr Netzbetreiber eingespeisten Strom deutlich niedriger vergütet, als er den Bezug berechnet.
+- Wenn Ihr Netzbetreiber den Überschuss fast zum vollen Preis vergütet, löst ein Speicher ein Problem, das Sie nicht haben.
+- So hat PromptQuorum verglichen
+- **PromptQuorum hat die Seite jedes Herstellers am 23. Dezember 2026 gelesen und vier Punkte verglichen: ob das Produkt in den USA verkauft wird, den gelisteten Preis samt Shop, die vom Hersteller genannte Kapazität und die lokale Steuerung, die der Hersteller dokumentiert.** PromptQuorum hat keinen 
+- EcoFlow STREAM Ultra: US-Seite, Preis und Bestand
+- **EcoFlows US-Seite, gelesen am 23. Dezember 2026, führt den STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar) und zeigt ihn als ausverkauft, als Vorbestellartikel, der bei Verfügbarkeit versendet wird; einen Nachschubtermin nennt sie nicht.** EcoFlow gibt 1,92–11,52 kWh Kapazität a
+- Zu den Installationsregeln sagt dieselbe Seite zwei Dinge: Ein Hinweis nennt die Plug-in-Installation derzeit in Utah, Maryland, Connecticut und Colorado erlaubt, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340). EcoFlow gibt außerdem an, dass
+- BigBlue POWAFREE Balcony Solar H1: gelisteter Preis und Daten
+- **BigBlues eigener Shop, gelesen am 23. Dezember 2026, führt das Paket POWAFREE Balcony Solar H1 (R800 + C2500) mit 699,99 US-Dollar gegenüber einem gelisteten Preis von 1.399,00 US-Dollar und mit Warenkorb-Button.** BigBlue gibt 2.560 Wh LiFePO4-Speicher, 800 W Ein- und Ausgang, einen IP65-Akku, ei
+- Die Datentabelle nennt 3 Jahre Garantie, während ein Kampagnenhinweis von 2024 auf derselben Seite 10 Jahre Basisgarantie erwähnt; PromptQuorum konnte beides nicht in Einklang bringen, fragen Sie daher BigBlue, welche gilt. Die Seite nennt weder US-Bundesstaatsregeln noch eine UL-Listung noch eine l
+- Lokale Steuerung: was jeder Hersteller dokumentiert
+- **Lokale Steuerung ist je Modell dokumentiert, nicht je Marke.** Alle folgenden Angaben wurden am 23. Dezember 2026 gelesen.
+- Zendure: Das [zenSDK](https://github.com/Zendure/zenSDK) bietet eine lokale HTTP-REST-API, mDNS und MQTT für die SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ und 2400 Pro. Zendure gibt an, dass HTTP-Anfragen nach EN 18031 standardmäßig nicht unterstützt werden und die lokale API akt
+- EcoFlow: Der Local Mode ([EcoFlow-Beitrag](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), datiert 26. November 2026) ist in STREAM 5000 und STREAM AC 5000 eingebaut; STREAM Ultra, Ultra X, Max, AC und AC Pro können ihn nicht allein aktivieren, nur innerhalb einer Sitzung der 5000er-Serie. 
+- Anker: Die [offizielle Home-Assistant-Integration](https://github.com/anker-charging/ha-anker-solix-official) (MIT-Lizenz) gibt an, sie arbeite über lokales Modbus TCP ohne Cloud, und listet Solarbank Max AC, Max, 4 E5000 Pro und den Power Dock; Modbus TCP muss zuerst in der Anker-App aktiviert werd
+- Bluetti: Die Home-Assistant-Seite zu [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) gibt an, die Integration arbeite im lokalen Netz ohne Konto, API-Schlüssel oder Cloud-Dienst, und listet den Balco 260 unter den als funktionierend gemeldeten Geräten; Modbus TCP ist sta
+- Wenn lokale Steuerung Pflicht ist, prüfen Sie das genaue Modell vor dem Kauf in der Liste des Herstellers: Die dokumentierte Unterstützung unterscheidet sich zwischen Modellen derselben Marke.
+- Anderswo getestete Modelle, die nicht für die USA gelistet sind
+- TechRadars Test des STREAM Ultra X (veröffentlicht am 9. Juni 2026) beschreibt ein Produkt mit 3,84 kWh für 1.499 £ / 1.427 € und sagt, der Autor habe es in den USA nicht im Verkauf gefunden; außerdem erfordern einige KI-Funktionen ein kostenpflichtiges App-Abo ([TechRadar](https://www.techradar.com
+- Unabhängige Tests gibt es für in Deutschland verkaufte Produkte. home&smart (Stand 23. Dezember 2026) nennt die Anker SOLIX Solarbank 4 E5000 Pro als Gewinner des Einzeltests (91/100, getestet im Juli 2026) und den Zendure SolarFlow 800 Pro als Gewinner des Feldtests (sieben Speicher, je mit einem 5
+- Kapazität auslegen: drei veröffentlichte Faustregeln
+- **Veröffentlichte Faustregeln unterscheiden sich, und keine ist eine Auslegungsformel eines Herstellers.** Die Verbraucherzentrale Niedersachsen schlägt etwa 1 kWh Speicher je 1.000 kWh Jahresverbrauch vor. netzwelt nennt eine Empfehlung der HTW Berlin von höchstens 1,5 kWh je kWp, die PromptQuorum 
+- Dieser Leitfaden bietet allgemeine Informationen und ersetzt keine Rechts-, Steuer- oder Elektrofachberatung. Regeln für Steckersolar und Produktsicherheitsanforderungen unterscheiden sich je nach Bundesstaat, Netzbetreiber sowie Vermieter oder Eigentümergemeinschaft; klären Sie diese vor dem Kauf o
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Preis, Bestand und Installationsbundesstaaten, gelesen am 23. Dezember 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Preis, technische Daten und Garantie, gelesen am 23. Dezember 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modelle und Bedingungen des Local Mode, gelesen am 23. Dezember 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Unterstützte Modelle, gelesen am 23. Dezember 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Unterstützte Modelle und Einrichtung, gelesen am 23. Dezember 2026
+- https://github.com/Zendure/zenSDK
+- Lokale Schnittstelle, gelesen am 23. Dezember 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Einrichtung und unterstützte Geräte, gelesen am 23. Dezember 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Lokales Modbus TCP und getestete Geräte, gelesen am 23. Dezember 2026
+- Anker SOLIX US storefront
+- Produktkategorien der Startseite, gelesen am 23. Dezember 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Startbanner und 404-Status, gelesen am 23. Dezember 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Einführungs-Listenpreis und Kapazität, gelesen am 23. Dezember 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Verfügbarkeit und europäischer Preis, gelesen am 23. Dezember 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Test des STREAM Ultra X, gelesen am 23. Dezember 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Preis, Verfügbarkeit und Starttermine, gelesen am 23. Dezember 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Schätzungen zu Erzeugung und Ersparnis, gelesen am 23. Dezember 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Auslegungsregel und Kostenspanne, gelesen am 23. Dezember 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Hinweise zur Auslegung, gelesen am 23. Dezember 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Deutsche Einzel- und Feldtests, gelesen am 23. Dezember 2026
+- Nein, er ist optional. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 13–21 US-Dollar im Monat; ein Speicher rechnet sich nur, wenn Ihr Netzbetreiber Einspeisung deutlich unter dem Bezugspreis vergütet. Die
+- Welche Balkonkraftwerk-Speicher werden in den USA verkauft?
+- Gelesen am 23. Dezember 2026: Die [US-Seite von EcoFlow](https://us.ecoflow.com/products/stream-ultra) führt den STREAM Ultra mit 1.499 US-Dollar und ausverkauft; der [BigBlue-Shop](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) führt das POWAFREE-H1-Paket mit 699,99 US-Dollar und 
+- Welcher Balkonspeicher lässt sich lokal mit Home Assistant steuern?
+- Laut den Herstellerseiten, gelesen am 23. Dezember 2026: Anker dokumentiert lokales Modbus TCP für die Solarbank 4 E5000 Pro, Max AC und Max; EcoFlows offizielle Integration deckt STREAM 5000 und STREAM AC 5000 ab; Zendures zenSDK deckt die SolarFlow-Familien 800 bis 2400 ab, HTTP standardmäßig aus.
+- Kann ich die Anker SOLIX Solarbank für Balkonsolar in den USA kaufen?
+- Die Startseite von Ankers US-Shop ([ankersolix.com](https://ankersolix.com)) führte am 23. Dezember 2026 keine Solarbank. Für Europa nennt Notebookcheck (15. Mai 2026) für die Solarbank 4 E5000 Pro einen Einführungs-Listenpreis (UVP) von 1.999 €, und The Gadgeteer berichtet, Anker nenne keinen US-St
+- Wie viel Speicherkapazität braucht eine 800-W-Anlage?
+- Veröffentlichte Regeln unterscheiden sich. Die Verbraucherzentrale Niedersachsen schlägt etwa 1 kWh je 1.000 kWh Jahresverbrauch vor; netzwelt nennt von der HTW Berlin höchstens 1,5 kWh je kWp (nach PromptQuorums Rechnung etwa 1,2 kWh für 800 W) und rät, bei erweiterbaren Speichern mit 2–3 kWh zu be
+- Ist EcoFlows STREAM Ultra außerhalb von Utah erhältlich?
+- EcoFlows US-Seite (gelesen am 23. Dezember 2026) sagt in einem Hinweis, die Plug-in-Installation sei derzeit in Utah, Maryland, Connecticut und Colorado erlaubt, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340). Die beiden Angaben unterscheide
+- Arbeitet der Bluetti Balco lokal mit Home Assistant?
+- Die Home-Assistant-Seite zu [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (gelesen am 23. Dezember 2026) gibt an, die Integration arbeite im lokalen Netz ohne Konto, API-Schlüssel oder Cloud-Dienst, und listet den Balco 260 unter den als funktionierend gemeldeten Gerät
+- [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — lokale Steuerung und Shopstatus Marke für Marke
+- [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — wann sich Speicher lohnt und wann nicht
+- [Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Regeln der Bundesstaaten für Steckersolar
+- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln und Einstiegspreise
+- [Beste Mini-PCs für Home Assistant + lokale KI (2026)](/de/smart-home/best-mini-pc-home-assistant-local-ai) — lokale Hardware für Überwachung und Automatisierung
+- Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung
+- Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.
+- Leser in Deutschland, die Speicher für Balkonkraftwerke vergleichen (US-Angebote und deutsche Tests)
+- Mit 1.499 US-Dollar gelistet und ausverkauft auf EcoFlows US-Seite, gelesen am 23. Dezember 2026.
+- Mit 699,99 US-Dollar gegenüber 1.399 US-Dollar im BigBlue-Shop gelistet, gelesen am 23. Dezember 2026.
+- Lokale Schnittstelle mit HTTP, mDNS und MQTT (zenSDK); US-Kit-Seite lieferte eine 404.
+- Offizielle Home-Assistant-Integration über lokales Modbus TCP; keine Solarbank im US-Shop.
+
+## 2026-12-23 (vs origin/main)
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
+- Balcony Solar Batteries 2026: US Stock and Local Control
+- A battery lets a balcony solar system keep daytime surplus for the evening instead of exporting it. It is optional. This page compares four battery families on what their own vendors state, read on 23 December 2026; PromptQuorum did not test any of them.
+- Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
+- powafree balcony solar h1
+- top 10 balcony solar storage brands
+- balcony solar energy storage comparison
+- ecoflow stream ultra balcony solar
+- **EcoFlow\'s US page, read on 23 December 2026, lists the STREAM Ultra at $1,499 and sold out; PromptQuorum found no Solarbank on Anker\'s US storefront and a 404 on Zendure\'s US kit page. PromptQuorum did not test these batteries.**
+- Which balcony solar battery can I buy in the US, and do I need one?
+- A battery is optional. On the vendors\' own pages, read on 23 December 2026, EcoFlow\'s STREAM Ultra is listed at $1,499 and sold out, BigBlue\'s POWAFREE H1 is listed at $699.99 with an Add To Cart button, Anker\'s US storefront shows no Solarbank and Zendure\'s US kit page returned 404. PromptQuor
+- EcoFlow STREAM Ultra: $1,499 on EcoFlow\'s US page, sold out, no restock date
+- BigBlue POWAFREE H1: $699.99 on BigBlue\'s store against a listed $1,399
+- Zendure SolarFlow: local interface documented; US kit page returned 404
+- Anker SOLIX Solarbank: no Solarbank on the US storefront; €1,999 EU launch list price
+- Local control is documented per model, not per brand
+- How PromptQuorum Compared Them
+- EcoFlow STREAM Ultra: US Page, Price and Stock
+- BigBlue POWAFREE Balcony Solar H1: Listed Price and Specs
+- Local Control: What Each Vendor Documents
+- Models Reviewed Elsewhere but Not Listed for the US
+- Capacity Sizing: Three Published Rules
+- Frequently Asked Questions
+- A battery is optional. EnergySage (page dated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month; whether storage pays back depends on your tariff.
+- EcoFlow STREAM Ultra: $1,499 on EcoFlow\'s US page (regular price $1,599), shown as sold out and as a pre-order item with no restock date, read on 23 December 2026.
+- EcoFlow\'s US page names Utah, Maryland, Connecticut and Colorado for plug-in installation in one note, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340); the two statements differ.
+- BigBlue\'s store lists the POWAFREE Balcony Solar H1 (2,560 Wh) at $699.99 against a listed $1,399.00, with Add To Cart, read on 23 December 2026; the page states no US state rules and no local API.
+- Local control is documented per model: Anker for the Solarbank 4 E5000 Pro (Modbus TCP), EcoFlow for the STREAM 5000 series, Zendure through zenSDK for the SolarFlow 800 to 2400 families (HTTP off by default).
+- Anker\'s US storefront listed no Solarbank on 23 December 2026; Notebookcheck (15 May 2026) gives the Solarbank 4 E5000 Pro a €1,999 launch list price in Europe. Zendure\'s US SolarFlow Kit page returned 404.
+- PromptQuorum did not test these batteries; the comparison rests on vendor pages and the linked reviews, each read on 23 December 2026.
+- Only inside a 5000-series Local Mode session
+- Sold out; pre-order; no restock date
+- $699.99 sale ($1,399 listed)
+- Wi-Fi app; no local API stated
+- Add To Cart on BigBlue\'s store
+- No US price; kit page 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP off by default)
+- Anker SOLIX Solarbank 4 E5000 Pro
+- No US price; €1,999 EU launch list
+- Modbus TCP; official Home Assistant integration
+- No Solarbank on US storefront
+- Read on 23 December 2026 from the vendors\' own pages and the sources below. Prices change with promotions; €1,999 is Anker\'s European launch list price (MSRP), not a US price.
+- **A battery is optional.** Without one, a balcony system feeds its surplus into the home and the grid; with one, the surplus is kept for the evening. EnergySage (page dated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month ([EnergySage]
+- Whether storage pays back depends on what your utility credits for exports and what you pay to import; no single threshold fits every tariff (see [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar)). Verbraucherzentrale Niedersachsen (read on 23 December 20
+- A balcony solar battery is worth considering only when your utility credits exported power well below what it charges you to import.
+- If your utility gives you close to full credit for surplus power, a battery solves a problem you do not have.
+- How PromptQuorum Compared Them
+- **PromptQuorum read each vendor\'s own page on 23 December 2026 and compared four things: whether the product is on sale in the US, the listed price and store, the vendor-stated capacity and the local control the vendor documents.** PromptQuorum did not test any of these batteries; where a statement
+- EcoFlow STREAM Ultra: US Page, Price and Stock
+- **EcoFlow\'s US page, read on 23 December 2026, lists the STREAM Ultra at $1,499 (regular price $1,599) and shows it as sold out, as a pre-order item shipped when it is in stock; no restock date is given.** EcoFlow states 1.92–11.52 kWh of capacity, 1,200 W grid-tied AC output, four MPPT inputs for 
+- On installation rules the same page says two things: one note says plug-in installation is currently permitted in Utah, Maryland, Connecticut and Colorado, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340). EcoFlow also states that full features need t
+- BigBlue POWAFREE Balcony Solar H1: Listed Price and Specs
+- **BigBlue\'s own store, read on 23 December 2026, lists the POWAFREE Balcony Solar H1 bundle (R800 + C2500) at $699.99 against a listed price of $1,399.00, with an Add To Cart button.** BigBlue states 2,560 Wh of LiFePO4 storage, 800 W input and output, an IP65 battery, an IP67 panel, an operating r
+- The spec table gives a 3-year warranty, while a 2024 campaign note on the same page mentions a 10-year base warranty; PromptQuorum could not reconcile the two, so ask BigBlue which applies. The page states no US state rules, no UL listing and no local API. Its FAQ says a microinverter is not include
+- Local Control: What Each Vendor Documents
+- **Local control is documented per model, not per brand.** All statements below were read on 23 December 2026.
+- Zendure: the [zenSDK](https://github.com/Zendure/zenSDK) offers a local HTTP REST API, mDNS and MQTT for the SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ and 2400 Pro. Zendure states that under EN 18031 HTTP requests are not supported by default and that the local API is enabled by 
+- EcoFlow: Local Mode ([EcoFlow post](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), dated 26 November 2026) is built into the STREAM 5000 and STREAM AC 5000; the STREAM Ultra, Ultra X, Max, AC and AC Pro cannot activate it alone, only inside a 5000-series session. It is off by default and n
+- Anker: the [official Home Assistant integration](https://github.com/anker-charging/ha-anker-solix-official) (MIT licence) states that it works “via local Modbus TCP. No cloud required” and lists the Solarbank Max AC, Max, 4 E5000 Pro and the Power Dock; Modbus TCP must first be enabled in the Anker 
+- Bluetti: Home Assistant\'s [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) page states that the integration works over the local network with no account, API key or cloud service, and lists the Balco 260 among devices reported to work; Modbus TCP is off by default and is
+- If local control is a hard requirement, check the exact model against the vendor\'s own list before buying: documented support differs between models of the same brand.
+- Models Reviewed Elsewhere but Not Listed for the US
+- TechRadar\'s review of the STREAM Ultra X (published 9 June 2026) describes a 3.84 kWh product at £1,499 / €1,427 and says the reviewer could not find it on sale in the US; it also notes that some AI features need a paid app subscription ([TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultr
+- Independent tests exist for products sold in Germany. home&smart (state of 23 December 2026) names the Anker SOLIX Solarbank 4 E5000 Pro as its single-test winner (91/100, July 2026 test) and the Zendure SolarFlow 800 Pro as its field-test winner (seven storage units, each with one 500 W module), ah
+- Capacity Sizing: Three Published Rules
+- **Published rules of thumb differ, and none is a vendor sizing formula.** Verbraucherzentrale Niedersachsen suggests about 1 kWh of storage per 1,000 kWh of yearly consumption. netzwelt cites a recommendation from HTW Berlin of at most 1.5 kWh per kWp, which PromptQuorum multiplies out to about 1.2 
+- This guide is general information, not legal, tax or electrical advice. Plug-in solar rules and product safety requirements differ by state, utility and landlord or HOA; check them before you buy or install anything.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Price, stock, installation states, read on 23 December 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Price, specifications, warranty, read on 23 December 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Mode models and conditions, read on 23 December 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Supported models, read on 23 December 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Supported models and setup, read on 23 December 2026
+- https://github.com/Zendure/zenSDK
+- Local interface, read on 23 December 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Setup and supported devices, read on 23 December 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Local Modbus TCP and reported devices, read on 23 December 2026
+- Anker SOLIX US storefront
+- Home page product categories, read on 23 December 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Launch banner and 404 status, read on 23 December 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Launch list price and capacity, read on 23 December 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Availability and European price, read on 23 December 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Review of the STREAM Ultra X, read on 23 December 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Price, availability and release dates, read on 23 December 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Production and savings estimates, read on 23 December 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Sizing rule and cost range, read on 23 December 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Sizing advice, read on 23 December 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- German single and field tests, read on 23 December 2026
+- No, it is optional. EnergySage (page dated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month; a battery pays back only if your utility credits exports well below the import rate. Verbraucherzentrale Niedersachsen gives 200–400 € per kWh
+- Which balcony solar batteries are listed for sale in the US?
+- Read on 23 December 2026: [EcoFlow\'s US page](https://us.ecoflow.com/products/stream-ultra) lists the STREAM Ultra at $1,499 and sold out; [BigBlue\'s store](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) lists the POWAFREE H1 bundle at $699.99 with Add To Cart; the home page of [
+- Which balcony battery can be controlled locally from Home Assistant?
+- Per the vendors\' own pages, read on 23 December 2026: Anker documents local Modbus TCP for the Solarbank 4 E5000 Pro, Max AC and Max; EcoFlow\'s official integration covers the STREAM 5000 and STREAM AC 5000; Zendure\'s zenSDK covers the SolarFlow 800 to 2400 families with HTTP off by default. Home
+- Can I buy Anker SOLIX Solarbank for balcony solar in the US?
+- The home page of Anker\'s US storefront ([ankersolix.com](https://ankersolix.com)) listed no Solarbank on 23 December 2026. For Europe, Notebookcheck (15 May 2026) gives the Solarbank 4 E5000 Pro a €1,999 launch list price (MSRP), and The Gadgeteer reports no US release date from Anker for the Solar
+- How much battery capacity does an 800 W balcony system need?
+- Published rules differ. Verbraucherzentrale Niedersachsen suggests about 1 kWh per 1,000 kWh of yearly consumption; netzwelt cites HTW Berlin\'s at most 1.5 kWh per kWp (about 1.2 kWh for 800 W by PromptQuorum\'s multiplication) and advises starting at 2–3 kWh if the storage is expandable. No vendor
+- Is EcoFlow\'s STREAM Ultra available outside Utah?
+- EcoFlow\'s US page (read on 23 December 2026) says in one note that plug-in installation is currently permitted in Utah, Maryland, Connecticut and Colorado, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340). The two statements differ, so ask EcoFlow an
+- Does the Bluetti Balco work locally with Home Assistant?
+- Home Assistant\'s [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) page (read on 23 December 2026) states that the integration works over the local network with no account, API key or cloud service and lists the Balco 260 among devices reported to work; the Balco 500 is n
+- [EcoFlow vs. Anker vs. Zendure: Balcony Solar Ecosystem Compared](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — local control and store status brand by brand
+- [Do You Need a Battery for Balcony Solar?](/balcony-solar/do-you-need-a-battery-balcony-solar) — when storage pays back and when it does not
+- [Is Plug-In (Balcony) Solar Legal in My State? US State Guide](/balcony-solar/balcony-solar-legal-us-states) — state-by-state rules for plug-in solar
+- [Balcony Solar Batteries in 2027: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules and entry prices
+- [Best Mini PCs for Home Assistant + Local AI](/smart-home/best-mini-pc-home-assistant-local-ai) — local monitoring and automation hardware
+- Balcony Solar Batteries Compared (2026): US Stock, Prices, Local Control
+- Balcony solar batteries compared: EcoFlow STREAM Ultra, BigBlue POWAFREE H1, Zendure and Anker, with US stock, listed prices and documented local control.
+- Listed at $1,499 and sold out on EcoFlow\'s US page, read on 23 December 2026.
+- Listed at $699.99 against $1,399 on BigBlue\'s store, read on 23 December 2026.
+- Local HTTP, mDNS and MQTT interface (zenSDK); US kit page returned 404.
+- Official Home Assistant integration over local Modbus TCP; no Solarbank on the US storefront.
+- Baterías solares de balcón comparadas (2026): stock, precios y control local
+- Baterías solares de balcón 2026: stock y control local
+- Una batería permite que un sistema solar de balcón guarde el excedente del día para la noche en lugar de exportarlo. Es opcional. Esta página compara cuatro familias de baterías según lo que declaran sus propios fabricantes, leído el 23 de diciembre de 2026; PromptQuorum no probó ninguna.
+- Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
+- batería para solar de balcón
+- powafree balcony solar h1
+- batería de almacenamiento para balcón
+- ranking baterías solares de balcón
+- comparativa almacenamiento solar de balcón
+- ecoflow stream ultra balcón
+- **La página de EcoFlow en EE. UU., leída el 23 de diciembre de 2026, lista el STREAM Ultra a 1.499 USD y agotado; PromptQuorum no halló Solarbank en la tienda estadounidense de Anker y la página de kits de Zendure da un 404. PromptQuorum no las probó.**
+- ¿Qué batería solar de balcón se puede comprar en EE. UU. y la necesito?
+- Una batería es opcional. En las páginas de los propios fabricantes, leídas el 23 de diciembre de 2026, el STREAM Ultra de EcoFlow figura a 1.499 USD y agotado, el POWAFREE H1 de BigBlue a 699,99 USD con botón de compra, la tienda de Anker para EE. UU. no muestra ningún Solarbank y la página de kits 
+- EcoFlow STREAM Ultra: 1.499 USD en la página de EcoFlow para EE. UU., agotado, sin fecha de reposición
+- BigBlue POWAFREE H1: 699,99 USD en la tienda de BigBlue frente a 1.399 USD de precio publicado
+- Zendure SolarFlow: interfaz local documentada; la página de kits para EE. UU. devolvió un 404
+- Anker SOLIX Solarbank: sin Solarbank en la tienda de EE. UU.; precio de lanzamiento en la UE de 1.999 €
+- El control local se documenta por modelo, no por marca
+- Cómo los comparó PromptQuorum
+- EcoFlow STREAM Ultra: página de EE. UU., precio y stock
+- BigBlue POWAFREE Balcony Solar H1: precio publicado y especificaciones
+- Control local: lo que documenta cada fabricante
+- Modelos reseñados en otros sitios pero no listados para EE. UU.
+- Dimensionado de la capacidad: tres reglas publicadas
+- Una batería es opcional. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al mes; que el almacenamiento se amortice depende de tu tarifa.
+- EcoFlow STREAM Ultra: 1.499 USD en la página de EcoFlow para EE. UU. (precio habitual 1.599 USD), figura como agotado y como artículo de reserva sin fecha de reposición, leído el 23 de diciembre de 2026.
+- La página de EcoFlow para EE. UU. nombra Utah, Maryland, Connecticut y Colorado para la instalación enchufable en una nota, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 340); las dos afirmaciones difieren.
+- La tienda de BigBlue lista el POWAFREE Balcony Solar H1 (2.560 Wh) a 699,99 USD frente a 1.399,00 USD de precio publicado, con botón de compra, leído el 23 de diciembre de 2026; la página no indica normas estatales de EE. UU. ni API local.
+- El control local se documenta por modelo: Anker para la Solarbank 4 E5000 Pro (Modbus TCP), EcoFlow para la serie STREAM 5000 y Zendure mediante zenSDK para las familias SolarFlow 800 a 2400 (HTTP desactivado por defecto).
+- La tienda de Anker para EE. UU. no listaba ningún Solarbank el 23 de diciembre de 2026; Notebookcheck (15 de mayo de 2026) da a la Solarbank 4 E5000 Pro un precio de lanzamiento de 1.999 € en Europa. La página del SolarFlow Kit de Zendure para EE. UU. devolvió un 404.
+- PromptQuorum no probó estas baterías; la comparación se basa en las páginas de los fabricantes y en las reseñas enlazadas, leídas el 23 de diciembre de 2026.
+- 1.499 USD (habitual 1.599 USD)
+- Solo dentro de una sesión Local Mode de la serie 5000
+- Disponibilidad en EE. UU.
+- Agotado; reserva; sin fecha de reposición
+- 699,99 USD oferta (1.399 USD publicado)
+- App por Wi-Fi; sin API local indicada
+- Disponibilidad en EE. UU.
+- Botón de compra en la tienda de BigBlue
+- Sin precio en EE. UU.; kit 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP desactivado)
+- Disponibilidad en EE. UU.
+- Página de kits para EE. UU.: 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Sin precio en EE. UU.; 1.999 € en la UE
+- Modbus TCP; integración oficial de Home Assistant
+- Disponibilidad en EE. UU.
+- Sin Solarbank en la tienda de EE. UU.
+- Disponibilidad en EE. UU.
+- Leído el 23 de diciembre de 2026 en las páginas de los propios fabricantes y en las fuentes de abajo. Los precios cambian con las promociones; 1.999 € es el precio de lista de lanzamiento de Anker en Europa (PVPR), no un precio de EE. UU. Los precios en tu país pueden variar según impuestos locales.
+- **Una batería es opcional.** Sin ella, un sistema de balcón cede el excedente a la vivienda y a la red; con ella, el excedente se guarda para la noche. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al
+- Que el almacenamiento se amortice depende de lo que tu compañía abona por la energía exportada y de lo que pagas por importar; ningún umbral único sirve para todas las tarifas (consulta [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar)).
+- Una batería solar de balcón solo merece la pena cuando tu compañía abona la energía exportada muy por debajo de lo que cobra por importarla.
+- Si tu compañía te abona casi el precio completo por el excedente, una batería resuelve un problema que no tienes.
+- Cómo los comparó PromptQuorum
+- **PromptQuorum leyó la página de cada fabricante el 23 de diciembre de 2026 y comparó cuatro cosas: si el producto se vende en EE. UU., el precio publicado y la tienda, la capacidad indicada por el fabricante y el control local que documenta.** PromptQuorum no probó ninguna de estas baterías; cuando
+- EcoFlow STREAM Ultra: página de EE. UU., precio y stock
+- **La página de EcoFlow para EE. UU., leída el 23 de diciembre de 2026, lista el STREAM Ultra a 1.499 USD (precio habitual 1.599 USD) y lo muestra como agotado, como artículo de reserva que se envía cuando haya stock; no da fecha de reposición.** EcoFlow indica una capacidad de 1,92–11,52 kWh, 1.200 
+- Sobre las normas de instalación, la misma página dice dos cosas: una nota afirma que la instalación enchufable está permitida actualmente en Utah, Maryland, Connecticut y Colorado, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 34
+- BigBlue POWAFREE Balcony Solar H1: precio publicado y especificaciones
+- **La tienda propia de BigBlue, leída el 23 de diciembre de 2026, lista el paquete POWAFREE Balcony Solar H1 (R800 + C2500) a 699,99 USD frente a un precio publicado de 1.399,00 USD, con botón de compra.** BigBlue indica 2.560 Wh de almacenamiento LiFePO4, 800 W de entrada y salida, batería IP65, pan
+- La tabla de especificaciones indica 3 años de garantía, mientras que una nota de campaña de 2024 en la misma página menciona 10 años de garantía base; PromptQuorum no pudo conciliar ambas, así que pregunta a BigBlue cuál se aplica. La página no indica normas estatales de EE. UU., ni certificación UL
+- Control local: lo que documenta cada fabricante
+- **El control local se documenta por modelo, no por marca.** Todas las afirmaciones de abajo se leyeron el 23 de diciembre de 2026.
+- Zendure: el [zenSDK](https://github.com/Zendure/zenSDK) ofrece una API REST HTTP local, mDNS y MQTT para los SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ y 2400 Pro. Zendure indica que, según la norma EN 18031, las solicitudes HTTP no se admiten por defecto y que la API local se act
+- EcoFlow: Local Mode ([publicación de EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), fechada el 26 de noviembre de 2026) está integrado en el STREAM 5000 y el STREAM AC 5000; el STREAM Ultra, Ultra X, Max, AC y AC Pro no pueden activarlo por sí solos, solo dentro de una sesión de l
+- Anker: la [integración oficial de Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licencia MIT) afirma que funciona mediante Modbus TCP local, sin necesidad de la nube, y lista la Solarbank Max AC, Max, 4 E5000 Pro y el Power Dock; Modbus TCP debe activarse primero en la 
+- Bluetti: la página de Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) indica que la integración funciona en la red local sin cuenta, clave de API ni servicio en la nube, y lista el Balco 260 entre los dispositivos con funcionamiento notificado; Modbu
+- Si el control local es imprescindible, comprueba el modelo exacto en la lista del propio fabricante antes de comprar: la compatibilidad documentada difiere entre modelos de la misma marca.
+- Modelos reseñados en otros sitios pero no listados para EE. UU.
+- La reseña de TechRadar del STREAM Ultra X (publicada el 9 de junio de 2026) describe un producto de 3,84 kWh a 1.499 £ / 1.427 € y dice que el autor no lo encontró a la venta en EE. UU.; también señala que algunas funciones de IA requieren una suscripción de pago a la app ([TechRadar](https://www.te
+- Existen pruebas independientes de productos vendidos en Alemania. home&smart (estado del 23 de diciembre de 2026) nombra la Anker SOLIX Solarbank 4 E5000 Pro ganadora de su prueba individual (91/100, probada en julio de 2026) y el Zendure SolarFlow 800 Pro ganador de su prueba de campo (siete unidad
+- Dimensionado de la capacidad: tres reglas publicadas
+- **Las reglas prácticas publicadas difieren y ninguna es una fórmula de dimensionado de un fabricante.** Verbraucherzentrale Niedersachsen sugiere aproximadamente 1 kWh de almacenamiento por cada 1.000 kWh de consumo anual. netzwelt cita una recomendación de la HTW Berlin de como máximo 1,5 kWh por k
+- Esta guía es información general, no asesoramiento jurídico, fiscal ni eléctrico. Las normas de energía solar enchufable y los requisitos de seguridad de los productos difieren según el estado, la compañía eléctrica y el propietario o la comunidad de vecinos; compruébalos antes de comprar o instalar
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Precio, stock y estados de instalación, leído el 23 de diciembre de 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Precio, especificaciones y garantía, leído el 23 de diciembre de 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modelos y condiciones de Local Mode, leído el 23 de diciembre de 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Modelos compatibles, leído el 23 de diciembre de 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Modelos compatibles y configuración, leído el 23 de diciembre de 2026
+- https://github.com/Zendure/zenSDK
+- Interfaz local, leído el 23 de diciembre de 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Configuración y dispositivos compatibles, leído el 23 de diciembre de 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP local y dispositivos probados, leído el 23 de diciembre de 2026
+- Anker SOLIX US storefront
+- Categorías de producto de la página de inicio, leído el 23 de diciembre de 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Aviso de lanzamiento y estado 404, leído el 23 de diciembre de 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Precio de lista de lanzamiento y capacidad, leído el 23 de diciembre de 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Disponibilidad y precio europeo, leído el 23 de diciembre de 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Reseña del STREAM Ultra X, leído el 23 de diciembre de 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Precio, disponibilidad y fechas de lanzamiento, leído el 23 de diciembre de 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Estimaciones de producción y ahorro, leído el 23 de diciembre de 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Regla de dimensionado y rango de costes, leído el 23 de diciembre de 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Consejos de dimensionado, leído el 23 de diciembre de 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Pruebas individuales y de campo alemanas, leído el 23 de diciembre de 2026
+- ¿Necesito una batería para la energía solar de balcón?
+- No, es opcional. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al mes; una batería solo se amortiza si tu compañía abona las exportaciones muy por debajo del precio de importación. Verbraucherzentrale
+- ¿Qué baterías solares de balcón figuran a la venta en EE. UU.?
+- Leído el 23 de diciembre de 2026: la [página de EcoFlow para EE. UU.](https://us.ecoflow.com/products/stream-ultra) lista el STREAM Ultra a 1.499 USD y agotado; la [tienda de BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) lista el paquete POWAFREE H1 a 699,99 USD con botón
+- ¿Qué batería de balcón se puede controlar localmente desde Home Assistant?
+- Según las páginas de los propios fabricantes, leídas el 23 de diciembre de 2026: Anker documenta Modbus TCP local para la Solarbank 4 E5000 Pro, Max AC y Max; la integración oficial de EcoFlow cubre el STREAM 5000 y el STREAM AC 5000; el zenSDK de Zendure cubre las familias SolarFlow 800 a 2400 con 
+- ¿Puedo comprar Anker SOLIX Solarbank para energía solar de balcón en EE. UU.?
+- La página de inicio de la tienda de Anker para EE. UU. ([ankersolix.com](https://ankersolix.com)) no listaba ningún Solarbank el 23 de diciembre de 2026. Para Europa, Notebookcheck (15 de mayo de 2026) da a la Solarbank 4 E5000 Pro un precio de lista de lanzamiento (PVPR) de 1.999 €, y The Gadgeteer
+- ¿Cuánta capacidad de batería necesita un sistema de balcón de 800 W?
+- Las reglas publicadas difieren. Verbraucherzentrale Niedersachsen sugiere aproximadamente 1 kWh por cada 1.000 kWh de consumo anual; netzwelt cita como máximo 1,5 kWh por kWp de la HTW Berlin (unos 1,2 kWh para 800 W según la multiplicación de PromptQuorum) y aconseja empezar con 2–3 kWh si el almac
+- ¿Está disponible el STREAM Ultra de EcoFlow fuera de Utah?
+- La página de EcoFlow para EE. UU. (leída el 23 de diciembre de 2026) dice en una nota que la instalación enchufable está permitida actualmente en Utah, Maryland, Connecticut y Colorado, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.
+- ¿Funciona el Bluetti Balco en local con Home Assistant?
+- La página de Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (leída el 23 de diciembre de 2026) indica que la integración funciona en la red local sin cuenta, clave de API ni servicio en la nube y lista el Balco 260 entre los dispositivos con funcion
+- [EcoFlow vs. Anker vs. Zendure: comparativa del ecosistema de energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — control local y estado de las tiendas, marca por marca
+- [¿Necesitas una batería para la energía solar de balcón?](/es/balcony-solar/do-you-need-a-battery-balcony-solar) — cuándo se amortiza el almacenamiento y cuándo no
+- [¿Es legal el balcony solar en mi estado? Guía estado por estado en EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — normas estatales para la energía solar enchufable
+- [Baterías para energía solar de balcón en 2027: ¿se vuelven estándar?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento y precios de entrada
+- [Mejores Mini PC para Home Assistant + IA Local (2026)](/es/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitorización y automatización
+- Baterías solares de balcón comparadas (2026): stock, precios y control local
+- Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.
+- Listado a 1.499 USD y agotado en la página de EcoFlow para EE. UU., leído el 23 de diciembre de 2026.
+- Listado a 699,99 USD frente a 1.399 USD en la tienda de BigBlue, leído el 23 de diciembre de 2026.
+- Interfaz local HTTP, mDNS y MQTT (zenSDK); la página de kits para EE. UU. devolvió un 404.
+- Integración oficial de Home Assistant mediante Modbus TCP local; sin Solarbank en la tienda de EE. UU.
+- Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local
+- Baterias solares de varanda 2026: estoque e controle local
+- Uma bateria permite que um sistema solar de varanda guarde o excedente do dia para a noite em vez de exportá-lo. Ela é opcional. Esta página compara quatro famílias de baterias pelo que os próprios fabricantes declaram, lido em 23 de dezembro de 2026; a PromptQuorum não testou nenhuma delas.
+- Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
+- Compradores nos EUA que avaliam armazenamento em bateria para um sistema solar de varanda
+- bateria para energia solar de varanda
+- powafree balcony solar h1
+- bateria de armazenamento para varanda
+- ranking baterias solares de varanda
+- comparativo armazenamento solar de varanda
+- ecoflow stream ultra varanda
+- preciso de bateria para energia solar de varanda
+- **A página da EcoFlow nos EUA, lida em 23 de dezembro de 2026, lista o STREAM Ultra a US$ 1.499 e esgotado; a PromptQuorum não achou Solarbank na loja americana da Anker e a página de kits da Zendure dá 404. A PromptQuorum não testou estas baterias.**
+- Qual bateria solar de varanda dá para comprar nos EUA e eu preciso de uma?
+- Uma bateria é opcional. Nas páginas dos próprios fabricantes, lidas em 23 de dezembro de 2026, o STREAM Ultra da EcoFlow aparece a US$ 1.499 e esgotado, o POWAFREE H1 da BigBlue a US$ 699,99 com botão de compra, a loja da Anker nos EUA não mostra nenhum Solarbank e a página de kits da Zendure nos EU
+- EcoFlow STREAM Ultra: US$ 1.499 na página da EcoFlow nos EUA, esgotado, sem data de reposição
+- BigBlue POWAFREE H1: US$ 699,99 na loja da BigBlue contra US$ 1.399 de preço listado
+- Zendure SolarFlow: interface local documentada; a página de kits nos EUA deu 404
+- Anker SOLIX Solarbank: sem Solarbank na loja dos EUA; preço de lista de lançamento na UE de 1.999 €
+- O controle local é documentado por modelo, não por marca
+- Como a PromptQuorum comparou
+- EcoFlow STREAM Ultra: página nos EUA, preço e estoque
+- BigBlue POWAFREE Balcony Solar H1: preço listado e especificações
+- Controle local: o que cada fabricante documenta
+- Modelos analisados em outros sites, mas não listados para os EUA
+- Dimensionamento da capacidade: três regras publicadas
+- Uma bateria é opcional. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês; se o armazenamento se paga depende da sua tarifa.
+- EcoFlow STREAM Ultra: US$ 1.499 na página da EcoFlow nos EUA (preço regular US$ 1.599), exibido como esgotado e como item de pré-venda sem data de reposição, lido em 23 de dezembro de 2026.
+- A página da EcoFlow nos EUA cita Utah, Maryland, Connecticut e Colorado para a instalação plug-in em uma nota, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340); as duas afirmações diferem.
+- A loja da BigBlue lista o POWAFREE Balcony Solar H1 (2.560 Wh) a US$ 699,99 contra um preço listado de US$ 1.399,00, com botão de compra, lido em 23 de dezembro de 2026; a página não informa regras estaduais dos EUA nem API local.
+- O controle local é documentado por modelo: a Anker para a Solarbank 4 E5000 Pro (Modbus TCP), a EcoFlow para a série STREAM 5000 e a Zendure por meio do zenSDK para as famílias SolarFlow 800 a 2400 (HTTP desativado por padrão).
+- A loja da Anker nos EUA não listava nenhum Solarbank em 23 de dezembro de 2026; o Notebookcheck (15 de maio de 2026) informa para a Solarbank 4 E5000 Pro um preço de lista de lançamento de 1.999 € na Europa. A página do SolarFlow Kit da Zendure nos EUA deu 404.
+- A PromptQuorum não testou estas baterias; a comparação se baseia nas páginas dos fabricantes e nas análises vinculadas, todas lidas em 23 de dezembro de 2026.
+- US$ 1.499 (regular US$ 1.599)
+- Só dentro de uma sessão Local Mode da série 5000
+- Esgotado; pré-venda; sem data de reposição
+- US$ 699,99 promo (US$ 1.399 listado)
+- App por Wi-Fi; sem API local informada
+- Botão de compra na loja da BigBlue
+- Sem preço nos EUA; kit com 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP desativado)
+- Página de kits nos EUA: 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Sem preço nos EUA; 1.999 € na UE
+- Modbus TCP; integração oficial do Home Assistant
+- Sem Solarbank na loja dos EUA
+- Lido em 23 de dezembro de 2026 nas páginas dos próprios fabricantes e nas fontes abaixo. Os preços mudam com promoções; 1.999 € é o preço de lista de lançamento da Anker na Europa (MSRP), não um preço dos EUA. Os preços no Brasil podem variar bastante devido a impostos de importação. Os valores estã
+- **Uma bateria é opcional.** Sem ela, um sistema de varanda entrega o excedente à casa e à rede; com ela, o excedente é guardado para a noite. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês 
+- Se o armazenamento se paga depende do que a sua distribuidora credita pela energia exportada e do que você paga para importar; nenhum limite único serve para todas as tarifas (veja [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar)). A
+- Uma bateria solar de varanda só vale a pena quando a sua distribuidora credita a energia exportada bem abaixo do que cobra para importá-la.
+- Se a sua distribuidora paga quase o valor cheio pelo excedente, uma bateria resolve um problema que você não tem.
+- Como a PromptQuorum comparou
+- **A PromptQuorum leu a página de cada fabricante em 23 de dezembro de 2026 e comparou quatro pontos: se o produto é vendido nos EUA, o preço listado e a loja, a capacidade informada pelo fabricante e o controle local que ele documenta.** A PromptQuorum não testou nenhuma destas baterias; quando uma 
+- EcoFlow STREAM Ultra: página nos EUA, preço e estoque
+- **A página da EcoFlow nos EUA, lida em 23 de dezembro de 2026, lista o STREAM Ultra a US$ 1.499 (preço regular US$ 1.599) e o mostra como esgotado, como item de pré-venda enviado quando houver estoque; não há data de reposição.** A EcoFlow informa capacidade de 1,92–11,52 kWh, saída CA de 1.200 W co
+- Sobre as regras de instalação, a mesma página diz duas coisas: uma nota afirma que a instalação plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340). A EcoFlow 
+- BigBlue POWAFREE Balcony Solar H1: preço listado e especificações
+- **A loja própria da BigBlue, lida em 23 de dezembro de 2026, lista o pacote POWAFREE Balcony Solar H1 (R800 + C2500) a US$ 699,99 contra um preço listado de US$ 1.399,00, com botão de compra.** A BigBlue informa 2.560 Wh de armazenamento LiFePO4, 800 W de entrada e saída, bateria IP65, painel IP67, 
+- A tabela de especificações indica 3 anos de garantia, enquanto uma nota de campanha de 2024 na mesma página menciona 10 anos de garantia básica; a PromptQuorum não conseguiu conciliar as duas, então pergunte à BigBlue qual vale. A página não informa regras estaduais dos EUA, certificação UL nem API 
+- Controle local: o que cada fabricante documenta
+- **O controle local é documentado por modelo, não por marca.** Todas as afirmações abaixo foram lidas em 23 de dezembro de 2026.
+- Zendure: o [zenSDK](https://github.com/Zendure/zenSDK) oferece uma API REST HTTP local, mDNS e MQTT para os SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ e 2400 Pro. A Zendure informa que, conforme a EN 18031, as solicitações HTTP não são aceitas por padrão e que a API local é ativad
+- EcoFlow: o Local Mode ([publicação da EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), datada de 26 de novembro de 2026) está integrado ao STREAM 5000 e ao STREAM AC 5000; o STREAM Ultra, Ultra X, Max, AC e AC Pro não conseguem ativá-lo sozinhos, apenas dentro de uma sessão da série
+- Anker: a [integração oficial do Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licença MIT) afirma que funciona via Modbus TCP local, sem necessidade de nuvem, e lista a Solarbank Max AC, Max, 4 E5000 Pro e o Power Dock; o Modbus TCP precisa ser ativado primeiro no app d
+- Bluetti: a página do Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) informa que a integração funciona na rede local sem conta, chave de API ou serviço em nuvem e lista o Balco 260 entre os dispositivos com funcionamento relatado; o Modbus TCP vem de
+- Se o controle local é indispensável, confira o modelo exato na lista do próprio fabricante antes de comprar: o suporte documentado difere entre modelos da mesma marca.
+- Modelos analisados em outros sites, mas não listados para os EUA
+- A análise do STREAM Ultra X pelo TechRadar (publicada em 9 de junho de 2026) descreve um produto de 3,84 kWh a £ 1.499 / € 1.427 e diz que o autor não o encontrou à venda nos EUA; também observa que alguns recursos de IA exigem assinatura paga do app ([TechRadar](https://www.techradar.com/pro/ecoflo
+- Existem testes independentes de produtos vendidos na Alemanha. O home&smart (estado de 23 de dezembro de 2026) nomeia a Anker SOLIX Solarbank 4 E5000 Pro como vencedora do teste individual (91/100, testada em julho de 2026) e o Zendure SolarFlow 800 Pro como vencedor do teste de campo (sete unidades
+- Dimensionamento da capacidade: três regras publicadas
+- **As regras práticas publicadas diferem e nenhuma é uma fórmula de dimensionamento de fabricante.** A Verbraucherzentrale Niedersachsen sugere cerca de 1 kWh de armazenamento para cada 1.000 kWh de consumo anual. A netzwelt cita uma recomendação da HTW Berlin de no máximo 1,5 kWh por kWp, que a Prom
+- Este guia é informação geral, não aconselhamento jurídico, fiscal ou elétrico. As regras de energia solar plug-in e os requisitos de segurança dos produtos diferem conforme o estado, a distribuidora e o proprietário ou condomínio; confira-os antes de comprar ou instalar qualquer coisa.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Preço, estoque e estados de instalação, lido em 23 de dezembro de 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Preço, especificações e garantia, lido em 23 de dezembro de 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modelos e condições do Local Mode, lido em 23 de dezembro de 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Modelos compatíveis, lido em 23 de dezembro de 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Modelos compatíveis e configuração, lido em 23 de dezembro de 2026
+- https://github.com/Zendure/zenSDK
+- Interface local, lido em 23 de dezembro de 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Configuração e dispositivos compatíveis, lido em 23 de dezembro de 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP local e dispositivos testados, lido em 23 de dezembro de 2026
+- Anker SOLIX US storefront
+- Categorias de produto da página inicial, lido em 23 de dezembro de 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Aviso de lançamento e status 404, lido em 23 de dezembro de 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Preço de lista de lançamento e capacidade, lido em 23 de dezembro de 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Disponibilidade e preço europeu, lido em 23 de dezembro de 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Análise do STREAM Ultra X, lido em 23 de dezembro de 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Preço, disponibilidade e datas de lançamento, lido em 23 de dezembro de 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Estimativas de produção e economia, lido em 23 de dezembro de 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Regra de dimensionamento e faixa de custo, lido em 23 de dezembro de 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Orientação de dimensionamento, lido em 23 de dezembro de 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Testes individuais e de campo alemães, lido em 23 de dezembro de 2026
+- Não, é opcional. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês; uma bateria só se paga se a sua distribuidora credita as exportações bem abaixo do preço de importação. A Verbraucherzentral
+- Quais baterias solares de varanda estão à venda nos EUA?
+- Lido em 23 de dezembro de 2026: a [página da EcoFlow nos EUA](https://us.ecoflow.com/products/stream-ultra) lista o STREAM Ultra a US$ 1.499 e esgotado; a [loja da BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) lista o pacote POWAFREE H1 a US$ 699,99 com botão de compra; a
+- Qual bateria de varanda pode ser controlada localmente pelo Home Assistant?
+- Segundo as páginas dos próprios fabricantes, lidas em 23 de dezembro de 2026: a Anker documenta Modbus TCP local para a Solarbank 4 E5000 Pro, Max AC e Max; a integração oficial da EcoFlow cobre o STREAM 5000 e o STREAM AC 5000; o zenSDK da Zendure cobre as famílias SolarFlow 800 a 2400, com HTTP de
+- Posso comprar a Anker SOLIX Solarbank para energia solar de varanda nos EUA?
+- A página inicial da loja da Anker nos EUA ([ankersolix.com](https://ankersolix.com)) não listava nenhum Solarbank em 23 de dezembro de 2026. Para a Europa, o Notebookcheck (15 de maio de 2026) informa para a Solarbank 4 E5000 Pro um preço de lista de lançamento (MSRP) de 1.999 €, e o The Gadgeteer r
+- Quanta capacidade de bateria um sistema de varanda de 800 W precisa?
+- As regras publicadas diferem. A Verbraucherzentrale Niedersachsen sugere cerca de 1 kWh para cada 1.000 kWh de consumo anual; a netzwelt cita no máximo 1,5 kWh por kWp da HTW Berlin (cerca de 1,2 kWh para 800 W pela multiplicação da PromptQuorum) e aconselha começar com 2–3 kWh se o armazenamento fo
+- O STREAM Ultra da EcoFlow está disponível fora de Utah?
+- A página da EcoFlow nos EUA (lida em 23 de dezembro de 2026) diz em uma nota que a instalação plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340). As duas afir
+- O Bluetti Balco funciona localmente com o Home Assistant?
+- A página do Home Assistant sobre [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (lida em 23 de dezembro de 2026) informa que a integração funciona na rede local sem conta, chave de API ou serviço em nuvem e lista o Balco 260 entre os dispositivos com funcionamento relat
+- [EcoFlow vs. Anker vs. Zendure: comparativo do ecossistema de energia solar de varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — controle local e status das lojas, marca por marca
+- [Você precisa de uma bateria para energia solar de varanda?](/pt/balcony-solar/do-you-need-a-battery-balcony-solar) — quando o armazenamento se paga e quando não
+- [A energia solar de varanda é legal no meu estado? Guia estado a estado dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — regras estaduais para energia solar plug-in
+- [Baterias para energia solar de varanda em 2027: viram padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento e preços de entrada
+- [Melhores Mini PCs para Home Assistant + IA Local (2026)](/pt/smart-home/best-mini-pc-home-assistant-local-ai) — hardware local de monitoramento e automação
+- Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local
+- Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.
+- Compradores nos EUA que avaliam armazenamento em bateria para um sistema solar de varanda
+- Listado a US$ 1.499 e esgotado na página da EcoFlow nos EUA, lido em 23 de dezembro de 2026.
+- Listado a US$ 699,99 contra US$ 1.399 na loja da BigBlue, lido em 23 de dezembro de 2026.
+- Interface local HTTP, mDNS e MQTT (zenSDK); a página de kits nos EUA deu 404.
+- Integração oficial do Home Assistant via Modbus TCP local; sem Solarbank na loja dos EUA.
+- مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
+- بطاريات الشرفة الشمسية 2026: المخزون والتحكم المحلي
+- تتيح البطارية لنظام الطاقة الشمسية للشرفة أن يحتفظ بفائض النهار لمساء اليوم بدلًا من تصديره. والبطارية اختيارية. تقارن هذه الصفحة أربع عائلات من البطاريات استنادًا إلى ما تذكره الشركات المصنعة نفسها، وقد قُرئ في 23 ديسمبر 2026؛ ولم تختبر PromptQuorum أيًّا منها.
+- مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
+- مشترون في الولايات المتحدة يدرسون تخزين الطاقة بالبطارية لنظام طاقة شمسية للشرفة
+- powafree balcony solar h1
+- مقارنة بطاريات الطاقة الشمسية للشرفة
+- **تعرض صفحة EcoFlow الأمريكية، التي قُرئت في 23 ديسمبر 2026، جهاز STREAM Ultra بسعر 1,499 دولار مع إشارة نفاد المخزون؛ ولم تجد PromptQuorum أي Solarbank في متجر Anker الأمريكي، وأعادت صفحة حزم Zendure الخطأ 404. لم تختبر PromptQuorum هذه البطاريات.**
+- أي بطارية للطاقة الشمسية للشرفة يمكن شراؤها في أمريكا، وهل أحتاج إلى واحدة؟
+- البطارية اختيارية. في صفحات الشركات المصنعة نفسها، التي قُرئت في 23 ديسمبر 2026، يظهر STREAM Ultra من EcoFlow بسعر 1,499 دولار وقد نفد من المخزون، وPOWAFREE H1 من BigBlue بسعر 699.99 دولار مع زر شراء، ولا يعرض متجر Anker الأمريكي أي Solarbank، وأعادت صفحة حزم Zendure الأمريكية الخطأ 404. لم تختبر Pr
+- EcoFlow STREAM Ultra: 1,499 دولار في الصفحة الأمريكية، نفد من المخزون، بلا موعد لإعادة التوفير
+- BigBlue POWAFREE H1: 699.99 دولار في متجر BigBlue مقابل سعر معروض 1,399 دولار
+- Zendure SolarFlow: واجهة محلية موثّقة؛ صفحة الحزم الأمريكية أعادت 404
+- Anker SOLIX Solarbank: لا Solarbank في المتجر الأمريكي؛ سعر الإطلاق في الاتحاد الأوروبي 1,999 يورو
+- يُوثَّق التحكم المحلي لكل طراز وليس لكل علامة تجارية
+- هل تحتاج فعلًا إلى بطارية؟
+- كيف أجرت PromptQuorum المقارنة
+- EcoFlow STREAM Ultra: الصفحة الأمريكية والسعر والمخزون
+- BigBlue POWAFREE Balcony Solar H1: السعر المعروض والمواصفات
+- التحكم المحلي: ما توثّقه كل شركة
+- طرازات جرت مراجعتها في مواضع أخرى لكنها غير معروضة في أمريكا
+- تحديد السعة: ثلاث قواعد منشورة
+- البطارية اختيارية. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا؛ وتعتمد جدوى التخزين على تعرفة الكهرباء لديك.
+- EcoFlow STREAM Ultra: 1,499 دولار في صفحة EcoFlow الأمريكية (السعر المعتاد 1,599 دولار)، يظهر منتهي المخزون وكمنتج حجز مسبق بلا موعد لإعادة التوفير، قُرئ في 23 ديسمبر 2026.
+- تذكر صفحة EcoFlow الأمريكية في ملاحظة واحدة أوتا وماريلاند وكونيتيكت وكولورادو للتركيب بالتوصيل المباشر، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340)؛ والعبارتان مختلفتان.
+- يعرض متجر BigBlue حزمة POWAFREE Balcony Solar H1 (2,560 واط ساعة) بسعر 699.99 دولار مقابل سعر معروض 1,399.00 دولار مع زر شراء، قُرئ في 23 ديسمبر 2026؛ ولا تذكر الصفحة قواعد الولايات الأمريكية ولا واجهة برمجة محلية.
+- يُوثَّق التحكم المحلي لكل طراز: لدى Anker لطراز Solarbank 4 E5000 Pro (Modbus TCP)، ولدى EcoFlow لسلسلة STREAM 5000، ولدى Zendure عبر zenSDK لعائلات SolarFlow من 800 إلى 2400 (HTTP معطّل افتراضيًا).
+- لم يعرض متجر Anker الأمريكي أي Solarbank في 23 ديسمبر 2026؛ وتذكر Notebookcheck (15 مايو 2026) سعر إطلاق إرشاديًا قدره 1,999 يورو لطراز Solarbank 4 E5000 Pro في أوروبا. وأعادت صفحة SolarFlow Kit الأمريكية لدى Zendure الخطأ 404.
+- لم تختبر PromptQuorum هذه البطاريات؛ وتستند المقارنة إلى صفحات الشركات المصنعة والمراجعات المرتبطة، وقد قُرئت جميعها في 23 ديسمبر 2026.
+- 1,499 دولار (المعتاد 1,599 دولار)
+- داخل جلسة Local Mode لسلسلة 5000 فقط
+- نفد؛ حجز مسبق؛ بلا موعد توفير
+- 699.99 دولار عرض (المعروض 1,399 دولار)
+- تطبيق Wi-Fi؛ لا واجهة محلية مذكورة
+- لا سعر أمريكي؛ صفحة الحزم 404
+- zenSDK: HTTP وmDNS وMQTT (HTTP معطّل)
+- صفحة الحزم الأمريكية: 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- لا سعر أمريكي؛ 1,999 يورو في أوروبا
+- Modbus TCP؛ تكامل رسمي مع Home Assistant
+- لا Solarbank في المتجر الأمريكي
+- قُرئ في 23 ديسمبر 2026 من صفحات الشركات المصنعة نفسها والمصادر أدناه. تتغير الأسعار مع العروض؛ و1,999 يورو هو سعر إطلاق Anker الإرشادي في أوروبا، وليس سعرًا أمريكيًا. الأسعار بالدولار الأمريكي واليورو.
+- هل تحتاج فعلًا إلى بطارية؟
+- **البطارية اختيارية.** من دونها يمرّ فائض نظام الشرفة إلى أحمال المنزل والشبكة؛ ومعها يُحفظ الفائض لمساء اليوم. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا ([EnergySage](https://www.energy
+- تعتمد جدوى التخزين على ما تحتسبه شركة الكهرباء مقابل الطاقة المصدَّرة وعلى ما تدفعه للاستيراد، ولا توجد عتبة واحدة تناسب كل التعرفات (راجع [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar)). ويذكر مركز المستهلك في ساكسونيا السفلى بألمانيا (قُرئ في 23
+- لا تستحق بطارية الشرفة الشمسية النظر إلا إذا كانت شركة الكهرباء تحتسب الطاقة المصدَّرة بأقل بكثير مما تتقاضاه على الاستيراد.
+- إذا كانت شركتك تحتسب الفائض بما يقارب السعر الكامل، فالبطارية تحلّ مشكلة لا تعاني منها.
+- كيف أجرت PromptQuorum المقارنة
+- **قرأت PromptQuorum صفحة كل شركة مصنِّعة في 23 ديسمبر 2026 وقارنت أربعة أمور: هل يُباع المنتج في الولايات المتحدة، والسعر المعروض والمتجر، والسعة التي تذكرها الشركة، والتحكم المحلي الذي توثّقه.** لم تختبر PromptQuorum أيًّا من هذه البطاريات؛ وحين يأتي بيان من مراجعة يسمّيها النص. ويعكس ترتيب الأقسام
+- EcoFlow STREAM Ultra: الصفحة الأمريكية والسعر والمخزون
+- **تعرض صفحة EcoFlow الأمريكية، التي قُرئت في 23 ديسمبر 2026، جهاز STREAM Ultra بسعر 1,499 دولار (السعر المعتاد 1,599 دولار) وتُظهره منتهي المخزون، كمنتج حجز مسبق يُشحن عند توفره؛ ولا تذكر موعدًا لإعادة التوفير.** وتذكر EcoFlow سعة 1.92–11.52 kWh، وخرج تيار متردد متصلًا بالشبكة بقدرة 1,200 واط، وأربع
+- وبشأن قواعد التركيب تقول الصفحة نفسها أمرين: تقول ملاحظة إن التركيب بالتوصيل المباشر مسموح حاليًا في أوتا وماريلاند وكونيتيكت وكولورادو، بينما تقول الحواشي إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340). وتذكر EcoFlow أيضًا أن الميزات الكاملة تتطلب تطبيق EcoFlow وWi-Fi، وأن الاتصال
+- BigBlue POWAFREE Balcony Solar H1: السعر المعروض والمواصفات
+- **يعرض متجر BigBlue نفسه، الذي قُرئ في 23 ديسمبر 2026، حزمة POWAFREE Balcony Solar H1 (R800 + C2500) بسعر 699.99 دولار مقابل سعر معروض 1,399.00 دولار، مع زر شراء.** وتذكر BigBlue تخزينًا بسعة 2,560 واط ساعة من LiFePO4، ودخلًا وخرجًا بقدرة 800 واط، وبطارية IP65، ولوحًا IP67، ونطاق تشغيل من −20 إلى 45
+- يذكر جدول المواصفات ضمان 3 سنوات، بينما تشير ملاحظة حملة من عام 2024 في الصفحة نفسها إلى ضمان أساسي 10 سنوات؛ ولم تتمكن PromptQuorum من التوفيق بينهما، فاسأل BigBlue أيهما ينطبق. ولا تذكر الصفحة قواعد الولايات الأمريكية ولا اعتماد UL ولا واجهة برمجة محلية. وتقول الأسئلة الشائعة إن العاكس الصغير غير 
+- التحكم المحلي: ما توثّقه كل شركة
+- **يُوثَّق التحكم المحلي لكل طراز وليس لكل علامة تجارية.** قُرئت جميع العبارات أدناه في 23 ديسمبر 2026.
+- Zendure: يوفّر [zenSDK](https://github.com/Zendure/zenSDK) واجهة REST محلية عبر HTTP وmDNS وMQTT لطرازات SolarFlow 800 و800 Plus و800 Pro و1600 AC+ و2400 AC و2400 AC+ و2400 Pro. وتذكر Zendure أن طلبات HTTP غير مدعومة افتراضيًا بموجب EN 18031، وأن الواجهة المحلية تُفعَّل بإضافة HEMS في التطبيق. ولا ي
+- EcoFlow: وضع Local Mode ([منشور EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)، بتاريخ 26 نوفمبر 2026) مدمج في STREAM 5000 وSTREAM AC 5000؛ أما STREAM Ultra وUltra X وMax وAC وAC Pro فلا تستطيع تفعيله بمفردها، بل داخل جلسة من سلسلة 5000 فقط. وهو معطّل افتراضيًا ويتطلب عدادًا ذكيًا 
+- Anker: يذكر [التكامل الرسمي مع Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (رخصة MIT) أنه يعمل عبر Modbus TCP المحلي دون حاجة إلى السحابة ويدرج Solarbank Max AC وMax و4 E5000 Pro وPower Dock؛ ويجب تفعيل Modbus TCP أولًا في تطبيق Anker.
+- Bluetti: تذكر صفحة Home Assistant الخاصة بـ [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) أن التكامل يعمل عبر الشبكة المحلية دون حساب أو مفتاح API أو خدمة سحابية، وتدرج Balco 260 ضمن الأجهزة المبلَّغ عن عملها؛ وModbus TCP معطّل افتراضيًا ويُفعَّل من صفحة الويب الخاصة ب
+- إذا كان التحكم المحلي شرطًا لازمًا، فتحقق من الطراز بالضبط في قائمة الشركة المصنعة قبل الشراء: يختلف الدعم الموثّق بين طرازات العلامة نفسها.
+- طرازات جرت مراجعتها في مواضع أخرى لكنها غير معروضة في أمريكا
+- تصف مراجعة TechRadar لجهاز STREAM Ultra X (نُشرت في 9 يونيو 2026) منتجًا بسعة 3.84 kWh بسعر 1,499 جنيهًا إسترلينيًا / 1,427 يورو، وتقول إن الكاتب لم يجده معروضًا للبيع في الولايات المتحدة؛ كما تشير إلى أن بعض ميزات الذكاء الاصطناعي تتطلب اشتراكًا مدفوعًا في التطبيق ([TechRadar](https://www.techradar
+- توجد اختبارات مستقلة لمنتجات تُباع في ألمانيا. يسمّي موقع home&smart (حتى 23 ديسمبر 2026) طراز Anker SOLIX Solarbank 4 E5000 Pro فائزًا في اختبار الوحدة المنفردة (91/100، اختُبر في يوليو 2026) وطراز Zendure SolarFlow 800 Pro فائزًا في الاختبار الميداني (سبع وحدات تخزين، لكل منها لوح بقدرة 500 واط)، 
+- تحديد السعة: ثلاث قواعد منشورة
+- **تختلف القواعد التقريبية المنشورة، وليست أيٌّ منها معادلة تحديد سعة صادرة عن شركة مصنِّعة.** يقترح مركز المستهلك في ساكسونيا السفلى نحو 1 kWh من التخزين لكل 1,000 kWh من الاستهلاك السنوي. وتنقل netzwelt توصية من HTW Berlin بحد أقصى 1.5 kWh لكل kWp، وهو ما تضربه PromptQuorum لنظام 800 واط فيعطي نحو 
+- هذا الدليل معلومات عامة وليس استشارة قانونية أو ضريبية أو كهربائية. تختلف قواعد الطاقة الشمسية بالتوصيل المباشر ومتطلبات سلامة المنتجات حسب الولاية وشركة الكهرباء والمالك أو اتحاد الملاك؛ تحقق منها قبل الشراء أو التركيب.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- السعر والمخزون وولايات التركيب، قُرئ في 23 ديسمبر 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- السعر والمواصفات والضمان، قُرئ في 23 ديسمبر 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- طرازات Local Mode وشروطه، قُرئ في 23 ديسمبر 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- الطرازات المدعومة، قُرئ في 23 ديسمبر 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- الطرازات المدعومة والإعداد، قُرئ في 23 ديسمبر 2026
+- https://github.com/Zendure/zenSDK
+- الواجهة المحلية، قُرئ في 23 ديسمبر 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- الإعداد والأجهزة المدعومة، قُرئ في 23 ديسمبر 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP المحلي والأجهزة المختبرة، قُرئ في 23 ديسمبر 2026
+- Anker SOLIX US storefront
+- فئات المنتجات في الصفحة الرئيسية، قُرئ في 23 ديسمبر 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- لافتة الإطلاق وحالة 404، قُرئ في 23 ديسمبر 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- سعر الإطلاق الإرشادي والسعة، قُرئ في 23 ديسمبر 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- التوفر والسعر الأوروبي، قُرئ في 23 ديسمبر 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- مراجعة STREAM Ultra X، قُرئ في 23 ديسمبر 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- السعر والتوفر وتواريخ الإطلاق، قُرئ في 23 ديسمبر 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- تقديرات الإنتاج والتوفير، قُرئ في 23 ديسمبر 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- قاعدة تحديد السعة ونطاق التكلفة، قُرئ في 23 ديسمبر 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- نصائح تحديد السعة، قُرئ في 23 ديسمبر 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- الاختبارات الألمانية المنفردة والميدانية، قُرئ في 23 ديسمبر 2026
+- هل أحتاج إلى بطارية للطاقة الشمسية للشرفة؟
+- لا، فهي اختيارية. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا؛ ولا تُسترد كلفة البطارية إلا إذا كانت شركة الكهرباء تحتسب الصادرات بأقل بكثير من سعر الاستيراد. ويذكر مركز المستهلك في ساكسون
+- أي بطاريات للطاقة الشمسية للشرفة معروضة للبيع في أمريكا؟
+- قُرئ في 23 ديسمبر 2026: تعرض [صفحة EcoFlow الأمريكية](https://us.ecoflow.com/products/stream-ultra) جهاز STREAM Ultra بسعر 1,499 دولار وقد نفد من المخزون؛ ويعرض [متجر BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) حزمة POWAFREE H1 بسعر 699.99 دولار مع زر شراء؛ ولم تُظهر ال
+- أي بطارية للشرفة يمكن التحكم بها محليًا من Home Assistant؟
+- بحسب صفحات الشركات المصنعة نفسها، التي قُرئت في 23 ديسمبر 2026: توثّق Anker التحكم المحلي عبر Modbus TCP لطرازات Solarbank 4 E5000 Pro وMax AC وMax؛ ويغطي تكامل EcoFlow الرسمي طرازي STREAM 5000 وSTREAM AC 5000؛ ويغطي zenSDK من Zendure عائلات SolarFlow من 800 إلى 2400 مع تعطيل HTTP افتراضيًا. وتدرج و
+- هل يمكنني شراء Anker SOLIX Solarbank للطاقة الشمسية للشرفة في أمريكا؟
+- لم تُدرج الصفحة الرئيسية لمتجر Anker الأمريكي ([ankersolix.com](https://ankersolix.com)) أي Solarbank في 23 ديسمبر 2026. وبالنسبة لأوروبا، تذكر Notebookcheck (15 مايو 2026) سعر إطلاق إرشاديًا قدره 1,999 يورو لطراز Solarbank 4 E5000 Pro، وتفيد The Gadgeteer بأن Anker لم تحدد موعد إطلاق أمريكيًا لطراز
+- ما سعة البطارية التي يحتاجها نظام شرفة بقدرة 800 واط؟
+- تختلف القواعد المنشورة. يقترح مركز المستهلك في ساكسونيا السفلى نحو 1 kWh لكل 1,000 kWh من الاستهلاك السنوي؛ وتنقل netzwelt عن HTW Berlin حدًا أقصى 1.5 kWh لكل kWp (نحو 1.2 kWh لنظام 800 واط بحسب ضرب PromptQuorum) وتنصح بالبدء بسعة 2–3 kWh إذا كان التخزين قابلًا للتوسعة. ولا تنشر أي شركة مصنِّعة معاد
+- هل STREAM Ultra من EcoFlow متاح خارج ولاية أوتا؟
+- تقول صفحة EcoFlow الأمريكية (قُرئت في 23 ديسمبر 2026) في ملاحظة إن التركيب بالتوصيل المباشر مسموح حاليًا في أوتا وماريلاند وكونيتيكت وكولورادو، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340). والعبارتان مختلفتان، فاسأل EcoFlow وراجع قواعد ولايتك؛ وهذا ليس استشارة
+- هل يعمل Bluetti Balco محليًا مع Home Assistant؟
+- تذكر صفحة Home Assistant الخاصة بـ [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (قُرئت في 23 ديسمبر 2026) أن التكامل يعمل عبر الشبكة المحلية دون حساب أو مفتاح API أو خدمة سحابية، وتدرج Balco 260 ضمن الأجهزة المبلَّغ عن عملها؛ أما Balco 500 فليس في تلك الصفحة. وتفيد Th
+- [EcoFlow مقابل Anker مقابل Zendure: مقارنة نظام الطاقة الشمسية للشرفة](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — التحكم المحلي وحالة المتاجر علامةً علامةً
+- [هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟](/ar/balcony-solar/do-you-need-a-battery-balcony-solar) — متى يُجدي التخزين ومتى لا يُجدي
+- [هل الطاقة الشمسية للشرفات قانونية في ولايتي؟ دليل الولايات الأمريكية واحدة تلو الأخرى](/ar/balcony-solar/balcony-solar-legal-us-states) — قواعد الولايات للطاقة الشمسية بالتوصيل المباشر
+- [بطاريات الطاقة الشمسية للشرفة في 2027: هل تصبح معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول
+- [أفضل Mini PCs لـ Home Assistant + الذكاء الاصطناعي المحلي (2026)](/ar/smart-home/best-mini-pc-home-assistant-local-ai) — عتاد محلي للمراقبة والأتمتة
+- مقارنة بطاريات الطاقة الشمسية للشرفة (2026): المخزون في أمريكا والأسعار والتحكم المحلي
+- مقارنة بطاريات الطاقة الشمسية للشرفة: EcoFlow وBigBlue وZendure وAnker، مع المخزون في الولايات المتحدة والأسعار المعروضة والتحكم المحلي الموثّق.
+- مشترون في الولايات المتحدة يدرسون تخزين الطاقة بالبطارية لنظام طاقة شمسية للشرفة
+- 1,499 دولار وقد نفد من المخزون في صفحة EcoFlow الأمريكية، قُرئ في 23 ديسمبر 2026.
+- 699.99 دولار مقابل 1,399 دولار في متجر BigBlue، قُرئ في 23 ديسمبر 2026.
+- واجهة محلية عبر HTTP وmDNS وMQTT (zenSDK)؛ صفحة الحزم الأمريكية أعادت 404.
+- تكامل رسمي مع Home Assistant عبر Modbus TCP محلي؛ لا Solarbank في المتجر الأمريكي.
+- バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
+- バルコニーソーラー蓄電池比較2026：在庫とローカル制御
+- バッテリーを使うと、バルコニーソーラーの日中の余剰電力を逆潮流させずに夜まで蓄えられます。導入は任意です。このページでは4つのバッテリーを各メーカー自身の記載に基づいて比較しています（2026年12月23日閲覧）。PromptQuorumはいずれも試験していません。
+- バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
+- バルコニーソーラーへの蓄電池導入を検討している米国の購入者
+- powafree balcony solar h1
+- **EcoFlowの米国ページ（2026年12月23日閲覧）はSTREAM Ultraを1,499ドルで売り切れと表示しています。PromptQuorumはAnkerの米国ストアでSolarbankを見つけられず、ZendureのキットページはHTTP 404でした。PromptQuorumはこれらのバッテリーを試験していません。**
+- 米国で買えるバルコニーソーラー用バッテリーはどれですか。そもそも必要ですか。
+- バッテリーは任意です。各メーカーのページ（2026年12月23日閲覧）では、EcoFlowのSTREAM Ultraは1,499ドルで売り切れ、BigBlueのPOWAFREE H1は699.99ドルで購入ボタンが表示され、Ankerの米国ストアにSolarbankはなく、Zendureの米国キットページは404でした。PromptQuorumはこれらのバッテリーを試験していません。
+- EcoFlow STREAM Ultra：米国ページで1,499ドル、売り切れ、再入荷日の記載なし
+- BigBlue POWAFREE H1：BigBlueストアで699.99ドル（掲載価格は1,399ドル）
+- Zendure SolarFlow：ローカル用インターフェースを記載、米国キットページは404
+- Anker SOLIX Solarbank：米国ストアにSolarbankなし、EU発売時の希望小売価格は1,999ユーロ
+- ローカル制御はブランド単位ではなく機種単位で記載されています
+- EcoFlow STREAM Ultra：米国ページ、価格、在庫
+- BigBlue POWAFREE Balcony Solar H1：掲載価格と仕様
+- 他のサイトで取り上げられているが米国では掲載のないモデル
+- バッテリーは任意です。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています。蓄電が元を取れるかは電気料金プラン次第です。
+- EcoFlow STREAM Ultra：EcoFlowの米国ページで1,499ドル（通常価格1,599ドル）、売り切れかつ予約注文扱いで、再入荷日の記載はありません（2026年12月23日閲覧）。
+- EcoFlowの米国ページは、注記ではプラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。2つの記載は一致しません。
+- BigBlueのストアはPOWAFREE Balcony Solar H1（2,560 Wh）を掲載価格1,399.00ドルに対し699.99ドルで表示し、購入ボタンがあります（2026年12月23日閲覧）。米国の州規則やローカルAPIについての記載はありません。
+- ローカル制御は機種ごとに記載されています。AnkerはSolarbank 4 E5000 Pro（Modbus TCP）、EcoFlowはSTREAM 5000シリーズ、ZendureはzenSDKでSolarFlow 800～2400系（HTTPは初期設定でオフ）です。
+- Ankerの米国ストアは2026年12月23日時点でSolarbankを掲載していません。Notebookcheck（2026年5月15日）はSolarbank 4 E5000 Proの欧州発売時の希望小売価格を1,999ユーロとしています。ZendureのSolarFlow Kit米国ページは404でした。
+- PromptQuorumはこれらのバッテリーを試験していません。比較はメーカーのページとリンク先のレビューに基づき、いずれも2026年12月23日に閲覧した内容です。
+- 5000シリーズのLocal Modeセッション内のみ
+- zenSDK：HTTP、mDNS、MQTT（HTTPは初期オフ）
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Modbus TCP、公式Home Assistant連携
+- メーカー自身のページと下記の情報源を2026年12月23日に閲覧した内容です。価格はセールで変わります。1,999ユーロはAnkerの欧州発売時の希望小売価格で、米国の価格ではありません。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。ユーロ表記はAnkerの欧州発売価格です。
+- **バッテリーは任意です。** なければ、バルコニーシステムの余剰電力は家庭内の負荷と電力網に流れます。あれば、余剰分を夜まで蓄えられます。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています（[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)）。
+- 蓄電が元を取れるかは、電力会社が逆潮流分に支払う額と購入単価の差で決まり、すべての料金プランに合う単一の基準はありません（[バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)を参照）。ドイツのニーダーザクセン州消費者センター（2026年12月23日閲覧）は、蓄電容量1 kWhあたり200～400ユーロを多い費用帯とし、パネル2枚の小規模システムは採算性が低いとしています（[Verbraucherzentrale Niedersachsen](https://www.verbraucherzent
+- バルコニーソーラー用バッテリーが検討に値するのは、電力会社の買取額が購入単価を大きく下回る場合だけです。
+- 余剰電力がほぼ購入単価どおりに評価されるなら、バッテリーは存在しない問題への出費になります。
+- **PromptQuorumは2026年12月23日に各メーカー自身のページを読み、4点を比較しました。米国で販売されているか、掲載価格と販売ストア、メーカー記載の容量、メーカーが記載するローカル制御です。** PromptQuorumはこれらのバッテリーを試験していません。レビューに由来する記述は、本文で出典を示しています。セクションの順序は、米国の購入者が最初に知りたい点（在庫と価格）についてのPromptQuorumの判断であり、性能の順位ではありません。完成したキットは[おすすめバルコニーソーラーキット完全比較](/ja/balcony-solar/best-balcony-solar
+- EcoFlow STREAM Ultra：米国ページ、価格、在庫
+- **EcoFlowの米国ページ（2026年12月23日閲覧）は、STREAM Ultraを1,499ドル（通常価格1,599ドル）で掲載し、売り切れ、入荷次第発送の予約注文扱いと表示しています。再入荷日の記載はありません。** EcoFlowは容量1.92～11.52 kWh、系統連系AC出力1,200 W、最大2,000 W分の太陽光を受ける4系統のMPPT入力、10年保証、容量70％までの6,000サイクルを記載しています（[EcoFlow US](https://us.ecoflow.com/products/stream-ultra)）。
+- 設置規則については、同じページに2つの記載があります。注記ではプラグイン設置が現在ユタ、メリーランド、コネチカット、コロラドで認められているとし、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。EcoFlowはまた、全機能にはEcoFlowアプリとWi-Fiが必要で、BluetoothまたはLANのみの接続ではアプリの自動化などの機能が制限されると記載しています。これは法的助言ではありません。購入前に[お住まいの州の規則](/ja/balcony-solar/balcony-solar-legal-us-states)と電力会社を確認してください。
+- BigBlue POWAFREE Balcony Solar H1：掲載価格と仕様
+- **BigBlueの公式ストア（2026年12月23日閲覧）は、POWAFREE Balcony Solar H1のセット（R800 + C2500）を掲載価格1,399.00ドルに対し699.99ドルで表示し、購入ボタンがあります。** BigBlueは、LiFePO4の2,560 Wh、入出力800 W、IP65のバッテリー、IP67のパネル、動作温度−20～45 ℃、6,000サイクル以上、CE・RoHS・TÜVの認証を記載しています（[BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)）。
+- 仕様表には保証3年とありますが、同じページの2024年のキャンペーン更新には基本保証10年の記載もあります。PromptQuorumは両者を整合できなかったため、どちらが適用されるかはBigBlueに確認してください。ページには米国の州規則、UL認証、ローカルAPIの記載はありません。FAQにはマイクロインバーターは付属せずAPsystemsまたはDeyeを推奨するとありますが、セットのどの部分を指すかは書かれていません。アプリはWi-Fi接続で、Self-Storage、Self-Consumption、Customizationのモードがあります。The Gadgeteer（2026年11
+- **ローカル制御はブランド単位ではなく機種単位で記載されています。** 以下の記述はすべて2026年12月23日に閲覧した内容です。
+- Zendure：[zenSDK](https://github.com/Zendure/zenSDK)は、SolarFlow 800、800 Plus、800 Pro、1600 AC+、2400 AC、2400 AC+、2400 Pro向けにローカルのHTTP REST API、mDNS、MQTTを提供します。ZendureはEN 18031に基づきHTTPリクエストは初期設定では非対応で、アプリでHEMSを追加するとローカルAPIが有効になると記載しています。READMEにはクラウドアカウントが必要かどうかの記載はありません。Home Assistant連携の[Zendure-HA](htt
+- EcoFlow：Local Mode（[EcoFlowの投稿](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)、2026年11月26日付）はSTREAM 5000とSTREAM AC 5000に内蔵されています。STREAM Ultra、Ultra X、Max、AC、AC Proは単独では有効にできず、5000シリーズのセッション内でのみ使えます。初期設定ではオフで、対応するスマートメーターとSelf-poweredモードが必要です。EcoFlowは、リモート操作はなく、新たなデータはクラウドにアップロードされず、ローカルの履歴も
+- Anker：[公式Home Assistant連携](https://github.com/anker-charging/ha-anker-solix-official)（MITライセンス）はローカルのModbus TCPで、クラウド不要で動作すると記載し、Solarbank Max AC、Max、4 E5000 Pro、Power Dockを挙げています。Modbus TCPは先にAnkerアプリで有効にする必要があります。
+- Bluetti：Home Assistantの[Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/)のページは、この連携がアカウント、APIキー、クラウドサービスなしでローカルネットワーク上で動作すると記載し、動作報告のある機器にBalco 260を挙げています。Modbus TCPは初期設定ではオフで、機器のWebページで有効にします。Balco 500はそのページに載っていません。
+- ローカル制御が必須条件なら、購入前にメーカー自身の一覧で正確な機種を確認してください。同じブランドでも機種によって記載されている対応状況が異なります。
+- 他のサイトで取り上げられているが米国では掲載のないモデル
+- TechRadarのSTREAM Ultra Xのレビュー（2026年6月9日公開）は、3.84 kWh、1,499ポンド／1,427ユーロの製品とし、筆者は米国で販売されているのを確認できなかったと述べています。一部のAI機能にはアプリの有料サブスクリプションが必要とも記しています（[TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review)）。The Gadgeteer（2026年11月5日更新）は、AnkerがSolarbank 4の米国発売日を示していないこと
+- 日本向けの例として、EcoFlow Japanのトップページ（[jp.ecoflow.com](https://jp.ecoflow.com)）にSTREAMシリーズの製品は表示されていませんでした（2026年12月23日閲覧）。日本語の解説記事は、バルコニー向けの構成として折りたたみ式パネルとポータブル電源の組み合わせを紹介するものが目立ち（[Jackery Japan](https://www.jackery.jp/blogs/solar-power/solar-power-on-balcony)、[my-best](https://my-best.com/25632)）、系統連系型のプラ
+- ドイツ国内で販売されている製品には独立したテストがあります。home&smart（2026年12月23日時点）は、単体テストの勝者をAnker SOLIX Solarbank 4 E5000 Pro（91/100、2026年7月テスト）、実地テストの勝者をZendure SolarFlow 800 Pro（蓄電ユニット7台、それぞれ500 Wのモジュール1枚）とし、Jackery SolarVault 3 ProとEcoFlow STREAM Ultra Xがその後に続きます。サイトは、2つの勝者がテスト時期と方法の異なるものだと注記しています（[home&smart](https://www
+- **公表されている経験則は一致せず、どれもメーカーの容量算定式ではありません。** ニーダーザクセン州消費者センターは、年間消費電力1,000 kWhあたり蓄電容量およそ1 kWhを目安としています。netzweltはHTWベルリンの推奨として1 kWpあたり最大1.5 kWhを挙げ、PromptQuorumが800 Wに当てはめるとおよそ1.2 kWhです。拡張可能な蓄電池なら2～3 kWhから始めることも勧めています（[netzwelt](https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speich
+- このガイドは一般的な情報であり、法務・税務・電気工事に関する助言ではありません。プラグイン式太陽光の規則や製品の安全要件は、州、電力会社、貸主や管理組合によって異なります。購入や設置の前に確認してください。
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- 価格、在庫、設置可能な州、2026年12月23日閲覧
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Modeの対象機種と条件、2026年12月23日閲覧
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- https://github.com/Zendure/zenSDK
+- ローカル用インターフェース、2026年12月23日閲覧
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- ローカルModbus TCPと動作報告のある機器、2026年12月23日閲覧
+- Anker SOLIX US storefront
+- トップページの製品カテゴリ、2026年12月23日閲覧
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- 発売予告バナーと404の状態、2026年12月23日閲覧
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- 発売時の希望小売価格と容量、2026年12月23日閲覧
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- STREAM Ultra Xのレビュー、2026年12月23日閲覧
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- 価格、入手可否、発売日、2026年12月23日閲覧
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- 発電量と節約額の見積もり、2026年12月23日閲覧
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- 容量の目安に関する助言、2026年12月23日閲覧
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- ドイツの単体テストと実地テスト、2026年12月23日閲覧
+- いいえ、任意です。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています。バッテリーが元を取れるのは、電力会社の逆潮流分の評価が購入単価を大きく下回る場合だけです。ニーダーザクセン州消費者センターは、蓄電1 kWhあたり200～400ユーロを多い費用帯としています。[バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)も参照してください。
+- 米国で販売されているバルコニーソーラー用バッテリーはどれですか。
+- 2026年12月23日閲覧：[EcoFlowの米国ページ](https://us.ecoflow.com/products/stream-ultra)はSTREAM Ultraを1,499ドルで売り切れと表示しています。[BigBlueのストア](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)はPOWAFREE H1のセットを699.99ドルで購入ボタン付きで表示しています。[Ankerの米国ストア](https://ankersolix.com)のトップページにSolarbankは表示されていませんでした。Ze
+- Home Assistantからローカルで制御できるバルコニー用バッテリーはどれですか。
+- メーカー自身のページ（2026年12月23日閲覧）によると、AnkerはSolarbank 4 E5000 Pro、Max AC、Max向けにローカルModbus TCPを記載しています。EcoFlowの公式連携はSTREAM 5000とSTREAM AC 5000が対象です。ZendureのzenSDKはSolarFlow 800～2400系が対象で、HTTPは初期設定でオフです。Home Assistantのドキュメントには、動作報告のある機器としてBluetti Balco 260が挙がっています。PromptQuorumはいずれも試験していません。
+- 米国でAnker SOLIX Solarbankを買えますか。
+- Ankerの米国ストア（[ankersolix.com](https://ankersolix.com)）のトップページに、2026年12月23日時点でSolarbankは掲載されていませんでした。欧州についてNotebookcheck（2026年5月15日）はSolarbank 4 E5000 Proの発売時の希望小売価格を1,999ユーロとし、The GadgeteerはAnkerがSolarbank 4の米国発売日を示していないと伝えています。
+- 800 Wのバルコニーシステムにはどのくらいの容量が必要ですか。
+- 公表されている目安は一致しません。ニーダーザクセン州消費者センターは年間消費電力1,000 kWhあたり約1 kWh、netzweltはHTWベルリンの1 kWpあたり最大1.5 kWh（PromptQuorumの計算で800 Wなら約1.2 kWh）を挙げ、拡張可能なら2～3 kWhから始めることを勧めています。メーカーが容量算定式を公表している例はありません。
+- EcoFlowのSTREAM Ultraはユタ州以外でも買えますか。
+- EcoFlowの米国ページ（2026年12月23日閲覧）は、注記ではプラグイン設置が現在ユタ、メリーランド、コネチカット、コロラドで認められているとし、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。2つの記載は一致しないため、EcoFlowに確認し、お住まいの州の規則も確認してください。これは法的助言ではありません。[バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states)を参照してください。
+- Bluetti BalcoはHome Assistantでローカル動作しますか。
+- Home Assistantの[Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/)のページ（2026年12月23日閲覧）は、この連携がアカウント、APIキー、クラウドサービスなしでローカルネットワーク上で動作すると記載し、動作報告のある機器にBalco 260を挙げています。Balco 500はそのページに載っていません。The Gadgeteerは、Balcoの米国価格は未定と伝えています。
+- [EcoFlow vs. Anker vs. Zendure：バルコニーソーラーのエコシステム比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — ブランド別のローカル制御とストアの状況
+- [バルコニーソーラーにバッテリーは必要？](/ja/balcony-solar/do-you-need-a-battery-balcony-solar) — 蓄電が元を取れる場合とそうでない場合
+- [バルコニーソーラーは自分の州で合法? 米国州別ガイド](/ja/balcony-solar/balcony-solar-legal-us-states) — プラグイン式太陽光の州別規則
+- [2027年のバルコニーソーラー用蓄電池：標準になるのか](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則と入門価格
+- [Home Assistant + ローカルAIにおすすめのミニPC（2026）](/ja/smart-home/best-mini-pc-home-assistant-local-ai) — 監視と自動化のためのローカルハードウェア
+- バルコニーソーラー用バッテリー比較（2026）：米国の在庫・価格・ローカル制御
+- バルコニーソーラー用バッテリーを比較。EcoFlow、BigBlue、Zendure、Ankerについて、米国での在庫、掲載価格、メーカーが記載するローカル制御を整理しました。
+- バルコニーソーラーへの蓄電池導入を検討している米国の購入者
+- EcoFlowの米国ページで1,499ドル、売り切れ（2026年12月23日閲覧）。
+- BigBlueストアで掲載価格1,399ドルに対し699.99ドル（2026年12月23日閲覧）。
+- ローカルのHTTP、mDNS、MQTTインターフェース（zenSDK）。米国キットページは404。
+- ローカルModbus TCP経由の公式Home Assistant連携。米国ストアにSolarbankなし。
+- 阳台光伏电池对比（2026）：美国库存、价格与本地控制
+- 阳台光伏电池对比2026：美国库存、价格与本地控制
+- 电池可以把阳台光伏白天的剩余电量留到晚上使用，而不是并入电网。电池是可选项。本页按各厂商自己的说明对比四个电池系列，信息于2026年12月23日读取；PromptQuorum没有测试其中任何一款。
+- 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
+- powafree balcony solar h1
+- **EcoFlow 美国页面（2026年12月23日读取）将 STREAM Ultra 标价1,499美元并显示售罄；PromptQuorum 在 Anker 美国商店未找到 Solarbank，Zendure 美国套装页面返回404。PromptQuorum 没有测试这些电池。**
+- 电池是可选项。在各厂商自己的页面上（2026年12月23日读取），EcoFlow STREAM Ultra 标价1,499美元且售罄，BigBlue POWAFREE H1 标价699.99美元并有购买按钮，Anker 美国商店未显示 Solarbank，Zendure 美国套装页面返回404。PromptQuorum 没有测试这些电池。
+- EcoFlow STREAM Ultra：美国页面标价1,499美元，售罄，未给出补货日期
+- BigBlue POWAFREE H1：BigBlue 商店699.99美元，标价1,399美元
+- Zendure SolarFlow：说明了本地接口；美国套装页面返回404
+- Anker SOLIX Solarbank：美国商店无 Solarbank；欧盟发售标价1,999欧元
+- EcoFlow STREAM Ultra：美国页面、价格与库存
+- BigBlue POWAFREE Balcony Solar H1：标价与规格
+- 电池是可选项。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元；储能是否回本取决于你的电价方案。
+- EcoFlow STREAM Ultra：EcoFlow 美国页面标价1,499美元（常规价1,599美元），显示售罄并按预订商品处理，未给出补货日期（2026年12月23日读取）。
+- EcoFlow 美国页面在一条注释中列出犹他、马里兰、康涅狄格和科罗拉多可进行插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）；两处说法不一致。
+- BigBlue 商店将 POWAFREE Balcony Solar H1（2,560 Wh）标为699.99美元，对比标价1,399.00美元，并有购买按钮（2026年12月23日读取）；页面未说明美国各州规则，也未提到本地 API。
+- 本地控制按型号说明：Anker 针对 Solarbank 4 E5000 Pro（Modbus TCP），EcoFlow 针对 STREAM 5000 系列，Zendure 通过 zenSDK 支持 SolarFlow 800 至 2400 系列（HTTP 默认关闭）。
+- Anker 美国商店在2026年12月23日未列出 Solarbank；Notebookcheck（2026年5月15日）给出 Solarbank 4 E5000 Pro 在欧洲的发售标价为1,999欧元。Zendure 的 SolarFlow Kit 美国页面返回404。
+- PromptQuorum 没有测试这些电池；对比依据是厂商页面和所链接的评测，均于2026年12月23日读取。
+- zenSDK：HTTP、mDNS、MQTT（HTTP 默认关）
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Modbus TCP；官方 Home Assistant 集成
+- 于2026年12月23日读取自厂商自己的页面和下列来源。价格会随促销变化；1,999欧元是 Anker 在欧洲的发售标价（建议零售价），不是美国价格。价格以美元和欧元标示。
+- **电池是可选项。** 没有电池时，阳台系统的剩余电量流向家中负载和电网；有电池时，剩余电量留到晚上使用。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元（[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)）。
+- 储能是否回本，取决于电力公司对上网电量的补偿和你的购电价格，没有适用于所有电价方案的单一门槛（参见[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)）。德国下萨克森州消费者中心（2026年12月23日读取）给出每千瓦时储能200–400欧元的常见成本区间，并称两块组件的小型系统经济性较差（[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-e
+- 只有当电力公司对上网电量的补偿远低于购电价格时，阳台光伏电池才值得考虑。
+- 如果电力公司几乎按全价补偿剩余电量，电池解决的就是一个你并不存在的问题。
+- **PromptQuorum 于2026年12月23日阅读了各厂商自己的页面，并比较四点：产品是否在美国销售、标价与商店、厂商给出的容量，以及厂商文档中说明的本地控制。** PromptQuorum 没有测试这些电池；某项说法来自评测时，正文会注明。各部分的顺序反映 PromptQuorum 对美国买家最先关心的问题（库存和价格）的判断，而不是性能排名。完整套装请参见[2026年最佳阳台光伏套装](/zh/balcony-solar/best-balcony-solar-kits-2026)；按品牌查看本地控制请参见[EcoFlow vs. Anker vs. Zendure](/zh/bal
+- EcoFlow STREAM Ultra：美国页面、价格与库存
+- **EcoFlow 美国页面（2026年12月23日读取）将 STREAM Ultra 标价1,499美元（常规价1,599美元），显示售罄，并注明为有货后发货的预订商品；未给出补货日期。** EcoFlow 标注容量1.92–11.52 kWh、1,200 W 并网交流输出、四路 MPPT 输入最高2,000 W 光伏、10年质保以及6,000次循环后保持70%容量（[EcoFlow 美国](https://us.ecoflow.com/products/stream-ultra)）。
+- 关于安装规则，同一页面有两种说法：一条注释称目前犹他、马里兰、康涅狄格和科罗拉多允许插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）。EcoFlow 还说明完整功能需要 EcoFlow 应用和 Wi-Fi，仅用蓝牙或局域网会限制应用自动化等功能。这不是法律意见；购买前请查看[你所在州的规则](/zh/balcony-solar/balcony-solar-legal-us-states)并咨询电力公司。
+- BigBlue POWAFREE Balcony Solar H1：标价与规格
+- **BigBlue 官方商店（2026年12月23日读取）将 POWAFREE Balcony Solar H1 套装（R800 + C2500）标为699.99美元，对比标价1,399.00美元，并有购买按钮。** BigBlue 标注2,560 Wh 磷酸铁锂储能、800 W 输入与输出、IP65 电池、IP67 组件、工作温度−20至45 °C、6,000次以上循环，以及 CE、RoHS 和 TÜV 证书（[BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)）。
+- 规格表写明质保3年，而同一页面2024年的活动更新提到10年基础质保；PromptQuorum 无法使二者一致，请向 BigBlue 询问适用哪一种。页面未说明美国各州规则、UL 认证或本地 API。其常见问题称微型逆变器不包含，并推荐 APsystems 或 Deye，但未说明指的是套装的哪一部分。应用通过 Wi-Fi 工作，有 Self-Storage、Self-Consumption 和 Customization 模式。The Gadgeteer（2026年11月5日更新）列出同样的699.99美元，对比1,399美元建议零售价，并称这是较新的产品，独立测试数据较少（[The Gadg
+- **本地控制按型号说明，而不是按品牌。** 以下所有说法均于2026年12月23日读取。
+- Zendure：[zenSDK](https://github.com/Zendure/zenSDK) 为 SolarFlow 800、800 Plus、800 Pro、1600 AC+、2400 AC、2400 AC+ 和 2400 Pro 提供本地 HTTP REST API、mDNS 和 MQTT。Zendure 称，按 EN 18031，HTTP 请求默认不受支持，需要在应用中添加 HEMS 才能启用本地 API。README 没有说明是否需要云账户。Home Assistant 集成 [Zendure-HA](https://github.com/Zendure/Zendure-HA
+- EcoFlow：Local Mode（[EcoFlow 文章](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)，日期为2026年11月26日）内置于 STREAM 5000 和 STREAM AC 5000；STREAM Ultra、Ultra X、Max、AC 和 AC Pro 不能单独启用，只能在5000系列的会话中使用。它默认关闭，需要兼容的智能电表和 Self-powered 模式。EcoFlow 称没有远程控制，不会向云端上传新数据，也没有本地历史记录。[官方 Home Assistant 集成](https://git
+- Anker：[官方 Home Assistant 集成](https://github.com/anker-charging/ha-anker-solix-official)（MIT 许可）称其通过本地 Modbus TCP 工作、无需云服务，并列出 Solarbank Max AC、Max、4 E5000 Pro 和 Power Dock；需先在 Anker 应用中启用 Modbus TCP。
+- Bluetti：Home Assistant 的 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 页面称该集成在本地网络中工作，无需账户、API 密钥或云服务，并把 Balco 260 列为有工作报告的设备；Modbus TCP 默认关闭，需在设备网页上启用。Balco 500 不在该页面上。
+- 如果本地控制是硬性要求，购买前请在厂商自己的列表中核对确切型号：同一品牌不同型号的文档支持情况并不相同。
+- TechRadar 对 STREAM Ultra X 的评测（2026年6月9日发布）描述了一款3.84 kWh、1,499英镑 / 1,427欧元的产品，并称作者未能找到其在美国销售；评测还提到部分 AI 功能需要付费订阅应用（[TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review)）。The Gadgeteer（2026年11月5日更新）称 Anker 未给出 Solarbank 4 的美国发售日期，将 Jackery HomePower 2000 Ultra
+- 德国销售的产品有独立测试。home&smart（截至2026年12月23日）将 Anker SOLIX Solarbank 4 E5000 Pro 列为单品测试第一（91/100，2026年7月测试），将 Zendure SolarFlow 800 Pro 列为实地测试第一（七套储能，各配一块500 W 组件），排在 Jackery SolarVault 3 Pro 和 EcoFlow STREAM Ultra X 之前；该网站注明两个第一名来自不同的测试时间和方法（[home&smart](https://www.homeandsmart.de/balkonkraftwerk-speiche
+- **已公布的经验规则各不相同，也没有一条是厂商的配置公式。** 下萨克森州消费者中心建议每1,000 kWh 年用电量配约1 kWh 储能。netzwelt 引述柏林应用技术大学（HTW Berlin）的建议：每 kWp 最多1.5 kWh，PromptQuorum 据此对800 W 系统计算得约1.2 kWh；若储能可扩展，建议从2–3 kWh 起步（[netzwelt](https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.h
+- 本指南为一般性信息，不构成法律、税务或电气方面的建议。插电式光伏规则和产品安全要求因州、电力公司以及房东或业主委员会而异；购买或安装前请先核实。
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Mode 的型号与条件，2026年12月23日读取
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- https://github.com/Zendure/zenSDK
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- 本地 Modbus TCP 与测试设备，2026年12月23日读取
+- Anker SOLIX US storefront
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- STREAM Ultra X 评测，2026年12月23日读取
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- 德国单品测试与实地测试，2026年12月23日读取
+- 不需要，电池是可选项。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元；只有当电力公司对上网电量的补偿远低于购电价格时，电池才会回本。下萨克森州消费者中心给出每千瓦时储能200–400欧元的常见成本区间。另见[阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。
+- 于2026年12月23日读取：[EcoFlow 美国页面](https://us.ecoflow.com/products/stream-ultra)将 STREAM Ultra 标价1,499美元并显示售罄；[BigBlue 商店](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)将 POWAFREE H1 套装标为699.99美元并有购买按钮；[Anker 美国商店](https://ankersolix.com)首页未显示 Solarbank；Zendure 的[美国套装页面](https://us.zend
+- 哪款阳台电池可以通过 Home Assistant 本地控制？
+- 据厂商自己的页面（2026年12月23日读取）：Anker 为 Solarbank 4 E5000 Pro、Max AC 和 Max 记录了本地 Modbus TCP；EcoFlow 的官方集成支持 STREAM 5000 和 STREAM AC 5000；Zendure 的 zenSDK 支持 SolarFlow 800 至 2400 系列，HTTP 默认关闭。Home Assistant 文档列出了 Bluetti Balco 260。PromptQuorum 没有测试其中任何一款。
+- 在美国能买到 Anker SOLIX Solarbank 用于阳台光伏吗？
+- Anker 美国商店（[ankersolix.com](https://ankersolix.com)）首页在2026年12月23日未列出 Solarbank。就欧洲而言，Notebookcheck（2026年5月15日）给出 Solarbank 4 E5000 Pro 的发售标价（建议零售价）为1,999欧元，The Gadgeteer 称 Anker 未给出 Solarbank 4 的美国发售日期。
+- 已公布的规则各不相同。下萨克森州消费者中心建议每1,000 kWh 年用电量配约1 kWh；netzwelt 引述 HTW Berlin 的每 kWp 最多1.5 kWh（按 PromptQuorum 的乘法，800 W 约为1.2 kWh），并建议储能可扩展时从2–3 kWh 起步。没有厂商公布配置公式。
+- EcoFlow STREAM Ultra 在犹他州以外能买到吗？
+- EcoFlow 美国页面（2026年12月23日读取）在一条注释中称目前犹他、马里兰、康涅狄格和科罗拉多允许插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）。两处说法不一致，请向 EcoFlow 询问并查看你所在州的规则；这不是法律意见。参见[阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states)。
+- Bluetti Balco 能通过 Home Assistant 本地工作吗？
+- Home Assistant 的 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 页面（2026年12月23日读取）称该集成在本地网络中工作，无需账户、API 密钥或云服务，并把 Balco 260 列为有工作报告的设备；Balco 500 不在该页面上。The Gadgeteer 称 Balco 的美国价格尚未公布。
+- [EcoFlow vs. Anker vs. Zendure：阳台光伏储能生态系统对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 按品牌查看本地控制与商店状态
+- [阳台光伏需要电池吗？](/zh/balcony-solar/do-you-need-a-battery-balcony-solar) — 储能何时回本，何时不回本
+- [阳台光伏在我所在的州合法吗?美国各州指南](/zh/balcony-solar/balcony-solar-legal-us-states) — 各州的插电式光伏规则
+- [2027年阳台光伏电池：储能会成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则与入门价格
+- [Home Assistant + 本地 AI 的最佳迷你 PC（2026）](/zh/smart-home/best-mini-pc-home-assistant-local-ai) — 本地监控与自动化硬件
+- 阳台光伏电池对比（2026）：美国库存、价格与本地控制
+- 阳台光伏电池对比：EcoFlow、BigBlue、Zendure 和 Anker 的美国库存、标价，以及各厂商文档中说明的本地控制方式，并说明是否真的需要电池。
+- EcoFlow 美国页面标价1,499美元并显示售罄（2026年12月23日读取）。
+- BigBlue 商店标价699.99美元，对比1,399美元（2026年12月23日读取）。
+- 本地 HTTP、mDNS 和 MQTT 接口（zenSDK）；美国套装页面返回404。
+- 通过本地 Modbus TCP 的官方 Home Assistant 集成；美国商店无 Solarbank。
+- Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local
+- Batteries solaires de balcon 2026 : stock, contrôle local
+- Une batterie permet à un système solaire de balcon de conserver le surplus de la journée pour la soirée au lieu de l\'exporter. Elle est facultative. Cette page compare quatre familles de batteries d\'après ce qu\'indiquent leurs fabricants, lu le 23 décembre 2026 ; PromptQuorum n\'en a testé aucune
+- Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
+- Acheteurs aux États-Unis qui envisagent une batterie de stockage pour un système solaire de balcon
+- batterie pour solaire de balcon
+- powafree balcony solar h1
+- batterie de stockage pour balcon
+- comparatif batteries solaires de balcon
+- stockage solaire de balcon comparatif
+- ecoflow stream ultra balcon
+- faut-il une batterie pour le solaire de balcon
+- **La page américaine d\'EcoFlow, lue le 23 décembre 2026, affiche le STREAM Ultra à 1 499 $US, en rupture ; PromptQuorum n\'a trouvé aucun Solarbank sur la boutique américaine d\'Anker et la page kits de Zendure renvoie une 404. PromptQuorum n\'a pas testé ces batteries.**
+- Quelle batterie solaire de balcon peut-on acheter aux États-Unis, et en faut-il une ?
+- Une batterie est facultative. Sur les pages des fabricants, lues le 23 décembre 2026, le STREAM Ultra d\'EcoFlow est affiché à 1 499 $US et en rupture de stock, le POWAFREE H1 de BigBlue à 699,99 $US avec un bouton d\'achat, la boutique américaine d\'Anker ne montre aucun Solarbank et la page kits a
+- EcoFlow STREAM Ultra : 1 499 $US sur la page américaine d\'EcoFlow, en rupture, sans date de réapprovisionnement
+- BigBlue POWAFREE H1 : 699,99 $US sur la boutique BigBlue contre 1 399 $US de prix affiché
+- Zendure SolarFlow : interface locale documentée ; la page kits américaine a renvoyé une 404
+- Anker SOLIX Solarbank : aucun Solarbank sur la boutique américaine ; prix de lancement de 1 999 € dans l\'UE
+- Le contrôle local est documenté par modèle, pas par marque
+- Comment PromptQuorum a comparé
+- EcoFlow STREAM Ultra : page américaine, prix et stock
+- BigBlue POWAFREE Balcony Solar H1 : prix affiché et caractéristiques
+- Contrôle local : ce que chaque fabricant documente
+- Modèles testés ailleurs mais non listés pour les États-Unis
+- Dimensionnement de la capacité : trois règles publiées
+- Une batterie est facultative. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à 13–21 $US par mois ; l\'amortissement du stockage dépend de votre tarif.
+- EcoFlow STREAM Ultra : 1 499 $US sur la page américaine d\'EcoFlow (prix habituel 1 599 $US), affiché en rupture de stock et en précommande sans date de réapprovisionnement, lu le 23 décembre 2026.
+- La page américaine d\'EcoFlow cite l\'Utah, le Maryland, le Connecticut et le Colorado pour l\'installation plug-in dans une note, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponibles qu\'en Utah (H.B. 340) ; les deux affirmations diffèrent.
+- La boutique de BigBlue affiche le POWAFREE Balcony Solar H1 (2 560 Wh) à 699,99 $US contre 1 399,00 $US de prix affiché, avec un bouton d\'achat, lu le 23 décembre 2026 ; la page n\'indique ni règles d\'État américaines ni API locale.
+- Le contrôle local est documenté par modèle : Anker pour la Solarbank 4 E5000 Pro (Modbus TCP), EcoFlow pour la série STREAM 5000 et Zendure via zenSDK pour les familles SolarFlow 800 à 2400 (HTTP désactivé par défaut).
+- La boutique américaine d\'Anker ne listait aucun Solarbank le 23 décembre 2026 ; Notebookcheck (15 mai 2026) donne à la Solarbank 4 E5000 Pro un prix de lancement de 1 999 € en Europe. La page SolarFlow Kit américaine de Zendure a renvoyé une 404.
+- PromptQuorum n\'a pas testé ces batteries ; la comparaison repose sur les pages des fabricants et les tests liés, tous lus le 23 décembre 2026.
+- 1 499 $US (habituel 1 599 $US)
+- Seulement dans une session Local Mode série 5000
+- Rupture ; précommande ; pas de date
+- 699,99 $US promo (1 399 $US affiché)
+- App Wi-Fi ; pas d\'API locale indiquée
+- Bouton d\'achat sur la boutique BigBlue
+- Pas de prix US ; page kits 404
+- zenSDK : HTTP, mDNS, MQTT (HTTP désactivé)
+- Page kits américaine : 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Pas de prix US ; 1 999 € dans l\'UE
+- Modbus TCP ; intégration Home Assistant officielle
+- Aucun Solarbank sur la boutique US
+- Lu le 23 décembre 2026 sur les pages des fabricants et dans les sources ci-dessous. Les prix changent avec les promotions ; 1 999 € est le prix de lancement d\'Anker en Europe (PDSF), pas un prix américain. Prix en dollars US ; les prix en France peuvent varier. Le montant en euros est le prix de la
+- **Une batterie est facultative.** Sans elle, un système de balcon envoie son surplus vers le logement et le réseau ; avec elle, le surplus est conservé pour la soirée. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à
+- L\'amortissement du stockage dépend de ce que votre fournisseur crédite pour l\'énergie exportée et de ce que vous payez pour l\'importer ; aucun seuil unique ne convient à tous les tarifs (voir [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-ba
+- Une batterie solaire de balcon ne vaut la peine que si votre fournisseur crédite l\'énergie exportée bien en dessous du prix qu\'il facture à l\'import.
+- Si votre fournisseur crédite presque le prix complet du surplus, une batterie résout un problème que vous n\'avez pas.
+- Comment PromptQuorum a comparé
+- **PromptQuorum a lu la page de chaque fabricant le 23 décembre 2026 et comparé quatre points : si le produit est vendu aux États-Unis, le prix affiché et la boutique, la capacité indiquée par le fabricant et le contrôle local qu\'il documente.** PromptQuorum n\'a testé aucune de ces batteries ; lors
+- EcoFlow STREAM Ultra : page américaine, prix et stock
+- **La page américaine d\'EcoFlow, lue le 23 décembre 2026, affiche le STREAM Ultra à 1 499 $US (prix habituel 1 599 $US) et en rupture de stock, comme article en précommande expédié dès qu\'il est disponible ; aucune date de réapprovisionnement n\'est donnée.** EcoFlow indique une capacité de 1,92–11
+- Sur les règles d\'installation, la même page dit deux choses : une note indique que l\'installation plug-in est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponib
+- BigBlue POWAFREE Balcony Solar H1 : prix affiché et caractéristiques
+- **La boutique de BigBlue, lue le 23 décembre 2026, affiche le pack POWAFREE Balcony Solar H1 (R800 + C2500) à 699,99 $US contre un prix affiché de 1 399,00 $US, avec un bouton d\'achat.** BigBlue indique 2 560 Wh de stockage LiFePO4, 800 W en entrée et en sortie, une batterie IP65, un panneau IP67, 
+- Le tableau des caractéristiques indique 3 ans de garantie, alors qu\'une note de campagne de 2024 sur la même page mentionne 10 ans de garantie de base ; PromptQuorum n\'a pas pu concilier les deux, demandez donc à BigBlue laquelle s\'applique. La page n\'indique ni règles d\'État américaines, ni ce
+- Contrôle local : ce que chaque fabricant documente
+- **Le contrôle local est documenté par modèle, pas par marque.** Toutes les affirmations ci-dessous ont été lues le 23 décembre 2026.
+- Zendure : le [zenSDK](https://github.com/Zendure/zenSDK) propose une API REST HTTP locale, mDNS et MQTT pour les SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ et 2400 Pro. Zendure indique que, selon la norme EN 18031, les requêtes HTTP ne sont pas prises en charge par défaut et que l
+- EcoFlow : le Local Mode ([article d\'EcoFlow](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), daté du 26 novembre 2026) est intégré au STREAM 5000 et au STREAM AC 5000 ; les STREAM Ultra, Ultra X, Max, AC et AC Pro ne peuvent pas l\'activer seuls, uniquement dans une session de la série 500
+- Anker : l\'[intégration Home Assistant officielle](https://github.com/anker-charging/ha-anker-solix-official) (licence MIT) indique qu\'elle fonctionne via Modbus TCP local, sans cloud, et liste la Solarbank Max AC, Max, 4 E5000 Pro et le Power Dock ; Modbus TCP doit d\'abord être activé dans l\'app
+- Bluetti : la page Home Assistant sur [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) indique que l\'intégration fonctionne sur le réseau local sans compte, clé d\'API ni service cloud, et liste le Balco 260 parmi les appareils signalés comme fonctionnels ; Modbus TCP est
+- Si le contrôle local est une exigence ferme, vérifiez le modèle exact dans la liste du fabricant avant d\'acheter : la prise en charge documentée diffère entre modèles d\'une même marque.
+- Modèles testés ailleurs mais non listés pour les États-Unis
+- Le test du STREAM Ultra X par TechRadar (publié le 9 juin 2026) décrit un produit de 3,84 kWh à 1 499 £ / 1 427 € et indique que l\'auteur ne l\'a pas trouvé en vente aux États-Unis ; il note aussi que certaines fonctions d\'IA exigent un abonnement payant à l\'app ([TechRadar](https://www.techradar
+- Des tests indépendants existent pour des produits vendus en Allemagne. home&smart (état au 23 décembre 2026) désigne la Anker SOLIX Solarbank 4 E5000 Pro vainqueur de son test individuel (91/100, testée en juillet 2026) et le Zendure SolarFlow 800 Pro vainqueur de son test de terrain (sept unités de
+- Dimensionnement de la capacité : trois règles publiées
+- **Les règles pratiques publiées diffèrent et aucune n\'est une formule de dimensionnement d\'un fabricant.** Verbraucherzentrale Niedersachsen suggère environ 1 kWh de stockage pour 1 000 kWh de consommation annuelle. netzwelt cite une recommandation de la HTW Berlin d\'au plus 1,5 kWh par kWc, que 
+- Ce guide est une information générale, pas un conseil juridique, fiscal ou électrique. Les règles du solaire plug-in et les exigences de sécurité des produits diffèrent selon l\'État, le fournisseur d\'électricité et le propriétaire ou la copropriété ; vérifiez-les avant d\'acheter ou d\'installer q
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Prix, stock et États d\'installation, lu le 23 décembre 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Prix, caractéristiques et garantie, lu le 23 décembre 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modèles et conditions du Local Mode, lu le 23 décembre 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Modèles pris en charge, lu le 23 décembre 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Modèles pris en charge et installation, lu le 23 décembre 2026
+- https://github.com/Zendure/zenSDK
+- Interface locale, lu le 23 décembre 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Installation et appareils pris en charge, lu le 23 décembre 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Modbus TCP local et appareils testés, lu le 23 décembre 2026
+- Anker SOLIX US storefront
+- Catégories de produits de la page d\'accueil, lu le 23 décembre 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Bandeau de lancement et statut 404, lu le 23 décembre 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Prix de lancement et capacité, lu le 23 décembre 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Disponibilité et prix européen, lu le 23 décembre 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Test du STREAM Ultra X, lu le 23 décembre 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Prix, disponibilité et dates de sortie, lu le 23 décembre 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Estimations de production et d\'économies, lu le 23 décembre 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Règle de dimensionnement et fourchette de coût, lu le 23 décembre 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Conseils de dimensionnement, lu le 23 décembre 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Tests allemands individuels et de terrain, lu le 23 décembre 2026
+- Non, elle est facultative. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à 13–21 $US par mois ; une batterie ne s\'amortit que si votre fournisseur crédite les exportations bien en dessous du prix d\'import. Verbrau
+- Quelles batteries solaires de balcon sont en vente aux États-Unis ?
+- Lu le 23 décembre 2026 : la [page américaine d\'EcoFlow](https://us.ecoflow.com/products/stream-ultra) affiche le STREAM Ultra à 1 499 $US et en rupture de stock ; la [boutique BigBlue](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) affiche le pack POWAFREE H1 à 699,99 $US avec un 
+- Quelle batterie de balcon se pilote en local depuis Home Assistant ?
+- D\'après les pages des fabricants, lues le 23 décembre 2026 : Anker documente Modbus TCP local pour la Solarbank 4 E5000 Pro, Max AC et Max ; l\'intégration officielle d\'EcoFlow couvre le STREAM 5000 et le STREAM AC 5000 ; le zenSDK de Zendure couvre les familles SolarFlow 800 à 2400 avec HTTP désa
+- Puis-je acheter la Anker SOLIX Solarbank pour le solaire de balcon aux États-Unis ?
+- La page d\'accueil de la boutique américaine d\'Anker ([ankersolix.com](https://ankersolix.com)) ne listait aucun Solarbank le 23 décembre 2026. Pour l\'Europe, Notebookcheck (15 mai 2026) donne à la Solarbank 4 E5000 Pro un prix de lancement (PDSF) de 1 999 €, et The Gadgeteer rapporte qu\'Anker ne
+- De quelle capacité de batterie un système de balcon de 800 W a-t-il besoin ?
+- Les règles publiées diffèrent. Verbraucherzentrale Niedersachsen suggère environ 1 kWh pour 1 000 kWh de consommation annuelle ; netzwelt cite au plus 1,5 kWh par kWc de la HTW Berlin (environ 1,2 kWh pour 800 W selon la multiplication de PromptQuorum) et conseille de commencer à 2–3 kWh si le stock
+- Le STREAM Ultra d\'EcoFlow est-il disponible hors de l\'Utah ?
+- La page américaine d\'EcoFlow (lue le 23 décembre 2026) indique dans une note que l\'installation plug-in est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponible
+- Le Bluetti Balco fonctionne-t-il en local avec Home Assistant ?
+- La page Home Assistant sur [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (lue le 23 décembre 2026) indique que l\'intégration fonctionne sur le réseau local sans compte, clé d\'API ni service cloud et liste le Balco 260 parmi les appareils signalés comme fonctionnels ;
+- [EcoFlow vs. Anker vs. Zendure : comparatif de l\'écosystème solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — contrôle local et état des boutiques, marque par marque
+- [Avez-vous besoin d\'une batterie pour le solaire de balcon ?](/fr/balcony-solar/do-you-need-a-battery-balcony-solar) — quand le stockage s\'amortit et quand il ne s\'amortit pas
+- [Le solaire de balcon est-il légal dans mon État ? Guide État par État aux États-Unis](/fr/balcony-solar/balcony-solar-legal-us-states) — règles des États pour le solaire plug-in
+- [Batteries pour le solaire de balcon en 2027 : un nouveau standard ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes de stockage et prix d\'entrée
+- [Meilleurs Mini-PC pour Home Assistant + IA Locale (2026)](/fr/smart-home/best-mini-pc-home-assistant-local-ai) — matériel local de supervision et d\'automatisation
+- Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local
+- Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.
+- Acheteurs aux États-Unis qui envisagent une batterie de stockage pour un système solaire de balcon
+- Affiché à 1 499 $US et en rupture de stock sur la page américaine d\'EcoFlow, lu le 23 décembre 2026.
+- Affiché à 699,99 $US contre 1 399 $US sur la boutique BigBlue, lu le 23 décembre 2026.
+- Interface locale HTTP, mDNS et MQTT (zenSDK) ; la page kits américaine a renvoyé une 404.
+- Intégration Home Assistant officielle via Modbus TCP local ; aucun Solarbank sur la boutique américaine.
+- 발코니 태양광 배터리 비교(2026): 재고와 로컬 제어
+- 발코니 태양광 배터리 비교 2026: 재고와 로컬 제어
+- 배터리를 쓰면 발코니 태양광의 낮 시간 잉여 전력을 계통으로 내보내지 않고 저녁까지 저장할 수 있습니다. 배터리는 선택 사항입니다. 이 페이지는 네 가지 배터리를 각 제조사가 직접 밝힌 내용으로 비교하며, 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
+- 발코니 태양광 시스템에 배터리 저장 장치를 고려하는 미국 구매자
+- powafree balcony solar h1
+- **2026년 12월 23일에 읽은 EcoFlow 미국 페이지는 STREAM Ultra를 1,499달러에 품절로 표시합니다. PromptQuorum은 Anker 미국 스토어에서 Solarbank를 찾지 못했고, Zendure 미국 키트 페이지는 404였습니다. PromptQuorum은 이 배터리들을 테스트하지 않았습니다.**
+- 미국에서 살 수 있는 발코니 태양광 배터리는 무엇이며, 꼭 필요합니까?
+- 배터리는 선택 사항입니다. 2026년 12월 23일에 읽은 각 제조사 페이지에서 EcoFlow STREAM Ultra는 1,499달러에 품절, BigBlue POWAFREE H1은 699.99달러에 구매 버튼이 있었고, Anker 미국 스토어에는 Solarbank가 없었으며, Zendure 미국 키트 페이지는 404였습니다. PromptQuorum은 이 배터리들을 테스트하지 않았습니다.
+- EcoFlow STREAM Ultra: 미국 페이지 1,499달러, 품절, 재입고 일정 없음
+- BigBlue POWAFREE H1: BigBlue 스토어 699.99달러(표시 가격 1,399달러)
+- Zendure SolarFlow: 로컬 인터페이스 문서화, 미국 키트 페이지는 404
+- Anker SOLIX Solarbank: 미국 스토어에 Solarbank 없음, EU 출시 권장가 1,999유로
+- 로컬 제어는 브랜드가 아니라 모델별로 문서화되어 있습니다
+- EcoFlow STREAM Ultra: 미국 페이지, 가격, 재고
+- BigBlue POWAFREE Balcony Solar H1: 표시 가격과 사양
+- 다른 곳에서 리뷰되었지만 미국에는 올라 있지 않은 모델
+- 배터리는 선택 사항입니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다. 저장 장치가 비용을 회수하는지는 전기 요금제에 따라 달라집니다.
+- EcoFlow STREAM Ultra: EcoFlow 미국 페이지에서 1,499달러(정가 1,599달러), 품절이며 예약 주문 품목으로 표시되고 재입고 일정은 없습니다(2026년 12월 23일에 읽음).
+- EcoFlow 미국 페이지는 한 주석에서 유타, 메릴랜드, 코네티컷, 콜로라도에서 플러그인 설치가 가능하다고 하지만, 각주에서는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). 두 설명은 서로 다릅니다.
+- BigBlue 스토어는 POWAFREE Balcony Solar H1(2,560 Wh)을 표시 가격 1,399.00달러 대비 699.99달러로 올려 두었고 구매 버튼이 있습니다(2026년 12월 23일에 읽음). 이 페이지에는 미국 주별 규정이나 로컬 API에 대한 설명이 없습니다.
+- 로컬 제어는 모델별로 문서화되어 있습니다. Anker는 Solarbank 4 E5000 Pro(Modbus TCP), EcoFlow는 STREAM 5000 시리즈, Zendure는 zenSDK로 SolarFlow 800~2400 계열을 문서화합니다(HTTP는 기본 꺼짐).
+- Anker 미국 스토어는 2026년 12월 23일에 Solarbank를 올려 두지 않았습니다. Notebookcheck(2026년 5월 15일)는 Solarbank 4 E5000 Pro의 유럽 출시 권장가를 1,999유로로 제시합니다. Zendure의 SolarFlow Kit 미국 페이지는 404였습니다.
+- PromptQuorum은 이 배터리들을 테스트하지 않았습니다. 비교는 제조사 페이지와 링크한 리뷰에 근거하며, 모두 2026년 12월 23일에 읽은 내용입니다.
+- 5000 시리즈 Local Mode 세션 안에서만
+- zenSDK: HTTP, mDNS, MQTT(HTTP 기본 꺼짐)
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Modbus TCP, 공식 Home Assistant 연동
+- 제조사 자체 페이지와 아래 출처를 2026년 12월 23일에 읽은 내용입니다. 가격은 프로모션에 따라 바뀝니다. 1,999유로는 Anker의 유럽 출시 권장가(MSRP)이며 미국 가격이 아닙니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 유로 금액은 Anker의 유럽 출시 가격입니다.
+- **배터리는 선택 사항입니다.** 배터리가 없으면 발코니 시스템의 잉여 전력은 가정 내 부하와 전력망으로 흘러가고, 있으면 잉여분을 저녁까지 저장합니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다([EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)).
+- 저장 장치가 비용을 회수하는지는 전력 회사가 역송 전력에 지급하는 금액과 구매 단가의 차이에 달려 있으며, 모든 요금제에 맞는 단일 기준은 없습니다([발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) 참고). 독일 니더작센주 소비자센터(2026년 12월 23일에 읽음)는 저장 용량 1 kWh당 200–400유로를 흔한 비용 범위로 제시하고, 패널 두 장의 소형 시스템은 경제성이 낮다고 설명합니다([Verbraucherzentrale Nieders
+- 발코니 태양광 배터리는 전력 회사가 역송 전력을 구매 단가보다 크게 낮게 쳐줄 때에만 고려할 만합니다.
+- 잉여 전력을 거의 전액으로 쳐준다면, 배터리는 없는 문제를 해결하는 데 돈을 쓰는 셈입니다.
+- **PromptQuorum은 2026년 12월 23일에 각 제조사의 자체 페이지를 읽고 네 가지를 비교했습니다. 미국에서 판매되는지, 표시 가격과 판매처, 제조사가 밝힌 용량, 제조사가 문서로 밝힌 로컬 제어입니다.** PromptQuorum은 이 배터리들을 테스트하지 않았으며, 리뷰에서 나온 내용은 본문에 출처를 밝혔습니다. 섹션 순서는 미국 구매자가 가장 먼저 묻는 사항(재고와 가격)에 대한 PromptQuorum의 판단일 뿐 성능 순위가 아닙니다. 완제품 키트는 [2026년 최고의 발코니 태양광 키트](/ko/balcony-s
+- EcoFlow STREAM Ultra: 미국 페이지, 가격, 재고
+- **2026년 12월 23일에 읽은 EcoFlow 미국 페이지는 STREAM Ultra를 1,499달러(정가 1,599달러)로 표시하며, 품절이고 재고가 들어오면 배송하는 예약 주문 품목이라고 밝힙니다. 재입고 일정은 없습니다.** EcoFlow는 용량 1.92–11.52 kWh, 계통 연계 AC 출력 1,200 W, 최대 2,000 W 태양광을 받는 MPPT 입력 4개, 10년 보증, 용량 70%까지 6,000회 사이클을 밝힙니다([EcoFlow US](https://us.ecoflow.com/products/stream-ultr
+- 설치 규정에 대해 같은 페이지는 두 가지를 말합니다. 한 주석은 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 하고, 각주는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). EcoFlow는 또한 모든 기능에 EcoFlow 앱과 Wi-Fi가 필요하며, 블루투스나 LAN만 쓰면 앱 자동화 같은 기능이 제한된다고 밝힙니다. 이것은 법률 자문이 아닙니다. 구매 전에 [거주 주의 규정](/ko/balcony-solar/balcony-solar-legal-us-states)과 전력 회
+- BigBlue POWAFREE Balcony Solar H1: 표시 가격과 사양
+- **2026년 12월 23일에 읽은 BigBlue 자체 스토어는 POWAFREE Balcony Solar H1 번들(R800 + C2500)을 표시 가격 1,399.00달러 대비 699.99달러로 올려 두었고 구매 버튼이 있습니다.** BigBlue는 LiFePO4 2,560 Wh, 입출력 800 W, IP65 배터리, IP67 패널, 작동 온도 −20~45 °C, 6,000회 이상 사이클, CE·RoHS·TÜV 인증을 밝힙니다([BigBlue](https://www.bigblue-tech.com/products/powafree-b
+- 사양표에는 보증 3년으로 되어 있으나, 같은 페이지의 2024년 캠페인 업데이트에는 기본 보증 10년이 언급되어 있습니다. PromptQuorum은 두 내용을 맞출 수 없었으므로 어느 쪽이 적용되는지 BigBlue에 문의하십시오. 이 페이지에는 미국 주별 규정, UL 인증, 로컬 API에 대한 설명이 없습니다. FAQ는 마이크로인버터가 포함되지 않으며 APsystems 또는 Deye를 권장한다고 하지만 번들의 어느 부분을 가리키는지는 밝히지 않습니다. 앱은 Wi-Fi로 작동하며 Self-Storage, Self-Consumption
+- **로컬 제어는 브랜드가 아니라 모델별로 문서화되어 있습니다.** 아래 내용은 모두 2026년 12월 23일에 읽은 것입니다.
+- Zendure: [zenSDK](https://github.com/Zendure/zenSDK)는 SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+, 2400 Pro용으로 로컬 HTTP REST API, mDNS, MQTT를 제공합니다. Zendure는 EN 18031에 따라 HTTP 요청이 기본적으로 지원되지 않으며, 앱에서 HEMS를 추가해야 로컬 API가 활성화된다고 밝힙니다. README에는 클라우드 계정이 필요한지에 대한 언급이 없습니다. Home Assistant
+- EcoFlow: Local Mode([EcoFlow 게시물](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), 2026년 11월 26일자)는 STREAM 5000과 STREAM AC 5000에 내장되어 있습니다. STREAM Ultra, Ultra X, Max, AC, AC Pro는 단독으로 활성화할 수 없고 5000 시리즈 세션 안에서만 사용할 수 있습니다. 기본값은 꺼짐이며 호환되는 스마트 미터와 Self-powered 모드가 필요합니다. EcoFlow는 원격 제어가 없고, 새
+- Anker: [공식 Home Assistant 연동](https://github.com/anker-charging/ha-anker-solix-official)(MIT 라이선스)은 로컬 Modbus TCP로 클라우드 없이 작동한다고 밝히며 Solarbank Max AC, Max, 4 E5000 Pro와 Power Dock을 나열합니다. Modbus TCP는 먼저 Anker 앱에서 활성화해야 합니다.
+- Bluetti: Home Assistant의 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 페이지는 이 연동이 계정, API 키, 클라우드 서비스 없이 로컬 네트워크에서 작동한다고 밝히고, 작동이 보고된 기기로 Balco 260을 나열합니다. Modbus TCP는 기본값이 꺼짐이며 기기의 웹 페이지에서 활성화합니다. Balco 500은 해당 페이지에 없습니다.
+- 로컬 제어가 필수 조건이라면 구매 전에 제조사 자체 목록에서 정확한 모델을 확인하십시오. 같은 브랜드라도 모델마다 문서화된 지원 범위가 다릅니다.
+- 다른 곳에서 리뷰되었지만 미국에는 올라 있지 않은 모델
+- TechRadar의 STREAM Ultra X 리뷰(2026년 6월 9일 게재)는 3.84 kWh, 1,499파운드 / 1,427유로 제품을 설명하며 필자가 미국에서 판매 중인 것을 확인하지 못했다고 씁니다. 일부 AI 기능에는 유료 앱 구독이 필요하다고도 적었습니다([TechRadar](https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review)). The Gadgeteer(2026년 11월 5일 업데이트)는 Anker가 Solarbank 4의
+- 한국 시장의 예로, EcoFlow Korea 홈페이지([kr.ecoflow.com](https://kr.ecoflow.com))에는 STREAM 시리즈 제품이 보이지 않았습니다(2026년 12월 23일에 읽음). 한국어 자료는 보조금 지원 대상 베란다 태양광 보도([에너지데일리](https://www.energydaily.co.kr/news/articleView.html?idxno=203607))와 ESS 기본 설명([Ufine Battery](https://www.ufinebattery.com/ko/blog/solar-panel-
+- 독일에서 판매되는 제품에는 독립 테스트가 있습니다. home&smart(2026년 12월 23일 기준)는 개별 테스트 우승 제품으로 Anker SOLIX Solarbank 4 E5000 Pro(91/100, 2026년 7월 테스트)를, 현장 테스트 우승 제품으로 Zendure SolarFlow 800 Pro(저장 장치 7대, 각각 500 W 모듈 1장)를 꼽았고, Jackery SolarVault 3 Pro와 EcoFlow STREAM Ultra X가 그 뒤를 이었습니다. 사이트는 두 우승 제품이 서로 다른 테스트 시기와 방법에서 
+- **공개된 경험칙은 서로 다르며, 어느 것도 제조사의 용량 산정 공식이 아닙니다.** 니더작센주 소비자센터는 연간 소비 전력 1,000 kWh당 저장 용량 약 1 kWh를 제안합니다. netzwelt는 HTW 베를린의 권고로 kWp당 최대 1.5 kWh를 인용하며, PromptQuorum이 800 W에 곱하면 약 1.2 kWh입니다. 저장 장치를 확장할 수 있다면 2–3 kWh로 시작하라고도 조언합니다([netzwelt](https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkr
+- 이 가이드는 일반 정보이며 법률, 세무, 전기 공사에 관한 자문이 아닙니다. 플러그인 태양광 규정과 제품 안전 요건은 주, 전력 회사, 임대인이나 입주자 단체에 따라 다르므로 구매나 설치 전에 확인하십시오.
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- 가격, 재고, 설치 가능 주, 2026년 12월 23일에 읽음
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- 가격, 사양, 보증, 2026년 12월 23일에 읽음
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Local Mode 대상 모델과 조건, 2026년 12월 23일에 읽음
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- 지원 모델과 설정, 2026년 12월 23일에 읽음
+- https://github.com/Zendure/zenSDK
+- 로컬 인터페이스, 2026년 12월 23일에 읽음
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- 설정과 지원 기기, 2026년 12월 23일에 읽음
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- 로컬 Modbus TCP와 테스트된 기기, 2026년 12월 23일에 읽음
+- Anker SOLIX US storefront
+- 홈페이지 제품 범주, 2026년 12월 23일에 읽음
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- 출시 예고 배너와 404 상태, 2026년 12월 23일에 읽음
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- 출시 권장가와 용량, 2026년 12월 23일에 읽음
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- 판매 여부와 유럽 가격, 2026년 12월 23일에 읽음
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- STREAM Ultra X 리뷰, 2026년 12월 23일에 읽음
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- 가격, 판매 여부, 출시일, 2026년 12월 23일에 읽음
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- 발전량과 절감액 추정, 2026년 12월 23일에 읽음
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- 산정 규칙과 비용 범위, 2026년 12월 23일에 읽음
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- 용량 산정 조언, 2026년 12월 23일에 읽음
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- 독일 개별 테스트와 현장 테스트, 2026년 12월 23일에 읽음
+- 아니요, 선택 사항입니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다. 배터리는 전력 회사가 역송 전력을 구매 단가보다 크게 낮게 쳐줄 때에만 비용을 회수합니다. 니더작센주 소비자센터는 저장 용량 1 kWh당 200–400유로를 흔한 비용 범위로 제시합니다. [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)도 참고하십시
+- 미국에서 판매 중인 발코니 태양광 배터리는 무엇입니까?
+- 2026년 12월 23일에 읽은 내용입니다. [EcoFlow 미국 페이지](https://us.ecoflow.com/products/stream-ultra)는 STREAM Ultra를 1,499달러에 품절로 표시합니다. [BigBlue 스토어](https://www.bigblue-tech.com/products/powafree-balcony-solar-de)는 POWAFREE H1 번들을 699.99달러에 구매 버튼과 함께 표시합니다. [Anker 미국 스토어](https://ankersolix.com) 홈페이지에는 Solarban
+- Home Assistant에서 로컬로 제어할 수 있는 발코니 배터리는 무엇입니까?
+- 2026년 12월 23일에 읽은 제조사 자체 페이지에 따르면, Anker는 Solarbank 4 E5000 Pro, Max AC, Max의 로컬 Modbus TCP를 문서화합니다. EcoFlow의 공식 연동은 STREAM 5000과 STREAM AC 5000을 지원합니다. Zendure의 zenSDK는 SolarFlow 800~2400 계열을 지원하며 HTTP는 기본 꺼짐입니다. Home Assistant 문서는 Bluetti Balco 260을 나열합니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- 미국에서 발코니 태양광용 Anker SOLIX Solarbank를 살 수 있습니까?
+- Anker 미국 스토어([ankersolix.com](https://ankersolix.com))의 홈페이지에는 2026년 12월 23일에 Solarbank가 올라 있지 않았습니다. 유럽에 대해서는 Notebookcheck(2026년 5월 15일)가 Solarbank 4 E5000 Pro의 출시 권장가(MSRP)를 1,999유로로 제시하고, The Gadgeteer는 Anker가 Solarbank 4의 미국 출시일을 밝히지 않았다고 전합니다.
+- 800 W 발코니 시스템에는 배터리 용량이 얼마나 필요합니까?
+- 공개된 규칙은 서로 다릅니다. 니더작센주 소비자센터는 연간 소비 전력 1,000 kWh당 약 1 kWh를 제안하고, netzwelt는 HTW 베를린의 kWp당 최대 1.5 kWh(PromptQuorum의 곱셈으로 800 W는 약 1.2 kWh)를 인용하며 확장 가능하면 2–3 kWh로 시작하라고 조언합니다. 용량 산정 공식을 공개한 제조사는 없습니다.
+- EcoFlow STREAM Ultra는 유타 외 지역에서도 살 수 있습니까?
+- EcoFlow 미국 페이지(2026년 12월 23일에 읽음)는 한 주석에서 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 하지만, 각주에서는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). 두 설명이 서로 다르므로 EcoFlow에 문의하고 거주 주의 규정을 확인하십시오. 이것은 법률 자문이 아닙니다. [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states)를 참고하십시오.
+- Bluetti Balco는 Home Assistant에서 로컬로 작동합니까?
+- Home Assistant의 [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) 페이지(2026년 12월 23일에 읽음)는 이 연동이 계정, API 키, 클라우드 서비스 없이 로컬 네트워크에서 작동한다고 밝히고, 작동이 보고된 기기로 Balco 260을 나열합니다. Balco 500은 해당 페이지에 없습니다. The Gadgeteer는 Balco의 미국 가격이 미정이라고 전합니다.
+- [EcoFlow vs. Anker vs. Zendure: 발코니 태양광 생태계 비교](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 브랜드별 로컬 제어와 스토어 상태
+- [발코니 태양광에 배터리가 필요한가요?](/ko/balcony-solar/do-you-need-a-battery-balcony-solar) — 저장 장치가 비용을 회수하는 경우와 그렇지 않은 경우
+- [내 주에서 발코니 태양광이 합법인가요? 미국 주별 가이드](/ko/balcony-solar/balcony-solar-legal-us-states) — 플러그인 태양광의 주별 규정
+- [2027년 발코니 태양광 배터리: 표준이 되고 있습니까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 독일의 저장 규정과 진입 가격
+- [Home Assistant + 로컬 AI 미니 PC 추천 (2026)](/ko/smart-home/best-mini-pc-home-assistant-local-ai) — 모니터링과 자동화를 위한 로컬 하드웨어
+- 발코니 태양광 배터리 비교(2026): 재고와 로컬 제어
+- 발코니 태양광 배터리 비교: EcoFlow, BigBlue, Zendure, Anker의 미국 재고, 표시 가격, 제조사가 문서로 밝힌 로컬 제어를 정리했습니다.
+- 발코니 태양광 시스템에 배터리 저장 장치를 고려하는 미국 구매자
+- EcoFlow 미국 페이지에서 1,499달러, 품절(2026년 12월 23일에 읽음).
+- BigBlue 스토어에서 표시 가격 1,399달러 대비 699.99달러(2026년 12월 23일에 읽음).
+- 로컬 HTTP, mDNS, MQTT 인터페이스(zenSDK). 미국 키트 페이지는 404.
+- 로컬 Modbus TCP 기반 공식 Home Assistant 연동. 미국 스토어에 Solarbank 없음.
+- Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung
+- Balkonkraftwerk-Speicher 2026: Bestand, lokale Steuerung
+- Ein Speicher lässt ein Balkonkraftwerk den Tagesüberschuss für den Abend aufbewahren, statt ihn einzuspeisen. Er ist optional. Diese Seite vergleicht vier Speicherfamilien nach den Angaben ihrer Hersteller, gelesen am 23. Dezember 2026; PromptQuorum hat keinen davon getestet.
+- Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.
+- Leser in Deutschland, die Speicher für Balkonkraftwerke vergleichen (US-Angebote und deutsche Tests)
+- powafree balcony solar h1
+- Balkonkraftwerk Speicher USA
+- Top Balkonkraftwerk Speicher Marken
+- Balkonkraftwerk Speicher Vergleich 2026
+- EcoFlow STREAM Ultra Balkonkraftwerk
+- **EcoFlows US-Seite, gelesen am 23. Dezember 2026, führt den STREAM Ultra mit 1.499 US-Dollar und ausverkauft; PromptQuorum fand keine Solarbank im US-Shop von Anker und eine 404 auf Zendures US-Kit-Seite. PromptQuorum hat diese Speicher nicht getestet.**
+- Welchen Balkonkraftwerk-Speicher gibt es in den USA zu kaufen, und brauche ich einen?
+- Ein Speicher ist optional. Auf den Seiten der Hersteller, gelesen am 23. Dezember 2026, steht EcoFlows STREAM Ultra mit 1.499 US-Dollar und ausverkauft, BigBlues POWAFREE H1 mit 699,99 US-Dollar und Warenkorb-Button, Ankers US-Shop zeigt keine Solarbank und Zendures US-Kit-Seite lieferte eine 404. P
+- EcoFlow STREAM Ultra: 1.499 $ auf EcoFlows US-Seite, ausverkauft, kein Termin für Nachschub
+- BigBlue POWAFREE H1: 699,99 $ im BigBlue-Shop gegenüber 1.399 $ gelistetem Preis
+- Zendure SolarFlow: lokale Schnittstelle dokumentiert; US-Kit-Seite lieferte eine 404
+- Anker SOLIX Solarbank: keine Solarbank im US-Shop; 1.999 € Listenpreis zum Start in der EU
+- Lokale Steuerung ist je Modell dokumentiert, nicht je Marke
+- So hat PromptQuorum verglichen
+- EcoFlow STREAM Ultra: US-Seite, Preis und Bestand
+- BigBlue POWAFREE Balcony Solar H1: gelisteter Preis und Daten
+- Lokale Steuerung: was jeder Hersteller dokumentiert
+- Anderswo getestete Modelle, die nicht für die USA gelistet sind
+- Kapazität auslegen: drei veröffentlichte Faustregeln
+- Ein Speicher ist optional. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 13–21 US-Dollar im Monat; ob sich ein Speicher lohnt, hängt von Ihrem Tarif ab.
+- EcoFlow STREAM Ultra: 1.499 US-Dollar auf EcoFlows US-Seite (regulärer Preis 1.599 US-Dollar), als ausverkauft und als Vorbestellartikel ohne Nachschubtermin angezeigt, gelesen am 23. Dezember 2026.
+- EcoFlows US-Seite nennt in einem Hinweis Utah, Maryland, Connecticut und Colorado für die Plug-in-Installation, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340); die beiden Angaben unterscheiden sich.
+- BigBlues Shop führt das POWAFREE Balcony Solar H1 (2.560 Wh) mit 699,99 US-Dollar gegenüber einem gelisteten Preis von 1.399,00 US-Dollar und Warenkorb-Button, gelesen am 23. Dezember 2026; die Seite nennt weder US-Bundesstaatsregeln noch eine lokale API.
+- Lokale Steuerung ist je Modell dokumentiert: bei Anker für die Solarbank 4 E5000 Pro (Modbus TCP), bei EcoFlow für die STREAM-5000-Serie und bei Zendure über das zenSDK für die SolarFlow-Familien 800 bis 2400 (HTTP standardmäßig aus).
+- Ankers US-Shop führte am 23. Dezember 2026 keine Solarbank; Notebookcheck (15. Mai 2026) nennt für die Solarbank 4 E5000 Pro einen Einführungs-Listenpreis von 1.999 € in Europa. Zendures US-Seite zum SolarFlow Kit lieferte eine 404.
+- PromptQuorum hat diese Speicher nicht getestet; der Vergleich beruht auf Herstellerseiten und den verlinkten Tests, alle gelesen am 23. Dezember 2026.
+- 1.499 $ (regulär 1.599 $)
+- Nur in einer Local-Mode-Sitzung der 5000er-Serie
+- Ausverkauft; Vorbestellung; kein Termin
+- 699,99 $ Aktion (1.399 $ gelistet)
+- WLAN-App; keine lokale API genannt
+- Warenkorb-Button im BigBlue-Shop
+- Kein US-Preis; Kit-Seite 404
+- zenSDK: HTTP, mDNS, MQTT (HTTP standardmäßig aus)
+- US-Kit-Seite lieferte 404
+- Anker SOLIX Solarbank 4 E5000 Pro
+- Kein US-Preis; 1.999 € in der EU
+- Modbus TCP; offizielle Home-Assistant-Integration
+- Keine Solarbank im US-Shop
+- Gelesen am 23. Dezember 2026 auf den Seiten der Hersteller und in den Quellen unten. Preise ändern sich mit Aktionen; 1.999 € ist Ankers europäischer Einführungs-Listenpreis (UVP), kein US-Preis. Preise in US-Dollar; die Preise in Deutschland können abweichen. Der Eurobetrag ist Ankers europäischer 
+- **Ein Speicher ist optional.** Ohne ihn gibt ein Balkonkraftwerk den Überschuss an Haushalt und Netz ab; mit ihm wird der Überschuss für den Abend aufbewahrt. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 
+- Ob sich ein Speicher lohnt, hängt davon ab, was Ihr Netzbetreiber für eingespeisten Strom vergütet und was Sie für den Bezug zahlen; keine einzelne Schwelle passt zu jedem Tarif (siehe [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar)). Die Verbrau
+- Ein Balkonkraftwerk-Speicher kommt nur in Frage, wenn Ihr Netzbetreiber eingespeisten Strom deutlich niedriger vergütet, als er den Bezug berechnet.
+- Wenn Ihr Netzbetreiber den Überschuss fast zum vollen Preis vergütet, löst ein Speicher ein Problem, das Sie nicht haben.
+- So hat PromptQuorum verglichen
+- **PromptQuorum hat die Seite jedes Herstellers am 23. Dezember 2026 gelesen und vier Punkte verglichen: ob das Produkt in den USA verkauft wird, den gelisteten Preis samt Shop, die vom Hersteller genannte Kapazität und die lokale Steuerung, die der Hersteller dokumentiert.** PromptQuorum hat keinen 
+- EcoFlow STREAM Ultra: US-Seite, Preis und Bestand
+- **EcoFlows US-Seite, gelesen am 23. Dezember 2026, führt den STREAM Ultra mit 1.499 US-Dollar (regulärer Preis 1.599 US-Dollar) und zeigt ihn als ausverkauft, als Vorbestellartikel, der bei Verfügbarkeit versendet wird; einen Nachschubtermin nennt sie nicht.** EcoFlow gibt 1,92–11,52 kWh Kapazität a
+- Zu den Installationsregeln sagt dieselbe Seite zwei Dinge: Ein Hinweis nennt die Plug-in-Installation derzeit in Utah, Maryland, Connecticut und Colorado erlaubt, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340). EcoFlow gibt außerdem an, dass
+- BigBlue POWAFREE Balcony Solar H1: gelisteter Preis und Daten
+- **BigBlues eigener Shop, gelesen am 23. Dezember 2026, führt das Paket POWAFREE Balcony Solar H1 (R800 + C2500) mit 699,99 US-Dollar gegenüber einem gelisteten Preis von 1.399,00 US-Dollar und mit Warenkorb-Button.** BigBlue gibt 2.560 Wh LiFePO4-Speicher, 800 W Ein- und Ausgang, einen IP65-Akku, ei
+- Die Datentabelle nennt 3 Jahre Garantie, während ein Kampagnenhinweis von 2024 auf derselben Seite 10 Jahre Basisgarantie erwähnt; PromptQuorum konnte beides nicht in Einklang bringen, fragen Sie daher BigBlue, welche gilt. Die Seite nennt weder US-Bundesstaatsregeln noch eine UL-Listung noch eine l
+- Lokale Steuerung: was jeder Hersteller dokumentiert
+- **Lokale Steuerung ist je Modell dokumentiert, nicht je Marke.** Alle folgenden Angaben wurden am 23. Dezember 2026 gelesen.
+- Zendure: Das [zenSDK](https://github.com/Zendure/zenSDK) bietet eine lokale HTTP-REST-API, mDNS und MQTT für die SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+ und 2400 Pro. Zendure gibt an, dass HTTP-Anfragen nach EN 18031 standardmäßig nicht unterstützt werden und die lokale API akt
+- EcoFlow: Der Local Mode ([EcoFlow-Beitrag](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode), datiert 26. November 2026) ist in STREAM 5000 und STREAM AC 5000 eingebaut; STREAM Ultra, Ultra X, Max, AC und AC Pro können ihn nicht allein aktivieren, nur innerhalb einer Sitzung der 5000er-Serie. 
+- Anker: Die [offizielle Home-Assistant-Integration](https://github.com/anker-charging/ha-anker-solix-official) (MIT-Lizenz) gibt an, sie arbeite über lokales Modbus TCP ohne Cloud, und listet Solarbank Max AC, Max, 4 E5000 Pro und den Power Dock; Modbus TCP muss zuerst in der Anker-App aktiviert werd
+- Bluetti: Die Home-Assistant-Seite zu [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) gibt an, die Integration arbeite im lokalen Netz ohne Konto, API-Schlüssel oder Cloud-Dienst, und listet den Balco 260 unter den als funktionierend gemeldeten Geräten; Modbus TCP ist sta
+- Wenn lokale Steuerung Pflicht ist, prüfen Sie das genaue Modell vor dem Kauf in der Liste des Herstellers: Die dokumentierte Unterstützung unterscheidet sich zwischen Modellen derselben Marke.
+- Anderswo getestete Modelle, die nicht für die USA gelistet sind
+- TechRadars Test des STREAM Ultra X (veröffentlicht am 9. Juni 2026) beschreibt ein Produkt mit 3,84 kWh für 1.499 £ / 1.427 € und sagt, der Autor habe es in den USA nicht im Verkauf gefunden; außerdem erfordern einige KI-Funktionen ein kostenpflichtiges App-Abo ([TechRadar](https://www.techradar.com
+- Unabhängige Tests gibt es für in Deutschland verkaufte Produkte. home&smart (Stand 23. Dezember 2026) nennt die Anker SOLIX Solarbank 4 E5000 Pro als Gewinner des Einzeltests (91/100, Test vom Juli 2026) und den Zendure SolarFlow 800 Pro als Gewinner des Feldtests (sieben Speicher, je mit einem 500-
+- Kapazität auslegen: drei veröffentlichte Faustregeln
+- **Veröffentlichte Faustregeln unterscheiden sich, und keine ist eine Auslegungsformel eines Herstellers.** Die Verbraucherzentrale Niedersachsen schlägt etwa 1 kWh Speicher je 1.000 kWh Jahresverbrauch vor. netzwelt nennt eine Empfehlung der HTW Berlin von höchstens 1,5 kWh je kWp, die PromptQuorum 
+- Dieser Leitfaden bietet allgemeine Informationen und ersetzt keine Rechts-, Steuer- oder Elektrofachberatung. Regeln für Steckersolar und Produktsicherheitsanforderungen unterscheiden sich je nach Bundesstaat, Netzbetreiber sowie Vermieter oder Eigentümergemeinschaft; klären Sie diese vor dem Kauf o
+- https://us.ecoflow.com/products/stream-ultra
+- EcoFlow STREAM Ultra, official US product page
+- Preis, Bestand und Installationsbundesstaaten, gelesen am 23. Dezember 2026
+- https://www.bigblue-tech.com/products/powafree-balcony-solar-de
+- BigBlue POWAFREE Balcony Solar H1, official store
+- Preis, technische Daten und Garantie, gelesen am 23. Dezember 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Modelle und Bedingungen des Local Mode, gelesen am 23. Dezember 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Unterstützte Modelle, gelesen am 23. Dezember 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Unterstützte Modelle und Einrichtung, gelesen am 23. Dezember 2026
+- https://github.com/Zendure/zenSDK
+- Lokale Schnittstelle, gelesen am 23. Dezember 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA integration (GitHub)
+- Einrichtung und unterstützte Geräte, gelesen am 23. Dezember 2026
+- https://www.home-assistant.io/integrations/bluetti_modbus/
+- Home Assistant: Bluetti Modbus integration
+- Lokales Modbus TCP und getestete Geräte, gelesen am 23. Dezember 2026
+- Anker SOLIX US storefront
+- Produktkategorien der Startseite, gelesen am 23. Dezember 2026
+- https://us.zendure.com/products/solarflow-kit
+- Zendure US SolarFlow Kit page
+- Startbanner und 404-Status, gelesen am 23. Dezember 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Einführungs-Listenpreis und Kapazität, gelesen am 23. Dezember 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- Verfügbarkeit und europäischer Preis, gelesen am 23. Dezember 2026
+- https://www.techradar.com/pro/ecoflow-stream-ultra-x-balcony-solar-battery-review
+- TechRadar: EcoFlow STREAM Ultra X review
+- Test des STREAM Ultra X, gelesen am 23. Dezember 2026
+- https://the-gadgeteer.com/2026/05/18/5-balcony-solar-kits-that-work-in-us-apartments-now/
+- The Gadgeteer: balcony solar kits for US apartments
+- Preis, Verfügbarkeit und Starttermine, gelesen am 23. Dezember 2026
+- https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- EnergySage: plug-in balcony solar panels
+- Schätzungen zu Erzeugung und Ersparnis, gelesen am 23. Dezember 2026
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659
+- Verbraucherzentrale Niedersachsen: Batteriespeicher für Balkonkraftwerke
+- Auslegungsregel und Kostenspanne, gelesen am 23. Dezember 2026
+- https://www.netzwelt.de/balkonkraftwerke/kaufberatung-balkonkraftwerk-speicher-vergleich-muesst-kauf-beachten.html
+- netzwelt: Balkonkraftwerk-Speicher Kaufberatung
+- Hinweise zur Auslegung, gelesen am 23. Dezember 2026
+- https://www.homeandsmart.de/balkonkraftwerk-speicher-test-beste-systeme-0000-100286
+- home&smart: Balkonkraftwerk-Speicher Test
+- Deutsche Einzel- und Feldtests, gelesen am 23. Dezember 2026
+- Nein, er ist optional. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 13–21 US-Dollar im Monat; ein Speicher rechnet sich nur, wenn Ihr Netzbetreiber Einspeisung deutlich unter dem Bezugspreis vergütet. Die
+- Welche Balkonkraftwerk-Speicher werden in den USA verkauft?
+- Gelesen am 23. Dezember 2026: Die [US-Seite von EcoFlow](https://us.ecoflow.com/products/stream-ultra) führt den STREAM Ultra mit 1.499 US-Dollar und ausverkauft; der [BigBlue-Shop](https://www.bigblue-tech.com/products/powafree-balcony-solar-de) führt das POWAFREE-H1-Paket mit 699,99 US-Dollar und 
+- Welcher Balkonspeicher lässt sich lokal mit Home Assistant steuern?
+- Laut den Herstellerseiten, gelesen am 23. Dezember 2026: Anker dokumentiert lokales Modbus TCP für die Solarbank 4 E5000 Pro, Max AC und Max; EcoFlows offizielle Integration deckt STREAM 5000 und STREAM AC 5000 ab; Zendures zenSDK deckt die SolarFlow-Familien 800 bis 2400 ab, HTTP standardmäßig aus.
+- Kann ich die Anker SOLIX Solarbank für Balkonsolar in den USA kaufen?
+- Die Startseite von Ankers US-Shop ([ankersolix.com](https://ankersolix.com)) führte am 23. Dezember 2026 keine Solarbank. Für Europa nennt Notebookcheck (15. Mai 2026) für die Solarbank 4 E5000 Pro einen Einführungs-Listenpreis (UVP) von 1.999 €, und The Gadgeteer berichtet, Anker nenne keinen US-St
+- Wie viel Speicherkapazität braucht eine 800-W-Anlage?
+- Veröffentlichte Regeln unterscheiden sich. Die Verbraucherzentrale Niedersachsen schlägt etwa 1 kWh je 1.000 kWh Jahresverbrauch vor; netzwelt nennt von der HTW Berlin höchstens 1,5 kWh je kWp (nach PromptQuorums Rechnung etwa 1,2 kWh für 800 W) und rät, bei erweiterbaren Speichern mit 2–3 kWh zu be
+- Ist EcoFlows STREAM Ultra außerhalb von Utah erhältlich?
+- EcoFlows US-Seite (gelesen am 23. Dezember 2026) sagt in einem Hinweis, die Plug-in-Installation sei derzeit in Utah, Maryland, Connecticut und Colorado erlaubt, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340). Die beiden Angaben unterscheide
+- Arbeitet der Bluetti Balco lokal mit Home Assistant?
+- Die Home-Assistant-Seite zu [Bluetti Modbus](https://www.home-assistant.io/integrations/bluetti_modbus/) (gelesen am 23. Dezember 2026) gibt an, die Integration arbeite im lokalen Netz ohne Konto, API-Schlüssel oder Cloud-Dienst, und listet den Balco 260 unter den als funktionierend gemeldeten Gerät
+- [EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — lokale Steuerung und Shopstatus Marke für Marke
+- [Brauchen Sie einen Speicher für Balkonsolar?](/de/balcony-solar/do-you-need-a-battery-balcony-solar) — wann sich Speicher lohnt und wann nicht
+- [Ist Balkonkraftwerk in meinem Bundesstaat legal? US-Leitfaden nach Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Regeln der Bundesstaaten für Steckersolar
+- [Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln und Einstiegspreise
+- [Beste Mini-PCs für Home Assistant + lokale KI (2026)](/de/smart-home/best-mini-pc-home-assistant-local-ai) — lokale Hardware für Überwachung und Automatisierung
+- Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung
+- Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.
+- Leser in Deutschland, die Speicher für Balkonkraftwerke vergleichen (US-Angebote und deutsche Tests)
+- Mit 1.499 US-Dollar gelistet und ausverkauft auf EcoFlows US-Seite, gelesen am 23. Dezember 2026.
+- Mit 699,99 US-Dollar gegenüber 1.399 US-Dollar im BigBlue-Shop gelistet, gelesen am 23. Dezember 2026.
+- Lokale Schnittstelle mit HTTP, mDNS und MQTT (zenSDK); US-Kit-Seite lieferte eine 404.
+- Offizielle Home-Assistant-Integration über lokales Modbus TCP; keine Solarbank im US-Shop.
