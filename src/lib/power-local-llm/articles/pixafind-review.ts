@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is PixaFind a local AI file search app?',
-        answer: "According to the maker, yes: the website says the AI models run on your hardware and that your files and searches never leave your machine, and the privacy policy (dated 23 December 2026, read that day) says the index is stored on the computer. The models are downloaded once from Hugging Face. The policy also lists usage counts, masked session recordings and crash reports that are on by default and can be switched off in Settings, plus two opt-in features, asking a cloud model and AI agent access, that pass data to other services when you switch them on.",
+        answer: "According to the maker, yes: the website says the AI models run on your hardware, that your photos stay on your PC and that files are never sent to cloud servers, and the privacy policy (dated 23 December 2026, read that day) says the index is stored on the computer. The models are downloaded once from Hugging Face. The policy also lists usage counts, masked session recordings and crash reports that are on by default and can be switched off in Settings, plus two opt-in features, asking a cloud model and AI agent access, that pass data to other services when you switch them on.",
         bullets: [
           'It searches by meaning across 76+ file formats, including PDF, Word, PowerPoint, Excel, EPUB, source code, emails and images.',
           'Free: 1 folder and 2,000 files, no account. Per the maker\'s pricing page, read on 23 December 2026, Pro is $12 a month ($8 a month billed yearly) and Lifetime is $249 once.',
@@ -114,11 +114,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Platform: 'Linux',
-            'Get It': '[Download the AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) or the [.deb package](https://pixafind.com/download/linux_deb/) for Ubuntu and Debian',
+            'Get It': '[AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) or [.deb](https://pixafind.com/download/linux_deb/) for Ubuntu and Debian',
           },
           {
             Platform: 'Release page',
-            'Get It': '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — installers, release dates and the update manifest',
+            'Get It': '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — installers and release dates',
           },
           {
             Platform: 'Website',
@@ -196,7 +196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Several PCs.** Pro covers up to 3 PCs and Lifetime up to 2; Team adds seats with one bill.',
           '**People and duplicates.** Per the changelog, the app can group photos by the faces in them, search by @name, find duplicate files and group photos into trips.',
           '**Text in images and speech.** Per the maker, Pro adds text search inside screenshots and scanned PDFs and speech search in videos; these download extra programs (Tesseract on Windows, ffmpeg) from GitHub on demand.',
-          '**Ask and AI agent access.** An Ask feature answers questions about your files. Asking a cloud model and letting AI agents such as Claude or ChatGPT search through PixaFind are opt-in, per the policy; AI agent access is a Pro feature and off by default.',
+          '**Ask and AI agent access.** An Ask feature answers questions about your files. Asking a cloud model and letting AI agents such as Claude or ChatGPT search through PixaFind are opt-in, per the policy; the maker\'s website calls both Pro features, and both are off by default.',
         ],
       },
       modelsHardware: {
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy, License and Cost',
         content: [
           '**The privacy policy, dated 23 December 2026 and read that day, says the app does its searching on your own computer and does not upload your files, photos or their contents by itself.** The index stays in the app data folder. The website adds that no API key is needed.',
-          'The policy also lists connections the app can make: the model download from Hugging Face (with hf-mirror.com as a fallback), on-demand downloads of extra programs from GitHub, an update check on GitHub (GitHub sees your IP address), and licence activation or sign-in, which sends the licence key, a one-way hash of the machine ID and the operating system. Usage counts and masked session recordings (PostHog, US servers) and crash reports (Sentry) are on by default, can be switched off under Settings, Data and Privacy, and per the policy contain no search text or file contents. The policy adds that a crash report can name a file and that its log filter works by rules and cannot promise to catch every word; versions before 0.6.13 have no such switch.',
+          'The policy also lists connections the app can make: the model download from Hugging Face (with hf-mirror.com as a fallback), on-demand downloads of extra programs from GitHub, an update check on GitHub (GitHub sees your IP address), and licence activation or sign-in, which sends the licence key, a one-way hash of the machine ID and the operating system. Usage counts and masked session recordings (PostHog, US servers) and crash reports (Sentry) are on by default, can be switched off under Settings, Data and Privacy, and per the policy contain no search text or file contents. The policy adds that a crash report can name a file and that its log filter works by rules and cannot promise to catch every word; versions before 0.6.13 have no such switch. A bug report you send yourself from the app is sent even with the switch off, and per the policy a screenshot added to it shows what is on your screen.',
           'Two opt-in features change the picture. Choosing a cloud model for Ask passes your question, plus matching file names or passages, to a provider you pick and pay for with your own key (OpenRouter, Gemini, OpenAI, Anthropic or a custom server). AI agent access, a Pro feature that is off by default, lets AI tools like Claude, ChatGPT, Cursor or Copilot query PixaFind. The GitHub README and repository description say zero telemetry, while the policy and the maker\'s AI page describe the analytics above; this review follows the policy.',
           'The desktop app is closed source, so none of this can be checked in code, and PromptQuorum did not inspect network traffic. Per the maker\'s pricing page, read on 23 December 2026: Free covers 1 folder and 2,000 files with no account; Pro costs $12 a month or $8 a month billed yearly ($96) for up to 3 PCs; Team costs $12 a month per seat, or $96 per seat per year on yearly billing, with 3 seats minimum; Lifetime is $249 once, for one user and up to two PCs. Prices are in US dollars plus local tax at checkout, and a time-limited sale was running, so check the pricing page before buying.',
         ],
@@ -251,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Optional cloud features',
-            'What it means in real use': 'Ask can use a cloud model you choose; agent access is a Pro option.',
+            'What it means in real use': 'Ask can use a cloud model you choose; that and agent access are both Pro features, per the maker.',
             'Limitation / caveat': 'They send questions or passages out once switched on.',
           },
           {
@@ -439,7 +439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Ist PixaFind eine lokale KI-Dateisuche?',
-        answer: 'Laut Hersteller ja: Die Website sagt, die KI-Modelle laufen auf Ihrer Hardware, und Ihre Dateien und Suchanfragen verlassen Ihren Rechner nie; die Datenschutzerklärung (Stand 23. Dezember 2026, am selben Tag gelesen) sagt, der Index werde auf dem Computer gespeichert. Die Modelle werden einmalig von Hugging Face heruntergeladen. Die Erklärung nennt außerdem Nutzungszähler, maskierte Sitzungsaufzeichnungen und Absturzberichte, die standardmäßig aktiv sind und sich in den Einstellungen ausschalten lassen, sowie zwei optionale Funktionen, die Anfrage an ein Cloud-Modell und den KI-Agenten-Zugriff, die beim Einschalten Daten an andere Dienste weitergeben.',
+        answer: 'Laut Hersteller ja: Die Website sagt, die KI-Modelle laufen auf Ihrer Hardware, Ihre Fotos blieben auf Ihrem PC und Dateien würden nie an Cloud-Server gesendet; die Datenschutzerklärung (Stand 23. Dezember 2026, am selben Tag gelesen) sagt, der Index werde auf dem Computer gespeichert. Die Modelle werden einmalig von Hugging Face heruntergeladen. Die Erklärung nennt außerdem Nutzungszähler, maskierte Sitzungsaufzeichnungen und Absturzberichte, die standardmäßig aktiv sind und sich in den Einstellungen ausschalten lassen, sowie zwei optionale Funktionen, die Anfrage an ein Cloud-Modell und den KI-Agenten-Zugriff, die beim Einschalten Daten an andere Dienste weitergeben.',
         bullets: [
           'Die App sucht nach Bedeutung in mehr als 76 Dateiformaten, darunter PDF, Word, PowerPoint, Excel, EPUB, Quellcode, E-Mails und Bilder.',
           'Gratis: 1 Ordner und 2.000 Dateien, ohne Konto. Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026, kostet Pro 12 $ im Monat (8 $ im Monat bei jährlicher Zahlung); Lifetime kostet einmalig 249 $.',
@@ -509,11 +509,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plattform: 'Linux',
-            Bezugsquelle: '[AppImage herunterladen](https://pixafind.com/download/linux_appimage/) (x86_64) oder das [.deb-Paket](https://pixafind.com/download/linux_deb/) für Ubuntu und Debian',
+            Bezugsquelle: '[AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) oder [.deb](https://pixafind.com/download/linux_deb/) für Ubuntu und Debian',
           },
           {
             Plattform: 'Release-Seite',
-            Bezugsquelle: '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — Installer, Release-Daten und Update-Manifest',
+            Bezugsquelle: '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — Installer und Release-Daten',
           },
           {
             Plattform: 'Website',
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'In einfacher Sprache suchen',
-            whyItMatters: 'Beschreiben Sie die gewünschte Datei oder das Foto und öffnen Sie das Ergebnis; prüfen Sie unter Einstellungen, Daten und Datenschutz, die optionalen Analysen und Absturzberichte.',
+            whyItMatters: 'Beschreiben Sie die gewünschte Datei oder das Foto und öffnen Sie das Ergebnis; prüfen Sie unter Einstellungen, Daten und Datenschutz die optionalen Analysen und Absturzberichte.',
           },
         ],
       },
@@ -591,7 +591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mehrere PCs.** Pro deckt bis zu 3 PCs ab, Lifetime bis zu 2; Team ergänzt Plätze mit einer Rechnung.',
           '**Personen und Duplikate.** Laut Änderungsprotokoll kann die App Fotos nach den abgebildeten Gesichtern gruppieren, per @Name suchen, doppelte Dateien finden und Fotos zu Reisen bündeln.',
           '**Text in Bildern und Sprache.** Laut Hersteller ergänzt Pro die Textsuche in Screenshots und gescannten PDFs sowie die Sprachsuche in Videos; dafür werden bei Bedarf zusätzliche Programme (Tesseract unter Windows, ffmpeg) von GitHub geladen.',
-          '**Ask und KI-Agenten-Zugriff.** Eine Ask-Funktion beantwortet Fragen zu Ihren Dateien. Die Anfrage an ein Cloud-Modell und der Zugriff von KI-Agenten wie Claude oder ChatGPT auf die PixaFind-Suche sind laut Erklärung optional; der KI-Agenten-Zugriff ist eine Pro-Funktion und standardmäßig aus.',
+          '**Ask und KI-Agenten-Zugriff.** Eine Ask-Funktion beantwortet Fragen zu Ihren Dateien. Die Anfrage an ein Cloud-Modell und der Zugriff von KI-Agenten wie Claude oder ChatGPT auf die PixaFind-Suche sind laut Erklärung optional; die Website des Herstellers nennt beide Pro-Funktionen, und beide sind standardmäßig aus.',
         ],
       },
       modelsHardware: {
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
           '**Die Datenschutzerklärung (Stand 23. Dezember 2026, am selben Tag gelesen) sagt, PixaFind durchsucht Ihre Dateien auf Ihrem eigenen Computer und lädt Ihre Dateien, Fotos oder deren Inhalte von sich aus nie hoch.** Der Index bleibt im App-Datenordner. Die Website ergänzt, dass kein API-Schlüssel nötig ist.',
-          'Die Erklärung nennt zudem Verbindungen, die die App aufbauen kann: den Modell-Download von Hugging Face (mit hf-mirror.com als Ausweichquelle), das bedarfsweise Laden zusätzlicher Programme von GitHub, eine Update-Prüfung bei GitHub (GitHub sieht Ihre IP-Adresse) sowie Lizenzaktivierung oder Anmeldung, bei der der Lizenzschlüssel, ein Einweg-Hash der Geräte-ID und das Betriebssystem übermittelt werden. Nutzungszähler und maskierte Sitzungsaufzeichnungen (PostHog, US-Server) sowie Absturzberichte (Sentry) sind standardmäßig aktiv, lassen sich unter Einstellungen, Daten und Datenschutz ausschalten und enthalten laut Erklärung weder Suchtexte noch Dateiinhalte. Die Erklärung ergänzt, dass ein Absturzbericht eine Datei benennen kann und dass ihr Log-Filter nach Regeln arbeitet und nicht zusichern kann, jedes Wort zu erfassen; Versionen vor 0.6.13 haben keinen solchen Schalter.',
+          'Die Erklärung nennt zudem Verbindungen, die die App aufbauen kann: den Modell-Download von Hugging Face (mit hf-mirror.com als Ausweichquelle), das bedarfsweise Laden zusätzlicher Programme von GitHub, eine Update-Prüfung bei GitHub (GitHub sieht Ihre IP-Adresse) sowie Lizenzaktivierung oder Anmeldung, bei der der Lizenzschlüssel, ein Einweg-Hash der Geräte-ID und das Betriebssystem übermittelt werden. Nutzungszähler und maskierte Sitzungsaufzeichnungen (PostHog, US-Server) sowie Absturzberichte (Sentry) sind standardmäßig aktiv, lassen sich unter Einstellungen, Daten und Datenschutz ausschalten und enthalten laut Erklärung weder Suchtexte noch Dateiinhalte. Die Erklärung ergänzt, dass ein Absturzbericht eine Datei benennen kann und dass ihr Log-Filter nach Regeln arbeitet und nicht zusichern kann, jedes Wort zu erfassen; Versionen vor 0.6.13 haben keinen solchen Schalter. Ein Fehlerbericht, den Sie selbst aus der App senden, wird auch bei ausgeschaltetem Schalter übermittelt, und laut Erklärung zeigt ein angehängter Screenshot, was auf Ihrem Bildschirm zu sehen ist.',
           'Zwei optionale Funktionen verändern das Bild. Die Anfrage an ein Cloud-Modell sendet Ihre Frage und passende Dateinamen oder Textauszüge mit Ihrem eigenen Schlüssel an einen Anbieter Ihrer Wahl (OpenRouter, Gemini, OpenAI, Anthropic oder einen eigenen Server). Der KI-Agenten-Zugriff, eine Pro-Funktion und standardmäßig aus, lässt Werkzeuge wie Claude, ChatGPT, Cursor oder Copilot die PixaFind-Suche nutzen. Die GitHub-README und die Repository-Beschreibung sprechen von null Telemetrie, während die Erklärung und die KI-Seite des Herstellers die oben genannten Analysen beschreiben; diese Rezension folgt der Erklärung.',
           'Die Desktop-App ist Closed Source, nichts davon lässt sich also im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026: Gratis deckt 1 Ordner und 2.000 Dateien ohne Konto ab; Pro kostet 12 $ im Monat oder 8 $ im Monat bei jährlicher Zahlung (96 $) für bis zu 3 PCs; Team kostet 12 $ pro Platz und Monat oder 96 $ pro Platz und Jahr bei jährlicher Zahlung, mindestens 3 Plätze; Lifetime kostet einmalig 249 $ für eine Person auf bis zu 2 PCs. Die Preise gelten in US-Dollar zuzüglich lokaler Steuer an der Kasse, und eine zeitlich begrenzte Aktion lief; prüfen Sie vor dem Kauf die Preisseite.',
         ],
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Optionale Cloud-Funktionen',
-            'Was das im Alltag bedeutet': 'Ask kann ein Cloud-Modell Ihrer Wahl nutzen; der Agenten-Zugriff ist eine Pro-Option.',
+            'Was das im Alltag bedeutet': 'Ask kann ein Cloud-Modell Ihrer Wahl nutzen; dieses und der Agenten-Zugriff sind laut Hersteller beide Pro-Funktionen.',
             'Einschränkung / Hinweis': 'Sie senden Fragen oder Textauszüge nach außen, sobald sie eingeschaltet sind.',
           },
           {
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'PixaFind est-elle une application locale de recherche de fichiers par IA ?',
-        answer: "Selon l'éditeur, oui : le site indique que les modèles d'IA s'exécutent sur votre matériel et que vos fichiers et vos recherches ne quittent jamais votre machine, et la politique de confidentialité (version du 23 décembre 2026, lue le même jour) précise que l'index est stocké sur l'ordinateur. Les modèles sont téléchargés une seule fois depuis Hugging Face. La politique mentionne aussi des compteurs d'usage, des enregistrements de session masqués et des rapports de plantage activés par défaut, désactivables dans les Paramètres, ainsi que deux fonctions facultatives, la question à un modèle cloud et l'accès par agents IA, qui transmettent des données à d'autres services une fois activées.",
+        answer: "Selon l'éditeur, oui : le site indique que les modèles d'IA s'exécutent sur votre matériel, que vos photos restent sur votre PC et que les fichiers ne sont jamais envoyés à des serveurs cloud, et la politique de confidentialité (version du 23 décembre 2026, lue le même jour) précise que l'index est stocké sur l'ordinateur. Les modèles sont téléchargés une seule fois depuis Hugging Face. La politique mentionne aussi des compteurs d'usage, des enregistrements de session masqués et des rapports de plantage activés par défaut, désactivables dans les Paramètres, ainsi que deux fonctions facultatives, la question à un modèle cloud et l'accès par agents IA, qui transmettent des données à d'autres services une fois activées.",
         bullets: [
           "Elle cherche par le sens dans plus de 76 formats de fichiers, dont PDF, Word, PowerPoint, Excel, EPUB, code source, e-mails et images.",
           "Gratuit : 1 dossier et 2 000 fichiers, sans compte. Selon la page tarifs de l'éditeur, lue le 23 décembre 2026, Pro coûte 12 $ par mois (8 $ par mois en facturation annuelle) ; Lifetime coûte 249 $ en une fois.",
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             Plateforme: 'Windows',
-            'Où le trouver': '[Télécharger pour Windows](https://pixafind.com/download/win/) — Windows 10 ou ultérieur, installateur',
+            'Où le trouver': '[Télécharger pour Windows](https://pixafind.com/download/win/) — Windows 10 ou plus, installateur',
           },
           {
             Plateforme: 'Mac',
@@ -904,11 +904,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plateforme: 'Linux',
-            'Où le trouver': "[Télécharger l'AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) ou le [paquet .deb](https://pixafind.com/download/linux_deb/) pour Ubuntu et Debian",
+            'Où le trouver': "[AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) ou [.deb](https://pixafind.com/download/linux_deb/) pour Ubuntu et Debian",
           },
           {
             Plateforme: 'Page des versions',
-            'Où le trouver': "[Versions GitHub](https://github.com/Ishannaik/pixafind-releases/releases) — installateurs, dates de publication et manifeste de mise à jour",
+            'Où le trouver': "[Versions GitHub](https://github.com/Ishannaik/pixafind-releases/releases) — installateurs et dates de publication",
           },
           {
             Plateforme: 'Site web',
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Plusieurs PC.** Pro couvre jusqu'à 3 PC et Lifetime jusqu'à 2 ; Team ajoute des postes avec une seule facture.",
           '**Personnes et doublons.** Selon le journal des modifications, l\'application peut regrouper des photos par visages, chercher par @nom, trouver les fichiers en double et regrouper des photos par voyages.',
           '**Texte dans les images et parole.** Selon l\'éditeur, Pro ajoute la recherche de texte dans les captures d\'écran et les PDF numérisés ainsi que la recherche vocale dans les vidéos ; des programmes supplémentaires (Tesseract sous Windows, ffmpeg) sont alors téléchargés depuis GitHub.',
-          '**Ask et accès par agents IA.** Une fonction Ask répond aux questions sur vos fichiers. Interroger un modèle cloud et laisser des agents IA comme Claude ou ChatGPT chercher via PixaFind sont facultatifs selon la politique ; l\'accès par agents IA est une fonction Pro, désactivée par défaut.',
+          '**Ask et accès par agents IA.** Une fonction Ask répond aux questions sur vos fichiers. Interroger un modèle cloud et laisser des agents IA comme Claude ou ChatGPT chercher via PixaFind sont facultatifs selon la politique ; le site de l\'éditeur présente les deux comme des fonctions Pro, désactivées par défaut.',
         ],
       },
       modelsHardware: {
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité, licence et coût',
         content: [
           "**La politique de confidentialité (version du 23 décembre 2026, lue le même jour) indique que PixaFind cherche dans vos fichiers sur votre propre ordinateur et n'envoie jamais de lui-même vos fichiers, vos photos ni leur contenu.** L'index reste dans le dossier de données de l'application. Le site ajoute qu'aucune clé d'API n'est nécessaire.",
-          "La politique énumère aussi les connexions que l'application peut établir : le téléchargement des modèles depuis Hugging Face (avec hf-mirror.com en secours), le téléchargement à la demande de programmes supplémentaires depuis GitHub, une vérification des mises à jour sur GitHub (GitHub voit votre adresse IP), et l'activation ou la connexion de la licence, qui envoie la clé de licence, un hachage irréversible de l'identifiant de la machine et le système d'exploitation. Les compteurs d'usage et les enregistrements de session masqués (PostHog, serveurs aux États-Unis) ainsi que les rapports de plantage (Sentry) sont activés par défaut, peuvent être désactivés dans les Paramètres, sous Données et confidentialité, et ne contiennent, selon la politique, ni texte de recherche ni contenu de fichiers. La politique précise qu'un rapport de plantage peut nommer un fichier et que son filtre de journaux fonctionne par règles sans garantir de repérer chaque mot ; les versions antérieures à 0.6.13 n'ont pas cet interrupteur.",
+          "La politique énumère aussi les connexions que l'application peut établir : le téléchargement des modèles depuis Hugging Face (avec hf-mirror.com en secours), le téléchargement à la demande de programmes supplémentaires depuis GitHub, une vérification des mises à jour sur GitHub (GitHub voit votre adresse IP), et l'activation ou la connexion de la licence, qui envoie la clé de licence, un hachage irréversible de l'identifiant de la machine et le système d'exploitation. Les compteurs d'usage et les enregistrements de session masqués (PostHog, serveurs aux États-Unis) ainsi que les rapports de plantage (Sentry) sont activés par défaut, peuvent être désactivés dans les Paramètres, sous Données et confidentialité, et ne contiennent, selon la politique, ni texte de recherche ni contenu de fichiers. La politique précise qu'un rapport de plantage peut nommer un fichier et que son filtre de journaux fonctionne par règles sans garantir de repérer chaque mot ; les versions antérieures à 0.6.13 n'ont pas cet interrupteur. Un rapport de bogue que vous envoyez vous-même depuis l'application part même lorsque l'interrupteur est désactivé, et selon la politique, une capture d'écran jointe montre ce qui est affiché sur votre écran.",
           'Deux fonctions facultatives changent la donne. Ask avec un modèle cloud envoie votre question et les noms ou extraits de fichiers correspondants à un fournisseur de votre choix, avec votre propre clé (OpenRouter, Gemini, OpenAI, Anthropic ou un serveur personnalisé). L\'accès par agents IA, une fonction Pro désactivée par défaut, permet à des outils comme Claude, ChatGPT, Cursor ou Copilot de chercher via PixaFind. Le README GitHub et la description du dépôt parlent de zéro télémétrie, alors que la politique et la page IA de l\'éditeur décrivent l\'analytique ci-dessus ; cet avis suit la politique.',
           "L'application de bureau est à code fermé : rien de tout cela ne peut être vérifié dans le code, et PromptQuorum n'a pas inspecté le trafic réseau. Selon la page tarifs de l'éditeur, lue le 23 décembre 2026 : l'offre gratuite couvre 1 dossier et 2 000 fichiers, sans compte ; Pro coûte 12 $ par mois ou 8 $ par mois en facturation annuelle (96 $) pour 3 PC au plus ; Team coûte 12 $ par poste et par mois, ou 96 $ par poste en facturation annuelle, avec 3 postes minimum ; Lifetime coûte 249 $ en une fois pour une personne sur 2 PC au plus. Les prix sont en dollars américains, hors taxe locale ajoutée à la caisse, et une promotion limitée dans le temps était affichée ; consultez la page tarifs avant d'acheter.",
         ],
@@ -1041,7 +1041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Fonctions cloud facultatives',
-            "Ce que cela donne à l'usage": 'Ask peut utiliser un modèle cloud de votre choix ; l\'accès agents est une option Pro.',
+            "Ce que cela donne à l'usage": 'Ask peut utiliser un modèle cloud de votre choix ; selon l\'éditeur, cela comme l\'accès agents sont des fonctions Pro.',
             'Limite / réserve': 'Elles envoient des questions ou des extraits vers l\'extérieur une fois activées.',
           },
           {
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'PixaFindはローカルで動くAIファイル検索アプリですか？',
-        answer: '開発元によると、そうです。公式サイトにはAIモデルがお使いのハードウェア上で動作し、ファイルや検索がマシンの外に出ないと書かれており、プライバシーポリシー（2026年12月23日付、同日に読み取り）にはインデックスがコンピューター内に保存されると記載されています。モデルはHugging Faceから1回だけダウンロードされます。ポリシーには、利用状況の集計、マスクされたセッション録画、クラッシュレポートが既定でオンで、設定からオフにできるとも記載されています。さらに、オンにするとデータを他のサービスに渡す任意の2機能（クラウドモデルへの質問とAIエージェントからのアクセス）も挙げられています。',
+        answer: '開発元によると、そうです。公式サイトにはAIモデルがお使いのハードウェア上で動作し、写真はPC内にとどまり、ファイルはクラウドサーバーに送られないと書かれており、プライバシーポリシー（2026年12月23日付、同日に読み取り）にはインデックスがコンピューター内に保存されると記載されています。モデルはHugging Faceから1回だけダウンロードされます。ポリシーには、利用状況の集計、マスクされたセッション録画、クラッシュレポートが既定でオンで、設定からオフにできるとも記載されています。さらに、オンにするとデータを他のサービスに渡す任意の2機能（クラウドモデルへの質問とAIエージェントからのアクセス）も挙げられています。',
         bullets: [
           'PDF、Word、PowerPoint、Excel、EPUB、ソースコード、メール、画像を含む76種類以上の形式を、意味で検索します。',
           '無料：1フォルダー、2,000ファイル、アカウント不要。開発元の料金ページ（2026年12月23日に読み取り）によると、Proは月額12ドル（年払いなら月額8ドル）、Lifetimeは249ドルの買い切りです。',
@@ -1299,7 +1299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'Linux',
-            '入手先': '[AppImageをダウンロード](https://pixafind.com/download/linux_appimage/)（x86_64）、またはUbuntu・Debian向けの[.debパッケージ](https://pixafind.com/download/linux_deb/)',
+            '入手先': '[AppImage](https://pixafind.com/download/linux_appimage/)（x86_64）、Ubuntu・Debian向け[.deb](https://pixafind.com/download/linux_deb/)',
           },
           {
             'プラットフォーム': 'リリースページ',
@@ -1381,7 +1381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**複数のPC。** Proは最大3台、Lifetimeは最大2台のPCに対応し、Teamは席を追加でき、請求は1本にまとまります。',
           '**人物と重複ファイル。** 変更履歴によると、写真に写った顔でグループ化し、@名前で検索し、重複ファイルを見つけ、写真を旅行ごとにまとめられます。',
           '**画像内の文字と音声。** 開発元によると、ProではスクリーンショットやスキャンしたPDFの文字検索と動画の音声検索が加わり、必要に応じて追加プログラム（WindowsではTesseract、ffmpeg）がGitHubからダウンロードされます。',
-          '**AskとAIエージェントからのアクセス。** Ask機能はファイルについての質問に答えます。クラウドモデルへの質問と、ClaudeやChatGPTなどのAIエージェントによるPixaFind経由の検索は、ポリシーによると任意で、AIエージェントからのアクセスはPro機能で既定ではオフです。',
+          '**AskとAIエージェントからのアクセス。** Ask機能はファイルについての質問に答えます。クラウドモデルへの質問と、ClaudeやChatGPTなどのAIエージェントによるPixaFind経由の検索は、ポリシーによると任意で、開発元のサイトは両方をPro機能としており、どちらも既定ではオフです。',
         ],
       },
       modelsHardware: {
@@ -1398,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー・ライセンス・費用',
         content: [
           '**プライバシーポリシー（2026年12月23日付、同日に読み取り）には、PixaFindはお使いのコンピューター上でファイルを検索し、ファイル、写真、その中身を自らアップロードすることはないと記載されています。** インデックスはアプリデータフォルダーにとどまります。公式サイトでは、APIキーは不要だとも説明されています。',
-          'ポリシーには、アプリが行える接続も挙げられています。Hugging Faceからのモデルのダウンロード（代替としてhf-mirror.com）、GitHubからの追加プログラムの必要時ダウンロード、GitHubでの更新の確認（GitHubにはIPアドレスが見えます）、そしてライセンスの認証またはサインインで、これにはライセンスキー、マシンIDの一方向ハッシュ、オペレーティングシステムが送信されます。利用状況の集計とマスクされたセッション録画（PostHog、米国のサーバー）、クラッシュレポート（Sentry）は既定でオンで、設定の「データとプライバシー」からオフにでき、ポリシーによると検索テキストやファイルの内容は含まれません。ポリシーには、クラッシュレポートにファイル名が含まれることがあること、ログのフィルターはルールで動作し、すべての語を捕捉できる保証はないことも記載されています。バージョン0.6.13より前にはこの切り替えがありません。',
+          'ポリシーには、アプリが行える接続も挙げられています。Hugging Faceからのモデルのダウンロード（代替としてhf-mirror.com）、GitHubからの追加プログラムの必要時ダウンロード、GitHubでの更新の確認（GitHubにはIPアドレスが見えます）、そしてライセンスの認証またはサインインで、これにはライセンスキー、マシンIDの一方向ハッシュ、オペレーティングシステムが送信されます。利用状況の集計とマスクされたセッション録画（PostHog、米国のサーバー）、クラッシュレポート（Sentry）は既定でオンで、設定の「データとプライバシー」からオフにでき、ポリシーによると検索テキストやファイルの内容は含まれません。ポリシーには、クラッシュレポートにファイル名が含まれることがあること、ログのフィルターはルールで動作し、すべての語を捕捉できる保証はないことも記載されています。バージョン0.6.13より前にはこの切り替えがありません。ポリシーには、アプリからご自身で送信する不具合報告は切り替えをオフにしていても送信され、添付したスクリーンショットには画面に表示されている内容が写ることも記載されています。',
           '任意の2機能で状況が変わります。クラウドモデルへのAskは、ご自身のキーで選んだ提供元（OpenRouter、Gemini、OpenAI、Anthropic、または独自サーバー）に、質問と一致するファイル名や抜粋を送ります。AIエージェントからのアクセスはPro機能で既定ではオフで、Claude、ChatGPT、Cursor、CopilotなどのツールがPixaFind経由で検索できるようにします。GitHubのREADMEとリポジトリの説明はテレメトリーなしとしていますが、ポリシーと開発元のAI向けページは上記のアナリティクスを説明しており、このレビューはポリシーに従います。',
           'デスクトップアプリはクローズドソースのため、これらをコードで確認することはできず、PromptQuorumはネットワーク通信も調べていません。開発元の料金ページ（2026年12月23日に読み取り）によると、無料枠はアカウント不要で1フォルダー、2,000ファイルまでです。Proは月額12ドル、年払いなら月額8ドル（年96ドル）で、最大3台のPCに対応します。Teamは1席あたり月額12ドル、年払いなら1席あたり年96ドルで、最小3席です。Lifetimeは1人・最大2台のPCで249ドルの買い切りです。価格は米ドルで、支払い時に現地の税が加わり、期間限定のセールが表示されていました。購入前に料金ページをご確認ください。',
         ],
@@ -1440,7 +1440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '任意のクラウド機能',
-            '実際の使い勝手': 'Askは選んだクラウドモデルを使え、エージェント連携はPro機能です。',
+            '実際の使い勝手': 'Askは選んだクラウドモデルを使え、開発元によるとそれもエージェント連携もPro機能です。',
             '制限・注意点': 'オンにすると質問や抜粋が外部に送られます。',
           },
           {
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'PixaFind是本地AI文件搜索应用吗？',
-        answer: '据开发者称是：官网说AI模型在你的硬件上运行，你的文件和搜索不会离开你的电脑，隐私政策（2026年12月23日版，当天读取）则说索引保存在本机。模型只需从Hugging Face下载一次。政策还列出了默认开启的使用计数、经过遮蔽的会话录制和崩溃报告，可以在设置中关闭；此外还有两项可选功能（向云端模型提问和AI智能体访问），开启后会把数据交给其他服务。',
+        answer: '据开发者称是：官网说AI模型在你的硬件上运行，你的照片留在你的电脑上，文件不会发送到云服务器，隐私政策（2026年12月23日版，当天读取）则说索引保存在本机。模型只需从Hugging Face下载一次。政策还列出了默认开启的使用计数、经过遮蔽的会话录制和崩溃报告，可以在设置中关闭；此外还有两项可选功能（向云端模型提问和AI智能体访问），开启后会把数据交给其他服务。',
         bullets: [
           '它按含义搜索76种以上的文件格式，包括PDF、Word、PowerPoint、Excel、EPUB、源代码、电子邮件和图片。',
           '免费版：1个文件夹和2,000个文件，无需账号。据开发者的价格页面（读取于2026年12月23日），Pro每月12美元（按年付费每月8美元）；Lifetime一次性249美元。',
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': 'Linux',
-            '获取方式': '[下载AppImage](https://pixafind.com/download/linux_appimage/)（x86_64）或适用于Ubuntu和Debian的[.deb安装包](https://pixafind.com/download/linux_deb/)',
+            '获取方式': '[AppImage](https://pixafind.com/download/linux_appimage/)（x86_64）或适用于Ubuntu和Debian的[.deb](https://pixafind.com/download/linux_deb/)',
           },
           {
             '平台': '发布页面',
@@ -1786,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**多台电脑。** Pro最多支持3台电脑，Lifetime最多2台；Team可增加席位并统一结算。',
           '**人物与重复文件。** 据更新日志，应用可按照片中的人脸分组、按@名字搜索、查找重复文件，并把照片按旅行归组。',
           '**图片中的文字与语音。** 据开发者称，Pro增加了截图和扫描版PDF中的文字搜索以及视频中的语音搜索，需要时会从GitHub下载额外程序（Windows上的Tesseract、ffmpeg）。',
-          '**Ask与AI智能体访问。** Ask功能可回答有关你文件的问题。向云端模型提问，以及让Claude或ChatGPT等AI智能体通过PixaFind搜索，据政策均为可选；AI智能体访问是Pro功能，默认关闭。',
+          '**Ask与AI智能体访问。** Ask功能可回答有关你文件的问题。向云端模型提问，以及让Claude或ChatGPT等AI智能体通过PixaFind搜索，据政策均为可选；开发者官网称两者均为Pro功能，且默认关闭。',
         ],
       },
       modelsHardware: {
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私、许可与费用',
         content: [
           '**隐私政策（2026年12月23日版，当天读取）称，PixaFind在你自己的电脑上搜索文件，自身绝不会上传你的文件、照片或其中的内容。** 索引保存在应用数据文件夹中。官网另外提到，无需API密钥。',
-          '政策还列出了应用可能发起的连接：从Hugging Face下载模型（hf-mirror.com作为备用）、按需从GitHub下载额外程序、在GitHub上检查更新（GitHub会看到你的IP地址），以及许可证激活或登录，这会发送许可证密钥、机器ID的单向哈希和操作系统信息。使用计数和经过遮蔽的会话录制（PostHog，美国服务器）以及崩溃报告（Sentry）默认开启，可以在“设置”的“数据与隐私”中关闭，据政策称其中不包含搜索文本或文件内容。政策还称崩溃报告可能包含文件名，其日志过滤按规则运作，不能保证捕获每个词；0.6.13之前的版本没有这个开关。',
+          '政策还列出了应用可能发起的连接：从Hugging Face下载模型（hf-mirror.com作为备用）、按需从GitHub下载额外程序、在GitHub上检查更新（GitHub会看到你的IP地址），以及许可证激活或登录，这会发送许可证密钥、机器ID的单向哈希和操作系统信息。使用计数和经过遮蔽的会话录制（PostHog，美国服务器）以及崩溃报告（Sentry）默认开启，可以在“设置”的“数据与隐私”中关闭，据政策称其中不包含搜索文本或文件内容。政策还称崩溃报告可能包含文件名，其日志过滤按规则运作，不能保证捕获每个词；0.6.13之前的版本没有这个开关。据政策称，你自己从应用发送的错误报告即使关闭开关也会发出，所附的屏幕截图会显示屏幕上的内容。',
           '两项可选功能会改变情况。向云端模型提问（Ask）会用你自己的密钥，把你的问题和匹配的文件名或片段发送给你选择的提供方（OpenRouter、Gemini、OpenAI、Anthropic或自定义服务器）。AI智能体访问是Pro功能，默认关闭，可让Claude、ChatGPT、Cursor或Copilot等工具通过PixaFind搜索。GitHub的README和仓库说明写的是零遥测，而政策和开发者的AI页面描述了上述分析数据；本点评以政策为准。',
           '桌面应用是闭源的，因此以上说法都无法通过代码核实，PromptQuorum也没有检查网络流量。据开发者的价格页面（读取于2026年12月23日）：免费版涵盖1个文件夹和2,000个文件，无需账号；Pro每月12美元，按年付费则每月8美元（共96美元），最多3台电脑；Team每席位每月12美元，按年付费为每席位96美元，至少3个席位；Lifetime一次性249美元，供一人在最多2台电脑上使用。价格为美元，结账时另加当地税费，页面上还显示有限时促销，购买前请查看价格页面。',
         ],
@@ -1841,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '可选的云端功能',
-            '实际使用中的意义': 'Ask可使用你选择的云端模型；智能体访问是Pro选项。',
+            '实际使用中的意义': 'Ask可使用你选择的云端模型；据开发者称，这与智能体访问都是Pro功能。',
             '局限 / 注意事项': '开启后会把问题或片段发送到外部。',
           },
           {
@@ -2029,7 +2029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Es PixaFind una app de búsqueda de archivos con IA local?',
-        answer: 'Según el fabricante, sí: la web dice que los modelos de IA se ejecutan en tu hardware y que tus archivos y búsquedas nunca salen de tu equipo, y la política de privacidad (versión del 23 de diciembre de 2026, leída ese mismo día) dice que el índice se guarda en el ordenador. Los modelos se descargan una vez desde Hugging Face. La política también menciona recuentos de uso, grabaciones de sesión enmascaradas e informes de fallos que vienen activados por defecto y se pueden desactivar en Ajustes, además de dos funciones opcionales, preguntar a un modelo en la nube y el acceso de agentes de IA, que pasan datos a otros servicios cuando las activas.',
+        answer: 'Según el fabricante, sí: la web dice que los modelos de IA se ejecutan en tu hardware, que tus fotos se quedan en tu PC y que los archivos nunca se envían a servidores en la nube, y la política de privacidad (versión del 23 de diciembre de 2026, leída ese mismo día) dice que el índice se guarda en el ordenador. Los modelos se descargan una vez desde Hugging Face. La política también menciona recuentos de uso, grabaciones de sesión enmascaradas e informes de fallos que vienen activados por defecto y se pueden desactivar en Ajustes, además de dos funciones opcionales, preguntar a un modelo en la nube y el acceso de agentes de IA, que pasan datos a otros servicios cuando las activas.',
         bullets: [
           'Busca por significado en más de 76 formatos de archivo, entre ellos PDF, Word, PowerPoint, Excel, EPUB, código fuente, correos e imágenes.',
           'Gratis: 1 carpeta y 2000 archivos, sin cuenta. Según la página de precios del fabricante, leída el 23 de diciembre de 2026, Pro cuesta 12 USD al mes (8 USD al mes con pago anual); Lifetime cuesta 249 USD una sola vez.',
@@ -2099,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Linux',
-            'Dónde conseguirla': '[Descargar el AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) o el [paquete .deb](https://pixafind.com/download/linux_deb/) para Ubuntu y Debian',
+            'Dónde conseguirla': '[AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) o [.deb](https://pixafind.com/download/linux_deb/) para Ubuntu y Debian',
           },
           {
             Plataforma: 'Página de versiones',
@@ -2181,7 +2181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Varios PC.** Pro cubre hasta 3 PC y Lifetime hasta 2; Team añade puestos con una sola factura.',
           '**Personas y duplicados.** Según el registro de cambios, la app puede agrupar fotos por las caras que aparecen, buscar por @nombre, encontrar archivos duplicados y agrupar fotos por viajes.',
           '**Texto en imágenes y voz.** Según el fabricante, Pro añade la búsqueda de texto en capturas de pantalla y PDF escaneados, y la búsqueda por voz en vídeos; para ello se descargan programas adicionales (Tesseract en Windows, ffmpeg) desde GitHub cuando hacen falta.',
-          '**Ask y acceso de agentes de IA.** Una función Ask responde preguntas sobre tus archivos. Preguntar a un modelo en la nube y dejar que agentes de IA como Claude o ChatGPT busquen mediante PixaFind son opcionales según la política; el acceso de agentes de IA es una función Pro y está desactivado por defecto.',
+          '**Ask y acceso de agentes de IA.** Una función Ask responde preguntas sobre tus archivos. Preguntar a un modelo en la nube y dejar que agentes de IA como Claude o ChatGPT busquen mediante PixaFind son opcionales según la política; la web del fabricante presenta ambas como funciones Pro, desactivadas por defecto.',
         ],
       },
       modelsHardware: {
@@ -2198,7 +2198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad, licencia y coste',
         content: [
           '**La política de privacidad (versión del 23 de diciembre de 2026, leída ese mismo día) dice que PixaFind busca en tus archivos en tu propio ordenador y que por sí sola nunca sube tus archivos, tus fotos ni lo que contienen.** El índice permanece en la carpeta de datos de la app. La web añade que no se necesita ninguna clave de API.',
-          'La política también enumera las conexiones que puede hacer la app: la descarga de modelos desde Hugging Face (con hf-mirror.com como alternativa), la descarga de programas adicionales desde GitHub cuando hacen falta, una comprobación de actualizaciones en GitHub (GitHub ve tu dirección IP) y la activación de la licencia o el inicio de sesión, que envía la clave de licencia, un hash unidireccional del identificador de la máquina y el sistema operativo. Los recuentos de uso y las grabaciones de sesión enmascaradas (PostHog, servidores en EE. UU.) y los informes de fallos (Sentry) vienen activados por defecto, se pueden desactivar en Ajustes, Datos y privacidad, y según la política no contienen texto de búsqueda ni contenido de archivos. La política añade que un informe de fallos puede nombrar un archivo y que su filtro de registros funciona con reglas y no promete detectar cada palabra; las versiones anteriores a la 0.6.13 no tienen ese interruptor.',
+          'La política también enumera las conexiones que puede hacer la app: la descarga de modelos desde Hugging Face (con hf-mirror.com como alternativa), la descarga de programas adicionales desde GitHub cuando hacen falta, una comprobación de actualizaciones en GitHub (GitHub ve tu dirección IP) y la activación de la licencia o el inicio de sesión, que envía la clave de licencia, un hash unidireccional del identificador de la máquina y el sistema operativo. Los recuentos de uso y las grabaciones de sesión enmascaradas (PostHog, servidores en EE. UU.) y los informes de fallos (Sentry) vienen activados por defecto, se pueden desactivar en Ajustes, Datos y privacidad, y según la política no contienen texto de búsqueda ni contenido de archivos. La política añade que un informe de fallos puede nombrar un archivo y que su filtro de registros funciona con reglas y no promete detectar cada palabra; las versiones anteriores a la 0.6.13 no tienen ese interruptor. Un informe de errores que envías tú mismo desde la app se envía aunque el interruptor esté desactivado, y según la política una captura de pantalla adjunta muestra lo que hay en tu pantalla.',
           'Dos funciones opcionales cambian el panorama. Ask con un modelo en la nube envía tu pregunta y los nombres o fragmentos de archivos coincidentes a un proveedor que eliges con tu propia clave (OpenRouter, Gemini, OpenAI, Anthropic o un servidor propio). El acceso de agentes de IA, una función Pro desactivada por defecto, permite que herramientas como Claude, ChatGPT, Cursor o Copilot busquen mediante PixaFind. El README de GitHub y la descripción del repositorio dicen cero telemetría, mientras que la política y la página de IA del fabricante describen las analíticas anteriores; esta reseña sigue la política.',
           'La app de escritorio es de código cerrado, así que nada de esto se puede comprobar en el código, y PromptQuorum no inspeccionó el tráfico de red. Según la página de precios del fabricante, leída el 23 de diciembre de 2026: el plan gratis cubre 1 carpeta y 2000 archivos sin cuenta; Pro cuesta 12 USD al mes u 8 USD al mes con pago anual (96 USD) para hasta 3 PC; Team cuesta 12 USD por puesto al mes o 96 USD por puesto con pago anual, con un mínimo de 3 puestos; Lifetime cuesta 249 USD una sola vez para una persona en hasta 2 PC. Los precios son en dólares estadounidenses más el impuesto local al pagar, y había una promoción por tiempo limitado; consulta la página de precios antes de comprar.',
         ],
@@ -2236,7 +2236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Funciones opcionales en la nube',
-            'Qué significa en el uso real': 'Ask puede usar un modelo en la nube que elijas; el acceso de agentes es opción Pro.',
+            'Qué significa en el uso real': 'Ask puede usar un modelo en la nube que elijas; según el fabricante, esto y el acceso de agentes son funciones Pro.',
             'Limitación / advertencia': 'Envían preguntas o fragmentos al exterior una vez activadas.',
           },
           {
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'O PixaFind é um app de busca de arquivos com IA local?',
-        answer: 'Segundo o fabricante, sim: o site diz que os modelos de IA rodam no seu hardware e que seus arquivos e buscas nunca saem da sua máquina, e a política de privacidade (versão de 23 de dezembro de 2026, lida no mesmo dia) diz que o índice fica armazenado no computador. Os modelos são baixados uma vez do Hugging Face. A política também lista contagens de uso, gravações de sessão mascaradas e relatórios de falhas que vêm ativados por padrão e podem ser desativados em Configurações, além de duas funções opcionais, perguntar a um modelo na nuvem e o acesso de agentes de IA, que repassam dados a outros serviços quando você as ativa.',
+        answer: 'Segundo o fabricante, sim: o site diz que os modelos de IA rodam no seu hardware, que suas fotos ficam no seu PC e que os arquivos nunca são enviados a servidores na nuvem, e a política de privacidade (versão de 23 de dezembro de 2026, lida no mesmo dia) diz que o índice fica armazenado no computador. Os modelos são baixados uma vez do Hugging Face. A política também lista contagens de uso, gravações de sessão mascaradas e relatórios de falhas que vêm ativados por padrão e podem ser desativados em Configurações, além de duas funções opcionais, perguntar a um modelo na nuvem e o acesso de agentes de IA, que repassam dados a outros serviços quando você as ativa.',
         bullets: [
           'Ele busca pelo significado em mais de 76 formatos de arquivo, incluindo PDF, Word, PowerPoint, Excel, EPUB, código-fonte, e-mails e imagens.',
           'Grátis: 1 pasta e 2.000 arquivos, sem conta. Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026, o Pro custa US$ 12 por mês (US$ 8 por mês no plano anual); o Lifetime custa US$ 249 uma única vez.',
@@ -2494,11 +2494,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Linux',
-            'Onde obter': '[Baixar o AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) ou o [pacote .deb](https://pixafind.com/download/linux_deb/) para Ubuntu e Debian',
+            'Onde obter': '[AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) ou [.deb](https://pixafind.com/download/linux_deb/) para Ubuntu e Debian',
           },
           {
             Plataforma: 'Página de versões',
-            'Onde obter': '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — instaladores, datas de lançamento e o manifesto de atualização',
+            'Onde obter': '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — instaladores e datas de lançamento',
           },
           {
             Plataforma: 'Site',
@@ -2526,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Limite grátis', PixaFind: '1 pasta e 2.000 arquivos, sem conta' },
           { Atributo: 'Fabricante', PixaFind: 'PixaLabs' },
         ],
-        note: 'Uma informação ausente no site do fabricante significa “desconhecido” e não “incompatível”. Os preços são os de tabela do fabricante, em dólares americanos, lidos em 23 de dezembro de 2026, mais o imposto local no pagamento; os preços no Brasil podem variar bastante devido a impostos de importação. Confira a página de preços dele antes de comprar.',
+        note: 'Uma informação ausente no site do fabricante significa “desconhecido” e não “incompatível”. Os preços são os de tabela do fabricante, em dólares americanos, lidos em 23 de dezembro de 2026, mais o imposto local no pagamento; os preços no Brasil podem variar conforme o imposto local mostrado no pagamento. Confira a página de preços dele antes de comprar.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
@@ -2576,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vários PCs.** O Pro cobre até 3 PCs e o Lifetime até 2; o Team adiciona usuários com uma única fatura.',
           '**Pessoas e duplicatas.** Segundo o registro de alterações, o app pode agrupar fotos pelos rostos, buscar por @nome, encontrar arquivos duplicados e agrupar fotos por viagens.',
           '**Texto em imagens e fala.** Segundo o fabricante, o Pro acrescenta a busca de texto em capturas de tela e PDFs digitalizados e a busca por fala em vídeos; para isso, programas adicionais (Tesseract no Windows, ffmpeg) são baixados do GitHub quando necessário.',
-          '**Ask e acesso de agentes de IA.** Uma função Ask responde perguntas sobre seus arquivos. Perguntar a um modelo na nuvem e deixar agentes de IA como Claude ou ChatGPT pesquisarem pelo PixaFind são opcionais, segundo a política; o acesso de agentes de IA é um recurso Pro e vem desativado por padrão.',
+          '**Ask e acesso de agentes de IA.** Uma função Ask responde perguntas sobre seus arquivos. Perguntar a um modelo na nuvem e deixar agentes de IA como Claude ou ChatGPT pesquisarem pelo PixaFind são opcionais, segundo a política; o site do fabricante apresenta ambos como recursos Pro, desativados por padrão.',
         ],
       },
       modelsHardware: {
@@ -2593,7 +2593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade, licença e custo',
         content: [
           '**A política de privacidade (versão de 23 de dezembro de 2026, lida no mesmo dia) diz que o PixaFind pesquisa seus arquivos no seu próprio computador e, por conta própria, nunca envia seus arquivos, fotos nem o que há dentro deles.** O índice fica na pasta de dados do app. O site acrescenta que nenhuma chave de API é necessária.',
-          'A política também lista as conexões que o app pode fazer: o download dos modelos do Hugging Face (com hf-mirror.com como alternativa), o download de programas adicionais do GitHub quando necessário, uma verificação de atualização no GitHub (o GitHub vê o seu endereço IP) e a ativação da licença ou o login, que envia a chave da licença, um hash unidirecional do ID da máquina e o sistema operacional. Contagens de uso e gravações de sessão mascaradas (PostHog, servidores nos EUA) e relatórios de falhas (Sentry) vêm ativados por padrão, podem ser desativados em Configurações, em Dados e privacidade, e, segundo a política, não contêm texto de busca nem conteúdo de arquivos. A política acrescenta que um relatório de falha pode citar um arquivo e que seu filtro de registros funciona por regras e não promete captar toda palavra; versões anteriores à 0.6.13 não têm essa opção.',
+          'A política também lista as conexões que o app pode fazer: o download dos modelos do Hugging Face (com hf-mirror.com como alternativa), o download de programas adicionais do GitHub quando necessário, uma verificação de atualização no GitHub (o GitHub vê o seu endereço IP) e a ativação da licença ou o login, que envia a chave da licença, um hash unidirecional do ID da máquina e o sistema operacional. Contagens de uso e gravações de sessão mascaradas (PostHog, servidores nos EUA) e relatórios de falhas (Sentry) vêm ativados por padrão, podem ser desativados em Configurações, em Dados e privacidade, e, segundo a política, não contêm texto de busca nem conteúdo de arquivos. A política acrescenta que um relatório de falha pode citar um arquivo e que seu filtro de registros funciona por regras e não promete captar toda palavra; versões anteriores à 0.6.13 não têm essa opção. Um relatório de problema que você mesmo envia pelo app é enviado mesmo com a opção desativada e, segundo a política, uma captura de tela anexada mostra o que está na sua tela.',
           'Duas funções opcionais mudam o quadro. O Ask com um modelo na nuvem envia sua pergunta e os nomes ou trechos de arquivos correspondentes a um provedor que você escolhe, com sua própria chave (OpenRouter, Gemini, OpenAI, Anthropic ou um servidor próprio). O acesso de agentes de IA, um recurso Pro desativado por padrão, permite que ferramentas como Claude, ChatGPT, Cursor ou Copilot pesquisem pelo PixaFind. O README do GitHub e a descrição do repositório dizem zero telemetria, enquanto a política e a página de IA do fabricante descrevem as análises acima; esta análise segue a política.',
           'O app de desktop é de código fechado, então nada disso pode ser verificado no código, e o PromptQuorum não inspecionou o tráfego de rede. Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026: o plano grátis cobre 1 pasta e 2.000 arquivos, sem conta; o Pro custa US$ 12 por mês ou US$ 8 por mês no plano anual (US$ 96) para até 3 PCs; o Team custa US$ 12 por usuário por mês ou US$ 96 por usuário no plano anual, com mínimo de 3 usuários; o Lifetime custa US$ 249 uma única vez para uma pessoa em até 2 PCs. Os preços são em dólares americanos mais o imposto local no pagamento, e havia uma promoção por tempo limitado; confira a página de preços antes de comprar.',
         ],
@@ -2631,7 +2631,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vantagem: 'Funções opcionais na nuvem',
-            'O que significa na prática': 'O Ask pode usar um modelo na nuvem à sua escolha; acesso de agentes é opção Pro.',
+            'O que significa na prática': 'O Ask pode usar um modelo na nuvem à sua escolha; segundo o fabricante, isso e o acesso de agentes são recursos Pro.',
             'Limitação / ressalva': 'Enviam perguntas ou trechos para fora quando ativadas.',
           },
           {
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل PixaFind تطبيق بحث في الملفات بالذكاء الاصطناعي المحلي؟',
-        answer: 'بحسب المطوّر نعم: يقول الموقع إن نماذج الذكاء الاصطناعي تعمل على عتادك وإن ملفاتك وعمليات بحثك لا تغادر جهازك، وتقول سياسة الخصوصية (إصدار 23 ديسمبر 2026، قُرئت في اليوم نفسه) إن الفهرس مخزَّن على الحاسوب. تُنزَّل النماذج مرة واحدة من Hugging Face. وتسرد السياسة أيضًا عدّادات استخدام وتسجيلات جلسات مموّهة وتقارير أعطال مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات، وميزتين اختياريتين (السؤال عبر نموذج سحابي ووصول وكلاء الذكاء الاصطناعي) تمرّران البيانات إلى خدمات أخرى عند تفعيلهما.',
+        answer: 'بحسب المطوّر نعم: يقول الموقع إن نماذج الذكاء الاصطناعي تعمل على عتادك وإن صورك تبقى على حاسوبك وإن الملفات لا تُرسل أبدًا إلى خوادم سحابية، وتقول سياسة الخصوصية (إصدار 23 ديسمبر 2026، قُرئت في اليوم نفسه) إن الفهرس مخزَّن على الحاسوب. تُنزَّل النماذج مرة واحدة من Hugging Face. وتسرد السياسة أيضًا عدّادات استخدام وتسجيلات جلسات مموّهة وتقارير أعطال مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات، وميزتين اختياريتين (السؤال عبر نموذج سحابي ووصول وكلاء الذكاء الاصطناعي) تمرّران البيانات إلى خدمات أخرى عند تفعيلهما.',
         bullets: [
           'يبحث بحسب المعنى في أكثر من 76 صيغة ملف، منها PDF وWord وPowerPoint وExcel وEPUB والشيفرة المصدرية ورسائل البريد والصور.',
           'مجاني: مجلد واحد و2,000 ملف دون حساب. بحسب صفحة الأسعار لدى المطوّر (قُرئت في 23 ديسمبر 2026)، اشتراك Pro بسعر 12 دولارًا شهريًا (8 دولارات شهريًا عند الدفع سنويًا)؛ وLifetime بسعر 249 دولارًا مرة واحدة.',
@@ -2889,7 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'Linux',
-            'مصدر الحصول': '[تنزيل AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) أو [حزمة .deb](https://pixafind.com/download/linux_deb/) لنظامي Ubuntu وDebian',
+            'مصدر الحصول': '[AppImage](https://pixafind.com/download/linux_appimage/) (x86_64) أو [.deb](https://pixafind.com/download/linux_deb/) لنظامي Ubuntu وDebian',
           },
           {
             'المنصة': 'صفحة الإصدارات',
@@ -2971,7 +2971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**عدة حواسيب.** تغطي Pro حتى 3 حواسيب وLifetime حتى حاسوبين؛ وتضيف Team مقاعد بفاتورة واحدة.',
           '**الأشخاص والملفات المكررة.** بحسب سجل التغييرات، يمكن للتطبيق تجميع الصور بحسب الوجوه الظاهرة فيها، والبحث بـ @الاسم، وإيجاد الملفات المكررة، وتجميع الصور بحسب الرحلات.',
           '**النص داخل الصور والكلام.** بحسب المطوّر، تضيف Pro البحث عن النص داخل لقطات الشاشة وملفات PDF الممسوحة ضوئيًا، والبحث بالكلام في الفيديو؛ وتُنزَّل لذلك برامج إضافية (Tesseract على Windows وffmpeg) من GitHub عند الحاجة.',
-          '**Ask ووصول وكلاء الذكاء الاصطناعي.** تجيب ميزة Ask عن أسئلة حول ملفاتك. والسؤال عبر نموذج سحابي وإتاحة البحث عبر PixaFind لوكلاء مثل Claude أو ChatGPT اختياريان بحسب السياسة؛ ووصول الوكلاء ميزة Pro ومعطّل افتراضيًا.',
+          '**Ask ووصول وكلاء الذكاء الاصطناعي.** تجيب ميزة Ask عن أسئلة حول ملفاتك. والسؤال عبر نموذج سحابي وإتاحة البحث عبر PixaFind لوكلاء مثل Claude أو ChatGPT اختياريان بحسب السياسة؛ ويصف موقع المطوّر كليهما بأنه ميزة Pro، وكلاهما معطّل افتراضيًا.',
         ],
       },
       modelsHardware: {
@@ -2988,7 +2988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
           '**تقول سياسة الخصوصية (إصدار 23 ديسمبر 2026، قُرئت في اليوم نفسه) إن PixaFind يبحث في ملفاتك على حاسوبك ولا يرفع ملفاتك أو صورك أو ما بداخلها من تلقاء نفسه أبدًا.** ويبقى الفهرس في مجلد بيانات التطبيق. ويضيف الموقع أنه لا حاجة إلى مفتاح API.',
-          'وتسرد السياسة أيضًا الاتصالات التي يمكن للتطبيق إجراؤها: تنزيل النماذج من Hugging Face (مع hf-mirror.com بديلًا)، وتنزيل برامج إضافية من GitHub عند الحاجة، وفحص التحديثات على GitHub (ويرى GitHub عنوان IP الخاص بك)، وتفعيل الترخيص أو تسجيل الدخول الذي يرسل مفتاح الترخيص وبصمة أحادية الاتجاه لمعرّف الجهاز ونظام التشغيل. أما عدّادات الاستخدام وتسجيلات الجلسات المموّهة (PostHog، خوادم في الولايات المتحدة) وتقارير الأعطال (Sentry) فمفعّلة افتراضيًا ويمكن إيقافها من الإعدادات ثم «البيانات والخصوصية»، وبحسب السياسة لا تتضمن نص البحث ولا محتوى الملفات. وتضيف السياسة أن تقرير العطل قد يذكر اسم ملف، وأن مرشّح السجلات يعمل بقواعد ولا يَعِد بالتقاط كل كلمة؛ والإصدارات السابقة للإصدار 0.6.13 لا تحتوي هذا المفتاح.',
+          'وتسرد السياسة أيضًا الاتصالات التي يمكن للتطبيق إجراؤها: تنزيل النماذج من Hugging Face (مع hf-mirror.com بديلًا)، وتنزيل برامج إضافية من GitHub عند الحاجة، وفحص التحديثات على GitHub (ويرى GitHub عنوان IP الخاص بك)، وتفعيل الترخيص أو تسجيل الدخول الذي يرسل مفتاح الترخيص وبصمة أحادية الاتجاه لمعرّف الجهاز ونظام التشغيل. أما عدّادات الاستخدام وتسجيلات الجلسات المموّهة (PostHog، خوادم في الولايات المتحدة) وتقارير الأعطال (Sentry) فمفعّلة افتراضيًا ويمكن إيقافها من الإعدادات ثم «البيانات والخصوصية»، وبحسب السياسة لا تتضمن نص البحث ولا محتوى الملفات. وتضيف السياسة أن تقرير العطل قد يذكر اسم ملف، وأن مرشّح السجلات يعمل بقواعد ولا يَعِد بالتقاط كل كلمة؛ والإصدارات السابقة للإصدار 0.6.13 لا تحتوي هذا المفتاح. وبحسب السياسة فإن بلاغ الخلل الذي ترسله بنفسك من التطبيق يُرسَل حتى مع إيقاف المفتاح، وتُظهر لقطة الشاشة المرفقة به ما هو معروض على شاشتك.',
           'وتغيّر ميزتان اختياريتان الصورة. فميزة Ask عبر نموذج سحابي ترسل سؤالك وأسماء الملفات أو مقتطفاتها المطابقة إلى مزوّد تختاره بمفتاحك الخاص (OpenRouter أو Gemini أو OpenAI أو Anthropic أو خادم مخصص). ووصول وكلاء الذكاء الاصطناعي، وهو ميزة Pro ومعطّل افتراضيًا، يتيح لأدوات مثل Claude وChatGPT وCursor وCopilot البحث عبر PixaFind. ويذكر README على GitHub ووصف المستودع انعدام القياس عن بُعد، بينما تصف السياسة وصفحة الذكاء الاصطناعي لدى المطوّر التحليلات المذكورة أعلاه؛ وتتبع هذه المراجعة السياسة.',
           'التطبيق المكتبي مغلق المصدر، فلا يمكن التحقق من أي من ذلك في الشيفرة، ولم تفحص PromptQuorum حركة الشبكة. بحسب صفحة الأسعار لدى المطوّر (قُرئت في 23 ديسمبر 2026): النسخة المجانية تغطي مجلدًا واحدًا و2,000 ملف دون حساب؛ وتكلفة Pro هي 12 دولارًا شهريًا أو 8 دولارات شهريًا عند الدفع سنويًا (96 دولارًا) لما يصل إلى 3 حواسيب؛ وTeam بسعر 12 دولارًا للمقعد شهريًا أو 96 دولارًا للمقعد عند الدفع سنويًا بحد أدنى 3 مقاعد؛ وLifetime بسعر 249 دولارًا مرة واحدة لشخص واحد على حاسوبين كحد أقصى. والأسعار بالدولار الأمريكي وتُضاف إليها الضريبة المحلية عند الدفع، وكان هناك عرض محدود المدة؛ فتحقق من صفحة الأسعار قبل الشراء.',
         ],
@@ -3030,7 +3030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'ميزات سحابية اختيارية',
-            'ما تعنيه في الاستخدام الفعلي': 'يمكن لـ Ask استخدام نموذج سحابي تختاره؛ ووصول الوكلاء خيار Pro.',
+            'ما تعنيه في الاستخدام الفعلي': 'يمكن لـ Ask استخدام نموذج سحابي تختاره؛ وبحسب المطوّر فهذا ووصول الوكلاء كلاهما من ميزات Pro.',
             'القيد / التنبيه': 'ترسل أسئلة أو مقتطفات إلى الخارج عند تفعيلها.',
           },
           {
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'PixaFind는 로컬 AI 파일 검색 앱입니까?',
-        answer: '개발사에 따르면 그렇습니다. 웹사이트는 AI 모델이 사용자의 하드웨어에서 실행되며 파일과 검색어가 기기를 떠나지 않는다고 밝히고, 개인정보 처리방침(2026년 12월 23일 자, 같은 날 읽음)은 색인이 컴퓨터에 저장된다고 설명합니다. 모델은 Hugging Face에서 한 번 내려받습니다. 방침에는 사용 횟수, 가려진 세션 녹화, 충돌 보고서가 기본적으로 켜져 있으며 설정에서 끌 수 있다는 내용도 있으며, 켜면 데이터를 다른 서비스에 넘기는 선택 기능 두 가지(클라우드 모델에 질문하기, AI 에이전트 접근)도 나옵니다.',
+        answer: '개발사에 따르면 그렇습니다. 웹사이트는 AI 모델이 사용자의 하드웨어에서 실행되고 사진은 PC에 남으며 파일은 클라우드 서버로 전송되지 않는다고 밝히고, 개인정보 처리방침(2026년 12월 23일 자, 같은 날 읽음)은 색인이 컴퓨터에 저장된다고 설명합니다. 모델은 Hugging Face에서 한 번 내려받습니다. 방침에는 사용 횟수, 가려진 세션 녹화, 충돌 보고서가 기본적으로 켜져 있으며 설정에서 끌 수 있다는 내용도 있으며, 켜면 데이터를 다른 서비스에 넘기는 선택 기능 두 가지(클라우드 모델에 질문하기, AI 에이전트 접근)도 나옵니다.',
         bullets: [
           'PDF, Word, PowerPoint, Excel, EPUB, 소스 코드, 이메일, 이미지를 포함한 76개 이상의 파일 형식에서 의미로 검색합니다.',
           '무료: 폴더 1개와 파일 2,000개, 계정 불필요. 2026년 12월 23일에 읽은 개발사의 가격 페이지에 따르면 Pro는 월 12달러(연 결제 시 월 8달러), Lifetime은 한 번에 249달러입니다.',
@@ -3294,7 +3294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': 'Linux',
-            '받는 곳': '[AppImage 다운로드](https://pixafind.com/download/linux_appimage/)(x86_64) 또는 Ubuntu·Debian용 [.deb 패키지](https://pixafind.com/download/linux_deb/)',
+            '받는 곳': '[AppImage](https://pixafind.com/download/linux_appimage/)(x86_64) 또는 Ubuntu·Debian용 [.deb](https://pixafind.com/download/linux_deb/)',
           },
           {
             '플랫폼': '릴리스 페이지',
@@ -3376,7 +3376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**여러 대의 PC.** Pro는 최대 3대, Lifetime은 최대 2대의 PC를 지원하고, Team은 하나의 청구서로 좌석을 추가합니다.',
           '**인물과 중복 파일.** 변경 내역에 따르면 앱은 사진 속 얼굴로 사진을 묶고, @이름으로 검색하고, 중복 파일을 찾고, 사진을 여행별로 묶을 수 있습니다.',
           '**이미지 속 글자와 음성.** 개발사에 따르면 Pro는 스크린샷과 스캔한 PDF 안의 글자 검색, 동영상의 음성 검색을 더하며, 필요할 때 추가 프로그램(Windows의 Tesseract, ffmpeg)을 GitHub에서 내려받습니다.',
-          '**Ask와 AI 에이전트 접근.** Ask 기능은 파일에 대한 질문에 답합니다. 클라우드 모델에 질문하기와 Claude, ChatGPT 같은 AI 에이전트가 PixaFind로 검색하게 하는 기능은 방침에 따르면 선택 사항이며, AI 에이전트 접근은 Pro 기능이고 기본적으로 꺼져 있습니다.',
+          '**Ask와 AI 에이전트 접근.** Ask 기능은 파일에 대한 질문에 답합니다. 클라우드 모델에 질문하기와 Claude, ChatGPT 같은 AI 에이전트가 PixaFind로 검색하게 하는 기능은 방침에 따르면 선택 사항이며, 개발사 웹사이트는 두 기능 모두 Pro 기능이라고 하고 둘 다 기본적으로 꺼져 있습니다.',
         ],
       },
       modelsHardware: {
@@ -3393,7 +3393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호, 라이선스, 비용',
         content: [
           '**개인정보 처리방침(2026년 12월 23일 자, 같은 날 읽음)에 따르면 PixaFind는 사용자의 컴퓨터에서 파일을 검색하며 파일, 사진, 그 안의 내용을 스스로 업로드하지 않습니다.** 색인은 앱 데이터 폴더에 남습니다. 웹사이트는 API 키가 필요 없다고 덧붙입니다.',
-          '방침에는 앱이 만들 수 있는 연결도 나열되어 있습니다. Hugging Face의 모델 다운로드(대체 경로는 hf-mirror.com), GitHub에서 필요할 때 받는 추가 프로그램, GitHub의 업데이트 확인(GitHub는 IP 주소를 봅니다), 라이선스 키, 기기 ID의 일방향 해시, 운영체제를 보내는 라이선스 활성화 또는 로그인입니다. 사용 횟수와 가려진 세션 녹화(PostHog, 미국 서버), 충돌 보고서(Sentry)는 기본적으로 켜져 있고, 설정의 데이터 및 개인정보에서 끌 수 있으며, 방침에 따르면 검색어나 파일 내용은 포함하지 않습니다. 방침은 충돌 보고서에 파일 이름이 들어갈 수 있고 로그 필터는 규칙으로 동작해 모든 단어를 걸러낸다고 약속할 수 없다고도 밝힙니다. 버전 0.6.13 이전에는 이 스위치가 없습니다.',
+          '방침에는 앱이 만들 수 있는 연결도 나열되어 있습니다. Hugging Face의 모델 다운로드(대체 경로는 hf-mirror.com), GitHub에서 필요할 때 받는 추가 프로그램, GitHub의 업데이트 확인(GitHub는 IP 주소를 봅니다), 라이선스 키, 기기 ID의 일방향 해시, 운영체제를 보내는 라이선스 활성화 또는 로그인입니다. 사용 횟수와 가려진 세션 녹화(PostHog, 미국 서버), 충돌 보고서(Sentry)는 기본적으로 켜져 있고, 설정의 데이터 및 개인정보에서 끌 수 있으며, 방침에 따르면 검색어나 파일 내용은 포함하지 않습니다. 방침은 충돌 보고서에 파일 이름이 들어갈 수 있고 로그 필터는 규칙으로 동작해 모든 단어를 걸러낸다고 약속할 수 없다고도 밝힙니다. 버전 0.6.13 이전에는 이 스위치가 없습니다. 방침에 따르면 앱에서 직접 보내는 버그 보고서는 스위치가 꺼져 있어도 전송되며, 첨부한 스크린샷에는 화면에 보이는 내용이 담깁니다.',
           '선택 기능 두 가지가 상황을 바꿉니다. 클라우드 모델에 질문하는 Ask는 사용자가 고른 제공업체(OpenRouter, Gemini, OpenAI, Anthropic 또는 사용자 지정 서버)에 본인 키로 질문과 일치하는 파일 이름이나 발췌문을 보냅니다. AI 에이전트 접근은 Pro 기능이고 기본적으로 꺼져 있으며, Claude, ChatGPT, Cursor, Copilot 같은 도구가 PixaFind로 검색할 수 있게 합니다. GitHub README와 저장소 설명은 텔레메트리 없음이라고 하지만 방침과 개발사의 AI용 페이지는 위의 분석 데이터를 설명하며, 이 리뷰는 방침을 따릅니다.',
           '데스크톱 앱은 비공개 소스이므로 이 중 어느 것도 코드로 확인할 수 없고, PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다. 2026년 12월 23일에 읽은 개발사의 가격 페이지에 따르면 무료 플랜은 계정 없이 폴더 1개와 파일 2,000개를 지원하고, Pro는 월 12달러 또는 연 결제 시 월 8달러(연 96달러)로 최대 3대의 PC에서 쓰며, Team은 좌석당 월 12달러 또는 연 결제 시 좌석당 연 96달러(최소 3좌석)이고, Lifetime은 최대 2대의 PC에서 1인이 쓰는 조건으로 한 번에 249달러입니다. 가격은 미국 달러이며 결제 시 현지 세금이 더해지고, 기간 한정 할인이 표시되어 있었으므로 구매 전에 가격 페이지를 확인하십시오.',
         ],
@@ -3431,7 +3431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '선택형 클라우드 기능',
-            '실제 사용에서의 의미': 'Ask는 고른 클라우드 모델을 쓸 수 있고 에이전트 접근은 Pro 옵션입니다.',
+            '실제 사용에서의 의미': 'Ask는 고른 클라우드 모델을 쓸 수 있고, 개발사에 따르면 이것과 에이전트 접근 모두 Pro 기능입니다.',
             '한계 / 주의점': '켜면 질문이나 발췌문이 외부로 전송됩니다.',
           },
           {
