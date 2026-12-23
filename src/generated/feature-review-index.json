@@ -2604,6 +2604,11 @@
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
   },
+  "synfu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synfu-review",
+    "url": "/power-local-llm/synfu-review"
+  },
   "voicely": {
     "cluster": "power-local-llm",
     "urlSlug": "voicely-review",
@@ -2679,6 +2684,11 @@
     "urlSlug": "aipoch-open-science-review",
     "url": "/power-local-llm/aipoch-open-science-review"
   },
+  "munder-difflin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "munder-difflin-review",
+    "url": "/power-local-llm/munder-difflin-review"
+  },
   "photonix": {
     "cluster": "power-local-llm",
     "urlSlug": "photonix-review",
@@ -2708,6 +2718,21 @@
     "cluster": "power-local-llm",
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
+  },
+  "nocobase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocobase-review",
+    "url": "/power-local-llm/nocobase-review"
+  },
+  "budibase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "budibase-review",
+    "url": "/power-local-llm/budibase-review"
+  },
+  "tooljet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tooljet-review",
+    "url": "/power-local-llm/tooljet-review"
   },
   "kady": {
     "cluster": "power-local-llm",

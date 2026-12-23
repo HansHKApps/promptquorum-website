@@ -162,3 +162,17 @@ export const HUB_SORT_LOCALE: Partial<Record<Lang, string>> = {
   ar: 'ar',
   ko: 'ko-KR',
 }
+
+// Heading of the Key Takeaways block under the hub H1. Same wording as the article renderers
+// (tests/above-the-fold.spec.ts TAKEAWAY_LABELS), so readers and the first-screen test see one term.
+export const HUB_TAKEAWAYS_LABEL: Record<Lang, string> = {
+  en: 'Key Takeaways',
+  de: 'Wichtigste Erkenntnisse',
+  fr: 'Points clés',
+  ja: '重要なポイント',
+  zh: '关键要点',
+  es: 'Conclusiones clave',
+  pt: 'Principais conclusões',
+  ar: 'النقاط الرئيسية',
+  ko: '핵심 요점',
+}

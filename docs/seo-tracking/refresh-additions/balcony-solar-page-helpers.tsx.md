@@ -1,0 +1,129 @@
+## 2026-12-23 (vs origin/main)
+- Balkonkraftwerk 2026: Regeln, Sets und Betrieb ohne Cloud
+- Balkonkraftwerk in Deutschland: 800 W Wechselrichter, Eintrag im Marktstammdatenregister, Schuko nach DIN VDE V 0126-95, Sets und Betrieb ohne Cloud.
+- Panneau solaire de balcon : acheter un kit et le déclarer
+- Acheter un panneau solaire de balcon en ligne : prix des kits, déclaration à Enedis (CACSI), question de la prise NF C 15-100 et suivi local sans cloud.
+- Kits solares de balcón 2026: normas, precios y uso sin nube
+- Kits solares de balcón: qué dice la normativa en España (RD 244/2019) y en México, seguridad eléctrica, precios y monitorización local sin la nube.
+- Energia solar de varanda 2026: kits, regras e uso sem nuvem
+- Kit solar de varanda: o que vale no Brasil (Lei 14.300 e ANEEL), regime de Portugal até 800 W, segurança elétrica e monitoramento local sem nuvem.
+- ベランダ太陽光：日本の現状・キット・クラウド不要の監視
+- ベランダ太陽光（プラグイン式）の日本での扱いを解説。東京都の調査ではコンセント接続は認められておらず、電力会社と電気工事士への相談が前提です。海外のルールやHome Assistantでの監視も。
+- 阳台光伏（即插即用光伏）指南：中国团体标准T/GEA 001-2026与并网要求、各国规定、套件选择，以及用Home Assistant在本地监控、不依赖厂商云端。
+- 베란다 태양광: 보조금, 규정, 키트, 클라우드 없는 모니터링
+- 베란다 태양광(미니 태양광) 가이드: 정부·지자체 보조금, 아파트 관리주체 동의, 해외 규정, 키트 선택, Home Assistant로 클라우드 없이 모니터링하는 방법.
+- الطاقة الشمسية للشرفة: قواعد الخليج والأطقم دون سحابة
+- دليل الطاقة الشمسية للشرفة: لا قاعدة خاصة بالأجهزة القابلة للتوصيل في الإمارات أو السعودية، فاطلب موافقة شركة الكهرباء أولاً. الأطقم والسلامة.
+- Plug-in solar (balcony solar, Balkonkraftwerk) generates your own power from a railing, wall or garden panel without roof work. These 33 guides cover kits, batteries, micro-inverters, the rules in each country, registration and monitoring through Home Assistant instead of a vendor cloud.
+- Most balcony solar brands push you toward their own app and cloud dashboard — Hoymiles, Deye, APsystems, EcoFlow, Anker, and Zendure typically route your production data through a vendor server by default. A local setup reads that same data directly from the inverter or battery and keeps it on hardw
+- Mount it on a railing, a wall or in the garden with **no roof work**. Rules on plugging into an outlet differ: Germany allows a standard plug within limits, Japan does not, so check your country first.
+- Payback Depends on Your Rates
+- A basic 600–800W kit typically costs a few hundred dollars or euros; how fast it pays back depends on local electricity prices and how much of the output you use yourself.
+- Germany (registration only, up to 800 W), Portugal (no registration up to 800 W without grid export) and France (a declaration to Enedis) have clear routes; at least 10 US states have signed dedicated laws since 2025.
+- Ein Balkonkraftwerk erzeugt eigenen Strom am Balkongeländer, an der Wand oder im Garten, ohne Dacharbeiten; in Deutschland genügt bis 800 W ein Eintrag im Marktstammdatenregister. Diese 33 Anleitungen behandeln Sets, Speicher, Mikrowechselrichter, die Regeln je Land und den Betrieb mit Home Assistan
+- Ein Balkonkraftwerk kommt an Geländer, Wand oder in den Garten, **ohne Dacharbeiten**. In Deutschland genügt ein Eintrag im **Marktstammdatenregister**; ältere Leitungen sollten Sie trotzdem von einer Elektrofachkraft prüfen lassen.
+- Amortisation hängt vom Strompreis ab
+- Komplette Sets mit zwei 500-W-Modulen kosten laut [PC-WELT](https://www.pcwelt.de/article/2812349/balkonkraftwerk-mit-oder-ohne-speicher-realistische-analyse.html) ohne Halterung **etwa 450–600 €**, Aktionsangebote ab rund 290 €. Wie schnell sich das rechnet, hängt von Ihrem Strompreis und Eigenverb
+- Klar geregelt in Deutschland
+- **Deutschland**: bis 800 W Wechselrichterleistung mit einem Eintrag im Marktstammdatenregister (§ 8 EEG, seit dem Solarpaket I). Portugal und Frankreich haben ebenfalls einfache Wege; in den USA haben **mindestens 10 Bundesstaaten** eigene Gesetze unterzeichnet.
+- Panneau solaire de balcon : kits, règles et suivi sans cloud
+- Un panneau solaire de balcon produit votre électricité depuis une rambarde, un mur ou un jardin, sans travaux de toiture, et se déclare à Enedis. Ces 33 guides couvrent l\'achat d\'un kit, les batteries, les règles par pays et le suivi avec Home Assistant sans cloud du fabricant.
+- Un kit se pose sur une rambarde, un mur ou au jardin, **sans travaux de toiture**. En France, il faut le déclarer à Enedis, et la NF C 15-100 révisée pose la question du branchement sur une prise classique : demandez l\'avis d\'un électricien.
+- Une rentabilité à calculer
+- Selon [Selectra](https://selectra.info/energie/solaire/balcon), un kit de 400 W coûte environ **300 à 400 €** et un kit de 800 W environ **600 à 800 €** (prix relevés en ligne au 26 novembre 2025). La durée d\'amortissement dépend du prix de l\'électricité et de votre autoconsommation.
+- **En France**, un kit doit être déclaré à Enedis par la convention d\'autoconsommation sans injection (CACSI), même s\'il n\'injecte rien. L\'Allemagne et le Portugal ont des régimes simplifiés ; aux États-Unis, **au moins 10 États** ont adopté une loi dédiée.
+- ベランダ太陽光：キット、ルール、クラウド不要のセットアップ
+- ベランダ太陽光（プラグイン式、Balkonkraftwerk）は、手すりや壁、庭のパネルで自家発電する仕組みです。この33本のガイドで、キット・蓄電池・マイクロインバーター、日本と各国のルール、Home Assistantによるクラウド不要の監視を解説します。
+- バルコニーソーラーの多くのブランドは自社アプリとクラウドダッシュボードへの依存を前提としています——Hoymiles、Deye、APsystems、EcoFlow、Anker、Zendureの多くの製品は、発電データをメーカーのサーバー経由で送る仕様がデフォルトです。ローカル構成なら同じデータをインバーターやバッテリーから直接読み取り、自分が所有するハードウェア上に保持できるため、メーカーのアプリが提供終了になってもモニタリングは動き続けます。
+- 欧州の多くの国ではコンセントにつなぐだけで使えますが、東京都の調査によれば、日本ではコンセントへの単純な差し込みは認められていません。家庭の配線につなぐ前に、電力会社と電気工事士に相談してください。
+- [Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)は日本の家庭用電気料金を約31円/kWhとし、800Wキットの節約額を年間約12,000円、回収には7年以上と試算しています。電気料金が高い欧州より回収は長くなります。
+- **日本**には専用の法律がありません。ドイツは800Wまで登録のみ、ポルトガルは800Wまで系統へ送電しなければ登録不要、米国では少なくとも10州が専用法を制定しています。
+- 阳台光伏（即插即用光伏，Balkonkraftwerk）可在栏杆、墙面或庭院中自行发电，无需屋顶施工。这33篇指南介绍套件、电池与微型逆变器、各地规定，以及如何用Home Assistant在本地监控、不依赖厂商云端。
+- 大多数阳台光伏品牌都会引导用户使用自家App和云端仪表盘——Hoymiles、Deye、APsystems、EcoFlow、Anker和Zendure通常默认把发电数据经由厂商服务器传输。本地化方案则直接从逆变器或电池读取相同数据，并保存在您自己拥有的硬件上，即使厂商App下线，监控仍能持续运行。
+- 在欧洲多个国家，即插即用套件无需屋顶施工，通常也无需电工。我们未找到中国针对阳台光伏的国家专项规定，接入家庭线路或电网前请先咨询当地电网企业和电工。
+- 一套基础的600–800W套件通常只需几百美元；回本时间取决于当地电价和自用比例。
+- **中国**：2026年5月21日发布了首个阳台光伏团体标准T/GEA 001-2026，属于团体标准，并非国家法规。德国800W以内只需登记，葡萄牙800W以内且不向电网送电可免登记，美国至少有10个州已签署专门法律。
+- Kits solares de balcón: normas y montajes sin nube
+- Un kit solar de balcón genera tu propia electricidad desde una barandilla, una pared o el jardín, sin obras en el tejado. Estas 33 guías cubren kits, baterías y microinversores, la normativa en España y otros países, y la monitorización con Home Assistant sin la nube del fabricante.
+- Se monta en una barandilla, una pared o el jardín, **sin obras en el tejado**. En España la situación de los kits pequeños no está resuelta: consulta a un instalador eléctrico autorizado antes de conectarlo.
+- Amortización según tu tarifa
+- Un kit básico de 600–800 W suele costar unos pocos cientos de euros; la amortización depende del precio de la electricidad y de cuánto autoconsumas. Los precios en tu país pueden variar según impuestos locales.
+- **En España** el autoconsumo se rige por el RD 244/2019, pero las fuentes se contradicen sobre si existe una vía simplificada para kits de balcón. Alemania y Portugal tienen regímenes simplificados, y al menos 10 estados de EE. UU. han aprobado leyes propias.
+- Energia solar de varanda: kits, regras e configurações sem nuvem
+- Um kit solar de varanda gera sua própria energia na grade, na parede ou no jardim, sem obra no telhado. Estes 33 guias cobrem kits, baterias e microinversores, as regras no Brasil e em outros países e o monitoramento com o Home Assistant sem a nuvem do fabricante.
+- Vai na grade, na parede ou no jardim, **sem obra no telhado**. No Brasil não há regra específica para kits de tomada: fale com a distribuidora e com um eletricista antes de ligar.
+- Retorno conforme a tarifa
+- Um kit básico de 600–800 W custa algumas centenas de dólares no exterior; o retorno depende da tarifa de energia e do autoconsumo. Os preços no Brasil podem variar bastante devido a impostos de importação.
+- **No Brasil**, a Lei 14.300/2022 e as regras da ANEEL tratam da micro e minigeração distribuída, mas não há regra específica para kits de tomada. **Portugal** dispensa registro para sistemas de até 800 W sem injeção na rede; nos EUA, pelo menos 10 estados têm leis próprias.
+- الطاقة الشمسية للشرفة: الأطقم والقواعد والإعدادات بلا سحابة
+- يولّد طقم الطاقة الشمسية للشرفة (Balkonkraftwerk) الكهرباء من درابزين أو جدار أو حديقة دون أعمال في السطح. تغطي هذه الأدلة الـ33 الأطقم والبطاريات والمحولات الدقيقة، والقواعد في كل بلد، والمراقبة عبر Home Assistant بدلاً من سحابة الشركة المصنعة.
+- تدفعك معظم علامات الطاقة الشمسية للشرفة نحو تطبيقها ولوحة التحكم السحابية الخاصة بها — فشركات Hoymiles وDeye وAPsystems وEcoFlow وAnker وZendure تُوجّه عادةً بيانات الإنتاج افتراضيًا عبر خادم الشركة المصنعة. أما الإعداد المحلي فيقرأ نفس البيانات مباشرة من العاكس أو البطارية ويحتفظ بها على أجهزة تملك
+- يُركّب الطقم على درابزين أو جدار أو في الحديقة **دون أعمال في السطح**. لا توجد في الإمارات أو السعودية قاعدة خاصة بالأجهزة القابلة للتوصيل، لذا احصل على موافقة شركة الكهرباء قبل ربط أي نظام بالشبكة.
+- يكلف الطقم الأساسي بقدرة 600–800 واط عادةً بضع مئات من الدولارات، وتعتمد مدة استرداد التكلفة على أسعار الكهرباء المحلية ونسبة الاستهلاك الذاتي.
+- **في الإمارات** يلزم الحصول على موافقة شركة الكهرباء قبل ربط أي نظام بالشبكة، **وفي السعودية** تبدأ لائحة الاستهلاك الذاتي من 1 كيلوواط فلا تتناول الأجهزة الأصغر. لدى ألمانيا والبرتغال أنظمة مبسطة، ووقّعت 10 ولايات أمريكية على الأقل قوانين خاصة.
+- 베란다 태양광: 키트, 규정, 클라우드 없는 구성
+- 베란다 태양광(플러그인 태양광, Balkonkraftwerk)은 난간, 벽, 정원에 단 패널로 직접 전기를 만들며 지붕 공사가 필요 없습니다. 이 33개 가이드는 키트, 배터리, 마이크로인버터, 한국과 각국의 규정, Home Assistant로 클라우드 없이 모니터링하는 방법을 다룹니다.
+- 대부분의 발코니 태양광 브랜드는 자사 앱과 클라우드 대시보드 사용을 유도합니다 — Hoymiles, Deye, APsystems, EcoFlow, Anker, Zendure는 대체로 기본적으로 발전 데이터를 제조사 서버를 통해 전송합니다. 로컬 구성은 동일한 데이터를 인버터나 배터리에서 직접 읽어 사용자가 소유한 하드웨어에 보관하므로, 제조사 앱이 사라지더라도 모니터링은 계속 작동합니다.
+- 난간이나 벽, 정원에 달면 되고 **지붕 공사가 필요 없습니다**. 아파트에서는 난간이나 외벽에 돌출되는 설치 전에 관리주체의 동의를 받아야 합니다.
+- 전주시의 2026년 사업 보도에 따르면 500W급 설치비는 100만 원이며, 국비·지방비 80% 지원을 받으면 자부담은 20만 원입니다([더팩트](https://news.tf.co.kr/read/ogmeta/2369755.htm)). 회수 기간은 전기 요금과 자가소비 비율에 따라 달라집니다.
+- **한국**은 베란다 태양광 보급을 추진합니다. 2026년 5월 19일 재생에너지 기본계획은 2035년까지 공동주택 200만 가구를 목표로 합니다. 독일은 800W까지 등록만으로 가능하고, 미국은 최소 10개 주가 전용 법률에 서명했습니다.
+- It depends on the country. Germany needs only a Marktstammdatenregister entry for up to 800 W of inverter output; France requires a declaration to the grid operator Enedis; Portugal exempts systems up to 800 W that feed nothing into the grid; at least 10 US states have signed plug-in solar laws. Jap
+- Typical kits run from a few hundred to around a thousand dollars or euros depending on panel count, inverter brand and whether a battery is included. Published German guides put payback at roughly 3–9 years, depending on local electricity prices, location and how much of the output you self-consume.
+- Check the country-by-country guide in this cluster. In short: simplified routes in Germany and Portugal, a declaration duty in France, an unresolved situation in Spain, state-by-state rules in the US, and no dedicated plug-in rule in Japan, Brazil, the UAE or Saudi Arabia, where you should ask your 
+- Is it safe to plug a balcony solar kit into a normal outlet?
+- Only if your country\'s rules and your wiring allow it. In Germany, DIN VDE V 0126-95 (in force since 1 December 2025) allows a standard Schuko plug for up to 960 Wp of modules; the French government says the revised NF C 15-100 bans connecting a generator to a standard socket; Japan does not allow 
+- In Deutschland nicht, aber eine Registrierung. In anderen Ländern reichen die Anforderungen von einer Erklärung bis zu fehlenden Regeln.
+- **Deutschland**: bis 800 W Wechselrichterleistung und 2.000 Wp Modulleistung genügt ein Eintrag im Marktstammdatenregister innerhalb eines Monats nach Inbetriebnahme; eine gesonderte Meldung beim Netzbetreiber entfällt (§ 8 EEG).
+- **Frankreich**: Erklärung beim Netzbetreiber Enedis. **Portugal**: bis 800 W ohne Einspeisung keine Registrierung.
+- **USA**: mindestens 10 Bundesstaaten mit eigenen Gesetzen. **Japan**: keine eigene Regel; laut einer Untersuchung der Präfekturregierung Tokio ist das Einstecken in eine Haushaltssteckdose nicht erlaubt.
+- **Hinweis**: Die Regeln ändern sich häufig. Das ist eine allgemeine Information, keine Rechtsberatung; fragen Sie im Zweifel Ihren Netzbetreiber.
+- Laut [PC-WELT](https://www.pcwelt.de/article/2812349/balkonkraftwerk-mit-oder-ohne-speicher-realistische-analyse.html) kosten komplette Sets mit zwei 500-W-Modulen ohne Halterung **etwa 450–600 €**, Aktionsangebote gibt es ab rund 290 €; ein Speicher kostet bei zwei Herstellern etwa 800–900 € mehr. 
+- Das hängt vom Land ab. Den vollständigen Länder-Guide gibt es in diesem Cluster.
+- **Einfach geregelt**: Deutschland (Marktstammdatenregister) und Portugal (bis 800 W ohne Einspeisung).
+- **Erklärungspflicht**: Frankreich (Enedis).
+- **Ungeklärt**: Spanien, wo sich die Quellen widersprechen.
+- **Keine eigene Regel**: Japan, Brasilien, VAE, Saudi-Arabien; vor dem Anschluss den Netzbetreiber fragen.
+- **Bundesstaatenweise geregelt**: USA. Allgemeine Information, keine Rechtsberatung.
+- Darf ich mein Balkonkraftwerk mit einem Schuko-Stecker anschließen?
+- In Deutschland ja, mit Grenzen: Die Produktnorm DIN VDE V 0126-95 gilt seit dem 1. Dezember 2025 und lässt den Schuko-Stecker bis 960 Wp Modulleistung zu; für bis zu 2.000 Wp brauchen Sie eine Energiesteckvorrichtung. Nutzen Sie eine eigene Wandsteckdose, nie eine Mehrfachsteckdose oder Kabeltrommel
+- Pas d\'un permis de construire, mais d\'une déclaration. **En France**, tout kit raccordé au logement doit être déclaré à Enedis par la CACSI, même sans injection, et une réponse du Gouvernement publiée le 26 mai 2026 indique que la NF C 15-100 révisée interdit de brancher un producteur sur une pris
+- Selon [Selectra](https://selectra.info/energie/solaire/balcon) (prix relevés en ligne au 26 novembre 2025), comptez environ 300 à 400 € pour un kit de 400 W et 600 à 800 € pour 800 W ; une batterie augmente nettement la facture. Des guides allemands publiés situent l\'amortissement entre 3 et 9 ans 
+- Consultez le guide pays par pays de ce cluster. En résumé : en France, déclaration obligatoire à Enedis et incertitude sur la prise standard ; régimes simplifiés en Allemagne et au Portugal ; situation non tranchée en Espagne ; règles État par État aux États-Unis ; aucune règle dédiée au Japon, au B
+- Acheter un panneau solaire de balcon en ligne : que vérifier avant de commander ?
+- Comparez quatre points avant de passer commande sur un site marchand :
+- **La puissance du micro-onduleur**, pas seulement celle des panneaux : c\'est elle qui plafonne l\'électricité réellement fournie au logement.
+- **La fixation** adaptée à votre rambarde ou à votre mur, et le poids que le balcon peut porter.
+- **Le règlement de copropriété** : une fixation sur la façade ou la rambarde, souvent des parties communes, peut nécessiter un vote en assemblée générale ; si vous êtes locataire, prévenez votre bailleur.
+- **Les démarches** : la déclaration CACSI auprès d\'Enedis, gratuite et en ligne, et l\'avis d\'un électricien sur la prise à utiliser. Information générale, pas un conseil juridique ou électrique.
+- Puis-je brancher un kit solaire de balcon sur une prise classique ?
+- C\'est le point le plus incertain en France. Une réponse du Gouvernement publiée le 26 mai 2026 décrit une interdiction, dans la NF C 15-100 révisée (en vigueur depuis septembre 2025), de raccorder un producteur à une prise standard, sans dérogation annoncée. Demandez l\'avis d\'un électricien et de
+- 通常1〜2枚のパネルと小型マイクロインバーターで構成され、家庭用コンセントや専用コネクタに接続するプラグイン式の太陽光発電システムです。欧州の多くの国では屋根工事なしで自家消費用の電力を発電できますが、日本ではコンセントへの接続は認められていません。
+- 国によって異なります。**日本**には専用の制度がなく、東京都の調査はコンセントへの単純な差し込みを認めていません。REIの分析（Selectra Japanによる要約）では、コンセントへの給電は系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士による工事が必要とされています。海外では、ドイツが800Wまで市場マスターデータ登録簿（MaStR）への登録のみ、フランスが配電会社Enedisへの届出、ポルトガルが800Wまで送電なしなら登録不要で、米国では少なくとも10州に専用法があります。一般的な情報であり、法的助言ではありません。
+- 日本では家庭のコンセントにつなぐキットが認められていないため、欧州型の回収計算はそのまま当てはまりません。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)は電気料金を約31円/kWhとし、800Wキットの節約額を年間約12,000円、回収に7年以上と試算しています。家庭の配線に触れないポータブル電源とソーラーパネルの組み合わせが、より簡単な選択肢です。
+- このクラスター内の国別ガイドをご確認ください。**日本**には専用の法律がなく、コンセント接続は認められていません。ドイツとポルトガルは簡易な制度、フランスは届出制、スペインは未解決、米国は州ごとに異なり、ブラジル・UAE・サウジアラビアには専用のルールがありません。一般的な情報であり、法的助言ではありません。
+- 海外のバルコニーソーラーキットを日本のコンセントに差してもよいですか？
+- おすすめしません。東京都の調査は、コンセントへの単純な差し込みは認められていないとしています。Selectra Japanも、海外のプラグイン式キットを日本の家庭用コンセントにつながないよう勧めています。接続を考える場合は、まず電力会社と電気工事士に相談してください。一般的な情報であり、法的助言や電気工事の助言ではありません。
+- 取决于所在国家或地区。**中国**目前没有针对即插即用阳台光伏的国家专项规定；2026年5月发布的T/GEA 001-2026是团体标准，分布式光伏并网仍需按当地电网企业的流程办理。德国800W以内只需在市场主数据登记册（MaStR）登记；法国须向电网运营商Enedis申报；葡萄牙800W以内且不向电网送电可免登记；美国至少有10个州已立法；日本东京都的调查认为不可直接插入家用插座。以上为一般信息，不构成法律意见。
+- 典型套件价格从几百到约一千美元不等，取决于面板数量、逆变器品牌以及是否含电池。德国已发表的指南估计回本周期约为3到9年，具体取决于当地电价、日照条件及自用比例。
+- 请查阅本专题内的各国指南。简而言之：**中国**尚无国家专项规定，只有团体标准；德国和葡萄牙有简化制度，法国需申报，西班牙情况未定，美国按州而定，日本、巴西、阿联酋和沙特阿拉伯没有专门规定，接入前请先咨询当地电网企业。以上为一般信息，不构成法律意见。
+- 要看所在地的规定和家中线路。德国的DIN VDE V 0126-95自2025年12月1日起允许使用普通Schuko插头，但组件功率上限为960Wp；法国政府表示修订后的NF C 15-100禁止把发电设备接入普通插座；日本也不允许直接插入家用插座。请使用单独的墙上插座，切勿使用排插或延长线，并请电工检查老旧线路。以上为一般信息，不构成法律或电气方面的意见。
+- **En España** no hay una norma específica para kits de balcón: el autoconsumo sin excedentes del RD 244/2019 está exento de permisos de acceso y conexión, pero no está claro que sirva como vía simplificada para estos kits, y las fuentes se contradicen. **En México**, la CFE aplica el mismo proceso d
+- Un kit suele costar desde unos pocos cientos hasta cerca de mil euros según los paneles, el microinversor y si incluye batería. Guías alemanas publicadas sitúan la amortización entre unos 3 y 9 años, según el precio de la electricidad, la ubicación y cuánto autoconsumas. Los precios en tu país puede
+- Consulta la guía país por país de este clúster. En resumen: en España la situación no está resuelta; en México no hay exención para sistemas pequeños; Alemania y Portugal tienen regímenes simplificados, Francia exige una declaración y EE. UU. regula estado por estado; Japón, Brasil, Emiratos Árabes 
+- ¿Puedo enchufar un kit solar de balcón a un enchufe normal?
+- Depende del país y de tu instalación. En Alemania, la norma DIN VDE V 0126-95 permite el enchufe Schuko hasta 960 Wp de módulos desde el 1 de diciembre de 2025; en Francia, el Gobierno describe una prohibición de conectar un generador a una toma estándar; en Japón no se permite conectarlo a un enchu
+- **No Brasil** não há regulamentação específica para kits solares de tomada: a micro e minigeração distribuída segue a Lei 14.300/2022 e o processo da ANEEL com a distribuidora, sem faixa de isenção documentada para kits pequenos. **Em Portugal**, o Decreto-Lei n.º 15/2022, alterado em 2026, dispensa
+- No exterior, kits típicos custam de algumas centenas a cerca de mil dólares, dependendo do número de painéis, da marca do inversor e da bateria. Guias alemães publicados estimam o retorno entre cerca de 3 e 9 anos, conforme a tarifa, o local e o autoconsumo. Os preços no Brasil podem variar bastante
+- Consulte o guia país por país deste cluster. Em resumo: no Brasil, os kits de tomada não são proibidos, mas também não têm regra específica; Portugal e Alemanha têm regimes simplificados, a França exige declaração, a Espanha ainda não definiu, os EUA regulam estado por estado, e Japão, Emirados Árab
+- Posso ligar um kit solar de varanda em uma tomada comum?
+- Só se as regras do país e a instalação permitirem. No Brasil não há norma específica para isso: peça a um eletricista que avalie o circuito e fale com a distribuidora antes de ligar qualquer gerador à rede da casa. Na Alemanha, a norma DIN VDE V 0126-95 aceita o plugue Schuko até 960 Wp de módulos; 
+- يعتمد ذلك على الدولة. **في الإمارات** لا توجد قاعدة خاصة بالأجهزة القابلة للتوصيل، ويلزم الحصول على موافقة شركة الكهرباء قبل ربط أي نظام بالشبكة. **وفي السعودية** تبدأ لائحة الاستهلاك الذاتي من 1 كيلوواط، فلا تتناول الأجهزة الأصغر. أما خارج المنطقة فيكفي في ألمانيا التسجيل في سجل بيانات السوق (MaStR
+- تتراوح تكلفة الأطقم النموذجية بين بضع مئات وحوالي ألف دولار حسب عدد الألواح وماركة العاكس ووجود بطارية. وتقدّر أدلة ألمانية منشورة مدة الاسترداد بنحو 3 إلى 9 سنوات حسب أسعار الكهرباء والموقع ونسبة الاستهلاك الذاتي.
+- راجع الدليل الخاص بكل دولة في هذه المجموعة. باختصار: لا توجد قاعدة خاصة في الإمارات أو السعودية، فاسأل شركة الكهرباء قبل الربط؛ ولدى ألمانيا والبرتغال أنظمة مبسطة، وتشترط فرنسا الإخطار، والوضع في إسبانيا غير محسوم، وتختلف القواعد في الولايات المتحدة من ولاية لأخرى، ولا توجد قاعدة خاصة في اليابان أو 
+- هل يمكن توصيل طقم الطاقة الشمسية للشرفة بمقبس عادي؟
+- يعتمد ذلك على قواعد بلدك وحالة التمديدات. في ألمانيا تسمح المواصفة DIN VDE V 0126-95 منذ 1 ديسمبر 2025 بقابس Schuko العادي حتى 960 واط ذروة من الألواح، وتقول الحكومة الفرنسية إن المواصفة المعدلة NF C 15-100 تمنع توصيل مولد بمقبس عادي، ولا تسمح اليابان بالتوصيل بمقبس منزلي. في دول الخليج اسأل شركة ال
+- **한국**에서는 이를 금지하는 규정을 찾지 못했고, 정부와 지자체가 보조금을 지원합니다. 아파트는 난간·외벽에 돌출되는 설치에 관리주체 동의가 필요하며, 한전 신고나 계량기 교체가 필요한지는 확인하지 못했습니다. 해외에서는 독일이 800W까지 시장 마스터 데이터 등록부(MaStR) 등록만, 프랑스가 Enedis 신고를 요구하고, 미국은 최소 10개 주에 전용 법률이 있으며, 일본은 가정용 콘센트 연결을 허용하지 않습니다. 일반 정보이며 법률 자문이 아닙니다. 설치 전 관리사무소와 지자체에 확인하세요.
+- 전주시의 2026년 사업 보도에 따르면 500W급 설치비는 100만 원이고, 국비·지방비 80% 지원을 받으면 자부담은 20만 원입니다([더팩트](https://news.tf.co.kr/read/ogmeta/2369755.htm)). 지원 조건과 접수 기간은 지자체마다 다르며, 회수 기간은 전기 요금과 자가소비 비율에 따라 달라집니다.
+- 이 클러스터의 국가별 가이드를 확인하세요. 요약하면 **한국**은 정부가 보급을 추진하지만 한전 관련 절차는 확인되지 않았고, 독일과 포르투갈은 간소화된 제도, 프랑스는 신고제, 스페인은 미해결, 미국은 주별로 다르며, 일본·브라질·UAE·사우디아라비아에는 전용 규정이 없습니다. 일반 정보이며 법률 자문이 아닙니다.
+- 발코니 태양광을 일반 콘센트에 꽂아도 되나요?
+- 국가 규정과 집의 배선 상태에 따라 다릅니다. 멀티탭이나 연장선이 아닌 벽 콘센트를 따로 쓰고, 오래된 배선은 전기 기술자에게 점검받으세요. 독일은 DIN VDE V 0126-95에 따라 2025년 12월 1일부터 일반 Schuko 플러그를 모듈 960Wp까지 허용하고, 일본은 가정용 콘센트 연결을 허용하지 않습니다. 일반 정보이며 법률 또는 전기 자문이 아닙니다.

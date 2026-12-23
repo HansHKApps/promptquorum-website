@@ -536,6 +536,7 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_synfu } from './apps/synfu'
 import { app as app_voicely } from './apps/voicely'
 import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
@@ -551,12 +552,16 @@ import { app as app_terax } from './apps/terax'
 import { app as app_wren_ai } from './apps/wren-ai'
 import { app as app_bambooai } from './apps/bambooai'
 import { app as app_aipoch_open_science } from './apps/aipoch-open-science'
+import { app as app_munder_difflin } from './apps/munder-difflin'
 import { app as app_photonix } from './apps/photonix'
 import { app as app_subwave } from './apps/subwave'
 import { app as app_penecho } from './apps/penecho'
 import { app as app_meme_search } from './apps/meme-search'
 import { app as app_lingarr } from './apps/lingarr'
 import { app as app_weknora } from './apps/weknora'
+import { app as app_nocobase } from './apps/nocobase'
+import { app as app_budibase } from './apps/budibase'
+import { app as app_tooljet } from './apps/tooljet'
 import { app as app_kady } from './apps/kady'
 import { app as app_unstract } from './apps/unstract'
 import { app as app_pipeshub } from './apps/pipeshub'
@@ -1106,6 +1111,7 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_synfu,
   app_voicely,
   app_vow_ask_your_files,
   app_indie_ingenuity_compass,
@@ -1121,12 +1127,16 @@ export const localAiApps: ToolRecord[] = [
   app_wren_ai,
   app_bambooai,
   app_aipoch_open_science,
+  app_munder_difflin,
   app_photonix,
   app_subwave,
   app_penecho,
   app_meme_search,
   app_lingarr,
   app_weknora,
+  app_nocobase,
+  app_budibase,
+  app_tooljet,
   app_kady,
   app_unstract,
   app_pipeshub,
