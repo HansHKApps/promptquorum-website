@@ -128389,15 +128389,15 @@
       {
         "field": "title",
         "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More",
-        "new": "Best Cloud GPU Providers 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More"
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More"
       },
       {
         "field": "seoTitle",
         "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore",
-        "new": "Best Cloud GPU Providers 2026: Runpod, Vast.ai, Clore"
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks and Prices"
       }
     ],
-    "reason": "Refresh 2026-12-23: Best-first title/seoTitle, meta description with read-date, prices re-read, new local-market section and cost FAQs (EN)",
+    "reason": "Refresh 2026-12-23: attributed picks title/seoTitle (PromptQuorum's Picks, no unattributed superlative), meta description with read-date, prices re-read, new local-market section and cost FAQs (EN)",
     "queries": [
       "best cloud gpu services",
       "best cloud gpu",
@@ -128423,10 +128423,10 @@
       {
         "field": "seoTitle",
         "old": "클라우드 GPU 제공업체 비교 2026: Runpod·Vast.ai",
-        "new": "GPU 클라우드 추천 2026: Runpod·Vast.ai 가격 비교"
+        "new": "GPU 클라우드 비교 2026: Runpod·Vast.ai 가격"
       }
     ],
-    "reason": "Refresh 2026-12-23: KO seoTitle and meta aligned to query 'GPU 클라우드 추천' / '가격 비교'",
+    "reason": "Refresh 2026-12-23: KO seoTitle and meta aligned to query 'GPU 클라우드 가격 비교'",
     "queries": [
       "gpu 클라우드 추천",
       "gpu 클라우드 가격 비교",
