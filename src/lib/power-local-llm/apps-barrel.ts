@@ -544,6 +544,12 @@ import { app as app_pr_agent } from './apps/pr-agent'
 import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
+import { app as app_snapotter } from './apps/snapotter'
+import { app as app_photonix } from './apps/photonix'
+import { app as app_lingarr } from './apps/lingarr'
+import { app as app_weknora } from './apps/weknora'
+import { app as app_pandawiki } from './apps/pandawiki'
+import { app as app_notediscovery } from './apps/notediscovery'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1078,6 +1084,12 @@ export const localAiApps: ToolRecord[] = [
   app_openqodex,
   app_fabric,
   app_bolt_diy,
+  app_snapotter,
+  app_photonix,
+  app_lingarr,
+  app_weknora,
+  app_pandawiki,
+  app_notediscovery,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

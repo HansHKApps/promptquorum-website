@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 472,
+    "totalCount": 476,
     "capped": true
   },
   "llama.cpp": {
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -2270,7 +2270,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 67,
+    "totalCount": 68,
     "capped": true
   },
   "LibreChat": {
@@ -5688,7 +5688,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 260,
+    "totalCount": 261,
     "capped": true
   },
   "Piper TTS": {
@@ -9435,6 +9435,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pandawiki-review",
+        "title": "PandaWiki Review: Open-Source AI Wiki and Knowledge Base You Host on Linux",
+        "url": "/power-local-llm/pandawiki-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "exo-review",
         "title": "exo Review: Distributed AI Inference Across Multiple Devices",
         "url": "/power-local-llm/exo-review",
@@ -9450,7 +9458,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Onyx": {
@@ -14067,6 +14075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lingarr-review",
+        "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
+        "url": "/power-local-llm/lingarr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
@@ -14082,7 +14098,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Humla": {
@@ -14709,6 +14725,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "weknora-review",
+        "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
+        "url": "/power-local-llm/weknora-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "plano-review",
         "title": "Plano Review: The Envoy-Based AI Proxy for Agentic Apps",
         "url": "/power-local-llm/plano-review",
@@ -14740,7 +14764,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "little-coder": {
@@ -15051,6 +15075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "weknora-review",
+        "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
+        "url": "/power-local-llm/weknora-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "docsgpt-review",
         "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
         "url": "/power-local-llm/docsgpt-review",
@@ -15064,17 +15096,9 @@
         "url": "/local-llms/corporate-rag-local-llms",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-rag-2026",
-        "title": "Local RAG 2026: Build Document Q&A Systems Without Cloud APIs",
-        "url": "/local-llms/local-rag-2026",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Mission Control": {
@@ -15456,7 +15480,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 330,
+    "totalCount": 331,
     "capped": true
   },
   "Qdrant": {
@@ -15542,7 +15566,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "Rapid-MLX": {
@@ -16038,7 +16062,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "web-search-mcp": {
@@ -21057,6 +21081,114 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "SnapOtter": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "snapotter-review",
+        "title": "SnapOtter Review: Self-Hosted File Toolkit with Local AI",
+        "url": "/power-local-llm/snapotter-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Photonix": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "photonix-review",
+        "title": "Photonix Review: Self-Hosted Photo Manager with Local AI",
+        "url": "/power-local-llm/photonix-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Lingarr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "lingarr-review",
+        "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
+        "url": "/power-local-llm/lingarr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "WeKnora": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "weknora-review",
+        "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
+        "url": "/power-local-llm/weknora-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "PandaWiki": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pandawiki-review",
+        "title": "PandaWiki Review: Open-Source AI Wiki and Knowledge Base You Host on Linux",
+        "url": "/power-local-llm/pandawiki-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "NoteDiscovery": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "notediscovery-review",
+        "title": "NoteDiscovery Review: Self-Hosted Markdown Notes with MCP and Ollama",
+        "url": "/power-local-llm/notediscovery-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

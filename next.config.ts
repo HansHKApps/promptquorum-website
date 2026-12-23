@@ -179,6 +179,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/smart-home/local-smart-home-energy-management',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-22): home-as-energy-microgrid-2027 -> home-as-energy-microgrid (all 9 locales).
+      {
+        source: '/smart-home/home-as-energy-microgrid-2027',
+        destination: '/smart-home/home-as-energy-microgrid',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/smart-home/home-as-energy-microgrid-2027',
+        destination: '/:lang/smart-home/home-as-energy-microgrid',
+        permanent: true,
+      },
       // App renamed PocketLLM Lite -> Blorple (2026-12-02): review slug pocketllm-lite-review -> blorple-review (all 9 locales).
       {
         source: '/power-local-llm/pocketllm-lite-review',

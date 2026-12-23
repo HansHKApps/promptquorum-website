@@ -1048,7 +1048,7 @@ path,cluster,role,format,size,warnings,paid_links,notes,overridden
 "/smart-home/geekom-a9-max-local-ai-review","smart-home","affiliate","review","full","article warning; ad banner link notice","false","","false"
 "/smart-home/gmktec-g3-plus-local-ai-review","smart-home","affiliate","review","full","article warning; ad banner link notice","false","","false"
 "/smart-home/history-of-smart-home-technology","smart-home","content","article","full","","false","","false"
-"/smart-home/home-as-energy-microgrid-2027","smart-home","content","article","full","","false","","false"
+"/smart-home/home-as-energy-microgrid","smart-home","content","article","full","","false","","false"
 "/smart-home/home-assistant-energy-dashboard-guide","smart-home","content","guide","full","","false","","false"
 "/smart-home/home-assistant-getting-started","smart-home","content","article","full","","false","","false"
 "/smart-home/home-assistant-ollama-integration","smart-home","content","article","full","","false","","false"
