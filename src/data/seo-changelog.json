@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -138175,6 +138175,315 @@
       "impressions": 24,
       "clicks": 0,
       "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "281ec607-4269-49be-89c5-b142e792c2e0",
+    "slug": "local-llms/gpu-vs-ai-subscription-roi",
+    "date": "2026-12-23T19:16:03.340Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 2 Years",
+        "new": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 3.3 Years"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "A new RTX 5060 Ti 16 GB (about $618) breaks even with ChatGPT Plus ($240/year) in roughly 31-32 months. Break-even tables for Plus and Pro $100.",
+        "new": "A new RTX 5060 Ti 16 GB (about $775) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months. Break-even tables for Plus and a $100 plan."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: punto de equilibrio en 2 años",
+        "new": "GPU vs ChatGPT Plus 2026: equilibrio en unos 3,3 años"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una RTX 5060 Ti de 16 GB (unos $618) iguala a ChatGPT Plus ($240/año) en 31-32 meses. Tablas de punto de equilibrio frente a Plus y Pro $100 en USD.",
+        "new": "Una RTX 5060 Ti de 16 GB (unos $775) iguala a ChatGPT Plus ($240/año) en 39-40 meses. Tablas de equilibrio frente a Plus y a un plan de $100 en USD."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو سنتين",
+        "new": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو 3.3 سنوات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "RTX 5060 Ti بسعة 16 GB (نحو $618) تتعادل مع ChatGPT Plus ($240/year) خلال 31 إلى 32 شهرًا. جداول التعادل مقابل Plus وPro $100 بالدولار.",
+        "new": "RTX 5060 Ti بسعة 16 GB (نحو $775) تتعادل مع ChatGPT Plus ($240/year) خلال 39 إلى 40 شهرًا. جداول التعادل مقابل Plus وخطة $100 بالدولار."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: ponto de equilíbrio em 2 anos",
+        "new": "GPU vs ChatGPT Plus 2026: equilíbrio em cerca de 3,3 anos"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 618) empata com o ChatGPT Plus (US$ 240/ano) em 31 a 32 meses. Tabelas de equilíbrio com Plus e Pro US$ 100.",
+        "new": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 775) empata com o ChatGPT Plus (US$ 240/ano) em 39 a 40 meses. Tabelas de equilíbrio com Plus e plano de US$ 100."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 2 Jahren",
+        "new": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 3,3 Jahren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine neue RTX 5060 Ti 16 GB (rund 618 $) erreicht den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach 31 bis 32 Monaten. Tabellen zu Plus und Pro.",
+        "new": "Eine neue RTX 5060 Ti 16 GB (rund 775 $) hat gegenüber ChatGPT Plus (240 $/Jahr) nach 39 bis 40 Monaten den Break-even. Tabellen zu Plus und 100-$-Tarif."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026 : rentabilisé en 2 ans environ",
+        "new": "GPU vs ChatGPT Plus 2026 : rentabilisé en 3,3 ans environ"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une RTX 5060 Ti 16 Go (environ 618 $) rentabilise ChatGPT Plus (240 $/an) en 31 à 32 mois. Tableaux de seuil de rentabilité face à Plus et Pro 100 $.",
+        "new": "Une RTX 5060 Ti 16 Go (environ 775 $) rentabilise ChatGPT Plus (240 $/an) en 39 à 40 mois. Tableaux de rentabilité face à Plus et à une offre à 100 $."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 2年で回収",
+        "new": "GPU vs ChatGPT Plus 2026:3.3年で回収"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 5060 Ti 16 GB(約$618)はChatGPT Plus($240/年)と約31〜32か月で損益分岐。PlusとPro $100の損益分岐表をUSDで解説します。",
+        "new": "RTX 5060 Ti 16 GB(約$775)はChatGPT Plus($240/年)と約39〜40か月で損益分岐。Plusと$100プランの損益分岐表をUSDで解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026:约2年回本",
+        "new": "GPU vs ChatGPT Plus 2026:约3.3年回本"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "全新RTX 5060 Ti 16 GB(约$618)相对ChatGPT Plus($240/年)约31至32个月回本。附Plus与Pro $100的回本对照表(美元)。",
+        "new": "全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本。附Plus与$100方案的回本对照表(美元)。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 약 2년 만에 손익분기",
+        "new": "GPU vs ChatGPT Plus 2026: 약 3.3년에 손익분기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "새 RTX 5060 Ti 16 GB(약 $618)는 ChatGPT Plus($240/년) 대비 약 31~32개월에 손익분기에 도달합니다. Plus와 Pro $100 비교표(USD).",
+        "new": "새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT 구독료(Plus $240/년) 대비 약 39~40개월에 손익분기에 도달합니다. Plus와 $100 요금제 비교표(USD)."
+      }
+    ],
+    "reason": "Full refresh: current prices, sources, 9-locale titles and metas re-reviewed (no clear query target in GSC)",
+    "queries": [
+      "gpu lease vs buy",
+      "ai storage",
+      "chatgpt 구독료",
+      "gpu plus",
+      "chat gpt gpu"
+    ],
+    "baseline": {
+      "position": 6.17,
+      "impressions": 398,
+      "clicks": 3,
+      "ctr": 0.007537688442211055,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "cc4e0e29-289b-48d9-ab09-d4e632550e94",
+    "slug": "balcony-solar/what-is-balcony-solar",
+    "date": "2026-12-23T19:37:00.674Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar plugs a small panel and micro-inverter into a wall outlet to offset home electricity use — no roof, no electrician, no long-term contract required.",
+        "new": "Balcony solar is a small panel and micro-inverter kit that plugs into a household outlet to offset power use — no roof needed. Safety and legal rules vary."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Energía Solar de Balcón: Cómo Funcionan los Paneles Enchufables",
+        "new": "Energía solar de balcón: cómo funcionan los kits"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La energía solar de balcón conecta un pequeño panel y un microinversor a un enchufe de pared para reducir el consumo eléctrico del hogar — sin tejado, sin electricista, sin contrato a largo plazo.",
+        "new": "La energía solar de balcón es un kit enchufable de panel y microinversor, sin tejado. Normas y requisitos de seguridad varían según el país."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia Solar de Varanda: Como Funcionam os Painéis Plugáveis",
+        "new": "Energia solar de varanda: como funcionam os kits plug-in"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda conecta um pequeno painel e um microinversor a uma tomada de parede para reduzir o consumo de eletricidade da casa — sem telhado, sem eletricista, sem contrato de longo prazo.",
+        "new": "A energia solar de varanda é um kit plug-in com painel e microinversor para o circuito da casa, sem telhado. Regras e segurança variam conforme o país."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة توصل لوحًا صغيرًا وعاكسًا دقيقًا (micro-inverter) بمقبس حائط لتقليل استهلاك الكهرباء في المنزل — دون سطح، ودون كهربائي، ودون عقد طويل الأجل.",
+        "new": "الطاقة الشمسية للشرفة مجموعة صغيرة قابلة للتوصيل من لوح وعاكس دقيق بدارة المنزل — دون سطح. تختلف القواعد ومتطلبات السلامة حسب البلد."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー解説:差し込み式ソーラーパネルの仕組み",
+        "new": "バルコニー発電所とは?差し込み式ソーラーの仕組み"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラーは小型パネルとマイクロインバーターを壁のコンセントに差し込み、家庭の電力使用量を削減します——屋根工事も電気工事士も長期契約も不要です。",
+        "new": "バルコニーソーラー(バルコニー発電所)は、小型パネルとマイクロインバーターを家庭の回路に接続するプラグイン式キットで、屋根は不要です。ルールと安全要件は国により異なります。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏详解:插电式太阳能板的工作原理",
+        "new": "阳台光伏详解:插电式太阳能板的原理、规则与安全要点"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏将小型太阳能板和微型逆变器插入墙壁插座,从而降低家庭用电量——无需屋顶施工、无需电工、无需长期合同。",
+        "new": "阳台光伏是由小型光伏板和微型逆变器组成的插电式套件,通过插头接入家庭回路,无需屋顶。本文说明工作原理、安全检查要点,以及各国规则与费用的来源。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Solaire de Balcon Expliqué : Comment Fonctionnent les Panneaux Enfichables",
+        "new": "Panneau solaire balcon : fonctionnement, règles, coûts"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon branche un petit panneau et un micro-onduleur sur une prise murale pour réduire la consommation électrique du foyer — sans toit, sans électricien, sans contrat de longue durée.",
+        "new": "Le solaire de balcon est un kit enfichable (panneau et micro-onduleur) relié au circuit du logement, sans toit. Règles et sécurité varient selon le pays."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "베란다 태양광은 소형 패널과 마이크로인버터를 벽면 콘센트에 꽂아 가정 전력 사용량을 줄여줍니다 — 지붕 공사도, 전기 기사도, 장기 계약도 필요 없습니다.",
+        "new": "베란다 태양광은 소형 패널과 마이크로인버터를 플러그로 가정 회로에 연결하는 플러그인 키트로, 지붕이 필요 없습니다. 규정과 안전 요건은 나라마다 다릅니다."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk erklärt: Wie Steckersolaranlagen funktionieren",
+        "new": "Balkonkraftwerk erklärt: Steckersolar-Sets und Regeln"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ein Balkonkraftwerk verbindet ein kleines Panel und einen Mikrowechselrichter mit der Steckdose, um den Strombezug aus dem Netz zu senken — kein Dach, kein Elektriker, kein Langzeitvertrag nötig.",
+        "new": "Ein Balkonkraftwerk ist ein Steckersolar-Set aus Panel und Mikrowechselrichter für die Steckdose, ohne Dach. Regeln und Sicherheit variieren je nach Land."
+      }
+    ],
+    "reason": "Refresh: removed unsourced no-electrician and zero-export claims, attributed legal/safety/price reads (23 Dec 2026), added safety section and 10 FAQs; meta: FR/JA title query alignment, meta length budgets",
+    "queries": [
+      "balcony solar",
+      "balcony solar panels",
+      "balcony solar power",
+      "what is balcony solar",
+      "how does balcony solar work"
+    ],
+    "baseline": {
+      "position": 28.76,
+      "impressions": 615,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3a93642d-19fa-4c2d-b66f-990d058e0992",
+    "slug": "power-local-llm/best-affiliate-tools-ai-developers-2026",
+    "date": "2026-12-23T19:25:36.422Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Best Affiliate Tools for AI Developers (2026)",
+        "new": "Best Affiliate Programs for AI Developers (2026 Terms)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Seven affiliate programs for AI developers: NordVPN (up to 100%), Coursera (up to 45%), Runpod (3–5% credits; not re-verified 2026-11-22), DataCamp (25%).",
+        "new": "Affiliate programs for AI developers, terms read on 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon. Rates, windows, limits."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Beste Affiliate-Tools für KI-Entwickler 2026: GPU-Cloud-Anbieter, API-Marktplätze, Hardware. Provisionssätze, Cookie-Laufzeiten und Auszahlungen im Vergleich.",
+        "new": "Affiliate-Programme für KI-Entwickler, Konditionen gelesen am 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Meilleurs outils d\\'affiliation pour développeurs IA 2026 : fournisseurs GPU cloud, places de marché API, matériel. Taux de commission et cookies comparés.",
+        "new": "Programmes d\\'affiliation pour développeurs IA, conditions lues le 2026-12-23 : NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "AIデベロッパー向けアフィリエイトプログラムおすすめ（2026年）",
+        "new": "AIデベロッパー向けアフィリエイトプログラム比較（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AIデベロッパー向け7つのアフィリエイトプログラム：NordVPN（最大100%）、Coursera（最大45%）、Runpod（紹介クレジット3〜5%、2026-11-22時点で再確認なし）、DataCamp（25%）、v0/Vercel（30%継続）、Cursor、Amazonアソシエイト。",
+        "new": "AIデベロッパー向けアフィリエイト、2026-12-23読み取りの条件：NordVPN、Coursera、DataCamp、Runpod、DigitalOcean、Vast.ai、Amazon。料率と条件。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "AI开发者最佳联盟计划推荐（2026）",
+        "new": "AI开发者联盟计划对比：佣金与条款（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AI开发者七大联盟计划：NordVPN（最高100%）、Coursera（最高45%）、Runpod（推荐积分3–5%，2026-11-22未重新核实）、DataCamp（25%）、v0/Vercel（30%循环）、Cursor、亚马逊联盟。",
+        "new": "AI开发者联盟计划，条款读取于2026-12-23：NordVPN、Coursera、DataCamp、Runpod、DigitalOcean、Vast.ai、亚马逊。佣金比例、窗口期与限制。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Mejores programas de afiliados para desarrolladores IA 2026",
+        "new": "Programas de afiliados para desarrolladores de IA 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Siete programas de afiliados para devs de IA: NordVPN (hasta 100%), Coursera (hasta 45%), Runpod (3–5% en créditos; no reverificado 2026-11-22), DataCamp (25%).",
+        "new": "Programas de afiliados para devs de IA, condiciones leídas el 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai y Amazon."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhores programas de afiliados para desenvolvedores IA 2026",
+        "new": "Programas de afiliados para desenvolvedores de IA 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Sete programas de afiliados para devs de IA: NordVPN (até 100%), Coursera (até 45%), Runpod (3–5% em créditos; não reverificado 2026-11-22), DataCamp (25%).",
+        "new": "Programas de afiliados para devs de IA, condições lidas em 2026-12-23: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon. Taxas."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "برامج الشراكة لمطوّري الذكاء الاصطناعي ⁨2026⁩: ⁨7⁩ برامج",
+        "new": "برامج الشراكة لمطوّري الذكاء الاصطناعي ⁨2026⁩"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "برامج شراكة لمطوّري الذكاء الاصطناعي: NordVPN (حتى 100%)، Coursera (حتى 45%)، Runpod (رصيد إحالة 3–5%، دون إعادة تحقق في 2026-11-22)، DataCamp (25%).",
+        "new": "برامج شراكة لمطوّري الذكاء الاصطناعي، شروط قُرئت في 2026-12-23: NordVPN وCoursera وDataCamp وRunpod وDigitalOcean وVast.ai وAmazon."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AI 개발자용 제휴 프로그램 7종: NordVPN (최대 100%), Coursera (최대 45%), Runpod (크레딧 3–5%, 2026-11-22 재확인 안 함), DataCamp (25%), v0/Vercel (30%).",
+        "new": "AI 개발자용 제휴 프로그램, 2026-12-23에 읽은 조건: NordVPN, Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon."
+      }
+    ],
+    "reason": "Refresh: titles/meta aligned to terms read from provider pages on 2026-12-23; budget fixes",
+    "queries": [
+      "affiliate marketing equipment for developers",
+      "datacamp affiliate program",
+      "vast ai affiliate program",
+      "best ai affiliate programs",
+      "nordvpn アフィリエイト"
+    ],
+    "baseline": {
+      "position": 8.03,
+      "impressions": 534,
+      "clicks": 1,
+      "ctr": 0.0018726591760299626,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
