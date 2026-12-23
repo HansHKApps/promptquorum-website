@@ -7,27 +7,30 @@ const OG_SLUG = keyToSlug('prompt-version-control');
 
 export const article: Partial<Record<Language, PEArticle>> = {
   en: {
-    freshness_tier: 'evergreen',
+    freshness_tier: 'semi_annual',
+    last_full_refresh: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Team Operations & Governance',
     designSkin: 'hub',
     heroImage: '/images/prompt-version-control-overview-hero-en.webp',
     title: 'Prompt Version Control: Tracking, Rollback & Team Workflows',
     intro: 'Unversioned prompts fail silently — without a change history, there is no rollback path when a prompt update degrades output quality or breaks downstream parsers. Semantic versioning (MAJOR.MINOR.PATCH), git branch workflows, automated regression tests, and structured changelogs apply the same discipline to prompt management that software teams already use for code.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
-    lastFactChecked: '2026-11-20 — git, semver.org, GitHub Actions, Braintrust, PromptLayer, LangSmith re-checked; model names, statistics and legal absolutes removed',
+    dateModified: '2026-12-23',
+    lastFactChecked: '2026-12-23 — git, semver.org and GitHub Actions read again; Langfuse, LangSmith and MLflow documentation read on 23 December 2026 (PromptQuorum did not test these tools)',
     educationalLevel: 'Advanced',
     audience: 'Developers managing LLM prompts in production, prompt engineers, engineering team leads',
     primaryTerm: 'Prompt Version Control',
     readTime: '10 min read',
     seoTitle: 'Prompt Version Control: Git, Semver & Rollback Guide',
-    metaDescription: 'Unversioned prompts fail silently — no rollback without change history. Apply MAJOR.MINOR.PATCH versioning and git branch workflows to every prompt change.',
+    metaDescription: 'Prompt version control with git and semver: track every change, roll back in one step and see how Langfuse, LangSmith and MLflow handle versions.',
     toc: [
       { label: 'Why Version Control', anchor: 'why-version-control' },
       { label: 'Semantic Versioning for Prompts', anchor: 'semantic-versioning' },
       { label: 'Git Workflow Setup', anchor: 'git-workflow' },
       { label: 'Changelog Requirements', anchor: 'changelog' },
       { label: 'Rollback Strategies', anchor: 'rollback' },
+      { label: 'Git or Prompt Registry', anchor: 'registry-labels' },
       { label: 'Team Collaboration', anchor: 'team-collaboration' },
       { label: 'Automated Testing', anchor: 'automated-testing' },
       { label: 'Common Mistakes', anchor: 'mistakes' },
@@ -39,7 +42,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     leadAnswerBlock: '**Prompt version control tracks every change to an AI prompt using semantic versioning (MAJOR.MINOR.PATCH) and git workflows. It enables instant rollback, team collaboration, and regression detection — the same discipline applied to code, applied to prompts.**',
     quickFacts: [
       'Semantic versioning for prompts: MAJOR bumps on breaking output format changes, MINOR on quality improvements, PATCH on typo/clarification fixes',
-      'A git revert on a prompt takes seconds; re-testing without version history takes hours',
+      'A git revert on a prompt is a single command; without version history, the old text has to be reconstructed by hand',
       'Prompt changelogs require 5 fields: version, date, author, change type (MAJOR/MINOR/PATCH), and expected output delta',
       'Run automated regression tests against ≥10 golden test cases on every prompt PR before manual review',
       'Three branching patterns for prompts: feature/ (new capability), fix/ (regression), experiment/ (A/B test)',
@@ -50,7 +53,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Prompt Version Control: Tracking, Rollback & Team Workflows',
       description: 'Unversioned prompts fail silently — no history means no rollback. Apply MAJOR.MINOR.PATCH versioning, git branch workflows, and automated regression tests to every prompt change.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'en',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -60,8 +63,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       keywords: ['prompt version control', 'prompt versioning workflow', 'git workflow for prompts', 'prompt change management', 'how to version control AI prompts'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -101,7 +105,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Key Takeaways',
         isTldr: true,
         content: [
-          '**TL;DR:** Prompt version control applies semantic versioning (MAJOR.MINOR.PATCH) and git workflows to AI prompts. Every change creates a PR, every PR runs automated regression tests, and every merge is tagged with a version. Rollback is a `git revert` away. Without version control, production quality drops are undetectable and unrecoverable.',
+          '**TL;DR:** Prompt version control applies semantic versioning (MAJOR.MINOR.PATCH) and git workflows to AI prompts. Every change creates a PR, every PR runs automated regression tests, and every merge is tagged with a version. Rollback is a `git revert` away. Without version control, a quality drop is hard to detect and hard to undo.',
         ],
         items: [
           'Apply MAJOR.MINOR.PATCH to prompts: MAJOR for breaking output format changes, MINOR for quality improvements, PATCH for typo/wording fixes',
@@ -110,7 +114,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'A prompt changelog requires 5 fields: version, date, author, change type, and expected output delta',
           'Roll back using `git revert` (standard), feature flags (zero downtime), or env variable override (hotfix)',
           'Assign one prompt owner per feature area to prevent merge conflicts and unclear accountability',
-          'A golden test set of 10–20 representative inputs is the minimum for any production prompt',
+          'A golden test set of 10–20 representative inputs is a common starting point for a production prompt',
         ],
       },
 
@@ -229,7 +233,27 @@ jobs:
           { 'Rollback Method': 'Environment variable override', 'Speed': 'Seconds — no code deploy', 'Risk': 'Medium — bypasses normal review workflow', 'When to Use': 'Emergency hotfix only; follow up with a proper `git revert` PR immediately after' },
         ],
         callouts: [
-          { type: 'Warning', label: 'Test before rollback', text: 'Never rollback without running regression tests first — you may reintroduce a previously fixed bug. The bug the rolled-back version fixed could be worse than the regression you are escaping.' },
+          { type: 'Warning', label: 'Test before rollback', text: 'Run regression tests before you roll back — you may reintroduce a previously fixed bug. The bug the rolled-back version fixed could be worse than the regression you are escaping.' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'When Git Is Enough and When a Prompt Registry Helps',
+        content: [
+          '**Git covers history, review and rollback for prompts stored as files; a prompt registry adds named versions, environment labels and lookup at runtime.** In the documentation read on 23 December 2026, the pattern is the same across tools: every saved version stays unchanged, and a movable label, tag or alias such as `production` points at one version. A rollback then means moving the label back, not redeploying the application.',
+          'According to each vendor\'s own documentation (read on 23 December 2026), Langfuse assigns labels to prompt versions, LangSmith assigns commit tags and keeps a rollback history for its Staging and Production environments, and the MLflow Prompt Registry points aliases at immutable versions. PromptQuorum did not test these products; features, plans and limits can differ from the documentation, so check the vendor pages listed under Sources.',
+          'Version more than the text. A prompt version is only reproducible together with the model identifier, sampling parameters, tool definitions and template variables it ran with, because a change to any of them can shift behavior while the prompt text stays the same. Log the prompt version with every request, so a production error can be traced back to the version that served it.',
+        ],
+        items: [
+          'Git alone is often enough when one team owns the prompts, prompts ship together with the application, and a rollback through a normal deploy is acceptable.',
+          'A registry or label system helps when prompts change faster than the application releases, non-engineers edit prompts, or production has to move back to an older version without a deploy.',
+          'Treat saving and releasing as two steps: save a version for review and tests, then release it by moving the label after the tests pass.',
+          'In tests, pin an exact version instead of a moving alias; the MLflow documentation (read on 23 December 2026) describes a reserved alias that points to the newest version and moves with every new one.',
+          'Decide the rollback trigger and the version you would move back to before you release, for example a failed golden-set check or a rise in format errors.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'Log the version', text: 'Without the prompt version in each request log, a registry shows which versions existed but not which one produced a given answer.' },
         ],
       },
 
@@ -253,7 +277,7 @@ jobs:
           'The four test types: (1) Format validation — assert the output matches the expected schema (JSON structure, required fields, data types). Runs in milliseconds and catches the most common breaking changes. (2) Golden set comparison — compare output against manually verified correct answers on 10–20 representative inputs. LLM-as-judge or string similarity metrics score the comparison. (3) Hallucination flag — detect factual claims in the output not grounded in the provided context. Flag any response that asserts facts not present in the input. (4) Latency check — assert that median response time stays within an acceptable range (e.g., p95 ≤ 3s). Catches prompts that cause excessive model computation.',
         ],
         callouts: [
-          { type: 'Key Point', label: 'Minimum test set', text: 'A golden test set of 10–20 representative inputs is the minimum for any production prompt. Cover: happy path, edge cases (empty/very long input), adversarial inputs, and known failure modes.' },
+          { type: 'Key Point', label: 'Starting test set', text: 'A golden test set of 10–20 representative inputs is a practical starting point for a production prompt (a PromptQuorum rule of thumb, not a standard). Cover: happy path, edge cases (empty/very long input), adversarial inputs, and known failure modes.' },
         ],
       },
 
@@ -314,26 +338,20 @@ jobs:
             q: 'How is prompt versioning different from model versioning?',
             a: 'Prompt versioning tracks changes to the text instructions you send to a model. Model versioning tracks which AI model and release your application calls. Both require separate version control. When you change the target model, treat it as a MAJOR prompt version bump even if the prompt text is identical — different models respond differently to the same prompt.',
           },
-          {
-            q: 'What is a good minimum test suite size for a production prompt?',
-            a: '10–20 golden test cases is the minimum. Cover: happy path, edge cases (empty input, very long input), adversarial inputs (attempts to override instructions), and known failure modes. Under 10 cases misses too many edge cases; over 50 cases is expensive to maintain without proportional benefit.',
-          },
+          { q: 'What is a good minimum test suite size for a production prompt?', a: 'A golden set of 10–20 test cases is a common starting point; PromptQuorum uses it as a rule of thumb, and no standard fixes a number. Cover: happy path, edge cases (empty input, very long input), adversarial inputs (attempts to override instructions), and known failure modes. Very small sets miss edge cases and very large sets are costly to maintain, so grow the set when a real failure shows a gap.' },
           {
             q: 'How do I handle versioning when the same prompt is used across different models?',
             a: 'Maintain a separate version history per prompt+model combination. Use a metadata header in your prompt file: `# version: X.Y.Z | model: model-a`. When deploying to a new model, create a new variant file rather than overwriting the existing one. Run your full golden test suite against every model variant before promoting.',
           },
           {
             q: 'Should every wording change bump the version?',
-            a: 'Yes — every change bumps the version at some level. Typo fixes: PATCH. Quality improvements without format changes: MINOR. Format/structure changes that break downstream parsers: MAJOR. Never skip the version bump — even small wording changes can affect model behavior unexpectedly, and an unversioned change cannot be rolled back.',
+            a: 'Yes — every change bumps the version at some level. Typo fixes: PATCH. Quality improvements without format changes: MINOR. Format/structure changes that break downstream parsers: MAJOR. Never skip the version bump — even small wording changes can affect model behavior unexpectedly, and an unversioned change is hard to roll back.',
           },
-          {
-            q: 'What tools support prompt version control natively?',
-            a: 'Braintrust and PromptLayer provide native prompt versioning with UI dashboards for comparing versions, running evaluations, and viewing diff history. LangSmith has prompt version tracking in its hub. [PromptQuorum](/how-it-works) adds multi-model validation — run a versioned prompt across 25+ providers to confirm it works consistently before deployment. For simpler setups, plain git with a /prompts/ directory works well — prompts are text files, and git handles diff, history, and rollback natively.',
-          },
-          {
-            q: 'How do I roll back a prompt if I don\'t use git?',
-            a: 'If you use a prompt management platform (Braintrust, PromptLayer), use the built-in version history to revert to the previous approved version. If you store prompts in environment variables, keep a backup before every change and restore via your deployment pipeline. Going forward, add at minimum a CHANGELOG.md file — even without git, this gives you a rollback reference.',
-          },
+          { q: 'What tools support prompt version control natively?', a: 'Besides plain git, the documentation (read on 23 December 2026) describes native prompt versioning in Langfuse, LangSmith and the MLflow Prompt Registry (see the question above and the Sources section). PromptQuorum did not test them. [PromptQuorum](/how-it-works) can send the same versioned prompt to several models at once, so you can compare outputs before deployment. For simpler setups, plain git with a /prompts/ directory covers diff, history and rollback.' },
+          { q: 'How do I roll back a prompt if I don\'t use git?', a: 'If you use a prompt management tool such as Langfuse, LangSmith or the MLflow Prompt Registry, the documentation (read on 23 December 2026) describes moving a label, environment or alias back to the previous version; PromptQuorum did not test these tools. If you store prompts in environment variables, keep a backup before every change and restore via your deployment pipeline. Going forward, add at minimum a CHANGELOG.md file — even without git, this gives you a rollback reference.' },
+          { q: 'Which tools support prompt rollback and history tracking?', a: 'Plain git supports both for prompts stored as files: `git log` shows the history and `git revert` undoes a change. Among dedicated tools, the documentation (read on 23 December 2026) describes Langfuse (versions plus labels such as `production`, so a rollback moves the label), LangSmith (commit tags and Staging and Production environments with a rollback history) and the MLflow Prompt Registry (immutable versions and aliases). PromptQuorum did not test these products, so check each vendor\'s current documentation and plan limits.' },
+          { q: 'How do I trace errors from production back to specific prompt versions?', a: 'Attach the prompt version identifier, the model identifier and the key parameters to every request as metadata in your logs or traces. When an error appears, filter by that version to see whether it started with a specific release. Without this record, version history shows what existed but not what served a given request. Check your privacy rules before logging inputs and outputs, since they can contain personal data.' },
+          { q: 'How do I version and roll back prompts across environments?', a: 'Keep each change as its own unchanged version and use labels or tags such as `staging` and `production` to state which version each environment runs. Promote a version by moving the label after the tests pass; a rollback moves the label back to the previous version. With git only, use tags and `git revert`, then redeploy. In tests, pin an exact version so the test does not change when a new version is registered.' },
         ],
       },
 
@@ -355,7 +373,9 @@ jobs:
         items: [
           '[Semantic Versioning Specification ([semver.org](https://semver.org))](https://semver.org/) — Canonical MAJOR.MINOR.PATCH specification, directly applicable to prompt versioning',
           '[Git Documentation: git revert](https://git-scm.com/docs/git-revert) — Official reference for the primary rollback mechanism used in prompt version control workflows',
-          '[Braintrust: Prompt Evaluation and Versioning Guide](https://www.braintrust.dev/docs/guides/evals) — Technical guide to prompt versioning, automated testing, and CI/CD integration using dedicated tooling',
+          '[Langfuse Documentation: Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — Vendor documentation on prompt versions and labels, read on 23 December 2026',
+          '[LangSmith Documentation: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — Vendor documentation on commit tags, environments and rollback history, read on 23 December 2026',
+          '[MLflow Documentation: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — Vendor documentation on immutable prompt versions and aliases, read on 23 December 2026',
         ],
       },
     },
@@ -363,13 +383,13 @@ jobs:
 
   de: {
     freshness_tier: 'evergreen',
-    theme: 'Team-Betrieb & Governance',
+    theme: 'Team Operations & Governance',
     designSkin: 'hub',
     heroImage: '/images/prompt-version-control-overview-hero-de.webp',
     title: 'Prompt-Versionskontrolle: Tracking, Rollback & Team-Workflows',
     intro: 'Unversionierte Prompts schlagen lautlos fehl — ohne Änderungshistorie gibt es keinen Rollback-Pfad, wenn ein Prompt-Update die Ausgabequalität verschlechtert oder nachgelagerte Parser beschädigt. Semantisches Versioning (MAJOR.MINOR.PATCH), Git-Branch-Workflows, automatisierte Regressionstests und strukturierte Changelogs wenden dieselbe Disziplin auf das Prompt-Management an, die Software-Teams bereits für Code einsetzen.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: 'Entwickler, die LLM-Prompts in der Produktion verwalten, Prompt-Engineers, Engineering-Team-Leads',
     primaryTerm: 'Prompt-Versionskontrolle',
@@ -379,7 +399,7 @@ jobs:
     leadAnswerBlock: '**Prompt-Versionskontrolle erfasst jede Änderung an einem KI-Prompt mithilfe von semantischem Versioning (MAJOR.MINOR.PATCH) und Git-Workflows. Sie ermöglicht sofortigen Rollback, Team-Zusammenarbeit und Regressionserkennung — dieselbe Disziplin, die für Code gilt, auf Prompts angewendet.**',
     quickFacts: [
       'Semantisches Versioning für Prompts: MAJOR bei brechenden Ausgabeformat-Änderungen, MINOR bei Qualitätsverbesserungen, PATCH bei Tippfehler-/Klärungskorrekturen',
-      'Ein `git revert` eines Prompts dauert Sekunden; erneutes Testen ohne Versionshistorie kostet Stunden',
+      'Ein `git revert` eines Prompts ist ein einzelner Befehl; ohne Versionshistorie muss der alte Text von Hand rekonstruiert werden',
       'Prompt-Changelogs erfordern 5 Felder: Version, Datum, Autor, Änderungstyp (MAJOR/MINOR/PATCH) und erwartetes Ausgabedelta',
       'Automatisierte Regressionstests gegen ≥10 goldene Testfälle für jeden Prompt-PR durchführen, bevor eine manuelle Prüfung erfolgt',
       'Drei Branching-Muster für Prompts: feature/ (neue Funktion), fix/ (Regression), experiment/ (A/B-Test)',
@@ -390,6 +410,7 @@ jobs:
       { label: 'Git-Workflow einrichten', anchor: 'git-workflow' },
       { label: 'Anforderungen an den Changelog', anchor: 'changelog' },
       { label: 'Rollback-Strategien', anchor: 'rollback' },
+      { label: 'Git oder Prompt-Registry', anchor: 'registry-labels' },
       { label: 'Team-Zusammenarbeit', anchor: 'team-collaboration' },
       { label: 'Automatisierte Tests', anchor: 'automated-testing' },
       { label: 'Häufige Fehler', anchor: 'mistakes' },
@@ -404,7 +425,7 @@ jobs:
       headline: 'Prompt-Versionskontrolle: Tracking, Rollback & Team-Workflows',
       description: 'Unversionierte Prompts schlagen lautlos fehl. MAJOR.MINOR.PATCH-Versioning und Git-Workflows auf jeden Prompt-Change anwenden – Rollback in Sekunden.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'de',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -414,8 +435,9 @@ jobs:
       keywords: ['Prompt-Versionskontrolle', 'Prompt-Versioning', 'Git-Workflow für Prompts', 'Prompt-Änderungsmanagement', 'KI-Prompts versionieren'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -453,7 +475,7 @@ jobs:
         title: 'Zusammenfassung',
         isTldr: true,
         content: [
-          '**Zusammenfassung:** Prompt-Versionskontrolle wendet semantisches Versioning (MAJOR.MINOR.PATCH) und Git-Workflows auf KI-Prompts an. Jede Änderung erstellt einen PR, jeder PR führt automatisierte Regressionstests aus, und jeder Merge wird mit einer Version getaggt. Der Rollback ist ein `git revert`. Ohne Versionskontrolle sind Qualitätseinbrüche in der Produktion weder erkennbar noch behebbar.',
+          '**Zusammenfassung:** Prompt-Versionskontrolle wendet semantisches Versioning (MAJOR.MINOR.PATCH) und Git-Workflows auf KI-Prompts an. Jede Änderung erstellt einen PR, jeder PR führt automatisierte Regressionstests aus, und jeder Merge wird mit einer Version getaggt. Der Rollback ist ein `git revert`. Ohne Versionskontrolle sind Qualitätseinbrüche schwer zu erkennen und schwer rückgängig zu machen.',
         ],
         items: [
           'MAJOR.MINOR.PATCH auf Prompts anwenden: MAJOR bei brechenden Ausgabeformat-Änderungen, MINOR bei Qualitätsverbesserungen, PATCH bei Tippfehler-/Wortlautkorrekturen',
@@ -462,7 +484,7 @@ jobs:
           'Ein Prompt-Changelog erfordert 5 Felder: Version, Datum, Autor, Änderungstyp und erwartetes Ausgabedelta',
           'Rollback über `git revert` (Standard), Feature Flags (Zero-Downtime) oder Umgebungsvariablen-Override (Hotfix)',
           'Einen Prompt-Eigentümer pro Funktionsbereich benennen, um Merge-Konflikte und unklare Verantwortlichkeiten zu verhindern',
-          'Ein goldenes Testset mit 10–20 repräsentativen Eingaben ist das Minimum für jeden Produktions-Prompt',
+          'Ein goldenes Testset mit 10–20 repräsentativen Eingaben ist ein üblicher Startpunkt für jeden Produktions-Prompt',
         ],
       },
 
@@ -578,7 +600,27 @@ jobs:
           { 'Rollback-Methode': 'Umgebungsvariablen-Override', 'Geschwindigkeit': 'Sekunden — kein Code-Deploy', 'Risiko': 'Mittel — umgeht den normalen Review-Workflow', 'Verwendung': 'Nur für Notfall-Hotfixes; sofort anschließend einen ordentlichen `git revert`-PR erstellen' },
         ],
         callouts: [
-          { type: 'Warning', label: 'Vor dem Rollback testen', text: 'Führen Sie niemals einen Rollback durch, ohne vorher Regressionstests auszuführen — Sie könnten einen zuvor behobenen Bug erneut einführen. Der Bug, den die zurückgerollte Version behoben hatte, könnte schlimmer sein als die Regression, der Sie entkommen.' },
+          { type: 'Warning', label: 'Vor dem Rollback testen', text: 'Führen Sie Regressionstests aus, bevor Sie zurückrollen — Sie könnten einen zuvor behobenen Bug erneut einführen. Der Bug, den die zurückgerollte Version behoben hatte, könnte schlimmer sein als die Regression, der Sie entkommen.' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Wann Git genügt und wann eine Prompt-Registry hilft',
+        content: [
+          '**Git deckt Verlauf, Review und Rollback für Prompts ab, die als Dateien vorliegen; eine Prompt-Registry ergänzt benannte Versionen, Umgebungs-Labels und den Abruf zur Laufzeit.** In den Dokumentationen (gelesen am 23. Dezember 2026) ist das Muster bei den Tools gleich: Jede gespeicherte Version bleibt unverändert, und ein verschiebbares Label, Tag oder ein Alias wie `production` zeigt auf genau eine Version. Ein Rollback bedeutet dann, das Label zurückzusetzen, statt die Anwendung neu auszurollen.',
+          'Laut der eigenen Dokumentation der Hersteller (gelesen am 23. Dezember 2026) vergibt Langfuse Labels an Prompt-Versionen, LangSmith vergibt Commit-Tags und führt für seine Umgebungen Staging und Production einen Rollback-Verlauf, und die MLflow Prompt Registry lässt Aliase auf unveränderliche Versionen zeigen. PromptQuorum hat diese Produkte nicht getestet; Funktionen, Tarife und Grenzen können von der Dokumentation abweichen. Prüfen Sie die Herstellerseiten im Abschnitt Quellen.',
+          'Versionieren Sie mehr als den Text. Eine Prompt-Version ist nur zusammen mit Modellkennung, Sampling-Parametern, Tool-Definitionen und Template-Variablen reproduzierbar, mit denen sie lief, denn die Änderung jedes dieser Punkte kann das Verhalten verschieben, obwohl der Prompt-Text gleich bleibt. Protokollieren Sie die Prompt-Version bei jeder Anfrage, damit sich ein Produktionsfehler auf die Version zurückführen lässt, die ihn ausgeliefert hat.',
+        ],
+        items: [
+          'Git allein reicht oft, wenn ein Team die Prompts besitzt, die Prompts zusammen mit der Anwendung ausgeliefert werden und ein Rollback über ein normales Deployment akzeptabel ist.',
+          'Eine Registry oder ein Label-System hilft, wenn sich Prompts schneller ändern als die Anwendung veröffentlicht wird, Nicht-Entwickler Prompts bearbeiten oder die Produktion ohne Deployment auf eine ältere Version zurückgesetzt werden muss.',
+          'Trennen Sie Speichern und Veröffentlichen: Speichern Sie eine Version für Review und Tests und veröffentlichen Sie sie, indem Sie das Label nach bestandenen Tests verschieben.',
+          'Fixieren Sie in Tests eine exakte Version statt eines beweglichen Alias; die MLflow-Dokumentation (gelesen am 23. Dezember 2026) beschreibt einen reservierten Alias, der auf die neueste Version zeigt und sich mit jeder neuen Version verschiebt.',
+          'Legen Sie vor dem Release fest, bei welchem Auslöser Sie zurückrollen und auf welche Version, zum Beispiel bei einem fehlgeschlagenen Golden-Set-Test oder mehr Formatfehlern.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'Version protokollieren', text: 'Ohne die Prompt-Version im Log jeder Anfrage zeigt eine Registry, welche Versionen es gab, aber nicht, welche eine bestimmte Antwort erzeugt hat.' },
         ],
       },
 
@@ -602,7 +644,7 @@ jobs:
           'Die vier Testtypen: (1) Formatvalidierung — prüft, ob die Ausgabe dem erwarteten Schema entspricht (JSON-Struktur, Pflichtfelder, Datentypen). Läuft in Millisekunden und erkennt die häufigsten brechenden Änderungen. (2) Goldener-Satz-Vergleich — vergleicht Ausgabe mit manuell verifizierten korrekten Antworten für 10–20 repräsentative Eingaben. LLM-als-Richter oder Zeichenkettenähnlichkeitsmetriken bewerten den Vergleich. (3) Halluzinations-Flag — erkennt sachliche Behauptungen in der Ausgabe, die nicht im bereitgestellten Kontext verankert sind. Markiert jede Antwort, die Fakten behauptet, die nicht in der Eingabe vorhanden sind. (4) Latenzprüfung — prüft, ob die mediane Antwortzeit in einem akzeptablen Bereich bleibt (z. B. p95 ≤ 3 s). Erkennt Prompts, die übermäßige Modellberechnungen verursachen.',
         ],
         callouts: [
-          { type: 'Key Point', label: 'Minimales Testset', text: 'Ein goldenes Testset mit 10–20 repräsentativen Eingaben ist das Minimum für jeden Produktions-Prompt. Abdecken: Happy Path, Randfälle (leere/sehr lange Eingabe), adversarielle Eingaben und bekannte Fehlermuster.' },
+          { type: 'Key Point', label: 'Start-Testset', text: 'Ein goldenes Testset mit 10–20 repräsentativen Eingaben ist ein praktischer Startpunkt für jeden Produktions-Prompt (Faustregel von PromptQuorum, keine Norm). Abdecken: Happy Path, Randfälle (leere/sehr lange Eingabe), adversarielle Eingaben und bekannte Fehlermuster.' },
         ],
       },
 
@@ -655,11 +697,14 @@ jobs:
           { q: 'Was ist Prompt-Versionskontrolle?', a: 'Prompt-Versionskontrolle ist ein System, das jede Änderung an einem KI-Prompt verfolgt, einen Rollback auf jede frühere Version ermöglicht und Autor sowie Grund jeder Änderung festhält. Es wendet semantisches Versioning (MAJOR.MINOR.PATCH) auf Prompts an: MAJOR für brechende Ausgabeformat-Änderungen, MINOR für Qualitätsverbesserungen, PATCH für Tippfehler-/Wortlautkorrekturen. Prompts werden als Textdateien in Git gespeichert, Änderungen durchlaufen PR-Reviews, und Releases werden getaggt.' },
           { q: 'Benötige ich ein separates Git-Repository für Prompts oder kann ich mein bestehendes App-Repo nutzen?', a: 'Für Teams unter 5 Entwicklern oder weniger als 20 Prompts: Verwenden Sie ein /prompts/-Verzeichnis im bestehenden App-Repo. Für größere Teams oder wenn Prompts über mehrere Dienste geteilt werden: Ein dediziertes Prompt-Repo bietet sauberere Eigentümerschaft, unabhängige Versionierung und Zugriffssteuerung. Nutzen Sie das App-Repo, wenn Prompts eng mit der App-Logik gekoppelt sind; ein separates Repo, wenn Prompts mehreren Diensten oder Teams dienen.' },
           { q: 'Wie unterscheidet sich Prompt-Versionierung von Modell-Versionierung?', a: 'Prompt-Versionierung verfolgt Änderungen an den Textinstruktionen, die Sie an ein Modell senden. Modell-Versionierung verfolgt, welches KI-Modell in welcher Version Ihre Anwendung aufruft. Beide erfordern separate Versionskontrolle. Wenn Sie das Zielmodell wechseln, behandeln Sie es als MAJOR-Prompt-Versions-Bump, auch wenn der Prompt-Text identisch ist — verschiedene Modelle antworten unterschiedlich auf denselben Prompt.' },
-          { q: 'Wie groß sollte ein Testset für einen Produktions-Prompt mindestens sein?', a: '10–20 goldene Testfälle sind das Minimum. Abdecken: Happy Path, Randfälle (leere Eingabe, sehr lange Eingabe), adversarielle Eingaben (Versuche, Instruktionen zu überschreiben) und bekannte Fehlermuster. Unter 10 Fällen werden zu viele Randfälle übersehen; über 50 Fälle sind kostspielig zu pflegen ohne proportionalen Nutzen.' },
+          { q: 'Wie groß sollte ein Testset für einen Produktions-Prompt mindestens sein?', a: '10–20 goldene Testfälle sind ein üblicher Startpunkt; PromptQuorum nutzt das als Faustregel, eine Norm legt keine Zahl fest. Abdecken: Happy Path, Randfälle (leere Eingabe, sehr lange Eingabe), adversarielle Eingaben (Versuche, Instruktionen zu überschreiben) und bekannte Fehlermuster. Sehr kleine Sets übersehen Randfälle, sehr große kosten viel Pflegeaufwand; erweitern Sie das Set, wenn ein echter Fehler eine Lücke zeigt.' },
           { q: 'Wie gehe ich mit Versionierung um, wenn derselbe Prompt über verschiedene Modelle verwendet wird?', a: 'Pflegen Sie eine separate Versionshistorie pro Prompt+Modell-Kombination. Verwenden Sie einen Metadaten-Header: `# version: X.Y.Z | model: model-a`. Beim Deployen auf ein neues Modell erstellen Sie eine neue Variantendatei statt die bestehende zu überschreiben. Führen Sie Ihre vollständige goldene Test-Suite gegen jede Modellvariante aus, bevor Sie sie in die Produktion überführen.' },
-          { q: 'Muss jede Formulierungsänderung die Version inkrementieren?', a: 'Ja — jede Änderung inkrementiert die Version auf irgendeiner Ebene. Tippfehler-Korrekturen: PATCH. Qualitätsverbesserungen ohne Formatänderungen: MINOR. Format-/Strukturänderungen, die nachgelagerte Parser brechen: MAJOR. Den Versions-Bump niemals überspringen — selbst kleine Formulierungsänderungen können das Modellverhalten unerwartet beeinflussen, und eine unveersionierte Änderung kann nicht zurückgerollt werden.' },
-          { q: 'Welche Tools unterstützen Prompt-Versionskontrolle nativ?', a: 'Braintrust und PromptLayer bieten native Prompt-Versionierung mit UI-Dashboards zum Vergleich von Versionen, zur Ausführung von Evaluierungen und zur Anzeige der Diff-Historie. LangSmith verfügt über integrierte Prompt-Versionsverfolgung in seinem Hub. Für einfachere Setups funktioniert reines Git mit einem /prompts/-Verzeichnis gut — Prompts sind Textdateien, und Git handhabt Diff, Historie und Rollback nativ.' },
-          { q: 'Wie rolle ich einen Prompt zurück, wenn ich Git nicht nutze?', a: 'Wenn Sie eine Prompt-Management-Plattform (Braintrust, PromptLayer) verwenden, nutzen Sie die eingebaute Versionshistorie, um auf die vorherige genehmigte Version zurückzusetzen. Wenn Sie Prompts in Umgebungsvariablen speichern, erstellen Sie vor jeder Änderung ein Backup und stellen Sie es über Ihre Deployment-Pipeline wieder her. Für die Zukunft: Fügen Sie mindestens eine CHANGELOG.md-Datei hinzu — auch ohne Git gibt Ihnen das eine Rollback-Referenz.' },
+          { q: 'Muss jede Formulierungsänderung die Version inkrementieren?', a: 'Ja — jede Änderung inkrementiert die Version auf irgendeiner Ebene. Tippfehler-Korrekturen: PATCH. Qualitätsverbesserungen ohne Formatänderungen: MINOR. Format-/Strukturänderungen, die nachgelagerte Parser brechen: MAJOR. Den Versions-Bump niemals überspringen — selbst kleine Formulierungsänderungen können das Modellverhalten unerwartet beeinflussen, und eine unversionierte Änderung lässt sich schwer zurückrollen.' },
+          { q: 'Welche Tools unterstützen Prompt-Versionskontrolle nativ?', a: 'Neben reinem Git beschreibt die Dokumentation (gelesen am 23. Dezember 2026) native Prompt-Versionierung in Langfuse, LangSmith und der MLflow Prompt Registry (siehe die Frage oben und den Abschnitt Quellen). PromptQuorum hat sie nicht getestet. [PromptQuorum](/de/how-it-works) kann denselben versionierten Prompt gleichzeitig an mehrere Modelle senden, sodass Sie die Ausgaben vor dem Deployment vergleichen können. Für einfachere Setups deckt reines Git mit einem /prompts/-Verzeichnis Diff, Historie und Rollback ab.' },
+          { q: 'Wie rolle ich einen Prompt zurück, wenn ich Git nicht nutze?', a: 'Wenn Sie ein Prompt-Management-Tool wie Langfuse, LangSmith oder die MLflow Prompt Registry nutzen, beschreibt die Dokumentation (gelesen am 23. Dezember 2026), ein Label, eine Umgebung oder einen Alias auf die vorherige Version zurückzusetzen; PromptQuorum hat diese Tools nicht getestet. Liegen Ihre Prompts in Umgebungsvariablen, sichern Sie vor jeder Änderung den Stand und stellen ihn über Ihre Deployment-Pipeline wieder her. Legen Sie künftig mindestens eine CHANGELOG.md an — auch ohne Git ergibt das einen Rollback-Bezugspunkt.' },
+          { q: 'Welche Tools unterstützen Prompt-Rollback und Versionsverlauf?', a: 'Reines Git unterstützt beides für Prompts, die als Dateien vorliegen: `git log` zeigt den Verlauf, `git revert` macht eine Änderung rückgängig. Bei spezialisierten Tools beschreibt die Dokumentation (gelesen am 23. Dezember 2026) Langfuse (Versionen und Labels wie `production`, ein Rollback verschiebt das Label), LangSmith (Commit-Tags sowie Staging- und Production-Umgebungen mit Rollback-Verlauf) und die MLflow Prompt Registry (unveränderliche Versionen und Aliase). PromptQuorum hat diese Produkte nicht getestet; prüfen Sie die aktuelle Dokumentation und die Tarifgrenzen des jeweiligen Herstellers.' },
+          { q: 'Wie verfolge ich einen Produktionsfehler zu einer Prompt-Version zurück?', a: 'Hängen Sie Prompt-Versionskennung, Modellkennung und die wichtigsten Parameter bei jeder Anfrage als Metadaten an Ihre Logs oder Traces. Tritt ein Fehler auf, filtern Sie nach dieser Version und sehen, ob er mit einem bestimmten Release begann. Ohne diese Angabe zeigt der Versionsverlauf, was existierte, aber nicht, was eine konkrete Anfrage bedient hat. Prüfen Sie Ihre Datenschutzvorgaben, bevor Sie Ein- und Ausgaben protokollieren, da sie personenbezogene Daten enthalten können.' },
+          { q: 'Wie versioniere ich Prompts über Umgebungen hinweg und rolle sie zurück?', a: 'Behandeln Sie jede Änderung als eigene, unveränderte Version und legen Sie mit Labels oder Tags wie `staging` und `production` fest, welche Version jede Umgebung ausführt. Befördern Sie eine Version, indem Sie das Label nach bestandenen Tests verschieben; ein Rollback setzt das Label auf die vorherige Version zurück. Mit reinem Git nutzen Sie Tags und `git revert` und rollen danach neu aus. Fixieren Sie in Tests eine exakte Version, damit sich der Test nicht ändert, wenn eine neue Version registriert wird.' },
           { q: 'Muss ich bei der Versionskontrolle von Prompts die DSGVO beachten?', a: 'In zwei Hinsichten kann sie relevant sein. Erstens betrifft Art. 22 DSGVO Entscheidungen, die ausschließlich auf automatisierter Verarbeitung beruhen; ein Git-Log mit signierten Commits und PR-Genehmigungen kann als Nachweis menschlicher Aufsicht über Prompt-Änderungen dienen. Zweitens ist Art. 28 DSGVO zu prüfen, wenn Prompts personenbezogene Daten enthalten und über Cloud-APIs an externe Anbieter gesendet werden: Die Prompt-Versionshistorie dokumentiert, welche Verarbeitungslogik zu welchem Zeitpunkt eingesetzt wurde. Ob eine Maßnahme konkrete Anforderungen des BSI IT-Grundschutzes abdeckt, klären Sie mit Ihrer Datenschutz- bzw. IT-Sicherheitsberatung; dies ist keine Rechtsberatung.' },
           { q: 'Ist Git-basierte Prompt-Versionskontrolle für den deutschen Mittelstand geeignet?', a: 'In vielen Fällen ja. Git ist kostenfrei, weit verbreitet und in der deutschen IT-Landschaft etabliert. Mittelständische Unternehmen ohne dedizierten MLOps-Stack können mit einem einfachen /prompts/-Verzeichnis im bestehenden Anwendungsrepository starten, ohne zusätzliche Lizenz- oder Infrastrukturkosten. Für Unternehmen mit BSI-IT-Grundschutz-Anforderungen kann dieser Ansatz die Änderungsnachverfolgung unterstützen. Wer eine vollständigere Lösung benötigt, kann Braintrust oder PromptLayer prüfen; Hosting-Optionen (z. B. in der EU) und Datenschutzdetails sollten Sie in der Dokumentation des jeweiligen Anbieters verifizieren.' },
         ],
@@ -683,7 +728,9 @@ jobs:
         items: [
           '[Semantic Versioning Specification ([semver.org](https://semver.org))](https://semver.org/) — Kanonische MAJOR.MINOR.PATCH-Spezifikation, direkt auf Prompt-Versionierung anwendbar',
           '[Git-Dokumentation: git revert](https://git-scm.com/docs/git-revert) — Offizielle Referenz für den primären Rollback-Mechanismus in Prompt-Versionskontroll-Workflows',
-          '[Braintrust: Prompt-Evaluierung und Versionierungsleitfaden](https://www.braintrust.dev/docs/guides/evals) — Technischer Leitfaden zur Prompt-Versionierung, automatisierten Tests und CI/CD-Integration mit dediziertem Tooling',
+          '[Langfuse-Dokumentation: Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — Herstellerdokumentation zu Prompt-Versionen und Labels, gelesen am 23. Dezember 2026',
+          '[LangSmith-Dokumentation: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — Herstellerdokumentation zu Commit-Tags, Umgebungen und Rollback-Verlauf, gelesen am 23. Dezember 2026',
+          '[MLflow-Dokumentation: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — Herstellerdokumentation zu unveränderlichen Prompt-Versionen und Aliasen, gelesen am 23. Dezember 2026',
         ],
       },
     },
@@ -697,7 +744,7 @@ jobs:
     title: 'Control de versiones de prompts: seguimiento, rollback y flujos de trabajo en equipo',
     intro: 'Los prompts sin versionar fallan silenciosamente — sin un historial de cambios, no hay ruta de rollback cuando una actualización del prompt degrada la calidad de salida o rompe los parsers posteriores. El versionado semántico (MAJOR.MINOR.PATCH), los flujos de trabajo de branches de Git, las pruebas de regresión automatizadas y los changelogs estructurados aplican a la gestión de prompts la misma disciplina que los equipos de software ya usan para el código.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: 'Desarrolladores que gestionan prompts LLM en producción, prompt engineers, líderes de equipos de ingeniería',
     primaryTerm: 'Prompt Version Control',
@@ -707,7 +754,7 @@ jobs:
     leadAnswerBlock: '**El control de versiones de prompts rastrea cada cambio de un prompt de IA usando versionado semántico (MAJOR.MINOR.PATCH) y flujos de trabajo de Git. Permite rollback instantáneo, colaboración en equipo y detección de regresiones — la misma disciplina que se aplica al código, aplicada a los prompts.**',
     quickFacts: [
       'Versionado semántico para prompts: MAJOR en cambios de formato de salida que rompen compatibilidad, MINOR en mejoras de calidad, PATCH en correcciones de errores tipográficos/clarificaciones',
-      'Un git revert en un prompt tarda segundos; re-testear sin historial de versiones tarda horas',
+      'Un git revert en un prompt es un solo comando; sin historial de versiones, hay que reconstruir el texto anterior a mano',
       'Los changelogs de prompts requieren 5 campos: versión, fecha, autor, tipo de cambio (MAJOR/MINOR/PATCH) y delta de salida esperado',
       'Ejecuta pruebas de regresión automatizadas contra ≥10 casos de prueba golden en cada PR de prompt antes de la revisión manual',
       'Tres patrones de branching para prompts: feature/ (nueva capacidad), fix/ (regresión), experiment/ (prueba A/B)',
@@ -718,6 +765,7 @@ jobs:
       { label: 'Configuración del flujo de trabajo en Git', anchor: 'git-workflow' },
       { label: 'Requisitos del changelog', anchor: 'changelog' },
       { label: 'Estrategias de rollback', anchor: 'rollback' },
+      { label: 'Git o registro de prompts', anchor: 'registry-labels' },
       { label: 'Colaboración en equipo', anchor: 'team-collaboration' },
       { label: 'Pruebas automatizadas', anchor: 'automated-testing' },
       { label: 'Errores comunes', anchor: 'mistakes' },
@@ -732,7 +780,7 @@ jobs:
       headline: 'Control de versiones de prompts: seguimiento, rollback y flujos de trabajo en equipo',
       description: 'Los prompts sin versionar fallan silenciosamente — sin historial no hay rollback. Aplica el versionado MAJOR.MINOR.PATCH, flujos de trabajo de Git y pruebas de regresión automatizadas a cada cambio de prompt.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'es',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -742,8 +790,9 @@ jobs:
       keywords: ['control de versiones de prompts', 'versionado de prompts', 'flujo de trabajo Git para prompts', 'gestión de cambios de prompts', 'cómo versionar prompts de IA'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -780,16 +829,16 @@ jobs:
         title: 'Puntos clave',
         isTldr: true,
         content: [
-          '**Resumen:** El control de versiones de prompts aplica el versionado semántico (MAJOR.MINOR.PATCH) y los flujos de trabajo de Git a prompts de IA. Cada cambio crea un PR, cada PR ejecuta pruebas de regresión automatizadas y cada merge se etiqueta con una versión. El rollback es un `git revert`. Sin control de versiones, las caídas de calidad en producción son indetectables e irrecuperables.',
+          '**Resumen:** El control de versiones de prompts aplica el versionado semántico (MAJOR.MINOR.PATCH) y los flujos de trabajo de Git a prompts de IA. Cada cambio crea un PR, cada PR ejecuta pruebas de regresión automatizadas y cada merge se etiqueta con una versión. El rollback es un `git revert`. Sin control de versiones, una caída de calidad es difícil de detectar y difícil de deshacer.',
         ],
         items: [
           'Aplica MAJOR.MINOR.PATCH a los prompts: MAJOR para cambios de formato de salida que rompen compatibilidad, MINOR para mejoras de calidad, PATCH para correcciones de errores tipográficos/redacción',
-          'Almacena los prompts en un directorio `/prompts/` en Git — trátelos como código, no como configuración',
+          'Almacena los prompts en un directorio `/prompts/` en Git — trátalos como código, no como configuración',
           'Cada cambio de prompt abre un PR; las pruebas de regresión automatizadas se ejecutan en cada PR antes de la revisión manual',
           'Un changelog de prompt requiere 5 campos: versión, fecha, autor, tipo de cambio y delta de salida esperado',
           'Rollback usando `git revert` (estándar), feature flags (sin tiempo de inactividad) o anulación de variable de entorno (hotfix)',
           'Asigna un propietario de prompt por área funcional para evitar conflictos de merge y responsabilidades poco claras',
-          'Un golden test set de 10–20 entradas representativas es el mínimo para cualquier prompt de producción',
+          'Un golden test set de 10–20 entradas representativas es un punto de partida habitual para cualquier prompt de producción',
         ],
       },
 
@@ -908,7 +957,27 @@ jobs:
           { 'Método de rollback': 'Anulación de variable de entorno', 'Velocidad': 'Segundos — sin despliegue de código', 'Riesgo': 'Medio — omite el flujo de trabajo de revisión normal', 'Cuándo usarlo': 'Solo para hotfix de emergencia; haz seguimiento inmediato con un PR de `git revert` correcto' },
         ],
         callouts: [
-          { type: 'Warning', label: 'Prueba antes del rollback', text: 'Nunca hagas rollback sin ejecutar primero las pruebas de regresión — podrías reintroducir un bug previamente corregido. El bug que la versión revertida había corregido podría ser peor que la regresión que estás escapando.' },
+          { type: 'Warning', label: 'Prueba antes del rollback', text: 'Ejecuta las pruebas de regresión antes de hacer rollback — podrías reintroducir un bug previamente corregido. El bug que la versión revertida había corregido podría ser peor que la regresión que estás escapando.' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Cuándo basta con Git y cuándo ayuda un registro de prompts',
+        content: [
+          '**Git cubre historial, revisión y rollback para prompts guardados como archivos; un registro de prompts añade versiones con nombre, etiquetas por entorno y consulta en tiempo de ejecución.** En la documentación leída el 23 de diciembre de 2026, el patrón es el mismo en todas las herramientas: cada versión guardada permanece sin cambios y una etiqueta, tag o alias móvil como `production` apunta a una sola versión. Un rollback consiste entonces en mover la etiqueta de vuelta, sin volver a desplegar la aplicación.',
+          'Según la propia documentación de cada proveedor (leída el 23 de diciembre de 2026), Langfuse asigna etiquetas a las versiones de un prompt, LangSmith asigna tags de commit y mantiene un historial de rollback para sus entornos Staging y Production, y el MLflow Prompt Registry hace que los alias apunten a versiones inmutables. PromptQuorum no probó estos productos; las funciones, los planes y los límites pueden diferir de la documentación, así que revisa las páginas de los proveedores en la sección Fuentes.',
+          'Versiona más que el texto. Una versión de prompt solo es reproducible junto con el identificador del modelo, los parámetros de muestreo, las definiciones de herramientas y las variables de plantilla con los que se ejecutó, porque un cambio en cualquiera de ellos puede alterar el comportamiento aunque el texto del prompt siga igual. Registra la versión del prompt en cada solicitud, para poder rastrear un error de producción hasta la versión que lo atendió.',
+        ],
+        items: [
+          'Git por sí solo suele bastar cuando un equipo es dueño de los prompts, los prompts se publican junto con la aplicación y un rollback mediante un despliegue normal es aceptable.',
+          'Un registro o un sistema de etiquetas ayuda cuando los prompts cambian más rápido que las versiones de la aplicación, personas sin perfil técnico editan prompts o producción debe volver a una versión anterior sin desplegar.',
+          'Separa guardar y publicar: guarda una versión para revisión y pruebas, y publícala moviendo la etiqueta cuando las pruebas pasen.',
+          'En las pruebas, fija una versión exacta en lugar de un alias móvil; la documentación de MLflow (leída el 23 de diciembre de 2026) describe un alias reservado que apunta a la versión más reciente y se mueve con cada versión nueva.',
+          'Antes de publicar, decide qué disparador provoca el rollback y a qué versión volverías, por ejemplo una prueba fallida del golden set o más errores de formato.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'Registra la versión', text: 'Sin la versión del prompt en el log de cada solicitud, un registro muestra qué versiones existieron, pero no cuál produjo una respuesta concreta.' },
         ],
       },
 
@@ -932,7 +1001,7 @@ jobs:
           'Los cuatro tipos de prueba: (1) Validación de formato — verifica que la salida coincide con el esquema esperado (estructura JSON, campos requeridos, tipos de datos). Se ejecuta en milisegundos y detecta los cambios problemáticos más comunes. (2) Comparación de golden set — compara la salida contra respuestas correctas verificadas manualmente en 10–20 entradas representativas. LLM-as-judge o métricas de similitud de cadenas puntúan la comparación. (3) Flag de alucinación — detecta afirmaciones factuales en la salida no basadas en el contexto proporcionado. Marca cualquier respuesta que afirme hechos no presentes en la entrada. (4) Comprobación de latencia — verifica que el tiempo de respuesta mediano se mantiene dentro de un rango aceptable (por ejemplo, p95 ≤ 3s). Detecta prompts que causan cómputo excesivo del modelo.',
         ],
         callouts: [
-          { type: 'Key Point', label: 'Conjunto de pruebas mínimo', text: 'Un golden test set de 10–20 entradas representativas es el mínimo para cualquier prompt de producción. Cubre: happy path, casos límite (entrada vacía/muy larga), entradas adversariales y modos de fallo conocidos.' },
+          { type: 'Key Point', label: 'Conjunto de pruebas inicial', text: 'Un golden test set de 10–20 entradas representativas es un punto de partida práctico para cualquier prompt de producción (regla práctica de PromptQuorum, no una norma). Cubre: happy path, casos límite (entrada vacía/muy larga), entradas adversariales y modos de fallo conocidos.' },
         ],
       },
 
@@ -993,26 +1062,20 @@ jobs:
             q: '¿En qué se diferencia el versionado de prompts del versionado de modelos?',
             a: 'El versionado de prompts rastrea los cambios en las instrucciones de texto que envías a un modelo. El versionado de modelos rastrea qué modelo de IA y qué versión llama tu aplicación. Ambos requieren control de versiones separado. Cuando cambias el modelo objetivo, trátalo como un incremento MAJOR de la versión del prompt aunque el texto del prompt sea idéntico — los diferentes modelos responden de forma diferente al mismo prompt.',
           },
-          {
-            q: '¿Cuál es el tamaño mínimo recomendado de un conjunto de pruebas para un prompt de producción?',
-            a: '10–20 casos de prueba golden es el mínimo. Cubre: happy path, casos límite (entrada vacía, entrada muy larga), entradas adversariales (intentos de anular instrucciones) y modos de fallo conocidos. Menos de 10 casos se pierde demasiados casos límite; más de 50 casos es costoso de mantener sin beneficio proporcional.',
-          },
+          { q: '¿Cuál es el tamaño mínimo recomendado de un conjunto de pruebas para un prompt de producción?', a: 'Un golden test set de 10–20 casos es un punto de partida habitual; PromptQuorum lo usa como regla práctica y ninguna norma fija un número. Cubre: happy path, casos límite (entrada vacía, entrada muy larga), entradas adversariales (intentos de anular las instrucciones) y modos de fallo conocidos. Los conjuntos muy pequeños pasan por alto casos límite y los muy grandes cuestan mucho de mantener; amplía el conjunto cuando un fallo real muestre una laguna.' },
           {
             q: '¿Cómo gestiono el versionado cuando el mismo prompt se usa en diferentes modelos?',
             a: 'Mantén un historial de versiones separado por combinación prompt+modelo. Usa un encabezado de metadatos en tu archivo de prompt: `# version: X.Y.Z | model: model-a`. Al desplegarlo en un nuevo modelo, crea un nuevo archivo variante en lugar de sobreescribir el existente. Ejecuta tu golden test set completo contra cada variante del modelo antes de promoverla.',
           },
           {
             q: '¿Debe cada cambio de redacción incrementar la versión?',
-            a: 'Sí — cada cambio incrementa la versión en algún nivel. Correcciones de errores tipográficos: PATCH. Mejoras de calidad sin cambios de formato: MINOR. Cambios de formato/estructura que rompen los parsers posteriores: MAJOR. Nunca omitas el incremento de versión — incluso pequeños cambios de redacción pueden afectar inesperadamente el comportamiento del modelo, y un cambio sin versionar no puede revertirse.',
+            a: 'Sí — cada cambio incrementa la versión en algún nivel. Correcciones de errores tipográficos: PATCH. Mejoras de calidad sin cambios de formato: MINOR. Cambios de formato/estructura que rompen los parsers posteriores: MAJOR. Nunca omitas el incremento de versión — incluso pequeños cambios de redacción pueden afectar inesperadamente el comportamiento del modelo, y un cambio sin versionar es difícil de revertir.',
           },
-          {
-            q: '¿Qué herramientas soportan el control de versiones de prompts de forma nativa?',
-            a: 'Braintrust y PromptLayer proporcionan versionado nativo de prompts con dashboards de interfaz para comparar versiones, ejecutar evaluaciones y ver el historial de diffs. LangSmith tiene seguimiento de versiones de prompts en su hub. [PromptQuorum](/how-it-works) añade validación multi-modelo — ejecuta un prompt versionado en más de 25 proveedores para confirmar que funciona de forma consistente antes del despliegue. Para configuraciones más simples, el Git puro con un directorio /prompts/ funciona bien — los prompts son archivos de texto y Git gestiona diff, historial y rollback de forma nativa.',
-          },
-          {
-            q: '¿Cómo hago rollback de un prompt si no uso Git?',
-            a: 'Si usas una plataforma de gestión de prompts (Braintrust, PromptLayer), usa el historial de versiones incorporado para revertir a la versión aprobada anterior. Si almacenas los prompts en variables de entorno, guarda una copia de seguridad antes de cada cambio y restáurala a través de tu pipeline de despliegue. En adelante, añade como mínimo un archivo CHANGELOG.md — incluso sin Git, esto te da una referencia de rollback.',
-          },
+          { q: '¿Qué herramientas soportan el control de versiones de prompts de forma nativa?', a: 'Además de Git por sí solo, la documentación (leída el 23 de diciembre de 2026) describe versionado nativo de prompts en Langfuse, LangSmith y el MLflow Prompt Registry (consulta la pregunta anterior y la sección Fuentes). PromptQuorum no los probó. [PromptQuorum](/es/how-it-works) puede enviar el mismo prompt versionado a varios modelos a la vez para que compares las salidas antes del despliegue. Para configuraciones más simples, Git con un directorio /prompts/ cubre diff, historial y rollback.' },
+          { q: '¿Cómo hago rollback de un prompt si no uso Git?', a: 'Si usas una herramienta de gestión de prompts como Langfuse, LangSmith o el MLflow Prompt Registry, la documentación (leída el 23 de diciembre de 2026) describe devolver una etiqueta, un entorno o un alias a la versión anterior; PromptQuorum no probó estas herramientas. Si guardas los prompts en variables de entorno, haz una copia antes de cada cambio y restaura mediante tu pipeline de despliegue. De ahora en adelante, añade al menos un archivo CHANGELOG.md — incluso sin Git, te da una referencia de rollback.' },
+          { q: '¿Qué herramientas admiten rollback e historial de versiones de prompts?', a: 'Git por sí solo admite ambos para prompts guardados como archivos: `git log` muestra el historial y `git revert` deshace un cambio. Entre las herramientas dedicadas, la documentación (leída el 23 de diciembre de 2026) describe Langfuse (versiones y etiquetas como `production`; el rollback mueve la etiqueta), LangSmith (tags de commit y entornos Staging y Production con historial de rollback) y el MLflow Prompt Registry (versiones inmutables y alias). PromptQuorum no probó estos productos; consulta la documentación vigente y los límites de plan de cada proveedor.' },
+          { q: '¿Cómo rastreo un error de producción hasta una versión del prompt?', a: 'Adjunta el identificador de la versión del prompt, el identificador del modelo y los parámetros principales a cada solicitud, como metadatos en tus logs o trazas. Cuando aparezca un error, filtra por esa versión para ver si empezó con un lanzamiento concreto. Sin ese registro, el historial de versiones muestra lo que existía, pero no lo que atendió una solicitud determinada. Revisa tus reglas de privacidad antes de registrar entradas y salidas, porque pueden contener datos personales.' },
+          { q: '¿Cómo versiono y hago rollback de prompts entre entornos?', a: 'Trata cada cambio como una versión propia y sin modificar, y usa etiquetas o tags como `staging` y `production` para indicar qué versión ejecuta cada entorno. Promociona una versión moviendo la etiqueta cuando las pruebas pasen; el rollback devuelve la etiqueta a la versión anterior. Solo con Git, usa tags y `git revert` y vuelve a desplegar. En las pruebas, fija una versión exacta para que la prueba no cambie cuando se registre una versión nueva.' },
         ],
       },
 
@@ -1034,7 +1097,9 @@ jobs:
         items: [
           '[Semantic Versioning Specification ([semver.org](https://semver.org))](https://semver.org/) — Especificación canónica MAJOR.MINOR.PATCH, directamente aplicable al versionado de prompts',
           '[Git Documentation: git revert](https://git-scm.com/docs/git-revert) — Referencia oficial para el mecanismo de rollback principal usado en flujos de trabajo de control de versiones de prompts',
-          '[Braintrust: Prompt Evaluation and Versioning Guide](https://www.braintrust.dev/docs/guides/evals) — Guía técnica sobre versionado de prompts, pruebas automatizadas e integración CI/CD usando herramientas dedicadas',
+          '[Documentación de Langfuse: Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — Documentación del proveedor sobre versiones y etiquetas de prompts, leída el 23 de diciembre de 2026',
+          '[Documentación de LangSmith: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — Documentación del proveedor sobre tags de commit, entornos e historial de rollback, leída el 23 de diciembre de 2026',
+          '[Documentación de MLflow: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — Documentación del proveedor sobre versiones inmutables de prompts y alias, leída el 23 de diciembre de 2026',
         ],
       },
     },
@@ -1048,17 +1113,17 @@ jobs:
     title: 'التحكم في إصدارات الموجّهات: التتبع والتراجع وسير عمل الفريق',
     intro: 'الموجّهات غير الخاضعة للتحكم في الإصدارات تفشل بصمت — بدون سجل تغييرات، لا توجد مسار للتراجع عندما يُدهور تحديث الموجّه جودة المخرجات أو يُعطل المُحلِّلات اللاحقة. الإصدار الدلالي (MAJOR.MINOR.PATCH) وسير عمل فروع Git واختبارات الانحدار الآلية وسجلات التغييرات المهيكلة تطبّق على إدارة الموجّهات نفس الانضباط الذي تستخدمه فرق البرمجيات بالفعل للكود.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: 'المطورون الذين يديرون موجّهات LLM في الإنتاج، ومهندسو الموجّهات، وقادة فرق الهندسة',
     primaryTerm: 'Prompt Version Control',
-    readTime: '١٠ دقائق للقراءة',
+    readTime: '10 دقائق للقراءة',
     seoTitle: 'التحكم في إصدارات الموجّهات: ⁨Git⁩ و⁨Semver⁩ والتراجع',
     metaDescription: '⁨git revert⁩ على موجّه يستغرق ثوانٍ؛ إعادة الاختبار بدون سجل تستغرق ساعات. طبّق ⁨MAJOR.MINOR.PATCH⁩ و⁨Git⁩ على كل تغيير في الموجّه لتراجع فوري.',
     leadAnswerBlock: '**التحكم في إصدارات الموجّهات يتتبع كل تغيير في موجّه الذكاء الاصطناعي باستخدام الإصدار الدلالي (MAJOR.MINOR.PATCH) وسير عمل Git. يُتيح التراجع الفوري والتعاون في الفريق واكتشاف الانحدارات — نفس الانضباط المطبّق على الكود، مطبَّق على الموجّهات.**',
     quickFacts: [
       'الإصدار الدلالي للموجّهات: MAJOR عند تغييرات تنسيق المخرجات التي تُعطل التوافق، MINOR عند تحسينات الجودة، PATCH عند تصحيح الأخطاء الإملائية والتوضيحات',
-      'git revert على موجّه يستغرق ثوانٍ؛ إعادة الاختبار بدون سجل إصدارات يستغرق ساعات',
+      'تراجع `git revert` على موجّه أمر واحد؛ وبدون سجل إصدارات يجب إعادة بناء النص القديم يدوياً',
       'سجلات التغييرات في الموجّهات تتطلب 5 حقول: الإصدار والتاريخ والمؤلف ونوع التغيير (MAJOR/MINOR/PATCH) والتغيير المتوقع في المخرجات',
       'شغّل اختبارات الانحدار الآلية مقابل ≥10 حالات اختبار ذهبية في كل PR للموجّه قبل المراجعة اليدوية',
       'ثلاثة أنماط تفريع للموجّهات: feature/ (قدرة جديدة)، fix/ (انحدار)، experiment/ (اختبار A/B)',
@@ -1069,6 +1134,7 @@ jobs:
       { label: 'إعداد سير عمل Git', anchor: 'git-workflow' },
       { label: 'متطلبات سجل التغييرات', anchor: 'changelog' },
       { label: 'استراتيجيات التراجع', anchor: 'rollback' },
+      { label: 'Git أم سجل الموجّهات', anchor: 'registry-labels' },
       { label: 'التعاون في الفريق', anchor: 'team-collaboration' },
       { label: 'الاختبارات الآلية', anchor: 'automated-testing' },
       { label: 'الأخطاء الشائعة', anchor: 'mistakes' },
@@ -1083,7 +1149,7 @@ jobs:
       headline: 'التحكم في إصدارات الموجّهات: التتبع والتراجع وسير عمل الفريق',
       description: 'الموجّهات غير الخاضعة للتحكم في الإصدارات تفشل بصمت — بدون سجل لا يوجد تراجع. طبّق الإصدار MAJOR.MINOR.PATCH وسير عمل Git واختبارات الانحدار الآلية على كل تغيير في الموجّه.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'ar',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1093,8 +1159,9 @@ jobs:
       keywords: ['التحكم في إصدارات الموجّهات', 'إصدار الموجّهات', 'سير عمل Git للموجّهات', 'إدارة تغييرات الموجّهات', 'كيفية إصدار موجّهات الذكاء الاصطناعي'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -1131,7 +1198,7 @@ jobs:
         title: 'النقاط الرئيسية',
         isTldr: true,
         content: [
-          '**ملخص:** التحكم في إصدارات الموجّهات يطبّق الإصدار الدلالي (MAJOR.MINOR.PATCH) وسير عمل Git على موجّهات الذكاء الاصطناعي. كل تغيير ينشئ PR، وكل PR يُشغّل اختبارات انحدار آلية، وكل دمج يُوسَم بإصدار. التراجع هو `git revert`. بدون التحكم في الإصدارات، تكون انخفاضات الجودة في الإنتاج غير قابلة للاكتشاف وغير قابلة للاسترداد.',
+          '**ملخص:** التحكم في إصدارات الموجّهات يطبّق الإصدار الدلالي (MAJOR.MINOR.PATCH) وسير عمل Git على موجّهات الذكاء الاصطناعي. كل تغيير ينشئ PR، وكل PR يُشغّل اختبارات انحدار آلية، وكل دمج يُوسَم بإصدار. التراجع هو `git revert`. بدون التحكم في الإصدارات يصعب اكتشاف انخفاض الجودة ويصعب التراجع عنه.',
         ],
         items: [
           'طبّق MAJOR.MINOR.PATCH على الموجّهات: MAJOR لتغييرات تنسيق المخرجات التي تُعطل التوافق، MINOR لتحسينات الجودة، PATCH لتصحيح الأخطاء الإملائية/الصياغة',
@@ -1140,7 +1207,7 @@ jobs:
           'سجل التغييرات للموجّه يتطلب 5 حقول: الإصدار والتاريخ والمؤلف ونوع التغيير والتغيير المتوقع في المخرجات',
           'التراجع باستخدام `git revert` (قياسي)، أو feature flags (بدون توقف)، أو تجاوز متغير البيئة (hotfix)',
           'عيّن مالكاً للموجّه لكل منطقة وظيفية لتجنب تعارضات الدمج والمسؤوليات غير الواضحة',
-          'مجموعة اختبار ذهبية من 10–20 مدخلاً تمثيلياً هي الحد الأدنى لأي موجّه إنتاجي',
+          'مجموعة اختبار ذهبية من 10–20 مدخلاً تمثيلياً نقطة بداية شائعة لأي موجّه إنتاجي',
         ],
       },
 
@@ -1170,9 +1237,9 @@ jobs:
         ],
         columns: ['نوع التغيير', 'متى ترفع الرقم', 'مثال', 'متوافق للخلف؟'],
         rows: [
-          { 'Tipo de cambio': 'MAJOR', 'Cuándo incrementar': 'تنسيق المخرجات يتغيّر — من JSON إلى markdown، حقول مطلوبة جديدة، حذف حقول', 'Ejemplo': 'vX.Y.Z → v(X+1).0.0', '¿Compatible hacia atrás?': 'لا — حدّث جميع المستدعين' },
-          { 'Tipo de cambio': 'MINOR', 'Cuándo incrementar': 'تحسين الجودة، تحسين زمن الاستجابة، اتباع أفضل للتعليمات', 'Ejemplo': 'vX.Y.Z → vX.(Y+1).0', '¿Compatible hacia atrás?': 'نعم — آمن للتبني' },
-          { 'Tipo de cambio': 'PATCH', 'Cuándo incrementar': 'تصحيح خطأ إملائي، توضيح، صياغة طفيفة لا تُغيّر سلوك النموذج', 'Ejemplo': 'vX.Y.Z → vX.Y.(Z+1)', '¿Compatible hacia atrás?': 'نعم — لا تغيير في السلوك المتوقع' },
+          { 'نوع التغيير': 'MAJOR', 'متى ترفع الرقم': 'تنسيق المخرجات يتغيّر — من JSON إلى markdown، حقول مطلوبة جديدة، حذف حقول', 'مثال': 'vX.Y.Z → v(X+1).0.0', 'متوافق للخلف؟': 'لا — حدّث جميع المستدعين' },
+          { 'نوع التغيير': 'MINOR', 'متى ترفع الرقم': 'تحسين الجودة، تحسين زمن الاستجابة، اتباع أفضل للتعليمات', 'مثال': 'vX.Y.Z → vX.(Y+1).0', 'متوافق للخلف؟': 'نعم — آمن للتبني' },
+          { 'نوع التغيير': 'PATCH', 'متى ترفع الرقم': 'تصحيح خطأ إملائي، توضيح، صياغة طفيفة لا تُغيّر سلوك النموذج', 'مثال': 'vX.Y.Z → vX.Y.(Z+1)', 'متوافق للخلف؟': 'نعم — لا تغيير في السلوك المتوقع' },
         ],
         callouts: [
           { type: 'Key Point', label: 'مُشغّل MAJOR', text: 'ارفع MAJOR في كل مرة ينكسر فيها الكود اللاحق الذي يُحلّل مخرجات موجّهك. إذا تغيّرت المخرجات من مصفوفة JSON إلى قائمة markdown، فهذا رفع MAJOR حتى لو كان المحتوى متطابقاً.' },
@@ -1224,15 +1291,15 @@ jobs:
         ],
         columns: ['الحقل', 'مطلوب', 'مثال'],
         rows: [
-          { 'Campo': 'version', 'Requerido': 'نعم', 'Ejemplo': '`vX.Y.Z`' },
-          { 'Campo': 'date', 'Requerido': 'نعم', 'Ejemplo': '`YYYY-MM-DD`' },
-          { 'Campo': 'author', 'Requerido': 'نعم', 'Ejemplo': '`jane.smith@company.com`' },
-          { 'Campo': 'change type', 'Requerido': 'نعم', 'Ejemplo': '`MINOR — تحسين استنتاج استخراج التواريخ`' },
-          { 'Campo': 'expected output delta', 'Requerido': 'نعم', 'Ejemplo': '`حقول التاريخ تستخدم الآن ISO 8601 باستمرار (YYYY-MM-DD). السابق: MM/DD/YYYY في ~30% من الحالات الحدية.`' },
+          { 'الحقل': 'version', 'مطلوب': 'نعم', 'مثال': '`vX.Y.Z`' },
+          { 'الحقل': 'date', 'مطلوب': 'نعم', 'مثال': '`YYYY-MM-DD`' },
+          { 'الحقل': 'author', 'مطلوب': 'نعم', 'مثال': '`jane.smith@company.com`' },
+          { 'الحقل': 'change type', 'مطلوب': 'نعم', 'مثال': '`MINOR — تحسين استنتاج استخراج التواريخ`' },
+          { 'الحقل': 'expected output delta', 'مطلوب': 'نعم', 'مثال': '`حقول التاريخ تستخدم الآن ISO 8601 باستمرار (YYYY-MM-DD). السابق: MM/DD/YYYY في ~30% من الحالات الحدية.`' },
         ],
         codeBlock: `## [vX.Y.Z] — YYYY-MM-DD
 
-**Author:** jane.smith@empresa.com
+**Author:** jane.smith@company.com
 **Change type:** MINOR — improved date extraction reasoning
 **Expected output delta:** Date fields now consistently use ISO 8601 format (YYYY-MM-DD).
   Previous behavior: returned MM/DD/YYYY in ~30% of edge cases.
@@ -1254,12 +1321,32 @@ jobs:
         ],
         columns: ['طريقة التراجع', 'السرعة', 'المخاطر', 'متى تستخدمها'],
         rows: [
-          { 'Método de rollback': '`git revert <commit>`', 'Velocidad': 'ثوانٍ للإنشاء، دقائق للنشر', 'Riesgo': 'منخفض — ينشئ commit عكس موثّق', 'Cuándo usarlo': 'تراجع قياسي غير طارئ؛ يحفظ سجل التدقيق الكامل' },
-          { 'Método de rollback': 'تغيير feature flag', 'Velocidad': 'ثوانٍ — بدون حاجة للنشر', 'Riesgo': 'منخفض — بدون توقف إذا كانت العلامات مُنشرة مسبقاً', 'Cuándo usarlo': 'عندما يكون اختيار الموجّه خلف علم بالفعل والنظام نشط' },
-          { 'Método de rollback': 'تجاوز متغير البيئة', 'Velocidad': 'ثوانٍ — بدون نشر كود', 'Riesgo': 'متوسط — يتجاوز سير عمل المراجعة الطبيعي', 'Cuándo usarlo': 'فقط لـ hotfix الطارئ؛ تابع فوراً بـ PR لـ `git revert` صحيح' },
+          { 'طريقة التراجع': '`git revert <commit>`', 'السرعة': 'ثوانٍ للإنشاء، دقائق للنشر', 'المخاطر': 'منخفض — ينشئ commit عكس موثّق', 'متى تستخدمها': 'تراجع قياسي غير طارئ؛ يحفظ سجل التدقيق الكامل' },
+          { 'طريقة التراجع': 'تغيير feature flag', 'السرعة': 'ثوانٍ — بدون حاجة للنشر', 'المخاطر': 'منخفض — بدون توقف إذا كانت العلامات مُنشرة مسبقاً', 'متى تستخدمها': 'عندما يكون اختيار الموجّه خلف علم بالفعل والنظام نشط' },
+          { 'طريقة التراجع': 'تجاوز متغير البيئة', 'السرعة': 'ثوانٍ — بدون نشر كود', 'المخاطر': 'متوسط — يتجاوز سير عمل المراجعة الطبيعي', 'متى تستخدمها': 'فقط لـ hotfix الطارئ؛ تابع فوراً بـ PR لـ `git revert` صحيح' },
         ],
         callouts: [
-          { type: 'Warning', label: 'اختبر قبل التراجع', text: 'لا تتراجع أبداً بدون تشغيل اختبارات الانحدار أولاً — قد تُعيد إدخال خطأ تم تصحيحه سابقاً. الخطأ الذي كان الإصدار المتراجع عنه قد صحّحه قد يكون أسوأ من الانحدار الذي تهرب منه.' },
+          { type: 'Warning', label: 'اختبر قبل التراجع', text: 'شغّل اختبارات الانحدار قبل التراجع — فقد تُعيد إدخال خطأ تم تصحيحه سابقاً. الخطأ الذي كان الإصدار المتراجع عنه قد صحّحه قد يكون أسوأ من الانحدار الذي تهرب منه.' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'متى يكفي Git ومتى يفيد سجل الموجّهات',
+        content: [
+          '**يغطي Git السجل والمراجعة والتراجع للموجّهات المحفوظة كملفات؛ ويضيف سجل الموجّهات إصدارات مسمّاة وتسميات للبيئات وجلباً وقت التشغيل.** في الوثائق التي قُرئت في 23 ديسمبر 2026 يتكرر النمط نفسه عبر الأدوات: كل إصدار محفوظ يبقى دون تغيير، وتسمية أو وسم أو اسم بديل (alias) قابل للنقل مثل `production` يشير إلى إصدار واحد. ويعني التراجع حينئذٍ نقل التسمية إلى الإصدار السابق بدل إعادة نشر التطبيق.',
+          'وفق وثائق كل مزوّد (قُرئت في 23 ديسمبر 2026)، تمنح Langfuse تسميات (labels) لإصدارات الموجّه، وتمنح LangSmith وسوم commit وتحتفظ بسجل تراجع لبيئتي Staging وProduction، ويجعل MLflow Prompt Registry الأسماء البديلة (aliases) تشير إلى إصدارات غير قابلة للتعديل. لم تختبر PromptQuorum هذه المنتجات، وقد تختلف الميزات والخطط والحدود عن الوثائق، فراجع صفحات المزوّدين في قسم المصادر.',
+          'لا تُصدِر النص وحده. لا يمكن إعادة إنتاج إصدار الموجّه إلا مع معرّف النموذج ومعاملات أخذ العينات وتعريفات الأدوات ومتغيرات القالب التي عمل بها، لأن تغيّر أيٍّ منها قد يبدّل السلوك بينما يبقى نص الموجّه كما هو. سجّل إصدار الموجّه مع كل طلب كي يمكن تتبّع خطأ الإنتاج إلى الإصدار الذي خدمه.',
+        ],
+        items: [
+          'يكفي Git وحده غالباً عندما يملك فريق واحد الموجّهات، وتُنشر الموجّهات مع التطبيق، ويكون التراجع عبر نشر عادي مقبولاً.',
+          'يفيد السجل أو نظام التسميات عندما تتغير الموجّهات أسرع من إصدارات التطبيق، أو يعدّل الموجّهات أشخاص غير مطوّرين، أو يجب إعادة الإنتاج إلى إصدار أقدم دون نشر.',
+          'افصل بين الحفظ والإصدار: احفظ إصداراً للمراجعة والاختبار، ثم أصدره بنقل التسمية بعد نجاح الاختبارات.',
+          'ثبّت في الاختبارات إصداراً محدداً بدل اسم بديل متحرك؛ فوثائق MLflow (قُرئت في 23 ديسمبر 2026) تصف اسماً بديلاً محجوزاً يشير إلى أحدث إصدار ويتحرك مع كل إصدار جديد.',
+          'حدّد قبل الإصدار ما الذي يستدعي التراجع وإلى أي إصدار ستعود، مثل فشل اختبار المجموعة الذهبية أو ازدياد أخطاء التنسيق.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'سجّل الإصدار', text: 'دون إصدار الموجّه في سجل كل طلب، يُظهر السجل الإصدارات التي وُجدت لكنه لا يبيّن أيها أنتج إجابة بعينها.' },
         ],
       },
 
@@ -1283,7 +1370,7 @@ jobs:
           'الأنواع الأربعة من الاختبارات: (1) التحقق من التنسيق — يتحقق أن المخرجات تتطابق مع المخطط المتوقع (هيكل JSON، الحقول المطلوبة، أنواع البيانات). يُشغَّل في ميلي ثانية ويكتشف أكثر التغييرات الإشكالية شيوعاً. (2) مقارنة المجموعة الذهبية — يقارن المخرجات مقابل ردود صحيحة تحقق منها يدوياً البشر على 10–20 مدخلاً تمثيلياً. LLM-as-judge أو مقاييس تشابه السلاسل تُقيّم المقارنة. (3) علم الهلوسة — يكتشف الادعاءات الواقعية في المخرجات غير المستندة إلى السياق المُقدَّم. يُعلّم أي رد يدّعي حقائق غير موجودة في المدخل. (4) فحص الكمون — يتحقق أن متوسط وقت الاستجابة يبقى ضمن نطاق مقبول (مثلاً p95 ≤ 3s). يكتشف الموجّهات التي تُسبّب حوسبة مفرطة للنموذج.',
         ],
         callouts: [
-          { type: 'Key Point', label: 'مجموعة الاختبار الدنيا', text: 'مجموعة اختبار ذهبية من 10–20 مدخلاً تمثيلياً هي الحد الأدنى لأي موجّه إنتاجي. تغطي: المسار الطبيعي، الحالات الحدية (مدخل فارغ/طويل جداً)، المدخلات التعارضية وأنماط الفشل المعروفة.' },
+          { type: 'Key Point', label: 'مجموعة اختبار مبدئية', text: 'مجموعة اختبار ذهبية من 10–20 مدخلاً تمثيلياً نقطة بداية عملية لأي موجّه إنتاجي (قاعدة عملية لدى PromptQuorum وليست معياراً). تغطي: المسار الطبيعي، الحالات الحدية (مدخل فارغ/طويل جداً)، المدخلات التعارضية وأنماط الفشل المعروفة.' },
         ],
       },
 
@@ -1344,26 +1431,20 @@ jobs:
             q: 'كيف يختلف إصدار الموجّهات عن إصدار النماذج؟',
             a: 'إصدار الموجّهات يتتبع التغييرات في تعليمات النص التي ترسلها إلى نموذج. إصدار النماذج يتتبع أي إصدار من الذكاء الاصطناعي تستدعيه تطبيقاتك. كلاهما يتطلب تحكماً مستقلاً في الإصدارات. عندما تغيّر النموذج المستهدف، عامِله كرفع MAJOR لإصدار الموجّه حتى لو كان نص الموجّه متطابقاً — نماذج مختلفة تستجيب بشكل مختلف لنفس الموجّه.',
           },
-          {
-            q: 'ما الحجم الأدنى الموصى به لمجموعة الاختبار لموجّه إنتاجي؟',
-            a: '10–20 حالة اختبار ذهبية هي الحد الأدنى. تغطي: المسار الطبيعي، الحالات الحدية (مدخل فارغ، مدخل طويل جداً)، المدخلات التعارضية (محاولات تجاوز التعليمات) وأنماط الفشل المعروفة. أقل من 10 حالات يفوّت حالات حدية كثيرة؛ أكثر من 50 حالة مكلف الصيانة بدون فائدة متناسبة.',
-          },
+          { q: 'ما الحجم الأدنى الموصى به لمجموعة الاختبار لموجّه إنتاجي؟', a: 'تُعدّ 10–20 حالة اختبار ذهبية نقطة بداية شائعة؛ تستخدمها PromptQuorum قاعدة عملية، ولا يحدّد معيار رقماً بعينه. غطِّ: المسار الطبيعي والحالات الحدية (مدخل فارغ، مدخل طويل جداً) والمدخلات التعارضية (محاولات تجاوز التعليمات) وأنماط الفشل المعروفة. المجموعات الصغيرة جداً تُفوّت حالات حدية، والكبيرة جداً مكلفة الصيانة؛ وسّع المجموعة عندما يكشف فشل حقيقي ثغرة.' },
           {
             q: 'كيف أدير الإصدار عندما يُستخدم نفس الموجّه على نماذج مختلفة؟',
             a: 'احتفظ بسجل إصدارات منفصل لكل مجموعة موجّه+نموذج. استخدم رأس بيانات وصفية في ملف موجّهك: `# version: X.Y.Z | model: model-a`. عند نشره على نموذج جديد، أنشئ ملف متغير جديد بدلاً من الكتابة فوق الموجود. شغّل مجموعة اختبارك الذهبية الكاملة مقابل كل متغير نموذج قبل ترقيته.',
           },
           {
             q: 'هل يجب أن يرفع كل تغيير في الصياغة الإصدار؟',
-            a: 'نعم — كل تغيير يرفع الإصدار على مستوى ما. تصحيحات الأخطاء الإملائية: PATCH. تحسينات الجودة بدون تغييرات في التنسيق: MINOR. تغييرات التنسيق/الهيكل التي تُعطل المحللات اللاحقة: MAJOR. لا تتخطَّ رفع الإصدار أبداً — حتى تغييرات الصياغة الصغيرة يمكن أن تؤثر بشكل غير متوقع على سلوك النموذج، وتغيير بدون إصدار لا يمكن التراجع عنه.',
+            a: 'نعم — كل تغيير يرفع الإصدار على مستوى ما. تصحيحات الأخطاء الإملائية: PATCH. تحسينات الجودة بدون تغييرات في التنسيق: MINOR. تغييرات التنسيق/الهيكل التي تُعطل المحللات اللاحقة: MAJOR. لا تتخطَّ رفع الإصدار أبداً — حتى تغييرات الصياغة الصغيرة يمكن أن تؤثر بشكل غير متوقع على سلوك النموذج، ويصعب التراجع عن تغيير بدون إصدار.',
           },
-          {
-            q: 'ما الأدوات التي تدعم التحكم في إصدارات الموجّهات بشكل أصلي؟',
-            a: 'Braintrust وPromptLayer توفران إصداراً أصلياً للموجّهات مع لوحات تحكم للمقارنة بين الإصدارات وتشغيل التقييمات وعرض سجل الفروق. LangSmith لديه تتبع إصدارات الموجّهات في محوره. [PromptQuorum](/how-it-works) يضيف التحقق متعدد النماذج — يُشغّل موجّهاً مُصدَراً على أكثر من 25 مزوداً للتأكد من أنه يعمل باتساق قبل النشر. للإعدادات الأبسط، Git النقي مع مجلد /prompts/ يعمل جيداً — الموجّهات ملفات نصية وGit يدير الفروق والسجل والتراجع بشكل أصلي.',
-          },
-          {
-            q: 'كيف أتراجع عن موجّه إذا كنت لا أستخدم Git؟',
-            a: 'إذا كنت تستخدم منصة إدارة موجّهات (Braintrust، PromptLayer)، استخدم سجل الإصدارات المدمج للرجوع إلى الإصدار المعتمد السابق. إذا كنت تخزّن الموجّهات في متغيرات البيئة، احتفظ بنسخة احتياطية قبل كل تغيير واستعدها عبر pipeline النشر. مستقبلاً، أضف على الأقل ملف CHANGELOG.md — حتى بدون Git، هذا يمنحك مرجعاً للتراجع.',
-          },
+          { q: 'ما الأدوات التي تدعم التحكم في إصدارات الموجّهات بشكل أصلي؟', a: 'إلى جانب Git وحده، تصف الوثائق (قُرئت في 23 ديسمبر 2026) إصدارات الموجّهات الأصلية في Langfuse وLangSmith وMLflow Prompt Registry (انظر السؤال أعلاه وقسم المصادر). لم تختبرها PromptQuorum. يمكن لـ [PromptQuorum](/ar/how-it-works) إرسال الموجّه المُصدَر نفسه إلى عدة نماذج في وقت واحد لمقارنة المخرجات قبل النشر. وللإعدادات الأبسط يغطي Git مع مجلد /prompts/ الفروقات والسجل والتراجع.' },
+          { q: 'كيف أتراجع عن موجّه إذا كنت لا أستخدم Git؟', a: 'إذا استخدمت أداة لإدارة الموجّهات مثل Langfuse أو LangSmith أو MLflow Prompt Registry، فإن الوثائق (قُرئت في 23 ديسمبر 2026) تصف إعادة تسمية أو بيئة أو اسم بديل إلى الإصدار السابق؛ ولم تختبر PromptQuorum هذه الأدوات. إذا خزّنت الموجّهات في متغيرات بيئة، فاحتفظ بنسخة احتياطية قبل كل تغيير واستعدها عبر مسار النشر لديك. وأضف مستقبلاً ملف CHANGELOG.md على الأقل — حتى دون Git يمنحك مرجعاً للتراجع.' },
+          { q: 'ما الأدوات التي تدعم التراجع وسجل الإصدارات للموجّهات؟', a: 'يدعم Git الأمرين للموجّهات المحفوظة كملفات: يعرض `git log` السجل ويلغي `git revert` تغييراً ما. وبين الأدوات المتخصصة، تصف الوثائق (قُرئت في 23 ديسمبر 2026) Langfuse (إصدارات وتسميات مثل `production`، ويتم التراجع بنقل التسمية)، وLangSmith (وسوم commit وبيئتا Staging وProduction مع سجل تراجع)، وMLflow Prompt Registry (إصدارات غير قابلة للتعديل وأسماء بديلة). لم تختبر PromptQuorum هذه المنتجات، فراجع الوثائق الحالية وحدود الخطة لدى كل مزوّد.' },
+          { q: 'كيف أتتبّع خطأ في الإنتاج إلى إصدار موجّه؟', a: 'أرفق معرّف إصدار الموجّه ومعرّف النموذج وأهم المعاملات بكل طلب كبيانات وصفية في السجلات أو التتبعات. عند ظهور خطأ، صفِّ بحسب هذا الإصدار لترى هل بدأ مع إصدار بعينه. دون هذا السجل يبيّن تاريخ الإصدارات ما كان موجوداً، لا ما خدم طلباً محدداً. راجع قواعد الخصوصية لديك قبل تسجيل المدخلات والمخرجات، فقد تحتوي بيانات شخصية.' },
+          { q: 'كيف أُصدر الموجّهات وأتراجع عنها عبر البيئات؟', a: 'اعتبر كل تغيير إصداراً مستقلاً لا يتغير، واستخدم تسميات أو وسوماً مثل `staging` و`production` لتحديد الإصدار الذي تشغّله كل بيئة. رقِّ الإصدار بنقل التسمية بعد نجاح الاختبارات، وتراجع بنقلها إلى الإصدار السابق. مع Git وحده استخدم الوسوم و`git revert` ثم أعد النشر. ثبّت في الاختبارات إصداراً محدداً كي لا يتغير الاختبار عند تسجيل إصدار جديد.' },
         ],
       },
 
@@ -1385,7 +1466,9 @@ jobs:
         items: [
           '[Semantic Versioning Specification ([semver.org](https://semver.org))](https://semver.org/) — مواصفة MAJOR.MINOR.PATCH القانونية، قابلة للتطبيق مباشرة على إصدار الموجّهات',
           '[Git Documentation: git revert](https://git-scm.com/docs/git-revert) — المرجع الرسمي لآلية التراجع الرئيسية المستخدمة في سير عمل التحكم في إصدارات الموجّهات',
-          '[Braintrust: Prompt Evaluation and Versioning Guide](https://www.braintrust.dev/docs/guides/evals) — دليل تقني حول إصدار الموجّهات والاختبارات الآلية وتكامل CI/CD باستخدام أدوات مخصصة',
+          '[وثائق Langfuse: Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — وثائق المزوّد عن إصدارات الموجّهات والتسميات، قُرئت في 23 ديسمبر 2026',
+          '[وثائق LangSmith: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — وثائق المزوّد عن وسوم commit والبيئات وسجل التراجع، قُرئت في 23 ديسمبر 2026',
+          '[وثائق MLflow: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — وثائق المزوّد عن إصدارات الموجّهات غير القابلة للتعديل والأسماء البديلة، قُرئت في 23 ديسمبر 2026',
         ],
       },
     },
@@ -1393,13 +1476,13 @@ jobs:
 
   pt: {
     freshness_tier: 'evergreen',
-    theme: 'Operações e Governança de Equipe',
+    theme: 'Team Operations & Governance',
     designSkin: 'hub',
     heroImage: '/images/prompt-version-control-overview-hero-pt.webp',
     title: 'Controle de versão de prompts: rastreamento, rollback e fluxos de trabalho em equipe',
     intro: 'Prompts sem controle de versão falham silenciosamente — sem histórico de alterações, não há caminho de rollback quando uma atualização de prompt degrada a qualidade da saída ou quebra os parsers posteriores. O versionamento semântico (MAJOR.MINOR.PATCH), fluxos de trabalho de branches do Git, testes de regressão automatizados e changelogs estruturados aplicam aos prompts a mesma disciplina que as equipes de software já usam para o código.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: 'Desenvolvedores que gerenciam prompts LLM em produção, engenheiros de prompts, líderes de equipes de engenharia',
     primaryTerm: 'Controle de Versão de Prompts',
@@ -1409,7 +1492,7 @@ jobs:
     leadAnswerBlock: '**O controle de versão de prompts rastreia cada alteração de um prompt de IA usando versionamento semântico (MAJOR.MINOR.PATCH) e fluxos de trabalho do Git. Ele permite rollback instantâneo, colaboração em equipe e detecção de regressões — a mesma disciplina aplicada ao código, agora aplicada a prompts.**',
     quickFacts: [
       'Versionamento semântico para prompts: MAJOR em alterações de formato de saída que quebram compatibilidade, MINOR em melhorias de qualidade, PATCH em correções de erros tipográficos/esclarecimentos',
-      'Um git revert em um prompt leva segundos; re-testar sem histórico de versões leva horas',
+      'Um git revert em um prompt é um único comando; sem histórico de versões, é preciso reconstruir o texto antigo à mão',
       'Os changelogs de prompts requerem 5 campos: versão, data, autor, tipo de alteração (MAJOR/MINOR/PATCH) e delta de saída esperado',
       'Execute testes de regressão automatizados contra ≥10 casos de teste golden em cada PR de prompt antes da revisão manual',
       'Três padrões de branching para prompts: feature/ (nova capacidade), fix/ (regressão), experiment/ (teste A/B)',
@@ -1420,6 +1503,7 @@ jobs:
       { label: 'Configuração do fluxo de trabalho no Git', anchor: 'git-workflow' },
       { label: 'Requisitos do changelog', anchor: 'changelog' },
       { label: 'Estratégias de rollback', anchor: 'rollback' },
+      { label: 'Git ou registro de prompts', anchor: 'registry-labels' },
       { label: 'Colaboração em equipe', anchor: 'team-collaboration' },
       { label: 'Testes automatizados', anchor: 'automated-testing' },
       { label: 'Erros comuns', anchor: 'mistakes' },
@@ -1434,7 +1518,7 @@ jobs:
       headline: 'Controle de versão de prompts: rastreamento, rollback e fluxos de trabalho em equipe',
       description: 'Prompts sem controle de versão falham silenciosamente — sem histórico não há rollback. Aplique o versionamento MAJOR.MINOR.PATCH, fluxos de trabalho do Git e testes de regressão automatizados a cada alteração de prompt.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'pt-BR',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1444,8 +1528,9 @@ jobs:
       keywords: ['controle de versão de prompts', 'versionamento de prompts', 'fluxo de trabalho Git para prompts', 'gerenciamento de alterações de prompts', 'como versionar prompts de IA'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -1481,7 +1566,7 @@ jobs:
         title: 'Pontos principais',
         isTldr: true,
         content: [
-          '**Resumo:** O controle de versão de prompts aplica o versionamento semântico (MAJOR.MINOR.PATCH) e os fluxos de trabalho do Git a prompts de IA. Cada alteração cria um PR, cada PR executa testes de regressão automatizados e cada merge é marcado com uma versão. O rollback é um `git revert`. Sem controle de versão, as quedas de qualidade em produção são indetectáveis e irrecuperáveis.',
+          '**Resumo:** O controle de versão de prompts aplica o versionamento semântico (MAJOR.MINOR.PATCH) e os fluxos de trabalho do Git a prompts de IA. Cada alteração cria um PR, cada PR executa testes de regressão automatizados e cada merge é marcado com uma versão. O rollback é um `git revert`. Sem controle de versão, uma queda de qualidade é difícil de detectar e difícil de desfazer.',
         ],
         items: [
           'Aplique MAJOR.MINOR.PATCH aos prompts: MAJOR para alterações de formato de saída que quebram compatibilidade, MINOR para melhorias de qualidade, PATCH para correções de erros tipográficos/redação',
@@ -1490,7 +1575,7 @@ jobs:
           'Um changelog de prompt requer 5 campos: versão, data, autor, tipo de alteração e delta de saída esperado',
           'Rollback usando `git revert` (padrão), feature flags (sem tempo de inatividade) ou substituição de variável de ambiente (hotfix)',
           'Atribua um proprietário de prompt por área funcional para evitar conflitos de merge e responsabilidades pouco claras',
-          'Um golden test set de 10–20 entradas representativas é o mínimo para qualquer prompt de produção',
+          'Um golden test set de 10–20 entradas representativas é um ponto de partida comum para qualquer prompt de produção',
         ],
       },
       whyVersionControl: {
@@ -1604,15 +1689,35 @@ jobs:
           { 'Método de rollback': 'Substituição de variável de ambiente', 'Velocidade': 'Segundos — sem implantação de código', 'Risco': 'Médio — ignora o fluxo de trabalho de revisão normal', 'Quando usar': 'Apenas para hotfix de emergência; faça acompanhamento imediato com um PR de `git revert` adequado' },
         ],
         callouts: [
-          { type: 'Warning', label: 'Teste antes do rollback', text: 'Nunca faça rollback sem primeiro executar os testes de regressão — você pode reintroduzir um bug previamente corrigido.' },
+          { type: 'Warning', label: 'Teste antes do rollback', text: 'Execute os testes de regressão antes de fazer rollback — você pode reintroduzir um bug previamente corrigido. O bug que a versão revertida havia corrigido pode ser pior do que a regressão da qual você está escapando.' },
         ],
       },
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Quando o Git basta e quando um registro de prompts ajuda',
+        content: [
+          '**O Git cobre histórico, revisão e rollback para prompts guardados como arquivos; um registro de prompts acrescenta versões nomeadas, rótulos por ambiente e consulta em tempo de execução.** Na documentação lida em 23 de dezembro de 2026, o padrão é o mesmo entre as ferramentas: cada versão salva permanece inalterada, e um rótulo, tag ou alias móvel como `production` aponta para uma única versão. O rollback passa a ser mover o rótulo de volta, sem reimplantar a aplicação.',
+          'Segundo a documentação de cada fornecedor (lida em 23 de dezembro de 2026), o Langfuse atribui rótulos às versões de prompt, o LangSmith atribui tags de commit e mantém um histórico de rollback para os ambientes Staging e Production, e o MLflow Prompt Registry faz aliases apontarem para versões imutáveis. A PromptQuorum não testou esses produtos; recursos, planos e limites podem diferir da documentação, então confira as páginas dos fornecedores na seção Fontes.',
+          'Versione mais do que o texto. Uma versão de prompt só é reproduzível junto com o identificador do modelo, os parâmetros de amostragem, as definições de ferramentas e as variáveis de template com os quais foi executada, porque a mudança em qualquer um deles pode alterar o comportamento mesmo com o texto do prompt igual. Registre a versão do prompt em cada requisição, para rastrear um erro de produção até a versão que o atendeu.',
+        ],
+        items: [
+          'O Git sozinho costuma bastar quando uma equipe é dona dos prompts, os prompts são entregues junto com a aplicação e um rollback por meio de um deploy normal é aceitável.',
+          'Um registro ou um sistema de rótulos ajuda quando os prompts mudam mais rápido que as versões da aplicação, pessoas não técnicas editam prompts ou a produção precisa voltar a uma versão anterior sem deploy.',
+          'Separe salvar de publicar: salve uma versão para revisão e testes e publique-a movendo o rótulo depois que os testes passarem.',
+          'Nos testes, fixe uma versão exata em vez de um alias móvel; a documentação do MLflow (lida em 23 de dezembro de 2026) descreve um alias reservado que aponta para a versão mais recente e se move a cada nova versão.',
+          'Antes de publicar, defina qual gatilho causa o rollback e para qual versão você voltaria, por exemplo uma falha no golden set ou mais erros de formato.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'Registre a versão', text: 'Sem a versão do prompt no log de cada requisição, um registro mostra quais versões existiram, mas não qual delas produziu uma resposta específica.' },
+        ],
+      },
+
       teamCollaboration: {
         id: 'team-collaboration',
         title: 'Como as equipes colaboram em alterações de prompts sem conflitos',
         content: [
           '**A propriedade previne os conflitos de merge: atribua um proprietário de prompt por área funcional, e todas as alterações nesse prompt requerem a revisão desse proprietário.** Sem propriedade clara, dois engenheiros editam o mesmo prompt em paralelo e o merge posterior sobrescreve silenciosamente a alteração anterior.',
-          'Dois padrões de repositório funcionam para equipes: (1) Monorepo com diretório `/prompts/` — melhor quando os prompts estão intimamente acoplados a um único serviço. (2) Repositório ou pacote de prompts dedicado — melhor quando os prompts são compartilhados entre múltiplos serviços.',
+          'Dois padrões de repositório funcionam para equipes: (1) Monorepo com diretório `/prompts/` — melhor quando os prompts estão intimamente acoplados a um único serviço e as alterações de prompt precisam ser implantadas junto com o app. (2) Repositório ou pacote de prompts dedicado — melhor quando os prompts são compartilhados entre múltiplos serviços ou quando engenheiros de prompts precisam de ciclos de revisão independentes, sem acesso ao repositório do app.',
         ],
         callouts: [
           { type: 'Best Practice', label: 'Modelo de propriedade', text: 'Atribua um proprietário de prompt por área funcional. Cada alteração nesse prompt passa pela revisão desse proprietário — sem exceções.' },
@@ -1623,21 +1728,21 @@ jobs:
         title: 'O que os testes automatizados detectam antes que uma alteração de prompt seja implantada',
         content: [
           '**Os testes de regressão detectam quebras de formato; o LLM-as-judge detecta quedas de qualidade.** Quatro tipos de teste cobrem os principais modos de falha antes que uma alteração de prompt chegue à produção.',
-          'Os quatro tipos de teste: (1) Validação de formato — verifica se a saída corresponde ao schema esperado. Executa em milissegundos e detecta as alterações problemáticas mais comuns. (2) Comparação de golden set — compara a saída com respostas corretas verificadas manualmente em 10–20 entradas representativas. (3) Flag de alucinação — detecta afirmações factuais na saída não baseadas no contexto fornecido. (4) Verificação de latência — verifica se o tempo de resposta mediano permanece dentro de um intervalo aceitável (por exemplo, p95 ≤ 3s).',
+          'Os quatro tipos de teste: (1) Validação de formato — verifica se a saída corresponde ao schema esperado (estrutura JSON, campos obrigatórios, tipos de dados). Executa em milissegundos e detecta as alterações problemáticas mais comuns. (2) Comparação de golden set — compara a saída com respostas corretas verificadas manualmente em 10–20 entradas representativas. Métricas de LLM-as-judge ou de similaridade de strings pontuam a comparação. (3) Flag de alucinação — detecta afirmações factuais na saída não baseadas no contexto fornecido. Sinalize qualquer resposta que afirme fatos ausentes na entrada. (4) Verificação de latência — verifica se o tempo de resposta mediano permanece dentro de um intervalo aceitável (por exemplo, p95 ≤ 3s). Detecta prompts que causam computação excessiva do modelo.',
         ],
         callouts: [
-          { type: 'Key Point', label: 'Conjunto de testes mínimo', text: 'Um golden test set de 10–20 entradas representativas é o mínimo para qualquer prompt de produção. Cubra: caminho feliz, casos limite (entrada vazia/muito longa), entradas adversariais e modos de falha conhecidos.' },
+          { type: 'Key Point', label: 'Conjunto de testes inicial', text: 'Um golden test set de 10–20 entradas representativas é um ponto de partida prático para qualquer prompt de produção (regra prática da PromptQuorum, não uma norma). Cubra: caminho feliz, casos limite (entrada vazia/muito longa), entradas adversariais e modos de falha conhecidos.' },
         ],
       },
       mistakes: {
         id: 'mistakes',
         title: 'Erros comuns no controle de versão de prompts',
         mistakes: [
-          { mistake: 'Sem esquema de versionamento desde o primeiro dia', problem: 'Alterações problemáticas silenciosas são implantadas quando a equipe cresce e múltiplos engenheiros editam prompts sem uma convenção de versionamento compartilhada', fix: 'Adote MAJOR.MINOR.PATCH desde o primeiro prompt em produção' },
-          { mistake: 'Armazenar os prompts dentro do código da aplicação em vez de um diretório `/prompts/`', problem: 'Os prompts enterrados no código da aplicação não podem ser revisados, testados nem versionados de forma independente', fix: 'Mova todos os prompts para `/prompts/` com os fixtures de teste em `/prompts/tests/`' },
-          { mistake: 'Sem requisito de changelog por PR', problem: 'Quando uma regressão aparece semanas depois, não há registro do que mudou, quando nem por quê', fix: 'Torne obrigatória uma entrada em CHANGELOG.md como requisito do PR por meio de uma verificação de CI' },
-          { mistake: 'Testar apenas o caminho feliz', problem: 'Os casos limite que funcionam na versão anterior falham silenciosamente após uma alteração de prompt', fix: 'Exija um mínimo de 10 casos de teste golden incluindo pelo menos 2 casos limite e 1 entrada adversarial' },
-          { mistake: 'Fazer rollback sem executar testes de regressão', problem: 'A versão revertida reintroduz um bug que a alteração agora revertida havia corrigido', fix: 'Sempre execute o conjunto de regressão completo antes de fazer merge de um PR de reversão' },
+          { mistake: 'Sem esquema de versionamento desde o primeiro dia', problem: 'Alterações problemáticas silenciosas são implantadas quando a equipe cresce e múltiplos engenheiros editam prompts sem uma convenção de versionamento compartilhada', fix: 'Adote MAJOR.MINOR.PATCH desde o primeiro prompt em produção — mesmo que hoje só um engenheiro escreva prompts, a próxima pessoa contratada herda o sistema' },
+          { mistake: 'Armazenar os prompts dentro do código da aplicação em vez de um diretório `/prompts/`', problem: 'Os prompts enterrados no código da aplicação não podem ser revisados, testados nem versionados de forma independente — eles mudam a cada deploy da aplicação', fix: 'Mova todos os prompts para `/prompts/` com os fixtures de teste em `/prompts/tests/`. Isso os torna revisáveis como artefatos independentes, sem mexer no código da aplicação' },
+          { mistake: 'Sem requisito de changelog por PR', problem: 'Quando uma regressão aparece semanas depois, não há registro do que mudou, quando nem por quê — o que força uma arqueologia demorada no git log', fix: 'Torne obrigatória uma entrada em CHANGELOG.md como requisito do PR por meio de uma verificação de CI — o PR falha se não existir entrada de changelog para o arquivo de prompt alterado' },
+          { mistake: 'Testar apenas o caminho feliz', problem: 'Os casos limite que funcionam na versão anterior falham silenciosamente após uma alteração de prompt — detectados apenas por reclamações de usuários ou por erros de parsing posteriores em produção', fix: 'Exija um mínimo de 10 casos de teste golden incluindo pelo menos 2 casos limite e 1 entrada adversarial — nenhum PR é mesclado sem a suíte de testes completa passar' },
+          { mistake: 'Fazer rollback sem executar testes de regressão', problem: 'A versão revertida reintroduz um bug que a alteração agora revertida havia corrigido, criando uma segunda regressão sobre a primeira', fix: 'Execute o conjunto de regressão completo antes de fazer merge de um PR de reversão — trate commits de rollback como alterações de produção que exigem o mesmo gate de testes das alterações novas' },
         ],
       },
       regionalConsiderations: {
@@ -1652,14 +1757,17 @@ jobs:
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'O que é controle de versão de prompts?', a: 'O controle de versão de prompts é um sistema que rastreia cada alteração de um prompt de IA, permite o rollback para qualquer versão anterior e registra o autor e o motivo de cada modificação. Aplica o versionamento semântico (MAJOR.MINOR.PATCH) aos prompts: MAJOR para alterações de formato de saída que quebram compatibilidade, MINOR para melhorias de qualidade, PATCH para correções de erros tipográficos/redação.' },
-          { q: 'Preciso de um repositório Git separado para prompts ou posso usar meu repositório de aplicação existente?', a: 'Para equipes de menos de 5 engenheiros ou menos de 20 prompts: use um diretório /prompts/ no seu repositório de aplicação existente. Para equipes maiores ou quando os prompts são compartilhados entre múltiplos serviços: um repositório de prompts dedicado oferece propriedade mais clara, versionamento independente e controle de acesso.' },
-          { q: 'Em que o versionamento de prompts difere do versionamento de modelos?', a: 'O versionamento de prompts rastreia as alterações nas instruções de texto que você envia a um modelo. O versionamento de modelos rastreia qual versão de IA sua aplicação chama. Ambos requerem controle de versão separado. Quando você muda o modelo de destino, trate-o como um incremento MAJOR da versão do prompt.' },
-          { q: 'Qual é o tamanho mínimo recomendado de um conjunto de testes para um prompt de produção?', a: '10–20 casos de teste golden é o mínimo. Cubra: caminho feliz, casos limite (entrada vazia, entrada muito longa), entradas adversariais e modos de falha conhecidos.' },
-          { q: 'Como gerencio o versionamento quando o mesmo prompt é usado em diferentes modelos?', a: 'Mantenha um histórico de versões separado por combinação prompt+modelo. Use um cabeçalho de metadados no arquivo de prompt: `# version: X.Y.Z | model: model-a`. Ao implantar em um novo modelo, crie um novo arquivo variante em vez de sobrescrever o existente.' },
-          { q: 'Cada alteração de redação deve incrementar a versão?', a: 'Sim — cada alteração incrementa a versão em algum nível. Correções de erros tipográficos: PATCH. Melhorias de qualidade sem alterações de formato: MINOR. Alterações de formato/estrutura que quebram os parsers posteriores: MAJOR. Nunca omita o incremento de versão.' },
-          { q: 'Quais ferramentas suportam o controle de versão de prompts de forma nativa?', a: 'Braintrust e PromptLayer fornecem versionamento nativo de prompts. PromptQuorum adiciona validação multi-modelo — execute um prompt versionado em mais de 25 provedores para confirmar consistência antes da implantação.' },
-          { q: 'Como faço rollback de um prompt se não uso Git?', a: 'Se você usa uma plataforma de gerenciamento de prompts (Braintrust, PromptLayer), use o histórico de versões integrado para reverter para a versão aprovada anterior. No futuro, adicione pelo menos um arquivo CHANGELOG.md — mesmo sem Git, isso dá a você uma referência de rollback.' },
+          { q: 'O que é controle de versão de prompts?', a: 'O controle de versão de prompts é um sistema que rastreia cada alteração de um prompt de IA, permite o rollback para qualquer versão anterior e registra o autor e o motivo de cada modificação. Aplica o versionamento semântico (MAJOR.MINOR.PATCH) aos prompts: MAJOR para alterações de formato de saída que quebram compatibilidade, MINOR para melhorias de qualidade, PATCH para correções de erros tipográficos/redação. Os prompts são armazenados no Git como arquivos de texto, as alterações passam por revisão de PR e os lançamentos são marcados com tags.' },
+          { q: 'Preciso de um repositório Git separado para prompts ou posso usar meu repositório de aplicação existente?', a: 'Para equipes de menos de 5 engenheiros ou menos de 20 prompts: use um diretório /prompts/ no seu repositório de aplicação existente. Para equipes maiores ou quando os prompts são compartilhados entre múltiplos serviços: um repositório de prompts dedicado oferece propriedade mais clara, versionamento independente e controle de acesso. Use o repositório da aplicação se os prompts estiverem fortemente acoplados à lógica do app; use um repositório separado se os prompts atendem a vários serviços ou equipes.' },
+          { q: 'Em que o versionamento de prompts difere do versionamento de modelos?', a: 'O versionamento de prompts rastreia as alterações nas instruções de texto que você envia a um modelo. O versionamento de modelos rastreia qual modelo de IA e qual versão sua aplicação chama. Ambos requerem controle de versão separado. Quando você muda o modelo de destino, trate-o como um incremento MAJOR da versão do prompt mesmo que o texto do prompt seja idêntico — modelos diferentes respondem de forma diferente ao mesmo prompt.' },
+          { q: 'Qual é o tamanho mínimo recomendado de um conjunto de testes para um prompt de produção?', a: 'Um golden test set de 10–20 casos é um ponto de partida comum; a PromptQuorum usa isso como regra prática, e nenhuma norma fixa um número. Cubra: caminho feliz, casos limite (entrada vazia, entrada muito longa), entradas adversariais (tentativas de sobrescrever instruções) e modos de falha conhecidos. Conjuntos muito pequenos deixam passar casos limite, e conjuntos muito grandes custam caro para manter; amplie o conjunto quando uma falha real mostrar uma lacuna.' },
+          { q: 'Como gerencio o versionamento quando o mesmo prompt é usado em diferentes modelos?', a: 'Mantenha um histórico de versões separado por combinação prompt+modelo. Use um cabeçalho de metadados no arquivo de prompt: `# version: X.Y.Z | model: model-a`. Ao implantar em um novo modelo, crie um novo arquivo variante em vez de sobrescrever o existente. Execute o golden test set completo em cada variante de modelo antes de promover.' },
+          { q: 'Cada alteração de redação deve incrementar a versão?', a: 'Sim — cada alteração incrementa a versão em algum nível. Correções de erros tipográficos: PATCH. Melhorias de qualidade sem alterações de formato: MINOR. Alterações de formato/estrutura que quebram os parsers posteriores: MAJOR. Não pule o incremento de versão — mesmo pequenas alterações de redação podem afetar o comportamento do modelo de forma inesperada, e uma alteração sem versão é difícil de reverter.' },
+          { q: 'Quais ferramentas suportam o controle de versão de prompts de forma nativa?', a: 'Além do Git sozinho, a documentação (lida em 23 de dezembro de 2026) descreve versionamento nativo de prompts no Langfuse, no LangSmith e no MLflow Prompt Registry (veja a pergunta acima e a seção Fontes). A PromptQuorum não os testou. A [PromptQuorum](/pt/how-it-works) pode enviar o mesmo prompt versionado a vários modelos ao mesmo tempo, para você comparar as saídas antes da implantação. Para configurações mais simples, o Git com um diretório /prompts/ cobre diff, histórico e rollback.' },
+          { q: 'Como faço rollback de um prompt se não uso Git?', a: 'Se você usa uma ferramenta de gerenciamento de prompts como Langfuse, LangSmith ou MLflow Prompt Registry, a documentação (lida em 23 de dezembro de 2026) descreve devolver um rótulo, ambiente ou alias à versão anterior; a PromptQuorum não testou essas ferramentas. Se você guarda os prompts em variáveis de ambiente, faça um backup antes de cada alteração e restaure pelo seu pipeline de deploy. Daqui em diante, adicione pelo menos um arquivo CHANGELOG.md — mesmo sem Git, ele dá uma referência de rollback.' },
+          { q: 'Quais ferramentas suportam rollback e histórico de versões de prompts?', a: 'O Git sozinho oferece os dois para prompts guardados como arquivos: `git log` mostra o histórico e `git revert` desfaz uma alteração. Entre as ferramentas dedicadas, a documentação (lida em 23 de dezembro de 2026) descreve o Langfuse (versões e rótulos como `production`, e o rollback move o rótulo), o LangSmith (tags de commit e ambientes Staging e Production com histórico de rollback) e o MLflow Prompt Registry (versões imutáveis e aliases). A PromptQuorum não testou esses produtos; consulte a documentação atual e os limites de plano de cada fornecedor.' },
+          { q: 'Como rastrear um erro de produção até uma versão de prompt?', a: 'Anexe o identificador da versão do prompt, o identificador do modelo e os principais parâmetros a cada requisição, como metadados nos seus logs ou traces. Quando um erro aparecer, filtre por essa versão para ver se ele começou em um release específico. Sem esse registro, o histórico de versões mostra o que existia, mas não o que atendeu uma requisição concreta. Verifique suas regras de privacidade antes de registrar entradas e saídas, pois elas podem conter dados pessoais.' },
+          { q: 'Como versiono e faço rollback de prompts entre ambientes?', a: 'Trate cada alteração como uma versão própria e inalterável e use rótulos ou tags como `staging` e `production` para indicar qual versão cada ambiente executa. Promova uma versão movendo o rótulo depois que os testes passarem; o rollback devolve o rótulo à versão anterior. Só com Git, use tags e `git revert` e reimplante. Nos testes, fixe uma versão exata para que o teste não mude quando uma nova versão for registrada.' },
         ],
       },
       relatedReading: {
@@ -1679,7 +1787,9 @@ jobs:
         items: [
           '[Semantic Versioning Specification ([semver.org](https://semver.org))](https://semver.org/) — Especificação canônica MAJOR.MINOR.PATCH, diretamente aplicável ao versionamento de prompts',
           '[Git Documentation: git revert](https://git-scm.com/docs/git-revert) — Referência oficial para o mecanismo de rollback principal',
-          '[Braintrust: Prompt Evaluation and Versioning Guide](https://www.braintrust.dev/docs/guides/evals) — Guia técnico sobre versionamento de prompts, testes automatizados e integração CI/CD',
+          '[Documentação do Langfuse: Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — Documentação do fornecedor sobre versões e rótulos de prompts, lida em 23 de dezembro de 2026',
+          '[Documentação do LangSmith: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — Documentação do fornecedor sobre tags de commit, ambientes e histórico de rollback, lida em 23 de dezembro de 2026',
+          '[Documentação do MLflow: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — Documentação do fornecedor sobre versões imutáveis de prompts e aliases, lida em 23 de dezembro de 2026',
         ],
       },
     },
@@ -1687,13 +1797,13 @@ jobs:
 
   fr: {
     freshness_tier: 'evergreen',
-    theme: 'Opérations d\'équipe & Gouvernance',
+    theme: 'Team Operations & Governance',
     designSkin: 'hub',
     heroImage: '/images/prompt-version-control-overview-hero-fr.webp',
     title: 'Gestion de versions des prompts : Suivi, Rollback & Workflows d\'équipe',
     intro: 'Les prompts non versionnés échouent silencieusement — sans historique des changements, il n\'existe pas de chemin de rollback quand une mise à jour dégrade la qualité des sorties ou brise les parseurs en aval. Le versioning sémantique (MAJOR.MINOR.PATCH), les workflows git, les tests de régression automatisés et les changelogs structurés appliquent aux prompts la même discipline que les équipes logicielles utilisent déjà pour le code.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: 'Développeurs qui gèrent des prompts LLM en production, ingénieurs prompt, responsables d\'équipes techniques',
     primaryTerm: 'Gestion de versions des prompts',
@@ -1703,7 +1813,7 @@ jobs:
     leadAnswerBlock: '**La gestion de versions des prompts trace chaque modification d\'un prompt IA via le versioning sémantique (MAJOR.MINOR.PATCH) et des workflows git. Elle permet un rollback immédiat, la collaboration d\'équipe et la détection de régressions — la même discipline que pour le code, appliquée aux prompts.**',
     quickFacts: [
       'Versioning sémantique pour les prompts : MAJOR pour les changements de format de sortie, MINOR pour les améliorations de qualité, PATCH pour les corrections de fautes/clarifications',
-      'Un `git revert` sur un prompt prend quelques secondes ; retester sans historique de versions prend des heures',
+      'Un `git revert` sur un prompt tient en une seule commande ; sans historique de versions, il faut reconstituer l\'ancien texte à la main',
       'Un changelog de prompt exige 5 champs : version, date, auteur, type de changement (MAJOR/MINOR/PATCH) et delta de sortie attendu',
       'Lancer des tests de régression automatisés sur ≥10 cas de tests de référence pour chaque PR avant toute révision manuelle',
       'Trois schémas de branches pour les prompts : feature/ (nouvelle fonctionnalité), fix/ (régression), experiment/ (test A/B)',
@@ -1714,6 +1824,7 @@ jobs:
       { label: 'Mise en place du workflow git', anchor: 'git-workflow' },
       { label: 'Exigences du changelog', anchor: 'changelog' },
       { label: 'Stratégies de rollback', anchor: 'rollback' },
+      { label: 'Git ou registre de prompts', anchor: 'registry-labels' },
       { label: 'Collaboration d\'équipe', anchor: 'team-collaboration' },
       { label: 'Tests automatisés', anchor: 'automated-testing' },
       { label: 'Erreurs courantes', anchor: 'mistakes' },
@@ -1728,7 +1839,7 @@ jobs:
       headline: 'Gestion de versions des prompts : Suivi, Rollback & Workflows d\'équipe',
       description: 'Prompts non versionnés : aucun rollback possible sans historique. Appliquez MAJOR.MINOR.PATCH et des workflows git à chaque modification de prompt.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'fr',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1738,8 +1849,9 @@ jobs:
       keywords: ['gestion de versions des prompts', 'versioning de prompts', 'workflow git pour prompts', 'gestion des changements de prompts', 'versionner les prompts IA'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -1776,7 +1888,7 @@ jobs:
         title: 'Points clés',
         isTldr: true,
         content: [
-          '**Résumé :** La gestion de versions des prompts applique le versioning sémantique (MAJOR.MINOR.PATCH) et les workflows git aux prompts IA. Chaque modification crée une PR, chaque PR exécute des tests de régression automatisés, et chaque fusion est taguée avec une version. Le rollback s\'effectue via `git revert`. Sans contrôle de version, les baisses de qualité en production sont indétectables et irrécupérables.',
+          '**Résumé :** La gestion de versions des prompts applique le versioning sémantique (MAJOR.MINOR.PATCH) et les workflows git aux prompts IA. Chaque modification crée une PR, chaque PR exécute des tests de régression automatisés, et chaque fusion est taguée avec une version. Le rollback s\'effectue via `git revert`. Sans contrôle de version, une baisse de qualité est difficile à détecter et difficile à annuler.',
         ],
         items: [
           'Appliquer MAJOR.MINOR.PATCH aux prompts : MAJOR pour les changements de format de sortie, MINOR pour les améliorations de qualité, PATCH pour les corrections de fautes',
@@ -1785,7 +1897,7 @@ jobs:
           'Un changelog de prompt exige 5 champs : version, date, auteur, type de changement et delta de sortie attendu',
           'Rollback via `git revert` (standard), feature flags (zéro temps d\'arrêt) ou surcharge de variable d\'environnement (hotfix)',
           'Désigner un propriétaire de prompt par domaine fonctionnel pour éviter les conflits de fusion et les responsabilités floues',
-          'Un jeu de tests de référence de 10 à 20 entrées représentatives est le minimum pour tout prompt en production',
+          'Un jeu de tests de référence de 10 à 20 entrées représentatives est un point de départ courant pour tout prompt en production',
         ],
       },
 
@@ -1901,7 +2013,27 @@ jobs:
           { 'Méthode de rollback': 'Surcharge de variable d\'environnement', 'Rapidité': 'Quelques secondes — aucun déploiement de code', 'Risque': 'Moyen — contourne le workflow de révision habituel', "Quand l'utiliser": 'Hotfix d\'urgence uniquement ; suivre immédiatement d\'une PR `git revert` standard' },
         ],
         callouts: [
-          { type: 'Warning', label: 'Tester avant le rollback', text: 'N\'effectuez jamais un rollback sans avoir d\'abord lancé les tests de régression — vous pourriez réintroduire un bug précédemment corrigé. Le bug que la version annulée avait corrigé pourrait être pire que la régression que vous fuyez.' },
+          { type: 'Warning', label: 'Tester avant le rollback', text: 'Lancez les tests de régression avant tout rollback — vous pourriez réintroduire un bug précédemment corrigé. Le bug que la version annulée avait corrigé pourrait être pire que la régression que vous fuyez.' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Quand git suffit et quand un registre de prompts aide',
+        content: [
+          '**Git couvre l\'historique, la relecture et le rollback pour des prompts stockés sous forme de fichiers ; un registre de prompts ajoute des versions nommées, des étiquettes par environnement et une lecture à l\'exécution.** Dans les documentations lues le 23 décembre 2026, le schéma est le même d\'un outil à l\'autre : chaque version enregistrée reste inchangée, et une étiquette, un tag ou un alias déplaçable comme `production` pointe vers une seule version. Un rollback consiste alors à replacer l\'étiquette, sans redéployer l\'application.',
+          'Selon la documentation propre à chaque éditeur (lue le 23 décembre 2026), Langfuse attribue des étiquettes aux versions de prompt, LangSmith attribue des tags de commit et conserve un historique de rollback pour ses environnements Staging et Production, et le MLflow Prompt Registry fait pointer des alias vers des versions immuables. PromptQuorum n\'a pas testé ces produits ; les fonctions, les offres et les limites peuvent différer de la documentation. Consultez les pages des éditeurs dans la section Sources.',
+          'Versionnez plus que le texte. Une version de prompt n\'est reproductible qu\'avec l\'identifiant du modèle, les paramètres d\'échantillonnage, les définitions d\'outils et les variables de gabarit avec lesquels elle a tourné, car un changement de l\'un d\'eux peut modifier le comportement alors que le texte du prompt reste identique. Consignez la version du prompt à chaque requête, afin de remonter d\'une erreur de production à la version qui l\'a servie.',
+        ],
+        items: [
+          'Git seul suffit souvent lorsqu\'une seule équipe possède les prompts, que les prompts sont livrés avec l\'application et qu\'un rollback via un déploiement normal est acceptable.',
+          'Un registre ou un système d\'étiquettes aide lorsque les prompts changent plus vite que les versions de l\'application, que des personnes non techniques modifient les prompts ou que la production doit revenir à une version plus ancienne sans déploiement.',
+          'Séparez l\'enregistrement et la publication : enregistrez une version pour la relecture et les tests, puis publiez-la en déplaçant l\'étiquette une fois les tests réussis.',
+          'Dans les tests, épinglez une version exacte plutôt qu\'un alias mobile ; la documentation de MLflow (lue le 23 décembre 2026) décrit un alias réservé qui pointe vers la version la plus récente et se déplace à chaque nouvelle version.',
+          'Avant la publication, fixez le déclencheur du rollback et la version vers laquelle vous reviendriez, par exemple un échec du jeu de référence ou une hausse des erreurs de format.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'Consigner la version', text: 'Sans la version du prompt dans le journal de chaque requête, un registre montre quelles versions ont existé, mais pas laquelle a produit une réponse donnée.' },
         ],
       },
 
@@ -1925,7 +2057,7 @@ jobs:
           'Les quatre types de tests : (1) Validation de format — vérifie que la sortie correspond au schéma attendu (structure JSON, champs obligatoires, types de données). S\'exécute en millisecondes et détecte les changements problématiques les plus courants. (2) Comparaison de référence — compare la sortie à des réponses correctes vérifiées manuellement sur 10 à 20 entrées représentatives. Un LLM-évaluateur ou des métriques de similarité textuelle notent la comparaison. (3) Détection d\'hallucinations — identifie les affirmations factuelles dans la sortie qui ne sont pas ancrées dans le contexte fourni. Signale toute réponse qui affirme des faits absents de l\'entrée. (4) Vérification de latence — vérifie que le temps de réponse médian reste dans une plage acceptable (ex. : p95 ≤ 3 s). Détecte les prompts qui induisent un calcul excessif.',
         ],
         callouts: [
-          { type: 'Key Point', label: 'Jeu de tests minimal', text: 'Un jeu de tests de référence de 10 à 20 entrées représentatives est le minimum pour tout prompt en production. Couvrir : le chemin nominal, les cas limites (entrée vide ou très longue), les entrées adversariales et les modes de défaillance connus.' },
+          { type: 'Key Point', label: 'Jeu de tests de départ', text: 'Un jeu de tests de référence de 10 à 20 entrées représentatives est un point de départ pratique pour tout prompt en production (règle empirique de PromptQuorum, pas une norme). Couvrir : le chemin nominal, les cas limites (entrée vide ou très longue), les entrées adversariales et les modes de défaillance connus.' },
         ],
       },
 
@@ -1977,11 +2109,14 @@ jobs:
           { q: 'Qu\'est-ce que la gestion de versions des prompts ?', a: 'La gestion de versions des prompts est un système qui trace chaque modification d\'un prompt IA, permet de revenir à toute version précédente et enregistre l\'auteur et la raison de chaque changement. Elle applique le versioning sémantique (MAJOR.MINOR.PATCH) aux prompts : MAJOR pour les changements de format de sortie, MINOR pour les améliorations de qualité, PATCH pour les corrections de fautes. Les prompts sont stockés en tant que fichiers texte dans git, les changements passent par une pull request, et les versions sont taguées.' },
           { q: 'Faut-il un dépôt git séparé pour les prompts ou peut-on utiliser le dépôt applicatif existant ?', a: 'Pour les équipes de moins de 5 personnes ou avec moins de 20 prompts : un répertoire /prompts/ dans le dépôt existant suffit. Pour les équipes plus grandes ou quand les prompts sont partagés entre plusieurs services : un dépôt dédié offre une propriété plus claire, un versioning indépendant et un contrôle d\'accès. Utilisez le dépôt applicatif si les prompts sont étroitement couplés à la logique métier ; un dépôt séparé s\'ils servent plusieurs services ou équipes.' },
           { q: 'Quelle est la différence entre le versioning des prompts et le versioning des modèles ?', a: 'Le versioning des prompts trace les changements dans les instructions textuelles envoyées à un modèle. Le versioning des modèles trace quel modèle d\'IA et quelle version votre application appelle. Les deux nécessitent un contrôle de version distinct. Quand vous changez de modèle cible, traitez-le comme un bump MAJOR du prompt, même si le texte est identique — des modèles différents répondent différemment au même prompt.' },
-          { q: 'Quelle est la taille minimale recommandée d\'un jeu de tests pour un prompt en production ?', a: '10 à 20 cas de tests de référence est le minimum. Couvrir : le chemin nominal, les cas limites (entrée vide, entrée très longue), les entrées adversariales (tentatives de contourner les instructions) et les modes de défaillance connus. Moins de 10 cas passe à côté de trop nombreux cas limites ; plus de 50 est coûteux à maintenir sans bénéfice proportionnel.' },
+          { q: 'Quelle est la taille minimale recommandée d\'un jeu de tests pour un prompt en production ?', a: 'Un jeu de 10 à 20 cas de test de référence est un point de départ courant ; PromptQuorum l\'utilise comme règle empirique, aucune norme ne fixe de nombre. Couvrir : le chemin nominal, les cas limites (entrée vide, entrée très longue), les entrées adversariales (tentatives de contourner les instructions) et les modes de défaillance connus. Un jeu très petit manque des cas limites, un jeu très grand coûte cher à maintenir ; élargissez-le quand un échec réel révèle une lacune.' },
           { q: 'Comment gérer le versioning quand le même prompt est utilisé sur plusieurs modèles ?', a: 'Maintenez un historique de versions distinct par combinaison prompt+modèle. Utilisez un en-tête de métadonnées dans votre fichier de prompt : `# version: X.Y.Z | model: model-a`. Lors du déploiement sur un nouveau modèle, créez un nouveau fichier de variante plutôt que d\'écraser l\'existant. Exécutez votre jeu de tests de référence complet sur chaque variante de modèle avant de la promouvoir en production.' },
-          { q: 'Faut-il incrémenter la version pour chaque modification de formulation ?', a: 'Oui — chaque changement incrémente la version à un niveau quelconque. Corrections de fautes : PATCH. Améliorations de qualité sans changement de format : MINOR. Changements de format ou de structure qui brisent les parseurs en aval : MAJOR. Ne jamais sauter l\'incrément — même un petit changement de formulation peut modifier le comportement du modèle de façon inattendue, et un changement non versionné ne peut pas être annulé.' },
-          { q: 'Quels outils supportent nativement la gestion de versions des prompts ?', a: 'Braintrust et PromptLayer proposent un versioning natif des prompts avec des tableaux de bord permettant de comparer les versions, d\'exécuter des évaluations et de consulter l\'historique des diffs. LangSmith intègre le suivi de versions dans son hub. Pour des configurations plus simples, git avec un répertoire /prompts/ fonctionne bien — les prompts sont des fichiers texte, et git gère nativement le diff, l\'historique et le rollback.' },
-          { q: 'Comment faire un rollback de prompt sans git ?', a: 'Si vous utilisez une plateforme de gestion de prompts (Braintrust, PromptLayer), utilisez l\'historique de versions intégré pour revenir à la version précédente approuvée. Si vos prompts sont stockés dans des variables d\'environnement, conservez une sauvegarde avant chaque changement et restaurez-la via votre pipeline de déploiement. Pour la suite, ajoutez au minimum un fichier CHANGELOG.md — même sans git, il vous donnera une référence de rollback.' },
+          { q: 'Faut-il incrémenter la version pour chaque modification de formulation ?', a: 'Oui — chaque changement incrémente la version à un niveau quelconque. Corrections de fautes : PATCH. Améliorations de qualité sans changement de format : MINOR. Changements de format ou de structure qui brisent les parseurs en aval : MAJOR. Ne jamais sauter l\'incrément — même un petit changement de formulation peut modifier le comportement du modèle de façon inattendue, et un changement non versionné est difficile à annuler.' },
+          { q: 'Quels outils supportent nativement la gestion de versions des prompts ?', a: 'Outre git seul, la documentation (lue le 23 décembre 2026) décrit un versioning de prompts natif dans Langfuse, LangSmith et le MLflow Prompt Registry (voir la question ci-dessus et la section Sources). PromptQuorum ne les a pas testés. [PromptQuorum](/fr/how-it-works) peut envoyer le même prompt versionné à plusieurs modèles à la fois pour comparer les sorties avant le déploiement. Pour les configurations simples, git avec un répertoire /prompts/ couvre le diff, l\'historique et le rollback.' },
+          { q: 'Comment faire un rollback de prompt sans git ?', a: 'Si vous utilisez un outil de gestion de prompts comme Langfuse, LangSmith ou le MLflow Prompt Registry, la documentation (lue le 23 décembre 2026) décrit le retour d\'une étiquette, d\'un environnement ou d\'un alias à la version précédente ; PromptQuorum n\'a pas testé ces outils. Si vos prompts sont dans des variables d\'environnement, sauvegardez l\'état avant chaque modification et restaurez-le via votre pipeline de déploiement. Ajoutez au minimum un fichier CHANGELOG.md : même sans git, il donne une référence de rollback.' },
+          { q: 'Quels outils prennent en charge le rollback et l\'historique des versions de prompts ?', a: 'Git seul gère les deux pour des prompts stockés sous forme de fichiers : `git log` montre l\'historique, `git revert` annule une modification. Parmi les outils dédiés, la documentation (lue le 23 décembre 2026) décrit Langfuse (versions et étiquettes comme `production`, le rollback déplace l\'étiquette), LangSmith (tags de commit et environnements Staging et Production avec historique de rollback) et le MLflow Prompt Registry (versions immuables et alias). PromptQuorum n\'a pas testé ces produits ; consultez la documentation actuelle et les limites d\'offre de chaque éditeur.' },
+          { q: 'Comment remonter d\'une erreur de production à une version de prompt ?', a: 'Joignez à chaque requête l\'identifiant de version du prompt, l\'identifiant du modèle et les principaux paramètres, sous forme de métadonnées dans vos journaux ou traces. Quand une erreur apparaît, filtrez sur cette version pour voir si elle a commencé avec une publication précise. Sans cette trace, l\'historique des versions montre ce qui existait, mais pas ce qui a servi une requête donnée. Vérifiez vos règles de confidentialité avant de consigner entrées et sorties, car elles peuvent contenir des données personnelles.' },
+          { q: 'Comment versionner les prompts et revenir en arrière d\'un environnement à l\'autre ?', a: 'Gardez chaque modification comme une version distincte et inchangée, et utilisez des étiquettes ou tags comme `staging` et `production` pour indiquer la version exécutée par chaque environnement. Promouvez une version en déplaçant l\'étiquette une fois les tests réussis ; le rollback replace l\'étiquette sur la version précédente. Avec git seul, utilisez des tags et `git revert`, puis redéployez. Dans les tests, épinglez une version exacte pour que le test ne change pas quand une nouvelle version est enregistrée.' },
         ],
       },
 
@@ -2003,7 +2138,9 @@ jobs:
         items: [
           '[Spécification Semantic Versioning ([semver.org](https://semver.org))](https://semver.org/) — Spécification canonique MAJOR.MINOR.PATCH, directement applicable au versioning des prompts',
           '[Documentation Git : git revert](https://git-scm.com/docs/git-revert) — Référence officielle pour le mécanisme de rollback principal utilisé dans les workflows de versioning des prompts',
-          '[Braintrust : Guide d\'évaluation et de versioning des prompts](https://www.braintrust.dev/docs/guides/evals) — Guide technique sur le versioning, les tests automatisés et l\'intégration CI/CD avec des outils dédiés',
+          '[Documentation Langfuse : Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — Documentation de l\'éditeur sur les versions et étiquettes de prompts, lue le 23 décembre 2026',
+          '[Documentation LangSmith : Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — Documentation de l\'éditeur sur les tags de commit, les environnements et l\'historique de rollback, lue le 23 décembre 2026',
+          '[Documentation MLflow : Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — Documentation de l\'éditeur sur les versions immuables de prompts et les alias, lue le 23 décembre 2026',
         ],
       },
     },
@@ -2011,13 +2148,13 @@ jobs:
 
   ja: {
     freshness_tier: 'evergreen',
-    theme: 'チーム運用 & ガバナンス',
+    theme: 'Team Operations & Governance',
     designSkin: 'hub',
     heroImage: '/images/prompt-version-control-overview-hero-ja.webp',
     title: 'プロンプトのバージョン管理：追跡・ロールバック・チームワークフロー',
     intro: 'バージョン管理のないプロンプトはサイレントに失敗します。変更履歴がなければ、プロンプト更新で出力品質が低下した際のロールバック手段がありません。セマンティックバージョニング（MAJOR.MINOR.PATCH）・Gitブランチワークフロー・自動回帰テストにより、ソフトウェア開発チームがコードに適用する規律をプロンプト管理にも実現できます。',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: 'プロダクション環境でLLMプロンプトを管理する開発者、プロンプトエンジニア、エンジニアリングチームリード',
     primaryTerm: 'プロンプトのバージョン管理',
@@ -2027,7 +2164,7 @@ jobs:
     leadAnswerBlock: '**プロンプトのバージョン管理は、セマンティックバージョニング（MAJOR.MINOR.PATCH）とGitワークフローを使い、AIプロンプトへのすべての変更を追跡します。即時ロールバック・チーム協業・回帰検出を可能にし、コードに適用されてきた規律をプロンプトにも実現します。**',
     quickFacts: [
       'プロンプトのセマンティックバージョニング：出力フォーマット変更はMAJOR、品質改善はMINOR、誤字修正はPATCH',
-      'プロンプトの `git revert` は数秒で完了。バージョン履歴なしの再テストは数時間かかる',
+      'プロンプトの `git revert` はコマンド1つ。バージョン履歴がなければ、元の文面を手作業で復元する必要がある',
       'プロンプトのchangelogに必要な5フィールド：バージョン・日付・作成者・変更タイプ（MAJOR/MINOR/PATCH）・期待される出力デルタ',
       '各プロンプトPRで、手動レビュー前に≥10個のゴールデンテストケースに対して自動回帰テストを実行する',
       'プロンプト用の3つのブランチパターン：feature/（新機能）・fix/（回帰修正）・experiment/（A/Bテスト）',
@@ -2038,6 +2175,7 @@ jobs:
       { label: 'Gitワークフローの設定手順', anchor: 'git-workflow' },
       { label: 'Changelogの要件', anchor: 'changelog' },
       { label: 'ロールバック戦略', anchor: 'rollback' },
+      { label: 'Gitかレジストリか', anchor: 'registry-labels' },
       { label: 'チーム協業', anchor: 'team-collaboration' },
       { label: '自動テスト', anchor: 'automated-testing' },
       { label: 'よくある失敗', anchor: 'mistakes' },
@@ -2052,7 +2190,7 @@ jobs:
       headline: 'プロンプトのバージョン管理：追跡・ロールバック・チームワークフロー',
       description: 'バージョン管理なしのプロンプトはサイレントに失敗します。MAJOR.MINOR.PATCH方式・Gitブランチワークフロー・自動回帰テストをすべてのプロンプト変更に適用し、品質低下を即座に検出・ロールバックしてください。',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'ja',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -2062,8 +2200,9 @@ jobs:
       keywords: ['プロンプトバージョン管理', 'プロンプト管理ワークフロー', 'Gitプロンプト管理', 'プロンプト変更管理', 'AIプロンプトのバージョン管理方法'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -2103,7 +2242,7 @@ jobs:
         title: '重要ポイント',
         isTldr: true,
         content: [
-          '**要約：** プロンプトのバージョン管理は、セマンティックバージョニング（MAJOR.MINOR.PATCH）とGitワークフローをAIプロンプトに適用します。変更ごとにPRを作成し、PRごとに自動回帰テストを実行し、マージごとにバージョンタグを付けます。ロールバックは `git revert` 一発です。バージョン管理なしでは、プロダクション品質の低下は検知も復旧もできません。',
+          '**要約：** プロンプトのバージョン管理は、セマンティックバージョニング（MAJOR.MINOR.PATCH）とGitワークフローをAIプロンプトに適用します。変更ごとにPRを作成し、PRごとに自動回帰テストを実行し、マージごとにバージョンタグを付けます。ロールバックは `git revert` 一発です。バージョン管理なしでは、品質低下は検知しにくく、元に戻すのも困難です。',
         ],
         items: [
           'プロンプトにMAJOR.MINOR.PATCHを適用：出力フォーマット変更はMAJOR、品質改善はMINOR、誤字修正はPATCH',
@@ -2112,7 +2251,7 @@ jobs:
           'プロンプトchangelogの5フィールド：バージョン・日付・作成者・変更タイプ・期待される出力デルタ',
           'ロールバック方法：`git revert`（標準）・フィーチャーフラグ（ゼロダウンタイム）・環境変数オーバーライド（ホットフィックス）',
           '機能エリアごとに1名のプロンプトオーナーを割り当て、マージコンフリクトと責任の曖昧さを防ぐ',
-          'プロダクション用プロンプトの最小ゴールデンテストセットは10〜20件',
+          'プロダクション用プロンプトのゴールデンテストセットは、10〜20件が一般的な出発点',
         ],
       },
 
@@ -2231,7 +2370,28 @@ jobs:
           { 'ロールバック方法': '環境変数オーバーライド', '速度': '数秒——コードデプロイ不要', 'リスク': '中——通常のレビューフローをバイパス', '使用タイミング': '緊急ホットフィックスのみ。直後に正式な `git revert` PRで対応する' },
         ],
         callouts: [
-          { type: 'Warning', label: 'ロールバック前にテスト', text: '回帰テストなしでロールバックしないでください——以前に修正したバグを再導入する可能性があります。ロールバックするバージョンが修正していたバグが、回避したい回帰より深刻かもしれません。' },
+          { type: 'Warning', label: 'ロールバック前にテスト', text: 'ロールバックの前に回帰テストを実行してください——以前に修正したバグを再導入する可能性があります。ロールバックするバージョンが修正していたバグが、回避したい回帰より深刻かもしれません。' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Gitで足りる場合とプロンプトレジストリが役立つ場合',
+        content: [
+          '**Gitはファイルとして保管したプロンプトの履歴・レビュー・ロールバックをカバーし、プロンプトレジストリは名前付きバージョン、環境ラベル、実行時の取得を加えます。** 2026年12月23日に読み取った各ドキュメントでは、どのツールでも仕組みは共通しています。保存した各バージョンは変更されず、`production` のような移動可能なラベル・タグ・エイリアスが1つのバージョンを指します。ロールバックは、アプリケーションを再デプロイせずにラベルを前のバージョンへ戻すことになります。',
+          '各社のドキュメント（2026年12月23日に読み取った内容）によると、Langfuseはプロンプトのバージョンにラベルを付け、LangSmithはコミットタグを付けてStagingとProduction環境のロールバック履歴を保持し、MLflow Prompt Registryは変更不可のバージョンをエイリアスで指します。PromptQuorumはこれらの製品をテストしていません。機能・プラン・制限はドキュメントと異なる場合があるため、出典セクションの各社ページを参照してください。',
+          'テキストだけでなく、周辺情報もバージョン管理します。プロンプトのバージョンは、実行時のモデル識別子、サンプリングパラメータ、ツール定義、テンプレート変数とセットで初めて再現できます。これらのどれかが変わると、プロンプトの文面が同じでも挙動が変わりうるためです。リクエストごとにプロンプトのバージョンを記録しておくと、本番で起きたエラーをそれを処理したバージョンまでたどれます。',
+        ],
+        items: [
+          'Gitだけで足りることが多いのは、1つのチームがプロンプトを管理し、プロンプトをアプリと一緒にリリースし、通常のデプロイによるロールバックで問題ない場合です。',
+          'レジストリやラベルが役立つのは、プロンプトの変更がアプリのリリースより頻繁な場合、エンジニア以外がプロンプトを編集する場合、デプロイなしで本番を古いバージョンへ戻したい場合です。',
+          '保存と公開は別の手順にします。レビューとテスト用にバージョンを保存し、テストに通ってからラベルを移して公開します。',
+          'テストでは、移動するエイリアスではなく特定のバージョンを固定します。MLflowのドキュメント（2026年12月23日に読み取った内容）は、新しいバージョンが登録されるたびに最新を指す予約済みエイリアスが移動すると説明しています。',
+          '公開前に、ロールバックの発動条件と戻し先のバージョンを決めておきます。例えば、ゴールデンセットのテスト失敗や形式エラーの増加です。',
+          '日本語の例として、[ライフハッカー・ジャパン](https://www.lifehacker.jp/article/2504-how-to-use-prompts/)の記事（2026年12月23日に読み取った内容）は、個人利用なら数個のGitコマンドで足りると紹介しています。更新は `git add` と `git commit`、1世代前の内容は `git checkout HEAD^ -- ファイル名` で取り出します。',
+        ],
+        callouts: [
+          { type: 'Key Point', label: 'バージョンを記録', text: 'リクエストのログにプロンプトのバージョンがないと、レジストリには存在したバージョンが分かっても、特定の回答を生成したバージョンは分かりません。' },
         ],
       },
 
@@ -2255,7 +2415,7 @@ jobs:
           '4種類のテスト：（1）フォーマット検証——出力が期待されるスキーマ（JSON構造・必須フィールド・データ型）に一致することをアサート。ミリ秒で実行され、最も一般的な破壊的変更を検出。（2）ゴールデンセット比較——10〜20件の代表的な入力に対してマニュアル検証済みの正解と出力を比較。LLM-as-judgeまたは文字列類似度指標でスコアリング。（3）ハルシネーションフラグ——提供されたコンテキストに基づかない出力内の事実主張を検出。入力にない事実を断言した応答にフラグを立てる。（4）レイテンシチェック——中央値のレスポンス時間が許容範囲内（例：p95 ≤ 3秒）であることをアサート。過剰なモデル計算を引き起こすプロンプトを検出。',
         ],
         callouts: [
-          { type: 'Key Point', label: '最小テストセット', text: 'プロダクション用プロンプトの最小ゴールデンテストセットは10〜20件です。ハッピーパス・エッジケース（空または非常に長い入力）・敵対的入力・既知の失敗パターンをカバーしてください。' },
+          { type: 'Key Point', label: '出発点のテストセット', text: 'プロダクション用プロンプトには、10〜20件のゴールデンテストセットが実用的な出発点です（PromptQuorumの目安であり、標準ではありません）。ハッピーパス・エッジケース（空または非常に長い入力）・敵対的入力・既知の失敗パターンをカバーしてください。' },
         ],
       },
 
@@ -2317,26 +2477,20 @@ jobs:
             q: 'プロンプトのバージョン管理とモデルのバージョン管理の違いは何ですか？',
             a: 'プロンプトのバージョン管理は、モデルに送信するテキスト指示への変更を追跡します。モデルのバージョン管理は、アプリケーションが呼び出すAIモデルとそのバージョンを追跡します。両方に別個のバージョン管理が必要です。対象モデルを変更する場合、プロンプトテキストが同一でもMAJORバンプとして扱ってください。異なるモデルは同じプロンプトに対して異なる応答を返します。',
           },
-          {
-            q: 'プロダクション用プロンプトの最小テストスイートサイズは？',
-            a: '10〜20件のゴールデンテストケースが最小です。ハッピーパス・エッジケース（空の入力・非常に長い入力）・敵対的な入力（指示の上書き試行）・既知の失敗パターンをカバーしてください。10件未満ではエッジケースが不十分、50件超はメンテナンスコストが高く費用対効果が低下します。',
-          },
+          { q: 'プロダクション用プロンプトの最小テストスイートサイズは？', a: 'ゴールデンテスト10〜20件は一般的な出発点です。PromptQuorumは目安として使っており、件数を定めた標準はありません。ハッピーパス、エッジケース（空の入力、非常に長い入力）、敵対的入力（指示の上書きの試み）、既知の失敗パターンをカバーします。ごく小さいセットはエッジケースを見落とし、大きすぎるセットは保守コストがかかります。実際の失敗で抜けが見つかったら拡張してください。' },
           {
             q: '同じプロンプトを複数のモデルで使用する場合のバージョン管理は？',
             a: 'プロンプト＋モデルの組み合わせごとに別個のバージョン履歴を管理してください。プロンプトファイルにメタデータヘッダーを使用します：`# version: X.Y.Z | model: model-a`。新しいモデルにデプロイする際は既存ファイルを上書きせず、新しいバリアントファイルを作成します。昇格前にすべてのモデルバリアントに対してゴールデンテストスイートを実行してください。',
           },
           {
             q: '文言の変更ごとにバージョンを上げる必要がありますか？',
-            a: 'はい——すべての変更は何らかのレベルでバージョンを上げます。誤字修正：PATCH。フォーマット変更のない品質改善：MINOR。下流のパーサーを壊すフォーマット・構造変更：MAJOR。バージョンバンプを省略しないでください。微小な文言変更でもモデルの動作に予期しない影響を与える可能性があり、バージョン管理のない変更はロールバックできません。',
+            a: 'はい——すべての変更は何らかのレベルでバージョンを上げます。誤字修正：PATCH。フォーマット変更のない品質改善：MINOR。下流のパーサーを壊すフォーマット・構造変更：MAJOR。バージョンバンプを省略しないでください。微小な文言変更でもモデルの動作に予期しない影響を与える可能性があり、バージョン管理のない変更はロールバックしにくくなります。',
           },
-          {
-            q: 'プロンプトのバージョン管理をネイティブにサポートするツールは？',
-            a: 'Braintrust・PromptLayerは、バージョン比較・評価実行・差分履歴表示のUIダッシュボードを持つネイティブのプロンプトバージョニングを提供します。LangSmithはそのハブにプロンプトバージョン追跡機能を内蔵しています。よりシンプルな設定には、/prompts/ディレクトリを使ったgitが有効です。プロンプトはテキストファイルであり、gitが差分・履歴・ロールバックをネイティブに処理します。',
-          },
-          {
-            q: 'gitを使用していない場合のプロンプトのロールバック方法は？',
-            a: 'プロンプト管理プラットフォーム（Braintrust・PromptLayer）を使用している場合は、組み込みのバージョン履歴を使って以前の承認済みバージョンに戻します。環境変数でプロンプトを保存している場合は、変更前にバックアップを保持し、デプロイパイプライン経由で復元します。今後のためにCHANGELOG.mdファイルを最低限追加してください——gitがなくてもロールバックの参照になります。',
-          },
+          { q: 'プロンプトのバージョン管理をネイティブにサポートするツールは？', a: 'Git単体のほかに、ドキュメント（2026年12月23日に読み取った内容）には、Langfuse・LangSmith・MLflow Prompt Registryのネイティブなプロンプトバージョン管理が記載されています（上の質問と出典セクションを参照）。PromptQuorumはこれらをテストしていません。[PromptQuorum](/ja/how-it-works) は、同じバージョン管理済みプロンプトを複数のモデルに同時に送り、デプロイ前に出力を比較できます。シンプルな構成なら、`/prompts/` ディレクトリを使ったGitで差分・履歴・ロールバックをカバーできます。' },
+          { q: 'gitを使用していない場合のプロンプトのロールバック方法は？', a: 'Langfuse、LangSmith、MLflow Prompt Registryなどのプロンプト管理ツールを使う場合、ドキュメント（2026年12月23日に読み取った内容）には、ラベル・環境・エイリアスを前のバージョンへ戻す方法が記載されています。PromptQuorumはこれらのツールをテストしていません。プロンプトを環境変数に保存している場合は、変更のたびにバックアップを取り、デプロイパイプラインで復元します。今後は最低でもCHANGELOG.mdを追加してください。Gitがなくても、ロールバックの参照になります。' },
+          { q: 'プロンプトのロールバックとバージョン履歴に対応するツールは？', a: 'Gitだけでも、ファイルとして保管したプロンプトなら両方できます。`git log` で履歴を見て、`git revert` で変更を取り消します。専用ツールについては、ドキュメント（2026年12月23日に読み取った内容）にLangfuse（バージョンと `production` などのラベルがあり、ロールバックはラベルを移すこと）、LangSmith（コミットタグ、ロールバック履歴付きのStagingとProduction環境）、MLflow Prompt Registry（変更不可のバージョンとエイリアス）が記載されています。PromptQuorumはこれらの製品をテストしていません。各社の最新のドキュメントとプランの制限を参照してください。' },
+          { q: '本番のエラーをプロンプトのバージョンまでたどるには？', a: 'リクエストごとに、プロンプトのバージョン識別子・モデル識別子・主要なパラメータをメタデータとしてログやトレースに付けます。エラーが出たら、そのバージョンで絞り込み、特定のリリースから始まったかを調べます。この記録がないと、バージョン履歴から分かるのは存在したバージョンまでで、特定のリクエストを処理したバージョンは分かりません。入出力には個人データが含まれる場合があるため、記録の前にプライバシー規則を見直してください。' },
+          { q: '環境ごとにプロンプトをバージョン管理し、ロールバックするには？', a: '変更ごとに、変更されない独立したバージョンを作ります。`staging` や `production` のようなラベルやタグで、各環境が実行するバージョンを示します。テストに通ったらラベルを移して昇格し、ロールバックはラベルを前のバージョンへ戻します。Gitだけの場合は、タグと `git revert` を使い、そのあと再デプロイします。テストでは特定のバージョンを固定し、新しいバージョンが登録されてもテストが変わらないようにします。' },
           {
             q: 'プロンプトのバージョン管理にMETI AIガバナンスガイドラインはどう関係しますか？',
             a: '経済産業省・総務省の「AI事業者ガイドライン」は、AI事業者に対してAI利用の記録・変更履歴の管理を含むガバナンスの整備を促しています（法的拘束力のない指針）。プロンプトバージョン管理の変更履歴・作成者記録・承認ログは、こうした記録管理を支える材料になります。医療・金融・インフラ分野では、業界規制により保存期間などの要件が別途定められる場合があるため、法務・コンプライアンス担当に確認してください。',
@@ -2366,7 +2520,9 @@ jobs:
         items: [
           '[Semantic Versioning仕様（semver.org）](https://semver.org/) — MAJOR.MINOR.PATCHの標準仕様。プロンプトバージョニングに直接適用可能',
           '[Gitドキュメント：git revert](https://git-scm.com/docs/git-revert) — プロンプトバージョン管理ワークフローで使用する主要ロールバックメカニズムの公式リファレンス',
-          '[Braintrust：プロンプト評価・バージョニングガイド](https://www.braintrust.dev/docs/guides/evals) — 専用ツールを使ったプロンプトバージョニング・自動テスト・CI/CD統合の技術ガイド',
+          '[Langfuseドキュメント：Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — プロンプトのバージョンとラベルに関するベンダー文書（2026年12月23日に読み取った内容）',
+          '[LangSmithドキュメント：Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — コミットタグ・環境・ロールバック履歴に関するベンダー文書（2026年12月23日に読み取った内容）',
+          '[MLflowドキュメント：Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — 変更不可のプロンプトバージョンとエイリアスに関するベンダー文書（2026年12月23日に読み取った内容）',
         ],
       },
     },
@@ -2374,13 +2530,13 @@ jobs:
 
   zh: {
     freshness_tier: 'evergreen',
-    theme: '团队运营与治理',
+    theme: 'Team Operations & Governance',
     designSkin: 'hub',
     heroImage: '/images/prompt-version-control-overview-hero-zh.webp',
     title: 'Prompt 版本控制：追踪、回滚与团队工作流',
     intro: '未版本化的 Prompt 会静默失败——没有变更历史，当 Prompt 更新降低输出质量或破坏下游解析器时，就无法回滚。语义化版本控制（MAJOR.MINOR.PATCH）、Git 分支工作流、自动化回归测试，将软件团队管理代码的规范同等应用于 Prompt 管理。',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: '管理生产环境 LLM Prompt 的开发者、Prompt 工程师、工程团队负责人',
     primaryTerm: 'Prompt 版本控制',
@@ -2390,7 +2546,7 @@ jobs:
     leadAnswerBlock: '**Prompt 版本控制使用语义化版本控制（MAJOR.MINOR.PATCH）和 Git 工作流追踪每次 AI Prompt 的变更。它实现即时回滚、团队协作和回归检测——将代码管理的规范同等应用于 Prompt 管理。**',
     quickFacts: [
       'Prompt 语义化版本控制：输出格式变更升级 MAJOR，质量改善升级 MINOR，修复错别字升级 PATCH',
-      'Prompt 的 `git revert` 只需数秒；没有版本历史的重新测试则需要数小时',
+      'Prompt 的 `git revert` 只是一条命令；没有版本历史，就得手工重建旧文本',
       'Prompt 变更日志需要 5 个字段：版本、日期、作者、变更类型（MAJOR/MINOR/PATCH）和预期输出差异',
       '每个 Prompt PR 在人工审核前，需对 ≥10 个黄金测试用例运行自动化回归测试',
       'Prompt 的三种分支模式：feature/（新功能）、fix/（回归修复）、experiment/（A/B 测试）',
@@ -2401,6 +2557,7 @@ jobs:
       { label: 'Git 工作流搭建', anchor: 'git-workflow' },
       { label: '变更日志要求', anchor: 'changelog' },
       { label: '回滚策略', anchor: 'rollback' },
+      { label: 'Git 还是注册表', anchor: 'registry-labels' },
       { label: '团队协作', anchor: 'team-collaboration' },
       { label: '自动化测试', anchor: 'automated-testing' },
       { label: '常见错误', anchor: 'mistakes' },
@@ -2415,7 +2572,7 @@ jobs:
       headline: 'Prompt 版本控制：追踪、回滚与团队工作流',
       description: '未版本化的 Prompt 会静默失败。运用 MAJOR.MINOR.PATCH 语义化版本控制、Git 分支工作流和自动化回归测试，管理每一次 Prompt 变更，实现快速回滚。',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'zh',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -2425,8 +2582,9 @@ jobs:
       keywords: ['Prompt 版本控制', 'Prompt 版本管理工作流', 'Git Prompt 管理', 'Prompt 变更管理', 'AI Prompt 版本控制方法'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -2466,7 +2624,7 @@ jobs:
         title: '核心要点',
         isTldr: true,
         content: [
-          '**摘要：** Prompt 版本控制将语义化版本控制（MAJOR.MINOR.PATCH）和 Git 工作流应用于 AI Prompt。每次变更创建 PR，每个 PR 运行自动化回归测试，每次合并打版本标签。回滚即执行 `git revert`。没有版本控制，生产质量下降既无法检测也无法恢复。',
+          '**摘要：** Prompt 版本控制将语义化版本控制（MAJOR.MINOR.PATCH）和 Git 工作流应用于 AI Prompt。每次变更创建 PR，每个 PR 运行自动化回归测试，每次合并打版本标签。回滚即执行 `git revert`。没有版本控制，生产质量下降难以发现，也难以撤销。',
         ],
         items: [
           '对 Prompt 应用 MAJOR.MINOR.PATCH：输出格式变更升级 MAJOR，质量改善升级 MINOR，修复错别字升级 PATCH',
@@ -2475,7 +2633,7 @@ jobs:
           'Prompt 变更日志需要 5 个字段：版本、日期、作者、变更类型和预期输出差异',
           '回滚方式：`git revert`（标准）、功能标志（零停机）、环境变量覆盖（紧急修复）',
           '每个功能区域指定一位 Prompt 所有者，防止合并冲突和责任不清',
-          '任何生产 Prompt 的黄金测试集最少需要 10–20 个用例',
+          '10–20 个代表性输入的黄金测试集是任何生产 Prompt 常见的起点',
         ],
       },
 
@@ -2594,7 +2752,27 @@ jobs:
           { '回滚方法': '环境变量覆盖', '速度': '秒级——无需代码部署', '风险': '中等——绕过常规审核工作流', '使用时机': '仅限紧急修复；之后立即跟进正式的 `git revert` PR' },
         ],
         callouts: [
-          { type: 'Warning', label: '回滚前先测试', text: '永远不要在不运行回归测试的情况下回滚——可能会重新引入之前已修复的 bug。被回滚版本修复的问题可能比正在逃离的回归更严重。' },
+          { type: 'Warning', label: '回滚前先测试', text: '回滚前先运行回归测试——可能会重新引入之前已修复的 bug。被回滚版本修复的问题可能比正在逃离的回归更严重。' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Git 够用与需要 Prompt 注册表的分界',
+        content: [
+          '**Git 覆盖以文件形式保存的 Prompt 的历史、评审和回滚；Prompt 注册表则增加命名版本、环境标签和运行时读取。** 在读取于 2026 年 12 月 23 日的各工具文档中，模式相同：每个已保存的版本保持不变，一个可移动的标签、tag 或别名（如 `production`）指向某一个版本。回滚就是把标签移回上一个版本，而无需重新部署应用。',
+          '据各厂商自己的文档（读取于 2026 年 12 月 23 日），Langfuse 为 Prompt 版本分配标签，LangSmith 分配提交标签并为 Staging 和 Production 环境保留回滚历史，MLflow Prompt Registry 让别名指向不可变的版本。PromptQuorum 没有测试这些产品；功能、套餐和限制可能与文档不同，请查看“来源”部分的厂商页面。',
+          '不要只给文本做版本管理。Prompt 版本只有连同运行时的模型标识、采样参数、工具定义和模板变量一起记录才能复现，因为其中任何一项变化都可能改变行为，而 Prompt 文本保持不变。请在每次请求中记录 Prompt 版本，这样生产环境的错误才能追溯到处理它的版本。',
+        ],
+        items: [
+          '当同一个团队负责 Prompt、Prompt 随应用一起发布、且通过常规部署回滚可以接受时，单用 Git 往往就够了。',
+          '当 Prompt 的变化比应用发布更快、非工程人员编辑 Prompt，或需要不部署就把生产环境退回旧版本时，注册表或标签系统更有帮助。',
+          '把保存和发布分成两步：先保存一个版本用于评审和测试，测试通过后再移动标签来发布。',
+          '测试中固定一个具体版本，而不是会移动的别名；MLflow 文档（读取于 2026 年 12 月 23 日）说明，其保留别名指向最新版本，并随每个新版本移动。',
+          '发布前先确定触发回滚的条件和要退回的版本，例如黄金测试集失败或格式错误增多。',
+        ],
+        callouts: [
+          { type: 'Key Point', label: '记录版本', text: '如果每次请求的日志里没有 Prompt 版本，注册表只能显示存在过哪些版本，无法说明某个回答是由哪个版本产生的。' },
         ],
       },
 
@@ -2618,7 +2796,7 @@ jobs:
           '四种测试类型：（1）格式验证——断言输出符合预期 schema（JSON 结构、必填字段、数据类型）。毫秒级运行，可捕捉最常见的破坏性变更。（2）黄金集对比——将输出与 10–20 个代表性输入的人工验证正确答案进行比较。LLM 评判或字符串相似度指标评分。（3）幻觉标记——检测输出中不基于提供上下文的事实断言。标记任何断言输入中不存在事实的响应。（4）延迟检查——断言中位响应时间在可接受范围内（如 p95 ≤ 3s）。捕捉导致过多模型计算的 Prompt。',
         ],
         callouts: [
-          { type: 'Key Point', label: '最小测试集', text: '任何生产 Prompt 的最低标准是 10–20 个代表性输入的黄金测试集。需覆盖：正常路径、边界情况（空输入/超长输入）、对抗性输入以及已知失败模式。' },
+          { type: 'Key Point', label: '起步测试集', text: '10–20 个代表性输入的黄金测试集是任何生产 Prompt 实用的起点（PromptQuorum 的经验法则，并非标准）。需覆盖：正常路径、边界情况（空输入/超长输入）、对抗性输入以及已知失败模式。' },
         ],
       },
 
@@ -2680,26 +2858,20 @@ jobs:
             q: 'Prompt 版本控制与模型版本控制有何区别？',
             a: 'Prompt 版本控制追踪发送给模型的文本指令的变更。模型版本控制追踪应用程序调用的 AI 模型及其版本。两者都需要独立的版本控制。切换目标模型时，即使 Prompt 文本相同，也应视为 MAJOR 版本升级——不同模型对相同 Prompt 的响应可能不同。',
           },
-          {
-            q: '生产 Prompt 的最小测试集规模是多少？',
-            a: '最少需要 10–20 个黄金测试用例。需覆盖：正常路径、边界情况（空输入、超长输入）、对抗性输入（尝试覆盖指令）以及已知失败模式。少于 10 个用例会遗漏太多边界情况；超过 50 个则维护成本过高，边际收益降低。',
-          },
+          { q: '生产 Prompt 的最小测试集规模是多少？', a: '10–20 个黄金测试用例是常见的起点；PromptQuorum 将其作为经验法则，没有标准规定具体数字。需覆盖：正常路径、边界情况（空输入、超长输入）、对抗性输入（试图覆盖指令）以及已知失败模式。很小的测试集会漏掉边界情况，很大的测试集维护成本高；当真实失败暴露出缺口时再扩充。' },
           {
             q: '同一 Prompt 在不同模型上使用时如何版本控制？',
             a: '为每个 Prompt+模型组合维护独立的版本历史。在 Prompt 文件中使用元数据头：`# version: X.Y.Z | model: model-a`。部署到新模型时，创建新的变体文件而非覆盖已有文件。晋升前对每个模型变体运行完整的黄金测试集。',
           },
           {
             q: '每次措辞变更都需要升级版本吗？',
-            a: '是的——每次变更都需要在某个级别升级版本。修复错别字：PATCH。不改变格式的质量改善：MINOR。破坏下游解析器的格式或结构变更：MAJOR。不要跳过版本升级——即使是微小的措辞变更也可能意外影响模型行为，而未版本化的变更无法回滚。',
+            a: '是的——每次变更都需要在某个级别升级版本。修复错别字：PATCH。不改变格式的质量改善：MINOR。破坏下游解析器的格式或结构变更：MAJOR。不要跳过版本升级——即使是微小的措辞变更也可能意外影响模型行为，而未版本化的变更很难回滚。',
           },
-          {
-            q: '哪些工具原生支持 Prompt 版本控制？',
-            a: 'Braintrust 和 PromptLayer 提供原生 Prompt 版本控制，具备版本比较、评估运行和差异历史查看的 UI 面板。LangSmith 在其 Hub 中内置了 Prompt 版本追踪。对于简单场景，使用 /prompts/ 目录的纯 git 方案效果很好——Prompt 是文本文件，git 原生处理差异、历史和回滚。',
-          },
-          {
-            q: '不使用 git 时如何回滚 Prompt？',
-            a: '使用 Prompt 管理平台（Braintrust、PromptLayer）时，通过内置版本历史回滚到之前的已批准版本。在环境变量中存储 Prompt 时，每次变更前保留备份，通过部署管道恢复。今后至少添加一个 CHANGELOG.md 文件——即使没有 git，这也能提供回滚参考。',
-          },
+          { q: '哪些工具原生支持 Prompt 版本控制？', a: '除了单用 Git，文档（读取于 2026 年 12 月 23 日）还记录了 Langfuse、LangSmith 和 MLflow Prompt Registry 的原生 Prompt 版本管理（见上一个问题和“来源”部分）。PromptQuorum 没有测试它们。[PromptQuorum](/zh/how-it-works) 可以把同一个已版本化的 Prompt 同时发送给多个模型，让你在部署前比较输出。对于较简单的配置，用 `/prompts/` 目录加 Git 就能覆盖差异比较、历史和回滚。' },
+          { q: '不使用 git 时如何回滚 Prompt？', a: '如果使用 Langfuse、LangSmith 或 MLflow Prompt Registry 等 Prompt 管理工具，文档（读取于 2026 年 12 月 23 日）说明可以把标签、环境或别名移回上一个版本；PromptQuorum 没有测试这些工具。如果 Prompt 存放在环境变量中，请在每次变更前备份，并通过部署流水线恢复。以后至少添加一个 CHANGELOG.md 文件——即使没有 Git，也能提供回滚参照。' },
+          { q: '哪些工具支持 Prompt 回滚和版本历史？', a: '单用 Git 就能为以文件形式保存的 Prompt 提供这两项：`git log` 查看历史，`git revert` 撤销变更。专用工具方面，文档（读取于 2026 年 12 月 23 日）记录了 Langfuse（版本加 `production` 等标签，回滚即移动标签）、LangSmith（提交标签，以及带回滚历史的 Staging 和 Production 环境）和 MLflow Prompt Registry（不可变版本和别名）。PromptQuorum 没有测试这些产品，请查阅各厂商当前的文档和套餐限制。' },
+          { q: '如何把生产环境的错误追溯到某个 Prompt 版本？', a: '在每次请求中，把 Prompt 版本标识、模型标识和主要参数作为元数据写入日志或追踪。出现错误时按该版本筛选，看它是否从某次发布开始。没有这条记录，版本历史只能说明存在过什么，说明不了某个具体请求由哪个版本处理。记录输入和输出之前，请先检查隐私规定，因为其中可能含有个人数据。' },
+          { q: '如何跨环境管理 Prompt 版本并回滚？', a: '把每次变更保存为独立且不再修改的版本，用 `staging`、`production` 之类的标签或 tag 标明各环境运行的版本。测试通过后移动标签来晋升版本；回滚就是把标签移回上一个版本。只用 Git 时，使用 tag 和 `git revert`，然后重新部署。测试中固定一个具体版本，这样注册新版本时测试不会改变。' },
           {
             q: '中国《数据安全法》对 Prompt 版本控制有哪些要求？',
             a: '《数据安全法》要求开展数据处理活动的组织建立数据安全管理制度。对于 AI 系统，Prompt 的变更记录（版本号、变更时间、操作人及变更原因）可作为内部记录的辅助材料，但不能单独证明合规。金融、医疗等行业还需关注行业规范，具体的保存期限和防篡改要求请与法务或合规部门确认。',
@@ -2729,7 +2901,9 @@ jobs:
         items: [
           '[语义化版本规范（semver.org）](https://semver.org/) — MAJOR.MINOR.PATCH 标准规范，可直接应用于 Prompt 版本控制',
           '[Git 文档：git revert](https://git-scm.com/docs/git-revert) — Prompt 版本控制工作流主要回滚机制的官方参考',
-          '[Braintrust：Prompt 评估与版本控制指南](https://www.braintrust.dev/docs/guides/evals) — 使用专用工具进行 Prompt 版本控制、自动化测试和 CI/CD 集成的技术指南',
+          '[Langfuse 文档：Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — 厂商文档，介绍 Prompt 版本与标签（读取于 2026 年 12 月 23 日）',
+          '[LangSmith 文档：Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — 厂商文档，介绍提交标签、环境和回滚历史（读取于 2026 年 12 月 23 日）',
+          '[MLflow 文档：Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — 厂商文档，介绍不可变的 Prompt 版本和别名（读取于 2026 年 12 月 23 日）',
         ],
       },
     },
@@ -2743,7 +2917,7 @@ jobs:
     title: '프롬프트 버전 관리: 추적·롤백·팀 워크플로',
     intro: '버전 관리되지 않은 프롬프트는 조용히 실패합니다 — 변경 기록 없이는 프롬프트 업데이트가 출력 품질을 저하시키거나 다운스트림 파서를 깨뜨릴 때 롤백 경로가 없습니다. 시맨틱 버전 관리(MAJOR.MINOR.PATCH), Git 브랜치 워크플로, 자동화 회귀 테스트, 구조화된 체인지로그는 소프트웨어 팀이 이미 코드에 사용하는 동일한 규율을 프롬프트 관리에 적용합니다.',
     publishDate: '2026-04-30',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     educationalLevel: 'Advanced',
     audience: '프로덕션에서 LLM 프롬프트를 관리하는 개발자, 프롬프트 엔지니어, 엔지니어링 팀 리더',
     primaryTerm: 'Prompt Version Control',
@@ -2753,7 +2927,7 @@ jobs:
     leadAnswerBlock: '**프롬프트 버전 관리는 시맨틱 버전 관리(MAJOR.MINOR.PATCH)와 Git 워크플로를 사용하여 AI 프롬프트의 모든 변경을 추적합니다. 즉각적인 롤백, 팀 협업, 회귀 탐지를 가능하게 합니다 — 코드에 적용되는 동일한 규율을 프롬프트에 적용합니다.**',
     quickFacts: [
       '프롬프트를 위한 시맨틱 버전 관리: 호환성을 깨는 출력 형식 변경에 MAJOR, 품질 향상에 MINOR, 오타 수정/설명에 PATCH',
-      '프롬프트에 대한 git revert는 몇 초가 걸립니다; 버전 기록 없이 재테스트하면 몇 시간이 걸립니다',
+      '프롬프트의 git revert는 명령 하나입니다. 버전 기록이 없으면 이전 문구를 손으로 복원해야 합니다',
       '프롬프트 체인지로그에는 5개 필드가 필요합니다: 버전, 날짜, 작성자, 변경 유형(MAJOR/MINOR/PATCH), 예상 출력 변화',
       '수동 검토 전에 각 프롬프트 PR에서 ≥10개의 골든 테스트 케이스에 대해 자동화 회귀 테스트를 실행하십시오',
       '프롬프트를 위한 세 가지 브랜칭 패턴: feature/(새 기능), fix/(회귀), experiment/(A/B 테스트)',
@@ -2764,6 +2938,7 @@ jobs:
       { label: 'Git 워크플로 설정 방법', anchor: 'git-workflow' },
       { label: '체인지로그 요구사항', anchor: 'changelog' },
       { label: '롤백 전략', anchor: 'rollback' },
+      { label: 'Git 또는 레지스트리', anchor: 'registry-labels' },
       { label: '팀 협업', anchor: 'team-collaboration' },
       { label: '자동화 테스트', anchor: 'automated-testing' },
       { label: '일반적인 실수', anchor: 'mistakes' },
@@ -2778,18 +2953,19 @@ jobs:
       headline: '프롬프트 버전 관리: 추적·롤백·팀 워크플로',
       description: '버전 관리되지 않은 프롬프트는 조용히 실패합니다 — 기록 없이는 롤백이 없습니다. 각 프롬프트 변경에 MAJOR.MINOR.PATCH 버전 관리, Git 워크플로, 자동화 회귀 테스트를 적용하십시오.',
       datePublished: '2026-04-30',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'ko',
       proficiencyLevel: 'Advanced',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/ko/prompt-engineering/prompt-version-control-workflows',
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       image: buildOgImageObject(OG_SLUG, 'ko'),
-      keywords: ['프롬프트 버전 관리', '프롬프트 버전 관리', 'Git 프롬프트 워크플로', '프롬프트 변경 관리', 'AI 프롬프트 버전 관리 방법'],
+      keywords: ['프롬프트 버전 관리', '프롬프트 버전 관리 방법', 'Git 프롬프트 워크플로', '프롬프트 변경 관리', 'AI 프롬프트 버전 관리 방법'],
       mentions: [
         { '@type': 'SoftwareApplication', name: 'git' },
-        { '@type': 'SoftwareApplication', name: 'Braintrust' },
-        { '@type': 'SoftwareApplication', name: 'PromptLayer' },
+        { '@type': 'SoftwareApplication', name: 'Langfuse' },
+        { '@type': 'SoftwareApplication', name: 'LangSmith' },
+        { '@type': 'SoftwareApplication', name: 'MLflow' },
         { '@type': 'SoftwareApplication', name: 'GitHub Actions' },
       ],
       about: [
@@ -2826,7 +3002,7 @@ jobs:
         title: '핵심 요점',
         isTldr: true,
         content: [
-          '**요약:** 프롬프트 버전 관리는 AI 프롬프트에 시맨틱 버전 관리(MAJOR.MINOR.PATCH)와 Git 워크플로를 적용합니다. 각 변경은 PR을 생성하고, 각 PR은 자동화 회귀 테스트를 실행하며, 각 병합은 버전으로 태그됩니다. 롤백은 `git revert`입니다. 버전 관리 없이 프로덕션의 품질 저하는 탐지 불가능하고 복구 불가능합니다.',
+          '**요약:** 프롬프트 버전 관리는 AI 프롬프트에 시맨틱 버전 관리(MAJOR.MINOR.PATCH)와 Git 워크플로를 적용합니다. 각 변경은 PR을 생성하고, 각 PR은 자동화 회귀 테스트를 실행하며, 각 병합은 버전으로 태그됩니다. 롤백은 `git revert`입니다. 버전 관리 없이는 품질 저하를 알아차리기 어렵고 되돌리기도 어렵습니다.',
         ],
         items: [
           '프롬프트에 MAJOR.MINOR.PATCH를 적용하십시오: 호환성을 깨는 출력 형식 변경에 MAJOR, 품질 향상에 MINOR, 오타/문구 수정에 PATCH',
@@ -2835,7 +3011,7 @@ jobs:
           '프롬프트 체인지로그에는 5개 필드가 필요합니다: 버전, 날짜, 작성자, 변경 유형, 예상 출력 변화',
           '`git revert`(표준), 기능 플래그(다운타임 없음) 또는 환경 변수 재정의(핫픽스)로 롤백하십시오',
           '병합 충돌과 불명확한 책임을 피하기 위해 기능 영역별로 프롬프트 소유자를 지정하십시오',
-          '대표적인 10–20개 입력의 골든 테스트 세트는 모든 프로덕션 프롬프트의 최소 요구사항입니다',
+          '대표적인 10–20개 입력의 골든 테스트 세트는 프로덕션 프롬프트에서 흔한 출발점입니다',
         ],
       },
 
@@ -2954,7 +3130,28 @@ jobs:
           { '롤백 방법': '환경 변수 재정의', '속도': '몇 초 — 코드 배포 없음', '위험': '중간 — 일반 검토 워크플로 우회', '사용 시점': '긴급 핫픽스 전용; 즉시 올바른 `git revert` PR로 후속 조치' },
         ],
         callouts: [
-          { type: 'Warning', label: '롤백 전 테스트', text: '먼저 회귀 테스트를 실행하지 않고 롤백하지 마십시오 — 이전에 수정된 버그를 재도입할 수 있습니다. 되돌린 버전이 수정한 버그가 피하려는 회귀보다 더 심각할 수 있습니다.' },
+          { type: 'Warning', label: '롤백 전 테스트', text: '롤백하기 전에 회귀 테스트를 실행하십시오 — 이전에 수정된 버그를 재도입할 수 있습니다. 되돌린 버전이 수정한 버그가 피하려는 회귀보다 더 심각할 수 있습니다.' },
+        ],
+      },
+
+      registryLabels: {
+        id: 'registry-labels',
+        title: 'Git으로 충분한 경우와 프롬프트 레지스트리가 도움이 되는 경우',
+        content: [
+          '**Git은 파일로 저장한 프롬프트의 이력, 검토, 롤백을 처리하고, 프롬프트 레지스트리는 이름 붙은 버전, 환경 라벨, 실행 시점 조회를 더합니다.** 2026년 12월 23일에 읽은 문서들에서는 도구마다 방식이 같습니다. 저장된 각 버전은 바뀌지 않고, `production` 같은 이동 가능한 라벨, 태그 또는 별칭이 하나의 버전을 가리킵니다. 그러면 롤백은 애플리케이션을 다시 배포하지 않고 라벨을 이전 버전으로 되돌리는 일이 됩니다.',
+          '각 업체의 문서(2026년 12월 23일에 읽은 내용)에 따르면 Langfuse는 프롬프트 버전에 라벨을 붙이고, LangSmith는 커밋 태그를 붙이며 Staging과 Production 환경의 롤백 기록을 유지하고, MLflow Prompt Registry는 변경할 수 없는 버전을 별칭으로 가리킵니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다. 기능, 요금제, 한도는 문서와 다를 수 있으므로 출처 섹션의 각 업체 페이지를 참고하십시오.',
+          '텍스트만 버전 관리하지 마십시오. 프롬프트 버전은 실행에 쓰인 모델 식별자, 샘플링 파라미터, 도구 정의, 템플릿 변수가 함께 있어야 재현됩니다. 이 중 하나만 바뀌어도 프롬프트 문구가 같은 채로 동작이 달라질 수 있기 때문입니다. 요청마다 프롬프트 버전을 기록하면 프로덕션 오류를 그 요청을 처리한 버전까지 추적할 수 있습니다.',
+        ],
+        items: [
+          '한 팀이 프롬프트를 소유하고, 프롬프트가 애플리케이션과 함께 배포되며, 일반 배포를 통한 롤백이 허용된다면 Git만으로 충분한 경우가 많습니다.',
+          '프롬프트가 애플리케이션 릴리스보다 자주 바뀌거나, 비개발자가 프롬프트를 수정하거나, 배포 없이 프로덕션을 이전 버전으로 되돌려야 한다면 레지스트리나 라벨 체계가 도움이 됩니다.',
+          '저장과 릴리스를 분리하십시오. 검토와 테스트를 위해 버전을 저장하고, 테스트를 통과한 뒤 라벨을 옮겨 릴리스합니다.',
+          '테스트에서는 이동하는 별칭 대신 정확한 버전을 고정하십시오. MLflow 문서(2026년 12월 23일에 읽은 내용)는 새 버전이 등록될 때마다 최신 버전을 가리키며 이동하는 예약 별칭을 설명합니다.',
+          '릴리스 전에 롤백을 일으키는 조건과 되돌아갈 버전을 정해 두십시오. 예를 들어 골든 세트 테스트 실패나 형식 오류 증가입니다.',
+          '한국어 예시로, [braindetox.kr](https://braindetox.kr/posts/ai_prompt_versioning_regression_2026.html)의 글(2026년 12월 23일에 읽은 내용)은 퓨샷 예시가 모두 존댓말이면 어조가 고정된다고 지적합니다. 한국어 서비스에서 예시를 반말에서 존댓말로 바꾸는 일은 단순한 문구 수정(PATCH)이 아니라 동작 변경이므로 MINOR로 다루십시오.',
+        ],
+        callouts: [
+          { type: 'Key Point', label: '버전 기록', text: '요청 로그에 프롬프트 버전이 없으면 레지스트리는 존재했던 버전만 보여 줄 뿐, 특정 응답을 만든 버전은 알려 주지 않습니다.' },
         ],
       },
 
@@ -2978,7 +3175,7 @@ jobs:
           '네 가지 테스트 유형: (1) 형식 검증 — 출력이 예상 스키마와 일치하는지 확인합니다(JSON 구조, 필수 필드, 데이터 유형). 밀리초 단위로 실행되며 가장 흔한 문제 있는 변경을 탐지합니다. (2) 골든 세트 비교 — 10–20개의 대표 입력에서 수동으로 검증된 올바른 응답과 출력을 비교합니다. LLM-as-judge 또는 문자열 유사성 메트릭이 비교를 채점합니다. (3) 환각 플래그 — 제공된 컨텍스트를 기반으로 하지 않은 출력의 사실적 주장을 탐지합니다. 입력에 없는 사실을 주장하는 응답을 플래그합니다. (4) 지연 시간 확인 — 중간 응답 시간이 허용 가능한 범위 내에 유지되는지 확인합니다(예: p95 ≤ 3s). 과도한 모델 계산을 일으키는 프롬프트를 탐지합니다.',
         ],
         callouts: [
-          { type: 'Key Point', label: '최소 테스트 세트', text: '10–20개의 대표 입력의 골든 테스트 세트는 모든 프로덕션 프롬프트의 최소 요구사항입니다. 커버하십시오: 정상 경로, 엣지 케이스(빈 입력/매우 긴 입력), 적대적 입력, 알려진 실패 모드.' },
+          { type: 'Key Point', label: '출발점 테스트 세트', text: '대표적인 10–20개 입력의 골든 테스트 세트는 프로덕션 프롬프트의 실용적인 출발점입니다(PromptQuorum의 경험칙이며 표준이 아닙니다). 커버하십시오: 정상 경로, 엣지 케이스(빈 입력/매우 긴 입력), 적대적 입력, 알려진 실패 모드.' },
         ],
       },
 
@@ -3039,26 +3236,20 @@ jobs:
             q: '프롬프트 버전 관리는 모델 버전 관리와 어떻게 다릅니까?',
             a: '프롬프트 버전 관리는 모델에 보내는 텍스트 지침의 변경을 추적합니다. 모델 버전 관리는 애플리케이션이 호출하는 AI 모델과 그 버전을 추적합니다. 둘 다 별도의 버전 관리가 필요합니다. 대상 모델을 변경할 때 프롬프트 텍스트가 동일하더라도 MAJOR 버전 증가로 취급하십시오 — 다른 모델은 동일한 프롬프트에 다르게 반응합니다.',
           },
-          {
-            q: '프로덕션 프롬프트를 위한 최소 권장 테스트 세트 크기는 무엇입니까?',
-            a: '10–20개의 골든 테스트 케이스가 최소입니다. 커버하십시오: 정상 경로, 엣지 케이스(빈 입력, 매우 긴 입력), 적대적 입력(지침 무력화 시도), 알려진 실패 모드. 10개 미만이면 너무 많은 엣지 케이스를 놓칩니다; 50개 이상은 비례적인 이익 없이 유지하는 데 비용이 많이 듭니다.',
-          },
+          { q: '프로덕션 프롬프트를 위한 최소 권장 테스트 세트 크기는 무엇입니까?', a: '골든 테스트 케이스 10–20개는 흔한 출발점입니다. PromptQuorum은 이를 경험칙으로 쓰며, 숫자를 정한 표준은 없습니다. 정상 경로, 엣지 케이스(빈 입력, 매우 긴 입력), 적대적 입력(지시를 덮어쓰려는 시도), 알려진 실패 모드를 포함하십시오. 아주 작은 세트는 엣지 케이스를 놓치고, 아주 큰 세트는 유지 비용이 큽니다. 실제 실패로 빈틈이 드러나면 세트를 늘리십시오.' },
           {
             q: '동일한 프롬프트가 다른 모델에서 사용될 때 버전 관리를 어떻게 관리합니까?',
             a: '프롬프트+모델 조합별로 별도의 버전 기록을 유지하십시오. 프롬프트 파일에 메타데이터 헤더를 사용하십시오: `# version: X.Y.Z | model: model-a`. 새 모델에 배포할 때 기존 파일을 덮어쓰는 대신 새 변형 파일을 만드십시오. 프로모션하기 전에 각 모델 변형에 대해 전체 골든 테스트 세트를 실행하십시오.',
           },
           {
             q: '모든 문구 변경이 버전을 증가시켜야 합니까?',
-            a: '예 — 모든 변경은 어떤 수준에서든 버전을 증가시킵니다. 오타 수정: PATCH. 형식 변경 없는 품질 향상: MINOR. 다운스트림 파서를 깨는 형식/구조 변경: MAJOR. 버전 증가를 생략하지 마십시오 — 작은 문구 변경도 예상치 못하게 모델 동작에 영향을 줄 수 있으며, 버전 관리되지 않은 변경은 롤백할 수 없습니다.',
+            a: '예 — 모든 변경은 어떤 수준에서든 버전을 증가시킵니다. 오타 수정: PATCH. 형식 변경 없는 품질 향상: MINOR. 다운스트림 파서를 깨는 형식/구조 변경: MAJOR. 버전 증가를 생략하지 마십시오 — 작은 문구 변경도 예상치 못하게 모델 동작에 영향을 줄 수 있으며, 버전 관리되지 않은 변경은 롤백하기 어렵습니다.',
           },
-          {
-            q: '기본적으로 프롬프트 버전 관리를 지원하는 도구는 무엇입니까?',
-            a: 'Braintrust와 PromptLayer는 버전 비교, 평가 실행, 차이 기록 보기를 위한 UI 대시보드와 함께 네이티브 프롬프트 버전 관리를 제공합니다. LangSmith는 허브에서 프롬프트 버전 추적을 제공합니다. [PromptQuorum](/how-it-works)은 다중 모델 검증을 추가합니다 — 배포 전에 일관되게 작동하는지 확인하기 위해 25개 이상의 공급자에서 버전 관리된 프롬프트를 실행합니다. 더 간단한 설정의 경우 /prompts/ 디렉토리가 있는 순수 Git이 잘 작동합니다 — 프롬프트는 텍스트 파일이고 Git은 차이, 기록, 롤백을 기본적으로 처리합니다.',
-          },
-          {
-            q: 'Git을 사용하지 않는 경우 프롬프트를 어떻게 롤백합니까?',
-            a: '프롬프트 관리 플랫폼(Braintrust, PromptLayer)을 사용하는 경우 내장 버전 기록을 사용하여 이전 승인된 버전으로 되돌리십시오. 환경 변수에 프롬프트를 저장하는 경우 각 변경 전에 백업을 저장하고 배포 파이프라인을 통해 복원하십시오. 앞으로는 최소한 CHANGELOG.md 파일을 추가하십시오 — Git 없이도 롤백 참조를 제공합니다.',
-          },
+          { q: '기본적으로 프롬프트 버전 관리를 지원하는 도구는 무엇입니까?', a: 'Git 단독 외에도 문서(2026년 12월 23일에 읽은 내용)에는 Langfuse, LangSmith, MLflow Prompt Registry의 기본 제공 프롬프트 버전 관리가 기재되어 있습니다(위 질문과 출처 섹션 참조). PromptQuorum은 이들을 테스트하지 않았습니다. [PromptQuorum](/ko/how-it-works)은 같은 버전 관리된 프롬프트를 여러 모델에 동시에 보내 배포 전에 출력을 비교할 수 있습니다. 단순한 구성이라면 `/prompts/` 디렉터리를 쓰는 Git이 차이 비교, 이력, 롤백을 처리합니다.' },
+          { q: 'Git을 사용하지 않는 경우 프롬프트를 어떻게 롤백합니까?', a: 'Langfuse, LangSmith, MLflow Prompt Registry 같은 프롬프트 관리 도구를 쓴다면, 문서(2026년 12월 23일에 읽은 내용)에는 라벨, 환경 또는 별칭을 이전 버전으로 되돌리는 방법이 기재되어 있습니다. PromptQuorum은 이 도구들을 테스트하지 않았습니다. 프롬프트를 환경 변수에 저장한다면 변경할 때마다 백업을 만들고 배포 파이프라인으로 복원하십시오. 앞으로는 최소한 CHANGELOG.md 파일을 추가하십시오. Git이 없어도 롤백의 기준이 됩니다.' },
+          { q: '프롬프트 롤백과 버전 이력을 지원하는 도구는 무엇입니까?', a: 'Git만으로도 파일로 저장한 프롬프트에 두 가지를 모두 적용할 수 있습니다. `git log`로 이력을 보고 `git revert`로 변경을 취소합니다. 전용 도구는 문서(2026년 12월 23일에 읽은 내용)에 Langfuse(버전과 `production` 같은 라벨이 있고 롤백은 라벨을 옮기는 것), LangSmith(커밋 태그, 롤백 기록이 있는 Staging과 Production 환경), MLflow Prompt Registry(변경할 수 없는 버전과 별칭)가 기재되어 있습니다. PromptQuorum은 이 제품들을 테스트하지 않았으므로 각 업체의 현재 문서와 요금제 한도를 참고하십시오.' },
+          { q: '프로덕션 오류를 프롬프트 버전까지 추적하려면 어떻게 합니까?', a: '요청마다 프롬프트 버전 식별자, 모델 식별자, 주요 파라미터를 메타데이터로 로그나 트레이스에 남기십시오. 오류가 나타나면 그 버전으로 필터링하여 특정 릴리스부터 시작되었는지 살펴봅니다. 이 기록이 없으면 버전 이력은 존재했던 것만 보여 줄 뿐, 특정 요청을 처리한 버전은 알려 주지 않습니다. 입력과 출력에는 개인 데이터가 포함될 수 있으므로 기록하기 전에 개인정보 규정을 검토하십시오.' },
+          { q: '환경별로 프롬프트 버전을 관리하고 롤백하려면 어떻게 합니까?', a: '각 변경을 바뀌지 않는 별도 버전으로 두고, `staging`, `production` 같은 라벨이나 태그로 각 환경이 실행하는 버전을 표시하십시오. 테스트를 통과하면 라벨을 옮겨 승격하고, 롤백은 라벨을 이전 버전으로 되돌립니다. Git만 쓴다면 태그와 `git revert`를 사용한 뒤 다시 배포합니다. 테스트에서는 정확한 버전을 고정하여 새 버전이 등록되어도 테스트가 바뀌지 않게 하십시오.' },
         ],
       },
 
@@ -3080,7 +3271,9 @@ jobs:
         items: [
           '[Semantic Versioning Specification ([semver.org](https://semver.org))](https://semver.org/) — 프롬프트 버전 관리에 직접 적용 가능한 표준 MAJOR.MINOR.PATCH 규격',
           '[Git Documentation: git revert](https://git-scm.com/docs/git-revert) — 프롬프트 버전 관리 워크플로에서 사용되는 주요 롤백 메커니즘에 대한 공식 참조',
-          '[Braintrust: Prompt Evaluation and Versioning Guide](https://www.braintrust.dev/docs/guides/evals) — 전용 도구를 사용한 프롬프트 버전 관리, 자동화 테스트, CI/CD 통합에 대한 기술 가이드',
+          '[Langfuse 문서: Prompt Version Control](https://langfuse.com/docs/prompt-management/features/prompt-version-control) — 프롬프트 버전과 라벨에 관한 업체 문서(2026년 12월 23일에 읽은 내용)',
+          '[LangSmith 문서: Manage prompts](https://docs.langchain.com/langsmith/manage-prompts) — 커밋 태그, 환경, 롤백 기록에 관한 업체 문서(2026년 12월 23일에 읽은 내용)',
+          '[MLflow 문서: Prompt Registry](https://mlflow.org/docs/latest/genai/prompt-registry/) — 변경할 수 없는 프롬프트 버전과 별칭에 관한 업체 문서(2026년 12월 23일에 읽은 내용)',
         ],
       },
     },
