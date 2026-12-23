@@ -2203,7 +2203,7 @@
       ]
     },
     "fastest-local-llms-low-end-pcs": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 553 listed projects."
+          "title": "The 14 categories of the directory, covering 556 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -17722,6 +17722,60 @@
       "images": []
     },
     "super-agent-party-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "trailsnap-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "nocodb-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "typebot-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
