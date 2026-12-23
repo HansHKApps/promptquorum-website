@@ -1,13 +1,13 @@
 // Local AI App Directory — FableCut (layer: browser video editor driven by AI agents via MCP)
 // Added 2026-11-18 at the owner's request. No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-18: fablecut.space (home page, install commands, FAQ), fablecut.space/start/ (per-agent
+// Sources read 2026-11-18 and again 2026-12-23: fablecut.space (home page, install commands, FAQ), fablecut.space/start/ (per-agent
 // setup commands for Claude Desktop/Code, Codex, Gemini CLI, Cursor, opencode, Amp), fablecut.space/docs/
 // (project.json timeline format, MCP tool names, REST API description), GitHub repository
 // github.com/ronak-create/FableCut (API metadata: description, license, stars, pushed_at, created_at; tags
 // list; latest commit), and the npm registry entry for the "fablecut" package.
 // Notes:
 // - License: MIT, confirmed via GitHub API license field and the repo LICENSE file.
-// - Stars: GitHub API 803 on 2026-11-18 (110 forks per the fetched page).
+// - Stars: GitHub API 865 on 2026-12-23 (803 on 2026-11-18); forks 125.
 // - Maintainer: the repo owner is the individual GitHub account "ronak-create" (user, not an organization).
 //   No company name, address, or HQ is stated anywhere checked — hqCountry left unset per the owner rule.
 // - No formal privacy policy exists; the footer links only to SECURITY.md and a contact email. The closest
@@ -24,14 +24,15 @@
 // - engine 'external': FableCut runs no LLM itself. It exposes an MCP server and REST API so an external
 //   agent (Claude, Codex, Gemini CLI, Cursor, opencode, Amp) can read/edit the project.json timeline; the
 //   editing engine (cuts, tracks, effects) is FableCut's own deterministic code, not an AI model.
-// - hardware: no GPU requirement stated; runs as a Node.js server with a browser UI. Node.js 18+ required;
+// - hardware: no GPU requirement stated; runs as a Node.js server with a browser UI. Node 22 or newer per fablecut.space/start (read 2026-12-23);
 //   ffmpeg on PATH is optional but recommended per the home page. No RAM figure published.
 // - Install: `npx -y fablecut` is the officially documented local-install command (fablecut.space and
 //   fablecut.space/start/, both checked 2026-11-18) — one command, no build step, zero npm dependencies per
 //   the home page. The hosted Studio at studio.fablecut.space needs no install at all.
-// Last upstream update: 2026-11-17 (GitHub API pushed_at 2026-11-17T09:58:48Z; latest commit e7a74d4a same
-// date; latest tag v1.18.0, matching the npm registry's latest version 1.18.0) → NOT stale (3-month rule),
-// checked 2026-11-18.
+// Last upstream update: 2026-12-20 (GitHub API pushed_at 2026-12-20T12:38:31Z, latest commit 5def4945; latest
+// release v1.24.0 published 2026-12-12, matching npm latest 1.24.0 and the MCP registry) → NOT stale (3-month
+// rule), read 2026-12-23. Privacy policy, terms, imprint and company pages: none found 2026-12-23 (/privacy,
+// /terms, /imprint, /about, /contact return 404); hqCountry stays unset.
 
 import type { ToolRecord } from './types'
 
@@ -41,13 +42,13 @@ export const app: ToolRecord = {
   categories: ['video-editing', 'mcp-servers-skills'],
   interfaces: ['web', 'cli'],
   locality: 'hybrid', // clips/project.json stay on the user's disk (local install or hosted Studio alike), but Studio itself is served from a cloud domain and optional AI background removal fetches a model from a CDN
-  platforms: ['web'], // browser-based editor (local Node server or studio.fablecut.space); no OS-specific installer stated, though Node.js 18+ runs on mac/win/linux
+  platforms: ['web'], // browser-based editor (local Node server or studio.fablecut.space); no OS-specific installer stated, though Node runs on mac/win/linux
   worksWith: ['Claude Desktop', 'Claude Code', 'Codex', 'Gemini CLI', 'Cursor', 'opencode', 'Amp'], // AI agent clients with documented MCP setup commands on fablecut.space/start/
   engine: 'external', // FableCut runs no LLM itself; AI agents (Claude, Codex, etc.) drive edits over its MCP server/REST API
   license: 'MIT',
   price: 'free', // home page FAQ: "no account, no telemetry and no paid tier waiting for you later"
-  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: false }, // no GPU requirement stated; Node.js 18+ server with a browser UI, ffmpeg optional
-  stars: 803, // GitHub API, github.com/ronak-create/FableCut, read 2026-11-18
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: false }, // no GPU requirement stated; Node 22+ server with a browser UI, ffmpeg optional
+  stars: 865, // GitHub API, github.com/ronak-create/FableCut, read 2026-12-23
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['agent', 'build'],
@@ -58,7 +59,7 @@ export const app: ToolRecord = {
   },
   mcpSupport: true,
   installEffort: 'one-command',
-  installEvidence: '`npx -y fablecut` is the documented one-command local install (fablecut.space and fablecut.space/start/, checked 2026-11-18), opening the editor at localhost:7777. No build step; the project states zero npm dependencies. The hosted Studio at studio.fablecut.space needs no install at all.',
+  installEvidence: '`npx -y fablecut` is the documented one-command local install (fablecut.space and fablecut.space/start/, read 2026-12-23), opening the editor at localhost:7777. No build step; the project states zero npm dependencies. The hosted Studio at studio.fablecut.space needs no install at all.',
   tagline: {
     en: 'Free, open-source, zero-dependency browser video editor that AI agents can drive over MCP or REST, editing a single project.json timeline while your clips stay in a folder on your own disk',
     de: 'Kostenloser, quelloffener Browser-Videoeditor ohne Abhängigkeiten, den KI-Agenten über MCP oder REST steuern können — bearbeitet eine einzige project.json-Timeline, während Ihre Clips in einem Ordner auf Ihrer eigenen Festplatte bleiben',
@@ -72,12 +73,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'fablecut-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '1.18.0',
-    versionSourceUrl: 'https://github.com/ronak-create/FableCut/tags',
+    date: '2026-12-23',
+    version: '1.24.0',
+    versionSourceUrl: 'https://github.com/ronak-create/FableCut/releases',
   },
   verdict: 'Best for developers and video editors who want an AI agent (Claude, Codex, Gemini CLI, Cursor, opencode, or Amp) to cut video directly from a prompt, with clips and the project.json timeline staying in a folder on their own disk; limited by no formal privacy policy, a solo-maintainer project, no stated company or HQ, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-17', // GitHub API: repo pushed_at 2026-11-17T09:58:48Z, latest commit e7a74d4a same date, latest tag v1.18.0; read 2026-11-18
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-20', // GitHub API: repo pushed_at 2026-12-20T12:38:31Z, latest commit 5def4945; latest release v1.24.0 (2026-12-12); read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/ronak-create/FableCut',
 }
