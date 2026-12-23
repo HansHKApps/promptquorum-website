@@ -1,0 +1,815 @@
+
+## 2026-12-23 (vs origin/main)
+- Inbox Zero Review: AI Email Assistant, GitHub, Pricing
+- Inbox Zero is an AI email assistant that connects to a Gmail or Outlook account, sorts incoming mail and pre-drafts replies in your tone, according to its maker. The maker also offers its own email app, and the code is published on GitHub under a license with extra terms. This review is based on the
+- Inbox Zero AI email assistant for Gmail and Outlook: GitHub code, hosted pricing, AGPL license terms, self-hosting and data flow. Not tested hands-on.
+- **Inbox Zero is an AI mail assistant for Gmail and Outlook that, per its maker, sorts messages and drafts replies in your tone.** Its pricing page (read on 23 December 2026) lists a 7-day trial; the GitHub code carries extra license terms. PromptQuorum did not test it.
+- According to its maker, Inbox Zero is an AI assistant that works inside your Gmail or Outlook account and also as an optional email app. It suits people with a high email volume who accept a cloud AI processing their mail, and technical teams that want to run the published code themselves.
+- Works with Gmail, Google Workspace and Microsoft Outlook accounts, per the maker\'s FAQ.
+- Pricing page, read on 23 December 2026: from $20 per user per month on annual billing ($25 monthly), with a 7-day free trial.
+- Per the LICENSE file: AGPL-3.0 plus additional terms, not plain open source.
+- Per the privacy policy, replies are drafted by third-party AI providers that receive your email text.
+- Limits and What PromptQuorum Could Not Verify
+- According to its maker, Inbox Zero is an AI assistant that organizes a Gmail or Outlook inbox and pre-drafts replies in your tone, offered as a hosted service or as self-hostable code under an AGPL-based license with extra terms.
+- Per the maker\'s documentation, you connect your mailbox, describe in plain English how mail should be handled, and the assistant labels, archives and drafts for you. The AI step runs on third-party AI providers\' servers unless you self-host and choose a local model such as Ollama.
+- Rules are written in plain English: label, archive, draft a reply or block a cold email, per the maker.
+- Extra tools, per the maker: Reply Zero tracking, bulk unsubscribe and archive, email analytics, meeting briefs and attachment filing to Google Drive or OneDrive.
+- You can chat with the assistant from Slack, Telegram or Microsoft Teams, per the maker\'s integration pages.
+- The maker\'s homepage states SOC 2 Type 2 certification, and its privacy policy says it uses only AI providers that do not train their models on data submitted through the service. PromptQuorum has not seen an audit report.
+- PromptQuorum did not test the app; every feature statement here is the maker\'s.
+- The privacy policy gives the company\'s address in Newark, Delaware, United States. The GitHub API showed a last push on 23 December 2026 and a latest GitHub release of Inbox Zero Desktop 0.1.32 from 2 December 2026, so no stale-project warning applies.
+- Per the README, the product has two parts that work on their own: an AI assistant that runs against your mailbox, and an email client with a split inbox, several accounts in one place and team comments. The web and desktop code is published on GitHub under the license described below (the desktop ap
+- The email client is also offered as a desktop download for macOS and Windows on GitHub Releases, as an iPhone app and as an Android app. Self-hosting needs Docker and Node.js 24+, OAuth setup with Google or Microsoft and an AI provider key, per the README. The US App Store listing read on 23 Decembe
+- [iPhone](https://apps.apple.com/us/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/us/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=en)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=en)
+- **Inbox Zero combines rule-based AI actions with cleanup tools.** All items below are maker statements from the website, README and documentation.
+- Chat with the assistant from Slack, Telegram or Microsoft Teams, per the maker\'s integration pages.
+- Email client: keyboard shortcuts (J and K move, E archives, H snoozes, Z undoes), a split inbox with tabs such as To Reply, Newsletter and Calendar, and team comments that are never sent as email, per the email-client page.
+- Per the email-client FAQ, drafts are written only for emails that need a reply; newsletters, receipts and notifications are labeled and left alone.
+- Developer tools: the documentation index lists an API, a CLI and an MCP server that connects ChatGPT, Claude, Cursor or another assistant to mail, drafts, rules and statistics.
+- The privacy policy (dated 4 May 2026, read on 23 December 2026) says the company uses only AI providers that do not train their models on data submitted through the service, although providers may retain data as needed and retention varies by provider and feature. It says full email body text is not
+- The [subprocessor list](https://www.getinboxzero.com/subprocessors) for the hosted service, read on 23 December 2026, names OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq and TypeSafe AI as AI providers, and says which providers process your data depend
+- The homepage states SOC 2 Type 2 certification, and the maker\'s [trust center](https://security.getinboxzero.com) lists a SOC 2 Type 2 framework as "Compliant". PromptQuorum has not seen an audit report and has not verified either statement.
+- The privacy policy says use of information from Google APIs follows the Google API Services User Data Policy, including its Limited Use requirements.
+- With self-hosting you choose the AI provider yourself. The LLM setup documentation lists hosted providers, Ollama and OpenAI-compatible servers such as LM Studio and vLLM. It also describes an optional sensitive-data setting (allow, redact or block) that scans for likely credentials and payment-card
+- **According to the pricing page, hosted plans begin with a 7-day trial, and the LICENSE adds terms for business use of the code.**
+- The pricing page, read on 23 December 2026, lists three plans plus Enterprise, each with a 7-day trial. Prices are the maker\'s figures in US dollars per user per month: Starter $25 on monthly billing or $20 on annual billing, Plus $35 or $28, Professional $50 or $40. Each plan includes two email ac
+- The LICENSE file is the GNU AGPL v3 plus "Additional Terms for Inbox Zero". The terms bar using the software to monetize it, for example by selling access, without written permission. They also require an enterprise license from Inbox Zero Inc. where at least five employees, contractors or users run
+- The pricing page labels $20, $28 and $40 as annual-billing prices and $25, $35 and $50 as monthly-billing prices. PromptQuorum did not test billing or the trial.
+- Limits and What PromptQuorum Could Not Verify
+- Not a fit: organizations with five or more business users that want to self-host without a paid license, because the LICENSE requires an enterprise license for them.
+- Unverified: the SOC 2 Type 2 status, the no-training statement in practice and the "25,000+ professionals" figure are the maker\'s own statements.
+- Unverified: which AI model each hosted feature uses. The subprocessor list names AI providers but no models.
+- Unverified: the Android app. The README calls it an older React Native app, the maker\'s FAQ says it is due for an update, and the Google Play listing shows an update on 19 December 2026.
+- PromptQuorum found no permanent free plan on the pricing page it read on 23 December 2026, only the 7-day trial.
+- The pricing page, read on 23 December 2026, gives every plan a 7-day free trial and lists no permanent free plan. Self-hosting has no license fee within the license terms, but you pay for your own server and AI provider usage. The pricing FAQ says students, nonprofits and open-source projects can em
+- Yes: a native iPhone app (version 2.0.11 on the US App Store, released 19 December 2026) and an Android app on Google Play (listing showing an update on 19 December 2026). The iPhone app is not open source yet; the maker says it plans to open it. PromptQuorum did not test either app.
+- Where is the Inbox Zero code on GitHub?
+- The repository is [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero). The README says the assistant, web app and desktop client are published there, and the GitHub API showed a last push on 23 December 2026. GitHub lists the license as "Other" because of the additional terms.
+- Is Inbox Zero open source?
+- The maker\'s FAQ says the AI assistant, web app and desktop email app are open source on GitHub, and the iPhone app is not yet. The LICENSE file is AGPL v3 plus additional terms that restrict monetization and require an enterprise license for five or more business users, so it is not plain AGPL or O
+- Does Inbox Zero have an API or an MCP server?
+- The documentation index, read on 23 December 2026, lists an API with a CLI and an MCP server that connects ChatGPT, Claude, Cursor or another assistant to mail, drafts, rules and statistics with OAuth. PromptQuorum did not test them.
+- It lists many tools, shows active development (a GitHub push on 23 December 2026 and desktop release 0.1.32 on 2 December 2026), offers a hosted trial and documents a self-hosting path with a choice of AI providers.
+- [Inbox Zero website](https://www.getinboxzero.com) — maker\'s description of features, plans and FAQ, read on 23 December 2026.
+- [Pricing page](https://www.getinboxzero.com/pricing) — plans, annual and monthly prices, trial and refund terms, read on 23 December 2026.
+- [Privacy policy](https://www.getinboxzero.com/privacy) — company address, AI training statement, retention and Google API use, read on 23 December 2026.
+- [Support FAQ](https://www.getinboxzero.com/customer-support) — trial, credit card requirement and supported providers, read on 23 December 2026.
+- [Email client page](https://www.getinboxzero.com/email-client) — shortcuts, split inbox, team comments and drafting scope, read on 23 December 2026.
+- [Subprocessor list](https://www.getinboxzero.com/subprocessors) — AI providers and other subprocessors of the hosted service, read on 23 December 2026.
+- [Trust center](https://security.getinboxzero.com) — SOC 2 Type 2 status as listed by the maker, read on 23 December 2026.
+- [Teams integration page](https://www.getinboxzero.com/teams-integration) — Microsoft Teams assistant, read on 23 December 2026.
+- [GitHub repository](https://github.com/elie222/inbox-zero) — repository and last push (GitHub API), read on 23 December 2026.
+- [README](https://github.com/elie222/inbox-zero#readme) — features, email client, self-hosting command, read on 23 December 2026.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 plus additional terms, read on 23 December 2026.
+- [Release desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — latest release version and date, read on 23 December 2026.
+- [Self-hosting quick start](https://docs.getinboxzero.com/hosting/quick-start) — Docker and Node.js prerequisites, CLI, read on 23 December 2026.
+- [LLM setup docs](https://docs.getinboxzero.com/hosting/llm-setup) — supported AI providers including Ollama, sensitive-data setting, read on 23 December 2026.
+- [Documentation index](https://docs.getinboxzero.com/llms.txt) — API, CLI and MCP server pages, read on 23 December 2026.
+- [App Store listing](https://apps.apple.com/us/app/inbox-zero-ai-email-assistant/id6759736561) — iPhone app version, update date, free download and listed language (US storefront), read on 23 December 2026.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=en) — Android app and update date (US storefront), read on 23 December 2026.
+- Inbox Zero Rezension: KI-E-Mail-Assistent für Gmail und Outlook
+- Inbox Zero Rezension: KI-E-Mail-Assistent, GitHub, Preise
+- Inbox Zero ist laut Hersteller ein KI-E-Mail-Assistent, der sich mit einem Gmail- oder Outlook-Konto verbindet, eingehende Mails sortiert und Antworten in Ihrem Ton vorformuliert. Der Hersteller bietet außerdem eine eigene E-Mail-App an, und der Code ist auf GitHub unter einer Lizenz mit Zusatzbedin
+- Inbox Zero, KI-E-Mail-Assistent für Gmail und Outlook: GitHub-Code, Preise des gehosteten Dienstes, AGPL-Lizenzbedingungen, Self-Hosting und Datenfluss.
+- **Inbox Zero ist ein KI-E-Mail-Assistent für Gmail und Outlook, der laut Hersteller Mails sortiert und Antworten in Ihrem Ton entwirft.** Die Preisseite (gelesen am 23. Dezember 2026) nennt 7 Tage Testphase; der GitHub-Code trägt Zusatzbedingungen. PromptQuorum hat ihn nicht getestet.
+- Laut Hersteller ist Inbox Zero ein KI-Assistent, der in Ihrem Gmail- oder Outlook-Konto arbeitet und zusätzlich als eigene E-Mail-App zur Verfügung steht. Er eignet sich für Menschen mit hohem Mailaufkommen, die akzeptieren, dass eine Cloud-KI ihre Mails verarbeitet, sowie für technische Teams, die 
+- Funktioniert mit Gmail-, Google-Workspace- und Microsoft-Outlook-Konten, laut FAQ des Herstellers.
+- Preisseite, gelesen am 23. Dezember 2026: ab $20 pro Nutzer und Monat bei jährlicher Abrechnung ($25 monatlich), mit 7 Tagen kostenloser Testphase.
+- Laut LICENSE-Datei: AGPL-3.0 mit Zusatzbedingungen, kein reines Open Source.
+- Laut Datenschutzerklärung entwerfen externe KI-Anbieter die Antworten und erhalten dafür Ihren E-Mail-Text.
+- Grenzen und was PromptQuorum nicht überprüfen konnte
+- Laut Hersteller ist Inbox Zero ein KI-Assistent, der ein Gmail- oder Outlook-Postfach ordnet und Antworten in Ihrem Ton vorformuliert, als gehosteter Dienst oder als selbst hostbarer Code unter einer AGPL-basierten Lizenz mit Zusatzbedingungen.
+- Laut Dokumentation des Herstellers verbinden Sie Ihr Postfach, beschreiben in einfacher Sprache, wie Mails behandelt werden sollen, und der Assistent versieht Mails mit Labels, archiviert und entwirft Antworten. Der KI-Schritt läuft auf den Servern externer KI-Anbieter, sofern Sie nicht selbst hoste
+- Regeln werden laut Hersteller in einfacher Sprache formuliert: labeln, archivieren, eine Antwort entwerfen oder Kaltakquise-Mails blockieren.
+- Weitere Werkzeuge laut Hersteller: Reply-Zero-Nachverfolgung, Massenabmeldung und Massenarchivierung, E-Mail-Analysen, Meeting-Briefings und das Ablegen von Anhängen in Google Drive oder OneDrive.
+- Laut den Integrationsseiten des Herstellers können Sie mit dem Assistenten aus Slack, Telegram oder Microsoft Teams chatten.
+- Die Startseite des Herstellers nennt eine SOC-2-Type-2-Zertifizierung, und laut Datenschutzerklärung nutzt er nur KI-Anbieter, die ihre Modelle nicht mit über den Dienst übermittelten Daten trainieren. PromptQuorum hat keinen Prüfbericht gesehen.
+- Die Datenschutzerklärung nennt als Firmenadresse einen Ort in Newark, Delaware, USA. Die GitHub-API zeigte den letzten Push am 23. Dezember 2026 und als neuestes GitHub-Release Inbox Zero Desktop 0.1.32 vom 2. Dezember 2026; eine Warnung vor einem veralteten Projekt entfällt daher.
+- Laut README besteht das Produkt aus zwei Teilen, die jeweils eigenständig funktionieren: einem KI-Assistenten, der auf Ihr Postfach zugreift, und einem E-Mail-Client mit geteiltem Posteingang, mehreren Konten an einem Ort und Team-Kommentaren. Der Web- und Desktop-Code ist auf GitHub unter der weite
+- Der E-Mail-Client wird außerdem als Desktop-Download für macOS und Windows auf GitHub Releases, als iPhone-App und als Android-App angeboten. Self-Hosting erfordert laut README Docker und Node.js 24+, die OAuth-Einrichtung bei Google oder Microsoft und einen API-Schlüssel eines KI-Anbieters. Der am 
+- [Website](https://www.getinboxzero.com/de)
+- [Website](https://www.getinboxzero.com/de)
+- [iPhone](https://apps.apple.com/de/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/de/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=de)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=de)
+- **Inbox Zero verbindet regelbasierte KI-Aktionen mit Aufräumwerkzeugen.** Alle folgenden Punkte sind Herstellerangaben von Website, README und Dokumentation.
+- Chat mit dem Assistenten aus Slack, Telegram oder Microsoft Teams, laut den Integrationsseiten des Herstellers.
+- E-Mail-Client: Tastenkürzel (J und K zum Navigieren, E zum Archivieren, H zum Zurückstellen, Z zum Rückgängigmachen), ein geteilter Posteingang mit Tabs wie „Antworten“, „Newsletter“ und „Kalender“ sowie Team-Kommentare, die laut Seite zum E-Mail-Client nie als E-Mail verschickt werden.
+- Laut FAQ zum E-Mail-Client entstehen Entwürfe nur für Mails, die eine Antwort brauchen; Newsletter, Belege und Benachrichtigungen werden gelabelt und in Ruhe gelassen.
+- Entwicklerwerkzeuge: Der Dokumentationsindex nennt eine API, eine CLI und einen MCP-Server, der ChatGPT, Claude, Cursor oder einen anderen Assistenten mit Mails, Entwürfen, Regeln und Statistiken verbindet.
+- Laut Datenschutzerklärung (zuletzt aktualisiert am 4. Mai 2026, gelesen am 23. Dezember 2026) nutzt das Unternehmen nur KI-Anbieter, die ihre Modelle nicht mit über den Dienst übermittelten Daten trainieren; Anbieter dürfen Daten aber nach Bedarf speichern, und die Aufbewahrung unterscheidet sich je
+- Die am 23. Dezember 2026 gelesene [Liste der Unterauftragsverarbeiter](https://www.getinboxzero.com/subprocessors) des gehosteten Dienstes nennt OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq und TypeSafe AI als KI-Anbieter und sagt, welche Anbieter Ihr
+- Die Startseite nennt eine SOC-2-Type-2-Zertifizierung, und das [Trust Center](https://security.getinboxzero.com) des Herstellers führt ein SOC-2-Type-2-Framework als „Compliant“. PromptQuorum hat keinen Prüfbericht gesehen und keine der beiden Angaben überprüft.
+- Laut Datenschutzerklärung folgt die Nutzung von Informationen aus Google-APIs der Google API Services User Data Policy, einschließlich der Limited-Use-Anforderungen.
+- Beim Self-Hosting wählen Sie den KI-Anbieter selbst. Die Dokumentation zur LLM-Einrichtung nennt gehostete Anbieter, Ollama und OpenAI-kompatible Server wie LM Studio und vLLM. Sie beschreibt außerdem eine optionale Einstellung für sensible Daten (zulassen, schwärzen oder blockieren), die vor einer 
+- **Laut Preisseite beginnen die gehosteten Tarife mit 7 Tagen Testphase, und die LICENSE ergänzt Bedingungen für die geschäftliche Nutzung des Codes.**
+- Die am 23. Dezember 2026 gelesene Preisseite nennt drei Tarife plus Enterprise, jeweils mit 7 Tagen Testphase. Die Preise sind Angaben des Herstellers in US-Dollar pro Nutzer und Monat: Starter $25 bei monatlicher oder $20 bei jährlicher Abrechnung, Plus $35 oder $28, Professional $50 oder $40. Jede
+- Die LICENSE-Datei ist die GNU AGPL v3 plus „Additional Terms for Inbox Zero“. Die Bedingungen untersagen ohne schriftliche Erlaubnis, die Software zu monetarisieren, etwa durch den Verkauf von Zugang. Außerdem verlangen sie von Organisationen mit fünf oder mehr Mitarbeitern, Auftragnehmern oder Nutz
+- Die Preisseite weist $20, $28 und $40 als Preise bei jährlicher Abrechnung und $25, $35 und $50 als Preise bei monatlicher Abrechnung aus. PromptQuorum hat Abrechnung und Testphase nicht getestet.
+- Grenzen und was PromptQuorum nicht überprüfen konnte
+- Nicht geeignet: Organisationen mit fünf oder mehr geschäftlichen Nutzern, die ohne kostenpflichtige Lizenz selbst hosten wollen, weil die LICENSE für sie eine Enterprise-Lizenz verlangt.
+- Unbestätigt: Der SOC-2-Type-2-Status, die Aussage zum Nicht-Training in der Praxis und die Zahl „25.000+ Berufstätige“ sind eigene Angaben des Herstellers.
+- Unbestätigt: welches KI-Modell welche gehostete Funktion nutzt. Die Liste der Unterauftragsverarbeiter nennt KI-Anbieter, aber keine Modelle.
+- Unbestätigt: die Android-App. Die README nennt sie eine ältere React-Native-App, die FAQ des Herstellers sagt, ein Update stehe an, und der Google-Play-Eintrag zeigt ein Update vom 19. Dezember 2026.
+- PromptQuorum fand auf der am 23. Dezember 2026 gelesenen Preisseite keinen dauerhaft kostenlosen Tarif, nur die 7 Tage Testphase.
+- Die am 23. Dezember 2026 gelesene Preisseite nennt in jedem Tarif 7 Tage kostenlose Testphase und keinen dauerhaft kostenlosen Tarif. Self-Hosting kostet im Rahmen der Lizenzbedingungen keine Lizenzgebühr, doch Server und Nutzung des KI-Anbieters bezahlen Sie selbst. Laut Preis-FAQ können Studierend
+- Ja: eine native iPhone-App (Version 2.0.11 im US-App-Store, aktualisiert am 19. Dezember 2026) und eine Android-App bei Google Play (Eintrag aktualisiert am 19. Dezember 2026). Die iPhone-App ist noch nicht quelloffen; der Hersteller sagt, er plane, sie zu öffnen. PromptQuorum hat keine der beiden A
+- Wo liegt der Inbox-Zero-Code auf GitHub?
+- Das Repository ist [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero). Laut README sind dort der Assistent, die Web-App und der Desktop-Client veröffentlicht, und die GitHub-API zeigte den letzten Push am 23. Dezember 2026. GitHub weist die Lizenz wegen der Zusatzbedingungen als 
+- Ist Inbox Zero Open Source?
+- Laut FAQ des Herstellers sind der KI-Assistent, die Web-App und die Desktop-E-Mail-App auf GitHub quelloffen, die iPhone-App noch nicht. Die LICENSE-Datei ist AGPL v3 plus Zusatzbedingungen, die Monetarisierung einschränken und ab fünf geschäftlichen Nutzern eine Enterprise-Lizenz verlangen; sie ist
+- Hat Inbox Zero eine API oder einen MCP-Server?
+- Der am 23. Dezember 2026 gelesene Dokumentationsindex nennt eine API mit CLI und einen MCP-Server, der ChatGPT, Claude, Cursor oder einen anderen Assistenten per OAuth mit Mails, Entwürfen, Regeln und Statistiken verbindet. PromptQuorum hat sie nicht getestet.
+- Es nennt viele Werkzeuge, zeigt aktive Entwicklung (ein GitHub-Push am 23. Dezember 2026 und das Desktop-Release 0.1.32 am 2. Dezember 2026), bietet eine gehostete Testphase und dokumentiert einen Self-Hosting-Weg mit Auswahl des KI-Anbieters.
+- [Website von Inbox Zero](https://www.getinboxzero.com/de) — Beschreibung von Funktionen, Tarifen und FAQ durch den Hersteller, gelesen am 23. Dezember 2026.
+- [Preisseite](https://www.getinboxzero.com/de/pricing) — Tarife, Preise bei jährlicher und monatlicher Abrechnung, Testphase und Erstattung, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://www.getinboxzero.com/privacy) — Firmenadresse, Aussage zum KI-Training, Aufbewahrung und Nutzung von Google-APIs, gelesen am 23. Dezember 2026.
+- [Support-FAQ](https://www.getinboxzero.com/de/customer-support) — Testphase, Kreditkartenpflicht und unterstützte Anbieter, gelesen am 23. Dezember 2026.
+- [Seite zum E-Mail-Client](https://www.getinboxzero.com/de/email-client) — Tastenkürzel, geteilter Posteingang, Team-Kommentare und Umfang der Entwürfe, gelesen am 23. Dezember 2026.
+- [Liste der Unterauftragsverarbeiter](https://www.getinboxzero.com/subprocessors) — KI-Anbieter und weitere Unterauftragsverarbeiter des gehosteten Dienstes, gelesen am 23. Dezember 2026.
+- [Trust Center](https://security.getinboxzero.com) — SOC-2-Type-2-Status laut Hersteller, gelesen am 23. Dezember 2026.
+- [Seite zur Teams-Integration](https://www.getinboxzero.com/de/teams-integration) — Microsoft-Teams-Assistent, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/elie222/inbox-zero) — Repository und letzter Push (GitHub-API), gelesen am 23. Dezember 2026.
+- [README](https://github.com/elie222/inbox-zero#readme) — Funktionen, E-Mail-Client, Self-Hosting-Befehl, gelesen am 23. Dezember 2026.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 mit Zusatzbedingungen, gelesen am 23. Dezember 2026.
+- [Release desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — Version und Datum des neuesten Releases, gelesen am 23. Dezember 2026.
+- [Self-Hosting-Schnellstart](https://docs.getinboxzero.com/hosting/quick-start) — Voraussetzungen Docker und Node.js, CLI, gelesen am 23. Dezember 2026.
+- [Dokumentation zur LLM-Einrichtung](https://docs.getinboxzero.com/hosting/llm-setup) — unterstützte KI-Anbieter einschließlich Ollama, Einstellung für sensible Daten, gelesen am 23. Dezember 2026.
+- [Dokumentationsindex](https://docs.getinboxzero.com/llms.txt) — Seiten zu API, CLI und MCP-Server, gelesen am 23. Dezember 2026.
+- [App-Store-Eintrag](https://apps.apple.com/de/app/inbox-zero-ai-email-assistant/id6759736561) — iPhone-App, Version, Aktualisierungsdatum, kostenloser Download und gelistete Sprache (deutscher Store), gelesen am 23. Dezember 2026.
+- [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=de) — Android-App und Aktualisierungsdatum, gelesen am 23. Dezember 2026.
+- Reseña de Inbox Zero: asistente de correo con IA, GitHub
+- Según su desarrollador, Inbox Zero es un asistente de correo con IA que se conecta a una cuenta de Gmail o Outlook, ordena el correo entrante y prepara borradores de respuesta con tu tono. El desarrollador ofrece también su propia aplicación de correo, y el código está publicado en GitHub con una li
+- Inbox Zero, asistente de correo con IA para Gmail y Outlook: código en GitHub, precios, licencia AGPL, autoalojamiento y flujo de datos. Sin probar.
+- Inbox Zero es un asistente con IA para Gmail y Outlook: clasificación, borradores y baja masiva. Alojado o autoalojado, con límites de licencia para uso empresarial.
+- **Inbox Zero es un asistente de correo con IA para Gmail y Outlook que, según su desarrollador, clasifica mensajes y redacta respuestas.** Su página de precios (leída el 23 de diciembre de 2026) indica 7 días de prueba; la licencia añade condiciones. PromptQuorum no lo probó.
+- Según su desarrollador, Inbox Zero es un asistente con IA que funciona dentro de tu cuenta de Gmail u Outlook y también como aplicación de correo opcional. Encaja con personas que reciben mucho correo y aceptan que una IA en la nube lo procese, y con equipos técnicos que quieren ejecutar el código p
+- Funciona con cuentas de Gmail, Google Workspace y Microsoft Outlook, según las preguntas frecuentes del desarrollador.
+- Acceso: aplicación web alojada, aplicación de correo de escritorio, aplicación para iPhone, aplicación para Android o autoalojamiento con Docker.
+- Página de precios leída el 23 de diciembre de 2026: desde 20 $ por usuario al mes con facturación anual (25 $ mensual), con una prueba gratuita de 7 días.
+- Según el archivo LICENSE: AGPL-3.0 más condiciones adicionales, no código abierto convencional.
+- Según la política de privacidad, los borradores los redactan proveedores de IA externos que reciben el texto de tus correos.
+- Límites y lo que PromptQuorum no pudo verificar
+- Según su desarrollador, Inbox Zero es un asistente con IA que organiza una bandeja de Gmail u Outlook y prepara borradores con tu tono, ofrecido como servicio alojado o como código autoalojable con una licencia basada en AGPL con condiciones adicionales.
+- Según la documentación del desarrollador, conectas tu buzón, describes en lenguaje llano cómo tratar el correo y el asistente etiqueta, archiva y redacta borradores. El paso de IA se ejecuta en servidores de proveedores de IA externos, salvo que autoalojes y elijas un modelo local como Ollama.
+- Las reglas se escriben en lenguaje llano: etiquetar, archivar, redactar una respuesta o bloquear un correo en frío, según el desarrollador.
+- Otras herramientas, según el desarrollador: seguimiento Reply Zero, baja y archivado masivos, analítica del correo, resúmenes de reuniones y archivado de adjuntos en Google Drive u OneDrive.
+- Según las páginas de integración del desarrollador, puedes hablar con el asistente desde Slack, Telegram o Microsoft Teams.
+- La página de inicio del desarrollador indica la certificación SOC 2 Type 2, y su política de privacidad dice que solo usa proveedores de IA que no entrenan sus modelos con los datos enviados a través del servicio. PromptQuorum no ha visto ningún informe de auditoría.
+- PromptQuorum no probó la aplicación; cada descripción de funciones aquí procede del desarrollador.
+- **Inbox Zero es un asistente para Gmail y Outlook con un cliente de correo opcional, creado por Inbox Zero Inc.**
+- La política de privacidad indica la dirección de la empresa en Newark, Delaware, Estados Unidos. La API de GitHub mostró un último push el 23 de diciembre de 2026 y, como última versión de GitHub, Inbox Zero Desktop 0.1.32 del 2 de diciembre de 2026, por lo que no se aplica ningún aviso de proyecto 
+- Según el README, el producto tiene dos partes que funcionan por separado: un asistente de IA que actúa sobre tu buzón y un cliente de correo con bandeja dividida, varias cuentas en un solo lugar y comentarios de equipo. El código web y de escritorio está publicado en GitHub con la licencia descrita 
+- El README presenta Inbox Zero como una alternativa de código abierto a Fyxer, y su aplicación de correo como una alternativa de código abierto a Superhuman. Son descripciones del desarrollador; PromptQuorum no ha comparado los productos en la práctica.
+- **La vía más sencilla es el servicio alojado: inicias sesión con una cuenta de Google o Microsoft en el sitio del desarrollador, sin instalar nada.**
+- El cliente de correo se ofrece también como descarga de escritorio para macOS y Windows en GitHub Releases, como aplicación para iPhone y como aplicación para Android. El autoalojamiento requiere, según el README, Docker y Node.js 24+, la configuración de OAuth con Google o Microsoft y una clave de 
+- [Sitio web](https://www.getinboxzero.com/es)
+- [Sitio web](https://www.getinboxzero.com/es)
+- [iPhone](https://apps.apple.com/es/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/es/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=es)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=es)
+- La App Store presenta la aplicación para iPhone como gratuita de descargar; según la página de precios del desarrollador, cada plan incluye la aplicación de correo y la IA.
+- **Inbox Zero combina acciones de IA basadas en reglas con herramientas de limpieza.** Todos los puntos siguientes son afirmaciones del desarrollador procedentes del sitio web, el README y la documentación.
+- Asistente de IA que organiza la bandeja y prepara borradores con tu tono, a partir de tu historial de correo y tu calendario.
+- Reglas de IA: explicas en lenguaje llano cómo tratar el correo.
+- Baja masiva y archivado masivo para remitentes que nunca lees, más un bloqueador de correo en frío.
+- Analítica del correo y resúmenes de reuniones que reúnen contexto de tu correo y tu calendario.
+- Archivado inteligente de adjuntos en Google Drive u OneDrive.
+- Conversación con el asistente desde Slack, Telegram o Microsoft Teams, según las páginas de integración del desarrollador.
+- Categorías como Newsletter, Por responder, Marketing, Calendario, Notificación, Correo en frío, Equipo y Urgente se crean automáticamente, según la página de inicio.
+- Cliente de correo: atajos de teclado (J y K para moverte, E para archivar, H para posponer, Z para deshacer), bandeja dividida en pestañas como Por responder, Newsletter y Calendario, y comentarios de equipo que nunca se envían como correo, según la página del cliente de correo.
+- Según las preguntas frecuentes del cliente de correo, solo se redactan borradores de los correos que requieren respuesta; boletines, recibos y notificaciones se etiquetan y se dejan como están.
+- Herramientas para desarrolladores: el índice de la documentación enumera una API, una CLI y un servidor MCP que conecta ChatGPT, Claude, Cursor u otro asistente con correos, borradores, reglas y estadísticas.
+- **Inbox Zero lee tu correo para funcionar, y el paso de IA lo realizan proveedores de IA externos, por lo que el texto de tus correos sale de tu proveedor de correo.**
+- La política de privacidad (última actualización el 4 de mayo de 2026, leída el 23 de diciembre de 2026) dice que la empresa solo usa proveedores de IA que no entrenan sus modelos con los datos enviados a través del servicio, aunque los proveedores pueden conservar datos según lo necesiten y la reten
+- La [lista de subencargados](https://www.getinboxzero.com/subprocessors) del servicio alojado, leída el 23 de diciembre de 2026, nombra a OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq y TypeSafe AI como proveedores de IA, y dice que los proveedores que 
+- La página de inicio indica la certificación SOC 2 Type 2, y el [centro de confianza](https://security.getinboxzero.com) del desarrollador enumera un marco SOC 2 Type 2 con el estado «Compliant». PromptQuorum no ha visto ningún informe de auditoría y no ha verificado ninguna de las dos afirmaciones.
+- La política de privacidad dice que el uso de la información de las API de Google cumple la Google API Services User Data Policy, incluidos sus requisitos de uso limitado.
+- Con el autoalojamiento eliges tú el proveedor de IA. La documentación de configuración de LLM enumera proveedores alojados, Ollama y servidores compatibles con OpenAI como LM Studio y vLLM. También describe un ajuste opcional de datos sensibles (permitir, ocultar o bloquear) que busca posibles crede
+- **Según la página de precios, los planes alojados empiezan con una prueba de 7 días, y el archivo LICENSE añade condiciones para el uso empresarial del código.**
+- La página de precios, leída el 23 de diciembre de 2026, enumera tres planes más Enterprise, cada uno con una prueba de 7 días. Los precios son cifras del desarrollador en dólares estadounidenses por usuario al mes: Starter 25 $ con facturación mensual o 20 $ con facturación anual, Plus 35 $ o 28 $, 
+- El archivo LICENSE es la GNU AGPL v3 más los «Additional Terms for Inbox Zero». Esas condiciones prohíben, sin permiso por escrito, usar el software para monetizarlo, por ejemplo vendiendo acceso. También exigen una licencia empresarial de Inbox Zero Inc. a las organizaciones con cinco o más emplead
+- Clasificación, borradores, baja masiva
+- Slack, integraciones, notas, resúmenes
+- Analítica de equipo, soporte prioritario
+- SSO, SCIM, despliegue local
+- La página de precios indica 20 $, 28 $ y 40 $ como precios con facturación anual, y 25 $, 35 $ y 50 $ como precios con facturación mensual. PromptQuorum no probó la facturación ni la prueba.
+- Límites y lo que PromptQuorum no pudo verificar
+- **Inbox Zero encaja mal si el contenido del correo no debe llegar a un proveedor de IA, y varios detalles siguen sin verificar.**
+- No encaja: buzones con contenido confidencial, regulado o privilegiado que tus reglas no permiten que lea una IA externa.
+- No encaja: organizaciones con cinco o más usuarios de negocio que quieran autoalojar sin licencia de pago, porque el archivo LICENSE les exige una licencia empresarial.
+- Sin verificar: el estado SOC 2 Type 2, la afirmación de no entrenamiento en la práctica y la cifra de «25 000+ profesionales» son declaraciones del propio desarrollador.
+- Sin verificar: qué modelo de IA usa cada función alojada. La lista de subencargados nombra proveedores de IA, pero no modelos.
+- Sin verificar: la calidad de los borradores, si reflejan tu estilo y la precisión de la clasificación. PromptQuorum no los probó.
+- Sin verificar: la aplicación para Android. El README la describe como una app React Native más antigua, las preguntas frecuentes del desarrollador dicen que tiene una actualización pendiente, y la ficha de Google Play muestra una actualización del 19 de diciembre de 2026.
+- PromptQuorum no encontró ningún plan gratuito permanente en la página de precios leída el 23 de diciembre de 2026, solo la prueba de 7 días.
+- La página de precios, leída el 23 de diciembre de 2026, indica una prueba gratuita de 7 días en cada plan y ningún plan gratuito permanente. El autoalojamiento no tiene cuota de licencia dentro de las condiciones de la licencia, pero pagas tu propio servidor y el uso del proveedor de IA. Las pregunt
+- ¿Sustituye Inbox Zero a Gmail o Outlook?
+- No. Según el desarrollador, funciona dentro de Gmail y Outlook para que mantengas tu aplicación habitual, y ofrece también su propia aplicación de correo para web, escritorio e iPhone.
+- Sí. El README documenta una instalación con Docker y una CLI, y la documentación describe la configuración de OAuth de Google o Microsoft y del proveedor de IA, incluido Ollama. Las condiciones de licencia adicionales siguen aplicándose, incluida la obligación de licencia empresarial para organizaci
+- Cuentas de Gmail, Google Workspace y Microsoft Outlook, según las preguntas frecuentes del desarrollador. No se menciona ningún otro proveedor.
+- ¿Hay una aplicación móvil?
+- Sí: una aplicación nativa para iPhone (versión 2.0.11 en la App Store de EE. UU., actualizada el 19 de diciembre de 2026) y una aplicación para Android en Google Play (ficha actualizada el 19 de diciembre de 2026). La aplicación para iPhone aún no es de código abierto; el desarrollador dice que plan
+- ¿Dónde está el código de Inbox Zero en GitHub?
+- El repositorio es [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero). Según el README, allí se publican el asistente, la aplicación web y el cliente de escritorio, y la API de GitHub mostró un último push el 23 de diciembre de 2026. GitHub indica la licencia como «Other» por las 
+- ¿Es Inbox Zero de código abierto?
+- Según las preguntas frecuentes del desarrollador, el asistente de IA, la aplicación web y la aplicación de correo de escritorio son de código abierto en GitHub, y la aplicación para iPhone aún no. El archivo LICENSE es AGPL v3 más condiciones adicionales que limitan la monetización y exigen una lice
+- ¿Tiene Inbox Zero una API o un servidor MCP?
+- El índice de la documentación, leído el 23 de diciembre de 2026, enumera una API con una CLI y un servidor MCP que conecta ChatGPT, Claude, Cursor u otro asistente con correos, borradores, reglas y estadísticas mediante OAuth. PromptQuorum no los probó.
+- **Inbox Zero merece una prueba si quieres clasificación y borradores con IA para Gmail u Outlook y aceptas que una IA en la nube lea tu correo.**
+- Enumera muchas herramientas, muestra desarrollo activo (un push de GitHub el 23 de diciembre de 2026 y la versión de escritorio 0.1.32 el 2 de diciembre de 2026), ofrece una prueba alojada y documenta una vía de autoalojamiento con elección de proveedor de IA.
+- Las contrapartidas: la licencia es AGPL con condiciones adicionales en vez de código abierto convencional, las empresas con cinco o más usuarios necesitan una licencia empresarial incluso para autoalojar, y puntos como la certificación de seguridad y la calidad de los borradores se apoyan en declara
+- [Sitio de Inbox Zero](https://www.getinboxzero.com/es) — descripción del desarrollador de funciones, planes y preguntas frecuentes, leído el 23 de diciembre de 2026.
+- [Página de precios](https://www.getinboxzero.com/es/pricing) — planes, precios anuales y mensuales, prueba y condiciones de reembolso, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://www.getinboxzero.com/privacy) — dirección de la empresa, declaración sobre entrenamiento de IA, retención y uso de API de Google, leído el 23 de diciembre de 2026.
+- [Preguntas frecuentes de soporte](https://www.getinboxzero.com/es/customer-support) — prueba, tarjeta de crédito exigida y proveedores admitidos, leído el 23 de diciembre de 2026.
+- [Página del cliente de correo](https://www.getinboxzero.com/es/email-client) — atajos, bandeja dividida, comentarios de equipo y alcance de los borradores, leído el 23 de diciembre de 2026.
+- [Lista de subencargados](https://www.getinboxzero.com/subprocessors) — proveedores de IA y otros subencargados del servicio alojado, leído el 23 de diciembre de 2026.
+- [Centro de confianza](https://security.getinboxzero.com) — estado SOC 2 Type 2 indicado por el desarrollador, leído el 23 de diciembre de 2026.
+- [Página de integración con Teams](https://www.getinboxzero.com/es/teams-integration) — asistente de Microsoft Teams, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/elie222/inbox-zero) — repositorio y último push (API de GitHub), leído el 23 de diciembre de 2026.
+- [README](https://github.com/elie222/inbox-zero#readme) — funciones, cliente de correo, comando de autoalojamiento, leído el 23 de diciembre de 2026.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 más condiciones adicionales, leído el 23 de diciembre de 2026.
+- [Versión desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — número y fecha de la última versión, leído el 23 de diciembre de 2026.
+- [Inicio rápido de autoalojamiento](https://docs.getinboxzero.com/hosting/quick-start) — requisitos de Docker y Node.js, CLI, leído el 23 de diciembre de 2026.
+- [Documentación de configuración de LLM](https://docs.getinboxzero.com/hosting/llm-setup) — proveedores de IA admitidos, incluido Ollama, ajuste de datos sensibles, leído el 23 de diciembre de 2026.
+- [Índice de la documentación](https://docs.getinboxzero.com/llms.txt) — páginas de API, CLI y servidor MCP, leído el 23 de diciembre de 2026.
+- [Ficha de la App Store](https://apps.apple.com/es/app/inbox-zero-ai-email-assistant/id6759736561) — aplicación para iPhone, versión, fecha de actualización, descarga gratuita e idioma indicado (tienda de España), leído el 23 de diciembre de 2026.
+- [Ficha de Google Play](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=es) — aplicación para Android y fecha de actualización, leído el 23 de diciembre de 2026.
+- Avis sur Inbox Zero : assistant e-mail IA pour Gmail et Outlook
+- Avis Inbox Zero : assistant e-mail IA, GitHub, tarifs
+- Selon son éditeur, Inbox Zero est un assistant e-mail IA qui se connecte à un compte Gmail ou Outlook, trie le courrier entrant et prérédige des réponses dans votre style. L\'éditeur propose aussi sa propre application de messagerie, et le code est publié sur GitHub sous une licence assortie de cond
+- Inbox Zero, assistant e-mail IA pour Gmail et Outlook : code GitHub, tarifs, licence AGPL, auto-hébergement et flux de données. Non testé en pratique.
+- **Selon son éditeur, Inbox Zero est un assistant e-mail IA pour Gmail et Outlook qui trie le courrier et rédige des réponses.** Sa page de tarifs (lue le 23 décembre 2026) indique 7 jours d\'essai ; le code GitHub ajoute des conditions. PromptQuorum ne l\'a pas testé.
+- Selon son éditeur, Inbox Zero est un assistant IA qui travaille dans votre compte Gmail ou Outlook et existe aussi sous forme d\'application de messagerie facultative. Il convient aux personnes qui reçoivent beaucoup d\'e-mails et acceptent qu\'une IA dans le cloud traite leur courrier, ainsi qu\'au
+- Fonctionne avec les comptes Gmail, Google Workspace et Microsoft Outlook, d\'après la FAQ de l\'éditeur.
+- Accès : application web hébergée, application de messagerie pour ordinateur, application iPhone, application Android, ou auto-hébergement avec Docker.
+- Page de tarifs lue le 23 décembre 2026 : à partir de 20 $ par utilisateur et par mois avec facturation annuelle (25 $ en mensuel), avec 7 jours d\'essai gratuit.
+- D\'après le fichier LICENSE : AGPL-3.0 plus des conditions supplémentaires, donc pas de l\'open source classique.
+- D\'après la politique de confidentialité, les réponses sont rédigées par des fournisseurs d\'IA tiers qui reçoivent le texte de vos e-mails.
+- Limites et ce que PromptQuorum n\'a pas pu vérifier
+- Selon son éditeur, Inbox Zero est un assistant IA qui organise une boîte Gmail ou Outlook et prérédige des réponses dans votre style, proposé en service hébergé ou en code auto-hébergeable sous une licence basée sur l\'AGPL avec des conditions supplémentaires.
+- D\'après la documentation de l\'éditeur, vous connectez votre boîte, décrivez en langage courant comment traiter le courrier, et l\'assistant étiquette, archive et rédige des brouillons. L\'étape d\'IA s\'exécute sur les serveurs de fournisseurs d\'IA tiers, sauf si vous auto-hébergez et choisissez 
+- Selon l\'éditeur, les règles s\'écrivent en langage courant : étiqueter, archiver, rédiger une réponse ou bloquer un e-mail de prospection.
+- Autres outils, selon l\'éditeur : suivi Reply Zero, désabonnement et archivage en masse, statistiques d\'e-mails, fiches de préparation de réunion et classement des pièces jointes dans Google Drive ou OneDrive.
+- D\'après les pages d\'intégration de l\'éditeur, vous pouvez dialoguer avec l\'assistant depuis Slack, Telegram ou Microsoft Teams.
+- La page d\'accueil de l\'éditeur indique une certification SOC 2 Type 2, et sa politique de confidentialité dit qu\'il n\'utilise que des fournisseurs d\'IA qui n\'entraînent pas leurs modèles sur les données transmises via le service. PromptQuorum n\'a pas vu de rapport d\'audit.
+- PromptQuorum n\'a pas testé l\'application ; chaque description de fonction ici provient de l\'éditeur.
+- **Inbox Zero est un assistant pour Gmail et Outlook, complété par un client de messagerie facultatif, édité par Inbox Zero Inc.**
+- La politique de confidentialité indique l\'adresse de la société à Newark, dans le Delaware, aux États-Unis. L\'API GitHub affichait un dernier push le 23 décembre 2026 et, comme dernière version GitHub, Inbox Zero Desktop 0.1.32 du 2 décembre 2026 ; aucun avertissement de projet abandonné ne s\'app
+- D\'après le README, le produit comporte deux parties qui fonctionnent séparément : un assistant IA qui agit sur votre boîte et un client de messagerie avec boîte divisée, plusieurs comptes réunis et commentaires d\'équipe. Le code web et bureau est publié sur GitHub sous la licence décrite plus bas 
+- **Le plus simple est le service hébergé : connectez-vous avec un compte Google ou Microsoft sur le site de l\'éditeur, sans rien installer.**
+- Le client de messagerie existe aussi en téléchargement pour macOS et Windows sur GitHub Releases, en application iPhone et en application Android. L\'auto-hébergement demande, selon le README, Docker et Node.js 24+, la configuration OAuth avec Google ou Microsoft et une clé d\'un fournisseur d\'IA. 
+- [Site web](https://www.getinboxzero.com/fr)
+- [Site web](https://www.getinboxzero.com/fr)
+- [iPhone](https://apps.apple.com/fr/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/fr/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=fr)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=fr)
+- L\'App Store présente l\'application iPhone comme gratuite à télécharger ; d\'après la page de tarifs de l\'éditeur, chaque offre inclut l\'application de messagerie et l\'IA.
+- **Inbox Zero associe des actions IA fondées sur des règles à des outils de nettoyage.** Tous les points ci-dessous sont des déclarations de l\'éditeur issues du site, du README et de la documentation.
+- Désabonnement et archivage en masse pour les expéditeurs que vous ne lisez jamais, plus un bloqueur d\'e-mails de prospection.
+- Statistiques d\'e-mails et fiches de préparation de réunion qui puisent dans vos e-mails et votre agenda.
+- Dialogue avec l\'assistant depuis Slack, Telegram ou Microsoft Teams, d\'après les pages d\'intégration de l\'éditeur.
+- Des catégories comme Newsletter, À répondre, Marketing, Agenda, Notification, Prospection, Équipe et Urgent sont créées automatiquement, d\'après la page d\'accueil.
+- Client de messagerie : raccourcis clavier (J et K pour naviguer, E pour archiver, H pour reporter, Z pour annuler), boîte divisée en onglets comme À répondre, Newsletter et Agenda, et commentaires d\'équipe qui ne sont jamais envoyés par e-mail, d\'après la page du client de messagerie.
+- D\'après la FAQ du client de messagerie, des brouillons ne sont rédigés que pour les e-mails qui appellent une réponse ; newsletters, reçus et notifications sont étiquetés et laissés de côté.
+- Outils pour développeurs : l\'index de la documentation répertorie une API, une CLI et un serveur MCP qui relie ChatGPT, Claude, Cursor ou un autre assistant aux e-mails, brouillons, règles et statistiques.
+- L\'assistant et le client de messagerie fonctionnent chacun séparément, d\'après le README.
+- **Inbox Zero lit vos e-mails pour fonctionner, et l\'étape d\'IA est exécutée par des fournisseurs d\'IA tiers : le texte de vos e-mails quitte donc votre fournisseur de messagerie.**
+- La politique de confidentialité (dernière mise à jour le 4 mai 2026, lue le 23 décembre 2026) indique que la société n\'utilise que des fournisseurs d\'IA qui n\'entraînent pas leurs modèles sur les données transmises via le service, tout en précisant que les fournisseurs peuvent conserver des donné
+- La [liste des sous-traitants](https://www.getinboxzero.com/subprocessors) du service hébergé, lue le 23 décembre 2026, cite OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq et TypeSafe AI comme fournisseurs d\'IA, et précise que les fournisseurs qui trait
+- La page d\'accueil indique une certification SOC 2 Type 2, et le [centre de confiance](https://security.getinboxzero.com) de l\'éditeur liste un cadre SOC 2 Type 2 avec le statut « Compliant ». PromptQuorum n\'a pas vu de rapport d\'audit et n\'a vérifié aucune des deux déclarations.
+- D\'après la politique de confidentialité, l\'utilisation des informations issues des API Google respecte la Google API Services User Data Policy, y compris ses exigences d\'utilisation limitée.
+- Avec l\'auto-hébergement, vous choisissez vous-même le fournisseur d\'IA. La documentation de configuration des LLM liste des fournisseurs hébergés, Ollama et des serveurs compatibles OpenAI comme LM Studio et vLLM. Elle décrit aussi un réglage facultatif pour les données sensibles (autoriser, masqu
+- **D\'après la page de tarifs, les offres hébergées commencent par 7 jours d\'essai, et la LICENSE ajoute des conditions pour l\'usage professionnel du code.**
+- La page de tarifs, lue le 23 décembre 2026, liste trois offres plus Enterprise, chacune avec 7 jours d\'essai. Les prix sont ceux de l\'éditeur, en dollars américains, par utilisateur et par mois : Starter 25 $ en facturation mensuelle ou 20 $ en facturation annuelle, Plus 35 $ ou 28 $, Professional
+- Le fichier LICENSE est la GNU AGPL v3 plus les « Additional Terms for Inbox Zero ». Ces conditions interdisent, sans autorisation écrite, d\'utiliser le logiciel pour le monétiser, par exemple en vendant l\'accès. Elles exigent aussi une licence entreprise d\'Inbox Zero Inc. pour les organisations d
+- Slack, intégrations, prise de notes, synthèses
+- Statistiques d\'équipe, assistance prioritaire
+- La page de tarifs présente 20 $, 28 $ et 40 $ comme prix en facturation annuelle, et 25 $, 35 $ et 50 $ comme prix en facturation mensuelle. PromptQuorum n\'a pas testé la facturation ni l\'essai.
+- Limites et ce que PromptQuorum n\'a pas pu vérifier
+- **Inbox Zero convient mal si le contenu des e-mails ne doit pas atteindre un fournisseur d\'IA, et plusieurs points restent non vérifiés.**
+- Ne convient pas : les boîtes contenant des informations confidentielles, réglementées ou privilégiées que vos règles n\'autorisent pas une IA tierce à lire.
+- Ne convient pas : les organisations de cinq utilisateurs professionnels ou plus qui veulent auto-héberger sans licence payante, car la LICENSE exige pour elles une licence entreprise.
+- Non vérifié : le statut SOC 2 Type 2, l\'engagement de non-entraînement dans la pratique et le chiffre « 25 000+ professionnels » sont des déclarations de l\'éditeur lui-même.
+- Non vérifié : quel modèle d\'IA sert chaque fonction hébergée. La liste des sous-traitants cite des fournisseurs d\'IA, mais aucun modèle.
+- Non vérifié : la qualité des brouillons, leur fidélité à votre style et la précision du tri. PromptQuorum ne les a pas testés.
+- Non vérifié : l\'application Android. Le README la décrit comme une ancienne application React Native, la FAQ de l\'éditeur dit qu\'une mise à jour est prévue, et la fiche Google Play affiche une mise à jour du 19 décembre 2026.
+- PromptQuorum n\'a trouvé aucune offre gratuite permanente sur la page de tarifs lue le 23 décembre 2026, seulement l\'essai de 7 jours.
+- La page de tarifs, lue le 23 décembre 2026, indique 7 jours d\'essai gratuit sur chaque offre et aucune offre gratuite permanente. L\'auto-hébergement n\'entraîne pas de frais de licence dans le cadre des conditions de la licence, mais vous payez votre serveur et l\'usage du fournisseur d\'IA. D\'ap
+- Non. Selon l\'éditeur, il fonctionne dans Gmail et Outlook, ce qui vous permet de garder votre application habituelle ; il propose aussi sa propre application de messagerie pour le web, l\'ordinateur et l\'iPhone.
+- Oui. Le README documente une installation avec Docker et une CLI, et la documentation décrit la configuration OAuth de Google ou Microsoft et celle du fournisseur d\'IA, Ollama compris. Les conditions de licence supplémentaires s\'appliquent toujours, y compris l\'obligation de licence entreprise po
+- Les comptes Gmail, Google Workspace et Microsoft Outlook, d\'après la FAQ de l\'éditeur. Aucun autre fournisseur n\'est cité.
+- Oui : une application iPhone native (version 2.0.11 sur l\'App Store américain, mise à jour le 19 décembre 2026) et une application Android sur Google Play (fiche mise à jour le 19 décembre 2026). L\'application iPhone n\'est pas encore open source ; l\'éditeur dit prévoir de l\'ouvrir. PromptQuorum
+- Où se trouve le code d\'Inbox Zero sur GitHub ?
+- Le dépôt est [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero). D\'après le README, l\'assistant, l\'application web et le client de bureau y sont publiés, et l\'API GitHub affichait un dernier push le 23 décembre 2026. GitHub affiche la licence comme « Other » en raison des con
+- Inbox Zero est-il open source ?
+- D\'après la FAQ de l\'éditeur, l\'assistant IA, l\'application web et l\'application de messagerie de bureau sont open source sur GitHub, mais pas encore l\'application iPhone. Le fichier LICENSE est l\'AGPL v3 plus des conditions supplémentaires qui restreignent la monétisation et exigent une licen
+- Inbox Zero propose-t-il une API ou un serveur MCP ?
+- L\'index de la documentation, lu le 23 décembre 2026, répertorie une API avec une CLI et un serveur MCP qui relie ChatGPT, Claude, Cursor ou un autre assistant aux e-mails, brouillons, règles et statistiques via OAuth. PromptQuorum ne les a pas testés.
+- Il annonce de nombreux outils, montre un développement actif (un push GitHub le 23 décembre 2026 et la version de bureau 0.1.32 le 2 décembre 2026), propose un essai hébergé et documente une voie d\'auto-hébergement avec choix du fournisseur d\'IA.
+- Les compromis : la licence est l\'AGPL assortie de conditions supplémentaires plutôt que de l\'open source classique, les entreprises de cinq utilisateurs ou plus ont besoin d\'une licence entreprise même pour auto-héberger, et des points comme la certification de sécurité et la qualité des brouillo
+- [Site d\'Inbox Zero](https://www.getinboxzero.com/fr) — description des fonctions, offres et FAQ par l\'éditeur, lu le 23 décembre 2026.
+- [Page de tarifs](https://www.getinboxzero.com/fr/pricing) — offres, prix en facturation annuelle et mensuelle, essai et conditions de remboursement, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://www.getinboxzero.com/privacy) — adresse de la société, déclaration sur l\'entraînement de l\'IA, conservation et usage des API Google, lu le 23 décembre 2026.
+- [FAQ d\'assistance](https://www.getinboxzero.com/fr/customer-support) — essai, carte bancaire exigée et fournisseurs pris en charge, lu le 23 décembre 2026.
+- [Page du client de messagerie](https://www.getinboxzero.com/fr/email-client) — raccourcis, boîte divisée, commentaires d\'équipe et périmètre des brouillons, lu le 23 décembre 2026.
+- [Liste des sous-traitants](https://www.getinboxzero.com/subprocessors) — fournisseurs d\'IA et autres sous-traitants du service hébergé, lu le 23 décembre 2026.
+- [Centre de confiance](https://security.getinboxzero.com) — statut SOC 2 Type 2 indiqué par l\'éditeur, lu le 23 décembre 2026.
+- [Page de l\'intégration Teams](https://www.getinboxzero.com/fr/teams-integration) — assistant Microsoft Teams, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/elie222/inbox-zero) — dépôt et dernier push (API GitHub), lu le 23 décembre 2026.
+- [README](https://github.com/elie222/inbox-zero#readme) — fonctions, client de messagerie, commande d\'auto-hébergement, lu le 23 décembre 2026.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 plus conditions supplémentaires, lu le 23 décembre 2026.
+- [Version desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — numéro et date de la dernière version, lu le 23 décembre 2026.
+- [Démarrage rapide de l\'auto-hébergement](https://docs.getinboxzero.com/hosting/quick-start) — prérequis Docker et Node.js, CLI, lu le 23 décembre 2026.
+- [Documentation de configuration des LLM](https://docs.getinboxzero.com/hosting/llm-setup) — fournisseurs d\'IA pris en charge dont Ollama, réglage des données sensibles, lu le 23 décembre 2026.
+- [Index de la documentation](https://docs.getinboxzero.com/llms.txt) — pages sur l\'API, la CLI et le serveur MCP, lu le 23 décembre 2026.
+- [Fiche de l\'App Store](https://apps.apple.com/fr/app/inbox-zero-ai-email-assistant/id6759736561) — application iPhone, version, date de mise à jour, téléchargement gratuit et langue indiquée (boutique française), lu le 23 décembre 2026.
+- [Fiche de Google Play](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=fr) — application Android et date de mise à jour, lu le 23 décembre 2026.
+- [Avis sur Agentic Inbox](/fr/power-local-llm/agentic-inbox-review) — Client de messagerie auto-hébergé avec agent IA.
+- [Avis sur Local AI Mail](/fr/power-local-llm/local-ai-mail-review) — Client de messagerie Android avec IA sur l\'appareil.
+- Inbox Zeroレビュー:Gmail・Outlook向けAIメール
+- Inbox Zeroレビュー:AIメール、GitHub、料金
+- 開発元によると、Inbox ZeroはGmailまたはOutlookのアカウントに接続し、受信メールを仕分けて、あなたの口調で返信の下書きを作るAIメールアシスタントです。開発元は専用のメールアプリも提供しており、コードは追加条件付きのライセンスでGitHubに公開されています。このレビューは、開発元のページ、GitHubのリポジトリとドキュメント、App StoreとGoogle Playの掲載ページを2026年12月23日に読み取った内容に基づきます。PromptQuorumはアプリを実機で試していません。
+- Inbox ZeroはGmailとOutlook向けのAIメールアシスタントです。GitHubのコード、ホスト版の料金、AGPLライセンスの条件、セルフホスト、データの流れを解説します。
+- Inbox ZeroはGmailとOutlook向けのAIアシスタントです。仕分け、返信の下書き、一括配信停止に対応し、ホスト版もセルフホスト版もあります。業務利用にはライセンス上の制限があります。
+- **Inbox Zeroは、開発元によると、メールを仕分けて口調に合わせた返信を下書きする、GmailとOutlook向けのAIメールアシスタントです。** 料金ページ(2026年12月23日に読み取った)には7日間の試用があり、GitHubのコードには追加のライセンス条件があります。PromptQuorumは試していません。
+- 開発元によると、Inbox ZeroはGmailまたはOutlookのアカウント内で動くAIアシスタントで、任意のメールアプリとしても使えます。メール量が多く、クラウド上のAIによる処理を受け入れられる人や、公開コードを自分で動かしたい技術チームに向きます。
+- 開発元のFAQによると、Gmail、Google Workspace、Microsoft Outlookのアカウントに対応します。
+- 利用方法:ホスト版のウェブアプリ、デスクトップのメールアプリ、iPhoneアプリ、Androidアプリ、またはDockerでのセルフホスト。
+- 2026年12月23日に読み取った料金ページ:年払いで1ユーザー月額$20から(月払いは$25)、7日間の無料試用つき。
+- LICENSEファイルによると、AGPL-3.0に追加条件が付いており、一般的なオープンソースではありません。
+- プライバシーポリシーによると、下書きはメール本文を受け取る外部のAIプロバイダーが作成します。
+- 制限事項とPromptQuorumが確認できなかった点
+- 開発元によると、Inbox ZeroはGmailまたはOutlookの受信箱を整理し、口調に合わせて返信を下書きするAIアシスタントで、ホスト版として、または追加条件付きのAGPLベースのライセンスによるセルフホスト可能なコードとして提供されます。
+- 開発元のドキュメントによると、メールボックスを接続し、メールの扱い方を普通の言葉で書くと、アシスタントがラベル付け、アーカイブ、下書き作成を行います。AI処理は外部のAIプロバイダーのサーバーで実行されます。ただしセルフホストしてOllamaなどのローカルモデルを選べば別です。
+- 開発元によると、ルールは普通の言葉で書きます。ラベル付け、アーカイブ、返信の下書き、営業メールのブロックなどです。
+- 開発元によると、ほかに次のツールがあります。Reply Zero(返信の追跡)、一括配信停止と一括アーカイブ、メール分析、会議の事前資料、Google DriveやOneDriveへの添付ファイルの保存です。
+- 開発元の連携ページによると、Slack、Telegram、Microsoft Teamsからアシスタントと会話できます。
+- 開発元のトップページにはSOC 2 Type 2認証と書かれており、プライバシーポリシーには、サービスに送信されたデータでモデルを学習しないAIプロバイダーのみを使うとあります。PromptQuorumは監査レポートを見ていません。
+- PromptQuorumはアプリを試していません。ここにある機能の説明はすべて開発元のものです。
+- **Inbox Zeroは、Inbox Zero Inc.が提供する、GmailとOutlook向けのアシスタントと任意のメールクライアントです。**
+- プライバシーポリシーには、会社の所在地として米国デラウェア州ニューアークが記載されています。GitHub APIでは最終プッシュが2026年12月23日、GitHubの最新リリースが2026年12月2日のInbox Zero Desktop 0.1.32だったため、放置プロジェクトの警告は当てはまりません。
+- READMEによると、製品は単独で動く2つの部分からなります。メールボックスに対して動くAIアシスタントと、分割受信箱、複数アカウントの一元表示、チームコメントを備えたメールクライアントです。ウェブとデスクトップのコードは、後述のライセンスでGitHubに公開されています(デスクトップアプリはElectronを使用)。iPhoneアプリはSwiftのネイティブアプリでまだオープンソースではなく、READMEによると、セルフホストする場合は自分のサーバーのURLに接続できます。READMEはAndroidアプリを古いReact Nativeアプリと説明していますが、2026年12月23日に読み取
+- READMEは、Inbox ZeroをFyxerのオープンソース代替、そのメールアプリをSuperhumanのオープンソース代替と紹介しています。これは開発元の説明であり、PromptQuorumは製品を実機で比較していません。
+- **いちばん簡単なのはホスト版です。開発元のサイトでGoogleまたはMicrosoftのアカウントでサインインするだけで、インストールは不要です。**
+- メールクライアントは、GitHub Releasesのクライアント(macOSとWindows)、iPhoneアプリ、Androidアプリとしても提供されています。READMEによると、セルフホストにはDockerとNode.js 24以上、GoogleまたはMicrosoftのOAuth設定、AIプロバイダーのキーが必要です。2026年12月23日に読み取った米国App Storeの掲載ページでは、iPhoneアプリはバージョン2.0.11(2026年12月19日)でした。日本、韓国、ドイツのApp Storeの掲載ページでは、対応言語は英語のみです。
+- [公式サイト](https://www.getinboxzero.com/ja)
+- [公式サイト](https://www.getinboxzero.com/ja)
+- [iPhone](https://apps.apple.com/jp/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/jp/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ja)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ja)
+- App StoreではiPhoneアプリは無料でダウンロードできると表示されています。開発元の料金ページによると、どのプランにもメールアプリとAIが含まれます。
+- **Inbox Zeroは、ルールベースのAI操作と整理ツールを組み合わせています。** 以下はすべて、ウェブサイト、README、ドキュメントにある開発元の説明です。
+- 受信箱を整理し、メール履歴とカレンダーをもとに、あなたの口調で返信を下書きするAIアシスタント。
+- Reply Zero:返信が必要なメールと、返信待ちのメールを追跡します。
+- 読まない送信者向けの一括配信停止と一括アーカイブ、営業メールのブロック機能。
+- メール分析と、メールとカレンダーから文脈を集める会議の事前資料。
+- 添付ファイルをGoogle DriveやOneDriveに自動で整理して保存。
+- 開発元の連携ページによると、Slack、Telegram、Microsoft Teamsからアシスタントと会話できます。
+- トップページによると、ニュースレター、要返信、マーケティング、カレンダー、通知、営業メール、チーム、緊急などのカテゴリが自動で設定されます。
+- メールクライアント:キーボードショートカット(J・Kで移動、Eでアーカイブ、Hでスヌーズ、Zで元に戻す)、要返信・ニュースレター・カレンダーなどのタブに分かれた受信箱、メールとして送信されないチームコメント。メールクライアントのページによります。
+- メールクライアントのFAQによると、下書きは返信が必要なメールにだけ作成され、ニュースレター、領収書、通知はラベルを付けるだけで手を付けません。
+- 開発者向けツール:ドキュメントの索引には、API、CLI、そしてChatGPT、Claude、Cursorなどのアシスタントをメール、下書き、ルール、統計につなぐMCPサーバーが載っています。
+- READMEによると、アシスタントとメールクライアントはそれぞれ単独で動作します。
+- **Inbox Zeroは動作のためにメールを読み、AI処理は外部のAIプロバイダーが行うため、メール本文はメールプロバイダーの外に出ます。**
+- プライバシーポリシー(最終更新は2026年5月4日、2026年12月23日に読み取った)には、サービスに送信されたデータでモデルを学習しないAIプロバイダーのみを使うとあります。ただし、プロバイダーは必要に応じてデータを保持することがあり、保持期間はプロバイダーと機能によって異なるとも書かれています。メール本文の全文は永続的には保存されず、ダイジェストメールなど有効な機能のための一時的な要約は機能の完了時に削除される一方、送信者情報、メール履歴の要約、自動化ルールのメタデータは保存されると説明されています。
+- ホスト版の[サブプロセッサー一覧](https://www.getinboxzero.com/subprocessors)(2026年12月23日に読み取った)には、AIプロバイダーとしてOpenRouter、OpenAI、Anthropic、Google Vertex AI / Gemini、Amazon Web Services / Bedrock、Groq、TypeSafe AIが挙がっており、データを処理するプロバイダーは使う機能によって変わると書かれています。
+- トップページにはSOC 2 Type 2認証と書かれており、開発元の[トラストセンター](https://security.getinboxzero.com)にはSOC 2 Type 2のフレームワークが「Compliant」と表示されています。PromptQuorumは監査レポートを見ておらず、どちらの記述も確認していません。
+- プライバシーポリシーによると、Google APIから得た情報の利用は、限定利用の要件を含むGoogle API Services User Data Policyに従います。
+- セルフホストでは、AIプロバイダーを自分で選べます。LLMセットアップのドキュメントには、ホスト型プロバイダー、Ollama、LM StudioやvLLMなどOpenAI互換サーバーが載っています。また、リクエストをAIプロバイダーに送る前に、認証情報らしき文字列やカード番号らしき数字を検出する任意の機密データ設定(許可・マスク・ブロック)があり、完全なDLPや医療情報の分類器ではないと説明されています。
+- **料金ページによると、ホスト版は7日間の試用から始まり、LICENSEにはコードの業務利用に関する条件が追加されています。**
+- 2026年12月23日に読み取った料金ページには、3つのプランとEnterpriseが載っており、いずれも7日間の試用があります。価格は開発元の数字で、米ドルの1ユーザー月額です。Starterは月払い$25、年払い$20、Plusは$35または$28、Professionalは$50または$40です。各プランにはメールアカウント2つが含まれ、追加アカウントは月払いで$12.50、$17.50、$25、年払いで$10、$14、$20です。サポートページによると、試用の開始にはクレジットカードが必要で、試用が終わるまで請求はありません。料金のFAQには、価値を感じられなかった場合、アップグレード
+- LICENSEファイルはGNU AGPL v3に「Additional Terms for Inbox Zero」を加えたものです。この追加条件は、書面による許可なく、アクセスを販売するなどソフトウェアで収益を得ることを禁じています。また、業務で使う従業員、契約者、ユーザーが5人以上の組織にはInbox Zero Inc.のエンタープライズライセンスを求め、個人、教育、研究目的の利用と業務ユーザーが5人未満の組織は対象外としています。GitHubはライセンスを「Other」と表示しており、純粋なAGPLでもOSI定義のオープンソースでもありません。
+- 料金ページでは、$20、$28、$40が年払いの価格、$25、$35、$50が月払いの価格とされています。PromptQuorumは課金も試用も試していません。
+- 制限事項とPromptQuorumが確認できなかった点
+- **メールの内容をAIプロバイダーに渡せない場合、Inbox Zeroは向きません。また、いくつかの点は未確認です。**
+- 向かない:機密、規制対象、または特権的な内容を含み、外部のAIに読ませてはならないメールボックス。
+- 向かない:業務ユーザーが5人以上で、有料ライセンスなしにセルフホストしたい組織。LICENSEはそうした組織にエンタープライズライセンスを求めています。
+- 向かない:ほかのメールプロバイダー。開発元のFAQに載っているのはGmail、Google Workspace、Outlookだけです。
+- 未確認:SOC 2 Type 2の状況、実際に学習に使われないという点、「25,000人以上の専門家」という数字は、いずれも開発元自身の記述です。
+- 未確認:ホスト版の各機能がどのAIモデルを使うか。サブプロセッサー一覧にはAIプロバイダーは載っていますが、モデルは載っていません。
+- 未確認:下書きの品質、口調に合うかどうか、仕分けの精度。PromptQuorumは試していません。
+- 未確認:Androidアプリ。READMEは古いReact Nativeアプリと説明し、開発元のFAQは更新予定としていますが、Google Playの掲載ページには2026年12月19日の更新が表示されています。
+- 2026年12月23日に読み取った料金ページに、恒常的な無料プランはなく、7日間の試用だけでした。
+- 2026年12月23日に読み取った料金ページには、全プランに7日間の無料試用があり、恒常的な無料プランはありません。セルフホストはライセンス条件の範囲内でライセンス料はかかりませんが、自分のサーバーとAIプロバイダーの利用料は自分で負担します。料金のFAQによると、学生、非営利団体、オープンソースプロジェクトは、開発元にメールすれば割引プランを案内してもらえます。
+- いいえ。開発元によると、GmailとOutlookの中で動くため、普段のアプリをそのまま使えます。ウェブ、デスクトップ、iPhone向けの専用メールアプリも提供されています。
+- Inbox Zeroを自分のサーバーで動かせますか?
+- はい。READMEにはDockerとCLIによるセットアップが記載され、ドキュメントにはGoogleまたはMicrosoftのOAuth設定とAIプロバイダーの設定(Ollamaを含む)が説明されています。追加のライセンス条件は引き続き適用され、業務ユーザーが5人以上の組織にエンタープライズライセンスを求める規定も含まれます。
+- 開発元のFAQによると、Gmail、Google Workspace、Microsoft Outlookのアカウントです。ほかのプロバイダーは載っていません。
+- はい。ネイティブのiPhoneアプリ(米国App Storeでバージョン2.0.11、2026年12月19日更新)と、Google PlayのAndroidアプリ(掲載ページは2026年12月19日更新)があります。iPhoneアプリはまだオープンソースではなく、開発元は公開を予定していると述べています。PromptQuorumはどちらのアプリも試していません。
+- Inbox ZeroのコードはGitHubのどこにありますか?
+- リポジトリは[github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero)です。READMEによると、アシスタント、ウェブアプリ、デスクトップクライアントがここで公開されており、GitHub APIでは最終プッシュが2026年12月23日でした。追加条件があるため、GitHubはライセンスを「Other」と表示しています。
+- 開発元のFAQによると、AIアシスタント、ウェブアプリ、デスクトップのメールアプリはGitHubでオープンソースで、iPhoneアプリはまだです。LICENSEファイルはAGPL v3に、収益化を制限し業務ユーザー5人以上でエンタープライズライセンスを求める追加条件を加えたものなので、純粋なAGPLでもOSI定義のオープンソースでもありません。
+- Inbox ZeroにAPIやMCPサーバーはありますか?
+- 2026年12月23日に読み取ったドキュメントの索引には、APIとCLI、そしてChatGPT、Claude、Cursorなどのアシスタントを、OAuthでメール、下書き、ルール、統計につなぐMCPサーバーが載っています。PromptQuorumはこれらを試していません。
+- **GmailやOutlookでAIによる仕分けと下書きを使いたく、クラウド上のAIがメールを読むことを受け入れられるなら、Inbox Zeroは試す価値があります。**
+- 多くのツールを備え、開発が活発で(2026年12月23日のGitHubプッシュと2026年12月2日のデスクトップ版0.1.32)、ホスト版の試用があり、AIプロバイダーを選べるセルフホストの手順も文書化されています。
+- トレードオフもあります。ライセンスは一般的なオープンソースではなく追加条件付きのAGPLで、5人以上の業務ユーザーがいる企業はセルフホストでもエンタープライズライセンスが必要です。セキュリティ認証や下書きの品質といった点は、開発元自身の記述に頼っています。PromptQuorumはアプリを試していません。リスクの低いメールボックスで試用を始め、プライバシーポリシーとサブプロセッサー一覧を読み、アシスタントが実際のメールに作用する前にルールを見直してください。
+- [Inbox Zeroのサイト](https://www.getinboxzero.com/ja) — 開発元による機能、プラン、FAQの説明、 2026年12月23日に読み取った。
+- [料金ページ](https://www.getinboxzero.com/ja/pricing) — プラン、年払いと月払いの価格、試用、返金条件、 2026年12月23日に読み取った。
+- [プライバシーポリシー](https://www.getinboxzero.com/privacy) — 会社の所在地、AI学習に関する記述、保持、Google APIの利用、 2026年12月23日に読み取った。
+- [サポートFAQ](https://www.getinboxzero.com/ja/customer-support) — 試用、クレジットカードの要否、対応プロバイダー、 2026年12月23日に読み取った。
+- [メールクライアントのページ](https://www.getinboxzero.com/ja/email-client) — ショートカット、分割受信箱、チームコメント、下書きの範囲、 2026年12月23日に読み取った。
+- [サブプロセッサー一覧](https://www.getinboxzero.com/subprocessors) — ホスト版のAIプロバイダーとその他のサブプロセッサー、 2026年12月23日に読み取った。
+- [トラストセンター](https://security.getinboxzero.com) — 開発元が掲載するSOC 2 Type 2の状況、 2026年12月23日に読み取った。
+- [Teams連携のページ](https://www.getinboxzero.com/ja/teams-integration) — Microsoft Teamsのアシスタント、 2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/elie222/inbox-zero) — リポジトリと最終プッシュ(GitHub API)、 2026年12月23日に読み取った。
+- [README](https://github.com/elie222/inbox-zero#readme) — 機能、メールクライアント、セルフホストのコマンド、 2026年12月23日に読み取った。
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3と追加条件、 2026年12月23日に読み取った。
+- [リリース desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — 最新リリースのバージョンと日付、 2026年12月23日に読み取った。
+- [セルフホストのクイックスタート](https://docs.getinboxzero.com/hosting/quick-start) — DockerとNode.jsの要件、CLI、 2026年12月23日に読み取った。
+- [LLMセットアップのドキュメント](https://docs.getinboxzero.com/hosting/llm-setup) — Ollamaを含む対応AIプロバイダー、機密データ設定、 2026年12月23日に読み取った。
+- [ドキュメントの索引](https://docs.getinboxzero.com/llms.txt) — API、CLI、MCPサーバーのページ、 2026年12月23日に読み取った。
+- [App Storeの掲載ページ](https://apps.apple.com/jp/app/inbox-zero-ai-email-assistant/id6759736561) — iPhoneアプリのバージョン、更新日、無料ダウンロード、表示言語(日本のストア)、 2026年12月23日に読み取った。
+- [Google Playの掲載ページ](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ja) — Androidアプリと更新日、 2026年12月23日に読み取った。
+- Análise do Inbox Zero: assistente de e-mail com IA, GitHub
+- Segundo o desenvolvedor, o Inbox Zero é um assistente de e-mail com IA que se conecta a uma conta do Gmail ou do Outlook, organiza as mensagens recebidas e prepara rascunhos de resposta no seu tom. O desenvolvedor oferece também um aplicativo de e-mail próprio, e o código está publicado no GitHub co
+- Inbox Zero, assistente de e-mail com IA para Gmail e Outlook: código no GitHub, preços, licença AGPL, auto-hospedagem e fluxo de dados. Não testado.
+- O Inbox Zero é um assistente com IA para Gmail e Outlook: triagem, rascunhos e cancelamento em massa. Hospedado ou auto-hospedado, com limites de licença para uso comercial.
+- **Segundo o desenvolvedor, Inbox Zero é um assistente de e-mail com IA para Gmail e Outlook que organiza mensagens e redige respostas.** A página de preços (lida em 23 de dezembro de 2026) indica teste de 7 dias; a licença tem termos extras. A PromptQuorum não testou.
+- Segundo o desenvolvedor, o Inbox Zero é um assistente com IA que funciona dentro da sua conta do Gmail ou do Outlook e também como aplicativo de e-mail opcional. Serve a quem recebe muitos e-mails e aceita que uma IA na nuvem processe a caixa de entrada, e a equipes técnicas que querem executar por 
+- Funciona com contas do Gmail, Google Workspace e Microsoft Outlook, segundo o FAQ do desenvolvedor.
+- Acesso: aplicativo web hospedado, aplicativo de e-mail para desktop, aplicativo para iPhone, aplicativo para Android ou auto-hospedagem com Docker.
+- Página de preços lida em 23 de dezembro de 2026: a partir de US$ 20 por usuário ao mês no plano anual (US$ 25 no mensal), com teste gratuito de 7 dias.
+- Segundo o arquivo LICENSE: AGPL-3.0 mais termos adicionais, não é código aberto comum.
+- Segundo a política de privacidade, os rascunhos são redigidos por provedores de IA de terceiros, que recebem o texto dos seus e-mails.
+- Limites e o que a PromptQuorum não conseguiu verificar
+- Segundo o desenvolvedor, o Inbox Zero é um assistente com IA que organiza uma caixa do Gmail ou do Outlook e prepara rascunhos no seu tom, oferecido como serviço hospedado ou como código auto-hospedável sob uma licença baseada na AGPL com termos adicionais.
+- Segundo a documentação do desenvolvedor, você conecta sua caixa de entrada, descreve em linguagem simples como tratar os e-mails e o assistente etiqueta, arquiva e redige rascunhos. A etapa de IA roda em servidores de provedores de IA de terceiros, a menos que você auto-hospede e escolha um modelo l
+- As regras são escritas em linguagem simples: etiquetar, arquivar, redigir uma resposta ou bloquear um e-mail frio, segundo o desenvolvedor.
+- Outras ferramentas, segundo o desenvolvedor: acompanhamento Reply Zero, cancelamento de inscrição e arquivamento em massa, estatísticas de e-mail, resumos de reuniões e arquivamento de anexos no Google Drive ou no OneDrive.
+- Segundo as páginas de integração do desenvolvedor, você pode conversar com o assistente pelo Slack, Telegram ou Microsoft Teams.
+- A página inicial do desenvolvedor indica certificação SOC 2 Type 2, e a política de privacidade diz que ele usa apenas provedores de IA que não treinam seus modelos com os dados enviados pelo serviço. A PromptQuorum não viu nenhum relatório de auditoria.
+- A PromptQuorum não testou o aplicativo; cada descrição de função aqui vem do desenvolvedor.
+- **O Inbox Zero é um assistente para Gmail e Outlook com um cliente de e-mail opcional, criado pela Inbox Zero Inc.**
+- A política de privacidade informa o endereço da empresa em Newark, Delaware, Estados Unidos. A API do GitHub mostrou o último push em 23 de dezembro de 2026 e, como última versão no GitHub, o Inbox Zero Desktop 0.1.32 de 2 de dezembro de 2026, portanto nenhum aviso de projeto abandonado se aplica.
+- Segundo o README, o produto tem duas partes que funcionam separadamente: um assistente de IA que atua sobre a sua caixa de entrada e um cliente de e-mail com caixa dividida, várias contas num só lugar e comentários de equipe. O código web e desktop está publicado no GitHub com a licença descrita aba
+- O README apresenta o Inbox Zero como uma alternativa de código aberto ao Fyxer, e o aplicativo de e-mail dele como uma alternativa de código aberto ao Superhuman. São descrições do desenvolvedor; a PromptQuorum não comparou os produtos na prática.
+- **O caminho mais simples é o serviço hospedado: você entra com uma conta do Google ou da Microsoft no site do desenvolvedor, sem instalar nada.**
+- O cliente de e-mail também é oferecido como download para desktop no macOS e no Windows em GitHub Releases, como aplicativo para iPhone e como aplicativo para Android. A auto-hospedagem exige, segundo o README, Docker e Node.js 24+, configuração de OAuth com Google ou Microsoft e uma chave de proved
+- [iPhone](https://apps.apple.com/br/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/br/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=pt-BR)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=pt-BR)
+- A App Store indica o aplicativo para iPhone como gratuito para baixar; segundo a página de preços do desenvolvedor, todos os planos incluem o aplicativo de e-mail e a IA.
+- **O Inbox Zero combina ações de IA baseadas em regras com ferramentas de limpeza.** Todos os itens abaixo são afirmações do desenvolvedor, tiradas do site, do README e da documentação.
+- Assistente de IA que organiza a caixa de entrada e prepara rascunhos no seu tom, com base no seu histórico de e-mails e na sua agenda.
+- Regras de IA: você explica em linguagem simples como tratar os e-mails.
+- Cancelamento de inscrição e arquivamento em massa para remetentes que você nunca lê, além de um bloqueador de e-mails frios.
+- Estatísticas de e-mail e resumos de reuniões que reúnem contexto do seu e-mail e da sua agenda.
+- Conversa com o assistente pelo Slack, Telegram ou Microsoft Teams, segundo as páginas de integração do desenvolvedor.
+- Categorias como Newsletter, Responder, Marketing, Agenda, Notificação, E-mail frio, Equipe e Urgente são criadas automaticamente, segundo a página inicial.
+- Cliente de e-mail: atalhos de teclado (J e K para navegar, E para arquivar, H para adiar, Z para desfazer), caixa dividida em abas como Responder, Newsletter e Agenda, e comentários de equipe que nunca são enviados como e-mail, segundo a página do cliente de e-mail.
+- Segundo o FAQ do cliente de e-mail, rascunhos são escritos apenas para e-mails que pedem resposta; newsletters, recibos e notificações são etiquetados e deixados de lado.
+- Ferramentas para desenvolvedores: o índice da documentação lista uma API, uma CLI e um servidor MCP que conecta o ChatGPT, o Claude, o Cursor ou outro assistente a e-mails, rascunhos, regras e estatísticas.
+- O assistente e o cliente de e-mail funcionam cada um por conta própria, segundo o README.
+- **O Inbox Zero lê seus e-mails para funcionar, e a etapa de IA é feita por provedores de IA de terceiros, então o texto dos e-mails sai do seu provedor de e-mail.**
+- A política de privacidade (última atualização em 4 de maio de 2026, lida em 23 de dezembro de 2026) diz que a empresa usa apenas provedores de IA que não treinam seus modelos com dados enviados pelo serviço, embora os provedores possam reter dados conforme necessário e a retenção varie por provedor 
+- A [lista de subprocessadores](https://www.getinboxzero.com/subprocessors) do serviço hospedado, lida em 23 de dezembro de 2026, cita OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq e TypeSafe AI como provedores de IA, e diz que os provedores que processa
+- A página inicial indica certificação SOC 2 Type 2, e a [central de confiança](https://security.getinboxzero.com) do desenvolvedor lista uma estrutura SOC 2 Type 2 com o status «Compliant». A PromptQuorum não viu nenhum relatório de auditoria e não verificou nenhuma das duas afirmações.
+- A política de privacidade diz que o uso de informações das APIs do Google segue a Google API Services User Data Policy, incluindo os requisitos de uso limitado.
+- Com a auto-hospedagem, você mesmo escolhe o provedor de IA. A documentação de configuração de LLM lista provedores hospedados, o Ollama e servidores compatíveis com a OpenAI, como LM Studio e vLLM. Também descreve um ajuste opcional de dados sensíveis (permitir, ocultar ou bloquear) que procura prov
+- **Segundo a página de preços, os planos hospedados começam com um teste de 7 dias, e o arquivo LICENSE acrescenta termos para o uso comercial do código.**
+- A página de preços, lida em 23 de dezembro de 2026, lista três planos mais o Enterprise, cada um com teste de 7 dias. Os preços são valores do desenvolvedor em dólares americanos por usuário ao mês: Starter US$ 25 no plano mensal ou US$ 20 no anual, Plus US$ 35 ou US$ 28, Professional US$ 50 ou US$ 
+- O arquivo LICENSE é a GNU AGPL v3 mais os «Additional Terms for Inbox Zero». Esses termos proíbem, sem permissão por escrito, usar o software para monetizá-lo, por exemplo vendendo acesso. Também exigem uma licença empresarial da Inbox Zero Inc. para organizações com cinco ou mais funcionários, cont
+- Triagem, rascunhos, cancelamento em massa
+- Slack, integrações, notas, resumos
+- Estatísticas de equipe, suporte prioritário
+- SSO, SCIM, implantação local
+- A página de preços indica US$ 20, US$ 28 e US$ 40 como preços da cobrança anual, e US$ 25, US$ 35 e US$ 50 como preços da cobrança mensal. A PromptQuorum não testou a cobrança nem o teste.
+- Limites e o que a PromptQuorum não conseguiu verificar
+- **O Inbox Zero serve mal se o conteúdo dos e-mails não pode chegar a um provedor de IA, e vários detalhes continuam sem verificação.**
+- Não serve: caixas de entrada com conteúdo confidencial, regulado ou privilegiado que as suas regras não permitem que uma IA de terceiros leia.
+- Não serve: organizações com cinco ou mais usuários de negócios que queiram auto-hospedar sem licença paga, porque o LICENSE exige para elas uma licença empresarial.
+- Não serve: outros provedores de e-mail. O FAQ do desenvolvedor lista apenas Gmail, Google Workspace e Outlook.
+- Sem verificação: o status SOC 2 Type 2, a promessa de não treinamento na prática e o número de «25.000+ profissionais» são afirmações do próprio desenvolvedor.
+- Sem verificação: qual modelo de IA cada função hospedada usa. A lista de subprocessadores cita provedores de IA, mas nenhum modelo.
+- Sem verificação: a qualidade dos rascunhos, se eles combinam com o seu estilo e a precisão da triagem. A PromptQuorum não os testou.
+- Sem verificação: o aplicativo para Android. O README o descreve como um app React Native mais antigo, o FAQ do desenvolvedor diz que ele aguarda uma atualização, e a ficha do Google Play mostra uma atualização de 19 de dezembro de 2026.
+- A PromptQuorum não encontrou plano gratuito permanente na página de preços lida em 23 de dezembro de 2026, apenas o teste de 7 dias.
+- A página de preços, lida em 23 de dezembro de 2026, indica um teste gratuito de 7 dias em todos os planos e nenhum plano gratuito permanente. A auto-hospedagem não tem taxa de licença dentro dos termos da licença, mas você paga pelo seu servidor e pelo uso do provedor de IA. O FAQ de preços diz que 
+- Não. Segundo o desenvolvedor, ele funciona dentro do Gmail e do Outlook para você manter o aplicativo de sempre, e também oferece um aplicativo de e-mail próprio para web, desktop e iPhone.
+- Sim. O README documenta uma instalação com Docker e uma CLI, e a documentação descreve a configuração de OAuth do Google ou da Microsoft e a do provedor de IA, incluindo o Ollama. Os termos de licença adicionais continuam valendo, inclusive a exigência de licença empresarial para organizações com ci
+- Contas do Gmail, Google Workspace e Microsoft Outlook, segundo o FAQ do desenvolvedor. Nenhum outro provedor é citado.
+- Existe um aplicativo para celular?
+- Sim: um aplicativo nativo para iPhone (versão 2.0.11 na App Store dos EUA, atualizada em 19 de dezembro de 2026) e um aplicativo para Android no Google Play (ficha atualizada em 19 de dezembro de 2026). O aplicativo para iPhone ainda não é de código aberto; o desenvolvedor diz que pretende abri-lo. 
+- Onde fica o código do Inbox Zero no GitHub?
+- O repositório é [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero). Segundo o README, o assistente, o aplicativo web e o cliente desktop são publicados ali, e a API do GitHub mostrou o último push em 23 de dezembro de 2026. O GitHub indica a licença como «Other» por causa dos ter
+- O Inbox Zero é de código aberto?
+- Segundo o FAQ do desenvolvedor, o assistente de IA, o aplicativo web e o aplicativo de e-mail para desktop são de código aberto no GitHub, e o aplicativo para iPhone ainda não. O arquivo LICENSE é a AGPL v3 mais termos adicionais que restringem a monetização e exigem licença empresarial a partir de 
+- O Inbox Zero tem API ou servidor MCP?
+- O índice da documentação, lido em 23 de dezembro de 2026, lista uma API com uma CLI e um servidor MCP que conecta o ChatGPT, o Claude, o Cursor ou outro assistente a e-mails, rascunhos, regras e estatísticas por OAuth. A PromptQuorum não os testou.
+- **O Inbox Zero vale um teste se você quer triagem e rascunhos com IA para Gmail ou Outlook e aceita que uma IA na nuvem leia seus e-mails.**
+- Ele lista muitas ferramentas, mostra desenvolvimento ativo (um push no GitHub em 23 de dezembro de 2026 e a versão desktop 0.1.32 em 2 de dezembro de 2026), oferece um teste hospedado e documenta um caminho de auto-hospedagem com escolha do provedor de IA.
+- As contrapartidas: a licença é AGPL com termos adicionais em vez de código aberto comum, empresas com cinco ou mais usuários precisam de licença empresarial até para auto-hospedar, e pontos como a certificação de segurança e a qualidade dos rascunhos dependem de afirmações do próprio desenvolvedor. 
+- [Site do Inbox Zero](https://www.getinboxzero.com) — descrição do desenvolvedor sobre funções, planos e FAQ, lido em 23 de dezembro de 2026.
+- [Página de preços](https://www.getinboxzero.com/pricing) — planos, preços anuais e mensais, teste e condições de reembolso, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://www.getinboxzero.com/privacy) — endereço da empresa, declaração sobre treinamento de IA, retenção e uso das APIs do Google, lido em 23 de dezembro de 2026.
+- [FAQ de suporte](https://www.getinboxzero.com/customer-support) — teste, exigência de cartão de crédito e provedores aceitos, lido em 23 de dezembro de 2026.
+- [Página do cliente de e-mail](https://www.getinboxzero.com/email-client) — atalhos, caixa dividida, comentários de equipe e alcance dos rascunhos, lido em 23 de dezembro de 2026.
+- [Lista de subprocessadores](https://www.getinboxzero.com/subprocessors) — provedores de IA e outros subprocessadores do serviço hospedado, lido em 23 de dezembro de 2026.
+- [Central de confiança](https://security.getinboxzero.com) — status SOC 2 Type 2 indicado pelo desenvolvedor, lido em 23 de dezembro de 2026.
+- [Página de integração com o Teams](https://www.getinboxzero.com/teams-integration) — assistente do Microsoft Teams, lido em 23 de dezembro de 2026.
+- [Repositório no GitHub](https://github.com/elie222/inbox-zero) — repositório e último push (API do GitHub), lido em 23 de dezembro de 2026.
+- [README](https://github.com/elie222/inbox-zero#readme) — funções, cliente de e-mail, comando de auto-hospedagem, lido em 23 de dezembro de 2026.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 mais termos adicionais, lido em 23 de dezembro de 2026.
+- [Versão desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — número e data da última versão, lido em 23 de dezembro de 2026.
+- [Início rápido da auto-hospedagem](https://docs.getinboxzero.com/hosting/quick-start) — requisitos de Docker e Node.js, CLI, lido em 23 de dezembro de 2026.
+- [Documentação de configuração de LLM](https://docs.getinboxzero.com/hosting/llm-setup) — provedores de IA aceitos, incluindo Ollama, ajuste de dados sensíveis, lido em 23 de dezembro de 2026.
+- [Índice da documentação](https://docs.getinboxzero.com/llms.txt) — páginas da API, da CLI e do servidor MCP, lido em 23 de dezembro de 2026.
+- [Ficha da App Store](https://apps.apple.com/br/app/inbox-zero-ai-email-assistant/id6759736561) — aplicativo para iPhone, versão, data de atualização, download gratuito e idioma indicado (loja do Brasil), lido em 23 de dezembro de 2026.
+- [Ficha do Google Play](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=pt-BR) — aplicativo para Android e data de atualização, lido em 23 de dezembro de 2026.
+- Inbox Zero点评:Gmail和Outlook的AI邮件助手
+- Inbox Zero点评:AI邮件助手、GitHub、价格
+- 据开发方介绍,Inbox Zero 是一款 AI 邮件助手,可连接 Gmail 或 Outlook 账户,对收到的邮件分类,并按你的语气起草回复。开发方还提供自己的邮件应用,代码以附加条款的许可证发布在 GitHub 上。本点评基于开发方页面、GitHub 仓库与文档,以及 App Store 和 Google Play 的上架页面,均读取于2026年12月23日。PromptQuorum 没有实际测试过该应用。
+- Inbox Zero 是面向 Gmail 和 Outlook 的 AI 邮件助手:GitHub 代码、托管版价格、AGPL 许可条款、自托管与数据流向。PromptQuorum 未实测。
+- Inbox Zero 是面向 Gmail 和 Outlook 的 AI 助手,支持分类、起草回复和批量退订。可托管或自托管,商用有许可证限制。
+- **据开发方介绍,Inbox Zero 是面向 Gmail 和 Outlook 的 AI 邮件助手,可对邮件分类并按你的语气起草回复。** 其价格页(读取于2026年12月23日)列出 7 天试用;GitHub 代码带有附加许可条款。PromptQuorum 未测试。
+- 据开发方介绍,Inbox Zero 是在你的 Gmail 或 Outlook 账户内工作的 AI 助手,也可作为可选的邮件应用使用。它适合邮件量大、能接受云端 AI 处理邮件的人,以及想自己运行公开代码的技术团队。
+- 据开发方的常见问题,支持 Gmail、Google Workspace 和 Microsoft Outlook 账户。
+- 使用方式:托管网页版、桌面邮件应用、iPhone 应用、Android 应用,或用 Docker 自托管。
+- 价格页读取于2026年12月23日:按年付费每用户每月 $20 起(按月付费 $25),含 7 天免费试用。
+- 据 LICENSE 文件:AGPL-3.0 加附加条款,不是普通的开源许可。
+- 据隐私政策,回复草稿由第三方 AI 提供商生成,它们会收到你的邮件文本。
+- 局限,以及 PromptQuorum 未能核实的内容
+- 据开发方介绍,Inbox Zero 是整理 Gmail 或 Outlook 收件箱并按你的语气起草回复的 AI 助手,提供托管服务,也提供可自托管的代码,许可证以 AGPL 为基础并附加条款。
+- 据开发方文档,你连接邮箱,用日常语言描述邮件的处理方式,助手就会打标签、归档并起草回复。AI 处理在第三方 AI 提供商的服务器上运行,除非你自托管并选择 Ollama 等本地模型。
+- 据开发方介绍,规则用日常语言编写:打标签、归档、起草回复或拦截陌生推销邮件。
+- 据开发方介绍,其他工具包括:Reply Zero 跟进、批量退订与归档、邮件分析、会议简报,以及把附件归档到 Google Drive 或 OneDrive。
+- 据开发方的集成页面,你可以在 Slack、Telegram 或 Microsoft Teams 中与助手对话。
+- 开发方主页写有 SOC 2 Type 2 认证,其隐私政策称只使用不会用通过服务提交的数据训练模型的 AI 提供商。PromptQuorum 没有看到审计报告。
+- PromptQuorum 没有测试该应用;这里的每项功能说明都来自开发方。
+- **Inbox Zero 是面向 Gmail 和 Outlook 的助手,另有可选的邮件客户端,由 Inbox Zero Inc. 开发。**
+- 隐私政策给出的公司地址位于美国特拉华州纽瓦克。GitHub API 显示最近一次推送在2026年12月23日,GitHub 上最新发布是2026年12月2日的 Inbox Zero Desktop 0.1.32,因此不适用项目停更警告。
+- 据 README,该产品由两个可独立运行的部分组成:作用于你邮箱的 AI 助手,以及带有分栏收件箱、多账户合并和团队评论的邮件客户端。网页和桌面端代码以下文所述的许可证发布在 GitHub 上(桌面应用使用 Electron)。iPhone 应用是 Swift 原生应用,尚未开源,据 README,自托管时可以连接到你自己的服务器地址。README 把 Android 应用描述为较旧的 React Native 应用,而读取于2026年12月23日的 Google Play 上架页面(美国商店)显示更新于2026年12月19日。
+- README 称 Inbox Zero 是 Fyxer 的开源替代品,其邮件应用是 Superhuman 的开源替代品。这些是开发方的说法;PromptQuorum 没有对这些产品做实际对比。
+- **最简单的方式是托管服务:在开发方网站用 Google 或 Microsoft 账户登录,无需安装。**
+- 邮件客户端还提供 GitHub Releases 上的 macOS 和 Windows 桌面版下载、iPhone 应用和 Android 应用。据 README,自托管需要 Docker 和 Node.js 24+、Google 或 Microsoft 的 OAuth 设置,以及一个 AI 提供商密钥。读取于2026年12月23日的美国 App Store 页面显示 iPhone 应用版本为 2.0.11(2026年12月19日);日本、韩国和德国 App Store 的页面只列出英语一种语言。
+- [iPhone](https://apps.apple.com/cn/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/cn/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=zh-CN)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=zh-CN)
+- App Store 显示 iPhone 应用可免费下载;据开发方价格页,每个套餐都包含邮件应用和 AI。
+- **Inbox Zero 把基于规则的 AI 操作与清理工具结合在一起。** 以下各项均为开发方在网站、README 和文档中的说法。
+- AI 助手整理收件箱,并根据你的邮件历史和日历,按你的语气起草回复。
+- Reply Zero:跟踪你需要回复的邮件和正在等待回复的邮件。
+- 针对你从不阅读的发件人的批量退订和批量归档,另有陌生推销邮件拦截。
+- 邮件分析,以及从邮件和日历中汇集背景信息的会议简报。
+- 智能把附件归档到 Google Drive 或 OneDrive。
+- 据开发方的集成页面,可在 Slack、Telegram 或 Microsoft Teams 中与助手对话。
+- 据主页,Newsletter、待回复、营销、日历、通知、陌生推销、团队和紧急等类别会自动设置。
+- 邮件客户端:键盘快捷键(J 和 K 移动,E 归档,H 稍后提醒,Z 撤销)、分为待回复、Newsletter 和日历等标签的分栏收件箱,以及绝不会作为邮件发出的团队评论,均见邮件客户端页面。
+- 据邮件客户端常见问题,只会为需要回复的邮件起草草稿;新闻邮件、收据和通知只打标签,不作处理。
+- 开发者工具:文档索引列出了 API、CLI,以及把 ChatGPT、Claude、Cursor 或其他助手连接到邮件、草稿、规则和统计数据的 MCP 服务器。
+- 据 README,助手和邮件客户端各自可独立使用。
+- **Inbox Zero 需要读取你的邮件才能工作,AI 处理由第三方 AI 提供商完成,因此邮件文本会离开你的邮箱服务商。**
+- 隐私政策(最后更新于2026年5月4日,读取于2026年12月23日)称,公司只使用不会用通过服务提交的数据训练模型的 AI 提供商,但提供商可能按需保留数据,保留时长因提供商和功能而异。政策称邮件正文不会被永久存储,摘要邮件等活动功能的临时摘要会在功能完成时删除,而发件人信息、邮件历史摘要和自动化规则的元数据会被存储。
+- 托管服务的[子处理方列表](https://www.getinboxzero.com/subprocessors)(读取于2026年12月23日)把 OpenRouter、OpenAI、Anthropic、Google Vertex AI / Gemini、Amazon Web Services / Bedrock、Groq 和 TypeSafe AI 列为 AI 提供商,并称处理你数据的提供商取决于你使用的功能。
+- 主页写有 SOC 2 Type 2 认证,开发方的[信任中心](https://security.getinboxzero.com)把 SOC 2 Type 2 框架列为 “Compliant”。PromptQuorum 没有看到审计报告,也没有核实这两项说法。
+- 隐私政策称,对 Google API 所得信息的使用遵循 Google API Services User Data Policy,包括其有限使用要求。
+- 自托管时由你自己选择 AI 提供商。LLM 设置文档列出了托管提供商、Ollama,以及 LM Studio、vLLM 等兼容 OpenAI 的服务器。文档还介绍了一个可选的敏感数据设置(允许、脱敏或拦截),会在请求发往 AI 提供商之前扫描疑似凭证和类似银行卡号的数字,并说明它不是完整的 DLP 或健康信息分类器。
+- **据价格页,托管套餐从 7 天试用开始,LICENSE 对代码的商业使用另有附加条款。**
+- 价格页(读取于2026年12月23日)列出三个套餐和 Enterprise,均含 7 天试用。价格是开发方给出的美元数字,按每用户每月计:Starter 按月付费 $25、按年付费 $20,Plus 为 $35 或 $28,Professional 为 $50 或 $40。每个套餐包含两个邮箱账户;额外账户按月付费为每月 $12.50、$17.50 和 $25,按年付费为 $10、$14 和 $20。支持页面称开始试用需要信用卡,试用结束前不会扣费。价格常见问题称,如果你觉得服务没有价值,可在升级后 14 天内发邮件申请退款。
+- LICENSE 文件是 GNU AGPL v3 加上 “Additional Terms for Inbox Zero”。这些条款禁止在没有书面许可的情况下用该软件牟利,例如出售访问权限。它们还要求有五名或以上员工、承包商或用户用于业务的组织,向 Inbox Zero Inc. 取得企业许可,并豁免个人、教育和研究用途,以及业务用户少于五人的组织。GitHub 把许可证显示为 “Other”,所以它既不是纯 AGPL,也不是 OSI 意义上的开源。
+- 价格页把 $20、$28 和 $40 标为按年付费价格,把 $25、$35 和 $50 标为按月付费价格。PromptQuorum 没有测试计费和试用。
+- 局限,以及 PromptQuorum 未能核实的内容
+- **如果邮件内容不能交给 AI 提供商,Inbox Zero 不合适,另有几项内容尚未核实。**
+- 不适合:含有机密、受监管或特权内容,且你的规则不允许第三方 AI 读取的邮箱。
+- 不适合:有五名或以上业务用户、想在没有付费许可的情况下自托管的组织,因为 LICENSE 要求这类组织取得企业许可。
+- 不适合:其他邮件服务商。开发方的常见问题只列出了 Gmail、Google Workspace 和 Outlook。
+- 未核实:SOC 2 Type 2 状态、实际不用于训练的说法,以及 “25,000+ 专业人士” 这一数字,都是开发方自己的陈述。
+- 未核实:每项托管功能使用哪个 AI 模型。子处理方列表列出了 AI 提供商,但没有列出模型。
+- 未核实:草稿质量、草稿是否贴合你的语气,以及分类的准确度。PromptQuorum 没有测试。
+- 未核实:Android 应用。README 称其为较旧的 React Native 应用,开发方的常见问题称它将要更新,而 Google Play 页面显示更新于2026年12月19日。
+- 在读取于2026年12月23日的价格页上,PromptQuorum 没有找到永久免费套餐,只有 7 天试用。
+- 读取于2026年12月23日的价格页对每个套餐都列出 7 天免费试用,没有永久免费套餐。在许可条款范围内,自托管没有许可费,但服务器和 AI 提供商的用量要自己付费。价格常见问题称,学生、非营利组织和开源项目可以发邮件联系开发方,获取折扣套餐。
+- 不会。据开发方介绍,它在 Gmail 和 Outlook 内部工作,你可以继续使用原来的应用;它也提供自己的网页、桌面和 iPhone 邮件应用。
+- 可以在自己的服务器上运行 Inbox Zero 吗?
+- 可以。README 记录了基于 Docker 和 CLI 的安装方式,文档说明了 Google 或 Microsoft 的 OAuth 设置和 AI 提供商配置,包括 Ollama。附加许可条款仍然适用,包括对有五名或以上业务用户的组织的企业许可要求。
+- 据开发方的常见问题,支持 Gmail、Google Workspace 和 Microsoft Outlook 账户,没有列出其他服务商。
+- 有:原生 iPhone 应用(美国 App Store 版本 2.0.11,更新于2026年12月19日)和 Google Play 上的 Android 应用(上架页面更新于2026年12月19日)。iPhone 应用尚未开源;开发方称计划开源。PromptQuorum 没有测试这两款应用。
+- Inbox Zero 的代码在 GitHub 的哪里?
+- 仓库是 [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero)。据 README,助手、网页应用和桌面客户端都发布在那里,GitHub API 显示最近一次推送在2026年12月23日。由于附加条款,GitHub 把许可证显示为 “Other”。
+- 据开发方的常见问题,AI 助手、网页应用和桌面邮件应用在 GitHub 上开源,iPhone 应用尚未开源。LICENSE 文件是 AGPL v3 加上限制牟利、并要求五名以上业务用户取得企业许可的附加条款,所以它既不是纯 AGPL,也不是 OSI 意义上的开源。
+- Inbox Zero 有 API 或 MCP 服务器吗?
+- 读取于2026年12月23日的文档索引列出了 API、CLI,以及通过 OAuth 把 ChatGPT、Claude、Cursor 或其他助手连接到邮件、草稿、规则和统计数据的 MCP 服务器。PromptQuorum 没有测试它们。
+- **如果你想为 Gmail 或 Outlook 使用 AI 分类和草稿,并且接受云端 AI 读取你的邮件,Inbox Zero 值得一试。**
+- 它列出了很多工具,开发活跃(2026年12月23日的 GitHub 推送和2026年12月2日的桌面版 0.1.32),提供托管试用,并记录了可选择 AI 提供商的自托管方式。
+- 代价是:许可证是带附加条款的 AGPL,而不是普通开源;有五名以上用户的企业即使自托管也需要企业许可;安全认证和草稿质量等内容依赖开发方自己的陈述。PromptQuorum 没有测试该应用。请在风险较低的邮箱上开始试用,阅读隐私政策和子处理方列表,并在助手处理真实邮件之前检查你的规则。
+- [Inbox Zero 网站](https://www.getinboxzero.com) — 开发方对功能、套餐和常见问题的说明, 读取于2026年12月23日。
+- [价格页](https://www.getinboxzero.com/pricing) — 套餐、按年和按月价格、试用与退款条款, 读取于2026年12月23日。
+- [隐私政策](https://www.getinboxzero.com/privacy) — 公司地址、AI 训练声明、数据保留与 Google API 使用, 读取于2026年12月23日。
+- [支持常见问题](https://www.getinboxzero.com/customer-support) — 试用、信用卡要求和支持的服务商, 读取于2026年12月23日。
+- [邮件客户端页面](https://www.getinboxzero.com/email-client) — 快捷键、分栏收件箱、团队评论和草稿范围, 读取于2026年12月23日。
+- [子处理方列表](https://www.getinboxzero.com/subprocessors) — 托管服务的 AI 提供商和其他子处理方, 读取于2026年12月23日。
+- [信任中心](https://security.getinboxzero.com) — 开发方列出的 SOC 2 Type 2 状态, 读取于2026年12月23日。
+- [Teams 集成页面](https://www.getinboxzero.com/teams-integration) — Microsoft Teams 助手, 读取于2026年12月23日。
+- [GitHub 仓库](https://github.com/elie222/inbox-zero) — 仓库和最近一次推送(GitHub API), 读取于2026年12月23日。
+- [README](https://github.com/elie222/inbox-zero#readme) — 功能、邮件客户端、自托管命令, 读取于2026年12月23日。
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 加附加条款, 读取于2026年12月23日。
+- [发布 desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — 最新发布的版本和日期, 读取于2026年12月23日。
+- [自托管快速入门](https://docs.getinboxzero.com/hosting/quick-start) — Docker 和 Node.js 要求、CLI, 读取于2026年12月23日。
+- [LLM 设置文档](https://docs.getinboxzero.com/hosting/llm-setup) — 包括 Ollama 在内的 AI 提供商、敏感数据设置, 读取于2026年12月23日。
+- [文档索引](https://docs.getinboxzero.com/llms.txt) — API、CLI 和 MCP 服务器页面, 读取于2026年12月23日。
+- [App Store 页面](https://apps.apple.com/cn/app/inbox-zero-ai-email-assistant/id6759736561) — iPhone 应用版本、更新日期、免费下载和所列语言(中国大陆商店), 读取于2026年12月23日。
+- [Google Play 页面](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=zh-CN) — Android 应用和更新日期, 读取于2026年12月23日。
+- [Agentic Inbox 点评](/zh/power-local-llm/agentic-inbox-review) — 带 AI 智能体的自建邮件客户端。
+- [Local AI Mail 点评](/zh/power-local-llm/local-ai-mail-review) — 带设备端 AI 的 Android 邮件客户端。
+- مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي
+- مراجعة Inbox Zero: مساعد بريد ذكي وGitHub والأسعار
+- وفقًا لمطوّره، Inbox Zero مساعد بريد إلكتروني بالذكاء الاصطناعي يتصل بحساب Gmail أو Outlook، ويرتّب الرسائل الواردة، ويُعدّ مسودات ردود بأسلوبك. ويقدّم المطوّر أيضًا تطبيق بريد خاصًا به، والشيفرة منشورة على GitHub برخصة تتضمن شروطًا إضافية. تستند هذه المراجعة إلى صفحات المطوّر ومستودع GitHub وتوثيقه
+- Inbox Zero مساعد بريد بالذكاء الاصطناعي لـ Gmail وOutlook — شيفرة GitHub وأسعار النسخة المستضافة وشروط رخصة AGPL والاستضافة الذاتية وتدفق البيانات.
+- Inbox Zero مساعد بالذكاء الاصطناعي لـ Gmail وOutlook: فرز ومسودات ردود وإلغاء اشتراك جماعي. مستضاف أو ذاتي الاستضافة، مع قيود رخصة على الاستخدام التجاري.
+- **وفقًا لمطوّره، Inbox Zero مساعد بريد بالذكاء الاصطناعي لـ Gmail وOutlook يرتّب الرسائل ويكتب مسودات ردود بأسلوبك.** تذكر صفحة الأسعار (قُرئت في 23 ديسمبر 2026) تجربة لمدة 7 أيام، وتحمل شيفرة GitHub شروط رخصة إضافية. لم تختبره PromptQuorum.
+- وفقًا لمطوّره، Inbox Zero مساعد بالذكاء الاصطناعي يعمل داخل حساب Gmail أو Outlook، ويتوفر أيضًا كتطبيق بريد اختياري. يناسب من يتلقون كمية كبيرة من البريد ويقبلون أن يعالج ذكاء اصطناعي سحابي بريدهم، والفرق التقنية التي تريد تشغيل الشيفرة المنشورة بنفسها.
+- يعمل مع حسابات Gmail وGoogle Workspace وMicrosoft Outlook، وفقًا للأسئلة الشائعة لدى المطوّر.
+- طرق الاستخدام: تطبيق ويب مستضاف، أو تطبيق بريد لسطح المكتب، أو تطبيق iPhone، أو تطبيق Android، أو استضافة ذاتية باستخدام Docker.
+- صفحة الأسعار المقروءة في 23 ديسمبر 2026: من 20 دولارًا لكل مستخدم شهريًا مع الدفع السنوي (25 دولارًا شهريًا)، مع تجربة مجانية لمدة 7 أيام.
+- وفقًا لملف LICENSE: رخصة AGPL-3.0 مع شروط إضافية، وليست مفتوحة المصدر بالمعنى المعتاد.
+- وفقًا لسياسة الخصوصية، تكتب المسودات جهات ذكاء اصطناعي خارجية تتلقى نص رسائلك.
+- الحدود وما لم تتمكن PromptQuorum من التحقق منه
+- وفقًا لمطوّره، Inbox Zero مساعد بالذكاء الاصطناعي ينظّم صندوق Gmail أو Outlook ويُعدّ مسودات ردود بأسلوبك، ويُقدَّم كخدمة مستضافة أو كشيفرة قابلة للاستضافة الذاتية برخصة مبنية على AGPL مع شروط إضافية.
+- وفقًا لتوثيق المطوّر، تربط صندوق بريدك، وتصف بلغة بسيطة كيف يجب التعامل مع الرسائل، فيضع المساعد التصنيفات ويؤرشف ويكتب المسودات. تُنفَّذ خطوة الذكاء الاصطناعي على خوادم جهات خارجية، إلا إذا استضفتَه بنفسك واخترت نموذجًا محليًا مثل Ollama.
+- تُكتب القواعد بلغة بسيطة: وضع تصنيف، أو أرشفة، أو كتابة رد، أو حظر رسالة ترويجية من مرسل مجهول، وفقًا للمطوّر.
+- أدوات أخرى، وفقًا للمطوّر: متابعة Reply Zero، وإلغاء الاشتراك والأرشفة الجماعيان، وتحليلات البريد، وملخصات الاجتماعات، وحفظ المرفقات في Google Drive أو OneDrive.
+- وفقًا لصفحات التكامل لدى المطوّر، يمكنك محادثة المساعد من Slack أو Telegram أو Microsoft Teams.
+- تذكر الصفحة الرئيسية للمطوّر شهادة SOC 2 Type 2، وتقول سياسة الخصوصية إنه يستخدم فقط جهات ذكاء اصطناعي لا تدرّب نماذجها على البيانات المرسلة عبر الخدمة. لم تطّلع PromptQuorum على تقرير تدقيق.
+- لم تختبر PromptQuorum التطبيق؛ كل وصف للميزات هنا من المطوّر.
+- **Inbox Zero مساعد لـ Gmail وOutlook مع عميل بريد اختياري، تطوّره شركة Inbox Zero Inc.**
+- تذكر سياسة الخصوصية عنوان الشركة في نيوارك بولاية ديلاوير في الولايات المتحدة. أظهرت واجهة GitHub البرمجية آخر دفع للشيفرة في 23 ديسمبر 2026، وآخر إصدار على GitHub هو Inbox Zero Desktop 0.1.32 بتاريخ 2 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- وفقًا لملف README، يتكوّن المنتج من جزأين يعملان باستقلال: مساعد ذكاء اصطناعي يعمل على صندوق بريدك، وعميل بريد بصندوق وارد مقسّم وعدة حسابات في مكان واحد وتعليقات للفريق. شيفرة الويب وسطح المكتب منشورة على GitHub بالرخصة الموضحة أدناه (يستخدم تطبيق سطح المكتب Electron). تطبيق iPhone تطبيق Swift أصلي
+- يقدّم README المنتج كبديل مفتوح المصدر لـ Fyxer، وتطبيق البريد فيه كبديل مفتوح المصدر لـ Superhuman. هذه أوصاف المطوّر؛ لم تقارن PromptQuorum المنتجات عمليًا.
+- **أسهل طريقة هي الخدمة المستضافة: تسجّل الدخول بحساب Google أو Microsoft على موقع المطوّر دون تثبيت أي شيء.**
+- يتوفر عميل البريد أيضًا كتنزيل لسطح المكتب على macOS وWindows من GitHub Releases، وكتطبيق iPhone وتطبيق Android. وفقًا لـ README، تتطلب الاستضافة الذاتية Docker وNode.js 24+ وإعداد OAuth مع Google أو Microsoft ومفتاح جهة ذكاء اصطناعي. تعرض صفحة App Store في الولايات المتحدة، المقروءة في 23 ديسمبر 20
+- [iPhone](https://apps.apple.com/ae/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/ae/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ar)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ar)
+- يعرض App Store تطبيق iPhone كتطبيق مجاني للتنزيل؛ ووفقًا لصفحة أسعار المطوّر، تشمل كل الباقات تطبيق البريد والذكاء الاصطناعي.
+- **يجمع Inbox Zero بين إجراءات ذكاء اصطناعي قائمة على القواعد وأدوات تنظيف.** كل ما يلي أقوال من المطوّر مأخوذة من الموقع وREADME والتوثيق.
+- مساعد ذكاء اصطناعي ينظّم صندوق الوارد ويُعدّ مسودات ردود بأسلوبك، اعتمادًا على سجل بريدك وتقويمك.
+- Reply Zero: يتابع الرسائل التي عليك الرد عليها وتلك التي تنتظر ردًا.
+- إلغاء اشتراك وأرشفة جماعيان للمرسلين الذين لا تقرأ منهم، مع حاجب للرسائل الترويجية من مرسلين مجهولين.
+- محادثة المساعد من Slack أو Telegram أو Microsoft Teams، وفقًا لصفحات التكامل لدى المطوّر.
+- تُضبط تصنيفات مثل النشرات والرد المطلوب والتسويق والتقويم والإشعارات والرسائل الترويجية والفريق والعاجل تلقائيًا، وفقًا للصفحة الرئيسية.
+- عميل البريد: اختصارات لوحة المفاتيح (J وK للتنقل، وE للأرشفة، وH للتأجيل، وZ للتراجع)، وصندوق وارد مقسّم إلى تبويبات مثل الرد المطلوب والنشرات والتقويم، وتعليقات للفريق لا تُرسل أبدًا كبريد، وفقًا لصفحة عميل البريد.
+- وفقًا للأسئلة الشائعة لعميل البريد، تُكتب المسودات فقط للرسائل التي تحتاج إلى ردّ؛ أما النشرات والإيصالات والإشعارات فتُصنَّف وتُترك كما هي.
+- أدوات المطوّرين: يسرد فهرس التوثيق واجهة برمجية وأداة سطر أوامر وخادم MCP يربط ChatGPT أو Claude أو Cursor أو مساعدًا آخر بالبريد والمسودات والقواعد والإحصاءات.
+- يعمل المساعد وعميل البريد كلٌّ على حدة، وفقًا لـ README.
+- **يقرأ Inbox Zero بريدك ليعمل، وتتولى جهات ذكاء اصطناعي خارجية خطوة الذكاء الاصطناعي، لذا يغادر نص الرسائل مزوّد بريدك.**
+- تقول سياسة الخصوصية (آخر تحديث في 4 مايو 2026، قُرئت في 23 ديسمبر 2026) إن الشركة تستخدم فقط جهات ذكاء اصطناعي لا تدرّب نماذجها على البيانات المرسلة عبر الخدمة، مع أن هذه الجهات قد تحتفظ بالبيانات حسب الحاجة وتختلف مدة الاحتفاظ بحسب الجهة والميزة. وتذكر أن نص الرسائل الكامل لا يُخزَّن بصورة دائمة، و
+- تسمّي [قائمة المعالجين الفرعيين](https://www.getinboxzero.com/subprocessors) للخدمة المستضافة، المقروءة في 23 ديسمبر 2026، كلًّا من OpenRouter وOpenAI وAnthropic وGoogle Vertex AI / Gemini وAmazon Web Services / Bedrock وGroq وTypeSafe AI جهات ذكاء اصطناعي، وتقول إن الجهات التي تعالج بياناتك تتوقف ع
+- تذكر الصفحة الرئيسية شهادة SOC 2 Type 2، ويسرد [مركز الثقة](https://security.getinboxzero.com) لدى المطوّر إطار SOC 2 Type 2 بحالة «Compliant». لم تطّلع PromptQuorum على تقرير تدقيق ولم تتحقق من أي من القولين.
+- تقول سياسة الخصوصية إن استخدام المعلومات الواردة من واجهات Google البرمجية يتبع Google API Services User Data Policy، بما فيها متطلبات الاستخدام المحدود.
+- مع الاستضافة الذاتية تختار جهة الذكاء الاصطناعي بنفسك. يسرد توثيق إعداد LLM جهات مستضافة وOllama وخوادم متوافقة مع OpenAI مثل LM Studio وvLLM. ويصف أيضًا إعدادًا اختياريًا للبيانات الحساسة (السماح أو الإخفاء أو الحظر) يفحص بحثًا عن بيانات اعتماد محتملة وأرقام تشبه أرقام بطاقات الدفع قبل إرسال الطلب 
+- **وفقًا لصفحة الأسعار، تبدأ الباقات المستضافة بتجربة لمدة 7 أيام، ويضيف ملف LICENSE شروطًا للاستخدام التجاري للشيفرة.**
+- تسرد صفحة الأسعار، المقروءة في 23 ديسمبر 2026، ثلاث باقات إضافة إلى Enterprise، لكل منها تجربة لمدة 7 أيام. الأسعار أرقام المطوّر بالدولار الأمريكي لكل مستخدم شهريًا: Starter بسعر 25 دولارًا مع الدفع الشهري أو 20 دولارًا مع الدفع السنوي، وPlus بسعر 35 أو 28 دولارًا، وProfessional بسعر 50 أو 40 دولار
+- ملف LICENSE هو رخصة GNU AGPL v3 مع «Additional Terms for Inbox Zero». تمنع هذه الشروط استخدام البرنامج لتحقيق الربح منه دون إذن كتابي، مثل بيع الوصول إليه. كما تشترط رخصة مؤسسية من Inbox Zero Inc. للمؤسسات التي يستخدمه فيها خمسة موظفين أو متعاقدين أو مستخدمين أو أكثر في العمل، وتعفي الاستخدام الشخصي
+- فرز ومسودات وإلغاء اشتراك جماعي
+- Slack وتكاملات وملاحظات وملخصات
+- تعرض صفحة الأسعار 20 و28 و40 دولارًا كأسعار للدفع السنوي، و25 و35 و50 دولارًا كأسعار للدفع الشهري. لم تختبر PromptQuorum الفوترة ولا التجربة.
+- الحدود وما لم تتمكن PromptQuorum من التحقق منه
+- **لا يناسب Inbox Zero من لا يجوز أن يصل محتوى بريده إلى جهة ذكاء اصطناعي، وتبقى عدة تفاصيل غير متحقَّق منها.**
+- لا يناسب: صناديق بريد تحوي محتوى سريًا أو خاضعًا للتنظيم أو محميًا قانونًا لا تسمح قواعدك لذكاء اصطناعي خارجي بقراءته.
+- لا يناسب: المؤسسات التي لديها خمسة مستخدمين للعمل أو أكثر وتريد الاستضافة الذاتية دون رخصة مدفوعة، لأن ملف LICENSE يشترط لها رخصة مؤسسية.
+- لا يناسب: مزوّدو بريد آخرون. تذكر الأسئلة الشائعة لدى المطوّر Gmail وGoogle Workspace وOutlook فقط.
+- غير متحقَّق منه: حالة SOC 2 Type 2، والتعهد بعدم التدريب عمليًا، ورقم «أكثر من 25,000 محترف» أقوال من المطوّر نفسه.
+- غير متحقَّق منه: أي نموذج ذكاء اصطناعي تستخدمه كل ميزة مستضافة. تسمّي قائمة المعالجين الفرعيين جهات ذكاء اصطناعي دون ذكر نماذج.
+- غير متحقَّق منه: جودة المسودات، وهل تطابق أسلوبك، ودقة الفرز. لم تختبرها PromptQuorum.
+- غير متحقَّق منه: تطبيق Android. يصفه README بأنه تطبيق React Native أقدم، وتقول الأسئلة الشائعة لدى المطوّر إنه ينتظر تحديثًا، وتعرض صفحة Google Play تحديثًا في 19 ديسمبر 2026.
+- لم تجد PromptQuorum باقة مجانية دائمة في صفحة الأسعار المقروءة في 23 ديسمبر 2026، بل التجربة لمدة 7 أيام فقط.
+- تسرد صفحة الأسعار، المقروءة في 23 ديسمبر 2026، تجربة مجانية لمدة 7 أيام في كل باقة ولا تسرد باقة مجانية دائمة. لا توجد رسوم ترخيص للاستضافة الذاتية ضمن شروط الرخصة، لكنك تدفع ثمن خادمك واستخدام جهة الذكاء اصطناعي. وتقول الأسئلة الشائعة للأسعار إن الطلاب والمنظمات غير الربحية والمشاريع مفتوحة المصدر 
+- لا. يقول المطوّر إنه يعمل داخل Gmail وOutlook فتحتفظ بتطبيقك المعتاد، كما يقدّم تطبيق بريد خاصًا به للويب وسطح المكتب وiPhone.
+- نعم. يوثّق README إعدادًا يعتمد على Docker وأداة سطر أوامر، ويصف التوثيق إعداد OAuth لدى Google أو Microsoft وضبط جهة الذكاء اصطناعي، بما فيها Ollama. وتبقى الشروط الإضافية للرخصة سارية، ومنها اشتراط رخصة مؤسسية للمؤسسات التي لديها خمسة مستخدمين للعمل أو أكثر.
+- حسابات Gmail وGoogle Workspace وMicrosoft Outlook، وفقًا للأسئلة الشائعة لدى المطوّر. لا يُذكر مزوّد آخر.
+- نعم: تطبيق iPhone أصلي (الإصدار 2.0.11 في App Store بالولايات المتحدة، حُدّث في 19 ديسمبر 2026) وتطبيق Android على Google Play (حُدّثت الصفحة في 19 ديسمبر 2026). تطبيق iPhone لم يُفتح مصدره بعد، ويقول المطوّر إنه ينوي فتحه. لم تختبر PromptQuorum أيًّا من التطبيقين.
+- أين توجد شيفرة Inbox Zero على GitHub؟
+- المستودع هو [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero). وفقًا لـ README، يُنشر هناك المساعد وتطبيق الويب وعميل سطح المكتب، وأظهرت واجهة GitHub البرمجية آخر دفع للشيفرة في 23 ديسمبر 2026. يعرض GitHub الرخصة باسم «Other» بسبب الشروط الإضافية.
+- هل Inbox Zero مفتوح المصدر؟
+- تقول الأسئلة الشائعة لدى المطوّر إن مساعد الذكاء الاصطناعي وتطبيق الويب وتطبيق البريد لسطح المكتب مفتوحة المصدر على GitHub، وإن تطبيق iPhone ليس كذلك بعد. ملف LICENSE هو AGPL v3 مع شروط إضافية تقيّد تحقيق الربح وتشترط رخصة مؤسسية من خمسة مستخدمين للعمل فأكثر، فهو ليس AGPL خالصة ولا مفتوح المصدر بحسب
+- هل لدى Inbox Zero واجهة برمجية أو خادم MCP؟
+- يسرد فهرس التوثيق، المقروء في 23 ديسمبر 2026، واجهة برمجية مع أداة سطر أوامر وخادم MCP يربط ChatGPT أو Claude أو Cursor أو مساعدًا آخر بالبريد والمسودات والقواعد والإحصاءات عبر OAuth. لم تختبرها PromptQuorum.
+- **يستحق Inbox Zero التجربة إذا أردت فرزًا ومسودات بالذكاء الاصطناعي لـ Gmail أو Outlook وقبلت أن يقرأ ذكاء اصطناعي سحابي بريدك.**
+- يسرد أدوات كثيرة، ويُظهر تطويرًا نشطًا (دفع على GitHub في 23 ديسمبر 2026 وإصدار سطح المكتب 0.1.32 في 2 ديسمبر 2026)، ويقدّم تجربة مستضافة، ويوثّق مسار استضافة ذاتية مع حرية اختيار جهة الذكاء اصطناعي.
+- المقايضات: الرخصة AGPL مع شروط إضافية وليست مفتوحة المصدر بالمعنى المعتاد، والشركات التي لديها خمسة مستخدمين أو أكثر تحتاج رخصة مؤسسية حتى للاستضافة الذاتية، وتعتمد أمور مثل شهادة الأمان وجودة المسودات على أقوال المطوّر نفسه. لم تختبر PromptQuorum التطبيق. ابدأ التجربة على صندوق بريد منخفض الخطورة، 
+- [موقع Inbox Zero](https://www.getinboxzero.com) — وصف المطوّر للميزات والباقات والأسئلة الشائعة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأسعار](https://www.getinboxzero.com/pricing) — الباقات والأسعار السنوية والشهرية والتجربة وشروط الاسترداد، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://www.getinboxzero.com/privacy) — عنوان الشركة وبيان تدريب الذكاء الاصطناعي والاحتفاظ واستخدام واجهات Google، قُرئ في 23 ديسمبر 2026.
+- [الأسئلة الشائعة للدعم](https://www.getinboxzero.com/customer-support) — التجربة واشتراط بطاقة الائتمان والمزوّدون المدعومون، قُرئ في 23 ديسمبر 2026.
+- [صفحة عميل البريد](https://www.getinboxzero.com/email-client) — الاختصارات والصندوق المقسّم وتعليقات الفريق ونطاق المسودات، قُرئ في 23 ديسمبر 2026.
+- [قائمة المعالجين الفرعيين](https://www.getinboxzero.com/subprocessors) — جهات الذكاء الاصطناعي وغيرها من المعالجين الفرعيين للخدمة المستضافة، قُرئ في 23 ديسمبر 2026.
+- [مركز الثقة](https://security.getinboxzero.com) — حالة SOC 2 Type 2 كما يسردها المطوّر، قُرئ في 23 ديسمبر 2026.
+- [صفحة تكامل Teams](https://www.getinboxzero.com/teams-integration) — مساعد Microsoft Teams، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/elie222/inbox-zero) — المستودع وآخر دفع للشيفرة (واجهة GitHub البرمجية)، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/elie222/inbox-zero#readme) — الميزات وعميل البريد وأمر الاستضافة الذاتية، قُرئ في 23 ديسمبر 2026.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3 مع شروط إضافية، قُرئ في 23 ديسمبر 2026.
+- [الإصدار desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — رقم آخر إصدار وتاريخه، قُرئ في 23 ديسمبر 2026.
+- [البدء السريع للاستضافة الذاتية](https://docs.getinboxzero.com/hosting/quick-start) — متطلبات Docker وNode.js وأداة سطر الأوامر، قُرئ في 23 ديسمبر 2026.
+- [توثيق إعداد LLM](https://docs.getinboxzero.com/hosting/llm-setup) — جهات الذكاء الاصطناعي المدعومة ومنها Ollama وإعداد البيانات الحساسة، قُرئ في 23 ديسمبر 2026.
+- [فهرس التوثيق](https://docs.getinboxzero.com/llms.txt) — صفحات الواجهة البرمجية وأداة سطر الأوامر وخادم MCP، قُرئ في 23 ديسمبر 2026.
+- [صفحة App Store](https://apps.apple.com/ae/app/inbox-zero-ai-email-assistant/id6759736561) — تطبيق iPhone والإصدار وتاريخ التحديث والتنزيل المجاني واللغة المذكورة (متجر الإمارات)، قُرئ في 23 ديسمبر 2026.
+- [صفحة Google Play](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ar) — تطبيق Android وتاريخ التحديث، قُرئ في 23 ديسمبر 2026.
+- Inbox Zero 리뷰: Gmail·Outlook용 AI 메일 비서
+- Inbox Zero 리뷰: AI 메일 비서, GitHub, 요금
+- 개발사에 따르면 Inbox Zero는 Gmail 또는 Outlook 계정에 연결해 받은 메일을 분류하고, 사용자의 말투로 답장 초안을 만들어 주는 AI 메일 비서입니다. 개발사는 자체 메일 앱도 제공하며, 코드는 추가 조건이 붙은 라이선스로 GitHub에 공개되어 있습니다. 이 리뷰는 개발사 페이지, GitHub 저장소와 문서, App Store와 Google Play 등록 페이지를 2026년 12월 23일에 읽은 내용에 근거합니다. PromptQuorum은 앱을 직접 테스트하지 않았습니다.
+- Gmail과 Outlook용 AI 메일 비서 Inbox Zero의 GitHub 코드, 호스팅 요금, AGPL 라이선스 조건, 셀프 호스팅, 데이터 흐름을 정리했습니다. 직접 테스트하지 않았습니다.
+- Inbox Zero는 Gmail과 Outlook용 AI 비서입니다. 분류, 답장 초안, 일괄 구독 취소를 지원하며 호스팅과 셀프 호스팅이 가능하고, 업무용에는 라이선스 제한이 있습니다.
+- **개발사에 따르면 Inbox Zero는 메일을 분류하고 사용자의 말투로 답장 초안을 만드는 Gmail·Outlook용 AI 메일 비서입니다.** 요금 페이지(2026년 12월 23일에 읽음)에는 7일 체험이 있고, GitHub 코드에는 추가 라이선스 조건이 있습니다. PromptQuorum은 테스트하지 않았습니다.
+- 개발사에 따르면 Inbox Zero는 Gmail 또는 Outlook 계정 안에서 동작하는 AI 비서이며 선택형 메일 앱으로도 쓸 수 있습니다. 메일이 많고 클라우드 AI의 메일 처리를 받아들일 수 있는 사람, 공개된 코드를 직접 운영하려는 기술 팀에 맞습니다.
+- 개발사 FAQ에 따르면 Gmail, Google Workspace, Microsoft Outlook 계정에서 동작합니다.
+- 사용 방식: 호스팅 웹 앱, 데스크톱 메일 앱, iPhone 앱, Android 앱, 또는 Docker 셀프 호스팅.
+- 2026년 12월 23일에 읽은 요금 페이지: 연간 결제 시 사용자당 월 $20부터(월 결제는 $25), 7일 무료 체험 포함.
+- LICENSE 파일에 따르면 AGPL-3.0에 추가 조건이 붙어 있어 일반적인 오픈소스는 아닙니다.
+- 개인정보 처리방침에 따르면 답장 초안은 메일 본문을 받는 외부 AI 제공업체가 작성합니다.
+- 한계와 PromptQuorum이 확인하지 못한 점
+- 개발사에 따르면 Inbox Zero는 Gmail 또는 Outlook 받은편지함을 정리하고 사용자의 말투로 답장 초안을 만드는 AI 비서로, 호스팅 서비스 또는 추가 조건이 붙은 AGPL 기반 라이선스의 셀프 호스팅 코드로 제공됩니다.
+- 개발사 문서에 따르면 메일함을 연결하고 메일 처리 방식을 쉬운 말로 적으면 비서가 라벨 지정, 보관, 초안 작성을 해 줍니다. AI 처리는 외부 AI 제공업체의 서버에서 실행됩니다. 다만 셀프 호스팅하면서 Ollama 같은 로컬 모델을 고르면 달라집니다.
+- 개발사에 따르면 규칙은 쉬운 말로 적습니다. 라벨 지정, 보관, 답장 초안 작성, 영업성 콜드 메일 차단 등입니다.
+- 개발사에 따르면 추가 도구로 Reply Zero 추적, 일괄 구독 취소와 일괄 보관, 메일 분석, 회의 브리핑, Google Drive나 OneDrive로의 첨부파일 정리가 있습니다.
+- 개발사의 연동 페이지에 따르면 Slack, Telegram, Microsoft Teams에서 비서와 대화할 수 있습니다.
+- 개발사 홈페이지에는 SOC 2 Type 2 인증이 적혀 있고, 개인정보 처리방침에는 서비스로 전송된 데이터로 모델을 학습하지 않는 AI 제공업체만 쓴다고 되어 있습니다. PromptQuorum은 감사 보고서를 보지 못했습니다.
+- PromptQuorum은 앱을 테스트하지 않았으며, 여기 나온 기능 설명은 모두 개발사의 설명입니다.
+- **Inbox Zero는 Inbox Zero Inc.가 만든 Gmail·Outlook용 비서이자 선택형 메일 클라이언트입니다.**
+- 개인정보 처리방침에는 회사 주소가 미국 델라웨어주 뉴어크로 적혀 있습니다. GitHub API에서 마지막 푸시는 2026년 12월 23일, GitHub 최신 릴리스는 2026년 12월 2일의 Inbox Zero Desktop 0.1.32였으므로 방치된 프로젝트 경고는 해당하지 않습니다.
+- README에 따르면 제품은 각각 독립적으로 동작하는 두 부분으로 구성됩니다. 메일함에서 동작하는 AI 비서와, 분할 받은편지함, 여러 계정 통합, 팀 댓글을 갖춘 메일 클라이언트입니다. 웹과 데스크톱 코드는 아래에 설명한 라이선스로 GitHub에 공개되어 있습니다(데스크톱 앱은 Electron 사용). iPhone 앱은 아직 오픈소스가 아닌 Swift 네이티브 앱이며, README에 따르면 셀프 호스팅하는 경우 자체 서버 URL에 연결할 수 있습니다. README는 Android 앱을 이전 React Native 앱이라고 설명하지
+- README는 Inbox Zero를 Fyxer의 오픈소스 대안, 메일 앱을 Superhuman의 오픈소스 대안이라고 소개합니다. 이는 개발사의 설명이며, PromptQuorum은 제품을 직접 비교하지 않았습니다.
+- **가장 쉬운 방법은 호스팅 서비스입니다. 개발사 웹사이트에서 Google 또는 Microsoft 계정으로 로그인하면 되고 설치할 것이 없습니다.**
+- 메일 클라이언트는 GitHub Releases의 macOS·Windows 데스크톱 다운로드, iPhone 앱, Android 앱으로도 제공됩니다. README에 따르면 셀프 호스팅에는 Docker와 Node.js 24 이상, Google 또는 Microsoft OAuth 설정, AI 제공업체 키가 필요합니다. 2026년 12월 23일에 읽은 미국 App Store 등록 페이지에는 iPhone 앱 버전 2.0.11(2026년 12월 19일)이 표시되며, 한국·일본·독일 App Store 등록 페이지에는 지원 언어가 영어뿐입니다.
+- [웹사이트](https://www.getinboxzero.com/ko)
+- [웹사이트](https://www.getinboxzero.com/ko)
+- [iPhone](https://apps.apple.com/kr/app/inbox-zero-ai-email-assistant/id6759736561)
+- [iPhone](https://apps.apple.com/kr/app/inbox-zero-ai-email-assistant/id6759736561)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ko)
+- [Android](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ko)
+- App Store는 iPhone 앱을 무료 다운로드로 표시합니다. 개발사의 요금 페이지에 따르면 모든 플랜에 메일 앱과 AI가 포함됩니다.
+- **Inbox Zero는 규칙 기반 AI 작업과 정리 도구를 결합합니다.** 아래 항목은 모두 웹사이트, README, 문서에 나온 개발사의 설명입니다.
+- 메일 기록과 캘린더를 바탕으로 받은편지함을 정리하고 사용자의 말투로 답장 초안을 만드는 AI 비서.
+- AI 규칙: 메일 처리 방식을 쉬운 말로 설명합니다.
+- 읽지 않는 발신자를 위한 일괄 구독 취소와 일괄 보관, 콜드 메일 차단 기능.
+- 첨부파일을 Google Drive나 OneDrive로 자동 정리.
+- 개발사의 연동 페이지에 따르면 Slack, Telegram, Microsoft Teams에서 비서와 대화할 수 있습니다.
+- 홈페이지에 따르면 뉴스레터, 답장 필요, 마케팅, 캘린더, 알림, 콜드 메일, 팀, 긴급 같은 카테고리가 자동으로 설정됩니다.
+- 메일 클라이언트: 키보드 단축키(J·K로 이동, E로 보관, H로 스누즈, Z로 실행 취소), 답장 필요·뉴스레터·캘린더 같은 탭으로 나뉜 받은편지함, 메일로 발송되지 않는 팀 댓글. 메일 클라이언트 페이지에 따른 내용입니다.
+- 메일 클라이언트 FAQ에 따르면 초안은 답장이 필요한 메일에만 작성되며, 뉴스레터, 영수증, 알림은 라벨만 붙이고 그대로 둡니다.
+- 개발자 도구: 문서 색인에는 API, CLI, 그리고 ChatGPT, Claude, Cursor 등의 비서를 메일, 초안, 규칙, 통계에 연결하는 MCP 서버가 나와 있습니다.
+- README에 따르면 비서와 메일 클라이언트는 각각 독립적으로 동작합니다.
+- **Inbox Zero는 동작을 위해 메일을 읽고 AI 처리는 외부 AI 제공업체가 수행하므로, 메일 본문이 메일 제공업체 밖으로 나갑니다.**
+- 개인정보 처리방침(최종 업데이트 2026년 5월 4일, 2026년 12월 23일에 읽음)에는 서비스로 전송된 데이터로 모델을 학습하지 않는 AI 제공업체만 쓴다고 되어 있습니다. 다만 제공업체가 필요에 따라 데이터를 보관할 수 있고 보관 기간은 제공업체와 기능에 따라 다르다고도 적혀 있습니다. 메일 본문 전체는 영구 저장되지 않고, 요약 메일 같은 활성 기능의 임시 요약은 기능이 끝나면 삭제되지만, 발신자 정보, 메일 기록 요약, 자동화 규칙의 메타데이터는 저장된다고 설명합니다.
+- 호스팅 서비스의 [하위 처리자 목록](https://www.getinboxzero.com/subprocessors)(2026년 12월 23일에 읽음)에는 AI 제공업체로 OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq, TypeSafe AI가 나와 있으며, 데이터를 처리하는 제공업체는 사용하는 기능에 따라 달라진다고 적혀 있습니다.
+- 홈페이지에는 SOC 2 Type 2 인증이 적혀 있고, 개발사의 [신뢰 센터](https://security.getinboxzero.com)에는 SOC 2 Type 2 프레임워크가 "Compliant"로 표시되어 있습니다. PromptQuorum은 감사 보고서를 보지 못했고 두 설명 모두 확인하지 않았습니다.
+- 개인정보 처리방침에 따르면 Google API로 받은 정보의 이용은 제한적 사용 요건을 포함한 Google API Services User Data Policy를 따릅니다.
+- 셀프 호스팅에서는 AI 제공업체를 직접 고릅니다. LLM 설정 문서에는 호스팅형 제공업체, Ollama, LM Studio와 vLLM 같은 OpenAI 호환 서버가 나와 있습니다. 또한 AI 제공업체로 요청을 보내기 전에 인증 정보로 보이는 문자열과 결제 카드 번호처럼 보이는 숫자를 검사하는 선택형 민감 데이터 설정(허용, 가림, 차단)이 있으며, 완전한 DLP나 의료 정보 분류기는 아니라고 밝힙니다.
+- **요금 페이지에 따르면 호스팅 플랜은 7일 체험으로 시작하고, LICENSE에는 코드의 업무 사용에 대한 조건이 추가되어 있습니다.**
+- 2026년 12월 23일에 읽은 요금 페이지에는 플랜 3개와 Enterprise가 나와 있고 모두 7일 체험이 있습니다. 가격은 개발사가 밝힌 미국 달러 기준 사용자당 월 금액입니다. Starter는 월 결제 $25, 연간 결제 $20, Plus는 $35 또는 $28, Professional은 $50 또는 $40입니다. 각 플랜에는 메일 계정 2개가 포함되고, 추가 계정은 월 결제 시 월 $12.50, $17.50, $25이며 연간 결제 시 $10, $14, $20입니다. 지원 페이지에 따르면 체험을 시작하려면 신용카드가 필요하고 
+- LICENSE 파일은 GNU AGPL v3에 "Additional Terms for Inbox Zero"를 더한 것입니다. 이 추가 조건은 서면 허가 없이 접근권을 판매하는 등 소프트웨어로 수익을 내는 것을 금지합니다. 또한 업무용으로 쓰는 직원, 계약자 또는 사용자가 5명 이상인 조직에는 Inbox Zero Inc.의 엔터프라이즈 라이선스를 요구하고, 개인·교육·연구 용도와 업무 사용자가 5명 미만인 조직은 제외합니다. GitHub는 라이선스를 "Other"로 표시하므로 순수한 AGPL도, OSI 기준의 오픈소스도 아닙니다.
+- 요금 페이지는 $20, $28, $40을 연간 결제 가격, $25, $35, $50을 월 결제 가격으로 표시합니다. PromptQuorum은 결제와 체험을 테스트하지 않았습니다.
+- 한계와 PromptQuorum이 확인하지 못한 점
+- **메일 내용이 AI 제공업체에 넘어가면 안 되는 경우 Inbox Zero는 맞지 않으며, 확인하지 못한 점도 여럿 있습니다.**
+- 맞지 않음: 기밀, 규제 대상 또는 특권 정보가 있어 외부 AI가 읽도록 허용할 수 없는 메일함.
+- 맞지 않음: 업무 사용자가 5명 이상이면서 유료 라이선스 없이 셀프 호스팅하려는 조직. LICENSE는 이런 조직에 엔터프라이즈 라이선스를 요구합니다.
+- 맞지 않음: 다른 메일 제공업체. 개발사 FAQ에는 Gmail, Google Workspace, Outlook만 나옵니다.
+- 확인 못 함: SOC 2 Type 2 상태, 실제로 학습에 쓰지 않는다는 설명, "25,000명 이상의 전문가"라는 수치는 모두 개발사 본인의 설명입니다.
+- 확인 못 함: 호스팅 기능마다 어떤 AI 모델을 쓰는지. 하위 처리자 목록에는 AI 제공업체는 나오지만 모델은 나오지 않습니다.
+- 확인 못 함: 초안의 품질, 말투와의 일치 여부, 분류 정확도. PromptQuorum은 테스트하지 않았습니다.
+- 확인 못 함: Android 앱. README는 이전 React Native 앱이라고 하고, 개발사 FAQ는 업데이트 예정이라고 하며, Google Play 등록 페이지에는 2026년 12월 19일 업데이트가 표시됩니다.
+- 2026년 12월 23일에 읽은 요금 페이지에서 PromptQuorum은 상시 무료 플랜을 찾지 못했고 7일 체험만 있었습니다.
+- 2026년 12월 23일에 읽은 요금 페이지에는 모든 플랜에 7일 무료 체험이 있고 상시 무료 플랜은 없습니다. 셀프 호스팅은 라이선스 조건 안에서 라이선스 비용이 없지만, 서버와 AI 제공업체 사용료는 직접 부담합니다. 요금 FAQ에 따르면 학생, 비영리 단체, 오픈소스 프로젝트는 개발사에 이메일을 보내 할인 플랜을 문의할 수 있습니다.
+- Inbox Zero가 Gmail이나 Outlook을 대체하나요?
+- 아니요. 개발사에 따르면 Gmail과 Outlook 안에서 동작하므로 평소 쓰던 앱을 그대로 쓸 수 있고, 웹, 데스크톱, iPhone용 자체 메일 앱도 제공합니다.
+- Inbox Zero를 내 서버에서 실행할 수 있나요?
+- 네. README에 Docker와 CLI 기반 설치가 문서화되어 있고, 문서에는 Google 또는 Microsoft OAuth 설정과 Ollama를 포함한 AI 제공업체 설정이 설명되어 있습니다. 업무 사용자 5명 이상 조직의 엔터프라이즈 라이선스 요건을 포함해 추가 라이선스 조건은 그대로 적용됩니다.
+- 개발사 FAQ에 따르면 Gmail, Google Workspace, Microsoft Outlook 계정입니다. 다른 제공업체는 나와 있지 않습니다.
+- 네. 네이티브 iPhone 앱(미국 App Store 버전 2.0.11, 2026년 12월 19일 업데이트)과 Google Play의 Android 앱(등록 페이지 2026년 12월 19일 업데이트)이 있습니다. iPhone 앱은 아직 오픈소스가 아니며 개발사는 공개할 계획이라고 말합니다. PromptQuorum은 두 앱 모두 테스트하지 않았습니다.
+- Inbox Zero 코드는 GitHub 어디에 있나요?
+- 저장소는 [github.com/elie222/inbox-zero](https://github.com/elie222/inbox-zero)입니다. README에 따르면 비서, 웹 앱, 데스크톱 클라이언트가 여기에 공개되어 있고, GitHub API에서 마지막 푸시는 2026년 12월 23일이었습니다. 추가 조건 때문에 GitHub는 라이선스를 "Other"로 표시합니다.
+- 개발사 FAQ에 따르면 AI 비서, 웹 앱, 데스크톱 메일 앱은 GitHub에서 오픈소스이고 iPhone 앱은 아직 아닙니다. LICENSE 파일은 AGPL v3에 수익화를 제한하고 업무 사용자 5명 이상에 엔터프라이즈 라이선스를 요구하는 추가 조건을 더한 것이므로 순수한 AGPL도, OSI 기준의 오픈소스도 아닙니다.
+- Inbox Zero에 API나 MCP 서버가 있나요?
+- 2026년 12월 23일에 읽은 문서 색인에는 API와 CLI, 그리고 ChatGPT, Claude, Cursor 등의 비서를 OAuth로 메일, 초안, 규칙, 통계에 연결하는 MCP 서버가 나와 있습니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- **Gmail이나 Outlook에서 AI 분류와 초안을 쓰고 싶고 클라우드 AI가 메일을 읽는 것을 받아들일 수 있다면 Inbox Zero는 써 볼 만합니다.**
+- 많은 도구가 나와 있고, 개발이 활발하며(2026년 12월 23일 GitHub 푸시와 2026년 12월 2일 데스크톱 0.1.32), 호스팅 체험이 있고, AI 제공업체를 고를 수 있는 셀프 호스팅 방법이 문서화되어 있습니다.
+- 절충점도 있습니다. 라이선스는 일반적인 오픈소스가 아니라 추가 조건이 붙은 AGPL이고, 사용자 5명 이상인 기업은 셀프 호스팅에도 엔터프라이즈 라이선스가 필요하며, 보안 인증과 초안 품질 같은 내용은 개발사 본인의 설명에 의존합니다. PromptQuorum은 앱을 테스트하지 않았습니다. 위험이 낮은 메일함에서 체험을 시작하고, 개인정보 처리방침과 하위 처리자 목록을 읽고, 비서가 실제 메일에 작업하기 전에 규칙을 점검하세요.
+- [Inbox Zero 웹사이트](https://www.getinboxzero.com/ko) — 개발사의 기능, 플랜, FAQ 설명, 2026년 12월 23일에 읽음.
+- [요금 페이지](https://www.getinboxzero.com/ko/pricing) — 플랜, 연간·월 결제 가격, 체험, 환불 조건, 2026년 12월 23일에 읽음.
+- [개인정보 처리방침](https://www.getinboxzero.com/privacy) — 회사 주소, AI 학습 관련 설명, 보관, Google API 사용, 2026년 12월 23일에 읽음.
+- [지원 FAQ](https://www.getinboxzero.com/ko/customer-support) — 체험, 신용카드 요구, 지원 제공업체, 2026년 12월 23일에 읽음.
+- [메일 클라이언트 페이지](https://www.getinboxzero.com/ko/email-client) — 단축키, 분할 받은편지함, 팀 댓글, 초안 범위, 2026년 12월 23일에 읽음.
+- [하위 처리자 목록](https://www.getinboxzero.com/subprocessors) — 호스팅 서비스의 AI 제공업체와 기타 하위 처리자, 2026년 12월 23일에 읽음.
+- [신뢰 센터](https://security.getinboxzero.com) — 개발사가 표시한 SOC 2 Type 2 상태, 2026년 12월 23일에 읽음.
+- [Teams 연동 페이지](https://www.getinboxzero.com/ko/teams-integration) — Microsoft Teams 비서, 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/elie222/inbox-zero) — 저장소와 마지막 푸시(GitHub API), 2026년 12월 23일에 읽음.
+- [README](https://github.com/elie222/inbox-zero#readme) — 기능, 메일 클라이언트, 셀프 호스팅 명령, 2026년 12월 23일에 읽음.
+- [LICENSE](https://github.com/elie222/inbox-zero/blob/HEAD/LICENSE) — AGPL v3와 추가 조건, 2026년 12월 23일에 읽음.
+- [릴리스 desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) — 최신 릴리스 버전과 날짜, 2026년 12월 23일에 읽음.
+- [셀프 호스팅 빠른 시작](https://docs.getinboxzero.com/hosting/quick-start) — Docker와 Node.js 요건, CLI, 2026년 12월 23일에 읽음.
+- [LLM 설정 문서](https://docs.getinboxzero.com/hosting/llm-setup) — Ollama를 포함한 지원 AI 제공업체, 민감 데이터 설정, 2026년 12월 23일에 읽음.
+- [문서 색인](https://docs.getinboxzero.com/llms.txt) — API, CLI, MCP 서버 페이지, 2026년 12월 23일에 읽음.
+- [App Store 등록 페이지](https://apps.apple.com/kr/app/inbox-zero-ai-email-assistant/id6759736561) — iPhone 앱 버전, 업데이트 날짜, 무료 다운로드, 표시된 언어(한국 스토어), 2026년 12월 23일에 읽음.
+- [Google Play 등록 페이지](https://play.google.com/store/apps/details?id=com.getinboxzero.app&hl=ko) — Android 앱과 업데이트 날짜, 2026년 12월 23일에 읽음.

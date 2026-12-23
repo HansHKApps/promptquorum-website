@@ -136201,5 +136201,148 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "deba6ebb-7eec-44aa-a635-6c6d35b807af",
+    "slug": "power-local-llm/inbox-zero-review",
+    "date": "2026-12-23T15:56:13.690Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Inbox Zero Review: AI Email Assistant, Pricing, License",
+        "new": "Inbox Zero Review: AI Email Assistant, GitHub, Pricing"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Inbox Zero sorts Gmail and Outlook mail and drafts replies in your tone, hosted or self-hosted. Pricing, AGPL license terms, privacy and limits.",
+        "new": "Inbox Zero AI email assistant for Gmail and Outlook: GitHub code, hosted pricing, AGPL license terms, self-hosting and data flow. Not tested hands-on."
+      },
+      {
+        "field": "de.title",
+        "old": "Inbox Zero im Test: KI-E-Mail-Assistent für Gmail und Outlook",
+        "new": "Inbox Zero Rezension: KI-E-Mail-Assistent für Gmail und Outlook"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Inbox Zero Rezension: KI-E-Mail-Assistent, Preise, Lizenz",
+        "new": "Inbox Zero Rezension: KI-E-Mail-Assistent, GitHub, Preise"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Inbox Zero sortiert Gmail- und Outlook-Mails und entwirft Antworten in Ihrem Ton, gehostet oder selbst betrieben. Preise, AGPL-Lizenz, Datenschutz.",
+        "new": "Inbox Zero, KI-E-Mail-Assistent für Gmail und Outlook: GitHub-Code, Preise des gehosteten Dienstes, AGPL-Lizenzbedingungen, Self-Hosting und Datenfluss."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Inbox Zero: asistente de correo con IA y precios",
+        "new": "Reseña de Inbox Zero: asistente de correo con IA, GitHub"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Inbox Zero ordena el correo de Gmail y Outlook y redacta respuestas con tu tono, alojado o autoalojado. Precios, licencia AGPL y privacidad.",
+        "new": "Inbox Zero, asistente de correo con IA para Gmail y Outlook: código en GitHub, precios, licencia AGPL, autoalojamiento y flujo de datos. Sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test d\\'Inbox Zero : assistant e-mail IA pour Gmail et Outlook",
+        "new": "Avis sur Inbox Zero : assistant e-mail IA pour Gmail et Outlook"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis Inbox Zero : assistant e-mail IA, tarifs et licence",
+        "new": "Avis Inbox Zero : assistant e-mail IA, GitHub, tarifs"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Inbox Zero trie le courrier Gmail et Outlook et prérédige des réponses dans votre style, hébergé ou auto-hébergé. Tarifs, licence AGPL, confidentialité.",
+        "new": "Inbox Zero, assistant e-mail IA pour Gmail et Outlook : code GitHub, tarifs, licence AGPL, auto-hébergement et flux de données. Non testé en pratique."
+      },
+      {
+        "field": "ja.title",
+        "old": "Inbox Zeroレビュー：GmailとOutlook向けAIメールアシスタント",
+        "new": "Inbox Zeroレビュー:Gmail・Outlook向けAIメール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Inbox Zeroレビュー：AIメール整理、料金、ライセンス",
+        "new": "Inbox Zeroレビュー:AIメール、GitHub、料金"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Inbox ZeroはGmailとOutlookのメールを仕分け、あなたの文体で返信を下書きします。ホスト型とセルフホスト型。料金、AGPLの追加条件、プライバシーを解説。",
+        "new": "Inbox ZeroはGmailとOutlook向けのAIメールアシスタントです。GitHubのコード、ホスト版の料金、AGPLライセンスの条件、セルフホスト、データの流れを解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Inbox Zero: e-mail com IA, preços e licença",
+        "new": "Análise do Inbox Zero: assistente de e-mail com IA, GitHub"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Inbox Zero organiza e-mails do Gmail e do Outlook e redige respostas no seu tom, hospedado ou auto-hospedado. Preços, licença AGPL e privacidade.",
+        "new": "Inbox Zero, assistente de e-mail com IA para Gmail e Outlook: código no GitHub, preços, licença AGPL, auto-hospedagem e fluxo de dados. Não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Inbox Zero 评测：适用于 Gmail 和 Outlook 的 AI 邮件助手",
+        "new": "Inbox Zero点评:Gmail和Outlook的AI邮件助手"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Inbox Zero 评测：AI 邮件助手、价格与许可证",
+        "new": "Inbox Zero点评:AI邮件助手、GitHub、价格"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Inbox Zero 整理 Gmail 和 Outlook 邮件，并按您的语气起草回复，可托管或自建。价格、AGPL 许可证附加条款与隐私要点。",
+        "new": "Inbox Zero 是面向 Gmail 和 Outlook 的 AI 邮件助手:GitHub 代码、托管版价格、AGPL 许可条款、自托管与数据流向。PromptQuorum 未实测。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Inbox Zero: مساعد بريد إلكتروني بالذكاء الاصطناعي لـ Gmail وOutlook",
+        "new": "مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي والأسعار",
+        "new": "مراجعة Inbox Zero: مساعد بريد ذكي وGitHub والأسعار"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يرتّب Inbox Zero بريد Gmail وOutlook ويجهّز ردودًا بنبرتك، مستضافًا أو ذاتي الاستضافة. الأسعار وشروط رخصة AGPL والخصوصية والحدود وما لم نتحقق منه.",
+        "new": "Inbox Zero مساعد بريد بالذكاء الاصطناعي لـ Gmail وOutlook — شيفرة GitHub وأسعار النسخة المستضافة وشروط رخصة AGPL والاستضافة الذاتية وتدفق البيانات."
+      },
+      {
+        "field": "ko.title",
+        "old": "Inbox Zero 리뷰: Gmail·Outlook용 AI 이메일 어시스턴트",
+        "new": "Inbox Zero 리뷰: Gmail·Outlook용 AI 메일 비서"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Inbox Zero 리뷰: AI 메일 정리, 요금, 라이선스",
+        "new": "Inbox Zero 리뷰: AI 메일 비서, GitHub, 요금"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Inbox Zero는 Gmail·Outlook 메일을 분류하고 사용자 말투로 답장 초안을 작성합니다. 호스팅과 자체 호스팅. 요금, AGPL 추가 조건, 개인정보를 정리했습니다.",
+        "new": "Gmail과 Outlook용 AI 메일 비서 Inbox Zero의 GitHub 코드, 호스팅 요금, AGPL 라이선스 조건, 셀프 호스팅, 데이터 흐름을 정리했습니다. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Refresh: GitHub and open-source query coverage in title, meta and FAQ; Rezension/Avis/点评 wording; prices and license re-read 23 Dec 2026",
+    "queries": [
+      "inbox zero github",
+      "inbox zero ai",
+      "inbox zero app",
+      "inbox zero self hosted",
+      "inbox zero open source"
+    ],
+    "baseline": {
+      "position": 12.79,
+      "impressions": 820,
+      "clicks": 2,
+      "ctr": 0.0024390243902439024,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
