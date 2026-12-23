@@ -5,7 +5,7 @@
 //
 // Test subjects only; no real personal data is typed anywhere.
 
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './fixtures'
 
 test.use({ baseURL: process.env.PLAYWRIGHT_BASE_URL ?? 'http://localhost:3438' })
 

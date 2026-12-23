@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './fixtures'
 
 // Desktop tests
 test('Desktop: All 4 stages visible', async ({ page }) => {
