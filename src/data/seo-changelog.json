@@ -138291,5 +138291,103 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "cc4e0e29-289b-48d9-ab09-d4e632550e94",
+    "slug": "balcony-solar/what-is-balcony-solar",
+    "date": "2026-12-23T19:37:00.674Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar plugs a small panel and micro-inverter into a wall outlet to offset home electricity use — no roof, no electrician, no long-term contract required.",
+        "new": "Balcony solar is a small panel and micro-inverter kit that plugs into a household outlet to offset power use — no roof needed. Safety and legal rules vary."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Energía Solar de Balcón: Cómo Funcionan los Paneles Enchufables",
+        "new": "Energía solar de balcón: cómo funcionan los kits"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La energía solar de balcón conecta un pequeño panel y un microinversor a un enchufe de pared para reducir el consumo eléctrico del hogar — sin tejado, sin electricista, sin contrato a largo plazo.",
+        "new": "La energía solar de balcón es un kit enchufable de panel y microinversor, sin tejado. Normas y requisitos de seguridad varían según el país."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia Solar de Varanda: Como Funcionam os Painéis Plugáveis",
+        "new": "Energia solar de varanda: como funcionam os kits plug-in"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda conecta um pequeno painel e um microinversor a uma tomada de parede para reduzir o consumo de eletricidade da casa — sem telhado, sem eletricista, sem contrato de longo prazo.",
+        "new": "A energia solar de varanda é um kit plug-in com painel e microinversor para o circuito da casa, sem telhado. Regras e segurança variam conforme o país."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة توصل لوحًا صغيرًا وعاكسًا دقيقًا (micro-inverter) بمقبس حائط لتقليل استهلاك الكهرباء في المنزل — دون سطح، ودون كهربائي، ودون عقد طويل الأجل.",
+        "new": "الطاقة الشمسية للشرفة مجموعة صغيرة قابلة للتوصيل من لوح وعاكس دقيق بدارة المنزل — دون سطح. تختلف القواعد ومتطلبات السلامة حسب البلد."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー解説:差し込み式ソーラーパネルの仕組み",
+        "new": "バルコニー発電所とは?差し込み式ソーラーの仕組み"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラーは小型パネルとマイクロインバーターを壁のコンセントに差し込み、家庭の電力使用量を削減します——屋根工事も電気工事士も長期契約も不要です。",
+        "new": "バルコニーソーラー(バルコニー発電所)は、小型パネルとマイクロインバーターを家庭の回路に接続するプラグイン式キットで、屋根は不要です。ルールと安全要件は国により異なります。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏详解:插电式太阳能板的工作原理",
+        "new": "阳台光伏详解:插电式太阳能板的原理、规则与安全要点"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏将小型太阳能板和微型逆变器插入墙壁插座,从而降低家庭用电量——无需屋顶施工、无需电工、无需长期合同。",
+        "new": "阳台光伏是由小型光伏板和微型逆变器组成的插电式套件,通过插头接入家庭回路,无需屋顶。本文说明工作原理、安全检查要点,以及各国规则与费用的来源。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Solaire de Balcon Expliqué : Comment Fonctionnent les Panneaux Enfichables",
+        "new": "Panneau solaire balcon : fonctionnement, règles, coûts"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon branche un petit panneau et un micro-onduleur sur une prise murale pour réduire la consommation électrique du foyer — sans toit, sans électricien, sans contrat de longue durée.",
+        "new": "Le solaire de balcon est un kit enfichable (panneau et micro-onduleur) relié au circuit du logement, sans toit. Règles et sécurité varient selon le pays."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "베란다 태양광은 소형 패널과 마이크로인버터를 벽면 콘센트에 꽂아 가정 전력 사용량을 줄여줍니다 — 지붕 공사도, 전기 기사도, 장기 계약도 필요 없습니다.",
+        "new": "베란다 태양광은 소형 패널과 마이크로인버터를 플러그로 가정 회로에 연결하는 플러그인 키트로, 지붕이 필요 없습니다. 규정과 안전 요건은 나라마다 다릅니다."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk erklärt: Wie Steckersolaranlagen funktionieren",
+        "new": "Balkonkraftwerk erklärt: Steckersolar-Sets und Regeln"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ein Balkonkraftwerk verbindet ein kleines Panel und einen Mikrowechselrichter mit der Steckdose, um den Strombezug aus dem Netz zu senken — kein Dach, kein Elektriker, kein Langzeitvertrag nötig.",
+        "new": "Ein Balkonkraftwerk ist ein Steckersolar-Set aus Panel und Mikrowechselrichter für die Steckdose, ohne Dach. Regeln und Sicherheit variieren je nach Land."
+      }
+    ],
+    "reason": "Refresh: removed unsourced no-electrician and zero-export claims, attributed legal/safety/price reads (23 Dec 2026), added safety section and 10 FAQs; meta: FR/JA title query alignment, meta length budgets",
+    "queries": [
+      "balcony solar",
+      "balcony solar panels",
+      "balcony solar power",
+      "what is balcony solar",
+      "how does balcony solar work"
+    ],
+    "baseline": {
+      "position": 28.76,
+      "impressions": 615,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
