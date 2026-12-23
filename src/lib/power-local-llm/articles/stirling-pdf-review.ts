@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF is an open-core PDF toolkit that edits, converts, OCRs, redacts and batch-processes PDFs, as a desktop app, in a browser, on a self-hosted server or through an API.",
       "bullets": [
         "License: MIT with exceptions; eight directories fall under the separate Stirling PDF User License.",
-        "Price: per the maker's pricing page, Free is $0 per month, Team is $1 per user per month on yearly billing and Enterprise is by quote.",
+        "Price: per the maker's pricing page, Free is $0 per month, Team is $1 per user per month, shown with “Yearly billing”, and Enterprise is by quote.",
         "Platforms: Windows, macOS, Linux, browser (Stirling Cloud), Docker, Kubernetes, manual .jar server.",
         "Not tested by PromptQuorum."
       ]
@@ -116,7 +116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF is an open-core PDF toolkit.** GitHub lists release 3.6.2 (18 December 2026), and the latest commit on the main branch dates from 21 December 2026.",
           "It runs as a desktop app on Windows, macOS and Linux, in a browser through the maker's Stirling Cloud, or as a self-hosted server via Docker, Kubernetes or a .jar.",
-          "Per the maker's pricing page, read on 23 December 2026, Free costs $0 per month with 1,000 automation credits, Team costs $1 per user per month on yearly billing with 2,500 credits, and Enterprise is by quote. Tools you run by hand in the editor use no credits, per the same page.",
+          "Per the maker's pricing page, read on 23 December 2026, Free costs $0 per month with 1,000 automation credits, Team costs $1 per user per month, shown with “Yearly billing” (the page's structured data also lists $10 per user per year), with 2,500 credits, and Enterprise is by quote. Tools you run by hand in the editor use no credits, per the same page.",
           "The MIT license has exceptions: eight directories fall under the separate Stirling PDF User License, which, per its own text, permits production use only with a valid User License and allows internal trial, evaluation or minimal use without a paid subscription.",
           "Per the maker's documentation, the desktop app's Local Only mode runs tools on your device. Stirling Cloud sends server tools such as OCR to the maker's servers, and the AI features use Anthropic (Claude) models and Voyage AI embeddings, which receive prompts and text excerpts but not whole files.",
           "PromptQuorum has not tested the app."
@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "How to get Stirling PDF",
         "content": [
           "**You can install Stirling PDF with a native desktop installer, a single Docker command, Helm or a manual .jar, or open it in the browser through Stirling Cloud.** The [download page](https://www.stirling.com/download) and the [desktop install guide](https://docs.stirlingpdf.com/Desktop/Install/) list the options, and the [GitHub v3.6.2 release](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) carries the installer files.",
-          "The README Quick Start for a server is `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, followed by opening http://localhost:8080. The [Docker guide](https://docs.stirlingpdf.com/Server/Install/Docker/) says a setup wizard starts on the first visit."
+          "The README Quick Start for a server is `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, followed by opening http://localhost:8080. The [Docker guide](https://docs.stirlingpdf.com/Server/Install/Docker/) says opening that address starts the setup wizard."
         ],
         "columns": [
           "Platform",
@@ -197,7 +197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Linux",
-            "What the docs say": "64-bit x86_64 (desktop packages)"
+            "What the docs say": "x86_64 packages in the GitHub release"
           },
           {
             "Item": "Docker memory",
@@ -292,11 +292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Alternative": "Adobe Acrobat",
-            "What the sources say": "Commercial PDF editor that reviewers say Stirling PDF replaces; Pocket-lint writes that Acrobat “still has an edge” for people who edit PDF content often."
+            "What the sources say": "Commercial PDF editor that a Pocket-lint reviewer wrote of replacing with Stirling PDF; Pocket-lint also writes that Acrobat “still has an edge” for people who edit PDF content often."
           },
           {
             "Alternative": "PDFsam Basic",
-            "What the sources say": "Desktop tool for Windows, macOS and Linux. Its [product page](https://pdfsam.org/pdfsam-basic/) lists six tools, says everything runs locally and names the AGPL license; the page does not mention OCR."
+            "What the sources say": "Desktop tool for Windows, macOS and Linux. Its [product page](https://pdfsam.org/pdfsam-basic/) lists six tools, says everything runs locally and names the AGPL license; the page read on 23 December 2026 does not mention OCR."
           }
         ],
         "itemHeadings": true
@@ -307,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Is Stirling PDF free?",
-            "a": "Per the maker's [pricing page](https://www.stirling.com/pricing), read on 23 December 2026, yes for individuals: the Free plan costs $0 per month and includes 1,000 automation credits, for 1 user on Stirling Cloud or up to 5 users on your own server. Team costs $1 per user per month on yearly billing, and Enterprise is by quote. Tools you run by hand in the editor use no credits; automations, pipelines, AI, the API and MCP do. The project is open-core and the MIT license has exceptions."
+            "a": "Per the maker's [pricing page](https://www.stirling.com/pricing), read on 23 December 2026, the Free plan costs $0 per month and includes 1,000 automation credits, for 1 user on Stirling Cloud or up to 5 users on your own server. Whether Free covers production use depends on the Stirling PDF User License terms (see the license answer below). Team costs $1 per user per month, shown with “Yearly billing” (the page's structured data also lists $10 per user per year), and Enterprise is by quote. Tools you run by hand in the editor use no credits; automations, pipelines, AI, the API and MCP do. The project is open-core and the MIT license has exceptions."
           },
           {
             "q": "Is it really open source?",
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "How do I install it quickly?",
-            "a": "Run the Docker command from the README, then open http://localhost:8080; the Docker guide says a setup wizard starts on first launch. For the desktop app, the download page offers Windows and macOS installers and a Linux install guide, and the GitHub v3.6.2 release also ships .msi, setup .exe, .dmg, .deb, .rpm and .AppImage files. The desktop install guide lists winget and Homebrew packages."
+            "a": "Run the Docker command from the README, then open http://localhost:8080; the Docker guide says opening that address starts the setup wizard. For the desktop app, the download page offers Windows and macOS installers and a Linux install guide, and the GitHub v3.6.2 release also ships .msi, setup .exe, .dmg, .deb, .rpm and .AppImage files. The desktop install guide lists winget and Homebrew packages."
           },
           {
             "q": "Do my files leave my machine?",
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which platforms are supported?",
-            "a": "Windows 10 or 11, macOS 12 or later and Linux (x86_64) desktop apps, plus Docker, Kubernetes (Helm) and a manual .jar server setup. The browser UI is served by the self-hosted server, and Stirling Cloud runs in the browser."
+            "a": "Windows 10 or 11, macOS 12 or later and Linux desktop apps (x86_64 packages in the GitHub release), plus Docker, Kubernetes (Helm) and a manual .jar server setup. The browser UI is served by the self-hosted server, and Stirling Cloud runs in the browser."
           },
           {
             "q": "Does Stirling PDF work offline?",
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which OCR languages come with the Docker image?",
-            "a": "Per the OCR languages guide, the standard Docker images include English, German, French, Portuguese and Simplified Chinese, and the ultra-lite image has no OCR. Other languages need a Tesseract language pack, either downloaded in the app settings or mounted as a volume at /usr/share/tessdata, for example jpn.traineddata for Japanese or kor.traineddata for Korean from the tesseract-ocr/tessdata repository."
+            "a": "Per the OCR languages guide, the standard Docker images include English, German, French, Portuguese and Simplified Chinese, and the ultra-lite image has no OCR and, per the Docker guide, no CJK fonts for Office conversions. Other languages need a Tesseract language pack, either downloaded in the app settings or mounted as a volume at /usr/share/tessdata, for example jpn.traineddata for Japanese or kor.traineddata for Korean from the tesseract-ocr/tessdata repository."
           },
           {
             "q": "In which languages is the interface available?",
@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "**Stirling PDF looks like a well-maintained option for local, browser or self-hosted PDF work, with open questions about licensing and the cloud-based AI features.** It has many installer formats, an API and active development (release 3.6.2 on 18 December 2026, latest commit on the main branch on 21 December 2026).",
+          "**Judging by release and commit dates, Stirling PDF looks like a well-maintained option for local, browser or self-hosted PDF work, with open questions about licensing and the cloud-based AI features.** It has many installer formats, an API and active development (release 3.6.2 on 18 December 2026, latest commit on the main branch on 21 December 2026).",
           "Before relying on it, read the LICENSE, check the pricing page for current terms, decide which connection mode you will use and check how the AI features handle data. PromptQuorum has not tested the app, so this verdict rests on the maker's statements and public sources."
         ]
       },
@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-06-23",
     "theme": "RAG & Document Chat",
     "title": "Stirling PDF im Überblick: Open-Core-PDF-Toolkit für Desktop und Self-Hosting",
-    "seoTitle": "Stirling PDF auf Deutsch: Überblick, Preise, Datenschutz",
+    "seoTitle": "Stirling PDF Überblick: Preise, Datenschutz, Installation",
     "intro": "Stirling PDF ist ein PDF-Toolkit, das als Desktop-App, im Browser über die Cloud des Herstellers, auf einem selbst gehosteten Server oder als API läuft. Dieser Überblick fasst zusammen, was der Hersteller und öffentliche Quellen sagen. PromptQuorum hat die App nicht getestet.",
     "metaDescription": "Überblick über Stirling PDF (StirlingPDF), den Open-Core-PDF-Editor für Desktop, Browser oder Server: Tarife, Lizenzgrenzen, Installation, Datenschutz.",
     "audience": "Privatpersonen, die einen lokalen PDF-Editor suchen, sowie IT- und Entwicklerteams, die selbst gehostete PDF-Automatisierung und API-Verarbeitung benötigen.",
@@ -423,7 +423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF ist ein Open-Core-PDF-Toolkit, das PDFs bearbeitet, konvertiert, per OCR erkennt, schwärzt und stapelweise verarbeitet, als Desktop-App, im Browser, auf einem selbst gehosteten Server oder über eine API.",
       "bullets": [
         "Lizenz: MIT mit Ausnahmen; acht Verzeichnisse fallen unter die separate Stirling PDF User License.",
-        "Preis: Laut Preisseite des Herstellers kostet Free 0 $ pro Monat, Team 1 $ pro Nutzer und Monat bei jährlicher Abrechnung, Enterprise gibt es auf Anfrage.",
+        "Preis: Laut Preisseite des Herstellers kostet Free 0 $ pro Monat, Team 1 $ pro Nutzer und Monat, angezeigt mit „Yearly billing“, Enterprise gibt es auf Anfrage.",
         "Plattformen: Windows, macOS, Linux, Browser (Stirling Cloud), Docker, Kubernetes, manueller .jar-Server.",
         "Nicht von PromptQuorum getestet."
       ]
@@ -500,7 +500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF ist ein Open-Core-PDF-Toolkit.** GitHub listet Release 3.6.2 (18. Dezember 2026); der jüngste Commit im Hauptzweig stammt vom 21. Dezember 2026.",
           "Es läuft als Desktop-App unter Windows, macOS und Linux, im Browser über die Stirling Cloud des Herstellers oder als selbst gehosteter Server per Docker, Kubernetes oder .jar.",
-          "Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026, kostet Free 0 $ pro Monat mit 1.000 Automatisierungs-Credits, Team 1 $ pro Nutzer und Monat bei jährlicher Abrechnung mit 2.500 Credits, Enterprise gibt es auf Anfrage. Werkzeuge, die Sie von Hand im Editor ausführen, verbrauchen laut derselben Seite keine Credits.",
+          "Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026, kostet Free 0 $ pro Monat mit 1.000 Automatisierungs-Credits, Team 1 $ pro Nutzer und Monat, angezeigt mit „Yearly billing“ (die strukturierten Daten der Seite nennen außerdem 10 $ pro Nutzer und Jahr), mit 2.500 Credits, Enterprise gibt es auf Anfrage. Werkzeuge, die Sie von Hand im Editor ausführen, verbrauchen laut derselben Seite keine Credits.",
           "Die MIT-Lizenz hat Ausnahmen: Acht Verzeichnisse fallen unter die separate Stirling PDF User License. Diese erlaubt laut ihrem eigenen Text den Produktivbetrieb nur mit einer gültigen User License und gestattet interne Tests, Evaluierung oder minimale Nutzung ohne kostenpflichtiges Abonnement.",
           "Laut Dokumentation des Herstellers führt der Local-Only-Modus der Desktop-App Werkzeuge auf Ihrem Gerät aus. Die Stirling Cloud sendet Server-Werkzeuge wie OCR an die Server des Herstellers, und die KI-Funktionen nutzen Modelle von Anthropic (Claude) und Voyage-AI-Embeddings, die Prompts und Textauszüge erhalten, aber keine vollständigen Dateien.",
           "PromptQuorum hat die App nicht getestet."
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "So erhalten Sie Stirling PDF",
         "content": [
           "**Sie können Stirling PDF mit einem nativen Desktop-Installer, einem einzelnen Docker-Befehl, Helm oder einer manuellen .jar installieren oder es über die Stirling Cloud im Browser öffnen.** Die [Download-Seite](https://www.stirling.com/download) und die [Installationsanleitung für die Desktop-App](https://docs.stirlingpdf.com/Desktop/Install/) nennen die Optionen, und das [GitHub-Release v3.6.2](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) enthält die Installationsdateien.",
-          "Der Schnellstart der README für einen Server lautet `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, danach rufen Sie http://localhost:8080 auf. Laut [Docker-Anleitung](https://docs.stirlingpdf.com/Server/Install/Docker/) startet beim ersten Aufruf ein Einrichtungsassistent."
+          "Der Schnellstart der README für einen Server lautet `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, danach rufen Sie http://localhost:8080 auf. Laut [Docker-Anleitung](https://docs.stirlingpdf.com/Server/Install/Docker/) startet der Einrichtungsassistent, wenn Sie diese Adresse öffnen."
         ],
         "columns": [
           "Plattform",
@@ -581,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Linux",
-            "Aussage der Dokumentation": "64-Bit-x86_64 (Desktop-Pakete)"
+            "Aussage der Dokumentation": "x86_64-Pakete im GitHub-Release"
           },
           {
             "Punkt": "Docker-Arbeitsspeicher",
@@ -676,11 +676,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Alternative": "Adobe Acrobat",
-            "Aussage der Quellen": "Kommerzieller PDF-Editor, den laut Rezensenten Stirling PDF ersetzt; Pocket-lint schreibt, Acrobat habe für Personen, die PDF-Inhalte häufig bearbeiten, „still has an edge“."
+            "Aussage der Quellen": "Kommerzieller PDF-Editor, den ein Pocket-lint-Rezensent nach eigener Aussage durch Stirling PDF ersetzt hat; Pocket-lint schreibt außerdem, Acrobat habe für Personen, die PDF-Inhalte häufig bearbeiten, „still has an edge“."
           },
           {
             "Alternative": "PDFsam Basic",
-            "Aussage der Quellen": "Desktop-Werkzeug für Windows, macOS und Linux. Die [Produktseite](https://pdfsam.org/pdfsam-basic/) nennt sechs Werkzeuge, sagt, alles laufe lokal, und nennt die AGPL-Lizenz; OCR erwähnt die Seite nicht."
+            "Aussage der Quellen": "Desktop-Werkzeug für Windows, macOS und Linux. Die [Produktseite](https://pdfsam.org/pdfsam-basic/) nennt sechs Werkzeuge, sagt, alles laufe lokal, und nennt die AGPL-Lizenz; OCR erwähnt die am 23. Dezember 2026 gelesene Seite nicht."
           }
         ],
         "itemHeadings": true
@@ -691,7 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Ist Stirling PDF kostenlos?",
-            "a": "Laut [Preisseite](https://www.stirling.com/pricing) des Herstellers, gelesen am 23. Dezember 2026, ja für Einzelpersonen: Der Free-Tarif kostet 0 $ pro Monat und enthält 1.000 Automatisierungs-Credits, für 1 Nutzer in der Stirling Cloud oder bis zu 5 Nutzer auf Ihrem eigenen Server. Team kostet 1 $ pro Nutzer und Monat bei jährlicher Abrechnung, Enterprise gibt es auf Anfrage. Werkzeuge, die Sie von Hand im Editor ausführen, verbrauchen keine Credits; Automatisierungen, Pipelines, KI, API und MCP schon. Das Projekt ist Open Core, und die MIT-Lizenz hat Ausnahmen."
+            "a": "Laut [Preisseite](https://www.stirling.com/pricing) des Herstellers, gelesen am 23. Dezember 2026, kostet der Free-Tarif 0 $ pro Monat und enthält 1.000 Automatisierungs-Credits, für 1 Nutzer in der Stirling Cloud oder bis zu 5 Nutzer auf Ihrem eigenen Server. Ob Free den Produktivbetrieb abdeckt, hängt von den Bedingungen der Stirling PDF User License ab (siehe die Lizenzantwort unten). Team kostet 1 $ pro Nutzer und Monat, angezeigt mit „Yearly billing“ (die strukturierten Daten der Seite nennen außerdem 10 $ pro Nutzer und Jahr), Enterprise gibt es auf Anfrage. Werkzeuge, die Sie von Hand im Editor ausführen, verbrauchen keine Credits; Automatisierungen, Pipelines, KI, API und MCP schon. Das Projekt ist Open Core, und die MIT-Lizenz hat Ausnahmen."
           },
           {
             "q": "Ist es wirklich Open Source?",
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Wie installiere ich es schnell?",
-            "a": "Führen Sie den Docker-Befehl aus der README aus und öffnen Sie dann http://localhost:8080; laut Docker-Anleitung startet beim ersten Start ein Einrichtungsassistent. Für die Desktop-App bietet die Download-Seite Installer für Windows und macOS sowie eine Linux-Anleitung, und das GitHub-Release v3.6.2 enthält außerdem .msi-, Setup-.exe-, .dmg-, .deb-, .rpm- und .AppImage-Dateien. Die Installationsanleitung der Desktop-App nennt winget- und Homebrew-Pakete."
+            "a": "Führen Sie den Docker-Befehl aus der README aus und öffnen Sie dann http://localhost:8080; laut Docker-Anleitung startet der Einrichtungsassistent, wenn Sie diese Adresse öffnen. Für die Desktop-App bietet die Download-Seite Installer für Windows und macOS sowie eine Linux-Anleitung, und das GitHub-Release v3.6.2 enthält außerdem .msi-, Setup-.exe-, .dmg-, .deb-, .rpm- und .AppImage-Dateien. Die Installationsanleitung der Desktop-App nennt winget- und Homebrew-Pakete."
           },
           {
             "q": "Verlassen meine Dateien meinen Rechner?",
@@ -707,7 +707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Plattformen werden unterstützt?",
-            "a": "Desktop-Apps für Windows 10 oder 11, macOS 12 oder neuer und Linux (x86_64) sowie Docker, Kubernetes (Helm) und eine manuelle .jar-Server-Einrichtung. Die Browser-Oberfläche liefert der selbst gehostete Server, und die Stirling Cloud läuft im Browser."
+            "a": "Desktop-Apps für Windows 10 oder 11, macOS 12 oder neuer und Linux (x86_64-Pakete im GitHub-Release) sowie Docker, Kubernetes (Helm) und eine manuelle .jar-Server-Einrichtung. Die Browser-Oberfläche liefert der selbst gehostete Server, und die Stirling Cloud läuft im Browser."
           },
           {
             "q": "Funktioniert Stirling PDF offline?",
@@ -719,11 +719,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche OCR-Sprachen bringt das Docker-Image mit?",
-            "a": "Laut Anleitung zu den OCR-Sprachen enthalten die Standard-Docker-Images Englisch, Deutsch, Französisch, Portugiesisch und vereinfachtes Chinesisch, das ultra-lite-Image hat kein OCR. Andere Sprachen brauchen ein Tesseract-Sprachpaket, entweder in den App-Einstellungen heruntergeladen oder als Volume unter /usr/share/tessdata eingebunden, zum Beispiel jpn.traineddata für Japanisch oder kor.traineddata für Koreanisch aus dem Repository tesseract-ocr/tessdata."
+            "a": "Laut Anleitung zu den OCR-Sprachen enthalten die Standard-Docker-Images Englisch, Deutsch, Französisch, Portugiesisch und vereinfachtes Chinesisch, das ultra-lite-Image hat kein OCR und laut Docker-Anleitung auch keine CJK-Schriften für Office-Konvertierungen. Andere Sprachen brauchen ein Tesseract-Sprachpaket, entweder in den App-Einstellungen heruntergeladen oder als Volume unter /usr/share/tessdata eingebunden, zum Beispiel jpn.traineddata für Japanisch oder kor.traineddata für Koreanisch aus dem Repository tesseract-ocr/tessdata."
           },
           {
-            "q": "Gibt es Stirling PDF auf Deutsch?",
-            "a": "Die README nennt mehr als 40 Sprachen. Das GitHub-Repository enthält 43 Sprachordner, darunter de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN und ar-AR (gelesen am 23. Dezember 2026); die Oberfläche gibt es danach also auch auf Deutsch. PromptQuorum hat nicht geprüft, wie vollständig die einzelnen Übersetzungen sind."
+            "q": "Hat Stirling PDF eine deutsche Oberfläche?",
+            "a": "Die README nennt mehr als 40 Sprachen. Das GitHub-Repository enthält 43 Sprachordner, darunter de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN und ar-AR (gelesen am 23. Dezember 2026). Ein Sprachordner de-DE ist vorhanden; ob die Oberfläche vollständig auf Deutsch läuft, hat PromptQuorum nicht geprüft."
           },
           {
             "q": "Ist Stirling PDF sicher in der Anwendung?",
@@ -735,7 +735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "**Stirling PDF wirkt wie eine gut gepflegte Option für lokale, browserbasierte oder selbst gehostete PDF-Arbeit, mit offenen Fragen zur Lizenzierung und zu den cloudbasierten KI-Funktionen.** Es bietet viele Installationsformate, eine API und aktive Entwicklung (Release 3.6.2 am 18. Dezember 2026, jüngster Commit im Hauptzweig am 21. Dezember 2026).",
+          "**Nach den Release- und Commit-Daten wirkt Stirling PDF wie eine gut gepflegte Option für lokale, browserbasierte oder selbst gehostete PDF-Arbeit, mit offenen Fragen zur Lizenzierung und zu den cloudbasierten KI-Funktionen.** Es bietet viele Installationsformate, eine API und aktive Entwicklung (Release 3.6.2 am 18. Dezember 2026, jüngster Commit im Hauptzweig am 21. Dezember 2026).",
           "Bevor Sie sich darauf verlassen, lesen Sie die LICENSE, sehen Sie auf der Preisseite die aktuellen Bedingungen ein, entscheiden Sie, welche Betriebsart Sie nutzen, und prüfen Sie, wie die KI-Funktionen mit Daten umgehen. PromptQuorum hat die App nicht getestet; dieses Fazit beruht daher auf Aussagen des Herstellers und öffentlichen Quellen."
         ]
       },
@@ -808,7 +808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF est une boîte à outils PDF open-core qui modifie, convertit, passe à l'OCR, caviarde et traite par lots des PDF, comme application de bureau, dans un navigateur, sur un serveur auto-hébergé ou via une API.",
       "bullets": [
         "Licence : MIT avec exceptions ; huit répertoires relèvent de la Stirling PDF User License distincte.",
-        "Prix : selon la page tarifaire de l'éditeur, Free coûte 0 $ par mois, Team 1 $ par utilisateur et par mois avec facturation annuelle, Enterprise sur devis.",
+        "Prix : selon la page tarifaire de l'éditeur, Free coûte 0 $ par mois, Team 1 $ par utilisateur et par mois, affiché avec « Yearly billing », Enterprise sur devis.",
         "Plateformes : Windows, macOS, Linux, navigateur (Stirling Cloud), Docker, Kubernetes, serveur .jar manuel.",
         "Non testé par PromptQuorum."
       ]
@@ -885,7 +885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF est une boîte à outils PDF open-core.** GitHub indique la version 3.6.2 (18 décembre 2026), et le dernier commit sur la branche principale date du 21 décembre 2026.",
           "Elle fonctionne comme application de bureau sous Windows, macOS et Linux, dans un navigateur via Stirling Cloud, le cloud de l'éditeur, ou comme serveur auto-hébergé via Docker, Kubernetes ou un fichier .jar.",
-          "Selon la page tarifaire de l'éditeur, lue le 23 décembre 2026, Free coûte 0 $ par mois avec 1 000 crédits d'automatisation, Team coûte 1 $ par utilisateur et par mois avec facturation annuelle et 2 500 crédits, et Enterprise est sur devis. Les outils lancés à la main dans l'éditeur n'utilisent aucun crédit, selon la même page.",
+          "Selon la page tarifaire de l'éditeur, lue le 23 décembre 2026, Free coûte 0 $ par mois avec 1 000 crédits d'automatisation, Team coûte 1 $ par utilisateur et par mois, affiché avec « Yearly billing » (les données structurées de la page indiquent aussi 10 $ par utilisateur et par an), avec 2 500 crédits, et Enterprise est sur devis. Les outils lancés à la main dans l'éditeur n'utilisent aucun crédit, selon la même page.",
           "La licence MIT comporte des exceptions : huit répertoires relèvent de la Stirling PDF User License distincte, qui, d'après son propre texte, n'autorise l'usage en production qu'avec une User License valide et permet l'essai interne, l'évaluation ou un usage minimal sans abonnement payant.",
           "Selon la documentation de l'éditeur, le mode Local Only de l'application de bureau exécute les outils sur votre appareil. Stirling Cloud envoie les outils serveur, comme l'OCR, aux serveurs de l'éditeur, et les fonctions d'IA utilisent des modèles d'Anthropic (Claude) et des embeddings de Voyage AI, qui reçoivent des prompts et des extraits de texte, mais pas des fichiers entiers.",
           "PromptQuorum n'a pas testé l'application."
@@ -907,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Comment obtenir Stirling PDF",
         "content": [
           "**Vous pouvez installer Stirling PDF avec un installateur de bureau natif, une seule commande Docker, Helm ou un .jar manuel, ou l'ouvrir dans le navigateur via Stirling Cloud.** La [page de téléchargement](https://www.stirling.com/download) et le [guide d'installation du bureau](https://docs.stirlingpdf.com/Desktop/Install/) listent les options, et la [version GitHub v3.6.2](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) contient les fichiers d'installation.",
-          "Le démarrage rapide du README pour un serveur est `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, suivi de l'ouverture de http://localhost:8080. Selon le [guide Docker](https://docs.stirlingpdf.com/Server/Install/Docker/), un assistant de configuration démarre à la première visite."
+          "Le démarrage rapide du README pour un serveur est `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, suivi de l'ouverture de http://localhost:8080. Selon le [guide Docker](https://docs.stirlingpdf.com/Server/Install/Docker/), l'ouverture de cette adresse lance l'assistant de configuration."
         ],
         "columns": [
           "Plateforme",
@@ -953,40 +953,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "columns": [
           "Élément",
-          "Ce que dit la documentation"
+          "Selon la documentation"
         ],
         "rows": [
           {
             "Élément": "Windows",
-            "Ce que dit la documentation": "Windows 10 ou 11 (application de bureau)"
+            "Selon la documentation": "Windows 10 ou 11 (application de bureau)"
           },
           {
             "Élément": "macOS",
-            "Ce que dit la documentation": "macOS 12 Monterey ou ultérieur, Apple silicon ou Intel"
+            "Selon la documentation": "macOS 12 Monterey ou ultérieur, Apple silicon ou Intel"
           },
           {
             "Élément": "Linux",
-            "Ce que dit la documentation": "x86_64 64 bits (paquets de bureau)"
+            "Selon la documentation": "Paquets x86_64 dans la version GitHub"
           },
           {
             "Élément": "Mémoire Docker",
-            "Ce que dit la documentation": "Suggérée : 2 Go ultra-lite, 4 Go latest, 6 Go latest-fat"
+            "Selon la documentation": "Suggérée : 2 Go ultra-lite, 4 Go latest, 6 Go latest-fat"
           },
           {
             "Élément": "Architectures Docker",
-            "Ce que dit la documentation": "amd64 et arm64"
+            "Selon la documentation": "amd64 et arm64"
           },
           {
             "Élément": "Java (serveur .jar)",
-            "Ce que dit la documentation": "Java 25"
+            "Selon la documentation": "Java 25"
           },
           {
             "Élément": "GPU",
-            "Ce que dit la documentation": "Non indiqué"
+            "Selon la documentation": "Non indiqué"
           },
           {
             "Élément": "Disque",
-            "Ce que dit la documentation": "Non indiqué"
+            "Selon la documentation": "Non indiqué"
           }
         ],
         "note": "Selon le guide Docker, l'image ultra-lite n'a pas d'OCR et l'image latest-fat ajoute un moteur d'IA qui reste désactivé tant qu'on ne l'active pas. Contabo, un hébergeur qui vend des VPS, décrit le backend comme un processus Java persistant qui occupe de la mémoire même au repos. Consultez la documentation de l'éditeur avant un déploiement sur du petit matériel."
@@ -1061,11 +1061,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Alternative": "Adobe Acrobat",
-            "Ce que disent les sources": "Éditeur PDF commercial que, selon des testeurs, Stirling PDF remplace ; Pocket-lint écrit qu'Acrobat « still has an edge » pour ceux qui modifient souvent le contenu des PDF."
+            "Ce que disent les sources": "Éditeur PDF commercial qu'un testeur de Pocket-lint écrit avoir remplacé par Stirling PDF ; Pocket-lint écrit aussi qu'Acrobat « still has an edge » pour ceux qui modifient souvent le contenu des PDF."
           },
           {
             "Alternative": "PDFsam Basic",
-            "Ce que disent les sources": "Outil de bureau pour Windows, macOS et Linux. Sa [page produit](https://pdfsam.org/pdfsam-basic/) liste six outils, indique que tout s'exécute en local et cite la licence AGPL ; la page ne mentionne pas l'OCR."
+            "Ce que disent les sources": "Outil de bureau pour Windows, macOS et Linux. Sa [page produit](https://pdfsam.org/pdfsam-basic/) liste six outils, indique que tout s'exécute en local et cite la licence AGPL ; la page lue le 23 décembre 2026 ne mentionne pas l'OCR."
           }
         ],
         "itemHeadings": true
@@ -1076,7 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Stirling PDF est-il gratuit ?",
-            "a": "Selon la [page tarifaire](https://www.stirling.com/pricing) de l'éditeur, lue le 23 décembre 2026, oui pour les particuliers : l'offre Free coûte 0 $ par mois et inclut 1 000 crédits d'automatisation, pour 1 utilisateur sur Stirling Cloud ou jusqu'à 5 utilisateurs sur votre propre serveur. Team coûte 1 $ par utilisateur et par mois avec facturation annuelle, et Enterprise est sur devis. Les outils lancés à la main dans l'éditeur n'utilisent aucun crédit ; les automatisations, les pipelines, l'IA, l'API et MCP en utilisent. Le projet est open-core et la licence MIT comporte des exceptions."
+            "a": "Selon la [page tarifaire](https://www.stirling.com/pricing) de l'éditeur, lue le 23 décembre 2026, l'offre Free coûte 0 $ par mois et inclut 1 000 crédits d'automatisation, pour 1 utilisateur sur Stirling Cloud ou jusqu'à 5 utilisateurs sur votre propre serveur. Savoir si Free couvre l'usage en production dépend des termes de la Stirling PDF User License (voir la réponse sur la licence ci-dessous). Team coûte 1 $ par utilisateur et par mois, affiché avec « Yearly billing » (les données structurées de la page indiquent aussi 10 $ par utilisateur et par an), et Enterprise est sur devis. Les outils lancés à la main dans l'éditeur n'utilisent aucun crédit ; les automatisations, les pipelines, l'IA, l'API et MCP en utilisent. Le projet est open-core et la licence MIT comporte des exceptions."
           },
           {
             "q": "Est-il vraiment open source ?",
@@ -1084,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Comment l'installer rapidement ?",
-            "a": "Lancez la commande Docker du README, puis ouvrez http://localhost:8080 ; selon le guide Docker, un assistant de configuration démarre au premier lancement. Pour l'application de bureau, la page de téléchargement propose des installateurs Windows et macOS et un guide d'installation Linux, et la version GitHub v3.6.2 fournit aussi des fichiers .msi, .exe, .dmg, .deb, .rpm et .AppImage. Le guide d'installation du bureau cite des paquets winget et Homebrew."
+            "a": "Lancez la commande Docker du README, puis ouvrez http://localhost:8080 ; selon le guide Docker, l'ouverture de cette adresse lance l'assistant de configuration. Pour l'application de bureau, la page de téléchargement propose des installateurs Windows et macOS et un guide d'installation Linux, et la version GitHub v3.6.2 fournit aussi des fichiers .msi, .exe, .dmg, .deb, .rpm et .AppImage. Le guide d'installation du bureau cite des paquets winget et Homebrew."
           },
           {
             "q": "Mes fichiers quittent-ils mon ordinateur ?",
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles plateformes sont prises en charge ?",
-            "a": "Applications de bureau pour Windows 10 ou 11, macOS 12 ou ultérieur et Linux (x86_64), ainsi que Docker, Kubernetes (Helm) et une installation manuelle de serveur .jar. L'interface web est servie par le serveur auto-hébergé, et Stirling Cloud fonctionne dans le navigateur."
+            "a": "Applications de bureau pour Windows 10 ou 11, macOS 12 ou ultérieur et Linux (paquets x86_64 dans la version GitHub), ainsi que Docker, Kubernetes (Helm) et une installation manuelle de serveur .jar. L'interface web est servie par le serveur auto-hébergé, et Stirling Cloud fonctionne dans le navigateur."
           },
           {
             "q": "Stirling PDF fonctionne-t-il hors ligne ?",
@@ -1104,11 +1104,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues d'OCR sont fournies avec l'image Docker ?",
-            "a": "Selon le guide des langues d'OCR, les images Docker standard incluent l'anglais, l'allemand, le français, le portugais et le chinois simplifié, et l'image ultra-lite n'a pas d'OCR. Les autres langues demandent un pack de langue Tesseract, téléchargé dans les paramètres de l'application ou monté comme volume dans /usr/share/tessdata, par exemple jpn.traineddata pour le japonais ou kor.traineddata pour le coréen, depuis le dépôt tesseract-ocr/tessdata."
+            "a": "Selon le guide des langues d'OCR, les images Docker standard incluent l'anglais, l'allemand, le français, le portugais et le chinois simplifié, et l'image ultra-lite n'a pas d'OCR ni, selon le guide Docker, de polices CJK pour les conversions Office. Les autres langues demandent un pack de langue Tesseract, téléchargé dans les paramètres de l'application ou monté comme volume dans /usr/share/tessdata, par exemple jpn.traineddata pour le japonais ou kor.traineddata pour le coréen, depuis le dépôt tesseract-ocr/tessdata."
           },
           {
             "q": "Dans quelles langues l'interface est-elle disponible ?",
-            "a": "Le README annonce plus de 40 langues. Le dépôt GitHub contient 43 dossiers de langue, dont de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN et ar-AR (lu le 23 décembre 2026) ; l'interface existe donc aussi en français. PromptQuorum n'a pas vérifié le degré d'achèvement de chaque traduction."
+            "a": "Le README annonce plus de 40 langues. Le dépôt GitHub contient 43 dossiers de langue, dont de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN et ar-AR (lu le 23 décembre 2026). Un dossier de langue fr-FR est présent ; PromptQuorum n'a pas vérifié si l'interface est entièrement disponible en français."
           },
           {
             "q": "Stirling PDF est-il sûr à utiliser ?",
@@ -1120,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "**Stirling PDF semble une option bien entretenue pour un travail PDF local, dans le navigateur ou auto-hébergé, avec des questions ouvertes sur la licence et sur les fonctions d'IA dans le cloud.** Elle offre de nombreux formats d'installation, une API et un développement actif (version 3.6.2 le 18 décembre 2026, dernier commit sur la branche principale le 21 décembre 2026).",
+          "**D'après les dates de version et de commit, Stirling PDF semble une option bien entretenue pour un travail PDF local, dans le navigateur ou auto-hébergé, avec des questions ouvertes sur la licence et sur les fonctions d'IA dans le cloud.** Elle offre de nombreux formats d'installation, une API et un développement actif (version 3.6.2 le 18 décembre 2026, dernier commit sur la branche principale le 21 décembre 2026).",
           "Avant de vous y fier, lisez le LICENSE, consultez la page tarifaire pour les conditions en vigueur, choisissez le mode de connexion que vous utiliserez et vérifiez comment les fonctions d'IA traitent les données. PromptQuorum n'a pas testé l'application, ce verdict repose donc sur les déclarations de l'éditeur et sur des sources publiques."
         ]
       },
@@ -1193,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDFは、PDFの編集、変換、OCR、墨消し、一括処理ができるオープンコアのPDFツールキットで、デスクトップアプリ、ブラウザ、セルフホストサーバー、APIとして使えます。",
       "bullets": [
         "ライセンス：例外付きのMIT。8つのディレクトリは別のStirling PDF User Licenseの対象です。",
-        "価格：開発元の料金ページによると、Freeは月額0ドル、Teamは年払いで1ユーザーあたり月額1ドル、Enterpriseは見積もりです。",
+        "価格：開発元の料金ページによると、Freeは月額0ドル、Teamは1ユーザーあたり月額1ドルで「Yearly billing」と併記され、Enterpriseは見積もりです。",
         "プラットフォーム：Windows、macOS、Linux、ブラウザ（Stirling Cloud）、Docker、Kubernetes、手動の.jarサーバー。",
         "PromptQuorumによるテストは行っていません。"
       ]
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDFはオープンコアのPDFツールキットです。**GitHubの最新リリースは3.6.2（2026年12月18日）で、メインブランチの最新コミットは2026年12月21日です。",
           "Windows、macOS、Linuxのデスクトップアプリとして、開発元のStirling Cloud経由のブラウザで、またはDocker、Kubernetes、.jarによるセルフホストサーバーとして動作します。",
-          "2026年12月23日に読み取った開発元の料金ページによると、Freeは月額0ドルで自動化クレジット1,000、Teamは年払いで1ユーザーあたり月額1ドルでクレジット2,500、Enterpriseは見積もりです。同ページによると、エディタで手動実行するツールにはクレジットを使いません。",
+          "2026年12月23日に読み取った開発元の料金ページによると、Freeは月額0ドルで自動化クレジット1,000、Teamは1ユーザーあたり月額1ドルで「Yearly billing」と併記され（同ページの構造化データには1ユーザーあたり年額10ドルも記載）、クレジット2,500、Enterpriseは見積もりです。同ページによると、エディタで手動実行するツールにはクレジットを使いません。",
           "MITライセンスには例外があります。8つのディレクトリは別のStirling PDF User Licenseの対象で、その本文によれば、本番利用には有効なUser Licenseが必要ですが、社内での試用、評価、最小限の利用は有料サブスクリプションなしで認められています。",
           "開発元のドキュメントによると、デスクトップアプリのLocal Onlyモードではツールがお使いの端末上で動きます。Stirling CloudはOCRなどのサーバーツールを開発元のサーバーに送信し、AI機能はAnthropic（Claude）のモデルとVoyage AIの埋め込みを使います。これらはプロンプトとテキストの抜粋を受け取りますが、ファイル全体は受け取りません。",
           "PromptQuorumはこのアプリをテストしていません。"
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Stirling PDFの入手方法",
         "content": [
           "**Stirling PDFは、ネイティブのデスクトップインストーラー、Dockerコマンド1行、Helm、手動の.jarでインストールするか、Stirling Cloud経由でブラウザから開けます。**[ダウンロードページ](https://www.stirling.com/download)と[デスクトップのインストールガイド](https://docs.stirlingpdf.com/Desktop/Install/)に選択肢が載っており、[GitHubのv3.6.2リリース](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2)にインストーラーファイルがあります。",
-          "READMEのサーバー向けクイックスタートは`docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`で、その後http://localhost:8080を開きます。[Dockerガイド](https://docs.stirlingpdf.com/Server/Install/Docker/)によると、初回アクセス時にセットアップウィザードが起動します。"
+          "READMEのサーバー向けクイックスタートは`docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`で、その後http://localhost:8080を開きます。[Dockerガイド](https://docs.stirlingpdf.com/Server/Install/Docker/)によると、そのアドレスを開くとセットアップウィザードが始まります。"
         ],
         "columns": [
           "プラットフォーム",
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "Linux",
-            "ドキュメントの記載": "64ビットx86_64（デスクトップパッケージ）"
+            "ドキュメントの記載": "GitHubリリースのx86_64パッケージ"
           },
           {
             "項目": "Dockerのメモリ",
@@ -1446,11 +1446,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "代替ツール": "Adobe Acrobat",
-            "情報源の記載": "レビュアーがStirling PDFで置き換えられると述べている商用PDFエディタ。Pocket-lintは、PDFの内容を頻繁に編集する人にはAcrobatが「still has an edge」と書いています。"
+            "情報源の記載": "Pocket-lintのレビュアーがStirling PDFに置き換えたと書いている商用PDFエディタ。Pocket-lintは、PDFの内容を頻繁に編集する人にはAcrobatが「still has an edge」とも書いています。"
           },
           {
             "代替ツール": "PDFsam Basic",
-            "情報源の記載": "Windows、macOS、Linux向けのデスクトップツール。[製品ページ](https://pdfsam.org/pdfsam-basic/)は6つのツールを挙げ、すべてローカルで動作するとし、AGPLライセンスを明記しています。OCRについての記載はありません。"
+            "情報源の記載": "Windows、macOS、Linux向けのデスクトップツール。[製品ページ](https://pdfsam.org/pdfsam-basic/)は6つのツールを挙げ、すべてローカルで動作するとし、AGPLライセンスを明記しています。2026年12月23日に読み取ったページには、OCRについての記載がありません。"
           }
         ],
         "itemHeadings": true
@@ -1461,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Stirling PDFは無料ですか？",
-            "a": "2026年12月23日に読み取った開発元の[料金ページ](https://www.stirling.com/pricing)によると、個人は無料です。Freeプランは月額0ドルで、自動化クレジット1,000が含まれ、Stirling Cloudでは1ユーザー、自前のサーバーでは最大5ユーザーまで使えます。Teamは年払いで1ユーザーあたり月額1ドル、Enterpriseは見積もりです。エディタで手動実行するツールにはクレジットを使わず、自動化、パイプライン、AI、API、MCPは使います。プロジェクトはオープンコアで、MITライセンスには例外があります。"
+            "a": "2026年12月23日に読み取った開発元の[料金ページ](https://www.stirling.com/pricing)によると、Freeプランは月額0ドルで、自動化クレジット1,000が含まれ、Stirling Cloudでは1ユーザー、自前のサーバーでは最大5ユーザーまで使えます。Freeが本番利用を含むかどうかは、Stirling PDF User Licenseの条件によります（下のライセンスの回答を参照）。Teamは1ユーザーあたり月額1ドルで「Yearly billing」と併記され（同ページの構造化データには1ユーザーあたり年額10ドルも記載）、Enterpriseは見積もりです。エディタで手動実行するツールにはクレジットを使わず、自動化、パイプライン、AI、API、MCPは使います。プロジェクトはオープンコアで、MITライセンスには例外があります。"
           },
           {
             "q": "本当にオープンソースですか？",
@@ -1469,7 +1469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "手早くインストールするには？",
-            "a": "READMEのDockerコマンドを実行してhttp://localhost:8080を開きます。Dockerガイドによると、初回起動時にセットアップウィザードが始まります。デスクトップアプリは、ダウンロードページにWindowsとmacOSのインストーラーとLinuxのインストールガイドがあり、GitHubのv3.6.2リリースには.msi、セットアップ.exe、.dmg、.deb、.rpm、.AppImageのファイルもあります。デスクトップのインストールガイドにはwingetとHomebrewのパッケージが載っています。"
+            "a": "READMEのDockerコマンドを実行してhttp://localhost:8080を開きます。Dockerガイドによると、そのアドレスを開くとセットアップウィザードが始まります。デスクトップアプリは、ダウンロードページにWindowsとmacOSのインストーラーとLinuxのインストールガイドがあり、GitHubのv3.6.2リリースには.msi、セットアップ.exe、.dmg、.deb、.rpm、.AppImageのファイルもあります。デスクトップのインストールガイドにはwingetとHomebrewのパッケージが載っています。"
           },
           {
             "q": "ファイルは自分のマシンの外に出ますか？",
@@ -1477,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "対応プラットフォームは？",
-            "a": "Windows 10または11、macOS 12以降、Linux（x86_64）のデスクトップアプリに加え、Docker、Kubernetes（Helm）、手動の.jarサーバー構成です。ブラウザのUIはセルフホストサーバーが提供し、Stirling Cloudはブラウザで動きます。"
+            "a": "Windows 10または11、macOS 12以降、Linux（GitHubリリースのx86_64パッケージ）のデスクトップアプリに加え、Docker、Kubernetes（Helm）、手動の.jarサーバー構成です。ブラウザのUIはセルフホストサーバーが提供し、Stirling Cloudはブラウザで動きます。"
           },
           {
             "q": "Stirling PDFはオフラインで動きますか？",
@@ -1492,8 +1492,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "OCR言語のガイドによると、標準のDockerイメージには英語、ドイツ語、フランス語、ポルトガル語、簡体字中国語が含まれ、日本語は含まれません。日本語のPDFをOCRするには、tesseract-ocr/tessdataリポジトリのjpn.traineddataなどのTesseract言語パックを、アプリの設定からダウンロードするか、/usr/share/tessdataにボリュームとしてマウントして追加します。ultra-liteイメージにはOCRがなく、Dockerガイドによると、Office変換用のCJKフォントも含まれません。"
           },
           {
-            "q": "インターフェースは日本語で使えますか？",
-            "a": "READMEは40以上の言語としています。GitHubリポジトリには、ja-JPを含む43のロケールフォルダがあります（2026年12月23日に読み取り）。そのため、インターフェースは日本語でも使えるようです。PromptQuorumは、各翻訳がどの程度完成しているかは確認していません。"
+            "q": "インターフェースの日本語ロケールはありますか？",
+            "a": "READMEは40以上の言語としています。GitHubリポジトリには、ja-JPを含む43のロケールフォルダがあります（2026年12月23日に読み取り）。ja-JPのロケールフォルダはありますが、インターフェースが日本語で完全に使えるかどうかは、PromptQuorumは確認していません。"
           },
           {
             "q": "Stirling PDFは安全に使えますか？",
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "総評",
         "content": [
-          "**Stirling PDFは、ローカル、ブラウザ、セルフホストでのPDF作業向けによく保守された選択肢に見えますが、ライセンスとクラウドのAI機能には未解決の点があります。**インストール形式が多く、APIがあり、開発も活発です（2026年12月18日にリリース3.6.2、2026年12月21日にメインブランチの最新コミット）。",
+          "**リリースとコミットの日付から見ると、Stirling PDFは、ローカル、ブラウザ、セルフホストでのPDF作業向けによく保守された選択肢に見えますが、ライセンスとクラウドのAI機能には未解決の点があります。**インストール形式が多く、APIがあり、開発も活発です（2026年12月18日にリリース3.6.2、2026年12月21日にメインブランチの最新コミット）。",
           "利用を決める前に、LICENSEを読み、料金ページで最新の条件を確認し、どの接続モードで使うかを決め、AI機能がデータをどう扱うかを確認してください。PromptQuorumはアプリをテストしていないため、この総評は開発元の記述と公開情報に基づいています。"
         ]
       },
@@ -1578,7 +1578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF 是开放核心的 PDF 工具包，可编辑、转换、OCR、涂黑并批量处理 PDF，可作为桌面应用、在浏览器中、在自托管服务器上或通过 API 使用。",
       "bullets": [
         "许可证：带例外的 MIT；八个目录适用单独的 Stirling PDF User License。",
-        "价格：据开发方定价页，Free 为每月 0 美元，Team 为年付每用户每月 1 美元，Enterprise 需询价。",
+        "价格：据开发方定价页，Free 为每月 0 美元，Team 为每用户每月 1 美元，页面标注“Yearly billing”，Enterprise 需询价。",
         "平台：Windows、macOS、Linux、浏览器（Stirling Cloud）、Docker、Kubernetes、手动 .jar 服务器。",
         "PromptQuorum 未测试。"
       ]
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF 是开放核心的 PDF 工具包。** GitHub 列出的最新版本为 3.6.2（2026年12月18日），主分支最近一次提交是 2026年12月21日。",
           "它可作为 Windows、macOS 和 Linux 桌面应用运行，可通过开发方的 Stirling Cloud 在浏览器中使用，也可通过 Docker、Kubernetes 或 .jar 部署为自托管服务器。",
-          "据开发方定价页（2026年12月23日阅读），Free 为每月 0 美元，含 1,000 个自动化额度；Team 为年付每用户每月 1 美元，含 2,500 个额度；Enterprise 需询价。同一页面称，在编辑器中手动运行的工具不消耗额度。",
+          "据开发方定价页（2026年12月23日阅读），Free 为每月 0 美元，含 1,000 个自动化额度；Team 为每用户每月 1 美元，页面标注“Yearly billing”（该页结构化数据还列出每用户每年 10 美元），含 2,500 个额度；Enterprise 需询价。同一页面称，在编辑器中手动运行的工具不消耗额度。",
           "MIT 许可证有例外：八个目录适用单独的 Stirling PDF User License。按其自身文本，生产使用须持有有效的 User License，内部试用、评估或少量使用则无需付费订阅。",
           "据开发方文档，桌面应用的 Local Only 模式在你的设备上运行工具。Stirling Cloud 会把 OCR 等服务器工具发送到开发方服务器，AI 功能使用 Anthropic（Claude）模型和 Voyage AI 嵌入，它们接收提示词和文本摘录，但不接收完整文件。",
           "PromptQuorum 未测试该应用。"
@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "如何获取 Stirling PDF",
         "content": [
           "**你可以用原生桌面安装程序、一条 Docker 命令、Helm 或手动 .jar 安装 Stirling PDF，也可以通过 Stirling Cloud 在浏览器中打开。** [下载页](https://www.stirling.com/download)和[桌面安装指南](https://docs.stirlingpdf.com/Desktop/Install/)列出了这些选项，[GitHub v3.6.2 发布页](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2)提供安装文件。",
-          "README 中服务器的快速开始命令是 `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`，然后打开 http://localhost:8080。据 [Docker 指南](https://docs.stirlingpdf.com/Server/Install/Docker/)，首次访问时会启动设置向导。"
+          "README 中服务器的快速开始命令是 `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`，然后打开 http://localhost:8080。据 [Docker 指南](https://docs.stirlingpdf.com/Server/Install/Docker/)，打开该地址会启动设置向导。"
         ],
         "columns": [
           "平台",
@@ -1736,7 +1736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "Linux",
-            "文档所述": "64 位 x86_64（桌面安装包）"
+            "文档所述": "GitHub 发布页的 x86_64 安装包"
           },
           {
             "项目": "Docker 内存",
@@ -1831,11 +1831,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "替代品": "Adobe Acrobat",
-            "来源所述": "评测者称 Stirling PDF 可以替代的商业 PDF 编辑器；Pocket-lint 写道，对经常编辑 PDF 内容的人来说 Acrobat “still has an edge”。"
+            "来源所述": "商业 PDF 编辑器；Pocket-lint 的评测者写道，自己已用 Stirling PDF 取代它；Pocket-lint 还写道，对经常编辑 PDF 内容的人来说 Acrobat “still has an edge”。"
           },
           {
             "替代品": "PDFsam Basic",
-            "来源所述": "适用于 Windows、macOS 和 Linux 的桌面工具。其[产品页](https://pdfsam.org/pdfsam-basic/)列出六种工具，称一切在本地运行，并注明 AGPL 许可证；页面未提及 OCR。"
+            "来源所述": "适用于 Windows、macOS 和 Linux 的桌面工具。其[产品页](https://pdfsam.org/pdfsam-basic/)列出六种工具，称一切在本地运行，并注明 AGPL 许可证；2026年12月23日阅读的页面未提及 OCR。"
           }
         ],
         "itemHeadings": true
@@ -1846,7 +1846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Stirling PDF 免费吗？",
-            "a": "据开发方[定价页](https://www.stirling.com/pricing)（2026年12月23日阅读），个人用户可免费使用：Free 方案每月 0 美元，含 1,000 个自动化额度，在 Stirling Cloud 上限 1 个用户，在你自己的服务器上最多 5 个用户。Team 为年付每用户每月 1 美元，Enterprise 需询价。在编辑器中手动运行的工具不消耗额度；自动化、流水线、AI、API 和 MCP 会消耗。该项目是开放核心，MIT 许可证有例外。"
+            "a": "据开发方[定价页](https://www.stirling.com/pricing)（2026年12月23日阅读），Free 方案每月 0 美元，含 1,000 个自动化额度，在 Stirling Cloud 上限 1 个用户，在你自己的服务器上最多 5 个用户。Free 是否涵盖生产使用，取决于 Stirling PDF User License 的条款（见下方许可证回答）。Team 为每用户每月 1 美元，页面标注“Yearly billing”（该页结构化数据还列出每用户每年 10 美元），Enterprise 需询价。在编辑器中手动运行的工具不消耗额度；自动化、流水线、AI、API 和 MCP 会消耗。该项目是开放核心，MIT 许可证有例外。"
           },
           {
             "q": "它真的是开源的吗？",
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "如何快速安装？",
-            "a": "运行 README 中的 Docker 命令，然后打开 http://localhost:8080；据 Docker 指南，首次启动时会运行设置向导。桌面应用方面，下载页提供 Windows 和 macOS 安装程序以及 Linux 安装指南，GitHub v3.6.2 发布页还提供 .msi、安装 .exe、.dmg、.deb、.rpm 和 .AppImage 文件。桌面安装指南列出了 winget 和 Homebrew 软件包。"
+            "a": "运行 README 中的 Docker 命令，然后打开 http://localhost:8080；据 Docker 指南，打开该地址会启动设置向导。桌面应用方面，下载页提供 Windows 和 macOS 安装程序以及 Linux 安装指南，GitHub v3.6.2 发布页还提供 .msi、安装 .exe、.dmg、.deb、.rpm 和 .AppImage 文件。桌面安装指南列出了 winget 和 Homebrew 软件包。"
           },
           {
             "q": "我的文件会离开我的电脑吗？",
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "支持哪些平台？",
-            "a": "Windows 10 或 11、macOS 12 或更高版本和 Linux（x86_64）桌面应用，以及 Docker、Kubernetes（Helm）和手动 .jar 服务器部署。浏览器界面由自托管服务器提供，Stirling Cloud 在浏览器中运行。"
+            "a": "Windows 10 或 11、macOS 12 或更高版本和 Linux 桌面应用（GitHub 发布页的 x86_64 安装包），以及 Docker、Kubernetes（Helm）和手动 .jar 服务器部署。浏览器界面由自托管服务器提供，Stirling Cloud 在浏览器中运行。"
           },
           {
             "q": "Stirling PDF 能离线使用吗？",
@@ -1874,11 +1874,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Docker 镜像自带哪些 OCR 语言？",
-            "a": "据 OCR 语言指南，标准 Docker 镜像包含英语、德语、法语、葡萄牙语和简体中文，ultra-lite 镜像没有 OCR。其他语言需要 Tesseract 语言包，可在应用设置中下载，或作为卷挂载到 /usr/share/tessdata，例如来自 tesseract-ocr/tessdata 仓库的日语 jpn.traineddata 或韩语 kor.traineddata。"
+            "a": "据 OCR 语言指南，标准 Docker 镜像包含英语、德语、法语、葡萄牙语和简体中文，ultra-lite 镜像没有 OCR，据 Docker 指南也没有用于 Office 转换的 CJK 字体。其他语言需要 Tesseract 语言包，可在应用设置中下载，或作为卷挂载到 /usr/share/tessdata，例如来自 tesseract-ocr/tessdata 仓库的日语 jpn.traineddata 或韩语 kor.traineddata。"
           },
           {
             "q": "界面有哪些语言？",
-            "a": "README 称支持 40 多种语言。GitHub 仓库中有 43 个语言文件夹，包括 de-DE、es-ES、fr-FR、ja-JP、ko-KR、pt-BR、zh-CN 和 ar-AR（2026年12月23日阅读），因此界面也有简体中文。PromptQuorum 未核对各译文的完整程度。"
+            "a": "README 称支持 40 多种语言。GitHub 仓库中有 43 个语言文件夹，包括 de-DE、es-ES、fr-FR、ja-JP、ko-KR、pt-BR、zh-CN 和 ar-AR（2026年12月23日阅读）。存在 zh-CN 语言文件夹；界面是否完整提供简体中文，PromptQuorum 未核对。"
           },
           {
             "q": "Stirling PDF 使用起来安全吗？",
@@ -1890,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "**Stirling PDF 看起来是一个维护良好的选择，适用于本地、浏览器或自托管的 PDF 工作，但许可证和基于云端的 AI 功能仍有待解答的问题。** 它提供多种安装形式、API 和活跃的开发（2026年12月18日发布 3.6.2，主分支最近一次提交在 2026年12月21日）。",
+          "**从发布和提交日期看，Stirling PDF 看起来是一个维护良好的选择，适用于本地、浏览器或自托管的 PDF 工作，但许可证和基于云端的 AI 功能仍有待解答的问题。** 它提供多种安装形式、API 和活跃的开发（2026年12月18日发布 3.6.2，主分支最近一次提交在 2026年12月21日）。",
           "在依赖它之前，请阅读 LICENSE，到定价页查看当前条款，确定要使用的连接模式，并核实 AI 功能如何处理数据。PromptQuorum 未测试该应用，因此本结论基于开发方的陈述和公开来源。"
         ]
       },
@@ -1963,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF es un kit de herramientas PDF open-core que edita, convierte, aplica OCR, censura y procesa PDF por lotes, como aplicación de escritorio, en el navegador, en un servidor autoalojado o mediante una API.",
       "bullets": [
         "Licencia: MIT con excepciones; ocho directorios se rigen por la Stirling PDF User License independiente.",
-        "Precio: según la página de precios del fabricante, Free cuesta 0 $ al mes, Team 1 $ por usuario al mes con facturación anual y Enterprise es a consultar.",
+        "Precio: según la página de precios del fabricante, Free cuesta 0 $ al mes, Team 1 $ por usuario al mes, mostrado con “Yearly billing”, y Enterprise es a consultar.",
         "Plataformas: Windows, macOS, Linux, navegador (Stirling Cloud), Docker, Kubernetes, servidor .jar manual.",
         "No probado por PromptQuorum."
       ]
@@ -2040,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF es un kit de herramientas PDF open-core.** GitHub indica la versión 3.6.2 (18 de diciembre de 2026), y el último commit de la rama principal es del 21 de diciembre de 2026.",
           "Funciona como aplicación de escritorio en Windows, macOS y Linux, en el navegador mediante Stirling Cloud, la nube del fabricante, o como servidor autoalojado con Docker, Kubernetes o un .jar.",
-          "Según la página de precios del fabricante, leída el 23 de diciembre de 2026, Free cuesta 0 $ al mes con 1.000 créditos de automatización, Team cuesta 1 $ por usuario al mes con facturación anual y 2.500 créditos, y Enterprise es a consultar. Las herramientas que ejecutas a mano en el editor no usan créditos, según la misma página.",
+          "Según la página de precios del fabricante, leída el 23 de diciembre de 2026, Free cuesta 0 $ al mes con 1.000 créditos de automatización, Team cuesta 1 $ por usuario al mes, mostrado con “Yearly billing” (los datos estructurados de la página también indican 10 $ por usuario al año), con 2.500 créditos, y Enterprise es a consultar. Las herramientas que ejecutas a mano en el editor no usan créditos, según la misma página.",
           "La licencia MIT tiene excepciones: ocho directorios se rigen por la Stirling PDF User License independiente, que, según su propio texto, permite el uso en producción solo con una User License válida y permite la prueba interna, la evaluación o un uso mínimo sin suscripción de pago.",
           "Según la documentación del fabricante, el modo Local Only de la aplicación de escritorio ejecuta las herramientas en tu dispositivo. Stirling Cloud envía las herramientas de servidor, como el OCR, a los servidores del fabricante, y las funciones de IA usan modelos de Anthropic (Claude) y embeddings de Voyage AI, que reciben prompts y extractos de texto, pero no archivos completos.",
           "PromptQuorum no ha probado la aplicación."
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Cómo obtener Stirling PDF",
         "content": [
           "**Puedes instalar Stirling PDF con un instalador de escritorio nativo, un único comando de Docker, Helm o un .jar manual, o abrirlo en el navegador mediante Stirling Cloud.** La [página de descarga](https://www.stirling.com/download) y la [guía de instalación de escritorio](https://docs.stirlingpdf.com/Desktop/Install/) enumeran las opciones, y la [versión v3.6.2 de GitHub](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) incluye los archivos de instalación.",
-          "El inicio rápido del README para un servidor es `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, seguido de abrir http://localhost:8080. Según la [guía de Docker](https://docs.stirlingpdf.com/Server/Install/Docker/), un asistente de configuración se inicia en la primera visita."
+          "El inicio rápido del README para un servidor es `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, seguido de abrir http://localhost:8080. Según la [guía de Docker](https://docs.stirlingpdf.com/Server/Install/Docker/), abrir esa dirección inicia el asistente de configuración."
         ],
         "columns": [
           "Plataforma",
@@ -2108,40 +2108,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "columns": [
           "Elemento",
-          "Qué indica la documentación"
+          "Según la documentación"
         ],
         "rows": [
           {
             "Elemento": "Windows",
-            "Qué indica la documentación": "Windows 10 u 11 (aplicación de escritorio)"
+            "Según la documentación": "Windows 10 u 11 (aplicación de escritorio)"
           },
           {
             "Elemento": "macOS",
-            "Qué indica la documentación": "macOS 12 Monterey o posterior, Apple silicon o Intel"
+            "Según la documentación": "macOS 12 Monterey o posterior, Apple silicon o Intel"
           },
           {
             "Elemento": "Linux",
-            "Qué indica la documentación": "x86_64 de 64 bits (paquetes de escritorio)"
+            "Según la documentación": "Paquetes x86_64 en la versión de GitHub"
           },
           {
             "Elemento": "Memoria de Docker",
-            "Qué indica la documentación": "Sugerida: 2 GB ultra-lite, 4 GB latest, 6 GB latest-fat"
+            "Según la documentación": "Sugerida: 2 GB ultra-lite, 4 GB latest, 6 GB latest-fat"
           },
           {
             "Elemento": "Arquitecturas de Docker",
-            "Qué indica la documentación": "amd64 y arm64"
+            "Según la documentación": "amd64 y arm64"
           },
           {
             "Elemento": "Java (servidor .jar)",
-            "Qué indica la documentación": "Java 25"
+            "Según la documentación": "Java 25"
           },
           {
             "Elemento": "GPU",
-            "Qué indica la documentación": "No indicado"
+            "Según la documentación": "No indicado"
           },
           {
             "Elemento": "Disco",
-            "Qué indica la documentación": "No indicado"
+            "Según la documentación": "No indicado"
           }
         ],
         "note": "Según la guía de Docker, la imagen ultra-lite no tiene OCR y la imagen latest-fat añade un motor de IA que sigue desactivado hasta que se activa. Contabo, un proveedor de alojamiento que vende VPS, describe el backend como un proceso Java persistente que usa memoria incluso en reposo. Consulta la documentación del fabricante antes de desplegarlo en hardware pequeño."
@@ -2216,11 +2216,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Alternativa": "Adobe Acrobat",
-            "Qué indican las fuentes": "Editor PDF comercial al que, según los revisores, Stirling PDF sustituye; Pocket-lint escribe que Acrobat “still has an edge” para quien edita contenido PDF con frecuencia."
+            "Qué indican las fuentes": "Editor PDF comercial que un revisor de Pocket-lint escribe haber sustituido por Stirling PDF; Pocket-lint escribe además que Acrobat “still has an edge” para quien edita contenido PDF con frecuencia."
           },
           {
             "Alternativa": "PDFsam Basic",
-            "Qué indican las fuentes": "Herramienta de escritorio para Windows, macOS y Linux. Su [página de producto](https://pdfsam.org/pdfsam-basic/) enumera seis herramientas, dice que todo se ejecuta en local y cita la licencia AGPL; la página no menciona el OCR."
+            "Qué indican las fuentes": "Herramienta de escritorio para Windows, macOS y Linux. Su [página de producto](https://pdfsam.org/pdfsam-basic/) enumera seis herramientas, dice que todo se ejecuta en local y cita la licencia AGPL; la página leída el 23 de diciembre de 2026 no menciona el OCR."
           }
         ],
         "itemHeadings": true
@@ -2231,7 +2231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Es gratis Stirling PDF?",
-            "a": "Según la [página de precios](https://www.stirling.com/pricing) del fabricante, leída el 23 de diciembre de 2026, sí para particulares: el plan Free cuesta 0 $ al mes e incluye 1.000 créditos de automatización, para 1 usuario en Stirling Cloud o hasta 5 usuarios en tu propio servidor. Team cuesta 1 $ por usuario al mes con facturación anual, y Enterprise es a consultar. Las herramientas que ejecutas a mano en el editor no usan créditos; las automatizaciones, los pipelines, la IA, la API y MCP sí. El proyecto es open-core y la licencia MIT tiene excepciones."
+            "a": "Según la [página de precios](https://www.stirling.com/pricing) del fabricante, leída el 23 de diciembre de 2026, el plan Free cuesta 0 $ al mes e incluye 1.000 créditos de automatización, para 1 usuario en Stirling Cloud o hasta 5 usuarios en tu propio servidor. Si Free cubre el uso en producción depende de los términos de la Stirling PDF User License (consulta la respuesta sobre la licencia más abajo). Team cuesta 1 $ por usuario al mes, mostrado con “Yearly billing” (los datos estructurados de la página también indican 10 $ por usuario al año), y Enterprise es a consultar. Las herramientas que ejecutas a mano en el editor no usan créditos; las automatizaciones, los pipelines, la IA, la API y MCP sí. El proyecto es open-core y la licencia MIT tiene excepciones."
           },
           {
             "q": "¿Es realmente de código abierto?",
@@ -2239,7 +2239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Cómo lo instalo rápidamente?",
-            "a": "Ejecuta el comando de Docker del README y abre http://localhost:8080; según la guía de Docker, un asistente de configuración se inicia en el primer arranque. Para la aplicación de escritorio, la página de descarga ofrece instaladores para Windows y macOS y una guía de instalación para Linux, y la versión v3.6.2 de GitHub también incluye archivos .msi, .exe, .dmg, .deb, .rpm y .AppImage. La guía de instalación de escritorio cita paquetes de winget y Homebrew."
+            "a": "Ejecuta el comando de Docker del README y abre http://localhost:8080; según la guía de Docker, abrir esa dirección inicia el asistente de configuración. Para la aplicación de escritorio, la página de descarga ofrece instaladores para Windows y macOS y una guía de instalación para Linux, y la versión v3.6.2 de GitHub también incluye archivos .msi, .exe, .dmg, .deb, .rpm y .AppImage. La guía de instalación de escritorio cita paquetes de winget y Homebrew."
           },
           {
             "q": "¿Salen mis archivos de mi equipo?",
@@ -2247,7 +2247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué plataformas son compatibles?",
-            "a": "Aplicaciones de escritorio para Windows 10 u 11, macOS 12 o posterior y Linux (x86_64), además de Docker, Kubernetes (Helm) y una instalación manual de servidor .jar. La interfaz del navegador la sirve el servidor autoalojado, y Stirling Cloud funciona en el navegador."
+            "a": "Aplicaciones de escritorio para Windows 10 u 11, macOS 12 o posterior y Linux (paquetes x86_64 en la versión de GitHub), además de Docker, Kubernetes (Helm) y una instalación manual de servidor .jar. La interfaz del navegador la sirve el servidor autoalojado, y Stirling Cloud funciona en el navegador."
           },
           {
             "q": "¿Funciona Stirling PDF sin conexión?",
@@ -2259,11 +2259,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas de OCR trae la imagen de Docker?",
-            "a": "Según la guía de idiomas de OCR, las imágenes estándar de Docker incluyen inglés, alemán, francés, portugués y chino simplificado, y la imagen ultra-lite no tiene OCR. Los demás idiomas necesitan un paquete de idioma de Tesseract, descargado en los ajustes de la aplicación o montado como volumen en /usr/share/tessdata, por ejemplo jpn.traineddata para japonés o kor.traineddata para coreano, del repositorio tesseract-ocr/tessdata."
+            "a": "Según la guía de idiomas de OCR, las imágenes estándar de Docker incluyen inglés, alemán, francés, portugués y chino simplificado, y la imagen ultra-lite no tiene OCR ni, según la guía de Docker, fuentes CJK para las conversiones de Office. Los demás idiomas necesitan un paquete de idioma de Tesseract, descargado en los ajustes de la aplicación o montado como volumen en /usr/share/tessdata, por ejemplo jpn.traineddata para japonés o kor.traineddata para coreano, del repositorio tesseract-ocr/tessdata."
           },
           {
-            "q": "¿Hay Stirling PDF en español?",
-            "a": "El README habla de más de 40 idiomas. El repositorio de GitHub contiene 43 carpetas de idioma, entre ellas de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN y ar-AR (leído el 23 de diciembre de 2026); la interfaz existe, por tanto, también en español. PromptQuorum no comprobó lo completa que está cada traducción."
+            "q": "¿Tiene Stirling PDF una interfaz en español?",
+            "a": "El README habla de más de 40 idiomas. El repositorio de GitHub contiene 43 carpetas de idioma, entre ellas de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN y ar-AR (leído el 23 de diciembre de 2026). Existe una carpeta de idioma es-ES; PromptQuorum no comprobó si la interfaz está completa en español."
           },
           {
             "q": "¿Es seguro usar Stirling PDF?",
@@ -2275,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "**Stirling PDF parece una opción bien mantenida para el trabajo con PDF local, en el navegador o autoalojado, con preguntas abiertas sobre la licencia y las funciones de IA en la nube.** Ofrece muchos formatos de instalación, una API y desarrollo activo (versión 3.6.2 el 18 de diciembre de 2026, último commit de la rama principal el 21 de diciembre de 2026).",
+          "**A juzgar por las fechas de versión y de commit, Stirling PDF parece una opción bien mantenida para el trabajo con PDF local, en el navegador o autoalojado, con preguntas abiertas sobre la licencia y las funciones de IA en la nube.** Ofrece muchos formatos de instalación, una API y desarrollo activo (versión 3.6.2 el 18 de diciembre de 2026, último commit de la rama principal el 21 de diciembre de 2026).",
           "Antes de depender de ella, lee el LICENSE, consulta la página de precios para ver las condiciones vigentes, decide qué modo de conexión usarás y comprueba cómo tratan los datos las funciones de IA. PromptQuorum no ha probado la aplicación, así que este veredicto se basa en las declaraciones del fabricante y en fuentes públicas."
         ]
       },
@@ -2348,7 +2348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "O Stirling PDF é um kit de ferramentas de PDF open-core que edita, converte, aplica OCR, oculta dados sensíveis e processa PDFs em lote, como aplicativo de desktop, no navegador, em servidor próprio ou por API.",
       "bullets": [
         "Licença: MIT com exceções; oito diretórios seguem a Stirling PDF User License separada.",
-        "Preço: segundo a página de preços do fabricante, o Free custa US$ 0 por mês, o Team US$ 1 por usuário por mês com cobrança anual e o Enterprise é sob consulta.",
+        "Preço: segundo a página de preços do fabricante, o Free custa US$ 0 por mês, o Team US$ 1 por usuário por mês, exibido com “Yearly billing”, e o Enterprise é sob consulta.",
         "Plataformas: Windows, macOS, Linux, navegador (Stirling Cloud), Docker, Kubernetes, servidor .jar manual.",
         "Não testado pela PromptQuorum."
       ]
@@ -2425,7 +2425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**O Stirling PDF é um kit de ferramentas de PDF open-core.** O GitHub lista a versão 3.6.2 (18 de dezembro de 2026), e o último commit da branch principal é de 21 de dezembro de 2026.",
           "Roda como aplicativo de desktop no Windows, macOS e Linux, no navegador pelo Stirling Cloud, a nuvem do fabricante, ou como servidor próprio via Docker, Kubernetes ou .jar.",
-          "Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026, o Free custa US$ 0 por mês com 1.000 créditos de automação, o Team custa US$ 1 por usuário por mês com cobrança anual e 2.500 créditos, e o Enterprise é sob consulta. Ferramentas executadas manualmente no editor não usam créditos, segundo a mesma página.",
+          "Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026, o Free custa US$ 0 por mês com 1.000 créditos de automação, o Team custa US$ 1 por usuário por mês, exibido com “Yearly billing” (os dados estruturados da página também indicam US$ 10 por usuário por ano), com 2.500 créditos, e o Enterprise é sob consulta. Ferramentas executadas manualmente no editor não usam créditos, segundo a mesma página.",
           "A licença MIT tem exceções: oito diretórios seguem a Stirling PDF User License separada, que, conforme o próprio texto, permite uso em produção apenas com uma User License válida e permite teste interno, avaliação ou uso mínimo sem assinatura paga.",
           "Segundo a documentação do fabricante, o modo Local Only do aplicativo de desktop executa as ferramentas no seu dispositivo. O Stirling Cloud envia ferramentas de servidor, como o OCR, aos servidores do fabricante, e os recursos de IA usam modelos da Anthropic (Claude) e embeddings da Voyage AI, que recebem prompts e trechos de texto, mas não arquivos inteiros.",
           "A PromptQuorum não testou o aplicativo."
@@ -2447,7 +2447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Como obter o Stirling PDF",
         "content": [
           "**Você pode instalar o Stirling PDF com um instalador de desktop nativo, um único comando do Docker, o Helm ou um .jar manual, ou abri-lo no navegador pelo Stirling Cloud.** A [página de download](https://www.stirling.com/download) e o [guia de instalação do desktop](https://docs.stirlingpdf.com/Desktop/Install/) listam as opções, e a [versão v3.6.2 do GitHub](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) traz os arquivos de instalação.",
-          "O início rápido do README para um servidor é `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, seguido de abrir http://localhost:8080. Segundo o [guia do Docker](https://docs.stirlingpdf.com/Server/Install/Docker/), um assistente de configuração inicia na primeira visita."
+          "O início rápido do README para um servidor é `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf`, seguido de abrir http://localhost:8080. Segundo o [guia do Docker](https://docs.stirlingpdf.com/Server/Install/Docker/), abrir esse endereço inicia o assistente de configuração."
         ],
         "columns": [
           "Plataforma",
@@ -2506,7 +2506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Linux",
-            "O que a documentação diz": "x86_64 de 64 bits (pacotes de desktop)"
+            "O que a documentação diz": "Pacotes x86_64 na versão do GitHub"
           },
           {
             "Item": "Memória do Docker",
@@ -2601,11 +2601,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Alternativa": "Adobe Acrobat",
-            "O que as fontes dizem": "Editor de PDF comercial que, segundo os revisores, o Stirling PDF substitui; o Pocket-lint escreve que o Acrobat “still has an edge” para quem edita conteúdo de PDF com frequência."
+            "O que as fontes dizem": "Editor de PDF comercial que um revisor do Pocket-lint escreve ter substituído pelo Stirling PDF; o Pocket-lint também escreve que o Acrobat “still has an edge” para quem edita conteúdo de PDF com frequência."
           },
           {
             "Alternativa": "PDFsam Basic",
-            "O que as fontes dizem": "Ferramenta de desktop para Windows, macOS e Linux. Sua [página de produto](https://pdfsam.org/pdfsam-basic/) lista seis ferramentas, diz que tudo roda localmente e cita a licença AGPL; a página não menciona OCR."
+            "O que as fontes dizem": "Ferramenta de desktop para Windows, macOS e Linux. Sua [página de produto](https://pdfsam.org/pdfsam-basic/) lista seis ferramentas, diz que tudo roda localmente e cita a licença AGPL; a página lida em 23 de dezembro de 2026 não menciona OCR."
           }
         ],
         "itemHeadings": true
@@ -2616,7 +2616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "O Stirling PDF é gratuito?",
-            "a": "Segundo a [página de preços](https://www.stirling.com/pricing) do fabricante, lida em 23 de dezembro de 2026, sim para pessoas físicas: o plano Free custa US$ 0 por mês e inclui 1.000 créditos de automação, para 1 usuário no Stirling Cloud ou até 5 usuários no seu próprio servidor. O Team custa US$ 1 por usuário por mês com cobrança anual, e o Enterprise é sob consulta. Ferramentas executadas manualmente no editor não usam créditos; automações, pipelines, IA, API e MCP usam. O projeto é open-core e a licença MIT tem exceções."
+            "a": "Segundo a [página de preços](https://www.stirling.com/pricing) do fabricante, lida em 23 de dezembro de 2026, o plano Free custa US$ 0 por mês e inclui 1.000 créditos de automação, para 1 usuário no Stirling Cloud ou até 5 usuários no seu próprio servidor. Se o Free cobre o uso em produção depende dos termos da Stirling PDF User License (veja a resposta sobre a licença abaixo). O Team custa US$ 1 por usuário por mês, exibido com “Yearly billing” (os dados estruturados da página também indicam US$ 10 por usuário por ano), e o Enterprise é sob consulta. Ferramentas executadas manualmente no editor não usam créditos; automações, pipelines, IA, API e MCP usam. O projeto é open-core e a licença MIT tem exceções."
           },
           {
             "q": "É realmente de código aberto?",
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Como instalo rapidamente?",
-            "a": "Execute o comando do Docker do README e abra http://localhost:8080; segundo o guia do Docker, um assistente de configuração inicia no primeiro uso. Para o aplicativo de desktop, a página de download oferece instaladores para Windows e macOS e um guia de instalação para Linux, e a versão v3.6.2 do GitHub também traz arquivos .msi, .exe, .dmg, .deb, .rpm e .AppImage. O guia de instalação do desktop cita pacotes do winget e do Homebrew."
+            "a": "Execute o comando do Docker do README e abra http://localhost:8080; segundo o guia do Docker, abrir esse endereço inicia o assistente de configuração. Para o aplicativo de desktop, a página de download oferece instaladores para Windows e macOS e um guia de instalação para Linux, e a versão v3.6.2 do GitHub também traz arquivos .msi, .exe, .dmg, .deb, .rpm e .AppImage. O guia de instalação do desktop cita pacotes do winget e do Homebrew."
           },
           {
             "q": "Meus arquivos saem do meu computador?",
@@ -2632,7 +2632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais plataformas são compatíveis?",
-            "a": "Aplicativos de desktop para Windows 10 ou 11, macOS 12 ou posterior e Linux (x86_64), além de Docker, Kubernetes (Helm) e uma instalação manual de servidor .jar. A interface do navegador é servida pelo servidor próprio, e o Stirling Cloud roda no navegador."
+            "a": "Aplicativos de desktop para Windows 10 ou 11, macOS 12 ou posterior e Linux (pacotes x86_64 na versão do GitHub), além de Docker, Kubernetes (Helm) e uma instalação manual de servidor .jar. A interface do navegador é servida pelo servidor próprio, e o Stirling Cloud roda no navegador."
           },
           {
             "q": "O Stirling PDF funciona offline?",
@@ -2644,11 +2644,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas de OCR vêm na imagem do Docker?",
-            "a": "Segundo o guia de idiomas de OCR, as imagens padrão do Docker incluem inglês, alemão, francês, português e chinês simplificado, e a imagem ultra-lite não tem OCR. Outros idiomas precisam de um pacote de idioma do Tesseract, baixado nas configurações do aplicativo ou montado como volume em /usr/share/tessdata, por exemplo jpn.traineddata para japonês ou kor.traineddata para coreano, do repositório tesseract-ocr/tessdata."
+            "a": "Segundo o guia de idiomas de OCR, as imagens padrão do Docker incluem inglês, alemão, francês, português e chinês simplificado, e a imagem ultra-lite não tem OCR nem, segundo o guia do Docker, fontes CJK para conversões do Office. Outros idiomas precisam de um pacote de idioma do Tesseract, baixado nas configurações do aplicativo ou montado como volume em /usr/share/tessdata, por exemplo jpn.traineddata para japonês ou kor.traineddata para coreano, do repositório tesseract-ocr/tessdata."
           },
           {
-            "q": "Existe Stirling PDF em português?",
-            "a": "O README fala em mais de 40 idiomas. O repositório do GitHub contém 43 pastas de idioma, incluindo de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN e ar-AR (lido em 23 de dezembro de 2026); a interface existe, portanto, também em português do Brasil. A PromptQuorum não verificou o quanto cada tradução está completa."
+            "q": "O Stirling PDF tem interface em português?",
+            "a": "O README fala em mais de 40 idiomas. O repositório do GitHub contém 43 pastas de idioma, incluindo de-DE, es-ES, fr-FR, ja-JP, ko-KR, pt-BR, zh-CN e ar-AR (lido em 23 de dezembro de 2026). Existe uma pasta de idioma pt-BR; a PromptQuorum não verificou se a interface está completa em português do Brasil."
           },
           {
             "q": "O Stirling PDF é seguro para usar?",
@@ -2660,7 +2660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "**O Stirling PDF parece uma opção bem mantida para trabalho com PDF local, no navegador ou em servidor próprio, com questões em aberto sobre a licença e os recursos de IA na nuvem.** Ele oferece muitos formatos de instalação, uma API e desenvolvimento ativo (versão 3.6.2 em 18 de dezembro de 2026, último commit da branch principal em 21 de dezembro de 2026).",
+          "**Pelas datas de versão e de commit, o Stirling PDF parece uma opção bem mantida para trabalho com PDF local, no navegador ou em servidor próprio, com questões em aberto sobre a licença e os recursos de IA na nuvem.** Ele oferece muitos formatos de instalação, uma API e desenvolvimento ativo (versão 3.6.2 em 18 de dezembro de 2026, último commit da branch principal em 21 de dezembro de 2026).",
           "Antes de depender dele, leia o LICENSE, consulte a página de preços para ver as condições atuais, decida qual modo de conexão você usará e verifique como os recursos de IA tratam os dados. A PromptQuorum não testou o aplicativo, então este veredito se baseia nas declarações do fabricante e em fontes públicas."
         ]
       },
@@ -2733,7 +2733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF مجموعة أدوات PDF مفتوحة النواة تحرّر ملفات PDF وتحوّلها وتطبّق عليها OCR وتحجب بياناتها وتعالجها دفعة واحدة، كتطبيق لسطح المكتب أو في المتصفح أو على خادم مستضاف ذاتياً أو عبر API.",
       "bullets": [
         "الترخيص: MIT مع استثناءات؛ ثمانية مجلدات تخضع لترخيص Stirling PDF User License المنفصل.",
-        "السعر: وفق صفحة الأسعار لدى المطوِّر، خطة Free بسعر 0 دولار شهرياً، وخطة Team بسعر 1 دولار لكل مستخدم شهرياً بالفوترة السنوية، وخطة Enterprise بحسب طلب عرض سعر.",
+        "السعر: وفق صفحة الأسعار لدى المطوِّر، خطة Free بسعر 0 دولار شهرياً، وخطة Team بسعر 1 دولار لكل مستخدم شهرياً، معروضاً مع “Yearly billing”، وخطة Enterprise بحسب طلب عرض سعر.",
         "المنصات: Windows وmacOS وLinux والمتصفح (Stirling Cloud) وDocker وKubernetes وخادم .jar يدوي.",
         "لم تختبره PromptQuorum."
       ]
@@ -2810,7 +2810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF مجموعة أدوات PDF مفتوحة النواة.** يسرد GitHub الإصدار 3.6.2 (18 ديسمبر 2026)، وآخر commit على الفرع الرئيسي بتاريخ 21 ديسمبر 2026.",
           "تعمل كتطبيق لسطح المكتب على Windows وmacOS وLinux، أو في المتصفح عبر Stirling Cloud التابعة للمطوِّر، أو كخادم مستضاف ذاتياً عبر Docker أو Kubernetes أو ملف .jar.",
-          "وفق صفحة الأسعار لدى المطوِّر المقروءة في 23 ديسمبر 2026، تكلّف خطة Free ‏0 دولار شهرياً مع 1,000 رصيد أتمتة، وتكلّف خطة Team ‏1 دولار لكل مستخدم شهرياً بالفوترة السنوية مع 2,500 رصيد، وخطة Enterprise بحسب طلب عرض سعر. وتقول الصفحة نفسها إن الأدوات التي تشغّلها يدوياً في المحرر لا تستهلك رصيداً.",
+          "وفق صفحة الأسعار لدى المطوِّر المقروءة في 23 ديسمبر 2026، تكلّف خطة Free ‏0 دولار شهرياً مع 1,000 رصيد أتمتة، وتكلّف خطة Team ‏1 دولار لكل مستخدم شهرياً، معروضاً مع “Yearly billing” (وتذكر البيانات المنظمة في الصفحة أيضاً 10 دولارات لكل مستخدم سنوياً)، مع 2,500 رصيد، وخطة Enterprise بحسب طلب عرض سعر. وتقول الصفحة نفسها إن الأدوات التي تشغّلها يدوياً في المحرر لا تستهلك رصيداً.",
           "لترخيص MIT استثناءات: ثمانية مجلدات تخضع لترخيص Stirling PDF User License المنفصل، الذي يسمح بحسب نصه بالاستخدام في الإنتاج فقط بترخيص User License ساري، ويسمح بالتجربة الداخلية أو التقييم أو الاستخدام المحدود جداً دون اشتراك مدفوع.",
           "وفق وثائق المطوِّر، يشغّل وضع Local Only في تطبيق سطح المكتب الأدوات على جهازك. وترسل Stirling Cloud أدوات الخادم مثل OCR إلى خوادم المطوِّر، وتستخدم ميزات الذكاء الاصطناعي نماذج Anthropic (Claude) وتضمينات Voyage AI، وتتلقى هاتان الجهتان الأوامر النصية ومقتطفات من النص دون الملفات كاملة.",
           "لم تختبر PromptQuorum التطبيق."
@@ -2832,7 +2832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "كيفية الحصول على Stirling PDF",
         "content": [
           "**يمكنك تثبيت Stirling PDF بمثبّت أصلي لسطح المكتب أو بأمر Docker واحد أو Helm أو ملف .jar يدوي، أو فتحه في المتصفح عبر Stirling Cloud.** تسرد [صفحة التنزيل](https://www.stirling.com/download) و[دليل تثبيت سطح المكتب](https://docs.stirlingpdf.com/Desktop/Install/) الخيارات، وتتضمن [نسخة GitHub v3.6.2](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) ملفات التثبيت.",
-          "البدء السريع للخادم في README هو `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` ثم فتح http://localhost:8080. ووفق [دليل Docker](https://docs.stirlingpdf.com/Server/Install/Docker/) يبدأ معالج إعداد عند الزيارة الأولى."
+          "البدء السريع للخادم في README هو `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` ثم فتح http://localhost:8080. ووفق [دليل Docker](https://docs.stirlingpdf.com/Server/Install/Docker/) يبدأ معالج الإعداد عند فتح هذا العنوان."
         ],
         "columns": [
           "المنصة",
@@ -2891,11 +2891,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "Linux",
-            "ما تذكره الوثائق": "x86_64 بنظام 64 بت (حزم سطح المكتب)"
+            "ما تذكره الوثائق": "حزم x86_64 في إصدار GitHub"
           },
           {
             "البند": "ذاكرة Docker",
-            "ما تذكره الوثائق": "موصى بها: 2 GB لـ ultra-lite، و4 GB لـ latest، و6 GB لـ latest-fat"
+            "ما تذكره الوثائق": "مقترح: 2 GB ultra-lite، و4 GB latest، و6 GB latest-fat"
           },
           {
             "البند": "معماريات Docker",
@@ -2986,11 +2986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البديل": "Adobe Acrobat",
-            "ما تذكره المصادر": "محرر PDF تجاري يقول مراجعون إن Stirling PDF يحلّ محله؛ ويكتب Pocket-lint أن Acrobat “still has an edge” لمن يحرّرون محتوى PDF باستمرار."
+            "ما تذكره المصادر": "محرر PDF تجاري يكتب مراجع في Pocket-lint أنه استبدله بـ Stirling PDF؛ ويكتب Pocket-lint أيضاً أن Acrobat “still has an edge” لمن يحرّرون محتوى PDF باستمرار."
           },
           {
             "البديل": "PDFsam Basic",
-            "ما تذكره المصادر": "أداة لسطح المكتب على Windows وmacOS وLinux. تسرد [صفحة المنتج](https://pdfsam.org/pdfsam-basic/) ست أدوات وتقول إن كل شيء يعمل محلياً وتذكر ترخيص AGPL؛ ولا تذكر الصفحة OCR."
+            "ما تذكره المصادر": "أداة لسطح المكتب على Windows وmacOS وLinux. تسرد [صفحة المنتج](https://pdfsam.org/pdfsam-basic/) ست أدوات وتقول إن كل شيء يعمل محلياً وتذكر ترخيص AGPL؛ ولا تذكر الصفحة المقروءة في 23 ديسمبر 2026 OCR."
           }
         ],
         "itemHeadings": true
@@ -3001,7 +3001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل Stirling PDF مجاني؟",
-            "a": "وفق [صفحة الأسعار](https://www.stirling.com/pricing) لدى المطوِّر المقروءة في 23 ديسمبر 2026، نعم للأفراد: تكلّف خطة Free ‏0 دولار شهرياً وتتضمن 1,000 رصيد أتمتة، لمستخدم واحد على Stirling Cloud أو حتى 5 مستخدمين على خادمك الخاص. وتكلّف خطة Team ‏1 دولار لكل مستخدم شهرياً بالفوترة السنوية، وخطة Enterprise بحسب طلب عرض سعر. الأدوات التي تشغّلها يدوياً في المحرر لا تستهلك رصيداً؛ أما الأتمتة وخطوط المعالجة والذكاء الاصطناعي وAPI وMCP فتستهلك. المشروع مفتوح النواة ولترخيص MIT استثناءات."
+            "a": "وفق [صفحة الأسعار](https://www.stirling.com/pricing) لدى المطوِّر المقروءة في 23 ديسمبر 2026، تكلّف خطة Free ‏0 دولار شهرياً وتتضمن 1,000 رصيد أتمتة، لمستخدم واحد على Stirling Cloud أو حتى 5 مستخدمين على خادمك الخاص. ويتوقف ما إذا كانت Free تغطي الاستخدام في الإنتاج على شروط Stirling PDF User License (انظر إجابة الترخيص أدناه). وتكلّف خطة Team ‏1 دولار لكل مستخدم شهرياً، معروضاً مع “Yearly billing” (وتذكر البيانات المنظمة في الصفحة أيضاً 10 دولارات لكل مستخدم سنوياً)، وخطة Enterprise بحسب طلب عرض سعر. الأدوات التي تشغّلها يدوياً في المحرر لا تستهلك رصيداً؛ أما الأتمتة وخطوط المعالجة والذكاء الاصطناعي وAPI وMCP فتستهلك. المشروع مفتوح النواة ولترخيص MIT استثناءات."
           },
           {
             "q": "هل هو مفتوح المصدر فعلاً؟",
@@ -3009,7 +3009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "كيف أثبّته بسرعة؟",
-            "a": "شغّل أمر Docker من README ثم افتح http://localhost:8080؛ ووفق دليل Docker يبدأ معالج إعداد عند أول تشغيل. أما لتطبيق سطح المكتب، فتوفر صفحة التنزيل مثبّتات لـ Windows وmacOS ودليل تثبيت لـ Linux، كما تتضمن نسخة GitHub v3.6.2 ملفات .msi و.exe و.dmg و.deb و.rpm و.AppImage. ويذكر دليل تثبيت سطح المكتب حزم winget وHomebrew."
+            "a": "شغّل أمر Docker من README ثم افتح http://localhost:8080؛ ووفق دليل Docker يبدأ معالج الإعداد عند فتح هذا العنوان. أما لتطبيق سطح المكتب، فتوفر صفحة التنزيل مثبّتات لـ Windows وmacOS ودليل تثبيت لـ Linux، كما تتضمن نسخة GitHub v3.6.2 ملفات .msi و.exe و.dmg و.deb و.rpm و.AppImage. ويذكر دليل تثبيت سطح المكتب حزم winget وHomebrew."
           },
           {
             "q": "هل تغادر ملفاتي جهازي؟",
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما المنصات المدعومة؟",
-            "a": "تطبيقات سطح المكتب لنظام Windows 10 أو 11 وmacOS 12 أو أحدث وLinux (x86_64)، إضافةً إلى Docker وKubernetes (Helm) وإعداد خادم .jar يدوي. وتُقدَّم واجهة المتصفح من الخادم المستضاف ذاتياً، وتعمل Stirling Cloud في المتصفح."
+            "a": "تطبيقات سطح المكتب لنظام Windows 10 أو 11 وmacOS 12 أو أحدث وLinux (حزم x86_64 في إصدار GitHub)، إضافةً إلى Docker وKubernetes (Helm) وإعداد خادم .jar يدوي. وتُقدَّم واجهة المتصفح من الخادم المستضاف ذاتياً، وتعمل Stirling Cloud في المتصفح."
           },
           {
             "q": "هل يعمل Stirling PDF دون اتصال بالإنترنت؟",
@@ -3029,11 +3029,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما لغات OCR التي تأتي مع صورة Docker؟",
-            "a": "وفق دليل لغات OCR، تتضمن صور Docker القياسية الإنجليزية والألمانية والفرنسية والبرتغالية والصينية المبسطة، ولا تتضمن صورة ultra-lite ميزة OCR. وتحتاج اللغات الأخرى إلى حزمة لغة Tesseract، تُنزَّل من إعدادات التطبيق أو تُركَّب كمجلد (volume) في /usr/share/tessdata، مثل jpn.traineddata لليابانية أو kor.traineddata للكورية من مستودع tesseract-ocr/tessdata."
+            "a": "وفق دليل لغات OCR، تتضمن صور Docker القياسية الإنجليزية والألمانية والفرنسية والبرتغالية والصينية المبسطة، ولا تتضمن صورة ultra-lite ميزة OCR ولا، وفق دليل Docker، خطوط CJK لتحويلات Office. وتحتاج اللغات الأخرى إلى حزمة لغة Tesseract، تُنزَّل من إعدادات التطبيق أو تُركَّب كمجلد (volume) في /usr/share/tessdata، مثل jpn.traineddata لليابانية أو kor.traineddata للكورية من مستودع tesseract-ocr/tessdata."
           },
           {
             "q": "بأي لغات تتوفر الواجهة؟",
-            "a": "يذكر README أكثر من 40 لغة. ويضم مستودع GitHub 43 مجلد لغات، منها de-DE وes-ES وfr-FR وja-JP وko-KR وpt-BR وzh-CN وar-AR (مقروء في 23 ديسمبر 2026)، فالواجهة متاحة إذاً بالعربية أيضاً. لم تفحص PromptQuorum مدى اكتمال كل ترجمة."
+            "a": "يذكر README أكثر من 40 لغة. ويضم مستودع GitHub 43 مجلد لغات، منها de-DE وes-ES وfr-FR وja-JP وko-KR وpt-BR وzh-CN وar-AR (مقروء في 23 ديسمبر 2026). يوجد مجلد لغة ar-AR؛ ولم تفحص PromptQuorum ما إذا كانت الواجهة متاحة بالكامل بالعربية."
           },
           {
             "q": "هل استخدام Stirling PDF آمن؟",
@@ -3045,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "**يبدو Stirling PDF خياراً جيد الصيانة للعمل على ملفات PDF محلياً أو في المتصفح أو على خادم مستضاف ذاتياً، مع أسئلة مفتوحة بشأن الترخيص وميزات الذكاء الاصطناعي السحابية.** يوفّر صيغ تثبيت كثيرة وواجهة API وتطويراً نشطاً (الإصدار 3.6.2 في 18 ديسمبر 2026، وآخر commit على الفرع الرئيسي في 21 ديسمبر 2026).",
+          "**انطلاقاً من تواريخ الإصدار والـ commit، يبدو Stirling PDF خياراً جيد الصيانة للعمل على ملفات PDF محلياً أو في المتصفح أو على خادم مستضاف ذاتياً، مع أسئلة مفتوحة بشأن الترخيص وميزات الذكاء الاصطناعي السحابية.** يوفّر صيغ تثبيت كثيرة وواجهة API وتطويراً نشطاً (الإصدار 3.6.2 في 18 ديسمبر 2026، وآخر commit على الفرع الرئيسي في 21 ديسمبر 2026).",
           "قبل الاعتماد عليه، اقرأ LICENSE وراجع صفحة الأسعار لمعرفة الشروط الحالية وحدّد وضع الاتصال الذي ستستخدمه وتحقق من كيفية تعامل ميزات الذكاء الاصطناعي مع البيانات. لم تختبر PromptQuorum التطبيق، لذا تستند هذه الخلاصة إلى أقوال المطوِّر ومصادر عامة."
         ]
       },
@@ -3118,7 +3118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "answer": "Stirling PDF는 PDF를 편집, 변환, OCR, 가림 처리, 일괄 처리하는 오픈코어 PDF 툴킷으로, 데스크톱 앱, 브라우저, 셀프 호스팅 서버, API로 쓸 수 있습니다.",
       "bullets": [
         "라이선스: 예외가 있는 MIT. 8개 디렉터리는 별도의 Stirling PDF User License를 따릅니다.",
-        "가격: 제작사 요금 페이지에 따르면 Free는 월 0달러, Team은 연간 결제 시 사용자당 월 1달러, Enterprise는 견적 문의입니다.",
+        "가격: 제작사 요금 페이지에 따르면 Free는 월 0달러, Team은 사용자당 월 1달러로 “Yearly billing”과 함께 표시되고, Enterprise는 견적 문의입니다.",
         "플랫폼: Windows, macOS, Linux, 브라우저(Stirling Cloud), Docker, Kubernetes, 수동 .jar 서버.",
         "PromptQuorum은 테스트하지 않았습니다."
       ]
@@ -3195,7 +3195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "**Stirling PDF는 오픈코어 PDF 툴킷입니다.** GitHub의 최신 릴리스는 3.6.2(2026년 12월 18일)이며, 메인 브랜치의 마지막 커밋은 2026년 12월 21일입니다.",
           "Windows, macOS, Linux 데스크톱 앱으로, 제작사의 Stirling Cloud를 통한 브라우저에서, 또는 Docker, Kubernetes, .jar를 이용한 셀프 호스팅 서버로 실행됩니다.",
-          "2026년 12월 23일에 읽은 제작사 요금 페이지에 따르면 Free는 월 0달러에 자동화 크레딧 1,000개, Team은 연간 결제 시 사용자당 월 1달러에 크레딧 2,500개, Enterprise는 견적 문의입니다. 같은 페이지에 따르면 편집기에서 직접 실행하는 도구는 크레딧을 쓰지 않습니다.",
+          "2026년 12월 23일에 읽은 제작사 요금 페이지에 따르면 Free는 월 0달러에 자동화 크레딧 1,000개, Team은 사용자당 월 1달러로 “Yearly billing”과 함께 표시되며(같은 페이지의 구조화 데이터에는 사용자당 연 10달러도 있음) 크레딧 2,500개, Enterprise는 견적 문의입니다. 같은 페이지에 따르면 편집기에서 직접 실행하는 도구는 크레딧을 쓰지 않습니다.",
           "MIT 라이선스에는 예외가 있습니다. 8개 디렉터리는 별도의 Stirling PDF User License를 따르며, 이 라이선스 본문에 따르면 운영 환경 사용에는 유효한 User License가 필요하고, 내부 시험, 평가, 최소한의 사용은 유료 구독 없이 허용됩니다.",
           "제작사 문서에 따르면 데스크톱 앱의 Local Only 모드는 도구를 사용자의 기기에서 실행합니다. Stirling Cloud는 OCR 같은 서버 도구를 제작사 서버로 보내며, AI 기능은 Anthropic(Claude) 모델과 Voyage AI 임베딩을 사용합니다. 이들은 프롬프트와 텍스트 발췌를 받지만 파일 전체는 받지 않습니다.",
           "PromptQuorum은 이 앱을 테스트하지 않았습니다."
@@ -3217,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Stirling PDF를 받는 방법",
         "content": [
           "**Stirling PDF는 네이티브 데스크톱 설치 프로그램, Docker 명령 한 줄, Helm, 수동 .jar로 설치하거나 Stirling Cloud를 통해 브라우저에서 열 수 있습니다.** [다운로드 페이지](https://www.stirling.com/download)와 [데스크톱 설치 가이드](https://docs.stirlingpdf.com/Desktop/Install/)에 선택지가 나와 있으며, [GitHub v3.6.2 릴리스](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2)에 설치 파일이 있습니다.",
-          "README의 서버용 빠른 시작은 `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` 실행 후 http://localhost:8080을 여는 것입니다. [Docker 가이드](https://docs.stirlingpdf.com/Server/Install/Docker/)에 따르면 처음 접속할 때 설정 마법사가 시작됩니다."
+          "README의 서버용 빠른 시작은 `docker run -p 8080:8080 docker.stirlingpdf.com/stirlingtools/stirling-pdf` 실행 후 http://localhost:8080을 여는 것입니다. [Docker 가이드](https://docs.stirlingpdf.com/Server/Install/Docker/)에 따르면 해당 주소를 열면 설정 마법사가 시작됩니다."
         ],
         "columns": [
           "플랫폼",
@@ -3276,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "Linux",
-            "문서에 나온 내용": "64비트 x86_64(데스크톱 패키지)"
+            "문서에 나온 내용": "GitHub 릴리스의 x86_64 패키지"
           },
           {
             "항목": "Docker 메모리",
@@ -3371,11 +3371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "대안": "Adobe Acrobat",
-            "출처에 나온 내용": "리뷰어들이 Stirling PDF가 대체한다고 말하는 상용 PDF 편집기. Pocket-lint는 PDF 내용을 자주 편집하는 사람에게는 Acrobat이 “still has an edge”라고 씁니다."
+            "출처에 나온 내용": "Pocket-lint 리뷰어가 Stirling PDF로 대체했다고 쓴 상용 PDF 편집기. Pocket-lint는 PDF 내용을 자주 편집하는 사람에게는 Acrobat이 “still has an edge”라고도 씁니다."
           },
           {
             "대안": "PDFsam Basic",
-            "출처에 나온 내용": "Windows, macOS, Linux용 데스크톱 도구. [제품 페이지](https://pdfsam.org/pdfsam-basic/)는 도구 여섯 가지를 꼽고, 모두 로컬에서 실행된다고 하며 AGPL 라이선스를 밝힙니다. OCR은 언급하지 않습니다."
+            "출처에 나온 내용": "Windows, macOS, Linux용 데스크톱 도구. [제품 페이지](https://pdfsam.org/pdfsam-basic/)는 도구 여섯 가지를 꼽고, 모두 로컬에서 실행된다고 하며 AGPL 라이선스를 밝힙니다. 2026년 12월 23일에 읽은 페이지는 OCR을 언급하지 않습니다."
           }
         ],
         "itemHeadings": true
@@ -3386,7 +3386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Stirling PDF는 무료입니까?",
-            "a": "2026년 12월 23일에 읽은 제작사 [요금 페이지](https://www.stirling.com/pricing)에 따르면 개인은 무료입니다. Free 플랜은 월 0달러이며 자동화 크레딧 1,000개가 포함되고, Stirling Cloud에서는 1명, 자체 서버에서는 최대 5명이 쓸 수 있습니다. Team은 연간 결제 시 사용자당 월 1달러이고 Enterprise는 견적 문의입니다. 편집기에서 직접 실행하는 도구는 크레딧을 쓰지 않으며, 자동화, 파이프라인, AI, API, MCP는 크레딧을 씁니다. 프로젝트는 오픈코어이고 MIT 라이선스에는 예외가 있습니다."
+            "a": "2026년 12월 23일에 읽은 제작사 [요금 페이지](https://www.stirling.com/pricing)에 따르면 Free 플랜은 월 0달러이며 자동화 크레딧 1,000개가 포함되고, Stirling Cloud에서는 1명, 자체 서버에서는 최대 5명이 쓸 수 있습니다. Free가 프로덕션 사용을 포함하는지는 Stirling PDF User License 조건에 따라 달라집니다(아래 라이선스 답변 참조). Team은 사용자당 월 1달러로 “Yearly billing”과 함께 표시되며(같은 페이지의 구조화 데이터에는 사용자당 연 10달러도 있음), Enterprise는 견적 문의입니다. 편집기에서 직접 실행하는 도구는 크레딧을 쓰지 않으며, 자동화, 파이프라인, AI, API, MCP는 크레딧을 씁니다. 프로젝트는 오픈코어이고 MIT 라이선스에는 예외가 있습니다."
           },
           {
             "q": "정말 오픈소스입니까?",
@@ -3394,7 +3394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "빨리 설치하려면 어떻게 합니까?",
-            "a": "README의 Docker 명령을 실행한 뒤 http://localhost:8080을 여십시오. Docker 가이드에 따르면 처음 실행할 때 설정 마법사가 시작됩니다. 데스크톱 앱은 다운로드 페이지에 Windows와 macOS 설치 프로그램과 Linux 설치 가이드가 있고, GitHub v3.6.2 릴리스에도 .msi, 설치 .exe, .dmg, .deb, .rpm, .AppImage 파일이 있습니다. 데스크톱 설치 가이드에는 winget과 Homebrew 패키지가 나와 있습니다."
+            "a": "README의 Docker 명령을 실행한 뒤 http://localhost:8080을 여십시오. Docker 가이드에 따르면 해당 주소를 열면 설정 마법사가 시작됩니다. 데스크톱 앱은 다운로드 페이지에 Windows와 macOS 설치 프로그램과 Linux 설치 가이드가 있고, GitHub v3.6.2 릴리스에도 .msi, 설치 .exe, .dmg, .deb, .rpm, .AppImage 파일이 있습니다. 데스크톱 설치 가이드에는 winget과 Homebrew 패키지가 나와 있습니다."
           },
           {
             "q": "내 파일이 내 컴퓨터 밖으로 나갑니까?",
@@ -3402,7 +3402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "어떤 플랫폼을 지원합니까?",
-            "a": "Windows 10 또는 11, macOS 12 이상, Linux(x86_64) 데스크톱 앱과 Docker, Kubernetes(Helm), 수동 .jar 서버 설정입니다. 브라우저 UI는 셀프 호스팅 서버가 제공하며, Stirling Cloud는 브라우저에서 실행됩니다."
+            "a": "Windows 10 또는 11, macOS 12 이상, Linux(GitHub 릴리스의 x86_64 패키지) 데스크톱 앱과 Docker, Kubernetes(Helm), 수동 .jar 서버 설정입니다. 브라우저 UI는 셀프 호스팅 서버가 제공하며, Stirling Cloud는 브라우저에서 실행됩니다."
           },
           {
             "q": "Stirling PDF는 오프라인에서 작동합니까?",
@@ -3417,8 +3417,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "a": "OCR 언어 가이드에 따르면 표준 Docker 이미지에는 영어, 독일어, 프랑스어, 포르투갈어, 중국어 간체가 포함되며 한국어는 포함되지 않습니다. 한국어 PDF를 OCR하려면 tesseract-ocr/tessdata 저장소의 kor.traineddata 같은 Tesseract 언어 팩을 앱 설정에서 내려받거나 /usr/share/tessdata에 볼륨으로 마운트해 추가해야 합니다. ultra-lite 이미지에는 OCR이 없고, Docker 가이드에 따르면 Office 변환용 CJK 글꼴도 없습니다."
           },
           {
-            "q": "인터페이스를 한국어로 쓸 수 있습니까?",
-            "a": "README는 40개 이상의 언어를 지원한다고 합니다. GitHub 저장소에는 ko-KR을 포함한 43개의 로케일 폴더가 있습니다(2026년 12월 23일에 읽음). 따라서 인터페이스를 한국어로도 쓸 수 있는 것으로 보입니다. PromptQuorum은 각 번역이 얼마나 완성되었는지 확인하지 않았습니다."
+            "q": "인터페이스에 한국어 로케일이 있습니까?",
+            "a": "README는 40개 이상의 언어를 지원한다고 합니다. GitHub 저장소에는 ko-KR을 포함한 43개의 로케일 폴더가 있습니다(2026년 12월 23일에 읽음). ko-KR 로케일 폴더는 있지만, 인터페이스가 한국어로 완전히 제공되는지는 PromptQuorum이 확인하지 않았습니다."
           },
           {
             "q": "Stirling PDF를 안전하게 쓸 수 있습니까?",
@@ -3430,7 +3430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "**Stirling PDF는 로컬, 브라우저, 셀프 호스팅 PDF 작업에 잘 관리되는 선택지로 보이지만, 라이선스와 클라우드 기반 AI 기능에는 남은 질문이 있습니다.** 설치 형식이 다양하고 API가 있으며 개발이 활발합니다(2026년 12월 18일 릴리스 3.6.2, 2026년 12월 21일 메인 브랜치 마지막 커밋).",
+          "**릴리스와 커밋 날짜로 보면 Stirling PDF는 로컬, 브라우저, 셀프 호스팅 PDF 작업에 잘 관리되는 선택지로 보이지만, 라이선스와 클라우드 기반 AI 기능에는 남은 질문이 있습니다.** 설치 형식이 다양하고 API가 있으며 개발이 활발합니다(2026년 12월 18일 릴리스 3.6.2, 2026년 12월 21일 메인 브랜치 마지막 커밋).",
           "의존하기 전에 LICENSE를 읽고, 요금 페이지에서 현재 조건을 확인하고, 어떤 연결 모드를 쓸지 정하고, AI 기능이 데이터를 어떻게 다루는지 확인하십시오. PromptQuorum은 앱을 테스트하지 않았으므로 이 결론은 제작사의 진술과 공개 자료에 근거합니다."
         ]
       },
