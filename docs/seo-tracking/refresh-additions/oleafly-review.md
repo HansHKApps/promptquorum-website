@@ -1,0 +1,387 @@
+
+## 2026-12-23 (vs origin/main)
+- Oleafly 0.5.0 is a free, AGPL-3.0 desktop editor for writing research papers in LaTeX, Typst and Markdown. According to its README, it compiles on your own computer, keeps every project in a Git repository, cites from Zotero, lets coauthors edit together through a server you host, and can work with 
+- **Oleafly is a free, open-source (AGPL-3.0) desktop editor for LaTeX, Typst and Markdown papers with Git, Zotero, self-hosted collaboration and optional AI agents.** It is labelled beta. PromptQuorum has not tested it and found no company, imprint or terms page on 23 December 2026.
+- Repository created in July 2026; version 0.5.0 was released on 20 December 2026.
+- What Could Not Be Verified
+- It is developed in the open at [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) and described by its repository as an open-source IDE and alternative to online LaTeX editors. The repository was created in July 2026; version 0.5.0 appeared on 20 December 2026 and the last commit on th
+- According to the README, read on 23 December 2026, Oleafly now describes itself as a desktop agentic development environment. It also lists a command-line tool named oleafly, a web view that coauthors can open in a browser when the server has it switched on, more than 1,700 templates and an interfac
+- Three third-party software listings read on 23 December 2026 ([TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) and [Position Is Everything](https://positioniseverything.net/tools/oleafly)) say that the desktop app has no live co-editing and t
+- The v0.5.0 release lists a DMG for macOS on Apple Silicon and Intel, an MSI and an EXE setup for Windows, and AppImage, DEB and RPM packages for Linux on x86_64 and ARM64. Releases also carry signature files for the in-app updater, which the README says checks the signature before it installs anythi
+- Download from the [GitHub releases page](https://github.com/Oleafly/Oleafly/releases/latest). PromptQuorum did not run the installers and did not check whether they are code-signed or notarized by the operating system. The website pages for terms, pricing, about, imprint and contact returned "404" w
+- The separate Oleafly Server, which live collaboration needs, asks for a Linux machine on x86-64 or ARM with a domain name and ports 80 and 443 open, according to its README read on 23 December 2026; the install script checks for Docker and asks before installing it.
+- Linux x86-64 or ARM, domain, ports 80 and 443
+- Command line and browser: the README lists a command-line tool, oleafly, with commands such as check, lint, mcp, ask, agent run and daemon, and says coauthors can edit in a browser when browser access is turned on at the server.
+- Documents and imports: Quarto and Calepin documents next to LaTeX, Typst and Markdown; XeLaTeX and LuaLaTeX, plus upLaTeX or pLaTeX for Japanese documents; imports from Word, a PDF, arXiv, a Git repository or Overleaf, where live editing with an online service is marked experimental; exports to a so
+- Recent releases (notes read on 23 December 2026): 0.4.15 added multiple windows, a split editor and local dictation with whisper.cpp; 0.5.0 added a top-bar button for each pane, Ask AI on a selected passage, right-to-left text such as Arabic, Hebrew and Persian, and GitHub Copilot as a built-in agen
+- Languages: the README says the interface is available in 22 languages, and the repository holds interface files for Japanese (ja) and Korean (ko), among others.
+- The same page, read on 23 December 2026, says documents are "never required to reach a server" and that "a strict Offline mode keeps the compiler off the network entirely". The README\'s network FAQ ends: "A local model keeps AI traffic on your computer." PromptQuorum did not test the Offline mode o
+- What Could Not Be Verified
+- Not a fit: anyone who needs a formal accessibility check from Preflight alone. The maker\'s Preflight guide says it cannot judge whether alt text is meaningful, whether a reading order makes sense or whether colour contrast is high enough, and points to veraPDF or PAC 2024 for a formal conformance s
+- Unverified: Intel Macs, Windows on ARM and older Linux systems. Two of the third-party listings say that no native package is listed for Intel Macs or Windows on ARM and that Linux needs glibc 2.39; the v0.5.0 release lists an x64 DMG and x64 Windows installers, the README names glibc 2.35, and Prom
+- Unverified: who runs the project, which country it is based in and how many people use it. No company, imprint or terms page was found on 23 December 2026; the contributor agreement names a maintainer but no company or country.
+- Check before you contribute code: the contributor agreement lets the maintainer license your contribution under other terms (see the FAQ on the licence). This is the maker\'s text, not legal advice.
+- GitHub lists version 0.4.11 on 8 November 2026, 0.4.12 on 13 November, 0.4.13 on 21 November, 0.4.14 on 29 November, 0.4.15 on 13 December and 0.5.0 on 20 December 2026, with commits on the main branch as recently as 22 December 2026 (read on 23 December 2026). The README labels the project beta.
+- The v0.5.0 release lists a DMG for macOS on Apple Silicon and Intel, an MSI and an EXE setup for Windows, and AppImage, DEB and RPM packages for Linux on x86_64 and ARM64; the Linux packages need glibc 2.35 or newer. PromptQuorum did not run the installers or check whether they are code-signed.
+- The README labels the project beta, the repository was created in July 2026 and version 0.5.0 is from 20 December 2026, so PromptQuorum cannot vouch for its stability. Try it on a copy of a project first, check that your template compiles and keep a backup of your Git history.
+- The README credits Prajwal Murthy and contributors, and the code is public on GitHub. The last commit on the main branch was on 22 December 2026. PromptQuorum found no company, imprint or terms page, so it cannot say which country the project is based in.
+- What licence is Oleafly under, and what does the contributor agreement say?
+- GitHub shows AGPL-3.0 for the repository, and the README says AGPL-3.0-or-later. The CONTRIBUTING page, read on 23 December 2026, says that opening a pull request means you agree to the Contributor Licence Agreement, and that the agreement "also lets the maintainer license your contribution under ot
+- Which languages does Oleafly support?
+- The README says the interface is available in 22 languages, and the repository holds interface files for Japanese (ja) and Korean (ko), among others. For Japanese documents the README lists the upLaTeX and pLaTeX engines next to XeLaTeX and LuaLaTeX. The 0.5.0 release notes add right-to-left text su
+- On paper it covers a lot, and development is active: version 0.5.0 on 20 December 2026 and a commit on 22 December 2026. The AI part is optional, and the README says each change appears as a diff you can undo.
+- The trade-offs are real: the project is beta and only a few months old, no company, imprint or terms page was found, the contributor agreement lets the maintainer license contributions under other terms (the maker\'s text, not legal advice), live collaboration needs a server you host, and PromptQuor
+- [Oleafly website](https://oleafly.com) — features and links, read on 23 December 2026.
+- [Privacy page](https://oleafly.com/privacy) — the maker\'s statements on data and AI, read on 23 December 2026.
+- [Oleafly Server security page](https://oleafly.com/security) — what the server does and what is planned, read on 23 December 2026.
+- [GitHub repository](https://github.com/Oleafly/Oleafly) — licence, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/Oleafly/Oleafly#readme) — features, platforms and FAQ, read on 23 December 2026.
+- [GitHub releases](https://github.com/Oleafly/Oleafly/releases) — release dates, packages and the 0.4.15 and 0.5.0 notes, read on 23 December 2026.
+- [Oleafly Server repository](https://github.com/Oleafly/oleafly-server) — the separate collaboration server, read on 23 December 2026.
+- [Oleafly changelog](https://oleafly.com/changelog) — the 0.5.0 release notes, read on 23 December 2026.
+- [CONTRIBUTING page](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — the contributor agreement notice, read on 23 December 2026.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — the agreement text, read on 23 December 2026.
+- [Preflight guide](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — what the preflight checks can and cannot judge, read on 23 December 2026.
+- Third-party listings: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) and [Position Is Everything](https://positioniseverything.net/tools/oleafly), read on 23 December 2026; their figures are dated September and October 2026. Two further lis
+- Oleafly 0.5.0 ist ein kostenloser, AGPL-3.0-lizenzierter Desktop-Editor zum Schreiben wissenschaftlicher Arbeiten in LaTeX, Typst und Markdown. Laut README kompiliert er auf Ihrem eigenen Rechner, hält jedes Projekt in einem Git-Repository, zitiert aus Zotero, lässt Mitautoren über einen selbst betr
+- **Oleafly ist ein kostenloser, quelloffener (AGPL-3.0) Desktop-Editor für LaTeX-, Typst- und Markdown-Arbeiten mit Git, Zotero, selbst gehosteter Zusammenarbeit und optionalen KI-Agenten.** Er ist als Beta gekennzeichnet. PromptQuorum hat ihn nicht getestet und am 23. Dezember 2026 kein Unternehmen,
+- Repository im Juli 2026 angelegt; Version 0.5.0 erschien am 20. Dezember 2026.
+- Was sich nicht überprüfen ließ
+- Er wird offen unter [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) entwickelt und vom Repository als quelloffene IDE und Alternative zu Online-LaTeX-Editoren beschrieben. Das Repository wurde im Juli 2026 angelegt; Version 0.5.0 erschien am 20. Dezember 2026, und der letzte Commit 
+- Laut README, gelesen am 23. Dezember 2026, beschreibt sich Oleafly inzwischen als agentische Entwicklungsumgebung für den Desktop. Außerdem nennt es ein Kommandozeilenwerkzeug namens oleafly, eine Web-Ansicht, die Mitautoren im Browser öffnen können, wenn der Server sie eingeschaltet hat, mehr als 1
+- Drei Software-Verzeichnisse von Drittanbietern, gelesen am 23. Dezember 2026 ([TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) und [Position Is Everything](https://positioniseverything.net/tools/oleafly)), geben an, die Desktop-App biete kein
+- Das Release v0.5.0 listet ein DMG für macOS auf Apple Silicon und Intel, ein MSI und ein EXE-Setup für Windows sowie AppImage-, DEB- und RPM-Pakete für Linux auf x86_64 und ARM64. Releases enthalten außerdem Signaturdateien für den In-App-Updater, der laut README die Signatur prüft, bevor er etwas i
+- Laden Sie die Pakete von der [GitHub-Releases-Seite](https://github.com/Oleafly/Oleafly/releases/latest) herunter. PromptQuorum hat die Installer nicht ausgeführt und nicht geprüft, ob sie vom Betriebssystem als signiert oder notarisiert gelten. Die Website-Seiten zu Nutzungsbedingungen, Preisen, „Ü
+- Der separate Oleafly Server, den die Live-Zusammenarbeit braucht, verlangt laut seinem README (gelesen am 23. Dezember 2026) einen Linux-Rechner auf x86-64 oder ARM mit Domainnamen und offenen Ports 80 und 443; das Installationsskript prüft, ob Docker vorhanden ist, und fragt vor der Installation na
+- Linux x86-64 oder ARM, Domain, Ports 80 und 443
+- Kommandozeile und Browser: Das README nennt ein Kommandozeilenwerkzeug, oleafly, mit Befehlen wie check, lint, mcp, ask, agent run und daemon und sagt, dass Mitautoren im Browser bearbeiten können, wenn der Browser-Zugriff am Server eingeschaltet ist.
+- Dokumente und Importe: Quarto- und Calepin-Dokumente neben LaTeX, Typst und Markdown; XeLaTeX und LuaLaTeX sowie upLaTeX oder pLaTeX für japanische Dokumente; Importe aus Word, PDF, arXiv, einem Git-Repository oder Overleaf, wobei das Live-Bearbeiten mit einem Online-Dienst als experimentell gekennz
+- Neuere Releases (Hinweise gelesen am 23. Dezember 2026): 0.4.15 ergänzte mehrere Fenster, einen geteilten Editor und lokales Diktieren mit whisper.cpp; 0.5.0 ergänzte eine Schaltfläche je Bereich in der oberen Leiste, Ask AI für markierte Passagen, Text von rechts nach links wie Arabisch, Hebräisch 
+- Sprachen: Laut README ist die Oberfläche in 22 Sprachen verfügbar, und das Repository enthält Oberflächendateien unter anderem für Japanisch (ja) und Koreanisch (ko).
+- Dieselbe Seite sagt (gelesen am 23. Dezember 2026), Dokumente müssten nie einen Server erreichen, und ein strikter Offline-Modus halte den Compiler vollständig vom Netzwerk fern. Die Netzwerk-FAQ im README endet mit: „A local model keeps AI traffic on your computer.“ PromptQuorum hat weder den Offli
+- Was sich nicht überprüfen ließ
+- Nicht geeignet: wer allein anhand der Vorab-Prüfung einen formalen Barrierefreiheitsnachweis braucht. Die Preflight-Anleitung des Herstellers sagt, sie könne nicht beurteilen, ob Alternativtexte aussagekräftig, Lesereihenfolgen sinnvoll und Farbkontraste hoch genug sind, und verweist für eine formal
+- Nicht überprüft: Intel-Macs, Windows on ARM und ältere Linux-Systeme. Zwei der Drittanbieter-Einträge sagen, für Intel-Macs und Windows on ARM sei kein natives Paket aufgeführt und Linux brauche glibc 2.39; das Release v0.5.0 listet ein x64-DMG und x64-Installer für Windows, das README nennt glibc 2
+- Nicht überprüft: wer das Projekt betreibt, in welchem Land es angesiedelt ist und wie viele Menschen es nutzen. Am 23. Dezember 2026 wurde kein Unternehmen, kein Impressum und keine Nutzungsbedingungen-Seite gefunden; die Contributor-Vereinbarung nennt einen Maintainer, aber weder Firma noch Land.
+- Vor einem Beitrag prüfen: Die Contributor-Vereinbarung erlaubt dem Maintainer, Ihren Beitrag unter anderen Bedingungen zu lizenzieren (siehe die FAQ zur Lizenz). Das ist der Text des Herstellers, keine Rechtsberatung.
+- GitHub listet Version 0.4.11 vom 8. November 2026, 0.4.12 vom 13. November, 0.4.13 vom 21. November, 0.4.14 vom 29. November, 0.4.15 vom 13. Dezember und 0.5.0 vom 20. Dezember 2026, mit Commits auf dem Hauptzweig bis zum 22. Dezember 2026 (gelesen am 23. Dezember 2026). Das README kennzeichnet das 
+- Das Release v0.5.0 listet ein DMG für macOS auf Apple Silicon und Intel, ein MSI und ein EXE-Setup für Windows sowie AppImage-, DEB- und RPM-Pakete für Linux auf x86_64 und ARM64; die Linux-Pakete brauchen glibc 2.35 oder neuer. PromptQuorum hat die Installer nicht ausgeführt und nicht geprüft, ob s
+- Das README bezeichnet das Projekt als Beta, das Repository entstand im Juli 2026 und Version 0.5.0 stammt vom 20. Dezember 2026; PromptQuorum kann daher nicht für die Stabilität einstehen. Probieren Sie es zuerst an einer Kopie eines Projekts aus, prüfen Sie, ob Ihre Vorlage kompiliert, und sichern 
+- Das README nennt Prajwal Murthy und weitere Mitwirkende, der Code ist öffentlich auf GitHub. Der letzte Commit im Main-Branch stammt vom 22. Dezember 2026. PromptQuorum fand weder Firma noch Impressum noch Nutzungsbedingungen und kann daher nicht sagen, in welchem Land das Projekt angesiedelt ist.
+- Unter welcher Lizenz steht Oleafly, und was sagt die Contributor-Vereinbarung?
+- GitHub zeigt für das Repository AGPL-3.0, und das README nennt AGPL-3.0-or-later. Die Seite CONTRIBUTING (gelesen am 23. Dezember 2026) sagt, wer einen Pull Request öffnet, stimme dem Contributor Licence Agreement zu, und die Vereinbarung „also lets the maintainer license your contribution under oth
+- Welche Sprachen unterstützt Oleafly?
+- Laut README ist die Oberfläche in 22 Sprachen verfügbar, und das Repository enthält Oberflächendateien unter anderem für Japanisch (ja) und Koreanisch (ko). Für japanische Dokumente nennt das README die Engines upLaTeX und pLaTeX neben XeLaTeX und LuaLaTeX. Die Hinweise zu 0.5.0 ergänzen Text von re
+- Auf dem Papier deckt er viel ab, und die Entwicklung ist aktiv: Version 0.5.0 am 20. Dezember 2026 und ein Commit am 22. Dezember 2026. Der KI-Teil ist optional, und laut README erscheint jede Änderung als Diff, den Sie rückgängig machen können.
+- Die Nachteile sind real: Das Projekt ist Beta und erst wenige Monate alt, ein Unternehmen, ein Impressum oder eine Nutzungsbedingungen-Seite wurde nicht gefunden, die Contributor-Vereinbarung erlaubt dem Maintainer, Beiträge unter anderen Bedingungen zu lizenzieren (Text des Herstellers, keine Recht
+- [Oleafly-Website](https://oleafly.com) — Funktionen und Links, gelesen am 23. Dezember 2026.
+- [Datenschutzseite](https://oleafly.com/privacy) — die Aussagen des Herstellers zu Daten und KI, gelesen am 23. Dezember 2026.
+- [Sicherheitsseite zu Oleafly Server](https://oleafly.com/security) — was der Server tut und was geplant ist, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/Oleafly/Oleafly) — Lizenz, Anlegedatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/Oleafly/Oleafly#readme) — Funktionen, Plattformen und FAQ, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/Oleafly/Oleafly/releases) — Release-Daten, Pakete und die Hinweise zu 0.4.15 und 0.5.0, gelesen am 23. Dezember 2026.
+- [Repository von Oleafly Server](https://github.com/Oleafly/oleafly-server) — der separate Kollaborationsserver, gelesen am 23. Dezember 2026.
+- [Oleafly-Changelog](https://oleafly.com/changelog) — die Hinweise zu 0.5.0, gelesen am 23. Dezember 2026.
+- [Seite CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — der Hinweis zur Contributor-Vereinbarung, gelesen am 23. Dezember 2026.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — der Text der Vereinbarung, gelesen am 23. Dezember 2026.
+- [Preflight-Anleitung](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — was die Vorab-Prüfungen beurteilen können und was nicht, gelesen am 23. Dezember 2026.
+- Verzeichnisse von Drittanbietern: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) und [Position Is Everything](https://positioniseverything.net/tools/oleafly), gelesen am 23. Dezember 2026; ihre Angaben stammen vom September und Oktober 2026
+- Oleafly 0.5.0 est un éditeur de bureau gratuit, sous licence AGPL-3.0, pour rédiger des travaux scientifiques en LaTeX, Typst et Markdown. D\'après son README, il compile sur votre propre ordinateur, garde chaque projet dans un dépôt Git, cite depuis Zotero, permet aux coauteurs de travailler ensemb
+- **Oleafly est un éditeur de bureau gratuit et open source (AGPL-3.0) pour LaTeX, Typst et Markdown, avec Git, Zotero, collaboration auto-hébergée et agents IA facultatifs.** Version bêta, non testée par PromptQuorum, qui n\'a trouvé le 23 décembre 2026 ni entreprise, ni mentions légales, ni page de 
+- Dépôt créé en juillet 2026 ; la version 0.5.0 est sortie le 20 décembre 2026.
+- Ce qui n\'a pas pu être vérifié
+- Il est développé ouvertement sur [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) et décrit par son dépôt comme un IDE open source et une alternative aux éditeurs LaTeX en ligne. Le dépôt a été créé en juillet 2026 ; la version 0.5.0 est sortie le 20 décembre 2026 et le dernier commi
+- D\'après le README, lu le 23 décembre 2026, Oleafly se décrit désormais comme un environnement de développement agentique de bureau. Il cite aussi un outil en ligne de commande nommé oleafly, une vue web que les coauteurs peuvent ouvrir dans un navigateur lorsque le serveur l\'a activée, plus de 1 7
+- Trois fiches de logiciels de sites tiers, lues le 23 décembre 2026 ([TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) et [Position Is Everything](https://positioniseverything.net/tools/oleafly)), indiquent que l\'application de bureau n\'offre
+- La version v0.5.0 propose un DMG pour macOS sur Apple Silicon et Intel, un MSI et un installateur EXE pour Windows, ainsi que des paquets AppImage, DEB et RPM pour Linux en x86_64 et ARM64. Les versions contiennent aussi des fichiers de signature pour le programme de mise à jour intégré, qui, selon 
+- Téléchargez depuis la [page des versions GitHub](https://github.com/Oleafly/Oleafly/releases/latest). PromptQuorum n\'a pas exécuté les installateurs et n\'a pas vérifié s\'ils sont signés ou notarisés par le système d\'exploitation. Les pages du site consacrées aux conditions, aux tarifs, à la prés
+- L\'Oleafly Server distinct, dont la collaboration en direct a besoin, demande d\'après son README (lu le 23 décembre 2026) une machine Linux en x86-64 ou ARM avec un nom de domaine et les ports 80 et 443 ouverts ; le script d\'installation vérifie la présence de Docker et demande avant de l\'install
+- Linux x86-64 ou ARM, domaine, ports 80 et 443
+- Ligne de commande et navigateur : le README cite un outil en ligne de commande, oleafly, avec des commandes comme check, lint, mcp, ask, agent run et daemon, et indique que les coauteurs peuvent modifier dans un navigateur lorsque l\'accès par navigateur est activé sur le serveur.
+- Documents et imports : documents Quarto et Calepin à côté de LaTeX, Typst et Markdown ; XeLaTeX et LuaLaTeX, ainsi que upLaTeX ou pLaTeX pour les documents japonais ; imports depuis Word, un PDF, arXiv, un dépôt Git ou Overleaf, l\'édition en direct avec un service en ligne étant signalée comme expé
+- Versions récentes (notes lues le 23 décembre 2026) : la 0.4.15 a ajouté plusieurs fenêtres, un éditeur scindé et la dictée locale avec whisper.cpp ; la 0.5.0 a ajouté un bouton par volet dans la barre supérieure, Ask AI sur un passage sélectionné, le texte de droite à gauche comme l\'arabe, l\'hébre
+- Langues : selon le README, l\'interface est disponible en 22 langues, et le dépôt contient des fichiers d\'interface pour le japonais (ja) et le coréen (ko), entre autres.
+- La même page, lue le 23 décembre 2026, indique que les documents n\'ont jamais besoin d\'atteindre un serveur et qu\'un mode Hors ligne strict tient le compilateur entièrement à l\'écart du réseau. La FAQ réseau du README se termine par : « A local model keeps AI traffic on your computer. » PromptQu
+- Ce qui n\'a pas pu être vérifié
+- Ne convient pas : à qui a besoin d\'une attestation d\'accessibilité formelle à partir du seul contrôle préalable. Le guide Preflight de l\'éditeur indique qu\'il ne peut pas juger si un texte alternatif est pertinent, si un ordre de lecture est cohérent ni si le contraste des couleurs est suffisant
+- Non vérifié : Mac Intel, Windows on ARM et anciens systèmes Linux. Deux des fiches tierces indiquent qu\'aucun paquet natif n\'est listé pour les Mac Intel ni pour Windows on ARM et que Linux exige glibc 2.39 ; la version v0.5.0 liste un DMG x64 et des installateurs Windows x64, le README indique gl
+- Non vérifié : qui dirige le projet, dans quel pays il est établi et combien de personnes l\'utilisent. Le 23 décembre 2026, aucune entreprise, mention légale ni page de conditions n\'a été trouvée ; l\'accord de contribution nomme un mainteneur, mais ni société ni pays.
+- À vérifier avant de contribuer au code : l\'accord de contribution permet au mainteneur de placer votre contribution sous d\'autres conditions de licence (voir la FAQ sur la licence). C\'est le texte de l\'éditeur, pas un conseil juridique.
+- GitHub liste la version 0.4.11 du 8 novembre 2026, la 0.4.12 du 13 novembre, la 0.4.13 du 21 novembre, la 0.4.14 du 29 novembre, la 0.4.15 du 13 décembre et la 0.5.0 du 20 décembre 2026, avec des commits sur la branche principale jusqu\'au 22 décembre 2026 (lu le 23 décembre 2026). Le README qualifi
+- La version v0.5.0 propose un DMG pour macOS (Apple Silicon et Intel), un MSI et un installateur EXE pour Windows, ainsi que des paquets AppImage, DEB et RPM pour Linux sur x86_64 et ARM64 ; les paquets Linux exigent glibc 2.35 ou plus récent. PromptQuorum n\'a pas exécuté les installateurs ni vérifi
+- Le README qualifie le projet de bêta, le dépôt a été créé en juillet 2026 et la version 0.5.0 date du 20 décembre 2026 ; PromptQuorum ne peut donc pas garantir sa stabilité. Essayez-le d\'abord sur une copie d\'un projet, vérifiez que votre modèle se compile et sauvegardez votre historique Git.
+- Le README cite Prajwal Murthy et des contributeurs, et le code est public sur GitHub. Le dernier commit sur la branche main date du 22 décembre 2026. PromptQuorum n\'a trouvé ni société, ni mentions légales, ni conditions d\'utilisation et ne peut donc pas dire dans quel pays le projet est basé.
+- Sous quelle licence est Oleafly, et que dit l\'accord de contribution ?
+- GitHub affiche AGPL-3.0 pour le dépôt, et le README indique AGPL-3.0-or-later. La page CONTRIBUTING (lue le 23 décembre 2026) indique qu\'ouvrir une pull request vaut acceptation du Contributor Licence Agreement, et que l\'accord « also lets the maintainer license your contribution under other terms
+- Quelles langues Oleafly prend-il en charge ?
+- Selon le README, l\'interface est disponible en 22 langues, et le dépôt contient des fichiers d\'interface pour le japonais (ja) et le coréen (ko), entre autres. Pour les documents japonais, le README cite les moteurs upLaTeX et pLaTeX à côté de XeLaTeX et LuaLaTeX. Les notes de la 0.5.0 ajoutent le
+- Sur le papier, il couvre beaucoup, et le développement est actif : version 0.5.0 le 20 décembre 2026 et un commit le 22 décembre 2026. La partie IA est facultative, et le README indique que chaque modification apparaît sous forme de diff que vous pouvez annuler.
+- Les compromis sont réels : le projet est en bêta et n\'a que quelques mois, aucune entreprise, mention légale ni page de conditions n\'a été trouvée, l\'accord de contribution permet au mainteneur de placer les contributions sous d\'autres conditions de licence (texte de l\'éditeur, pas un conseil j
+- [Site d\'Oleafly](https://oleafly.com) — fonctionnalités et liens, lu le 23 décembre 2026.
+- [Page de confidentialité](https://oleafly.com/privacy) — les déclarations de l\'éditeur sur les données et l\'IA, lue le 23 décembre 2026.
+- [Page de sécurité d\'Oleafly Server](https://oleafly.com/security) — ce que fait le serveur et ce qui est prévu, lue le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/Oleafly/Oleafly) — licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/Oleafly/Oleafly#readme) — fonctionnalités, plateformes et FAQ, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/Oleafly/Oleafly/releases) — dates de version, paquets et notes des versions 0.4.15 et 0.5.0, lues le 23 décembre 2026.
+- [Dépôt d\'Oleafly Server](https://github.com/Oleafly/oleafly-server) — le serveur de collaboration distinct, lu le 23 décembre 2026.
+- [Journal des modifications d\'Oleafly](https://oleafly.com/changelog) — les notes de la 0.5.0, lues le 23 décembre 2026.
+- [Page CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — l\'avis sur l\'accord de contribution, lu le 23 décembre 2026.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — le texte de l\'accord, lu le 23 décembre 2026.
+- [Guide Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — ce que les contrôles préalables peuvent juger ou non, lu le 23 décembre 2026.
+- Fiches de sites tiers : [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) et [Position Is Everything](https://positioniseverything.net/tools/oleafly), lues le 23 décembre 2026 ; leurs données datent de septembre et d\'octobre 2026. Deux autres
+- [Avis sur GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau gratuite et open source pour les fichiers Word, Excel et PowerPoint ; les appels IA vont par défaut vers un fournisseur cloud.
+- Oleafly 0.5.0 es un editor de escritorio gratuito, con licencia AGPL-3.0, para escribir trabajos científicos en LaTeX, Typst y Markdown. Según su README, compila en tu propio equipo, guarda cada proyecto en un repositorio Git, cita desde Zotero, permite que los coautores editen juntos a través de un
+- **Oleafly es un editor de escritorio gratuito y de código abierto (AGPL-3.0) para LaTeX, Typst y Markdown, con Git, Zotero, colaboración autoalojada e IA opcional.** Se declara beta. PromptQuorum no lo ha probado y el 23 de diciembre de 2026 no encontró empresa, aviso legal ni condiciones.
+- Repositorio creado en julio de 2026; la versión 0.5.0 salió el 20 de diciembre de 2026.
+- Lo que no se pudo verificar
+- Se desarrolla en abierto en [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) y su repositorio lo describe como un IDE de código abierto y una alternativa a los editores de LaTeX en línea. El repositorio se creó en julio de 2026; la versión 0.5.0 apareció el 20 de diciembre de 2026 y 
+- Según el README, leído el 23 de diciembre de 2026, Oleafly se describe ahora como un entorno de desarrollo agéntico de escritorio. También menciona una herramienta de línea de comandos llamada oleafly, una vista web que los coautores pueden abrir en el navegador cuando el servidor la tiene activada,
+- Tres fichas de software de sitios de terceros, leídas el 23 de diciembre de 2026 ([TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) y [Position Is Everything](https://positioniseverything.net/tools/oleafly)), dicen que la aplicación de escrito
+- La versión v0.5.0 incluye un DMG para macOS en Apple Silicon e Intel, un MSI y un instalador EXE para Windows, y paquetes AppImage, DEB y RPM para Linux en x86_64 y ARM64. Las versiones también llevan archivos de firma para el actualizador integrado, que según el README comprueba la firma antes de i
+- Descarga desde la [página de versiones de GitHub](https://github.com/Oleafly/Oleafly/releases/latest). PromptQuorum no ejecutó los instaladores y no comprobó si el sistema operativo los considera firmados o notarizados. Las páginas del sitio sobre condiciones, precios, acerca de, aviso legal y conta
+- El Oleafly Server aparte, que necesita la colaboración en vivo, pide según su README (leído el 23 de diciembre de 2026) una máquina Linux en x86-64 o ARM con un nombre de dominio y los puertos 80 y 443 abiertos; el script de instalación comprueba si hay Docker y pregunta antes de instalarlo.
+- Linux x86-64 o ARM, dominio, puertos 80 y 443
+- Línea de comandos y navegador: el README menciona una herramienta de línea de comandos, oleafly, con comandos como check, lint, mcp, ask, agent run y daemon, y dice que los coautores pueden editar en el navegador cuando el acceso por navegador está activado en el servidor.
+- Documentos e importaciones: documentos Quarto y Calepin junto a LaTeX, Typst y Markdown; XeLaTeX y LuaLaTeX, además de upLaTeX o pLaTeX para documentos en japonés; importación desde Word, un PDF, arXiv, un repositorio Git u Overleaf, con la edición en vivo con un servicio en línea marcada como exper
+- Versiones recientes (notas leídas el 23 de diciembre de 2026): la 0.4.15 añadió varias ventanas, un editor dividido y dictado local con whisper.cpp; la 0.5.0 añadió un botón por panel en la barra superior, Ask AI sobre un pasaje seleccionado, texto de derecha a izquierda como árabe, hebreo y persa, 
+- Idiomas: según el README, la interfaz está disponible en 22 idiomas, y el repositorio contiene archivos de interfaz para japonés (ja) y coreano (ko), entre otros.
+- La misma página, leída el 23 de diciembre de 2026, dice que los documentos nunca tienen que llegar a un servidor y que un modo Sin conexión estricto mantiene el compilador totalmente fuera de la red. Las preguntas frecuentes sobre red del README terminan con: «A local model keeps AI traffic on your 
+- Lo que no se pudo verificar
+- No encaja: quien necesite un certificado formal de accesibilidad solo con la comprobación previa. La guía de Preflight del fabricante dice que no puede juzgar si un texto alternativo es significativo, si el orden de lectura tiene sentido ni si el contraste de color es suficiente, y remite a veraPDF 
+- Sin verificar: Mac con Intel, Windows on ARM y sistemas Linux antiguos. Dos de las fichas de terceros dicen que no figura ningún paquete nativo para Mac con Intel ni para Windows on ARM y que Linux necesita glibc 2.39; la versión v0.5.0 lista un DMG x64 e instaladores x64 para Windows, el README ind
+- Sin verificar: quién dirige el proyecto, en qué país tiene su sede y cuánta gente lo usa. El 23 de diciembre de 2026 no se encontró empresa, aviso legal ni página de condiciones; el acuerdo de contribución nombra a un responsable, pero ni empresa ni país.
+- Comprobar antes de contribuir con código: el acuerdo de contribución permite al responsable licenciar tu contribución bajo otros términos (consulta las preguntas frecuentes sobre la licencia). Es texto del fabricante, no asesoramiento jurídico.
+- GitHub lista la versión 0.4.11 del 8 de noviembre de 2026, la 0.4.12 del 13 de noviembre, la 0.4.13 del 21 de noviembre, la 0.4.14 del 29 de noviembre, la 0.4.15 del 13 de diciembre y la 0.5.0 del 20 de diciembre de 2026, con commits en la rama principal hasta el 22 de diciembre de 2026 (leído el 23
+- La versión v0.5.0 incluye un DMG para macOS en Apple Silicon e Intel, un MSI y un instalador EXE para Windows, y paquetes AppImage, DEB y RPM para Linux en x86_64 y ARM64; los paquetes de Linux requieren glibc 2.35 o superior. PromptQuorum no ejecutó los instaladores ni comprobó si están firmados.
+- El README califica el proyecto de beta, el repositorio se creó en julio de 2026 y la versión 0.5.0 es del 20 de diciembre de 2026, así que PromptQuorum no puede garantizar su estabilidad. Pruébalo primero con una copia de un proyecto, comprueba que tu plantilla se compila y haz una copia de segurida
+- El README cita a Prajwal Murthy y a colaboradores, y el código es público en GitHub. El último commit de la rama main fue el 22 de diciembre de 2026. PromptQuorum no encontró empresa, aviso legal ni condiciones de uso, por lo que no puede decir en qué país tiene su sede el proyecto.
+- ¿Con qué licencia se publica Oleafly y qué dice el acuerdo de contribución?
+- GitHub muestra AGPL-3.0 para el repositorio y el README indica AGPL-3.0-or-later. La página CONTRIBUTING (leída el 23 de diciembre de 2026) dice que abrir un pull request significa aceptar el Contributor Licence Agreement, y que el acuerdo «also lets the maintainer license your contribution under ot
+- ¿Qué idiomas admite Oleafly?
+- Según el README, la interfaz está disponible en 22 idiomas, y el repositorio contiene archivos de interfaz para japonés (ja) y coreano (ko), entre otros. Para documentos en japonés, el README menciona los motores upLaTeX y pLaTeX junto a XeLaTeX y LuaLaTeX. Las notas de la 0.5.0 añaden texto de dere
+- Sobre el papel cubre mucho, y el desarrollo está activo: versión 0.5.0 el 20 de diciembre de 2026 y un commit el 22 de diciembre de 2026. La parte de IA es opcional, y el README dice que cada cambio aparece como un diff que puedes deshacer.
+- Las contrapartidas son reales: el proyecto está en beta y tiene pocos meses, no se encontró empresa, aviso legal ni página de condiciones, el acuerdo de contribución permite al responsable licenciar las contribuciones bajo otros términos (texto del fabricante, no asesoramiento jurídico), la colabora
+- [Sitio web de Oleafly](https://oleafly.com) — funciones y enlaces, leído el 23 de diciembre de 2026.
+- [Página de privacidad](https://oleafly.com/privacy) — las declaraciones del fabricante sobre datos e IA, leída el 23 de diciembre de 2026.
+- [Página de seguridad de Oleafly Server](https://oleafly.com/security) — qué hace el servidor y qué está previsto, leída el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/Oleafly/Oleafly) — licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/Oleafly/Oleafly#readme) — funciones, plataformas y preguntas frecuentes, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/Oleafly/Oleafly/releases) — fechas de versión, paquetes y notas de las versiones 0.4.15 y 0.5.0, leídas el 23 de diciembre de 2026.
+- [Repositorio de Oleafly Server](https://github.com/Oleafly/oleafly-server) — el servidor de colaboración aparte, leído el 23 de diciembre de 2026.
+- [Registro de cambios de Oleafly](https://oleafly.com/changelog) — las notas de la 0.5.0, leídas el 23 de diciembre de 2026.
+- [Página CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — el aviso sobre el acuerdo de contribución, leído el 23 de diciembre de 2026.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — el texto del acuerdo, leído el 23 de diciembre de 2026.
+- [Guía de Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — qué pueden juzgar y qué no las comprobaciones previas, leída el 23 de diciembre de 2026.
+- Fichas de sitios de terceros: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) y [Position Is Everything](https://positioniseverything.net/tools/oleafly), leídas el 23 de diciembre de 2026; sus datos son de septiembre y octubre de 2026. Otros
+- O Oleafly 0.5.0 é um editor de desktop gratuito, com licença AGPL-3.0, para escrever trabalhos científicos em LaTeX, Typst e Markdown. Segundo o README, ele compila no seu próprio computador, mantém cada projeto em um repositório Git, cita a partir do Zotero, permite que coautores editem juntos por 
+- **O Oleafly é um editor de desktop gratuito e de código aberto (AGPL-3.0) para LaTeX, Typst e Markdown, com Git, Zotero, colaboração auto-hospedada e IA opcional.** Declara-se beta. A PromptQuorum não o testou e, em 23 de dezembro de 2026, não encontrou empresa, aviso legal nem termos.
+- Repositório criado em julho de 2026; a versão 0.5.0 foi lançada em 20 de dezembro de 2026.
+- O que não pôde ser verificado
+- Ele é desenvolvido abertamente em [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) e descrito pelo repositório como uma IDE de código aberto e alternativa a editores de LaTeX online. O repositório foi criado em julho de 2026; a versão 0.5.0 saiu em 20 de dezembro de 2026 e o último c
+- Segundo o README, lido em 23 de dezembro de 2026, o Oleafly agora se descreve como um ambiente de desenvolvimento agêntico para desktop. Ele também menciona uma ferramenta de linha de comando chamada oleafly, uma visão web que coautores podem abrir no navegador quando o servidor a ativa, mais de 1.7
+- Três fichas de software de sites de terceiros, lidas em 23 de dezembro de 2026 ([TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) e [Position Is Everything](https://positioniseverything.net/tools/oleafly)), dizem que o aplicativo de desktop nã
+- A versão v0.5.0 lista um DMG para macOS em Apple Silicon e Intel, um MSI e um instalador EXE para Windows e pacotes AppImage, DEB e RPM para Linux em x86_64 e ARM64. As versões também trazem arquivos de assinatura para o atualizador integrado, que, segundo o README, verifica a assinatura antes de in
+- Baixe na [página de versões do GitHub](https://github.com/Oleafly/Oleafly/releases/latest). A PromptQuorum não executou os instaladores e não verificou se o sistema operacional os considera assinados ou notarizados. As páginas do site sobre termos, preços, sobre, aviso legal e contato retornaram «40
+- O Oleafly Server à parte, de que a colaboração ao vivo precisa, exige, segundo o README dele (lido em 23 de dezembro de 2026), uma máquina Linux em x86-64 ou ARM com um nome de domínio e as portas 80 e 443 abertas; o script de instalação verifica se o Docker existe e pergunta antes de instalá-lo.
+- Linux x86-64 ou ARM, domínio, portas 80 e 443
+- Linha de comando e navegador: o README menciona uma ferramenta de linha de comando, oleafly, com comandos como check, lint, mcp, ask, agent run e daemon, e diz que coautores podem editar no navegador quando o acesso por navegador está ativado no servidor.
+- Documentos e importações: documentos Quarto e Calepin ao lado de LaTeX, Typst e Markdown; XeLaTeX e LuaLaTeX, além de upLaTeX ou pLaTeX para documentos em japonês; importação de Word, de um PDF, do arXiv, de um repositório Git ou do Overleaf, com a edição ao vivo com um serviço online marcada como e
+- Versões recentes (notas lidas em 23 de dezembro de 2026): a 0.4.15 acrescentou várias janelas, um editor dividido e ditado local com whisper.cpp; a 0.5.0 acrescentou um botão por painel na barra superior, Ask AI sobre um trecho selecionado, texto da direita para a esquerda como árabe, hebraico e per
+- Idiomas: segundo o README, a interface está disponível em 22 idiomas, e o repositório contém arquivos de interface para japonês (ja) e coreano (ko), entre outros.
+- A mesma página, lida em 23 de dezembro de 2026, diz que os documentos nunca precisam chegar a um servidor e que um modo Offline estrito mantém o compilador totalmente fora da rede. As perguntas frequentes sobre rede do README terminam com: «A local model keeps AI traffic on your computer.» A PromptQ
+- O que não pôde ser verificado
+- Não serve: para quem precisa de um atestado formal de acessibilidade só com a verificação prévia. O guia do Preflight do fabricante diz que ele não consegue julgar se um texto alternativo é significativo, se a ordem de leitura faz sentido nem se o contraste de cor é alto o bastante, e remete a veraP
+- Não verificado: Macs Intel, Windows on ARM e sistemas Linux antigos. Duas das fichas de terceiros dizem que não há pacote nativo listado para Macs Intel nem para Windows on ARM e que o Linux exige glibc 2.39; a versão v0.5.0 lista um DMG x64 e instaladores x64 para Windows, o README indica glibc 2.3
+- Não verificado: quem toca o projeto, em que país ele está sediado e quantas pessoas o usam. Em 23 de dezembro de 2026 não foi encontrada empresa, aviso legal nem página de termos; o acordo de contribuição nomeia um mantenedor, mas nem empresa nem país.
+- Verifique antes de contribuir com código: o acordo de contribuição permite ao mantenedor licenciar a sua contribuição sob outros termos (veja a pergunta frequente sobre a licença). É texto do fabricante, não aconselhamento jurídico.
+- O GitHub lista a versão 0.4.11 de 8 de novembro de 2026, a 0.4.12 de 13 de novembro, a 0.4.13 de 21 de novembro, a 0.4.14 de 29 de novembro, a 0.4.15 de 13 de dezembro e a 0.5.0 de 20 de dezembro de 2026, com commits no ramo principal até 22 de dezembro de 2026 (lido em 23 de dezembro de 2026). O RE
+- A versão v0.5.0 traz um DMG para macOS em Apple Silicon e Intel, um MSI e um instalador EXE para Windows, e pacotes AppImage, DEB e RPM para Linux em x86_64 e ARM64; os pacotes do Linux exigem glibc 2.35 ou mais recente. A PromptQuorum não executou os instaladores nem verificou se são assinados.
+- O README classifica o projeto como beta, o repositório foi criado em julho de 2026 e a versão 0.5.0 é de 20 de dezembro de 2026; por isso a PromptQuorum não pode garantir a estabilidade. Experimente primeiro em uma cópia de um projeto, verifique se o seu modelo compila e faça backup do seu histórico
+- O README cita Prajwal Murthy e colaboradores, e o código é público no GitHub. O último commit na branch main foi em 22 de dezembro de 2026. A PromptQuorum não encontrou empresa, aviso legal nem termos de uso, então não pode dizer em que país o projeto está sediado.
+- Sob qual licença o Oleafly é publicado, e o que diz o acordo de contribuição?
+- O GitHub mostra AGPL-3.0 para o repositório, e o README indica AGPL-3.0-or-later. A página CONTRIBUTING (lida em 23 de dezembro de 2026) diz que abrir um pull request significa aceitar o Contributor Licence Agreement, e que o acordo «also lets the maintainer license your contribution under other ter
+- Quais idiomas o Oleafly suporta?
+- Segundo o README, a interface está disponível em 22 idiomas, e o repositório contém arquivos de interface para japonês (ja) e coreano (ko), entre outros. Para documentos em japonês, o README cita os motores upLaTeX e pLaTeX ao lado de XeLaTeX e LuaLaTeX. As notas da 0.5.0 acrescentam texto da direit
+- No papel ele cobre muito, e o desenvolvimento está ativo: versão 0.5.0 em 20 de dezembro de 2026 e um commit em 22 de dezembro de 2026. A parte de IA é opcional, e o README diz que cada alteração aparece como um diff que você pode desfazer.
+- As contrapartidas são reais: o projeto está em beta e tem poucos meses, não foi encontrada empresa, aviso legal nem página de termos, o acordo de contribuição permite ao mantenedor licenciar as contribuições sob outros termos (texto do fabricante, não aconselhamento jurídico), a colaboração ao vivo 
+- [Site do Oleafly](https://oleafly.com) — recursos e links, lido em 23 de dezembro de 2026.
+- [Página de privacidade](https://oleafly.com/privacy) — as declarações do fabricante sobre dados e IA, lida em 23 de dezembro de 2026.
+- [Página de segurança do Oleafly Server](https://oleafly.com/security) — o que o servidor faz e o que está planejado, lida em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/Oleafly/Oleafly) — licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/Oleafly/Oleafly#readme) — recursos, plataformas e perguntas frequentes, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/Oleafly/Oleafly/releases) — datas de versão, pacotes e notas das versões 0.4.15 e 0.5.0, lidas em 23 de dezembro de 2026.
+- [Repositório do Oleafly Server](https://github.com/Oleafly/oleafly-server) — o servidor de colaboração à parte, lido em 23 de dezembro de 2026.
+- [Registro de alterações do Oleafly](https://oleafly.com/changelog) — as notas da 0.5.0, lidas em 23 de dezembro de 2026.
+- [Página CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — o aviso sobre o acordo de contribuição, lido em 23 de dezembro de 2026.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — o texto do acordo, lido em 23 de dezembro de 2026.
+- [Guia do Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — o que as verificações prévias conseguem ou não julgar, lido em 23 de dezembro de 2026.
+- Fichas de sites de terceiros: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly) e [Position Is Everything](https://positioniseverything.net/tools/oleafly), lidas em 23 de dezembro de 2026; os dados delas são de setembro e outubro de 2026. Outr
+- Oleafly 0.5.0は、LaTeX、Typst、Markdownで研究論文を書くための無料のデスクトップエディターで、ライセンスはAGPL-3.0です。READMEによると、自分のパソコン上でコンパイルし、各プロジェクトをGitリポジトリで管理し、Zoteroから引用でき、自分でホストするサーバーを通じて共著者と同時に編集できます。Claude CodeやCodexなどのAIエージェント、またはローカルのOllamaモデルとも組み合わせられます。このレビューは公式サイト、GitHubリポジトリとリリースノート、Oleafly Serverのページに基づき、2026年12月23日に読み取り
+- **Oleaflyは、LaTeX・Typst・Markdownの論文向けの無料のオープンソース（AGPL-3.0）デスクトップエディターで、自分のパソコン上でコンパイルし、Git、Zotero、自前サーバーでのリアルタイム共同編集、任意のAIエージェントを加えます。** GitHubのリリースパッケージからmacOS、Windows、Linuxにインストールでき、ベータ版と表示されています。PromptQuorumは試しておらず、2026年12月23日に読み取った範囲では、運営会社、運営者情報、利用規約のページは見つかりませんでした。
+- リポジトリは2026年7月に作成され、バージョン0.5.0は2026年12月20日に公開されました。
+- [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly)で公開開発されており、リポジトリはオンラインLaTeXエディターに代わるオープンソースのIDEと説明しています。リポジトリは2026年7月に作成され、バージョン0.5.0は2026年12月20日に公開、メインブランチの最後のコミットは2026年12月22日（GitHub、2026年12月23日に読み取りました）なので、開発は活発で、放置プロジェクトの警告は該当しません。READMEにはPrajwal Murthyと貢献者の名前が載っていますが、PromptQuorum
+- 2026年12月23日に読み取ったREADMEによると、Oleaflyは現在、自らをデスクトップのエージェント型開発環境と説明しています。ほかに、コマンドラインツールoleafly、サーバー側で有効にするとブラウザーで共著者が開けるWeb画面、1,700以上のテンプレート、22言語のインターフェースが挙げられています。
+- 第三者のソフトウェア紹介サイト3件（[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly)、[Position Is Everything](https://positioniseverything.net/tools/oleafly)）を2026年12月23日に読み取りました。いずれも、デスクトップアプリにはリアルタイムの共同編集がなく、チームはGitか自前のサーバーで作業すると書いています。掲載データは2026年9月と10月のもので、R
+- リリースv0.5.0には、Apple SiliconとIntel向けのmacOS用DMG、Windows用のMSIとEXEセットアップ、x86_64とARM64向けLinux用のAppImage、DEB、RPMが並んでいます。アプリ内アップデーター用の署名ファイルも含まれ、READMEによれば、アップデーターは署名を確認してからインストールします。
+- [GitHubのリリースページ](https://github.com/Oleafly/Oleafly/releases/latest)からダウンロードします。PromptQuorumはインストーラーを実行しておらず、OSによる署名や公証がされているかも確認していません。2026年12月23日に読み取った際、サイトの利用規約、料金、概要、運営者情報、問い合わせのページは「404」でした。
+- 別プロジェクトのOleafly Server（リアルタイム共同編集に必要）は、READMEによると（2026年12月23日に読み取りました）、x86-64またはARMのLinuxマシン、ドメイン名、開放されたポート80と443が必要です。インストールスクリプトはDockerの有無を調べ、なければインストール前に確認します。
+- Linux x86-64またはARM、ドメイン、ポート80・443
+- コマンドラインとブラウザー：READMEにはコマンドラインツールoleaflyがあり、check、lint、mcp、ask、agent run、daemonなどのコマンドが挙げられています。サーバー側でブラウザーアクセスを有効にすると、共著者はブラウザーで編集できると書かれています。
+- 文書とインポート：LaTeX、Typst、Markdownに加えてQuartoとCalepinの文書、XeLaTeXとLuaLaTeX、日本語文書向けのupLaTeXまたはpLaTeX。Word、PDF、arXiv、Gitリポジトリ、Overleafからのインポートがあり、オンラインサービスとのライブ編集は実験的と表示されています。エクスポートはソースのzip、PDF、Word、HTML、Markdown、プレーンテキストです。
+- 最近のリリース（ノートは2026年12月23日に読み取りました）：0.4.15では複数ウィンドウ、分割エディター、whisper.cppによるローカル音声入力が追加され、0.5.0ではトップバーのペインごとのボタン、選択範囲へのAsk AI、アラビア語・ヘブライ語・ペルシア語などの右から左へのテキスト、組み込みエージェントとしてのGitHub Copilotが追加されました。
+- 言語：READMEによると、インターフェースは22言語で提供されています。リポジトリには日本語（ja）と韓国語（ko）などのインターフェース用ファイルがあります。
+- 同じページ（2026年12月23日に読み取りました）には、文書がサーバーに届く必要はなく、厳格なオフラインモードではコンパイラーがネットワークから完全に切り離されると書かれています。READMEのネットワークに関するFAQは「A local model keeps AI traffic on your computer.」で終わっています。PromptQuorumはオフラインモードもローカルモデルに関する記載も試していません。
+- 向かない人：プリフライトだけで正式なアクセシビリティの適合証明が必要な人。提供元のPreflightガイドには、代替テキストが適切か、読み上げ順が妥当か、色のコントラストが十分かは判断できないと書かれており、正式な適合声明にはveraPDFまたはPAC 2024を使うよう案内しています。
+- 未検証：IntelのMac、Windows on ARM、古いLinux。第三者サイト2件は、IntelのMacとWindows on ARM向けのネイティブパッケージは載っておらず、Linuxにはglibc 2.39が必要だと書いています。リリースv0.5.0にはx64のDMGとx64のWindowsインストーラーが並び、READMEはglibc 2.35としており、PromptQuorumはこれらを試していません。
+- 未検証：誰がプロジェクトを運営しているか、どの国に拠点があるか、何人が使っているか。2026年12月23日に読み取った範囲では会社、運営者情報、利用規約のページは見つからず、コントリビューター契約には管理者（Maintainer）の名前はあるものの、会社や国は書かれていません。
+- コードを提供する前の確認事項：コントリビューター契約により、メンテナーはあなたの貢献を別の条件でライセンスできます（ライセンスに関するFAQを参照）。提供元の文面であり、法的助言ではありません。
+- GitHubには2026年11月8日のバージョン0.4.11、11月13日の0.4.12、11月21日の0.4.13、11月29日の0.4.14、12月13日の0.4.15、2026年12月20日の0.5.0が載っており、メインブランチには2026年12月22日までコミットがあります（2026年12月23日に読み取りました）。READMEはプロジェクトをベータ版と表示しています。
+- v0.5.0のリリースには、Apple SiliconとIntel向けのmacOS用DMG、Windows用のMSIとEXEのセットアップ、x86_64とARM64向けのLinux用AppImage、DEB、RPMが載っています。Linuxのパッケージにはglibc 2.35以降が必要です。インストーラーはPromptQuorumでは実行しておらず、コード署名の有無も確認していません。
+- READMEはプロジェクトをベータとしており、リポジトリは2026年7月に作成され、バージョン0.5.0は2026年12月20日のものです。そのため安定性はPromptQuorumでは保証できません。まずプロジェクトのコピーで試し、テンプレートがコンパイルできるか確認し、Gitの履歴をバックアップしてください。
+- READMEにはPrajwal Murthy氏とコントリビューターが挙げられており、コードはGitHubで公開されています。mainブランチの最後のコミットは2026年12月22日です。PromptQuorumは会社、運営者情報、利用規約のページを見つけられなかったため、プロジェクトの拠点がどの国かは分かりません。
+- OleaflyのライセンスとContributor Licence Agreementには何が書かれていますか？
+- GitHubではリポジトリにAGPL-3.0と表示され、READMEにはAGPL-3.0-or-laterとあります。CONTRIBUTINGのページ（2026年12月23日に読み取りました）には、プルリクエストを開くとContributor Licence Agreementに同意したことになり、契約は「also lets the maintainer license your contribution under other terms」（要旨：メンテナーが貢献を別の条件でライセンスできる）と書かれています。契約はPrajwalS VenkateshmurthyをMaintainerとし、
+- 日本語の文書や日本語のインターフェースに対応していますか？
+- READMEによると、インターフェースは22言語で提供されており、リポジトリには日本語（ja）の翻訳ファイルがあります。日本語の文書については、READMEがXeLaTeXとLuaLaTeXに加えてupLaTeXまたはpLaTeXを挙げています。READMEの日本語訳（README.ja.md）も公開されています。0.5.0のリリースノートには、アラビア語、ヘブライ語、ペルシア語など右から左へ書く文字のサポートが追加されています。日本語、韓国語、アラビア語のテキストをアプリがどう扱うかは、PromptQuorumでは試していません。
+- 機能は幅広く、開発も活発です。2026年12月20日にバージョン0.5.0、2026年12月22日にコミットがありました。AIは任意で、READMEによれば変更はすべて元に戻せる差分として表示されます。
+- トレードオフもあります。プロジェクトはベータ版で歴史も数か月です。会社、運営者情報、利用規約のページは見つからず、コントリビューター契約はメンテナーが貢献を別の条件でライセンスすることを認めており（提供元の文面で、法的助言ではありません）、リアルタイム共同編集には自分でホストするサーバーが必要で、PromptQuorumは何も試していません。頼る前にプロジェクトのコピーで試し、投稿先のテンプレートがコンパイルできるか確認してください。
+- [Oleafly公式サイト](https://oleafly.com) — 機能とリンク。2026年12月23日に読み取りました。
+- [プライバシーのページ](https://oleafly.com/privacy) — データとAIに関する提供元の説明。2026年12月23日に読み取りました。
+- [Oleafly Serverのセキュリティのページ](https://oleafly.com/security) — サーバーの機能と計画中の機能。2026年12月23日に読み取りました。
+- [GitHubリポジトリ](https://github.com/Oleafly/Oleafly) — ライセンス、作成日、最後のコミット。2026年12月23日に読み取りました。
+- [README](https://github.com/Oleafly/Oleafly#readme) — 機能、プラットフォーム、FAQ。2026年12月23日に読み取りました。
+- [GitHubリリース](https://github.com/Oleafly/Oleafly/releases) — リリース日、パッケージ、0.4.15と0.5.0のノート。2026年12月23日に読み取りました。
+- [Oleafly Serverのリポジトリ](https://github.com/Oleafly/oleafly-server) — 別プロジェクトの共同編集サーバー。2026年12月23日に読み取りました。
+- [Oleaflyの変更履歴](https://oleafly.com/changelog) — 0.5.0のリリースノート。2026年12月23日に読み取りました。
+- [CONTRIBUTINGのページ](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — コントリビューター契約についての案内。2026年12月23日に読み取りました。
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — 契約の本文。2026年12月23日に読み取りました。
+- [Preflightガイド](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — プリフライトの判断できること・できないこと。2026年12月23日に読み取りました。
+- 第三者サイトの紹介ページ：[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly)、[Position Is Everything](https://positioniseverything.net/tools/oleafly)。2026年12月23日に読み取りました。掲載データは2026年9月と10月のものです。ほかの紹介サイト2件はHTTP 403と429を返したため、内容を確認できませんでした。
+- Oleafly 0.5.0 是一款免费的桌面编辑器，采用 AGPL-3.0 许可，用于以 LaTeX、Typst 和 Markdown 撰写研究论文。根据其 README，它在你自己的电脑上编译，把每个项目保存在 Git 仓库中，可从 Zotero 引用文献，并让合作者通过你自己托管的服务器共同编辑，还能配合 Claude Code、Codex 等 AI 智能体或本地 Ollama 模型使用。本解读基于官方网站、带发布说明的 GitHub 仓库以及 Oleafly Server 页面，阅读日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。
+- **Oleafly 是免费的开源（AGPL-3.0）桌面编辑器，面向 LaTeX、Typst 和 Markdown 论文，在你自己的电脑上编译，并提供 Git、Zotero、自托管实时协作和可选的 AI 智能体。** 它通过 GitHub 发布页的安装包安装，支持 macOS、Windows 和 Linux，并标注为测试版。PromptQuorum 没有测试过它，2026 年 12 月 23 日阅读时也没有找到运营公司、公司信息或服务条款页面。
+- 仓库创建于 2026 年 7 月；0.5.0 版发布于 2026 年 12 月 20 日。
+- 它在 [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) 上公开开发，仓库把它描述为开源 IDE 和在线 LaTeX 编辑器的替代品。仓库创建于 2026 年 7 月；0.5.0 版发布于 2026 年 12 月 20 日，主分支最近一次提交在 2026 年 12 月 22 日（GitHub，阅读于 2026 年 12 月 23 日），因此开发活跃，不适用停更项目警告。README 署名 Prajwal Murthy 和贡献者；PromptQuorum 没有找到公司、地址或公司信息，因此无法说明项目位于哪个国家。
+- 根据 README（阅读于 2026 年 12 月 23 日），Oleafly 现在把自己描述为桌面端的智能体开发环境。它还列出了名为 oleafly 的命令行工具、服务器开启浏览器访问后合作者可在浏览器中打开的网页视图、1,700 多个模板以及 22 种语言的界面。
+- 三个第三方软件目录页面（[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly) 和 [Position Is Everything](https://positioniseverything.net/tools/oleafly)，阅读于 2026 年 12 月 23 日）称，桌面应用没有实时共同编辑，团队通过 Git 或自己运行的服务器协作。这些页面的数据标注为 2026 年 9 月和 10 月，而 README 和发布说明更新；哪种描述符
+- v0.5.0 版提供适用于 Apple Silicon 和 Intel 的 macOS DMG、Windows 的 MSI 和 EXE 安装程序，以及适用于 x86_64 和 ARM64 的 Linux AppImage、DEB 和 RPM 包。发布页还附带应用内更新器所用的签名文件，README 称更新器会先校验签名再安装。
+- 请从 [GitHub 发布页](https://github.com/Oleafly/Oleafly/releases/latest)下载。PromptQuorum 没有运行这些安装程序，也没有核实它们是否经过操作系统的代码签名或公证。2026 年 12 月 23 日阅读时，网站上的条款、定价、关于、公司信息和联系页面返回“404”。
+- 单独的 Oleafly Server（实时协作所需）按其 README（阅读于 2026 年 12 月 23 日）要求一台 x86-64 或 ARM 的 Linux 机器、一个域名以及开放的 80 和 443 端口；安装脚本会检查 Docker，缺失时先询问再安装。
+- Linux x86-64 或 ARM、域名、80 和 443 端口
+- 命令行与浏览器：README 列出命令行工具 oleafly，命令包括 check、lint、mcp、ask、agent run 和 daemon，并称服务器开启浏览器访问后，合作者可在浏览器中编辑。
+- 文档与导入：除 LaTeX、Typst 和 Markdown 外还有 Quarto 和 Calepin 文档；XeLaTeX 和 LuaLaTeX，以及用于日文文档的 upLaTeX 或 pLaTeX；可从 Word、PDF、arXiv、Git 仓库或 Overleaf 导入，与在线服务的实时编辑标注为实验性；可导出为源文件 zip、PDF、Word、HTML、Markdown 和纯文本。
+- 近期版本（说明阅读于 2026 年 12 月 23 日）：0.4.15 增加了多窗口、分栏编辑器和用 whisper.cpp 的本地语音输入；0.5.0 增加了顶栏中每个窗格的按钮、对所选段落的 Ask AI、阿拉伯语、希伯来语和波斯语等从右到左的文本，以及作为内置智能体的 GitHub Copilot。
+- 语言：README 称界面提供 22 种语言，仓库中有日语（ja）和韩语（ko）等的界面文件。
+- 同一页面（阅读于 2026 年 12 月 23 日）称，文档无需到达服务器，严格的离线模式会让编译器完全不联网。README 的网络常见问题以这句结尾：“A local model keeps AI traffic on your computer.” PromptQuorum 没有测试离线模式，也没有测试本地模型的说法。
+- 不适合：只靠预检就想拿到正式无障碍合规证明的人。厂商的 Preflight 指南称，它无法判断替代文本是否有意义、阅读顺序是否合理、颜色对比度是否足够，正式的合规声明需用 veraPDF 或 PAC 2024 验证。
+- 未核实：Intel Mac、Windows on ARM 和较旧的 Linux 系统。两个第三方页面称没有列出面向 Intel Mac 或 Windows on ARM 的原生安装包，且 Linux 需要 glibc 2.39；v0.5.0 版列出 x64 的 DMG 和 x64 的 Windows 安装程序，README 写的是 glibc 2.35，PromptQuorum 没有测试其中任何一项。
+- 未核实：谁在运营该项目、位于哪个国家、有多少人在使用。2026 年 12 月 23 日阅读时没有找到公司、公司信息或服务条款页面；贡献者协议点名了一位维护者，但没有写明公司或国家。
+- 贡献代码前请先确认：贡献者协议允许维护者以其他条款授权你的贡献（见关于许可证的常见问题）。这是厂商的文本，不构成法律意见。
+- GitHub 列出了 2026 年 11 月 8 日的 0.4.11 版、11 月 13 日的 0.4.12 版、11 月 21 日的 0.4.13 版、11 月 29 日的 0.4.14 版、12 月 13 日的 0.4.15 版和 2026 年 12 月 20 日的 0.5.0 版，主分支最近的提交在 2026 年 12 月 22 日（阅读于 2026 年 12 月 23 日）。README 把项目标为测试版。
+- v0.5.0 版本提供：适用于 Apple Silicon 和 Intel 的 macOS DMG，Windows 的 MSI 和 EXE 安装程序，以及适用于 x86_64 和 ARM64 的 Linux AppImage、DEB 和 RPM 包；Linux 包需要 glibc 2.35 或更高版本。PromptQuorum 没有运行这些安装程序，也没有核实它们是否经过代码签名。
+- README 把该项目标为测试版，仓库创建于 2026 年 7 月，0.5.0 版发布于 2026 年 12 月 20 日，因此 PromptQuorum 无法保证其稳定性。建议先在项目副本上试用，确认你的模板能够编译，并备份好 Git 历史。
+- README 提到 Prajwal Murthy 和其他贡献者，代码公开在 GitHub 上。main 分支的最后一次提交在 2026 年 12 月 22 日。PromptQuorum 没有找到公司、法律声明或条款页面，因此无法说明该项目位于哪个国家。
+- Oleafly 采用什么许可证，贡献者协议写了什么？
+- GitHub 显示仓库为 AGPL-3.0，README 写的是 AGPL-3.0-or-later。CONTRIBUTING 页面（阅读于 2026 年 12 月 23 日）称，提交拉取请求即表示你同意 Contributor Licence Agreement，且协议“also lets the maintainer license your contribution under other terms”（大意：允许维护者以其他条款授权你的贡献）。协议点名 PrajwalS Venkateshmurthy 为 Maintainer，称他打算围绕 Oleafly 建立商业服务，把授权描述为不
+- README 称界面提供 22 种语言，仓库中有日语（ja）和韩语（ko）等的界面文件，其中也包括简体中文（zh-Hans）和繁体中文（zh-Hant）。对于日文文档，README 在 XeLaTeX 和 LuaLaTeX 之外还列出了 upLaTeX 和 pLaTeX 引擎。0.5.0 的发布说明增加了阿拉伯语、希伯来语和波斯语等从右到左的文本。PromptQuorum 没有测试应用如何处理中文、日文、韩文或阿拉伯文文本。
+- 从纸面上看，它覆盖面很广，开发也很活跃：2026 年 12 月 20 日发布 0.5.0 版，2026 年 12 月 22 日有提交。AI 部分为可选，README 称每项修改都以可撤销的差异形式出现。
+- 代价也很实在：项目处于测试版且只有几个月历史，没有找到公司、公司信息或服务条款页面，贡献者协议允许维护者以其他条款授权贡献（厂商文本，不构成法律意见），实时协作需要你托管服务器，PromptQuorum 也没有测试过任何功能。依赖它之前，先在项目副本上试用，并确认你投稿期刊的模板能够编译。
+- [Oleafly 官方网站](https://oleafly.com) — 功能与链接，阅读于 2026 年 12 月 23 日。
+- [隐私页面](https://oleafly.com/privacy) — 厂商关于数据和 AI 的说明，阅读于 2026 年 12 月 23 日。
+- [Oleafly Server 安全页面](https://oleafly.com/security) — 服务器现有功能和计划功能，阅读于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/Oleafly/Oleafly) — 许可证、创建日期和最近一次提交，阅读于 2026 年 12 月 23 日。
+- [README](https://github.com/Oleafly/Oleafly#readme) — 功能、平台和常见问题，阅读于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/Oleafly/Oleafly/releases) — 发布日期、安装包以及 0.4.15 和 0.5.0 版说明，阅读于 2026 年 12 月 23 日。
+- [Oleafly Server 仓库](https://github.com/Oleafly/oleafly-server) — 单独的协作服务器，阅读于 2026 年 12 月 23 日。
+- [Oleafly 更新日志](https://oleafly.com/changelog) — 0.5.0 版发布说明，阅读于 2026 年 12 月 23 日。
+- [CONTRIBUTING 页面](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — 关于贡献者协议的提示，阅读于 2026 年 12 月 23 日。
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — 协议文本，阅读于 2026 年 12 月 23 日。
+- [Preflight 指南](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — 预检能判断和不能判断的内容，阅读于 2026 年 12 月 23 日。
+- 第三方目录页面：[TechBloat](https://techbloat.com/software/oleafly)、[TechYorker](https://techyorker.com/products/oleafly) 和 [Position Is Everything](https://positioniseverything.net/tools/oleafly)，阅读于 2026 年 12 月 23 日；其数据标注为 2026 年 9 月和 10 月。另有两个目录网站返回 HTTP 403 和 429，PromptQuorum 无法核实其内容。
+- [Open Science Desktop 点评](/zh/power-local-llm/open-science-desktop-review) — 带智能体聊天和笔记本的桌面 AI 研究工作台。
+- [PapersGPT 点评](/zh/power-local-llm/papersgpt-review) — 用于与论文库对话的 Zotero 插件。
+- [SoloMD 点评](/zh/power-local-llm/solomd-review) — 桌面与移动端上带 AI 聊天的 Markdown 笔记。
+- [GenOffice 点评](/zh/power-local-llm/genoffice-review) — 免费开源的桌面办公套件，可处理 Word、Excel 和 PowerPoint 文件；AI 调用默认发送到云端服务商。
+- Oleafly 0.5.0은 LaTeX, Typst, Markdown으로 연구 논문을 쓰는 무료 데스크톱 편집기이며 라이선스는 AGPL-3.0입니다. README에 따르면 사용자의 컴퓨터에서 컴파일하고, 모든 프로젝트를 Git 저장소로 관리하며, Zotero에서 인용할 수 있고, 직접 호스팅하는 서버를 통해 공저자와 함께 편집할 수 있습니다. Claude Code, Codex 같은 AI 에이전트나 로컬 Ollama 모델과도 함께 쓸 수 있습니다. 이 리뷰는 공식 웹사이트, 릴리스 노트가 있는 GitHub 저장소, Oleafly Ser
+- **Oleafly는 LaTeX·Typst·Markdown 논문용 무료 오픈소스(AGPL-3.0) 데스크톱 편집기로, 사용자의 컴퓨터에서 컴파일하고 Git, Zotero, 자체 호스팅 실시간 공동 작업, 선택형 AI 에이전트를 더합니다.** GitHub 릴리스 패키지로 macOS, Windows, Linux에 설치하며 베타로 표기되어 있습니다. PromptQuorum은 테스트하지 않았고, 2026년 12월 23일에 읽은 범위에서는 운영 회사나 사업자 정보, 이용 약관 페이지는 찾지 못했습니다.
+- 저장소는 2026년 7월에 만들어졌고 버전 0.5.0은 2026년 12월 20일에 공개되었습니다.
+- [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly)에서 공개 개발되며, 저장소는 이를 온라인 LaTeX 편집기를 대체하는 오픈소스 IDE로 설명합니다. 저장소는 2026년 7월에 만들어졌고 버전 0.5.0은 2026년 12월 20일에 공개되었으며 메인 브랜치의 마지막 커밋은 2026년 12월 22일(GitHub, 2026년 12월 23일에 읽음)이므로 개발은 활발하고 방치된 프로젝트 경고는 해당하지 않습니다. README에는 Prajwal Murthy와 기여자가 명시되
+- 2026년 12월 23일에 읽은 README에 따르면 Oleafly는 이제 스스로를 데스크톱용 에이전트 개발 환경으로 설명합니다. 또한 oleafly라는 명령줄 도구, 서버에서 켜 두면 공저자가 브라우저에서 열 수 있는 웹 보기, 1,700개 이상의 템플릿, 22개 언어의 인터페이스를 나열합니다.
+- 제3자 소프트웨어 소개 페이지 세 곳([TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly), [Position Is Everything](https://positioniseverything.net/tools/oleafly))을 2026년 12월 23일에 읽었습니다. 이들은 데스크톱 앱에 실시간 공동 편집이 없고 팀은 Git이나 직접 운영하는 서버로 작업한다고 설명합니다. 페이지의 데이터는 2026
+- v0.5.0 릴리스에는 Apple Silicon과 Intel용 macOS DMG, Windows용 MSI와 EXE 설치 파일, x86_64와 ARM64용 Linux AppImage, DEB, RPM 패키지가 있습니다. 릴리스에는 앱 내 업데이터가 사용하는 서명 파일도 포함되어 있으며, README에 따르면 업데이터는 설치 전에 서명을 확인합니다.
+- [GitHub 릴리스 페이지](https://github.com/Oleafly/Oleafly/releases/latest)에서 내려받습니다. PromptQuorum은 설치 파일을 실행하지 않았으며 운영체제의 코드 서명이나 공증 여부도 확인하지 않았습니다. 2026년 12월 23일에 읽을 때 웹사이트의 이용 약관, 요금, 소개, 사업자 정보, 문의 페이지는 "404"를 반환했습니다.
+- 별도 프로젝트인 Oleafly Server(실시간 공동 작업에 필요)는 README(2026년 12월 23일에 읽음)에 따르면 x86-64 또는 ARM Linux 머신, 도메인 이름, 열려 있는 80번과 443번 포트를 요구합니다. 설치 스크립트는 Docker 유무를 확인하고 없으면 설치 전에 묻습니다.
+- Linux x86-64 또는 ARM, 도메인, 포트 80·443
+- 명령줄과 브라우저: README는 명령줄 도구 oleafly를 나열하며 check, lint, mcp, ask, agent run, daemon 같은 명령이 있고, 서버에서 브라우저 접근을 켜면 공저자가 브라우저에서 편집할 수 있다고 밝힙니다.
+- 문서와 가져오기: LaTeX, Typst, Markdown과 함께 Quarto와 Calepin 문서, XeLaTeX와 LuaLaTeX, 일본어 문서용 upLaTeX 또는 pLaTeX. Word, PDF, arXiv, Git 저장소, Overleaf에서 가져올 수 있으며 온라인 서비스와의 실시간 편집은 실험적으로 표기되어 있습니다. 내보내기는 소스 zip, PDF, Word, HTML, Markdown, 일반 텍스트입니다.
+- 최근 릴리스(노트는 2026년 12월 23일에 읽음): 0.4.15는 여러 창, 분할 편집기, whisper.cpp 기반 로컬 음성 입력을 추가했고, 0.5.0은 상단 바의 창별 버튼, 선택한 문단에 대한 Ask AI, 아랍어·히브리어·페르시아어 같은 오른쪽에서 왼쪽으로 쓰는 텍스트, 내장 에이전트로서의 GitHub Copilot을 추가했습니다.
+- 언어: README에 따르면 인터페이스는 22개 언어로 제공되며, 저장소에는 일본어(ja)와 한국어(ko) 등의 인터페이스 파일이 있습니다.
+- 같은 페이지(2026년 12월 23일에 읽음)는 문서가 서버에 닿을 필요가 없으며 엄격한 오프라인 모드에서는 컴파일러가 네트워크에서 완전히 분리된다고 밝힙니다. README의 네트워크 FAQ는 다음 문장으로 끝납니다: "A local model keeps AI traffic on your computer." PromptQuorum은 오프라인 모드와 로컬 모델에 관한 설명을 테스트하지 않았습니다.
+- 적합하지 않음: 프리플라이트만으로 공식적인 접근성 적합성 증명이 필요한 분. 제작사의 Preflight 가이드는 대체 텍스트가 의미 있는지, 읽기 순서가 타당한지, 색 대비가 충분한지는 판단할 수 없다고 밝히며, 공식 적합성 진술에는 veraPDF 또는 PAC 2024로 검증하라고 안내합니다.
+- 미확인: Intel Mac, Windows on ARM, 오래된 Linux. 제3자 페이지 두 곳은 Intel Mac과 Windows on ARM용 기본 패키지가 나열되어 있지 않고 Linux에는 glibc 2.39가 필요하다고 설명합니다. v0.5.0 릴리스에는 x64 DMG와 x64 Windows 설치 파일이 있고 README는 glibc 2.35를 명시하며, PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.
+- 미확인: 누가 프로젝트를 운영하는지, 어느 나라에 기반을 두는지, 몇 명이 쓰는지. 2026년 12월 23일에 읽은 범위에서는 회사, 사업자 정보, 이용 약관 페이지를 찾지 못했고, 기여자 계약에는 관리자(Maintainer)의 이름이 있으나 회사나 국가는 적혀 있지 않습니다.
+- 코드를 기여하기 전 확인할 점: 기여자 계약은 관리자가 귀하의 기여를 다른 조건으로 라이선스하도록 허용합니다(라이선스 FAQ 참조). 제작사의 문구이며 법률 자문이 아닙니다.
+- GitHub에는 2026년 11월 8일의 버전 0.4.11, 11월 13일의 0.4.12, 11월 21일의 0.4.13, 11월 29일의 0.4.14, 12월 13일의 0.4.15, 2026년 12월 20일의 0.5.0이 올라와 있고, 메인 브랜치에는 2026년 12월 22일까지 커밋이 있습니다(2026년 12월 23일에 읽음). README는 프로젝트를 베타로 표기합니다.
+- v0.5.0 릴리스에는 Apple Silicon과 Intel용 macOS DMG, Windows용 MSI와 EXE 설치 프로그램, x86_64와 ARM64용 Linux AppImage, DEB, RPM 패키지가 있습니다. Linux 패키지에는 glibc 2.35 이상이 필요합니다. 설치 프로그램은 PromptQuorum이 실행하지 않았고 코드 서명 여부도 확인하지 않았습니다.
+- README는 이 프로젝트를 베타로 표시하고 있으며, 저장소는 2026년 7월에 만들어졌고 버전 0.5.0은 2026년 12월 20일 것입니다. 따라서 PromptQuorum은 안정성을 보증할 수 없습니다. 먼저 프로젝트 사본으로 시험해 보고, 템플릿이 컴파일되는지 확인하며, Git 기록을 백업하십시오.
+- README에는 Prajwal Murthy와 기여자들이 명시되어 있고 코드는 GitHub에 공개되어 있습니다. main 브랜치의 마지막 커밋은 2026년 12월 22일입니다. PromptQuorum은 회사, 법적 고지, 이용약관 페이지를 찾지 못해 프로젝트가 어느 나라에 기반을 두는지 말할 수 없습니다.
+- Oleafly의 라이선스와 기여자 계약에는 무엇이 적혀 있습니까?
+- GitHub는 저장소에 AGPL-3.0을 표시하며 README는 AGPL-3.0-or-later라고 적습니다. CONTRIBUTING 페이지(2026년 12월 23일에 읽음)는 풀 리퀘스트를 열면 Contributor Licence Agreement에 동의하는 것이며 계약이 "also lets the maintainer license your contribution under other terms"(요지: 관리자가 기여를 다른 조건으로 라이선스할 수 있음)라고 밝힙니다. 계약은 PrajwalS Venkateshmurthy를 Main
+- 한국어 인터페이스와 한국어 문서를 지원합니까?
+- README에 따르면 인터페이스는 22개 언어로 제공되며, 저장소에는 한국어(ko) 번역 파일이 있고 README의 한국어 번역(README.ko.md)도 공개되어 있습니다. 일본어 문서용으로는 README가 XeLaTeX와 LuaLaTeX 외에 upLaTeX와 pLaTeX를 나열합니다. 0.5.0 릴리스 노트에는 아랍어, 히브리어, 페르시아어처럼 오른쪽에서 왼쪽으로 쓰는 텍스트가 추가되었습니다. 한국어, 일본어, 아랍어 텍스트를 앱이 어떻게 처리하는지는 PromptQuorum이 테스트하지 않았습니다.
+- 지면상 폭넓게 다루며 개발도 활발합니다. 2026년 12월 20일에 버전 0.5.0, 2026년 12월 22일에 커밋이 있었습니다. AI는 선택 사항이고, README에 따르면 모든 변경은 되돌릴 수 있는 diff로 나타납니다.
+- 절충점도 분명합니다. 프로젝트는 베타이고 몇 달밖에 되지 않았으며, 회사나 사업자 정보, 이용 약관 페이지는 찾지 못했고, 기여자 계약은 관리자가 기여를 다른 조건으로 라이선스하도록 허용하며(제작사의 문구이며 법률 자문이 아님), 실시간 공동 작업에는 직접 호스팅하는 서버가 필요하며, PromptQuorum은 아무것도 테스트하지 않았습니다. 의존하기 전에 프로젝트 사본으로 먼저 써 보고, 투고할 저널의 템플릿이 컴파일되는지 확인하십시오.
+- [Oleafly 웹사이트](https://oleafly.com) — 기능과 링크, 2026년 12월 23일에 읽음.
+- [개인정보 페이지](https://oleafly.com/privacy) — 데이터와 AI에 대한 제작사의 설명, 2026년 12월 23일에 읽음.
+- [Oleafly Server 보안 페이지](https://oleafly.com/security) — 서버의 현재 기능과 계획, 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/Oleafly/Oleafly) — 라이선스, 생성일, 마지막 커밋, 2026년 12월 23일에 읽음.
+- [README](https://github.com/Oleafly/Oleafly#readme) — 기능, 플랫폼, FAQ, 2026년 12월 23일에 읽음.
+- [GitHub 릴리스](https://github.com/Oleafly/Oleafly/releases) — 릴리스 날짜, 패키지, 0.4.15와 0.5.0 노트, 2026년 12월 23일에 읽음.
+- [Oleafly Server 저장소](https://github.com/Oleafly/oleafly-server) — 별도의 공동 작업 서버, 2026년 12월 23일에 읽음.
+- [Oleafly 변경 내역](https://oleafly.com/changelog) — 0.5.0 릴리스 노트, 2026년 12월 23일에 읽음.
+- [CONTRIBUTING 페이지](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — 기여자 계약 안내, 2026년 12월 23일에 읽음.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — 계약 본문, 2026년 12월 23일에 읽음.
+- [Preflight 가이드](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — 프리플라이트가 판단할 수 있는 것과 없는 것, 2026년 12월 23일에 읽음.
+- 제3자 소개 페이지: [TechBloat](https://techbloat.com/software/oleafly), [TechYorker](https://techyorker.com/products/oleafly), [Position Is Everything](https://positioniseverything.net/tools/oleafly), 2026년 12월 23일에 읽음. 데이터는 2026년 9월과 10월 것입니다. 다른 소개 사이트 두 곳은 HTTP 403과 429를 반환해 PromptQuorum이 내용을 확인할 수 없었습니
+- Oleafly 0.5.0 محرر مكتبي مجاني بترخيص AGPL-3.0 لكتابة الأبحاث العلمية بصيغ LaTeX وTypst وMarkdown. وبحسب ملف README، يجمّع المستند على جهازك، ويحفظ كل مشروع في مستودع Git، ويتيح الاقتباس من Zotero، ويمكّن المؤلفين المشاركين من التحرير معًا عبر خادم تستضيفه بنفسك، ويمكنه العمل مع وكلاء ذكاء اصطناعي م
+- **Oleafly محرر مكتبي مجاني ومفتوح المصدر (AGPL-3.0) لأبحاث LaTeX وTypst وMarkdown، مع Git وZotero وتعاون ذاتي الاستضافة ووكلاء ذكاء اصطناعي اختياريين.** وهو نسخة تجريبية. لم تختبره PromptQuorum، ولم تجد في 23 ديسمبر 2026 شركة أو بيانات قانونية أو صفحة شروط.
+- أُنشئ المستودع في يوليو 2026، وصدر الإصدار 0.5.0 في 20 ديسمبر 2026.
+- يُطوَّر علنًا على [github.com/Oleafly/Oleafly](https://github.com/Oleafly/Oleafly) ويصفه مستودعه بأنه بيئة تطوير مفتوحة المصدر وبديل لمحررات LaTeX عبر الإنترنت. أُنشئ المستودع في يوليو 2026، وظهر الإصدار 0.5.0 في 20 ديسمبر 2026، وكان آخر إيداع على الفرع الرئيسي في 22 ديسمبر 2026 (GitHub، قُرئ في 23 
+- بحسب ملف README (قُرئ في 23 ديسمبر 2026)، يصف Oleafly نفسه الآن بأنه بيئة تطوير وكيلية للحاسوب المكتبي. ويذكر أيضًا أداة سطر أوامر باسم oleafly، وعرض ويب يفتحه المؤلفون المشاركون في المتصفح عندما يفعّله الخادم، وأكثر من 1,700 قالب، وواجهة بـ 22 لغة.
+- تقول ثلاث صفحات برمجيات من جهات خارجية، قُرئت في 23 ديسمبر 2026 ([TechBloat](https://techbloat.com/software/oleafly) و[TechYorker](https://techyorker.com/products/oleafly) و[Position Is Everything](https://positioniseverything.net/tools/oleafly))، إن التطبيق المكتبي لا يوفّر تحريرًا مشتركًا مباشرًا 
+- يعرض الإصدار v0.5.0 ملف DMG لنظام macOS على Apple Silicon وIntel، وملفي MSI وEXE للتثبيت على Windows، وحزم AppImage وDEB وRPM لنظام Linux على x86_64 وARM64. وتتضمن الإصدارات أيضًا ملفات توقيع لأداة التحديث المدمجة، التي يقول README إنها تتحقق من التوقيع قبل تثبيت أي شيء.
+- نزّل من [صفحة إصدارات GitHub](https://github.com/Oleafly/Oleafly/releases/latest). لم تشغّل PromptQuorum المثبّتات ولم تتحقق مما إذا كان نظام التشغيل يعدّها موقَّعة أو موثَّقة. أعادت صفحات الموقع الخاصة بالشروط والأسعار والتعريف والبيانات القانونية والتواصل الرمز «404» عند قراءتها في 23 ديسمبر 2026.
+- يتطلب Oleafly Server المنفصل، الذي يحتاجه التعاون المباشر، بحسب README الخاص به (قُرئ في 23 ديسمبر 2026) جهاز Linux بمعمارية x86-64 أو ARM مع اسم نطاق ومنفذين 80 و443 مفتوحين؛ ويتحقق سكربت التثبيت من وجود Docker ويسأل قبل تثبيته.
+- Linux x86-64 أو ARM، نطاق، المنفذان 80 و443
+- **Oleafly في الأساس محرر ومُجمِّع لوثائق البحث العلمي؛ ويحيط به التعاون وGit والذكاء الاصطناعي.** كل ما يلي ادعاءات من الجهة المطوِّرة مأخوذة من README وملاحظات الإصدار.
+- سطر الأوامر والمتصفح: يذكر README أداة سطر أوامر باسم oleafly بأوامر مثل check وlint وmcp وask وagent run وdaemon، ويقول إن المؤلفين المشاركين يستطيعون التحرير في المتصفح عندما يُفعَّل الوصول عبر المتصفح في الخادم.
+- المستندات والاستيراد: مستندات Quarto وCalepin إلى جانب LaTeX وTypst وMarkdown؛ ومحركا XeLaTeX وLuaLaTeX، إضافةً إلى upLaTeX أو pLaTeX للمستندات اليابانية؛ والاستيراد من Word أو PDF أو arXiv أو مستودع Git أو Overleaf، مع وسم التحرير المباشر مع خدمة عبر الإنترنت بأنه تجريبي؛ والتصدير إلى zip للمصدر وP
+- إصدارات حديثة (ملاحظات قُرئت في 23 ديسمبر 2026): أضاف 0.4.15 نوافذ متعددة ومحررًا مقسّمًا وإملاءً محليًا عبر whisper.cpp؛ وأضاف 0.5.0 زرًّا لكل لوحة في الشريط العلوي، وAsk AI على مقطع محدد، ونصوصًا من اليمين إلى اليسار مثل العربية والعبرية والفارسية، وGitHub Copilot كوكيل مدمج.
+- اللغات: يقول README إن الواجهة متاحة بـ 22 لغة، ويضم المستودع ملفات واجهة للغتين اليابانية (ja) والكورية (ko) وغيرهما.
+- وتقول الصفحة نفسها (قُرئت في 23 ديسمبر 2026) إن المستندات لا يُشترط أن تصل إلى خادم، وإن وضع «عدم الاتصال» الصارم يُبقي المُجمِّع خارج الشبكة تمامًا. وتنتهي الأسئلة الشائعة عن الشبكة في README بالعبارة: «A local model keeps AI traffic on your computer.» لم تختبر PromptQuorum وضع عدم الاتصال ولا ما ق
+- غير مناسب: من يحتاج إلى شهادة رسمية لإمكانية الوصول من الفحص المسبق وحده. يقول دليل Preflight الصادر عن الجهة المطوِّرة إنه لا يستطيع الحكم على كون النص البديل ذا معنى أو على منطقية ترتيب القراءة أو على كفاية تباين الألوان، ويحيل إلى veraPDF أو PAC 2024 لإصدار بيان مطابقة رسمي.
+- لم يُتحقَّق منه: أجهزة Mac بمعالج Intel وWindows on ARM وأنظمة Linux الأقدم. تقول صفحتان من جهات خارجية إنه لا توجد حزمة أصلية مدرجة لأجهزة Mac بمعالج Intel أو لـ Windows on ARM وإن Linux يحتاج إلى glibc 2.39؛ بينما يسرد الإصدار v0.5.0 ملف DMG بمعمارية x64 وملفي تثبيت x64 لنظام Windows، ويذكر README
+- لم يُتحقَّق منه: من يدير المشروع، وفي أي بلد يقع، وكم شخصًا يستخدمه. لم تُعثر في 23 ديسمبر 2026 على شركة أو بيانات قانونية أو صفحة شروط؛ وتسمّي اتفاقية المساهمة مشرفًا (Maintainer) لكنها لا تذكر شركة ولا بلدًا.
+- تحقق قبل المساهمة بالشيفرة: تتيح اتفاقية المساهمة للمشرف ترخيص مساهمتك بشروط أخرى (انظر السؤال الشائع عن الترخيص). هذا نص الجهة المطوِّرة وليس استشارة قانونية.
+- يعرض GitHub الإصدار 0.4.11 في 8 نوفمبر 2026 والإصدار 0.4.12 في 13 نوفمبر والإصدار 0.4.13 في 21 نوفمبر والإصدار 0.4.14 في 29 نوفمبر والإصدار 0.4.15 في 13 ديسمبر والإصدار 0.5.0 في 20 ديسمبر 2026، مع إيداعات على الفرع الرئيسي حتى 22 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). ويصف README المشروع بأنه تجريبي.
+- يسرد الإصدار v0.5.0 ملف DMG لنظام macOS على Apple Silicon وIntel، وملفي MSI وEXE للتثبيت على Windows، وحزم AppImage وDEB وRPM لنظام Linux على x86_64 وARM64؛ وتتطلب حزم Linux الإصدار 2.35 من glibc أو أحدث. لم تشغّل PromptQuorum المثبّتات ولم تتحقق من توقيعها.
+- ليس لمشروع جديد، بحسب README: فمحركات Tectonic وTypst وPandoc مدمجة. أما التوزيعة الكاملة مثل TeX Live أو MacTeX أو MiKTeX أو TinyTeX فاختيارية وتتولى العمل عندما يحتاج إليها المشروع. لم تختبر PromptQuorum ما إذا كان قالب مجلتك يُجمَّع بنجاح.
+- يصنّف README المشروع على أنه تجريبي (beta)، وأُنشئ المستودع في يوليو 2026، والإصدار 0.5.0 بتاريخ 20 ديسمبر 2026، لذا لا تستطيع PromptQuorum الجزم باستقراره. جرّبه أولًا على نسخة من مشروع، وتحقق من أن قالبك يُجمَّع، واحتفظ بنسخة احتياطية من سجل Git.
+- يذكر README الاسم Prajwal Murthy والمساهمين، والشيفرة علنية على GitHub. وكان آخر commit في الفرع main في 22 ديسمبر 2026. لم تجد PromptQuorum شركة أو بيانات قانونية أو صفحة شروط، فلا تستطيع القول في أي بلد يقع المشروع.
+- ما ترخيص Oleafly، وماذا تقول اتفاقية المساهمة؟
+- يعرض GitHub الترخيص AGPL-3.0 للمستودع، ويذكر README الصيغة AGPL-3.0-or-later. وتقول صفحة CONTRIBUTING (قُرئت في 23 ديسمبر 2026) إن فتح طلب سحب يعني موافقتك على Contributor Licence Agreement، وإن الاتفاقية «also lets the maintainer license your contribution under other terms» (مضمونها: تتيح للمشرف تر
+- ما اللغات التي يدعمها Oleafly؟
+- يقول README إن الواجهة متاحة بـ 22 لغة، ويضم المستودع ملفات واجهة للغتين اليابانية (ja) والكورية (ko) وغيرهما. ولم تجد PromptQuorum ملف واجهة للعربية في شجرة ملفات المستودع التي قرأتها في 23 ديسمبر 2026، لكن README متوفر بترجمة عربية (README.ar.md). وتضيف ملاحظات الإصدار 0.5.0 دعم النص من اليمين إلى
+- على الورق يغطي الكثير، والتطوير نشط: الإصدار 0.5.0 في 20 ديسمبر 2026 وإيداع في 22 ديسمبر 2026. جانب الذكاء الاصطناعي اختياري، ويقول README إن كل تعديل يظهر على هيئة فروقات يمكنك التراجع عنها.
+- المقايضات حقيقية: المشروع تجريبي وعمره بضعة أشهر فقط، ولم تُعثر على شركة أو بيانات قانونية أو صفحة شروط، وتتيح اتفاقية المساهمة للمشرف ترخيص المساهمات بشروط أخرى (نص الجهة المطوِّرة وليس استشارة قانونية)، والتعاون المباشر يحتاج إلى خادم تستضيفه، ولم تختبر PromptQuorum أي شيء. جرّبه على نسخة من مشروع
+- [موقع Oleafly](https://oleafly.com) — الميزات والروابط، قُرئ في 23 ديسمبر 2026.
+- [صفحة الخصوصية](https://oleafly.com/privacy) — تصريحات الجهة المطوِّرة عن البيانات والذكاء الاصطناعي، قُرئت في 23 ديسمبر 2026.
+- [صفحة أمان Oleafly Server](https://oleafly.com/security) — ما يفعله الخادم وما هو مخطط له، قُرئت في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/Oleafly/Oleafly) — الترخيص وتاريخ الإنشاء وآخر إيداع، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/Oleafly/Oleafly#readme) — الميزات والمنصات والأسئلة الشائعة، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/Oleafly/Oleafly/releases) — تواريخ الإصدارات والحزم وملاحظات 0.4.15 و0.5.0، قُرئت في 23 ديسمبر 2026.
+- [مستودع Oleafly Server](https://github.com/Oleafly/oleafly-server) — خادم التعاون المنفصل، قُرئ في 23 ديسمبر 2026.
+- [سجل تغييرات Oleafly](https://oleafly.com/changelog) — ملاحظات الإصدار 0.5.0، قُرئ في 23 ديسمبر 2026.
+- [صفحة CONTRIBUTING](https://github.com/Oleafly/Oleafly/blob/main/CONTRIBUTING.md) — إشعار اتفاقية المساهمة، قُرئت في 23 ديسمبر 2026.
+- [Contributor Licence Agreement](https://github.com/Oleafly/Oleafly/blob/main/.github/CONTRIBUTING_CLA.md) — نص الاتفاقية، قُرئ في 23 ديسمبر 2026.
+- [دليل Preflight](https://github.com/Oleafly/Oleafly/blob/main/docs/Preflight.md) — ما تستطيع الفحوص المسبقة الحكم عليه وما لا تستطيع، قُرئ في 23 ديسمبر 2026.
+- صفحات من جهات خارجية: [TechBloat](https://techbloat.com/software/oleafly) و[TechYorker](https://techyorker.com/products/oleafly) و[Position Is Everything](https://positioniseverything.net/tools/oleafly)، قُرئت في 23 ديسمبر 2026؛ وبياناتها مؤرخة في سبتمبر وأكتوبر 2026. وأعاد موقعان آخران للقوائم الرم

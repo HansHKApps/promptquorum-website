@@ -13,6 +13,7 @@
 // in a later phase; translations + the noindex flip happen after that.
 
 import { ogLocale } from '@/lib/i18n/constants'
+import { stripInlineMarkdown } from '@/components/hub-template/emphasis'
 import { authorPerson, normalizeAuthor } from '@/lib/author'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
@@ -1054,7 +1055,7 @@ export async function buildHubPageElement(lang: Lang) {
     mainEntity: faq.map((entry) => ({
       '@type': 'Question',
       name: entry.q,
-      acceptedAnswer: { '@type': 'Answer', text: entry.a },
+      acceptedAnswer: { '@type': 'Answer', text: stripInlineMarkdown(entry.a) },
     })),
   }
 
