@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -139127,6 +139127,27 @@
       "ctr": 0.05714285714285714,
       "period": "28d to 2026-12-23"
     },
+    "deployedAt": null
+  },
+  {
+    "id": "8aec035a-6990-4422-9829-7b25ad51858d",
+    "slug": "/balcony-solar/best-balcony-solar-kits-2026",
+    "date": "2026-12-23T21:32:55.764Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "8 FAQ item(s)",
+        "new": "9 FAQ item(s)"
+      }
+    ],
+    "reason": "Added Bright Saver 180 W / 360 W kits (nonprofit, at cost per vendor) to the comparison in all 9 locales; budget claim updated, 1 new FAQ",
+    "queries": [
+      "cheap balcony solar kit",
+      "plug in solar kit cost",
+      "bright saver balcony solar kit",
+      "balcony solar kit renters"
+    ],
+    "baseline": null,
     "deployedAt": null
   }
 ]
