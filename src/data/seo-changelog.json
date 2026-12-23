@@ -132624,7 +132624,7 @@
       {
         "field": "ko.metaDescription",
         "old": "클라우드 GPU 시간당 비용: RTX 4090 $0.34부터, A100 80 GB $1.19–3.19, H100 $1.99–4.89. Runpod·Lambda 요금 기준.",
-        "new": "Runpod는 RTX 4090을 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시합니다. 2026-12-23에 읽었습니다."
+        "new": "Runpod는 RTX 4090을 시간당 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시합니다. 2026-12-23에 읽었습니다."
       }
     ],
     "reason": "Full refresh 2026-12-23: new provider rates read on pages, meta rewritten from GSC queries, stale Community prices removed",

@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpod lists no Community Cloud rates on its pricing page, and its docs say it is no longer accepting new Community Cloud hosts.',
           'Lambda lists H100 rates of $3.79/hr (PCIe) to $4.89/hr (SXM, 1 GPU) and no RTX 4090 or RTX 5090.',
-          'Marketplaces such as Vast.ai and Clore.ai show lower asking prices set by hosts; they change by the minute, so read the live listing.',
+          'In the snapshots read, marketplaces such as Vast.ai and Clore.ai show lower asking prices set by hosts; they change by the minute, so read the live listing.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Runpod\'s pricing page lists an RTX 4090 at $0.89/hr, an A100 80 GB at $2.09-2.19/hr and an H100 at $2.89-4.39/hr; Lambda lists H100 rates of $3.79-4.89/hr (both read on 23 December 2026).',
           'Runpod\'s pricing page lists no Community Cloud rates, and its docs say it is no longer accepting new Community Cloud hosts, so Community prices quoted on older pages may be out of date.',
-          'Marketplace asking prices are lower but host-set: aliteq lists a typical Vast.ai RTX 4090 at $0.45/hr (18 December 2026) and the Clore.ai review a median unrented RTX 4090 at $0.42/hr (23 December 2026).',
+          'In the snapshots read, marketplace asking prices are lower but host-set: aliteq lists a typical Vast.ai RTX 4090 at $0.45/hr (18 December 2026) and the Clore.ai review a median unrented RTX 4090 at $0.42/hr (23 December 2026).',
           'The hourly rate is not the whole bill: storage, stopped instances and data transfer are billed under each provider\'s own rules.',
         ],
       },
@@ -310,9 +310,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           'Germany: [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/), a dedicated server with an RTX PRO 4000 Blackwell SFF (24 GB), €214.00 per month or €0.3429 per hour excluding VAT, plus a €209 one-time setup fee.',
-          'Europe: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) lists an A100 80 GB from €2.019/hr (waiting list), an A40 at €0.685/hr and an A10 at €0.443/hr; the page does not state VAT treatment.',
-          'Japan: [Sakura Internet](https://ai.sakura.ad.jp/gpu/) lists 高火力DOK from ¥0.016 per second (¥57.6 per hour), tax included, billed per second, with V100 and H100 models; 高火力VRT starts at ¥481 per hour, billed hourly.',
-          'Korea: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) lists an L40S 48 GB server at ₩4,309 per hour and an L4 24 GB server at ₩1,447 per hour, VAT excluded.',
+          'Europe: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) lists an A100 80 GB from €2.019/hr, an A40 from €0.685/hr and an A10 from €0.443/hr, all marked "Join waiting list"; the page does not state VAT treatment.',
+          'Japan: [Sakura Internet](https://ai.sakura.ad.jp/gpu/) lists 高火力DOK from ¥0.016 per second (¥57.6 per hour), billed per second, with V100 and H100 models; 高火力VRT starts at ¥481 per hour, billed hourly; both prices include tax.',
+          'Korea: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) lists its smallest L40S 48 GB server (16 vCPU, 96 GB RAM) at ₩4,309 per hour and its smallest L4 24 GB server (4 vCPU, 48 GB RAM) at ₩1,447 per hour, VAT excluded; the base disk is billed separately and larger sizes cost more.',
           'Not read: the UpCloud and Vultr pricing pages returned an access error on 23 December 2026; see the [Vultr, DigitalOcean and UpCloud GPU comparison](/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpod nennt auf seiner Preisseite keine Community-Cloud-Preise, und laut Dokumentation nimmt Runpod keine neuen Community-Cloud-Hosts mehr auf.',
           'Lambda nennt für die H100 3,79 $/Std. (PCIe) bis 4,89 $/Std. (SXM, 1 GPU) und keine RTX 4090 oder RTX 5090.',
-          'Marktplätze wie Vast.ai und Clore.ai zeigen niedrigere Angebotspreise, die die Hosts festlegen; sie ändern sich minütlich, lesen Sie also das aktuelle Angebot.',
+          'In den gelesenen Momentaufnahmen zeigen Marktplätze wie Vast.ai und Clore.ai niedrigere Angebotspreise, die die Hosts festlegen; sie ändern sich minütlich, lesen Sie also das aktuelle Angebot.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Die Preisseite von Runpod nennt für die RTX 4090 0,89 $/Std., für eine A100 80 GB 2,09-2,19 $/Std. und für eine H100 2,89-4,39 $/Std.; Lambda nennt für die H100 3,79-4,89 $/Std. (beide gelesen am 23. Dezember 2026).',
           'Auf der Preisseite von Runpod stehen keine Community-Cloud-Preise, und laut Dokumentation nimmt Runpod keine neuen Community-Cloud-Hosts mehr auf; Community-Preise auf älteren Seiten können daher veraltet sein.',
-          'Marktplatz-Angebote sind günstiger, aber vom Host festgelegt: aliteq nennt für eine typische Vast.ai-RTX-4090 0,45 $/Std. (18. Dezember 2026), die Clore.ai-Rezension einen Median von 0,42 $/Std. für nicht vermietete RTX 4090 (23. Dezember 2026).',
+          'In den gelesenen Momentaufnahmen sind Marktplatz-Angebote günstiger, aber vom Host festgelegt: aliteq nennt für eine typische Vast.ai-RTX-4090 0,45 $/Std. (18. Dezember 2026), die Clore.ai-Rezension einen Median von 0,42 $/Std. für nicht vermietete RTX 4090 (23. Dezember 2026).',
           'Der Stundenpreis ist nicht die ganze Rechnung: Speicher, gestoppte Instanzen und Datentransfer werden bei jedem Anbieter nach eigenen Regeln berechnet.',
         ],
       },
@@ -697,9 +697,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           'Deutschland: [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/), ein Dedicated Server mit RTX PRO 4000 Blackwell SFF (24 GB), 214,00 € pro Monat oder 0,3429 € pro Stunde ohne USt., zuzüglich 209 € einmaliger Einrichtungsgebühr.',
-          'Europa: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) listet eine A100 80 GB ab 2,019 €/Std. (Warteliste), eine A40 für 0,685 €/Std. und eine A10 für 0,443 €/Std.; die Seite nennt die Umsatzsteuer nicht.',
-          'Japan: [Sakura Internet](https://ai.sakura.ad.jp/gpu/) listet 高火力DOK ab 0,016 ¥ pro Sekunde (57,6 ¥ pro Stunde), inklusive Steuer, sekundengenau abgerechnet, mit V100- und H100-Modellen; 高火力VRT beginnt bei 481 ¥ pro Stunde, stundenweise abgerechnet.',
-          'Korea: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) listet einen L40S-48-GB-Server für 4.309 ₩ pro Stunde und einen L4-24-GB-Server für 1.447 ₩ pro Stunde, ohne USt.',
+          'Europa: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) listet eine A100 80 GB ab 2,019 €/Std., eine A40 ab 0,685 €/Std. und eine A10 ab 0,443 €/Std., alle mit dem Hinweis „Join waiting list“ (Warteliste); die Seite nennt die Umsatzsteuer nicht.',
+          'Japan: [Sakura Internet](https://ai.sakura.ad.jp/gpu/) listet 高火力DOK ab 0,016 ¥ pro Sekunde (57,6 ¥ pro Stunde), sekundengenau abgerechnet, mit V100- und H100-Modellen; 高火力VRT beginnt bei 481 ¥ pro Stunde, stundenweise abgerechnet; beide Preise inklusive Steuer.',
+          'Korea: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) listet als kleinste Konfiguration einen L40S-48-GB-Server (16 vCPU, 96 GB RAM) für 4.309 ₩ pro Stunde und einen L4-24-GB-Server (4 vCPU, 48 GB RAM) für 1.447 ₩ pro Stunde, ohne USt.; der Basisdatenträger wird separat berechnet, größere Konfigurationen kosten mehr.',
           'Nicht gelesen: Die Preisseiten von UpCloud und Vultr lieferten am 23. Dezember 2026 einen Zugriffsfehler; siehe den [Vergleich Vultr, DigitalOcean und UpCloud](/de/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'Lectures associées', anchor: '#related' },
     ],
     intro:
-      'En 2026, le prix d\'un GPU cloud dépend de la carte, de la variante (PCIe, SXM ou NVL), du fournisseur et du type d\'hôte : cloud géré ou marketplace. Cette page présente les tarifs horaires que Runpod, Lambda et d\'autres fournisseurs publient sur leurs propres pages, et ce que ces tarifs n\'incluent pas. Tous les chiffres ont été lus le 23 décembre 2026 ; PromptQuorum n\'a loué ni mesuré aucun de ces services.',
+      'En 2026, le prix d\'un GPU cloud dépend de la carte, de la variante (PCIe, SXM ou NVL), du fournisseur et du type d\'hôte : cloud géré ou marketplace. Cette page présente les tarifs horaires que Runpod, Lambda et d\'autres fournisseurs publient sur leurs propres pages, et ce que ces tarifs n\'incluent pas. Tous les chiffres ont été lus le 23 décembre 2026 ; PromptQuorum n\'a ni loué ni mesuré aucun de ces services.',
     quickAnswerTop: {
       fr: {
         question: 'Combien coûte un GPU cloud par heure en 2026 ?',
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpod n\'affiche aucun tarif Community Cloud sur sa page de tarifs, et sa documentation indique qu\'il n\'accepte plus de nouveaux hôtes Community Cloud.',
           'Lambda indique la H100 de 3,79 $/h (PCIe) à 4,89 $/h (SXM, 1 GPU), et ne liste ni RTX 4090 ni RTX 5090.',
-          'Les marketplaces comme Vast.ai et Clore.ai affichent des prix demandés plus bas, fixés par les hôtes ; ils changent à la minute, lisez donc l\'offre en direct.',
+          'Dans les relevés lus, les marketplaces comme Vast.ai et Clore.ai affichent des prix demandés plus bas, fixés par les hôtes ; ils changent à la minute, lisez donc l\'offre en direct.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -836,7 +836,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'La page de tarifs de Runpod indique la RTX 4090 à 0,89 $/h, l\'A100 80 GB à 2,09-2,19 $/h et la H100 à 2,89-4,39 $/h ; Lambda indique la H100 à 3,79-4,89 $/h (pages lues le 23 décembre 2026).',
           'La page de tarifs de Runpod n\'affiche aucun tarif Community Cloud, et sa documentation indique qu\'il n\'accepte plus de nouveaux hôtes Community Cloud ; les prix Community cités sur d\'anciennes pages peuvent donc être périmés.',
-          'Les prix des marketplaces sont plus bas mais fixés par les hôtes : aliteq indique une RTX 4090 Vast.ai typique à 0,45 $/h (18 décembre 2026) et l\'avis sur Clore.ai une médiane de 0,42 $/h pour les RTX 4090 non louées (23 décembre 2026).',
+          'Dans les relevés lus, les prix des marketplaces sont plus bas mais fixés par les hôtes : aliteq indique une RTX 4090 Vast.ai typique à 0,45 $/h (18 décembre 2026) et l\'avis sur Clore.ai une médiane de 0,42 $/h pour les RTX 4090 non louées (23 décembre 2026).',
           'Le tarif horaire n\'est pas toute la facture : le stockage, les instances arrêtées et le transfert de données sont facturés selon les règles de chaque fournisseur.',
         ],
       },
@@ -1084,16 +1084,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           'Allemagne : [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/), un serveur dédié avec une RTX PRO 4000 Blackwell SFF (24 GB), 214,00 € par mois ou 0,3429 € par heure hors TVA, plus 209 € de frais d\'installation uniques.',
-          'Europe : [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) liste une A100 80 GB à partir de 2,019 €/h (liste d\'attente), une A40 à 0,685 €/h et une A10 à 0,443 €/h ; la page n\'indique pas le traitement de la TVA.',
-          'Japon : [Sakura Internet](https://ai.sakura.ad.jp/gpu/) liste 高火力DOK à partir de 0,016 ¥ par seconde (57,6 ¥ par heure), taxe comprise, facturé à la seconde, avec des modèles V100 et H100 ; 高火力VRT commence à 481 ¥ par heure, facturé à l\'heure.',
-          'Corée : [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) liste un serveur L40S 48 GB à 4 309 ₩ par heure et un serveur L4 24 GB à 1 447 ₩ par heure, hors TVA.',
+          'Europe : [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) liste une A100 80 GB à partir de 2,019 €/h, une A40 à partir de 0,685 €/h et une A10 à partir de 0,443 €/h, toutes avec la mention « Join waiting list » (liste d\'attente) ; la page n\'indique pas le traitement de la TVA.',
+          'Japon : [Sakura Internet](https://ai.sakura.ad.jp/gpu/) liste 高火力DOK à partir de 0,016 ¥ par seconde (57,6 ¥ par heure), facturé à la seconde, avec des modèles V100 et H100 ; 高火力VRT commence à 481 ¥ par heure, facturé à l\'heure ; les deux prix s\'entendent taxe comprise.',
+          'Corée : [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) liste, en configuration d\'entrée, un serveur L40S 48 GB (16 vCPU, 96 GB de RAM) à 4 309 ₩ par heure et un serveur L4 24 GB (4 vCPU, 48 GB de RAM) à 1 447 ₩ par heure, hors TVA ; le disque de base est facturé à part et les configurations plus grandes coûtent plus cher.',
           'Non lu : les pages de tarifs d\'UpCloud et de Vultr ont renvoyé une erreur d\'accès le 23 décembre 2026 ; voir la [comparaison Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
       methodology: {
         id: 'methodology',
         title: 'Comment cette page a été construite',
-        content: '**PromptQuorum n\'a loué ni mesuré aucun de ces services.** Cette page repose sur des pages de fournisseurs et des documentations lues le 23 décembre 2026.',
+        content: '**PromptQuorum n\'a ni loué ni mesuré aucun de ces services.** Cette page repose sur des pages de fournisseurs et des documentations lues le 23 décembre 2026.',
         items: [
           '**Indiqué par le fournisseur :** tarifs, facturation et conditions de stockage tirés des pages de tarifs et des documentations de Runpod, Lambda, DigitalOcean, Vast.ai, Hetzner, Cherry Servers, Sakura Internet et NAVER Cloud (liens dans les sections ci-dessus).',
           '**Sources tierces ou données de marketplace :** l\'instantané Vast.ai d\'aliteq, la taille du fichier sur Hugging Face et les annonces Clore.ai telles que les tabule l\'avis sur Clore.ai. PromptQuorum ne les a pas vérifiés.',
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpodは料金ページにCommunity Cloudの料金を載せておらず、ドキュメントでは新規のCommunity Cloudホストの受け入れを終了したと説明しています。',
           'LambdaはH100を$3.79/時間（PCIe）から$4.89/時間（SXM、1 GPU）まで掲載しており、RTX 4090とRTX 5090は掲載していません。',
-          'Vast.aiやClore.aiのようなマーケットプレイスはホストが決めた低めの希望価格を表示しますが、分単位で変わるため、最新の掲載内容を確認してください。',
+          '読み取ったスナップショットでは、Vast.aiやClore.aiのようなマーケットプレイスはホストが決めた低めの希望価格を表示していますが、分単位で変わるため、最新の掲載内容を確認してください。',
         ],
         updatedDate: '2026-12-23',
       },
@@ -1223,7 +1223,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Runpodの料金ページはRTX 4090を$0.89/時間、A100 80 GBを$2.09-2.19/時間、H100を$2.89-4.39/時間と掲載し、LambdaはH100を$3.79-4.89/時間と掲載しています（どちらも2026年12月23日に読み取りました）。',
           'Runpodの料金ページにCommunity Cloudの料金はなく、ドキュメントでは新規のCommunity Cloudホストを受け付けていないと説明しています。古いページに載っているCommunity価格は現在と異なる可能性があります。',
-          'マーケットプレイスの希望価格は低めですが、ホストが決めます。aliteqは一般的なVast.aiのRTX 4090を$0.45/時間（2026年12月18日）、Clore.aiのレビューは未レンタルのRTX 4090の中央値を$0.42/時間（2026年12月23日）としています。',
+          '読み取ったスナップショットでは、マーケットプレイスの希望価格は低めですが、ホストが決めます。aliteqは一般的なVast.aiのRTX 4090を$0.45/時間（2026年12月18日）、Clore.aiのレビューは未レンタルのRTX 4090の中央値を$0.42/時間（2026年12月23日）としています。',
           '時間料金だけが請求額ではありません。ストレージ、停止中のインスタンス、データ転送の扱いは事業者ごとに異なります。',
         ],
       },
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'クイックアンサー：モデルに合うカードを選ぶ',
         content: [
-          '<strong>カードはモデルが必要とするVRAMで決まり、時間料金はその次です。</strong>PromptQuorumの見立てでは、13Bモデルのために H100を借りると、ジョブが使わないメモリ分まで支払うことになります。',
+          '<strong>カードはモデルが必要とするVRAMで決まり、時間料金はその次です。</strong>PromptQuorumの見立てでは、13BモデルのためにH100を借りると、ジョブが使わないメモリ分まで支払うことになります。',
           '7B-13Bの推論では、RTX 4090のような24 GBカード（Runpodで$0.89/時間、2026年12月23日に読み取り）やマーケットプレイスのホストが一般的な出発点です。Llama 3.3 70BのQ4_K_Mファイルは約42.5 GBです（[Hugging FaceのbartowskiのGGUF](https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF)）。PromptQuorumの見立てでは、48 GBカード（RTX A6000、Runpodで$0.69/時間）はコンテキストキャッシュを加えると余裕が少なく、80 GBカード（A100 PCIe、$2.09/時間）なら余裕があります。',
           '学習やレイテンシに敏感な運用では、H100は$2.89/時間（Runpod PCIe）から$4.89/時間（Lambda、1 GPU SXM）です。見合うかどうかは、掲載料金ではなく実測したスループットで決まります。',
         ],
@@ -1470,10 +1470,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>米国外の事業者は、現地通貨で課金し、データセンターの所在地を示していることが多くあります。</strong>以下の数値は各社のページから2026年12月23日に読み取ったもので、税の扱いはページに記載がある場合のみ示しています。データを特定の地域に置く必要がある場合、所在地の判断はご自身の法的助言に従ってください。[EU GDPRとクラウドGPU：Hetzner・Scaleway・OVHcloud](/ja/local-llms/eu-cloud-gpu-gdpr-2026)も参照してください（法的助言ではありません）。',
         ],
         items: [
-          '日本：[さくらインターネット](https://ai.sakura.ad.jp/gpu/)は、高火力DOKを0.016円/秒（57.6円/時間）から、税込、秒単位課金で掲載しており、V100とH100のモデルがあります。高火力VRTは481円/時間から、時間単位課金です。',
+          '日本：[さくらインターネット](https://ai.sakura.ad.jp/gpu/)は、高火力DOKを0.016円/秒（57.6円/時間）から、秒単位課金で掲載しており、V100とH100のモデルがあります。高火力VRTは481円/時間から、時間単位課金です。どちらも税込です。',
           'ドイツ：[Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/)は、RTX PRO 4000 Blackwell SFF（24 GB）搭載の専用サーバーで、月額€214.00または1時間あたり€0.3429（いずれも付加価値税別）、ほかに初期費用€209です。',
-          '欧州：[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)は、A100 80 GBを€2.019/時間から（順番待ち）、A40を€0.685/時間、A10を€0.443/時間で掲載しています。ページに税の扱いの記載はありません。',
-          '韓国：[NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)は、L40S 48 GBサーバーを1時間あたり4,309ウォン、L4 24 GBサーバーを1時間あたり1,447ウォンで掲載しています（付加価値税別）。',
+          '欧州：[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)は、A100 80 GBを€2.019/時間から、A40を€0.685/時間から、A10を€0.443/時間からで掲載し、いずれも「Join waiting list」（順番待ち）の表示です。ページに税の扱いの記載はありません。',
+          '韓国：[NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)は、最小構成のL40S 48 GBサーバー（16 vCPU、メモリ96 GB）を1時間あたり4,309ウォン、最小構成のL4 24 GBサーバー（4 vCPU、メモリ48 GB）を1時間あたり1,447ウォンで掲載しています（付加価値税別）。基本ディスクは別料金で、大きい構成はより高くなります。',
           '未確認：UpCloudとVultrの料金ページは2026年12月23日にアクセスエラーとなりました。[Vultr・DigitalOcean・UpCloudのGPU比較](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)を参照してください。',
         ],
       },
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**事業者の記載：**Runpod、Lambda、DigitalOcean、Vast.ai、Hetzner、Cherry Servers、さくらインターネット、NAVER Cloudの料金、課金、ストレージの条件は、各社の料金ページとドキュメントによります（リンクは上の各セクション）。',
           '**第三者またはマーケットプレイスのデータ：**aliteqのVast.aiスナップショット、Hugging Faceのファイルサイズ、Clore.aiのレビューが表にしたClore.aiの掲載内容です。PromptQuorumは検証していません。',
-          '**未確認：**Vast.aiのGPUごとの最新オファー、UpCloudとVultrの料金（2026年12月23日にアクセスエラー）、各事業者の稼働率、速度、在庫。',
+          '**未確認：**Vast.aiのGPUごとの最新オファー、UpCloudとVultrの料金（2026年12月23日にアクセスエラー）、各事業者の稼働率、速度、提供状況。',
           '**計算：**月額、ジョブ単位、損益分岐の数値は、記載された料金と仮定した時間から計算した値です。',
           '**料金は変わります：**事業者は料金を改定します。借りる前に各社のページを確認してください。',
         ],
@@ -1598,7 +1598,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpod的价格页没有列出Community Cloud价格，其文档称不再接受新的Community Cloud主机。',
           'Lambda标注H100为$3.79/小时（PCIe）至$4.89/小时（SXM，1块GPU），没有列出RTX 4090或RTX 5090。',
-          'Vast.ai和Clore.ai等市场平台显示由主机设定的较低挂牌价，这些价格每分钟都在变化，请查看实时报价。',
+          '在读取的快照中，Vast.ai和Clore.ai等市场平台显示由主机设定的较低挂牌价，这些价格每分钟都在变化，请查看实时报价。',
         ],
         updatedDate: '2026-12-23',
       },
@@ -1610,7 +1610,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Runpod价格页标注RTX 4090为$0.89/小时，A100 80 GB为$2.09-2.19/小时，H100为$2.89-4.39/小时；Lambda标注H100为$3.79-4.89/小时（均读取于2026年12月23日）。',
           'Runpod的价格页没有列出Community Cloud价格，其文档称不再接受新的Community Cloud主机，因此旧页面上引用的Community价格可能已经过时。',
-          '市场平台的挂牌价更低，但由主机设定：aliteq给出Vast.ai上典型RTX 4090为$0.45/小时（2026年12月18日），Clore.ai点评给出未出租RTX 4090的中位数为$0.42/小时（2026年12月23日）。',
+          '在读取的快照中，市场平台的挂牌价更低，但由主机设定：aliteq给出Vast.ai上典型RTX 4090为$0.45/小时（2026年12月18日），Clore.ai点评给出未出租RTX 4090的中位数为$0.42/小时（2026年12月23日）。',
           '每小时价格不是全部账单：存储、已停止的实例和数据传输，各供应商按各自的规则计费。',
         ],
       },
@@ -1682,7 +1682,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'marketplace',
         title: '市场平台价格：Vast.ai和Clore.ai',
         content: [
-          '<strong>市场平台的价格由主机设定并随供需变化，因此没有统一的标价。</strong>[Vast.ai的CLI页面](https://vast.ai/developers/cli)宣称GPU“起价$0.14/小时（竞价）和$0.50/小时（按需）”，这是一个下限，并不对应某一款显卡；其价格页没有列出每块GPU的价格（读取于2026年12月23日）。',
+          '<strong>市场平台的价格由主机设定并随供需变化，因此没有统一的标价。</strong>[Vast.ai的CLI页面](https://vast.ai/developers/cli)标示GPU“起价$0.14/小时（竞价）和$0.50/小时（按需）”，这是一个下限，并不对应某一款显卡；其价格页没有列出每块GPU的价格（读取于2026年12月23日）。',
           '下表混合了两个不能直接比较的来源。Vast.ai一列是[aliteq](https://aliteq.com/vast-ai-review)发布的2026年12月18日每小时数据中的典型（中位数）按需报价；aliteq运营着Vast.ai的推荐页面，PromptQuorum没有核实这些数字。Clore.ai各列来自其公开市场API的挂牌数据，由[Clore.ai点评](/zh/power-local-llm/clore-ai-review)汇总成表（读取于2026年12月23日）；“最低”包含可能已被租走的挂牌，该点评中没有空闲的A100 80 GB PCIe挂牌。',
         ],
         columns: ['GPU', 'Vast.ai典型（aliteq）', 'Clore.ai最低', 'Clore.ai中位数（空闲）'],
@@ -1858,9 +1858,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           '德国：[Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/)是搭载RTX PRO 4000 Blackwell SFF（24 GB）的专用服务器，每月€214.00或每小时€0.3429（均不含增值税），另有€209的一次性开通费。',
-          '欧洲：[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)列出A100 80 GB起价€2.019/小时（需排队等候）、A40为€0.685/小时、A10为€0.443/小时；页面没有说明增值税处理方式。',
-          '日本：[Sakura Internet（さくらインターネット）](https://ai.sakura.ad.jp/gpu/)列出高火力DOK起价¥0.016/秒（¥57.6/小时），含税，按秒计费，提供V100和H100型号；高火力VRT起价¥481/小时，按小时计费。',
-          '韩国：[NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)列出L40S 48 GB服务器每小时₩4,309，L4 24 GB服务器每小时₩1,447，均不含增值税。',
+          '欧洲：[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)列出A100 80 GB起价€2.019/小时、A40起价€0.685/小时、A10起价€0.443/小时，三者均标注“Join waiting list”（需排队等候）；页面没有说明增值税处理方式。',
+          '日本：[Sakura Internet（さくらインターネット）](https://ai.sakura.ad.jp/gpu/)列出高火力DOK起价¥0.016/秒（¥57.6/小时），按秒计费，提供V100和H100型号；高火力VRT起价¥481/小时，按小时计费；两项价格均含税。',
+          '韩国：[NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)列出入门配置的L40S 48 GB服务器（16个vCPU、96 GB内存）每小时₩4,309，入门配置的L4 24 GB服务器（4个vCPU、48 GB内存）每小时₩1,447，均不含增值税；基础磁盘另行计费，更大配置价格更高。',
           '未读取：UpCloud和Vultr的价格页在2026年12月23日返回访问错误；参见[Vultr、DigitalOcean与UpCloud GPU对比](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。',
         ],
       },
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**供应商自述：**Runpod、Lambda、DigitalOcean、Vast.ai、Hetzner、Cherry Servers、Sakura Internet和NAVER Cloud的价格、计费和存储条款，取自它们各自的价格页和文档（链接见上文各节）。',
           '**第三方或市场平台数据：**aliteq的Vast.ai快照、Hugging Face上的文件大小，以及由Clore.ai点评汇总的Clore.ai挂牌数据。PromptQuorum没有核实这些数据。',
-          '**未核实：**Vast.ai每块GPU的实时报价、UpCloud和Vultr的价格（2026年12月23日访问出错），以及任何供应商的可用时间、速度和库存。',
+          '**未核实：**Vast.ai每块GPU的实时报价、UpCloud和Vultr的价格（2026年12月23日访问出错），以及任何供应商的正常运行时间、速度和可用性。',
           '**计算：**按月、按任务和回本点的数字，是根据所列价格和假设小时数算出的。',
           '**价格会变：**供应商会调整价格；租用前请查看其页面。',
         ],
@@ -1985,7 +1985,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'A Runpod não lista preços da Community Cloud em sua página de preços, e a documentação diz que ela não aceita mais novos hosts da Community Cloud.',
           'A Lambda lista a H100 de US$ 3,79/h (PCIe) a US$ 4,89/h (SXM, 1 GPU) e não lista RTX 4090 nem RTX 5090.',
-          'Marketplaces como Vast.ai e Clore.ai mostram preços pedidos mais baixos, definidos pelos hosts; eles mudam a cada minuto, então leia a oferta ao vivo.',
+          'Nos instantâneos lidos, marketplaces como Vast.ai e Clore.ai mostram preços pedidos mais baixos, definidos pelos hosts; eles mudam a cada minuto, então leia a oferta ao vivo.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -1997,7 +1997,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'A página de preços da Runpod lista a RTX 4090 a US$ 0,89/h, a A100 80 GB a US$ 2,09-2,19/h e a H100 a US$ 2,89-4,39/h; a Lambda lista a H100 a US$ 3,79-4,89/h (lidas em 23 de dezembro de 2026).',
           'A página de preços da Runpod não lista preços da Community Cloud, e a documentação diz que ela não aceita mais novos hosts da Community Cloud; por isso, preços Community citados em páginas antigas podem estar desatualizados.',
-          'Os preços pedidos nos marketplaces são menores, mas definidos pelos hosts: a aliteq lista uma RTX 4090 típica na Vast.ai a US$ 0,45/h (18 de dezembro de 2026) e a análise da Clore.ai uma mediana de US$ 0,42/h para RTX 4090 não alugadas (23 de dezembro de 2026).',
+          'Nos instantâneos lidos, os preços pedidos nos marketplaces são menores, mas definidos pelos hosts: a aliteq lista uma RTX 4090 típica na Vast.ai a US$ 0,45/h (18 de dezembro de 2026) e a análise da Clore.ai uma mediana de US$ 0,42/h para RTX 4090 não alugadas (23 de dezembro de 2026).',
           'O preço por hora não é a conta inteira: armazenamento, instâncias paradas e transferência de dados são cobrados pelas regras de cada provedor.',
         ],
       },
@@ -2245,9 +2245,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           'Alemanha: [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/), um servidor dedicado com RTX PRO 4000 Blackwell SFF (24 GB), € 214,00 por mês ou € 0,3429 por hora sem IVA, mais € 209 de taxa de instalação única.',
-          'Europa: a [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) lista uma A100 80 GB a partir de € 2,019/h (lista de espera), uma A40 a € 0,685/h e uma A10 a € 0,443/h; a página não informa o tratamento de impostos.',
-          'Japão: a [Sakura Internet](https://ai.sakura.ad.jp/gpu/) lista o 高火力DOK a partir de ¥ 0,016 por segundo (¥ 57,6 por hora), com impostos incluídos, cobrado por segundo, com modelos V100 e H100; o 高火力VRT começa em ¥ 481 por hora, cobrado por hora.',
-          'Coreia: a [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) lista um servidor L40S de 48 GB a ₩ 4.309 por hora e um servidor L4 de 24 GB a ₩ 1.447 por hora, sem impostos.',
+          'Europa: a [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) lista uma A100 80 GB a partir de € 2,019/h, uma A40 a partir de € 0,685/h e uma A10 a partir de € 0,443/h, todas com a indicação "Join waiting list" (lista de espera); a página não informa o tratamento de impostos.',
+          'Japão: a [Sakura Internet](https://ai.sakura.ad.jp/gpu/) lista o 高火力DOK a partir de ¥ 0,016 por segundo (¥ 57,6 por hora), cobrado por segundo, com modelos V100 e H100; o 高火力VRT começa em ¥ 481 por hora, cobrado por hora; ambos os preços incluem impostos.',
+          'Coreia: a [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) lista, como configuração de entrada, um servidor L40S de 48 GB (16 vCPUs, 96 GB de RAM) a ₩ 4.309 por hora e um servidor L4 de 24 GB (4 vCPUs, 48 GB de RAM) a ₩ 1.447 por hora, sem IVA (VAT); o disco base é cobrado à parte e configurações maiores custam mais.',
           'Não lido: as páginas de preços da UpCloud e da Vultr retornaram erro de acesso em 23 de dezembro de 2026; veja a [comparação Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Informado pelo provedor:** preços, cobrança e condições de armazenamento das páginas de preços e documentações de Runpod, Lambda, DigitalOcean, Vast.ai, Hetzner, Cherry Servers, Sakura Internet e NAVER Cloud (links nas seções acima).',
           '**Fontes de terceiros ou dados de marketplace:** o instantâneo da Vast.ai da aliteq, o tamanho do arquivo no Hugging Face e os anúncios da Clore.ai como tabulados na análise da Clore.ai. A PromptQuorum não os verificou.',
-          '**Não verificado:** ofertas ao vivo da Vast.ai por GPU, preços da UpCloud e da Vultr (erro de acesso em 23 de dezembro de 2026) e a disponibilidade, a velocidade e o estoque de qualquer provedor.',
+          '**Não verificado:** ofertas ao vivo da Vast.ai por GPU, preços da UpCloud e da Vultr (erro de acesso em 23 de dezembro de 2026) e o tempo de atividade, a velocidade e a disponibilidade de qualquer provedor.',
           '**Conta:** os valores mensais, por job e de ponto de equilíbrio são cálculos a partir dos preços informados e de horas supostas.',
           '**Os preços mudam:** os provedores alteram seus preços; confira as páginas antes de alugar.',
         ],
@@ -2372,7 +2372,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpod no lista precios de Community Cloud en su página de precios, y su documentación dice que ya no acepta nuevos hosts de Community Cloud.',
           'Lambda indica la H100 desde 3,79 $/h (PCIe) hasta 4,89 $/h (SXM, 1 GPU) y no lista RTX 4090 ni RTX 5090.',
-          'Marketplaces como Vast.ai y Clore.ai muestran precios solicitados más bajos, fijados por los hosts; cambian cada minuto, así que lee la oferta en vivo.',
+          'En las instantáneas leídas, marketplaces como Vast.ai y Clore.ai muestran precios solicitados más bajos, fijados por los hosts; cambian cada minuto, así que lee la oferta en vivo.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -2384,7 +2384,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'La página de precios de Runpod indica la RTX 4090 a 0,89 $/h, la A100 80 GB a 2,09-2,19 $/h y la H100 a 2,89-4,39 $/h; Lambda indica la H100 a 3,79-4,89 $/h (leídas el 23 de diciembre de 2026).',
           'La página de precios de Runpod no lista precios de Community Cloud, y su documentación dice que ya no acepta nuevos hosts de Community Cloud; por eso, los precios Community citados en páginas antiguas pueden estar desactualizados.',
-          'Los precios solicitados en marketplaces son más bajos, pero los fijan los hosts: aliteq indica una RTX 4090 típica en Vast.ai a 0,45 $/h (18 de diciembre de 2026) y la reseña de Clore.ai una mediana de 0,42 $/h para RTX 4090 sin alquilar (23 de diciembre de 2026).',
+          'En las instantáneas leídas, los precios solicitados en marketplaces son más bajos, pero los fijan los hosts: aliteq indica una RTX 4090 típica en Vast.ai a 0,45 $/h (18 de diciembre de 2026) y la reseña de Clore.ai una mediana de 0,42 $/h para RTX 4090 sin alquilar (23 de diciembre de 2026).',
           'El precio por hora no es toda la factura: el almacenamiento, las instancias detenidas y la transferencia de datos se cobran según las reglas de cada proveedor.',
         ],
       },
@@ -2632,9 +2632,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           'Alemania: [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/), un servidor dedicado con RTX PRO 4000 Blackwell SFF (24 GB), 214,00 € al mes o 0,3429 € por hora sin IVA, más 209 € de cuota de alta única.',
-          'Europa: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) lista una A100 80 GB desde 2,019 €/h (lista de espera), una A40 a 0,685 €/h y una A10 a 0,443 €/h; la página no indica el tratamiento del IVA.',
-          'Japón: [Sakura Internet](https://ai.sakura.ad.jp/gpu/) lista 高火力DOK desde 0,016 ¥ por segundo (57,6 ¥ por hora), impuestos incluidos, facturado por segundo, con modelos V100 y H100; 高火力VRT empieza en 481 ¥ por hora, facturado por horas.',
-          'Corea: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) lista un servidor L40S de 48 GB a 4.309 ₩ por hora y un servidor L4 de 24 GB a 1.447 ₩ por hora, sin IVA.',
+          'Europa: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) lista una A100 80 GB desde 2,019 €/h, una A40 desde 0,685 €/h y una A10 desde 0,443 €/h, todas con la indicación «Join waiting list» (lista de espera); la página no indica el tratamiento del IVA.',
+          'Japón: [Sakura Internet](https://ai.sakura.ad.jp/gpu/) lista 高火力DOK desde 0,016 ¥ por segundo (57,6 ¥ por hora), facturado por segundo, con modelos V100 y H100; 高火力VRT empieza en 481 ¥ por hora, facturado por horas; ambos precios incluyen impuestos.',
+          'Corea: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer) lista, como configuración de entrada, un servidor L40S de 48 GB (16 vCPU, 96 GB de RAM) a 4.309 ₩ por hora y un servidor L4 de 24 GB (4 vCPU, 48 GB de RAM) a 1.447 ₩ por hora, sin IVA; el disco base se factura aparte y las configuraciones mayores cuestan más.',
           'No leído: las páginas de precios de UpCloud y Vultr devolvieron un error de acceso el 23 de diciembre de 2026; consulta la [comparación Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -2645,7 +2645,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**Indicado por el proveedor:** precios, facturación y condiciones de almacenamiento de las páginas de precios y la documentación de Runpod, Lambda, DigitalOcean, Vast.ai, Hetzner, Cherry Servers, Sakura Internet y NAVER Cloud (enlaces en las secciones anteriores).',
           '**Fuentes de terceros o datos de marketplace:** la instantánea de Vast.ai de aliteq, el tamaño del archivo en Hugging Face y los anuncios de Clore.ai tal como los tabula la reseña de Clore.ai. PromptQuorum no los verificó.',
-          '**No verificado:** ofertas en vivo de Vast.ai por GPU, precios de UpCloud y Vultr (error de acceso el 23 de diciembre de 2026) y la disponibilidad, velocidad y existencias de cualquier proveedor.',
+          '**No verificado:** ofertas en vivo de Vast.ai por GPU, precios de UpCloud y Vultr (error de acceso el 23 de diciembre de 2026) y el tiempo de actividad, la velocidad y la disponibilidad de cualquier proveedor.',
           '**Cálculo:** las cifras mensuales, por trabajo y de punto de equilibrio son cálculos a partir de los precios indicados y de horas supuestas.',
           '**Los precios cambian:** los proveedores modifican sus tarifas; consulta sus páginas antes de alquilar.',
         ],
@@ -2759,7 +2759,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'لا تعرض ⁨Runpod⁩ أسعار ⁨Community Cloud⁩ في صفحة أسعارها، وتذكر وثائقها أنها لم تعد تقبل مضيفين جددًا في ⁨Community Cloud⁩.',
           'تعرض ⁨Lambda⁩ بطاقة ⁨H100⁩ من ⁨$3.79⁩ في الساعة (⁨PCIe⁩) إلى ⁨$4.89⁩ (⁨SXM⁩، وحدة ⁨GPU⁩ واحدة) ولا تعرض ⁨RTX 4090⁩ أو ⁨RTX 5090⁩.',
-          'تعرض أسواق مثل ⁨Vast.ai⁩ و⁨Clore.ai⁩ أسعارًا مطلوبة أقل يحددها المضيفون؛ وهي تتغير كل دقيقة، فاقرأ العرض الحي.',
+          'في اللقطات التي قُرئت، تعرض أسواق مثل ⁨Vast.ai⁩ و⁨Clore.ai⁩ أسعارًا مطلوبة أقل يحددها المضيفون؛ وهي تتغير كل دقيقة، فاقرأ العرض الحي.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -2771,7 +2771,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'تعرض صفحة أسعار ⁨Runpod⁩ بطاقة ⁨RTX 4090⁩ بسعر ⁨$0.89⁩ في الساعة و⁨A100 80 GB⁩ بسعر ⁨$2.09-2.19⁩ و⁨H100⁩ بسعر ⁨$2.89-4.39⁩، وتعرض ⁨Lambda⁩ بطاقة ⁨H100⁩ بسعر ⁨$3.79-4.89⁩ (قُرئت الصفحتان في 23 ديسمبر 2026).',
           'لا تعرض صفحة أسعار ⁨Runpod⁩ أسعار ⁨Community Cloud⁩، وتذكر وثائقها أنها لم تعد تقبل مضيفين جددًا في ⁨Community Cloud⁩؛ لذا قد تكون أسعار ⁨Community⁩ المذكورة في صفحات أقدم قديمة.',
-          'أسعار الأسواق المطلوبة أقل لكن يحددها المضيفون: تذكر ⁨aliteq⁩ أن ⁨RTX 4090⁩ النموذجية على ⁨Vast.ai⁩ بسعر ⁨$0.45⁩ في الساعة (18 ديسمبر 2026)، وتذكر مراجعة ⁨Clore.ai⁩ وسيطًا قدره ⁨$0.42⁩ لبطاقات ⁨RTX 4090⁩ غير المؤجّرة (23 ديسمبر 2026).',
+          'في اللقطات المقروءة، أسعار الأسواق المطلوبة أقل لكن يحددها المضيفون: تذكر ⁨aliteq⁩ أن ⁨RTX 4090⁩ النموذجية على ⁨Vast.ai⁩ بسعر ⁨$0.45⁩ في الساعة (18 ديسمبر 2026)، وتذكر مراجعة ⁨Clore.ai⁩ وسيطًا قدره ⁨$0.42⁩ لبطاقات ⁨RTX 4090⁩ غير المؤجّرة (23 ديسمبر 2026).',
           'السعر بالساعة ليس الفاتورة كلها: يُحتسب التخزين والمثيلات المتوقفة ونقل البيانات وفق قواعد كل مزوّد.',
         ],
       },
@@ -3019,9 +3019,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         ],
         items: [
           'ألمانيا: [⁨Hetzner GEX45⁩](https://www.hetzner.com/dedicated-rootserver/gex45/)، خادم مخصص ببطاقة ⁨RTX PRO 4000 Blackwell SFF⁩ (⁨24 GB⁩)، بسعر ⁨€214.00⁩ شهريًا أو ⁨€0.3429⁩ في الساعة دون ضريبة القيمة المضافة، إضافة إلى رسوم إعداد لمرة واحدة قدرها ⁨€209⁩.',
-          'أوروبا: تعرض [⁨Cherry Servers⁩](https://www.cherryservers.com/dedicated-gpu-servers) بطاقة ⁨A100 80 GB⁩ بدءًا من ⁨€2.019⁩ في الساعة (قائمة انتظار) وبطاقة ⁨A40⁩ بسعر ⁨€0.685⁩ وبطاقة ⁨A10⁩ بسعر ⁨€0.443⁩ في الساعة؛ ولا تذكر الصفحة التعامل مع ضريبة القيمة المضافة.',
-          'اليابان: تعرض [⁨Sakura Internet⁩](https://ai.sakura.ad.jp/gpu/) خدمة 高火力⁨DOK⁩ بدءًا من ⁨¥0.016⁩ في الثانية (⁨¥57.6⁩ في الساعة)، شاملة الضريبة، بفوترة بالثانية، مع طرازي ⁨V100⁩ و⁨H100⁩؛ وتبدأ خدمة 高火力⁨VRT⁩ من ⁨¥481⁩ في الساعة بفوترة بالساعة.',
-          'كوريا: تعرض [⁨NAVER Cloud⁩](https://www.ncloud.com/product/compute/gpuServer) خادم ⁨L40S⁩ بسعة ⁨48 GB⁩ بسعر ⁨₩4,309⁩ في الساعة وخادم ⁨L4⁩ بسعة ⁨24 GB⁩ بسعر ⁨₩1,447⁩ في الساعة، دون ضريبة القيمة المضافة.',
+          'أوروبا: تعرض [⁨Cherry Servers⁩](https://www.cherryservers.com/dedicated-gpu-servers) بطاقة ⁨A100 80 GB⁩ بدءًا من ⁨€2.019⁩ في الساعة وبطاقة ⁨A40⁩ بدءًا من ⁨€0.685⁩ وبطاقة ⁨A10⁩ بدءًا من ⁨€0.443⁩، وكلها مع عبارة «⁨Join waiting list⁩» (قائمة انتظار)؛ ولا تذكر الصفحة التعامل مع ضريبة القيمة المضافة.',
+          'اليابان: تعرض [⁨Sakura Internet⁩](https://ai.sakura.ad.jp/gpu/) خدمة 高火力⁨DOK⁩ بدءًا من ⁨¥0.016⁩ في الثانية (⁨¥57.6⁩ في الساعة)، بفوترة بالثانية، مع طرازي ⁨V100⁩ و⁨H100⁩؛ وتبدأ خدمة 高火力⁨VRT⁩ من ⁨¥481⁩ في الساعة بفوترة بالساعة؛ والسعران شاملان للضريبة.',
+          'كوريا: تعرض [⁨NAVER Cloud⁩](https://www.ncloud.com/product/compute/gpuServer) خادم ⁨L40S⁩ بسعة ⁨48 GB⁩ بأصغر تكوين (⁨16 vCPU⁩ و⁨96 GB⁩ ذاكرة) بسعر ⁨₩4,309⁩ في الساعة وخادم ⁨L4⁩ بسعة ⁨24 GB⁩ بأصغر تكوين (⁨4 vCPU⁩ و⁨48 GB⁩ ذاكرة) بسعر ⁨₩1,447⁩ في الساعة، دون ضريبة القيمة المضافة؛ ويُفوتَر القرص الأساسي بشكل منفصل، وتكلّف التكوينات الأكبر أكثر.',
           'لم يُقرأ: أعادت صفحتا أسعار ⁨UpCloud⁩ و⁨Vultr⁩ خطأ وصول في 23 ديسمبر 2026؛ راجع [مقارنة ⁨Vultr⁩ و⁨DigitalOcean⁩ و⁨UpCloud⁩](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).',
         ],
       },
@@ -3032,7 +3032,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**ما يذكره المزوّد:** الأسعار والفوترة وشروط التخزين من صفحات الأسعار والوثائق لدى ⁨Runpod⁩ و⁨Lambda⁩ و⁨DigitalOcean⁩ و⁨Vast.ai⁩ و⁨Hetzner⁩ و⁨Cherry Servers⁩ و⁨Sakura Internet⁩ و⁨NAVER Cloud⁩ (الروابط في الأقسام أعلاه).',
           '**مصادر خارجية أو بيانات الأسواق:** لقطة ⁨aliteq⁩ لـ ⁨Vast.ai⁩ وحجم الملف على ⁨Hugging Face⁩ وإعلانات ⁨Clore.ai⁩ كما جمعتها مراجعة ⁨Clore.ai⁩. لم تتحقق ⁨PromptQuorum⁩ منها.',
-          '**لم يُتحقق منه:** العروض الحية لكل وحدة ⁨GPU⁩ على ⁨Vast.ai⁩ وأسعار ⁨UpCloud⁩ و⁨Vultr⁩ (خطأ وصول في 23 ديسمبر 2026)، وكذلك توفر أي مزوّد وسرعته ومخزونه.',
+          '**لم يُتحقق منه:** العروض الحية لكل وحدة ⁨GPU⁩ على ⁨Vast.ai⁩ وأسعار ⁨UpCloud⁩ و⁨Vultr⁩ (خطأ وصول في 23 ديسمبر 2026)، وكذلك مدة التشغيل المتواصل لأي مزوّد وسرعته وتوافر خدماته.',
           '**حساب:** الأرقام الشهرية ولكل مهمة ونقطة التعادل حسابات من الأسعار المذكورة وساعات مفترضة.',
           '**الأسعار تتغير:** يعدّل المزوّدون أسعارهم؛ تحقق من صفحاتهم قبل الاستئجار.',
         ],
@@ -3104,7 +3104,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cloud-gpu-cost-per-hour-overview-hero-ko.webp',
     title: '2026년 클라우드 GPU 시간당 비용은 얼마입니까?',
     seoTitle: '클라우드 GPU 시간당 가격 2026 | Prompt Bites',
-    metaDescription: 'Runpod는 RTX 4090을 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시합니다. 2026-12-23에 읽었습니다.',
+    metaDescription: 'Runpod는 RTX 4090을 시간당 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시합니다. 2026-12-23에 읽었습니다.',
     twitterDescription: '각 사 가격 페이지로 본 클라우드 GPU 시간당 가격: Runpod, Lambda, DigitalOcean, 마켓플레이스 등록 가격. 2026-12-23에 읽었습니다.',
     publishDate: '2026-05-22',
     dateModified: '2026-12-23',
@@ -3146,7 +3146,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         bullets: [
           'Runpod는 가격 페이지에 Community Cloud 가격을 게시하지 않으며, 문서에서 신규 Community Cloud 호스트를 더 이상 받지 않는다고 밝힙니다.',
           'Lambda는 H100을 시간당 $3.79(PCIe)에서 $4.89(SXM, GPU 1개)까지 게시하며 RTX 4090과 RTX 5090은 게시하지 않습니다.',
-          'Vast.ai, Clore.ai 같은 마켓플레이스는 호스트가 정한 더 낮은 희망 가격을 보여 주며 분 단위로 바뀌므로 실시간 등록 내용을 확인하십시오.',
+          '읽은 스냅숏에서 Vast.ai, Clore.ai 같은 마켓플레이스는 호스트가 정한 더 낮은 희망 가격을 보여 주며 분 단위로 바뀌므로 실시간 등록 내용을 확인하십시오.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -3158,7 +3158,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Runpod 가격 페이지는 RTX 4090을 시간당 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시하고 Lambda는 H100을 $3.79-4.89로 게시합니다(두 페이지 모두 2026년 12월 23일에 읽음).',
           'Runpod 가격 페이지에는 Community Cloud 가격이 없고 문서에서 신규 Community Cloud 호스트를 받지 않는다고 밝히므로, 오래된 페이지에 인용된 Community 가격은 현재와 다를 수 있습니다.',
-          '마켓플레이스의 희망 가격은 더 낮지만 호스트가 정합니다. aliteq는 일반적인 Vast.ai RTX 4090을 시간당 $0.45(2026년 12월 18일), Clore.ai 리뷰는 임대되지 않은 RTX 4090의 중앙값을 $0.42(2026년 12월 23일)로 제시합니다.',
+          '읽은 스냅숏에서 마켓플레이스의 희망 가격은 더 낮지만 호스트가 정합니다. aliteq는 일반적인 Vast.ai RTX 4090을 시간당 $0.45(2026년 12월 18일), Clore.ai 리뷰는 임대되지 않은 RTX 4090의 중앙값을 $0.42(2026년 12월 23일)로 제시합니다.',
           '시간당 가격이 청구액 전부는 아닙니다. 스토리지, 중지된 인스턴스, 데이터 전송은 사업자마다 다른 규칙으로 청구됩니다.',
         ],
       },
@@ -3405,10 +3405,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>미국 밖의 사업자는 현지 통화로 청구하고 데이터센터 위치를 밝히는 경우가 많습니다.</strong> 아래 수치는 각 사업자의 페이지에서 2026년 12월 23일에 읽은 것이며, 부가가치세 처리는 페이지에 명시된 경우에만 적었습니다. 데이터를 특정 지역에 두어야 한다면 위치 판단은 본인의 법률 자문 사항입니다. [EU GDPR 클라우드 GPU: Hetzner·Scaleway·OVHcloud 비교](/ko/local-llms/eu-cloud-gpu-gdpr-2026)도 참고하십시오(법률 자문이 아닙니다).',
         ],
         items: [
-          '한국: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)는 L40S 48 GB 서버를 시간당 4,309원, L4 24 GB 서버를 시간당 1,447원으로 게시합니다(부가가치세 별도).',
-          '일본: [Sakura Internet(さくらインターネット)](https://ai.sakura.ad.jp/gpu/)은 高火力DOK를 초당 0.016엔(시간당 57.6엔)부터, 세금 포함, 초 단위 청구로 게시하며 V100과 H100 모델이 있습니다. 高火力VRT는 시간당 481엔부터이며 시간 단위로 청구합니다.',
+          '한국: [NAVER Cloud](https://www.ncloud.com/product/compute/gpuServer)는 최소 사양인 L40S 48 GB 서버(vCPU 16개, 메모리 96 GB)를 시간당 4,309원, 최소 사양인 L4 24 GB 서버(vCPU 4개, 메모리 48 GB)를 시간당 1,447원으로 게시합니다(부가가치세 별도). 기본 디스크는 별도 청구되며 더 큰 사양은 가격이 더 높습니다.',
+          '일본: [Sakura Internet(さくらインターネット)](https://ai.sakura.ad.jp/gpu/)은 高火力DOK를 초당 0.016엔(시간당 57.6엔)부터, 초 단위 청구로 게시하며 V100과 H100 모델이 있습니다. 高火力VRT는 시간당 481엔부터이며 시간 단위로 청구합니다. 두 가격 모두 세금 포함입니다.',
           '독일: [Hetzner GEX45](https://www.hetzner.com/dedicated-rootserver/gex45/)는 RTX PRO 4000 Blackwell SFF(24 GB)를 탑재한 전용 서버로, 월 €214.00 또는 시간당 €0.3429(모두 부가가치세 별도)이며 일회성 설치비 €209가 별도입니다.',
-          '유럽: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)는 A100 80 GB를 시간당 €2.019부터(대기 명단), A40을 시간당 €0.685, A10을 시간당 €0.443으로 게시하며, 페이지에 부가가치세 처리는 적혀 있지 않습니다.',
+          '유럽: [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)는 A100 80 GB를 시간당 €2.019부터, A40을 €0.685부터, A10을 €0.443부터 게시하며 모두 "Join waiting list"(대기 명단)로 표시되어 있습니다. 페이지에 부가가치세 처리는 적혀 있지 않습니다.',
           '읽지 못함: UpCloud와 Vultr 가격 페이지는 2026년 12월 23일에 접근 오류가 났습니다. [Vultr·DigitalOcean·UpCloud GPU 비교](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)를 참고하십시오.',
         ],
       },
@@ -3419,7 +3419,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '**사업자가 밝힌 내용:** Runpod, Lambda, DigitalOcean, Vast.ai, Hetzner, Cherry Servers, Sakura Internet, NAVER Cloud의 가격, 청구, 스토리지 조건은 각 사의 가격 페이지와 문서에서 가져왔습니다(링크는 위 각 섹션).',
           '**제3자 또는 마켓플레이스 데이터:** aliteq의 Vast.ai 스냅숏, Hugging Face의 파일 크기, Clore.ai 리뷰가 표로 정리한 Clore.ai 등록 내용입니다. PromptQuorum은 검증하지 않았습니다.',
-          '**검증하지 않은 것:** Vast.ai의 GPU별 실시간 제안, UpCloud와 Vultr 가격(2026년 12월 23일 접근 오류), 각 사업자의 가동 시간, 속도, 재고.',
+          '**검증하지 않은 것:** Vast.ai의 GPU별 실시간 제안, UpCloud와 Vultr 가격(2026년 12월 23일 접근 오류), 각 사업자의 가동 시간, 속도, 이용 가능성.',
           '**계산:** 월별, 작업별, 손익분기 수치는 게시된 가격과 가정한 시간으로 계산한 값입니다.',
           '**가격은 바뀝니다:** 사업자는 가격을 조정하므로 임대 전에 각 사의 페이지를 확인하십시오.',
         ],
