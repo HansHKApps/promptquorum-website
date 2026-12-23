@@ -914,6 +914,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'amuse-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
+  // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
+  'upscayl-review',
   'phosphene-review',
   'llm-radar-review',
   'docsgpt-review',

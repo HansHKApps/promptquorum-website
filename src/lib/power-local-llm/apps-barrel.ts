@@ -189,6 +189,7 @@ import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_amuse } from './apps/amuse'
 import { app as app_stability_matrix } from './apps/stability-matrix'
+import { app as app_upscayl } from './apps/upscayl'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
@@ -1023,6 +1024,7 @@ export const localAiApps: ToolRecord[] = [
   app_diffusionbear,
   app_amuse,
   app_stability_matrix,
+  app_upscayl,
   app_phosphene,
   app_llm_radar,
   app_docsgpt,

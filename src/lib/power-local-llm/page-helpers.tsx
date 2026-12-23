@@ -1539,6 +1539,7 @@ const HUB_THEMES: Array<{
       'open-generative-ai-review',
       'real-esrgan-ai-image-upscaler-review',
       'chainner-review',
+      'upscayl-review',
       'stable-diffusion-review',
       'stableswarmui-review',
       'animatediff-video-generation-guide',

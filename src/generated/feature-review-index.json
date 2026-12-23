@@ -2119,6 +2119,11 @@
     "urlSlug": "stability-matrix-review",
     "url": "/power-local-llm/stability-matrix-review"
   },
+  "upscayl": {
+    "cluster": "power-local-llm",
+    "urlSlug": "upscayl-review",
+    "url": "/power-local-llm/upscayl-review"
+  },
   "phosphene": {
     "cluster": "power-local-llm",
     "urlSlug": "phosphene-review",
