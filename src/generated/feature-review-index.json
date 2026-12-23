@@ -2669,6 +2669,11 @@
     "urlSlug": "aipoch-open-science-review",
     "url": "/power-local-llm/aipoch-open-science-review"
   },
+  "munder-difflin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "munder-difflin-review",
+    "url": "/power-local-llm/munder-difflin-review"
+  },
   "photonix": {
     "cluster": "power-local-llm",
     "urlSlug": "photonix-review",

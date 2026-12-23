@@ -467,6 +467,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'wren-ai': 'wren-ai',
   'bambooai': 'bambooai',
   'aipoch-open-science': 'aipoch-open-science',
+  'munder-difflin': 'munder-difflin',
   'photonix': 'photonix',
   'subwave': 'subwave',
   'penecho': 'penecho',

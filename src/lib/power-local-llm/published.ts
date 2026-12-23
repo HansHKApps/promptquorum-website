@@ -974,6 +974,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'wren-ai-review',
   'bambooai-review',
   'aipoch-open-science-review',
+  'munder-difflin-review',
   'photonix-review',
   'subwave-review',
   'penecho-review',

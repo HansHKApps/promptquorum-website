@@ -129123,5 +129123,346 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "f180a61a-3b9d-4a33-b4e9-37c907cd9f95",
+    "slug": "/power-local-llm/clore-ai-review",
+    "date": "2026-12-23T08:38:36.242Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Clore.ai (2026) : place de marché de GPU payée en crypto pour les LLM",
+        "new": "Avis sur Clore.ai (2026) : place de marché de GPU payée en crypto pour les LLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test Clore.ai 2026 : place de marché GPU payée en crypto",
+        "new": "Avis Clore.ai 2026 : place de marché GPU payée en crypto"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test Clore.ai 2026 : GPU communautaires payés en crypto. Frais On-Demand vs Spot (10 % / 2,5 %), Proof-of-Holding, dépôts et risques pour les LLM.",
+        "new": "Avis Clore.ai 2026 : GPU communautaires payés en crypto. Frais On-Demand vs Spot (10 % / 2,5 %), Proof-of-Holding, dépôts et risques pour les LLM."
+      },
+      {
+        "field": "zh.title",
+        "old": "Clore.ai 评测（2026）：用于 LLM 工作的加密货币支付 GPU 市场",
+        "new": "Clore.ai 点评（2026）：用于 LLM 工作的加密货币支付 GPU 市场"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Clore.ai评测2026：加密货币支付的GPU市场",
+        "new": "Clore.ai点评2026：加密货币支付的GPU市场"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Clore.ai 评测 2026：以加密货币支付的社区 GPU 市场。按需与 Spot 手续费（10% / 2.5%）、持币证明、充值与 LLM 工作的风险。",
+        "new": "Clore.ai 点评 2026：以加密货币支付的社区 GPU 市场。按需与 Spot 手续费（10% / 2.5%）、持币证明、充值与 LLM 工作的风险。"
+      }
+    ],
+    "reason": "FR Test->Avis sur and ZH 评测->点评 (page is documentation-based, not tested); data-free meta review, no locale met GSC threshold",
+    "queries": [
+      "clore ai",
+      "clore.ai",
+      "clore ai marketplace",
+      "clore ai rent gpu"
+    ],
+    "baseline": {
+      "position": 8.57,
+      "impressions": 1271,
+      "clicks": 7,
+      "ctr": 0.0055074744295830055,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e6c62db5-72f5-4945-9cc2-bc31ea6a1b3f",
+    "slug": "/power-local-llm/xberg-review",
+    "date": "2026-12-23T08:53:11.096Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Xberg : intelligence documentaire open source pour pipelines LLM et RAG",
+        "new": "Avis sur Xberg : intelligence documentaire open source pour pipelines LLM et RAG"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Xberg : extraction de documents open source",
+        "new": "Avis sur Xberg : extraction de documents open source"
+      }
+    ],
+    "reason": "Refresh: v1.5.5, published plans and prices, imprint entity, demo and Intel Mac corrections, OCR/HWP/Open WebUI FAQs, local PDF parser links, DE/FR/AR heroes",
+    "queries": [
+      "xberg",
+      "xberg github",
+      "xberg ocr",
+      "xberg docs",
+      "xberg python"
+    ],
+    "baseline": {
+      "position": 8.33,
+      "impressions": 1135,
+      "clicks": 7,
+      "ctr": 0.006167400881057269,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "efaca1f0-5887-49ac-8980-b3c480ae5358",
+    "slug": "/prompt-engineering",
+    "date": "2026-12-23T09:28:21.081Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Prompt Engineering Best Practices 2026: Frameworks",
+        "new": "Prompt Engineering Best Practices 2026: Guide & Frameworks"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Master prompt engineering: chain-of-thought, few-shot, and RAG techniques for GPT-4o, Claude 4.8 Sonnet, and Gemini 2.5 Pro. 80 guides across 9 topics.",
+        "new": "Prompt engineering best practices from the OpenAI, Anthropic and Google guides: clear instructions, examples, CoT, RAG and testing. Guides in 9 topics."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "prompt engineering best practices 2026",
+      "prompt engineering frameworks"
+    ],
+    "baseline": {
+      "position": 23.81,
+      "impressions": 1062,
+      "clicks": 6,
+      "ctr": 0.005649717514124294,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d3c17147-7bdc-4ab0-9312-86c4acb83c38",
+    "slug": "/de/prompt-engineering",
+    "date": "2026-12-23T09:28:21.218Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Beherrschen Sie Prompt Engineering: Chain-of-Thought, Few-Shot und RAG-Techniken für GPT-4o, Claude 4.8 Sonnet und Gemini 2.5 Pro. 80 Leitfäden.",
+        "new": "Prompt Engineering lernen: Best Practices aus den Leitfäden von OpenAI, Anthropic und Google, Frameworks wie CO-STAR, Chain-of-Thought, RAG und Tests."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "prompt engineering",
+      "prompt engineering lernen"
+    ],
+    "baseline": {
+      "position": 15.81,
+      "impressions": 128,
+      "clicks": 2,
+      "ctr": 0.015625,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e4ec32be-a6e1-4c80-8cbe-f2dc11bbc885",
+    "slug": "/fr/prompt-engineering",
+    "date": "2026-12-23T09:28:21.350Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Maîtrisez le prompt engineering : chain-of-thought, few-shot et techniques RAG pour GPT-4o, Claude 4.8 Sonnet et Gemini 2.5 Pro. 80 guides en 9 thèmes.",
+        "new": "Bonnes pratiques du prompt engineering selon les guides d'OpenAI, Anthropic et Google : instructions claires, exemples, chain-of-thought, RAG et tests."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "prompt engineering",
+      "bonnes pratiques prompt engineering"
+    ],
+    "baseline": {
+      "position": 28.38,
+      "impressions": 61,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d6c7d8c6-99fd-41f0-b649-7ba7a7cef67a",
+    "slug": "/ja/prompt-engineering",
+    "date": "2026-12-23T09:28:21.489Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "プロンプトエンジニアリング実践ガイド2026：フレームワーク",
+        "new": "プロンプトエンジニアリング入門ガイド2026：フレームワークと手法"
+      },
+      {
+        "field": "metaDescription",
+        "old": "チェーン・オブ・ソート、few-shot、RAG技法をGPT-4o、Claude 4.8 Sonnet、Gemini 2.5 Proで習得。80本ガイド9テーマ。",
+        "new": "プロンプトエンジニアリングの基本を解説。OpenAI・Anthropic・Googleの公式ガイドに基づくベストプラクティス、良いプロンプト例、CoT、RAG、評価方法。"
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "プロンプトエンジニアリング",
+      "プロンプトエンジニアリング 入門"
+    ],
+    "baseline": {
+      "position": 16.2,
+      "impressions": 35,
+      "clicks": 2,
+      "ctr": 0.05714285714285714,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "dd0f4f22-a329-4243-bc70-258c7259b2d6",
+    "slug": "/zh/prompt-engineering",
+    "date": "2026-12-23T09:28:21.620Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "提示词工程最佳实践 2026：提示词框架与实战指南",
+        "new": "提示词工程指南2026：提示词框架、技巧与最佳实践"
+      },
+      {
+        "field": "metaDescription",
+        "old": "掌握链式思维、few-shot、RAG技术，用于GPT-4o、Claude 4.8 Sonnet、Gemini 2.5 Pro。80篇文章9大主题。",
+        "new": "提示词工程入门与进阶：基于OpenAI、Anthropic和Google官方指南的最佳实践，提示词框架CO-STAR、思维链、RAG、少样本示例与测试方法。"
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "提示词工程",
+      "提示词框架"
+    ],
+    "baseline": {
+      "position": 5.39,
+      "impressions": 561,
+      "clicks": 14,
+      "ctr": 0.024955436720142603,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "30ec1c9f-bbde-496f-8b93-d0ac9f05bf98",
+    "slug": "/es/prompt-engineering",
+    "date": "2026-12-23T09:28:21.754Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Domina el prompt engineering: chain-of-thought, few-shot y técnicas RAG para GPT-4o, Claude 4.8 Sonnet y Gemini 2.5 Pro. 80 guías en 9 temas.",
+        "new": "Mejores prácticas de prompt engineering según las guías de OpenAI, Anthropic y Google: instrucciones claras, ejemplos, chain-of-thought, RAG y pruebas."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "mejores prácticas de prompt engineering",
+      "prompt engineering"
+    ],
+    "baseline": {
+      "position": 18.02,
+      "impressions": 134,
+      "clicks": 2,
+      "ctr": 0.014925373134328358,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a07cc765-3af7-4d81-89be-d2f5c423d684",
+    "slug": "/pt/prompt-engineering",
+    "date": "2026-12-23T09:28:21.890Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Engenharia de Prompts: melhores práticas 2026 e frameworks",
+        "new": "Engenharia de Prompts: boas práticas 2026 e frameworks"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Domine a engenharia de prompts: chain-of-thought, few-shot e técnicas RAG para GPT-4o, Claude 4.8 Sonnet e Gemini 2.5 Pro. 80 guias em 9 temas.",
+        "new": "Engenharia de prompts (prompt engineering): boas práticas dos guias da OpenAI, Anthropic e Google, frameworks, chain-of-thought, RAG e testes."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "engenharia de prompts",
+      "prompt engineering"
+    ],
+    "baseline": {
+      "position": 22.97,
+      "impressions": 69,
+      "clicks": 1,
+      "ctr": 0.014492753623188406,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5fac3431-c86d-48d0-8edb-37b17e7ebc2e",
+    "slug": "/ar/prompt-engineering",
+    "date": "2026-12-23T09:28:22.025Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "هندسة البرامج النصية: أفضل الممارسات 2026 والأطر",
+        "new": "هندسة التوجيهات (هندسة الأوامر) 2026: الممارسات والأطر"
+      },
+      {
+        "field": "metaDescription",
+        "old": "أتقن هندسة البرامج النصية: التفكير بالسلاسل والأمثلة القليلة وتقنيات RAG لـ GPT-4o وClaude 4.8 Sonnet وGemini 2.5 Pro. 80 دليلًا في 9 موضوعات.",
+        "new": "دليل هندسة التوجيهات (هندسة الأوامر): ممارسات من أدلة OpenAI وAnthropic وGoogle، وأطر مثل CO-STAR، وسلسلة التفكير وRAG والاختبار."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "هندسة الأوامر",
+      "هندسة التوجيهات"
+    ],
+    "baseline": {
+      "position": 8.83,
+      "impressions": 35,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b31b28cd-85df-4cf7-94f2-032ea7117a2e",
+    "slug": "/ko/prompt-engineering",
+    "date": "2026-12-23T09:28:22.162Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "프롬프트 엔지니어링 모범 사례 2026: 프레임워크",
+        "new": "프롬프트 엔지니어링 가이드 2026: 기법·예시·프레임워크"
+      },
+      {
+        "field": "metaDescription",
+        "old": "프롬프트 엔지니어링 마스터하기: GPT-4o, Claude 4.8 Sonnet, Gemini 2.5 Pro를 위한 연쇄 사고, 퓨샷, RAG 기법. 9개 주제의 80개 가이드.",
+        "new": "프롬프트 엔지니어링 가이드: OpenAI·Anthropic·Google 공식 가이드 기반 모범 사례, 좋은 프롬프트 예시, 연쇄 사고, RAG, 퓨샷 기법과 평가 방법."
+      }
+    ],
+    "reason": "hub refresh: locale GSC terms, stale count/model versions removed",
+    "queries": [
+      "프롬프트 엔지니어링",
+      "프롬프트 엔지니어링 가이드",
+      "프롬프트 엔지니어링 예시"
+    ],
+    "baseline": {
+      "position": 13.9,
+      "impressions": 338,
+      "clicks": 9,
+      "ctr": 0.026627218934911243,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

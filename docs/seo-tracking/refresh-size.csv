@@ -1534,4 +1534,6 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch5,/power-local-llm/rin-chat-review,3100,3650,767,217,24.7,7.0,15,9f205858e,5af22ba0c
 2026-12-23,batch5,/local-llms/fastest-local-llms-low-end-pcs,9493,11449,2001,45,21.1,0.5,381,9f205858e,71b52a476
 2026-12-23,batch5,/local-llms/best-cpu-only-llm,5915,7333,1426,8,24.1,0.1,660,9f205858e,7ab34726b
+2026-12-23,batch5,/power-local-llm/xberg-review,2251,3156,1291,386,57.4,17.1,7,e4fcc4b07,7c4876007
+2026-12-23,batch5,/power-local-llm/clore-ai-review,3069,4543,1713,239,55.8,7.8,7,d48972c83,0ff07147d
 2026-12-23,batch5,/prompt-bites/best-rtx-4090-setup-70b-models,1350,2141,1040,249,77.0,18.4,7,411a46f76,52a05243a

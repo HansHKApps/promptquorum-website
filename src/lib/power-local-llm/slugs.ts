@@ -821,6 +821,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'wren-ai-review': 'wren-ai-review',
   'bambooai-review': 'bambooai-review',
   'aipoch-open-science-review': 'aipoch-open-science-review',
+  'munder-difflin-review': 'munder-difflin-review',
   'photonix-review': 'photonix-review',
   'subwave-review': 'subwave-review',
   'penecho-review': 'penecho-review',

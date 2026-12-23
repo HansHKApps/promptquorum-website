@@ -1,0 +1,2960 @@
+
+## 2026-12-23 (vs origin/main)
+- **Xberg is an MIT-licensed Rust engine that, per its README, extracts text, tables and metadata from 116 file formats, web pages, audio and code.** It is a developer library (15 language bindings, CLI, REST server, MCP server), not a desktop app.
+-  GitHub stars, last upstream update on 23 December 2026
+- Current release: v1.5.5, published 30 November 2026, so no stale-project warning applies
+- The library is free under the MIT licence; the maker\'s [pricing page](https://xberg.io/pricing), read on 23 December 2026, also lists paid self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on request
+-  stars, created in January 2025, read via the GitHub API on 23 December 2026
+- Lineage: the README states that Xberg "is the next iteration of Kreuzberg" and the same engine "rebuilt and rebranded under a fresh v1 line"; the old kreuzberg-dev/kreuzberg address now redirects here, and the separate [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) repository is arc
+- Maker: the [imprint](https://xberg.io/imprint), read on 23 December 2026, says Xberg is a product of Kreuzberg, Inc., gives a Berlin, Germany address and names one person as responsible; it lists no registration number
+- Maker benchmark: the [open-source page](https://xberg.io/open-source#benchmarks) reports a run of 9 October 2026 on 8 PDFs with embedded text and 4 scanned documents; on the text PDFs it lists Xberg at a 22 ms median and 0.987 text fidelity, against 14.5 s and 0.951 for Docling. These are developer-
+- The README and the maker\'s [benchmarks](https://xberg.io/open-source#benchmarks) call Xberg the fastest and most precise open-source PDF-to-Markdown engine. Those are vendor claims, not PromptQuorum measurements. The format counts disagree: the README and documentation say 116, the homepage, pricin
+- **Extract** — read PDFs, Office files (the README lists Hangul .hwp and .hwpx among them), images, HTML, e-mail, e-books, scientific papers and structured data, with MIME detection and limits for large inputs
+- **Code intelligence** — functions, classes, imports and symbols from 426 programming languages, per the README, with syntax-aware chunking for RAG
+- **Integrate** — the open-source page lists LangChain, CrewAI, txtAI, SurrealDB and Open WebUI; the Open WebUI documentation hosts a [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), not supported by the Open WebUI team, that sets Xberg up as an external extraction engine
+- **Per the README and docs, extraction, OCR, layout and ONNX embeddings run on your own CPU; the network is involved only where you choose a hosted provider, fetch a URL or download model weights.** The docs describe the engine as CPU-first with no GPU required.
+- Maker says: in your browser via WebAssembly
+- Platforms: prebuilt binaries cover Linux (x86_64, aarch64), Windows and Apple Silicon; the [installation guide](https://docs.xberg.io/getting-started/installation/) says Intel Macs are not supported
+- Remote providers: the open-source page says content can reach a remote model or OCR provider you configure, and that local library use needs no Xberg account or API key
+- Per the docs, some features download model weights from Hugging Face on first use (for example PaddleOCR and transcription), and setting allow_network to false with a pre-filled cache disables automatic downloads for air-gapped use. The docs\' [demo page](https://docs.xberg.io/demo.html) says files 
+- `brew trust xberg-io/tap`
+- The install guide also lists Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly and C packages, plus Scoop and an install script. The [v1.5.5 release](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) carries CLI archives for Linux, Apple Silicon and Windows plus langu
+- **The library is free under the MIT licence, which allows commercial use if you keep the copyright and permission notices; the maker also sells paid self-hosted plans.** This is not legal advice: read the [LICENSE file](https://github.com/xberg-io/xberg/blob/main/LICENSE) yourself. Plans and prices 
+- Core: free, MIT-licensed and self-hosted
+- Early Stage: $99 a month billed annually, for eligible bootstrapped and pre-seed companies
+- Pro: $890 a month billed annually; every Pro licence starts with a free 30-day evaluation
+- Enterprise: custom pricing, described as a distributed deployment with SAML/SCIM and data rooms
+- Scope and design partners: a subscription covers Xberg licensing only, with infrastructure and model providers paid separately; the page also invites applications to a curated cohort of design partners
+- Website privacy: the policy, last updated 21 May 2026, names Kreuzberg, Inc. as controller, cites the GDPR and German law, and says analytics run only after consent; it covers the website and hosted services and makes no statement about the open-source library sending data to the maker
+- Prices are the maker\'s list prices in US dollars, not converted; taxes and later changes are not covered. The maker\'s docs say the demo page caps uploads at 10 MB.
+- Work with Korean Hangul .hwp or .hwpx files: the README lists them as supported, but PromptQuorum did not test them, so try your own files first
+- Need published Enterprise pricing: the pricing page lists Enterprise as custom
+- Only convert PDFs: [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) covers narrower local options
+- **The directory lists several other document parsers, and Xberg overlaps most with the first five tools below; Firecrawl, Cognee and txtai work upstream or downstream of it.** For a side-by-side of local PDF parsers, see [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/power-local-llm/docling-review)
+- Document parser with IBM Research origins and structured output
+- [Unstructured](/power-local-llm/unstructured-review)
+- Document ETL library that splits files into JSON elements
+- [Marker](/power-local-llm/marker-review)
+- PDF-to-Markdown converter that keeps layout and tables
+- [MinerU](/power-local-llm/mineru-review)
+- Parser with cross-page table merging and OCR
+- [OpenDataLoader PDF](/power-local-llm/opendataloader-pdf-review)
+- PDF parser with bounding boxes for RAG pipelines
+- No. The installation guide, read on 23 December 2026, says Intel Macs are not supported; it covers Apple Silicon (arm64).
+- Use a local install for anything sensitive. The maker\'s docs say the demo page processes files in your browser via WebAssembly and that your file never leaves your device; PromptQuorum did not test this or examine network traffic.
+- The open-source library is MIT-licensed, which allows commercial use if you keep the copyright and permission notices (not legal advice; check the LICENSE file). The maker also sells self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on reque
+- Is Xberg the same as Kreuzberg?
+- Per the README, Xberg is the next iteration of Kreuzberg, rebuilt and rebranded under a fresh v1 line. The old kreuzberg-dev/kreuzberg address redirects to xberg-io/xberg, and the kreuzberg-lts repository is archived.
+- Does Xberg do OCR, and for which languages?
+- Yes. The docs list Tesseract, PaddleOCR and other OCR backends. The CLI guide names Tesseract languages by ISO 639-3 code (for example jpn) and PaddleOCR languages by name (for example korean). The Docker guide says the images include Tesseract data for English, Spanish, French, German, Italian, Por
+- Does Xberg read Korean HWP files?
+- The README lists Hangul .hwp and .hwpx among supported Office document formats, and PromptQuorum did not test them. A [post on braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) dated 3 December 2026 describes a benchmark by the OpenDocKit maintainers in which
+- Can I use Xberg with Open WebUI?
+- A [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in the Open WebUI documentation, noted as not supported by the Open WebUI team, sets Xberg up as an external extraction engine and says it was tested with Xberg 1.5.5. It also says Xberg 1.5.0 or later refuses to listen 
+- Official site with product overview; read on 23 December 2026.
+- Core, Early Stage, Pro and Enterprise plans; read on 23 December 2026.
+- https://xberg.io/open-source
+- Maker benchmarks, integrations and licence notes; read on 23 December 2026.
+- Names Kreuzberg, Inc. and a Berlin address; read on 23 December 2026.
+- Website data collection and controller statement, last updated 21 May 2026; read on 23 December 2026.
+- Overview, CLI and language references; read on 23 December 2026.
+- Install commands, system requirements and platform support; read on 23 December 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR language codes; read on 23 December 2026.
+- https://docs.xberg.io/guides/docker/
+- Image contents and OCR language data; read on 23 December 2026.
+- https://docs.xberg.io/guides/api-server/
+- Server binding and API token requirement; read on 23 December 2026.
+- https://docs.xberg.io/demo.html
+- Demo notes on browser processing and upload limit; read on 23 December 2026.
+- Source repository and README; MIT licence; read via the GitHub API on 23 December 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Latest release, published 30 November 2026; read on 23 December 2026.
+- Archived repository for the former Kreuzberg line; read on 23 December 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open WebUI community tutorial for Xberg
+- Third-party setup tutorial, not supported by the Open WebUI team; read on 23 December 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr converter benchmark post
+- Korean-language post of 3 December 2026 on an OpenDocKit benchmark including HWP files; read on 23 December 2026.
+- [Docling Review](/power-local-llm/docling-review) — an open-source parser that covers a similar document-to-Markdown job.
+- [Unstructured Review](/power-local-llm/unstructured-review) — a document ETL library that splits files into structured elements.
+- [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) — a side-by-side of local PDF parsers.
+- **Xberg ist eine MIT-lizenzierte Rust-Engine, die laut README Text, Tabellen und Metadaten aus 116 Dateiformaten, Webseiten, Audio und Code extrahiert.** Sie ist eine Entwicklerbibliothek (15 Sprachanbindungen, CLI, REST-Server, MCP-Server), keine Desktop-App.
+-  GitHub-Sterne, letztes Upstream-Update am 23. Dezember 2026
+- Aktuelle Version: v1.5.5, veröffentlicht am 30. November 2026, daher gilt keine Warnung vor einem veralteten Projekt
+- Die Bibliothek ist unter der MIT-Lizenz kostenlos; die [Preisseite](https://xberg.io/pricing) des Herstellers (gelesen am 23. Dezember 2026) nennt zusätzlich bezahlte Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US-Dollar pro Monat, jeweils jährlich abgerechnet, dazu Enterprise au
+-  Sterne, im Januar 2025 angelegt, am 23. Dezember 2026 über die GitHub-API gelesen
+- Herkunft: Das README nennt Xberg „die nächste Iteration von Kreuzberg“ und dieselbe Engine „neu aufgebaut und unter einer frischen v1-Linie umbenannt“; die alte Adresse kreuzberg-dev/kreuzberg leitet hierher weiter, und das separate Repository [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzbe
+- Hersteller: Das [Impressum](https://xberg.io/imprint) (gelesen am 23. Dezember 2026) nennt Xberg ein Produkt von Kreuzberg, Inc., gibt eine Berliner Adresse in Deutschland an und benennt eine verantwortliche Person; eine Registernummer steht dort nicht
+- Hersteller-Benchmark: Die [Open-Source-Seite](https://xberg.io/open-source#benchmarks) nennt einen Lauf vom 9. Oktober 2026 mit 8 PDFs mit eingebettetem Text und 4 gescannten Dokumenten; bei den Text-PDFs führt sie Xberg mit 22 ms Median und 0,987 Textgenauigkeit auf, Docling mit 14,5 s und 0,951. D
+- Das README und die [Benchmarks](https://xberg.io/open-source#benchmarks) des Herstellers bezeichnen Xberg als die schnellste und präziseste Open-Source-Engine für PDF-zu-Markdown. Das sind Herstellerangaben, keine Messungen von PromptQuorum. Die Formatzahlen widersprechen sich: README und Dokumentat
+- **Extrahieren** — liest PDFs, Office-Dateien (das README nennt darunter Hangul .hwp und .hwpx), Bilder, HTML, E-Mails, E-Books, wissenschaftliche Artikel und strukturierte Daten, mit MIME-Erkennung und Grenzen für große Eingaben
+- **Code-Intelligenz** — Funktionen, Klassen, Importe und Symbole aus 426 Programmiersprachen laut README, mit syntaxbewusstem Chunking für RAG
+- **Einbinden** — die Open-Source-Seite nennt LangChain, CrewAI, txtAI, SurrealDB und Open WebUI; die Open-WebUI-Dokumentation enthält ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), das vom Open-WebUI-Team nicht unterstützt wird und Xberg als externe Extraktions-Eng
+- **Laut README und Dokumentation laufen Extraktion, OCR, Layout und ONNX-Embeddings auf Ihrer eigenen CPU; das Netzwerk kommt nur ins Spiel, wenn Sie einen gehosteten Anbieter wählen, eine URL abrufen oder Modellgewichte herunterladen.** Die Dokumentation beschreibt die Engine als CPU-first, ohne GPU
+- Laut Hersteller: im Browser via WebAssembly
+- Plattformen: Vorgefertigte Binaries gibt es für Linux (x86_64, aarch64), Windows und Apple Silicon; laut [Installationsanleitung](https://docs.xberg.io/getting-started/installation/) werden Intel-Macs nicht unterstützt
+- Externe Anbieter: Laut Open-Source-Seite kann Inhalt zu einem von Ihnen konfigurierten externen Modell- oder OCR-Anbieter gelangen; die lokale Nutzung der Bibliothek braucht kein Xberg-Konto und keinen API-Schlüssel
+- Laut Dokumentation laden einige Funktionen Modellgewichte bei der ersten Nutzung von Hugging Face (zum Beispiel PaddleOCR und Transkription), und mit allow_network auf false und einem vorab gefüllten Cache werden automatische Downloads für den Offline-Betrieb abgeschaltet. Die [Demo-Seite](https://d
+- CLI (Homebrew), Schritt 1
+- `brew trust xberg-io/tap`
+- CLI (Homebrew), Schritt 2
+- Die Installationsanleitung nennt außerdem Pakete für Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly und C sowie Scoop und ein Installationsskript. Das [Release v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) enthält CLI-Archive für Linux, Apple Silicon un
+- **Die Bibliothek ist unter der MIT-Lizenz kostenlos, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten; der Hersteller verkauft zusätzlich bezahlte Self-Hosted-Pläne.** Das ist keine Rechtsberatung: Lesen Sie die [LICENSE-Datei](https://github.com/xberg-io/x
+- Core: kostenlos, MIT-lizenziert und selbst gehostet
+- Early Stage: 99 US-Dollar pro Monat bei jährlicher Abrechnung, für berechtigte Bootstrapped- und Pre-Seed-Unternehmen
+- Pro: 890 US-Dollar pro Monat bei jährlicher Abrechnung; jede Pro-Lizenz beginnt mit einer kostenlosen 30-Tage-Evaluierung
+- Enterprise: Preis auf Anfrage, beschrieben als verteilter Betrieb mit SAML/SCIM und Data Rooms
+- Umfang und Design-Partner: Ein Abonnement deckt nur die Xberg-Lizenz ab, Infrastruktur und Modellanbieter werden separat bezahlt; die Seite lädt außerdem zur Bewerbung für eine ausgewählte Gruppe von Design-Partnern ein
+- Website-Datenschutz: Die Erklärung (Stand 21. Mai 2026) nennt Kreuzberg, Inc. als Verantwortlichen, verweist auf die DSGVO und deutsches Recht und sagt, Analysen liefen nur nach Einwilligung; sie gilt für die Website und gehostete Dienste und äußert sich nicht dazu, ob die Open-Source-Bibliothek Dat
+- Die Preise sind Listenpreise des Herstellers in US-Dollar, nicht umgerechnet; Steuern und spätere Änderungen sind nicht erfasst. Laut Dokumentation begrenzt die Demo-Seite Uploads auf 10 MB.
+- Koreanische Hangul-Dateien (.hwp oder .hwpx) verarbeiten: Das README nennt sie als unterstützt, PromptQuorum hat sie aber nicht getestet, also probieren Sie zuerst Ihre eigenen Dateien aus
+- Veröffentlichte Enterprise-Preise brauchen: Die Preisseite führt Enterprise als Preis auf Anfrage
+- Nur PDFs umwandeln: [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) behandelt engere lokale Optionen
+- **Das Verzeichnis führt mehrere weitere Dokumenten-Parser, und Xberg überschneidet sich am stärksten mit den ersten fünf Tools unten; Firecrawl, Cognee und txtai arbeiten ihm vor oder nach.** Einen direkten Vergleich lokaler PDF-Parser finden Sie unter [Lokale PDF-Parser im Vergleich](/de/power-loca
+- [Docling](/de/power-local-llm/docling-review)
+- Dokumenten-Parser mit IBM-Research-Wurzeln und strukturierter Ausgabe
+- [Unstructured](/de/power-local-llm/unstructured-review)
+- Dokumenten-ETL-Bibliothek, die Dateien in JSON-Elemente zerlegt
+- [Marker](/de/power-local-llm/marker-review)
+- PDF-zu-Markdown-Konverter, der Layout und Tabellen erhält
+- [MinerU](/de/power-local-llm/mineru-review)
+- Parser mit seitenübergreifender Tabellenzusammenführung und OCR
+- [OpenDataLoader PDF](/de/power-local-llm/opendataloader-pdf-review)
+- PDF-Parser mit Bounding Boxes für RAG-Pipelines
+- Nein. Laut Installationsanleitung (gelesen am 23. Dezember 2026) werden Intel-Macs nicht unterstützt; sie deckt Apple Silicon (arm64) ab.
+- Nutzen Sie für Sensibles eine lokale Installation. Laut Dokumentation des Herstellers verarbeitet die Demo-Seite Dateien im Browser per WebAssembly, und Ihre Datei verlässt Ihr Gerät nicht; PromptQuorum hat das nicht getestet und den Netzwerkverkehr nicht untersucht.
+- Ist Xberg kostenlos nutzbar?
+- Die Open-Source-Bibliothek steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten (keine Rechtsberatung; prüfen Sie die LICENSE-Datei). Der Hersteller verkauft außerdem Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US
+- Ist Xberg dasselbe wie Kreuzberg?
+- Laut README ist Xberg die nächste Iteration von Kreuzberg, neu aufgebaut und unter einer frischen v1-Linie umbenannt. Die alte Adresse kreuzberg-dev/kreuzberg leitet auf xberg-io/xberg weiter, und das Repository kreuzberg-lts ist archiviert.
+- Kann Xberg OCR, und für welche Sprachen?
+- Ja. Die Dokumentation nennt Tesseract, PaddleOCR und weitere OCR-Backends. Die CLI-Anleitung benennt Tesseract-Sprachen mit ISO-639-3-Codes (zum Beispiel jpn) und PaddleOCR-Sprachen mit Namen (zum Beispiel korean). Laut Docker-Anleitung enthalten die Images Tesseract-Daten für Englisch, Spanisch, Fr
+- Liest Xberg koreanische HWP-Dateien?
+- Das README nennt Hangul .hwp und .hwpx unter den unterstützten Office-Formaten; PromptQuorum hat sie nicht getestet. Ein [Beitrag auf braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) vom 3. Dezember 2026 beschreibt einen Benchmark der OpenDocKit-Maintainer, 
+- Kann ich Xberg mit Open WebUI nutzen?
+- Ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in der Open-WebUI-Dokumentation, das vom Open-WebUI-Team nicht unterstützt wird, richtet Xberg als externe Extraktions-Engine ein und nennt Xberg 1.5.5 als getestete Version. Es sagt außerdem, dass Xberg ab 1.5.0 das L
+- Offizielle Website mit Produktüberblick; gelesen am 23. Dezember 2026.
+- Pläne Core, Early Stage, Pro und Enterprise; gelesen am 23. Dezember 2026.
+- https://xberg.io/open-source
+- Hersteller-Benchmarks, Integrationen und Lizenzhinweise; gelesen am 23. Dezember 2026.
+- Nennt Kreuzberg, Inc. und eine Berliner Adresse; gelesen am 23. Dezember 2026.
+- Datenerhebung auf der Website und Angabe des Verantwortlichen, Stand 21. Mai 2026; gelesen am 23. Dezember 2026.
+- Überblick, CLI- und Sprachreferenzen; gelesen am 23. Dezember 2026.
+- Installationsbefehle, Systemanforderungen und Plattformunterstützung; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR-Sprachcodes; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/docker/
+- Inhalt der Images und OCR-Sprachdaten; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/api-server/
+- Xberg-API-Server-Anleitung
+- Bindung des Servers und API-Token-Pflicht; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/demo.html
+- Hinweise zur Browserverarbeitung und zum Upload-Limit; gelesen am 23. Dezember 2026.
+- Quell-Repository und README; MIT-Lizenz; über die GitHub-API gelesen am 23. Dezember 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Neuestes Release, veröffentlicht am 30. November 2026; gelesen am 23. Dezember 2026.
+- Archiviertes Repository der früheren Kreuzberg-Linie; gelesen am 23. Dezember 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open-WebUI-Community-Tutorial zu Xberg
+- Setup-Tutorial Dritter, vom Open-WebUI-Team nicht unterstützt; gelesen am 23. Dezember 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr-Beitrag zum Konverter-Benchmark
+- Koreanischsprachiger Beitrag vom 3. Dezember 2026 zu einem OpenDocKit-Benchmark mit HWP-Dateien; gelesen am 23. Dezember 2026.
+- [Docling Review](/de/power-local-llm/docling-review) — ein Open-Source-Parser für eine ähnliche Aufgabe, Dokumente in Markdown umzuwandeln.
+- [Unstructured Review](/de/power-local-llm/unstructured-review) — eine Dokumenten-ETL-Bibliothek, die Dateien in strukturierte Elemente zerlegt.
+- [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) — ein direkter Vergleich lokaler PDF-Parser.
+- **Xberg es un motor en Rust con licencia MIT que, según su README, extrae texto, tablas y metadatos de 116 formatos de archivo, páginas web, audio y código.** Es una biblioteca para desarrolladores (15 enlaces, CLI, servidor REST, servidor MCP), no una aplicación de escritorio.
+-  estrellas en GitHub, última actualización del proyecto el 23 de diciembre de 2026
+- Versión actual: v1.5.5, publicada el 30 de noviembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado
+- La biblioteca es gratuita con licencia MIT; la [página de precios](https://xberg.io/pricing) del desarrollador (leída el 23 de diciembre de 2026) lista además planes de pago autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al mes, ambos facturados anualmente, y Enterprise bajo p
+-  estrellas, creado en enero de 2025, leído con la API de GitHub el 23 de diciembre de 2026
+- Origen: el README afirma que Xberg «es la siguiente iteración de Kreuzberg» y el mismo motor «reconstruido y renombrado bajo una nueva línea v1»; la antigua dirección kreuzberg-dev/kreuzberg redirige aquí, y el repositorio aparte [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) está a
+- Desarrollador: el [aviso legal](https://xberg.io/imprint) (leído el 23 de diciembre de 2026) indica que Xberg es un producto de Kreuzberg, Inc., da una dirección en Berlín, Alemania, y nombra a una persona responsable; no figura número de registro
+- Benchmark del desarrollador: la [página de código abierto](https://xberg.io/open-source#benchmarks) informa de una ejecución del 9 de octubre de 2026 con 8 PDF con texto incrustado y 4 documentos escaneados; en los PDF con texto indica para Xberg una mediana de 22 ms y una fidelidad de texto de 0,98
+- El README y los [benchmarks](https://xberg.io/open-source#benchmarks) del desarrollador califican a Xberg como el motor de código abierto de PDF a Markdown más rápido y preciso. Son afirmaciones del proveedor, no mediciones de PromptQuorum. Las cifras de formatos no coinciden: el README y la documen
+- **Extraer** — lee PDF, archivos de Office (el README menciona entre ellos Hangul .hwp y .hwpx), imágenes, HTML, correo electrónico, libros electrónicos, artículos científicos y datos estructurados, con detección MIME y límites para entradas grandes
+- **Inteligencia de código** — funciones, clases, importaciones y símbolos de 426 lenguajes de programación según el README, con fragmentación consciente de la sintaxis para RAG
+- **Integrar** — la página de código abierto menciona LangChain, CrewAI, txtAI, SurrealDB y Open WebUI; la documentación de Open WebUI aloja un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg), sin respaldo del equipo de Open WebUI, que configura Xberg como motor de 
+- **Según el README y la documentación, la extracción, el OCR, el diseño y los embeddings ONNX se ejecutan en tu propia CPU; la red solo interviene si eliges un proveedor alojado, descargas una URL o bajas pesos de modelos.** La documentación describe el motor como orientado a CPU, sin GPU obligatoria
+- Según el desarrollador: en tu navegador con WebAssembly
+- Plataformas: los binarios precompilados cubren Linux (x86_64, aarch64), Windows y Apple Silicon; según la [guía de instalación](https://docs.xberg.io/getting-started/installation/), los Mac con Intel no son compatibles
+- Proveedores remotos: según la página de código abierto, el contenido puede llegar a un proveedor remoto de modelos u OCR que tú configures, y el uso local de la biblioteca no requiere cuenta de Xberg ni clave de API
+- Según la documentación, algunas funciones descargan pesos de modelos de Hugging Face en el primer uso (por ejemplo PaddleOCR y la transcripción), y con allow_network en false y una caché rellenada de antemano se desactivan las descargas automáticas para uso sin conexión. La [página de demo](https://
+- `brew trust xberg-io/tap`
+- La guía de instalación también lista paquetes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly y C, además de Scoop y un script de instalación. La [versión v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) incluye archivos de la CLI para Linux, Apple Sil
+- **La biblioteca es gratuita con licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso; el desarrollador también vende planes de pago autoalojados.** Esto no es asesoramiento jurídico: lee tú mismo el [archivo LICENSE](https://github.com/xberg-io/xberg/blob/main
+- Core: gratuito, con licencia MIT y autoalojado
+- Early Stage: 99 dólares al mes facturados anualmente, para empresas elegibles sin financiación externa o en fase pre-seed
+- Pro: 890 dólares al mes facturados anualmente; cada licencia Pro empieza con una evaluación gratuita de 30 días
+- Enterprise: precio a medida, descrito como despliegue distribuido con SAML/SCIM y salas de datos
+- Alcance y socios de diseño: la suscripción cubre solo la licencia de Xberg; la infraestructura y los proveedores de modelos se pagan aparte; la página también invita a solicitar entrar en un grupo selecto de socios de diseño
+- Privacidad del sitio web: la política (última actualización: 21 de mayo de 2026) nombra a Kreuzberg, Inc. como responsable, cita el RGPD y la ley alemana, y dice que el análisis solo se ejecuta con consentimiento; cubre el sitio web y los servicios alojados y no dice nada sobre si la biblioteca de c
+- Los precios son precios de lista del desarrollador en dólares estadounidenses, sin convertir; no incluyen impuestos ni cambios posteriores. Según la documentación del desarrollador, la página de demo limita las subidas a 10 MB.
+- Trabajas con archivos coreanos Hangul .hwp o .hwpx: el README los indica como compatibles, pero PromptQuorum no los probó, así que prueba primero tus propios archivos
+- Necesitas precios de Enterprise publicados: la página de precios lo lista como precio a medida
+- Solo conviertes PDF: [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) cubre opciones locales más específicas
+- **El directorio lista varios otros analizadores de documentos, y Xberg se solapa sobre todo con las cinco primeras herramientas de abajo; Firecrawl, Cognee y txtai trabajan antes o después de él.** Para una comparación lado a lado de analizadores de PDF locales, consulta [Analizadores de PDF locales
+- [Docling](/es/power-local-llm/docling-review)
+- Analizador con origen en IBM Research y salida estructurada
+- [Unstructured](/es/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide archivos en elementos JSON
+- [Marker](/es/power-local-llm/marker-review)
+- Conversor de PDF a Markdown que conserva diseño y tablas
+- [MinerU](/es/power-local-llm/mineru-review)
+- Analizador con unión de tablas entre páginas y OCR
+- [OpenDataLoader PDF](/es/power-local-llm/opendataloader-pdf-review)
+- Analizador de PDF con cuadros delimitadores para RAG
+- No. La guía de instalación, leída el 23 de diciembre de 2026, dice que los Mac con Intel no son compatibles; cubre Apple Silicon (arm64).
+- Usa una instalación local para lo sensible. La documentación del desarrollador dice que la página de demo procesa los archivos en tu navegador con WebAssembly y que tu archivo no sale de tu dispositivo; PromptQuorum no lo probó ni examinó el tráfico de red.
+- ¿Se puede usar Xberg gratis?
+- La biblioteca de código abierto tiene licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso (no es asesoramiento jurídico; revisa el archivo LICENSE). El desarrollador también vende planes autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al
+- ¿Xberg es lo mismo que Kreuzberg?
+- Según el README, Xberg es la siguiente iteración de Kreuzberg, reconstruida y renombrada bajo una nueva línea v1. La antigua dirección kreuzberg-dev/kreuzberg redirige a xberg-io/xberg, y el repositorio kreuzberg-lts está archivado.
+- ¿Xberg hace OCR y para qué idiomas?
+- Sí. La documentación lista Tesseract, PaddleOCR y otros motores de OCR. La guía de la CLI nombra los idiomas de Tesseract con códigos ISO 639-3 (por ejemplo jpn) y los de PaddleOCR por nombre (por ejemplo korean). Según la guía de Docker, las imágenes incluyen datos de Tesseract para inglés, español
+- ¿Xberg lee archivos HWP coreanos?
+- El README incluye Hangul .hwp y .hwpx entre los formatos de Office compatibles, y PromptQuorum no los probó. Una [publicación de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) del 3 de diciembre de 2026 describe un benchmark de los mantenedores de OpenDocK
+- ¿Puedo usar Xberg con Open WebUI?
+- Un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg) en la documentación de Open WebUI, indicado como sin respaldo del equipo de Open WebUI, configura Xberg como motor de extracción externo y dice que se probó con Xberg 1.5.5. También dice que Xberg 1.5.0 o posterio
+- Sitio oficial con la descripción del producto; leído el 23 de diciembre de 2026.
+- Planes Core, Early Stage, Pro y Enterprise; leído el 23 de diciembre de 2026.
+- https://xberg.io/open-source
+- Página de código abierto de Xberg
+- Benchmarks del desarrollador, integraciones y notas de licencia; leído el 23 de diciembre de 2026.
+- Nombra a Kreuzberg, Inc. y una dirección en Berlín; leído el 23 de diciembre de 2026.
+- Recogida de datos del sitio web y responsable del tratamiento, última actualización: 21 de mayo de 2026; leído el 23 de diciembre de 2026.
+- Resumen y referencias de la CLI y de los lenguajes; leído el 23 de diciembre de 2026.
+- Comandos de instalación, requisitos del sistema y compatibilidad de plataformas; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guía de uso de la CLI de Xberg
+- Códigos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenido de las imágenes y datos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guía del servidor de API de Xberg
+- Enlace del servidor y requisito de token de API; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/demo.html
+- Notas sobre el procesamiento en el navegador y el límite de subida; leído el 23 de diciembre de 2026.
+- Repositorio de código y README; licencia MIT; leído con la API de GitHub el 23 de diciembre de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Última versión, publicada el 30 de noviembre de 2026; leído el 23 de diciembre de 2026.
+- Repositorio archivado de la antigua línea Kreuzberg; leído el 23 de diciembre de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial de la comunidad de Open WebUI para Xberg
+- Tutorial de configuración de terceros, sin respaldo del equipo de Open WebUI; leído el 23 de diciembre de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicación de braindetox.kr sobre el benchmark de conversores
+- Publicación en coreano del 3 de diciembre de 2026 sobre un benchmark de OpenDocKit con archivos HWP; leído el 23 de diciembre de 2026.
+- [Reseña de Docling](/es/power-local-llm/docling-review) — un analizador de código abierto para una tarea parecida de documento a Markdown.
+- [Reseña de Unstructured](/es/power-local-llm/unstructured-review) — una biblioteca ETL que divide archivos en elementos estructurados.
+- [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) — una comparación lado a lado de analizadores de PDF locales.
+- Avis sur Xberg : intelligence documentaire open source pour pipelines LLM et RAG
+- Avis sur Xberg : extraction de documents open source
+- Xberg ([xberg.io](https://xberg.io), documentation sur [docs.xberg.io](https://docs.xberg.io), code source sur [github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)) est un moteur d\'intelligence documentaire qui convertit fichiers, pages web, audio et code en Markdown et en d\'autres sorti
+- **Xberg est un moteur Rust sous licence MIT qui, selon son README, extrait texte, tableaux et métadonnées de 116 formats de fichiers, de pages web, d\'audio et de code.** C\'est une bibliothèque pour développeurs (15 liaisons, CLI, serveur REST, serveur MCP), pas une application de bureau.
+-  étoiles GitHub, dernière mise à jour du projet le 23 décembre 2026
+- Version actuelle : v1.5.5, publiée le 30 novembre 2026, donc aucun avertissement de projet abandonné ne s\'applique
+- La bibliothèque est gratuite sous licence MIT ; la [page tarifs](https://xberg.io/pricing) de l\'éditeur (lue le 23 décembre 2026) liste aussi des formules payantes auto-hébergées : Early Stage à 99 $ US par mois et Pro à 890 $ US par mois, toutes deux facturées annuellement, plus Enterprise sur dem
+-  étoiles, créé en janvier 2025, lu via l\'API GitHub le 23 décembre 2026
+- Origine : le README indique que Xberg « est la prochaine itération de Kreuzberg » et le même moteur « reconstruit et rebaptisé sous une nouvelle ligne v1 » ; l\'ancienne adresse kreuzberg-dev/kreuzberg redirige ici, et le dépôt distinct [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)
+- Éditeur : les [mentions légales](https://xberg.io/imprint) (lues le 23 décembre 2026) indiquent que Xberg est un produit de Kreuzberg, Inc., donnent une adresse à Berlin, en Allemagne, et nomment une personne responsable ; aucun numéro d\'immatriculation n\'y figure
+- Benchmark de l\'éditeur : la [page open source](https://xberg.io/open-source#benchmarks) rapporte une exécution du 9 octobre 2026 sur 8 PDF à texte intégré et 4 documents numérisés ; sur les PDF à texte, elle indique pour Xberg une médiane de 22 ms et une fidélité du texte de 0,987, contre 14,5 s et
+- Le README et les [benchmarks](https://xberg.io/open-source#benchmarks) de l\'éditeur présentent Xberg comme le moteur open source de PDF vers Markdown le plus rapide et le plus précis. Ce sont des affirmations de l\'éditeur, pas des mesures de PromptQuorum. Les nombres de formats divergent : le READ
+- **Extraire** — lit les PDF, fichiers Office (le README cite parmi eux Hangul .hwp et .hwpx), images, HTML, e-mails, livres numériques, articles scientifiques et données structurées, avec détection MIME et limites pour les gros fichiers
+- **Intelligence du code** — fonctions, classes, imports et symboles de 426 langages de programmation selon le README, avec un découpage tenant compte de la syntaxe pour le RAG
+- **Intégrer** — la page open source cite LangChain, CrewAI, txtAI, SurrealDB et Open WebUI ; la documentation d\'Open WebUI héberge un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg), non pris en charge par l\'équipe Open WebUI, qui configure Xberg comme moteur d\'ex
+- **Selon le README et la documentation, l\'extraction, l\'OCR, la mise en page et les embeddings ONNX s\'exécutent sur votre propre CPU ; le réseau n\'intervient que si vous choisissez un fournisseur hébergé, récupérez une URL ou téléchargez des poids de modèles.** La documentation décrit le moteur c
+- Selon l\'éditeur : dans votre navigateur via WebAssembly
+- Plateformes : les binaires précompilés couvrent Linux (x86_64, aarch64), Windows et Apple Silicon ; selon le [guide d\'installation](https://docs.xberg.io/getting-started/installation/), les Mac Intel ne sont pas pris en charge
+- Fournisseurs distants : selon la page open source, le contenu peut atteindre un fournisseur distant de modèles ou d\'OCR que vous configurez, et l\'usage local de la bibliothèque ne demande ni compte Xberg ni clé d\'API
+- Selon la documentation, certaines fonctions téléchargent des poids de modèles depuis Hugging Face à la première utilisation (par exemple PaddleOCR et la transcription), et avec allow_network sur false et un cache rempli à l\'avance, les téléchargements automatiques sont désactivés pour un usage hors
+- `brew trust xberg-io/tap`
+- Le guide d\'installation liste aussi des paquets pour Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly et C, ainsi que Scoop et un script d\'installation. La [version v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) fournit des archives de la CLI pour Linux,
+- **La bibliothèque est gratuite sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission ; l\'éditeur vend aussi des formules payantes auto-hébergées.** Ceci n\'est pas un conseil juridique : lisez vous-même le [fichier LICENSE](https://github.co
+- Core : gratuit, sous licence MIT et auto-hébergé
+- Early Stage : 99 $ US par mois facturés annuellement, pour les entreprises éligibles autofinancées ou en pré-amorçage
+- Pro : 890 $ US par mois facturés annuellement ; chaque licence Pro commence par une évaluation gratuite de 30 jours
+- Enterprise : tarif sur mesure, décrit comme un déploiement distribué avec SAML/SCIM et salles de données
+- Périmètre et partenaires de conception : l\'abonnement ne couvre que la licence Xberg, l\'infrastructure et les fournisseurs de modèles se paient à part ; la page invite aussi à candidater à un groupe sélectionné de partenaires de conception
+- Confidentialité du site : la politique (dernière mise à jour : 21 mai 2026) désigne Kreuzberg, Inc. comme responsable du traitement, cite le RGPD et le droit allemand, et dit que l\'analyse n\'a lieu qu\'après consentement ; elle couvre le site et les services hébergés et ne dit rien d\'un envoi de 
+- Les prix sont les prix catalogue de l\'éditeur en dollars américains, non convertis ; taxes et changements ultérieurs non couverts. Selon la documentation de l\'éditeur, la page de démo plafonne les envois à 10 Mo.
+- Travaillez avec des fichiers coréens Hangul .hwp ou .hwpx : le README les indique comme pris en charge, mais PromptQuorum ne les a pas testés, essayez donc d\'abord vos propres fichiers
+- Avez besoin de tarifs Enterprise publiés : la page tarifs indique un tarif sur mesure
+- Ne convertissez que des PDF : [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) couvre des options locales plus ciblées
+- **L\'annuaire liste plusieurs autres analyseurs de documents, et Xberg recoupe surtout les cinq premiers outils ci-dessous ; Firecrawl, Cognee et txtai travaillent en amont ou en aval.** Pour une comparaison directe d\'analyseurs de PDF locaux, voir [Analyseurs de PDF locaux comparés](/fr/power-loca
+- [Docling](/fr/power-local-llm/docling-review)
+- Analyseur issu d\'IBM Research, sortie structurée
+- [Unstructured](/fr/power-local-llm/unstructured-review)
+- Bibliothèque ETL qui découpe les fichiers en éléments JSON
+- [Marker](/fr/power-local-llm/marker-review)
+- Convertisseur PDF vers Markdown qui garde mise en page et tableaux
+- [MinerU](/fr/power-local-llm/mineru-review)
+- Analyseur avec fusion de tableaux entre pages et OCR
+- [OpenDataLoader PDF](/fr/power-local-llm/opendataloader-pdf-review)
+- Analyseur de PDF avec cadres englobants pour le RAG
+- Le README mentionne un serveur MCP à côté de la CLI et de l\'API REST. Cet avis ne l\'a pas exécuté ; consultez donc la documentation pour la commande de démarrage exacte.
+- Non. Le guide d\'installation, lu le 23 décembre 2026, indique que les Mac Intel ne sont pas pris en charge ; il couvre Apple Silicon (arm64).
+- Utilisez une installation locale pour tout ce qui est sensible. La documentation de l\'éditeur dit que la page de démo traite les fichiers dans votre navigateur via WebAssembly et que votre fichier ne quitte pas votre appareil ; PromptQuorum ne l\'a pas testé et n\'a pas examiné le trafic réseau.
+- La bibliothèque open source est sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission (ce n\'est pas un conseil juridique ; lisez le fichier LICENSE). L\'éditeur vend aussi des formules auto-hébergées : Early Stage à 99 $ US par mois et Pro à
+- Xberg est-il la même chose que Kreuzberg ?
+- Selon le README, Xberg est la prochaine itération de Kreuzberg, reconstruite et rebaptisée sous une nouvelle ligne v1. L\'ancienne adresse kreuzberg-dev/kreuzberg redirige vers xberg-io/xberg, et le dépôt kreuzberg-lts est archivé.
+- Xberg fait-il de l\'OCR, et pour quelles langues ?
+- Oui. La documentation cite Tesseract, PaddleOCR et d\'autres moteurs d\'OCR. Le guide de la CLI nomme les langues Tesseract par code ISO 639-3 (par exemple jpn) et celles de PaddleOCR par nom (par exemple korean). Selon le guide Docker, les images contiennent des données Tesseract pour l\'anglais, l
+- Xberg lit-il les fichiers HWP coréens ?
+- Le README cite Hangul .hwp et .hwpx parmi les formats Office pris en charge, et PromptQuorum ne les a pas testés. Un [article de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) daté du 3 décembre 2026 décrit un benchmark des mainteneurs d\'OpenDocKit dans l
+- Puis-je utiliser Xberg avec Open WebUI ?
+- Un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg) de la documentation d\'Open WebUI, signalé comme non pris en charge par l\'équipe Open WebUI, configure Xberg comme moteur d\'extraction externe et indique l\'avoir testé avec Xberg 1.5.5. Il dit aussi que Xberg 1.5
+- Non. Cet avis s\'appuie sur le site officiel, la documentation, la politique de confidentialité, le dépôt GitHub et les données de version, pas sur des benchmarks réalisés en conditions réelles.
+- Site officiel avec présentation du produit ; lu le 23 décembre 2026.
+- Formules Core, Early Stage, Pro et Enterprise ; lu le 23 décembre 2026.
+- https://xberg.io/open-source
+- Page open source de Xberg
+- Benchmarks de l\'éditeur, intégrations et notes de licence ; lu le 23 décembre 2026.
+- Mentions légales de Xberg
+- Nomme Kreuzberg, Inc. et une adresse à Berlin ; lu le 23 décembre 2026.
+- Collecte de données du site et responsable du traitement, dernière mise à jour : 21 mai 2026 ; lu le 23 décembre 2026.
+- Vue d\'ensemble, références de la CLI et des langages ; lu le 23 décembre 2026.
+- Commandes d\'installation, configuration requise et plateformes prises en charge ; lu le 23 décembre 2026.
+- https://docs.xberg.io/cli/usage/
+- Guide d\'utilisation de la CLI Xberg
+- Codes de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenu des images et données de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guide du serveur d\'API Xberg
+- Liaison du serveur et jeton d\'API obligatoire ; lu le 23 décembre 2026.
+- https://docs.xberg.io/demo.html
+- Notes sur le traitement dans le navigateur et la limite d\'envoi ; lu le 23 décembre 2026.
+- Dépôt source et README ; licence MIT ; lu via l\'API GitHub le 23 décembre 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Dernière version, publiée le 30 novembre 2026 ; lu le 23 décembre 2026.
+- Dépôt archivé de l\'ancienne ligne Kreuzberg ; lu le 23 décembre 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutoriel communautaire Open WebUI pour Xberg
+- Tutoriel de configuration tiers, non pris en charge par l\'équipe Open WebUI ; lu le 23 décembre 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Article braindetox.kr sur le benchmark de convertisseurs
+- Article en coréen du 3 décembre 2026 sur un benchmark OpenDocKit incluant des fichiers HWP ; lu le 23 décembre 2026.
+- [Avis sur Docling](/fr/power-local-llm/docling-review) — un analyseur open source pour une tâche proche de conversion de documents en Markdown.
+- [Avis sur Unstructured](/fr/power-local-llm/unstructured-review) — une bibliothèque ETL qui découpe les fichiers en éléments structurés.
+- [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) — une comparaison directe d\'analyseurs de PDF locaux.
+- [Avis sur Firecrawl](/fr/power-local-llm/firecrawl-review) — une API de données web qui produit du Markdown propre à partir de sites.
+- [Avis sur Cognee](/fr/power-local-llm/cognee-review) — une couche de mémoire capable de stocker le contenu structuré extrait par Xberg.
+- **Xbergは、READMEによると116種類のファイル形式、Webページ、音声、コードからテキスト、表、メタデータを抽出する、MITライセンスのRustエンジンです。** 開発者向けライブラリ（15の言語バインディング、CLI、RESTサーバー、MCPサーバー）で、デスクトップアプリではありません。
+- 現行リリース：v1.5.5（2026年11月30日公開）のため、放置プロジェクトの警告は該当しません
+- ライブラリはMITライセンスで無料です。開発元の[料金ページ](https://xberg.io/pricing)（2026年12月23日に読み取った）には、有料のセルフホスト版として月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）も掲載されています
+- 、2025年1月作成、2026年12月23日にGitHub APIで読み取った
+- 経緯：READMEはXbergを「Kreuzbergの次の反復」、同じエンジンを「新しいv1系列で再構築・改名したもの」としています。旧kreuzberg-dev/kreuzbergのアドレスはここへリダイレクトされ、別リポジトリの[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)はアーカイブ済みで、説明文は旧版でありXbergに置き換えられたとしています
+- 開発元：[運営者情報](https://xberg.io/imprint)（2026年12月23日に読み取った）には、XbergはKreuzberg, Inc.の製品で、ドイツ・ベルリンの住所があり、責任者1名が記載されています。登録番号の記載はありません
+- 開発元のベンチマーク：[オープンソースのページ](https://xberg.io/open-source#benchmarks)は、2026年10月9日の実行について、埋め込みテキストのPDF 8件とスキャン文書4件で、テキストPDFではXbergが中央値22ミリ秒・テキスト忠実度0.987、Doclingが14.5秒・0.951と記載しています。開発元が報告した数値でPromptQuorumは再現しておらず、開発元は一部のエンジンには記録された結果がないと注記しています
+- READMEと開発元の[ベンチマーク](https://xberg.io/open-source#benchmarks)は、Xbergを最速かつ最も精密なオープンソースのPDF→Markdownエンジンとしています。これは開発元の主張であり、PromptQuorumの測定ではありません。形式数は一致しません。READMEとドキュメントは116、トップページ、料金ページ、オープンソースのページは112、GitHubの説明は「100+」です。
+- **抽出** — PDF、Officeファイル（READMEはハングルの.hwpと.hwpxを挙げています）、画像、HTML、メール、電子書籍、学術論文、構造化データを読み込み、MIME判定と大きな入力への制限を備えます
+- **コードインテリジェンス** — READMEによると426のプログラミング言語から関数、クラス、インポート、シンボルを取り出し、RAG向けに構文を考慮して分割します
+- **連携** — オープンソースのページはLangChain、CrewAI、txtAI、SurrealDB、Open WebUIを挙げています。Open WebUIのドキュメントには、Open WebUIチームのサポート対象外の[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)があり、Xbergを外部の抽出エンジンとして設定します
+- **READMEとドキュメントによると、抽出、OCR、レイアウト解析、ONNX埋め込みは自分のCPUで実行され、ネットワークが関わるのはホスト型プロバイダーを選ぶ場合、URLを取得する場合、モデルの重みをダウンロードする場合だけです。** ドキュメントはこのエンジンをGPU不要のCPU優先と説明しています。
+- 開発元によるとブラウザ内でWebAssembly実行
+- 対応プラットフォーム：ビルド済みバイナリはLinux（x86_64、aarch64）、Windows、Apple Siliconに対応します。[インストールガイド](https://docs.xberg.io/getting-started/installation/)はIntel Macを非対応としています
+- 外部プロバイダー：オープンソースのページによると、設定した外部のモデルやOCRプロバイダーに内容が届くことがあり、ライブラリをローカルで使う場合にXbergのアカウントやAPIキーは不要です
+- ドキュメントによると、一部の機能は初回利用時にHugging Faceからモデルの重みをダウンロードし（例：PaddleOCRと文字起こし）、allow_networkをfalseにしてキャッシュを事前に用意すると、オフライン利用向けに自動ダウンロードが無効になります。ドキュメントの[デモページ](https://docs.xberg.io/demo.html)は、ファイルはブラウザ内でWebAssemblyにより処理され端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。ドキュメントは任意のOpenTelemetryトレースを説
+- `brew trust xberg-io/tap`
+- インストールガイドには、Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly、C向けのパッケージのほか、Scoopとインストールスクリプトも載っています。[v1.5.5リリース](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)には、Linux、Apple Silicon、Windows向けのCLIアーカイブと言語バインディングの成果物があり、デスクトップ向けインストーラーはありません。
+- **ライブラリはMITライセンスで無料で、著作権表示と許諾表示を残せば商用利用も認められます。開発元は有料のセルフホスト版プランも販売しています。** これは法的助言ではありません。[LICENSEファイル](https://github.com/xberg-io/xberg/blob/main/LICENSE)をご自身でお読みください。以下のプランと価格は、[料金ページ](https://xberg.io/pricing)、[オープンソースのページ](https://xberg.io/open-source)、[プライバシーポリシー](https://xberg.io/privacy)から取
+- Early Stage：月額99ドル（年払い）。対象となる自己資金・プレシード段階の企業向け
+- Pro：月額890ドル（年払い）。すべてのProライセンスは30日間の無料評価から始まります
+- Enterprise：価格は要問い合わせ。SAML/SCIMとデータルームを備えた分散構成と説明されています
+- 対象範囲とデザインパートナー：サブスクリプションはXbergのライセンスのみを対象とし、インフラとモデルプロバイダーの費用は別です。ページは選抜されたデザインパートナーへの応募も受け付けています
+- ウェブサイトのプライバシー：ポリシー（最終更新2026年5月21日）はKreuzberg, Inc.を管理者とし、GDPRとドイツ法に言及し、分析は同意後にのみ実行されるとしています。対象はウェブサイトとホスト型サービスで、オープンソースのライブラリが開発元へデータを送るかどうかには触れていません
+- 価格は開発元の米ドル建て定価で、換算はしておらず、税や以後の変更は含みません。開発元のドキュメントによると、デモページのアップロード上限は10MBです。
+- 韓国のハングルファイル（.hwpまたは.hwpx）を扱う：READMEは対応としていますが、PromptQuorumはテストしていないため、まず自分のファイルで試してください
+- 公開されたEnterprise価格が必要：料金ページではEnterpriseは要問い合わせです
+- PDFだけを変換する：[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)がより絞った選択肢を扱っています
+- **ディレクトリには他にも複数の文書パーサーがあり、Xbergは下の最初の5つと最も重なります。Firecrawl、Cognee、txtaiはその前後で動くツールです。** ローカルPDFパーサーの横並び比較は[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)をご覧ください。
+- [Docling](/ja/power-local-llm/docling-review)
+- IBM Research発の文書パーサー。構造化出力
+- [Unstructured](/ja/power-local-llm/unstructured-review)
+- ファイルをJSON要素に分割する文書ETLライブラリ
+- [Marker](/ja/power-local-llm/marker-review)
+- [MinerU](/ja/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ja/power-local-llm/opendataloader-pdf-review)
+- RAG向けにバウンディングボックスを返すPDFパーサー
+- いいえ。2026年12月23日に読み取ったインストールガイドは、Intel Macを非対応としています。対応はApple Silicon（arm64）です。
+- 機密性の高いものにはローカルのインストールを使ってください。開発元のドキュメントは、デモページはファイルをブラウザ内でWebAssemblyにより処理し、ファイルは端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。
+- オープンソースのライブラリはMITライセンスで、著作権表示と許諾表示を残せば商用利用も認められます（法的助言ではありません。LICENSEファイルをご確認ください）。開発元はセルフホスト版プランも販売しており、2026年12月23日に読み取った料金ページによると、月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）があります。
+- READMEによると、XbergはKreuzbergの次の反復で、新しいv1系列で再構築・改名されたものです。旧kreuzberg-dev/kreuzbergのアドレスはxberg-io/xbergへリダイレクトされ、kreuzberg-ltsリポジトリはアーカイブ済みです。
+- XbergはOCRに対応していますか。日本語は使えますか？
+- はい。ドキュメントはTesseract、PaddleOCRなどのOCRバックエンドを挙げています。CLIガイドはTesseractの言語をISO 639-3コード（日本語はjpn）、PaddleOCRの言語を名前（例：korean）で指定するとしています。Dockerガイドによると、すべてのイメージに日本語（jpn）を含むTesseractデータが入っており、縦書き用のjpn_vertは-bestイメージにのみ追加されます。-bestイメージにはkor、osd、equも入ります。PromptQuorumは日本語や韓国語のファイルでOCRを実行していません。
+- READMEは、ハングルの.hwpと.hwpxを対応するOfficeドキュメント形式に挙げていますが、PromptQuorumはテストしていません。2026年12月3日付の[braindetox.krの記事](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)は、OpenDocKitのメンテナーによるベンチマークで、以前の名称であるKreuzbergが44件の.hwpと49件の.hwpxのテストファイルのどれにもテキストを返さなかったと伝えています。頼る前に、現行版で自分のファイルを試してくださ
+- Open WebUIのドキュメントにある、Open WebUIチームのサポート対象外とされる[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)は、Xbergを外部の抽出エンジンとして設定し、Xberg 1.5.5でテストしたと述べています。また、Xberg 1.5.0以降はAPIトークンなしで0.0.0.0での待ち受けを拒否するとも述べています。PromptQuorumはこの構成を実行していません。
+- 製品概要のある公式サイト。2026年12月23日に読み取った。
+- Core、Early Stage、Pro、Enterpriseのプラン。2026年12月23日に読み取った。
+- https://xberg.io/open-source
+- 開発元のベンチマーク、連携、ライセンスの注記。2026年12月23日に読み取った。
+- Kreuzberg, Inc.とベルリンの住所を記載。2026年12月23日に読み取った。
+- ウェブサイトのデータ収集と管理者の記載、最終更新2026年5月21日。2026年12月23日に読み取った。
+- 概要、CLIと言語のリファレンス。2026年12月23日に読み取った。
+- インストールコマンド、システム要件、対応プラットフォーム。2026年12月23日に読み取った。
+- https://docs.xberg.io/cli/usage/
+- OCRの言語コード。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/docker/
+- イメージの内容とOCR言語データ。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/api-server/
+- サーバーのバインドとAPIトークンの要件。2026年12月23日に読み取った。
+- https://docs.xberg.io/demo.html
+- ブラウザ内処理とアップロード上限に関する注記。2026年12月23日に読み取った。
+- ソースリポジトリとREADME、MITライセンス。2026年12月23日にGitHub APIで読み取った。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新リリース、2026年11月30日公開。2026年12月23日に読み取った。
+- 旧Kreuzberg系列のアーカイブ済みリポジトリ。2026年12月23日に読み取った。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg向けOpen WebUIコミュニティチュートリアル
+- 第三者による設定チュートリアル、Open WebUIチームのサポート対象外。2026年12月23日に読み取った。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.krの変換ツールベンチマーク記事
+- HWPファイルを含むOpenDocKitのベンチマークに関する2026年12月3日付の韓国語記事。2026年12月23日に読み取った。
+- [Doclingレビュー](/ja/power-local-llm/docling-review) — 文書をMarkdownに変換する似た用途のオープンソースパーサー。
+- [Unstructuredレビュー](/ja/power-local-llm/unstructured-review) — ファイルを構造化要素に分割する文書ETLライブラリ。
+- [ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared) — ローカルPDFパーサーの横並び比較。
+- **Xberg是采用MIT许可证的Rust引擎，据其README称，可从116种文件格式、网页、音频和代码中提取文本、表格和元数据。** 它是面向开发者的库（15种语言绑定、命令行工具、REST服务器、MCP服务器），不是桌面应用。
+- 当前版本：v1.5.5，2026年11月30日发布，因此不适用项目停滞警告
+- 该库采用MIT许可证，可免费使用；开发方的[价格页面](https://xberg.io/pricing)（于2026年12月23日读取）还列出了付费自托管方案：Early Stage每月99美元、Pro每月890美元（均按年计费），以及按需报价的Enterprise
+- 仓库：[github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)，星标
+- ，创建于2025年1月，于2026年12月23日通过GitHub API读取
+- 渊源：README称Xberg“是Kreuzberg的下一次迭代”，是同一引擎“在全新的v1系列下重建并更名”；旧地址kreuzberg-dev/kreuzberg现已重定向到这里，另一个仓库[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)已归档，其说明称它是旧版并已被Xberg取代
+- 开发方：[法律声明页面](https://xberg.io/imprint)（于2026年12月23日读取）称Xberg是Kreuzberg, Inc.的产品，给出了德国柏林的地址并列出一名负责人；页面未列出注册号
+- 开发方基准测试：[开源页面](https://xberg.io/open-source#benchmarks)报告了2026年10月9日的一次运行，使用8份带嵌入文本的PDF和4份扫描文档；在文本PDF上，Xberg的中位耗时为22毫秒、文本保真度为0.987，Docling为14.5秒、0.951。这些是开发方自报的数据，PromptQuorum没有复现，开发方还注明部分引擎没有记录结果
+- README和开发方的[基准测试](https://xberg.io/open-source#benchmarks)称Xberg是最快、最精确的开源PDF转Markdown引擎。这些是厂商的说法，不是PromptQuorum的测量结果。格式数量并不一致：README和文档称116种，首页、价格页和开源页称112种，GitHub简介称“100+”。
+- **提取** — 读取PDF、Office文件（README列出的包括韩文Hangul的.hwp和.hwpx）、图片、HTML、电子邮件、电子书、科学论文和结构化数据，带有MIME检测和大文件输入限制
+- **代码智能** — 据README，可从426种编程语言中提取函数、类、导入和符号，并为RAG提供感知语法的分块
+- **集成** — 开源页面列出了LangChain、CrewAI、txtAI、SurrealDB和Open WebUI；Open WebUI文档中有一篇不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎
+- **据README和文档，提取、OCR、版面分析和ONNX嵌入都在你自己的CPU上运行；只有在你选择托管服务商、抓取URL或下载模型权重时才会用到网络。** 文档称该引擎以CPU为先，不要求GPU。
+- 开发方称：在浏览器中通过WebAssembly运行
+- 平台：预编译二进制文件覆盖Linux（x86_64、aarch64）、Windows和Apple Silicon；[安装指南](https://docs.xberg.io/getting-started/installation/)称不支持Intel Mac
+- 远程服务商：据开源页面，内容可能到达你配置的远程模型或OCR服务商；本地使用该库不需要Xberg账号或API密钥
+- 据文档，部分功能首次使用时会从Hugging Face下载模型权重（例如PaddleOCR和转写），把allow_network设为false并预先填充缓存，可关闭自动下载以便离线使用。文档的[演示页面](https://docs.xberg.io/demo.html)称文件在浏览器中通过WebAssembly处理，不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。文档介绍了可选的OpenTelemetry追踪，但没有说明是否向开发方发送遥测数据。依赖这些说法之前，请先测试离线副本。
+- `brew trust xberg-io/tap`
+- 安装指南还列出了Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly和C的软件包，以及Scoop和安装脚本。[v1.5.5发布页](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)提供Linux、Apple Silicon和Windows的命令行工具压缩包以及各语言绑定的产物，没有桌面安装程序。
+- **该库采用MIT许可证，可免费使用；只要保留版权和许可声明，即允许商业使用；开发方还销售付费的自托管方案。** 这不是法律建议：请自行阅读[LICENSE文件](https://github.com/xberg-io/xberg/blob/main/LICENSE)。下列方案和价格来自[价格页面](https://xberg.io/pricing)、[开源页面](https://xberg.io/open-source)和[隐私政策](https://xberg.io/privacy)，均于2026年12月23日读取。
+- Early Stage：每月99美元，按年计费，面向符合条件的自筹资金和种子前阶段公司
+- Pro：每月890美元，按年计费；每个Pro许可证都从30天免费评估开始
+- Enterprise：价格按需报价，描述为带有SAML/SCIM和数据室的分布式部署
+- 范围与设计合作伙伴：订阅只涵盖Xberg许可，基础设施和模型服务商的费用另付；页面还邀请申请加入经过挑选的设计合作伙伴群体
+- 网站隐私：该政策（最后更新于2026年5月21日）将Kreuzberg, Inc.列为控制者，提及GDPR和德国法律，并称分析功能仅在同意后运行；它适用于网站和托管服务，没有说明开源库是否向开发方发送数据
+- 价格是开发方以美元标注的标价，未换算，不含税费和之后的变动。据开发方文档，演示页面的上传上限为10 MB。
+- 处理韩文Hangul的.hwp或.hwpx文件：README列为支持，但PromptQuorum没有测试，请先用自己的文件试一试
+- 需要公开的Enterprise价格：价格页面把Enterprise列为按需报价
+- 只转换PDF：[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)介绍了更专门的本地选项
+- **目录中还列有多款文档解析器，Xberg与下面前五款重叠最多；Firecrawl、Cognee和txtai在它的上游或下游工作。** 本地PDF解析器的并排对比，请见[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)。
+- [Docling](/zh/power-local-llm/docling-review)
+- 源自IBM Research的文档解析器，输出结构化数据
+- [Unstructured](/zh/power-local-llm/unstructured-review)
+- [Marker](/zh/power-local-llm/marker-review)
+- [MinerU](/zh/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/zh/power-local-llm/opendataloader-pdf-review)
+- 不能。于2026年12月23日读取的安装指南称不支持Intel Mac；它涵盖的是Apple Silicon（arm64）。
+- 处理敏感内容请使用本地安装。开发方的文档称演示页面在浏览器中通过WebAssembly处理文件，文件不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。
+- 开源库采用MIT许可证，只要保留版权和许可声明，即允许商业使用（这不是法律建议，请查看LICENSE文件）。开发方还销售自托管方案：据于2026年12月23日读取的价格页面，Early Stage每月99美元、Pro每月890美元（均按年计费），另有按需报价的Enterprise。
+- 据README，Xberg是Kreuzberg的下一次迭代，在全新的v1系列下重建并更名。旧地址kreuzberg-dev/kreuzberg会重定向到xberg-io/xberg，kreuzberg-lts仓库已归档。
+- 支持。文档列出了Tesseract、PaddleOCR等OCR后端。命令行指南用ISO 639-3代码指定Tesseract语言（例如jpn），用名称指定PaddleOCR语言（例如korean）。据Docker指南，镜像包含英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文（简体和繁体）、日语、阿拉伯语、俄语和印地语的Tesseract数据，-best镜像另外增加jpn_vert、kor、osd和equ。PromptQuorum没有对日语或韩语文件运行OCR。
+- README把韩文Hangul的.hwp和.hwpx列为受支持的Office文档格式，PromptQuorum没有测试。2026年12月3日的[braindetox.kr文章](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)介绍了OpenDocKit维护者做的基准测试，其中Kreuzberg（旧名称）对44个.hwp和49个.hwpx测试文件都没有返回文本；依赖之前，请先用当前版本试一试自己的文件。
+- 可以把Xberg和Open WebUI一起使用吗？
+- Open WebUI文档中有一篇注明不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎，并称已用Xberg 1.5.5测试。它还称Xberg 1.5.0及以上版本在没有API令牌时拒绝监听0.0.0.0。PromptQuorum没有运行这套配置。
+- 带产品概述的官方网站；于2026年12月23日读取。
+- Core、Early Stage、Pro和Enterprise方案；于2026年12月23日读取。
+- https://xberg.io/open-source
+- 开发方基准测试、集成和许可说明；于2026年12月23日读取。
+- 列出Kreuzberg, Inc.和柏林地址；于2026年12月23日读取。
+- 网站数据收集和控制者说明，最后更新于2026年5月21日；于2026年12月23日读取。
+- 概述、命令行工具和语言参考；于2026年12月23日读取。
+- 安装命令、系统要求和平台支持；于2026年12月23日读取。
+- https://docs.xberg.io/cli/usage/
+- https://docs.xberg.io/guides/docker/
+- 镜像内容和OCR语言数据；于2026年12月23日读取。
+- https://docs.xberg.io/guides/api-server/
+- 服务器绑定和API令牌要求；于2026年12月23日读取。
+- https://docs.xberg.io/demo.html
+- 关于浏览器内处理和上传上限的说明；于2026年12月23日读取。
+- 源码仓库和README；MIT许可证；于2026年12月23日通过GitHub API读取。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新发布，2026年11月30日发布；于2026年12月23日读取。
+- 原Kreuzberg系列的已归档仓库；于2026年12月23日读取。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- 第三方设置教程，不受Open WebUI团队支持；于2026年12月23日读取。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- 2026年12月3日的韩语文章，介绍包含HWP文件的OpenDocKit基准测试；于2026年12月23日读取。
+- [Docling评测](/zh/power-local-llm/docling-review) — 做类似文档转Markdown工作的开源解析器。
+- [Unstructured评测](/zh/power-local-llm/unstructured-review) — 把文件拆分为结构化元素的文档ETL库。
+- [本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared) — 本地PDF解析器的并排对比。
+- **O Xberg é um mecanismo em Rust com licença MIT que, segundo o README, extrai texto, tabelas e metadados de 116 formatos de arquivo, páginas da web, áudio e código.** É uma biblioteca para desenvolvedores (15 bindings, CLI, servidor REST, servidor MCP), não um aplicativo de desktop.
+-  estrelas no GitHub, última atualização do projeto em 23 de dezembro de 2026
+- Versão atual: v1.5.5, publicada em 30 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica
+- A biblioteca é gratuita com a licença MIT; a [página de preços](https://xberg.io/pricing) do desenvolvedor (lida em 23 de dezembro de 2026) também lista planos pagos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 por mês, ambos cobrados anualmente, além do Enterprise sob consulta
+-  estrelas, criado em janeiro de 2025, lido pela API do GitHub em 23 de dezembro de 2026
+- Origem: o README afirma que o Xberg «é a próxima iteração do Kreuzberg» e o mesmo mecanismo «reconstruído e renomeado sob uma nova linha v1»; o endereço antigo kreuzberg-dev/kreuzberg agora redireciona para cá, e o repositório separado [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) 
+- Desenvolvedor: o [aviso legal](https://xberg.io/imprint) (lido em 23 de dezembro de 2026) diz que o Xberg é um produto da Kreuzberg, Inc., traz um endereço em Berlim, Alemanha, e nomeia uma pessoa responsável; não há número de registro
+- Benchmark do desenvolvedor: a [página de código aberto](https://xberg.io/open-source#benchmarks) relata uma execução de 9 de outubro de 2026 com 8 PDFs com texto embutido e 4 documentos digitalizados; nos PDFs de texto, lista o Xberg com mediana de 22 ms e fidelidade de texto de 0,987, contra 14,5 s
+- O README e os [benchmarks](https://xberg.io/open-source#benchmarks) do desenvolvedor chamam o Xberg de o mecanismo de código aberto mais rápido e preciso de PDF para Markdown. São afirmações do fornecedor, não medições do PromptQuorum. As contagens de formatos divergem: o README e a documentação diz
+- **Extrair** — lê PDFs, arquivos do Office (o README cita entre eles Hangul .hwp e .hwpx), imagens, HTML, e-mails, e-books, artigos científicos e dados estruturados, com detecção de MIME e limites para entradas grandes
+- **Inteligência de código** — funções, classes, importações e símbolos de 426 linguagens de programação segundo o README, com divisão em blocos que respeita a sintaxe para RAG
+- **Integrar** — a página de código aberto cita LangChain, CrewAI, txtAI, SurrealDB e Open WebUI; a documentação do Open WebUI hospeda um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg), sem suporte da equipe do Open WebUI, que configura o Xberg como mecanismo de extr
+- **Segundo o README e a documentação, a extração, o OCR, o layout e os embeddings ONNX rodam na sua própria CPU; a rede só entra se você escolher um provedor hospedado, buscar uma URL ou baixar pesos de modelos.** A documentação descreve o mecanismo como voltado à CPU, sem exigir GPU.
+- Segundo o desenvolvedor: no seu navegador via WebAssembly
+- Plataformas: os binários pré-compilados cobrem Linux (x86_64, aarch64), Windows e Apple Silicon; segundo o [guia de instalação](https://docs.xberg.io/getting-started/installation/), Macs com Intel não são compatíveis
+- Provedores remotos: segundo a página de código aberto, o conteúdo pode chegar a um provedor remoto de modelos ou de OCR que você configurar, e o uso local da biblioteca não exige conta do Xberg nem chave de API
+- Segundo a documentação, algumas funções baixam pesos de modelos do Hugging Face no primeiro uso (por exemplo, PaddleOCR e transcrição), e com allow_network em false e um cache preenchido antes os downloads automáticos ficam desativados para uso sem rede. A [página de demonstração](https://docs.xberg
+- `brew trust xberg-io/tap`
+- O guia de instalação também lista pacotes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly e C, além do Scoop e de um script de instalação. A [versão v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) traz arquivos da CLI para Linux, Apple Silicon e Windo
+- **A biblioteca é gratuita com a licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão; o desenvolvedor também vende planos pagos auto-hospedados.** Isto não é aconselhamento jurídico: leia você mesmo o [arquivo LICENSE](https://github.com/xberg-io/xber
+- Core: gratuito, com licença MIT e auto-hospedado
+- Early Stage: US$ 99 por mês cobrados anualmente, para empresas elegíveis sem investimento externo ou em fase pré-seed
+- Pro: US$ 890 por mês cobrados anualmente; toda licença Pro começa com uma avaliação gratuita de 30 dias
+- Enterprise: preço sob consulta, descrito como implantação distribuída com SAML/SCIM e salas de dados
+- Escopo e parceiros de design: a assinatura cobre apenas o licenciamento do Xberg, e infraestrutura e provedores de modelos são pagos à parte; a página também convida a se candidatar a um grupo selecionado de parceiros de design
+- Privacidade do site: a política (última atualização em 21 de maio de 2026) nomeia a Kreuzberg, Inc. como controladora, cita o GDPR e a lei alemã e diz que a análise só roda após consentimento; vale para o site e os serviços hospedados e não diz nada sobre a biblioteca de código aberto enviar dados a
+- Os preços são os preços de tabela do desenvolvedor em dólares americanos, sem conversão; impostos e mudanças posteriores não estão incluídos. Segundo a documentação do desenvolvedor, a página de demonstração limita os envios a 10 MB.
+- Trabalha com arquivos coreanos Hangul .hwp ou .hwpx: o README os lista como compatíveis, mas o PromptQuorum não os testou, então experimente primeiro seus próprios arquivos
+- Precisa de preços do Enterprise publicados: a página de preços o lista como sob consulta
+- Só converte PDFs: [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) cobre opções locais mais específicas
+- **O diretório lista vários outros analisadores de documentos, e o Xberg se sobrepõe mais às cinco primeiras ferramentas abaixo; Firecrawl, Cognee e txtai atuam antes ou depois dele.** Para uma comparação lado a lado de analisadores de PDF locais, veja [Analisadores de PDF locais comparados](/pt/powe
+- [Docling](/pt/power-local-llm/docling-review)
+- Analisador com origem na IBM Research e saída estruturada
+- [Unstructured](/pt/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide arquivos em elementos JSON
+- [Marker](/pt/power-local-llm/marker-review)
+- Conversor de PDF para Markdown que mantém layout e tabelas
+- [MinerU](/pt/power-local-llm/mineru-review)
+- Analisador com união de tabelas entre páginas e OCR
+- [OpenDataLoader PDF](/pt/power-local-llm/opendataloader-pdf-review)
+- Analisador de PDF com caixas delimitadoras para RAG
+- Não. O guia de instalação, lido em 23 de dezembro de 2026, diz que Macs com Intel não são compatíveis; ele cobre o Apple Silicon (arm64).
+- Use uma instalação local para qualquer coisa sensível. A documentação do desenvolvedor diz que a página de demonstração processa os arquivos no seu navegador via WebAssembly e que o arquivo não sai do seu dispositivo; o PromptQuorum não testou isso nem examinou o tráfego de rede.
+- A biblioteca de código aberto tem licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão (não é aconselhamento jurídico; confira o arquivo LICENSE). O desenvolvedor também vende planos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 po
+- O Xberg é o mesmo que o Kreuzberg?
+- Segundo o README, o Xberg é a próxima iteração do Kreuzberg, reconstruída e renomeada sob uma nova linha v1. O endereço antigo kreuzberg-dev/kreuzberg redireciona para xberg-io/xberg, e o repositório kreuzberg-lts está arquivado.
+- O Xberg faz OCR, e para quais idiomas?
+- Sim. A documentação lista Tesseract, PaddleOCR e outros mecanismos de OCR. O guia da CLI nomeia os idiomas do Tesseract por código ISO 639-3 (por exemplo, jpn) e os do PaddleOCR por nome (por exemplo, korean). Segundo o guia do Docker, as imagens incluem dados do Tesseract para inglês, espanhol, fra
+- O Xberg lê arquivos HWP coreanos?
+- O README lista Hangul .hwp e .hwpx entre os formatos de Office compatíveis, e o PromptQuorum não os testou. Uma [publicação do braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) de 3 de dezembro de 2026 descreve um benchmark dos mantenedores do OpenDocKit em q
+- Posso usar o Xberg com o Open WebUI?
+- Um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg) na documentação do Open WebUI, indicado como sem suporte da equipe do Open WebUI, configura o Xberg como mecanismo de extração externo e diz que foi testado com o Xberg 1.5.5. Ele também diz que o Xberg 1.5.0 ou pos
+- Site oficial com visão geral do produto; lido em 23 de dezembro de 2026.
+- Planos Core, Early Stage, Pro e Enterprise; lido em 23 de dezembro de 2026.
+- https://xberg.io/open-source
+- Página de código aberto do Xberg
+- Benchmarks do desenvolvedor, integrações e notas de licença; lido em 23 de dezembro de 2026.
+- Nomeia a Kreuzberg, Inc. e um endereço em Berlim; lido em 23 de dezembro de 2026.
+- Coleta de dados do site e controlador, última atualização em 21 de maio de 2026; lido em 23 de dezembro de 2026.
+- Visão geral e referências da CLI e das linguagens; lido em 23 de dezembro de 2026.
+- Comandos de instalação, requisitos do sistema e suporte a plataformas; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guia de uso da CLI do Xberg
+- Códigos de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/docker/
+- Conteúdo das imagens e dados de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guia do servidor de API do Xberg
+- Vínculo do servidor e exigência de token de API; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/demo.html
+- Página de demonstração do Xberg
+- Notas sobre o processamento no navegador e o limite de envio; lido em 23 de dezembro de 2026.
+- Repositório de código e README; licença MIT; lido pela API do GitHub em 23 de dezembro de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Versão mais recente, publicada em 30 de novembro de 2026; lido em 23 de dezembro de 2026.
+- Repositório arquivado da antiga linha Kreuzberg; lido em 23 de dezembro de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial da comunidade do Open WebUI para o Xberg
+- Tutorial de configuração de terceiros, sem suporte da equipe do Open WebUI; lido em 23 de dezembro de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicação do braindetox.kr sobre o benchmark de conversores
+- Publicação em coreano de 3 de dezembro de 2026 sobre um benchmark do OpenDocKit com arquivos HWP; lido em 23 de dezembro de 2026.
+- [Análise do Docling](/pt/power-local-llm/docling-review) — um analisador de código aberto para uma tarefa parecida de documento para Markdown.
+- [Análise do Unstructured](/pt/power-local-llm/unstructured-review) — uma biblioteca ETL que divide arquivos em elementos estruturados.
+- [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) — uma comparação lado a lado de analisadores de PDF locais.
+- **Xberg محرك Rust بترخيص MIT يستخرج، بحسب ملف README، النص والجداول والبيانات الوصفية من 116 صيغة ملف وصفحات الويب والصوت والشيفرة.** وهو مكتبة للمطورين (15 ربطًا للغات وأداة CLI وخادم REST وخادم MCP) وليس تطبيقًا لسطح المكتب.
+-  نجمة على GitHub، وآخر تحديث للمشروع في 23 ديسمبر 2026
+- الإصدار الحالي: v1.5.5، نُشر في 30 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف
+- المكتبة مجانية بترخيص MIT؛ وتسرد [صفحة الأسعار](https://xberg.io/pricing) لدى الجهة المطورة (قُرئت في 23 ديسمبر 2026) أيضًا خططًا مدفوعة للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إضافة إلى Enterprise عند الطلب
+-  نجمة، أُنشئ في يناير 2025، وقُرئ عبر GitHub API في 23 ديسمبر 2026
+- الأصل: يذكر ملف README أن Xberg «هو التكرار التالي لـ Kreuzberg» وأنه المحرك نفسه «أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد»؛ ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى هنا، والمستودع المنفصل [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) مؤرشف، ويصفه وصفه بأنه قديم وح
+- الجهة المطورة: تذكر [صفحة البيانات القانونية](https://xberg.io/imprint) (قُرئت في 23 ديسمبر 2026) أن Xberg منتج من Kreuzberg, Inc.، وتعرض عنوانًا في برلين بألمانيا وتسمّي شخصًا مسؤولًا؛ ولا تذكر رقم تسجيل
+- اختبار الجهة المطورة: تورد [صفحة المصدر المفتوح](https://xberg.io/open-source#benchmarks) تشغيلًا بتاريخ 9 أكتوبر 2026 على 8 ملفات PDF بنص مضمّن و4 مستندات ممسوحة ضوئيًا؛ وفي ملفات PDF النصية تذكر لـ Xberg وسيطًا قدره 22 ميلي ثانية ودقة نص 0.987، مقابل 14.5 ثانية و0.951 لـ Docling. هذه أرقام أعلنتها
+- يصف ملف README و[اختبارات](https://xberg.io/open-source#benchmarks) الجهة المطورة Xberg بأنه أسرع محرك مفتوح المصدر وأكثرها دقة لتحويل PDF إلى Markdown. هذه ادعاءات من المورّد وليست قياسات من PromptQuorum. وأعداد الصيغ غير متطابقة: يذكر README والوثائق 116، وتذكر الصفحة الرئيسية وصفحتا الأسعار والمص
+- **الاستخراج** — قراءة ملفات PDF وملفات Office (يذكر README منها Hangul بامتدادي .hwp و.hwpx) والصور وHTML والبريد الإلكتروني والكتب الإلكترونية والأوراق العلمية والبيانات المنظمة، مع كشف MIME وحدود للمدخلات الكبيرة
+- **ذكاء الشيفرة** — دوال وأصناف واستيرادات ورموز من 426 لغة برمجة بحسب README، مع تقطيع يراعي البنية النحوية لأغراض RAG
+- **التكامل** — تذكر صفحة المصدر المفتوح LangChain وCrewAI وtxtAI وSurrealDB وOpen WebUI؛ وتستضيف وثائق Open WebUI [شرحًا من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) لا يدعمه فريق Open WebUI، يضبط Xberg كمحرك استخراج خارجي
+- **بحسب README والوثائق، يعمل الاستخراج وOCR والتخطيط وتضمينات ONNX على معالجك الخاص؛ ولا تتدخل الشبكة إلا إذا اخترت مزوّدًا مستضافًا أو جلبت عنوان URL أو نزّلت أوزان النماذج.** وتصف الوثائق المحرك بأنه يعتمد على المعالج أولًا دون اشتراط GPU.
+- بحسب الجهة المطورة: في متصفحك عبر WebAssembly
+- المنصات: تغطي الملفات التنفيذية الجاهزة Linux (x86_64 وaarch64) وWindows وApple Silicon؛ ويذكر [دليل التثبيت](https://docs.xberg.io/getting-started/installation/) أن أجهزة Mac بمعالج Intel غير مدعومة
+- المزوّدون عن بُعد: بحسب صفحة المصدر المفتوح، قد يصل المحتوى إلى مزوّد نماذج أو OCR بعيد تضبطه أنت، ولا يحتاج الاستخدام المحلي للمكتبة إلى حساب Xberg أو مفتاح API
+- بحسب الوثائق، تنزّل بعض الميزات أوزان النماذج من Hugging Face عند أول استخدام (مثل PaddleOCR والتفريغ الصوتي)، وبضبط allow_network على false مع تعبئة الذاكرة المؤقتة مسبقًا تُعطَّل التنزيلات التلقائية للاستخدام دون شبكة. وتذكر [صفحة العرض التجريبي](https://docs.xberg.io/demo.html) في الوثائق أن المل
+- أداة CLI (Homebrew) الخطوة 1
+- `brew trust xberg-io/tap`
+- أداة CLI (Homebrew) الخطوة 2
+- يسرد دليل التثبيت أيضًا حزمًا للغات Rust وGo وJava وKotlin وC# وRuby وPHP وElixir وDart وSwift وZig وWebAssembly وC، إضافة إلى Scoop ونص تثبيت. ويتضمن [الإصدار v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) أرشيفات CLI لأنظمة Linux وApple Silicon وWindows وملفات ربط اللغات، دون مثبّت
+- **المكتبة مجانية بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن؛ وتبيع الجهة المطورة أيضًا خططًا مدفوعة للاستضافة الذاتية.** هذا ليس استشارة قانونية: اقرأ [ملف LICENSE](https://github.com/xberg-io/xberg/blob/main/LICENSE) بنفسك. الخطط والأسعار أدناه مأخوذة من [صفحة الأ
+- Core: مجاني بترخيص MIT وللاستضافة الذاتية
+- Early Stage: 99 دولارًا أمريكيًا شهريًا بفوترة سنوية، للشركات المؤهلة الممولة ذاتيًا أو في مرحلة ما قبل التأسيس
+- Pro: 890 دولارًا أمريكيًا شهريًا بفوترة سنوية؛ وتبدأ كل رخصة Pro بتقييم مجاني لمدة 30 يومًا
+- Enterprise: سعر مخصص، يوصف بأنه نشر موزّع مع SAML/SCIM وغرف بيانات
+- النطاق وشركاء التصميم: يغطي الاشتراك ترخيص Xberg فقط، وتُدفع البنية التحتية ومزودو النماذج بشكل منفصل؛ وتدعو الصفحة أيضًا إلى التقدم للانضمام إلى مجموعة مختارة من شركاء التصميم
+- خصوصية الموقع: تسمّي السياسة (آخر تحديث لها 21 مايو 2026) Kreuzberg, Inc. جهةً مسؤولة عن المعالجة، وتشير إلى GDPR والقانون الألماني، وتقول إن التحليلات لا تعمل إلا بعد الموافقة؛ وتشمل الموقع والخدمات المستضافة ولا تذكر شيئًا عن إرسال المكتبة مفتوحة المصدر بيانات إلى الجهة المطورة
+- الأسعار هي أسعار القائمة لدى الجهة المطورة بالدولار الأمريكي دون تحويل، ولا تشمل الضرائب أو التغييرات اللاحقة. وبحسب وثائق الجهة المطورة، تضع صفحة العرض التجريبي حدًا للرفع قدره 10 ميغابايت.
+- تتعامل مع ملفات Hangul الكورية (.hwp أو .hwpx): يذكر README أنها مدعومة، لكن PromptQuorum لم يختبرها، فجرّب ملفاتك أولًا
+- تحتاج إلى أسعار Enterprise منشورة: تدرج صفحة الأسعار Enterprise بسعر مخصص
+- تحوّل ملفات PDF فقط: يغطي [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) خيارات محلية أضيق
+- **يسرد الدليل عدة محللات مستندات أخرى، ويتداخل Xberg أكثر مع الأدوات الخمس الأولى أدناه؛ أما Firecrawl وCognee وtxtai فتعمل قبله أو بعده.** لمقارنة جنبًا إلى جنب بين محللات PDF المحلية، راجع [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/ar/power-local-llm/docling-review)
+- محلل مستندات من IBM Research بمخرجات منظمة
+- [Unstructured](/ar/power-local-llm/unstructured-review)
+- مكتبة ETL تقسم الملفات إلى عناصر JSON
+- [Marker](/ar/power-local-llm/marker-review)
+- محوّل PDF إلى Markdown يحافظ على التخطيط والجداول
+- [MinerU](/ar/power-local-llm/mineru-review)
+- محلل بدمج الجداول عبر الصفحات وOCR
+- [OpenDataLoader PDF](/ar/power-local-llm/opendataloader-pdf-review)
+- محلل PDF بصناديق إحاطة لمسارات RAG
+- لا. يذكر دليل التثبيت، الذي قُرئ في 23 ديسمبر 2026، أن أجهزة Mac بمعالج Intel غير مدعومة؛ وهو يغطي Apple Silicon (arm64).
+- استخدم تثبيتًا محليًا لكل ما هو حساس. تذكر وثائق الجهة المطورة أن صفحة العرض التجريبي تعالج الملفات في متصفحك عبر WebAssembly وأن ملفك لا يغادر جهازك؛ ولم يختبر PromptQuorum ذلك ولم يفحص حركة الشبكة.
+- هل يمكن استخدام Xberg مجانًا؟
+- المكتبة مفتوحة المصدر بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن (ليست استشارة قانونية؛ راجع ملف LICENSE). وتبيع الجهة المطورة أيضًا خططًا للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إض
+- هل Xberg هو نفسه Kreuzberg؟
+- بحسب README، Xberg هو التكرار التالي لـ Kreuzberg، أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد. ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى xberg-io/xberg، ومستودع kreuzberg-lts مؤرشف.
+- هل يدعم Xberg تقنية OCR ولأي لغات؟
+- نعم. تذكر الوثائق Tesseract وPaddleOCR وغيرهما من واجهات OCR الخلفية. يسمّي دليل CLI لغات Tesseract برموز ISO 639-3 (مثل jpn) ولغات PaddleOCR بأسمائها (مثل korean). وبحسب دليل Docker، تتضمن الصور بيانات Tesseract للإنجليزية والإسبانية والفرنسية والألمانية والإيطالية والبرتغالية والصينية (المبسطة وال
+- هل يقرأ Xberg ملفات HWP الكورية؟
+- يذكر README صيغتي Hangul بامتدادي .hwp و.hwpx ضمن صيغ Office المدعومة، ولم يختبرها PromptQuorum. ويصف [منشور على braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) بتاريخ 3 ديسمبر 2026 اختبارًا أجراه القائمون على OpenDocKit لم يُرجع فيه Kreuzberg، وهو الاسم ال
+- هل يمكنني استخدام Xberg مع Open WebUI؟
+- يضبط [شرح من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) في وثائق Open WebUI، مذكورٌ أن فريق Open WebUI لا يدعمه، أداة Xberg كمحرك استخراج خارجي ويقول إنه اختُبر مع Xberg 1.5.5. ويقول أيضًا إن Xberg بدءًا من 1.5.0 يرفض الاستماع على 0.0.0.0 دون رمز API. ولم يشغّل PromptQuorum هذ
+- الموقع الرسمي مع نظرة عامة على المنتج؛ قُرئ في 23 ديسمبر 2026.
+- خطط Core وEarly Stage وPro وEnterprise؛ قُرئت في 23 ديسمبر 2026.
+- https://xberg.io/open-source
+- صفحة المصدر المفتوح لـ Xberg
+- اختبارات الجهة المطورة والتكاملات وملاحظات الترخيص؛ قُرئت في 23 ديسمبر 2026.
+- البيانات القانونية لـ Xberg
+- تذكر Kreuzberg, Inc. وعنوانًا في برلين؛ قُرئت في 23 ديسمبر 2026.
+- جمع بيانات الموقع وتحديد الجهة المسؤولة، آخر تحديث 21 مايو 2026؛ قُرئت في 23 ديسمبر 2026.
+- نظرة عامة ومراجع CLI واللغات؛ قُرئت في 23 ديسمبر 2026.
+- أوامر التثبيت ومتطلبات النظام ودعم المنصات؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/cli/usage/
+- دليل استخدام CLI لـ Xberg
+- رموز لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/docker/
+- محتوى الصور وبيانات لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/api-server/
+- ربط الخادم واشتراط رمز API؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/demo.html
+- صفحة العرض التجريبي لـ Xberg
+- ملاحظات عن المعالجة في المتصفح وحد الرفع؛ قُرئت في 23 ديسمبر 2026.
+- مستودع المصدر وREADME؛ ترخيص MIT؛ قُرئ عبر GitHub API في 23 ديسمبر 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- أحدث إصدار، نُشر في 30 نوفمبر 2026؛ قُرئ في 23 ديسمبر 2026.
+- مستودع مؤرشف لخط Kreuzberg السابق؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- شرح مجتمع Open WebUI لـ Xberg
+- شرح إعداد من طرف ثالث لا يدعمه فريق Open WebUI؛ قُرئ في 23 ديسمبر 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- منشور braindetox.kr عن اختبار المحوّلات
+- منشور بالكورية بتاريخ 3 ديسمبر 2026 عن اختبار OpenDocKit يشمل ملفات HWP؛ قُرئ في 23 ديسمبر 2026.
+- [مراجعة Docling](/ar/power-local-llm/docling-review) — محلل مفتوح المصدر لمهمة مشابهة هي تحويل المستندات إلى Markdown.
+- [مراجعة Unstructured](/ar/power-local-llm/unstructured-review) — مكتبة ETL للمستندات تقسم الملفات إلى عناصر منظمة.
+- [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) — مقارنة جنبًا إلى جنب بين محللات PDF المحلية.
+- **Xberg는 README에 따르면 116가지 파일 형식, 웹 페이지, 오디오, 코드에서 텍스트, 표, 메타데이터를 추출하는 MIT 라이선스 Rust 엔진입니다.** 개발자용 라이브러리(15개 언어 바인딩, CLI, REST 서버, MCP 서버)이며 데스크톱 앱이 아닙니다.
+- 개, 프로젝트 마지막 업데이트 2026년 12월 23일
+- 현재 릴리스: v1.5.5(2026년 11월 30일 공개)이므로 방치 프로젝트 경고는 해당하지 않습니다
+- 라이브러리는 MIT 라이선스로 무료입니다. 개발사의 [가격 페이지](https://xberg.io/pricing)(2026년 12월 23일에 읽은)에는 유료 자체 호스팅 플랜도 있습니다. Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다
+- 개, 2025년 1월 생성, 2026년 12월 23일 GitHub API로 읽은 값
+- 계보: README는 Xberg를 「Kreuzberg의 다음 반복」이자 같은 엔진을 「새 v1 계열로 다시 만들고 이름을 바꾼 것」이라고 설명합니다. 예전 kreuzberg-dev/kreuzberg 주소는 이곳으로 리디렉션되며, 별도 저장소 [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)는 보관 처리되어 있고 설명에서 구버전이며 Xberg로 대체되었다고 밝힙니다
+- 개발사: [사업자 정보 페이지](https://xberg.io/imprint)(2026년 12월 23일에 읽은)는 Xberg가 Kreuzberg, Inc.의 제품이라고 밝히고, 독일 베를린 주소와 책임자 한 명을 적었으며 등록 번호는 적지 않았습니다
+- 개발사 벤치마크: [오픈소스 페이지](https://xberg.io/open-source#benchmarks)는 2026년 10월 9일 실행 결과를 전하며, 텍스트가 내장된 PDF 8건과 스캔 문서 4건에서 텍스트 PDF 기준 Xberg는 중앙값 22ms, 텍스트 충실도 0.987, Docling은 14.5초, 0.951이라고 적었습니다. 개발사가 보고한 수치이며 PromptQuorum은 재현하지 않았고, 개발사는 일부 엔진에는 기록된 결과가 없다고 덧붙였습니다
+- README와 개발사의 [벤치마크](https://xberg.io/open-source#benchmarks)는 Xberg를 가장 빠르고 정밀한 오픈소스 PDF-Markdown 엔진이라고 소개합니다. 이는 공급사의 주장이며 PromptQuorum의 측정이 아닙니다. 형식 수도 서로 다릅니다. README와 문서는 116가지, 홈페이지와 가격·오픈소스 페이지는 112가지, GitHub 설명은 「100+」입니다.
+- **추출** — PDF, Office 파일(README는 한글 .hwp와 .hwpx를 포함해 나열합니다), 이미지, HTML, 이메일, 전자책, 학술 논문, 구조화 데이터를 읽으며 MIME 감지와 큰 입력에 대한 제한을 갖춥니다
+- **코드 인텔리전스** — README에 따르면 426개 프로그래밍 언어에서 함수, 클래스, 임포트, 심볼을 추출하며 RAG용으로 구문을 고려해 분할합니다
+- **연동** — 오픈소스 페이지는 LangChain, CrewAI, txtAI, SurrealDB, Open WebUI를 나열합니다. Open WebUI 문서에는 Open WebUI 팀이 지원하지 않는 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)이 있으며, Xberg를 외부 추출 엔진으로 설정합니다
+- **README와 문서에 따르면 추출, OCR, 레이아웃, ONNX 임베딩은 사용자의 CPU에서 실행되며, 네트워크는 호스팅 제공자를 고르거나 URL을 가져오거나 모델 가중치를 내려받을 때만 관여합니다.** 문서는 이 엔진을 GPU가 필요 없는 CPU 우선으로 설명합니다.
+- 개발사 설명: 브라우저에서 WebAssembly로 실행
+- 플랫폼: 사전 빌드 바이너리는 Linux(x86_64, aarch64), Windows, Apple Silicon을 지원하며, [설치 가이드](https://docs.xberg.io/getting-started/installation/)는 Intel Mac을 지원하지 않는다고 밝힙니다
+- 외부 제공자: 오픈소스 페이지에 따르면 사용자가 설정한 외부 모델 또는 OCR 제공자에 내용이 전달될 수 있으며, 라이브러리를 로컬에서 쓸 때는 Xberg 계정이나 API 키가 필요 없습니다
+- 문서에 따르면 일부 기능은 처음 사용할 때 Hugging Face에서 모델 가중치를 내려받으며(예: PaddleOCR, 음성 변환), allow_network를 false로 두고 캐시를 미리 채우면 오프라인 사용을 위해 자동 다운로드가 꺼집니다. 문서의 [데모 페이지](https://docs.xberg.io/demo.html)는 파일이 브라우저에서 WebAssembly로 처리되며 기기 밖으로 나가지 않는다고 설명하지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다. 문서는 선택형 OpenTe
+- `brew trust xberg-io/tap`
+- 설치 가이드에는 Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly, C 패키지와 Scoop, 설치 스크립트도 나옵니다. [v1.5.5 릴리스](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)에는 Linux, Apple Silicon, Windows용 CLI 압축 파일과 언어 바인딩 산출물이 있으며 데스크톱 설치 프로그램은 없습니다.
+- **라이브러리는 MIT 라이선스로 무료이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다. 개발사는 유료 자체 호스팅 플랜도 판매합니다.** 법률 자문이 아닙니다. [LICENSE 파일](https://github.com/xberg-io/xberg/blob/main/LICENSE)을 직접 읽어 보십시오. 아래 플랜과 가격은 [가격 페이지](https://xberg.io/pricing), [오픈소스 페이지](https://xberg.io/open-source), [개인정보 처리방침](https://xberg.io/priv
+- Core: 무료, MIT 라이선스, 자체 호스팅
+- Early Stage: 월 99달러(연간 결제), 자격이 되는 자기 자금 조달 및 프리시드 단계 기업용
+- Pro: 월 890달러(연간 결제). 모든 Pro 라이선스는 30일 무료 평가로 시작합니다
+- Enterprise: 가격은 문의, SAML/SCIM과 데이터 룸을 갖춘 분산 배포로 설명됩니다
+- 범위와 디자인 파트너: 구독은 Xberg 라이선스만 포함하며 인프라와 모델 제공자 비용은 별도입니다. 페이지는 선발된 디자인 파트너 그룹에 지원하도록 안내하기도 합니다
+- 웹사이트 개인정보: 처리방침(최종 갱신 2026년 5월 21일)은 Kreuzberg, Inc.를 관리자로 밝히고 GDPR과 독일 법을 언급하며 분석은 동의 후에만 실행된다고 설명합니다. 적용 대상은 웹사이트와 호스팅 서비스이며, 오픈소스 라이브러리가 개발사로 데이터를 보내는지는 언급하지 않습니다
+- 가격은 개발사가 미국 달러로 표시한 정가이며 환산하지 않았고, 세금과 이후 변경은 반영하지 않았습니다. 개발사 문서에 따르면 데모 페이지의 업로드 한도는 10MB입니다.
+- 한글 .hwp 또는 .hwpx 파일을 다룬다: README는 지원한다고 나열하지만 PromptQuorum은 테스트하지 않았으므로 먼저 자신의 파일로 시험해 보십시오
+- 공개된 Enterprise 가격이 필요하다: 가격 페이지는 Enterprise를 문의 가격으로 표시한다
+- PDF만 변환한다: [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)가 더 좁은 로컬 선택지를 다룬다
+- **디렉터리에는 다른 문서 파서도 여럿 있으며, Xberg는 아래 처음 다섯 도구와 가장 많이 겹칩니다. Firecrawl, Cognee, txtai는 그 앞이나 뒤에서 동작하는 도구입니다.** 로컬 PDF 파서를 나란히 비교한 글은 [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)를 보십시오.
+- [Docling](/ko/power-local-llm/docling-review)
+- IBM Research에서 시작된 문서 파서, 구조화 출력
+- [Unstructured](/ko/power-local-llm/unstructured-review)
+- 파일을 JSON 요소로 나누는 문서 ETL 라이브러리
+- [Marker](/ko/power-local-llm/marker-review)
+- 레이아웃과 표를 유지하는 PDF-Markdown 변환기
+- [MinerU](/ko/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ko/power-local-llm/opendataloader-pdf-review)
+- 아니요. 2026년 12월 23일에 읽은 설치 가이드는 Intel Mac을 지원하지 않는다고 밝히며, 지원 대상은 Apple Silicon(arm64)입니다.
+- 민감한 자료는 로컬 설치로 처리하십시오. 개발사 문서는 데모 페이지가 파일을 브라우저에서 WebAssembly로 처리하며 파일이 기기 밖으로 나가지 않는다고 밝히지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다.
+- 오픈소스 라이브러리는 MIT 라이선스이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다(법률 자문이 아니므로 LICENSE 파일을 확인하십시오). 개발사는 자체 호스팅 플랜도 판매합니다. 2026년 12월 23일에 읽은 가격 페이지에 따르면 Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다.
+- Xberg와 Kreuzberg는 같은 것인가요?
+- README에 따르면 Xberg는 Kreuzberg의 다음 반복으로, 새 v1 계열로 다시 만들고 이름을 바꾼 것입니다. 예전 kreuzberg-dev/kreuzberg 주소는 xberg-io/xberg로 리디렉션되고, kreuzberg-lts 저장소는 보관 처리되었습니다.
+- Xberg는 OCR을 지원하나요? 한국어도 되나요?
+- 예. 문서는 Tesseract, PaddleOCR 등 OCR 백엔드를 나열합니다. CLI 가이드는 Tesseract 언어를 ISO 639-3 코드(예: jpn)로, PaddleOCR 언어를 이름(한국어는 korean)으로 지정한다고 설명합니다. Docker 가이드에 따르면 모든 이미지에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어(간체와 번체), 일본어, 아랍어, 러시아어, 힌디어용 Tesseract 데이터가 들어 있고, 한국어(kor)용 Tesseract 데이터는 -best 이미지에만 추가되며 jpn_v
+- Xberg는 한국의 HWP 파일을 읽을 수 있나요?
+- README는 한글 .hwp와 .hwpx를 지원하는 Office 문서 형식으로 나열하며, PromptQuorum은 이를 테스트하지 않았습니다. 2026년 12월 3일자 [braindetox.kr 글](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)은 OpenDocKit 메인테이너들이 만든 벤치마크에서 이전 이름인 Kreuzberg가 .hwp 시험 파일 44건과 .hwpx 시험 파일 49건 어느 것에도 텍스트를 돌려주지 않았다고 전합니다. 의존하기
+- Xberg를 Open WebUI와 함께 쓸 수 있나요?
+- Open WebUI 문서에 있는, Open WebUI 팀이 지원하지 않는다고 표시된 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)은 Xberg를 외부 추출 엔진으로 설정하며 Xberg 1.5.5로 테스트했다고 밝힙니다. 또한 Xberg 1.5.0 이상은 API 토큰 없이 0.0.0.0에서 수신하기를 거부한다고 설명합니다. PromptQuorum은 이 구성을 실행하지 않았습니다.
+- 제품 개요가 있는 공식 사이트, 2026년 12월 23일에 읽음.
+- Core, Early Stage, Pro, Enterprise 플랜, 2026년 12월 23일에 읽음.
+- https://xberg.io/open-source
+- 개발사 벤치마크, 연동, 라이선스 안내, 2026년 12월 23일에 읽음.
+- Kreuzberg, Inc.와 베를린 주소를 밝힘, 2026년 12월 23일에 읽음.
+- 웹사이트 데이터 수집과 관리자 명시, 최종 갱신 2026년 5월 21일, 2026년 12월 23일에 읽음.
+- 개요, CLI와 언어 레퍼런스, 2026년 12월 23일에 읽음.
+- 설치 명령, 시스템 요구 사항, 플랫폼 지원, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/cli/usage/
+- OCR 언어 코드, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/docker/
+- 이미지 구성과 OCR 언어 데이터, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/api-server/
+- 서버 바인딩과 API 토큰 요건, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/demo.html
+- 브라우저 내 처리와 업로드 한도 안내, 2026년 12월 23일에 읽음.
+- 소스 저장소와 README, MIT 라이선스, 2026년 12월 23일 GitHub API로 읽음.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 최신 릴리스, 2026년 11월 30일 공개, 2026년 12월 23일에 읽음.
+- 예전 Kreuzberg 계열의 보관된 저장소, 2026년 12월 23일에 읽음.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg용 Open WebUI 커뮤니티 튜토리얼
+- 제3자 설정 튜토리얼, Open WebUI 팀 지원 대상 아님, 2026년 12월 23일에 읽음.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- HWP 파일을 포함한 OpenDocKit 벤치마크를 다룬 2026년 12월 3일자 한국어 글, 2026년 12월 23일에 읽음.
+- [Docling 리뷰](/ko/power-local-llm/docling-review) — 문서를 Markdown으로 바꾸는 비슷한 작업을 하는 오픈소스 파서.
+- [Unstructured 리뷰](/ko/power-local-llm/unstructured-review) — 파일을 구조화된 요소로 나누는 문서 ETL 라이브러리.
+- [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared) — 로컬 PDF 파서를 나란히 비교한 글.
+
+## 2026-12-23 (vs origin/main)
+- **Xberg is an MIT-licensed Rust engine that, per its README, extracts text, tables and metadata from 116 file formats, web pages, audio and code.** It is a developer library (15 language bindings, CLI, REST server, MCP server), not a desktop app.
+-  GitHub stars, last upstream update on 23 December 2026
+- Current release: v1.5.5, published 30 November 2026, so no stale-project warning applies
+- The library is free under the MIT licence; the maker\'s [pricing page](https://xberg.io/pricing), read on 23 December 2026, also lists paid self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on request
+-  stars, created in January 2025, read via the GitHub API on 23 December 2026
+- Lineage: the README states that Xberg "is the next iteration of Kreuzberg" and the same engine "rebuilt and rebranded under a fresh v1 line"; the old kreuzberg-dev/kreuzberg address now redirects here, and the separate [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) repository is arc
+- Maker: the [imprint](https://xberg.io/imprint), read on 23 December 2026, says Xberg is a product of Kreuzberg, Inc., gives a Berlin, Germany address and names one person as responsible; it lists no registration number
+- Maker benchmark: the [open-source page](https://xberg.io/open-source#benchmarks) reports a run of 9 October 2026 on 8 PDFs with embedded text and 4 scanned documents; on the text PDFs it lists Xberg at a 22 ms median and 0.987 text fidelity, against 14.5 s and 0.951 for Docling. These are developer-
+- The README and the maker\'s [benchmarks](https://xberg.io/open-source#benchmarks) call Xberg the fastest and most precise open-source PDF-to-Markdown engine. Those are vendor claims, not PromptQuorum measurements. The format counts disagree: the README and documentation say 116, the homepage, pricin
+- **Extract** — read PDFs, Office files (the README lists Hangul .hwp and .hwpx among them), images, HTML, e-mail, e-books, scientific papers and structured data, with MIME detection and limits for large inputs
+- **Code intelligence** — functions, classes, imports and symbols from 426 programming languages, per the README, with syntax-aware chunking for RAG
+- **Integrate** — the open-source page lists LangChain, CrewAI, txtAI, SurrealDB and Open WebUI; the Open WebUI documentation hosts a [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), not supported by the Open WebUI team, that sets Xberg up as an external extraction engine
+- **Per the README and docs, extraction, OCR, layout and ONNX embeddings run on your own CPU; the network is involved only where you choose a hosted provider, fetch a URL or download model weights.** The docs describe the engine as CPU-first with no GPU required.
+- Maker says: in your browser via WebAssembly
+- Platforms: prebuilt binaries cover Linux (x86_64, aarch64), Windows and Apple Silicon; the [installation guide](https://docs.xberg.io/getting-started/installation/) says Intel Macs are not supported
+- Remote providers: the open-source page says content can reach a remote model or OCR provider you configure, and that local library use needs no Xberg account or API key
+- Per the docs, some features download model weights from Hugging Face on first use (for example PaddleOCR and transcription), and setting allow_network to false with a pre-filled cache disables automatic downloads for air-gapped use. The docs\' [demo page](https://docs.xberg.io/demo.html) says files 
+- `brew trust xberg-io/tap`
+- The install guide also lists Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly and C packages, plus Scoop and an install script. The [v1.5.5 release](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) carries CLI archives for Linux, Apple Silicon and Windows plus langu
+- **The library is free under the MIT licence, which allows commercial use if you keep the copyright and permission notices; the maker also sells paid self-hosted plans.** This is not legal advice: read the [LICENSE file](https://github.com/xberg-io/xberg/blob/main/LICENSE) yourself. Plans and prices 
+- Core: free, MIT-licensed and self-hosted
+- Early Stage: $99 a month billed annually, for eligible bootstrapped and pre-seed companies
+- Pro: $890 a month billed annually; every Pro licence starts with a free 30-day evaluation
+- Enterprise: custom pricing, described as a distributed deployment with SAML/SCIM and data rooms
+- Scope and design partners: a subscription covers Xberg licensing only, with infrastructure and model providers paid separately; the page also invites applications to a curated cohort of design partners
+- Website privacy: the policy, last updated 21 May 2026, names Kreuzberg, Inc. as controller, cites the GDPR and German law, and says analytics run only after consent; it covers the website and hosted services and makes no statement about the open-source library sending data to the maker
+- Prices are the maker\'s list prices in US dollars, not converted; taxes and later changes are not covered. The maker\'s docs say the demo page caps uploads at 10 MB.
+- Work with Korean Hangul .hwp or .hwpx files: the README lists them as supported, but PromptQuorum did not test them, so try your own files first
+- Need published Enterprise pricing: the pricing page lists Enterprise as custom
+- Only convert PDFs: [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) covers narrower local options
+- **The directory lists several other document parsers, and Xberg overlaps most with the first five tools below; Firecrawl, Cognee and txtai work upstream or downstream of it.** For a side-by-side of local PDF parsers, see [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/power-local-llm/docling-review)
+- Document parser with IBM Research origins and structured output
+- [Unstructured](/power-local-llm/unstructured-review)
+- Document ETL library that splits files into JSON elements
+- [Marker](/power-local-llm/marker-review)
+- PDF-to-Markdown converter that keeps layout and tables
+- [MinerU](/power-local-llm/mineru-review)
+- Parser with cross-page table merging and OCR
+- [OpenDataLoader PDF](/power-local-llm/opendataloader-pdf-review)
+- PDF parser with bounding boxes for RAG pipelines
+- No. The installation guide, read on 23 December 2026, says Intel Macs are not supported; it covers Apple Silicon (arm64).
+- Use a local install for anything sensitive. The maker\'s docs say the demo page processes files in your browser via WebAssembly and that your file never leaves your device; PromptQuorum did not test this or examine network traffic.
+- The open-source library is MIT-licensed, which allows commercial use if you keep the copyright and permission notices (not legal advice; check the LICENSE file). The maker also sells self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on reque
+- Is Xberg the same as Kreuzberg?
+- Per the README, Xberg is the next iteration of Kreuzberg, rebuilt and rebranded under a fresh v1 line. The old kreuzberg-dev/kreuzberg address redirects to xberg-io/xberg, and the kreuzberg-lts repository is archived.
+- Does Xberg do OCR, and for which languages?
+- Yes. The docs list Tesseract, PaddleOCR and other OCR backends. The CLI guide names Tesseract languages by ISO 639-3 code (for example jpn) and PaddleOCR languages by name (for example korean). The Docker guide says the images include Tesseract data for English, Spanish, French, German, Italian, Por
+- Does Xberg read Korean HWP files?
+- The README lists Hangul .hwp and .hwpx among supported Office document formats, and PromptQuorum did not test them. A [post on braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) dated 3 December 2026 describes a benchmark by the OpenDocKit maintainers in which
+- Can I use Xberg with Open WebUI?
+- A [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in the Open WebUI documentation, noted as not supported by the Open WebUI team, sets Xberg up as an external extraction engine and says it was tested with Xberg 1.5.5. It also says Xberg 1.5.0 or later refuses to listen 
+- Official site with product overview; read on 23 December 2026.
+- Core, Early Stage, Pro and Enterprise plans; read on 23 December 2026.
+- https://xberg.io/open-source
+- Maker benchmarks, integrations and licence notes; read on 23 December 2026.
+- Names Kreuzberg, Inc. and a Berlin address; read on 23 December 2026.
+- Website data collection and controller statement, last updated 21 May 2026; read on 23 December 2026.
+- Overview, CLI and language references; read on 23 December 2026.
+- Install commands, system requirements and platform support; read on 23 December 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR language codes; read on 23 December 2026.
+- https://docs.xberg.io/guides/docker/
+- Image contents and OCR language data; read on 23 December 2026.
+- https://docs.xberg.io/guides/api-server/
+- Server binding and API token requirement; read on 23 December 2026.
+- https://docs.xberg.io/demo.html
+- Demo notes on browser processing and upload limit; read on 23 December 2026.
+- Source repository and README; MIT licence; read via the GitHub API on 23 December 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Latest release, published 30 November 2026; read on 23 December 2026.
+- Archived repository for the former Kreuzberg line; read on 23 December 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open WebUI community tutorial for Xberg
+- Third-party setup tutorial, not supported by the Open WebUI team; read on 23 December 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr converter benchmark post
+- Korean-language post of 3 December 2026 on an OpenDocKit benchmark including HWP files; read on 23 December 2026.
+- [Docling Review](/power-local-llm/docling-review) — an open-source parser that covers a similar document-to-Markdown job.
+- [Unstructured Review](/power-local-llm/unstructured-review) — a document ETL library that splits files into structured elements.
+- [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) — a side-by-side of local PDF parsers.
+- **Xberg ist eine MIT-lizenzierte Rust-Engine, die laut README Text, Tabellen und Metadaten aus 116 Dateiformaten, Webseiten, Audio und Code extrahiert.** Sie ist eine Entwicklerbibliothek (15 Sprachanbindungen, CLI, REST-Server, MCP-Server), keine Desktop-App.
+-  GitHub-Sterne, letztes Upstream-Update am 23. Dezember 2026
+- Aktuelle Version: v1.5.5, veröffentlicht am 30. November 2026, daher gilt keine Warnung vor einem veralteten Projekt
+- Die Bibliothek ist unter der MIT-Lizenz kostenlos; die [Preisseite](https://xberg.io/pricing) des Herstellers (gelesen am 23. Dezember 2026) nennt zusätzlich bezahlte Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US-Dollar pro Monat, jeweils jährlich abgerechnet, dazu Enterprise au
+-  Sterne, im Januar 2025 angelegt, am 23. Dezember 2026 über die GitHub-API gelesen
+- Herkunft: Das README nennt Xberg „die nächste Iteration von Kreuzberg“ und dieselbe Engine „neu aufgebaut und unter einer frischen v1-Linie umbenannt“; die alte Adresse kreuzberg-dev/kreuzberg leitet hierher weiter, und das separate Repository [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzbe
+- Hersteller: Das [Impressum](https://xberg.io/imprint) (gelesen am 23. Dezember 2026) nennt Xberg ein Produkt von Kreuzberg, Inc., gibt eine Berliner Adresse in Deutschland an und benennt eine verantwortliche Person; eine Registernummer steht dort nicht
+- Hersteller-Benchmark: Die [Open-Source-Seite](https://xberg.io/open-source#benchmarks) nennt einen Lauf vom 9. Oktober 2026 mit 8 PDFs mit eingebettetem Text und 4 gescannten Dokumenten; bei den Text-PDFs führt sie Xberg mit 22 ms Median und 0,987 Textgenauigkeit auf, Docling mit 14,5 s und 0,951. D
+- Das README und die [Benchmarks](https://xberg.io/open-source#benchmarks) des Herstellers bezeichnen Xberg als die schnellste und präziseste Open-Source-Engine für PDF-zu-Markdown. Das sind Herstellerangaben, keine Messungen von PromptQuorum. Die Formatzahlen widersprechen sich: README und Dokumentat
+- **Extrahieren** — liest PDFs, Office-Dateien (das README nennt darunter Hangul .hwp und .hwpx), Bilder, HTML, E-Mails, E-Books, wissenschaftliche Artikel und strukturierte Daten, mit MIME-Erkennung und Grenzen für große Eingaben
+- **Code-Intelligenz** — Funktionen, Klassen, Importe und Symbole aus 426 Programmiersprachen laut README, mit syntaxbewusstem Chunking für RAG
+- **Einbinden** — die Open-Source-Seite nennt LangChain, CrewAI, txtAI, SurrealDB und Open WebUI; die Open-WebUI-Dokumentation enthält ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), das vom Open-WebUI-Team nicht unterstützt wird und Xberg als externe Extraktions-Eng
+- **Laut README und Dokumentation laufen Extraktion, OCR, Layout und ONNX-Embeddings auf Ihrer eigenen CPU; das Netzwerk kommt nur ins Spiel, wenn Sie einen gehosteten Anbieter wählen, eine URL abrufen oder Modellgewichte herunterladen.** Die Dokumentation beschreibt die Engine als CPU-first, ohne GPU
+- Laut Hersteller: im Browser via WebAssembly
+- Plattformen: Vorgefertigte Binaries gibt es für Linux (x86_64, aarch64), Windows und Apple Silicon; laut [Installationsanleitung](https://docs.xberg.io/getting-started/installation/) werden Intel-Macs nicht unterstützt
+- Externe Anbieter: Laut Open-Source-Seite kann Inhalt zu einem von Ihnen konfigurierten externen Modell- oder OCR-Anbieter gelangen; die lokale Nutzung der Bibliothek braucht kein Xberg-Konto und keinen API-Schlüssel
+- Laut Dokumentation laden einige Funktionen Modellgewichte bei der ersten Nutzung von Hugging Face (zum Beispiel PaddleOCR und Transkription), und mit allow_network auf false und einem vorab gefüllten Cache werden automatische Downloads für den Offline-Betrieb abgeschaltet. Die [Demo-Seite](https://d
+- CLI (Homebrew), Schritt 1
+- `brew trust xberg-io/tap`
+- CLI (Homebrew), Schritt 2
+- Die Installationsanleitung nennt außerdem Pakete für Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly und C sowie Scoop und ein Installationsskript. Das [Release v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) enthält CLI-Archive für Linux, Apple Silicon un
+- **Die Bibliothek ist unter der MIT-Lizenz kostenlos, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten; der Hersteller verkauft zusätzlich bezahlte Self-Hosted-Pläne.** Das ist keine Rechtsberatung: Lesen Sie die [LICENSE-Datei](https://github.com/xberg-io/x
+- Core: kostenlos, MIT-lizenziert und selbst gehostet
+- Early Stage: 99 US-Dollar pro Monat bei jährlicher Abrechnung, für berechtigte Bootstrapped- und Pre-Seed-Unternehmen
+- Pro: 890 US-Dollar pro Monat bei jährlicher Abrechnung; jede Pro-Lizenz beginnt mit einer kostenlosen 30-Tage-Evaluierung
+- Enterprise: Preis auf Anfrage, beschrieben als verteilter Betrieb mit SAML/SCIM und Data Rooms
+- Umfang und Design-Partner: Ein Abonnement deckt nur die Xberg-Lizenz ab, Infrastruktur und Modellanbieter werden separat bezahlt; die Seite lädt außerdem zur Bewerbung für eine ausgewählte Gruppe von Design-Partnern ein
+- Website-Datenschutz: Die Erklärung (Stand 21. Mai 2026) nennt Kreuzberg, Inc. als Verantwortlichen, verweist auf die DSGVO und deutsches Recht und sagt, Analysen liefen nur nach Einwilligung; sie gilt für die Website und gehostete Dienste und äußert sich nicht dazu, ob die Open-Source-Bibliothek Dat
+- Die Preise sind Listenpreise des Herstellers in US-Dollar, nicht umgerechnet; Steuern und spätere Änderungen sind nicht erfasst. Laut Dokumentation begrenzt die Demo-Seite Uploads auf 10 MB.
+- Koreanische Hangul-Dateien (.hwp oder .hwpx) verarbeiten: Das README nennt sie als unterstützt, PromptQuorum hat sie aber nicht getestet, also probieren Sie zuerst Ihre eigenen Dateien aus
+- Veröffentlichte Enterprise-Preise brauchen: Die Preisseite führt Enterprise als Preis auf Anfrage
+- Nur PDFs umwandeln: [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) behandelt engere lokale Optionen
+- **Das Verzeichnis führt mehrere weitere Dokumenten-Parser, und Xberg überschneidet sich am stärksten mit den ersten fünf Tools unten; Firecrawl, Cognee und txtai arbeiten ihm vor oder nach.** Einen direkten Vergleich lokaler PDF-Parser finden Sie unter [Lokale PDF-Parser im Vergleich](/de/power-loca
+- [Docling](/de/power-local-llm/docling-review)
+- Dokumenten-Parser mit IBM-Research-Wurzeln und strukturierter Ausgabe
+- [Unstructured](/de/power-local-llm/unstructured-review)
+- Dokumenten-ETL-Bibliothek, die Dateien in JSON-Elemente zerlegt
+- [Marker](/de/power-local-llm/marker-review)
+- PDF-zu-Markdown-Konverter, der Layout und Tabellen erhält
+- [MinerU](/de/power-local-llm/mineru-review)
+- Parser mit seitenübergreifender Tabellenzusammenführung und OCR
+- [OpenDataLoader PDF](/de/power-local-llm/opendataloader-pdf-review)
+- PDF-Parser mit Bounding Boxes für RAG-Pipelines
+- Nein. Laut Installationsanleitung (gelesen am 23. Dezember 2026) werden Intel-Macs nicht unterstützt; sie deckt Apple Silicon (arm64) ab.
+- Nutzen Sie für Sensibles eine lokale Installation. Laut Dokumentation des Herstellers verarbeitet die Demo-Seite Dateien im Browser per WebAssembly, und Ihre Datei verlässt Ihr Gerät nicht; PromptQuorum hat das nicht getestet und den Netzwerkverkehr nicht untersucht.
+- Ist Xberg kostenlos nutzbar?
+- Die Open-Source-Bibliothek steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten (keine Rechtsberatung; prüfen Sie die LICENSE-Datei). Der Hersteller verkauft außerdem Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US
+- Ist Xberg dasselbe wie Kreuzberg?
+- Laut README ist Xberg die nächste Iteration von Kreuzberg, neu aufgebaut und unter einer frischen v1-Linie umbenannt. Die alte Adresse kreuzberg-dev/kreuzberg leitet auf xberg-io/xberg weiter, und das Repository kreuzberg-lts ist archiviert.
+- Kann Xberg OCR, und für welche Sprachen?
+- Ja. Die Dokumentation nennt Tesseract, PaddleOCR und weitere OCR-Backends. Die CLI-Anleitung benennt Tesseract-Sprachen mit ISO-639-3-Codes (zum Beispiel jpn) und PaddleOCR-Sprachen mit Namen (zum Beispiel korean). Laut Docker-Anleitung enthalten die Images Tesseract-Daten für Englisch, Spanisch, Fr
+- Liest Xberg koreanische HWP-Dateien?
+- Das README nennt Hangul .hwp und .hwpx unter den unterstützten Office-Formaten; PromptQuorum hat sie nicht getestet. Ein [Beitrag auf braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) vom 3. Dezember 2026 beschreibt einen Benchmark der OpenDocKit-Maintainer, 
+- Kann ich Xberg mit Open WebUI nutzen?
+- Ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in der Open-WebUI-Dokumentation, das vom Open-WebUI-Team nicht unterstützt wird, richtet Xberg als externe Extraktions-Engine ein und nennt Xberg 1.5.5 als getestete Version. Es sagt außerdem, dass Xberg ab 1.5.0 das L
+- Offizielle Website mit Produktüberblick; gelesen am 23. Dezember 2026.
+- Pläne Core, Early Stage, Pro und Enterprise; gelesen am 23. Dezember 2026.
+- https://xberg.io/open-source
+- Hersteller-Benchmarks, Integrationen und Lizenzhinweise; gelesen am 23. Dezember 2026.
+- Nennt Kreuzberg, Inc. und eine Berliner Adresse; gelesen am 23. Dezember 2026.
+- Datenerhebung auf der Website und Angabe des Verantwortlichen, Stand 21. Mai 2026; gelesen am 23. Dezember 2026.
+- Überblick, CLI- und Sprachreferenzen; gelesen am 23. Dezember 2026.
+- Installationsbefehle, Systemanforderungen und Plattformunterstützung; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR-Sprachcodes; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/docker/
+- Inhalt der Images und OCR-Sprachdaten; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/api-server/
+- Xberg-API-Server-Anleitung
+- Bindung des Servers und API-Token-Pflicht; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/demo.html
+- Hinweise zur Browserverarbeitung und zum Upload-Limit; gelesen am 23. Dezember 2026.
+- Quell-Repository und README; MIT-Lizenz; über die GitHub-API gelesen am 23. Dezember 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Neuestes Release, veröffentlicht am 30. November 2026; gelesen am 23. Dezember 2026.
+- Archiviertes Repository der früheren Kreuzberg-Linie; gelesen am 23. Dezember 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open-WebUI-Community-Tutorial zu Xberg
+- Setup-Tutorial Dritter, vom Open-WebUI-Team nicht unterstützt; gelesen am 23. Dezember 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr-Beitrag zum Konverter-Benchmark
+- Koreanischsprachiger Beitrag vom 3. Dezember 2026 zu einem OpenDocKit-Benchmark mit HWP-Dateien; gelesen am 23. Dezember 2026.
+- [Docling Review](/de/power-local-llm/docling-review) — ein Open-Source-Parser für eine ähnliche Aufgabe, Dokumente in Markdown umzuwandeln.
+- [Unstructured Review](/de/power-local-llm/unstructured-review) — eine Dokumenten-ETL-Bibliothek, die Dateien in strukturierte Elemente zerlegt.
+- [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) — ein direkter Vergleich lokaler PDF-Parser.
+- **Xberg es un motor en Rust con licencia MIT que, según su README, extrae texto, tablas y metadatos de 116 formatos de archivo, páginas web, audio y código.** Es una biblioteca para desarrolladores (15 enlaces, CLI, servidor REST, servidor MCP), no una aplicación de escritorio.
+-  estrellas en GitHub, última actualización del proyecto el 23 de diciembre de 2026
+- Versión actual: v1.5.5, publicada el 30 de noviembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado
+- La biblioteca es gratuita con licencia MIT; la [página de precios](https://xberg.io/pricing) del desarrollador (leída el 23 de diciembre de 2026) lista además planes de pago autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al mes, ambos facturados anualmente, y Enterprise bajo p
+-  estrellas, creado en enero de 2025, leído con la API de GitHub el 23 de diciembre de 2026
+- Origen: el README afirma que Xberg «es la siguiente iteración de Kreuzberg» y el mismo motor «reconstruido y renombrado bajo una nueva línea v1»; la antigua dirección kreuzberg-dev/kreuzberg redirige aquí, y el repositorio aparte [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) está a
+- Desarrollador: el [aviso legal](https://xberg.io/imprint) (leído el 23 de diciembre de 2026) indica que Xberg es un producto de Kreuzberg, Inc., da una dirección en Berlín, Alemania, y nombra a una persona responsable; no figura número de registro
+- Benchmark del desarrollador: la [página de código abierto](https://xberg.io/open-source#benchmarks) informa de una ejecución del 9 de octubre de 2026 con 8 PDF con texto incrustado y 4 documentos escaneados; en los PDF con texto indica para Xberg una mediana de 22 ms y una fidelidad de texto de 0,98
+- El README y los [benchmarks](https://xberg.io/open-source#benchmarks) del desarrollador califican a Xberg como el motor de código abierto de PDF a Markdown más rápido y preciso. Son afirmaciones del proveedor, no mediciones de PromptQuorum. Las cifras de formatos no coinciden: el README y la documen
+- **Extraer** — lee PDF, archivos de Office (el README menciona entre ellos Hangul .hwp y .hwpx), imágenes, HTML, correo electrónico, libros electrónicos, artículos científicos y datos estructurados, con detección MIME y límites para entradas grandes
+- **Inteligencia de código** — funciones, clases, importaciones y símbolos de 426 lenguajes de programación según el README, con fragmentación consciente de la sintaxis para RAG
+- **Integrar** — la página de código abierto menciona LangChain, CrewAI, txtAI, SurrealDB y Open WebUI; la documentación de Open WebUI aloja un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg), sin respaldo del equipo de Open WebUI, que configura Xberg como motor de 
+- **Según el README y la documentación, la extracción, el OCR, el diseño y los embeddings ONNX se ejecutan en tu propia CPU; la red solo interviene si eliges un proveedor alojado, descargas una URL o bajas pesos de modelos.** La documentación describe el motor como orientado a CPU, sin GPU obligatoria
+- Según el desarrollador: en tu navegador con WebAssembly
+- Plataformas: los binarios precompilados cubren Linux (x86_64, aarch64), Windows y Apple Silicon; según la [guía de instalación](https://docs.xberg.io/getting-started/installation/), los Mac con Intel no son compatibles
+- Proveedores remotos: según la página de código abierto, el contenido puede llegar a un proveedor remoto de modelos u OCR que tú configures, y el uso local de la biblioteca no requiere cuenta de Xberg ni clave de API
+- Según la documentación, algunas funciones descargan pesos de modelos de Hugging Face en el primer uso (por ejemplo PaddleOCR y la transcripción), y con allow_network en false y una caché rellenada de antemano se desactivan las descargas automáticas para uso sin conexión. La [página de demo](https://
+- `brew trust xberg-io/tap`
+- La guía de instalación también lista paquetes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly y C, además de Scoop y un script de instalación. La [versión v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) incluye archivos de la CLI para Linux, Apple Sil
+- **La biblioteca es gratuita con licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso; el desarrollador también vende planes de pago autoalojados.** Esto no es asesoramiento jurídico: lee tú mismo el [archivo LICENSE](https://github.com/xberg-io/xberg/blob/main
+- Core: gratuito, con licencia MIT y autoalojado
+- Early Stage: 99 dólares al mes facturados anualmente, para empresas elegibles sin financiación externa o en fase pre-seed
+- Pro: 890 dólares al mes facturados anualmente; cada licencia Pro empieza con una evaluación gratuita de 30 días
+- Enterprise: precio a medida, descrito como despliegue distribuido con SAML/SCIM y salas de datos
+- Alcance y socios de diseño: la suscripción cubre solo la licencia de Xberg; la infraestructura y los proveedores de modelos se pagan aparte; la página también invita a solicitar entrar en un grupo selecto de socios de diseño
+- Privacidad del sitio web: la política (última actualización: 21 de mayo de 2026) nombra a Kreuzberg, Inc. como responsable, cita el RGPD y la ley alemana, y dice que el análisis solo se ejecuta con consentimiento; cubre el sitio web y los servicios alojados y no dice nada sobre si la biblioteca de c
+- Los precios son precios de lista del desarrollador en dólares estadounidenses, sin convertir; no incluyen impuestos ni cambios posteriores. Según la documentación del desarrollador, la página de demo limita las subidas a 10 MB.
+- Trabajas con archivos coreanos Hangul .hwp o .hwpx: el README los indica como compatibles, pero PromptQuorum no los probó, así que prueba primero tus propios archivos
+- Necesitas precios de Enterprise publicados: la página de precios lo lista como precio a medida
+- Solo conviertes PDF: [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) cubre opciones locales más específicas
+- **El directorio lista varios otros analizadores de documentos, y Xberg se solapa sobre todo con las cinco primeras herramientas de abajo; Firecrawl, Cognee y txtai trabajan antes o después de él.** Para una comparación lado a lado de analizadores de PDF locales, consulta [Analizadores de PDF locales
+- [Docling](/es/power-local-llm/docling-review)
+- Analizador con origen en IBM Research y salida estructurada
+- [Unstructured](/es/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide archivos en elementos JSON
+- [Marker](/es/power-local-llm/marker-review)
+- Conversor de PDF a Markdown que conserva diseño y tablas
+- [MinerU](/es/power-local-llm/mineru-review)
+- Analizador con unión de tablas entre páginas y OCR
+- [OpenDataLoader PDF](/es/power-local-llm/opendataloader-pdf-review)
+- Analizador de PDF con cuadros delimitadores para RAG
+- No. La guía de instalación, leída el 23 de diciembre de 2026, dice que los Mac con Intel no son compatibles; cubre Apple Silicon (arm64).
+- Usa una instalación local para lo sensible. La documentación del desarrollador dice que la página de demo procesa los archivos en tu navegador con WebAssembly y que tu archivo no sale de tu dispositivo; PromptQuorum no lo probó ni examinó el tráfico de red.
+- ¿Se puede usar Xberg gratis?
+- La biblioteca de código abierto tiene licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso (no es asesoramiento jurídico; revisa el archivo LICENSE). El desarrollador también vende planes autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al
+- ¿Xberg es lo mismo que Kreuzberg?
+- Según el README, Xberg es la siguiente iteración de Kreuzberg, reconstruida y renombrada bajo una nueva línea v1. La antigua dirección kreuzberg-dev/kreuzberg redirige a xberg-io/xberg, y el repositorio kreuzberg-lts está archivado.
+- ¿Xberg hace OCR y para qué idiomas?
+- Sí. La documentación lista Tesseract, PaddleOCR y otros motores de OCR. La guía de la CLI nombra los idiomas de Tesseract con códigos ISO 639-3 (por ejemplo jpn) y los de PaddleOCR por nombre (por ejemplo korean). Según la guía de Docker, las imágenes incluyen datos de Tesseract para inglés, español
+- ¿Xberg lee archivos HWP coreanos?
+- El README incluye Hangul .hwp y .hwpx entre los formatos de Office compatibles, y PromptQuorum no los probó. Una [publicación de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) del 3 de diciembre de 2026 describe un benchmark de los mantenedores de OpenDocK
+- ¿Puedo usar Xberg con Open WebUI?
+- Un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg) en la documentación de Open WebUI, indicado como sin respaldo del equipo de Open WebUI, configura Xberg como motor de extracción externo y dice que se probó con Xberg 1.5.5. También dice que Xberg 1.5.0 o posterio
+- Sitio oficial con la descripción del producto; leído el 23 de diciembre de 2026.
+- Planes Core, Early Stage, Pro y Enterprise; leído el 23 de diciembre de 2026.
+- https://xberg.io/open-source
+- Página de código abierto de Xberg
+- Benchmarks del desarrollador, integraciones y notas de licencia; leído el 23 de diciembre de 2026.
+- Nombra a Kreuzberg, Inc. y una dirección en Berlín; leído el 23 de diciembre de 2026.
+- Recogida de datos del sitio web y responsable del tratamiento, última actualización: 21 de mayo de 2026; leído el 23 de diciembre de 2026.
+- Resumen y referencias de la CLI y de los lenguajes; leído el 23 de diciembre de 2026.
+- Comandos de instalación, requisitos del sistema y compatibilidad de plataformas; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guía de uso de la CLI de Xberg
+- Códigos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenido de las imágenes y datos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guía del servidor de API de Xberg
+- Enlace del servidor y requisito de token de API; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/demo.html
+- Notas sobre el procesamiento en el navegador y el límite de subida; leído el 23 de diciembre de 2026.
+- Repositorio de código y README; licencia MIT; leído con la API de GitHub el 23 de diciembre de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Última versión, publicada el 30 de noviembre de 2026; leído el 23 de diciembre de 2026.
+- Repositorio archivado de la antigua línea Kreuzberg; leído el 23 de diciembre de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial de la comunidad de Open WebUI para Xberg
+- Tutorial de configuración de terceros, sin respaldo del equipo de Open WebUI; leído el 23 de diciembre de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicación de braindetox.kr sobre el benchmark de conversores
+- Publicación en coreano del 3 de diciembre de 2026 sobre un benchmark de OpenDocKit con archivos HWP; leído el 23 de diciembre de 2026.
+- [Reseña de Docling](/es/power-local-llm/docling-review) — un analizador de código abierto para una tarea parecida de documento a Markdown.
+- [Reseña de Unstructured](/es/power-local-llm/unstructured-review) — una biblioteca ETL que divide archivos en elementos estructurados.
+- [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) — una comparación lado a lado de analizadores de PDF locales.
+- Avis sur Xberg : intelligence documentaire open source pour pipelines LLM et RAG
+- Avis sur Xberg : extraction de documents open source
+- Xberg ([xberg.io](https://xberg.io), documentation sur [docs.xberg.io](https://docs.xberg.io), code source sur [github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)) est un moteur d\'intelligence documentaire qui convertit fichiers, pages web, audio et code en Markdown et en d\'autres sorti
+- **Xberg est un moteur Rust sous licence MIT qui, selon son README, extrait texte, tableaux et métadonnées de 116 formats de fichiers, de pages web, d\'audio et de code.** C\'est une bibliothèque pour développeurs (15 liaisons, CLI, serveur REST, serveur MCP), pas une application de bureau.
+-  étoiles GitHub, dernière mise à jour du projet le 23 décembre 2026
+- Version actuelle : v1.5.5, publiée le 30 novembre 2026, donc aucun avertissement de projet abandonné ne s\'applique
+- La bibliothèque est gratuite sous licence MIT ; la [page tarifs](https://xberg.io/pricing) de l\'éditeur (lue le 23 décembre 2026) liste aussi des formules payantes auto-hébergées : Early Stage à 99 $ US par mois et Pro à 890 $ US par mois, toutes deux facturées annuellement, plus Enterprise sur dem
+-  étoiles, créé en janvier 2025, lu via l\'API GitHub le 23 décembre 2026
+- Origine : le README indique que Xberg « est la prochaine itération de Kreuzberg » et le même moteur « reconstruit et rebaptisé sous une nouvelle ligne v1 » ; l\'ancienne adresse kreuzberg-dev/kreuzberg redirige ici, et le dépôt distinct [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)
+- Éditeur : les [mentions légales](https://xberg.io/imprint) (lues le 23 décembre 2026) indiquent que Xberg est un produit de Kreuzberg, Inc., donnent une adresse à Berlin, en Allemagne, et nomment une personne responsable ; aucun numéro d\'immatriculation n\'y figure
+- Benchmark de l\'éditeur : la [page open source](https://xberg.io/open-source#benchmarks) rapporte une exécution du 9 octobre 2026 sur 8 PDF à texte intégré et 4 documents numérisés ; sur les PDF à texte, elle indique pour Xberg une médiane de 22 ms et une fidélité du texte de 0,987, contre 14,5 s et
+- Le README et les [benchmarks](https://xberg.io/open-source#benchmarks) de l\'éditeur présentent Xberg comme le moteur open source de PDF vers Markdown le plus rapide et le plus précis. Ce sont des affirmations de l\'éditeur, pas des mesures de PromptQuorum. Les nombres de formats divergent : le READ
+- **Extraire** — lit les PDF, fichiers Office (le README cite parmi eux Hangul .hwp et .hwpx), images, HTML, e-mails, livres numériques, articles scientifiques et données structurées, avec détection MIME et limites pour les gros fichiers
+- **Intelligence du code** — fonctions, classes, imports et symboles de 426 langages de programmation selon le README, avec un découpage tenant compte de la syntaxe pour le RAG
+- **Intégrer** — la page open source cite LangChain, CrewAI, txtAI, SurrealDB et Open WebUI ; la documentation d\'Open WebUI héberge un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg), non pris en charge par l\'équipe Open WebUI, qui configure Xberg comme moteur d\'ex
+- **Selon le README et la documentation, l\'extraction, l\'OCR, la mise en page et les embeddings ONNX s\'exécutent sur votre propre CPU ; le réseau n\'intervient que si vous choisissez un fournisseur hébergé, récupérez une URL ou téléchargez des poids de modèles.** La documentation décrit le moteur c
+- Selon l\'éditeur : dans votre navigateur via WebAssembly
+- Plateformes : les binaires précompilés couvrent Linux (x86_64, aarch64), Windows et Apple Silicon ; selon le [guide d\'installation](https://docs.xberg.io/getting-started/installation/), les Mac Intel ne sont pas pris en charge
+- Fournisseurs distants : selon la page open source, le contenu peut atteindre un fournisseur distant de modèles ou d\'OCR que vous configurez, et l\'usage local de la bibliothèque ne demande ni compte Xberg ni clé d\'API
+- Selon la documentation, certaines fonctions téléchargent des poids de modèles depuis Hugging Face à la première utilisation (par exemple PaddleOCR et la transcription), et avec allow_network sur false et un cache rempli à l\'avance, les téléchargements automatiques sont désactivés pour un usage hors
+- `brew trust xberg-io/tap`
+- Le guide d\'installation liste aussi des paquets pour Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly et C, ainsi que Scoop et un script d\'installation. La [version v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) fournit des archives de la CLI pour Linux,
+- **La bibliothèque est gratuite sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission ; l\'éditeur vend aussi des formules payantes auto-hébergées.** Ceci n\'est pas un conseil juridique : lisez vous-même le [fichier LICENSE](https://github.co
+- Core : gratuit, sous licence MIT et auto-hébergé
+- Early Stage : 99 $ US par mois facturés annuellement, pour les entreprises éligibles autofinancées ou en pré-amorçage
+- Pro : 890 $ US par mois facturés annuellement ; chaque licence Pro commence par une évaluation gratuite de 30 jours
+- Enterprise : tarif sur mesure, décrit comme un déploiement distribué avec SAML/SCIM et salles de données
+- Périmètre et partenaires de conception : l\'abonnement ne couvre que la licence Xberg, l\'infrastructure et les fournisseurs de modèles se paient à part ; la page invite aussi à candidater à un groupe sélectionné de partenaires de conception
+- Confidentialité du site : la politique (dernière mise à jour : 21 mai 2026) désigne Kreuzberg, Inc. comme responsable du traitement, cite le RGPD et le droit allemand, et dit que l\'analyse n\'a lieu qu\'après consentement ; elle couvre le site et les services hébergés et ne dit rien d\'un envoi de 
+- Les prix sont les prix catalogue de l\'éditeur en dollars américains, non convertis ; taxes et changements ultérieurs non couverts. Selon la documentation de l\'éditeur, la page de démo plafonne les envois à 10 Mo.
+- Travaillez avec des fichiers coréens Hangul .hwp ou .hwpx : le README les indique comme pris en charge, mais PromptQuorum ne les a pas testés, essayez donc d\'abord vos propres fichiers
+- Avez besoin de tarifs Enterprise publiés : la page tarifs indique un tarif sur mesure
+- Ne convertissez que des PDF : [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) couvre des options locales plus ciblées
+- **L\'annuaire liste plusieurs autres analyseurs de documents, et Xberg recoupe surtout les cinq premiers outils ci-dessous ; Firecrawl, Cognee et txtai travaillent en amont ou en aval.** Pour une comparaison directe d\'analyseurs de PDF locaux, voir [Analyseurs de PDF locaux comparés](/fr/power-loca
+- [Docling](/fr/power-local-llm/docling-review)
+- Analyseur issu d\'IBM Research, sortie structurée
+- [Unstructured](/fr/power-local-llm/unstructured-review)
+- Bibliothèque ETL qui découpe les fichiers en éléments JSON
+- [Marker](/fr/power-local-llm/marker-review)
+- Convertisseur PDF vers Markdown qui garde mise en page et tableaux
+- [MinerU](/fr/power-local-llm/mineru-review)
+- Analyseur avec fusion de tableaux entre pages et OCR
+- [OpenDataLoader PDF](/fr/power-local-llm/opendataloader-pdf-review)
+- Analyseur de PDF avec cadres englobants pour le RAG
+- Le README mentionne un serveur MCP à côté de la CLI et de l\'API REST. Cet avis ne l\'a pas exécuté ; consultez donc la documentation pour la commande de démarrage exacte.
+- Non. Le guide d\'installation, lu le 23 décembre 2026, indique que les Mac Intel ne sont pas pris en charge ; il couvre Apple Silicon (arm64).
+- Utilisez une installation locale pour tout ce qui est sensible. La documentation de l\'éditeur dit que la page de démo traite les fichiers dans votre navigateur via WebAssembly et que votre fichier ne quitte pas votre appareil ; PromptQuorum ne l\'a pas testé et n\'a pas examiné le trafic réseau.
+- La bibliothèque open source est sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission (ce n\'est pas un conseil juridique ; lisez le fichier LICENSE). L\'éditeur vend aussi des formules auto-hébergées : Early Stage à 99 $ US par mois et Pro à
+- Xberg est-il la même chose que Kreuzberg ?
+- Selon le README, Xberg est la prochaine itération de Kreuzberg, reconstruite et rebaptisée sous une nouvelle ligne v1. L\'ancienne adresse kreuzberg-dev/kreuzberg redirige vers xberg-io/xberg, et le dépôt kreuzberg-lts est archivé.
+- Xberg fait-il de l\'OCR, et pour quelles langues ?
+- Oui. La documentation cite Tesseract, PaddleOCR et d\'autres moteurs d\'OCR. Le guide de la CLI nomme les langues Tesseract par code ISO 639-3 (par exemple jpn) et celles de PaddleOCR par nom (par exemple korean). Selon le guide Docker, les images contiennent des données Tesseract pour l\'anglais, l
+- Xberg lit-il les fichiers HWP coréens ?
+- Le README cite Hangul .hwp et .hwpx parmi les formats Office pris en charge, et PromptQuorum ne les a pas testés. Un [article de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) daté du 3 décembre 2026 décrit un benchmark des mainteneurs d\'OpenDocKit dans l
+- Puis-je utiliser Xberg avec Open WebUI ?
+- Un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg) de la documentation d\'Open WebUI, signalé comme non pris en charge par l\'équipe Open WebUI, configure Xberg comme moteur d\'extraction externe et indique l\'avoir testé avec Xberg 1.5.5. Il dit aussi que Xberg 1.5
+- Non. Cet avis s\'appuie sur le site officiel, la documentation, la politique de confidentialité, le dépôt GitHub et les données de version, pas sur des benchmarks réalisés en conditions réelles.
+- Site officiel avec présentation du produit ; lu le 23 décembre 2026.
+- Formules Core, Early Stage, Pro et Enterprise ; lu le 23 décembre 2026.
+- https://xberg.io/open-source
+- Page open source de Xberg
+- Benchmarks de l\'éditeur, intégrations et notes de licence ; lu le 23 décembre 2026.
+- Mentions légales de Xberg
+- Nomme Kreuzberg, Inc. et une adresse à Berlin ; lu le 23 décembre 2026.
+- Collecte de données du site et responsable du traitement, dernière mise à jour : 21 mai 2026 ; lu le 23 décembre 2026.
+- Vue d\'ensemble, références de la CLI et des langages ; lu le 23 décembre 2026.
+- Commandes d\'installation, configuration requise et plateformes prises en charge ; lu le 23 décembre 2026.
+- https://docs.xberg.io/cli/usage/
+- Guide d\'utilisation de la CLI Xberg
+- Codes de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenu des images et données de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guide du serveur d\'API Xberg
+- Liaison du serveur et jeton d\'API obligatoire ; lu le 23 décembre 2026.
+- https://docs.xberg.io/demo.html
+- Notes sur le traitement dans le navigateur et la limite d\'envoi ; lu le 23 décembre 2026.
+- Dépôt source et README ; licence MIT ; lu via l\'API GitHub le 23 décembre 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Dernière version, publiée le 30 novembre 2026 ; lu le 23 décembre 2026.
+- Dépôt archivé de l\'ancienne ligne Kreuzberg ; lu le 23 décembre 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutoriel communautaire Open WebUI pour Xberg
+- Tutoriel de configuration tiers, non pris en charge par l\'équipe Open WebUI ; lu le 23 décembre 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Article braindetox.kr sur le benchmark de convertisseurs
+- Article en coréen du 3 décembre 2026 sur un benchmark OpenDocKit incluant des fichiers HWP ; lu le 23 décembre 2026.
+- [Avis sur Docling](/fr/power-local-llm/docling-review) — un analyseur open source pour une tâche proche de conversion de documents en Markdown.
+- [Avis sur Unstructured](/fr/power-local-llm/unstructured-review) — une bibliothèque ETL qui découpe les fichiers en éléments structurés.
+- [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) — une comparaison directe d\'analyseurs de PDF locaux.
+- [Avis sur Firecrawl](/fr/power-local-llm/firecrawl-review) — une API de données web qui produit du Markdown propre à partir de sites.
+- [Avis sur Cognee](/fr/power-local-llm/cognee-review) — une couche de mémoire capable de stocker le contenu structuré extrait par Xberg.
+- **Xbergは、READMEによると116種類のファイル形式、Webページ、音声、コードからテキスト、表、メタデータを抽出する、MITライセンスのRustエンジンです。** 開発者向けライブラリ（15の言語バインディング、CLI、RESTサーバー、MCPサーバー）で、デスクトップアプリではありません。
+- 現行リリース：v1.5.5（2026年11月30日公開）のため、放置プロジェクトの警告は該当しません
+- ライブラリはMITライセンスで無料です。開発元の[料金ページ](https://xberg.io/pricing)（2026年12月23日に読み取った）には、有料のセルフホスト版として月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）も掲載されています
+- 、2025年1月作成、2026年12月23日にGitHub APIで読み取った
+- 経緯：READMEはXbergを「Kreuzbergの次の反復」、同じエンジンを「新しいv1系列で再構築・改名したもの」としています。旧kreuzberg-dev/kreuzbergのアドレスはここへリダイレクトされ、別リポジトリの[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)はアーカイブ済みで、説明文は旧版でありXbergに置き換えられたとしています
+- 開発元：[運営者情報](https://xberg.io/imprint)（2026年12月23日に読み取った）には、XbergはKreuzberg, Inc.の製品で、ドイツ・ベルリンの住所があり、責任者1名が記載されています。登録番号の記載はありません
+- 開発元のベンチマーク：[オープンソースのページ](https://xberg.io/open-source#benchmarks)は、2026年10月9日の実行について、埋め込みテキストのPDF 8件とスキャン文書4件で、テキストPDFではXbergが中央値22ミリ秒・テキスト忠実度0.987、Doclingが14.5秒・0.951と記載しています。開発元が報告した数値でPromptQuorumは再現しておらず、開発元は一部のエンジンには記録された結果がないと注記しています
+- READMEと開発元の[ベンチマーク](https://xberg.io/open-source#benchmarks)は、Xbergを最速かつ最も精密なオープンソースのPDF→Markdownエンジンとしています。これは開発元の主張であり、PromptQuorumの測定ではありません。形式数は一致しません。READMEとドキュメントは116、トップページ、料金ページ、オープンソースのページは112、GitHubの説明は「100+」です。
+- **抽出** — PDF、Officeファイル（READMEはハングルの.hwpと.hwpxを挙げています）、画像、HTML、メール、電子書籍、学術論文、構造化データを読み込み、MIME判定と大きな入力への制限を備えます
+- **コードインテリジェンス** — READMEによると426のプログラミング言語から関数、クラス、インポート、シンボルを取り出し、RAG向けに構文を考慮して分割します
+- **連携** — オープンソースのページはLangChain、CrewAI、txtAI、SurrealDB、Open WebUIを挙げています。Open WebUIのドキュメントには、Open WebUIチームのサポート対象外の[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)があり、Xbergを外部の抽出エンジンとして設定します
+- **READMEとドキュメントによると、抽出、OCR、レイアウト解析、ONNX埋め込みは自分のCPUで実行され、ネットワークが関わるのはホスト型プロバイダーを選ぶ場合、URLを取得する場合、モデルの重みをダウンロードする場合だけです。** ドキュメントはこのエンジンをGPU不要のCPU優先と説明しています。
+- 開発元によるとブラウザ内でWebAssembly実行
+- 対応プラットフォーム：ビルド済みバイナリはLinux（x86_64、aarch64）、Windows、Apple Siliconに対応します。[インストールガイド](https://docs.xberg.io/getting-started/installation/)はIntel Macを非対応としています
+- 外部プロバイダー：オープンソースのページによると、設定した外部のモデルやOCRプロバイダーに内容が届くことがあり、ライブラリをローカルで使う場合にXbergのアカウントやAPIキーは不要です
+- ドキュメントによると、一部の機能は初回利用時にHugging Faceからモデルの重みをダウンロードし（例：PaddleOCRと文字起こし）、allow_networkをfalseにしてキャッシュを事前に用意すると、オフライン利用向けに自動ダウンロードが無効になります。ドキュメントの[デモページ](https://docs.xberg.io/demo.html)は、ファイルはブラウザ内でWebAssemblyにより処理され端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。ドキュメントは任意のOpenTelemetryトレースを説
+- `brew trust xberg-io/tap`
+- インストールガイドには、Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly、C向けのパッケージのほか、Scoopとインストールスクリプトも載っています。[v1.5.5リリース](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)には、Linux、Apple Silicon、Windows向けのCLIアーカイブと言語バインディングの成果物があり、デスクトップ向けインストーラーはありません。
+- **ライブラリはMITライセンスで無料で、著作権表示と許諾表示を残せば商用利用も認められます。開発元は有料のセルフホスト版プランも販売しています。** これは法的助言ではありません。[LICENSEファイル](https://github.com/xberg-io/xberg/blob/main/LICENSE)をご自身でお読みください。以下のプランと価格は、[料金ページ](https://xberg.io/pricing)、[オープンソースのページ](https://xberg.io/open-source)、[プライバシーポリシー](https://xberg.io/privacy)から取
+- Early Stage：月額99ドル（年払い）。対象となる自己資金・プレシード段階の企業向け
+- Pro：月額890ドル（年払い）。すべてのProライセンスは30日間の無料評価から始まります
+- Enterprise：価格は要問い合わせ。SAML/SCIMとデータルームを備えた分散構成と説明されています
+- 対象範囲とデザインパートナー：サブスクリプションはXbergのライセンスのみを対象とし、インフラとモデルプロバイダーの費用は別です。ページは選抜されたデザインパートナーへの応募も受け付けています
+- ウェブサイトのプライバシー：ポリシー（最終更新2026年5月21日）はKreuzberg, Inc.を管理者とし、GDPRとドイツ法に言及し、分析は同意後にのみ実行されるとしています。対象はウェブサイトとホスト型サービスで、オープンソースのライブラリが開発元へデータを送るかどうかには触れていません
+- 価格は開発元の米ドル建て定価で、換算はしておらず、税や以後の変更は含みません。開発元のドキュメントによると、デモページのアップロード上限は10MBです。
+- 韓国のハングルファイル（.hwpまたは.hwpx）を扱う：READMEは対応としていますが、PromptQuorumはテストしていないため、まず自分のファイルで試してください
+- 公開されたEnterprise価格が必要：料金ページではEnterpriseは要問い合わせです
+- PDFだけを変換する：[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)がより絞った選択肢を扱っています
+- **ディレクトリには他にも複数の文書パーサーがあり、Xbergは下の最初の5つと最も重なります。Firecrawl、Cognee、txtaiはその前後で動くツールです。** ローカルPDFパーサーの横並び比較は[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)をご覧ください。
+- [Docling](/ja/power-local-llm/docling-review)
+- IBM Research発の文書パーサー。構造化出力
+- [Unstructured](/ja/power-local-llm/unstructured-review)
+- ファイルをJSON要素に分割する文書ETLライブラリ
+- [Marker](/ja/power-local-llm/marker-review)
+- [MinerU](/ja/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ja/power-local-llm/opendataloader-pdf-review)
+- RAG向けにバウンディングボックスを返すPDFパーサー
+- いいえ。2026年12月23日に読み取ったインストールガイドは、Intel Macを非対応としています。対応はApple Silicon（arm64）です。
+- 機密性の高いものにはローカルのインストールを使ってください。開発元のドキュメントは、デモページはファイルをブラウザ内でWebAssemblyにより処理し、ファイルは端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。
+- オープンソースのライブラリはMITライセンスで、著作権表示と許諾表示を残せば商用利用も認められます（法的助言ではありません。LICENSEファイルをご確認ください）。開発元はセルフホスト版プランも販売しており、2026年12月23日に読み取った料金ページによると、月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）があります。
+- READMEによると、XbergはKreuzbergの次の反復で、新しいv1系列で再構築・改名されたものです。旧kreuzberg-dev/kreuzbergのアドレスはxberg-io/xbergへリダイレクトされ、kreuzberg-ltsリポジトリはアーカイブ済みです。
+- XbergはOCRに対応していますか。日本語は使えますか？
+- はい。ドキュメントはTesseract、PaddleOCRなどのOCRバックエンドを挙げています。CLIガイドはTesseractの言語をISO 639-3コード（日本語はjpn）、PaddleOCRの言語を名前（例：korean）で指定するとしています。Dockerガイドによると、すべてのイメージに日本語（jpn）を含むTesseractデータが入っており、縦書き用のjpn_vertは-bestイメージにのみ追加されます。-bestイメージにはkor、osd、equも入ります。PromptQuorumは日本語や韓国語のファイルでOCRを実行していません。
+- READMEは、ハングルの.hwpと.hwpxを対応するOfficeドキュメント形式に挙げていますが、PromptQuorumはテストしていません。2026年12月3日付の[braindetox.krの記事](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)は、OpenDocKitのメンテナーによるベンチマークで、以前の名称であるKreuzbergが44件の.hwpと49件の.hwpxのテストファイルのどれにもテキストを返さなかったと伝えています。頼る前に、現行版で自分のファイルを試してくださ
+- Open WebUIのドキュメントにある、Open WebUIチームのサポート対象外とされる[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)は、Xbergを外部の抽出エンジンとして設定し、Xberg 1.5.5でテストしたと述べています。また、Xberg 1.5.0以降はAPIトークンなしで0.0.0.0での待ち受けを拒否するとも述べています。PromptQuorumはこの構成を実行していません。
+- 製品概要のある公式サイト。2026年12月23日に読み取った。
+- Core、Early Stage、Pro、Enterpriseのプラン。2026年12月23日に読み取った。
+- https://xberg.io/open-source
+- 開発元のベンチマーク、連携、ライセンスの注記。2026年12月23日に読み取った。
+- Kreuzberg, Inc.とベルリンの住所を記載。2026年12月23日に読み取った。
+- ウェブサイトのデータ収集と管理者の記載、最終更新2026年5月21日。2026年12月23日に読み取った。
+- 概要、CLIと言語のリファレンス。2026年12月23日に読み取った。
+- インストールコマンド、システム要件、対応プラットフォーム。2026年12月23日に読み取った。
+- https://docs.xberg.io/cli/usage/
+- OCRの言語コード。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/docker/
+- イメージの内容とOCR言語データ。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/api-server/
+- サーバーのバインドとAPIトークンの要件。2026年12月23日に読み取った。
+- https://docs.xberg.io/demo.html
+- ブラウザ内処理とアップロード上限に関する注記。2026年12月23日に読み取った。
+- ソースリポジトリとREADME、MITライセンス。2026年12月23日にGitHub APIで読み取った。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新リリース、2026年11月30日公開。2026年12月23日に読み取った。
+- 旧Kreuzberg系列のアーカイブ済みリポジトリ。2026年12月23日に読み取った。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg向けOpen WebUIコミュニティチュートリアル
+- 第三者による設定チュートリアル、Open WebUIチームのサポート対象外。2026年12月23日に読み取った。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.krの変換ツールベンチマーク記事
+- HWPファイルを含むOpenDocKitのベンチマークに関する2026年12月3日付の韓国語記事。2026年12月23日に読み取った。
+- [Doclingレビュー](/ja/power-local-llm/docling-review) — 文書をMarkdownに変換する似た用途のオープンソースパーサー。
+- [Unstructuredレビュー](/ja/power-local-llm/unstructured-review) — ファイルを構造化要素に分割する文書ETLライブラリ。
+- [ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared) — ローカルPDFパーサーの横並び比較。
+- **Xberg是采用MIT许可证的Rust引擎，据其README称，可从116种文件格式、网页、音频和代码中提取文本、表格和元数据。** 它是面向开发者的库（15种语言绑定、命令行工具、REST服务器、MCP服务器），不是桌面应用。
+- 当前版本：v1.5.5，2026年11月30日发布，因此不适用项目停滞警告
+- 该库采用MIT许可证，可免费使用；开发方的[价格页面](https://xberg.io/pricing)（于2026年12月23日读取）还列出了付费自托管方案：Early Stage每月99美元、Pro每月890美元（均按年计费），以及按需报价的Enterprise
+- 仓库：[github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)，星标
+- ，创建于2025年1月，于2026年12月23日通过GitHub API读取
+- 渊源：README称Xberg“是Kreuzberg的下一次迭代”，是同一引擎“在全新的v1系列下重建并更名”；旧地址kreuzberg-dev/kreuzberg现已重定向到这里，另一个仓库[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)已归档，其说明称它是旧版并已被Xberg取代
+- 开发方：[法律声明页面](https://xberg.io/imprint)（于2026年12月23日读取）称Xberg是Kreuzberg, Inc.的产品，给出了德国柏林的地址并列出一名负责人；页面未列出注册号
+- 开发方基准测试：[开源页面](https://xberg.io/open-source#benchmarks)报告了2026年10月9日的一次运行，使用8份带嵌入文本的PDF和4份扫描文档；在文本PDF上，Xberg的中位耗时为22毫秒、文本保真度为0.987，Docling为14.5秒、0.951。这些是开发方自报的数据，PromptQuorum没有复现，开发方还注明部分引擎没有记录结果
+- README和开发方的[基准测试](https://xberg.io/open-source#benchmarks)称Xberg是最快、最精确的开源PDF转Markdown引擎。这些是厂商的说法，不是PromptQuorum的测量结果。格式数量并不一致：README和文档称116种，首页、价格页和开源页称112种，GitHub简介称“100+”。
+- **提取** — 读取PDF、Office文件（README列出的包括韩文Hangul的.hwp和.hwpx）、图片、HTML、电子邮件、电子书、科学论文和结构化数据，带有MIME检测和大文件输入限制
+- **代码智能** — 据README，可从426种编程语言中提取函数、类、导入和符号，并为RAG提供感知语法的分块
+- **集成** — 开源页面列出了LangChain、CrewAI、txtAI、SurrealDB和Open WebUI；Open WebUI文档中有一篇不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎
+- **据README和文档，提取、OCR、版面分析和ONNX嵌入都在你自己的CPU上运行；只有在你选择托管服务商、抓取URL或下载模型权重时才会用到网络。** 文档称该引擎以CPU为先，不要求GPU。
+- 开发方称：在浏览器中通过WebAssembly运行
+- 平台：预编译二进制文件覆盖Linux（x86_64、aarch64）、Windows和Apple Silicon；[安装指南](https://docs.xberg.io/getting-started/installation/)称不支持Intel Mac
+- 远程服务商：据开源页面，内容可能到达你配置的远程模型或OCR服务商；本地使用该库不需要Xberg账号或API密钥
+- 据文档，部分功能首次使用时会从Hugging Face下载模型权重（例如PaddleOCR和转写），把allow_network设为false并预先填充缓存，可关闭自动下载以便离线使用。文档的[演示页面](https://docs.xberg.io/demo.html)称文件在浏览器中通过WebAssembly处理，不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。文档介绍了可选的OpenTelemetry追踪，但没有说明是否向开发方发送遥测数据。依赖这些说法之前，请先测试离线副本。
+- `brew trust xberg-io/tap`
+- 安装指南还列出了Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly和C的软件包，以及Scoop和安装脚本。[v1.5.5发布页](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)提供Linux、Apple Silicon和Windows的命令行工具压缩包以及各语言绑定的产物，没有桌面安装程序。
+- **该库采用MIT许可证，可免费使用；只要保留版权和许可声明，即允许商业使用；开发方还销售付费的自托管方案。** 这不是法律建议：请自行阅读[LICENSE文件](https://github.com/xberg-io/xberg/blob/main/LICENSE)。下列方案和价格来自[价格页面](https://xberg.io/pricing)、[开源页面](https://xberg.io/open-source)和[隐私政策](https://xberg.io/privacy)，均于2026年12月23日读取。
+- Early Stage：每月99美元，按年计费，面向符合条件的自筹资金和种子前阶段公司
+- Pro：每月890美元，按年计费；每个Pro许可证都从30天免费评估开始
+- Enterprise：价格按需报价，描述为带有SAML/SCIM和数据室的分布式部署
+- 范围与设计合作伙伴：订阅只涵盖Xberg许可，基础设施和模型服务商的费用另付；页面还邀请申请加入经过挑选的设计合作伙伴群体
+- 网站隐私：该政策（最后更新于2026年5月21日）将Kreuzberg, Inc.列为控制者，提及GDPR和德国法律，并称分析功能仅在同意后运行；它适用于网站和托管服务，没有说明开源库是否向开发方发送数据
+- 价格是开发方以美元标注的标价，未换算，不含税费和之后的变动。据开发方文档，演示页面的上传上限为10 MB。
+- 处理韩文Hangul的.hwp或.hwpx文件：README列为支持，但PromptQuorum没有测试，请先用自己的文件试一试
+- 需要公开的Enterprise价格：价格页面把Enterprise列为按需报价
+- 只转换PDF：[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)介绍了更专门的本地选项
+- **目录中还列有多款文档解析器，Xberg与下面前五款重叠最多；Firecrawl、Cognee和txtai在它的上游或下游工作。** 本地PDF解析器的并排对比，请见[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)。
+- [Docling](/zh/power-local-llm/docling-review)
+- 源自IBM Research的文档解析器，输出结构化数据
+- [Unstructured](/zh/power-local-llm/unstructured-review)
+- [Marker](/zh/power-local-llm/marker-review)
+- [MinerU](/zh/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/zh/power-local-llm/opendataloader-pdf-review)
+- 不能。于2026年12月23日读取的安装指南称不支持Intel Mac；它涵盖的是Apple Silicon（arm64）。
+- 处理敏感内容请使用本地安装。开发方的文档称演示页面在浏览器中通过WebAssembly处理文件，文件不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。
+- 开源库采用MIT许可证，只要保留版权和许可声明，即允许商业使用（这不是法律建议，请查看LICENSE文件）。开发方还销售自托管方案：据于2026年12月23日读取的价格页面，Early Stage每月99美元、Pro每月890美元（均按年计费），另有按需报价的Enterprise。
+- 据README，Xberg是Kreuzberg的下一次迭代，在全新的v1系列下重建并更名。旧地址kreuzberg-dev/kreuzberg会重定向到xberg-io/xberg，kreuzberg-lts仓库已归档。
+- 支持。文档列出了Tesseract、PaddleOCR等OCR后端。命令行指南用ISO 639-3代码指定Tesseract语言（例如jpn），用名称指定PaddleOCR语言（例如korean）。据Docker指南，镜像包含英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文（简体和繁体）、日语、阿拉伯语、俄语和印地语的Tesseract数据，-best镜像另外增加jpn_vert、kor、osd和equ。PromptQuorum没有对日语或韩语文件运行OCR。
+- README把韩文Hangul的.hwp和.hwpx列为受支持的Office文档格式，PromptQuorum没有测试。2026年12月3日的[braindetox.kr文章](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)介绍了OpenDocKit维护者做的基准测试，其中Kreuzberg（旧名称）对44个.hwp和49个.hwpx测试文件都没有返回文本；依赖之前，请先用当前版本试一试自己的文件。
+- 可以把Xberg和Open WebUI一起使用吗？
+- Open WebUI文档中有一篇注明不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎，并称已用Xberg 1.5.5测试。它还称Xberg 1.5.0及以上版本在没有API令牌时拒绝监听0.0.0.0。PromptQuorum没有运行这套配置。
+- 带产品概述的官方网站；于2026年12月23日读取。
+- Core、Early Stage、Pro和Enterprise方案；于2026年12月23日读取。
+- https://xberg.io/open-source
+- 开发方基准测试、集成和许可说明；于2026年12月23日读取。
+- 列出Kreuzberg, Inc.和柏林地址；于2026年12月23日读取。
+- 网站数据收集和控制者说明，最后更新于2026年5月21日；于2026年12月23日读取。
+- 概述、命令行工具和语言参考；于2026年12月23日读取。
+- 安装命令、系统要求和平台支持；于2026年12月23日读取。
+- https://docs.xberg.io/cli/usage/
+- https://docs.xberg.io/guides/docker/
+- 镜像内容和OCR语言数据；于2026年12月23日读取。
+- https://docs.xberg.io/guides/api-server/
+- 服务器绑定和API令牌要求；于2026年12月23日读取。
+- https://docs.xberg.io/demo.html
+- 关于浏览器内处理和上传上限的说明；于2026年12月23日读取。
+- 源码仓库和README；MIT许可证；于2026年12月23日通过GitHub API读取。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新发布，2026年11月30日发布；于2026年12月23日读取。
+- 原Kreuzberg系列的已归档仓库；于2026年12月23日读取。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- 第三方设置教程，不受Open WebUI团队支持；于2026年12月23日读取。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- 2026年12月3日的韩语文章，介绍包含HWP文件的OpenDocKit基准测试；于2026年12月23日读取。
+- [Docling评测](/zh/power-local-llm/docling-review) — 做类似文档转Markdown工作的开源解析器。
+- [Unstructured评测](/zh/power-local-llm/unstructured-review) — 把文件拆分为结构化元素的文档ETL库。
+- [本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared) — 本地PDF解析器的并排对比。
+- **O Xberg é um mecanismo em Rust com licença MIT que, segundo o README, extrai texto, tabelas e metadados de 116 formatos de arquivo, páginas da web, áudio e código.** É uma biblioteca para desenvolvedores (15 bindings, CLI, servidor REST, servidor MCP), não um aplicativo de desktop.
+-  estrelas no GitHub, última atualização do projeto em 23 de dezembro de 2026
+- Versão atual: v1.5.5, publicada em 30 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica
+- A biblioteca é gratuita com a licença MIT; a [página de preços](https://xberg.io/pricing) do desenvolvedor (lida em 23 de dezembro de 2026) também lista planos pagos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 por mês, ambos cobrados anualmente, além do Enterprise sob consulta
+-  estrelas, criado em janeiro de 2025, lido pela API do GitHub em 23 de dezembro de 2026
+- Origem: o README afirma que o Xberg «é a próxima iteração do Kreuzberg» e o mesmo mecanismo «reconstruído e renomeado sob uma nova linha v1»; o endereço antigo kreuzberg-dev/kreuzberg agora redireciona para cá, e o repositório separado [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) 
+- Desenvolvedor: o [aviso legal](https://xberg.io/imprint) (lido em 23 de dezembro de 2026) diz que o Xberg é um produto da Kreuzberg, Inc., traz um endereço em Berlim, Alemanha, e nomeia uma pessoa responsável; não há número de registro
+- Benchmark do desenvolvedor: a [página de código aberto](https://xberg.io/open-source#benchmarks) relata uma execução de 9 de outubro de 2026 com 8 PDFs com texto embutido e 4 documentos digitalizados; nos PDFs de texto, lista o Xberg com mediana de 22 ms e fidelidade de texto de 0,987, contra 14,5 s
+- O README e os [benchmarks](https://xberg.io/open-source#benchmarks) do desenvolvedor chamam o Xberg de o mecanismo de código aberto mais rápido e preciso de PDF para Markdown. São afirmações do fornecedor, não medições do PromptQuorum. As contagens de formatos divergem: o README e a documentação diz
+- **Extrair** — lê PDFs, arquivos do Office (o README cita entre eles Hangul .hwp e .hwpx), imagens, HTML, e-mails, e-books, artigos científicos e dados estruturados, com detecção de MIME e limites para entradas grandes
+- **Inteligência de código** — funções, classes, importações e símbolos de 426 linguagens de programação segundo o README, com divisão em blocos que respeita a sintaxe para RAG
+- **Integrar** — a página de código aberto cita LangChain, CrewAI, txtAI, SurrealDB e Open WebUI; a documentação do Open WebUI hospeda um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg), sem suporte da equipe do Open WebUI, que configura o Xberg como mecanismo de extr
+- **Segundo o README e a documentação, a extração, o OCR, o layout e os embeddings ONNX rodam na sua própria CPU; a rede só entra se você escolher um provedor hospedado, buscar uma URL ou baixar pesos de modelos.** A documentação descreve o mecanismo como voltado à CPU, sem exigir GPU.
+- Segundo o desenvolvedor: no seu navegador via WebAssembly
+- Plataformas: os binários pré-compilados cobrem Linux (x86_64, aarch64), Windows e Apple Silicon; segundo o [guia de instalação](https://docs.xberg.io/getting-started/installation/), Macs com Intel não são compatíveis
+- Provedores remotos: segundo a página de código aberto, o conteúdo pode chegar a um provedor remoto de modelos ou de OCR que você configurar, e o uso local da biblioteca não exige conta do Xberg nem chave de API
+- Segundo a documentação, algumas funções baixam pesos de modelos do Hugging Face no primeiro uso (por exemplo, PaddleOCR e transcrição), e com allow_network em false e um cache preenchido antes os downloads automáticos ficam desativados para uso sem rede. A [página de demonstração](https://docs.xberg
+- `brew trust xberg-io/tap`
+- O guia de instalação também lista pacotes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly e C, além do Scoop e de um script de instalação. A [versão v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) traz arquivos da CLI para Linux, Apple Silicon e Windo
+- **A biblioteca é gratuita com a licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão; o desenvolvedor também vende planos pagos auto-hospedados.** Isto não é aconselhamento jurídico: leia você mesmo o [arquivo LICENSE](https://github.com/xberg-io/xber
+- Core: gratuito, com licença MIT e auto-hospedado
+- Early Stage: US$ 99 por mês cobrados anualmente, para empresas elegíveis sem investimento externo ou em fase pré-seed
+- Pro: US$ 890 por mês cobrados anualmente; toda licença Pro começa com uma avaliação gratuita de 30 dias
+- Enterprise: preço sob consulta, descrito como implantação distribuída com SAML/SCIM e salas de dados
+- Escopo e parceiros de design: a assinatura cobre apenas o licenciamento do Xberg, e infraestrutura e provedores de modelos são pagos à parte; a página também convida a se candidatar a um grupo selecionado de parceiros de design
+- Privacidade do site: a política (última atualização em 21 de maio de 2026) nomeia a Kreuzberg, Inc. como controladora, cita o GDPR e a lei alemã e diz que a análise só roda após consentimento; vale para o site e os serviços hospedados e não diz nada sobre a biblioteca de código aberto enviar dados a
+- Os preços são os preços de tabela do desenvolvedor em dólares americanos, sem conversão; impostos e mudanças posteriores não estão incluídos. Segundo a documentação do desenvolvedor, a página de demonstração limita os envios a 10 MB.
+- Trabalha com arquivos coreanos Hangul .hwp ou .hwpx: o README os lista como compatíveis, mas o PromptQuorum não os testou, então experimente primeiro seus próprios arquivos
+- Precisa de preços do Enterprise publicados: a página de preços o lista como sob consulta
+- Só converte PDFs: [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) cobre opções locais mais específicas
+- **O diretório lista vários outros analisadores de documentos, e o Xberg se sobrepõe mais às cinco primeiras ferramentas abaixo; Firecrawl, Cognee e txtai atuam antes ou depois dele.** Para uma comparação lado a lado de analisadores de PDF locais, veja [Analisadores de PDF locais comparados](/pt/powe
+- [Docling](/pt/power-local-llm/docling-review)
+- Analisador com origem na IBM Research e saída estruturada
+- [Unstructured](/pt/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide arquivos em elementos JSON
+- [Marker](/pt/power-local-llm/marker-review)
+- Conversor de PDF para Markdown que mantém layout e tabelas
+- [MinerU](/pt/power-local-llm/mineru-review)
+- Analisador com união de tabelas entre páginas e OCR
+- [OpenDataLoader PDF](/pt/power-local-llm/opendataloader-pdf-review)
+- Analisador de PDF com caixas delimitadoras para RAG
+- Não. O guia de instalação, lido em 23 de dezembro de 2026, diz que Macs com Intel não são compatíveis; ele cobre o Apple Silicon (arm64).
+- Use uma instalação local para qualquer coisa sensível. A documentação do desenvolvedor diz que a página de demonstração processa os arquivos no seu navegador via WebAssembly e que o arquivo não sai do seu dispositivo; o PromptQuorum não testou isso nem examinou o tráfego de rede.
+- A biblioteca de código aberto tem licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão (não é aconselhamento jurídico; confira o arquivo LICENSE). O desenvolvedor também vende planos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 po
+- O Xberg é o mesmo que o Kreuzberg?
+- Segundo o README, o Xberg é a próxima iteração do Kreuzberg, reconstruída e renomeada sob uma nova linha v1. O endereço antigo kreuzberg-dev/kreuzberg redireciona para xberg-io/xberg, e o repositório kreuzberg-lts está arquivado.
+- O Xberg faz OCR, e para quais idiomas?
+- Sim. A documentação lista Tesseract, PaddleOCR e outros mecanismos de OCR. O guia da CLI nomeia os idiomas do Tesseract por código ISO 639-3 (por exemplo, jpn) e os do PaddleOCR por nome (por exemplo, korean). Segundo o guia do Docker, as imagens incluem dados do Tesseract para inglês, espanhol, fra
+- O Xberg lê arquivos HWP coreanos?
+- O README lista Hangul .hwp e .hwpx entre os formatos de Office compatíveis, e o PromptQuorum não os testou. Uma [publicação do braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) de 3 de dezembro de 2026 descreve um benchmark dos mantenedores do OpenDocKit em q
+- Posso usar o Xberg com o Open WebUI?
+- Um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg) na documentação do Open WebUI, indicado como sem suporte da equipe do Open WebUI, configura o Xberg como mecanismo de extração externo e diz que foi testado com o Xberg 1.5.5. Ele também diz que o Xberg 1.5.0 ou pos
+- Site oficial com visão geral do produto; lido em 23 de dezembro de 2026.
+- Planos Core, Early Stage, Pro e Enterprise; lido em 23 de dezembro de 2026.
+- https://xberg.io/open-source
+- Página de código aberto do Xberg
+- Benchmarks do desenvolvedor, integrações e notas de licença; lido em 23 de dezembro de 2026.
+- Nomeia a Kreuzberg, Inc. e um endereço em Berlim; lido em 23 de dezembro de 2026.
+- Coleta de dados do site e controlador, última atualização em 21 de maio de 2026; lido em 23 de dezembro de 2026.
+- Visão geral e referências da CLI e das linguagens; lido em 23 de dezembro de 2026.
+- Comandos de instalação, requisitos do sistema e suporte a plataformas; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guia de uso da CLI do Xberg
+- Códigos de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/docker/
+- Conteúdo das imagens e dados de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guia do servidor de API do Xberg
+- Vínculo do servidor e exigência de token de API; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/demo.html
+- Página de demonstração do Xberg
+- Notas sobre o processamento no navegador e o limite de envio; lido em 23 de dezembro de 2026.
+- Repositório de código e README; licença MIT; lido pela API do GitHub em 23 de dezembro de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Versão mais recente, publicada em 30 de novembro de 2026; lido em 23 de dezembro de 2026.
+- Repositório arquivado da antiga linha Kreuzberg; lido em 23 de dezembro de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial da comunidade do Open WebUI para o Xberg
+- Tutorial de configuração de terceiros, sem suporte da equipe do Open WebUI; lido em 23 de dezembro de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicação do braindetox.kr sobre o benchmark de conversores
+- Publicação em coreano de 3 de dezembro de 2026 sobre um benchmark do OpenDocKit com arquivos HWP; lido em 23 de dezembro de 2026.
+- [Análise do Docling](/pt/power-local-llm/docling-review) — um analisador de código aberto para uma tarefa parecida de documento para Markdown.
+- [Análise do Unstructured](/pt/power-local-llm/unstructured-review) — uma biblioteca ETL que divide arquivos em elementos estruturados.
+- [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) — uma comparação lado a lado de analisadores de PDF locais.
+- **Xberg محرك Rust بترخيص MIT يستخرج، بحسب ملف README، النص والجداول والبيانات الوصفية من 116 صيغة ملف وصفحات الويب والصوت والشيفرة.** وهو مكتبة للمطورين (15 ربطًا للغات وأداة CLI وخادم REST وخادم MCP) وليس تطبيقًا لسطح المكتب.
+-  نجمة على GitHub، وآخر تحديث للمشروع في 23 ديسمبر 2026
+- الإصدار الحالي: v1.5.5، نُشر في 30 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف
+- المكتبة مجانية بترخيص MIT؛ وتسرد [صفحة الأسعار](https://xberg.io/pricing) لدى الجهة المطورة (قُرئت في 23 ديسمبر 2026) أيضًا خططًا مدفوعة للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إضافة إلى Enterprise عند الطلب
+-  نجمة، أُنشئ في يناير 2025، وقُرئ عبر GitHub API في 23 ديسمبر 2026
+- الأصل: يذكر ملف README أن Xberg «هو التكرار التالي لـ Kreuzberg» وأنه المحرك نفسه «أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد»؛ ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى هنا، والمستودع المنفصل [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) مؤرشف، ويصفه وصفه بأنه قديم وح
+- الجهة المطورة: تذكر [صفحة البيانات القانونية](https://xberg.io/imprint) (قُرئت في 23 ديسمبر 2026) أن Xberg منتج من Kreuzberg, Inc.، وتعرض عنوانًا في برلين بألمانيا وتسمّي شخصًا مسؤولًا؛ ولا تذكر رقم تسجيل
+- اختبار الجهة المطورة: تورد [صفحة المصدر المفتوح](https://xberg.io/open-source#benchmarks) تشغيلًا بتاريخ 9 أكتوبر 2026 على 8 ملفات PDF بنص مضمّن و4 مستندات ممسوحة ضوئيًا؛ وفي ملفات PDF النصية تذكر لـ Xberg وسيطًا قدره 22 ميلي ثانية ودقة نص 0.987، مقابل 14.5 ثانية و0.951 لـ Docling. هذه أرقام أعلنتها
+- يصف ملف README و[اختبارات](https://xberg.io/open-source#benchmarks) الجهة المطورة Xberg بأنه أسرع محرك مفتوح المصدر وأكثرها دقة لتحويل PDF إلى Markdown. هذه ادعاءات من المورّد وليست قياسات من PromptQuorum. وأعداد الصيغ غير متطابقة: يذكر README والوثائق 116، وتذكر الصفحة الرئيسية وصفحتا الأسعار والمص
+- **الاستخراج** — قراءة ملفات PDF وملفات Office (يذكر README منها Hangul بامتدادي .hwp و.hwpx) والصور وHTML والبريد الإلكتروني والكتب الإلكترونية والأوراق العلمية والبيانات المنظمة، مع كشف MIME وحدود للمدخلات الكبيرة
+- **ذكاء الشيفرة** — دوال وأصناف واستيرادات ورموز من 426 لغة برمجة بحسب README، مع تقطيع يراعي البنية النحوية لأغراض RAG
+- **التكامل** — تذكر صفحة المصدر المفتوح LangChain وCrewAI وtxtAI وSurrealDB وOpen WebUI؛ وتستضيف وثائق Open WebUI [شرحًا من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) لا يدعمه فريق Open WebUI، يضبط Xberg كمحرك استخراج خارجي
+- **بحسب README والوثائق، يعمل الاستخراج وOCR والتخطيط وتضمينات ONNX على معالجك الخاص؛ ولا تتدخل الشبكة إلا إذا اخترت مزوّدًا مستضافًا أو جلبت عنوان URL أو نزّلت أوزان النماذج.** وتصف الوثائق المحرك بأنه يعتمد على المعالج أولًا دون اشتراط GPU.
+- بحسب الجهة المطورة: في متصفحك عبر WebAssembly
+- المنصات: تغطي الملفات التنفيذية الجاهزة Linux (x86_64 وaarch64) وWindows وApple Silicon؛ ويذكر [دليل التثبيت](https://docs.xberg.io/getting-started/installation/) أن أجهزة Mac بمعالج Intel غير مدعومة
+- المزوّدون عن بُعد: بحسب صفحة المصدر المفتوح، قد يصل المحتوى إلى مزوّد نماذج أو OCR بعيد تضبطه أنت، ولا يحتاج الاستخدام المحلي للمكتبة إلى حساب Xberg أو مفتاح API
+- بحسب الوثائق، تنزّل بعض الميزات أوزان النماذج من Hugging Face عند أول استخدام (مثل PaddleOCR والتفريغ الصوتي)، وبضبط allow_network على false مع تعبئة الذاكرة المؤقتة مسبقًا تُعطَّل التنزيلات التلقائية للاستخدام دون شبكة. وتذكر [صفحة العرض التجريبي](https://docs.xberg.io/demo.html) في الوثائق أن المل
+- أداة CLI (Homebrew) الخطوة 1
+- `brew trust xberg-io/tap`
+- أداة CLI (Homebrew) الخطوة 2
+- يسرد دليل التثبيت أيضًا حزمًا للغات Rust وGo وJava وKotlin وC# وRuby وPHP وElixir وDart وSwift وZig وWebAssembly وC، إضافة إلى Scoop ونص تثبيت. ويتضمن [الإصدار v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) أرشيفات CLI لأنظمة Linux وApple Silicon وWindows وملفات ربط اللغات، دون مثبّت
+- **المكتبة مجانية بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن؛ وتبيع الجهة المطورة أيضًا خططًا مدفوعة للاستضافة الذاتية.** هذا ليس استشارة قانونية: اقرأ [ملف LICENSE](https://github.com/xberg-io/xberg/blob/main/LICENSE) بنفسك. الخطط والأسعار أدناه مأخوذة من [صفحة الأ
+- Core: مجاني بترخيص MIT وللاستضافة الذاتية
+- Early Stage: 99 دولارًا أمريكيًا شهريًا بفوترة سنوية، للشركات المؤهلة الممولة ذاتيًا أو في مرحلة ما قبل التأسيس
+- Pro: 890 دولارًا أمريكيًا شهريًا بفوترة سنوية؛ وتبدأ كل رخصة Pro بتقييم مجاني لمدة 30 يومًا
+- Enterprise: سعر مخصص، يوصف بأنه نشر موزّع مع SAML/SCIM وغرف بيانات
+- النطاق وشركاء التصميم: يغطي الاشتراك ترخيص Xberg فقط، وتُدفع البنية التحتية ومزودو النماذج بشكل منفصل؛ وتدعو الصفحة أيضًا إلى التقدم للانضمام إلى مجموعة مختارة من شركاء التصميم
+- خصوصية الموقع: تسمّي السياسة (آخر تحديث لها 21 مايو 2026) Kreuzberg, Inc. جهةً مسؤولة عن المعالجة، وتشير إلى GDPR والقانون الألماني، وتقول إن التحليلات لا تعمل إلا بعد الموافقة؛ وتشمل الموقع والخدمات المستضافة ولا تذكر شيئًا عن إرسال المكتبة مفتوحة المصدر بيانات إلى الجهة المطورة
+- الأسعار هي أسعار القائمة لدى الجهة المطورة بالدولار الأمريكي دون تحويل، ولا تشمل الضرائب أو التغييرات اللاحقة. وبحسب وثائق الجهة المطورة، تضع صفحة العرض التجريبي حدًا للرفع قدره 10 ميغابايت.
+- تتعامل مع ملفات Hangul الكورية (.hwp أو .hwpx): يذكر README أنها مدعومة، لكن PromptQuorum لم يختبرها، فجرّب ملفاتك أولًا
+- تحتاج إلى أسعار Enterprise منشورة: تدرج صفحة الأسعار Enterprise بسعر مخصص
+- تحوّل ملفات PDF فقط: يغطي [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) خيارات محلية أضيق
+- **يسرد الدليل عدة محللات مستندات أخرى، ويتداخل Xberg أكثر مع الأدوات الخمس الأولى أدناه؛ أما Firecrawl وCognee وtxtai فتعمل قبله أو بعده.** لمقارنة جنبًا إلى جنب بين محللات PDF المحلية، راجع [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/ar/power-local-llm/docling-review)
+- محلل مستندات من IBM Research بمخرجات منظمة
+- [Unstructured](/ar/power-local-llm/unstructured-review)
+- مكتبة ETL تقسم الملفات إلى عناصر JSON
+- [Marker](/ar/power-local-llm/marker-review)
+- محوّل PDF إلى Markdown يحافظ على التخطيط والجداول
+- [MinerU](/ar/power-local-llm/mineru-review)
+- محلل بدمج الجداول عبر الصفحات وOCR
+- [OpenDataLoader PDF](/ar/power-local-llm/opendataloader-pdf-review)
+- محلل PDF بصناديق إحاطة لمسارات RAG
+- لا. يذكر دليل التثبيت، الذي قُرئ في 23 ديسمبر 2026، أن أجهزة Mac بمعالج Intel غير مدعومة؛ وهو يغطي Apple Silicon (arm64).
+- استخدم تثبيتًا محليًا لكل ما هو حساس. تذكر وثائق الجهة المطورة أن صفحة العرض التجريبي تعالج الملفات في متصفحك عبر WebAssembly وأن ملفك لا يغادر جهازك؛ ولم يختبر PromptQuorum ذلك ولم يفحص حركة الشبكة.
+- هل يمكن استخدام Xberg مجانًا؟
+- المكتبة مفتوحة المصدر بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن (ليست استشارة قانونية؛ راجع ملف LICENSE). وتبيع الجهة المطورة أيضًا خططًا للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إض
+- هل Xberg هو نفسه Kreuzberg؟
+- بحسب README، Xberg هو التكرار التالي لـ Kreuzberg، أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد. ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى xberg-io/xberg، ومستودع kreuzberg-lts مؤرشف.
+- هل يدعم Xberg تقنية OCR ولأي لغات؟
+- نعم. تذكر الوثائق Tesseract وPaddleOCR وغيرهما من واجهات OCR الخلفية. يسمّي دليل CLI لغات Tesseract برموز ISO 639-3 (مثل jpn) ولغات PaddleOCR بأسمائها (مثل korean). وبحسب دليل Docker، تتضمن الصور بيانات Tesseract للإنجليزية والإسبانية والفرنسية والألمانية والإيطالية والبرتغالية والصينية (المبسطة وال
+- هل يقرأ Xberg ملفات HWP الكورية؟
+- يذكر README صيغتي Hangul بامتدادي .hwp و.hwpx ضمن صيغ Office المدعومة، ولم يختبرها PromptQuorum. ويصف [منشور على braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) بتاريخ 3 ديسمبر 2026 اختبارًا أجراه القائمون على OpenDocKit لم يُرجع فيه Kreuzberg، وهو الاسم ال
+- هل يمكنني استخدام Xberg مع Open WebUI؟
+- يضبط [شرح من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) في وثائق Open WebUI، مذكورٌ أن فريق Open WebUI لا يدعمه، أداة Xberg كمحرك استخراج خارجي ويقول إنه اختُبر مع Xberg 1.5.5. ويقول أيضًا إن Xberg بدءًا من 1.5.0 يرفض الاستماع على 0.0.0.0 دون رمز API. ولم يشغّل PromptQuorum هذ
+- الموقع الرسمي مع نظرة عامة على المنتج؛ قُرئ في 23 ديسمبر 2026.
+- خطط Core وEarly Stage وPro وEnterprise؛ قُرئت في 23 ديسمبر 2026.
+- https://xberg.io/open-source
+- صفحة المصدر المفتوح لـ Xberg
+- اختبارات الجهة المطورة والتكاملات وملاحظات الترخيص؛ قُرئت في 23 ديسمبر 2026.
+- البيانات القانونية لـ Xberg
+- تذكر Kreuzberg, Inc. وعنوانًا في برلين؛ قُرئت في 23 ديسمبر 2026.
+- جمع بيانات الموقع وتحديد الجهة المسؤولة، آخر تحديث 21 مايو 2026؛ قُرئت في 23 ديسمبر 2026.
+- نظرة عامة ومراجع CLI واللغات؛ قُرئت في 23 ديسمبر 2026.
+- أوامر التثبيت ومتطلبات النظام ودعم المنصات؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/cli/usage/
+- دليل استخدام CLI لـ Xberg
+- رموز لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/docker/
+- محتوى الصور وبيانات لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/api-server/
+- ربط الخادم واشتراط رمز API؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/demo.html
+- صفحة العرض التجريبي لـ Xberg
+- ملاحظات عن المعالجة في المتصفح وحد الرفع؛ قُرئت في 23 ديسمبر 2026.
+- مستودع المصدر وREADME؛ ترخيص MIT؛ قُرئ عبر GitHub API في 23 ديسمبر 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- أحدث إصدار، نُشر في 30 نوفمبر 2026؛ قُرئ في 23 ديسمبر 2026.
+- مستودع مؤرشف لخط Kreuzberg السابق؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- شرح مجتمع Open WebUI لـ Xberg
+- شرح إعداد من طرف ثالث لا يدعمه فريق Open WebUI؛ قُرئ في 23 ديسمبر 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- منشور braindetox.kr عن اختبار المحوّلات
+- منشور بالكورية بتاريخ 3 ديسمبر 2026 عن اختبار OpenDocKit يشمل ملفات HWP؛ قُرئ في 23 ديسمبر 2026.
+- [مراجعة Docling](/ar/power-local-llm/docling-review) — محلل مفتوح المصدر لمهمة مشابهة هي تحويل المستندات إلى Markdown.
+- [مراجعة Unstructured](/ar/power-local-llm/unstructured-review) — مكتبة ETL للمستندات تقسم الملفات إلى عناصر منظمة.
+- [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) — مقارنة جنبًا إلى جنب بين محللات PDF المحلية.
+- **Xberg는 README에 따르면 116가지 파일 형식, 웹 페이지, 오디오, 코드에서 텍스트, 표, 메타데이터를 추출하는 MIT 라이선스 Rust 엔진입니다.** 개발자용 라이브러리(15개 언어 바인딩, CLI, REST 서버, MCP 서버)이며 데스크톱 앱이 아닙니다.
+- 개, 프로젝트 마지막 업데이트 2026년 12월 23일
+- 현재 릴리스: v1.5.5(2026년 11월 30일 공개)이므로 방치 프로젝트 경고는 해당하지 않습니다
+- 라이브러리는 MIT 라이선스로 무료입니다. 개발사의 [가격 페이지](https://xberg.io/pricing)(2026년 12월 23일에 읽은)에는 유료 자체 호스팅 플랜도 있습니다. Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다
+- 개, 2025년 1월 생성, 2026년 12월 23일 GitHub API로 읽은 값
+- 계보: README는 Xberg를 「Kreuzberg의 다음 반복」이자 같은 엔진을 「새 v1 계열로 다시 만들고 이름을 바꾼 것」이라고 설명합니다. 예전 kreuzberg-dev/kreuzberg 주소는 이곳으로 리디렉션되며, 별도 저장소 [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)는 보관 처리되어 있고 설명에서 구버전이며 Xberg로 대체되었다고 밝힙니다
+- 개발사: [사업자 정보 페이지](https://xberg.io/imprint)(2026년 12월 23일에 읽은)는 Xberg가 Kreuzberg, Inc.의 제품이라고 밝히고, 독일 베를린 주소와 책임자 한 명을 적었으며 등록 번호는 적지 않았습니다
+- 개발사 벤치마크: [오픈소스 페이지](https://xberg.io/open-source#benchmarks)는 2026년 10월 9일 실행 결과를 전하며, 텍스트가 내장된 PDF 8건과 스캔 문서 4건에서 텍스트 PDF 기준 Xberg는 중앙값 22ms, 텍스트 충실도 0.987, Docling은 14.5초, 0.951이라고 적었습니다. 개발사가 보고한 수치이며 PromptQuorum은 재현하지 않았고, 개발사는 일부 엔진에는 기록된 결과가 없다고 덧붙였습니다
+- README와 개발사의 [벤치마크](https://xberg.io/open-source#benchmarks)는 Xberg를 가장 빠르고 정밀한 오픈소스 PDF-Markdown 엔진이라고 소개합니다. 이는 공급사의 주장이며 PromptQuorum의 측정이 아닙니다. 형식 수도 서로 다릅니다. README와 문서는 116가지, 홈페이지와 가격·오픈소스 페이지는 112가지, GitHub 설명은 「100+」입니다.
+- **추출** — PDF, Office 파일(README는 한글 .hwp와 .hwpx를 포함해 나열합니다), 이미지, HTML, 이메일, 전자책, 학술 논문, 구조화 데이터를 읽으며 MIME 감지와 큰 입력에 대한 제한을 갖춥니다
+- **코드 인텔리전스** — README에 따르면 426개 프로그래밍 언어에서 함수, 클래스, 임포트, 심볼을 추출하며 RAG용으로 구문을 고려해 분할합니다
+- **연동** — 오픈소스 페이지는 LangChain, CrewAI, txtAI, SurrealDB, Open WebUI를 나열합니다. Open WebUI 문서에는 Open WebUI 팀이 지원하지 않는 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)이 있으며, Xberg를 외부 추출 엔진으로 설정합니다
+- **README와 문서에 따르면 추출, OCR, 레이아웃, ONNX 임베딩은 사용자의 CPU에서 실행되며, 네트워크는 호스팅 제공자를 고르거나 URL을 가져오거나 모델 가중치를 내려받을 때만 관여합니다.** 문서는 이 엔진을 GPU가 필요 없는 CPU 우선으로 설명합니다.
+- 개발사 설명: 브라우저에서 WebAssembly로 실행
+- 플랫폼: 사전 빌드 바이너리는 Linux(x86_64, aarch64), Windows, Apple Silicon을 지원하며, [설치 가이드](https://docs.xberg.io/getting-started/installation/)는 Intel Mac을 지원하지 않는다고 밝힙니다
+- 외부 제공자: 오픈소스 페이지에 따르면 사용자가 설정한 외부 모델 또는 OCR 제공자에 내용이 전달될 수 있으며, 라이브러리를 로컬에서 쓸 때는 Xberg 계정이나 API 키가 필요 없습니다
+- 문서에 따르면 일부 기능은 처음 사용할 때 Hugging Face에서 모델 가중치를 내려받으며(예: PaddleOCR, 음성 변환), allow_network를 false로 두고 캐시를 미리 채우면 오프라인 사용을 위해 자동 다운로드가 꺼집니다. 문서의 [데모 페이지](https://docs.xberg.io/demo.html)는 파일이 브라우저에서 WebAssembly로 처리되며 기기 밖으로 나가지 않는다고 설명하지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다. 문서는 선택형 OpenTe
+- `brew trust xberg-io/tap`
+- 설치 가이드에는 Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly, C 패키지와 Scoop, 설치 스크립트도 나옵니다. [v1.5.5 릴리스](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)에는 Linux, Apple Silicon, Windows용 CLI 압축 파일과 언어 바인딩 산출물이 있으며 데스크톱 설치 프로그램은 없습니다.
+- **라이브러리는 MIT 라이선스로 무료이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다. 개발사는 유료 자체 호스팅 플랜도 판매합니다.** 법률 자문이 아닙니다. [LICENSE 파일](https://github.com/xberg-io/xberg/blob/main/LICENSE)을 직접 읽어 보십시오. 아래 플랜과 가격은 [가격 페이지](https://xberg.io/pricing), [오픈소스 페이지](https://xberg.io/open-source), [개인정보 처리방침](https://xberg.io/priv
+- Core: 무료, MIT 라이선스, 자체 호스팅
+- Early Stage: 월 99달러(연간 결제), 자격이 되는 자기 자금 조달 및 프리시드 단계 기업용
+- Pro: 월 890달러(연간 결제). 모든 Pro 라이선스는 30일 무료 평가로 시작합니다
+- Enterprise: 가격은 문의, SAML/SCIM과 데이터 룸을 갖춘 분산 배포로 설명됩니다
+- 범위와 디자인 파트너: 구독은 Xberg 라이선스만 포함하며 인프라와 모델 제공자 비용은 별도입니다. 페이지는 선발된 디자인 파트너 그룹에 지원하도록 안내하기도 합니다
+- 웹사이트 개인정보: 처리방침(최종 갱신 2026년 5월 21일)은 Kreuzberg, Inc.를 관리자로 밝히고 GDPR과 독일 법을 언급하며 분석은 동의 후에만 실행된다고 설명합니다. 적용 대상은 웹사이트와 호스팅 서비스이며, 오픈소스 라이브러리가 개발사로 데이터를 보내는지는 언급하지 않습니다
+- 가격은 개발사가 미국 달러로 표시한 정가이며 환산하지 않았고, 세금과 이후 변경은 반영하지 않았습니다. 개발사 문서에 따르면 데모 페이지의 업로드 한도는 10MB입니다.
+- 한글 .hwp 또는 .hwpx 파일을 다룬다: README는 지원한다고 나열하지만 PromptQuorum은 테스트하지 않았으므로 먼저 자신의 파일로 시험해 보십시오
+- 공개된 Enterprise 가격이 필요하다: 가격 페이지는 Enterprise를 문의 가격으로 표시한다
+- PDF만 변환한다: [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)가 더 좁은 로컬 선택지를 다룬다
+- **디렉터리에는 다른 문서 파서도 여럿 있으며, Xberg는 아래 처음 다섯 도구와 가장 많이 겹칩니다. Firecrawl, Cognee, txtai는 그 앞이나 뒤에서 동작하는 도구입니다.** 로컬 PDF 파서를 나란히 비교한 글은 [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)를 보십시오.
+- [Docling](/ko/power-local-llm/docling-review)
+- IBM Research에서 시작된 문서 파서, 구조화 출력
+- [Unstructured](/ko/power-local-llm/unstructured-review)
+- 파일을 JSON 요소로 나누는 문서 ETL 라이브러리
+- [Marker](/ko/power-local-llm/marker-review)
+- 레이아웃과 표를 유지하는 PDF-Markdown 변환기
+- [MinerU](/ko/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ko/power-local-llm/opendataloader-pdf-review)
+- 아니요. 2026년 12월 23일에 읽은 설치 가이드는 Intel Mac을 지원하지 않는다고 밝히며, 지원 대상은 Apple Silicon(arm64)입니다.
+- 민감한 자료는 로컬 설치로 처리하십시오. 개발사 문서는 데모 페이지가 파일을 브라우저에서 WebAssembly로 처리하며 파일이 기기 밖으로 나가지 않는다고 밝히지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다.
+- 오픈소스 라이브러리는 MIT 라이선스이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다(법률 자문이 아니므로 LICENSE 파일을 확인하십시오). 개발사는 자체 호스팅 플랜도 판매합니다. 2026년 12월 23일에 읽은 가격 페이지에 따르면 Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다.
+- Xberg와 Kreuzberg는 같은 것인가요?
+- README에 따르면 Xberg는 Kreuzberg의 다음 반복으로, 새 v1 계열로 다시 만들고 이름을 바꾼 것입니다. 예전 kreuzberg-dev/kreuzberg 주소는 xberg-io/xberg로 리디렉션되고, kreuzberg-lts 저장소는 보관 처리되었습니다.
+- Xberg는 OCR을 지원하나요? 한국어도 되나요?
+- 예. 문서는 Tesseract, PaddleOCR 등 OCR 백엔드를 나열합니다. CLI 가이드는 Tesseract 언어를 ISO 639-3 코드(예: jpn)로, PaddleOCR 언어를 이름(한국어는 korean)으로 지정한다고 설명합니다. Docker 가이드에 따르면 모든 이미지에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어(간체와 번체), 일본어, 아랍어, 러시아어, 힌디어용 Tesseract 데이터가 들어 있고, 한국어(kor)용 Tesseract 데이터는 -best 이미지에만 추가되며 jpn_v
+- Xberg는 한국의 HWP 파일을 읽을 수 있나요?
+- README는 한글 .hwp와 .hwpx를 지원하는 Office 문서 형식으로 나열하며, PromptQuorum은 이를 테스트하지 않았습니다. 2026년 12월 3일자 [braindetox.kr 글](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)은 OpenDocKit 메인테이너들이 만든 벤치마크에서 이전 이름인 Kreuzberg가 .hwp 시험 파일 44건과 .hwpx 시험 파일 49건 어느 것에도 텍스트를 돌려주지 않았다고 전합니다. 의존하기
+- Xberg를 Open WebUI와 함께 쓸 수 있나요?
+- Open WebUI 문서에 있는, Open WebUI 팀이 지원하지 않는다고 표시된 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)은 Xberg를 외부 추출 엔진으로 설정하며 Xberg 1.5.5로 테스트했다고 밝힙니다. 또한 Xberg 1.5.0 이상은 API 토큰 없이 0.0.0.0에서 수신하기를 거부한다고 설명합니다. PromptQuorum은 이 구성을 실행하지 않았습니다.
+- 제품 개요가 있는 공식 사이트, 2026년 12월 23일에 읽음.
+- Core, Early Stage, Pro, Enterprise 플랜, 2026년 12월 23일에 읽음.
+- https://xberg.io/open-source
+- 개발사 벤치마크, 연동, 라이선스 안내, 2026년 12월 23일에 읽음.
+- Kreuzberg, Inc.와 베를린 주소를 밝힘, 2026년 12월 23일에 읽음.
+- 웹사이트 데이터 수집과 관리자 명시, 최종 갱신 2026년 5월 21일, 2026년 12월 23일에 읽음.
+- 개요, CLI와 언어 레퍼런스, 2026년 12월 23일에 읽음.
+- 설치 명령, 시스템 요구 사항, 플랫폼 지원, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/cli/usage/
+- OCR 언어 코드, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/docker/
+- 이미지 구성과 OCR 언어 데이터, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/api-server/
+- 서버 바인딩과 API 토큰 요건, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/demo.html
+- 브라우저 내 처리와 업로드 한도 안내, 2026년 12월 23일에 읽음.
+- 소스 저장소와 README, MIT 라이선스, 2026년 12월 23일 GitHub API로 읽음.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 최신 릴리스, 2026년 11월 30일 공개, 2026년 12월 23일에 읽음.
+- 예전 Kreuzberg 계열의 보관된 저장소, 2026년 12월 23일에 읽음.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg용 Open WebUI 커뮤니티 튜토리얼
+- 제3자 설정 튜토리얼, Open WebUI 팀 지원 대상 아님, 2026년 12월 23일에 읽음.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- HWP 파일을 포함한 OpenDocKit 벤치마크를 다룬 2026년 12월 3일자 한국어 글, 2026년 12월 23일에 읽음.
+- [Docling 리뷰](/ko/power-local-llm/docling-review) — 문서를 Markdown으로 바꾸는 비슷한 작업을 하는 오픈소스 파서.
+- [Unstructured 리뷰](/ko/power-local-llm/unstructured-review) — 파일을 구조화된 요소로 나누는 문서 ETL 라이브러리.
+- [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared) — 로컬 PDF 파서를 나란히 비교한 글.
+
+## 2026-12-23 (vs origin/main)
+- **Xberg is an MIT-licensed Rust engine that, per its README, extracts text, tables and metadata from 116 file formats, web pages, audio and code.** It is a developer library (15 language bindings, CLI, REST server, MCP server), not a desktop app.
+-  GitHub stars, last upstream update on 23 December 2026
+- Current release: v1.5.5, published 30 November 2026, so no stale-project warning applies
+- The library is free under the MIT licence; the maker\'s [pricing page](https://xberg.io/pricing), read on 23 December 2026, also lists paid self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on request
+-  stars, created in January 2025, read via the GitHub API on 23 December 2026
+- Lineage: the README states that Xberg "is the next iteration of Kreuzberg" and the same engine "rebuilt and rebranded under a fresh v1 line"; the old kreuzberg-dev/kreuzberg address now redirects here, and the separate [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) repository is arc
+- Maker: the [imprint](https://xberg.io/imprint), read on 23 December 2026, says Xberg is a product of Kreuzberg, Inc., gives a Berlin, Germany address and names one person as responsible; it lists no registration number
+- Maker benchmark: the [open-source page](https://xberg.io/open-source#benchmarks) reports a run of 9 October 2026 on 8 PDFs with embedded text and 4 scanned documents; on the text PDFs it lists Xberg at a 22 ms median and 0.987 text fidelity, against 14.5 s and 0.951 for Docling. These are developer-
+- The README and the maker\'s [benchmarks](https://xberg.io/open-source#benchmarks) call Xberg the fastest and most precise open-source PDF-to-Markdown engine. Those are vendor claims, not PromptQuorum measurements. The format counts disagree: the README and documentation say 116, the homepage, pricin
+- **Extract** — read PDFs, Office files (the README lists Hangul .hwp and .hwpx among them), images, HTML, e-mail, e-books, scientific papers and structured data, with MIME detection and limits for large inputs
+- **Code intelligence** — functions, classes, imports and symbols from 426 programming languages, per the README, with syntax-aware chunking for RAG
+- **Integrate** — the open-source page lists LangChain, CrewAI, txtAI, SurrealDB and Open WebUI; the Open WebUI documentation hosts a [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), not supported by the Open WebUI team, that sets Xberg up as an external extraction engine
+- **Per the README and docs, extraction, OCR, layout and ONNX embeddings run on your own CPU; the network is involved only where you choose a hosted provider, fetch a URL or download model weights.** The docs describe the engine as CPU-first with no GPU required.
+- Maker says: in your browser via WebAssembly
+- Platforms: prebuilt binaries cover Linux (x86_64, aarch64), Windows and Apple Silicon; the [installation guide](https://docs.xberg.io/getting-started/installation/) says Intel Macs are not supported
+- Remote providers: the open-source page says content can reach a remote model or OCR provider you configure, and that local library use needs no Xberg account or API key
+- Per the docs, some features download model weights from Hugging Face on first use (for example PaddleOCR and transcription), and setting allow_network to false with a pre-filled cache disables automatic downloads for air-gapped use. The docs\' [demo page](https://docs.xberg.io/demo.html) says files 
+- `brew trust xberg-io/tap`
+- The install guide also lists Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly and C packages, plus Scoop and an install script. The [v1.5.5 release](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) carries CLI archives for Linux, Apple Silicon and Windows plus langu
+- **The library is free under the MIT licence, which allows commercial use if you keep the copyright and permission notices; the maker also sells paid self-hosted plans.** This is not legal advice: read the [LICENSE file](https://github.com/xberg-io/xberg/blob/main/LICENSE) yourself. Plans and prices 
+- Core: free, MIT-licensed and self-hosted
+- Early Stage: $99 a month billed annually, for eligible bootstrapped and pre-seed companies
+- Pro: $890 a month billed annually; every Pro licence starts with a free 30-day evaluation
+- Enterprise: custom pricing, described as a distributed deployment with SAML/SCIM and data rooms
+- Scope and design partners: a subscription covers Xberg licensing only, with infrastructure and model providers paid separately; the page also invites applications to a curated cohort of design partners
+- Website privacy: the policy, last updated 21 May 2026, names Kreuzberg, Inc. as controller, cites the GDPR and German law, and says analytics run only after consent; it covers the website and hosted services and makes no statement about the open-source library sending data to the maker
+- Prices are the maker\'s list prices in US dollars, not converted; taxes and later changes are not covered. The maker\'s docs say the demo page caps uploads at 10 MB.
+- Work with Korean Hangul .hwp or .hwpx files: the README lists them as supported, but PromptQuorum did not test them, so try your own files first
+- Need published Enterprise pricing: the pricing page lists Enterprise as custom
+- Only convert PDFs: [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) covers narrower local options
+- **The directory lists several other document parsers, and Xberg overlaps most with the first five tools below; Firecrawl, Cognee and txtai work upstream or downstream of it.** For a side-by-side of local PDF parsers, see [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/power-local-llm/docling-review)
+- Document parser with IBM Research origins and structured output
+- [Unstructured](/power-local-llm/unstructured-review)
+- Document ETL library that splits files into JSON elements
+- [Marker](/power-local-llm/marker-review)
+- PDF-to-Markdown converter that keeps layout and tables
+- [MinerU](/power-local-llm/mineru-review)
+- Parser with cross-page table merging and OCR
+- [OpenDataLoader PDF](/power-local-llm/opendataloader-pdf-review)
+- PDF parser with bounding boxes for RAG pipelines
+- No. The installation guide, read on 23 December 2026, says Intel Macs are not supported; it covers Apple Silicon (arm64).
+- Use a local install for anything sensitive. The maker\'s docs say the demo page processes files in your browser via WebAssembly and that your file never leaves your device; PromptQuorum did not test this or examine network traffic.
+- The open-source library is MIT-licensed, which allows commercial use if you keep the copyright and permission notices (not legal advice; check the LICENSE file). The maker also sells self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on reque
+- Is Xberg the same as Kreuzberg?
+- Per the README, Xberg is the next iteration of Kreuzberg, rebuilt and rebranded under a fresh v1 line. The old kreuzberg-dev/kreuzberg address redirects to xberg-io/xberg, and the kreuzberg-lts repository is archived.
+- Does Xberg do OCR, and for which languages?
+- Yes. The docs list Tesseract, PaddleOCR and other OCR backends. The CLI guide names Tesseract languages by ISO 639-3 code (for example jpn) and PaddleOCR languages by name (for example korean). The Docker guide says the images include Tesseract data for English, Spanish, French, German, Italian, Por
+- Does Xberg read Korean HWP files?
+- The README lists Hangul .hwp and .hwpx among supported Office document formats, and PromptQuorum did not test them. A [post on braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) dated 3 December 2026 describes a benchmark by the OpenDocKit maintainers in which
+- Can I use Xberg with Open WebUI?
+- A [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in the Open WebUI documentation, noted as not supported by the Open WebUI team, sets Xberg up as an external extraction engine and says it was tested with Xberg 1.5.5. It also says Xberg 1.5.0 or later refuses to listen 
+- Official site with product overview; read on 23 December 2026.
+- Core, Early Stage, Pro and Enterprise plans; read on 23 December 2026.
+- https://xberg.io/open-source
+- Maker benchmarks, integrations and licence notes; read on 23 December 2026.
+- Names Kreuzberg, Inc. and a Berlin address; read on 23 December 2026.
+- Website data collection and controller statement, last updated 21 May 2026; read on 23 December 2026.
+- Overview, CLI and language references; read on 23 December 2026.
+- Install commands, system requirements and platform support; read on 23 December 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR language codes; read on 23 December 2026.
+- https://docs.xberg.io/guides/docker/
+- Image contents and OCR language data; read on 23 December 2026.
+- https://docs.xberg.io/guides/api-server/
+- Server binding and API token requirement; read on 23 December 2026.
+- https://docs.xberg.io/demo.html
+- Demo notes on browser processing and upload limit; read on 23 December 2026.
+- Source repository and README; MIT licence; read via the GitHub API on 23 December 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Latest release, published 30 November 2026; read on 23 December 2026.
+- Archived repository for the former Kreuzberg line; read on 23 December 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open WebUI community tutorial for Xberg
+- Third-party setup tutorial, not supported by the Open WebUI team; read on 23 December 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr converter benchmark post
+- Korean-language post of 3 December 2026 on an OpenDocKit benchmark including HWP files; read on 23 December 2026.
+- [Docling Review](/power-local-llm/docling-review) — an open-source parser that covers a similar document-to-Markdown job.
+- [Unstructured Review](/power-local-llm/unstructured-review) — a document ETL library that splits files into structured elements.
+- [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) — a side-by-side of local PDF parsers.
+- **Xberg ist eine MIT-lizenzierte Rust-Engine, die laut README Text, Tabellen und Metadaten aus 116 Dateiformaten, Webseiten, Audio und Code extrahiert.** Sie ist eine Entwicklerbibliothek (15 Sprachanbindungen, CLI, REST-Server, MCP-Server), keine Desktop-App.
+-  GitHub-Sterne, letztes Upstream-Update am 23. Dezember 2026
+- Aktuelle Version: v1.5.5, veröffentlicht am 30. November 2026, daher gilt keine Warnung vor einem veralteten Projekt
+- Die Bibliothek ist unter der MIT-Lizenz kostenlos; die [Preisseite](https://xberg.io/pricing) des Herstellers (gelesen am 23. Dezember 2026) nennt zusätzlich bezahlte Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US-Dollar pro Monat, jeweils jährlich abgerechnet, dazu Enterprise au
+-  Sterne, im Januar 2025 angelegt, am 23. Dezember 2026 über die GitHub-API gelesen
+- Herkunft: Das README nennt Xberg „die nächste Iteration von Kreuzberg“ und dieselbe Engine „neu aufgebaut und unter einer frischen v1-Linie umbenannt“; die alte Adresse kreuzberg-dev/kreuzberg leitet hierher weiter, und das separate Repository [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzbe
+- Hersteller: Das [Impressum](https://xberg.io/imprint) (gelesen am 23. Dezember 2026) nennt Xberg ein Produkt von Kreuzberg, Inc., gibt eine Berliner Adresse in Deutschland an und benennt eine verantwortliche Person; eine Registernummer steht dort nicht
+- Hersteller-Benchmark: Die [Open-Source-Seite](https://xberg.io/open-source#benchmarks) nennt einen Lauf vom 9. Oktober 2026 mit 8 PDFs mit eingebettetem Text und 4 gescannten Dokumenten; bei den Text-PDFs führt sie Xberg mit 22 ms Median und 0,987 Textgenauigkeit auf, Docling mit 14,5 s und 0,951. D
+- Das README und die [Benchmarks](https://xberg.io/open-source#benchmarks) des Herstellers bezeichnen Xberg als die schnellste und präziseste Open-Source-Engine für PDF-zu-Markdown. Das sind Herstellerangaben, keine Messungen von PromptQuorum. Die Formatzahlen widersprechen sich: README und Dokumentat
+- **Extrahieren** — liest PDFs, Office-Dateien (das README nennt darunter Hangul .hwp und .hwpx), Bilder, HTML, E-Mails, E-Books, wissenschaftliche Artikel und strukturierte Daten, mit MIME-Erkennung und Grenzen für große Eingaben
+- **Code-Intelligenz** — Funktionen, Klassen, Importe und Symbole aus 426 Programmiersprachen laut README, mit syntaxbewusstem Chunking für RAG
+- **Einbinden** — die Open-Source-Seite nennt LangChain, CrewAI, txtAI, SurrealDB und Open WebUI; die Open-WebUI-Dokumentation enthält ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), das vom Open-WebUI-Team nicht unterstützt wird und Xberg als externe Extraktions-Eng
+- **Laut README und Dokumentation laufen Extraktion, OCR, Layout und ONNX-Embeddings auf Ihrer eigenen CPU; das Netzwerk kommt nur ins Spiel, wenn Sie einen gehosteten Anbieter wählen, eine URL abrufen oder Modellgewichte herunterladen.** Die Dokumentation beschreibt die Engine als CPU-first, ohne GPU
+- Laut Hersteller: im Browser via WebAssembly
+- Plattformen: Vorgefertigte Binaries gibt es für Linux (x86_64, aarch64), Windows und Apple Silicon; laut [Installationsanleitung](https://docs.xberg.io/getting-started/installation/) werden Intel-Macs nicht unterstützt
+- Externe Anbieter: Laut Open-Source-Seite kann Inhalt zu einem von Ihnen konfigurierten externen Modell- oder OCR-Anbieter gelangen; die lokale Nutzung der Bibliothek braucht kein Xberg-Konto und keinen API-Schlüssel
+- Laut Dokumentation laden einige Funktionen Modellgewichte bei der ersten Nutzung von Hugging Face (zum Beispiel PaddleOCR und Transkription), und mit allow_network auf false und einem vorab gefüllten Cache werden automatische Downloads für den Offline-Betrieb abgeschaltet. Die [Demo-Seite](https://d
+- CLI (Homebrew), Schritt 1
+- `brew trust xberg-io/tap`
+- CLI (Homebrew), Schritt 2
+- Die Installationsanleitung nennt außerdem Pakete für Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly und C sowie Scoop und ein Installationsskript. Das [Release v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) enthält CLI-Archive für Linux, Apple Silicon un
+- **Die Bibliothek ist unter der MIT-Lizenz kostenlos, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten; der Hersteller verkauft zusätzlich bezahlte Self-Hosted-Pläne.** Das ist keine Rechtsberatung: Lesen Sie die [LICENSE-Datei](https://github.com/xberg-io/x
+- Core: kostenlos, MIT-lizenziert und selbst gehostet
+- Early Stage: 99 US-Dollar pro Monat bei jährlicher Abrechnung, für berechtigte Bootstrapped- und Pre-Seed-Unternehmen
+- Pro: 890 US-Dollar pro Monat bei jährlicher Abrechnung; jede Pro-Lizenz beginnt mit einer kostenlosen 30-Tage-Evaluierung
+- Enterprise: Preis auf Anfrage, beschrieben als verteilter Betrieb mit SAML/SCIM und Data Rooms
+- Umfang und Design-Partner: Ein Abonnement deckt nur die Xberg-Lizenz ab, Infrastruktur und Modellanbieter werden separat bezahlt; die Seite lädt außerdem zur Bewerbung für eine ausgewählte Gruppe von Design-Partnern ein
+- Website-Datenschutz: Die Erklärung (Stand 21. Mai 2026) nennt Kreuzberg, Inc. als Verantwortlichen, verweist auf die DSGVO und deutsches Recht und sagt, Analysen liefen nur nach Einwilligung; sie gilt für die Website und gehostete Dienste und äußert sich nicht dazu, ob die Open-Source-Bibliothek Dat
+- Die Preise sind Listenpreise des Herstellers in US-Dollar, nicht umgerechnet; Steuern und spätere Änderungen sind nicht erfasst. Laut Dokumentation begrenzt die Demo-Seite Uploads auf 10 MB.
+- Koreanische Hangul-Dateien (.hwp oder .hwpx) verarbeiten: Das README nennt sie als unterstützt, PromptQuorum hat sie aber nicht getestet, also probieren Sie zuerst Ihre eigenen Dateien aus
+- Veröffentlichte Enterprise-Preise brauchen: Die Preisseite führt Enterprise als Preis auf Anfrage
+- Nur PDFs umwandeln: [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) behandelt engere lokale Optionen
+- **Das Verzeichnis führt mehrere weitere Dokumenten-Parser, und Xberg überschneidet sich am stärksten mit den ersten fünf Tools unten; Firecrawl, Cognee und txtai arbeiten ihm vor oder nach.** Einen direkten Vergleich lokaler PDF-Parser finden Sie unter [Lokale PDF-Parser im Vergleich](/de/power-loca
+- [Docling](/de/power-local-llm/docling-review)
+- Dokumenten-Parser mit IBM-Research-Wurzeln und strukturierter Ausgabe
+- [Unstructured](/de/power-local-llm/unstructured-review)
+- Dokumenten-ETL-Bibliothek, die Dateien in JSON-Elemente zerlegt
+- [Marker](/de/power-local-llm/marker-review)
+- PDF-zu-Markdown-Konverter, der Layout und Tabellen erhält
+- [MinerU](/de/power-local-llm/mineru-review)
+- Parser mit seitenübergreifender Tabellenzusammenführung und OCR
+- [OpenDataLoader PDF](/de/power-local-llm/opendataloader-pdf-review)
+- PDF-Parser mit Bounding Boxes für RAG-Pipelines
+- Nein. Laut Installationsanleitung (gelesen am 23. Dezember 2026) werden Intel-Macs nicht unterstützt; sie deckt Apple Silicon (arm64) ab.
+- Nutzen Sie für Sensibles eine lokale Installation. Laut Dokumentation des Herstellers verarbeitet die Demo-Seite Dateien im Browser per WebAssembly, und Ihre Datei verlässt Ihr Gerät nicht; PromptQuorum hat das nicht getestet und den Netzwerkverkehr nicht untersucht.
+- Ist Xberg kostenlos nutzbar?
+- Die Open-Source-Bibliothek steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten (keine Rechtsberatung; prüfen Sie die LICENSE-Datei). Der Hersteller verkauft außerdem Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US
+- Ist Xberg dasselbe wie Kreuzberg?
+- Laut README ist Xberg die nächste Iteration von Kreuzberg, neu aufgebaut und unter einer frischen v1-Linie umbenannt. Die alte Adresse kreuzberg-dev/kreuzberg leitet auf xberg-io/xberg weiter, und das Repository kreuzberg-lts ist archiviert.
+- Kann Xberg OCR, und für welche Sprachen?
+- Ja. Die Dokumentation nennt Tesseract, PaddleOCR und weitere OCR-Backends. Die CLI-Anleitung benennt Tesseract-Sprachen mit ISO-639-3-Codes (zum Beispiel jpn) und PaddleOCR-Sprachen mit Namen (zum Beispiel korean). Laut Docker-Anleitung enthalten die Images Tesseract-Daten für Englisch, Spanisch, Fr
+- Liest Xberg koreanische HWP-Dateien?
+- Das README nennt Hangul .hwp und .hwpx unter den unterstützten Office-Formaten; PromptQuorum hat sie nicht getestet. Ein [Beitrag auf braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) vom 3. Dezember 2026 beschreibt einen Benchmark der OpenDocKit-Maintainer, 
+- Kann ich Xberg mit Open WebUI nutzen?
+- Ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in der Open-WebUI-Dokumentation, das vom Open-WebUI-Team nicht unterstützt wird, richtet Xberg als externe Extraktions-Engine ein und nennt Xberg 1.5.5 als getestete Version. Es sagt außerdem, dass Xberg ab 1.5.0 das L
+- Offizielle Website mit Produktüberblick; gelesen am 23. Dezember 2026.
+- Pläne Core, Early Stage, Pro und Enterprise; gelesen am 23. Dezember 2026.
+- https://xberg.io/open-source
+- Hersteller-Benchmarks, Integrationen und Lizenzhinweise; gelesen am 23. Dezember 2026.
+- Nennt Kreuzberg, Inc. und eine Berliner Adresse; gelesen am 23. Dezember 2026.
+- Datenerhebung auf der Website und Angabe des Verantwortlichen, Stand 21. Mai 2026; gelesen am 23. Dezember 2026.
+- Überblick, CLI- und Sprachreferenzen; gelesen am 23. Dezember 2026.
+- Installationsbefehle, Systemanforderungen und Plattformunterstützung; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR-Sprachcodes; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/docker/
+- Inhalt der Images und OCR-Sprachdaten; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/api-server/
+- Xberg-API-Server-Anleitung
+- Bindung des Servers und API-Token-Pflicht; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/demo.html
+- Hinweise zur Browserverarbeitung und zum Upload-Limit; gelesen am 23. Dezember 2026.
+- Quell-Repository und README; MIT-Lizenz; über die GitHub-API gelesen am 23. Dezember 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Neuestes Release, veröffentlicht am 30. November 2026; gelesen am 23. Dezember 2026.
+- Archiviertes Repository der früheren Kreuzberg-Linie; gelesen am 23. Dezember 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open-WebUI-Community-Tutorial zu Xberg
+- Setup-Tutorial Dritter, vom Open-WebUI-Team nicht unterstützt; gelesen am 23. Dezember 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr-Beitrag zum Konverter-Benchmark
+- Koreanischsprachiger Beitrag vom 3. Dezember 2026 zu einem OpenDocKit-Benchmark mit HWP-Dateien; gelesen am 23. Dezember 2026.
+- [Docling Review](/de/power-local-llm/docling-review) — ein Open-Source-Parser für eine ähnliche Aufgabe, Dokumente in Markdown umzuwandeln.
+- [Unstructured Review](/de/power-local-llm/unstructured-review) — eine Dokumenten-ETL-Bibliothek, die Dateien in strukturierte Elemente zerlegt.
+- [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) — ein direkter Vergleich lokaler PDF-Parser.
+- **Xberg es un motor en Rust con licencia MIT que, según su README, extrae texto, tablas y metadatos de 116 formatos de archivo, páginas web, audio y código.** Es una biblioteca para desarrolladores (15 enlaces, CLI, servidor REST, servidor MCP), no una aplicación de escritorio.
+-  estrellas en GitHub, última actualización del proyecto el 23 de diciembre de 2026
+- Versión actual: v1.5.5, publicada el 30 de noviembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado
+- La biblioteca es gratuita con licencia MIT; la [página de precios](https://xberg.io/pricing) del desarrollador (leída el 23 de diciembre de 2026) lista además planes de pago autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al mes, ambos facturados anualmente, y Enterprise bajo p
+-  estrellas, creado en enero de 2025, leído con la API de GitHub el 23 de diciembre de 2026
+- Origen: el README afirma que Xberg «es la siguiente iteración de Kreuzberg» y el mismo motor «reconstruido y renombrado bajo una nueva línea v1»; la antigua dirección kreuzberg-dev/kreuzberg redirige aquí, y el repositorio aparte [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) está a
+- Desarrollador: el [aviso legal](https://xberg.io/imprint) (leído el 23 de diciembre de 2026) indica que Xberg es un producto de Kreuzberg, Inc., da una dirección en Berlín, Alemania, y nombra a una persona responsable; no figura número de registro
+- Benchmark del desarrollador: la [página de código abierto](https://xberg.io/open-source#benchmarks) informa de una ejecución del 9 de octubre de 2026 con 8 PDF con texto incrustado y 4 documentos escaneados; en los PDF con texto indica para Xberg una mediana de 22 ms y una fidelidad de texto de 0,98
+- El README y los [benchmarks](https://xberg.io/open-source#benchmarks) del desarrollador califican a Xberg como el motor de código abierto de PDF a Markdown más rápido y preciso. Son afirmaciones del proveedor, no mediciones de PromptQuorum. Las cifras de formatos no coinciden: el README y la documen
+- **Extraer** — lee PDF, archivos de Office (el README menciona entre ellos Hangul .hwp y .hwpx), imágenes, HTML, correo electrónico, libros electrónicos, artículos científicos y datos estructurados, con detección MIME y límites para entradas grandes
+- **Inteligencia de código** — funciones, clases, importaciones y símbolos de 426 lenguajes de programación según el README, con fragmentación consciente de la sintaxis para RAG
+- **Integrar** — la página de código abierto menciona LangChain, CrewAI, txtAI, SurrealDB y Open WebUI; la documentación de Open WebUI aloja un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg), sin respaldo del equipo de Open WebUI, que configura Xberg como motor de 
+- **Según el README y la documentación, la extracción, el OCR, el diseño y los embeddings ONNX se ejecutan en tu propia CPU; la red solo interviene si eliges un proveedor alojado, descargas una URL o bajas pesos de modelos.** La documentación describe el motor como orientado a CPU, sin GPU obligatoria
+- Según el desarrollador: en tu navegador con WebAssembly
+- Plataformas: los binarios precompilados cubren Linux (x86_64, aarch64), Windows y Apple Silicon; según la [guía de instalación](https://docs.xberg.io/getting-started/installation/), los Mac con Intel no son compatibles
+- Proveedores remotos: según la página de código abierto, el contenido puede llegar a un proveedor remoto de modelos u OCR que tú configures, y el uso local de la biblioteca no requiere cuenta de Xberg ni clave de API
+- Según la documentación, algunas funciones descargan pesos de modelos de Hugging Face en el primer uso (por ejemplo PaddleOCR y la transcripción), y con allow_network en false y una caché rellenada de antemano se desactivan las descargas automáticas para uso sin conexión. La [página de demo](https://
+- `brew trust xberg-io/tap`
+- La guía de instalación también lista paquetes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly y C, además de Scoop y un script de instalación. La [versión v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) incluye archivos de la CLI para Linux, Apple Sil
+- **La biblioteca es gratuita con licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso; el desarrollador también vende planes de pago autoalojados.** Esto no es asesoramiento jurídico: lee tú mismo el [archivo LICENSE](https://github.com/xberg-io/xberg/blob/main
+- Core: gratuito, con licencia MIT y autoalojado
+- Early Stage: 99 dólares al mes facturados anualmente, para empresas elegibles sin financiación externa o en fase pre-seed
+- Pro: 890 dólares al mes facturados anualmente; cada licencia Pro empieza con una evaluación gratuita de 30 días
+- Enterprise: precio a medida, descrito como despliegue distribuido con SAML/SCIM y salas de datos
+- Alcance y socios de diseño: la suscripción cubre solo la licencia de Xberg; la infraestructura y los proveedores de modelos se pagan aparte; la página también invita a solicitar entrar en un grupo selecto de socios de diseño
+- Privacidad del sitio web: la política (última actualización: 21 de mayo de 2026) nombra a Kreuzberg, Inc. como responsable, cita el RGPD y la ley alemana, y dice que el análisis solo se ejecuta con consentimiento; cubre el sitio web y los servicios alojados y no dice nada sobre si la biblioteca de c
+- Los precios son precios de lista del desarrollador en dólares estadounidenses, sin convertir; no incluyen impuestos ni cambios posteriores. Según la documentación del desarrollador, la página de demo limita las subidas a 10 MB.
+- Trabajas con archivos coreanos Hangul .hwp o .hwpx: el README los indica como compatibles, pero PromptQuorum no los probó, así que prueba primero tus propios archivos
+- Necesitas precios de Enterprise publicados: la página de precios lo lista como precio a medida
+- Solo conviertes PDF: [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) cubre opciones locales más específicas
+- **El directorio lista varios otros analizadores de documentos, y Xberg se solapa sobre todo con las cinco primeras herramientas de abajo; Firecrawl, Cognee y txtai trabajan antes o después de él.** Para una comparación lado a lado de analizadores de PDF locales, consulta [Analizadores de PDF locales
+- [Docling](/es/power-local-llm/docling-review)
+- Analizador con origen en IBM Research y salida estructurada
+- [Unstructured](/es/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide archivos en elementos JSON
+- [Marker](/es/power-local-llm/marker-review)
+- Conversor de PDF a Markdown que conserva diseño y tablas
+- [MinerU](/es/power-local-llm/mineru-review)
+- Analizador con unión de tablas entre páginas y OCR
+- [OpenDataLoader PDF](/es/power-local-llm/opendataloader-pdf-review)
+- Analizador de PDF con cuadros delimitadores para RAG
+- No. La guía de instalación, leída el 23 de diciembre de 2026, dice que los Mac con Intel no son compatibles; cubre Apple Silicon (arm64).
+- Usa una instalación local para lo sensible. La documentación del desarrollador dice que la página de demo procesa los archivos en tu navegador con WebAssembly y que tu archivo no sale de tu dispositivo; PromptQuorum no lo probó ni examinó el tráfico de red.
+- ¿Se puede usar Xberg gratis?
+- La biblioteca de código abierto tiene licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso (no es asesoramiento jurídico; revisa el archivo LICENSE). El desarrollador también vende planes autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al
+- ¿Xberg es lo mismo que Kreuzberg?
+- Según el README, Xberg es la siguiente iteración de Kreuzberg, reconstruida y renombrada bajo una nueva línea v1. La antigua dirección kreuzberg-dev/kreuzberg redirige a xberg-io/xberg, y el repositorio kreuzberg-lts está archivado.
+- ¿Xberg hace OCR y para qué idiomas?
+- Sí. La documentación lista Tesseract, PaddleOCR y otros motores de OCR. La guía de la CLI nombra los idiomas de Tesseract con códigos ISO 639-3 (por ejemplo jpn) y los de PaddleOCR por nombre (por ejemplo korean). Según la guía de Docker, las imágenes incluyen datos de Tesseract para inglés, español
+- ¿Xberg lee archivos HWP coreanos?
+- El README incluye Hangul .hwp y .hwpx entre los formatos de Office compatibles, y PromptQuorum no los probó. Una [publicación de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) del 3 de diciembre de 2026 describe un benchmark de los mantenedores de OpenDocK
+- ¿Puedo usar Xberg con Open WebUI?
+- Un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg) en la documentación de Open WebUI, indicado como sin respaldo del equipo de Open WebUI, configura Xberg como motor de extracción externo y dice que se probó con Xberg 1.5.5. También dice que Xberg 1.5.0 o posterio
+- Sitio oficial con la descripción del producto; leído el 23 de diciembre de 2026.
+- Planes Core, Early Stage, Pro y Enterprise; leído el 23 de diciembre de 2026.
+- https://xberg.io/open-source
+- Página de código abierto de Xberg
+- Benchmarks del desarrollador, integraciones y notas de licencia; leído el 23 de diciembre de 2026.
+- Nombra a Kreuzberg, Inc. y una dirección en Berlín; leído el 23 de diciembre de 2026.
+- Recogida de datos del sitio web y responsable del tratamiento, última actualización: 21 de mayo de 2026; leído el 23 de diciembre de 2026.
+- Resumen y referencias de la CLI y de los lenguajes; leído el 23 de diciembre de 2026.
+- Comandos de instalación, requisitos del sistema y compatibilidad de plataformas; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guía de uso de la CLI de Xberg
+- Códigos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenido de las imágenes y datos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guía del servidor de API de Xberg
+- Enlace del servidor y requisito de token de API; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/demo.html
+- Notas sobre el procesamiento en el navegador y el límite de subida; leído el 23 de diciembre de 2026.
+- Repositorio de código y README; licencia MIT; leído con la API de GitHub el 23 de diciembre de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Última versión, publicada el 30 de noviembre de 2026; leído el 23 de diciembre de 2026.
+- Repositorio archivado de la antigua línea Kreuzberg; leído el 23 de diciembre de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial de la comunidad de Open WebUI para Xberg
+- Tutorial de configuración de terceros, sin respaldo del equipo de Open WebUI; leído el 23 de diciembre de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicación de braindetox.kr sobre el benchmark de conversores
+- Publicación en coreano del 3 de diciembre de 2026 sobre un benchmark de OpenDocKit con archivos HWP; leído el 23 de diciembre de 2026.
+- [Reseña de Docling](/es/power-local-llm/docling-review) — un analizador de código abierto para una tarea parecida de documento a Markdown.
+- [Reseña de Unstructured](/es/power-local-llm/unstructured-review) — una biblioteca ETL que divide archivos en elementos estructurados.
+- [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) — una comparación lado a lado de analizadores de PDF locales.
+- Avis sur Xberg : intelligence documentaire open source pour pipelines LLM et RAG
+- Avis sur Xberg : extraction de documents open source
+- Xberg ([xberg.io](https://xberg.io), documentation sur [docs.xberg.io](https://docs.xberg.io), code source sur [github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)) est un moteur d\'intelligence documentaire qui convertit fichiers, pages web, audio et code en Markdown et en d\'autres sorti
+- **Xberg est un moteur Rust sous licence MIT qui, selon son README, extrait texte, tableaux et métadonnées de 116 formats de fichiers, de pages web, d\'audio et de code.** C\'est une bibliothèque pour développeurs (15 liaisons, CLI, serveur REST, serveur MCP), pas une application de bureau.
+-  étoiles GitHub, dernière mise à jour du projet le 23 décembre 2026
+- Version actuelle : v1.5.5, publiée le 30 novembre 2026, donc aucun avertissement de projet abandonné ne s\'applique
+- La bibliothèque est gratuite sous licence MIT ; la [page tarifs](https://xberg.io/pricing) de l\'éditeur (lue le 23 décembre 2026) liste aussi des formules payantes auto-hébergées : Early Stage à 99 $ US par mois et Pro à 890 $ US par mois, toutes deux facturées annuellement, plus Enterprise sur dem
+-  étoiles, créé en janvier 2025, lu via l\'API GitHub le 23 décembre 2026
+- Origine : le README indique que Xberg « est la prochaine itération de Kreuzberg » et le même moteur « reconstruit et rebaptisé sous une nouvelle ligne v1 » ; l\'ancienne adresse kreuzberg-dev/kreuzberg redirige ici, et le dépôt distinct [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)
+- Éditeur : les [mentions légales](https://xberg.io/imprint) (lues le 23 décembre 2026) indiquent que Xberg est un produit de Kreuzberg, Inc., donnent une adresse à Berlin, en Allemagne, et nomment une personne responsable ; aucun numéro d\'immatriculation n\'y figure
+- Benchmark de l\'éditeur : la [page open source](https://xberg.io/open-source#benchmarks) rapporte une exécution du 9 octobre 2026 sur 8 PDF à texte intégré et 4 documents numérisés ; sur les PDF à texte, elle indique pour Xberg une médiane de 22 ms et une fidélité du texte de 0,987, contre 14,5 s et
+- Le README et les [benchmarks](https://xberg.io/open-source#benchmarks) de l\'éditeur présentent Xberg comme le moteur open source de PDF vers Markdown le plus rapide et le plus précis. Ce sont des affirmations de l\'éditeur, pas des mesures de PromptQuorum. Les nombres de formats divergent : le READ
+- **Extraire** — lit les PDF, fichiers Office (le README cite parmi eux Hangul .hwp et .hwpx), images, HTML, e-mails, livres numériques, articles scientifiques et données structurées, avec détection MIME et limites pour les gros fichiers
+- **Intelligence du code** — fonctions, classes, imports et symboles de 426 langages de programmation selon le README, avec un découpage tenant compte de la syntaxe pour le RAG
+- **Intégrer** — la page open source cite LangChain, CrewAI, txtAI, SurrealDB et Open WebUI ; la documentation d\'Open WebUI héberge un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg), non pris en charge par l\'équipe Open WebUI, qui configure Xberg comme moteur d\'ex
+- **Selon le README et la documentation, l\'extraction, l\'OCR, la mise en page et les embeddings ONNX s\'exécutent sur votre propre CPU ; le réseau n\'intervient que si vous choisissez un fournisseur hébergé, récupérez une URL ou téléchargez des poids de modèles.** La documentation décrit le moteur c
+- Selon l\'éditeur : dans votre navigateur via WebAssembly
+- Plateformes : les binaires précompilés couvrent Linux (x86_64, aarch64), Windows et Apple Silicon ; selon le [guide d\'installation](https://docs.xberg.io/getting-started/installation/), les Mac Intel ne sont pas pris en charge
+- Fournisseurs distants : selon la page open source, le contenu peut atteindre un fournisseur distant de modèles ou d\'OCR que vous configurez, et l\'usage local de la bibliothèque ne demande ni compte Xberg ni clé d\'API
+- Selon la documentation, certaines fonctions téléchargent des poids de modèles depuis Hugging Face à la première utilisation (par exemple PaddleOCR et la transcription), et avec allow_network sur false et un cache rempli à l\'avance, les téléchargements automatiques sont désactivés pour un usage hors
+- `brew trust xberg-io/tap`
+- Le guide d\'installation liste aussi des paquets pour Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly et C, ainsi que Scoop et un script d\'installation. La [version v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) fournit des archives de la CLI pour Linux,
+- **La bibliothèque est gratuite sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission ; l\'éditeur vend aussi des formules payantes auto-hébergées.** Ceci n\'est pas un conseil juridique : lisez vous-même le [fichier LICENSE](https://github.co
+- Core : gratuit, sous licence MIT et auto-hébergé
+- Early Stage : 99 $ US par mois facturés annuellement, pour les entreprises éligibles autofinancées ou en pré-amorçage
+- Pro : 890 $ US par mois facturés annuellement ; chaque licence Pro commence par une évaluation gratuite de 30 jours
+- Enterprise : tarif sur mesure, décrit comme un déploiement distribué avec SAML/SCIM et salles de données
+- Périmètre et partenaires de conception : l\'abonnement ne couvre que la licence Xberg, l\'infrastructure et les fournisseurs de modèles se paient à part ; la page invite aussi à candidater à un groupe sélectionné de partenaires de conception
+- Confidentialité du site : la politique (dernière mise à jour : 21 mai 2026) désigne Kreuzberg, Inc. comme responsable du traitement, cite le RGPD et le droit allemand, et dit que l\'analyse n\'a lieu qu\'après consentement ; elle couvre le site et les services hébergés et ne dit rien d\'un envoi de 
+- Les prix sont les prix catalogue de l\'éditeur en dollars américains, non convertis ; taxes et changements ultérieurs non couverts. Selon la documentation de l\'éditeur, la page de démo plafonne les envois à 10 Mo.
+- Travaillez avec des fichiers coréens Hangul .hwp ou .hwpx : le README les indique comme pris en charge, mais PromptQuorum ne les a pas testés, essayez donc d\'abord vos propres fichiers
+- Avez besoin de tarifs Enterprise publiés : la page tarifs indique un tarif sur mesure
+- Ne convertissez que des PDF : [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) couvre des options locales plus ciblées
+- **L\'annuaire liste plusieurs autres analyseurs de documents, et Xberg recoupe surtout les cinq premiers outils ci-dessous ; Firecrawl, Cognee et txtai travaillent en amont ou en aval.** Pour une comparaison directe d\'analyseurs de PDF locaux, voir [Analyseurs de PDF locaux comparés](/fr/power-loca
+- [Docling](/fr/power-local-llm/docling-review)
+- Analyseur issu d\'IBM Research, sortie structurée
+- [Unstructured](/fr/power-local-llm/unstructured-review)
+- Bibliothèque ETL qui découpe les fichiers en éléments JSON
+- [Marker](/fr/power-local-llm/marker-review)
+- Convertisseur PDF vers Markdown qui garde mise en page et tableaux
+- [MinerU](/fr/power-local-llm/mineru-review)
+- Analyseur avec fusion de tableaux entre pages et OCR
+- [OpenDataLoader PDF](/fr/power-local-llm/opendataloader-pdf-review)
+- Analyseur de PDF avec cadres englobants pour le RAG
+- Le README mentionne un serveur MCP à côté de la CLI et de l\'API REST. Cet avis ne l\'a pas exécuté ; consultez donc la documentation pour la commande de démarrage exacte.
+- Non. Le guide d\'installation, lu le 23 décembre 2026, indique que les Mac Intel ne sont pas pris en charge ; il couvre Apple Silicon (arm64).
+- Utilisez une installation locale pour tout ce qui est sensible. La documentation de l\'éditeur dit que la page de démo traite les fichiers dans votre navigateur via WebAssembly et que votre fichier ne quitte pas votre appareil ; PromptQuorum ne l\'a pas testé et n\'a pas examiné le trafic réseau.
+- La bibliothèque open source est sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission (ce n\'est pas un conseil juridique ; lisez le fichier LICENSE). L\'éditeur vend aussi des formules auto-hébergées : Early Stage à 99 $ US par mois et Pro à
+- Xberg est-il la même chose que Kreuzberg ?
+- Selon le README, Xberg est la prochaine itération de Kreuzberg, reconstruite et rebaptisée sous une nouvelle ligne v1. L\'ancienne adresse kreuzberg-dev/kreuzberg redirige vers xberg-io/xberg, et le dépôt kreuzberg-lts est archivé.
+- Xberg fait-il de l\'OCR, et pour quelles langues ?
+- Oui. La documentation cite Tesseract, PaddleOCR et d\'autres moteurs d\'OCR. Le guide de la CLI nomme les langues Tesseract par code ISO 639-3 (par exemple jpn) et celles de PaddleOCR par nom (par exemple korean). Selon le guide Docker, les images contiennent des données Tesseract pour l\'anglais, l
+- Xberg lit-il les fichiers HWP coréens ?
+- Le README cite Hangul .hwp et .hwpx parmi les formats Office pris en charge, et PromptQuorum ne les a pas testés. Un [article de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) daté du 3 décembre 2026 décrit un benchmark des mainteneurs d\'OpenDocKit dans l
+- Puis-je utiliser Xberg avec Open WebUI ?
+- Un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg) de la documentation d\'Open WebUI, signalé comme non pris en charge par l\'équipe Open WebUI, configure Xberg comme moteur d\'extraction externe et indique l\'avoir testé avec Xberg 1.5.5. Il dit aussi que Xberg 1.5
+- Non. Cet avis s\'appuie sur le site officiel, la documentation, la politique de confidentialité, le dépôt GitHub et les données de version, pas sur des benchmarks réalisés en conditions réelles.
+- Site officiel avec présentation du produit ; lu le 23 décembre 2026.
+- Formules Core, Early Stage, Pro et Enterprise ; lu le 23 décembre 2026.
+- https://xberg.io/open-source
+- Page open source de Xberg
+- Benchmarks de l\'éditeur, intégrations et notes de licence ; lu le 23 décembre 2026.
+- Mentions légales de Xberg
+- Nomme Kreuzberg, Inc. et une adresse à Berlin ; lu le 23 décembre 2026.
+- Collecte de données du site et responsable du traitement, dernière mise à jour : 21 mai 2026 ; lu le 23 décembre 2026.
+- Vue d\'ensemble, références de la CLI et des langages ; lu le 23 décembre 2026.
+- Commandes d\'installation, configuration requise et plateformes prises en charge ; lu le 23 décembre 2026.
+- https://docs.xberg.io/cli/usage/
+- Guide d\'utilisation de la CLI Xberg
+- Codes de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenu des images et données de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guide du serveur d\'API Xberg
+- Liaison du serveur et jeton d\'API obligatoire ; lu le 23 décembre 2026.
+- https://docs.xberg.io/demo.html
+- Notes sur le traitement dans le navigateur et la limite d\'envoi ; lu le 23 décembre 2026.
+- Dépôt source et README ; licence MIT ; lu via l\'API GitHub le 23 décembre 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Dernière version, publiée le 30 novembre 2026 ; lu le 23 décembre 2026.
+- Dépôt archivé de l\'ancienne ligne Kreuzberg ; lu le 23 décembre 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutoriel communautaire Open WebUI pour Xberg
+- Tutoriel de configuration tiers, non pris en charge par l\'équipe Open WebUI ; lu le 23 décembre 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Article braindetox.kr sur le benchmark de convertisseurs
+- Article en coréen du 3 décembre 2026 sur un benchmark OpenDocKit incluant des fichiers HWP ; lu le 23 décembre 2026.
+- [Avis sur Docling](/fr/power-local-llm/docling-review) — un analyseur open source pour une tâche proche de conversion de documents en Markdown.
+- [Avis sur Unstructured](/fr/power-local-llm/unstructured-review) — une bibliothèque ETL qui découpe les fichiers en éléments structurés.
+- [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) — une comparaison directe d\'analyseurs de PDF locaux.
+- [Avis sur Firecrawl](/fr/power-local-llm/firecrawl-review) — une API de données web qui produit du Markdown propre à partir de sites.
+- [Avis sur Cognee](/fr/power-local-llm/cognee-review) — une couche de mémoire capable de stocker le contenu structuré extrait par Xberg.
+- **Xbergは、READMEによると116種類のファイル形式、Webページ、音声、コードからテキスト、表、メタデータを抽出する、MITライセンスのRustエンジンです。** 開発者向けライブラリ（15の言語バインディング、CLI、RESTサーバー、MCPサーバー）で、デスクトップアプリではありません。
+- 現行リリース：v1.5.5（2026年11月30日公開）のため、放置プロジェクトの警告は該当しません
+- ライブラリはMITライセンスで無料です。開発元の[料金ページ](https://xberg.io/pricing)（2026年12月23日に読み取った）には、有料のセルフホスト版として月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）も掲載されています
+- 、2025年1月作成、2026年12月23日にGitHub APIで読み取った
+- 経緯：READMEはXbergを「Kreuzbergの次の反復」、同じエンジンを「新しいv1系列で再構築・改名したもの」としています。旧kreuzberg-dev/kreuzbergのアドレスはここへリダイレクトされ、別リポジトリの[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)はアーカイブ済みで、説明文は旧版でありXbergに置き換えられたとしています
+- 開発元：[運営者情報](https://xberg.io/imprint)（2026年12月23日に読み取った）には、XbergはKreuzberg, Inc.の製品で、ドイツ・ベルリンの住所があり、責任者1名が記載されています。登録番号の記載はありません
+- 開発元のベンチマーク：[オープンソースのページ](https://xberg.io/open-source#benchmarks)は、2026年10月9日の実行について、埋め込みテキストのPDF 8件とスキャン文書4件で、テキストPDFではXbergが中央値22ミリ秒・テキスト忠実度0.987、Doclingが14.5秒・0.951と記載しています。開発元が報告した数値でPromptQuorumは再現しておらず、開発元は一部のエンジンには記録された結果がないと注記しています
+- READMEと開発元の[ベンチマーク](https://xberg.io/open-source#benchmarks)は、Xbergを最速かつ最も精密なオープンソースのPDF→Markdownエンジンとしています。これは開発元の主張であり、PromptQuorumの測定ではありません。形式数は一致しません。READMEとドキュメントは116、トップページ、料金ページ、オープンソースのページは112、GitHubの説明は「100+」です。
+- **抽出** — PDF、Officeファイル（READMEはハングルの.hwpと.hwpxを挙げています）、画像、HTML、メール、電子書籍、学術論文、構造化データを読み込み、MIME判定と大きな入力への制限を備えます
+- **コードインテリジェンス** — READMEによると426のプログラミング言語から関数、クラス、インポート、シンボルを取り出し、RAG向けに構文を考慮して分割します
+- **連携** — オープンソースのページはLangChain、CrewAI、txtAI、SurrealDB、Open WebUIを挙げています。Open WebUIのドキュメントには、Open WebUIチームのサポート対象外の[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)があり、Xbergを外部の抽出エンジンとして設定します
+- **READMEとドキュメントによると、抽出、OCR、レイアウト解析、ONNX埋め込みは自分のCPUで実行され、ネットワークが関わるのはホスト型プロバイダーを選ぶ場合、URLを取得する場合、モデルの重みをダウンロードする場合だけです。** ドキュメントはこのエンジンをGPU不要のCPU優先と説明しています。
+- 開発元によるとブラウザ内でWebAssembly実行
+- 対応プラットフォーム：ビルド済みバイナリはLinux（x86_64、aarch64）、Windows、Apple Siliconに対応します。[インストールガイド](https://docs.xberg.io/getting-started/installation/)はIntel Macを非対応としています
+- 外部プロバイダー：オープンソースのページによると、設定した外部のモデルやOCRプロバイダーに内容が届くことがあり、ライブラリをローカルで使う場合にXbergのアカウントやAPIキーは不要です
+- ドキュメントによると、一部の機能は初回利用時にHugging Faceからモデルの重みをダウンロードし（例：PaddleOCRと文字起こし）、allow_networkをfalseにしてキャッシュを事前に用意すると、オフライン利用向けに自動ダウンロードが無効になります。ドキュメントの[デモページ](https://docs.xberg.io/demo.html)は、ファイルはブラウザ内でWebAssemblyにより処理され端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。ドキュメントは任意のOpenTelemetryトレースを説
+- `brew trust xberg-io/tap`
+- インストールガイドには、Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly、C向けのパッケージのほか、Scoopとインストールスクリプトも載っています。[v1.5.5リリース](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)には、Linux、Apple Silicon、Windows向けのCLIアーカイブと言語バインディングの成果物があり、デスクトップ向けインストーラーはありません。
+- **ライブラリはMITライセンスで無料で、著作権表示と許諾表示を残せば商用利用も認められます。開発元は有料のセルフホスト版プランも販売しています。** これは法的助言ではありません。[LICENSEファイル](https://github.com/xberg-io/xberg/blob/main/LICENSE)をご自身でお読みください。以下のプランと価格は、[料金ページ](https://xberg.io/pricing)、[オープンソースのページ](https://xberg.io/open-source)、[プライバシーポリシー](https://xberg.io/privacy)から取
+- Early Stage：月額99ドル（年払い）。対象となる自己資金・プレシード段階の企業向け
+- Pro：月額890ドル（年払い）。すべてのProライセンスは30日間の無料評価から始まります
+- Enterprise：価格は要問い合わせ。SAML/SCIMとデータルームを備えた分散構成と説明されています
+- 対象範囲とデザインパートナー：サブスクリプションはXbergのライセンスのみを対象とし、インフラとモデルプロバイダーの費用は別です。ページは選抜されたデザインパートナーへの応募も受け付けています
+- ウェブサイトのプライバシー：ポリシー（最終更新2026年5月21日）はKreuzberg, Inc.を管理者とし、GDPRとドイツ法に言及し、分析は同意後にのみ実行されるとしています。対象はウェブサイトとホスト型サービスで、オープンソースのライブラリが開発元へデータを送るかどうかには触れていません
+- 価格は開発元の米ドル建て定価で、換算はしておらず、税や以後の変更は含みません。開発元のドキュメントによると、デモページのアップロード上限は10MBです。
+- 韓国のハングルファイル（.hwpまたは.hwpx）を扱う：READMEは対応としていますが、PromptQuorumはテストしていないため、まず自分のファイルで試してください
+- 公開されたEnterprise価格が必要：料金ページではEnterpriseは要問い合わせです
+- PDFだけを変換する：[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)がより絞った選択肢を扱っています
+- **ディレクトリには他にも複数の文書パーサーがあり、Xbergは下の最初の5つと最も重なります。Firecrawl、Cognee、txtaiはその前後で動くツールです。** ローカルPDFパーサーの横並び比較は[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)をご覧ください。
+- [Docling](/ja/power-local-llm/docling-review)
+- IBM Research発の文書パーサー。構造化出力
+- [Unstructured](/ja/power-local-llm/unstructured-review)
+- ファイルをJSON要素に分割する文書ETLライブラリ
+- [Marker](/ja/power-local-llm/marker-review)
+- [MinerU](/ja/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ja/power-local-llm/opendataloader-pdf-review)
+- RAG向けにバウンディングボックスを返すPDFパーサー
+- いいえ。2026年12月23日に読み取ったインストールガイドは、Intel Macを非対応としています。対応はApple Silicon（arm64）です。
+- 機密性の高いものにはローカルのインストールを使ってください。開発元のドキュメントは、デモページはファイルをブラウザ内でWebAssemblyにより処理し、ファイルは端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。
+- オープンソースのライブラリはMITライセンスで、著作権表示と許諾表示を残せば商用利用も認められます（法的助言ではありません。LICENSEファイルをご確認ください）。開発元はセルフホスト版プランも販売しており、2026年12月23日に読み取った料金ページによると、月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）があります。
+- READMEによると、XbergはKreuzbergの次の反復で、新しいv1系列で再構築・改名されたものです。旧kreuzberg-dev/kreuzbergのアドレスはxberg-io/xbergへリダイレクトされ、kreuzberg-ltsリポジトリはアーカイブ済みです。
+- XbergはOCRに対応していますか。日本語は使えますか？
+- はい。ドキュメントはTesseract、PaddleOCRなどのOCRバックエンドを挙げています。CLIガイドはTesseractの言語をISO 639-3コード（日本語はjpn）、PaddleOCRの言語を名前（例：korean）で指定するとしています。Dockerガイドによると、すべてのイメージに日本語（jpn）を含むTesseractデータが入っており、縦書き用のjpn_vertは-bestイメージにのみ追加されます。-bestイメージにはkor、osd、equも入ります。PromptQuorumは日本語や韓国語のファイルでOCRを実行していません。
+- READMEは、ハングルの.hwpと.hwpxを対応するOfficeドキュメント形式に挙げていますが、PromptQuorumはテストしていません。2026年12月3日付の[braindetox.krの記事](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)は、OpenDocKitのメンテナーによるベンチマークで、以前の名称であるKreuzbergが44件の.hwpと49件の.hwpxのテストファイルのどれにもテキストを返さなかったと伝えています。頼る前に、現行版で自分のファイルを試してくださ
+- Open WebUIのドキュメントにある、Open WebUIチームのサポート対象外とされる[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)は、Xbergを外部の抽出エンジンとして設定し、Xberg 1.5.5でテストしたと述べています。また、Xberg 1.5.0以降はAPIトークンなしで0.0.0.0での待ち受けを拒否するとも述べています。PromptQuorumはこの構成を実行していません。
+- 製品概要のある公式サイト。2026年12月23日に読み取った。
+- Core、Early Stage、Pro、Enterpriseのプラン。2026年12月23日に読み取った。
+- https://xberg.io/open-source
+- 開発元のベンチマーク、連携、ライセンスの注記。2026年12月23日に読み取った。
+- Kreuzberg, Inc.とベルリンの住所を記載。2026年12月23日に読み取った。
+- ウェブサイトのデータ収集と管理者の記載、最終更新2026年5月21日。2026年12月23日に読み取った。
+- 概要、CLIと言語のリファレンス。2026年12月23日に読み取った。
+- インストールコマンド、システム要件、対応プラットフォーム。2026年12月23日に読み取った。
+- https://docs.xberg.io/cli/usage/
+- OCRの言語コード。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/docker/
+- イメージの内容とOCR言語データ。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/api-server/
+- サーバーのバインドとAPIトークンの要件。2026年12月23日に読み取った。
+- https://docs.xberg.io/demo.html
+- ブラウザ内処理とアップロード上限に関する注記。2026年12月23日に読み取った。
+- ソースリポジトリとREADME、MITライセンス。2026年12月23日にGitHub APIで読み取った。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新リリース、2026年11月30日公開。2026年12月23日に読み取った。
+- 旧Kreuzberg系列のアーカイブ済みリポジトリ。2026年12月23日に読み取った。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg向けOpen WebUIコミュニティチュートリアル
+- 第三者による設定チュートリアル、Open WebUIチームのサポート対象外。2026年12月23日に読み取った。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.krの変換ツールベンチマーク記事
+- HWPファイルを含むOpenDocKitのベンチマークに関する2026年12月3日付の韓国語記事。2026年12月23日に読み取った。
+- [Doclingレビュー](/ja/power-local-llm/docling-review) — 文書をMarkdownに変換する似た用途のオープンソースパーサー。
+- [Unstructuredレビュー](/ja/power-local-llm/unstructured-review) — ファイルを構造化要素に分割する文書ETLライブラリ。
+- [ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared) — ローカルPDFパーサーの横並び比較。
+- **Xberg是采用MIT许可证的Rust引擎，据其README称，可从116种文件格式、网页、音频和代码中提取文本、表格和元数据。** 它是面向开发者的库（15种语言绑定、命令行工具、REST服务器、MCP服务器），不是桌面应用。
+- 当前版本：v1.5.5，2026年11月30日发布，因此不适用项目停滞警告
+- 该库采用MIT许可证，可免费使用；开发方的[价格页面](https://xberg.io/pricing)（于2026年12月23日读取）还列出了付费自托管方案：Early Stage每月99美元、Pro每月890美元（均按年计费），以及按需报价的Enterprise
+- 仓库：[github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)，星标
+- ，创建于2025年1月，于2026年12月23日通过GitHub API读取
+- 渊源：README称Xberg“是Kreuzberg的下一次迭代”，是同一引擎“在全新的v1系列下重建并更名”；旧地址kreuzberg-dev/kreuzberg现已重定向到这里，另一个仓库[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)已归档，其说明称它是旧版并已被Xberg取代
+- 开发方：[法律声明页面](https://xberg.io/imprint)（于2026年12月23日读取）称Xberg是Kreuzberg, Inc.的产品，给出了德国柏林的地址并列出一名负责人；页面未列出注册号
+- 开发方基准测试：[开源页面](https://xberg.io/open-source#benchmarks)报告了2026年10月9日的一次运行，使用8份带嵌入文本的PDF和4份扫描文档；在文本PDF上，Xberg的中位耗时为22毫秒、文本保真度为0.987，Docling为14.5秒、0.951。这些是开发方自报的数据，PromptQuorum没有复现，开发方还注明部分引擎没有记录结果
+- README和开发方的[基准测试](https://xberg.io/open-source#benchmarks)称Xberg是最快、最精确的开源PDF转Markdown引擎。这些是厂商的说法，不是PromptQuorum的测量结果。格式数量并不一致：README和文档称116种，首页、价格页和开源页称112种，GitHub简介称“100+”。
+- **提取** — 读取PDF、Office文件（README列出的包括韩文Hangul的.hwp和.hwpx）、图片、HTML、电子邮件、电子书、科学论文和结构化数据，带有MIME检测和大文件输入限制
+- **代码智能** — 据README，可从426种编程语言中提取函数、类、导入和符号，并为RAG提供感知语法的分块
+- **集成** — 开源页面列出了LangChain、CrewAI、txtAI、SurrealDB和Open WebUI；Open WebUI文档中有一篇不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎
+- **据README和文档，提取、OCR、版面分析和ONNX嵌入都在你自己的CPU上运行；只有在你选择托管服务商、抓取URL或下载模型权重时才会用到网络。** 文档称该引擎以CPU为先，不要求GPU。
+- 开发方称：在浏览器中通过WebAssembly运行
+- 平台：预编译二进制文件覆盖Linux（x86_64、aarch64）、Windows和Apple Silicon；[安装指南](https://docs.xberg.io/getting-started/installation/)称不支持Intel Mac
+- 远程服务商：据开源页面，内容可能到达你配置的远程模型或OCR服务商；本地使用该库不需要Xberg账号或API密钥
+- 据文档，部分功能首次使用时会从Hugging Face下载模型权重（例如PaddleOCR和转写），把allow_network设为false并预先填充缓存，可关闭自动下载以便离线使用。文档的[演示页面](https://docs.xberg.io/demo.html)称文件在浏览器中通过WebAssembly处理，不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。文档介绍了可选的OpenTelemetry追踪，但没有说明是否向开发方发送遥测数据。依赖这些说法之前，请先测试离线副本。
+- `brew trust xberg-io/tap`
+- 安装指南还列出了Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly和C的软件包，以及Scoop和安装脚本。[v1.5.5发布页](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)提供Linux、Apple Silicon和Windows的命令行工具压缩包以及各语言绑定的产物，没有桌面安装程序。
+- **该库采用MIT许可证，可免费使用；只要保留版权和许可声明，即允许商业使用；开发方还销售付费的自托管方案。** 这不是法律建议：请自行阅读[LICENSE文件](https://github.com/xberg-io/xberg/blob/main/LICENSE)。下列方案和价格来自[价格页面](https://xberg.io/pricing)、[开源页面](https://xberg.io/open-source)和[隐私政策](https://xberg.io/privacy)，均于2026年12月23日读取。
+- Early Stage：每月99美元，按年计费，面向符合条件的自筹资金和种子前阶段公司
+- Pro：每月890美元，按年计费；每个Pro许可证都从30天免费评估开始
+- Enterprise：价格按需报价，描述为带有SAML/SCIM和数据室的分布式部署
+- 范围与设计合作伙伴：订阅只涵盖Xberg许可，基础设施和模型服务商的费用另付；页面还邀请申请加入经过挑选的设计合作伙伴群体
+- 网站隐私：该政策（最后更新于2026年5月21日）将Kreuzberg, Inc.列为控制者，提及GDPR和德国法律，并称分析功能仅在同意后运行；它适用于网站和托管服务，没有说明开源库是否向开发方发送数据
+- 价格是开发方以美元标注的标价，未换算，不含税费和之后的变动。据开发方文档，演示页面的上传上限为10 MB。
+- 处理韩文Hangul的.hwp或.hwpx文件：README列为支持，但PromptQuorum没有测试，请先用自己的文件试一试
+- 需要公开的Enterprise价格：价格页面把Enterprise列为按需报价
+- 只转换PDF：[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)介绍了更专门的本地选项
+- **目录中还列有多款文档解析器，Xberg与下面前五款重叠最多；Firecrawl、Cognee和txtai在它的上游或下游工作。** 本地PDF解析器的并排对比，请见[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)。
+- [Docling](/zh/power-local-llm/docling-review)
+- 源自IBM Research的文档解析器，输出结构化数据
+- [Unstructured](/zh/power-local-llm/unstructured-review)
+- [Marker](/zh/power-local-llm/marker-review)
+- [MinerU](/zh/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/zh/power-local-llm/opendataloader-pdf-review)
+- 不能。于2026年12月23日读取的安装指南称不支持Intel Mac；它涵盖的是Apple Silicon（arm64）。
+- 处理敏感内容请使用本地安装。开发方的文档称演示页面在浏览器中通过WebAssembly处理文件，文件不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。
+- 开源库采用MIT许可证，只要保留版权和许可声明，即允许商业使用（这不是法律建议，请查看LICENSE文件）。开发方还销售自托管方案：据于2026年12月23日读取的价格页面，Early Stage每月99美元、Pro每月890美元（均按年计费），另有按需报价的Enterprise。
+- 据README，Xberg是Kreuzberg的下一次迭代，在全新的v1系列下重建并更名。旧地址kreuzberg-dev/kreuzberg会重定向到xberg-io/xberg，kreuzberg-lts仓库已归档。
+- 支持。文档列出了Tesseract、PaddleOCR等OCR后端。命令行指南用ISO 639-3代码指定Tesseract语言（例如jpn），用名称指定PaddleOCR语言（例如korean）。据Docker指南，镜像包含英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文（简体和繁体）、日语、阿拉伯语、俄语和印地语的Tesseract数据，-best镜像另外增加jpn_vert、kor、osd和equ。PromptQuorum没有对日语或韩语文件运行OCR。
+- README把韩文Hangul的.hwp和.hwpx列为受支持的Office文档格式，PromptQuorum没有测试。2026年12月3日的[braindetox.kr文章](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)介绍了OpenDocKit维护者做的基准测试，其中Kreuzberg（旧名称）对44个.hwp和49个.hwpx测试文件都没有返回文本；依赖之前，请先用当前版本试一试自己的文件。
+- 可以把Xberg和Open WebUI一起使用吗？
+- Open WebUI文档中有一篇注明不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎，并称已用Xberg 1.5.5测试。它还称Xberg 1.5.0及以上版本在没有API令牌时拒绝监听0.0.0.0。PromptQuorum没有运行这套配置。
+- 带产品概述的官方网站；于2026年12月23日读取。
+- Core、Early Stage、Pro和Enterprise方案；于2026年12月23日读取。
+- https://xberg.io/open-source
+- 开发方基准测试、集成和许可说明；于2026年12月23日读取。
+- 列出Kreuzberg, Inc.和柏林地址；于2026年12月23日读取。
+- 网站数据收集和控制者说明，最后更新于2026年5月21日；于2026年12月23日读取。
+- 概述、命令行工具和语言参考；于2026年12月23日读取。
+- 安装命令、系统要求和平台支持；于2026年12月23日读取。
+- https://docs.xberg.io/cli/usage/
+- https://docs.xberg.io/guides/docker/
+- 镜像内容和OCR语言数据；于2026年12月23日读取。
+- https://docs.xberg.io/guides/api-server/
+- 服务器绑定和API令牌要求；于2026年12月23日读取。
+- https://docs.xberg.io/demo.html
+- 关于浏览器内处理和上传上限的说明；于2026年12月23日读取。
+- 源码仓库和README；MIT许可证；于2026年12月23日通过GitHub API读取。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新发布，2026年11月30日发布；于2026年12月23日读取。
+- 原Kreuzberg系列的已归档仓库；于2026年12月23日读取。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- 第三方设置教程，不受Open WebUI团队支持；于2026年12月23日读取。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- 2026年12月3日的韩语文章，介绍包含HWP文件的OpenDocKit基准测试；于2026年12月23日读取。
+- [Docling评测](/zh/power-local-llm/docling-review) — 做类似文档转Markdown工作的开源解析器。
+- [Unstructured评测](/zh/power-local-llm/unstructured-review) — 把文件拆分为结构化元素的文档ETL库。
+- [本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared) — 本地PDF解析器的并排对比。
+- **O Xberg é um mecanismo em Rust com licença MIT que, segundo o README, extrai texto, tabelas e metadados de 116 formatos de arquivo, páginas da web, áudio e código.** É uma biblioteca para desenvolvedores (15 bindings, CLI, servidor REST, servidor MCP), não um aplicativo de desktop.
+-  estrelas no GitHub, última atualização do projeto em 23 de dezembro de 2026
+- Versão atual: v1.5.5, publicada em 30 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica
+- A biblioteca é gratuita com a licença MIT; a [página de preços](https://xberg.io/pricing) do desenvolvedor (lida em 23 de dezembro de 2026) também lista planos pagos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 por mês, ambos cobrados anualmente, além do Enterprise sob consulta
+-  estrelas, criado em janeiro de 2025, lido pela API do GitHub em 23 de dezembro de 2026
+- Origem: o README afirma que o Xberg «é a próxima iteração do Kreuzberg» e o mesmo mecanismo «reconstruído e renomeado sob uma nova linha v1»; o endereço antigo kreuzberg-dev/kreuzberg agora redireciona para cá, e o repositório separado [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) 
+- Desenvolvedor: o [aviso legal](https://xberg.io/imprint) (lido em 23 de dezembro de 2026) diz que o Xberg é um produto da Kreuzberg, Inc., traz um endereço em Berlim, Alemanha, e nomeia uma pessoa responsável; não há número de registro
+- Benchmark do desenvolvedor: a [página de código aberto](https://xberg.io/open-source#benchmarks) relata uma execução de 9 de outubro de 2026 com 8 PDFs com texto embutido e 4 documentos digitalizados; nos PDFs de texto, lista o Xberg com mediana de 22 ms e fidelidade de texto de 0,987, contra 14,5 s
+- O README e os [benchmarks](https://xberg.io/open-source#benchmarks) do desenvolvedor chamam o Xberg de o mecanismo de código aberto mais rápido e preciso de PDF para Markdown. São afirmações do fornecedor, não medições do PromptQuorum. As contagens de formatos divergem: o README e a documentação diz
+- **Extrair** — lê PDFs, arquivos do Office (o README cita entre eles Hangul .hwp e .hwpx), imagens, HTML, e-mails, e-books, artigos científicos e dados estruturados, com detecção de MIME e limites para entradas grandes
+- **Inteligência de código** — funções, classes, importações e símbolos de 426 linguagens de programação segundo o README, com divisão em blocos que respeita a sintaxe para RAG
+- **Integrar** — a página de código aberto cita LangChain, CrewAI, txtAI, SurrealDB e Open WebUI; a documentação do Open WebUI hospeda um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg), sem suporte da equipe do Open WebUI, que configura o Xberg como mecanismo de extr
+- **Segundo o README e a documentação, a extração, o OCR, o layout e os embeddings ONNX rodam na sua própria CPU; a rede só entra se você escolher um provedor hospedado, buscar uma URL ou baixar pesos de modelos.** A documentação descreve o mecanismo como voltado à CPU, sem exigir GPU.
+- Segundo o desenvolvedor: no seu navegador via WebAssembly
+- Plataformas: os binários pré-compilados cobrem Linux (x86_64, aarch64), Windows e Apple Silicon; segundo o [guia de instalação](https://docs.xberg.io/getting-started/installation/), Macs com Intel não são compatíveis
+- Provedores remotos: segundo a página de código aberto, o conteúdo pode chegar a um provedor remoto de modelos ou de OCR que você configurar, e o uso local da biblioteca não exige conta do Xberg nem chave de API
+- Segundo a documentação, algumas funções baixam pesos de modelos do Hugging Face no primeiro uso (por exemplo, PaddleOCR e transcrição), e com allow_network em false e um cache preenchido antes os downloads automáticos ficam desativados para uso sem rede. A [página de demonstração](https://docs.xberg
+- `brew trust xberg-io/tap`
+- O guia de instalação também lista pacotes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly e C, além do Scoop e de um script de instalação. A [versão v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) traz arquivos da CLI para Linux, Apple Silicon e Windo
+- **A biblioteca é gratuita com a licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão; o desenvolvedor também vende planos pagos auto-hospedados.** Isto não é aconselhamento jurídico: leia você mesmo o [arquivo LICENSE](https://github.com/xberg-io/xber
+- Core: gratuito, com licença MIT e auto-hospedado
+- Early Stage: US$ 99 por mês cobrados anualmente, para empresas elegíveis sem investimento externo ou em fase pré-seed
+- Pro: US$ 890 por mês cobrados anualmente; toda licença Pro começa com uma avaliação gratuita de 30 dias
+- Enterprise: preço sob consulta, descrito como implantação distribuída com SAML/SCIM e salas de dados
+- Escopo e parceiros de design: a assinatura cobre apenas o licenciamento do Xberg, e infraestrutura e provedores de modelos são pagos à parte; a página também convida a se candidatar a um grupo selecionado de parceiros de design
+- Privacidade do site: a política (última atualização em 21 de maio de 2026) nomeia a Kreuzberg, Inc. como controladora, cita o GDPR e a lei alemã e diz que a análise só roda após consentimento; vale para o site e os serviços hospedados e não diz nada sobre a biblioteca de código aberto enviar dados a
+- Os preços são os preços de tabela do desenvolvedor em dólares americanos, sem conversão; impostos e mudanças posteriores não estão incluídos. Segundo a documentação do desenvolvedor, a página de demonstração limita os envios a 10 MB.
+- Trabalha com arquivos coreanos Hangul .hwp ou .hwpx: o README os lista como compatíveis, mas o PromptQuorum não os testou, então experimente primeiro seus próprios arquivos
+- Precisa de preços do Enterprise publicados: a página de preços o lista como sob consulta
+- Só converte PDFs: [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) cobre opções locais mais específicas
+- **O diretório lista vários outros analisadores de documentos, e o Xberg se sobrepõe mais às cinco primeiras ferramentas abaixo; Firecrawl, Cognee e txtai atuam antes ou depois dele.** Para uma comparação lado a lado de analisadores de PDF locais, veja [Analisadores de PDF locais comparados](/pt/powe
+- [Docling](/pt/power-local-llm/docling-review)
+- Analisador com origem na IBM Research e saída estruturada
+- [Unstructured](/pt/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide arquivos em elementos JSON
+- [Marker](/pt/power-local-llm/marker-review)
+- Conversor de PDF para Markdown que mantém layout e tabelas
+- [MinerU](/pt/power-local-llm/mineru-review)
+- Analisador com união de tabelas entre páginas e OCR
+- [OpenDataLoader PDF](/pt/power-local-llm/opendataloader-pdf-review)
+- Analisador de PDF com caixas delimitadoras para RAG
+- Não. O guia de instalação, lido em 23 de dezembro de 2026, diz que Macs com Intel não são compatíveis; ele cobre o Apple Silicon (arm64).
+- Use uma instalação local para qualquer coisa sensível. A documentação do desenvolvedor diz que a página de demonstração processa os arquivos no seu navegador via WebAssembly e que o arquivo não sai do seu dispositivo; o PromptQuorum não testou isso nem examinou o tráfego de rede.
+- A biblioteca de código aberto tem licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão (não é aconselhamento jurídico; confira o arquivo LICENSE). O desenvolvedor também vende planos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 po
+- O Xberg é o mesmo que o Kreuzberg?
+- Segundo o README, o Xberg é a próxima iteração do Kreuzberg, reconstruída e renomeada sob uma nova linha v1. O endereço antigo kreuzberg-dev/kreuzberg redireciona para xberg-io/xberg, e o repositório kreuzberg-lts está arquivado.
+- O Xberg faz OCR, e para quais idiomas?
+- Sim. A documentação lista Tesseract, PaddleOCR e outros mecanismos de OCR. O guia da CLI nomeia os idiomas do Tesseract por código ISO 639-3 (por exemplo, jpn) e os do PaddleOCR por nome (por exemplo, korean). Segundo o guia do Docker, as imagens incluem dados do Tesseract para inglês, espanhol, fra
+- O Xberg lê arquivos HWP coreanos?
+- O README lista Hangul .hwp e .hwpx entre os formatos de Office compatíveis, e o PromptQuorum não os testou. Uma [publicação do braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) de 3 de dezembro de 2026 descreve um benchmark dos mantenedores do OpenDocKit em q
+- Posso usar o Xberg com o Open WebUI?
+- Um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg) na documentação do Open WebUI, indicado como sem suporte da equipe do Open WebUI, configura o Xberg como mecanismo de extração externo e diz que foi testado com o Xberg 1.5.5. Ele também diz que o Xberg 1.5.0 ou pos
+- Site oficial com visão geral do produto; lido em 23 de dezembro de 2026.
+- Planos Core, Early Stage, Pro e Enterprise; lido em 23 de dezembro de 2026.
+- https://xberg.io/open-source
+- Página de código aberto do Xberg
+- Benchmarks do desenvolvedor, integrações e notas de licença; lido em 23 de dezembro de 2026.
+- Nomeia a Kreuzberg, Inc. e um endereço em Berlim; lido em 23 de dezembro de 2026.
+- Coleta de dados do site e controlador, última atualização em 21 de maio de 2026; lido em 23 de dezembro de 2026.
+- Visão geral e referências da CLI e das linguagens; lido em 23 de dezembro de 2026.
+- Comandos de instalação, requisitos do sistema e suporte a plataformas; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guia de uso da CLI do Xberg
+- Códigos de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/docker/
+- Conteúdo das imagens e dados de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guia do servidor de API do Xberg
+- Vínculo do servidor e exigência de token de API; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/demo.html
+- Página de demonstração do Xberg
+- Notas sobre o processamento no navegador e o limite de envio; lido em 23 de dezembro de 2026.
+- Repositório de código e README; licença MIT; lido pela API do GitHub em 23 de dezembro de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Versão mais recente, publicada em 30 de novembro de 2026; lido em 23 de dezembro de 2026.
+- Repositório arquivado da antiga linha Kreuzberg; lido em 23 de dezembro de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial da comunidade do Open WebUI para o Xberg
+- Tutorial de configuração de terceiros, sem suporte da equipe do Open WebUI; lido em 23 de dezembro de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicação do braindetox.kr sobre o benchmark de conversores
+- Publicação em coreano de 3 de dezembro de 2026 sobre um benchmark do OpenDocKit com arquivos HWP; lido em 23 de dezembro de 2026.
+- [Análise do Docling](/pt/power-local-llm/docling-review) — um analisador de código aberto para uma tarefa parecida de documento para Markdown.
+- [Análise do Unstructured](/pt/power-local-llm/unstructured-review) — uma biblioteca ETL que divide arquivos em elementos estruturados.
+- [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) — uma comparação lado a lado de analisadores de PDF locais.
+- **Xberg محرك Rust بترخيص MIT يستخرج، بحسب ملف README، النص والجداول والبيانات الوصفية من 116 صيغة ملف وصفحات الويب والصوت والشيفرة.** وهو مكتبة للمطورين (15 ربطًا للغات وأداة CLI وخادم REST وخادم MCP) وليس تطبيقًا لسطح المكتب.
+-  نجمة على GitHub، وآخر تحديث للمشروع في 23 ديسمبر 2026
+- الإصدار الحالي: v1.5.5، نُشر في 30 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف
+- المكتبة مجانية بترخيص MIT؛ وتسرد [صفحة الأسعار](https://xberg.io/pricing) لدى الجهة المطورة (قُرئت في 23 ديسمبر 2026) أيضًا خططًا مدفوعة للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إضافة إلى Enterprise عند الطلب
+-  نجمة، أُنشئ في يناير 2025، وقُرئ عبر GitHub API في 23 ديسمبر 2026
+- الأصل: يذكر ملف README أن Xberg «هو التكرار التالي لـ Kreuzberg» وأنه المحرك نفسه «أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد»؛ ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى هنا، والمستودع المنفصل [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) مؤرشف، ويصفه وصفه بأنه قديم وح
+- الجهة المطورة: تذكر [صفحة البيانات القانونية](https://xberg.io/imprint) (قُرئت في 23 ديسمبر 2026) أن Xberg منتج من Kreuzberg, Inc.، وتعرض عنوانًا في برلين بألمانيا وتسمّي شخصًا مسؤولًا؛ ولا تذكر رقم تسجيل
+- اختبار الجهة المطورة: تورد [صفحة المصدر المفتوح](https://xberg.io/open-source#benchmarks) تشغيلًا بتاريخ 9 أكتوبر 2026 على 8 ملفات PDF بنص مضمّن و4 مستندات ممسوحة ضوئيًا؛ وفي ملفات PDF النصية تذكر لـ Xberg وسيطًا قدره 22 ميلي ثانية ودقة نص 0.987، مقابل 14.5 ثانية و0.951 لـ Docling. هذه أرقام أعلنتها
+- يصف ملف README و[اختبارات](https://xberg.io/open-source#benchmarks) الجهة المطورة Xberg بأنه أسرع محرك مفتوح المصدر وأكثرها دقة لتحويل PDF إلى Markdown. هذه ادعاءات من المورّد وليست قياسات من PromptQuorum. وأعداد الصيغ غير متطابقة: يذكر README والوثائق 116، وتذكر الصفحة الرئيسية وصفحتا الأسعار والمص
+- **الاستخراج** — قراءة ملفات PDF وملفات Office (يذكر README منها Hangul بامتدادي .hwp و.hwpx) والصور وHTML والبريد الإلكتروني والكتب الإلكترونية والأوراق العلمية والبيانات المنظمة، مع كشف MIME وحدود للمدخلات الكبيرة
+- **ذكاء الشيفرة** — دوال وأصناف واستيرادات ورموز من 426 لغة برمجة بحسب README، مع تقطيع يراعي البنية النحوية لأغراض RAG
+- **التكامل** — تذكر صفحة المصدر المفتوح LangChain وCrewAI وtxtAI وSurrealDB وOpen WebUI؛ وتستضيف وثائق Open WebUI [شرحًا من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) لا يدعمه فريق Open WebUI، يضبط Xberg كمحرك استخراج خارجي
+- **بحسب README والوثائق، يعمل الاستخراج وOCR والتخطيط وتضمينات ONNX على معالجك الخاص؛ ولا تتدخل الشبكة إلا إذا اخترت مزوّدًا مستضافًا أو جلبت عنوان URL أو نزّلت أوزان النماذج.** وتصف الوثائق المحرك بأنه يعتمد على المعالج أولًا دون اشتراط GPU.
+- بحسب الجهة المطورة: في متصفحك عبر WebAssembly
+- المنصات: تغطي الملفات التنفيذية الجاهزة Linux (x86_64 وaarch64) وWindows وApple Silicon؛ ويذكر [دليل التثبيت](https://docs.xberg.io/getting-started/installation/) أن أجهزة Mac بمعالج Intel غير مدعومة
+- المزوّدون عن بُعد: بحسب صفحة المصدر المفتوح، قد يصل المحتوى إلى مزوّد نماذج أو OCR بعيد تضبطه أنت، ولا يحتاج الاستخدام المحلي للمكتبة إلى حساب Xberg أو مفتاح API
+- بحسب الوثائق، تنزّل بعض الميزات أوزان النماذج من Hugging Face عند أول استخدام (مثل PaddleOCR والتفريغ الصوتي)، وبضبط allow_network على false مع تعبئة الذاكرة المؤقتة مسبقًا تُعطَّل التنزيلات التلقائية للاستخدام دون شبكة. وتذكر [صفحة العرض التجريبي](https://docs.xberg.io/demo.html) في الوثائق أن المل
+- أداة CLI (Homebrew) الخطوة 1
+- `brew trust xberg-io/tap`
+- أداة CLI (Homebrew) الخطوة 2
+- يسرد دليل التثبيت أيضًا حزمًا للغات Rust وGo وJava وKotlin وC# وRuby وPHP وElixir وDart وSwift وZig وWebAssembly وC، إضافة إلى Scoop ونص تثبيت. ويتضمن [الإصدار v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) أرشيفات CLI لأنظمة Linux وApple Silicon وWindows وملفات ربط اللغات، دون مثبّت
+- **المكتبة مجانية بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن؛ وتبيع الجهة المطورة أيضًا خططًا مدفوعة للاستضافة الذاتية.** هذا ليس استشارة قانونية: اقرأ [ملف LICENSE](https://github.com/xberg-io/xberg/blob/main/LICENSE) بنفسك. الخطط والأسعار أدناه مأخوذة من [صفحة الأ
+- Core: مجاني بترخيص MIT وللاستضافة الذاتية
+- Early Stage: 99 دولارًا أمريكيًا شهريًا بفوترة سنوية، للشركات المؤهلة الممولة ذاتيًا أو في مرحلة ما قبل التأسيس
+- Pro: 890 دولارًا أمريكيًا شهريًا بفوترة سنوية؛ وتبدأ كل رخصة Pro بتقييم مجاني لمدة 30 يومًا
+- Enterprise: سعر مخصص، يوصف بأنه نشر موزّع مع SAML/SCIM وغرف بيانات
+- النطاق وشركاء التصميم: يغطي الاشتراك ترخيص Xberg فقط، وتُدفع البنية التحتية ومزودو النماذج بشكل منفصل؛ وتدعو الصفحة أيضًا إلى التقدم للانضمام إلى مجموعة مختارة من شركاء التصميم
+- خصوصية الموقع: تسمّي السياسة (آخر تحديث لها 21 مايو 2026) Kreuzberg, Inc. جهةً مسؤولة عن المعالجة، وتشير إلى GDPR والقانون الألماني، وتقول إن التحليلات لا تعمل إلا بعد الموافقة؛ وتشمل الموقع والخدمات المستضافة ولا تذكر شيئًا عن إرسال المكتبة مفتوحة المصدر بيانات إلى الجهة المطورة
+- الأسعار هي أسعار القائمة لدى الجهة المطورة بالدولار الأمريكي دون تحويل، ولا تشمل الضرائب أو التغييرات اللاحقة. وبحسب وثائق الجهة المطورة، تضع صفحة العرض التجريبي حدًا للرفع قدره 10 ميغابايت.
+- تتعامل مع ملفات Hangul الكورية (.hwp أو .hwpx): يذكر README أنها مدعومة، لكن PromptQuorum لم يختبرها، فجرّب ملفاتك أولًا
+- تحتاج إلى أسعار Enterprise منشورة: تدرج صفحة الأسعار Enterprise بسعر مخصص
+- تحوّل ملفات PDF فقط: يغطي [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) خيارات محلية أضيق
+- **يسرد الدليل عدة محللات مستندات أخرى، ويتداخل Xberg أكثر مع الأدوات الخمس الأولى أدناه؛ أما Firecrawl وCognee وtxtai فتعمل قبله أو بعده.** لمقارنة جنبًا إلى جنب بين محللات PDF المحلية، راجع [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/ar/power-local-llm/docling-review)
+- محلل مستندات من IBM Research بمخرجات منظمة
+- [Unstructured](/ar/power-local-llm/unstructured-review)
+- مكتبة ETL تقسم الملفات إلى عناصر JSON
+- [Marker](/ar/power-local-llm/marker-review)
+- محوّل PDF إلى Markdown يحافظ على التخطيط والجداول
+- [MinerU](/ar/power-local-llm/mineru-review)
+- محلل بدمج الجداول عبر الصفحات وOCR
+- [OpenDataLoader PDF](/ar/power-local-llm/opendataloader-pdf-review)
+- محلل PDF بصناديق إحاطة لمسارات RAG
+- لا. يذكر دليل التثبيت، الذي قُرئ في 23 ديسمبر 2026، أن أجهزة Mac بمعالج Intel غير مدعومة؛ وهو يغطي Apple Silicon (arm64).
+- استخدم تثبيتًا محليًا لكل ما هو حساس. تذكر وثائق الجهة المطورة أن صفحة العرض التجريبي تعالج الملفات في متصفحك عبر WebAssembly وأن ملفك لا يغادر جهازك؛ ولم يختبر PromptQuorum ذلك ولم يفحص حركة الشبكة.
+- هل يمكن استخدام Xberg مجانًا؟
+- المكتبة مفتوحة المصدر بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن (ليست استشارة قانونية؛ راجع ملف LICENSE). وتبيع الجهة المطورة أيضًا خططًا للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إض
+- هل Xberg هو نفسه Kreuzberg؟
+- بحسب README، Xberg هو التكرار التالي لـ Kreuzberg، أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد. ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى xberg-io/xberg، ومستودع kreuzberg-lts مؤرشف.
+- هل يدعم Xberg تقنية OCR ولأي لغات؟
+- نعم. تذكر الوثائق Tesseract وPaddleOCR وغيرهما من واجهات OCR الخلفية. يسمّي دليل CLI لغات Tesseract برموز ISO 639-3 (مثل jpn) ولغات PaddleOCR بأسمائها (مثل korean). وبحسب دليل Docker، تتضمن الصور بيانات Tesseract للإنجليزية والإسبانية والفرنسية والألمانية والإيطالية والبرتغالية والصينية (المبسطة وال
+- هل يقرأ Xberg ملفات HWP الكورية؟
+- يذكر README صيغتي Hangul بامتدادي .hwp و.hwpx ضمن صيغ Office المدعومة، ولم يختبرها PromptQuorum. ويصف [منشور على braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) بتاريخ 3 ديسمبر 2026 اختبارًا أجراه القائمون على OpenDocKit لم يُرجع فيه Kreuzberg، وهو الاسم ال
+- هل يمكنني استخدام Xberg مع Open WebUI؟
+- يضبط [شرح من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) في وثائق Open WebUI، مذكورٌ أن فريق Open WebUI لا يدعمه، أداة Xberg كمحرك استخراج خارجي ويقول إنه اختُبر مع Xberg 1.5.5. ويقول أيضًا إن Xberg بدءًا من 1.5.0 يرفض الاستماع على 0.0.0.0 دون رمز API. ولم يشغّل PromptQuorum هذ
+- الموقع الرسمي مع نظرة عامة على المنتج؛ قُرئ في 23 ديسمبر 2026.
+- خطط Core وEarly Stage وPro وEnterprise؛ قُرئت في 23 ديسمبر 2026.
+- https://xberg.io/open-source
+- صفحة المصدر المفتوح لـ Xberg
+- اختبارات الجهة المطورة والتكاملات وملاحظات الترخيص؛ قُرئت في 23 ديسمبر 2026.
+- البيانات القانونية لـ Xberg
+- تذكر Kreuzberg, Inc. وعنوانًا في برلين؛ قُرئت في 23 ديسمبر 2026.
+- جمع بيانات الموقع وتحديد الجهة المسؤولة، آخر تحديث 21 مايو 2026؛ قُرئت في 23 ديسمبر 2026.
+- نظرة عامة ومراجع CLI واللغات؛ قُرئت في 23 ديسمبر 2026.
+- أوامر التثبيت ومتطلبات النظام ودعم المنصات؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/cli/usage/
+- دليل استخدام CLI لـ Xberg
+- رموز لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/docker/
+- محتوى الصور وبيانات لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/api-server/
+- ربط الخادم واشتراط رمز API؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/demo.html
+- صفحة العرض التجريبي لـ Xberg
+- ملاحظات عن المعالجة في المتصفح وحد الرفع؛ قُرئت في 23 ديسمبر 2026.
+- مستودع المصدر وREADME؛ ترخيص MIT؛ قُرئ عبر GitHub API في 23 ديسمبر 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- أحدث إصدار، نُشر في 30 نوفمبر 2026؛ قُرئ في 23 ديسمبر 2026.
+- مستودع مؤرشف لخط Kreuzberg السابق؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- شرح مجتمع Open WebUI لـ Xberg
+- شرح إعداد من طرف ثالث لا يدعمه فريق Open WebUI؛ قُرئ في 23 ديسمبر 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- منشور braindetox.kr عن اختبار المحوّلات
+- منشور بالكورية بتاريخ 3 ديسمبر 2026 عن اختبار OpenDocKit يشمل ملفات HWP؛ قُرئ في 23 ديسمبر 2026.
+- [مراجعة Docling](/ar/power-local-llm/docling-review) — محلل مفتوح المصدر لمهمة مشابهة هي تحويل المستندات إلى Markdown.
+- [مراجعة Unstructured](/ar/power-local-llm/unstructured-review) — مكتبة ETL للمستندات تقسم الملفات إلى عناصر منظمة.
+- [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) — مقارنة جنبًا إلى جنب بين محللات PDF المحلية.
+- **Xberg는 README에 따르면 116가지 파일 형식, 웹 페이지, 오디오, 코드에서 텍스트, 표, 메타데이터를 추출하는 MIT 라이선스 Rust 엔진입니다.** 개발자용 라이브러리(15개 언어 바인딩, CLI, REST 서버, MCP 서버)이며 데스크톱 앱이 아닙니다.
+- 개, 프로젝트 마지막 업데이트 2026년 12월 23일
+- 현재 릴리스: v1.5.5(2026년 11월 30일 공개)이므로 방치 프로젝트 경고는 해당하지 않습니다
+- 라이브러리는 MIT 라이선스로 무료입니다. 개발사의 [가격 페이지](https://xberg.io/pricing)(2026년 12월 23일에 읽은)에는 유료 자체 호스팅 플랜도 있습니다. Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다
+- 개, 2025년 1월 생성, 2026년 12월 23일 GitHub API로 읽은 값
+- 계보: README는 Xberg를 「Kreuzberg의 다음 반복」이자 같은 엔진을 「새 v1 계열로 다시 만들고 이름을 바꾼 것」이라고 설명합니다. 예전 kreuzberg-dev/kreuzberg 주소는 이곳으로 리디렉션되며, 별도 저장소 [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)는 보관 처리되어 있고 설명에서 구버전이며 Xberg로 대체되었다고 밝힙니다
+- 개발사: [사업자 정보 페이지](https://xberg.io/imprint)(2026년 12월 23일에 읽은)는 Xberg가 Kreuzberg, Inc.의 제품이라고 밝히고, 독일 베를린 주소와 책임자 한 명을 적었으며 등록 번호는 적지 않았습니다
+- 개발사 벤치마크: [오픈소스 페이지](https://xberg.io/open-source#benchmarks)는 2026년 10월 9일 실행 결과를 전하며, 텍스트가 내장된 PDF 8건과 스캔 문서 4건에서 텍스트 PDF 기준 Xberg는 중앙값 22ms, 텍스트 충실도 0.987, Docling은 14.5초, 0.951이라고 적었습니다. 개발사가 보고한 수치이며 PromptQuorum은 재현하지 않았고, 개발사는 일부 엔진에는 기록된 결과가 없다고 덧붙였습니다
+- README와 개발사의 [벤치마크](https://xberg.io/open-source#benchmarks)는 Xberg를 가장 빠르고 정밀한 오픈소스 PDF-Markdown 엔진이라고 소개합니다. 이는 공급사의 주장이며 PromptQuorum의 측정이 아닙니다. 형식 수도 서로 다릅니다. README와 문서는 116가지, 홈페이지와 가격·오픈소스 페이지는 112가지, GitHub 설명은 「100+」입니다.
+- **추출** — PDF, Office 파일(README는 한글 .hwp와 .hwpx를 포함해 나열합니다), 이미지, HTML, 이메일, 전자책, 학술 논문, 구조화 데이터를 읽으며 MIME 감지와 큰 입력에 대한 제한을 갖춥니다
+- **코드 인텔리전스** — README에 따르면 426개 프로그래밍 언어에서 함수, 클래스, 임포트, 심볼을 추출하며 RAG용으로 구문을 고려해 분할합니다
+- **연동** — 오픈소스 페이지는 LangChain, CrewAI, txtAI, SurrealDB, Open WebUI를 나열합니다. Open WebUI 문서에는 Open WebUI 팀이 지원하지 않는 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)이 있으며, Xberg를 외부 추출 엔진으로 설정합니다
+- **README와 문서에 따르면 추출, OCR, 레이아웃, ONNX 임베딩은 사용자의 CPU에서 실행되며, 네트워크는 호스팅 제공자를 고르거나 URL을 가져오거나 모델 가중치를 내려받을 때만 관여합니다.** 문서는 이 엔진을 GPU가 필요 없는 CPU 우선으로 설명합니다.
+- 개발사 설명: 브라우저에서 WebAssembly로 실행
+- 플랫폼: 사전 빌드 바이너리는 Linux(x86_64, aarch64), Windows, Apple Silicon을 지원하며, [설치 가이드](https://docs.xberg.io/getting-started/installation/)는 Intel Mac을 지원하지 않는다고 밝힙니다
+- 외부 제공자: 오픈소스 페이지에 따르면 사용자가 설정한 외부 모델 또는 OCR 제공자에 내용이 전달될 수 있으며, 라이브러리를 로컬에서 쓸 때는 Xberg 계정이나 API 키가 필요 없습니다
+- 문서에 따르면 일부 기능은 처음 사용할 때 Hugging Face에서 모델 가중치를 내려받으며(예: PaddleOCR, 음성 변환), allow_network를 false로 두고 캐시를 미리 채우면 오프라인 사용을 위해 자동 다운로드가 꺼집니다. 문서의 [데모 페이지](https://docs.xberg.io/demo.html)는 파일이 브라우저에서 WebAssembly로 처리되며 기기 밖으로 나가지 않는다고 설명하지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다. 문서는 선택형 OpenTe
+- `brew trust xberg-io/tap`
+- 설치 가이드에는 Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly, C 패키지와 Scoop, 설치 스크립트도 나옵니다. [v1.5.5 릴리스](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)에는 Linux, Apple Silicon, Windows용 CLI 압축 파일과 언어 바인딩 산출물이 있으며 데스크톱 설치 프로그램은 없습니다.
+- **라이브러리는 MIT 라이선스로 무료이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다. 개발사는 유료 자체 호스팅 플랜도 판매합니다.** 법률 자문이 아닙니다. [LICENSE 파일](https://github.com/xberg-io/xberg/blob/main/LICENSE)을 직접 읽어 보십시오. 아래 플랜과 가격은 [가격 페이지](https://xberg.io/pricing), [오픈소스 페이지](https://xberg.io/open-source), [개인정보 처리방침](https://xberg.io/priv
+- Core: 무료, MIT 라이선스, 자체 호스팅
+- Early Stage: 월 99달러(연간 결제), 자격이 되는 자기 자금 조달 및 프리시드 단계 기업용
+- Pro: 월 890달러(연간 결제). 모든 Pro 라이선스는 30일 무료 평가로 시작합니다
+- Enterprise: 가격은 문의, SAML/SCIM과 데이터 룸을 갖춘 분산 배포로 설명됩니다
+- 범위와 디자인 파트너: 구독은 Xberg 라이선스만 포함하며 인프라와 모델 제공자 비용은 별도입니다. 페이지는 선발된 디자인 파트너 그룹에 지원하도록 안내하기도 합니다
+- 웹사이트 개인정보: 처리방침(최종 갱신 2026년 5월 21일)은 Kreuzberg, Inc.를 관리자로 밝히고 GDPR과 독일 법을 언급하며 분석은 동의 후에만 실행된다고 설명합니다. 적용 대상은 웹사이트와 호스팅 서비스이며, 오픈소스 라이브러리가 개발사로 데이터를 보내는지는 언급하지 않습니다
+- 가격은 개발사가 미국 달러로 표시한 정가이며 환산하지 않았고, 세금과 이후 변경은 반영하지 않았습니다. 개발사 문서에 따르면 데모 페이지의 업로드 한도는 10MB입니다.
+- 한글 .hwp 또는 .hwpx 파일을 다룬다: README는 지원한다고 나열하지만 PromptQuorum은 테스트하지 않았으므로 먼저 자신의 파일로 시험해 보십시오
+- 공개된 Enterprise 가격이 필요하다: 가격 페이지는 Enterprise를 문의 가격으로 표시한다
+- PDF만 변환한다: [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)가 더 좁은 로컬 선택지를 다룬다
+- **디렉터리에는 다른 문서 파서도 여럿 있으며, Xberg는 아래 처음 다섯 도구와 가장 많이 겹칩니다. Firecrawl, Cognee, txtai는 그 앞이나 뒤에서 동작하는 도구입니다.** 로컬 PDF 파서를 나란히 비교한 글은 [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)를 보십시오.
+- [Docling](/ko/power-local-llm/docling-review)
+- IBM Research에서 시작된 문서 파서, 구조화 출력
+- [Unstructured](/ko/power-local-llm/unstructured-review)
+- 파일을 JSON 요소로 나누는 문서 ETL 라이브러리
+- [Marker](/ko/power-local-llm/marker-review)
+- 레이아웃과 표를 유지하는 PDF-Markdown 변환기
+- [MinerU](/ko/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ko/power-local-llm/opendataloader-pdf-review)
+- 아니요. 2026년 12월 23일에 읽은 설치 가이드는 Intel Mac을 지원하지 않는다고 밝히며, 지원 대상은 Apple Silicon(arm64)입니다.
+- 민감한 자료는 로컬 설치로 처리하십시오. 개발사 문서는 데모 페이지가 파일을 브라우저에서 WebAssembly로 처리하며 파일이 기기 밖으로 나가지 않는다고 밝히지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다.
+- 오픈소스 라이브러리는 MIT 라이선스이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다(법률 자문이 아니므로 LICENSE 파일을 확인하십시오). 개발사는 자체 호스팅 플랜도 판매합니다. 2026년 12월 23일에 읽은 가격 페이지에 따르면 Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다.
+- Xberg와 Kreuzberg는 같은 것인가요?
+- README에 따르면 Xberg는 Kreuzberg의 다음 반복으로, 새 v1 계열로 다시 만들고 이름을 바꾼 것입니다. 예전 kreuzberg-dev/kreuzberg 주소는 xberg-io/xberg로 리디렉션되고, kreuzberg-lts 저장소는 보관 처리되었습니다.
+- Xberg는 OCR을 지원하나요? 한국어도 되나요?
+- 예. 문서는 Tesseract, PaddleOCR 등 OCR 백엔드를 나열합니다. CLI 가이드는 Tesseract 언어를 ISO 639-3 코드(예: jpn)로, PaddleOCR 언어를 이름(한국어는 korean)으로 지정한다고 설명합니다. Docker 가이드에 따르면 모든 이미지에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어(간체와 번체), 일본어, 아랍어, 러시아어, 힌디어용 Tesseract 데이터가 들어 있고, 한국어(kor)용 Tesseract 데이터는 -best 이미지에만 추가되며 jpn_v
+- Xberg는 한국의 HWP 파일을 읽을 수 있나요?
+- README는 한글 .hwp와 .hwpx를 지원하는 Office 문서 형식으로 나열하며, PromptQuorum은 이를 테스트하지 않았습니다. 2026년 12월 3일자 [braindetox.kr 글](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)은 OpenDocKit 메인테이너들이 만든 벤치마크에서 이전 이름인 Kreuzberg가 .hwp 시험 파일 44건과 .hwpx 시험 파일 49건 어느 것에도 텍스트를 돌려주지 않았다고 전합니다. 의존하기
+- Xberg를 Open WebUI와 함께 쓸 수 있나요?
+- Open WebUI 문서에 있는, Open WebUI 팀이 지원하지 않는다고 표시된 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)은 Xberg를 외부 추출 엔진으로 설정하며 Xberg 1.5.5로 테스트했다고 밝힙니다. 또한 Xberg 1.5.0 이상은 API 토큰 없이 0.0.0.0에서 수신하기를 거부한다고 설명합니다. PromptQuorum은 이 구성을 실행하지 않았습니다.
+- 제품 개요가 있는 공식 사이트, 2026년 12월 23일에 읽음.
+- Core, Early Stage, Pro, Enterprise 플랜, 2026년 12월 23일에 읽음.
+- https://xberg.io/open-source
+- 개발사 벤치마크, 연동, 라이선스 안내, 2026년 12월 23일에 읽음.
+- Kreuzberg, Inc.와 베를린 주소를 밝힘, 2026년 12월 23일에 읽음.
+- 웹사이트 데이터 수집과 관리자 명시, 최종 갱신 2026년 5월 21일, 2026년 12월 23일에 읽음.
+- 개요, CLI와 언어 레퍼런스, 2026년 12월 23일에 읽음.
+- 설치 명령, 시스템 요구 사항, 플랫폼 지원, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/cli/usage/
+- OCR 언어 코드, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/docker/
+- 이미지 구성과 OCR 언어 데이터, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/api-server/
+- 서버 바인딩과 API 토큰 요건, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/demo.html
+- 브라우저 내 처리와 업로드 한도 안내, 2026년 12월 23일에 읽음.
+- 소스 저장소와 README, MIT 라이선스, 2026년 12월 23일 GitHub API로 읽음.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 최신 릴리스, 2026년 11월 30일 공개, 2026년 12월 23일에 읽음.
+- 예전 Kreuzberg 계열의 보관된 저장소, 2026년 12월 23일에 읽음.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg용 Open WebUI 커뮤니티 튜토리얼
+- 제3자 설정 튜토리얼, Open WebUI 팀 지원 대상 아님, 2026년 12월 23일에 읽음.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- HWP 파일을 포함한 OpenDocKit 벤치마크를 다룬 2026년 12월 3일자 한국어 글, 2026년 12월 23일에 읽음.
+- [Docling 리뷰](/ko/power-local-llm/docling-review) — 문서를 Markdown으로 바꾸는 비슷한 작업을 하는 오픈소스 파서.
+- [Unstructured 리뷰](/ko/power-local-llm/unstructured-review) — 파일을 구조화된 요소로 나누는 문서 ETL 라이브러리.
+- [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared) — 로컬 PDF 파서를 나란히 비교한 글.
+
+## 2026-12-23 (vs origin/main)
+- **Xberg is an MIT-licensed Rust engine that, per its README, extracts text, tables and metadata from 116 file formats, web pages, audio and code.** It is a developer library (15 language bindings, CLI, REST server, MCP server), not a desktop app.
+-  GitHub stars, last upstream update on 23 December 2026
+- Current release: v1.5.5, published 30 November 2026, so no stale-project warning applies
+- The library is free under the MIT licence; the maker\'s [pricing page](https://xberg.io/pricing), read on 23 December 2026, also lists paid self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on request
+-  stars, created in January 2025, read via the GitHub API on 23 December 2026
+- Lineage: the README states that Xberg "is the next iteration of Kreuzberg" and the same engine "rebuilt and rebranded under a fresh v1 line"; the old kreuzberg-dev/kreuzberg address now redirects here, and the separate [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) repository is arc
+- Maker: the [imprint](https://xberg.io/imprint), read on 23 December 2026, says Xberg is a product of Kreuzberg, Inc., gives a Berlin, Germany address and names one person as responsible; it lists no registration number
+- Maker benchmark: the [open-source page](https://xberg.io/open-source#benchmarks) reports a run of 9 October 2026 on 8 PDFs with embedded text and 4 scanned documents; on the text PDFs it lists Xberg at a 22 ms median and 0.987 text fidelity, against 14.5 s and 0.951 for Docling. These are developer-
+- The README and the maker\'s [benchmarks](https://xberg.io/open-source#benchmarks) call Xberg the fastest and most precise open-source PDF-to-Markdown engine. Those are vendor claims, not PromptQuorum measurements. The format counts disagree: the README and documentation say 116, the homepage, pricin
+- **Extract** — read PDFs, Office files (the README lists Hangul .hwp and .hwpx among them), images, HTML, e-mail, e-books, scientific papers and structured data, with MIME detection and limits for large inputs
+- **Code intelligence** — functions, classes, imports and symbols from 426 programming languages, per the README, with syntax-aware chunking for RAG
+- **Integrate** — the open-source page lists LangChain, CrewAI, txtAI, SurrealDB and Open WebUI; the Open WebUI documentation hosts a [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), not supported by the Open WebUI team, that sets Xberg up as an external extraction engine
+- **Per the README and docs, extraction, OCR, layout and ONNX embeddings run on your own CPU; the network is involved only where you choose a hosted provider, fetch a URL or download model weights.** The docs describe the engine as CPU-first with no GPU required.
+- Maker says: in your browser via WebAssembly
+- Platforms: prebuilt binaries cover Linux (x86_64, aarch64), Windows and Apple Silicon; the [installation guide](https://docs.xberg.io/getting-started/installation/) says Intel Macs are not supported
+- Remote providers: the open-source page says content can reach a remote model or OCR provider you configure, and that local library use needs no Xberg account or API key
+- Per the docs, some features download model weights from Hugging Face on first use (for example PaddleOCR and transcription), and setting allow_network to false with a pre-filled cache disables automatic downloads for air-gapped use. The docs\' [demo page](https://docs.xberg.io/demo.html) says files 
+- `brew trust xberg-io/tap`
+- The install guide also lists Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly and C packages, plus Scoop and an install script. The [v1.5.5 release](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) carries CLI archives for Linux, Apple Silicon and Windows plus langu
+- **The library is free under the MIT licence, which allows commercial use if you keep the copyright and permission notices; the maker also sells paid self-hosted plans.** This is not legal advice: read the [LICENSE file](https://github.com/xberg-io/xberg/blob/main/LICENSE) yourself. Plans and prices 
+- Core: free, MIT-licensed and self-hosted
+- Early Stage: $99 a month billed annually, for eligible bootstrapped and pre-seed companies
+- Pro: $890 a month billed annually; every Pro licence starts with a free 30-day evaluation
+- Enterprise: custom pricing, described as a distributed deployment with SAML/SCIM and data rooms
+- Scope and design partners: a subscription covers Xberg licensing only, with infrastructure and model providers paid separately; the page also invites applications to a curated cohort of design partners
+- Website privacy: the policy, last updated 21 May 2026, names Kreuzberg, Inc. as controller, cites the GDPR and German law, and says analytics run only after consent; it covers the website and hosted services and makes no statement about the open-source library sending data to the maker
+- Prices are the maker\'s list prices in US dollars, not converted; taxes and later changes are not covered. The maker\'s docs say the demo page caps uploads at 10 MB.
+- Work with Korean Hangul .hwp or .hwpx files: the README lists them as supported, but PromptQuorum did not test them, so try your own files first
+- Need published Enterprise pricing: the pricing page lists Enterprise as custom
+- Only convert PDFs: [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) covers narrower local options
+- **The directory lists several other document parsers, and Xberg overlaps most with the first five tools below; Firecrawl, Cognee and txtai work upstream or downstream of it.** For a side-by-side of local PDF parsers, see [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/power-local-llm/docling-review)
+- Document parser with IBM Research origins and structured output
+- [Unstructured](/power-local-llm/unstructured-review)
+- Document ETL library that splits files into JSON elements
+- [Marker](/power-local-llm/marker-review)
+- PDF-to-Markdown converter that keeps layout and tables
+- [MinerU](/power-local-llm/mineru-review)
+- Parser with cross-page table merging and OCR
+- [OpenDataLoader PDF](/power-local-llm/opendataloader-pdf-review)
+- PDF parser with bounding boxes for RAG pipelines
+- No. The installation guide, read on 23 December 2026, says Intel Macs are not supported; it covers Apple Silicon (arm64).
+- Use a local install for anything sensitive. The maker\'s docs say the demo page processes files in your browser via WebAssembly and that your file never leaves your device; PromptQuorum did not test this or examine network traffic.
+- The open-source library is MIT-licensed, which allows commercial use if you keep the copyright and permission notices (not legal advice; check the LICENSE file). The maker also sells self-hosted plans: Early Stage at $99 a month and Pro at $890 a month, both billed annually, plus Enterprise on reque
+- Is Xberg the same as Kreuzberg?
+- Per the README, Xberg is the next iteration of Kreuzberg, rebuilt and rebranded under a fresh v1 line. The old kreuzberg-dev/kreuzberg address redirects to xberg-io/xberg, and the kreuzberg-lts repository is archived.
+- Does Xberg do OCR, and for which languages?
+- Yes. The docs list Tesseract, PaddleOCR and other OCR backends. The CLI guide names Tesseract languages by ISO 639-3 code (for example jpn) and PaddleOCR languages by name (for example korean). The Docker guide says the images include Tesseract data for English, Spanish, French, German, Italian, Por
+- Does Xberg read Korean HWP files?
+- The README lists Hangul .hwp and .hwpx among supported Office document formats, and PromptQuorum did not test them. A [post on braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) dated 3 December 2026 describes a benchmark by the OpenDocKit maintainers in which
+- Can I use Xberg with Open WebUI?
+- A [community tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in the Open WebUI documentation, noted as not supported by the Open WebUI team, sets Xberg up as an external extraction engine and says it was tested with Xberg 1.5.5. It adds that, from version 1.5.0, Xberg will not acc
+- Official site with product overview; read on 23 December 2026.
+- Core, Early Stage, Pro and Enterprise plans; read on 23 December 2026.
+- https://xberg.io/open-source
+- Maker benchmarks, integrations and licence notes; read on 23 December 2026.
+- Names Kreuzberg, Inc. and a Berlin address; read on 23 December 2026.
+- Website data collection and controller statement, last updated 21 May 2026; read on 23 December 2026.
+- Overview, CLI and language references; read on 23 December 2026.
+- Install commands, system requirements and platform support; read on 23 December 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR language codes; read on 23 December 2026.
+- https://docs.xberg.io/guides/docker/
+- Image contents and OCR language data; read on 23 December 2026.
+- https://docs.xberg.io/guides/api-server/
+- Server binding and API token requirement; read on 23 December 2026.
+- https://docs.xberg.io/demo.html
+- Demo notes on browser processing and upload limit; read on 23 December 2026.
+- Source repository and README; MIT licence; read via the GitHub API on 23 December 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Latest release, published 30 November 2026; read on 23 December 2026.
+- Archived repository for the former Kreuzberg line; read on 23 December 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open WebUI community tutorial for Xberg
+- Third-party setup tutorial, not supported by the Open WebUI team; read on 23 December 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr converter benchmark post
+- Korean-language post of 3 December 2026 on an OpenDocKit benchmark including HWP files; read on 23 December 2026.
+- [Docling Review](/power-local-llm/docling-review) — an open-source parser that covers a similar document-to-Markdown job.
+- [Unstructured Review](/power-local-llm/unstructured-review) — a document ETL library that splits files into structured elements.
+- [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) — a side-by-side of local PDF parsers.
+- **Xberg ist eine MIT-lizenzierte Rust-Engine, die laut README Text, Tabellen und Metadaten aus 116 Dateiformaten, Webseiten, Audio und Code extrahiert.** Sie ist eine Entwicklerbibliothek (15 Sprachanbindungen, CLI, REST-Server, MCP-Server), keine Desktop-App.
+-  GitHub-Sterne, letztes Upstream-Update am 23. Dezember 2026
+- Aktuelle Version: v1.5.5, veröffentlicht am 30. November 2026, daher gilt keine Warnung vor einem veralteten Projekt
+- Die Bibliothek ist unter der MIT-Lizenz kostenlos; die [Preisseite](https://xberg.io/pricing) des Herstellers (gelesen am 23. Dezember 2026) nennt zusätzlich bezahlte Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US-Dollar pro Monat, jeweils jährlich abgerechnet, dazu Enterprise au
+-  Sterne, im Januar 2025 angelegt, am 23. Dezember 2026 über die GitHub-API gelesen
+- Herkunft: Das README nennt Xberg „die nächste Iteration von Kreuzberg“ und dieselbe Engine „neu aufgebaut und unter einer frischen v1-Linie umbenannt“; die alte Adresse kreuzberg-dev/kreuzberg leitet hierher weiter, und das separate Repository [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzbe
+- Hersteller: Das [Impressum](https://xberg.io/imprint) (gelesen am 23. Dezember 2026) nennt Xberg ein Produkt von Kreuzberg, Inc., gibt eine Berliner Adresse in Deutschland an und benennt eine verantwortliche Person; eine Registernummer steht dort nicht
+- Hersteller-Benchmark: Die [Open-Source-Seite](https://xberg.io/open-source#benchmarks) nennt einen Lauf vom 9. Oktober 2026 mit 8 PDFs mit eingebettetem Text und 4 gescannten Dokumenten; bei den Text-PDFs führt sie Xberg mit 22 ms Median und 0,987 Textgenauigkeit auf, Docling mit 14,5 s und 0,951. D
+- Das README und die [Benchmarks](https://xberg.io/open-source#benchmarks) des Herstellers bezeichnen Xberg als die schnellste und präziseste Open-Source-Engine für PDF-zu-Markdown. Das sind Herstellerangaben, keine Messungen von PromptQuorum. Die Formatzahlen widersprechen sich: README und Dokumentat
+- **Extrahieren** — liest PDFs, Office-Dateien (das README nennt darunter Hangul .hwp und .hwpx), Bilder, HTML, E-Mails, E-Books, wissenschaftliche Artikel und strukturierte Daten, mit MIME-Erkennung und Grenzen für große Eingaben
+- **Code-Intelligenz** — Funktionen, Klassen, Importe und Symbole aus 426 Programmiersprachen laut README, mit syntaxbewusstem Chunking für RAG
+- **Einbinden** — die Open-Source-Seite nennt LangChain, CrewAI, txtAI, SurrealDB und Open WebUI; die Open-WebUI-Dokumentation enthält ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg), das vom Open-WebUI-Team nicht unterstützt wird und Xberg als externe Extraktions-Eng
+- **Laut README und Dokumentation laufen Extraktion, OCR, Layout und ONNX-Embeddings auf Ihrer eigenen CPU; das Netzwerk kommt nur ins Spiel, wenn Sie einen gehosteten Anbieter wählen, eine URL abrufen oder Modellgewichte herunterladen.** Die Dokumentation beschreibt die Engine als CPU-first, ohne GPU
+- Laut Hersteller: im Browser via WebAssembly
+- Plattformen: Vorgefertigte Binaries gibt es für Linux (x86_64, aarch64), Windows und Apple Silicon; laut [Installationsanleitung](https://docs.xberg.io/getting-started/installation/) werden Intel-Macs nicht unterstützt
+- Externe Anbieter: Laut Open-Source-Seite kann Inhalt zu einem von Ihnen konfigurierten externen Modell- oder OCR-Anbieter gelangen; die lokale Nutzung der Bibliothek braucht kein Xberg-Konto und keinen API-Schlüssel
+- Laut Dokumentation laden einige Funktionen Modellgewichte bei der ersten Nutzung von Hugging Face (zum Beispiel PaddleOCR und Transkription), und mit allow_network auf false und einem vorab gefüllten Cache werden automatische Downloads für den Offline-Betrieb abgeschaltet. Die [Demo-Seite](https://d
+- CLI (Homebrew), Schritt 1
+- `brew trust xberg-io/tap`
+- CLI (Homebrew), Schritt 2
+- Die Installationsanleitung nennt außerdem Pakete für Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly und C sowie Scoop und ein Installationsskript. Das [Release v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) enthält CLI-Archive für Linux, Apple Silicon un
+- **Die Bibliothek ist unter der MIT-Lizenz kostenlos, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten; der Hersteller verkauft zusätzlich bezahlte Self-Hosted-Pläne.** Das ist keine Rechtsberatung: Lesen Sie die [LICENSE-Datei](https://github.com/xberg-io/x
+- Core: kostenlos, MIT-lizenziert und selbst gehostet
+- Early Stage: 99 US-Dollar pro Monat bei jährlicher Abrechnung, für berechtigte Bootstrapped- und Pre-Seed-Unternehmen
+- Pro: 890 US-Dollar pro Monat bei jährlicher Abrechnung; jede Pro-Lizenz beginnt mit einer kostenlosen 30-Tage-Evaluierung
+- Enterprise: Preis auf Anfrage, beschrieben als verteilter Betrieb mit SAML/SCIM und Data Rooms
+- Umfang und Design-Partner: Ein Abonnement deckt nur die Xberg-Lizenz ab, Infrastruktur und Modellanbieter werden separat bezahlt; die Seite lädt außerdem zur Bewerbung für eine ausgewählte Gruppe von Design-Partnern ein
+- Website-Datenschutz: Die Erklärung (Stand 21. Mai 2026) nennt Kreuzberg, Inc. als Verantwortlichen, verweist auf die DSGVO und deutsches Recht und sagt, Analysen liefen nur nach Einwilligung; sie gilt für die Website und gehostete Dienste und äußert sich nicht dazu, ob die Open-Source-Bibliothek Dat
+- Die Preise sind Listenpreise des Herstellers in US-Dollar, nicht umgerechnet; Steuern und spätere Änderungen sind nicht erfasst. Laut Dokumentation begrenzt die Demo-Seite Uploads auf 10 MB.
+- Koreanische Hangul-Dateien (.hwp oder .hwpx) verarbeiten: Das README nennt sie als unterstützt, PromptQuorum hat sie aber nicht getestet, also probieren Sie zuerst Ihre eigenen Dateien aus
+- Veröffentlichte Enterprise-Preise brauchen: Die Preisseite führt Enterprise als Preis auf Anfrage
+- Nur PDFs umwandeln: [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) behandelt engere lokale Optionen
+- **Das Verzeichnis führt mehrere weitere Dokumenten-Parser, und Xberg überschneidet sich am stärksten mit den ersten fünf Tools unten; Firecrawl, Cognee und txtai arbeiten ihm vor oder nach.** Einen direkten Vergleich lokaler PDF-Parser finden Sie unter [Lokale PDF-Parser im Vergleich](/de/power-loca
+- [Docling](/de/power-local-llm/docling-review)
+- Dokumenten-Parser mit IBM-Research-Wurzeln und strukturierter Ausgabe
+- [Unstructured](/de/power-local-llm/unstructured-review)
+- Dokumenten-ETL-Bibliothek, die Dateien in JSON-Elemente zerlegt
+- [Marker](/de/power-local-llm/marker-review)
+- PDF-zu-Markdown-Konverter, der Layout und Tabellen erhält
+- [MinerU](/de/power-local-llm/mineru-review)
+- Parser mit seitenübergreifender Tabellenzusammenführung und OCR
+- [OpenDataLoader PDF](/de/power-local-llm/opendataloader-pdf-review)
+- PDF-Parser mit Bounding Boxes für RAG-Pipelines
+- Nein. Laut Installationsanleitung (gelesen am 23. Dezember 2026) werden Intel-Macs nicht unterstützt; sie deckt Apple Silicon (arm64) ab.
+- Nutzen Sie für Sensibles eine lokale Installation. Laut Dokumentation des Herstellers verarbeitet die Demo-Seite Dateien im Browser per WebAssembly, und Ihre Datei verlässt Ihr Gerät nicht; PromptQuorum hat das nicht getestet und den Netzwerkverkehr nicht untersucht.
+- Ist Xberg kostenlos nutzbar?
+- Die Open-Source-Bibliothek steht unter der MIT-Lizenz, die kommerzielle Nutzung erlaubt, wenn Sie die Copyright- und Erlaubnishinweise beibehalten (keine Rechtsberatung; prüfen Sie die LICENSE-Datei). Der Hersteller verkauft außerdem Self-Hosted-Pläne: Early Stage für 99 US-Dollar und Pro für 890 US
+- Ist Xberg dasselbe wie Kreuzberg?
+- Laut README ist Xberg die nächste Iteration von Kreuzberg, neu aufgebaut und unter einer frischen v1-Linie umbenannt. Die alte Adresse kreuzberg-dev/kreuzberg leitet auf xberg-io/xberg weiter, und das Repository kreuzberg-lts ist archiviert.
+- Kann Xberg OCR, und für welche Sprachen?
+- Ja. Die Dokumentation nennt Tesseract, PaddleOCR und weitere OCR-Backends. Die CLI-Anleitung benennt Tesseract-Sprachen mit ISO-639-3-Codes (zum Beispiel jpn) und PaddleOCR-Sprachen mit Namen (zum Beispiel korean). Laut Docker-Anleitung enthalten die Images Tesseract-Daten für Englisch, Spanisch, Fr
+- Liest Xberg koreanische HWP-Dateien?
+- Das README nennt Hangul .hwp und .hwpx unter den unterstützten Office-Formaten; PromptQuorum hat sie nicht getestet. Ein [Beitrag auf braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) vom 3. Dezember 2026 beschreibt einen Benchmark der OpenDocKit-Maintainer, 
+- Kann ich Xberg mit Open WebUI nutzen?
+- Ein [Community-Tutorial](https://docs.openwebui.com/tutorials/integrations/xberg) in der Open-WebUI-Dokumentation, das vom Open-WebUI-Team nicht unterstützt wird, richtet Xberg als externe Extraktions-Engine ein und nennt Xberg 1.5.5 als getestete Version. Es sagt außerdem, dass Xberg ab 1.5.0 das L
+- Offizielle Website mit Produktüberblick; gelesen am 23. Dezember 2026.
+- Pläne Core, Early Stage, Pro und Enterprise; gelesen am 23. Dezember 2026.
+- https://xberg.io/open-source
+- Hersteller-Benchmarks, Integrationen und Lizenzhinweise; gelesen am 23. Dezember 2026.
+- Nennt Kreuzberg, Inc. und eine Berliner Adresse; gelesen am 23. Dezember 2026.
+- Datenerhebung auf der Website und Angabe des Verantwortlichen, Stand 21. Mai 2026; gelesen am 23. Dezember 2026.
+- Überblick, CLI- und Sprachreferenzen; gelesen am 23. Dezember 2026.
+- Installationsbefehle, Systemanforderungen und Plattformunterstützung; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/cli/usage/
+- OCR-Sprachcodes; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/docker/
+- Inhalt der Images und OCR-Sprachdaten; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/guides/api-server/
+- Xberg-API-Server-Anleitung
+- Bindung des Servers und API-Token-Pflicht; gelesen am 23. Dezember 2026.
+- https://docs.xberg.io/demo.html
+- Hinweise zur Browserverarbeitung und zum Upload-Limit; gelesen am 23. Dezember 2026.
+- Quell-Repository und README; MIT-Lizenz; über die GitHub-API gelesen am 23. Dezember 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Neuestes Release, veröffentlicht am 30. November 2026; gelesen am 23. Dezember 2026.
+- Archiviertes Repository der früheren Kreuzberg-Linie; gelesen am 23. Dezember 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Open-WebUI-Community-Tutorial zu Xberg
+- Setup-Tutorial Dritter, vom Open-WebUI-Team nicht unterstützt; gelesen am 23. Dezember 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.kr-Beitrag zum Konverter-Benchmark
+- Koreanischsprachiger Beitrag vom 3. Dezember 2026 zu einem OpenDocKit-Benchmark mit HWP-Dateien; gelesen am 23. Dezember 2026.
+- [Docling Review](/de/power-local-llm/docling-review) — ein Open-Source-Parser für eine ähnliche Aufgabe, Dokumente in Markdown umzuwandeln.
+- [Unstructured Review](/de/power-local-llm/unstructured-review) — eine Dokumenten-ETL-Bibliothek, die Dateien in strukturierte Elemente zerlegt.
+- [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) — ein direkter Vergleich lokaler PDF-Parser.
+- **Xberg es un motor en Rust con licencia MIT que, según su README, extrae texto, tablas y metadatos de 116 formatos de archivo, páginas web, audio y código.** Es una biblioteca para desarrolladores (15 enlaces, CLI, servidor REST, servidor MCP), no una aplicación de escritorio.
+-  estrellas en GitHub, última actualización del proyecto el 23 de diciembre de 2026
+- Versión actual: v1.5.5, publicada el 30 de noviembre de 2026, por lo que no se aplica ninguna advertencia de proyecto abandonado
+- La biblioteca es gratuita con licencia MIT; la [página de precios](https://xberg.io/pricing) del desarrollador (leída el 23 de diciembre de 2026) lista además planes de pago autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al mes, ambos facturados anualmente, y Enterprise bajo p
+-  estrellas, creado en enero de 2025, leído con la API de GitHub el 23 de diciembre de 2026
+- Origen: el README afirma que Xberg «es la siguiente iteración de Kreuzberg» y el mismo motor «reconstruido y renombrado bajo una nueva línea v1»; la antigua dirección kreuzberg-dev/kreuzberg redirige aquí, y el repositorio aparte [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) está a
+- Desarrollador: el [aviso legal](https://xberg.io/imprint) (leído el 23 de diciembre de 2026) indica que Xberg es un producto de Kreuzberg, Inc., da una dirección en Berlín, Alemania, y nombra a una persona responsable; no figura número de registro
+- Benchmark del desarrollador: la [página de código abierto](https://xberg.io/open-source#benchmarks) informa de una ejecución del 9 de octubre de 2026 con 8 PDF con texto incrustado y 4 documentos escaneados; en los PDF con texto indica para Xberg una mediana de 22 ms y una fidelidad de texto de 0,98
+- El README y los [benchmarks](https://xberg.io/open-source#benchmarks) del desarrollador califican a Xberg como el motor de código abierto de PDF a Markdown más rápido y preciso. Son afirmaciones del proveedor, no mediciones de PromptQuorum. Las cifras de formatos no coinciden: el README y la documen
+- **Extraer** — lee PDF, archivos de Office (el README menciona entre ellos Hangul .hwp y .hwpx), imágenes, HTML, correo electrónico, libros electrónicos, artículos científicos y datos estructurados, con detección MIME y límites para entradas grandes
+- **Inteligencia de código** — funciones, clases, importaciones y símbolos de 426 lenguajes de programación según el README, con fragmentación consciente de la sintaxis para RAG
+- **Integrar** — la página de código abierto menciona LangChain, CrewAI, txtAI, SurrealDB y Open WebUI; la documentación de Open WebUI aloja un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg), sin respaldo del equipo de Open WebUI, que configura Xberg como motor de 
+- **Según el README y la documentación, la extracción, el OCR, el diseño y los embeddings ONNX se ejecutan en tu propia CPU; la red solo interviene si eliges un proveedor alojado, descargas una URL o bajas pesos de modelos.** La documentación describe el motor como orientado a CPU, sin GPU obligatoria
+- Según el desarrollador: en tu navegador con WebAssembly
+- Plataformas: los binarios precompilados cubren Linux (x86_64, aarch64), Windows y Apple Silicon; según la [guía de instalación](https://docs.xberg.io/getting-started/installation/), los Mac con Intel no son compatibles
+- Proveedores remotos: según la página de código abierto, el contenido puede llegar a un proveedor remoto de modelos u OCR que tú configures, y el uso local de la biblioteca no requiere cuenta de Xberg ni clave de API
+- Según la documentación, algunas funciones descargan pesos de modelos de Hugging Face en el primer uso (por ejemplo PaddleOCR y la transcripción), y con allow_network en false y una caché rellenada de antemano se desactivan las descargas automáticas para uso sin conexión. La [página de demo](https://
+- `brew trust xberg-io/tap`
+- La guía de instalación también lista paquetes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly y C, además de Scoop y un script de instalación. La [versión v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) incluye archivos de la CLI para Linux, Apple Sil
+- **La biblioteca es gratuita con licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso; el desarrollador también vende planes de pago autoalojados.** Esto no es asesoramiento jurídico: lee tú mismo el [archivo LICENSE](https://github.com/xberg-io/xberg/blob/main
+- Core: gratuito, con licencia MIT y autoalojado
+- Early Stage: 99 dólares al mes facturados anualmente, para empresas elegibles sin financiación externa o en fase pre-seed
+- Pro: 890 dólares al mes facturados anualmente; cada licencia Pro empieza con una evaluación gratuita de 30 días
+- Enterprise: precio a medida, descrito como despliegue distribuido con SAML/SCIM y salas de datos
+- Alcance y socios de diseño: la suscripción cubre solo la licencia de Xberg; la infraestructura y los proveedores de modelos se pagan aparte; la página también invita a solicitar entrar en un grupo selecto de socios de diseño
+- Privacidad del sitio web: la política (última actualización: 21 de mayo de 2026) nombra a Kreuzberg, Inc. como responsable, cita el RGPD y la ley alemana, y dice que el análisis solo se ejecuta con consentimiento; cubre el sitio web y los servicios alojados y no dice nada sobre si la biblioteca de c
+- Los precios son precios de lista del desarrollador en dólares estadounidenses, sin convertir; no incluyen impuestos ni cambios posteriores. Según la documentación del desarrollador, la página de demo limita las subidas a 10 MB.
+- Trabajas con archivos coreanos Hangul .hwp o .hwpx: el README los indica como compatibles, pero PromptQuorum no los probó, así que prueba primero tus propios archivos
+- Necesitas precios de Enterprise publicados: la página de precios lo lista como precio a medida
+- Solo conviertes PDF: [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) cubre opciones locales más específicas
+- **El directorio lista varios otros analizadores de documentos, y Xberg se solapa sobre todo con las cinco primeras herramientas de abajo; Firecrawl, Cognee y txtai trabajan antes o después de él.** Para una comparación lado a lado de analizadores de PDF locales, consulta [Analizadores de PDF locales
+- [Docling](/es/power-local-llm/docling-review)
+- Analizador con origen en IBM Research y salida estructurada
+- [Unstructured](/es/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide archivos en elementos JSON
+- [Marker](/es/power-local-llm/marker-review)
+- Conversor de PDF a Markdown que conserva diseño y tablas
+- [MinerU](/es/power-local-llm/mineru-review)
+- Analizador con unión de tablas entre páginas y OCR
+- [OpenDataLoader PDF](/es/power-local-llm/opendataloader-pdf-review)
+- Analizador de PDF con cuadros delimitadores para RAG
+- No. La guía de instalación, leída el 23 de diciembre de 2026, dice que los Mac con Intel no son compatibles; cubre Apple Silicon (arm64).
+- Usa una instalación local para lo sensible. La documentación del desarrollador dice que la página de demo procesa los archivos en tu navegador con WebAssembly y que tu archivo no sale de tu dispositivo; PromptQuorum no lo probó ni examinó el tráfico de red.
+- ¿Se puede usar Xberg gratis?
+- La biblioteca de código abierto tiene licencia MIT, que permite el uso comercial si conservas los avisos de copyright y de permiso (no es asesoramiento jurídico; revisa el archivo LICENSE). El desarrollador también vende planes autoalojados: Early Stage por 99 dólares al mes y Pro por 890 dólares al
+- ¿Xberg es lo mismo que Kreuzberg?
+- Según el README, Xberg es la siguiente iteración de Kreuzberg, reconstruida y renombrada bajo una nueva línea v1. La antigua dirección kreuzberg-dev/kreuzberg redirige a xberg-io/xberg, y el repositorio kreuzberg-lts está archivado.
+- ¿Xberg hace OCR y para qué idiomas?
+- Sí. La documentación lista Tesseract, PaddleOCR y otros motores de OCR. La guía de la CLI nombra los idiomas de Tesseract con códigos ISO 639-3 (por ejemplo jpn) y los de PaddleOCR por nombre (por ejemplo korean). Según la guía de Docker, las imágenes incluyen datos de Tesseract para inglés, español
+- ¿Xberg lee archivos HWP coreanos?
+- El README incluye Hangul .hwp y .hwpx entre los formatos de Office compatibles, y PromptQuorum no los probó. Una [publicación de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) del 3 de diciembre de 2026 describe un benchmark de los mantenedores de OpenDocK
+- ¿Puedo usar Xberg con Open WebUI?
+- Un [tutorial de la comunidad](https://docs.openwebui.com/tutorials/integrations/xberg) en la documentación de Open WebUI, indicado como sin respaldo del equipo de Open WebUI, configura Xberg como motor de extracción externo y dice que se probó con Xberg 1.5.5. También dice que Xberg 1.5.0 o posterio
+- Sitio oficial con la descripción del producto; leído el 23 de diciembre de 2026.
+- Planes Core, Early Stage, Pro y Enterprise; leído el 23 de diciembre de 2026.
+- https://xberg.io/open-source
+- Página de código abierto de Xberg
+- Benchmarks del desarrollador, integraciones y notas de licencia; leído el 23 de diciembre de 2026.
+- Nombra a Kreuzberg, Inc. y una dirección en Berlín; leído el 23 de diciembre de 2026.
+- Recogida de datos del sitio web y responsable del tratamiento, última actualización: 21 de mayo de 2026; leído el 23 de diciembre de 2026.
+- Resumen y referencias de la CLI y de los lenguajes; leído el 23 de diciembre de 2026.
+- Comandos de instalación, requisitos del sistema y compatibilidad de plataformas; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guía de uso de la CLI de Xberg
+- Códigos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenido de las imágenes y datos de idioma de OCR; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guía del servidor de API de Xberg
+- Enlace del servidor y requisito de token de API; leído el 23 de diciembre de 2026.
+- https://docs.xberg.io/demo.html
+- Notas sobre el procesamiento en el navegador y el límite de subida; leído el 23 de diciembre de 2026.
+- Repositorio de código y README; licencia MIT; leído con la API de GitHub el 23 de diciembre de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Última versión, publicada el 30 de noviembre de 2026; leído el 23 de diciembre de 2026.
+- Repositorio archivado de la antigua línea Kreuzberg; leído el 23 de diciembre de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial de la comunidad de Open WebUI para Xberg
+- Tutorial de configuración de terceros, sin respaldo del equipo de Open WebUI; leído el 23 de diciembre de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicación de braindetox.kr sobre el benchmark de conversores
+- Publicación en coreano del 3 de diciembre de 2026 sobre un benchmark de OpenDocKit con archivos HWP; leído el 23 de diciembre de 2026.
+- [Reseña de Docling](/es/power-local-llm/docling-review) — un analizador de código abierto para una tarea parecida de documento a Markdown.
+- [Reseña de Unstructured](/es/power-local-llm/unstructured-review) — una biblioteca ETL que divide archivos en elementos estructurados.
+- [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) — una comparación lado a lado de analizadores de PDF locales.
+- Avis sur Xberg : intelligence documentaire open source pour pipelines LLM et RAG
+- Avis sur Xberg : extraction de documents open source
+- Xberg ([xberg.io](https://xberg.io), documentation sur [docs.xberg.io](https://docs.xberg.io), code source sur [github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)) est un moteur d\'intelligence documentaire qui convertit fichiers, pages web, audio et code en Markdown et en d\'autres sorti
+- **Xberg est un moteur Rust sous licence MIT qui, selon son README, extrait texte, tableaux et métadonnées de 116 formats de fichiers, de pages web, d\'audio et de code.** C\'est une bibliothèque pour développeurs (15 liaisons, CLI, serveur REST, serveur MCP), pas une application de bureau.
+-  étoiles GitHub, dernière mise à jour du projet le 23 décembre 2026
+- Version actuelle : v1.5.5, publiée le 30 novembre 2026, donc aucun avertissement de projet abandonné ne s\'applique
+- La bibliothèque est gratuite sous licence MIT ; la [page tarifs](https://xberg.io/pricing) de l\'éditeur (lue le 23 décembre 2026) liste aussi des formules payantes auto-hébergées : Early Stage à 99 $ US par mois et Pro à 890 $ US par mois, toutes deux facturées annuellement, plus Enterprise sur dem
+-  étoiles, créé en janvier 2025, lu via l\'API GitHub le 23 décembre 2026
+- Origine : le README indique que Xberg « est la prochaine itération de Kreuzberg » et le même moteur « reconstruit et rebaptisé sous une nouvelle ligne v1 » ; l\'ancienne adresse kreuzberg-dev/kreuzberg redirige ici, et le dépôt distinct [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)
+- Éditeur : les [mentions légales](https://xberg.io/imprint) (lues le 23 décembre 2026) indiquent que Xberg est un produit de Kreuzberg, Inc., donnent une adresse à Berlin, en Allemagne, et nomment une personne responsable ; aucun numéro d\'immatriculation n\'y figure
+- Benchmark de l\'éditeur : la [page open source](https://xberg.io/open-source#benchmarks) rapporte une exécution du 9 octobre 2026 sur 8 PDF à texte intégré et 4 documents numérisés ; sur les PDF à texte, elle indique pour Xberg une médiane de 22 ms et une fidélité du texte de 0,987, contre 14,5 s et
+- Le README et les [benchmarks](https://xberg.io/open-source#benchmarks) de l\'éditeur présentent Xberg comme le moteur open source de PDF vers Markdown le plus rapide et le plus précis. Ce sont des affirmations de l\'éditeur, pas des mesures de PromptQuorum. Les nombres de formats divergent : le READ
+- **Extraire** — lit les PDF, fichiers Office (le README cite parmi eux Hangul .hwp et .hwpx), images, HTML, e-mails, livres numériques, articles scientifiques et données structurées, avec détection MIME et limites pour les gros fichiers
+- **Intelligence du code** — fonctions, classes, imports et symboles de 426 langages de programmation selon le README, avec un découpage tenant compte de la syntaxe pour le RAG
+- **Intégrer** — la page open source cite LangChain, CrewAI, txtAI, SurrealDB et Open WebUI ; la documentation d\'Open WebUI héberge un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg), non pris en charge par l\'équipe Open WebUI, qui configure Xberg comme moteur d\'ex
+- **Selon le README et la documentation, l\'extraction, l\'OCR, la mise en page et les embeddings ONNX s\'exécutent sur votre propre CPU ; le réseau n\'intervient que si vous choisissez un fournisseur hébergé, récupérez une URL ou téléchargez des poids de modèles.** La documentation décrit le moteur c
+- Selon l\'éditeur : dans votre navigateur via WebAssembly
+- Plateformes : les binaires précompilés couvrent Linux (x86_64, aarch64), Windows et Apple Silicon ; selon le [guide d\'installation](https://docs.xberg.io/getting-started/installation/), les Mac Intel ne sont pas pris en charge
+- Fournisseurs distants : selon la page open source, le contenu peut atteindre un fournisseur distant de modèles ou d\'OCR que vous configurez, et l\'usage local de la bibliothèque ne demande ni compte Xberg ni clé d\'API
+- Selon la documentation, certaines fonctions téléchargent des poids de modèles depuis Hugging Face à la première utilisation (par exemple PaddleOCR et la transcription), et avec allow_network sur false et un cache rempli à l\'avance, les téléchargements automatiques sont désactivés pour un usage hors
+- `brew trust xberg-io/tap`
+- Le guide d\'installation liste aussi des paquets pour Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly et C, ainsi que Scoop et un script d\'installation. La [version v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) fournit des archives de la CLI pour Linux,
+- **La bibliothèque est gratuite sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission ; l\'éditeur vend aussi des formules payantes auto-hébergées.** Ceci n\'est pas un conseil juridique : lisez vous-même le [fichier LICENSE](https://github.co
+- Core : gratuit, sous licence MIT et auto-hébergé
+- Early Stage : 99 $ US par mois facturés annuellement, pour les entreprises éligibles autofinancées ou en pré-amorçage
+- Pro : 890 $ US par mois facturés annuellement ; chaque licence Pro commence par une évaluation gratuite de 30 jours
+- Enterprise : tarif sur mesure, décrit comme un déploiement distribué avec SAML/SCIM et salles de données
+- Périmètre et partenaires de conception : l\'abonnement ne couvre que la licence Xberg, l\'infrastructure et les fournisseurs de modèles se paient à part ; la page invite aussi à candidater à un groupe sélectionné de partenaires de conception
+- Confidentialité du site : la politique (dernière mise à jour : 21 mai 2026) désigne Kreuzberg, Inc. comme responsable du traitement, cite le RGPD et le droit allemand, et dit que l\'analyse n\'a lieu qu\'après consentement ; elle couvre le site et les services hébergés et ne dit rien d\'un envoi de 
+- Les prix sont les prix catalogue de l\'éditeur en dollars américains, non convertis ; taxes et changements ultérieurs non couverts. Selon la documentation de l\'éditeur, la page de démo plafonne les envois à 10 Mo.
+- Travaillez avec des fichiers coréens Hangul .hwp ou .hwpx : le README les indique comme pris en charge, mais PromptQuorum ne les a pas testés, essayez donc d\'abord vos propres fichiers
+- Avez besoin de tarifs Enterprise publiés : la page tarifs indique un tarif sur mesure
+- Ne convertissez que des PDF : [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) couvre des options locales plus ciblées
+- **L\'annuaire liste plusieurs autres analyseurs de documents, et Xberg recoupe surtout les cinq premiers outils ci-dessous ; Firecrawl, Cognee et txtai travaillent en amont ou en aval.** Pour une comparaison directe d\'analyseurs de PDF locaux, voir [Analyseurs de PDF locaux comparés](/fr/power-loca
+- [Docling](/fr/power-local-llm/docling-review)
+- Analyseur issu d\'IBM Research, sortie structurée
+- [Unstructured](/fr/power-local-llm/unstructured-review)
+- Bibliothèque ETL qui découpe les fichiers en éléments JSON
+- [Marker](/fr/power-local-llm/marker-review)
+- Convertisseur PDF vers Markdown qui garde mise en page et tableaux
+- [MinerU](/fr/power-local-llm/mineru-review)
+- Analyseur avec fusion de tableaux entre pages et OCR
+- [OpenDataLoader PDF](/fr/power-local-llm/opendataloader-pdf-review)
+- Analyseur de PDF avec cadres englobants pour le RAG
+- Le README mentionne un serveur MCP à côté de la CLI et de l\'API REST. Cet avis ne l\'a pas exécuté ; consultez donc la documentation pour la commande de démarrage exacte.
+- Non. Le guide d\'installation, lu le 23 décembre 2026, indique que les Mac Intel ne sont pas pris en charge ; il couvre Apple Silicon (arm64).
+- Utilisez une installation locale pour tout ce qui est sensible. La documentation de l\'éditeur dit que la page de démo traite les fichiers dans votre navigateur via WebAssembly et que votre fichier ne quitte pas votre appareil ; PromptQuorum ne l\'a pas testé et n\'a pas examiné le trafic réseau.
+- La bibliothèque open source est sous licence MIT, qui autorise l\'usage commercial si vous conservez les mentions de copyright et de permission (ce n\'est pas un conseil juridique ; lisez le fichier LICENSE). L\'éditeur vend aussi des formules auto-hébergées : Early Stage à 99 $ US par mois et Pro à
+- Xberg est-il la même chose que Kreuzberg ?
+- Selon le README, Xberg est la prochaine itération de Kreuzberg, reconstruite et rebaptisée sous une nouvelle ligne v1. L\'ancienne adresse kreuzberg-dev/kreuzberg redirige vers xberg-io/xberg, et le dépôt kreuzberg-lts est archivé.
+- Xberg fait-il de l\'OCR, et pour quelles langues ?
+- Oui. La documentation cite Tesseract, PaddleOCR et d\'autres moteurs d\'OCR. Le guide de la CLI nomme les langues Tesseract par code ISO 639-3 (par exemple jpn) et celles de PaddleOCR par nom (par exemple korean). Selon le guide Docker, les images contiennent des données Tesseract pour l\'anglais, l
+- Xberg lit-il les fichiers HWP coréens ?
+- Le README cite Hangul .hwp et .hwpx parmi les formats Office pris en charge, et PromptQuorum ne les a pas testés. Un [article de braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) daté du 3 décembre 2026 décrit un benchmark des mainteneurs d\'OpenDocKit dans l
+- Puis-je utiliser Xberg avec Open WebUI ?
+- Un [tutoriel communautaire](https://docs.openwebui.com/tutorials/integrations/xberg) de la documentation d\'Open WebUI, signalé comme non pris en charge par l\'équipe Open WebUI, configure Xberg comme moteur d\'extraction externe et indique l\'avoir testé avec Xberg 1.5.5. Il dit aussi que Xberg 1.5
+- Non. Cet avis s\'appuie sur le site officiel, la documentation, la politique de confidentialité, le dépôt GitHub et les données de version, pas sur des benchmarks réalisés en conditions réelles.
+- Site officiel avec présentation du produit ; lu le 23 décembre 2026.
+- Formules Core, Early Stage, Pro et Enterprise ; lu le 23 décembre 2026.
+- https://xberg.io/open-source
+- Page open source de Xberg
+- Benchmarks de l\'éditeur, intégrations et notes de licence ; lu le 23 décembre 2026.
+- Mentions légales de Xberg
+- Nomme Kreuzberg, Inc. et une adresse à Berlin ; lu le 23 décembre 2026.
+- Collecte de données du site et responsable du traitement, dernière mise à jour : 21 mai 2026 ; lu le 23 décembre 2026.
+- Vue d\'ensemble, références de la CLI et des langages ; lu le 23 décembre 2026.
+- Commandes d\'installation, configuration requise et plateformes prises en charge ; lu le 23 décembre 2026.
+- https://docs.xberg.io/cli/usage/
+- Guide d\'utilisation de la CLI Xberg
+- Codes de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/docker/
+- Contenu des images et données de langue OCR ; lu le 23 décembre 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guide du serveur d\'API Xberg
+- Liaison du serveur et jeton d\'API obligatoire ; lu le 23 décembre 2026.
+- https://docs.xberg.io/demo.html
+- Notes sur le traitement dans le navigateur et la limite d\'envoi ; lu le 23 décembre 2026.
+- Dépôt source et README ; licence MIT ; lu via l\'API GitHub le 23 décembre 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Dernière version, publiée le 30 novembre 2026 ; lu le 23 décembre 2026.
+- Dépôt archivé de l\'ancienne ligne Kreuzberg ; lu le 23 décembre 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutoriel communautaire Open WebUI pour Xberg
+- Tutoriel de configuration tiers, non pris en charge par l\'équipe Open WebUI ; lu le 23 décembre 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Article braindetox.kr sur le benchmark de convertisseurs
+- Article en coréen du 3 décembre 2026 sur un benchmark OpenDocKit incluant des fichiers HWP ; lu le 23 décembre 2026.
+- [Avis sur Docling](/fr/power-local-llm/docling-review) — un analyseur open source pour une tâche proche de conversion de documents en Markdown.
+- [Avis sur Unstructured](/fr/power-local-llm/unstructured-review) — une bibliothèque ETL qui découpe les fichiers en éléments structurés.
+- [Analyseurs de PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) — une comparaison directe d\'analyseurs de PDF locaux.
+- [Avis sur Firecrawl](/fr/power-local-llm/firecrawl-review) — une API de données web qui produit du Markdown propre à partir de sites.
+- [Avis sur Cognee](/fr/power-local-llm/cognee-review) — une couche de mémoire capable de stocker le contenu structuré extrait par Xberg.
+- **Xbergは、READMEによると116種類のファイル形式、Webページ、音声、コードからテキスト、表、メタデータを抽出する、MITライセンスのRustエンジンです。** 開発者向けライブラリ（15の言語バインディング、CLI、RESTサーバー、MCPサーバー）で、デスクトップアプリではありません。
+- 現行リリース：v1.5.5（2026年11月30日公開）のため、放置プロジェクトの警告は該当しません
+- ライブラリはMITライセンスで無料です。開発元の[料金ページ](https://xberg.io/pricing)（2026年12月23日に読み取った）には、有料のセルフホスト版として月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）も掲載されています
+- 、2025年1月作成、2026年12月23日にGitHub APIで読み取った
+- 経緯：READMEはXbergを「Kreuzbergの次の反復」、同じエンジンを「新しいv1系列で再構築・改名したもの」としています。旧kreuzberg-dev/kreuzbergのアドレスはここへリダイレクトされ、別リポジトリの[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)はアーカイブ済みで、説明文は旧版でありXbergに置き換えられたとしています
+- 開発元：[運営者情報](https://xberg.io/imprint)（2026年12月23日に読み取った）には、XbergはKreuzberg, Inc.の製品で、ドイツ・ベルリンの住所があり、責任者1名が記載されています。登録番号の記載はありません
+- 開発元のベンチマーク：[オープンソースのページ](https://xberg.io/open-source#benchmarks)は、2026年10月9日の実行について、埋め込みテキストのPDF 8件とスキャン文書4件で、テキストPDFではXbergが中央値22ミリ秒・テキスト忠実度0.987、Doclingが14.5秒・0.951と記載しています。開発元が報告した数値でPromptQuorumは再現しておらず、開発元は一部のエンジンには記録された結果がないと注記しています
+- READMEと開発元の[ベンチマーク](https://xberg.io/open-source#benchmarks)は、Xbergを最速かつ最も精密なオープンソースのPDF→Markdownエンジンとしています。これは開発元の主張であり、PromptQuorumの測定ではありません。形式数は一致しません。READMEとドキュメントは116、トップページ、料金ページ、オープンソースのページは112、GitHubの説明は「100+」です。
+- **抽出** — PDF、Officeファイル（READMEはハングルの.hwpと.hwpxを挙げています）、画像、HTML、メール、電子書籍、学術論文、構造化データを読み込み、MIME判定と大きな入力への制限を備えます
+- **コードインテリジェンス** — READMEによると426のプログラミング言語から関数、クラス、インポート、シンボルを取り出し、RAG向けに構文を考慮して分割します
+- **連携** — オープンソースのページはLangChain、CrewAI、txtAI、SurrealDB、Open WebUIを挙げています。Open WebUIのドキュメントには、Open WebUIチームのサポート対象外の[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)があり、Xbergを外部の抽出エンジンとして設定します
+- **READMEとドキュメントによると、抽出、OCR、レイアウト解析、ONNX埋め込みは自分のCPUで実行され、ネットワークが関わるのはホスト型プロバイダーを選ぶ場合、URLを取得する場合、モデルの重みをダウンロードする場合だけです。** ドキュメントはこのエンジンをGPU不要のCPU優先と説明しています。
+- 開発元によるとブラウザ内でWebAssembly実行
+- 対応プラットフォーム：ビルド済みバイナリはLinux（x86_64、aarch64）、Windows、Apple Siliconに対応します。[インストールガイド](https://docs.xberg.io/getting-started/installation/)はIntel Macを非対応としています
+- 外部プロバイダー：オープンソースのページによると、設定した外部のモデルやOCRプロバイダーに内容が届くことがあり、ライブラリをローカルで使う場合にXbergのアカウントやAPIキーは不要です
+- ドキュメントによると、一部の機能は初回利用時にHugging Faceからモデルの重みをダウンロードし（例：PaddleOCRと文字起こし）、allow_networkをfalseにしてキャッシュを事前に用意すると、オフライン利用向けに自動ダウンロードが無効になります。ドキュメントの[デモページ](https://docs.xberg.io/demo.html)は、ファイルはブラウザ内でWebAssemblyにより処理され端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。ドキュメントは任意のOpenTelemetryトレースを説
+- `brew trust xberg-io/tap`
+- インストールガイドには、Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly、C向けのパッケージのほか、Scoopとインストールスクリプトも載っています。[v1.5.5リリース](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)には、Linux、Apple Silicon、Windows向けのCLIアーカイブと言語バインディングの成果物があり、デスクトップ向けインストーラーはありません。
+- **ライブラリはMITライセンスで無料で、著作権表示と許諾表示を残せば商用利用も認められます。開発元は有料のセルフホスト版プランも販売しています。** これは法的助言ではありません。[LICENSEファイル](https://github.com/xberg-io/xberg/blob/main/LICENSE)をご自身でお読みください。以下のプランと価格は、[料金ページ](https://xberg.io/pricing)、[オープンソースのページ](https://xberg.io/open-source)、[プライバシーポリシー](https://xberg.io/privacy)から取
+- Early Stage：月額99ドル（年払い）。対象となる自己資金・プレシード段階の企業向け
+- Pro：月額890ドル（年払い）。すべてのProライセンスは30日間の無料評価から始まります
+- Enterprise：価格は要問い合わせ。SAML/SCIMとデータルームを備えた分散構成と説明されています
+- 対象範囲とデザインパートナー：サブスクリプションはXbergのライセンスのみを対象とし、インフラとモデルプロバイダーの費用は別です。ページは選抜されたデザインパートナーへの応募も受け付けています
+- ウェブサイトのプライバシー：ポリシー（最終更新2026年5月21日）はKreuzberg, Inc.を管理者とし、GDPRとドイツ法に言及し、分析は同意後にのみ実行されるとしています。対象はウェブサイトとホスト型サービスで、オープンソースのライブラリが開発元へデータを送るかどうかには触れていません
+- 価格は開発元の米ドル建て定価で、換算はしておらず、税や以後の変更は含みません。開発元のドキュメントによると、デモページのアップロード上限は10MBです。
+- 韓国のハングルファイル（.hwpまたは.hwpx）を扱う：READMEは対応としていますが、PromptQuorumはテストしていないため、まず自分のファイルで試してください
+- 公開されたEnterprise価格が必要：料金ページではEnterpriseは要問い合わせです
+- PDFだけを変換する：[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)がより絞った選択肢を扱っています
+- **ディレクトリには他にも複数の文書パーサーがあり、Xbergは下の最初の5つと最も重なります。Firecrawl、Cognee、txtaiはその前後で動くツールです。** ローカルPDFパーサーの横並び比較は[ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared)をご覧ください。
+- [Docling](/ja/power-local-llm/docling-review)
+- IBM Research発の文書パーサー。構造化出力
+- [Unstructured](/ja/power-local-llm/unstructured-review)
+- ファイルをJSON要素に分割する文書ETLライブラリ
+- [Marker](/ja/power-local-llm/marker-review)
+- [MinerU](/ja/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ja/power-local-llm/opendataloader-pdf-review)
+- RAG向けにバウンディングボックスを返すPDFパーサー
+- いいえ。2026年12月23日に読み取ったインストールガイドは、Intel Macを非対応としています。対応はApple Silicon（arm64）です。
+- 機密性の高いものにはローカルのインストールを使ってください。開発元のドキュメントは、デモページはファイルをブラウザ内でWebAssemblyにより処理し、ファイルは端末の外に出ないとしていますが、PromptQuorumはこれをテストしておらず、ネットワーク通信も調べていません。
+- オープンソースのライブラリはMITライセンスで、著作権表示と許諾表示を残せば商用利用も認められます（法的助言ではありません。LICENSEファイルをご確認ください）。開発元はセルフホスト版プランも販売しており、2026年12月23日に読み取った料金ページによると、月額99ドルのEarly Stageと月額890ドルのPro（いずれも年払い）、およびEnterprise（要問い合わせ）があります。
+- READMEによると、XbergはKreuzbergの次の反復で、新しいv1系列で再構築・改名されたものです。旧kreuzberg-dev/kreuzbergのアドレスはxberg-io/xbergへリダイレクトされ、kreuzberg-ltsリポジトリはアーカイブ済みです。
+- XbergはOCRに対応していますか。日本語は使えますか？
+- はい。ドキュメントはTesseract、PaddleOCRなどのOCRバックエンドを挙げています。CLIガイドはTesseractの言語をISO 639-3コード（日本語はjpn）、PaddleOCRの言語を名前（例：korean）で指定するとしています。Dockerガイドによると、すべてのイメージに日本語（jpn）を含むTesseractデータが入っており、縦書き用のjpn_vertは-bestイメージにのみ追加されます。-bestイメージにはkor、osd、equも入ります。PromptQuorumは日本語や韓国語のファイルでOCRを実行していません。
+- READMEは、ハングルの.hwpと.hwpxを対応するOfficeドキュメント形式に挙げていますが、PromptQuorumはテストしていません。2026年12月3日付の[braindetox.krの記事](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)は、OpenDocKitのメンテナーによるベンチマークで、以前の名称であるKreuzbergが44件の.hwpと49件の.hwpxのテストファイルのどれにもテキストを返さなかったと伝えています。頼る前に、現行版で自分のファイルを試してくださ
+- Open WebUIのドキュメントにある、Open WebUIチームのサポート対象外とされる[コミュニティ向けチュートリアル](https://docs.openwebui.com/tutorials/integrations/xberg)は、Xbergを外部の抽出エンジンとして設定し、Xberg 1.5.5でテストしたと述べています。また、Xberg 1.5.0以降はAPIトークンなしで0.0.0.0での待ち受けを拒否するとも述べています。PromptQuorumはこの構成を実行していません。
+- 製品概要のある公式サイト。2026年12月23日に読み取った。
+- Core、Early Stage、Pro、Enterpriseのプラン。2026年12月23日に読み取った。
+- https://xberg.io/open-source
+- 開発元のベンチマーク、連携、ライセンスの注記。2026年12月23日に読み取った。
+- Kreuzberg, Inc.とベルリンの住所を記載。2026年12月23日に読み取った。
+- ウェブサイトのデータ収集と管理者の記載、最終更新2026年5月21日。2026年12月23日に読み取った。
+- 概要、CLIと言語のリファレンス。2026年12月23日に読み取った。
+- インストールコマンド、システム要件、対応プラットフォーム。2026年12月23日に読み取った。
+- https://docs.xberg.io/cli/usage/
+- OCRの言語コード。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/docker/
+- イメージの内容とOCR言語データ。2026年12月23日に読み取った。
+- https://docs.xberg.io/guides/api-server/
+- サーバーのバインドとAPIトークンの要件。2026年12月23日に読み取った。
+- https://docs.xberg.io/demo.html
+- ブラウザ内処理とアップロード上限に関する注記。2026年12月23日に読み取った。
+- ソースリポジトリとREADME、MITライセンス。2026年12月23日にGitHub APIで読み取った。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新リリース、2026年11月30日公開。2026年12月23日に読み取った。
+- 旧Kreuzberg系列のアーカイブ済みリポジトリ。2026年12月23日に読み取った。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg向けOpen WebUIコミュニティチュートリアル
+- 第三者による設定チュートリアル、Open WebUIチームのサポート対象外。2026年12月23日に読み取った。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- braindetox.krの変換ツールベンチマーク記事
+- HWPファイルを含むOpenDocKitのベンチマークに関する2026年12月3日付の韓国語記事。2026年12月23日に読み取った。
+- [Doclingレビュー](/ja/power-local-llm/docling-review) — 文書をMarkdownに変換する似た用途のオープンソースパーサー。
+- [Unstructuredレビュー](/ja/power-local-llm/unstructured-review) — ファイルを構造化要素に分割する文書ETLライブラリ。
+- [ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared) — ローカルPDFパーサーの横並び比較。
+- **Xberg是采用MIT许可证的Rust引擎，据其README称，可从116种文件格式、网页、音频和代码中提取文本、表格和元数据。** 它是面向开发者的库（15种语言绑定、命令行工具、REST服务器、MCP服务器），不是桌面应用。
+- 当前版本：v1.5.5，2026年11月30日发布，因此不适用项目停滞警告
+- 该库采用MIT许可证，可免费使用；开发方的[价格页面](https://xberg.io/pricing)（于2026年12月23日读取）还列出了付费自托管方案：Early Stage每月99美元、Pro每月890美元（均按年计费），以及按需报价的Enterprise
+- 仓库：[github.com/xberg-io/xberg](https://github.com/xberg-io/xberg)，星标
+- ，创建于2025年1月，于2026年12月23日通过GitHub API读取
+- 渊源：README称Xberg“是Kreuzberg的下一次迭代”，是同一引擎“在全新的v1系列下重建并更名”；旧地址kreuzberg-dev/kreuzberg现已重定向到这里，另一个仓库[kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)已归档，其说明称它是旧版并已被Xberg取代
+- 开发方：[法律声明页面](https://xberg.io/imprint)（于2026年12月23日读取）称Xberg是Kreuzberg, Inc.的产品，给出了德国柏林的地址并列出一名负责人；页面未列出注册号
+- 开发方基准测试：[开源页面](https://xberg.io/open-source#benchmarks)报告了2026年10月9日的一次运行，使用8份带嵌入文本的PDF和4份扫描文档；在文本PDF上，Xberg的中位耗时为22毫秒、文本保真度为0.987，Docling为14.5秒、0.951。这些是开发方自报的数据，PromptQuorum没有复现，开发方还注明部分引擎没有记录结果
+- README和开发方的[基准测试](https://xberg.io/open-source#benchmarks)称Xberg是最快、最精确的开源PDF转Markdown引擎。这些是厂商的说法，不是PromptQuorum的测量结果。格式数量并不一致：README和文档称116种，首页、价格页和开源页称112种，GitHub简介称“100+”。
+- **提取** — 读取PDF、Office文件（README列出的包括韩文Hangul的.hwp和.hwpx）、图片、HTML、电子邮件、电子书、科学论文和结构化数据，带有MIME检测和大文件输入限制
+- **代码智能** — 据README，可从426种编程语言中提取函数、类、导入和符号，并为RAG提供感知语法的分块
+- **集成** — 开源页面列出了LangChain、CrewAI、txtAI、SurrealDB和Open WebUI；Open WebUI文档中有一篇不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎
+- **据README和文档，提取、OCR、版面分析和ONNX嵌入都在你自己的CPU上运行；只有在你选择托管服务商、抓取URL或下载模型权重时才会用到网络。** 文档称该引擎以CPU为先，不要求GPU。
+- 开发方称：在浏览器中通过WebAssembly运行
+- 平台：预编译二进制文件覆盖Linux（x86_64、aarch64）、Windows和Apple Silicon；[安装指南](https://docs.xberg.io/getting-started/installation/)称不支持Intel Mac
+- 远程服务商：据开源页面，内容可能到达你配置的远程模型或OCR服务商；本地使用该库不需要Xberg账号或API密钥
+- 据文档，部分功能首次使用时会从Hugging Face下载模型权重（例如PaddleOCR和转写），把allow_network设为false并预先填充缓存，可关闭自动下载以便离线使用。文档的[演示页面](https://docs.xberg.io/demo.html)称文件在浏览器中通过WebAssembly处理，不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。文档介绍了可选的OpenTelemetry追踪，但没有说明是否向开发方发送遥测数据。依赖这些说法之前，请先测试离线副本。
+- `brew trust xberg-io/tap`
+- 安装指南还列出了Rust、Go、Java、Kotlin、C#、Ruby、PHP、Elixir、Dart、Swift、Zig、WebAssembly和C的软件包，以及Scoop和安装脚本。[v1.5.5发布页](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)提供Linux、Apple Silicon和Windows的命令行工具压缩包以及各语言绑定的产物，没有桌面安装程序。
+- **该库采用MIT许可证，可免费使用；只要保留版权和许可声明，即允许商业使用；开发方还销售付费的自托管方案。** 这不是法律建议：请自行阅读[LICENSE文件](https://github.com/xberg-io/xberg/blob/main/LICENSE)。下列方案和价格来自[价格页面](https://xberg.io/pricing)、[开源页面](https://xberg.io/open-source)和[隐私政策](https://xberg.io/privacy)，均于2026年12月23日读取。
+- Early Stage：每月99美元，按年计费，面向符合条件的自筹资金和种子前阶段公司
+- Pro：每月890美元，按年计费；每个Pro许可证都从30天免费评估开始
+- Enterprise：价格按需报价，描述为带有SAML/SCIM和数据室的分布式部署
+- 范围与设计合作伙伴：订阅只涵盖Xberg许可，基础设施和模型服务商的费用另付；页面还邀请申请加入经过挑选的设计合作伙伴群体
+- 网站隐私：该政策（最后更新于2026年5月21日）将Kreuzberg, Inc.列为控制者，提及GDPR和德国法律，并称分析功能仅在同意后运行；它适用于网站和托管服务，没有说明开源库是否向开发方发送数据
+- 价格是开发方以美元标注的标价，未换算，不含税费和之后的变动。据开发方文档，演示页面的上传上限为10 MB。
+- 处理韩文Hangul的.hwp或.hwpx文件：README列为支持，但PromptQuorum没有测试，请先用自己的文件试一试
+- 需要公开的Enterprise价格：价格页面把Enterprise列为按需报价
+- 只转换PDF：[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)介绍了更专门的本地选项
+- **目录中还列有多款文档解析器，Xberg与下面前五款重叠最多；Firecrawl、Cognee和txtai在它的上游或下游工作。** 本地PDF解析器的并排对比，请见[本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared)。
+- [Docling](/zh/power-local-llm/docling-review)
+- 源自IBM Research的文档解析器，输出结构化数据
+- [Unstructured](/zh/power-local-llm/unstructured-review)
+- [Marker](/zh/power-local-llm/marker-review)
+- [MinerU](/zh/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/zh/power-local-llm/opendataloader-pdf-review)
+- 不能。于2026年12月23日读取的安装指南称不支持Intel Mac；它涵盖的是Apple Silicon（arm64）。
+- 处理敏感内容请使用本地安装。开发方的文档称演示页面在浏览器中通过WebAssembly处理文件，文件不会离开你的设备；PromptQuorum没有测试这一点，也没有检查网络流量。
+- 开源库采用MIT许可证，只要保留版权和许可声明，即允许商业使用（这不是法律建议，请查看LICENSE文件）。开发方还销售自托管方案：据于2026年12月23日读取的价格页面，Early Stage每月99美元、Pro每月890美元（均按年计费），另有按需报价的Enterprise。
+- 据README，Xberg是Kreuzberg的下一次迭代，在全新的v1系列下重建并更名。旧地址kreuzberg-dev/kreuzberg会重定向到xberg-io/xberg，kreuzberg-lts仓库已归档。
+- 支持。文档列出了Tesseract、PaddleOCR等OCR后端。命令行指南用ISO 639-3代码指定Tesseract语言（例如jpn），用名称指定PaddleOCR语言（例如korean）。据Docker指南，镜像包含英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文（简体和繁体）、日语、阿拉伯语、俄语和印地语的Tesseract数据，-best镜像另外增加jpn_vert、kor、osd和equ。PromptQuorum没有对日语或韩语文件运行OCR。
+- README把韩文Hangul的.hwp和.hwpx列为受支持的Office文档格式，PromptQuorum没有测试。2026年12月3日的[braindetox.kr文章](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)介绍了OpenDocKit维护者做的基准测试，其中Kreuzberg（旧名称）对44个.hwp和49个.hwpx测试文件都没有返回文本；依赖之前，请先用当前版本试一试自己的文件。
+- 可以把Xberg和Open WebUI一起使用吗？
+- Open WebUI文档中有一篇注明不受Open WebUI团队支持的[社区教程](https://docs.openwebui.com/tutorials/integrations/xberg)，把Xberg设置为外部提取引擎，并称已用Xberg 1.5.5测试。它还称Xberg 1.5.0及以上版本在没有API令牌时拒绝监听0.0.0.0。PromptQuorum没有运行这套配置。
+- 带产品概述的官方网站；于2026年12月23日读取。
+- Core、Early Stage、Pro和Enterprise方案；于2026年12月23日读取。
+- https://xberg.io/open-source
+- 开发方基准测试、集成和许可说明；于2026年12月23日读取。
+- 列出Kreuzberg, Inc.和柏林地址；于2026年12月23日读取。
+- 网站数据收集和控制者说明，最后更新于2026年5月21日；于2026年12月23日读取。
+- 概述、命令行工具和语言参考；于2026年12月23日读取。
+- 安装命令、系统要求和平台支持；于2026年12月23日读取。
+- https://docs.xberg.io/cli/usage/
+- https://docs.xberg.io/guides/docker/
+- 镜像内容和OCR语言数据；于2026年12月23日读取。
+- https://docs.xberg.io/guides/api-server/
+- 服务器绑定和API令牌要求；于2026年12月23日读取。
+- https://docs.xberg.io/demo.html
+- 关于浏览器内处理和上传上限的说明；于2026年12月23日读取。
+- 源码仓库和README；MIT许可证；于2026年12月23日通过GitHub API读取。
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 最新发布，2026年11月30日发布；于2026年12月23日读取。
+- 原Kreuzberg系列的已归档仓库；于2026年12月23日读取。
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- 第三方设置教程，不受Open WebUI团队支持；于2026年12月23日读取。
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- 2026年12月3日的韩语文章，介绍包含HWP文件的OpenDocKit基准测试；于2026年12月23日读取。
+- [Docling评测](/zh/power-local-llm/docling-review) — 做类似文档转Markdown工作的开源解析器。
+- [Unstructured评测](/zh/power-local-llm/unstructured-review) — 把文件拆分为结构化元素的文档ETL库。
+- [本地PDF解析器对比](/zh/power-local-llm/local-pdf-parsers-compared) — 本地PDF解析器的并排对比。
+- **O Xberg é um mecanismo em Rust com licença MIT que, segundo o README, extrai texto, tabelas e metadados de 116 formatos de arquivo, páginas da web, áudio e código.** É uma biblioteca para desenvolvedores (15 bindings, CLI, servidor REST, servidor MCP), não um aplicativo de desktop.
+-  estrelas no GitHub, última atualização do projeto em 23 de dezembro de 2026
+- Versão atual: v1.5.5, publicada em 30 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica
+- A biblioteca é gratuita com a licença MIT; a [página de preços](https://xberg.io/pricing) do desenvolvedor (lida em 23 de dezembro de 2026) também lista planos pagos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 por mês, ambos cobrados anualmente, além do Enterprise sob consulta
+-  estrelas, criado em janeiro de 2025, lido pela API do GitHub em 23 de dezembro de 2026
+- Origem: o README afirma que o Xberg «é a próxima iteração do Kreuzberg» e o mesmo mecanismo «reconstruído e renomeado sob uma nova linha v1»; o endereço antigo kreuzberg-dev/kreuzberg agora redireciona para cá, e o repositório separado [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) 
+- Desenvolvedor: o [aviso legal](https://xberg.io/imprint) (lido em 23 de dezembro de 2026) diz que o Xberg é um produto da Kreuzberg, Inc., traz um endereço em Berlim, Alemanha, e nomeia uma pessoa responsável; não há número de registro
+- Benchmark do desenvolvedor: a [página de código aberto](https://xberg.io/open-source#benchmarks) relata uma execução de 9 de outubro de 2026 com 8 PDFs com texto embutido e 4 documentos digitalizados; nos PDFs de texto, lista o Xberg com mediana de 22 ms e fidelidade de texto de 0,987, contra 14,5 s
+- O README e os [benchmarks](https://xberg.io/open-source#benchmarks) do desenvolvedor chamam o Xberg de o mecanismo de código aberto mais rápido e preciso de PDF para Markdown. São afirmações do fornecedor, não medições do PromptQuorum. As contagens de formatos divergem: o README e a documentação diz
+- **Extrair** — lê PDFs, arquivos do Office (o README cita entre eles Hangul .hwp e .hwpx), imagens, HTML, e-mails, e-books, artigos científicos e dados estruturados, com detecção de MIME e limites para entradas grandes
+- **Inteligência de código** — funções, classes, importações e símbolos de 426 linguagens de programação segundo o README, com divisão em blocos que respeita a sintaxe para RAG
+- **Integrar** — a página de código aberto cita LangChain, CrewAI, txtAI, SurrealDB e Open WebUI; a documentação do Open WebUI hospeda um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg), sem suporte da equipe do Open WebUI, que configura o Xberg como mecanismo de extr
+- **Segundo o README e a documentação, a extração, o OCR, o layout e os embeddings ONNX rodam na sua própria CPU; a rede só entra se você escolher um provedor hospedado, buscar uma URL ou baixar pesos de modelos.** A documentação descreve o mecanismo como voltado à CPU, sem exigir GPU.
+- Segundo o desenvolvedor: no seu navegador via WebAssembly
+- Plataformas: os binários pré-compilados cobrem Linux (x86_64, aarch64), Windows e Apple Silicon; segundo o [guia de instalação](https://docs.xberg.io/getting-started/installation/), Macs com Intel não são compatíveis
+- Provedores remotos: segundo a página de código aberto, o conteúdo pode chegar a um provedor remoto de modelos ou de OCR que você configurar, e o uso local da biblioteca não exige conta do Xberg nem chave de API
+- Segundo a documentação, algumas funções baixam pesos de modelos do Hugging Face no primeiro uso (por exemplo, PaddleOCR e transcrição), e com allow_network em false e um cache preenchido antes os downloads automáticos ficam desativados para uso sem rede. A [página de demonstração](https://docs.xberg
+- `brew trust xberg-io/tap`
+- O guia de instalação também lista pacotes para Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly e C, além do Scoop e de um script de instalação. A [versão v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) traz arquivos da CLI para Linux, Apple Silicon e Windo
+- **A biblioteca é gratuita com a licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão; o desenvolvedor também vende planos pagos auto-hospedados.** Isto não é aconselhamento jurídico: leia você mesmo o [arquivo LICENSE](https://github.com/xberg-io/xber
+- Core: gratuito, com licença MIT e auto-hospedado
+- Early Stage: US$ 99 por mês cobrados anualmente, para empresas elegíveis sem investimento externo ou em fase pré-seed
+- Pro: US$ 890 por mês cobrados anualmente; toda licença Pro começa com uma avaliação gratuita de 30 dias
+- Enterprise: preço sob consulta, descrito como implantação distribuída com SAML/SCIM e salas de dados
+- Escopo e parceiros de design: a assinatura cobre apenas o licenciamento do Xberg, e infraestrutura e provedores de modelos são pagos à parte; a página também convida a se candidatar a um grupo selecionado de parceiros de design
+- Privacidade do site: a política (última atualização em 21 de maio de 2026) nomeia a Kreuzberg, Inc. como controladora, cita o GDPR e a lei alemã e diz que a análise só roda após consentimento; vale para o site e os serviços hospedados e não diz nada sobre a biblioteca de código aberto enviar dados a
+- Os preços são os preços de tabela do desenvolvedor em dólares americanos, sem conversão; impostos e mudanças posteriores não estão incluídos. Segundo a documentação do desenvolvedor, a página de demonstração limita os envios a 10 MB.
+- Trabalha com arquivos coreanos Hangul .hwp ou .hwpx: o README os lista como compatíveis, mas o PromptQuorum não os testou, então experimente primeiro seus próprios arquivos
+- Precisa de preços do Enterprise publicados: a página de preços o lista como sob consulta
+- Só converte PDFs: [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) cobre opções locais mais específicas
+- **O diretório lista vários outros analisadores de documentos, e o Xberg se sobrepõe mais às cinco primeiras ferramentas abaixo; Firecrawl, Cognee e txtai atuam antes ou depois dele.** Para uma comparação lado a lado de analisadores de PDF locais, veja [Analisadores de PDF locais comparados](/pt/powe
+- [Docling](/pt/power-local-llm/docling-review)
+- Analisador com origem na IBM Research e saída estruturada
+- [Unstructured](/pt/power-local-llm/unstructured-review)
+- Biblioteca ETL que divide arquivos em elementos JSON
+- [Marker](/pt/power-local-llm/marker-review)
+- Conversor de PDF para Markdown que mantém layout e tabelas
+- [MinerU](/pt/power-local-llm/mineru-review)
+- Analisador com união de tabelas entre páginas e OCR
+- [OpenDataLoader PDF](/pt/power-local-llm/opendataloader-pdf-review)
+- Analisador de PDF com caixas delimitadoras para RAG
+- Não. O guia de instalação, lido em 23 de dezembro de 2026, diz que Macs com Intel não são compatíveis; ele cobre o Apple Silicon (arm64).
+- Use uma instalação local para qualquer coisa sensível. A documentação do desenvolvedor diz que a página de demonstração processa os arquivos no seu navegador via WebAssembly e que o arquivo não sai do seu dispositivo; o PromptQuorum não testou isso nem examinou o tráfego de rede.
+- A biblioteca de código aberto tem licença MIT, que permite uso comercial se você mantiver os avisos de direitos autorais e de permissão (não é aconselhamento jurídico; confira o arquivo LICENSE). O desenvolvedor também vende planos auto-hospedados: Early Stage por US$ 99 por mês e Pro por US$ 890 po
+- O Xberg é o mesmo que o Kreuzberg?
+- Segundo o README, o Xberg é a próxima iteração do Kreuzberg, reconstruída e renomeada sob uma nova linha v1. O endereço antigo kreuzberg-dev/kreuzberg redireciona para xberg-io/xberg, e o repositório kreuzberg-lts está arquivado.
+- O Xberg faz OCR, e para quais idiomas?
+- Sim. A documentação lista Tesseract, PaddleOCR e outros mecanismos de OCR. O guia da CLI nomeia os idiomas do Tesseract por código ISO 639-3 (por exemplo, jpn) e os do PaddleOCR por nome (por exemplo, korean). Segundo o guia do Docker, as imagens incluem dados do Tesseract para inglês, espanhol, fra
+- O Xberg lê arquivos HWP coreanos?
+- O README lista Hangul .hwp e .hwpx entre os formatos de Office compatíveis, e o PromptQuorum não os testou. Uma [publicação do braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) de 3 de dezembro de 2026 descreve um benchmark dos mantenedores do OpenDocKit em q
+- Posso usar o Xberg com o Open WebUI?
+- Um [tutorial da comunidade](https://docs.openwebui.com/tutorials/integrations/xberg) na documentação do Open WebUI, indicado como sem suporte da equipe do Open WebUI, configura o Xberg como mecanismo de extração externo e diz que foi testado com o Xberg 1.5.5. Ele também diz que o Xberg 1.5.0 ou pos
+- Site oficial com visão geral do produto; lido em 23 de dezembro de 2026.
+- Planos Core, Early Stage, Pro e Enterprise; lido em 23 de dezembro de 2026.
+- https://xberg.io/open-source
+- Página de código aberto do Xberg
+- Benchmarks do desenvolvedor, integrações e notas de licença; lido em 23 de dezembro de 2026.
+- Nomeia a Kreuzberg, Inc. e um endereço em Berlim; lido em 23 de dezembro de 2026.
+- Coleta de dados do site e controlador, última atualização em 21 de maio de 2026; lido em 23 de dezembro de 2026.
+- Visão geral e referências da CLI e das linguagens; lido em 23 de dezembro de 2026.
+- Comandos de instalação, requisitos do sistema e suporte a plataformas; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/cli/usage/
+- Guia de uso da CLI do Xberg
+- Códigos de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/docker/
+- Conteúdo das imagens e dados de idioma de OCR; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/guides/api-server/
+- Guia do servidor de API do Xberg
+- Vínculo do servidor e exigência de token de API; lido em 23 de dezembro de 2026.
+- https://docs.xberg.io/demo.html
+- Página de demonstração do Xberg
+- Notas sobre o processamento no navegador e o limite de envio; lido em 23 de dezembro de 2026.
+- Repositório de código e README; licença MIT; lido pela API do GitHub em 23 de dezembro de 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- Versão mais recente, publicada em 30 de novembro de 2026; lido em 23 de dezembro de 2026.
+- Repositório arquivado da antiga linha Kreuzberg; lido em 23 de dezembro de 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Tutorial da comunidade do Open WebUI para o Xberg
+- Tutorial de configuração de terceiros, sem suporte da equipe do Open WebUI; lido em 23 de dezembro de 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- Publicação do braindetox.kr sobre o benchmark de conversores
+- Publicação em coreano de 3 de dezembro de 2026 sobre um benchmark do OpenDocKit com arquivos HWP; lido em 23 de dezembro de 2026.
+- [Análise do Docling](/pt/power-local-llm/docling-review) — um analisador de código aberto para uma tarefa parecida de documento para Markdown.
+- [Análise do Unstructured](/pt/power-local-llm/unstructured-review) — uma biblioteca ETL que divide arquivos em elementos estruturados.
+- [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) — uma comparação lado a lado de analisadores de PDF locais.
+- **Xberg محرك Rust بترخيص MIT يستخرج، بحسب ملف README، النص والجداول والبيانات الوصفية من 116 صيغة ملف وصفحات الويب والصوت والشيفرة.** وهو مكتبة للمطورين (15 ربطًا للغات وأداة CLI وخادم REST وخادم MCP) وليس تطبيقًا لسطح المكتب.
+-  نجمة على GitHub، وآخر تحديث للمشروع في 23 ديسمبر 2026
+- الإصدار الحالي: v1.5.5، نُشر في 30 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف
+- المكتبة مجانية بترخيص MIT؛ وتسرد [صفحة الأسعار](https://xberg.io/pricing) لدى الجهة المطورة (قُرئت في 23 ديسمبر 2026) أيضًا خططًا مدفوعة للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إضافة إلى Enterprise عند الطلب
+-  نجمة، أُنشئ في يناير 2025، وقُرئ عبر GitHub API في 23 ديسمبر 2026
+- الأصل: يذكر ملف README أن Xberg «هو التكرار التالي لـ Kreuzberg» وأنه المحرك نفسه «أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد»؛ ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى هنا، والمستودع المنفصل [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts) مؤرشف، ويصفه وصفه بأنه قديم وح
+- الجهة المطورة: تذكر [صفحة البيانات القانونية](https://xberg.io/imprint) (قُرئت في 23 ديسمبر 2026) أن Xberg منتج من Kreuzberg, Inc.، وتعرض عنوانًا في برلين بألمانيا وتسمّي شخصًا مسؤولًا؛ ولا تذكر رقم تسجيل
+- اختبار الجهة المطورة: تورد [صفحة المصدر المفتوح](https://xberg.io/open-source#benchmarks) تشغيلًا بتاريخ 9 أكتوبر 2026 على 8 ملفات PDF بنص مضمّن و4 مستندات ممسوحة ضوئيًا؛ وفي ملفات PDF النصية تذكر لـ Xberg وسيطًا قدره 22 ميلي ثانية ودقة نص 0.987، مقابل 14.5 ثانية و0.951 لـ Docling. هذه أرقام أعلنتها
+- يصف ملف README و[اختبارات](https://xberg.io/open-source#benchmarks) الجهة المطورة Xberg بأنه أسرع محرك مفتوح المصدر وأكثرها دقة لتحويل PDF إلى Markdown. هذه ادعاءات من المورّد وليست قياسات من PromptQuorum. وأعداد الصيغ غير متطابقة: يذكر README والوثائق 116، وتذكر الصفحة الرئيسية وصفحتا الأسعار والمص
+- **الاستخراج** — قراءة ملفات PDF وملفات Office (يذكر README منها Hangul بامتدادي .hwp و.hwpx) والصور وHTML والبريد الإلكتروني والكتب الإلكترونية والأوراق العلمية والبيانات المنظمة، مع كشف MIME وحدود للمدخلات الكبيرة
+- **ذكاء الشيفرة** — دوال وأصناف واستيرادات ورموز من 426 لغة برمجة بحسب README، مع تقطيع يراعي البنية النحوية لأغراض RAG
+- **التكامل** — تذكر صفحة المصدر المفتوح LangChain وCrewAI وtxtAI وSurrealDB وOpen WebUI؛ وتستضيف وثائق Open WebUI [شرحًا من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) لا يدعمه فريق Open WebUI، يضبط Xberg كمحرك استخراج خارجي
+- **بحسب README والوثائق، يعمل الاستخراج وOCR والتخطيط وتضمينات ONNX على معالجك الخاص؛ ولا تتدخل الشبكة إلا إذا اخترت مزوّدًا مستضافًا أو جلبت عنوان URL أو نزّلت أوزان النماذج.** وتصف الوثائق المحرك بأنه يعتمد على المعالج أولًا دون اشتراط GPU.
+- بحسب الجهة المطورة: في متصفحك عبر WebAssembly
+- المنصات: تغطي الملفات التنفيذية الجاهزة Linux (x86_64 وaarch64) وWindows وApple Silicon؛ ويذكر [دليل التثبيت](https://docs.xberg.io/getting-started/installation/) أن أجهزة Mac بمعالج Intel غير مدعومة
+- المزوّدون عن بُعد: بحسب صفحة المصدر المفتوح، قد يصل المحتوى إلى مزوّد نماذج أو OCR بعيد تضبطه أنت، ولا يحتاج الاستخدام المحلي للمكتبة إلى حساب Xberg أو مفتاح API
+- بحسب الوثائق، تنزّل بعض الميزات أوزان النماذج من Hugging Face عند أول استخدام (مثل PaddleOCR والتفريغ الصوتي)، وبضبط allow_network على false مع تعبئة الذاكرة المؤقتة مسبقًا تُعطَّل التنزيلات التلقائية للاستخدام دون شبكة. وتذكر [صفحة العرض التجريبي](https://docs.xberg.io/demo.html) في الوثائق أن المل
+- أداة CLI (Homebrew) الخطوة 1
+- `brew trust xberg-io/tap`
+- أداة CLI (Homebrew) الخطوة 2
+- يسرد دليل التثبيت أيضًا حزمًا للغات Rust وGo وJava وKotlin وC# وRuby وPHP وElixir وDart وSwift وZig وWebAssembly وC، إضافة إلى Scoop ونص تثبيت. ويتضمن [الإصدار v1.5.5](https://github.com/xberg-io/xberg/releases/tag/v1.5.5) أرشيفات CLI لأنظمة Linux وApple Silicon وWindows وملفات ربط اللغات، دون مثبّت
+- **المكتبة مجانية بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن؛ وتبيع الجهة المطورة أيضًا خططًا مدفوعة للاستضافة الذاتية.** هذا ليس استشارة قانونية: اقرأ [ملف LICENSE](https://github.com/xberg-io/xberg/blob/main/LICENSE) بنفسك. الخطط والأسعار أدناه مأخوذة من [صفحة الأ
+- Core: مجاني بترخيص MIT وللاستضافة الذاتية
+- Early Stage: 99 دولارًا أمريكيًا شهريًا بفوترة سنوية، للشركات المؤهلة الممولة ذاتيًا أو في مرحلة ما قبل التأسيس
+- Pro: 890 دولارًا أمريكيًا شهريًا بفوترة سنوية؛ وتبدأ كل رخصة Pro بتقييم مجاني لمدة 30 يومًا
+- Enterprise: سعر مخصص، يوصف بأنه نشر موزّع مع SAML/SCIM وغرف بيانات
+- النطاق وشركاء التصميم: يغطي الاشتراك ترخيص Xberg فقط، وتُدفع البنية التحتية ومزودو النماذج بشكل منفصل؛ وتدعو الصفحة أيضًا إلى التقدم للانضمام إلى مجموعة مختارة من شركاء التصميم
+- خصوصية الموقع: تسمّي السياسة (آخر تحديث لها 21 مايو 2026) Kreuzberg, Inc. جهةً مسؤولة عن المعالجة، وتشير إلى GDPR والقانون الألماني، وتقول إن التحليلات لا تعمل إلا بعد الموافقة؛ وتشمل الموقع والخدمات المستضافة ولا تذكر شيئًا عن إرسال المكتبة مفتوحة المصدر بيانات إلى الجهة المطورة
+- الأسعار هي أسعار القائمة لدى الجهة المطورة بالدولار الأمريكي دون تحويل، ولا تشمل الضرائب أو التغييرات اللاحقة. وبحسب وثائق الجهة المطورة، تضع صفحة العرض التجريبي حدًا للرفع قدره 10 ميغابايت.
+- تتعامل مع ملفات Hangul الكورية (.hwp أو .hwpx): يذكر README أنها مدعومة، لكن PromptQuorum لم يختبرها، فجرّب ملفاتك أولًا
+- تحتاج إلى أسعار Enterprise منشورة: تدرج صفحة الأسعار Enterprise بسعر مخصص
+- تحوّل ملفات PDF فقط: يغطي [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) خيارات محلية أضيق
+- **يسرد الدليل عدة محللات مستندات أخرى، ويتداخل Xberg أكثر مع الأدوات الخمس الأولى أدناه؛ أما Firecrawl وCognee وtxtai فتعمل قبله أو بعده.** لمقارنة جنبًا إلى جنب بين محللات PDF المحلية، راجع [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared).
+- [Docling](/ar/power-local-llm/docling-review)
+- محلل مستندات من IBM Research بمخرجات منظمة
+- [Unstructured](/ar/power-local-llm/unstructured-review)
+- مكتبة ETL تقسم الملفات إلى عناصر JSON
+- [Marker](/ar/power-local-llm/marker-review)
+- محوّل PDF إلى Markdown يحافظ على التخطيط والجداول
+- [MinerU](/ar/power-local-llm/mineru-review)
+- محلل بدمج الجداول عبر الصفحات وOCR
+- [OpenDataLoader PDF](/ar/power-local-llm/opendataloader-pdf-review)
+- محلل PDF بصناديق إحاطة لمسارات RAG
+- لا. يذكر دليل التثبيت، الذي قُرئ في 23 ديسمبر 2026، أن أجهزة Mac بمعالج Intel غير مدعومة؛ وهو يغطي Apple Silicon (arm64).
+- استخدم تثبيتًا محليًا لكل ما هو حساس. تذكر وثائق الجهة المطورة أن صفحة العرض التجريبي تعالج الملفات في متصفحك عبر WebAssembly وأن ملفك لا يغادر جهازك؛ ولم يختبر PromptQuorum ذلك ولم يفحص حركة الشبكة.
+- هل يمكن استخدام Xberg مجانًا؟
+- المكتبة مفتوحة المصدر بترخيص MIT الذي يسمح بالاستخدام التجاري إذا احتفظت بإشعارات حقوق النشر والإذن (ليست استشارة قانونية؛ راجع ملف LICENSE). وتبيع الجهة المطورة أيضًا خططًا للاستضافة الذاتية: Early Stage بسعر 99 دولارًا أمريكيًا شهريًا وPro بسعر 890 دولارًا أمريكيًا شهريًا، وكلاهما بفوترة سنوية، إض
+- هل Xberg هو نفسه Kreuzberg؟
+- بحسب README، Xberg هو التكرار التالي لـ Kreuzberg، أُعيد بناؤه وإعادة تسميته ضمن خط v1 جديد. ويعيد العنوان القديم kreuzberg-dev/kreuzberg التوجيه إلى xberg-io/xberg، ومستودع kreuzberg-lts مؤرشف.
+- هل يدعم Xberg تقنية OCR ولأي لغات؟
+- نعم. تذكر الوثائق Tesseract وPaddleOCR وغيرهما من واجهات OCR الخلفية. يسمّي دليل CLI لغات Tesseract برموز ISO 639-3 (مثل jpn) ولغات PaddleOCR بأسمائها (مثل korean). وبحسب دليل Docker، تتضمن الصور بيانات Tesseract للإنجليزية والإسبانية والفرنسية والألمانية والإيطالية والبرتغالية والصينية (المبسطة وال
+- هل يقرأ Xberg ملفات HWP الكورية؟
+- يذكر README صيغتي Hangul بامتدادي .hwp و.hwpx ضمن صيغ Office المدعومة، ولم يختبرها PromptQuorum. ويصف [منشور على braindetox.kr](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html) بتاريخ 3 ديسمبر 2026 اختبارًا أجراه القائمون على OpenDocKit لم يُرجع فيه Kreuzberg، وهو الاسم ال
+- هل يمكنني استخدام Xberg مع Open WebUI؟
+- يضبط [شرح من المجتمع](https://docs.openwebui.com/tutorials/integrations/xberg) في وثائق Open WebUI، مذكورٌ أن فريق Open WebUI لا يدعمه، أداة Xberg كمحرك استخراج خارجي ويقول إنه اختُبر مع Xberg 1.5.5. ويقول أيضًا إن Xberg بدءًا من 1.5.0 يرفض الاستماع على 0.0.0.0 دون رمز API. ولم يشغّل PromptQuorum هذ
+- الموقع الرسمي مع نظرة عامة على المنتج؛ قُرئ في 23 ديسمبر 2026.
+- خطط Core وEarly Stage وPro وEnterprise؛ قُرئت في 23 ديسمبر 2026.
+- https://xberg.io/open-source
+- صفحة المصدر المفتوح لـ Xberg
+- اختبارات الجهة المطورة والتكاملات وملاحظات الترخيص؛ قُرئت في 23 ديسمبر 2026.
+- البيانات القانونية لـ Xberg
+- تذكر Kreuzberg, Inc. وعنوانًا في برلين؛ قُرئت في 23 ديسمبر 2026.
+- جمع بيانات الموقع وتحديد الجهة المسؤولة، آخر تحديث 21 مايو 2026؛ قُرئت في 23 ديسمبر 2026.
+- نظرة عامة ومراجع CLI واللغات؛ قُرئت في 23 ديسمبر 2026.
+- أوامر التثبيت ومتطلبات النظام ودعم المنصات؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/cli/usage/
+- دليل استخدام CLI لـ Xberg
+- رموز لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/docker/
+- محتوى الصور وبيانات لغات OCR؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/guides/api-server/
+- ربط الخادم واشتراط رمز API؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.xberg.io/demo.html
+- صفحة العرض التجريبي لـ Xberg
+- ملاحظات عن المعالجة في المتصفح وحد الرفع؛ قُرئت في 23 ديسمبر 2026.
+- مستودع المصدر وREADME؛ ترخيص MIT؛ قُرئ عبر GitHub API في 23 ديسمبر 2026.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- أحدث إصدار، نُشر في 30 نوفمبر 2026؛ قُرئ في 23 ديسمبر 2026.
+- مستودع مؤرشف لخط Kreuzberg السابق؛ قُرئ في 23 ديسمبر 2026.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- شرح مجتمع Open WebUI لـ Xberg
+- شرح إعداد من طرف ثالث لا يدعمه فريق Open WebUI؛ قُرئ في 23 ديسمبر 2026.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- منشور braindetox.kr عن اختبار المحوّلات
+- منشور بالكورية بتاريخ 3 ديسمبر 2026 عن اختبار OpenDocKit يشمل ملفات HWP؛ قُرئ في 23 ديسمبر 2026.
+- [مراجعة Docling](/ar/power-local-llm/docling-review) — محلل مفتوح المصدر لمهمة مشابهة هي تحويل المستندات إلى Markdown.
+- [مراجعة Unstructured](/ar/power-local-llm/unstructured-review) — مكتبة ETL للمستندات تقسم الملفات إلى عناصر منظمة.
+- [مقارنة محللات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) — مقارنة جنبًا إلى جنب بين محللات PDF المحلية.
+- **Xberg는 README에 따르면 116가지 파일 형식, 웹 페이지, 오디오, 코드에서 텍스트, 표, 메타데이터를 추출하는 MIT 라이선스 Rust 엔진입니다.** 개발자용 라이브러리(15개 언어 바인딩, CLI, REST 서버, MCP 서버)이며 데스크톱 앱이 아닙니다.
+- 개, 프로젝트 마지막 업데이트 2026년 12월 23일
+- 현재 릴리스: v1.5.5(2026년 11월 30일 공개)이므로 방치 프로젝트 경고는 해당하지 않습니다
+- 라이브러리는 MIT 라이선스로 무료입니다. 개발사의 [가격 페이지](https://xberg.io/pricing)(2026년 12월 23일에 읽은)에는 유료 자체 호스팅 플랜도 있습니다. Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다
+- 개, 2025년 1월 생성, 2026년 12월 23일 GitHub API로 읽은 값
+- 계보: README는 Xberg를 「Kreuzberg의 다음 반복」이자 같은 엔진을 「새 v1 계열로 다시 만들고 이름을 바꾼 것」이라고 설명합니다. 예전 kreuzberg-dev/kreuzberg 주소는 이곳으로 리디렉션되며, 별도 저장소 [kreuzberg-lts](https://github.com/kreuzberg-dev/kreuzberg-lts)는 보관 처리되어 있고 설명에서 구버전이며 Xberg로 대체되었다고 밝힙니다
+- 개발사: [사업자 정보 페이지](https://xberg.io/imprint)(2026년 12월 23일에 읽은)는 Xberg가 Kreuzberg, Inc.의 제품이라고 밝히고, 독일 베를린 주소와 책임자 한 명을 적었으며 등록 번호는 적지 않았습니다
+- 개발사 벤치마크: [오픈소스 페이지](https://xberg.io/open-source#benchmarks)는 2026년 10월 9일 실행 결과를 전하며, 텍스트가 내장된 PDF 8건과 스캔 문서 4건에서 텍스트 PDF 기준 Xberg는 중앙값 22ms, 텍스트 충실도 0.987, Docling은 14.5초, 0.951이라고 적었습니다. 개발사가 보고한 수치이며 PromptQuorum은 재현하지 않았고, 개발사는 일부 엔진에는 기록된 결과가 없다고 덧붙였습니다
+- README와 개발사의 [벤치마크](https://xberg.io/open-source#benchmarks)는 Xberg를 가장 빠르고 정밀한 오픈소스 PDF-Markdown 엔진이라고 소개합니다. 이는 공급사의 주장이며 PromptQuorum의 측정이 아닙니다. 형식 수도 서로 다릅니다. README와 문서는 116가지, 홈페이지와 가격·오픈소스 페이지는 112가지, GitHub 설명은 「100+」입니다.
+- **추출** — PDF, Office 파일(README는 한글 .hwp와 .hwpx를 포함해 나열합니다), 이미지, HTML, 이메일, 전자책, 학술 논문, 구조화 데이터를 읽으며 MIME 감지와 큰 입력에 대한 제한을 갖춥니다
+- **코드 인텔리전스** — README에 따르면 426개 프로그래밍 언어에서 함수, 클래스, 임포트, 심볼을 추출하며 RAG용으로 구문을 고려해 분할합니다
+- **연동** — 오픈소스 페이지는 LangChain, CrewAI, txtAI, SurrealDB, Open WebUI를 나열합니다. Open WebUI 문서에는 Open WebUI 팀이 지원하지 않는 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)이 있으며, Xberg를 외부 추출 엔진으로 설정합니다
+- **README와 문서에 따르면 추출, OCR, 레이아웃, ONNX 임베딩은 사용자의 CPU에서 실행되며, 네트워크는 호스팅 제공자를 고르거나 URL을 가져오거나 모델 가중치를 내려받을 때만 관여합니다.** 문서는 이 엔진을 GPU가 필요 없는 CPU 우선으로 설명합니다.
+- 개발사 설명: 브라우저에서 WebAssembly로 실행
+- 플랫폼: 사전 빌드 바이너리는 Linux(x86_64, aarch64), Windows, Apple Silicon을 지원하며, [설치 가이드](https://docs.xberg.io/getting-started/installation/)는 Intel Mac을 지원하지 않는다고 밝힙니다
+- 외부 제공자: 오픈소스 페이지에 따르면 사용자가 설정한 외부 모델 또는 OCR 제공자에 내용이 전달될 수 있으며, 라이브러리를 로컬에서 쓸 때는 Xberg 계정이나 API 키가 필요 없습니다
+- 문서에 따르면 일부 기능은 처음 사용할 때 Hugging Face에서 모델 가중치를 내려받으며(예: PaddleOCR, 음성 변환), allow_network를 false로 두고 캐시를 미리 채우면 오프라인 사용을 위해 자동 다운로드가 꺼집니다. 문서의 [데모 페이지](https://docs.xberg.io/demo.html)는 파일이 브라우저에서 WebAssembly로 처리되며 기기 밖으로 나가지 않는다고 설명하지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다. 문서는 선택형 OpenTe
+- `brew trust xberg-io/tap`
+- 설치 가이드에는 Rust, Go, Java, Kotlin, C#, Ruby, PHP, Elixir, Dart, Swift, Zig, WebAssembly, C 패키지와 Scoop, 설치 스크립트도 나옵니다. [v1.5.5 릴리스](https://github.com/xberg-io/xberg/releases/tag/v1.5.5)에는 Linux, Apple Silicon, Windows용 CLI 압축 파일과 언어 바인딩 산출물이 있으며 데스크톱 설치 프로그램은 없습니다.
+- **라이브러리는 MIT 라이선스로 무료이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다. 개발사는 유료 자체 호스팅 플랜도 판매합니다.** 법률 자문이 아닙니다. [LICENSE 파일](https://github.com/xberg-io/xberg/blob/main/LICENSE)을 직접 읽어 보십시오. 아래 플랜과 가격은 [가격 페이지](https://xberg.io/pricing), [오픈소스 페이지](https://xberg.io/open-source), [개인정보 처리방침](https://xberg.io/priv
+- Core: 무료, MIT 라이선스, 자체 호스팅
+- Early Stage: 월 99달러(연간 결제), 자격이 되는 자기 자금 조달 및 프리시드 단계 기업용
+- Pro: 월 890달러(연간 결제). 모든 Pro 라이선스는 30일 무료 평가로 시작합니다
+- Enterprise: 가격은 문의, SAML/SCIM과 데이터 룸을 갖춘 분산 배포로 설명됩니다
+- 범위와 디자인 파트너: 구독은 Xberg 라이선스만 포함하며 인프라와 모델 제공자 비용은 별도입니다. 페이지는 선발된 디자인 파트너 그룹에 지원하도록 안내하기도 합니다
+- 웹사이트 개인정보: 처리방침(최종 갱신 2026년 5월 21일)은 Kreuzberg, Inc.를 관리자로 밝히고 GDPR과 독일 법을 언급하며 분석은 동의 후에만 실행된다고 설명합니다. 적용 대상은 웹사이트와 호스팅 서비스이며, 오픈소스 라이브러리가 개발사로 데이터를 보내는지는 언급하지 않습니다
+- 가격은 개발사가 미국 달러로 표시한 정가이며 환산하지 않았고, 세금과 이후 변경은 반영하지 않았습니다. 개발사 문서에 따르면 데모 페이지의 업로드 한도는 10MB입니다.
+- 한글 .hwp 또는 .hwpx 파일을 다룬다: README는 지원한다고 나열하지만 PromptQuorum은 테스트하지 않았으므로 먼저 자신의 파일로 시험해 보십시오
+- 공개된 Enterprise 가격이 필요하다: 가격 페이지는 Enterprise를 문의 가격으로 표시한다
+- PDF만 변환한다: [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)가 더 좁은 로컬 선택지를 다룬다
+- **디렉터리에는 다른 문서 파서도 여럿 있으며, Xberg는 아래 처음 다섯 도구와 가장 많이 겹칩니다. Firecrawl, Cognee, txtai는 그 앞이나 뒤에서 동작하는 도구입니다.** 로컬 PDF 파서를 나란히 비교한 글은 [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared)를 보십시오.
+- [Docling](/ko/power-local-llm/docling-review)
+- IBM Research에서 시작된 문서 파서, 구조화 출력
+- [Unstructured](/ko/power-local-llm/unstructured-review)
+- 파일을 JSON 요소로 나누는 문서 ETL 라이브러리
+- [Marker](/ko/power-local-llm/marker-review)
+- 레이아웃과 표를 유지하는 PDF-Markdown 변환기
+- [MinerU](/ko/power-local-llm/mineru-review)
+- [OpenDataLoader PDF](/ko/power-local-llm/opendataloader-pdf-review)
+- 아니요. 2026년 12월 23일에 읽은 설치 가이드는 Intel Mac을 지원하지 않는다고 밝히며, 지원 대상은 Apple Silicon(arm64)입니다.
+- 민감한 자료는 로컬 설치로 처리하십시오. 개발사 문서는 데모 페이지가 파일을 브라우저에서 WebAssembly로 처리하며 파일이 기기 밖으로 나가지 않는다고 밝히지만, PromptQuorum은 이를 테스트하지 않았고 네트워크 트래픽도 조사하지 않았습니다.
+- 오픈소스 라이브러리는 MIT 라이선스이며, 저작권 및 허가 고지를 유지하면 상업적 이용도 허용됩니다(법률 자문이 아니므로 LICENSE 파일을 확인하십시오). 개발사는 자체 호스팅 플랜도 판매합니다. 2026년 12월 23일에 읽은 가격 페이지에 따르면 Early Stage는 월 99달러, Pro는 월 890달러(모두 연간 결제)이고 Enterprise는 문의가 필요합니다.
+- Xberg와 Kreuzberg는 같은 것인가요?
+- README에 따르면 Xberg는 Kreuzberg의 다음 반복으로, 새 v1 계열로 다시 만들고 이름을 바꾼 것입니다. 예전 kreuzberg-dev/kreuzberg 주소는 xberg-io/xberg로 리디렉션되고, kreuzberg-lts 저장소는 보관 처리되었습니다.
+- Xberg는 OCR을 지원하나요? 한국어도 되나요?
+- 예. 문서는 Tesseract, PaddleOCR 등 OCR 백엔드를 나열합니다. CLI 가이드는 Tesseract 언어를 ISO 639-3 코드(예: jpn)로, PaddleOCR 언어를 이름(한국어는 korean)으로 지정한다고 설명합니다. Docker 가이드에 따르면 모든 이미지에는 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어(간체와 번체), 일본어, 아랍어, 러시아어, 힌디어용 Tesseract 데이터가 들어 있고, 한국어(kor)용 Tesseract 데이터는 -best 이미지에만 추가되며 jpn_v
+- Xberg는 한국의 HWP 파일을 읽을 수 있나요?
+- README는 한글 .hwp와 .hwpx를 지원하는 Office 문서 형식으로 나열하며, PromptQuorum은 이를 테스트하지 않았습니다. 2026년 12월 3일자 [braindetox.kr 글](https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html)은 OpenDocKit 메인테이너들이 만든 벤치마크에서 이전 이름인 Kreuzberg가 .hwp 시험 파일 44건과 .hwpx 시험 파일 49건 어느 것에도 텍스트를 돌려주지 않았다고 전합니다. 의존하기
+- Xberg를 Open WebUI와 함께 쓸 수 있나요?
+- Open WebUI 문서에 있는, Open WebUI 팀이 지원하지 않는다고 표시된 [커뮤니티 튜토리얼](https://docs.openwebui.com/tutorials/integrations/xberg)은 Xberg를 외부 추출 엔진으로 설정하며 Xberg 1.5.5로 테스트했다고 밝힙니다. 또한 Xberg 1.5.0 이상은 API 토큰 없이 0.0.0.0에서 수신하기를 거부한다고 설명합니다. PromptQuorum은 이 구성을 실행하지 않았습니다.
+- 제품 개요가 있는 공식 사이트, 2026년 12월 23일에 읽음.
+- Core, Early Stage, Pro, Enterprise 플랜, 2026년 12월 23일에 읽음.
+- https://xberg.io/open-source
+- 개발사 벤치마크, 연동, 라이선스 안내, 2026년 12월 23일에 읽음.
+- Kreuzberg, Inc.와 베를린 주소를 밝힘, 2026년 12월 23일에 읽음.
+- 웹사이트 데이터 수집과 관리자 명시, 최종 갱신 2026년 5월 21일, 2026년 12월 23일에 읽음.
+- 개요, CLI와 언어 레퍼런스, 2026년 12월 23일에 읽음.
+- 설치 명령, 시스템 요구 사항, 플랫폼 지원, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/cli/usage/
+- OCR 언어 코드, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/docker/
+- 이미지 구성과 OCR 언어 데이터, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/guides/api-server/
+- 서버 바인딩과 API 토큰 요건, 2026년 12월 23일에 읽음.
+- https://docs.xberg.io/demo.html
+- 브라우저 내 처리와 업로드 한도 안내, 2026년 12월 23일에 읽음.
+- 소스 저장소와 README, MIT 라이선스, 2026년 12월 23일 GitHub API로 읽음.
+- https://github.com/xberg-io/xberg/releases/tag/v1.5.5
+- 최신 릴리스, 2026년 11월 30일 공개, 2026년 12월 23일에 읽음.
+- 예전 Kreuzberg 계열의 보관된 저장소, 2026년 12월 23일에 읽음.
+- https://docs.openwebui.com/tutorials/integrations/xberg
+- Xberg용 Open WebUI 커뮤니티 튜토리얼
+- 제3자 설정 튜토리얼, Open WebUI 팀 지원 대상 아님, 2026년 12월 23일에 읽음.
+- https://braindetox.kr/posts/document_to_markdown_converters_benchmark.html
+- HWP 파일을 포함한 OpenDocKit 벤치마크를 다룬 2026년 12월 3일자 한국어 글, 2026년 12월 23일에 읽음.
+- [Docling 리뷰](/ko/power-local-llm/docling-review) — 문서를 Markdown으로 바꾸는 비슷한 작업을 하는 오픈소스 파서.
+- [Unstructured 리뷰](/ko/power-local-llm/unstructured-review) — 파일을 구조화된 요소로 나누는 문서 ETL 라이브러리.
+- [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared) — 로컬 PDF 파서를 나란히 비교한 글.
