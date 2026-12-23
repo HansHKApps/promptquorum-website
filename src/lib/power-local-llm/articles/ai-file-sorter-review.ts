@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Test d’Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review) — assistant sur l’appareil qui recherche dans les fichiers locaux et répond à des questions à leur sujet.',
-          '[Test de PixlStash](/fr/power-local-llm/pixlstash-review) — gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage par IA locale.',
+          '[Avis sur PixlStash](/fr/power-local-llm/pixlstash-review) — gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage par IA locale.',
           '[Avis sur StratoSort](/fr/power-local-llm/stratosort-review) — un organiseur de fichiers de bureau avec modèles llama.cpp locaux, qui propose aussi recherche sémantique et chat avec les documents.',
           '[Répertoire de logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],

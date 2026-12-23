@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage est une boîte à outils gratuite et open source que votre assistant de code IA pilote pour produire des vidéos finies, de la recherche et du script jusqu’au rendu final.** Elle s’adresse aux personnes à l’aise avec un terminal et des clés d’API. Ce n’est pas une application autonome : l’assistant et la plupart des générateurs de médias sont des services cloud, seuls le montage et le rendu sont donc assurés de tourner sur votre machine.',
+    leadAnswerBlock: '**OpenMontage est une boîte à outils gratuite et open source que votre assistant de code IA pilote pour produire des vidéos finies, de la recherche et du script jusqu’au rendu final.** Elle s’adresse aux personnes à l’aise avec un terminal et des clés d’API. Ce n’est pas une application autonome : l’assistant et la plupart des générateurs de médias sont des services cloud, seuls le montage et le rendu tournent donc sur votre machine, selon le README.',
     quickAnswerTop: {
       fr: {
         question: 'Qui développe OpenMontage et quand a-t-il été mis à jour pour la dernière fois ?',
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage es un kit gratuito y de código abierto que tu asistente de programación con IA maneja para producir vídeos terminados, desde la investigación y el guion hasta el renderizado final.** Está pensado para quienes se manejan con la terminal y las claves de API. No es una aplicación independiente: el asistente y la mayoría de los generadores de medios son servicios en la nube, así que solo la edición y el renderizado se ejecutan con seguridad en tu equipo.',
+    leadAnswerBlock: '**OpenMontage es un kit gratuito y de código abierto que tu asistente de programación con IA maneja para producir vídeos terminados, desde la investigación y el guion hasta el renderizado final.** Está pensado para quienes se manejan con la terminal y las claves de API. No es una aplicación independiente: el asistente y la mayoría de los generadores de medios son servicios en la nube, así que según el README, solo la edición y el renderizado se ejecutan en tu equipo.',
     quickAnswerTop: {
       es: {
         question: '¿Quién desarrolla OpenMontage y cuándo se actualizó por última vez?',
@@ -1005,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontageは、AIコーディングアシスタントが操作して、リサーチと脚本から最終レンダリングまで完成した動画を作る、無料のオープンソースツールキットです。** ターミナルやAPIキーに慣れた人向けです。単体のアプリではありません。アシスタントと多くのメディア生成サービスはクラウド側にあるため、お使いのPCで確実に動くのは編集とレンダリングだけです。',
+    leadAnswerBlock: '**OpenMontageは、AIコーディングアシスタントが操作して、リサーチと脚本から最終レンダリングまで完成した動画を作る、無料のオープンソースツールキットです。** ターミナルやAPIキーに慣れた人向けです。単体のアプリではありません。アシスタントと多くのメディア生成サービスはクラウド側にあるため、READMEによると、お使いのPCで動くのは編集とレンダリングだけです。',
     quickAnswerTop: {
       ja: {
         question: 'OpenMontageは誰が開発していて、最後に更新されたのはいつですか？',
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage 是一个免费的开源工具包，由 AI 编程助手驱动，从调研、脚本到最终渲染，产出完整的视频。** 它面向熟悉终端和 API 密钥的用户。它不是独立应用：助手和大多数媒体生成服务都在云端，只有剪辑和渲染一定在你的电脑上运行。',
+    leadAnswerBlock: '**OpenMontage 是一个免费的开源工具包，由 AI 编程助手驱动，从调研、脚本到最终渲染，产出完整的视频。** 它面向熟悉终端和 API 密钥的用户。它不是独立应用：助手和大多数媒体生成服务都在云端，据 README，只有剪辑和渲染在你的电脑上运行。',
     quickAnswerTop: {
       zh: {
         question: 'OpenMontage 由谁开发，最近一次更新是什么时候？',
@@ -1487,7 +1487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**O OpenMontage é um kit gratuito e de código aberto que seu assistente de programação com IA comanda para produzir vídeos prontos, da pesquisa e do roteiro até a renderização final.** Ele é voltado a quem se sente à vontade com o terminal e com chaves de API. Não é um aplicativo independente: o assistente e a maioria dos geradores de mídia são serviços na nuvem, então só a edição e a renderização rodam com certeza no seu computador.',
+    leadAnswerBlock: '**O OpenMontage é um kit gratuito e de código aberto que seu assistente de programação com IA comanda para produzir vídeos prontos, da pesquisa e do roteiro até a renderização final.** Ele é voltado a quem se sente à vontade com o terminal e com chaves de API. Não é um aplicativo independente: o assistente e a maioria dos geradores de mídia são serviços na nuvem, então segundo o README, só a edição e a renderização rodam no seu computador.',
     quickAnswerTop: {
       pt: {
         question: 'Quem desenvolve o OpenMontage e quando foi a última atualização?',
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage مجموعة أدوات مجانية ومفتوحة المصدر يقودها مساعد البرمجة بالذكاء الاصطناعي لإنتاج فيديوهات جاهزة، من البحث والسيناريو حتى التصيير النهائي.** وهي موجّهة لمن يرتاح للطرفية ومفاتيح API. وهي ليست تطبيقًا مستقلًا: فالمساعد ومعظم مولّدات الوسائط خدمات سحابية، لذا لا يُضمن تشغيله على جهازك إلا المونتاج والتصيير.',
+    leadAnswerBlock: '**OpenMontage مجموعة أدوات مجانية ومفتوحة المصدر يقودها مساعد البرمجة بالذكاء الاصطناعي لإنتاج فيديوهات جاهزة، من البحث والسيناريو حتى التصيير النهائي.** وهي موجّهة لمن يرتاح للطرفية ومفاتيح API. وهي ليست تطبيقًا مستقلًا: فالمساعد ومعظم مولّدات الوسائط خدمات سحابية، لذا لا يعمل على جهازك، بحسب README، إلا المونتاج والتصيير.',
     quickAnswerTop: {
       ar: {
         question: 'من يطوّر OpenMontage ومتى كان آخر تحديث له؟',
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage는 AI 코딩 어시스턴트가 조작해 조사와 대본부터 최종 렌더링까지 완성된 영상을 만드는 무료 오픈소스 툴킷입니다.** 터미널과 API 키에 익숙한 사용자를 위한 도구입니다. 독립 실행형 앱이 아닙니다. 어시스턴트와 대부분의 미디어 생성기는 클라우드 서비스이므로, 사용자의 컴퓨터에서 확실히 실행되는 것은 편집과 렌더링뿐입니다.',
+    leadAnswerBlock: '**OpenMontage는 AI 코딩 어시스턴트가 조작해 조사와 대본부터 최종 렌더링까지 완성된 영상을 만드는 무료 오픈소스 툴킷입니다.** 터미널과 API 키에 익숙한 사용자를 위한 도구입니다. 독립 실행형 앱이 아닙니다. 어시스턴트와 대부분의 미디어 생성기는 클라우드 서비스이므로, README에 따르면 사용자의 컴퓨터에서 실행되는 것은 편집과 렌더링뿐입니다.',
     quickAnswerTop: {
       ko: {
         question: 'OpenMontage는 누가 만들며 마지막 업데이트는 언제입니까?',
