@@ -132419,5 +132419,151 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "07547bf3-a5bb-4024-98b7-eb624d582bee",
+    "slug": "/power-local-llm/runpod-review",
+    "date": "2026-12-23T11:47:39.699Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Runpod review: GPU pricing for Pods and Serverless, Secure vs Community Cloud, per-second billing, storage costs and how it compares with Vast.ai.",
+        "new": "Runpod review: Pods vs Serverless, Secure Cloud prices as listed by Runpod, per-second billing, storage costs and refund terms to check before you top up."
+      },
+      {
+        "field": "de.title",
+        "old": "Runpod Review (2026): Pods, Serverless und die echten Kosten",
+        "new": "Runpod Rezension: Preise, Pods vs. Serverless, Kosten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Runpod Review 2026: Pods, Serverless und echte Kosten",
+        "new": "Runpod Rezension: Preise, Pods, Serverless, Kosten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Runpod Review: Pods vs. Serverless, Secure vs. Community Cloud, Abrechnung pro Sekunde, RTX 4090 ab 0,34 $/Std. (Runpod-Preisseite, 2026-11-22), Speicher und Datenumgang.",
+        "new": "Runpod-Rezension: Pods vs. Serverless, Secure-Cloud-Preise laut Runpod, Abrechnung pro Sekunde, Speicherkosten und Erstattungsregeln vor dem Aufladen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Avis sur Runpod (2026) : Pods, Serverless et coûts réels",
+        "new": "Avis sur Runpod : prix, Pods vs Serverless, coûts réels"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis sur Runpod 2026 : Pods, Serverless et coûts réels",
+        "new": "Avis sur Runpod : prix, Pods, Serverless, coûts réels"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis sur Runpod : Pods vs Serverless, Secure vs Community Cloud, facturation à la seconde, RTX 4090 dès 0.34 $/h (page de tarifs Runpod, 2026-11-22), stockage et données.",
+        "new": "Avis sur Runpod : Pods vs Serverless, prix Secure Cloud selon Runpod, facturation à la seconde, stockage et remboursement avant de recharger."
+      },
+      {
+        "field": "es.title",
+        "old": "Análisis de Runpod (2026): Pods, Serverless y costes reales",
+        "new": "Análisis de Runpod: precios, Pods vs Serverless y costes"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Análisis de Runpod 2026: Pods, Serverless y costes reales",
+        "new": "Análisis de Runpod: precios, Pods, Serverless, costes"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de Runpod: Pods vs Serverless, Secure vs Community Cloud, facturación por segundo, RTX 4090 desde $0.34/h (página de precios de Runpod, 2026-11-22), almacenamiento y datos.",
+        "new": "Análisis de Runpod: Pods vs Serverless, precios de Secure Cloud según Runpod, facturación por segundo, almacenamiento y reembolsos antes de recargar."
+      },
+      {
+        "field": "ja.title",
+        "old": "Runpodレビュー（2026）：PodとServerlessの仕組みと実際のコスト",
+        "new": "Runpodレビュー：料金、Pod・Serverless、実際のコスト"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Runpodレビュー2026：Podと実際のコスト",
+        "new": "Runpodレビュー：料金とPod・Serverless"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Runpodレビュー：PodとServerless、Secure CloudとCommunity Cloudの違い、秒単位課金、RTX 4090は1時間0.34ドルから（Runpod料金ページ、2026-11-22）、ストレージ料金とデータの扱い。",
+        "new": "Runpodレビュー：PodとServerlessの違い、Runpod公式ページに基づくSecure Cloudの料金、秒単位課金、ストレージ料金、返金条件、停止したPodのGPUの扱いを解説。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Runpod 评测（2026）：Pod、Serverless 与真实成本",
+        "new": "Runpod 点评：价格、Pod 与 Serverless、真实成本"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Runpod评测2026：Pod、Serverless与真实成本",
+        "new": "Runpod 点评：价格与 Pod、Serverless"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Runpod 评测：Pod 与 Serverless、Secure 与 Community Cloud、按秒计费，RTX 4090 低至 $0.34/小时（Runpod 定价页，2026-11-22），另含存储成本与数据处理说明。",
+        "new": "Runpod 点评：Pod 与 Serverless 的区别、Runpod 页面所列的 Secure Cloud 价格、按秒计费、存储成本和退款条款，充值前先看。"
+      },
+      {
+        "field": "ko.title",
+        "old": "Runpod 리뷰 (2026): Pod, Serverless, 실제 비용",
+        "new": "Runpod 가격 리뷰: Pod·Serverless·실제 비용"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Runpod 리뷰 2026: Pod·Serverless·실제 비용",
+        "new": "Runpod 가격 리뷰: Pod, Serverless, 비용"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Runpod 리뷰: Pod와 Serverless, Secure·Community Cloud 차이, 초 단위 과금, RTX 4090 시간당 $0.34부터(Runpod 가격 페이지, 2026-11-22), 스토리지 비용과 데이터 처리.",
+        "new": "Runpod 가격 리뷰: Pod와 Serverless 차이, Runpod 페이지에 실린 Secure Cloud 요금, 초 단위 과금, 스토리지 비용, 환불 조건을 충전 전에 확인하세요."
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise da Runpod (2026): Pods, Serverless e Custos Reais",
+        "new": "Análise da Runpod: preços, Pods vs Serverless e custos"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise Runpod 2026: Pods, Serverless e Custos Reais",
+        "new": "Análise da Runpod: preços, Pods, Serverless e custos"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise Runpod: Pods vs Serverless, Secure vs Community Cloud, cobrança por segundo, RTX 4090 a partir de US$ 0.34/h (página de preços da Runpod, 2026-11-22), armazenamento e dados.",
+        "new": "Análise da Runpod: Pods vs Serverless, preços do Secure Cloud segundo a Runpod, cobrança por segundo, armazenamento e reembolso antes de recarregar."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Runpod (2026): Pods وServerless والتكاليف الفعلية",
+        "new": "مراجعة Runpod: الأسعار وPods وServerless والتكاليف"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Runpod 2026: Pods وServerless والتكاليف الفعلية",
+        "new": "مراجعة Runpod: الأسعار وPods وServerless"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Runpod: Pods مقابل Serverless، وSecure Cloud مقابل Community Cloud، فوترة بالثانية، وRTX 4090 من $0.34/ساعة (صفحة أسعار Runpod، 2026-11-22)، وتكاليف التخزين.",
+        "new": "مراجعة Runpod: الفرق بين Pods وServerless، وأسعار Secure Cloud كما تعرضها Runpod، والفوترة بالثانية، وتكاليف التخزين، وشروط الاسترداد قبل الشحن."
+      }
+    ],
+    "reason": "Full refresh: Secure Cloud prices, false Community prices removed, credits/refund, storage, compliance, 14 FAQs, KO price/refund and JA stopped-Pod intent, new heroes, 9 locales",
+    "queries": [
+      "runpod",
+      "community cloud runpod",
+      "runpod pricing"
+    ],
+    "baseline": {
+      "position": 8.75,
+      "impressions": 4777,
+      "clicks": 4,
+      "ctr": 0.0008373456144023446,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
