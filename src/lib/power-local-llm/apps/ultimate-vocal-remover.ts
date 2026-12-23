@@ -1,19 +1,19 @@
 // Local AI App Directory — Ultimate Vocal Remover (UVR) by the pseudonymous developers Anjok07 and aufr33 (layer: local music stem separation)
 // Added 2026-11-18 from the research package (not hands-on tested). No maker outreach — independent PromptQuorum entry; no founder-review badge.
-// Sources read 2026-11-18: official website (ultimatevocalremover.com), GitHub repository, README (v5.6), GitHub Releases (tag v5.6 and its asset list),
-// the maker's development update in GitHub issue 2399 (latest update dated 2026-11-18), GitHub API (stars, pushed_at, license), AlternativeTo and a Bedroom Producers Blog review (2023).
+// Refreshed 2026-12-23 (batch-4 page refresh). Sources read 2026-12-23: GitHub Releases API (v6.0.0 to v6.0.3 and their asset lists), README and INSTALLATION.md,
+// LICENSE and THIRD_PARTY_NOTICES.md, GitHub API (stars, pushed_at, license detection), issue 2399, official sites (uvr6.ai, ultimatevocalremover.com), AlternativeTo, MusicRadar (2026-01-07).
 // Notes:
-// - License: the README says the UVR GUI code is MIT-licensed (GitHub API reports MIT, no LICENSE file found in the repository root listing). The README asks third-party
-//   developers using the models to honour the MIT license and credit UVR. Per-model licences beyond that statement are unverified.
-// - Version: latest tagged GitHub release is v5.6 (published 2023-09-26). The Releases page also carries later beta installers
-//   (Roformer beta macOS builds and a DirectML beta .exe, uploaded up to January 2025). UVR 6 is announced by the maker, not released
-//   (website and issue 2399: Windows planned for 2026-12-11, macOS and Linux to follow).
-// - Last upstream update: GitHub pushed_at and last commit 2026-10-06 (a README revision); latest tagged release 2023-09-26. 43 days before 2026-11-18 -> NOT stale (3-month rule).
-// - HQ country: no flag. The website has no privacy policy, terms, imprint or about page (footer links only Contact, a mailto address); the README gives no location; the maintainers
-//   are pseudonymous GitHub accounts and the sources name no company. Third-party listings are not primary sources. Left unset; nobody could be asked in this unattended run.
-// - hardware.vramGb 6: README "Nvidia GTX 1060 6GB is the minimum requirement for GPU conversions" (8 GB VRAM recommended). System RAM is not stated; no CPU-only statement in the README.
+// - License: the LICENSE file text is MIT (with a preamble) and the README says the UVR code is MIT-licensed; the GitHub API reports "Other/NOASSERTION". The README says names and logos are not
+//   licensed and the models keep their own licences (THIRD_PARTY_NOTICES.md). Per-model licences beyond that are unverified.
+// - Version: UVR 6 was released on 2026-12-11 (v6.0.0, Windows, complete rebuild); v6.0.3 (2026-12-18) added the macOS builds (arm64 and x86_64 dmg), four UI languages and new models.
+//   Linux: the maker says it comes after macOS; UVR 5.6 can still be set up manually on Linux (terminal).
+// - Last upstream update: v6.0.3 release and last push 2026-12-18T11:47Z (GitHub API, 2026-12-23). 5 days before 2026-12-23 -> NOT stale (3-month rule).
+// - HQ country: no flag. The website has no privacy policy, terms, imprint or about page (footer links only Contact, Download, Donate); the README gives no location; the maintainers
+//   are pseudonymous GitHub accounts and the sources name no company. Left unset.
+// - hardware: UVR 6 documentation gives no VRAM or RAM figure; the standard Windows installer runs on a GPU (GTX 900 to RTX 40) or on the CPU, DeFormer needs a GPU. The old UVR 5 line
+//   "GTX 1060 6 GB minimum" is not carried over as a current figure.
 // - No category-comparison block: there is no stem-separation segment in compare-schema.ts (this is the only tile in that category), so no compare attributes are defined.
-// - Stars: GitHub API 27229 on 2026-11-18.
+// - Stars: GitHub API 28241 on 2026-12-23.
 
 import type { ToolRecord } from './types'
 
@@ -24,12 +24,12 @@ export const app: ToolRecord = {
   interfaces: ['desktop'],
   locality: 'local', // README: the installer bundles the UVR interface, Python, PyTorch and dependencies; separation runs in the app on the user's machine; updates can be downloaded from within the app
   platforms: ['win', 'mac', 'linux'],
-  worksWith: ['MDX-Net', 'Demucs', 'VR Architecture'], // model families named in the README and on the website
+  worksWith: ['MDX-Net', 'Demucs', 'VR Architecture', 'Roformer', 'SCNet', 'Bandit'], // model families named in the UVR 6 README and release notes
   engine: 'builtin', // README: the bundles include the models; the core developers trained them except the Demucs v3 and v4 4-stem models
   license: 'MIT', // README: GUI code is MIT-licensed
   price: 'free', // free and open source; the website and README link a Buy Me a Coffee donation page
-  hardware: { ramGb: null, vramGb: 6, cpuOnly: null, variesByModel: false }, // README: GTX 1060 6 GB minimum for GPU conversions, 8 GB VRAM recommended; RAM not stated
-  stars: 27229,
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // UVR 6 docs: standard installer runs on GPU or CPU; no VRAM/RAM figure published; needs depend on the model (DeFormer needs a GPU)
+  stars: 28241,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['audio'],
@@ -40,7 +40,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['win', 'mac'],
-  installEvidence: 'On 2026-11-18 the GitHub release v5.6 listed UVR_v5.6.0_setup.exe for Windows and Ultimate_Vocal_Remover_v5_6_MacOS_arm64.dmg and _x86_64.dmg for macOS; the README links them as the main downloads and the website links the release page. Linux has no installer: the README gives manual steps (Python virtual environment, pip install, python UVR.py), which is terminal-setup.',
+  installEvidence: 'On 2026-12-23 the GitHub release v6.0.3 listed Windows installers (standard, RTX 50, AMD Radeon RX 7000/9000 and DirectML) and macOS builds for Apple silicon (arm64) and Intel (x86_64) as .dmg files; the README links them as the main downloads. Linux has no installer yet: the maker says it comes after macOS, and UVR 5.6 can be set up manually with terminal steps.',
   tagline: {
     en: 'Free desktop app that splits songs into vocals, instruments and other stems on your own computer, using MDX-Net, VR and Demucs models',
     de: 'Kostenlose Desktop-App, die Songs auf Ihrem eigenen Computer mit MDX-Net-, VR- und Demucs-Modellen in Gesang, Instrumente und weitere Stems trennt',
@@ -54,11 +54,11 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'ultimate-vocal-remover-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '5.6',
-    versionSourceUrl: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6',
+    date: '2026-12-23',
+    version: '6.0.3',
+    versionSourceUrl: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3',
   },
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-10-06', // GitHub pushed_at / last commit 2026-10-06T22:39Z (API, 2026-11-18; a README revision); latest tagged release v5.6 published 2023-09-26
-  lastUpstreamUpdateSource: 'https://github.com/Anjok07/ultimatevocalremovergui (last commit 2026-10-06; latest tagged release v5.6, 2023-09-26)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-18', // release v6.0.3 published 2026-12-18T11:47Z and last push the same minute (GitHub API, 2026-12-23)
+  lastUpstreamUpdateSource: 'https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3',
 }
