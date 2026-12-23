@@ -1998,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Parakeet', 'Nemotron 3', 'Community-1'],
     current_hardware_mentioned: ['Apple Silicon', 'Mac'],
     leadAnswerBlock:
-      '**Humla(버전 0.88.0, 2026년 12월 11일 출시)는 Apple Silicon Mac용 무료 MIT 라이선스 회의 노트 앱으로, 마이크와 시스템 소리를 녹음하고 화자를 기기에서 구분하며 노트와 전사본으로 요약을 작성합니다.** 프로젝트에 따르면 로컬 Whisper와 Ollama를 쓰면 오프라인에서도 사용할 수 있으며, 여기 적은 내용은 프로젝트 자체 웹사이트, 문서, 블로그, 저장소와 제3자 목록 한 곳에서 나온 것입니다.',
+      '**Humla(버전 0.88.0, 2026년 12월 11일 출시)는 Apple Silicon Mac용 무료 MIT 라이선스 회의 노트 앱으로, 마이크와 시스템 소리를 녹음하고 화자를 기기에서 구분하며 노트와 전사본으로 요약을 작성합니다.** 프로젝트에 따르면 로컬 Whisper와 Ollama를 쓰면 오프라인에서도 사용할 수 있으며, 내용은 프로젝트 웹사이트, 문서, 블로그, 저장소와 제3자 목록 한 곳이 근거입니다.',
     quickAnswerTop: {
       ko: {
         question: 'Humla는 회의를 클라우드로 보내지 않고 쓸 수 있나요?',
