@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -133747,6 +133747,37 @@
       "clicks": 2,
       "ctr": 0.004484304932735426,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "93913feb-d111-485a-bfdc-bd75dd75b037",
+    "slug": "power-local-llm/local-llm-code-review-ci-cd",
+    "date": "2026-12-23T14:17:02.698Z",
+    "fields": [
+      {
+        "field": "ja.metaDescription",
+        "old": "ローカルLLMでコードレビューを自動化する方法。OllamaとGitHub Actionsのワークフロー例、フォークPRとプロンプトインジェクションへの対策、チーム規模別のGPU目安と費用を解説します。",
+        "new": "ローカルLLMでコードレビューを自動化する方法。オンプレミスのGPUサーバーでOllamaとGitHub Actionsを動かすワークフロー例、フォークPR対策、チーム規模別のGPU目安と費用を解説します。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Revisão de código com LLM local no GitHub Actions com Ollama: modelo de workflow, segurança contra forks e injeção de prompt, GPU e custos.",
+        "new": "Revisão de código com LLM local no GitHub Actions com Ollama: modelo de workflow, segurança contra forks e injeção de prompt, GPU por equipe e custos."
+      }
+    ],
+    "reason": "Full refresh; JA meta adds オンプレミス (top JA query)",
+    "queries": [
+      "ローカルllm コードレビュー",
+      "ci llm",
+      "ソースコードを外部aiに送信しない、オンプレミス型のセキュリティaiはありますか？"
+    ],
+    "baseline": {
+      "position": 7.99,
+      "impressions": 537,
+      "clicks": 20,
+      "ctr": 0.037243947858473,
+      "period": "90d to 2026-12-23"
     },
     "deployedAt": null
   }
