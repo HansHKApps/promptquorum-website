@@ -138954,5 +138954,91 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ef1ab739-0466-4d2b-8791-d33ff120f462",
+    "slug": "balcony-solar/balcony-solar-mounting-guide",
+    "date": "2026-12-23T20:31:28.910Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar Mounting Guide: 4 Surface Types",
+        "new": "Balcony Solar Mounting Guide: 4 Surface Types Compared"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Railing, wall, ground or flat roof? Compare the 4 balcony solar mounting methods: drilling needs, tilt-angle limits and wind-load safety for each.",
+        "new": "Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026)."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Barandilla, pared, suelo o techo plano? Compara los 4 métodos de montaje de solar de balcón: taladrado, ángulo de inclinación y seguridad ante el viento.",
+        "new": "¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026)."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Grade, parede, solo ou telhado plano? Compare os 4 métodos de fixação de energia solar de varanda: furos, ângulo de inclinação e segurança contra vento.",
+        "new": "Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026)."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "درابزين أم حائط أم أرض أم سطح مستوٍ؟ قارن بين 4 طرق لتركيب الطاقة الشمسية على الشرفة: الحفر وزاوية الميل والسلامة من الرياح لكل نوع من الأسطح.",
+        "new": "درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026)."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Geländer, Wand, Boden oder Flachdach? Die 4 Montagearten fürs Balkonkraftwerk im Vergleich: Bohren, Neigungswinkel und Windsicherheit je Fläche.",
+        "new": "Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026)."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー取り付けガイド：4種類の設置面を比較",
+        "new": "バルコニーソーラーの取り付け：4つの設置面を比較"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "手すり・壁・地面・陸屋根のどれに付ける？バルコニーソーラーの4つの取り付け方法を、穴あけの要否・傾斜角・耐風安全性で比較します。",
+        "new": "手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に閲覧）。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏安装指南：栏杆、墙面、地面与平屋顶4种方式",
+        "new": "阳台光伏怎么安装：栏杆、墙面、地面、平屋顶四种方式对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "栏杆、墙面、地面还是平屋顶？对比阳台光伏的4种安装方式：是否需要打孔、倾角限制与抗风安全性，帮你选对安装面。",
+        "new": "栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（阅读于 2026 年 12 月 23 日）。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Rambarde, mur, sol ou toit plat ? Comparez les 4 méthodes de fixation du solaire de balcon : perçage, inclinaison et sécurité face au vent pour chaque surface.",
+        "new": "Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026)."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 설치 가이드: 4가지 설치면 비교",
+        "new": "발코니 태양광 설치 방법: 난간, 벽면, 지면, 평지붕 4가지 비교"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "난간, 벽면, 지면, 평지붕 중 어디에? 발코니 태양광 4가지 설치 방법을 타공 여부, 경사각 한계, 바람 안전성으로 비교합니다.",
+        "new": "난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음)."
+      }
+    ],
+    "reason": "Batch 6 refresh: primary-source rewrite (wind load, fastening, consent), seoTitle/meta changed, new FAQ for top query, new heroes",
+    "queries": [
+      "how can i securely mount a small solar panel on a balcony railing or wall?",
+      "balcony solar mounting system",
+      "balcony solar mounting"
+    ],
+    "baseline": {
+      "position": 10.96,
+      "impressions": 114,
+      "clicks": 1,
+      "ctr": 0.008771929824561403,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
