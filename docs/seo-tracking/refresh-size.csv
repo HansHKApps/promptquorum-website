@@ -1575,3 +1575,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/power-local-llm/lexora-review,2326,3583,2283,1026,98.2,44.1,3,e8ff8a4cd,a9309237a
 2026-12-23,batch6,/power-local-llm/labelme-review,2598,3231,807,174,31.1,6.7,1,5d4b84e2e,b01874e14
 2026-12-23,batch6,/power-local-llm/aqbot-review,3300,3619,576,257,17.5,7.8,2,b03b151ea,ad8fb6f9f
+2026-12-23,batch6,/power-local-llm/novita-ai-review,3325,4246,2511,1590,75.5,47.8,1,28612c427,311028d5c
