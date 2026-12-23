@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -137077,6 +137077,550 @@
       "impressions": 3206,
       "clicks": 9,
       "ctr": 0.0028072364316905803,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "600866c6-ea6c-4d12-9d36-ca5a5bf56b52",
+    "slug": "prompt-engineering/prompt-version-control-workflows",
+    "date": "2026-12-23T17:24:17.702Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Unversioned prompts fail silently — no rollback without change history. Apply MAJOR.MINOR.PATCH versioning and git branch workflows to every prompt change.",
+        "new": "Prompt version control with git and semver: track every change, roll back in one step and see how Langfuse, LangSmith and MLflow handle versions."
+      }
+    ],
+    "reason": "Full refresh: registry and labels section, FAQs for rollback tools, tracing errors to a prompt version and rollback across environments; vendor claims attributed with read dates; absolutes hedged; EN meta description rewritten; 9 heroes regenerated",
+    "queries": [
+      "prompt version control",
+      "which tools support prompt rollback and history tracking?",
+      "prompt versioning"
+    ],
+    "baseline": {
+      "position": 36,
+      "impressions": 497,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d5af90f3-682d-4cdf-ac34-d1244709f497",
+    "slug": "prompt-bites/how-much-vram-for-local-llm",
+    "date": "2026-12-23T17:27:34.439Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "VRAM Tiers for Local LLMs 2026 | Prompt Bites | PromptQuorum",
+        "new": "How Much VRAM for a Local LLM? Tiers and Context 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "4 GB runs Llama 3.2 3B Q4. 6 GB handles Llama 3.1 8B Q4_K_M. 12 GB unlocks Qwen3 14B. Formula: params × 0.6 = GB at Q4. VRAM tier guide from PromptQuorum.",
+        "new": "VRAM holds the model file plus a context cache that grows with prompt length. Ollama library download sizes for 4 GB to 48 GB cards plus Q4_K_M arithmetic."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "VRAM-Stufen lokale LLMs 2026 | Prompt Bites | PromptQuorum",
+        "new": "Wie viel VRAM für lokale LLMs? Stufen und Kontext 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "4 GB für Llama 3.2 3B bei Q4. 6 GB für Llama 3.1 8B Q4_K_M. 12 GB für Qwen3 14B. Formel: Parameter × 0,6 = GB bei Q4. VRAM-Stufenführer von PromptQuorum.",
+        "new": "Der VRAM muss die Modelldatei plus einen Kontext-Cache fassen. Download-Größen aus der Ollama-Bibliothek für Karten von 4 bis 48 GB, mit Q4_K_M-Rechnung."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Paliers VRAM LLM local 2026 | Prompt Bites | PromptQuorum",
+        "new": "Quelle VRAM pour un LLM local ? Paliers et contexte 2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "4 Go pour Llama 3.2 3B en Q4. 6 Go pour Llama 3.1 8B Q4_K_M. 12 Go pour Qwen3 14B. Formule : params × 0,6 = Go en Q4. Paliers VRAM par PromptQuorum.",
+        "new": "La VRAM contient le fichier du modèle et un cache de contexte. Tailles de téléchargement Ollama pour des cartes de 4 à 48 Go, avec calcul Q4_K_M."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルLLM VRAMティア 2026 | Prompt Bites | PromptQuorum",
+        "new": "ローカルLLMのVRAM目安：容量別とコンテキスト 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "4 GBでLlama 3.2 3Bが動作。6 GBでLlama 3.1 8B Q4が動作。12 GBでQwen3 14B Q4が収まります。PromptQuorumによるVRAM選択ガイド。",
+        "new": "VRAMにはモデルファイルとコンテキストキャッシュが載ります。Ollamaライブラリのダウンロードサイズから、4GBから48GBまでのカードごとの目安とQ4_K_Mの計算を整理しました。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LLM显存速查 2026：4GB到24GB各档位运行哪款模型",
+        "new": "本地大模型需要多少显存？按档位与上下文 2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "本地大模型各参数规模所需显存参考（2026）：4 GB运行Llama 3.2 3B Q4；6 GB运行Llama 3.1 8B Q4_K_M；12 GB解锁Qwen3 14B；24 GB承载Qwen3 32B。通用公式：参数量（B）×0.6≈Q4量化所需显存（GB）。",
+        "new": "显存要装下模型文件和随提示词变长而增长的上下文缓存。依据 Ollama 模型库的下载大小，给出 4 GB 到 48 GB 显卡的分档和 Q4_K_M 推算。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Requisitos de VRAM para LLMs locais 2026 | PromptQuorum",
+        "new": "Quanta VRAM para um LLM local? Faixas e contexto 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "4 GB para Llama 3.2 3B Q4. 6 GB para Llama 3.1 8B Q4_K_M. 12 GB para Qwen3 14B. Fórmula: params × 0,6 = GB em Q4. Guia de VRAM do PromptQuorum.",
+        "new": "A VRAM comporta o arquivo do modelo e um cache de contexto. Tamanhos de download do Ollama para placas de 4 a 48 GB, conta em Q4_K_M e cache por contexto."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Requisitos de VRAM para LLMs locales 2026 | PromptQuorum",
+        "new": "¿Cuánta VRAM para un LLM local? Niveles y contexto 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "4 GB para Llama 3.2 3B Q4. 6 GB para Llama 3.1 8B Q4_K_M. 12 GB para Qwen3 14B. Fórmula: params × 0,6 = GB en Q4. Guía de VRAM de PromptQuorum.",
+        "new": "La VRAM aloja el archivo del modelo y una caché de contexto. Tamaños de descarga de Ollama para tarjetas de 4 a 48 GB, cálculo Q4_K_M y caché de contexto."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨VRAM⁩ للنماذج المحلية ⁨2026⁩: من ⁨4 GB⁩ إلى ⁨70B⁩",
+        "new": "كم ⁨VRAM⁩ للنماذج المحلية؟ الفئات والسياق ⁨2026⁩"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨4 GB⁩ تكفي لـ ⁨Llama 3.2 3B Q4⁩؛ ⁨6 GB⁩ تُشغّل ⁨Llama 3.1 8B Q4⁩_⁨K⁩_⁨M⁩؛ ⁨12 GB⁩ تفتح ⁨Qwen3 14B Q4⁩. القاعدة: معاملات × ⁨0.6⁩ = ⁨GB⁩ عند ⁨Q4⁩. من ⁨PromptQuorum⁩.",
+        "new": "تتسع ⁨VRAM⁩ لملف النموذج وذاكرة السياق التي تكبر مع طول الموجّه. أحجام تنزيل مكتبة ⁨Ollama⁩ لبطاقات من ⁨4 GB⁩ إلى ⁨48 GB⁩ مع حساب ⁨Q4_K_M⁩."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 LLM VRAM 요구사항 2026 | Prompt Bites | PromptQuorum",
+        "new": "로컬 LLM에 필요한 VRAM 구간과 컨텍스트 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "4 GB로 Llama 3.2 3B Q4 실행. 6 GB로 Llama 3.1 8B Q4_K_M 처리. 12 GB로 Qwen3 14B 실행. 공식: 파라미터 × 0.6 = Q4 기준 GB. PromptQuorum VRAM 티어 가이드.",
+        "new": "VRAM에는 모델 파일과 프롬프트가 길어질수록 커지는 컨텍스트 캐시가 들어갑니다. Ollama 라이브러리 다운로드 크기로 4 GB부터 48 GB까지 구간별 기준과 Q4_K_M 계산을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: new lead, sourced Ollama download sizes, KV-cache context section, agentic and RAM FAQs, seoTitle/meta rewritten, new heroes",
+    "queries": [
+      "how much vram for llm",
+      "vram for llm",
+      "how much vram do i need for local llm agentic workflows",
+      "how much ram for local llm",
+      "how much vram is enough for running local ai models"
+    ],
+    "baseline": {
+      "position": 7.03,
+      "impressions": 223,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6a767ba9-efb5-43c1-95e2-9226111917d8",
+    "slug": "power-local-llm/novita-ai-review",
+    "date": "2026-12-23T17:18:26.304Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Novita AI Review (2026): Model APIs and Serverless GPUs",
+        "new": "Novita AI Review (2026): Pricing, Model API and Latency"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Novita AI Review 2026: Model APIs and Serverless GPUs",
+        "new": "Novita AI Review 2026: Pricing, Model API and Latency"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Novita AI review 2026: per-token model API prices, GPU instance billing, serverless GPUs, LlamaIndex guide, and a Together AI and Fireworks comparison.",
+        "new": "Novita AI review 2026: per-token API rates, endpoint and sandbox billing, latency data and a Together AI and Fireworks comparison. Not tested hands-on."
+      },
+      {
+        "field": "de.title",
+        "old": "Novita AI Review (2026): Modell-APIs und Serverless-GPUs",
+        "new": "Novita AI Rezension (2026): Preise, Modell-API und Latenz"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Novita AI Review 2026: Modell-APIs und Serverless-GPUs",
+        "new": "Novita AI Rezension 2026: Preise, Modell-API und Latenz"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Novita AI Review 2026: Preise der Modell-API pro Token, GPU-Abrechnung, Serverless-GPUs, LlamaIndex-Anleitung und Vergleich mit Together AI und Fireworks.",
+        "new": "Novita AI Rezension 2026: Modell-API-Preise pro Token, Endpoint- und Sandbox-Abrechnung, Latenzdaten, Vergleich mit Together AI und Fireworks."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Novita AI (2026) : API de modèles et GPU Serverless",
+        "new": "Avis sur Novita AI (2026) : prix, API de modèles et latence"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test Novita AI 2026 : API de modèles et GPU Serverless",
+        "new": "Avis sur Novita AI 2026 : prix, API de modèles et latence"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test Novita AI 2026 : tarifs de l\\'API de modèles au token, GPU facturés à la seconde, GPU Serverless, LlamaIndex et comparatif Together AI et Fireworks.",
+        "new": "Avis sur Novita AI 2026 : tarifs de l\\'API de modèles au token, facturation des endpoints et sandbox, latence et comparatif Together AI et Fireworks."
+      },
+      {
+        "field": "es.title",
+        "old": "Análisis de Novita AI (2026): APIs de modelos y GPUs Serverless",
+        "new": "Reseña de Novita AI (2026): precios, API de modelos y latencia"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Análisis de Novita AI 2026: API de modelos y Serverless",
+        "new": "Reseña de Novita AI 2026: precios, API y latencia"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de Novita AI 2026: precios de la API por token, facturación de GPU, GPUs Serverless, guía de LlamaIndex y comparación con Together AI y Fireworks.",
+        "new": "Reseña de Novita AI 2026: precios de la API de modelos por token, facturación de endpoints y sandbox, latencia y comparación con Together AI y Fireworks."
+      },
+      {
+        "field": "ja.title",
+        "old": "Novita AIレビュー（2026）：モデルAPIとServerless GPU",
+        "new": "Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Novita AIレビュー2026：モデルAPIとGPU",
+        "new": "Novita AIレビュー2026：料金・API・レイテンシ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Novita AIレビュー2026：トークン単価のモデルAPI、GPUインスタンスの課金、Serverless GPU、LlamaIndex連携、Together AIとFireworksとの比較を解説。",
+        "new": "Novita AIレビュー2026：トークン単価のモデルAPI、エンドポイントとサンドボックスの課金、レイテンシのデータ、Together AIとFireworksとの比較。実機テストなし。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Novita AI 评测（2026）：模型 API 与 Serverless GPU",
+        "new": "Novita AI 点评（2026）：价格、模型 API 与延迟"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Novita AI评测2026：模型API与Serverless",
+        "new": "Novita AI 点评 2026：价格、API 与延迟"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Novita AI 评测 2026：按 token 计价的模型 API、GPU 实例计费、Serverless GPU、LlamaIndex 指南，并对比 Together AI 与 Fireworks。",
+        "new": "Novita AI 点评 2026：按 token 计价的模型 API、端点与沙盒计费、延迟数据，并与 Together AI 和 Fireworks 对比。未经实测。"
+      },
+      {
+        "field": "ko.title",
+        "old": "Novita AI 리뷰 (2026): 모델 API와 Serverless GPU",
+        "new": "Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Novita AI 리뷰 2026: 모델 API·Serverless",
+        "new": "Novita AI 리뷰 2026: 가격과 API, 지연 시간"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Novita AI 리뷰 2026: 토큰 단위 모델 API 가격, GPU 인스턴스 과금, Serverless GPU, LlamaIndex 가이드, Together AI·Fireworks 비교.",
+        "new": "Novita AI 리뷰 2026: 토큰 단위 모델 API 요금, 엔드포인트·샌드박스 과금, 지연 시간 데이터, Together AI·Fireworks와의 비교. 직접 테스트하지 않았습니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise da Novita AI (2026): APIs de Modelos e GPUs Serverless",
+        "new": "Resenha da Novita AI (2026): preços, API de modelos e latência"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise Novita AI 2026: APIs de Modelos e GPUs Serverless",
+        "new": "Resenha da Novita AI 2026: preços, API e latência"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise Novita AI 2026: preços da API por token, cobrança de GPU, GPUs serverless, guia do LlamaIndex e comparação com Together AI e Fireworks.",
+        "new": "Resenha da Novita AI 2026: preços da API de modelos por token, cobrança de endpoints e sandbox, dados de latência e comparação com Together AI e Fireworks."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Novita AI (2026): واجهات API للنماذج وServerless GPU",
+        "new": "مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Novita AI 2026: واجهات API للنماذج وGPU",
+        "new": "مراجعة Novita AI 2026: الأسعار وواجهة API والتأخير"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Novita AI 2026: أسعار API للنماذج بالـ token، وفوترة نُسخ GPU، وServerless GPU، ودليل LlamaIndex، ومقارنة مع Together AI وFireworks.",
+        "new": "مراجعة Novita AI لعام 2026: أسعار واجهة API للنماذج لكل token، وفوترة Endpoints وSandbox، وبيانات زمن الاستجابة، ومقارنة مع Together AI وFireworks."
+      }
+    ],
+    "reason": "Full refresh: current Novita Model API, Dedicated Endpoints and Agent Sandbox rates, latency section, risk terms, localized titles/meta, heroes",
+    "queries": [
+      "novita ai pricing",
+      "novita ai latency",
+      "novita ai",
+      "novita ai api"
+    ],
+    "baseline": {
+      "position": 9.48,
+      "impressions": 749,
+      "clicks": 1,
+      "ctr": 0.0013351134846461949,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2bbf7af1-6764-4f18-a932-6477f6a9fd93",
+    "slug": "power-local-llm/voice-ai-writers-cloud-vs-local",
+    "date": "2026-12-23T17:18:20.425Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best AI Writing Tools for Writers in 2026: Cloud vs. Local, Cost, Privacy & Productivity",
+        "new": "AI Writing Tools for Writers in 2026: Grammarly vs. Jasper vs. Local AI, Cost, Privacy and Dictation"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite and QuillBot vs local AI in 2026: G2-backed comparison of cost, privacy and productivity to decide what is worth paying for.",
+        "new": "Grammarly vs Jasper, plus Sudowrite, QuillBot and local Whisper: plan prices, dictation support and cloud vs local trade-offs from vendor pages and G2."
+      },
+      {
+        "field": "ar.title",
+        "old": "أفضل أدوات الكتابة بالذكاء الاصطناعي للكتّاب في 2026: السحابة مقابل التشغيل المحلي، التكلفة، الخصوصية، والإنتاجية",
+        "new": "أدوات الكتابة بالذكاء الاصطناعي للكتّاب 2026: Grammarly مقابل Jasper مقابل الذكاء الاصطناعي المحلي، التكلفة والخصوصية والإملاء الصوتي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أدوات الكتابة بالذكاء الاصطناعي 2026: السحابة والمحلي",
+        "new": "كتابة الذكاء الاصطناعي 2026: Grammarly وJasper والمحلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Grammarly وJasper وSudowrite وQuillBot مقابل الذكاء الاصطناعي المحلي في 2026: مقارنة مدعومة ببيانات G2 للتكلفة والخصوصية والإنتاجية.",
+        "new": "مقارنة Grammarly وJasper مع Sudowrite وQuillBot وWhisper المحلي: أسعار الخطط والإملاء الصوتي والسحابي مقابل المحلي، بحسب صفحات الشركات وتحليل G2."
+      },
+      {
+        "field": "de.title",
+        "old": "Die besten KI-Schreibtools für Autoren 2026: Cloud vs. lokal – Kosten, Datenschutz und Produktivität",
+        "new": "KI-Schreibtools für Autoren 2026: Grammarly vs. Jasper vs. lokale KI, Kosten, Datenschutz und Diktat"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite und QuillBot vs. lokale KI 2026: G2-gestützter Vergleich von Kosten, Datenschutz und Produktivität für Ihre Kaufentscheidung.",
+        "new": "Grammarly vs. Jasper, Sudowrite, QuillBot und lokales Whisper: Tarifpreise, Diktat-Unterstützung und Cloud-vs.-lokal-Abwägungen laut Anbieterseiten."
+      },
+      {
+        "field": "es.title",
+        "old": "Las mejores herramientas de escritura con IA para escritores en 2026: nube vs. local, costo, privacidad y productividad",
+        "new": "Herramientas de escritura con IA para escritores en 2026: Grammarly vs. Jasper vs. IA local, costo, privacidad y dictado"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite y QuillBot frente a la IA local en 2026: comparativa basada en G2 de costes, privacidad y productividad para decidir.",
+        "new": "Grammarly vs Jasper, además de Sudowrite, QuillBot y Whisper local: precios de planes, dictado y nube frente a local, según páginas de proveedores y G2."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleurs outils d\\'écriture IA pour rédacteurs en 2026 : cloud vs local, coût, confidentialité et productivité",
+        "new": "Outils d\\'écriture IA pour rédacteurs en 2026 : Grammarly vs Jasper vs IA locale, coût, confidentialité et dictée"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite et QuillBot face à l’IA locale en 2026 : comparatif appuyé sur G2 des coûts, de la confidentialité et de la productivité.",
+        "new": "Grammarly vs Jasper, Sudowrite, QuillBot et Whisper en local : tarifs, dictée vocale et compromis cloud ou local, d\\'après les pages des éditeurs et G2."
+      },
+      {
+        "field": "ja.title",
+        "old": "2026年ライター向けAI執筆ツール比較：クラウドvs.ローカル、コスト・プライバシー・生産性",
+        "new": "ライター向けAI執筆ツール2026:Grammarly対Jasper対ローカルAI、料金・プライバシー・音声入力"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "AI執筆ツール2026：Grammarly vsローカル",
+        "new": "AI執筆2026:Grammarly対Jasper対ローカル"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年のAI執筆ツール：Grammarly・Jasper・Sudowrite・QuillBotとローカルAIをG2データでコスト・プライバシー・生産性から比較します。",
+        "new": "GrammarlyとJasper、Sudowrite、QuillBot、ローカルWhisperの料金プラン、音声入力、クラウドとローカルの違いを、各社ページとG2の分析から整理します。"
+      },
+      {
+        "field": "ko.title",
+        "old": "2026년 작가를 위한 최고의 AI 글쓰기 도구: 클라우드 vs. 로컬, 비용, 개인정보 보호, 생산성",
+        "new": "작가를 위한 AI 글쓰기 도구 2026: Grammarly vs. Jasper vs. 로컬 AI, 비용, 개인정보, 음성 입력"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "AI 글쓰기 도구 2026: Grammarly vs 로컬",
+        "new": "AI 글쓰기 2026: Grammarly vs Jasper vs 로컬"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 AI 글쓰기 도구: Grammarly, Jasper, Sudowrite, QuillBot과 로컬 AI를 G2 데이터로 비용·개인정보·생산성 면에서 비교합니다.",
+        "new": "Grammarly와 Jasper, Sudowrite, QuillBot, 로컬 Whisper의 요금제, 음성 입력, 클라우드와 로컬의 차이를 각 공급업체 페이지와 G2 분석으로 정리했습니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhores Ferramentas de IA para Escrita em 2026: Nuvem vs. Local, Custo, Privacidade e Produtividade",
+        "new": "Ferramentas de escrita com IA para escritores em 2026: Grammarly vs. Jasper vs. IA local, custo, privacidade e ditado"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite e QuillBot vs IA local em 2026: comparação baseada no G2 de custo, privacidade e produtividade para decidir o que pagar.",
+        "new": "Grammarly vs Jasper, além de Sudowrite, QuillBot e Whisper local: preços de planos, ditado e nuvem versus local, segundo páginas de fornecedores e G2."
+      },
+      {
+        "field": "zh.title",
+        "old": "2026年最佳AI写作工具:云端与本地对比、成本、隐私与效率",
+        "new": "写作者的AI写作工具2026：Grammarly对比Jasper对比本地AI，成本、隐私与语音输入"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "AI写作工具2026：Grammarly、Jasper与本地方案",
+        "new": "AI写作2026：Grammarly、Jasper与本地AI对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年最佳AI写作工具:Grammarly、Jasper、Sudowrite、QuillBot对比本地AI。基于G2数据的成本、隐私与效率对比,帮你判断哪款值得付费。",
+        "new": "对比Grammarly与Jasper，并涵盖Sudowrite、QuillBot和本地Whisper：依据厂商页面与G2分析，梳理套餐价格、语音输入，以及云端与本地的取舍。"
+      }
+    ],
+    "reason": "Full refresh from G2 analysis and vendor pages read 23 December 2026; new Grammarly vs Jasper, dictation and FAQ sections; attributed prices; 9 localized heroes",
+    "queries": [
+      "grammarly vs jasper for ai writing",
+      "grammarly business vs jasper for teams",
+      "which is better: jasper vs. grammarly",
+      "based on reviews jasper vs. grammarly",
+      "grammarly vs jasper ai",
+      "jasper ai vs grammarly"
+    ],
+    "baseline": {
+      "position": 7.89,
+      "impressions": 331,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "62375638-d6c4-4736-bd30-74d284c1d485",
+    "slug": "power-local-llm/local-llm-knowledge-retrieval-compared",
+    "date": "2026-12-23T17:53:35.121Z",
+    "fields": [
+      {
+        "field": "es.title",
+        "old": "Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda",
+        "new": "Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地RAG、文档对话与向量数据库对比2026",
+        "new": "本地RAG、文档对话与向量数据库工具对比2026"
+      },
+      {
+        "field": "pt.title",
+        "old": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca",
+        "new": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 RAG·문서 채팅·벡터 DB 비교 2026",
+        "new": "로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead and metas rewritten to budget in 9 locales, quiet GitHub projects list, retrieval basics, license section, attributed claims, new FAQs",
+    "queries": [
+      "custom rag vs packaged tools",
+      "graphrag alternatives for complex regulatory documents",
+      "best local llm for document analysis",
+      "best vector database for llamaindex rag applications",
+      "open source rag chat ui with search integration",
+      "best sota self-hosted knowledge graph graphrag service",
+      "ragチャットボット 導入 比較",
+      "ローカル rag"
+    ],
+    "baseline": {
+      "position": 25.03,
+      "impressions": 616,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "633ca7de-1b14-4ac1-babc-96f8f64a1dbb",
+    "slug": "power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
+    "date": "2026-12-23T18:19:21.359Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama for enterprise LLM inference: multi-GPU, Kubernetes, licensing cost, and why TGI is now in maintenance mode.",
+        "new": "vLLM, TGI, NVIDIA NIM and Ollama compared for enterprise LLM inference: multi-GPU, Kubernetes, licensing, vLLM alternatives and TGI maintenance mode."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama für Enterprise-Inferenz: Multi-GPU-Betrieb, Kubernetes, Lizenzkosten und warum TGI jetzt im Wartungsmodus ist.",
+        "new": "vLLM, TGI, NVIDIA NIM und Ollama im Vergleich für Enterprise-LLM-Inferenz: Multi-GPU, Kubernetes, Lizenzierung, vLLM-Alternativen und TGI im Wartungsmodus."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence en entreprise : multi-GPU, Kubernetes, coût des licences et pourquoi TGI est en mode maintenance.",
+        "new": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence LLM en entreprise : multi-GPU, Kubernetes, licences, alternatives à vLLM et TGI en maintenance."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia empresarial: multi-GPU, Kubernetes, coste de licencias y por qué TGI está en modo de mantenimiento.",
+        "new": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia LLM empresarial: multi-GPU, Kubernetes, licencias, alternativas a vLLM y TGI en mantenimiento."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM e Ollama para inferência corporativa: multi-GPU, Kubernetes, custo de licenças e por que o TGI está em modo de manutenção.",
+        "new": "vLLM, TGI, NVIDIA NIM e Ollama para inferência LLM empresarial: multi-GPU, Kubernetes, licenciamento, alternativas ao vLLM e TGI em manutenção."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM、Ollamaをエンタープライズ推論で比較。マルチGPU、Kubernetes、ライセンス費用、TGIがメンテナンスモードである理由。",
+        "new": "vLLM、TGI、NVIDIA NIM、Ollamaを企業向けLLM推論で比較。マルチGPU、Kubernetes、ライセンス、vLLMの代替、メンテナンスモードのTGI。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业推理对比：多 GPU、Kubernetes、许可成本，以及 TGI 为何进入维护模式。",
+        "new": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业级 LLM 推理对比：多 GPU、Kubernetes、许可、vLLM 替代方案与维护模式的 TGI。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة vLLM وTGI وNVIDIA NIM وOllama للاستدلال المؤسسي: عدة GPU وKubernetes وتكلفة التراخيص ولماذا دخل TGI وضع الصيانة.",
+        "new": "مقارنة vLLM وTGI وNVIDIA NIM وOllama لاستدلال LLM في المؤسسات: عدة GPU وKubernetes والترخيص وبدائل vLLM وTGI في وضع الصيانة."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "엔터프라이즈 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스 비용, TGI가 유지보수 모드인 이유.",
+        "new": "엔터프라이즈 LLM 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스, vLLM 대안, 유지보수 모드의 TGI."
+      }
+    ],
+    "reason": "Refresh: attributed vendor claims, vLLM alternatives (SGLang, Red Hat AI Inference) and TGI maintenance mode in meta description, all 9 locales",
+    "queries": [
+      "vllm vs tgi",
+      "nvidia nim vs vllm",
+      "tgi vs vllm",
+      "enterprise llm inference",
+      "vllm alternatives"
+    ],
+    "baseline": {
+      "position": 12.05,
+      "impressions": 1478,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
