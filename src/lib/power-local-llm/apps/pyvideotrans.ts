@@ -6,7 +6,7 @@
 // Notes:
 // - License: GPL-3.0 (GitHub API spdx_id, README badge, the license agreement page and the home-page FAQ).
 // - Version: latest GitHub release v4.21, published 2026-12-14 (v4.19 was 2026-11-17). The release has NO attached assets: the release notes carry the download links for the
-//   Windows pre-packaged build (v4.19 full package, 2.7 GB .7z, Baidu Netdisk and Hugging Face; patch package 400 MB) and the macOS/Linux source steps.
+//   Windows pre-packaged build (v4.19 full package, 2.7 GB .7z, Baidu Netdisk (Chinese download page) and Hugging Face (English and Chinese pages); patch package 400 MB) and the macOS/Linux source steps.
 // - Last upstream update: GitHub pushed_at 2026-12-23, latest release v4.21 2026-12-14 -> NOT stale (3-month rule).
 // - Install effort: Windows = extract the .7z and double-click sp.exe (no terminal, but a portable archive from Baidu Netdisk / Hugging Face, unsigned, 2.7 GB;
 //   the docs warn security software may flag it). macOS and Linux = terminal setup (brew/apt, uv, git clone, uv sync, uv run sp.py).
