@@ -216,7 +216,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "dev-ai-tools",
   "topics": "PDF parsers, document chat, PII redaction",
-  "page": "/power-local-llm/best-rag-tools-for-business-documents-2026",
+  "page": "/power-local-llm/best-rag-tools-for-business-documents",
   "picture": "document-pdf-chat"
  },
  {
@@ -234,7 +234,7 @@ export const OFFER_TABLE: readonly OfferTableRow[] = [
   },
   "offer": "dev-ai-tools",
   "topics": "vector databases, RAG tooling, PDF parsers",
-  "page": "/power-local-llm/best-rag-tools-for-business-documents-2026",
+  "page": "/power-local-llm/best-rag-tools-for-business-documents",
   "picture": "rag-vector-databases"
  },
  {

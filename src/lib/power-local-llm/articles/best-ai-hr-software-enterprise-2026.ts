@@ -339,7 +339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Employee-sentiment analysis:** internal engagement-survey free text is some of the most candid content a company collects — a local LLM can cluster themes and summarize sentiment across hundreds of responses while the raw comments stay on infrastructure the company controls, as long as the pipeline is not wired to any external API.',
           '**Onboarding automation:** a RAG-based onboarding assistant answering new-hire questions over internal handbooks, benefits documents, and IT setup guides uses the same retrieval-and-access-control pattern covered in depth in the [internal HR/IT chatbot guide](/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — this is largely the same architecture applied to a different document set.',
           '**Performance-review drafting assistance:** a local LLM can help a manager turn rough notes into a structured draft review without that confidential, pre-decision content passing through a third-party API — the manager remains the author and the final decision-maker; the model is a drafting aid, not a scorer.',
-          'For the full RAG-platform and vector-database comparison behind any of these builds, see [best RAG tools for business documents](/power-local-llm/best-rag-tools-for-business-documents-2026) and [GDPR-compliant local RAG for sensitive documents](/power-local-llm/local-rag-for-private-business-data) for the control set that applies once regulated personal data is involved.',
+          'For the full RAG-platform and vector-database comparison behind any of these builds, see [best RAG tools for business documents](/power-local-llm/best-rag-tools-for-business-documents) and [GDPR-compliant local RAG for sensitive documents](/power-local-llm/local-rag-for-private-business-data) for the control set that applies once regulated personal data is involved.',
         ],
       },
       deploymentSteps: {
@@ -435,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Self-Hosted Internal HR and IT Helpdesk Bots](/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — the dedicated guide for HR policy Q&A chatbots and the access-control patterns behind them.',
           '[GDPR-Compliant Local RAG for Sensitive Documents](/power-local-llm/local-rag-for-private-business-data) — the compliance control set for any RAG deployment touching regulated personal data, including HR content.',
-          '[Best RAG Tools for Business Documents](/power-local-llm/best-rag-tools-for-business-documents-2026) — RAG platform comparison for the retrieval layer behind a self-hosted screening or sentiment pipeline.',
+          '[Best RAG Tools for Business Documents](/power-local-llm/best-rag-tools-for-business-documents) — RAG platform comparison for the retrieval layer behind a self-hosted screening or sentiment pipeline.',
           '[Best Local LLMs for Enterprise Customer Support & Call Centers](/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — the external, customer-facing counterpart covering similar build-vs-buy tradeoffs.',
           '[Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag-2026) — embedding-model selection for the retrieval layer behind resume-screening and onboarding-Q&A pipelines.',
           '[Best AI-Powered Marketing Software for Enterprises 2026](/power-local-llm/best-ai-marketing-software-enterprise) — the sibling enterprise-software comparison covering the same commercial-vs-self-hosted decision for marketing workflows.',
@@ -641,7 +641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mitarbeiterstimmungsanalyse:** Freitext aus internen Engagement-Befragungen gehört zu den ehrlichsten Inhalten, die ein Unternehmen sammelt — ein lokaler LLM kann Themen clustern und Stimmungen über hunderte Antworten zusammenfassen, während die Rohkommentare auf von Ihnen kontrollierter Infrastruktur bleiben, solange die Pipeline nicht an eine externe API angebunden ist.',
           '**Onboarding-Automatisierung:** ein RAG-basierter Onboarding-Assistent, der Fragen neuer Mitarbeitender zu internen Handbüchern, Sozialleistungsdokumenten und IT-Setup-Anleitungen beantwortet, nutzt dasselbe Retrieval- und Zugriffskontrollmuster, das im [internen HR/IT-Chatbot-Leitfaden](/de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) ausführlich behandelt wird — es ist im Wesentlichen dieselbe Architektur, angewandt auf einen anderen Dokumentbestand.',
           '**Beurteilungsentwurf-Unterstützung:** ein lokaler LLM kann einer Führungskraft helfen, grobe Notizen in einen strukturierten Entwurf zu verwandeln, ohne dass dieser vertrauliche, vorentscheidungsrelevante Inhalt eine Drittanbieter-API durchläuft — die Führungskraft bleibt Autor und finale Entscheidungsträgerin; das Modell ist eine Schreibhilfe, kein Bewertungssystem.',
-          'Für den vollständigen Vergleich der RAG-Plattformen und Vektordatenbanken hinter diesen Aufbauten siehe [beste RAG-Tools für Geschäftsdokumente](/de/power-local-llm/best-rag-tools-for-business-documents-2026) und [DSGVO-konformes lokales RAG für sensible Dokumente](/de/power-local-llm/local-rag-for-private-business-data) für das Kontrollset, das bei regulierten personenbezogenen Daten greift.',
+          'Für den vollständigen Vergleich der RAG-Plattformen und Vektordatenbanken hinter diesen Aufbauten siehe [beste RAG-Tools für Geschäftsdokumente](/de/power-local-llm/best-rag-tools-for-business-documents) und [DSGVO-konformes lokales RAG für sensible Dokumente](/de/power-local-llm/local-rag-for-private-business-data) für das Kontrollset, das bei regulierten personenbezogenen Daten greift.',
         ],
       },
       deploymentSteps: {
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Selbst gehostete interne HR- und IT-Helpdesk-Bots](/de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — der eigene Leitfaden für HR-Richtlinien-Chatbots und die zugrunde liegenden Zugriffskontrollmuster.',
           '[DSGVO-konformes lokales RAG für sensible Dokumente](/de/power-local-llm/local-rag-for-private-business-data) — das Kontrollset für jede RAG-Bereitstellung, die regulierte personenbezogene Daten berührt, HR-Inhalte eingeschlossen.',
-          '[Beste RAG-Tools für Geschäftsdokumente](/de/power-local-llm/best-rag-tools-for-business-documents-2026) — RAG-Plattformvergleich für die Retrieval-Schicht hinter einer selbst gehosteten Screening- oder Stimmungspipeline.',
+          '[Beste RAG-Tools für Geschäftsdokumente](/de/power-local-llm/best-rag-tools-for-business-documents) — RAG-Plattformvergleich für die Retrieval-Schicht hinter einer selbst gehosteten Screening- oder Stimmungspipeline.',
           '[Beste lokale LLMs für Enterprise-Kundensupport & Callcenter](/de/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — das externe, kundenseitige Gegenstück mit ähnlichen Build-vs-Buy-Abwägungen.',
           '[Beste Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026) — Embedding-Modell-Auswahl für die Retrieval-Schicht hinter Lebenslauf-Screening- und Onboarding-Q&A-Pipelines.',
           '[Beste KI-Marketing-Software für Unternehmen 2026](/de/power-local-llm/best-ai-marketing-software-enterprise) — der verwandte Enterprise-Software-Vergleich zur gleichen Kommerziell-vs-Self-Hosted-Entscheidung für Marketing-Workflows.',
@@ -943,7 +943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Analyse du climat social :** le texte libre des enquêtes d\'engagement interne figure parmi les contenus les plus sincères qu\'une entreprise collecte — un LLM local peut regrouper des thèmes et résumer le climat social sur des centaines de réponses tandis que les commentaires bruts restent sur une infrastructure que l\'entreprise contrôle, tant que le pipeline n\'est relié à aucune API externe.',
           '**Automatisation de l\'intégration :** un assistant d\'intégration fondé sur le RAG répondant aux questions des nouveaux arrivants sur les livrets d\'accueil internes, les documents d\'avantages sociaux et les guides de configuration IT utilise le même schéma de recherche et de contrôle d\'accès détaillé dans le [guide chatbot interne RH/IT](/fr/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — il s\'agit en grande partie de la même architecture appliquée à un autre ensemble de documents.',
           '**Aide à la rédaction d\'évaluations de performance :** un LLM local peut aider un manager à transformer des notes brutes en un brouillon structuré sans que ce contenu confidentiel et pré-décisionnel ne transite par une API tierce — le manager reste l\'auteur et le décideur final ; le modèle est une aide à la rédaction, pas un système de notation.',
-          'Pour le comparatif complet des plateformes RAG et bases vectorielles derrière ces déploiements, voir [meilleurs outils RAG pour documents d\'entreprise](/fr/power-local-llm/best-rag-tools-for-business-documents-2026) et [RAG local conforme RGPD pour documents sensibles](/fr/power-local-llm/local-rag-for-private-business-data) pour l\'ensemble de contrôles applicable dès que des données personnelles régulées sont concernées.',
+          'Pour le comparatif complet des plateformes RAG et bases vectorielles derrière ces déploiements, voir [meilleurs outils RAG pour documents d\'entreprise](/fr/power-local-llm/best-rag-tools-for-business-documents) et [RAG local conforme RGPD pour documents sensibles](/fr/power-local-llm/local-rag-for-private-business-data) pour l\'ensemble de contrôles applicable dès que des données personnelles régulées sont concernées.',
         ],
       },
       deploymentSteps: {
@@ -1039,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Bots internes RH et helpdesk IT auto-hébergés](/fr/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — le guide dédié aux chatbots de Q&R sur les politiques RH et aux schémas de contrôle d\'accès sous-jacents.',
           '[RAG local conforme RGPD pour documents sensibles](/fr/power-local-llm/local-rag-for-private-business-data) — l\'ensemble de contrôles pour tout déploiement RAG touchant des données personnelles régulées, RH incluses.',
-          '[Meilleurs outils RAG pour documents d\'entreprise](/fr/power-local-llm/best-rag-tools-for-business-documents-2026) — comparatif des plateformes RAG pour la couche de recherche derrière un pipeline de tri ou de climat social auto-hébergé.',
+          '[Meilleurs outils RAG pour documents d\'entreprise](/fr/power-local-llm/best-rag-tools-for-business-documents) — comparatif des plateformes RAG pour la couche de recherche derrière un pipeline de tri ou de climat social auto-hébergé.',
           '[Meilleurs LLM locaux pour le support client entreprise et les centres d\'appels](/fr/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — le pendant externe orienté client, avec des arbitrages build-vs-buy similaires.',
           '[Meilleurs modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026) — sélection de modèle d\'embedding pour la couche de recherche derrière le tri de CV et les pipelines de Q&R d\'intégration.',
           '[Meilleurs logiciels marketing IA pour entreprises 2026](/fr/power-local-llm/best-ai-marketing-software-enterprise) — le comparatif logiciel entreprise associé couvrant la même décision commercial-vs-auto-hébergé pour les workflows marketing.',
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**従業員感情分析：** 社内エンゲージメントサーベイの自由記述は企業が収集する中でも最も率直なコンテンツの一つです——ローカルLLMは数百件の回答からテーマをクラスタリングし感情を要約でき、パイプラインが外部APIに接続されていない限り、生のコメントは自社が管理するインフラ上にとどまります。',
           '**オンボーディング自動化：** 社内ハンドブックや福利厚生文書、IT設定ガイドに対して新入社員の質問に答えるRAGベースのオンボーディングアシスタントは、[社内HR/ITチャットボットガイド](/ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)で詳しく解説されているのと同じ検索・アクセス制御パターンを使います——実質的には同じアーキテクチャを別の文書セットに適用したものです。',
           '**人事考課下書き支援：** ローカルLLMは、マネージャーの粗いメモを構造化された下書きに変換する手助けができ、この機密性が高く決定前のコンテンツがサードパーティAPIを通ることはありません——マネージャーが著者であり最終判断者であり続け、モデルはあくまで下書き支援であり採点者ではありません。',
-          'これらの構築の背後にあるRAGプラットフォームとベクトルデータベースの全体比較については、[ビジネス文書向けベストRAGツール](/ja/power-local-llm/best-rag-tools-for-business-documents-2026)と、規制対象の個人データが関わる際の統制セットを扱う[機密文書向けGDPR準拠ローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。',
+          'これらの構築の背後にあるRAGプラットフォームとベクトルデータベースの全体比較については、[ビジネス文書向けベストRAGツール](/ja/power-local-llm/best-rag-tools-for-business-documents)と、規制対象の個人データが関わる際の統制セットを扱う[機密文書向けGDPR準拠ローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。',
         ],
       },
       deploymentSteps: {
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[セルフホスト型社内HR・ITヘルプデスクボット](/ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) —— HR方針Q&Aチャットボットとその背後にあるアクセス制御パターンの専門ガイド。',
           '[機密文書向けGDPR準拠ローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data) —— HRコンテンツを含む、規制対象の個人データに関わるRAG導入向けの統制セット。',
-          '[ビジネス文書向けベストRAGツール](/ja/power-local-llm/best-rag-tools-for-business-documents-2026) —— セルフホスト型スクリーニング・感情分析パイプラインの検索層に関するRAGプラットフォーム比較。',
+          '[ビジネス文書向けベストRAGツール](/ja/power-local-llm/best-rag-tools-for-business-documents) —— セルフホスト型スクリーニング・感情分析パイプラインの検索層に関するRAGプラットフォーム比較。',
           '[企業向けカスタマーサポート・コールセンター向けベストローカルLLM](/ja/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) —— 同様のビルド対バイの検討を扱う、社外向けカウンターパート記事。',
           '[ローカルRAG向けベスト埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026) —— 履歴書スクリーニングやオンボーディングQ&Aパイプラインの検索層向け埋め込みモデル選定。',
           '[企業向けAIマーケティングソフト2026年比較](/ja/power-local-llm/best-ai-marketing-software-enterprise) —— マーケティングワークフローについて同じ商用対セルフホストの判断を扱う姉妹記事の企業ソフトウェア比較。',
@@ -1549,7 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**员工情绪分析：** 内部敬业度调查的自由文本是企业收集到的最真实的内容之一——本地LLM可以对数百条回复进行主题聚类和情绪摘要，只要该流程未接入任何外部API，原始评论就会保留在企业自行控制的基础设施上。',
           '**入职自动化：** 基于RAG、回答新员工关于内部手册、福利文档和IT配置指南问题的入职助手，使用的是[内部HR/IT机器人指南](/zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)中详细介绍的相同检索与访问控制模式——这在很大程度上是同一架构应用于另一批文档。',
           '**绩效评语起草辅助：** 本地LLM可以帮助管理者把粗略笔记整理成结构化草稿，而这些机密、决策前的内容不会经过第三方API——管理者始终是作者和最终决策者；模型只是起草辅助，而非评分者。',
-          '关于这些系统背后完整的RAG平台和向量数据库对比，请参阅[面向企业文档的最佳RAG工具](/zh/power-local-llm/best-rag-tools-for-business-documents-2026)，以及涉及受监管个人数据时适用的控制集[面向敏感文档的GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。',
+          '关于这些系统背后完整的RAG平台和向量数据库对比，请参阅[面向企业文档的最佳RAG工具](/zh/power-local-llm/best-rag-tools-for-business-documents)，以及涉及受监管个人数据时适用的控制集[面向敏感文档的GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。',
         ],
       },
       deploymentSteps: {
@@ -1645,7 +1645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[自托管内部HR与IT帮助台机器人](/zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) —— 专门介绍HR政策问答机器人及其背后访问控制模式的指南。',
           '[面向敏感文档的GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data) —— 任何涉及受监管个人数据（包括HR内容）的RAG部署所适用的控制集。',
-          '[面向企业文档的最佳RAG工具](/zh/power-local-llm/best-rag-tools-for-business-documents-2026) —— 自托管筛选或情绪分析管道背后检索层的RAG平台对比。',
+          '[面向企业文档的最佳RAG工具](/zh/power-local-llm/best-rag-tools-for-business-documents) —— 自托管筛选或情绪分析管道背后检索层的RAG平台对比。',
           '[面向企业客户支持与呼叫中心的最佳本地LLM](/zh/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) —— 面向外部客户的对应指南，涉及类似的自建对比购买权衡。',
           '[面向本地RAG的最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026) —— 简历筛选和入职问答管道检索层的嵌入模型选择。',
           '[2026年企业级AI营销软件最佳选择](/zh/power-local-llm/best-ai-marketing-software-enterprise) —— 针对营销工作流的同一商用对自托管决策的姊妹企业软件对比。',
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Análisis de clima laboral:** el texto libre de encuestas internas de compromiso es de lo más sincero que recopila una empresa —un LLM local puede agrupar temas y resumir el clima laboral en cientos de respuestas mientras los comentarios en bruto permanecen en infraestructura que la empresa controla, siempre que la canalización no esté conectada a ninguna API externa.',
           '**Automatización de incorporación:** un asistente de incorporación basado en RAG que responde preguntas de nuevos empleados sobre manuales internos, documentos de beneficios y guías de configuración de TI usa el mismo patrón de recuperación y control de acceso cubierto en profundidad en la [guía de chatbot interno de RR. HH./TI](/es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) —es, en gran medida, la misma arquitectura aplicada a otro conjunto de documentos.',
           '**Asistencia para redactar evaluaciones de desempeño:** un LLM local puede ayudar a un gerente a convertir notas preliminares en un borrador estructurado sin que ese contenido confidencial y previo a la decisión pase por una API de terceros —el gerente sigue siendo el autor y el decisor final; el modelo es una ayuda de redacción, no un evaluador.',
-          'Para la comparativa completa de plataformas RAG y bases de datos vectoriales detrás de cualquiera de estas construcciones, consulta [mejores herramientas RAG para documentos empresariales](/es/power-local-llm/best-rag-tools-for-business-documents-2026) y [RAG local conforme al RGPD para documentos sensibles](/es/power-local-llm/local-rag-for-private-business-data) para el conjunto de controles aplicable cuando hay datos personales regulados de por medio.',
+          'Para la comparativa completa de plataformas RAG y bases de datos vectoriales detrás de cualquiera de estas construcciones, consulta [mejores herramientas RAG para documentos empresariales](/es/power-local-llm/best-rag-tools-for-business-documents) y [RAG local conforme al RGPD para documentos sensibles](/es/power-local-llm/local-rag-for-private-business-data) para el conjunto de controles aplicable cuando hay datos personales regulados de por medio.',
         ],
       },
       deploymentSteps: {
@@ -1949,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Bots internos autoalojados de RR. HH. y helpdesk de TI](/es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — la guía dedicada a chatbots de preguntas sobre políticas de RR. HH. y los patrones de control de acceso detrás de ellos.',
           '[RAG local conforme al RGPD para documentos sensibles](/es/power-local-llm/local-rag-for-private-business-data) — el conjunto de controles de cumplimiento para cualquier despliegue de RAG que toque datos personales regulados, incluido contenido de RR. HH.',
-          '[Mejores herramientas RAG para documentos empresariales](/es/power-local-llm/best-rag-tools-for-business-documents-2026) — comparativa de plataformas RAG para la capa de recuperación detrás de una canalización autoalojada de filtrado o clima laboral.',
+          '[Mejores herramientas RAG para documentos empresariales](/es/power-local-llm/best-rag-tools-for-business-documents) — comparativa de plataformas RAG para la capa de recuperación detrás de una canalización autoalojada de filtrado o clima laboral.',
           '[Mejores LLM locales para soporte al cliente empresarial y centros de llamadas](/es/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — la contraparte externa orientada al cliente, con disyuntivas similares de construir vs. comprar.',
           '[Mejores modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026) — selección de modelo de embeddings para la capa de recuperación detrás de las canalizaciones de filtrado de CV y preguntas de incorporación.',
           '[Mejor software de marketing con IA para empresas 2026](/es/power-local-llm/best-ai-marketing-software-enterprise) — la comparativa hermana de software empresarial que cubre la misma decisión comercial frente a autoalojado para flujos de marketing.',
@@ -2155,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Análise de sentimento dos funcionários:** o texto livre de pesquisas internas de engajamento está entre o conteúdo mais sincero que uma empresa coleta — um LLM local pode agrupar temas e resumir o sentimento em centenas de respostas enquanto os comentários brutos permanecem em infraestrutura controlada pela empresa, desde que o pipeline não esteja conectado a nenhuma API externa.',
           '**Automação de onboarding:** um assistente de onboarding baseado em RAG que responde perguntas de novos contratados sobre manuais internos, documentos de benefícios e guias de configuração de TI usa o mesmo padrão de recuperação e controle de acesso detalhado no [guia de chatbot interno de RH/TI](/pt/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — é, em grande parte, a mesma arquitetura aplicada a outro conjunto de documentos.',
           '**Assistência na redação de avaliações de desempenho:** um LLM local pode ajudar um gestor a transformar notas brutas em um rascunho estruturado sem que esse conteúdo confidencial e pré-decisão passe por uma API de terceiros — o gestor continua sendo o autor e o decisor final; o modelo é uma ajuda de redação, não um avaliador.',
-          'Para o comparativo completo de plataformas RAG e bancos de dados vetoriais por trás dessas construções, veja [melhores ferramentas RAG para documentos empresariais](/pt/power-local-llm/best-rag-tools-for-business-documents-2026) e [RAG local em conformidade com o RGPD para documentos sensíveis](/pt/power-local-llm/local-rag-for-private-business-data) para o conjunto de controles aplicável quando dados pessoais regulados estão envolvidos.',
+          'Para o comparativo completo de plataformas RAG e bancos de dados vetoriais por trás dessas construções, veja [melhores ferramentas RAG para documentos empresariais](/pt/power-local-llm/best-rag-tools-for-business-documents) e [RAG local em conformidade com o RGPD para documentos sensíveis](/pt/power-local-llm/local-rag-for-private-business-data) para o conjunto de controles aplicável quando dados pessoais regulados estão envolvidos.',
         ],
       },
       deploymentSteps: {
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Bots internos auto-hospedados de RH e helpdesk de TI](/pt/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — o guia dedicado a chatbots de perguntas sobre políticas de RH e aos padrões de controle de acesso por trás deles.',
           '[RAG local em conformidade com o RGPD para documentos sensíveis](/pt/power-local-llm/local-rag-for-private-business-data) — o conjunto de controles de compliance para qualquer implantação de RAG que toque dados pessoais regulados, incluindo conteúdo de RH.',
-          '[Melhores ferramentas RAG para documentos empresariais](/pt/power-local-llm/best-rag-tools-for-business-documents-2026) — comparativo de plataformas RAG para a camada de recuperação por trás de um pipeline auto-hospedado de triagem ou sentimento.',
+          '[Melhores ferramentas RAG para documentos empresariais](/pt/power-local-llm/best-rag-tools-for-business-documents) — comparativo de plataformas RAG para a camada de recuperação por trás de um pipeline auto-hospedado de triagem ou sentimento.',
           '[Melhores LLMs locais para suporte ao cliente empresarial e call centers](/pt/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — a contraparte externa voltada ao cliente, com trade-offs semelhantes de construir vs. comprar.',
           '[Melhores modelos de embedding para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026) — seleção de modelo de embedding para a camada de recuperação por trás dos pipelines de triagem de currículos e Q&A de onboarding.',
           '[Melhor software de marketing com IA para empresas 2026](/pt/power-local-llm/best-ai-marketing-software-enterprise) — a comparação irmã de software corporativo cobrindo a mesma decisão comercial versus autogerenciado para fluxos de marketing.',
@@ -2457,7 +2457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تحليل مشاعر الموظفين:** يُعد النص الحر لاستطلاعات المشاركة الداخلية من أكثر المحتويات صدقًا التي تجمعها الشركة — يمكن لنموذج لغوي محلي تجميع المواضيع وتلخيص المشاعر عبر مئات الردود وما دامت المسارة غير متصلة بأي واجهة برمجة تطبيقات خارجية، تبقى التعليقات الخام على بنية تحتية تتحكم بها الشركة.',
           '**أتمتة التأهيل:** مساعد تأهيل قائم على RAG يجيب على أسئلة الموظفين الجدد حول الأدلة الداخلية ومستندات المزايا وأدلة إعداد تقنية المعلومات يستخدم نفس نمط الاسترجاع والتحكم بالوصول الموضح بعمق في [دليل روبوت الموارد البشرية/تقنية المعلومات الداخلي](/ar/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — وهو إلى حد كبير نفس البنية المطبقة على مجموعة مستندات مختلفة.',
           '**مساعدة صياغة تقييمات الأداء:** يمكن لنموذج لغوي محلي مساعدة المدير على تحويل ملاحظات أولية إلى مسودة منظمة دون أن يمر هذا المحتوى السري السابق للقرار عبر واجهة برمجة تطبيقات تابعة لجهة خارجية — يبقى المدير هو الكاتب وصاحب القرار النهائي؛ والنموذج مجرد مساعد صياغة، لا مقيّم.',
-          'للمقارنة الكاملة لمنصات RAG وقواعد البيانات المتجهية وراء أي من هذه الأنظمة، راجع [أفضل أدوات RAG لمستندات الأعمال](/ar/power-local-llm/best-rag-tools-for-business-documents-2026) و[نظام RAG محلي متوافق مع اللائحة العامة لحماية البيانات للمستندات الحساسة](/ar/power-local-llm/local-rag-for-private-business-data) لمجموعة الضوابط المعمول بها عند تدخل بيانات شخصية منظمة.',
+          'للمقارنة الكاملة لمنصات RAG وقواعد البيانات المتجهية وراء أي من هذه الأنظمة، راجع [أفضل أدوات RAG لمستندات الأعمال](/ar/power-local-llm/best-rag-tools-for-business-documents) و[نظام RAG محلي متوافق مع اللائحة العامة لحماية البيانات للمستندات الحساسة](/ar/power-local-llm/local-rag-for-private-business-data) لمجموعة الضوابط المعمول بها عند تدخل بيانات شخصية منظمة.',
         ],
       },
       deploymentSteps: {
@@ -2553,7 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[روبوتات الموارد البشرية ومكتب مساعدة تقنية المعلومات الداخلية المستضافة ذاتيًا](/ar/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — الدليل المخصص لروبوتات الأسئلة والأجوبة حول سياسات الموارد البشرية وأنماط التحكم بالوصول وراءها.',
           '[نظام RAG محلي متوافق مع اللائحة العامة لحماية البيانات للمستندات الحساسة](/ar/power-local-llm/local-rag-for-private-business-data) — مجموعة ضوابط الامتثال لأي نشر لنظام RAG يلامس بيانات شخصية منظمة، بما في ذلك محتوى الموارد البشرية.',
-          '[أفضل أدوات RAG لمستندات الأعمال](/ar/power-local-llm/best-rag-tools-for-business-documents-2026) — مقارنة منصات RAG لطبقة الاسترجاع وراء خط أنابيب فرز أو مشاعر مستضاف ذاتيًا.',
+          '[أفضل أدوات RAG لمستندات الأعمال](/ar/power-local-llm/best-rag-tools-for-business-documents) — مقارنة منصات RAG لطبقة الاسترجاع وراء خط أنابيب فرز أو مشاعر مستضاف ذاتيًا.',
           '[أفضل نماذج لغوية محلية لدعم عملاء المؤسسات ومراكز الاتصال](/ar/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — النظير الخارجي الموجه للعملاء، بمفاضلات بناء مقابل شراء مشابهة.',
           '[أفضل نماذج التضمين لنظام RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026) — اختيار نموذج التضمين لطبقة الاسترجاع وراء خطوط أنابيب فرز السير الذاتية وأسئلة التأهيل.',
           '[أفضل برامج التسويق بالذكاء الاصطناعي للمؤسسات 2026](/ar/power-local-llm/best-ai-marketing-software-enterprise) — مقارنة برمجيات المؤسسات الشقيقة التي تغطي نفس قرار التجاري مقابل المستضاف ذاتيًا لسير عمل التسويق.',
@@ -2761,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**직원 감정 분석:** 사내 몰입도 설문의 자유 서술형 응답은 기업이 수집하는 콘텐츠 중 가장 솔직한 축에 속합니다 — 로컬 LLM은 수백 건의 응답에서 주제를 클러스터링하고 감정을 요약할 수 있으며, 파이프라인이 외부 API에 연결되어 있지 않은 한 원본 코멘트는 기업이 직접 통제하는 인프라에 머무릅니다.',
           '**온보딩 자동화:** 사내 매뉴얼, 복리후생 문서, IT 설정 가이드에 대해 신입사원 질문에 답하는 RAG 기반 온보딩 어시스턴트는 [사내 HR/IT 챗봇 가이드](/ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots)에서 자세히 다루는 것과 동일한 검색 및 접근 제어 패턴을 사용합니다 — 사실상 동일한 아키텍처를 다른 문서 집합에 적용한 것입니다.',
           '**인사고과 초안 작성 지원:** 로컬 LLM은 관리자가 거친 메모를 구조화된 초안으로 정리하는 것을 도울 수 있으며, 이 기밀성이 높고 결정 이전 단계의 콘텐츠가 제3자 API를 거치지 않습니다 — 관리자가 계속 작성자이자 최종 결정권자로 남으며, 모델은 채점자가 아니라 초안 작성 보조 도구입니다.',
-          '이러한 구축 이면의 전체 RAG 플랫폼 및 벡터 데이터베이스 비교는 [비즈니스 문서를 위한 최고의 RAG 도구](/ko/power-local-llm/best-rag-tools-for-business-documents-2026)와, 규제 대상 개인정보가 관련될 때 적용되는 통제 체계를 다루는 [민감 문서를 위한 GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.',
+          '이러한 구축 이면의 전체 RAG 플랫폼 및 벡터 데이터베이스 비교는 [비즈니스 문서를 위한 최고의 RAG 도구](/ko/power-local-llm/best-rag-tools-for-business-documents)와, 규제 대상 개인정보가 관련될 때 적용되는 통제 체계를 다루는 [민감 문서를 위한 GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.',
         ],
       },
       deploymentSteps: {
@@ -2857,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[자체 호스팅 사내 HR 및 IT 헬프데스크 봇](/ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots) — HR 정책 질의응답 챗봇과 그 이면의 접근 제어 패턴을 다루는 전용 가이드.',
           '[민감 문서를 위한 GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data) — HR 콘텐츠를 포함해 규제 대상 개인정보가 관련된 모든 RAG 구축에 적용되는 통제 체계.',
-          '[비즈니스 문서를 위한 최고의 RAG 도구](/ko/power-local-llm/best-rag-tools-for-business-documents-2026) — 자체 호스팅 심사 또는 감정 분석 파이프라인 이면의 검색 계층을 위한 RAG 플랫폼 비교.',
+          '[비즈니스 문서를 위한 최고의 RAG 도구](/ko/power-local-llm/best-rag-tools-for-business-documents) — 자체 호스팅 심사 또는 감정 분석 파이프라인 이면의 검색 계층을 위한 RAG 플랫폼 비교.',
           '[기업 고객 지원 및 콜센터를 위한 최고의 로컬 LLM](/ko/power-local-llm/best-local-llms-customer-support-call-centers-enterprise) — 유사한 자체 구축 대 구매 트레이드오프를 다루는 외부 고객 대상 자매 글.',
           '[로컬 RAG를 위한 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026) — 이력서 심사 및 온보딩 질의응답 파이프라인 이면의 검색 계층을 위한 임베딩 모델 선택.',
           '[2026년 기업용 AI 마케팅 소프트웨어 최적 비교](/ko/power-local-llm/best-ai-marketing-software-enterprise) — 마케팅 워크플로에 대해 동일한 상업용 대 셀프 호스팅 결정을 다루는 자매 기업 소프트웨어 비교.',

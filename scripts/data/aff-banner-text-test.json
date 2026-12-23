@@ -34,7 +34,7 @@
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/power-local-llm/best-rag-tools-for-business-documents-2026": {
+  "/power-local-llm/best-rag-tools-for-business-documents": {
    "arm": "P1",
    "cluster": "power-local-llm",
    "tier": "medium"

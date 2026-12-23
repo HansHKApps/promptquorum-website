@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -937,7 +937,7 @@
   },
   {
     "id": "dc0d2dcf-415d-4ece-8bbc-d948a57016b7",
-    "slug": "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
+    "slug": "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
     "date": "2026-08-29T11:53:15.604Z",
     "fields": [
       {
@@ -127865,6 +127865,480 @@
       "clicks": 26,
       "ctr": 0.014672686230248307,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1bc01420-196d-4fbf-9367-70fa499b959e",
+    "slug": "/power-local-llm/cozyclay-review",
+    "date": "2026-12-23T03:20:51.628Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "CozyClay is a free, open-source 3D previs studio for the browser that exports shots to AI video models, with an MCP server. Install, privacy, limits.",
+        "new": "Free, open-source 3D previs studio on GitHub, also written Cozy Clay, with an MCP server. Covers 3.3, install, privacy, limits and Studio vs Desktop."
+      },
+      {
+        "field": "faq",
+        "old": "12 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23 to release 3.3.10: Studio vs Desktop, new export, hosted-studio session replays, camera controls/GitHub/3.0-3.3 FAQs, read dates; EN meta targets cozy clay / github queries",
+    "queries": [
+      "cozyclay",
+      "cozy clay github",
+      "cozyclay github",
+      "cozy clay 3.0",
+      "cozy clay ai"
+    ],
+    "baseline": {
+      "position": 7.71,
+      "impressions": 577,
+      "clicks": 4,
+      "ctr": 0.006932409012131715,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6615e026-95f3-4de1-9c26-60b08858b1a6",
+    "slug": "/power-local-llm/elevenlabs-vs-local-tts-piper-xtts",
+    "date": "2026-12-23T03:14:19.779Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "There is no local ElevenLabs, but Piper (free, CPU-friendly, GPL-3.0) and XTTS v2 (voice cloning, non-commercial licence) come close. Which to pick?",
+        "new": "ElevenLabs lists on-premise and on-device as early access. Local alternatives: Piper (free, CPU, GPL-3.0) and XTTS v2 (cloning, non-commercial)."
+      },
+      {
+        "field": "leadAnswerBlock",
+        "old": "For most people ElevenLabs is the easiest choice: a managed cloud service with a free 10,000-credit tier and no local version.",
+        "new": "ElevenLabs is the easiest choice: managed cloud with a free 10,000-credit tier; it lists on-premise and on-device versions as early access."
+      }
+    ],
+    "reason": "Replace 'no local ElevenLabs' absolute with attributed dated on-prem early access statement in 9 locales; refresh prices, Piper/XTTS facts, licence chain, add German/Japanese/Korean voice and latency FAQs; new hero images",
+    "queries": [
+      "elevenlabs local model",
+      "local elevenlabs",
+      "elevenlabs local",
+      "local elevenlabs alternative",
+      "piper tts alternative",
+      "piper alternative",
+      "local eleven labs"
+    ],
+    "baseline": {
+      "position": 9.26,
+      "impressions": 835,
+      "clicks": 6,
+      "ctr": 0.00718562874251497,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "679f27aa-af46-40e5-ada4-2df1046cba4b",
+    "slug": "/local-llms/apple-silicon-whisper-metal-benchmark",
+    "date": "2026-12-23T03:31:41.862Z",
+    "fields": [
+      {
+        "field": "metaDescription.en",
+        "old": "Whisper on Mac: Metal GPU benchmarks M1–M5, setup, real-time transcription. Large-v3 runs 10× real-time on M5 Pro. Core ML guide.",
+        "new": "Whisper on Mac: indicative Metal GPU speeds for M1–M5, whether an M1 MacBook can run it, whisper.cpp setup, Core ML, MLX Whisper and real-time use."
+      },
+      {
+        "field": "seoTitle.ja",
+        "old": "Apple Silicon Whisper 2026：Metal ベンチマーク",
+        "new": "Apple Silicon Whisper 速度 2026"
+      },
+      {
+        "field": "seoTitle.ko",
+        "old": "Apple Silicon Whisper STT 2026: Metal 벤치마크 M1–M5",
+        "new": "Apple Silicon Whisper 속도 2026"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: whisper.cpp v1.9.6 build and commands, Apple Mac mini/Studio facts and local prices, cloud prices read 2026-12-23, speed figures labelled indicative, new backends section (MLX Whisper, WhisperKit, faster-whisper), new FAQ for the M1 MacBook query; meta rewritten around the M1 MacBook and backend queries; ja/zh/ko/ar seoTitle shortened to budget",
+    "queries": [
+      "whisper apple silicon",
+      "can m1 macbook pro run whisper",
+      "metal benchmarks",
+      "whisper performance",
+      "whisper mac gpu"
+    ],
+    "baseline": {
+      "position": 9.89,
+      "impressions": 3360,
+      "clicks": 15,
+      "ctr": 0.004464285714285714,
+      "period": "28d 2026-11-26..2026-12-23 (en; 90d query ladder for per-query data)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2aa335d3-ac7f-4457-94a1-1d0c91fc14b4",
+    "slug": "/power-local-llm/openwork-review",
+    "date": "2026-12-23T03:47:46.192Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "OpenWork is a free desktop AI agent app built on OpenCode that works with your own model keys or Ollama. License, pricing, privacy and limits explained.",
+        "new": "OpenWork is a free MIT desktop AI agent app built on OpenCode, using your own model keys or Ollama. License, pricing, privacy, safety and limits explained."
+      },
+      {
+        "field": "faq",
+        "old": "4 FAQs",
+        "new": "9 FAQs (safe/legit, OpenAI, OpenCode, GitHub, Cloud added)"
+      }
+    ],
+    "reason": "Refresh: v0.18.83 facts, Enterprise price, privacy recipients, safe/legit, OpenAI, OpenCode, GitHub and Cloud FAQs; GSC page 28d: top queries are brand variants of openwork",
+    "queries": [
+      "openwork",
+      "openwork ai",
+      "openwork github",
+      "is openwork safe",
+      "is openwork legit",
+      "openwork openai",
+      "openwork cloud",
+      "openwork vs opencode"
+    ],
+    "baseline": {
+      "position": 8.83,
+      "impressions": 3934,
+      "clicks": 9,
+      "ctr": 0.002287747839349263,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8a738bfa-8788-4f33-abf2-23ec1737c604",
+    "slug": "power-local-llm/pyvideotrans-review",
+    "date": "2026-12-23T03:52:29.079Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "pyVideoTrans translates and dubs videos with local or cloud engines for free. Platforms, install steps, GPU needs, license, privacy and unverified points.",
+        "new": "pyVideoTrans download and setup: free GPL-3.0 video translator and AI dubber for Windows, Mac and Linux. GitHub source, online or local engines, privacy."
+      },
+      {
+        "field": "seoTitle-de",
+        "old": "pyVideoTrans im Test: Videoübersetzer und Dubbing",
+        "new": "pyVideoTrans Rezension: Videoübersetzer und Dubbing"
+      },
+      {
+        "field": "seoTitle-fr",
+        "old": "Test de pyVideoTrans : traducteur vidéo et doublage",
+        "new": "Avis sur pyVideoTrans : traducteur vidéo et doublage"
+      },
+      {
+        "field": "body+faq+sources",
+        "old": "version 4.19, 5 FAQ, checked-stamps, we-heading, leads 52-61 words",
+        "new": "version 4.21, 9 FAQ (online, lip-sync, languages, download), read-forms 23 Dec 2026, VideoLingo+SmartSub alternatives, AMD/Intel/Apple rows, leads <=49 words, de+fr heroes regenerated"
+      }
+    ],
+    "reason": "batch4 refresh: v4.21, read-form sources, new FAQs (online, lip-sync, languages, download), meta rewritten for download/github/mac/online brand intent, DE/FR Rezension/Avis titles",
+    "queries": [
+      "pyvideotrans",
+      "pyvideotrans download",
+      "pyvideotrans online",
+      "pyvideotrans github",
+      "pyvideotrans mac"
+    ],
+    "baseline": {
+      "position": 10.11,
+      "impressions": 1059,
+      "clicks": 8,
+      "ctr": 0.007554296506137866,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8e5fbe00-7528-4859-992f-f2713f25581d",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.372Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Alpaca is a free, open-source (GPL-3.0) GNOME desktop chat client for Ollama, Linux only. Install via Flathub, features, privacy, and alternatives.",
+        "new": "Alpaca is a free, open-source Flatpak chat app for Ollama and cloud APIs on the GNOME desktop (GPL-3.0, GTK4). Features, privacy notes, alternatives."
+      }
+    ],
+    "reason": "Full refresh from primary sources read 2026-12-23; EN meta now names Flatpak/GNOME up front (queries alpaca flatpak, alpaca linux were grade B/C)",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9225906-5ce9-49ea-b9f7-74c137c829f1",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.495Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Alpaca Review: GNOME Chat Client for Ollama",
+        "new": "Alpaca Review: GNOME Desktop Chat Client for Ollama"
+      }
+    ],
+    "reason": "Title: 'Linux only' removed, wording matches the refreshed page",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9479348-2dc2-4a49-9166-ca1d63b327f1",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.616Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQ entries",
+        "new": "9 FAQ entries: GUI vs Ollama, free, Windows/macOS, Ubuntu/Fedora, separate Ollama, backends, privacy, licence, updates"
+      }
+    ],
+    "reason": "FAQ 5 to 9 (EN) closing gaps for alpaca gui, alpaca ubuntu, alpaca linux, alpaca flatpak, MIT-vs-GPL licence, privacy",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1d38aec9-a409-4adc-b8c5-ce9bae94e30f",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.394Z",
+    "fields": [
+      {
+        "field": "metaDescription (en)",
+        "old": "Best RAG tools for business documents 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex compared by category, use case and hardware.",
+        "new": "RAGFlow vs AnythingLLM and more: business RAG tools compared by category, licence, permissions and hardware, from each project's own documentation."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (en): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "ragflow vs anythingllm",
+      "anythingllm vs ragflow",
+      "what is the best rag for business?",
+      "dify vs anythingllm"
+    ],
+    "baseline": {
+      "position": 14.59,
+      "impressions": 1192,
+      "clicks": 4,
+      "ctr": 0.003355704697986577,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6e5ef8bd-6461-4279-a79f-bb6c70f6189a",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.508Z",
+    "fields": [
+      {
+        "field": "metaDescription (de)",
+        "old": "Beste RAG-Tools für Geschäftsdokumente 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex nach Kategorie, Einsatz, Hardware.",
+        "new": "RAG-Tools für Geschäftsdokumente im Vergleich: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex nach Kategorie, Lizenz, Rechten, Hardware."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (de): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "ragflow vs anythingllm",
+      "welche plattformen bieten rag-lösungen, die für marketingteams geeignet sind?"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 41,
+      "clicks": 1,
+      "ctr": 0.024390243902439025,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ac9999f1-680d-47bb-a6fc-37d5262a9869",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.623Z",
+    "fields": [
+      {
+        "field": "metaDescription (fr)",
+        "old": "Meilleurs outils RAG pour documents pro 2026 : AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex comparés par catégorie, usage et matériel.",
+        "new": "Outils RAG pour documents pro comparés : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex par catégorie, licence, droits d'accès et matériel."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (fr): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "quelles sont les meilleures options pour le retrieval-augmented generation en entreprise ?",
+      "quels sont les meilleurs outils pour déployer une architecture rag ?"
+    ],
+    "baseline": {
+      "position": 6.02,
+      "impressions": 100,
+      "clicks": 1,
+      "ctr": 0.01,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ee2ebc08-fdc6-4c07-9b61-122b7314e327",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.737Z",
+    "fields": [
+      {
+        "field": "metaDescription (ja)",
+        "old": "ビジネス文書向けRAGツール2026年版：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndexをカテゴリー・用途・必要ハードウェア別に比較。",
+        "new": "ビジネス文書向けRAGツール比較：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexをカテゴリー・ライセンス・権限管理・必要ハードウェア別に整理。"
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (ja): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "rag 比較",
+      "ragツール 比較",
+      "ragツール 無料"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 145,
+      "clicks": 6,
+      "ctr": 0.041379310344827586,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1524c177-99fc-48b0-8935-cd1bfde05544",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.851Z",
+    "fields": [
+      {
+        "field": "metaDescription (zh)",
+        "old": "2026年商业文档最佳RAG工具对比：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex按类别、使用场景与所需硬件全面比较。",
+        "new": "商业文档RAG工具对比：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex按类别、许可证、权限管理与所需硬件比较。"
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (zh): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "rag 工具 对比"
+    ],
+    "baseline": {
+      "position": 6.54,
+      "impressions": 93,
+      "clicks": 1,
+      "ctr": 0.010752688172043012,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "358539c9-c16f-4b0a-8db6-bf14e54d4136",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.966Z",
+    "fields": [
+      {
+        "field": "metaDescription (es)",
+        "old": "Mejores herramientas RAG para documentos empresariales 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex por categoría, uso y hardware.",
+        "new": "Herramientas RAG para documentos empresariales: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex comparadas por categoría, licencia y hardware."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (es): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "herramientas rag para documentos empresariales"
+    ],
+    "baseline": {
+      "position": 5.68,
+      "impressions": 53,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "81aa45fd-356a-4d52-b55a-3c4b5910cd3d",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:53.081Z",
+    "fields": [
+      {
+        "field": "metaDescription (ko)",
+        "old": "2026년 기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex를 범주·사용 사례·하드웨어별로 비교합니다.",
+        "new": "기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex를 범주·라이선스·접근 권한·하드웨어별로 비교합니다."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (ko): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "기업용 rag 솔루션 추천해줘",
+      "rag를 위한 문서 전처리 도구 추천해줘"
+    ],
+    "baseline": {
+      "position": 5.62,
+      "impressions": 55,
+      "clicks": 3,
+      "ctr": 0.05454545454545454,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9e4a98eb-8d8d-46cf-b61a-18d0b64d07fc",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:53.196Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock + body (all locales)",
+        "old": "AnythingLLM pick without attribution; 9 tools; PrivateGPT as single-user app; unsourced feature claims",
+        "new": "PromptQuorum-attributed AnythingLLM pick; ten tools incl. Onyx; licence conditions; pilot and per-user access sections"
+      }
+    ],
+    "reason": "Page refresh 2026-12-23: body and lead answer rebuilt around ten tools (Onyx added), licence conditions, per-user access, pilot section, DSK guidance, read-form dates; all 9 locales",
+    "queries": [
+      "ragflow vs anythingllm",
+      "best rag tools for business documents",
+      "what platforms support rag over private company documents?"
+    ],
+    "baseline": {
+      "position": 14.59,
+      "impressions": 1192,
+      "clicks": 4,
+      "ctr": 0.003355704697986577,
+      "period": "2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
   },

@@ -184,7 +184,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Can a local LLM help with GDPR?](/prompt-bites/can-local-llm-help-gdpr)',
           '[Local LLM security and privacy checklist](/local-llms/local-llm-security-privacy-checklist)',
-          '[Best RAG tools for business documents](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[Best RAG tools for business documents](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -418,7 +418,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Hilft ein lokales LLM bei der DSGVO?](/prompt-bites/can-local-llm-help-gdpr)',
           '[Checkliste zu Sicherheit und Datenschutz lokaler LLMs](/local-llms/local-llm-security-privacy-checklist)',
-          '[RAG-Tools für Geschäftsdokumente](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[RAG-Tools für Geschäftsdokumente](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -650,7 +650,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Un LLM local aide-t-il à respecter le RGPD ?](/prompt-bites/can-local-llm-help-gdpr)',
           '[Liste de contrôle sécurité et confidentialité des LLM locaux](/local-llms/local-llm-security-privacy-checklist)',
-          '[Outils RAG pour les documents d\'entreprise](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[Outils RAG pour les documents d\'entreprise](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[ローカルLLMはGDPR対応に役立つ？](/prompt-bites/can-local-llm-help-gdpr)',
           '[ローカルLLMのセキュリティ・プライバシーチェックリスト](/local-llms/local-llm-security-privacy-checklist)',
-          '[業務文書向けRAGツール](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[業務文書向けRAGツール](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[本地LLM有助于GDPR合规吗？](/prompt-bites/can-local-llm-help-gdpr)',
           '[本地LLM安全与隐私检查清单](/local-llms/local-llm-security-privacy-checklist)',
-          '[面向企业文档的RAG工具](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[面向企业文档的RAG工具](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[¿Ayuda un LLM local con el RGPD?](/prompt-bites/can-local-llm-help-gdpr)',
           '[Lista de seguridad y privacidad para LLM locales](/local-llms/local-llm-security-privacy-checklist)',
-          '[Herramientas RAG para documentos de empresa](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[Herramientas RAG para documentos de empresa](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -1583,7 +1583,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Um LLM local ajuda na conformidade com o GDPR?](/prompt-bites/can-local-llm-help-gdpr)',
           '[Checklist de segurança e privacidade para LLMs locais](/local-llms/local-llm-security-privacy-checklist)',
-          '[Ferramentas RAG para documentos empresariais](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[Ferramentas RAG para documentos empresariais](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -1815,7 +1815,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[هل يساعد LLM المحلي في الامتثال لـ GDPR؟](/prompt-bites/can-local-llm-help-gdpr)',
           '[قائمة التحقق من أمان وخصوصية LLM المحلية](/local-llms/local-llm-security-privacy-checklist)',
-          '[أدوات RAG لمستندات الأعمال](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[أدوات RAG لمستندات الأعمال](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[로컬 LLM은 GDPR 준수에 도움이 됩니까?](/prompt-bites/can-local-llm-help-gdpr)',
           '[로컬 LLM 보안·개인정보 체크리스트](/local-llms/local-llm-security-privacy-checklist)',
-          '[업무 문서용 RAG 도구](/power-local-llm/best-rag-tools-for-business-documents-2026)',
+          '[업무 문서용 RAG 도구](/power-local-llm/best-rag-tools-for-business-documents)',
         ],
       },
       faq: {

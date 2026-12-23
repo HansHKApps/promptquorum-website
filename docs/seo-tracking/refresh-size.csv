@@ -1519,3 +1519,10 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/power-local-llm/kokoro-vs-elevenlabs,5975,6422,2083,1636,34.9,27.4,29,cd4719288,021be7ae8
 2026-12-23,batch4,/power-local-llm/local-llm-images-video-compared,1700,2796,1344,248,79.1,14.6,29,0cebb6545,d55c2024b
 2026-12-23,batch4,/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026,5498,6092,2155,1561,39.2,28.4,18,d4c53d813,105f7d5b3
+2026-12-23,batch4,/power-local-llm/pyvideotrans-review,2444,2949,599,94,24.5,3.8,18,d4c53d813,d1261e389
+2026-12-23,batch4,/power-local-llm/openwork-review,2585,3737,1415,263,54.7,10.2,18,3ecfc042b,6f37cf3e1
+2026-12-23,batch4,/local-llms/apple-silicon-whisper-metal-benchmark,2318,3794,2205,729,95.1,31.4,19,5958b5ab7,2f09c5ddb
+2026-12-23,batch4,/power-local-llm/elevenlabs-vs-local-tts-piper-xtts,6657,7651,1314,320,19.7,4.8,24,db12a46aa,f6237a076
+2026-12-23,batch4,/power-local-llm/cozyclay-review,3103,4307,1618,414,52.1,13.3,20,48032d5e5,2d10a0460
+2026-12-23,batch4,/power-local-llm/best-rag-tools-for-business-documents-2026,5470,7140,2374,704,43.4,12.9,16,414274e99,242c0c99b
+2026-12-23,batch4,/power-local-llm/alpaca-review,2143,2836,1803,1110,84.1,51.8,17,414274e99,e5808bc03

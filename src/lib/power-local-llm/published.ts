@@ -126,7 +126,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'deepseek-vs-qwen-coding-local-2026',
   'best-workstation-build-local-ai-2026',
   'best-local-llm-ide-plugins-2026',
-  'best-rag-tools-for-business-documents-2026',
+  'best-rag-tools-for-business-documents',
   'wechat-bot-local-llm-personal-assistant-2026',
   'local-ai-behind-firewall-offline-2026',
   'wechat-local-llm-integration-2026',

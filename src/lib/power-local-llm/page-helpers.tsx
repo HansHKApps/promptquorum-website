@@ -955,7 +955,7 @@ const HUB_THEMES: Array<{
       'best-embedding-models-local-rag-2026',
       'chat-with-1000-pdfs-locally',
       'local-rag-for-private-business-data',
-      'best-rag-tools-for-business-documents-2026',
+      'best-rag-tools-for-business-documents',
       'maxkb-review',
       'haystack-deepset-rag-framework-review',
       'llamaindex-rag-framework-review',
