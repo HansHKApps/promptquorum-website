@@ -112,6 +112,10 @@
     "src/lib/power-local-llm/articles/local-llm-software-directory-2026.ts": {
       "reason": "Only dollar amount is one app's one-time App Store price ($4.99), billed by the store in USD in the listing read; no hardware or retail price appears.",
       "date": "2026-12-23"
+    },
+    "src/lib/prompt-bites/articles/runpod-vs-vastai-pricing.ts": {
+      "reason": "All dollar amounts are vendor-billed USD list prices or minimums: Runpod GPU-hour and storage rates, Vast.ai deposit and advertised floor, and the aliteq Vast.ai snapshot; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
