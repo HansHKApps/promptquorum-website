@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127864,6 +127864,49 @@
       "impressions": 1772,
       "clicks": 26,
       "ctr": 0.014672686230248307,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8a738bfa-8788-4f33-abf2-23ec1737c604",
+    "slug": "power-local-llm/pyvideotrans-review",
+    "date": "2026-12-23T03:52:29.079Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "pyVideoTrans translates and dubs videos with local or cloud engines for free. Platforms, install steps, GPU needs, license, privacy and unverified points.",
+        "new": "pyVideoTrans download and setup: free GPL-3.0 video translator and AI dubber for Windows, Mac and Linux. GitHub source, online or local engines, privacy."
+      },
+      {
+        "field": "seoTitle-de",
+        "old": "pyVideoTrans im Test: Videoübersetzer und Dubbing",
+        "new": "pyVideoTrans Rezension: Videoübersetzer und Dubbing"
+      },
+      {
+        "field": "seoTitle-fr",
+        "old": "Test de pyVideoTrans : traducteur vidéo et doublage",
+        "new": "Avis sur pyVideoTrans : traducteur vidéo et doublage"
+      },
+      {
+        "field": "body+faq+sources",
+        "old": "version 4.19, 5 FAQ, checked-stamps, we-heading, leads 52-61 words",
+        "new": "version 4.21, 9 FAQ (online, lip-sync, languages, download), read-forms 23 Dec 2026, VideoLingo+SmartSub alternatives, AMD/Intel/Apple rows, leads <=49 words, de+fr heroes regenerated"
+      }
+    ],
+    "reason": "batch4 refresh: v4.21, read-form sources, new FAQs (online, lip-sync, languages, download), meta rewritten for download/github/mac/online brand intent, DE/FR Rezension/Avis titles",
+    "queries": [
+      "pyvideotrans",
+      "pyvideotrans download",
+      "pyvideotrans online",
+      "pyvideotrans github",
+      "pyvideotrans mac"
+    ],
+    "baseline": {
+      "position": 10.11,
+      "impressions": 1059,
+      "clicks": 8,
+      "ctr": 0.007554296506137866,
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
