@@ -76,6 +76,10 @@ export const KO_OVERRIDES: KoOverrides = {
   regionalTitle: '규정 준수 및 지역별 맥락',
   regionalItems: [
     {
+      region: '한국 / 개인정보 보호법',
+      text: '한국의 「개인정보 보호법」은 개인정보를 국외로 이전할 때 정보주체의 동의 등 법에서 정한 요건을 갖추도록 하며, 개인정보보호위원회(PIPC)가 이를 감독합니다. 모델을 로컬에서 실행하면 추론 단계에서 프롬프트 데이터가 해외 클라우드 사업자에게 전송되지 않습니다. 2026년 1월 22일 시행된 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(AI 기본법)은 고영향 AI와 생성형 AI를 제공하는 사업자에게 투명성·안전성 의무를 부과합니다. 자체 PC에서 오픈 모델을 실행하는 경우의 적용 범위는 사용 사례에 따라 다르므로, 업무에 적용하기 전에 법률 전문가와 확인하시기 바랍니다.',
+    },
+    {
       region: 'EU / GDPR',
       text: '로컬 LLM은 데이터를 온프레미스에서 처리합니다. 전체 디스크 암호화와 접근 로깅을 함께 사용하면 로컬 추론으로 개인 데이터를 자체 시스템 안에 둘 수 있습니다. 제3자가 데이터에 접근할 수 없다면 추론 단계에서는 GDPR 제28조에 따른 처리자 계약이 필요하지 않습니다. 다만 적법 근거, 보안, 처리 활동 기록 같은 다른 의무는 그대로 적용됩니다. Ollama는 기본적으로 `localhost`에 바인딩되어 외부에 노출되지 않습니다.',
     },
@@ -219,7 +223,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
   },
   fr: {
     pill: 'LLMs locaux',
-    titleHighlight: 'LLMs Locaux',
+    titleHighlight: 'LLM local',
     primaryCta: 'Lancer votre premier modèle',
     secondaryCta: 'Voir tous les sujets',
     summary: [
@@ -408,7 +412,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
   },
   es: {
     pill: 'LLMs locales',
-    titleHighlight: 'LLMs Locales',
+    titleHighlight: 'IA local',
     primaryCta: 'Ejecuta tu primer modelo',
     secondaryCta: 'Ver todos los temas',
     summary: [
@@ -471,7 +475,7 @@ export const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
   },
   pt: {
     pill: 'LLMs locais',
-    titleHighlight: 'LLMs Locais',
+    titleHighlight: 'IA local',
     primaryCta: 'Rode seu primeiro modelo',
     secondaryCta: 'Ver todos os temas',
     summary: [

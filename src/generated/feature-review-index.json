@@ -2649,6 +2649,21 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "wren-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wren-ai-review",
+    "url": "/power-local-llm/wren-ai-review"
+  },
+  "bambooai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bambooai-review",
+    "url": "/power-local-llm/bambooai-review"
+  },
+  "aipoch-open-science": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aipoch-open-science-review",
+    "url": "/power-local-llm/aipoch-open-science-review"
+  },
   "photonix": {
     "cluster": "power-local-llm",
     "urlSlug": "photonix-review",
@@ -2678,6 +2693,36 @@
     "cluster": "power-local-llm",
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
+  },
+  "nocobase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocobase-review",
+    "url": "/power-local-llm/nocobase-review"
+  },
+  "budibase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "budibase-review",
+    "url": "/power-local-llm/budibase-review"
+  },
+  "tooljet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tooljet-review",
+    "url": "/power-local-llm/tooljet-review"
+  },
+  "kady": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kady-review",
+    "url": "/power-local-llm/kady-review"
+  },
+  "unstract": {
+    "cluster": "power-local-llm",
+    "urlSlug": "unstract-review",
+    "url": "/power-local-llm/unstract-review"
+  },
+  "pipeshub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pipeshub-review",
+    "url": "/power-local-llm/pipeshub-review"
   },
   "pandawiki": {
     "cluster": "power-local-llm",
@@ -2763,5 +2808,20 @@
     "cluster": "power-local-llm",
     "urlSlug": "super-agent-party-review",
     "url": "/power-local-llm/super-agent-party-review"
+  },
+  "trailsnap": {
+    "cluster": "power-local-llm",
+    "urlSlug": "trailsnap-review",
+    "url": "/power-local-llm/trailsnap-review"
+  },
+  "nocodb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocodb-review",
+    "url": "/power-local-llm/nocodb-review"
+  },
+  "typebot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typebot-review",
+    "url": "/power-local-llm/typebot-review"
   }
 }

@@ -1,0 +1,607 @@
+
+## 2026-12-23 (vs origin/main)
+- NVIDIA RTX PRO 4000 Blackwell
+- Best Cloud GPU Providers 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More
+- Best Cloud GPU Providers 2026: Runpod, Vast.ai, Clore
+- The right cloud GPU provider depends on the workload: per-second Pods and Serverless (Runpod), peer-to-peer marketplaces (Vast.ai, Clore.ai), a model API (Novita AI), or data-center GPU servers (Vultr, DigitalOcean, UpCloud, Cherry Servers, Database Mart). This page compares eleven providers on bill
+- Cloud GPU providers compared: Runpod, Vast.ai, Clore, Novita, Vultr and more. Entry prices read 2026-12-23, billing, marketplace risks and EU options.
+- Eleven cloud GPU providers compared for open-weight LLMs: billing, entry prices read 2026-12-23, community-host risk, EU options and which to pick per workload.
+- **For most open-weight LLM work, start with Runpod (Pods and Serverless; RTX 4090 from $0.89/hr on its pricing page, read 2026-12-23), keep Vast.ai and Clore.ai host tiers for non-sensitive jobs, and pick a data-center provider when data location matters.** PromptQuorum\'s assessment from published 
+- There is no single best provider; the right one follows the workload. Runpod is the broadest default: per-second billing, Pods and Serverless, and a documented vLLM worker. Vast.ai and Clore.ai are marketplaces where individual hosts supply the hardware, so they can be cheaper but their host-supplie
+- Lowest 24 GB price read on a provider page for this comparison: Runpod RTX A5000 at $0.27/hr; RTX 4090 at $0.89/hr (pricing page, read 2026-12-23)
+- EU data: DigitalOcean lists an Amsterdam data center, Cherry Servers lists Lithuania, Stockholm, Amsterdam and Frankfurt (read 2026-11-22), UpCloud lists Helsinki for spot
+- Model API instead of GPUs: Novita AI lists per-token prices, for example $0.057 input / $0.339 output per 1M tokens for Qwen4 35B A3B
+- Local-Market Options: Japan, Korea, Germany
+- Default pick for LLM work: Runpod, with RTX 4090 at $0.89/hr per pod on its pricing page, read 2026-12-23; the page lists no Community Cloud rates
+- Novita AI is the pick if you want a model API (per-token prices on its pricing page) rather than a rented GPU
+- EU data: DigitalOcean (Amsterdam), Cherry Servers (Lithuania, Stockholm, Amsterdam, Frankfurt) and UpCloud (Helsinki spot instances, euro billing)
+- Local-market options read on their own pages: Sakura Internet (Japan), NAVER Cloud (Korea) and Hetzner (Germany), in a separate section
+- Several prices (Vast.ai and Clore.ai live offers, Novita AI GPU rates, Vultr on 2026-12-23) could not be read on official pages and are marked "not listed"
+- **Pick Runpod when you want to rent a specific GPU by the second with no contract; pick a marketplace only when price matters more than predictability; pick a data-center provider when data location, uptime or a monthly server matter.** PromptQuorum\'s assessment, based on provider-published pages r
+- **Eleven providers, one row each: type, billing, the cheapest GPU price that could be read, and where each fits.** Entry prices were read on 2026-12-23 on each provider\'s own pages (Vultr: 2026-11-22); "not verified" means the official page could not be read or shows no price. Prices change, so con
+- GPU: console only; API per 1M tokens
+- A16 16 GB from $0.471 (2026-11-22)
+- L4 24 GB €0.72 (spot €0.46)
+- Euro billing, Helsinki spot
+- A2 16 GB from €0.204 (page in EUR)
+- No hourly; GPU VPS from $129.00/mo
+- **Match the provider to the workload, not to the lowest headline price.** Facts below come from provider pages read on 2026-12-23; the picks are PromptQuorum\'s assessment.
+- A 7B–8B model at Q4 needs about 5.5–6 GB of VRAM, so a 24 GB card is plenty; Runpod lists the RTX A5000 24 GB at $0.27/hr and the RTX 3090 at $0.50/hr per pod. Novita lists per-token prices for hosted models if you prefer an API.
+- A 70B model at Q4 needs about 44 GB of VRAM. Runpod Serverless lists 48 GB GPUs at $1.89/hr and A100 80 GB at $2.99/hr; Novita bills its hosted models per 1M tokens, so check its pricing page for the model you need.
+- Runpod lists the RTX 4090 at $0.89/hr and the RTX 3090 at $0.50/hr per pod; a 4-hour run costs $3.56 and $2.00 at those rates (arithmetic only, no run was measured). See [fine-tuning under $1 per hour](/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) for the full cost breakdown. Vast.a
+- Runpod Serverless defaults to 0 active workers and documents a vLLM worker with an OpenAI-compatible API. Its docs say workers are billed from start, including the time a handler spends loading the model; PromptQuorum did not measure cold starts.
+- DigitalOcean lists an Amsterdam (AMS3) GPU data center and a GDPR-covering DPA; Cherry Servers lists Lithuania, Stockholm, Amsterdam and Frankfurt. UpCloud lists spot GPU instances in a Helsinki data center and bills in euros. Background: [EU cloud GPU and GDPR](/local-llms/eu-cloud-gpu-gdpr-2026).
+- Clore.ai docs list CLORE, BTC, USDT and USDC deposits. Vast.ai billing docs list crypto via BitPay and Crypto.com, and Cherry Servers lists crypto among 20+ payment methods. Check minimum deposits and networks first.
+- **Only prices read on a provider\'s own official page are filled in (2026-12-23; Vultr 2026-11-22); everything else says "not listed".** "Not listed" means the page showed no price for that GPU or could not be read, not that the provider lacks it. Prices are list prices in each provider\'s billing c
+- **Runpod** pricing page (updated 15 Dec 2026 per the page): RTX 4090 $0.89/hr, A100 PCIe 80 GB $2.09/hr (A100 SXM $2.19/hr), H100 SXM $4.39/hr (H100 PCIe $2.89/hr) per pod; Serverless lists A100 80 GB at $2.99/hr. The page shows no Community Cloud rates, and Runpod\'s docs say it is no longer accept
+- **Database Mart** prices are monthly: A100 80 GB $1,559 and H100 $2,099 per month on the 2026-12-23 reading. **Cherry Servers** and **UpCloud** bill in euros on their pages.
+- All cells read on 2026-12-23. Prices change often; open the provider page before you deposit.
+- **Clore.ai:** its [docs](https://docs.clore.ai/help/faq) (read 2026-12-23) describe servers "owned and operated by individual hosts around the world". The docs state no security or privacy guarantee for host-side data, say partial compensation for an offline server may be provided but is not guarant
+- **Runpod:** Secure Cloud runs in T3/T4 data centers; Community Cloud uses vetted individual compute providers, and its docs do not describe Community Cloud security. Its docs now say Runpod is no longer accepting new hosts for Community Cloud; existing Community Cloud resources remain available.
+- **Renting wins for bursts, experiments and one-off fine-tuning runs; owning tends to win when a GPU runs most hours of most days.** Break-even depends on your hourly rate, utilization and electricity cost: divide a monthly server price by its hourly rate to get the hours at which both cost the same.
+- [Hostinger GPU hosting](https://www.hostinger.com/gpu-hosting)
+- GPU hosting with hourly credits
+- Local-Market Options: Japan, Korea and Germany
+- **Three providers with a domestic base in Japan, Korea and Germany, each read on its own page on 2026-12-23.** PromptQuorum has not tested any of them; prices are list prices from the linked pages and can change.
+- **Sakura Internet (Japan):** its [Koukaryoku page](https://www.sakura.ad.jp/koukaryoku/) lists a container plan from 0.016 yen per second (57.6 yen per hour) and a virtual-server plan from 481 yen per hour, both tax included. The page does not tie these prices to one GPU model, offers bare-metal ser
+- **NAVER Cloud (Korea):** its [GPU Server page](https://www.ncloud.com/product/compute/gpuServer) lists an L40S 48 GB server at 4,309 won per hour and an L4 24 GB server at 1,447 won per hour, VAT excluded, with hourly or monthly billing. The page shows no H100 or A100 price.
+- **Hetzner (Germany):** its [GEX45 page](https://www.hetzner.com/dedicated-rootserver/gex44) lists a dedicated server with an NVIDIA RTX PRO 4000 Blackwell SFF (24 GB) at €214.00 per month or €0.3429 per hour, excluding VAT, plus a €209 one-time setup fee.
+- A 7B model at Q4 needs about 5.5 to 6 GB of VRAM, so a 24 GB card is plenty. The lowest 24 GB price read on a provider page for this comparison is Runpod (RTX A5000 at $0.27 per hour, RTX 3090 at $0.50 and RTX 4090 at $0.89 per pod, read 2026-12-23). Vast.ai\'s site advertises interruptible prices w
+- Runpod is a managed cloud with Pods, Serverless and a documented vLLM worker; Vast.ai is a marketplace where individual hosts set prices and supply hardware, with on-demand, interruptible and reserved tiers. Runpod is simpler to start and its prices could be read; Vast.ai can be cheaper but varies b
+- Clore.ai is a marketplace where, per its [docs](https://docs.clore.ai/help/faq) (read 2026-12-23), servers are owned and operated by individual hosts, payments are crypto-denominated, and no security guarantee for host-side data is stated. The same docs say container data is lost when an order ends 
+- DigitalOcean lists an Amsterdam (AMS3) GPU data center and a data processing agreement covering GDPR; Cherry Servers lists data centers in Lithuania, Stockholm, Amsterdam and Frankfurt. UpCloud\'s GPU page lists spot instances in Helsinki and bills in euros; check its terms directly. A data center l
+- Runpod Serverless defaults to 0 active workers and documents a vLLM worker with an OpenAI-compatible API. Its docs say workers are billed from start, including the time a handler spends loading the model. It publishes no cold-start timings for a worker that is not pre-warmed, and PromptQuorum did no
+- Clore.ai docs list CLORE, BTC, USDT and USDC deposits. Vast.ai billing docs list crypto via BitPay and Crypto.com, and Cherry Servers lists crypto among its payment methods. Always check the network and minimum deposit before sending funds, because a wrong network can be unrecoverable.
+- Yes, on a card with enough memory. A 70B model at Q4 needs about 44 GB of VRAM, so use a 48 GB card (tight) or an 80 GB A100 or H100. Runpod Serverless lists 48 GB GPUs at $1.89 per hour and A100 80 GB at $2.99 per hour, read on 2026-12-23. Speed was not measured for this page.
+- Several provider pages render live prices with JavaScript or block automated reading, and this page only prints a price when it was read on the provider\'s own official page on 2026-12-23 (Vultr: 2026-11-22). "Not listed" does not mean the provider lacks that GPU. Open the provider page for current 
+- What does an hourly GPU price leave out?
+- Storage, idle time and data transfer can add to the hourly rate. Runpod\'s docs list container disk at $0.10 per GB per month, volume disk at $0.10 per GB per month while running and $0.20 while stopped, and no ingress or egress fees. DigitalOcean states that powered-off GPU Droplets are still bille
+- Is a monthly GPU server cheaper than hourly rental?
+- Divide the monthly price by the hourly rate: the result is the number of hours at which both cost the same. For Hetzner\'s GEX45 (€214.00 per month or €0.3429 per hour, excluding VAT, plus a €209 setup fee) that is about 624 hours per month. Below that, hourly rental costs less; above it, the monthl
+- **This comparison was not hands-on tested by PromptQuorum.** PromptQuorum did not rent GPUs, run benchmarks or measure speed, cold starts or reliability for this page. It is built from each provider\'s own pricing pages and documentation, read on 2026-12-23, and from the six provider reviews linked 
+- **Not verified:** live marketplace prices (Vast.ai, Clore.ai), Novita AI GPU hourly rates (shown in its console), any Vultr price on 2026-12-23 (its page returned an access error; the 2026-11-22 reading is kept), Cherry Servers data-center locations on 2026-12-23 and LumaDock hourly billing; those p
+- **Basis of the picks:** provider-stated facts read on 2026-12-23 and PromptQuorum\'s assessment, not hands-on tests. The disclosure shown on this page explains how its links are handled.
+- Best Cloud GPU Providers 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More
+- Comparison of eleven cloud GPU providers for open-weight LLMs: billing, entry prices read 2026-12-23, community-host risk, EU options and which provider fits which workload.
+- NVIDIA RTX PRO 4000 Blackwell
+- GPU-Cloud-Anbieter im Vergleich 2026: Runpod, Vast.ai, Clore, Novita, Vultr und mehr
+- GPU-Cloud-Anbieter 2026: Runpod, Vast.ai, Clore.ai
+- Der passende Cloud-GPU-Anbieter hängt von der Workload ab: Pods und Serverless mit Abrechnung pro Sekunde (Runpod), Peer-to-Peer-Marktplätze (Vast.ai, Clore.ai), eine Modell-API (Novita AI) oder GPU-Server im Rechenzentrum (Vultr, DigitalOcean, UpCloud, Cherry Servers, Database Mart). Diese Seite ve
+- GPU-Cloud-Anbieter im Vergleich: Runpod, Vast.ai, Clore, Novita, Vultr u. a. Einstiegspreise gelesen am 2026-12-23, Abrechnung, Risiken, EU-Optionen.
+- Elf Cloud-GPU-Anbieter für Open-Weight-LLMs im Vergleich: Abrechnung, Einstiegspreise (gelesen am 2026-12-23), Risiko bei Community-Hosts, EU-Optionen und die Wahl je Workload.
+- **Für die meisten Open-Weight-LLM-Projekte ist Runpod der Einstieg (Pods und Serverless; RTX 4090 ab 0,89 $/Std. laut Preisseite, gelesen am 2026-12-23). Host-Stufen von Vast.ai und Clore.ai passen nur für nicht sensible Jobs; wenn der Datenstandort zählt, wählen Sie einen Rechenzentrumsanbieter.** 
+- Den einen besten Anbieter gibt es nicht; der richtige folgt der Workload. Runpod ist der breiteste Standard: Abrechnung pro Sekunde, Pods und Serverless sowie ein dokumentierter vLLM-Worker. Vast.ai und Clore.ai sind Marktplätze, auf denen einzelne Hosts die Hardware stellen; sie können günstiger se
+- Niedrigster für diesen Vergleich auf einer Anbieterseite gelesener 24-GB-Preis: Runpod RTX A5000 mit 0,27 $/Std.; RTX 4090 mit 0,89 $/Std. (Preisseite, gelesen am 2026-12-23)
+- EU-Daten: DigitalOcean nennt ein Rechenzentrum in Amsterdam, Cherry Servers nennt Litauen, Stockholm, Amsterdam und Frankfurt (gelesen am 2026-11-22), UpCloud nennt Helsinki für Spot
+- Modell-API statt GPUs: Novita AI listet Preise pro Token, zum Beispiel 0,057 $ Input / 0,339 $ Output pro 1 Mio. Tokens für Qwen4 35B A3B
+- Lokale Optionen: Japan, Korea, Deutschland
+- Standardwahl für LLM-Arbeit: Runpod, mit RTX 4090 zu 0,89 $/Std. pro Pod laut Preisseite, gelesen am 2026-12-23; die Seite listet keine Community-Cloud-Preise
+- Novita AI ist die Wahl, wenn Sie eine Modell-API (Preise pro Token auf der Preisseite) statt einer gemieteten GPU wollen
+- EU-Daten: DigitalOcean (Amsterdam), Cherry Servers (Litauen, Stockholm, Amsterdam, Frankfurt) und UpCloud (Spot-Instanzen in Helsinki, Abrechnung in Euro)
+- Lokale Optionen, je auf der eigenen Seite gelesen: Hetzner (Deutschland), Sakura Internet (Japan) und NAVER Cloud (Korea), in einem eigenen Abschnitt
+- Einige Preise (Live-Angebote von Vast.ai und Clore.ai, GPU-Tarife von Novita AI, Vultr am 2026-12-23) ließen sich nicht auf offiziellen Seiten lesen und sind als „nicht aufgeführt“ markiert
+- **Wählen Sie Runpod, wenn Sie eine bestimmte GPU sekundengenau und ohne Vertrag mieten wollen; wählen Sie einen Marktplatz nur, wenn der Preis wichtiger ist als Planbarkeit; wählen Sie einen Rechenzentrumsanbieter, wenn Datenstandort, Verfügbarkeit oder ein monatlicher Server zählen.** Einschätzung 
+- **Elf Anbieter, je eine Zeile: Typ, Abrechnung, der günstigste lesbare GPU-Preis und wofür sich der Anbieter eignet.** Die Einstiegspreise wurden am 2026-12-23 auf den eigenen Seiten der Anbieter gelesen (Vultr: 2026-11-22); „nicht verifiziert“ heißt, dass die offizielle Seite nicht lesbar war oder 
+- GPU: nur in Konsole; API pro 1 Mio. Tokens
+- A16 16 GB ab 0,471 $ (2026-11-22)
+- L4 24 GB 0,72 € (Spot 0,46 €)
+- Euro-Abrechnung, Spot in Helsinki
+- A2 16 GB ab 0,204 € (Seite in EUR)
+- Nicht stündlich; GPU-VPS ab 129,00 $/Mon.
+- **Ordnen Sie den Anbieter der Workload zu, nicht dem niedrigsten Schlagzeilenpreis.** Die Fakten unten stammen von Anbieterseiten, gelesen am 2026-12-23; die Empfehlungen sind die Einschätzung von PromptQuorum.
+- Ein 7B–8B-Modell in Q4 braucht etwa 5,5–6 GB VRAM, eine 24-GB-Karte reicht also locker; Runpod listet die RTX A5000 24 GB mit 0,27 $/Std. und die RTX 3090 mit 0,50 $/Std. pro Pod. Novita listet Preise pro Token für gehostete Modelle, falls Sie eine API bevorzugen.
+- Ein 70B-Modell in Q4 braucht etwa 44 GB VRAM. Runpod Serverless listet 48-GB-GPUs mit 1,89 $/Std. und A100 80 GB mit 2,99 $/Std.; Novita rechnet gehostete Modelle pro 1 Mio. Tokens ab; prüfen Sie dessen Preisseite für Ihr Modell.
+- Runpod listet die RTX 4090 mit 0,89 $/Std. und die RTX 3090 mit 0,50 $/Std. pro Pod; ein 4-Stunden-Lauf kostet damit 3,56 $ bzw. 2,00 $ (reine Rechnung, es wurde kein Lauf gemessen). Die vollständige Kostenaufstellung finden Sie unter [Fine-Tuning unter 1 $ pro Stunde](/de/prompt-bites/best-cloud-gp
+- Runpod Serverless startet standardmäßig mit 0 aktiven Workern und dokumentiert einen vLLM-Worker mit OpenAI-kompatibler API. Laut Dokumentation werden Worker ab dem Start abgerechnet, auch während ein Handler das Modell lädt; PromptQuorum hat keine Cold Starts gemessen.
+- DigitalOcean nennt ein GPU-Rechenzentrum in Amsterdam (AMS3) und eine DSGVO-abdeckende Auftragsverarbeitungsvereinbarung; Cherry Servers nennt Litauen, Stockholm, Amsterdam und Frankfurt. UpCloud listet Spot-GPU-Instanzen in einem Rechenzentrum in Helsinki und rechnet in Euro ab. Hintergrund: [EU-Cl
+- Die Clore.ai-Dokumentation nennt Einzahlungen in CLORE, BTC, USDT und USDC. Die Abrechnungsdokumentation von Vast.ai nennt Krypto über BitPay und Crypto.com, und Cherry Servers führt Krypto unter über 20 Zahlungsmethoden. Prüfen Sie zuerst Mindesteinzahlung und Netzwerk.
+- **Eingetragen sind nur Preise, die auf der eigenen offiziellen Seite eines Anbieters gelesen wurden (2026-12-23; Vultr 2026-11-22); alles andere steht als „nicht aufgeführt“.** „Nicht aufgeführt“ heißt, dass die Seite für diese GPU keinen Preis zeigte oder nicht lesbar war, nicht dass der Anbieter s
+- 2,74 €/Std. (Spot 1,38 €)
+- 2,019 €/Std. (Warteliste)
+- **Runpod:** Preisseite (laut Seite aktualisiert am 15. Dezember 2026): RTX 4090 0,89 $/Std., A100 PCIe 80 GB 2,09 $/Std. (A100 SXM 2,19 $/Std.), H100 SXM 4,39 $/Std. (H100 PCIe 2,89 $/Std.) pro Pod; Serverless listet A100 80 GB mit 2,99 $/Std. Die Seite zeigt keine Community-Cloud-Preise, und laut D
+- **Database Mart:** Die Preise gelten pro Monat: A100 80 GB 1.559 $ und H100 2.099 $ pro Monat laut Lesung vom 2026-12-23. **Cherry Servers** und **UpCloud** rechnen auf ihren Seiten in Euro ab.
+- Alle Zellen gelesen am 2026-12-23. Preise ändern sich häufig; öffnen Sie vor der Einzahlung die Seite des Anbieters.
+- **Clore.ai:** Die [Dokumentation](https://docs.clore.ai/help/faq) (gelesen am 2026-12-23) beschreibt Server als „owned and operated by individual hosts around the world“ (auf Deutsch: von einzelnen Hosts weltweit besessen und betrieben). Sie nennt keine Sicherheits- oder Datenschutzgarantie für Date
+- **Runpod:** Die Secure Cloud läuft in T3/T4-Rechenzentren; die Community Cloud nutzt geprüfte einzelne Compute-Anbieter, und die Dokumentation beschreibt die Sicherheit der Community Cloud nicht. Laut Dokumentation nimmt Runpod keine neuen Hosts für die Community Cloud mehr auf; bestehende Community
+- **Mieten gewinnt bei Lastspitzen, Experimenten und einmaligen Fine-Tuning-Läufen; Kaufen gewinnt tendenziell, wenn eine GPU an den meisten Tagen die meisten Stunden läuft.** Der Break-even hängt von Ihrem Stundensatz, der Auslastung und den Stromkosten ab: Teilen Sie den Monatspreis eines Servers du
+- [Hostinger GPU-Hosting](https://www.hostinger.com/de/gpu-hosting)
+- GPU-Hosting mit stündlichen Credits
+- Lokale Optionen: Japan, Korea und Deutschland
+- **Drei Anbieter mit Heimatmarkt in Japan, Korea und Deutschland, je auf der eigenen Seite gelesen am 2026-12-23.** PromptQuorum hat keinen davon getestet; die Preise sind Listenpreise der verlinkten Seiten und können sich ändern.
+- **Hetzner (Deutschland):** Die [GEX45-Seite](https://www.hetzner.com/de/dedicated-rootserver/gex44) listet einen dedizierten Server mit NVIDIA RTX PRO 4000 Blackwell SFF (24 GB) für 214,00 € pro Monat oder 0,3429 € pro Stunde, ohne MwSt., zuzüglich 209 € einmaliger Einrichtungsgebühr.
+- **Sakura Internet (Japan):** Die [Seite Koukaryoku](https://www.sakura.ad.jp/koukaryoku/) listet einen Container-Plan ab 0,016 Yen pro Sekunde (57,6 Yen pro Stunde) und einen Plan für virtuelle Server ab 481 Yen pro Stunde, jeweils inklusive Steuer. Die Seite ordnet diese Preise keinem GPU-Modell zu
+- **NAVER Cloud (Korea):** Die [GPU-Server-Seite](https://www.ncloud.com/product/compute/gpuServer) listet einen L40S-48-GB-Server mit 4.309 Won pro Stunde und einen L4-24-GB-Server mit 1.447 Won pro Stunde, ohne MwSt., bei stündlicher oder monatlicher Abrechnung. Die Seite zeigt keinen H100- oder A10
+- Ein 7B-Modell in Q4 braucht etwa 5,5 bis 6 GB VRAM, eine 24-GB-Karte reicht also locker. Der niedrigste für diesen Vergleich auf einer Anbieterseite gelesene 24-GB-Preis ist Runpod (RTX A5000 mit 0,27 $ pro Stunde, RTX 3090 mit 0,50 $ und RTX 4090 mit 0,89 $ pro Pod, gelesen am 2026-12-23). Die Webs
+- Runpod ist eine verwaltete Cloud mit Pods, Serverless und einem dokumentierten vLLM-Worker; Vast.ai ist ein Marktplatz, auf dem einzelne Hosts Preise festlegen und Hardware stellen, mit On-Demand-, unterbrechbaren und reservierten Stufen. Runpod ist einfacher zu starten und seine Preise ließen sich 
+- Clore.ai ist ein Marktplatz, auf dem die Server laut [Dokumentation](https://docs.clore.ai/help/faq) (gelesen am 2026-12-23) einzelnen Hosts gehören und von ihnen betrieben werden, Zahlungen in Krypto erfolgen und keine Sicherheitsgarantie für Daten auf der Host-Seite genannt wird. Laut derselben Do
+- DigitalOcean nennt ein GPU-Rechenzentrum in Amsterdam (AMS3) und eine Auftragsverarbeitungsvereinbarung, die die DSGVO abdeckt; Cherry Servers nennt Rechenzentren in Litauen, Stockholm, Amsterdam und Frankfurt. Die GPU-Seite von UpCloud listet Spot-Instanzen in Helsinki und rechnet in Euro ab; prüfe
+- Runpod Serverless startet standardmäßig mit 0 aktiven Workern und dokumentiert einen vLLM-Worker mit OpenAI-kompatibler API. Laut Dokumentation werden Worker ab dem Start abgerechnet, auch während ein Handler das Modell lädt. Runpod veröffentlicht keine Cold-Start-Zeiten für einen Worker ohne Vorwär
+- Die Clore.ai-Dokumentation nennt Einzahlungen in CLORE, BTC, USDT und USDC. Die Abrechnungsdokumentation von Vast.ai nennt Krypto über BitPay und Crypto.com, und Cherry Servers führt Krypto unter seinen Zahlungsmethoden. Prüfen Sie stets Netzwerk und Mindesteinzahlung, bevor Sie Geld senden, denn ei
+- Ja, auf einer Karte mit genug Speicher. Ein 70B-Modell in Q4 braucht etwa 44 GB VRAM, nutzen Sie also eine 48-GB-Karte (knapp) oder eine A100 oder H100 mit 80 GB. Runpod Serverless listet 48-GB-GPUs mit 1,89 $ pro Stunde und A100 80 GB mit 2,99 $ pro Stunde, gelesen am 2026-12-23. Die Geschwindigkei
+- Mehrere Anbieterseiten rendern aktuelle Preise per JavaScript oder blockieren automatisiertes Lesen, und diese Seite gibt einen Preis nur an, wenn er am 2026-12-23 auf der eigenen offiziellen Seite des Anbieters gelesen wurde (Vultr: 2026-11-22). „Nicht aufgeführt“ heißt nicht, dass der Anbieter die
+- Was lässt ein Stundenpreis für eine GPU aus?
+- Speicher, Leerlaufzeit und Datentransfer können den Stundensatz erhöhen. Laut Dokumentation von Runpod kostet Container-Speicher 0,10 $ pro GB und Monat, Volume-Speicher 0,10 $ pro GB und Monat im Betrieb und 0,20 $ im gestoppten Zustand, und es fallen keine Ingress- oder Egress-Gebühren an. Digital
+- Ist ein monatlicher GPU-Server günstiger als stundenweise Miete?
+- Teilen Sie den Monatspreis durch den Stundensatz: Das Ergebnis ist die Stundenzahl, bei der beide gleich viel kosten. Beim GEX45 von Hetzner (214,00 € pro Monat oder 0,3429 € pro Stunde, ohne MwSt., zuzüglich 209 € Einrichtungsgebühr) sind das rund 624 Stunden pro Monat. Darunter ist stundenweise Mi
+- **Dieser Vergleich wurde von PromptQuorum nicht praktisch getestet.** PromptQuorum hat für diese Seite keine GPUs gemietet, keine Benchmarks ausgeführt und weder Geschwindigkeit, Cold Starts noch Zuverlässigkeit gemessen. Er beruht auf den eigenen Preisseiten und der Dokumentation jedes Anbieters, g
+- **Nicht verifiziert:** aktuelle Marktplatzpreise (Vast.ai, Clore.ai), GPU-Stundensätze von Novita AI (nur in dessen Konsole), jeder Vultr-Preis am 2026-12-23 (die Seite lieferte einen Zugriffsfehler; die Lesung vom 2026-11-22 bleibt erhalten), die Rechenzentrumsstandorte von Cherry Servers am 2026-1
+- **Grundlage der Empfehlungen:** von den Anbietern angegebene Fakten, gelesen am 2026-12-23, und die Einschätzung von PromptQuorum, keine praktischen Tests. Der auf dieser Seite angezeigte Hinweis erklärt, wie mit ihren Links umgegangen wird.
+- Verwendete Kriterien: Abrechnungsmodell, gelesener Einstiegspreis, Hardwarequelle, dokumentierte Regionen und Risiko.
+- GPU-Cloud-Anbieter im Vergleich 2026: Runpod, Vast.ai, Clore, Novita, Vultr und mehr
+- Vergleich von elf Cloud-GPU-Anbietern für Open-Weight-LLMs: Abrechnung, Einstiegspreise gelesen am 2026-12-23, Risiko bei Community-Hosts, EU-Optionen und welcher Anbieter zu welcher Workload passt.
+- NVIDIA RTX PRO 4000 Blackwell
+- Le bon fournisseur de GPU cloud dépend de la charge de travail : Pods et Serverless facturés à la seconde (Runpod), places de marché pair à pair (Vast.ai, Clore.ai), API de modèles (Novita AI) ou serveurs GPU en centre de données (Vultr, DigitalOcean, UpCloud, Cherry Servers, Database Mart). Cette p
+- GPU cloud comparés : Runpod, Vast.ai, Clore, Novita, Vultr. Prix d\'entrée lus le 2026-12-23, facturation, risques des places de marché et options UE.
+- Onze fournisseurs de GPU cloud comparés pour les LLM à poids ouverts : facturation, prix d\'entrée lus le 2026-12-23, risque des hôtes communautaires, options UE et choix par charge de travail.
+- **Pour des LLM à poids ouverts, commencez par Runpod (RTX 4090 dès 0,89 $/h sur sa page de tarifs, lue le 2026-12-23) ; gardez les hôtes de Vast.ai et Clore.ai pour des travaux non sensibles, et un centre de données quand la localisation compte.** Évaluation de PromptQuorum, sans test pratique.
+- Il n\'existe pas de meilleur fournisseur unique ; le bon choix dépend de la charge de travail. Runpod est le choix par défaut le plus large : facturation à la seconde, Pods et Serverless, et un worker vLLM documenté. Vast.ai et Clore.ai sont des places de marché où des hôtes individuels fournissent 
+- Prix 24 Go le plus bas lu sur une page fournisseur pour ce comparatif : Runpod RTX A5000 à 0,27 $/h ; RTX 4090 à 0,89 $/h (page de tarifs, lue le 2026-12-23)
+- Données dans l\'UE : DigitalOcean indique un centre de données à Amsterdam, Cherry Servers la Lituanie, Stockholm, Amsterdam et Francfort (lu le 2026-11-22), UpCloud indique Helsinki pour le spot
+- API de modèles plutôt que des GPU : Novita AI indique des prix au token, par exemple 0,057 $ en entrée / 0,339 $ en sortie par million de tokens pour Qwen4 35B A3B
+- Options locales : Japon, Corée, Allemagne
+- Choix par défaut pour les LLM : Runpod, avec la RTX 4090 à 0,89 $/h par pod sur sa page de tarifs, lue le 2026-12-23 ; la page n\'indique aucun prix Community Cloud
+- Novita AI convient si vous voulez une API de modèles (prix au token sur sa page de tarifs) plutôt qu\'un GPU loué
+- Données dans l\'UE : DigitalOcean (Amsterdam), Cherry Servers (Lituanie, Stockholm, Amsterdam, Francfort) et UpCloud (instances spot à Helsinki, facturation en euros)
+- Options locales lues sur leurs propres pages : Sakura Internet (Japon), NAVER Cloud (Corée) et Hetzner (Allemagne), dans une section distincte
+- Plusieurs prix (offres en direct de Vast.ai et Clore.ai, tarifs GPU de Novita AI, Vultr le 2026-12-23) n\'ont pas pu être lus sur des pages officielles et sont signalés « non indiqué »
+- **Choisissez Runpod pour louer un GPU précis à la seconde, sans contrat ; choisissez une place de marché uniquement quand le prix compte plus que la prévisibilité ; choisissez un fournisseur en centre de données quand la localisation des données, la disponibilité ou un serveur mensuel comptent.** Év
+- **Onze fournisseurs, une ligne chacun : type, facturation, le prix de GPU le plus bas qui a pu être lu, et le cas d\'usage adapté.** Les prix d\'entrée ont été lus le 2026-12-23 sur les pages propres à chaque fournisseur (Vultr : 2026-11-22) ; « non vérifié » signifie que la page officielle n\'a pas
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU : console seule ; API par M de tokens
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- A16 16 Go dès 0,471 $ (2026-11-22)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- L4 24 Go 0,72 € (spot 0,46 €)
+- Facturation en euros, spot Helsinki
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- A2 16 Go dès 0,204 € (page en EUR)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- GPU d\'entrée/h (relevé le 2026-12-23)
+- Pas d\'horaire ; VPS GPU dès 129,00 $/mois
+- **Associez le fournisseur à la charge de travail, pas au prix affiché le plus bas.** Les faits ci-dessous proviennent de pages de fournisseurs lues le 2026-12-23 ; les choix relèvent de l\'évaluation de PromptQuorum.
+- Un modèle 7B–8B en Q4 demande environ 5,5–6 Go de VRAM : une carte de 24 Go suffit largement ; Runpod indique la RTX A5000 24 Go à 0,27 $/h et la RTX 3090 à 0,50 $/h par pod. Novita indique des prix au token pour ses modèles hébergés si vous préférez une API.
+- Un modèle 70B en Q4 demande environ 44 Go de VRAM. Runpod Serverless indique des GPU de 48 Go à 1,89 $/h et l\'A100 80 Go à 2,99 $/h ; Novita facture ses modèles hébergés par million de tokens : consultez sa page de tarifs pour le modèle voulu.
+- Runpod indique la RTX 4090 à 0,89 $/h et la RTX 3090 à 0,50 $/h par pod ; une session de 4 heures coûte donc 3,56 $ et 2,00 $ (simple calcul, aucune session n\'a été mesurée). Voir le [fine-tuning à moins de 1 $ par heure](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) pour le dét
+- Runpod Serverless utilise par défaut 0 worker actif et documente un worker vLLM avec une API compatible OpenAI. Sa documentation indique que les workers sont facturés dès leur démarrage, y compris pendant que le handler charge le modèle ; PromptQuorum n\'a pas mesuré les démarrages à froid.
+- DigitalOcean indique un centre de données GPU à Amsterdam (AMS3) et un accord de traitement des données couvrant le RGPD ; Cherry Servers indique la Lituanie, Stockholm, Amsterdam et Francfort. UpCloud indique des instances GPU spot dans un centre de données à Helsinki et facture en euros. Contexte 
+- La documentation de Clore.ai indique des dépôts en CLORE, BTC, USDT et USDC. La documentation de facturation de Vast.ai indique la crypto via BitPay et Crypto.com, et Cherry Servers cite la crypto parmi plus de 20 moyens de paiement. Vérifiez d\'abord le dépôt minimum et le réseau.
+- **Seuls les prix lus sur la page officielle d\'un fournisseur sont renseignés (2026-12-23 ; Vultr 2026-11-22) ; tout le reste indique « non indiqué ».** « Non indiqué » signifie que la page n\'affichait aucun prix pour ce GPU ou n\'a pas pu être lue, et non que le fournisseur ne le propose pas. Les 
+- 2,019 €/h (liste d\'attente)
+- **Runpod** : page de tarifs (mise à jour le 15 décembre 2026 selon la page) : RTX 4090 0,89 $/h, A100 PCIe 80 Go 2,09 $/h (A100 SXM 2,19 $/h), H100 SXM 4,39 $/h (H100 PCIe 2,89 $/h) par pod ; Serverless indique l\'A100 80 Go à 2,99 $/h. La page n\'affiche aucun prix Community Cloud, et sa documentat
+- **Database Mart** : les prix sont mensuels : A100 80 Go 1 559 $ et H100 2 099 $ par mois selon la lecture du 2026-12-23. **Cherry Servers** et **UpCloud** facturent en euros sur leurs pages.
+- Toutes les cellules ont été lues le 2026-12-23. Les prix changent souvent : ouvrez la page du fournisseur avant de déposer des fonds.
+- **Clore.ai :** sa [documentation](https://docs.clore.ai/help/faq) (lue le 2026-12-23) décrit des serveurs « owned and operated by individual hosts around the world » (détenus et exploités par des hôtes individuels dans le monde entier). Elle n\'indique aucune garantie de sécurité ou de confidentiali
+- **Runpod :** Secure Cloud fonctionne dans des centres de données T3/T4 ; Community Cloud s\'appuie sur des fournisseurs de calcul individuels contrôlés, et sa documentation ne décrit pas la sécurité de Community Cloud. Sa documentation indique désormais que Runpod n\'accepte plus de nouveaux hôtes p
+- **La location l\'emporte pour les pics d\'activité, les expériences et les fine-tunings ponctuels ; posséder un GPU tend à l\'emporter quand il tourne la plupart des heures de la plupart des jours.** Le seuil de rentabilité dépend de votre tarif horaire, de votre taux d\'utilisation et du coût de l\
+- [Hostinger GPU hosting](https://www.hostinger.com/fr/gpu-hosting)
+- Hébergement GPU avec crédits horaires
+- Options locales : Japon, Corée et Allemagne
+- **Trois fournisseurs implantés au Japon, en Corée et en Allemagne, chacun lu sur sa propre page le 2026-12-23.** PromptQuorum n\'en a testé aucun ; les prix sont des prix catalogue des pages liées et peuvent changer.
+- **Hetzner (Allemagne) :** sa [page GEX45](https://www.hetzner.com/de/dedicated-rootserver/gex44) indique un serveur dédié avec NVIDIA RTX PRO 4000 Blackwell SFF (24 Go) à 214,00 € par mois ou 0,3429 € par heure, hors TVA, plus 209 € de frais d\'installation uniques.
+- **Sakura Internet (Japon) :** sa [page Koukaryoku](https://www.sakura.ad.jp/koukaryoku/) indique une offre conteneur dès 0,016 yen par seconde (57,6 yens par heure) et une offre de serveur virtuel dès 481 yens par heure, taxes comprises. La page ne rattache pas ces prix à un modèle de GPU précis, pr
+- **NAVER Cloud (Corée) :** sa [page GPU Server](https://www.ncloud.com/product/compute/gpuServer) indique un serveur L40S 48 Go à 4 309 wons par heure et un serveur L4 24 Go à 1 447 wons par heure, hors TVA, avec facturation horaire ou mensuelle. La page n\'affiche aucun prix H100 ou A100.
+- Un modèle 7B en Q4 demande environ 5,5 à 6 Go de VRAM : une carte de 24 Go suffit largement. Le prix 24 Go le plus bas lu sur une page fournisseur pour ce comparatif est celui de Runpod (RTX A5000 à 0,27 $ par heure, RTX 3090 à 0,50 $ et RTX 4090 à 0,89 $ par pod, lus le 2026-12-23). Le site de Vast
+- Runpod est un cloud géré avec Pods, Serverless et un worker vLLM documenté ; Vast.ai est une place de marché où des hôtes individuels fixent les prix et fournissent le matériel, avec des niveaux à la demande, interruptibles et réservés. Runpod est plus simple pour démarrer et ses prix ont pu être lu
+- Clore.ai est une place de marché où, d\'après sa [documentation](https://docs.clore.ai/help/faq) (lue le 2026-12-23), les serveurs sont détenus et exploités par des hôtes individuels, les paiements sont libellés en crypto et aucune garantie de sécurité pour les données côté hôte n\'est indiquée. Sel
+- Runpod Serverless utilise par défaut 0 worker actif et documente un worker vLLM avec une API compatible OpenAI. Sa documentation indique que les workers sont facturés dès leur démarrage, y compris pendant que le handler charge le modèle. Runpod ne publie pas de durées de démarrage à froid pour un wo
+- La documentation de Clore.ai indique des dépôts en CLORE, BTC, USDT et USDC. La documentation de facturation de Vast.ai indique la crypto via BitPay et Crypto.com, et Cherry Servers cite la crypto parmi ses moyens de paiement. Vérifiez toujours le réseau et le dépôt minimum avant d\'envoyer des fond
+- Oui, sur une carte dotée d\'assez de mémoire. Un modèle 70B en Q4 demande environ 44 Go de VRAM : utilisez donc une carte de 48 Go (juste) ou un A100 ou H100 de 80 Go. Runpod Serverless indique des GPU de 48 Go à 1,89 $ par heure et l\'A100 80 Go à 2,99 $ par heure, lus le 2026-12-23. La vitesse n\'
+- Plusieurs pages de fournisseurs affichent les prix en temps réel via JavaScript ou bloquent la lecture automatisée, et cette page n\'affiche un prix que s\'il a été lu sur la page officielle du fournisseur le 2026-12-23 (Vultr : 2026-11-22). « Non indiqué » ne signifie pas que le fournisseur ne prop
+- Que laisse de côté le prix horaire d\'un GPU ?
+- Le stockage, le temps d\'inactivité et les transferts de données peuvent s\'ajouter au tarif horaire. La documentation de Runpod indique le disque de conteneur à 0,10 $ par Go et par mois, le disque de volume à 0,10 $ par Go et par mois en fonctionnement et 0,20 $ à l\'arrêt, et aucuns frais d\'entr
+- Un serveur GPU mensuel est-il moins cher que la location horaire ?
+- Divisez le prix mensuel par le tarif horaire : le résultat est le nombre d\'heures où les deux coûtent autant. Pour le GEX45 de Hetzner (214,00 € par mois ou 0,3429 € par heure, hors TVA, plus 209 € de frais d\'installation), cela fait environ 624 heures par mois. En dessous, la location horaire coû
+- **Cette comparaison n\'a pas été testée en pratique par PromptQuorum.** PromptQuorum n\'a pas loué de GPU, exécuté de benchmarks ni mesuré la vitesse, les démarrages à froid ou la fiabilité pour cette page. Elle repose sur la page de tarifs et la documentation de chaque fournisseur, lues le 2026-12-
+- **Non vérifié :** prix en temps réel des places de marché (Vast.ai, Clore.ai), tarifs horaires des GPU de Novita AI (visibles uniquement dans sa console), tout prix de Vultr le 2026-12-23 (sa page a renvoyé une erreur d\'accès ; la lecture du 2026-11-22 est conservée), les emplacements des centres d
+- **Base des choix :** faits indiqués par les fournisseurs, lus le 2026-12-23, et évaluation de PromptQuorum, et non des tests pratiques. La mention affichée sur cette page explique comment ses liens sont traités.
+- Critères utilisés : modèle de facturation, prix d\'entrée lu, origine du matériel, régions documentées et risque.
+- Comparatif de onze fournisseurs de GPU cloud pour LLM à poids ouverts : facturation, prix d\'entrée lus le 2026-12-23, risque des hôtes communautaires, options UE et fournisseur adapté à chaque charge de travail.
+- NVIDIA RTX PRO 4000 Blackwell
+- Proveedores de GPU en la nube 2026: Runpod, Vast.ai
+- El proveedor de GPU en la nube adecuado depende de la carga de trabajo: Pods y Serverless facturados por segundo (Runpod), marketplaces entre particulares (Vast.ai, Clore.ai), una API de modelos (Novita AI) o servidores de GPU en centros de datos (Vultr, DigitalOcean, UpCloud, Cherry Servers, Databa
+- Proveedores de GPU en la nube: Runpod, Vast.ai, Clore, Novita, Vultr. Precios de entrada leídos el 2026-12-23, facturación, riesgos y opciones en la UE.
+- Once proveedores de GPU en la nube comparados para LLMs de pesos abiertos: facturación, precios de entrada leídos el 2026-12-23, riesgo de hosts comunitarios, opciones en la UE y cuál elegir según la carga.
+- **Para LLMs de pesos abiertos, empieza con Runpod (RTX 4090 desde $0,89/h en su página de precios, leída el 2026-12-23); deja los hosts de Vast.ai y Clore.ai para trabajo no sensible, y elige un centro de datos cuando importe la ubicación.** Valoración de PromptQuorum, sin pruebas prácticas.
+- No existe un único mejor proveedor; el adecuado depende de la carga de trabajo. Runpod es la opción por defecto más amplia: facturación por segundo, Pods y Serverless, y un worker de vLLM documentado. Vast.ai y Clore.ai son marketplaces donde hosts individuales aportan el hardware, por lo que pueden
+- Precio más bajo de 24 GB leído en la página de un proveedor para esta comparativa: Runpod RTX A5000 a $0,27/h; RTX 4090 a $0,89/h (página de precios, leída el 2026-12-23)
+- Datos en la UE: DigitalOcean lista un centro de datos en Ámsterdam; Cherry Servers lista Lituania, Estocolmo, Ámsterdam y Fráncfort (leído el 2026-11-22), UpCloud lista Helsinki para spot
+- API de modelos en lugar de GPUs: Novita AI lista precios por token, por ejemplo $0,057 de entrada / $0,339 de salida por 1M de tokens para Qwen4 35B A3B
+- Opciones locales: Japón, Corea, Alemania
+- Opción por defecto para LLMs: Runpod, con la RTX 4090 a $0,89/h por pod en su página de precios, leída el 2026-12-23; la página no lista precios de Community Cloud
+- Novita AI es la opción si quieres una API de modelos (precios por token en su página de precios) en lugar de una GPU alquilada
+- Datos en la UE: DigitalOcean (Ámsterdam), Cherry Servers (Lituania, Estocolmo, Ámsterdam, Fráncfort) y UpCloud (instancias spot en Helsinki, facturación en euros)
+- Opciones locales leídas en sus propias páginas: Sakura Internet (Japón), NAVER Cloud (Corea) y Hetzner (Alemania), en una sección aparte
+- Algunos precios (ofertas en vivo de Vast.ai y Clore.ai, tarifas de GPU de Novita AI, Vultr el 2026-12-23) no se pudieron leer en páginas oficiales y se marcan como "no listado"
+- **Elige Runpod cuando quieras alquilar una GPU concreta por segundos y sin contrato; elige un marketplace solo cuando el precio importe más que la previsibilidad; elige un proveedor de centros de datos cuando importen la ubicación de los datos, la disponibilidad o un servidor mensual.** Valoración d
+- **Once proveedores, una fila cada uno: tipo, facturación, el precio de GPU más bajo que se pudo leer y dónde encaja cada uno.** Los precios de entrada se leyeron el 2026-12-23 en las páginas de cada proveedor (Vultr: 2026-11-22); "no verificado" significa que la página oficial no se pudo leer o no m
+- GPU: solo consola; API por 1M tokens
+- A16 16 GB desde $0,471 (2026-11-22)
+- L4 24 GB 0,72 € (spot 0,46 €)
+- Facturación en euros, spot Helsinki
+- A2 16 GB desde 0,204 € (página en EUR)
+- Sin tarifa horaria; VPS de GPU desde $129,00/mes
+- **Elige el proveedor según la carga de trabajo, no según el precio más bajo del titular.** Los datos de abajo proceden de páginas de proveedores leídas el 2026-12-23; las elecciones son valoración de PromptQuorum.
+- Un modelo de 7B–8B en Q4 necesita unos 5,5–6 GB de VRAM, así que una tarjeta de 24 GB sobra; Runpod lista la RTX A5000 de 24 GB a $0,27/h y la RTX 3090 a $0,50/h por pod. Novita lista precios por token para sus modelos alojados si prefieres una API.
+- Un modelo de 70B en Q4 necesita unos 44 GB de VRAM. Runpod Serverless lista GPUs de 48 GB a $1,89/h y A100 de 80 GB a $2,99/h; Novita factura sus modelos alojados por 1M de tokens; consulta su página de precios para el modelo que necesites.
+- Runpod lista la RTX 4090 a $0,89/h y la RTX 3090 a $0,50/h por pod; una ejecución de 4 horas cuesta $3,56 y $2,00 con esas tarifas (solo aritmética, no se midió ninguna ejecución). Consulta [fine-tuning por menos de $1 por hora](/es/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) para 
+- Runpod Serverless usa por defecto 0 workers activos y documenta un worker de vLLM con API compatible con OpenAI. Sus docs indican que los workers se facturan desde que arrancan, incluido el tiempo en que un handler carga el modelo; PromptQuorum no midió arranques en frío.
+- DigitalOcean lista un centro de datos de GPU en Ámsterdam (AMS3) y un DPA que cubre el RGPD; Cherry Servers lista Lituania, Estocolmo, Ámsterdam y Fráncfort. UpCloud lista instancias de GPU spot en un centro de datos de Helsinki y factura en euros. Contexto: [GPU en la nube en la UE y RGPD](/es/loca
+- Los docs de Clore.ai listan depósitos en CLORE, BTC, USDT y USDC. Los docs de facturación de Vast.ai listan cripto vía BitPay y Crypto.com, y Cherry Servers lista cripto entre más de 20 métodos de pago. Comprueba antes el depósito mínimo y la red.
+- **Solo se rellenan los precios leídos en la página oficial de cada proveedor (2026-12-23; Vultr 2026-11-22); todo lo demás dice "no listado".** "No listado" significa que la página no mostraba precio para esa GPU o no se pudo leer, no que el proveedor no la ofrezca. Los precios son precios de lista 
+- 2,019 €/h (lista de espera)
+- **Runpod:** página de precios (actualizada el 15 de diciembre de 2026 según la página): RTX 4090 $0,89/h, A100 PCIe 80 GB $2,09/h (A100 SXM $2,19/h), H100 SXM $4,39/h (H100 PCIe $2,89/h) por pod; Serverless lista A100 80 GB a $2,99/h. La página no muestra precios de Community Cloud, y sus docs indic
+- **Database Mart:** los precios son mensuales: A100 80 GB $1.559 y H100 $2.099 al mes según la lectura del 2026-12-23. **Cherry Servers** y **UpCloud** facturan en euros en sus páginas.
+- Todas las celdas se leyeron el 2026-12-23. Los precios cambian a menudo; abre la página del proveedor antes de depositar.
+- **Clore.ai:** sus [docs](https://docs.clore.ai/help/faq) (leídos el 2026-12-23) describen servidores "owned and operated by individual hosts around the world" (propiedad de hosts individuales de todo el mundo y operados por ellos). Los docs no indican ninguna garantía de seguridad ni privacidad para
+- **Runpod:** Secure Cloud funciona en centros de datos T3/T4; Community Cloud usa proveedores de cómputo individuales verificados, y sus docs no describen la seguridad de Community Cloud. Sus docs indican ahora que Runpod ya no acepta nuevos hosts para Community Cloud; los recursos existentes de Comm
+- **Alquilar gana para picos de uso, experimentos y fine-tunings puntuales; tener tu propia GPU tiende a ganar cuando una GPU trabaja la mayoría de las horas de la mayoría de los días.** El punto de equilibrio depende de tu tarifa por hora, de la utilización y del coste de la electricidad: divide el p
+- [Hostinger GPU hosting](https://www.hostinger.com/es/gpu-hosting)
+- Alojamiento de GPU con créditos por hora
+- Opciones locales: Japón, Corea y Alemania
+- **Tres proveedores con base en Japón, Corea y Alemania, cada uno leído en su propia página el 2026-12-23.** PromptQuorum no ha probado ninguno; los precios son precios de lista de las páginas enlazadas y pueden cambiar.
+- **Hetzner (Alemania):** su [página GEX45](https://www.hetzner.com/de/dedicated-rootserver/gex44) lista un servidor dedicado con NVIDIA RTX PRO 4000 Blackwell SFF (24 GB) a 214,00 € al mes o 0,3429 € por hora, sin IVA, más 209 € de alta única.
+- **Sakura Internet (Japón):** su [página Koukaryoku](https://www.sakura.ad.jp/koukaryoku/) lista un plan de contenedores desde 0,016 yenes por segundo (57,6 yenes por hora) y un plan de servidor virtual desde 481 yenes por hora, ambos con impuestos incluidos. La página no asocia esos precios a un mod
+- **NAVER Cloud (Corea):** su [página GPU Server](https://www.ncloud.com/product/compute/gpuServer) lista un servidor L40S de 48 GB a 4.309 wones por hora y un servidor L4 de 24 GB a 1.447 wones por hora, sin IVA, con facturación por hora o por mes. La página no muestra precio de H100 ni de A100.
+- Un modelo de 7B en Q4 necesita unos 5,5 a 6 GB de VRAM, así que una tarjeta de 24 GB sobra. El precio de 24 GB más bajo leído en la página de un proveedor para esta comparativa es Runpod (RTX A5000 a $0,27 por hora, RTX 3090 a $0,50 y RTX 4090 a $0,89 por pod, leídos el 2026-12-23). La web de Vast.a
+- Runpod es una nube gestionada con Pods, Serverless y un worker de vLLM documentado; Vast.ai es un marketplace donde hosts individuales fijan los precios y aportan el hardware, con niveles bajo demanda, interrumpibles y reservados. Runpod es más sencillo para empezar y sus precios se pudieron leer; V
+- Clore.ai es un marketplace donde, según sus [docs](https://docs.clore.ai/help/faq) (leídos el 2026-12-23), los servidores son propiedad de hosts individuales y los operan ellos, los pagos están denominados en cripto y no se indica ninguna garantía de seguridad para los datos del lado del host. Los m
+- DigitalOcean lista un centro de datos de GPU en Ámsterdam (AMS3) y un acuerdo de tratamiento de datos que cubre el RGPD; Cherry Servers lista centros de datos en Lituania, Estocolmo, Ámsterdam y Fráncfort. La página de GPU de UpCloud lista instancias spot en Helsinki y factura en euros; revisa direc
+- Runpod Serverless usa por defecto 0 workers activos y documenta un worker de vLLM con API compatible con OpenAI. Sus docs indican que los workers se facturan desde que arrancan, incluido el tiempo en que un handler carga el modelo. Runpod no publica tiempos de arranque en frío para un worker que no 
+- Los docs de Clore.ai listan depósitos en CLORE, BTC, USDT y USDC. Los docs de facturación de Vast.ai listan cripto vía BitPay y Crypto.com, y Cherry Servers lista cripto entre sus métodos de pago. Comprueba siempre la red y el depósito mínimo antes de enviar fondos, porque una red equivocada puede s
+- Sí, en una tarjeta con memoria suficiente. Un modelo de 70B en Q4 necesita unos 44 GB de VRAM, así que usa una tarjeta de 48 GB (justa) o una A100 u H100 de 80 GB. Runpod Serverless lista GPUs de 48 GB a $1,89 por hora y A100 de 80 GB a $2,99 por hora, leídos el 2026-12-23. La velocidad no se midió 
+- Varias páginas de proveedores generan los precios en vivo con JavaScript o bloquean la lectura automatizada, y esta página solo muestra un precio cuando se leyó en la página oficial del proveedor el 2026-12-23 (Vultr: 2026-11-22). "No listado" no significa que el proveedor no tenga esa GPU. Abre la 
+- ¿Qué deja fuera el precio por hora de una GPU?
+- El almacenamiento, el tiempo ocioso y la transferencia de datos pueden sumarse a la tarifa por hora. Los docs de Runpod listan el disco de contenedor a $0,10 por GB al mes, el disco de volumen a $0,10 por GB al mes en ejecución y $0,20 detenido, y ninguna tarifa de entrada ni de salida de datos. Dig
+- ¿Es más barato un servidor de GPU mensual que el alquiler por horas?
+- Divide el precio mensual por la tarifa por hora: el resultado son las horas en que ambos cuestan lo mismo. Para el GEX45 de Hetzner (214,00 € al mes o 0,3429 € por hora, sin IVA, más 209 € de alta) son unas 624 horas al mes. Por debajo, el alquiler por horas cuesta menos; por encima, el precio mensu
+- **PromptQuorum no probó esta comparativa de forma práctica.** PromptQuorum no alquiló GPUs, no ejecutó benchmarks ni midió velocidad, arranques en frío o fiabilidad para esta página. Se basa en las páginas de precios y la documentación de cada proveedor, leídas el 2026-12-23, y en los seis análisis 
+- **No verificado:** precios en vivo de los marketplaces (Vast.ai, Clore.ai), tarifas por hora de GPU de Novita AI (solo en su consola), cualquier precio de Vultr el 2026-12-23 (su página devolvió un error de acceso; se mantiene la lectura del 2026-11-22), las ubicaciones de centros de datos de Cherry
+- **Base de las elecciones:** datos declarados por los proveedores y leídos el 2026-12-23, y valoración de PromptQuorum, no pruebas prácticas. El aviso que se muestra en esta página explica cómo se tratan sus enlaces.
+- Criterios utilizados: modelo de facturación, precio de entrada leído, origen del hardware, regiones documentadas y riesgo.
+- Comparativa de once proveedores de GPU en la nube para LLMs de pesos abiertos: facturación, precios de entrada leídos el 2026-12-23, riesgo de hosts comunitarios, opciones en la UE y qué proveedor encaja con cada carga de trabajo.
+- NVIDIA RTX PRO 4000 Blackwell
+- クラウドGPU比較2026：Runpod・Vast.ai
+- クラウドGPUプロバイダーの選び方は用途によって変わります。秒単位課金のPodとServerless（Runpod）、個人間マーケットプレイス（Vast.ai、Clore.ai）、モデルAPI（Novita AI）、データセンターのGPUサーバー（Vultr、DigitalOcean、UpCloud、Cherry Servers、Database Mart）のどれが合うかを見ます。このページでは11社を、課金方式、最低価格、ハードウェアの出どころ、リスクの観点で比較しています。情報は各社の公式料金ページとドキュメントに基づき、2026年12月23日に読み取りました（Vultrのみ、同日にページ
+- クラウドGPUプロバイダー2026を比較：Runpod、Vast.ai、Clore、Novita、Vultrなど。最低料金は2026年12月23日に読み取り、課金方式、リスク、EUの選択肢を解説。
+- オープンウェイトLLM向けクラウドGPU11社を比較：課金方式、2026年12月23日に読み取った最低価格、コミュニティホストのリスク、EUの選択肢、用途別のおすすめ。
+- **オープンウェイトLLMを動かすなら、まずRunpod（RTX 4090は料金ページで1時間0.89ドルから、2026年12月23日に読み取り）から始め、Vast.aiとClore.aiのホスト提供ティアは機密性のない作業に限り、データの所在が重要なときはデータセンター型を選んでください。** 公開ページに基づくPromptQuorumの評価で、実機テストではありません。
+- 唯一の正解はなく、用途に合わせて選びます。Runpodは最も幅広く使いやすい標準的な選択肢で、秒単位課金、PodとServerless、ドキュメント化されたvLLMワーカーが揃っています。Vast.aiとClore.aiは個々のホストがハードウェアを提供するマーケットプレイスで、安くなる可能性はありますが、ホスト提供ティアに機密データを置くのは避けるべきです（Vast.aiは別途Secure Cloudティアも掲載しています）。DigitalOceanとCherry Serversはリージョンが明記されたデータセンターのハードウェアを使っています。UpCloudもデータセンター型で、GPUプラ
+- この比較で各社ページから読み取れた24 GBの最安価格：RunpodのRTX A5000が1時間0.27ドル、RTX 4090は0.89ドル（料金ページ、2026年12月23日に読み取り）
+- EUのデータ：DigitalOceanはアムステルダムのデータセンター、Cherry Serversはリトアニア、ストックホルム、アムステルダム、フランクフルトを掲載（2026年11月22日に読み取り）、UpCloudはスポット用にヘルシンキを掲載
+- GPUではなくモデルAPI：Novita AIはトークン単位の価格を掲載（例：Qwen4 35B A3Bは100万トークンあたり入力0.057ドル／出力0.339ドル）
+- レンタルGPUではなくモデルAPIが欲しいならNovita AI（料金ページにトークン単位の価格を掲載）
+- EUのデータ：DigitalOcean（アムステルダム）、Cherry Servers（リトアニア、ストックホルム、アムステルダム、フランクフルト）、UpCloud（ヘルシンキのスポットインスタンス、ユーロ建て）
+- 国内の選択肢は各社の公式ページから読み取り：さくらインターネット（日本）、NAVER Cloud（韓国）、Hetzner（ドイツ）。別セクションで紹介
+- Vast.aiとClore.aiのリアルタイム価格、Novita AIのGPU料金、2026年12月23日時点のVultrなど一部の価格は公式ページで読み取れなかったため「not listed」と表記しています
+- **契約なしで特定のGPUを秒単位で借りたいならRunpod、安定性より価格を優先するならマーケットプレイス、データの所在、稼働の安定性、月額のサーバーが重要ならデータセンター型を選んでください。** PromptQuorumの評価であり、2026年12月23日に読み取った各社公開ページに基づくもので、実機テストではありません。\n\nRunpodは、ここで読み取れたGPU価格一覧が最も幅広く、掲載しているGPU全体にわたっています。Vast.aiとClore.aiは日によってはもっと安い可能性がありますが、リアルタイム価格は読み取れず、ハードウェアは個々のホストのものです。DigitalOc
+- **11社を1行ずつ並べ、種類、課金方式、読み取れた最安のGPU価格、向いている用途を示します。** 最低価格は2026年12月23日に各社の公式ページで読み取りました（Vultrは2026年11月22日）。「not verified」は、公式ページを読めなかったか、価格が載っていないことを意味します。価格は変わるため、入金前に必ず確認してください。
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- GPUはコンソールのみ。APIは100万トークン単位
+- 最低GPU価格/時（読取日 2026-12-23）
+- A16 16 GB $0.471から（2026-11-22）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- L4 24 GB €0.72（スポット€0.46）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- A2 16 GB €0.204から（ページはEUR表示）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 最低GPU価格/時（読取日 2026-12-23）
+- 時間単位なし。GPU VPS $129.00/月から
+- **見出しの最安値ではなく、用途に合わせてプロバイダーを選んでください。** 以下の事実は2026年12月23日に読み取った各社のページに基づき、選択はPromptQuorumの評価です。
+- 7B〜8BモデルのQ4は約5.5〜6 GBのVRAMが必要なので、24 GBのカードで十分です。RunpodはRTX A5000 24 GBをPodあたり1時間$0.27、RTX 3090を$0.50で掲載。APIが良ければ、Novitaはホスト型モデルのトークン単位の価格を掲載しています。
+- 70BモデルのQ4は約44 GBのVRAMが必要です。Runpod Serverlessは48 GB GPUを1時間$1.89、A100 80 GBを$2.99で掲載。Novitaはホスト型モデルを100万トークン単位で課金するため、必要なモデルの価格は料金ページで確認してください。
+- RunpodはRTX 4090をPodあたり1時間$0.89、RTX 3090を$0.50で掲載しており、4時間の実行はそれぞれ$3.56と$2.00です（計算のみで、実行は測定していません）。詳しい内訳は[1時間1ドル未満のファインチューニング](/ja/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)を参照してください。Vast.aiの中断可能な価格は確認できませんでした。
+- Runpod Serverlessはアクティブワーカー0が初期値で、OpenAI互換APIのvLLMワーカーがドキュメント化されています。ドキュメントによると、ワーカーは起動時から課金され、ハンドラーがモデルを読み込む時間も含まれます。PromptQuorumはコールドスタートを測定していません。
+- Clore.aiのドキュメントはCLORE、BTC、USDT、USDCの入金を掲載。Vast.aiの課金ドキュメントはBitPayとCrypto.com経由の暗号資産を掲載し、Cherry Serversは20種類以上の支払い方法に暗号資産を含めています。先に最低入金額とネットワークを確認してください。
+- **記入しているのは、各社の公式ページで読み取れた価格（2026年12月23日、Vultrのみ2026年11月22日）だけで、それ以外は「not listed」です。** 「not listed」は、そのGPUの価格がページに載っていないか、ページを読めなかったことを意味し、プロバイダーがそのGPUを扱っていないという意味ではありません。価格は各社の課金通貨（€表記以外はUSD）の定価で、VAT別です。時間単位の価格は、/moと記載のない限り、GPU1基あたり1時間です。マーケットプレイス（Vast.ai、Clore.ai）は、リアルタイム価格が動的に表示されるため載せていません。
+- **Runpod**の料金ページ（ページ記載の更新日は2026年12月15日）：RTX 4090は1時間$0.89、A100 PCIe 80 GBは$2.09（A100 SXMは$2.19）、H100 SXMは$4.39（H100 PCIeは$2.89）で、いずれもPodあたりです。ServerlessはA100 80 GBを$2.99で掲載しています。ページにCommunity Cloudの料金はなく、ドキュメントにはCommunity Cloudの新規ホストの受け入れを終了したと記載されています。
+- **Database Mart**の価格は月額で、2026年12月23日の読み取りではA100 80 GBが月額$1,559、H100が月額$2,099です。**Cherry Servers**と**UpCloud**はページ上でユーロ建てです。
+- すべての欄は2026年12月23日に読み取りました。価格は頻繁に変わるため、入金前に各社のページを開いてください。
+- **Clore.ai：** [ドキュメント](https://docs.clore.ai/help/faq)（2026年12月23日に読み取り）は、サーバーが「owned and operated by individual hosts around the world」（世界中の個々のホストによって所有・運用されている）と説明しています。ホスト側のデータに対するセキュリティやプライバシーの保証は記載がなく、サーバーがオフラインになった場合の部分的な補償は提供されることがあるが保証はない、とされ、チームが報告された問題を調査するとも記載されています。同じドキュメントによると、コンテナのデータは
+- **Runpod：** Secure CloudはT3/T4のデータセンターで稼働します。Community Cloudは審査済みの個人のコンピュート提供者を使い、ドキュメントはCommunity Cloudのセキュリティについて説明していません。ドキュメントには、RunpodはCommunity Cloudの新規ホストを受け付けておらず、既存のCommunity Cloudリソースは引き続き利用できると記載されています。
+- **バースト的な利用、実験、1回限りのファインチューニングにはレンタルが向き、GPUがほとんどの日にほとんどの時間動いているなら、所有のほうが有利になりがちです。** 損益分岐点は、時間あたりの料金、稼働率、電気代で決まります。サーバーの月額を時間単価で割ると、両者が同じ費用になる時間数が出ます。Hetznerは、GEX45を月額€214.00または1時間€0.3429（VAT別、初期費用€209別）で掲載しており、€214.00 ÷ €0.3429は約624時間です。月にそれ以上動かすGPUは月額のほうが安くなります。自分の数字は[購入とレンタルのコスト計算ツール](/ja/local-ll
+- [Hostinger GPUホスティング](https://www.hostinger.com/jp/gpu-hosting)
+- **日本、韓国、ドイツに拠点を置く3社を、2026年12月23日に各社の公式ページから読み取りました。** PromptQuorumはいずれも試していません。価格はリンク先ページの定価で、変わることがあります。
+- **さくらインターネット（日本）：** [高火力のページ](https://www.sakura.ad.jp/koukaryoku/)は、コンテナ型プランを0.016円/秒（57.6円/時間）から、仮想サーバー型プランを481円/時間からと掲載しており、いずれも税込です。ページはこれらの価格を特定のGPUモデルとは結び付けておらず、ベアメタルサーバーは要問い合わせで、国内のデータセンターを説明しています。
+- **NAVER Cloud（韓国）：** [GPU Serverのページ](https://www.ncloud.com/product/compute/gpuServer)は、L40S 48 GBサーバーを1時間4,309ウォン、L4 24 GBサーバーを1時間1,447ウォンと掲載しており、VAT別で、時間課金または月額課金です。H100とA100の価格はページに載っていません。
+- **Hetzner（ドイツ）：** [GEX45のページ](https://www.hetzner.com/de/dedicated-rootserver/gex44)は、NVIDIA RTX PRO 4000 Blackwell SFF（24 GB）を搭載した専用サーバーを月額€214.00または1時間€0.3429（VAT別）、初期費用€209別で掲載しています。
+- 7BモデルのQ4は約5.5〜6 GBのVRAMが必要なので、24 GBのカードで十分です。この比較で各社ページから読み取れた24 GBの最安値はRunpodで、RTX A5000がPodあたり1時間0.27ドル、RTX 3090が0.50ドル、RTX 4090が0.89ドルです（2026年12月23日に読み取り）。Vast.aiのサイトは中断可能な価格をオンデマンドより大幅に安く掲載していますが、ここでは読み取れませんでした。回答だけが必要なら、Novita AIは料金ページでトークン単位の価格を掲載しているモデルAPIです。
+- RunpodはPod、Serverless、ドキュメント化されたvLLMワーカーを備えたマネージドクラウドです。Vast.aiは個々のホストが価格を決めてハードウェアを提供するマーケットプレイスで、オンデマンド、中断可能、予約のティアがあります。Runpodのほうが始めやすく、価格を読み取れました。Vast.aiは安くなる可能性がありますが、ホストによって差があります。この2社の詳しい比較は[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)を参照してください。
+- Clore.aiは、[ドキュメント](https://docs.clore.ai/help/faq)（2026年12月23日に読み取り）によれば、サーバーが個々のホストによって所有・運用され、支払いは暗号資産建てで、ホスト側のデータに対するセキュリティの保証は記載されていないマーケットプレイスです。同じドキュメントによると、コンテナのデータは注文が終了すると失われ、サーバーがオフラインになった場合の補償は保証されませんが、チームは報告された問題を調査するとされています。PromptQuorumは監査していません。機密データは置かず、[Clore.aiレビュー](/ja/power-local-
+- DigitalOceanはアムステルダム（AMS3）のGPUデータセンターと、GDPRに対応するデータ処理契約を掲載しています。Cherry Serversはリトアニア、ストックホルム、アムステルダム、フランクフルトのデータセンターを掲載しています。UpCloudのGPUページはヘルシンキのスポットインスタンスとユーロ建ての課金を掲載しています。条件は直接確認してください。データセンターの場所だけで、運用がコンプライアンスに適合するわけではありません。[EUのクラウドGPUとGDPR](/ja/local-llms/eu-cloud-gpu-gdpr-2026)を参照してください。これは法的助
+- Runpod Serverlessはアクティブワーカー0が初期値で、OpenAI互換APIのvLLMワーカーがドキュメント化されています。ドキュメントによると、ワーカーは起動時から課金され、ハンドラーがモデルを読み込む時間も含まれます。Runpodは、事前にウォームアップしていないワーカーのコールドスタート時間を公開しておらず、PromptQuorumも測定していません。
+- Clore.aiのドキュメントはCLORE、BTC、USDT、USDCの入金を掲載しています。Vast.aiの課金ドキュメントはBitPayとCrypto.com経由の暗号資産を、Cherry Serversは支払い方法の中に暗号資産を掲載しています。ネットワークを間違えると資金を取り戻せない場合があるため、送金前に必ずネットワークと最低入金額を確認してください。
+- 十分なメモリのあるカードなら動かせます。70BモデルのQ4は約44 GBのVRAMが必要なので、48 GBのカード（余裕はわずか）か、80 GBのA100またはH100を使ってください。Runpod Serverlessは、2026年12月23日の読み取り時点で48 GB GPUを1時間1.89ドル、A100 80 GBを1時間2.99ドルで掲載しています。このページでは速度は測定していません。
+- いくつかのプロバイダーのページは、リアルタイム価格をJavaScriptで表示するか、自動での読み取りをブロックしています。このページは、2026年12月23日に各社の公式ページで読み取れた場合にだけ価格を載せています（Vultrは2026年11月22日）。「not listed」は、そのGPUを扱っていないという意味ではありません。最新の料金は各社のページで確認してください。
+- ストレージ、アイドル時間、データ転送が時間単価に上乗せされることがあります。Runpodのドキュメントでは、コンテナディスクが月額1GBあたり$0.10、ボリュームディスクが稼働中は月額1GBあたり$0.10、停止中は$0.20で、データの受信・送信料金はありません。DigitalOceanは、電源を切ったGPU Dropletも課金されると記載しています。プロバイダーを比べる前に、これらを時間単価に加えてください。
+- 月額を時間単価で割ると、両者が同じ費用になる時間数が出ます。HetznerのGEX45（月額€214.00または1時間€0.3429、VAT別、初期費用€209別）では約624時間です。それ未満なら時間貸しのほうが安く、それ以上なら月額のほうが安くなります。プロバイダーやGPUが異なる場合は、この方法では比べられません。
+- **この比較はPromptQuorumが実機でテストしたものではありません。** このページのために、PromptQuorumはGPUを借りておらず、ベンチマークも、速度、コールドスタート、信頼性の測定もしていません。内容は、2026年12月23日に読み取った各社の公式料金ページとドキュメント、および上でリンクした6件のプロバイダーレビューに基づいています。
+- **未確認：** マーケットプレイスのリアルタイム価格（Vast.ai、Clore.ai）、Novita AIのGPU時間単価（コンソールのみ）、2026年12月23日時点のVultrの価格（ページがアクセスエラーを返したため、2026年11月22日の読み取りを維持）、2026年12月23日時点のCherry Serversのデータセンター所在地、LumaDockの時間課金。これらのページはブロックされているか、価格が動的に表示されるか、記載がありません。
+- **選定の根拠：** 2026年12月23日に読み取った各社公表の事実とPromptQuorumの評価であり、実機テストではありません。このページに表示される開示が、リンクの扱いを説明しています。
+- 評価基準：課金モデル、読み取れた最低価格、ハードウェアの出どころ、記載されたリージョン、リスク。
+- オープンウェイトLLM向けクラウドGPUプロバイダー11社の比較：課金方式、2026年12月23日に読み取った最低価格、コミュニティホストのリスク、EUの選択肢、用途別の選び方。
+- NVIDIA RTX PRO 4000 Blackwell
+- 合适的云 GPU 服务商取决于工作负载：按秒计费的 Pod 和 Serverless（Runpod）、点对点市场（Vast.ai、Clore.ai）、模型 API（Novita AI），或数据中心 GPU 服务器（Vultr、DigitalOcean、UpCloud、Cherry Servers、Database Mart）。本页对比 11 家服务商的计费方式、入门价格、硬件来源和风险，数据取自各服务商自己的定价页和文档，读取于 2026-12-23（Vultr 为读取于 2026-11-22，因为其页面在 2026-12-23 返回了访问错误）。凡是无法在官方页面读到的价格，表中都会如实注明
+- 2026 年云 GPU 服务商对比：Runpod、Vast.ai、Clore、Novita、Vultr 等。入门价读取于 2026-12-23，含计费、风险与欧盟选项。
+- 面向开源权重 LLM 的 11 家云 GPU 服务商对比：计费方式、读取于 2026-12-23 的入门价格、社区主机风险、欧盟选项，以及按工作负载如何选择。
+- **运行开源权重 LLM，先从 Runpod 开始（其定价页列出 RTX 4090 每小时 $0.89 起，读取于 2026-12-23）；Vast.ai 和 Clore.ai 的主机层级只用于不敏感的任务，数据位置重要时选数据中心服务商。** 这是 PromptQuorum 依据公开页面的评估，不是实机测试。
+- 没有唯一最佳的服务商，选择取决于工作负载。Runpod 是覆盖面最广的默认选项：按秒计费、提供 Pod 和 Serverless，并有文档完备的 vLLM 工作节点。Vast.ai 和 Clore.ai 是由个人主机提供硬件的市场，价格可能更低，但其主机自供层级不应存放敏感数据（Vast.ai 另有文档说明的 Secure Cloud 层级）。DigitalOcean 和 Cherry Servers 使用数据中心硬件，并公布了所在区域；UpCloud 同样是数据中心服务商，以欧元列出 GPU 套餐，并在赫尔辛基提供 Spot 实例。Novita AI 除 GPU 外还提供模型 API。下列价
+- 本次对比中在服务商页面读到的最低 24 GB 价格：Runpod RTX A5000，$0.27/小时；RTX 4090 为 $0.89/小时（定价页，读取于 2026-12-23）
+- 欧盟数据：DigitalOcean 列出阿姆斯特丹数据中心，Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福（读取于 2026-11-22），UpCloud 的 Spot 列出赫尔辛基
+- 用模型 API 代替 GPU：Novita AI 列出按 token 计价，例如 Qwen4 35B A3B 为每 100 万 token 输入 $0.057、输出 $0.339
+- LLM 工作的默认选择：Runpod，其定价页列出 RTX 4090 每个 Pod 为 $0.89/小时，读取于 2026-12-23；该页面没有列出 Community Cloud 价格
+- 如果想要的是模型 API（定价页列出按 token 计价）而不是租用 GPU，选 Novita AI
+- 欧盟数据：DigitalOcean（阿姆斯特丹）、Cherry Servers（立陶宛、斯德哥尔摩、阿姆斯特丹、法兰克福）和 UpCloud（赫尔辛基的 Spot 实例，以欧元计费）
+- 本地选项均读自各家自己的页面：樱花互联网 Sakura Internet（日本）、NAVER Cloud（韩国）和 Hetzner（德国），见单独一节
+- 若干价格（Vast.ai 和 Clore.ai 的实时报价、Novita AI 的 GPU 费率、2026-12-23 的 Vultr）无法在官方页面读到，标为“未列出”
+- **想按秒租用指定 GPU 且无需合同，选 Runpod；只有价格比稳定性更重要时才选市场型平台；数据位置、在线时间或按月服务器很重要时，选数据中心服务商。** 这是 PromptQuorum 的评估，依据是 2026-12-23 读取的服务商公布页面，而非实机测试。\n\nRunpod 是这里读到的 GPU 价格清单最全的一家，覆盖所列各款 GPU。Vast.ai 和 Clore.ai 在某一天可能更便宜，但其实时价格无法读取，且硬件来自个人主机。DigitalOcean、Vultr 和 UpCloud 出售数据中心 GPU 服务器，DigitalOcean、Cherry Servers 的
+- **11 家服务商，每家一行：类型、计费方式、能读到的最低 GPU 价格，以及适用场景。** 入门价格读取于 2026-12-23（Vultr 为 2026-11-22），来自各服务商自己的页面；“未核实”表示官方页面无法读取或没有显示价格。价格会变动，充值前请再确认。
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- A16 16 GB 起价 $0.471（2026-11-22）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- L4 24 GB €0.72（Spot €0.46）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- A2 16 GB 起价 €0.204（页面为欧元）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- 入门 GPU/小时（读取日期 2026-12-23）
+- **按工作负载选服务商，而不是只看最低的标价。** 下列事实来自 2026-12-23 读取的服务商页面；推荐为 PromptQuorum 的评估。
+- Q4 量化的 7B–8B 模型约需 5.5–6 GB 显存，24 GB 显卡绰绰有余；Runpod 列出 RTX A5000 24 GB 每个 Pod $0.27/小时，RTX 3090 为 $0.50/小时。如果更想用 API，Novita 列出了托管模型的按 token 价格。
+- Q4 量化的 70B 模型约需 44 GB 显存。Runpod Serverless 列出 48 GB GPU 为 $1.89/小时，A100 80 GB 为 $2.99/小时；Novita 按每百万 token 对托管模型计费，请在其定价页查看所需模型的价格。
+- Runpod 列出 RTX 4090 每个 Pod $0.89/小时、RTX 3090 为 $0.50/小时；按此费率，4 小时的任务分别约 $3.56 和 $2.00（仅为算术，并未实测）。完整成本明细见[每小时 $1 以内的微调方案](/zh/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)。Vast.ai 可中断实例的价格无法核实。
+- Runpod Serverless 默认 0 个活跃工作节点，并有文档说明带 OpenAI 兼容 API 的 vLLM 工作节点。其文档称工作节点从启动起计费，包括处理程序加载模型的时间；PromptQuorum 没有测量冷启动。
+- DigitalOcean 列出阿姆斯特丹（AMS3）GPU 数据中心和涵盖 GDPR 的 DPA；Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福。UpCloud 列出赫尔辛基数据中心的 Spot GPU 实例，并以欧元计费。背景见[欧盟云 GPU 与 GDPR](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。
+- Clore.ai 文档列出 CLORE、BTC、USDT 和 USDC 充值。Vast.ai 计费文档列出通过 BitPay 和 Crypto.com 的加密货币，Cherry Servers 在 20 多种支付方式中列有加密货币。请先确认最低充值额和网络。
+- **只填入在服务商自己的官方页面上读到的价格（2026-12-23；Vultr 为 2026-11-22）；其余一律标为“未列出”。** “未列出”表示页面没有显示该 GPU 的价格或无法读取，并不表示该服务商没有这款 GPU。价格为各服务商计费币种的标价（未标 € 的为美元），不含增值税。除非标注 /月，小时价格均为每块 GPU 每小时的价格。市场型平台（Vast.ai、Clore.ai）因实时价格由页面动态渲染，故未列出。
+- **Runpod** 定价页（页面注明更新于 2026 年 12 月 15 日）：RTX 4090 $0.89/小时，A100 PCIe 80 GB $2.09/小时（A100 SXM $2.19/小时），H100 SXM $4.39/小时（H100 PCIe $2.89/小时），均为每个 Pod；Serverless 列出 A100 80 GB 为 $2.99/小时。该页面没有显示 Community Cloud 价格，其文档称 Runpod 不再接受新的 Community Cloud 主机。
+- **Database Mart** 的价格按月计：2026-12-23 读取时 A100 80 GB 为每月 $1,559，H100 为每月 $2,099。**Cherry Servers** 和 **UpCloud** 在其页面上以欧元计费。
+- 所有数据读取于 2026-12-23。价格变动频繁；充值前请打开服务商页面确认。
+- **Clore.ai：** 其[文档](https://docs.clore.ai/help/faq)（读取于 2026-12-23）称服务器“owned and operated by individual hosts around the world”（由全球各地的个人主机拥有并运营）。文档没有对主机端数据作出安全或隐私保证，称服务器离线时可能提供部分补偿但不保证，并称团队会调查所报告的问题。同一文档称，订单结束后，容器数据会丢失。
+- **Runpod：** Secure Cloud 运行在 T3/T4 数据中心；Community Cloud 使用经审核的个人算力提供者，其文档没有描述 Community Cloud 的安全性。其文档现称 Runpod 不再接受新的 Community Cloud 主机；现有的 Community Cloud 资源仍可使用。
+- **突发任务、实验和一次性微调适合租用；当一块 GPU 几乎每天大部分时间都在运行时，自有往往更划算。** 盈亏平衡点取决于你的小时费率、利用率和电费：用服务器的月费除以小时费率，得到两者花费相同的小时数。Hetzner 列出 GEX45 为每月 €214.00 或每小时 €0.3429（不含增值税，另加 €209 一次性开通费），€214.00 ÷ €0.3429 约为 624 小时；每月运行时间超过这个数的 GPU，按月付费更划算。请用[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)算一算自己
+- [Hostinger GPU hosting](https://www.hostinger.com/gpu-hosting)
+- **三家分别立足日本、韩国和德国的服务商，均于 2026-12-23 读自各自的页面。** PromptQuorum 没有测试过其中任何一家；价格为所链接页面的标价，可能变动。
+- **樱花互联网 Sakura Internet（日本）：** 其[高火力页面](https://www.sakura.ad.jp/koukaryoku/)列出容器型套餐 0.016 日元/秒（57.6 日元/小时）起，以及虚拟服务器型套餐 481 日元/小时起，均含税。该页面没有把这些价格对应到某一款 GPU，裸金属服务器需咨询，并介绍了日本国内的数据中心。
+- **NAVER Cloud（韩国）：** 其 [GPU Server 页面](https://www.ncloud.com/product/compute/gpuServer)列出 L40S 48 GB 服务器每小时 4,309 韩元、L4 24 GB 服务器每小时 1,447 韩元，不含增值税，可按小时或按月计费。页面没有显示 H100 和 A100 的价格。
+- **Hetzner（德国）：** 其 [GEX45 页面](https://www.hetzner.com/de/dedicated-rootserver/gex44)列出搭载 NVIDIA RTX PRO 4000 Blackwell SFF（24 GB）的专用服务器，每月 €214.00 或每小时 €0.3429，不含增值税，另加 €209 一次性开通费。
+- Q4 量化的 7B 模型约需 5.5 到 6 GB 显存，24 GB 显卡绰绰有余。本次对比中在服务商页面读到的 24 GB 最低价是 Runpod（RTX A5000 每个 Pod 每小时 $0.27，RTX 3090 为 $0.50，RTX 4090 为 $0.89，读取于 2026-12-23）。Vast.ai 官网宣称可中断实例价格明显低于按需价格，本次无法读取。如果你只需要得到回答，Novita AI 提供模型 API，其定价页列出按 token 计价。
+- Runpod 是托管云，提供 Pod、Serverless 和有文档说明的 vLLM 工作节点；Vast.ai 是个人主机自行定价并提供硬件的市场，分按需、可中断和预留几层。Runpod 上手更简单，价格能读到；Vast.ai 可能更便宜，但因主机而异。这一组的详细对比见 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- 据其[文档](https://docs.clore.ai/help/faq)（读取于 2026-12-23），Clore.ai 是一个市场，服务器由个人主机拥有并运营，支付以加密货币计价，且没有对主机端数据作出安全保证。同一文档称，订单结束后容器数据会丢失，服务器离线时的补偿也不保证，不过团队会调查所报告的问题。PromptQuorum 没有审计过它；请不要把敏感数据放在上面，并阅读 [Clore.ai 评测](/zh/power-local-llm/clore-ai-review)。
+- DigitalOcean 列出阿姆斯特丹（AMS3）GPU 数据中心和涵盖 GDPR 的数据处理协议；Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福的数据中心。UpCloud 的 GPU 页面列出赫尔辛基的 Spot 实例并以欧元计费；请直接核对其条款。仅有数据中心位置并不能使部署合规；请参阅[欧盟云 GPU 与 GDPR](/zh/local-llms/eu-cloud-gpu-gdpr-2026)。这不构成法律意见；请核对服务商的数据处理条款，并咨询你的数据保护官。
+- Runpod Serverless 默认 0 个活跃工作节点，并有文档说明带 OpenAI 兼容 API 的 vLLM 工作节点。其文档称工作节点从启动起计费，包括处理程序加载模型的时间。Runpod 没有公布未预热工作节点的冷启动时间，PromptQuorum 也没有测量过。
+- Clore.ai 文档列出 CLORE、BTC、USDT 和 USDC 充值。Vast.ai 计费文档列出通过 BitPay 和 Crypto.com 的加密货币，Cherry Servers 在其支付方式中列有加密货币。转账前务必确认网络和最低充值额，因为网络选错可能无法找回。
+- 可以，前提是显卡内存足够。Q4 量化的 70B 模型约需 44 GB 显存，因此要用 48 GB 显卡（比较紧张）或 80 GB 的 A100 或 H100。Runpod Serverless 列出 48 GB GPU 为每小时 $1.89，A100 80 GB 为每小时 $2.99，读取于 2026-12-23。本页没有测量速度。
+- 有些服务商页面用 JavaScript 渲染实时价格，或拦截自动读取；本页只在 2026-12-23 于服务商自己的官方页面上读到价格时才会列出（Vultr 为 2026-11-22）。“未列出”并不表示服务商没有该 GPU。请打开服务商页面查看当前费率。
+- 存储、空闲时间和数据传输可能会加到小时费率之上。Runpod 文档列出容器磁盘每月每 GB $0.10，卷磁盘运行时每月每 GB $0.10、停止时 $0.20，并且没有入站或出站流量费。DigitalOcean 称已关机的 GPU Droplet 仍会计费。比较服务商之前，请把这些费用加到小时价格上。
+- 用月费除以小时费率，得到的就是两者花费相同的小时数。以 Hetzner 的 GEX45（每月 €214.00 或每小时 €0.3429，不含增值税，另加 €209 开通费）为例，约为每月 624 小时。低于这个时长，按小时租更便宜；高于它，按月更便宜。不同的服务商和 GPU 不能这样直接比较。
+- **PromptQuorum 没有对这一对比进行实机测试。** 本页没有租用 GPU，也没有运行基准测试，或测量速度、冷启动和可靠性。内容依据各服务商自己的定价页和文档（读取于 2026-12-23），以及上文链接的六篇服务商评测。
+- **未核实：** 市场型平台（Vast.ai、Clore.ai）的实时价格、Novita AI 的 GPU 小时费率（仅在其控制台显示）、2026-12-23 的任何 Vultr 价格（其页面返回访问错误，保留 2026-11-22 的读取结果）、2026-12-23 的 Cherry Servers 数据中心所在地，以及 LumaDock 的按小时计费；这些页面被拦截、动态渲染价格或没有说明。
+- **推荐依据：** 2026-12-23 读取的服务商自述事实和 PromptQuorum 的评估，而非实机测试。本页显示的披露说明了其中链接的处理方式。
+- 采用的标准：计费模式、读到的入门价格、硬件来源、已公布的区域和风险。
+- 面向开源权重 LLM 的 11 家云 GPU 服务商对比：计费方式、读取于 2026-12-23 的入门价格、社区主机风险、欧盟选项，以及哪家服务商适合哪种工作负载。
+- NVIDIA RTX PRO 4000 Blackwell
+- GPU 클라우드 추천 2026: Runpod·Vast.ai 가격 비교
+- 적합한 클라우드 GPU 제공업체는 작업 유형에 따라 달라집니다. 초 단위 과금의 Pod와 Serverless(Runpod), 개인 간 마켓플레이스(Vast.ai, Clore.ai), 모델 API(Novita AI), 데이터 센터 GPU 서버(Vultr, DigitalOcean, UpCloud, Cherry Servers, Database Mart) 중에서 고르게 됩니다. 이 페이지는 11개 제공업체를 과금 방식, 시작 가격, 하드웨어 출처, 위험 요소로 비교하며, 각 제공업체의 공식 가격 페이지와 문서를 2026-12-23에 읽은 
+- GPU 클라우드 추천 2026: Runpod, Vast.ai, Clore, Novita, Vultr 가격 비교. 2026-12-23에 읽은 시작 가격, 과금 방식, 위험, EU 옵션.
+- 오픈 웨이트 LLM용 클라우드 GPU 제공업체 11곳 비교: 과금 방식, 2026-12-23에 읽은 시작 가격, 커뮤니티 호스트 위험, EU 옵션, 작업별 추천.
+- **오픈 웨이트 LLM을 돌린다면 Runpod로 시작하십시오(가격 페이지 기준 RTX 4090 시간당 $0.89부터, 2026-12-23에 읽음). Vast.ai와 Clore.ai의 호스트 티어는 비민감 작업에만 쓰고, 데이터 위치가 중요하면 데이터 센터 제공업체를 고르십시오.** 공개 페이지를 바탕으로 한 PromptQuorum의 평가이며 직접 테스트한 결과는 아닙니다.
+- 하나의 최고 제공업체는 없으며, 작업 유형에 따라 적합한 곳이 달라집니다. Runpod는 초 단위 과금, Pod와 Serverless, 문서화된 vLLM 워커를 갖춘 가장 폭넓은 기본 선택지입니다. Vast.ai와 Clore.ai는 개별 호스트가 하드웨어를 제공하는 마켓플레이스라서 더 저렴할 수 있지만 호스트 제공 티어에는 민감한 데이터를 두어서는 안 됩니다(Vast.ai는 별도의 Secure Cloud 티어도 문서화하고 있습니다). DigitalOcean과 Cherry Servers는 리전이 문서화된 데이터 센터 하드웨어를 운영합
+- 이 비교를 위해 제공업체 페이지에서 읽은 가장 낮은 24 GB 가격: Runpod RTX A5000 시간당 $0.27, RTX 4090 시간당 $0.89 (가격 페이지, 2026-12-23에 읽음)
+- EU 데이터: DigitalOcean은 암스테르담 데이터 센터, Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트를 게재합니다(2026-11-22에 읽음). UpCloud는 스팟용으로 헬싱키를 게재합니다
+- GPU 대신 모델 API: Novita AI는 토큰당 가격을 게재합니다(예: Qwen4 35B A3B는 입력 100만 토큰당 $0.057, 출력 100만 토큰당 $0.339)
+- LLM 작업의 기본 선택: Runpod. 2026-12-23에 읽은 가격 페이지 기준 RTX 4090은 Pod당 시간당 $0.89이며, 이 페이지에는 Community Cloud 가격이 없습니다
+- 대여 GPU 대신 모델 API가 필요하다면 Novita AI(가격 페이지에 토큰당 가격 게재)가 적합합니다
+- EU 데이터: DigitalOcean(암스테르담), Cherry Servers(리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트), UpCloud(헬싱키 스팟 인스턴스, 유로 과금)
+- 현지 옵션은 각사 공식 페이지에서 읽음: 네이버클라우드(NAVER Cloud, 한국), 사쿠라인터넷(일본), Hetzner(독일). 별도 섹션에서 소개합니다
+- Vast.ai와 Clore.ai의 실시간 가격, Novita AI의 GPU 요금, 2026-12-23의 Vultr 등 일부 가격은 공식 페이지에서 읽지 못해 "미기재"로 표시했습니다
+- **계약 없이 특정 GPU를 초 단위로 빌리려면 Runpod를, 예측 가능성보다 가격이 중요할 때만 마켓플레이스를, 데이터 위치와 가동 시간 또는 월 단위 서버가 중요하면 데이터 센터 제공업체를 고르십시오.** PromptQuorum의 평가이며, 2026-12-23에 읽은 제공업체 공개 페이지를 근거로 하고 직접 테스트한 결과는 아닙니다.\n\nRunpod는 여기서 읽은 GPU 가격 목록이 가장 넓으며 나열된 GPU 전반을 포함합니다. Vast.ai와 Clore.ai는 어떤 날에는 더 저렴할 수 있지만 실시간 가격을 읽지 못했고, 
+- **제공업체 11곳을 한 행씩 정리했습니다. 유형, 과금 방식, 읽은 가장 저렴한 GPU 가격, 적합한 용도입니다.** 시작 가격은 2026-12-23에 각 제공업체의 공식 페이지에서 읽었으며(Vultr는 2026-11-22), "미확인"은 공식 페이지를 읽지 못했거나 가격이 표시되지 않았다는 뜻입니다. 가격은 바뀌므로 입금하기 전에 확인하십시오.
+- GPU는 콘솔에서만, API는 100만 토큰당
+- A16 16 GB $0.471부터 (2026-11-22)
+- L4 24 GB €0.72 (스팟 €0.46)
+- A2 16 GB €0.204부터 (페이지는 EUR)
+- 시간 단위 없음, GPU VPS 월 $129.00부터
+- **가장 낮은 표시 가격이 아니라 작업에 맞는 제공업체를 고르십시오.** 아래 사실은 2026-12-23에 읽은 제공업체 페이지에서 가져왔으며, 추천은 PromptQuorum의 평가입니다.
+- Q4 기준 7B–8B 모델은 VRAM이 약 5.5–6 GB 필요하므로 24 GB 카드면 충분하며, Runpod는 RTX A5000 24 GB를 Pod당 시간당 $0.27, RTX 3090을 $0.50으로 게재합니다. API를 선호한다면 Novita가 호스팅 모델의 토큰당 가격을 게재합니다.
+- Q4 기준 70B 모델은 VRAM이 약 44 GB 필요합니다. Runpod Serverless는 48 GB GPU를 시간당 $1.89, A100 80 GB를 시간당 $2.99로 게재하고, Novita는 호스팅 모델을 100만 토큰 단위로 과금하므로 필요한 모델의 가격은 가격 페이지에서 확인하십시오.
+- Runpod는 RTX 4090을 Pod당 시간당 $0.89, RTX 3090을 $0.50으로 게재하며, 4시간 실행 비용은 각각 $3.56과 $2.00입니다(계산일 뿐 실행을 측정하지는 않았습니다). 전체 비용 내역은 [시간당 $1 미만 파인튜닝](/ko/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)을 참고하십시오. Vast.ai 인터럽터블 가격은 확인하지 못했습니다.
+- Runpod Serverless는 기본 활성 워커가 0개이며 OpenAI 호환 API를 갖춘 vLLM 워커를 문서화하고 있습니다. 문서에 따르면 워커는 시작 시점부터 과금되며 핸들러가 모델을 불러오는 시간도 포함됩니다. PromptQuorum은 콜드 스타트를 측정하지 않았습니다.
+- DigitalOcean은 암스테르담(AMS3) GPU 데이터 센터와 GDPR을 포함하는 DPA를 게재하고, Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트를 게재합니다. UpCloud는 헬싱키 데이터 센터의 스팟 GPU 인스턴스를 게재하고 유로로 과금합니다. 배경: [EU 클라우드 GPU와 GDPR](/ko/local-llms/eu-cloud-gpu-gdpr-2026).
+- Clore.ai 문서는 CLORE, BTC, USDT, USDC 입금을 게재합니다. Vast.ai 과금 문서는 BitPay와 Crypto.com을 통한 암호화폐 결제를 게재하고, Cherry Servers는 20개 이상의 결제 수단 중 암호화폐를 게재합니다. 먼저 최소 입금액과 네트워크를 확인하십시오.
+- **제공업체의 공식 페이지에서 직접 읽은 가격만 채웠고(2026-12-23, Vultr는 2026-11-22), 나머지는 "미기재"로 표시했습니다.** "미기재"는 해당 페이지에 그 GPU의 가격이 없거나 페이지를 읽지 못했다는 뜻이며, 제공업체가 그 GPU를 갖고 있지 않다는 뜻이 아닙니다. 가격은 제공업체의 과금 통화(€ 표시가 없으면 USD) 정가이며 부가세(VAT)는 제외입니다. 시간당 가격은 별도 표시(/월)가 없으면 GPU 1개당 시간당 가격입니다. 마켓플레이스(Vast.ai, Clore.ai)는 실시간 가격이 동적으로 
+- **Runpod** 가격 페이지(페이지 표기 업데이트일 2026-12-15): RTX 4090 시간당 $0.89, A100 PCIe 80 GB 시간당 $2.09(A100 SXM $2.19), H100 SXM 시간당 $4.39(H100 PCIe $2.89)이며 모두 Pod당입니다. Serverless는 A100 80 GB를 시간당 $2.99로 게재합니다. 페이지에는 Community Cloud 가격이 없고, 문서에는 Runpod가 Community Cloud의 신규 호스트를 더는 받지 않는다고 나와 있습니다.
+- **Database Mart** 가격은 월 단위로, 2026-12-23에 읽은 기준 A100 80 GB는 월 $1,559, H100은 월 $2,099입니다. **Cherry Servers**와 **UpCloud**는 페이지에서 유로로 과금합니다.
+- 모든 칸은 2026-12-23에 읽었습니다. 가격은 자주 바뀌므로 입금하기 전에 제공업체 페이지를 여십시오.
+- **Clore.ai:** [문서](https://docs.clore.ai/help/faq)(2026-12-23에 읽음)는 서버가 "owned and operated by individual hosts around the world"(전 세계 개별 호스트가 소유하고 운영한다)라고 설명합니다. 호스트 측 데이터에 대한 보안이나 개인정보 보호 보장은 명시되어 있지 않고, 서버가 오프라인일 때 부분 보상이 제공될 수 있으나 보장되지는 않는다고 하며, 팀이 보고된 문제를 조사한다고 나와 있습니다. 같은 문서에 따르면 컨테이너 데이터는 주문이
+- **Runpod:** Secure Cloud는 T3/T4 데이터 센터에서 운영되고, Community Cloud는 검증된 개별 컴퓨팅 제공자를 사용하며, 문서는 Community Cloud의 보안을 설명하지 않습니다. 문서에는 Runpod가 Community Cloud의 신규 호스트를 더는 받지 않으며 기존 Community Cloud 자원은 계속 이용할 수 있다고 나와 있습니다.
+- **일시적인 작업, 실험, 일회성 파인튜닝에는 대여가 유리하고, GPU가 대부분의 날 대부분의 시간 동안 돌아간다면 직접 소유하는 쪽이 유리한 경향이 있습니다.** 손익분기점은 시간당 요금, 가동률, 전기 요금에 따라 달라집니다. 서버의 월 요금을 시간당 요금으로 나누면 두 방식의 비용이 같아지는 시간이 나옵니다. Hetzner는 GEX45를 월 €214.00 또는 시간당 €0.3429(VAT 별도, 초기 설치비 €209 별도)로 게재하며, €214.00 ÷ €0.3429는 약 624시간입니다. 월간 그보다 오래 쓰는 GPU는 월 
+- [Hostinger GPU 호스팅](https://www.hostinger.com/kr/gpu-hosting)
+- **한국, 일본, 독일에 기반을 둔 제공업체 3곳을 2026-12-23에 각사 공식 페이지에서 읽었습니다.** PromptQuorum은 어느 곳도 테스트하지 않았으며, 가격은 링크된 페이지의 정가이므로 바뀔 수 있습니다.
+- **네이버클라우드(NAVER Cloud, 한국):** [GPU 서버 페이지](https://www.ncloud.com/v2/product/compute/gpuServer)는 L40S 48 GB 서버를 시간당 4,309원, L4 24 GB 서버를 시간당 1,447원으로 게재하며 부가세 별도이고, 시간 단위 또는 월 단위로 과금합니다. 이 페이지에는 H100과 A100 가격이 없습니다.
+- **사쿠라인터넷(Sakura Internet, 일본):** [고화력(高火力) 페이지](https://www.sakura.ad.jp/koukaryoku/)는 컨테이너형 플랜을 초당 0.016엔(시간당 57.6엔)부터, 가상 서버형 플랜을 시간당 481엔부터 게재하며 모두 세금 포함입니다. 이 페이지는 가격을 특정 GPU 모델과 연결하지 않으며, 베어메탈 서버는 문의로 안내하고 일본 내 데이터 센터를 설명합니다.
+- **Hetzner(독일):** [GEX45 페이지](https://www.hetzner.com/de/dedicated-rootserver/gex44)는 NVIDIA RTX PRO 4000 Blackwell SFF(24 GB)를 탑재한 전용 서버를 월 €214.00 또는 시간당 €0.3429(VAT 별도), 초기 설치비 €209 별도로 게재합니다.
+- Q4 기준 7B 모델은 VRAM이 약 5.5~6 GB 필요하므로 24 GB 카드면 충분합니다. 이 비교를 위해 제공업체 페이지에서 읽은 24 GB 최저가는 Runpod로, RTX A5000이 Pod당 시간당 $0.27, RTX 3090이 $0.50, RTX 4090이 $0.89입니다(2026-12-23에 읽음). Vast.ai 사이트는 인터럽터블 가격을 온디맨드보다 크게 낮게 게재하지만, 여기서는 읽지 못했습니다. 답변만 필요하다면 Novita AI는 가격 페이지에 토큰당 가격을 게재하는 모델 API를 판매합니다.
+- Runpod는 Pod, Serverless, 문서화된 vLLM 워커를 갖춘 관리형 클라우드이고, Vast.ai는 개별 호스트가 가격을 정하고 하드웨어를 제공하는 마켓플레이스로 온디맨드, 인터럽터블, 예약 티어가 있습니다. Runpod는 시작이 더 간단하고 가격을 읽을 수 있었으며, Vast.ai는 더 저렴할 수 있지만 호스트마다 편차가 있습니다. 두 곳의 자세한 비교는 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 참고하십시오.
+- Clore.ai는 [문서](https://docs.clore.ai/help/faq)(2026-12-23에 읽음)에 따르면 서버를 개별 호스트가 소유하고 운영하며, 결제는 암호화폐로 이루어지고, 호스트 측 데이터에 대한 보안 보장은 명시되어 있지 않은 마켓플레이스입니다. 같은 문서에 따르면 컨테이너 데이터는 주문이 끝나면 사라지며, 서버가 오프라인일 때의 보상도 보장되지 않지만, 팀이 보고된 문제를 조사한다고 합니다. PromptQuorum은 이를 감사하지 않았으므로 민감한 데이터는 올리지 말고 [Clore.ai 리뷰](/ko/pow
+- DigitalOcean은 암스테르담(AMS3) GPU 데이터 센터와 GDPR을 포함하는 데이터 처리 계약을 게재하고, Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트의 데이터 센터를 게재합니다. UpCloud의 GPU 페이지는 헬싱키 스팟 인스턴스와 유로 과금을 게재합니다. 약관은 직접 확인하십시오. 데이터 센터 위치만으로 배포가 규정을 준수하는 것은 아닙니다. [EU 클라우드 GPU와 GDPR](/ko/local-llms/eu-cloud-gpu-gdpr-2026)을 참고하십시오. 이는 법률 자문이 아닙
+- Runpod Serverless는 기본 활성 워커가 0개이며 OpenAI 호환 API를 갖춘 vLLM 워커를 문서화하고 있습니다. 문서에 따르면 워커는 시작 시점부터 과금되며 핸들러가 모델을 불러오는 시간도 포함됩니다. Runpod는 사전 워밍업되지 않은 워커의 콜드 스타트 시간을 공개하지 않으며, PromptQuorum도 측정하지 않았습니다.
+- Clore.ai 문서는 CLORE, BTC, USDT, USDC 입금을 게재합니다. Vast.ai 과금 문서는 BitPay와 Crypto.com을 통한 암호화폐 결제를 게재하고, Cherry Servers도 결제 수단 중 암호화폐를 게재합니다. 잘못된 네트워크로 보내면 복구할 수 없을 수 있으므로 송금 전에 반드시 네트워크와 최소 입금액을 확인하십시오.
+- 메모리가 충분한 카드라면 가능합니다. Q4 기준 70B 모델은 VRAM이 약 44 GB 필요하므로 48 GB 카드(빠듯함) 또는 80 GB A100이나 H100을 사용하십시오. Runpod Serverless는 2026-12-23에 읽은 기준으로 48 GB GPU를 시간당 $1.89, A100 80 GB를 시간당 $2.99로 게재합니다. 이 페이지에서는 속도를 측정하지 않았습니다.
+- 여러 제공업체 페이지는 실시간 가격을 JavaScript로 렌더링하거나 자동 읽기를 차단하며, 이 페이지는 2026-12-23에 제공업체의 공식 페이지에서 직접 읽은 가격만 기재합니다(Vultr는 2026-11-22). "미기재"는 제공업체가 그 GPU를 갖고 있지 않다는 뜻이 아닙니다. 현재 요금은 제공업체 페이지에서 확인하십시오.
+- GPU 시간당 가격에 포함되지 않는 것은 무엇입니까?
+- 스토리지, 유휴 시간, 데이터 전송이 시간당 요금에 더해질 수 있습니다. Runpod 문서는 컨테이너 디스크를 GB당 월 $0.10, 볼륨 디스크를 실행 중 GB당 월 $0.10, 중지 시 $0.20으로 게재하며 데이터 수신·송신 요금은 없다고 합니다. DigitalOcean은 전원을 끈 GPU Droplet도 계속 과금된다고 밝힙니다. 제공업체를 비교하기 전에 이 항목들을 시간당 가격에 더하십시오.
+- 월 단위 GPU 서버가 시간 단위 대여보다 저렴합니까?
+- 월 요금을 시간당 요금으로 나누면 두 방식의 비용이 같아지는 시간이 나옵니다. Hetzner GEX45(월 €214.00 또는 시간당 €0.3429, VAT 별도, 설치비 €209 별도)는 월 약 624시간입니다. 그보다 적게 쓰면 시간 단위 대여가, 많이 쓰면 월 요금이 더 저렴합니다. 제공업체와 GPU가 다르면 이 방식으로 비교할 수 없습니다.
+- **이 비교는 PromptQuorum이 직접 테스트한 것이 아닙니다.** PromptQuorum은 이 페이지를 위해 GPU를 대여하거나 벤치마크를 실행하거나 속도, 콜드 스타트, 안정성을 측정하지 않았습니다. 각 제공업체의 공식 가격 페이지와 문서를 2026-12-23에 읽은 내용과, 위에 링크된 제공업체 리뷰 6건을 바탕으로 작성했습니다.
+- **미확인:** 마켓플레이스 실시간 가격(Vast.ai, Clore.ai), Novita AI GPU 시간당 요금(콘솔에서만 표시), 2026-12-23의 Vultr 가격(페이지가 접근 오류를 반환해 2026-11-22에 읽은 내용을 유지), 2026-12-23의 Cherry Servers 데이터 센터 위치, LumaDock의 시간당 과금입니다. 해당 페이지는 접근이 차단되었거나 가격을 동적으로 렌더링하거나 명시하지 않습니다.
+- **추천의 근거:** 2026-12-23에 읽은 제공업체 공개 사실과 PromptQuorum의 평가이며, 직접 테스트한 결과는 아닙니다. 이 페이지에 표시되는 고지가 링크 처리 방식을 설명합니다.
+- 사용한 기준: 과금 모델, 읽은 시작 가격, 하드웨어 출처, 문서화된 리전, 위험.
+- 오픈 웨이트 LLM용 클라우드 GPU 제공업체 11곳 비교: 과금 방식, 2026-12-23에 읽은 시작 가격, 커뮤니티 호스트 위험, EU 옵션, 작업별 적합한 제공업체.
+- NVIDIA RTX PRO 4000 Blackwell
+- Provedores de GPU na Nuvem 2026: Runpod, Vast.ai
+- O provedor de GPU na nuvem certo depende da carga de trabalho: Pods e Serverless cobrados por segundo (Runpod), marketplaces peer-to-peer (Vast.ai, Clore.ai), uma API de modelos (Novita AI) ou servidores de GPU em data center (Vultr, DigitalOcean, UpCloud, Cherry Servers, Database Mart). Esta página
+- Provedores de GPU na nuvem: Runpod, Vast.ai, Clore, Novita, Vultr. Preços de entrada lidos em 2026-12-23, cobrança, riscos de marketplaces e opções na UE.
+- Onze provedores de GPU na nuvem comparados para LLMs de pesos abertos: cobrança, preços de entrada lidos em 2026-12-23, risco de hosts da comunidade, opções na UE e qual escolher por carga de trabalho.
+- **Para LLMs de pesos abertos, comece pela Runpod (RTX 4090 a partir de US$ 0,89/h na página de preços, lida em 2026-12-23); use os hosts da Vast.ai e da Clore.ai só para trabalhos não sensíveis e um data center quando a localização dos dados importar.** Avaliação do PromptQuorum, sem testes práticos
+- Não existe um único melhor provedor; o certo depende da carga de trabalho. A Runpod é o padrão mais abrangente: cobrança por segundo, Pods e Serverless e um worker vLLM documentado. Vast.ai e Clore.ai são marketplaces em que hosts individuais fornecem o hardware, então podem sair mais baratos, mas s
+- Menor preço de 24 GB lido na página de um provedor para esta comparação: Runpod RTX A5000 a US$ 0,27/h; RTX 4090 a US$ 0,89/h (página de preços, lida em 2026-12-23)
+- Dados na UE: a DigitalOcean lista um data center em Amsterdã, a Cherry Servers lista Lituânia, Estocolmo, Amsterdã e Frankfurt (lido em 2026-11-22), a UpCloud lista Helsinque para spot
+- API de modelos em vez de GPUs: a Novita AI lista preços por token, por exemplo US$ 0,057 de entrada / US$ 0,339 de saída por 1M de tokens para o Qwen4 35B A3B
+- Opções Locais: Japão, Coreia, Alemanha
+- Escolha padrão para LLMs: Runpod, com RTX 4090 a US$ 0,89/h por pod na página de preços, lida em 2026-12-23; a página não lista preços do Community Cloud
+- A Novita AI é a escolha se você quer uma API de modelos (preços por token na página de preços) em vez de uma GPU alugada
+- Dados na UE: DigitalOcean (Amsterdã), Cherry Servers (Lituânia, Estocolmo, Amsterdã, Frankfurt) e UpCloud (instâncias spot em Helsinque, cobrança em euros)
+- Opções locais lidas nas próprias páginas: Sakura Internet (Japão), NAVER Cloud (Coreia) e Hetzner (Alemanha), em uma seção separada
+- Alguns preços (ofertas ao vivo da Vast.ai e da Clore.ai, tarifas de GPU da Novita AI, Vultr em 2026-12-23) não puderam ser lidos em páginas oficiais e estão marcados como "não listado"
+- **Escolha a Runpod quando quiser alugar uma GPU específica por segundo, sem contrato; escolha um marketplace só quando o preço pesar mais que a previsibilidade; escolha um provedor de data center quando localização dos dados, uptime ou um servidor mensal importarem.** Avaliação do PromptQuorum, com 
+- **Onze provedores, uma linha cada: tipo, cobrança, o menor preço de GPU que pôde ser lido e onde cada um se encaixa.** Os preços de entrada foram lidos em 2026-12-23 nas páginas de cada provedor (Vultr: 2026-11-22); "não verificado" significa que a página oficial não pôde ser lida ou não mostra preç
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- GPU: só no console; API por 1M de tokens
+- GPU/h de entrada (leitura)
+- A16 16 GB a partir de US$ 0,471 (2026-11-22)
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- L4 24 GB € 0,72 (spot € 0,46)
+- Cobrança em euros, spot em Helsinque
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- A2 16 GB a partir de € 0,204 (página em EUR)
+- GPU/h de entrada (leitura)
+- GPU/h de entrada (leitura)
+- Sem preço por hora; VPS de GPU US$ 129,00/mês
+- RTX 4090 a partir de US$ 0,89/h
+- **Combine o provedor com a carga de trabalho, não com o menor preço de vitrine.** Os fatos abaixo vêm de páginas dos provedores lidas em 2026-12-23; as escolhas são avaliação do PromptQuorum.
+- Um modelo 7B–8B em Q4 precisa de cerca de 5,5–6 GB de VRAM, então uma placa de 24 GB sobra; a Runpod lista a RTX A5000 de 24 GB a US$ 0,27/h e a RTX 3090 a US$ 0,50/h por pod. A Novita lista preços por token para seus modelos hospedados se você preferir uma API.
+- Um modelo 70B em Q4 precisa de cerca de 44 GB de VRAM. O Runpod Serverless lista GPUs de 48 GB a US$ 1,89/h e A100 80 GB a US$ 2,99/h; a Novita cobra seus modelos hospedados por 1M de tokens; veja a página de preços dela para o modelo que você precisa.
+- A Runpod lista a RTX 4090 a US$ 0,89/h e a RTX 3090 a US$ 0,50/h por pod; uma execução de 4 horas custa US$ 3,56 e US$ 2,00 com essas tarifas (só aritmética, nenhuma execução foi medida). Veja [fine-tuning por menos de US$ 1 por hora](/pt/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour)
+- O Runpod Serverless usa 0 workers ativos por padrão e documenta um worker vLLM com API compatível com OpenAI. Sua documentação informa que os workers são cobrados desde a inicialização, inclusive enquanto um handler carrega o modelo; o PromptQuorum não mediu cold starts.
+- A DigitalOcean lista um data center de GPU em Amsterdã (AMS3) e um DPA que cobre o GDPR; a Cherry Servers lista Lituânia, Estocolmo, Amsterdã e Frankfurt. A UpCloud lista instâncias de GPU spot em um data center em Helsinque e cobra em euros. Contexto: [GPU na nuvem na UE e GDPR](/pt/local-llms/eu-c
+- A documentação da Clore.ai lista depósitos em CLORE, BTC, USDT e USDC. A documentação de cobrança da Vast.ai lista cripto via BitPay e Crypto.com, e a Cherry Servers lista cripto entre mais de 20 formas de pagamento. Confira antes o depósito mínimo e a rede.
+- **Só estão preenchidos os preços lidos na página oficial de cada provedor (2026-12-23; Vultr 2026-11-22); todo o resto diz "não listado".** "Não listado" significa que a página não mostrava preço para aquela GPU ou não pôde ser lida, não que o provedor não a ofereça. Os preços são preços de tabela n
+- € 2,019/h (lista de espera)
+- **Runpod:** página de preços (atualizada em 15 de dezembro de 2026, conforme a página): RTX 4090 US$ 0,89/h, A100 PCIe 80 GB US$ 2,09/h (A100 SXM US$ 2,19/h), H100 SXM US$ 4,39/h (H100 PCIe US$ 2,89/h) por pod; o Serverless lista a A100 80 GB a US$ 2,99/h. A página não mostra preços do Community Clo
+- **Database Mart:** os preços são mensais: A100 80 GB US$ 1.559 e H100 US$ 2.099 por mês na leitura de 2026-12-23. **Cherry Servers** e **UpCloud** cobram em euros em suas páginas.
+- Todas as células lidas em 2026-12-23. Os preços mudam com frequência; abra a página do provedor antes de depositar.
+- **Clore.ai:** sua [documentação](https://docs.clore.ai/help/faq) (lida em 2026-12-23) descreve servidores "owned and operated by individual hosts around the world" (de propriedade e operados por hosts individuais ao redor do mundo). A documentação não declara garantia de segurança ou privacidade par
+- **Runpod:** o Secure Cloud roda em data centers T3/T4; o Community Cloud usa provedores de computação individuais avaliados, e sua documentação não descreve a segurança do Community Cloud. A documentação agora diz que a Runpod não aceita mais novos hosts para o Community Cloud; os recursos existente
+- **Alugar compensa para picos de uso, experimentos e execuções pontuais de fine-tuning; ter a própria GPU tende a compensar quando ela roda na maioria das horas da maioria dos dias.** O ponto de equilíbrio depende do seu preço por hora, da utilização e do custo de energia: divida o preço mensal de um
+- [Hostinger GPU hosting](https://www.hostinger.com/br/gpu-hosting)
+- Hospedagem de GPU com créditos por hora
+- Opções locais: Japão, Coreia e Alemanha
+- **Três provedores com base no Japão, na Coreia e na Alemanha, cada um lido em sua própria página em 2026-12-23.** O PromptQuorum não testou nenhum deles; os preços são preços de tabela das páginas linkadas e podem mudar.
+- **Hetzner (Alemanha):** sua [página do GEX45](https://www.hetzner.com/de/dedicated-rootserver/gex44) lista um servidor dedicado com NVIDIA RTX PRO 4000 Blackwell SFF (24 GB) a € 214,00 por mês ou € 0,3429 por hora, sem VAT, mais € 209 de taxa única de instalação.
+- **Sakura Internet (Japão):** sua [página Koukaryoku](https://www.sakura.ad.jp/koukaryoku/) lista um plano de contêiner a partir de 0,016 iene por segundo (57,6 ienes por hora) e um plano de servidor virtual a partir de 481 ienes por hora, ambos com impostos incluídos. A página não associa esses preç
+- **NAVER Cloud (Coreia):** sua [página GPU Server](https://www.ncloud.com/product/compute/gpuServer) lista um servidor L40S de 48 GB a 4.309 wons por hora e um servidor L4 de 24 GB a 1.447 wons por hora, sem VAT, com cobrança por hora ou por mês. A página não mostra preço de H100 nem de A100.
+- Um modelo 7B em Q4 precisa de cerca de 5,5 a 6 GB de VRAM, então uma placa de 24 GB sobra. O menor preço de 24 GB lido na página de um provedor para esta comparação é o do Runpod (RTX A5000 a US$ 0,27 por hora, RTX 3090 a US$ 0,50 e RTX 4090 a US$ 0,89 por pod, lidos em 2026-12-23). O site da Vast.a
+- A Runpod é uma nuvem gerenciada com Pods, Serverless e um worker vLLM documentado; a Vast.ai é um marketplace em que hosts individuais definem os preços e fornecem o hardware, com níveis sob demanda, interruptível e reservado. A Runpod é mais simples para começar e seus preços puderam ser lidos; a V
+- A Clore.ai é um marketplace em que, segundo sua [documentação](https://docs.clore.ai/help/faq) (lida em 2026-12-23), os servidores são de propriedade e operados por hosts individuais, os pagamentos são denominados em cripto e nenhuma garantia de segurança para dados no lado do host é declarada. A me
+- A DigitalOcean lista um data center de GPU em Amsterdã (AMS3) e um acordo de processamento de dados que cobre o GDPR; a Cherry Servers lista data centers na Lituânia, em Estocolmo, Amsterdã e Frankfurt. A página de GPU da UpCloud lista instâncias spot em Helsinque e cobra em euros; verifique diretam
+- O Runpod Serverless usa 0 workers ativos por padrão e documenta um worker vLLM com API compatível com OpenAI. Sua documentação informa que os workers são cobrados desde a inicialização, inclusive enquanto um handler carrega o modelo. A Runpod não publica tempos de cold start para um worker que não e
+- A documentação da Clore.ai lista depósitos em CLORE, BTC, USDT e USDC. A documentação de cobrança da Vast.ai lista cripto via BitPay e Crypto.com, e a Cherry Servers lista cripto entre suas formas de pagamento. Sempre confira a rede e o depósito mínimo antes de enviar fundos, porque uma rede errada 
+- Sim, em uma placa com memória suficiente. Um modelo 70B em Q4 precisa de cerca de 44 GB de VRAM, então use uma placa de 48 GB (apertado) ou uma A100 ou H100 de 80 GB. O Runpod Serverless lista GPUs de 48 GB a US$ 1,89 por hora e A100 80 GB a US$ 2,99 por hora, lidos em 2026-12-23. A velocidade não f
+- Várias páginas de provedores renderizam preços ao vivo com JavaScript ou bloqueiam a leitura automatizada, e esta página só mostra um preço quando ele foi lido na página oficial do próprio provedor em 2026-12-23 (Vultr: 2026-11-22). "Não listado" não significa que o provedor não tenha aquela GPU. Ab
+- O que o preço por hora de uma GPU deixa de fora?
+- Armazenamento, tempo ocioso e transferência de dados podem se somar à tarifa por hora. A documentação da Runpod lista o disco de contêiner a US$ 0,10 por GB ao mês, o disco de volume a US$ 0,10 por GB ao mês em execução e US$ 0,20 parado, e nenhuma taxa de entrada ou saída de dados. A DigitalOcean i
+- Um servidor de GPU mensal sai mais barato que o aluguel por hora?
+- Divida o preço mensal pela tarifa por hora: o resultado é o número de horas em que os dois custam o mesmo. Para o GEX45 da Hetzner (€ 214,00 por mês ou € 0,3429 por hora, sem VAT, mais € 209 de instalação), isso dá cerca de 624 horas por mês. Abaixo disso, o aluguel por hora custa menos; acima, o pr
+- **Esta comparação não foi testada na prática pelo PromptQuorum.** O PromptQuorum não alugou GPUs, não rodou benchmarks nem mediu velocidade, cold starts ou confiabilidade para esta página. Ela se baseia nas páginas de preços e na documentação de cada provedor, lidas em 2026-12-23, e nas seis análise
+- **Não verificado:** preços ao vivo dos marketplaces (Vast.ai, Clore.ai), tarifas por hora de GPU da Novita AI (só no console dela), qualquer preço da Vultr em 2026-12-23 (a página retornou um erro de acesso; a leitura de 2026-11-22 foi mantida), os locais de data center da Cherry Servers em 2026-12-
+- **Base das escolhas:** fatos declarados pelos provedores e lidos em 2026-12-23, mais a avaliação do PromptQuorum, e não testes práticos. O aviso exibido nesta página explica como seus links são tratados.
+- Critérios usados: modelo de cobrança, preço de entrada lido, origem do hardware, regiões documentadas e risco.
+- Comparação de onze provedores de GPU na nuvem para LLMs de pesos abertos: cobrança, preços de entrada lidos em 2026-12-23, risco de hosts da comunidade, opções na UE e qual provedor serve para cada carga de trabalho.
+- NVIDIA RTX PRO 4000 Blackwell
+- يتوقف اختيار مزود GPU سحابية المناسب على نوع العمل: Pods وServerless بالفوترة بالثانية (Runpod)، أو أسواق نظير إلى نظير (Vast.ai وClore.ai)، أو واجهة API للنماذج (Novita AI)، أو خوادم GPU في مراكز البيانات (Vultr وDigitalOcean وUpCloud وCherry Servers وDatabase Mart). تقارن هذه الصفحة أحد عشر مزودًا
+- مقارنة مزودي GPU السحابية 2026: Runpod وVast.ai وClore وNovita وVultr وغيرها. أسعار الدخول قُرئت 2026-12-23 والفوترة والمخاطر وخيارات أوروبا.
+- مقارنة أحد عشر مزود GPU سحابية لنماذج LLM مفتوحة الأوزان: الفوترة وأسعار الدخول (قُرئت بتاريخ 2026-12-23) ومخاطر المضيفين المجتمعيين وخيارات أوروبا وأي مزود يناسب أي عمل بحسب تقييم PromptQuorum.
+- **لتشغيل نماذج LLM مفتوحة الأوزان، ابدأ بـ Runpod (سعر RTX 4090 من $0.89/ساعة في صفحة أسعارها، قُرئت بتاريخ 2026-12-23)؛ واستخدم مستويات المضيفين في Vast.ai وClore.ai للأعمال غير الحساسة فقط، واختر مزود مراكز بيانات عندما يهمك موقع البيانات.** تقييم PromptQuorum المبني على صفحات منشورة، وليس اختبارا
+- لا يوجد مزود أفضل على الإطلاق؛ فالمناسب يتبع نوع العمل. Runpod هو الخيار الافتراضي الأوسع: فوترة بالثانية وPods وServerless وvLLM worker موثّق. أما Vast.ai وClore.ai فهما سوقان يوفّر فيهما مضيفون أفراد العتاد، فقد تكون أسعارهما أقل لكن لا ينبغي أن تحتفظ مستوياتهما التي يوفّر فيها المضيفون العتاد ببي
+- أدنى سعر لبطاقة 24 GB قُرئ في صفحة مزود لهذه المقارنة: Runpod RTX A5000 بسعر $0.27/ساعة؛ وRTX 4090 بسعر $0.89/ساعة (صفحة الأسعار، قُرئت بتاريخ 2026-12-23)
+- بيانات أوروبا: تُدرج DigitalOcean مركز بيانات في أمستردام، وتُدرج Cherry Servers ليتوانيا وستوكهولم وأمستردام وفرانكفورت (قُرئت بتاريخ 2026-11-22)، وتُدرج UpCloud هلسنكي لنُسخ Spot
+- واجهة API للنماذج بدل GPU: تُدرج Novita AI أسعارًا لكل token، مثلًا $0.057 للإدخال / $0.339 للإخراج لكل 1M token لنموذج Qwen4 35B A3B
+- خيارات محلية: اليابان وكوريا وألمانيا
+- الخيار الافتراضي لأعمال LLM: Runpod، وRTX 4090 بسعر $0.89/ساعة لكل Pod في صفحة أسعارها، قُرئت بتاريخ 2026-12-23؛ ولا تُدرج الصفحة أسعار Community Cloud
+- Novita AI هي الخيار إذا أردت واجهة API للنماذج (أسعار لكل token في صفحة أسعارها) بدل GPU مؤجَّرة
+- بيانات أوروبا: DigitalOcean (أمستردام) وCherry Servers (ليتوانيا وستوكهولم وأمستردام وفرانكفورت) وUpCloud (نُسخ Spot في هلسنكي وفوترة باليورو)
+- خيارات محلية قُرئت في صفحات أصحابها: Sakura Internet (اليابان) وNAVER Cloud (كوريا) وHetzner (ألمانيا)، في قسم منفصل
+- تعذّرت قراءة بعض الأسعار في صفحات رسمية (العروض الحية في Vast.ai وClore.ai وأسعار GPU لدى Novita AI وVultr في 2026-12-23)، وقد وُسمت بعبارة "غير مدرج"
+- **اختر Runpod عندما تريد استئجار GPU محددة بالثانية دون عقد؛ واختر سوقًا فقط عندما يهمك السعر أكثر من القابلية للتنبؤ؛ واختر مزود مراكز بيانات عندما يهمك موقع البيانات أو وقت التشغيل أو الخادم الشهري.** هذا تقييم PromptQuorum، المبني على صفحات ينشرها المزودون قُرئت بتاريخ 2026-12-23 وليس على اختبار 
+- **أحد عشر مزودًا، وصف واحد لكل مزود: النوع والفوترة وأرخص سعر GPU أمكن قراءته ومكان ملاءمته.** قُرئت أسعار الدخول بتاريخ 2026-12-23 في صفحات كل مزود الرسمية (وVultr بتاريخ 2026-11-22)؛ و"لم يُتحقق" تعني أن الصفحة الرسمية تعذّرت قراءتها أو لا تعرض سعرًا. الأسعار تتغير، لذا تأكد منها قبل الإيداع.
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- RTX A5000 24 GB بسعر $0.27
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- GPU في وحدة التحكم فقط؛ API لكل 1M token
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- A16 16 GB من $0.471 (2026-11-22)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- L4 24 GB بسعر €0.72 (Spot €0.46)
+- فوترة باليورو، Spot في هلسنكي
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- A2 16 GB من €0.204 (الصفحة باليورو)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- سعر GPU/ساعة (تاريخ القراءة 2026-12-23)
+- لا سعر بالساعة؛ GPU VPS من $129.00/شهر
+- **اختر المزود بحسب نوع العمل، لا بحسب أدنى سعر معلن.** الوقائع أدناه مأخوذة من صفحات المزودين التي قُرئت بتاريخ 2026-12-23؛ أما الاختيارات فهي تقييم PromptQuorum.
+- يحتاج نموذج 7B–8B بكمّ Q4 إلى نحو 5.5–6 GB من VRAM، فبطاقة 24 GB أكثر من كافية؛ وتُدرج Runpod بطاقة RTX A5000 24 GB بسعر $0.27/ساعة وRTX 3090 بسعر $0.50/ساعة لكل Pod. وتُدرج Novita أسعارًا لكل token للنماذج المستضافة إن فضّلت واجهة API.
+- يحتاج نموذج 70B بكمّ Q4 إلى نحو 44 GB من VRAM. تُدرج Runpod Serverless وحدات GPU بذاكرة 48 GB بسعر $1.89/ساعة وA100 80 GB بسعر $2.99/ساعة؛ وتحاسب Novita النماذج المستضافة لكل 1M token، فراجع صفحة أسعارها للنموذج الذي تحتاجه.
+- تُدرج Runpod بطاقة RTX 4090 بسعر $0.89/ساعة وRTX 3090 بسعر $0.50/ساعة لكل Pod؛ وتكلفة تشغيل مدته 4 ساعات $3.56 و$2.00 بهذين السعرين (حساب فقط، ولم يُقَس أي تشغيل). راجع [الضبط الدقيق بأقل من $1 للساعة](/ar/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) لتفصيل التكلفة كاملًا. وتعذّر ال
+- تعتمد Runpod Serverless افتراضيًا 0 workers نشطة وتوثّق vLLM worker بواجهة API متوافقة مع OpenAI. وتذكر وثائقها أن الـ workers تُحاسَب منذ بدء التشغيل، بما في ذلك الوقت الذي يحمّل فيه المعالج النموذج؛ ولم تقس PromptQuorum أزمنة البدء البارد.
+- تُدرج DigitalOcean مركز بيانات GPU في أمستردام (AMS3) واتفاقية معالجة بيانات (DPA) تغطي GDPR؛ وتُدرج Cherry Servers ليتوانيا وستوكهولم وأمستردام وفرانكفورت. وتُدرج UpCloud نُسخ GPU من نوع Spot في مركز بيانات في هلسنكي وتحاسب باليورو. للخلفية: [GPU السحابية في أوروبا وGDPR](/ar/local-llms/eu-cloud-gp
+- تُدرج وثائق Clore.ai إيداعات CLORE وBTC وUSDT وUSDC. وتُدرج وثائق فوترة Vast.ai العملات المشفرة عبر BitPay وCrypto.com، وتُدرج Cherry Servers العملات المشفرة ضمن أكثر من 20 طريقة دفع. تحقق أولًا من الحد الأدنى للإيداع والشبكة.
+- **لم تُملأ إلا الأسعار التي قُرئت في صفحة المزود الرسمية (2026-12-23؛ وVultr 2026-11-22)؛ وكل ما عداها يقول "غير مدرج".** "غير مدرج" تعني أن الصفحة لم تعرض سعرًا لتلك GPU أو تعذّرت قراءتها، لا أن المزود لا يوفرها. الأسعار هي أسعار القائمة بعملة فوترة المزود (الدولار الأمريكي ما لم تُوسم بـ €) دون ضر
+- €2.019/ساعة (قائمة انتظار)
+- **Runpod:** صفحة الأسعار (تحمل تاريخ تحديث 15 ديسمبر 2026): RTX 4090 بسعر $0.89/ساعة، وA100 PCIe 80 GB بسعر $2.09/ساعة (وA100 SXM بسعر $2.19/ساعة)، وH100 SXM بسعر $4.39/ساعة (وH100 PCIe بسعر $2.89/ساعة) لكل Pod؛ وتُدرج Serverless بطاقة A100 80 GB بسعر $2.99/ساعة. ولا تعرض الصفحة أسعار Community Clou
+- **Database Mart** أسعارها شهرية: A100 80 GB بسعر $1,559 وH100 بسعر $2,099 في الشهر بحسب قراءة 2026-12-23. وتحاسب **Cherry Servers** و**UpCloud** باليورو في صفحاتهما.
+- قُرئت جميع الخلايا بتاريخ 2026-12-23. الأسعار تتغير كثيرًا؛ افتح صفحة المزود قبل الإيداع.
+- **Clore.ai:** تصف [وثائقها](https://docs.clore.ai/help/faq) (قُرئت بتاريخ 2026-12-23) الخوادم بأنها "owned and operated by individual hosts around the world". ولا تذكر الوثائق أي ضمان أمني أو خصوصي للبيانات على جهة المضيف، وتقول إن تعويضًا جزئيًا عن خادم متوقف قد يُقدَّم لكنه غير مضمون، وتذكر أن الف
+- **Runpod:** تعمل Secure Cloud في مراكز بيانات من فئة T3/T4؛ وتستخدم Community Cloud مزودي حوسبة أفرادًا مدقَّقين، ولا تصف وثائقها أمان Community Cloud. وتذكر وثائقها الآن أن Runpod لم تعد تقبل مضيفين جددًا لـ Community Cloud؛ وتبقى موارد Community Cloud القائمة متاحة.
+- **الاستئجار يفوز في الذروات والتجارب وتشغيلات الضبط الدقيق لمرة واحدة؛ والامتلاك يميل إلى الفوز عندما تعمل GPU معظم ساعات معظم الأيام.** تتوقف نقطة التعادل على سعرك بالساعة ونسبة استخدامك وتكلفة الكهرباء: اقسم السعر الشهري لخادم على سعره بالساعة لتحصل على عدد الساعات التي يتساوى عندها الاثنان. تُدرج
+- [Hostinger GPU hosting](https://www.hostinger.com/ar/gpu-hosting)
+- استضافة GPU برصيد بالساعة
+- خيارات محلية: اليابان وكوريا وألمانيا
+- **ثلاثة مزودين مقرهم في اليابان وكوريا وألمانيا، قُرئ كل منهم في صفحته الخاصة بتاريخ 2026-12-23.** لم تختبر PromptQuorum أيًّا منهم؛ والأسعار هي أسعار القائمة في الصفحات المرتبطة وقد تتغير.
+- **Hetzner (ألمانيا):** تُدرج [صفحة GEX45](https://www.hetzner.com/de/dedicated-rootserver/gex44) خادمًا مخصصًا بمعالج رسوميات NVIDIA RTX PRO 4000 Blackwell SFF (24 GB) بسعر €214.00 في الشهر أو €0.3429 في الساعة، دون ضريبة القيمة المضافة، مع رسم إعداد لمرة واحدة €209.
+- **Sakura Internet (اليابان):** تُدرج [صفحة Koukaryoku](https://www.sakura.ad.jp/koukaryoku/) خطة حاويات بدءًا من 0.016 ين في الثانية (57.6 ين في الساعة) وخطة خادم افتراضي بدءًا من 481 ينًا في الساعة، وكلاهما شامل الضريبة. ولا تربط الصفحة هذه الأسعار بطراز GPU محدد، وتعرض خوادم bare metal عند الطلب، 
+- **NAVER Cloud (كوريا):** تُدرج [صفحة GPU Server](https://www.ncloud.com/product/compute/gpuServer) خادم L40S بسعة 48 GB بسعر 4,309 وون في الساعة وخادم L4 بسعة 24 GB بسعر 1,447 وون في الساعة، دون ضريبة القيمة المضافة، بفوترة بالساعة أو بالشهر. ولا تعرض الصفحة سعر H100 أو A100.
+- يحتاج نموذج 7B بكمّ Q4 إلى نحو 5.5 إلى 6 GB من VRAM، فبطاقة 24 GB أكثر من كافية. وأدنى سعر لبطاقة 24 GB قُرئ في صفحة مزود لهذه المقارنة هو لدى Runpod (RTX A5000 بسعر $0.27 للساعة وRTX 3090 بسعر $0.50 وRTX 4090 بسعر $0.89 لكل Pod، قُرئت بتاريخ 2026-12-23). ويعلن موقع Vast.ai أسعارًا قابلة للمقاطعة أق
+- Runpod سحابة مُدارة بـ Pods وServerless وvLLM worker موثّق؛ أما Vast.ai فهي سوق يحدد فيها مضيفون أفراد الأسعار ويوفرون العتاد، بمستويات عند الطلب وقابلة للمقاطعة ومحجوزة. Runpod أبسط في البدء وأسعارها أمكن قراءتها؛ وقد تكون Vast.ai أرخص لكنها تتفاوت بحسب المضيف. راجع [مقارنة أسعار Runpod وVast.ai](/
+- Clore.ai سوق تقول [وثائقها](https://docs.clore.ai/help/faq) (قُرئت بتاريخ 2026-12-23) إن خوادمها يملكها ويشغّلها مضيفون أفراد، وإن المدفوعات مقوّمة بالعملات المشفرة، ولا يُذكر أي ضمان أمني للبيانات على جهة المضيف. وتذكر الوثائق نفسها أن بيانات الحاوية تُفقد عند انتهاء الطلب وأن التعويض عن خادم متوقف
+- تُدرج DigitalOcean مركز بيانات GPU في أمستردام (AMS3) واتفاقية معالجة بيانات تغطي GDPR؛ وتُدرج Cherry Servers مراكز بيانات في ليتوانيا وستوكهولم وأمستردام وفرانكفورت. وتُدرج صفحة GPU لدى UpCloud نُسخ Spot في هلسنكي وتحاسب باليورو؛ فتحقق من شروطها مباشرة. وموقع مركز البيانات وحده لا يجعل النشر متوافق
+- تعتمد Runpod Serverless افتراضيًا 0 workers نشطة وتوثّق vLLM worker بواجهة API متوافقة مع OpenAI. وتذكر وثائقها أن الـ workers تُحاسَب منذ بدء التشغيل، بما في ذلك الوقت الذي يحمّل فيه المعالج النموذج. ولا تنشر Runpod أزمنة البدء البارد لـ worker غير مسخَّن مسبقًا، ولم تقس PromptQuorum أيًّا منها.
+- تُدرج وثائق Clore.ai إيداعات CLORE وBTC وUSDT وUSDC. وتُدرج وثائق فوترة Vast.ai العملات المشفرة عبر BitPay وCrypto.com، وتُدرج Cherry Servers العملات المشفرة ضمن طرق الدفع لديها. تحقق دائمًا من الشبكة والحد الأدنى للإيداع قبل إرسال الأموال، لأن الشبكة الخاطئة قد يتعذّر استرداد ما أُرسل عبرها.
+- نعم، على بطاقة بذاكرة كافية. يحتاج نموذج 70B بكمّ Q4 إلى نحو 44 GB من VRAM، فاستخدم بطاقة 48 GB (هامش ضيق) أو A100 أو H100 بسعة 80 GB. تُدرج Runpod Serverless وحدات GPU بذاكرة 48 GB بسعر $1.89 للساعة وA100 80 GB بسعر $2.99 للساعة، قُرئت بتاريخ 2026-12-23. ولم تُقَس السرعة في هذه الصفحة.
+- تعرض عدة صفحات للمزودين أسعارًا حية بـ JavaScript أو تحجب القراءة الآلية، ولا تطبع هذه الصفحة سعرًا إلا إذا قُرئ في صفحة المزود الرسمية بتاريخ 2026-12-23 (وVultr بتاريخ 2026-11-22). و"غير مدرج" لا تعني أن المزود لا يوفر تلك GPU. افتح صفحة المزود للاطلاع على الأسعار الحالية.
+- ما الذي يغفله السعر بالساعة لبطاقة GPU؟
+- قد يضيف التخزين ووقت الخمول ونقل البيانات إلى السعر بالساعة. تُدرج وثائق Runpod قرص الحاوية بسعر $0.10 لكل GB في الشهر، وقرص الحجم بسعر $0.10 لكل GB في الشهر أثناء التشغيل و$0.20 عند الإيقاف، ولا رسوم على نقل البيانات الداخل أو الخارج. وتذكر DigitalOcean أن GPU Droplets المُطفأة تظل تُحاسَب. أضف هذه
+- هل خادم GPU الشهري أرخص من الاستئجار بالساعة؟
+- اقسم السعر الشهري على السعر بالساعة: الناتج هو عدد الساعات التي يتساوى عندها الاثنان. بالنسبة إلى GEX45 لدى Hetzner (€214.00 في الشهر أو €0.3429 في الساعة، دون ضريبة القيمة المضافة، مع رسم إعداد €209) يبلغ ذلك نحو 624 ساعة في الشهر. دون ذلك يكون الاستئجار بالساعة أرخص، وفوقه يكون السعر الشهري أرخص. 
+- **لم تختبر PromptQuorum هذه المقارنة اختبارًا عمليًا.** لم تستأجر PromptQuorum أي GPU، ولم تشغّل اختبارات أداء، ولم تقس السرعة أو البدء البارد أو الموثوقية لهذه الصفحة. وهي مبنية على صفحات الأسعار والوثائق الخاصة بكل مزود، التي قُرئت بتاريخ 2026-12-23، وعلى مراجعات المزودين الست المرتبطة أعلاه.
+- **لم يُتحقق:** أسعار الأسواق الحية (Vast.ai وClore.ai) وأسعار GPU بالساعة لدى Novita AI (في وحدة التحكم فقط) وأي سعر لدى Vultr في 2026-12-23 (أعادت صفحتها خطأ وصول؛ وبقيت قراءة 2026-11-22) ومواقع مراكز بيانات Cherry Servers في 2026-12-23 والفوترة بالساعة لدى LumaDock؛ فتلك الصفحات كانت محجوبة أو تعر
+- **أساس الاختيارات:** وقائع ينشرها المزودون قُرئت بتاريخ 2026-12-23 وتقييم PromptQuorum، وليس اختبارات عملية. ويشرح الإفصاح المعروض في هذه الصفحة كيفية التعامل مع روابطها.
+- المعايير المستخدمة: نموذج الفوترة وسعر الدخول المقروء ومصدر العتاد والمناطق الموثّقة والمخاطر.
+- مقارنة أحد عشر مزود GPU سحابية لنماذج LLM مفتوحة الأوزان: الفوترة وأسعار الدخول (قُرئت بتاريخ 2026-12-23) ومخاطر المضيفين المجتمعيين وخيارات أوروبا وأي مزود يناسب أي عمل.

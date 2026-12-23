@@ -1,0 +1,362 @@
+
+## 2026-12-23 (vs origin/main)
+- A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~43 GB). Best single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s.
+- <strong>A single RTX 4090 (24 GB) cannot hold a 70B model: Llama 3.3 70B at Q4_K_M is 42.5 GB.</strong> Realistic setups: two RTX 4090s (48 GB combined), one 4090 with a 2-bit IQ2_XS file (about 21 GB, lower quality), or one 4090 with CPU/RAM offload (slower).
+- A single RTX 4090 cannot hold a 70B model: Llama 3.3 70B at Q4_K_M is 42.5 GB against 24 GB on the card. Two RTX 4090s (48 GB combined), one 4090 with a 2-bit IQ2_XS file (about 21 GB), or CPU offload are the three realistic options.
+- A 70B model needs about 43 GB at Q4_K_M (Llama 3.3 70B: 42.5 GB file, bartowski GGUF on Hugging Face, read on 23 December 2026), well above one RTX 4090\'s 24 GB.
+- Two RTX 4090s (48 GB combined) with llama.cpp (layer split by default) or vLLM (tensor parallel) is the cleanest full-quality path.
+- One RTX 4090 fits 70B only as a 2-bit file such as IQ2_XS (about 21 GB); the Q2_K file (26.4 GB) does not fit, and quality drops visibly versus Q4.
+- For a single RTX 4090, run Qwen3.8-27B or Gemma 4 26B-A4B at Q4 instead of a 70B model squeezed to 2 bits.
+- A 70B model needs about 43 GB at Q4 (Llama 3.3 70B Q4_K_M: 42.5 GB) — a single RTX 4090\'s 24 GB is not enough
+- Best full-quality setup: two RTX 4090s (48 GB combined) via llama.cpp (layer split) or vLLM (tensor parallel)
+- Single-4090 workaround: only a 2-bit file such as IQ2_XS (about 21 GB) fits; Q2_K (26.4 GB) does not, and quality drops visibly
+- Best model for one RTX 4090: a 27B–35B-class model at Q4 (Qwen3.8-27B, Gemma 4 26B-A4B) — not a 70B squeezed to 2 bits
+- <strong>The best RTX 4090 setup for running a 70B model at full quality is two RTX 4090s combined for 48 GB of VRAM, run via llama.cpp or vLLM.</strong> Llama 3.3 70B at Q4_K_M is a 42.52 GB file in the bartowski GGUF release on Hugging Face (read on 23 December 2026), so 48 GB clears it with about 
+- This needs a motherboard and case with two PCIe x16 slots (ideally both at x8 or better) and room for two large cards. NVIDIA lists 450 W total graphics power and an 850 W minimum system power for one RTX 4090 (nvidia.com, read on 23 December 2026); dual-4090 guides read on the same date suggest pow
+- If a second RTX 4090 is not in budget, the single-GPU fallback is a 2-bit file. For Llama 3.3 70B, IQ2_XS is about 21.1 GB and leaves little room for context, while the Q2_K file is 26.4 GB and does not fit 24 GB (bartowski GGUF sizes, read on 23 December 2026). Output quality drops clearly versus Q
+- Context also needs VRAM. From the Llama 3.3 70B configuration (80 layers, 8 KV heads, head dimension 128), PromptQuorum calculates about 0.33 MB per token for an FP16 KV cache, or roughly 2.7 GB for 8,000 tokens. The roughly 5.5 GB left on two RTX 4090s after the 42.5 GB model therefore covers no mo
+- Prices: InsiderLLM\'s tracker (page dated 27 November 2026, read on 23 December 2026) lists used RTX 4090s sold on eBay US at $2,575-3,010 per card (October 2026), so two cards cost about $5,150-6,020; aliteq.com (published 23 December 2026) gives an average used listing price of $3,387 on 18 Decemb
+- <strong>The best model for a single RTX 4090 is a current 27B–35B-class model at Q4, not a 70B model squeezed to 2 bits.</strong> A 27B–32B model at Q4 stays within 24 GB without the quality loss of 2-bit quantization, which tends to hit code and math hardest. Picks follow [Best Local LLMs 2026](/lo
+- Qwen3.8-27B (`ollama pull qwen3.8:27b`) — listed as best overall in [Best Local LLMs 2026](/local-llms/best-local-llms-2026); 18-19 GB download on Ollama (read on 23 December 2026). Atomic Chat measured 48.5 tokens/s and 18,222 MiB of VRAM at 32K context on a desktop RTX 4090 (llama.cpp b10988, 21 S
+- Gemma 4 26B-A4B — mixture-of-experts, about 17 GB at Q4_K_M (Unsloth GGUF: 16.95 GB on Hugging Face, read on 23 December 2026); Atomic Chat measured 194.1 tokens/s on the same RTX 4090, and it leaves room for long context
+- Gemma 4 31B — 19-20 GB on Ollama (read on 23 December 2026); Atomic Chat measured 48.7 tokens/s and 20,380 MiB at 32K context with an IQ4_XS file, so context headroom is smaller
+- Qwen3.6-35B-A3B — mixture-of-experts alternative with about 3B active parameters per token; the Ollama build is 23 GB, so little room is left for context on 24 GB
+- Qwen4-35B-A3B — 37 GB on Ollama (read on 23 December 2026), so it does not fit one RTX 4090 and needs offload or two cards
+- Dual RTX 4090 gives full Q4 quality at real cost (a second card plus a beefier PSU and case). Single RTX 4090 + a 2-bit file keeps the build to one card but trades away noticeable output quality on tasks that need precision, like code generation or math.
+- For coding specifically, a current 27B–32B model at Q4 is the practical choice on one RTX 4090: it fits entirely on the GPU, while a 70B only fits as a 2-bit file, where code and math tend to degrade most. Two RTX 4090s running a 70B at Q4 add capacity, but for typical coding tasks the gap to a curr
+- No. NVIDIA lists NVLink as not supported on the RTX 4090 (nvidia.com, read on 23 December 2026), and the RTX 3090 was the last GeForce card to support it. Multi-GPU VRAM pooling for LLM inference works through software splitting in tools like llama.cpp (layer split) and vLLM (tensor parallel), not a
+- Can a 70B model run on one RTX 4090 at 2-bit?
+- Only the smallest files fit. For Llama 3.3 70B, IQ2_XS is about 21.1 GB and fits with little room for context, IQ2_M is 24.1 GB and does not, and Q2_K is 26.4 GB and does not (bartowski GGUF sizes, read on 23 December 2026). Casual chat can work, but precision tasks such as math, code and multi-step
+- No. Splitting a model across GPUs lets it fit, but adds communication overhead, and llama.cpp\'s default layer split passes the work from one GPU to the next instead of running both at once. Competitor guides read on 23 December 2026 give planning estimates of about 12-30 tokens per second for a 70B
+- A 27B–35B-class model at Q4. Qwen3.8-27B is listed as best overall (18-19 GB on Ollama; Atomic Chat measured 18,222 MiB at 32K context, so long contexts get tight on 24 GB), and Gemma 4 26B-A4B (about 17 GB at Q4_K_M) leaves more room for context. Both avoid the quality loss of a 70B model squeezed 
+- For most practical coding tasks on one RTX 4090, yes: a current 27B–32B model at Q4 fits entirely on the GPU, while a 70B only fits as a 2-bit file, where code quality tends to suffer most. A 70B at Q4 on two RTX 4090s offers more capacity, but the gap is often small — test your own prompts before b
+- Not at Q4. A 70B model needs about 43 GB at Q4 (Llama 3.3 70B Q4_K_M: 42.5 GB), above the RTX 5090\'s 32 GB, so a single 5090 still needs lower-bit quantization or CPU offload for 70B.
+- What power supply do two RTX 4090s need?
+- NVIDIA lists 450 W total graphics power and an 850 W minimum system power for one RTX 4090, and notes that a higher rating may be needed depending on the system (nvidia.com, read on 23 December 2026). For two cards, guides read on the same date suggest roughly 1,000-1,600 W (dev.to, InsiderLLM, tiln
+- How much context fits with a 70B model on two RTX 4090s?
+- About 5.5 GB of VRAM remains after the 42.5 GB Q4_K_M file on 48 GB. From the Llama 3.3 70B configuration (80 layers, 8 KV heads, head dimension 128), PromptQuorum calculates about 0.33 MB per token for an FP16 KV cache, so 8,000 tokens take roughly 2.7 GB and the remainder allows no more than about
+- How much do two RTX 4090s cost compared with two RTX 3090s?
+- InsiderLLM\'s tracker (page dated 27 November 2026) lists used RTX 4090s sold on eBay US at $2,575-3,010 per card in October 2026, about $5,150-6,020 for two; aliteq.com puts the average used listing at $3,387 on 18 December 2026, about $6,770 for two. Two used RTX 3090s at $1,500-1,725 each (Inside
+- RTX 4090: أفضل نموذج وإعداد 70B 2026 | Prompt Bites
+- بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~43 GB). أفضل نموذج لبطاقة واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B بطاقتان.
+- <strong>بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B: ملف Llama 3.3 70B بدقة Q4_K_M حجمه 42.5 GB.</strong> الإعدادات الواقعية: بطاقتا RTX 4090 (48 GB)، أو بطاقة 4090 بملف 2 بت مثل IQ2_XS (حوالي 21 GB، جودة أقل)، أو بطاقة 4090 مع تفريغ إلى CPU/RAM (أبطأ).
+- بطاقة RTX 4090 واحدة لا تستوعب نموذج 70B: ملف Llama 3.3 70B بدقة Q4_K_M حجمه 42.5 GB مقابل 24 GB على البطاقة. بطاقتا RTX 4090 (48 GB مجتمعة)، أو بطاقة 4090 واحدة بملف 2 بت مثل IQ2_XS (حوالي 21 GB)، أو تفريغ CPU هي الخيارات الثلاثة الواقعية.
+- نموذج 70B يحتاج حوالي 43 GB بدقة Q4_K_M (Llama 3.3 70B: ملف 42.5 GB، نسخة bartowski GGUF على Hugging Face، قُرئ في 23 ديسمبر 2026) — أعلى بكثير من 24 GB لبطاقة RTX 4090 الواحدة.
+- بطاقتا RTX 4090 (48 GB مجتمعة) مع llama.cpp (تقسيم الطبقات افتراضيًا) أو vLLM (توازي الموتّرات) هو الطريق الأنظف لجودة كاملة.
+- بطاقة RTX 4090 واحدة تستوعب 70B فقط كملف 2 بت مثل IQ2_XS (حوالي 21 GB)؛ ملف Q2_K (26.4 GB) لا يتسع، وتنخفض الجودة بشكل ملحوظ مقارنة بـ Q4.
+- على بطاقة RTX 4090 واحدة، شغّل Qwen3.8-27B أو Gemma 4 26B-A4B بدقة Q4 بدلًا من نموذج 70B مضغوط إلى 2 بت.
+- نموذج 70B يحتاج حوالي 43 GB بدقة Q4 (Llama 3.3 70B Q4_K_M: 42.5 GB) — 24 GB لبطاقة RTX 4090 الواحدة غير كافية
+- أفضل إعداد بجودة كاملة: بطاقتا RTX 4090 (48 GB مجتمعة) عبر llama.cpp (تقسيم الطبقات) أو vLLM (توازي الموتّرات)
+- حل بديل ببطاقة واحدة: لا يتسع إلا ملف 2 بت مثل IQ2_XS (حوالي 21 GB)؛ أما Q2_K (26.4 GB) فلا يتسع، وتنخفض الجودة بشكل ملحوظ
+- أفضل نموذج لبطاقة RTX 4090 واحدة: نموذج من فئة 27B–35B بدقة Q4 (Qwen3.8-27B وGemma 4 26B-A4B) — وليس نموذج 70B مضغوطًا إلى 2 بت
+- <strong>أفضل إعداد RTX 4090 لتشغيل نموذج 70B بجودة كاملة هو بطاقتا RTX 4090 مجتمعتان لتوفير 48 GB من VRAM، تُشغَّلان عبر llama.cpp أو vLLM.</strong> ملف Llama 3.3 70B بدقة Q4_K_M حجمه 42.52 GB في إصدار bartowski GGUF على Hugging Face (قُرئ في 23 ديسمبر 2026)، وتغطي 48 GB ذلك مع نحو 5.5 GB متبقية للس
+- يتطلب هذا لوحة أم وهيكلًا بفتحتي PCIe x16 (يفضل أن تكونا بعرض x8 على الأقل) ومساحة لبطاقتين كبيرتين. تذكر NVIDIA قدرة 450 W للطاقة الإجمالية للبطاقة و850 W كحد أدنى لقدرة النظام لبطاقة RTX 4090 واحدة (nvidia.com، قُرئ في 23 ديسمبر 2026)؛ وتقترح أدلة بطاقتي 4090 المقروءة في اليوم نفسه مزودات طاقة بنح
+- إذا لم تكن بطاقة RTX 4090 ثانية ضمن الميزانية، فإن الحل البديل ببطاقة واحدة هو ملف 2 بت. في Llama 3.3 70B يبلغ حجم IQ2_XS نحو 21.1 GB ويترك مساحة ضئيلة للسياق، بينما ملف Q2_K حجمه 26.4 GB ولا يتسع في 24 GB (أحجام bartowski GGUF، قُرئت في 23 ديسمبر 2026). تنخفض جودة المخرجات بوضوح مقارنة بـ Q4. أما ت
+- يحتاج السياق أيضًا إلى VRAM. من إعدادات Llama 3.3 70B (80 طبقة، 8 رؤوس KV، بعد الرأس 128) تحسب PromptQuorum نحو 0.33 MB لكل رمز لذاكرة KV بدقة FP16، أي نحو 2.7 GB لـ 8,000 رمز. لذلك فإن نحو 5.5 GB المتبقية على بطاقتي RTX 4090 بعد النموذج البالغ 42.5 GB تكفي لنحو 16,000 رمز على الأكثر، قبل حمل وقت ال
+- الأسعار: يذكر متتبّع InsiderLLM (صفحة محدّثة في 27 نوفمبر 2026، قُرئت في 23 ديسمبر 2026) أن بطاقات RTX 4090 المستعملة المباعة على eBay الأمريكي بلغت $2,575-3,010 للبطاقة (أكتوبر 2026)، أي نحو $5,150-6,020 للبطاقتين؛ وتعطي aliteq.com (نُشرت في 23 ديسمبر 2026) متوسط سعر إعلانات مستعملة قدره $3,387 في 
+- <strong>أفضل نموذج لبطاقة RTX 4090 واحدة هو نموذج حديث من فئة 27B–35B بدقة Q4، وليس نموذج 70B مضغوطًا إلى 2 بت.</strong> يتسع نموذج 27B–32B بدقة Q4 داخل 24 GB دون خسارة الجودة الناتجة عن التكميم بـ2 بت، التي تميل إلى الإضرار بالأكواد والرياضيات أكثر من غيرها. تتبع الاختيارات [أفضل نماذج LLM المحلية 
+- Qwen3.8-27B (`ollama pull qwen3.8:27b`) — مُدرج كأفضل نموذج شامل في [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026)؛ حجم التنزيل 18-19 GB على Ollama (قُرئ في 23 ديسمبر 2026). قاست Atomic Chat سرعة 48.5 رمزًا في الثانية واستهلاك 18,222 MiB من VRAM عند سياق 32K على بطاقة RTX 4090 مك
+- Gemma 4 26B-A4B — مزيج خبراء، حوالي 17 GB بدقة Q4_K_M (Unsloth GGUF: 16.95 GB على Hugging Face، قُرئ في 23 ديسمبر 2026)؛ قاست Atomic Chat سرعة 194.1 رمزًا في الثانية على البطاقة نفسها، ويترك مساحة لسياق طويل
+- Gemma 4 31B — 19-20 GB على Ollama (قُرئ في 23 ديسمبر 2026)؛ قاست Atomic Chat سرعة 48.7 رمزًا في الثانية و20,380 MiB عند سياق 32K مع ملف IQ4_XS، لذا فهامش السياق أصغر
+- Qwen3.6-35B-A3B — بديل مزيج خبراء بنحو 3B معامل نشط لكل رمز؛ نسخة Ollama حجمها 23 GB، فتبقى مساحة قليلة للسياق على 24 GB
+- Qwen4-35B-A3B — 37 GB على Ollama (قُرئ في 23 ديسمبر 2026)، فلا يتسع في بطاقة RTX 4090 واحدة ويحتاج إلى تفريغ أو بطاقتين
+- توفّر البطاقتان RTX 4090 جودة Q4 كاملة بتكلفة حقيقية (بطاقة ثانية بالإضافة إلى مزود طاقة وهيكل أقوى). بينما تحافظ بطاقة RTX 4090 واحدة + ملف 2 بت على البناء ببطاقة واحدة لكنها تضحي بجودة مخرجات ملحوظة في المهام التي تحتاج دقة، مثل توليد الأكواد أو الرياضيات.
+- للبرمجة تحديدًا، يمثّل نموذج حديث من فئة 27B–32B بدقة Q4 الخيار العملي على بطاقة RTX 4090 واحدة: فهو يتسع بالكامل في الـGPU، بينما لا يتسع نموذج 70B إلا كملف 2 بت حيث تميل جودة الأكواد والرياضيات إلى التراجع أكثر. تضيف بطاقتا RTX 4090 مع نموذج 70B بدقة Q4 سعة أكبر، لكن في مهام البرمجة المعتادة غالبً
+- لا. تدرج NVIDIA تقنية NVLink كغير مدعومة في RTX 4090 (nvidia.com، قُرئ في 23 ديسمبر 2026)، وكانت RTX 3090 آخر بطاقة GeForce تدعمها. يعمل تجميع VRAM متعدد GPU لاستدلال LLM عبر تقسيم برمجي في أدوات مثل llama.cpp (تقسيم الطبقات) وvLLM (توازي الموتّرات)، وليس عبر جسر عتادي، ويمر عبر PCIe.
+- هل يمكن تشغيل نموذج 70B على بطاقة RTX 4090 واحدة بدقة 2 بت؟
+- تتسع فقط أصغر الملفات. في Llama 3.3 70B يبلغ حجم IQ2_XS نحو 21.1 GB ويتسع مع مساحة ضئيلة للسياق، أما IQ2_M فحجمه 24.1 GB ولا يتسع، وQ2_K حجمه 26.4 GB ولا يتسع (أحجام bartowski GGUF، قُرئت في 23 ديسمبر 2026). قد تصلح الدردشة العادية، لكن المهام التي تتطلب دقة مثل الرياضيات والأكواد والاستدلال متعدد ا
+- لا. تقسيم النموذج عبر بطاقات GPU يتيح استيعابه لكنه يضيف عبء اتصال، كما أن تقسيم الطبقات الافتراضي في llama.cpp يمرّر العمل من بطاقة إلى التالية بدلًا من تشغيل البطاقتين معًا. تعطي أدلة منافسة قُرئت في 23 ديسمبر 2026 تقديرات تخطيطية بنحو 12-30 رمزًا في الثانية لنموذج 70B بدقة Q4_K_M على بطاقتي RTX 4
+- نموذج من فئة 27B–35B بدقة Q4. يُدرج Qwen3.8-27B كأفضل نموذج شامل (18-19 GB على Ollama؛ وقاست Atomic Chat استهلاك 18,222 MiB عند سياق 32K، لذا تضيق السياقات الطويلة على 24 GB)، بينما يترك Gemma 4 26B-A4B (حوالي 17 GB بدقة Q4_K_M) مساحة أكبر للسياق. كلاهما يتجنب خسارة الجودة في نموذج 70B مضغوط إلى 2 ب
+- في معظم مهام البرمجة العملية على بطاقة RTX 4090 واحدة، نعم: يتسع نموذج حديث من فئة 27B–32B بدقة Q4 بالكامل في الـGPU، بينما لا يتسع نموذج 70B إلا كملف 2 بت حيث تميل جودة الأكواد إلى التضرر أكثر. يوفر 70B بدقة Q4 على بطاقتي RTX 4090 سعة أكبر، لكن الفارق غالبًا صغير — جرّب مطالباتك الخاصة قبل شراء بطا
+- ليس بدقة Q4. يحتاج نموذج 70B إلى نحو 43 GB بدقة Q4 (Llama 3.3 70B Q4_K_M: 42.5 GB)، أي أكثر من 32 GB في RTX 5090، لذا تظل بطاقة 5090 الواحدة بحاجة إلى تكميم أدنى أو تفريغ إلى CPU لتشغيل 70B.
+- ما مزود الطاقة الذي تحتاجه بطاقتا RTX 4090؟
+- تذكر NVIDIA قدرة 450 W للطاقة الإجمالية للبطاقة و850 W كحد أدنى لقدرة النظام لبطاقة RTX 4090 واحدة، وتشير إلى أنه قد تلزم قدرة أعلى بحسب النظام (nvidia.com، قُرئ في 23 ديسمبر 2026). وبالنسبة لبطاقتين، تقترح أدلة قُرئت في اليوم نفسه نحو 1,000-1,600 W (dev.to وInsiderLLM وtilnote). كما يقترح tilnote ت
+- كم من السياق يتسع مع نموذج 70B على بطاقتي RTX 4090؟
+- يتبقى نحو 5.5 GB من VRAM بعد ملف Q4_K_M البالغ 42.5 GB من أصل 48 GB. من إعدادات Llama 3.3 70B (80 طبقة، 8 رؤوس KV، بعد الرأس 128) تحسب PromptQuorum نحو 0.33 MB لكل رمز لذاكرة KV بدقة FP16، فتشغل 8,000 رمز نحو 2.7 GB، ويسمح الباقي بنحو 16,000 رمز على الأكثر قبل حمل وقت التشغيل. ويمكن لسياق أقصر أو ذا
+- كم تكلف بطاقتا RTX 4090 مقارنة ببطاقتي RTX 3090؟
+- يذكر متتبّع InsiderLLM (صفحة محدّثة في 27 نوفمبر 2026) أن بطاقات RTX 4090 المستعملة المباعة على eBay الأمريكي بلغت $2,575-3,010 للبطاقة في أكتوبر 2026، أي نحو $5,150-6,020 للبطاقتين؛ وتضع aliteq.com متوسط الإعلانات المستعملة عند $3,387 في 18 ديسمبر 2026، أي نحو $6,770 للبطاقتين. أما بطاقتا RTX 3090 
+- [كم VRAM يلزم لنموذج 70B؟](/ar/prompt-bites/vram-for-70b-model) — حساب VRAM الأساسي
+- [أفضل GPU بأقل من 1,000 دولار لتشغيل LLM محليًا](/ar/prompt-bites/best-gpu-under-1000-local-llm) — فئة بطاقة 4090 الواحدة
+- [دليل شراء GPU لتشغيل LLM محليًا 2026](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026) — المقارنة الكاملة لفئات الميزانية
+- Eine RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~43 GB) nicht. Beste Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090.
+- <strong>Eine einzelne RTX 4090 (24 GB) fasst ein 70B-Modell nicht: Llama 3.3 70B in Q4_K_M ist 42,5 GB groß.</strong> Realistische Setups: zwei RTX 4090 (48 GB kombiniert), eine 4090 mit einer 2-Bit-Datei wie IQ2_XS (rund 21 GB, geringere Qualität) oder eine 4090 mit CPU/RAM-Offload (langsamer).
+- Eine einzelne RTX 4090 fasst ein 70B-Modell nicht: Llama 3.3 70B in Q4_K_M ist 42,5 GB groß, die Karte hat 24 GB. Zwei RTX 4090 (48 GB kombiniert), eine 4090 mit einer 2-Bit-Datei wie IQ2_XS (rund 21 GB) oder CPU-Offload sind die drei realistischen Optionen.
+- Ein 70B-Modell benötigt etwa 43 GB in Q4_K_M (Llama 3.3 70B: 42,5-GB-Datei, bartowski-GGUF auf Hugging Face, gelesen am 23. Dezember 2026) — deutlich über den 24 GB einer RTX 4090.
+- Zwei RTX 4090 (48 GB kombiniert) mit llama.cpp (standardmäßig Layer-Split) oder vLLM (tensor-parallel) ist der sauberste Weg mit voller Qualität.
+- Eine einzelne RTX 4090 fasst 70B nur als 2-Bit-Datei wie IQ2_XS (rund 21 GB); die Q2_K-Datei (26,4 GB) passt nicht, und die Qualität sinkt sichtbar gegenüber Q4.
+- Auf einer einzelnen RTX 4090 laufen Qwen3.8-27B oder Gemma 4 26B-A4B in Q4 besser als ein auf 2 Bit gequetschtes 70B-Modell.
+- Ein 70B-Modell benötigt etwa 43 GB in Q4 (Llama 3.3 70B Q4_K_M: 42,5 GB) — die 24 GB einer einzelnen RTX 4090 reichen nicht
+- Bestes Setup mit voller Qualität: zwei RTX 4090 (48 GB kombiniert) über llama.cpp (Layer-Split) oder vLLM (tensor-parallel)
+- Workaround mit einer 4090: Nur eine 2-Bit-Datei wie IQ2_XS (rund 21 GB) passt; Q2_K (26,4 GB) passt nicht, und die Qualität sinkt sichtbar
+- Bestes Modell für eine RTX 4090: ein Modell der 27B–35B-Klasse in Q4 (Qwen3.8-27B, Gemma 4 26B-A4B) – kein auf 2 Bit gequetschtes 70B-Modell
+- <strong>Das beste RTX-4090-Setup, um ein 70B-Modell in voller Qualität zu betreiben, sind zwei kombinierte RTX 4090 mit 48 GB VRAM, betrieben über llama.cpp oder vLLM.</strong> Llama 3.3 70B in Q4_K_M ist in der bartowski-GGUF-Veröffentlichung auf Hugging Face eine 42,52-GB-Datei (gelesen am 23. Dez
+- Dafür braucht es ein Mainboard und Gehäuse mit zwei PCIe-x16-Slots (idealerweise beide mit mindestens x8) und Platz für zwei große Karten. NVIDIA nennt für eine RTX 4090 450 W Gesamtleistungsaufnahme der Grafikkarte und mindestens 850 W Systemleistung (nvidia.com, gelesen am 23. Dezember 2026); Dual
+- Ist eine zweite RTX 4090 nicht im Budget, ist eine 2-Bit-Datei der Single-GPU-Ausweg. Bei Llama 3.3 70B ist IQ2_XS rund 21,1 GB groß und lässt wenig Platz für Kontext, während die Q2_K-Datei 26,4 GB groß ist und nicht in 24 GB passt (bartowski-GGUF-Größen, gelesen am 23. Dezember 2026). Die Ausgabeq
+- Auch der Kontext braucht VRAM. Aus der Konfiguration von Llama 3.3 70B (80 Layer, 8 KV-Heads, Head-Dimension 128) berechnet PromptQuorum rund 0,33 MB pro Token für einen FP16-KV-Cache, etwa 2,7 GB für 8.000 Token. Die rund 5,5 GB, die auf zwei RTX 4090 nach dem 42,5-GB-Modell übrig bleiben, reichen 
+- Preise: Der Tracker von InsiderLLM (Seite vom 27. November 2026, gelesen am 23. Dezember 2026) nennt für gebrauchte RTX 4090, bei eBay US verkauft, 2.575–3.010 US-Dollar pro Karte (Oktober 2026); zwei Karten kosten damit etwa 5.150–6.020 US-Dollar. aliteq.com (veröffentlicht am 23. Dezember 2026) gi
+- <strong>Das beste Modell für eine einzelne RTX 4090 ist ein aktuelles Modell der 27B–35B-Klasse in Q4, kein auf 2 Bit gequetschtes 70B-Modell.</strong> Ein 27B–32B-Modell in Q4 bleibt innerhalb von 24 GB, ohne den Qualitätsverlust der 2-Bit-Quantisierung, der Code und Mathematik tendenziell am stärk
+- Qwen3.8-27B (`ollama pull qwen3.8:27b`) – in [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) als bestes Gesamtmodell geführt; 18-19 GB Download bei Ollama (gelesen am 23. Dezember 2026). Atomic Chat maß 48,5 Tokens/s und 18.222 MiB VRAM bei 32K Kontext auf einer Desktop-RTX-4090 (llama
+- Gemma 4 26B-A4B – Mixture-of-Experts, rund 17 GB in Q4_K_M (Unsloth-GGUF: 16,95 GB auf Hugging Face, gelesen am 23. Dezember 2026); Atomic Chat maß 194,1 Tokens/s auf derselben RTX 4090, und es lässt Platz für langen Kontext
+- Gemma 4 31B – 19-20 GB bei Ollama (gelesen am 23. Dezember 2026); Atomic Chat maß 48,7 Tokens/s und 20.380 MiB bei 32K Kontext mit einer IQ4_XS-Datei, der Kontextspielraum ist also kleiner
+- Qwen3.6-35B-A3B – Mixture-of-Experts-Alternative mit rund 3B aktiven Parametern pro Token; der Ollama-Build ist 23 GB groß, auf 24 GB bleibt wenig Platz für Kontext
+- Qwen4-35B-A3B – 37 GB bei Ollama (gelesen am 23. Dezember 2026), passt also nicht auf eine RTX 4090 und braucht Offload oder zwei Karten
+- Dual-RTX-4090 liefert volle Q4-Qualität zu echten Kosten (eine zweite Karte plus stärkeres Netzteil und Gehäuse). Eine einzelne RTX 4090 mit einer 2-Bit-Datei hält den Build auf eine Karte beschränkt, opfert aber merkliche Ausgabequalität bei Aufgaben, die Präzision erfordern, etwa Codegenerierung o
+- Speziell fürs Programmieren ist ein aktuelles 27B–32B-Modell in Q4 die praktische Wahl auf einer RTX 4090: Es passt vollständig auf die GPU, während ein 70B-Modell nur als 2-Bit-Datei passt, wo Code und Mathematik tendenziell am stärksten leiden. Zwei RTX 4090 mit einem 70B-Modell in Q4 bieten mehr 
+- Nein. NVIDIA führt NVLink bei der RTX 4090 als nicht unterstützt (nvidia.com, gelesen am 23. Dezember 2026); die RTX 3090 war die letzte GeForce-Karte mit NVLink. Das VRAM-Pooling mehrerer GPUs für LLM-Inferenz funktioniert über softwareseitige Aufteilung in Tools wie llama.cpp (Layer-Split) und vLL
+- Läuft ein 70B-Modell auf einer RTX 4090 in 2 Bit?
+- Nur die kleinsten Dateien passen. Bei Llama 3.3 70B ist IQ2_XS rund 21,1 GB groß und passt mit wenig Kontextreserve, IQ2_M ist 24,1 GB groß und passt nicht, Q2_K ist 26,4 GB groß und passt nicht (bartowski-GGUF-Größen, gelesen am 23. Dezember 2026). Lockerer Chat kann funktionieren, doch bei Präzisi
+- Nein. Die Aufteilung eines Modells auf mehrere GPUs lässt es passen, fügt aber Kommunikations-Overhead hinzu, und der Standard-Layer-Split von llama.cpp reicht die Arbeit von einer GPU zur nächsten weiter, statt beide gleichzeitig zu nutzen. Konkurrenz-Ratgeber, gelesen am 23. Dezember 2026, nennen 
+- Ein Modell der 27B–35B-Klasse in Q4. Qwen3.8-27B ist als bestes Gesamtmodell geführt (18-19 GB bei Ollama; Atomic Chat maß 18.222 MiB bei 32K Kontext, bei langem Kontext wird es auf 24 GB also eng), Gemma 4 26B-A4B (rund 17 GB in Q4_K_M) lässt mehr Platz für Kontext. Beide vermeiden den Qualitätsver
+- Für die meisten praktischen Coding-Aufgaben auf einer RTX 4090 ja: Ein aktuelles 27B–32B-Modell in Q4 passt komplett auf die GPU, ein 70B-Modell nur als 2-Bit-Datei, wo die Code-Qualität tendenziell am stärksten leidet. Ein 70B in Q4 auf zwei RTX 4090 bietet mehr Kapazität, der Abstand ist aber oft 
+- Nicht in Q4. Ein 70B-Modell braucht in Q4 etwa 43 GB (Llama 3.3 70B Q4_K_M: 42,5 GB) und damit mehr als die 32 GB der RTX 5090; eine einzelne 5090 benötigt für 70B weiterhin eine stärkere Quantisierung oder CPU-Offload.
+- Welches Netzteil brauchen zwei RTX 4090?
+- NVIDIA nennt für eine RTX 4090 450 W Gesamtleistungsaufnahme der Grafikkarte und mindestens 850 W Systemleistung und weist darauf hin, dass je nach System eine höhere Leistung nötig sein kann (nvidia.com, gelesen am 23. Dezember 2026). Für zwei Karten empfehlen Ratgeber, am selben Tag gelesen, etwa 
+- Wie viel Kontext passt bei einem 70B-Modell auf zwei RTX 4090?
+- Nach der 42,5-GB-Datei in Q4_K_M bleiben von 48 GB rund 5,5 GB VRAM übrig. Aus der Konfiguration von Llama 3.3 70B (80 Layer, 8 KV-Heads, Head-Dimension 128) berechnet PromptQuorum rund 0,33 MB pro Token für einen FP16-KV-Cache; 8.000 Token belegen so etwa 2,7 GB, und der Rest reicht für höchstens e
+- Was kosten zwei RTX 4090 im Vergleich zu zwei RTX 3090?
+- Der Tracker von InsiderLLM (Seite vom 27. November 2026) nennt für gebrauchte RTX 4090, bei eBay US verkauft, 2.575–3.010 US-Dollar pro Karte im Oktober 2026, für zwei etwa 5.150–6.020 US-Dollar; aliteq.com gibt den Durchschnitt gebrauchter Angebote am 18. Dezember 2026 mit 3.387 US-Dollar an, für z
+- [Wie viel VRAM braucht ein 70B-Modell?](/de/prompt-bites/vram-for-70b-model) — die zugrunde liegende VRAM-Rechnung
+- [Beste GPU unter 1.000 $ für lokale LLM-Inferenz](/de/prompt-bites/best-gpu-under-1000-local-llm) — die Single-4090-Stufe
+- [Kompletter GPU-Kaufratgeber für lokale LLMs 2026](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026) — vollständiger Preisklassenvergleich
+- RTX 4090: mejor modelo y setup 70B 2026 | Prompt Bites
+- Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~43 GB). Mejores modelos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090.
+- <strong>Una sola RTX 4090 (24 GB) no aloja un 70B: Llama 3.3 70B en Q4_K_M pesa 42,5 GB.</strong> Opciones realistas: dos RTX 4090 (48 GB), una 4090 con un archivo IQ2_XS de 2 bits (~21 GB, menor calidad) o una 4090 con descarga a CPU/RAM (más lento).
+- Una sola RTX 4090 no puede alojar un modelo de 70B: Llama 3.3 70B en Q4_K_M pesa 42,5 GB frente a los 24 GB de la tarjeta. Dos RTX 4090 (48 GB combinados), una 4090 con un archivo de 2 bits como IQ2_XS (unos 21 GB) o descarga a CPU son las tres opciones realistas.
+- Un modelo de 70B necesita unos 43 GB en Q4_K_M (Llama 3.3 70B: archivo de 42,5 GB, GGUF de bartowski en Hugging Face, leído el 23 de diciembre de 2026), muy por encima de los 24 GB de una RTX 4090.
+- Dos RTX 4090 (48 GB combinados) con llama.cpp (división por capas por defecto) o vLLM (tensor-paralelo) es el camino más limpio para calidad completa.
+- Una sola RTX 4090 solo aloja un 70B como archivo de 2 bits, como IQ2_XS (unos 21 GB); el archivo Q2_K (26,4 GB) no cabe, y la calidad baja visiblemente frente a Q4.
+- En una sola RTX 4090, ejecuta Qwen3.8-27B o Gemma 4 26B-A4B en Q4 en lugar de un modelo de 70B comprimido a 2 bits.
+- Un modelo de 70B necesita unos 43 GB en Q4 (Llama 3.3 70B Q4_K_M: 42,5 GB) — los 24 GB de una sola RTX 4090 no son suficientes
+- Mejor configuración de calidad completa: dos RTX 4090 (48 GB combinados) con llama.cpp (división por capas) o vLLM (tensor-paralelo)
+- Solución con una sola 4090: solo cabe un archivo de 2 bits como IQ2_XS (unos 21 GB); Q2_K (26,4 GB) no cabe, y la calidad baja visiblemente
+- Mejor modelo para una RTX 4090: uno de la clase 27B–35B en Q4 (Qwen3.8-27B, Gemma 4 26B-A4B), no un 70B comprimido a 2 bits
+- <strong>La mejor configuración RTX 4090 para ejecutar un modelo de 70B con calidad completa son dos RTX 4090 combinadas para 48 GB de VRAM, ejecutadas con llama.cpp o vLLM.</strong> Llama 3.3 70B en Q4_K_M es un archivo de 42,52 GB en la publicación GGUF de bartowski en Hugging Face (leído el 23 de 
+- Esto requiere una placa base y una caja con dos ranuras PCIe x16 (idealmente ambas con al menos x8) y espacio para dos tarjetas grandes. NVIDIA indica 450 W de potencia gráfica total y 850 W de potencia mínima del sistema para una RTX 4090 (nvidia.com, leído el 23 de diciembre de 2026); guías de dob
+- Si una segunda RTX 4090 no está en el presupuesto, la alternativa de una sola GPU es un archivo de 2 bits. En Llama 3.3 70B, IQ2_XS pesa unos 21,1 GB y deja poco margen para el contexto, mientras que el archivo Q2_K pesa 26,4 GB y no cabe en 24 GB (tamaños GGUF de bartowski, leído el 23 de diciembre
+- El contexto también necesita VRAM. A partir de la configuración de Llama 3.3 70B (80 capas, 8 cabezas KV, dimensión de cabeza 128), PromptQuorum calcula unos 0,33 MB por token para una caché KV en FP16, es decir, unos 2,7 GB para 8.000 tokens. Los 5,5 GB aproximados que quedan en dos RTX 4090 tras e
+- Precios: el seguimiento de InsiderLLM (página actualizada el 27 de noviembre de 2026, leída el 23 de diciembre de 2026) indica para RTX 4090 de segunda mano vendidas en eBay EE. UU. entre 2.575 y 3.010 USD por tarjeta (octubre de 2026), unos 5.150-6.020 USD por dos; aliteq.com (publicado el 23 de di
+- <strong>El mejor modelo para una sola RTX 4090 es un modelo actual de la clase 27B–35B en Q4, no un modelo de 70B comprimido a 2 bits.</strong> Un modelo de 27B–32B en Q4 cabe en 24 GB sin la pérdida de calidad de la cuantización de 2 bits, que tiende a afectar sobre todo al código y a las matemátic
+- Qwen3.8-27B (`ollama pull qwen3.8:27b`) — figura como mejor modelo general en [Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026); descarga de 18-19 GB en Ollama (leído el 23 de diciembre de 2026). Atomic Chat midió 48,5 tokens/s y 18.222 MiB de VRAM con 32K de contexto en una RTX 4090 d
+- Gemma 4 26B-A4B — mezcla de expertos, unos 17 GB en Q4_K_M (GGUF de Unsloth: 16,95 GB en Hugging Face, leído el 23 de diciembre de 2026); Atomic Chat midió 194,1 tokens/s en la misma RTX 4090, y deja margen para contextos largos
+- Gemma 4 31B — 19-20 GB en Ollama (leído el 23 de diciembre de 2026); Atomic Chat midió 48,7 tokens/s y 20.380 MiB con 32K de contexto y un archivo IQ4_XS, por lo que el margen de contexto es menor
+- Qwen3.6-35B-A3B — alternativa de mezcla de expertos con unos 3B parámetros activos por token; la versión de Ollama pesa 23 GB, así que queda poco margen para el contexto en 24 GB
+- Qwen4-35B-A3B — 37 GB en Ollama (leído el 23 de diciembre de 2026): no cabe en una RTX 4090 y requiere descarga a CPU o dos tarjetas
+- Dos RTX 4090 dan calidad Q4 completa a un costo real (una segunda tarjeta más una fuente de poder y una caja más robustas). Una sola RTX 4090 con un archivo de 2 bits mantiene la construcción en una sola tarjeta, pero sacrifica una calidad de salida notable en tareas que requieren precisión, como ge
+- Para programar en concreto, un modelo actual de 27B–32B en Q4 es la opción práctica en una RTX 4090: cabe por completo en la GPU, mientras que un 70B solo cabe como archivo de 2 bits, donde el código y las matemáticas tienden a degradarse más. Dos RTX 4090 con un 70B en Q4 aportan más capacidad, per
+- No. NVIDIA indica que NVLink no está disponible en la RTX 4090 (nvidia.com, leído el 23 de diciembre de 2026); la RTX 3090 fue la última GeForce compatible. La puesta en común de VRAM multi-GPU para inferencia de LLM funciona mediante división por software en herramientas como llama.cpp (división po
+- ¿Puede un modelo de 70B ejecutarse en una RTX 4090 con 2 bits?
+- Solo caben los archivos más pequeños. En Llama 3.3 70B, IQ2_XS pesa unos 21,1 GB y cabe con poco margen para el contexto, IQ2_M pesa 24,1 GB y no cabe, y Q2_K pesa 26,4 GB y no cabe (tamaños GGUF de bartowski, leído el 23 de diciembre de 2026). El chat casual puede funcionar, pero las tareas de prec
+- No. Dividir un modelo entre GPU permite que quepa, pero añade sobrecarga de comunicación, y la división por capas por defecto de llama.cpp pasa el trabajo de una GPU a la siguiente en lugar de usar ambas a la vez. Guías de la competencia leídas el 23 de diciembre de 2026 dan estimaciones de planific
+- Un modelo de la clase 27B–35B en Q4. Qwen3.8-27B figura como mejor modelo general (18-19 GB en Ollama; Atomic Chat midió 18.222 MiB con 32K de contexto, así que con contextos largos va justo en 24 GB) y Gemma 4 26B-A4B (unos 17 GB en Q4_K_M) deja más margen para el contexto. Ambos evitan la pérdida 
+- Para la mayoría de las tareas de programación en una RTX 4090, sí: un modelo actual de 27B–32B en Q4 cabe entero en la GPU, mientras que un 70B solo cabe como archivo de 2 bits, donde la calidad del código tiende a resentirse más. Un 70B en Q4 con dos RTX 4090 ofrece más capacidad, pero la diferenci
+- No en Q4. Un modelo de 70B necesita unos 43 GB en Q4 (Llama 3.3 70B Q4_K_M: 42,5 GB), por encima de los 32 GB de la RTX 5090, así que una sola 5090 sigue necesitando una cuantización más baja o descarga a CPU para 70B.
+- ¿Qué fuente de alimentación necesitan dos RTX 4090?
+- NVIDIA indica 450 W de potencia gráfica total y 850 W de potencia mínima del sistema para una RTX 4090, y señala que puede hacer falta una potencia mayor según el sistema (nvidia.com, leído el 23 de diciembre de 2026). Para dos tarjetas, guías leídas el mismo día sugieren unos 1.000-1.600 W (dev.to,
+- ¿Cuánto contexto cabe con un modelo de 70B en dos RTX 4090?
+- Tras el archivo Q4_K_M de 42,5 GB quedan unos 5,5 GB de VRAM de los 48 GB. A partir de la configuración de Llama 3.3 70B (80 capas, 8 cabezas KV, dimensión de cabeza 128), PromptQuorum calcula unos 0,33 MB por token para una caché KV en FP16: 8.000 tokens ocupan unos 2,7 GB, y el resto permite como 
+- ¿Cuánto cuestan dos RTX 4090 frente a dos RTX 3090?
+- El seguimiento de InsiderLLM (página actualizada el 27 de noviembre de 2026) indica para RTX 4090 de segunda mano vendidas en eBay EE. UU. entre 2.575 y 3.010 USD por tarjeta en octubre de 2026, unos 5.150-6.020 USD por dos; aliteq.com sitúa la media de anuncios de segunda mano en 3.387 USD el 18 de
+- [¿Cuánta VRAM Necesitas para un Modelo de 70B?](/es/prompt-bites/vram-for-70b-model) — la matemática de VRAM subyacente
+- [Mejor GPU por Menos de $1,000 para Inferencia de LLM Local](/es/prompt-bites/best-gpu-under-1000-local-llm) — el nivel de una sola 4090
+- [Guía de Compra de GPU para LLMs Locales 2026](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026) — comparación completa por niveles de presupuesto
+- RTX 4090 : meilleur modèle, setup 70B 2026 | Prompt Bites
+- Une seule RTX 4090 (24 Go) ne contient pas un 70B en Q4 (~43 Go). Meilleurs modèles pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour 70B : deux 4090.
+- <strong>Une seule RTX 4090 (24 Go) ne contient pas un 70B : Llama 3.3 70B en Q4_K_M pèse 42,5 Go.</strong> Options réalistes : deux RTX 4090 (48 Go), une 4090 avec un fichier IQ2_XS 2 bits (~21 Go, qualité moindre) ou avec déchargement CPU/RAM (plus lent).
+- Une seule RTX 4090 ne peut pas contenir un modèle 70B : Llama 3.3 70B en Q4_K_M pèse 42,5 Go, contre 24 Go sur la carte. Deux RTX 4090 (48 Go combinés), une 4090 avec un fichier 2 bits IQ2_XS (environ 21 Go) ou un déchargement CPU sont les trois options réalistes.
+- Un modèle 70B nécessite environ 43 Go en Q4_K_M (Llama 3.3 70B : fichier de 42,5 Go, GGUF de bartowski sur Hugging Face, lu le 23 décembre 2026), bien au-dessus des 24 Go d\'une RTX 4090.
+- Deux RTX 4090 (48 Go combinés) avec llama.cpp (répartition par couches par défaut) ou vLLM (parallélisme tensoriel) est la voie la plus propre en pleine qualité.
+- Une seule RTX 4090 ne contient un 70B que sous forme de fichier 2 bits comme IQ2_XS (environ 21 Go) ; le fichier Q2_K (26,4 Go) ne tient pas, et la qualité baisse visiblement par rapport à Q4.
+- Sur une seule RTX 4090, exécutez Qwen3.8-27B ou Gemma 4 26B-A4B en Q4 plutôt qu\'un modèle 70B comprimé à 2 bits.
+- Un modèle 70B nécessite environ 43 Go en Q4 (Llama 3.3 70B Q4_K_M : 42,5 Go) — les 24 Go d\'une seule RTX 4090 ne suffisent pas
+- Meilleure configuration en pleine qualité : deux RTX 4090 (48 Go combinés) via llama.cpp (répartition par couches) ou vLLM (parallélisme tensoriel)
+- Solution de contournement mono-4090 : seul un fichier 2 bits comme IQ2_XS (environ 21 Go) tient ; Q2_K (26,4 Go) ne tient pas, et la qualité baisse visiblement
+- Meilleur modèle pour une RTX 4090 : un modèle de classe 27B–35B en Q4 (Qwen3.8-27B, Gemma 4 26B-A4B), pas un 70B comprimé à 2 bits
+- <strong>La meilleure configuration RTX 4090 pour faire tourner un modèle 70B en pleine qualité consiste en deux RTX 4090 combinées pour 48 Go de VRAM, exécutées via llama.cpp ou vLLM.</strong> Llama 3.3 70B en Q4_K_M est un fichier de 42,52 Go dans la publication GGUF de bartowski sur Hugging Face (
+- Cela nécessite une carte mère et un boîtier avec deux emplacements PCIe x16 (idéalement tous deux à x8 ou mieux) et de la place pour deux grosses cartes. NVIDIA indique 450 W de puissance graphique totale et 850 W de puissance système minimale pour une RTX 4090 (nvidia.com, lu le 23 décembre 2026) ;
+- Si une seconde RTX 4090 ne rentre pas dans le budget, la solution de repli mono-GPU est un fichier 2 bits. Pour Llama 3.3 70B, IQ2_XS pèse environ 21,1 Go et laisse peu de place au contexte, tandis que le fichier Q2_K pèse 26,4 Go et ne tient pas dans 24 Go (tailles GGUF de bartowski, lu le 23 décem
+- Le contexte consomme aussi de la VRAM. À partir de la configuration de Llama 3.3 70B (80 couches, 8 têtes KV, dimension de tête 128), PromptQuorum calcule environ 0,33 Mo par token pour un cache KV en FP16, soit environ 2,7 Go pour 8 000 tokens. Les quelque 5,5 Go restant sur deux RTX 4090 après le 
+- Prix : le suivi d\'InsiderLLM (page mise à jour le 27 novembre 2026, lue le 23 décembre 2026) indique pour des RTX 4090 d\'occasion vendues sur eBay US 2 575 à 3 010 dollars US par carte (octobre 2026), soit environ 5 150 à 6 020 dollars US pour deux ; aliteq.com (publié le 23 décembre 2026) donne u
+- <strong>Le meilleur modèle pour une seule RTX 4090 est un modèle actuel de classe 27B–35B en Q4, et non un modèle 70B comprimé à 2 bits.</strong> Un modèle 27B–32B en Q4 tient dans 24 Go sans la perte de qualité de la quantification 2 bits, qui tend à toucher surtout le code et les mathématiques. Ce
+- Qwen3.8-27B (`ollama pull qwen3.8:27b`) — classé meilleur modèle global dans [Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026) ; téléchargement de 18 à 19 Go sur Ollama (lu le 23 décembre 2026). Atomic Chat a mesuré 48,5 tokens/s et 18 222 Mio de VRAM avec 32K de contexte sur une RTX 
+- Gemma 4 26B-A4B — mélange d\'experts, environ 17 Go en Q4_K_M (GGUF Unsloth : 16,95 Go sur Hugging Face, lu le 23 décembre 2026) ; Atomic Chat a mesuré 194,1 tokens/s sur la même RTX 4090, et il laisse de la place pour un long contexte
+- Gemma 4 31B — 19 à 20 Go sur Ollama (lu le 23 décembre 2026) ; Atomic Chat a mesuré 48,7 tokens/s et 20 380 Mio avec 32K de contexte et un fichier IQ4_XS, la marge de contexte est donc plus faible
+- Qwen3.6-35B-A3B — alternative en mélange d\'experts avec environ 3B de paramètres actifs par token ; la version Ollama pèse 23 Go, il reste donc peu de place pour le contexte sur 24 Go
+- Qwen4-35B-A3B — 37 Go sur Ollama (lu le 23 décembre 2026) : il ne tient pas sur une RTX 4090 et exige un déchargement ou deux cartes
+- Deux RTX 4090 offrent une pleine qualité Q4 à un coût réel (une seconde carte plus une alimentation et un boîtier plus robustes). Une RTX 4090 avec un fichier 2 bits permet de rester sur une seule carte mais sacrifie une qualité de sortie perceptible sur les tâches nécessitant de la précision, comme
+- Pour le code en particulier, un modèle actuel 27B–32B en Q4 est le choix pratique sur une RTX 4090 : il tient entièrement sur le GPU, alors qu\'un 70B ne tient que sous forme de fichier 2 bits, où le code et les mathématiques tendent à se dégrader le plus. Deux RTX 4090 avec un 70B en Q4 apportent p
+- Non. NVIDIA indique que NVLink n\'est pas pris en charge sur la RTX 4090 (nvidia.com, lu le 23 décembre 2026) ; la RTX 3090 a été la dernière GeForce à le prendre en charge. La mise en commun de la VRAM multi-GPU pour l\'inférence de LLM passe par un découpage logiciel dans des outils comme llama.cp
+- Un modèle 70B peut-il tourner sur une RTX 4090 en 2 bits ?
+- Seuls les plus petits fichiers tiennent. Pour Llama 3.3 70B, IQ2_XS pèse environ 21,1 Go et tient avec peu de place pour le contexte, IQ2_M pèse 24,1 Go et ne tient pas, Q2_K pèse 26,4 Go et ne tient pas (tailles GGUF de bartowski, lu le 23 décembre 2026). Un chat occasionnel peut fonctionner, mais 
+- Non. Répartir un modèle entre les GPU permet de le faire tenir, mais ajoute une surcharge de communication, et la répartition par couches par défaut de llama.cpp passe le travail d\'un GPU au suivant au lieu de faire travailler les deux à la fois. Des guides concurrents lus le 23 décembre 2026 donne
+- Un modèle de classe 27B–35B en Q4. Qwen3.8-27B est classé meilleur modèle global (18 à 19 Go sur Ollama ; Atomic Chat a mesuré 18 222 Mio avec 32K de contexte, les longs contextes deviennent donc serrés sur 24 Go), et Gemma 4 26B-A4B (environ 17 Go en Q4_K_M) laisse plus de place au contexte. Les de
+- Pour la plupart des tâches de code sur une RTX 4090, oui : un modèle actuel 27B–32B en Q4 tient entièrement sur le GPU, alors qu\'un 70B ne tient que sous forme de fichier 2 bits, où la qualité du code tend à souffrir le plus. Un 70B en Q4 sur deux RTX 4090 offre plus de capacité, mais l\'écart est 
+- Pas en Q4. Un modèle 70B demande environ 43 Go en Q4 (Llama 3.3 70B Q4_K_M : 42,5 Go), soit plus que les 32 Go de la RTX 5090 ; une seule 5090 nécessite donc encore une quantification plus basse ou un déchargement CPU pour du 70B.
+- Quelle alimentation faut-il pour deux RTX 4090 ?
+- NVIDIA indique 450 W de puissance graphique totale et 850 W de puissance système minimale pour une RTX 4090, et précise qu\'une puissance supérieure peut être nécessaire selon le système (nvidia.com, lu le 23 décembre 2026). Pour deux cartes, des guides lus le même jour suggèrent environ 1 000 à 1 6
+- Quel contexte tient avec un modèle 70B sur deux RTX 4090 ?
+- Après le fichier Q4_K_M de 42,5 Go, il reste environ 5,5 Go de VRAM sur 48 Go. À partir de la configuration de Llama 3.3 70B (80 couches, 8 têtes KV, dimension de tête 128), PromptQuorum calcule environ 0,33 Mo par token pour un cache KV en FP16 : 8 000 tokens occupent donc environ 2,7 Go, et le res
+- Combien coûtent deux RTX 4090 par rapport à deux RTX 3090 ?
+- Le suivi d\'InsiderLLM (page mise à jour le 27 novembre 2026) indique pour des RTX 4090 d\'occasion vendues sur eBay US 2 575 à 3 010 dollars US par carte en octobre 2026, soit environ 5 150 à 6 020 dollars US pour deux ; aliteq.com donne une moyenne de 3 387 dollars US pour les annonces d\'occasion
+- [Combien de VRAM pour un modèle 70B ?](/fr/prompt-bites/vram-for-70b-model) — le calcul de VRAM sous-jacent
+- [Meilleur GPU à moins de 1 000 $ pour l\'inférence LLM locale](/fr/prompt-bites/best-gpu-under-1000-local-llm) — le palier mono-4090
+- [Guide d\'achat GPU pour les LLM locaux 2026](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026) — comparatif complet par palier de budget
+- RTX 4090：最適モデルと70B構成ガイド2026
+- RTX 4090 1枚（24GB）ではQ4の70Bモデル（約43GB）は収まりません。4090 1枚の最適モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。
+- <strong>単一のRTX 4090(24GB)では70Bモデルを収められません。Llama 3.3 70BのQ4_K_Mは42.5GBです。</strong>現実的な構成は、RTX 4090を2枚(合計48GB)、4090 1枚でIQ2_XSなどの2ビットファイル(約21GB、品質は低下)、または4090 1枚でCPU/RAMオフロード(低速)の3つです。
+- 単一のRTX 4090では70Bモデルを収められません。Llama 3.3 70BのQ4_K_Mは42.5GBで、カードは24GBです。2枚のRTX 4090(合計48GB)、4090 1枚でIQ2_XSなどの2ビットファイル(約21GB)、またはCPUオフロードが現実的な3つの選択肢です。
+- 70Bモデルは Q4_K_Mで約43GBが必要です(Llama 3.3 70B: 42.5GBのファイル、Hugging FaceのbartowskiのGGUF、2026年12月23日に読み取り)。RTX 4090単体の24GBを大きく上回ります。
+- 2枚のRTX 4090(合計48GB)をllama.cpp(既定はレイヤー分割)かvLLM(テンソル並列)で使うのが、最もクリーンなフル品質の経路です。
+- RTX 4090単体で70Bを収められるのはIQ2_XSなどの2ビットファイル(約21GB)のみです。Q2_Kファイル(26.4GB)は収まらず、Q4に比べ品質が目に見えて低下します。
+- RTX 4090 1枚なら、2ビットに押し込んだ70BモデルよりQ4のQwen3.8-27BまたはGemma 4 26B-A4Bを動かしてください。
+- 70Bモデルは Q4で約43GBが必要(Llama 3.3 70B Q4_K_M: 42.5GB) — 単一RTX 4090の24GBでは不足
+- 最良のフル品質セットアップ: llama.cpp(レイヤー分割)かvLLM(テンソル並列)による2枚のRTX 4090(合計48GB)
+- 単一4090での回避策: 収まるのはIQ2_XSなどの2ビットファイル(約21GB)のみ。Q2_K(26.4GB)は収まらず、品質も目に見えて低下
+- RTX 4090 1枚の最適モデル：Q4の27B〜35Bクラス（Qwen3.8-27B、Gemma 4 26B-A4B）。2ビットに押し込んだ70Bではない
+- <strong>70Bモデルをフル品質で動かす最適なRTX 4090セットアップは、2枚のRTX 4090を組み合わせて48GBのVRAMとし、llama.cppかvLLMで実行することです。</strong>Llama 3.3 70BのQ4_K_Mは、Hugging FaceのbartowskiのGGUFで42.52GBのファイルです(2026年12月23日に読み取り)。48GBならこれを収められ、コンテキストと実行時オーバーヘッド用に約5.5GBの余裕が残ります。
+- これには2つのPCIe x16スロット(理想的には両方ともx8以上)を備えたマザーボードとケース、そして大型カード2枚分のスペースが必要です。NVIDIAはRTX 4090 1枚について、グラフィックス総消費電力450W、システム最小電源850Wと記載しています(nvidia.com、2026年12月23日に読み取り)。同日に読み取った4090 2枚構成のガイドは、約1,000〜1,600Wの電源を挙げています(dev.to、InsiderLLM、tilnote)。ソフトウェア面では、llama.cppは既定でレイヤーをGPUに分割し(`--split-mode layer`)、`--tens
+- 2枚目のRTX 4090が予算に収まらない場合、シングルGPUの代替策は2ビットファイルです。Llama 3.3 70Bでは、IQ2_XSが約21.1GBでコンテキスト用の余裕は小さく、Q2_Kファイルは26.4GBで24GBには収まりません(bartowskiのGGUFサイズ、2026年12月23日に読み取り)。出力品質はQ4に比べて明らかに低下します。CPU/RAMオフロード(GPUとシステムRAM間でレイヤーを分割する)がもう一つのシングルGPU選択肢です。動作はしますがスループットが急激に低下し、1桁のトークン毎秒になります(InsiderLLMは毎秒1〜5トークンと報告)。
+- コンテキストにもVRAMが必要です。Llama 3.3 70Bの設定(80レイヤー、KVヘッド8、ヘッド次元128)から、PromptQuorumはFP16のKVキャッシュを1トークンあたり約0.33MB、8,000トークンで約2.7GBと計算しています。したがって、RTX 4090 2枚で42.5GBのモデルを載せた後に残る約5.5GBは、実行時オーバーヘッドを除いて、最大でも約16,000トークン分です。
+- 価格: InsiderLLMのトラッカー(ページ更新2026年11月27日、2026年12月23日に読み取り)は、eBay米国で売れた中古RTX 4090を1枚2,575〜3,010ドル(2026年10月)、2枚で約5,150〜6,020ドルとしています。aliteq.com(2026年12月23日公開)は、2026年12月18日の中古出品の平均を3,387ドル、2枚で約6,770ドルとしています。48GBを確保する方法としてより安い中古RTX 3090 2枚は、InsiderLLMの2026年11月のデータで1枚1,500〜1,725ドル、2枚で約3,000〜3,450ドルです。これらはサー
+- <strong>RTX 4090 1枚に最適なのは、2ビットに押し込んだ70Bモデルではなく、Q4の最新27B〜35Bクラスのモデルです。</strong>Q4の27B〜32Bモデルは24GBに収まり、コードや数学に最も響きやすい2ビット量子化の品質低下も避けられます。選定は[2026年版ローカルLLMベスト](/ja/local-llms/best-local-llms-2026)に準拠しています。
+- Qwen3.8-27B（`ollama pull qwen3.8:27b`）— [2026年版ローカルLLMベスト](/ja/local-llms/best-local-llms-2026)で総合ベストに挙げられています。Ollamaでのダウンロードは18〜19GB(2026年12月23日に読み取り)。Atomic Chatはデスクトップ版RTX 4090で48.5トークン/秒、32Kコンテキスト時のVRAM使用18,222MiBを計測(llama.cpp b10988、2026年9月21日)しており、長いコンテキストでは24GBだと余裕が少なくなります
+- Gemma 4 26B-A4B — Mixture-of-Experts、Q4_K_Mで約17GB(UnslothのGGUF: Hugging Faceで16.95GB、2026年12月23日に読み取り)。Atomic Chatは同じRTX 4090で194.1トークン/秒を計測しており、長いコンテキストの余裕があります
+- Gemma 4 31B — Ollamaで19〜20GB(2026年12月23日に読み取り)。Atomic ChatはIQ4_XSファイルで48.7トークン/秒、32Kコンテキスト時20,380MiBを計測しており、コンテキストの余裕は小さくなります
+- Qwen3.6-35B-A3B — 1トークンあたり約3Bのアクティブパラメータで高速に生成できるMixture-of-Experts代替。Ollama版は23GBで、24GBではコンテキスト用の余裕がほとんど残りません
+- Qwen4-35B-A3B — Ollamaで37GB(2026年12月23日に読み取り)。RTX 4090 1枚には収まらず、オフロードか2枚構成が必要です
+- デュアルRTX 4090は実質的なコスト(2枚目のカードに加え、より強力なPSUとケース)で完全なQ4品質を実現します。単一RTX 4090+2ビットファイルはビルドを1枚のカードに抑えられますが、コード生成や数学のような精度が必要なタスクで出力品質が目に見えて犠牲になります。
+- 特にコーディング用途では、Q4の最新27B〜32Bモデルが RTX 4090 1枚の現実的な選択です。GPUに完全に収まる一方、70Bは2ビットファイルでしか収まらず、コードと数学の品質が最も落ちやすくなります。RTX 4090 2枚でQ4の70Bを動かせば容量は増えますが、一般的なコーディング作業では最新の27Bモデルとの差が小さいことが多いため、2枚目を買う前に自分のプロンプトで試してください。
+- いいえ。NVIDIAはRTX 4090のNVLinkを非対応としています(nvidia.com、2026年12月23日に読み取り)。NVLinkに対応した最後のGeForceはRTX 3090です。LLM推論でのマルチGPUのVRAM統合は、llama.cpp(レイヤー分割)やvLLM(テンソル並列)などのソフトウェアによる分割で実現し、ハードウェアブリッジではなくPCIe経由で動作します。
+- 70Bモデルは2ビットならRTX 4090 1枚で動きますか?
+- 収まるのは最小のファイルだけです。Llama 3.3 70Bでは、IQ2_XSが約21.1GBでコンテキストの余裕は小さいものの収まります。IQ2_Mは24.1GBで収まらず、Q2_Kは26.4GBで収まりません(bartowskiのGGUFサイズ、2026年12月23日に読み取り)。カジュアルなチャットには使えますが、数学、コード、多段階の推論など精度を要するタスクでは劣化が最も大きくなりやすく、これらのタスクでは単一カードでのQ4の32Bモデルの方が良い結果になることが多いです。
+- いいえ。モデルを複数のGPUに分割すると収まりますが、通信のオーバーヘッドが加わります。llama.cppの既定のレイヤー分割は、2枚を同時に動かすのではなく、処理を1枚目から次のGPUへ受け渡します。2026年12月23日に読み取った他社ガイドは、RTX 4090 2枚での70B Q4_K_Mについて、毎秒約12〜30トークンという計画用の見積もりを挙げています(dev.to 12〜18、InsiderLLM 20〜25、willitrunai 25〜30)。これらは見積もりであり、PromptQuorumの測定値ではありません。
+- Q4の27B〜35Bクラスのモデルです。Qwen3.8-27Bが総合ベストに挙げられています（Ollamaで18〜19GB。Atomic Chatは32Kコンテキスト時18,222MiBを計測しており、長いコンテキストでは24GBだと余裕が少ない）。Gemma 4 26B-A4B（Q4_K_Mで約17GB）はコンテキストの余裕が大きくなります。どちらも2ビットに押し込んだ70Bモデルのような品質低下を避けられます。
+- RTX 4090 1枚での実用的なコーディングの多くでは、はい。Q4の最新27B〜32BモデルはGPUに完全に収まりますが、70Bは2ビットファイルでしか収まらず、コード品質が最も落ちやすくなります。RTX 4090 2枚でのQ4の70Bは容量が増えますが、差は小さいことが多いので、2枚目を買う前に自分のプロンプトで試してください。
+- Q4では収まりません。70BモデルはQ4で約43GB(Llama 3.3 70B Q4_K_M: 42.5GB)が必要で、RTX 5090の32GBを上回ります。5090 1枚で70Bを動かすには、より低ビットの量子化またはCPUオフロードが必要です。
+- RTX 4090 2枚にはどのくらいの電源が必要ですか?
+- NVIDIAはRTX 4090 1枚について、グラフィックス総消費電力450W、システム最小電源850Wと記載し、システム構成によってはより大きな電源が必要になる場合があると注記しています(nvidia.com、2026年12月23日に読み取り)。2枚構成では、同日に読み取ったガイドが約1,000〜1,600Wを挙げています(dev.to、InsiderLLM、tilnote)。tilnoteは、各カードを約350〜380Wに制限してピーク消費電力を下げることも提案しています。
+- RTX 4090 2枚で70Bモデルを動かすと、どれくらいのコンテキストが入りますか?
+- 48GBのうち、42.5GBのQ4_K_Mファイルを載せた後に約5.5GBのVRAMが残ります。Llama 3.3 70Bの設定(80レイヤー、KVヘッド8、ヘッド次元128)から、PromptQuorumはFP16のKVキャッシュを1トークンあたり約0.33MBと計算しており、8,000トークンで約2.7GB、残りは実行時オーバーヘッドを除いて最大でも約16,000トークン分です。コンテキストを短くするか、量子化したKVキャッシュを使うと、この上限を伸ばせます。
+- RTX 4090 2枚とRTX 3090 2枚では、価格はどう違いますか?
+- InsiderLLMのトラッカー(ページ更新2026年11月27日)は、eBay米国で売れた中古RTX 4090を2026年10月に1枚2,575〜3,010ドル、2枚で約5,150〜6,020ドルとしており、aliteq.comは2026年12月18日の中古出品の平均を3,387ドル、2枚で約6,770ドルとしています。中古RTX 3090を1枚1,500〜1,725ドル(InsiderLLM、2026年11月)で2枚そろえると約3,000〜3,450ドルで、こちらも48GBになります。これらは2026年12月23日に読み取ったサードパーティの数値で、PromptQuorumの測定値ではあり
+- [70BモデルにどれだけのVRAMが必要?](/ja/prompt-bites/vram-for-70b-model) — VRAM計算の基礎
+- [ローカルLLM推論に最適な1,000ドル以下のGPU](/ja/prompt-bites/best-gpu-under-1000-local-llm) — 単一4090の層
+- [2026年版 ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 予算別の全体比較
+- RTX 4090: 최적 모델과 70B 구성 가이드 2026
+- RTX 4090 한 장(24GB)에는 Q4 70B(약 43GB)가 들어가지 않습니다. 최적 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B, 70B는 4090 두 장이 필요합니다.
+- <strong>단일 RTX 4090(24GB)에는 70B 모델이 들어가지 않습니다. Llama 3.3 70B의 Q4_K_M 파일은 42.5GB입니다.</strong> 현실적인 구성은 RTX 4090 두 장(합산 48GB), 4090 한 장에 IQ2_XS 같은 2비트 파일(약 21GB, 품질 저하), 또는 4090 한 장에 CPU/RAM 오프로드(더 느림)입니다.
+- 단일 RTX 4090에는 70B 모델이 들어가지 않습니다. Llama 3.3 70B의 Q4_K_M 파일은 42.5GB인데 카드는 24GB입니다. RTX 4090 두 장(합산 48GB), 4090 한 장에 IQ2_XS 같은 2비트 파일(약 21GB), CPU 오프로드가 세 가지 현실적인 옵션입니다.
+- 70B 모델은 Q4_K_M에서 약 43GB가 필요합니다(Llama 3.3 70B: 42.5GB 파일, Hugging Face의 bartowski GGUF, 2026년 12월 23일에 읽음). 단일 RTX 4090의 24GB를 훨씬 웃돕니다.
+- RTX 4090 두 장(합산 48GB)을 llama.cpp(기본값은 레이어 분할) 또는 vLLM(텐서 병렬)으로 쓰는 것이 가장 깔끔한 완전 품질 경로입니다.
+- RTX 4090 한 장에는 IQ2_XS 같은 2비트 파일(약 21GB)로만 70B가 들어갑니다. Q2_K 파일(26.4GB)은 들어가지 않으며, Q4 대비 품질이 눈에 띄게 떨어집니다.
+- RTX 4090 한 장이라면 2비트로 줄인 70B 모델 대신 Q4의 Qwen3.8-27B 또는 Gemma 4 26B-A4B를 실행하세요.
+- 70B 모델은 Q4에서 약 43GB가 필요합니다(Llama 3.3 70B Q4_K_M: 42.5GB) — 단일 RTX 4090의 24GB로는 부족합니다
+- 최적의 완전 품질 설정: llama.cpp(레이어 분할) 또는 vLLM(텐서 병렬)을 통한 RTX 4090 두 장(합산 48GB)
+- 단일 4090 대안: IQ2_XS 같은 2비트 파일(약 21GB)만 들어가며, Q2_K(26.4GB)는 들어가지 않고 품질도 눈에 띄게 떨어집니다
+- RTX 4090 한 장의 최적 모델: Q4의 27B–35B급 모델(Qwen3.8-27B, Gemma 4 26B-A4B) — 2비트로 줄인 70B가 아닙니다
+- <strong>70B 모델을 완전한 품질로 구동하는 최적의 RTX 4090 설정은 합산 48GB의 VRAM을 제공하는 RTX 4090 두 장을 llama.cpp 또는 vLLM으로 실행하는 것입니다.</strong> Llama 3.3 70B의 Q4_K_M은 Hugging Face의 bartowski GGUF 배포본에서 42.52GB 파일입니다(2026년 12월 23일에 읽음). 48GB면 이를 수용하고, 컨텍스트와 런타임 오버헤드용으로 약 5.5GB의 여유가 남습니다.
+- 이를 위해서는 두 개의 PCIe x16 슬롯(이상적으로는 둘 다 최소 x8 이상)을 갖춘 마더보드와 케이스, 그리고 큰 카드 두 장이 들어갈 공간이 필요합니다. NVIDIA는 RTX 4090 한 장에 대해 총 그래픽 전력 450W, 시스템 최소 전원 850W를 명시합니다(nvidia.com, 2026년 12월 23일에 읽음). 같은 날 읽은 듀얼 4090 가이드는 약 1,000~1,600W 전원 공급 장치를 제안합니다(dev.to, InsiderLLM, tilnote). 소프트웨어 측면에서 llama.cpp는 기본적으로 레이어를 G
+- 두 번째 RTX 4090이 예산에 없다면 단일 GPU 대안은 2비트 파일입니다. Llama 3.3 70B에서 IQ2_XS는 약 21.1GB로 컨텍스트 여유가 적고, Q2_K 파일은 26.4GB로 24GB에 들어가지 않습니다(bartowski GGUF 크기, 2026년 12월 23일에 읽음). 출력 품질은 Q4 대비 분명히 떨어집니다. CPU/RAM 오프로드(레이어를 GPU와 시스템 RAM 사이에 분할)는 또 다른 단일 GPU 옵션입니다. 작동은 하지만 처리량이 급격히 떨어져 초당 한 자릿수 토큰 수준이 됩니다(InsiderLLM은 
+- 컨텍스트에도 VRAM이 필요합니다. Llama 3.3 70B 구성(80개 레이어, KV 헤드 8개, 헤드 차원 128)에서 PromptQuorum은 FP16 KV 캐시를 토큰당 약 0.33MB, 8,000토큰에 약 2.7GB로 계산합니다. 따라서 RTX 4090 두 장에서 42.5GB 모델을 올린 뒤 남는 약 5.5GB는 런타임 오버헤드를 제외하고 최대 약 16,000토큰까지만 감당합니다.
+- 가격: InsiderLLM의 트래커(페이지 갱신 2026년 11월 27일, 2026년 12월 23일에 읽음)는 eBay 미국에서 팔린 중고 RTX 4090을 장당 2,575~3,010달러(2026년 10월), 두 장에 약 5,150~6,020달러로 기재합니다. aliteq.com(2026년 12월 23일 게시)은 2026년 12월 18일 중고 매물 평균을 3,387달러, 두 장에 약 6,770달러로 제시합니다. 48GB를 확보하는 더 저렴한 방법인 중고 RTX 3090 두 장은 InsiderLLM의 2026년 11월 데이터에서 장당
+- <strong>RTX 4090 한 장에 가장 좋은 모델은 2비트로 줄인 70B 모델이 아니라 Q4의 최신 27B–35B급 모델입니다.</strong> Q4의 27B–32B 모델은 24GB 안에 들어가며, 코드와 수학에 가장 큰 타격을 주기 쉬운 2비트 양자화의 품질 저하를 피할 수 있습니다. 추천은 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)을 따릅니다.
+- Qwen3.8-27B(`ollama pull qwen3.8:27b`) — [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)에서 종합 최고로 꼽힘; Ollama 다운로드 18~19GB(2026년 12월 23일에 읽음). Atomic Chat은 데스크톱 RTX 4090에서 48.5토큰/초, 32K 컨텍스트에서 VRAM 18,222MiB를 측정했으며(llama.cpp b10988, 2026년 9월 21일), 긴 컨텍스트에서는 24GB가 빠듯합니다
+- Gemma 4 26B-A4B — 전문가 혼합(MoE), Q4_K_M 기준 약 17GB(Unsloth GGUF: Hugging Face에서 16.95GB, 2026년 12월 23일에 읽음). Atomic Chat이 같은 RTX 4090에서 194.1토큰/초를 측정했으며, 긴 컨텍스트 여유가 있습니다
+- Gemma 4 31B — Ollama에서 19~20GB(2026년 12월 23일에 읽음). Atomic Chat이 IQ4_XS 파일로 48.7토큰/초, 32K 컨텍스트에서 20,380MiB를 측정해 컨텍스트 여유는 더 작습니다
+- Qwen3.6-35B-A3B — 토큰당 활성 파라미터 약 3B로 더 빠르게 생성하는 전문가 혼합 대안. Ollama 빌드는 23GB라 24GB에서는 컨텍스트 여유가 거의 남지 않습니다
+- Qwen4-35B-A3B — Ollama에서 37GB(2026년 12월 23일에 읽음)로 RTX 4090 한 장에는 들어가지 않으며, 오프로드나 두 장이 필요합니다
+- 듀얼 RTX 4090은 완전한 Q4 품질을 제공하지만 실질적인 비용(두 번째 카드에 더 강력한 PSU와 케이스)이 듭니다. 단일 RTX 4090 + 2비트 파일은 하나의 카드로 구성을 유지하지만 코드 생성이나 수학처럼 정밀도가 필요한 작업에서 눈에 띄는 출력 품질을 희생합니다.
+- 특히 코딩에서는 Q4의 최신 27B–32B 모델이 RTX 4090 한 장의 현실적인 선택입니다. GPU에 완전히 들어가는 반면 70B는 2비트 파일로만 들어가고, 이때 코드와 수학 품질이 가장 크게 떨어지기 쉽습니다. RTX 4090 두 장으로 Q4의 70B를 돌리면 용량은 늘지만, 일반적인 코딩 작업에서는 최신 27B 모델과의 차이가 작은 경우가 많으니 두 번째 카드를 사기 전에 직접 프롬프트로 테스트해 보세요.
+- 아니요. NVIDIA는 RTX 4090에서 NVLink를 지원하지 않는 것으로 표기합니다(nvidia.com, 2026년 12월 23일에 읽음). NVLink를 지원한 마지막 GeForce는 RTX 3090입니다. LLM 추론의 멀티 GPU VRAM 풀링은 llama.cpp(레이어 분할), vLLM(텐서 병렬) 같은 도구의 소프트웨어 분할로 이루어지며 하드웨어 브리지가 아니라 PCIe를 통해 동작합니다.
+- 70B 모델을 2비트로 RTX 4090 한 장에서 돌릴 수 있습니까?
+- 가장 작은 파일만 들어갑니다. Llama 3.3 70B에서 IQ2_XS는 약 21.1GB로 컨텍스트 여유가 적지만 들어가고, IQ2_M은 24.1GB로 들어가지 않으며, Q2_K는 26.4GB로 들어가지 않습니다(bartowski GGUF 크기, 2026년 12월 23일에 읽음). 일상적인 채팅은 가능할 수 있지만, 수학, 코드, 다단계 추론처럼 정밀도가 필요한 작업에서는 성능 저하가 가장 크게 나타나기 쉽습니다. 이런 작업에는 단일 카드의 Q4 32B 모델이 더 나은 경우가 많습니다.
+- 아닙니다. 모델을 여러 GPU에 나누면 들어가게 할 수 있지만 통신 오버헤드가 추가되며, llama.cpp의 기본 레이어 분할은 두 GPU를 동시에 쓰는 대신 작업을 한 GPU에서 다음 GPU로 넘깁니다. 2026년 12월 23일에 읽은 다른 가이드들은 RTX 4090 두 장에서 70B Q4_K_M의 계획용 추정치로 초당 약 12~30토큰을 제시합니다(dev.to 12~18, InsiderLLM 20~25, willitrunai 25~30). 이는 추정치이며 PromptQuorum의 측정값이 아닙니다.
+- Q4의 27B–35B급 모델입니다. Qwen3.8-27B가 종합 최고로 꼽힙니다(Ollama 18~19GB, Atomic Chat이 32K 컨텍스트에서 18,222MiB를 측정해 긴 컨텍스트에서는 24GB가 빠듯함). Gemma 4 26B-A4B(Q4_K_M 약 17GB)는 컨텍스트 여유가 더 큽니다. 둘 다 2비트로 줄인 70B 모델이 겪는 품질 저하를 피합니다.
+- RTX 4090 한 장에서의 대부분의 실용적인 코딩 작업에서는 그렇습니다. Q4의 최신 27B–32B 모델은 GPU에 완전히 들어가지만 70B는 2비트 파일로만 들어가며 코드 품질이 가장 크게 떨어지기 쉽습니다. RTX 4090 두 장의 Q4 70B는 용량이 더 크지만 차이가 작은 경우가 많으니, 두 번째 카드를 사기 전에 직접 프롬프트로 테스트해 보세요.
+- Q4에서는 들어가지 않습니다. 70B 모델은 Q4에서 약 43GB(Llama 3.3 70B Q4_K_M: 42.5GB)가 필요해 RTX 5090의 32GB를 넘으므로, 5090 한 장으로 70B를 돌리려면 더 낮은 비트 양자화나 CPU 오프로드가 여전히 필요합니다.
+- RTX 4090 두 장에는 어떤 전원 공급 장치가 필요합니까?
+- NVIDIA는 RTX 4090 한 장에 대해 총 그래픽 전력 450W, 시스템 최소 전원 850W를 명시하며, 시스템에 따라 더 높은 용량이 필요할 수 있다고 안내합니다(nvidia.com, 2026년 12월 23일에 읽음). 두 장의 경우 같은 날 읽은 가이드가 약 1,000~1,600W를 제안합니다(dev.to, InsiderLLM, tilnote). tilnote는 또한 각 카드를 약 350~380W로 제한해 피크 전력을 낮추는 방법을 제안합니다.
+- RTX 4090 두 장에서 70B 모델은 컨텍스트를 얼마나 담을 수 있습니까?
+- 48GB에서 42.5GB Q4_K_M 파일을 올린 뒤 약 5.5GB의 VRAM이 남습니다. Llama 3.3 70B 구성(80개 레이어, KV 헤드 8개, 헤드 차원 128)에서 PromptQuorum은 FP16 KV 캐시를 토큰당 약 0.33MB로 계산하므로, 8,000토큰이 약 2.7GB를 차지하고 나머지는 런타임 오버헤드를 제외하고 최대 약 16,000토큰까지 허용합니다. 컨텍스트를 줄이거나 양자화된 KV 캐시를 쓰면 이 한도를 늘릴 수 있습니다.
+- RTX 4090 두 장과 RTX 3090 두 장의 비용은 어떻게 다릅니까?
+- InsiderLLM의 트래커(페이지 갱신 2026년 11월 27일)는 eBay 미국에서 팔린 중고 RTX 4090을 2026년 10월 장당 2,575~3,010달러, 두 장에 약 5,150~6,020달러로 기재하고, aliteq.com은 2026년 12월 18일 중고 매물 평균을 3,387달러, 두 장에 약 6,770달러로 제시합니다. 중고 RTX 3090 두 장은 장당 1,500~1,725달러(InsiderLLM, 2026년 11월)로 약 3,000~3,450달러이며 마찬가지로 48GB를 제공합니다. 이는 2026년 12월 23일
+- RTX 4090: melhor modelo e setup 70B 2026 | Prompt Bites
+- Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~43 GB). Melhores modelos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090.
+- <strong>Uma única RTX 4090 (24 GB) não comporta um 70B: o Llama 3.3 70B em Q4_K_M tem 42,5 GB.</strong> Opções reais: duas RTX 4090 (48 GB), uma 4090 com arquivo de 2 bits IQ2_XS (~21 GB, qualidade menor) ou com offload de CPU/RAM (mais lento).
+- Uma única RTX 4090 não comporta um modelo de 70B: o Llama 3.3 70B em Q4_K_M tem 42,5 GB, contra 24 GB da placa. Duas RTX 4090 (48 GB combinados), uma 4090 com um arquivo de 2 bits como IQ2_XS (cerca de 21 GB) ou offload de CPU são as três opções reais.
+- Um modelo de 70B precisa de cerca de 43 GB em Q4_K_M (Llama 3.3 70B: arquivo de 42,5 GB, GGUF do bartowski no Hugging Face, lido em 23 de dezembro de 2026), bem acima dos 24 GB de uma RTX 4090.
+- Duas RTX 4090 (48 GB combinados) com llama.cpp (divisão por camadas por padrão) ou vLLM (tensor-parallel) é o caminho mais limpo para qualidade total.
+- Uma única RTX 4090 só comporta um 70B como arquivo de 2 bits, como o IQ2_XS (cerca de 21 GB); o arquivo Q2_K (26,4 GB) não cabe, e a qualidade cai visivelmente em relação ao Q4.
+- Em uma única RTX 4090, rode Qwen3.8-27B ou Gemma 4 26B-A4B em Q4 em vez de um modelo 70B espremido a 2 bits.
+- Um modelo de 70B precisa de cerca de 43 GB em Q4 (Llama 3.3 70B Q4_K_M: 42,5 GB) — os 24 GB de uma única RTX 4090 não são suficientes
+- Melhor configuração de qualidade total: duas RTX 4090 (48 GB combinados) com llama.cpp (divisão por camadas) ou vLLM (tensor-parallel)
+- Alternativa com uma única 4090: só cabe um arquivo de 2 bits como o IQ2_XS (cerca de 21 GB); o Q2_K (26,4 GB) não cabe, e a qualidade cai visivelmente
+- Melhor modelo para uma RTX 4090: um modelo da classe 27B–35B em Q4 (Qwen3.8-27B, Gemma 4 26B-A4B), não um 70B espremido a 2 bits
+- <strong>A melhor configuração RTX 4090 para rodar um modelo de 70B em qualidade total são duas RTX 4090 combinadas para 48 GB de VRAM, rodadas com llama.cpp ou vLLM.</strong> O Llama 3.3 70B em Q4_K_M é um arquivo de 42,52 GB na publicação GGUF do bartowski no Hugging Face (lido em 23 de dezembro de
+- Isso exige uma placa-mãe e um gabinete com dois slots PCIe x16 (idealmente ambos com pelo menos x8) e espaço para duas placas grandes. A NVIDIA informa 450 W de potência gráfica total e 850 W de potência mínima do sistema para uma RTX 4090 (nvidia.com, lido em 23 de dezembro de 2026); guias de duas 
+- Se uma segunda RTX 4090 não estiver no orçamento, a alternativa de GPU única é um arquivo de 2 bits. No Llama 3.3 70B, o IQ2_XS tem cerca de 21,1 GB e deixa pouco espaço para contexto, enquanto o arquivo Q2_K tem 26,4 GB e não cabe em 24 GB (tamanhos GGUF do bartowski, lido em 23 de dezembro de 2026
+- O contexto também precisa de VRAM. A partir da configuração do Llama 3.3 70B (80 camadas, 8 cabeças KV, dimensão de cabeça 128), a PromptQuorum calcula cerca de 0,33 MB por token para um cache KV em FP16, ou seja, cerca de 2,7 GB para 8.000 tokens. Os cerca de 5,5 GB que sobram em duas RTX 4090 depo
+- Preços: o rastreador da InsiderLLM (página atualizada em 27 de novembro de 2026, lida em 23 de dezembro de 2026) lista RTX 4090 usadas vendidas no eBay EUA a 2.575 a 3.010 dólares por placa (outubro de 2026), cerca de 5.150 a 6.020 dólares por duas; a aliteq.com (publicada em 23 de dezembro de 2026)
+- <strong>O melhor modelo para uma única RTX 4090 é um modelo atual da classe 27B–35B em Q4, e não um modelo 70B espremido a 2 bits.</strong> Um modelo 27B–32B em Q4 cabe em 24 GB sem a perda de qualidade da quantização de 2 bits, que tende a atingir mais o código e a matemática. As escolhas seguem [M
+- Qwen3.8-27B (`ollama pull qwen3.8:27b`) — listado como melhor modelo geral em [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026); download de 18 a 19 GB no Ollama (lido em 23 de dezembro de 2026). A Atomic Chat mediu 48,5 tokens/s e 18.222 MiB de VRAM com 32K de contexto em uma RTX 409
+- Gemma 4 26B-A4B — mistura de especialistas, cerca de 17 GB em Q4_K_M (GGUF da Unsloth: 16,95 GB no Hugging Face, lido em 23 de dezembro de 2026); a Atomic Chat mediu 194,1 tokens/s na mesma RTX 4090, e ele deixa espaço para contexto longo
+- Gemma 4 31B — 19 a 20 GB no Ollama (lido em 23 de dezembro de 2026); a Atomic Chat mediu 48,7 tokens/s e 20.380 MiB com 32K de contexto e um arquivo IQ4_XS, então a folga de contexto é menor
+- Qwen3.6-35B-A3B — alternativa de mistura de especialistas com cerca de 3B de parâmetros ativos por token; a versão do Ollama tem 23 GB, então sobra pouco espaço para contexto em 24 GB
+- Qwen4-35B-A3B — 37 GB no Ollama (lido em 23 de dezembro de 2026): não cabe em uma RTX 4090 e exige offload ou duas placas
+- Duas RTX 4090 oferecem qualidade Q4 total a um custo real (uma segunda placa mais uma fonte e um gabinete mais robustos). Uma única RTX 4090 com um arquivo de 2 bits mantém a montagem em uma placa só, mas troca por uma qualidade de saída perceptivelmente pior em tarefas que exigem precisão, como ger
+- Para programação em particular, um modelo atual de 27B–32B em Q4 é a escolha prática em uma RTX 4090: cabe inteiro na GPU, enquanto um 70B só cabe como arquivo de 2 bits, onde código e matemática tendem a se degradar mais. Duas RTX 4090 com um 70B em Q4 dão mais capacidade, mas em tarefas típicas de
+- Não. A NVIDIA lista o NVLink como não compatível com a RTX 4090 (nvidia.com, lido em 23 de dezembro de 2026); a RTX 3090 foi a última GeForce a oferecê-lo. O agrupamento de VRAM multi-GPU para inferência de LLM funciona por divisão em software em ferramentas como llama.cpp (divisão por camadas) e vL
+- Um modelo de 70B roda em uma RTX 4090 com 2 bits?
+- Só cabem os menores arquivos. No Llama 3.3 70B, o IQ2_XS tem cerca de 21,1 GB e cabe com pouca folga para contexto, o IQ2_M tem 24,1 GB e não cabe, e o Q2_K tem 26,4 GB e não cabe (tamanhos GGUF do bartowski, lido em 23 de dezembro de 2026). Conversas casuais podem funcionar, mas tarefas de precisão
+- Não. Dividir um modelo entre GPUs permite que ele caiba, mas adiciona sobrecarga de comunicação, e a divisão por camadas padrão do llama.cpp passa o trabalho de uma GPU para a seguinte em vez de usar as duas ao mesmo tempo. Guias concorrentes lidos em 23 de dezembro de 2026 dão estimativas de planej
+- Um modelo da classe 27B–35B em Q4. O Qwen3.8-27B é listado como melhor modelo geral (18 a 19 GB no Ollama; a Atomic Chat mediu 18.222 MiB com 32K de contexto, então contextos longos ficam apertados em 24 GB) e o Gemma 4 26B-A4B (cerca de 17 GB em Q4_K_M) deixa mais espaço para o contexto. Ambos evit
+- Para a maioria das tarefas práticas de código em uma RTX 4090, sim: um modelo atual de 27B–32B em Q4 cabe inteiro na GPU, enquanto um 70B só cabe como arquivo de 2 bits, onde a qualidade do código tende a sofrer mais. Um 70B em Q4 em duas RTX 4090 oferece mais capacidade, mas a diferença costuma ser
+- Não em Q4. Um modelo 70B precisa de cerca de 43 GB em Q4 (Llama 3.3 70B Q4_K_M: 42,5 GB), acima dos 32 GB da RTX 5090; uma única 5090 ainda exige quantização mais baixa ou offload para CPU em 70B.
+- Que fonte de alimentação duas RTX 4090 exigem?
+- A NVIDIA informa 450 W de potência gráfica total e 850 W de potência mínima do sistema para uma RTX 4090, e observa que pode ser necessária uma potência maior conforme o sistema (nvidia.com, lido em 23 de dezembro de 2026). Para duas placas, guias lidos no mesmo dia sugerem cerca de 1.000 a 1.600 W 
+- Quanto contexto cabe com um modelo de 70B em duas RTX 4090?
+- Depois do arquivo Q4_K_M de 42,5 GB, sobram cerca de 5,5 GB de VRAM dos 48 GB. A partir da configuração do Llama 3.3 70B (80 camadas, 8 cabeças KV, dimensão de cabeça 128), a PromptQuorum calcula cerca de 0,33 MB por token para um cache KV em FP16: 8.000 tokens ocupam cerca de 2,7 GB, e o restante p
+- Quanto custam duas RTX 4090 em comparação com duas RTX 3090?
+- O rastreador da InsiderLLM (página atualizada em 27 de novembro de 2026) lista RTX 4090 usadas vendidas no eBay EUA a 2.575 a 3.010 dólares por placa em outubro de 2026, cerca de 5.150 a 6.020 dólares por duas; a aliteq.com indica a média de anúncios de usadas em 3.387 dólares em 18 de dezembro de 2
+- [Quanta VRAM Você Precisa para um Modelo de 70B?](/pt/prompt-bites/vram-for-70b-model) — a matemática de VRAM por trás disso
+- [Melhor GPU Abaixo de US$ 1.000 para Inferência de LLM Local](/pt/prompt-bites/best-gpu-under-1000-local-llm) — a faixa de uma única 4090
+- [Guia de Compra de GPU para LLMs Locais 2026](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026) — comparação completa por faixa de orçamento
+- RTX 4090：最佳模型与70B配置指南2026
+- 单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 43GB）。单卡 4090 的最佳模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。
+- <strong>单张 RTX 4090（24 GB）装不下 70B 模型：Llama 3.3 70B 的 Q4_K_M 文件为 42.5 GB。</strong>现实可行的配置有：两张 RTX 4090（合计 48 GB）、单张 4090 搭配 IQ2_XS 等 2 比特文件（约 21 GB，质量下降），或单张 4090 搭配 CPU/内存卸载（更慢）。
+- 单张 RTX 4090 装不下 70B 模型：Llama 3.3 70B 的 Q4_K_M 文件为 42.5 GB，而显卡只有 24 GB。两张 RTX 4090（合计 48 GB）、单张 4090 搭配 IQ2_XS 等 2 比特文件（约 21 GB），或 CPU 卸载，是三种现实可行的方案。
+- 70B 模型在 Q4_K_M 下约需 43 GB（Llama 3.3 70B：42.5 GB 文件，Hugging Face 上 bartowski 的 GGUF，2026年12月23日读取），远超单张 RTX 4090 的 24 GB。
+- 两张 RTX 4090（合计 48 GB）配合 llama.cpp（默认按层拆分）或 vLLM（张量并行），是最干净的全质量方案。
+- 单张 RTX 4090 只能以 IQ2_XS 等 2 比特文件（约 21 GB）装下 70B；Q2_K 文件（26.4 GB）装不下，且质量相比 Q4 明显下降。
+- 单张 RTX 4090 请运行 Q4 的 Qwen3.8-27B 或 Gemma 4 26B-A4B，而不是压到 2 比特的 70B 模型。
+- 70B 模型在 Q4 下约需 43 GB（Llama 3.3 70B Q4_K_M：42.5 GB）——单张 RTX 4090 的 24 GB 不够
+- 最佳全质量方案：两张 RTX 4090（合计 48 GB），配合 llama.cpp（按层拆分）或 vLLM（张量并行）
+- 单卡 4090 的折衷方案：只有 IQ2_XS 等 2 比特文件（约 21 GB）装得下；Q2_K（26.4 GB）装不下，且质量明显下降
+- 单张 RTX 4090 的最佳模型：Q4 的 27B–35B 级模型（Qwen3.8-27B、Gemma 4 26B-A4B），而不是压到 2 比特的 70B
+- <strong>以全质量运行 70B 模型的最佳 RTX 4090 配置是两张 RTX 4090 合计提供 48 GB 显存，并通过 llama.cpp 或 vLLM 运行。</strong>Llama 3.3 70B 的 Q4_K_M 在 Hugging Face 上 bartowski 的 GGUF 发布中是 42.52 GB 的文件（2026年12月23日读取）；48 GB 可以容纳，并留出约 5.5 GB 给上下文和运行时开销。
+- 这需要一块具备两个 PCIe x16 插槽的主板和机箱（理想情况下两个插槽都至少是 x8），并有足够空间容纳两张大型显卡。NVIDIA 给出单张 RTX 4090 的总显卡功耗为 450 W，系统最低功率为 850 W（nvidia.com，2026年12月23日读取）；同日读取的双 4090 指南建议使用大约 1,000 至 1,600 W 的电源（dev.to、InsiderLLM、tilnote）。软件方面，llama.cpp 默认按层把模型分到各 GPU（`--split-mode layer`），`--tensor-split` 只设置每张 GPU 承载模型的比例；它真正的张量并行模
+- 如果预算不够买第二张 RTX 4090，单 GPU 的备选方案是 2 比特文件。以 Llama 3.3 70B 为例，IQ2_XS 约 21.1 GB，给上下文留下的空间很小，而 Q2_K 文件为 26.4 GB，装不进 24 GB（bartowski GGUF 文件大小，2026年12月23日读取）。输出质量相比 Q4 明显下降。CPU/内存卸载（将部分层分配到 GPU 和系统内存之间）是另一个单 GPU 选项；可行，但吞吐量会急剧下降，只有个位数的每秒 token 数（InsiderLLM 报告为每秒 1-5 个 token）。
+- 上下文同样需要显存。根据 Llama 3.3 70B 的配置（80 层、8 个 KV 头、头维度 128），PromptQuorum 计算出 FP16 KV 缓存约为每个 token 0.33 MB，即 8,000 个 token 约 2.7 GB。因此，两张 RTX 4090 在装入 42.5 GB 模型后剩余的约 5.5 GB，在计入运行时开销之前，最多只够约 16,000 个 token。
+- 价格：InsiderLLM 的价格追踪（页面更新于 2026年11月27日，2026年12月23日读取）列出在 eBay 美国售出的二手 RTX 4090 为每张 $2,575-3,010（2026年10月），两张约 $5,150-6,020；aliteq.com（2026年12月23日发布）给出 2026年12月18日二手在售价格的平均值为 $3,387，两张约 $6,770。两张二手 RTX 3090 是通往 48 GB 的更便宜路线，在 InsiderLLM 2026年11月的数据中每张 $1,500-1,725，两张约 $3,000-3,450。这些数字来自第三方追踪，PromptQu
+- <strong>单张 RTX 4090 的最佳模型是 Q4 的新一代 27B–35B 级模型，而不是压到 2 比特的 70B 模型。</strong>Q4 的 27B–32B 模型可放进 24 GB，且避免了 2 比特量化带来的质量下降（往往对代码和数学影响最大）。推荐依据[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms-2026)。
+- Qwen3.8-27B（`ollama pull qwen3.8:27b`）— 在[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms-2026)中列为综合最佳；Ollama 下载 18-19 GB（2026年12月23日读取）。Atomic Chat 在台式 RTX 4090 上实测 48.5 tokens/s，32K 上下文占用 18,222 MiB 显存（llama.cpp b10988，2026年9月21日），因此长上下文时 24 GB 会比较紧张
+- Gemma 4 26B-A4B — 混合专家（MoE）模型，Q4_K_M 约 17 GB（Unsloth GGUF：Hugging Face 上 16.95 GB，2026年12月23日读取）；Atomic Chat 在同一张 RTX 4090 上实测 194.1 tokens/s，并为长上下文留出空间
+- Gemma 4 31B — Ollama 上 19-20 GB（2026年12月23日读取）；Atomic Chat 使用 IQ4_XS 文件实测 48.7 tokens/s，32K 上下文占用 20,380 MiB，因此上下文余量更小
+- Qwen3.6-35B-A3B — 混合专家替代方案，每个 token 约 3B 激活参数；Ollama 版本为 23 GB，在 24 GB 上留给上下文的空间很少
+- Qwen4-35B-A3B — Ollama 上 37 GB（2026年12月23日读取），装不进单张 RTX 4090，需要卸载或两张显卡
+- 双 RTX 4090 能以全 Q4 质量运行，但需要真实成本（第二张显卡加上更强的电源和机箱）。单张 RTX 4090 搭配 2 比特文件将配置控制在一张卡内，但会在需要精度的任务（如代码生成或数学）上明显牺牲输出质量。
+- 就编程而言，Q4 的新一代 27B–32B 模型是单张 RTX 4090 的务实选择：它能完整放进 GPU，而 70B 只能以 2 比特文件放入，代码和数学质量往往下降最明显。两张 RTX 4090 运行 Q4 的 70B 容量更大，但在常见编程任务中，它与新一代 27B 模型的差距往往不大——购买第二张显卡前，请先用自己的提示词测试。
+- 不能。NVIDIA 将 RTX 4090 列为不支持 NVLink（nvidia.com，2026年12月23日读取）；RTX 3090 是最后一款支持它的 GeForce 显卡。LLM 推理的多 GPU 显存汇聚依靠 llama.cpp（按层拆分）、vLLM（张量并行）等工具的软件级拆分，而非硬件桥接，数据经由 PCIe 传输。
+- 单张 RTX 4090 能以 2 比特运行 70B 模型吗？
+- 只有最小的文件装得下。以 Llama 3.3 70B 为例，IQ2_XS 约 21.1 GB，装得下但上下文空间很小；IQ2_M 为 24.1 GB，装不下；Q2_K 为 26.4 GB，也装不下（bartowski GGUF 文件大小，2026年12月23日读取）。休闲聊天可以使用，但在数学、代码和多步推理等需要精度的任务上，退化往往最明显；对这些任务而言，单卡 Q4 的 32B 模型通常表现更好。
+- 不会。把模型拆分到多张 GPU 能让它装得下，但会增加通信开销，而且 llama.cpp 默认的按层拆分是把工作从一张 GPU 传给下一张，而不是两张同时运行。2026年12月23日读取的同类指南给出的规划估算是：两张 RTX 4090 运行 70B Q4_K_M 约 12-30 tokens/s（dev.to 12-18，InsiderLLM 20-25，willitrunai 25-30）；这些是估算，不是 PromptQuorum 的实测。
+- Q4 的 27B–35B 级模型。Qwen3.8-27B 被列为综合最佳（Ollama 上 18-19 GB；Atomic Chat 实测 32K 上下文占用 18,222 MiB，因此长上下文时 24 GB 较紧张），Gemma 4 26B-A4B（Q4_K_M 约 17 GB）为上下文留出更多空间。两者都避免了压到 2 比特的 70B 模型带来的质量损失。
+- 在单张 RTX 4090 上的大多数实际编程任务中可以：Q4 的新一代 27B–32B 模型能完整放进 GPU，而 70B 只能以 2 比特文件放入，代码质量往往受损最大。两张 RTX 4090 运行 Q4 的 70B 容量更大，但差距往往不大——购买第二张显卡前请先用自己的提示词测试。
+- Q4 放不下。70B 模型在 Q4 约需 43 GB（Llama 3.3 70B Q4_K_M：42.5 GB），超过 RTX 5090 的 32 GB；单张 5090 跑 70B 仍需更低比特的量化或 CPU 卸载。
+- NVIDIA 给出单张 RTX 4090 的总显卡功耗为 450 W，系统最低功率为 850 W，并说明视系统配置可能需要更高功率（nvidia.com，2026年12月23日读取）。对于两张显卡，同日读取的指南建议约 1,000-1,600 W（dev.to、InsiderLLM、tilnote）。tilnote 还建议把每张显卡限制在约 350-380 W，以降低峰值功耗。
+- 两张 RTX 4090 运行 70B 模型时能放下多长的上下文？
+- 在 48 GB 中装入 42.5 GB 的 Q4_K_M 文件后，还剩约 5.5 GB 显存。根据 Llama 3.3 70B 的配置（80 层、8 个 KV 头、头维度 128），PromptQuorum 计算出 FP16 KV 缓存约为每个 token 0.33 MB，因此 8,000 个 token 约占 2.7 GB，在计入运行时开销之前，剩余空间最多只够约 16,000 个 token。缩短上下文或使用量化 KV 缓存可以延长这一上限。
+- 两张 RTX 4090 与两张 RTX 3090 的价格相比如何？
+- InsiderLLM 的价格追踪（页面更新于 2026年11月27日）列出在 eBay 美国售出的二手 RTX 4090 为 2026年10月每张 $2,575-3,010，两张约 $5,150-6,020；aliteq.com 给出 2026年12月18日二手在售价格的平均值为 $3,387，两张约 $6,770。两张二手 RTX 3090 每张 $1,500-1,725（InsiderLLM，2026年11月），合计约 $3,000-3,450，同样提供 48 GB。这些是 2026年12月23日读取的第三方数字，不是 PromptQuorum 的实测。
+- [70B 模型需要多少显存？](/zh/prompt-bites/vram-for-70b-model) — 底层显存计算方法
+- [1000 美元以下本地 LLM 推理最佳 GPU](/zh/prompt-bites/best-gpu-under-1000-local-llm) — 单卡 4090 档位
+- [2026 年本地 LLM GPU 购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026) — 完整预算档位对比
