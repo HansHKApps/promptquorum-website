@@ -1578,3 +1578,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/power-local-llm/enterprise-rag-vector-database-deployment-guide,5613,6475,1048,186,18.7,3.3,0,b03b151ea,643ebfdba
 2026-12-23,batch6,/power-local-llm/browser-use-review,2516,3653,1489,352,59.2,14.0,5,b03b151ea,45d712b74
 2026-12-23,batch6,/power-local-llm/aqbot-review,3300,3619,576,257,17.5,7.8,2,b03b151ea,ad8fb6f9f
+2026-12-23,batch6,/power-local-llm/voice-ai-writers-cloud-vs-local,2646,3727,2525,1444,95.4,54.6,0,a6d9a6a45,efefbf485
