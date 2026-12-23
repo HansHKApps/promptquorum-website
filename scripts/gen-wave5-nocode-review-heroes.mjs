@@ -30,6 +30,34 @@ const APPS = {
       ko: ['NocoBase 리뷰: 셀프 호스팅 노코드', ['권한이 있는 AI 직원', 'Ollama 로컬 모델 지원', 'Community 에디션 무료'], 'Community 무료', 'Apache-2.0 + 추가 조건'],
     },
   },
+  budibase: {
+    version: '4.6.0', platform: 'Docker · Compose · K8s',
+    l: {
+      en: ['Budibase Review: Self-Hosted Apps and Agents', ['Agents with OpenAI-compatible models', 'Free Community plan', 'Self-host with one command'], 'Community free', 'GPL-3.0 overall'],
+      de: ['Budibase Test: Apps und Agenten selbst hosten', ['Agenten mit OpenAI-kompatiblen Modellen', 'Community-Tarif kostenlos', 'Ein Befehl zum Selbst-Hosten'], 'Community gratis', 'GPL-3.0 gesamt'],
+      es: ['Budibase: apps y agentes autoalojados', ['Agentes con modelos compatibles OpenAI', 'Plan Community gratis', 'Autoaloja con un solo comando'], 'Community gratis', 'GPL-3.0 en conjunto'],
+      fr: ['Budibase : apps et agents auto-hébergés', ['Agents avec modèles compatibles OpenAI', 'Offre Community gratuite', 'Auto-hébergement en une commande'], 'Community gratuit', 'GPL-3.0 global'],
+      ja: ['Budibase：社内アプリ基盤', ['OpenAI互換モデルに対応', 'Communityプランは無料', 'コマンド1つでセルフホスト'], 'Community無料', 'GPL-3.0（全体）'],
+      zh: ['Budibase 评测：内部应用与智能体', ['支持 OpenAI 兼容模型', 'Community 套餐免费', '一条命令即可自托管'], 'Community 免费', '整体 GPL-3.0'],
+      pt: ['Budibase: apps e agentes auto-hospedados', ['Agentes com modelos compatíveis OpenAI', 'Plano Community grátis', 'Auto-hospede com um comando'], 'Community grátis', 'GPL-3.0 no geral'],
+      ar: ['مراجعة Budibase: تطبيقات ووكلاء', ['وكلاء مع نماذج متوافقة مع OpenAI', 'خطة Community مجانية', 'استضافة ذاتية بأمر واحد'], 'Community مجاني', 'GPL-3.0 إجمالًا'],
+      ko: ['Budibase 리뷰: 셀프 호스팅 앱', ['OpenAI 호환 모델 지원', 'Community 요금제 무료', '명령 하나로 셀프 호스팅'], 'Community 무료', 'GPL-3.0(전체)'],
+    },
+  },
+  tooljet: {
+    version: '4.0.17-lts', platform: 'Docker · Compose · K8s',
+    l: {
+      en: ['ToolJet Review: Self-Hosted Builder, Cloud AI', ['AI app generation and MCP server', 'AI uses cloud model providers', 'Free Community Edition'], 'Community free', 'AGPL-3.0'],
+      de: ['ToolJet Test: selbst gehostet, KI aus der Cloud', ['KI-App-Erzeugung und MCP-Server', 'KI nutzt Cloud-Modellanbieter', 'Community-Edition gratis'], 'Community gratis', 'AGPL-3.0'],
+      es: ['ToolJet: autoalojado, IA en la nube', ['Generación de apps con IA y MCP', 'La IA usa modelos en la nube', 'Edición Community gratis'], 'Community gratis', 'AGPL-3.0'],
+      fr: ['ToolJet : auto-hébergé, IA dans le cloud', ['Génération d’apps par IA et MCP', 'IA via modèles cloud', 'Édition Community gratuite'], 'Community gratuit', 'AGPL-3.0'],
+      ja: ['ToolJet：社内ツール基盤', ['AIアプリ生成とMCPサーバー', 'AIはクラウドモデルを利用', 'Community版は無料'], 'Community無料', 'AGPL-3.0'],
+      zh: ['ToolJet 评测：内部工具', ['AI 应用生成和 MCP 服务器', 'AI 使用云端模型提供方', '社区版免费'], '社区版免费', 'AGPL-3.0'],
+      pt: ['ToolJet: auto-hospedado, IA na nuvem', ['Geração de apps por IA e MCP', 'IA usa modelos na nuvem', 'Edição Community grátis'], 'Community grátis', 'AGPL-3.0'],
+      ar: ['مراجعة ToolJet: استضافة ذاتية', ['توليد تطبيقات بالذكاء الاصطناعي وMCP', 'الذكاء الاصطناعي عبر نماذج سحابية', 'إصدار Community مجاني'], 'Community مجاني', 'AGPL-3.0'],
+      ko: ['ToolJet 리뷰: 셀프 호스팅 도구', ['AI 앱 생성과 MCP 서버', 'AI는 클라우드 모델 사용', 'Community 에디션 무료'], 'Community 무료', 'AGPL-3.0'],
+    },
+  },
 }
 
 const APP = process.env.APP

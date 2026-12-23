@@ -824,6 +824,8 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'lingarr-review': 'lingarr-review',
   'weknora-review': 'weknora-review',
   'nocobase-review': 'nocobase-review',
+  'budibase-review': 'budibase-review',
+  'tooljet-review': 'tooljet-review',
   'pandawiki-review': 'pandawiki-review',
   'notediscovery-review': 'notediscovery-review',
   'brave-leo-review': 'brave-leo-review',

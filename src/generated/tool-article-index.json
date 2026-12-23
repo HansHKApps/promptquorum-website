@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 493,
+    "totalCount": 494,
     "capped": true
   },
   "llama.cpp": {
@@ -15545,6 +15545,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "budibase-review",
+        "title": "Budibase Review: Self-Hosted Internal Apps and AI Agents",
+        "url": "/power-local-llm/budibase-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cozyclay-review",
         "title": "CozyClay Review: Free Browser Previs Studio for AI Video, With an MCP Server",
         "url": "/power-local-llm/cozyclay-review",
@@ -15574,17 +15582,9 @@
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-with-mcp",
-        "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
-        "url": "/power-local-llm/local-ai-agents-with-mcp",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 333,
+    "totalCount": 335,
     "capped": true
   },
   "Qdrant": {
@@ -21404,6 +21404,42 @@
         "slug": "nocobase-review",
         "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
         "url": "/power-local-llm/nocobase-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Budibase": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "budibase-review",
+        "title": "Budibase Review: Self-Hosted Internal Apps and AI Agents",
+        "url": "/power-local-llm/budibase-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "ToolJet": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tooljet-review",
+        "title": "ToolJet Review: Internal Tool Builder with AI Features and MCP",
+        "url": "/power-local-llm/tooljet-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }

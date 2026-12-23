@@ -470,6 +470,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'lingarr': 'lingarr',
   'weknora': 'weknora',
   'nocobase': 'nocobase',
+  'budibase': 'budibase',
+  'tooljet': 'tooljet',
   'pandawiki': 'pandawiki',
   'notediscovery': 'notediscovery',
   'brave-leo':                            'brave-leo',

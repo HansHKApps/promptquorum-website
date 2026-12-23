@@ -1385,6 +1385,8 @@ const HUB_THEMES: Array<{
       'pandawiki-review',
       'weknora-review',
       'nocobase-review',
+      'budibase-review',
+      'tooljet-review',
       'localsr-review',
       'mercury-cli-review',
       'localbrief-review',

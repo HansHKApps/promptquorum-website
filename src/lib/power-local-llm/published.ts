@@ -977,6 +977,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'lingarr-review',
   'weknora-review',
   'nocobase-review',
+  'budibase-review',
+  'tooljet-review',
   'pandawiki-review',
   'notediscovery-review',
   'docspell-review',

@@ -2684,6 +2684,16 @@
     "urlSlug": "nocobase-review",
     "url": "/power-local-llm/nocobase-review"
   },
+  "budibase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "budibase-review",
+    "url": "/power-local-llm/budibase-review"
+  },
+  "tooljet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tooljet-review",
+    "url": "/power-local-llm/tooljet-review"
+  },
   "pandawiki": {
     "cluster": "power-local-llm",
     "urlSlug": "pandawiki-review",
