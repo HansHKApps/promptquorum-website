@@ -1478,6 +1478,7 @@ const HUB_THEMES: Array<{
       'ente-photos-review',
       'immich-review',
       'photonix-review',
+      'meme-search-review',
       'facet-review',
       'home-gallery-review',
       'excire-foto-review',
