@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Related Guides',
         items: [
-          '[Best Local Reasoning Model 2026: DeepSeek-R1 Ranked](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — the six distills ranked by hardware tier with benchmarks',
+          '[Best Local Reasoning Model 2026: DeepSeek-R1 Ranked](/local-llms/best-local-reasoning-model-deepseek-r1) — the six distills ranked by hardware tier with benchmarks',
           '[Best DeepSeek Distill for Your GPU](/prompt-bites/best-deepseek-distill-for-your-gpu) — match your card to a distill plus the Ollama command',
           '[DeepSeek-R1 Distill VRAM Cheatsheet](/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — every distill by quant with VRAM and min-GPU',
           '[DeepSeek-V3 Local Hardware Requirements](/prompt-bites/deepseek-v3-local-hardware-requirements) — why the 671B V3 chat model is also off-limits at home',
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Verwandte Leitfäden',
         items: [
-          '[Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking](/de/local-llms/best-local-reasoning-model-deepseek-r1-2026) — die sechs Distills nach Hardware-Stufe mit Benchmarks',
+          '[Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking](/de/local-llms/best-local-reasoning-model-deepseek-r1) — die sechs Distills nach Hardware-Stufe mit Benchmarks',
           '[Bestes DeepSeek-Distill für Ihre GPU](/de/prompt-bites/best-deepseek-distill-for-your-gpu) — passen Sie Ihre Karte zu einem Distill plus dem Ollama-Befehl',
           '[DeepSeek-R1-Distill VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — jedes Distill nach Quant mit VRAM und Mindest-GPU',
           '[DeepSeek-V3 Lokale Hardware-Anforderungen](/de/prompt-bites/deepseek-v3-local-hardware-requirements) — warum auch das 671B-V3-Chat-Modell zu Hause tabu ist',
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Guides associés',
         items: [
-          '[Meilleur modèle de raisonnement local 2026 : classement DeepSeek-R1](/fr/local-llms/best-local-reasoning-model-deepseek-r1-2026) — les six distills classés par palier matériel avec benchmarks',
+          '[Meilleur modèle de raisonnement local 2026 : classement DeepSeek-R1](/fr/local-llms/best-local-reasoning-model-deepseek-r1) — les six distills classés par palier matériel avec benchmarks',
           '[Meilleur distill DeepSeek pour votre GPU](/fr/prompt-bites/best-deepseek-distill-for-your-gpu) — associez votre carte à un distill plus la commande Ollama',
           '[Aide-mémoire VRAM des distills DeepSeek-R1](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — chaque distill par quant avec VRAM et GPU minimal',
           '[Configuration matérielle locale de DeepSeek-V3](/fr/prompt-bites/deepseek-v3-local-hardware-requirements) — pourquoi le modèle de chat V3 671B est aussi inaccessible chez soi',
@@ -1084,7 +1084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '関連ガイド',
         items: [
-          '[最良のローカル推論モデル2026：DeepSeek-R1ランキング](/ja/local-llms/best-local-reasoning-model-deepseek-r1-2026) — 6つの蒸留版をハードウェア階層別にベンチマーク付きでランク付け',
+          '[最良のローカル推論モデル2026：DeepSeek-R1ランキング](/ja/local-llms/best-local-reasoning-model-deepseek-r1) — 6つの蒸留版をハードウェア階層別にベンチマーク付きでランク付け',
           '[あなたのGPUに最適なDeepSeek蒸留版](/ja/prompt-bites/best-deepseek-distill-for-your-gpu) — お使いのカードを蒸留版に合わせ、Ollamaコマンドも紹介',
           '[DeepSeek-R1蒸留版VRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 各蒸留版を量子化別にVRAMと最小GPUで一覧',
           '[DeepSeek-V3 ローカルハードウェア要件](/ja/prompt-bites/deepseek-v3-local-hardware-requirements) — 671BのV3チャットモデルも自宅では使えない理由',
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '相关指南',
         items: [
-          '[2026 最佳本地推理模型：DeepSeek-R1 排名](/zh/local-llms/best-local-reasoning-model-deepseek-r1-2026)——六个蒸馏版按硬件档次排名并附基准',
+          '[2026 最佳本地推理模型：DeepSeek-R1 排名](/zh/local-llms/best-local-reasoning-model-deepseek-r1)——六个蒸馏版按硬件档次排名并附基准',
           '[适合你 GPU 的最佳 DeepSeek 蒸馏版](/zh/prompt-bites/best-deepseek-distill-for-your-gpu)——把你的显卡匹配到一个蒸馏版并附 Ollama 命令',
           '[DeepSeek-R1 蒸馏版显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)——每个蒸馏版按量化列出显存与最低 GPU',
           '[DeepSeek-V3 本地硬件要求](/zh/prompt-bites/deepseek-v3-local-hardware-requirements)——为什么 671B 的 V3 对话模型在家同样无法运行',
@@ -1632,7 +1632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Guías relacionadas',
         items: [
-          '[Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado](/es/local-llms/best-local-reasoning-model-deepseek-r1-2026): los seis distills clasificados por nivel de hardware con benchmarks',
+          '[Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado](/es/local-llms/best-local-reasoning-model-deepseek-r1): los seis distills clasificados por nivel de hardware con benchmarks',
           '[Mejor distill de DeepSeek para tu GPU](/es/prompt-bites/best-deepseek-distill-for-your-gpu): empareja tu tarjeta con un distill más el comando de Ollama',
           '[Chuleta de VRAM de los distills de DeepSeek-R1](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet): cada distill por cuantización con VRAM y GPU mínima',
           '[Requisitos de hardware local de DeepSeek-V3](/es/prompt-bites/deepseek-v3-local-hardware-requirements): por qué el modelo de chat V3 671B también está fuera de alcance en casa',
@@ -1906,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'Guias relacionados',
         items: [
-          '[Melhor modelo de raciocínio local 2026: DeepSeek-R1 no ranking](/pt/local-llms/best-local-reasoning-model-deepseek-r1-2026) — os seis distills classificados por nível de hardware com benchmarks',
+          '[Melhor modelo de raciocínio local 2026: DeepSeek-R1 no ranking](/pt/local-llms/best-local-reasoning-model-deepseek-r1) — os seis distills classificados por nível de hardware com benchmarks',
           '[Melhor distill do DeepSeek para a sua GPU](/pt/prompt-bites/best-deepseek-distill-for-your-gpu) — combine a sua placa de vídeo com um distill mais o comando do Ollama',
           '[Tabela rápida de VRAM dos distills do DeepSeek-R1](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — cada distill por quantização com VRAM e GPU mínima',
           '[Requisitos de hardware local do DeepSeek-V3](/pt/prompt-bites/deepseek-v3-local-hardware-requirements) — por que o modelo de chat V3 671B também é inviável em casa',
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: 'أدلة ذات صلة',
         items: [
-          '[أفضل نموذج تفكير محلي 2026: تصنيف DeepSeek-R1](/ar/local-llms/best-local-reasoning-model-deepseek-r1-2026) — النسخ المقطّرة الست مصنّفة حسب فئة العتاد مع معايير',
+          '[أفضل نموذج تفكير محلي 2026: تصنيف DeepSeek-R1](/ar/local-llms/best-local-reasoning-model-deepseek-r1) — النسخ المقطّرة الست مصنّفة حسب فئة العتاد مع معايير',
           '[أفضل نسخة DeepSeek مقطّرة لـ GPU لديك](/ar/prompt-bites/best-deepseek-distill-for-your-gpu) — طابق بطاقتك مع نسخة مقطّرة مع أمر Ollama',
           '[ورقة VRAM المرجعية للنسخ المقطّرة من DeepSeek-R1](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — كل نسخة مقطّرة حسب التكميم مع VRAM وأدنى GPU',
           '[متطلبات العتاد المحلي لـ DeepSeek-V3](/ar/prompt-bites/deepseek-v3-local-hardware-requirements) — لماذا نموذج المحادثة V3 671B أيضًا غير متاح في المنزل',
@@ -2457,7 +2457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-articles',
         title: '관련 가이드',
         items: [
-          '[최고의 로컬 추론 모델 2026: DeepSeek-R1 순위](/ko/local-llms/best-local-reasoning-model-deepseek-r1-2026) — 여섯 디스틸을 하드웨어 등급별로 벤치마크와 함께 순위 매김',
+          '[최고의 로컬 추론 모델 2026: DeepSeek-R1 순위](/ko/local-llms/best-local-reasoning-model-deepseek-r1) — 여섯 디스틸을 하드웨어 등급별로 벤치마크와 함께 순위 매김',
           '[당신의 GPU에 맞는 최고의 DeepSeek 디스틸](/ko/prompt-bites/best-deepseek-distill-for-your-gpu) — 당신의 카드를 디스틸에 맞추고 Ollama 명령도 안내',
           '[DeepSeek-R1 디스틸 VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet) — 각 디스틸을 양자화별 VRAM과 최소 GPU로 정리',
           '[DeepSeek-V3 로컬 하드웨어 요구 사항](/ko/prompt-bites/deepseek-v3-local-hardware-requirements) — 671B V3 챗 모델도 집에서 쓸 수 없는 이유',

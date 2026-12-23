@@ -181,7 +181,7 @@ export const PILOT_CONTROLS: Readonly<Record<string, string>> = {
   [LL + 'cherry-studio-ai-desktop-client']: LL + 'ollama-command-guide',
   [LL + 'best-gpus-for-local-llms']: LL + 'local-llm-security-privacy-checklist',
   [LL + 'm5-pro-max-llm-benchmarks-2026']: LL + 'qwen-vs-llama-vs-mistral',
-  [LL + 'ollama-vs-lm-studio']: LL + 'best-local-reasoning-model-deepseek-r1-2026',
+  [LL + 'ollama-vs-lm-studio']: LL + 'best-local-reasoning-model-deepseek-r1',
   [LL + 'sillytavern-review']: LL + 'local-llm-limitations',
   [LL + 'nvidia-dgx-spark-local-ai-workstation']: LL + 'local-llm-on-laptop',
   [LL + 'how-much-unified-memory-for-local-llm']: LL + 'long-context-local-llms',
