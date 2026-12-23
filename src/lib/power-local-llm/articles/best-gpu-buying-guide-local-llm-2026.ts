@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**France:** Amazon.fr and LDLC; pricing is similar to Germany with 20% VAT, and flagship stock has been intermittent.',
           '**Japan:** Amazon.co.jp and Kakaku.com for price comparison; new-card pricing tracks the US, with thinner used-card supply.',
           '**China:** JD.com is the reference marketplace; high-end GPU availability and pricing differ substantially from Western markets.',
-          '**Japan, Kakaku.com prices:** According to Kakaku.com\'s lowest listed prices (PromptQuorum read them on 23 December 2026 and did not check stock), the RTX 3060 12 GB started at ¥67,310, the RTX 5060 Ti 16 GB at ¥143,800, the RTX 5070 Ti at ¥233,800, the RTX 4090 at ¥998,536 and the RTX 5090 at ¥1,280,000.',
+          '**Japan, Kakaku.com prices:** According to Kakaku.com\'s lowest listed prices (PromptQuorum read them on 23 December 2026 and did not check stock), the RTX 3060 12 GB started at ¥67,310, the RTX 5060 Ti 16 GB at ¥143,800, the RTX 5070 Ti at ¥233,800, the RTX 4090 at ¥998,536 and the RTX 5090 at ¥1,198,000.',
           '**South Korea:** Danawa (price comparison) and Danggeun (used marketplace) are the places a Korean blog points to. PromptQuorum could not read Danawa itself; that blog, dated 30 November 2026, reported Danawa lowest prices of about ₩10.65 million for the RTX 5090, ₩3.33 million for the RTX 5080 and ₩2.08 million for the RTX 5070 Ti, and used RTX 3090 cards on Danggeun at ₩1.25-1.35 million.',
         ],
         callouts: [
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Österreich & Schweiz:** Geizhals.at und digitec.ch decken den DACH-Raum ab; Preise und Verfügbarkeit weichen leicht von Deutschland ab.',
           '**Preisvergleich:** Geizhals.de ist der Standard für den Preisvergleich neuer Karten in Deutschland — prüfen Sie dort die aktuell günstigste Bezugsquelle.',
           '**Verfügbarkeit:** High-End-Karten (RTX 4090, RTX 5090) sind 2026 zeitweise knapp, die RTX 5090 ist zum Listenpreis oft ausverkauft; rechnen Sie mit schwankenden Preisen und prüfen Sie mehrere Händler.',
-          '**Japan, Kakaku.com-Preise:** Laut den niedrigsten gelisteten Preisen auf Kakaku.com (PromptQuorum las sie am 23. Dezember 2026 und prüfte keine Lagerbestände) begann die RTX 3060 12 GB bei 67.310 ¥, die RTX 5060 Ti 16 GB bei 143.800 ¥, die RTX 5070 Ti bei 233.800 ¥, die RTX 4090 bei 998.536 ¥ und die RTX 5090 bei 1.280.000 ¥.',
+          '**Japan, Kakaku.com-Preise:** Laut den niedrigsten gelisteten Preisen auf Kakaku.com (PromptQuorum las sie am 23. Dezember 2026 und prüfte keine Lagerbestände) begann die RTX 3060 12 GB bei 67.310 ¥, die RTX 5060 Ti 16 GB bei 143.800 ¥, die RTX 5070 Ti bei 233.800 ¥, die RTX 4090 bei 998.536 ¥ und die RTX 5090 bei 1.198.000 ¥.',
           '**Südkorea:** Danawa (Preisvergleich) und Danggeun (Gebrauchtmarkt) nennt ein koreanisches Blog. PromptQuorum konnte Danawa selbst nicht lesen; dieses Blog (Stand 30. November 2026) nannte niedrigste Danawa-Preise von rund 10,65 Mio. ₩ für die RTX 5090, 3,33 Mio. ₩ für die RTX 5080 und 2,08 Mio. ₩ für die RTX 5070 Ti sowie gebrauchte RTX 3090 auf Danggeun für 1,25–1,35 Mio. ₩.',
         ],
         callouts: [
@@ -1806,7 +1806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Belgique et Suisse :** Alternate.be et Digitec.ch couvrent les marchés francophones voisins ; les prix et la disponibilité diffèrent légèrement de la France.',
           '**Occasion :** LeBonCoin est le plus grand marché français de l\'occasion pour les GPU — comparez-y le neuf et l\'occasion, car l\'occasion n\'est plus fiablement moins chère.',
           '**Disponibilité :** les cartes haut de gamme (RTX 4090, RTX 5090) sont par moments en rupture en 2026, et le RTX 5090 est souvent épuisé au prix catalogue ; attendez-vous à des prix fluctuants et vérifiez plusieurs revendeurs.',
-          '**Japon, prix Kakaku.com :** selon les prix les plus bas listés sur Kakaku.com (PromptQuorum les a lus le 23 décembre 2026 et n\'a pas vérifié les stocks), le RTX 3060 12 Go débutait à 67 310 ¥, le RTX 5060 Ti 16 Go à 143 800 ¥, le RTX 5070 Ti à 233 800 ¥, le RTX 4090 à 998 536 ¥ et le RTX 5090 à 1 280 000 ¥.',
+          '**Japon, prix Kakaku.com :** selon les prix les plus bas listés sur Kakaku.com (PromptQuorum les a lus le 23 décembre 2026 et n\'a pas vérifié les stocks), le RTX 3060 12 Go débutait à 67 310 ¥, le RTX 5060 Ti 16 Go à 143 800 ¥, le RTX 5070 Ti à 233 800 ¥, le RTX 4090 à 998 536 ¥ et le RTX 5090 à 1 198 000 ¥.',
           '**Corée du Sud :** un blog coréen cite Danawa (comparateur de prix) et Danggeun (marché de l\'occasion). PromptQuorum n\'a pas pu lire Danawa lui-même ; ce blog, daté du 30 novembre 2026, rapportait des prix les plus bas sur Danawa d\'environ 10,65 millions de ₩ pour le RTX 5090, 3,33 millions de ₩ pour le RTX 5080 et 2,08 millions de ₩ pour le RTX 5070 Ti, et des RTX 3090 d\'occasion sur Danggeun à 1,25-1,35 million de ₩.',
         ],
         callouts: [
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**自作系ショップ：** アーク（ark）やArkなどの自作PC専門店は、ハイエンドGPUの在庫がオンライン小売より早く入ることがあります。',
           '**中古：** メルカリやヤフオク！は日本のGPUの主な中古市場です — ただし2026年は中古が新品より確実に安いとは限らないため、新品の価格と必ず比べてください。',
           '**在庫状況：** ハイエンドカード（RTX 4090、RTX 5090）は2026年には時折品薄で、価格は変動し、為替の影響も受けます。RTX 5090は定価では売り切れていることも多いため、複数の小売店を確認してください。',
-          '**日本、Kakaku.comの価格：** Kakaku.com（価格.com）の最安の掲載価格によると（PromptQuorumは2026年12月23日に読み取り、在庫は調べていません）、RTX 3060 12 GBは¥67,310から、RTX 5060 Ti 16 GBは¥143,800から、RTX 5070 Tiは¥233,800から、RTX 4090は¥998,536から、RTX 5090は¥1,280,000からでした。',
+          '**日本、Kakaku.comの価格：** Kakaku.com（価格.com）の最安の掲載価格によると（PromptQuorumは2026年12月23日に読み取り、在庫は調べていません）、RTX 3060 12 GBは¥67,310から、RTX 5060 Ti 16 GBは¥143,800から、RTX 5070 Tiは¥233,800から、RTX 4090は¥998,536から、RTX 5090は¥1,198,000からでした。',
           '**韓国：** 韓国のブログがDanawa（価格比較）とDanggeun（中古マーケット）を挙げています。PromptQuorumはDanawa自体を読めませんでした。2026年11月30日付のこのブログは、Danawaの最安価格をRTX 5090で約1,065万ウォン、RTX 5080で約333万ウォン、RTX 5070 Tiで約208万ウォン、Danggeunの中古RTX 3090を125万～135万ウォンと伝えています。',
         ],
         callouts: [
@@ -3098,7 +3098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**法国：** Amazon.fr 和 LDLC；价格与德国相近，含 20% 增值税，旗舰货源时断时续。',
           '**日本：** Amazon.co.jp 和 Kakaku.com 用于比价；全新显卡价格跟随美国，二手货源较少。',
           '**中国：** 全新显卡看京东和淘宝，二手 RTX 4090 与 RTX 3060 主要在闲鱼成交；高端显卡的供货和价格与西方市场差异显著。',
-          '**日本，Kakaku.com 价格：** 据 Kakaku.com 列出的最低价（PromptQuorum 于 2026 年 12 月 23 日读取，未核对库存），RTX 3060 12 GB 起价 ¥67,310，RTX 5060 Ti 16 GB 起价 ¥143,800，RTX 5070 Ti 起价 ¥233,800，RTX 4090 起价 ¥998,536，RTX 5090 起价 ¥1,280,000。',
+          '**日本，Kakaku.com 价格：** 据 Kakaku.com 列出的最低价（PromptQuorum 于 2026 年 12 月 23 日读取，未核对库存），RTX 3060 12 GB 起价 ¥67,310，RTX 5060 Ti 16 GB 起价 ¥143,800，RTX 5070 Ti 起价 ¥233,800，RTX 4090 起价 ¥998,536，RTX 5090 起价 ¥1,198,000。',
           '**韩国：** 一篇韩国博客提到 Danawa（比价）和 Danggeun（二手市场）。PromptQuorum 无法读取 Danawa 本身；这篇署期为 2026 年 11 月 30 日的博客报道，Danawa 最低价 RTX 5090 约 1,065 万韩元，RTX 5080 约 333 万韩元，RTX 5070 Ti 约 208 万韩元，Danggeun 上的二手 RTX 3090 为 125 万至 135 万韩元。',
         ],
         callouts: [
@@ -3756,7 +3756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Argentina, Colombia y resto de Latinoamérica:** Mercado Libre es el marketplace de referencia en toda la región; verifica siempre los precios actualizados ya que el tipo de cambio afecta significativamente el costo final.',
           '**Comparador de precios:** Idealo.es es el estándar para comparar precios de tarjetas nuevas en España — verifica ahí la fuente más barata actualmente.',
           '**Disponibilidad:** las tarjetas de gama alta (RTX 4090, RTX 5090) están intermitentemente agotadas en 2026, y la RTX 5090 suele estar agotada al precio de lista; espera precios fluctuantes y verifica varios distribuidores.',
-          '**Japón, precios de Kakaku.com:** según los precios más bajos listados en Kakaku.com (PromptQuorum los leyó el 23 de diciembre de 2026 y no comprobó el stock), la RTX 3060 12 GB empezaba en 67.310 ¥, la RTX 5060 Ti 16 GB en 143.800 ¥, la RTX 5070 Ti en 233.800 ¥, la RTX 4090 en 998.536 ¥ y la RTX 5090 en 1.280.000 ¥.',
+          '**Japón, precios de Kakaku.com:** según los precios más bajos listados en Kakaku.com (PromptQuorum los leyó el 23 de diciembre de 2026 y no comprobó el stock), la RTX 3060 12 GB empezaba en 67.310 ¥, la RTX 5060 Ti 16 GB en 143.800 ¥, la RTX 5070 Ti en 233.800 ¥, la RTX 4090 en 998.536 ¥ y la RTX 5090 en 1.198.000 ¥.',
           '**Corea del Sur:** un blog coreano menciona Danawa (comparador de precios) y Danggeun (mercado de segunda mano). PromptQuorum no pudo leer Danawa directamente; ese blog, fechado el 30 de noviembre de 2026, informó de precios mínimos en Danawa de unos 10,65 millones de ₩ para la RTX 5090, 3,33 millones de ₩ para la RTX 5080 y 2,08 millones de ₩ para la RTX 5070 Ti, y de RTX 3090 de segunda mano en Danggeun a 1,25-1,35 millones de ₩.',
         ],
         callouts: [
@@ -4415,7 +4415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Argentina, Colômbia e restante da América Latina:** O Mercado Livre é a referência em toda a região; verifique sempre os preços atualizados, pois a taxa de câmbio afeta significativamente o custo final.',
           '**Comparador de preços:** O Buscapé e o Zoom são referência para comparar preços de placas novas no Brasil — verifique lá a fonte mais barata atualmente.',
           '**Disponibilidade:** Placas de alta faixa (RTX 4090, RTX 5090) têm disponibilidade intermitente em 2026; a RTX 5090 costuma esgotar pelo preço de lista; espere preços flutuantes e verifique vários distribuidores.',
-          '**Japão, preços do Kakaku.com:** segundo os menores preços listados no Kakaku.com (a PromptQuorum os leu em 23 de dezembro de 2026 e não verificou o estoque), a RTX 3060 12 GB começava em ¥67.310, a RTX 5060 Ti 16 GB em ¥143.800, a RTX 5070 Ti em ¥233.800, a RTX 4090 em ¥998.536 e a RTX 5090 em ¥1.280.000.',
+          '**Japão, preços do Kakaku.com:** segundo os menores preços listados no Kakaku.com (a PromptQuorum os leu em 23 de dezembro de 2026 e não verificou o estoque), a RTX 3060 12 GB começava em ¥67.310, a RTX 5060 Ti 16 GB em ¥143.800, a RTX 5070 Ti em ¥233.800, a RTX 4090 em ¥998.536 e a RTX 5090 em ¥1.198.000.',
           '**Coreia do Sul:** um blog coreano cita o Danawa (comparador de preços) e o Danggeun (mercado de usados). A PromptQuorum não conseguiu ler o Danawa diretamente; esse blog, datado de 30 de novembro de 2026, relatou menores preços no Danawa de cerca de 10,65 milhões de ₩ para a RTX 5090, 3,33 milhões de ₩ para a RTX 5080 e 2,08 milhões de ₩ para a RTX 5070 Ti, e RTX 3090 usadas no Danggeun a 1,25–1,35 milhão de ₩.',
         ],
         callouts: [
@@ -5075,7 +5075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**اليابان:** Amazon.co.jp وKakaku.com لمقارنة الأسعار؛ أسعار البطاقات الجديدة تتبع الأسعار الأمريكية، مع عرض أضيق من البطاقات المستعملة.',
           '**الصين:** JD.com هو السوق المرجعي؛ توافر GPU الراقية وأسعارها يختلفان كثيراً عن الأسواق الغربية.',
           '**الشرق الأوسط وشمال إفريقيا:** Amazon.ae والمستوردون المحليون. الأسعار عادةً أعلى من الأسعار الأمريكية؛ لم نرصد أسعاراً محلية لهذا الدليل، فتحقق من عروض البائعين مباشرة.',
-          '**اليابان، أسعار Kakaku.com:** بحسب أدنى الأسعار المعروضة في Kakaku.com (قرأتها PromptQuorum في 23 ديسمبر 2026 ولم تتحقق من المخزون) بدأت RTX 3060 12 GB من ¥67,310، وRTX 5060 Ti 16 GB من ¥143,800، وRTX 5070 Ti من ¥233,800، وRTX 4090 من ¥998,536، وRTX 5090 من ¥1,280,000.',
+          '**اليابان، أسعار Kakaku.com:** بحسب أدنى الأسعار المعروضة في Kakaku.com (قرأتها PromptQuorum في 23 ديسمبر 2026 ولم تتحقق من المخزون) بدأت RTX 3060 12 GB من ¥67,310، وRTX 5060 Ti 16 GB من ¥143,800، وRTX 5070 Ti من ¥233,800، وRTX 4090 من ¥998,536، وRTX 5090 من ¥1,198,000.',
           '**كوريا الجنوبية:** تذكر مدونة كورية Danawa (مقارنة الأسعار) وDanggeun (سوق المستعمل). لم تتمكن PromptQuorum من قراءة Danawa نفسه؛ وأوردت هذه المدونة، المؤرخة في 30 نوفمبر 2026، أدنى أسعار في Danawa بنحو 10.65 مليون وون لـRTX 5090 و3.33 مليون وون لـRTX 5080 و2.08 مليون وون لـRTX 5070 Ti، وبطاقات RTX 3090 مستعملة في Danggeun بين 1.25 و1.35 مليون وون.',
         ],
         callouts: [
@@ -5734,7 +5734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**미국:** Amazon.com과 Newegg는 가장 광범위한 재고를 보유하고 있으며, 중고는 eBay를 확인하십시오. RTX 5090은 출시 가격으로는 자주 품절됩니다.',
           '**가격 비교:** 다나와 (한국)나 Idealo (EU)는 현재 최저가를 확인하기 위한 표준입니다.',
           '**가용성:** 고급형 카드 (RTX 4090, RTX 5090)는 2026년에 간헐적으로 품절 상태입니다. 변동하는 가격을 예상하고 여러 유통업체를 확인하십시오.',
-          '**일본, Kakaku.com 가격:** Kakaku.com(価格.com)에 표시된 최저가에 따르면(PromptQuorum이 2026년 12월 23일에 읽었으며 재고는 확인하지 않았습니다) RTX 3060 12 GB는 ¥67,310부터, RTX 5060 Ti 16 GB는 ¥143,800부터, RTX 5070 Ti는 ¥233,800부터, RTX 4090은 ¥998,536부터, RTX 5090은 ¥1,280,000부터였습니다.',
+          '**일본, Kakaku.com 가격:** Kakaku.com(価格.com)에 표시된 최저가에 따르면(PromptQuorum이 2026년 12월 23일에 읽었으며 재고는 확인하지 않았습니다) RTX 3060 12 GB는 ¥67,310부터, RTX 5060 Ti 16 GB는 ¥143,800부터, RTX 5070 Ti는 ¥233,800부터, RTX 4090은 ¥998,536부터, RTX 5090은 ¥1,198,000부터였습니다.',
           '**한국 가격 사례:** 한 한국 블로그가 다나와(가격 비교)와 당근마켓(중고 거래)의 가격을 전합니다. PromptQuorum은 다나와를 직접 읽지 못했습니다. 2026년 11월 30일자 이 블로그는 다나와 최저가를 RTX 5090 약 ₩10,650,000, RTX 5080 약 ₩3,330,000, RTX 5070 Ti 약 ₩2,080,000으로, 당근마켓의 중고 RTX 3090을 ₩1,250,000-1,350,000으로 전했습니다.',
         ],
         callouts: [
