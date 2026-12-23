@@ -1510,3 +1510,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/prompt-bites/best-ollama-models-4gb-vram,1696,2348,677,25,39.9,1.5,68,a2457752b,cf3e024b0
 2026-12-23,batch4,/power-local-llm/paperclip-review,1940,3050,1234,124,63.6,6.4,34,f3ce25eca,ba272cec8
 2026-12-23,batch4,/power-local-llm/local-llm-chat-assistants-compared,1887,2267,536,156,28.4,8.3,47,9128941a2,8fc5f29a0
+2026-12-23,batch4,/prompt-bites/best-frontend-for-ollama,926,1884,1081,123,116.7,13.3,28,25429d00f,c960d04ac
