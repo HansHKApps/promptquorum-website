@@ -114,7 +114,7 @@
       "date": "2026-12-23"
     },
     "src/lib/power-local-llm/articles/runpod-review.ts": {
-      "reason": "All dollar amounts are Runpod-billed USD list prices or minimums: Pod and Serverless GPU-hour rates, storage rates, the $10 credit start and the $100 prepaid-card deposit; no hardware or retail prices.",
+      "reason": "All dollar amounts are Runpod-billed USD list prices, limits, fees or minimums (Pod and Serverless GPU-hour rates, storage and request rates, the $10 start, the $100 prepaid-card deposit, the $80 per hour spend limit), arithmetic from those rates, and one \"$1 per hour\" threshold in a link label to a sibling page; no hardware or retail prices.",
       "date": "2026-12-23"
     },
     "src/lib/prompt-bites/articles/runpod-vs-vastai-pricing.ts": {

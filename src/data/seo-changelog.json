@@ -130778,7 +130778,7 @@
       {
         "field": "ja.metaDescription",
         "old": "Runpodレビュー：PodとServerless、Secure CloudとCommunity Cloudの違い、秒単位課金、RTX 4090は1時間0.34ドルから（Runpod料金ページ、2026-11-22）、ストレージ料金とデータの扱い。",
-        "new": "Runpodレビュー：PodとServerlessの違い、Runpod公式ページに基づくSecure Cloudの料金、秒単位課金、ストレージ料金、返金条件、GPU在庫なしの扱いを解説。"
+        "new": "Runpodレビュー：PodとServerlessの違い、Runpod公式ページに基づくSecure Cloudの料金、秒単位課金、ストレージ料金、返金条件、停止したPodのGPUの扱いを解説。"
       },
       {
         "field": "zh.title",
