@@ -120,6 +120,10 @@
     "src/lib/power-local-llm/articles/open-paper-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices on the Open Paper pricing page: Base $0 and Researcher $12 a month, set by Khoj Inc. in USD only (Teams has no price amount shown); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/humla-review.ts": {
+      "reason": "The only dollar amount is the vendor-set USD price of Humla Cloud ($5 per user per month, billed via Stripe, per humla.team and the README); the Personal plan is free; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }

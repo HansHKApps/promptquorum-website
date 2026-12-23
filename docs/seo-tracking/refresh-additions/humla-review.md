@@ -1,0 +1,335 @@
+
+## 2026-12-23 (vs origin/main)
+- Humla ([humla.team](https://humla.team)) is a free, open-source (MIT) AI meeting notepad for Apple Silicon Macs that records both sides of a call through macOS, without a bot joining. This review rests on the official website, the GitHub repository and its releases, read on 23 December 2026; PromptQ
+- **Humla (version 0.88.0, 11 December 2026) is a free, MIT-licensed meeting notepad for Apple Silicon Macs that records microphone and system audio, labels speakers on-device and writes a recap from your notes and the transcript.** Offline use is possible with local Whisper and Ollama, per the projec
+- What PromptQuorum Could Not Verify
+- Maintenance: eight releases appeared between 24 November and 11 December 2026 (0.81.1 to 0.88.0) and the repository was last changed on 23 December 2026, per GitHub on that date, so no stale-project warning applies; the repository dates from 27 April 2026, so the project is young.
+- Signed, notarised DMG from the [download page](https://humla.team/download) or [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases); drag it to Applications and grant Microphone and Screen Recording permission. The release notes also mention right-click, Open on first launch
+- Personal: free, no account. Humla Cloud: $5 a month for each user, after a 14-day free trial (USD, as stated on the website, read on 23 December 2026)
+- macOS 13 or later (meeting detection needs macOS 14 or later); the release file is an aarch64 DMG and the website says Intel is not available yet
+- Whisper running on the Apple Silicon GPU, or Parakeet, after a one-time model download, plus a Norwegian-tuned model; per the maker\'s blog, Parakeet covers 25 European languages
+- English, Norwegian Bokmål and Simplified Chinese, per the documentation
+- **Transcription choice.** Local Whisper or Parakeet, OpenAI, Deepgram or Groq, with per-language overrides and around 100 languages per the website.
+- **Offline speaker labels.** Per the README, Nemotron 3 is the default for up to 8 speakers and Community-1 covers more; the website says labels are most reliable up to about six voices, and the Localhosted listing notes that accuracy drops on larger calls.
+- **Meeting detection.** On macOS 14 or later, Humla can offer to take notes when Zoom, Teams, FaceTime or a browser starts using the microphone; per the documentation it never records on its own and is unavailable on macOS 13.
+- **Webhooks and links.** On your action, a note can be posted as JSON to a webhook you set, and humla:// links can start or stop a recording, per the documentation.
+- Humla counts a few anonymous setup milestones, each at most once per install, and the setup wizard and the settings (Settings, General) let you turn that off.
+- Per the privacy documentation, recaps, note titles and chat go to the provider you choose (OpenAI, Anthropic, GitHub Copilot, your own endpoint or a local model server), and update checks go to GitHub and model downloads to Hugging Face. Its steps for keeping everything on the Mac are on-device Whis
+- These are the project\'s declarations (documentation read on 23 December 2026), not audit results, and PromptQuorum has not inspected the app\'s network traffic.
+- What PromptQuorum Could Not Verify
+- **Maturity.** Version numbers are below 1.0 and releases came in quick succession (eight between 24 November and 11 December 2026), so features and settings may change quickly.
+- **Single maintainer.** GitHub\'s contributor list, read on 23 December 2026, shows one account behind almost all commits, so the project depends on one person.
+- **Humla Cloud.** Its terms and data handling beyond the privacy documentation were not found, no legal entity or imprint page exists on the website, and per the README the server half of Humla Cloud is not published.
+- macOS, plus iPhone and iPad (App Store edition)
+- Humla\'s website also compares it with Granola, Otter, Fireflies and Notion AI; that table is the maker\'s own and was not checked here. Confirm each app\'s current price, license and platforms on its own listing before choosing.
+- Humla\'s glossary pages on [two-party consent](https://humla.team/glossary/two-party-consent) and [GDPR meeting recording](https://humla.team/glossary/gdpr-meeting-recording), read on 23 December 2026, say it is built for recording openly with the other party\'s agreement and treat recordings as per
+- The website says around 100 languages, including a local Norwegian model. Per-language overrides let you send, for example, Norwegian to the local model and English to Deepgram. The maker\'s [Parakeet vs Whisper blog post](https://humla.team/blog/parakeet-vs-whisper-mac) says Parakeet covers 25 Euro
+- Where is Humla\'s source code?
+- The repository sits on GitHub at [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla) and carries the MIT license. Per the README, the client code for syncing with Humla Cloud is in the repository and the server half is not published.
+- How do I keep everything on my Mac?
+- Per the privacy documentation: use on-device Whisper or Parakeet for transcription, Ollama or LM Studio for recaps and chat, stay in the Personal space and set no webhook. Update checks, one-time model downloads and the anonymous counters still use the network unless switched off.
+- [Humla website](https://humla.team) — product description, pricing, platforms and meeting detection, read on 23 December 2026.
+- [Humla privacy documentation](https://humla.team/docs/privacy/your-data) — where data lives and what leaves the Mac, read on 23 December 2026.
+- [Humla on GitHub](https://github.com/michaelwilhelmsen/humla) — README, MIT license, Releases page (0.88.0, 11 December 2026) and contributor list, read on 23 December 2026; last repository change 23 December 2026.
+- [Humla release 0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — DMG asset and publication date.
+- [Humla documentation: meeting detection](https://humla.team/docs/recording/meeting-detection) and [interface language](https://humla.team/docs/get-started/interface-language) — read on 23 December 2026.
+- [Humla glossary: two-party consent](https://humla.team/glossary/two-party-consent) and [GDPR meeting recording](https://humla.team/glossary/gdpr-meeting-recording) — general information from the maker, read on 23 December 2026.
+- [Parakeet vs Whisper on a Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — the maker\'s blog post of 17 December 2026, read on 23 December 2026.
+- [Whisper repository: language list](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — OpenAI\'s tokenizer file naming the languages Whisper supports, read on 23 December 2026.
+- Humla ([humla.team](https://humla.team)) ist ein kostenloses, quelloffenes (MIT) KI-Notizbuch für Meetings auf Macs mit Apple Silicon, das beide Seiten eines Calls über macOS aufzeichnet, ohne dass ein Bot beitritt. Diese Rezension stützt sich auf die Website, das GitHub-Repository und dessen Releas
+- **Humla (Version 0.88.0, 11. Dezember 2026) ist ein kostenloses, MIT-lizenziertes Meeting-Notizbuch für Apple-Silicon-Macs: Es zeichnet Mikrofon und Systemton auf und schreibt aus Ihren Notizen und dem Transkript eine Zusammenfassung.** Laut Projekt ist Offline-Nutzung mit Whisper und Ollama möglich
+- Was PromptQuorum nicht überprüfen konnte
+- Pflege: Zwischen dem 24. November und dem 11. Dezember 2026 erschienen acht Releases (0.81.1 bis 0.88.0), und das Repository wurde laut GitHub am 23. Dezember 2026 zuletzt geändert, ein Warnhinweis für veraltete Projekte entfällt also; das Repository stammt vom 27. April 2026, das Projekt ist also j
+- Signierte, notarisierte DMG-Datei von der [Download-Seite](https://humla.team/download) oder von [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases); in den Ordner „Programme“ ziehen und Mikrofon- sowie Bildschirmaufnahme-Berechtigung erteilen. Die Release-Hinweise nennen zudem Re
+- Personal: kostenlos, ohne Konto. Humla Cloud: 5 $ pro Nutzer und Monat mit 14 Tagen Testphase (USD, wie auf der Website angegeben, gelesen am 23. Dezember 2026)
+- macOS 13 oder neuer (die Meeting-Erkennung braucht macOS 14 oder neuer); die Release-Datei ist eine aarch64-DMG, und laut Website ist Intel noch nicht verfügbar
+- Whisper auf der Apple-Silicon-GPU oder Parakeet nach einmaligem Modell-Download, dazu ein auf Norwegisch abgestimmtes Modell; laut Blog des Entwicklers deckt Parakeet 25 europäische Sprachen ab
+- Englisch, Norwegisch (Bokmål) und vereinfachtes Chinesisch, laut Dokumentation
+- **Wahl der Transkription.** Lokales Whisper oder Parakeet, OpenAI, Deepgram oder Groq, mit Überschreibungen je Sprache und laut Website rund 100 Sprachen.
+- **Sprecherkennzeichnung offline.** Laut README ist Nemotron 3 der Standard für bis zu 8 Sprecher und Community-1 deckt mehr ab; laut Website ist die Kennzeichnung bis etwa sechs Stimmen am zuverlässigsten, und der Eintrag bei Localhosted vermerkt, dass die Genauigkeit bei größeren Calls sinkt.
+- **Meeting-Erkennung.** Ab macOS 14 kann Humla anbieten, Notizen zu machen, sobald Zoom, Teams, FaceTime oder ein Browser das Mikrofon nutzt; laut Dokumentation zeichnet es nie von selbst auf und ist unter macOS 13 nicht verfügbar.
+- **Webhooks und Links.** Auf Ihre Aktion hin kann eine Notiz als JSON an einen von Ihnen festgelegten Webhook gesendet werden, und humla://-Links können eine Aufnahme starten oder stoppen, laut Dokumentation.
+- Humla zählt einige anonyme Einrichtungsschritte, jeweils höchstens einmal pro Installation; der Einrichtungsassistent und die Einstellungen (Einstellungen, Allgemein) erlauben, das abzuschalten.
+- Laut Datenschutzdokumentation gehen Zusammenfassungen, Notiztitel und Chat an den von Ihnen gewählten Anbieter (OpenAI, Anthropic, GitHub Copilot, Ihr eigener Endpunkt oder ein lokaler Modellserver), Update-Prüfungen gehen an GitHub und Modell-Downloads an Hugging Face. Die Schritte für „alles auf d
+- Das sind Angaben des Projekts (Dokumentation gelesen am 23. Dezember 2026), keine Auditergebnisse, und PromptQuorum hat den Netzwerkverkehr der App nicht geprüft.
+- Was PromptQuorum nicht überprüfen konnte
+- **Reifegrad.** Die Versionsnummern liegen unter 1.0 und Releases folgten dicht aufeinander (acht zwischen dem 24. November und dem 11. Dezember 2026), Funktionen und Einstellungen können sich daher schnell ändern.
+- **Ein einziger Maintainer.** Die Contributor-Liste auf GitHub, gelesen am 23. Dezember 2026, zeigt ein Konto hinter fast allen Commits, das Projekt hängt also an einer Person.
+- **Humla Cloud.** Bedingungen und Datenverarbeitung über die Datenschutzdokumentation hinaus wurden nicht gefunden, die Website nennt weder eine juristische Person noch ein Impressum, und laut README ist die Server-Hälfte der Humla Cloud nicht veröffentlicht.
+- macOS, dazu iPhone und iPad (App-Store-Version)
+- Die Website von Humla vergleicht die App außerdem mit Granola, Otter, Fireflies und Notion AI; diese Tabelle stammt vom Entwickler und wurde hier nicht geprüft. Prüfen Sie Preis, Lizenz und Plattformen jeder App vor der Entscheidung in deren eigenem Angebot.
+- Die Glossarseiten von Humla zu [Zwei-Parteien-Einwilligung](https://humla.team/glossary/two-party-consent) und [DSGVO bei Meeting-Aufnahmen](https://humla.team/glossary/gdpr-meeting-recording), gelesen am 23. Dezember 2026, sagen, die App sei für offene Aufnahmen mit Einverständnis der Gegenseite ge
+- Die Website nennt rund 100 Sprachen, darunter ein lokales norwegisches Modell. Mit Überschreibungen je Sprache können Sie etwa Norwegisch an das lokale Modell und Englisch an Deepgram schicken. Laut dem [Blogbeitrag zu Parakeet und Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) des Entwic
+- Wo liegt der Quellcode von Humla?
+- Auf GitHub unter [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla), unter der MIT-Lizenz. Laut README liegt der Client-Code für die Synchronisierung mit der Humla Cloud im Repository, die Server-Hälfte ist nicht veröffentlicht.
+- Wie behalte ich alles auf meinem Mac?
+- Laut Datenschutzdokumentation: Whisper oder Parakeet auf dem Gerät für die Transkription, Ollama oder LM Studio für Zusammenfassung und Chat, im Bereich Personal bleiben und keinen Webhook setzen. Update-Prüfungen, einmalige Modell-Downloads und die anonymen Zähler nutzen das Netz weiterhin, sofern 
+- [Humla-Website](https://humla.team) — Produktbeschreibung, Preise, Plattformen und Meeting-Erkennung, gelesen am 23. Dezember 2026.
+- [Humla-Datenschutzdokumentation](https://humla.team/docs/privacy/your-data) — wo Daten liegen und was den Mac verlässt, gelesen am 23. Dezember 2026.
+- [Humla auf GitHub](https://github.com/michaelwilhelmsen/humla) — README, MIT-Lizenz, Releases-Seite (0.88.0, 11. Dezember 2026) und Contributor-Liste, gelesen am 23. Dezember 2026; letzte Änderung am Repository am 23. Dezember 2026.
+- [Humla-Release 0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — DMG-Datei und Veröffentlichungsdatum.
+- [Humla-Dokumentation: Meeting-Erkennung](https://humla.team/docs/recording/meeting-detection) und [Oberflächensprache](https://humla.team/docs/get-started/interface-language) — gelesen am 23. Dezember 2026.
+- [Humla-Glossar: Zwei-Parteien-Einwilligung](https://humla.team/glossary/two-party-consent) und [DSGVO bei Meeting-Aufnahmen](https://humla.team/glossary/gdpr-meeting-recording) — allgemeine Informationen des Entwicklers, gelesen am 23. Dezember 2026.
+- [Parakeet vs. Whisper auf dem Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — Blogbeitrag des Entwicklers vom 17. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Whisper-Repository: Sprachliste](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — OpenAIs Tokenizer-Datei mit den von Whisper unterstützten Sprachen, gelesen am 23. Dezember 2026.
+- Humla ([humla.team](https://humla.team)) es un bloc de notas con IA, gratuito y de código abierto (MIT), para Mac con Apple Silicon, que graba ambos lados de una llamada a través de macOS sin que ningún bot se una. Esta reseña se basa en el sitio web oficial, el repositorio de GitHub y sus versiones
+- Reseña de Humla: notas de reuniones con IA gratuitas y de código abierto para Mac Apple Silicon. Graba sin bot y puede funcionar sin conexión; sin probar.
+- **Humla (versión 0.88.0, 11 de diciembre de 2026) es un bloc de notas de reuniones gratuito, con licencia MIT, para Mac con Apple Silicon: graba micrófono y sonido del sistema y redacta un resumen con tus notas y la transcripción.** Según el proyecto, puede usarse sin conexión.
+- Lo que PromptQuorum no pudo verificar
+- Mantenimiento: entre el 24 de noviembre y el 11 de diciembre de 2026 aparecieron ocho versiones (0.81.1 a 0.88.0) y el repositorio se modificó por última vez el 23 de diciembre de 2026, según GitHub, así que no se aplica ninguna advertencia de proyecto abandonado; el repositorio data del 27 de abril
+- Precio: el plan Personal es gratuito y sin cuenta, y Humla Cloud cuesta 5 USD por usuario al mes tras 14 días de prueba.
+- DMG firmado y notarizado desde la [página de descarga](https://humla.team/download) o [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases); arrástralo a Aplicaciones y concede el permiso de Micrófono y Grabación de pantalla. Las notas de la versión mencionan además clic derecho y A
+- Personal: gratis, sin cuenta. Humla Cloud: 5 $ por usuario al mes con 14 días de prueba (USD, tal como indica el sitio web, leído el 23 de diciembre de 2026)
+- macOS 13 o posterior (la detección de reuniones exige macOS 14 o posterior); el archivo de la versión es un DMG aarch64 y el sitio dice que Intel aún no está disponible
+- Whisper en la GPU de Apple Silicon o Parakeet, tras una descarga única del modelo, más un modelo ajustado al noruego; según el blog del desarrollador, Parakeet cubre 25 idiomas europeos
+- Inglés, noruego bokmål y chino simplificado, según la documentación
+- **Elección de transcripción.** Whisper local o Parakeet, OpenAI, Deepgram o Groq, con ajustes por idioma y unos 100 idiomas según el sitio web.
+- **Etiquetas de hablantes sin conexión.** Según el README, Nemotron 3 es la opción por defecto hasta 8 hablantes y Community-1 cubre más; según el sitio, las etiquetas son más fiables hasta unas seis voces, y la ficha de Localhosted indica que la precisión baja en llamadas grandes.
+- **Detección de reuniones.** Con macOS 14 o posterior, Humla puede ofrecer tomar notas cuando Zoom, Teams, FaceTime o un navegador empieza a usar el micrófono; según la documentación, nunca graba por sí sola y no está disponible en macOS 13.
+- **Webhooks y enlaces.** Cuando tú lo ordenas, una nota puede enviarse como JSON a un webhook que configures, y los enlaces humla:// pueden iniciar o detener una grabación, según la documentación.
+- Humla cuenta algunos hitos anónimos de configuración, como máximo una vez por instalación; el asistente de configuración y los ajustes (Ajustes, General) permiten desactivarlo.
+- Según la documentación de privacidad, los resúmenes, los títulos de las notas y el chat van al proveedor que elijas (OpenAI, Anthropic, GitHub Copilot, tu propio endpoint o un servidor de modelos local), las comprobaciones de actualización van a GitHub y las descargas de modelos a Hugging Face. Sus 
+- Son declaraciones del proyecto (documentación leída el 23 de diciembre de 2026), no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red de la aplicación.
+- Lo que PromptQuorum no pudo verificar
+- **Madurez.** Los números de versión están por debajo de 1.0 y las versiones salieron en rápida sucesión (ocho entre el 24 de noviembre y el 11 de diciembre de 2026), así que funciones y ajustes pueden cambiar rápido.
+- **Un solo mantenedor.** La lista de colaboradores de GitHub, leída el 23 de diciembre de 2026, muestra una cuenta detrás de casi todas las confirmaciones, así que el proyecto depende de una sola persona.
+- **Humla Cloud.** No se encontraron sus condiciones ni el tratamiento de datos más allá de la documentación de privacidad, el sitio no muestra entidad legal ni aviso legal y, según el README, la mitad de servidor de Humla Cloud no está publicada.
+- macOS, más iPhone e iPad (versión de la App Store)
+- El sitio de Humla también lo compara con Granola, Otter, Fireflies y Notion AI; esa tabla es del propio desarrollador y no se comprobó aquí. Confirma el precio, la licencia y las plataformas actuales de cada app en su propia ficha antes de elegir.
+- Las páginas del glosario de Humla sobre el [consentimiento de dos partes](https://humla.team/glossary/two-party-consent) y el [RGPD en la grabación de reuniones](https://humla.team/glossary/gdpr-meeting-recording), leídas el 23 de diciembre de 2026, dicen que está pensada para grabar abiertamente co
+- El sitio dice unos 100 idiomas, incluido un modelo noruego local. Los ajustes por idioma permiten, por ejemplo, enviar el noruego al modelo local y el inglés a Deepgram. Según la [entrada del blog sobre Parakeet y Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) del desarrollador, Parakeet 
+- ¿Dónde está el código fuente de Humla?
+- En GitHub, en [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla), con licencia MIT. Según el README, el código cliente para sincronizar con Humla Cloud está en el repositorio y la mitad de servidor no está publicada.
+- ¿Cómo mantengo todo en mi Mac?
+- Según la documentación de privacidad: Whisper o Parakeet en el equipo para transcribir, Ollama o LM Studio para resúmenes y chat, quedarte en el espacio Personal y no configurar ningún webhook. Las comprobaciones de actualización, las descargas únicas de modelos y los contadores anónimos siguen usan
+- [Sitio web de Humla](https://humla.team) — descripción del producto, precios, plataformas y detección de reuniones, leído el 23 de diciembre de 2026.
+- [Documentación de privacidad de Humla](https://humla.team/docs/privacy/your-data) — dónde residen los datos y qué sale del Mac, leída el 23 de diciembre de 2026.
+- [Humla en GitHub](https://github.com/michaelwilhelmsen/humla) — README, licencia MIT, página de versiones (0.88.0, 11 de diciembre de 2026) y lista de colaboradores, leídos el 23 de diciembre de 2026; último cambio en el repositorio el 23 de diciembre de 2026.
+- [Humla, versión 0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — archivo DMG y fecha de publicación.
+- [Documentación de Humla: detección de reuniones](https://humla.team/docs/recording/meeting-detection) e [idioma de la interfaz](https://humla.team/docs/get-started/interface-language) — leídas el 23 de diciembre de 2026.
+- [Glosario de Humla: consentimiento de dos partes](https://humla.team/glossary/two-party-consent) y [RGPD en la grabación de reuniones](https://humla.team/glossary/gdpr-meeting-recording) — información general del desarrollador, leída el 23 de diciembre de 2026.
+- [Parakeet frente a Whisper en el Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — entrada del blog del desarrollador del 17 de diciembre de 2026, leída el 23 de diciembre de 2026.
+- [Repositorio de Whisper: lista de idiomas](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — el archivo del tokenizador de OpenAI con los idiomas que admite Whisper, leído el 23 de diciembre de 2026.
+- Avis sur Humla : notes de réunion IA open source et gratuites pour Mac
+- Avis sur Humla : notes de réunion IA open source, Mac
+- Humla ([humla.team](https://humla.team)) est un bloc-notes IA gratuit et open source (MIT) pour réunions, destiné aux Mac Apple Silicon, qui enregistre les deux côtés d’un appel via macOS sans qu’un robot rejoigne la réunion. Cet avis s’appuie sur le site officiel, le dépôt GitHub et ses versions, l
+- Avis sur Humla : notes de réunion IA gratuites et open source pour Mac Apple Silicon. Enregistre sans robot, peut tourner hors ligne ; non testé.
+- Avis sur Humla : notes de réunion IA open source pour Mac, sans robot dans l’appel. Ce qui tourne sur l’appareil, ce qui part chez un fournisseur et ce qui reste non confirmé.
+- **Humla (version 0.88.0, 11 décembre 2026) est un bloc-notes de réunion gratuit, sous licence MIT, pour Mac Apple Silicon : il enregistre micro et son du système et rédige un compte rendu avec vos notes et la transcription.** Selon le projet, il peut fonctionner hors ligne.
+- Ce que PromptQuorum n’a pas pu vérifier
+- Maintenance : huit versions sont sorties entre le 24 novembre et le 11 décembre 2026 (0.81.1 à 0.88.0) et le dépôt a été modifié pour la dernière fois le 23 décembre 2026, selon GitHub, donc aucun avertissement de projet abandonné ; le dépôt date du 27 avril 2026, le projet est donc jeune.
+- DMG signé et notarisé depuis la [page de téléchargement](https://humla.team/download) ou [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases) ; glissez-le dans Applications et accordez l’autorisation Micro et Enregistrement de l’écran. Les notes de version mentionnent aussi clic dr
+- Personal : gratuit, sans compte. Humla Cloud : 5 $ par utilisateur et par mois avec 14 jours d’essai (USD, comme indiqué sur le site, lu le 23 décembre 2026)
+- macOS 13 ou plus (la détection de réunions exige macOS 14 ou plus) ; le fichier de la version est un DMG aarch64 et le site indique qu’Intel n’est pas encore disponible
+- Whisper sur le GPU Apple Silicon ou Parakeet, après un téléchargement unique du modèle, plus un modèle adapté au norvégien ; selon le blog du développeur, Parakeet couvre 25 langues européennes
+- Anglais, norvégien bokmål et chinois simplifié, selon la documentation
+- **Choix de la transcription.** Whisper en local ou Parakeet, OpenAI, Deepgram ou Groq, avec des réglages par langue et environ 100 langues selon le site.
+- **Identification des intervenants hors ligne.** Selon le README, Nemotron 3 est le choix par défaut jusqu’à 8 intervenants et Community-1 en couvre davantage ; selon le site, les étiquettes sont les plus fiables jusqu’à environ six voix, et la fiche Localhosted note que la précision baisse sur les g
+- **Détection de réunions.** Sous macOS 14 ou plus, Humla peut proposer de prendre des notes quand Zoom, Teams, FaceTime ou un navigateur commence à utiliser le micro ; selon la documentation, il n’enregistre jamais de lui-même et n’est pas disponible sous macOS 13.
+- **Webhooks et liens.** Sur votre action, une note peut être envoyée en JSON vers un webhook que vous définissez, et les liens humla:// peuvent démarrer ou arrêter un enregistrement, selon la documentation.
+- Humla compte quelques étapes anonymes de configuration, au plus une fois par installation ; l’assistant de configuration et les réglages (Réglages, Général) permettent de le désactiver.
+- Selon la documentation sur la confidentialité, les comptes rendus, les titres de notes et le chat vont au fournisseur que vous choisissez (OpenAI, Anthropic, GitHub Copilot, votre propre point d’accès ou un serveur de modèles local), les vérifications de mise à jour vont vers GitHub et les télécharg
+- Ce sont des déclarations du projet (documentation lue le 23 décembre 2026), pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau de l’application.
+- Ce que PromptQuorum n’a pas pu vérifier
+- **Maturité.** Les numéros de version sont inférieurs à 1.0 et les versions se sont enchaînées vite (huit entre le 24 novembre et le 11 décembre 2026) ; fonctions et réglages peuvent donc changer vite.
+- **Un seul mainteneur.** La liste des contributeurs sur GitHub, lue le 23 décembre 2026, montre un seul compte derrière presque tous les commits ; le projet dépend donc d’une seule personne.
+- **Humla Cloud.** Ses conditions et le traitement des données au-delà de la documentation sur la confidentialité n’ont pas été trouvés, le site ne mentionne ni entité juridique ni mentions légales et, selon le README, la moitié serveur de Humla Cloud n’est pas publiée.
+- Bloc-notes open source sans robot ; les versions Windows et Linux sont signalées comme bêta, selon l’avis qui lui est consacré
+- macOS, plus iPhone et iPad (version App Store)
+- Le site de Humla le compare aussi à Granola, Otter, Fireflies et Notion AI ; ce tableau vient du développeur et n’a pas été vérifié ici. Vérifiez le prix, la licence et les plateformes de chaque application sur sa propre fiche avant de choisir.
+- Les pages du glossaire de Humla sur le [consentement des deux parties](https://humla.team/glossary/two-party-consent) et le [RGPD pour l’enregistrement de réunions](https://humla.team/glossary/gdpr-meeting-recording), lues le 23 décembre 2026, disent qu’il est conçu pour enregistrer ouvertement avec
+- Le site indique environ 100 langues, dont un modèle norvégien local. Les réglages par langue permettent par exemple d’envoyer le norvégien au modèle local et l’anglais à Deepgram. Selon l’[article de blog sur Parakeet et Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) du développeur, Parak
+- Où se trouve le code source de Humla ?
+- Sur GitHub, à l’adresse [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla), sous licence MIT. Selon le README, le code client pour la synchronisation avec Humla Cloud est dans le dépôt et la moitié serveur n’est pas publiée.
+- Comment tout garder sur mon Mac ?
+- Selon la documentation sur la confidentialité : Whisper ou Parakeet sur l’appareil pour la transcription, Ollama ou LM Studio pour les comptes rendus et le chat, rester dans l’espace Personal et ne définir aucun webhook. Les vérifications de mise à jour, les téléchargements uniques de modèles et les
+- [Site de Humla](https://humla.team) — description du produit, tarifs, plateformes et détection de réunions, lu le 23 décembre 2026.
+- [Documentation de Humla sur la confidentialité](https://humla.team/docs/privacy/your-data) — où se trouvent les données et ce qui quitte le Mac, lue le 23 décembre 2026.
+- [Humla sur GitHub](https://github.com/michaelwilhelmsen/humla) — README, licence MIT, page des versions (0.88.0, 11 décembre 2026) et liste des contributeurs, lus le 23 décembre 2026 ; dernière modification du dépôt le 23 décembre 2026.
+- [Humla, version 0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — fichier DMG et date de publication.
+- [Documentation de Humla : détection de réunions](https://humla.team/docs/recording/meeting-detection) et [langue de l’interface](https://humla.team/docs/get-started/interface-language) — lues le 23 décembre 2026.
+- [Glossaire de Humla : consentement des deux parties](https://humla.team/glossary/two-party-consent) et [RGPD pour l’enregistrement de réunions](https://humla.team/glossary/gdpr-meeting-recording) — informations générales du développeur, lues le 23 décembre 2026.
+- [Parakeet contre Whisper sur Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — article de blog du développeur du 17 décembre 2026, lu le 23 décembre 2026.
+- [Dépôt Whisper : liste des langues](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — le fichier tokenizer d’OpenAI qui nomme les langues prises en charge par Whisper, lu le 23 décembre 2026.
+- [Avis sur Anarlog](/fr/power-local-llm/anarlog-review) — un bloc-notes de réunion open source sans robot pour macOS, Windows et Linux.
+- [Avis sur Meetily](/fr/power-local-llm/meetily-review) — un outil de notes de réunion local et open source qui résume via Ollama.
+- [Outils vocaux et audio comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — la comparaison de catégorie à laquelle appartient cet avis.
+- Humla（[humla.team](https://humla.team)）は、Apple Silicon搭載Mac向けの無料のオープンソース（MIT）AI議事メモアプリで、ボットを会議に参加させず、macOS経由で通話の両側を録音します。このレビューは公式サイト、GitHubリポジトリとそのリリースに基づき、2026年12月23日に読み取った内容です。PromptQuorumはアプリを実際には試していません。
+- **Humla（バージョン0.88.0、2026年12月11日公開）は、Apple Silicon搭載Mac向けの無料でMITライセンスの議事メモアプリです。マイクとシステム音声を録音し、話者を端末内で識別し、メモと文字起こしから要約を作成します。** ローカルのWhisperとOllamaモデルを使えば完全なオフライン利用も可能です。ここでの記述はプロジェクト自身のサイトとリポジトリ、およびサードパーティの掲載ページ1件に基づきます。
+- 保守状況：2026年11月24日から12月11日の間に8回のリリースがあり（0.81.1から0.88.0）、リポジトリは2026年12月23日にも更新されている（GitHub上の表示）ため、放置プロジェクトの警告は該当しません。ただしリポジトリは2026年4月27日の作成で、プロジェクトはまだ新しいものです。
+- 署名・公証済みのDMGを[ダウンロードページ](https://humla.team/download)または[GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases)から入手し、アプリケーションフォルダに入れてマイクと画面収録の許可を与えます。リリースノートには初回起動時に右クリックして開く旨の記載もあります
+- Personal：無料、アカウント不要。Humla Cloud：1ユーザー月額5ドル、14日間の無料試用（サイトの記載どおりUSD、2026年12月23日に読み取り）
+- macOS 13以降（会議の検出はmacOS 14以降）。リリースファイルはaarch64のDMGで、サイトはIntelはまだ提供されていないとしています
+- 初回のモデルダウンロード後、Apple SiliconのGPUでWhisperまたはParakeetが動作。ノルウェー語向けに調整されたモデルも利用可能。開発者のブログによればParakeetは欧州の25言語に対応
+- 英語、ノルウェー語（ブークモール）、簡体字中国語（ドキュメントによる）
+- **文字起こしの選択。** ローカルのWhisperまたはParakeet、OpenAI、Deepgram、Groqから選べ、言語ごとの切り替えが可能で、サイトによれば約100言語に対応します。
+- **オフラインの話者識別。** READMEによれば標準のNemotron 3は最大8人まで、それ以上はCommunity-1が担当します。サイトは約6人までのほうが識別の信頼性が高いとしており、Localhostedの掲載ページは大人数の通話では精度が下がると記しています。
+- **会議の検出。** macOS 14以降では、Zoom、Teams、FaceTime、ブラウザがマイクを使い始めたときにメモの開始を提案できます。ドキュメントによれば自動で録音することはなく、macOS 13では利用できません。
+- **Webhookとリンク。** ユーザーの操作でメモをJSONとして設定したWebhookに送信でき、humla://リンクで録音の開始と停止ができます（ドキュメントによる）。
+- Humlaはセットアップの節目をいくつか匿名で集計し、各項目はインストールごとに最大1回です。セットアップウィザードと設定（設定、一般）で無効にできます。
+- プライバシー関連ドキュメントによれば、要約、メモのタイトル、チャットは選んだ提供元（OpenAI、Anthropic、GitHub Copilot、自分のエンドポイント、またはローカルのモデルサーバー）に送られ、更新確認はGitHub、モデルのダウンロードはHugging Faceに接続します。すべてをMac内に留める手順は、端末内のWhisperまたはParakeet、OllamaまたはLM Studioによる要約とチャット、Personalスペースの利用、Webhook未設定です。更新確認、初回のモデルダウンロード、カウンターは、オフにしない限りネットワークを使います。
+- これらはプロジェクト自身の記述（ドキュメントは2026年12月23日に読み取り）であり監査結果ではなく、PromptQuorumはアプリのネットワーク通信を検査していません。
+- **成熟度。** バージョン番号は1.0未満で、リリースが短い間隔で続いており（2026年11月24日から12月11日の間に8回）、機能や設定が急に変わる可能性があります。
+- **メンテナーが1人。** 2026年12月23日に読み取ったGitHubのコントリビューター一覧では、ほぼすべてのコミットが1つのアカウントによるもので、プロジェクトは1人に依存しています。
+- **Humla Cloud。** プライバシー関連ドキュメント以外の利用条件やデータの扱いは見つからず、サイトに法人名や運営者情報のページもなく、READMEによればHumla Cloudのサーバー側は公開されていません。
+- macOS（App Store版はiPhone、iPadにも対応）
+- Humlaのサイトは、Granola、Otter、Fireflies、Notion AIとの比較表も載せていますが、これは開発者自身の表で、ここでは確認していません。選ぶ前に、各アプリの現在の価格、ライセンス、対応プラットフォームを公式の掲載ページで確認してください。
+- 2026年12月23日に読み取ったHumlaの用語集ページ（[二者同意](https://humla.team/glossary/two-party-consent)と[会議録音とGDPR](https://humla.team/glossary/gdpr-meeting-recording)）は、相手の同意を得て公然と録音するためのアプリであるとし、録音を同意などの法的根拠が必要な個人データとして扱っています。Humlaは参加者として通話に入らないため、誰にも自動では通知されません。ご自身に適用されるルールを確認してください。これは法的助言ではありません。
+- サイトは約100言語、ローカルのノルウェー語モデルを含むとしています。言語ごとの設定で、たとえばノルウェー語はローカルモデル、英語はDeepgramに振り分けられます。開発者の[ParakeetとWhisperのブログ記事](https://humla.team/blog/parakeet-vs-whisper-mac)によれば、Parakeetが対応するのは欧州の25言語で日本語と韓国語は含まれず、それ以外の言語にはWhisperを勧めています。[Whisperリポジトリの言語一覧](https://github.com/openai/whisper/blob/main/whisper/to
+- GitHubの[github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla)で、MITライセンスで公開されています。READMEによれば、Humla Cloudと同期するクライアント側のコードはリポジトリにあり、サーバー側は公開されていません。
+- すべてをMac内に留めるにはどうすればよいですか？
+- プライバシー関連ドキュメントによれば、文字起こしは端末内のWhisperまたはParakeet、要約とチャットはOllamaまたはLM Studio、保存先はPersonalスペースのままにし、Webhookは設定しません。更新確認、初回のモデルダウンロード、匿名カウンターは、オフにしない限りネットワークを使います。
+- [Humla公式サイト](https://humla.team) — 製品説明、料金、対応プラットフォーム、会議の検出（2026年12月23日に読み取り）。
+- [Humlaのプライバシー関連ドキュメント](https://humla.team/docs/privacy/your-data) — データの保存場所とMacの外に出るもの（2026年12月23日に読み取り）。
+- [GitHubのHumla](https://github.com/michaelwilhelmsen/humla) — README、MITライセンス、リリースページ（0.88.0、2026年12月11日）とコントリビューター一覧（2026年12月23日に読み取り）。リポジトリの最終更新は2026年12月23日。
+- [Humlaリリース0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — DMGファイルと公開日。
+- [Humlaのドキュメント：会議の検出](https://humla.team/docs/recording/meeting-detection)と[表示言語](https://humla.team/docs/get-started/interface-language) — 2026年12月23日に読み取り。
+- [Humlaの用語集：二者同意](https://humla.team/glossary/two-party-consent)と[会議録音とGDPR](https://humla.team/glossary/gdpr-meeting-recording) — 開発者による一般的な情報（2026年12月23日に読み取り）。
+- [MacでのParakeetとWhisper](https://humla.team/blog/parakeet-vs-whisper-mac) — 開発者による2026年12月17日のブログ記事（2026年12月23日に読み取り）。
+- [Whisperリポジトリ：言語一覧](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — Whisperが対応する言語を示すOpenAIのトークナイザーファイル（2026年12月23日に読み取り）。
+- O Humla ([humla.team](https://humla.team)) é um bloco de notas com IA, gratuito e de código aberto (MIT), para Macs com Apple Silicon, que grava os dois lados de uma chamada pelo macOS sem que nenhum bot entre. Esta análise se baseia no site oficial, no repositório do GitHub e em suas versões, lidos
+- Análise do Humla: notas de reuniões com IA gratuitas e de código aberto para Macs Apple Silicon. Grava sem bot e pode funcionar offline; não testado.
+- **O Humla (versão 0.88.0, 11 de dezembro de 2026) é um bloco de notas de reuniões gratuito, com licença MIT, para Macs com Apple Silicon: grava microfone e som do sistema e escreve um resumo com suas notas e a transcrição.** Segundo o projeto, pode funcionar offline.
+- O que o PromptQuorum não conseguiu verificar
+- Manutenção: oito versões saíram entre 24 de novembro e 11 de dezembro de 2026 (0.81.1 a 0.88.0) e o repositório foi alterado pela última vez em 23 de dezembro de 2026, segundo o GitHub, então nenhum aviso de projeto abandonado se aplica; o repositório é de 27 de abril de 2026, portanto o projeto é j
+- DMG assinado e notarizado na [página de download](https://humla.team/download) ou no [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases); arraste para Aplicativos e conceda a permissão de Microfone e Gravação de Tela. As notas da versão mencionam ainda clique com o botão direito e
+- Personal: grátis, sem conta. Humla Cloud: US$ 5 por usuário ao mês com 14 dias de teste (USD, conforme informado no site, lido em 23 de dezembro de 2026)
+- macOS 13 ou superior (a detecção de reuniões exige macOS 14 ou superior); o arquivo da versão é um DMG aarch64 e o site diz que o Intel ainda não está disponível
+- Whisper na GPU do Apple Silicon ou Parakeet, após um download único do modelo, mais um modelo ajustado para norueguês; segundo o blog do desenvolvedor, o Parakeet cobre 25 idiomas europeus
+- Inglês, norueguês bokmål e chinês simplificado, segundo a documentação
+- **Escolha de transcrição.** Whisper local ou Parakeet, OpenAI, Deepgram ou Groq, com ajustes por idioma e cerca de 100 idiomas segundo o site.
+- **Identificação de falantes offline.** Segundo o README, o Nemotron 3 é o padrão para até 8 falantes e o Community-1 cobre mais; segundo o site, os rótulos são mais confiáveis até cerca de seis vozes, e a página do Localhosted observa que a precisão cai em chamadas maiores.
+- **Detecção de reuniões.** No macOS 14 ou superior, o Humla pode oferecer anotar quando o Zoom, o Teams, o FaceTime ou um navegador começa a usar o microfone; segundo a documentação, ele nunca grava por conta própria e não está disponível no macOS 13.
+- **Webhooks e links.** Por ação sua, uma nota pode ser enviada como JSON a um webhook que você definir, e links humla:// podem iniciar ou parar uma gravação, segundo a documentação.
+- O Humla conta alguns marcos anônimos de configuração, no máximo uma vez por instalação; o assistente de configuração e as configurações (Configurações, Geral) permitem desativar isso.
+- Segundo a documentação de privacidade, resumos, títulos de notas e chat vão ao provedor que você escolher (OpenAI, Anthropic, GitHub Copilot, seu próprio endpoint ou um servidor de modelos local), as verificações de atualização vão ao GitHub e os downloads de modelos ao Hugging Face. Seus passos par
+- São declarações do projeto (documentação lida em 23 de dezembro de 2026), não resultados de auditoria, e o PromptQuorum não inspecionou o tráfego de rede do app.
+- O que o PromptQuorum não conseguiu verificar
+- **Maturidade.** Os números de versão estão abaixo de 1.0 e as versões saíram em rápida sucessão (oito entre 24 de novembro e 11 de dezembro de 2026), então recursos e configurações podem mudar rápido.
+- **Um único mantenedor.** A lista de colaboradores do GitHub, lida em 23 de dezembro de 2026, mostra uma conta por trás de quase todos os commits, então o projeto depende de uma pessoa.
+- **Humla Cloud.** Seus termos e o tratamento de dados além da documentação de privacidade não foram encontrados, o site não mostra pessoa jurídica nem aviso legal e, segundo o README, a metade de servidor do Humla Cloud não é publicada.
+- macOS, mais iPhone e iPad (versão da App Store)
+- O site do Humla também o compara com Granola, Otter, Fireflies e Notion AI; essa tabela é do próprio desenvolvedor e não foi conferida aqui. Confirme preço, licença e plataformas atuais de cada app na própria página antes de escolher.
+- As páginas do glossário do Humla sobre [consentimento das duas partes](https://humla.team/glossary/two-party-consent) e [GDPR na gravação de reuniões](https://humla.team/glossary/gdpr-meeting-recording), lidas em 23 de dezembro de 2026, dizem que ele foi feito para gravar abertamente com a concordân
+- O site diz cerca de 100 idiomas, incluindo um modelo norueguês local. Os ajustes por idioma permitem, por exemplo, enviar o norueguês ao modelo local e o inglês ao Deepgram. Segundo a [publicação do blog sobre Parakeet e Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) do desenvolvedor, o P
+- Onde fica o código-fonte do Humla?
+- No GitHub, em [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla), com licença MIT. Segundo o README, o código do cliente para sincronizar com o Humla Cloud está no repositório e a metade de servidor não é publicada.
+- Como mantenho tudo no meu Mac?
+- Segundo a documentação de privacidade: Whisper ou Parakeet no aparelho para transcrever, Ollama ou LM Studio para resumos e chat, ficar no espaço Personal e não definir nenhum webhook. Verificações de atualização, downloads únicos de modelos e os contadores anônimos ainda usam a rede, a menos que se
+- [Site do Humla](https://humla.team) — descrição do produto, preços, plataformas e detecção de reuniões, lido em 23 de dezembro de 2026.
+- [Documentação de privacidade do Humla](https://humla.team/docs/privacy/your-data) — onde ficam os dados e o que sai do Mac, lida em 23 de dezembro de 2026.
+- [Humla no GitHub](https://github.com/michaelwilhelmsen/humla) — README, licença MIT, página de versões (0.88.0, 11 de dezembro de 2026) e lista de colaboradores, lidos em 23 de dezembro de 2026; última alteração no repositório em 23 de dezembro de 2026.
+- [Humla, versão 0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — arquivo DMG e data de publicação.
+- [Documentação do Humla: detecção de reuniões](https://humla.team/docs/recording/meeting-detection) e [idioma da interface](https://humla.team/docs/get-started/interface-language) — lidas em 23 de dezembro de 2026.
+- [Glossário do Humla: consentimento das duas partes](https://humla.team/glossary/two-party-consent) e [GDPR na gravação de reuniões](https://humla.team/glossary/gdpr-meeting-recording) — informações gerais do desenvolvedor, lidas em 23 de dezembro de 2026.
+- [Parakeet versus Whisper no Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — publicação do blog do desenvolvedor de 17 de dezembro de 2026, lida em 23 de dezembro de 2026.
+- [Repositório do Whisper: lista de idiomas](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — o arquivo do tokenizador da OpenAI com os idiomas aceitos pelo Whisper, lido em 23 de dezembro de 2026.
+- Humla ‏([humla.team](https://humla.team)) دفتر ملاحظات اجتماعات بالذكاء الاصطناعي، مجاني ومفتوح المصدر (MIT)، لأجهزة Mac بمعالج Apple Silicon، يسجّل طرفي المكالمة عبر macOS دون أن ينضم بوت إليها. تستند هذه المراجعة إلى الموقع الرسمي ومستودع GitHub وإصداراته، وقد قُرئت في 23 ديسمبر 2026؛ ولم تختبر Pr
+- مراجعة Humla: ملاحظات اجتماعات مجانية ومفتوحة المصدر لـ Mac بمعالج Apple Silicon. يسجّل دون بوت ويمكن أن يعمل دون إنترنت؛ لم يُختبر عمليًا.
+- **Humla (الإصدار 0.88.0، 11 ديسمبر 2026) دفتر ملاحظات اجتماعات مجاني بترخيص MIT لأجهزة Mac بمعالج Apple Silicon، يسجّل الميكروفون وصوت النظام، ويحدّد المتحدثين على الجهاز، ويكتب ملخصًا من ملاحظاتك والنص المفرّغ.** وفق المشروع يمكن استخدامه دون إنترنت مع Whisper محلي وOllama.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- الصيانة: صدرت ثمانية إصدارات بين 24 نوفمبر و11 ديسمبر 2026 (من 0.81.1 إلى 0.88.0)، وعُدّل المستودع آخر مرة في 23 ديسمبر 2026 وفق GitHub، فلا ينطبق تحذير المشروع المتوقف؛ لكن المستودع أُنشئ في 27 أبريل 2026، فالمشروع حديث.
+- ملف DMG موقّع وموثَّق من [صفحة التنزيل](https://humla.team/download) أو من [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases)؛ اسحبه إلى التطبيقات وامنحه إذن الميكروفون وتسجيل الشاشة. وتذكر ملاحظات الإصدار أيضًا النقر بزر الفأرة الأيمن ثم فتح عند أول تشغيل
+- Personal: مجاني دون حساب. Humla Cloud: ‏5 دولارات لكل مستخدم شهريًا مع تجربة مجانية 14 يومًا (بالدولار الأمريكي كما يذكر الموقع، قُرئ في 23 ديسمبر 2026)
+- macOS 13 أو أحدث (يتطلب اكتشاف الاجتماعات macOS 14 أو أحدث)؛ ملف الإصدار هو DMG بمعمارية aarch64، ويقول الموقع إن نسخة Intel غير متاحة بعد
+- يعمل Whisper على معالج Apple Silicon الرسومي أو Parakeet بعد تنزيل النموذج مرة واحدة، مع نموذج مضبوط للنرويجية؛ ووفق مدونة المطوّر يغطي Parakeet ‏25 لغة أوروبية
+- الإنجليزية والنرويجية (بوكمول) والصينية المبسّطة، وفق الوثائق
+- **اختيار التفريغ.** Whisper محلي أو Parakeet أو OpenAI أو Deepgram أو Groq، مع تجاوزات لكل لغة وقرابة 100 لغة وفق الموقع.
+- **تحديد المتحدثين دون اتصال.** وفق README يكون Nemotron 3 هو الافتراضي لما يصل إلى 8 متحدثين، ويتولى Community-1 العدد الأكبر؛ ويقول الموقع إن التحديد أكثر موثوقية حتى نحو ست أصوات، وتشير صفحة Localhosted إلى أن الدقة تنخفض في المكالمات الكبيرة.
+- **اكتشاف الاجتماعات.** على macOS 14 أو أحدث يمكن لـ Humla أن يعرض تدوين الملاحظات عندما يبدأ Zoom أو Teams أو FaceTime أو متصفح باستخدام الميكروفون؛ ووفق الوثائق لا يسجّل من تلقاء نفسه أبدًا وهو غير متاح على macOS 13.
+- **الخطافات والروابط.** بإجراء منك يمكن إرسال ملاحظة بصيغة JSON إلى خطاف ويب تحدده، ويمكن لروابط humla:// بدء تسجيل أو إيقافه، وفق الوثائق.
+- يعدّ Humla بعض محطات الإعداد دون هوية، مرة واحدة كحد أقصى لكل تثبيت؛ ويتيح معالج الإعداد والإعدادات (الإعدادات، عام) إيقاف ذلك.
+- وفق وثائق الخصوصية، تذهب الملخصات وعناوين الملاحظات والدردشة إلى المزوّد الذي تختاره (OpenAI أو Anthropic أو GitHub Copilot أو نقطة وصول خاصة بك أو خادم نماذج محلي)، وتذهب فحوص التحديث إلى GitHub وتنزيلات النماذج إلى Hugging Face. وخطواته لإبقاء كل شيء على جهاز Mac هي: Whisper أو Parakeet على الجهاز
+- هذه تصريحات المشروع (قُرئت الوثائق في 23 ديسمبر 2026) وليست نتائج تدقيق، ولم تفحص PromptQuorum حركة الشبكة للتطبيق.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- **النضج.** أرقام الإصدارات دون 1.0 وتوالت الإصدارات بسرعة (ثمانية بين 24 نوفمبر و11 ديسمبر 2026)، فقد تتغير الميزات والإعدادات بسرعة.
+- **جهة صيانة واحدة.** تُظهر قائمة المساهمين على GitHub، التي قُرئت في 23 ديسمبر 2026، حسابًا واحدًا وراء معظم الإيداعات، فالمشروع يعتمد على شخص واحد.
+- **Humla Cloud.** لم تجد PromptQuorum شروطها ولا معالجتها للبيانات خارج وثائق الخصوصية، ولا يعرض الموقع كيانًا قانونيًا أو صفحة بيانات المشغّل، ووفق README لم يُنشر النصف الخاص بالخادم من Humla Cloud.
+- macOS، وiPhone وiPad (نسخة App Store)
+- يقارن موقع Humla تطبيقه أيضًا مع Granola وOtter وFireflies وNotion AI؛ وهذا الجدول من إعداد المطوّر ولم يُتحقق منه هنا. تأكد من السعر والترخيص والمنصات الحالية لكل تطبيق في صفحته الخاصة قبل الاختيار.
+- تقول صفحتا مسرد Humla عن [موافقة الطرفين](https://humla.team/glossary/two-party-consent) و[GDPR وتسجيل الاجتماعات](https://humla.team/glossary/gdpr-meeting-recording)، اللتان قُرئتا في 23 ديسمبر 2026، إنه مصمَّم للتسجيل العلني بموافقة الطرف الآخر، وتعدّان التسجيلات بيانات شخصية تحتاج إلى أساس قانوني
+- يذكر الموقع قرابة 100 لغة، منها نموذج نرويجي محلي. وتتيح التجاوزات لكل لغة مثلًا إرسال النرويجية إلى النموذج المحلي والإنجليزية إلى Deepgram. ووفق [مقالة المدونة عن Parakeet وWhisper](https://humla.team/blog/parakeet-vs-whisper-mac) للمطوّر يغطي Parakeet ‏25 لغة أوروبية (اليابانية والكورية ليستا منه
+- أين الشفرة المصدرية لـ Humla؟
+- على GitHub في [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla)، بترخيص MIT. ووفق README توجد شفرة العميل الخاصة بالمزامنة مع Humla Cloud في المستودع، ولم يُنشر النصف الخاص بالخادم.
+- كيف أبقي كل شيء على جهاز Mac؟
+- وفق وثائق الخصوصية: Whisper أو Parakeet على الجهاز للتفريغ، وOllama أو LM Studio للملخصات والدردشة، والبقاء في مساحة Personal، وعدم ضبط أي خطاف ويب. أما فحوص التحديث وتنزيلات النماذج لمرة واحدة والعدّادات المجهولة فتستخدم الشبكة ما لم تُوقَف.
+- [موقع Humla](https://humla.team) — وصف المنتج والأسعار والمنصات واكتشاف الاجتماعات، قُرئ في 23 ديسمبر 2026.
+- [وثائق الخصوصية في Humla](https://humla.team/docs/privacy/your-data) — أين تقيم البيانات وما الذي يغادر جهاز Mac، قُرئت في 23 ديسمبر 2026.
+- [Humla على GitHub](https://github.com/michaelwilhelmsen/humla) — README وترخيص MIT وصفحة الإصدارات (0.88.0، 11 ديسمبر 2026) وقائمة المساهمين، قُرئت في 23 ديسمبر 2026؛ وآخر تعديل على المستودع في 23 ديسمبر 2026.
+- [إصدار Humla ‏0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — ملف DMG وتاريخ النشر.
+- [وثائق Humla: اكتشاف الاجتماعات](https://humla.team/docs/recording/meeting-detection) و[لغة الواجهة](https://humla.team/docs/get-started/interface-language) — قُرئتا في 23 ديسمبر 2026.
+- [مسرد Humla: موافقة الطرفين](https://humla.team/glossary/two-party-consent) و[GDPR وتسجيل الاجتماعات](https://humla.team/glossary/gdpr-meeting-recording) — معلومات عامة من المطوّر، قُرئت في 23 ديسمبر 2026.
+- [Parakeet مقابل Whisper على Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — مقالة المطوّر في مدونته بتاريخ 17 ديسمبر 2026، قُرئت في 23 ديسمبر 2026.
+- [مستودع Whisper: قائمة اللغات](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — ملف المجزِّئ من OpenAI الذي يسمّي اللغات التي يدعمها Whisper، قُرئ في 23 ديسمبر 2026.
+- Humla 点评：适用于 Mac 的免费开源 AI 会议笔记
+- Humla 点评：Mac 版免费开源 AI 会议笔记应用
+- Humla（[humla.team](https://humla.team)）是适用于 Apple Silicon Mac 的免费开源（MIT）AI 会议笔记应用，通过 macOS 录制通话双方的声音，无需会议机器人加入。本点评基于官网、GitHub 仓库及其发布版本（2026 年 12 月 23 日读取）；PromptQuorum 未对该应用做实际测试。
+- Humla 点评：适用于 Apple Silicon Mac 的免费开源 AI 会议笔记。无需机器人即可录音，可用 Whisper 和 Ollama 离线运行；未经实测。
+- Humla 点评：适用于 Mac、通话中无需机器人的开源 AI 会议笔记。哪些在本机运行、哪些发送给服务商、哪些尚未证实。
+- **Humla（版本 0.88.0，2026 年 12 月 11 日发布）是适用于 Apple Silicon Mac 的免费 MIT 许可会议笔记应用，可录制麦克风和系统音频，在本机识别说话人，并根据你的笔记和转写生成摘要。** 配合本地 Whisper 和 Ollama 模型可完全离线使用；本文陈述来自项目自己的官网和仓库，另有一个第三方收录页面。
+- 维护情况：2026 年 11 月 24 日至 12 月 11 日发布了八个版本（0.81.1 至 0.88.0），据 GitHub，仓库最近一次更改在 2026 年 12 月 23 日，因此不适用停更警告；但仓库创建于 2026 年 4 月 27 日，项目还很年轻。
+- 已签名并公证的 DMG，可从[下载页面](https://humla.team/download)或 [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases) 获取；拖入“应用程序”并授予麦克风和屏幕录制权限；发布说明还提到首次启动时右键选择“打开”
+- Personal：免费，无需账号。Humla Cloud：每位用户每月 $5，含 14 天免费试用（美元，按官网所述，2026 年 12 月 23 日读取）
+- macOS 13 或更高（会议检测需要 macOS 14 或更高）；发布文件为 aarch64 DMG，官网称 Intel 版暂不可用
+- 一次性下载模型后，Whisper 在 Apple Silicon GPU 上运行，或使用 Parakeet，另有针对挪威语调优的模型；据开发者的博客，Parakeet 覆盖 25 种欧洲语言
+- **转写可选。** 本地 Whisper 或 Parakeet、OpenAI、Deepgram 或 Groq，可按语言单独设置，据官网支持约 100 种语言。
+- **离线说话人识别。** 据 README，默认的 Nemotron 3 最多支持 8 位说话人，更多人数由 Community-1 处理；官网称在约六个声音以内标注最可靠，Localhosted 页面指出人数较多的通话中准确率会下降。
+- **会议检测。** 在 macOS 14 或更高版本上，当 Zoom、Teams、FaceTime 或浏览器开始使用麦克风时，Humla 可以提示开始记笔记；据文档，它不会自行录音，在 macOS 13 上不可用。
+- **Webhook 与链接。** 经你操作，笔记可以以 JSON 发送到你设置的 Webhook，humla:// 链接可以开始或停止录音（据文档）。
+- Humla 会匿名统计几个设置节点，每个节点每次安装最多一次；设置向导和设置页（设置、通用）都可以关闭。
+- 据隐私文档，摘要、笔记标题和聊天会发送给你选择的服务商（OpenAI、Anthropic、GitHub Copilot、你自己的端点或本地模型服务器），更新检查访问 GitHub，模型下载来自 Hugging Face。其“全部留在 Mac 上”的步骤是：在本机使用 Whisper 或 Parakeet，通过 Ollama 或 LM Studio 做摘要和聊天，留在 Personal 空间，不设置 Webhook；更新检查、一次性模型下载和计数器仍会使用网络，除非关闭。
+- 这些是项目自己的声明（文档于 2026 年 12 月 23 日读取），而非审计结果，PromptQuorum 未检查该应用的网络流量。
+- **成熟度。** 版本号低于 1.0，且发布频繁（2026 年 11 月 24 日至 12 月 11 日共八个版本），功能和设置可能很快变化。
+- **单一维护者。** 2026 年 12 月 23 日读取的 GitHub 贡献者列表显示，几乎所有提交都来自同一个账号，项目依赖一个人。
+- **Humla Cloud。** 除隐私文档外，未找到其条款和数据处理说明，官网也没有法人实体或法律声明页面，据 README，Humla Cloud 的服务器部分未公开。
+- 无机器人的开源记事本；Windows 和 Linux 版本标注为测试版（据其点评页面）
+- macOS，另有 iPhone 和 iPad（App Store 版）
+- Humla 官网还把它与 Granola、Otter、Fireflies 和 Notion AI 做了对比；该表出自开发者之手，此处未核实。选择之前，请在各应用自己的页面确认其当前价格、许可证和平台。
+- Humla 的术语页面（[双方同意](https://humla.team/glossary/two-party-consent)和[会议录音与 GDPR](https://humla.team/glossary/gdpr-meeting-recording)，2026 年 12 月 23 日读取）称它为经对方同意的公开录音而设计，并把录音视为需要同意等法律依据的个人数据。由于 Humla 不会以参与者身份加入通话，不会自动通知任何人，请自行确认适用于你的规则；这不构成法律意见。
+- 官网称约 100 种语言，其中包括本地挪威语模型。按语言单独设置后，例如可以把挪威语交给本地模型、英语交给 Deepgram。据开发者的 [Parakeet 与 Whisper 博客文章](https://humla.team/blog/parakeet-vs-whisper-mac)，Parakeet 覆盖 25 种欧洲语言（中文、日语和韩语不在其中），其他语言建议使用 Whisper；[Whisper 仓库的语言列表](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py)包含这三种语言。应用界面为英语、挪威语（书
+- 在 GitHub 的 [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla)，采用 MIT 许可证。据 README，与 Humla Cloud 同步的客户端代码在该仓库中，服务器部分未公开。
+- 据隐私文档：转写用本机的 Whisper 或 Parakeet，摘要和聊天用 Ollama 或 LM Studio，留在 Personal 空间，不设置 Webhook。更新检查、一次性模型下载和匿名计数器仍会使用网络，除非关闭。
+- [Humla 官网](https://humla.team) — 产品介绍、价格、平台和会议检测，2026 年 12 月 23 日读取。
+- [Humla 隐私文档](https://humla.team/docs/privacy/your-data) — 数据存放位置以及哪些内容会离开 Mac，2026 年 12 月 23 日读取。
+- [GitHub 上的 Humla](https://github.com/michaelwilhelmsen/humla) — README、MIT 许可证、发布页面（0.88.0，2026 年 12 月 11 日）和贡献者列表，2026 年 12 月 23 日读取；仓库最近一次更改在 2026 年 12 月 23 日。
+- [Humla 0.88.0 发布版](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — DMG 文件和发布日期。
+- [Humla 文档：会议检测](https://humla.team/docs/recording/meeting-detection)和[界面语言](https://humla.team/docs/get-started/interface-language) — 2026 年 12 月 23 日读取。
+- [Humla 术语页：双方同意](https://humla.team/glossary/two-party-consent)和[会议录音与 GDPR](https://humla.team/glossary/gdpr-meeting-recording) — 开发者提供的一般信息，2026 年 12 月 23 日读取。
+- [Mac 上的 Parakeet 与 Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) — 开发者 2026 年 12 月 17 日的博客文章，2026 年 12 月 23 日读取。
+- [Whisper 仓库：语言列表](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — OpenAI 的分词器文件，列出 Whisper 支持的语言，2026 年 12 月 23 日读取。
+- [Anarlog 点评](/zh/power-local-llm/anarlog-review) — 适用于 macOS、Windows 和 Linux 的无机器人开源会议记事本。
+- [Meetily 点评](/zh/power-local-llm/meetily-review) — 通过 Ollama 生成摘要的本地开源会议记录工具。
+- [语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本点评所属的类别对比。
+- Humla([humla.team](https://humla.team))는 Apple Silicon Mac용 무료 오픈소스(MIT) AI 회의 노트 앱으로, 봇이 참여하지 않고 macOS를 통해 통화 양쪽의 소리를 녹음합니다. 이 리뷰는 공식 웹사이트, GitHub 저장소와 릴리스를 바탕으로 2026년 12월 23일에 읽은 내용이며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.
+- **Humla(버전 0.88.0, 2026년 12월 11일 출시)는 Apple Silicon Mac용 무료 MIT 라이선스 회의 노트 앱으로, 마이크와 시스템 소리를 녹음하고 화자를 기기에서 구분하며 노트와 전사본으로 요약을 작성합니다.** 로컬 Whisper와 Ollama 모델을 쓰면 완전한 오프라인 사용이 가능하며, 여기 적은 내용은 프로젝트 자체 웹사이트와 저장소, 그리고 제3자 목록 한 곳에서 나온 것입니다.
+- 유지보수: 2026년 11월 24일부터 12월 11일 사이에 여덟 번의 릴리스(0.81.1~0.88.0)가 있었고 저장소는 GitHub 기준 2026년 12월 23일에도 변경되었으므로 방치된 프로젝트 경고는 해당하지 않습니다. 다만 저장소는 2026년 4월 27일에 만들어져 프로젝트는 아직 젊습니다.
+- 서명 및 공증된 DMG를 [다운로드 페이지](https://humla.team/download)나 [GitHub Releases](https://github.com/michaelwilhelmsen/humla/releases)에서 받아 응용 프로그램 폴더로 옮기고 마이크와 화면 녹화 권한을 허용합니다. 릴리스 노트에는 처음 실행할 때 마우스 오른쪽 버튼으로 열라는 안내도 있습니다
+- Personal: 무료, 계정 불필요. Humla Cloud: 사용자당 월 5달러, 14일 무료 체험(웹사이트 표기 그대로 USD, 2026년 12월 23일 읽음)
+- macOS 13 이상(회의 감지는 macOS 14 이상). 릴리스 파일은 aarch64 DMG이며 웹사이트는 Intel 버전이 아직 없다고 밝힙니다
+- 모델을 한 번 내려받은 뒤 Apple Silicon GPU에서 Whisper 또는 Parakeet이 실행되며, 노르웨이어에 맞춰 조정된 모델도 있습니다. 개발자 블로그에 따르면 Parakeet은 유럽 25개 언어를 지원합니다
+- 영어, 노르웨이어(보크몰), 중국어 간체(문서 기준)
+- **전사 선택.** 로컬 Whisper 또는 Parakeet, OpenAI, Deepgram, Groq 중에서 고르며 언어별 재정의가 가능하고, 웹사이트에 따르면 약 100개 언어를 지원합니다.
+- **오프라인 화자 구분.** README에 따르면 기본값 Nemotron 3은 최대 8명까지, 그보다 많으면 Community-1이 맡습니다. 웹사이트는 약 여섯 명까지가 가장 정확하다고 밝히며, Localhosted 목록은 규모가 큰 통화에서는 정확도가 떨어진다고 적습니다.
+- **회의 감지.** macOS 14 이상에서는 Zoom, Teams, FaceTime, 브라우저가 마이크를 쓰기 시작하면 Humla가 메모 시작을 제안할 수 있습니다. 문서에 따르면 스스로 녹음하지는 않으며 macOS 13에서는 사용할 수 없습니다.
+- **웹훅과 링크.** 사용자가 직접 실행하면 노트를 JSON으로 지정한 웹훅에 보낼 수 있고, humla:// 링크로 녹음을 시작하거나 멈출 수 있습니다(문서 기준).
+- Humla는 설정 단계의 몇 가지 이정표를 익명으로 집계하며 각 항목은 설치당 최대 한 번입니다. 설정 마법사와 설정 화면(설정, 일반)에서 끌 수 있습니다.
+- 개인정보 문서에 따르면 요약, 노트 제목, 채팅은 선택한 제공업체(OpenAI, Anthropic, GitHub Copilot, 직접 지정한 엔드포인트 또는 로컬 모델 서버)로 전달되고, 업데이트 확인은 GitHub로, 모델 다운로드는 Hugging Face로 나갑니다. 모두 Mac에 두는 단계는 기기 내 Whisper 또는 Parakeet, Ollama나 LM Studio를 통한 요약과 채팅, Personal 공간 유지, 웹훅 미설정입니다. 업데이트 확인, 최초 모델 다운로드, 카운터는 끄지 않는 한 계속 네트워크를 사용합니다.
+- 이는 프로젝트 자체의 설명(문서는 2026년 12월 23일에 읽음)이지 감사 결과가 아니며, PromptQuorum은 앱의 네트워크 트래픽을 점검하지 않았습니다.
+- **성숙도.** 버전 번호는 1.0 미만이고 릴리스가 빠르게 이어졌으므로(2026년 11월 24일부터 12월 11일 사이 여덟 번) 기능과 설정이 빠르게 바뀔 수 있습니다.
+- **관리자 한 명.** 2026년 12월 23일에 읽은 GitHub 기여자 목록에서 거의 모든 커밋이 한 계정에서 나왔으므로 프로젝트는 한 사람에게 달려 있습니다.
+- **Humla Cloud.** 개인정보 문서 외의 약관과 데이터 처리 방식은 찾지 못했고, 웹사이트에 법인이나 운영자 정보 페이지도 없으며, README에 따르면 Humla Cloud의 서버 쪽은 공개되어 있지 않습니다.
+- macOS, iPhone, iPad(App Store 버전)
+- Humla 웹사이트는 Granola, Otter, Fireflies, Notion AI와의 비교표도 싣고 있지만, 이는 개발자가 직접 만든 표로 여기서는 확인하지 않았습니다. 선택하기 전에 각 앱의 현재 가격, 라이선스, 플랫폼을 해당 앱의 공식 페이지에서 확인하십시오.
+- 2026년 12월 23일에 읽은 Humla의 용어집 페이지([양측 동의](https://humla.team/glossary/two-party-consent)와 [회의 녹음과 GDPR](https://humla.team/glossary/gdpr-meeting-recording))는 상대방의 동의를 받아 공개적으로 녹음하도록 만들어진 앱이라고 설명하고, 녹음을 동의 같은 법적 근거가 필요한 개인정보로 다룹니다. Humla는 참가자로 통화에 들어가지 않으므로 아무에게도 자동으로 알림이 가지 않습니다. 본인에게 적용되는 규칙을 확인하십시오
+- 웹사이트는 로컬 노르웨이어 모델을 포함해 약 100개 언어라고 밝힙니다. 언어별 재정의로 예를 들어 노르웨이어는 로컬 모델에, 영어는 Deepgram에 보낼 수 있습니다. 개발자의 [Parakeet과 Whisper 블로그 글](https://humla.team/blog/parakeet-vs-whisper-mac)에 따르면 Parakeet은 유럽 25개 언어를 지원하며 한국어와 일본어는 여기에 없고, 그 밖의 언어에는 Whisper를 권합니다. [Whisper 저장소의 언어 목록](https://github.com/openai/whi
+- GitHub의 [github.com/michaelwilhelmsen/humla](https://github.com/michaelwilhelmsen/humla)에 MIT 라이선스로 공개되어 있습니다. README에 따르면 Humla Cloud와 동기화하는 클라이언트 코드는 저장소에 있고 서버 쪽은 공개되어 있지 않습니다.
+- 모든 것을 내 Mac에만 두려면 어떻게 하나요?
+- 개인정보 문서에 따르면 전사는 기기 내 Whisper 또는 Parakeet, 요약과 채팅은 Ollama나 LM Studio를 쓰고, Personal 공간에 머물며 웹훅은 설정하지 않습니다. 업데이트 확인, 최초 모델 다운로드, 익명 카운터는 끄지 않는 한 계속 네트워크를 사용합니다.
+- [Humla 웹사이트](https://humla.team) — 제품 설명, 가격, 플랫폼, 회의 감지, 2026년 12월 23일 읽음.
+- [Humla 개인정보 문서](https://humla.team/docs/privacy/your-data) — 데이터가 있는 위치와 Mac 밖으로 나가는 것, 2026년 12월 23일 읽음.
+- [GitHub의 Humla](https://github.com/michaelwilhelmsen/humla) — README, MIT 라이선스, 릴리스 페이지(0.88.0, 2026년 12월 11일), 기여자 목록, 2026년 12월 23일 읽음. 저장소의 마지막 변경은 2026년 12월 23일.
+- [Humla 릴리스 0.88.0](https://github.com/michaelwilhelmsen/humla/releases/tag/v0.88.0) — DMG 파일과 게시일.
+- [Humla 문서: 회의 감지](https://humla.team/docs/recording/meeting-detection)와 [표시 언어](https://humla.team/docs/get-started/interface-language) — 2026년 12월 23일 읽음.
+- [Humla 용어집: 양측 동의](https://humla.team/glossary/two-party-consent)와 [회의 녹음과 GDPR](https://humla.team/glossary/gdpr-meeting-recording) — 개발자가 제공하는 일반 정보, 2026년 12월 23일 읽음.
+- [Mac에서 Parakeet과 Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) — 개발자의 2026년 12월 17일 블로그 글, 2026년 12월 23일 읽음.
+- [Whisper 저장소: 언어 목록](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — Whisper가 지원하는 언어를 적은 OpenAI의 토크나이저 파일, 2026년 12월 23일 읽음.
