@@ -1321,6 +1321,7 @@ const HUB_THEMES: Array<{
       'inbox-zero-review',
       'inboxly-review',
       'pocketbot-review',
+      'docspell-review',
     ],
   },
   {

@@ -2673,5 +2673,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "notediscovery-review",
     "url": "/power-local-llm/notediscovery-review"
+  },
+  "docspell": {
+    "cluster": "power-local-llm",
+    "urlSlug": "docspell-review",
+    "url": "/power-local-llm/docspell-review"
   }
 }

@@ -888,7 +888,7 @@
       "images": []
     },
     "chatbox-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -2158,7 +2158,7 @@
       "images": []
     },
     "best-local-llms-business-writing": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2652,7 +2652,7 @@
       "images": []
     },
     "apple-silicon-whisper-metal-benchmark": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-15",
       "hasSections": true,
@@ -2670,11 +2670,11 @@
       "images": [
         {
           "url": "/images/apple-silicon-whisper-metal-benchmark-large-v3-speed-by-chip-en.svg",
-          "title": "Whisper large-v3 real-time speed by Apple Silicon chip: M1 runs 2–3×, M5 Pro 10–12×, M5 Max 12–14× real-time via Metal GPU acceleration in whisper.cpp."
+          "title": "Indicative Whisper large-v3 real-time speed by Apple Silicon chip as estimated on this page: M1 about 2–3×, M5 Pro 10–12×, M5 Max 12–14× via Metal in whisper.cpp. PromptQuorum did not measure these figures; only the M1 values draw on community-reported runs."
         },
         {
           "url": "/images/apple-silicon-whisper-metal-benchmark-local-vs-cloud-stt-en.svg",
-          "title": "Local Whisper on M5 Pro vs cloud speech-to-text APIs: $0 vs $0.36–$1.44 per hour, 100–300ms vs 300–2000ms latency, and 100% local privacy vs cloud data transfer."
+          "title": "Local Whisper on an M5 Pro against cloud speech-to-text list prices (read on 23 December 2026): no per-minute fee against $0.15–$1.44 per hour, with audio kept on the Mac."
         }
       ]
     },
@@ -3201,8 +3201,8 @@
         }
       ]
     },
-    "best-local-reasoning-model-deepseek-r1-2026": {
-      "dateModified": "2026-11-19",
+    "best-local-reasoning-model-deepseek-r1": {
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-06-19",
       "hasSections": true,
@@ -3220,11 +3220,11 @@
       "images": [
         {
           "url": "/images/best-local-reasoning-model-deepseek-r1-2026-vram-by-tier-en.svg",
-          "title": "DeepSeek-R1 distill VRAM requirements: 1.5B fits 4 GB or CPU, 7B and 8B need 8 GB, 14B needs 16 GB, 32B needs 24 GB, and 70B needs 48 GB across dual GPUs."
+          "title": "DeepSeek-R1 distill VRAM tiers: 1.5B fits 4 GB or CPU, 7B and 8B need 8 GB, 14B needs 16 GB, 32B needs 24 GB with a short context, and 70B needs 48 GB across two GPUs with a short context."
         },
         {
           "url": "/images/best-local-reasoning-model-deepseek-r1-2026-gpu-tier-match-en.svg",
-          "title": "GPU tier to DeepSeek-R1 distill match: 8 GB (RTX 3060 12GB) runs the 7B at 55.5% AIME 2024, 16 GB (RTX 4060 Ti) runs the 14B, 24 GB (RTX 4090) runs the 32B beating OpenAI o1-mini, and 48 GB dual-GPU runs the 70B."
+          "title": "GPU tier to DeepSeek-R1 distill match: 8 GB runs the 7B (55.5% AIME 2024 on DeepSeek's card), 16 GB the 14B (69.7%), 24 GB the 32B (72.6%) with a short context, and 48 GB the 70B (70.0%) with a short context."
         }
       ]
     },
@@ -3856,7 +3856,7 @@
       "images": []
     },
     "system-prompt-vs-user-prompt": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-03-22",
       "hasSections": true,
@@ -5186,8 +5186,8 @@
       "images": []
     },
     "knowledge-cutoffs-and-geo": {
-      "dateModified": "2026-11-20",
-      "lastFactChecked": "2026-11-20",
+      "dateModified": "2026-12-23",
+      "lastFactChecked": "2026-12-23",
       "publishDate": "2026-06-12",
       "hasSections": true,
       "langs": [
@@ -5204,11 +5204,11 @@
       "images": [
         {
           "url": "/images/knowledge-cutoffs-and-geo-search-layer-hero-en.webp",
-          "title": "Cutoff vs Live Search -- Which AI systems search the web"
+          "title": "Cutoff vs live search: what provider pages say about search"
         },
         {
           "url": "/images/knowledge-cutoffs-and-geo-geo-strategy-hero-en.webp",
-          "title": "GEO Strategy by AI System -- Two tracks: search-based vs RAG-based"
+          "title": "GEO by AI system: search-based routes and RAG-based routes"
         }
       ]
     }
@@ -5661,7 +5661,7 @@
       ]
     },
     "elevenlabs-vs-local-tts-piper-xtts": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-08-22",
       "hasSections": true,
@@ -5908,8 +5908,8 @@
       ],
       "images": []
     },
-    "best-local-models-tool-calling-2026": {
-      "dateModified": "2026-11-20",
+    "best-local-models-tool-calling": {
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6005,7 +6005,7 @@
       ]
     },
     "local-ai-agents-business-workflows-eu-compliance": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6023,7 +6023,7 @@
       "images": []
     },
     "local-ai-agents-with-mcp": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6045,7 +6045,7 @@
         },
         {
           "url": "/images/local-ai-agents-with-mcp-2026-setup-flow-en.svg",
-          "title": "Six-step Ollama and Goose setup flow: install Ollama, pull a tool-calling model like gemma4:31b, install Goose with the official script, configure the provider, add the filesystem MCP server, and verify with a real task in about 15 minutes."
+          "title": "Six-step Ollama and Goose setup flow: install Ollama, pull a tool-calling model like gemma4:31b, install Goose with the official script, configure the provider, add the filesystem MCP server, and verify with a real task."
         }
       ]
     },
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 538 listed projects."
+          "title": "The 14 categories of the directory, covering 539 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -6392,7 +6392,7 @@
       ]
     },
     "loci-ai-review-offline-local-ai": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-08-22",
       "hasSections": true,
@@ -7074,7 +7074,7 @@
       "images": []
     },
     "pinecone-vs-weaviate-vs-qdrant-vs-chroma-2026": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-08-27",
       "hasSections": true,
@@ -7385,7 +7385,7 @@
       "images": []
     },
     "local-ai-image-generation-vs-cloud": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-08-21",
       "hasSections": true,
@@ -9298,7 +9298,7 @@
       "images": []
     },
     "local-llm-images-video-compared": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-20",
       "hasSections": true,
@@ -9370,7 +9370,7 @@
       "images": []
     },
     "local-llm-chat-assistants-compared": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-20",
       "hasSections": true,
@@ -9532,7 +9532,7 @@
       "images": []
     },
     "kokoro-vs-elevenlabs": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -12556,7 +12556,7 @@
       "images": []
     },
     "stirling-pdf-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-16",
       "hasSections": true,
@@ -13870,7 +13870,7 @@
       "images": []
     },
     "openwork-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -14014,7 +14014,7 @@
       "images": []
     },
     "ultimate-vocal-remover-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -14086,7 +14086,7 @@
       "images": []
     },
     "voicestudio-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -14122,7 +14122,7 @@
       "images": []
     },
     "cozyclay-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -14194,7 +14194,7 @@
       "images": []
     },
     "newelle-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16876,7 +16876,7 @@
       "images": []
     },
     "alpaca-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -17146,7 +17146,7 @@
       "images": []
     },
     "t3-code-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -17164,7 +17164,7 @@
       "images": []
     },
     "paperclip-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -17290,7 +17290,7 @@
       "images": []
     },
     "pyvideotrans-review": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-20",
       "hasSections": true,
@@ -17468,6 +17468,24 @@
         "ko"
       ],
       "images": []
+    },
+    "docspell-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
     }
   },
   "prompt-bites": {
@@ -17549,7 +17567,7 @@
       "images": []
     },
     "bestOllamaModels4gbVram": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -17833,7 +17851,7 @@
       ]
     },
     "bestFrontendForOllama": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -17869,7 +17887,7 @@
       "images": []
     },
     "best14bModelsCoding": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -17887,11 +17905,11 @@
       "images": [
         {
           "url": "/images/best-14b-models-coding-humaneval-comparison-hero-en.webp",
-          "title": "Best 14B Models for Coding -- HumanEval (instruct, vendor-reported)"
+          "title": "14B Models for Coding -- HumanEval (instruct, vendor-reported)"
         },
         {
           "url": "/images/best-14b-models-coding-vram-headroom-hero-en.webp",
-          "title": "VRAM Headroom at Longer Context -- Q4_K_M usage as context grows"
+          "title": "Memory for Qwen2.5-Coder 14B -- 9.0 GB weights plus KV cache by context length"
         }
       ]
     },
@@ -19147,7 +19165,7 @@
       "images": []
     },
     "bestLocalLlmForTranslation": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -20620,8 +20638,8 @@
       ],
       "images": []
     },
-    "home-as-energy-microgrid-2027": {
-      "dateModified": "2026-10-18",
+    "home-as-energy-microgrid": {
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
