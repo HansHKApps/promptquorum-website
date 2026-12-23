@@ -9,7 +9,13 @@
 // 2026-05-14: Opened all remaining 20 articles.
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
+  'onlyoffice-docs-review',
+  'zeroclaw-review',
+  'olares-review',
   'moltis-review',
+  'agenvoy-review',
+  'laya-review',
+  'super-agent-party-review',
   'openagent-review',
   'cindy-review',
   // Cat 0 — Overview & Reference (1)
