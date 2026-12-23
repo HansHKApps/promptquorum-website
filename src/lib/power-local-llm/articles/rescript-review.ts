@@ -6,7 +6,7 @@
 // lib/models.ts, lib/languages.ts, lib/fillers.ts for the model list, transcription languages and filler-word lists).
 // The request came from the site owner, not from the maker.
 // Last upstream update 2026-12-21 (last commit on main; latest release v1.2.6 on 2026-12-15) => no stale warning.
-// Theme: 'Voice, Speech & Multimodal' (as aiko-review). HQ flag: none (the privacy page and terms name no company or location; California governing law alone is not enough under the 2026-12 batch-6 rule).
+// Theme: 'Voice, Speech & Multimodal' (as aiko-review). HQ flag: US on the tile (the terms name California law and courts as governing law and jurisdiction, which counts under the repo rule; no page names a company or operator address).
 // Licence: PolyForm Noncommercial 1.0.0 (the maker calls the project open source; commercial use needs a paid licence, no price published) => described as source-available.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Overview',
         content: [
           '**Rescript is a transcript-based editor for video and audio, released as a web app and as desktop apps for macOS, Windows and Linux under the PolyForm Noncommercial 1.0.0 licence.**',
-          'It is developed in the open at [github.com/wassgha/rescript](https://github.com/wassgha/rescript), where the licence file credits Wassim Gharbi and contributors. The repository was created in July 2026; version 1.2.6 appeared on 15 December 2026 and the last commit on the main branch was on 21 December 2026 (GitHub, read on 23 December 2026), so development is active and no stale-project warning applies. The maker calls the project open source; because the licence bars commercial use, PromptQuorum describes it as source-available. The website and the privacy page name no company, address or imprint; they refer to an independent open-source project and its operators. The terms of use are governed by California law, which alone does not show where the operators are based. Rescript the editor is a different project from ReScript, the programming language at [rescript-lang.org](https://rescript-lang.org).',
+          'It is developed in the open at [github.com/wassgha/rescript](https://github.com/wassgha/rescript), where the licence file credits Wassim Gharbi and contributors. The repository was created in July 2026; version 1.2.6 appeared on 15 December 2026 and the last commit on the main branch was on 21 December 2026 (GitHub, read on 23 December 2026), so development is active and no stale-project warning applies. The maker calls the project open source; because the licence bars commercial use, PromptQuorum describes it as source-available. The website and the privacy page name no company, address or imprint; they refer to an independent open-source project and its operators. The terms of use name California law and courts as governing law and jurisdiction, which is why the directory tile shows the United States flag; no page names an operator address. Rescript the editor is a different project from ReScript, the programming language at [rescript-lang.org](https://rescript-lang.org).',
           'According to the maker, you drop in a video or audio file, Whisper transcribes it on your device with word-level timestamps and speaker labels, and deleting words in the transcript cuts the matching footage. A timeline shows the waveform, a word bar and the cut regions, and you can import your own SRT, VTT or JSON captions instead of transcribing. The Regenerate feature rewrites a selected line and speaks it in that speaker’s voice, cloned on your machine from about ten seconds of that speaker’s audio already in the file.',
           'PromptQuorum has not run the app and has not checked transcription accuracy, cut quality, export fidelity or the quality of regenerated speech.',
         ],
@@ -201,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript is a poor fit in some situations, and several details remain unverified.**',
         ],
         items: [
-          'Not a fit: commercial work. The licence covers personal projects, study, research and evaluation; the maker says commercial use needs a separate paid licence requested by email, and PromptQuorum found no published price.',
+          'Not a fit: commercial work. The maker’s acceptable use policy says personal projects, study, research and evaluation are covered; the maker says commercial use needs a separate paid licence requested by email, and PromptQuorum found no published price.',
           'Not a fit: production work that needs noise removal, recording, multitrack editing, effects, team collaboration or styled burned-in captions. The maker’s own [comparison with Descript](https://www.getrescript.com/vs/descript) says Rescript has none of these and exports SRT or VTT for captions.',
           'Not a fit: Japanese or Korean speech, if you need Rescript to transcribe it. Neither language is on the transcription list in the source code; importing SRT, VTT or JSON captions made elsewhere is the alternative the maker describes, and PromptQuorum did not test it.',
           'Not a fit: anyone who needs a mature product today. The repository was created in July 2026, and the maker’s own terms say transcription and synthesized speech both get things wrong.',
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Rescript free for commercial use?',
-            a: 'No. It is licensed under PolyForm Noncommercial 1.0.0, which covers personal projects, study, research and evaluation. The maker says commercial use needs a separate paid licence that you request by email, and PromptQuorum found no published price.',
+            a: 'No. It is licensed under PolyForm Noncommercial 1.0.0; the maker’s acceptable use policy says personal projects, study, research and evaluation are covered. The maker says commercial use needs a separate paid licence that you request by email, and PromptQuorum found no published price.',
           },
           {
             q: 'Does my media leave my computer?',
@@ -285,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Rescript transcribe Japanese or Korean?',
-            a: 'Not according to its source code. The transcription languages listed at v1.2.6 are English, Spanish, French, German, Portuguese, Chinese and Swedish, and the filler-word lists cover the same languages except Swedish. Japanese and Korean are interface languages only. Importing SRT, VTT or JSON captions made elsewhere is the alternative the maker describes; PromptQuorum did not test it.',
+            a: 'Not on the transcription-language list in its source code. The transcription languages listed at v1.2.6 are English, Spanish, French, German, Portuguese, Chinese and Swedish, and the filler-word lists cover the same languages except Swedish. Japanese and Korean appear only in the list of interface languages. PromptQuorum did not run the app, so whether it can still transcribe them is unknown. Importing SRT, VTT or JSON captions made elsewhere is the alternative the maker describes; PromptQuorum did not test it.',
           },
           {
             q: 'Is Rescript an alternative to Descript?',
@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Überblick',
         content: [
           '**Rescript ist ein transkriptbasierter Editor für Video und Audio, veröffentlicht als Web-App und als Desktop-App für macOS, Windows und Linux unter der Lizenz PolyForm Noncommercial 1.0.0.**',
-          'Er wird offen unter [github.com/wassgha/rescript](https://github.com/wassgha/rescript) entwickelt, wo die Lizenzdatei Wassim Gharbi und Mitwirkende nennt. Das Repository wurde im Juli 2026 angelegt; Version 1.2.6 erschien am 15. Dezember 2026, und der letzte Commit auf dem Hauptzweig stammt vom 21. Dezember 2026 (GitHub, gelesen am 23. Dezember 2026). Die Entwicklung ist also aktiv, eine Warnung vor einem veralteten Projekt entfällt. Der Hersteller nennt das Projekt Open Source; da die Lizenz kommerzielle Nutzung ausschließt, beschreibt PromptQuorum es als Projekt mit einsehbarem Quellcode (source-available). Website und Datenschutzseite nennen weder Firma noch Anschrift noch Impressum; sie sprechen von einem unabhängigen Open-Source-Projekt und seinen Betreibern. Die Nutzungsbedingungen unterliegen kalifornischem Recht, das allein nicht zeigt, wo die Betreiber sitzen. Rescript, der Editor, ist ein anderes Projekt als ReScript, die Programmiersprache unter [rescript-lang.org](https://rescript-lang.org).',
+          'Er wird offen unter [github.com/wassgha/rescript](https://github.com/wassgha/rescript) entwickelt, wo die Lizenzdatei Wassim Gharbi und Mitwirkende nennt. Das Repository wurde im Juli 2026 angelegt; Version 1.2.6 erschien am 15. Dezember 2026, und der letzte Commit auf dem Hauptzweig stammt vom 21. Dezember 2026 (GitHub, gelesen am 23. Dezember 2026). Die Entwicklung ist also aktiv, eine Warnung vor einem veralteten Projekt entfällt. Der Hersteller nennt das Projekt Open Source; da die Lizenz kommerzielle Nutzung ausschließt, beschreibt PromptQuorum es als Projekt mit einsehbarem Quellcode (source-available). Website und Datenschutzseite nennen weder Firma noch Anschrift noch Impressum; sie sprechen von einem unabhängigen Open-Source-Projekt und seinen Betreibern. Die Nutzungsbedingungen nennen kalifornisches Recht und kalifornische Gerichte als anwendbares Recht und Gerichtsstand, weshalb die Verzeichniskachel die US-Flagge zeigt; keine Seite nennt eine Betreiberanschrift. Rescript, der Editor, ist ein anderes Projekt als ReScript, die Programmiersprache unter [rescript-lang.org](https://rescript-lang.org).',
           'Laut Hersteller ziehen Sie eine Video- oder Audiodatei hinein, Whisper transkribiert sie auf Ihrem Gerät mit Zeitmarken pro Wort und Sprecherlabels, und das Löschen von Wörtern im Transkript schneidet das passende Material. Eine Zeitleiste zeigt Wellenform, Wortleiste und Schnittbereiche, und statt zu transkribieren können Sie eigene SRT-, VTT- oder JSON-Untertitel importieren. Die Funktion Regenerate schreibt eine markierte Zeile um und spricht sie mit der Stimme des Sprechers, die auf Ihrem Rechner aus etwa zehn Sekunden seines bereits in der Datei vorhandenen Tons geklont wird.',
           'PromptQuorum hat die App nicht ausgeführt und weder Transkriptionsgenauigkeit, Schnittqualität, Exporttreue noch die Qualität der neu gesprochenen Stimme geprüft.',
         ],
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript passt in manchen Situationen schlecht, und mehrere Details sind nicht überprüft.**',
         ],
         items: [
-          'Nicht geeignet: kommerzielle Arbeit. Die Lizenz deckt private Projekte, Studium, Forschung und Evaluation ab; laut Hersteller braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die per E-Mail angefragt wird, und PromptQuorum fand keinen veröffentlichten Preis.',
+          'Nicht geeignet: kommerzielle Arbeit. Laut der Richtlinie des Herstellers zur zulässigen Nutzung sind private Projekte, Studium, Forschung und Evaluation abgedeckt; laut Hersteller braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die per E-Mail angefragt wird, und PromptQuorum fand keinen veröffentlichten Preis.',
           'Nicht geeignet: Produktionsarbeit, die Rauschentfernung, Aufnahme, Mehrspurbearbeitung, Effekte, Teamzusammenarbeit oder gestaltete eingebrannte Untertitel braucht. Der [Vergleich des Herstellers mit Descript](https://www.getrescript.com/vs/descript) sagt, dass Rescript nichts davon bietet und Untertitel als SRT oder VTT exportiert.',
           'Nicht geeignet: japanische oder koreanische Sprache, wenn Rescript sie transkribieren soll. Keine der beiden steht auf der Transkriptionsliste in den Quelldateien; SRT-, VTT- oder JSON-Untertitel aus anderen Werkzeugen zu importieren ist die vom Hersteller beschriebene Alternative, und PromptQuorum hat sie nicht getestet.',
           'Nicht geeignet: wer heute ein ausgereiftes Produkt braucht. Das Repository entstand im Juli 2026, und die eigenen Bedingungen des Herstellers sagen, dass Transkription und synthetisierte Sprache Fehler machen.',
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Rescript kostenlos für kommerzielle Nutzung?',
-            a: 'Nein. Es steht unter PolyForm Noncommercial 1.0.0, das private Projekte, Studium, Forschung und Evaluation abdeckt. Laut Hersteller braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die per E-Mail angefragt wird, und PromptQuorum fand keinen veröffentlichten Preis.',
+            a: 'Nein. Es steht unter PolyForm Noncommercial 1.0.0; laut der Richtlinie des Herstellers zur zulässigen Nutzung sind private Projekte, Studium, Forschung und Evaluation abgedeckt. Laut Hersteller braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die per E-Mail angefragt wird, und PromptQuorum fand keinen veröffentlichten Preis.',
           },
           {
             q: 'Verlassen meine Medien meinen Rechner?',
@@ -602,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Transkribiert Rescript Japanisch oder Koreanisch?',
-            a: 'Laut Quellcode nicht. Die zu v1.2.6 aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch, und die Füllwort-Listen decken dieselben Sprachen außer Schwedisch ab. Japanisch und Koreanisch sind nur Oberflächensprachen. SRT-, VTT- oder JSON-Untertitel aus anderen Werkzeugen zu importieren ist die vom Hersteller beschriebene Alternative; PromptQuorum hat sie nicht getestet.',
+            a: 'Nicht in der Liste der Transkriptionssprachen im Quellcode. Die zu v1.2.6 aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch, und die Füllwort-Listen decken dieselben Sprachen außer Schwedisch ab. Japanisch und Koreanisch stehen nur in der Liste der Oberflächensprachen. PromptQuorum hat die App nicht ausgeführt; ob sie diese Sprachen trotzdem transkribieren kann, ist unbekannt. SRT-, VTT- oder JSON-Untertitel aus anderen Werkzeugen zu importieren ist die vom Hersteller beschriebene Alternative; PromptQuorum hat sie nicht getestet.',
           },
           {
             q: 'Ist Rescript eine Alternative zu Descript?',
@@ -660,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Rescript 1.2.6 est un éditeur pour navigateur et bureau qui transcrit une vidéo ou un audio avec Whisper, coupe les images quand vous supprimez des mots et peut redire une phrase avec la voix du locuteur d’origine. Selon son site et son README, la transcription, le montage et l’export s’exécutent sur votre appareil et rien n’est envoyé en ligne. La licence est PolyForm Noncommercial 1.0.0 : un usage commercial exige donc une licence payante. Cet avis s’appuie sur le site officiel, le dépôt GitHub avec ses versions, ainsi que les pages de confidentialité, de conditions d’utilisation et d’usage acceptable, lus le 23 décembre 2026. PromptQuorum n’a pas testé l’application en conditions réelles.',
     metaDescription:
-      'Rescript, éditeur à code source disponible, coupe vidéo et audio en supprimant des mots d’une transcription Whisper. Gratuit hors usage commercial.',
+      'Rescript, éditeur à code source disponible, coupe vidéo et son en effaçant des mots de la transcription. Gratuit hors usage commercial. Selon le fabricant.',
     twitterDescription:
       'Rescript : éditeur vidéo et audio à code source disponible qui coupe les images quand vous supprimez des mots d’une transcription Whisper. Déclarations du fabricant, non testées.',
     audience:
@@ -744,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Présentation',
         content: [
           '**Rescript est un éditeur basé sur la transcription pour la vidéo et l’audio, publié comme application web et comme application de bureau pour macOS, Windows et Linux sous la licence PolyForm Noncommercial 1.0.0.**',
-          'Il est développé en ouvert sur [github.com/wassgha/rescript](https://github.com/wassgha/rescript), où le fichier de licence cite Wassim Gharbi et les contributeurs. Le dépôt a été créé en juillet 2026 ; la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale date du 21 décembre 2026 (GitHub, lu le 23 décembre 2026) : le développement est actif et aucun avertissement de projet délaissé ne s’applique. Le fabricant qualifie le projet d’open source ; comme la licence interdit l’usage commercial, PromptQuorum le décrit comme à code source disponible. Le site et la page de confidentialité ne nomment ni société, ni adresse, ni mentions légales ; ils parlent d’un projet open source indépendant et de ses exploitants. Les conditions d’utilisation relèvent du droit californien, ce qui ne suffit pas à lui seul pour savoir où se trouvent les exploitants. Rescript, l’éditeur, est un projet distinct de ReScript, le langage de programmation, sur [rescript-lang.org](https://rescript-lang.org).',
+          'Il est développé en ouvert sur [github.com/wassgha/rescript](https://github.com/wassgha/rescript), où le fichier de licence cite Wassim Gharbi et les contributeurs. Le dépôt a été créé en juillet 2026 ; la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale date du 21 décembre 2026 (GitHub, lu le 23 décembre 2026) : le développement est actif et aucun avertissement de projet délaissé ne s’applique. Le fabricant qualifie le projet d’open source ; comme la licence interdit l’usage commercial, PromptQuorum le décrit comme à code source disponible. Le site et la page de confidentialité ne nomment ni société, ni adresse, ni mentions légales ; ils parlent d’un projet open source indépendant et de ses exploitants. Les conditions d’utilisation désignent le droit et les tribunaux californiens comme droit applicable et juridiction compétente, ce qui explique le drapeau des États-Unis sur la fiche de l’annuaire ; aucune page ne donne d’adresse d’exploitant. Rescript, l’éditeur, est un projet distinct de ReScript, le langage de programmation, sur [rescript-lang.org](https://rescript-lang.org).',
           'Selon le fabricant, vous déposez un fichier vidéo ou audio, Whisper le transcrit sur votre appareil avec un horodatage par mot et des étiquettes de locuteurs, et la suppression de mots dans la transcription coupe les images correspondantes. Une timeline affiche la forme d’onde, une barre de mots et les zones coupées, et vous pouvez importer vos propres sous-titres SRT, VTT ou JSON au lieu de transcrire. La fonction Regenerate réécrit une phrase sélectionnée et la prononce avec la voix du locuteur, clonée sur votre machine à partir d’environ dix secondes de son audio déjà présent dans le fichier.',
           'PromptQuorum n’a pas exécuté l’application et n’a vérifié ni la précision de la transcription, ni la qualité des coupes, ni la fidélité de l’export, ni la qualité de la voix régénérée.',
         ],
@@ -835,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript convient mal dans certaines situations, et plusieurs points restent non vérifiés.**',
         ],
         items: [
-          'Ne convient pas : le travail commercial. La licence couvre les projets personnels, l’étude, la recherche et l’évaluation ; selon le fabricant, un usage commercial exige une licence payante distincte, demandée par e-mail, et PromptQuorum n’a trouvé aucun prix publié.',
+          'Ne convient pas : le travail commercial. Selon la politique d’usage acceptable du fabricant, les projets personnels, l’étude, la recherche et l’évaluation sont couverts ; selon le fabricant, un usage commercial exige une licence payante distincte, demandée par e-mail, et PromptQuorum n’a trouvé aucun prix publié.',
           'Ne convient pas : un travail de production qui exige réduction de bruit, enregistrement, montage multipiste, effets, collaboration d’équipe ou sous-titres incrustés stylisés. La [comparaison du fabricant avec Descript](https://www.getrescript.com/vs/descript) indique que Rescript n’offre rien de cela et exporte les sous-titres en SRT ou VTT.',
           'Ne convient pas : la parole en japonais ou en coréen, si vous voulez que Rescript la transcrive. Aucune de ces langues ne figure dans la liste de transcription des fichiers sources ; importer des sous-titres SRT, VTT ou JSON produits ailleurs est l’alternative décrite par le fabricant, et PromptQuorum ne l’a pas testée.',
           'Ne convient pas : qui a besoin d’un produit mature dès aujourd’hui. Le dépôt a été créé en juillet 2026, et les conditions du fabricant précisent que la transcription et la parole synthétisée font des erreurs.',
@@ -871,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescript est-il gratuit pour un usage commercial ?',
-            a: 'Non. Il est sous licence PolyForm Noncommercial 1.0.0, qui couvre les projets personnels, l’étude, la recherche et l’évaluation. Selon le fabricant, un usage commercial exige une licence payante distincte, demandée par e-mail, et PromptQuorum n’a trouvé aucun prix publié.',
+            a: 'Non. Il est sous licence PolyForm Noncommercial 1.0.0 ; selon la politique d’usage acceptable du fabricant, les projets personnels, l’étude, la recherche et l’évaluation sont couverts. Selon le fabricant, un usage commercial exige une licence payante distincte, demandée par e-mail, et PromptQuorum n’a trouvé aucun prix publié.',
           },
           {
             q: 'Mes médias quittent-ils mon ordinateur ?',
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescript transcrit-il le japonais ou le coréen ?',
-            a: 'Pas selon son code source. Les langues de transcription listées pour la v1.2.6 sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et le suédois, et les listes de mots parasites couvrent les mêmes langues, sauf le suédois. Le japonais et le coréen ne sont que des langues d’interface. Importer des sous-titres SRT, VTT ou JSON produits ailleurs est l’alternative décrite par le fabricant ; PromptQuorum ne l’a pas testée.',
+            a: 'Pas dans la liste des langues de transcription de son code source. Les langues de transcription listées pour la v1.2.6 sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et le suédois, et les listes de mots parasites couvrent les mêmes langues, sauf le suédois. Le japonais et le coréen ne figurent que dans la liste des langues d’interface. PromptQuorum n’a pas exécuté l’application ; savoir si elle peut tout de même les transcrire reste inconnu. Importer des sous-titres SRT, VTT ou JSON produits ailleurs est l’alternative décrite par le fabricant ; PromptQuorum ne l’a pas testée.',
           },
           {
             q: 'Rescript est-il une alternative à Descript ?',
@@ -977,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Rescript 1.2.6 es un editor para navegador y escritorio que transcribe vídeo o audio con Whisper, corta el material cuando borras palabras y puede volver a decir una frase con la voz del hablante original. Según su sitio web y su README, la transcripción, la edición y la exportación se ejecutan en tu propio dispositivo y no se sube nada. La licencia es PolyForm Noncommercial 1.0.0, así que el uso comercial requiere una licencia de pago. Esta reseña se basa en el sitio oficial, el repositorio de GitHub con sus versiones y las páginas de privacidad, términos y uso aceptable, leídos el 23 de diciembre de 2026. PromptQuorum no ha probado la aplicación en la práctica.',
     metaDescription:
-      'Rescript es un editor con código fuente disponible que corta vídeo y audio borrando palabras de una transcripción de Whisper. Gratis para uso no comercial.',
+      'Rescript, editor con código fuente disponible, corta vídeo y audio borrando texto de la transcripción. Gratis para uso no comercial. Según el fabricante.',
     twitterDescription:
       'Rescript: editor de vídeo y audio con el código fuente disponible que corta el material al borrar palabras de una transcripción de Whisper. Declaraciones del fabricante, sin probar.',
     audience:
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen',
         content: [
           '**Rescript es un editor basado en la transcripción para vídeo y audio, publicado como aplicación web y como apps de escritorio para macOS, Windows y Linux con la licencia PolyForm Noncommercial 1.0.0.**',
-          'Se desarrolla en abierto en [github.com/wassgha/rescript](https://github.com/wassgha/rescript), donde el archivo de licencia cita a Wassim Gharbi y a los colaboradores. El repositorio se creó en julio de 2026; la versión 1.2.6 apareció el 15 de diciembre de 2026 y el último commit en la rama principal fue el 21 de diciembre de 2026 (GitHub, leído el 23 de diciembre de 2026), así que el desarrollo está activo y no se aplica ningún aviso de proyecto abandonado. El fabricante llama al proyecto de código abierto; como la licencia prohíbe el uso comercial, PromptQuorum lo describe como un proyecto con el código fuente disponible. El sitio web y la página de privacidad no nombran empresa, dirección ni aviso legal; hablan de un proyecto de código abierto independiente y de sus responsables. Los términos de uso se rigen por la ley de California, lo que por sí solo no indica dónde están los responsables. Rescript, el editor, es un proyecto distinto de ReScript, el lenguaje de programación de [rescript-lang.org](https://rescript-lang.org).',
+          'Se desarrolla en abierto en [github.com/wassgha/rescript](https://github.com/wassgha/rescript), donde el archivo de licencia cita a Wassim Gharbi y a los colaboradores. El repositorio se creó en julio de 2026; la versión 1.2.6 apareció el 15 de diciembre de 2026 y el último commit en la rama principal fue el 21 de diciembre de 2026 (GitHub, leído el 23 de diciembre de 2026), así que el desarrollo está activo y no se aplica ningún aviso de proyecto abandonado. El fabricante llama al proyecto de código abierto; como la licencia prohíbe el uso comercial, PromptQuorum lo describe como un proyecto con el código fuente disponible. El sitio web y la página de privacidad no nombran empresa, dirección ni aviso legal; hablan de un proyecto de código abierto independiente y de sus responsables. Los términos de uso señalan la ley y los tribunales de California como ley aplicable y jurisdicción, por lo que la ficha del directorio muestra la bandera de Estados Unidos; ninguna página indica una dirección de los responsables. Rescript, el editor, es un proyecto distinto de ReScript, el lenguaje de programación de [rescript-lang.org](https://rescript-lang.org).',
           'Según el fabricante, arrastras un archivo de vídeo o audio, Whisper lo transcribe en tu dispositivo con marcas de tiempo por palabra y etiquetas de hablantes, y al borrar palabras de la transcripción se corta el material correspondiente. Una línea de tiempo muestra la forma de onda, una barra de palabras y las zonas cortadas, y puedes importar tus propios subtítulos SRT, VTT o JSON en lugar de transcribir. La función Regenerate reescribe una frase seleccionada y la dice con la voz de ese hablante, clonada en tu equipo a partir de unos diez segundos de su audio que ya están en el archivo.',
           'PromptQuorum no ha ejecutado la aplicación y no ha comprobado la precisión de la transcripción, la calidad de los cortes, la fidelidad de la exportación ni la calidad del habla regenerada.',
         ],
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript no encaja bien en algunas situaciones, y varios detalles siguen sin verificar.**',
         ],
         items: [
-          'No encaja: el trabajo comercial. La licencia cubre proyectos personales, estudio, investigación y evaluación; según el fabricante, el uso comercial requiere una licencia de pago aparte que se solicita por correo, y PromptQuorum no encontró ningún precio publicado.',
+          'No encaja: el trabajo comercial. Según la política de uso aceptable del fabricante, quedan cubiertos los proyectos personales, el estudio, la investigación y la evaluación; según el fabricante, el uso comercial requiere una licencia de pago aparte que se solicita por correo, y PromptQuorum no encontró ningún precio publicado.',
           'No encaja: un trabajo de producción que necesite reducción de ruido, grabación, edición multipista, efectos, colaboración en equipo o subtítulos incrustados con estilo. La [comparación del fabricante con Descript](https://www.getrescript.com/vs/descript) dice que Rescript no ofrece nada de eso y exporta los subtítulos como SRT o VTT.',
           'No encaja: voz en japonés o coreano, si quieres que Rescript la transcriba. Ninguno de los dos idiomas figura en la lista de transcripción de los archivos fuente; importar subtítulos SRT, VTT o JSON hechos con otras herramientas es la alternativa que describe el fabricante, y PromptQuorum no la probó.',
           'No encaja: quien necesite hoy un producto maduro. El repositorio se creó en julio de 2026, y los propios términos del fabricante dicen que la transcripción y el habla sintetizada cometen errores.',
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es Rescript gratis para uso comercial?',
-            a: 'No. Tiene licencia PolyForm Noncommercial 1.0.0, que cubre proyectos personales, estudio, investigación y evaluación. Según el fabricante, el uso comercial requiere una licencia de pago aparte que se solicita por correo, y PromptQuorum no encontró ningún precio publicado.',
+            a: 'No. Tiene licencia PolyForm Noncommercial 1.0.0; según la política de uso aceptable del fabricante, quedan cubiertos los proyectos personales, el estudio, la investigación y la evaluación. Según el fabricante, el uso comercial requiere una licencia de pago aparte que se solicita por correo, y PromptQuorum no encontró ningún precio publicado.',
           },
           {
             q: '¿Salen mis archivos multimedia de mi equipo?',
@@ -1236,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Transcribe Rescript japonés o coreano?',
-            a: 'No, según su código fuente. Los idiomas de transcripción listados en la v1.2.6 son inglés, español, francés, alemán, portugués, chino y sueco, y las listas de muletillas cubren los mismos idiomas salvo el sueco. El japonés y el coreano son solo idiomas de la interfaz. Importar subtítulos SRT, VTT o JSON hechos con otras herramientas es la alternativa que describe el fabricante; PromptQuorum no la probó.',
+            a: 'No figuran en la lista de idiomas de transcripción de su código fuente. Los idiomas de transcripción listados en la v1.2.6 son inglés, español, francés, alemán, portugués, chino y sueco, y las listas de muletillas cubren los mismos idiomas salvo el sueco. El japonés y el coreano solo figuran en la lista de idiomas de la interfaz. PromptQuorum no ejecutó la aplicación, así que se desconoce si aun así puede transcribirlos. Importar subtítulos SRT, VTT o JSON hechos con otras herramientas es la alternativa que describe el fabricante; PromptQuorum no la probó.',
           },
           {
             q: '¿Es Rescript una alternativa a Descript?',
@@ -1294,7 +1294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O Rescript 1.2.6 é um editor para navegador e desktop que transcreve vídeo ou áudio com o Whisper, corta o material quando você apaga palavras e pode refazer uma fala com a voz do falante original. Segundo o site e o README, a transcrição, a edição e a exportação rodam no seu próprio dispositivo e nada é enviado. A licença é a PolyForm Noncommercial 1.0.0, então o uso comercial exige uma licença paga. Esta análise se baseia no site oficial, no repositório do GitHub com suas versões e nas páginas de privacidade, termos e uso aceitável, lidos em 23 de dezembro de 2026. A PromptQuorum não testou o app na prática.',
     metaDescription:
-      'O Rescript é um editor com código-fonte disponível que corta vídeo e áudio ao apagar palavras de uma transcrição do Whisper. Grátis para uso não comercial.',
+      'O Rescript, editor com código-fonte disponível, corta vídeo e áudio ao apagar palavras da transcrição. Grátis para uso não comercial. Segundo o fabricante.',
     twitterDescription:
       'Rescript: editor de vídeo e áudio com código-fonte disponível que corta o material ao apagar palavras de uma transcrição do Whisper. Declarações do fabricante, sem teste.',
     audience:
@@ -1378,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Visão geral',
         content: [
           '**O Rescript é um editor baseado em transcrição para vídeo e áudio, lançado como app web e como apps desktop para macOS, Windows e Linux sob a licença PolyForm Noncommercial 1.0.0.**',
-          'Ele é desenvolvido abertamente em [github.com/wassgha/rescript](https://github.com/wassgha/rescript), onde o arquivo de licença cita Wassim Gharbi e colaboradores. O repositório foi criado em julho de 2026; a versão 1.2.6 apareceu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 21 de dezembro de 2026 (GitHub, lido em 23 de dezembro de 2026), então o desenvolvimento está ativo e nenhum aviso de projeto abandonado se aplica. O fabricante chama o projeto de código aberto; como a licença proíbe o uso comercial, a PromptQuorum o descreve como um projeto com código-fonte disponível. O site e a página de privacidade não nomeiam empresa, endereço nem aviso legal; falam de um projeto de código aberto independente e de seus responsáveis. Os termos de uso são regidos pela lei da Califórnia, o que por si só não mostra onde os responsáveis estão. O Rescript, o editor, é um projeto diferente do ReScript, a linguagem de programação em [rescript-lang.org](https://rescript-lang.org).',
+          'Ele é desenvolvido abertamente em [github.com/wassgha/rescript](https://github.com/wassgha/rescript), onde o arquivo de licença cita Wassim Gharbi e colaboradores. O repositório foi criado em julho de 2026; a versão 1.2.6 apareceu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 21 de dezembro de 2026 (GitHub, lido em 23 de dezembro de 2026), então o desenvolvimento está ativo e nenhum aviso de projeto abandonado se aplica. O fabricante chama o projeto de código aberto; como a licença proíbe o uso comercial, a PromptQuorum o descreve como um projeto com código-fonte disponível. O site e a página de privacidade não nomeiam empresa, endereço nem aviso legal; falam de um projeto de código aberto independente e de seus responsáveis. Os termos de uso indicam a lei e os tribunais da Califórnia como lei aplicável e foro, por isso o cartão do diretório mostra a bandeira dos Estados Unidos; nenhuma página informa um endereço dos responsáveis. O Rescript, o editor, é um projeto diferente do ReScript, a linguagem de programação em [rescript-lang.org](https://rescript-lang.org).',
           'Segundo o fabricante, você arrasta um arquivo de vídeo ou áudio, o Whisper o transcreve no seu dispositivo com marcas de tempo por palavra e rótulos de falantes, e apagar palavras na transcrição corta o material correspondente. Uma linha do tempo mostra a forma de onda, uma barra de palavras e as áreas cortadas, e você pode importar suas próprias legendas SRT, VTT ou JSON em vez de transcrever. O recurso Regenerate reescreve uma fala selecionada e a diz com a voz desse falante, clonada no seu computador a partir de cerca de dez segundos do áudio dele que já está no arquivo.',
           'A PromptQuorum não executou o app e não verificou a precisão da transcrição, a qualidade dos cortes, a fidelidade da exportação nem a qualidade da fala regenerada.',
         ],
@@ -1469,7 +1469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Rescript não serve bem em algumas situações, e vários detalhes continuam sem verificação.**',
         ],
         items: [
-          'Não serve: trabalho comercial. A licença cobre projetos pessoais, estudo, pesquisa e avaliação; segundo o fabricante, o uso comercial exige uma licença paga separada, pedida por e-mail, e a PromptQuorum não encontrou preço publicado.',
+          'Não serve: trabalho comercial. Segundo a política de uso aceitável do fabricante, projetos pessoais, estudo, pesquisa e avaliação estão cobertos; segundo o fabricante, o uso comercial exige uma licença paga separada, pedida por e-mail, e a PromptQuorum não encontrou preço publicado.',
           'Não serve: trabalho de produção que exija remoção de ruído, gravação, edição multipista, efeitos, colaboração em equipe ou legendas embutidas estilizadas. A [comparação do fabricante com o Descript](https://www.getrescript.com/vs/descript) diz que o Rescript não oferece nada disso e exporta legendas em SRT ou VTT.',
           'Não serve: fala em japonês ou coreano, se você quiser que o Rescript a transcreva. Nenhum dos dois idiomas consta na lista de transcrição dos arquivos-fonte; importar legendas SRT, VTT ou JSON feitas em outras ferramentas é a alternativa que o fabricante descreve, e a PromptQuorum não a testou.',
           'Não serve: quem precisa hoje de um produto maduro. O repositório foi criado em julho de 2026, e os próprios termos do fabricante dizem que a transcrição e a fala sintetizada cometem erros.',
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Rescript é grátis para uso comercial?',
-            a: 'Não. Ele tem licença PolyForm Noncommercial 1.0.0, que cobre projetos pessoais, estudo, pesquisa e avaliação. Segundo o fabricante, o uso comercial exige uma licença paga separada, pedida por e-mail, e a PromptQuorum não encontrou preço publicado.',
+            a: 'Não. Ele tem licença PolyForm Noncommercial 1.0.0; segundo a política de uso aceitável do fabricante, projetos pessoais, estudo, pesquisa e avaliação estão cobertos. Segundo o fabricante, o uso comercial exige uma licença paga separada, pedida por e-mail, e a PromptQuorum não encontrou preço publicado.',
           },
           {
             q: 'Minha mídia sai do meu computador?',
@@ -1553,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Rescript transcreve japonês ou coreano?',
-            a: 'Não, segundo o código-fonte. Os idiomas de transcrição listados na v1.2.6 são inglês, espanhol, francês, alemão, português, chinês e sueco, e as listas de vícios de linguagem cobrem os mesmos idiomas, exceto o sueco. Japonês e coreano são apenas idiomas da interface. Importar legendas SRT, VTT ou JSON feitas em outras ferramentas é a alternativa que o fabricante descreve; a PromptQuorum não a testou.',
+            a: 'Não constam na lista de idiomas de transcrição do código-fonte. Os idiomas de transcrição listados na v1.2.6 são inglês, espanhol, francês, alemão, português, chinês e sueco, e as listas de vícios de linguagem cobrem os mesmos idiomas, exceto o sueco. Japonês e coreano constam apenas na lista de idiomas da interface. A PromptQuorum não executou o app, então não se sabe se ele ainda assim consegue transcrevê-los. Importar legendas SRT, VTT ou JSON feitas em outras ferramentas é a alternativa que o fabricante descreve; a PromptQuorum não a testou.',
           },
           {
             q: 'O Rescript é uma alternativa ao Descript?',
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Rescriptは、非商用は無料のソース公開型エディターで、メーカーによると（2026年12月23日に読み取った情報）、手元のデバイス上でWhisperにより動画・音声を文字起こしし、文字起こしから単語を削除すると映像をカットします。** ブラウザおよびmacOS・Windows・Linux向けデスクトップアプリで動作し、話者の声でセリフを言い直すことができ、動画・音声・字幕・他の編集ソフト向けタイムラインを書き出せます。商用利用には有償ライセンスが必要で、PromptQuorumは実機で検証していません。',
+      '**Rescriptは、非商用は無料のソース公開型エディターで、メーカーによると（2026年12月23日に読み取った情報）、手元のデバイス上でWhisperにより動画・音声を文字起こしし、文字起こしから単語を削除すると映像をカットします。** 商用利用には有償ライセンスが必要で、PromptQuorumは実機で検証していません。',
     quickAnswerTop: {
       ja: {
         question: 'Rescriptとは何で、誰に向いていますか？',
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概要',
         content: [
           '**Rescriptは、動画・音声向けの文字起こしベースのエディターで、PolyForm Noncommercial 1.0.0ライセンスのもと、Webアプリおよび macOS・Windows・Linux向けデスクトップアプリとして公開されています。**',
-          '[github.com/wassgha/rescript](https://github.com/wassgha/rescript)で公開開発されており、ライセンスファイルにはWassim Gharbi氏と貢献者の名前が記されています。リポジトリは2026年7月に作成され、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です（GitHub、2026年12月23日に読み取った情報）。開発は活発で、放置プロジェクトの警告は該当しません。メーカーはこのプロジェクトをオープンソースと呼んでいますが、ライセンスが商用利用を禁じているため、PromptQuorumはソース公開型と表記します。公式サイトとプライバシーページは会社名・住所・運営者情報を示さず、独立したオープンソースプロジェクトとその運営者について述べています。利用規約はカリフォルニア州法に準拠するとされていますが、それだけでは運営者の所在は分かりません。なお、このエディターのRescriptは、プログラミング言語の ReScript（[rescript-lang.org](https://rescript-lang.org)）とは別のプロジェクトです。',
+          '[github.com/wassgha/rescript](https://github.com/wassgha/rescript)で公開開発されており、ライセンスファイルにはWassim Gharbi氏と貢献者の名前が記されています。リポジトリは2026年7月に作成され、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です（GitHub、2026年12月23日に読み取った情報）。開発は活発で、放置プロジェクトの警告は該当しません。メーカーはこのプロジェクトをオープンソースと呼んでいますが、ライセンスが商用利用を禁じているため、PromptQuorumはソース公開型と表記します。公式サイトとプライバシーページは会社名・住所・運営者情報を示さず、独立したオープンソースプロジェクトとその運営者について述べています。利用規約はカリフォルニア州法と同州の裁判所を準拠法・管轄として挙げており、そのためディレクトリのタイルには米国の旗を表示しています。運営者の住所を示すページはありません。なお、このエディターのRescriptは、プログラミング言語の ReScript（[rescript-lang.org](https://rescript-lang.org)）とは別のプロジェクトです。',
           'メーカーによると、動画や音声ファイルを取り込むと、Whisperがデバイス上で単語単位のタイムスタンプと話者ラベル付きで文字起こしし、文字起こしの単語を削除すると対応する映像がカットされます。タイムラインには波形、単語バー、カット範囲が表示され、文字起こしの代わりに手持ちのSRT・VTT・JSON字幕を読み込むこともできます。Regenerate機能は、選択したセリフを書き直し、ファイル内にある約10秒分の話者の音声からパソコン上でクローンした声で読み上げます。',
           'PromptQuorumはアプリを実行しておらず、文字起こしの精度、カットの品質、書き出しの忠実度、再生成された音声の品質は確認していません。',
         ],
@@ -1786,7 +1786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescriptは向かない場面もあり、いくつかの点は未確認のままです。**',
         ],
         items: [
-          '向かない人：商用の仕事。ライセンスは個人プロジェクト、学習、研究、評価を対象とし、メーカーによると商用利用にはメールで依頼する別の有償ライセンスが必要です。PromptQuorumは公開価格を見つけられませんでした。',
+          '向かない人：商用の仕事。メーカーの利用ポリシーによると、個人プロジェクト、学習、研究、評価は対象に含まれます。メーカーによると商用利用にはメールで依頼する別の有償ライセンスが必要です。PromptQuorumは公開価格を見つけられませんでした。',
           '向かない人：ノイズ除去、録音、マルチトラック編集、エフェクト、チーム共同作業、装飾付きの焼き込み字幕が必要な制作現場。メーカー自身の[Descriptとの比較ページ](https://www.getrescript.com/vs/descript)は、Rescriptにこれらはなく、字幕はSRTまたはVTTで書き出すと述べています。',
           '向かない人：日本語または韓国語の音声をRescriptで文字起こししたい人。ソースファイルの文字起こし言語リストに、どちらの言語もありません。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段ですが、PromptQuorumは試していません。',
           '向かない人：今すぐ成熟した製品が必要な人。リポジトリは2026年7月の作成で、メーカー自身の利用規約も、文字起こしと合成音声は誤りを含むと述べています。',
@@ -1822,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescriptは商用利用でも無料ですか？',
-            a: 'いいえ。PolyForm Noncommercial 1.0.0のもとで提供され、個人プロジェクト、学習、研究、評価が対象です。メーカーによると商用利用にはメールで依頼する別の有償ライセンスが必要で、PromptQuorumは公開価格を見つけられませんでした。',
+            a: 'いいえ。PolyForm Noncommercial 1.0.0のもとで提供されています。メーカーの利用ポリシーによると、個人プロジェクト、学習、研究、評価は対象に含まれます。メーカーによると商用利用にはメールで依頼する別の有償ライセンスが必要で、PromptQuorumは公開価格を見つけられませんでした。',
           },
           {
             q: 'メディアファイルはパソコンの外に出ますか？',
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescriptは日本語の文字起こしに対応していますか？',
-            a: 'ソースコードによると対応していません。v1.2.6に記載された文字起こし言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、フィラー語リストもスウェーデン語を除き同じ言語が対象です。日本語と韓国語はインターフェース言語としてのみ使えます。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段で、PromptQuorumは試していません。',
+            a: 'ソースコードの文字起こし言語リストには含まれていません。v1.2.6に記載された文字起こし言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、フィラー語リストもスウェーデン語を除き同じ言語が対象です。日本語と韓国語はインターフェース言語のリストにのみあります。PromptQuorumはアプリを実行していないため、それでも文字起こしできるかどうかは不明です。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段で、PromptQuorumは試していません。',
           },
           {
             q: 'RescriptはDescriptの代わりになりますか？',
@@ -1947,7 +1947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Rescript 是一款源码可见、非商业使用免费的编辑器，据厂商称（读取于 2026 年 12 月 23 日）用 Whisper 在你自己的设备上转写视频和音频，在转写文本中删除词语即可剪掉对应画面。** 它可在浏览器中运行，也有适用于 macOS、Windows 和 Linux 的桌面应用，能用说话人的声音重说一句台词，并导出视频、音频、字幕或供其他剪辑软件使用的时间线。商业使用需要付费许可，PromptQuorum 没有测试过该应用。',
+      '**Rescript 是一款源码可见、非商业使用免费的编辑器，据厂商称（读取于 2026 年 12 月 23 日）用 Whisper 在你自己的设备上转写视频和音频，在转写文本中删除词语即可剪掉对应画面。** 商业使用需要付费许可，PromptQuorum 没有测试过该应用。',
     quickAnswerTop: {
       zh: {
         question: 'Rescript 是什么，适合谁用？',
@@ -2012,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概览',
         content: [
           '**Rescript 是面向视频和音频的、基于转写文本的编辑器，以 Web 应用以及适用于 macOS、Windows 和 Linux 的桌面应用发布，许可证为 PolyForm Noncommercial 1.0.0。**',
-          '它在 [github.com/wassgha/rescript](https://github.com/wassgha/rescript) 公开开发，许可证文件署名为 Wassim Gharbi 和贡献者。仓库创建于 2026 年 7 月；1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日（GitHub，读取于 2026 年 12 月 23 日），因此开发活跃，不适用停滞项目警告。厂商称该项目为开源；由于许可证禁止商业使用，PromptQuorum 将其描述为源码可见。官网和隐私页面没有写明公司名称、地址或运营者信息，只提到一个独立的开源项目及其运营者。条款受加利福尼亚州法律管辖，但这本身并不能说明运营者所在地。作为编辑器的 Rescript 与编程语言 ReScript（[rescript-lang.org](https://rescript-lang.org)）是不同的项目。',
+          '它在 [github.com/wassgha/rescript](https://github.com/wassgha/rescript) 公开开发，许可证文件署名为 Wassim Gharbi 和贡献者。仓库创建于 2026 年 7 月；1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日（GitHub，读取于 2026 年 12 月 23 日），因此开发活跃，不适用停滞项目警告。厂商称该项目为开源；由于许可证禁止商业使用，PromptQuorum 将其描述为源码可见。官网和隐私页面没有写明公司名称、地址或运营者信息，只提到一个独立的开源项目及其运营者。条款将加利福尼亚州法律和法院列为适用法律和管辖法院，因此目录卡片显示美国旗帜；没有任何页面写明运营者地址。作为编辑器的 Rescript 与编程语言 ReScript（[rescript-lang.org](https://rescript-lang.org)）是不同的项目。',
           '据厂商介绍，你导入视频或音频文件后，Whisper 会在你的设备上转写，带逐词时间戳和说话人标签，删除转写文本中的词语就会剪掉对应画面。时间线显示波形、词语条和被剪掉的区域，你也可以导入自己的 SRT、VTT 或 JSON 字幕来代替转写。Regenerate 功能会改写所选台词，并用该说话人的声音念出来，声音由你的电脑根据文件中已有的约十秒该说话人音频克隆而成。',
           'PromptQuorum 没有运行过该应用，也没有核实转写准确度、剪辑质量、导出保真度或重新生成语音的质量。',
         ],
@@ -2042,16 +2042,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript 需要较新的 macOS、Windows 或 Linux 电脑，或基于 Chromium 的浏览器；厂商没有公布内存或 GPU 的最低要求。**',
           '以下清单来自 README 和官网。Web 应用需要 SharedArrayBuffer，转写时在可用时使用 WebGPU，否则回退到 WASM。源文件中列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语。Regenerate 会为每种语言下载一个语音包：据厂商称，较快的模型约 140 MB，质量更高的模型约 360 MB。PromptQuorum 没有测量内存占用或速度。Parakeet v3 模型、模型大小和语言列表来自 [v1.2.6 的源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib)，而非官网或 README。',
         ],
-        columns: ['项目', '官方标注的数据'],
+        columns: ['项目', '资料中标注的数据'],
         rows: [
-          { '项目': '桌面端', '官方标注的数据': 'macOS（Apple Silicon、Intel）、Windows、Linux' },
-          { '项目': '浏览器', '官方标注的数据': '推荐基于 Chromium 的浏览器' },
-          { '项目': '转写', '官方标注的数据': 'Whisper Base 或 Small；Parakeet v3（源码）' },
-          { '项目': '模型下载', '官方标注的数据': 'Base 约 200 MB，Small 约 600 MB，Parakeet 约 1.3 GB' },
-          { '项目': '转写语言', '官方标注的数据': '列出 7 种；不含日语和韩语' },
-          { '项目': '说话人标签', '官方标注的数据': 'pyannote-segmentation-3.0' },
-          { '项目': '语音包', '官方标注的数据': '每种语言约 140 MB 或约 360 MB' },
-          { '项目': '内存和 GPU', '官方标注的数据': '未公布' },
+          { '项目': '桌面端', '资料中标注的数据': 'macOS（Apple Silicon、Intel）、Windows、Linux' },
+          { '项目': '浏览器', '资料中标注的数据': '推荐基于 Chromium 的浏览器' },
+          { '项目': '转写', '资料中标注的数据': 'Whisper Base 或 Small；Parakeet v3（源码）' },
+          { '项目': '模型下载', '资料中标注的数据': 'Base 约 200 MB，Small 约 600 MB，Parakeet 约 1.3 GB' },
+          { '项目': '转写语言', '资料中标注的数据': '列出 7 种；不含日语和韩语' },
+          { '项目': '说话人标签', '资料中标注的数据': 'pyannote-segmentation-3.0' },
+          { '项目': '语音包', '资料中标注的数据': '每种语言约 140 MB 或约 360 MB' },
+          { '项目': '内存和 GPU', '资料中标注的数据': '未公布' },
         ],
         note: 'Whisper 和说话人模型只从 Hugging Face 下载一次并缓存；据厂商称，此后编辑器无需网络连接即可工作。',
       },
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript 在某些情况下并不合适，也有若干细节无法核实。**',
         ],
         items: [
-          '不适合：商业工作。许可证涵盖个人项目、学习、研究和评估；据厂商称，商业使用需要另行通过邮件申请付费许可，PromptQuorum 没有找到公开价格。',
+          '不适合：商业工作。据厂商的可接受使用政策，个人项目、学习、研究和评估在涵盖范围内；据厂商称，商业使用需要另行通过邮件申请付费许可，PromptQuorum 没有找到公开价格。',
           '不适合：需要降噪、录制、多轨编辑、特效、团队协作或带样式的内嵌字幕的制作工作。厂商自己的[与 Descript 对比页面](https://www.getrescript.com/vs/descript)称 Rescript 没有这些功能，字幕以 SRT 或 VTT 导出。',
           '不适合：希望用 Rescript 转写日语或韩语语音的人。源文件的转写语言列表中没有这两种语言；导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法，PromptQuorum 没有测试过。',
           '不适合：现在就需要成熟产品的人。仓库创建于 2026 年 7 月，厂商自己的条款也称转写和合成语音都会出错。',
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescript 商业使用也免费吗？',
-            a: '不免费。它采用 PolyForm Noncommercial 1.0.0 许可证，涵盖个人项目、学习、研究和评估。据厂商称，商业使用需要另行通过邮件申请付费许可，PromptQuorum 没有找到公开价格。',
+            a: '不免费。它采用 PolyForm Noncommercial 1.0.0 许可证；据厂商的可接受使用政策，个人项目、学习、研究和评估在涵盖范围内。据厂商称，商业使用需要另行通过邮件申请付费许可，PromptQuorum 没有找到公开价格。',
           },
           {
             q: '我的媒体文件会离开电脑吗？',
@@ -2187,7 +2187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescript 支持哪些转写语言？',
-            a: '据源代码，v1.2.6 列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语，口头禅列表涵盖相同语言（瑞典语除外）。日语和韩语只是界面语言。导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法；PromptQuorum 没有测试过。',
+            a: '日语和韩语不在源代码的转写语言列表中。v1.2.6 列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语，口头禅列表涵盖相同语言（瑞典语除外）。日语和韩语只出现在界面语言列表中。PromptQuorum 没有运行该应用，因此无法确定它是否仍能转写这两种语言。导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法；PromptQuorum 没有测试过。',
           },
           {
             q: 'Rescript 可以替代 Descript 吗？',
@@ -2264,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Rescript는 비상업적 이용은 무료인 소스 공개형 편집기로, 제조사에 따르면(2026년 12월 23일에 읽음) 사용자의 기기에서 Whisper로 영상과 오디오를 전사하고 전사 텍스트에서 단어를 지우면 해당 장면을 자릅니다.** 브라우저와 macOS·Windows·Linux용 데스크톱 앱에서 실행되며, 화자의 목소리로 문장을 다시 말하게 할 수 있고, 영상·오디오·자막·다른 편집 소프트웨어용 타임라인을 내보냅니다. 상업적 이용에는 유료 라이선스가 필요하며 PromptQuorum은 앱을 테스트하지 않았습니다.',
+      '**Rescript는 비상업적 이용은 무료인 소스 공개형 편집기로, 제조사에 따르면(2026년 12월 23일에 읽음) 사용자의 기기에서 Whisper로 영상과 오디오를 전사하고 전사 텍스트에서 단어를 지우면 해당 장면을 자릅니다.** 상업적 이용에는 유료 라이선스가 필요하며 PromptQuorum은 앱을 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Rescript는 무엇이며 누구에게 적합합니까?',
@@ -2329,7 +2329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개요',
         content: [
           '**Rescript는 영상과 오디오를 위한 전사 기반 편집기로, PolyForm Noncommercial 1.0.0 라이선스에 따라 웹 앱과 macOS·Windows·Linux용 데스크톱 앱으로 배포됩니다.**',
-          '[github.com/wassgha/rescript](https://github.com/wassgha/rescript)에서 공개적으로 개발되며, 라이선스 파일에는 Wassim Gharbi와 기여자가 명시되어 있습니다. 저장소는 2026년 7월에 만들어졌고 버전 1.2.6은 2026년 12월 15일에 나왔으며 메인 브랜치의 마지막 커밋은 2026년 12월 21일(GitHub, 2026년 12월 23일에 읽음)이므로, 개발은 활발하고 방치된 프로젝트 경고는 적용되지 않습니다. 제조사는 이 프로젝트를 오픈 소스라고 부르지만 라이선스가 상업적 이용을 금지하므로 PromptQuorum은 소스 공개형으로 설명합니다. 웹사이트와 개인정보 페이지는 회사명, 주소, 운영자 정보를 밝히지 않고 독립적인 오픈 소스 프로젝트와 그 운영자를 언급할 뿐입니다. 이용 약관은 캘리포니아주 법을 준거법으로 하지만, 그것만으로는 운영자의 소재지를 알 수 없습니다. 편집기 Rescript는 프로그래밍 언어 ReScript([rescript-lang.org](https://rescript-lang.org))와 별개의 프로젝트입니다.',
+          '[github.com/wassgha/rescript](https://github.com/wassgha/rescript)에서 공개적으로 개발되며, 라이선스 파일에는 Wassim Gharbi와 기여자가 명시되어 있습니다. 저장소는 2026년 7월에 만들어졌고 버전 1.2.6은 2026년 12월 15일에 나왔으며 메인 브랜치의 마지막 커밋은 2026년 12월 21일(GitHub, 2026년 12월 23일에 읽음)이므로, 개발은 활발하고 방치된 프로젝트 경고는 적용되지 않습니다. 제조사는 이 프로젝트를 오픈 소스라고 부르지만 라이선스가 상업적 이용을 금지하므로 PromptQuorum은 소스 공개형으로 설명합니다. 웹사이트와 개인정보 페이지는 회사명, 주소, 운영자 정보를 밝히지 않고 독립적인 오픈 소스 프로젝트와 그 운영자를 언급할 뿐입니다. 이용 약관은 캘리포니아주 법과 법원을 준거법과 관할로 명시하며, 그래서 디렉터리 타일에는 미국 국기가 표시됩니다. 운영자 주소를 밝히는 페이지는 없습니다. 편집기 Rescript는 프로그래밍 언어 ReScript([rescript-lang.org](https://rescript-lang.org))와 별개의 프로젝트입니다.',
           '제조사에 따르면 영상이나 오디오 파일을 불러오면 Whisper가 기기에서 단어별 타임스탬프와 화자 구분을 포함해 전사하고, 전사 텍스트에서 단어를 지우면 해당 장면이 잘립니다. 타임라인에는 파형, 단어 막대, 잘린 구간이 표시되며, 전사 대신 직접 가진 SRT, VTT, JSON 자막을 불러올 수도 있습니다. Regenerate 기능은 선택한 문장을 고쳐 쓴 뒤, 파일에 이미 있는 약 10초 분량의 화자 오디오로 컴퓨터에서 복제한 목소리로 읽어 줍니다.',
           'PromptQuorum은 앱을 실행하지 않았으며 전사 정확도, 편집 품질, 내보내기 충실도, 다시 생성된 음성의 품질을 확인하지 않았습니다.',
         ],
@@ -2420,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Rescript가 맞지 않는 상황도 있으며, 확인하지 못한 세부 사항이 여러 가지 남아 있습니다.**',
         ],
         items: [
-          '적합하지 않음: 상업적 작업. 라이선스는 개인 프로젝트, 학습, 연구, 평가를 대상으로 하며, 제조사에 따르면 상업적 이용에는 이메일로 요청하는 별도의 유료 라이선스가 필요합니다. PromptQuorum은 공개된 가격을 찾지 못했습니다.',
+          '적합하지 않음: 상업적 작업. 제조사의 허용 가능한 사용 정책에 따르면 개인 프로젝트, 학습, 연구, 평가는 대상에 포함되며, 제조사에 따르면 상업적 이용에는 이메일로 요청하는 별도의 유료 라이선스가 필요합니다. PromptQuorum은 공개된 가격을 찾지 못했습니다.',
           '적합하지 않음: 노이즈 제거, 녹음, 멀티트랙 편집, 효과, 팀 협업, 스타일이 적용된 번인 자막이 필요한 제작 작업. 제조사 자체의 [Descript 비교 페이지](https://www.getrescript.com/vs/descript)는 Rescript에 이런 기능이 없고 자막은 SRT나 VTT로 내보낸다고 밝힙니다.',
           '적합하지 않음: 한국어나 일본어 음성을 Rescript로 전사하려는 경우. 소스 파일의 전사 언어 목록에 두 언어 모두 없습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이지만 PromptQuorum은 테스트하지 않았습니다.',
           '적합하지 않음: 지금 당장 성숙한 제품이 필요한 분. 저장소는 2026년 7월에 만들어졌고, 제조사의 이용 약관도 전사와 합성 음성이 틀릴 수 있다고 밝힙니다.',
@@ -2456,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescript는 상업적 이용도 무료입니까?',
-            a: '아닙니다. PolyForm Noncommercial 1.0.0 라이선스로 제공되며 개인 프로젝트, 학습, 연구, 평가를 대상으로 합니다. 제조사에 따르면 상업적 이용에는 이메일로 요청하는 별도의 유료 라이선스가 필요하며, PromptQuorum은 공개된 가격을 찾지 못했습니다.',
+            a: '아닙니다. PolyForm Noncommercial 1.0.0 라이선스로 제공됩니다. 제조사의 허용 가능한 사용 정책에 따르면 개인 프로젝트, 학습, 연구, 평가는 대상에 포함됩니다. 제조사에 따르면 상업적 이용에는 이메일로 요청하는 별도의 유료 라이선스가 필요하며, PromptQuorum은 공개된 가격을 찾지 못했습니다.',
           },
           {
             q: '내 미디어 파일이 컴퓨터 밖으로 나갑니까?',
@@ -2504,7 +2504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rescript는 한국어 전사를 지원합니까?',
-            a: '소스 코드에 따르면 지원하지 않습니다. v1.2.6에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며, 군말 목록도 스웨덴어를 제외한 같은 언어를 다룹니다. 한국어와 일본어는 인터페이스 언어로만 쓸 수 있습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이며, PromptQuorum은 테스트하지 않았습니다.',
+            a: '소스 코드의 전사 언어 목록에는 없습니다. v1.2.6에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며, 군말 목록도 스웨덴어를 제외한 같은 언어를 다룹니다. 한국어와 일본어는 인터페이스 언어 목록에만 있습니다. PromptQuorum이 앱을 실행하지 않아 실제로 전사되는지는 알 수 없습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이며, PromptQuorum은 테스트하지 않았습니다.',
           },
           {
             q: 'Rescript는 Descript의 대안입니까?',
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Rescript 1.2.6 محرر للمتصفح وسطح المكتب يفرّغ الفيديو أو الصوت بنموذج Whisper، ويقصّ المقطع عند حذف الكلمات من النص، ويمكنه إعادة نطق جملة بصوت المتحدث الأصلي. وبحسب موقعه الرسمي وملف README، تتم عمليات التفريغ والتحرير والتصدير على جهازك ولا يُرفع أي شيء. الترخيص هو PolyForm Noncommercial 1.0.0، لذا يتطلب الاستخدام التجاري ترخيصًا مدفوعًا. تستند هذه المراجعة إلى الموقع الرسمي ومستودع GitHub مع إصداراته وصفحات الخصوصية والشروط والاستخدام المقبول، وقد قُرئت في 23 ديسمبر 2026. لم تختبر PromptQuorum التطبيق عمليًا.',
     metaDescription:
-      'Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري ما تذكره الشركة المصنِّعة.',
+      'Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من النص المفرَّغ. مجاني للاستخدام غير التجاري، بحسب الشركة المصنِّعة، دون اختبار.',
     twitterDescription:
       'Rescript: محرر فيديو وصوت متاح الشيفرة المصدرية يقصّ المقطع عند حذف كلمات من نص Whisper المفرَّغ، مع تمييز المتحدثين وتصحيح الجمل بصوت مستنسَخ. ما تذكره الشركة المصنِّعة.',
     audience:
@@ -2646,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'نظرة عامة',
         content: [
           '**Rescript محرر قائم على التفريغ النصي للفيديو والصوت، يصدر كتطبيق ويب وكتطبيقات لسطح المكتب على macOS وWindows وLinux بترخيص PolyForm Noncommercial 1.0.0.**',
-          'يُطوَّر علنًا على [github.com/wassgha/rescript](https://github.com/wassgha/rescript)، حيث يذكر ملف الترخيص Wassim Gharbi والمساهمين. أُنشئ المستودع في يوليو 2026؛ وظهر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026 (GitHub، قُرئ في 23 ديسمبر 2026)، فالتطوير نشط ولا ينطبق تحذير المشروع المتوقف. تصف الشركة المصنِّعة المشروع بأنه مفتوح المصدر؛ ولأن الترخيص يمنع الاستخدام التجاري، تصفه PromptQuorum بأنه متاح الشيفرة المصدرية. لا يذكر الموقع ولا صفحة الخصوصية اسم شركة ولا عنوانًا ولا بيانات قانونية، ويتحدثان عن مشروع مستقل مفتوح المصدر والقائمين عليه. وتخضع شروط الاستخدام لقانون ولاية كاليفورنيا، وهذا وحده لا يبيّن أين يقع مقر القائمين عليه. وRescript المحرر مشروع مختلف عن ReScript لغة البرمجة على [rescript-lang.org](https://rescript-lang.org).',
+          'يُطوَّر علنًا على [github.com/wassgha/rescript](https://github.com/wassgha/rescript)، حيث يذكر ملف الترخيص Wassim Gharbi والمساهمين. أُنشئ المستودع في يوليو 2026؛ وظهر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026 (GitHub، قُرئ في 23 ديسمبر 2026)، فالتطوير نشط ولا ينطبق تحذير المشروع المتوقف. تصف الشركة المصنِّعة المشروع بأنه مفتوح المصدر؛ ولأن الترخيص يمنع الاستخدام التجاري، تصفه PromptQuorum بأنه متاح الشيفرة المصدرية. لا يذكر الموقع ولا صفحة الخصوصية اسم شركة ولا عنوانًا ولا بيانات قانونية، ويتحدثان عن مشروع مستقل مفتوح المصدر والقائمين عليه. وتذكر شروط الاستخدام قانون ولاية كاليفورنيا ومحاكمها قانونًا واجب التطبيق واختصاصًا قضائيًا، ولذلك تعرض بطاقة الدليل علم الولايات المتحدة؛ ولا تذكر أي صفحة عنوانًا للقائمين عليه. وRescript المحرر مشروع مختلف عن ReScript لغة البرمجة على [rescript-lang.org](https://rescript-lang.org).',
           'بحسب الشركة المصنِّعة، تُسقط ملف فيديو أو صوت فيفرّغه Whisper على جهازك مع طوابع زمنية لكل كلمة وتمييز للمتحدثين، ويؤدي حذف الكلمات من النص المفرَّغ إلى قص المقطع المقابل. ويعرض الخط الزمني الموجة الصوتية وشريط الكلمات والمناطق المقصوصة، ويمكنك استيراد ترجمات SRT أو VTT أو JSON الخاصة بك بدل التفريغ. وتعيد ميزة Regenerate كتابة جملة محددة وتنطقها بصوت ذلك المتحدث، المستنسَخ على حاسوبك من نحو عشر ثوانٍ من صوته الموجود أصلًا في الملف.',
           'لم تشغّل PromptQuorum التطبيق ولم تتحقق من دقة التفريغ ولا من جودة القص ولا من دقة التصدير ولا من جودة الكلام المعاد توليده.',
         ],
@@ -2737,7 +2737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**لا يناسب Rescript بعض الحالات، وتبقى عدة تفاصيل غير متحقق منها.**',
         ],
         items: [
-          'غير مناسب: العمل التجاري. يغطي الترخيص المشاريع الشخصية والدراسة والبحث والتقييم؛ وبحسب الشركة المصنِّعة يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب بالبريد الإلكتروني، ولم تجد PromptQuorum سعرًا منشورًا.',
+          'غير مناسب: العمل التجاري. وبحسب سياسة الاستخدام المقبول لدى الشركة المصنِّعة تُغطّى المشاريع الشخصية والدراسة والبحث والتقييم؛ وبحسب الشركة المصنِّعة يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب بالبريد الإلكتروني، ولم تجد PromptQuorum سعرًا منشورًا.',
           'غير مناسب: العمل الإنتاجي الذي يحتاج إلى إزالة الضوضاء أو التسجيل أو التحرير متعدد المسارات أو المؤثرات أو التعاون الجماعي أو الترجمات المدمجة بالتنسيق. وتقول [صفحة المقارنة مع Descript](https://www.getrescript.com/vs/descript) لدى الشركة المصنِّعة نفسها إن Rescript لا يوفر شيئًا من ذلك ويصدّر الترجمات بصيغة SRT أو VTT.',
           'غير مناسب: التفريغ العربي أو الياباني أو الكوري إن أردت أن يفرّغه Rescript. فهذه اللغات ليست في قائمة التفريغ بملفات المصدر؛ واستيراد ترجمات SRT أو VTT أو JSON المصنوعة في أدوات أخرى هو البديل الذي تصفه الشركة المصنِّعة، ولم تختبره PromptQuorum.',
           'غير مناسب: من يحتاج إلى منتج ناضج اليوم. أُنشئ المستودع في يوليو 2026، وتقول شروط الشركة المصنِّعة نفسها إن التفريغ والكلام المُصطنع يخطئان.',
@@ -2773,7 +2773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Rescript مجاني للاستخدام التجاري؟',
-            a: 'لا. ترخيصه PolyForm Noncommercial 1.0.0 الذي يغطي المشاريع الشخصية والدراسة والبحث والتقييم. وبحسب الشركة المصنِّعة يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب بالبريد الإلكتروني، ولم تجد PromptQuorum سعرًا منشورًا.',
+            a: 'لا. ترخيصه PolyForm Noncommercial 1.0.0؛ وبحسب سياسة الاستخدام المقبول لدى الشركة المصنِّعة تُغطّى المشاريع الشخصية والدراسة والبحث والتقييم. وبحسب الشركة المصنِّعة يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب بالبريد الإلكتروني، ولم تجد PromptQuorum سعرًا منشورًا.',
           },
           {
             q: 'هل تغادر ملفات الوسائط حاسوبي؟',
@@ -2821,7 +2821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يفرّغ Rescript اللغة العربية؟',
-            a: 'لا، بحسب شيفرته المصدرية. لغات التفريغ المدرجة في الإصدار v1.2.6 هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية، وتغطي قوائم كلمات الحشو اللغات نفسها ما عدا السويدية. والعربية واليابانية والكورية ليست من لغات التفريغ؛ واليابانية والكورية من لغات الواجهة فقط، أما العربية فليست من لغات الواجهة أيضًا. واستيراد ترجمات SRT أو VTT أو JSON المصنوعة في أدوات أخرى هو البديل الذي تصفه الشركة المصنِّعة؛ ولم تختبره PromptQuorum.',
+            a: 'ليست ضمن قائمة لغات التفريغ في شيفرته المصدرية. لغات التفريغ المدرجة في الإصدار v1.2.6 هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية، وتغطي قوائم كلمات الحشو اللغات نفسها ما عدا السويدية. والعربية واليابانية والكورية ليست من لغات التفريغ؛ واليابانية والكورية ترد في قائمة لغات الواجهة فقط، أما العربية فليست في قائمة لغات الواجهة أيضًا. لم تشغّل PromptQuorum التطبيق، لذا لا يُعرف إن كان يستطيع تفريغها رغم ذلك. واستيراد ترجمات SRT أو VTT أو JSON المصنوعة في أدوات أخرى هو البديل الذي تصفه الشركة المصنِّعة؛ ولم تختبره PromptQuorum.',
           },
           {
             q: 'هل Rescript بديل لـ Descript؟',

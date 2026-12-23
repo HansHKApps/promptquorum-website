@@ -134836,7 +134836,22 @@
       {
         "field": "ar.metaDescription",
         "old": "Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري وبترخيص PolyForm. ما تم تأكيده.",
-        "new": "Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري ما تذكره الشركة المصنِّعة."
+        "new": "Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من النص المفرَّغ. مجاني للاستخدام غير التجاري، بحسب الشركة المصنِّعة، دون اختبار."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Rescript, éditeur à code source disponible, coupe vidéo et audio en supprimant des mots d’une transcription Whisper. Gratuit hors usage commercial.",
+        "new": "Rescript, éditeur à code source disponible, coupe vidéo et son en effaçant des mots de la transcription. Gratuit hors usage commercial. Selon le fabricant."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Rescript es un editor con código fuente disponible que corta vídeo y audio borrando palabras de una transcripción de Whisper. Gratis para uso no comercial.",
+        "new": "Rescript, editor con código fuente disponible, corta vídeo y audio borrando texto de la transcripción. Gratis para uso no comercial. Según el fabricante."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Rescript é um editor com código-fonte disponível que corta vídeo e áudio ao apagar palavras de uma transcrição do Whisper. Grátis para uso não comercial.",
+        "new": "O Rescript, editor com código-fonte disponível, corta vídeo e áudio ao apagar palavras da transcrição. Grátis para uso não comercial. Segundo o fabricante."
       }
     ],
     "reason": "Batch-6 refresh: v1.2.6, read-dates, language and limits facts, new FAQs, meta wording without confirmed claims",
