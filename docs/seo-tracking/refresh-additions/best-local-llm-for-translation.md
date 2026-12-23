@@ -1,0 +1,1976 @@
+
+## 2026-12-22 (vs origin/main)
+- Which local LLM translates best? TranslateGemma, Qwen3.5, Hy-MT2 and PLaMo 3 Translate by language pair and licence, plus a test on your own text.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Where to Start by Language Pair
+- Licences and Commercial Use
+- Prompt Format, Context Limits and Placeholders
+- Newer options to test next to TranslateGemma and Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 languages including Japanese) and the general models Qwen3.5 and Gemma 4; licences differ, see the licence table
+- TranslateGemma is distributed under the Gemma Terms of Use, and its model card documents a fixed prompt format with ISO language codes that you should follow for best results. Download sizes are the Ollama figures PromptQuorum read on 23 December 2026; check the model pages for changes. Published co
+- **Hunyuan-MT-7B (Tencent)** — Hugging Face only (PromptQuorum found no Ollama library page on 23 December 2026); targets 33 languages including five ethnic minority languages; Tencent reports first place in 30 of the 31 WMT25 language categories it entered (developer-reported). Check the licence ter
+- **Hy-MT2 1.8B, 7B, 30B-A3B (Tencent)** — Hugging Face, with a GGUF repository listed on the model card for llama.cpp; PromptQuorum found no Ollama library page on 23 December 2026. The card carries an Apache 2.0 licence tag and introduces 33 languages (its table lists 38 entries, including variants 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, with GGUF (Q4_K_M) and MLX 4-bit builds; PromptQuorum found no Ollama library page on 23 December 2026. It supports 53 languages including Japanese, English, Korean, German and Chinese, and the card lists a plain or polite 
+- **Qwen3.5 0.8B to 35B** — `ollama run qwen3.5:9b` (also `qwen3.5:27b`) — Ollama lists the 9B from 6.6 GB and the 27B from 17 GB, depending on the build; Apache 2.0 licence tag; the model card claims 201 languages and dialects. The card says the model thinks by default (see the setup section).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (also `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Apache 2.0 licence tag; the model card claims out-of-the-box support for 35+ languages and pre-training on 140+ (developer-reported). TranslateGemma is still built on Gemma 3, and Promp
+- Where to Start by Language Pair
+- <strong>For a first test, pick candidates whose model card lists both languages; the table shows starting points based on language coverage, not a quality ranking.</strong> PromptQuorum read the model cards on 23 December 2026 and did not run its own translation-quality comparison for this table.
+- One third-party data point for English to German: in a single-author Ollama test published in 2025, before TranslateGemma existed, an Anthropic model rated German translations of Hugo website pages. Mistral Small 3.1 24B scored 8.5/10 and Qwen3 14B 8.0/10 on the first page, while Qwen3 30B scored 9.
+- English ↔ Spanish / French
+- TranslateGemma 12B, Qwen3.5 9B
+- Google post names both; Qwen: 201 languages
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 card lists German; one 2025 test
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinese listed on Hy-MT2 card and Google post
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- PFN and Tencent cards list Japanese
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2 and PLaMo cards list Korean; Qwen: 201 languages
+- NLLB-200 (non-commercial), MADLAD-400
+- Cards: 200 and 419 languages
+- Licences and Commercial Use
+- <strong>Licences range from Apache 2.0 to non-commercial terms across these models, so check the licence before using one at work.</strong> The table summarises what PromptQuorum read on the model cards on 23 December 2026; it is not legal advice.
+- Licence tag "gemma"; accept Google\'s terms to download
+- Commercial: register if revenue is ¥1 bn or less
+- Card: not released for production deployment
+- Card: not assessed for production use cases
+- Prompt Format, Context Limits and Placeholders
+- <strong>Three setup details can change a local translation result: the prompt format, the input length a model was built for and what happens to placeholders and tags.</strong> The points below come from the model cards and pages named in Sources, read on 23 December 2026.
+- **TranslateGemma:** the Ollama page expects one user message with the source and target language names and ISO codes, and the text after two blank lines. The Hugging Face card states a total input context of 2K tokens, while the Ollama page lists a 128K window, so split long documents and test the l
+- **NLLB-200:** the card says the model was trained with inputs of at most 512 tokens and is not designed for document-level translation, so translate sentence by sentence or paragraph by paragraph.
+- **Hy-MT2:** the card describes no default system prompt and recommends temperature 0.7, top_p 0.6, top_k 20 and repetition penalty 1.05 for the 1.8B and 7B models.
+- **Qwen3.5:** the card says the model thinks by default and describes turning thinking off with the `enable_thinking` chat-template setting; PromptQuorum did not test that setting in Ollama.
+- **Placeholders and tags:** Localize notes that LLMs are non-deterministic and can mishandle placeholders and HTML tags; after translating UI strings, check that every variable such as {username} and every tag survived.
+- Can I use local translation models commercially?
+- It depends on the model. According to their Hugging Face cards, Hy-MT2, Qwen3.5 and Gemma 4 carry an Apache 2.0 licence tag, TranslateGemma uses Google\'s Gemma terms, PLaMo 3 Translate asks for registration for commercial use at revenue of 1 billion yen or less, and NLLB-200 is CC-BY-NC 4.0. Read t
+- Which local model should I test first for Japanese or Korean?
+- For Japanese, test PLaMo 3 Translate and Hy-MT2 next to TranslateGemma; the model cards of the first two list Japanese, and PLaMo 3 Translate offers a plain or polite style. For Korean, the Hy-MT2 and PLaMo 3 Translate cards list Korean, and the Qwen3.5 card claims 201 languages. Compare 20 real sen
+- Why does a long text come out cut off or incomplete?
+- Models differ in the input length they were built for. The TranslateGemma card states a total input context of 2K tokens and the NLLB-200 card 512 tokens per input, so split long documents at paragraph or sentence boundaries and translate the parts separately.
+- [TranslateGemma announcement (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 language pairs, example languages
+- [Hy-MT2-7B model card (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — licence tag, languages, Tencent\'s claims, inference settings
+- [PLaMo 3 Translate 8B model card (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — licence terms, languages, formats
+- [PFN releases PLaMo 3 Translate (Innovatopia, Japanese)](https://innovatopia.jp/ai/ai-news/119896/) — release report and PFN\'s own comparison
+- [Qwen3.5-9B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 licence tag, 201 languages, thinking mode
+- [Qwen3.5 on Ollama](https://ollama.com/library/qwen3.5) — tags and download sizes
+- [Gemma 4 31B model card (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — licence tag and language claims
+- [Gemma 4 on Ollama](https://ollama.com/library/gemma4) — tags
+- [NLLB-200 distilled 600M model card (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, input length, limitations
+- [MADLAD-400 3B model card (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, languages, limitations
+- [Rost Glukhov: Hugo page translation quality on Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — single-author English-to-German test
+- [Localize: best LLMs for translation](https://localizejs.com/articles/the-3-best-llms-for-translation) — notes on placeholders and tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Wo Sie je Sprachpaar anfangen
+- Lizenzen und kommerzielle Nutzung
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- Neuere Optionen neben TranslateGemma und Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 Sprachen einschließlich Japanisch) sowie die allgemeinen Modelle Qwen3.5 und Gemma 4; die Lizenzen unterscheiden sich, siehe Lizenztabelle
+- TranslateGemma steht unter den Gemma-Nutzungsbedingungen; die Modellkarte beschreibt ein festes Prompt-Format mit ISO-Sprachcodes, das Sie für beste Ergebnisse befolgen sollten. Die Download-Größen sind die Ollama-Angaben, die PromptQuorum am 23. Dezember 2026 gelesen hat; prüfen Sie die Modellseite
+- **Hunyuan-MT-7B (Tencent)** — nur auf Hugging Face (PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite); zielt auf 33 Sprachen einschließlich fünf Minderheitensprachen; Tencent gibt den ersten Platz in 30 von 31 teilgenommenen WMT25-Sprachkategorien an (Herstellerangabe). Prüfen Si
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; auf der Modellkarte ist ein GGUF-Repository für llama.cpp aufgeführt. PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Die Karte trägt das Lizenz-Tag Apache 2.0 und nennt 33 Sprachen (ihre Tabelle führt 38 Einträge, darunter
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, mit GGUF- (Q4_K_M) und MLX-4-Bit-Varianten; PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Es unterstützt 53 Sprachen, darunter Japanisch, Englisch, Koreanisch, Deutsch und Chinesisch; die Karte nennt
+- **Qwen3.5 0,8B bis 35B** — `ollama run qwen3.5:9b` (auch `qwen3.5:27b`) — Ollama nennt je nach Build ab 6,6 GB für das 9B und ab 17 GB für das 27B; Lizenz-Tag Apache 2.0; die Modellkarte nennt 201 Sprachen und Dialekte. Laut Karte denkt das Modell standardmäßig (siehe Abschnitt zur Einrichtung).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (auch `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Lizenz-Tag Apache 2.0; die Modellkarte nennt Unterstützung für 35+ Sprachen ab Werk und Vortraining auf 140+ (Herstellerangabe). TranslateGemma basiert weiterhin auf Gemma 3; PromptQuor
+- Wo Sie je Sprachpaar anfangen
+- <strong>Wählen Sie für einen ersten Test Kandidaten, deren Modellkarte beide Sprachen nennt; die Tabelle zeigt Startpunkte nach Sprachabdeckung, keine Qualitätsrangfolge.</strong> PromptQuorum las die Modellkarten am 23. Dezember 2026 und führte für diese Tabelle keinen eigenen Qualitätsvergleich du
+- Ein Drittanbieter-Datenpunkt für Englisch-Deutsch: In einem Ollama-Test eines einzelnen Autors aus dem Jahr 2025, vor TranslateGemma, bewertete ein Anthropic-Modell deutsche Übersetzungen von Webseiten. Mistral Small 3.1 24B erhielt auf der ersten Seite 8,5/10 und Qwen3 14B 8,0/10, Qwen3 30B auf der
+- Englisch ↔ Spanisch / Französisch
+- TranslateGemma 12B, Qwen3.5 9B
+- Google nennt beide; Qwen: 201 Sprachen
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2-Karte nennt Deutsch; ein Test von 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinesisch auf Hy-MT2-Karte und im Google-Beitrag
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Karten von PFN und Tencent nennen Japanisch
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Karten von Hy-MT2 und PLaMo nennen Koreanisch; Qwen: 201 Sprachen
+- NLLB-200 (nicht kommerziell), MADLAD-400
+- Karten: 200 und 419 Sprachen
+- Lizenzen und kommerzielle Nutzung
+- <strong>Die Lizenzen reichen bei diesen Modellen von Apache 2.0 bis zu nicht kommerziellen Bedingungen; prüfen Sie die Lizenz, bevor Sie ein Modell beruflich einsetzen.</strong> Die Tabelle fasst zusammen, was PromptQuorum am 23. Dezember 2026 auf den Modellkarten las; sie ist keine Rechtsberatung.
+- Gemma-Nutzungsbedingungen
+- Tag „gemma“; Google-Bedingungen vor Download zustimmen
+- Kommerziell: Registrierung bei Umsatz bis 1 Mrd. ¥
+- Karte: nicht für den Produktiveinsatz freigegeben
+- Karte: nicht für Produktiveinsatz bewertet
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- <strong>Drei Einrichtungsdetails können das Ergebnis einer lokalen Übersetzung verändern: das Prompt-Format, die Eingabelänge, für die ein Modell ausgelegt ist, und der Umgang mit Platzhaltern und Tags.</strong> Die folgenden Punkte stammen von den Modellkarten und Seiten aus den Quellen, gelesen am
+- **TranslateGemma:** Die Ollama-Seite erwartet eine Nutzernachricht mit Namen und ISO-Codes von Quell- und Zielsprache und dem Text nach zwei Leerzeilen. Die Hugging-Face-Karte nennt einen gesamten Eingabekontext von 2K Token, die Ollama-Seite dagegen ein 128K-Fenster; teilen Sie lange Dokumente und 
+- **NLLB-200:** Laut Karte wurde das Modell mit Eingaben von höchstens 512 Token trainiert und ist nicht für Übersetzungen auf Dokumentebene ausgelegt; übersetzen Sie daher satz- oder absatzweise.
+- **Hy-MT2:** Die Karte beschreibt keinen Standard-System-Prompt und empfiehlt für die Modelle 1,8B und 7B Temperatur 0,7, top_p 0,6, top_k 20 und Repetition Penalty 1,05.
+- **Qwen3.5:** Laut Karte denkt das Modell standardmäßig und lässt sich über die Chat-Template-Einstellung `enable_thinking` ausschalten; PromptQuorum hat diese Einstellung in Ollama nicht getestet.
+- **Platzhalter und Tags:** Localize weist darauf hin, dass LLMs nicht deterministisch sind und Platzhalter sowie HTML-Tags fehlerhaft behandeln können; prüfen Sie nach der Übersetzung von UI-Texten, ob jede Variable wie {username} und jedes Tag erhalten blieb.
+- Darf ich lokale Übersetzungsmodelle kommerziell nutzen?
+- Das hängt vom Modell ab. Laut ihren Hugging-Face-Karten tragen Hy-MT2, Qwen3.5 und Gemma 4 das Lizenz-Tag Apache 2.0, TranslateGemma steht unter Googles Gemma-Bedingungen, PLaMo 3 Translate verlangt für kommerzielle Nutzung bei bis zu 1 Milliarde Yen Umsatz eine Registrierung, und NLLB-200 steht unt
+- Welches lokale Modell sollte ich für Japanisch oder Koreanisch zuerst testen?
+- Testen Sie für Japanisch PLaMo 3 Translate und Hy-MT2 neben TranslateGemma; die Karten der ersten beiden nennen Japanisch, und PLaMo 3 Translate bietet einen neutralen oder höflichen Stil. Für Koreanisch nennen die Karten von Hy-MT2 und PLaMo 3 Translate Koreanisch, und die Qwen3.5-Karte nennt 201 S
+- Warum wird ein langer Text abgeschnitten oder unvollständig übersetzt?
+- Modelle sind für unterschiedliche Eingabelängen ausgelegt. Die TranslateGemma-Karte nennt einen gesamten Eingabekontext von 2K Token, die NLLB-200-Karte 512 Token pro Eingabe; teilen Sie lange Dokumente an Absatz- oder Satzgrenzen und übersetzen Sie die Teile getrennt.
+- [TranslateGemma-Ankündigung (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 Sprachpaare, Beispielsprachen
+- [Hy-MT2-7B-Modellkarte (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — Lizenz-Tag, Sprachen, Angaben von Tencent, Inferenz-Einstellungen
+- [PLaMo-3-Translate-8B-Modellkarte (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — Lizenzbedingungen, Sprachen, Formate
+- [PFN veröffentlicht PLaMo 3 Translate (Innovatopia, Japanisch)](https://innovatopia.jp/ai/ai-news/119896/) — Veröffentlichungsbericht und eigener Vergleich von PFN
+- [Qwen3.5-9B-Modellkarte (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Lizenz-Tag Apache 2.0, 201 Sprachen, Denkmodus
+- [Qwen3.5 auf Ollama](https://ollama.com/library/qwen3.5) — Tags und Download-Größen
+- [Gemma-4-31B-Modellkarte (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — Lizenz-Tag und Sprachangaben
+- [Gemma 4 auf Ollama](https://ollama.com/library/gemma4) — Tags
+- [NLLB-200-distilled-600M-Modellkarte (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — Lizenz, Eingabelänge, Einschränkungen
+- [MADLAD-400-3B-Modellkarte (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — Lizenz, Sprachen, Einschränkungen
+- [Rost Glukhov: Übersetzungsqualität von Hugo-Seiten auf Ollama](https://glukhov.org/de/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — Englisch-Deutsch-Test eines einzelnen Autors
+- [Localize: beste LLMs für Übersetzung](https://localizejs.com/articles/the-3-best-llms-for-translation) — Hinweise zu Platzhaltern und Tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Par où commencer selon la paire de langues
+- Licences et usage commercial
+- Format du prompt, limites de contexte et variables
+- Options plus récentes à tester à côté de TranslateGemma et Qwen3 : Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 langues dont le japonais) et les modèles généralistes Qwen3.5 et Gemma 4 ; les licences diffèrent, voir le tableau des licences
+- TranslateGemma est distribué sous les conditions d\'utilisation de Gemma ; sa fiche décrit un format de prompt fixe avec des codes de langue ISO, à suivre pour de meilleurs résultats. Les tailles de téléchargement sont les chiffres d\'Ollama lus par PromptQuorum le 23 décembre 2026 ; consultez les p
+- **Hunyuan-MT-7B (Tencent)** — disponible sur Hugging Face uniquement (PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026) ; vise 33 langues dont cinq langues de minorités ethniques ; Tencent annonce la première place dans 30 des 31 catégories linguistiques WMT25 auxqu
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face ; la fiche du modèle liste un dépôt GGUF pour llama.cpp ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. La fiche porte l\'étiquette de licence Apache 2.0 et présente 33 langues (son tableau compte 38 entrées,
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, avec des versions GGUF (Q4_K_M) et MLX 4 bits ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. Il prend en charge 53 langues, dont le japonais, l\'anglais, le coréen, l\'allemand et le c
+- **Qwen3.5 0,8B à 35B** — `ollama run qwen3.5:9b` (aussi `qwen3.5:27b`) — Ollama indique le 9B à partir de 6,6 GB et le 27B à partir de 17 GB selon la version ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce 201 langues et dialectes. La fiche précise que le modèle réfléchit par défaut (
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (aussi `gemma4:12b`, `gemma4:26b`, `gemma4:31b`) ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce une prise en charge native de plus de 35 langues et un pré-entraînement sur plus de 140 (chiffres du développeur). Transla
+- Par où commencer selon la paire de langues
+- <strong>Pour un premier test, choisissez des candidats dont la fiche de modèle cite les deux langues ; le tableau donne des points de départ fondés sur la couverture linguistique, pas un classement de qualité.</strong> PromptQuorum a lu les fiches de modèles le 23 décembre 2026 et n\'a pas mené de c
+- Un point de données tiers pour l\'anglais vers l\'allemand : dans un test Ollama d\'un auteur unique publié en 2025, avant TranslateGemma, un modèle d\'Anthropic a noté des traductions allemandes de pages de site Hugo. Mistral Small 3.1 24B a obtenu 8,5/10 et Qwen3 14B 8,0/10 sur la première page, Q
+- Anglais ↔ espagnol / français
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cite les deux ; Qwen : 201 langues
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Fiche Hy-MT2 : allemand ; un test de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinois cité par la fiche Hy-MT2 et Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fiches PFN et Tencent : japonais
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fiches Hy-MT2 et PLaMo : coréen ; Qwen : 201 langues
+- NLLB-200 (non commercial), MADLAD-400
+- Fiches : 200 et 419 langues
+- Licences et usage commercial
+- <strong>Les licences de ces modèles vont d\'Apache 2.0 à des conditions non commerciales ; vérifiez la licence avant tout usage professionnel.</strong> Le tableau résume ce que PromptQuorum a lu sur les fiches de modèles le 23 décembre 2026 ; il ne constitue pas un conseil juridique.
+- Conditions d\'utilisation de Gemma
+- Étiquette « gemma » ; accepter les conditions de Google
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Commercial : inscription si CA jusqu\'à 1 Md ¥
+- Fiche : non destiné à la production
+- Fiche : non évalué pour la production
+- Format du prompt, limites de contexte et variables
+- <strong>Trois détails de configuration peuvent modifier le résultat d\'une traduction locale : le format du prompt, la longueur d\'entrée prévue pour le modèle et le sort des variables et des balises.</strong> Les points ci-dessous proviennent des fiches de modèles et des pages citées dans les sourc
+- **TranslateGemma :** la page Ollama attend un seul message utilisateur avec les noms et codes ISO des langues source et cible, le texte venant après deux lignes vides. La fiche Hugging Face indique un contexte d\'entrée total de 2K tokens, alors que la page Ollama affiche une fenêtre de 128K ; décou
+- **NLLB-200 :** la fiche indique que le modèle a été entraîné avec des entrées d\'au plus 512 tokens et qu\'il n\'est pas conçu pour la traduction au niveau du document ; traduisez phrase par phrase ou paragraphe par paragraphe.
+- **Hy-MT2 :** la fiche ne décrit aucun prompt système par défaut et recommande, pour les modèles 1,8B et 7B, une température de 0,7, top_p 0,6, top_k 20 et une pénalité de répétition de 1,05.
+- **Qwen3.5 :** selon la fiche, le modèle réfléchit par défaut ; elle décrit la désactivation via le paramètre de modèle de conversation `enable_thinking` ; PromptQuorum n\'a pas testé ce paramètre dans Ollama.
+- **Variables et balises :** Localize note que les LLM sont non déterministes et peuvent mal traiter les variables et les balises HTML ; après la traduction de chaînes d\'interface, vérifiez que chaque variable comme {username} et chaque balise sont restées intactes.
+- Puis-je utiliser des modèles de traduction locaux à titre commercial ?
+- Cela dépend du modèle. Selon leurs fiches Hugging Face, Hy-MT2, Qwen3.5 et Gemma 4 portent l\'étiquette de licence Apache 2.0, TranslateGemma relève des conditions Gemma de Google, PLaMo 3 Translate demande une inscription pour un usage commercial jusqu\'à 1 milliard de yens de chiffre d\'affaires, 
+- Quel modèle local tester en premier pour le japonais ou le coréen ?
+- Pour le japonais, testez PLaMo 3 Translate et Hy-MT2 à côté de TranslateGemma ; les fiches des deux premiers citent le japonais, et PLaMo 3 Translate propose un style neutre ou poli. Pour le coréen, les fiches de Hy-MT2 et de PLaMo 3 Translate citent le coréen, et celle de Qwen3.5 annonce 201 langue
+- Pourquoi un long texte est-il tronqué ou incomplet ?
+- Les modèles sont conçus pour des longueurs d\'entrée différentes. La fiche TranslateGemma indique un contexte d\'entrée total de 2K tokens, celle de NLLB-200 512 tokens par entrée ; découpez les longs documents aux limites de paragraphe ou de phrase et traduisez les parties séparément.
+- [Annonce de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 paires de langues, langues citées en exemple
+- [Fiche du modèle Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — étiquette de licence, langues, annonces de Tencent, réglages d\'inférence
+- [Fiche du modèle PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — conditions de licence, langues, formats
+- [PFN publie PLaMo 3 Translate (Innovatopia, japonais)](https://innovatopia.jp/ai/ai-news/119896/) — compte rendu de la publication et comparaison propre à PFN
+- [Fiche du modèle Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — étiquette Apache 2.0, 201 langues, mode de réflexion
+- [Qwen3.5 sur Ollama](https://ollama.com/library/qwen3.5) — tags et tailles de téléchargement
+- [Fiche du modèle Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — étiquette de licence et langues annoncées
+- [Gemma 4 sur Ollama](https://ollama.com/library/gemma4) — tags
+- [Fiche du modèle NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, longueur d\'entrée, limites
+- [Fiche du modèle MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, langues, limites
+- [Rost Glukhov : qualité de traduction de pages Hugo sur Ollama](https://glukhov.org/fr/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — test anglais-allemand d\'un auteur unique
+- [Localize : meilleurs LLM pour la traduction](https://localizejs.com/articles/the-3-best-llms-for-translation) — remarques sur les variables et les balises
+- 翻訳特化ローカルLLM 2026 | Prompt Bites
+- 翻訳に強いローカルLLMはどれか。TranslateGemma、Qwen3.5、Hy-MT2、PLaMo 3 Translateを言語ペア、Ollamaコマンド、ライセンスで比較し、自分のテキストで試す方法も解説します。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- TranslateGemmaとQwen3と並べて試す新しい選択肢として、Hy-MT2（Tencent）、PLaMo 3 Translate（Preferred Networks、日本語を含む53言語）、汎用モデルのQwen3.5とGemma 4があり、ライセンスはそれぞれ異なるためライセンス表で確認してください
+- TranslateGemmaはGemma利用規約の下で提供され、モデルカードにはISO言語コードを使う固定のプロンプト形式が記載されています。より良い結果のため、これに従ってください。ダウンロードサイズは、2026年12月23日にPromptQuorumが読み取ったOllamaの掲載値です。変更がないかモデルページで確認してください。公開されている比較はテストセットが異なるため、決める前に必ず自分のサンプルで試してください。
+- **Hunyuan-MT-7B（Tencent）** — Hugging Faceのみ（PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした）。5つの少数民族言語を含む33言語を対象とし、Tencentは参加したWMT25の31言語カテゴリのうち30で1位と報告しています（開発元の報告値）。利用前にモデルカードでライセンス条件を確認してください。
+- **Hy-MT2 1.8B、7B、30B-A3B（Tencent）** — Hugging Faceで提供され、モデルカードにはllama.cpp向けのGGUFリポジトリが載っています。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。カードのライセンスタグはApache 2.0で、33言語を紹介しています（表には広東語や繁体字中国語などの派生を含む38件が並びます）。Tencentは、7Bと30B-A3Bのモデルが高速思考モードでDeepSeek-V4-ProとKimi K2.6を上回ると報告しています（開発元の報告値）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — Hugging Faceで提供され、GGUF（Q4_K_M）とMLX 4ビット版があります。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。日本語、英語、韓国語、ドイツ語、中国語を含む53言語に対応し、カードには日本語出力の常体・敬体の選択肢が載っています。ライセンスはPLaMo Community Licenseです（ライセンス表を参照）。Innovatopiaは、Preferred Networks自身の評価で0.8
+- **Qwen3.5 0.8B〜35B** — `ollama run qwen3.5:9b`（`qwen3.5:27b`もあり）— Ollamaの表示では、9Bは6.6 GB以上、27Bは17 GB以上です（ビルドによる）。ライセンスタグはApache 2.0で、モデルカードは201の言語と方言をうたっています。カードによれば、このモデルは既定で思考を行います（設定の節を参照）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（`gemma4:12b`、`gemma4:26b`、`gemma4:31b`もあり）。ライセンスタグはApache 2.0で、モデルカードは35以上の言語を標準で扱い、140以上で事前学習したとしています（開発元の報告値）。TranslateGemmaは引き続きGemma 3をベースにしており、PromptQuorumは2026年12月23日にOllamaのページでGemma 4ベースのTranslateGemmaタグを見つけられませんでした。
+- <strong>最初のテストでは、両方の言語をモデルカードに載せている候補を選んでください。この表は言語対応に基づく出発点であり、品質の順位ではありません。</strong>PromptQuorumは2026年12月23日にモデルカードを読み取りましたが、この表のための独自の翻訳品質比較は行っていません。
+- 英語からドイツ語への第三者データとして、TranslateGemma登場前の2025年に公開された1人の著者によるOllamaのテストでは、Anthropicのモデルがホームページ用Webページのドイツ語訳を採点しました。1ページ目はMistral Small 3.1 24Bが8.5/10、Qwen3 14Bが8.0/10、2ページ目はQwen3 30Bが9.0/10で、ページによって順位が入れ替わっています。
+- 日本語側の第三者の使用例として、Gizmodo Japan（2025年10月）は前世代のplamo-2-translateについて、ChatGPTやGeminiの訳のほうが滑らかに感じられる一方、長文ではPLaMoのほうが一貫した調子を保てると述べています。これは1人の筆者の印象であり、PromptQuorumの測定ではありません。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2カードにドイツ語、2025年のテスト1件
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2とPLaMoのカードに韓国語、Qwenは201言語
+- <strong>これらのモデルのライセンスはApache 2.0から非商用条件までさまざまなので、業務で使う前にライセンスを確認してください。</strong>表はPromptQuorumが2026年12月23日にモデルカードで読み取った内容の要約で、法的助言ではありません。
+- タグは「gemma」、Googleの規約への同意が必要
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- <strong>ローカル翻訳の結果は、プロンプト形式、モデルが想定する入力の長さ、プレースホルダーとタグの扱いという3つの設定で変わることがあります。</strong>以下は、出典に挙げたモデルカードとページから2026年12月23日に読み取った内容です。
+- **TranslateGemma：** Ollamaのページは、原文と訳文の言語名とISOコードを含む1つのユーザーメッセージを想定し、本文はその後の2行の空行の下に置きます。Hugging Faceのカードは入力コンテキストの合計を2Kトークンとしていますが、Ollamaのページは128Kのウィンドウを示しているため、長い文書は分割し、必要な長さで試してください。
+- **NLLB-200：** カードによれば、このモデルは最大512トークンの入力で学習されており、文書レベルの翻訳向けには設計されていません。文単位または段落単位で訳してください。
+- **Hy-MT2：** カードには既定のシステムプロンプトの記載がなく、1.8Bと7Bのモデルには温度0.7、top_p 0.6、top_k 20、繰り返しペナルティ1.05が推奨されています。
+- **Qwen3.5：** カードによれば、このモデルは既定で思考を行い、チャットテンプレートの`enable_thinking`設定でオフにする方法が説明されています。PromptQuorumはこの設定をOllamaでは試していません。
+- **プレースホルダーとタグ：** Localizeは、LLMは非決定的で、プレースホルダーやHTMLタグを誤って扱うことがあると指摘しています。UI文字列を翻訳したら、{username}のような変数とタグがすべて残っているか確認してください。
+- モデルによります。Hugging Faceのカードによれば、Hy-MT2、Qwen3.5、Gemma 4はApache 2.0のライセンスタグを持ち、TranslateGemmaはGoogleのGemma規約、PLaMo 3 Translateは売上10億円以下の商用利用に登録を求め、NLLB-200はCC-BY-NC 4.0です。商用利用の前にライセンス本文を読んでください。
+- 日本語や韓国語では、どのローカルモデルを最初に試すべきですか？
+- 日本語では、TranslateGemmaと並べてPLaMo 3 TranslateとHy-MT2を試してください。前者2つのカードには日本語が載っており、PLaMo 3 Translateは常体と敬体を選べます。韓国語では、Hy-MT2とPLaMo 3 Translateのカードに韓国語が載っており、Qwen3.5のカードは201言語をうたっています。各社のスコアは開発元の報告値なので、実際の文20件で比べてください。
+- 長い文章の訳が途中で切れたり不完全になったりするのはなぜですか？
+- モデルごとに想定する入力の長さが違います。TranslateGemmaのカードは入力コンテキストの合計を2Kトークン、NLLB-200のカードは1入力512トークンとしているため、長い文書は段落や文の区切りで分け、部分ごとに訳してください。
+- [TranslateGemmaの発表（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55言語ペア、例示された言語
+- [Hy-MT2-7Bモデルカード（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — ライセンスタグ、対応言語、Tencentの報告、推論設定
+- [PLaMo 3 Translate 8Bモデルカード（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — ライセンス条件、対応言語、形式
+- [PFNがPLaMo 3 Translateを公開（Innovatopia）](https://innovatopia.jp/ai/ai-news/119896/) — 公開の報道とPFN自身の比較
+- [Qwen3.5-9Bモデルカード（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0タグ、201言語、思考モード
+- [OllamaのQwen3.5](https://ollama.com/library/qwen3.5) — タグとダウンロードサイズ
+- [Gemma 4 31Bモデルカード（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — ライセンスタグと対応言語の記載
+- [OllamaのGemma 4](https://ollama.com/library/gemma4) — タグ
+- [NLLB-200 distilled 600Mモデルカード（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — ライセンス、入力長、制限事項
+- [MADLAD-400 3Bモデルカード（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — ライセンス、対応言語、制限事項
+- [Rost Glukhov：OllamaでのHugoページ翻訳品質](https://glukhov.org/ja/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 1人の著者による英独のテスト
+- [Gizmodo Japan：PLaMo翻訳の使用レポート](https://gizmodo.jp/article/plamo-2-translate/) — 前世代plamo-2-translateの使用例（2025年10月）
+- [Localize：翻訳に向くLLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — プレースホルダーとタグに関する指摘
+- 哪种本地LLM翻译效果更好？按语言对、Ollama命令和许可证对比TranslateGemma、Qwen3.5、Hy-MT2与PLaMo 3 Translate，并介绍如何用自己的文本测试。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- 可与TranslateGemma和Qwen3一起测试的较新选项有Hy-MT2（腾讯）、PLaMo 3 Translate（Preferred Networks，支持包括日语在内的53种语言），以及通用模型Qwen3.5和Gemma 4；各模型许可证不同，请见许可证表
+- TranslateGemma遵循Gemma使用条款；其模型卡记录了使用ISO语言代码的固定提示词格式，建议按此使用以获得更好效果。下载大小为PromptQuorum于2026年12月23日读取的Ollama页面数据，请在模型页面确认是否有变化。已发布的对比使用的测试集各不相同，因此在决定之前务必用自己的样本测试。
+- **Hunyuan-MT-7B（腾讯）** — 仅在Hugging Face提供（PromptQuorum于2026年12月23日未找到Ollama库页面）；面向33种语言，包括5种少数民族语言；腾讯称其在参加的31个WMT25语言类别中获得30项第一（开发方报告）。使用前请在模型卡上确认许可条款。
+- **Hy-MT2 1.8B、7B、30B-A3B（腾讯）** — 在Hugging Face提供，模型卡列出了用于llama.cpp的GGUF仓库；PromptQuorum于2026年12月23日未找到Ollama库页面。模型卡的许可证标签为Apache 2.0，介绍了33种语言（其表格列出38项，包括粤语和繁体中文等变体）。腾讯称7B和30B-A3B模型在快速思考模式下优于DeepSeek-V4-Pro和Kimi K2.6（开发方报告）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — 在Hugging Face提供，有GGUF（Q4_K_M）和MLX 4位版本；PromptQuorum于2026年12月23日未找到Ollama库页面。它支持53种语言，包括日语、英语、韩语、德语和中文，模型卡列出了日语输出的常体或敬体选项。许可证：PLaMo Community License（见许可证表）。Innovatopia报道，在Preferred Networks自己的评测中，0.8B模型在日英和日语对多语言方向上优于它比较的所有翻译专用模型（开发方报告）。
+- **Qwen3.5 0.8B至35B** — `ollama run qwen3.5:9b`（另有`qwen3.5:27b`）— Ollama列出的9B从6.6 GB起，27B从17 GB起，因构建而异；许可证标签为Apache 2.0；模型卡称支持201种语言和方言。模型卡说明该模型默认开启思考（见设置一节）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（另有`gemma4:12b`、`gemma4:26b`、`gemma4:31b`）；许可证标签为Apache 2.0；模型卡称开箱支持35种以上语言，并在140种以上语言上预训练（开发方报告）。TranslateGemma仍基于Gemma 3，PromptQuorum于2026年12月23日在Ollama页面上未找到基于Gemma 4的TranslateGemma标签。
+- <strong>首次测试时，请选择模型卡同时列出两种语言的候选模型；下表按语言覆盖给出起点，不是质量排名。</strong>PromptQuorum于2026年12月23日读取了各模型卡，并未为此表进行自己的翻译质量对比。
+- 英译德的一个第三方数据点：在TranslateGemma出现之前、于2025年发布的一位作者的Ollama测试中，一个Anthropic模型对Hugo网站页面的德语译文打分。第一页上Mistral Small 3.1 24B得8.5/10，Qwen3 14B得8.0/10，第二页上Qwen3 30B得9.0/10，因此名次随页面而变。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2和PLaMo卡列出韩语；Qwen称201种语言
+- <strong>这些模型的许可证从Apache 2.0到非商用条款不等，在工作中使用前请先查看许可证。</strong>下表概括了PromptQuorum于2026年12月23日在模型卡上读取的内容，不构成法律意见。
+- <strong>三个设置细节会改变本地翻译的结果：提示格式、模型设计所针对的输入长度，以及占位符和标签的处理。</strong>以下内容来自“来源”中列出的模型卡和页面，于2026年12月23日读取。
+- **TranslateGemma：** Ollama页面要求一条用户消息，包含源语言和目标语言的名称与ISO代码，正文放在两个空行之后。Hugging Face模型卡给出的总输入上下文为2K个token，而Ollama页面列出128K窗口，因此请拆分长文档，并测试自己需要的长度。
+- **NLLB-200：** 模型卡称该模型以不超过512个token的输入训练，并非为文档级翻译设计，请逐句或逐段翻译。
+- **Hy-MT2：** 模型卡未描述默认系统提示，并为1.8B和7B模型推荐温度0.7、top_p 0.6、top_k 20和重复惩罚1.05。
+- **Qwen3.5：** 模型卡称该模型默认开启思考，并说明可通过聊天模板的`enable_thinking`设置关闭；PromptQuorum没有在Ollama中测试该设置。
+- **占位符和标签：** Localize指出LLM具有非确定性，可能错误处理占位符和HTML标签；翻译界面字符串后，请检查{username}之类的变量和每个标签是否完整保留。
+- 取决于模型。根据Hugging Face上的模型卡，Hy-MT2、Qwen3.5和Gemma 4带有Apache 2.0许可证标签，TranslateGemma使用Google的Gemma条款，PLaMo 3 Translate要求营收不超过10亿日元的商用先行注册，NLLB-200为CC-BY-NC 4.0。商用前请阅读许可证全文。
+- 日语方面，请在TranslateGemma之外测试PLaMo 3 Translate和Hy-MT2；前两者的模型卡列出日语，PLaMo 3 Translate还提供常体或敬体风格。韩语方面，Hy-MT2和PLaMo 3 Translate的模型卡列出韩语，Qwen3.5的模型卡称支持201种语言。请用20个真实句子对比，因为厂商给出的分数属于开发方报告。
+- 各模型设计所针对的输入长度不同。TranslateGemma模型卡给出的总输入上下文为2K个token，NLLB-200模型卡为每次输入512个token，因此请在段落或句子边界拆分长文档，分别翻译各部分。
+- [TranslateGemma发布说明（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55种语言对、示例语言
+- [Hy-MT2-7B模型卡（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — 许可证标签、语言、腾讯的说明、推理设置
+- [PLaMo 3 Translate 8B模型卡（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — 许可证条款、语言、格式
+- [PFN发布PLaMo 3 Translate（Innovatopia，日语）](https://innovatopia.jp/ai/ai-news/119896/) — 发布报道和PFN自己的对比
+- [Qwen3.5-9B模型卡（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0标签、201种语言、思考模式
+- [Ollama上的Qwen3.5](https://ollama.com/library/qwen3.5) — 标签和下载大小
+- [Gemma 4 31B模型卡（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — 许可证标签和语言说明
+- [Ollama上的Gemma 4](https://ollama.com/library/gemma4) — 标签
+- [NLLB-200 distilled 600M模型卡（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — 许可证、输入长度、局限
+- [MADLAD-400 3B模型卡（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — 许可证、语言、局限
+- [Rost Glukhov：Ollama上Hugo页面翻译质量](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 一位作者的英德测试
+- [Localize：适合翻译的LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 关于占位符和标签的说明
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por dónde empezar según el par de idiomas
+- Licencias y uso comercial
+- Formato del prompt, límites de contexto y marcadores
+- Opciones más recientes para probar junto a TranslateGemma y Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluido el japonés) y los modelos generalistas Qwen3.5 y Gemma 4; las licencias difieren, consulta la tabla de licencias
+- TranslateGemma se distribuye bajo los Términos de uso de Gemma; su ficha documenta un formato de prompt fijo con códigos de idioma ISO que conviene seguir. Los tamaños de descarga son las cifras de Ollama leídas por PromptQuorum el 23 de diciembre de 2026; consulta las páginas de los modelos por si 
+- **Hunyuan-MT-7B (Tencent)** — solo en Hugging Face (PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026); apunta a 33 idiomas, incluidas cinco lenguas de minorías étnicas; Tencent informa del primer puesto en 30 de las 31 categorías de idioma de WMT25 en las
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; la ficha del modelo enumera un repositorio GGUF para llama.cpp; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. La ficha lleva la etiqueta de licencia Apache 2.0 y presenta 33 idiomas (su tabla enum
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, con versiones GGUF (Q4_K_M) y MLX de 4 bits; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. Admite 53 idiomas, entre ellos japonés, inglés, coreano, alemán y chino, y la ficha
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (también `qwen3.5:27b`) — Ollama indica el 9B desde 6,6 GB y el 27B desde 17 GB según la versión; etiqueta de licencia Apache 2.0; la ficha del modelo declara 201 idiomas y dialectos. La ficha indica que el modelo razona por defecto (consulta la secci
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (también `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); etiqueta de licencia Apache 2.0; la ficha del modelo declara compatibilidad inmediata con más de 35 idiomas y preentrenamiento en más de 140 (dato del desarrollador). TranslateGemma 
+- Por dónde empezar según el par de idiomas
+- <strong>Para una primera prueba, elige candidatos cuya ficha de modelo mencione ambos idiomas; la tabla muestra puntos de partida según la cobertura de idiomas, no una clasificación de calidad.</strong> PromptQuorum leyó las fichas de los modelos el 23 de diciembre de 2026 y no realizó una comparaci
+- Un dato de terceros para inglés-alemán: en una prueba con Ollama de un único autor, publicada en 2025 antes de TranslateGemma, un modelo de Anthropic puntuó traducciones al alemán de páginas web Hugo. Mistral Small 3.1 24B obtuvo 8,5/10 y Qwen3 14B 8,0/10 en la primera página, y Qwen3 30B 9,0/10 en 
+- Inglés ↔ español / francés
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Ficha de Hy-MT2: alemán; una prueba de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chino citado en la ficha de Hy-MT2 y por Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fichas de PFN y Tencent: japonés
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fichas de Hy-MT2 y PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (no comercial), MADLAD-400
+- Fichas: 200 y 419 idiomas
+- Licencias y uso comercial
+- <strong>Las licencias de estos modelos van de Apache 2.0 a condiciones no comerciales; revisa la licencia antes de usar uno en el trabajo.</strong> La tabla resume lo que PromptQuorum leyó en las fichas de los modelos el 23 de diciembre de 2026; no es asesoramiento jurídico.
+- Etiqueta «gemma»; aceptar los términos de Google
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Comercial: registro si ingresos hasta 1000 M ¥
+- Ficha: no destinado a producción
+- Ficha: no evaluado para producción
+- Formato del prompt, límites de contexto y marcadores
+- <strong>Tres detalles de configuración pueden cambiar el resultado de una traducción local: el formato del prompt, la longitud de entrada para la que está pensado el modelo y lo que ocurre con los marcadores y las etiquetas.</strong> Los puntos siguientes proceden de las fichas de modelos y las pági
+- **TranslateGemma:** la página de Ollama espera un único mensaje de usuario con los nombres y códigos ISO de los idiomas de origen y destino, y el texto tras dos líneas en blanco. La ficha de Hugging Face indica un contexto de entrada total de 2K tokens, mientras que la página de Ollama muestra una v
+- **NLLB-200:** la ficha indica que el modelo se entrenó con entradas de como máximo 512 tokens y que no está diseñado para traducción a nivel de documento; traduce frase a frase o párrafo a párrafo.
+- **Hy-MT2:** la ficha no describe ningún prompt de sistema por defecto y recomienda, para los modelos 1,8B y 7B, temperatura 0,7, top_p 0,6, top_k 20 y penalización de repetición 1,05.
+- **Qwen3.5:** según la ficha, el modelo razona por defecto y describe cómo desactivarlo con el ajuste de plantilla de chat `enable_thinking`; PromptQuorum no probó ese ajuste en Ollama.
+- **Marcadores y etiquetas:** Localize señala que los LLM no son deterministas y pueden tratar mal los marcadores y las etiquetas HTML; tras traducir textos de interfaz, comprueba que cada variable como {username} y cada etiqueta se hayan conservado.
+- ¿Puedo usar modelos de traducción locales con fines comerciales?
+- Depende del modelo. Según sus fichas de Hugging Face, Hy-MT2, Qwen3.5 y Gemma 4 llevan la etiqueta de licencia Apache 2.0, TranslateGemma usa los términos Gemma de Google, PLaMo 3 Translate pide registro para uso comercial con ingresos de hasta 1000 millones de yenes, y NLLB-200 tiene licencia CC-BY
+- ¿Qué modelo local debería probar primero para japonés o coreano?
+- Para japonés, prueba PLaMo 3 Translate y Hy-MT2 junto a TranslateGemma; las fichas de los dos primeros mencionan el japonés, y PLaMo 3 Translate ofrece un estilo neutro o cortés. Para coreano, las fichas de Hy-MT2 y PLaMo 3 Translate mencionan el coreano, y la de Qwen3.5 declara 201 idiomas. Compara
+- ¿Por qué un texto largo sale cortado o incompleto?
+- Los modelos están pensados para longitudes de entrada distintas. La ficha de TranslateGemma indica un contexto de entrada total de 2K tokens y la de NLLB-200 512 tokens por entrada; divide los documentos largos por párrafos o frases y traduce las partes por separado.
+- [Anuncio de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de ejemplo
+- [Ficha del modelo Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — etiqueta de licencia, idiomas, afirmaciones de Tencent, ajustes de inferencia
+- [Ficha del modelo PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — condiciones de licencia, idiomas, formatos
+- [PFN publica PLaMo 3 Translate (Innovatopia, japonés)](https://innovatopia.jp/ai/ai-news/119896/) — informe del lanzamiento y comparación propia de PFN
+- [Ficha del modelo Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — etiqueta Apache 2.0, 201 idiomas, modo de razonamiento
+- [Qwen3.5 en Ollama](https://ollama.com/library/qwen3.5) — etiquetas y tamaños de descarga
+- [Ficha del modelo Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — etiqueta de licencia e idiomas declarados
+- [Gemma 4 en Ollama](https://ollama.com/library/gemma4) — etiquetas
+- [Ficha del modelo NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licencia, longitud de entrada, limitaciones
+- [Ficha del modelo MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licencia, idiomas, limitaciones
+- [Rost Glukhov: calidad de traducción de páginas Hugo en Ollama](https://glukhov.org/es/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — prueba inglés-alemán de un único autor
+- [Localize: mejores LLM para traducción](https://localizejs.com/articles/the-3-best-llms-for-translation) — notas sobre marcadores y etiquetas
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por onde começar conforme o par de idiomas
+- Formato do prompt, limites de contexto e marcadores
+- Opções mais recentes para testar ao lado de TranslateGemma e Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluindo japonês) e os modelos generalistas Qwen3.5 e Gemma 4; as licenças diferem, veja a tabela de licenças
+- O TranslateGemma é distribuído sob os Termos de Uso do Gemma; o model card documenta um formato de prompt fixo com códigos de idioma ISO, que convém seguir. Os tamanhos de download são os números do Ollama lidos pela PromptQuorum em 23 de dezembro de 2026; consulte as páginas dos modelos para ver mu
+- **Hunyuan-MT-7B (Tencent)** — apenas no Hugging Face (a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026); mira 33 idiomas, incluindo cinco línguas de minorias étnicas; a Tencent informa o primeiro lugar em 30 das 31 categorias de idioma do WMT25 em que par
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; o model card lista um repositório GGUF para llama.cpp; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. O card traz a tag de licença Apache 2.0 e apresenta 33 idiomas (sua tabela lista 38 entradas, i
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, com versões GGUF (Q4_K_M) e MLX de 4 bits; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. Aceita 53 idiomas, entre eles japonês, inglês, coreano, alemão e chinês, e o card ind
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (também `qwen3.5:27b`) — o Ollama indica o 9B a partir de 6,6 GB e o 27B a partir de 17 GB, conforme a versão; tag de licença Apache 2.0; o model card declara 201 idiomas e dialetos. O card diz que o modelo raciocina por padrão (veja a seção de config
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (também `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); tag de licença Apache 2.0; o model card declara suporte imediato a mais de 35 idiomas e pré-treinamento em mais de 140 (dado do desenvolvedor). O TranslateGemma continua baseado no Ge
+- Por onde começar conforme o par de idiomas
+- <strong>Para um primeiro teste, escolha candidatos cujo model card cite os dois idiomas; a tabela mostra pontos de partida pela cobertura de idiomas, não um ranking de qualidade.</strong> A PromptQuorum leu os model cards em 23 de dezembro de 2026 e não fez uma comparação de qualidade de tradução pr
+- Um dado de terceiros para inglês-alemão: em um teste com Ollama de um único autor, publicado em 2025 antes do TranslateGemma, um modelo da Anthropic pontuou traduções para o alemão de páginas de site Hugo. O Mistral Small 3.1 24B obteve 8,5/10 e o Qwen3 14B 8,0/10 na primeira página, e o Qwen3 30B 9
+- Inglês ↔ espanhol / francês
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Card do Hy-MT2: alemão; um teste de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinês citado no card do Hy-MT2 e pelo Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Cards da PFN e da Tencent: japonês
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Cards do Hy-MT2 e PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (não comercial), MADLAD-400
+- <strong>As licenças desses modelos vão de Apache 2.0 a termos não comerciais; confira a licença antes de usar um deles no trabalho.</strong> A tabela resume o que a PromptQuorum leu nos model cards em 23 de dezembro de 2026; não é aconselhamento jurídico.
+- Tag "gemma"; aceitar os termos do Google
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Comercial: registro se receita até ¥ 1 bi
+- Card: não liberado para produção
+- Card: não avaliado para produção
+- Formato do prompt, limites de contexto e marcadores
+- <strong>Três detalhes de configuração podem mudar o resultado de uma tradução local: o formato do prompt, o comprimento de entrada para o qual o modelo foi feito e o que acontece com marcadores e tags.</strong> Os pontos abaixo vêm dos model cards e das páginas citadas nas fontes, lidos em 23 de dez
+- **TranslateGemma:** a página do Ollama espera uma única mensagem do usuário com os nomes e códigos ISO dos idiomas de origem e destino, e o texto depois de duas linhas em branco. O card do Hugging Face indica um contexto de entrada total de 2K tokens, enquanto a página do Ollama mostra uma janela de
+- **NLLB-200:** o card diz que o modelo foi treinado com entradas de no máximo 512 tokens e que não foi projetado para tradução em nível de documento; traduza frase a frase ou parágrafo a parágrafo.
+- **Hy-MT2:** o card não descreve nenhum prompt de sistema padrão e recomenda, para os modelos 1,8B e 7B, temperatura 0,7, top_p 0,6, top_k 20 e penalidade de repetição 1,05.
+- **Qwen3.5:** segundo o card, o modelo raciocina por padrão e descreve como desativar isso com a configuração de template de chat `enable_thinking`; a PromptQuorum não testou essa configuração no Ollama.
+- **Marcadores e tags:** a Localize observa que LLMs não são determinísticos e podem tratar mal marcadores e tags HTML; depois de traduzir textos de interface, confira se cada variável como {username} e cada tag foram preservadas.
+- Posso usar modelos de tradução locais comercialmente?
+- Depende do modelo. Segundo seus cards no Hugging Face, Hy-MT2, Qwen3.5 e Gemma 4 trazem a tag de licença Apache 2.0, o TranslateGemma usa os termos Gemma do Google, o PLaMo 3 Translate pede registro para uso comercial com receita de até 1 bilhão de ienes, e o NLLB-200 é CC-BY-NC 4.0. Leia o texto da
+- Qual modelo local devo testar primeiro para japonês ou coreano?
+- Para japonês, teste o PLaMo 3 Translate e o Hy-MT2 ao lado do TranslateGemma; os cards dos dois primeiros citam o japonês, e o PLaMo 3 Translate oferece estilo neutro ou polido. Para coreano, os cards do Hy-MT2 e do PLaMo 3 Translate citam o coreano, e o do Qwen3.5 declara 201 idiomas. Compare 20 fr
+- Por que um texto longo sai cortado ou incompleto?
+- Os modelos são feitos para comprimentos de entrada diferentes. O card do TranslateGemma indica um contexto de entrada total de 2K tokens e o do NLLB-200 512 tokens por entrada; divida documentos longos em limites de parágrafo ou frase e traduza as partes separadamente.
+- [Anúncio do TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de exemplo
+- [Model card do Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — tag de licença, idiomas, alegações da Tencent, configurações de inferência
+- [Model card do PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — termos de licença, idiomas, formatos
+- [PFN lança o PLaMo 3 Translate (Innovatopia, japonês)](https://innovatopia.jp/ai/ai-news/119896/) — relato do lançamento e comparação própria da PFN
+- [Model card do Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — tag Apache 2.0, 201 idiomas, modo de raciocínio
+- [Qwen3.5 no Ollama](https://ollama.com/library/qwen3.5) — tags e tamanhos de download
+- [Model card do Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — tag de licença e idiomas declarados
+- [Gemma 4 no Ollama](https://ollama.com/library/gemma4) — tags
+- [Model card do NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licença, comprimento de entrada, limitações
+- [Model card do MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licença, idiomas, limitações
+- [Rost Glukhov: qualidade de tradução de páginas Hugo no Ollama](https://glukhov.org/pt/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — teste inglês-alemão de um único autor
+- [Localize: melhores LLMs para tradução](https://localizejs.com/articles/the-3-best-llms-for-translation) — observações sobre marcadores e tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- من أين تبدأ حسب زوج اللغات
+- التراخيص والاستخدام التجاري
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- خيارات أحدث للتجربة بجانب TranslateGemma وQwen3: Hy-MT2 (Tencent) وPLaMo 3 Translate (Preferred Networks، 53 لغة بينها اليابانية) والنموذجان العامان Qwen3.5 وGemma 4؛ والتراخيص مختلفة، راجع جدول التراخيص
+- يُوزَّع TranslateGemma بموجب شروط استخدام Gemma، وتوثّق بطاقته صيغة موجّه ثابتة تستخدم رموز اللغات ISO ويُفضَّل اتباعها. أحجام التنزيل أرقام Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026؛ راجع صفحات النماذج لمعرفة أي تغيير. تستخدم المقارنات المنشورة مجموعات اختبار مختلفة، لذا أجرِ دائمًا اختبارك
+- **Hunyuan-MT-7B (Tencent)** — على Hugging Face فقط (لم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026)؛ يستهدف 33 لغة بينها خمس لغات لأقليات عرقية؛ وتذكر Tencent أنه حلّ أولًا في 30 من 31 فئة لغوية شارك فيها في WMT25 (أرقام المطوّر). راجع شروط الترخيص في بطاقة النموذج قبل الاستخدام.
+- **Hy-MT2 1.8B وَ7B وَ30B-A3B (Tencent)** — على Hugging Face، وتذكر بطاقة النموذج مستودع GGUF لـ llama.cpp؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. تحمل البطاقة وسم الترخيص Apache 2.0 وتعرض 33 لغة (يضم جدولها 38 إدخالًا بينها متغيرات مثل الكانتونية والصينية التقليدية). وتفيد Tenc
+- **PLaMo 3 Translate 0.8B وَ2B وَ8B وَ31B (Preferred Networks)** — على Hugging Face، مع نسختي GGUF (Q4_K_M) وMLX بدقة 4 بت؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. يدعم 53 لغة بينها اليابانية والإنجليزية والكورية والألمانية والصينية، وتذكر البطاقة خيار أسلوب عادي أو مهذّب لمخرجات
+- **Qwen3.5 من 0.8B إلى 35B** — `ollama run qwen3.5:9b` (وكذلك `qwen3.5:27b`) — تذكر Ollama أن النموذج 9B يبدأ من 6.6 GB وأن 27B يبدأ من 17 GB بحسب الإصدار؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج 201 لغة ولهجة. وتقول البطاقة إن النموذج يفكّر افتراضيًا (راجع قسم الإعداد).
+- **Gemma 4 E2B وَE4B وَ12B وَ26B-A4B وَ31B** — `ollama run gemma4:e4b` (وكذلك `gemma4:12b` وَ`gemma4:26b` وَ`gemma4:31b`)؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج دعمًا جاهزًا لأكثر من 35 لغة وتدريبًا مسبقًا على أكثر من 140 (أرقام المطوّر). ما زال TranslateGemma مبنيًا على Gemma 3، ولم تجد Prompt
+- من أين تبدأ حسب زوج اللغات
+- <strong>في أول اختبار، اختر مرشحين تذكر بطاقة نموذج كلٍّ منهم اللغتين معًا؛ يعرض الجدول نقاط بداية بحسب التغطية اللغوية، وليس ترتيبًا للجودة.</strong> قرأت PromptQuorum بطاقات النماذج في 23 ديسمبر 2026 ولم تُجرِ مقارنة خاصة بها لجودة الترجمة لهذا الجدول.
+- نقطة بيانات من طرف ثالث للإنجليزية-الألمانية: في اختبار Ollama لمؤلف واحد نُشر في 2025، قبل ظهور TranslateGemma، قيّم نموذج من Anthropic ترجمات ألمانية لصفحات موقع Hugo. حصل Mistral Small 3.1 24B على 8.5/10 وQwen3 14B على 8.0/10 في الصفحة الأولى، وحصل Qwen3 30B على 9.0/10 في الصفحة الثانية، فتغيّر ا
+- الإنجليزية ↔ الإسبانية/الفرنسية
+- TranslateGemma 12B وQwen3.5 9B
+- منشور Google يذكر اللغتين؛ Qwen: 201 لغة
+- Hy-MT2 7B وMistral Small 3.1 24B وQwen3 14B
+- بطاقة Hy-MT2 تذكر الألمانية؛ اختبار 2025
+- Hy-MT2 7B وTranslateGemma 12B وQwen3.5 9B
+- الصينية في بطاقة Hy-MT2 ومنشور Google
+- PLaMo 3 Translate 8B وHy-MT2 7B
+- بطاقتا PFN وTencent تذكران اليابانية
+- Hy-MT2 7B وPLaMo 3 Translate 8B وQwen3.5 9B
+- بطاقتا Hy-MT2 وPLaMo تذكران الكورية
+- NLLB-200 (غير تجاري) وMADLAD-400
+- التراخيص والاستخدام التجاري
+- <strong>تتراوح تراخيص هذه النماذج بين Apache 2.0 وشروط غير تجارية، فراجع الترخيص قبل استخدام أيٍّ منها في العمل.</strong> يلخص الجدول ما قرأته PromptQuorum في بطاقات النماذج في 23 ديسمبر 2026، وهو ليس استشارة قانونية.
+- الوسم "gemma"؛ يجب قبول شروط Google
+- تجاري: تسجيل إن كانت الإيرادات حتى مليار ين
+- البطاقة: غير مُصدَر للنشر الإنتاجي
+- البطاقة: لم يُقيَّم للاستخدام الإنتاجي
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- <strong>ثلاثة تفاصيل في الإعداد قد تغيّر نتيجة الترجمة المحلية: صيغة الموجّه، وطول المدخلات الذي صُمّم له النموذج، وما يحدث للعناصر النائبة والوسوم.</strong> النقاط التالية مأخوذة من بطاقات النماذج والصفحات المذكورة في المصادر، وقد قُرئت في 23 ديسمبر 2026.
+- **TranslateGemma:** تتوقع صفحة Ollama رسالة مستخدم واحدة تتضمن اسمي لغتي المصدر والهدف ورمزيهما حسب ISO، ويأتي النص بعد سطرين فارغين. وتذكر بطاقة Hugging Face سياق إدخال إجماليًا قدره 2K رمز، بينما تعرض صفحة Ollama نافذة 128K، فقسّم المستندات الطويلة واختبر الطول الذي تحتاجه.
+- **NLLB-200:** تذكر البطاقة أن النموذج دُرّب على مدخلات لا تزيد على 512 رمزًا وأنه غير مصمم للترجمة على مستوى المستند، فترجم جملة جملة أو فقرة فقرة.
+- **Hy-MT2:** لا تصف البطاقة موجّه نظام افتراضيًا، وتوصي للنموذجين 1.8B وَ7B بدرجة حرارة 0.7 وَtop_p 0.6 وَtop_k 20 وعقوبة تكرار 1.05.
+- **Qwen3.5:** تقول البطاقة إن النموذج يفكّر افتراضيًا وتصف إيقاف التفكير عبر إعداد قالب المحادثة `enable_thinking`؛ ولم تختبر PromptQuorum هذا الإعداد في Ollama.
+- **العناصر النائبة والوسوم:** تشير Localize إلى أن نماذج LLM غير حتمية وقد تتعامل خطأً مع العناصر النائبة ووسوم HTML؛ فبعد ترجمة نصوص الواجهة تحقق من بقاء كل متغيّر مثل {username} وكل وسم.
+- هل يمكنني استخدام نماذج الترجمة المحلية تجاريًا؟
+- يعتمد ذلك على النموذج. بحسب بطاقاتها على Hugging Face، تحمل Hy-MT2 وQwen3.5 وGemma 4 وسم الترخيص Apache 2.0، ويستخدم TranslateGemma شروط Gemma من Google، ويطلب PLaMo 3 Translate التسجيل للاستخدام التجاري عند إيرادات حتى مليار ين، وترخيص NLLB-200 هو CC-BY-NC 4.0. اقرأ نص الترخيص قبل أي استخدام تجاري.
+- أي نموذج محلي أجرّبه أولًا للغة اليابانية أو الكورية؟
+- للغة اليابانية، جرّب PLaMo 3 Translate وHy-MT2 بجانب TranslateGemma؛ فبطاقتا الأولين تذكران اليابانية، ويتيح PLaMo 3 Translate أسلوبًا عاديًا أو مهذّبًا. وللغة الكورية، تذكر بطاقتا Hy-MT2 وPLaMo 3 Translate الكورية، وتذكر بطاقة Qwen3.5 أنه يدعم 201 لغة. قارن 20 جملة حقيقية، لأن درجات الشركات هي أرقا
+- لماذا يخرج النص الطويل مقطوعًا أو ناقصًا؟
+- تختلف النماذج في طول المدخلات الذي صُمّمت له. تذكر بطاقة TranslateGemma سياق إدخال إجماليًا قدره 2K رمز وتذكر بطاقة NLLB-200 512 رمزًا لكل مدخل، فقسّم المستندات الطويلة عند حدود الفقرات أو الجمل وترجم الأجزاء منفصلة.
+- [إعلان TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 زوج لغات واللغات المذكورة كأمثلة
+- [بطاقة نموذج Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — وسم الترخيص واللغات وما أعلنته Tencent وإعدادات الاستدلال
+- [بطاقة نموذج PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — شروط الترخيص واللغات والصيغ
+- [PFN تُصدر PLaMo 3 Translate (Innovatopia، باليابانية)](https://innovatopia.jp/ai/ai-news/119896/) — تقرير الإصدار ومقارنة PFN نفسها
+- [بطاقة نموذج Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — وسم Apache 2.0 و201 لغة ووضع التفكير
+- [Qwen3.5 على Ollama](https://ollama.com/library/qwen3.5) — الوسوم وأحجام التنزيل
+- [بطاقة نموذج Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — وسم الترخيص واللغات المعلنة
+- [Gemma 4 على Ollama](https://ollama.com/library/gemma4) — الوسوم
+- [بطاقة نموذج NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — الترخيص وطول المدخلات والقيود
+- [بطاقة نموذج MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — الترخيص واللغات والقيود
+- [Rost Glukhov: جودة ترجمة صفحات Hugo على Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — اختبار إنجليزي-ألماني لمؤلف واحد
+- [Localize: أفضل نماذج LLM للترجمة](https://localizejs.com/articles/the-3-best-llms-for-translation) — ملاحظات حول العناصر النائبة والوسوم
+- 로컬 번역 LLM 추천 2026 | Prompt Bites
+- 번역에 가장 좋은 로컬 LLM은? TranslateGemma, Qwen3.5, Hy-MT2, PLaMo 3를 언어 쌍과 라이선스로 비교하고 직접 테스트하는 방법을 안내합니다.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- TranslateGemma, Qwen3와 함께 시험해 볼 새 선택지로 Hy-MT2(Tencent), PLaMo 3 Translate(Preferred Networks, 일본어를 포함한 53개 언어), 범용 모델 Qwen3.5와 Gemma 4가 있으며 라이선스가 서로 다르므로 라이선스 표를 확인하십시오
+- TranslateGemma는 Gemma 이용 약관에 따라 배포되며, 모델 카드에는 ISO 언어 코드를 사용하는 고정 프롬프트 형식이 기재되어 있으므로 더 나은 결과를 위해 이를 따르십시오. 다운로드 크기는 2026년 12월 23일에 PromptQuorum이 읽은 Ollama 표기 값입니다. 변경 여부는 모델 페이지에서 확인하십시오. 공개된 비교는 테스트 세트가 서로 다르므로, 결정하기 전에 반드시 직접 가진 샘플로 테스트하십시오.
+- **Hunyuan-MT-7B(Tencent)** — Hugging Face에서만 제공(PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못함). 소수민족 언어 5개를 포함한 33개 언어를 대상으로 하며, Tencent는 참가한 WMT25 31개 언어 범주 중 30개에서 1위를 했다고 보고합니다(개발사 보고 수치). 사용 전에 모델 카드에서 라이선스 조건을 확인하십시오.
+- **Hy-MT2 1.8B, 7B, 30B-A3B(Tencent)** — Hugging Face에서 제공되며 모델 카드에 llama.cpp용 GGUF 저장소가 올라 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 카드의 라이선스 태그는 Apache 2.0이고 33개 언어를 소개합니다(표에는 광둥어, 중국어 번체 같은 변형을 포함해 38개 항목이 있습니다). Tencent는 7B와 30B-A3B 모델이 빠른 사고 모드에서 DeepSeek-V4-Pro와 Kimi K2.6을 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B(Preferred Networks)** — Hugging Face에서 제공되며 GGUF(Q4_K_M)와 MLX 4비트 빌드가 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 일본어, 영어, 한국어, 독일어, 중국어를 포함한 53개 언어를 지원하며, 카드에는 일본어 출력의 평서체 또는 존댓말 선택지가 적혀 있습니다. 라이선스는 PLaMo Community License입니다(라이선스 표 참조). Inno
+- **Qwen3.5 0.8B~35B** — `ollama run qwen3.5:9b`(`qwen3.5:27b`도 있음) — Ollama는 빌드에 따라 9B를 6.6 GB부터, 27B를 17 GB부터로 표시합니다. 라이선스 태그는 Apache 2.0이고 모델 카드는 201개 언어와 방언을 내세웁니다. 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작합니다(설정 절 참조).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b`(`gemma4:12b`, `gemma4:26b`, `gemma4:31b`도 있음). 라이선스 태그는 Apache 2.0이고, 모델 카드는 35개 이상 언어를 기본 지원하며 140개 이상으로 사전 학습했다고 합니다(개발사 보고 수치). TranslateGemma는 여전히 Gemma 3 기반이며, PromptQuorum은 2026년 12월 23일에 Ollama 페이지에서 Gemma 4 기반 TranslateGemma 태
+- <strong>첫 테스트에서는 모델 카드에 두 언어가 모두 적힌 후보를 고르십시오. 표는 언어 지원 범위에 따른 시작점이며 품질 순위가 아닙니다.</strong> PromptQuorum은 2026년 12월 23일에 모델 카드를 읽었고, 이 표를 위해 자체 번역 품질 비교는 하지 않았습니다.
+- 영어-독일어에 대한 제3자 데이터로, TranslateGemma가 나오기 전인 2025년에 공개된 한 저자의 Ollama 테스트에서 Anthropic 모델이 Hugo 웹사이트 페이지의 독일어 번역을 채점했습니다. 첫 페이지에서는 Mistral Small 3.1 24B가 8.5/10, Qwen3 14B가 8.0/10이었고 두 번째 페이지에서는 Qwen3 30B가 9.0/10이어서 페이지에 따라 순위가 바뀌었습니다.
+- 한국어 사용자의 실제 설정 사례로, 2026년 4월 28일에 게시된 한국어 가이드(Tilnote)는 Windows용 번역 앱 LocalTranslator를 LM Studio에 연결하고 google/gemma-4-e4b 모델을 쓰도록 안내하며, 이 모델의 다운로드 용량을 6.33GB로 적었습니다. 이는 설치 안내이며 번역 품질 평가가 아닙니다.
+- TranslateGemma 12B, Qwen3.5 9B
+- Google 글에 둘 다 있음, Qwen은 201개 언어
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 카드에 독일어, 2025년 테스트 1건
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2와 PLaMo 카드에 한국어, Qwen은 201개 언어
+- NLLB-200(비상업), MADLAD-400
+- <strong>이 모델들의 라이선스는 Apache 2.0부터 비상업 조건까지 다양하므로 업무에 쓰기 전에 라이선스를 확인하십시오.</strong> 표는 PromptQuorum이 2026년 12월 23일에 모델 카드에서 읽은 내용을 요약한 것이며 법률 자문이 아닙니다.
+- 태그 "gemma", Google 약관에 동의해야 다운로드
+- <strong>로컬 번역 결과는 프롬프트 형식, 모델이 예상하는 입력 길이, 자리표시자와 태그 처리라는 세 가지 설정에 따라 달라질 수 있습니다.</strong> 아래 내용은 출처에 적은 모델 카드와 페이지에서 2026년 12월 23일에 읽은 것입니다.
+- **TranslateGemma:** Ollama 페이지는 원문과 번역문 언어의 이름 및 ISO 코드가 들어간 사용자 메시지 하나를 예상하며, 본문은 빈 줄 두 개 뒤에 둡니다. Hugging Face 카드는 총 입력 컨텍스트를 2K 토큰으로 적고 Ollama 페이지는 128K 창을 표시하므로, 긴 문서는 나누고 필요한 길이로 시험하십시오.
+- **NLLB-200:** 카드에 따르면 이 모델은 최대 512토큰 입력으로 학습되었고 문서 수준 번역용으로 설계되지 않았으므로, 문장 또는 문단 단위로 번역하십시오.
+- **Hy-MT2:** 카드에는 기본 시스템 프롬프트가 설명되어 있지 않으며, 1.8B와 7B 모델에는 온도 0.7, top_p 0.6, top_k 20, 반복 페널티 1.05를 권장합니다.
+- **Qwen3.5:** 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작하며, 채팅 템플릿의 `enable_thinking` 설정으로 끄는 방법이 설명되어 있습니다. PromptQuorum은 이 설정을 Ollama에서 시험하지 않았습니다.
+- **자리표시자와 태그:** Localize는 LLM이 비결정적이어서 자리표시자와 HTML 태그를 잘못 처리할 수 있다고 지적합니다. UI 문자열을 번역한 뒤에는 {username} 같은 변수와 태그가 모두 남아 있는지 확인하십시오.
+- 로컬 번역 모델을 상업적으로 사용할 수 있습니까?
+- 모델에 따라 다릅니다. Hugging Face 카드에 따르면 Hy-MT2, Qwen3.5, Gemma 4는 Apache 2.0 라이선스 태그가 있고, TranslateGemma는 Google의 Gemma 약관을 쓰며, PLaMo 3 Translate는 매출 10억 엔 이하의 상업적 사용에 등록을 요구하고, NLLB-200은 CC-BY-NC 4.0입니다. 상업적으로 쓰기 전에 라이선스 전문을 읽으십시오.
+- 일본어나 한국어에는 어떤 로컬 모델을 먼저 시험해야 합니까?
+- 일본어는 TranslateGemma와 함께 PLaMo 3 Translate와 Hy-MT2를 시험하십시오. 앞의 두 모델 카드에는 일본어가 적혀 있고 PLaMo 3 Translate는 평서체 또는 존댓말 스타일을 제공합니다. 한국어는 Hy-MT2와 PLaMo 3 Translate 카드에 한국어가 적혀 있고 Qwen3.5 카드는 201개 언어를 내세웁니다. 각 업체의 점수는 개발사 보고 수치이므로 실제 문장 20개로 비교하십시오.
+- 긴 글의 번역이 잘리거나 불완전하게 나오는 이유는 무엇입니까?
+- 모델마다 예상하는 입력 길이가 다릅니다. TranslateGemma 카드는 총 입력 컨텍스트를 2K 토큰, NLLB-200 카드는 입력당 512토큰으로 적고 있으므로, 긴 문서는 문단이나 문장 경계에서 나누어 부분별로 번역하십시오.
+- [TranslateGemma 발표(Google 한국어)](https://blog.google/intl/ko-kr/company-news/technology/translategemma/) — 55개 언어 쌍, 예시 언어
+- [Hy-MT2-7B 모델 카드(Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — 라이선스 태그, 언어, Tencent의 보고, 추론 설정
+- [PLaMo 3 Translate 8B 모델 카드(Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — 라이선스 조건, 언어, 형식
+- [PFN, PLaMo 3 Translate 공개(Innovatopia, 일본어)](https://innovatopia.jp/ai/ai-news/119896/) — 공개 보도와 PFN의 자체 비교
+- [Qwen3.5-9B 모델 카드(Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 태그, 201개 언어, 사고 모드
+- [Ollama의 Qwen3.5](https://ollama.com/library/qwen3.5) — 태그와 다운로드 크기
+- [Gemma 4 31B 모델 카드(Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — 라이선스 태그와 언어 지원 설명
+- [Ollama의 Gemma 4](https://ollama.com/library/gemma4) — 태그
+- [NLLB-200 distilled 600M 모델 카드(Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — 라이선스, 입력 길이, 한계
+- [MADLAD-400 3B 모델 카드(Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — 라이선스, 언어, 한계
+- [Rost Glukhov: Ollama에서 Hugo 페이지 번역 품질](https://glukhov.org/ko/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 한 저자의 영어-독일어 테스트
+- [Tilnote: LocalTranslator와 LM Studio 설치 가이드](https://tilnote.io/pages/69f01394738aebedfc2c88ed) — 한국어 로컬 번역 설정 사례(2026년 4월)
+- [Localize: 번역에 적합한 LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 자리표시자와 태그에 관한 지적
+
+## 2026-12-22 (vs origin/main)
+- Which local LLM translates best? TranslateGemma, Qwen3.5, Hy-MT2 and PLaMo 3 Translate by language pair and licence, plus a test on your own text.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Where to Start by Language Pair
+- Licences and Commercial Use
+- Prompt Format, Context Limits and Placeholders
+- Newer options to test next to TranslateGemma and Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 languages including Japanese) and the general models Qwen3.5 and Gemma 4; licences differ, see the licence table
+- TranslateGemma is distributed under the Gemma Terms of Use, and its model card documents a fixed prompt format with ISO language codes that you should follow for best results. Download sizes are the Ollama figures PromptQuorum read on 23 December 2026; check the model pages for changes. Published co
+- **Hunyuan-MT-7B (Tencent)** — Hugging Face only (PromptQuorum found no Ollama library page on 23 December 2026); targets 33 languages including five ethnic minority languages; Tencent reports first place in 30 of the 31 WMT25 language categories it entered (developer-reported). Check the licence ter
+- **Hy-MT2 1.8B, 7B, 30B-A3B (Tencent)** — Hugging Face, with a GGUF repository listed on the model card for llama.cpp; PromptQuorum found no Ollama library page on 23 December 2026. The card carries an Apache 2.0 licence tag and introduces 33 languages (its table lists 38 entries, including variants 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, with GGUF (Q4_K_M) and MLX 4-bit builds; PromptQuorum found no Ollama library page on 23 December 2026. It supports 53 languages including Japanese, English, Korean, German and Chinese, and the card lists a plain or polite 
+- **Qwen3.5 0.8B to 35B** — `ollama run qwen3.5:9b` (also `qwen3.5:27b`) — Ollama lists the 9B from 6.6 GB and the 27B from 17 GB, depending on the build; Apache 2.0 licence tag; the model card claims 201 languages and dialects. The card says the model thinks by default (see the setup section).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (also `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Apache 2.0 licence tag; the model card claims out-of-the-box support for 35+ languages and pre-training on 140+ (developer-reported). TranslateGemma is still built on Gemma 3, and Promp
+- Where to Start by Language Pair
+- <strong>For a first test, pick candidates whose model card lists both languages; the table shows starting points based on language coverage, not a quality ranking.</strong> PromptQuorum read the model cards on 23 December 2026 and did not run its own translation-quality comparison for this table.
+- One third-party data point for English to German: in a single-author Ollama test published in 2025, before TranslateGemma existed, an Anthropic model rated German translations of Hugo website pages. Mistral Small 3.1 24B scored 8.5/10 and Qwen3 14B 8.0/10 on the first page, while Qwen3 30B scored 9.
+- English ↔ Spanish / French
+- TranslateGemma 12B, Qwen3.5 9B
+- Google post names both; Qwen: 201 languages
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 card lists German; one 2025 test
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinese listed on Hy-MT2 card and Google post
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- PFN and Tencent cards list Japanese
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2 and PLaMo cards list Korean; Qwen: 201 languages
+- NLLB-200 (non-commercial), MADLAD-400
+- Cards: 200 and 419 languages
+- Licences and Commercial Use
+- <strong>Licences range from Apache 2.0 to non-commercial terms across these models, so check the licence before using one at work.</strong> The table summarises what PromptQuorum read on the model cards on 23 December 2026; it is not legal advice.
+- Licence tag "gemma"; accept Google\'s terms to download
+- Commercial: register if revenue is ¥1 bn or less
+- Card: not released for production deployment
+- Card: not assessed for production use cases
+- Prompt Format, Context Limits and Placeholders
+- <strong>Three setup details can change a local translation result: the prompt format, the input length a model was built for and what happens to placeholders and tags.</strong> The points below come from the model cards and pages named in Sources, read on 23 December 2026.
+- **TranslateGemma:** the Ollama page expects one user message with the source and target language names and ISO codes, and the text after two blank lines. The Hugging Face card states a total input context of 2K tokens, while the Ollama page lists a 128K window, so split long documents and test the l
+- **NLLB-200:** the card says the model was trained with inputs of at most 512 tokens and is not designed for document-level translation, so translate sentence by sentence or paragraph by paragraph.
+- **Hy-MT2:** the card describes no default system prompt and recommends temperature 0.7, top_p 0.6, top_k 20 and repetition penalty 1.05 for the 1.8B and 7B models.
+- **Qwen3.5:** the card says the model thinks by default and describes turning thinking off with the `enable_thinking` chat-template setting; PromptQuorum did not test that setting in Ollama.
+- **Placeholders and tags:** Localize notes that LLMs are non-deterministic and can mishandle placeholders and HTML tags; after translating UI strings, check that every variable such as {username} and every tag survived.
+- Can I use local translation models commercially?
+- It depends on the model. According to their Hugging Face cards, Hy-MT2, Qwen3.5 and Gemma 4 carry an Apache 2.0 licence tag, TranslateGemma uses Google\'s Gemma terms, PLaMo 3 Translate asks for registration for commercial use at revenue of 1 billion yen or less, and NLLB-200 is CC-BY-NC 4.0. Read t
+- Which local model should I test first for Japanese or Korean?
+- For Japanese, test PLaMo 3 Translate and Hy-MT2 next to TranslateGemma; the model cards of the first two list Japanese, and PLaMo 3 Translate offers a plain or polite style. For Korean, the Hy-MT2 and PLaMo 3 Translate cards list Korean, and the Qwen3.5 card claims 201 languages. Compare 20 real sen
+- Why does a long text come out cut off or incomplete?
+- Models differ in the input length they were built for. The TranslateGemma card states a total input context of 2K tokens and the NLLB-200 card 512 tokens per input, so split long documents at paragraph or sentence boundaries and translate the parts separately.
+- [TranslateGemma announcement (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 language pairs, example languages
+- [Hy-MT2-7B model card (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — licence tag, languages, Tencent\'s claims, inference settings
+- [PLaMo 3 Translate 8B model card (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — licence terms, languages, formats
+- [PFN releases PLaMo 3 Translate (Innovatopia, Japanese)](https://innovatopia.jp/ai/ai-news/119896/) — release report and PFN\'s own comparison
+- [Qwen3.5-9B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 licence tag, 201 languages, thinking mode
+- [Qwen3.5 on Ollama](https://ollama.com/library/qwen3.5) — tags and download sizes
+- [Gemma 4 31B model card (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — licence tag and language claims
+- [Gemma 4 on Ollama](https://ollama.com/library/gemma4) — tags
+- [NLLB-200 distilled 600M model card (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, input length, limitations
+- [MADLAD-400 3B model card (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, languages, limitations
+- [Rost Glukhov: Hugo page translation quality on Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — single-author English-to-German test
+- [Localize: best LLMs for translation](https://localizejs.com/articles/the-3-best-llms-for-translation) — notes on placeholders and tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Wo Sie je Sprachpaar anfangen
+- Lizenzen und kommerzielle Nutzung
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- Neuere Optionen neben TranslateGemma und Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 Sprachen einschließlich Japanisch) sowie die allgemeinen Modelle Qwen3.5 und Gemma 4; die Lizenzen unterscheiden sich, siehe Lizenztabelle
+- TranslateGemma steht unter den Gemma-Nutzungsbedingungen; die Modellkarte beschreibt ein festes Prompt-Format mit ISO-Sprachcodes, das Sie für beste Ergebnisse befolgen sollten. Die Download-Größen sind die Ollama-Angaben, die PromptQuorum am 23. Dezember 2026 gelesen hat; prüfen Sie die Modellseite
+- **Hunyuan-MT-7B (Tencent)** — nur auf Hugging Face (PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite); zielt auf 33 Sprachen einschließlich fünf Minderheitensprachen; Tencent gibt den ersten Platz in 30 von 31 teilgenommenen WMT25-Sprachkategorien an (Herstellerangabe). Prüfen Si
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; auf der Modellkarte ist ein GGUF-Repository für llama.cpp aufgeführt. PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Die Karte trägt das Lizenz-Tag Apache 2.0 und nennt 33 Sprachen (ihre Tabelle führt 38 Einträge, darunter
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, mit GGUF- (Q4_K_M) und MLX-4-Bit-Varianten; PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Es unterstützt 53 Sprachen, darunter Japanisch, Englisch, Koreanisch, Deutsch und Chinesisch; die Karte nennt
+- **Qwen3.5 0,8B bis 35B** — `ollama run qwen3.5:9b` (auch `qwen3.5:27b`) — Ollama nennt je nach Build ab 6,6 GB für das 9B und ab 17 GB für das 27B; Lizenz-Tag Apache 2.0; die Modellkarte nennt 201 Sprachen und Dialekte. Laut Karte denkt das Modell standardmäßig (siehe Abschnitt zur Einrichtung).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (auch `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Lizenz-Tag Apache 2.0; die Modellkarte nennt Unterstützung für 35+ Sprachen ab Werk und Vortraining auf 140+ (Herstellerangabe). TranslateGemma basiert weiterhin auf Gemma 3; PromptQuor
+- Wo Sie je Sprachpaar anfangen
+- <strong>Wählen Sie für einen ersten Test Kandidaten, deren Modellkarte beide Sprachen nennt; die Tabelle zeigt Startpunkte nach Sprachabdeckung, keine Qualitätsrangfolge.</strong> PromptQuorum las die Modellkarten am 23. Dezember 2026 und führte für diese Tabelle keinen eigenen Qualitätsvergleich du
+- Ein Drittanbieter-Datenpunkt für Englisch-Deutsch: In einem Ollama-Test eines einzelnen Autors aus dem Jahr 2025, vor TranslateGemma, bewertete ein Anthropic-Modell deutsche Übersetzungen von Webseiten. Mistral Small 3.1 24B erhielt auf der ersten Seite 8,5/10 und Qwen3 14B 8,0/10, Qwen3 30B auf der
+- Englisch ↔ Spanisch / Französisch
+- TranslateGemma 12B, Qwen3.5 9B
+- Google nennt beide; Qwen: 201 Sprachen
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2-Karte nennt Deutsch; ein Test von 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinesisch auf Hy-MT2-Karte und im Google-Beitrag
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Karten von PFN und Tencent nennen Japanisch
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Karten von Hy-MT2 und PLaMo nennen Koreanisch; Qwen: 201 Sprachen
+- NLLB-200 (nicht kommerziell), MADLAD-400
+- Karten: 200 und 419 Sprachen
+- Lizenzen und kommerzielle Nutzung
+- <strong>Die Lizenzen reichen bei diesen Modellen von Apache 2.0 bis zu nicht kommerziellen Bedingungen; prüfen Sie die Lizenz, bevor Sie ein Modell beruflich einsetzen.</strong> Die Tabelle fasst zusammen, was PromptQuorum am 23. Dezember 2026 auf den Modellkarten las; sie ist keine Rechtsberatung.
+- Gemma-Nutzungsbedingungen
+- Tag „gemma“; Google-Bedingungen vor Download zustimmen
+- Kommerziell: Registrierung bei Umsatz bis 1 Mrd. ¥
+- Karte: nicht für den Produktiveinsatz freigegeben
+- Karte: nicht für Produktiveinsatz bewertet
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- <strong>Drei Einrichtungsdetails können das Ergebnis einer lokalen Übersetzung verändern: das Prompt-Format, die Eingabelänge, für die ein Modell ausgelegt ist, und der Umgang mit Platzhaltern und Tags.</strong> Die folgenden Punkte stammen von den Modellkarten und Seiten aus den Quellen, gelesen am
+- **TranslateGemma:** Die Ollama-Seite erwartet eine Nutzernachricht mit Namen und ISO-Codes von Quell- und Zielsprache und dem Text nach zwei Leerzeilen. Die Hugging-Face-Karte nennt einen gesamten Eingabekontext von 2K Token, die Ollama-Seite dagegen ein 128K-Fenster; teilen Sie lange Dokumente und 
+- **NLLB-200:** Laut Karte wurde das Modell mit Eingaben von höchstens 512 Token trainiert und ist nicht für Übersetzungen auf Dokumentebene ausgelegt; übersetzen Sie daher satz- oder absatzweise.
+- **Hy-MT2:** Die Karte beschreibt keinen Standard-System-Prompt und empfiehlt für die Modelle 1,8B und 7B Temperatur 0,7, top_p 0,6, top_k 20 und Repetition Penalty 1,05.
+- **Qwen3.5:** Laut Karte denkt das Modell standardmäßig und lässt sich über die Chat-Template-Einstellung `enable_thinking` ausschalten; PromptQuorum hat diese Einstellung in Ollama nicht getestet.
+- **Platzhalter und Tags:** Localize weist darauf hin, dass LLMs nicht deterministisch sind und Platzhalter sowie HTML-Tags fehlerhaft behandeln können; prüfen Sie nach der Übersetzung von UI-Texten, ob jede Variable wie {username} und jedes Tag erhalten blieb.
+- Darf ich lokale Übersetzungsmodelle kommerziell nutzen?
+- Das hängt vom Modell ab. Laut ihren Hugging-Face-Karten tragen Hy-MT2, Qwen3.5 und Gemma 4 das Lizenz-Tag Apache 2.0, TranslateGemma steht unter Googles Gemma-Bedingungen, PLaMo 3 Translate verlangt für kommerzielle Nutzung bei bis zu 1 Milliarde Yen Umsatz eine Registrierung, und NLLB-200 steht unt
+- Welches lokale Modell sollte ich für Japanisch oder Koreanisch zuerst testen?
+- Testen Sie für Japanisch PLaMo 3 Translate und Hy-MT2 neben TranslateGemma; die Karten der ersten beiden nennen Japanisch, und PLaMo 3 Translate bietet einen neutralen oder höflichen Stil. Für Koreanisch nennen die Karten von Hy-MT2 und PLaMo 3 Translate Koreanisch, und die Qwen3.5-Karte nennt 201 S
+- Warum wird ein langer Text abgeschnitten oder unvollständig übersetzt?
+- Modelle sind für unterschiedliche Eingabelängen ausgelegt. Die TranslateGemma-Karte nennt einen gesamten Eingabekontext von 2K Token, die NLLB-200-Karte 512 Token pro Eingabe; teilen Sie lange Dokumente an Absatz- oder Satzgrenzen und übersetzen Sie die Teile getrennt.
+- [TranslateGemma-Ankündigung (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 Sprachpaare, Beispielsprachen
+- [Hy-MT2-7B-Modellkarte (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — Lizenz-Tag, Sprachen, Angaben von Tencent, Inferenz-Einstellungen
+- [PLaMo-3-Translate-8B-Modellkarte (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — Lizenzbedingungen, Sprachen, Formate
+- [PFN veröffentlicht PLaMo 3 Translate (Innovatopia, Japanisch)](https://innovatopia.jp/ai/ai-news/119896/) — Veröffentlichungsbericht und eigener Vergleich von PFN
+- [Qwen3.5-9B-Modellkarte (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Lizenz-Tag Apache 2.0, 201 Sprachen, Denkmodus
+- [Qwen3.5 auf Ollama](https://ollama.com/library/qwen3.5) — Tags und Download-Größen
+- [Gemma-4-31B-Modellkarte (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — Lizenz-Tag und Sprachangaben
+- [Gemma 4 auf Ollama](https://ollama.com/library/gemma4) — Tags
+- [NLLB-200-distilled-600M-Modellkarte (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — Lizenz, Eingabelänge, Einschränkungen
+- [MADLAD-400-3B-Modellkarte (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — Lizenz, Sprachen, Einschränkungen
+- [Rost Glukhov: Übersetzungsqualität von Hugo-Seiten auf Ollama](https://glukhov.org/de/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — Englisch-Deutsch-Test eines einzelnen Autors
+- [Localize: beste LLMs für Übersetzung](https://localizejs.com/articles/the-3-best-llms-for-translation) — Hinweise zu Platzhaltern und Tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Par où commencer selon la paire de langues
+- Licences et usage commercial
+- Format du prompt, limites de contexte et variables
+- Options plus récentes à tester à côté de TranslateGemma et Qwen3 : Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 langues dont le japonais) et les modèles généralistes Qwen3.5 et Gemma 4 ; les licences diffèrent, voir le tableau des licences
+- TranslateGemma est distribué sous les conditions d\'utilisation de Gemma ; sa fiche décrit un format de prompt fixe avec des codes de langue ISO, à suivre pour de meilleurs résultats. Les tailles de téléchargement sont les chiffres d\'Ollama lus par PromptQuorum le 23 décembre 2026 ; consultez les p
+- **Hunyuan-MT-7B (Tencent)** — disponible sur Hugging Face uniquement (PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026) ; vise 33 langues dont cinq langues de minorités ethniques ; Tencent annonce la première place dans 30 des 31 catégories linguistiques WMT25 auxqu
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face ; la fiche du modèle liste un dépôt GGUF pour llama.cpp ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. La fiche porte l\'étiquette de licence Apache 2.0 et présente 33 langues (son tableau compte 38 entrées,
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, avec des versions GGUF (Q4_K_M) et MLX 4 bits ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. Il prend en charge 53 langues, dont le japonais, l\'anglais, le coréen, l\'allemand et le c
+- **Qwen3.5 0,8B à 35B** — `ollama run qwen3.5:9b` (aussi `qwen3.5:27b`) — Ollama indique le 9B à partir de 6,6 GB et le 27B à partir de 17 GB selon la version ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce 201 langues et dialectes. La fiche précise que le modèle réfléchit par défaut (
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (aussi `gemma4:12b`, `gemma4:26b`, `gemma4:31b`) ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce une prise en charge native de plus de 35 langues et un pré-entraînement sur plus de 140 (chiffres du développeur). Transla
+- Par où commencer selon la paire de langues
+- <strong>Pour un premier test, choisissez des candidats dont la fiche de modèle cite les deux langues ; le tableau donne des points de départ fondés sur la couverture linguistique, pas un classement de qualité.</strong> PromptQuorum a lu les fiches de modèles le 23 décembre 2026 et n\'a pas mené de c
+- Un point de données tiers pour l\'anglais vers l\'allemand : dans un test Ollama d\'un auteur unique publié en 2025, avant TranslateGemma, un modèle d\'Anthropic a noté des traductions allemandes de pages de site Hugo. Mistral Small 3.1 24B a obtenu 8,5/10 et Qwen3 14B 8,0/10 sur la première page, Q
+- Anglais ↔ espagnol / français
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cite les deux ; Qwen : 201 langues
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Fiche Hy-MT2 : allemand ; un test de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinois cité par la fiche Hy-MT2 et Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fiches PFN et Tencent : japonais
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fiches Hy-MT2 et PLaMo : coréen ; Qwen : 201 langues
+- NLLB-200 (non commercial), MADLAD-400
+- Fiches : 200 et 419 langues
+- Licences et usage commercial
+- <strong>Les licences de ces modèles vont d\'Apache 2.0 à des conditions non commerciales ; vérifiez la licence avant tout usage professionnel.</strong> Le tableau résume ce que PromptQuorum a lu sur les fiches de modèles le 23 décembre 2026 ; il ne constitue pas un conseil juridique.
+- Conditions d\'utilisation de Gemma
+- Étiquette « gemma » ; accepter les conditions de Google
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Commercial : inscription si CA jusqu\'à 1 Md ¥
+- Fiche : non destiné à la production
+- Fiche : non évalué pour la production
+- Format du prompt, limites de contexte et variables
+- <strong>Trois détails de configuration peuvent modifier le résultat d\'une traduction locale : le format du prompt, la longueur d\'entrée prévue pour le modèle et le sort des variables et des balises.</strong> Les points ci-dessous proviennent des fiches de modèles et des pages citées dans les sourc
+- **TranslateGemma :** la page Ollama attend un seul message utilisateur avec les noms et codes ISO des langues source et cible, le texte venant après deux lignes vides. La fiche Hugging Face indique un contexte d\'entrée total de 2K tokens, alors que la page Ollama affiche une fenêtre de 128K ; décou
+- **NLLB-200 :** la fiche indique que le modèle a été entraîné avec des entrées d\'au plus 512 tokens et qu\'il n\'est pas conçu pour la traduction au niveau du document ; traduisez phrase par phrase ou paragraphe par paragraphe.
+- **Hy-MT2 :** la fiche ne décrit aucun prompt système par défaut et recommande, pour les modèles 1,8B et 7B, une température de 0,7, top_p 0,6, top_k 20 et une pénalité de répétition de 1,05.
+- **Qwen3.5 :** selon la fiche, le modèle réfléchit par défaut ; elle décrit la désactivation via le paramètre de modèle de conversation `enable_thinking` ; PromptQuorum n\'a pas testé ce paramètre dans Ollama.
+- **Variables et balises :** Localize note que les LLM sont non déterministes et peuvent mal traiter les variables et les balises HTML ; après la traduction de chaînes d\'interface, vérifiez que chaque variable comme {username} et chaque balise sont restées intactes.
+- Puis-je utiliser des modèles de traduction locaux à titre commercial ?
+- Cela dépend du modèle. Selon leurs fiches Hugging Face, Hy-MT2, Qwen3.5 et Gemma 4 portent l\'étiquette de licence Apache 2.0, TranslateGemma relève des conditions Gemma de Google, PLaMo 3 Translate demande une inscription pour un usage commercial jusqu\'à 1 milliard de yens de chiffre d\'affaires, 
+- Quel modèle local tester en premier pour le japonais ou le coréen ?
+- Pour le japonais, testez PLaMo 3 Translate et Hy-MT2 à côté de TranslateGemma ; les fiches des deux premiers citent le japonais, et PLaMo 3 Translate propose un style neutre ou poli. Pour le coréen, les fiches de Hy-MT2 et de PLaMo 3 Translate citent le coréen, et celle de Qwen3.5 annonce 201 langue
+- Pourquoi un long texte est-il tronqué ou incomplet ?
+- Les modèles sont conçus pour des longueurs d\'entrée différentes. La fiche TranslateGemma indique un contexte d\'entrée total de 2K tokens, celle de NLLB-200 512 tokens par entrée ; découpez les longs documents aux limites de paragraphe ou de phrase et traduisez les parties séparément.
+- [Annonce de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 paires de langues, langues citées en exemple
+- [Fiche du modèle Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — étiquette de licence, langues, annonces de Tencent, réglages d\'inférence
+- [Fiche du modèle PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — conditions de licence, langues, formats
+- [PFN publie PLaMo 3 Translate (Innovatopia, japonais)](https://innovatopia.jp/ai/ai-news/119896/) — compte rendu de la publication et comparaison propre à PFN
+- [Fiche du modèle Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — étiquette Apache 2.0, 201 langues, mode de réflexion
+- [Qwen3.5 sur Ollama](https://ollama.com/library/qwen3.5) — tags et tailles de téléchargement
+- [Fiche du modèle Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — étiquette de licence et langues annoncées
+- [Gemma 4 sur Ollama](https://ollama.com/library/gemma4) — tags
+- [Fiche du modèle NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, longueur d\'entrée, limites
+- [Fiche du modèle MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, langues, limites
+- [Rost Glukhov : qualité de traduction de pages Hugo sur Ollama](https://glukhov.org/fr/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — test anglais-allemand d\'un auteur unique
+- [Localize : meilleurs LLM pour la traduction](https://localizejs.com/articles/the-3-best-llms-for-translation) — remarques sur les variables et les balises
+- 翻訳特化ローカルLLM 2026 | Prompt Bites
+- 翻訳に強いローカルLLMはどれか。TranslateGemma、Qwen3.5、Hy-MT2、PLaMo 3 Translateを言語ペア、Ollamaコマンド、ライセンスで比較し、自分のテキストで試す方法も解説します。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- TranslateGemmaとQwen3と並べて試す新しい選択肢として、Hy-MT2（Tencent）、PLaMo 3 Translate（Preferred Networks、日本語を含む53言語）、汎用モデルのQwen3.5とGemma 4があり、ライセンスはそれぞれ異なるためライセンス表で確認してください
+- TranslateGemmaはGemma利用規約の下で提供され、モデルカードにはISO言語コードを使う固定のプロンプト形式が記載されています。より良い結果のため、これに従ってください。ダウンロードサイズは、2026年12月23日にPromptQuorumが読み取ったOllamaの掲載値です。変更がないかモデルページで確認してください。公開されている比較はテストセットが異なるため、決める前に必ず自分のサンプルで試してください。
+- **Hunyuan-MT-7B（Tencent）** — Hugging Faceのみ（PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした）。5つの少数民族言語を含む33言語を対象とし、Tencentは参加したWMT25の31言語カテゴリのうち30で1位と報告しています（開発元の報告値）。利用前にモデルカードでライセンス条件を確認してください。
+- **Hy-MT2 1.8B、7B、30B-A3B（Tencent）** — Hugging Faceで提供され、モデルカードにはllama.cpp向けのGGUFリポジトリが載っています。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。カードのライセンスタグはApache 2.0で、33言語を紹介しています（表には広東語や繁体字中国語などの派生を含む38件が並びます）。Tencentは、7Bと30B-A3Bのモデルが高速思考モードでDeepSeek-V4-ProとKimi K2.6を上回ると報告しています（開発元の報告値）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — Hugging Faceで提供され、GGUF（Q4_K_M）とMLX 4ビット版があります。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。日本語、英語、韓国語、ドイツ語、中国語を含む53言語に対応し、カードには日本語出力の常体・敬体の選択肢が載っています。ライセンスはPLaMo Community Licenseです（ライセンス表を参照）。Innovatopiaは、Preferred Networks自身の評価で0.8
+- **Qwen3.5 0.8B〜35B** — `ollama run qwen3.5:9b`（`qwen3.5:27b`もあり）— Ollamaの表示では、9Bは6.6 GB以上、27Bは17 GB以上です（ビルドによる）。ライセンスタグはApache 2.0で、モデルカードは201の言語と方言をうたっています。カードによれば、このモデルは既定で思考を行います（設定の節を参照）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（`gemma4:12b`、`gemma4:26b`、`gemma4:31b`もあり）。ライセンスタグはApache 2.0で、モデルカードは35以上の言語を標準で扱い、140以上で事前学習したとしています（開発元の報告値）。TranslateGemmaは引き続きGemma 3をベースにしており、PromptQuorumは2026年12月23日にOllamaのページでGemma 4ベースのTranslateGemmaタグを見つけられませんでした。
+- <strong>最初のテストでは、両方の言語をモデルカードに載せている候補を選んでください。この表は言語対応に基づく出発点であり、品質の順位ではありません。</strong>PromptQuorumは2026年12月23日にモデルカードを読み取りましたが、この表のための独自の翻訳品質比較は行っていません。
+- 英語からドイツ語への第三者データとして、TranslateGemma登場前の2025年に公開された1人の著者によるOllamaのテストでは、Anthropicのモデルがホームページ用Webページのドイツ語訳を採点しました。1ページ目はMistral Small 3.1 24Bが8.5/10、Qwen3 14Bが8.0/10、2ページ目はQwen3 30Bが9.0/10で、ページによって順位が入れ替わっています。
+- 日本語側の第三者の使用例として、Gizmodo Japan（2025年10月）は前世代のplamo-2-translateについて、ChatGPTやGeminiの訳のほうが滑らかに感じられる一方、長文ではPLaMoのほうが一貫した調子を保てると述べています。これは1人の筆者の印象であり、PromptQuorumの測定ではありません。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2カードにドイツ語、2025年のテスト1件
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2とPLaMoのカードに韓国語、Qwenは201言語
+- <strong>これらのモデルのライセンスはApache 2.0から非商用条件までさまざまなので、業務で使う前にライセンスを確認してください。</strong>表はPromptQuorumが2026年12月23日にモデルカードで読み取った内容の要約で、法的助言ではありません。
+- タグは「gemma」、Googleの規約への同意が必要
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- <strong>ローカル翻訳の結果は、プロンプト形式、モデルが想定する入力の長さ、プレースホルダーとタグの扱いという3つの設定で変わることがあります。</strong>以下は、出典に挙げたモデルカードとページから2026年12月23日に読み取った内容です。
+- **TranslateGemma：** Ollamaのページは、原文と訳文の言語名とISOコードを含む1つのユーザーメッセージを想定し、本文はその後の2行の空行の下に置きます。Hugging Faceのカードは入力コンテキストの合計を2Kトークンとしていますが、Ollamaのページは128Kのウィンドウを示しているため、長い文書は分割し、必要な長さで試してください。
+- **NLLB-200：** カードによれば、このモデルは最大512トークンの入力で学習されており、文書レベルの翻訳向けには設計されていません。文単位または段落単位で訳してください。
+- **Hy-MT2：** カードには既定のシステムプロンプトの記載がなく、1.8Bと7Bのモデルには温度0.7、top_p 0.6、top_k 20、繰り返しペナルティ1.05が推奨されています。
+- **Qwen3.5：** カードによれば、このモデルは既定で思考を行い、チャットテンプレートの`enable_thinking`設定でオフにする方法が説明されています。PromptQuorumはこの設定をOllamaでは試していません。
+- **プレースホルダーとタグ：** Localizeは、LLMは非決定的で、プレースホルダーやHTMLタグを誤って扱うことがあると指摘しています。UI文字列を翻訳したら、{username}のような変数とタグがすべて残っているか確認してください。
+- モデルによります。Hugging Faceのカードによれば、Hy-MT2、Qwen3.5、Gemma 4はApache 2.0のライセンスタグを持ち、TranslateGemmaはGoogleのGemma規約、PLaMo 3 Translateは売上10億円以下の商用利用に登録を求め、NLLB-200はCC-BY-NC 4.0です。商用利用の前にライセンス本文を読んでください。
+- 日本語や韓国語では、どのローカルモデルを最初に試すべきですか？
+- 日本語では、TranslateGemmaと並べてPLaMo 3 TranslateとHy-MT2を試してください。前者2つのカードには日本語が載っており、PLaMo 3 Translateは常体と敬体を選べます。韓国語では、Hy-MT2とPLaMo 3 Translateのカードに韓国語が載っており、Qwen3.5のカードは201言語をうたっています。各社のスコアは開発元の報告値なので、実際の文20件で比べてください。
+- 長い文章の訳が途中で切れたり不完全になったりするのはなぜですか？
+- モデルごとに想定する入力の長さが違います。TranslateGemmaのカードは入力コンテキストの合計を2Kトークン、NLLB-200のカードは1入力512トークンとしているため、長い文書は段落や文の区切りで分け、部分ごとに訳してください。
+- [TranslateGemmaの発表（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55言語ペア、例示された言語
+- [Hy-MT2-7Bモデルカード（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — ライセンスタグ、対応言語、Tencentの報告、推論設定
+- [PLaMo 3 Translate 8Bモデルカード（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — ライセンス条件、対応言語、形式
+- [PFNがPLaMo 3 Translateを公開（Innovatopia）](https://innovatopia.jp/ai/ai-news/119896/) — 公開の報道とPFN自身の比較
+- [Qwen3.5-9Bモデルカード（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0タグ、201言語、思考モード
+- [OllamaのQwen3.5](https://ollama.com/library/qwen3.5) — タグとダウンロードサイズ
+- [Gemma 4 31Bモデルカード（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — ライセンスタグと対応言語の記載
+- [OllamaのGemma 4](https://ollama.com/library/gemma4) — タグ
+- [NLLB-200 distilled 600Mモデルカード（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — ライセンス、入力長、制限事項
+- [MADLAD-400 3Bモデルカード（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — ライセンス、対応言語、制限事項
+- [Rost Glukhov：OllamaでのHugoページ翻訳品質](https://glukhov.org/ja/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 1人の著者による英独のテスト
+- [Gizmodo Japan：PLaMo翻訳の使用レポート](https://gizmodo.jp/article/plamo-2-translate/) — 前世代plamo-2-translateの使用例（2025年10月）
+- [Localize：翻訳に向くLLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — プレースホルダーとタグに関する指摘
+- 哪种本地LLM翻译效果更好？按语言对、Ollama命令和许可证对比TranslateGemma、Qwen3.5、Hy-MT2与PLaMo 3 Translate，并介绍如何用自己的文本测试。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- 可与TranslateGemma和Qwen3一起测试的较新选项有Hy-MT2（腾讯）、PLaMo 3 Translate（Preferred Networks，支持包括日语在内的53种语言），以及通用模型Qwen3.5和Gemma 4；各模型许可证不同，请见许可证表
+- TranslateGemma遵循Gemma使用条款；其模型卡记录了使用ISO语言代码的固定提示词格式，建议按此使用以获得更好效果。下载大小为PromptQuorum于2026年12月23日读取的Ollama页面数据，请在模型页面确认是否有变化。已发布的对比使用的测试集各不相同，因此在决定之前务必用自己的样本测试。
+- **Hunyuan-MT-7B（腾讯）** — 仅在Hugging Face提供（PromptQuorum于2026年12月23日未找到Ollama库页面）；面向33种语言，包括5种少数民族语言；腾讯称其在参加的31个WMT25语言类别中获得30项第一（开发方报告）。使用前请在模型卡上确认许可条款。
+- **Hy-MT2 1.8B、7B、30B-A3B（腾讯）** — 在Hugging Face提供，模型卡列出了用于llama.cpp的GGUF仓库；PromptQuorum于2026年12月23日未找到Ollama库页面。模型卡的许可证标签为Apache 2.0，介绍了33种语言（其表格列出38项，包括粤语和繁体中文等变体）。腾讯称7B和30B-A3B模型在快速思考模式下优于DeepSeek-V4-Pro和Kimi K2.6（开发方报告）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — 在Hugging Face提供，有GGUF（Q4_K_M）和MLX 4位版本；PromptQuorum于2026年12月23日未找到Ollama库页面。它支持53种语言，包括日语、英语、韩语、德语和中文，模型卡列出了日语输出的常体或敬体选项。许可证：PLaMo Community License（见许可证表）。Innovatopia报道，在Preferred Networks自己的评测中，0.8B模型在日英和日语对多语言方向上优于它比较的所有翻译专用模型（开发方报告）。
+- **Qwen3.5 0.8B至35B** — `ollama run qwen3.5:9b`（另有`qwen3.5:27b`）— Ollama列出的9B从6.6 GB起，27B从17 GB起，因构建而异；许可证标签为Apache 2.0；模型卡称支持201种语言和方言。模型卡说明该模型默认开启思考（见设置一节）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（另有`gemma4:12b`、`gemma4:26b`、`gemma4:31b`）；许可证标签为Apache 2.0；模型卡称开箱支持35种以上语言，并在140种以上语言上预训练（开发方报告）。TranslateGemma仍基于Gemma 3，PromptQuorum于2026年12月23日在Ollama页面上未找到基于Gemma 4的TranslateGemma标签。
+- <strong>首次测试时，请选择模型卡同时列出两种语言的候选模型；下表按语言覆盖给出起点，不是质量排名。</strong>PromptQuorum于2026年12月23日读取了各模型卡，并未为此表进行自己的翻译质量对比。
+- 英译德的一个第三方数据点：在TranslateGemma出现之前、于2025年发布的一位作者的Ollama测试中，一个Anthropic模型对Hugo网站页面的德语译文打分。第一页上Mistral Small 3.1 24B得8.5/10，Qwen3 14B得8.0/10，第二页上Qwen3 30B得9.0/10，因此名次随页面而变。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2和PLaMo卡列出韩语；Qwen称201种语言
+- <strong>这些模型的许可证从Apache 2.0到非商用条款不等，在工作中使用前请先查看许可证。</strong>下表概括了PromptQuorum于2026年12月23日在模型卡上读取的内容，不构成法律意见。
+- <strong>三个设置细节会改变本地翻译的结果：提示格式、模型设计所针对的输入长度，以及占位符和标签的处理。</strong>以下内容来自“来源”中列出的模型卡和页面，于2026年12月23日读取。
+- **TranslateGemma：** Ollama页面要求一条用户消息，包含源语言和目标语言的名称与ISO代码，正文放在两个空行之后。Hugging Face模型卡给出的总输入上下文为2K个token，而Ollama页面列出128K窗口，因此请拆分长文档，并测试自己需要的长度。
+- **NLLB-200：** 模型卡称该模型以不超过512个token的输入训练，并非为文档级翻译设计，请逐句或逐段翻译。
+- **Hy-MT2：** 模型卡未描述默认系统提示，并为1.8B和7B模型推荐温度0.7、top_p 0.6、top_k 20和重复惩罚1.05。
+- **Qwen3.5：** 模型卡称该模型默认开启思考，并说明可通过聊天模板的`enable_thinking`设置关闭；PromptQuorum没有在Ollama中测试该设置。
+- **占位符和标签：** Localize指出LLM具有非确定性，可能错误处理占位符和HTML标签；翻译界面字符串后，请检查{username}之类的变量和每个标签是否完整保留。
+- 取决于模型。根据Hugging Face上的模型卡，Hy-MT2、Qwen3.5和Gemma 4带有Apache 2.0许可证标签，TranslateGemma使用Google的Gemma条款，PLaMo 3 Translate要求营收不超过10亿日元的商用先行注册，NLLB-200为CC-BY-NC 4.0。商用前请阅读许可证全文。
+- 日语方面，请在TranslateGemma之外测试PLaMo 3 Translate和Hy-MT2；前两者的模型卡列出日语，PLaMo 3 Translate还提供常体或敬体风格。韩语方面，Hy-MT2和PLaMo 3 Translate的模型卡列出韩语，Qwen3.5的模型卡称支持201种语言。请用20个真实句子对比，因为厂商给出的分数属于开发方报告。
+- 各模型设计所针对的输入长度不同。TranslateGemma模型卡给出的总输入上下文为2K个token，NLLB-200模型卡为每次输入512个token，因此请在段落或句子边界拆分长文档，分别翻译各部分。
+- [TranslateGemma发布说明（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55种语言对、示例语言
+- [Hy-MT2-7B模型卡（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — 许可证标签、语言、腾讯的说明、推理设置
+- [PLaMo 3 Translate 8B模型卡（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — 许可证条款、语言、格式
+- [PFN发布PLaMo 3 Translate（Innovatopia，日语）](https://innovatopia.jp/ai/ai-news/119896/) — 发布报道和PFN自己的对比
+- [Qwen3.5-9B模型卡（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0标签、201种语言、思考模式
+- [Ollama上的Qwen3.5](https://ollama.com/library/qwen3.5) — 标签和下载大小
+- [Gemma 4 31B模型卡（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — 许可证标签和语言说明
+- [Ollama上的Gemma 4](https://ollama.com/library/gemma4) — 标签
+- [NLLB-200 distilled 600M模型卡（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — 许可证、输入长度、局限
+- [MADLAD-400 3B模型卡（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — 许可证、语言、局限
+- [Rost Glukhov：Ollama上Hugo页面翻译质量](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 一位作者的英德测试
+- [Localize：适合翻译的LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 关于占位符和标签的说明
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por dónde empezar según el par de idiomas
+- Licencias y uso comercial
+- Formato del prompt, límites de contexto y marcadores
+- Opciones más recientes para probar junto a TranslateGemma y Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluido el japonés) y los modelos generalistas Qwen3.5 y Gemma 4; las licencias difieren, consulta la tabla de licencias
+- TranslateGemma se distribuye bajo los Términos de uso de Gemma; su ficha documenta un formato de prompt fijo con códigos de idioma ISO que conviene seguir. Los tamaños de descarga son las cifras de Ollama leídas por PromptQuorum el 23 de diciembre de 2026; consulta las páginas de los modelos por si 
+- **Hunyuan-MT-7B (Tencent)** — solo en Hugging Face (PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026); apunta a 33 idiomas, incluidas cinco lenguas de minorías étnicas; Tencent informa del primer puesto en 30 de las 31 categorías de idioma de WMT25 en las
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; la ficha del modelo enumera un repositorio GGUF para llama.cpp; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. La ficha lleva la etiqueta de licencia Apache 2.0 y presenta 33 idiomas (su tabla enum
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, con versiones GGUF (Q4_K_M) y MLX de 4 bits; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. Admite 53 idiomas, entre ellos japonés, inglés, coreano, alemán y chino, y la ficha
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (también `qwen3.5:27b`) — Ollama indica el 9B desde 6,6 GB y el 27B desde 17 GB según la versión; etiqueta de licencia Apache 2.0; la ficha del modelo declara 201 idiomas y dialectos. La ficha indica que el modelo razona por defecto (consulta la secci
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (también `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); etiqueta de licencia Apache 2.0; la ficha del modelo declara compatibilidad inmediata con más de 35 idiomas y preentrenamiento en más de 140 (dato del desarrollador). TranslateGemma 
+- Por dónde empezar según el par de idiomas
+- <strong>Para una primera prueba, elige candidatos cuya ficha de modelo mencione ambos idiomas; la tabla muestra puntos de partida según la cobertura de idiomas, no una clasificación de calidad.</strong> PromptQuorum leyó las fichas de los modelos el 23 de diciembre de 2026 y no realizó una comparaci
+- Un dato de terceros para inglés-alemán: en una prueba con Ollama de un único autor, publicada en 2025 antes de TranslateGemma, un modelo de Anthropic puntuó traducciones al alemán de páginas web Hugo. Mistral Small 3.1 24B obtuvo 8,5/10 y Qwen3 14B 8,0/10 en la primera página, y Qwen3 30B 9,0/10 en 
+- Inglés ↔ español / francés
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Ficha de Hy-MT2: alemán; una prueba de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chino citado en la ficha de Hy-MT2 y por Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fichas de PFN y Tencent: japonés
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fichas de Hy-MT2 y PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (no comercial), MADLAD-400
+- Fichas: 200 y 419 idiomas
+- Licencias y uso comercial
+- <strong>Las licencias de estos modelos van de Apache 2.0 a condiciones no comerciales; revisa la licencia antes de usar uno en el trabajo.</strong> La tabla resume lo que PromptQuorum leyó en las fichas de los modelos el 23 de diciembre de 2026; no es asesoramiento jurídico.
+- Etiqueta «gemma»; aceptar los términos de Google
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Comercial: registro si ingresos hasta 1000 M ¥
+- Ficha: no destinado a producción
+- Ficha: no evaluado para producción
+- Formato del prompt, límites de contexto y marcadores
+- <strong>Tres detalles de configuración pueden cambiar el resultado de una traducción local: el formato del prompt, la longitud de entrada para la que está pensado el modelo y lo que ocurre con los marcadores y las etiquetas.</strong> Los puntos siguientes proceden de las fichas de modelos y las pági
+- **TranslateGemma:** la página de Ollama espera un único mensaje de usuario con los nombres y códigos ISO de los idiomas de origen y destino, y el texto tras dos líneas en blanco. La ficha de Hugging Face indica un contexto de entrada total de 2K tokens, mientras que la página de Ollama muestra una v
+- **NLLB-200:** la ficha indica que el modelo se entrenó con entradas de como máximo 512 tokens y que no está diseñado para traducción a nivel de documento; traduce frase a frase o párrafo a párrafo.
+- **Hy-MT2:** la ficha no describe ningún prompt de sistema por defecto y recomienda, para los modelos 1,8B y 7B, temperatura 0,7, top_p 0,6, top_k 20 y penalización de repetición 1,05.
+- **Qwen3.5:** según la ficha, el modelo razona por defecto y describe cómo desactivarlo con el ajuste de plantilla de chat `enable_thinking`; PromptQuorum no probó ese ajuste en Ollama.
+- **Marcadores y etiquetas:** Localize señala que los LLM no son deterministas y pueden tratar mal los marcadores y las etiquetas HTML; tras traducir textos de interfaz, comprueba que cada variable como {username} y cada etiqueta se hayan conservado.
+- ¿Puedo usar modelos de traducción locales con fines comerciales?
+- Depende del modelo. Según sus fichas de Hugging Face, Hy-MT2, Qwen3.5 y Gemma 4 llevan la etiqueta de licencia Apache 2.0, TranslateGemma usa los términos Gemma de Google, PLaMo 3 Translate pide registro para uso comercial con ingresos de hasta 1000 millones de yenes, y NLLB-200 tiene licencia CC-BY
+- ¿Qué modelo local debería probar primero para japonés o coreano?
+- Para japonés, prueba PLaMo 3 Translate y Hy-MT2 junto a TranslateGemma; las fichas de los dos primeros mencionan el japonés, y PLaMo 3 Translate ofrece un estilo neutro o cortés. Para coreano, las fichas de Hy-MT2 y PLaMo 3 Translate mencionan el coreano, y la de Qwen3.5 declara 201 idiomas. Compara
+- ¿Por qué un texto largo sale cortado o incompleto?
+- Los modelos están pensados para longitudes de entrada distintas. La ficha de TranslateGemma indica un contexto de entrada total de 2K tokens y la de NLLB-200 512 tokens por entrada; divide los documentos largos por párrafos o frases y traduce las partes por separado.
+- [Anuncio de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de ejemplo
+- [Ficha del modelo Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — etiqueta de licencia, idiomas, afirmaciones de Tencent, ajustes de inferencia
+- [Ficha del modelo PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — condiciones de licencia, idiomas, formatos
+- [PFN publica PLaMo 3 Translate (Innovatopia, japonés)](https://innovatopia.jp/ai/ai-news/119896/) — informe del lanzamiento y comparación propia de PFN
+- [Ficha del modelo Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — etiqueta Apache 2.0, 201 idiomas, modo de razonamiento
+- [Qwen3.5 en Ollama](https://ollama.com/library/qwen3.5) — etiquetas y tamaños de descarga
+- [Ficha del modelo Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — etiqueta de licencia e idiomas declarados
+- [Gemma 4 en Ollama](https://ollama.com/library/gemma4) — etiquetas
+- [Ficha del modelo NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licencia, longitud de entrada, limitaciones
+- [Ficha del modelo MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licencia, idiomas, limitaciones
+- [Rost Glukhov: calidad de traducción de páginas Hugo en Ollama](https://glukhov.org/es/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — prueba inglés-alemán de un único autor
+- [Localize: mejores LLM para traducción](https://localizejs.com/articles/the-3-best-llms-for-translation) — notas sobre marcadores y etiquetas
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por onde começar conforme o par de idiomas
+- Formato do prompt, limites de contexto e marcadores
+- Opções mais recentes para testar ao lado de TranslateGemma e Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluindo japonês) e os modelos generalistas Qwen3.5 e Gemma 4; as licenças diferem, veja a tabela de licenças
+- O TranslateGemma é distribuído sob os Termos de Uso do Gemma; o model card documenta um formato de prompt fixo com códigos de idioma ISO, que convém seguir. Os tamanhos de download são os números do Ollama lidos pela PromptQuorum em 23 de dezembro de 2026; consulte as páginas dos modelos para ver mu
+- **Hunyuan-MT-7B (Tencent)** — apenas no Hugging Face (a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026); mira 33 idiomas, incluindo cinco línguas de minorias étnicas; a Tencent informa o primeiro lugar em 30 das 31 categorias de idioma do WMT25 em que par
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; o model card lista um repositório GGUF para llama.cpp; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. O card traz a tag de licença Apache 2.0 e apresenta 33 idiomas (sua tabela lista 38 entradas, i
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, com versões GGUF (Q4_K_M) e MLX de 4 bits; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. Aceita 53 idiomas, entre eles japonês, inglês, coreano, alemão e chinês, e o card ind
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (também `qwen3.5:27b`) — o Ollama indica o 9B a partir de 6,6 GB e o 27B a partir de 17 GB, conforme a versão; tag de licença Apache 2.0; o model card declara 201 idiomas e dialetos. O card diz que o modelo raciocina por padrão (veja a seção de config
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (também `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); tag de licença Apache 2.0; o model card declara suporte imediato a mais de 35 idiomas e pré-treinamento em mais de 140 (dado do desenvolvedor). O TranslateGemma continua baseado no Ge
+- Por onde começar conforme o par de idiomas
+- <strong>Para um primeiro teste, escolha candidatos cujo model card cite os dois idiomas; a tabela mostra pontos de partida pela cobertura de idiomas, não um ranking de qualidade.</strong> A PromptQuorum leu os model cards em 23 de dezembro de 2026 e não fez uma comparação de qualidade de tradução pr
+- Um dado de terceiros para inglês-alemão: em um teste com Ollama de um único autor, publicado em 2025 antes do TranslateGemma, um modelo da Anthropic pontuou traduções para o alemão de páginas de site Hugo. O Mistral Small 3.1 24B obteve 8,5/10 e o Qwen3 14B 8,0/10 na primeira página, e o Qwen3 30B 9
+- Inglês ↔ espanhol / francês
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Card do Hy-MT2: alemão; um teste de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinês citado no card do Hy-MT2 e pelo Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Cards da PFN e da Tencent: japonês
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Cards do Hy-MT2 e PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (não comercial), MADLAD-400
+- <strong>As licenças desses modelos vão de Apache 2.0 a termos não comerciais; confira a licença antes de usar um deles no trabalho.</strong> A tabela resume o que a PromptQuorum leu nos model cards em 23 de dezembro de 2026; não é aconselhamento jurídico.
+- Tag "gemma"; aceitar os termos do Google
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Comercial: registro se receita até ¥ 1 bi
+- Card: não liberado para produção
+- Card: não avaliado para produção
+- Formato do prompt, limites de contexto e marcadores
+- <strong>Três detalhes de configuração podem mudar o resultado de uma tradução local: o formato do prompt, o comprimento de entrada para o qual o modelo foi feito e o que acontece com marcadores e tags.</strong> Os pontos abaixo vêm dos model cards e das páginas citadas nas fontes, lidos em 23 de dez
+- **TranslateGemma:** a página do Ollama espera uma única mensagem do usuário com os nomes e códigos ISO dos idiomas de origem e destino, e o texto depois de duas linhas em branco. O card do Hugging Face indica um contexto de entrada total de 2K tokens, enquanto a página do Ollama mostra uma janela de
+- **NLLB-200:** o card diz que o modelo foi treinado com entradas de no máximo 512 tokens e que não foi projetado para tradução em nível de documento; traduza frase a frase ou parágrafo a parágrafo.
+- **Hy-MT2:** o card não descreve nenhum prompt de sistema padrão e recomenda, para os modelos 1,8B e 7B, temperatura 0,7, top_p 0,6, top_k 20 e penalidade de repetição 1,05.
+- **Qwen3.5:** segundo o card, o modelo raciocina por padrão e descreve como desativar isso com a configuração de template de chat `enable_thinking`; a PromptQuorum não testou essa configuração no Ollama.
+- **Marcadores e tags:** a Localize observa que LLMs não são determinísticos e podem tratar mal marcadores e tags HTML; depois de traduzir textos de interface, confira se cada variável como {username} e cada tag foram preservadas.
+- Posso usar modelos de tradução locais comercialmente?
+- Depende do modelo. Segundo seus cards no Hugging Face, Hy-MT2, Qwen3.5 e Gemma 4 trazem a tag de licença Apache 2.0, o TranslateGemma usa os termos Gemma do Google, o PLaMo 3 Translate pede registro para uso comercial com receita de até 1 bilhão de ienes, e o NLLB-200 é CC-BY-NC 4.0. Leia o texto da
+- Qual modelo local devo testar primeiro para japonês ou coreano?
+- Para japonês, teste o PLaMo 3 Translate e o Hy-MT2 ao lado do TranslateGemma; os cards dos dois primeiros citam o japonês, e o PLaMo 3 Translate oferece estilo neutro ou polido. Para coreano, os cards do Hy-MT2 e do PLaMo 3 Translate citam o coreano, e o do Qwen3.5 declara 201 idiomas. Compare 20 fr
+- Por que um texto longo sai cortado ou incompleto?
+- Os modelos são feitos para comprimentos de entrada diferentes. O card do TranslateGemma indica um contexto de entrada total de 2K tokens e o do NLLB-200 512 tokens por entrada; divida documentos longos em limites de parágrafo ou frase e traduza as partes separadamente.
+- [Anúncio do TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de exemplo
+- [Model card do Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — tag de licença, idiomas, alegações da Tencent, configurações de inferência
+- [Model card do PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — termos de licença, idiomas, formatos
+- [PFN lança o PLaMo 3 Translate (Innovatopia, japonês)](https://innovatopia.jp/ai/ai-news/119896/) — relato do lançamento e comparação própria da PFN
+- [Model card do Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — tag Apache 2.0, 201 idiomas, modo de raciocínio
+- [Qwen3.5 no Ollama](https://ollama.com/library/qwen3.5) — tags e tamanhos de download
+- [Model card do Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — tag de licença e idiomas declarados
+- [Gemma 4 no Ollama](https://ollama.com/library/gemma4) — tags
+- [Model card do NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licença, comprimento de entrada, limitações
+- [Model card do MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licença, idiomas, limitações
+- [Rost Glukhov: qualidade de tradução de páginas Hugo no Ollama](https://glukhov.org/pt/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — teste inglês-alemão de um único autor
+- [Localize: melhores LLMs para tradução](https://localizejs.com/articles/the-3-best-llms-for-translation) — observações sobre marcadores e tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- من أين تبدأ حسب زوج اللغات
+- التراخيص والاستخدام التجاري
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- خيارات أحدث للتجربة بجانب TranslateGemma وQwen3: Hy-MT2 (Tencent) وPLaMo 3 Translate (Preferred Networks، 53 لغة بينها اليابانية) والنموذجان العامان Qwen3.5 وGemma 4؛ والتراخيص مختلفة، راجع جدول التراخيص
+- يُوزَّع TranslateGemma بموجب شروط استخدام Gemma، وتوثّق بطاقته صيغة موجّه ثابتة تستخدم رموز اللغات ISO ويُفضَّل اتباعها. أحجام التنزيل أرقام Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026؛ راجع صفحات النماذج لمعرفة أي تغيير. تستخدم المقارنات المنشورة مجموعات اختبار مختلفة، لذا أجرِ دائمًا اختبارك
+- **Hunyuan-MT-7B (Tencent)** — على Hugging Face فقط (لم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026)؛ يستهدف 33 لغة بينها خمس لغات لأقليات عرقية؛ وتذكر Tencent أنه حلّ أولًا في 30 من 31 فئة لغوية شارك فيها في WMT25 (أرقام المطوّر). راجع شروط الترخيص في بطاقة النموذج قبل الاستخدام.
+- **Hy-MT2 1.8B وَ7B وَ30B-A3B (Tencent)** — على Hugging Face، وتذكر بطاقة النموذج مستودع GGUF لـ llama.cpp؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. تحمل البطاقة وسم الترخيص Apache 2.0 وتعرض 33 لغة (يضم جدولها 38 إدخالًا بينها متغيرات مثل الكانتونية والصينية التقليدية). وتفيد Tenc
+- **PLaMo 3 Translate 0.8B وَ2B وَ8B وَ31B (Preferred Networks)** — على Hugging Face، مع نسختي GGUF (Q4_K_M) وMLX بدقة 4 بت؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. يدعم 53 لغة بينها اليابانية والإنجليزية والكورية والألمانية والصينية، وتذكر البطاقة خيار أسلوب عادي أو مهذّب لمخرجات
+- **Qwen3.5 من 0.8B إلى 35B** — `ollama run qwen3.5:9b` (وكذلك `qwen3.5:27b`) — تذكر Ollama أن النموذج 9B يبدأ من 6.6 GB وأن 27B يبدأ من 17 GB بحسب الإصدار؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج 201 لغة ولهجة. وتقول البطاقة إن النموذج يفكّر افتراضيًا (راجع قسم الإعداد).
+- **Gemma 4 E2B وَE4B وَ12B وَ26B-A4B وَ31B** — `ollama run gemma4:e4b` (وكذلك `gemma4:12b` وَ`gemma4:26b` وَ`gemma4:31b`)؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج دعمًا جاهزًا لأكثر من 35 لغة وتدريبًا مسبقًا على أكثر من 140 (أرقام المطوّر). ما زال TranslateGemma مبنيًا على Gemma 3، ولم تجد Prompt
+- من أين تبدأ حسب زوج اللغات
+- <strong>في أول اختبار، اختر مرشحين تذكر بطاقة نموذج كلٍّ منهم اللغتين معًا؛ يعرض الجدول نقاط بداية بحسب التغطية اللغوية، وليس ترتيبًا للجودة.</strong> قرأت PromptQuorum بطاقات النماذج في 23 ديسمبر 2026 ولم تُجرِ مقارنة خاصة بها لجودة الترجمة لهذا الجدول.
+- نقطة بيانات من طرف ثالث للإنجليزية-الألمانية: في اختبار Ollama لمؤلف واحد نُشر في 2025، قبل ظهور TranslateGemma، قيّم نموذج من Anthropic ترجمات ألمانية لصفحات موقع Hugo. حصل Mistral Small 3.1 24B على 8.5/10 وQwen3 14B على 8.0/10 في الصفحة الأولى، وحصل Qwen3 30B على 9.0/10 في الصفحة الثانية، فتغيّر ا
+- الإنجليزية ↔ الإسبانية/الفرنسية
+- TranslateGemma 12B وQwen3.5 9B
+- منشور Google يذكر اللغتين؛ Qwen: 201 لغة
+- Hy-MT2 7B وMistral Small 3.1 24B وQwen3 14B
+- بطاقة Hy-MT2 تذكر الألمانية؛ اختبار 2025
+- Hy-MT2 7B وTranslateGemma 12B وQwen3.5 9B
+- الصينية في بطاقة Hy-MT2 ومنشور Google
+- PLaMo 3 Translate 8B وHy-MT2 7B
+- بطاقتا PFN وTencent تذكران اليابانية
+- Hy-MT2 7B وPLaMo 3 Translate 8B وQwen3.5 9B
+- بطاقتا Hy-MT2 وPLaMo تذكران الكورية
+- NLLB-200 (غير تجاري) وMADLAD-400
+- التراخيص والاستخدام التجاري
+- <strong>تتراوح تراخيص هذه النماذج بين Apache 2.0 وشروط غير تجارية، فراجع الترخيص قبل استخدام أيٍّ منها في العمل.</strong> يلخص الجدول ما قرأته PromptQuorum في بطاقات النماذج في 23 ديسمبر 2026، وهو ليس استشارة قانونية.
+- الوسم "gemma"؛ يجب قبول شروط Google
+- تجاري: تسجيل إن كانت الإيرادات حتى مليار ين
+- البطاقة: غير مُصدَر للنشر الإنتاجي
+- البطاقة: لم يُقيَّم للاستخدام الإنتاجي
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- <strong>ثلاثة تفاصيل في الإعداد قد تغيّر نتيجة الترجمة المحلية: صيغة الموجّه، وطول المدخلات الذي صُمّم له النموذج، وما يحدث للعناصر النائبة والوسوم.</strong> النقاط التالية مأخوذة من بطاقات النماذج والصفحات المذكورة في المصادر، وقد قُرئت في 23 ديسمبر 2026.
+- **TranslateGemma:** تتوقع صفحة Ollama رسالة مستخدم واحدة تتضمن اسمي لغتي المصدر والهدف ورمزيهما حسب ISO، ويأتي النص بعد سطرين فارغين. وتذكر بطاقة Hugging Face سياق إدخال إجماليًا قدره 2K رمز، بينما تعرض صفحة Ollama نافذة 128K، فقسّم المستندات الطويلة واختبر الطول الذي تحتاجه.
+- **NLLB-200:** تذكر البطاقة أن النموذج دُرّب على مدخلات لا تزيد على 512 رمزًا وأنه غير مصمم للترجمة على مستوى المستند، فترجم جملة جملة أو فقرة فقرة.
+- **Hy-MT2:** لا تصف البطاقة موجّه نظام افتراضيًا، وتوصي للنموذجين 1.8B وَ7B بدرجة حرارة 0.7 وَtop_p 0.6 وَtop_k 20 وعقوبة تكرار 1.05.
+- **Qwen3.5:** تقول البطاقة إن النموذج يفكّر افتراضيًا وتصف إيقاف التفكير عبر إعداد قالب المحادثة `enable_thinking`؛ ولم تختبر PromptQuorum هذا الإعداد في Ollama.
+- **العناصر النائبة والوسوم:** تشير Localize إلى أن نماذج LLM غير حتمية وقد تتعامل خطأً مع العناصر النائبة ووسوم HTML؛ فبعد ترجمة نصوص الواجهة تحقق من بقاء كل متغيّر مثل {username} وكل وسم.
+- هل يمكنني استخدام نماذج الترجمة المحلية تجاريًا؟
+- يعتمد ذلك على النموذج. بحسب بطاقاتها على Hugging Face، تحمل Hy-MT2 وQwen3.5 وGemma 4 وسم الترخيص Apache 2.0، ويستخدم TranslateGemma شروط Gemma من Google، ويطلب PLaMo 3 Translate التسجيل للاستخدام التجاري عند إيرادات حتى مليار ين، وترخيص NLLB-200 هو CC-BY-NC 4.0. اقرأ نص الترخيص قبل أي استخدام تجاري.
+- أي نموذج محلي أجرّبه أولًا للغة اليابانية أو الكورية؟
+- للغة اليابانية، جرّب PLaMo 3 Translate وHy-MT2 بجانب TranslateGemma؛ فبطاقتا الأولين تذكران اليابانية، ويتيح PLaMo 3 Translate أسلوبًا عاديًا أو مهذّبًا. وللغة الكورية، تذكر بطاقتا Hy-MT2 وPLaMo 3 Translate الكورية، وتذكر بطاقة Qwen3.5 أنه يدعم 201 لغة. قارن 20 جملة حقيقية، لأن درجات الشركات هي أرقا
+- لماذا يخرج النص الطويل مقطوعًا أو ناقصًا؟
+- تختلف النماذج في طول المدخلات الذي صُمّمت له. تذكر بطاقة TranslateGemma سياق إدخال إجماليًا قدره 2K رمز وتذكر بطاقة NLLB-200 512 رمزًا لكل مدخل، فقسّم المستندات الطويلة عند حدود الفقرات أو الجمل وترجم الأجزاء منفصلة.
+- [إعلان TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 زوج لغات واللغات المذكورة كأمثلة
+- [بطاقة نموذج Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — وسم الترخيص واللغات وما أعلنته Tencent وإعدادات الاستدلال
+- [بطاقة نموذج PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — شروط الترخيص واللغات والصيغ
+- [PFN تُصدر PLaMo 3 Translate (Innovatopia، باليابانية)](https://innovatopia.jp/ai/ai-news/119896/) — تقرير الإصدار ومقارنة PFN نفسها
+- [بطاقة نموذج Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — وسم Apache 2.0 و201 لغة ووضع التفكير
+- [Qwen3.5 على Ollama](https://ollama.com/library/qwen3.5) — الوسوم وأحجام التنزيل
+- [بطاقة نموذج Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — وسم الترخيص واللغات المعلنة
+- [Gemma 4 على Ollama](https://ollama.com/library/gemma4) — الوسوم
+- [بطاقة نموذج NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — الترخيص وطول المدخلات والقيود
+- [بطاقة نموذج MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — الترخيص واللغات والقيود
+- [Rost Glukhov: جودة ترجمة صفحات Hugo على Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — اختبار إنجليزي-ألماني لمؤلف واحد
+- [Localize: أفضل نماذج LLM للترجمة](https://localizejs.com/articles/the-3-best-llms-for-translation) — ملاحظات حول العناصر النائبة والوسوم
+- 로컬 번역 LLM 추천 2026 | Prompt Bites
+- 번역에 가장 좋은 로컬 LLM은? TranslateGemma, Qwen3.5, Hy-MT2, PLaMo 3를 언어 쌍과 라이선스로 비교하고 직접 테스트하는 방법을 안내합니다.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- TranslateGemma, Qwen3와 함께 시험해 볼 새 선택지로 Hy-MT2(Tencent), PLaMo 3 Translate(Preferred Networks, 일본어를 포함한 53개 언어), 범용 모델 Qwen3.5와 Gemma 4가 있으며 라이선스가 서로 다르므로 라이선스 표를 확인하십시오
+- TranslateGemma는 Gemma 이용 약관에 따라 배포되며, 모델 카드에는 ISO 언어 코드를 사용하는 고정 프롬프트 형식이 기재되어 있으므로 더 나은 결과를 위해 이를 따르십시오. 다운로드 크기는 2026년 12월 23일에 PromptQuorum이 읽은 Ollama 표기 값입니다. 변경 여부는 모델 페이지에서 확인하십시오. 공개된 비교는 테스트 세트가 서로 다르므로, 결정하기 전에 반드시 직접 가진 샘플로 테스트하십시오.
+- **Hunyuan-MT-7B(Tencent)** — Hugging Face에서만 제공(PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못함). 소수민족 언어 5개를 포함한 33개 언어를 대상으로 하며, Tencent는 참가한 WMT25 31개 언어 범주 중 30개에서 1위를 했다고 보고합니다(개발사 보고 수치). 사용 전에 모델 카드에서 라이선스 조건을 확인하십시오.
+- **Hy-MT2 1.8B, 7B, 30B-A3B(Tencent)** — Hugging Face에서 제공되며 모델 카드에 llama.cpp용 GGUF 저장소가 올라 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 카드의 라이선스 태그는 Apache 2.0이고 33개 언어를 소개합니다(표에는 광둥어, 중국어 번체 같은 변형을 포함해 38개 항목이 있습니다). Tencent는 7B와 30B-A3B 모델이 빠른 사고 모드에서 DeepSeek-V4-Pro와 Kimi K2.6을 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B(Preferred Networks)** — Hugging Face에서 제공되며 GGUF(Q4_K_M)와 MLX 4비트 빌드가 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 일본어, 영어, 한국어, 독일어, 중국어를 포함한 53개 언어를 지원하며, 카드에는 일본어 출력의 평서체 또는 존댓말 선택지가 적혀 있습니다. 라이선스는 PLaMo Community License입니다(라이선스 표 참조). Inno
+- **Qwen3.5 0.8B~35B** — `ollama run qwen3.5:9b`(`qwen3.5:27b`도 있음) — Ollama는 빌드에 따라 9B를 6.6 GB부터, 27B를 17 GB부터로 표시합니다. 라이선스 태그는 Apache 2.0이고 모델 카드는 201개 언어와 방언을 내세웁니다. 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작합니다(설정 절 참조).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b`(`gemma4:12b`, `gemma4:26b`, `gemma4:31b`도 있음). 라이선스 태그는 Apache 2.0이고, 모델 카드는 35개 이상 언어를 기본 지원하며 140개 이상으로 사전 학습했다고 합니다(개발사 보고 수치). TranslateGemma는 여전히 Gemma 3 기반이며, PromptQuorum은 2026년 12월 23일에 Ollama 페이지에서 Gemma 4 기반 TranslateGemma 태
+- <strong>첫 테스트에서는 모델 카드에 두 언어가 모두 적힌 후보를 고르십시오. 표는 언어 지원 범위에 따른 시작점이며 품질 순위가 아닙니다.</strong> PromptQuorum은 2026년 12월 23일에 모델 카드를 읽었고, 이 표를 위해 자체 번역 품질 비교는 하지 않았습니다.
+- 영어-독일어에 대한 제3자 데이터로, TranslateGemma가 나오기 전인 2025년에 공개된 한 저자의 Ollama 테스트에서 Anthropic 모델이 Hugo 웹사이트 페이지의 독일어 번역을 채점했습니다. 첫 페이지에서는 Mistral Small 3.1 24B가 8.5/10, Qwen3 14B가 8.0/10이었고 두 번째 페이지에서는 Qwen3 30B가 9.0/10이어서 페이지에 따라 순위가 바뀌었습니다.
+- 한국어 사용자의 실제 설정 사례로, 2026년 4월 28일에 게시된 한국어 가이드(Tilnote)는 Windows용 번역 앱 LocalTranslator를 LM Studio에 연결하고 google/gemma-4-e4b 모델을 쓰도록 안내하며, 이 모델의 다운로드 용량을 6.33GB로 적었습니다. 이는 설치 안내이며 번역 품질 평가가 아닙니다.
+- TranslateGemma 12B, Qwen3.5 9B
+- Google 글에 둘 다 있음, Qwen은 201개 언어
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 카드에 독일어, 2025년 테스트 1건
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2와 PLaMo 카드에 한국어, Qwen은 201개 언어
+- NLLB-200(비상업), MADLAD-400
+- <strong>이 모델들의 라이선스는 Apache 2.0부터 비상업 조건까지 다양하므로 업무에 쓰기 전에 라이선스를 확인하십시오.</strong> 표는 PromptQuorum이 2026년 12월 23일에 모델 카드에서 읽은 내용을 요약한 것이며 법률 자문이 아닙니다.
+- 태그 "gemma", Google 약관에 동의해야 다운로드
+- <strong>로컬 번역 결과는 프롬프트 형식, 모델이 예상하는 입력 길이, 자리표시자와 태그 처리라는 세 가지 설정에 따라 달라질 수 있습니다.</strong> 아래 내용은 출처에 적은 모델 카드와 페이지에서 2026년 12월 23일에 읽은 것입니다.
+- **TranslateGemma:** Ollama 페이지는 원문과 번역문 언어의 이름 및 ISO 코드가 들어간 사용자 메시지 하나를 예상하며, 본문은 빈 줄 두 개 뒤에 둡니다. Hugging Face 카드는 총 입력 컨텍스트를 2K 토큰으로 적고 Ollama 페이지는 128K 창을 표시하므로, 긴 문서는 나누고 필요한 길이로 시험하십시오.
+- **NLLB-200:** 카드에 따르면 이 모델은 최대 512토큰 입력으로 학습되었고 문서 수준 번역용으로 설계되지 않았으므로, 문장 또는 문단 단위로 번역하십시오.
+- **Hy-MT2:** 카드에는 기본 시스템 프롬프트가 설명되어 있지 않으며, 1.8B와 7B 모델에는 온도 0.7, top_p 0.6, top_k 20, 반복 페널티 1.05를 권장합니다.
+- **Qwen3.5:** 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작하며, 채팅 템플릿의 `enable_thinking` 설정으로 끄는 방법이 설명되어 있습니다. PromptQuorum은 이 설정을 Ollama에서 시험하지 않았습니다.
+- **자리표시자와 태그:** Localize는 LLM이 비결정적이어서 자리표시자와 HTML 태그를 잘못 처리할 수 있다고 지적합니다. UI 문자열을 번역한 뒤에는 {username} 같은 변수와 태그가 모두 남아 있는지 확인하십시오.
+- 로컬 번역 모델을 상업적으로 사용할 수 있습니까?
+- 모델에 따라 다릅니다. Hugging Face 카드에 따르면 Hy-MT2, Qwen3.5, Gemma 4는 Apache 2.0 라이선스 태그가 있고, TranslateGemma는 Google의 Gemma 약관을 쓰며, PLaMo 3 Translate는 매출 10억 엔 이하의 상업적 사용에 등록을 요구하고, NLLB-200은 CC-BY-NC 4.0입니다. 상업적으로 쓰기 전에 라이선스 전문을 읽으십시오.
+- 일본어나 한국어에는 어떤 로컬 모델을 먼저 시험해야 합니까?
+- 일본어는 TranslateGemma와 함께 PLaMo 3 Translate와 Hy-MT2를 시험하십시오. 앞의 두 모델 카드에는 일본어가 적혀 있고 PLaMo 3 Translate는 평서체 또는 존댓말 스타일을 제공합니다. 한국어는 Hy-MT2와 PLaMo 3 Translate 카드에 한국어가 적혀 있고 Qwen3.5 카드는 201개 언어를 내세웁니다. 각 업체의 점수는 개발사 보고 수치이므로 실제 문장 20개로 비교하십시오.
+- 긴 글의 번역이 잘리거나 불완전하게 나오는 이유는 무엇입니까?
+- 모델마다 예상하는 입력 길이가 다릅니다. TranslateGemma 카드는 총 입력 컨텍스트를 2K 토큰, NLLB-200 카드는 입력당 512토큰으로 적고 있으므로, 긴 문서는 문단이나 문장 경계에서 나누어 부분별로 번역하십시오.
+- [TranslateGemma 발표(Google 한국어)](https://blog.google/intl/ko-kr/company-news/technology/translategemma/) — 55개 언어 쌍, 예시 언어
+- [Hy-MT2-7B 모델 카드(Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — 라이선스 태그, 언어, Tencent의 보고, 추론 설정
+- [PLaMo 3 Translate 8B 모델 카드(Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — 라이선스 조건, 언어, 형식
+- [PFN, PLaMo 3 Translate 공개(Innovatopia, 일본어)](https://innovatopia.jp/ai/ai-news/119896/) — 공개 보도와 PFN의 자체 비교
+- [Qwen3.5-9B 모델 카드(Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 태그, 201개 언어, 사고 모드
+- [Ollama의 Qwen3.5](https://ollama.com/library/qwen3.5) — 태그와 다운로드 크기
+- [Gemma 4 31B 모델 카드(Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — 라이선스 태그와 언어 지원 설명
+- [Ollama의 Gemma 4](https://ollama.com/library/gemma4) — 태그
+- [NLLB-200 distilled 600M 모델 카드(Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — 라이선스, 입력 길이, 한계
+- [MADLAD-400 3B 모델 카드(Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — 라이선스, 언어, 한계
+- [Rost Glukhov: Ollama에서 Hugo 페이지 번역 품질](https://glukhov.org/ko/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 한 저자의 영어-독일어 테스트
+- [Tilnote: LocalTranslator와 LM Studio 설치 가이드](https://tilnote.io/pages/69f01394738aebedfc2c88ed) — 한국어 로컬 번역 설정 사례(2026년 4월)
+- [Localize: 번역에 적합한 LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 자리표시자와 태그에 관한 지적
+
+## 2026-12-22 (vs origin/main)
+- Which local LLM translates best? TranslateGemma, Qwen3.5, Hy-MT2 and PLaMo 3 Translate by language pair and licence, plus a test on your own text.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Where to Start by Language Pair
+- Licences and Commercial Use
+- Prompt Format, Context Limits and Placeholders
+- Newer options to test next to TranslateGemma and Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 languages including Japanese) and the general models Qwen3.5 and Gemma 4; licences differ, see the licence table
+- TranslateGemma is distributed under the Gemma Terms of Use, and its model card documents a fixed prompt format with ISO language codes that you should follow for best results. Download sizes are the Ollama figures PromptQuorum read on 23 December 2026; check the model pages for changes. Published co
+- **Hunyuan-MT-7B (Tencent)** — Hugging Face only (PromptQuorum found no Ollama library page on 23 December 2026); targets 33 languages including five ethnic minority languages; Tencent reports first place in 30 of the 31 WMT25 language categories it entered (developer-reported). Check the licence ter
+- **Hy-MT2 1.8B, 7B, 30B-A3B (Tencent)** — Hugging Face, with a GGUF repository listed on the model card for llama.cpp; PromptQuorum found no Ollama library page on 23 December 2026. The card carries an Apache 2.0 licence tag and introduces 33 languages (its table lists 38 entries, including variants 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, with GGUF (Q4_K_M) and MLX 4-bit builds; PromptQuorum found no Ollama library page on 23 December 2026. It supports 53 languages including Japanese, English, Korean, German and Chinese, and the card lists a plain or polite 
+- **Qwen3.5 0.8B to 35B** — `ollama run qwen3.5:9b` (also `qwen3.5:27b`) — Ollama lists the 9B from 6.6 GB and the 27B from 17 GB, depending on the build; Apache 2.0 licence tag; the model card claims 201 languages and dialects. The card says the model thinks by default (see the setup section).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (also `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Apache 2.0 licence tag; the model card claims 35+ supported languages without extra training and pre-training on 140+ (developer-reported). TranslateGemma is still built on Gemma 3, and
+- Where to Start by Language Pair
+- <strong>For a first test, pick candidates whose model card lists both languages; the table shows starting points based on language coverage, not a quality ranking.</strong> PromptQuorum read the model cards on 23 December 2026 and did not run its own translation-quality comparison for this table.
+- One third-party data point for English to German: in a single-author Ollama test published in 2025, before TranslateGemma existed, an Anthropic model rated German translations of Hugo website pages. Mistral Small 3.1 24B scored 8.5/10 and Qwen3 14B 8.0/10 on the first page, while Qwen3 30B scored 9.
+- English ↔ Spanish / French
+- TranslateGemma 12B, Qwen3.5 9B
+- Google post names both; Qwen: 201 languages
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 card lists German; one 2025 test
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinese listed on Hy-MT2 card and Google post
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- PFN and Tencent cards list Japanese
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2 and PLaMo cards list Korean; Qwen: 201 languages
+- NLLB-200 (non-commercial), MADLAD-400
+- Cards: 200 and 419 languages
+- Licences and Commercial Use
+- <strong>Licences range from Apache 2.0 to non-commercial terms across these models, so check the licence before using one at work.</strong> The table summarises what PromptQuorum read on the model cards on 23 December 2026; it is not legal advice.
+- Licence tag "gemma"; accept Google\'s terms to download
+- Commercial: register if revenue is ¥1 bn or less
+- Card: not released for production deployment
+- Card: not assessed for production use cases
+- Prompt Format, Context Limits and Placeholders
+- <strong>Three setup details can change a local translation result: the prompt format, the input length a model was built for and what happens to placeholders and tags.</strong> The points below come from the model cards and pages named in Sources, read on 23 December 2026.
+- **TranslateGemma:** the Ollama page expects one user message with the source and target language names and ISO codes, and the text after two blank lines. The Hugging Face card states a total input context of 2K tokens, while the Ollama page lists a 128K window, so split long documents and test the l
+- **NLLB-200:** the card says the model was trained with inputs of at most 512 tokens and is not designed for document-level translation, so translate sentence by sentence or paragraph by paragraph.
+- **Hy-MT2:** the card describes no default system prompt and recommends top_p 0.6, top_k 20, temperature 0.7 and repetition penalty 1.05 for the 1.8B and 7B models.
+- **Qwen3.5:** the card says the model thinks by default and describes turning thinking off with the `enable_thinking` chat-template setting; PromptQuorum did not test that setting in Ollama.
+- **Placeholders and tags:** Localize notes that LLM output can differ between runs and that placeholders and HTML tags may be handled wrongly; after translating UI strings, check that every variable such as {username} and every tag survived.
+- Can I use local translation models commercially?
+- It depends on the model. According to their Hugging Face cards, Hy-MT2, Qwen3.5 and Gemma 4 carry an Apache 2.0 licence tag, TranslateGemma uses Google\'s Gemma terms, PLaMo 3 Translate asks for registration for commercial use at revenue of 1 billion yen or less, and NLLB-200 is CC-BY-NC 4.0. Read t
+- Which local model should I test first for Japanese or Korean?
+- For Japanese, test PLaMo 3 Translate and Hy-MT2 next to TranslateGemma; the model cards of the first two list Japanese, and PLaMo 3 Translate offers a plain or polite style. For Korean, the Hy-MT2 and PLaMo 3 Translate cards list Korean, and the Qwen3.5 card claims 201 languages. Compare 20 real sen
+- Why does a long text come out cut off or incomplete?
+- Models differ in the input length they were built for. The TranslateGemma card states a total input context of 2K tokens and the NLLB-200 card 512 tokens per input, so split long documents at paragraph or sentence boundaries and translate the parts separately.
+- [TranslateGemma announcement (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 language pairs, example languages
+- [Hy-MT2-7B model card (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — licence tag, languages, Tencent\'s claims, inference settings
+- [PLaMo 3 Translate 8B model card (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — licence terms, languages, formats
+- [PFN releases PLaMo 3 Translate (Innovatopia, Japanese)](https://innovatopia.jp/ai/ai-news/119896/) — release report and PFN\'s own comparison
+- [Qwen3.5-9B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 licence tag, 201 languages, thinking mode
+- [Qwen3.5 on Ollama](https://ollama.com/library/qwen3.5) — tags and download sizes
+- [Gemma 4 31B model card (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — licence tag and language claims
+- [Gemma 4 on Ollama](https://ollama.com/library/gemma4) — tags
+- [NLLB-200 distilled 600M model card (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, input length, limitations
+- [MADLAD-400 3B model card (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, languages, limitations
+- [Rost Glukhov: Hugo page translation quality on Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — single-author English-to-German test
+- [Localize: best LLMs for translation](https://localizejs.com/articles/the-3-best-llms-for-translation) — notes on placeholders and tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Wo Sie je Sprachpaar anfangen
+- Lizenzen und kommerzielle Nutzung
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- Neuere Optionen neben TranslateGemma und Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 Sprachen einschließlich Japanisch) sowie die allgemeinen Modelle Qwen3.5 und Gemma 4; die Lizenzen unterscheiden sich, siehe Lizenztabelle
+- TranslateGemma steht unter den Gemma-Nutzungsbedingungen; die Modellkarte beschreibt ein festes Prompt-Format mit ISO-Sprachcodes, das Sie für beste Ergebnisse befolgen sollten. Die Download-Größen sind die Ollama-Angaben, die PromptQuorum am 23. Dezember 2026 gelesen hat; prüfen Sie die Modellseite
+- **Hunyuan-MT-7B (Tencent)** — nur auf Hugging Face (PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite); zielt auf 33 Sprachen einschließlich fünf Minderheitensprachen; Tencent gibt den ersten Platz in 30 von 31 teilgenommenen WMT25-Sprachkategorien an (Herstellerangabe). Prüfen Si
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; auf der Modellkarte ist ein GGUF-Repository für llama.cpp aufgeführt. PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Die Karte trägt das Lizenz-Tag Apache 2.0 und nennt 33 Sprachen (ihre Tabelle führt 38 Einträge, darunter
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, mit GGUF- (Q4_K_M) und MLX-4-Bit-Varianten; PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Es unterstützt 53 Sprachen, darunter Japanisch, Englisch, Koreanisch, Deutsch und Chinesisch; die Karte nennt
+- **Qwen3.5 0,8B bis 35B** — `ollama run qwen3.5:9b` (auch `qwen3.5:27b`) — Ollama nennt je nach Build ab 6,6 GB für das 9B und ab 17 GB für das 27B; Lizenz-Tag Apache 2.0; die Modellkarte nennt 201 Sprachen und Dialekte. Laut Karte denkt das Modell standardmäßig (siehe Abschnitt zur Einrichtung).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (auch `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Lizenz-Tag Apache 2.0; die Modellkarte nennt Unterstützung für 35+ Sprachen ab Werk und Vortraining auf 140+ (Herstellerangabe). TranslateGemma basiert weiterhin auf Gemma 3; PromptQuor
+- Wo Sie je Sprachpaar anfangen
+- <strong>Wählen Sie für einen ersten Test Kandidaten, deren Modellkarte beide Sprachen nennt; die Tabelle zeigt Startpunkte nach Sprachabdeckung, keine Qualitätsrangfolge.</strong> PromptQuorum las die Modellkarten am 23. Dezember 2026 und führte für diese Tabelle keinen eigenen Qualitätsvergleich du
+- Ein Drittanbieter-Datenpunkt für Englisch-Deutsch: In einem Ollama-Test eines einzelnen Autors aus dem Jahr 2025, vor TranslateGemma, bewertete ein Anthropic-Modell deutsche Übersetzungen von Webseiten. Mistral Small 3.1 24B erhielt auf der ersten Seite 8,5/10 und Qwen3 14B 8,0/10, Qwen3 30B auf der
+- Englisch ↔ Spanisch / Französisch
+- TranslateGemma 12B, Qwen3.5 9B
+- Google nennt beide; Qwen: 201 Sprachen
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2-Karte nennt Deutsch; ein Test von 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinesisch auf Hy-MT2-Karte und im Google-Beitrag
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Karten von PFN und Tencent nennen Japanisch
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Karten von Hy-MT2 und PLaMo nennen Koreanisch; Qwen: 201 Sprachen
+- NLLB-200 (nicht kommerziell), MADLAD-400
+- Karten: 200 und 419 Sprachen
+- Lizenzen und kommerzielle Nutzung
+- <strong>Die Lizenzen reichen bei diesen Modellen von Apache 2.0 bis zu nicht kommerziellen Bedingungen; prüfen Sie die Lizenz, bevor Sie ein Modell beruflich einsetzen.</strong> Die Tabelle fasst zusammen, was PromptQuorum am 23. Dezember 2026 auf den Modellkarten las; sie ist keine Rechtsberatung.
+- Gemma-Nutzungsbedingungen
+- Tag „gemma“; Google-Bedingungen vor Download zustimmen
+- Kommerziell: Registrierung bei Umsatz bis 1 Mrd. ¥
+- Karte: nicht für den Produktiveinsatz freigegeben
+- Karte: nicht für Produktiveinsatz bewertet
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- <strong>Drei Einrichtungsdetails können das Ergebnis einer lokalen Übersetzung verändern: das Prompt-Format, die Eingabelänge, für die ein Modell ausgelegt ist, und der Umgang mit Platzhaltern und Tags.</strong> Die folgenden Punkte stammen von den Modellkarten und Seiten aus den Quellen, gelesen am
+- **TranslateGemma:** Die Ollama-Seite erwartet eine Nutzernachricht mit Namen und ISO-Codes von Quell- und Zielsprache und dem Text nach zwei Leerzeilen. Die Hugging-Face-Karte nennt einen gesamten Eingabekontext von 2K Token, die Ollama-Seite dagegen ein 128K-Fenster; teilen Sie lange Dokumente und 
+- **NLLB-200:** Laut Karte wurde das Modell mit Eingaben von höchstens 512 Token trainiert und ist nicht für Übersetzungen auf Dokumentebene ausgelegt; übersetzen Sie daher satz- oder absatzweise.
+- **Hy-MT2:** Die Karte beschreibt keinen Standard-System-Prompt und empfiehlt für die Modelle 1,8B und 7B top_p 0,6, top_k 20, Temperatur 0,7 und Repetition Penalty 1,05.
+- **Qwen3.5:** Laut Karte denkt das Modell standardmäßig und lässt sich über die Chat-Template-Einstellung `enable_thinking` ausschalten; PromptQuorum hat diese Einstellung in Ollama nicht getestet.
+- **Platzhalter und Tags:** Localize weist darauf hin, dass LLMs nicht deterministisch sind und Platzhalter sowie HTML-Tags fehlerhaft behandeln können; prüfen Sie nach der Übersetzung von UI-Texten, ob jede Variable wie {username} und jedes Tag erhalten blieb.
+- Darf ich lokale Übersetzungsmodelle kommerziell nutzen?
+- Das hängt vom Modell ab. Laut ihren Hugging-Face-Karten tragen Hy-MT2, Qwen3.5 und Gemma 4 das Lizenz-Tag Apache 2.0, TranslateGemma steht unter Googles Gemma-Bedingungen, PLaMo 3 Translate verlangt für kommerzielle Nutzung bei bis zu 1 Milliarde Yen Umsatz eine Registrierung, und NLLB-200 steht unt
+- Welches lokale Modell sollte ich für Japanisch oder Koreanisch zuerst testen?
+- Testen Sie für Japanisch PLaMo 3 Translate und Hy-MT2 neben TranslateGemma; die Karten der ersten beiden nennen Japanisch, und PLaMo 3 Translate bietet einen neutralen oder höflichen Stil. Für Koreanisch nennen die Karten von Hy-MT2 und PLaMo 3 Translate Koreanisch, und die Qwen3.5-Karte nennt 201 S
+- Warum wird ein langer Text abgeschnitten oder unvollständig übersetzt?
+- Modelle sind für unterschiedliche Eingabelängen ausgelegt. Die TranslateGemma-Karte nennt einen gesamten Eingabekontext von 2K Token, die NLLB-200-Karte 512 Token pro Eingabe; teilen Sie lange Dokumente an Absatz- oder Satzgrenzen und übersetzen Sie die Teile getrennt.
+- [TranslateGemma-Ankündigung (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 Sprachpaare, Beispielsprachen
+- [Hy-MT2-7B-Modellkarte (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — Lizenz-Tag, Sprachen, Angaben von Tencent, Inferenz-Einstellungen
+- [PLaMo-3-Translate-8B-Modellkarte (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — Lizenzbedingungen, Sprachen, Formate
+- [PFN veröffentlicht PLaMo 3 Translate (Innovatopia, Japanisch)](https://innovatopia.jp/ai/ai-news/119896/) — Veröffentlichungsbericht und eigener Vergleich von PFN
+- [Qwen3.5-9B-Modellkarte (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Lizenz-Tag Apache 2.0, 201 Sprachen, Denkmodus
+- [Qwen3.5 auf Ollama](https://ollama.com/library/qwen3.5) — Tags und Download-Größen
+- [Gemma-4-31B-Modellkarte (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — Lizenz-Tag und Sprachangaben
+- [Gemma 4 auf Ollama](https://ollama.com/library/gemma4) — Tags
+- [NLLB-200-distilled-600M-Modellkarte (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — Lizenz, Eingabelänge, Einschränkungen
+- [MADLAD-400-3B-Modellkarte (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — Lizenz, Sprachen, Einschränkungen
+- [Rost Glukhov: Übersetzungsqualität von Hugo-Seiten auf Ollama](https://glukhov.org/de/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — Englisch-Deutsch-Test eines einzelnen Autors
+- [Localize: beste LLMs für Übersetzung](https://localizejs.com/articles/the-3-best-llms-for-translation) — Hinweise zu Platzhaltern und Tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Par où commencer selon la paire de langues
+- Licences et usage commercial
+- Format du prompt, limites de contexte et variables
+- Options plus récentes à tester à côté de TranslateGemma et Qwen3 : Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 langues dont le japonais) et les modèles généralistes Qwen3.5 et Gemma 4 ; les licences diffèrent, voir le tableau des licences
+- TranslateGemma est distribué sous les conditions d\'utilisation de Gemma ; sa fiche décrit un format de prompt fixe avec des codes de langue ISO, à suivre pour de meilleurs résultats. Les tailles de téléchargement sont les chiffres d\'Ollama lus par PromptQuorum le 23 décembre 2026 ; consultez les p
+- **Hunyuan-MT-7B (Tencent)** — disponible sur Hugging Face uniquement (PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026) ; vise 33 langues dont cinq langues de minorités ethniques ; Tencent annonce la première place dans 30 des 31 catégories linguistiques WMT25 auxqu
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face ; la fiche du modèle liste un dépôt GGUF pour llama.cpp ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. La fiche porte l\'étiquette de licence Apache 2.0 et présente 33 langues (son tableau compte 38 entrées,
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, avec des versions GGUF (Q4_K_M) et MLX 4 bits ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. Il prend en charge 53 langues, dont le japonais, l\'anglais, le coréen, l\'allemand et le c
+- **Qwen3.5 0,8B à 35B** — `ollama run qwen3.5:9b` (aussi `qwen3.5:27b`) — Ollama indique le 9B à partir de 6,6 GB et le 27B à partir de 17 GB selon la version ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce 201 langues et dialectes. La fiche précise que le modèle réfléchit par défaut (
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (aussi `gemma4:12b`, `gemma4:26b`, `gemma4:31b`) ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce une prise en charge native de plus de 35 langues et un pré-entraînement sur plus de 140 (chiffres du développeur). Transla
+- Par où commencer selon la paire de langues
+- <strong>Pour un premier test, choisissez des candidats dont la fiche de modèle cite les deux langues ; le tableau donne des points de départ fondés sur la couverture linguistique, pas un classement de qualité.</strong> PromptQuorum a lu les fiches de modèles le 23 décembre 2026 et n\'a pas mené de c
+- Un point de données tiers pour l\'anglais vers l\'allemand : dans un test Ollama d\'un auteur unique publié en 2025, avant TranslateGemma, un modèle d\'Anthropic a noté des traductions allemandes de pages de site Hugo. Mistral Small 3.1 24B a obtenu 8,5/10 et Qwen3 14B 8,0/10 sur la première page, Q
+- Anglais ↔ espagnol / français
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cite les deux ; Qwen : 201 langues
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Fiche Hy-MT2 : allemand ; un test de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinois cité par la fiche Hy-MT2 et Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fiches PFN et Tencent : japonais
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fiches Hy-MT2 et PLaMo : coréen ; Qwen : 201 langues
+- NLLB-200 (non commercial), MADLAD-400
+- Fiches : 200 et 419 langues
+- Licences et usage commercial
+- <strong>Les licences de ces modèles vont d\'Apache 2.0 à des conditions non commerciales ; vérifiez la licence avant tout usage professionnel.</strong> Le tableau résume ce que PromptQuorum a lu sur les fiches de modèles le 23 décembre 2026 ; il ne constitue pas un conseil juridique.
+- Conditions d\'utilisation de Gemma
+- Étiquette « gemma » ; accepter les conditions de Google
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Commercial : inscription si CA jusqu\'à 1 Md ¥
+- Fiche : non destiné à la production
+- Fiche : non évalué pour la production
+- Format du prompt, limites de contexte et variables
+- <strong>Trois détails de configuration peuvent modifier le résultat d\'une traduction locale : le format du prompt, la longueur d\'entrée prévue pour le modèle et le sort des variables et des balises.</strong> Les points ci-dessous proviennent des fiches de modèles et des pages citées dans les sourc
+- **TranslateGemma :** la page Ollama attend un seul message utilisateur avec les noms et codes ISO des langues source et cible, le texte venant après deux lignes vides. La fiche Hugging Face indique un contexte d\'entrée total de 2K tokens, alors que la page Ollama affiche une fenêtre de 128K ; décou
+- **NLLB-200 :** la fiche indique que le modèle a été entraîné avec des entrées d\'au plus 512 tokens et qu\'il n\'est pas conçu pour la traduction au niveau du document ; traduisez phrase par phrase ou paragraphe par paragraphe.
+- **Hy-MT2 :** la fiche ne décrit aucun prompt système par défaut et recommande, pour les modèles 1,8B et 7B, top_p 0,6, top_k 20, une température de 0,7 et une pénalité de répétition de 1,05.
+- **Qwen3.5 :** selon la fiche, le modèle réfléchit par défaut ; elle décrit la désactivation via le paramètre de modèle de conversation `enable_thinking` ; PromptQuorum n\'a pas testé ce paramètre dans Ollama.
+- **Variables et balises :** Localize note que les LLM sont non déterministes et peuvent mal traiter les variables et les balises HTML ; après la traduction de chaînes d\'interface, vérifiez que chaque variable comme {username} et chaque balise sont restées intactes.
+- Puis-je utiliser des modèles de traduction locaux à titre commercial ?
+- Cela dépend du modèle. Selon leurs fiches Hugging Face, Hy-MT2, Qwen3.5 et Gemma 4 portent l\'étiquette de licence Apache 2.0, TranslateGemma relève des conditions Gemma de Google, PLaMo 3 Translate demande une inscription pour un usage commercial jusqu\'à 1 milliard de yens de chiffre d\'affaires, 
+- Quel modèle local tester en premier pour le japonais ou le coréen ?
+- Pour le japonais, testez PLaMo 3 Translate et Hy-MT2 à côté de TranslateGemma ; les fiches des deux premiers citent le japonais, et PLaMo 3 Translate propose un style neutre ou poli. Pour le coréen, les fiches de Hy-MT2 et de PLaMo 3 Translate citent le coréen, et celle de Qwen3.5 annonce 201 langue
+- Pourquoi un long texte est-il tronqué ou incomplet ?
+- Les modèles sont conçus pour des longueurs d\'entrée différentes. La fiche TranslateGemma indique un contexte d\'entrée total de 2K tokens, celle de NLLB-200 512 tokens par entrée ; découpez les longs documents aux limites de paragraphe ou de phrase et traduisez les parties séparément.
+- [Annonce de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 paires de langues, langues citées en exemple
+- [Fiche du modèle Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — étiquette de licence, langues, annonces de Tencent, réglages d\'inférence
+- [Fiche du modèle PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — conditions de licence, langues, formats
+- [PFN publie PLaMo 3 Translate (Innovatopia, japonais)](https://innovatopia.jp/ai/ai-news/119896/) — compte rendu de la publication et comparaison propre à PFN
+- [Fiche du modèle Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — étiquette Apache 2.0, 201 langues, mode de réflexion
+- [Qwen3.5 sur Ollama](https://ollama.com/library/qwen3.5) — tags et tailles de téléchargement
+- [Fiche du modèle Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — étiquette de licence et langues annoncées
+- [Gemma 4 sur Ollama](https://ollama.com/library/gemma4) — tags
+- [Fiche du modèle NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, longueur d\'entrée, limites
+- [Fiche du modèle MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, langues, limites
+- [Rost Glukhov : qualité de traduction de pages Hugo sur Ollama](https://glukhov.org/fr/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — test anglais-allemand d\'un auteur unique
+- [Localize : meilleurs LLM pour la traduction](https://localizejs.com/articles/the-3-best-llms-for-translation) — remarques sur les variables et les balises
+- 翻訳特化ローカルLLM 2026 | Prompt Bites
+- 翻訳に強いローカルLLMはどれか。TranslateGemma、Qwen3.5、Hy-MT2、PLaMo 3 Translateを言語ペア、Ollamaコマンド、ライセンスで比較し、自分のテキストで試す方法も解説します。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- TranslateGemmaとQwen3と並べて試す新しい選択肢として、Hy-MT2（Tencent）、PLaMo 3 Translate（Preferred Networks、日本語を含む53言語）、汎用モデルのQwen3.5とGemma 4があり、ライセンスはそれぞれ異なるためライセンス表で確認してください
+- TranslateGemmaはGemma利用規約の下で提供され、モデルカードにはISO言語コードを使う固定のプロンプト形式が記載されています。より良い結果のため、これに従ってください。ダウンロードサイズは、2026年12月23日にPromptQuorumが読み取ったOllamaの掲載値です。変更がないかモデルページで確認してください。公開されている比較はテストセットが異なるため、決める前に必ず自分のサンプルで試してください。
+- **Hunyuan-MT-7B（Tencent）** — Hugging Faceのみ（PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした）。5つの少数民族言語を含む33言語を対象とし、Tencentは参加したWMT25の31言語カテゴリのうち30で1位と報告しています（開発元の報告値）。利用前にモデルカードでライセンス条件を確認してください。
+- **Hy-MT2 1.8B、7B、30B-A3B（Tencent）** — Hugging Faceで提供され、モデルカードにはllama.cpp向けのGGUFリポジトリが載っています。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。カードのライセンスタグはApache 2.0で、33言語を紹介しています（表には広東語や繁体字中国語などの派生を含む38件が並びます）。Tencentは、7Bと30B-A3Bのモデルが高速思考モードでDeepSeek-V4-ProとKimi K2.6を上回ると報告しています（開発元の報告値）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — Hugging Faceで提供され、GGUF（Q4_K_M）とMLX 4ビット版があります。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。日本語、英語、韓国語、ドイツ語、中国語を含む53言語に対応し、カードには日本語出力の常体・敬体の選択肢が載っています。ライセンスはPLaMo Community Licenseです（ライセンス表を参照）。Innovatopiaは、Preferred Networks自身の評価で0.8
+- **Qwen3.5 0.8B〜35B** — `ollama run qwen3.5:9b`（`qwen3.5:27b`もあり）— Ollamaの表示では、9Bは6.6 GB以上、27Bは17 GB以上です（ビルドによる）。ライセンスタグはApache 2.0で、モデルカードは201の言語と方言をうたっています。カードによれば、このモデルは既定で思考を行います（設定の節を参照）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（`gemma4:12b`、`gemma4:26b`、`gemma4:31b`もあり）。ライセンスタグはApache 2.0で、モデルカードは35以上の言語を標準で扱い、140以上で事前学習したとしています（開発元の報告値）。TranslateGemmaは引き続きGemma 3をベースにしており、PromptQuorumは2026年12月23日にOllamaのページでGemma 4ベースのTranslateGemmaタグを見つけられませんでした。
+- <strong>最初のテストでは、両方の言語をモデルカードに載せている候補を選んでください。この表は言語対応に基づく出発点であり、品質の順位ではありません。</strong>PromptQuorumは2026年12月23日にモデルカードを読み取りましたが、この表のための独自の翻訳品質比較は行っていません。
+- 英語からドイツ語への第三者データとして、TranslateGemma登場前の2025年に公開された1人の著者によるOllamaのテストでは、Anthropicのモデルがホームページ用Webページのドイツ語訳を採点しました。1ページ目はMistral Small 3.1 24Bが8.5/10、Qwen3 14Bが8.0/10、2ページ目はQwen3 30Bが9.0/10で、ページによって順位が入れ替わっています。
+- 日本語側の第三者の使用例として、Gizmodo Japan（2025年10月）は前世代のplamo-2-translateについて、ChatGPTやGeminiの訳のほうが滑らかに感じられる一方、長文ではPLaMoのほうが一貫した調子を保てると述べています。これは1人の筆者の印象であり、PromptQuorumの測定ではありません。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2カードにドイツ語、2025年のテスト1件
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2とPLaMoのカードに韓国語、Qwenは201言語
+- <strong>これらのモデルのライセンスはApache 2.0から非商用条件までさまざまなので、業務で使う前にライセンスを確認してください。</strong>表はPromptQuorumが2026年12月23日にモデルカードで読み取った内容の要約で、法的助言ではありません。
+- タグは「gemma」、Googleの規約への同意が必要
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- <strong>ローカル翻訳の結果は、プロンプト形式、モデルが想定する入力の長さ、プレースホルダーとタグの扱いという3つの設定で変わることがあります。</strong>以下は、出典に挙げたモデルカードとページから2026年12月23日に読み取った内容です。
+- **TranslateGemma：** Ollamaのページは、原文と訳文の言語名とISOコードを含む1つのユーザーメッセージを想定し、本文はその後の2行の空行の下に置きます。Hugging Faceのカードは入力コンテキストの合計を2Kトークンとしていますが、Ollamaのページは128Kのウィンドウを示しているため、長い文書は分割し、必要な長さで試してください。
+- **NLLB-200：** カードによれば、このモデルは最大512トークンの入力で学習されており、文書レベルの翻訳向けには設計されていません。文単位または段落単位で訳してください。
+- **Hy-MT2：** カードには既定のシステムプロンプトの記載がなく、1.8Bと7Bのモデルにはtop_p 0.6、top_k 20、温度0.7、繰り返しペナルティ1.05が推奨されています。
+- **Qwen3.5：** カードによれば、このモデルは既定で思考を行い、チャットテンプレートの`enable_thinking`設定でオフにする方法が説明されています。PromptQuorumはこの設定をOllamaでは試していません。
+- **プレースホルダーとタグ：** Localizeは、LLMは非決定的で、プレースホルダーやHTMLタグを誤って扱うことがあると指摘しています。UI文字列を翻訳したら、{username}のような変数とタグがすべて残っているか確認してください。
+- モデルによります。Hugging Faceのカードによれば、Hy-MT2、Qwen3.5、Gemma 4はApache 2.0のライセンスタグを持ち、TranslateGemmaはGoogleのGemma規約、PLaMo 3 Translateは売上10億円以下の商用利用に登録を求め、NLLB-200はCC-BY-NC 4.0です。商用利用の前にライセンス本文を読んでください。
+- 日本語や韓国語では、どのローカルモデルを最初に試すべきですか？
+- 日本語では、TranslateGemmaと並べてPLaMo 3 TranslateとHy-MT2を試してください。前者2つのカードには日本語が載っており、PLaMo 3 Translateは常体と敬体を選べます。韓国語では、Hy-MT2とPLaMo 3 Translateのカードに韓国語が載っており、Qwen3.5のカードは201言語をうたっています。各社のスコアは開発元の報告値なので、実際の文20件で比べてください。
+- 長い文章の訳が途中で切れたり不完全になったりするのはなぜですか？
+- モデルごとに想定する入力の長さが違います。TranslateGemmaのカードは入力コンテキストの合計を2Kトークン、NLLB-200のカードは1入力512トークンとしているため、長い文書は段落や文の区切りで分け、部分ごとに訳してください。
+- [TranslateGemmaの発表（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55言語ペア、例示された言語
+- [Hy-MT2-7Bモデルカード（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — ライセンスタグ、対応言語、Tencentの報告、推論設定
+- [PLaMo 3 Translate 8Bモデルカード（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — ライセンス条件、対応言語、形式
+- [PFNがPLaMo 3 Translateを公開（Innovatopia）](https://innovatopia.jp/ai/ai-news/119896/) — 公開の報道とPFN自身の比較
+- [Qwen3.5-9Bモデルカード（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0タグ、201言語、思考モード
+- [OllamaのQwen3.5](https://ollama.com/library/qwen3.5) — タグとダウンロードサイズ
+- [Gemma 4 31Bモデルカード（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — ライセンスタグと対応言語の記載
+- [OllamaのGemma 4](https://ollama.com/library/gemma4) — タグ
+- [NLLB-200 distilled 600Mモデルカード（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — ライセンス、入力長、制限事項
+- [MADLAD-400 3Bモデルカード（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — ライセンス、対応言語、制限事項
+- [Rost Glukhov：OllamaでのHugoページ翻訳品質](https://glukhov.org/ja/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 1人の著者による英独のテスト
+- [Gizmodo Japan：PLaMo翻訳の使用レポート](https://gizmodo.jp/article/plamo-2-translate/) — 前世代plamo-2-translateの使用例（2025年10月）
+- [Localize：翻訳に向くLLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — プレースホルダーとタグに関する指摘
+- 哪种本地LLM翻译效果更好？按语言对、Ollama命令和许可证对比TranslateGemma、Qwen3.5、Hy-MT2与PLaMo 3 Translate，并介绍如何用自己的文本测试。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- 可与TranslateGemma和Qwen3一起测试的较新选项有Hy-MT2（腾讯）、PLaMo 3 Translate（Preferred Networks，支持包括日语在内的53种语言），以及通用模型Qwen3.5和Gemma 4；各模型许可证不同，请见许可证表
+- TranslateGemma遵循Gemma使用条款；其模型卡记录了使用ISO语言代码的固定提示词格式，建议按此使用以获得更好效果。下载大小为PromptQuorum于2026年12月23日读取的Ollama页面数据，请在模型页面确认是否有变化。已发布的对比使用的测试集各不相同，因此在决定之前务必用自己的样本测试。
+- **Hunyuan-MT-7B（腾讯）** — 仅在Hugging Face提供（PromptQuorum于2026年12月23日未找到Ollama库页面）；面向33种语言，包括5种少数民族语言；腾讯称其在参加的31个WMT25语言类别中获得30项第一（开发方报告）。使用前请在模型卡上确认许可条款。
+- **Hy-MT2 1.8B、7B、30B-A3B（腾讯）** — 在Hugging Face提供，模型卡列出了用于llama.cpp的GGUF仓库；PromptQuorum于2026年12月23日未找到Ollama库页面。模型卡的许可证标签为Apache 2.0，介绍了33种语言（其表格列出38项，包括粤语和繁体中文等变体）。腾讯称7B和30B-A3B模型在快速思考模式下优于DeepSeek-V4-Pro和Kimi K2.6（开发方报告）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — 在Hugging Face提供，有GGUF（Q4_K_M）和MLX 4位版本；PromptQuorum于2026年12月23日未找到Ollama库页面。它支持53种语言，包括日语、英语、韩语、德语和中文，模型卡列出了日语输出的常体或敬体选项。许可证：PLaMo Community License（见许可证表）。Innovatopia报道，在Preferred Networks自己的评测中，0.8B模型在日英和日语对多语言方向上优于它比较的所有翻译专用模型（开发方报告）。
+- **Qwen3.5 0.8B至35B** — `ollama run qwen3.5:9b`（另有`qwen3.5:27b`）— Ollama列出的9B从6.6 GB起，27B从17 GB起，因构建而异；许可证标签为Apache 2.0；模型卡称支持201种语言和方言。模型卡说明该模型默认开启思考（见设置一节）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（另有`gemma4:12b`、`gemma4:26b`、`gemma4:31b`）；许可证标签为Apache 2.0；模型卡称开箱支持35种以上语言，并在140种以上语言上预训练（开发方报告）。TranslateGemma仍基于Gemma 3，PromptQuorum于2026年12月23日在Ollama页面上未找到基于Gemma 4的TranslateGemma标签。
+- <strong>首次测试时，请选择模型卡同时列出两种语言的候选模型；下表按语言覆盖给出起点，不是质量排名。</strong>PromptQuorum于2026年12月23日读取了各模型卡，并未为此表进行自己的翻译质量对比。
+- 英译德的一个第三方数据点：在TranslateGemma出现之前、于2025年发布的一位作者的Ollama测试中，一个Anthropic模型对Hugo网站页面的德语译文打分。第一页上Mistral Small 3.1 24B得8.5/10，Qwen3 14B得8.0/10，第二页上Qwen3 30B得9.0/10，因此名次随页面而变。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2和PLaMo卡列出韩语；Qwen称201种语言
+- <strong>这些模型的许可证从Apache 2.0到非商用条款不等，在工作中使用前请先查看许可证。</strong>下表概括了PromptQuorum于2026年12月23日在模型卡上读取的内容，不构成法律意见。
+- <strong>三个设置细节会改变本地翻译的结果：提示格式、模型设计所针对的输入长度，以及占位符和标签的处理。</strong>以下内容来自“来源”中列出的模型卡和页面，于2026年12月23日读取。
+- **TranslateGemma：** Ollama页面要求一条用户消息，包含源语言和目标语言的名称与ISO代码，正文放在两个空行之后。Hugging Face模型卡给出的总输入上下文为2K个token，而Ollama页面列出128K窗口，因此请拆分长文档，并测试自己需要的长度。
+- **NLLB-200：** 模型卡称该模型以不超过512个token的输入训练，并非为文档级翻译设计，请逐句或逐段翻译。
+- **Hy-MT2：** 模型卡未描述默认系统提示，并为1.8B和7B模型推荐top_p 0.6、top_k 20、温度0.7和重复惩罚1.05。
+- **Qwen3.5：** 模型卡称该模型默认开启思考，并说明可通过聊天模板的`enable_thinking`设置关闭；PromptQuorum没有在Ollama中测试该设置。
+- **占位符和标签：** Localize指出LLM具有非确定性，可能错误处理占位符和HTML标签；翻译界面字符串后，请检查{username}之类的变量和每个标签是否完整保留。
+- 取决于模型。根据Hugging Face上的模型卡，Hy-MT2、Qwen3.5和Gemma 4带有Apache 2.0许可证标签，TranslateGemma使用Google的Gemma条款，PLaMo 3 Translate要求营收不超过10亿日元的商用先行注册，NLLB-200为CC-BY-NC 4.0。商用前请阅读许可证全文。
+- 日语方面，请在TranslateGemma之外测试PLaMo 3 Translate和Hy-MT2；前两者的模型卡列出日语，PLaMo 3 Translate还提供常体或敬体风格。韩语方面，Hy-MT2和PLaMo 3 Translate的模型卡列出韩语，Qwen3.5的模型卡称支持201种语言。请用20个真实句子对比，因为厂商给出的分数属于开发方报告。
+- 各模型设计所针对的输入长度不同。TranslateGemma模型卡给出的总输入上下文为2K个token，NLLB-200模型卡为每次输入512个token，因此请在段落或句子边界拆分长文档，分别翻译各部分。
+- [TranslateGemma发布说明（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55种语言对、示例语言
+- [Hy-MT2-7B模型卡（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — 许可证标签、语言、腾讯的说明、推理设置
+- [PLaMo 3 Translate 8B模型卡（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — 许可证条款、语言、格式
+- [PFN发布PLaMo 3 Translate（Innovatopia，日语）](https://innovatopia.jp/ai/ai-news/119896/) — 发布报道和PFN自己的对比
+- [Qwen3.5-9B模型卡（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0标签、201种语言、思考模式
+- [Ollama上的Qwen3.5](https://ollama.com/library/qwen3.5) — 标签和下载大小
+- [Gemma 4 31B模型卡（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — 许可证标签和语言说明
+- [Ollama上的Gemma 4](https://ollama.com/library/gemma4) — 标签
+- [NLLB-200 distilled 600M模型卡（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — 许可证、输入长度、局限
+- [MADLAD-400 3B模型卡（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — 许可证、语言、局限
+- [Rost Glukhov：Ollama上Hugo页面翻译质量](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 一位作者的英德测试
+- [Localize：适合翻译的LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 关于占位符和标签的说明
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por dónde empezar según el par de idiomas
+- Licencias y uso comercial
+- Formato del prompt, límites de contexto y marcadores
+- Opciones más recientes para probar junto a TranslateGemma y Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluido el japonés) y los modelos generalistas Qwen3.5 y Gemma 4; las licencias difieren, consulta la tabla de licencias
+- TranslateGemma se distribuye bajo los Términos de uso de Gemma; su ficha documenta un formato de prompt fijo con códigos de idioma ISO que conviene seguir. Los tamaños de descarga son las cifras de Ollama leídas por PromptQuorum el 23 de diciembre de 2026; consulta las páginas de los modelos por si 
+- **Hunyuan-MT-7B (Tencent)** — solo en Hugging Face (PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026); apunta a 33 idiomas, incluidas cinco lenguas de minorías étnicas; Tencent informa del primer puesto en 30 de las 31 categorías de idioma de WMT25 en las
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; la ficha del modelo enumera un repositorio GGUF para llama.cpp; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. La ficha lleva la etiqueta de licencia Apache 2.0 y presenta 33 idiomas (su tabla enum
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, con versiones GGUF (Q4_K_M) y MLX de 4 bits; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. Admite 53 idiomas, entre ellos japonés, inglés, coreano, alemán y chino, y la ficha
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (también `qwen3.5:27b`) — Ollama indica el 9B desde 6,6 GB y el 27B desde 17 GB según la versión; etiqueta de licencia Apache 2.0; la ficha del modelo declara 201 idiomas y dialectos. La ficha indica que el modelo razona por defecto (consulta la secci
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (también `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); etiqueta de licencia Apache 2.0; la ficha del modelo declara compatibilidad inmediata con más de 35 idiomas y preentrenamiento en más de 140 (dato del desarrollador). TranslateGemma 
+- Por dónde empezar según el par de idiomas
+- <strong>Para una primera prueba, elige candidatos cuya ficha de modelo mencione ambos idiomas; la tabla muestra puntos de partida según la cobertura de idiomas, no una clasificación de calidad.</strong> PromptQuorum leyó las fichas de los modelos el 23 de diciembre de 2026 y no realizó una comparaci
+- Un dato de terceros para inglés-alemán: en una prueba con Ollama de un único autor, publicada en 2025 antes de TranslateGemma, un modelo de Anthropic puntuó traducciones al alemán de páginas web Hugo. Mistral Small 3.1 24B obtuvo 8,5/10 y Qwen3 14B 8,0/10 en la primera página, y Qwen3 30B 9,0/10 en 
+- Inglés ↔ español / francés
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Ficha de Hy-MT2: alemán; una prueba de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chino citado en la ficha de Hy-MT2 y por Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fichas de PFN y Tencent: japonés
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fichas de Hy-MT2 y PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (no comercial), MADLAD-400
+- Fichas: 200 y 419 idiomas
+- Licencias y uso comercial
+- <strong>Las licencias de estos modelos van de Apache 2.0 a condiciones no comerciales; revisa la licencia antes de usar uno en el trabajo.</strong> La tabla resume lo que PromptQuorum leyó en las fichas de los modelos el 23 de diciembre de 2026; no es asesoramiento jurídico.
+- Etiqueta «gemma»; aceptar los términos de Google
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Comercial: registro si ingresos hasta 1000 M ¥
+- Ficha: no destinado a producción
+- Ficha: no evaluado para producción
+- Formato del prompt, límites de contexto y marcadores
+- <strong>Tres detalles de configuración pueden cambiar el resultado de una traducción local: el formato del prompt, la longitud de entrada para la que está pensado el modelo y lo que ocurre con los marcadores y las etiquetas.</strong> Los puntos siguientes proceden de las fichas de modelos y las pági
+- **TranslateGemma:** la página de Ollama espera un único mensaje de usuario con los nombres y códigos ISO de los idiomas de origen y destino, y el texto tras dos líneas en blanco. La ficha de Hugging Face indica un contexto de entrada total de 2K tokens, mientras que la página de Ollama muestra una v
+- **NLLB-200:** la ficha indica que el modelo se entrenó con entradas de como máximo 512 tokens y que no está diseñado para traducción a nivel de documento; traduce frase a frase o párrafo a párrafo.
+- **Hy-MT2:** la ficha no describe ningún prompt de sistema por defecto y recomienda, para los modelos 1,8B y 7B, top_p 0,6, top_k 20, temperatura 0,7 y penalización de repetición 1,05.
+- **Qwen3.5:** según la ficha, el modelo razona por defecto y describe cómo desactivarlo con el ajuste de plantilla de chat `enable_thinking`; PromptQuorum no probó ese ajuste en Ollama.
+- **Marcadores y etiquetas:** Localize señala que los LLM no son deterministas y pueden tratar mal los marcadores y las etiquetas HTML; tras traducir textos de interfaz, comprueba que cada variable como {username} y cada etiqueta se hayan conservado.
+- ¿Puedo usar modelos de traducción locales con fines comerciales?
+- Depende del modelo. Según sus fichas de Hugging Face, Hy-MT2, Qwen3.5 y Gemma 4 llevan la etiqueta de licencia Apache 2.0, TranslateGemma usa los términos Gemma de Google, PLaMo 3 Translate pide registro para uso comercial con ingresos de hasta 1000 millones de yenes, y NLLB-200 tiene licencia CC-BY
+- ¿Qué modelo local debería probar primero para japonés o coreano?
+- Para japonés, prueba PLaMo 3 Translate y Hy-MT2 junto a TranslateGemma; las fichas de los dos primeros mencionan el japonés, y PLaMo 3 Translate ofrece un estilo neutro o cortés. Para coreano, las fichas de Hy-MT2 y PLaMo 3 Translate mencionan el coreano, y la de Qwen3.5 declara 201 idiomas. Compara
+- ¿Por qué un texto largo sale cortado o incompleto?
+- Los modelos están pensados para longitudes de entrada distintas. La ficha de TranslateGemma indica un contexto de entrada total de 2K tokens y la de NLLB-200 512 tokens por entrada; divide los documentos largos por párrafos o frases y traduce las partes por separado.
+- [Anuncio de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de ejemplo
+- [Ficha del modelo Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — etiqueta de licencia, idiomas, afirmaciones de Tencent, ajustes de inferencia
+- [Ficha del modelo PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — condiciones de licencia, idiomas, formatos
+- [PFN publica PLaMo 3 Translate (Innovatopia, japonés)](https://innovatopia.jp/ai/ai-news/119896/) — informe del lanzamiento y comparación propia de PFN
+- [Ficha del modelo Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — etiqueta Apache 2.0, 201 idiomas, modo de razonamiento
+- [Qwen3.5 en Ollama](https://ollama.com/library/qwen3.5) — etiquetas y tamaños de descarga
+- [Ficha del modelo Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — etiqueta de licencia e idiomas declarados
+- [Gemma 4 en Ollama](https://ollama.com/library/gemma4) — etiquetas
+- [Ficha del modelo NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licencia, longitud de entrada, limitaciones
+- [Ficha del modelo MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licencia, idiomas, limitaciones
+- [Rost Glukhov: calidad de traducción de páginas Hugo en Ollama](https://glukhov.org/es/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — prueba inglés-alemán de un único autor
+- [Localize: mejores LLM para traducción](https://localizejs.com/articles/the-3-best-llms-for-translation) — notas sobre marcadores y etiquetas
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por onde começar conforme o par de idiomas
+- Formato do prompt, limites de contexto e marcadores
+- Opções mais recentes para testar ao lado de TranslateGemma e Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluindo japonês) e os modelos generalistas Qwen3.5 e Gemma 4; as licenças diferem, veja a tabela de licenças
+- O TranslateGemma é distribuído sob os Termos de Uso do Gemma; o model card documenta um formato de prompt fixo com códigos de idioma ISO, que convém seguir. Os tamanhos de download são os números do Ollama lidos pela PromptQuorum em 23 de dezembro de 2026; consulte as páginas dos modelos para ver mu
+- **Hunyuan-MT-7B (Tencent)** — apenas no Hugging Face (a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026); mira 33 idiomas, incluindo cinco línguas de minorias étnicas; a Tencent informa o primeiro lugar em 30 das 31 categorias de idioma do WMT25 em que par
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; o model card lista um repositório GGUF para llama.cpp; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. O card traz a tag de licença Apache 2.0 e apresenta 33 idiomas (sua tabela lista 38 entradas, i
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, com versões GGUF (Q4_K_M) e MLX de 4 bits; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. Aceita 53 idiomas, entre eles japonês, inglês, coreano, alemão e chinês, e o card ind
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (também `qwen3.5:27b`) — o Ollama indica o 9B a partir de 6,6 GB e o 27B a partir de 17 GB, conforme a versão; tag de licença Apache 2.0; o model card declara 201 idiomas e dialetos. O card diz que o modelo raciocina por padrão (veja a seção de config
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (também `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); tag de licença Apache 2.0; o model card declara suporte imediato a mais de 35 idiomas e pré-treinamento em mais de 140 (dado do desenvolvedor). O TranslateGemma continua baseado no Ge
+- Por onde começar conforme o par de idiomas
+- <strong>Para um primeiro teste, escolha candidatos cujo model card cite os dois idiomas; a tabela mostra pontos de partida pela cobertura de idiomas, não um ranking de qualidade.</strong> A PromptQuorum leu os model cards em 23 de dezembro de 2026 e não fez uma comparação de qualidade de tradução pr
+- Um dado de terceiros para inglês-alemão: em um teste com Ollama de um único autor, publicado em 2025 antes do TranslateGemma, um modelo da Anthropic pontuou traduções para o alemão de páginas de site Hugo. O Mistral Small 3.1 24B obteve 8,5/10 e o Qwen3 14B 8,0/10 na primeira página, e o Qwen3 30B 9
+- Inglês ↔ espanhol / francês
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Card do Hy-MT2: alemão; um teste de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinês citado no card do Hy-MT2 e pelo Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Cards da PFN e da Tencent: japonês
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Cards do Hy-MT2 e PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (não comercial), MADLAD-400
+- <strong>As licenças desses modelos vão de Apache 2.0 a termos não comerciais; confira a licença antes de usar um deles no trabalho.</strong> A tabela resume o que a PromptQuorum leu nos model cards em 23 de dezembro de 2026; não é aconselhamento jurídico.
+- Tag "gemma"; aceitar os termos do Google
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Comercial: registro se receita até ¥ 1 bi
+- Card: não liberado para produção
+- Card: não avaliado para produção
+- Formato do prompt, limites de contexto e marcadores
+- <strong>Três detalhes de configuração podem mudar o resultado de uma tradução local: o formato do prompt, o comprimento de entrada para o qual o modelo foi feito e o que acontece com marcadores e tags.</strong> Os pontos abaixo vêm dos model cards e das páginas citadas nas fontes, lidos em 23 de dez
+- **TranslateGemma:** a página do Ollama espera uma única mensagem do usuário com os nomes e códigos ISO dos idiomas de origem e destino, e o texto depois de duas linhas em branco. O card do Hugging Face indica um contexto de entrada total de 2K tokens, enquanto a página do Ollama mostra uma janela de
+- **NLLB-200:** o card diz que o modelo foi treinado com entradas de no máximo 512 tokens e que não foi projetado para tradução em nível de documento; traduza frase a frase ou parágrafo a parágrafo.
+- **Hy-MT2:** o card não descreve nenhum prompt de sistema padrão e recomenda, para os modelos 1,8B e 7B, top_p 0,6, top_k 20, temperatura 0,7 e penalidade de repetição 1,05.
+- **Qwen3.5:** segundo o card, o modelo raciocina por padrão e descreve como desativar isso com a configuração de template de chat `enable_thinking`; a PromptQuorum não testou essa configuração no Ollama.
+- **Marcadores e tags:** a Localize observa que LLMs não são determinísticos e podem tratar mal marcadores e tags HTML; depois de traduzir textos de interface, confira se cada variável como {username} e cada tag foram preservadas.
+- Posso usar modelos de tradução locais comercialmente?
+- Depende do modelo. Segundo seus cards no Hugging Face, Hy-MT2, Qwen3.5 e Gemma 4 trazem a tag de licença Apache 2.0, o TranslateGemma usa os termos Gemma do Google, o PLaMo 3 Translate pede registro para uso comercial com receita de até 1 bilhão de ienes, e o NLLB-200 é CC-BY-NC 4.0. Leia o texto da
+- Qual modelo local devo testar primeiro para japonês ou coreano?
+- Para japonês, teste o PLaMo 3 Translate e o Hy-MT2 ao lado do TranslateGemma; os cards dos dois primeiros citam o japonês, e o PLaMo 3 Translate oferece estilo neutro ou polido. Para coreano, os cards do Hy-MT2 e do PLaMo 3 Translate citam o coreano, e o do Qwen3.5 declara 201 idiomas. Compare 20 fr
+- Por que um texto longo sai cortado ou incompleto?
+- Os modelos são feitos para comprimentos de entrada diferentes. O card do TranslateGemma indica um contexto de entrada total de 2K tokens e o do NLLB-200 512 tokens por entrada; divida documentos longos em limites de parágrafo ou frase e traduza as partes separadamente.
+- [Anúncio do TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de exemplo
+- [Model card do Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — tag de licença, idiomas, alegações da Tencent, configurações de inferência
+- [Model card do PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — termos de licença, idiomas, formatos
+- [PFN lança o PLaMo 3 Translate (Innovatopia, japonês)](https://innovatopia.jp/ai/ai-news/119896/) — relato do lançamento e comparação própria da PFN
+- [Model card do Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — tag Apache 2.0, 201 idiomas, modo de raciocínio
+- [Qwen3.5 no Ollama](https://ollama.com/library/qwen3.5) — tags e tamanhos de download
+- [Model card do Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — tag de licença e idiomas declarados
+- [Gemma 4 no Ollama](https://ollama.com/library/gemma4) — tags
+- [Model card do NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licença, comprimento de entrada, limitações
+- [Model card do MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licença, idiomas, limitações
+- [Rost Glukhov: qualidade de tradução de páginas Hugo no Ollama](https://glukhov.org/pt/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — teste inglês-alemão de um único autor
+- [Localize: melhores LLMs para tradução](https://localizejs.com/articles/the-3-best-llms-for-translation) — observações sobre marcadores e tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- من أين تبدأ حسب زوج اللغات
+- التراخيص والاستخدام التجاري
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- خيارات أحدث للتجربة بجانب TranslateGemma وQwen3: Hy-MT2 (Tencent) وPLaMo 3 Translate (Preferred Networks، 53 لغة بينها اليابانية) والنموذجان العامان Qwen3.5 وGemma 4؛ والتراخيص مختلفة، راجع جدول التراخيص
+- يُوزَّع TranslateGemma بموجب شروط استخدام Gemma، وتوثّق بطاقته صيغة موجّه ثابتة تستخدم رموز اللغات ISO ويُفضَّل اتباعها. أحجام التنزيل أرقام Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026؛ راجع صفحات النماذج لمعرفة أي تغيير. تستخدم المقارنات المنشورة مجموعات اختبار مختلفة، لذا أجرِ دائمًا اختبارك
+- **Hunyuan-MT-7B (Tencent)** — على Hugging Face فقط (لم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026)؛ يستهدف 33 لغة بينها خمس لغات لأقليات عرقية؛ وتذكر Tencent أنه حلّ أولًا في 30 من 31 فئة لغوية شارك فيها في WMT25 (أرقام المطوّر). راجع شروط الترخيص في بطاقة النموذج قبل الاستخدام.
+- **Hy-MT2 1.8B وَ7B وَ30B-A3B (Tencent)** — على Hugging Face، وتذكر بطاقة النموذج مستودع GGUF لـ llama.cpp؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. تحمل البطاقة وسم الترخيص Apache 2.0 وتعرض 33 لغة (يضم جدولها 38 إدخالًا بينها متغيرات مثل الكانتونية والصينية التقليدية). وتفيد Tenc
+- **PLaMo 3 Translate 0.8B وَ2B وَ8B وَ31B (Preferred Networks)** — على Hugging Face، مع نسختي GGUF (Q4_K_M) وMLX بدقة 4 بت؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. يدعم 53 لغة بينها اليابانية والإنجليزية والكورية والألمانية والصينية، وتذكر البطاقة خيار أسلوب عادي أو مهذّب لمخرجات
+- **Qwen3.5 من 0.8B إلى 35B** — `ollama run qwen3.5:9b` (وكذلك `qwen3.5:27b`) — تذكر Ollama أن النموذج 9B يبدأ من 6.6 GB وأن 27B يبدأ من 17 GB بحسب الإصدار؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج 201 لغة ولهجة. وتقول البطاقة إن النموذج يفكّر افتراضيًا (راجع قسم الإعداد).
+- **Gemma 4 E2B وَE4B وَ12B وَ26B-A4B وَ31B** — `ollama run gemma4:e4b` (وكذلك `gemma4:12b` وَ`gemma4:26b` وَ`gemma4:31b`)؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج دعمًا جاهزًا لأكثر من 35 لغة وتدريبًا مسبقًا على أكثر من 140 (أرقام المطوّر). ما زال TranslateGemma مبنيًا على Gemma 3، ولم تجد Prompt
+- من أين تبدأ حسب زوج اللغات
+- <strong>في أول اختبار، اختر مرشحين تذكر بطاقة نموذج كلٍّ منهم اللغتين معًا؛ يعرض الجدول نقاط بداية بحسب التغطية اللغوية، وليس ترتيبًا للجودة.</strong> قرأت PromptQuorum بطاقات النماذج في 23 ديسمبر 2026 ولم تُجرِ مقارنة خاصة بها لجودة الترجمة لهذا الجدول.
+- نقطة بيانات من طرف ثالث للإنجليزية-الألمانية: في اختبار Ollama لمؤلف واحد نُشر في 2025، قبل ظهور TranslateGemma، قيّم نموذج من Anthropic ترجمات ألمانية لصفحات موقع Hugo. حصل Mistral Small 3.1 24B على 8.5/10 وQwen3 14B على 8.0/10 في الصفحة الأولى، وحصل Qwen3 30B على 9.0/10 في الصفحة الثانية، فتغيّر ا
+- الإنجليزية ↔ الإسبانية/الفرنسية
+- TranslateGemma 12B وQwen3.5 9B
+- منشور Google يذكر اللغتين؛ Qwen: 201 لغة
+- Hy-MT2 7B وMistral Small 3.1 24B وQwen3 14B
+- بطاقة Hy-MT2 تذكر الألمانية؛ اختبار 2025
+- Hy-MT2 7B وTranslateGemma 12B وQwen3.5 9B
+- الصينية في بطاقة Hy-MT2 ومنشور Google
+- PLaMo 3 Translate 8B وHy-MT2 7B
+- بطاقتا PFN وTencent تذكران اليابانية
+- Hy-MT2 7B وPLaMo 3 Translate 8B وQwen3.5 9B
+- بطاقتا Hy-MT2 وPLaMo تذكران الكورية
+- NLLB-200 (غير تجاري) وMADLAD-400
+- التراخيص والاستخدام التجاري
+- <strong>تتراوح تراخيص هذه النماذج بين Apache 2.0 وشروط غير تجارية، فراجع الترخيص قبل استخدام أيٍّ منها في العمل.</strong> يلخص الجدول ما قرأته PromptQuorum في بطاقات النماذج في 23 ديسمبر 2026، وهو ليس استشارة قانونية.
+- الوسم "gemma"؛ يجب قبول شروط Google
+- تجاري: تسجيل إن كانت الإيرادات حتى مليار ين
+- البطاقة: غير مُصدَر للنشر الإنتاجي
+- البطاقة: لم يُقيَّم للاستخدام الإنتاجي
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- <strong>ثلاثة تفاصيل في الإعداد قد تغيّر نتيجة الترجمة المحلية: صيغة الموجّه، وطول المدخلات الذي صُمّم له النموذج، وما يحدث للعناصر النائبة والوسوم.</strong> النقاط التالية مأخوذة من بطاقات النماذج والصفحات المذكورة في المصادر، وقد قُرئت في 23 ديسمبر 2026.
+- **TranslateGemma:** تتوقع صفحة Ollama رسالة مستخدم واحدة تتضمن اسمي لغتي المصدر والهدف ورمزيهما حسب ISO، ويأتي النص بعد سطرين فارغين. وتذكر بطاقة Hugging Face سياق إدخال إجماليًا قدره 2K رمز، بينما تعرض صفحة Ollama نافذة 128K، فقسّم المستندات الطويلة واختبر الطول الذي تحتاجه.
+- **NLLB-200:** تذكر البطاقة أن النموذج دُرّب على مدخلات لا تزيد على 512 رمزًا وأنه غير مصمم للترجمة على مستوى المستند، فترجم جملة جملة أو فقرة فقرة.
+- **Hy-MT2:** لا تصف البطاقة موجّه نظام افتراضيًا، وتوصي للنموذجين 1.8B وَ7B بقيم top_p 0.6 وَtop_k 20 وَدرجة حرارة 0.7 وعقوبة تكرار 1.05.
+- **Qwen3.5:** تقول البطاقة إن النموذج يفكّر افتراضيًا وتصف إيقاف التفكير عبر إعداد قالب المحادثة `enable_thinking`؛ ولم تختبر PromptQuorum هذا الإعداد في Ollama.
+- **العناصر النائبة والوسوم:** تشير Localize إلى أن نماذج LLM غير حتمية وقد تتعامل خطأً مع العناصر النائبة ووسوم HTML؛ فبعد ترجمة نصوص الواجهة تحقق من بقاء كل متغيّر مثل {username} وكل وسم.
+- هل يمكنني استخدام نماذج الترجمة المحلية تجاريًا؟
+- يعتمد ذلك على النموذج. بحسب بطاقاتها على Hugging Face، تحمل Hy-MT2 وQwen3.5 وGemma 4 وسم الترخيص Apache 2.0، ويستخدم TranslateGemma شروط Gemma من Google، ويطلب PLaMo 3 Translate التسجيل للاستخدام التجاري عند إيرادات حتى مليار ين، وترخيص NLLB-200 هو CC-BY-NC 4.0. اقرأ نص الترخيص قبل أي استخدام تجاري.
+- أي نموذج محلي أجرّبه أولًا للغة اليابانية أو الكورية؟
+- للغة اليابانية، جرّب PLaMo 3 Translate وHy-MT2 بجانب TranslateGemma؛ فبطاقتا الأولين تذكران اليابانية، ويتيح PLaMo 3 Translate أسلوبًا عاديًا أو مهذّبًا. وللغة الكورية، تذكر بطاقتا Hy-MT2 وPLaMo 3 Translate الكورية، وتذكر بطاقة Qwen3.5 أنه يدعم 201 لغة. قارن 20 جملة حقيقية، لأن درجات الشركات هي أرقا
+- لماذا يخرج النص الطويل مقطوعًا أو ناقصًا؟
+- تختلف النماذج في طول المدخلات الذي صُمّمت له. تذكر بطاقة TranslateGemma سياق إدخال إجماليًا قدره 2K رمز وتذكر بطاقة NLLB-200 512 رمزًا لكل مدخل، فقسّم المستندات الطويلة عند حدود الفقرات أو الجمل وترجم الأجزاء منفصلة.
+- [إعلان TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 زوج لغات واللغات المذكورة كأمثلة
+- [بطاقة نموذج Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — وسم الترخيص واللغات وما أعلنته Tencent وإعدادات الاستدلال
+- [بطاقة نموذج PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — شروط الترخيص واللغات والصيغ
+- [PFN تُصدر PLaMo 3 Translate (Innovatopia، باليابانية)](https://innovatopia.jp/ai/ai-news/119896/) — تقرير الإصدار ومقارنة PFN نفسها
+- [بطاقة نموذج Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — وسم Apache 2.0 و201 لغة ووضع التفكير
+- [Qwen3.5 على Ollama](https://ollama.com/library/qwen3.5) — الوسوم وأحجام التنزيل
+- [بطاقة نموذج Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — وسم الترخيص واللغات المعلنة
+- [Gemma 4 على Ollama](https://ollama.com/library/gemma4) — الوسوم
+- [بطاقة نموذج NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — الترخيص وطول المدخلات والقيود
+- [بطاقة نموذج MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — الترخيص واللغات والقيود
+- [Rost Glukhov: جودة ترجمة صفحات Hugo على Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — اختبار إنجليزي-ألماني لمؤلف واحد
+- [Localize: أفضل نماذج LLM للترجمة](https://localizejs.com/articles/the-3-best-llms-for-translation) — ملاحظات حول العناصر النائبة والوسوم
+- 로컬 번역 LLM 추천 2026 | Prompt Bites
+- 번역에 가장 좋은 로컬 LLM은? TranslateGemma, Qwen3.5, Hy-MT2, PLaMo 3를 언어 쌍과 라이선스로 비교하고 직접 테스트하는 방법을 안내합니다.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- TranslateGemma, Qwen3와 함께 시험해 볼 새 선택지로 Hy-MT2(Tencent), PLaMo 3 Translate(Preferred Networks, 일본어를 포함한 53개 언어), 범용 모델 Qwen3.5와 Gemma 4가 있으며 라이선스가 서로 다르므로 라이선스 표를 확인하십시오
+- TranslateGemma는 Gemma 이용 약관에 따라 배포되며, 모델 카드에는 ISO 언어 코드를 사용하는 고정 프롬프트 형식이 기재되어 있으므로 더 나은 결과를 위해 이를 따르십시오. 다운로드 크기는 2026년 12월 23일에 PromptQuorum이 읽은 Ollama 표기 값입니다. 변경 여부는 모델 페이지에서 확인하십시오. 공개된 비교는 테스트 세트가 서로 다르므로, 결정하기 전에 반드시 직접 가진 샘플로 테스트하십시오.
+- **Hunyuan-MT-7B(Tencent)** — Hugging Face에서만 제공(PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못함). 소수민족 언어 5개를 포함한 33개 언어를 대상으로 하며, Tencent는 참가한 WMT25 31개 언어 범주 중 30개에서 1위를 했다고 보고합니다(개발사 보고 수치). 사용 전에 모델 카드에서 라이선스 조건을 확인하십시오.
+- **Hy-MT2 1.8B, 7B, 30B-A3B(Tencent)** — Hugging Face에서 제공되며 모델 카드에 llama.cpp용 GGUF 저장소가 올라 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 카드의 라이선스 태그는 Apache 2.0이고 33개 언어를 소개합니다(표에는 광둥어, 중국어 번체 같은 변형을 포함해 38개 항목이 있습니다). Tencent는 7B와 30B-A3B 모델이 빠른 사고 모드에서 DeepSeek-V4-Pro와 Kimi K2.6을 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B(Preferred Networks)** — Hugging Face에서 제공되며 GGUF(Q4_K_M)와 MLX 4비트 빌드가 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 일본어, 영어, 한국어, 독일어, 중국어를 포함한 53개 언어를 지원하며, 카드에는 일본어 출력의 평서체 또는 존댓말 선택지가 적혀 있습니다. 라이선스는 PLaMo Community License입니다(라이선스 표 참조). Inno
+- **Qwen3.5 0.8B~35B** — `ollama run qwen3.5:9b`(`qwen3.5:27b`도 있음) — Ollama는 빌드에 따라 9B를 6.6 GB부터, 27B를 17 GB부터로 표시합니다. 라이선스 태그는 Apache 2.0이고 모델 카드는 201개 언어와 방언을 내세웁니다. 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작합니다(설정 절 참조).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b`(`gemma4:12b`, `gemma4:26b`, `gemma4:31b`도 있음). 라이선스 태그는 Apache 2.0이고, 모델 카드는 35개 이상 언어를 기본 지원하며 140개 이상으로 사전 학습했다고 합니다(개발사 보고 수치). TranslateGemma는 여전히 Gemma 3 기반이며, PromptQuorum은 2026년 12월 23일에 Ollama 페이지에서 Gemma 4 기반 TranslateGemma 태
+- <strong>첫 테스트에서는 모델 카드에 두 언어가 모두 적힌 후보를 고르십시오. 표는 언어 지원 범위에 따른 시작점이며 품질 순위가 아닙니다.</strong> PromptQuorum은 2026년 12월 23일에 모델 카드를 읽었고, 이 표를 위해 자체 번역 품질 비교는 하지 않았습니다.
+- 영어-독일어에 대한 제3자 데이터로, TranslateGemma가 나오기 전인 2025년에 공개된 한 저자의 Ollama 테스트에서 Anthropic 모델이 Hugo 웹사이트 페이지의 독일어 번역을 채점했습니다. 첫 페이지에서는 Mistral Small 3.1 24B가 8.5/10, Qwen3 14B가 8.0/10이었고 두 번째 페이지에서는 Qwen3 30B가 9.0/10이어서 페이지에 따라 순위가 바뀌었습니다.
+- 한국어 사용자의 실제 설정 사례로, 2026년 4월 28일에 게시된 한국어 가이드(Tilnote)는 Windows용 번역 앱 LocalTranslator를 LM Studio에 연결하고 google/gemma-4-e4b 모델을 쓰도록 안내하며, 이 모델의 다운로드 용량을 6.33GB로 적었습니다. 이는 설치 안내이며 번역 품질 평가가 아닙니다.
+- TranslateGemma 12B, Qwen3.5 9B
+- Google 글에 둘 다 있음, Qwen은 201개 언어
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 카드에 독일어, 2025년 테스트 1건
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2와 PLaMo 카드에 한국어, Qwen은 201개 언어
+- NLLB-200(비상업), MADLAD-400
+- <strong>이 모델들의 라이선스는 Apache 2.0부터 비상업 조건까지 다양하므로 업무에 쓰기 전에 라이선스를 확인하십시오.</strong> 표는 PromptQuorum이 2026년 12월 23일에 모델 카드에서 읽은 내용을 요약한 것이며 법률 자문이 아닙니다.
+- 태그 "gemma", Google 약관에 동의해야 다운로드
+- <strong>로컬 번역 결과는 프롬프트 형식, 모델이 예상하는 입력 길이, 자리표시자와 태그 처리라는 세 가지 설정에 따라 달라질 수 있습니다.</strong> 아래 내용은 출처에 적은 모델 카드와 페이지에서 2026년 12월 23일에 읽은 것입니다.
+- **TranslateGemma:** Ollama 페이지는 원문과 번역문 언어의 이름 및 ISO 코드가 들어간 사용자 메시지 하나를 예상하며, 본문은 빈 줄 두 개 뒤에 둡니다. Hugging Face 카드는 총 입력 컨텍스트를 2K 토큰으로 적고 Ollama 페이지는 128K 창을 표시하므로, 긴 문서는 나누고 필요한 길이로 시험하십시오.
+- **NLLB-200:** 카드에 따르면 이 모델은 최대 512토큰 입력으로 학습되었고 문서 수준 번역용으로 설계되지 않았으므로, 문장 또는 문단 단위로 번역하십시오.
+- **Hy-MT2:** 카드에는 기본 시스템 프롬프트가 설명되어 있지 않으며, 1.8B와 7B 모델에는 top_p 0.6, top_k 20, 온도 0.7, 반복 페널티 1.05를 권장합니다.
+- **Qwen3.5:** 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작하며, 채팅 템플릿의 `enable_thinking` 설정으로 끄는 방법이 설명되어 있습니다. PromptQuorum은 이 설정을 Ollama에서 시험하지 않았습니다.
+- **자리표시자와 태그:** Localize는 LLM이 비결정적이어서 자리표시자와 HTML 태그를 잘못 처리할 수 있다고 지적합니다. UI 문자열을 번역한 뒤에는 {username} 같은 변수와 태그가 모두 남아 있는지 확인하십시오.
+- 로컬 번역 모델을 상업적으로 사용할 수 있습니까?
+- 모델에 따라 다릅니다. Hugging Face 카드에 따르면 Hy-MT2, Qwen3.5, Gemma 4는 Apache 2.0 라이선스 태그가 있고, TranslateGemma는 Google의 Gemma 약관을 쓰며, PLaMo 3 Translate는 매출 10억 엔 이하의 상업적 사용에 등록을 요구하고, NLLB-200은 CC-BY-NC 4.0입니다. 상업적으로 쓰기 전에 라이선스 전문을 읽으십시오.
+- 일본어나 한국어에는 어떤 로컬 모델을 먼저 시험해야 합니까?
+- 일본어는 TranslateGemma와 함께 PLaMo 3 Translate와 Hy-MT2를 시험하십시오. 앞의 두 모델 카드에는 일본어가 적혀 있고 PLaMo 3 Translate는 평서체 또는 존댓말 스타일을 제공합니다. 한국어는 Hy-MT2와 PLaMo 3 Translate 카드에 한국어가 적혀 있고 Qwen3.5 카드는 201개 언어를 내세웁니다. 각 업체의 점수는 개발사 보고 수치이므로 실제 문장 20개로 비교하십시오.
+- 긴 글의 번역이 잘리거나 불완전하게 나오는 이유는 무엇입니까?
+- 모델마다 예상하는 입력 길이가 다릅니다. TranslateGemma 카드는 총 입력 컨텍스트를 2K 토큰, NLLB-200 카드는 입력당 512토큰으로 적고 있으므로, 긴 문서는 문단이나 문장 경계에서 나누어 부분별로 번역하십시오.
+- [TranslateGemma 발표(Google 한국어)](https://blog.google/intl/ko-kr/company-news/technology/translategemma/) — 55개 언어 쌍, 예시 언어
+- [Hy-MT2-7B 모델 카드(Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — 라이선스 태그, 언어, Tencent의 보고, 추론 설정
+- [PLaMo 3 Translate 8B 모델 카드(Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — 라이선스 조건, 언어, 형식
+- [PFN, PLaMo 3 Translate 공개(Innovatopia, 일본어)](https://innovatopia.jp/ai/ai-news/119896/) — 공개 보도와 PFN의 자체 비교
+- [Qwen3.5-9B 모델 카드(Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 태그, 201개 언어, 사고 모드
+- [Ollama의 Qwen3.5](https://ollama.com/library/qwen3.5) — 태그와 다운로드 크기
+- [Gemma 4 31B 모델 카드(Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — 라이선스 태그와 언어 지원 설명
+- [Ollama의 Gemma 4](https://ollama.com/library/gemma4) — 태그
+- [NLLB-200 distilled 600M 모델 카드(Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — 라이선스, 입력 길이, 한계
+- [MADLAD-400 3B 모델 카드(Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — 라이선스, 언어, 한계
+- [Rost Glukhov: Ollama에서 Hugo 페이지 번역 품질](https://glukhov.org/ko/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 한 저자의 영어-독일어 테스트
+- [Tilnote: LocalTranslator와 LM Studio 설치 가이드](https://tilnote.io/pages/69f01394738aebedfc2c88ed) — 한국어 로컬 번역 설정 사례(2026년 4월)
+- [Localize: 번역에 적합한 LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 자리표시자와 태그에 관한 지적
+
+## 2026-12-22 (vs origin/main)
+- Which local LLM translates best? TranslateGemma, Qwen3.5, Hy-MT2 and PLaMo 3 Translate by language pair and licence, plus a test on your own text.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Where to Start by Language Pair
+- Licences and Commercial Use
+- Prompt Format, Context Limits and Placeholders
+- Newer options to test next to TranslateGemma and Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 languages including Japanese) and the general models Qwen3.5 and Gemma 4; licences differ, see the licence table
+- TranslateGemma is distributed under the Gemma Terms of Use, and its model card documents a fixed prompt format with ISO language codes that you should follow for best results. Download sizes are the Ollama figures PromptQuorum read on 23 December 2026; check the model pages for changes. Published co
+- **Hunyuan-MT-7B (Tencent)** — Hugging Face only (PromptQuorum found no Ollama library page on 23 December 2026); targets 33 languages including five ethnic minority languages; Tencent reports first place in 30 of the 31 WMT25 language categories it entered (developer-reported). Check the licence ter
+- **Hy-MT2 1.8B, 7B, 30B-A3B (Tencent)** — Hugging Face, with a GGUF repository listed on the model card for llama.cpp; PromptQuorum found no Ollama library page on 23 December 2026. The card carries an Apache 2.0 licence tag and introduces 33 languages (its table lists 38 entries, including variants 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, with GGUF (Q4_K_M) and MLX 4-bit builds; PromptQuorum found no Ollama library page on 23 December 2026. It supports 53 languages including Japanese, English, Korean, German and Chinese, and the card lists a plain or polite 
+- **Qwen3.5 0.8B to 35B** — `ollama run qwen3.5:9b` (also `qwen3.5:27b`) — Ollama lists the 9B from 6.6 GB and the 27B from 17 GB, depending on the build; Apache 2.0 licence tag; the model card claims 201 languages and dialects. The card says the model thinks by default (see the setup section).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (also `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Apache 2.0 licence tag; the model card claims 35+ supported languages without extra training and pre-training on 140+ (developer-reported). TranslateGemma is still built on Gemma 3, and
+- Where to Start by Language Pair
+- <strong>For a first test, pick candidates whose model card lists both languages; the table shows starting points based on language coverage, not a quality ranking.</strong> PromptQuorum read the model cards on 23 December 2026 and did not run its own translation-quality comparison for this table.
+- One third-party data point for English to German: in a single-author Ollama test published in 2025, before TranslateGemma existed, an Anthropic model rated German translations of Hugo website pages. Mistral Small 3.1 24B scored 8.5/10 and Qwen3 14B 8.0/10 on the first page, while Qwen3 30B scored 9.
+- English ↔ Spanish / French
+- TranslateGemma 12B, Qwen3.5 9B
+- Google post names both; Qwen: 201 languages
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 card lists German; one 2025 test
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinese listed on Hy-MT2 card and Google post
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- PFN and Tencent cards list Japanese
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2 and PLaMo cards list Korean; Qwen: 201 languages
+- NLLB-200 (non-commercial), MADLAD-400
+- Cards: 200 and 419 languages
+- Licences and Commercial Use
+- <strong>Licences range from Apache 2.0 to non-commercial terms across these models, so check the licence before using one at work.</strong> The table summarises what PromptQuorum read on the model cards on 23 December 2026; it is not legal advice.
+- Licence tag "gemma"; accept Google\'s terms to download
+- Commercial: register if revenue is ¥1 bn or less
+- Card: not released for production deployment
+- Card: not assessed for production use cases
+- Prompt Format, Context Limits and Placeholders
+- <strong>Three setup details can change a local translation result: the prompt format, the input length a model was built for and what happens to placeholders and tags.</strong> The points below come from the model cards and pages named in Sources, read on 23 December 2026.
+- **TranslateGemma:** the Ollama page expects one user message with the source and target language names and ISO codes, and the text after two blank lines. The Hugging Face card states a total input context of 2K tokens, while the Ollama page lists a 128K window, so split long documents and test the l
+- **NLLB-200:** the card says the model was trained with inputs of at most 512 tokens and is not designed for document-level translation, so translate sentence by sentence or paragraph by paragraph.
+- **Hy-MT2:** the card describes no default system prompt and recommends top_p 0.6, top_k 20, temperature 0.7 and repetition penalty 1.05 on its 1.8B and 7B variants.
+- **Qwen3.5:** the card says the model thinks by default and describes turning thinking off with the `enable_thinking` chat-template setting; PromptQuorum did not test that setting in Ollama.
+- **Placeholders and tags:** Localize notes that LLM output can differ between runs and that placeholders and HTML tags may be handled wrongly; after translating UI strings, check that every variable such as {username} and every tag survived.
+- Can I use local translation models commercially?
+- It depends on the model. According to their Hugging Face cards, Hy-MT2, Qwen3.5 and Gemma 4 carry an Apache 2.0 licence tag, TranslateGemma uses Google\'s Gemma terms, PLaMo 3 Translate asks for registration for commercial use at revenue of 1 billion yen or less, and NLLB-200 is CC-BY-NC 4.0. Read t
+- Which local model should I test first for Japanese or Korean?
+- For Japanese, test PLaMo 3 Translate and Hy-MT2 next to TranslateGemma; the model cards of the first two list Japanese, and PLaMo 3 Translate offers a plain or polite style. For Korean, the Hy-MT2 and PLaMo 3 Translate cards list Korean, and the Qwen3.5 card claims 201 languages. Compare 20 real sen
+- Why does a long text come out cut off or incomplete?
+- Models differ in the input length they were built for. The TranslateGemma card states a total input context of 2K tokens and the NLLB-200 card 512 tokens per input, so split long documents at paragraph or sentence boundaries and translate the parts separately.
+- [TranslateGemma announcement (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 language pairs, example languages
+- [Hy-MT2-7B model card (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — licence tag, languages, Tencent\'s claims, inference settings
+- [PLaMo 3 Translate 8B model card (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — licence terms, languages, formats
+- [PFN releases PLaMo 3 Translate (Innovatopia, Japanese)](https://innovatopia.jp/ai/ai-news/119896/) — release report and PFN\'s own comparison
+- [Qwen3.5-9B model card (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 licence tag, 201 languages, thinking mode
+- [Qwen3.5 on Ollama](https://ollama.com/library/qwen3.5) — tags and download sizes
+- [Gemma 4 31B model card (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — licence tag and language claims
+- [Gemma 4 on Ollama](https://ollama.com/library/gemma4) — tags
+- [NLLB-200 distilled 600M model card (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, input length, limitations
+- [MADLAD-400 3B model card (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, languages, limitations
+- [Rost Glukhov: Hugo page translation quality on Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — single-author English-to-German test
+- [Localize: best LLMs for translation](https://localizejs.com/articles/the-3-best-llms-for-translation) — notes on placeholders and tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Wo Sie je Sprachpaar anfangen
+- Lizenzen und kommerzielle Nutzung
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- Neuere Optionen neben TranslateGemma und Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 Sprachen einschließlich Japanisch) sowie die allgemeinen Modelle Qwen3.5 und Gemma 4; die Lizenzen unterscheiden sich, siehe Lizenztabelle
+- TranslateGemma steht unter den Gemma-Nutzungsbedingungen; die Modellkarte beschreibt ein festes Prompt-Format mit ISO-Sprachcodes, das Sie für beste Ergebnisse befolgen sollten. Die Download-Größen sind die Ollama-Angaben, die PromptQuorum am 23. Dezember 2026 gelesen hat; prüfen Sie die Modellseite
+- **Hunyuan-MT-7B (Tencent)** — nur auf Hugging Face (PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite); zielt auf 33 Sprachen einschließlich fünf Minderheitensprachen; Tencent gibt den ersten Platz in 30 von 31 teilgenommenen WMT25-Sprachkategorien an (Herstellerangabe). Prüfen Si
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; auf der Modellkarte ist ein GGUF-Repository für llama.cpp aufgeführt. PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Die Karte trägt das Lizenz-Tag Apache 2.0 und nennt 33 Sprachen (ihre Tabelle führt 38 Einträge, darunter
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, mit GGUF- (Q4_K_M) und MLX-4-Bit-Varianten; PromptQuorum fand am 23. Dezember 2026 keine Ollama-Bibliotheksseite. Es unterstützt 53 Sprachen, darunter Japanisch, Englisch, Koreanisch, Deutsch und Chinesisch; die Karte nennt
+- **Qwen3.5 0,8B bis 35B** — `ollama run qwen3.5:9b` (auch `qwen3.5:27b`) — Ollama nennt je nach Build ab 6,6 GB für das 9B und ab 17 GB für das 27B; Lizenz-Tag Apache 2.0; die Modellkarte nennt 201 Sprachen und Dialekte. Laut Karte denkt das Modell standardmäßig (siehe Abschnitt zur Einrichtung).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (auch `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); Lizenz-Tag Apache 2.0; die Modellkarte nennt Unterstützung für 35+ Sprachen ab Werk und Vortraining auf 140+ (Herstellerangabe). TranslateGemma basiert weiterhin auf Gemma 3; PromptQuor
+- Wo Sie je Sprachpaar anfangen
+- <strong>Wählen Sie für einen ersten Test Kandidaten, deren Modellkarte beide Sprachen nennt; die Tabelle zeigt Startpunkte nach Sprachabdeckung, keine Qualitätsrangfolge.</strong> PromptQuorum las die Modellkarten am 23. Dezember 2026 und führte für diese Tabelle keinen eigenen Qualitätsvergleich du
+- Ein Drittanbieter-Datenpunkt für Englisch-Deutsch: In einem Ollama-Test eines einzelnen Autors aus dem Jahr 2025, vor TranslateGemma, bewertete ein Anthropic-Modell deutsche Übersetzungen von Webseiten. Mistral Small 3.1 24B erhielt auf der ersten Seite 8,5/10 und Qwen3 14B 8,0/10, Qwen3 30B auf der
+- Englisch ↔ Spanisch / Französisch
+- TranslateGemma 12B, Qwen3.5 9B
+- Google nennt beide; Qwen: 201 Sprachen
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2-Karte nennt Deutsch; ein Test von 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinesisch auf Hy-MT2-Karte und im Google-Beitrag
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Karten von PFN und Tencent nennen Japanisch
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Karten von Hy-MT2 und PLaMo nennen Koreanisch; Qwen: 201 Sprachen
+- NLLB-200 (nicht kommerziell), MADLAD-400
+- Karten: 200 und 419 Sprachen
+- Lizenzen und kommerzielle Nutzung
+- <strong>Die Lizenzen reichen bei diesen Modellen von Apache 2.0 bis zu nicht kommerziellen Bedingungen; prüfen Sie die Lizenz, bevor Sie ein Modell beruflich einsetzen.</strong> Die Tabelle fasst zusammen, was PromptQuorum am 23. Dezember 2026 auf den Modellkarten las; sie ist keine Rechtsberatung.
+- Gemma-Nutzungsbedingungen
+- Tag „gemma“; Google-Bedingungen vor Download zustimmen
+- Kommerziell: Registrierung bei Umsatz bis 1 Mrd. ¥
+- Karte: nicht für den Produktiveinsatz freigegeben
+- Karte: nicht für Produktiveinsatz bewertet
+- Prompt-Format, Kontextgrenzen und Platzhalter
+- <strong>Drei Einrichtungsdetails können das Ergebnis einer lokalen Übersetzung verändern: das Prompt-Format, die Eingabelänge, für die ein Modell ausgelegt ist, und der Umgang mit Platzhaltern und Tags.</strong> Die folgenden Punkte stammen von den Modellkarten und Seiten aus den Quellen, gelesen am
+- **TranslateGemma:** Die Ollama-Seite erwartet eine Nutzernachricht mit Namen und ISO-Codes von Quell- und Zielsprache und dem Text nach zwei Leerzeilen. Die Hugging-Face-Karte nennt einen gesamten Eingabekontext von 2K Token, die Ollama-Seite dagegen ein 128K-Fenster; teilen Sie lange Dokumente und 
+- **NLLB-200:** Laut Karte wurde das Modell mit Eingaben von höchstens 512 Token trainiert und ist nicht für Übersetzungen auf Dokumentebene ausgelegt; übersetzen Sie daher satz- oder absatzweise.
+- **Hy-MT2:** Die Karte beschreibt keinen Standard-System-Prompt und empfiehlt für die Modelle 1,8B und 7B top_p 0,6, top_k 20, Temperatur 0,7 und Repetition Penalty 1,05.
+- **Qwen3.5:** Laut Karte denkt das Modell standardmäßig und lässt sich über die Chat-Template-Einstellung `enable_thinking` ausschalten; PromptQuorum hat diese Einstellung in Ollama nicht getestet.
+- **Platzhalter und Tags:** Localize weist darauf hin, dass LLMs nicht deterministisch sind und Platzhalter sowie HTML-Tags fehlerhaft behandeln können; prüfen Sie nach der Übersetzung von UI-Texten, ob jede Variable wie {username} und jedes Tag erhalten blieb.
+- Darf ich lokale Übersetzungsmodelle kommerziell nutzen?
+- Das hängt vom Modell ab. Laut ihren Hugging-Face-Karten tragen Hy-MT2, Qwen3.5 und Gemma 4 das Lizenz-Tag Apache 2.0, TranslateGemma steht unter Googles Gemma-Bedingungen, PLaMo 3 Translate verlangt für kommerzielle Nutzung bei bis zu 1 Milliarde Yen Umsatz eine Registrierung, und NLLB-200 steht unt
+- Welches lokale Modell sollte ich für Japanisch oder Koreanisch zuerst testen?
+- Testen Sie für Japanisch PLaMo 3 Translate und Hy-MT2 neben TranslateGemma; die Karten der ersten beiden nennen Japanisch, und PLaMo 3 Translate bietet einen neutralen oder höflichen Stil. Für Koreanisch nennen die Karten von Hy-MT2 und PLaMo 3 Translate Koreanisch, und die Qwen3.5-Karte nennt 201 S
+- Warum wird ein langer Text abgeschnitten oder unvollständig übersetzt?
+- Modelle sind für unterschiedliche Eingabelängen ausgelegt. Die TranslateGemma-Karte nennt einen gesamten Eingabekontext von 2K Token, die NLLB-200-Karte 512 Token pro Eingabe; teilen Sie lange Dokumente an Absatz- oder Satzgrenzen und übersetzen Sie die Teile getrennt.
+- [TranslateGemma-Ankündigung (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 Sprachpaare, Beispielsprachen
+- [Hy-MT2-7B-Modellkarte (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — Lizenz-Tag, Sprachen, Angaben von Tencent, Inferenz-Einstellungen
+- [PLaMo-3-Translate-8B-Modellkarte (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — Lizenzbedingungen, Sprachen, Formate
+- [PFN veröffentlicht PLaMo 3 Translate (Innovatopia, Japanisch)](https://innovatopia.jp/ai/ai-news/119896/) — Veröffentlichungsbericht und eigener Vergleich von PFN
+- [Qwen3.5-9B-Modellkarte (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Lizenz-Tag Apache 2.0, 201 Sprachen, Denkmodus
+- [Qwen3.5 auf Ollama](https://ollama.com/library/qwen3.5) — Tags und Download-Größen
+- [Gemma-4-31B-Modellkarte (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — Lizenz-Tag und Sprachangaben
+- [Gemma 4 auf Ollama](https://ollama.com/library/gemma4) — Tags
+- [NLLB-200-distilled-600M-Modellkarte (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — Lizenz, Eingabelänge, Einschränkungen
+- [MADLAD-400-3B-Modellkarte (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — Lizenz, Sprachen, Einschränkungen
+- [Rost Glukhov: Übersetzungsqualität von Hugo-Seiten auf Ollama](https://glukhov.org/de/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — Englisch-Deutsch-Test eines einzelnen Autors
+- [Localize: beste LLMs für Übersetzung](https://localizejs.com/articles/the-3-best-llms-for-translation) — Hinweise zu Platzhaltern und Tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Par où commencer selon la paire de langues
+- Licences et usage commercial
+- Format du prompt, limites de contexte et variables
+- Options plus récentes à tester à côté de TranslateGemma et Qwen3 : Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 langues dont le japonais) et les modèles généralistes Qwen3.5 et Gemma 4 ; les licences diffèrent, voir le tableau des licences
+- TranslateGemma est distribué sous les conditions d\'utilisation de Gemma ; sa fiche décrit un format de prompt fixe avec des codes de langue ISO, à suivre pour de meilleurs résultats. Les tailles de téléchargement sont les chiffres d\'Ollama lus par PromptQuorum le 23 décembre 2026 ; consultez les p
+- **Hunyuan-MT-7B (Tencent)** — disponible sur Hugging Face uniquement (PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026) ; vise 33 langues dont cinq langues de minorités ethniques ; Tencent annonce la première place dans 30 des 31 catégories linguistiques WMT25 auxqu
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face ; la fiche du modèle liste un dépôt GGUF pour llama.cpp ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. La fiche porte l\'étiquette de licence Apache 2.0 et présente 33 langues (son tableau compte 38 entrées,
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, avec des versions GGUF (Q4_K_M) et MLX 4 bits ; PromptQuorum n\'a trouvé aucune page de la bibliothèque Ollama le 23 décembre 2026. Il prend en charge 53 langues, dont le japonais, l\'anglais, le coréen, l\'allemand et le c
+- **Qwen3.5 0,8B à 35B** — `ollama run qwen3.5:9b` (aussi `qwen3.5:27b`) — Ollama indique le 9B à partir de 6,6 GB et le 27B à partir de 17 GB selon la version ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce 201 langues et dialectes. La fiche précise que le modèle réfléchit par défaut (
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (aussi `gemma4:12b`, `gemma4:26b`, `gemma4:31b`) ; étiquette de licence Apache 2.0 ; la fiche du modèle annonce une prise en charge native de plus de 35 langues et un pré-entraînement sur plus de 140 (chiffres du développeur). Transla
+- Par où commencer selon la paire de langues
+- <strong>Pour un premier test, choisissez des candidats dont la fiche de modèle cite les deux langues ; le tableau donne des points de départ fondés sur la couverture linguistique, pas un classement de qualité.</strong> PromptQuorum a lu les fiches de modèles le 23 décembre 2026 et n\'a pas mené de c
+- Un point de données tiers pour l\'anglais vers l\'allemand : dans un test Ollama d\'un auteur unique publié en 2025, avant TranslateGemma, un modèle d\'Anthropic a noté des traductions allemandes de pages de site Hugo. Mistral Small 3.1 24B a obtenu 8,5/10 et Qwen3 14B 8,0/10 sur la première page, Q
+- Anglais ↔ espagnol / français
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cite les deux ; Qwen : 201 langues
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Fiche Hy-MT2 : allemand ; un test de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinois cité par la fiche Hy-MT2 et Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fiches PFN et Tencent : japonais
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fiches Hy-MT2 et PLaMo : coréen ; Qwen : 201 langues
+- NLLB-200 (non commercial), MADLAD-400
+- Fiches : 200 et 419 langues
+- Licences et usage commercial
+- <strong>Les licences de ces modèles vont d\'Apache 2.0 à des conditions non commerciales ; vérifiez la licence avant tout usage professionnel.</strong> Le tableau résume ce que PromptQuorum a lu sur les fiches de modèles le 23 décembre 2026 ; il ne constitue pas un conseil juridique.
+- Conditions d\'utilisation de Gemma
+- Étiquette « gemma » ; accepter les conditions de Google
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Étiquette de licence « apache-2.0 »
+- Commercial : inscription si CA jusqu\'à 1 Md ¥
+- Fiche : non destiné à la production
+- Fiche : non évalué pour la production
+- Format du prompt, limites de contexte et variables
+- <strong>Trois détails de configuration peuvent modifier le résultat d\'une traduction locale : le format du prompt, la longueur d\'entrée prévue pour le modèle et le sort des variables et des balises.</strong> Les points ci-dessous proviennent des fiches de modèles et des pages citées dans les sourc
+- **TranslateGemma :** la page Ollama attend un seul message utilisateur avec les noms et codes ISO des langues source et cible, le texte venant après deux lignes vides. La fiche Hugging Face indique un contexte d\'entrée total de 2K tokens, alors que la page Ollama affiche une fenêtre de 128K ; décou
+- **NLLB-200 :** la fiche indique que le modèle a été entraîné avec des entrées d\'au plus 512 tokens et qu\'il n\'est pas conçu pour la traduction au niveau du document ; traduisez phrase par phrase ou paragraphe par paragraphe.
+- **Hy-MT2 :** la fiche ne décrit aucun prompt système par défaut et recommande, pour les modèles 1,8B et 7B, top_p 0,6, top_k 20, une température de 0,7 et une pénalité de répétition de 1,05.
+- **Qwen3.5 :** selon la fiche, le modèle réfléchit par défaut ; elle décrit la désactivation via le paramètre de modèle de conversation `enable_thinking` ; PromptQuorum n\'a pas testé ce paramètre dans Ollama.
+- **Variables et balises :** Localize note que les LLM sont non déterministes et peuvent mal traiter les variables et les balises HTML ; après la traduction de chaînes d\'interface, vérifiez que chaque variable comme {username} et chaque balise sont restées intactes.
+- Puis-je utiliser des modèles de traduction locaux à titre commercial ?
+- Cela dépend du modèle. Selon leurs fiches Hugging Face, Hy-MT2, Qwen3.5 et Gemma 4 portent l\'étiquette de licence Apache 2.0, TranslateGemma relève des conditions Gemma de Google, PLaMo 3 Translate demande une inscription pour un usage commercial jusqu\'à 1 milliard de yens de chiffre d\'affaires, 
+- Quel modèle local tester en premier pour le japonais ou le coréen ?
+- Pour le japonais, testez PLaMo 3 Translate et Hy-MT2 à côté de TranslateGemma ; les fiches des deux premiers citent le japonais, et PLaMo 3 Translate propose un style neutre ou poli. Pour le coréen, les fiches de Hy-MT2 et de PLaMo 3 Translate citent le coréen, et celle de Qwen3.5 annonce 201 langue
+- Pourquoi un long texte est-il tronqué ou incomplet ?
+- Les modèles sont conçus pour des longueurs d\'entrée différentes. La fiche TranslateGemma indique un contexte d\'entrée total de 2K tokens, celle de NLLB-200 512 tokens par entrée ; découpez les longs documents aux limites de paragraphe ou de phrase et traduisez les parties séparément.
+- [Annonce de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 paires de langues, langues citées en exemple
+- [Fiche du modèle Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — étiquette de licence, langues, annonces de Tencent, réglages d\'inférence
+- [Fiche du modèle PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — conditions de licence, langues, formats
+- [PFN publie PLaMo 3 Translate (Innovatopia, japonais)](https://innovatopia.jp/ai/ai-news/119896/) — compte rendu de la publication et comparaison propre à PFN
+- [Fiche du modèle Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — étiquette Apache 2.0, 201 langues, mode de réflexion
+- [Qwen3.5 sur Ollama](https://ollama.com/library/qwen3.5) — tags et tailles de téléchargement
+- [Fiche du modèle Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — étiquette de licence et langues annoncées
+- [Gemma 4 sur Ollama](https://ollama.com/library/gemma4) — tags
+- [Fiche du modèle NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licence, longueur d\'entrée, limites
+- [Fiche du modèle MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licence, langues, limites
+- [Rost Glukhov : qualité de traduction de pages Hugo sur Ollama](https://glukhov.org/fr/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — test anglais-allemand d\'un auteur unique
+- [Localize : meilleurs LLM pour la traduction](https://localizejs.com/articles/the-3-best-llms-for-translation) — remarques sur les variables et les balises
+- 翻訳特化ローカルLLM 2026 | Prompt Bites
+- 翻訳に強いローカルLLMはどれか。TranslateGemma、Qwen3.5、Hy-MT2、PLaMo 3 Translateを言語ペア、Ollamaコマンド、ライセンスで比較し、自分のテキストで試す方法も解説します。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- TranslateGemmaとQwen3と並べて試す新しい選択肢として、Hy-MT2（Tencent）、PLaMo 3 Translate（Preferred Networks、日本語を含む53言語）、汎用モデルのQwen3.5とGemma 4があり、ライセンスはそれぞれ異なるためライセンス表で確認してください
+- TranslateGemmaはGemma利用規約の下で提供され、モデルカードにはISO言語コードを使う固定のプロンプト形式が記載されています。より良い結果のため、これに従ってください。ダウンロードサイズは、2026年12月23日にPromptQuorumが読み取ったOllamaの掲載値です。変更がないかモデルページで確認してください。公開されている比較はテストセットが異なるため、決める前に必ず自分のサンプルで試してください。
+- **Hunyuan-MT-7B（Tencent）** — Hugging Faceのみ（PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした）。5つの少数民族言語を含む33言語を対象とし、Tencentは参加したWMT25の31言語カテゴリのうち30で1位と報告しています（開発元の報告値）。利用前にモデルカードでライセンス条件を確認してください。
+- **Hy-MT2 1.8B、7B、30B-A3B（Tencent）** — Hugging Faceで提供され、モデルカードにはllama.cpp向けのGGUFリポジトリが載っています。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。カードのライセンスタグはApache 2.0で、33言語を紹介しています（表には広東語や繁体字中国語などの派生を含む38件が並びます）。Tencentは、7Bと30B-A3Bのモデルが高速思考モードでDeepSeek-V4-ProとKimi K2.6を上回ると報告しています（開発元の報告値）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — Hugging Faceで提供され、GGUF（Q4_K_M）とMLX 4ビット版があります。PromptQuorumは2026年12月23日にOllamaライブラリのページを見つけられませんでした。日本語、英語、韓国語、ドイツ語、中国語を含む53言語に対応し、カードには日本語出力の常体・敬体の選択肢が載っています。ライセンスはPLaMo Community Licenseです（ライセンス表を参照）。Innovatopiaは、Preferred Networks自身の評価で0.8
+- **Qwen3.5 0.8B〜35B** — `ollama run qwen3.5:9b`（`qwen3.5:27b`もあり）— Ollamaの表示では、9Bは6.6 GB以上、27Bは17 GB以上です（ビルドによる）。ライセンスタグはApache 2.0で、モデルカードは201の言語と方言をうたっています。カードによれば、このモデルは既定で思考を行います（設定の節を参照）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（`gemma4:12b`、`gemma4:26b`、`gemma4:31b`もあり）。ライセンスタグはApache 2.0で、モデルカードは35以上の言語を標準で扱い、140以上で事前学習したとしています（開発元の報告値）。TranslateGemmaは引き続きGemma 3をベースにしており、PromptQuorumは2026年12月23日にOllamaのページでGemma 4ベースのTranslateGemmaタグを見つけられませんでした。
+- <strong>最初のテストでは、両方の言語をモデルカードに載せている候補を選んでください。この表は言語対応に基づく出発点であり、品質の順位ではありません。</strong>PromptQuorumは2026年12月23日にモデルカードを読み取りましたが、この表のための独自の翻訳品質比較は行っていません。
+- 英語からドイツ語への第三者データとして、TranslateGemma登場前の2025年に公開された1人の著者によるOllamaのテストでは、Anthropicのモデルがホームページ用Webページのドイツ語訳を採点しました。1ページ目はMistral Small 3.1 24Bが8.5/10、Qwen3 14Bが8.0/10、2ページ目はQwen3 30Bが9.0/10で、ページによって順位が入れ替わっています。
+- 日本語側の第三者の使用例として、Gizmodo Japan（2025年10月）は前世代のplamo-2-translateについて、ChatGPTやGeminiの訳のほうが滑らかに感じられる一方、長文ではPLaMoのほうが一貫した調子を保てると述べています。これは1人の筆者の印象であり、PromptQuorumの測定ではありません。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2カードにドイツ語、2025年のテスト1件
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2とPLaMoのカードに韓国語、Qwenは201言語
+- <strong>これらのモデルのライセンスはApache 2.0から非商用条件までさまざまなので、業務で使う前にライセンスを確認してください。</strong>表はPromptQuorumが2026年12月23日にモデルカードで読み取った内容の要約で、法的助言ではありません。
+- タグは「gemma」、Googleの規約への同意が必要
+- プロンプト形式、コンテキスト上限、プレースホルダー
+- <strong>ローカル翻訳の結果は、プロンプト形式、モデルが想定する入力の長さ、プレースホルダーとタグの扱いという3つの設定で変わることがあります。</strong>以下は、出典に挙げたモデルカードとページから2026年12月23日に読み取った内容です。
+- **TranslateGemma：** Ollamaのページは、原文と訳文の言語名とISOコードを含む1つのユーザーメッセージを想定し、本文はその後の2行の空行の下に置きます。Hugging Faceのカードは入力コンテキストの合計を2Kトークンとしていますが、Ollamaのページは128Kのウィンドウを示しているため、長い文書は分割し、必要な長さで試してください。
+- **NLLB-200：** カードによれば、このモデルは最大512トークンの入力で学習されており、文書レベルの翻訳向けには設計されていません。文単位または段落単位で訳してください。
+- **Hy-MT2：** カードには既定のシステムプロンプトの記載がなく、1.8Bと7Bのモデルにはtop_p 0.6、top_k 20、温度0.7、繰り返しペナルティ1.05が推奨されています。
+- **Qwen3.5：** カードによれば、このモデルは既定で思考を行い、チャットテンプレートの`enable_thinking`設定でオフにする方法が説明されています。PromptQuorumはこの設定をOllamaでは試していません。
+- **プレースホルダーとタグ：** Localizeは、LLMは非決定的で、プレースホルダーやHTMLタグを誤って扱うことがあると指摘しています。UI文字列を翻訳したら、{username}のような変数とタグがすべて残っているか確認してください。
+- モデルによります。Hugging Faceのカードによれば、Hy-MT2、Qwen3.5、Gemma 4はApache 2.0のライセンスタグを持ち、TranslateGemmaはGoogleのGemma規約、PLaMo 3 Translateは売上10億円以下の商用利用に登録を求め、NLLB-200はCC-BY-NC 4.0です。商用利用の前にライセンス本文を読んでください。
+- 日本語や韓国語では、どのローカルモデルを最初に試すべきですか？
+- 日本語では、TranslateGemmaと並べてPLaMo 3 TranslateとHy-MT2を試してください。前者2つのカードには日本語が載っており、PLaMo 3 Translateは常体と敬体を選べます。韓国語では、Hy-MT2とPLaMo 3 Translateのカードに韓国語が載っており、Qwen3.5のカードは201言語をうたっています。各社のスコアは開発元の報告値なので、実際の文20件で比べてください。
+- 長い文章の訳が途中で切れたり不完全になったりするのはなぜですか？
+- モデルごとに想定する入力の長さが違います。TranslateGemmaのカードは入力コンテキストの合計を2Kトークン、NLLB-200のカードは1入力512トークンとしているため、長い文書は段落や文の区切りで分け、部分ごとに訳してください。
+- [TranslateGemmaの発表（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55言語ペア、例示された言語
+- [Hy-MT2-7Bモデルカード（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — ライセンスタグ、対応言語、Tencentの報告、推論設定
+- [PLaMo 3 Translate 8Bモデルカード（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — ライセンス条件、対応言語、形式
+- [PFNがPLaMo 3 Translateを公開（Innovatopia）](https://innovatopia.jp/ai/ai-news/119896/) — 公開の報道とPFN自身の比較
+- [Qwen3.5-9Bモデルカード（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0タグ、201言語、思考モード
+- [OllamaのQwen3.5](https://ollama.com/library/qwen3.5) — タグとダウンロードサイズ
+- [Gemma 4 31Bモデルカード（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — ライセンスタグと対応言語の記載
+- [OllamaのGemma 4](https://ollama.com/library/gemma4) — タグ
+- [NLLB-200 distilled 600Mモデルカード（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — ライセンス、入力長、制限事項
+- [MADLAD-400 3Bモデルカード（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — ライセンス、対応言語、制限事項
+- [Rost Glukhov：OllamaでのHugoページ翻訳品質](https://glukhov.org/ja/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 1人の著者による英独のテスト
+- [Gizmodo Japan：PLaMo翻訳の使用レポート](https://gizmodo.jp/article/plamo-2-translate/) — 前世代plamo-2-translateの使用例（2025年10月）
+- [Localize：翻訳に向くLLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — プレースホルダーとタグに関する指摘
+- 哪种本地LLM翻译效果更好？按语言对、Ollama命令和许可证对比TranslateGemma、Qwen3.5、Hy-MT2与PLaMo 3 Translate，并介绍如何用自己的文本测试。
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- 可与TranslateGemma和Qwen3一起测试的较新选项有Hy-MT2（腾讯）、PLaMo 3 Translate（Preferred Networks，支持包括日语在内的53种语言），以及通用模型Qwen3.5和Gemma 4；各模型许可证不同，请见许可证表
+- TranslateGemma遵循Gemma使用条款；其模型卡记录了使用ISO语言代码的固定提示词格式，建议按此使用以获得更好效果。下载大小为PromptQuorum于2026年12月23日读取的Ollama页面数据，请在模型页面确认是否有变化。已发布的对比使用的测试集各不相同，因此在决定之前务必用自己的样本测试。
+- **Hunyuan-MT-7B（腾讯）** — 仅在Hugging Face提供（PromptQuorum于2026年12月23日未找到Ollama库页面）；面向33种语言，包括5种少数民族语言；腾讯称其在参加的31个WMT25语言类别中获得30项第一（开发方报告）。使用前请在模型卡上确认许可条款。
+- **Hy-MT2 1.8B、7B、30B-A3B（腾讯）** — 在Hugging Face提供，模型卡列出了用于llama.cpp的GGUF仓库；PromptQuorum于2026年12月23日未找到Ollama库页面。模型卡的许可证标签为Apache 2.0，介绍了33种语言（其表格列出38项，包括粤语和繁体中文等变体）。腾讯称7B和30B-A3B模型在快速思考模式下优于DeepSeek-V4-Pro和Kimi K2.6（开发方报告）。
+- **PLaMo 3 Translate 0.8B、2B、8B、31B（Preferred Networks）** — 在Hugging Face提供，有GGUF（Q4_K_M）和MLX 4位版本；PromptQuorum于2026年12月23日未找到Ollama库页面。它支持53种语言，包括日语、英语、韩语、德语和中文，模型卡列出了日语输出的常体或敬体选项。许可证：PLaMo Community License（见许可证表）。Innovatopia报道，在Preferred Networks自己的评测中，0.8B模型在日英和日语对多语言方向上优于它比较的所有翻译专用模型（开发方报告）。
+- **Qwen3.5 0.8B至35B** — `ollama run qwen3.5:9b`（另有`qwen3.5:27b`）— Ollama列出的9B从6.6 GB起，27B从17 GB起，因构建而异；许可证标签为Apache 2.0；模型卡称支持201种语言和方言。模型卡说明该模型默认开启思考（见设置一节）。
+- **Gemma 4 E2B、E4B、12B、26B-A4B、31B** — `ollama run gemma4:e4b`（另有`gemma4:12b`、`gemma4:26b`、`gemma4:31b`）；许可证标签为Apache 2.0；模型卡称开箱支持35种以上语言，并在140种以上语言上预训练（开发方报告）。TranslateGemma仍基于Gemma 3，PromptQuorum于2026年12月23日在Ollama页面上未找到基于Gemma 4的TranslateGemma标签。
+- <strong>首次测试时，请选择模型卡同时列出两种语言的候选模型；下表按语言覆盖给出起点，不是质量排名。</strong>PromptQuorum于2026年12月23日读取了各模型卡，并未为此表进行自己的翻译质量对比。
+- 英译德的一个第三方数据点：在TranslateGemma出现之前、于2025年发布的一位作者的Ollama测试中，一个Anthropic模型对Hugo网站页面的德语译文打分。第一页上Mistral Small 3.1 24B得8.5/10，Qwen3 14B得8.0/10，第二页上Qwen3 30B得9.0/10，因此名次随页面而变。
+- TranslateGemma 12B、Qwen3.5 9B
+- Hy-MT2 7B、Mistral Small 3.1 24B、Qwen3 14B
+- Hy-MT2 7B、TranslateGemma 12B、Qwen3.5 9B
+- PLaMo 3 Translate 8B、Hy-MT2 7B
+- Hy-MT2 7B、PLaMo 3 Translate 8B、Qwen3.5 9B
+- Hy-MT2和PLaMo卡列出韩语；Qwen称201种语言
+- <strong>这些模型的许可证从Apache 2.0到非商用条款不等，在工作中使用前请先查看许可证。</strong>下表概括了PromptQuorum于2026年12月23日在模型卡上读取的内容，不构成法律意见。
+- <strong>三个设置细节会改变本地翻译的结果：提示格式、模型设计所针对的输入长度，以及占位符和标签的处理。</strong>以下内容来自“来源”中列出的模型卡和页面，于2026年12月23日读取。
+- **TranslateGemma：** Ollama页面要求一条用户消息，包含源语言和目标语言的名称与ISO代码，正文放在两个空行之后。Hugging Face模型卡给出的总输入上下文为2K个token，而Ollama页面列出128K窗口，因此请拆分长文档，并测试自己需要的长度。
+- **NLLB-200：** 模型卡称该模型以不超过512个token的输入训练，并非为文档级翻译设计，请逐句或逐段翻译。
+- **Hy-MT2：** 模型卡未描述默认系统提示，并为1.8B和7B模型推荐top_p 0.6、top_k 20、温度0.7和重复惩罚1.05。
+- **Qwen3.5：** 模型卡称该模型默认开启思考，并说明可通过聊天模板的`enable_thinking`设置关闭；PromptQuorum没有在Ollama中测试该设置。
+- **占位符和标签：** Localize指出LLM具有非确定性，可能错误处理占位符和HTML标签；翻译界面字符串后，请检查{username}之类的变量和每个标签是否完整保留。
+- 取决于模型。根据Hugging Face上的模型卡，Hy-MT2、Qwen3.5和Gemma 4带有Apache 2.0许可证标签，TranslateGemma使用Google的Gemma条款，PLaMo 3 Translate要求营收不超过10亿日元的商用先行注册，NLLB-200为CC-BY-NC 4.0。商用前请阅读许可证全文。
+- 日语方面，请在TranslateGemma之外测试PLaMo 3 Translate和Hy-MT2；前两者的模型卡列出日语，PLaMo 3 Translate还提供常体或敬体风格。韩语方面，Hy-MT2和PLaMo 3 Translate的模型卡列出韩语，Qwen3.5的模型卡称支持201种语言。请用20个真实句子对比，因为厂商给出的分数属于开发方报告。
+- 各模型设计所针对的输入长度不同。TranslateGemma模型卡给出的总输入上下文为2K个token，NLLB-200模型卡为每次输入512个token，因此请在段落或句子边界拆分长文档，分别翻译各部分。
+- [TranslateGemma发布说明（Google）](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55种语言对、示例语言
+- [Hy-MT2-7B模型卡（Hugging Face）](https://huggingface.co/tencent/Hy-MT2-7B) — 许可证标签、语言、腾讯的说明、推理设置
+- [PLaMo 3 Translate 8B模型卡（Hugging Face）](https://huggingface.co/pfnet/plamo-3-translate-8b) — 许可证条款、语言、格式
+- [PFN发布PLaMo 3 Translate（Innovatopia，日语）](https://innovatopia.jp/ai/ai-news/119896/) — 发布报道和PFN自己的对比
+- [Qwen3.5-9B模型卡（Hugging Face）](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0标签、201种语言、思考模式
+- [Ollama上的Qwen3.5](https://ollama.com/library/qwen3.5) — 标签和下载大小
+- [Gemma 4 31B模型卡（Hugging Face）](https://huggingface.co/google/gemma-4-31b-it) — 许可证标签和语言说明
+- [Ollama上的Gemma 4](https://ollama.com/library/gemma4) — 标签
+- [NLLB-200 distilled 600M模型卡（Hugging Face）](https://huggingface.co/facebook/nllb-200-distilled-600M) — 许可证、输入长度、局限
+- [MADLAD-400 3B模型卡（Hugging Face）](https://huggingface.co/google/madlad400-3b-mt) — 许可证、语言、局限
+- [Rost Glukhov：Ollama上Hugo页面翻译质量](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 一位作者的英德测试
+- [Localize：适合翻译的LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 关于占位符和标签的说明
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por dónde empezar según el par de idiomas
+- Licencias y uso comercial
+- Formato del prompt, límites de contexto y marcadores
+- Opciones más recientes para probar junto a TranslateGemma y Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluido el japonés) y los modelos generalistas Qwen3.5 y Gemma 4; las licencias difieren, consulta la tabla de licencias
+- TranslateGemma se distribuye bajo los Términos de uso de Gemma; su ficha documenta un formato de prompt fijo con códigos de idioma ISO que conviene seguir. Los tamaños de descarga son las cifras de Ollama leídas por PromptQuorum el 23 de diciembre de 2026; consulta las páginas de los modelos por si 
+- **Hunyuan-MT-7B (Tencent)** — solo en Hugging Face (PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026); apunta a 33 idiomas, incluidas cinco lenguas de minorías étnicas; Tencent informa del primer puesto en 30 de las 31 categorías de idioma de WMT25 en las
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; la ficha del modelo enumera un repositorio GGUF para llama.cpp; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. La ficha lleva la etiqueta de licencia Apache 2.0 y presenta 33 idiomas (su tabla enum
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, con versiones GGUF (Q4_K_M) y MLX de 4 bits; PromptQuorum no encontró ninguna página de la biblioteca de Ollama el 23 de diciembre de 2026. Admite 53 idiomas, entre ellos japonés, inglés, coreano, alemán y chino, y la ficha
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (también `qwen3.5:27b`) — Ollama indica el 9B desde 6,6 GB y el 27B desde 17 GB según la versión; etiqueta de licencia Apache 2.0; la ficha del modelo declara 201 idiomas y dialectos. La ficha indica que el modelo razona por defecto (consulta la secci
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (también `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); etiqueta de licencia Apache 2.0; la ficha del modelo declara compatibilidad inmediata con más de 35 idiomas y preentrenamiento en más de 140 (dato del desarrollador). TranslateGemma 
+- Por dónde empezar según el par de idiomas
+- <strong>Para una primera prueba, elige candidatos cuya ficha de modelo mencione ambos idiomas; la tabla muestra puntos de partida según la cobertura de idiomas, no una clasificación de calidad.</strong> PromptQuorum leyó las fichas de los modelos el 23 de diciembre de 2026 y no realizó una comparaci
+- Un dato de terceros para inglés-alemán: en una prueba con Ollama de un único autor, publicada en 2025 antes de TranslateGemma, un modelo de Anthropic puntuó traducciones al alemán de páginas web Hugo. Mistral Small 3.1 24B obtuvo 8,5/10 y Qwen3 14B 8,0/10 en la primera página, y Qwen3 30B 9,0/10 en 
+- Inglés ↔ español / francés
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Ficha de Hy-MT2: alemán; una prueba de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chino citado en la ficha de Hy-MT2 y por Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Fichas de PFN y Tencent: japonés
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Fichas de Hy-MT2 y PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (no comercial), MADLAD-400
+- Fichas: 200 y 419 idiomas
+- Licencias y uso comercial
+- <strong>Las licencias de estos modelos van de Apache 2.0 a condiciones no comerciales; revisa la licencia antes de usar uno en el trabajo.</strong> La tabla resume lo que PromptQuorum leyó en las fichas de los modelos el 23 de diciembre de 2026; no es asesoramiento jurídico.
+- Etiqueta «gemma»; aceptar los términos de Google
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Etiqueta de licencia «apache-2.0»
+- Comercial: registro si ingresos hasta 1000 M ¥
+- Ficha: no destinado a producción
+- Ficha: no evaluado para producción
+- Formato del prompt, límites de contexto y marcadores
+- <strong>Tres detalles de configuración pueden cambiar el resultado de una traducción local: el formato del prompt, la longitud de entrada para la que está pensado el modelo y lo que ocurre con los marcadores y las etiquetas.</strong> Los puntos siguientes proceden de las fichas de modelos y las pági
+- **TranslateGemma:** la página de Ollama espera un único mensaje de usuario con los nombres y códigos ISO de los idiomas de origen y destino, y el texto tras dos líneas en blanco. La ficha de Hugging Face indica un contexto de entrada total de 2K tokens, mientras que la página de Ollama muestra una v
+- **NLLB-200:** la ficha indica que el modelo se entrenó con entradas de como máximo 512 tokens y que no está diseñado para traducción a nivel de documento; traduce frase a frase o párrafo a párrafo.
+- **Hy-MT2:** la ficha no describe ningún prompt de sistema por defecto y recomienda, para los modelos 1,8B y 7B, top_p 0,6, top_k 20, temperatura 0,7 y penalización de repetición 1,05.
+- **Qwen3.5:** según la ficha, el modelo razona por defecto y describe cómo desactivarlo con el ajuste de plantilla de chat `enable_thinking`; PromptQuorum no probó ese ajuste en Ollama.
+- **Marcadores y etiquetas:** Localize señala que los LLM no son deterministas y pueden tratar mal los marcadores y las etiquetas HTML; tras traducir textos de interfaz, comprueba que cada variable como {username} y cada etiqueta se hayan conservado.
+- ¿Puedo usar modelos de traducción locales con fines comerciales?
+- Depende del modelo. Según sus fichas de Hugging Face, Hy-MT2, Qwen3.5 y Gemma 4 llevan la etiqueta de licencia Apache 2.0, TranslateGemma usa los términos Gemma de Google, PLaMo 3 Translate pide registro para uso comercial con ingresos de hasta 1000 millones de yenes, y NLLB-200 tiene licencia CC-BY
+- ¿Qué modelo local debería probar primero para japonés o coreano?
+- Para japonés, prueba PLaMo 3 Translate y Hy-MT2 junto a TranslateGemma; las fichas de los dos primeros mencionan el japonés, y PLaMo 3 Translate ofrece un estilo neutro o cortés. Para coreano, las fichas de Hy-MT2 y PLaMo 3 Translate mencionan el coreano, y la de Qwen3.5 declara 201 idiomas. Compara
+- ¿Por qué un texto largo sale cortado o incompleto?
+- Los modelos están pensados para longitudes de entrada distintas. La ficha de TranslateGemma indica un contexto de entrada total de 2K tokens y la de NLLB-200 512 tokens por entrada; divide los documentos largos por párrafos o frases y traduce las partes por separado.
+- [Anuncio de TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de ejemplo
+- [Ficha del modelo Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — etiqueta de licencia, idiomas, afirmaciones de Tencent, ajustes de inferencia
+- [Ficha del modelo PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — condiciones de licencia, idiomas, formatos
+- [PFN publica PLaMo 3 Translate (Innovatopia, japonés)](https://innovatopia.jp/ai/ai-news/119896/) — informe del lanzamiento y comparación propia de PFN
+- [Ficha del modelo Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — etiqueta Apache 2.0, 201 idiomas, modo de razonamiento
+- [Qwen3.5 en Ollama](https://ollama.com/library/qwen3.5) — etiquetas y tamaños de descarga
+- [Ficha del modelo Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — etiqueta de licencia e idiomas declarados
+- [Gemma 4 en Ollama](https://ollama.com/library/gemma4) — etiquetas
+- [Ficha del modelo NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licencia, longitud de entrada, limitaciones
+- [Ficha del modelo MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licencia, idiomas, limitaciones
+- [Rost Glukhov: calidad de traducción de páginas Hugo en Ollama](https://glukhov.org/es/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — prueba inglés-alemán de un único autor
+- [Localize: mejores LLM para traducción](https://localizejs.com/articles/the-3-best-llms-for-translation) — notas sobre marcadores y etiquetas
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- Por onde começar conforme o par de idiomas
+- Formato do prompt, limites de contexto e marcadores
+- Opções mais recentes para testar ao lado de TranslateGemma e Qwen3: Hy-MT2 (Tencent), PLaMo 3 Translate (Preferred Networks, 53 idiomas incluindo japonês) e os modelos generalistas Qwen3.5 e Gemma 4; as licenças diferem, veja a tabela de licenças
+- O TranslateGemma é distribuído sob os Termos de Uso do Gemma; o model card documenta um formato de prompt fixo com códigos de idioma ISO, que convém seguir. Os tamanhos de download são os números do Ollama lidos pela PromptQuorum em 23 de dezembro de 2026; consulte as páginas dos modelos para ver mu
+- **Hunyuan-MT-7B (Tencent)** — apenas no Hugging Face (a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026); mira 33 idiomas, incluindo cinco línguas de minorias étnicas; a Tencent informa o primeiro lugar em 30 das 31 categorias de idioma do WMT25 em que par
+- **Hy-MT2 1,8B, 7B, 30B-A3B (Tencent)** — Hugging Face; o model card lista um repositório GGUF para llama.cpp; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. O card traz a tag de licença Apache 2.0 e apresenta 33 idiomas (sua tabela lista 38 entradas, i
+- **PLaMo 3 Translate 0,8B, 2B, 8B, 31B (Preferred Networks)** — Hugging Face, com versões GGUF (Q4_K_M) e MLX de 4 bits; a PromptQuorum não encontrou nenhuma página na biblioteca do Ollama em 23 de dezembro de 2026. Aceita 53 idiomas, entre eles japonês, inglês, coreano, alemão e chinês, e o card ind
+- **Qwen3.5 0,8B a 35B** — `ollama run qwen3.5:9b` (também `qwen3.5:27b`) — o Ollama indica o 9B a partir de 6,6 GB e o 27B a partir de 17 GB, conforme a versão; tag de licença Apache 2.0; o model card declara 201 idiomas e dialetos. O card diz que o modelo raciocina por padrão (veja a seção de config
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b` (também `gemma4:12b`, `gemma4:26b`, `gemma4:31b`); tag de licença Apache 2.0; o model card declara suporte imediato a mais de 35 idiomas e pré-treinamento em mais de 140 (dado do desenvolvedor). O TranslateGemma continua baseado no Ge
+- Por onde começar conforme o par de idiomas
+- <strong>Para um primeiro teste, escolha candidatos cujo model card cite os dois idiomas; a tabela mostra pontos de partida pela cobertura de idiomas, não um ranking de qualidade.</strong> A PromptQuorum leu os model cards em 23 de dezembro de 2026 e não fez uma comparação de qualidade de tradução pr
+- Um dado de terceiros para inglês-alemão: em um teste com Ollama de um único autor, publicado em 2025 antes do TranslateGemma, um modelo da Anthropic pontuou traduções para o alemão de páginas de site Hugo. O Mistral Small 3.1 24B obteve 8,5/10 e o Qwen3 14B 8,0/10 na primeira página, e o Qwen3 30B 9
+- Inglês ↔ espanhol / francês
+- TranslateGemma 12B, Qwen3.5 9B
+- Google cita ambos; Qwen: 201 idiomas
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Card do Hy-MT2: alemão; um teste de 2025
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- Chinês citado no card do Hy-MT2 e pelo Google
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Cards da PFN e da Tencent: japonês
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Cards do Hy-MT2 e PLaMo: coreano; Qwen: 201 idiomas
+- NLLB-200 (não comercial), MADLAD-400
+- <strong>As licenças desses modelos vão de Apache 2.0 a termos não comerciais; confira a licença antes de usar um deles no trabalho.</strong> A tabela resume o que a PromptQuorum leu nos model cards em 23 de dezembro de 2026; não é aconselhamento jurídico.
+- Tag "gemma"; aceitar os termos do Google
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Tag de licença "apache-2.0"
+- Comercial: registro se receita até ¥ 1 bi
+- Card: não liberado para produção
+- Card: não avaliado para produção
+- Formato do prompt, limites de contexto e marcadores
+- <strong>Três detalhes de configuração podem mudar o resultado de uma tradução local: o formato do prompt, o comprimento de entrada para o qual o modelo foi feito e o que acontece com marcadores e tags.</strong> Os pontos abaixo vêm dos model cards e das páginas citadas nas fontes, lidos em 23 de dez
+- **TranslateGemma:** a página do Ollama espera uma única mensagem do usuário com os nomes e códigos ISO dos idiomas de origem e destino, e o texto depois de duas linhas em branco. O card do Hugging Face indica um contexto de entrada total de 2K tokens, enquanto a página do Ollama mostra uma janela de
+- **NLLB-200:** o card diz que o modelo foi treinado com entradas de no máximo 512 tokens e que não foi projetado para tradução em nível de documento; traduza frase a frase ou parágrafo a parágrafo.
+- **Hy-MT2:** o card não descreve nenhum prompt de sistema padrão e recomenda, para os modelos 1,8B e 7B, top_p 0,6, top_k 20, temperatura 0,7 e penalidade de repetição 1,05.
+- **Qwen3.5:** segundo o card, o modelo raciocina por padrão e descreve como desativar isso com a configuração de template de chat `enable_thinking`; a PromptQuorum não testou essa configuração no Ollama.
+- **Marcadores e tags:** a Localize observa que LLMs não são determinísticos e podem tratar mal marcadores e tags HTML; depois de traduzir textos de interface, confira se cada variável como {username} e cada tag foram preservadas.
+- Posso usar modelos de tradução locais comercialmente?
+- Depende do modelo. Segundo seus cards no Hugging Face, Hy-MT2, Qwen3.5 e Gemma 4 trazem a tag de licença Apache 2.0, o TranslateGemma usa os termos Gemma do Google, o PLaMo 3 Translate pede registro para uso comercial com receita de até 1 bilhão de ienes, e o NLLB-200 é CC-BY-NC 4.0. Leia o texto da
+- Qual modelo local devo testar primeiro para japonês ou coreano?
+- Para japonês, teste o PLaMo 3 Translate e o Hy-MT2 ao lado do TranslateGemma; os cards dos dois primeiros citam o japonês, e o PLaMo 3 Translate oferece estilo neutro ou polido. Para coreano, os cards do Hy-MT2 e do PLaMo 3 Translate citam o coreano, e o do Qwen3.5 declara 201 idiomas. Compare 20 fr
+- Por que um texto longo sai cortado ou incompleto?
+- Os modelos são feitos para comprimentos de entrada diferentes. O card do TranslateGemma indica um contexto de entrada total de 2K tokens e o do NLLB-200 512 tokens por entrada; divida documentos longos em limites de parágrafo ou frase e traduza as partes separadamente.
+- [Anúncio do TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 pares de idiomas, idiomas de exemplo
+- [Model card do Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — tag de licença, idiomas, alegações da Tencent, configurações de inferência
+- [Model card do PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — termos de licença, idiomas, formatos
+- [PFN lança o PLaMo 3 Translate (Innovatopia, japonês)](https://innovatopia.jp/ai/ai-news/119896/) — relato do lançamento e comparação própria da PFN
+- [Model card do Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — tag Apache 2.0, 201 idiomas, modo de raciocínio
+- [Qwen3.5 no Ollama](https://ollama.com/library/qwen3.5) — tags e tamanhos de download
+- [Model card do Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — tag de licença e idiomas declarados
+- [Gemma 4 no Ollama](https://ollama.com/library/gemma4) — tags
+- [Model card do NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — licença, comprimento de entrada, limitações
+- [Model card do MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — licença, idiomas, limitações
+- [Rost Glukhov: qualidade de tradução de páginas Hugo no Ollama](https://glukhov.org/pt/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — teste inglês-alemão de um único autor
+- [Localize: melhores LLMs para tradução](https://localizejs.com/articles/the-3-best-llms-for-translation) — observações sobre marcadores e tags
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- من أين تبدأ حسب زوج اللغات
+- التراخيص والاستخدام التجاري
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- خيارات أحدث للتجربة بجانب TranslateGemma وQwen3: Hy-MT2 (Tencent) وPLaMo 3 Translate (Preferred Networks، 53 لغة بينها اليابانية) والنموذجان العامان Qwen3.5 وGemma 4؛ والتراخيص مختلفة، راجع جدول التراخيص
+- يُوزَّع TranslateGemma بموجب شروط استخدام Gemma، وتوثّق بطاقته صيغة موجّه ثابتة تستخدم رموز اللغات ISO ويُفضَّل اتباعها. أحجام التنزيل أرقام Ollama التي قرأتها PromptQuorum في 23 ديسمبر 2026؛ راجع صفحات النماذج لمعرفة أي تغيير. تستخدم المقارنات المنشورة مجموعات اختبار مختلفة، لذا أجرِ دائمًا اختبارك
+- **Hunyuan-MT-7B (Tencent)** — على Hugging Face فقط (لم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026)؛ يستهدف 33 لغة بينها خمس لغات لأقليات عرقية؛ وتذكر Tencent أنه حلّ أولًا في 30 من 31 فئة لغوية شارك فيها في WMT25 (أرقام المطوّر). راجع شروط الترخيص في بطاقة النموذج قبل الاستخدام.
+- **Hy-MT2 1.8B وَ7B وَ30B-A3B (Tencent)** — على Hugging Face، وتذكر بطاقة النموذج مستودع GGUF لـ llama.cpp؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. تحمل البطاقة وسم الترخيص Apache 2.0 وتعرض 33 لغة (يضم جدولها 38 إدخالًا بينها متغيرات مثل الكانتونية والصينية التقليدية). وتفيد Tenc
+- **PLaMo 3 Translate 0.8B وَ2B وَ8B وَ31B (Preferred Networks)** — على Hugging Face، مع نسختي GGUF (Q4_K_M) وMLX بدقة 4 بت؛ ولم تجد PromptQuorum صفحة في مكتبة Ollama في 23 ديسمبر 2026. يدعم 53 لغة بينها اليابانية والإنجليزية والكورية والألمانية والصينية، وتذكر البطاقة خيار أسلوب عادي أو مهذّب لمخرجات
+- **Qwen3.5 من 0.8B إلى 35B** — `ollama run qwen3.5:9b` (وكذلك `qwen3.5:27b`) — تذكر Ollama أن النموذج 9B يبدأ من 6.6 GB وأن 27B يبدأ من 17 GB بحسب الإصدار؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج 201 لغة ولهجة. وتقول البطاقة إن النموذج يفكّر افتراضيًا (راجع قسم الإعداد).
+- **Gemma 4 E2B وَE4B وَ12B وَ26B-A4B وَ31B** — `ollama run gemma4:e4b` (وكذلك `gemma4:12b` وَ`gemma4:26b` وَ`gemma4:31b`)؛ وسم الترخيص Apache 2.0؛ وتذكر بطاقة النموذج دعمًا جاهزًا لأكثر من 35 لغة وتدريبًا مسبقًا على أكثر من 140 (أرقام المطوّر). ما زال TranslateGemma مبنيًا على Gemma 3، ولم تجد Prompt
+- من أين تبدأ حسب زوج اللغات
+- <strong>في أول اختبار، اختر مرشحين تذكر بطاقة نموذج كلٍّ منهم اللغتين معًا؛ يعرض الجدول نقاط بداية بحسب التغطية اللغوية، وليس ترتيبًا للجودة.</strong> قرأت PromptQuorum بطاقات النماذج في 23 ديسمبر 2026 ولم تُجرِ مقارنة خاصة بها لجودة الترجمة لهذا الجدول.
+- نقطة بيانات من طرف ثالث للإنجليزية-الألمانية: في اختبار Ollama لمؤلف واحد نُشر في 2025، قبل ظهور TranslateGemma، قيّم نموذج من Anthropic ترجمات ألمانية لصفحات موقع Hugo. حصل Mistral Small 3.1 24B على 8.5/10 وQwen3 14B على 8.0/10 في الصفحة الأولى، وحصل Qwen3 30B على 9.0/10 في الصفحة الثانية، فتغيّر ا
+- الإنجليزية ↔ الإسبانية/الفرنسية
+- TranslateGemma 12B وQwen3.5 9B
+- منشور Google يذكر اللغتين؛ Qwen: 201 لغة
+- Hy-MT2 7B وMistral Small 3.1 24B وQwen3 14B
+- بطاقة Hy-MT2 تذكر الألمانية؛ اختبار 2025
+- Hy-MT2 7B وTranslateGemma 12B وQwen3.5 9B
+- الصينية في بطاقة Hy-MT2 ومنشور Google
+- PLaMo 3 Translate 8B وHy-MT2 7B
+- بطاقتا PFN وTencent تذكران اليابانية
+- Hy-MT2 7B وPLaMo 3 Translate 8B وQwen3.5 9B
+- بطاقتا Hy-MT2 وPLaMo تذكران الكورية
+- NLLB-200 (غير تجاري) وMADLAD-400
+- التراخيص والاستخدام التجاري
+- <strong>تتراوح تراخيص هذه النماذج بين Apache 2.0 وشروط غير تجارية، فراجع الترخيص قبل استخدام أيٍّ منها في العمل.</strong> يلخص الجدول ما قرأته PromptQuorum في بطاقات النماذج في 23 ديسمبر 2026، وهو ليس استشارة قانونية.
+- الوسم "gemma"؛ يجب قبول شروط Google
+- تجاري: تسجيل إن كانت الإيرادات حتى مليار ين
+- البطاقة: غير مُصدَر للنشر الإنتاجي
+- البطاقة: لم يُقيَّم للاستخدام الإنتاجي
+- صيغة الموجّه وحدود السياق والعناصر النائبة
+- <strong>ثلاثة تفاصيل في الإعداد قد تغيّر نتيجة الترجمة المحلية: صيغة الموجّه، وطول المدخلات الذي صُمّم له النموذج، وما يحدث للعناصر النائبة والوسوم.</strong> النقاط التالية مأخوذة من بطاقات النماذج والصفحات المذكورة في المصادر، وقد قُرئت في 23 ديسمبر 2026.
+- **TranslateGemma:** تتوقع صفحة Ollama رسالة مستخدم واحدة تتضمن اسمي لغتي المصدر والهدف ورمزيهما حسب ISO، ويأتي النص بعد سطرين فارغين. وتذكر بطاقة Hugging Face سياق إدخال إجماليًا قدره 2K رمز، بينما تعرض صفحة Ollama نافذة 128K، فقسّم المستندات الطويلة واختبر الطول الذي تحتاجه.
+- **NLLB-200:** تذكر البطاقة أن النموذج دُرّب على مدخلات لا تزيد على 512 رمزًا وأنه غير مصمم للترجمة على مستوى المستند، فترجم جملة جملة أو فقرة فقرة.
+- **Hy-MT2:** لا تصف البطاقة موجّه نظام افتراضيًا، وتوصي للنموذجين 1.8B وَ7B بقيم top_p 0.6 وَtop_k 20 وَدرجة حرارة 0.7 وعقوبة تكرار 1.05.
+- **Qwen3.5:** تقول البطاقة إن النموذج يفكّر افتراضيًا وتصف إيقاف التفكير عبر إعداد قالب المحادثة `enable_thinking`؛ ولم تختبر PromptQuorum هذا الإعداد في Ollama.
+- **العناصر النائبة والوسوم:** تشير Localize إلى أن نماذج LLM غير حتمية وقد تتعامل خطأً مع العناصر النائبة ووسوم HTML؛ فبعد ترجمة نصوص الواجهة تحقق من بقاء كل متغيّر مثل {username} وكل وسم.
+- هل يمكنني استخدام نماذج الترجمة المحلية تجاريًا؟
+- يعتمد ذلك على النموذج. بحسب بطاقاتها على Hugging Face، تحمل Hy-MT2 وQwen3.5 وGemma 4 وسم الترخيص Apache 2.0، ويستخدم TranslateGemma شروط Gemma من Google، ويطلب PLaMo 3 Translate التسجيل للاستخدام التجاري عند إيرادات حتى مليار ين، وترخيص NLLB-200 هو CC-BY-NC 4.0. اقرأ نص الترخيص قبل أي استخدام تجاري.
+- أي نموذج محلي أجرّبه أولًا للغة اليابانية أو الكورية؟
+- للغة اليابانية، جرّب PLaMo 3 Translate وHy-MT2 بجانب TranslateGemma؛ فبطاقتا الأولين تذكران اليابانية، ويتيح PLaMo 3 Translate أسلوبًا عاديًا أو مهذّبًا. وللغة الكورية، تذكر بطاقتا Hy-MT2 وPLaMo 3 Translate الكورية، وتذكر بطاقة Qwen3.5 أنه يدعم 201 لغة. قارن 20 جملة حقيقية، لأن درجات الشركات هي أرقا
+- لماذا يخرج النص الطويل مقطوعًا أو ناقصًا؟
+- تختلف النماذج في طول المدخلات الذي صُمّمت له. تذكر بطاقة TranslateGemma سياق إدخال إجماليًا قدره 2K رمز وتذكر بطاقة NLLB-200 512 رمزًا لكل مدخل، فقسّم المستندات الطويلة عند حدود الفقرات أو الجمل وترجم الأجزاء منفصلة.
+- [إعلان TranslateGemma (Google)](https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/) — 55 زوج لغات واللغات المذكورة كأمثلة
+- [بطاقة نموذج Hy-MT2-7B (Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — وسم الترخيص واللغات وما أعلنته Tencent وإعدادات الاستدلال
+- [بطاقة نموذج PLaMo 3 Translate 8B (Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — شروط الترخيص واللغات والصيغ
+- [PFN تُصدر PLaMo 3 Translate (Innovatopia، باليابانية)](https://innovatopia.jp/ai/ai-news/119896/) — تقرير الإصدار ومقارنة PFN نفسها
+- [بطاقة نموذج Qwen3.5-9B (Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — وسم Apache 2.0 و201 لغة ووضع التفكير
+- [Qwen3.5 على Ollama](https://ollama.com/library/qwen3.5) — الوسوم وأحجام التنزيل
+- [بطاقة نموذج Gemma 4 31B (Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — وسم الترخيص واللغات المعلنة
+- [Gemma 4 على Ollama](https://ollama.com/library/gemma4) — الوسوم
+- [بطاقة نموذج NLLB-200 distilled 600M (Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — الترخيص وطول المدخلات والقيود
+- [بطاقة نموذج MADLAD-400 3B (Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — الترخيص واللغات والقيود
+- [Rost Glukhov: جودة ترجمة صفحات Hugo على Ollama](https://glukhov.org/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — اختبار إنجليزي-ألماني لمؤلف واحد
+- [Localize: أفضل نماذج LLM للترجمة](https://localizejs.com/articles/the-3-best-llms-for-translation) — ملاحظات حول العناصر النائبة والوسوم
+- 로컬 번역 LLM 추천 2026 | Prompt Bites
+- 번역에 가장 좋은 로컬 LLM은? TranslateGemma, Qwen3.5, Hy-MT2, PLaMo 3를 언어 쌍과 라이선스로 비교하고 직접 테스트하는 방법을 안내합니다.
+- PLaMo 3 Translate 0.8B/2B/8B/31B
+- TranslateGemma, Qwen3와 함께 시험해 볼 새 선택지로 Hy-MT2(Tencent), PLaMo 3 Translate(Preferred Networks, 일본어를 포함한 53개 언어), 범용 모델 Qwen3.5와 Gemma 4가 있으며 라이선스가 서로 다르므로 라이선스 표를 확인하십시오
+- TranslateGemma는 Gemma 이용 약관에 따라 배포되며, 모델 카드에는 ISO 언어 코드를 사용하는 고정 프롬프트 형식이 기재되어 있으므로 더 나은 결과를 위해 이를 따르십시오. 다운로드 크기는 2026년 12월 23일에 PromptQuorum이 읽은 Ollama 표기 값입니다. 변경 여부는 모델 페이지에서 확인하십시오. 공개된 비교는 테스트 세트가 서로 다르므로, 결정하기 전에 반드시 직접 가진 샘플로 테스트하십시오.
+- **Hunyuan-MT-7B(Tencent)** — Hugging Face에서만 제공(PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못함). 소수민족 언어 5개를 포함한 33개 언어를 대상으로 하며, Tencent는 참가한 WMT25 31개 언어 범주 중 30개에서 1위를 했다고 보고합니다(개발사 보고 수치). 사용 전에 모델 카드에서 라이선스 조건을 확인하십시오.
+- **Hy-MT2 1.8B, 7B, 30B-A3B(Tencent)** — Hugging Face에서 제공되며 모델 카드에 llama.cpp용 GGUF 저장소가 올라 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 카드의 라이선스 태그는 Apache 2.0이고 33개 언어를 소개합니다(표에는 광둥어, 중국어 번체 같은 변형을 포함해 38개 항목이 있습니다). Tencent는 7B와 30B-A3B 모델이 빠른 사고 모드에서 DeepSeek-V4-Pro와 Kimi K2.6을 
+- **PLaMo 3 Translate 0.8B, 2B, 8B, 31B(Preferred Networks)** — Hugging Face에서 제공되며 GGUF(Q4_K_M)와 MLX 4비트 빌드가 있습니다. PromptQuorum은 2026년 12월 23일에 Ollama 라이브러리 페이지를 찾지 못했습니다. 일본어, 영어, 한국어, 독일어, 중국어를 포함한 53개 언어를 지원하며, 카드에는 일본어 출력의 평서체 또는 존댓말 선택지가 적혀 있습니다. 라이선스는 PLaMo Community License입니다(라이선스 표 참조). Inno
+- **Qwen3.5 0.8B~35B** — `ollama run qwen3.5:9b`(`qwen3.5:27b`도 있음) — Ollama는 빌드에 따라 9B를 6.6 GB부터, 27B를 17 GB부터로 표시합니다. 라이선스 태그는 Apache 2.0이고 모델 카드는 201개 언어와 방언을 내세웁니다. 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작합니다(설정 절 참조).
+- **Gemma 4 E2B, E4B, 12B, 26B-A4B, 31B** — `ollama run gemma4:e4b`(`gemma4:12b`, `gemma4:26b`, `gemma4:31b`도 있음). 라이선스 태그는 Apache 2.0이고, 모델 카드는 35개 이상 언어를 기본 지원하며 140개 이상으로 사전 학습했다고 합니다(개발사 보고 수치). TranslateGemma는 여전히 Gemma 3 기반이며, PromptQuorum은 2026년 12월 23일에 Ollama 페이지에서 Gemma 4 기반 TranslateGemma 태
+- <strong>첫 테스트에서는 모델 카드에 두 언어가 모두 적힌 후보를 고르십시오. 표는 언어 지원 범위에 따른 시작점이며 품질 순위가 아닙니다.</strong> PromptQuorum은 2026년 12월 23일에 모델 카드를 읽었고, 이 표를 위해 자체 번역 품질 비교는 하지 않았습니다.
+- 영어-독일어에 대한 제3자 데이터로, TranslateGemma가 나오기 전인 2025년에 공개된 한 저자의 Ollama 테스트에서 Anthropic 모델이 Hugo 웹사이트 페이지의 독일어 번역을 채점했습니다. 첫 페이지에서는 Mistral Small 3.1 24B가 8.5/10, Qwen3 14B가 8.0/10이었고 두 번째 페이지에서는 Qwen3 30B가 9.0/10이어서 페이지에 따라 순위가 바뀌었습니다.
+- 한국어 사용자의 실제 설정 사례로, 2026년 4월 28일에 게시된 한국어 가이드(Tilnote)는 Windows용 번역 앱 LocalTranslator를 LM Studio에 연결하고 google/gemma-4-e4b 모델을 쓰도록 안내하며, 이 모델의 다운로드 용량을 6.33GB로 적었습니다. 이는 설치 안내이며 번역 품질 평가가 아닙니다.
+- TranslateGemma 12B, Qwen3.5 9B
+- Google 글에 둘 다 있음, Qwen은 201개 언어
+- Hy-MT2 7B, Mistral Small 3.1 24B, Qwen3 14B
+- Hy-MT2 카드에 독일어, 2025년 테스트 1건
+- Hy-MT2 7B, TranslateGemma 12B, Qwen3.5 9B
+- PLaMo 3 Translate 8B, Hy-MT2 7B
+- Hy-MT2 7B, PLaMo 3 Translate 8B, Qwen3.5 9B
+- Hy-MT2와 PLaMo 카드에 한국어, Qwen은 201개 언어
+- NLLB-200(비상업), MADLAD-400
+- <strong>이 모델들의 라이선스는 Apache 2.0부터 비상업 조건까지 다양하므로 업무에 쓰기 전에 라이선스를 확인하십시오.</strong> 표는 PromptQuorum이 2026년 12월 23일에 모델 카드에서 읽은 내용을 요약한 것이며 법률 자문이 아닙니다.
+- 태그 "gemma", Google 약관에 동의해야 다운로드
+- <strong>로컬 번역 결과는 프롬프트 형식, 모델이 예상하는 입력 길이, 자리표시자와 태그 처리라는 세 가지 설정에 따라 달라질 수 있습니다.</strong> 아래 내용은 출처에 적은 모델 카드와 페이지에서 2026년 12월 23일에 읽은 것입니다.
+- **TranslateGemma:** Ollama 페이지는 원문과 번역문 언어의 이름 및 ISO 코드가 들어간 사용자 메시지 하나를 예상하며, 본문은 빈 줄 두 개 뒤에 둡니다. Hugging Face 카드는 총 입력 컨텍스트를 2K 토큰으로 적고 Ollama 페이지는 128K 창을 표시하므로, 긴 문서는 나누고 필요한 길이로 시험하십시오.
+- **NLLB-200:** 카드에 따르면 이 모델은 최대 512토큰 입력으로 학습되었고 문서 수준 번역용으로 설계되지 않았으므로, 문장 또는 문단 단위로 번역하십시오.
+- **Hy-MT2:** 카드에는 기본 시스템 프롬프트가 설명되어 있지 않으며, 1.8B와 7B 모델에는 top_p 0.6, top_k 20, 온도 0.7, 반복 페널티 1.05를 권장합니다.
+- **Qwen3.5:** 카드에 따르면 이 모델은 기본적으로 사고 모드로 동작하며, 채팅 템플릿의 `enable_thinking` 설정으로 끄는 방법이 설명되어 있습니다. PromptQuorum은 이 설정을 Ollama에서 시험하지 않았습니다.
+- **자리표시자와 태그:** Localize는 LLM이 비결정적이어서 자리표시자와 HTML 태그를 잘못 처리할 수 있다고 지적합니다. UI 문자열을 번역한 뒤에는 {username} 같은 변수와 태그가 모두 남아 있는지 확인하십시오.
+- 로컬 번역 모델을 상업적으로 사용할 수 있습니까?
+- 모델에 따라 다릅니다. Hugging Face 카드에 따르면 Hy-MT2, Qwen3.5, Gemma 4는 Apache 2.0 라이선스 태그가 있고, TranslateGemma는 Google의 Gemma 약관을 쓰며, PLaMo 3 Translate는 매출 10억 엔 이하의 상업적 사용에 등록을 요구하고, NLLB-200은 CC-BY-NC 4.0입니다. 상업적으로 쓰기 전에 라이선스 전문을 읽으십시오.
+- 일본어나 한국어에는 어떤 로컬 모델을 먼저 시험해야 합니까?
+- 일본어는 TranslateGemma와 함께 PLaMo 3 Translate와 Hy-MT2를 시험하십시오. 앞의 두 모델 카드에는 일본어가 적혀 있고 PLaMo 3 Translate는 평서체 또는 존댓말 스타일을 제공합니다. 한국어는 Hy-MT2와 PLaMo 3 Translate 카드에 한국어가 적혀 있고 Qwen3.5 카드는 201개 언어를 내세웁니다. 각 업체의 점수는 개발사 보고 수치이므로 실제 문장 20개로 비교하십시오.
+- 긴 글의 번역이 잘리거나 불완전하게 나오는 이유는 무엇입니까?
+- 모델마다 예상하는 입력 길이가 다릅니다. TranslateGemma 카드는 총 입력 컨텍스트를 2K 토큰, NLLB-200 카드는 입력당 512토큰으로 적고 있으므로, 긴 문서는 문단이나 문장 경계에서 나누어 부분별로 번역하십시오.
+- [TranslateGemma 발표(Google 한국어)](https://blog.google/intl/ko-kr/company-news/technology/translategemma/) — 55개 언어 쌍, 예시 언어
+- [Hy-MT2-7B 모델 카드(Hugging Face)](https://huggingface.co/tencent/Hy-MT2-7B) — 라이선스 태그, 언어, Tencent의 보고, 추론 설정
+- [PLaMo 3 Translate 8B 모델 카드(Hugging Face)](https://huggingface.co/pfnet/plamo-3-translate-8b) — 라이선스 조건, 언어, 형식
+- [PFN, PLaMo 3 Translate 공개(Innovatopia, 일본어)](https://innovatopia.jp/ai/ai-news/119896/) — 공개 보도와 PFN의 자체 비교
+- [Qwen3.5-9B 모델 카드(Hugging Face)](https://huggingface.co/Qwen/Qwen3.5-9B) — Apache 2.0 태그, 201개 언어, 사고 모드
+- [Ollama의 Qwen3.5](https://ollama.com/library/qwen3.5) — 태그와 다운로드 크기
+- [Gemma 4 31B 모델 카드(Hugging Face)](https://huggingface.co/google/gemma-4-31b-it) — 라이선스 태그와 언어 지원 설명
+- [Ollama의 Gemma 4](https://ollama.com/library/gemma4) — 태그
+- [NLLB-200 distilled 600M 모델 카드(Hugging Face)](https://huggingface.co/facebook/nllb-200-distilled-600M) — 라이선스, 입력 길이, 한계
+- [MADLAD-400 3B 모델 카드(Hugging Face)](https://huggingface.co/google/madlad400-3b-mt) — 라이선스, 언어, 한계
+- [Rost Glukhov: Ollama에서 Hugo 페이지 번역 품질](https://glukhov.org/ko/llm-hosting/ollama/translation-quality-comparison-llms-on-ollama/) — 한 저자의 영어-독일어 테스트
+- [Tilnote: LocalTranslator와 LM Studio 설치 가이드](https://tilnote.io/pages/69f01394738aebedfc2c88ed) — 한국어 로컬 번역 설정 사례(2026년 4월)
+- [Localize: 번역에 적합한 LLM](https://localizejs.com/articles/the-3-best-llms-for-translation) — 자리표시자와 태그에 관한 지적

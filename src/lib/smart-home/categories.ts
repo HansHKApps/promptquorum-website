@@ -86,7 +86,7 @@ export const SMART_HOME_CATEGORIES: SmartHomeCategory[] = [
       'local-smart-home-energy-management',
       'matter-solar-inverter-heat-pump-integration',
       'home-assistant-energy-dashboard-guide',
-      'home-as-energy-microgrid-2027',
+      'home-as-energy-microgrid',
     ],
   },
   {
@@ -110,7 +110,7 @@ export const SMART_HOME_CATEGORIES: SmartHomeCategory[] = [
       'local-small-language-models-smart-home',
       'radar-presence-sensing-no-camera',
       'reducing-llm-hallucinations-home-automation',
-      'sensor-fusion-smart-home-2027',
+      'sensor-fusion-smart-home',
       'home-digital-twin-explained',
     ],
   },

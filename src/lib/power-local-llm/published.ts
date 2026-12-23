@@ -108,7 +108,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
 
   // Cat 8 — Tools & App Reviews
   'lm-studio-vs-jan-vs-gpt4all',
-  'best-local-models-tool-calling-2026',
+  'best-local-models-tool-calling',
 
   // Cat 9 — Voice, Speech & Multimodal
   'elevenlabs-vs-local-tts-piper-xtts',
@@ -852,6 +852,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'remynd-review',
   'rowboat-review',
   'pyvideotrans-review',
+  'brave-leo-review',
+  'qwenpaw-review',
+  'lobsterai-review',
   'videolingo-review',
   'witsy-review',
   'aloe-scribe-review',
@@ -954,6 +957,12 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'gpt-researcher-review',
   'fish-speech-review',
   'mtplx-review',
+  'snapotter-review',
+  'photonix-review',
+  'lingarr-review',
+  'weknora-review',
+  'pandawiki-review',
+  'notediscovery-review',
 
 ])
 

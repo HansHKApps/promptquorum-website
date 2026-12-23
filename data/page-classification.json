@@ -3447,7 +3447,7 @@
       "notes": []
     },
     {
-      "path": "/power-local-llm/best-local-models-tool-calling-2026",
+      "path": "/power-local-llm/best-local-models-tool-calling",
       "cluster": "power-local-llm",
       "role": "content",
       "format": "ranking",
@@ -9488,7 +9488,7 @@
       "notes": []
     },
     {
-      "path": "/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing",
+      "path": "/prompt-bites/local-ai-trend-hybrid-local-cloud-routing",
       "cluster": "prompt-bites",
       "role": "content",
       "format": "article",
@@ -9498,7 +9498,7 @@
       "notes": []
     },
     {
-      "path": "/prompt-bites/local-ai-trend-2027-local-agentic-ai",
+      "path": "/prompt-bites/local-ai-trend-local-agentic-ai",
       "cluster": "prompt-bites",
       "role": "content",
       "format": "article",
@@ -10890,7 +10890,7 @@
       "notes": []
     },
     {
-      "path": "/smart-home/home-as-energy-microgrid-2027",
+      "path": "/smart-home/home-as-energy-microgrid",
       "cluster": "smart-home",
       "role": "content",
       "format": "article",
@@ -11133,7 +11133,7 @@
       "notes": []
     },
     {
-      "path": "/smart-home/sensor-fusion-smart-home-2027",
+      "path": "/smart-home/sensor-fusion-smart-home",
       "cluster": "smart-home",
       "role": "content",
       "format": "article",
