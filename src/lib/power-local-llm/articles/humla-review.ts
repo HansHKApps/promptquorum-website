@@ -53,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Can Humla work without sending my meetings to the cloud?',
         answer:
-          'Per the project, yes: choose on-device Whisper for transcription and a local model through Ollama for recaps, and in fully local mode nothing leaves the Mac. Each cloud provider you add, such as OpenAI, Deepgram or Groq, receives what you send it under your own account.',
+          'Per the project, yes: choose on-device Whisper for transcription and a local model through Ollama for recaps, and in fully local mode no audio or text leaves the Mac (update checks, model downloads and the anonymous counters still use the network). Each cloud provider you add, such as OpenAI, Deepgram or Groq, receives what you send it under your own account.',
         bullets: [
           'Recording captures microphone and system audio as two separate streams, with no bot in the call.',
           'Notes sit in a local SQLite database and API keys in the macOS Keychain.',
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Kann Humla arbeiten, ohne meine Meetings in die Cloud zu schicken?',
         answer:
-          'Laut Projekt ja: Wählen Sie Whisper auf dem Gerät für die Transkription und ein lokales Modell über Ollama für die Zusammenfassung, dann verlässt im rein lokalen Modus nichts den Mac. Jeder Cloud-Anbieter, den Sie hinzufügen, etwa OpenAI, Deepgram oder Groq, erhält über Ihr eigenes Konto, was Sie ihm senden.',
+          'Laut Projekt ja: Wählen Sie Whisper auf dem Gerät für die Transkription und ein lokales Modell über Ollama für die Zusammenfassung, dann verlassen im rein lokalen Modus weder Audio noch Text den Mac (Update-Prüfungen, Modell-Downloads und die anonymen Zähler nutzen weiterhin das Netz). Jeder Cloud-Anbieter, den Sie hinzufügen, etwa OpenAI, Deepgram oder Groq, erhält über Ihr eigenes Konto, was Sie ihm senden.',
         bullets: [
           'Die Aufnahme erfasst Mikrofon und Systemton als zwei getrennte Spuren, ohne Bot im Call.',
           'Notizen liegen in einer lokalen SQLite-Datenbank, API-Schlüssel im macOS-Schlüsselbund.',
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Puede Humla funcionar sin enviar mis reuniones a la nube?',
         answer:
-          'Según el proyecto, sí: elige Whisper en el equipo para la transcripción y un modelo local mediante Ollama para los resúmenes, y en modo totalmente local nada sale del Mac. Cada proveedor en la nube que añadas, como OpenAI, Deepgram o Groq, recibe lo que le envíes con tu propia cuenta.',
+          'Según el proyecto, sí: elige Whisper en el equipo para la transcripción y un modelo local mediante Ollama para los resúmenes, y en modo totalmente local ni el audio ni el texto salen del Mac (las comprobaciones de actualización, las descargas de modelos y los contadores anónimos siguen usando la red). Cada proveedor en la nube que añadas, como OpenAI, Deepgram o Groq, recibe lo que le envíes con tu propia cuenta.',
         bullets: [
           'La grabación capta el micrófono y el sonido del sistema en dos flujos separados, sin bot en la llamada.',
           'Las notas están en una base de datos SQLite local y las claves de API en el llavero de macOS.',
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Humla peut-il fonctionner sans envoyer mes réunions dans le cloud ?',
         answer:
-          'Selon le projet, oui : choisissez Whisper sur l’appareil pour la transcription et un modèle local via Ollama pour les comptes rendus, et en mode entièrement local rien ne quitte le Mac. Chaque fournisseur cloud ajouté, comme OpenAI, Deepgram ou Groq, reçoit ce que vous lui envoyez, via votre propre compte.',
+          'Selon le projet, oui : choisissez Whisper sur l’appareil pour la transcription et un modèle local via Ollama pour les comptes rendus, et en mode entièrement local ni l’audio ni le texte ne quittent le Mac (les vérifications de mise à jour, les téléchargements de modèles et les compteurs anonymes utilisent toujours le réseau). Chaque fournisseur cloud ajouté, comme OpenAI, Deepgram ou Groq, reçoit ce que vous lui envoyez, via votre propre compte.',
         bullets: [
           'L’enregistrement capte le micro et le son du système en deux flux séparés, sans robot dans l’appel.',
           'Les notes sont dans une base SQLite locale et les clés API dans le trousseau macOS.',
@@ -1038,12 +1038,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Parakeet', 'Nemotron 3', 'Community-1'],
     current_hardware_mentioned: ['Apple Silicon', 'Mac'],
     leadAnswerBlock:
-      '**Humla（バージョン0.88.0、2026年12月11日公開）は、Apple Silicon搭載Mac向けの無料でMITライセンスの議事メモアプリです。マイクとシステム音声を録音し、話者を端末内で識別し、メモと文字起こしから要約を作成します。** ローカルのWhisperとOllamaモデルを使えば完全なオフライン利用も可能です。ここでの記述はプロジェクト自身のサイトとリポジトリ、およびサードパーティの掲載ページ1件に基づきます。',
+      '**Humla（バージョン0.88.0、2026年12月11日公開）は、Apple Silicon搭載Mac向けの無料でMITライセンスの議事メモアプリです。マイクとシステム音声を録音し、話者を端末内で識別し、メモと文字起こしから要約を作成します。** プロジェクトによれば、ローカルのWhisperとOllamaを使えばオフラインでも利用できます。ここでの記述はプロジェクト自身のサイト、ドキュメント、ブログ、GitHubリポジトリ、およびサードパーティの掲載ページ1件に基づきます。',
     quickAnswerTop: {
       ja: {
         question: 'Humlaは会議をクラウドに送らずに使えますか？',
         answer:
-          'プロジェクトによれば可能です。文字起こしに端末内のWhisper、要約にOllama経由のローカルモデルを選べば、完全ローカルモードでは何もMacの外に出ません。OpenAI、Deepgram、Groqなどクラウドの提供元を追加した場合は、自分のアカウントで送ったデータをその提供元が受け取ります。',
+          'プロジェクトによれば可能です。文字起こしに端末内のWhisper、要約にOllama経由のローカルモデルを選べば、完全ローカルモードでは音声もテキストもMacの外に出ません（更新確認、モデルのダウンロード、匿名カウンターはネットワークを使います）。OpenAI、Deepgram、Groqなどクラウドの提供元を追加した場合は、自分のアカウントで送ったデータをその提供元が受け取ります。',
         bullets: [
           'マイクとシステム音声を別々の2系統で録音し、通話にボットは入りません。',
           'メモはローカルのSQLiteデータベースに、APIキーはmacOSのキーチェーンに保存されます。',
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'O Humla funciona sem enviar minhas reuniões para a nuvem?',
         answer:
-          'Segundo o projeto, sim: escolha o Whisper no aparelho para a transcrição e um modelo local pelo Ollama para os resumos, e no modo totalmente local nada sai do Mac. Cada provedor em nuvem que você adicionar, como OpenAI, Deepgram ou Groq, recebe o que você enviar, pela sua própria conta.',
+          'Segundo o projeto, sim: escolha o Whisper no aparelho para a transcrição e um modelo local pelo Ollama para os resumos, e no modo totalmente local nem o áudio nem o texto saem do Mac (verificações de atualização, downloads de modelos e contadores anônimos ainda usam a rede). Cada provedor em nuvem que você adicionar, como OpenAI, Deepgram ou Groq, recebe o que você enviar, pela sua própria conta.',
         bullets: [
           'A gravação capta o microfone e o som do sistema em dois fluxos separados, sem bot na chamada.',
           'As notas ficam em um banco SQLite local e as chaves de API no Keychain do macOS.',
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يعمل Humla دون إرسال اجتماعاتي إلى السحابة؟',
         answer:
-          'وفق المشروع، نعم: اختر Whisper على الجهاز للتفريغ ونموذجًا محليًا عبر Ollama للملخصات، وفي الوضع المحلي بالكامل لا يغادر شيء جهاز Mac. أما كل مزوّد سحابي تضيفه، مثل OpenAI أو Deepgram أو Groq، فيستلم ما ترسله إليه عبر حسابك الخاص.',
+          'وفق المشروع، نعم: اختر Whisper على الجهاز للتفريغ ونموذجًا محليًا عبر Ollama للملخصات، وفي الوضع المحلي بالكامل لا يغادر الصوت ولا النص جهاز Mac (وتظل فحوص التحديث وتنزيلات النماذج والعدّادات المجهولة تستخدم الشبكة). أما كل مزوّد سحابي تضيفه، مثل OpenAI أو Deepgram أو Groq، فيستلم ما ترسله إليه عبر حسابك الخاص.',
         bullets: [
           'يسجّل الميكروفون وصوت النظام في مسارين منفصلين، دون بوت في المكالمة.',
           'تُحفظ الملاحظات في قاعدة بيانات SQLite محلية، ومفاتيح API في سلسلة مفاتيح macOS.',
@@ -1758,12 +1758,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Parakeet', 'Nemotron 3', 'Community-1'],
     current_hardware_mentioned: ['Apple Silicon', 'Mac'],
     leadAnswerBlock:
-      '**Humla（版本 0.88.0，2026 年 12 月 11 日发布）是适用于 Apple Silicon Mac 的免费 MIT 许可会议笔记应用，可录制麦克风和系统音频，在本机识别说话人，并根据你的笔记和转写生成摘要。** 配合本地 Whisper 和 Ollama 模型可完全离线使用；本文陈述来自项目自己的官网和仓库，另有一个第三方收录页面。',
+      '**Humla（版本 0.88.0，2026 年 12 月 11 日发布）是适用于 Apple Silicon Mac 的免费 MIT 许可会议笔记应用，可录制麦克风和系统音频，在本机识别说话人，并根据你的笔记和转写生成摘要。** 据项目介绍，配合本地 Whisper 和 Ollama 可离线使用；本文陈述来自项目自己的官网、文档、博客和仓库，另有一个第三方收录页面。',
     quickAnswerTop: {
       zh: {
         question: 'Humla 能否在不把会议发送到云端的情况下使用？',
         answer:
-          '据项目介绍可以：转写选择本机 Whisper，摘要选择通过 Ollama 运行的本地模型，在完全本地模式下不会有任何内容离开 Mac。你添加的每个云服务商（如 OpenAI、Deepgram 或 Groq）会通过你自己的账号接收你发送给它的内容。',
+          '据项目介绍可以：转写选择本机 Whisper，摘要选择通过 Ollama 运行的本地模型，在完全本地模式下音频和文字都不会离开 Mac（更新检查、模型下载和匿名计数器仍会使用网络）。你添加的每个云服务商（如 OpenAI、Deepgram 或 Groq）会通过你自己的账号接收你发送给它的内容。',
         bullets: [
           '录音将麦克风和系统音频分成两路，通话中没有机器人。',
           '笔记保存在本地 SQLite 数据库中，API 密钥保存在 macOS 钥匙串中。',
@@ -1998,12 +1998,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Whisper', 'Parakeet', 'Nemotron 3', 'Community-1'],
     current_hardware_mentioned: ['Apple Silicon', 'Mac'],
     leadAnswerBlock:
-      '**Humla(버전 0.88.0, 2026년 12월 11일 출시)는 Apple Silicon Mac용 무료 MIT 라이선스 회의 노트 앱으로, 마이크와 시스템 소리를 녹음하고 화자를 기기에서 구분하며 노트와 전사본으로 요약을 작성합니다.** 로컬 Whisper와 Ollama 모델을 쓰면 완전한 오프라인 사용이 가능하며, 여기 적은 내용은 프로젝트 자체 웹사이트와 저장소, 그리고 제3자 목록 한 곳에서 나온 것입니다.',
+      '**Humla(버전 0.88.0, 2026년 12월 11일 출시)는 Apple Silicon Mac용 무료 MIT 라이선스 회의 노트 앱으로, 마이크와 시스템 소리를 녹음하고 화자를 기기에서 구분하며 노트와 전사본으로 요약을 작성합니다.** 프로젝트에 따르면 로컬 Whisper와 Ollama를 쓰면 오프라인에서도 사용할 수 있으며, 여기 적은 내용은 프로젝트 자체 웹사이트, 문서, 블로그, 저장소와 제3자 목록 한 곳에서 나온 것입니다.',
     quickAnswerTop: {
       ko: {
         question: 'Humla는 회의를 클라우드로 보내지 않고 쓸 수 있나요?',
         answer:
-          '프로젝트에 따르면 가능합니다. 전사에는 기기 내 Whisper를, 요약에는 Ollama의 로컬 모델을 고르면 완전 로컬 모드에서는 아무것도 Mac 밖으로 나가지 않습니다. OpenAI, Deepgram, Groq 같은 클라우드 제공업체를 추가하면, 보낸 내용은 본인 계정을 통해 해당 업체가 받습니다.',
+          '프로젝트에 따르면 가능합니다. 전사에는 기기 내 Whisper를, 요약에는 Ollama의 로컬 모델을 고르면 완전 로컬 모드에서는 오디오도 텍스트도 Mac 밖으로 나가지 않습니다(업데이트 확인, 모델 다운로드, 익명 카운터는 계속 네트워크를 사용합니다). OpenAI, Deepgram, Groq 같은 클라우드 제공업체를 추가하면, 보낸 내용은 본인 계정을 통해 해당 업체가 받습니다.',
         bullets: [
           '마이크와 시스템 소리를 두 개의 별도 스트림으로 녹음하며 통화에 봇이 들어오지 않습니다.',
           '노트는 로컬 SQLite 데이터베이스에, API 키는 macOS 키체인에 저장됩니다.',
