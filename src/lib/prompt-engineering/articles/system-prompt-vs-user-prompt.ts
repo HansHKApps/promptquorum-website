@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude, and Gemini each have a settings field for standing instructions that apply across chats.** They are the closest consumer equivalent to a system prompt.",
         ],
         items: [
-          "**ChatGPT custom instructions:** On web and desktop, open Settings → Personalization → Custom instructions → ChatGPT and enter the text in \"ChatGPT instructions\"; on iOS and Android, open Settings → \"Customize ChatGPT\", make sure \"Enable customization\" is on, and write the text in \"Custom Instructions\". OpenAI's help page (read on 23 December 2026) describes these steps, lists up to 1,500 characters on Free and Go and up to 5,000 on Plus, Pro, Enterprise, Business, and Education, says they apply to all chats, and says there will be no API for custom instructions (it points to system messages in the Chat Completions API for a similar effect).",
+          "**ChatGPT custom instructions:** On web and desktop, open Settings → Personalization → Custom instructions → ChatGPT and enter the text in \"ChatGPT instructions\"; on iOS and Android, open Settings → \"Customize ChatGPT\", make sure \"Enable customization\" is on, and write the text in \"Custom Instructions\" (menu labels may differ by app language). OpenAI's help page (read on 23 December 2026) describes these steps, lists up to 1,500 characters on Free and Go and up to 5,000 on Plus, Pro, Enterprise, Business, and Education, says they apply to all chats, and says there will be no API for custom instructions (it points to system messages in the Chat Completions API for a similar effect).",
           "**Claude project instructions:** Inside a Claude project, choose \"Set project instructions.\" Anthropic's help page says Claude uses them for all chats within the project, and that projects are available to all users, including free accounts.",
           "**Gemini Gems:** When you create a Gem, you enter a name and instructions. Google's help page says Gems customize responses in the Gemini apps and that you can have Gemini help rewrite the instructions.",
         ],
@@ -245,9 +245,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "The PromptQuorum System Prompt Toggle",
+        title: "The PromptQuorum System Prompt Setting",
         content: [
-          "PromptQuorum has a setting that displays the system prompt PromptQuorum itself sends with each request to a connected model. It does not display instructions that a model vendor or another app adds on its own side.",
+          "PromptQuorum has a setting that can show what PromptQuorum sends with a request, including the system prompt, before it goes out. It does not display instructions that a model vendor or another app adds on its own side.",
         ],
       },
       claudeCodeStory: {
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude und Gemini haben jeweils ein Einstellungsfeld für dauerhafte Anweisungen, die über Chats hinweg gelten.** Sie sind das nächstliegende Gegenstück zum System Prompt für Endnutzer.",
         ],
         items: [
-          "**ChatGPT, Benutzerdefinierte Anweisungen (Custom Instructions):** In Web und Desktop über Einstellungen → Personalisierung → Benutzerdefinierte Anweisungen → ChatGPT und den Text im Feld „ChatGPT-Anweisungen“ eingeben; unter iOS und Android über Einstellungen → „ChatGPT anpassen“, „Anpassung aktivieren“ einschalten und den Text im Feld „Benutzerdefinierte Anweisungen“ eintragen. Die OpenAI-Hilfeseite (gelesen am 23. Dezember 2026) beschreibt diese Schritte; laut ihr sind bis sind bis zu 1.500 Zeichen bei Free und Go sowie bis zu 5.000 bei Plus, Pro, Enterprise, Business und Education möglich; sie gelten für alle Chats, und eine API für Custom Instructions wird es nicht geben (für einen ähnlichen Effekt verweist OpenAI auf System-Nachrichten der Chat Completions API).",
+          "**ChatGPT, Benutzerdefinierte Anweisungen (Custom Instructions):** In Web und Desktop über Einstellungen → Personalisierung → Benutzerdefinierte Anweisungen → ChatGPT und den Text im Feld „ChatGPT-Anweisungen“ eingeben; unter iOS und Android über Einstellungen → „ChatGPT anpassen“, „Anpassung aktivieren“ einschalten und den Text im Feld „Benutzerdefinierte Anweisungen“ eintragen. (Die Bezeichnungen können je nach App-Sprache abweichen.) Die OpenAI-Hilfeseite (gelesen am 23. Dezember 2026) beschreibt diese Schritte; laut ihr sind bis zu 1.500 Zeichen bei Free und Go sowie bis zu 5.000 bei Plus, Pro, Enterprise, Business und Education möglich; sie gelten für alle Chats, und eine API für Custom Instructions wird es nicht geben (für einen ähnlichen Effekt verweist OpenAI auf System-Nachrichten der Chat Completions API).",
           "**Claude, Projektanweisungen:** In einem Claude-Projekt „Set project instructions“ wählen. Laut Anthropic-Hilfeseite nutzt Claude sie für alle Chats im Projekt; Projekte stehen allen Nutzern offen, auch mit kostenlosem Konto.",
           "**Gemini, Gems:** Beim Anlegen eines Gems geben Sie einen Namen und Anweisungen ein. Laut Google-Hilfeseite passen Gems die Antworten in den Gemini-Apps an, und Gemini kann beim Umformulieren der Anweisungen helfen.",
         ],
@@ -639,9 +639,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "Der System-Prompt-Schalter in PromptQuorum",
+        title: "Die System-Prompt-Einstellung in PromptQuorum",
         content: [
-          "PromptQuorum hat eine Einstellung, die den System Prompt anzeigt, den PromptQuorum selbst bei jeder Anfrage an ein verbundenes Modell mitsendet. Anweisungen, die ein Modellanbieter oder eine andere App auf ihrer Seite ergänzt, zeigt sie nicht an.",
+          "PromptQuorum hat eine Einstellung, die vor dem Absenden einer Anfrage anzeigen kann, was PromptQuorum mitsendet, einschließlich des System Prompts. Anweisungen, die ein Modellanbieter oder eine andere App auf ihrer Seite ergänzt, zeigt sie nicht an.",
         ],
       },
       claudeCodeStory: {
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude y Gemini tienen un campo de ajustes para instrucciones permanentes que valen en todos los chats.** Son el equivalente de consumo más cercano a un system prompt.",
         ],
         items: [
-          "**Instrucciones personalizadas de ChatGPT:** en web y escritorio, abre Configuración → Personalización → Instrucciones personalizadas → ChatGPT e introduce el texto en \"Instrucciones para ChatGPT\"; en iOS y Android, abre Configuración → \"Personalizar ChatGPT\", comprueba que \"Habilitar personalización\" esté activada y escribe el texto en \"Instrucciones personalizadas\". La página de ayuda de OpenAI (leída el 23 de diciembre de 2026) describe estos pasos, indica hasta 1.500 caracteres en Free y Go y hasta 5.000 en Plus, Pro, Enterprise, Business y Education, que se aplican a todos los chats y que no habrá una API para instrucciones personalizadas (remite a los mensajes de sistema de la Chat Completions API para un efecto parecido).",
+          "**Instrucciones personalizadas de ChatGPT:** en web y escritorio, abre Configuración → Personalización → Instrucciones personalizadas → ChatGPT e introduce el texto en \"Instrucciones para ChatGPT\"; en iOS y Android, abre Configuración → \"Personalizar ChatGPT\", comprueba que \"Habilitar personalización\" esté activada y escribe el texto en \"Instrucciones personalizadas\" (los nombres de los menús pueden variar según el idioma de la app). La página de ayuda de OpenAI (leída el 23 de diciembre de 2026) describe estos pasos, indica hasta 1.500 caracteres en Free y Go y hasta 5.000 en Plus, Pro, Enterprise, Business y Education, que se aplican a todos los chats y que no habrá una API para instrucciones personalizadas (remite a los mensajes de sistema de la Chat Completions API para un efecto parecido).",
           "**Instrucciones de proyecto de Claude:** dentro de un proyecto de Claude, elige \"Set project instructions\". La página de ayuda de Anthropic indica que Claude las usa en todos los chats del proyecto y que los proyectos están disponibles para todos los usuarios, incluidas las cuentas gratuitas.",
           "**Gems de Gemini:** al crear un Gem, escribes un nombre y las instrucciones. La página de ayuda de Google indica que los Gems personalizan las respuestas en las apps de Gemini y que Gemini puede ayudarte a reescribir las instrucciones.",
         ],
@@ -1033,9 +1033,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "El interruptor de system prompts de PromptQuorum",
+        title: "El ajuste de system prompt de PromptQuorum",
         content: [
-          "PromptQuorum tiene un ajuste que muestra el system prompt que el propio PromptQuorum envía con cada petición a un modelo conectado. No muestra las instrucciones que un proveedor de modelos u otra app añadan por su lado.",
+          "PromptQuorum tiene un ajuste que puede mostrar, antes de enviar una petición, lo que PromptQuorum envía con ella, incluido el system prompt. No muestra las instrucciones que un proveedor de modelos u otra app añadan por su lado.",
         ],
       },
       claudeCodeStory: {
@@ -1407,7 +1407,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT、Claude 和 Gemini 各自提供一个设置字段，用来填写跨聊天生效的长期指令。** 它们是最接近系统提示词的面向个人用户的功能。",
         ],
         items: [
-          "**ChatGPT 自定义指令：** 在网页版和桌面版依次打开“设置”→“个性化”→“自定义指令”→ChatGPT，并在“ChatGPT 指令”中输入文字；在 iOS 和 Android 上依次打开“设置”→“自定义 ChatGPT”，确认已开启“启用自定义”，然后在“自定义指令”中输入文字。OpenAI 帮助页面（2026年12月23日阅读）介绍了这些步骤，并列出：Free 和 Go 最多 1,500 个字符，Plus、Pro、Enterprise、Business 和 Education 最多 5,000 个字符；自定义指令适用于所有聊天，并表示不会提供自定义指令的 API（如需类似效果，页面指向 Chat Completions API 的系统消息）。",
+          "**ChatGPT 自定义指令：** 在网页版和桌面版依次打开“设置”→“个性化”→“自定义指令”→ChatGPT，并在“ChatGPT 指令”中输入文字；在 iOS 和 Android 上依次打开“设置”→“自定义 ChatGPT”，确认已开启“启用自定义”，然后在“自定义指令”中输入文字（菜单名称可能因应用语言而异）。OpenAI 帮助页面（2026年12月23日阅读）介绍了这些步骤，并列出：Free 和 Go 最多 1,500 个字符，Plus、Pro、Enterprise、Business 和 Education 最多 5,000 个字符；自定义指令适用于所有聊天，并表示不会提供自定义指令的 API（如需类似效果，页面指向 Chat Completions API 的系统消息）。",
           "**Claude 项目指令：** 在 Claude 项目中选择“Set project instructions”。Anthropic 帮助页面指出，Claude 会在项目内的所有聊天中使用这些指令，并且所有用户（包括免费账户）都可以使用项目。",
           "**Gemini 的 Gem：** 创建 Gem 时需要填写名称和指令。Google 帮助页面指出，Gem 可以自定义 Gemini 应用中的回答，并且可以请 Gemini 帮你改写指令。",
         ],
@@ -1427,9 +1427,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "PromptQuorum 的系统提示词开关",
+        title: "PromptQuorum 的系统提示词设置",
         content: [
-          "PromptQuorum 有一项设置，用于显示 PromptQuorum 自己随每次请求发送给所连接模型的系统提示词。它不会显示模型服务商或其他应用在它们那一侧添加的指令。",
+          "PromptQuorum 有一项设置，可以在请求发出之前显示 PromptQuorum 随请求一起发送的内容，其中包括系统提示词。它不会显示模型服务商或其他应用在它们那一侧添加的指令。",
         ],
       },
       claudeCodeStory: {
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude e Gemini têm, cada um, um campo de configurações para instruções permanentes que valem em todos os chats.** São o equivalente de consumidor mais próximo de um system prompt.",
         ],
         items: [
-          "**Instruções personalizadas do ChatGPT:** na web e no desktop, abra Configurações → Personalização → Instruções personalizadas → ChatGPT e digite o texto em \"Instruções do ChatGPT\"; no iOS e no Android, abra Configurações → \"Personalizar o ChatGPT\", confirme que \"Ativar personalização\" está ligado e escreva o texto em \"Instruções personalizadas\". A página de ajuda da OpenAI (lida em 23 de dezembro de 2026) descreve esses passos, indica até 1.500 caracteres no Free e no Go e até 5.000 no Plus, Pro, Enterprise, Business e Education, diz que valem para todos os chats e que não haverá uma API para instruções personalizadas (ela indica as mensagens de sistema da Chat Completions API para um efeito parecido).",
+          "**Instruções personalizadas do ChatGPT:** na web e no desktop, abra Configurações → Personalização → Instruções personalizadas → ChatGPT e digite o texto em \"Instruções do ChatGPT\"; no iOS e no Android, abra Configurações → \"Personalizar o ChatGPT\", confirme que \"Ativar personalização\" está ligado e escreva o texto em \"Instruções personalizadas\" (os nomes dos menus podem variar conforme o idioma do app). A página de ajuda da OpenAI (lida em 23 de dezembro de 2026) descreve esses passos, indica até 1.500 caracteres no Free e no Go e até 5.000 no Plus, Pro, Enterprise, Business e Education, diz que valem para todos os chats e que não haverá uma API para instruções personalizadas (ela indica as mensagens de sistema da Chat Completions API para um efeito parecido).",
           "**Instruções de projeto do Claude:** dentro de um projeto do Claude, escolha \"Set project instructions\". A página de ajuda da Anthropic diz que o Claude as usa em todos os chats do projeto e que os projetos estão disponíveis para todos os usuários, inclusive contas gratuitas.",
           "**Gems do Gemini:** ao criar um Gem, você informa um nome e as instruções. A página de ajuda do Google diz que os Gems personalizam as respostas nos apps do Gemini e que o Gemini pode ajudar a reescrever as instruções.",
         ],
@@ -1821,9 +1821,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "O botão de system prompt do PromptQuorum",
+        title: "A configuração de system prompt do PromptQuorum",
         content: [
-          "O PromptQuorum tem uma configuração que exibe o system prompt que o próprio PromptQuorum envia a cada requisição a um modelo conectado. Ela não exibe instruções que um fornecedor de modelo ou outro app adicione do seu lado.",
+          "O PromptQuorum tem uma configuração que pode mostrar, antes de uma requisição ser enviada, o que o PromptQuorum envia com ela, incluindo o system prompt. Ela não exibe instruções que um fornecedor de modelo ou outro app adicione do seu lado.",
         ],
       },
       claudeCodeStory: {
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude et Gemini ont chacun un champ de réglages pour des instructions permanentes valables dans tous les chats.** C'est l'équivalent grand public le plus proche d'un prompt système.",
         ],
         items: [
-          "**Instructions personnalisées de ChatGPT :** sur le web et le bureau, ouvrez Paramètres → Personnalisation → Instructions personnalisées → ChatGPT et saisissez le texte dans « Instructions pour ChatGPT » ; sur iOS et Android, ouvrez Paramètres → « Personnaliser ChatGPT », vérifiez que « Activer la personnalisation » est activé et saisissez le texte dans « Instructions personnalisées ». La page d'aide d'OpenAI (lue le 23 décembre 2026) décrit ces étapes, indique jusqu'à 1 500 caractères avec Free et Go et jusqu'à 5 000 avec Plus, Pro, Enterprise, Business et Education, précise qu'elles s'appliquent à tous les chats et qu'il n'y aura pas d'API pour les instructions personnalisées (elle renvoie aux messages système de la Chat Completions API pour un effet comparable).",
+          "**Instructions personnalisées de ChatGPT :** sur le web et le bureau, ouvrez Paramètres → Personnalisation → Instructions personnalisées → ChatGPT et saisissez le texte dans « Instructions pour ChatGPT » ; sur iOS et Android, ouvrez Paramètres → « Personnaliser ChatGPT », vérifiez que « Activer la personnalisation » est activé et saisissez le texte dans « Instructions personnalisées » (les intitulés des menus peuvent varier selon la langue de l'application). La page d'aide d'OpenAI (lue le 23 décembre 2026) décrit ces étapes, indique jusqu'à 1 500 caractères avec Free et Go et jusqu'à 5 000 avec Plus, Pro, Enterprise, Business et Education, précise qu'elles s'appliquent à tous les chats et qu'il n'y aura pas d'API pour les instructions personnalisées (elle renvoie aux messages système de la Chat Completions API pour un effet comparable).",
           "**Instructions de projet de Claude :** dans un projet Claude, choisissez « Set project instructions ». La page d'aide d'Anthropic indique que Claude les utilise pour tous les chats du projet et que les projets sont disponibles pour tous les utilisateurs, y compris les comptes gratuits.",
           "**Gems de Gemini :** quand vous créez un Gem, vous saisissez un nom et des instructions. La page d'aide de Google indique que les Gems personnalisent les réponses dans les applications Gemini et que Gemini peut aider à reformuler les instructions.",
         ],
@@ -2215,9 +2215,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "Le bouton de prompt système de PromptQuorum",
+        title: "Le réglage de prompt système de PromptQuorum",
         content: [
-          "PromptQuorum propose un réglage qui affiche le prompt système que PromptQuorum envoie lui-même avec chaque requête à un modèle connecté. Il n'affiche pas les instructions qu'un fournisseur de modèle ou une autre application ajoute de son côté.",
+          "PromptQuorum propose un réglage qui peut afficher, avant l'envoi d'une requête, ce que PromptQuorum envoie avec elle, y compris le prompt système. Il n'affiche pas les instructions qu'un fournisseur de modèle ou une autre application ajoute de son côté.",
         ],
       },
       claudeCodeStory: {
@@ -2589,7 +2589,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT、Claude、Geminiには、それぞれチャット全体に適用される継続的な指示を入れる設定欄があります。** 一般ユーザー向けでは、システムプロンプトに最も近いものです。",
         ],
         items: [
-          "**ChatGPTのカスタム指示：** Webとデスクトップでは、「設定」→「パーソナライズ」→「カスタム指示」→「ChatGPT」の順に開き、「ChatGPT への指示」に入力します。iOSとAndroidでは、「設定」→「ChatGPT をカスタマイズ」を開き、「カスタマイズを有効にする」がオンになっていることを確認して、「カスタム指示」欄に入力します。OpenAIのヘルプページ（2026年12月23日に読み取った）はこれらの手順を説明しており、それによると、上限はFreeとGoで1,500文字、Plus、Pro、Enterprise、Business、Educationで5,000文字で、すべてのチャットに適用されます。また、カスタム指示用のAPIは提供されない旨が記載されており、同様の効果にはChat Completions APIのシステムメッセージが案内されています。",
+          "**ChatGPTのカスタム指示：** Webとデスクトップでは、「設定」→「パーソナライズ」→「カスタム指示」→「ChatGPT」の順に開き、「ChatGPT への指示」に入力します。iOSとAndroidでは、「設定」→「ChatGPT をカスタマイズ」を開き、「カスタマイズを有効にする」がオンになっていることを確認して、「カスタム指示」欄に入力します（メニューの名称はアプリの言語によって異なる場合があります）。OpenAIのヘルプページ（2026年12月23日に読み取った）はこれらの手順を説明しており、それによると、上限はFreeとGoで1,500文字、Plus、Pro、Enterprise、Business、Educationで5,000文字で、すべてのチャットに適用されます。また、カスタム指示用のAPIは提供されない旨が記載されており、同様の効果にはChat Completions APIのシステムメッセージが案内されています。",
           "**Claudeのプロジェクト指示：** Claudeのプロジェクト内で「Set project instructions」を選びます。Anthropicのヘルプページによると、Claudeはプロジェクト内のすべてのチャットでこの指示を使い、プロジェクトは無料アカウントを含むすべてのユーザーが利用できます。",
           "**GeminiのGem：** Gemを作成するときに、名前と指示を入力します。Googleのヘルプページによると、GemはGeminiアプリでの回答をカスタマイズでき、指示の書き直しをGeminiに手伝わせることもできます。",
         ],
@@ -2609,9 +2609,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "PromptQuorumのシステムプロンプト表示トグル",
+        title: "PromptQuorumのシステムプロンプト表示設定",
         content: [
-          "PromptQuorumには、PromptQuorum自身が接続先モデルへのリクエストごとに送るシステムプロンプトを表示する設定があります。モデル提供元や他のアプリがそれぞれの側で追加する指示は表示されません。",
+          "PromptQuorumには、リクエストを送信する前に、PromptQuorumがリクエストと一緒に送る内容（システムプロンプトを含む）を表示できる設定があります。モデル提供元や他のアプリがそれぞれの側で追加する指示は表示されません。",
         ],
       },
       claudeCodeStory: {
@@ -2982,7 +2982,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**لدى ChatGPT وClaude وGemini حقل إعدادات خاص بالتعليمات الدائمة التي تسري عبر المحادثات.** وهي أقرب مكافئ للمستخدم العادي لـ System Prompt.",
         ],
         items: [
-          "**التعليمات المخصصة في ChatGPT:** في الويب وسطح المكتب افتح الإعدادات ← التخصيص ← التعليمات المخصصة ← ChatGPT واكتب النص في حقل «تعليمات ChatGPT»؛ وفي iOS وAndroid افتح الإعدادات ← «تخصيص ChatGPT»، وتأكد من تشغيل «تمكين التخصيص»، واكتب النص في حقل «التعليمات المخصصة». تصف صفحة المساعدة من OpenAI (قُرئت في 23 ديسمبر 2026) هذه الخطوات، وتذكر حدًّا يصل إلى 1,500 حرف في Free وGo، وإلى 5,000 حرف في Plus وPro وEnterprise وBusiness وEducation، وأنها تسري على كل المحادثات، وأنه لن تكون هناك واجهة API للتعليمات المخصصة (وتحيل إلى رسائل النظام في Chat Completions API لتأثير مشابه).",
+          "**التعليمات المخصصة في ChatGPT:** في الويب وسطح المكتب افتح الإعدادات ← التخصيص ← التعليمات المخصصة ← ChatGPT واكتب النص في حقل «تعليمات ChatGPT»؛ وفي iOS وAndroid افتح الإعدادات ← «تخصيص ChatGPT»، وتأكد من تشغيل «تمكين التخصيص»، واكتب النص في حقل «التعليمات المخصصة» (قد تختلف تسميات القوائم باختلاف لغة التطبيق). تصف صفحة المساعدة من OpenAI (قُرئت في 23 ديسمبر 2026) هذه الخطوات، وتذكر حدًّا يصل إلى 1,500 حرف في Free وGo، وإلى 5,000 حرف في Plus وPro وEnterprise وBusiness وEducation، وأنها تسري على كل المحادثات، وأنه لن تكون هناك واجهة API للتعليمات المخصصة (وتحيل إلى رسائل النظام في Chat Completions API لتأثير مشابه).",
           "**تعليمات المشروع في Claude:** داخل مشروع Claude اختر «Set project instructions». تذكر صفحة المساعدة من Anthropic أن Claude يستخدمها في كل المحادثات داخل المشروع، وأن المشاريع متاحة لجميع المستخدمين، ومنهم أصحاب الحسابات المجانية.",
           "**Gems في Gemini:** عند إنشاء Gem تُدخل اسمًا وتعليمات. تذكر صفحة المساعدة من Google أن Gems تخصص الإجابات في تطبيقات Gemini، وأن بإمكانك الاستعانة بـ Gemini لإعادة صياغة التعليمات.",
         ],
@@ -3002,9 +3002,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "مفتاح System Prompt في PromptQuorum",
+        title: "إعداد System Prompt في PromptQuorum",
         content: [
-          "يوفّر PromptQuorum إعدادًا يعرض System Prompt الذي يرسله PromptQuorum نفسه مع كل طلب إلى النموذج المتصل. ولا يعرض التعليمات التي يضيفها مزوّد النموذج أو تطبيق آخر من جانبه.",
+          "يوفّر PromptQuorum إعدادًا يمكنه عرض ما يرسله PromptQuorum مع الطلب، بما في ذلك System Prompt، قبل إرسال الطلب. ولا يعرض التعليمات التي يضيفها مزوّد النموذج أو تطبيق آخر من جانبه.",
         ],
       },
       claudeCodeStory: {
@@ -3366,7 +3366,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**제약을 먼저:** 해야 할 일보다 하지 말아야 할 일을 먼저 나열하십시오. \"통계를 지어내지 마십시오\", \"과장하지 마십시오\", \"목록에 없는 기능을 제안하지 마십시오\"는 모델에 명확한 경계를 주지만, 어떤 표현도 효과가 보장되지는 않으므로 하나씩 시험해 보십시오.",
           "**형식 지정:** 출력 형식(JSON, Markdown, 글머리 기호, 번호 단계, 일반 텍스트)을 정의하십시오. 형식 지정이 없으면 모든 사용자 프롬프트가 형식을 반복해서 지정해야 합니다.",
           "**범위의 경계:** 처리할 요청을 정의하십시오. \"API 질문에만 답하십시오\", \"Python 조언을 제공하십시오\", \"문제 해결을 지원하십시오\"처럼 범위가 명확하면 범위 밖의 답변이 줄어듭니다.",
-          "**여러 모델에서 테스트:** 시스템 프롬프트를 [여러 모델](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)에서 시험하십시오. 예를 들어 GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (이전 세대)입니다. Anthropic이 문서에서 밝히기로는 Opus 4.5와 Opus 4.6 모델이 이전 모델보다 시스템 프롬프트에 한층 민감하게 반응하므로, 한 모델에 맞춘 표현이 다른 모델에서는 과하게 작용할 수 있습니다.",
+          "**여러 모델에서 테스트:** 시스템 프롬프트를 [여러 모델](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)에서 시험하십시오. 예를 들어 GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (이전 세대)입니다. Anthropic이 문서에서 밝히기로는 Claude Opus 4.5와 Claude Opus 4.6 모델이 이전 모델보다 시스템 프롬프트에 한층 민감하게 반응하므로, 한 모델에 맞춘 표현이 다른 모델에서는 과하게 작용할 수 있습니다.",
           "**안정적이고 짧게:** Microsoft 문서는 짧은 시스템 메시지가 더 나은 성능을 내는 경우가 많고, 지연 시간을 줄이며, 사용자 프롬프트를 위한 컨텍스트 윈도우를 더 많이 남긴다고 설명합니다. Google의 Gemini 문서는 대화 도중 `system_instruction`을 바꾸면 프롬프트 캐시가 무효화된다고 설명하고, Anthropic의 모델 개요는 캐시 읽기를 모델에 따라 기본 입력 가격의 2.5%에서 10%로 제시합니다. 따라서 거의 바뀌지 않는 텍스트는 재사용 비용이 더 낮습니다.",
         ],
       },
@@ -3376,7 +3376,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude, Gemini에는 각각 모든 채팅에 적용되는 지속적인 지침을 넣는 설정 항목이 있습니다.** 일반 사용자용으로는 시스템 프롬프트에 가장 가까운 기능입니다.",
         ],
         items: [
-          "**ChatGPT 맞춤형 지침:** 웹과 데스크톱에서는 \"설정\" → \"개인 맞춤 설정\" → \"맞춤형 지침\" → \"ChatGPT\"를 열고 \"ChatGPT 지침\"에 입력합니다. iOS와 Android에서는 \"설정\" → \"ChatGPT 맞춤 설정\"을 열고 \"맞춤 설정 활성화\"가 켜져 있는지 확인한 뒤 \"맞춤형 지침\" 항목에 입력합니다. OpenAI 도움말 페이지(2026년 12월 23일에 읽은)는 이 절차를 설명하며, 이에 따르면 한도는 Free와 Go에서 1,500자, Plus, Pro, Enterprise, Business, Education에서 5,000자이며 모든 채팅에 적용됩니다. 또한 맞춤형 지침용 API는 제공되지 않을 것이라고 안내하며, 비슷한 효과를 위해서는 Chat Completions API의 시스템 메시지를 안내합니다.",
+          "**ChatGPT 맞춤형 지침:** 웹과 데스크톱에서는 \"설정\" → \"개인 맞춤 설정\" → \"맞춤형 지침\" → \"ChatGPT\"를 열고 \"ChatGPT 지침\"에 입력합니다. iOS와 Android에서는 \"설정\" → \"ChatGPT 맞춤 설정\"을 열고 \"맞춤 설정 활성화\"가 켜져 있는지 확인한 뒤 \"맞춤형 지침\" 항목에 입력합니다(메뉴 이름은 앱 언어에 따라 다를 수 있습니다). OpenAI 도움말 페이지(2026년 12월 23일에 읽은)는 이 절차를 설명하며, 이에 따르면 한도는 Free와 Go에서 1,500자, Plus, Pro, Enterprise, Business, Education에서 5,000자이며 모든 채팅에 적용됩니다. 또한 맞춤형 지침용 API는 제공되지 않을 것이라고 안내하며, 비슷한 효과를 위해서는 Chat Completions API의 시스템 메시지를 안내합니다.",
           "**Claude 프로젝트 지침:** Claude 프로젝트 안에서 \"Set project instructions\"를 선택합니다. Anthropic 도움말 페이지에 따르면 Claude는 프로젝트 내 모든 채팅에서 이 지침을 사용하며, 프로젝트는 무료 계정을 포함한 모든 사용자가 이용할 수 있습니다.",
           "**Gemini Gem:** Gem을 만들 때 이름과 지침을 입력합니다. Google 도움말 페이지에 따르면 Gem은 Gemini 앱의 응답을 맞춤 설정하며, 지침을 다시 쓰는 일을 Gemini에게 맡길 수도 있습니다.",
         ],
@@ -3396,9 +3396,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
       },
       promptquorumToggle: {
-        title: "PromptQuorum의 시스템 프롬프트 토글",
+        title: "PromptQuorum의 시스템 프롬프트 설정",
         content: [
-          "PromptQuorum에는 PromptQuorum이 연결된 모델에 요청마다 직접 보내는 시스템 프롬프트를 보여 주는 설정이 있습니다. 모델 제공업체나 다른 앱이 자기 쪽에서 추가하는 지침은 표시되지 않습니다.",
+          "PromptQuorum에는 요청을 보내기 전에 PromptQuorum이 요청과 함께 보내는 내용(시스템 프롬프트 포함)을 보여 줄 수 있는 설정이 있습니다. 모델 제공업체나 다른 앱이 자기 쪽에서 추가하는 지침은 표시되지 않습니다.",
         ],
       },
       claudeCodeStory: {
