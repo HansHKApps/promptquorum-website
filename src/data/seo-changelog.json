@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -126869,6 +126869,123 @@
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27fde0f1-d7fa-43bd-a95b-4e2530274945",
+    "slug": "/power-local-llm/local-ai-image-generation-vs-cloud",
+    "date": "2026-12-22T23:54:58.334Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Run FLUX, SD 3.5 and Qwen-Image free on your own GPU, or use Adobe Firefly and getimg.ai in the cloud. VRAM, licenses and fine print compared.",
+        "new": "Compare FLUX, SD 3.5, Qwen-Image and Z-Image Turbo on your own GPU with Adobe Firefly and getimg.ai in the cloud: VRAM, licenses and prices."
+      }
+    ],
+    "reason": "batch4 full refresh 2026-12-23: Qwen-Image-2.1 licence correction, Z-Image Turbo, prices with read dates, interfaces and break-even sections, 9 new heroes, meta rewrites for KO/JA/ES/DE query coverage",
+    "queries": [
+      "로컬 ai 이미지 생성",
+      "로컬 이미지 생성 ai",
+      "로컬 ai 이미지 생성 모델",
+      "flux ai ローカル",
+      "画像生成ai ローカル 比較",
+      "hay algun modelo local para generacion de imagenes",
+      "flux lokal"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 5680,
+      "clicks": 113,
+      "ctr": 0.0199,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e82d0387-c67c-4015-abca-06e2120cc0ef",
+    "slug": "/power-local-llm/ultimate-vocal-remover-review",
+    "date": "2026-12-23T00:13:39.883Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ultimate Vocal Remover Review: Free Local Stem Splitter",
+        "new": "Ultimate Vocal Remover 6 Review: Free Stem Splitter"
+      }
+    ],
+    "reason": "Page refreshed for UVR 6 (released 2026-12-11, v6.0.3 2026-12-18): title/meta aligned to the 'ultimate vocal remover 6' and uvr6 queries, FAQ for Linux, safe download and installer choice, new heroes",
+    "queries": [
+      "ultimate vocal remover",
+      "ultimate vocal remover 6",
+      "uvr6",
+      "ultimate vocal remover linux",
+      "uvr"
+    ],
+    "baseline": {
+      "position": 9.72,
+      "impressions": 5026,
+      "clicks": 26,
+      "ctr": 0.005173099880620772,
+      "period": "2026-11-26..2026-12-23 (28d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fbb108e6-ef19-4df4-9e9e-fc4353904666",
+    "slug": "/power-local-llm/voicestudio-review",
+    "date": "2026-12-23T01:02:28.245Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "VoiceStudio review: free AGPL-3.0 local studio for voice cloning, video dubbing, dictation and transcription on Mac, Windows and Linux. Not tested.",
+        "new": "Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, license notes. Not tested."
+      }
+    ],
+    "reason": "batch4 refresh: GSC gaps (is voicestudio good, voicestudio pro, requirements, android apk, JA 日本語), 0.6.2 facts, Pro pricing, FAQ 6 to 10, FR title Test to Avis",
+    "queries": [
+      "voicestudio",
+      "is voicestudio good",
+      "voice studio github apk",
+      "voicestudio pro",
+      "voice studio requisitos",
+      "voicestudio 使い方",
+      "voicestudio 日本語"
+    ],
+    "baseline": {
+      "position": 8.85,
+      "impressions": 3027,
+      "clicks": 18,
+      "ctr": 0.005946481665014866,
+      "period": "2026-11-26..2026-12-23 (28d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9b7d9c8c-53d2-4013-b646-337d215acd9c",
+    "slug": "/local-llms/best-local-llms-business-writing",
+    "date": "2026-12-23T01:12:08.555Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Best local LLMs for writing emails and business documents: Mistral Small 3.2 24B for concise drafts, Qwen3.8-27B for proposals, Gemma 4 12B for laptops.",
+        "new": "Editorial picks of local LLMs for emails and business documents: Mistral Small 3.2 24B for drafts, Qwen3.8-27B for proposals, Gemma 4 12B for laptops."
+      }
+    ],
+    "reason": "b4-p12 refresh 2026-12-23: model cards re-read, Qwen4-35B-A3B and Mistral Small 4 options, thinking-mode and test-your-own FAQs, EN FAQ questions aligned to GSC queries, VRAM-based context default, 9 locales; meta softened from Best to Editorial picks",
+    "queries": [
+      "best llm for email writing",
+      "best llm for writing emails",
+      "local llm for business",
+      "best local llm for writing",
+      "writing style analysis",
+      "best private or self-hosted ai for business communications"
+    ],
+    "baseline": {
+      "position": 9.28,
+      "impressions": 1454,
+      "clicks": 20,
+      "ctr": 0.013755158184319119,
+      "period": "28d 2026-11-26 to 2026-12-23 (EN)"
     },
     "deployedAt": null
   },
