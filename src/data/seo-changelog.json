@@ -127862,5 +127862,40 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "f76ff174-38aa-4969-b52a-0a22c46126ab",
+    "slug": "/power-local-llm/kokoro-vs-elevenlabs",
+    "date": "2026-12-23T02:32:02.394Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kokoro is a free, Apache-2.0 local TTS model (82M parameters, 54 voices, 8 languages). ElevenLabs is paid cloud with cloning and 90+ languages. Compared.",
+        "new": "Kokoro is free under Apache 2.0 (82M parameters, 54 voices). ElevenLabs is paid cloud; it lists on-premise and on-device as enterprise early access."
+      },
+      {
+        "field": "seoTitle-ja",
+        "old": "Kokoro vs ElevenLabs:無料ローカルTTS比較",
+        "new": "Kokoro vs ElevenLabs:無料とローカル比較"
+      }
+    ],
+    "reason": "Batch-4 full refresh: enterprise ElevenLabs local deployment, language coverage, new Kokoro voices and ElevenLabs local sections, FAQ 17 per locale",
+    "queries": [
+      "kokoro vs elevenlabs",
+      "is kokoro free",
+      "elevenlabs vs kokoro",
+      "elevenlabs local",
+      "elevenlabs local model",
+      "is kokoro tts free for commercial use",
+      "elevenlabs ローカル"
+    ],
+    "baseline": {
+      "position": 8.15,
+      "impressions": 1749,
+      "clicks": 11,
+      "ctr": 0.006289308176100629,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
