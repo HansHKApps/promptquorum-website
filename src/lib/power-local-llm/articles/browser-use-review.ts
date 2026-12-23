@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Driving your own open Chrome gives the agent access to the sites you are logged into, and page text becomes part of the model\'s input, so a malicious page can try to steer the agent. The maker\'s homepage lists a US or EU cloud, with EU runs staying in Frankfurt; PromptQuorum did not verify this.',
           ],
           callouts: [
-            { type: 'note', text: 'These are the maker\'s statements, not audit results. For work or customer accounts, read the privacy policy and terms first and use a separate browser profile. The maker\'s terms of service list "data mining, robots, scraping, or similar data gathering or extraction methods" among prohibited conduct for users of its service, and automating another website can breach that site\'s terms, so check them before running an agent, especially with CAPTCHA-solving or stealth features.' },
+            { type: 'note', text: 'These are the maker\'s statements, not audit results. For work or customer accounts, read the privacy policy and terms first and use a separate browser profile. The maker\'s terms of service list "data mining, robots, scraping, or similar data gathering or extraction methods" among prohibited conduct for users of its service, and automating another website can breach that site\'s terms, so check them before running an agent, especially with CAPTCHA-solving or stealth features. PromptQuorum is not giving legal advice; read the terms yourself.' },
           ],
         },
         pricing: {
@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT, 15 April 2026 (German): in its test of the hosted service, a request for ten tortilla recipes from the German recipe site Chefkoch returned one recipe, while ChatGPT\'s agent mode returned eight of the first ten; the article says Browser Use did not convince in its tests. It also noted that step-based billing made costs hard to predict in advance.',
             'GIGAZINE, 17 May 2026 (Japanese): asked directly, Google Gemini named three articles that were not the newest on GIGAZINE\'s tasting category; Browser Use\'s cloud version retrieved the three newest titles. The article also warns that some sites\' terms of service restrict automated data collection.',
-            'Dale Seo\'s engineering blog (Korean, undated): each step involves a model call that takes about 2 to 5 seconds and costs tokens, so the author suggests running predictable repeat tasks as Playwright scripts and giving Browser Use only the pages that change often or need judgment.',
+            'Dale Seo\'s engineering blog (Korean, 27 March 2026, revised 22 October 2026): each step involves a model call that takes about 2 to 5 seconds and costs tokens, so the author suggests running predictable repeat tasks as Playwright scripts and giving Browser Use only the pages that change often or need judgment.',
           ],
         },
         vsAlternatives: {
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — what Playwright and Playwright MCP are, read on 23 December 2026.',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 15 April 2026 test of the hosted service (German), read on 23 December 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — 17 May 2026 review (Japanese), read on 23 December 2026.',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — engineering blog post (Korean, undated), read on 23 December 2026.',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — engineering blog post (Korean, 27 March 2026, revised 22 October 2026), read on 23 December 2026.',
             '[Localhosted listing](https://localhosted.com/browser-use) — directory listing with tags, read on 23 December 2026.',
           ],
         },
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Wenn der Agent Ihr eigenes geöffnetes Chrome steuert, erhält er Zugriff auf die Seiten, bei denen Sie angemeldet sind, und Seitentext wird Teil der Modelleingabe, sodass eine bösartige Seite versuchen kann, den Agenten zu lenken. Die Startseite des Herstellers nennt eine US- oder EU-Cloud, bei der EU-Läufe in Frankfurt bleiben; PromptQuorum hat das nicht überprüft.',
           ],
           callouts: [
-            { type: 'note', text: 'Dies sind Angaben des Herstellers, keine Prüfergebnisse. Lesen Sie bei Arbeits- oder Kundenkonten zuerst Datenschutzerklärung und Nutzungsbedingungen und verwenden Sie ein separates Browser-Profil. Die Nutzungsbedingungen des Herstellers führen unter den untersagten Handlungen für Nutzer seines Dienstes das Data Mining, den Einsatz von Robotern, Scraping und ähnliche Methoden der Datensammlung oder -extraktion auf, und die Automatisierung einer fremden Website kann gegen deren Nutzungsbedingungen verstoßen; prüfen Sie diese, bevor Sie einen Agenten ansetzen, insbesondere bei CAPTCHA-Lösung oder Stealth-Funktionen.' },
+            { type: 'note', text: 'Dies sind Angaben des Herstellers, keine Prüfergebnisse. Lesen Sie bei Arbeits- oder Kundenkonten zuerst Datenschutzerklärung und Nutzungsbedingungen und verwenden Sie ein separates Browser-Profil. Die Nutzungsbedingungen des Herstellers führen unter den untersagten Handlungen für Nutzer seines Dienstes das Data Mining, den Einsatz von Robotern, Scraping und ähnliche Methoden der Datensammlung oder -extraktion auf, und die Automatisierung einer fremden Website kann gegen deren Nutzungsbedingungen verstoßen; prüfen Sie diese, bevor Sie einen Agenten ansetzen, insbesondere bei CAPTCHA-Lösung oder Stealth-Funktionen. PromptQuorum gibt keine Rechtsberatung; lesen Sie die Bedingungen selbst.' },
           ],
         },
         pricing: {
@@ -509,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT, 15. April 2026 (deutsch): Im Test des gehosteten Dienstes lieferte der Auftrag, zehn Tortilla-Rezepte von der Rezeptseite Chefkoch zu holen, ein Rezept, der Agent-Modus von ChatGPT dagegen acht der ersten zehn; laut Artikel konnte Browser Use in den Tests nicht überzeugen. Außerdem sei die schrittbasierte Abrechnung im Voraus schwer zu kalkulieren.',
             'GIGAZINE, 17. Mai 2026 (japanisch): Auf direkte Nachfrage nannte Google Gemini drei Artikel, die nicht die neuesten der Verkostungs-Kategorie von GIGAZINE waren; die Cloud-Version von Browser Use holte die drei neuesten Titel. Der Artikel warnt außerdem, dass die Nutzungsbedingungen mancher Websites automatisierte Datensammlung einschränken.',
-            'Engineering-Blog von Dale Seo (koreanisch, ohne Datum): Jeder Schritt erfordert einen Modellaufruf, der etwa 2 bis 5 Sekunden dauert und Tokens kostet; der Autor schlägt daher vor, planbare Wiederholungsaufgaben als Playwright-Skripte laufen zu lassen und Browser Use nur Seiten zu geben, die sich oft ändern oder Urteilsvermögen erfordern.',
+            'Engineering-Blog von Dale Seo (koreanisch, 27. März 2026, aktualisiert am 22. Oktober 2026): Jeder Schritt erfordert einen Modellaufruf, der etwa 2 bis 5 Sekunden dauert und Tokens kostet; der Autor schlägt daher vor, planbare Wiederholungsaufgaben als Playwright-Skripte laufen zu lassen und Browser Use nur Seiten zu geben, die sich oft ändern oder Urteilsvermögen erfordern.',
           ],
         },
         vsAlternatives: {
@@ -596,7 +596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — was Playwright und Playwright MCP sind, gelesen am 23. Dezember 2026.',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — Test des gehosteten Dienstes vom 15. April 2026 (deutsch), gelesen am 23. Dezember 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — Rezension vom 17. Mai 2026 (japanisch), gelesen am 23. Dezember 2026.',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — Beitrag im Engineering-Blog (koreanisch, ohne Datum), gelesen am 23. Dezember 2026.',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — Beitrag im Engineering-Blog (koreanisch, 27. März 2026, aktualisiert am 22. Oktober 2026), gelesen am 23. Dezember 2026.',
             '[Eintrag bei Localhosted](https://localhosted.com/browser-use) — Verzeichniseintrag mit Tags, gelesen am 23. Dezember 2026.',
           ],
         },
@@ -756,7 +756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Si el agente maneja tu propio Chrome abierto, obtiene acceso a los sitios donde has iniciado sesión y el texto de las páginas pasa a formar parte de la entrada del modelo, de modo que una página maliciosa puede intentar dirigir al agente. La página de inicio del fabricante menciona una nube de EE. UU. o de la UE, con ejecuciones de la UE en Fráncfort; PromptQuorum no lo comprobó.',
           ],
           callouts: [
-            { type: 'note', text: 'Son afirmaciones del fabricante, no resultados de una auditoría. Para cuentas de trabajo o de clientes, lee antes la política de privacidad y las condiciones y usa un perfil de navegador aparte. Las condiciones de servicio del fabricante incluyen la minería de datos, los robots, el scraping y otros métodos similares de recopilación o extracción de datos entre las conductas prohibidas a los usuarios de su servicio, y automatizar otro sitio web puede infringir las condiciones de ese sitio; revísalas antes de lanzar un agente, sobre todo con resolución de CAPTCHA o funciones sigilosas.' },
+            { type: 'note', text: 'Son afirmaciones del fabricante, no resultados de una auditoría. Para cuentas de trabajo o de clientes, lee antes la política de privacidad y las condiciones y usa un perfil de navegador aparte. Las condiciones de servicio del fabricante incluyen la minería de datos, los robots, el scraping y otros métodos similares de recopilación o extracción de datos entre las conductas prohibidas a los usuarios de su servicio, y automatizar otro sitio web puede infringir las condiciones de ese sitio; revísalas antes de lanzar un agente, sobre todo con resolución de CAPTCHA o funciones sigilosas. PromptQuorum no ofrece asesoramiento jurídico; lee las condiciones por tu cuenta.' },
           ],
         },
         pricing: {
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT, 15 de abril de 2026 (alemán): en su prueba del servicio alojado, una petición de diez recetas de tortilla del sitio alemán de recetas Chefkoch devolvió una receta, mientras que el modo agente de ChatGPT devolvió ocho de las diez primeras; el artículo dice que Browser Use no convenció en sus pruebas. También señala que la facturación por pasos dificultaba prever los costes.',
             'GIGAZINE, 17 de mayo de 2026 (japonés): al preguntarle directamente, Google Gemini nombró tres artículos que no eran los más recientes de la categoría de degustaciones de GIGAZINE; la versión en la nube de Browser Use obtuvo los tres títulos más recientes. El artículo advierte además de que las condiciones de algunos sitios restringen la recopilación automática de datos.',
-            'Blog de ingeniería de Dale Seo (coreano, sin fecha): cada paso implica una llamada al modelo que tarda unos 2 a 5 segundos y consume tokens, así que el autor sugiere ejecutar las tareas repetitivas y previsibles como scripts de Playwright y dar a Browser Use solo las páginas que cambian a menudo o requieren criterio.',
+            'Blog de ingeniería de Dale Seo (coreano, 27 de marzo de 2026, actualizado el 22 de octubre de 2026): cada paso implica una llamada al modelo que tarda unos 2 a 5 segundos y consume tokens, así que el autor sugiere ejecutar las tareas repetitivas y previsibles como scripts de Playwright y dar a Browser Use solo las páginas que cambian a menudo o requieren criterio.',
           ],
         },
         vsAlternatives: {
@@ -897,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — qué son Playwright y Playwright MCP, leído el 23 de diciembre de 2026.',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — prueba del servicio alojado del 15 de abril de 2026 (alemán), leída el 23 de diciembre de 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — reseña del 17 de mayo de 2026 (japonés), leída el 23 de diciembre de 2026.',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — entrada de blog de ingeniería (coreano, sin fecha), leída el 23 de diciembre de 2026.',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — entrada de blog de ingeniería (coreano, 27 de marzo de 2026, actualizado el 22 de octubre de 2026), leída el 23 de diciembre de 2026.',
             '[Ficha de Localhosted](https://localhosted.com/browser-use) — ficha de directorio con etiquetas, leída el 23 de diciembre de 2026.',
           ],
         },
@@ -1057,7 +1057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Piloter votre propre Chrome ouvert donne à l’agent accès aux sites où vous êtes connecté, et le texte des pages entre dans les données fournies au modèle : une page malveillante peut donc tenter d’orienter l’agent. La page d’accueil du fabricant mentionne un cloud américain ou européen, les exécutions européennes restant à Francfort ; PromptQuorum ne l’a pas vérifié.',
           ],
           callouts: [
-            { type: 'note', text: 'Ce sont des déclarations du fabricant, pas des résultats d’audit. Pour des comptes professionnels ou clients, lisez d’abord la politique de confidentialité et les conditions, et utilisez un profil de navigateur distinct. Les conditions d’utilisation du fabricant rangent l’exploration de données, les robots, le scraping et les méthodes similaires de collecte ou d’extraction de données parmi les comportements interdits aux utilisateurs de son service, et automatiser un autre site web peut enfreindre les conditions de ce site ; vérifiez-les avant de lancer un agent, surtout avec la résolution de CAPTCHA ou les fonctions furtives.' },
+            { type: 'note', text: 'Ce sont des déclarations du fabricant, pas des résultats d’audit. Pour des comptes professionnels ou clients, lisez d’abord la politique de confidentialité et les conditions, et utilisez un profil de navigateur distinct. Les conditions d’utilisation du fabricant rangent l’exploration de données, les robots, le scraping et les méthodes similaires de collecte ou d’extraction de données parmi les comportements interdits aux utilisateurs de son service, et automatiser un autre site web peut enfreindre les conditions de ce site ; vérifiez-les avant de lancer un agent, surtout avec la résolution de CAPTCHA ou les fonctions furtives. PromptQuorum ne donne pas de conseil juridique ; lisez vous-même les conditions.' },
           ],
         },
         pricing: {
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT, 15 avril 2026 (allemand) : dans son test du service hébergé, la demande de dix recettes de tortilla sur le site allemand de recettes Chefkoch a renvoyé une recette, tandis que le mode agent de ChatGPT en a renvoyé huit parmi les dix premières ; l’article dit que Browser Use n’a pas convaincu lors de ses tests. Il note aussi que la facturation par étapes rendait les coûts difficiles à prévoir.',
             'GIGAZINE, 17 mai 2026 (japonais) : interrogé directement, Google Gemini a cité trois articles qui n’étaient pas les plus récents de la catégorie dégustations de GIGAZINE ; la version cloud de Browser Use a récupéré les trois titres les plus récents. L’article prévient aussi que les conditions de certains sites limitent la collecte automatisée de données.',
-            'Blog d’ingénierie de Dale Seo (coréen, sans date) : chaque étape comporte un appel au modèle qui prend environ 2 à 5 secondes et consomme des tokens ; l’auteur suggère donc d’exécuter les tâches répétitives et prévisibles sous forme de scripts Playwright et de ne confier à Browser Use que les pages qui changent souvent ou demandent du jugement.',
+            'Blog d’ingénierie de Dale Seo (coréen, 27 mars 2026, mis à jour le 22 octobre 2026) : chaque étape comporte un appel au modèle qui prend environ 2 à 5 secondes et consomme des tokens ; l’auteur suggère donc d’exécuter les tâches répétitives et prévisibles sous forme de scripts Playwright et de ne confier à Browser Use que les pages qui changent souvent ou demandent du jugement.',
           ],
         },
         vsAlternatives: {
@@ -1198,7 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — ce que sont Playwright et Playwright MCP, lu le 23 décembre 2026.',
             '[PC-WELT : KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — test du service hébergé du 15 avril 2026 (allemand), lu le 23 décembre 2026.',
             '[GIGAZINE : Browser-Use](https://gigazine.net/news/20260517-browser-use/) — article du 17 mai 2026 (japonais), lu le 23 décembre 2026.',
-            '[Dale Seo : browser-use](https://daleseo.com/browser-use/) — billet de blog d’ingénierie (coréen, sans date), lu le 23 décembre 2026.',
+            '[Dale Seo : browser-use](https://daleseo.com/browser-use/) — billet de blog d’ingénierie (coréen, 27 mars 2026, mis à jour le 22 octobre 2026), lu le 23 décembre 2026.',
             '[Fiche Localhosted](https://localhosted.com/browser-use) — fiche d’annuaire avec étiquettes, lue le 23 décembre 2026.',
           ],
         },
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '自分で開いているChromeを操作させると、エージェントはログイン済みのサイトにアクセスでき、ページのテキストがモデルへの入力になるため、悪意のあるページがエージェントを誘導しようとする可能性があります。メーカーのトップページは米国またはEUのクラウドを挙げ、EUでの実行はフランクフルトにとどまるとしています。PromptQuorumはこれを確認していません。',
           ],
           callouts: [
-            { type: 'note', text: 'これらはメーカーの説明であり、監査結果ではありません。業務用や顧客のアカウントでは、先にプライバシーポリシーと規約を読み、別のブラウザプロファイルを使ってください。メーカーの利用規約は、データマイニング、ロボット、スクレイピングなど類似のデータ収集・抽出手法を、サービス利用者の禁止行為に挙げています。他のWebサイトを自動操作すると、そのサイトの規約に違反する可能性があるため、特にCAPTCHA解決やステルス機能を使う前に確認してください。' },
+            { type: 'note', text: 'これらはメーカーの説明であり、監査結果ではありません。業務用や顧客のアカウントでは、先にプライバシーポリシーと規約を読み、別のブラウザプロファイルを使ってください。メーカーの利用規約は、データマイニング、ロボット、スクレイピングなど類似のデータ収集・抽出手法を、サービス利用者の禁止行為に挙げています。他のWebサイトを自動操作すると、そのサイトの規約に違反する可能性があるため、特にCAPTCHA解決やステルス機能を使う前に確認してください。PromptQuorumは法的助言を行うものではありません。規約はご自身でお読みください。' },
           ],
         },
         pricing: {
@@ -1412,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'GIGAZINE（2026年5月17日、日本語）：直接尋ねたところ、Google GeminiはGIGAZINEの試食カテゴリの最新ではない3記事を挙げましたが、Browser Useのクラウド版は最新の3タイトルを取得しました。記事は、サイトによっては利用規約が自動的なデータ収集を制限していることにも注意を促しています。',
             'PC-WELT（2026年4月15日、ドイツ語）：ホスト型サービスのテストで、ドイツのレシピサイトChefkochからトルティーヤのレシピ10件を取るよう頼むと、1件しか返らず、ChatGPTのエージェントモードは最初の10件のうち8件を返しました。記事は、テストではBrowser Useに説得力がなかったとしています。ステップ単位の課金で、費用を事前に見積もりにくい点も指摘しています。',
-            'Dale Seoのエンジニアリングブログ（韓国語、日付なし）：各ステップでモデル呼び出しが発生し、約2〜5秒かかってトークンを消費するため、著者は、予測できる繰り返しタスクはPlaywrightスクリプトで実行し、Browser Useには頻繁に変わる、または判断が必要なページだけを任せることを提案しています。',
+            'Dale Seoのエンジニアリングブログ（韓国語、2026年3月27日、2026年10月22日更新）：各ステップでモデル呼び出しが発生し、約2〜5秒かかってトークンを消費するため、著者は、予測できる繰り返しタスクはPlaywrightスクリプトで実行し、Browser Useには頻繁に変わる、または判断が必要なページだけを任せることを提案しています。',
           ],
         },
         vsAlternatives: {
@@ -1499,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[利用規約](https://browser-use.com/legal/terms-of-service) — 最終改定2026年10月15日、本社は米国、カリフォルニア州法、返金と禁止行為。2026年12月23日に読み取り。',
             '[Playwright](https://playwright.dev) — PlaywrightとPlaywright MCPの説明。2026年12月23日に読み取り。',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 2026年4月15日のホスト型サービスのテスト（ドイツ語）。2026年12月23日に読み取り。',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — エンジニアリングブログの記事（韓国語、日付なし）。2026年12月23日に読み取り。',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — エンジニアリングブログの記事（韓国語、2026年3月27日、2026年10月22日更新）。2026年12月23日に読み取り。',
             '[Localhostedの掲載ページ](https://localhosted.com/browser-use) — タグ付きのディレクトリ掲載。2026年12月23日に読み取り。',
           ],
         },
@@ -1659,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Controlar o seu próprio Chrome aberto dá ao agente acesso aos sites em que você está logado, e o texto das páginas passa a fazer parte da entrada do modelo, então uma página maliciosa pode tentar desviar o agente. A página inicial do fabricante cita uma nuvem nos EUA ou na UE, com execuções da UE em Frankfurt; a PromptQuorum não verificou isso.',
           ],
           callouts: [
-            { type: 'note', text: 'São afirmações do fabricante, não resultados de auditoria. Para contas de trabalho ou de clientes, leia antes a política de privacidade e os termos e use um perfil de navegador separado. Os termos de serviço do fabricante incluem mineração de dados, robôs, scraping e métodos semelhantes de coleta ou extração de dados entre as condutas proibidas aos usuários do serviço, e automatizar outro site pode violar os termos desse site; confira-os antes de rodar um agente, sobretudo com resolução de CAPTCHA ou recursos furtivos.' },
+            { type: 'note', text: 'São afirmações do fabricante, não resultados de auditoria. Para contas de trabalho ou de clientes, leia antes a política de privacidade e os termos e use um perfil de navegador separado. Os termos de serviço do fabricante incluem mineração de dados, robôs, scraping e métodos semelhantes de coleta ou extração de dados entre as condutas proibidas aos usuários do serviço, e automatizar outro site pode violar os termos desse site; confira-os antes de rodar um agente, sobretudo com resolução de CAPTCHA ou recursos furtivos. O PromptQuorum não oferece aconselhamento jurídico; leia os termos por conta própria.' },
           ],
         },
         pricing: {
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT, 15 de abril de 2026 (alemão): no teste do serviço hospedado, o pedido de dez receitas de tortilla do site alemão de receitas Chefkoch devolveu uma receita, enquanto o modo agente do ChatGPT devolveu oito das dez primeiras; o artigo diz que o Browser Use não convenceu nos testes. Também observa que a cobrança por etapas dificultava prever os custos.',
             'GIGAZINE, 17 de maio de 2026 (japonês): perguntado diretamente, o Google Gemini citou três artigos que não eram os mais recentes da categoria de degustações da GIGAZINE; a versão em nuvem do Browser Use obteve os três títulos mais recentes. O artigo também alerta que os termos de alguns sites restringem a coleta automatizada de dados.',
-            'Blog de engenharia de Dale Seo (coreano, sem data): cada etapa envolve uma chamada ao modelo que leva cerca de 2 a 5 segundos e consome tokens; por isso o autor sugere rodar tarefas repetitivas e previsíveis como scripts do Playwright e dar ao Browser Use apenas as páginas que mudam com frequência ou exigem julgamento.',
+            'Blog de engenharia de Dale Seo (coreano, 27 de março de 2026, atualizado em 22 de outubro de 2026): cada etapa envolve uma chamada ao modelo que leva cerca de 2 a 5 segundos e consome tokens; por isso o autor sugere rodar tarefas repetitivas e previsíveis como scripts do Playwright e dar ao Browser Use apenas as páginas que mudam com frequência ou exigem julgamento.',
           ],
         },
         vsAlternatives: {
@@ -1800,7 +1800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — o que são o Playwright e o Playwright MCP, lido em 23 de dezembro de 2026.',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — teste do serviço hospedado de 15 de abril de 2026 (alemão), lido em 23 de dezembro de 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — matéria de 17 de maio de 2026 (japonês), lida em 23 de dezembro de 2026.',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — post de blog de engenharia (coreano, sem data), lido em 23 de dezembro de 2026.',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — post de blog de engenharia (coreano, 27 de março de 2026, atualizado em 22 de outubro de 2026), lido em 23 de dezembro de 2026.',
             '[Ficha no Localhosted](https://localhosted.com/browser-use) — ficha de diretório com etiquetas, lida em 23 de dezembro de 2026.',
           ],
         },
@@ -1960,7 +1960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '让智能体操作你自己打开的 Chrome，会使它能访问你已登录的网站，而页面文本会成为模型输入的一部分，因此恶意页面可能试图引导智能体。厂商首页列出美国或欧盟云，欧盟的运行留在法兰克福；PromptQuorum 没有核实这一点。',
           ],
           callouts: [
-            { type: 'note', text: '这些是厂商的说法，不是审计结果。对于工作或客户账号，请先阅读隐私政策和条款，并使用单独的浏览器配置文件。厂商的服务条款把数据挖掘、机器人、抓取及类似的数据收集或提取方法列入对其服务用户的禁止行为；自动化操作他人网站也可能违反该网站的条款，运行智能体之前请先查看，尤其是使用验证码识别或隐身功能时。' },
+            { type: 'note', text: '这些是厂商的说法，不是审计结果。对于工作或客户账号，请先阅读隐私政策和条款，并使用单独的浏览器配置文件。厂商的服务条款把数据挖掘、机器人、抓取及类似的数据收集或提取方法列入对其服务用户的禁止行为；自动化操作他人网站也可能违反该网站的条款，运行智能体之前请先查看，尤其是使用验证码识别或隐身功能时。PromptQuorum 不提供法律建议，请自行阅读条款。' },
           ],
         },
         pricing: {
@@ -2014,7 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT，2026 年 4 月 15 日（德语）：在对托管服务的测试中，要求从德国食谱网站 Chefkoch 获取十个玉米饼食谱，只返回了一个，而 ChatGPT 的智能体模式在前十个中返回了八个；文章称 Browser Use 在测试中没有说服力。文章还指出，按步骤计费使费用难以事先估算。',
             'GIGAZINE，2026 年 5 月 17 日（日语）：直接提问时，Google Gemini 给出的三篇文章并不是 GIGAZINE 试吃分类中最新的；Browser Use 的云端版本取回了最新的三个标题。文章还提醒，一些网站的服务条款限制自动化数据收集。',
-            'Dale Seo 的工程博客（韩语，无日期）：每一步都涉及一次模型调用，大约需要 2 到 5 秒并消耗 token，因此作者建议把可预测的重复任务作为 Playwright 脚本运行，只把经常变化或需要判断的页面交给 Browser Use。',
+            'Dale Seo 的工程博客（韩语，2026 年 3 月 27 日，2026 年 10 月 22 日更新）：每一步都涉及一次模型调用，大约需要 2 到 5 秒并消耗 token，因此作者建议把可预测的重复任务作为 Playwright 脚本运行，只把经常变化或需要判断的页面交给 Browser Use。',
           ],
         },
         vsAlternatives: {
@@ -2101,7 +2101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — Playwright 与 Playwright MCP 是什么，2026 年 12 月 23 日读取。',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 2026 年 4 月 15 日对托管服务的测试（德语），2026 年 12 月 23 日读取。',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — 2026 年 5 月 17 日的点评文章（日语），2026 年 12 月 23 日读取。',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — 工程博客文章（韩语，无日期），2026 年 12 月 23 日读取。',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — 工程博客文章（韩语，2026 年 3 月 27 日，2026 年 10 月 22 日更新），2026 年 12 月 23 日读取。',
             '[Localhosted 条目](https://localhosted.com/browser-use) — 带标签的目录条目，2026 年 12 月 23 日读取。',
           ],
         },
@@ -2261,7 +2261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'تشغيل Chrome الخاص بك المفتوح يمنح الوكيل وصولًا إلى المواقع المسجَّل دخولك إليها، ويصبح نص الصفحات جزءًا من مدخلات النموذج، فقد تحاول صفحة خبيثة توجيه الوكيل. وتذكر الصفحة الرئيسية للجهة المطوّرة سحابة في الولايات المتحدة أو الاتحاد الأوروبي، مع بقاء تشغيلات الاتحاد الأوروبي في فرانكفورت؛ ولم تتحقق PromptQuorum من ذلك.',
           ],
           callouts: [
-            { type: 'note', text: 'هذه أقوال للجهة المطوّرة وليست نتائج تدقيق. بالنسبة لحسابات العمل أو العملاء، اقرأ سياسة الخصوصية والشروط أولًا واستخدم ملف تعريف متصفح منفصلًا. تدرج شروط خدمة الجهة المطوّرة التنقيب عن البيانات والروبوتات والكشط وأساليب جمع البيانات أو استخراجها المشابهة ضمن السلوكيات المحظورة على مستخدمي خدمتها، وقد تخالف أتمتة موقع آخر شروط ذلك الموقع، فراجعها قبل تشغيل وكيل، خاصة مع حل CAPTCHA أو ميزات التخفي.' },
+            { type: 'note', text: 'هذه أقوال للجهة المطوّرة وليست نتائج تدقيق. بالنسبة لحسابات العمل أو العملاء، اقرأ سياسة الخصوصية والشروط أولًا واستخدم ملف تعريف متصفح منفصلًا. تدرج شروط خدمة الجهة المطوّرة التنقيب عن البيانات والروبوتات والكشط وأساليب جمع البيانات أو استخراجها المشابهة ضمن السلوكيات المحظورة على مستخدمي خدمتها، وقد تخالف أتمتة موقع آخر شروط ذلك الموقع، فراجعها قبل تشغيل وكيل، خاصة مع حل CAPTCHA أو ميزات التخفي. لا تقدّم PromptQuorum استشارة قانونية؛ اقرأ الشروط بنفسك.' },
           ],
         },
         pricing: {
@@ -2315,7 +2315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           items: [
             'PC-WELT، 15 أبريل 2026 (بالألمانية): في اختبار الخدمة المستضافة، أعاد طلب عشر وصفات تورتيلا من موقع الوصفات الألماني Chefkoch وصفة واحدة، بينما أعاد وضع الوكيل في ChatGPT ثماني وصفات من أول عشر؛ وتقول المقالة إن Browser Use لم يقنع في اختباراتها. وتلاحظ أيضًا أن الفوترة بحسب الخطوات جعلت التكاليف صعبة التقدير مسبقًا.',
             'GIGAZINE، 17 مايو 2026 (باليابانية): عند سؤاله مباشرة، ذكر Google Gemini ثلاث مقالات لم تكن الأحدث في فئة التذوّق على GIGAZINE؛ بينما جلبت النسخة السحابية من Browser Use أحدث ثلاثة عناوين. وتحذّر المقالة أيضًا من أن شروط بعض المواقع تقيّد جمع البيانات الآلي.',
-            'مدونة Dale Seo الهندسية (بالكورية، دون تاريخ): تتضمن كل خطوة استدعاءً للنموذج يستغرق نحو 2 إلى 5 ثوانٍ ويستهلك tokens، لذا يقترح الكاتب تشغيل المهام المتكررة المتوقعة كنصوص Playwright وإعطاء Browser Use فقط الصفحات التي تتغير كثيرًا أو تحتاج إلى تقدير.',
+            'مدونة Dale Seo الهندسية (بالكورية، 27 مارس 2026، حُدّثت في 22 أكتوبر 2026): تتضمن كل خطوة استدعاءً للنموذج يستغرق نحو 2 إلى 5 ثوانٍ ويستهلك tokens، لذا يقترح الكاتب تشغيل المهام المتكررة المتوقعة كنصوص Playwright وإعطاء Browser Use فقط الصفحات التي تتغير كثيرًا أو تحتاج إلى تقدير.',
           ],
         },
         vsAlternatives: {
@@ -2402,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — ما هما Playwright وPlaywright MCP، قُرئ في 23 ديسمبر 2026.',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — اختبار الخدمة المستضافة بتاريخ 15 أبريل 2026 (بالألمانية)، قُرئ في 23 ديسمبر 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — مراجعة بتاريخ 17 مايو 2026 (باليابانية)، قُرئت في 23 ديسمبر 2026.',
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — تدوينة هندسية (بالكورية، دون تاريخ)، قُرئت في 23 ديسمبر 2026.',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — تدوينة هندسية (بالكورية، 27 مارس 2026، حُدّثت في 22 أكتوبر 2026)، قُرئت في 23 ديسمبر 2026.',
             '[صفحة Localhosted](https://localhosted.com/browser-use) — إدراج في دليل مع وسوم، قُرئ في 23 ديسمبر 2026.',
           ],
         },
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '사용자가 열어 둔 Chrome을 조작하게 하면 에이전트가 로그인된 사이트에 접근할 수 있고, 페이지 텍스트가 모델 입력의 일부가 되므로 악의적인 페이지가 에이전트를 유도하려 할 수 있습니다. 제작사 홈페이지는 미국 또는 EU 클라우드를 제시하며 EU 실행은 프랑크푸르트에 머문다고 밝히는데, PromptQuorum은 이를 확인하지 않았습니다.',
           ],
           callouts: [
-            { type: 'note', text: '이는 제작사의 설명이며 감사 결과가 아닙니다. 업무용이나 고객 계정이라면 먼저 개인정보 처리방침과 약관을 읽고 별도의 브라우저 프로필을 사용하십시오. 제작사의 서비스 약관은 데이터 마이닝, 로봇, 스크래핑 및 이와 유사한 데이터 수집·추출 방식을 서비스 이용자의 금지 행위로 열거합니다. 다른 웹사이트를 자동화하면 그 사이트의 약관을 위반할 수 있으므로, 특히 CAPTCHA 해결이나 스텔스 기능을 쓰기 전에 약관을 확인하십시오.' },
+            { type: 'note', text: '이는 제작사의 설명이며 감사 결과가 아닙니다. 업무용이나 고객 계정이라면 먼저 개인정보 처리방침과 약관을 읽고 별도의 브라우저 프로필을 사용하십시오. 제작사의 서비스 약관은 데이터 마이닝, 로봇, 스크래핑 및 이와 유사한 데이터 수집·추출 방식을 서비스 이용자의 금지 행위로 열거합니다. 다른 웹사이트를 자동화하면 그 사이트의 약관을 위반할 수 있으므로, 특히 CAPTCHA 해결이나 스텔스 기능을 쓰기 전에 약관을 확인하십시오. PromptQuorum은 법률 자문을 제공하지 않으므로 약관을 직접 읽으십시오.' },
           ],
         },
         pricing: {
@@ -2614,7 +2614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**2026년 12월 23일에 읽은 독립 글 세 편은 엇갈리는 결과를 날짜와 함께 전합니다. PromptQuorum은 어느 것도 재현하지 않았고, 모두 버전 1.0.12보다 이전의 글입니다.**',
           ],
           items: [
-            'Dale Seo의 엔지니어링 블로그(한국어, 날짜 없음): 각 단계마다 모델 호출이 발생하며 약 2~5초가 걸리고 토큰을 소모하므로, 필자는 예측 가능한 반복 작업은 Playwright 스크립트로 실행하고 Browser Use에는 자주 바뀌거나 판단이 필요한 페이지만 맡기라고 제안합니다.',
+            'Dale Seo의 엔지니어링 블로그(한국어, 2026년 3월 27일, 2026년 10월 22일 갱신): 각 단계마다 모델 호출이 발생하며 약 2~5초가 걸리고 토큰을 소모하므로, 필자는 예측 가능한 반복 작업은 Playwright 스크립트로 실행하고 Browser Use에는 자주 바뀌거나 판단이 필요한 페이지만 맡기라고 제안합니다.',
             'PC-WELT, 2026년 4월 15일(독일어): 호스팅 서비스 테스트에서 독일 레시피 사이트 Chefkoch의 토르티야 레시피 10개를 가져오라고 하자 하나만 돌아온 반면, ChatGPT의 에이전트 모드는 처음 10개 중 8개를 돌려주었습니다. 글은 Browser Use가 테스트에서 설득력이 없었다고 밝히며, 단계별 과금 때문에 비용을 미리 가늠하기 어렵다는 점도 지적합니다.',
             'GIGAZINE, 2026년 5월 17일(일본어): 직접 물었을 때 Google Gemini는 GIGAZINE의 시식 카테고리에서 최신이 아닌 기사 세 편을 제시했고, Browser Use의 클라우드 버전은 최신 제목 세 개를 가져왔습니다. 글은 일부 사이트의 약관이 자동화된 데이터 수집을 제한한다고도 경고합니다.',
           ],
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'sources',
           title: '출처',
           items: [
-            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — 엔지니어링 블로그 글(한국어, 날짜 없음), 2026년 12월 23일에 읽음.',
+            '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — 엔지니어링 블로그 글(한국어, 2026년 3월 27일, 2026년 10월 22일 갱신), 2026년 12월 23일에 읽음.',
             '[Browser Use 웹사이트](https://browser-use.com) — 제품, 가격, 기업용 설명, 2026년 12월 23일에 읽음.',
             '[가격 페이지](https://browser-use.com/pricing) — 브라우저, 작업, 크레딧 가격, 2026년 12월 23일에 읽음.',
             '[제작사 문서의 모델 가격](https://docs.browser-use.com/cloud/agent/models) — 호스팅 모델의 토큰 가격, 2026년 12월 23일에 읽음.',
