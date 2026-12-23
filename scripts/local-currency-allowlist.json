@@ -224,6 +224,10 @@
     "src/lib/power-local-llm/articles/gpu-server-hosting-cudo-cherry-database-mart.ts": {
       "reason": "All dollar amounts are GPU server rental prices billed by the hosts on their own pricing pages: Cherry Servers (EUR by default, USD on its currency toggle) and Database Mart (USD only), plus vendor-listed per-term plan prices; no hardware, shop or retail prices appear.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/best-affiliate-tools-ai-developers-2026.ts": {
+      "reason": "Remaining dollar amounts are vendor-billed USD terms (Runpod 10 dollar minimum load, Cursor 250 dollar referral cap); the page quotes no retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
