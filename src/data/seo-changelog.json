@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -133679,6 +133679,70 @@
       "clicks": 6,
       "ctr": 0.01282051282051282,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f39cf05d-de7d-4acf-8013-df827788200e",
+    "slug": "best-cloud-gpu-for-fine-tuning-under-1-per-hour",
+    "date": "2026-12-23T13:46:14.945Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B for under $1/hour: RTX 4090 at $0.34/hr on Runpod, and how Vast.ai compares. Listed prices.",
+        "new": "Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B for under $1/hour: RTX 4090 at $0.89/hr on Runpod, and how Vast.ai compares. Listed prices."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "GPU mieten und Llama 3.1 8B oder Qwen3 14B für unter 1 $/Std. fine-tunen: RTX 4090 ab 0,34 $/Std. bei Runpod, dazu der Vergleich mit Vast.ai.",
+        "new": "GPU mieten und Llama 3.1 8B oder Qwen3 14B für unter 1 $/Std. fine-tunen: RTX 4090 ab 0,89 $/Std. bei Runpod, dazu der Vergleich mit Vast.ai."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Louez un GPU pour fine-tuner Llama 3.1 8B ou Qwen3 14B à moins de 1 $/h : RTX 4090 à 0,34 $/h chez Runpod, et comparaison avec Vast.ai. Prix listés.",
+        "new": "Louez un GPU pour fine-tuner Llama 3.1 8B ou Qwen3 14B à moins de 1 $/h : RTX 4090 à 0,89 $/h chez Runpod, et comparaison avec Vast.ai. Prix listés."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUを借りてLlama 3.1 8B/Qwen3 14Bを時間1ドル以下でファインチューニング。Runpod RTX 4090は0.34ドル/時、Vast.aiとの比較も。",
+        "new": "GPUを借りてLlama 3.1 8B/Qwen3 14Bを時間1ドル以下でファインチューニング。Runpod RTX 4090は0.89ドル/時、Vast.aiとの比較も。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "租用GPU微调Llama 3.1 8B或Qwen3 14B，每小时不到1美元：Runpod RTX 4090 0.34美元/小时，并对比Vast.ai。含价格与租用步骤。",
+        "new": "租用GPU微调Llama 3.1 8B或Qwen3 14B，每小时不到1美元：Runpod RTX 4090 0.89美元/小时，并对比Vast.ai。含价格与租用步骤。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Alquila una GPU para fine-tuning de Llama 3.1 8B o Qwen3 14B por menos de $1/h: RTX 4090 a $0.34/hora en Runpod, y comparación con Vast.ai.",
+        "new": "Alquila una GPU para fine-tuning de Llama 3.1 8B o Qwen3 14B por menos de $1/h: RTX 4090 a $0.89/hora en Runpod, y comparación con Vast.ai."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Alugue uma GPU para fine-tuning de Llama 3.1 8B ou Qwen3 14B por menos de $1/h: RTX 4090 a $0,34/hora no Runpod, e comparação com a Vast.ai.",
+        "new": "Alugue uma GPU para fine-tuning de Llama 3.1 8B ou Qwen3 14B por menos de $1/h: RTX 4090 a $0,89/hora no Runpod, e comparação com a Vast.ai."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "استأجر GPU لضبط Llama 3.1 8B أو Qwen3 14B بأقل من دولار/ساعة: RTX 4090 بـ 0.34 دولار/ساعة على Runpod ومقارنة مع Vast.ai.",
+        "new": "استأجر GPU لضبط Llama 3.1 8B أو Qwen3 14B بأقل من دولار/ساعة: RTX 4090 بـ 0.89 دولار/ساعة على Runpod ومقارنة مع Vast.ai."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU를 빌려 Llama 3.1 8B·Qwen3 14B를 시간당 $1 미만으로 파인튜닝: Runpod RTX 4090 $0.34/시간, Vast.ai와의 비교.",
+        "new": "GPU를 빌려 Llama 3.1 8B·Qwen3 14B를 시간당 $1 미만으로 파인튜닝: Runpod RTX 4090 $0.89/시간, Vast.ai와의 비교."
+      }
+    ],
+    "reason": "Meta description: Runpod RTX 4090 rate now Secure Cloud 0.89 USD/hr (Community rates no longer listed)",
+    "queries": [
+      "cloud gpu for fine tuning; cheapest gpu cloud for fine-tuning llama 3.3 70b with qlora"
+    ],
+    "baseline": {
+      "position": 11.68,
+      "impressions": 242,
+      "clicks": 1,
+      "ctr": 0.004132231404958678,
+      "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
   }
