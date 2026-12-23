@@ -553,6 +553,12 @@ import { app as app_lingarr } from './apps/lingarr'
 import { app as app_weknora } from './apps/weknora'
 import { app as app_pandawiki } from './apps/pandawiki'
 import { app as app_notediscovery } from './apps/notediscovery'
+import { app as app_docspell } from './apps/docspell'
+import { app as app_taxhacker } from './apps/taxhacker'
+import { app as app_morphic } from './apps/morphic'
+import { app as app_cindy } from './apps/cindy'
+import { app as app_openagent } from './apps/openagent'
+import { app as app_moltis } from './apps/moltis'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1096,6 +1102,12 @@ export const localAiApps: ToolRecord[] = [
   app_weknora,
   app_pandawiki,
   app_notediscovery,
+  app_docspell,
+  app_taxhacker,
+  app_morphic,
+  app_cindy,
+  app_openagent,
+  app_moltis,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

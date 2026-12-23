@@ -48,7 +48,7 @@ export const AFF_BANNER_GROUPS_PHASE1: Readonly<Record<string, AssignmentEntry>>
   '/balcony-solar/bluetti-balcony-solar': { cell: 'B1', tier: 'medium' },
   '/local-llms/best-nas-storage-local-llm': { cell: 'B1', tier: 'medium' },
   '/power-local-llm/aquavoice-review': { cell: 'B1', tier: 'medium' },
-  '/power-local-llm/best-rag-tools-for-business-documents-2026': { cell: 'B1', tier: 'medium' },
+  '/power-local-llm/best-rag-tools-for-business-documents': { cell: 'B1', tier: 'medium' },
   '/power-local-llm/deepseek-offline-china-self-hosted-2026': { cell: 'B1', tier: 'high' },
   '/power-local-llm/local-llm-run-serve-compared': { cell: 'B1', tier: 'high' },
   '/prompt-bites/best-budget-ai-laptop-under-1000': { cell: 'B1', tier: 'high' },

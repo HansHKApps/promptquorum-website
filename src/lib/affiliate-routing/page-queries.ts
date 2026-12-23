@@ -17,7 +17,7 @@ export const PAGE_QUERIES: Readonly<Record<string, string>> = {
   '/power-local-llm/local-ai-workstation-build-guide': 'RTX 4090 24GB',
   '/power-local-llm/best-nas-storage-local-ai-models-2026': 'Synology NAS 4-bay',
   '/balcony-solar/allpowers-balcony-solar': 'balcony solar kit 800W',
-  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': 'cloud GPU server',
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai': 'cloud GPU server',
   '/local-llms/best-ai-agent-framework': 'AI agent framework',
   '/local-llms/best-local-reasoning-model-deepseek-r1': 'DeepSeek R1',
   '/local-llms/local-llm-cost-calculator-build-vs-rent-2026': 'RTX 4090 24GB',

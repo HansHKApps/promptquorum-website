@@ -955,7 +955,7 @@ const HUB_THEMES: Array<{
       'best-embedding-models-local-rag-2026',
       'chat-with-1000-pdfs-locally',
       'local-rag-for-private-business-data',
-      'best-rag-tools-for-business-documents-2026',
+      'best-rag-tools-for-business-documents',
       'maxkb-review',
       'haystack-deepset-rag-framework-review',
       'llamaindex-rag-framework-review',
@@ -996,6 +996,7 @@ const HUB_THEMES: Array<{
       'unstructured-review',
       'stirling-pdf-review',
       'snapotter-review',
+      'morphic-review',
     ],
   },
   {
@@ -1143,7 +1144,10 @@ const HUB_THEMES: Array<{
       'openwork-review',
       'paperclip-review',
       'qwenpaw-review',
+      'cindy-review',
       'lobsterai-review',
+      'openagent-review',
+      'moltis-review',
     ],
   },
   {
@@ -1322,6 +1326,8 @@ const HUB_THEMES: Array<{
       'inbox-zero-review',
       'inboxly-review',
       'pocketbot-review',
+      'docspell-review',
+      'taxhacker-review',
     ],
   },
   {
