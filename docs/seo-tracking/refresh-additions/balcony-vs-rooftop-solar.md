@@ -1,0 +1,790 @@
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar vs Rooftop Solar: Cost, Yield and Rules
+- Balcony solar and rooftop solar differ in size, price, installation and legal treatment. This page sets sourced figures side by side, from German consumer advice, the German grid regulator, a US marketplace and Japanese and Korean programs, and labels every illustration as PromptQuorum arithmetic, n
+- Balcony vs rooftop solar compared on cost, yield, payback, permits and safety, with figures from Verbraucherzentrale, Bundesnetzagentur and EnergySage.
+- how is a balcony solar system different from a full rooftop solar system
+- balcony solar cost vs rooftop
+- balcony energy storage vs rooftop solar
+- **Balcony solar is a small plug-in kit; rooftop solar is a larger system fitted by an installer.** According to the Verbraucherzentrale (read on 23 December 2026), a two-module kit costs €200–300 against about €10,000–20,000 for a large system. PromptQuorum did not measure either.
+- How is a balcony solar system different from a full rooftop solar system?
+- A plug-in balcony kit is one to four modules that can be removed again; a rooftop system is a fixed installation of typically 5–15 kW fitted by a specialist firm, according to the Verbraucherzentrale (read on 23 December 2026). Prices, yields and rules differ by country; PromptQuorum did not test ei
+- Kit: 1–4 modules, about €200–300 for two modules without mounting (Verbraucherzentrale, read on 23 December 2026)
+- Rooftop: typically 5–15 kW, about €10,000–20,000 for a large system (Verbraucherzentrale)
+- Yield example: about 280 kWh a year for a 400 W module mounted vertically on an unshaded south balcony (Verbraucherzentrale)
+- Germany: plug-in devices need only a MaStR registration; rooftop systems also involve the grid operator (Verbraucherzentrale)
+- Both can run side by side behind one connection; ask the grid operator (Bundesnetzagentur)
+- Balcony vs. Rooftop at a Glance
+- Japan and South Korea: Two Local Cases
+- Permits, Registration and Safety
+- Cloud vs. Local Monitoring
+- A Note on Rooftop Solar Quote Requests
+- Balcony and rooftop solar differ in size, installation and ownership: the [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (page dated 24 July 2026, read on 23 December 2026) describes pl
+- Cost: the Verbraucherzentrale gives €200–300 for a two-module kit (mounting extra) and about €10,000–20,000 for a large system; [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page dated 9 November 2026) gives $500–1,500 against about $31,000 for 12 kW in the US.
+- Yield: a 400 W module mounted vertically on an unshaded south balcony yields about 280 kWh a year, according to the Verbraucherzentrale; PromptQuorum did not measure any system.
+- Incentives: the IRS says the US residential clean energy credit is not available for property placed in service after 31 December 2025; the German EEG revision passed the Bundesrat on 18 December 2026 and keeps small-rooftop feed-in payment until 2030, according to the Bundesrat.
+- Rules: in Germany a plug-in device needs only a registration in the Marktstammdatenregister, according to the Bundesnetzagentur; Utah's HB 340 allows up to 1,200 W through a standard outlet. This is not legal advice.
+- The two can be combined: the Bundesnetzagentur describes how a balcony device and a rooftop system behind one grid connection can share a meter.
+- **A plug-in balcony kit is small, movable and cheap per device; a rooftop system is larger, fixed and installed by a specialist firm, so the choice follows what you own, what you may install and how much of your electricity you want to cover.** According to the Verbraucherzentrale (read on 23 Decemb
+- Balcony vs. Rooftop at a Glance
+- **The table summarises German consumer-advice figures; cost, size, yield and payback cells come from the Verbraucherzentrale pages linked below (read on 23 December 2026), the registration and feed-in cells from the Bundesnetzagentur.** Figures from other countries follow in the sections after it. P
+- 1–4 modules, usually 450–480 Wp each
+- €200–300 for 2 modules, mounting extra
+- About €10,000–20,000 for a large system
+- Plug-in; electrician check advised
+- Specialist firm, fixed installation
+- ~280 kWh/yr for 400 W vertical, south
+- Example graphic assumes 900 kWh/kWp/yr
+- Pays off mainly above ~3 kWp
+- Installer: grid operator and MaStR
+- EEG payment possible, rates fall
+- Removable, can move with you
+- Cost Comparison: Kit Price vs. Rooftop Quote
+- **The [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (page dated 24 July 2026, read on 23 December 2026) gives a two-module plug-in device as €200–300 online or at a DIY store, usually 
+- For rooftop quotes, another [Verbraucherzentrale page](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155) (page dated 3 November 2026, read on 23 December 2026) evaluated 71 real offers from January 2025 to August 2026. It lists net avera
+- Storage: the first Verbraucherzentrale page puts a battery add-on for a plug-in device at about €500–1,000, and the rooftop page lists battery storage at €510 per kWh for 4–6 kWh down to €360 per kWh for 12–16 kWh. In the US, [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/
+- Illustration, PromptQuorum arithmetic, not a measurement: two 450 Wp modules (0.9 kWp, within the 450–480 Wp the Verbraucherzentrale names) at €200–300 plus €100–200 for mounting come to about €300–500, or roughly €330–560 per kWp. The €2,090 per kWp average for 4–6 kWp rooftop systems is not like-f
+- Yield and Payback: What the Sources Give
+- **According to the Verbraucherzentrale (page dated 24 July 2026, read on 23 December 2026), a 400 W module mounted vertically on an unshaded south balcony yields about 280 kWh a year, of which about 200 kWh replaces grid purchases, worth about €60 a year at 30 cent per kWh.** The page says a 30° til
+- Per kilowatt of panel, 280 kWh from 0.4 kWp is 700 kWh per kWp (PromptQuorum arithmetic). The Verbraucherzentrale [planning page](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574) (page dated 23 December 2026) 
+- Payback: the Verbraucherzentrale says a few hundred euros instead of several thousand usually pays back through electricity savings within three to five years, and that for a large system the effort usually pays off financially only above about 3 kWp. EnergySage gives 2–5 years for plug-in payback a
+- These are examples from the cited sources. Your result depends on tariff, orientation, shading and how much of the output you use yourself.
+- **Rooftop economics depend on incentives that governments revise, while a plug-in kit mostly sits outside them, so read the current rules before comparing payback figures.** In the US, the [IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) (page dated 23 November 2026, rea
+- In Germany, the [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html) (session of 18 December 2026, read on 23 December 2026) says the revised EEG passed the chamber, that feed-in payment for systems up to 20 kW stays for 20 years at 7 cents per kWh for 2027 a
+- The [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401) (page dated 21 December 2026) says the new conditions apply only after EU state-aid approval and that grid operators may not pay yet for system
+- Japan and South Korea: Two Local Cases
+- **Japan: the [Renewable Energy Institute](https://www.renewable-ei.org/activities/reports/20260601.php) (proposal of 1 June 2026, web summary read on 23 December 2026) says the institutional position of plug-in solar in Japan is unclear and lists five hurdles: outlet connection, panel mounting, grid
+- South Korea: [The Fact](https://news.tf.co.kr/read/national/2369755.htm) (26 September 2026) reports that the city of Jeonju supports 540 households with a home balcony solar program. A 500 W unit costs about 1,000,000 won to install, national and local funds cover 80%, and the household pays about 
+- Permits, Registration and Safety
+- **In Germany a plug-in device needs only a registration in the Marktstammdatenregister (MaStR), while a rooftop system is registered by the installer with the grid operator and, for feed-in payment, in the MaStR.** The Verbraucherzentrale says registration with the grid operator has been dropped for
+- The Bundesnetzagentur lists 2,000 W of modules and 800 VA of inverter output for the plug-in rules. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) (read on 23 December 2026) says an electrician should first check the circuit, that plug-in devices must
+- In the US, the text of Utah's [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) (effective 7 May 2025, read on 23 December 2026) defines a portable solar generation device of up to 1,200 W connected through a standard 120-volt outlet that meets the National Electrical Code and is 
+- General information only, not legal or electrical advice. Rules differ by country, state and building; confirm them with the authority or grid operator and have a qualified electrician assess your circuit.
+- **A balcony kit often suits renters, apartment owners without roof access and anyone who wants a low-cost start; a rooftop system often suits owners with usable roof space who stay long enough to recoup the larger investment.** For tenants in Germany, the Verbraucherzentrale says that since October 
+- Balcony kit, if landlord and local rules allow
+- Apartment owner without roof access
+- Balcony kit; check association rules
+- Owner planning to move within a few years
+- Balcony kit, which can be removed again
+- Owner with usable roof, long tenure
+- Rooftop; a kit can be added later
+- Testing before a bigger commitment
+- Balcony kit as a low-cost start
+- **Monitoring is a separate decision at either scale, and whether a system reports to the maker's cloud depends on the inverter and its app.** PromptQuorum did not review any rooftop installer's platform or any micro-inverter app for this page. If avoiding a permanent cloud dependency matters to you,
+- A Note on Rooftop Solar Quote Requests
+- **A quote request submits your contact details to a company or a comparison site, so read the privacy notice before you send it.** PromptQuorum did not test any quote site and makes no claim about what any particular site does with the data. A plug-in kit can be researched and bought without request
+- Before submitting a form, check whether the site is an installer or an aggregator and whether its privacy notice says your details are passed on to other companies.
+- **Combining both can make sense when a rooftop system is sized to typical use and a wall, railing or ground area is left over for a plug-in device.** The Bundesnetzagentur (read on 23 December 2026) says a balcony device and a rooftop system behind the same connection may share one meter, and that E
+- Ask your grid operator and installer how your own connection is treated; PromptQuorum did not check any individual case. This is a supplement, not a replacement for sizing the rooftop system correctly in the first place.
+- How is a balcony solar system different from a full rooftop solar system?
+- According to the Verbraucherzentrale (read on 23 December 2026), a plug-in device is 1–4 modules that can be removed, while house PV is typically 5–15 kW, fitted by a specialist firm and fixed to the building. The two also differ in price, registration and feed-in payment; see the table above. Promp
+- How efficient are balcony railing panels compared with roof modules?
+- The Verbraucherzentrale (read on 23 December 2026) says a 30° tilt facing south yields most and a vertical railing lowers summer peaks and raises winter yield. Its 400 W vertical example gives 700 kWh per kWp, against 900 kWh per kWp assumed in its rooftop example (PromptQuorum arithmetic, different
+- According to the Verbraucherzentrale (read on 23 December 2026), a two-module kit costs €200–300 and a large system about €10,000–20,000, so the kit costs less upfront while covering far less demand. Cost per kWp is not like-for-like because installer work is included in rooftop quotes.
+- A rooftop system is a fixed installation on the building (Verbraucherzentrale, read on 23 December 2026), so it normally needs the owner's decision, while a plug-in device can be removed again. In Germany the same source says landlords may refuse a plug-in device only if unreasonable. PromptQuorum d
+- In total, usually yes: the Verbraucherzentrale describes 1–4 modules for a plug-in device against typically 5–15 kW for house PV (read on 23 December 2026). Per kilowatt of panel the result depends on orientation, tilt and shading, as the 700 versus 900 kWh per kWp illustration above shows.
+- Not usually. The Verbraucherzentrale (read on 23 December 2026) gives about 200 kWh of avoided grid purchase, about €60 a year at 30 cent per kWh, for a 400 W vertical example. A larger rooftop system is sized to cover a bigger share of use. PromptQuorum did not measure any bill.
+- According to the Bundesnetzagentur (read on 23 December 2026), a balcony device and a rooftop system behind the same connection may share one meter, with EEG payment split by installed capacity. Check your own connection with the grid operator; PromptQuorum did not verify any individual case.
+- VDE FNN (read on 23 December 2026) advises that an electrician check the circuit before a plug-in device is connected, and the Verbraucherzentrale says rooftop systems are handled by specialist firms. Rules differ by country and state, and this is not legal or electrical advice.
+- It can be for some households: a kit is a small, removable first step, and the Verbraucherzentrale says a rooftop system usually pays off financially only above about 3 kWp (read on 23 December 2026). Whether you later add a roof system depends on your building and budget.
+- The Verbraucherzentrale (read on 23 December 2026) says a few hundred euros usually pays back within three to five years, and a large system usually pays off only above about 3 kWp; EnergySage (page dated 9 November 2026) gives 2–5 years for plug-in kits. Your result depends on tariff, orientation a
+- They can. The IRS (read on 23 December 2026) says the US residential clean energy credit is not available after 31 December 2025, and the Bundesrat (read on 23 December 2026) says German small-rooftop feed-in payment continues until 2030 at falling rates, while plug-in devices receive no feed-in pay
+- Does shading matter for a balcony kit?
+- Yes, according to the Verbraucherzentrale (read on 23 December 2026), which says partial shading can cut output by more than 50%. Check the spot at different times of day before buying; PromptQuorum did not measure any location.
+- Balcony vs rooftop solar compared on cost, yield, payback, permits and safety, with figures from Verbraucherzentrale, Bundesnetzagentur and EnergySage.
+- Solar de balcón o tejado: costes, producción y normas
+- La energía solar de balcón y la del tejado se diferencian en tamaño, precio, instalación y trato legal. Esta página pone cifras con fuente una junto a otra, de la asesoría alemana al consumidor, del regulador alemán de la red, de un mercado estadounidense y de programas de Japón y Corea del Sur, y m
+- Solar de balcón y de tejado comparadas: coste, producción, amortización, trámites y seguridad, con cifras de la Verbraucherzentrale y la Bundesnetzagentur.
+- diferencia entre solar de balcón y tejado
+- solar enchufable vs tejado
+- coste solar de balcón vs tejado
+- almacenamiento solar de balcón vs tejado
+- **La solar de balcón es un kit pequeño que se enchufa; la solar de tejado es un sistema mayor, instalado por una empresa.** Según la Verbraucherzentrale (leído el 23 de diciembre de 2026), un kit de dos módulos cuesta 200–300 €, frente a unos 10.000–20.000 € de una instalación grande. PromptQuorum n
+- ¿En qué se diferencia un sistema solar de balcón de una instalación solar de tejado completa?
+- Un kit de balcón son de uno a cuatro módulos que se pueden retirar; una instalación de tejado es fija, normalmente de 5–15 kW, y la monta una empresa especializada, según la Verbraucherzentrale (leído el 23 de diciembre de 2026). Precios, producciones y normas cambian según el país; PromptQuorum no 
+- Kit de balcón: 1–4 módulos, unos 200–300 € por dos módulos sin soporte (Verbraucherzentrale, leído el 23 de diciembre de 2026)
+- Tejado: normalmente 5–15 kW, unos 10.000–20.000 € para una instalación grande (Verbraucherzentrale)
+- Ejemplo de producción: unos 280 kWh al año para un módulo de 400 W en vertical en un balcón sur sin sombra (Verbraucherzentrale)
+- Alemania: un kit enchufable solo necesita registro en el MaStR; una instalación de tejado implica también al gestor de red (Verbraucherzentrale)
+- Ambas pueden convivir tras un mismo punto de conexión; consultar al gestor de red (Bundesnetzagentur)
+- Balcón y tejado de un vistazo
+- Producción y amortización
+- ¿Han cambiado las ayudas las cuentas?
+- Japón y Corea del Sur: dos casos locales
+- Trámites, permisos y seguridad
+- Nube o monitorización local
+- Una nota sobre las solicitudes de presupuesto para tejado
+- La solar de balcón y la de tejado se diferencian en tamaño, instalación y propiedad: la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (página fechada el 24 de julio de 2026, leída el 2
+- Coste: la Verbraucherzentrale indica 200–300 € por un kit de dos módulos (soporte aparte) y unos 10.000–20.000 € por una instalación grande; [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página fechada el 9 de noviembre de 2026) indica 500–1.500 $ frente a unos 31.000 
+- Producción: un módulo de 400 W montado en vertical en un balcón sur sin sombra rinde unos 280 kWh al año, según la Verbraucherzentrale; PromptQuorum no midió sistemas.
+- Ayudas: según el IRS, el crédito fiscal estadounidense de energía limpia residencial no está disponible para equipos puestos en servicio después del 31 de diciembre de 2025; la reforma de la EEG pasó el Bundesrat el 18 de diciembre de 2026 y mantiene la prima de vertido de los tejados pequeños hasta
+- Normas: en Alemania, un kit enchufable solo necesita registro en el Marktstammdatenregister, según la Bundesnetzagentur; la ley HB 340 de Utah permite hasta 1.200 W por un enchufe estándar. Esto no es asesoramiento jurídico.
+- Se pueden combinar: la Bundesnetzagentur describe cómo un kit de balcón y una instalación de tejado tras una misma conexión pueden compartir contador.
+- **Un kit de balcón es pequeño, móvil y barato por equipo; una instalación de tejado es mayor, fija y la monta una empresa especializada, así que la elección depende de lo que posees, de lo que puedes instalar y de cuánta de tu electricidad quieres cubrir.** Según la Verbraucherzentrale (leído el 23 
+- Balcón y tejado de un vistazo
+- **La tabla resume cifras de la asesoría alemana al consumidor; coste, tamaño, producción y amortización proceden de las páginas de la Verbraucherzentrale enlazadas más abajo (leídas el 23 de diciembre de 2026), y registro y prima de la Bundesnetzagentur.** Las cifras de otros países siguen en las se
+- 1–4 módulos, normalmente 450–480 Wp cada uno
+- 200–300 € por 2 módulos, soporte aparte
+- Unos 10.000–20.000 € para una instalación grande
+- Enchufable; se aconseja revisión por electricista
+- Empresa especializada, instalación fija
+- ~280 kWh/año con 400 W vertical, sur
+- Gráfico de ejemplo: 900 kWh/kWp/año supuestos
+- Rentable sobre todo desde ~3 kWp
+- Instalador: gestor de red y MaStR
+- Sin prima para kits enchufables
+- Prima EEG posible, tarifas a la baja
+- Desmontable, se va contigo
+- Comparación de costes: precio del kit y presupuesto de tejado
+- **La [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (página fechada el 24 de julio de 2026, leída el 23 de diciembre de 2026) indica 200–300 € por un equipo enchufable de dos módulos en
+- Para presupuestos de tejado, otra [página de la Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155) (página fechada el 3 de noviembre de 2026, leída el 23 de diciembre de 2026) evaluó 71 ofertas reales de enero de 2025
+- Almacenamiento: la primera página de la Verbraucherzentrale sitúa una batería adicional para un equipo enchufable en unos 500–1.000 €, y la del tejado lista el almacenamiento en batería a 510 € por kWh para 4–6 kWh hasta 360 € por kWh para 12–16 kWh. En EE. UU., [EnergySage](https://www.energysage.c
+- Ilustración, cálculo de PromptQuorum, no una medición: dos módulos de 450 Wp (0,9 kWp, dentro de los 450–480 Wp que cita la Verbraucherzentrale) a 200–300 € más 100–200 € de soporte suman unos 300–500 €, es decir, aproximadamente 330–560 € por kWp. El promedio de 2.090 € por kWp de los tejados de 4–
+- Producción y amortización: lo que dicen las fuentes
+- **Según la Verbraucherzentrale (página fechada el 24 de julio de 2026, leída el 23 de diciembre de 2026), un módulo de 400 W montado en vertical en un balcón sur sin sombra rinde unos 280 kWh al año, de los que unos 200 kWh sustituyen compra de red, unos 60 € al año a 30 céntimos por kWh.** La págin
+- Por kilovatio de panel, 280 kWh con 0,4 kWp son 700 kWh por kWp (cálculo de PromptQuorum). La [página de planificación](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574) de la Verbraucherzentrale (página fechad
+- Amortización: la Verbraucherzentrale dice que unos cientos de euros en lugar de varios miles suelen amortizarse con el ahorro eléctrico en tres a cinco años, y que en una instalación grande el esfuerzo suele compensar económicamente solo a partir de unos 3 kWp. EnergySage da 2–5 años para la amortiz
+- Son ejemplos de las fuentes citadas. Tu resultado depende de la tarifa, la orientación, la sombra y de cuánta producción consumes tú mismo.
+- ¿Han cambiado las ayudas las cuentas entre balcón y tejado?
+- **La rentabilidad del tejado depende de ayudas que los gobiernos revisan, mientras que un kit enchufable queda sobre todo al margen; consulta, por tanto, las normas vigentes antes de comparar cifras de amortización.** En EE. UU., el [IRS](https://www.irs.gov/credits-deductions/residential-clean-ener
+- En Alemania, el [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html) (sesión del 18 de diciembre de 2026, leído el 23 de diciembre de 2026) indica que la reforma de la EEG pasó la cámara; la prima de vertido para instalaciones de hasta 20 kW se mantiene 20 añ
+- La [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401) (página fechada el 21 de diciembre de 2026) dice que las nuevas condiciones se aplican solo tras la aprobación de la UE en materia de ayudas est
+- Japón y Corea del Sur: dos casos locales
+- **Japón: el [Renewable Energy Institute](https://www.renewable-ei.org/activities/reports/20260601.php) (propuesta del 1 de junio de 2026, resumen web leído el 23 de diciembre de 2026) dice que la posición institucional de la solar enchufable en Japón no está clara y enumera cinco obstáculos: conexió
+- Corea del Sur: [The Fact](https://news.tf.co.kr/read/national/2369755.htm) (26 de septiembre de 2026) informa de que la ciudad de Jeonju apoya a 540 hogares con un programa de solar de balcón. Una unidad de 500 W cuesta unos 1.000.000 de wons de instalar, los fondos nacionales y locales cubren el 80
+- Trámites, permisos y seguridad
+- **En Alemania, un kit enchufable solo necesita registro en el Marktstammdatenregister (MaStR), mientras que una instalación de tejado la registra el instalador ante el gestor de red y, para la prima de vertido, en el MaStR.** La Verbraucherzentrale dice que el registro ante el gestor de red se ha el
+- La Bundesnetzagentur indica 2.000 W de módulos y 800 VA de potencia del inversor para las normas de los kits enchufables. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) (leído el 23 de diciembre de 2026) dice que un electricista debe revisar primero e
+- En EE. UU., el texto de la ley [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) de Utah (en vigor desde el 7 de mayo de 2025, leído el 23 de diciembre de 2026) define un dispositivo solar portátil de hasta 1.200 W conectado por un enchufe estándar de 120 voltios, que cumple el Na
+- Solo información general, no es asesoramiento jurídico o eléctrico. Las normas varían según el país, el estado y el edificio; consúltalas con la autoridad o el gestor de red y pide a un electricista cualificado que evalúe tu circuito.
+- **Un kit de balcón suele encajar con inquilinos, propietarios de piso sin acceso al tejado y quien quiere empezar con poco gasto; una instalación de tejado suele encajar con propietarios con tejado utilizable que se quedan el tiempo suficiente para recuperar la mayor inversión.** Para inquilinos en 
+- Kit de balcón, si arrendador y normas lo permiten
+- Propietario de piso sin tejado
+- Kit de balcón; revisar normas de la comunidad
+- Propietario que se muda en pocos años
+- Kit de balcón, que se puede retirar
+- Propietario con tejado, larga estancia
+- Tejado; un kit se puede añadir después
+- Probar antes de un compromiso mayor
+- Kit de balcón como inicio barato
+- Un segundo criterio de selección: nube o monitorización local
+- **La monitorización es una decisión aparte en cualquier tamaño, y que un sistema informe a la nube del fabricante depende del inversor y de su app.** PromptQuorum no revisó para esta página la plataforma de un instalador de tejado o una app de microinversor. Si evitar una dependencia permanente de l
+- Una nota sobre las solicitudes de presupuesto para tejado
+- **Una solicitud de presupuesto envía tus datos de contacto a una empresa o a un comparador, así que lee la política de privacidad antes de enviarla.** PromptQuorum no probó sitios de presupuestos y no dice qué hace un sitio concreto con los datos. Un kit enchufable se puede investigar y comprar sin 
+- Antes de enviar un formulario, comprueba si el sitio es un instalador o un intermediario y si su política de privacidad menciona que tus datos se ceden a otras empresas.
+- **Combinar ambas puede tener sentido cuando una instalación de tejado está dimensionada para el consumo habitual y queda pared, barandilla o suelo para un kit enchufable.** La Bundesnetzagentur (leído el 23 de diciembre de 2026) dice que un kit de balcón y una instalación de tejado tras la misma con
+- Pregunta al gestor de red y al instalador cómo se trata tu propia conexión; PromptQuorum no revisó casos individuales. Es un complemento, no un sustituto de dimensionar bien el tejado desde el principio.
+- ¿En qué se diferencia un sistema solar de balcón de una instalación solar de tejado completa?
+- Según la Verbraucherzentrale (leído el 23 de diciembre de 2026), un kit enchufable son 1–4 módulos desmontables, mientras que la fotovoltaica de vivienda suele ser de 5–15 kW, montada por una empresa especializada y fija al edificio. También difieren en precio, registro y prima por vertido; consulta
+- ¿Qué eficiencia tienen los paneles de barandilla frente a los módulos de tejado?
+- La Verbraucherzentrale (leído el 23 de diciembre de 2026) dice que una inclinación de 30° hacia el sur rinde más y que una barandilla vertical reduce los picos de verano y aumenta el rendimiento de invierno. Su ejemplo vertical de 400 W da 700 kWh por kWp, frente a 900 kWh por kWp supuestos en su ej
+- ¿Es más barata la solar de balcón que la solar de tejado?
+- Según la Verbraucherzentrale (leído el 23 de diciembre de 2026), un kit de dos módulos cuesta 200–300 € y una instalación grande unos 10.000–20.000 €; el kit cuesta menos al inicio, pero cubre mucha menos demanda. El coste por kWp no es comparable, porque los presupuestos de tejado incluyen el traba
+- ¿Pueden los inquilinos tener solar de tejado?
+- Una instalación de tejado es fija en el edificio (Verbraucherzentrale, leído el 23 de diciembre de 2026) y por eso normalmente necesita la decisión del propietario, mientras que un kit enchufable se puede retirar. Según la misma fuente, en Alemania un arrendador solo puede rechazar un kit enchufable
+- ¿La solar de tejado siempre produce más energía que la de balcón?
+- En total, normalmente sí: la Verbraucherzentrale describe 1–4 módulos para un kit enchufable frente a normalmente 5–15 kW para la fotovoltaica de vivienda (leído el 23 de diciembre de 2026). Por kilovatio de panel, el resultado depende de la orientación, la inclinación y la sombra, como muestra la i
+- ¿La solar de balcón reducirá mi factura tanto como la de tejado?
+- Normalmente no. La Verbraucherzentrale (leído el 23 de diciembre de 2026) indica unos 200 kWh de compra de red evitada, unos 60 € al año a 30 céntimos por kWh, para un ejemplo vertical de 400 W. Una instalación de tejado mayor se dimensiona para cubrir una parte más grande del consumo. PromptQuorum 
+- ¿Puedo instalar solar de balcón y de tejado a la vez?
+- Según la Bundesnetzagentur (leído el 23 de diciembre de 2026), un kit de balcón y una instalación de tejado tras la misma conexión pueden compartir un contador, y la prima EEG se reparte según la potencia instalada. Consulta tu conexión con el gestor de red; PromptQuorum no revisó casos individuales
+- ¿Necesito un instalador profesional para la solar de balcón como para la de tejado?
+- VDE FNN (leído el 23 de diciembre de 2026) aconseja que un electricista revise el circuito antes de conectar un kit enchufable, y la Verbraucherzentrale dice que las instalaciones de tejado las realizan empresas especializadas. Las normas varían según el país y el estado; esto no es asesoramiento ju
+- ¿Es la solar de balcón un paso previo hacia la solar de tejado?
+- Para algunos hogares puede serlo: un kit es un primer paso pequeño y desmontable, y la Verbraucherzentrale dice que una instalación de tejado suele compensar económicamente solo a partir de unos 3 kWp (leído el 23 de diciembre de 2026). Añadir después un tejado depende del edificio y del presupuesto
+- La Verbraucherzentrale (leído el 23 de diciembre de 2026) dice que unos cientos de euros suelen amortizarse en tres a cinco años y una instalación grande solo a partir de unos 3 kWp; EnergySage (página fechada el 9 de noviembre de 2026) da 2–5 años para los kits enchufables. Tu resultado depende de 
+- ¿Los cambios en las ayudas han abaratado una opción frente a la otra?
+- Pueden hacerlo. El IRS (leído el 23 de diciembre de 2026) dice que el crédito fiscal estadounidense de energía limpia residencial no está disponible después del 31 de diciembre de 2025, y el Bundesrat (leído el 23 de diciembre de 2026) dice que la prima de vertido de los tejados pequeños alemanes co
+- ¿Importa la sombra en un kit de balcón?
+- Sí, según la Verbraucherzentrale (leído el 23 de diciembre de 2026), que dice que un sombreado parcial puede recortar la producción en más de un 50 %. Comprueba el lugar a distintas horas del día antes de comprar; PromptQuorum no midió ubicaciones.
+- Solar de balcón y de tejado comparadas: coste, producción, amortización, trámites y seguridad, con cifras de la Verbraucherzentrale y la Bundesnetzagentur.
+- Solar de varanda ou telhado: custo, geração e regras
+- A energia solar de varanda e a do telhado diferem em tamanho, preço, instalação e tratamento legal. Esta página coloca lado a lado números com fonte, da orientação alemã ao consumidor, do regulador alemão da rede, de um marketplace americano e de programas do Japão e da Coreia do Sul, e marca cada i
+- Solar de varanda e de telhado comparadas: custo, geração, retorno, registro e segurança, com números da Verbraucherzentrale e da Bundesnetzagentur.
+- diferença entre solar de varanda e telhado
+- custo solar de varanda vs telhado
+- armazenamento solar de varanda vs telhado
+- **A solar de varanda é um kit pequeno de plugar; a solar de telhado é um sistema maior, instalado por uma empresa.** Segundo a Verbraucherzentrale (lido em 23 de dezembro de 2026), um kit de dois módulos custa 200–300 €, contra cerca de 10.000–20.000 € de uma instalação grande. A PromptQuorum não me
+- Qual é a diferença entre um sistema solar de varanda e uma instalação solar de telhado completa?
+- Um kit de varanda tem de um a quatro módulos que podem ser removidos; uma instalação de telhado é fixa, em geral de 5–15 kW, e montada por uma empresa especializada, segundo a Verbraucherzentrale (lido em 23 de dezembro de 2026). Preços, geração e regras variam por país; a PromptQuorum não testou es
+- Kit de varanda: 1–4 módulos, cerca de 200–300 € por dois módulos sem suporte (Verbraucherzentrale, lido em 23 de dezembro de 2026)
+- Telhado: em geral 5–15 kW, cerca de 10.000–20.000 € para uma instalação grande (Verbraucherzentrale)
+- Exemplo de geração: cerca de 280 kWh por ano para um módulo de 400 W na vertical em uma varanda voltada ao sul sem sombra (Verbraucherzentrale)
+- Alemanha: um kit plug-in exige apenas registro no MaStR; uma instalação de telhado envolve também a distribuidora (Verbraucherzentrale)
+- Os dois podem coexistir atrás de uma mesma conexão; consultar a distribuidora (Bundesnetzagentur)
+- Varanda e telhado num relance
+- Os incentivos mudaram as contas?
+- Japão e Coreia do Sul: dois casos locais
+- Registro, licenças e segurança
+- Nuvem ou monitoramento local
+- Uma nota sobre pedidos de orçamento para telhado
+- A solar de varanda e a de telhado diferem em tamanho, instalação e propriedade: a [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (página datada de 24 de julho de 2026, lida em 23 de dez
+- Custo: a Verbraucherzentrale indica 200–300 € por um kit de dois módulos (suporte à parte) e cerca de 10.000–20.000 € por uma instalação grande; a [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página datada de 9 de novembro de 2026) indica US$ 500–1.500 contra cerca de
+- Geração: um módulo de 400 W montado na vertical em uma varanda voltada ao sul sem sombra rende cerca de 280 kWh por ano, segundo a Verbraucherzentrale; a PromptQuorum não mediu sistemas.
+- Incentivos: segundo o IRS, o crédito fiscal americano de energia limpa residencial está indisponível para equipamentos postos em serviço após 31 de dezembro de 2025; a revisão da EEG passou pelo Bundesrat em 18 de dezembro de 2026 e mantém a remuneração de telhados pequenos até 2030, segundo o Bunde
+- Regras: na Alemanha, um kit plug-in exige apenas registro no Marktstammdatenregister, segundo a Bundesnetzagentur; a lei HB 340 de Utah permite até 1.200 W por uma tomada padrão. Isto não é aconselhamento jurídico.
+- Os dois podem ser combinados: a Bundesnetzagentur descreve como um kit de varanda e uma instalação de telhado atrás de uma mesma conexão podem compartilhar um medidor.
+- **Um kit de varanda é pequeno, móvel e barato por equipamento; uma instalação de telhado é maior, fixa e montada por uma empresa especializada, de modo que a escolha segue o que você possui, o que pode instalar e quanta da sua eletricidade quer cobrir.** Segundo a Verbraucherzentrale (lido em 23 de 
+- Varanda e telhado num relance
+- **A tabela resume números da orientação alemã ao consumidor; custo, tamanho, geração e retorno vêm das páginas da Verbraucherzentrale ligadas abaixo (lidas em 23 de dezembro de 2026), registro e remuneração da Bundesnetzagentur.** Números de outros países vêm nas seções seguintes. A PromptQuorum não
+- 1–4 módulos, em geral 450–480 Wp cada
+- 200–300 € por 2 módulos, suporte à parte
+- Cerca de 10.000–20.000 € para instalação grande
+- Plug-in; revisão por eletricista recomendada
+- Empresa especializada, instalação fixa
+- ~280 kWh/ano com 400 W vertical, sul
+- Gráfico de exemplo supõe 900 kWh/kWp/ano
+- Compensa sobretudo acima de ~3 kWp
+- Instalador: distribuidora e MaStR
+- Sem remuneração para kits plug-in
+- Remuneração EEG possível, taxas em queda
+- Comparação de custos: preço do kit e orçamento de telhado
+- **A [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (página datada de 24 de julho de 2026, lida em 23 de dezembro de 2026) indica 200–300 € por um equipamento plug-in de dois módulos na 
+- Para orçamentos de telhado, outra [página da Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155) (página datada de 3 de novembro de 2026, lida em 23 de dezembro de 2026) avaliou 71 ofertas reais de janeiro de 2025 a ag
+- Armazenamento: a primeira página da Verbraucherzentrale coloca uma bateria adicional para um equipamento plug-in em cerca de 500–1.000 €, e a página do telhado lista o armazenamento em bateria a 510 € por kWh para 4–6 kWh até 360 € por kWh para 12–16 kWh. Nos EUA, a [EnergySage](https://www.energysa
+- Ilustração, cálculo da PromptQuorum, não uma medição: dois módulos de 450 Wp (0,9 kWp, dentro dos 450–480 Wp citados pela Verbraucherzentrale) a 200–300 € mais 100–200 € de suporte somam cerca de 300–500 €, ou seja, aproximadamente 330–560 € por kWp. A média de 2.090 € por kWp dos telhados de 4–6 kW
+- Geração e retorno: o que as fontes informam
+- **Segundo a Verbraucherzentrale (página datada de 24 de julho de 2026, lida em 23 de dezembro de 2026), um módulo de 400 W montado na vertical em uma varanda voltada ao sul sem sombra rende cerca de 280 kWh por ano, dos quais cerca de 200 kWh substituem compra da rede, algo como 60 € por ano a 30 ce
+- Por quilowatt de painel, 280 kWh com 0,4 kWp são 700 kWh por kWp (cálculo da PromptQuorum). A [página de planejamento](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574) da Verbraucherzentrale (página datada de 
+- Retorno: a Verbraucherzentrale diz que algumas centenas de euros em vez de vários milhares costumam se pagar com a economia de eletricidade em três a cinco anos, e que numa instalação grande o esforço costuma compensar financeiramente só acima de cerca de 3 kWp. A EnergySage dá 2–5 anos de retorno p
+- São exemplos das fontes citadas. Seu resultado depende da tarifa, da orientação, da sombra e de quanto da produção você consome.
+- Os incentivos mudaram as contas entre varanda e telhado?
+- **A rentabilidade do telhado depende de incentivos que os governos revisam, enquanto um kit plug-in fica em grande parte fora deles; confira as regras vigentes antes de comparar números de retorno.** Nos EUA, o [IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) (página dat
+- Na Alemanha, o [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html) (sessão de 18 de dezembro de 2026, lido em 23 de dezembro de 2026) diz que a revisão da EEG passou pela câmara; a remuneração para instalações de até 20 kW continua por 20 anos, com 7 centavo
+- A [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401) (página datada de 21 de dezembro de 2026) diz que as novas condições valem apenas após a aprovação da UE em matéria de auxílios estatais e que as
+- Japão e Coreia do Sul: dois casos locais
+- **Japão: o [Renewable Energy Institute](https://www.renewable-ei.org/activities/reports/20260601.php) (proposta de 1º de junho de 2026, resumo web lido em 23 de dezembro de 2026) diz que a posição institucional da solar plug-in no Japão é incerta e lista cinco obstáculos: conexão à tomada, montagem 
+- Coreia do Sul: o [The Fact](https://news.tf.co.kr/read/national/2369755.htm) (26 de setembro de 2026) relata que a cidade de Jeonju apoia 540 domicílios com um programa de solar de varanda. Uma unidade de 500 W custa cerca de 1.000.000 de wons para instalar, fundos nacionais e locais cobrem 80 % e o
+- Registro, licenças e segurança
+- **Na Alemanha, um kit plug-in exige apenas registro no Marktstammdatenregister (MaStR), enquanto uma instalação de telhado é registrada pelo instalador na distribuidora e, para a remuneração, no MaStR.** A Verbraucherzentrale diz que o registro na distribuidora foi dispensado para kits plug-in e que
+- A Bundesnetzagentur indica 2.000 W de módulos e 800 VA de potência do inversor para as regras dos kits plug-in. A [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) (lida em 23 de dezembro de 2026) diz que um eletricista deve primeiro verificar o circuito
+- Nos EUA, o texto da lei [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) de Utah (em vigor desde 7 de maio de 2025, lido em 23 de dezembro de 2026) define um dispositivo solar portátil de até 1.200 W conectado por uma tomada padrão de 120 volts, que atende ao National Electrical 
+- Apenas informação geral, não é aconselhamento jurídico ou elétrico. As regras variam por país, estado e edifício; confirme-as com a autoridade ou a distribuidora e peça a um eletricista qualificado que avalie seu circuito.
+- **Um kit de varanda costuma servir a inquilinos, proprietários de apartamento sem acesso ao telhado e a quem quer começar com pouco gasto; uma instalação de telhado costuma servir a proprietários com telhado utilizável que ficam tempo suficiente para recuperar o investimento maior.** Para inquilinos
+- Kit de varanda, se locador e regras permitirem
+- Dono de apartamento sem telhado
+- Kit de varanda; conferir regras do condomínio
+- Dono que se muda em poucos anos
+- Kit de varanda, que pode ser removido
+- Dono com telhado, longa permanência
+- Telhado; um kit pode vir depois
+- Testar antes de um compromisso maior
+- Kit de varanda como início barato
+- Um segundo critério de seleção: nuvem ou monitoramento local
+- **O monitoramento é uma decisão à parte em qualquer escala, e se um sistema reporta à nuvem do fabricante depende do inversor e do seu aplicativo.** A PromptQuorum não analisou para esta página a plataforma de um instalador de telhado nem um aplicativo de microinversor. Se evitar uma dependência per
+- Uma nota sobre pedidos de orçamento para telhado
+- **Um pedido de orçamento envia seus dados de contato a uma empresa ou a um comparador, então leia a política de privacidade antes de enviá-lo.** A PromptQuorum não testou sites de orçamento e não afirma o que um site específico faz com os dados. Um kit plug-in pode ser pesquisado e comprado sem pedi
+- Antes de enviar um formulário, confira se o site é um instalador ou um intermediário e se a política de privacidade diz que seus dados são repassados a outras empresas.
+- **Combinar os dois pode fazer sentido quando uma instalação de telhado é dimensionada para o consumo habitual e sobra parede, guarda-corpo ou área de solo para um kit plug-in.** A Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que um kit de varanda e uma instalação de telhado atrás da mesma 
+- Pergunte à distribuidora e ao instalador como sua própria conexão é tratada; a PromptQuorum não verificou casos individuais. É um complemento, não um substituto para dimensionar bem o telhado desde o início.
+- Qual é a diferença entre um sistema solar de varanda e uma instalação solar de telhado completa?
+- Segundo a Verbraucherzentrale (lido em 23 de dezembro de 2026), um kit plug-in tem 1–4 módulos removíveis, enquanto a fotovoltaica residencial costuma ter 5–15 kW, montados por uma empresa especializada e fixos ao edifício. Também diferem preço, registro e remuneração; veja a tabela acima. A PromptQ
+- Qual a eficiência de painéis no guarda-corpo em comparação com módulos de telhado?
+- A Verbraucherzentrale (lido em 23 de dezembro de 2026) diz que uma inclinação de 30° voltada ao sul rende mais e que um guarda-corpo vertical reduz os picos de verão e aumenta o rendimento de inverno. Seu exemplo vertical de 400 W dá 700 kWh por kWp, contra 900 kWh por kWp supostos no exemplo de tel
+- A solar de varanda é mais barata que a solar de telhado?
+- Segundo a Verbraucherzentrale (lido em 23 de dezembro de 2026), um kit de dois módulos custa 200–300 € e uma instalação grande cerca de 10.000–20.000 €; o kit custa menos no início, mas cobre bem menos demanda. O custo por kWp não é comparável, porque orçamentos de telhado incluem o trabalho do inst
+- Inquilinos podem ter solar de telhado?
+- Uma instalação de telhado é fixa no edifício (Verbraucherzentrale, lido em 23 de dezembro de 2026) e, por isso, normalmente depende da decisão do proprietário, enquanto um kit plug-in pode ser removido. Segundo a mesma fonte, na Alemanha o locador só pode recusar um kit plug-in se for irrazoável. A 
+- A solar de telhado sempre produz mais energia que a de varanda?
+- No total, em geral sim: a Verbraucherzentrale descreve 1–4 módulos para um kit plug-in contra em geral 5–15 kW para a fotovoltaica residencial (lido em 23 de dezembro de 2026). Por quilowatt de painel, o resultado depende de orientação, inclinação e sombra, como mostra a ilustração de 700 contra 900
+- A solar de varanda reduz minha conta tanto quanto a de telhado?
+- Em geral, menos. A Verbraucherzentrale (lido em 23 de dezembro de 2026) indica cerca de 200 kWh de compra da rede evitada, algo como 60 € por ano a 30 centavos por kWh, para um exemplo vertical de 400 W. Uma instalação de telhado maior é dimensionada para cobrir uma parcela maior do consumo. A Promp
+- Posso instalar solar de varanda e de telhado juntas?
+- Segundo a Bundesnetzagentur (lido em 23 de dezembro de 2026), um kit de varanda e uma instalação de telhado atrás da mesma conexão podem compartilhar um medidor, com a remuneração EEG dividida pela potência instalada. Consulte sua conexão com a distribuidora; a PromptQuorum não verificou casos indiv
+- Preciso de instalador profissional para solar de varanda como no telhado?
+- A VDE FNN (lido em 23 de dezembro de 2026) recomenda que um eletricista verifique o circuito antes de conectar um kit plug-in, e a Verbraucherzentrale diz que instalações de telhado são feitas por empresas especializadas. As regras variam por país e estado; isto não é aconselhamento jurídico ou elét
+- A solar de varanda é um passo para a solar de telhado?
+- Para alguns domicílios pode ser: um kit é um primeiro passo pequeno e removível, e a Verbraucherzentrale diz que uma instalação de telhado costuma compensar financeiramente só acima de cerca de 3 kWp (lido em 23 de dezembro de 2026). Acrescentar depois um telhado depende do edifício e do orçamento.
+- A Verbraucherzentrale (lido em 23 de dezembro de 2026) diz que algumas centenas de euros costumam se pagar em três a cinco anos e uma instalação grande só acima de cerca de 3 kWp; a EnergySage (página datada de 9 de novembro de 2026) dá 2–5 anos para kits plug-in. Seu resultado depende de tarifa, or
+- Mudanças nos incentivos tornaram uma opção mais barata que a outra?
+- Podem ter tornado. O IRS (lido em 23 de dezembro de 2026) diz que o crédito fiscal americano de energia limpa residencial está indisponível após 31 de dezembro de 2025, e o Bundesrat (lido em 23 de dezembro de 2026) diz que a remuneração de telhados pequenos alemães continua até 2030 com taxas decre
+- A sombra importa para um kit de varanda?
+- Sim, segundo a Verbraucherzentrale (lido em 23 de dezembro de 2026), que diz que sombreamento parcial pode cortar a produção em mais de 50 %. Confira o local em diferentes horas do dia antes de comprar; a PromptQuorum não mediu locais.
+- Solar de varanda e de telhado comparadas: custo, geração, retorno, registro e segurança, com números da Verbraucherzentrale e da Bundesnetzagentur.
+- الطاقة الشمسية للشرفة مقابل السطح: التكلفة والقواعد
+- تختلف الطاقة الشمسية للشرفة عن الطاقة الشمسية للسطح في الحجم والسعر والتركيب والمعاملة القانونية. تضع هذه الصفحة أرقامًا موثّقة المصدر جنبًا إلى جنب، من جهة ألمانية لإرشاد المستهلكين والجهة الألمانية المنظِّمة للشبكة وسوق أمريكي وبرامج في اليابان وكوريا الجنوبية، وتصف كل مثال توضيحي بأنه حساب من Pro
+- مقارنة الطاقة الشمسية للشرفة والسطح من حيث التكلفة والإنتاج والاسترداد والتسجيل والسلامة، بأرقام من Verbraucherzentrale وBundesnetzagentur.
+- الفرق بين نظام الشرفة الشمسي ونظام السطح
+- ألواح شمسية قابلة للتوصيل بالمقبس مقابل السطح
+- تكلفة الطاقة الشمسية للشرفة مقابل السطح
+- تخزين الطاقة للشرفة مقابل السطح
+- **الطاقة الشمسية للشرفة طقم صغير يُوصَل بالمقبس، أما طاقة السطح فنظام أكبر تركّبه شركة متخصصة.** بحسب Verbraucherzentrale (قُرئ في 23 ديسمبر 2026)، يكلّف طقم من وحدتين 200–300 يورو مقابل نحو 10,000–20,000 يورو لنظام كبير. لم تقِس PromptQuorum أيًّا منهما.
+- ما الفرق بين نظام الشرفة الشمسي ونظام السطح الكامل؟
+- طقم الشرفة من وحدة إلى أربع وحدات يمكن فكّها، أما نظام السطح فتركيب ثابت بقدرة تبلغ عادةً 5–15 كيلوواط تنفّذه شركة متخصصة، بحسب Verbraucherzentrale (قُرئ في 23 ديسمبر 2026). تختلف الأسعار والإنتاج والقواعد من بلد إلى آخر؛ ولم تختبر PromptQuorum أيًّا من الخيارين.
+- طقم الشرفة: 1–4 وحدات، نحو 200–300 يورو لوحدتين دون حامل (Verbraucherzentrale، قُرئ في 23 ديسمبر 2026)
+- السطح: عادةً 5–15 كيلوواط، ونحو 10,000–20,000 يورو لنظام كبير (Verbraucherzentrale)
+- مثال على الإنتاج: نحو 280 كيلوواط ساعة سنويًا لوحدة 400 واط مثبّتة عموديًا في شرفة جنوبية بلا ظل (Verbraucherzentrale)
+- ألمانيا: يحتاج طقم المقبس إلى تسجيل في MaStR فقط، أما نظام السطح فيشمل مشغّل الشبكة أيضًا (Verbraucherzentrale)
+- يمكن تشغيل الاثنين خلف نقطة ربط واحدة؛ اسأل مشغّل الشبكة (Bundesnetzagentur)
+- اليابان وكوريا الجنوبية: حالتان محليتان
+- التسجيل والتراخيص والسلامة
+- السحابة أم المراقبة المحلية
+- ملاحظة حول طلبات عروض أسعار أنظمة السطح
+- تختلف طاقة الشرفة وطاقة السطح في الحجم والتركيب والملكية: تصف [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (الصفحة مؤرخة في 24 يوليو 2026، قُرئت في 23 ديسمبر 2026) أطقم المقبس بأنها 1
+- التكلفة: تذكر Verbraucherzentrale مبلغ 200–300 يورو لطقم من وحدتين (الحامل منفصل) ونحو 10,000–20,000 يورو لنظام كبير؛ وتذكر [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (مؤرخة في 9 نوفمبر 2026) مبلغ 500–1,500 دولار مقابل نحو 31,000 دولار لنظام 12 كيلوواط في الولايات ال
+- الإنتاج: تنتج وحدة 400 واط مثبّتة عموديًا في شرفة جنوبية بلا ظل نحو 280 كيلوواط ساعة سنويًا، بحسب Verbraucherzentrale؛ ولم تقِس PromptQuorum أي نظام.
+- الحوافز: بحسب IRS لا يتوفر الائتمان الضريبي الأمريكي للطاقة النظيفة السكنية للمعدات التي بدأ تشغيلها بعد 31 ديسمبر 2025؛ وقد اجتاز تعديل قانون EEG مجلس Bundesrat في 18 ديسمبر 2026 ويُبقي مكافأة الضخ للأسطح الصغيرة حتى 2030، بحسب Bundesrat.
+- القواعد: في ألمانيا يحتاج طقم المقبس إلى تسجيل في Marktstammdatenregister فقط، بحسب Bundesnetzagentur؛ ويسمح قانون HB 340 في ولاية يوتا بما يصل إلى 1,200 واط عبر مقبس عادي. هذا ليس استشارة قانونية.
+- يمكن الجمع بين الاثنين: تصف Bundesnetzagentur كيف يمكن لطقم شرفة ونظام سطح خلف نقطة ربط واحدة أن يتشاركا عدّادًا واحدًا.
+- **طقم الشرفة صغير ومتنقّل ورخيص لكل جهاز، أما نظام السطح فأكبر وثابت وتركّبه شركة متخصصة، لذا يتبع الاختيار ما تملكه وما يُسمح لك بتركيبه ومقدار كهربائك الذي تريد تغطيته.** بحسب Verbraucherzentrale (قُرئ في 23 ديسمبر 2026)، يكلّف طقم من وحدة إلى أربع وحدات بضع مئات من اليوروهات، بينما يكلّف نظام كبي
+- **يلخّص الجدول أرقام جهة إرشاد المستهلكين الألمانية؛ فالتكلفة والحجم والإنتاج والاسترداد مأخوذة من صفحات Verbraucherzentrale المرتبطة أدناه (قُرئت في 23 ديسمبر 2026)، والتسجيل ومكافأة الضخ من Bundesnetzagentur.** تأتي أرقام بلدان أخرى في الأقسام التالية. ولم تقِس PromptQuorum أيًّا منها.
+- 1–4 وحدات، غالبًا 450–480 واط ذروة لكل وحدة
+- 200–300 يورو لوحدتين، الحامل منفصل
+- نحو 10,000–20,000 يورو لنظام كبير
+- توصيل بمقبس؛ يُنصح بفحص كهربائي
+- ~280 ك.و.س/سنة لـ 400 واط عمودي جنوبًا
+- رسم المثال يفترض 900 ك.و.س/كيلوواط/سنة
+- يجدي غالبًا فوق ~3 كيلوواط ذروة
+- المركِّب: مشغّل الشبكة وMaStR
+- مكافأة EEG ممكنة، والأسعار تنخفض
+- مقارنة التكلفة: سعر الطقم وعرض السطح
+- **تذكر [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (الصفحة مؤرخة في 24 يوليو 2026، قُرئت في 23 ديسمبر 2026) أن جهازًا قابلًا للتوصيل بالمقبس من وحدتين يكلّف 200–300 يورو عبر الإنترنت
+- أما عروض الأسعار للأسطح، فقد قيّمت [صفحة أخرى من Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155) (مؤرخة في 3 نوفمبر 2026، قُرئت في 23 ديسمبر 2026) 71 عرضًا حقيقيًا من يناير 2025 إلى أغسطس 2026. وهي تسرد متوسط الأسع
+- التخزين: تضع الصفحة الأولى بطارية إضافية لجهاز المقبس عند نحو 500–1,000 يورو، وتسرد صفحة السطح تخزين البطاريات بسعر 510 يورو لكل كيلوواط ساعة لسعة 4–6 كيلوواط ساعة نزولًا إلى 360 يورو لكل كيلوواط ساعة لسعة 12–16 كيلوواط ساعة. وفي الولايات المتحدة تذكر [EnergySage](https://www.energysage.com/news/plu
+- مثال توضيحي، حساب من PromptQuorum وليس قياسًا: وحدتان بقدرة 450 واط ذروة لكل منهما (0.9 كيلوواط ذروة، ضمن 450–480 التي تذكرها Verbraucherzentrale) بسعر 200–300 يورو مع 100–200 يورو للحامل تبلغ نحو 300–500 يورو، أي نحو 330–560 يورو لكل كيلوواط ذروة. ومتوسط 2,090 يورو لكل كيلوواط ذروة لأسطح 4–6 كيلووا
+- الإنتاج والاسترداد: ما تذكره المصادر
+- **بحسب Verbraucherzentrale (الصفحة مؤرخة في 24 يوليو 2026، قُرئت في 23 ديسمبر 2026)، تنتج وحدة 400 واط مثبّتة عموديًا في شرفة جنوبية بلا ظل نحو 280 كيلوواط ساعة سنويًا، منها نحو 200 كيلوواط ساعة تحلّ محل الشراء من الشبكة، أي نحو 60 يورو سنويًا عند 30 سنتًا لكل كيلوواط ساعة.** وتقول الصفحة إن ميلًا ب
+- لكل كيلوواط من الألواح، تعطي 280 كيلوواط ساعة من 0.4 كيلوواط ذروة 700 كيلوواط ساعة لكل كيلوواط ذروة (حساب من PromptQuorum). وتستخدم [صفحة التخطيط](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574) لدى Verbrauch
+- الاسترداد: تقول Verbraucherzentrale إن بضع مئات من اليوروهات بدلًا من عدة آلاف تُسترد عادةً عبر توفير الكهرباء خلال ثلاث إلى خمس سنوات، وإن الجهد في النظام الكبير يجدي ماليًا عادةً فوق نحو 3 كيلوواط ذروة فقط. وتذكر EnergySage فترة استرداد 2–5 سنوات لأطقم المقبس وتقول إن أصحاب الأسطح يوفّرون بين 41,0
+- هذه أمثلة من المصادر المذكورة. تعتمد نتيجتك على التعرفة والاتجاه والظل ومقدار ما تستهلكه من الإنتاج بنفسك.
+- هل غيّرت الحوافز الحسابات بين الشرفة والسطح؟
+- **تعتمد جدوى السطح على حوافز تراجعها الحكومات، بينما يبقى طقم المقبس في الغالب خارجها؛ لذا راجع القواعد الحالية قبل مقارنة أرقام الاسترداد.** في الولايات المتحدة تقول [IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) (الصفحة مؤرخة في 23 نوفمبر 2026، قُرئت في 23 ديسمبر 202
+- وفي ألمانيا يقول [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html) (جلسة 18 ديسمبر 2026، قُرئ في 23 ديسمبر 2026) إن تعديل قانون EEG اجتاز المجلس؛ وإن مكافأة الضخ للأنظمة حتى 20 كيلوواط تبقى 20 عامًا بمعدل 7 سنتات لكل كيلوواط ساعة لعامي 2027 و2028، و6.5 سنت
+- وتقول [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401) (الصفحة مؤرخة في 21 ديسمبر 2026) إن الشروط الجديدة تسري فقط بعد موافقة الاتحاد الأوروبي على المساعدات الحكومية، وإن مشغّلي الشبكة لا يجوز لهم
+- اليابان وكوريا الجنوبية: حالتان محليتان
+- **اليابان: يقول [Renewable Energy Institute](https://www.renewable-ei.org/activities/reports/20260601.php) (مقترح 1 يونيو 2026، قُرئ الملخص على الويب في 23 ديسمبر 2026) إن الوضع المؤسسي للطاقة الشمسية القابلة للتوصيل بالمقبس غير واضح في اليابان، ويذكر خمس عقبات: التوصيل بالمقبس وتركيب الألواح والربط
+- كوريا الجنوبية: تفيد [The Fact](https://news.tf.co.kr/read/national/2369755.htm) (26 سبتمبر 2026) بأن مدينة Jeonju تدعم 540 أسرة ببرنامج للطاقة الشمسية في الشرفات. تكلّف وحدة 500 واط نحو 1,000,000 وون للتركيب، وتغطي الأموال الوطنية والمحلية 80%، وتدفع الأسرة نحو 200,000 وون؛ وتتوقع المدينة نحو 540 ك
+- التسجيل والتراخيص والسلامة
+- **في ألمانيا يحتاج طقم المقبس إلى تسجيل في Marktstammdatenregister (MaStR) فقط، بينما يسجّل المركِّب نظام السطح لدى مشغّل الشبكة وفي MaStR لأغراض مكافأة الضخ.** تقول Verbraucherzentrale إن التسجيل لدى مشغّل الشبكة أُلغي لأطقم المقبس وإن التسجيل في MaStR إلزامي وقد تُفرض غرامة عند غيابه. وتقول صفحة ا
+- تذكر Bundesnetzagentur 2,000 واط للألواح و800 فولت أمبير لخرج العاكس في قواعد أطقم المقبس. ويقول [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) (قُرئ في 23 ديسمبر 2026) إنه ينبغي أن يفحص كهربائي الدائرة أولًا، وإنه يجب ألا تُوصَل أطقم المقبس عبر شريط 
+- وفي الولايات المتحدة يعرّف نص قانون [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) في ولاية يوتا (ساري منذ 7 مايو 2025، قُرئ في 23 ديسمبر 2026) جهازًا شمسيًا محمولًا بقدرة تصل إلى 1,200 واط يُوصَل بمقبس قياسي 120 فولت ويستوفي National Electrical Code ومعتمدًا من UL أو ما يعادله
+- معلومات عامة فقط، وليست استشارة قانونية أو كهربائية. تختلف القواعد حسب البلد والولاية والمبنى؛ تأكد منها لدى الجهة المختصة أو مشغّل الشبكة واطلب من كهربائي مؤهل تقييم دائرتك.
+- **يناسب طقم الشرفة غالبًا المستأجرين وملّاك الشقق بلا وصول إلى السطح ومن يريد بداية منخفضة التكلفة؛ ويناسب نظام السطح غالبًا الملّاك الذين لديهم سطح صالح ويبقون مدة كافية لاسترداد الاستثمار الأكبر.** وللمستأجرين في ألمانيا تقول Verbraucherzentrale إنه منذ أكتوبر 2024 لا يجوز للمؤجّرين وجمعيات الملاك
+- طقم شرفة إذا سمح المؤجّر والقواعد
+- مالك شقة بلا وصول إلى السطح
+- طقم شرفة؛ راجع قواعد جمعية الملاك
+- مالك ينتقل خلال سنوات قليلة
+- مالك لديه سطح وإقامة طويلة
+- السطح؛ ويمكن إضافة طقم لاحقًا
+- طقم شرفة كبداية منخفضة التكلفة
+- معيار اختيار ثانٍ: السحابة أم المراقبة المحلية
+- **المراقبة قرار مستقل عند أي حجم، وإرسال النظام بياناته إلى سحابة الشركة المصنّعة يعتمد على العاكس وتطبيقه.** لم تراجع PromptQuorum لهذه الصفحة منصة أي مركِّب أسطح ولا تطبيق أي عاكس صغير. وإن كان تجنّب الاعتماد الدائم على السحابة يهمك، فراجع [تشغيل الطاقة الشمسية للشرفة دون السحابة](/ar/balcony-sola
+- ملاحظة حول طلبات عروض أسعار أنظمة السطح
+- **يرسل طلب عرض السعر بيانات اتصالك إلى شركة أو موقع مقارنة، لذا اقرأ سياسة الخصوصية قبل إرساله.** لم تختبر PromptQuorum أي موقع لطلب العروض ولا تقدّم ادعاءً حول ما يفعله موقع معيّن بالبيانات. ويمكن البحث عن طقم المقبس وشراؤه دون طلب عرض سعر.
+- قبل إرسال النموذج، تحقق مما إذا كان الموقع مركِّبًا أم وسيطًا، وما إذا كانت سياسة الخصوصية تذكر مشاركة بياناتك مع شركات أخرى.
+- **قد يكون الجمع بين الاثنين منطقيًا عندما يكون نظام السطح مصمَّمًا للاستهلاك المعتاد وتبقى مساحة جدار أو درابزين أو أرض لطقم مقبس.** تقول Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) إن طقم الشرفة ونظام السطح خلف نقطة الربط نفسها يمكن أن يتشاركا عدّادًا واحدًا، وإن مكافأة EEG للضخ المشترك تُقسَّم حين
+- اسأل مشغّل الشبكة والمركِّب كيف يُعامل ربطك أنت؛ لم تراجع PromptQuorum حالات فردية. هذا مكمّل وليس بديلًا عن تحجيم نظام السطح تحجيمًا صحيحًا منذ البداية.
+- ما الفرق بين نظام الشرفة الشمسي ونظام السطح الكامل؟
+- بحسب Verbraucherzentrale (قُرئ في 23 ديسمبر 2026)، يتألف طقم المقبس من 1–4 وحدات قابلة للفك، بينما يبلغ نظام المنزل الكهروضوئي عادةً 5–15 كيلوواط تركّبه شركة متخصصة ويكون ثابتًا في المبنى. ويختلفان أيضًا في السعر والتسجيل ومكافأة الضخ؛ راجع الجدول أعلاه. لم تختبر PromptQuorum أيًّا منهما.
+- ما كفاءة ألواح الدرابزين مقارنة بوحدات السطح؟
+- تقول Verbraucherzentrale (قُرئ في 23 ديسمبر 2026) إن ميلًا بزاوية 30° نحو الجنوب يعطي أعلى إنتاج وإن الدرابزين العمودي يخفّض ذروات الصيف ويرفع إنتاج الشتاء. ويعطي مثالها العمودي بقدرة 400 واط 700 كيلوواط ساعة لكل كيلوواط ذروة، مقابل 900 مفترضة في مثال السطح (حساب من PromptQuorum، بافتراضات مختلفة). 
+- هل الطاقة الشمسية للشرفة أرخص من طاقة السطح؟
+- بحسب Verbraucherzentrale (قُرئ في 23 ديسمبر 2026)، يكلّف طقم من وحدتين 200–300 يورو ونظام كبير نحو 10,000–20,000 يورو، فالطقم أقل كلفة في البداية لكنه يغطي طلبًا أقل بكثير. والتكلفة لكل كيلوواط ذروة غير قابلة للمقارنة لأن عروض الأسطح تشمل عمل المركِّب.
+- هل يستطيع المستأجرون الحصول على طاقة شمسية للسطح؟
+- نظام السطح تركيب ثابت في المبنى (Verbraucherzentrale، قُرئ في 23 ديسمبر 2026)، لذا يحتاج عادةً إلى قرار المالك، بينما يمكن فك طقم المقبس. وبحسب المصدر نفسه لا يجوز للمؤجّر في ألمانيا رفض طقم مقبس إلا إذا كان غير معقول. لم تقيّم PromptQuorum عقود إيجار.
+- هل ينتج السطح دائمًا طاقة أكثر من الشرفة؟
+- في المجموع غالبًا نعم: تصف Verbraucherzentrale 1–4 وحدات لطقم المقبس مقابل عادةً 5–15 كيلوواط للنظام المنزلي (قُرئ في 23 ديسمبر 2026). أما لكل كيلوواط من الألواح فتعتمد النتيجة على الاتجاه والميل والظل، كما يبيّن المثال التوضيحي 700 مقابل 900 كيلوواط ساعة لكل كيلوواط ذروة أعلاه.
+- هل تخفّض الشرفة فاتورتي بقدر ما يخفّضها السطح؟
+- غالبًا لا. تذكر Verbraucherzentrale (قُرئ في 23 ديسمبر 2026) نحو 200 كيلوواط ساعة من الشراء المتجنَّب من الشبكة، أي نحو 60 يورو سنويًا عند 30 سنتًا لكل كيلوواط ساعة، في مثال عمودي بقدرة 400 واط. ونظام السطح الأكبر مصمَّم لتغطية حصة أكبر من الاستهلاك. لم تقِس PromptQuorum أي فاتورة.
+- هل يمكنني تركيب الشرفة والسطح معًا؟
+- بحسب Bundesnetzagentur (قُرئ في 23 ديسمبر 2026) يمكن لطقم الشرفة ونظام السطح خلف نقطة الربط نفسها أن يتشاركا عدّادًا واحدًا، مع تقسيم مكافأة EEG بحسب القدرة المركّبة. تحقق من ربطك لدى مشغّل الشبكة؛ لم تراجع PromptQuorum حالات فردية.
+- هل أحتاج إلى مركِّب محترف للشرفة كما في السطح؟
+- ينصح VDE FNN (قُرئ في 23 ديسمبر 2026) بأن يفحص كهربائي الدائرة قبل توصيل طقم مقبس، وتقول Verbraucherzentrale إن أنظمة الأسطح تنفّذها شركات متخصصة. تختلف القواعد حسب البلد والولاية، وهذا ليس استشارة قانونية أو كهربائية.
+- هل الشرفة خطوة نحو طاقة السطح؟
+- قد تكون كذلك لبعض الأسر: الطقم خطوة أولى صغيرة وقابلة للفك، وتقول Verbraucherzentrale إن نظام السطح يجدي ماليًا عادةً فوق نحو 3 كيلوواط ذروة فقط (قُرئ في 23 ديسمبر 2026). وإضافة سطح لاحقًا تعتمد على المبنى والميزانية.
+- أيهما أفضل من حيث العائد على الاستثمار؟
+- تقول Verbraucherzentrale (قُرئ في 23 ديسمبر 2026) إن بضع مئات من اليوروهات تُسترد عادةً خلال ثلاث إلى خمس سنوات وإن النظام الكبير يجدي عادةً فوق نحو 3 كيلوواط ذروة فقط؛ وتذكر EnergySage (مؤرخة في 9 نوفمبر 2026) 2–5 سنوات لأطقم المقبس. تعتمد نتيجتك على التعرفة والاتجاه والاستخدام؛ راجع مقدّر الاستردا
+- هل جعلت تغييرات الحوافز أحد الخيارين أرخص؟
+- قد تفعل ذلك. يقول IRS (قُرئ في 23 ديسمبر 2026) إن الائتمان الضريبي الأمريكي للطاقة النظيفة السكنية غير متاح بعد 31 ديسمبر 2025، ويقول Bundesrat (قُرئ في 23 ديسمبر 2026) إن مكافأة الضخ للأسطح الألمانية الصغيرة تستمر حتى 2030 بمعدلات متناقصة، بينما لا تتلقى أطقم المقبس مكافأة ضخ. راجع القواعد في مكان 
+- هل يهم الظل في طقم الشرفة؟
+- نعم، بحسب Verbraucherzentrale (قُرئ في 23 ديسمبر 2026) التي تقول إن الظل الجزئي قد يقلّص الإنتاج بأكثر من 50%. افحص الموقع في أوقات مختلفة من اليوم قبل الشراء؛ لم تقِس PromptQuorum أي موقع.
+- مقارنة الطاقة الشمسية للشرفة والسطح من حيث التكلفة والإنتاج والاسترداد والتسجيل والسلامة، بأرقام من Verbraucherzentrale وBundesnetzagentur.
+- https://www.linkedin.com/in/hanskuepper/
+- バルコニーソーラーと屋根置きの比較：費用・発電量・規則
+- バルコニーソーラーと屋根置きソーラーは、規模、価格、設置方法、法的な扱いが異なります。このページは、ドイツの消費者アドバイス機関、ドイツの系統規制当局、米国のマーケットプレイス、日本と韓国の制度から、出典付きの数字を並べて紹介します。例示の計算はすべてPromptQuorumの算術であり、測定値ではないと明記します。
+- バルコニーソーラーと屋根置きソーラーを費用・発電量・回収期間・届出・安全性で比較。Verbraucherzentrale、Bundesnetzagenturなどの出典付きの数字を掲載。
+- **バルコニーソーラーはコンセントにつなぐ小型キット、屋根置きソーラーは施工業者が設置する大型システムです。** Verbraucherzentrale（2026年12月23日に読み取った）によると、2枚組のキットは200〜300ユーロ、大型システムは約1万〜2万ユーロです。PromptQuorumはどちらも測定していません。
+- バルコニーソーラーと本格的な屋根置きソーラーは何が違いますか？
+- Verbraucherzentrale（2026年12月23日に読み取った）によると、プラグイン式キットは取り外せる1〜4枚のモジュールで、屋根置きは専門業者が設置する固定システムで通常5〜15kWです。価格、発電量、規則は国ごとに異なります。PromptQuorumはどちらの選択肢も試していません。
+- キット：モジュール1〜4枚、2枚で約200〜300ユーロ（取付金具別、Verbraucherzentrale、2026年12月23日に読み取った）
+- 屋根置き：通常5〜15kW、大型システムで約1万〜2万ユーロ（Verbraucherzentrale）
+- 発電量の例：日陰のない南向きバルコニーに400Wモジュールを垂直設置して年約280kWh（Verbraucherzentrale）
+- ドイツ：プラグイン式はMaStR登録のみ、屋根置きは系統運用者も関わる（Verbraucherzentrale）
+- 同じ接続の先で両方を併用できる場合があり、系統運用者への確認が必要（Bundesnetzagentur）
+- バルコニーソーラーと屋根置きは、規模・設置・所有の点で異なります。[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)（2026年7月24日付のページ、2026年12月23日に読み取った）は、プラグイン式を取り外せる1〜4枚のモジュール、住宅用太陽光を通常5〜15kWで専門業者が設置するものと説明しています。
+- 費用：Verbraucherzentraleは2枚組キットを200〜300ユーロ（取付金具別）、大型システムを約1万〜2万ユーロとしています。[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)（2026年11月9日付）は米国で500〜1,500ドルに対し、12kWで約3万1,000ドルとしています。
+- 発電量：Verbraucherzentraleによると、日陰のない南向きバルコニーに400Wモジュールを垂直に設置すると年約280kWhです。PromptQuorumはシステムを測定していません。
+- 補助制度：IRSによると、米国の住宅向けクリーンエネルギー税額控除は2025年12月31日より後に運転開始した設備には使えません。Bundesratによると、ドイツのEEG改正は2026年12月18日に連邦参議院を通過し、小規模屋根の売電支払いは2030年まで維持されます。
+- 規則：ドイツではBundesnetzagenturによると、プラグイン式はMarktstammdatenregisterへの登録のみで足ります。米ユタ州のHB 340は通常のコンセント経由で最大1,200Wを認めています。法的助言ではありません。
+- 両者は併用できます。Bundesnetzagenturは、同じ系統接続の先にあるバルコニー機器と屋根システムが1つの電力量計を共有できる場合があると説明しています。
+- **バルコニーキットは小型で持ち運べ、1台あたりの価格も低めです。屋根置きは大型で固定され、専門業者が設置します。選択は、何を所有しているか、何を設置できるか、電力の何割をまかないたいかで決まります。** Verbraucherzentrale（2026年12月23日に読み取った）によると、1〜4枚のキットは数百ユーロ、大型システムは約1万〜2万ユーロです。どちらが早く元を取れるかは、電気料金、向き、日陰、規則によります。PromptQuorumはどちらも測定していません。
+- **表はドイツの消費者アドバイスの数字をまとめたものです。費用・規模・発電量・回収期間は下にリンクしたVerbraucherzentraleのページ（2026年12月23日に読み取った）、登録と売電支払いはBundesnetzagenturによります。** 他国の数字は後続のセクションにあります。PromptQuorumはこれらを測定していません。
+- **[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)（2026年7月24日付のページ、2026年12月23日に読み取った）は、2枚組のプラグイン機器を通販またはホームセンターで200〜300ユーロ、通常は取付金具なし（1枚あたり50〜100ユーロ追加）とし、大型の太陽光システムを約1万〜2万ユーロの高額な初期投資としています
+- 屋根の見積については、別の[Verbraucherzentraleのページ](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155)（2026年11月3日付、2026年12月23日に読み取った）が、2025年1月から2026年8月までの実際の見積71件を評価しています。蓄電池なしで、規模別の1kWpあたり平均ネット価格を掲載しています。4〜6kWpで2,090ユーロ、9〜10kWp超で1,410ユーロ、16kWp超で1,010
+- 蓄電：最初のVerbraucherzentraleのページは、プラグイン機器向けの蓄電池追加を約500〜1,000ユーロとし、屋根のページは蓄電池を4〜6kWhで1kWhあたり510ユーロ、12〜16kWhで360ユーロとしています。米国では、[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)（2026年11月9日付、2026年12月23日に読み取った）が自社マーケットプレイスのデータに基づき、400〜800Wの典型的なプラグイン式を500〜1,500ドル、12kWの屋根システムを補助前で約3万
+- 例示、PromptQuorumの算術であり測定ではありません：450Wpのモジュール2枚（0.9kWp、Verbraucherzentraleが挙げる450〜480Wpの範囲内）が200〜300ユーロ、金具が100〜200ユーロで、合計約300〜500ユーロ、1kWpあたり約330〜560ユーロです。4〜6kWpの屋根システムの平均2,090ユーロ/kWpは、施工費を含み、世帯の使用量をはるかに多くまかなえるため、同じ条件の比較ではありません。市場ごとの価格は[バルコニーソーラーキット購入ガイド](/ja/balcony-solar/best-balcony-solar-kits-2026)と
+- **Verbraucherzentrale（2026年7月24日付のページ、2026年12月23日に読み取った）によると、日陰のない南向きバルコニーに400Wモジュールを垂直に設置すると年約280kWhを発電し、そのうち約200kWhが系統からの購入電力を置き換え、1kWhあたり30セントで年約60ユーロ相当です。** ページは、南向き30度の傾斜が最も発電し、垂直の手すり設置は夏のピークを抑えて冬の発電を高め、部分的な日陰は出力を50%超減らすことがあるとしています。PromptQuorumはシステムを測定していません。
+- パネル1kWあたりでは、0.4kWpで280kWhは700kWh/kWpです（PromptQuorumの算術）。Verbraucherzentraleの[計画ページ](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574)（2026年12月23日付）は、屋根の例の図で900kWh/kWpを使い、これを仮定としています。2つの数字は向きが異なる前提で、同条件の比較ではありませ
+- 回収期間：Verbraucherzentraleは、数千ユーロではなく数百ユーロの投資なら、電気代の節約で通常3〜5年で回収でき、大型システムは約3kWpを超えて初めて採算が合うのが通常としています。EnergySageはプラグイン式の回収を2〜5年とし、屋根の所有者は25年で4万1,000〜15万5,000ドル節約できるとしています（同社マーケットプレイスのデータに基づく）。[Virginia Tech](https://news.vt.edu/articles/2026/09/balcony-solar-expert-explains-house-system-alternative.ht
+- これらは引用した出典の例です。結果は電気料金、向き、日陰、自家消費の割合によって変わります。
+- **屋根置きの採算は政府が見直す補助に左右されますが、プラグイン式キットはおおむねその対象外です。回収期間を比べる前に最新の規則を確認してください。** 米国では、[IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit)（2026年11月23日付のページ、2026年12月23日に読み取った）が、30%のResidential Clean Energy Creditは2022年から2025年12月31日までに設置された設備が対象で、それ以降に運転開始した設備には使えないとしています。リースなどの扱い
+- ドイツでは、[Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html)（2026年12月18日の会議、2026年12月23日に読み取った）が、改正EEGが連邦参議院を通過したとしています。20kWまでの設備の売電支払いは20年間維持され、2027年と2028年は1kWhあたり7セント、2029年は6.5セント、2030年は6セントで、2031年からは市場価値となり、法律は大部分が2027年1月1日に施行されます。[Bundestag](https://www.bund
+- [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401)（2026年12月21日付のページ）は、新条件はEUの国家補助承認の後に初めて適用され、2027年1月1日以降に運転開始した設備には系統運用者がまだ支払えないとしています。[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachth
+- **日本：[自然エネルギー財団](https://www.renewable-ei.org/activities/reports/20260601.php)（2026年6月1日の提言、2026年12月23日にウェブ要約を読み取った）は、日本ではプラグインソーラーの制度上の位置づけが明確でないとし、コンセント接続、パネル設置、系統接続、製品安全、手続きの5つの課題を挙げています。** PromptQuorumが読み取ったのは要約ページで、PDFではありません。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-oversea
+- 韓国：[The Fact](https://news.tf.co.kr/read/national/2369755.htm)（2026年9月26日）は、全州市が540世帯に家庭用ベランダ太陽光の支援を行うと報じています。500Wの設備は設置費が約100万ウォンで、国と自治体が80%を負担し、世帯の負担は約20万ウォン、市は1台あたり年約540kWhを見込んでいます。集合住宅の申請者は管理主体の同意書も必要です。[Bridge Economy](https://www.viva100.com/article/20261016500588)（2026年10月16日）は、全羅北道の目標が3,050世
+- **ドイツでは、プラグイン式はMarktstammdatenregister（MaStR）への登録のみで足りますが、屋根置きは施工業者が系統運用者に届け出て、売電支払いのためMaStRにも登録します。** Verbraucherzentraleは、プラグイン式では系統運用者への届出が廃止され、MaStR登録が義務で、未登録だと罰金があり得るとしています。計画ページは、ドイツのほとんどの州で、建物上または建物沿いの小規模太陽光は、文化財や都市計画の規制がない限り建築許可が不要で、系統接続は系統運用者が認可した電気工事士が行う必要があるとしています。
+- Bundesnetzagenturは、プラグイン式の規則としてモジュール2,000W、インバーター出力800VAを挙げています。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)（2026年12月23日に読み取った）は、まず電気工事士が回路を確認すべきこと、プラグイン機器を複数口のテーブルタップで連結してはならないこと、DIN VDE V 0126-95は基本保護が確保されていれば家庭用コンセントでの接続を800VA・960Wpまで認めていることを述べてい
+- 米国では、ユタ州の[HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf)（2025年5月7日施行、2026年12月23日に読み取った）の本文が、標準的な120ボルトのコンセントに接続され、National Electrical Codeを満たし、ULまたは同等の認証を受けた最大1,200Wの可搬型太陽光発電装置を定義し、系統連系の要件の適用を除外しています。EnergySageは、そのような法律がない州では、電力会社が1枚のプラグイン式パネルでも大規模な屋根設備と同様に扱うことが多く、連系申請、手数料、待ち時間が
+- 一般的な情報であり、法的助言でも電気工事の助言でもありません。規則は国・州・建物によって異なります。所管当局や系統運用者に確認し、有資格の電気工事士に回路を確認してもらってください。
+- **バルコニーキットは、賃貸の入居者、屋根を使えない集合住宅の所有者、低コストで始めたい人に向くことが多く、屋根置きは使える屋根があり、大きな投資を回収できるだけ長く住む所有者に向くことが多いです。** ドイツの賃借人について、Verbraucherzentraleは、2024年10月以降、貸主や区分所有者の組合はプラグイン機器を、自分たちにとって不当な場合に限って拒否できるとしています。PromptQuorumは個別のケースを評価していません。
+- **監視はどの規模でも別の判断であり、システムがメーカーのクラウドに送信するかどうかはインバーターとそのアプリによります。** PromptQuorumはこのページのために、屋根置き施工業者のプラットフォームもマイクロインバーターのアプリも調べていません。クラウドへの恒常的な依存を避けたい場合は、購入前に見るべき点を[クラウドなしでバルコニーソーラーを運用する](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)で確認してください。
+- **見積依頼は、連絡先を企業や比較サイトに送ることになるため、送信前にプライバシーポリシーを読んでください。** PromptQuorumは見積サイトを試しておらず、特定のサイトがデータをどう扱うかについては何も主張しません。プラグイン式キットは、見積を依頼せずに調べて購入できます。
+- フォームを送る前に、そのサイトが施工業者か仲介業者か、プライバシーポリシーに他社へのデータ提供が書かれていないかを確認してください。
+- **通常の使用量に合わせて屋根システムを設計し、壁、手すり、地面にプラグイン機器を置く余地が残っている場合に、併用が意味を持つことがあります。** Bundesnetzagentur（2026年12月23日に読み取った）によると、同じ接続の先にあるバルコニー機器と屋根システムは1つの電力量計を共有でき、その場合、混在する売電へのEEG支払いは設備容量に応じて按分されます。VerbraucherzentraleのEEGのページは、プラグイン式と大型の太陽光は別々に扱われ、プラグイン式の出力は太陽光システムの定格に加算されないとしています。
+- ご自身の接続がどう扱われるかは、系統運用者と施工業者に確認してください。PromptQuorumは個別のケースを確認していません。併用は補足であり、最初から屋根システムを適切に設計することの代わりにはなりません。
+- バルコニーソーラーと本格的な屋根置きソーラーは何が違いますか？
+- Verbraucherzentrale（2026年12月23日に読み取った）によると、プラグイン式は取り外せる1〜4枚のモジュールで、住宅用太陽光は通常5〜15kWで、専門業者が設置し建物に固定されます。価格、登録、売電支払いも異なります。上の表を参照してください。PromptQuorumはどちらも試していません。
+- 手すりに付けたパネルは屋根のモジュールと比べて効率はどうですか？
+- Verbraucherzentrale（2026年12月23日に読み取った）は、南向き30度の傾斜が最も発電し、垂直の手すり設置は夏のピークを抑えて冬の発電を高めるとしています。垂直400Wの例は700kWh/kWpで、屋根の例では900kWh/kWpが仮定されています（PromptQuorumの算術、前提が異なる）。出典はモジュール自体の効率を比較していません。
+- Verbraucherzentrale（2026年12月23日に読み取った）によると、2枚組キットは200〜300ユーロ、大型システムは約1万〜2万ユーロです。キットは初期費用が低い一方、まかなえる需要ははるかに小さくなります。屋根の見積には施工費が含まれるため、kWpあたりの費用は同条件の比較になりません。
+- 屋根置きは建物に固定する設備（Verbraucherzentrale、2026年12月23日に読み取った）のため、通常は所有者の判断が必要で、プラグイン式は取り外せます。同じ出典によると、ドイツでは貸主がプラグイン機器を拒否できるのは不当な場合に限られます。PromptQuorumは個別の賃貸契約を評価していません。
+- 合計では通常そうです。Verbraucherzentraleは、プラグイン式を1〜4枚、住宅用太陽光を通常5〜15kWとしています（2026年12月23日に読み取った）。パネル1kWあたりでは、向き、傾斜、日陰で結果が変わることを、上の700対900kWh/kWpの例が示しています。
+- バルコニーソーラーは屋根置きと同じくらい電気代を減らせますか？
+- 通常は減らせません。Verbraucherzentrale（2026年12月23日に読み取った）は、垂直400Wの例で系統からの購入を約200kWh減らし、1kWhあたり30セントで年約60ユーロとしています。大型の屋根システムは、使用量のより大きな割合をまかなうよう設計されます。PromptQuorumは電気料金を測定していません。
+- Bundesnetzagentur（2026年12月23日に読み取った）によると、同じ接続の先にあるバルコニー機器と屋根システムは1つの電力量計を共有でき、EEG支払いは設備容量で按分されます。ご自身の接続は系統運用者に確認してください。PromptQuorumは個別のケースを確認していません。
+- バルコニーソーラーにも屋根置きのように専門の施工業者が必要ですか？
+- VDE FNN（2026年12月23日に読み取った）は、プラグイン機器を接続する前に電気工事士が回路を確認することを勧め、Verbraucherzentraleは屋根システムは専門業者が行うとしています。規則は国や州で異なり、これは法的助言でも電気工事の助言でもありません。
+- バルコニーソーラーは屋根置きへの第一歩になりますか？
+- 世帯によってはなり得ます。キットは小さく取り外せる最初の一歩で、Verbraucherzentraleは、屋根システムは通常約3kWpを超えて初めて採算が合うとしています（2026年12月23日に読み取った）。後で屋根を追加するかは、建物と予算によります。
+- Verbraucherzentrale（2026年12月23日に読み取った）は、数百ユーロの投資は通常3〜5年で回収でき、大型システムは通常約3kWpを超えて初めて採算が合うとしています。EnergySage（2026年11月9日付）はプラグイン式を2〜5年としています。結果は電気料金、向き、使い方によるため、回収期間の試算を参照してください。
+- そうなる場合があります。IRS（2026年12月23日に読み取った）は、米国の住宅向けクリーンエネルギー税額控除は2025年12月31日より後は使えないとし、Bundesrat（2026年12月23日に読み取った）は、ドイツの小規模屋根の売電支払いは単価を下げながら2030年まで続くが、プラグイン式には売電支払いがないとしています。お住まいの地域の規則を確認してください。
+- はい。Verbraucherzentrale（2026年12月23日に読み取った）は、部分的な日陰は出力を50%超減らすことがあるとしています。購入前に1日の異なる時間帯に設置場所を確認してください。PromptQuorumは設置場所を測定していません。
+- バルコニーソーラーと屋根置きソーラーを費用・発電量・回収期間・届出・安全性で比較。Verbraucherzentrale、Bundesnetzagenturなどの出典付きの数字を掲載。
+- https://www.linkedin.com/in/hanskuepper/
+- 阳台光伏与屋顶光伏在规模、价格、安装方式和法律处理上各不相同。本页把有出处的数字并列呈现，来源包括德国消费者咨询机构、德国电网监管机构、一个美国市场平台，以及日本和韩国的政策，并将每个示例都标注为 PromptQuorum 的算术，而非实测。
+- 从成本、发电量、回收期、备案和安全对比阳台光伏与屋顶光伏，数字来自 Verbraucherzentrale、Bundesnetzagentur 和 EnergySage，并标明出处与读取日期。
+- **阳台光伏是插上插座即可使用的小型套件，屋顶光伏是由安装商施工的较大系统。** 据 Verbraucherzentrale（2026年12月23日读取），两块组件的套件约 200–300 欧元，大型系统约 10,000–20,000 欧元。PromptQuorum 未测量其中任何一种。
+- 据 Verbraucherzentrale（2026年12月23日读取），即插即用套件由一到四块可拆下的组件构成；屋顶系统是由专业公司安装的固定设施，通常为 5–15 千瓦。价格、发电量和规则因国家而异；PromptQuorum 未测试这两种方案。
+- 套件：1–4 块组件，两块约 200–300 欧元，不含支架（Verbraucherzentrale，2026年12月23日读取）
+- 屋顶：通常 5–15 千瓦，大型系统约 10,000–20,000 欧元（Verbraucherzentrale）
+- 发电示例：无遮挡朝南阳台垂直安装一块 400 瓦组件，年发电约 280 千瓦时（Verbraucherzentrale）
+- 德国：即插即用设备只需在 MaStR 登记，屋顶系统还涉及电网运营商（Verbraucherzentrale）
+- 两者可在同一接入点后并存；需询问电网运营商（Bundesnetzagentur）
+- 阳台光伏与屋顶光伏在规模、安装和所有权上不同：[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)（页面日期2026年7月24日，2026年12月23日读取）把即插即用套件描述为 1–4 块可拆下的组件，把住宅光伏描述为通常 5–15 千瓦、由专业公司安装。
+- 成本：Verbraucherzentrale 给出两块组件的套件约 200–300 欧元（支架另计），大型系统约 10,000–20,000 欧元；[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)（页面日期2026年11月9日）给出美国为 500–1,500 美元，对比 12 千瓦屋顶系统约 31,000 美元。
+- 发电量：据 Verbraucherzentrale，无遮挡朝南阳台垂直安装一块 400 瓦组件，年发电约 280 千瓦时；PromptQuorum 未测量任何系统。
+- 激励：据 IRS，美国住宅清洁能源税收抵免不适用于 2025 年 12 月 31 日之后投入使用的设备；据 Bundesrat，德国 EEG 修订已于 2026 年 12 月 18 日通过联邦参议院，小型屋顶的上网补贴保留到 2030 年。
+- 规则：据 Bundesnetzagentur，在德国，即插即用设备只需在 Marktstammdatenregister 登记；犹他州 HB 340 允许通过普通插座接入最高 1,200 瓦。这不是法律建议。
+- 两者可以并用：Bundesnetzagentur 说明了同一电网接入点后的阳台设备与屋顶系统如何可以共用一块电表。
+- **阳台套件小巧、可搬走、单台价格较低；屋顶系统更大、固定，并由专业公司安装，因此选择取决于你拥有什么、被允许安装什么，以及想覆盖多少用电量。** 据 Verbraucherzentrale（2026年12月23日读取），一到四块组件的套件约几百欧元，大型系统约 10,000–20,000 欧元。哪种回本更快取决于电价、朝向、遮挡和规则；PromptQuorum 未测量其中任何一种。
+- **表格汇总了德国消费者咨询的数字；成本、规模、发电量和回收期来自下方链接的 Verbraucherzentrale 页面（2026年12月23日读取），登记和上网补贴来自 Bundesnetzagentur。** 其他国家的数字见后面的章节。PromptQuorum 未测量这些数字。
+- **[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)（页面日期2026年7月24日，2026年12月23日读取）给出两块组件的即插即用设备在网上或建材超市约 200–300 欧元，通常不含支架（每块另加 50–100 欧元），并把大型光伏系统描述为约 10,000 至 20,000 欧元的高额初始投资。** 页面还说，私人买
+- 关于屋顶报价，另一个 [Verbraucherzentrale 页面](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155)（页面日期2026年11月3日，2026年12月23日读取）评估了 2025 年 1 月至 2026 年 8 月的 71 份真实报价。它按规模列出不含电池的每千瓦峰值平均净价：4–6 kWp 为 2,090 欧元，超过 9–10 kWp 为 1,410 欧元，超过 16 kWp 为 1,010 欧元。页
+- 储能：第一个 Verbraucherzentrale 页面把即插即用设备的电池扩展定为约 500–1,000 欧元，屋顶页面则列出电池储能每千瓦时 510 欧元（4–6 千瓦时）至 360 欧元（12–16 千瓦时）。在美国，[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)（页面日期2026年11月9日，2026年12月23日读取）根据其市场平台数据，给出典型 400–800 瓦即插即用系统为 500–1,500 美元，12 千瓦屋顶系统在补贴前约 31,000 美元。
+- 示例，PromptQuorum 的算术，并非实测：两块 450 Wp 组件（0.9 kWp，在 Verbraucherzentrale 给出的 450–480 Wp 范围内）约 200–300 欧元，加支架 100–200 欧元，合计约 300–500 欧元，即每千瓦峰值约 330–560 欧元。4–6 kWp 屋顶系统平均每千瓦峰值 2,090 欧元与此不可直接比较，因为它含安装商的工费，并且系统能覆盖家庭更多的用电。各市场的价格见[阳台光伏套件选购指南](/zh/balcony-solar/best-balcony-solar-kits-2026)和[回收期估算器](/zh/balcony
+- **据 Verbraucherzentrale（页面日期2026年7月24日，2026年12月23日读取），无遮挡朝南阳台垂直安装一块 400 瓦组件，年发电约 280 千瓦时，其中约 200 千瓦时替代电网购电，按每千瓦时 30 欧分约合每年 60 欧元。** 页面说，朝南 30° 倾角发电最多，垂直栏杆安装会降低夏季峰值并提高冬季发电，部分遮挡可能使输出下降超过 50%。PromptQuorum 未测量任何系统。
+- 按每千瓦组件计算，0.4 kWp 发电 280 千瓦时即 700 千瓦时每 kWp（PromptQuorum 的算术）。Verbraucherzentrale 的[规划页面](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574)（页面日期2026年12月23日）在屋顶示例图中采用 900 千瓦时每 kWp，并标明这是假设。两个数字基于不同朝向，不是同条件比较。[容量与发电
+- 回收期：Verbraucherzentrale 说，几百欧元而非数千欧元的投入通常可在三到五年内通过电费节省收回，而大型系统通常要超过约 3 kWp 才在经济上划算。EnergySage 给出即插即用设备的回收期为 2–5 年，并称屋顶业主 25 年可节省 41,000 至 155,000 美元（基于其市场平台数据）。[Virginia Tech](https://news.vt.edu/articles/2026/09/balcony-solar-expert-explains-house-system-alternative.html)（2026年9月9日）引述专家 Saifur Rahm
+- 这些是所引来源中的示例。你的结果取决于电价、朝向、遮挡以及自用比例。
+- **屋顶光伏的经济性取决于政府会调整的激励，而即插即用套件大多不在其内；比较回收期数字之前，请先确认当前规则。** 在美国，[IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit)（页面日期2026年11月23日，2026年12月23日读取）称，30% 的 Residential Clean Energy Credit 适用于 2022 年至 2025 年 12 月 31 日安装的设备，不适用于该日期之后投入使用的设备。租赁等方案如何处理，请咨询税务顾问。
+- 在德国，[Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html)（2026年12月18日会议，2026年12月23日读取）称，修订后的 EEG 已通过联邦参议院；20 千瓦以下系统的上网补贴保留 20 年，2027 年和 2028 年为每千瓦时 7 欧分，2029 年为 6.5 欧分，2030 年为 6 欧分，2031 年起按市场价值，该法大部分于 2027 年 1 月 1 日生效。据 [Bundestag](https://www.bundestag.de/dok
+- [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401)（页面日期2026年12月21日）称，新条件须在欧盟国家援助批准后才适用，电网运营商目前还不得对 2027 年 1 月 1 日起投运的系统付款。据 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Elektri
+- **日本：[可再生能源研究所](https://www.renewable-ei.org/activities/reports/20260601.php)（2026年6月1日的提案，网页摘要于2026年12月23日读取）称，即插即用光伏在日本的制度地位尚不明确，并列出五项障碍：插座连接、面板安装、电网接入、产品安全和手续。** PromptQuorum 读取的是摘要页面，而非 PDF。[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)（2026年12月9日）称，在日本原则上无法把
+- 韩国：[The Fact](https://news.tf.co.kr/read/national/2369755.htm)（2026年9月26日）报道，全州市通过家庭阳台光伏计划支持 540 户家庭。一套 500 瓦设备安装费约 100 万韩元，国家和地方资金承担 80%，家庭自付约 20 万韩元；该市预计每套年发电约 540 千瓦时。公寓申请人还需要楼宇管理方的同意。[Bridge Economy](https://www.viva100.com/article/20261016500588)（2026年10月16日）报道，全北的目标是 3,050 户，并称管理方同意是实际障碍。Promp
+- **在德国，即插即用设备只需在 Marktstammdatenregister（MaStR）登记，而屋顶系统由安装商向电网运营商申报，并为上网补贴在 MaStR 登记。** Verbraucherzentrale 称，即插即用设备已取消向电网运营商的登记，MaStR 登记是强制的，未登记可能被罚款。其规划页面称，在德国大多数州，建筑上或建筑旁的小型光伏不需要建筑许可，除非有文物保护或规划规定，并且接入电网必须由经电网运营商认可的电工完成。
+- Bundesnetzagentur 给出即插即用规则中的组件 2,000 瓦和逆变器输出 800 VA。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)（2026年12月23日读取）称，应先由电工检查线路，即插即用设备绝不能通过多孔插排串联，并且 DIN VDE V 0126-95 在基本防护得到保证时，允许通过家用插座连接，最高 800 VA 和 960 Wp。Verbraucherzentrale 补充说，屋顶系统的制造商保修取决于专业公司的正确安装
+- 在美国，犹他州 [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf)（2025年5月7日生效，2026年12月23日读取）的文本界定了一种最高 1,200 瓦的便携式光伏发电装置，通过标准 120 伏插座连接，符合 National Electrical Code 并经 UL 或同等认证，并豁免其并网要求。EnergySage 称，在没有此类法律的州，电力公司往往把哪怕一块即插即用面板也当作大型屋顶系统对待，涉及并网申请、费用和等待时间，并建议查看租约和业主协会规定。
+- 仅为一般信息，不是法律或电气方面的建议。规则因国家、州和建筑而异；请向主管部门或电网运营商确认，并请有资质的电工评估你的线路。
+- **阳台套件通常适合租客、没有屋顶使用权的公寓业主，以及想以低成本起步的人；屋顶系统通常适合有可用屋顶、并且居住足够长时间以收回较大投资的业主。** 对德国的租客，Verbraucherzentrale 称，自 2024 年 10 月起，房东和业主协会只有在对其不合理时才能拒绝即插即用设备。PromptQuorum 未评估个案。
+- **无论规模大小，监控都是单独的决定，系统是否向制造商云端上报取决于逆变器及其应用。** PromptQuorum 为本页并未审查任何屋顶安装商的平台或任何微型逆变器应用。如果你在意避免长期依赖云端，购买前可参阅[不依赖云端运行阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)，了解该看什么。
+- **报价请求会把你的联系方式提交给一家公司或比价网站，因此发送前请先阅读隐私声明。** PromptQuorum 未测试任何报价网站，也不对某个具体网站如何处理数据作出说明。即插即用套件无需索取报价就可以了解和购买。
+- 提交表单前，请查看该网站是安装商还是中介，以及其隐私声明是否提到会把你的信息转给其他公司。
+- **当屋顶系统已按常规用电量设计，而墙面、栏杆或地面还有余地可放即插即用设备时，两者兼用可能是合理的。** Bundesnetzagentur（2026年12月23日读取）称，同一接入点后的阳台设备与屋顶系统可以共用一块电表，此时混合上网的 EEG 补贴按装机容量分摊。Verbraucherzentrale 的 EEG 页面称，即插即用设备与较大光伏系统分别处理，即插即用设备的功率不计入光伏系统的额定功率。
+- 你自己的接入如何处理，请询问电网运营商和安装商；PromptQuorum 未核查任何个案。这是补充，不能替代一开始就把屋顶系统设计得当。
+- 据 Verbraucherzentrale（2026年12月23日读取），即插即用设备由 1–4 块可拆下的组件构成，而住宅光伏通常为 5–15 千瓦，由专业公司安装并固定在建筑上。两者在价格、登记和上网补贴上也不同；见上表。PromptQuorum 未测试其中任何一种。
+- Verbraucherzentrale（2026年12月23日读取）称，朝南 30° 倾角发电最多，垂直栏杆会降低夏季峰值并提高冬季发电。其 400 瓦垂直示例为 700 千瓦时每 kWp，而屋顶示例假设为 900 千瓦时每 kWp（PromptQuorum 的算术，假设不同）。这些来源并未比较组件本身的效率。
+- 据 Verbraucherzentrale（2026年12月23日读取），两块组件的套件约 200–300 欧元，大型系统约 10,000–20,000 欧元；套件前期花费更少，但覆盖的需求也小得多。每千瓦峰值的成本不可直接比较，因为屋顶报价含安装商工费。
+- 屋顶系统是固定在建筑上的设施（Verbraucherzentrale，2026年12月23日读取），通常需要业主决定，而即插即用设备可以拆下。同一来源称，在德国，房东只有在对其不合理时才能拒绝即插即用设备。PromptQuorum 未评估个别租约。
+- 总量上通常如此：Verbraucherzentrale 把即插即用设备描述为 1–4 块组件，把住宅光伏描述为通常 5–15 千瓦（2026年12月23日读取）。按每千瓦组件计算，结果取决于朝向、倾角和遮挡，如上面 700 对 900 千瓦时每 kWp 的示例所示。
+- 通常不能。Verbraucherzentrale（2026年12月23日读取）对 400 瓦垂直示例给出约 200 千瓦时的避免购电，按每千瓦时 30 欧分约合每年 60 欧元。更大的屋顶系统是为覆盖更大比例的用电而设计的。PromptQuorum 未测量任何电费账单。
+- 据 Bundesnetzagentur（2026年12月23日读取），同一接入点后的阳台设备和屋顶系统可以共用一块电表，EEG 补贴按装机容量分摊。请向电网运营商确认你自己的接入；PromptQuorum 未核查任何个案。
+- VDE FNN（2026年12月23日读取）建议在连接即插即用设备之前，由电工检查线路；Verbraucherzentrale 称屋顶系统由专业公司实施。规则因国家和州而异，这不是法律或电气方面的建议。
+- 对某些家庭可能是：套件是小而可拆下的第一步，Verbraucherzentrale 称，屋顶系统通常要超过约 3 kWp 才在经济上划算（2026年12月23日读取）。之后是否再加屋顶，取决于建筑和预算。
+- Verbraucherzentrale（2026年12月23日读取）称，几百欧元的投入通常三到五年回本，而大型系统通常要超过约 3 kWp 才划算；EnergySage（页面日期2026年11月9日）给出即插即用设备为 2–5 年。你的结果取决于电价、朝向和使用情况；请参阅回收期估算器。
+- 可能。IRS（2026年12月23日读取）称，美国住宅清洁能源税收抵免在 2025 年 12 月 31 日之后不可用；Bundesrat（2026年12月23日读取）称，德国小型屋顶的上网补贴将在费率下降的情况下持续到 2030 年，而即插即用设备没有上网补贴。请查看你所在地的规则。
+- 有，据 Verbraucherzentrale（2026年12月23日读取），部分遮挡可能使输出下降超过 50%。购买前请在一天中的不同时间查看安装位置；PromptQuorum 未测量任何地点。
+- 从成本、发电量、回收期、备案和安全对比阳台光伏与屋顶光伏，数字来自 Verbraucherzentrale、Bundesnetzagentur 和 EnergySage，并标明出处与读取日期。
+- https://www.linkedin.com/in/hanskuepper/
+- Solaire de balcon ou toiture : coût, rendement, règles
+- Le solaire de balcon et le solaire de toiture diffèrent par la taille, le prix, l'installation et le traitement juridique. Cette page met côte à côte des chiffres sourcés, issus des conseils aux consommateurs allemands, du régulateur allemand du réseau, d'une place de marché américaine et de program
+- Solaire de balcon ou de toiture : coût, rendement, amortissement, démarches et sécurité, avec des chiffres de Verbraucherzentrale et Bundesnetzagentur.
+- différence entre solaire de balcon et installation de toiture
+- panneau solaire prise vs toiture
+- coût solaire de balcon vs toiture
+- stockage solaire de balcon vs toiture
+- **Le solaire de balcon est un petit kit à brancher ; le solaire de toiture est un système plus grand, posé par un installateur.** Selon la Verbraucherzentrale (lu le 23 décembre 2026), un kit de deux modules coûte 200–300 €, contre environ 10 000–20 000 € pour une grande installation. PromptQuorum n
+- En quoi un système solaire de balcon diffère-t-il d\'une installation solaire de toiture complète ?
+- Un kit de balcon se compose d'un à quatre modules qu'on peut démonter ; une installation de toiture est fixe, généralement de 5–15 kW, et posée par une entreprise spécialisée, selon la Verbraucherzentrale (lu le 23 décembre 2026). Prix, rendements et règles varient selon le pays ; PromptQuorum n'a p
+- Kit de balcon : 1–4 modules, environ 200–300 € pour deux modules sans fixation (Verbraucherzentrale, lu le 23 décembre 2026)
+- Toiture : généralement 5–15 kW, environ 10 000–20 000 € pour une grande installation (Verbraucherzentrale)
+- Exemple de rendement : environ 280 kWh par an pour un module de 400 W à la verticale sur un balcon sud sans ombre (Verbraucherzentrale)
+- Allemagne : un kit enfichable demande seulement une inscription au MaStR ; une installation de toiture implique aussi le gestionnaire de réseau (Verbraucherzentrale)
+- Les deux peuvent coexister derrière un même raccordement ; interroger le gestionnaire de réseau (Bundesnetzagentur)
+- Balcon et toiture en un coup d\'œil
+- Rendement et amortissement
+- Les aides ont-elles changé le calcul ?
+- Japon et Corée du Sud : deux cas locaux
+- Démarches, autorisations et sécurité
+- Une remarque sur les demandes de devis toiture
+- Quand combiner les deux ?
+- Le solaire de balcon et celui de toiture diffèrent par la taille, l'installation et la propriété : la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (page datée du 24 juillet 2026, lue 
+- Coût : la Verbraucherzentrale indique 200–300 € pour un kit de deux modules (fixation en plus) et environ 10 000–20 000 € pour une grande installation ; [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page datée du 9 novembre 2026) indique 500–1 500 $ contre environ 31 0
+- Rendement : un module de 400 W monté à la verticale sur un balcon sud sans ombre produit environ 280 kWh par an, selon la Verbraucherzentrale ; PromptQuorum n'a pas mesuré de système.
+- Aides : selon l'IRS, le crédit d'impôt américain pour l'énergie propre résidentielle n'est pas disponible pour les équipements mis en service après le 31 décembre 2025 ; la révision de l'EEG a passé le Bundesrat le 18 décembre 2026 et maintient le tarif de rachat des petites toitures jusqu'en 2030, 
+- Règles : en Allemagne, un kit enfichable demande seulement une inscription au Marktstammdatenregister, selon la Bundesnetzagentur ; la loi HB 340 de l'Utah autorise jusqu'à 1 200 W sur une prise standard. Ceci n'est pas un conseil juridique.
+- Les deux peuvent se combiner : la Bundesnetzagentur décrit comment un kit de balcon et une installation de toiture derrière un même raccordement peuvent partager un compteur.
+- **Un kit de balcon est petit, mobile et peu coûteux par appareil ; une installation de toiture est plus grande, fixe et posée par une entreprise spécialisée, de sorte que le choix dépend de ce que vous possédez, de ce que vous pouvez installer et de la part de votre électricité que vous voulez couvr
+- Balcon et toiture en un coup d\'œil
+- **Le tableau résume des chiffres allemands de conseil aux consommateurs ; coût, taille, rendement et amortissement viennent des pages de la Verbraucherzentrale liées plus bas (lues le 23 décembre 2026), inscription et rachat de la Bundesnetzagentur.** Les chiffres d'autres pays suivent dans les sect
+- 1–4 modules, souvent 450–480 Wc chacun
+- 200–300 € pour 2 modules, fixation en plus
+- Environ 10 000–20 000 € pour une grande installation
+- Enfichable ; contrôle par un électricien conseillé
+- Entreprise spécialisée, installation fixe
+- ~280 kWh/an pour 400 W vertical, sud
+- Graphique d\'exemple : 900 kWh/kWc/an supposés
+- Rentable surtout au-delà de ~3 kWc
+- Installateur : gestionnaire de réseau et MaStR
+- Pas de tarif pour les kits enfichables
+- Tarif EEG possible, taux en baisse
+- Amovible, suit le déménagement
+- Comparaison des coûts : prix du kit et devis de toiture
+- **La [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (page datée du 24 juillet 2026, lue le 23 décembre 2026) indique 200–300 € pour un appareil enfichable de deux modules en ligne ou en
+- Pour les devis de toiture, une autre [page de la Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155) (page datée du 3 novembre 2026, lue le 23 décembre 2026) a évalué 71 offres réelles de janvier 2025 à août 2026. Elle
+- Stockage : la première page de la Verbraucherzentrale évalue une batterie additionnelle pour un kit enfichable à environ 500–1 000 €, et la page sur la toiture indique 510 € par kWh pour 4–6 kWh jusqu'à 360 € par kWh pour 12–16 kWh. Aux États-Unis, [EnergySage](https://www.energysage.com/news/plug-i
+- Illustration, calcul de PromptQuorum, pas une mesure : deux modules de 450 Wc (0,9 kWc, dans la fourchette de 450–480 Wc citée par la Verbraucherzentrale) à 200–300 € plus 100–200 € de fixation représentent environ 300–500 €, soit grosso modo 330–560 € par kWc. La moyenne de 2 090 € par kWc pour les
+- Rendement et amortissement : ce que disent les sources
+- **Selon la Verbraucherzentrale (page datée du 24 juillet 2026, lue le 23 décembre 2026), un module de 400 W monté à la verticale sur un balcon sud sans ombre produit environ 280 kWh par an, dont environ 200 kWh remplacent de l'électricité du réseau, soit environ 60 € par an à 30 centimes le kWh.** L
+- Par kilowatt de panneau, 280 kWh pour 0,4 kWc font 700 kWh par kWc (calcul de PromptQuorum). La [page de planification](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574) de la Verbraucherzentrale (page datée du
+- Amortissement : la Verbraucherzentrale indique que quelques centaines d'euros au lieu de plusieurs milliers se rentabilisent généralement en trois à cinq ans grâce aux économies d'électricité, et que pour une grande installation l'effort ne devient généralement rentable qu'au-delà d'environ 3 kWc. E
+- Ce sont des exemples tirés des sources citées. Votre résultat dépend du tarif, de l\'orientation, de l\'ombrage et de la part de production que vous consommez vous-même.
+- Les aides ont-elles changé le calcul entre balcon et toiture ?
+- **La rentabilité d'une toiture dépend d'aides que les gouvernements révisent, alors qu'un kit enfichable reste surtout en dehors ; vérifiez donc les règles en vigueur avant de comparer des chiffres d'amortissement.** Aux États-Unis, l'[IRS](https://www.irs.gov/credits-deductions/residential-clean-en
+- En Allemagne, le [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html) (séance du 18 décembre 2026, lu le 23 décembre 2026) indique que la révision de l'EEG a passé la chambre des Länder ; le tarif de rachat pour les installations jusqu'à 20 kW est maintenu 20
+- La [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401) (page datée du 21 décembre 2026) indique que les nouvelles conditions s'appliquent seulement après l'autorisation de l'UE en matière d'aides d'É
+- Japon et Corée du Sud : deux cas locaux
+- **Japon : le [Renewable Energy Institute](https://www.renewable-ei.org/activities/reports/20260601.php) (proposition du 1er juin 2026, résumé web lu le 23 décembre 2026) indique que la place institutionnelle du solaire enfichable est floue au Japon et liste cinq obstacles : raccordement à la prise, 
+- Corée du Sud : [The Fact](https://news.tf.co.kr/read/national/2369755.htm) (26 septembre 2026) rapporte que la ville de Jeonju soutient 540 foyers avec un programme de solaire de balcon. Une unité de 500 W coûte environ 1 000 000 de wons à installer, les fonds nationaux et locaux couvrent 80 % et le
+- Démarches, autorisations et sécurité
+- **En Allemagne, un kit enfichable demande seulement une inscription au Marktstammdatenregister (MaStR), alors qu'une installation de toiture est déclarée par l'installateur auprès du gestionnaire de réseau et, pour le tarif de rachat, au MaStR.** La Verbraucherzentrale indique que la déclaration au 
+- La Bundesnetzagentur indique 2 000 W de modules et 800 VA de puissance d'onduleur pour les règles des kits enfichables. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) (lu le 23 décembre 2026) indique qu'un électricien doit d'abord vérifier le circuit,
+- Aux États-Unis, le texte de la loi [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) de l'Utah (en vigueur depuis le 7 mai 2025, lu le 23 décembre 2026) définit un dispositif solaire portable jusqu'à 1 200 W raccordé par une prise standard de 120 volts, conforme au National Electr
+- Information générale uniquement, pas un conseil juridique ou électrique. Les règles varient selon le pays, l\'État et le bâtiment ; vérifiez-les auprès de l\'autorité ou du gestionnaire de réseau et faites évaluer votre circuit par un électricien qualifié.
+- **Un kit de balcon convient souvent aux locataires, aux propriétaires d'appartement sans accès au toit et à ceux qui veulent démarrer à faible coût ; une installation de toiture convient souvent aux propriétaires disposant d'un toit utilisable et restant assez longtemps pour amortir l'investissement
+- Kit de balcon, si bailleur et règles l\'autorisent
+- Propriétaire d\'appartement sans toit
+- Kit de balcon ; vérifier le règlement
+- Propriétaire déménageant sous quelques ans
+- Kit de balcon, qu\'on peut remporter
+- Propriétaire avec toit, longue durée
+- Toiture ; un kit possible ensuite
+- Tester avant un plus gros engagement
+- Kit de balcon pour démarrer à faible coût
+- Un second critère de choix : cloud ou suivi local
+- **Le suivi est une décision distincte, quelle que soit la taille ; savoir si un système envoie ses données au cloud du fabricant dépend de l'onduleur et de son application.** PromptQuorum n'a pas examiné pour cette page la plateforme d'un installateur de toiture ou une application de micro-onduleur.
+- Une remarque sur les demandes de devis pour toiture
+- **Une demande de devis transmet vos coordonnées à une entreprise ou à un comparateur ; lisez donc la politique de confidentialité avant de l'envoyer.** PromptQuorum n'a pas testé de site de devis et ne dit pas ce qu'un site précis fait des données. Un kit enfichable peut être étudié et acheté sans d
+- Avant d\'envoyer un formulaire, vérifiez si le site est un installateur ou un intermédiaire et si sa politique de confidentialité mentionne la transmission de vos données à d\'autres entreprises.
+- Quand combiner les deux ?
+- **Combiner les deux peut avoir du sens lorsqu'une installation de toiture est dimensionnée pour la consommation habituelle et qu'il reste un mur, un garde-corps ou un espace au sol pour un kit enfichable.** La Bundesnetzagentur (lu le 23 décembre 2026) indique qu'un kit de balcon et une installation
+- Demandez au gestionnaire de réseau et à l'installateur comment votre propre raccordement est traité ; PromptQuorum n'a pas vérifié de cas particulier. C'est un complément, pas un remplacement d'un bon dimensionnement de la toiture dès le départ.
+- En quoi un système solaire de balcon diffère-t-il d\'une installation solaire de toiture complète ?
+- Selon la Verbraucherzentrale (lu le 23 décembre 2026), un kit enfichable compte 1–4 modules amovibles, alors que le photovoltaïque de maison fait généralement 5–15 kW, posé par une entreprise spécialisée et fixé au bâtiment. Prix, inscription et tarif de rachat diffèrent aussi ; voir le tableau plus
+- Quelle est l\'efficacité des panneaux de garde-corps par rapport aux modules de toiture ?
+- La Verbraucherzentrale (lu le 23 décembre 2026) indique qu'une inclinaison de 30° plein sud donne le meilleur rendement et qu'un garde-corps vertical réduit les pics d'été et augmente le rendement d'hiver. Son exemple vertical de 400 W donne 700 kWh par kWc, contre 900 kWh par kWc supposés dans son 
+- Le solaire de balcon coûte-t-il moins cher que le solaire de toiture ?
+- Selon la Verbraucherzentrale (lu le 23 décembre 2026), un kit de deux modules coûte 200–300 € et une grande installation environ 10 000–20 000 € ; le kit coûte donc moins au départ, mais couvre bien moins de besoins. Le coût par kWc n'est pas comparable, car les devis de toiture incluent le travail 
+- Une installation de toiture est fixée au bâtiment (Verbraucherzentrale, lu le 23 décembre 2026) et demande donc normalement la décision du propriétaire, alors qu'un kit enfichable peut être retiré. Selon la même source, en Allemagne un bailleur ne peut refuser un kit enfichable que s'il est déraison
+- Au total, généralement oui : la Verbraucherzentrale décrit 1–4 modules pour un kit enfichable contre généralement 5–15 kW pour le photovoltaïque de maison (lu le 23 décembre 2026). Par kilowatt de panneau, le résultat dépend de l'orientation, de l'inclinaison et de l'ombrage, comme le montre l'illus
+- Le solaire de balcon réduira-t-il ma facture autant que le solaire de toiture ?
+- Généralement pas. La Verbraucherzentrale (lu le 23 décembre 2026) indique environ 200 kWh d'achat au réseau évités, soit environ 60 € par an à 30 centimes le kWh, pour un exemple vertical de 400 W. Une installation de toiture plus grande est dimensionnée pour couvrir une part plus importante de la c
+- Selon la Bundesnetzagentur (lu le 23 décembre 2026), un kit de balcon et une installation de toiture derrière le même raccordement peuvent partager un compteur, le tarif EEG étant réparti selon la puissance installée. Vérifiez votre raccordement auprès du gestionnaire de réseau ; PromptQuorum n'a pa
+- Faut-il un installateur professionnel pour le solaire de balcon comme pour la toiture ?
+- VDE FNN (lu le 23 décembre 2026) conseille de faire vérifier le circuit par un électricien avant de brancher un kit enfichable, et la Verbraucherzentrale indique que les installations de toiture sont réalisées par des entreprises spécialisées. Les règles varient selon le pays et l'État ; ceci n'est 
+- Le solaire de balcon est-il une première étape vers le solaire de toiture ?
+- Il peut l'être pour certains foyers : un kit est une première étape petite et amovible, et la Verbraucherzentrale indique qu'une installation de toiture ne devient généralement rentable qu'au-delà d'environ 3 kWc (lu le 23 décembre 2026). Ajouter plus tard une toiture dépend du bâtiment et du budget
+- La Verbraucherzentrale (lu le 23 décembre 2026) indique que quelques centaines d'euros se rentabilisent généralement en trois à cinq ans et qu'une grande installation ne le fait généralement qu'au-delà d'environ 3 kWc ; EnergySage (page datée du 9 novembre 2026) donne 2–5 ans pour les kits enfichabl
+- Les changements d\'aides ont-ils rendu une option moins chère que l\'autre ?
+- Ils le peuvent. L'IRS (lu le 23 décembre 2026) indique que le crédit d'impôt américain pour l'énergie propre résidentielle n'est pas disponible après le 31 décembre 2025, et le Bundesrat (lu le 23 décembre 2026) indique que le tarif de rachat des petites toitures allemandes se poursuit jusqu'en 2030
+- L\'ombrage compte-t-il pour un kit de balcon ?
+- Oui, selon la Verbraucherzentrale (lu le 23 décembre 2026), qui indique qu'un ombrage partiel peut réduire la production de plus de 50 %. Vérifiez l'emplacement à différents moments de la journée avant d'acheter ; PromptQuorum n'a pas mesuré d'emplacement.
+- Solaire de balcon ou de toiture : coût, rendement, amortissement, démarches et sécurité, avec des chiffres de Verbraucherzentrale et Bundesnetzagentur.
+- Guide de décision solaire
+- 발코니 태양광과 지붕 태양광 비교: 비용·발전량·규정
+- 발코니 태양광과 지붕 태양광은 규모, 가격, 설치 방식, 법적 취급이 다릅니다. 이 페이지는 독일 소비자 상담 기관, 독일 전력망 규제기관, 미국 마켓플레이스, 일본과 한국의 사업에서 출처가 있는 수치를 나란히 보여 주고, 모든 예시 계산은 측정값이 아니라 PromptQuorum의 산술이라고 표시합니다.
+- 발코니 태양광과 지붕 태양광을 비용, 발전량, 회수 기간, 신고, 안전성으로 비교합니다. Verbraucherzentrale와 Bundesnetzagentur 등 출처 기반 수치를 담았습니다.
+- **발코니 태양광은 콘센트에 꽂는 소형 키트이고, 지붕 태양광은 시공업체가 설치하는 더 큰 시스템입니다.** Verbraucherzentrale(2026년 12월 23일 읽은 페이지)에 따르면 모듈 2장 키트는 200~300유로, 대형 시스템은 약 1만~2만 유로입니다. PromptQuorum은 둘 다 측정하지 않았습니다.
+- 발코니 태양광 시스템과 전체 지붕 태양광 시스템은 무엇이 다른가요?
+- Verbraucherzentrale(2026년 12월 23일 읽은 페이지)에 따르면 플러그인 키트는 떼어 낼 수 있는 모듈 1~4장이고, 지붕 시스템은 전문 업체가 설치하는 고정 설비로 보통 5~15kW입니다. 가격, 발전량, 규정은 나라마다 다릅니다. PromptQuorum은 두 선택지를 모두 테스트하지 않았습니다.
+- 키트: 모듈 1~4장, 2장에 약 200~300유로, 거치대 별도(Verbraucherzentrale, 2026년 12월 23일 읽은 페이지)
+- 지붕: 보통 5~15kW, 대형 시스템은 약 1만~2만 유로(Verbraucherzentrale)
+- 발전량 예시: 그늘 없는 남향 발코니에 400W 모듈을 수직으로 설치하면 연 약 280kWh(Verbraucherzentrale)
+- 독일: 플러그인 기기는 MaStR 등록만 필요하고, 지붕 시스템에는 계통 운영자도 관여합니다(Verbraucherzentrale)
+- 같은 접속점 뒤에서 둘을 함께 둘 수 있으며 계통 운영자에게 문의해야 합니다(Bundesnetzagentur)
+- 발코니 태양광과 지붕 태양광은 규모, 설치, 소유 방식이 다릅니다. [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)(2026년 7월 24일자, 2026년 12월 23일 읽은 페이지)는 플러그인 키트를 떼어 낼 수 있는 모듈 1~4장으로, 주택용 태양광을 전문 업체가 설치하는 보통 5~15kW로 
+- 비용: Verbraucherzentrale는 모듈 2장 키트를 200~300유로(거치대 별도), 대형 시스템을 약 1만~2만 유로로 제시합니다. [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026년 11월 9일자)는 미국에서 500~1,500달러 대 12kW 약 3만 1,000달러로 제시합니다.
+- 발전량: Verbraucherzentrale에 따르면 그늘 없는 남향 발코니에 400W 모듈을 수직으로 설치하면 연 약 280kWh입니다. PromptQuorum은 어떤 시스템도 측정하지 않았습니다.
+- 인센티브: IRS에 따르면 미국 주택용 청정에너지 세액공제는 2025년 12월 31일 이후 가동한 설비에는 적용되지 않습니다. Bundesrat에 따르면 독일 EEG 개정안은 2026년 12월 18일 연방참사원을 통과했고 소형 지붕 발전의 매전 보상은 2030년까지 유지됩니다.
+- 규정: Bundesnetzagentur에 따르면 독일에서 플러그인 기기는 Marktstammdatenregister 등록만 필요합니다. 미국 유타주 HB 340은 일반 콘센트로 최대 1,200W를 허용합니다. 법률 자문이 아닙니다.
+- 둘은 함께 쓸 수 있습니다. Bundesnetzagentur는 같은 계통 접속점 뒤의 발코니 기기와 지붕 시스템이 계량기 하나를 공유할 수 있는 방식을 설명합니다.
+- **발코니 키트는 작고, 옮길 수 있으며, 기기 한 대당 가격이 낮습니다. 지붕 시스템은 더 크고 고정되며 전문 업체가 설치하므로, 선택은 무엇을 소유하는지, 무엇을 설치할 수 있는지, 전기 사용량의 얼마를 충당하고 싶은지에 따라 갈립니다.** Verbraucherzentrale(2026년 12월 23일 읽은 페이지)에 따르면 모듈 1~4장 키트는 수백 유로, 대형 시스템은 약 1만~2만 유로입니다. 어느 쪽이 먼저 비용을 회수하는지는 전기요금, 방향, 그늘, 규정에 달려 있습니다. PromptQuorum은 둘 다 측정하지 않았습니
+- **표는 독일 소비자 상담 기관의 수치를 요약한 것입니다. 비용, 규모, 발전량, 회수 기간은 아래에 링크한 Verbraucherzentrale 페이지(2026년 12월 23일 읽은 페이지)에서, 등록과 매전 보상은 Bundesnetzagentur에서 가져왔습니다.** 다른 나라의 수치는 이어지는 섹션에 있습니다. PromptQuorum은 이 수치들을 측정하지 않았습니다.
+- **[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)(2026년 7월 24일자, 2026년 12월 23일 읽은 페이지)는 모듈 2장짜리 플러그인 기기를 온라인이나 DIY 매장에서 200~300유로, 보통 거치대 제외(모듈당 50~100유로 추가)로 제시하고, 대형 태양광 시스템을 약 1만~2만 유
+- 지붕 견적에 대해서는 다른 [Verbraucherzentrale 페이지](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155)(2026년 11월 3일자, 2026년 12월 23일 읽은 페이지)가 2025년 1월부터 2026년 8월까지의 실제 견적 71건을 평가했습니다. 배터리를 제외하고 규모별 kWp당 평균 순가격을 싣고 있습니다. 4~6kWp는 2,090유로, 9~10kWp 초과는 1
+- 저장: 첫 번째 Verbraucherzentrale 페이지는 플러그인 기기용 배터리 추가를 약 500~1,000유로로 보고, 지붕 페이지는 배터리 저장을 4~6kWh에서 kWh당 510유로, 12~16kWh에서 360유로로 싣고 있습니다. 미국에서는 [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026년 11월 9일자, 2026년 12월 23일 읽은 페이지)가 자사 마켓플레이스 데이터를 바탕으로 400~800W의 전형적인 플러그인 시스템을 5
+- 예시, PromptQuorum의 산술이며 측정이 아닙니다: 450Wp 모듈 2장(0.9kWp, Verbraucherzentrale가 제시한 450~480Wp 범위 안)이 200~300유로, 거치대가 100~200유로이면 합계 약 300~500유로, kWp당 대략 330~560유로입니다. 4~6kWp 지붕 시스템의 평균 2,090유로/kWp는 시공비를 포함하고 가구 사용량을 훨씬 더 많이 충당할 수 있으므로 같은 조건의 비교가 아닙니다. 시장별 가격은 [발코니 태양광 키트 구매 가이드](/ko/balcony-solar/best-bal
+- **Verbraucherzentrale(2026년 7월 24일자, 2026년 12월 23일 읽은 페이지)에 따르면 그늘 없는 남향 발코니에 400W 모듈을 수직으로 설치하면 연 약 280kWh를 발전하고, 그중 약 200kWh가 계통 구매 전력을 대체하며, kWh당 30센트로 연 약 60유로에 해당합니다.** 페이지는 남향 30도 경사가 가장 많이 발전하고, 수직 난간 설치는 여름 피크를 낮추고 겨울 발전을 높이며, 부분 그늘은 출력을 50% 넘게 줄일 수 있다고 밝힙니다. PromptQuorum은 어떤 시스템도 측정하지 않았습니다
+- 패널 1kW당으로 환산하면 0.4kWp에서 280kWh는 700kWh/kWp입니다(PromptQuorum의 산술). Verbraucherzentrale의 [계획 페이지](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574)(2026년 12월 23일자)는 지붕 예시 그래프에 900kWh/kWp를 쓰고 이를 가정이라고 밝힙니다. 두 수치는 방
+- 회수 기간: Verbraucherzentrale는 수천 유로가 아닌 수백 유로의 투자는 전기 절감으로 보통 3~5년 안에 회수되며, 대형 시스템은 약 3kWp를 넘어야 재정적으로 채산이 맞는 것이 보통이라고 밝힙니다. EnergySage는 플러그인 기기의 회수 기간을 2~5년으로 보고, 지붕 소유자는 25년간 4만 1,000~15만 5,000달러를 절감한다고 합니다(자사 마켓플레이스 데이터 기준). [Virginia Tech](https://news.vt.edu/articles/2026/09/balcony-solar-expert-e
+- 인용한 출처의 예시입니다. 결과는 전기요금, 방향, 그늘, 자가 소비 비율에 따라 달라집니다.
+- **지붕 태양광의 채산성은 정부가 손보는 인센티브에 좌우되지만, 플러그인 키트는 대체로 그 바깥에 있습니다. 회수 기간 수치를 비교하기 전에 현행 규정을 확인하세요.** 미국에서는 [IRS](https://www.irs.gov/credits-deductions/residential-clean-energy-credit)(2026년 11월 23일자 페이지, 2026년 12월 23일 읽은 페이지)가 30%의 Residential Clean Energy Credit은 2022년부터 2025년 12월 31일 사이에 설치된 설비에 적용되며 그
+- 독일에서는 [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html)(2026년 12월 18일 회의, 2026년 12월 23일 읽은 페이지)가 개정 EEG가 연방참사원을 통과했다고 밝힙니다. 20kW 이하 설비의 매전 보상은 20년간 유지되며 2027년과 2028년은 kWh당 7센트, 2029년은 6.5센트, 2030년은 6센트이고 2031년부터는 시장가치가 적용되며, 법은 대부분 2027년 1월 1일 시행됩니다. [Bund
+- [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401)(2026년 12월 21일자 페이지)는 새 조건이 EU 국가보조금 승인 이후에야 적용되며, 계통 운영자는 2027년 1월 1일 이후 가동한 설비에 아직 지급할 수 없다고 밝힙니다. [Bundesnetzagentur](https://www.bundesnetzagent
+- **한국: [The Fact](https://news.tf.co.kr/read/national/2369755.htm)(2026년 9월 26일)는 전주시가 가정형 베란다 태양광 보급 사업으로 540가구를 지원한다고 보도합니다.** 500W급 설비의 설치비는 약 100만 원이며 국비와 지방비가 80%를 부담하고 가구 자부담은 약 20만 원이고, 시는 설비 한 대당 연 약 540kWh를 예상합니다. 아파트 신청자는 관리주체의 동의서도 내야 합니다. [브릿지경제](https://www.viva100.com/article/2026101650
+- 일본: [자연에너지재단(Renewable Energy Institute)](https://www.renewable-ei.org/activities/reports/20260601.php)(2026년 6월 1일 제언, 2026년 12월 23일 웹 요약을 읽음)은 일본에서 플러그인 태양광의 제도상 위치가 분명하지 않다고 하며, 콘센트 연결, 패널 설치, 계통 연결, 제품 안전, 절차의 다섯 가지 과제를 듭니다. PromptQuorum이 읽은 것은 요약 페이지이며 PDF가 아닙니다. [Selectra Japan](https://select
+- **독일에서 플러그인 기기는 Marktstammdatenregister(MaStR) 등록만 필요하지만, 지붕 시스템은 설치 업체가 계통 운영자에게 신고하고 매전 보상을 위해 MaStR에도 등록합니다.** Verbraucherzentrale는 플러그인 기기의 계통 운영자 신고는 폐지되었고 MaStR 등록은 의무이며 등록하지 않으면 과태료가 가능하다고 밝힙니다. 계획 페이지는 독일 대부분의 주에서 건물 위나 건물에 붙인 소형 태양광은 문화재 또는 도시계획 규정이 없다면 건축 허가가 필요 없고, 계통 연결은 계통 운영자가 인가한 전기 기
+- Bundesnetzagentur는 플러그인 규정으로 모듈 2,000W, 인버터 출력 800VA를 제시합니다. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)(2026년 12월 23일 읽은 페이지)은 먼저 전기 기술자가 회로를 점검해야 하고, 플러그인 기기를 멀티탭으로 연결해서는 안 되며, DIN VDE V 0126-95는 기본 보호가 확보될 때 가정용 콘센트 연결을 800VA, 960Wp까지 허용한다고 밝힙니다
+- 미국에서는 유타주 [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf)(2025년 5월 7일 시행, 2026년 12월 23일 읽은 페이지)의 본문이 표준 120볼트 콘센트에 연결되고 National Electrical Code를 충족하며 UL 또는 동등한 인증을 받은 최대 1,200W의 휴대용 태양광 발전 장치를 정의하고, 계통 연계 요건에서 제외합니다. EnergySage는 그런 법이 없는 주에서는 전력 회사가 패널 한 장도 대형 지붕 설비처럼 취급하는 경우가 
+- 일반 정보일 뿐 법률 또는 전기 공사 자문이 아닙니다. 규정은 나라, 주, 건물에 따라 다릅니다. 관할 기관이나 계통 운영자에게 확인하고 자격 있는 전기 기술자에게 회로를 점검받으세요.
+- **발코니 키트는 세입자, 지붕을 쓸 수 없는 공동주택 소유자, 적은 비용으로 시작하려는 사람에게 맞는 경우가 많고, 지붕 시스템은 쓸 수 있는 지붕이 있고 더 큰 투자를 회수할 만큼 오래 거주하는 소유자에게 맞는 경우가 많습니다.** 독일 세입자에 대해 Verbraucherzentrale는 2024년 10월부터 임대인과 구분소유자 조합은 플러그인 기기가 자신들에게 부당한 경우에만 거부할 수 있다고 밝힙니다. PromptQuorum은 개별 사례를 평가하지 않았습니다.
+- **모니터링은 어느 규모에서나 별도의 결정이며, 시스템이 제조사 클라우드로 데이터를 보내는지는 인버터와 그 앱에 달려 있습니다.** PromptQuorum은 이 페이지를 위해 지붕 시공업체의 플랫폼도 마이크로 인버터 앱도 살펴보지 않았습니다. 클라우드에 계속 의존하는 것을 피하고 싶다면 구매 전에 볼 점을 [클라우드 없이 발코니 태양광 운영하기](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)에서 확인하세요.
+- **견적 요청은 연락처를 기업이나 비교 사이트에 제출하는 일이므로 보내기 전에 개인정보 처리방침을 읽으세요.** PromptQuorum은 견적 사이트를 테스트하지 않았으며 특정 사이트가 데이터를 어떻게 다루는지에 대해서는 아무것도 주장하지 않습니다. 플러그인 키트는 견적을 요청하지 않고도 알아보고 구매할 수 있습니다.
+- 양식을 보내기 전에 그 사이트가 시공업체인지 중개업체인지, 개인정보 처리방침에 다른 회사로의 정보 제공이 적혀 있는지 확인하세요.
+- **평소 사용량에 맞춰 지붕 시스템을 설계했고 벽, 난간, 바닥에 플러그인 기기를 둘 여유가 남아 있다면 함께 쓰는 것이 의미가 있을 수 있습니다.** Bundesnetzagentur(2026년 12월 23일 읽은 페이지)에 따르면 같은 접속점 뒤의 발코니 기기와 지붕 시스템은 계량기 하나를 공유할 수 있으며, 이 경우 혼합 송전에 대한 EEG 보상은 설치 용량에 비례해 나뉩니다. Verbraucherzentrale의 EEG 페이지는 플러그인 기기와 더 큰 태양광이 별도로 취급되며 플러그인 기기의 출력은 태양광 시스템의 정격에 더해
+- 본인의 접속이 어떻게 취급되는지는 계통 운영자와 설치 업체에 문의하세요. PromptQuorum은 개별 사례를 확인하지 않았습니다. 이는 보완책이며 처음부터 지붕 시스템을 제대로 설계하는 것을 대신하지 않습니다.
+- 발코니 태양광 시스템과 전체 지붕 태양광 시스템은 무엇이 다른가요?
+- Verbraucherzentrale(2026년 12월 23일 읽은 페이지)에 따르면 플러그인 기기는 떼어 낼 수 있는 모듈 1~4장이고, 주택용 태양광은 보통 5~15kW로 전문 업체가 설치해 건물에 고정됩니다. 가격, 등록, 매전 보상도 다릅니다. 위의 표를 참고하세요. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- 난간에 단 패널은 지붕 모듈에 비해 효율이 어떤가요?
+- Verbraucherzentrale(2026년 12월 23일 읽은 페이지)는 남향 30도 경사가 가장 많이 발전하고 수직 난간은 여름 피크를 낮추고 겨울 발전을 높인다고 밝힙니다. 수직 400W 예시는 700kWh/kWp이고, 지붕 예시는 900kWh/kWp를 가정합니다(PromptQuorum의 산술, 전제가 다름). 출처는 모듈 자체의 효율을 비교하지 않습니다.
+- Verbraucherzentrale(2026년 12월 23일 읽은 페이지)에 따르면 모듈 2장 키트는 200~300유로, 대형 시스템은 약 1만~2만 유로입니다. 키트는 초기 비용이 낮지만 충당하는 수요도 훨씬 작습니다. 지붕 견적에는 시공비가 포함되므로 kWp당 비용은 같은 조건의 비교가 아닙니다.
+- 지붕 시스템은 건물에 고정하는 설비(Verbraucherzentrale, 2026년 12월 23일 읽은 페이지)라서 보통 소유자의 결정이 필요하고, 플러그인 기기는 다시 떼어 낼 수 있습니다. 같은 출처에 따르면 독일에서 임대인은 플러그인 기기가 부당한 경우에만 거부할 수 있습니다. PromptQuorum은 개별 임대 계약을 평가하지 않았습니다.
+- 지붕 태양광은 항상 발코니 태양광보다 많이 발전하나요?
+- 총량으로는 보통 그렇습니다. Verbraucherzentrale는 플러그인 기기를 모듈 1~4장, 주택용 태양광을 보통 5~15kW로 설명합니다(2026년 12월 23일 읽은 페이지). 패널 1kW당 결과는 방향, 경사, 그늘에 따라 달라지며, 위의 700 대 900kWh/kWp 예시가 이를 보여 줍니다.
+- 발코니 태양광은 지붕 태양광만큼 전기요금을 줄여 주나요?
+- 보통은 그렇지 않습니다. Verbraucherzentrale(2026년 12월 23일 읽은 페이지)는 수직 400W 예시에서 계통 구매를 약 200kWh 줄이고, kWh당 30센트로 연 약 60유로라고 밝힙니다. 더 큰 지붕 시스템은 사용량의 더 큰 비중을 충당하도록 설계됩니다. PromptQuorum은 전기요금을 측정하지 않았습니다.
+- 발코니와 지붕 태양광을 둘 다 설치할 수 있나요?
+- Bundesnetzagentur(2026년 12월 23일 읽은 페이지)에 따르면 같은 접속점 뒤의 발코니 기기와 지붕 시스템은 계량기 하나를 공유할 수 있고, EEG 보상은 설치 용량으로 나뉩니다. 본인의 접속은 계통 운영자에게 확인하세요. PromptQuorum은 개별 사례를 확인하지 않았습니다.
+- 발코니 태양광도 지붕 태양광처럼 전문 설치 업체가 필요한가요?
+- VDE FNN(2026년 12월 23일 읽은 페이지)은 플러그인 기기를 연결하기 전에 전기 기술자가 회로를 점검하라고 권하고, Verbraucherzentrale는 지붕 시스템은 전문 업체가 시공한다고 밝힙니다. 규정은 나라와 주마다 다르며 법률 또는 전기 공사 자문이 아닙니다.
+- 발코니 태양광은 지붕 태양광으로 가는 첫걸음인가요?
+- 일부 가구에는 그럴 수 있습니다. 키트는 작고 떼어 낼 수 있는 첫 단계이고, Verbraucherzentrale는 지붕 시스템이 보통 약 3kWp를 넘어야 재정적으로 채산이 맞는다고 밝힙니다(2026년 12월 23일 읽은 페이지). 나중에 지붕을 추가할지는 건물과 예산에 달려 있습니다.
+- Verbraucherzentrale(2026년 12월 23일 읽은 페이지)는 수백 유로의 투자는 보통 3~5년 안에 회수되고 대형 시스템은 보통 약 3kWp를 넘어야 채산이 맞는다고 밝힙니다. EnergySage(2026년 11월 9일자)는 플러그인 기기를 2~5년으로 봅니다. 결과는 전기요금, 방향, 사용 방식에 달려 있으니 회수 기간 계산기를 참고하세요.
+- 그럴 수 있습니다. IRS(2026년 12월 23일 읽은 페이지)는 미국 주택용 청정에너지 세액공제가 2025년 12월 31일 이후에는 적용되지 않는다고 밝히고, Bundesrat(2026년 12월 23일 읽은 페이지)는 독일 소형 지붕의 매전 보상이 단가가 낮아지며 2030년까지 이어지지만 플러그인 기기는 매전 보상을 받지 않는다고 밝힙니다. 거주 지역의 규정을 확인하세요.
+- 네, Verbraucherzentrale(2026년 12월 23일 읽은 페이지)에 따르면 부분 그늘은 출력을 50% 넘게 줄일 수 있습니다. 구매 전에 하루 중 여러 시간대에 설치 위치를 확인하세요. PromptQuorum은 설치 위치를 측정하지 않았습니다.
+- 발코니 태양광과 지붕 태양광을 비용, 발전량, 회수 기간, 신고, 안전성으로 비교합니다. Verbraucherzentrale와 Bundesnetzagentur 등 출처 기반 수치를 담았습니다.
+- https://www.linkedin.com/in/hanskuepper/
+- Unterschied Balkonkraftwerk und PV-Anlage: Kosten, Ertrag
+- Balkonkraftwerk und Dachanlage unterscheiden sich in Größe, Preis, Installation und rechtlicher Behandlung. Diese Seite stellt belegte Zahlen nebeneinander, von der deutschen Verbraucherberatung, der Bundesnetzagentur, einem US-Marktplatz sowie aus Japan und Südkorea, und kennzeichnet jede Beispielr
+- Balkonkraftwerk und Dachanlage im Vergleich: Kosten, Ertrag, Amortisation, Anmeldung, Sicherheit, mit Zahlen von Verbraucherzentrale und Bundesnetzagentur.
+- Alle, die zwischen einem Balkonkraftwerk und einer vollständigen PV-Anlage auf dem Dach entscheiden
+- Unterschied Balkonkraftwerk und PV-Anlage
+- Balkonkraftwerk oder PV-Anlage
+- Balkongeländer vs Dach Ertrag
+- Balkonkraftwerk Speicher vs Dachanlage
+- **Ein Balkonkraftwerk ist ein kleines Steckerset; eine Dachanlage ist größer und wird vom Fachbetrieb montiert.** Laut Verbraucherzentrale (gelesen am 23. Dezember 2026) kostet ein Gerät mit zwei Modulen 200–300 €, eine große Anlage etwa 10.000–20.000 €. PromptQuorum hat keine von beiden gemessen.
+- Was ist der Unterschied zwischen einem Balkonkraftwerk und einer vollständigen PV-Anlage?
+- Ein Balkonkraftwerk besteht aus ein bis vier Modulen und lässt sich wieder abbauen; eine Dachanlage ist laut Verbraucherzentrale (gelesen am 23. Dezember 2026) fest installiert, meist 5–15 kW groß und wird von einem Fachbetrieb montiert. Preise, Erträge und Regeln unterscheiden sich je nach Land; Pr
+- Balkonkraftwerk: 1–4 Module, etwa 200–300 € für zwei Module ohne Halterung (Verbraucherzentrale, gelesen am 23. Dezember 2026)
+- Dachanlage: meist 5–15 kW, etwa 10.000–20.000 € für eine große Anlage (Verbraucherzentrale)
+- Ertragsbeispiel: etwa 280 kWh im Jahr für ein 400-W-Modul, senkrecht an einem unverschatteten Südbalkon (Verbraucherzentrale)
+- Deutschland: Steckergeräte brauchen nur eine MaStR-Anmeldung; bei Dachanlagen ist auch der Netzbetreiber beteiligt (Verbraucherzentrale)
+- Beide können hinter einem Anschluss nebeneinander laufen; Netzbetreiber fragen (Bundesnetzagentur)
+- Balkonkraftwerk und Dachanlage im Überblick
+- Japan und Südkorea: zwei lokale Beispiele
+- Anmeldung, Genehmigung und Sicherheit
+- Cloud oder lokale Überwachung
+- Ein Hinweis zu Angebotsanfragen für Dachanlagen
+- Wann sollte man beides kombinieren?
+- Balkonkraftwerk und Dachanlage unterscheiden sich in Größe, Installation und Eigentum: Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (Stand 24. Juli 2026, gelesen am 23. Dezember 2
+- Kosten: Die Verbraucherzentrale nennt 200–300 € für ein Gerät mit zwei Modulen (Halterung extra) und etwa 10.000–20.000 € für eine große Anlage; [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (Stand 9. November 2026) nennt in den USA 500–1.500 $ gegenüber rund 31.000 $ f
+- Ertrag: Ein 400-W-Modul, senkrecht an einem unverschatteten Südbalkon, liefert laut Verbraucherzentrale etwa 280 kWh im Jahr; PromptQuorum hat kein System gemessen.
+- Förderung: Laut IRS gibt es den US-Steuerbonus für Wohngebäude nicht mehr für Anlagen, die nach dem 31. Dezember 2025 in Betrieb gehen; die EEG-Novelle hat laut Bundesrat am 18. Dezember 2026 die Länderkammer passiert und erhält die Einspeisevergütung für kleine Dachanlagen bis 2030.
+- Regeln: In Deutschland braucht ein Steckergerät laut Bundesnetzagentur nur eine Anmeldung im Marktstammdatenregister; Utahs HB 340 erlaubt bis zu 1.200 W über eine normale Steckdose. Das ist keine Rechtsberatung.
+- Beides lässt sich kombinieren: Die Bundesnetzagentur beschreibt, wie sich ein Balkonkraftwerk und eine Dachanlage hinter einem Netzanschluss einen Zähler teilen können.
+- **Ein Balkonkraftwerk ist klein, beweglich und pro Gerät günstig; eine Dachanlage ist größer, fest und wird von einem Fachbetrieb installiert. Die Wahl folgt daher dem, was Ihnen gehört, was Sie installieren dürfen und wie viel Ihres Stroms Sie decken wollen.** Laut Verbraucherzentrale (gelesen am 2
+- Balkonkraftwerk und Dachanlage im Überblick
+- **Die Tabelle fasst Zahlen der deutschen Verbraucherberatung zusammen; Kosten, Größe, Ertrag und Amortisation stammen von den unten verlinkten Seiten der Verbraucherzentrale (gelesen am 23. Dezember 2026), Anmeldung und Einspeisevergütung von der Bundesnetzagentur.** Zahlen aus anderen Ländern folge
+- 1–4 Module, meist je 450–480 Wp
+- 200–300 € für 2 Module, Halterung extra
+- Etwa 10.000–20.000 € für eine große Anlage
+- Stecker; Prüfung durch Elektriker empfohlen
+- Fachbetrieb, feste Installation
+- ~280 kWh/Jahr bei 400 W senkrecht, Süd
+- Beispielgrafik nimmt 900 kWh/kWp/Jahr an
+- Lohnt sich meist erst ab ~3 kWp
+- Nur Marktstammdatenregister
+- Fachbetrieb: Netzbetreiber und MaStR
+- EEG-Vergütung möglich, Sätze sinken
+- Kostenvergleich: Gerätepreis und Dachangebot
+- **Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (Stand 24. Juli 2026, gelesen am 23. Dezember 2026) nennt für ein Steckergerät mit zwei Modulen 200–300 € im Internet oder Baumarkt,
+- Für Dachangebote hat eine weitere [Verbraucherzentrale-Seite](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/was-kostet-eine-photovoltaikanlage-49155) (Stand 3. November 2026, gelesen am 23. Dezember 2026) 71 reale Angebote von Januar 2025 bis August 2026 ausgewertet. Sie lis
+- Speicher: Die erste Verbraucherzentrale-Seite nennt für einen Speicher zum Steckergerät etwa 500–1.000 €, die Dachseite beziffert Batteriespeicher mit 510 € je kWh bei 4–6 kWh bis 360 € je kWh bei 12–16 kWh. In den USA nennt [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Beispielrechnung von PromptQuorum, keine Messung: Zwei Module mit je 450 Wp (0,9 kWp, innerhalb der von der Verbraucherzentrale genannten 450–480 Wp) zu 200–300 € plus 100–200 € für die Halterung ergeben etwa 300–500 €, also grob 330–560 € je kWp. Der Durchschnitt von 2.090 € je kWp für Dachanlagen 
+- Ertrag und Amortisation: Was die Quellen angeben
+- **Laut Verbraucherzentrale (Stand 24. Juli 2026, gelesen am 23. Dezember 2026) liefert ein 400-W-Modul, senkrecht an einem unverschatteten Südbalkon, etwa 280 kWh im Jahr; davon ersetzen etwa 200 kWh Netzbezug, das sind bei 30 Cent je kWh rund 60 € im Jahr.** Die Seite sagt, 30° Neigung nach Süden b
+- Je Kilowatt Modulleistung sind 280 kWh bei 0,4 kWp 700 kWh je kWp (Rechnung von PromptQuorum). Die [Planungsseite](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/photovoltaik-was-bei-der-planung-einer-solaranlage-wichtig-ist-5574) der Verbraucherzentrale (Stand 23. Dezember 2
+- Amortisation: Die Verbraucherzentrale sagt, ein paar hundert Euro statt mehrerer tausend zahlten sich über Stromersparnis meist innerhalb von drei bis fünf Jahren aus, und bei einer großen Anlage lohne sich der Aufwand finanziell meist erst ab etwa 3 kWp. EnergySage nennt 2–5 Jahre für Plug-in-Gerät
+- Das sind Beispiele aus den genannten Quellen. Ihr Ergebnis hängt von Tarif, Ausrichtung, Verschattung und Eigenverbrauch ab.
+- Haben Förderungen die Rechnung zwischen Balkon und Dach verändert?
+- **Die Wirtschaftlichkeit von Dachanlagen hängt an Förderungen, die Regierungen ändern, während ein Steckergerät meist außerhalb davon liegt; prüfen Sie deshalb die aktuellen Regeln, bevor Sie Amortisationszahlen vergleichen.** In den USA sagt der [IRS](https://www.irs.gov/credits-deductions/resident
+- In Deutschland sagt der [Bundesrat](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html) (Sitzung vom 18. Dezember 2026, gelesen am 23. Dezember 2026), die EEG-Novelle habe die Länderkammer passiert; die Einspeisevergütung für Anlagen bis 20 kW bleibe 20 Jahre erhalten, 
+- Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/eeg-2027-was-ab-januar-fuer-photovoltaikanlagen-gilt-75401) (Stand 21. Dezember 2026) sagt, die neuen Bedingungen gälten erst nach einer EU-beihilferechtlichen Genehmigung, und Netzbetreiber dürften für 
+- Japan und Südkorea: zwei lokale Beispiele
+- **Japan: Das [Renewable Energy Institute](https://www.renewable-ei.org/activities/reports/20260601.php) (Vorschlag vom 1. Juni 2026, Webzusammenfassung gelesen am 23. Dezember 2026) sagt, die rechtliche Stellung von Plug-in-Solar sei in Japan unklar, und nennt fünf Hürden: Steckdosenanschluss, Modul
+- Südkorea: [The Fact](https://news.tf.co.kr/read/national/2369755.htm) (26. September 2026) berichtet, die Stadt Jeonju fördere 540 Haushalte mit einem Balkonsolar-Programm. Eine 500-W-Einheit koste etwa 1.000.000 Won in der Installation, Bund und Kommune übernähmen 80 %, der Haushalt zahle rund 200.
+- Anmeldung, Genehmigung und Sicherheit
+- **In Deutschland braucht ein Steckergerät nur eine Anmeldung im Marktstammdatenregister (MaStR), während eine Dachanlage vom Installateur beim Netzbetreiber und, für die Einspeisevergütung, im MaStR angemeldet wird.** Die Verbraucherzentrale sagt, die Anmeldung beim Netzbetreiber sei für Steckergerä
+- Die Bundesnetzagentur nennt für die Regeln zu Steckergeräten 2.000 W Modulleistung und 800 VA Wechselrichterleistung. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) (gelesen am 23. Dezember 2026) sagt, eine Elektrofachkraft solle zuerst den Stromkreis
+- In den USA definiert der Text von Utahs [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) (in Kraft seit 7. Mai 2025, gelesen am 23. Dezember 2026) ein tragbares Solarerzeugungsgerät bis 1.200 W, das über eine normale 120-Volt-Steckdose angeschlossen wird, den National Electrical 
+- Nur allgemeine Information, keine Rechts- oder Elektroberatung. Regeln unterscheiden sich nach Land, Bundesstaat und Gebäude; klären Sie sie mit der Behörde oder dem Netzbetreiber und lassen Sie Ihren Stromkreis von einer Elektrofachkraft beurteilen.
+- **Ein Balkonkraftwerk passt oft zu Mietern, Wohnungseigentümern ohne Dachzugang und allen, die günstig starten wollen; eine Dachanlage passt oft zu Eigentümern mit nutzbarer Dachfläche, die lange genug bleiben, um die größere Investition zurückzuverdienen.** Für Mieter in Deutschland sagt die Verbra
+- Balkonkraftwerk, wenn Vermieter und Regeln es erlauben
+- Balkonkraftwerk; Regeln der Gemeinschaft prüfen
+- Eigentümer, Umzug in wenigen Jahren
+- Balkonkraftwerk, wieder abnehmbar
+- Eigentümer mit Dach, lange Verweildauer
+- Dachanlage; ein Steckergerät später möglich
+- Erst testen, dann größer entscheiden
+- Balkonkraftwerk als günstiger Einstieg
+- Ein zweites Auswahlkriterium: Cloud oder lokale Überwachung
+- **Die Überwachung ist bei jeder Größe eine eigene Entscheidung, und ob ein System an die Cloud des Herstellers meldet, hängt vom Wechselrichter und seiner App ab.** PromptQuorum hat für diese Seite weder die Plattform eines Dachinstallateurs noch eine Mikrowechselrichter-App geprüft. Wenn Ihnen eine
+- Ein Hinweis zu Angebotsanfragen für Dachanlagen
+- **Eine Angebotsanfrage übermittelt Ihre Kontaktdaten an ein Unternehmen oder ein Vergleichsportal; lesen Sie daher die Datenschutzerklärung, bevor Sie sie absenden.** PromptQuorum hat kein Anfrageportal getestet und trifft keine Aussage darüber, was eine bestimmte Seite mit den Daten macht. Ein Stec
+- Prüfen Sie vor dem Absenden eines Formulars, ob die Seite ein Installateur oder ein Vermittler ist und ob die Datenschutzerklärung die Weitergabe Ihrer Daten an andere Unternehmen nennt.
+- Wann sollte man beides kombinieren?
+- **Beides zu kombinieren kann sinnvoll sein, wenn eine Dachanlage auf den üblichen Verbrauch ausgelegt ist und Wand-, Geländer- oder Bodenfläche für ein Steckergerät übrig bleibt.** Die Bundesnetzagentur (gelesen am 23. Dezember 2026) sagt, ein Balkonkraftwerk und eine Dachanlage hinter demselben Ans
+- Fragen Sie Netzbetreiber und Installateur, wie Ihr eigener Anschluss behandelt wird; PromptQuorum hat keinen Einzelfall geprüft. Das ist eine Ergänzung, kein Ersatz dafür, die Dachanlage von Anfang an richtig auszulegen.
+- Was ist der Unterschied zwischen einem Balkonkraftwerk und einer vollständigen PV-Anlage?
+- Laut Verbraucherzentrale (gelesen am 23. Dezember 2026) besteht ein Steckergerät aus 1–4 abnehmbaren Modulen, Haus-PV dagegen meist aus 5–15 kW, montiert von einem Fachbetrieb und fest am Gebäude. Unterschiede gibt es auch bei Preis, Anmeldung und Einspeisevergütung; siehe die Tabelle oben. PromptQu
+- Wie effizient sind PV-Module im Balkongeländer im Vergleich zu Dachmodulen?
+- Die Verbraucherzentrale (gelesen am 23. Dezember 2026) sagt, 30° Neigung nach Süden bringe den höchsten Ertrag, ein senkrechtes Geländer senke die Sommerspitzen und hebe den Winterertrag. Ihr senkrechtes 400-W-Beispiel ergibt 700 kWh je kWp, gegenüber 900 kWh je kWp im Dachbeispiel (Rechnung von Pro
+- Laut Verbraucherzentrale (gelesen am 23. Dezember 2026) kostet ein Gerät mit zwei Modulen 200–300 €, eine große Anlage etwa 10.000–20.000 €; das Steckergerät kostet also weniger, deckt aber viel weniger Bedarf. Der Preis je kWp ist nicht vergleichbar, weil Dachangebote die Arbeit des Installateurs e
+- Können Mieter eine Dachanlage bekommen?
+- Eine Dachanlage ist eine feste Installation am Gebäude (Verbraucherzentrale, gelesen am 23. Dezember 2026) und braucht daher in der Regel die Entscheidung des Eigentümers, ein Steckergerät lässt sich dagegen wieder abbauen. Laut derselben Quelle dürfen Vermieter ein Steckergerät in Deutschland nur a
+- Insgesamt meist ja: Die Verbraucherzentrale nennt 1–4 Module für ein Steckergerät und meist 5–15 kW für Haus-PV (gelesen am 23. Dezember 2026). Je Kilowatt Modulleistung hängt das Ergebnis von Ausrichtung, Neigung und Verschattung ab, wie die Gegenüberstellung von 700 und 900 kWh je kWp oben zeigt.
+- Senkt ein Balkonkraftwerk die Stromrechnung so stark wie eine Dachanlage?
+- Meist nicht. Die Verbraucherzentrale (gelesen am 23. Dezember 2026) nennt für ein senkrechtes 400-W-Beispiel etwa 200 kWh vermiedenen Netzbezug, bei 30 Cent je kWh rund 60 € im Jahr. Eine größere Dachanlage ist darauf ausgelegt, einen größeren Teil des Verbrauchs zu decken. PromptQuorum hat keine St
+- Kann ich Balkonkraftwerk und Dachanlage zusammen betreiben?
+- Laut Bundesnetzagentur (gelesen am 23. Dezember 2026) dürfen sich ein Balkonkraftwerk und eine Dachanlage hinter demselben Anschluss einen Zähler teilen, die EEG-Vergütung wird nach installierter Leistung aufgeteilt. Klären Sie Ihren Anschluss mit dem Netzbetreiber; PromptQuorum hat keinen Einzelfal
+- Brauche ich für ein Balkonkraftwerk einen Fachbetrieb wie bei einer Dachanlage?
+- VDE FNN (gelesen am 23. Dezember 2026) rät, den Stromkreis vor dem Anschluss eines Steckergeräts von einer Elektrofachkraft prüfen zu lassen, und die Verbraucherzentrale sagt, Dachanlagen würden von Fachbetrieben umgesetzt. Die Regeln unterscheiden sich nach Land und Bundesstaat; das ist keine Recht
+- Ist ein Balkonkraftwerk ein Einstieg in eine Dachanlage?
+- Für manche Haushalte kann es das sein: Ein Steckergerät ist ein kleiner, abnehmbarer erster Schritt, und die Verbraucherzentrale sagt, eine Dachanlage lohne sich finanziell meist erst ab etwa 3 kWp (gelesen am 23. Dezember 2026). Ob Sie später eine Dachanlage ergänzen, hängt von Gebäude und Budget a
+- Was bringt die bessere Rendite?
+- Die Verbraucherzentrale (gelesen am 23. Dezember 2026) sagt, ein paar hundert Euro zahlten sich meist innerhalb von drei bis fünf Jahren aus, eine große Anlage meist erst ab etwa 3 kWp; EnergySage (Stand 9. November 2026) nennt 2–5 Jahre für Plug-in-Geräte. Ihr Ergebnis hängt von Tarif, Ausrichtung 
+- Haben Änderungen bei der Förderung eine Option günstiger gemacht?
+- Sie können es. Der IRS (gelesen am 23. Dezember 2026) sagt, der US-Steuerbonus für Wohngebäude gelte nach dem 31. Dezember 2025 nicht mehr, und der Bundesrat (gelesen am 23. Dezember 2026) sagt, die Einspeisevergütung für kleine Dachanlagen laufe in Deutschland mit sinkenden Sätzen bis 2030 weiter, 
+- Spielt Verschattung bei einem Balkonkraftwerk eine Rolle?
+- Ja, laut Verbraucherzentrale (gelesen am 23. Dezember 2026), die sagt, teilweise Verschattung könne die Leistung um mehr als 50 % mindern. Prüfen Sie den Standort zu verschiedenen Tageszeiten, bevor Sie kaufen; PromptQuorum hat keinen Standort gemessen.
+- Balkonkraftwerk und Dachanlage im Vergleich: Kosten, Ertrag, Amortisation, Anmeldung, Sicherheit, mit Zahlen von Verbraucherzentrale und Bundesnetzagentur.
+- Alle, die zwischen einem Balkonkraftwerk und einer vollständigen PV-Anlage auf dem Dach entscheiden
