@@ -444,7 +444,7 @@
       {"id": "1kaAHvfXCBk", "durationSeconds": 36, "title": "OpenCode in 30 seconds: what to know before you try it #Shorts"}
     ]
   },
-  "best-local-models-tool-calling-2026": {
+  "best-local-models-tool-calling": {
     "twoMin": {"id": "upVMhsLIOfw", "title": "Best local models for tool calling in two minutes", "description": "A two-minute summary of the best local models for tool calling.", "uploadDate": "2026-12-13", "durationSeconds": 87},
     "full": {"id": "CCxiekUJkXI", "title": "Best local models for tool calling: the complete guide", "description": "A complete guide to the best local models for tool calling.", "uploadDate": "2026-12-13", "durationSeconds": 153, "placement": "commonMistakes"},
     "shorts": [

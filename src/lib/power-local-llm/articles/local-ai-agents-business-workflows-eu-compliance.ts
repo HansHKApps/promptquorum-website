@@ -306,7 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B (`llama3.2:3b`).** Ollama lists 2.0 GB. It is published under the Llama 3.2 community licence (tag llama3.2). Smaller models are cheaper to run; whether a 3B model suffices for triage in your mailbox needs your own test set.',
           '**Mistral Large 3.** The Hugging Face card for mistralai/Mistral-Large-3-675B-Instruct-2512 lists the Apache-2.0 licence; at 675 billion total parameters it is not a single-workstation model. If you call Mistral\'s hosted API instead, the architecture is no longer local: Mistral\'s help centre says that by default data is hosted in the European Union, that a US API endpoint can be chosen, and that depending on the feature data can be temporarily transferred outside the EU to locations listed in the Subprocessors tab of its Trust Center. An Article 28 processor contract and a transfer analysis then apply.',
           '**Avoid unvalidated choices.** Test any model on a sample of your own documents for malformed tool calls and wrong arguments before production, and re-test after every model or quantisation change.',
-          'For comparison data, see [Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling-2026); for sizing, see [Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide).',
+          'For comparison data, see [Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling); for sizing, see [Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide).',
         ],
         callouts: [
           {
@@ -481,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Connect Ollama to Databases and APIs With MCP: Local Agent Setup 2026](/power-local-llm/local-ai-agents-with-mcp) — the protocol layer for filesystem, database, browser and GitHub tools.',
           '[Local AI Agents in 2026: What Actually Works (And What Still Fails)](/power-local-llm/autonomous-local-agents-actually-work) — reliability notes across agent runtimes.',
           '[Replace Zapier With Local AI Agents](/power-local-llm/replace-zapier-with-local-ai-agents) — n8n and Ollama templates for fixed-shape workflows.',
-          '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling-2026) — tool-calling comparison for the models discussed here.',
+          '[Best Local Models for Tool Calling in 2026](/power-local-llm/best-local-models-tool-calling) — tool-calling comparison for the models discussed here.',
           '[Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — security controls for the hardware running these workflows.',
         ],
       },
@@ -787,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B (`llama3.2:3b`).** Ollama nennt 2,0 GB. Es steht unter der Llama-3.2-Community-Lizenz (Tag llama3.2). Kleinere Modelle sind günstiger im Betrieb; ob 3B für die Triage in Ihrem Postfach reicht, braucht einen eigenen Testsatz.',
           '**Mistral Large 3.** Die Hugging-Face-Karte von mistralai/Mistral-Large-3-675B-Instruct-2512 nennt die Lizenz Apache-2.0; mit 675 Milliarden Parametern insgesamt ist es kein Modell für einen einzelnen Arbeitsplatzrechner. Nutzen Sie stattdessen die gehostete Mistral-API, ist die Architektur nicht mehr lokal: Das Hilfecenter von Mistral nennt standardmäßig Hosting in der Europäischen Union, einen wählbaren US-Endpunkt und, je nach Funktion, eine vorübergehende Übermittlung außerhalb der EU an Orte, die im Reiter „Subprocessors“ des Trust Centers aufgeführt sind. Dann gelten ein Auftragsverarbeitungsvertrag nach Art. 28 und eine Prüfung der Übermittlung.',
           '**Unvalidierte Wahl vermeiden.** Jedes Modell an einer Stichprobe eigener Dokumente auf fehlerhafte Tool-Aufrufe und falsche Argumente testen, vor dem Produktivbetrieb und nach jedem Modell- oder Quantisierungswechsel erneut.',
-          'Vergleichswerte siehe [Beste lokale Modelle für Tool-Calling 2026](/de/power-local-llm/best-local-models-tool-calling-2026); zur Dimensionierung siehe [Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide).',
+          'Vergleichswerte siehe [Beste lokale Modelle für Tool-Calling 2026](/de/power-local-llm/best-local-models-tool-calling); zur Dimensionierung siehe [Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide).',
         ],
         callouts: [
           {
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama mit Datenbanken und APIs über MCP verbinden: Lokale Agent-Einrichtung 2026](/de/power-local-llm/local-ai-agents-with-mcp) — die Protokollebene für Dateisystem-, Datenbank-, Browser- und GitHub-Tools.',
           '[Lokale KI-Agenten 2026: Was tatsächlich funktioniert (und was noch scheitert)](/de/power-local-llm/autonomous-local-agents-actually-work) — Zuverlässigkeitshinweise zu Agent-Runtimes.',
           '[Zapier durch lokale KI-Agenten ersetzen](/de/power-local-llm/replace-zapier-with-local-ai-agents) — n8n- und Ollama-Vorlagen für Workflows mit festem Ablauf.',
-          '[Beste lokale Modelle für Tool-Calling 2026](/de/power-local-llm/best-local-models-tool-calling-2026) — Tool-Calling-Vergleich für die hier besprochenen Modelle.',
+          '[Beste lokale Modelle für Tool-Calling 2026](/de/power-local-llm/best-local-models-tool-calling) — Tool-Calling-Vergleich für die hier besprochenen Modelle.',
           '[Lokale-LLM-Sicherheits- und Datenschutz-Checkliste](/de/local-llms/local-llm-security-privacy-checklist) — Sicherheitskontrollen für die Hardware, auf der diese Workflows laufen.',
         ],
       },
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B (`llama3.2:3b`).** Ollama indique 2,0 Go. Il est publié sous la licence communautaire Llama 3.2 (balise llama3.2). Les petits modèles coûtent moins cher à exécuter ; savoir si 3B suffit pour le tri de votre boîte demande un jeu de test propre.',
           '**Mistral Large 3.** La fiche Hugging Face de mistralai/Mistral-Large-3-675B-Instruct-2512 indique la licence Apache-2.0 ; avec 675 milliards de paramètres au total, ce n\'est pas un modèle pour un poste de travail unique. Si vous appelez plutôt l\'API hébergée de Mistral, l\'architecture n\'est plus locale : le centre d\'aide de Mistral indique un hébergement par défaut dans l\'Union européenne, un point d\'accès américain facultatif et, selon la fonctionnalité, un transfert temporaire hors de l\'UE vers des lieux listés dans l\'onglet « Subprocessors » de son Trust Center. Un contrat de sous-traitance au titre de l\'article 28 et une analyse de transfert s\'appliquent alors.',
           '**Évitez les choix non validés.** Testez tout modèle sur un échantillon de vos propres documents pour détecter les appels d\'outils mal formés et les mauvais arguments avant la production, et retestez après chaque changement de modèle ou de quantification.',
-          'Pour des données comparatives, voir [Meilleurs modèles locaux pour l\'appel d\'outils en 2026](/fr/power-local-llm/best-local-models-tool-calling-2026) ; pour le dimensionnement, voir le [guide matériel des LLM locaux](/fr/local-llms/local-llm-hardware-guide).',
+          'Pour des données comparatives, voir [Meilleurs modèles locaux pour l\'appel d\'outils en 2026](/fr/power-local-llm/best-local-models-tool-calling) ; pour le dimensionnement, voir le [guide matériel des LLM locaux](/fr/local-llms/local-llm-hardware-guide).',
         ],
         callouts: [
           {
@@ -1445,7 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Connecter Ollama aux bases de données et aux API avec MCP : configuration d\'un agent local 2026](/fr/power-local-llm/local-ai-agents-with-mcp) — la couche de protocole pour les outils système de fichiers, base de données, navigateur et GitHub.',
           '[Agents IA locaux en 2026 : ce qui fonctionne vraiment (et ce qui échoue encore)](/fr/power-local-llm/autonomous-local-agents-actually-work) — notes de fiabilité sur les environnements d\'agents.',
           '[Remplacer Zapier par des agents IA locaux](/fr/power-local-llm/replace-zapier-with-local-ai-agents) — modèles n8n et Ollama pour les workflows de forme fixe.',
-          '[Meilleurs modèles locaux pour l\'appel d\'outils en 2026](/fr/power-local-llm/best-local-models-tool-calling-2026) — comparaison d\'appel d\'outils pour les modèles évoqués ici.',
+          '[Meilleurs modèles locaux pour l\'appel d\'outils en 2026](/fr/power-local-llm/best-local-models-tool-calling) — comparaison d\'appel d\'outils pour les modèles évoqués ici.',
           '[Liste de contrôle sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist) — contrôles de sécurité pour le matériel qui exécute ces workflows.',
         ],
       },
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B（`llama3.2:3b`）。** Ollamaは2.0GBを示しています。Llama 3.2コミュニティライセンス（タグllama3.2）で公開されています。小さいモデルは運用コストが低くなりますが、3Bで受信箱のトリアージに足りるかは、自社のテストセットで確認する必要があります。',
           '**Mistral Large 3。** mistralai/Mistral-Large-3-675B-Instruct-2512のHugging Faceカードは、Apache-2.0ライセンスを示しています。総パラメータ数6,750億で、単一のワークステーション向けのモデルではありません。代わりにMistralのホスト型APIを呼ぶと、構成はもうローカルではありません。Mistralのヘルプセンターは、既定ではデータがEU内にホストされること、米国のエンドポイントを選べること、機能によってはTrust Centerの「Subprocessors」タブに記載された場所へデータが一時的にEU外へ移転され得ることを示しています。その場合は、第28条の処理委託契約と移転の分析が必要です。',
           '**未検証の選択は避けます。** どのモデルも、本番前に自社の文書サンプルで、不正な形式のツール呼び出しや誤った引数がないかを試験し、モデルや量子化を変えるたびに再試験します。',
-          '比較データは[Tool-Calling向け2026年最高のローカルモデル](/ja/power-local-llm/best-local-models-tool-calling-2026)、サイジングは[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を参照してください。',
+          '比較データは[Tool-Calling向け2026年最高のローカルモデル](/ja/power-local-llm/best-local-models-tool-calling)、サイジングは[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を参照してください。',
         ],
         callouts: [
           {
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCPでOllamaをデータベース・APIに接続：ローカルエージェントセットアップ2026](/ja/power-local-llm/local-ai-agents-with-mcp)：ファイルシステム、データベース、ブラウザ、GitHubツール用のプロトコル層。',
           '[ローカルAIエージェント2026：実際に動くもの（そしてまだ失敗するもの）](/ja/power-local-llm/autonomous-local-agents-actually-work)：エージェント実行環境の信頼性に関するメモ。',
           '[ZapierをローカルAIエージェントで置き換える](/ja/power-local-llm/replace-zapier-with-local-ai-agents)：形が固定のワークフロー向けのn8nとOllamaのテンプレート。',
-          '[Tool-Calling向け2026年最高のローカルモデル](/ja/power-local-llm/best-local-models-tool-calling-2026)：本ガイドで扱ったモデルのツール呼び出し比較。',
+          '[Tool-Calling向け2026年最高のローカルモデル](/ja/power-local-llm/best-local-models-tool-calling)：本ガイドで扱ったモデルのツール呼び出し比較。',
           '[ローカルLLMセキュリティ・プライバシーチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist)：これらのワークフローを動かすハードウェアのセキュリティ管理。',
         ],
       },
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B（`llama3.2:3b`）。** Ollama标注2.0 GB。以Llama 3.2社区许可证发布（标签llama3.2）。较小的模型运行成本较低；3B是否足以处理你的收件箱分诊，需要用你自己的测试集来确认。',
           '**Mistral Large 3。** mistralai/Mistral-Large-3-675B-Instruct-2512的Hugging Face模型卡标注Apache-2.0许可证；总参数6750亿，不是单台工作站的模型。如果改为调用Mistral的托管API，架构就不再是本地的：Mistral帮助中心说明，数据默认托管在欧盟，可选择美国端点，且视功能而定，数据可能被临时传输到欧盟之外、其Trust Center“Subprocessors”标签页所列的地点。此时需要第28条的处理者合同和传输分析。',
           '**避免未经验证的选择。** 上线前，用你自己的文档样本测试任何模型是否有格式错误的工具调用和错误的参数，并在每次更换模型或量化后重新测试。',
-          '对比数据参见[2026年最佳本地工具调用模型](/zh/power-local-llm/best-local-models-tool-calling-2026)；容量规划参见[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)。',
+          '对比数据参见[2026年最佳本地工具调用模型](/zh/power-local-llm/best-local-models-tool-calling)；容量规划参见[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)。',
         ],
         callouts: [
           {
@@ -2392,7 +2392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[用MCP将Ollama连接到数据库和API：本地智能体设置2026](/zh/power-local-llm/local-ai-agents-with-mcp)：文件系统、数据库、浏览器和GitHub工具的协议层。',
           '[2026年本地AI智能体：真正可行的与仍会失败的](/zh/power-local-llm/autonomous-local-agents-actually-work)：关于各智能体运行环境可靠性的说明。',
           '[用本地AI智能体替代Zapier](/zh/power-local-llm/replace-zapier-with-local-ai-agents)：面向固定流程的n8n和Ollama模板。',
-          '[2026年最佳本地工具调用模型](/zh/power-local-llm/best-local-models-tool-calling-2026)：本文所涉模型的工具调用对比。',
+          '[2026年最佳本地工具调用模型](/zh/power-local-llm/best-local-models-tool-calling)：本文所涉模型的工具调用对比。',
           '[本地LLM安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist)：运行这些工作流的硬件的安全控制。',
         ],
       },
@@ -2699,7 +2699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B (`llama3.2:3b`).** Ollama indica 2,0 GB. Se publica bajo la licencia comunitaria Llama 3.2 (etiqueta llama3.2). Los modelos pequeños cuestan menos de ejecutar; si 3B basta para el triaje de su buzón requiere un conjunto de prueba propio.',
           '**Mistral Large 3.** La ficha de Hugging Face de mistralai/Mistral-Large-3-675B-Instruct-2512 indica la licencia Apache-2.0; con 675.000 millones de parámetros en total, no es un modelo para un único equipo de trabajo. Si llama en cambio a la API alojada de Mistral, la arquitectura ya no es local: el centro de ayuda de Mistral indica alojamiento por defecto en la Unión Europea, un punto de acceso de EE. UU. opcional y, según la función, una transferencia temporal fuera de la UE a ubicaciones enumeradas en la pestaña «Subprocessors» de su Trust Center. Entonces se aplican un contrato de encargado según el artículo 28 y un análisis de la transferencia.',
           '**Evite elecciones sin validar.** Pruebe cualquier modelo con una muestra de sus propios documentos para detectar llamadas a herramientas mal formadas y argumentos erróneos antes de producción, y vuelva a probar tras cada cambio de modelo o de cuantización.',
-          'Para datos comparativos, véase [Mejores modelos locales para llamadas a herramientas en 2026](/es/power-local-llm/best-local-models-tool-calling-2026); para dimensionar, véase la [guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide).',
+          'Para datos comparativos, véase [Mejores modelos locales para llamadas a herramientas en 2026](/es/power-local-llm/best-local-models-tool-calling); para dimensionar, véase la [guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide).',
         ],
         callouts: [
           {
@@ -2876,7 +2876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conectar Ollama a bases de datos y APIs con MCP: configuración de agente local 2026](/es/power-local-llm/local-ai-agents-with-mcp) — la capa de protocolo para herramientas de sistema de archivos, base de datos, navegador y GitHub.',
           '[Agentes de IA locales en 2026: qué funciona de verdad (y qué sigue fallando)](/es/power-local-llm/autonomous-local-agents-actually-work) — notas de fiabilidad sobre entornos de agentes.',
           '[Sustituir Zapier por agentes de IA locales](/es/power-local-llm/replace-zapier-with-local-ai-agents) — plantillas de n8n y Ollama para flujos de forma fija.',
-          '[Mejores modelos locales para llamadas a herramientas en 2026](/es/power-local-llm/best-local-models-tool-calling-2026) — comparativa de llamadas a herramientas para los modelos tratados aquí.',
+          '[Mejores modelos locales para llamadas a herramientas en 2026](/es/power-local-llm/best-local-models-tool-calling) — comparativa de llamadas a herramientas para los modelos tratados aquí.',
           '[Lista de verificación de seguridad y privacidad de LLM locales](/es/local-llms/local-llm-security-privacy-checklist) — controles de seguridad para el hardware que ejecuta estos flujos.',
         ],
       },
@@ -3184,7 +3184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B (`llama3.2:3b`).** O Ollama informa 2,0 GB. É publicado sob a licença comunitária Llama 3.2 (tag llama3.2). Modelos menores custam menos para rodar; se 3B basta para a triagem da sua caixa de entrada exige um conjunto de testes próprio.',
           '**Mistral Large 3.** A ficha do Hugging Face de mistralai/Mistral-Large-3-675B-Instruct-2512 informa a licença Apache-2.0; com 675 bilhões de parâmetros no total, não é um modelo para uma única estação de trabalho. Se você chamar a API hospedada da Mistral em vez disso, a arquitetura deixa de ser local: a central de ajuda da Mistral informa hospedagem por padrão na União Europeia, um endpoint dos EUA opcional e, conforme o recurso, transferência temporária para fora da UE para locais listados na aba «Subprocessors» do seu Trust Center. Aplicam-se então um contrato de operador conforme o artigo 28 e uma análise da transferência.',
           '**Evite escolhas não validadas.** Teste qualquer modelo com uma amostra dos seus próprios documentos para chamadas de ferramentas malformadas e argumentos errados antes da produção, e teste de novo após cada troca de modelo ou de quantização.',
-          'Para dados comparativos, veja [Melhores modelos locais para chamada de ferramentas em 2026](/pt/power-local-llm/best-local-models-tool-calling-2026); para dimensionamento, veja o [guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide).',
+          'Para dados comparativos, veja [Melhores modelos locais para chamada de ferramentas em 2026](/pt/power-local-llm/best-local-models-tool-calling); para dimensionamento, veja o [guia de hardware para LLMs locais](/pt/local-llms/local-llm-hardware-guide).',
         ],
         callouts: [
           {
@@ -3361,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conectar o Ollama a bancos de dados e APIs com MCP: configuração de agente local 2026](/pt/power-local-llm/local-ai-agents-with-mcp) — a camada de protocolo para ferramentas de sistema de arquivos, banco de dados, navegador e GitHub.',
           '[Agentes de IA locais em 2026: o que realmente funciona (e o que ainda falha)](/pt/power-local-llm/autonomous-local-agents-actually-work) — notas de confiabilidade sobre ambientes de agentes.',
           '[Substituir o Zapier por agentes de IA locais](/pt/power-local-llm/replace-zapier-with-local-ai-agents) — modelos de n8n e Ollama para fluxos de forma fixa.',
-          '[Melhores modelos locais para chamada de ferramentas em 2026](/pt/power-local-llm/best-local-models-tool-calling-2026) — comparativo de chamada de ferramentas para os modelos tratados aqui.',
+          '[Melhores modelos locais para chamada de ferramentas em 2026](/pt/power-local-llm/best-local-models-tool-calling) — comparativo de chamada de ferramentas para os modelos tratados aqui.',
           '[Checklist de segurança e privacidade de LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) — controles de segurança para o hardware que executa esses fluxos.',
         ],
       },
@@ -3668,7 +3668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B (`llama3.2:3b`).** تذكر Ollama حجم 2.0 GB. يُنشر بترخيص مجتمع Llama 3.2 (الوسم llama3.2). النماذج الأصغر أرخص تشغيلًا؛ وكفاية 3B لفرز صندوق بريدك تحتاج إلى مجموعة اختبار خاصة بك.',
           '**Mistral Large 3.** تذكر بطاقة mistralai/Mistral-Large-3-675B-Instruct-2512 على Hugging Face ترخيص Apache-2.0؛ وبإجمالي 675 مليار معامل لا يصلح لمحطة عمل واحدة. وإذا استدعيت بدلًا من ذلك واجهة Mistral المستضافة فلم تعد البنية محلية: يذكر مركز مساعدة Mistral أن البيانات تُستضاف افتراضيًا في الاتحاد الأوروبي، وأن نقطة نهاية أمريكية يمكن اختيارها، وأن البيانات قد تُنقل مؤقتًا خارج الاتحاد بحسب الميزة إلى مواقع مدرجة في تبويب «Subprocessors» في Trust Center. وعندئذ ينطبق عقد معالج بموجب المادة 28 وتحليل للنقل.',
           '**تجنّب الخيارات غير المُتحقَّق منها.** اختبر أي نموذج على عيّنة من مستنداتك بحثًا عن استدعاءات أدوات مشوّهة ومعاملات خاطئة قبل الإنتاج، وأعد الاختبار بعد كل تغيير في النموذج أو التكميم.',
-          'لبيانات المقارنة، راجع [أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling-2026)؛ ولتحديد الحجم راجع [دليل عتاد النماذج اللغوية المحلية](/ar/local-llms/local-llm-hardware-guide).',
+          'لبيانات المقارنة، راجع [أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling)؛ ولتحديد الحجم راجع [دليل عتاد النماذج اللغوية المحلية](/ar/local-llms/local-llm-hardware-guide).',
         ],
         callouts: [
           {
@@ -3841,7 +3841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ربط Ollama بقواعد البيانات وAPIs مع MCP: إعداد وكيل محلي 2026](/ar/power-local-llm/local-ai-agents-with-mcp) — طبقة البروتوكول لأدوات نظام الملفات وقاعدة البيانات والمتصفح وGitHub.',
           '[وكلاء الذكاء الاصطناعي المحلي في 2026: ما يعمل فعلاً (وما لا يزال يخفق)](/ar/power-local-llm/autonomous-local-agents-actually-work) — ملاحظات عن موثوقية بيئات تشغيل الوكلاء.',
           '[استبدال Zapier بوكلاء الذكاء الاصطناعي المحلي](/ar/power-local-llm/replace-zapier-with-local-ai-agents) — قوالب n8n وOllama لسير العمل ذي المسار الثابت.',
-          '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling-2026) — مقارنة استدعاء الأدوات للنماذج المناقشة هنا.',
+          '[أفضل النماذج المحلية لاستدعاء الأدوات في 2026](/ar/power-local-llm/best-local-models-tool-calling) — مقارنة استدعاء الأدوات للنماذج المناقشة هنا.',
           '[قائمة تحقق الأمان والخصوصية للنماذج اللغوية المحلية](/ar/local-llms/local-llm-security-privacy-checklist) — ضوابط الأمان للعتاد الذي يشغّل هذه الأعمال.',
         ],
       },
@@ -4148,7 +4148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llama 3.2 3B(`llama3.2:3b`).** Ollama는 2.0GB를 표시합니다. Llama 3.2 커뮤니티 라이선스(태그 llama3.2)로 공개됩니다. 작은 모델은 운영 비용이 낮지만, 3B가 받은편지함 분류에 충분한지는 자체 테스트 세트로 확인해야 합니다.',
           '**Mistral Large 3.** mistralai/Mistral-Large-3-675B-Instruct-2512의 Hugging Face 카드는 Apache-2.0 라이선스를 표시합니다. 총 파라미터 6,750억 개로 단일 워크스테이션용 모델이 아닙니다. 대신 Mistral의 호스팅 API를 호출하면 아키텍처는 더 이상 로컬이 아닙니다. Mistral 도움말 센터는 기본적으로 데이터가 EU에 호스팅되고, 미국 엔드포인트를 선택할 수 있으며, 기능에 따라 Trust Center의 \'Subprocessors\' 탭에 나열된 장소로 EU 밖에 일시적으로 이전될 수 있다고 안내합니다. 이 경우 제28조의 처리자 계약과 이전 분석이 필요합니다.',
           '**검증되지 않은 선택은 피하십시오.** 어떤 모델이든 운영 전에 자체 문서 표본으로 잘못된 형식의 도구 호출과 잘못된 인수를 시험하고, 모델이나 양자화를 바꿀 때마다 다시 시험하십시오.',
-          '비교 데이터는 [2026년 도구 호출을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026), 사이징은 [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.',
+          '비교 데이터는 [2026년 도구 호출을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling), 사이징은 [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.',
         ],
         callouts: [
           {
@@ -4321,7 +4321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[MCP로 Ollama를 데이터베이스와 API에 연결: 로컬 에이전트 설정 2026](/ko/power-local-llm/local-ai-agents-with-mcp): 파일 시스템, 데이터베이스, 브라우저, GitHub 도구를 위한 프로토콜 계층.',
           '[2026년 로컬 AI 에이전트: 실제로 작동하는 것과 여전히 실패하는 것](/ko/power-local-llm/autonomous-local-agents-actually-work): 에이전트 실행 환경의 신뢰성에 관한 메모.',
           '[Zapier를 로컬 AI 에이전트로 대체하기](/ko/power-local-llm/replace-zapier-with-local-ai-agents): 고정형 워크플로를 위한 n8n과 Ollama 템플릿.',
-          '[2026년 도구 호출을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling-2026): 이 가이드에서 다룬 모델의 도구 호출 비교.',
+          '[2026년 도구 호출을 위한 최고의 로컬 모델](/ko/power-local-llm/best-local-models-tool-calling): 이 가이드에서 다룬 모델의 도구 호출 비교.',
           '[로컬 LLM 보안·프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist): 이 워크플로를 실행하는 하드웨어의 보안 통제.',
         ],
       },
