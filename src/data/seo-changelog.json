@@ -129021,5 +129021,107 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "f521320d-539c-4e7e-8b9b-b20b27aa9a6a",
+    "slug": "/prompt-bites/best-rtx-4090-setup-70b-models",
+    "date": "2026-12-23T08:01:34.093Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~40 GB). Best single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s.",
+        "new": "A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~43 GB). Strong single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "RTX 4090: أفضل نموذج وإعداد 70B لعام 2026 | Prompt Bites",
+        "new": "RTX 4090: أفضل نموذج وإعداد 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~40 GB). أفضل نماذج بطاقة 4090 واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B استخدم بطاقتين 4090.",
+        "new": "بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~43 GB). نموذجان قويان لبطاقة واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B بطاقتان."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine einzelne RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~40 GB) nicht. Beste Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090.",
+        "new": "Eine RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~43 GB) nicht. Starke Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "RTX 4090: mejor modelo y configuración 70B 2026 | Prompt Bites",
+        "new": "RTX 4090: mejor modelo y setup 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~40 GB). Mejores modelos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090.",
+        "new": "Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~43 GB). Modelos sólidos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "RTX 4090 : meilleur modèle et setup 70B 2026 | Prompt Bites",
+        "new": "RTX 4090 : meilleur modèle, setup 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une seule RTX 4090 (24 Go) ne peut pas contenir un modèle 70B en Q4 (~40 Go). Meilleurs modèles pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour du 70B : deux 4090.",
+        "new": "Une seule RTX 4090 (24 Go) ne contient pas un 70B en Q4 (~43 Go). Modèles solides pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour 70B : deux 4090."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "RTX 4090：最適モデルと70B構成ガイド2026 | Prompt Bites",
+        "new": "RTX 4090：最適モデルと70B構成ガイド2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 4090 1枚（24GB）ではQ4の70Bモデル（約40GB）は収まりません。4090 1枚の最適モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。",
+        "new": "RTX 4090 1枚（24GB）ではQ4の70Bモデル（約43GB）は収まりません。4090 1枚向けの有力モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "RTX 4090: 최적 모델과 70B 구성 가이드 2026 | Prompt Bites",
+        "new": "RTX 4090: 최적 모델과 70B 구성 가이드 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "RTX 4090 한 장(24GB)에는 Q4 70B 모델(약 40GB)이 들어가지 않습니다. 4090 한 장의 최적 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B이며, 70B는 4090 두 장이 필요합니다.",
+        "new": "RTX 4090 한 장(24GB)에는 Q4 70B(약 43GB)가 들어가지 않습니다. 유력한 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B, 70B는 4090 두 장이 필요합니다."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "RTX 4090: melhor modelo e setup para 70B 2026 | Prompt Bites",
+        "new": "RTX 4090: melhor modelo e setup 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~40 GB). Melhores modelos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090.",
+        "new": "Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~43 GB). Modelos sólidos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "RTX 4090：最佳模型与 70B 配置指南 2026 | Prompt Bites",
+        "new": "RTX 4090：最佳模型与70B配置指南2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 40GB）。单卡 4090 的最佳模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。",
+        "new": "单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 43GB）。单卡 4090 的有力模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。"
+      }
+    ],
+    "reason": "Meta/title refresh: 70B Q4 size corrected to ~43 GB, seoTitle trimmed to locale budget (fr/es/pt/ar/ja/zh/ko), descriptions trimmed (fr/ko/ar/de)",
+    "queries": [
+      "best model for 4090",
+      "best coding model for 4090",
+      "best rtx4090",
+      "rtx 4090 70b"
+    ],
+    "baseline": {
+      "position": 9.62,
+      "impressions": 983,
+      "clicks": 7,
+      "ctr": 0.007121057985757884,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
