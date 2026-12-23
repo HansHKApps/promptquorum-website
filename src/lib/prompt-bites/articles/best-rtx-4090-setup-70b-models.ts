@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-en.webp',
     title: 'Best RTX 4090 Setup for Running 70B Models?',
     seoTitle: 'RTX 4090: Best Model & 70B Setup 2026 | Prompt Bites',
-    metaDescription: 'A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~43 GB). Best single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s.',
+    metaDescription: 'A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~43 GB). Strong single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -24,9 +24,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>A single RTX 4090 (24 GB) cannot hold a 70B model at Q4_K_M: Llama 3.3 70B\'s file is 42.5 GB.</strong> Realistic setups: two RTX 4090s (48 GB combined), one 4090 with a 2-bit IQ2_XS file (about 21 GB, lower quality), or one 4090 with CPU/RAM offload (slower).',
     toc: [
-      { label: 'Best Pick: Two RTX 4090s (48 GB Combined)', anchor: '#best-pick' },
+      { label: 'Recommended Setup: Two RTX 4090s (48 GB Combined)', anchor: '#best-pick' },
       { label: 'Dual RTX 4090 vs Single RTX 4090 + Quantization', anchor: '#comparison' },
-      { label: 'Best Model for a Single RTX 4090', anchor: '#best-model' },
+      { label: 'Recommended Model for a Single RTX 4090', anchor: '#best-model' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Related Reading', anchor: '#related' },
     ],
@@ -57,7 +57,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'Best Pick: Two RTX 4090s (48 GB Combined)',
+        title: 'Recommended Setup: Two RTX 4090s (48 GB Combined)',
         content: [
           '<strong>A strong RTX 4090 setup for running a 70B model at Q4_K_M quality is two RTX 4090s combined for 48 GB of VRAM, run via llama.cpp or vLLM.</strong> Llama 3.3 70B at Q4_K_M is a 42.52 GB file in the bartowski GGUF release on Hugging Face (read on 23 December 2026), so 48 GB clears it with about 5.5 GB left for context and runtime overhead.',
           'This needs a motherboard and case with two PCIe x16 slots (ideally both at x8 or better) and room for two large cards. NVIDIA lists 450 W total graphics power and an 850 W minimum system power for one RTX 4090 ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), read on 23 December 2026); dual-4090 guides read on the same date suggest power supplies of roughly 1,000 to 1,600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). In software, llama.cpp splits layers across GPUs by default (`--split-mode layer`), and `--tensor-split` only sets how much of the model each GPU holds; its true tensor-parallel mode (`--split-mode tensor`) is marked experimental in the llama.cpp multi-GPU docs (read on 23 December 2026). vLLM offers tensor parallelism with `--tensor-parallel-size 2` ([vLLM docs](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), read on 23 December 2026).',
@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'Best Model for a Single RTX 4090',
+        title: 'Recommended Model for a Single RTX 4090',
         content: [
           '<strong>A good pick for a single RTX 4090 is a current 27B–35B-class model at Q4, not a 70B model squeezed to 2 bits.</strong> A 27B–32B model at Q4 stays within 24 GB without the quality loss of 2-bit quantization, which may affect code and math tasks more; results vary. Picks follow [Best Local LLMs 2026](/local-llms/best-local-llms-2026).',
         ],
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-ar.webp',
     title: 'أفضل إعداد RTX 4090 لتشغيل نماذج 70B؟',
     seoTitle: 'RTX 4090: أفضل نموذج وإعداد 70B 2026 | Prompt Bites',
-    metaDescription: 'بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~43 GB). أفضل نموذج لبطاقة واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B بطاقتان.',
+    metaDescription: 'بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~43 GB). نموذجان قويان لبطاقة واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B بطاقتان.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -187,9 +187,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4_K_M: ملف Llama 3.3 70B حجمه 42.5 GB.</strong> الإعدادات الواقعية: بطاقتا RTX 4090 (48 GB)، أو بطاقة 4090 بملف 2 بت مثل IQ2_XS (حوالي 21 GB، جودة أقل)، أو بطاقة 4090 مع تفريغ إلى CPU/RAM (أبطأ).',
     toc: [
-      { label: 'أفضل اختيار: بطاقتا RTX 4090 (48 GB مجتمعة)', anchor: '#best-pick' },
+      { label: 'الإعداد الموصى به: بطاقتا RTX 4090 (48 GB مجتمعة)', anchor: '#best-pick' },
       { label: 'بطاقتا RTX 4090 مقابل بطاقة RTX 4090 واحدة + تكميم', anchor: '#comparison' },
-      { label: 'أفضل نموذج لبطاقة RTX 4090 واحدة', anchor: '#best-model' },
+      { label: 'النموذج الموصى به لبطاقة RTX 4090 واحدة', anchor: '#best-model' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
       { label: 'قراءات ذات صلة', anchor: '#related' },
     ],
@@ -220,7 +220,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'أفضل اختيار: بطاقتا RTX 4090 (48 GB مجتمعة)',
+        title: 'الإعداد الموصى به: بطاقتا RTX 4090 (48 GB مجتمعة)',
         content: [
           '<strong>إعداد RTX 4090 قوي لتشغيل نموذج 70B بجودة Q4_K_M هو بطاقتا RTX 4090 مجتمعتان لتوفير 48 GB من VRAM، تُشغَّلان عبر llama.cpp أو vLLM.</strong> ملف Llama 3.3 70B بدقة Q4_K_M حجمه 42.52 GB في إصدار bartowski GGUF على Hugging Face (قُرئ في 23 ديسمبر 2026)، وتغطي 48 GB ذلك مع نحو 5.5 GB متبقية للسياق وحمل وقت التشغيل.',
           'يتطلب هذا لوحة أم وهيكلًا بفتحتي PCIe x16 (يفضل أن تكونا بعرض x8 على الأقل) ومساحة لبطاقتين كبيرتين. تذكر NVIDIA قدرة 450 W للطاقة الإجمالية للبطاقة و850 W كحد أدنى لقدرة النظام لبطاقة RTX 4090 واحدة ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)، قُرئ في 23 ديسمبر 2026)؛ وتقترح أدلة بطاقتي 4090 المقروءة في اليوم نفسه مزودات طاقة بنحو 1,000 إلى 1,600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal) و[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) و[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). على مستوى البرمجيات، يقسّم llama.cpp الطبقات بين البطاقات افتراضيًا (`--split-mode layer`)، ولا يحدد `--tensor-split` سوى حصة كل بطاقة من النموذج؛ أما وضع توازي الموتّرات الحقيقي (`--split-mode tensor`) فهو مُعلَّم كتجريبي في وثائق llama.cpp للبطاقات المتعددة (قُرئ في 23 ديسمبر 2026). ويوفر vLLM توازي الموتّرات عبر `--tensor-parallel-size 2` ([وثائق vLLM](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html)، قُرئت في 23 ديسمبر 2026).',
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'أفضل نموذج لبطاقة RTX 4090 واحدة',
+        title: 'النموذج الموصى به لبطاقة RTX 4090 واحدة',
         content: [
           '<strong>اختيار جيد لبطاقة RTX 4090 واحدة هو نموذج حديث من فئة 27B–35B بدقة Q4، وليس نموذج 70B مضغوطًا إلى 2 بت.</strong> يتسع نموذج 27B–32B بدقة Q4 داخل 24 GB دون خسارة الجودة الناتجة عن التكميم بـ2 بت، التي قد تؤثر في مهام الأكواد والرياضيات بدرجة أكبر؛ وتختلف النتائج. تتبع الاختيارات [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026).',
         ],
@@ -289,10 +289,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يضاعف الاستدلال ثنائي GPU عدد الرموز في الثانية؟',
-            a: 'لا. تقسيم النموذج عبر بطاقات GPU يتيح استيعابه لكنه يضيف عبء اتصال، كما أن تقسيم الطبقات الافتراضي في llama.cpp يمرّر العمل من بطاقة إلى التالية بدلًا من تشغيل البطاقتين معًا. تعطي أدلة منافسة قُرئت في 23 ديسمبر 2026 تقديرات تخطيطية بنحو 12-30 رمزًا في الثانية لنموذج 70B بدقة Q4_K_M على بطاقتي RTX 4090 ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal) من 12 إلى 18، و[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) من 20 إلى 25، و[willitrunai](https://willitrunai.com/blog/2x-rtx-4090-llm-guide) من 25 إلى 30)؛ وهذه تقديرات وليست قياسات من PromptQuorum.',
+            a: 'لا. تقسيم النموذج عبر بطاقات GPU يتيح استيعابه لكنه يضيف عبء اتصال، كما أن تقسيم الطبقات الافتراضي في llama.cpp يمرّر العمل من بطاقة إلى التالية بدلًا من تشغيل البطاقتين معًا. تعطي أدلة منافسة قُرئت في 23 ديسمبر 2026 تقديرات تخطيطية بنحو 12-30 رمزًا في الثانية لنموذج 70B بدقة Q4_K_M على بطاقتي RTX 4090 ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal) من 12 إلى 18، و[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) من 20 إلى 25، و[willitrunai](https://willitrunai.com/blog/2x-rtx-4090-llm-guide) من 25 إلى 30)؛ وهذه تقديرات وليست قياسات من PromptQuorum. الأسعار بالدولار الأمريكي؛ وقد تختلف الأسعار في بلدك.',
           },
           {
-            q: 'ما أفضل نموذج لبطاقة RTX 4090 واحدة؟',
+            q: 'ما النموذج الموصى به لبطاقة RTX 4090 واحدة؟',
             a: 'نموذج من فئة 27B–35B بدقة Q4. يُدرج Qwen3.8-27B كأفضل نموذج شامل (18-19 GB على Ollama؛ وقاست [Atomic Chat](https://atomic.chat/blog/guides/best-local-llms-for-rtx-4090) استهلاك 18,222 MiB عند سياق 32K بملف AD-Q4_K_M GGUF، لذا تضيق السياقات الطويلة على 24 GB؛ قياس من الجهة المطوّرة، وتصدر Atomic Chat تطبيقًا أيضًا)، بينما يترك Gemma 4 26B-A4B (حوالي 17 GB بدقة Q4_K_M) مساحة أكبر للسياق. كلاهما يتجنب خسارة الجودة في نموذج 70B مضغوط إلى 2 بت.',
           },
           {
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'كم تكلف بطاقتا RTX 4090 مقارنة ببطاقتي RTX 3090؟',
-            a: 'يذكر [متتبّع InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (صفحة محدّثة في 27 نوفمبر 2026) أن بطاقات RTX 4090 المستعملة المباعة على eBay الأمريكي بلغت $2,575-3,010 للبطاقة في أكتوبر 2026، أي نحو $5,150-6,020 للبطاقتين؛ وتضع [aliteq.com](https://aliteq.com/rtx-4090-price) متوسط الإعلانات المستعملة عند $3,387 في 18 ديسمبر 2026، أي نحو $6,770 للبطاقتين. أما بطاقتا RTX 3090 مستعملتان بسعر $1,500-1,725 للبطاقة (InsiderLLM، نوفمبر 2026) فتكلفان نحو $3,000-3,450 وتوفران 48 GB أيضًا. هذه أرقام طرف ثالث قُرئت في 23 ديسمبر 2026 وليست قياسات من PromptQuorum.',
+            a: 'يذكر [متتبّع InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (صفحة محدّثة في 27 نوفمبر 2026) أن بطاقات RTX 4090 المستعملة المباعة على eBay الأمريكي بلغت $2,575-3,010 للبطاقة في أكتوبر 2026، أي نحو $5,150-6,020 للبطاقتين؛ وتضع [aliteq.com](https://aliteq.com/rtx-4090-price) متوسط الإعلانات المستعملة عند $3,387 في 18 ديسمبر 2026، أي نحو $6,770 للبطاقتين. أما بطاقتا RTX 3090 مستعملتان بسعر $1,500-1,725 للبطاقة (InsiderLLM، نوفمبر 2026) فتكلفان نحو $3,000-3,450 وتوفران 48 GB أيضًا. هذه أرقام طرف ثالث قُرئت في 23 ديسمبر 2026 وليست قياسات من PromptQuorum. الأسعار بالدولار الأمريكي؛ وقد تختلف الأسعار في بلدك.',
           },
         ],
       },
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-de.webp',
     title: 'Das beste RTX-4090-Setup für den Betrieb von 70B-Modellen?',
     seoTitle: 'RTX 4090: Bestes Modell & 70B-Setup 2026 | Prompt Bites',
-    metaDescription: 'Eine RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~43 GB) nicht. Beste Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090.',
+    metaDescription: 'Eine RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~43 GB) nicht. Starke Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -350,9 +350,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>Eine einzelne RTX 4090 (24 GB) fasst ein 70B-Modell in Q4_K_M nicht: Die Llama-3.3-70B-Datei ist 42,5 GB groß.</strong> Realistische Setups: zwei RTX 4090 (48 GB kombiniert), eine 4090 mit einer 2-Bit-Datei wie IQ2_XS (rund 21 GB, geringere Qualität) oder eine 4090 mit CPU/RAM-Offload (langsamer).',
     toc: [
-      { label: 'Beste Wahl: Zwei RTX 4090 (48 GB kombiniert)', anchor: '#best-pick' },
+      { label: 'Empfohlenes Setup: Zwei RTX 4090 (48 GB kombiniert)', anchor: '#best-pick' },
       { label: 'Dual-RTX-4090 vs. einzelne RTX 4090 + Quantisierung', anchor: '#comparison' },
-      { label: 'Bestes Modell für eine einzelne RTX 4090', anchor: '#best-model' },
+      { label: 'Empfohlenes Modell für eine einzelne RTX 4090', anchor: '#best-model' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Weiterführende Artikel', anchor: '#related' },
     ],
@@ -383,10 +383,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'Beste Wahl: Zwei RTX 4090 (48 GB kombiniert)',
+        title: 'Empfohlenes Setup: Zwei RTX 4090 (48 GB kombiniert)',
         content: [
           '<strong>Ein starkes RTX-4090-Setup, um ein 70B-Modell in Q4_K_M-Qualität zu betreiben, sind zwei kombinierte RTX 4090 mit 48 GB VRAM, betrieben über llama.cpp oder vLLM.</strong> Llama 3.3 70B in Q4_K_M ist in der bartowski-GGUF-Veröffentlichung auf Hugging Face eine 42,52-GB-Datei (gelesen am 23. Dezember 2026); 48 GB decken das ab, mit rund 5,5 GB Reserve für Kontext und Laufzeit-Overhead.',
-          'Dafür braucht es ein Mainboard und Gehäuse mit zwei PCIe-x16-Slots (idealerweise beide mit mindestens x8) und Platz für zwei große Karten. NVIDIA nennt für eine RTX 4090 450 W Gesamtleistungsaufnahme der Grafikkarte und mindestens 850 W Systemleistung ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), gelesen am 23. Dezember 2026); Dual-4090-Ratgeber, am selben Tag gelesen, empfehlen Netzteile von etwa 1.000 bis 1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). Softwareseitig verteilt llama.cpp die Layer standardmäßig auf die GPUs (`--split-mode layer`), und `--tensor-split` legt nur fest, wie viel vom Modell jede GPU hält; der echte Tensor-parallel-Modus (`--split-mode tensor`) ist in den Multi-GPU-Dokumenten von llama.cpp als experimentell markiert (gelesen am 23. Dezember 2026). vLLM bietet Tensor-Parallelität mit `--tensor-parallel-size 2` ([vLLM-Dokumentation](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), gelesen am 23. Dezember 2026).',
+          'Dafür braucht es ein Mainboard und Gehäuse mit zwei PCIe-x16-Slots (idealerweise beide mit mindestens x8) und Platz für zwei große Karten. NVIDIA nennt für eine RTX 4090 450 W Gesamtleistungsaufnahme der Grafikkarte und mindestens 850 W Systemleistung ([nvidia.com](https://www.nvidia.com/de-de/geforce/graphics-cards/40-series/rtx-4090/), gelesen am 23. Dezember 2026); Dual-4090-Ratgeber, am selben Tag gelesen, empfehlen Netzteile von etwa 1.000 bis 1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). Softwareseitig verteilt llama.cpp die Layer standardmäßig auf die GPUs (`--split-mode layer`), und `--tensor-split` legt nur fest, wie viel vom Modell jede GPU hält; der echte Tensor-parallel-Modus (`--split-mode tensor`) ist in den Multi-GPU-Dokumenten von llama.cpp als experimentell markiert (gelesen am 23. Dezember 2026). vLLM bietet Tensor-Parallelität mit `--tensor-parallel-size 2` ([vLLM-Dokumentation](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), gelesen am 23. Dezember 2026).',
           'Ist eine zweite RTX 4090 nicht im Budget, ist eine 2-Bit-Datei der Single-GPU-Ausweg. Bei Llama 3.3 70B ist IQ2_XS rund 21,1 GB groß und lässt wenig Platz für Kontext, während die Q2_K-Datei 26,4 GB groß ist und nicht in 24 GB passt (bartowski-GGUF-Größen, gelesen am 23. Dezember 2026). Die Ausgabequalität sinkt gegenüber Q4 deutlich. CPU/RAM-Offload (Aufteilung der Layer zwischen GPU und System-RAM) ist die andere Single-GPU-Option; sie funktioniert, aber der Durchsatz sinkt stark auf einstellige Tokens pro Sekunde ([InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) nennt 1-5 Tokens pro Sekunde).',
           'Auch der Kontext braucht VRAM. Aus der Konfiguration von Llama 3.3 70B ([config.json, Unsloth-Spiegel](https://huggingface.co/unsloth/Llama-3.3-70B-Instruct/blob/main/config.json); 80 Layer, 8 KV-Heads, Head-Dimension 128) berechnet PromptQuorum rund 0,33 MB pro Token für einen FP16-KV-Cache, etwa 2,6 GB für 8.000 Token. Die rund 5,5 GB, die auf zwei RTX 4090 nach dem 42,5-GB-Modell übrig bleiben, reichen daher für höchstens etwa 16.000 Token, noch vor dem Laufzeit-Overhead.',
           'Preise: [Der Tracker von InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (Seite vom 27. November 2026, gelesen am 23. Dezember 2026) nennt für gebrauchte RTX 4090, bei eBay US verkauft, 2.575–3.010 US-Dollar pro Karte (Oktober 2026); zwei Karten kosten damit etwa 5.150–6.020 US-Dollar. [aliteq.com](https://aliteq.com/rtx-4090-price) (veröffentlicht am 23. Dezember 2026) gibt für gebrauchte Angebote am 18. Dezember 2026 einen Durchschnitt von 3.387 US-Dollar an, für zwei Karten etwa 6.770 US-Dollar. Zwei gebrauchte RTX 3090, der günstigere Weg zu 48 GB, liegen in den InsiderLLM-Daten vom November 2026 bei 1.500–1.725 US-Dollar pro Karte, zusammen etwa 3.000–3.450 US-Dollar. Die Werte stammen von Drittanbietern und wurden von PromptQuorum nicht gemessen. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'Bestes Modell für eine einzelne RTX 4090',
+        title: 'Empfohlenes Modell für eine einzelne RTX 4090',
         content: [
           '<strong>Eine gute Wahl für eine einzelne RTX 4090 ist ein aktuelles Modell der 27B–35B-Klasse in Q4, kein auf 2 Bit gequetschtes 70B-Modell.</strong> Ein 27B–32B-Modell in Q4 bleibt innerhalb von 24 GB, ohne den Qualitätsverlust der 2-Bit-Quantisierung, der bei Code- und Mathematikaufgaben stärker ausfallen kann; die Ergebnisse variieren. Die Auswahl folgt [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026).',
         ],
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Kann NVLink den VRAM zweier RTX 4090 kombinieren?',
-            a: 'Nein. NVIDIA führt NVLink bei der RTX 4090 als nicht unterstützt ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), gelesen am 23. Dezember 2026). Das VRAM-Pooling mehrerer GPUs für LLM-Inferenz funktioniert über softwareseitige Aufteilung in Tools wie llama.cpp (Layer-Split) und vLLM (tensor-parallel), nicht über eine Hardware-Brücke, und läuft über PCIe.',
+            a: 'Nein. NVIDIA führt NVLink bei der RTX 4090 als nicht unterstützt ([nvidia.com](https://www.nvidia.com/de-de/geforce/graphics-cards/40-series/rtx-4090/), gelesen am 23. Dezember 2026). Das VRAM-Pooling mehrerer GPUs für LLM-Inferenz funktioniert über softwareseitige Aufteilung in Tools wie llama.cpp (Layer-Split) und vLLM (tensor-parallel), nicht über eine Hardware-Brücke, und läuft über PCIe.',
           },
           {
             q: 'Läuft ein 70B-Modell auf einer RTX 4090 in 2 Bit?',
@@ -468,7 +468,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welches Netzteil brauchen zwei RTX 4090?',
-            a: 'NVIDIA nennt für eine RTX 4090 450 W Gesamtleistungsaufnahme der Grafikkarte und mindestens 850 W Systemleistung und weist darauf hin, dass je nach System eine höhere Leistung nötig sein kann ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), gelesen am 23. Dezember 2026). Für zwei Karten empfehlen Ratgeber, am selben Tag gelesen, etwa 1.000–1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) rät zudem, jede Karte auf etwa 350–380 W zu begrenzen, was die Spitzenlast senkt. Netzteil-Dimensionierung und Leistungsbegrenzung hängen vom Gesamtsystem ab. Prüfen Sie die Herstellerangaben von Grafikkarte und Netzteil; dies ist keine Elektro-Beratung.',
+            a: 'NVIDIA nennt für eine RTX 4090 450 W Gesamtleistungsaufnahme der Grafikkarte und mindestens 850 W Systemleistung und weist darauf hin, dass je nach System eine höhere Leistung nötig sein kann ([nvidia.com](https://www.nvidia.com/de-de/geforce/graphics-cards/40-series/rtx-4090/), gelesen am 23. Dezember 2026). Für zwei Karten empfehlen Ratgeber, am selben Tag gelesen, etwa 1.000–1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) rät zudem, jede Karte auf etwa 350–380 W zu begrenzen, was die Spitzenlast senkt. Netzteil-Dimensionierung und Leistungsbegrenzung hängen vom Gesamtsystem ab. Prüfen Sie die Herstellerangaben von Grafikkarte und Netzteil; dies ist keine Elektro-Beratung.',
           },
           {
             q: 'Wie viel Kontext passt bei einem 70B-Modell auf zwei RTX 4090?',
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-es.webp',
     title: '¿Cuál es la Mejor Configuración RTX 4090 para Ejecutar Modelos de 70B?',
     seoTitle: 'RTX 4090: mejor modelo y setup 70B 2026 | Prompt Bites',
-    metaDescription: 'Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~43 GB). Mejores modelos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090.',
+    metaDescription: 'Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~43 GB). Modelos sólidos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -513,9 +513,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>Una sola RTX 4090 (24 GB) no aloja un 70B en Q4_K_M: Llama 3.3 70B pesa 42,5 GB.</strong> Opciones realistas: dos RTX 4090 (48 GB), una 4090 con un archivo IQ2_XS de 2 bits (~21 GB, menor calidad) o una 4090 con descarga a CPU/RAM (más lento).',
     toc: [
-      { label: 'Mejor Opción: Dos RTX 4090 (48 GB Combinados)', anchor: '#best-pick' },
+      { label: 'Configuración recomendada: Dos RTX 4090 (48 GB combinados)', anchor: '#best-pick' },
       { label: 'RTX 4090 Dual vs RTX 4090 Individual + Cuantización', anchor: '#comparison' },
-      { label: 'Mejor modelo para una sola RTX 4090', anchor: '#best-model' },
+      { label: 'Modelo recomendado para una sola RTX 4090', anchor: '#best-model' },
       { label: 'Preguntas Frecuentes', anchor: '#faq' },
       { label: 'Lecturas Relacionadas', anchor: '#related' },
     ],
@@ -546,10 +546,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'Mejor Opción: Dos RTX 4090 (48 GB Combinados)',
+        title: 'Configuración recomendada: Dos RTX 4090 (48 GB combinados)',
         content: [
           '<strong>Una configuración RTX 4090 sólida para ejecutar un modelo de 70B con calidad Q4_K_M son dos RTX 4090 combinadas para 48 GB de VRAM, ejecutadas con llama.cpp o vLLM.</strong> Llama 3.3 70B en Q4_K_M es un archivo de 42,52 GB en la publicación GGUF de bartowski en Hugging Face (leído el 23 de diciembre de 2026); 48 GB lo cubren, con unos 5,5 GB de margen para el contexto y la sobrecarga del entorno de ejecución.',
-          'Esto requiere una placa base y una caja con dos ranuras PCIe x16 (idealmente ambas con al menos x8) y espacio para dos tarjetas grandes. NVIDIA indica 450 W de potencia gráfica total y 850 W de potencia mínima del sistema para una RTX 4090 ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), leído el 23 de diciembre de 2026); guías de doble 4090 leídas el mismo día sugieren fuentes de unos 1.000 a 1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). En software, llama.cpp reparte las capas entre las GPU por defecto (`--split-mode layer`), y `--tensor-split` solo fija qué parte del modelo aloja cada GPU; su modo tensor-paralelo real (`--split-mode tensor`) figura como experimental en la documentación multi-GPU de llama.cpp (leído el 23 de diciembre de 2026). vLLM ofrece paralelismo tensorial con `--tensor-parallel-size 2` ([documentación de vLLM](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), leído el 23 de diciembre de 2026).',
+          'Esto requiere una placa base y una caja con dos ranuras PCIe x16 (idealmente ambas con al menos x8) y espacio para dos tarjetas grandes. NVIDIA indica 450 W de potencia gráfica total y 850 W de potencia mínima del sistema para una RTX 4090 ([nvidia.com](https://www.nvidia.com/es-es/geforce/graphics-cards/40-series/rtx-4090/), leído el 23 de diciembre de 2026); guías de doble 4090 leídas el mismo día sugieren fuentes de unos 1.000 a 1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). En software, llama.cpp reparte las capas entre las GPU por defecto (`--split-mode layer`), y `--tensor-split` solo fija qué parte del modelo aloja cada GPU; su modo tensor-paralelo real (`--split-mode tensor`) figura como experimental en la documentación multi-GPU de llama.cpp (leído el 23 de diciembre de 2026). vLLM ofrece paralelismo tensorial con `--tensor-parallel-size 2` ([documentación de vLLM](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), leído el 23 de diciembre de 2026).',
           'Si una segunda RTX 4090 no está en el presupuesto, la alternativa de una sola GPU es un archivo de 2 bits. En Llama 3.3 70B, IQ2_XS pesa unos 21,1 GB y deja poco margen para el contexto, mientras que el archivo Q2_K pesa 26,4 GB y no cabe en 24 GB (tamaños GGUF de bartowski, leído el 23 de diciembre de 2026). La calidad de salida baja claramente frente a Q4. La descarga a CPU/RAM (dividiendo las capas entre GPU y RAM del sistema) es la otra opción con una sola GPU; funciona, pero el rendimiento cae drásticamente, a un solo dígito de tokens por segundo ([InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) indica 1-5 tokens por segundo).',
           'El contexto también necesita VRAM. A partir de la configuración de Llama 3.3 70B ([config.json, réplica de Unsloth](https://huggingface.co/unsloth/Llama-3.3-70B-Instruct/blob/main/config.json); 80 capas, 8 cabezas KV, dimensión de cabeza 128), PromptQuorum calcula unos 0,33 MB por token para una caché KV en FP16, es decir, unos 2,6 GB para 8.000 tokens. Los 5,5 GB aproximados que quedan en dos RTX 4090 tras el modelo de 42,5 GB cubren, por tanto, como mucho unos 16.000 tokens, antes de la sobrecarga del entorno de ejecución.',
           'Precios: [el seguimiento de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (página actualizada el 27 de noviembre de 2026, leída el 23 de diciembre de 2026) indica para RTX 4090 de segunda mano vendidas en eBay EE. UU. entre 2.575 y 3.010 USD por tarjeta (octubre de 2026), unos 5.150-6.020 USD por dos; [aliteq.com](https://aliteq.com/rtx-4090-price) (publicado el 23 de diciembre de 2026) da un precio medio de 3.387 USD en anuncios de segunda mano del 18 de diciembre de 2026, unos 6.770 USD por dos. Dos RTX 3090 de segunda mano, la vía más barata a 48 GB, cuestan 1.500-1.725 USD cada una en los datos de InsiderLLM de noviembre de 2026, unos 3.000-3.450 USD por dos. Estas cifras proceden de seguimientos de terceros y PromptQuorum no las ha medido. Precios en dólares estadounidenses (USD). Los precios en tu país pueden variar.',
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'Mejor modelo para una sola RTX 4090',
+        title: 'Modelo recomendado para una sola RTX 4090',
         content: [
           '<strong>Una buena opción para una sola RTX 4090 es un modelo actual de la clase 27B–35B en Q4, no un modelo de 70B comprimido a 2 bits.</strong> Un modelo de 27B–32B en Q4 cabe en 24 GB sin la pérdida de calidad de la cuantización de 2 bits, que puede afectar más al código y a las matemáticas; los resultados varían. Las elecciones siguen [Mejores LLM locales 2026](/es/local-llms/best-local-llms-2026).',
         ],
@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Puede NVLink combinar la VRAM de dos RTX 4090?',
-            a: 'No. NVIDIA indica que NVLink no está disponible en la RTX 4090 ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), leído el 23 de diciembre de 2026). La puesta en común de VRAM multi-GPU para inferencia de LLM funciona mediante división por software en herramientas como llama.cpp (división por capas) y vLLM (tensor-paralelo), no con un puente de hardware, y se comunica por PCIe.',
+            a: 'No. NVIDIA indica que NVLink no está disponible en la RTX 4090 ([nvidia.com](https://www.nvidia.com/es-es/geforce/graphics-cards/40-series/rtx-4090/), leído el 23 de diciembre de 2026). La puesta en común de VRAM multi-GPU para inferencia de LLM funciona mediante división por software en herramientas como llama.cpp (división por capas) y vLLM (tensor-paralelo), no con un puente de hardware, y se comunica por PCIe.',
           },
           {
             q: '¿Puede un modelo de 70B ejecutarse en una RTX 4090 con 2 bits?',
@@ -631,7 +631,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué fuente de alimentación necesitan dos RTX 4090?',
-            a: 'NVIDIA indica 450 W de potencia gráfica total y 850 W de potencia mínima del sistema para una RTX 4090, y señala que puede hacer falta una potencia mayor según el sistema ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), leído el 23 de diciembre de 2026). Para dos tarjetas, guías leídas el mismo día sugieren unos 1.000-1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) también propone limitar cada tarjeta a unos 350-380 W, lo que reduce el consumo máximo. El dimensionamiento de la fuente y los límites de potencia dependen de todo el sistema. Consulta las especificaciones de los fabricantes de la tarjeta y de la fuente; esta página no es asesoramiento eléctrico.',
+            a: 'NVIDIA indica 450 W de potencia gráfica total y 850 W de potencia mínima del sistema para una RTX 4090, y señala que puede hacer falta una potencia mayor según el sistema ([nvidia.com](https://www.nvidia.com/es-es/geforce/graphics-cards/40-series/rtx-4090/), leído el 23 de diciembre de 2026). Para dos tarjetas, guías leídas el mismo día sugieren unos 1.000-1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) también propone limitar cada tarjeta a unos 350-380 W, lo que reduce el consumo máximo. El dimensionamiento de la fuente y los límites de potencia dependen de todo el sistema. Consulta las especificaciones de los fabricantes de la tarjeta y de la fuente; esta página no es asesoramiento eléctrico.',
           },
           {
             q: '¿Cuánto contexto cabe con un modelo de 70B en dos RTX 4090?',
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-fr.webp',
     title: 'Meilleure configuration RTX 4090 pour faire tourner des modèles 70B ?',
     seoTitle: 'RTX 4090 : meilleur modèle, setup 70B 2026 | Prompt Bites',
-    metaDescription: 'Une seule RTX 4090 (24 Go) ne contient pas un 70B en Q4 (~43 Go). Meilleurs modèles pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour 70B : deux 4090.',
+    metaDescription: 'Une seule RTX 4090 (24 Go) ne contient pas un 70B en Q4 (~43 Go). Modèles solides pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour 70B : deux 4090.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -676,9 +676,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>Une seule RTX 4090 (24 Go) ne contient pas un 70B en Q4_K_M : Llama 3.3 70B pèse 42,5 Go.</strong> Options réalistes : deux RTX 4090 (48 Go), une 4090 avec un fichier IQ2_XS 2 bits (~21 Go, qualité moindre) ou avec déchargement CPU/RAM (plus lent).',
     toc: [
-      { label: 'Meilleur choix : deux RTX 4090 (48 Go combinés)', anchor: '#best-pick' },
+      { label: 'Configuration recommandée : deux RTX 4090 (48 Go combinés)', anchor: '#best-pick' },
       { label: 'Deux RTX 4090 vs une RTX 4090 + quantification', anchor: '#comparison' },
-      { label: 'Meilleur modèle pour une seule RTX 4090', anchor: '#best-model' },
+      { label: 'Modèle recommandé pour une seule RTX 4090', anchor: '#best-model' },
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lectures complémentaires', anchor: '#related' },
     ],
@@ -709,10 +709,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'Meilleur choix : deux RTX 4090 (48 Go combinés)',
+        title: 'Configuration recommandée : deux RTX 4090 (48 Go combinés)',
         content: [
           '<strong>Une configuration RTX 4090 solide pour faire tourner un modèle 70B en qualité Q4_K_M consiste en deux RTX 4090 combinées pour 48 Go de VRAM, exécutées via llama.cpp ou vLLM.</strong> Llama 3.3 70B en Q4_K_M est un fichier de 42,52 Go dans la publication GGUF de bartowski sur Hugging Face (lu le 23 décembre 2026) ; 48 Go couvrent cela, avec environ 5,5 Go de marge pour le contexte et la surcharge d\'exécution.',
-          'Cela nécessite une carte mère et un boîtier avec deux emplacements PCIe x16 (idéalement tous deux à x8 ou mieux) et de la place pour deux grosses cartes. NVIDIA indique 450 W de puissance graphique totale et 850 W de puissance système minimale pour une RTX 4090 ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), lu le 23 décembre 2026) ; des guides double-4090 lus le même jour suggèrent des alimentations d\'environ 1 000 à 1 600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). Côté logiciel, llama.cpp répartit les couches entre les GPU par défaut (`--split-mode layer`), et `--tensor-split` ne fixe que la part du modèle portée par chaque GPU ; son vrai mode en parallélisme tensoriel (`--split-mode tensor`) est marqué expérimental dans la documentation multi-GPU de llama.cpp (lu le 23 décembre 2026). vLLM propose le parallélisme tensoriel avec `--tensor-parallel-size 2` ([documentation vLLM](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), lu le 23 décembre 2026).',
+          'Cela nécessite une carte mère et un boîtier avec deux emplacements PCIe x16 (idéalement tous deux à x8 ou mieux) et de la place pour deux grosses cartes. NVIDIA indique 450 W de puissance graphique totale et 850 W de puissance système minimale pour une RTX 4090 ([nvidia.com](https://www.nvidia.com/fr-fr/geforce/graphics-cards/40-series/rtx-4090/), lu le 23 décembre 2026) ; des guides double-4090 lus le même jour suggèrent des alimentations d\'environ 1 000 à 1 600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). Côté logiciel, llama.cpp répartit les couches entre les GPU par défaut (`--split-mode layer`), et `--tensor-split` ne fixe que la part du modèle portée par chaque GPU ; son vrai mode en parallélisme tensoriel (`--split-mode tensor`) est marqué expérimental dans la documentation multi-GPU de llama.cpp (lu le 23 décembre 2026). vLLM propose le parallélisme tensoriel avec `--tensor-parallel-size 2` ([documentation vLLM](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), lu le 23 décembre 2026).',
           'Si une seconde RTX 4090 ne rentre pas dans le budget, la solution de repli mono-GPU est un fichier 2 bits. Pour Llama 3.3 70B, IQ2_XS pèse environ 21,1 Go et laisse peu de place au contexte, tandis que le fichier Q2_K pèse 26,4 Go et ne tient pas dans 24 Go (tailles GGUF de bartowski, lu le 23 décembre 2026). La qualité de sortie baisse nettement par rapport à Q4. Le déchargement CPU/RAM (répartir les couches entre GPU et RAM système) est l\'autre option mono-GPU ; ça fonctionne, mais le débit chute fortement, à un chiffre de tokens par seconde ([InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) indique 1 à 5 tokens par seconde).',
           'Le contexte consomme aussi de la VRAM. À partir de la configuration de Llama 3.3 70B ([config.json, miroir Unsloth](https://huggingface.co/unsloth/Llama-3.3-70B-Instruct/blob/main/config.json) ; 80 couches, 8 têtes KV, dimension de tête 128), PromptQuorum calcule environ 0,33 Mo par token pour un cache KV en FP16, soit environ 2,6 Go pour 8 000 tokens. Les quelque 5,5 Go restant sur deux RTX 4090 après le modèle de 42,5 Go couvrent donc au plus environ 16 000 tokens, avant la surcharge d\'exécution.',
           'Prix : [le suivi d\'InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (page mise à jour le 27 novembre 2026, lue le 23 décembre 2026) indique pour des RTX 4090 d\'occasion vendues sur eBay US 2 575 à 3 010 dollars US par carte (octobre 2026), soit environ 5 150 à 6 020 dollars US pour deux ; [aliteq.com](https://aliteq.com/rtx-4090-price) (publié le 23 décembre 2026) donne un prix moyen de 3 387 dollars US pour les annonces d\'occasion du 18 décembre 2026, environ 6 770 dollars US pour deux. Deux RTX 3090 d\'occasion, la voie la moins chère vers 48 Go, valent 1 500 à 1 725 dollars US chacune dans les données d\'InsiderLLM de novembre 2026, soit environ 3 000 à 3 450 dollars US pour deux. Ces chiffres viennent de suivis tiers et n\'ont pas été mesurés par PromptQuorum. Prix en dollars US ; les prix en France peuvent varier.',
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'Meilleur modèle pour une seule RTX 4090',
+        title: 'Modèle recommandé pour une seule RTX 4090',
         content: [
           '<strong>Un bon choix pour une seule RTX 4090 est un modèle actuel de classe 27B–35B en Q4, et non un modèle 70B comprimé à 2 bits.</strong> Un modèle 27B–32B en Q4 tient dans 24 Go sans la perte de qualité de la quantification 2 bits, qui peut toucher davantage le code et les mathématiques ; les résultats varient. Ces choix suivent [Meilleurs LLM locaux 2026](/fr/local-llms/best-local-llms-2026).',
         ],
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Le NVLink peut-il combiner la VRAM de deux RTX 4090 ?',
-            a: 'Non. NVIDIA indique que NVLink n\'est pas pris en charge sur la RTX 4090 ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), lu le 23 décembre 2026). La mise en commun de la VRAM multi-GPU pour l\'inférence de LLM passe par un découpage logiciel dans des outils comme llama.cpp (répartition par couches) et vLLM (parallélisme tensoriel), pas par un pont matériel, et transite par le PCIe.',
+            a: 'Non. NVIDIA indique que NVLink n\'est pas pris en charge sur la RTX 4090 ([nvidia.com](https://www.nvidia.com/fr-fr/geforce/graphics-cards/40-series/rtx-4090/), lu le 23 décembre 2026). La mise en commun de la VRAM multi-GPU pour l\'inférence de LLM passe par un découpage logiciel dans des outils comme llama.cpp (répartition par couches) et vLLM (parallélisme tensoriel), pas par un pont matériel, et transite par le PCIe.',
           },
           {
             q: 'Un modèle 70B peut-il tourner sur une RTX 4090 en 2 bits ?',
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle alimentation faut-il pour deux RTX 4090 ?',
-            a: 'NVIDIA indique 450 W de puissance graphique totale et 850 W de puissance système minimale pour une RTX 4090, et précise qu\'une puissance supérieure peut être nécessaire selon le système ([nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/), lu le 23 décembre 2026). Pour deux cartes, des guides lus le même jour suggèrent environ 1 000 à 1 600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) conseille aussi de limiter chaque carte à environ 350 à 380 W, ce qui réduit la consommation de pointe. Le dimensionnement de l\'alimentation et les limites de puissance dépendent de l\'ensemble du système. Consultez les spécifications des fabricants de la carte graphique et de l\'alimentation ; cette page ne constitue pas un conseil électrique.',
+            a: 'NVIDIA indique 450 W de puissance graphique totale et 850 W de puissance système minimale pour une RTX 4090, et précise qu\'une puissance supérieure peut être nécessaire selon le système ([nvidia.com](https://www.nvidia.com/fr-fr/geforce/graphics-cards/40-series/rtx-4090/), lu le 23 décembre 2026). Pour deux cartes, des guides lus le même jour suggèrent environ 1 000 à 1 600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) conseille aussi de limiter chaque carte à environ 350 à 380 W, ce qui réduit la consommation de pointe. Le dimensionnement de l\'alimentation et les limites de puissance dépendent de l\'ensemble du système. Consultez les spécifications des fabricants de la carte graphique et de l\'alimentation ; cette page ne constitue pas un conseil électrique.',
           },
           {
             q: 'Quel contexte tient avec un modèle 70B sur deux RTX 4090 ?',
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-ja.webp',
     title: '70Bモデルを動かすための最適なRTX 4090セットアップは?',
     seoTitle: 'RTX 4090：最適モデルと70B構成ガイド2026',
-    metaDescription: 'RTX 4090 1枚（24GB）ではQ4の70Bモデル（約43GB）は収まりません。4090 1枚の最適モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。',
+    metaDescription: 'RTX 4090 1枚（24GB）ではQ4の70Bモデル（約43GB）は収まりません。4090 1枚向けの有力モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -839,9 +839,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>単一のRTX 4090(24GB)ではQ4_K_Mの70Bモデルを収められません。Llama 3.3 70Bのファイルは42.5GBです。</strong>現実的な構成は、RTX 4090を2枚(合計48GB)、4090 1枚でIQ2_XSなどの2ビットファイル(約21GB、品質は低下)、または4090 1枚でCPU/RAMオフロード(低速)の3つです。',
     toc: [
-      { label: 'ベストピック: 2枚のRTX 4090(合計48GB)', anchor: '#best-pick' },
+      { label: 'おすすめの構成: 2枚のRTX 4090(合計48GB)', anchor: '#best-pick' },
       { label: 'デュアルRTX 4090 vs 単一RTX 4090+量子化', anchor: '#comparison' },
-      { label: 'RTX 4090 1枚に最適なモデル', anchor: '#best-model' },
+      { label: 'RTX 4090 1枚におすすめのモデル', anchor: '#best-model' },
       { label: 'よくある質問', anchor: '#faq' },
       { label: '関連記事', anchor: '#related' },
     ],
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'ベストピック: 2枚のRTX 4090(合計48GB)',
+        title: 'おすすめの構成: 2枚のRTX 4090(合計48GB)',
         content: [
           '<strong>70BモデルをQ4_K_M品質で動かす有力なRTX 4090セットアップは、2枚のRTX 4090を組み合わせて48GBのVRAMとし、llama.cppかvLLMで実行することです。</strong>Llama 3.3 70BのQ4_K_Mは、Hugging FaceのbartowskiのGGUFで42.52GBのファイルです(2026年12月23日に読み取り)。48GBならこれを収められ、コンテキストと実行時オーバーヘッド用に約5.5GBの余裕が残ります。',
           'これには2つのPCIe x16スロット(理想的には両方ともx8以上)を備えたマザーボードとケース、そして大型カード2枚分のスペースが必要です。NVIDIAはRTX 4090 1枚について、グラフィックス総消費電力450W、システム最小電源850Wと記載しています([nvidia.com](https://www.nvidia.com/ja-jp/geforce/graphics-cards/40-series/rtx-4090/)、2026年12月23日に読み取り)。同日に読み取った4090 2枚構成のガイドは、約1,000〜1,600Wの電源を挙げています([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal)、[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/)、[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8))。ソフトウェア面では、llama.cppは既定でレイヤーをGPUに分割し(`--split-mode layer`)、`--tensor-split`は各GPUが持つモデルの割合を決めるだけです。本来のテンソル並列モード(`--split-mode tensor`)は、llama.cppのマルチGPUドキュメントで実験的と記されています(2026年12月23日に読み取り)。vLLMは`--tensor-parallel-size 2`でテンソル並列を提供します([vLLMドキュメント](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html)、2026年12月23日に読み取り)。',
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'RTX 4090 1枚に最適なモデル',
+        title: 'RTX 4090 1枚におすすめのモデル',
         content: [
           '<strong>RTX 4090 1枚に適した選択肢は、2ビットに押し込んだ70Bモデルではなく、Q4の最新27B〜35Bクラスのモデルです。</strong>Q4の27B〜32Bモデルは24GBに収まり、コードや数学のタスクでより影響が出る可能性のある2ビット量子化の品質低下も避けられます。結果は状況によって異なります。選定は[2026年版ローカルLLMベスト](/ja/local-llms/best-local-llms-2026)に準拠しています。',
         ],
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'いいえ。モデルを複数のGPUに分割すると収まりますが、通信のオーバーヘッドが加わります。llama.cppの既定のレイヤー分割は、2枚を同時に動かすのではなく、処理を1枚目から次のGPUへ受け渡します。2026年12月23日に読み取った他社ガイドは、RTX 4090 2枚での70B Q4_K_Mについて、毎秒約12〜30トークンという計画用の見積もりを挙げています([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal) 12〜18、[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) 20〜25、[willitrunai](https://willitrunai.com/blog/2x-rtx-4090-llm-guide) 25〜30)。これらは見積もりであり、PromptQuorumの測定値ではありません。',
           },
           {
-            q: 'RTX 4090 1枚に最適なモデルは？',
+            q: 'RTX 4090 1枚におすすめのモデルは？',
             a: 'Q4の27B〜35Bクラスのモデルです。Qwen3.8-27Bが総合ベストに挙げられています（Ollamaで18〜19GB。[Atomic Chat](https://atomic.chat/ja/blog/guides/best-local-llms-for-rtx-4090)はAD-Q4_K_MのGGUFで32Kコンテキスト時18,222MiBを計測しており、長いコンテキストでは24GBだと余裕が少ない。ベンダーによる計測で、Atomic Chatはアプリも提供）。Gemma 4 26B-A4B（Q4_K_Mで約17GB）はコンテキストの余裕が大きくなります。どちらも2ビットに押し込んだ70Bモデルのような品質低下を避けられます。',
           },
           {
@@ -987,7 +987,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-ko.webp',
     title: '70B 모델 구동을 위한 최적의 RTX 4090 설정은?',
     seoTitle: 'RTX 4090: 최적 모델과 70B 구성 가이드 2026',
-    metaDescription: 'RTX 4090 한 장(24GB)에는 Q4 70B(약 43GB)가 들어가지 않습니다. 최적 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B, 70B는 4090 두 장이 필요합니다.',
+    metaDescription: 'RTX 4090 한 장(24GB)에는 Q4 70B(약 43GB)가 들어가지 않습니다. 유력한 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B, 70B는 4090 두 장이 필요합니다.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -1002,9 +1002,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>단일 RTX 4090(24GB)에는 Q4_K_M의 70B 모델이 들어가지 않습니다. Llama 3.3 70B 파일은 42.5GB입니다.</strong> 현실적인 구성은 RTX 4090 두 장(합산 48GB), 4090 한 장에 IQ2_XS 같은 2비트 파일(약 21GB, 품질 저하), 또는 4090 한 장에 CPU/RAM 오프로드(더 느림)입니다.',
     toc: [
-      { label: '최적의 선택: 두 대의 RTX 4090(합산 48GB)', anchor: '#best-pick' },
+      { label: '추천 구성: 두 대의 RTX 4090(합산 48GB)', anchor: '#best-pick' },
       { label: '듀얼 RTX 4090 대 단일 RTX 4090 + 양자화', anchor: '#comparison' },
-      { label: 'RTX 4090 한 장을 위한 최적 모델', anchor: '#best-model' },
+      { label: 'RTX 4090 한 장을 위한 추천 모델', anchor: '#best-model' },
       { label: '자주 묻는 질문', anchor: '#faq' },
       { label: '관련 읽을거리', anchor: '#related' },
     ],
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: '최적의 선택: 두 대의 RTX 4090(합산 48GB)',
+        title: '추천 구성: 두 대의 RTX 4090(합산 48GB)',
         content: [
           '<strong>70B 모델을 Q4_K_M 품질로 구동하는 유력한 RTX 4090 설정은 합산 48GB의 VRAM을 제공하는 RTX 4090 두 장을 llama.cpp 또는 vLLM으로 실행하는 것입니다.</strong> Llama 3.3 70B의 Q4_K_M은 Hugging Face의 bartowski GGUF 배포본에서 42.52GB 파일입니다(2026년 12월 23일에 읽음). 48GB면 이를 수용하고, 컨텍스트와 런타임 오버헤드용으로 약 5.5GB의 여유가 남습니다.',
           '이를 위해서는 두 개의 PCIe x16 슬롯(이상적으로는 둘 다 최소 x8 이상)을 갖춘 마더보드와 케이스, 그리고 큰 카드 두 장이 들어갈 공간이 필요합니다. NVIDIA는 RTX 4090 한 장에 대해 총 그래픽 전력 450W, 시스템 최소 전원 850W를 명시합니다([nvidia.com](https://www.nvidia.com/ko-kr/geforce/graphics-cards/40-series/rtx-4090/), 2026년 12월 23일에 읽음). 같은 날 읽은 듀얼 4090 가이드는 약 1,000~1,600W 전원 공급 장치를 제안합니다([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). 소프트웨어 측면에서 llama.cpp는 기본적으로 레이어를 GPU에 나누어 배치하며(`--split-mode layer`), `--tensor-split`은 각 GPU가 담당하는 모델 비율만 정합니다. 진정한 텐서 병렬 모드(`--split-mode tensor`)는 llama.cpp 멀티 GPU 문서에서 실험적으로 표시되어 있습니다(2026년 12월 23일에 읽음). vLLM은 `--tensor-parallel-size 2`로 텐서 병렬을 제공합니다([vLLM 문서](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), 2026년 12월 23일에 읽음).',
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'RTX 4090 한 장을 위한 최적 모델',
+        title: 'RTX 4090 한 장을 위한 추천 모델',
         content: [
           '<strong>RTX 4090 한 장에 좋은 선택은 2비트로 줄인 70B 모델이 아니라 Q4의 최신 27B–35B급 모델입니다.</strong> Q4의 27B–32B 모델은 24GB 안에 들어가며, 코드와 수학 작업에 더 큰 영향을 줄 수 있는 2비트 양자화의 품질 저하를 피할 수 있습니다. 결과는 상황에 따라 다릅니다. 추천은 [2026년 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)을 따릅니다.',
         ],
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-pt.webp',
     title: 'Qual a Melhor Configuração RTX 4090 para Rodar Modelos de 70B?',
     seoTitle: 'RTX 4090: melhor modelo e setup 70B 2026 | Prompt Bites',
-    metaDescription: 'Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~43 GB). Melhores modelos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090.',
+    metaDescription: 'Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~43 GB). Modelos sólidos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -1165,9 +1165,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>Uma única RTX 4090 (24 GB) não comporta um 70B em Q4_K_M: o arquivo do Llama 3.3 70B tem 42,5 GB.</strong> Opções reais: duas RTX 4090 (48 GB), uma 4090 com arquivo de 2 bits IQ2_XS (~21 GB, qualidade menor) ou com offload de CPU/RAM (mais lento).',
     toc: [
-      { label: 'Melhor Escolha: Duas RTX 4090 (48 GB Combinados)', anchor: '#best-pick' },
+      { label: 'Configuração recomendada: Duas RTX 4090 (48 GB combinados)', anchor: '#best-pick' },
       { label: 'RTX 4090 Dupla vs RTX 4090 Única + Quantização', anchor: '#comparison' },
-      { label: 'Melhor modelo para uma única RTX 4090', anchor: '#best-model' },
+      { label: 'Modelo recomendado para uma única RTX 4090', anchor: '#best-model' },
       { label: 'Perguntas Frequentes', anchor: '#faq' },
       { label: 'Leitura Relacionada', anchor: '#related' },
     ],
@@ -1198,7 +1198,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: 'Melhor Escolha: Duas RTX 4090 (48 GB Combinados)',
+        title: 'Configuração recomendada: Duas RTX 4090 (48 GB combinados)',
         content: [
           '<strong>Uma configuração RTX 4090 sólida para rodar um modelo de 70B com qualidade Q4_K_M são duas RTX 4090 combinadas para 48 GB de VRAM, rodadas com llama.cpp ou vLLM.</strong> O Llama 3.3 70B em Q4_K_M é um arquivo de 42,52 GB na publicação GGUF do bartowski no Hugging Face (lido em 23 de dezembro de 2026); 48 GB cobrem isso, com cerca de 5,5 GB de folga para contexto e sobrecarga de execução.',
           'Isso exige uma placa-mãe e um gabinete com dois slots PCIe x16 (idealmente ambos com pelo menos x8) e espaço para duas placas grandes. A NVIDIA informa 450 W de potência gráfica total e 850 W de potência mínima do sistema para uma RTX 4090 ([nvidia.com](https://www.nvidia.com/pt-br/geforce/graphics-cards/40-series/rtx-4090/), lido em 23 de dezembro de 2026); guias de duas 4090 lidos no mesmo dia sugerem fontes de cerca de 1.000 a 1.600 W ([dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal), [InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/), [tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)). No software, o llama.cpp divide as camadas entre as GPUs por padrão (`--split-mode layer`), e `--tensor-split` só define quanto do modelo cada GPU guarda; o modo tensor-parallel de verdade (`--split-mode tensor`) é marcado como experimental na documentação multi-GPU do llama.cpp (lido em 23 de dezembro de 2026). O vLLM oferece paralelismo de tensor com `--tensor-parallel-size 2` ([documentação do vLLM](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html), lida em 23 de dezembro de 2026).',
@@ -1227,7 +1227,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: 'Melhor modelo para uma única RTX 4090',
+        title: 'Modelo recomendado para uma única RTX 4090',
         content: [
           '<strong>Uma boa escolha para uma única RTX 4090 é um modelo atual da classe 27B–35B em Q4, e não um modelo 70B espremido a 2 bits.</strong> Um modelo 27B–32B em Q4 cabe em 24 GB sem a perda de qualidade da quantização de 2 bits, que pode afetar mais o código e a matemática; os resultados variam. As escolhas seguem [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026).',
         ],
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-rtx-4090-setup-70b-models-overview-hero-zh.webp',
     title: '运行 70B 模型的最佳 RTX 4090 配置是什么？',
     seoTitle: 'RTX 4090：最佳模型与70B配置指南2026',
-    metaDescription: '单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 43GB）。单卡 4090 的最佳模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。',
+    metaDescription: '单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 43GB）。单卡 4090 的有力模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。',
     publishDate: '2026-07-14',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
@@ -1328,9 +1328,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     is_living_page: false,
     leadAnswerBlock: '<strong>单张 RTX 4090（24 GB）装不下 Q4_K_M 的 70B 模型：Llama 3.3 70B 的文件为 42.5 GB。</strong>现实可行的配置有：两张 RTX 4090（合计 48 GB）、单张 4090 搭配 IQ2_XS 等 2 比特文件（约 21 GB，质量下降），或单张 4090 搭配 CPU/内存卸载（更慢）。',
     toc: [
-      { label: '最佳选择：两张 RTX 4090（合计 48 GB）', anchor: '#best-pick' },
+      { label: '推荐配置：两张 RTX 4090（合计 48 GB）', anchor: '#best-pick' },
       { label: '双 RTX 4090 对比 单张 RTX 4090 + 量化', anchor: '#comparison' },
-      { label: '单张 RTX 4090 的最佳模型', anchor: '#best-model' },
+      { label: '单张 RTX 4090 的推荐模型', anchor: '#best-model' },
       { label: '常见问题', anchor: '#faq' },
       { label: '相关阅读', anchor: '#related' },
     ],
@@ -1361,10 +1361,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestPick: {
         id: 'best-pick',
-        title: '最佳选择：两张 RTX 4090（合计 48 GB）',
+        title: '推荐配置：两张 RTX 4090（合计 48 GB）',
         content: [
           '<strong>以 Q4_K_M 质量运行 70B 模型的有力 RTX 4090 配置是两张 RTX 4090 合计提供 48 GB 显存，并通过 llama.cpp 或 vLLM 运行。</strong>Llama 3.3 70B 的 Q4_K_M 在 Hugging Face 上 bartowski 的 GGUF 发布中是 42.52 GB 的文件（2026年12月23日读取）；48 GB 可以容纳，并留出约 5.5 GB 给上下文和运行时开销。',
-          '这需要一块具备两个 PCIe x16 插槽的主板和机箱（理想情况下两个插槽都至少是 x8），并有足够空间容纳两张大型显卡。NVIDIA 给出单张 RTX 4090 的总显卡功耗为 450 W，系统最低功率为 850 W（[nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)，2026年12月23日读取）；同日读取的双 4090 指南建议使用大约 1,000 至 1,600 W 的电源（[dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal)、[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/)、[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)）。软件方面，llama.cpp 默认按层把模型分到各 GPU（`--split-mode layer`），`--tensor-split` 只设置每张 GPU 承载模型的比例；它真正的张量并行模式（`--split-mode tensor`）在 llama.cpp 多 GPU 文档中标为实验性（2026年12月23日读取）。vLLM 通过 `--tensor-parallel-size 2` 提供张量并行（[vLLM 文档](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html)，2026年12月23日读取）。',
+          '这需要一块具备两个 PCIe x16 插槽的主板和机箱（理想情况下两个插槽都至少是 x8），并有足够空间容纳两张大型显卡。NVIDIA 给出单张 RTX 4090 的总显卡功耗为 450 W，系统最低功率为 850 W（[nvidia.com](https://www.nvidia.com/zh-cn/geforce/graphics-cards/40-series/rtx-4090/)，2026年12月23日读取）；同日读取的双 4090 指南建议使用大约 1,000 至 1,600 W 的电源（[dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal)、[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/)、[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)）。软件方面，llama.cpp 默认按层把模型分到各 GPU（`--split-mode layer`），`--tensor-split` 只设置每张 GPU 承载模型的比例；它真正的张量并行模式（`--split-mode tensor`）在 llama.cpp 多 GPU 文档中标为实验性（2026年12月23日读取）。vLLM 通过 `--tensor-parallel-size 2` 提供张量并行（[vLLM 文档](https://docs.vllm.ai/en/stable/serving/parallelism_scaling.html)，2026年12月23日读取）。',
           '如果预算不够买第二张 RTX 4090，单 GPU 的备选方案是 2 比特文件。以 Llama 3.3 70B 为例，IQ2_XS 约 21.1 GB，给上下文留下的空间很小，而 Q2_K 文件为 26.4 GB，装不进 24 GB（bartowski GGUF 文件大小，2026年12月23日读取）。输出质量相比 Q4 明显下降。CPU/内存卸载（将部分层分配到 GPU 和系统内存之间）是另一个单 GPU 选项；可行，但吞吐量会急剧下降，只有个位数的每秒 token 数（[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) 报告为每秒 1-5 个 token）。',
           '上下文同样需要显存。根据 Llama 3.3 70B 的配置（[config.json，Unsloth 镜像](https://huggingface.co/unsloth/Llama-3.3-70B-Instruct/blob/main/config.json)；80 层、8 个 KV 头、头维度 128），PromptQuorum 计算出 FP16 KV 缓存约为每个 token 0.33 MB，即 8,000 个 token 约 2.6 GB。因此，两张 RTX 4090 在装入 42.5 GB 模型后剩余的约 5.5 GB，在计入运行时开销之前，最多只够约 16,000 个 token。',
           '价格：[InsiderLLM 的价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（页面更新于 2026年11月27日，2026年12月23日读取）列出在 eBay 美国售出的二手 RTX 4090 为每张 $2,575-3,010（2026年10月），两张约 $5,150-6,020；[aliteq.com](https://aliteq.com/rtx-4090-price)（2026年12月23日发布）给出 2026年12月18日二手在售价格的平均值为 $3,387，两张约 $6,770。两张二手 RTX 3090 是通往 48 GB 的更便宜路线，在 InsiderLLM 2026年11月的数据中每张 $1,500-1,725，两张约 $3,000-3,450。这些数字来自第三方追踪，PromptQuorum 并未实测；各国价格可能不同。',
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       bestModels: {
         id: 'best-model',
-        title: '单张 RTX 4090 的最佳模型',
+        title: '单张 RTX 4090 的推荐模型',
         content: [
           '<strong>单张 RTX 4090 的不错选择是 Q4 的新一代 27B–35B 级模型，而不是压到 2 比特的 70B 模型。</strong>Q4 的 27B–32B 模型可放进 24 GB，且避免了 2 比特量化带来的质量下降（可能对代码和数学任务影响更大）；结果因情况而异。推荐依据[2026 年最佳本地 LLM](/zh/local-llms/best-local-llms-2026)。',
         ],
@@ -1418,7 +1418,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'NVLink 能合并两张 RTX 4090 的显存吗？',
-            a: '不能。NVIDIA 将 RTX 4090 列为不支持 NVLink（[nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)，2026年12月23日读取）。LLM 推理的多 GPU 显存汇聚依靠 llama.cpp（按层拆分）、vLLM（张量并行）等工具的软件级拆分，而非硬件桥接，数据经由 PCIe 传输。',
+            a: '不能。NVIDIA 将 RTX 4090 列为不支持 NVLink（[nvidia.com](https://www.nvidia.com/zh-cn/geforce/graphics-cards/40-series/rtx-4090/)，2026年12月23日读取）。LLM 推理的多 GPU 显存汇聚依靠 llama.cpp（按层拆分）、vLLM（张量并行）等工具的软件级拆分，而非硬件桥接，数据经由 PCIe 传输。',
           },
           {
             q: '单张 RTX 4090 能以 2 比特运行 70B 模型吗？',
@@ -1430,10 +1430,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '双 GPU 推理会让每秒 token 数翻倍吗？',
-            a: '不会。把模型拆分到多张 GPU 能让它装得下，但会增加通信开销，而且 llama.cpp 默认的按层拆分是把工作从一张 GPU 传给下一张，而不是两张同时运行。2026年12月23日读取的同类指南给出的规划估算是：两张 RTX 4090 运行 70B Q4_K_M 约 12-30 tokens/s（[dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal) 12-18，[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) 20-25，[willitrunai](https://willitrunai.com/blog/2x-rtx-4090-llm-guide) 25-30）；这些是估算，不是 PromptQuorum 的实测。',
+            a: '不会。把模型拆分到多张 GPU 能让它装得下，但会增加通信开销，而且 llama.cpp 默认的按层拆分是把工作从一张 GPU 传给下一张，而不是两张同时运行。2026年12月23日读取的同类指南给出的规划估算是：两张 RTX 4090 运行 70B Q4_K_M 约 12-30 tokens/s（[dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal) 12-18，[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/) 20-25，[willitrunai](https://willitrunai.com/blog/2x-rtx-4090-llm-guide) 25-30）；这些是估算，不是 PromptQuorum 的实测。价格以美元计；各国价格可能不同。',
           },
           {
-            q: '单张 RTX 4090 的最佳模型是什么？',
+            q: '单张 RTX 4090 的推荐模型是什么？',
             a: 'Q4 的 27B–35B 级模型。Qwen3.8-27B 被列为综合最佳（Ollama 上 18-19 GB；[Atomic Chat](https://atomic.chat/blog/guides/best-local-llms-for-rtx-4090) 使用 AD-Q4_K_M GGUF 实测 32K 上下文占用 18,222 MiB，因此长上下文时 24 GB 较紧张；厂商自测，Atomic Chat 也提供应用），Gemma 4 26B-A4B（Q4_K_M 约 17 GB）为上下文留出更多空间。两者都避免了压到 2 比特的 70B 模型带来的质量损失。',
           },
           {
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '两张 RTX 4090 需要多大功率的电源？',
-            a: 'NVIDIA 给出单张 RTX 4090 的总显卡功耗为 450 W，系统最低功率为 850 W，并说明视系统配置可能需要更高功率（[nvidia.com](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)，2026年12月23日读取）。对于两张显卡，同日读取的指南建议约 1,000-1,600 W（[dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal)、[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/)、[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)）。[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) 还建议把每张显卡限制在约 350-380 W，以降低峰值功耗。电源功率选择和功耗限制取决于整个系统。请查阅显卡和电源制造商的规格；本页不构成电气方面的建议。',
+            a: 'NVIDIA 给出单张 RTX 4090 的总显卡功耗为 450 W，系统最低功率为 850 W，并说明视系统配置可能需要更高功率（[nvidia.com](https://www.nvidia.com/zh-cn/geforce/graphics-cards/40-series/rtx-4090/)，2026年12月23日读取）。对于两张显卡，同日读取的指南建议约 1,000-1,600 W（[dev.to](https://dev.to/thurmon_demich/best-gpu-for-llama-70b-in-2026-48gb-vram-required-3jal)、[InsiderLLM](https://insiderllm.com/guides/running-70b-models-locally-vram-guide/)、[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8)）。[tilnote](https://tilnote.io/pages/69fac79761d4abc7e5be03f8) 还建议把每张显卡限制在约 350-380 W，以降低峰值功耗。电源功率选择和功耗限制取决于整个系统。请查阅显卡和电源制造商的规格；本页不构成电气方面的建议。',
           },
           {
             q: '两张 RTX 4090 运行 70B 模型时能放下多长的上下文？',
@@ -1454,7 +1454,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '两张 RTX 4090 与两张 RTX 3090 的价格相比如何？',
-            a: '[InsiderLLM 的价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（页面更新于 2026年11月27日）列出在 eBay 美国售出的二手 RTX 4090 为 2026年10月每张 $2,575-3,010，两张约 $5,150-6,020；[aliteq.com](https://aliteq.com/rtx-4090-price) 给出 2026年12月18日二手在售价格的平均值为 $3,387，两张约 $6,770。两张二手 RTX 3090 每张 $1,500-1,725（InsiderLLM，2026年11月），合计约 $3,000-3,450，同样提供 48 GB。这些是 2026年12月23日读取的第三方数字，不是 PromptQuorum 的实测。',
+            a: '[InsiderLLM 的价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（页面更新于 2026年11月27日）列出在 eBay 美国售出的二手 RTX 4090 为 2026年10月每张 $2,575-3,010，两张约 $5,150-6,020；[aliteq.com](https://aliteq.com/rtx-4090-price) 给出 2026年12月18日二手在售价格的平均值为 $3,387，两张约 $6,770。两张二手 RTX 3090 每张 $1,500-1,725（InsiderLLM，2026年11月），合计约 $3,000-3,450，同样提供 48 GB。这些是 2026年12月23日读取的第三方数字，不是 PromptQuorum 的实测。价格以美元计；各国价格可能不同。',
           },
         ],
       },
