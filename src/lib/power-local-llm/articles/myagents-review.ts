@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Get MyAgents',
-        content: '**MyAgents installs with a single downloaded installer on both supported operating systems** — a DMG on macOS and an EXE installer on Windows — per the v0.6.1 release assets, checked 2026-12-12.',
+        content: '**MyAgents installs with a single downloaded installer on both supported operating systems** — a DMG on macOS and an EXE installer on Windows — per the v0.6.1 release assets, read on 12 December 2026.',
         columns: ['Platform', 'How to get it'],
         rows: [
           { 'Platform': 'macOS (Apple Silicon or Intel)', 'How to get it': 'DMG from [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': 'Website', 'How to get it': '[myagents.io](https://myagents.io)' },
           { 'Platform': 'Source code (GitHub)', 'How to get it': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'The current version is **0.6.1**, per [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), checked 2026-12-12. No separate privacy-policy, terms, or company page distinct from the main site was found as of this check — see Privacy and Data Handling below.',
+        note: 'The current version is **0.6.1**, per [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), read on 12 December 2026. No separate privacy-policy, terms, or company page distinct from the main site was found as of that read — see Privacy and Data Handling below.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README (English)', description: 'Official English translation describing the workbench, runtimes, Task system, Channel IM, AgentNet, and Space features.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents Providers, Models, and Runtimes Guide', description: 'Bundled in-app documentation listing supported providers (Anthropic, Codex, Grok/xAI, Google Antigravity, generic API-key) and runtimes (Claude Agent SDK, DeepSeek Harness, system CLIs).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents Licensing Overview', description: 'Explains the Apache-2.0 license, third-party materials and trademark limits.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Confirms the current version (0.6.1), release assets per platform, and release history, checked 2026-12-12.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Confirms the current version (0.6.1), release assets per platform, and release history, read on 12 December 2026.' },
         ],
       },
       relatedReading: {
@@ -325,7 +325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'MyAgents bekommen',
-        content: '**MyAgents wird auf beiden unterstützten Betriebssystemen mit einem einzigen heruntergeladenen Installer installiert** — einer DMG unter macOS und einem EXE-Installer unter Windows, laut den v0.6.1-Release-Assets, geprüft am 12.12.2026.',
+        content: '**MyAgents wird auf beiden unterstützten Betriebssystemen mit einem einzigen heruntergeladenen Installer installiert** — einer DMG unter macOS und einem EXE-Installer unter Windows, laut den v0.6.1-Release-Assets, gelesen am 12. Dezember 2026.',
         columns: ['Plattform', 'So bekommen Sie es'],
         rows: [
           { 'Plattform': 'macOS (Apple Silicon oder Intel)', 'So bekommen Sie es': 'DMG aus den [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': 'Website', 'So bekommen Sie es': '[myagents.io](https://myagents.io)' },
           { 'Plattform': 'Quellcode (GitHub)', 'So bekommen Sie es': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'Die aktuelle Version ist **0.6.1**, laut [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), geprüft am 12.12.2026. Zum Zeitpunkt dieser Prüfung wurde keine eigene Datenschutzerklärung, keine Nutzungsbedingungen und keine Firmenseite getrennt von der Hauptseite gefunden — siehe Datenschutz und Datenverarbeitung unten.',
+        note: 'Die aktuelle Version ist **0.6.1**, laut [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), gelesen am 12. Dezember 2026. Zum Zeitpunkt dieser Lektüre wurde keine eigene Datenschutzerklärung, keine Nutzungsbedingungen und keine Firmenseite getrennt von der Hauptseite gefunden — siehe Datenschutz und Datenverarbeitung unten.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README (Englisch)', description: 'Offizielle englische Übersetzung, die den Arbeitsbereich, Runtimes, das Aufgabensystem, Channel-IM, AgentNet und Space-Funktionen beschreibt.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents-Leitfaden zu Providern, Modellen und Runtimes', description: 'Mitgelieferte In-App-Dokumentation mit unterstützten Providern (Anthropic, Codex, Grok/xAI, Google Antigravity, generischer API-Schlüssel) und Runtimes (Claude Agent SDK, DeepSeek Harness, System-CLIs).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents-Lizenzübersicht', description: 'Erläutert die Apache-2.0-Lizenz, Drittkomponenten und Markenrechte.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Bestätigt die aktuelle Version (0.6.1), die Release-Assets pro Plattform und die Release-Historie, geprüft am 12.12.2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: 'Bestätigt die aktuelle Version (0.6.1), die Release-Assets pro Plattform und die Release-Historie, gelesen am 12. Dezember 2026.' },
         ],
       },
       relatedReading: {
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Obtenir MyAgents',
-        content: '**MyAgents s\'installe avec un seul installeur téléchargé sur les deux systèmes pris en charge** — un DMG sous macOS et un installeur EXE sous Windows, selon les ressources de la version v0.6.1, vérifié le 12/12/2026.',
+        content: '**MyAgents s\'installe avec un seul installeur téléchargé sur les deux systèmes pris en charge** — un DMG sous macOS et un installeur EXE sous Windows, selon les ressources de la version v0.6.1, lu le 12 décembre 2026.',
         columns: ['Plateforme', 'Comment l\'obtenir'],
         rows: [
           { 'Plateforme': 'macOS (Apple Silicon ou Intel)', 'Comment l\'obtenir': 'DMG depuis les [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': 'Site web', 'Comment l\'obtenir': '[myagents.io](https://myagents.io)' },
           { 'Plateforme': 'Code source (GitHub)', 'Comment l\'obtenir': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'La version actuelle est **0.6.1**, selon [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), vérifié le 12/12/2026. Aucune politique de confidentialité, conditions d\'utilisation ou page d\'entreprise distincte du site principal n\'a été trouvée au moment de cette vérification — voir Confidentialité et traitement des données ci-dessous.',
+        note: 'La version actuelle est **0.6.1**, selon [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), lu le 12 décembre 2026. Aucune politique de confidentialité, conditions d\'utilisation ou page d\'entreprise distincte du site principal n\'a été trouvée au moment de cette lecture — voir Confidentialité et traitement des données ci-dessous.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'README MyAgents (anglais)', description: 'Traduction anglaise officielle décrivant l\'espace de travail, les runtimes, le système de tâches, le Channel IM, AgentNet et les fonctionnalités Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'Guide MyAgents sur les fournisseurs, modèles et runtimes', description: 'Documentation intégrée fournie listant les fournisseurs pris en charge (Anthropic, Codex, Grok/xAI, Google Antigravity, clé API générique) et les runtimes (Claude Agent SDK, DeepSeek Harness, CLI système).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'Aperçu des licences MyAgents', description: 'Explique la licence Apache-2.0, les composants tiers et les limites liées à la marque.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirme la version actuelle (0.6.1), les ressources de version par plateforme et l\'historique des versions, vérifié le 12/12/2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirme la version actuelle (0.6.1), les ressources de version par plateforme et l\'historique des versions, lu le 12 décembre 2026.' },
         ],
       },
       relatedReading: {
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Obtener MyAgents',
-        content: '**MyAgents se instala con un único instalador descargado en ambos sistemas operativos compatibles** — un DMG en macOS y un instalador EXE en Windows, según los recursos de la versión v0.6.1, verificado el 12/12/2026.',
+        content: '**MyAgents se instala con un único instalador descargado en ambos sistemas operativos compatibles** — un DMG en macOS y un instalador EXE en Windows, según los recursos de la versión v0.6.1, leído el 12 de diciembre de 2026.',
         columns: ['Plataforma', 'Cómo obtenerlo'],
         rows: [
           { 'Plataforma': 'macOS (Apple Silicon o Intel)', 'Cómo obtenerlo': 'DMG desde [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Sitio web', 'Cómo obtenerlo': '[myagents.io](https://myagents.io)' },
           { 'Plataforma': 'Código fuente (GitHub)', 'Cómo obtenerlo': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'La versión actual es **0.6.1**, según [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), verificado el 12/12/2026. No se encontró una política de privacidad, términos o página de empresa separada del sitio principal al momento de esta verificación — ver Privacidad y manejo de datos más abajo.',
+        note: 'La versión actual es **0.6.1**, según [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), leído el 12 de diciembre de 2026. No se encontró una política de privacidad, términos o página de empresa separada del sitio principal al momento de esta lectura — ver Privacidad y manejo de datos más abajo.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'README de MyAgents (inglés)', description: 'Traducción oficial al inglés que describe el espacio de trabajo, los runtimes, el sistema de tareas, Channel IM, AgentNet y las funciones de Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'Guía de MyAgents sobre proveedores, modelos y runtimes', description: 'Documentación integrada incluida con los proveedores compatibles (Anthropic, Codex, Grok/xAI, Google Antigravity, clave API genérica) y los runtimes (Claude Agent SDK, DeepSeek Harness, CLI del sistema).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'Resumen de licencias de MyAgents', description: 'Explica la licencia Apache-2.0, los componentes de terceros y los límites de marca.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirma la versión actual (0.6.1), los recursos de versión por plataforma y el historial de versiones, verificado el 12/12/2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases de MyAgents', description: 'Confirma la versión actual (0.6.1), los recursos de versión por plataforma y el historial de versiones, leído el 12 de diciembre de 2026.' },
         ],
       },
       relatedReading: {
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'MyAgentsの入手方法',
-        content: '**MyAgentsは対応する両方のOSで単一のダウンロードインストーラでインストールできます**——macOSではDMG、WindowsではEXEインストーラです。v0.6.1のリリースアセットに基づき、2026年12月12日時点で確認。',
+        content: '**MyAgentsは対応する両方のOSで単一のダウンロードインストーラでインストールできます**——macOSではDMG、WindowsではEXEインストーラです。v0.6.1のリリースアセットに基づき、2026年12月12日に読み取り。',
         columns: ['プラットフォーム', '入手方法'],
         rows: [
           { 'プラットフォーム': 'macOS（Apple SiliconまたはIntel）', '入手方法': '[GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)からDMG' },
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': '公式サイト', '入手方法': '[myagents.io](https://myagents.io)' },
           { 'プラットフォーム': 'ソースコード（GitHub）', '入手方法': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: '現行バージョンは**0.6.1**、[github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)より、2026年12月12日時点で確認。本確認時点で、メインサイトとは別のプライバシーポリシー、利用規約、企業ページは見つかっていません——下記のプライバシーとデータの取り扱いを参照してください。',
+        note: '現行バージョンは**0.6.1**、[github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)より、2026年12月12日に読み取り。この読み取り時点で、メインサイトとは別のプライバシーポリシー、利用規約、企業ページは見つかっていません——下記のプライバシーとデータの取り扱いを参照してください。',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README（英語）', description: '作業台、ランタイム、タスクシステム、Channel IM、AgentNet、Space機能を説明する公式英語訳。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgentsのプロバイダー・モデル・ランタイムガイド', description: '対応プロバイダー（Anthropic、Codex、Grok／xAI、Google Antigravity、汎用APIキー）とランタイム（Claude Agent SDK、DeepSeek Harness、システムCLI）を列挙した同梱のアプリ内ドキュメント。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgentsライセンス概要', description: 'Apache-2.0ライセンス、サードパーティ素材、商標の制限を説明する。' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '現行バージョン（0.6.1）、プラットフォームごとのリリースアセット、リリース履歴を確認。2026年12月12日時点。' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '現行バージョン（0.6.1）、プラットフォームごとのリリースアセット、リリース履歴を確認（2026年12月12日に読み取り）。' },
         ],
       },
       relatedReading: {
@@ -1051,11 +1051,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'MyAgents',
     title: 'MyAgents 点评：桌面端 Agent 工作台与任务系统',
     seoTitle: 'MyAgents 点评：桌面 Agent 与任务系统',
-    intro: 'MyAgents（[myagents.io](https://myagents.io)，源代码见 [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)）是一款面向 macOS 和 Windows 的免费开源（Apache-2.0）、本地优先的桌面应用，自我定位为"Agent 工作台与任务系统"。它通过内置的 Claude Agent SDK、内置的"DeepSeek Harness"以及托管的 Codex Runtime 等多种 Runtime 运行 Agent 会话，并用云端 AI 订阅或用户自己的 API 密钥完成认证；可调度周期性或条件触发的 Agent 任务；可将 Agent 连接到飞书、钉钉、Telegram 等消息应用；还能将用户自己的多台电脑连成点对点的"AgentNet"，让一台机器上的 Agent 把工作交接给另一台机器。本评测涵盖 MyAgents 实际能做什么、其 Runtime、任务系统与 AgentNet 的工作方式、隐私与数据处理说明、许可证与定价，以及它与其他桌面 Agent 工具相比处于什么位置。',
+    intro: 'MyAgents（[myagents.io](https://myagents.io)，源代码见 [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)）是一款面向 macOS 和 Windows 的免费开源（Apache-2.0）、本地优先的桌面应用，自我定位为"Agent 工作台与任务系统"。它通过内置的 Claude Agent SDK、内置的"DeepSeek Harness"以及托管的 Codex Runtime 等多种 Runtime 运行 Agent 会话，并用云端 AI 订阅或用户自己的 API 密钥完成认证；可调度周期性或条件触发的 Agent 任务；可将 Agent 连接到飞书、钉钉、Telegram 等消息应用；还能将用户自己的多台电脑连成点对点的"AgentNet"，让一台机器上的 Agent 把工作交接给另一台机器。本点评涵盖 MyAgents 实际能做什么、其 Runtime、任务系统与 AgentNet 的工作方式、隐私与数据处理说明、许可证与定价，以及它与其他桌面 Agent 工具相比处于什么位置。',
     metaDescription: 'MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，经 AgentNet 连接电脑。',
     readTime: '阅读约9分钟',
     targetKeywords: [
       'MyAgents 评测',
+      'MyAgents 点评',
       'MyAgents AI',
       'MyAgents Agent 工作台',
       '桌面 AI Agent 任务调度',
@@ -1133,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: '获取 MyAgents',
-        content: '**MyAgents 在两个受支持的操作系统上都只需下载单个安装包即可安装**——macOS 为 DMG，Windows 为 EXE 安装程序；依据 v0.6.1 发行版的资源文件，核查于 2026 年 12 月 12 日。',
+        content: '**MyAgents 在两个受支持的操作系统上都只需下载单个安装包即可安装**——macOS 为 DMG，Windows 为 EXE 安装程序；依据 v0.6.1 发行版的资源文件，阅读于 2026 年 12 月 12 日。',
         columns: ['平台', '获取方式'],
         rows: [
           { '平台': 'macOS（Apple Silicon 或 Intel）', '获取方式': '来自 [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases) 的 DMG' },
@@ -1141,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '官方网站', '获取方式': '[myagents.io](https://myagents.io)' },
           { '平台': '源代码（GitHub）', '获取方式': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: '当前版本为 **0.6.1**，依据 [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)，核查于 2026 年 12 月 12 日。截至本次核查，未发现与主站点分开的隐私政策、条款或公司页面——详见下方隐私与数据处理部分。',
+        note: '当前版本为 **0.6.1**，依据 [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)，阅读于 2026 年 12 月 12 日。截至该次阅读，未发现与主站点分开的隐私政策、条款或公司页面——详见下方隐私与数据处理部分。',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1149,12 +1150,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'MyAgents 自己的宣传文案和 README 将其描述为"本地优先"：应用本身以及用户的文件、环境和任务历史应保留在用户自己的电脑上，不需要由 MyAgents 运营的服务器。',
         items: [
           '[README](https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md) 明确说明"不需要服务器"，数据、环境和 Agent 执行都运行在用户已有的电脑上',
-          'AgentNet 用于在用户自己的设备之间交接工作，据称其传输的任务内容与结果采用端到端加密——本评测无法仅凭查阅到的文档独立验证该加密的具体实现',
+          'AgentNet 用于在用户自己的设备之间交接工作，据称其传输的任务内容与结果采用端到端加密——本点评无法仅凭查阅到的文档独立验证该加密的具体实现',
           'MyAgents 本身不进行任何模型推理，因此一次对话的内容、Agent 读取的文件，或一个 Task 的结果，对于该会话所配置使用的云端 Provider（Anthropic、OpenAI／Codex、xAI／Grok 或 Google Antigravity）而言是可见的，并依据该 Provider 自身的隐私政策处理——MyAgents 的"本地优先"说法适用于应用本身及其自有数据，而不适用于所选云端 Provider 对请求的处理方式',
           'Channel IM 集成（飞书、钉钉、Telegram）意味着发往或来自 Agent 的消息也会经过相应的消息平台，并受该平台自身条款约束',
           '截至本次核查，未发现与主站点（单页应用）分开的专门隐私政策页面、条款页面或公司／关于页面，即便直接查阅了网站的原始 HTML 和 JSON-LD 也是如此',
         ],
-        note: '本评测无法从任何已查阅的页面或仓库文件中确认 MyAgents 背后的公司名称、注册地址或司法管辖区——仅发现许可证文档中的个人 GitHub 账号"hAcKlyc"和联系邮箱 myagents.io@gmail.com。',
+        note: '本点评无法从任何已查阅的页面或仓库文件中确认 MyAgents 背后的公司名称、注册地址或司法管辖区——仅发现许可证文档中的个人 GitHub 账号"hAcKlyc"和联系邮箱 myagents.io@gmail.com。',
       },
       pricingLicense: {
         id: 'myagents-pricing-license',
@@ -1166,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LICENSING.md](https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md) 说明，个人和组织在遵守 Apache-2.0 条款的前提下，可以使用、修改、分发、嵌入和托管 MyAgents（包括商业用途）；第三方组件仍适用各自的许可证，该许可证也不授予 MyAgents 名称或 Logo 的使用权（[TRADEMARKS.md](https://github.com/hAcKlyc/MyAgents/blob/main/TRADEMARKS.md)）',
           '运行 Agent 会话仍需承担 MyAgents 之外所选 AI 订阅或 API 密钥本身的费用——MyAgents 不对该使用量计费或计量',
         ],
-        note: '本评测核查范围内，没有任何地方给出公司名称、注册地址或总部所在地——只有 GitHub 账号"hAcKlyc"和 myagents.io 网站，没有单独的"关于我们"或公司页面。',
+        note: '本点评核查范围内，没有任何地方给出公司名称、注册地址或总部所在地——只有 GitHub 账号"hAcKlyc"和 myagents.io 网站，没有单独的"关于我们"或公司页面。',
       },
       whoShouldUse: {
         id: 'who-should-use-myagents',
@@ -1189,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '你需要 Agent Runtime 完全在自己的硬件上运行模型——MyAgents 在任何环节都不进行本地模型推理；可参阅下方的 [Askimo](https://askimo.chat) 或 [Goose](https://block.github.io/goose/)，它们提供有文档记载的本地模型路径',
               '你需要产品背后明确记载的公司、支持联系方式或法律管辖区域——截至本次核查均未公开',
               '你现在就需要官方支持的 Linux 版本——尽管源代码仓库中存在 Linux 构建脚本，但目前仅发布了 macOS 和 Windows 安装程序',
-              '在依赖 AgentNet 处理敏感的跨设备工作之前，你希望其端到端加密的说法经过独立审计——本评测无法验证其实现是否超出了项目自身的描述',
+              '在依赖 AgentNet 处理敏感的跨设备工作之前，你希望其端到端加密的说法经过独立审计——本点评无法验证其实现是否超出了项目自身的描述',
             ],
           },
         ],
@@ -1211,8 +1212,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'MyAgents 会在本地运行 AI 模型吗？', a: '不会。MyAgents 文档中列出的每一种 Runtime 和 Provider（Claude Agent SDK、Codex、DeepSeek Harness，以及 Anthropic／OpenAI／Grok／Antigravity 各 Provider）都调用云端订阅或 API 密钥。在已核查的范围内，没有提到 Ollama、LM Studio 或其他任何自托管模型后端。' },
           { q: 'MyAgents 可以免费使用吗？', a: '可以。依据网站自身的 JSON-LD 定价数据（价格"0"美元），在已核查的范围内也未发现任何付费应用层级。自 0.6.0 版本起，MyAgents 自有代码采用 Apache-2.0 许可，允许商业使用；此前的版本以 AGPL-3.0 发布。' },
-          { q: 'MyAgents 支持 Linux 吗？', a: '截至本评测，官方尚未支持。GitHub 上的 v0.6.1 发行版仅提供 macOS 的 DMG 和 Windows 的 EXE 安装程序；源代码仓库中存在 build_linux.sh 脚本，但并未发布 Linux 构建产物。' },
-          { q: 'AgentNet 是什么？', a: 'AgentNet 是 MyAgents 的一项功能，用于在同一账号下连接用户自己的多台电脑，使 Agent 之间可以互相交接工作、文件和上下文。README 将这部分流量描述为端到端加密，并说明无需任何由 MyAgents 运营的服务器；本评测无法独立验证该加密的具体实现。' },
+          { q: 'MyAgents 支持 Linux 吗？', a: '截至本点评，官方尚未支持。GitHub 上的 v0.6.1 发行版仅提供 macOS 的 DMG 和 Windows 的 EXE 安装程序；源代码仓库中存在 build_linux.sh 脚本，但并未发布 Linux 构建产物。' },
+          { q: 'AgentNet 是什么？', a: 'AgentNet 是 MyAgents 的一项功能，用于在同一账号下连接用户自己的多台电脑，使 Agent 之间可以互相交接工作、文件和上下文。README 将这部分流量描述为端到端加密，并说明无需任何由 MyAgents 运营的服务器；本点评无法独立验证该加密的具体实现。' },
           { q: 'MyAgents 和 DeepSeek Harness 是一回事吗？', a: '不是。"DeepSeek Harness"是 MyAgents 内置的三种 Agent Runtime 之一，另外两种是 Claude Agent SDK 和托管的 Codex Runtime。尽管名字如此，随附文档说明它适用于当前激活 Provider 的模型，并不限于 DeepSeek 模型。' },
         ],
       },
@@ -1225,7 +1226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README（英文）', description: '官方英文译本，描述了工作台、Runtime、任务系统、Channel IM、AgentNet 和 Space 功能。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents Provider、模型与 Runtime 指南', description: '随附的应用内文档，列出受支持的 Provider（Anthropic、Codex、Grok／xAI、Google Antigravity、通用 API 密钥）和 Runtime（Claude Agent SDK、DeepSeek Harness、系统 CLI）。' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents 许可证概览', description: '说明 Apache-2.0 许可证、第三方材料和商标限制。' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '确认当前版本（0.6.1）、各平台的发行资源和发行历史，核查于 2026 年 12 月 12 日。' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '确认当前版本（0.6.1）、各平台的发行资源和发行历史，阅读于 2026 年 12 月 12 日。' },
         ],
       },
       relatedReading: {
@@ -1335,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'Obter o MyAgents',
-        content: '**O MyAgents se instala com um único instalador baixado nos dois sistemas operacionais suportados** — um DMG no macOS e um instalador EXE no Windows, segundo os ativos da versão v0.6.1, verificado em 12/12/2026.',
+        content: '**O MyAgents se instala com um único instalador baixado nos dois sistemas operacionais suportados** — um DMG no macOS e um instalador EXE no Windows, segundo os ativos da versão v0.6.1, lido em 12 de dezembro de 2026.',
         columns: ['Plataforma', 'Como obter'],
         rows: [
           { 'Plataforma': 'macOS (Apple Silicon ou Intel)', 'Como obter': 'DMG em [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -1343,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': 'Site oficial', 'Como obter': '[myagents.io](https://myagents.io)' },
           { 'Plataforma': 'Código-fonte (GitHub)', 'Como obter': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'A versão atual é a **0.6.1**, segundo [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), verificado em 12/12/2026. Nenhuma política de privacidade, termos ou página de empresa separada do site principal foi encontrada no momento desta verificação — veja Privacidade e tratamento de dados abaixo.',
+        note: 'A versão atual é a **0.6.1**, segundo [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases), lido em 12 de dezembro de 2026. Nenhuma política de privacidade, termos ou página de empresa separada do site principal foi encontrada no momento desta leitura — veja Privacidade e tratamento de dados abaixo.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1427,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'README do MyAgents (inglês)', description: 'Tradução oficial em inglês descrevendo o espaço de trabalho, os runtimes, o sistema de tarefas, o Channel IM, o AgentNet e os recursos de Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'Guia de provedores, modelos e runtimes do MyAgents', description: 'Documentação integrada incluída, listando provedores suportados (Anthropic, Codex, Grok/xAI, Google Antigravity, chave de API genérica) e runtimes (Claude Agent SDK, DeepSeek Harness, CLIs do sistema).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'Visão geral de licenciamento do MyAgents', description: 'Explica a licença Apache-2.0, os componentes de terceiros e os limites de marca.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases do MyAgents', description: 'Confirma a versão atual (0.6.1), os ativos de release por plataforma e o histórico de releases, verificado em 12/12/2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'GitHub Releases do MyAgents', description: 'Confirma a versão atual (0.6.1), os ativos de release por plataforma e o histórico de releases, lido em 12 de dezembro de 2026.' },
         ],
       },
       relatedReading: {
@@ -1537,7 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'الحصول على MyAgents',
-        content: '**يُثبَّت MyAgents بمثبّت واحد يُنزَّل على كلا نظامي التشغيل المدعومين** — ملف DMG على macOS ومثبّت EXE على Windows، وفقًا لأصول إصدار v0.6.1، تم التحقق منها بتاريخ 12 ديسمبر 2026.',
+        content: '**يُثبَّت MyAgents بمثبّت واحد يُنزَّل على كلا نظامي التشغيل المدعومين** — ملف DMG على macOS ومثبّت EXE على Windows، وفقًا لأصول إصدار v0.6.1، قُرئت في 12 ديسمبر 2026.',
         columns: ['المنصة', 'طريقة الحصول عليه'],
         rows: [
           { 'المنصة': 'macOS (Apple Silicon أو Intel)', 'طريقة الحصول عليه': 'ملف DMG من [GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)' },
@@ -1545,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': 'الموقع الرسمي', 'طريقة الحصول عليه': '[myagents.io](https://myagents.io)' },
           { 'المنصة': 'الكود المصدري (GitHub)', 'طريقة الحصول عليه': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: 'الإصدار الحالي هو **0.6.1**، وفقًا لـ [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)، تم التحقق منها بتاريخ 12 ديسمبر 2026. لم يُعثر على سياسة خصوصية أو شروط أو صفحة شركة منفصلة عن الموقع الرئيسي وقت هذا الفحص — انظر الخصوصية ومعالجة البيانات أدناه.',
+        note: 'الإصدار الحالي هو **0.6.1**، وفقًا لـ [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases)، قُرئت في 12 ديسمبر 2026. لم يُعثر على سياسة خصوصية أو شروط أو صفحة شركة منفصلة عن الموقع الرئيسي وقت هذه القراءة — انظر الخصوصية ومعالجة البيانات أدناه.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1629,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'ملف README الخاص بـ MyAgents (بالإنجليزية)', description: 'ترجمة إنجليزية رسمية تصف بيئة العمل، وبيئات التشغيل، ونظام المهام، وChannel IM، وAgentNet، وميزات Space.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'دليل MyAgents للمزوّدين والنماذج وبيئات التشغيل', description: 'وثائق مضمّنة داخل التطبيق تسرد المزوّدين المدعومين (Anthropic، Codex، Grok/xAI، Google Antigravity، مفتاح API عام) وبيئات التشغيل (Claude Agent SDK، DeepSeek Harness، واجهات سطر أوامر النظام).' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'نظرة عامة على ترخيص MyAgents', description: 'تشرح رخصة Apache-2.0 ومواد الأطراف الثالثة وقيود العلامة التجارية.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'إصدارات MyAgents على GitHub', description: 'تؤكّد الإصدار الحالي (0.6.1)، وأصول الإصدار لكل منصة، وسجل الإصدارات، تم التحقق منها بتاريخ 12 ديسمبر 2026.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'إصدارات MyAgents على GitHub', description: 'تؤكّد الإصدار الحالي (0.6.1)، وأصول الإصدار لكل منصة، وسجل الإصدارات، قُرئت في 12 ديسمبر 2026.' },
         ],
       },
       relatedReading: {
@@ -1739,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       getIt: {
         id: 'get-it',
         title: 'MyAgents 받기',
-        content: '**MyAgents는 지원되는 두 운영체제 모두에서 다운로드한 설치 프로그램 하나로 설치됩니다** — macOS용 DMG와 Windows용 EXE 설치 프로그램이며, v0.6.1 릴리스 자산 기준으로 2026년 12월 12일에 확인했습니다.',
+        content: '**MyAgents는 지원되는 두 운영체제 모두에서 다운로드한 설치 프로그램 하나로 설치됩니다** — macOS용 DMG와 Windows용 EXE 설치 프로그램이며, v0.6.1 릴리스 자산 기준으로 2026년 12월 12일에 읽었습니다.',
         columns: ['플랫폼', '받는 방법'],
         rows: [
           { '플랫폼': 'macOS(Apple Silicon 또는 Intel)', '받는 방법': '[GitHub Releases](https://github.com/hAcKlyc/MyAgents/releases)에서 DMG' },
@@ -1747,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '공식 웹사이트', '받는 방법': '[myagents.io](https://myagents.io)' },
           { '플랫폼': '소스 코드(GitHub)', '받는 방법': '[github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)' },
         ],
-        note: '현재 버전은 **0.6.1**이며, [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases) 기준으로 2026년 12월 12일에 확인했습니다. 이번 확인 시점에서 메인 사이트와 별도인 개인정보 처리방침, 이용약관, 또는 회사 페이지는 발견되지 않았습니다 — 아래 개인정보 및 데이터 처리를 참고하십시오.',
+        note: '현재 버전은 **0.6.1**이며, [github.com/hAcKlyc/MyAgents/releases](https://github.com/hAcKlyc/MyAgents/releases) 기준으로 2026년 12월 12일에 읽었습니다. 이번에 읽은 시점에서 메인 사이트와 별도인 개인정보 처리방침, 이용약관, 또는 회사 페이지는 발견되지 않았습니다 — 아래 개인정보 및 데이터 처리를 참고하십시오.',
       },
       privacy: {
         id: 'myagents-privacy',
@@ -1831,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/README.en.md', title: 'MyAgents README(영문)', description: '워크벤치, 런타임, 태스크 시스템, Channel IM, AgentNet, Space 기능을 설명하는 공식 영문 번역본.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/bundled-skills/myagents-docs/references/models-providers-runtimes.md', title: 'MyAgents 공급자·모델·런타임 가이드', description: '지원되는 공급자(Anthropic, Codex, Grok/xAI, Google Antigravity, 범용 API 키)와 런타임(Claude Agent SDK, DeepSeek Harness, 시스템 CLI)을 나열한 번들 앱 내 문서.' },
           { url: 'https://github.com/hAcKlyc/MyAgents/blob/main/LICENSING.md', title: 'MyAgents 라이선스 개요', description: 'Apache-2.0 라이선스, 서드파티 자료, 상표 제한을 설명합니다.' },
-          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '현재 버전(0.6.1), 플랫폼별 릴리스 자산, 릴리스 이력을 확인합니다. 2026년 12월 12일 확인.' },
+          { url: 'https://github.com/hAcKlyc/MyAgents/releases', title: 'MyAgents GitHub Releases', description: '현재 버전(0.6.1), 플랫폼별 릴리스 자산, 릴리스 이력을 확인합니다. 2026년 12월 12일에 읽음.' },
         ],
       },
       relatedReading: {
