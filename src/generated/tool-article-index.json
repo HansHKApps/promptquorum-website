@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 507,
+    "totalCount": 509,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 140,
+    "totalCount": 141,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 242,
+    "totalCount": 243,
     "capped": true
   },
   "Atomic Chat": {
@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "Atlarix": {
@@ -8796,7 +8796,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Zed": {
@@ -9132,7 +9132,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 41,
+    "totalCount": 42,
     "capped": true
   },
   "MaxKB": {
@@ -10412,7 +10412,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "multica": {
@@ -15624,7 +15624,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 343,
+    "totalCount": 344,
     "capped": true
   },
   "Qdrant": {
@@ -22312,6 +22312,128 @@
     ],
     "totalCount": 2,
     "capped": false
+  },
+  "opcode": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "opcode-review",
+        "title": "opcode Review: Desktop GUI for Claude Code Sessions and Agents",
+        "url": "/power-local-llm/opcode-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Emdash": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "emdash-review",
+        "title": "Emdash Review: Open-Source Desktop App for Parallel Coding Agents",
+        "url": "/power-local-llm/emdash-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "rapr-ai-review",
+        "title": "RAPR AI Review: Local Desktop Command Center for Ollama, Claude and Gemini",
+        "url": "/power-local-llm/rapr-ai-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Sim": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sim-review",
+        "title": "Sim Review: Open-Source AI Agent Workflow Builder You Can Self-Host",
+        "url": "/power-local-llm/sim-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-cpu-only-llm",
+        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
+        "url": "/local-llms/best-cpu-only-llm",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "fastest-local-llms-low-end-pcs",
+        "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
+        "url": "/local-llms/fastest-local-llms-low-end-pcs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kokoro-vs-elevenlabs",
+        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
+        "url": "/power-local-llm/kokoro-vs-elevenlabs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "meetini-review",
+        "title": "Meetini Review: Meeting and Interview Assistant for Mac",
+        "url": "/power-local-llm/meetini-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-ai-courses-certifications-2026",
+        "title": "Best AI Courses and Certifications: 2026 Buying Guide",
+        "url": "/power-local-llm/best-ai-courses-certifications-2026",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "continue-dev-vs-cline-vs-aider-local",
+        "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
+        "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "unstructured-review",
+        "title": "Unstructured Review: Open-Source Document ETL Library for RAG",
+        "url": "/power-local-llm/unstructured-review",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 92,
+    "capped": true
   },
   "Chatwoot": {
     "articles": [
