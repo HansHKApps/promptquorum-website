@@ -131195,5 +131195,88 @@
       "period": "28d"
     },
     "deployedAt": null
+  },
+  {
+    "id": "2074c2da-8b02-4915-9241-bf41081546b2",
+    "slug": "/de/balcony-solar/yuma-balcony-solar",
+    "date": "2026-12-23T11:15:41.438Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Yuma: Unternehmensprofil ([getbaito.com](https://www.getbaito.com/de/orga/yuma-gmbh)) im Balkonsolar-Markt",
+        "new": "Yuma: Unternehmensprofil im Balkonsolar-Markt"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Yuma Balkonkraftwerke: Unternehmensprofil ([getbaito.com](https://www.getbaito.com/de/orga/yuma-gmbh)) und Historie",
+        "new": "Yuma Balkonkraftwerke: Unternehmensprofil und Historie"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Unternehmensprofil ([getbaito.com](https://www.getbaito.com/de/orga/yuma-gmbh)) zu Yuma: Gründungsgeschichte, Eigentümerstruktur, Standort und Produktangebot des Anbieters im Markt für Balkonkraftwerke.",
+        "new": "Unternehmensprofil zu Yuma: Gründungsgeschichte, Eigentümerstruktur, Standort und Produktangebot des Anbieters im Markt für Balkonkraftwerke."
+      }
+    ],
+    "reason": "Bug fix: remove broken markdown link markup from title/seoTitle/metaDescription (rendered as raw text in SERP, tab and hub card); body source link kept",
+    "queries": [
+      "balkonkraftwerk yuma",
+      "getbaito"
+    ],
+    "baseline": {
+      "position": 11.06,
+      "impressions": 402,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9437956c-067b-45df-846f-767548a0835b",
+    "slug": "/ja/balcony-solar/yuma-balcony-solar",
+    "date": "2026-12-23T11:15:41.576Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Yumaのベランダ太陽光企業プロフィール（[getbaito.com](https://www.getbaito.com/de/orga/yuma-gmbh)）",
+        "new": "Yumaのベランダ太陽光企業プロフィール"
+      }
+    ],
+    "reason": "Bug fix: remove broken markdown link markup from title/seoTitle/metaDescription (rendered as raw text in SERP, tab and hub card); body source link kept",
+    "queries": [
+      "yuma solar"
+    ],
+    "baseline": {
+      "position": 4.25,
+      "impressions": 4,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "39fc76fc-8a2d-464d-8fb1-339d20a67d63",
+    "slug": "/ko/balcony-solar/yuma-balcony-solar",
+    "date": "2026-12-23T11:15:41.711Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Yuma 발코니 태양광 기업 프로필 ([getbaito.com](https://www.getbaito.com/de/orga/yuma-gmbh))",
+        "new": "Yuma 발코니 태양광 기업 프로필"
+      }
+    ],
+    "reason": "Bug fix: remove broken markdown link markup from title/seoTitle/metaDescription (rendered as raw text in SERP, tab and hub card); body source link kept",
+    "queries": [
+      "yuma"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
