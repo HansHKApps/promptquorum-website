@@ -2134,6 +2134,11 @@
     "urlSlug": "voiceink-review",
     "url": "/power-local-llm/voiceink-review"
   },
+  "superwhisper": {
+    "cluster": "power-local-llm",
+    "urlSlug": "superwhisper-review",
+    "url": "/power-local-llm/superwhisper-review"
+  },
   "macparakeet": {
     "cluster": "power-local-llm",
     "urlSlug": "macparakeet-review",

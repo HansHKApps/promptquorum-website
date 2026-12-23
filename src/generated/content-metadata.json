@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 581 listed projects."
+          "title": "The 14 categories of the directory, covering 582 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11254,6 +11254,24 @@
       "dateModified": "2026-12-21",
       "lastFactChecked": null,
       "publishDate": "2026-12-21",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "superwhisper-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
       "hasSections": true,
       "langs": [
         "en",
@@ -22747,7 +22765,7 @@
       ]
     },
     "enphase-microinverter-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22762,35 +22780,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-snapshot-en.svg",
-          "title": "Founded 2006 in Fremont, California; NASDAQ-listed (ENPH). A large rooftop-inverter incumbent, not a dedicated balcony-solar company."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-timeline-en.svg",
-          "title": "Both launch dates confirmed directly via Enphase’s own press releases."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-lineup-en.svg",
-          "title": "Configuration as officially described — base kit plus expansion path."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-markets-en.svg",
-          "title": "Only Germany and Belgium were confirmed in this research — a recent, limited entry, not an established balcony-solar footprint."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-position-en.svg",
-          "title": "Enphase’s core business is rooftop residential microinverters; balcony solar is a small, recent extension into a different market segment."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-scale-context-en.svg",
-          "title": "Company-wide shipment figures describe Enphase's rooftop business overall, not a balcony-specific number — shown here for context, not as a balcony-market claim."
-        }
-      ]
+      "images": []
     },
     "yuma-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22808,27 +22801,27 @@
       "images": [
         {
           "url": "/images/yuma-balcony-solar-snapshot-en.svg",
-          "title": "Cologne, Germany; founding year 2020 per a company-profile listing; no external investor round found in the sources checked."
+          "title": "Per Yuma’s press page (read on 23 December 2026): Cologne, founded 2020 by three founders, no investor funding."
         },
         {
           "url": "/images/yuma-balcony-solar-timeline-en.svg",
-          "title": "Founding year from a company-profile listing; Cologne showroom (March 2024) and RheinEnergie cooperation (August 2024) from Solarserver."
+          "title": "Founding year per Yuma; showroom per Solarserver; yuma.fr per pv magazine; TCL partnership per TCL SunPower Global."
         },
         {
           "url": "/images/yuma-balcony-solar-lineup-en.svg",
-          "title": "Yuma sells complete sets built from third-party inverters and batteries, with mounting systems varied by installation surface."
+          "title": "Yuma’s shop sells complete sets under these names; mounting formats vary by installation surface, per yuma.de."
         },
         {
           "url": "/images/yuma-balcony-solar-markets-en.svg",
-          "title": "Germany and Austria confirmed via Yuma's own shipping/support documentation."
+          "title": "Germany, Austria and metropolitan France per Yuma’s shipping pages (read on 23 December 2026)."
         },
         {
           "url": "/images/yuma-balcony-solar-position-en.svg",
-          "title": "Yuma's shop lists components from other companies in this research set (Hoymiles, EcoFlow, Anker SOLIX) rather than offering its own hardware."
+          "title": "Yuma’s shop lists inverters and storage from other brands (Hoymiles, EcoFlow, Anker SOLIX, Jackery) and sells them in sets."
         },
         {
           "url": "/images/yuma-balcony-solar-partners-en.svg",
-          "title": "Named directly on Yuma's own product page — brands whose components Yuma bundles into kits."
+          "title": "Named on yuma.de (read on 23 December 2026); PromptQuorum did not read any supply agreement."
         }
       ]
     },

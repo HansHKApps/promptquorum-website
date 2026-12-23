@@ -915,6 +915,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'docsgpt-review',
   'notely-voice-review',
   'voiceink-review',
+  // Superwhisper review (Overview & Reference, dictation for Mac/Windows/Linux/iOS/Android, local + cloud models) — 2026-12-23
+  'superwhisper-review',
   'macparakeet-review',
   'dicta-actnow-review',
   'murmure-review',
