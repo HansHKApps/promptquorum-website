@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji is an open-source app that translates speech live in both directions for bilingual meetings, using cloud AI providers or, according to the maker, on-device models.** It runs on desktop and in Chrome and Edge. According to the maker, it is free. PromptQuorum has not tested it.',
+      '**Sokuji is an open-source app that translates speech live in both directions for bilingual meetings, using cloud AI providers or, according to the maker, on-device models.** According to the maker, it runs on desktop, Chrome and Edge, and is free. PromptQuorum has not tested it.',
     quickAnswerTop: {
       en: {
         question: 'What is Sokuji and who is it for?',
@@ -55,8 +55,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Licensed under AGPL-3.0; according to the maker the app is free, and on-device models need no account and no API key.',
           'According to the maker, a two-way mode detects which of two chosen languages is spoken and translates in both directions, as a translated voice or as live subtitles.',
-          'Works with cloud providers such as OpenAI, Google Gemini, Soniox, Palabra.ai and Doubao AST 2.0, or with on-device models; cloud use is billed by the provider or from a prepaid Kizuna AI balance.',
-          'The desktop app acts as a virtual microphone on Windows, macOS and Linux; the Chrome and Edge extension works on supported meeting sites; the maker’s download page also lists iOS and Android apps.',
+          'According to the maker, it works with cloud providers such as OpenAI, Google Gemini, Soniox, Palabra.ai and Doubao AST 2.0, or with on-device models; cloud use is billed by the provider or from a prepaid Kizuna AI balance.',
+          'According to the maker, the desktop app acts as a virtual microphone on Windows, macOS and Linux; the Chrome and Edge extension works on supported meeting sites; the maker’s download page also lists iOS and Android apps.',
           'Version 0.59.0 was released on 23 December 2026 and the last commit on the main branch was on 23 December 2026.',
         ],
         updatedDate: '2026-12',
@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The privacy policy, last updated 21 November 2026, lists the exceptions. With a Kizuna AI account, a voice sample recorded for voice cloning passes through the maker’s server on its way to Soniox and is discarded afterwards; the transcript text of a session for which Kizuna AI writes meeting notes passes through its server to OpenAI and is not stored; and a recording that Kizuna AI transcribes in History passes through its server to Soniox and is not stored, although a record of the job is kept for billing. Without an account you use your own key or on-device models. According to the policy, the mobile app uses Soniox through a Kizuna AI account and asks for your permission before it first sends speech.',
           'The “Online” engines in local inference, Edge TTS for speech and Bing Translator, do not run on your computer. According to the maker they are used automatically when no on-device model is ready, or when you choose them, and the text to be spoken or translated is then sent to Microsoft. Other connections that carry no meeting content are model downloads, update checks, latency checks against the Soniox or Qwen service you use, and usage statistics and error reports. The policy lists Soniox regions in the United States, the European Union, Japan and India and says that data may be processed in mainland China if you choose the Beijing region for Qwen or use Volcengine.',
           'Usage statistics and error reports go to PostHog in the United States and, once you sign in, are linked to your account ID, email and name, according to the maker; the policy says there is currently no in-app switch to turn them off. A Kizuna AI account stores an email address, sign-in records, balance and usage, and payment details received from Stripe; the maker states that it does not sell or rent data and does not train models on it.',
-          'The source code of the apps is public on GitHub, so the data flow can be audited; the maker’s account server is not open source.',
+          'According to the maker, the source code of the desktop app and the extension is public on GitHub under AGPL-3.0, so that part of the data flow can be inspected. PromptQuorum found no public source code for the mobile apps or the account server on 23 December 2026 and did not inspect any code; the maker says the account server is not open source.',
         ],
       },
       whoShouldUse: {
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Sokuji free?',
-            a: 'The app is free and open source under AGPL-3.0, according to the maker, and on-device models cost nothing. Cloud providers are billed by the provider when you use your own key. A Kizuna AI account uses a prepaid balance in US dollars; the Commerce Disclosure page lists top-ups of 5 to 100 US dollars, valid for one year, with a refund of unused balance within 14 days, and the terms state a seven-day trial credit. PromptQuorum did not create an account.',
+            a: 'The app is free and open source under AGPL-3.0, according to the maker, and on-device models cost nothing. Cloud providers are billed by the provider when you use your own key. A Kizuna AI account uses a prepaid balance in US dollars; the Commerce Disclosure page and the terms, read on 23 December 2026, list top-ups of 5 to 100 US dollars valid for one year, say that refund requests for unused balance may be submitted within 14 days of purchase and that a processing fee may apply, say that promotional balance is not refundable, and mention a seven-day trial credit. PromptQuorum did not create an account.',
           },
           {
             q: 'Which meeting apps does Sokuji work with?',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji ist eine quelloffene App, die Sprache für zweisprachige Meetings live in beide Richtungen übersetzt, mit Cloud-KI-Anbietern oder laut Hersteller mit Modellen auf dem Gerät.** Sie läuft am Desktop und in Chrome und Edge. Laut Hersteller ist sie kostenlos. PromptQuorum hat sie nicht getestet.',
+      '**Sokuji ist eine quelloffene App, die Sprache für zweisprachige Meetings live in beide Richtungen übersetzt, mit Cloud-KI-Anbietern oder laut Hersteller mit Modellen auf dem Gerät.** Laut Hersteller läuft sie am Desktop und in Chrome und Edge und ist kostenlos. PromptQuorum hat sie nicht getestet.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Sokuji, und für wen ist es gedacht?',
@@ -391,8 +391,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Lizenziert unter AGPL-3.0; laut Hersteller ist die App kostenlos, und Modelle auf dem Gerät brauchen weder Konto noch API-Schlüssel.',
           'Laut Hersteller erkennt ein Zwei-Wege-Modus, welche von zwei gewählten Sprachen gesprochen wird, und übersetzt in beide Richtungen, als übersetzte Stimme oder als Live-Untertitel.',
-          'Funktioniert mit Cloud-Anbietern wie OpenAI, Google Gemini, Soniox, Palabra.ai und Doubao AST 2.0 oder mit Modellen auf dem Gerät; Cloud-Nutzung wird vom Anbieter oder über ein vorausbezahltes Kizuna-AI-Guthaben abgerechnet.',
-          'Die Desktop-App dient unter Windows, macOS und Linux als virtuelles Mikrofon; die Erweiterung für Chrome und Edge funktioniert auf unterstützten Meeting-Seiten; die Download-Seite des Herstellers nennt außerdem Apps für iOS und Android.',
+          'Laut Hersteller funktioniert die App mit Cloud-Anbietern wie OpenAI, Google Gemini, Soniox, Palabra.ai und Doubao AST 2.0 oder mit Modellen auf dem Gerät; Cloud-Nutzung wird vom Anbieter oder über ein vorausbezahltes Kizuna-AI-Guthaben abgerechnet.',
+          'Laut Hersteller dient die Desktop-App unter Windows, macOS und Linux als virtuelles Mikrofon; die Erweiterung für Chrome und Edge funktioniert auf unterstützten Meeting-Seiten; die Download-Seite des Herstellers nennt außerdem Apps für iOS und Android.',
           'Version 0.59.0 erschien am 23. Dezember 2026, der letzte Commit auf dem Hauptzweig stammt vom 23. Dezember 2026.',
         ],
         updatedDate: '2026-12',
@@ -508,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cloud-Anbieter: Die README-Tabelle nennt OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, OpenAI-kompatible Endpunkte (nur Desktop) und ein Kizuna-AI-Konto, und die Website spricht von mehr als zehn Anbietern; Datenschutzerklärung und Release Notes nennen außerdem Qwen LiveTranslate und Gemini Transcribe. Die README führt Stimmklonen für Palabra.ai, Doubao AST 2.0 und Soniox auf.',
           'Audiowerkzeuge: KI-Rauschunterdrückung, Echounterdrückung und eine Durchleitung, um die eigene Stimme mitzuhören.',
           'Oberfläche: 30 Oberflächensprachen, ein einfacher Modus für die Einrichtung und ein erweiterter Modus mit Wellenformanzeige.',
-          'Mobil: Laut App-Store-Eintrag zeigt die iOS-App Live-Untertitel, hat einen Modus für Gespräche vor Ort, kann Untertitel über anderen Apps einblenden und belastet Sitzungen Ihrem Kontoguthaben; PromptQuorum hat sie nicht installiert.',
+          'Mobil: Laut App-Store-Eintrag zeigt die iOS-App Live-Untertitel, hat einen Modus für Gespräche vor Ort, kann Untertitel über anderen Apps einblenden und bucht die Kosten der Sitzungen von Ihrem Kontoguthaben ab; PromptQuorum hat sie nicht installiert.',
         ],
         callouts: [
           {
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Datenschutzerklärung, zuletzt aktualisiert am 21. November 2026, nennt die Ausnahmen. Mit einem Kizuna-AI-Konto läuft eine für das Stimmklonen aufgenommene Stimmprobe über den Server des Herstellers zu Soniox und wird danach verworfen; der Transkripttext einer Sitzung, für die Kizuna AI Meeting-Notizen schreibt, läuft über den Server zu OpenAI und wird nicht gespeichert; und eine Aufnahme, die Kizuna AI in der Chronik transkribiert, läuft über den Server zu Soniox und wird nicht gespeichert, wobei ein Datensatz zum Auftrag für die Abrechnung bleibt. Ohne Konto nutzen Sie Ihren eigenen Schlüssel oder Modelle auf dem Gerät. Laut der Erklärung nutzt die mobile App Soniox über ein Kizuna-AI-Konto und fragt um Erlaubnis, bevor sie erstmals Sprache sendet.',
           'Die „Online“-Engines der lokalen Inferenz, Edge TTS für Sprache und Bing Translator, laufen nicht auf Ihrem Rechner. Laut Hersteller werden sie automatisch genutzt, wenn kein Modell auf dem Gerät bereit ist oder wenn Sie sie wählen, und der zu sprechende oder zu übersetzende Text geht dann an Microsoft. Weitere Verbindungen ohne Meeting-Inhalte sind Modell-Downloads, Update-Prüfungen, Latenzmessungen gegenüber dem genutzten Soniox- oder Qwen-Dienst sowie Nutzungsstatistiken und Fehlerberichte. Die Erklärung nennt Soniox-Regionen in den USA, der Europäischen Union, Japan und Indien und sagt, dass Daten auch in Festlandchina verarbeitet werden können, wenn Sie für Qwen die Region Peking wählen oder Volcengine nutzen.',
           'Nutzungsstatistiken und Fehlerberichte gehen laut Hersteller an PostHog in den USA und werden nach der Anmeldung mit Konto-ID, E-Mail-Adresse und Namen verknüpft; die Erklärung sagt, es gebe derzeit keinen Schalter in der App, um sie abzuschalten. Ein Kizuna-AI-Konto speichert E-Mail-Adresse, Anmeldeprotokolle, Guthaben und Nutzung sowie von Stripe erhaltene Zahlungsdaten; der Hersteller gibt an, Daten weder zu verkaufen oder zu vermieten noch Modelle damit zu trainieren.',
-          'Der Quellcode der Apps ist auf GitHub öffentlich, sodass sich der Datenfluss prüfen lässt; der Konto-Server des Herstellers ist nicht quelloffen.',
+          'Laut Hersteller ist der Quellcode von Desktop-App und Erweiterung unter AGPL-3.0 auf GitHub öffentlich, sodass sich dieser Teil des Datenflusses einsehen lässt. PromptQuorum fand am 23. Dezember 2026 keinen öffentlichen Quellcode für die mobilen Apps oder den Konto-Server und hat keinen Code untersucht; laut Hersteller ist der Konto-Server nicht quelloffen.',
         ],
       },
       whoShouldUse: {
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Sokuji kostenlos?',
-            a: 'Laut Hersteller ist die App kostenlos und quelloffen unter AGPL-3.0, und Modelle auf dem Gerät kosten nichts. Cloud-Anbieter rechnen bei eigenem Schlüssel selbst ab. Ein Kizuna-AI-Konto nutzt ein vorausbezahltes Guthaben in US-Dollar; die Seite Commerce Disclosure nennt Aufladungen von 5 bis 100 US-Dollar mit einem Jahr Gültigkeit und Erstattung nicht genutzten Guthabens binnen 14 Tagen, und die Bedingungen nennen ein Testguthaben mit sieben Tagen Gültigkeit. PromptQuorum hat kein Konto angelegt.',
+            a: 'Laut Hersteller ist die App kostenlos und quelloffen unter AGPL-3.0, und Modelle auf dem Gerät kosten nichts. Cloud-Anbieter rechnen bei eigenem Schlüssel selbst ab. Ein Kizuna-AI-Konto nutzt ein vorausbezahltes Guthaben in US-Dollar; die Seite Commerce Disclosure und die Bedingungen, gelesen am 23. Dezember 2026, nennen Aufladungen von 5 bis 100 US-Dollar mit einem Jahr Gültigkeit, sagen, dass Erstattungsanträge für nicht genutztes Guthaben binnen 14 Tagen nach dem Kauf gestellt werden können und eine Bearbeitungsgebühr anfallen kann, sagen, dass Aktionsguthaben nicht erstattet wird, und nennen ein Testguthaben mit sieben Tagen Gültigkeit. PromptQuorum hat kein Konto angelegt.',
           },
           {
             q: 'Mit welchen Meeting-Apps funktioniert Sokuji?',
@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji est une application open source qui traduit la parole en direct dans les deux sens en réunion bilingue, avec des IA cloud ou, selon l’éditeur, des modèles sur l’appareil.** Elle tourne sur ordinateur et dans Chrome et Edge. Gratuite selon l’éditeur. PromptQuorum ne l’a pas testée.',
+      '**Sokuji est une application open source qui traduit la parole en direct dans les deux sens en réunion bilingue, avec des IA cloud ou, selon l’éditeur, des modèles sur l’appareil.** Selon l’éditeur, elle tourne sur ordinateur, Chrome et Edge, et est gratuite. PromptQuorum ne l’a pas testée.',
     quickAnswerTop: {
       fr: {
         question: 'Qu’est-ce que Sokuji et à qui s’adresse-t-il ?',
@@ -727,8 +727,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Sous licence AGPL-3.0 ; selon l’éditeur, l’application est gratuite et les modèles sur l’appareil ne demandent ni compte ni clé d’API.',
           'Selon l’éditeur, un mode bidirectionnel détecte laquelle de deux langues choisies est parlée et traduit dans les deux sens, en voix traduite ou en sous-titres en direct.',
-          'Fonctionne avec des fournisseurs cloud comme OpenAI, Google Gemini, Soniox, Palabra.ai et Doubao AST 2.0, ou avec des modèles sur l’appareil ; l’usage cloud est facturé par le fournisseur ou depuis un solde Kizuna AI prépayé.',
-          'L’application de bureau joue le rôle de micro virtuel sous Windows, macOS et Linux ; l’extension Chrome et Edge fonctionne sur les sites de réunion pris en charge ; la page de téléchargement de l’éditeur mentionne aussi des applications iOS et Android.',
+          'Selon l’éditeur, l’application fonctionne avec des fournisseurs cloud comme OpenAI, Google Gemini, Soniox, Palabra.ai et Doubao AST 2.0, ou avec des modèles sur l’appareil ; l’usage cloud est facturé par le fournisseur ou depuis un solde Kizuna AI prépayé.',
+          'Selon l’éditeur, l’application de bureau joue le rôle de micro virtuel sous Windows, macOS et Linux ; l’extension Chrome et Edge fonctionne sur les sites de réunion pris en charge ; la page de téléchargement de l’éditeur mentionne aussi des applications iOS et Android.',
           'La version 0.59.0 est sortie le 23 décembre 2026 et le dernier commit sur la branche principale date du 23 décembre 2026.',
         ],
         updatedDate: '2026-12',
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La politique de confidentialité, mise à jour le 21 novembre 2026, cite les exceptions. Avec un compte Kizuna AI, un échantillon de voix enregistré pour le clonage de voix passe par le serveur de l’éditeur jusqu’à Soniox puis est supprimé ; le texte de transcription d’une session pour laquelle Kizuna AI rédige des notes de réunion passe par le serveur jusqu’à OpenAI et n’est pas conservé ; et un enregistrement que Kizuna AI transcrit dans l’historique passe par le serveur jusqu’à Soniox et n’est pas conservé, un enregistrement de la tâche restant pour la facturation. Sans compte, vous utilisez votre propre clé ou des modèles sur l’appareil. Selon la politique, l’application mobile utilise Soniox via un compte Kizuna AI et demande votre autorisation avant d’envoyer de la voix pour la première fois.',
           'Les moteurs « en ligne » de l’inférence locale, Edge TTS pour la voix et Bing Translator, ne tournent pas sur votre ordinateur. Selon l’éditeur, ils sont utilisés automatiquement lorsqu’aucun modèle sur l’appareil n’est prêt ou lorsque vous les choisissez, et le texte à prononcer ou à traduire part alors chez Microsoft. D’autres connexions sans contenu de réunion sont les téléchargements de modèles, les vérifications de mises à jour, les mesures de latence vers le service Soniox ou Qwen utilisé, ainsi que les statistiques d’usage et les rapports d’erreur. La politique cite des régions Soniox aux États-Unis, dans l’Union européenne, au Japon et en Inde, et indique que des données peuvent aussi être traitées en Chine continentale si vous choisissez la région de Pékin pour Qwen ou utilisez Volcengine.',
           'Selon l’éditeur, les statistiques d’usage et les rapports d’erreur vont à PostHog aux États-Unis et sont reliés, après connexion, à l’identifiant de compte, à l’adresse e-mail et au nom ; la politique indique qu’il n’y a actuellement aucun interrupteur dans l’application pour les désactiver. Un compte Kizuna AI conserve l’adresse e-mail, les journaux de connexion, le solde et l’usage, ainsi que les données de paiement reçues de Stripe ; l’éditeur déclare ne pas vendre ni louer les données et ne pas entraîner de modèles avec elles.',
-          'Le code source des applications est public sur GitHub, ce qui permet d’examiner le flux de données ; le serveur de comptes de l’éditeur n’est pas open source.',
+          'Selon l’éditeur, le code source de l’application de bureau et de l’extension est public sur GitHub sous AGPL-3.0, ce qui permet d’examiner cette partie du flux de données. PromptQuorum n’a trouvé le 23 décembre 2026 aucun code source public pour les applications mobiles ni pour le serveur de comptes et n’a examiné aucun code ; selon l’éditeur, le serveur de comptes n’est pas open source.',
         ],
       },
       whoShouldUse: {
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sokuji est-il gratuit ?',
-            a: 'Selon l’éditeur, l’application est gratuite et open source sous AGPL-3.0, et les modèles sur l’appareil ne coûtent rien. Les fournisseurs cloud facturent eux-mêmes avec votre propre clé. Un compte Kizuna AI utilise un solde prépayé en dollars américains ; la page Commerce Disclosure cite des recharges de 5 à 100 dollars américains valables un an et le remboursement du solde non utilisé sous 14 jours, et les conditions mentionnent un crédit d’essai valable sept jours. PromptQuorum n’a pas créé de compte.',
+            a: 'Selon l’éditeur, l’application est gratuite et open source sous AGPL-3.0, et les modèles sur l’appareil ne coûtent rien. Les fournisseurs cloud facturent eux-mêmes avec votre propre clé. Un compte Kizuna AI utilise un solde prépayé en dollars américains ; la page Commerce Disclosure et les conditions, lues le 23 décembre 2026, citent des recharges de 5 à 100 dollars américains valables un an, indiquent que les demandes de remboursement du solde non utilisé peuvent être déposées dans les 14 jours suivant l’achat et que des frais de traitement peuvent s’appliquer, précisent que le solde promotionnel n’est pas remboursable et mentionnent un crédit d’essai valable sept jours. PromptQuorum n’a pas créé de compte.',
           },
           {
             q: 'Avec quelles applications de réunion Sokuji fonctionne-t-il ?',
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji es una app de código abierto que traduce voz en directo en ambos sentidos en reuniones bilingües, con IA en la nube o, según el desarrollador, modelos en el dispositivo.** Funciona en escritorio, Chrome y Edge. Es gratis, según el desarrollador. PromptQuorum no la probó.',
+      '**Sokuji es una app de código abierto que traduce voz en directo en ambos sentidos en reuniones bilingües, con IA en la nube o, según el desarrollador, modelos en el dispositivo.** Según el desarrollador, funciona en escritorio, Chrome y Edge, y es gratis. PromptQuorum no la probó.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Sokuji y para quién es?',
@@ -1063,8 +1063,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Licencia AGPL-3.0; según el desarrollador, la aplicación es gratuita y los modelos en el dispositivo no requieren cuenta ni clave de API.',
           'Según el desarrollador, un modo bidireccional detecta cuál de dos idiomas elegidos se habla y traduce en ambos sentidos, como voz traducida o subtítulos en directo.',
-          'Funciona con proveedores en la nube como OpenAI, Google Gemini, Soniox, Palabra.ai y Doubao AST 2.0, o con modelos en el dispositivo; el uso en la nube lo cobra el proveedor o se descuenta de un saldo prepagado de Kizuna AI.',
-          'La aplicación de escritorio actúa como micrófono virtual en Windows, macOS y Linux; la extensión de Chrome y Edge funciona en los sitios de reuniones compatibles; la página de descarga del desarrollador menciona además aplicaciones para iOS y Android.',
+          'Según el desarrollador, funciona con proveedores en la nube como OpenAI, Google Gemini, Soniox, Palabra.ai y Doubao AST 2.0, o con modelos en el dispositivo; el uso en la nube lo cobra el proveedor o se descuenta de un saldo prepagado de Kizuna AI.',
+          'Según el desarrollador, la aplicación de escritorio actúa como micrófono virtual en Windows, macOS y Linux; la extensión de Chrome y Edge funciona en los sitios de reuniones compatibles; la página de descarga del desarrollador menciona además aplicaciones para iOS y Android.',
           'La versión 0.59.0 salió el 23 de diciembre de 2026 y el último commit en la rama principal es del 23 de diciembre de 2026.',
         ],
         updatedDate: '2026-12',
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La política de privacidad, actualizada el 21 de noviembre de 2026, nombra las excepciones. Con una cuenta de Kizuna AI, una muestra de voz grabada para la clonación de voz pasa por el servidor del desarrollador hasta Soniox y luego se descarta; el texto de la transcripción de una sesión para la que Kizuna AI redacta notas de reunión pasa por el servidor hasta OpenAI y no se almacena; y una grabación que Kizuna AI transcribe en el historial pasa por el servidor hasta Soniox y no se almacena, aunque queda un registro del trabajo para la facturación. Sin cuenta, usas tu propia clave o modelos en el dispositivo. Según la política, la aplicación móvil usa Soniox mediante una cuenta de Kizuna AI y pide permiso antes de enviar voz por primera vez.',
           'Los motores «en línea» de la inferencia local, Edge TTS para la voz y Bing Translator, no se ejecutan en tu ordenador. Según el desarrollador, se usan automáticamente cuando no hay ningún modelo en el dispositivo listo o cuando los eliges, y el texto que se va a decir o traducir se envía entonces a Microsoft. Otras conexiones sin contenido de reuniones son las descargas de modelos, las comprobaciones de actualizaciones, las mediciones de latencia hacia el servicio de Soniox o Qwen en uso, y las estadísticas de uso y los informes de errores. La política cita regiones de Soniox en Estados Unidos, la Unión Europea, Japón e India, y dice que los datos también pueden procesarse en China continental si eliges la región de Pekín para Qwen o usas Volcengine.',
           'Según el desarrollador, las estadísticas de uso y los informes de errores van a PostHog en Estados Unidos y, tras iniciar sesión, se vinculan al identificador de cuenta, el correo electrónico y el nombre; la política dice que actualmente no hay ningún interruptor en la aplicación para desactivarlos. Una cuenta de Kizuna AI guarda el correo electrónico, los registros de inicio de sesión, el saldo y el uso, además de los datos de pago recibidos de Stripe; el desarrollador declara que no vende ni alquila datos ni entrena modelos con ellos.',
-          'El código fuente de las aplicaciones es público en GitHub, de modo que el flujo de datos puede examinarse; el servidor de cuentas del desarrollador no es de código abierto.',
+          'Según el desarrollador, el código fuente de la aplicación de escritorio y de la extensión es público en GitHub con licencia AGPL-3.0, de modo que esa parte del flujo de datos puede examinarse. PromptQuorum no encontró el 23 de diciembre de 2026 código fuente público de las aplicaciones móviles ni del servidor de cuentas y no examinó ningún código; según el desarrollador, el servidor de cuentas no es de código abierto.',
         ],
       },
       whoShouldUse: {
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es gratuito Sokuji?',
-            a: 'Según el desarrollador, la aplicación es gratuita y de código abierto con licencia AGPL-3.0, y los modelos en el dispositivo no cuestan nada. Los proveedores en la nube cobran ellos mismos si usas tu propia clave. Una cuenta de Kizuna AI usa un saldo prepagado en dólares estadounidenses; la página Commerce Disclosure cita recargas de 5 a 100 dólares estadounidenses con un año de validez y el reembolso del saldo no usado en 14 días, y las condiciones mencionan un crédito de prueba válido durante siete días. PromptQuorum no creó ninguna cuenta.',
+            a: 'Según el desarrollador, la aplicación es gratuita y de código abierto con licencia AGPL-3.0, y los modelos en el dispositivo no cuestan nada. Los proveedores en la nube cobran ellos mismos si usas tu propia clave. Una cuenta de Kizuna AI usa un saldo prepagado en dólares estadounidenses; la página Commerce Disclosure y las condiciones, leídas el 23 de diciembre de 2026, citan recargas de 5 a 100 dólares estadounidenses con un año de validez, indican que las solicitudes de reembolso del saldo no usado pueden presentarse en los 14 días siguientes a la compra y que puede aplicarse una tarifa de tramitación, señalan que el saldo promocional no es reembolsable y mencionan un crédito de prueba válido durante siete días. PromptQuorum no creó ninguna cuenta.',
           },
           {
             q: '¿Con qué aplicaciones de reuniones funciona Sokuji?',
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**O Sokuji é um app de código aberto que traduz fala ao vivo nos dois sentidos em reuniões bilíngues, com IA na nuvem ou, segundo o desenvolvedor, modelos no dispositivo.** Roda no desktop, Chrome e Edge. Segundo o desenvolvedor, é gratuito. A PromptQuorum não o testou.',
+      '**O Sokuji é um app de código aberto que traduz fala ao vivo nos dois sentidos em reuniões bilíngues, com IA na nuvem ou, segundo o desenvolvedor, modelos no dispositivo.** Segundo o desenvolvedor, roda no desktop, Chrome e Edge e é gratuito. A PromptQuorum não o testou.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Sokuji e para quem ele serve?',
@@ -1399,8 +1399,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Licença AGPL-3.0; segundo o desenvolvedor, o aplicativo é gratuito e os modelos no dispositivo não exigem conta nem chave de API.',
           'Segundo o desenvolvedor, um modo bidirecional detecta qual de dois idiomas escolhidos está sendo falado e traduz nos dois sentidos, como voz traduzida ou legendas ao vivo.',
-          'Funciona com provedores na nuvem como OpenAI, Google Gemini, Soniox, Palabra.ai e Doubao AST 2.0, ou com modelos no dispositivo; o uso na nuvem é cobrado pelo provedor ou debitado de um saldo pré-pago da Kizuna AI.',
-          'O aplicativo de desktop atua como microfone virtual no Windows, macOS e Linux; a extensão do Chrome e Edge funciona em sites de reunião compatíveis; a página de download do desenvolvedor cita também aplicativos para iOS e Android.',
+          'Segundo o desenvolvedor, funciona com provedores na nuvem como OpenAI, Google Gemini, Soniox, Palabra.ai e Doubao AST 2.0, ou com modelos no dispositivo; o uso na nuvem é cobrado pelo provedor ou debitado de um saldo pré-pago da Kizuna AI.',
+          'Segundo o desenvolvedor, o aplicativo de desktop atua como microfone virtual no Windows, macOS e Linux; a extensão do Chrome e Edge funciona em sites de reunião compatíveis; a página de download do desenvolvedor cita também aplicativos para iOS e Android.',
           'A versão 0.59.0 saiu em 23 de dezembro de 2026 e o último commit no ramo principal é de 23 de dezembro de 2026.',
         ],
         updatedDate: '2026-12',
@@ -1533,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A política de privacidade, atualizada em 21 de novembro de 2026, cita as exceções. Com uma conta da Kizuna AI, uma amostra de voz gravada para a clonagem de voz passa pelo servidor do desenvolvedor até a Soniox e depois é descartada; o texto da transcrição de uma sessão para a qual a Kizuna AI escreve notas de reunião passa pelo servidor até a OpenAI e não é armazenado; e uma gravação que a Kizuna AI transcreve no histórico passa pelo servidor até a Soniox e não é armazenada, embora um registro do trabalho permaneça para a cobrança. Sem conta, você usa sua própria chave ou modelos no dispositivo. Segundo a política, o aplicativo móvel usa a Soniox por meio de uma conta da Kizuna AI e pede sua permissão antes de enviar voz pela primeira vez.',
           'Os mecanismos «online» da inferência local, Edge TTS para voz e Bing Translator, não rodam no seu computador. Segundo o desenvolvedor, são usados automaticamente quando nenhum modelo no dispositivo está pronto ou quando você os escolhe, e o texto a ser falado ou traduzido vai então para a Microsoft. Outras conexões sem conteúdo de reunião são downloads de modelos, verificações de atualização, medições de latência para o serviço Soniox ou Qwen em uso, além das estatísticas de uso e dos relatórios de erro. A política cita regiões da Soniox nos Estados Unidos, na União Europeia, no Japão e na Índia, e diz que dados também podem ser processados na China continental se você escolher a região de Pequim para a Qwen ou usar a Volcengine.',
           'Segundo o desenvolvedor, estatísticas de uso e relatórios de erro vão para a PostHog nos Estados Unidos e, após o login, são vinculados ao identificador da conta, ao e-mail e ao nome; a política diz que atualmente não há nenhuma chave no aplicativo para desligá-los. Uma conta da Kizuna AI guarda e-mail, registros de login, saldo e uso, além de dados de pagamento recebidos da Stripe; o desenvolvedor declara que não vende nem aluga dados e não treina modelos com eles.',
-          'O código-fonte dos aplicativos é público no GitHub, então o fluxo de dados pode ser examinado; o servidor de contas do desenvolvedor não é de código aberto.',
+          'Segundo o desenvolvedor, o código-fonte do aplicativo de desktop e da extensão é público no GitHub sob a AGPL-3.0, então essa parte do fluxo de dados pode ser examinada. A PromptQuorum não encontrou em 23 de dezembro de 2026 código-fonte público dos aplicativos móveis nem do servidor de contas e não examinou nenhum código; segundo o desenvolvedor, o servidor de contas não é de código aberto.',
         ],
       },
       whoShouldUse: {
@@ -1593,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Sokuji é gratuito?',
-            a: 'Segundo o desenvolvedor, o aplicativo é gratuito e de código aberto sob a AGPL-3.0, e os modelos no dispositivo não custam nada. Os provedores na nuvem cobram por conta própria se você usa sua chave. Uma conta da Kizuna AI usa um saldo pré-pago em dólares americanos; a página Commerce Disclosure cita recargas de 5 a 100 dólares americanos com validade de um ano e reembolso do saldo não usado em 14 dias, e os termos mencionam um crédito de teste válido por sete dias. A PromptQuorum não criou conta.',
+            a: 'Segundo o desenvolvedor, o aplicativo é gratuito e de código aberto sob a AGPL-3.0, e os modelos no dispositivo não custam nada. Os provedores na nuvem cobram por conta própria se você usa sua chave. Uma conta da Kizuna AI usa um saldo pré-pago em dólares americanos; a página Commerce Disclosure e os termos, lidos em 23 de dezembro de 2026, citam recargas de 5 a 100 dólares americanos com validade de um ano, indicam que pedidos de reembolso do saldo não usado podem ser feitos em até 14 dias após a compra e que pode haver uma taxa de processamento, dizem que o saldo promocional não é reembolsável e mencionam um crédito de teste válido por sete dias. A PromptQuorum não criou conta.',
           },
           {
             q: 'Com quais aplicativos de reunião o Sokuji funciona?',
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokujiは、バイリンガル会議で音声を双方向にリアルタイム翻訳するオープンソースのアプリで、クラウドAIプロバイダー、または開発元の説明ではオンデバイスモデルを使います。** デスクトップとChrome・Edgeで動きます。開発元によれば無料です。PromptQuorumはこのアプリを試していません。',
+      '**Sokujiは、バイリンガル会議で音声を双方向にリアルタイム翻訳するオープンソースのアプリで、クラウドAIプロバイダー、または開発元の説明ではオンデバイスモデルを使います。** 開発元によれば、デスクトップとChrome・Edgeで動き、無料です。PromptQuorumはこのアプリを試していません。',
     quickAnswerTop: {
       ja: {
         question: 'Sokujiとは何で、どんな人向けですか？',
@@ -1735,8 +1735,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'ライセンスはAGPL-3.0です。開発元によればアプリは無料で、オンデバイスモデルにはアカウントもAPIキーも不要です。',
           '開発元によれば、双方向モードは選んだ2つの言語のどちらが話されているかを検出し、翻訳音声またはリアルタイム字幕として双方向に翻訳します。',
-          'OpenAI、Google Gemini、Soniox、Palabra.ai、Doubao AST 2.0などのクラウドプロバイダー、またはオンデバイスモデルで動きます。クラウド利用の費用はプロバイダー、またはKizuna AIのプリペイド残高から差し引かれます。',
-          'デスクトップアプリはWindows・macOS・Linuxで仮想マイクとして働き、Chrome・Edge拡張機能は対応する会議サイトで動きます。開発元のダウンロードページにはiOSとAndroidのアプリも記載されています。',
+          '開発元によれば、OpenAI、Google Gemini、Soniox、Palabra.ai、Doubao AST 2.0などのクラウドプロバイダー、またはオンデバイスモデルで動きます。クラウド利用の費用はプロバイダー、またはKizuna AIのプリペイド残高から差し引かれます。',
+          '開発元によれば、デスクトップアプリはWindows・macOS・Linuxで仮想マイクとして働き、Chrome・Edge拡張機能は対応する会議サイトで動きます。開発元のダウンロードページにはiOSとAndroidのアプリも記載されています。',
           'バージョン0.59.0は2026年12月23日にリリースされ、メインブランチの最新コミットは2026年12月23日です。',
         ],
         updatedDate: '2026-12',
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026年11月21日更新のプライバシーポリシーは、例外を挙げています。Kizuna AIアカウントを使う場合、音声クローン用に録音した声のサンプルは開発元のサーバー経由でSonioxに送られ、その後破棄されます。Kizuna AIが会議ノートを書くセッションの文字起こしテキストはサーバー経由でOpenAIに送られ、保存されません。履歴でKizuna AIが文字起こしする録音はサーバー経由でSonioxに送られ、保存されませんが、請求のためジョブの記録は残ります。アカウントがなければ、自分のキーかオンデバイスモデルを使います。ポリシーによれば、モバイルアプリはKizuna AIアカウント経由でSonioxを使い、初めて音声を送る前に許可を求めます。',
           'ローカル推論の「オンライン」エンジンである音声用のEdge TTSとBing Translatorは、パソコン上では動きません。開発元によれば、使えるオンデバイスモデルがないときや自分で選んだときに自動で使われ、話す、または翻訳するテキストはMicrosoftに送られます。会議の内容を含まないその他の通信は、モデルのダウンロード、アップデートの確認、使用中のSonioxまたはQwenサービスへの遅延測定、利用統計とエラーレポートです。ポリシーはSonioxのリージョンとして米国、EU、日本、インドを挙げ、Qwenで北京リージョンを選ぶかVolcengineを使うと、中国本土でもデータが処理されることがあると書いています。',
           '開発元によれば、利用統計とエラーレポートは米国のPostHogに送られ、ログイン後はアカウントID、メールアドレス、名前と結びつきます。ポリシーは、現在アプリにこれをオフにするスイッチはないとしています。Kizuna AIアカウントはメールアドレス、ログイン記録、残高と利用状況、Stripeから受け取る支払い情報を保持します。開発元は、データを販売も貸与もせず、モデルの学習にも使わないとしています。',
-          'アプリのソースコードはGitHubで公開されているため、データの流れを確認できます。開発元のアカウント用サーバーはオープンソースではありません。',
+          '開発元によれば、デスクトップアプリと拡張機能のソースコードはAGPL-3.0でGitHubに公開されており、データの流れのその部分は確認できます。PromptQuorumは2026年12月23日に、モバイルアプリとアカウント用サーバーの公開ソースコードを見つけられず、コードも調べていません。開発元は、アカウント用サーバーはオープンソースではないとしています。',
         ],
       },
       whoShouldUse: {
@@ -1929,7 +1929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sokujiは無料ですか？',
-            a: '開発元によれば、アプリは無料でAGPL-3.0のオープンソースであり、オンデバイスモデルに費用はかかりません。自分のキーを使えば、クラウドプロバイダーが各自で課金します。Kizuna AIアカウントは米ドルのプリペイド残高を使い、Commerce Disclosureページは5〜100米ドルのチャージ、有効期間1年、未使用残高の14日以内の返金を挙げ、規約は有効期間7日の試用クレジットに触れています。PromptQuorumはアカウントを作っていません。',
+            a: '開発元によれば、アプリは無料でAGPL-3.0のオープンソースであり、オンデバイスモデルに費用はかかりません。自分のキーを使えば、クラウドプロバイダーが各自で課金します。Kizuna AIアカウントは米ドルのプリペイド残高を使い、2026年12月23日に読み取ったCommerce Disclosureページと規約は、5〜100米ドルのチャージと有効期間1年を挙げ、未使用残高の返金リクエストは購入から14日以内に行え手数料がかかる場合があること、プロモーション残高は返金できないことを述べ、有効期間7日の試用クレジットにも触れています。PromptQuorumはアカウントを作っていません。',
           },
           {
             q: 'Sokujiはどの会議アプリで使えますか？',
@@ -2063,7 +2063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji 是一款开源应用，可在双语会议中双向实时翻译语音，使用云端 AI 服务商，据开发者称也可使用设备端模型。** 它可在桌面以及 Chrome 和 Edge 中运行。据开发者称，它免费。PromptQuorum 没有测试过它。',
+      '**Sokuji 是一款开源应用，可在双语会议中双向实时翻译语音，使用云端 AI 服务商，据开发者称也可使用设备端模型。** 据开发者称，它可在桌面以及 Chrome 和 Edge 中运行，并且免费。PromptQuorum 没有测试过它。',
     quickAnswerTop: {
       zh: {
         question: 'Sokuji 是什么，适合谁用？',
@@ -2072,8 +2072,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '许可证为 AGPL-3.0；据开发者称，应用免费，设备端模型无需账户或 API 密钥。',
           '据开发者称，双向模式会检测所选两种语言中正在说的是哪一种，并双向翻译，输出为翻译语音或实时字幕。',
-          '可搭配 OpenAI、Google Gemini、Soniox、Palabra.ai、Doubao AST 2.0 等云端服务商，或使用设备端模型；云端用量由服务商收费，或从预付的 Kizuna AI 余额中扣除。',
-          '桌面应用在 Windows、macOS 和 Linux 上充当虚拟麦克风；Chrome 和 Edge 扩展可在受支持的会议网站上使用；开发者的下载页还列出了 iOS 和 Android 应用。',
+          '据开发者称，可搭配 OpenAI、Google Gemini、Soniox、Palabra.ai、Doubao AST 2.0 等云端服务商，或使用设备端模型；云端用量由服务商收费，或从预付的 Kizuna AI 余额中扣除。',
+          '据开发者称，桌面应用在 Windows、macOS 和 Linux 上充当虚拟麦克风；Chrome 和 Edge 扩展可在受支持的会议网站上使用；开发者的下载页还列出了 iOS 和 Android 应用。',
           '0.59.0 版本发布于 2026 年 12 月 23 日，主分支最近一次提交为 2026 年 12 月 23 日。',
         ],
         updatedDate: '2026-12',
@@ -2206,7 +2206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026 年 11 月 21 日更新的隐私政策列出了例外。使用 Kizuna AI 账户时，为声音克隆录制的语音样本会经开发者的服务器发送到 Soniox，之后被丢弃；由 Kizuna AI 撰写会议笔记的会话，其转写文本会经服务器发送到 OpenAI，不会被存储；由 Kizuna AI 在历史记录中转写的录音会经服务器发送到 Soniox，不会被存储，但会保留一条用于计费的任务记录。没有账户时，你使用自己的密钥或设备端模型。据该政策，移动应用通过 Kizuna AI 账户使用 Soniox，并在首次发送语音前征求你的许可。',
           '本地推理的“在线”引擎，即用于语音的 Edge TTS 和 Bing Translator，不在你的电脑上运行。据开发者称，当没有可用的设备端模型或你主动选择时，它们会被自动使用，要朗读或翻译的文本随后会发送到 Microsoft。其他不含会议内容的连接包括模型下载、更新检查、对所用 Soniox 或 Qwen 服务的延迟测量，以及使用统计和错误报告。该政策列出了位于美国、欧盟、日本和印度的 Soniox 区域，并称如果你为 Qwen 选择北京区域或使用 Volcengine，数据也可能在中国大陆处理。',
           '据开发者称，使用统计和错误报告会发送到美国的 PostHog，登录后与账户 ID、电子邮件地址和姓名关联；该政策称目前应用中没有关闭它们的开关。Kizuna AI 账户会保存电子邮件地址、登录记录、余额和使用情况，以及从 Stripe 收到的支付数据；开发者声明不出售或出租数据，也不用其训练模型。',
-          '应用的源代码在 GitHub 上公开，因此数据流向可以检查；开发者的账户服务器不是开源的。',
+          '据开发者称，桌面应用和扩展的源代码以 AGPL-3.0 在 GitHub 上公开，因此这部分数据流向可以检查。PromptQuorum 于 2026 年 12 月 23 日未找到移动应用或账户服务器的公开源代码，也没有检查任何代码；据开发者称，账户服务器不是开源的。',
         ],
       },
       whoShouldUse: {
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sokuji 免费吗？',
-            a: '据开发者称，应用免费，并以 AGPL-3.0 开源，设备端模型不收费。使用自己的密钥时，云端服务商自行收费。Kizuna AI 账户使用以美元计的预付余额；Commerce Disclosure 页面列出 5 至 100 美元的充值、一年有效期，以及未使用余额 14 天内可退款，条款还提到有效期七天的试用额度。PromptQuorum 没有创建账户。',
+            a: '据开发者称，应用免费，并以 AGPL-3.0 开源，设备端模型不收费。使用自己的密钥时，云端服务商自行收费。Kizuna AI 账户使用以美元计的预付余额；2026 年 12 月 23 日读取的 Commerce Disclosure 页面和条款列出 5 至 100 美元的充值和一年有效期，称未使用余额可在购买后 14 天内提交退款申请且可能收取手续费，称促销余额不可退款，并提到有效期七天的试用额度。PromptQuorum 没有创建账户。',
           },
           {
             q: 'Sokuji 支持哪些会议应用？',
@@ -2399,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji는 이중 언어 회의에서 음성을 양방향으로 실시간 번역하는 오픈소스 앱으로, 클라우드 AI 제공업체 또는 개발사 설명에 따르면 기기 내 모델을 사용합니다.** 데스크톱과 Chrome·Edge에서 실행됩니다. 개발사에 따르면 무료입니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.',
+      '**Sokuji는 이중 언어 회의에서 음성을 양방향으로 실시간 번역하는 오픈소스 앱으로, 클라우드 AI 제공업체 또는 개발사 설명에 따르면 기기 내 모델을 사용합니다.** 개발사에 따르면 데스크톱과 Chrome·Edge에서 실행되며 무료입니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Sokuji는 무엇이며 누구를 위한 앱인가요?',
@@ -2408,8 +2408,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '라이선스는 AGPL-3.0이며, 개발사에 따르면 앱은 무료이고 기기 내 모델에는 계정이나 API 키가 필요하지 않습니다.',
           '개발사에 따르면 양방향 모드는 선택한 두 언어 중 어느 쪽이 말해지는지 감지해 번역 음성 또는 실시간 자막으로 양방향 번역합니다.',
-          'OpenAI, Google Gemini, Soniox, Palabra.ai, Doubao AST 2.0 같은 클라우드 제공업체 또는 기기 내 모델과 함께 작동하며, 클라우드 사용 요금은 제공업체가 청구하거나 선불 Kizuna AI 잔액에서 차감됩니다.',
-          '데스크톱 앱은 Windows, macOS, Linux에서 가상 마이크로 작동하고, Chrome·Edge 확장 프로그램은 지원되는 회의 사이트에서 작동하며, 개발사의 다운로드 페이지에는 iOS와 Android 앱도 나와 있습니다.',
+          '개발사에 따르면 OpenAI, Google Gemini, Soniox, Palabra.ai, Doubao AST 2.0 같은 클라우드 제공업체 또는 기기 내 모델과 함께 작동하며, 클라우드 사용 요금은 제공업체가 청구하거나 선불 Kizuna AI 잔액에서 차감됩니다.',
+          '개발사에 따르면 데스크톱 앱은 Windows, macOS, Linux에서 가상 마이크로 작동하고, Chrome·Edge 확장 프로그램은 지원되는 회의 사이트에서 작동하며, 개발사의 다운로드 페이지에는 iOS와 Android 앱도 나와 있습니다.',
           '버전 0.59.0은 2026년 12월 23일에 릴리스되었고, 메인 브랜치의 마지막 커밋은 2026년 12월 23일입니다.',
         ],
         updatedDate: '2026-12',
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026년 11월 21일에 갱신된 개인정보 처리방침은 예외를 밝힙니다. Kizuna AI 계정을 쓰면 음성 복제를 위해 녹음한 음성 샘플은 개발사 서버를 거쳐 Soniox로 전송된 뒤 폐기되고, Kizuna AI가 회의 노트를 작성하는 세션의 전사 텍스트는 서버를 거쳐 OpenAI로 전송되며 저장되지 않으며, Kizuna AI가 기록에서 전사하는 녹음은 서버를 거쳐 Soniox로 전송되고 저장되지 않지만 요금 청구를 위한 작업 기록은 남습니다. 계정이 없으면 자신의 키나 기기 내 모델을 씁니다. 처리방침에 따르면 모바일 앱은 Kizuna AI 계정을 통해 Soniox를 사용하며 처음 음성을 보내기 전에 허락을 구합니다.',
           '로컬 추론의 "온라인" 엔진인 음성용 Edge TTS와 Bing Translator는 내 컴퓨터에서 실행되지 않습니다. 개발사에 따르면 사용할 수 있는 기기 내 모델이 없거나 사용자가 고를 때 자동으로 쓰이며, 이때 말하거나 번역할 텍스트가 Microsoft로 전송됩니다. 회의 내용이 담기지 않는 그 밖의 연결은 모델 다운로드, 업데이트 확인, 사용 중인 Soniox 또는 Qwen 서비스에 대한 지연 시간 측정, 사용 통계와 오류 보고서입니다. 처리방침은 Soniox 리전으로 미국, 유럽연합, 일본, 인도를 들고, Qwen에 베이징 리전을 고르거나 Volcengine을 쓰면 중국 본토에서도 데이터가 처리될 수 있다고 밝힙니다.',
           '개발사에 따르면 사용 통계와 오류 보고서는 미국의 PostHog로 전송되고 로그인 후에는 계정 ID, 이메일 주소, 이름과 연결됩니다. 처리방침은 현재 앱에 이를 끌 수 있는 스위치가 없다고 밝힙니다. Kizuna AI 계정은 이메일 주소, 로그인 기록, 잔액과 사용 내역, Stripe에서 받은 결제 데이터를 보관합니다. 개발사는 데이터를 판매하거나 대여하지 않으며 모델 학습에도 쓰지 않는다고 밝힙니다.',
-          '앱의 소스 코드는 GitHub에 공개되어 있어 데이터 흐름을 검토할 수 있습니다. 개발사의 계정 서버는 오픈소스가 아닙니다.',
+          '개발사에 따르면 데스크톱 앱과 확장 프로그램의 소스 코드는 AGPL-3.0으로 GitHub에 공개되어 있어 데이터 흐름 중 그 부분은 검토할 수 있습니다. PromptQuorum은 2026년 12월 23일에 모바일 앱과 계정 서버의 공개 소스 코드를 찾지 못했고 코드를 직접 살펴보지도 않았습니다. 개발사는 계정 서버가 오픈소스가 아니라고 밝힙니다.',
         ],
       },
       whoShouldUse: {
@@ -2602,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sokuji는 무료인가요?',
-            a: '개발사에 따르면 앱은 무료이며 AGPL-3.0 오픈소스이고 기기 내 모델은 비용이 들지 않습니다. 자신의 키를 쓰면 클라우드 제공업체가 직접 요금을 청구합니다. Kizuna AI 계정은 미국 달러 선불 잔액을 쓰며, Commerce Disclosure 페이지는 5~100달러 충전, 유효기간 1년, 사용하지 않은 잔액의 14일 이내 환불을 들고, 약관은 유효기간 7일의 체험 크레딧을 언급합니다. PromptQuorum은 계정을 만들지 않았습니다.',
+            a: '개발사에 따르면 앱은 무료이며 AGPL-3.0 오픈소스이고 기기 내 모델은 비용이 들지 않습니다. 자신의 키를 쓰면 클라우드 제공업체가 직접 요금을 청구합니다. Kizuna AI 계정은 미국 달러 선불 잔액을 쓰며, 2026년 12월 23일에 읽은 Commerce Disclosure 페이지와 약관은 5~100달러 충전과 유효기간 1년을 들고, 사용하지 않은 잔액의 환불 요청은 구매 후 14일 이내에 할 수 있으며 처리 수수료가 부과될 수 있다고 밝히고, 프로모션 잔액은 환불되지 않는다고 하며, 유효기간 7일의 체험 크레딧을 언급합니다. PromptQuorum은 계정을 만들지 않았습니다.',
           },
           {
             q: 'Sokuji는 어떤 회의 앱에서 작동하나요?',
@@ -2735,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Sokuji تطبيق مفتوح المصدر يترجم الكلام فوريًا في الاتجاهين في الاجتماعات ثنائية اللغة، بمزوّدي ذكاء اصطناعي سحابيين أو، بحسب المطوّر، بنماذج على الجهاز.** يعمل على سطح المكتب وفي Chrome وEdge. وبحسب المطوّر هو مجاني. لم تختبره PromptQuorum.',
+      '**Sokuji تطبيق مفتوح المصدر يترجم الكلام فوريًا في الاتجاهين في الاجتماعات ثنائية اللغة، بمزوّدي ذكاء اصطناعي سحابيين أو، بحسب المطوّر، بنماذج على الجهاز.** وبحسب المطوّر يعمل على سطح المكتب وفي Chrome وEdge وهو مجاني. لم تختبره PromptQuorum.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Sokuji ولمن هو؟',
@@ -2744,8 +2744,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'الترخيص AGPL-3.0؛ وبحسب المطوّر التطبيق مجاني ولا تحتاج النماذج على الجهاز إلى حساب أو مفتاح API.',
           'بحسب المطوّر، يكتشف الوضع ثنائي الاتجاه أيّ لغتين من اللغتين المختارتين يجري التحدث بها ويترجم في الاتجاهين، صوتًا مترجمًا أو ترجمة نصية مباشرة.',
-          'يعمل مع مزوّدين سحابيين مثل OpenAI وGoogle Gemini وSoniox وPalabra.ai وDoubao AST 2.0 أو مع نماذج على الجهاز؛ ويُحاسَب الاستخدام السحابي من المزوّد أو من رصيد Kizuna AI المدفوع مسبقًا.',
-          'يعمل تطبيق سطح المكتب كميكروفون افتراضي على Windows وmacOS وLinux؛ وتعمل إضافة Chrome وEdge على مواقع الاجتماعات المدعومة؛ وتذكر صفحة التنزيل لدى المطوّر تطبيقين لنظامي iOS وAndroid أيضًا.',
+          'بحسب المطوّر، يعمل مع مزوّدين سحابيين مثل OpenAI وGoogle Gemini وSoniox وPalabra.ai وDoubao AST 2.0 أو مع نماذج على الجهاز؛ ويُحاسَب الاستخدام السحابي من المزوّد أو من رصيد Kizuna AI المدفوع مسبقًا.',
+          'بحسب المطوّر، يعمل تطبيق سطح المكتب كميكروفون افتراضي على Windows وmacOS وLinux؛ وتعمل إضافة Chrome وEdge على مواقع الاجتماعات المدعومة؛ وتذكر صفحة التنزيل لدى المطوّر تطبيقين لنظامي iOS وAndroid أيضًا.',
           'صدر الإصدار 0.59.0 في 23 ديسمبر 2026، وآخر إيداع (commit) على الفرع الرئيسي في 23 ديسمبر 2026.',
         ],
         updatedDate: '2026-12',
@@ -2878,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تذكر سياسة الخصوصية، المحدَّثة في 21 نوفمبر 2026، الاستثناءات. عند استخدام حساب Kizuna AI، تمرّ عيّنة صوت مسجَّلة لاستنساخ الصوت عبر خادم المطوّر إلى Soniox ثم تُتلف؛ ويمرّ نص التفريغ لجلسة تكتب لها Kizuna AI ملاحظات اجتماع عبر الخادم إلى OpenAI ولا يُخزَّن؛ ويمرّ تسجيل تفرّغه Kizuna AI في السجل عبر الخادم إلى Soniox ولا يُخزَّن، مع بقاء سجل للمهمة لأغراض الفوترة. وبلا حساب تستخدم مفتاحك أو نماذج على الجهاز. وبحسب السياسة يستخدم تطبيق الهاتف Soniox عبر حساب Kizuna AI ويطلب إذنك قبل إرسال الصوت أول مرة.',
           'محركات "الإنترنت" في الاستدلال المحلي، أي Edge TTS للصوت وBing Translator، لا تعمل على حاسوبك. وبحسب المطوّر تُستخدم تلقائيًا حين لا يكون هناك نموذج جاهز على الجهاز أو حين تختارها، ويُرسَل النص المراد نطقه أو ترجمته عندئذٍ إلى Microsoft. وتشمل الاتصالات الأخرى التي لا تحمل محتوى اجتماعات تنزيل النماذج وفحص التحديثات وقياس زمن الاستجابة إلى خدمة Soniox أو Qwen المستخدمة وإحصاءات الاستخدام وتقارير الأخطاء. وتذكر السياسة مناطق Soniox في الولايات المتحدة والاتحاد الأوروبي واليابان والهند، وتقول إن البيانات قد تُعالَج أيضًا في البر الرئيسي للصين إذا اخترت منطقة بكين لـ Qwen أو استخدمت Volcengine.',
           'بحسب المطوّر، تُرسَل إحصاءات الاستخدام وتقارير الأخطاء إلى PostHog في الولايات المتحدة وتُربط بعد تسجيل الدخول بمعرّف الحساب والبريد الإلكتروني والاسم؛ وتقول السياسة إنه لا يوجد حاليًا في التطبيق مفتاح لإيقافها. ويحتفظ حساب Kizuna AI بالبريد الإلكتروني وسجلات الدخول والرصيد والاستخدام وبيانات الدفع الواردة من Stripe؛ ويصرّح المطوّر بأنه لا يبيع البيانات ولا يؤجرها ولا يدرّب بها نماذج.',
-          'الشيفرة المصدرية للتطبيقات علنية على GitHub، فيمكن فحص تدفق البيانات؛ أما خادم الحسابات لدى المطوّر فليس مفتوح المصدر.',
+          'بحسب المطوّر، الشيفرة المصدرية لتطبيق سطح المكتب والإضافة علنية على GitHub بترخيص AGPL-3.0، فيمكن فحص هذا الجزء من تدفق البيانات. لم تعثر PromptQuorum في 23 ديسمبر 2026 على شيفرة مصدرية علنية لتطبيقي الجوال أو لخادم الحسابات، ولم تفحص أي شيفرة؛ ويقول المطوّر إن خادم الحسابات ليس مفتوح المصدر.',
         ],
       },
       whoShouldUse: {
@@ -2938,7 +2938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Sokuji مجاني؟',
-            a: 'بحسب المطوّر، التطبيق مجاني ومفتوح المصدر بترخيص AGPL-3.0، والنماذج على الجهاز بلا تكلفة. ويحاسب المزوّدون السحابيون بأنفسهم عند استخدام مفتاحك. ويستخدم حساب Kizuna AI رصيدًا مدفوعًا مسبقًا بالدولار الأمريكي؛ وتذكر صفحة Commerce Disclosure عمليات شحن من 5 إلى 100 دولار أمريكي بصلاحية سنة واحدة واسترداد الرصيد غير المستخدم خلال 14 يومًا، وتذكر الشروط رصيدًا تجريبيًا صالحًا لسبعة أيام. لم تنشئ PromptQuorum حسابًا.',
+            a: 'بحسب المطوّر، التطبيق مجاني ومفتوح المصدر بترخيص AGPL-3.0، والنماذج على الجهاز بلا تكلفة. ويحاسب المزوّدون السحابيون بأنفسهم عند استخدام مفتاحك. ويستخدم حساب Kizuna AI رصيدًا مدفوعًا مسبقًا بالدولار الأمريكي؛ وتذكر صفحة Commerce Disclosure والشروط، كما قُرئتا في 23 ديسمبر 2026، عمليات شحن من 5 إلى 100 دولار أمريكي بصلاحية سنة واحدة، وتقول إن طلبات استرداد الرصيد غير المستخدم يمكن تقديمها خلال 14 يومًا من الشراء وإن رسوم معالجة قد تُطبَّق، وإن الرصيد الترويجي غير قابل للاسترداد، وتذكر رصيدًا تجريبيًا صالحًا لسبعة أيام. لم تنشئ PromptQuorum حسابًا.',
           },
           {
             q: 'مع أي تطبيقات اجتماعات يعمل Sokuji؟',
