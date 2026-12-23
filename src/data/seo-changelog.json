@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -130558,6 +130558,65 @@
       "impressions": 648,
       "clicks": 6,
       "ctr": 0.009259259259259259,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d48761a5-6f30-4b05-a3fb-d3e0debab8fb",
+    "slug": "/power-local-llm/libretranslate-review",
+    "date": "2026-12-23T11:44:57.348Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "LibreTranslate Rezension: Kostenloser Übersetzer",
+        "new": "LibreTranslate Rezension: Kostenloser Übersetzungsserver"
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de LibreTranslate : API de traduction gratuite à héberger soi-même, avec interface web",
+        "new": "Avis sur LibreTranslate : API de traduction gratuite à héberger soi-même, avec interface web"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de LibreTranslate : traducteur gratuit auto-hébergé",
+        "new": "Avis sur LibreTranslate : traducteur gratuit auto-hébergé"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de LibreTranslate : API de traduction AGPL-3.0 gratuite avec interface web à héberger soi-même, basée sur Argos Translate. pip ou Docker. Non testé.",
+        "new": "Avis sur LibreTranslate : API de traduction AGPL-3.0 gratuite avec interface web à héberger soi-même, basée sur Argos Translate. pip ou Docker. Non testé."
+      },
+      {
+        "field": "zh.title",
+        "old": "LibreTranslate评测：可自行托管的免费翻译API与网页界面",
+        "new": "LibreTranslate点评：可自行托管的免费翻译API与网页界面"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LibreTranslate评测：免费自托管的翻译服务器",
+        "new": "LibreTranslate点评：免费自托管的翻译服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LibreTranslate评测：基于 Argos Translate、可自行托管的免费 AGPL-3.0 翻译 API 与网页界面，pip 或 Docker 安装，另有付费托管方案。未做实测。",
+        "new": "LibreTranslate点评：基于 Argos Translate、可自行托管的免费 AGPL-3.0 翻译 API 与网页界面，pip 或 Docker 安装，另有付费托管方案。未做实测。"
+      }
+    ],
+    "reason": "FR title/meta Test->Avis sur and ZH 评测->点评 (no implied hands-on testing); DE seoTitle Übersetzungsserver; 1.11.0 facts, 6 new FAQs (AI, accuracy, free, update, RAM, Python), LTEngine row",
+    "queries": [
+      "libretranslate",
+      "libre translation",
+      "libre translate",
+      "libretranslate download",
+      "does libretranslate use ai",
+      "libretranslate api"
+    ],
+    "baseline": {
+      "position": 16.42,
+      "impressions": 1648,
+      "clicks": 2,
+      "ctr": 0.0012135922330097086,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
