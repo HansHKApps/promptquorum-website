@@ -669,6 +669,7 @@ import { article as a_openagent_review } from './articles/openagent-review'
 import { article as a_moltis_review } from './articles/moltis-review'
 import { article as a_deeix_chat_review } from './articles/deeix-chat-review'
 import { article as a_octop_review } from './articles/octop-review'
+import { article as a_bitterbot_review } from './articles/bitterbot-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1377,6 +1378,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'moltis-review': a_moltis_review,
   'deeix-chat-review': a_deeix_chat_review,
   'octop-review': a_octop_review,
+  'bitterbot-review': a_bitterbot_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

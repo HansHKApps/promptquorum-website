@@ -561,6 +561,7 @@ import { app as app_openagent } from './apps/openagent'
 import { app as app_moltis } from './apps/moltis'
 import { app as app_deeix_chat } from './apps/deeix-chat'
 import { app as app_octop } from './apps/octop'
+import { app as app_bitterbot } from './apps/bitterbot'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1112,6 +1113,7 @@ export const localAiApps: ToolRecord[] = [
   app_moltis,
   app_deeix_chat,
   app_octop,
+  app_bitterbot,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

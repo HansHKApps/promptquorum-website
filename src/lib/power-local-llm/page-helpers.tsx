@@ -1150,6 +1150,7 @@ const HUB_THEMES: Array<{
       'moltis-review',
       'deeix-chat-review',
       'octop-review',
+      'bitterbot-review',
     ],
   },
   {

@@ -2728,5 +2728,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "octop-review",
     "url": "/power-local-llm/octop-review"
+  },
+  "bitterbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bitterbot-review",
+    "url": "/power-local-llm/bitterbot-review"
   }
 }

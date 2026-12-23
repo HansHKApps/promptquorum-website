@@ -75,14 +75,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-agents-business-workflows-eu-compliance",
-        "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
-        "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
+        "slug": "bitterbot-review",
+        "title": "Bitterbot Review: Personal AI Agent with Persistent Memory",
+        "url": "/power-local-llm/bitterbot-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
-    "totalCount": 485,
+    "totalCount": 486,
     "capped": true
   },
   "llama.cpp": {
@@ -191,6 +191,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bitterbot-review",
+        "title": "Bitterbot Review: Personal AI Agent with Persistent Memory",
+        "url": "/power-local-llm/bitterbot-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agents-business-workflows-eu-compliance",
         "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
@@ -244,17 +252,9 @@
         "url": "/local-llms/local-ai-engines-compared",
         "dateModified": "2026-12-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llms-customer-support-call-centers-enterprise",
-        "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
-        "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 131,
+    "totalCount": 132,
     "capped": true
   },
   "LocalAI": {
@@ -21602,6 +21602,36 @@
         "slug": "octop-review",
         "title": "Octop Review: Self-Hosted Multi-Agent AI Assistant",
         "url": "/power-local-llm/octop-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Bitterbot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "bitterbot-review",
+        "title": "Bitterbot Review: Personal AI Agent with Persistent Memory",
+        "url": "/power-local-llm/bitterbot-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
