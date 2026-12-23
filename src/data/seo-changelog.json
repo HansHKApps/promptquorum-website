@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -128378,6 +128378,46 @@
       "clicks": 10,
       "ctr": 0.003927729772191673,
       "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "cb8a070f-b864-4eb2-80cd-ca8cf70f3800",
+    "slug": "/power-local-llm/animatediff-video-generation-guide",
+    "date": "2026-12-23T08:07:01.440Z",
+    "fields": [
+      {
+        "field": "metaDescription (en)",
+        "old": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free, no retraining. ComfyUI/A1111 setup, motion modules, VRAM needs, vs. Stable Video Diffusion.",
+        "new": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free. ComfyUI setup, SDXL beta module, VRAM needs, licenses and when each repo was last updated."
+      },
+      {
+        "field": "faq (en)",
+        "old": "10 questions",
+        "new": "15 questions incl. Can AnimateDiff make animations with SDXL (mm_sdxl_v10_beta.ckpt)?, Is AnimateDiff still maintained?, official website"
+      },
+      {
+        "field": "setup title (ko)",
+        "old": "AnimateDiff는 어떻게 설정하나요?",
+        "new": "AnimateDiff 사용법: 어떻게 설치하고 설정하나요?"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: maintenance dates, A1111 non-commercial license, output-control section, 4 new FAQs, meta budgets, stale warning in lead",
+    "queries": [
+      "mm_sdxl_v10_beta.ckpt",
+      "how to make animations with sdxl",
+      "animatediff video generation official website",
+      "animatediff sd 1.5",
+      "animatediff 사용법",
+      "animatediff 動画生成",
+      "stable diffusion 動画生成 ローカル"
+    ],
+    "baseline": {
+      "position": 8.94,
+      "impressions": 4028,
+      "clicks": 36,
+      "ctr": 0.00893743793445879,
+      "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
   }
