@@ -1,0 +1,3438 @@
+
+## 2026-12-23 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- /images/firecrawl-review-hero-en.webp
+- Developers who want to feed web pages into a local or cloud LLM pipeline as clean markdown or JSON, either through a hosted API, a self-hosted Docker stack or the Firecrawl Local binary
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), source at [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) is a web data API that turns websites into markdown, HTML, screenshots or structured JSON for LLM applications. It belongs in a local-AI directory because, accor
+- Firecrawl turns websites into LLM-ready markdown or JSON. What its docs say about the AGPL-3.0 code, Firecrawl Local, self-hosting, Ollama and pricing.
+- Firecrawl web scraping API
+- **According to Firecrawl, read on 23 December 2026, its AGPL-3.0 web data API returns pages as markdown or JSON, via a hosted service, a Docker Compose stack or the Firecrawl Local binary.** PromptQuorum did not test it.
+- Can Firecrawl run on my own hardware?
+- Partly, according to Firecrawl\'s documentation read on 23 December 2026. The Docker Compose stack runs the core scrape, crawl, map and search routes and can use Ollama or an OpenAI-compatible endpoint for LLM-backed features, and Firecrawl Local is a separate single binary. Alexandria and several f
+- Licence: AGPL-3.0 per the GitHub API read on 23 December 2026, with more than ${ST.en('firecrawl', 'bare')} GitHub stars
+- Releases: GitHub\'s latest published release is v2.11.0 (19 June 2026); the tag list reached v2.11.987 on 22 December 2026 and the last push was on 23 December 2026, so no stale-project warning applies
+- Interfaces per the README: REST API, SDKs for Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP and Elixir, a CLI and an MCP server
+- Firecrawl Local: One Binary on Your Machine
+- Get Firecrawl: Hosted API, Local or Docker Compose
+- According to Firecrawl\'s site and docs read on 23 December 2026, Firecrawl converts websites into LLM-ready markdown or JSON and is offered as a hosted service with a free tier, as a Docker Compose stack or as the Firecrawl Local binary.
+- Firecrawl visits web pages for you and hands back clean text that a language model can read. Per its docs, you can pay for the hosted version or run your own copy, and an Ollama model can handle the extraction step on your hardware. PromptQuorum read these pages and did not test the software.
+- Per firecrawl.dev/pricing (read 23 December 2026): a free tier of 1,000 credits per month and paid plans from $16 per month billed yearly ($19 monthly); the code is free to self-host under AGPL-3.0, but you run the servers
+- Per Firecrawl\'s self-hosting guide, the Docker Compose stack leaves out Fire-engine, screenshots, page actions, Agent, Interact and Alexandria
+- Per Firecrawl\'s docs, Firecrawl Local is a single binary that scrapes, crawls and maps on your machine; search and Alexandria go to Firecrawl Cloud unless you set FIRECRAWL_CLOUD=off
+- Local-model extraction through Ollama is supported according to Firecrawl\'s docs, which tell you to test that path separately; Olares\'s docs say it may fail with "Failed to parse URL from /responses"
+- Per the self-hosting guide, the default self-hosted API is unauthenticated, and GitHub lists a critical remote-code-execution advisory fixed in v2.11.31, so pin a current release
+- Firecrawl\'s privacy policy states that its servers are in the United States and calls the company a Delaware corporation
+- **According to Firecrawl, it is knowledge infrastructure for AI agents: you send it a URL or a search query, and it returns page content in a format an LLM can use directly.** The company runs the hosted service at [firecrawl.dev](https://www.firecrawl.dev). Its homepage describes [Firecrawl Alexand
+- Product type: a REST API with SDKs, a CLI and an MCP server, offered as a hosted service and as source code you can run yourself
+- Repository: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), more than ${ST.en('firecrawl', 'bare')} stars and a last push on 23 December 2026, per the GitHub API read on 23 December 2026
+- Licence: per the README, primarily AGPL-3.0, with the SDKs and some UI components under MIT; see the [LICENSE file](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Company: the privacy policy names SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"
+- Compliance: the pricing page lists SOC 2 Type II under security and the site shows a SOC 2 badge; PromptQuorum has not audited either
+- Firecrawl\'s homepage claims 96% coverage on its own 1,000-URL benchmark run on 13 January 2026 and a P95 latency of 3,387 ms. Those are vendor figures, not PromptQuorum measurements.
+- Firecrawl groups its endpoints by how much of the web you want to read at once. Per its self-hosting guide, the first four below are in the default self-hosted stack; the rest are Cloud features.
+- **Monitor** — re-check a page on a schedule and report changes; the pricing page lists 1 credit per page per check
+- Per Firecrawl\'s advanced scraping guide, its crawler reads robots.txt and applies the rules written for the user-agent token FirecrawlAgent as well as those written for *. Whether a given scrape is allowed is your decision, not something this review assesses.
+- **Per Firecrawl\'s docs, the self-hosted Docker Compose stack covers the core scrape, crawl, map and search routes; the hosted service adds Fire-engine, Alexandria and several features on top.** The repository\'s [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md), the [sel
+- Alexandria data providers
+- Not included; run on Firecrawl Cloud
+- Stack: per SELF_HOST.md, Compose runs the API and workers, Playwright, Redis, RabbitMQ, a PostgreSQL queue and an optional FoundationDB backend; only the API is published, on port 3002
+- Requirements: Git, Docker with Compose v2 and curl; the guide says Firecrawl does not publish a verified minimum host size
+- Release: the guide\'s quickstart pins v2.11.162, while the repository\'s tag list reached v2.11.987 on 22 December 2026; the guide says to review the target release\'s docker-compose.yaml before upgrading
+- Security: GitHub lists published advisories for a critical remote-code-execution issue (CVE-2026-72905, fixed in v2.11.31) and an arbitrary file read (CVE-2026-72904, fixed in v2.11.32), both published on 29 July 2026; the guide also says to run v2.11.586 or later for a DNS-rebinding fix and to keep
+- Before production: per SELF_HOST.md the default API has no authentication and the Compose file defines no persistent volumes, so add authentication, TLS, backups and monitoring first
+- Because the code is licensed AGPL-3.0, check its network-use terms with your legal team before offering a modified copy to others as a service.
+- Firecrawl Local: One Binary on Your Machine
+- **According to Firecrawl\'s docs, Firecrawl Local is one binary that scrapes, crawls and maps websites from your own machine, with no database, queue or container to run.** The source is in apps/local of the repository, and crates.io lists firecrawl-local 0.1.1 under AGPL-3.0, published on 19 Novemb
+- cargo install firecrawl-local (Rust, C compiler)
+- git clone, .env file, docker compose up
+- One binary, no database or queue
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Included in the default stack
+- Ollama or OpenAI-compatible provider
+- Need Chrome on your machine
+- In memory, end after an hour
+- Runs on your machine, per the docs: scrape, crawl, map, batch scrape and PDF or Office parsing; pages that need JavaScript render in the Chrome or Chromium you already have
+- Goes to Firecrawl Cloud, per the docs: search, pages that refuse your machine and Alexandria; FIRECRAWL_CLOUD=off is documented as sending nothing to Firecrawl Cloud, and cloud calls carry a random install ID and the tool name
+- Agent setup: firecrawl-local init adds an MCP server to Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI and Codex; the MCP package needs Node.js 22 or newer
+- API on localhost: firecrawl-local serve answers the Firecrawl v2 API on port 3002 and, per the docs, listens on 127.0.0.1 and needs no API key for local routes
+- Prompt-injection caution: the docs say an agent that reads a page with hidden instructions could be steered to an internal URL, and suggest registering the MCP server with --public-only if it browses sites you do not trust
+- Firecrawl\'s docs list the limits: json and summary formats are skipped, browser actions are ignored, jobs live in memory and the v0 and v1 API routes are not served.
+- Get Firecrawl: Hosted API, Local or Docker Compose
+- **Firecrawl has no desktop installer: the easiest path is to sign up for the hosted API, Firecrawl Local needs a Rust toolchain, and the Docker Compose path is a multi-step setup that needs a terminal.**
+- Firecrawl Local documentation
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- The hosted API needs an API key; the README also describes a keyless mode across MCP, the CLI and the API that is capped per IP address per day. The self-hosting guide says to pin an exact release instead of tracking the main branch.
+- **According to firecrawl.dev/pricing, Firecrawl\'s hosted plans are priced in credits, starting with a free tier of 1,000 credits per month.** The page, read on 23 December 2026, states "Effective December 21, 2026. Prices in USD." Per-month prices below are billed yearly, with the monthly-billing p
+- 15,000 credits, 5 concurrent
+- $333/month ($399 monthly)
+- $599/month ($749 monthly)
+- Per the pricing page: scrape and crawl cost 1 credit per page, map 1 credit per call, monitor 1 credit per page per check and search 2 credits per 10 results
+- Interact bills per browser minute: 2 credits for code-only sessions and 7 when the session uses a prompt; the JSON, question and highlight formats add 4 credits per page on scrape and crawl
+- A scrape that returns no result is not charged, and neither is a page answered with a 401, 403 or 429 status; other error statuses such as 404 or 500 still cost 1 credit
+- Credits roll over only on Scale (one month) and Enterprise; pay-as-you-go adds credits in 5 USD steps up to a monthly limit you set; payments run through Stripe
+- Firecrawl\'s terms say: "We do not provide refunds for any reason on our Services"; users can cancel, and charges stop at the end of the current billing period
+- Firecrawl says tax such as VAT is calculated from your location, and a tax ID does not always change the amount. PromptQuorum could not confirm a price list in another currency, so every figure here is in US dollars.
+- Firecrawl fits developers who need web content in an LLM-ready format and would rather not build their own crawler and renderer. This is PromptQuorum\'s reading of the documentation, not a test result.
+- Want to scrape and crawl on your own machine with one binary (Firecrawl Local) or can operate a Docker Compose stack for the core routes
+- Need page actions, Interact or Agent without paying for the hosted service
+- Want a double-click desktop app with no terminal, API key or Rust toolchain
+- **The directory lists one other tool in the same web-scraping category, the Obscura headless browser engine; the closest reviews are frameworks that consume web data.** Firecrawl sits upstream of them: it produces the clean text, and a framework decides what to do with it.
+- Lets an AI model drive a real browser
+- [Browser Use Review](/power-local-llm/browser-use-review)
+- See the [Local LLM Software Directory](/directory) for the full catalog, including the entries for Firecrawl and Obscura.
+- According to its README, read on 23 December 2026, the repository is primarily licensed AGPL-3.0, with the SDKs and some UI components under MIT. Firecrawl\'s docs say the hosted service adds Fire-engine, Alexandria, Agent and Interact, which the self-hosted stack does not include.
+- Per firecrawl.dev/pricing, read on 23 December 2026, the Free plan gives 1,000 credits per month with no card, and the AGPL-3.0 code can be self-hosted without a licence fee, though you pay for your own servers. The README also describes a keyless mode capped per IP address per day.
+- How much does Firecrawl cost?
+- According to firecrawl.dev/pricing, read on 23 December 2026, paid plans run from $16 per month billed yearly ($19 monthly) for Hobby to $599 per month billed yearly ($749 monthly) for Scale, plus custom Enterprise pricing. All prices are in US dollars, and credit use varies by endpoint.
+- According to Firecrawl\'s docs, read on 23 December 2026, it is one binary that scrapes, crawls and maps from your own machine and serves the Firecrawl v2 API on localhost. Search, Alexandria and pages that refuse your machine go to Firecrawl Cloud unless FIRECRAWL_CLOUD=off. PromptQuorum did not ru
+- Per Firecrawl\'s self-hosting guide, LLM-backed extraction can use Ollama or an OpenAI-compatible provider, and you should test that path separately. Olares\'s docs say local Ollama-based extraction may fail with "Failed to parse URL from /responses". PromptQuorum did not run it.
+- Per Firecrawl\'s GitHub repository, yes: firecrawl-mcp-server is MIT-licensed and targets clients such as Claude, Cursor and Windsurf. Firecrawl Local can also register itself as an MCP server.
+- The self-hosting guide, read on 23 December 2026, says Firecrawl does not publish a verified minimum host size; the stack runs several services, so plan capacity and test it.
+- According to the privacy policy, read on 23 December 2026, Firecrawl\'s servers are in the United States and data may pass through other countries in transit. PromptQuorum found no mention of model training in the policy or the terms.
+- Who is responsible for what I scrape?
+- Per Firecrawl\'s Terms of Service, read on 23 December 2026, you represent that you will use the Services only in compliance with all applicable laws and regulations. PromptQuorum does not assess whether a given scrape is lawful; this is not legal advice.
+- No. This review is based on pages PromptQuorum read on 23 December 2026: the official site, documentation, GitHub repository, pricing page, privacy policy and terms, not on hands-on benchmarks.
+- Official site; read on 23 December 2026 for the product overview and benchmark claims.
+- Plans, credits and per-operation credit costs; page states "Effective December 21, 2026".
+- Company, data location and retention statements; last revision shown as 26 December 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Firecrawl terms of service
+- Refund, compliance and governing-law terms.
+- Source repository, README and SELF_HOST.md; AGPL-3.0.
+- Latest published GitHub release, 19 June 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Firecrawl security advisories
+- Published advisories including CVE-2026-72905 and CVE-2026-72904.
+- Supported and unsupported features, requirements, security and Ollama note.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open source or Firecrawl Cloud
+- Capability comparison between self-hosting and Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Firecrawl Local documentation
+- Install, commands, what runs where, security and limits.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local on crates.io
+- Version 0.1.1, AGPL-3.0, published 19 November 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Firecrawl advanced scraping guide
+- robots.txt behaviour and the FirecrawlAgent user-agent token.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Third-party note on local Ollama-based extraction errors.
+- [Browser Use Review](/power-local-llm/browser-use-review) — a library that lets an AI model drive a real browser.
+- [Local LLM Software Directory](/directory) — the full catalog of local AI tools, including the Firecrawl entry.
+- /images/firecrawl-review-hero-de.webp
+- Entwickler, die Webseiten als sauberes Markdown oder JSON in eine lokale oder Cloud-LLM-Pipeline einspeisen wollen, über eine gehostete API, einen selbst gehosteten Docker-Stack oder die Firecrawl-Local-Binärdatei
+- Firecrawl Rezension: Open-Source-Web-Daten-API für LLM-Pipelines
+- Firecrawl Rezension: Kosten, Self-Hosting und Ollama
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), Quellcode unter [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) ist eine Web-Daten-API, die Websites für LLM-Anwendungen in Markdown, HTML, Screenshots oder strukturiertes JSON umwandelt. Sie gehört in ein Verzeichnis f
+- Firecrawl wandelt Websites in LLM-taugliches Markdown oder JSON um. Was die Doku zu AGPL-3.0, Firecrawl Local, Self-Hosting, Ollama und Kosten sagt.
+- **Laut Firecrawl (gelesen am 23. Dezember 2026) liefert die AGPL-3.0-Web-Daten-API Seiten als Markdown oder JSON, über einen gehosteten Dienst, einen Docker-Compose-Stack oder die Binärdatei Firecrawl Local.** PromptQuorum hat sie nicht getestet.
+- Kann Firecrawl auf eigener Hardware laufen?
+- Teilweise, laut Firecrawls Dokumentation (gelesen am 23. Dezember 2026). Der Docker-Compose-Stack führt die Kernrouten Scrape, Crawl, Map und Search aus und kann für LLM-gestützte Funktionen Ollama oder einen OpenAI-kompatiblen Endpunkt nutzen; Firecrawl Local ist eine separate Einzel-Binärdatei. Al
+- Lizenz: AGPL-3.0 laut GitHub-API (gelesen am 23. Dezember 2026), mit mehr als ${ST.de('firecrawl', 'bare')} GitHub-Sternen
+- Releases: Das letzte veröffentlichte GitHub-Release ist v2.11.0 (19. Juni 2026); die Tag-Liste erreichte am 22. Dezember 2026 v2.11.987, und der letzte Push war am 23. Dezember 2026, daher gilt keine Warnung vor einem inaktiven Projekt
+- Schnittstellen laut README: REST-API, SDKs für Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP und Elixir, eine CLI und ein MCP-Server
+- Firecrawl Local: eine Binärdatei auf Ihrem Rechner
+- Firecrawl beziehen: gehostete API, Local oder Docker Compose
+- Laut Website und Dokumentation von Firecrawl (gelesen am 23. Dezember 2026) wandelt Firecrawl Websites in LLM-taugliches Markdown oder JSON um und wird als gehosteter Dienst mit kostenlosem Tarif, als Docker-Compose-Stack oder als Binärdatei Firecrawl Local angeboten.
+- Firecrawl besucht Webseiten für Sie und liefert sauberen Text zurück, den ein Sprachmodell lesen kann. Laut Doku können Sie die gehostete Version bezahlen oder eine eigene Kopie betreiben, und ein Ollama-Modell kann den Extraktionsschritt auf Ihrer Hardware übernehmen. PromptQuorum hat diese Seiten 
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026): ein kostenloser Tarif mit 1.000 Credits pro Monat und bezahlte Tarife ab 16 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich); der Code lässt sich unter AGPL-3.0 ohne Lizenzgebühr selbst hosten, die Server betreiben Sie aber selbst
+- Laut Firecrawls Self-Hosting-Leitfaden lässt der Docker-Compose-Stack Fire-engine, Screenshots, Seitenaktionen, Agent, Interact und Alexandria aus
+- Laut Firecrawls Doku ist Firecrawl Local eine einzelne Binärdatei, die auf Ihrem Rechner scrapt, crawlt und Websites kartiert; Suche und Alexandria laufen über Firecrawl Cloud, sofern Sie nicht FIRECRAWL_CLOUD=off setzen
+- Die Extraktion mit lokalen Modellen über Ollama wird laut Firecrawls Doku unterstützt, die rät, diesen Weg separat zu testen; die Doku von Olares nennt dafür den möglichen Fehler „Failed to parse URL from /responses“
+- Laut Self-Hosting-Leitfaden ist die standardmäßige selbst gehostete API nicht authentifiziert, und GitHub listet eine kritische Sicherheitslücke für Remote-Code-Ausführung, behoben in v2.11.31; legen Sie daher ein aktuelles Release fest
+- Firecrawls Datenschutzerklärung nennt Server in den USA und bezeichnet das Unternehmen als Delaware Corporation
+- **Laut Firecrawl ist es eine Wissensinfrastruktur für KI-Agenten: Sie senden eine URL oder eine Suchanfrage und erhalten den Seiteninhalt in einem Format, das ein LLM direkt verwenden kann.** Das Unternehmen betreibt den gehosteten Dienst unter [firecrawl.dev](https://www.firecrawl.dev). Die Startse
+- Produkttyp: eine REST-API mit SDKs, CLI und MCP-Server, angeboten als gehosteter Dienst und als Quellcode, den Sie selbst betreiben können
+- Repository: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), mehr als ${ST.de('firecrawl', 'bare')} Sterne und ein letzter Push am 23. Dezember 2026, laut GitHub-API (gelesen am 23. Dezember 2026)
+- Lizenz: laut README überwiegend AGPL-3.0, die SDKs und einige UI-Komponenten stehen unter MIT; siehe [LICENSE-Datei](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Unternehmen: Die Datenschutzerklärung nennt SideGuide Technologies Inc. d/b/a Firecrawl, „registered as a corporation in Delaware“
+- Compliance: Die Preisseite führt SOC 2 Type II unter Sicherheit auf, und die Website zeigt ein SOC-2-Siegel; PromptQuorum hat beides nicht geprüft
+- Die Startseite von Firecrawl nennt 96 % Abdeckung bei einem eigenen Benchmark mit 1.000 URLs vom 13. Januar 2026 und eine P95-Latenz von 3.387 ms. Das sind Herstellerangaben, keine Messungen von PromptQuorum.
+- Firecrawl gliedert seine Endpunkte danach, wie viel des Webs Sie auf einmal lesen wollen. Laut Self-Hosting-Leitfaden stehen die ersten vier im selbst gehosteten Standard-Stack bereit; der Rest sind Cloud-Funktionen.
+- **Monitor** — eine Seite nach Zeitplan erneut prüfen und Änderungen melden; die Preisseite nennt 1 Credit pro Seite und Prüfung
+- Laut Firecrawls Leitfaden zum fortgeschrittenen Scraping liest der Crawler die robots.txt und wendet die Regeln für das User-Agent-Token FirecrawlAgent sowie die Regeln für * an. Ob ein bestimmter Scrape erlaubt ist, entscheiden Sie selbst; diese Rezension bewertet das nicht.
+- **Laut Firecrawls Doku deckt der selbst gehostete Docker-Compose-Stack die Kernrouten Scrape, Crawl, Map und Search ab; der gehostete Dienst ergänzt Fire-engine, Alexandria und mehrere Funktionen.** Die [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) des Repositorys, de
+- Nicht enthalten; laufen in Firecrawl Cloud
+- Stack: laut SELF_HOST.md startet Compose API und Worker, Playwright, Redis, RabbitMQ, eine PostgreSQL-Queue und ein optionales FoundationDB-Backend; nur die API wird veröffentlicht, auf Port 3002
+- Voraussetzungen: Git, Docker mit Compose v2 und curl; laut Leitfaden veröffentlicht Firecrawl keine geprüfte Mindestgröße für den Host
+- Release: Der Schnellstart des Leitfadens legt v2.11.162 fest, während die Tag-Liste des Repositorys am 22. Dezember 2026 v2.11.987 erreichte; der Leitfaden rät, vor einem Upgrade die docker-compose.yaml des Ziel-Releases zu prüfen
+- Sicherheit: GitHub listet veröffentlichte Advisories zu einer kritischen Remote-Code-Ausführung (CVE-2026-72905, behoben in v2.11.31) und einem beliebigen Dateizugriff (CVE-2026-72904, behoben in v2.11.32), beide am 29. Juli 2026 veröffentlicht; der Leitfaden rät außerdem zu v2.11.586 oder neuer weg
+- Vor dem Produktivbetrieb: Laut SELF_HOST.md hat die Standard-API keine Authentifizierung und die Compose-Datei definiert keine persistenten Volumes, ergänzen Sie daher zuerst Authentifizierung, TLS, Backups und Monitoring
+- Da der Code unter AGPL-3.0 lizenziert ist, klären Sie die Bedingungen zur Netzwerknutzung mit Ihrer Rechtsabteilung, bevor Sie eine geänderte Kopie anderen als Dienst anbieten.
+- Firecrawl Local: eine Binärdatei auf Ihrem Rechner
+- **Laut Firecrawls Doku ist Firecrawl Local eine einzelne Binärdatei, die Websites auf Ihrem eigenen Rechner scrapt, crawlt und kartiert, ohne Datenbank, Queue oder Container.** Der Quellcode liegt in apps/local des Repositorys, und crates.io führt firecrawl-local 0.1.1 unter AGPL-3.0, veröffentlicht
+- cargo install firecrawl-local (Rust, C-Compiler)
+- git clone, .env-Datei, docker compose up
+- Eine Binärdatei, keine Datenbank oder Queue
+- API, Worker, Playwright, Redis, RabbitMQ, PostgreSQL
+- Läuft über Firecrawl Cloud
+- Im Standard-Stack enthalten
+- JSON- und Summary-Formate
+- Ollama oder OpenAI-kompatibler Anbieter
+- Brauchen Chrome auf Ihrem Rechner
+- Im Speicher, enden nach einer Stunde
+- PostgreSQL-basierte Queue
+- Läuft laut Doku auf Ihrem Rechner: Scrape, Crawl, Map, Batch Scrape sowie PDF- und Office-Parsing; Seiten, die JavaScript brauchen, werden im vorhandenen Chrome oder Chromium gerendert
+- Läuft laut Doku über Firecrawl Cloud: Suche, Seiten, die Ihren Rechner abweisen, und Alexandria; FIRECRAWL_CLOUD=off ist dokumentiert als „nichts geht an Firecrawl Cloud“, und Cloud-Aufrufe tragen eine zufällige Installations-ID und den Tool-Namen
+- Agent-Einrichtung: firecrawl-local init trägt einen MCP-Server in Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI und Codex ein; das MCP-Paket braucht Node.js 22 oder neuer
+- API auf localhost: firecrawl-local serve beantwortet die Firecrawl-v2-API auf Port 3002, lauscht laut Doku auf 127.0.0.1 und braucht für lokale Routen keinen API-Schlüssel
+- Hinweis zu Prompt-Injection: Laut Doku könnte ein Agent, der eine Seite mit versteckten Anweisungen liest, zu einer internen URL gelenkt werden; sie empfiehlt, den MCP-Server mit --public-only zu registrieren, wenn er Seiten besucht, denen Sie nicht vertrauen
+- Firecrawls Doku nennt die Grenzen: json- und summary-Formate werden übersprungen, Browser-Aktionen ignoriert, Jobs liegen im Speicher, und die API-Routen v0 und v1 werden nicht bereitgestellt.
+- Firecrawl beziehen: gehostete API, Local oder Docker Compose
+- **Firecrawl hat keinen Desktop-Installer: Der einfachste Weg ist die Anmeldung bei der gehosteten API, Firecrawl Local braucht eine Rust-Toolchain, und der Docker-Compose-Weg ist ein mehrstufiges Setup, das ein Terminal erfordert.**
+- Dokumentation zu Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- Die gehostete API braucht einen API-Schlüssel; das README beschreibt außerdem einen schlüssellosen Modus für MCP, CLI und API, der pro IP-Adresse und Tag begrenzt ist. Der Self-Hosting-Leitfaden rät, ein exaktes Release festzulegen, statt dem Main-Branch zu folgen.
+- **Laut firecrawl.dev/pricing werden die gehosteten Tarife von Firecrawl in Credits abgerechnet, beginnend mit einem kostenlosen Tarif von 1.000 Credits pro Monat.** Die Seite (gelesen am 23. Dezember 2026) nennt „Effective December 21, 2026. Prices in USD.“ Die Monatspreise unten gelten bei jährlich
+- 16 $/Monat (19 $ monatlich)
+- 15.000 Credits, 5 parallel
+- 83 $/Monat (99 $ monatlich)
+- 333 $/Monat (399 $ monatlich)
+- 599 $/Monat (749 $ monatlich)
+- Laut Preisseite kosten Scrape und Crawl 1 Credit pro Seite, Map 1 Credit pro Aufruf, Monitor 1 Credit pro Seite und Prüfung und Search 2 Credits pro 10 Ergebnisse
+- Interact wird pro Browser-Minute berechnet: 2 Credits für reine Code-Sitzungen und 7, wenn die Sitzung einen Prompt nutzt; die Formate JSON, Question und Highlight kosten bei Scrape und Crawl 4 Credits pro Seite zusätzlich
+- Ein Scrape ohne Ergebnis wird nicht berechnet, ebenso wenig eine Seite, die mit Status 401, 403 oder 429 antwortet; andere Fehlerstatus wie 404 oder 500 kosten weiterhin 1 Credit
+- Credits werden nur bei Scale (einen Monat) und Enterprise übertragen; Pay-as-you-go fügt Credits in Schritten von 5 USD bis zu einem selbst gesetzten Monatslimit hinzu; Zahlungen laufen über Stripe
+- Firecrawls Nutzungsbedingungen sagen: „We do not provide refunds for any reason on our Services“; Nutzer können kündigen, und die Abbuchungen enden mit dem Ende des laufenden Abrechnungszeitraums
+- Laut Firecrawl wird Steuer wie die Mehrwertsteuer anhand Ihres Standorts berechnet, und eine Steuernummer ändert den Betrag nicht immer. PromptQuorum konnte keine Preisliste in einer anderen Währung bestätigen, daher stehen alle Beträge in US-Dollar.
+- Firecrawl passt zu Entwicklern, die Webinhalte in einem LLM-tauglichen Format brauchen und keinen eigenen Crawler samt Renderer bauen wollen. Das ist PromptQuorums Lesart der Dokumentation, kein Testergebnis.
+- auf dem eigenen Rechner mit einer Binärdatei scrapen und crawlen wollen (Firecrawl Local) oder einen Docker-Compose-Stack für die Kernrouten betreiben können
+- Seitenaktionen, Interact oder Agent brauchen, ohne den gehosteten Dienst zu bezahlen
+- eine Desktop-App per Doppelklick ohne Terminal, API-Schlüssel oder Rust-Toolchain wollen
+- **Das Verzeichnis führt in derselben Scraping-Kategorie nur ein weiteres Tool, die Headless-Browser-Engine Obscura; die nächsten Reviews sind Frameworks, die Webdaten verarbeiten.** Firecrawl liegt vor ihnen: Es liefert den sauberen Text, und ein Framework entscheidet, was damit geschieht.
+- Lässt ein KI-Modell einen echten Browser steuern
+- [Browser Use Review](/de/power-local-llm/browser-use-review)
+- Den vollständigen Katalog samt den Einträgen zu Firecrawl und Obscura finden Sie im [Local LLM Software Directory](/de/directory).
+- Laut README (gelesen am 23. Dezember 2026) steht das Repository überwiegend unter AGPL-3.0, die SDKs und einige UI-Komponenten unter MIT. Laut Firecrawls Doku ergänzt der gehostete Dienst Fire-engine, Alexandria, Agent und Interact, die der selbst gehostete Stack nicht enthält.
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026) bietet der Free-Tarif 1.000 Credits pro Monat ohne Karte, und der AGPL-3.0-Code lässt sich ohne Lizenzgebühr selbst hosten, die eigenen Server bezahlen Sie aber selbst. Das README beschreibt außerdem einen schlüssellosen Modus, der pro IP-Adr
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026) reichen die bezahlten Tarife von 16 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich) für Hobby bis 599 $ pro Monat bei jährlicher Abrechnung (749 $ monatlich) für Scale, dazu individuelle Enterprise-Preise. Alle Preise stehen in US-Doll
+- Laut Firecrawls Doku (gelesen am 23. Dezember 2026) ist es eine Binärdatei, die auf Ihrem Rechner scrapt, crawlt und kartiert und die Firecrawl-v2-API auf localhost bereitstellt. Suche, Alexandria und Seiten, die Ihren Rechner abweisen, laufen über Firecrawl Cloud, sofern FIRECRAWL_CLOUD=off nicht g
+- Laut Firecrawls Self-Hosting-Leitfaden kann die LLM-gestützte Extraktion Ollama oder einen OpenAI-kompatiblen Anbieter nutzen, und Sie sollten diesen Weg separat testen. Die Doku von Olares nennt, dass die lokale Ollama-Extraktion mit „Failed to parse URL from /responses“ fehlschlagen kann. PromptQu
+- Laut Firecrawls GitHub-Repository ja: firecrawl-mcp-server steht unter der MIT-Lizenz und richtet sich an Clients wie Claude, Cursor und Windsurf. Firecrawl Local kann sich außerdem selbst als MCP-Server eintragen.
+- Der Self-Hosting-Leitfaden (gelesen am 23. Dezember 2026) sagt, dass Firecrawl keine geprüfte Mindestgröße für den Host veröffentlicht; der Stack startet mehrere Dienste, planen Sie die Kapazität also und testen Sie sie.
+- Laut Datenschutzerklärung (gelesen am 23. Dezember 2026) stehen Firecrawls Server in den USA, und Daten können auf dem Transportweg andere Länder durchlaufen. PromptQuorum fand in Erklärung und Nutzungsbedingungen keine Erwähnung von Modelltraining.
+- Wer ist für das verantwortlich, was ich scrape?
+- Laut Firecrawls Nutzungsbedingungen (gelesen am 23. Dezember 2026) versichern Sie, die Dienste nur in Übereinstimmung mit allen geltenden Gesetzen und Vorschriften zu nutzen. PromptQuorum bewertet nicht, ob ein bestimmter Scrape rechtmäßig ist; das ist keine Rechtsberatung.
+- Nein. Diese Rezension stützt sich auf Seiten, die PromptQuorum am 23. Dezember 2026 gelesen hat: die offizielle Website, die Dokumentation, das GitHub-Repository, die Preisseite, die Datenschutzerklärung und die Nutzungsbedingungen, nicht auf eigene Benchmarks.
+- Offizielle Website; am 23. Dezember 2026 für Produktüberblick und Benchmark-Angaben gelesen.
+- Tarife, Credits und Credit-Kosten pro Operation; die Seite nennt „Effective December 21, 2026“.
+- Angaben zu Unternehmen, Datenstandort und Aufbewahrung; letzte Überarbeitung am 26. Dezember 2024 angegeben.
+- https://www.firecrawl.dev/terms-of-service
+- Firecrawl-Nutzungsbedingungen
+- Bedingungen zu Erstattung, Rechtskonformität und anwendbarem Recht.
+- Quell-Repository, README und SELF_HOST.md; AGPL-3.0.
+- Letztes veröffentlichtes GitHub-Release, 19. Juni 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Firecrawl Security Advisories
+- Veröffentlichte Advisories, darunter CVE-2026-72905 und CVE-2026-72904.
+- Unterstützte und nicht unterstützte Funktionen, Voraussetzungen, Sicherheit und Ollama-Hinweis.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open Source oder Firecrawl Cloud
+- Funktionsvergleich zwischen Self-Hosting und Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Firecrawl-Local-Dokumentation
+- Installation, Befehle, was wo läuft, Sicherheit und Grenzen.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local auf crates.io
+- Version 0.1.1, AGPL-3.0, veröffentlicht am 19. November 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Firecrawl-Leitfaden zum fortgeschrittenen Scraping
+- robots.txt-Verhalten und das User-Agent-Token FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Hinweis eines Dritten zu Fehlern bei der lokalen Ollama-Extraktion.
+- [Browser Use Review](/de/power-local-llm/browser-use-review) — eine Bibliothek, mit der ein KI-Modell einen echten Browser steuert.
+- [Local LLM Software Directory](/de/directory) — der vollständige Katalog lokaler KI-Tools, einschließlich des Firecrawl-Eintrags.
+- /images/firecrawl-review-hero-es.webp
+- Desarrolladores que quieren pasar páginas web a una canalización de LLM local o en la nube como Markdown o JSON limpio, mediante una API alojada, una pila Docker autoalojada o el binario Firecrawl Local
+- Reseña de Firecrawl: API de datos web de código abierto para LLM
+- Reseña de Firecrawl: precio, plan gratis y autoalojamiento
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), código fuente en [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) es una API de datos web que convierte sitios web en Markdown, HTML, capturas de pantalla o JSON estructurado para aplicaciones de LLM. Tiene lugar en un d
+- Firecrawl convierte sitios web en Markdown o JSON para LLM. Qué dice su documentación sobre AGPL-3.0, Firecrawl Local, autoalojamiento, Ollama y precios.
+- **Según Firecrawl (leído el 23 de diciembre de 2026), su API de datos web AGPL-3.0 devuelve páginas como Markdown o JSON, mediante un servicio alojado, una pila Docker Compose o el binario Firecrawl Local.** PromptQuorum no la probó.
+- ¿Puede Firecrawl ejecutarse en mi propio hardware?
+- En parte, según la documentación de Firecrawl leída el 23 de diciembre de 2026. La pila Docker Compose ejecuta las rutas básicas de scrape, crawl, map y search y puede usar Ollama o un endpoint compatible con OpenAI para las funciones basadas en LLM; Firecrawl Local es un binario único aparte. Alexa
+- Licencia: AGPL-3.0 según la API de GitHub (leída el 23 de diciembre de 2026), con más de ${ST.es('firecrawl', 'bare')} estrellas en GitHub
+- Versiones: la última versión publicada en GitHub es v2.11.0 (19 de junio de 2026); la lista de etiquetas llegó a v2.11.987 el 22 de diciembre de 2026 y el último push fue el 23 de diciembre de 2026, por lo que no se aplica aviso de proyecto inactivo
+- Interfaces según el README: API REST, SDK para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP y Elixir, una CLI y un servidor MCP
+- Firecrawl autoalojado frente a alojado
+- Firecrawl Local: un binario en tu equipo
+- Cómo obtener Firecrawl: API alojada, Local o Docker Compose
+- Según el sitio y la documentación de Firecrawl (leídos el 23 de diciembre de 2026), Firecrawl convierte sitios web en Markdown o JSON listos para LLM y se ofrece como servicio alojado con plan gratuito, como pila Docker Compose o como el binario Firecrawl Local.
+- Firecrawl visita páginas web por ti y devuelve texto limpio que un modelo de lenguaje puede leer. Según su documentación, puedes pagar la versión alojada o ejecutar tu propia copia, y un modelo de Ollama puede encargarse del paso de extracción en tu hardware. PromptQuorum leyó estas páginas y no pro
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026): un plan gratuito de 1.000 créditos al mes y planes de pago desde 16 $ al mes con facturación anual (19 $ mensual); el código es gratis de autoalojar con AGPL-3.0, pero los servidores los pones tú
+- Según la guía de autoalojamiento de Firecrawl, la pila Docker Compose deja fuera Fire-engine, las capturas de pantalla, las acciones de página, Agent, Interact y Alexandria
+- Según la documentación de Firecrawl, Firecrawl Local es un binario único que hace scrape, crawl y map en tu equipo; la búsqueda y Alexandria pasan por Firecrawl Cloud salvo que definas FIRECRAWL_CLOUD=off
+- La extracción con modelos locales mediante Ollama es compatible según la documentación de Firecrawl, que indica probar esa vía por separado; la documentación de Olares dice que puede fallar con «Failed to parse URL from /responses»
+- Según la guía de autoalojamiento, la API autoalojada por defecto no tiene autenticación, y GitHub lista un aviso crítico de ejecución remota de código corregido en v2.11.31, así que fija una versión actual
+- La política de privacidad de Firecrawl indica que sus servidores están en Estados Unidos y describe a la empresa como corporación de Delaware
+- **Según Firecrawl, es infraestructura de conocimiento para agentes de IA: le envías una URL o una consulta de búsqueda y devuelve el contenido de la página en un formato que un LLM puede usar directamente.** La empresa opera el servicio alojado en [firecrawl.dev](https://www.firecrawl.dev). Su págin
+- Tipo de producto: una API REST con SDK, CLI y servidor MCP, ofrecida como servicio alojado y como código fuente que puedes ejecutar tú
+- Repositorio: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), más de ${ST.es('firecrawl', 'bare')} estrellas y último push el 23 de diciembre de 2026, según la API de GitHub (leída el 23 de diciembre de 2026)
+- Licencia: según el README, principalmente AGPL-3.0, con los SDK y algunos componentes de interfaz bajo MIT; consulta el [archivo LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Empresa: la política de privacidad nombra a SideGuide Technologies Inc. d/b/a Firecrawl, «registered as a corporation in Delaware»
+- Cumplimiento: la página de precios lista SOC 2 Type II en seguridad y el sitio muestra una insignia SOC 2; PromptQuorum no ha auditado esas menciones
+- La página principal de Firecrawl afirma una cobertura del 96 % en su propio benchmark de 1.000 URL del 13 de enero de 2026 y una latencia P95 de 3.387 ms. Son cifras del fabricante, no mediciones de PromptQuorum.
+- Firecrawl agrupa sus endpoints según cuánta parte de la web quieres leer de una vez. Según su guía de autoalojamiento, los cuatro primeros están en la pila autoalojada por defecto; el resto son funciones de Cloud.
+- **Scrape** — obtiene una URL y devuelve Markdown, HTML, metadatos o JSON basado en un esquema; también analiza PDF y archivos DOCX alojados en la web
+- **Crawl** — hace scrape de todas las páginas accesibles de un sitio con una sola solicitud
+- **Map** — lista las URL de un sitio sin hacer scrape de su contenido
+- **Search** — ejecuta una búsqueda web y devuelve resultados con el contenido completo de la página
+- **Monitor** — vuelve a revisar una página según un calendario y avisa de cambios; la página de precios indica 1 crédito por página y revisión
+- **Interact** — hace scrape de una página y luego hace clic, navega y la opera con prompts o código (función de Cloud)
+- **Agent** — describes los datos que necesitas y Firecrawl los reúne de forma autónoma (función de Cloud)
+- Según la guía de scraping avanzado de Firecrawl, su rastreador lee robots.txt y aplica las reglas escritas para el token de agente de usuario FirecrawlAgent y las escritas para *. Si un scrape concreto está permitido lo decides tú; esta reseña no lo evalúa.
+- Firecrawl autoalojado frente a alojado
+- **Según la documentación de Firecrawl, la pila Docker Compose autoalojada cubre las rutas básicas de scrape, crawl, map y search; el servicio alojado añade Fire-engine, Alexandria y varias funciones.** El [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) del repositorio, 
+- No incluido; ejecuta Fire-engine aparte
+- No están en la pila por defecto
+- Proveedores de Alexandria
+- No incluidos; se ejecutan en Firecrawl Cloud
+- Sí, precio por herramienta
+- Conecta Ollama o un proveedor compatible con OpenAI
+- Tú te encargas de seguridad, uptime y actualizaciones
+- Pila: según SELF_HOST.md, Compose ejecuta la API y los workers, Playwright, Redis, RabbitMQ, una cola PostgreSQL y un backend FoundationDB opcional; solo se publica la API, en el puerto 3002
+- Requisitos: Git, Docker con Compose v2 y curl; según la guía, Firecrawl no publica un tamaño mínimo de host verificado
+- Versión: el inicio rápido de la guía fija v2.11.162, mientras que la lista de etiquetas del repositorio llegó a v2.11.987 el 22 de diciembre de 2026; la guía indica revisar el docker-compose.yaml de la versión de destino antes de actualizar
+- Seguridad: GitHub lista avisos publicados sobre una ejecución remota de código crítica (CVE-2026-72905, corregida en v2.11.31) y una lectura arbitraria de archivos (CVE-2026-72904, corregida en v2.11.32), ambos publicados el 29 de julio de 2026; la guía indica además usar v2.11.586 o posterior por u
+- Antes de producción: según SELF_HOST.md, la API por defecto no tiene autenticación y el archivo Compose no define volúmenes persistentes, así que añade antes autenticación, TLS, copias de seguridad y monitorización
+- Como el código tiene licencia AGPL-3.0, consulta con tu equipo legal sus condiciones de uso en red antes de ofrecer una copia modificada a terceros como servicio.
+- Firecrawl Local: un binario en tu equipo
+- **Según la documentación de Firecrawl, Firecrawl Local es un binario que hace scrape, crawl y map de sitios web desde tu propio equipo, sin base de datos, cola ni contenedor que mantener.** El código está en apps/local del repositorio, y crates.io lista firecrawl-local 0.1.1 con licencia AGPL-3.0, p
+- cargo install firecrawl-local (Rust, compilador C)
+- git clone, archivo .env, docker compose up
+- Un binario, sin base de datos ni cola
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Incluida en la pila por defecto
+- Se omiten con una advertencia
+- Ollama o proveedor compatible con OpenAI
+- Requieren Chrome en tu equipo
+- No están en la pila por defecto
+- En memoria, terminan tras una hora
+- Cola respaldada por PostgreSQL
+- Se ejecuta en tu equipo, según la documentación: scrape, crawl, map, batch scrape y análisis de PDF y archivos de Office; las páginas que necesitan JavaScript se renderizan en el Chrome o Chromium que ya tengas
+- Pasa por Firecrawl Cloud, según la documentación: búsqueda, páginas que rechazan tu equipo y Alexandria; FIRECRAWL_CLOUD=off está documentado como «nada va a Firecrawl Cloud», y las llamadas a Cloud llevan un ID de instalación aleatorio y el nombre de la herramienta
+- Configuración del agente: firecrawl-local init añade un servidor MCP a Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI y Codex; el paquete MCP necesita Node.js 22 o posterior
+- API en localhost: firecrawl-local serve responde la API v2 de Firecrawl en el puerto 3002, escucha en 127.0.0.1 según la documentación y no necesita clave de API para las rutas locales
+- Precaución con prompt injection: según la documentación, un agente que lea una página con instrucciones ocultas podría ser dirigido a una URL interna; sugiere registrar el servidor MCP con --public-only si navega por sitios en los que no confías
+- La documentación de Firecrawl enumera los límites: los formatos json y summary se omiten, las acciones del navegador se ignoran, los trabajos viven en memoria y no se sirven las rutas de API v0 y v1.
+- Cómo obtener Firecrawl: API alojada, Local o Docker Compose
+- **Firecrawl no tiene instalador de escritorio: lo más fácil es registrarse en la API alojada, Firecrawl Local necesita una toolchain de Rust y la vía Docker Compose es una configuración de varios pasos que requiere terminal.**
+- Sitio web y registro de la API alojada
+- Documentación de Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/es/contributing/self-host)
+- La API alojada necesita una clave de API; el README describe además un modo sin clave para MCP, CLI y API, limitado por dirección IP y por día. La guía de autoalojamiento indica fijar una versión exacta en lugar de seguir la rama main.
+- **Según firecrawl.dev/pricing, los planes alojados de Firecrawl se cobran en créditos, empezando por un plan gratuito de 1.000 créditos al mes.** La página (leída el 23 de diciembre de 2026) indica «Effective December 21, 2026. Prices in USD.» Los precios mensuales de abajo corresponden a facturació
+- 15.000 créditos, 5 simultáneas
+- 333 $/mes (399 $ mensual)
+- 599 $/mes (749 $ mensual)
+- Según la página de precios, scrape y crawl cuestan 1 crédito por página, map 1 crédito por llamada, monitor 1 crédito por página y revisión y search 2 créditos por 10 resultados
+- Interact se factura por minuto de navegador: 2 créditos para sesiones solo con código y 7 cuando la sesión usa un prompt; los formatos JSON, question y highlight suman 4 créditos por página en scrape y crawl
+- Un scrape sin resultado es gratuito, igual que una página que responde con estado 401, 403 o 429; otros estados de error, como 404 o 500, siguen costando 1 crédito
+- Los créditos se acumulan solo en Scale (un mes) y Enterprise; el pago por uso añade créditos en pasos de 5 USD hasta un límite mensual que tú fijas; los pagos pasan por Stripe
+- Los términos de Firecrawl dicen: «We do not provide refunds for any reason on our Services»; los usuarios pueden cancelar y los cargos terminan al final del periodo de facturación en curso
+- Según Firecrawl, impuestos como el IVA se calculan según tu ubicación, y un número fiscal no siempre cambia el importe. PromptQuorum no pudo confirmar una lista de precios en otra moneda, así que todas las cifras están en dólares estadounidenses.
+- Firecrawl encaja con desarrolladores que necesitan contenido web en un formato listo para LLM y prefieren no construir su propio rastreador y renderizador. Es la lectura de PromptQuorum de la documentación, no un resultado de pruebas.
+- Alimentas canalizaciones de RAG, agentes o fine-tuning con páginas web y quieres Markdown o JSON en lugar de HTML sin procesar
+- Quieres hacer scrape y crawl en tu propio equipo con un binario (Firecrawl Local) o puedes operar una pila Docker Compose para las rutas básicas
+- Necesitas acciones de página, Interact o Agent sin pagar el servicio alojado
+- Quieres una aplicación de escritorio con doble clic, sin terminal, clave de API ni toolchain de Rust
+- No puedes aceptar a un procesador con sede en EE. UU. para el contenido extraído en el plan alojado
+- **El directorio lista una sola herramienta más en la misma categoría de scraping, el motor de navegador headless Obscura; las reseñas más cercanas son frameworks que consumen datos web.** Firecrawl está antes que ellos: produce el texto limpio y un framework decide qué hacer con él.
+- Framework general para aplicaciones de LLM
+- Framework de agentes con tipado seguro sobre Pydantic
+- Programar, no promptear, canalizaciones de modelos de lenguaje
+- Permite que un modelo de IA maneje un navegador real
+- [Reseña de Browser Use](/es/power-local-llm/browser-use-review)
+- Consulta el [Local LLM Software Directory](/es/directory) para ver el catálogo completo, con las entradas de Firecrawl y Obscura.
+- ¿Firecrawl es de código abierto?
+- Según su README (leído el 23 de diciembre de 2026), el repositorio tiene principalmente licencia AGPL-3.0, con los SDK y algunos componentes de interfaz bajo MIT. Según la documentación de Firecrawl, el servicio alojado añade Fire-engine, Alexandria, Agent e Interact, que la pila autoalojada no incl
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026), el plan Free da 1.000 créditos al mes sin tarjeta, y el código AGPL-3.0 se puede autoalojar sin coste de licencia, aunque tus propios servidores los pagas tú. El README describe además un modo sin clave limitado por dirección IP y por d
+- ¿Cuánto cuesta Firecrawl?
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026), los planes de pago van de 16 $ al mes con facturación anual (19 $ mensual) en Hobby a 599 $ al mes con facturación anual (749 $ mensual) en Scale, más precios a medida para Enterprise. Todos los precios están en dólares estadounidenses 
+- Según la documentación de Firecrawl (leída el 23 de diciembre de 2026), es un binario que hace scrape, crawl y map desde tu equipo y sirve la API v2 de Firecrawl en localhost. La búsqueda, Alexandria y las páginas que rechazan tu equipo pasan por Firecrawl Cloud salvo que definas FIRECRAWL_CLOUD=off
+- ¿Firecrawl funciona con Ollama?
+- Según la guía de autoalojamiento de Firecrawl, la extracción basada en LLM puede usar Ollama o un proveedor compatible con OpenAI, y conviene probar esa vía por separado. La documentación de Olares dice que la extracción local con Ollama puede fallar con «Failed to parse URL from /responses». Prompt
+- Según el repositorio de GitHub de Firecrawl, sí: firecrawl-mcp-server tiene licencia MIT y está pensado para clientes como Claude, Cursor y Windsurf. Firecrawl Local también puede registrarse como servidor MCP.
+- La guía de autoalojamiento (leída el 23 de diciembre de 2026) dice que Firecrawl no publica un tamaño mínimo de host verificado; la pila ejecuta varios servicios, así que planifica la capacidad y pruébala.
+- Según la política de privacidad (leída el 23 de diciembre de 2026), los servidores de Firecrawl están en Estados Unidos y los datos pueden pasar por otros países durante la transmisión. La política y los términos que leyó PromptQuorum no mencionan el entrenamiento de modelos.
+- ¿Quién es responsable de lo que extraigo?
+- Según los términos de servicio de Firecrawl (leídos el 23 de diciembre de 2026), declaras que usarás los servicios solo cumpliendo todas las leyes y normas aplicables. PromptQuorum no evalúa si un scrape concreto es legal; esto no es asesoramiento jurídico.
+- ¿PromptQuorum ha probado Firecrawl?
+- No. Esta reseña se basa en páginas que PromptQuorum leyó el 23 de diciembre de 2026: el sitio oficial, la documentación, el repositorio de GitHub, la página de precios, la política de privacidad y los términos, no en pruebas propias.
+- Sitio oficial; leído el 23 de diciembre de 2026 para la descripción del producto y las afirmaciones de benchmark.
+- Planes, créditos y coste en créditos por operación; la página indica «Effective December 21, 2026».
+- Empresa, ubicación de los datos y retención; última revisión indicada: 26 de diciembre de 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Términos de servicio de Firecrawl
+- Términos de reembolso, cumplimiento de la ley y ley aplicable.
+- Repositorio, README y SELF_HOST.md; AGPL-3.0.
+- Última versión publicada en GitHub, 19 de junio de 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avisos de seguridad de Firecrawl
+- Avisos publicados, incluidos CVE-2026-72905 y CVE-2026-72904.
+- https://docs.firecrawl.dev/es/contributing/self-host
+- Funciones compatibles y no compatibles, requisitos, seguridad y nota sobre Ollama.
+- https://docs.firecrawl.dev/es/contributing/open-source-or-cloud
+- Código abierto o Firecrawl Cloud
+- Comparación de capacidades entre autoalojamiento y Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentación de Firecrawl Local
+- Instalación, comandos, qué se ejecuta dónde, seguridad y límites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local en crates.io
+- Versión 0.1.1, AGPL-3.0, publicada el 19 de noviembre de 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guía de scraping avanzado de Firecrawl
+- Comportamiento de robots.txt y el token de agente FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Nota de un tercero sobre errores en la extracción local con Ollama.
+- [Reseña de LangChain](/es/power-local-llm/langchain-review) — un framework general que puede consumir contenido web extraído.
+- [Reseña de Browser Use](/es/power-local-llm/browser-use-review) — una biblioteca que permite que un modelo de IA maneje un navegador real.
+- [Local LLM Software Directory](/es/directory) — el catálogo completo de herramientas de IA local, incluida la entrada de Firecrawl.
+- /images/firecrawl-review-hero-fr.webp
+- Développeurs qui veulent transmettre des pages web à un pipeline LLM local ou cloud sous forme de Markdown ou de JSON propre, via une API hébergée, une pile Docker auto-hébergée ou le binaire Firecrawl Local
+- Avis sur Firecrawl : API open source de données web pour LLM
+- Avis sur Firecrawl : API de scraping open source pour LLM
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), code source sur [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) est une API de données web qui transforme des sites en Markdown, HTML, captures d\'écran ou JSON structuré pour des applications LLM. Il a sa place dans un
+- Firecrawl convertit des sites en Markdown ou JSON pour LLM. Ce que dit sa documentation sur AGPL-3.0, Firecrawl Local, l\'auto-hébergement, Ollama, prix.
+- **Selon Firecrawl (lu le 23 décembre 2026), son API de données web sous AGPL-3.0 renvoie des pages en Markdown ou JSON, via un service hébergé, une pile Docker Compose ou le binaire Firecrawl Local.** PromptQuorum ne l\'a pas testée.
+- Firecrawl peut-il tourner sur mon propre matériel ?
+- En partie, selon la documentation de Firecrawl lue le 23 décembre 2026. La pile Docker Compose exécute les routes de base scrape, crawl, map et search et peut utiliser Ollama ou un point d\'accès compatible OpenAI pour les fonctions appuyées sur un LLM ; Firecrawl Local est un binaire unique distinc
+- Licence : AGPL-3.0 d'après l'API GitHub (lue le 23 décembre 2026), avec plus de ${ST.fr('firecrawl', 'bare')} étoiles GitHub
+- Versions : la dernière version publiée sur GitHub est v2.11.0 (19 juin 2026) ; la liste des tags atteignait v2.11.987 le 22 décembre 2026 et le dernier push date du 23 décembre 2026, donc aucun avertissement de projet inactif ne s\'applique
+- Interfaces d\'après le README : API REST, SDK pour Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP et Elixir, une CLI et un serveur MCP
+- Firecrawl Local : un binaire sur votre machine
+- Obtenir Firecrawl : API hébergée, Local ou Docker Compose
+- Selon le site et la documentation de Firecrawl (lus le 23 décembre 2026), Firecrawl convertit des sites web en Markdown ou JSON prêts pour les LLM et se propose comme service hébergé avec offre gratuite, comme pile Docker Compose ou comme binaire Firecrawl Local.
+- Firecrawl visite des pages web à votre place et renvoie un texte propre qu\'un modèle de langage sait lire. D\'après sa documentation, vous pouvez payer la version hébergée ou faire tourner votre propre copie, et un modèle Ollama peut prendre en charge l\'étape d\'extraction sur votre matériel. Prom
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026) : une offre gratuite de 1 000 crédits par mois et des offres payantes à partir de 16 $ par mois en facturation annuelle (19 $ en mensuel) ; le code s\'auto-héberge sans frais de licence sous AGPL-3.0, mais les serveurs restent à votre charge
+- D\'après le guide d\'auto-hébergement de Firecrawl, la pile Docker Compose laisse de côté Fire-engine, les captures d\'écran, les actions de page, Agent, Interact et Alexandria
+- D\'après la documentation de Firecrawl, Firecrawl Local est un binaire unique qui fait du scrape, du crawl et du map sur votre machine ; la recherche et Alexandria passent par Firecrawl Cloud, sauf si vous définissez FIRECRAWL_CLOUD=off
+- L\'extraction avec un modèle local via Ollama est prise en charge selon la documentation de Firecrawl, qui recommande de tester cette voie séparément ; la documentation d\'Olares indique qu\'elle peut échouer avec « Failed to parse URL from /responses »
+- D\'après le guide d\'auto-hébergement, l\'API auto-hébergée par défaut n\'est pas authentifiée, et GitHub répertorie un avis critique d\'exécution de code à distance corrigé dans v2.11.31 ; épinglez donc une version récente
+- La politique de confidentialité de Firecrawl indique que ses serveurs se trouvent aux États-Unis et décrit l\'entreprise comme une société du Delaware
+- **Selon Firecrawl, il s\'agit d\'une infrastructure de connaissances pour agents IA : on lui envoie une URL ou une requête de recherche, et il renvoie le contenu de la page dans un format qu\'un LLM peut utiliser directement.** L\'entreprise exploite le service hébergé sur [firecrawl.dev](https://ww
+- Type de produit : une API REST avec SDK, CLI et serveur MCP, proposée comme service hébergé et comme code source que vous pouvez exécuter vous-même
+- Dépôt : [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), plus de ${ST.fr('firecrawl', 'bare')} étoiles et dernier push le 23 décembre 2026, d'après l'API GitHub (lue le 23 décembre 2026)
+- Licence : d\'après le README, principalement AGPL-3.0, avec les SDK et certains composants d\'interface sous MIT ; voir le [fichier LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Entreprise : la politique de confidentialité nomme SideGuide Technologies Inc. d/b/a Firecrawl, « registered as a corporation in Delaware »
+- Conformité : la page des tarifs mentionne SOC 2 Type II au chapitre sécurité et le site affiche un badge SOC 2 ; PromptQuorum n\'a pas audité ces mentions
+- La page d\'accueil de Firecrawl revendique une couverture de 96 % sur son propre benchmark de 1 000 URL exécuté le 13 janvier 2026 et une latence P95 de 3 387 ms. Ce sont des chiffres du fabricant, pas des mesures de PromptQuorum.
+- Firecrawl regroupe ses points d\'accès selon la part du web que vous voulez lire d\'un coup. D\'après son guide d\'auto-hébergement, les quatre premiers ci-dessous figurent dans la pile auto-hébergée par défaut ; les autres sont des fonctions Cloud.
+- **Scrape** — récupère une URL et renvoie du Markdown, du HTML, des métadonnées ou du JSON selon un schéma ; les PDF et fichiers DOCX hébergés sur le web sont aussi analysés
+- **Crawl** — extrait toutes les pages accessibles d\'un site à partir d\'une seule requête
+- **Map** — liste les URL d\'un site sans extraire leur contenu
+- **Search** — lance une recherche web et renvoie les résultats avec le contenu complet de la page
+- **Monitor** — revérifie une page selon un calendrier et signale les changements ; la page des tarifs indique 1 crédit par page et par vérification
+- **Interact** — extrait une page, puis clique, navigue et la manipule avec des prompts ou du code (fonction Cloud)
+- **Agent** — vous décrivez les données voulues et Firecrawl les rassemble de façon autonome (fonction Cloud)
+- D\'après le guide de scraping avancé de Firecrawl, son robot lit robots.txt et applique les règles écrites pour le jeton d\'agent utilisateur FirecrawlAgent ainsi que celles écrites pour *. Savoir si un scrape donné est permis relève de votre décision ; cet avis ne l\'évalue pas.
+- **D\'après la documentation de Firecrawl, la pile Docker Compose auto-hébergée couvre les routes de base scrape, crawl, map et search ; le service hébergé y ajoute Fire-engine, Alexandria et plusieurs fonctions.** Le fichier [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.m
+- Non inclus ; Fire-engine à part
+- Passer par Firecrawl Cloud
+- Non inclus ; sur Firecrawl Cloud
+- Sécurité, disponibilité et mises à jour à votre charge
+- Pile : d\'après SELF_HOST.md, Compose exécute l\'API et les workers, Playwright, Redis, RabbitMQ, une file PostgreSQL et un backend FoundationDB facultatif ; seule l\'API est publiée, sur le port 3002
+- Prérequis : Git, Docker avec Compose v2 et curl ; le guide précise que Firecrawl ne publie pas de taille minimale d\'hôte vérifiée
+- Version : le démarrage rapide du guide épingle v2.11.162, alors que la liste des tags du dépôt atteignait v2.11.987 le 22 décembre 2026 ; le guide recommande de consulter le docker-compose.yaml de la version visée avant toute mise à jour
+- Sécurité : GitHub répertorie des avis publiés pour une exécution de code à distance critique (CVE-2026-72905, corrigée dans v2.11.31) et une lecture arbitraire de fichiers (CVE-2026-72904, corrigée dans v2.11.32), tous deux publiés le 29 juillet 2026 ; le guide recommande aussi v2.11.586 ou plus réc
+- Avant la production : d\'après SELF_HOST.md, l\'API par défaut n\'a pas d\'authentification et le fichier Compose ne définit aucun volume persistant ; ajoutez d\'abord authentification, TLS, sauvegardes et supervision
+- Le code étant sous licence AGPL-3.0, faites vérifier par votre service juridique ses conditions d\'usage en réseau avant de proposer une copie modifiée à des tiers comme service.
+- Firecrawl Local : un binaire sur votre machine
+- **D\'après la documentation de Firecrawl, Firecrawl Local est un binaire qui fait du scrape, du crawl et du map de sites web depuis votre propre machine, sans base de données, file d\'attente ni conteneur à exploiter.** Le code source se trouve dans apps/local du dépôt, et crates.io répertorie firec
+- cargo install firecrawl-local (Rust, compilateur C)
+- git clone, fichier .env, docker compose up
+- Un binaire, sans base ni file
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Passe par Firecrawl Cloud
+- Incluse dans la pile par défaut
+- Ignorés avec un avertissement
+- Ollama ou fournisseur compatible OpenAI
+- Chrome requis sur votre machine
+- Absentes de la pile par défaut
+- En mémoire, arrêt après une heure
+- File appuyée sur PostgreSQL
+- Tourne sur votre machine, d\'après la documentation : scrape, crawl, map, batch scrape et analyse de PDF ou de fichiers Office ; les pages qui exigent JavaScript s\'affichent dans le Chrome ou Chromium déjà installé
+- Passe par Firecrawl Cloud, d\'après la documentation : recherche, pages qui refusent votre machine et Alexandria ; FIRECRAWL_CLOUD=off est documenté comme n\'envoyant rien à Firecrawl Cloud, et les appels au cloud portent un identifiant d\'installation aléatoire et le nom de l\'outil
+- Configuration de l\'agent : firecrawl-local init ajoute un serveur MCP à Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI et Codex ; le paquet MCP exige Node.js 22 ou plus récent
+- API en localhost : firecrawl-local serve répond à l\'API v2 de Firecrawl sur le port 3002 et, d\'après la documentation, écoute sur 127.0.0.1 sans clé d\'API pour les routes locales
+- Prudence face à l\'injection de prompt : la documentation indique qu\'un agent qui lit une page contenant des instructions cachées pourrait être orienté vers une URL interne, et suggère d\'enregistrer le serveur MCP avec --public-only s\'il navigue sur des sites en lesquels vous n\'avez pas confianc
+- La documentation de Firecrawl énumère les limites : les formats json et summary sont ignorés, les actions du navigateur sont ignorées, les tâches vivent en mémoire et les routes d\'API v0 et v1 ne sont pas servies.
+- Obtenir Firecrawl : API hébergée, Local ou Docker Compose
+- **Firecrawl n\'a pas d\'installeur de bureau : le plus simple est de s\'inscrire à l\'API hébergée, Firecrawl Local demande une chaîne d\'outils Rust et la voie Docker Compose est une installation en plusieurs étapes qui exige un terminal.**
+- Documentation de Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/fr/contributing/self-host)
+- L\'API hébergée exige une clé d\'API ; le README décrit aussi un mode sans clé pour MCP, la CLI et l\'API, plafonné par adresse IP et par jour. Le guide d\'auto-hébergement recommande d\'épingler une version précise plutôt que de suivre la branche main.
+- **D\'après firecrawl.dev/pricing, les offres hébergées de Firecrawl sont facturées en crédits, à partir d\'une offre gratuite de 1 000 crédits par mois.** La page (lue le 23 décembre 2026) indique « Effective December 21, 2026. Prices in USD. » Les prix mensuels ci-dessous correspondent à une factur
+- 16 $/mois (19 $ en mensuel)
+- 15 000 crédits, 5 simultanées
+- 83 $/mois (99 $ en mensuel)
+- 333 $/mois (399 $ en mensuel)
+- 599 $/mois (749 $ en mensuel)
+- D\'après la page des tarifs : scrape et crawl coûtent 1 crédit par page, map 1 crédit par appel, monitor 1 crédit par page et par vérification et search 2 crédits pour 10 résultats
+- Interact est facturé à la minute de navigateur : 2 crédits pour les sessions en code seul et 7 lorsque la session utilise un prompt ; les formats JSON, question et highlight ajoutent 4 crédits par page en scrape et crawl
+- Un scrape sans résultat est gratuit, comme une page répondant par un statut 401, 403 ou 429 ; les autres statuts d\'erreur, comme 404 ou 500, coûtent encore 1 crédit
+- Les crédits sont reportés uniquement avec Scale (un mois) et Enterprise ; le paiement à l\'usage ajoute des crédits par tranches de 5 USD jusqu\'à une limite mensuelle que vous fixez ; les paiements passent par Stripe
+- Les conditions de Firecrawl indiquent : « We do not provide refunds for any reason on our Services » ; les utilisateurs peuvent résilier et les prélèvements cessent à la fin de la période de facturation en cours
+- Selon Firecrawl, les taxes comme la TVA sont calculées d\'après votre localisation, et un numéro fiscal ne modifie pas toujours le montant. PromptQuorum n\'a pas pu confirmer de grille tarifaire dans une autre devise ; tous les chiffres sont donc en dollars américains.
+- Firecrawl convient aux développeurs qui ont besoin de contenu web dans un format prêt pour les LLM et préfèrent ne pas construire leur propre robot d\'exploration et moteur de rendu. C\'est la lecture de la documentation par PromptQuorum, pas un résultat de test.
+- Utilisez Firecrawl si vous
+- Alimentez des pipelines RAG, des agents ou du fine-tuning avec des pages web et voulez du Markdown ou du JSON plutôt que du HTML brut
+- Voulez faire du scrape et du crawl sur votre propre machine avec un binaire (Firecrawl Local) ou pouvez exploiter une pile Docker Compose pour les routes de base
+- Avez besoin d\'actions de page, d\'Interact ou d\'Agent sans payer le service hébergé
+- Voulez une application de bureau à double-clic, sans terminal, clé d\'API ni chaîne d\'outils Rust
+- **L\'annuaire répertorie un seul autre outil de la même catégorie de scraping web, le moteur de navigateur headless Obscura ; les avis les plus proches portent sur des frameworks qui consomment des données web.** Firecrawl se situe en amont : il produit le texte propre, et un framework décide quoi e
+- Framework généraliste d\'applications LLM
+- [Avis sur LangChain](/fr/power-local-llm/langchain-review)
+- Framework d\'agents typé, bâti sur Pydantic
+- [Avis sur Pydantic AI](/fr/power-local-llm/pydantic-ai-review)
+- Programmer, et non promptiser, des pipelines de modèles de langage
+- [Avis sur DSPy](/fr/power-local-llm/dspy-review)
+- Laisse un modèle IA piloter un vrai navigateur
+- [Avis sur Browser Use](/fr/power-local-llm/browser-use-review)
+- Consultez le [Local LLM Software Directory](/fr/directory) pour le catalogue complet, avec les fiches de Firecrawl et d\'Obscura.
+- Selon son README (lu le 23 décembre 2026), le dépôt est principalement sous licence AGPL-3.0, avec les SDK et certains composants d\'interface sous MIT. D\'après la documentation de Firecrawl, le service hébergé ajoute Fire-engine, Alexandria, Agent et Interact, que la pile auto-hébergée ne comprend
+- Firecrawl est-il gratuit ?
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026), l\'offre Free donne 1 000 crédits par mois sans carte, et le code AGPL-3.0 peut être auto-hébergé sans frais de licence, mais vos propres serveurs restent à votre charge. Le README décrit aussi un mode sans clé plafonné par adresse IP et par j
+- Combien coûte Firecrawl ?
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026), les offres payantes vont de 16 $ par mois en facturation annuelle (19 $ en mensuel) pour Hobby à 599 $ par mois en facturation annuelle (749 $ en mensuel) pour Scale, plus une tarification Enterprise sur mesure. Tous les prix sont en dollars a
+- Qu\'est-ce que Firecrawl Local ?
+- D\'après la documentation de Firecrawl (lue le 23 décembre 2026), c\'est un binaire qui fait du scrape, du crawl et du map depuis votre machine et sert l\'API v2 de Firecrawl en localhost. La recherche, Alexandria et les pages qui refusent votre machine passent par Firecrawl Cloud, sauf avec FIRECRA
+- D\'après le guide d\'auto-hébergement de Firecrawl, l\'extraction appuyée sur un LLM peut utiliser Ollama ou un fournisseur compatible OpenAI, et il faut tester cette voie séparément. La documentation d\'Olares indique que l\'extraction locale avec Ollama peut échouer avec « Failed to parse URL from
+- D\'après le dépôt GitHub de Firecrawl, oui : firecrawl-mcp-server est sous licence MIT et vise des clients comme Claude, Cursor et Windsurf. Firecrawl Local peut aussi s\'enregistrer lui-même comme serveur MCP.
+- Le guide d\'auto-hébergement (lu le 23 décembre 2026) indique que Firecrawl ne publie pas de taille minimale d\'hôte vérifiée ; la pile exécute plusieurs services, prévoyez donc la capacité et testez-la.
+- Selon la politique de confidentialité (lue le 23 décembre 2026), les serveurs de Firecrawl se trouvent aux États-Unis et les données peuvent transiter par d\'autres pays. La politique et les conditions lues par PromptQuorum ne mentionnent pas l\'entraînement de modèles.
+- Qui est responsable de ce que j\'extrais ?
+- D\'après les conditions d\'utilisation de Firecrawl (lues le 23 décembre 2026), vous déclarez n\'utiliser les services que dans le respect de toutes les lois et réglementations applicables. PromptQuorum n\'évalue pas si un scrape donné est licite ; ce n\'est pas un conseil juridique.
+- Non. Cet avis repose sur des pages que PromptQuorum a lues le 23 décembre 2026 : le site officiel, la documentation, le dépôt GitHub, la page des tarifs, la politique de confidentialité et les conditions, et non sur des benchmarks réalisés soi-même.
+- Site officiel ; lu le 23 décembre 2026 pour la présentation du produit et les affirmations de benchmark.
+- Offres, crédits et coût en crédits par opération ; la page indique « Effective December 21, 2026 ».
+- Entreprise, localisation des données et conservation ; dernière révision affichée : 26 décembre 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Conditions d\'utilisation de Firecrawl
+- Conditions de remboursement, de conformité et de droit applicable.
+- Dépôt source, README et SELF_HOST.md ; AGPL-3.0.
+- Dernière version publiée sur GitHub, 19 juin 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avis de sécurité de Firecrawl
+- Avis publiés, dont CVE-2026-72905 et CVE-2026-72904.
+- https://docs.firecrawl.dev/fr/contributing/self-host
+- Fonctions prises en charge ou non, prérequis, sécurité et remarque sur Ollama.
+- https://docs.firecrawl.dev/fr/contributing/open-source-or-cloud
+- Open source ou Firecrawl Cloud
+- Comparaison des capacités entre auto-hébergement et Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentation de Firecrawl Local
+- Installation, commandes, ce qui tourne où, sécurité et limites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local sur crates.io
+- Version 0.1.1, AGPL-3.0, publiée le 19 novembre 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guide de scraping avancé de Firecrawl
+- Comportement de robots.txt et jeton d\'agent FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Remarque d\'un tiers sur les erreurs d\'extraction locale avec Ollama.
+- [Avis sur LangChain](/fr/power-local-llm/langchain-review) — un framework généraliste qui peut consommer du contenu web extrait.
+- [Avis sur Pydantic AI](/fr/power-local-llm/pydantic-ai-review) — un framework d\'agents typé pour construire au-dessus d\'API d\'outils et de données.
+- [Avis sur Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque qui laisse un modèle IA piloter un vrai navigateur.
+- [Local LLM Software Directory](/fr/directory) — le catalogue complet des outils d\'IA locale, avec la fiche de Firecrawl.
+- /images/firecrawl-review-hero-ja.webp
+- WebページをクリーンなマークダウンやJSONに変換してローカルまたはクラウドのLLMパイプラインに渡したい開発者（ホスト型API、セルフホストのDockerスタック、Firecrawl Localバイナリのいずれかを利用）
+- Firecrawlレビュー：APIの料金とセルフホスト
+- Firecrawl（[firecrawl.dev](https://www.firecrawl.dev)、ソースコードは[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)）は、Webサイトをマークダウン、HTML、スクリーンショット、構造化JSONに変換してLLMアプリケーションに渡すWebデータAPIです。ローカルAIのディレクトリに掲載しているのは、公式ドキュメントによると、AGPL-3.0のコードをDocker Composeのセルフホストスタックまたは単一バイナリのFirecrawl Loca
+- FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換します。AGPL-3.0、Firecrawl Local、セルフホスト、Ollama、料金について公式ドキュメントの記載を整理します。
+- **Firecrawlによると（2026年12月23日に読み取った内容）、AGPL-3.0のWebデータAPIは、ホスト型サービス、Docker Composeスタック、Firecrawl LocalバイナリのいずれかでページをマークダウンまたはJSONとして返します。** PromptQuorumは試用していません。
+- Firecrawlは自分のハードウェアで動かせますか？
+- 一部は可能です。2026年12月23日に読み取ったFirecrawlのドキュメントによると、Docker Composeスタックでscrape、crawl、map、searchの基本ルートが動作し、LLMを使う機能にはOllamaまたはOpenAI互換エンドポイントを利用できます。Firecrawl Localは別の単一バイナリです。Alexandriaと複数の機能はFirecrawl Cloud上に残ります。PromptQuorumはこれらの経路を試用していません。
+- ライセンス：2026年12月23日に読み取ったGitHub APIによるとAGPL-3.0、GitHubスターは${ST.ja('firecrawl', 'bare')}超
+- リリース：GitHubの最新公開リリースはv2.11.0（2026年6月19日）。タグ一覧は2026年12月22日にv2.11.987に達し、最終pushは2026年12月23日のため、更新停止の警告は該当しません
+- READMEによるインターフェース：REST API、Python・Node.js・Go・Java・Rust・Ruby・.NET・PHP・Elixir向けSDK、CLI、MCPサーバー
+- Firecrawl Local：手元で動かす単一バイナリ
+- Firecrawlの入手方法：ホスト型API、Local、Docker Compose
+- 2026年12月23日に読み取ったFirecrawlのサイトとドキュメントによると、FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換し、無料枠付きのホスト型サービス、Docker Composeスタック、Firecrawl Localバイナリとして提供されています。
+- FirecrawlはWebページを代わりに巡回し、言語モデルが読めるクリーンなテキストを返します。ドキュメントによると、ホスト版に料金を払うことも自分のコピーを動かすこともでき、抽出の段階はOllamaのモデルで自分のハードウェア上に置けます。PromptQuorumはこれらのページを読んだだけで、ソフトウェアは試用していません。
+- firecrawl.dev/pricing（2026年12月23日に読み取り）によると、無料枠は月1,000クレジット、有料プランは年払いで月16ドルから（月払いは19ドル）です。コードはAGPL-3.0でライセンス料なしにセルフホストできますが、サーバーは自分で運用します
+- Firecrawlのセルフホストガイドによると、Docker ComposeスタックにはFire-engine、スクリーンショット、ページ操作、Agent、Interact、Alexandriaが含まれません
+- Firecrawlのドキュメントによると、Firecrawl Localは手元でscrape、crawl、mapを行う単一バイナリで、検索とAlexandriaは、FIRECRAWL_CLOUD=offを設定しない限りFirecrawl Cloudに送られます
+- FirecrawlのドキュメントはOllama経由のローカルモデル抽出に対応するとし、その経路を別途テストするよう勧めています。Olaresのドキュメントでは「Failed to parse URL from /responses」で失敗する場合があるとされています
+- セルフホストガイドによると、セルフホストAPIの初期状態は認証なしです。GitHubにはv2.11.31で修正された重大なリモートコード実行の勧告が掲載されているため、最新リリースに固定してください
+- Firecrawlのプライバシーポリシーは、サーバーが米国にあることを述べ、同社をデラウェア州の法人としています
+- **Firecrawlによると、AIエージェント向けのナレッジ基盤であり、URLまたは検索クエリを送ると、LLMがそのまま使える形式でページの内容を返します。** ホスト型サービスは[firecrawl.dev](https://www.firecrawl.dev)で運営されています。トップページは[Firecrawl Alexandria](https://alexandria.firecrawl.dev/)を、企業の提出書類、裁判記録、研究論文などをエージェントが呼び出せるデータプロバイダーのライブラリと説明しています。AlexandriaはFirecrawl Cloud上で動作し、REA
+- 製品の種類：SDK、CLI、MCPサーバーを備えたREST APIで、ホスト型サービスと自前で動かせるソースコードの両方で提供
+- リポジトリ：[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)、スターは${ST.ja('firecrawl', 'bare')}超、最終pushは2026年12月23日（2026年12月23日に読み取ったGitHub APIによる）
+- ライセンス：READMEによると主にAGPL-3.0で、SDKと一部のUIコンポーネントはMIT。[LICENSEファイル](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)を参照
+- 運営会社：プライバシーポリシーにSideGuide Technologies Inc. d/b/a Firecrawl、「registered as a corporation in Delaware」と記載
+- コンプライアンス：料金ページはセキュリティ項目にSOC 2 Type IIを掲載し、サイトにもSOC 2バッジがあります。PromptQuorumはどちらも監査していません
+- Firecrawlのトップページは、2026年1月13日に実施した独自の1,000 URLベンチマークで96%のカバレッジ、P95レイテンシ3,387 msと主張しています。これらはベンダーの数値であり、PromptQuorumの測定値ではありません。
+- Firecrawlはエンドポイントを、一度に読みたいWebの範囲ごとに分けています。セルフホストガイドによると、下の最初の4つは標準のセルフホストスタックに含まれ、残りはCloud機能です。
+- **Crawl** — 1回のリクエストでサイトの到達可能な全ページをスクレイプします
+- **Map** — 内容を取得せずにサイトのURL一覧を返します
+- **Search** — Web検索を実行し、ページ全文付きで結果を返します
+- **Monitor** — スケジュールでページを再確認し、変更を報告します。料金ページでは1ページ・1チェックあたり1クレジットです
+- **Interact** — ページを取得し、プロンプトまたはコードでクリックや移動などの操作を行います（Cloud機能）
+- **Agent** — 必要なデータを説明すると、Firecrawlが自律的に収集します（Cloud機能）
+- Firecrawlの高度なスクレイピングガイドによると、クローラーはrobots.txtを読み、ユーザーエージェントトークンFirecrawlAgent向けのルールと*向けのルールの両方を適用します。特定のスクレイプが許されるかどうかはご自身の判断であり、このレビューでは評価していません。
+- **Firecrawlのドキュメントによると、セルフホストのDocker Composeスタックはscrape、crawl、map、searchの基本ルートをカバーし、ホスト型サービスにはFire-engine、Alexandria、複数の機能が加わります。** リポジトリの[SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md)、[セルフホストガイド](https://docs.firecrawl.dev/ja/contributing/self-host)、[オープンソースかCloudか](h
+- Ollama等のOpenAI互換プロバイダーを接続
+- 構成：SELF_HOST.mdによると、ComposeはAPIとワーカー、Playwright、Redis、RabbitMQ、PostgreSQLのキュー、任意のFoundationDBバックエンドを実行し、公開されるのはポート3002のAPIのみです
+- 要件：Git、Compose v2対応のDocker、curl。ガイドによると、Firecrawlは検証済みの最小ホストサイズを公開していません
+- リリース：ガイドのクイックスタートはv2.11.162に固定していますが、リポジトリのタグ一覧は2026年12月22日にv2.11.987に達しました。ガイドは、更新前に対象リリースのdocker-compose.yamlを確認するよう案内しています
+- セキュリティ：GitHubには、重大なリモートコード実行（CVE-2026-72905、v2.11.31で修正）と任意ファイル読み取り（CVE-2026-72904、v2.11.32で修正）の公開済み勧告があり、いずれも2026年7月29日の公開です。ガイドはさらに、DNSリバインディング修正のためv2.11.586以降を使い、本番ではALLOW_LOCAL_WEBHOOKSを未設定にするよう案内しています
+- 本番前に：SELF_HOST.mdによると、標準のAPIには認証がなく、Composeファイルは永続ボリュームを定義していません。先に認証、TLS、バックアップ、監視を追加してください
+- コードはAGPL-3.0でライセンスされているため、改変したコピーを第三者にサービスとして提供する前に、ネットワーク利用に関する条件を法務部門と確認してください。
+- Firecrawl Local：手元で動かす単一バイナリ
+- **Firecrawlのドキュメントによると、Firecrawl Localは自分のマシンからWebサイトのscrape、crawl、mapを行う単一バイナリで、データベース、キュー、コンテナの運用は不要です。** ソースはリポジトリのapps/localにあり、crates.ioにはAGPL-3.0のfirecrawl-local 0.1.1が2026年11月19日付で掲載されています。PromptQuorumは実行していません。
+- cargo install firecrawl-local（Rust、Cコンパイラ）
+- git clone、.env、docker compose up
+- API、ワーカー、Playwright、Redis、RabbitMQ、PostgreSQL
+- ドキュメントによると手元で動くもの：scrape、crawl、map、バッチスクレイプ、PDFとOfficeファイルの解析。JavaScriptが必要なページは、すでにあるChromeまたはChromiumで描画されます
+- ドキュメントによるとFirecrawl Cloudに送られるもの：検索、お使いのマシンを拒否するページ、Alexandria。FIRECRAWL_CLOUD=offはFirecrawl Cloudに何も送らないと記載され、Cloud呼び出しにはランダムなインストールIDとツール名が付きます
+- エージェントの設定：firecrawl-local initは、Claude Code、Claude Desktop、Cursor、Windsurf、Gemini CLI、CodexにMCPサーバーを追加します。MCPパッケージにはNode.js 22以降が必要です
+- localhostのAPI：firecrawl-local serveはポート3002でFirecrawl v2 APIに応答し、ドキュメントによると127.0.0.1で待ち受け、ローカルルートにAPIキーは不要です
+- プロンプトインジェクションへの注意：ドキュメントは、隠れた指示を含むページを読んだエージェントが内部URLへ誘導される可能性があると述べ、信頼できないサイトを閲覧する場合はMCPサーバーを--public-onlyで登録するよう提案しています
+- Firecrawlのドキュメントは制限を列挙しています。jsonとsummary形式はスキップされ、ブラウザ操作は無視され、ジョブはメモリ上にあり、APIのv0とv1ルートは提供されません。
+- Firecrawlの入手方法：ホスト型API、Local、Docker Compose
+- **Firecrawlにはデスクトップ用インストーラーがありません。最も簡単なのはホスト型APIへの登録で、Firecrawl LocalにはRustツールチェーンが必要、Docker Composeは端末が必要な複数手順のセットアップです。**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- セルフホストガイド（Docker Compose）
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/ja/contributing/self-host)
+- ホスト型APIにはAPIキーが必要です。READMEは、MCP、CLI、APIで使えるキーなしモード（IPアドレスごと・1日ごとの上限あり）も説明しています。セルフホストガイドは、mainブランチを追うのではなく特定のリリースに固定するよう案内しています。
+- **firecrawl.dev/pricingによると、Firecrawlのホスト型プランはクレジット制で、月1,000クレジットの無料枠から始まります。** 2026年12月23日に読み取ったこのページには「Effective December 21, 2026. Prices in USD.」とあります。下の月額は年払いの価格で、括弧内が月払いの価格です。
+- 料金ページによると、scrapeとcrawlは1ページ1クレジット、mapは1回1クレジット、monitorは1ページ・1チェックあたり1クレジット、searchは10件の結果で2クレジットです
+- Interactはブラウザの分単位で課金され、コードのみのセッションは2クレジット、プロンプトを使うセッションは7クレジットです。JSON、question、highlight形式はscrapeとcrawlで1ページあたり4クレジットが加算されます
+- 結果が返らないscrapeは課金されず、401、403、429のステータスで応答したページも同様です。404や500などの他のエラーステータスは1クレジットかかります
+- クレジットの繰り越しはScale（1か月）とEnterpriseのみです。従量課金では、自分で設定した月間上限まで5ドル単位でクレジットを追加でき、支払いはStripeを通じて行われます
+- Firecrawlの利用規約には「We do not provide refunds for any reason on our Services」とあり、ユーザーは解約でき、課金は現在の請求期間の終了時に止まります
+- Firecrawlによると、VATなどの税は所在地から計算され、税IDで金額が変わるとは限りません。PromptQuorumは他の通貨での価格表を確認できなかったため、金額はすべて米ドルです。
+- Firecrawlは、LLM向けの形式でWebコンテンツが必要で、自前のクローラーとレンダラーを作りたくない開発者に向いています。これはドキュメントに対するPromptQuorumの読み取りであり、テスト結果ではありません。
+- RAG、エージェント、ファインチューニングのパイプラインにWebページを渡し、生のHTMLではなくマークダウンやJSONが欲しい人
+- Claude、Cursor、WindsurfなどMCP対応クライアントをライブのWebデータにつなぎたい人
+- 単一バイナリ（Firecrawl Local）で手元のマシンからscrapeとcrawlを行いたい人、または基本ルートのためにDocker Composeスタックを運用できる人
+- ホスト型サービスに支払わずに、ページ操作、Interact、Agentが必要な人
+- 端末、APIキー、Rustツールチェーンなしで、ダブルクリックで使えるデスクトップアプリが欲しい人
+- ホスト型プランで、取得したコンテンツの処理を米国拠点の事業者に任せられない人
+- **ディレクトリには、同じWebスクレイピングのカテゴリにヘッドレスブラウザエンジンのObscuraがもう1つあり、近いレビューはWebデータを使うフレームワークです。** Firecrawlはそれらの上流にあり、クリーンなテキストを作り、その扱いはフレームワークが決めます。
+- Pydantic上に構築された型安全なエージェントフレームワーク
+- プロンプトではなくプログラムで言語モデルパイプラインを組む
+- [Browser Useレビュー](/ja/power-local-llm/browser-use-review)
+- FirecrawlとObscuraの項目を含む全カタログは[Local LLM Software Directory](/ja/directory)をご覧ください。
+- 2026年12月23日に読み取ったREADMEによると、リポジトリは主にAGPL-3.0でライセンスされ、SDKと一部のUIコンポーネントはMITです。Firecrawlのドキュメントによると、ホスト型サービスにはFire-engine、Alexandria、Agent、Interactが加わり、セルフホストスタックには含まれません。
+- 2026年12月23日に読み取ったfirecrawl.dev/pricingによると、Freeプランはカード不要で月1,000クレジットが付き、AGPL-3.0のコードはライセンス料なしでセルフホストできますが、サーバー費用は自己負担です。READMEには、IPアドレスごと・1日ごとの上限があるキーなしモードの記載もあります。
+- 2026年12月23日に読み取ったfirecrawl.dev/pricingによると、有料プランはHobbyの年払い月16ドル（月払い19ドル）からScaleの年払い月599ドル（月払い749ドル）までで、Enterpriseは個別見積もりです。価格はすべて米ドルで、クレジットの消費量はエンドポイントごとに異なります。
+- 2026年12月23日に読み取ったFirecrawlのドキュメントによると、自分のマシンからscrape、crawl、mapを行い、Firecrawl v2 APIをlocalhostで提供する単一バイナリです。検索、Alexandria、お使いのマシンを拒否するページは、FIRECRAWL_CLOUD=offでない限りFirecrawl Cloudに送られます。PromptQuorumは実行していません。
+- Firecrawlのセルフホストガイドによると、LLMを使う抽出にはOllamaまたはOpenAI互換プロバイダーを利用でき、その経路は別途テストするよう案内されています。Olaresのドキュメントでは、ローカルのOllamaによる抽出が「Failed to parse URL from /responses」で失敗する場合があるとされています。PromptQuorumは実行していません。
+- FirecrawlのGitHubリポジトリによると、あります。firecrawl-mcp-serverはMITライセンスで、Claude、Cursor、Windsurfなどのクライアントを対象としています。Firecrawl Local自身をMCPサーバーとして登録することもできます。
+- 2026年12月23日に読み取ったセルフホストガイドによると、Firecrawlは検証済みの最小ホストサイズを公開していません。スタックは複数のサービスを動かすため、容量を見積もって試してください。
+- ホスト型プランで取得したデータはどこに保存されますか？
+- 2026年12月23日に読み取ったプライバシーポリシーによると、Firecrawlのサーバーは米国にあり、データは転送中に他の国を経由する場合があります。PromptQuorumは、ポリシーと利用規約にモデル学習への言及を見つけられませんでした。
+- 2026年12月23日に読み取ったFirecrawlの利用規約によると、ユーザーは適用されるすべての法令に従ってのみサービスを利用することを表明します。PromptQuorumは特定のスクレイプが適法かどうかを評価しません。法的助言ではありません。
+- PromptQuorumはFirecrawlを試用しましたか？
+- いいえ。このレビューは、PromptQuorumが2026年12月23日に読み取った公式サイト、ドキュメント、GitHubリポジトリ、料金ページ、プライバシーポリシー、利用規約に基づくもので、独自のベンチマークではありません。
+- 公式サイト。製品概要とベンチマークの主張を2026年12月23日に読み取りました。
+- プラン、クレジット、操作ごとのクレジット消費。ページには「Effective December 21, 2026」とあります。
+- 運営会社、データの所在、保持に関する記述。最終改定日は2024年12月26日と表示。
+- https://www.firecrawl.dev/terms-of-service
+- ソースリポジトリ、README、SELF_HOST.md。AGPL-3.0。
+- GitHubの最新公開リリース、2026年6月19日。
+- https://github.com/firecrawl/firecrawl/security/advisories
+- CVE-2026-72905とCVE-2026-72904を含む公開済み勧告。
+- https://docs.firecrawl.dev/ja/contributing/self-host
+- 対応・非対応の機能、要件、セキュリティ、Ollamaに関する注記。
+- https://docs.firecrawl.dev/ja/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- インストール、コマンド、動作する場所、セキュリティ、制限。
+- https://crates.io/crates/firecrawl-local
+- crates.ioのfirecrawl-local
+- バージョン0.1.1、AGPL-3.0、2026年11月19日公開。
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txtの扱いとFirecrawlAgentユーザーエージェントトークン。
+- https://docs.olares.com/use-cases/firecrawl.html
+- ローカルのOllamaによる抽出エラーに関する第三者の注記。
+- [LangChainレビュー](/ja/power-local-llm/langchain-review) — 取得したWebコンテンツを利用できる汎用フレームワーク。
+- [Browser Useレビュー](/ja/power-local-llm/browser-use-review) — AIモデルに実際のブラウザを操作させるライブラリ。
+- [Local LLM Software Directory](/ja/directory) — Firecrawlの項目を含むローカルAIツールの全カタログ。
+- /images/firecrawl-review-hero-zh.webp
+- 希望把网页以干净的Markdown或JSON送入本地或云端LLM流水线的开发者（可通过托管API、自托管Docker栈或Firecrawl Local二进制文件使用）
+- Firecrawl点评：面向LLM流水线的开源网页数据API
+- Firecrawl点评：价格、免费额度与自托管方式
+- Firecrawl（[firecrawl.dev](https://www.firecrawl.dev)，源码位于[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)）是一款网页数据API，可把网站转换为Markdown、HTML、截图或结构化JSON，供LLM应用使用。它入选本地AI目录，是因为据其文档，AGPL-3.0代码可运行在Docker Compose自托管栈中，或作为单一二进制文件Firecrawl Local运行，且依赖LLM的功能可调用Ollama而非云端模型。本点评基于PromptQu
+- Firecrawl可把网站转换为适合LLM的Markdown或JSON。本文整理其文档对AGPL-3.0、Firecrawl Local、自托管、Ollama、价格及云端功能的说明，PromptQuorum未测试。
+- **据Firecrawl（读取于2026年12月23日），其AGPL-3.0网页数据API可把页面以Markdown或JSON返回，方式包括托管服务、Docker Compose栈或Firecrawl Local二进制文件。** PromptQuorum未测试。
+- 部分可以，依据读取于2026年12月23日的Firecrawl文档。Docker Compose栈运行scrape、crawl、map和search等核心路由，并可为依赖LLM的功能使用Ollama或兼容OpenAI的端点；Firecrawl Local是另一个单一二进制文件。Alexandria和若干功能仍在Firecrawl Cloud上。PromptQuorum未测试这些路径。
+- 许可证：据读取于2026年12月23日的GitHub API为AGPL-3.0，GitHub星标超过${ST.zh('firecrawl', 'bare')}
+- 版本：GitHub最新发布版为v2.11.0（2026年6月19日）；标签列表在2026年12月22日达到v2.11.987，最近一次推送在2026年12月23日，因此不适用停更警告
+- 据README的接口：REST API、Python、Node.js、Go、Java、Rust、Ruby、.NET、PHP和Elixir的SDK、一个CLI和一个MCP服务器
+- Firecrawl Local：本机上的单一二进制文件
+- 获取Firecrawl：托管API、Local或Docker Compose
+- 据Firecrawl网站和文档（读取于2026年12月23日），Firecrawl可把网站转换为适合LLM的Markdown或JSON，提供带免费额度的托管服务、Docker Compose栈和Firecrawl Local二进制文件三种用法。
+- Firecrawl替你访问网页，并返回语言模型可以读取的干净文本。据其文档，你可以付费使用托管版，也可以运行自己的副本，提取这一步可由Ollama模型在你的硬件上完成。PromptQuorum只是读取了这些页面，未测试该软件。
+- 据firecrawl.dev/pricing（读取于2026年12月23日）：免费版每月1,000积分，付费版按年付费每月$16起（月付$19）；代码采用AGPL-3.0，可免许可费自托管，但服务器由你自己运行
+- 据Firecrawl自托管指南，Docker Compose栈不含Fire-engine、截图、页面操作、Agent、Interact和Alexandria
+- 据Firecrawl文档，Firecrawl Local是在你的机器上执行scrape、crawl和map的单一二进制文件；除非设置FIRECRAWL_CLOUD=off，搜索和Alexandria会转到Firecrawl Cloud
+- 据Firecrawl文档，支持通过Ollama进行本地模型提取，并建议单独测试该路径；Olares文档称其可能报“Failed to parse URL from /responses”
+- 据自托管指南，自托管API默认无需认证，GitHub列出了一项在v2.11.31修复的严重远程代码执行公告，因此请固定到较新的版本
+- Firecrawl的隐私政策称其服务器位于美国，并称该公司为特拉华州公司
+- **据Firecrawl介绍，它是面向AI智能体的知识基础设施：你发送一个URL或搜索查询，它以LLM可直接使用的格式返回页面内容。** 公司在[firecrawl.dev](https://www.firecrawl.dev)运营托管服务。其首页把[Firecrawl Alexandria](https://alexandria.firecrawl.dev/)描述为数据提供方库，智能体可调用它获取公司备案、法院记录、研究论文等。Alexandria运行在Firecrawl Cloud上；据README，自托管服务器不包含它。Firecrawl的更新日志在不同文章中给出的提供方数量不一致，因此
+- 产品类型：带SDK、CLI和MCP服务器的REST API，既是托管服务，也是可自行运行的源代码
+- 代码仓库：[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)，星标超过${ST.zh('firecrawl', 'bare')}，最近一次推送在2026年12月23日（据读取于2026年12月23日的GitHub API）
+- 许可证：据README，主要为AGPL-3.0，SDK和部分界面组件采用MIT；见[LICENSE文件](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- 公司：隐私政策列出SideGuide Technologies Inc. d/b/a Firecrawl，“registered as a corporation in Delaware”
+- 合规：价格页在安全项下列出SOC 2 Type II，网站也显示SOC 2徽章；PromptQuorum未审计其中任何一项
+- Firecrawl首页声称，在其自己于2026年1月13日运行的1,000个URL基准中覆盖率为96%，P95延迟为3,387毫秒。这些是厂商数据，不是PromptQuorum的测量结果。
+- Firecrawl按一次要读取多少网页内容来划分端点。据其自托管指南，下面前四项在默认自托管栈中提供，其余为Cloud功能。
+- **Scrape** — 获取一个URL，返回Markdown、HTML、元数据或基于模式的JSON；网上托管的PDF和DOCX文件也会被解析
+- **Crawl** — 通过一次请求抓取网站所有可达页面
+- **Search** — 执行网页搜索并返回含完整页面内容的结果
+- **Monitor** — 按计划重新检查页面并报告变化；价格页列出每页每次检查1积分
+- **Interact** — 抓取页面后，用提示词或代码进行点击、跳转和操作（Cloud功能）
+- **Agent** — 描述所需数据，由Firecrawl自主收集（Cloud功能）
+- 据Firecrawl高级抓取指南，其爬虫会读取robots.txt，并应用为用户代理标记FirecrawlAgent编写的规则以及为*编写的规则。某次抓取是否被允许由你自己决定，本点评不作评估。
+- **据Firecrawl文档，自托管的Docker Compose栈涵盖scrape、crawl、map和search核心路由；托管服务在此基础上增加Fire-engine、Alexandria和若干功能。** 仓库的[SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md)、[自托管指南](https://docs.firecrawl.dev/zh/contributing/self-host)和[开源还是云服务](https://docs.firecrawl.dev/zh/contributin
+- 栈：据SELF_HOST.md，Compose运行API和worker、Playwright、Redis、RabbitMQ、PostgreSQL队列和可选的FoundationDB后端；只有API在3002端口对外发布
+- 要求：Git、带Compose v2的Docker和curl；指南称Firecrawl未公布经验证的最低主机配置
+- 版本：指南的快速开始固定为v2.11.162，而仓库的标签列表在2026年12月22日已到v2.11.987；指南建议升级前查看目标版本的docker-compose.yaml
+- 安全：GitHub列出已发布的公告，包括严重远程代码执行问题（CVE-2026-72905，v2.11.31修复）和任意文件读取（CVE-2026-72904，v2.11.32修复），均发布于2026年7月29日；指南还建议使用v2.11.586或更高版本以获得DNS重绑定修复，并在生产环境中保持ALLOW_LOCAL_WEBHOOKS未设置
+- 上线生产前：据SELF_HOST.md，默认API没有认证，Compose文件也未定义持久卷，请先添加认证、TLS、备份和监控
+- 由于代码采用AGPL-3.0许可，在把修改后的副本作为服务提供给他人之前，请与法务团队确认其网络使用条款。
+- Firecrawl Local：本机上的单一二进制文件
+- **据Firecrawl文档，Firecrawl Local是一个单一二进制文件，可在你自己的机器上抓取、爬取和映射网站，无需运行数据库、队列或容器。** 源码在仓库的apps/local中，crates.io列出firecrawl-local 0.1.1，采用AGPL-3.0，发布于2026年11月19日。PromptQuorum未运行它。
+- cargo install firecrawl-local（Rust、C编译器）
+- git clone、.env文件、docker compose up
+- API、worker、Playwright、Redis、RabbitMQ、PostgreSQL
+- 据文档，在你机器上运行的部分：scrape、crawl、map、批量抓取以及PDF和Office解析；需要JavaScript的页面在你已有的Chrome或Chromium中渲染
+- 据文档，转到Firecrawl Cloud的部分：搜索、拒绝你机器的页面和Alexandria；FIRECRAWL_CLOUD=off被记载为不向Firecrawl Cloud发送任何内容，云端调用带有随机安装ID和工具名称
+- 智能体设置：firecrawl-local init会向Claude Code、Claude Desktop、Cursor、Windsurf、Gemini CLI和Codex添加MCP服务器；MCP包需要Node.js 22或更新版本
+- localhost上的API：firecrawl-local serve在3002端口响应Firecrawl v2 API，据文档监听127.0.0.1，本地路由无需API密钥
+- 提示词注入提醒：文档称，读取含隐藏指令页面的智能体可能被引导到内部URL，并建议在浏览不可信网站时用--public-only注册MCP服务器
+- Firecrawl文档列出了限制：json和summary格式被跳过，浏览器操作被忽略，任务保存在内存中，且不提供API的v0和v1路由。
+- 获取Firecrawl：托管API、Local或Docker Compose
+- **Firecrawl没有桌面安装程序：最简单的方式是注册托管API，Firecrawl Local需要Rust工具链，Docker Compose方式则是需要终端的多步骤设置。**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/zh/contributing/self-host)
+- 托管API需要API密钥；README还描述了适用于MCP、CLI和API的无密钥模式，按IP地址每天设有上限。自托管指南建议固定到确切版本，而不是跟踪main分支。
+- **据firecrawl.dev/pricing，Firecrawl托管套餐按积分计价，起步为每月1,000积分的免费版。** 该页面（读取于2026年12月23日）注明“Effective December 21, 2026. Prices in USD.”下面的月价为按年付费价格，括号内为按月付费价格。
+- 据价格页：scrape和crawl每页1积分，map每次调用1积分，monitor每页每次检查1积分，search每10条结果2积分
+- Interact按浏览器分钟计费：纯代码会话2积分，使用提示词的会话7积分；JSON、question和highlight格式在scrape和crawl上每页额外增加4积分
+- 没有返回结果的scrape不收费，返回401、403或429状态的页面同样不收费；404或500等其他错误状态仍收1积分
+- 积分结转仅限Scale（一个月）和Enterprise；按量付费以5美元为单位追加积分，上限为你设定的月度限额；付款通过Stripe处理
+- Firecrawl的条款写道：“We do not provide refunds for any reason on our Services”；用户可以取消，扣费在当前计费周期结束时停止
+- 据Firecrawl，增值税等税费按你的所在地计算，税号并不总是改变金额。PromptQuorum未能确认其他货币的价格表，因此这里所有数字均为美元。
+- Firecrawl适合需要LLM可用格式的网页内容、又不想自己构建爬虫和渲染器的开发者。这是PromptQuorum对文档的解读，不是测试结果。
+- 把网页送入RAG、智能体或微调流水线，需要Markdown或JSON而不是原始HTML
+- 想用一个二进制文件（Firecrawl Local）在自己的机器上抓取和爬取，或能为核心路由运维Docker Compose栈
+- 需要页面操作、Interact或Agent，但不想为托管服务付费
+- 想要双击即用的桌面应用，不使用终端、API密钥或Rust工具链
+- **目录在同一网页抓取类别中还列出一个工具，即无头浏览器引擎Obscura；最接近的点评是使用网页数据的框架。** Firecrawl位于它们的上游：它产出干净文本，框架决定如何处理。
+- [LangChain点评](/zh/power-local-llm/langchain-review)
+- [Pydantic AI点评](/zh/power-local-llm/pydantic-ai-review)
+- [DSPy点评](/zh/power-local-llm/dspy-review)
+- [Browser Use点评](/zh/power-local-llm/browser-use-review)
+- 完整目录（含Firecrawl和Obscura条目）见[Local LLM Software Directory](/zh/directory)。
+- 据读取于2026年12月23日的README，仓库主要采用AGPL-3.0许可，SDK和部分界面组件采用MIT。据Firecrawl文档，托管服务增加了Fire-engine、Alexandria、Agent和Interact，自托管栈不包含这些。
+- 据读取于2026年12月23日的firecrawl.dev/pricing，Free套餐无需银行卡，每月1,000积分；AGPL-3.0代码可免许可费自托管，但服务器费用由你承担。README还描述了按IP地址每天设上限的无密钥模式。
+- 据读取于2026年12月23日的firecrawl.dev/pricing，付费套餐从Hobby的按年付费每月$16（月付$19）到Scale的按年付费每月$599（月付$749），另有定制的Enterprise价格。所有价格均为美元，积分消耗因端点而异。
+- 据读取于2026年12月23日的Firecrawl文档，它是在你自己的机器上执行scrape、crawl和map、并在localhost提供Firecrawl v2 API的单一二进制文件。除非设置FIRECRAWL_CLOUD=off，搜索、Alexandria和拒绝你机器的页面会转到Firecrawl Cloud。PromptQuorum未运行它。
+- 据Firecrawl自托管指南，依赖LLM的提取可使用Ollama或兼容OpenAI的提供方，并建议单独测试该路径。Olares文档称，基于本地Ollama的提取可能报“Failed to parse URL from /responses”。PromptQuorum未运行它。
+- 据Firecrawl的GitHub仓库，有：firecrawl-mcp-server采用MIT许可，面向Claude、Cursor和Windsurf等客户端。Firecrawl Local也可以把自己注册为MCP服务器。
+- 读取于2026年12月23日的自托管指南称，Firecrawl未公布经验证的最低主机配置；该栈运行多个服务，请自行规划容量并测试。
+- 据读取于2026年12月23日的隐私政策，Firecrawl的服务器位于美国，数据在传输中可能经过其他国家。PromptQuorum在政策和条款中未找到关于模型训练的说明。
+- 据读取于2026年12月23日的Firecrawl服务条款，你声明仅在遵守所有适用法律法规的前提下使用服务。PromptQuorum不评估某次抓取是否合法；这不是法律意见。
+- 没有。本点评基于PromptQuorum于2026年12月23日读取的页面：官方网站、文档、GitHub仓库、价格页、隐私政策和条款，而不是实际基准测试。
+- 官方网站；于2026年12月23日读取，用于产品概述和基准声明。
+- 套餐、积分和各操作的积分消耗；页面注明“Effective December 21, 2026”。
+- 公司、数据位置和保留说明；最近修订日期显示为2024年12月26日。
+- https://www.firecrawl.dev/terms-of-service
+- 源码仓库、README和SELF_HOST.md；AGPL-3.0。
+- https://github.com/firecrawl/firecrawl/security/advisories
+- 已发布的公告，包括CVE-2026-72905和CVE-2026-72904。
+- https://docs.firecrawl.dev/zh/contributing/self-host
+- 支持与不支持的功能、要求、安全以及Ollama说明。
+- https://docs.firecrawl.dev/zh/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- https://crates.io/crates/firecrawl-local
+- crates.io上的firecrawl-local
+- 版本0.1.1，AGPL-3.0，发布于2026年11月19日。
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txt行为和FirecrawlAgent用户代理标记。
+- https://docs.olares.com/use-cases/firecrawl.html
+- [LangChain点评](/zh/power-local-llm/langchain-review) — 可使用抓取到的网页内容的通用框架。
+- [Pydantic AI点评](/zh/power-local-llm/pydantic-ai-review) — 可在工具和数据API之上构建的类型安全智能体框架。
+- [Browser Use点评](/zh/power-local-llm/browser-use-review) — 让AI模型操作真实浏览器的库。
+- /images/firecrawl-review-hero-pt.webp
+- Desenvolvedores que querem enviar páginas da web a um pipeline de LLM local ou na nuvem como Markdown ou JSON limpo, por uma API hospedada, uma pilha Docker auto-hospedada ou o binário Firecrawl Local
+- Resenha do Firecrawl: API open source de dados da web para LLMs
+- Resenha do Firecrawl: o que é, preços e auto-hospedagem
+- O Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), código-fonte em [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) é uma API de dados da web que transforma sites em Markdown, HTML, capturas de tela ou JSON estruturado para aplicações com LLMs. Ele está num diretório d
+- O Firecrawl converte sites em Markdown ou JSON para LLMs. O que a documentação diz sobre AGPL-3.0, Firecrawl Local, auto-hospedagem, Ollama e preços.
+- **Segundo o Firecrawl (lido em 23 de dezembro de 2026), sua API de dados da web AGPL-3.0 devolve páginas como Markdown ou JSON, por um serviço hospedado, uma pilha Docker Compose ou o binário Firecrawl Local.** O PromptQuorum não a testou.
+- O Firecrawl pode rodar no meu próprio hardware?
+- Em parte, segundo a documentação do Firecrawl lida em 23 de dezembro de 2026. A pilha Docker Compose executa as rotas principais de scrape, crawl, map e search e pode usar o Ollama ou um endpoint compatível com a OpenAI nos recursos que dependem de LLM; o Firecrawl Local é um binário único à parte. 
+- Licença: AGPL-3.0 segundo a API do GitHub (lida em 23 de dezembro de 2026), com mais de ${ST.pt('firecrawl', 'bare')} estrelas no GitHub
+- Versões: a última versão publicada no GitHub é a v2.11.0 (19 de junho de 2026); a lista de tags chegou à v2.11.987 em 22 de dezembro de 2026 e o último push foi em 23 de dezembro de 2026, então não se aplica aviso de projeto parado
+- Interfaces segundo o README: API REST, SDKs para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP e Elixir, uma CLI e um servidor MCP
+- O que dá para fazer com o Firecrawl?
+- Firecrawl auto-hospedado e hospedado
+- Firecrawl Local: um binário na sua máquina
+- Como obter o Firecrawl: API hospedada, Local ou Docker Compose
+- Segundo o site e a documentação do Firecrawl (lidos em 23 de dezembro de 2026), o Firecrawl converte sites em Markdown ou JSON prontos para LLMs e é oferecido como serviço hospedado com plano gratuito, como pilha Docker Compose ou como o binário Firecrawl Local.
+- O Firecrawl visita páginas da web por você e devolve um texto limpo que um modelo de linguagem consegue ler. Segundo a documentação, você pode pagar pela versão hospedada ou rodar sua própria cópia, e um modelo do Ollama pode cuidar da etapa de extração no seu hardware. O PromptQuorum leu essas pági
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026): um plano gratuito de 1.000 créditos por mês e planos pagos a partir de US$ 16 por mês no pagamento anual (US$ 19 no mensal); o código pode ser auto-hospedado sem taxa de licença sob a AGPL-3.0, mas os servidores ficam por sua conta
+- Segundo o guia de auto-hospedagem do Firecrawl, a pilha Docker Compose deixa de fora Fire-engine, capturas de tela, ações de página, Agent, Interact e Alexandria
+- Segundo a documentação do Firecrawl, o Firecrawl Local é um binário único que faz scrape, crawl e map na sua máquina; a busca e o Alexandria vão para o Firecrawl Cloud, a menos que você defina FIRECRAWL_CLOUD=off
+- A extração com modelo local via Ollama é compatível segundo a documentação do Firecrawl, que orienta testar esse caminho separadamente; a documentação do Olares diz que ela pode falhar com "Failed to parse URL from /responses"
+- Segundo o guia de auto-hospedagem, a API auto-hospedada vem sem autenticação por padrão, e o GitHub lista um aviso crítico de execução remota de código corrigido na v2.11.31, então fixe uma versão atual
+- A política de privacidade do Firecrawl diz que seus servidores ficam nos Estados Unidos e descreve a empresa como uma corporação de Delaware
+- **Segundo o Firecrawl, ele é infraestrutura de conhecimento para agentes de IA: você envia uma URL ou uma consulta de busca e ele devolve o conteúdo da página num formato que um LLM pode usar direto.** A empresa opera o serviço hospedado em [firecrawl.dev](https://www.firecrawl.dev). A página inicia
+- Tipo de produto: uma API REST com SDKs, CLI e servidor MCP, oferecida como serviço hospedado e como código-fonte que você pode executar por conta própria
+- Repositório: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), mais de ${ST.pt('firecrawl', 'bare')} estrelas e último push em 23 de dezembro de 2026, segundo a API do GitHub (lida em 23 de dezembro de 2026)
+- Licença: segundo o README, principalmente AGPL-3.0, com os SDKs e alguns componentes de interface sob MIT; veja o [arquivo LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Empresa: a política de privacidade cita a SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"
+- Conformidade: a página de preços lista SOC 2 Type II em segurança e o site exibe um selo SOC 2; o PromptQuorum não auditou essas menções
+- A página inicial do Firecrawl afirma cobertura de 96% no próprio benchmark de 1.000 URLs rodado em 13 de janeiro de 2026 e latência P95 de 3.387 ms. São números do fabricante, não medições do PromptQuorum.
+- O que dá para fazer com o Firecrawl?
+- O Firecrawl agrupa seus endpoints conforme quanto da web você quer ler de uma vez. Segundo o guia de auto-hospedagem, os quatro primeiros abaixo estão na pilha auto-hospedada padrão; os demais são recursos do Cloud.
+- **Scrape** — busca uma URL e devolve Markdown, HTML, metadados ou JSON baseado em esquema; PDFs e arquivos DOCX hospedados na web também são analisados
+- **Crawl** — faz scrape de todas as páginas alcançáveis de um site com uma única requisição
+- **Map** — lista as URLs de um site sem fazer scrape do conteúdo
+- **Search** — executa uma busca na web e devolve resultados com o conteúdo completo da página
+- **Monitor** — verifica a página de novo em intervalos e informa mudanças; a página de preços indica 1 crédito por página e por verificação
+- **Interact** — faz scrape de uma página e depois clica, navega e a opera com prompts ou código (recurso do Cloud)
+- **Agent** — você descreve os dados de que precisa e o Firecrawl os reúne de forma autônoma (recurso do Cloud)
+- Segundo o guia de scraping avançado do Firecrawl, o rastreador lê o robots.txt e aplica as regras escritas para o token de user-agent FirecrawlAgent e as escritas para *. Se um scrape específico é permitido é uma decisão sua; esta resenha não a avalia.
+- Firecrawl auto-hospedado e hospedado
+- **Segundo a documentação do Firecrawl, a pilha Docker Compose auto-hospedada cobre as rotas principais de scrape, crawl, map e search; o serviço hospedado acrescenta Fire-engine, Alexandria e vários recursos.** O [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) do reposi
+- Não incluído; Fire-engine à parte
+- Não incluídos; rodam no Firecrawl Cloud
+- Sim, preço por ferramenta
+- Conecte o Ollama ou provedor compatível com a OpenAI
+- Segurança, uptime e atualizações por sua conta
+- Pilha: segundo o SELF_HOST.md, o Compose executa a API e os workers, Playwright, Redis, RabbitMQ, uma fila PostgreSQL e um backend FoundationDB opcional; só a API é publicada, na porta 3002
+- Requisitos: Git, Docker com Compose v2 e curl; o guia diz que o Firecrawl não publica um tamanho mínimo de host verificado
+- Versão: o início rápido do guia fixa a v2.11.162, enquanto a lista de tags do repositório chegou à v2.11.987 em 22 de dezembro de 2026; o guia recomenda revisar o docker-compose.yaml da versão de destino antes de atualizar
+- Segurança: o GitHub lista avisos publicados sobre uma execução remota de código crítica (CVE-2026-72905, corrigida na v2.11.31) e uma leitura arbitrária de arquivos (CVE-2026-72904, corrigida na v2.11.32), ambos publicados em 29 de julho de 2026; o guia também recomenda a v2.11.586 ou posterior por 
+- Antes da produção: segundo o SELF_HOST.md, a API padrão não tem autenticação e o arquivo Compose não define volumes persistentes, então adicione antes autenticação, TLS, backups e monitoramento
+- Como o código é licenciado sob a AGPL-3.0, confira com seu jurídico as condições de uso em rede antes de oferecer uma cópia modificada a terceiros como serviço.
+- Firecrawl Local: um binário na sua máquina
+- **Segundo a documentação do Firecrawl, o Firecrawl Local é um binário que faz scrape, crawl e map de sites a partir da sua própria máquina, sem banco de dados, fila ou contêiner para operar.** O código está em apps/local do repositório, e o crates.io lista o firecrawl-local 0.1.1 sob AGPL-3.0, publi
+- cargo install firecrawl-local (Rust, compilador C)
+- git clone, arquivo .env, docker compose up
+- Um binário, sem banco nem fila
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Vai para o Firecrawl Cloud
+- Ollama ou provedor compatível com a OpenAI
+- Exigem Chrome na sua máquina
+- Em memória, terminam após uma hora
+- Fila apoiada em PostgreSQL
+- Roda na sua máquina, segundo a documentação: scrape, crawl, map, batch scrape e análise de PDF e arquivos do Office; páginas que precisam de JavaScript são renderizadas no Chrome ou Chromium que você já tem
+- Vai para o Firecrawl Cloud, segundo a documentação: busca, páginas que recusam a sua máquina e Alexandria; FIRECRAWL_CLOUD=off está documentado como o modo em que nada é enviado ao Firecrawl Cloud, e as chamadas ao Cloud levam um ID de instalação aleatório e o nome da ferramenta
+- Configuração do agente: firecrawl-local init adiciona um servidor MCP ao Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI e Codex; o pacote MCP exige Node.js 22 ou mais novo
+- API em localhost: firecrawl-local serve responde a API v2 do Firecrawl na porta 3002 e, segundo a documentação, escuta em 127.0.0.1 e dispensa chave de API nas rotas locais
+- Cuidado com prompt injection: a documentação diz que um agente que lê uma página com instruções ocultas pode ser levado a uma URL interna e sugere registrar o servidor MCP com --public-only se ele navegar por sites em que você não confia
+- A documentação do Firecrawl lista os limites: os formatos json e summary são ignorados, as ações do navegador são ignoradas, os jobs ficam em memória e as rotas v0 e v1 da API não são servidas.
+- Como obter o Firecrawl: API hospedada, Local ou Docker Compose
+- **O Firecrawl não tem instalador para desktop: o caminho mais fácil é se cadastrar na API hospedada, o Firecrawl Local exige uma toolchain de Rust e o caminho com Docker Compose é uma configuração em várias etapas que precisa de terminal.**
+- Documentação do Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- A API hospedada exige uma chave de API; o README também descreve um modo sem chave para MCP, CLI e API, limitado por endereço IP por dia. O guia de auto-hospedagem recomenda fixar uma versão exata em vez de acompanhar a branch main.
+- **Segundo firecrawl.dev/pricing, os planos hospedados do Firecrawl são cobrados em créditos, começando por um plano gratuito de 1.000 créditos por mês.** A página (lida em 23 de dezembro de 2026) informa "Effective December 21, 2026. Prices in USD." Os preços mensais abaixo valem para pagamento anua
+- US$ 16/mês (US$ 19 no mensal)
+- 15.000 créditos, 5 simultâneas
+- US$ 83/mês (US$ 99 no mensal)
+- US$ 333/mês (US$ 399 no mensal)
+- US$ 599/mês (US$ 749 no mensal)
+- Segundo a página de preços: scrape e crawl custam 1 crédito por página, map 1 crédito por chamada, monitor 1 crédito por página e por verificação e search 2 créditos por 10 resultados
+- O Interact é cobrado por minuto de navegador: 2 créditos em sessões só com código e 7 quando a sessão usa um prompt; os formatos JSON, question e highlight somam 4 créditos por página em scrape e crawl
+- Um scrape sem resultado sai de graça, assim como uma página que responde com status 401, 403 ou 429; outros status de erro, como 404 ou 500, ainda custam 1 crédito
+- Os créditos acumulam só no Scale (um mês) e no Enterprise; o pagamento por uso adiciona créditos em passos de 5 dólares até um limite mensal que você define; os pagamentos passam pelo Stripe
+- Os termos do Firecrawl dizem: "We do not provide refunds for any reason on our Services"; os usuários podem cancelar e as cobranças terminam ao fim do período de cobrança em curso
+- Segundo o Firecrawl, impostos como o IVA são calculados pela sua localização, e um número fiscal nem sempre muda o valor. O PromptQuorum não conseguiu confirmar uma tabela de preços em outra moeda, então todos os valores estão em dólares americanos.
+- O Firecrawl serve a desenvolvedores que precisam de conteúdo da web num formato pronto para LLMs e preferem não construir o próprio rastreador e renderizador. É a leitura que o PromptQuorum faz da documentação, não um resultado de teste.
+- Quer fazer scrape e crawl na sua própria máquina com um binário (Firecrawl Local) ou consegue operar uma pilha Docker Compose para as rotas principais
+- Precisa de ações de página, Interact ou Agent sem pagar pelo serviço hospedado
+- Quer um aplicativo de desktop de duplo clique, sem terminal, chave de API ou toolchain de Rust
+- **O diretório lista só mais uma ferramenta na mesma categoria de web scraping, o motor de navegador headless Obscura; as resenhas mais próximas são de frameworks que consomem dados da web.** O Firecrawl fica antes deles: ele produz o texto limpo e um framework decide o que fazer com ele.
+- Framework geral para aplicações com LLMs
+- [Resenha do LangChain](/pt/power-local-llm/langchain-review)
+- Framework de agentes com tipagem segura sobre Pydantic
+- [Resenha do Pydantic AI](/pt/power-local-llm/pydantic-ai-review)
+- Programar, não promptar, pipelines de modelos de linguagem
+- [Resenha do DSPy](/pt/power-local-llm/dspy-review)
+- Deixa um modelo de IA conduzir um navegador real
+- [Resenha do Browser Use](/pt/power-local-llm/browser-use-review)
+- Veja o [Local LLM Software Directory](/pt/directory) para o catálogo completo, com as entradas do Firecrawl e do Obscura.
+- O Firecrawl é open source?
+- Segundo o README (lido em 23 de dezembro de 2026), o repositório é licenciado principalmente sob AGPL-3.0, com os SDKs e alguns componentes de interface sob MIT. Segundo a documentação do Firecrawl, o serviço hospedado acrescenta Fire-engine, Alexandria, Agent e Interact, que a pilha auto-hospedada 
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026), o plano Free dá 1.000 créditos por mês sem cartão, e o código AGPL-3.0 pode ser auto-hospedado sem taxa de licença, embora seus próprios servidores fiquem por sua conta. O README também descreve um modo sem chave limitado por endereço I
+- Quanto custa o Firecrawl?
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026), os planos pagos vão de US$ 16 por mês no pagamento anual (US$ 19 no mensal) no Hobby a US$ 599 por mês no pagamento anual (US$ 749 no mensal) no Scale, mais preço sob medida no Enterprise. Todos os preços estão em dólares americanos e o
+- O que é o Firecrawl Local?
+- Segundo a documentação do Firecrawl (lida em 23 de dezembro de 2026), é um binário que faz scrape, crawl e map a partir da sua máquina e serve a API v2 do Firecrawl em localhost. Busca, Alexandria e páginas que recusam a sua máquina vão para o Firecrawl Cloud, a menos que FIRECRAWL_CLOUD=off. O Prom
+- Segundo o guia de auto-hospedagem do Firecrawl, a extração baseada em LLM pode usar o Ollama ou um provedor compatível com a OpenAI, e você deve testar esse caminho separadamente. A documentação do Olares diz que a extração local com Ollama pode falhar com "Failed to parse URL from /responses". O Pr
+- Segundo o repositório do Firecrawl no GitHub, sim: o firecrawl-mcp-server é licenciado sob MIT e mira clientes como Claude, Cursor e Windsurf. O Firecrawl Local também pode se registrar como servidor MCP.
+- O guia de auto-hospedagem (lido em 23 de dezembro de 2026) diz que o Firecrawl não publica um tamanho mínimo de host verificado; a pilha executa vários serviços, então planeje a capacidade e teste.
+- Segundo a política de privacidade (lida em 23 de dezembro de 2026), os servidores do Firecrawl ficam nos Estados Unidos e os dados podem passar por outros países em trânsito. A política e os termos lidos pelo PromptQuorum não trazem menção a treinamento de modelos.
+- Quem responde pelo que eu extraio?
+- Segundo os termos de serviço do Firecrawl (lidos em 23 de dezembro de 2026), você declara que usará os serviços somente em conformidade com todas as leis e regulamentos aplicáveis. O PromptQuorum não avalia se um scrape específico é lícito; isto não é aconselhamento jurídico.
+- Não. Esta resenha se baseia em páginas que o PromptQuorum leu em 23 de dezembro de 2026: o site oficial, a documentação, o repositório do GitHub, a página de preços, a política de privacidade e os termos, e não em benchmarks próprios.
+- Site oficial; lido em 23 de dezembro de 2026 para a visão geral do produto e as alegações de benchmark.
+- Planos, créditos e custo em créditos por operação; a página informa "Effective December 21, 2026".
+- Empresa, localização dos dados e retenção; última revisão exibida: 26 de dezembro de 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Termos de serviço do Firecrawl
+- Termos de reembolso, conformidade e lei aplicável.
+- Repositório de código-fonte, README e SELF_HOST.md; AGPL-3.0.
+- Última versão publicada no GitHub, 19 de junho de 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avisos de segurança do Firecrawl
+- Avisos publicados, incluindo CVE-2026-72905 e CVE-2026-72904.
+- Recursos compatíveis e não compatíveis, requisitos, segurança e nota sobre o Ollama.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open source ou Firecrawl Cloud
+- Comparação de capacidades entre auto-hospedagem e Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentação do Firecrawl Local
+- Instalação, comandos, o que roda onde, segurança e limites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local no crates.io
+- Versão 0.1.1, AGPL-3.0, publicada em 19 de novembro de 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guia de scraping avançado do Firecrawl
+- Comportamento do robots.txt e o token de user-agent FirecrawlAgent.
+- Servidor MCP oficial, licenciado sob MIT.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Nota de terceiros sobre erros na extração local com Ollama.
+- [Resenha do LangChain](/pt/power-local-llm/langchain-review) — um framework geral que pode consumir conteúdo da web extraído.
+- [Resenha do Pydantic AI](/pt/power-local-llm/pydantic-ai-review) — um framework de agentes com tipagem segura para construir sobre APIs de ferramentas e dados.
+- [Resenha do Browser Use](/pt/power-local-llm/browser-use-review) — uma biblioteca que deixa um modelo de IA conduzir um navegador real.
+- /images/firecrawl-review-hero-ar.webp
+- المطورون الذين يريدون تغذية مسار LLM محلي أو سحابي بصفحات الويب على شكل Markdown أو JSON نظيف، عبر واجهة API مستضافة أو حزمة Docker مستضافة ذاتيًا أو الملف التنفيذي Firecrawl Local
+- مراجعة Firecrawl: الأسعار والاستضافة الذاتية وOllama
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev)، والشيفرة المصدرية على [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) هي واجهة API لبيانات الويب تحوّل المواقع إلى Markdown أو HTML أو لقطات شاشة أو JSON منظم لتطبيقات LLM. تستحق مكانًا في دليل للذكاء الاصطناعي المحلي ل
+- Firecrawl تحوّل المواقع إلى Markdown أو JSON لـ LLM. ما تقوله وثائقها عن AGPL-3.0 وFirecrawl Local والاستضافة الذاتية وOllama والأسعار.
+- **وفقًا لـ Firecrawl (قُرئ في 23 ديسمبر 2026)، تعيد واجهة بيانات الويب الخاصة بها بترخيص AGPL-3.0 الصفحات بصيغة Markdown أو JSON، عبر خدمة مستضافة أو حزمة Docker Compose أو الملف التنفيذي Firecrawl Local.** لم يختبرها PromptQuorum.
+- هل يمكن تشغيل Firecrawl على عتادي الخاص؟
+- جزئيًا، بحسب وثائق Firecrawl التي قُرئت في 23 ديسمبر 2026. تشغّل حزمة Docker Compose المسارات الأساسية scrape وcrawl وmap وsearch ويمكنها استخدام Ollama أو نقطة وصول متوافقة مع OpenAI للميزات المعتمدة على LLM، أما Firecrawl Local فملف تنفيذي واحد منفصل. وتبقى Alexandria وعدة ميزات على Firecrawl Clou
+- الترخيص: AGPL-3.0 بحسب واجهة GitHub API التي قُرئت في 23 ديسمبر 2026، مع أكثر من ${ST.ar('firecrawl', 'bare')} نجمة على GitHub
+- الإصدارات: آخر إصدار منشور على GitHub هو v2.11.0 (19 يونيو 2026)؛ وبلغت قائمة الوسوم v2.11.987 في 22 ديسمبر 2026 وكان آخر push في 23 ديسمبر 2026، لذا لا ينطبق تحذير المشروع غير النشط
+- الواجهات بحسب README: REST API وحزم SDK لـ Python وNode.js وGo وJava وRust وRuby و.NET وPHP وElixir، وأداة CLI، وخادم MCP
+- Firecrawl Local: ملف تنفيذي واحد على جهازك
+- الحصول على Firecrawl: واجهة API مستضافة أو Local أو Docker Compose
+- وفقًا لموقع Firecrawl ووثائقها (قُرئت في 23 ديسمبر 2026)، تحوّل Firecrawl المواقع إلى Markdown أو JSON جاهز لـ LLM، وتُقدَّم كخدمة مستضافة بخطة مجانية أو كحزمة Docker Compose أو كملف Firecrawl Local التنفيذي.
+- تزور Firecrawl صفحات الويب نيابة عنك وتعيد نصًا نظيفًا يستطيع نموذج لغوي قراءته. بحسب وثائقها، يمكنك دفع ثمن النسخة المستضافة أو تشغيل نسختك الخاصة، ويمكن لنموذج Ollama أن يتولى خطوة الاستخراج على عتادك. قرأ PromptQuorum هذه الصفحات ولم يختبر البرنامج.
+- بحسب firecrawl.dev/pricing (قُرئت في 23 ديسمبر 2026): خطة مجانية بـ 1,000 رصيد شهريًا وخطط مدفوعة من 16 دولارًا شهريًا بالدفع السنوي (19 دولارًا بالدفع الشهري)؛ والشيفرة بترخيص AGPL-3.0 يمكن استضافتها ذاتيًا دون رسوم ترخيص، لكن الخوادم عليك
+- بحسب دليل الاستضافة الذاتية لدى Firecrawl، تستثني حزمة Docker Compose كلًا من Fire-engine ولقطات الشاشة وإجراءات الصفحة وAgent وInteract وAlexandria
+- بحسب وثائق Firecrawl، Firecrawl Local ملف تنفيذي واحد يجري scrape وcrawl وmap على جهازك؛ أما البحث وAlexandria فتذهبان إلى Firecrawl Cloud ما لم تضبط FIRECRAWL_CLOUD=off
+- الاستخراج بنموذج محلي عبر Ollama مدعوم بحسب وثائق Firecrawl التي تنصح باختبار هذا المسار على حدة؛ وتقول وثائق Olares إنه قد يفشل برسالة "Failed to parse URL from /responses"
+- بحسب دليل الاستضافة الذاتية، واجهة API المستضافة ذاتيًا غير موثَّقة افتراضيًا، ويسرد GitHub تنبيهًا حرجًا لتنفيذ الشيفرة عن بُعد صُحّح في v2.11.31، فثبّت إصدارًا حديثًا
+- تذكر سياسة الخصوصية لدى Firecrawl أن خوادمها في الولايات المتحدة وتصف الشركة بأنها شركة مسجلة في ولاية ديلاوير
+- **بحسب Firecrawl، هي بنية تحتية للمعرفة لوكلاء الذكاء الاصطناعي: ترسل إليها عنوان URL أو استعلام بحث فتعيد محتوى الصفحة بصيغة يستطيع LLM استخدامها مباشرة.** تشغّل الشركة الخدمة المستضافة على [firecrawl.dev](https://www.firecrawl.dev). تصف صفحتها الرئيسية [Firecrawl Alexandria](https://alexandria.fir
+- نوع المنتج: واجهة REST API مع حزم SDK وأداة CLI وخادم MCP، تُقدَّم كخدمة مستضافة وكشيفرة مصدرية يمكنك تشغيلها بنفسك
+- المستودع: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)، أكثر من ${ST.ar('firecrawl', 'bare')} نجمة وآخر push في 23 ديسمبر 2026، بحسب GitHub API التي قُرئت في 23 ديسمبر 2026
+- الترخيص: بحسب README، AGPL-3.0 في الأساس، مع حزم SDK وبعض مكونات الواجهة بترخيص MIT؛ انظر [ملف LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- الشركة: تذكر سياسة الخصوصية SideGuide Technologies Inc. d/b/a Firecrawl، "registered as a corporation in Delaware"
+- الامتثال: تسرد صفحة الأسعار SOC 2 Type II ضمن الأمان ويعرض الموقع شارة SOC 2؛ ولم يدقق PromptQuorum في هاتين الإشارتين
+- تزعم الصفحة الرئيسية لـ Firecrawl تغطية بنسبة 96% في اختبارها الخاص لـ 1,000 عنوان URL أُجري في 13 يناير 2026 وزمن استجابة P95 قدره 3,387 مللي ثانية. هذه أرقام من الشركة المصنّعة وليست قياسات من PromptQuorum.
+- تجمع Firecrawl نقاط الوصول بحسب مقدار الويب الذي تريد قراءته دفعة واحدة. بحسب دليل الاستضافة الذاتية، الأربعة الأولى أدناه ضمن الحزمة المستضافة ذاتيًا افتراضيًا، والبقية ميزات Cloud.
+- **Scrape** — يجلب عنوان URL واحدًا ويعيد Markdown أو HTML أو بيانات وصفية أو JSON قائمًا على مخطط؛ كما تُحلَّل ملفات PDF وDOCX المستضافة على الويب
+- **Crawl** — يجري scrape لكل الصفحات القابلة للوصول في موقع بطلب واحد
+- **Map** — يسرد عناوين URL في موقع دون جلب محتواها
+- **Search** — يجري بحثًا على الويب ويعيد النتائج مع محتوى الصفحة كاملًا
+- **Monitor** — يعيد فحص صفحة وفق جدول ويبلّغ عن التغييرات؛ وتذكر صفحة الأسعار رصيدًا واحدًا لكل صفحة في كل فحص
+- **Interact** — يجلب صفحة ثم ينقر ويتنقل ويشغّلها بالأوامر النصية أو الشيفرة (ميزة Cloud)
+- **Agent** — تصف البيانات التي تحتاجها فتجمعها Firecrawl بشكل مستقل (ميزة Cloud)
+- بحسب دليل الاستخراج المتقدم لدى Firecrawl، يقرأ زاحفها robots.txt ويطبّق القواعد المكتوبة لرمز وكيل المستخدم FirecrawlAgent والمكتوبة لـ *. وكون عملية scrape معينة مسموحة قرارك أنت، ولا تقيّمه هذه المراجعة.
+- **بحسب وثائق Firecrawl، تغطي حزمة Docker Compose المستضافة ذاتيًا المسارات الأساسية scrape وcrawl وmap وsearch؛ وتضيف الخدمة المستضافة Fire-engine وAlexandria وعدة ميزات.** يوضح كل من [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) في المستودع و[دليل الاستضافة الذاتية](
+- غير مضمَّن؛ شغّل Fire-engine على حدة
+- ليست في الحزمة الافتراضية
+- غير مضمّنين؛ يعملون على Firecrawl Cloud
+- الأمان والجاهزية والتحديثات عليك
+- الحزمة: بحسب SELF_HOST.md يشغّل Compose واجهة API والعمال وPlaywright وRedis وRabbitMQ وطابور PostgreSQL وخلفية FoundationDB اختيارية؛ وتُنشر واجهة API وحدها على المنفذ 3002
+- المتطلبات: Git وDocker مع Compose v2 وcurl؛ ويقول الدليل إن Firecrawl لا تنشر حدًا أدنى مثبتًا لحجم المضيف
+- الإصدار: يثبّت البدء السريع في الدليل v2.11.162، بينما بلغت قائمة وسوم المستودع v2.11.987 في 22 ديسمبر 2026؛ وينصح الدليل بمراجعة docker-compose.yaml للإصدار المستهدف قبل الترقية
+- الأمان: يسرد GitHub تنبيهات منشورة عن ثغرة حرجة لتنفيذ الشيفرة عن بُعد (CVE-2026-72905، صُحّحت في v2.11.31) وقراءة ملفات عشوائية (CVE-2026-72904، صُحّحت في v2.11.32)، نُشر كلاهما في 29 يوليو 2026؛ كما ينصح الدليل باستخدام v2.11.586 أو أحدث لإصلاح DNS rebinding وبترك ALLOW_LOCAL_WEBHOOKS غير مضبوط في
+- قبل الإنتاج: بحسب SELF_HOST.md لا تحتوي واجهة API الافتراضية على مصادقة ولا يعرّف ملف Compose مجلدات دائمة، فأضف أولًا المصادقة وTLS والنسخ الاحتياطي والمراقبة
+- لأن الشيفرة بترخيص AGPL-3.0، راجع مع فريقك القانوني شروط استخدامها عبر الشبكة قبل تقديم نسخة معدّلة للآخرين كخدمة.
+- Firecrawl Local: ملف تنفيذي واحد على جهازك
+- **بحسب وثائق Firecrawl، Firecrawl Local ملف تنفيذي واحد يجري scrape وcrawl وmap للمواقع من جهازك، دون قاعدة بيانات أو طابور أو حاوية لتشغيلها.** الشيفرة في apps/local من المستودع، ويسرد crates.io الحزمة firecrawl-local 0.1.1 بترخيص AGPL-3.0، نُشرت في 19 نوفمبر 2026. لم يشغّلها PromptQuorum.
+- cargo install firecrawl-local (Rust ومترجم C)
+- git clone وملف .env وdocker compose up
+- ملف واحد، دون قاعدة بيانات أو طابور
+- API وعمال وPlaywright وRedis وRabbitMQ وPostgreSQL
+- Ollama أو مزود متوافق مع OpenAI
+- ليست في الحزمة الافتراضية
+- في الذاكرة وتنتهي بعد ساعة
+- طابور قائم على PostgreSQL
+- يعمل على جهازك بحسب الوثائق: scrape وcrawl وmap وbatch scrape وتحليل PDF وملفات Office؛ وتُعرض الصفحات التي تحتاج JavaScript في Chrome أو Chromium الموجود لديك
+- يذهب إلى Firecrawl Cloud بحسب الوثائق: البحث والصفحات التي ترفض جهازك وAlexandria؛ وFIRECRAWL_CLOUD=off موثَّق بأنه الوضع الذي لا يُرسَل فيه شيء إلى Firecrawl Cloud، وتحمل نداءات Cloud معرّف تثبيت عشوائيًا واسم الأداة
+- إعداد الوكيل: يضيف firecrawl-local init خادم MCP إلى Claude Code وClaude Desktop وCursor وWindsurf وGemini CLI وCodex؛ وتحتاج حزمة MCP إلى Node.js 22 أو أحدث
+- واجهة API على localhost: يجيب firecrawl-local serve عن واجهة Firecrawl v2 API على المنفذ 3002 ويستمع بحسب الوثائق على 127.0.0.1 دون مفتاح API للمسارات المحلية
+- تنبيه حقن الأوامر: تقول الوثائق إن وكيلًا يقرأ صفحة بتعليمات مخفية قد يُوجَّه إلى عنوان URL داخلي، وتقترح تسجيل خادم MCP باستخدام --public-only إذا كان يتصفح مواقع لا تثق بها
+- تسرد وثائق Firecrawl الحدود: تُتخطى صيغتا json وsummary، وتُتجاهل إجراءات المتصفح، وتبقى المهام في الذاكرة، ولا تُقدَّم مسارات API v0 وv1.
+- الحصول على Firecrawl: واجهة API مستضافة أو Local أو Docker Compose
+- **ليس لدى Firecrawl مثبّت لسطح المكتب: أسهل طريق هو التسجيل في واجهة API المستضافة، ويحتاج Firecrawl Local إلى سلسلة أدوات Rust، أما مسار Docker Compose فإعداد متعدد الخطوات يتطلب طرفية.**
+- الموقع والتسجيل في واجهة API المستضافة
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- تتطلب واجهة API المستضافة مفتاح API؛ ويصف README أيضًا وضعًا دون مفتاح عبر MCP وCLI وAPI بحد أقصى لكل عنوان IP في اليوم. وينصح دليل الاستضافة الذاتية بتثبيت إصدار محدد بدل تتبع فرع main.
+- **بحسب firecrawl.dev/pricing، تُسعَّر خطط Firecrawl المستضافة بالأرصدة، وتبدأ بخطة مجانية من 1,000 رصيد شهريًا.** تذكر الصفحة (قُرئت في 23 ديسمبر 2026) "Effective December 21, 2026. Prices in USD." الأسعار الشهرية أدناه بالدفع السنوي، وسعر الدفع الشهري بين قوسين.
+- 1,000,000 رصيد، 100 متزامنة
+- بحسب صفحة الأسعار: تكلّف scrape وcrawl رصيدًا واحدًا للصفحة، وmap رصيدًا واحدًا للنداء، وmonitor رصيدًا واحدًا للصفحة في كل فحص، وsearch رصيدين لكل 10 نتائج
+- يُحاسَب Interact بدقيقة المتصفح: رصيدان للجلسات بالشيفرة فقط و7 أرصدة عندما تستخدم الجلسة أمرًا نصيًا؛ وتضيف صيغ JSON وquestion وhighlight 4 أرصدة للصفحة في scrape وcrawl
+- عملية scrape التي لا تعيد نتيجة مجانية، وكذلك صفحة تردّ بالحالة 401 أو 403 أو 429؛ أما حالات الخطأ الأخرى مثل 404 أو 500 فتكلّف رصيدًا واحدًا
+- ترحَّل الأرصدة في خطة Scale فقط (لمدة شهر) وفي Enterprise؛ ويضيف الدفع حسب الاستخدام أرصدة بخطوات قدرها 5 دولارات حتى حد شهري تحدده أنت؛ وتمر المدفوعات عبر Stripe
+- تقول شروط Firecrawl: "We do not provide refunds for any reason on our Services"؛ ويمكن للمستخدمين الإلغاء وتتوقف الرسوم في نهاية فترة الفوترة الحالية
+- تقول Firecrawl إن الضرائب مثل VAT تُحسب بحسب موقعك، وإن الرقم الضريبي لا يغيّر المبلغ دائمًا. لم يستطع PromptQuorum تأكيد قائمة أسعار بعملة أخرى، لذا جميع الأرقام هنا بالدولار الأمريكي.
+- تناسب Firecrawl المطورين الذين يحتاجون محتوى ويب بصيغة جاهزة لـ LLM ويفضّلون عدم بناء زاحف ومحرك عرض خاصين بهم. هذه قراءة PromptQuorum للوثائق وليست نتيجة اختبار.
+- تريد إجراء scrape وcrawl على جهازك بملف تنفيذي واحد (Firecrawl Local) أو تستطيع تشغيل حزمة Docker Compose للمسارات الأساسية
+- تحتاج إجراءات الصفحة أو Interact أو Agent دون دفع ثمن الخدمة المستضافة
+- تريد تطبيق سطح مكتب بنقرة مزدوجة دون طرفية أو مفتاح API أو سلسلة أدوات Rust
+- لا تستطيع قبول جهة معالجة مقرها الولايات المتحدة للمحتوى المستخرج في الخطة المستضافة
+- **يسرد الدليل أداة واحدة أخرى في فئة استخراج الويب نفسها هي محرك المتصفح بلا واجهة Obscura؛ وأقرب المراجعات هي لأطر عمل تستهلك بيانات الويب.** تقع Firecrawl قبلها: تنتج النص النظيف، ويقرر إطار العمل ما يفعله به.
+- إطار عمل عام لتطبيقات LLM
+- برمجة مسارات النماذج اللغوية بدل كتابة الأوامر
+- تتيح لنموذج ذكاء اصطناعي قيادة متصفح حقيقي
+- [مراجعة Browser Use](/ar/power-local-llm/browser-use-review)
+- راجع [Local LLM Software Directory](/ar/directory) للكتالوج الكامل، بما في ذلك مدخلتا Firecrawl وObscura.
+- بحسب README الذي قُرئ في 23 ديسمبر 2026، المستودع بترخيص AGPL-3.0 في الأساس، مع حزم SDK وبعض مكونات الواجهة بترخيص MIT. وبحسب وثائق Firecrawl، تضيف الخدمة المستضافة Fire-engine وAlexandria وAgent وInteract، ولا تتضمنها الحزمة المستضافة ذاتيًا.
+- بحسب firecrawl.dev/pricing التي قُرئت في 23 ديسمبر 2026، تمنح خطة Free ‏1,000 رصيد شهريًا دون بطاقة، ويمكن استضافة شيفرة AGPL-3.0 ذاتيًا دون رسوم ترخيص، مع بقاء تكلفة خوادمك عليك. ويصف README أيضًا وضعًا دون مفتاح بحد أقصى لكل عنوان IP في اليوم.
+- بحسب firecrawl.dev/pricing التي قُرئت في 23 ديسمبر 2026، تتراوح الخطط المدفوعة من 16 دولارًا شهريًا بالدفع السنوي (19 دولارًا شهريًا) لخطة Hobby إلى 599 دولارًا شهريًا بالدفع السنوي (749 دولارًا شهريًا) لخطة Scale، إضافة إلى تسعير مخصص لـ Enterprise. جميع الأسعار بالدولار الأمريكي ويختلف استهلاك الأ
+- بحسب وثائق Firecrawl التي قُرئت في 23 ديسمبر 2026، هو ملف تنفيذي واحد يجري scrape وcrawl وmap من جهازك ويقدّم Firecrawl v2 API على localhost. يذهب البحث وAlexandria والصفحات التي ترفض جهازك إلى Firecrawl Cloud ما لم تضبط FIRECRAWL_CLOUD=off. لم يشغّله PromptQuorum.
+- بحسب دليل الاستضافة الذاتية لدى Firecrawl، يمكن للاستخراج المعتمد على LLM استخدام Ollama أو مزود متوافق مع OpenAI، وعليك اختبار هذا المسار على حدة. وتقول وثائق Olares إن الاستخراج المحلي عبر Ollama قد يفشل برسالة "Failed to parse URL from /responses". لم يشغّله PromptQuorum.
+- بحسب مستودع Firecrawl على GitHub، نعم: firecrawl-mcp-server بترخيص MIT ويستهدف عملاء مثل Claude وCursor وWindsurf. ويمكن لـ Firecrawl Local أيضًا تسجيل نفسه كخادم MCP.
+- كم تحتاج الاستضافة الذاتية من الذاكرة؟
+- يقول دليل الاستضافة الذاتية الذي قُرئ في 23 ديسمبر 2026 إن Firecrawl لا تنشر حدًا أدنى مثبتًا لحجم المضيف؛ وتشغّل الحزمة عدة خدمات، فخطّط للسعة واختبرها.
+- أين تُخزَّن البيانات المستخرجة في الخطة المستضافة؟
+- بحسب سياسة الخصوصية التي قُرئت في 23 ديسمبر 2026، خوادم Firecrawl في الولايات المتحدة وقد تمر البيانات عبر دول أخرى أثناء النقل. والسياسة والشروط اللتان قرأهما PromptQuorum لا تذكران تدريب النماذج.
+- بحسب شروط خدمة Firecrawl التي قُرئت في 23 ديسمبر 2026، تقرّ بأنك ستستخدم الخدمات وفق جميع القوانين واللوائح المعمول بها فقط. لا يقيّم PromptQuorum ما إذا كانت عملية scrape معينة قانونية؛ وهذه ليست مشورة قانونية.
+- لا. تستند هذه المراجعة إلى صفحات قرأها PromptQuorum في 23 ديسمبر 2026: الموقع الرسمي والوثائق ومستودع GitHub وصفحة الأسعار وسياسة الخصوصية والشروط، وليس إلى اختبارات أداء أجراها بنفسه.
+- الموقع الرسمي؛ قُرئ في 23 ديسمبر 2026 لنظرة عامة على المنتج وادعاءات الأداء.
+- الخطط والأرصدة وتكلفة كل عملية بالأرصدة؛ تذكر الصفحة "Effective December 21, 2026".
+- الشركة وموقع البيانات والاحتفاظ بها؛ آخر مراجعة معروضة 26 ديسمبر 2024.
+- https://www.firecrawl.dev/terms-of-service
+- شروط الاسترداد والامتثال والقانون الحاكم.
+- المستودع المصدري وREADME وSELF_HOST.md؛ AGPL-3.0.
+- آخر إصدار منشور على GitHub، 19 يونيو 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- تنبيهات منشورة تشمل CVE-2026-72905 وCVE-2026-72904.
+- دليل الاستضافة الذاتية لدى Firecrawl
+- الميزات المدعومة وغير المدعومة والمتطلبات والأمان وملاحظة Ollama.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- المصدر المفتوح أو Firecrawl Cloud
+- مقارنة القدرات بين الاستضافة الذاتية وCloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- التثبيت والأوامر وما يعمل وأين والأمان والحدود.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local على crates.io
+- الإصدار 0.1.1، AGPL-3.0، نُشر في 19 نوفمبر 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- دليل الاستخراج المتقدم لدى Firecrawl
+- سلوك robots.txt ورمز وكيل المستخدم FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- ملاحظة من طرف ثالث عن أخطاء الاستخراج المحلي عبر Ollama.
+- [مراجعة LangChain](/ar/power-local-llm/langchain-review) — إطار عمل عام يمكنه استهلاك محتوى الويب المستخرج.
+- [مراجعة Browser Use](/ar/power-local-llm/browser-use-review) — مكتبة تتيح لنموذج ذكاء اصطناعي قيادة متصفح حقيقي.
+- [Local LLM Software Directory](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلي، بما في ذلك مدخلة Firecrawl.
+- /images/firecrawl-review-hero-ko.webp
+- 웹 페이지를 깔끔한 마크다운이나 JSON으로 변환해 로컬 또는 클라우드 LLM 파이프라인에 넣으려는 개발자 (호스팅 API, 셀프호스팅 Docker 스택, Firecrawl Local 바이너리 중 선택)
+- Firecrawl 리뷰: 가격, 무료 플랜, 셀프호스팅
+- Firecrawl([firecrawl.dev](https://www.firecrawl.dev), 소스 코드는 [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl))은 웹사이트를 마크다운, HTML, 스크린샷, 구조화된 JSON으로 변환해 LLM 애플리케이션에 전달하는 웹 데이터 API입니다. 로컬 AI 디렉터리에 올라 있는 이유는, 공식 문서에 따르면 AGPL-3.0 코드를 Docker Compose 셀프호스팅 스택이나 단일 바이너리인 Firecrawl L
+- Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환합니다. 공식 문서가 설명하는 AGPL-3.0, Firecrawl Local, 셀프호스팅, Ollama, 요금을 정리했습니다.
+- **Firecrawl에 따르면(2026년 12월 23일에 읽은 내용), AGPL-3.0 웹 데이터 API는 호스팅 서비스, Docker Compose 스택, Firecrawl Local 바이너리를 통해 페이지를 마크다운이나 JSON으로 반환합니다.** PromptQuorum은 직접 테스트하지 않았습니다.
+- Firecrawl을 내 하드웨어에서 실행할 수 있나요?
+- 일부는 가능합니다. 2026년 12월 23일에 읽은 Firecrawl 문서에 따르면 Docker Compose 스택이 scrape, crawl, map, search 핵심 경로를 실행하며 LLM 기반 기능에는 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있고, Firecrawl Local은 별도의 단일 바이너리입니다. Alexandria와 여러 기능은 Firecrawl Cloud에 남습니다. PromptQuorum은 이 경로들을 테스트하지 않았습니다.
+- 라이선스: 2026년 12월 23일에 읽은 GitHub API 기준 AGPL-3.0, GitHub 스타 ${ST.ko('firecrawl', 'bare')} 이상
+- 릴리스: GitHub의 최신 공개 릴리스는 v2.11.0(2026년 6월 19일)이며, 태그 목록은 2026년 12월 22일에 v2.11.987에 이르렀고 마지막 push는 2026년 12월 23일이므로 업데이트 중단 경고는 해당하지 않습니다
+- README 기준 인터페이스: REST API, Python·Node.js·Go·Java·Rust·Ruby·.NET·PHP·Elixir용 SDK, CLI, MCP 서버
+- Firecrawl Local: 내 컴퓨터에서 실행하는 단일 바이너리
+- Firecrawl 받는 방법: 호스팅 API, Local, Docker Compose
+- 2026년 12월 23일에 읽은 Firecrawl 사이트와 문서에 따르면, Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환하며 무료 플랜이 있는 호스팅 서비스, Docker Compose 스택, Firecrawl Local 바이너리로 제공됩니다.
+- Firecrawl은 웹 페이지를 대신 방문해 언어 모델이 읽을 수 있는 깔끔한 텍스트를 돌려줍니다. 문서에 따르면 호스팅 버전에 요금을 내거나 직접 복사본을 실행할 수 있고, 추출 단계는 Ollama 모델이 내 하드웨어에서 맡을 수 있습니다. PromptQuorum은 이 페이지들을 읽었을 뿐 소프트웨어를 테스트하지 않았습니다.
+- firecrawl.dev/pricing(2026년 12월 23일에 읽음) 기준: 무료 플랜은 월 1,000 크레딧, 유료 플랜은 연간 결제 시 월 16달러부터(월 결제 19달러)이며, 코드는 AGPL-3.0으로 라이선스 비용 없이 셀프호스팅할 수 있지만 서버는 직접 운영해야 합니다
+- Firecrawl 셀프호스팅 가이드에 따르면 Docker Compose 스택에는 Fire-engine, 스크린샷, 페이지 액션, Agent, Interact, Alexandria가 빠져 있습니다
+- Firecrawl 문서에 따르면 Firecrawl Local은 내 컴퓨터에서 scrape, crawl, map을 수행하는 단일 바이너리이며, FIRECRAWL_CLOUD=off를 설정하지 않으면 검색과 Alexandria는 Firecrawl Cloud로 전송됩니다
+- Firecrawl 문서는 Ollama를 통한 로컬 모델 추출을 지원한다고 하면서 해당 경로를 따로 테스트하라고 안내하며, Olares 문서는 "Failed to parse URL from /responses" 오류가 날 수 있다고 설명합니다
+- 셀프호스팅 가이드에 따르면 셀프호스팅 API는 기본적으로 인증이 없고, GitHub에는 v2.11.31에서 수정된 치명적인 원격 코드 실행 권고가 올라 있으므로 최신 릴리스로 고정하십시오
+- Firecrawl의 개인정보 처리방침은 서버가 미국에 있다고 밝히며 회사를 델라웨어주 법인으로 설명합니다
+- **Firecrawl에 따르면 AI 에이전트를 위한 지식 인프라로, URL이나 검색어를 보내면 LLM이 바로 쓸 수 있는 형식으로 페이지 내용을 돌려줍니다.** 회사는 [firecrawl.dev](https://www.firecrawl.dev)에서 호스팅 서비스를 운영합니다. 홈페이지는 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/)를 에이전트가 기업 공시, 법원 기록, 연구 논문 등을 불러올 수 있는 데이터 제공자 라이브러리로 설명합니다. Alexandria는 Firecraw
+- 제품 유형: SDK, CLI, MCP 서버를 갖춘 REST API로, 호스팅 서비스와 직접 실행할 수 있는 소스 코드로 제공됩니다
+- 저장소: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), 스타 ${ST.ko('firecrawl', 'bare')} 이상, 마지막 push는 2026년 12월 23일(2026년 12월 23일에 읽은 GitHub API 기준)
+- 라이선스: README 기준 주로 AGPL-3.0이며 SDK와 일부 UI 컴포넌트는 MIT입니다. [LICENSE 파일](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)을 참고하십시오
+- 회사: 개인정보 처리방침에 SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"로 표기되어 있습니다
+- 컴플라이언스: 가격 페이지는 보안 항목에 SOC 2 Type II를 올렸고 사이트에도 SOC 2 배지가 있으며, PromptQuorum은 이를 감사하지 않았습니다
+- Firecrawl 홈페이지는 2026년 1월 13일에 실행한 자체 1,000개 URL 벤치마크에서 96% 커버리지와 P95 지연 시간 3,387 ms를 주장합니다. 이는 제조사 수치이며 PromptQuorum의 측정값이 아닙니다.
+- Firecrawl은 한 번에 웹을 얼마나 읽을지에 따라 엔드포인트를 나눕니다. 셀프호스팅 가이드에 따르면 아래 앞의 네 가지는 기본 셀프호스팅 스택에 있고 나머지는 Cloud 기능입니다.
+- **Scrape** — URL 하나를 가져와 마크다운, HTML, 메타데이터 또는 스키마 기반 JSON을 반환하며, 웹에 있는 PDF와 DOCX 파일도 분석합니다
+- **Crawl** — 요청 한 번으로 사이트에서 접근 가능한 모든 페이지를 스크랩합니다
+- **Search** — 웹 검색을 실행하고 페이지 전체 내용과 함께 결과를 반환합니다
+- **Monitor** — 일정에 따라 페이지를 다시 확인하고 변경을 알려 줍니다. 가격 페이지는 페이지당 확인 1회에 1 크레딧이라고 표기합니다
+- **Interact** — 페이지를 가져온 뒤 프롬프트나 코드로 클릭, 이동 등 조작합니다(Cloud 기능)
+- **Agent** — 필요한 데이터를 설명하면 Firecrawl이 자율적으로 수집합니다(Cloud 기능)
+- Firecrawl의 고급 스크래핑 가이드에 따르면 크롤러는 robots.txt를 읽고 사용자 에이전트 토큰 FirecrawlAgent용 규칙과 *용 규칙을 모두 적용합니다. 특정 스크랩이 허용되는지는 사용자가 판단할 일이며 이 리뷰는 평가하지 않습니다.
+- **Firecrawl 문서에 따르면 셀프호스팅 Docker Compose 스택은 scrape, crawl, map, search 핵심 경로를 다루고, 호스팅 서비스에는 Fire-engine, Alexandria, 여러 기능이 추가됩니다.** 저장소의 [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md), [셀프호스팅 가이드](https://docs.firecrawl.dev/contributing/self-host), [오픈소스 또는 Cloud 페이
+- 미포함, Firecrawl Cloud에서 실행
+- 스택: SELF_HOST.md에 따르면 Compose는 API와 워커, Playwright, Redis, RabbitMQ, PostgreSQL 큐, 선택 사항인 FoundationDB 백엔드를 실행하며 포트 3002의 API만 공개됩니다
+- 요구 사항: Git, Compose v2가 있는 Docker, curl. 가이드에 따르면 Firecrawl은 검증된 최소 호스트 사양을 공개하지 않습니다
+- 릴리스: 가이드의 빠른 시작은 v2.11.162로 고정하지만 저장소의 태그 목록은 2026년 12월 22일에 v2.11.987에 이르렀습니다. 가이드는 업그레이드 전에 대상 릴리스의 docker-compose.yaml을 검토하라고 안내합니다
+- 보안: GitHub에는 치명적인 원격 코드 실행(CVE-2026-72905, v2.11.31에서 수정)과 임의 파일 읽기(CVE-2026-72904, v2.11.32에서 수정)에 대한 공개 권고가 있으며 둘 다 2026년 7월 29일에 게시되었습니다. 가이드는 DNS 리바인딩 수정을 위해 v2.11.586 이상을 쓰고 운영 환경에서는 ALLOW_LOCAL_WEBHOOKS를 설정하지 말라고도 안내합니다
+- 운영 전: SELF_HOST.md에 따르면 기본 API에는 인증이 없고 Compose 파일에 영구 볼륨도 정의되어 있지 않으므로 먼저 인증, TLS, 백업, 모니터링을 추가하십시오
+- 코드가 AGPL-3.0 라이선스이므로, 수정한 복사본을 다른 사람에게 서비스로 제공하기 전에 네트워크 사용 조건을 법무팀과 확인하십시오.
+- Firecrawl Local: 내 컴퓨터에서 실행하는 단일 바이너리
+- **Firecrawl 문서에 따르면 Firecrawl Local은 데이터베이스, 큐, 컨테이너 없이 내 컴퓨터에서 웹사이트를 scrape, crawl, map하는 단일 바이너리입니다.** 소스는 저장소의 apps/local에 있고, crates.io에는 firecrawl-local 0.1.1이 AGPL-3.0으로 2026년 11월 19일에 게시되어 있습니다. PromptQuorum은 실행하지 않았습니다.
+- cargo install firecrawl-local (Rust, C 컴파일러)
+- git clone, .env 파일, docker compose up
+- API, 워커, Playwright, Redis, RabbitMQ, PostgreSQL
+- 문서에 따라 내 컴퓨터에서 실행되는 것: scrape, crawl, map, 배치 scrape, PDF와 Office 파일 분석. JavaScript가 필요한 페이지는 이미 설치된 Chrome이나 Chromium에서 렌더링됩니다
+- 문서에 따라 Firecrawl Cloud로 가는 것: 검색, 내 컴퓨터를 거부하는 페이지, Alexandria. FIRECRAWL_CLOUD=off는 Firecrawl Cloud로 아무것도 보내지 않는 설정으로 문서화되어 있고, Cloud 호출에는 임의의 설치 ID와 도구 이름이 포함됩니다
+- 에이전트 설정: firecrawl-local init은 Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI, Codex에 MCP 서버를 추가합니다. MCP 패키지에는 Node.js 22 이상이 필요합니다
+- localhost API: firecrawl-local serve는 포트 3002에서 Firecrawl v2 API에 응답하며, 문서에 따르면 127.0.0.1에서 대기하고 로컬 경로에는 API 키가 필요하지 않습니다
+- 프롬프트 인젝션 주의: 문서는 숨겨진 지시가 담긴 페이지를 읽은 에이전트가 내부 URL로 유도될 수 있다고 설명하며, 신뢰할 수 없는 사이트를 탐색한다면 --public-only로 MCP 서버를 등록하라고 제안합니다
+- Firecrawl 문서는 제한 사항을 나열합니다. json과 summary 형식은 건너뛰고, 브라우저 액션은 무시되며, 작업은 메모리에 있고, API v0과 v1 경로는 제공되지 않습니다.
+- Firecrawl 받는 방법: 호스팅 API, Local, Docker Compose
+- **Firecrawl에는 데스크톱 설치 프로그램이 없습니다. 가장 쉬운 방법은 호스팅 API에 가입하는 것이고, Firecrawl Local에는 Rust 툴체인이 필요하며, Docker Compose는 터미널이 필요한 여러 단계의 설정입니다.**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- 호스팅 API에는 API 키가 필요합니다. README는 MCP, CLI, API에서 쓸 수 있는 키 없는 모드(IP 주소별 일일 한도 적용)도 설명합니다. 셀프호스팅 가이드는 main 브랜치를 따르지 말고 정확한 릴리스를 고정하라고 안내합니다.
+- **firecrawl.dev/pricing에 따르면 Firecrawl 호스팅 플랜은 크레딧으로 가격이 매겨지며 월 1,000 크레딧의 무료 플랜부터 시작합니다.** 2026년 12월 23일에 읽은 이 페이지에는 "Effective December 21, 2026. Prices in USD."라고 적혀 있습니다. 아래 월 가격은 연간 결제 기준이며 괄호 안은 월 결제 가격입니다.
+- 가격 페이지에 따르면 scrape와 crawl은 페이지당 1 크레딧, map은 호출당 1 크레딧, monitor는 페이지당 확인 1회에 1 크레딧, search는 결과 10개당 2 크레딧입니다
+- Interact는 브라우저 분 단위로 과금되며 코드만 쓰는 세션은 2 크레딧, 프롬프트를 쓰는 세션은 7 크레딧입니다. JSON, question, highlight 형식은 scrape와 crawl에서 페이지당 4 크레딧이 추가됩니다
+- 결과를 반환하지 않은 scrape는 무료이고, 401, 403, 429 상태로 응답한 페이지도 마찬가지입니다. 404나 500 같은 다른 오류 상태는 여전히 1 크레딧이 듭니다
+- 크레딧 이월은 Scale(한 달)과 Enterprise에서만 가능합니다. 종량제는 직접 정한 월 한도까지 5달러 단위로 크레딧을 추가하며, 결제는 Stripe를 통해 처리됩니다
+- Firecrawl 약관에는 "We do not provide refunds for any reason on our Services"라고 되어 있으며, 사용자는 해지할 수 있고 요금은 현재 청구 기간이 끝나면 중단됩니다
+- Firecrawl은 VAT 같은 세금이 위치에 따라 계산되며 세금 ID가 금액을 항상 바꾸는 것은 아니라고 합니다. PromptQuorum은 다른 통화의 가격표를 확인하지 못했으므로 여기 모든 금액은 미국 달러입니다.
+- Firecrawl은 LLM에 바로 쓸 수 있는 형식의 웹 콘텐츠가 필요하고, 크롤러와 렌더러를 직접 만들고 싶지 않은 개발자에게 맞습니다. 이는 문서에 대한 PromptQuorum의 해석이며 테스트 결과가 아닙니다.
+- Claude, Cursor, Windsurf 같은 MCP 지원 클라이언트를 실시간 웹 데이터에 연결하는 경우
+- 바이너리 하나(Firecrawl Local)로 내 컴퓨터에서 scrape와 crawl을 하고 싶거나 핵심 경로용 Docker Compose 스택을 운영할 수 있는 경우
+- 호스팅 서비스에 요금을 내지 않고 페이지 액션, Interact, Agent가 필요한 경우
+- 터미널, API 키, Rust 툴체인 없이 더블클릭으로 쓰는 데스크톱 앱을 원하는 경우
+- 호스팅 플랜에서 수집한 콘텐츠를 미국에 기반을 둔 처리 업체에 맡길 수 없는 경우
+- **디렉터리에는 같은 웹 스크래핑 카테고리에 헤드리스 브라우저 엔진 Obscura가 하나 더 있고, 가장 가까운 리뷰는 웹 데이터를 쓰는 프레임워크입니다.** Firecrawl은 이들보다 앞단에 있어 깔끔한 텍스트를 만들고, 그 텍스트를 어떻게 쓸지는 프레임워크가 정합니다.
+- [Browser Use 리뷰](/ko/power-local-llm/browser-use-review)
+- Firecrawl과 Obscura 항목을 포함한 전체 카탈로그는 [Local LLM Software Directory](/ko/directory)를 참고하십시오.
+- 2026년 12월 23일에 읽은 README에 따르면 저장소는 주로 AGPL-3.0 라이선스이며 SDK와 일부 UI 컴포넌트는 MIT입니다. Firecrawl 문서에 따르면 호스팅 서비스에는 Fire-engine, Alexandria, Agent, Interact가 추가되며 셀프호스팅 스택에는 포함되지 않습니다.
+- 2026년 12월 23일에 읽은 firecrawl.dev/pricing에 따르면 Free 플랜은 카드 없이 월 1,000 크레딧을 제공하고, AGPL-3.0 코드는 라이선스 비용 없이 셀프호스팅할 수 있지만 서버 비용은 직접 부담합니다. README는 IP 주소별 일일 한도가 있는 키 없는 모드도 설명합니다.
+- 2026년 12월 23일에 읽은 firecrawl.dev/pricing에 따르면 유료 플랜은 Hobby의 연간 결제 월 16달러(월 결제 19달러)부터 Scale의 연간 결제 월 599달러(월 결제 749달러)까지이며 Enterprise는 맞춤 가격입니다. 모든 가격은 미국 달러이고 크레딧 사용량은 엔드포인트마다 다릅니다.
+- 2026년 12월 23일에 읽은 Firecrawl 문서에 따르면 내 컴퓨터에서 scrape, crawl, map을 수행하고 localhost에서 Firecrawl v2 API를 제공하는 단일 바이너리입니다. FIRECRAWL_CLOUD=off가 아니면 검색, Alexandria, 내 컴퓨터를 거부하는 페이지는 Firecrawl Cloud로 전송됩니다. PromptQuorum은 실행하지 않았습니다.
+- Firecrawl은 Ollama와 함께 동작하나요?
+- Firecrawl 셀프호스팅 가이드에 따르면 LLM 기반 추출에는 Ollama나 OpenAI 호환 제공자를 쓸 수 있으며 그 경로는 따로 테스트해야 합니다. Olares 문서는 로컬 Ollama 기반 추출이 "Failed to parse URL from /responses" 오류로 실패할 수 있다고 설명합니다. PromptQuorum은 실행하지 않았습니다.
+- Firecrawl의 GitHub 저장소에 따르면 있습니다. firecrawl-mcp-server는 MIT 라이선스이며 Claude, Cursor, Windsurf 같은 클라이언트를 대상으로 합니다. Firecrawl Local도 스스로를 MCP 서버로 등록할 수 있습니다.
+- 2026년 12월 23일에 읽은 셀프호스팅 가이드에 따르면 Firecrawl은 검증된 최소 호스트 사양을 공개하지 않습니다. 스택이 여러 서비스를 실행하므로 용량을 계획하고 테스트하십시오.
+- 호스팅 플랜에서 수집한 데이터는 어디에 저장되나요?
+- 2026년 12월 23일에 읽은 개인정보 처리방침에 따르면 Firecrawl의 서버는 미국에 있으며 데이터는 전송 중 다른 나라를 거칠 수 있습니다. PromptQuorum이 읽은 방침과 약관에는 모델 학습에 관한 언급이 없습니다.
+- 2026년 12월 23일에 읽은 Firecrawl 서비스 약관에 따르면 사용자는 모든 관련 법령을 준수하는 범위에서만 서비스를 이용하겠다고 진술합니다. PromptQuorum은 특정 스크랩이 합법인지 평가하지 않으며 법률 자문이 아닙니다.
+- PromptQuorum은 Firecrawl을 테스트했나요?
+- 아니요. 이 리뷰는 PromptQuorum이 2026년 12월 23일에 읽은 공식 사이트, 문서, GitHub 저장소, 가격 페이지, 개인정보 처리방침, 약관을 바탕으로 하며 직접 한 벤치마크가 아닙니다.
+- 공식 사이트. 제품 개요와 벤치마크 주장을 2026년 12월 23일에 읽었습니다.
+- 플랜, 크레딧, 작업별 크레딧 소모량. 페이지에 "Effective December 21, 2026"이 표기되어 있습니다.
+- 회사, 데이터 위치, 보관에 관한 설명. 마지막 개정일은 2024년 12월 26일로 표시됩니다.
+- https://www.firecrawl.dev/terms-of-service
+- 소스 저장소, README, SELF_HOST.md. AGPL-3.0.
+- GitHub의 최신 공개 릴리스, 2026년 6월 19일.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- CVE-2026-72905와 CVE-2026-72904를 포함한 공개 권고.
+- 지원 및 미지원 기능, 요구 사항, 보안, Ollama 관련 안내.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- 설치, 명령, 실행 위치, 보안, 제한 사항.
+- https://crates.io/crates/firecrawl-local
+- crates.io의 firecrawl-local
+- 버전 0.1.1, AGPL-3.0, 2026년 11월 19일 게시.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txt 동작과 FirecrawlAgent 사용자 에이전트 토큰.
+- https://docs.olares.com/use-cases/firecrawl.html
+- 로컬 Ollama 기반 추출 오류에 대한 제3자 설명.
+- [LangChain 리뷰](/ko/power-local-llm/langchain-review) — 수집한 웹 콘텐츠를 활용할 수 있는 범용 프레임워크.
+- [Pydantic AI 리뷰](/ko/power-local-llm/pydantic-ai-review) — 도구와 데이터 API 위에 구축하는 타입 안전 에이전트 프레임워크.
+- [Browser Use 리뷰](/ko/power-local-llm/browser-use-review) — AI 모델이 실제 브라우저를 조작하게 하는 라이브러리.
+
+## 2026-12-23 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- /images/firecrawl-review-hero-en.webp
+- Developers who want to feed web pages into a local or cloud LLM pipeline as clean markdown or JSON, either through a hosted API, a self-hosted Docker stack or the Firecrawl Local binary
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), source at [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) is a web data API that turns websites into markdown, HTML, screenshots or structured JSON for LLM applications. It belongs in a local-AI directory because, accor
+- Firecrawl turns websites into LLM-ready markdown or JSON. What its docs say about the AGPL-3.0 code, Firecrawl Local, self-hosting, Ollama and pricing.
+- Firecrawl web scraping API
+- **According to Firecrawl, read on 23 December 2026, its AGPL-3.0 web data API returns pages as markdown or JSON, via a hosted service, a Docker Compose stack or the Firecrawl Local binary.** PromptQuorum did not test it.
+- Can Firecrawl run on my own hardware?
+- Partly, according to Firecrawl\'s documentation read on 23 December 2026. The Docker Compose stack runs the core scrape, crawl, map and search routes and can use Ollama or an OpenAI-compatible endpoint for LLM-backed features, and Firecrawl Local is a separate single binary. Alexandria and several f
+- Licence: AGPL-3.0 per the GitHub API read on 23 December 2026, with more than ${ST.en('firecrawl', 'bare')} GitHub stars
+- Releases: GitHub\'s latest published release is v2.11.0 (19 June 2026); the tag list reached v2.11.987 on 22 December 2026 and the last push was on 23 December 2026, so no stale-project warning applies
+- Interfaces per the README: REST API, SDKs for Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP and Elixir, a CLI and an MCP server
+- Firecrawl Local: One Binary on Your Machine
+- Get Firecrawl: Hosted API, Local or Docker Compose
+- According to Firecrawl\'s site and docs read on 23 December 2026, Firecrawl converts websites into LLM-ready markdown or JSON and is offered as a hosted service with a free tier, as a Docker Compose stack or as the Firecrawl Local binary.
+- Firecrawl visits web pages for you and hands back clean text that a language model can read. Per its docs, you can pay for the hosted version or run your own copy, and an Ollama model can handle the extraction step on your hardware. PromptQuorum read these pages and did not test the software.
+- Per firecrawl.dev/pricing (read 23 December 2026): a free tier of 1,000 credits per month and paid plans from $16 per month billed yearly ($19 monthly); the code is free to self-host under AGPL-3.0, but you run the servers
+- Per Firecrawl\'s self-hosting guide, the Docker Compose stack leaves out Fire-engine, screenshots, page actions, Agent, Interact and Alexandria
+- Per Firecrawl\'s docs, Firecrawl Local is a single binary that scrapes, crawls and maps on your machine; search and Alexandria go to Firecrawl Cloud unless you set FIRECRAWL_CLOUD=off
+- Local-model extraction through Ollama is supported according to Firecrawl\'s docs, which tell you to test that path separately; Olares\'s docs say it may fail with "Failed to parse URL from /responses"
+- Per the self-hosting guide, the default self-hosted API is unauthenticated, and GitHub lists a critical remote-code-execution advisory fixed in v2.11.31, so pin a current release
+- Firecrawl\'s privacy policy states that its servers are in the United States and calls the company a Delaware corporation
+- **According to Firecrawl, it is knowledge infrastructure for AI agents: you send it a URL or a search query, and it returns page content in a format an LLM can use directly.** The company runs the hosted service at [firecrawl.dev](https://www.firecrawl.dev). Its homepage describes [Firecrawl Alexand
+- Product type: a REST API with SDKs, a CLI and an MCP server, offered as a hosted service and as source code you can run yourself
+- Repository: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), more than ${ST.en('firecrawl', 'bare')} stars and a last push on 23 December 2026, per the GitHub API read on 23 December 2026
+- Licence: per the README, primarily AGPL-3.0, with the SDKs and some UI components under MIT; see the [LICENSE file](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Company: the privacy policy names SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"
+- Compliance: the pricing page lists SOC 2 Type II under security and the site shows a SOC 2 badge; PromptQuorum has not audited either
+- Firecrawl\'s homepage claims 96% coverage on its own 1,000-URL benchmark run on 13 January 2026 and a P95 latency of 3,387 ms. Those are vendor figures, not PromptQuorum measurements.
+- Firecrawl groups its endpoints by how much of the web you want to read at once. Per its self-hosting guide, the first four below are in the default self-hosted stack; the rest are Cloud features.
+- **Monitor** — re-check a page on a schedule and report changes; the pricing page lists 1 credit per page per check
+- Per Firecrawl\'s advanced scraping guide, its crawler reads robots.txt and applies the rules written for the user-agent token FirecrawlAgent as well as those written for *. Whether a given scrape is allowed is your decision, not something this review assesses.
+- **Per Firecrawl\'s docs, the self-hosted Docker Compose stack covers the core scrape, crawl, map and search routes; the hosted service adds Fire-engine, Alexandria and several features on top.** The repository\'s [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md), the [sel
+- Alexandria data providers
+- Not included; run on Firecrawl Cloud
+- Stack: per SELF_HOST.md, Compose runs the API and workers, Playwright, Redis, RabbitMQ, a PostgreSQL queue and an optional FoundationDB backend; only the API is published, on port 3002
+- Requirements: Git, Docker with Compose v2 and curl; the guide says Firecrawl does not publish a verified minimum host size
+- Release: the guide\'s quickstart pins v2.11.162, while the repository\'s tag list reached v2.11.987 on 22 December 2026; the guide says to review the target release\'s docker-compose.yaml before upgrading
+- Security: GitHub lists published advisories for a critical remote-code-execution issue (CVE-2026-72905, fixed in v2.11.31) and an arbitrary file read (CVE-2026-72904, fixed in v2.11.32), both published on 29 July 2026; the guide also says to run v2.11.586 or later for a DNS-rebinding fix and to keep
+- Before production: per SELF_HOST.md the default API has no authentication and the Compose file defines no persistent volumes, so add authentication, TLS, backups and monitoring first
+- Because the code is licensed AGPL-3.0, check its network-use terms with your legal team before offering a modified copy to others as a service.
+- Firecrawl Local: One Binary on Your Machine
+- **According to Firecrawl\'s docs, Firecrawl Local is one binary that scrapes, crawls and maps websites from your own machine, with no database, queue or container to run.** The source is in apps/local of the repository, and crates.io lists firecrawl-local 0.1.1 under AGPL-3.0, published on 19 Novemb
+- cargo install firecrawl-local (Rust, C compiler)
+- git clone, .env file, docker compose up
+- One binary, no database or queue
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Included in the default stack
+- Ollama or OpenAI-compatible provider
+- Need Chrome on your machine
+- In memory, end after an hour
+- Runs on your machine, per the docs: scrape, crawl, map, batch scrape and PDF or Office parsing; pages that need JavaScript render in the Chrome or Chromium you already have
+- Goes to Firecrawl Cloud, per the docs: search, pages that refuse your machine and Alexandria; FIRECRAWL_CLOUD=off is documented as sending nothing to Firecrawl Cloud, and cloud calls carry a random install ID and the tool name
+- Agent setup: firecrawl-local init adds an MCP server to Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI and Codex; the MCP package needs Node.js 22 or newer
+- API on localhost: firecrawl-local serve answers the Firecrawl v2 API on port 3002 and, per the docs, listens on 127.0.0.1 and needs no API key for local routes
+- Prompt-injection caution: the docs say an agent that reads a page with hidden instructions could be steered to an internal URL, and suggest registering the MCP server with --public-only if it browses sites you do not trust
+- Firecrawl\'s docs list the limits: json and summary formats are skipped, browser actions are ignored, jobs live in memory and the v0 and v1 API routes are not served.
+- Get Firecrawl: Hosted API, Local or Docker Compose
+- **Firecrawl has no desktop installer: the easiest path is to sign up for the hosted API, Firecrawl Local needs a Rust toolchain, and the Docker Compose path is a multi-step setup that needs a terminal.**
+- Firecrawl Local documentation
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- The hosted API needs an API key; the README also describes a keyless mode across MCP, the CLI and the API that is capped per IP address per day. The self-hosting guide says to pin an exact release instead of tracking the main branch.
+- **According to firecrawl.dev/pricing, Firecrawl\'s hosted plans are priced in credits, starting with a free tier of 1,000 credits per month.** The page, read on 23 December 2026, states "Effective December 21, 2026. Prices in USD." Per-month prices below are billed yearly, with the monthly-billing p
+- 15,000 credits, 5 concurrent
+- $333/month ($399 monthly)
+- $599/month ($749 monthly)
+- Per the pricing page: scrape and crawl cost 1 credit per page, map 1 credit per call, monitor 1 credit per page per check and search 2 credits per 10 results
+- Interact bills per browser minute: 2 credits for code-only sessions and 7 when the session uses a prompt; the JSON, question and highlight formats add 4 credits per page on scrape and crawl
+- A scrape that returns no result is not charged, and neither is a page answered with a 401, 403 or 429 status; other error statuses such as 404 or 500 still cost 1 credit
+- Credits roll over only on Scale (one month) and Enterprise; pay-as-you-go adds credits in 5 USD steps up to a monthly limit you set; payments run through Stripe
+- Firecrawl\'s terms say: "We do not provide refunds for any reason on our Services"; users can cancel, and charges stop at the end of the current billing period
+- Firecrawl says tax such as VAT is calculated from your location, and a tax ID does not always change the amount. PromptQuorum could not confirm a price list in another currency, so every figure here is in US dollars.
+- Firecrawl fits developers who need web content in an LLM-ready format and would rather not build their own crawler and renderer. This is PromptQuorum\'s reading of the documentation, not a test result.
+- Want to scrape and crawl on your own machine with one binary (Firecrawl Local) or can operate a Docker Compose stack for the core routes
+- Need page actions, Interact or Agent without paying for the hosted service
+- Want a double-click desktop app with no terminal, API key or Rust toolchain
+- **The directory lists one other tool in the same web-scraping category, the Obscura headless browser engine; the closest reviews are frameworks that consume web data.** Firecrawl sits upstream of them: it produces the clean text, and a framework decides what to do with it.
+- Lets an AI model drive a real browser
+- [Browser Use Review](/power-local-llm/browser-use-review)
+- See the [Local LLM Software Directory](/directory) for the full catalog, including the entries for Firecrawl and Obscura.
+- According to its README, read on 23 December 2026, the repository is primarily licensed AGPL-3.0, with the SDKs and some UI components under MIT. Firecrawl\'s docs say the hosted service adds Fire-engine, Alexandria, Agent and Interact, which the self-hosted stack does not include.
+- Per firecrawl.dev/pricing, read on 23 December 2026, the Free plan gives 1,000 credits per month with no card, and the AGPL-3.0 code can be self-hosted without a licence fee, though you pay for your own servers. The README also describes a keyless mode capped per IP address per day.
+- How much does Firecrawl cost?
+- According to firecrawl.dev/pricing, read on 23 December 2026, paid plans run from $16 per month billed yearly ($19 monthly) for Hobby to $599 per month billed yearly ($749 monthly) for Scale, plus custom Enterprise pricing. All prices are in US dollars, and credit use varies by endpoint.
+- According to Firecrawl\'s docs, read on 23 December 2026, it is one binary that scrapes, crawls and maps from your own machine and serves the Firecrawl v2 API on localhost. Search, Alexandria and pages that refuse your machine go to Firecrawl Cloud unless FIRECRAWL_CLOUD=off. PromptQuorum did not ru
+- Per Firecrawl\'s self-hosting guide, LLM-backed extraction can use Ollama or an OpenAI-compatible provider, and you should test that path separately. Olares\'s docs say local Ollama-based extraction may fail with "Failed to parse URL from /responses". PromptQuorum did not run it.
+- Per Firecrawl\'s GitHub repository, yes: firecrawl-mcp-server is MIT-licensed and targets clients such as Claude, Cursor and Windsurf. Firecrawl Local can also register itself as an MCP server.
+- The self-hosting guide, read on 23 December 2026, says Firecrawl does not publish a verified minimum host size; the stack runs several services, so plan capacity and test it.
+- According to the privacy policy, read on 23 December 2026, Firecrawl\'s servers are in the United States and data may pass through other countries in transit. PromptQuorum found no mention of model training in the policy or the terms.
+- Who is responsible for what I scrape?
+- Per Firecrawl\'s Terms of Service, read on 23 December 2026, you represent that you will use the Services only in compliance with all applicable laws and regulations. PromptQuorum does not assess whether a given scrape is lawful; this is not legal advice.
+- No. This review is based on pages PromptQuorum read on 23 December 2026: the official site, documentation, GitHub repository, pricing page, privacy policy and terms, not on hands-on benchmarks.
+- Official site; read on 23 December 2026 for the product overview and benchmark claims.
+- Plans, credits and per-operation credit costs; page states "Effective December 21, 2026".
+- Company, data location and retention statements; last revision shown as 26 December 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Firecrawl terms of service
+- Refund, compliance and governing-law terms.
+- Source repository, README and SELF_HOST.md; AGPL-3.0.
+- Latest published GitHub release, 19 June 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Firecrawl security advisories
+- Published advisories including CVE-2026-72905 and CVE-2026-72904.
+- Supported and unsupported features, requirements, security and Ollama note.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open source or Firecrawl Cloud
+- Capability comparison between self-hosting and Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Firecrawl Local documentation
+- Install, commands, what runs where, security and limits.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local on crates.io
+- Version 0.1.1, AGPL-3.0, published 19 November 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Firecrawl advanced scraping guide
+- robots.txt behaviour and the FirecrawlAgent user-agent token.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Third-party note on local Ollama-based extraction errors.
+- [Browser Use Review](/power-local-llm/browser-use-review) — a library that lets an AI model drive a real browser.
+- [Local LLM Software Directory](/directory) — the full catalog of local AI tools, including the Firecrawl entry.
+- /images/firecrawl-review-hero-de.webp
+- Entwickler, die Webseiten als sauberes Markdown oder JSON in eine lokale oder Cloud-LLM-Pipeline einspeisen wollen, über eine gehostete API, einen selbst gehosteten Docker-Stack oder die Firecrawl-Local-Binärdatei
+- Firecrawl Rezension: Open-Source-Web-Daten-API für LLM-Pipelines
+- Firecrawl Rezension: Kosten, Self-Hosting und Ollama
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), Quellcode unter [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) ist eine Web-Daten-API, die Websites für LLM-Anwendungen in Markdown, HTML, Screenshots oder strukturiertes JSON umwandelt. Sie gehört in ein Verzeichnis f
+- Firecrawl wandelt Websites in LLM-taugliches Markdown oder JSON um. Was die Doku zu AGPL-3.0, Firecrawl Local, Self-Hosting, Ollama und Kosten sagt.
+- **Laut Firecrawl (gelesen am 23. Dezember 2026) liefert die AGPL-3.0-Web-Daten-API Seiten als Markdown oder JSON, über einen gehosteten Dienst, einen Docker-Compose-Stack oder die Binärdatei Firecrawl Local.** PromptQuorum hat sie nicht getestet.
+- Kann Firecrawl auf eigener Hardware laufen?
+- Teilweise, laut Firecrawls Dokumentation (gelesen am 23. Dezember 2026). Der Docker-Compose-Stack führt die Kernrouten Scrape, Crawl, Map und Search aus und kann für LLM-gestützte Funktionen Ollama oder einen OpenAI-kompatiblen Endpunkt nutzen; Firecrawl Local ist eine separate Einzel-Binärdatei. Al
+- Lizenz: AGPL-3.0 laut GitHub-API (gelesen am 23. Dezember 2026), mit mehr als ${ST.de('firecrawl', 'bare')} GitHub-Sternen
+- Releases: Das letzte veröffentlichte GitHub-Release ist v2.11.0 (19. Juni 2026); die Tag-Liste erreichte am 22. Dezember 2026 v2.11.987, und der letzte Push war am 23. Dezember 2026, daher gilt keine Warnung vor einem inaktiven Projekt
+- Schnittstellen laut README: REST-API, SDKs für Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP und Elixir, eine CLI und ein MCP-Server
+- Firecrawl Local: eine Binärdatei auf Ihrem Rechner
+- Firecrawl beziehen: gehostete API, Local oder Docker Compose
+- Laut Website und Dokumentation von Firecrawl (gelesen am 23. Dezember 2026) wandelt Firecrawl Websites in LLM-taugliches Markdown oder JSON um und wird als gehosteter Dienst mit kostenlosem Tarif, als Docker-Compose-Stack oder als Binärdatei Firecrawl Local angeboten.
+- Firecrawl besucht Webseiten für Sie und liefert sauberen Text zurück, den ein Sprachmodell lesen kann. Laut Doku können Sie die gehostete Version bezahlen oder eine eigene Kopie betreiben, und ein Ollama-Modell kann den Extraktionsschritt auf Ihrer Hardware übernehmen. PromptQuorum hat diese Seiten 
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026): ein kostenloser Tarif mit 1.000 Credits pro Monat und bezahlte Tarife ab 16 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich); der Code lässt sich unter AGPL-3.0 ohne Lizenzgebühr selbst hosten, die Server betreiben Sie aber selbst
+- Laut Firecrawls Self-Hosting-Leitfaden lässt der Docker-Compose-Stack Fire-engine, Screenshots, Seitenaktionen, Agent, Interact und Alexandria aus
+- Laut Firecrawls Doku ist Firecrawl Local eine einzelne Binärdatei, die auf Ihrem Rechner scrapt, crawlt und Websites kartiert; Suche und Alexandria laufen über Firecrawl Cloud, sofern Sie nicht FIRECRAWL_CLOUD=off setzen
+- Die Extraktion mit lokalen Modellen über Ollama wird laut Firecrawls Doku unterstützt, die rät, diesen Weg separat zu testen; die Doku von Olares nennt dafür den möglichen Fehler „Failed to parse URL from /responses“
+- Laut Self-Hosting-Leitfaden ist die standardmäßige selbst gehostete API nicht authentifiziert, und GitHub listet eine kritische Sicherheitslücke für Remote-Code-Ausführung, behoben in v2.11.31; legen Sie daher ein aktuelles Release fest
+- Firecrawls Datenschutzerklärung nennt Server in den USA und bezeichnet das Unternehmen als Delaware Corporation
+- **Laut Firecrawl ist es eine Wissensinfrastruktur für KI-Agenten: Sie senden eine URL oder eine Suchanfrage und erhalten den Seiteninhalt in einem Format, das ein LLM direkt verwenden kann.** Das Unternehmen betreibt den gehosteten Dienst unter [firecrawl.dev](https://www.firecrawl.dev). Die Startse
+- Produkttyp: eine REST-API mit SDKs, CLI und MCP-Server, angeboten als gehosteter Dienst und als Quellcode, den Sie selbst betreiben können
+- Repository: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), mehr als ${ST.de('firecrawl', 'bare')} Sterne und ein letzter Push am 23. Dezember 2026, laut GitHub-API (gelesen am 23. Dezember 2026)
+- Lizenz: laut README überwiegend AGPL-3.0, die SDKs und einige UI-Komponenten stehen unter MIT; siehe [LICENSE-Datei](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Unternehmen: Die Datenschutzerklärung nennt SideGuide Technologies Inc. d/b/a Firecrawl, „registered as a corporation in Delaware“
+- Compliance: Die Preisseite führt SOC 2 Type II unter Sicherheit auf, und die Website zeigt ein SOC-2-Siegel; PromptQuorum hat beides nicht geprüft
+- Die Startseite von Firecrawl nennt 96 % Abdeckung bei einem eigenen Benchmark mit 1.000 URLs vom 13. Januar 2026 und eine P95-Latenz von 3.387 ms. Das sind Herstellerangaben, keine Messungen von PromptQuorum.
+- Firecrawl gliedert seine Endpunkte danach, wie viel des Webs Sie auf einmal lesen wollen. Laut Self-Hosting-Leitfaden stehen die ersten vier im selbst gehosteten Standard-Stack bereit; der Rest sind Cloud-Funktionen.
+- **Monitor** — eine Seite nach Zeitplan erneut prüfen und Änderungen melden; die Preisseite nennt 1 Credit pro Seite und Prüfung
+- Laut Firecrawls Leitfaden zum fortgeschrittenen Scraping liest der Crawler die robots.txt und wendet die Regeln für das User-Agent-Token FirecrawlAgent sowie die Regeln für * an. Ob ein bestimmter Scrape erlaubt ist, entscheiden Sie selbst; diese Rezension bewertet das nicht.
+- **Laut Firecrawls Doku deckt der selbst gehostete Docker-Compose-Stack die Kernrouten Scrape, Crawl, Map und Search ab; der gehostete Dienst ergänzt Fire-engine, Alexandria und mehrere Funktionen.** Die [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) des Repositorys, de
+- Nicht enthalten; laufen in Firecrawl Cloud
+- Stack: laut SELF_HOST.md startet Compose API und Worker, Playwright, Redis, RabbitMQ, eine PostgreSQL-Queue und ein optionales FoundationDB-Backend; nur die API wird veröffentlicht, auf Port 3002
+- Voraussetzungen: Git, Docker mit Compose v2 und curl; laut Leitfaden veröffentlicht Firecrawl keine geprüfte Mindestgröße für den Host
+- Release: Der Schnellstart des Leitfadens legt v2.11.162 fest, während die Tag-Liste des Repositorys am 22. Dezember 2026 v2.11.987 erreichte; der Leitfaden rät, vor einem Upgrade die docker-compose.yaml des Ziel-Releases zu prüfen
+- Sicherheit: GitHub listet veröffentlichte Advisories zu einer kritischen Remote-Code-Ausführung (CVE-2026-72905, behoben in v2.11.31) und einem beliebigen Dateizugriff (CVE-2026-72904, behoben in v2.11.32), beide am 29. Juli 2026 veröffentlicht; der Leitfaden rät außerdem zu v2.11.586 oder neuer weg
+- Vor dem Produktivbetrieb: Laut SELF_HOST.md hat die Standard-API keine Authentifizierung und die Compose-Datei definiert keine persistenten Volumes, ergänzen Sie daher zuerst Authentifizierung, TLS, Backups und Monitoring
+- Da der Code unter AGPL-3.0 lizenziert ist, klären Sie die Bedingungen zur Netzwerknutzung mit Ihrer Rechtsabteilung, bevor Sie eine geänderte Kopie anderen als Dienst anbieten.
+- Firecrawl Local: eine Binärdatei auf Ihrem Rechner
+- **Laut Firecrawls Doku ist Firecrawl Local eine einzelne Binärdatei, die Websites auf Ihrem eigenen Rechner scrapt, crawlt und kartiert, ohne Datenbank, Queue oder Container.** Der Quellcode liegt in apps/local des Repositorys, und crates.io führt firecrawl-local 0.1.1 unter AGPL-3.0, veröffentlicht
+- cargo install firecrawl-local (Rust, C-Compiler)
+- git clone, .env-Datei, docker compose up
+- Eine Binärdatei, keine Datenbank oder Queue
+- API, Worker, Playwright, Redis, RabbitMQ, PostgreSQL
+- Läuft über Firecrawl Cloud
+- Im Standard-Stack enthalten
+- JSON- und Summary-Formate
+- Ollama oder OpenAI-kompatibler Anbieter
+- Brauchen Chrome auf Ihrem Rechner
+- Im Speicher, enden nach einer Stunde
+- PostgreSQL-basierte Queue
+- Läuft laut Doku auf Ihrem Rechner: Scrape, Crawl, Map, Batch Scrape sowie PDF- und Office-Parsing; Seiten, die JavaScript brauchen, werden im vorhandenen Chrome oder Chromium gerendert
+- Läuft laut Doku über Firecrawl Cloud: Suche, Seiten, die Ihren Rechner abweisen, und Alexandria; FIRECRAWL_CLOUD=off ist dokumentiert als „nichts geht an Firecrawl Cloud“, und Cloud-Aufrufe tragen eine zufällige Installations-ID und den Tool-Namen
+- Agent-Einrichtung: firecrawl-local init trägt einen MCP-Server in Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI und Codex ein; das MCP-Paket braucht Node.js 22 oder neuer
+- API auf localhost: firecrawl-local serve beantwortet die Firecrawl-v2-API auf Port 3002, lauscht laut Doku auf 127.0.0.1 und braucht für lokale Routen keinen API-Schlüssel
+- Hinweis zu Prompt-Injection: Laut Doku könnte ein Agent, der eine Seite mit versteckten Anweisungen liest, zu einer internen URL gelenkt werden; sie empfiehlt, den MCP-Server mit --public-only zu registrieren, wenn er Seiten besucht, denen Sie nicht vertrauen
+- Firecrawls Doku nennt die Grenzen: json- und summary-Formate werden übersprungen, Browser-Aktionen ignoriert, Jobs liegen im Speicher, und die API-Routen v0 und v1 werden nicht bereitgestellt.
+- Firecrawl beziehen: gehostete API, Local oder Docker Compose
+- **Firecrawl hat keinen Desktop-Installer: Der einfachste Weg ist die Anmeldung bei der gehosteten API, Firecrawl Local braucht eine Rust-Toolchain, und der Docker-Compose-Weg ist ein mehrstufiges Setup, das ein Terminal erfordert.**
+- Dokumentation zu Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- Die gehostete API braucht einen API-Schlüssel; das README beschreibt außerdem einen schlüssellosen Modus für MCP, CLI und API, der pro IP-Adresse und Tag begrenzt ist. Der Self-Hosting-Leitfaden rät, ein exaktes Release festzulegen, statt dem Main-Branch zu folgen.
+- **Laut firecrawl.dev/pricing werden die gehosteten Tarife von Firecrawl in Credits abgerechnet, beginnend mit einem kostenlosen Tarif von 1.000 Credits pro Monat.** Die Seite (gelesen am 23. Dezember 2026) nennt „Effective December 21, 2026. Prices in USD.“ Die Monatspreise unten gelten bei jährlich
+- 16 $/Monat (19 $ monatlich)
+- 15.000 Credits, 5 parallel
+- 83 $/Monat (99 $ monatlich)
+- 333 $/Monat (399 $ monatlich)
+- 599 $/Monat (749 $ monatlich)
+- Laut Preisseite kosten Scrape und Crawl 1 Credit pro Seite, Map 1 Credit pro Aufruf, Monitor 1 Credit pro Seite und Prüfung und Search 2 Credits pro 10 Ergebnisse
+- Interact wird pro Browser-Minute berechnet: 2 Credits für reine Code-Sitzungen und 7, wenn die Sitzung einen Prompt nutzt; die Formate JSON, Question und Highlight kosten bei Scrape und Crawl 4 Credits pro Seite zusätzlich
+- Ein Scrape ohne Ergebnis wird nicht berechnet, ebenso wenig eine Seite, die mit Status 401, 403 oder 429 antwortet; andere Fehlerstatus wie 404 oder 500 kosten weiterhin 1 Credit
+- Credits werden nur bei Scale (einen Monat) und Enterprise übertragen; Pay-as-you-go fügt Credits in Schritten von 5 USD bis zu einem selbst gesetzten Monatslimit hinzu; Zahlungen laufen über Stripe
+- Firecrawls Nutzungsbedingungen sagen: „We do not provide refunds for any reason on our Services“; Nutzer können kündigen, und die Abbuchungen enden mit dem Ende des laufenden Abrechnungszeitraums
+- Laut Firecrawl wird Steuer wie die Mehrwertsteuer anhand Ihres Standorts berechnet, und eine Steuernummer ändert den Betrag nicht immer. PromptQuorum konnte keine Preisliste in einer anderen Währung bestätigen, daher stehen alle Beträge in US-Dollar.
+- Firecrawl passt zu Entwicklern, die Webinhalte in einem LLM-tauglichen Format brauchen und keinen eigenen Crawler samt Renderer bauen wollen. Das ist PromptQuorums Lesart der Dokumentation, kein Testergebnis.
+- auf dem eigenen Rechner mit einer Binärdatei scrapen und crawlen wollen (Firecrawl Local) oder einen Docker-Compose-Stack für die Kernrouten betreiben können
+- Seitenaktionen, Interact oder Agent brauchen, ohne den gehosteten Dienst zu bezahlen
+- eine Desktop-App per Doppelklick ohne Terminal, API-Schlüssel oder Rust-Toolchain wollen
+- **Das Verzeichnis führt in derselben Scraping-Kategorie nur ein weiteres Tool, die Headless-Browser-Engine Obscura; die nächsten Reviews sind Frameworks, die Webdaten verarbeiten.** Firecrawl liegt vor ihnen: Es liefert den sauberen Text, und ein Framework entscheidet, was damit geschieht.
+- Lässt ein KI-Modell einen echten Browser steuern
+- [Browser Use Review](/de/power-local-llm/browser-use-review)
+- Den vollständigen Katalog samt den Einträgen zu Firecrawl und Obscura finden Sie im [Local LLM Software Directory](/de/directory).
+- Laut README (gelesen am 23. Dezember 2026) steht das Repository überwiegend unter AGPL-3.0, die SDKs und einige UI-Komponenten unter MIT. Laut Firecrawls Doku ergänzt der gehostete Dienst Fire-engine, Alexandria, Agent und Interact, die der selbst gehostete Stack nicht enthält.
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026) bietet der Free-Tarif 1.000 Credits pro Monat ohne Karte, und der AGPL-3.0-Code lässt sich ohne Lizenzgebühr selbst hosten, die eigenen Server bezahlen Sie aber selbst. Das README beschreibt außerdem einen schlüssellosen Modus, der pro IP-Adr
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026) reichen die bezahlten Tarife von 16 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich) für Hobby bis 599 $ pro Monat bei jährlicher Abrechnung (749 $ monatlich) für Scale, dazu individuelle Enterprise-Preise. Alle Preise stehen in US-Doll
+- Laut Firecrawls Doku (gelesen am 23. Dezember 2026) ist es eine Binärdatei, die auf Ihrem Rechner scrapt, crawlt und kartiert und die Firecrawl-v2-API auf localhost bereitstellt. Suche, Alexandria und Seiten, die Ihren Rechner abweisen, laufen über Firecrawl Cloud, sofern FIRECRAWL_CLOUD=off nicht g
+- Laut Firecrawls Self-Hosting-Leitfaden kann die LLM-gestützte Extraktion Ollama oder einen OpenAI-kompatiblen Anbieter nutzen, und Sie sollten diesen Weg separat testen. Die Doku von Olares nennt, dass die lokale Ollama-Extraktion mit „Failed to parse URL from /responses“ fehlschlagen kann. PromptQu
+- Laut Firecrawls GitHub-Repository ja: firecrawl-mcp-server steht unter der MIT-Lizenz und richtet sich an Clients wie Claude, Cursor und Windsurf. Firecrawl Local kann sich außerdem selbst als MCP-Server eintragen.
+- Der Self-Hosting-Leitfaden (gelesen am 23. Dezember 2026) sagt, dass Firecrawl keine geprüfte Mindestgröße für den Host veröffentlicht; der Stack startet mehrere Dienste, planen Sie die Kapazität also und testen Sie sie.
+- Laut Datenschutzerklärung (gelesen am 23. Dezember 2026) stehen Firecrawls Server in den USA, und Daten können auf dem Transportweg andere Länder durchlaufen. PromptQuorum fand in Erklärung und Nutzungsbedingungen keine Erwähnung von Modelltraining.
+- Wer ist für das verantwortlich, was ich scrape?
+- Laut Firecrawls Nutzungsbedingungen (gelesen am 23. Dezember 2026) versichern Sie, die Dienste nur in Übereinstimmung mit allen geltenden Gesetzen und Vorschriften zu nutzen. PromptQuorum bewertet nicht, ob ein bestimmter Scrape rechtmäßig ist; das ist keine Rechtsberatung.
+- Nein. Diese Rezension stützt sich auf Seiten, die PromptQuorum am 23. Dezember 2026 gelesen hat: die offizielle Website, die Dokumentation, das GitHub-Repository, die Preisseite, die Datenschutzerklärung und die Nutzungsbedingungen, nicht auf eigene Benchmarks.
+- Offizielle Website; am 23. Dezember 2026 für Produktüberblick und Benchmark-Angaben gelesen.
+- Tarife, Credits und Credit-Kosten pro Operation; die Seite nennt „Effective December 21, 2026“.
+- Angaben zu Unternehmen, Datenstandort und Aufbewahrung; letzte Überarbeitung am 26. Dezember 2024 angegeben.
+- https://www.firecrawl.dev/terms-of-service
+- Firecrawl-Nutzungsbedingungen
+- Bedingungen zu Erstattung, Rechtskonformität und anwendbarem Recht.
+- Quell-Repository, README und SELF_HOST.md; AGPL-3.0.
+- Letztes veröffentlichtes GitHub-Release, 19. Juni 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Firecrawl Security Advisories
+- Veröffentlichte Advisories, darunter CVE-2026-72905 und CVE-2026-72904.
+- Unterstützte und nicht unterstützte Funktionen, Voraussetzungen, Sicherheit und Ollama-Hinweis.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open Source oder Firecrawl Cloud
+- Funktionsvergleich zwischen Self-Hosting und Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Firecrawl-Local-Dokumentation
+- Installation, Befehle, was wo läuft, Sicherheit und Grenzen.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local auf crates.io
+- Version 0.1.1, AGPL-3.0, veröffentlicht am 19. November 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Firecrawl-Leitfaden zum fortgeschrittenen Scraping
+- robots.txt-Verhalten und das User-Agent-Token FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Hinweis eines Dritten zu Fehlern bei der lokalen Ollama-Extraktion.
+- [Browser Use Review](/de/power-local-llm/browser-use-review) — eine Bibliothek, mit der ein KI-Modell einen echten Browser steuert.
+- [Local LLM Software Directory](/de/directory) — der vollständige Katalog lokaler KI-Tools, einschließlich des Firecrawl-Eintrags.
+- /images/firecrawl-review-hero-es.webp
+- Desarrolladores que quieren pasar páginas web a una canalización de LLM local o en la nube como Markdown o JSON limpio, mediante una API alojada, una pila Docker autoalojada o el binario Firecrawl Local
+- Reseña de Firecrawl: API de datos web de código abierto para LLM
+- Reseña de Firecrawl: precio, plan gratis y autoalojamiento
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), código fuente en [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) es una API de datos web que convierte sitios web en Markdown, HTML, capturas de pantalla o JSON estructurado para aplicaciones de LLM. Tiene lugar en un d
+- Firecrawl convierte sitios web en Markdown o JSON para LLM. Qué dice su documentación sobre AGPL-3.0, Firecrawl Local, autoalojamiento, Ollama y precios.
+- **Según Firecrawl (leído el 23 de diciembre de 2026), su API de datos web AGPL-3.0 devuelve páginas como Markdown o JSON, mediante un servicio alojado, una pila Docker Compose o el binario Firecrawl Local.** PromptQuorum no la probó.
+- ¿Puede Firecrawl ejecutarse en mi propio hardware?
+- En parte, según la documentación de Firecrawl leída el 23 de diciembre de 2026. La pila Docker Compose ejecuta las rutas básicas de scrape, crawl, map y search y puede usar Ollama o un endpoint compatible con OpenAI para las funciones basadas en LLM; Firecrawl Local es un binario único aparte. Alexa
+- Licencia: AGPL-3.0 según la API de GitHub (leída el 23 de diciembre de 2026), con más de ${ST.es('firecrawl', 'bare')} estrellas en GitHub
+- Versiones: la última versión publicada en GitHub es v2.11.0 (19 de junio de 2026); la lista de etiquetas llegó a v2.11.987 el 22 de diciembre de 2026 y el último push fue el 23 de diciembre de 2026, por lo que no se aplica aviso de proyecto inactivo
+- Interfaces según el README: API REST, SDK para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP y Elixir, una CLI y un servidor MCP
+- Firecrawl autoalojado frente a alojado
+- Firecrawl Local: un binario en tu equipo
+- Cómo obtener Firecrawl: API alojada, Local o Docker Compose
+- Según el sitio y la documentación de Firecrawl (leídos el 23 de diciembre de 2026), Firecrawl convierte sitios web en Markdown o JSON listos para LLM y se ofrece como servicio alojado con plan gratuito, como pila Docker Compose o como el binario Firecrawl Local.
+- Firecrawl visita páginas web por ti y devuelve texto limpio que un modelo de lenguaje puede leer. Según su documentación, puedes pagar la versión alojada o ejecutar tu propia copia, y un modelo de Ollama puede encargarse del paso de extracción en tu hardware. PromptQuorum leyó estas páginas y no pro
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026): un plan gratuito de 1.000 créditos al mes y planes de pago desde 16 $ al mes con facturación anual (19 $ mensual); el código es gratis de autoalojar con AGPL-3.0, pero los servidores los pones tú
+- Según la guía de autoalojamiento de Firecrawl, la pila Docker Compose deja fuera Fire-engine, las capturas de pantalla, las acciones de página, Agent, Interact y Alexandria
+- Según la documentación de Firecrawl, Firecrawl Local es un binario único que hace scrape, crawl y map en tu equipo; la búsqueda y Alexandria pasan por Firecrawl Cloud salvo que definas FIRECRAWL_CLOUD=off
+- La extracción con modelos locales mediante Ollama es compatible según la documentación de Firecrawl, que indica probar esa vía por separado; la documentación de Olares dice que puede fallar con «Failed to parse URL from /responses»
+- Según la guía de autoalojamiento, la API autoalojada por defecto no tiene autenticación, y GitHub lista un aviso crítico de ejecución remota de código corregido en v2.11.31, así que fija una versión actual
+- La política de privacidad de Firecrawl indica que sus servidores están en Estados Unidos y describe a la empresa como corporación de Delaware
+- **Según Firecrawl, es infraestructura de conocimiento para agentes de IA: le envías una URL o una consulta de búsqueda y devuelve el contenido de la página en un formato que un LLM puede usar directamente.** La empresa opera el servicio alojado en [firecrawl.dev](https://www.firecrawl.dev). Su págin
+- Tipo de producto: una API REST con SDK, CLI y servidor MCP, ofrecida como servicio alojado y como código fuente que puedes ejecutar tú
+- Repositorio: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), más de ${ST.es('firecrawl', 'bare')} estrellas y último push el 23 de diciembre de 2026, según la API de GitHub (leída el 23 de diciembre de 2026)
+- Licencia: según el README, principalmente AGPL-3.0, con los SDK y algunos componentes de interfaz bajo MIT; consulta el [archivo LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Empresa: la política de privacidad nombra a SideGuide Technologies Inc. d/b/a Firecrawl, «registered as a corporation in Delaware»
+- Cumplimiento: la página de precios lista SOC 2 Type II en seguridad y el sitio muestra una insignia SOC 2; PromptQuorum no ha auditado esas menciones
+- La página principal de Firecrawl afirma una cobertura del 96 % en su propio benchmark de 1.000 URL del 13 de enero de 2026 y una latencia P95 de 3.387 ms. Son cifras del fabricante, no mediciones de PromptQuorum.
+- Firecrawl agrupa sus endpoints según cuánta parte de la web quieres leer de una vez. Según su guía de autoalojamiento, los cuatro primeros están en la pila autoalojada por defecto; el resto son funciones de Cloud.
+- **Scrape** — obtiene una URL y devuelve Markdown, HTML, metadatos o JSON basado en un esquema; también analiza PDF y archivos DOCX alojados en la web
+- **Crawl** — hace scrape de todas las páginas accesibles de un sitio con una sola solicitud
+- **Map** — lista las URL de un sitio sin hacer scrape de su contenido
+- **Search** — ejecuta una búsqueda web y devuelve resultados con el contenido completo de la página
+- **Monitor** — vuelve a revisar una página según un calendario y avisa de cambios; la página de precios indica 1 crédito por página y revisión
+- **Interact** — hace scrape de una página y luego hace clic, navega y la opera con prompts o código (función de Cloud)
+- **Agent** — describes los datos que necesitas y Firecrawl los reúne de forma autónoma (función de Cloud)
+- Según la guía de scraping avanzado de Firecrawl, su rastreador lee robots.txt y aplica las reglas escritas para el token de agente de usuario FirecrawlAgent y las escritas para *. Si un scrape concreto está permitido lo decides tú; esta reseña no lo evalúa.
+- Firecrawl autoalojado frente a alojado
+- **Según la documentación de Firecrawl, la pila Docker Compose autoalojada cubre las rutas básicas de scrape, crawl, map y search; el servicio alojado añade Fire-engine, Alexandria y varias funciones.** El [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) del repositorio, 
+- No incluido; ejecuta Fire-engine aparte
+- No están en la pila por defecto
+- Proveedores de Alexandria
+- No incluidos; se ejecutan en Firecrawl Cloud
+- Sí, precio por herramienta
+- Conecta Ollama o un proveedor compatible con OpenAI
+- Tú te encargas de seguridad, uptime y actualizaciones
+- Pila: según SELF_HOST.md, Compose ejecuta la API y los workers, Playwright, Redis, RabbitMQ, una cola PostgreSQL y un backend FoundationDB opcional; solo se publica la API, en el puerto 3002
+- Requisitos: Git, Docker con Compose v2 y curl; según la guía, Firecrawl no publica un tamaño mínimo de host verificado
+- Versión: el inicio rápido de la guía fija v2.11.162, mientras que la lista de etiquetas del repositorio llegó a v2.11.987 el 22 de diciembre de 2026; la guía indica revisar el docker-compose.yaml de la versión de destino antes de actualizar
+- Seguridad: GitHub lista avisos publicados sobre una ejecución remota de código crítica (CVE-2026-72905, corregida en v2.11.31) y una lectura arbitraria de archivos (CVE-2026-72904, corregida en v2.11.32), ambos publicados el 29 de julio de 2026; la guía indica además usar v2.11.586 o posterior por u
+- Antes de producción: según SELF_HOST.md, la API por defecto no tiene autenticación y el archivo Compose no define volúmenes persistentes, así que añade antes autenticación, TLS, copias de seguridad y monitorización
+- Como el código tiene licencia AGPL-3.0, consulta con tu equipo legal sus condiciones de uso en red antes de ofrecer una copia modificada a terceros como servicio.
+- Firecrawl Local: un binario en tu equipo
+- **Según la documentación de Firecrawl, Firecrawl Local es un binario que hace scrape, crawl y map de sitios web desde tu propio equipo, sin base de datos, cola ni contenedor que mantener.** El código está en apps/local del repositorio, y crates.io lista firecrawl-local 0.1.1 con licencia AGPL-3.0, p
+- cargo install firecrawl-local (Rust, compilador C)
+- git clone, archivo .env, docker compose up
+- Un binario, sin base de datos ni cola
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Incluida en la pila por defecto
+- Se omiten con una advertencia
+- Ollama o proveedor compatible con OpenAI
+- Requieren Chrome en tu equipo
+- No están en la pila por defecto
+- En memoria, terminan tras una hora
+- Cola respaldada por PostgreSQL
+- Se ejecuta en tu equipo, según la documentación: scrape, crawl, map, batch scrape y análisis de PDF y archivos de Office; las páginas que necesitan JavaScript se renderizan en el Chrome o Chromium que ya tengas
+- Pasa por Firecrawl Cloud, según la documentación: búsqueda, páginas que rechazan tu equipo y Alexandria; FIRECRAWL_CLOUD=off está documentado como «nada va a Firecrawl Cloud», y las llamadas a Cloud llevan un ID de instalación aleatorio y el nombre de la herramienta
+- Configuración del agente: firecrawl-local init añade un servidor MCP a Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI y Codex; el paquete MCP necesita Node.js 22 o posterior
+- API en localhost: firecrawl-local serve responde la API v2 de Firecrawl en el puerto 3002, escucha en 127.0.0.1 según la documentación y no necesita clave de API para las rutas locales
+- Precaución con prompt injection: según la documentación, un agente que lea una página con instrucciones ocultas podría ser dirigido a una URL interna; sugiere registrar el servidor MCP con --public-only si navega por sitios en los que no confías
+- La documentación de Firecrawl enumera los límites: los formatos json y summary se omiten, las acciones del navegador se ignoran, los trabajos viven en memoria y no se sirven las rutas de API v0 y v1.
+- Cómo obtener Firecrawl: API alojada, Local o Docker Compose
+- **Firecrawl no tiene instalador de escritorio: lo más fácil es registrarse en la API alojada, Firecrawl Local necesita una toolchain de Rust y la vía Docker Compose es una configuración de varios pasos que requiere terminal.**
+- Sitio web y registro de la API alojada
+- Documentación de Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/es/contributing/self-host)
+- La API alojada necesita una clave de API; el README describe además un modo sin clave para MCP, CLI y API, limitado por dirección IP y por día. La guía de autoalojamiento indica fijar una versión exacta en lugar de seguir la rama main.
+- **Según firecrawl.dev/pricing, los planes alojados de Firecrawl se cobran en créditos, empezando por un plan gratuito de 1.000 créditos al mes.** La página (leída el 23 de diciembre de 2026) indica «Effective December 21, 2026. Prices in USD.» Los precios mensuales de abajo corresponden a facturació
+- 15.000 créditos, 5 simultáneas
+- 333 $/mes (399 $ mensual)
+- 599 $/mes (749 $ mensual)
+- Según la página de precios, scrape y crawl cuestan 1 crédito por página, map 1 crédito por llamada, monitor 1 crédito por página y revisión y search 2 créditos por 10 resultados
+- Interact se factura por minuto de navegador: 2 créditos para sesiones solo con código y 7 cuando la sesión usa un prompt; los formatos JSON, question y highlight suman 4 créditos por página en scrape y crawl
+- Un scrape sin resultado es gratuito, igual que una página que responde con estado 401, 403 o 429; otros estados de error, como 404 o 500, siguen costando 1 crédito
+- Los créditos se acumulan solo en Scale (un mes) y Enterprise; el pago por uso añade créditos en pasos de 5 USD hasta un límite mensual que tú fijas; los pagos pasan por Stripe
+- Los términos de Firecrawl dicen: «We do not provide refunds for any reason on our Services»; los usuarios pueden cancelar y los cargos terminan al final del periodo de facturación en curso
+- Según Firecrawl, impuestos como el IVA se calculan según tu ubicación, y un número fiscal no siempre cambia el importe. PromptQuorum no pudo confirmar una lista de precios en otra moneda, así que todas las cifras están en dólares estadounidenses.
+- Firecrawl encaja con desarrolladores que necesitan contenido web en un formato listo para LLM y prefieren no construir su propio rastreador y renderizador. Es la lectura de PromptQuorum de la documentación, no un resultado de pruebas.
+- Alimentas canalizaciones de RAG, agentes o fine-tuning con páginas web y quieres Markdown o JSON en lugar de HTML sin procesar
+- Quieres hacer scrape y crawl en tu propio equipo con un binario (Firecrawl Local) o puedes operar una pila Docker Compose para las rutas básicas
+- Necesitas acciones de página, Interact o Agent sin pagar el servicio alojado
+- Quieres una aplicación de escritorio con doble clic, sin terminal, clave de API ni toolchain de Rust
+- No puedes aceptar a un procesador con sede en EE. UU. para el contenido extraído en el plan alojado
+- **El directorio lista una sola herramienta más en la misma categoría de scraping, el motor de navegador headless Obscura; las reseñas más cercanas son frameworks que consumen datos web.** Firecrawl está antes que ellos: produce el texto limpio y un framework decide qué hacer con él.
+- Framework general para aplicaciones de LLM
+- Framework de agentes con tipado seguro sobre Pydantic
+- Programar, no promptear, canalizaciones de modelos de lenguaje
+- Permite que un modelo de IA maneje un navegador real
+- [Reseña de Browser Use](/es/power-local-llm/browser-use-review)
+- Consulta el [Local LLM Software Directory](/es/directory) para ver el catálogo completo, con las entradas de Firecrawl y Obscura.
+- ¿Firecrawl es de código abierto?
+- Según su README (leído el 23 de diciembre de 2026), el repositorio tiene principalmente licencia AGPL-3.0, con los SDK y algunos componentes de interfaz bajo MIT. Según la documentación de Firecrawl, el servicio alojado añade Fire-engine, Alexandria, Agent e Interact, que la pila autoalojada no incl
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026), el plan Free da 1.000 créditos al mes sin tarjeta, y el código AGPL-3.0 se puede autoalojar sin coste de licencia, aunque tus propios servidores los pagas tú. El README describe además un modo sin clave limitado por dirección IP y por d
+- ¿Cuánto cuesta Firecrawl?
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026), los planes de pago van de 16 $ al mes con facturación anual (19 $ mensual) en Hobby a 599 $ al mes con facturación anual (749 $ mensual) en Scale, más precios a medida para Enterprise. Todos los precios están en dólares estadounidenses 
+- Según la documentación de Firecrawl (leída el 23 de diciembre de 2026), es un binario que hace scrape, crawl y map desde tu equipo y sirve la API v2 de Firecrawl en localhost. La búsqueda, Alexandria y las páginas que rechazan tu equipo pasan por Firecrawl Cloud salvo que definas FIRECRAWL_CLOUD=off
+- ¿Firecrawl funciona con Ollama?
+- Según la guía de autoalojamiento de Firecrawl, la extracción basada en LLM puede usar Ollama o un proveedor compatible con OpenAI, y conviene probar esa vía por separado. La documentación de Olares dice que la extracción local con Ollama puede fallar con «Failed to parse URL from /responses». Prompt
+- Según el repositorio de GitHub de Firecrawl, sí: firecrawl-mcp-server tiene licencia MIT y está pensado para clientes como Claude, Cursor y Windsurf. Firecrawl Local también puede registrarse como servidor MCP.
+- La guía de autoalojamiento (leída el 23 de diciembre de 2026) dice que Firecrawl no publica un tamaño mínimo de host verificado; la pila ejecuta varios servicios, así que planifica la capacidad y pruébala.
+- Según la política de privacidad (leída el 23 de diciembre de 2026), los servidores de Firecrawl están en Estados Unidos y los datos pueden pasar por otros países durante la transmisión. La política y los términos que leyó PromptQuorum no mencionan el entrenamiento de modelos.
+- ¿Quién es responsable de lo que extraigo?
+- Según los términos de servicio de Firecrawl (leídos el 23 de diciembre de 2026), declaras que usarás los servicios solo cumpliendo todas las leyes y normas aplicables. PromptQuorum no evalúa si un scrape concreto es legal; esto no es asesoramiento jurídico.
+- ¿PromptQuorum ha probado Firecrawl?
+- No. Esta reseña se basa en páginas que PromptQuorum leyó el 23 de diciembre de 2026: el sitio oficial, la documentación, el repositorio de GitHub, la página de precios, la política de privacidad y los términos, no en pruebas propias.
+- Sitio oficial; leído el 23 de diciembre de 2026 para la descripción del producto y las afirmaciones de benchmark.
+- Planes, créditos y coste en créditos por operación; la página indica «Effective December 21, 2026».
+- Empresa, ubicación de los datos y retención; última revisión indicada: 26 de diciembre de 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Términos de servicio de Firecrawl
+- Términos de reembolso, cumplimiento de la ley y ley aplicable.
+- Repositorio, README y SELF_HOST.md; AGPL-3.0.
+- Última versión publicada en GitHub, 19 de junio de 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avisos de seguridad de Firecrawl
+- Avisos publicados, incluidos CVE-2026-72905 y CVE-2026-72904.
+- https://docs.firecrawl.dev/es/contributing/self-host
+- Funciones compatibles y no compatibles, requisitos, seguridad y nota sobre Ollama.
+- https://docs.firecrawl.dev/es/contributing/open-source-or-cloud
+- Código abierto o Firecrawl Cloud
+- Comparación de capacidades entre autoalojamiento y Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentación de Firecrawl Local
+- Instalación, comandos, qué se ejecuta dónde, seguridad y límites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local en crates.io
+- Versión 0.1.1, AGPL-3.0, publicada el 19 de noviembre de 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guía de scraping avanzado de Firecrawl
+- Comportamiento de robots.txt y el token de agente FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Nota de un tercero sobre errores en la extracción local con Ollama.
+- [Reseña de LangChain](/es/power-local-llm/langchain-review) — un framework general que puede consumir contenido web extraído.
+- [Reseña de Browser Use](/es/power-local-llm/browser-use-review) — una biblioteca que permite que un modelo de IA maneje un navegador real.
+- [Local LLM Software Directory](/es/directory) — el catálogo completo de herramientas de IA local, incluida la entrada de Firecrawl.
+- /images/firecrawl-review-hero-fr.webp
+- Développeurs qui veulent transmettre des pages web à un pipeline LLM local ou cloud sous forme de Markdown ou de JSON propre, via une API hébergée, une pile Docker auto-hébergée ou le binaire Firecrawl Local
+- Avis sur Firecrawl : API open source de données web pour LLM
+- Avis sur Firecrawl : API de scraping open source pour LLM
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), code source sur [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) est une API de données web qui transforme des sites en Markdown, HTML, captures d\'écran ou JSON structuré pour des applications LLM. Il a sa place dans un
+- Firecrawl convertit des sites en Markdown ou JSON pour LLM. Ce que dit sa documentation sur AGPL-3.0, Firecrawl Local, l\'auto-hébergement, Ollama, prix.
+- **Selon Firecrawl (lu le 23 décembre 2026), son API de données web sous AGPL-3.0 renvoie des pages en Markdown ou JSON, via un service hébergé, une pile Docker Compose ou le binaire Firecrawl Local.** PromptQuorum ne l\'a pas testée.
+- Firecrawl peut-il tourner sur mon propre matériel ?
+- En partie, selon la documentation de Firecrawl lue le 23 décembre 2026. La pile Docker Compose exécute les routes de base scrape, crawl, map et search et peut utiliser Ollama ou un point d\'accès compatible OpenAI pour les fonctions appuyées sur un LLM ; Firecrawl Local est un binaire unique distinc
+- Licence : AGPL-3.0 d'après l'API GitHub (lue le 23 décembre 2026), avec plus de ${ST.fr('firecrawl', 'bare')} étoiles GitHub
+- Versions : la dernière version publiée sur GitHub est v2.11.0 (19 juin 2026) ; la liste des tags atteignait v2.11.987 le 22 décembre 2026 et le dernier push date du 23 décembre 2026, donc aucun avertissement de projet inactif ne s\'applique
+- Interfaces d\'après le README : API REST, SDK pour Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP et Elixir, une CLI et un serveur MCP
+- Firecrawl Local : un binaire sur votre machine
+- Obtenir Firecrawl : API hébergée, Local ou Docker Compose
+- Selon le site et la documentation de Firecrawl (lus le 23 décembre 2026), Firecrawl convertit des sites web en Markdown ou JSON prêts pour les LLM et se propose comme service hébergé avec offre gratuite, comme pile Docker Compose ou comme binaire Firecrawl Local.
+- Firecrawl visite des pages web à votre place et renvoie un texte propre qu\'un modèle de langage sait lire. D\'après sa documentation, vous pouvez payer la version hébergée ou faire tourner votre propre copie, et un modèle Ollama peut prendre en charge l\'étape d\'extraction sur votre matériel. Prom
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026) : une offre gratuite de 1 000 crédits par mois et des offres payantes à partir de 16 $ par mois en facturation annuelle (19 $ en mensuel) ; le code s\'auto-héberge sans frais de licence sous AGPL-3.0, mais les serveurs restent à votre charge
+- D\'après le guide d\'auto-hébergement de Firecrawl, la pile Docker Compose laisse de côté Fire-engine, les captures d\'écran, les actions de page, Agent, Interact et Alexandria
+- D\'après la documentation de Firecrawl, Firecrawl Local est un binaire unique qui fait du scrape, du crawl et du map sur votre machine ; la recherche et Alexandria passent par Firecrawl Cloud, sauf si vous définissez FIRECRAWL_CLOUD=off
+- L\'extraction avec un modèle local via Ollama est prise en charge selon la documentation de Firecrawl, qui recommande de tester cette voie séparément ; la documentation d\'Olares indique qu\'elle peut échouer avec « Failed to parse URL from /responses »
+- D\'après le guide d\'auto-hébergement, l\'API auto-hébergée par défaut n\'est pas authentifiée, et GitHub répertorie un avis critique d\'exécution de code à distance corrigé dans v2.11.31 ; épinglez donc une version récente
+- La politique de confidentialité de Firecrawl indique que ses serveurs se trouvent aux États-Unis et décrit l\'entreprise comme une société du Delaware
+- **Selon Firecrawl, il s\'agit d\'une infrastructure de connaissances pour agents IA : on lui envoie une URL ou une requête de recherche, et il renvoie le contenu de la page dans un format qu\'un LLM peut utiliser directement.** L\'entreprise exploite le service hébergé sur [firecrawl.dev](https://ww
+- Type de produit : une API REST avec SDK, CLI et serveur MCP, proposée comme service hébergé et comme code source que vous pouvez exécuter vous-même
+- Dépôt : [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), plus de ${ST.fr('firecrawl', 'bare')} étoiles et dernier push le 23 décembre 2026, d'après l'API GitHub (lue le 23 décembre 2026)
+- Licence : d\'après le README, principalement AGPL-3.0, avec les SDK et certains composants d\'interface sous MIT ; voir le [fichier LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Entreprise : la politique de confidentialité nomme SideGuide Technologies Inc. d/b/a Firecrawl, « registered as a corporation in Delaware »
+- Conformité : la page des tarifs mentionne SOC 2 Type II au chapitre sécurité et le site affiche un badge SOC 2 ; PromptQuorum n\'a pas audité ces mentions
+- La page d\'accueil de Firecrawl revendique une couverture de 96 % sur son propre benchmark de 1 000 URL exécuté le 13 janvier 2026 et une latence P95 de 3 387 ms. Ce sont des chiffres du fabricant, pas des mesures de PromptQuorum.
+- Firecrawl regroupe ses points d\'accès selon la part du web que vous voulez lire d\'un coup. D\'après son guide d\'auto-hébergement, les quatre premiers ci-dessous figurent dans la pile auto-hébergée par défaut ; les autres sont des fonctions Cloud.
+- **Scrape** — récupère une URL et renvoie du Markdown, du HTML, des métadonnées ou du JSON selon un schéma ; les PDF et fichiers DOCX hébergés sur le web sont aussi analysés
+- **Crawl** — extrait toutes les pages accessibles d\'un site à partir d\'une seule requête
+- **Map** — liste les URL d\'un site sans extraire leur contenu
+- **Search** — lance une recherche web et renvoie les résultats avec le contenu complet de la page
+- **Monitor** — revérifie une page selon un calendrier et signale les changements ; la page des tarifs indique 1 crédit par page et par vérification
+- **Interact** — extrait une page, puis clique, navigue et la manipule avec des prompts ou du code (fonction Cloud)
+- **Agent** — vous décrivez les données voulues et Firecrawl les rassemble de façon autonome (fonction Cloud)
+- D\'après le guide de scraping avancé de Firecrawl, son robot lit robots.txt et applique les règles écrites pour le jeton d\'agent utilisateur FirecrawlAgent ainsi que celles écrites pour *. Savoir si un scrape donné est permis relève de votre décision ; cet avis ne l\'évalue pas.
+- **D\'après la documentation de Firecrawl, la pile Docker Compose auto-hébergée couvre les routes de base scrape, crawl, map et search ; le service hébergé y ajoute Fire-engine, Alexandria et plusieurs fonctions.** Le fichier [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.m
+- Non inclus ; Fire-engine à part
+- Passer par Firecrawl Cloud
+- Non inclus ; sur Firecrawl Cloud
+- Sécurité, disponibilité et mises à jour à votre charge
+- Pile : d\'après SELF_HOST.md, Compose exécute l\'API et les workers, Playwright, Redis, RabbitMQ, une file PostgreSQL et un backend FoundationDB facultatif ; seule l\'API est publiée, sur le port 3002
+- Prérequis : Git, Docker avec Compose v2 et curl ; le guide précise que Firecrawl ne publie pas de taille minimale d\'hôte vérifiée
+- Version : le démarrage rapide du guide épingle v2.11.162, alors que la liste des tags du dépôt atteignait v2.11.987 le 22 décembre 2026 ; le guide recommande de consulter le docker-compose.yaml de la version visée avant toute mise à jour
+- Sécurité : GitHub répertorie des avis publiés pour une exécution de code à distance critique (CVE-2026-72905, corrigée dans v2.11.31) et une lecture arbitraire de fichiers (CVE-2026-72904, corrigée dans v2.11.32), tous deux publiés le 29 juillet 2026 ; le guide recommande aussi v2.11.586 ou plus réc
+- Avant la production : d\'après SELF_HOST.md, l\'API par défaut n\'a pas d\'authentification et le fichier Compose ne définit aucun volume persistant ; ajoutez d\'abord authentification, TLS, sauvegardes et supervision
+- Le code étant sous licence AGPL-3.0, faites vérifier par votre service juridique ses conditions d\'usage en réseau avant de proposer une copie modifiée à des tiers comme service.
+- Firecrawl Local : un binaire sur votre machine
+- **D\'après la documentation de Firecrawl, Firecrawl Local est un binaire qui fait du scrape, du crawl et du map de sites web depuis votre propre machine, sans base de données, file d\'attente ni conteneur à exploiter.** Le code source se trouve dans apps/local du dépôt, et crates.io répertorie firec
+- cargo install firecrawl-local (Rust, compilateur C)
+- git clone, fichier .env, docker compose up
+- Un binaire, sans base ni file
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Passe par Firecrawl Cloud
+- Incluse dans la pile par défaut
+- Ignorés avec un avertissement
+- Ollama ou fournisseur compatible OpenAI
+- Chrome requis sur votre machine
+- Absentes de la pile par défaut
+- En mémoire, arrêt après une heure
+- File appuyée sur PostgreSQL
+- Tourne sur votre machine, d\'après la documentation : scrape, crawl, map, batch scrape et analyse de PDF ou de fichiers Office ; les pages qui exigent JavaScript s\'affichent dans le Chrome ou Chromium déjà installé
+- Passe par Firecrawl Cloud, d\'après la documentation : recherche, pages qui refusent votre machine et Alexandria ; FIRECRAWL_CLOUD=off est documenté comme n\'envoyant rien à Firecrawl Cloud, et les appels au cloud portent un identifiant d\'installation aléatoire et le nom de l\'outil
+- Configuration de l\'agent : firecrawl-local init ajoute un serveur MCP à Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI et Codex ; le paquet MCP exige Node.js 22 ou plus récent
+- API en localhost : firecrawl-local serve répond à l\'API v2 de Firecrawl sur le port 3002 et, d\'après la documentation, écoute sur 127.0.0.1 sans clé d\'API pour les routes locales
+- Prudence face à l\'injection de prompt : la documentation indique qu\'un agent qui lit une page contenant des instructions cachées pourrait être orienté vers une URL interne, et suggère d\'enregistrer le serveur MCP avec --public-only s\'il navigue sur des sites en lesquels vous n\'avez pas confianc
+- La documentation de Firecrawl énumère les limites : les formats json et summary sont ignorés, les actions du navigateur sont ignorées, les tâches vivent en mémoire et les routes d\'API v0 et v1 ne sont pas servies.
+- Obtenir Firecrawl : API hébergée, Local ou Docker Compose
+- **Firecrawl n\'a pas d\'installeur de bureau : le plus simple est de s\'inscrire à l\'API hébergée, Firecrawl Local demande une chaîne d\'outils Rust et la voie Docker Compose est une installation en plusieurs étapes qui exige un terminal.**
+- Documentation de Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/fr/contributing/self-host)
+- L\'API hébergée exige une clé d\'API ; le README décrit aussi un mode sans clé pour MCP, la CLI et l\'API, plafonné par adresse IP et par jour. Le guide d\'auto-hébergement recommande d\'épingler une version précise plutôt que de suivre la branche main.
+- **D\'après firecrawl.dev/pricing, les offres hébergées de Firecrawl sont facturées en crédits, à partir d\'une offre gratuite de 1 000 crédits par mois.** La page (lue le 23 décembre 2026) indique « Effective December 21, 2026. Prices in USD. » Les prix mensuels ci-dessous correspondent à une factur
+- 16 $/mois (19 $ en mensuel)
+- 15 000 crédits, 5 simultanées
+- 83 $/mois (99 $ en mensuel)
+- 333 $/mois (399 $ en mensuel)
+- 599 $/mois (749 $ en mensuel)
+- D\'après la page des tarifs : scrape et crawl coûtent 1 crédit par page, map 1 crédit par appel, monitor 1 crédit par page et par vérification et search 2 crédits pour 10 résultats
+- Interact est facturé à la minute de navigateur : 2 crédits pour les sessions en code seul et 7 lorsque la session utilise un prompt ; les formats JSON, question et highlight ajoutent 4 crédits par page en scrape et crawl
+- Un scrape sans résultat est gratuit, comme une page répondant par un statut 401, 403 ou 429 ; les autres statuts d\'erreur, comme 404 ou 500, coûtent encore 1 crédit
+- Les crédits sont reportés uniquement avec Scale (un mois) et Enterprise ; le paiement à l\'usage ajoute des crédits par tranches de 5 USD jusqu\'à une limite mensuelle que vous fixez ; les paiements passent par Stripe
+- Les conditions de Firecrawl indiquent : « We do not provide refunds for any reason on our Services » ; les utilisateurs peuvent résilier et les prélèvements cessent à la fin de la période de facturation en cours
+- Selon Firecrawl, les taxes comme la TVA sont calculées d\'après votre localisation, et un numéro fiscal ne modifie pas toujours le montant. PromptQuorum n\'a pas pu confirmer de grille tarifaire dans une autre devise ; tous les chiffres sont donc en dollars américains.
+- Firecrawl convient aux développeurs qui ont besoin de contenu web dans un format prêt pour les LLM et préfèrent ne pas construire leur propre robot d\'exploration et moteur de rendu. C\'est la lecture de la documentation par PromptQuorum, pas un résultat de test.
+- Utilisez Firecrawl si vous
+- Alimentez des pipelines RAG, des agents ou du fine-tuning avec des pages web et voulez du Markdown ou du JSON plutôt que du HTML brut
+- Voulez faire du scrape et du crawl sur votre propre machine avec un binaire (Firecrawl Local) ou pouvez exploiter une pile Docker Compose pour les routes de base
+- Avez besoin d\'actions de page, d\'Interact ou d\'Agent sans payer le service hébergé
+- Voulez une application de bureau à double-clic, sans terminal, clé d\'API ni chaîne d\'outils Rust
+- **L\'annuaire répertorie un seul autre outil de la même catégorie de scraping web, le moteur de navigateur headless Obscura ; les avis les plus proches portent sur des frameworks qui consomment des données web.** Firecrawl se situe en amont : il produit le texte propre, et un framework décide quoi e
+- Framework généraliste d\'applications LLM
+- [Avis sur LangChain](/fr/power-local-llm/langchain-review)
+- Framework d\'agents typé, bâti sur Pydantic
+- [Avis sur Pydantic AI](/fr/power-local-llm/pydantic-ai-review)
+- Programmer, et non promptiser, des pipelines de modèles de langage
+- [Avis sur DSPy](/fr/power-local-llm/dspy-review)
+- Laisse un modèle IA piloter un vrai navigateur
+- [Avis sur Browser Use](/fr/power-local-llm/browser-use-review)
+- Consultez le [Local LLM Software Directory](/fr/directory) pour le catalogue complet, avec les fiches de Firecrawl et d\'Obscura.
+- Selon son README (lu le 23 décembre 2026), le dépôt est principalement sous licence AGPL-3.0, avec les SDK et certains composants d\'interface sous MIT. D\'après la documentation de Firecrawl, le service hébergé ajoute Fire-engine, Alexandria, Agent et Interact, que la pile auto-hébergée ne comprend
+- Firecrawl est-il gratuit ?
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026), l\'offre Free donne 1 000 crédits par mois sans carte, et le code AGPL-3.0 peut être auto-hébergé sans frais de licence, mais vos propres serveurs restent à votre charge. Le README décrit aussi un mode sans clé plafonné par adresse IP et par j
+- Combien coûte Firecrawl ?
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026), les offres payantes vont de 16 $ par mois en facturation annuelle (19 $ en mensuel) pour Hobby à 599 $ par mois en facturation annuelle (749 $ en mensuel) pour Scale, plus une tarification Enterprise sur mesure. Tous les prix sont en dollars a
+- Qu\'est-ce que Firecrawl Local ?
+- D\'après la documentation de Firecrawl (lue le 23 décembre 2026), c\'est un binaire qui fait du scrape, du crawl et du map depuis votre machine et sert l\'API v2 de Firecrawl en localhost. La recherche, Alexandria et les pages qui refusent votre machine passent par Firecrawl Cloud, sauf avec FIRECRA
+- D\'après le guide d\'auto-hébergement de Firecrawl, l\'extraction appuyée sur un LLM peut utiliser Ollama ou un fournisseur compatible OpenAI, et il faut tester cette voie séparément. La documentation d\'Olares indique que l\'extraction locale avec Ollama peut échouer avec « Failed to parse URL from
+- D\'après le dépôt GitHub de Firecrawl, oui : firecrawl-mcp-server est sous licence MIT et vise des clients comme Claude, Cursor et Windsurf. Firecrawl Local peut aussi s\'enregistrer lui-même comme serveur MCP.
+- Le guide d\'auto-hébergement (lu le 23 décembre 2026) indique que Firecrawl ne publie pas de taille minimale d\'hôte vérifiée ; la pile exécute plusieurs services, prévoyez donc la capacité et testez-la.
+- Selon la politique de confidentialité (lue le 23 décembre 2026), les serveurs de Firecrawl se trouvent aux États-Unis et les données peuvent transiter par d\'autres pays. La politique et les conditions lues par PromptQuorum ne mentionnent pas l\'entraînement de modèles.
+- Qui est responsable de ce que j\'extrais ?
+- D\'après les conditions d\'utilisation de Firecrawl (lues le 23 décembre 2026), vous déclarez n\'utiliser les services que dans le respect de toutes les lois et réglementations applicables. PromptQuorum n\'évalue pas si un scrape donné est licite ; ce n\'est pas un conseil juridique.
+- Non. Cet avis repose sur des pages que PromptQuorum a lues le 23 décembre 2026 : le site officiel, la documentation, le dépôt GitHub, la page des tarifs, la politique de confidentialité et les conditions, et non sur des benchmarks réalisés soi-même.
+- Site officiel ; lu le 23 décembre 2026 pour la présentation du produit et les affirmations de benchmark.
+- Offres, crédits et coût en crédits par opération ; la page indique « Effective December 21, 2026 ».
+- Entreprise, localisation des données et conservation ; dernière révision affichée : 26 décembre 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Conditions d\'utilisation de Firecrawl
+- Conditions de remboursement, de conformité et de droit applicable.
+- Dépôt source, README et SELF_HOST.md ; AGPL-3.0.
+- Dernière version publiée sur GitHub, 19 juin 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avis de sécurité de Firecrawl
+- Avis publiés, dont CVE-2026-72905 et CVE-2026-72904.
+- https://docs.firecrawl.dev/fr/contributing/self-host
+- Fonctions prises en charge ou non, prérequis, sécurité et remarque sur Ollama.
+- https://docs.firecrawl.dev/fr/contributing/open-source-or-cloud
+- Open source ou Firecrawl Cloud
+- Comparaison des capacités entre auto-hébergement et Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentation de Firecrawl Local
+- Installation, commandes, ce qui tourne où, sécurité et limites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local sur crates.io
+- Version 0.1.1, AGPL-3.0, publiée le 19 novembre 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guide de scraping avancé de Firecrawl
+- Comportement de robots.txt et jeton d\'agent FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Remarque d\'un tiers sur les erreurs d\'extraction locale avec Ollama.
+- [Avis sur LangChain](/fr/power-local-llm/langchain-review) — un framework généraliste qui peut consommer du contenu web extrait.
+- [Avis sur Pydantic AI](/fr/power-local-llm/pydantic-ai-review) — un framework d\'agents typé pour construire au-dessus d\'API d\'outils et de données.
+- [Avis sur Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque qui laisse un modèle IA piloter un vrai navigateur.
+- [Local LLM Software Directory](/fr/directory) — le catalogue complet des outils d\'IA locale, avec la fiche de Firecrawl.
+- /images/firecrawl-review-hero-ja.webp
+- WebページをクリーンなマークダウンやJSONに変換してローカルまたはクラウドのLLMパイプラインに渡したい開発者（ホスト型API、セルフホストのDockerスタック、Firecrawl Localバイナリのいずれかを利用）
+- Firecrawlレビュー：APIの料金とセルフホスト
+- Firecrawl（[firecrawl.dev](https://www.firecrawl.dev)、ソースコードは[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)）は、Webサイトをマークダウン、HTML、スクリーンショット、構造化JSONに変換してLLMアプリケーションに渡すWebデータAPIです。ローカルAIのディレクトリに掲載しているのは、公式ドキュメントによると、AGPL-3.0のコードをDocker Composeのセルフホストスタックまたは単一バイナリのFirecrawl Loca
+- FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換します。AGPL-3.0、Firecrawl Local、セルフホスト、Ollama、料金について公式ドキュメントの記載を整理します。
+- **Firecrawlによると（2026年12月23日に読み取った内容）、AGPL-3.0のWebデータAPIは、ホスト型サービス、Docker Composeスタック、Firecrawl LocalバイナリのいずれかでページをマークダウンまたはJSONとして返します。** PromptQuorumは試用していません。
+- Firecrawlは自分のハードウェアで動かせますか？
+- 一部は可能です。2026年12月23日に読み取ったFirecrawlのドキュメントによると、Docker Composeスタックでscrape、crawl、map、searchの基本ルートが動作し、LLMを使う機能にはOllamaまたはOpenAI互換エンドポイントを利用できます。Firecrawl Localは別の単一バイナリです。Alexandriaと複数の機能はFirecrawl Cloud上に残ります。PromptQuorumはこれらの経路を試用していません。
+- ライセンス：2026年12月23日に読み取ったGitHub APIによるとAGPL-3.0、GitHubスターは${ST.ja('firecrawl', 'bare')}超
+- リリース：GitHubの最新公開リリースはv2.11.0（2026年6月19日）。タグ一覧は2026年12月22日にv2.11.987に達し、最終pushは2026年12月23日のため、更新停止の警告は該当しません
+- READMEによるインターフェース：REST API、Python・Node.js・Go・Java・Rust・Ruby・.NET・PHP・Elixir向けSDK、CLI、MCPサーバー
+- Firecrawl Local：手元で動かす単一バイナリ
+- Firecrawlの入手方法：ホスト型API、Local、Docker Compose
+- 2026年12月23日に読み取ったFirecrawlのサイトとドキュメントによると、FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換し、無料枠付きのホスト型サービス、Docker Composeスタック、Firecrawl Localバイナリとして提供されています。
+- FirecrawlはWebページを代わりに巡回し、言語モデルが読めるクリーンなテキストを返します。ドキュメントによると、ホスト版に料金を払うことも自分のコピーを動かすこともでき、抽出の段階はOllamaのモデルで自分のハードウェア上に置けます。PromptQuorumはこれらのページを読んだだけで、ソフトウェアは試用していません。
+- firecrawl.dev/pricing（2026年12月23日に読み取り）によると、無料枠は月1,000クレジット、有料プランは年払いで月16ドルから（月払いは19ドル）です。コードはAGPL-3.0でライセンス料なしにセルフホストできますが、サーバーは自分で運用します
+- Firecrawlのセルフホストガイドによると、Docker ComposeスタックにはFire-engine、スクリーンショット、ページ操作、Agent、Interact、Alexandriaが含まれません
+- Firecrawlのドキュメントによると、Firecrawl Localは手元でscrape、crawl、mapを行う単一バイナリで、検索とAlexandriaは、FIRECRAWL_CLOUD=offを設定しない限りFirecrawl Cloudに送られます
+- FirecrawlのドキュメントはOllama経由のローカルモデル抽出に対応するとし、その経路を別途テストするよう勧めています。Olaresのドキュメントでは「Failed to parse URL from /responses」で失敗する場合があるとされています
+- セルフホストガイドによると、セルフホストAPIの初期状態は認証なしです。GitHubにはv2.11.31で修正された重大なリモートコード実行の勧告が掲載されているため、最新リリースに固定してください
+- Firecrawlのプライバシーポリシーは、サーバーが米国にあることを述べ、同社をデラウェア州の法人としています
+- **Firecrawlによると、AIエージェント向けのナレッジ基盤であり、URLまたは検索クエリを送ると、LLMがそのまま使える形式でページの内容を返します。** ホスト型サービスは[firecrawl.dev](https://www.firecrawl.dev)で運営されています。トップページは[Firecrawl Alexandria](https://alexandria.firecrawl.dev/)を、企業の提出書類、裁判記録、研究論文などをエージェントが呼び出せるデータプロバイダーのライブラリと説明しています。AlexandriaはFirecrawl Cloud上で動作し、REA
+- 製品の種類：SDK、CLI、MCPサーバーを備えたREST APIで、ホスト型サービスと自前で動かせるソースコードの両方で提供
+- リポジトリ：[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)、スターは${ST.ja('firecrawl', 'bare')}超、最終pushは2026年12月23日（2026年12月23日に読み取ったGitHub APIによる）
+- ライセンス：READMEによると主にAGPL-3.0で、SDKと一部のUIコンポーネントはMIT。[LICENSEファイル](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)を参照
+- 運営会社：プライバシーポリシーにSideGuide Technologies Inc. d/b/a Firecrawl、「registered as a corporation in Delaware」と記載
+- コンプライアンス：料金ページはセキュリティ項目にSOC 2 Type IIを掲載し、サイトにもSOC 2バッジがあります。PromptQuorumはどちらも監査していません
+- Firecrawlのトップページは、2026年1月13日に実施した独自の1,000 URLベンチマークで96%のカバレッジ、P95レイテンシ3,387 msと主張しています。これらはベンダーの数値であり、PromptQuorumの測定値ではありません。
+- Firecrawlはエンドポイントを、一度に読みたいWebの範囲ごとに分けています。セルフホストガイドによると、下の最初の4つは標準のセルフホストスタックに含まれ、残りはCloud機能です。
+- **Crawl** — 1回のリクエストでサイトの到達可能な全ページをスクレイプします
+- **Map** — 内容を取得せずにサイトのURL一覧を返します
+- **Search** — Web検索を実行し、ページ全文付きで結果を返します
+- **Monitor** — スケジュールでページを再確認し、変更を報告します。料金ページでは1ページ・1チェックあたり1クレジットです
+- **Interact** — ページを取得し、プロンプトまたはコードでクリックや移動などの操作を行います（Cloud機能）
+- **Agent** — 必要なデータを説明すると、Firecrawlが自律的に収集します（Cloud機能）
+- Firecrawlの高度なスクレイピングガイドによると、クローラーはrobots.txtを読み、ユーザーエージェントトークンFirecrawlAgent向けのルールと*向けのルールの両方を適用します。特定のスクレイプが許されるかどうかはご自身の判断であり、このレビューでは評価していません。
+- **Firecrawlのドキュメントによると、セルフホストのDocker Composeスタックはscrape、crawl、map、searchの基本ルートをカバーし、ホスト型サービスにはFire-engine、Alexandria、複数の機能が加わります。** リポジトリの[SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md)、[セルフホストガイド](https://docs.firecrawl.dev/ja/contributing/self-host)、[オープンソースかCloudか](h
+- Ollama等のOpenAI互換プロバイダーを接続
+- 構成：SELF_HOST.mdによると、ComposeはAPIとワーカー、Playwright、Redis、RabbitMQ、PostgreSQLのキュー、任意のFoundationDBバックエンドを実行し、公開されるのはポート3002のAPIのみです
+- 要件：Git、Compose v2対応のDocker、curl。ガイドによると、Firecrawlは検証済みの最小ホストサイズを公開していません
+- リリース：ガイドのクイックスタートはv2.11.162に固定していますが、リポジトリのタグ一覧は2026年12月22日にv2.11.987に達しました。ガイドは、更新前に対象リリースのdocker-compose.yamlを確認するよう案内しています
+- セキュリティ：GitHubには、重大なリモートコード実行（CVE-2026-72905、v2.11.31で修正）と任意ファイル読み取り（CVE-2026-72904、v2.11.32で修正）の公開済み勧告があり、いずれも2026年7月29日の公開です。ガイドはさらに、DNSリバインディング修正のためv2.11.586以降を使い、本番ではALLOW_LOCAL_WEBHOOKSを未設定にするよう案内しています
+- 本番前に：SELF_HOST.mdによると、標準のAPIには認証がなく、Composeファイルは永続ボリュームを定義していません。先に認証、TLS、バックアップ、監視を追加してください
+- コードはAGPL-3.0でライセンスされているため、改変したコピーを第三者にサービスとして提供する前に、ネットワーク利用に関する条件を法務部門と確認してください。
+- Firecrawl Local：手元で動かす単一バイナリ
+- **Firecrawlのドキュメントによると、Firecrawl Localは自分のマシンからWebサイトのscrape、crawl、mapを行う単一バイナリで、データベース、キュー、コンテナの運用は不要です。** ソースはリポジトリのapps/localにあり、crates.ioにはAGPL-3.0のfirecrawl-local 0.1.1が2026年11月19日付で掲載されています。PromptQuorumは実行していません。
+- cargo install firecrawl-local（Rust、Cコンパイラ）
+- git clone、.env、docker compose up
+- API、ワーカー、Playwright、Redis、RabbitMQ、PostgreSQL
+- ドキュメントによると手元で動くもの：scrape、crawl、map、バッチスクレイプ、PDFとOfficeファイルの解析。JavaScriptが必要なページは、すでにあるChromeまたはChromiumで描画されます
+- ドキュメントによるとFirecrawl Cloudに送られるもの：検索、お使いのマシンを拒否するページ、Alexandria。FIRECRAWL_CLOUD=offはFirecrawl Cloudに何も送らないと記載され、Cloud呼び出しにはランダムなインストールIDとツール名が付きます
+- エージェントの設定：firecrawl-local initは、Claude Code、Claude Desktop、Cursor、Windsurf、Gemini CLI、CodexにMCPサーバーを追加します。MCPパッケージにはNode.js 22以降が必要です
+- localhostのAPI：firecrawl-local serveはポート3002でFirecrawl v2 APIに応答し、ドキュメントによると127.0.0.1で待ち受け、ローカルルートにAPIキーは不要です
+- プロンプトインジェクションへの注意：ドキュメントは、隠れた指示を含むページを読んだエージェントが内部URLへ誘導される可能性があると述べ、信頼できないサイトを閲覧する場合はMCPサーバーを--public-onlyで登録するよう提案しています
+- Firecrawlのドキュメントは制限を列挙しています。jsonとsummary形式はスキップされ、ブラウザ操作は無視され、ジョブはメモリ上にあり、APIのv0とv1ルートは提供されません。
+- Firecrawlの入手方法：ホスト型API、Local、Docker Compose
+- **Firecrawlにはデスクトップ用インストーラーがありません。最も簡単なのはホスト型APIへの登録で、Firecrawl LocalにはRustツールチェーンが必要、Docker Composeは端末が必要な複数手順のセットアップです。**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- セルフホストガイド（Docker Compose）
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/ja/contributing/self-host)
+- ホスト型APIにはAPIキーが必要です。READMEは、MCP、CLI、APIで使えるキーなしモード（IPアドレスごと・1日ごとの上限あり）も説明しています。セルフホストガイドは、mainブランチを追うのではなく特定のリリースに固定するよう案内しています。
+- **firecrawl.dev/pricingによると、Firecrawlのホスト型プランはクレジット制で、月1,000クレジットの無料枠から始まります。** 2026年12月23日に読み取ったこのページには「Effective December 21, 2026. Prices in USD.」とあります。下の月額は年払いの価格で、括弧内が月払いの価格です。
+- 料金ページによると、scrapeとcrawlは1ページ1クレジット、mapは1回1クレジット、monitorは1ページ・1チェックあたり1クレジット、searchは10件の結果で2クレジットです
+- Interactはブラウザの分単位で課金され、コードのみのセッションは2クレジット、プロンプトを使うセッションは7クレジットです。JSON、question、highlight形式はscrapeとcrawlで1ページあたり4クレジットが加算されます
+- 結果が返らないscrapeは課金されず、401、403、429のステータスで応答したページも同様です。404や500などの他のエラーステータスは1クレジットかかります
+- クレジットの繰り越しはScale（1か月）とEnterpriseのみです。従量課金では、自分で設定した月間上限まで5ドル単位でクレジットを追加でき、支払いはStripeを通じて行われます
+- Firecrawlの利用規約には「We do not provide refunds for any reason on our Services」とあり、ユーザーは解約でき、課金は現在の請求期間の終了時に止まります
+- Firecrawlによると、VATなどの税は所在地から計算され、税IDで金額が変わるとは限りません。PromptQuorumは他の通貨での価格表を確認できなかったため、金額はすべて米ドルです。
+- Firecrawlは、LLM向けの形式でWebコンテンツが必要で、自前のクローラーとレンダラーを作りたくない開発者に向いています。これはドキュメントに対するPromptQuorumの読み取りであり、テスト結果ではありません。
+- RAG、エージェント、ファインチューニングのパイプラインにWebページを渡し、生のHTMLではなくマークダウンやJSONが欲しい人
+- Claude、Cursor、WindsurfなどMCP対応クライアントをライブのWebデータにつなぎたい人
+- 単一バイナリ（Firecrawl Local）で手元のマシンからscrapeとcrawlを行いたい人、または基本ルートのためにDocker Composeスタックを運用できる人
+- ホスト型サービスに支払わずに、ページ操作、Interact、Agentが必要な人
+- 端末、APIキー、Rustツールチェーンなしで、ダブルクリックで使えるデスクトップアプリが欲しい人
+- ホスト型プランで、取得したコンテンツの処理を米国拠点の事業者に任せられない人
+- **ディレクトリには、同じWebスクレイピングのカテゴリにヘッドレスブラウザエンジンのObscuraがもう1つあり、近いレビューはWebデータを使うフレームワークです。** Firecrawlはそれらの上流にあり、クリーンなテキストを作り、その扱いはフレームワークが決めます。
+- Pydantic上に構築された型安全なエージェントフレームワーク
+- プロンプトではなくプログラムで言語モデルパイプラインを組む
+- [Browser Useレビュー](/ja/power-local-llm/browser-use-review)
+- FirecrawlとObscuraの項目を含む全カタログは[Local LLM Software Directory](/ja/directory)をご覧ください。
+- 2026年12月23日に読み取ったREADMEによると、リポジトリは主にAGPL-3.0でライセンスされ、SDKと一部のUIコンポーネントはMITです。Firecrawlのドキュメントによると、ホスト型サービスにはFire-engine、Alexandria、Agent、Interactが加わり、セルフホストスタックには含まれません。
+- 2026年12月23日に読み取ったfirecrawl.dev/pricingによると、Freeプランはカード不要で月1,000クレジットが付き、AGPL-3.0のコードはライセンス料なしでセルフホストできますが、サーバー費用は自己負担です。READMEには、IPアドレスごと・1日ごとの上限があるキーなしモードの記載もあります。
+- 2026年12月23日に読み取ったfirecrawl.dev/pricingによると、有料プランはHobbyの年払い月16ドル（月払い19ドル）からScaleの年払い月599ドル（月払い749ドル）までで、Enterpriseは個別見積もりです。価格はすべて米ドルで、クレジットの消費量はエンドポイントごとに異なります。
+- 2026年12月23日に読み取ったFirecrawlのドキュメントによると、自分のマシンからscrape、crawl、mapを行い、Firecrawl v2 APIをlocalhostで提供する単一バイナリです。検索、Alexandria、お使いのマシンを拒否するページは、FIRECRAWL_CLOUD=offでない限りFirecrawl Cloudに送られます。PromptQuorumは実行していません。
+- Firecrawlのセルフホストガイドによると、LLMを使う抽出にはOllamaまたはOpenAI互換プロバイダーを利用でき、その経路は別途テストするよう案内されています。Olaresのドキュメントでは、ローカルのOllamaによる抽出が「Failed to parse URL from /responses」で失敗する場合があるとされています。PromptQuorumは実行していません。
+- FirecrawlのGitHubリポジトリによると、あります。firecrawl-mcp-serverはMITライセンスで、Claude、Cursor、Windsurfなどのクライアントを対象としています。Firecrawl Local自身をMCPサーバーとして登録することもできます。
+- 2026年12月23日に読み取ったセルフホストガイドによると、Firecrawlは検証済みの最小ホストサイズを公開していません。スタックは複数のサービスを動かすため、容量を見積もって試してください。
+- ホスト型プランで取得したデータはどこに保存されますか？
+- 2026年12月23日に読み取ったプライバシーポリシーによると、Firecrawlのサーバーは米国にあり、データは転送中に他の国を経由する場合があります。PromptQuorumは、ポリシーと利用規約にモデル学習への言及を見つけられませんでした。
+- 2026年12月23日に読み取ったFirecrawlの利用規約によると、ユーザーは適用されるすべての法令に従ってのみサービスを利用することを表明します。PromptQuorumは特定のスクレイプが適法かどうかを評価しません。法的助言ではありません。
+- PromptQuorumはFirecrawlを試用しましたか？
+- いいえ。このレビューは、PromptQuorumが2026年12月23日に読み取った公式サイト、ドキュメント、GitHubリポジトリ、料金ページ、プライバシーポリシー、利用規約に基づくもので、独自のベンチマークではありません。
+- 公式サイト。製品概要とベンチマークの主張を2026年12月23日に読み取りました。
+- プラン、クレジット、操作ごとのクレジット消費。ページには「Effective December 21, 2026」とあります。
+- 運営会社、データの所在、保持に関する記述。最終改定日は2024年12月26日と表示。
+- https://www.firecrawl.dev/terms-of-service
+- ソースリポジトリ、README、SELF_HOST.md。AGPL-3.0。
+- GitHubの最新公開リリース、2026年6月19日。
+- https://github.com/firecrawl/firecrawl/security/advisories
+- CVE-2026-72905とCVE-2026-72904を含む公開済み勧告。
+- https://docs.firecrawl.dev/ja/contributing/self-host
+- 対応・非対応の機能、要件、セキュリティ、Ollamaに関する注記。
+- https://docs.firecrawl.dev/ja/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- インストール、コマンド、動作する場所、セキュリティ、制限。
+- https://crates.io/crates/firecrawl-local
+- crates.ioのfirecrawl-local
+- バージョン0.1.1、AGPL-3.0、2026年11月19日公開。
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txtの扱いとFirecrawlAgentユーザーエージェントトークン。
+- https://docs.olares.com/use-cases/firecrawl.html
+- ローカルのOllamaによる抽出エラーに関する第三者の注記。
+- [LangChainレビュー](/ja/power-local-llm/langchain-review) — 取得したWebコンテンツを利用できる汎用フレームワーク。
+- [Browser Useレビュー](/ja/power-local-llm/browser-use-review) — AIモデルに実際のブラウザを操作させるライブラリ。
+- [Local LLM Software Directory](/ja/directory) — Firecrawlの項目を含むローカルAIツールの全カタログ。
+- /images/firecrawl-review-hero-zh.webp
+- 希望把网页以干净的Markdown或JSON送入本地或云端LLM流水线的开发者（可通过托管API、自托管Docker栈或Firecrawl Local二进制文件使用）
+- Firecrawl点评：面向LLM流水线的开源网页数据API
+- Firecrawl点评：价格、免费额度与自托管方式
+- Firecrawl（[firecrawl.dev](https://www.firecrawl.dev)，源码位于[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)）是一款网页数据API，可把网站转换为Markdown、HTML、截图或结构化JSON，供LLM应用使用。它入选本地AI目录，是因为据其文档，AGPL-3.0代码可运行在Docker Compose自托管栈中，或作为单一二进制文件Firecrawl Local运行，且依赖LLM的功能可调用Ollama而非云端模型。本点评基于PromptQu
+- Firecrawl可把网站转换为适合LLM的Markdown或JSON。本文整理其文档对AGPL-3.0、Firecrawl Local、自托管、Ollama、价格及云端功能的说明，PromptQuorum未测试。
+- **据Firecrawl（读取于2026年12月23日），其AGPL-3.0网页数据API可把页面以Markdown或JSON返回，方式包括托管服务、Docker Compose栈或Firecrawl Local二进制文件。** PromptQuorum未测试。
+- 部分可以，依据读取于2026年12月23日的Firecrawl文档。Docker Compose栈运行scrape、crawl、map和search等核心路由，并可为依赖LLM的功能使用Ollama或兼容OpenAI的端点；Firecrawl Local是另一个单一二进制文件。Alexandria和若干功能仍在Firecrawl Cloud上。PromptQuorum未测试这些路径。
+- 许可证：据读取于2026年12月23日的GitHub API为AGPL-3.0，GitHub星标超过${ST.zh('firecrawl', 'bare')}
+- 版本：GitHub最新发布版为v2.11.0（2026年6月19日）；标签列表在2026年12月22日达到v2.11.987，最近一次推送在2026年12月23日，因此不适用停更警告
+- 据README的接口：REST API、Python、Node.js、Go、Java、Rust、Ruby、.NET、PHP和Elixir的SDK、一个CLI和一个MCP服务器
+- Firecrawl Local：本机上的单一二进制文件
+- 获取Firecrawl：托管API、Local或Docker Compose
+- 据Firecrawl网站和文档（读取于2026年12月23日），Firecrawl可把网站转换为适合LLM的Markdown或JSON，提供带免费额度的托管服务、Docker Compose栈和Firecrawl Local二进制文件三种用法。
+- Firecrawl替你访问网页，并返回语言模型可以读取的干净文本。据其文档，你可以付费使用托管版，也可以运行自己的副本，提取这一步可由Ollama模型在你的硬件上完成。PromptQuorum只是读取了这些页面，未测试该软件。
+- 据firecrawl.dev/pricing（读取于2026年12月23日）：免费版每月1,000积分，付费版按年付费每月$16起（月付$19）；代码采用AGPL-3.0，可免许可费自托管，但服务器由你自己运行
+- 据Firecrawl自托管指南，Docker Compose栈不含Fire-engine、截图、页面操作、Agent、Interact和Alexandria
+- 据Firecrawl文档，Firecrawl Local是在你的机器上执行scrape、crawl和map的单一二进制文件；除非设置FIRECRAWL_CLOUD=off，搜索和Alexandria会转到Firecrawl Cloud
+- 据Firecrawl文档，支持通过Ollama进行本地模型提取，并建议单独测试该路径；Olares文档称其可能报“Failed to parse URL from /responses”
+- 据自托管指南，自托管API默认无需认证，GitHub列出了一项在v2.11.31修复的严重远程代码执行公告，因此请固定到较新的版本
+- Firecrawl的隐私政策称其服务器位于美国，并称该公司为特拉华州公司
+- **据Firecrawl介绍，它是面向AI智能体的知识基础设施：你发送一个URL或搜索查询，它以LLM可直接使用的格式返回页面内容。** 公司在[firecrawl.dev](https://www.firecrawl.dev)运营托管服务。其首页把[Firecrawl Alexandria](https://alexandria.firecrawl.dev/)描述为数据提供方库，智能体可调用它获取公司备案、法院记录、研究论文等。Alexandria运行在Firecrawl Cloud上；据README，自托管服务器不包含它。Firecrawl的更新日志在不同文章中给出的提供方数量不一致，因此
+- 产品类型：带SDK、CLI和MCP服务器的REST API，既是托管服务，也是可自行运行的源代码
+- 代码仓库：[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)，星标超过${ST.zh('firecrawl', 'bare')}，最近一次推送在2026年12月23日（据读取于2026年12月23日的GitHub API）
+- 许可证：据README，主要为AGPL-3.0，SDK和部分界面组件采用MIT；见[LICENSE文件](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- 公司：隐私政策列出SideGuide Technologies Inc. d/b/a Firecrawl，“registered as a corporation in Delaware”
+- 合规：价格页在安全项下列出SOC 2 Type II，网站也显示SOC 2徽章；PromptQuorum未审计其中任何一项
+- Firecrawl首页声称，在其自己于2026年1月13日运行的1,000个URL基准中覆盖率为96%，P95延迟为3,387毫秒。这些是厂商数据，不是PromptQuorum的测量结果。
+- Firecrawl按一次要读取多少网页内容来划分端点。据其自托管指南，下面前四项在默认自托管栈中提供，其余为Cloud功能。
+- **Scrape** — 获取一个URL，返回Markdown、HTML、元数据或基于模式的JSON；网上托管的PDF和DOCX文件也会被解析
+- **Crawl** — 通过一次请求抓取网站所有可达页面
+- **Search** — 执行网页搜索并返回含完整页面内容的结果
+- **Monitor** — 按计划重新检查页面并报告变化；价格页列出每页每次检查1积分
+- **Interact** — 抓取页面后，用提示词或代码进行点击、跳转和操作（Cloud功能）
+- **Agent** — 描述所需数据，由Firecrawl自主收集（Cloud功能）
+- 据Firecrawl高级抓取指南，其爬虫会读取robots.txt，并应用为用户代理标记FirecrawlAgent编写的规则以及为*编写的规则。某次抓取是否被允许由你自己决定，本点评不作评估。
+- **据Firecrawl文档，自托管的Docker Compose栈涵盖scrape、crawl、map和search核心路由；托管服务在此基础上增加Fire-engine、Alexandria和若干功能。** 仓库的[SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md)、[自托管指南](https://docs.firecrawl.dev/zh/contributing/self-host)和[开源还是云服务](https://docs.firecrawl.dev/zh/contributin
+- 栈：据SELF_HOST.md，Compose运行API和worker、Playwright、Redis、RabbitMQ、PostgreSQL队列和可选的FoundationDB后端；只有API在3002端口对外发布
+- 要求：Git、带Compose v2的Docker和curl；指南称Firecrawl未公布经验证的最低主机配置
+- 版本：指南的快速开始固定为v2.11.162，而仓库的标签列表在2026年12月22日已到v2.11.987；指南建议升级前查看目标版本的docker-compose.yaml
+- 安全：GitHub列出已发布的公告，包括严重远程代码执行问题（CVE-2026-72905，v2.11.31修复）和任意文件读取（CVE-2026-72904，v2.11.32修复），均发布于2026年7月29日；指南还建议使用v2.11.586或更高版本以获得DNS重绑定修复，并在生产环境中保持ALLOW_LOCAL_WEBHOOKS未设置
+- 上线生产前：据SELF_HOST.md，默认API没有认证，Compose文件也未定义持久卷，请先添加认证、TLS、备份和监控
+- 由于代码采用AGPL-3.0许可，在把修改后的副本作为服务提供给他人之前，请与法务团队确认其网络使用条款。
+- Firecrawl Local：本机上的单一二进制文件
+- **据Firecrawl文档，Firecrawl Local是一个单一二进制文件，可在你自己的机器上抓取、爬取和映射网站，无需运行数据库、队列或容器。** 源码在仓库的apps/local中，crates.io列出firecrawl-local 0.1.1，采用AGPL-3.0，发布于2026年11月19日。PromptQuorum未运行它。
+- cargo install firecrawl-local（Rust、C编译器）
+- git clone、.env文件、docker compose up
+- API、worker、Playwright、Redis、RabbitMQ、PostgreSQL
+- 据文档，在你机器上运行的部分：scrape、crawl、map、批量抓取以及PDF和Office解析；需要JavaScript的页面在你已有的Chrome或Chromium中渲染
+- 据文档，转到Firecrawl Cloud的部分：搜索、拒绝你机器的页面和Alexandria；FIRECRAWL_CLOUD=off被记载为不向Firecrawl Cloud发送任何内容，云端调用带有随机安装ID和工具名称
+- 智能体设置：firecrawl-local init会向Claude Code、Claude Desktop、Cursor、Windsurf、Gemini CLI和Codex添加MCP服务器；MCP包需要Node.js 22或更新版本
+- localhost上的API：firecrawl-local serve在3002端口响应Firecrawl v2 API，据文档监听127.0.0.1，本地路由无需API密钥
+- 提示词注入提醒：文档称，读取含隐藏指令页面的智能体可能被引导到内部URL，并建议在浏览不可信网站时用--public-only注册MCP服务器
+- Firecrawl文档列出了限制：json和summary格式被跳过，浏览器操作被忽略，任务保存在内存中，且不提供API的v0和v1路由。
+- 获取Firecrawl：托管API、Local或Docker Compose
+- **Firecrawl没有桌面安装程序：最简单的方式是注册托管API，Firecrawl Local需要Rust工具链，Docker Compose方式则是需要终端的多步骤设置。**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/zh/contributing/self-host)
+- 托管API需要API密钥；README还描述了适用于MCP、CLI和API的无密钥模式，按IP地址每天设有上限。自托管指南建议固定到确切版本，而不是跟踪main分支。
+- **据firecrawl.dev/pricing，Firecrawl托管套餐按积分计价，起步为每月1,000积分的免费版。** 该页面（读取于2026年12月23日）注明“Effective December 21, 2026. Prices in USD.”下面的月价为按年付费价格，括号内为按月付费价格。
+- 据价格页：scrape和crawl每页1积分，map每次调用1积分，monitor每页每次检查1积分，search每10条结果2积分
+- Interact按浏览器分钟计费：纯代码会话2积分，使用提示词的会话7积分；JSON、question和highlight格式在scrape和crawl上每页额外增加4积分
+- 没有返回结果的scrape不收费，返回401、403或429状态的页面同样不收费；404或500等其他错误状态仍收1积分
+- 积分结转仅限Scale（一个月）和Enterprise；按量付费以5美元为单位追加积分，上限为你设定的月度限额；付款通过Stripe处理
+- Firecrawl的条款写道：“We do not provide refunds for any reason on our Services”；用户可以取消，扣费在当前计费周期结束时停止
+- 据Firecrawl，增值税等税费按你的所在地计算，税号并不总是改变金额。PromptQuorum未能确认其他货币的价格表，因此这里所有数字均为美元。
+- Firecrawl适合需要LLM可用格式的网页内容、又不想自己构建爬虫和渲染器的开发者。这是PromptQuorum对文档的解读，不是测试结果。
+- 把网页送入RAG、智能体或微调流水线，需要Markdown或JSON而不是原始HTML
+- 想用一个二进制文件（Firecrawl Local）在自己的机器上抓取和爬取，或能为核心路由运维Docker Compose栈
+- 需要页面操作、Interact或Agent，但不想为托管服务付费
+- 想要双击即用的桌面应用，不使用终端、API密钥或Rust工具链
+- **目录在同一网页抓取类别中还列出一个工具，即无头浏览器引擎Obscura；最接近的点评是使用网页数据的框架。** Firecrawl位于它们的上游：它产出干净文本，框架决定如何处理。
+- [LangChain点评](/zh/power-local-llm/langchain-review)
+- [Pydantic AI点评](/zh/power-local-llm/pydantic-ai-review)
+- [DSPy点评](/zh/power-local-llm/dspy-review)
+- [Browser Use点评](/zh/power-local-llm/browser-use-review)
+- 完整目录（含Firecrawl和Obscura条目）见[Local LLM Software Directory](/zh/directory)。
+- 据读取于2026年12月23日的README，仓库主要采用AGPL-3.0许可，SDK和部分界面组件采用MIT。据Firecrawl文档，托管服务增加了Fire-engine、Alexandria、Agent和Interact，自托管栈不包含这些。
+- 据读取于2026年12月23日的firecrawl.dev/pricing，Free套餐无需银行卡，每月1,000积分；AGPL-3.0代码可免许可费自托管，但服务器费用由你承担。README还描述了按IP地址每天设上限的无密钥模式。
+- 据读取于2026年12月23日的firecrawl.dev/pricing，付费套餐从Hobby的按年付费每月$16（月付$19）到Scale的按年付费每月$599（月付$749），另有定制的Enterprise价格。所有价格均为美元，积分消耗因端点而异。
+- 据读取于2026年12月23日的Firecrawl文档，它是在你自己的机器上执行scrape、crawl和map、并在localhost提供Firecrawl v2 API的单一二进制文件。除非设置FIRECRAWL_CLOUD=off，搜索、Alexandria和拒绝你机器的页面会转到Firecrawl Cloud。PromptQuorum未运行它。
+- 据Firecrawl自托管指南，依赖LLM的提取可使用Ollama或兼容OpenAI的提供方，并建议单独测试该路径。Olares文档称，基于本地Ollama的提取可能报“Failed to parse URL from /responses”。PromptQuorum未运行它。
+- 据Firecrawl的GitHub仓库，有：firecrawl-mcp-server采用MIT许可，面向Claude、Cursor和Windsurf等客户端。Firecrawl Local也可以把自己注册为MCP服务器。
+- 读取于2026年12月23日的自托管指南称，Firecrawl未公布经验证的最低主机配置；该栈运行多个服务，请自行规划容量并测试。
+- 据读取于2026年12月23日的隐私政策，Firecrawl的服务器位于美国，数据在传输中可能经过其他国家。PromptQuorum在政策和条款中未找到关于模型训练的说明。
+- 据读取于2026年12月23日的Firecrawl服务条款，你声明仅在遵守所有适用法律法规的前提下使用服务。PromptQuorum不评估某次抓取是否合法；这不是法律意见。
+- 没有。本点评基于PromptQuorum于2026年12月23日读取的页面：官方网站、文档、GitHub仓库、价格页、隐私政策和条款，而不是实际基准测试。
+- 官方网站；于2026年12月23日读取，用于产品概述和基准声明。
+- 套餐、积分和各操作的积分消耗；页面注明“Effective December 21, 2026”。
+- 公司、数据位置和保留说明；最近修订日期显示为2024年12月26日。
+- https://www.firecrawl.dev/terms-of-service
+- 源码仓库、README和SELF_HOST.md；AGPL-3.0。
+- https://github.com/firecrawl/firecrawl/security/advisories
+- 已发布的公告，包括CVE-2026-72905和CVE-2026-72904。
+- https://docs.firecrawl.dev/zh/contributing/self-host
+- 支持与不支持的功能、要求、安全以及Ollama说明。
+- https://docs.firecrawl.dev/zh/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- https://crates.io/crates/firecrawl-local
+- crates.io上的firecrawl-local
+- 版本0.1.1，AGPL-3.0，发布于2026年11月19日。
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txt行为和FirecrawlAgent用户代理标记。
+- https://docs.olares.com/use-cases/firecrawl.html
+- [LangChain点评](/zh/power-local-llm/langchain-review) — 可使用抓取到的网页内容的通用框架。
+- [Pydantic AI点评](/zh/power-local-llm/pydantic-ai-review) — 可在工具和数据API之上构建的类型安全智能体框架。
+- [Browser Use点评](/zh/power-local-llm/browser-use-review) — 让AI模型操作真实浏览器的库。
+- /images/firecrawl-review-hero-pt.webp
+- Desenvolvedores que querem enviar páginas da web a um pipeline de LLM local ou na nuvem como Markdown ou JSON limpo, por uma API hospedada, uma pilha Docker auto-hospedada ou o binário Firecrawl Local
+- Resenha do Firecrawl: API open source de dados da web para LLMs
+- Resenha do Firecrawl: o que é, preços e auto-hospedagem
+- O Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), código-fonte em [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) é uma API de dados da web que transforma sites em Markdown, HTML, capturas de tela ou JSON estruturado para aplicações com LLMs. Ele está num diretório d
+- O Firecrawl converte sites em Markdown ou JSON para LLMs. O que a documentação diz sobre AGPL-3.0, Firecrawl Local, auto-hospedagem, Ollama e preços.
+- **Segundo o Firecrawl (lido em 23 de dezembro de 2026), sua API de dados da web AGPL-3.0 devolve páginas como Markdown ou JSON, por um serviço hospedado, uma pilha Docker Compose ou o binário Firecrawl Local.** O PromptQuorum não a testou.
+- O Firecrawl pode rodar no meu próprio hardware?
+- Em parte, segundo a documentação do Firecrawl lida em 23 de dezembro de 2026. A pilha Docker Compose executa as rotas principais de scrape, crawl, map e search e pode usar o Ollama ou um endpoint compatível com a OpenAI nos recursos que dependem de LLM; o Firecrawl Local é um binário único à parte. 
+- Licença: AGPL-3.0 segundo a API do GitHub (lida em 23 de dezembro de 2026), com mais de ${ST.pt('firecrawl', 'bare')} estrelas no GitHub
+- Versões: a última versão publicada no GitHub é a v2.11.0 (19 de junho de 2026); a lista de tags chegou à v2.11.987 em 22 de dezembro de 2026 e o último push foi em 23 de dezembro de 2026, então não se aplica aviso de projeto parado
+- Interfaces segundo o README: API REST, SDKs para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP e Elixir, uma CLI e um servidor MCP
+- O que dá para fazer com o Firecrawl?
+- Firecrawl auto-hospedado e hospedado
+- Firecrawl Local: um binário na sua máquina
+- Como obter o Firecrawl: API hospedada, Local ou Docker Compose
+- Segundo o site e a documentação do Firecrawl (lidos em 23 de dezembro de 2026), o Firecrawl converte sites em Markdown ou JSON prontos para LLMs e é oferecido como serviço hospedado com plano gratuito, como pilha Docker Compose ou como o binário Firecrawl Local.
+- O Firecrawl visita páginas da web por você e devolve um texto limpo que um modelo de linguagem consegue ler. Segundo a documentação, você pode pagar pela versão hospedada ou rodar sua própria cópia, e um modelo do Ollama pode cuidar da etapa de extração no seu hardware. O PromptQuorum leu essas pági
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026): um plano gratuito de 1.000 créditos por mês e planos pagos a partir de US$ 16 por mês no pagamento anual (US$ 19 no mensal); o código pode ser auto-hospedado sem taxa de licença sob a AGPL-3.0, mas os servidores ficam por sua conta
+- Segundo o guia de auto-hospedagem do Firecrawl, a pilha Docker Compose deixa de fora Fire-engine, capturas de tela, ações de página, Agent, Interact e Alexandria
+- Segundo a documentação do Firecrawl, o Firecrawl Local é um binário único que faz scrape, crawl e map na sua máquina; a busca e o Alexandria vão para o Firecrawl Cloud, a menos que você defina FIRECRAWL_CLOUD=off
+- A extração com modelo local via Ollama é compatível segundo a documentação do Firecrawl, que orienta testar esse caminho separadamente; a documentação do Olares diz que ela pode falhar com "Failed to parse URL from /responses"
+- Segundo o guia de auto-hospedagem, a API auto-hospedada vem sem autenticação por padrão, e o GitHub lista um aviso crítico de execução remota de código corrigido na v2.11.31, então fixe uma versão atual
+- A política de privacidade do Firecrawl diz que seus servidores ficam nos Estados Unidos e descreve a empresa como uma corporação de Delaware
+- **Segundo o Firecrawl, ele é infraestrutura de conhecimento para agentes de IA: você envia uma URL ou uma consulta de busca e ele devolve o conteúdo da página num formato que um LLM pode usar direto.** A empresa opera o serviço hospedado em [firecrawl.dev](https://www.firecrawl.dev). A página inicia
+- Tipo de produto: uma API REST com SDKs, CLI e servidor MCP, oferecida como serviço hospedado e como código-fonte que você pode executar por conta própria
+- Repositório: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), mais de ${ST.pt('firecrawl', 'bare')} estrelas e último push em 23 de dezembro de 2026, segundo a API do GitHub (lida em 23 de dezembro de 2026)
+- Licença: segundo o README, principalmente AGPL-3.0, com os SDKs e alguns componentes de interface sob MIT; veja o [arquivo LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Empresa: a política de privacidade cita a SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"
+- Conformidade: a página de preços lista SOC 2 Type II em segurança e o site exibe um selo SOC 2; o PromptQuorum não auditou essas menções
+- A página inicial do Firecrawl afirma cobertura de 96% no próprio benchmark de 1.000 URLs rodado em 13 de janeiro de 2026 e latência P95 de 3.387 ms. São números do fabricante, não medições do PromptQuorum.
+- O que dá para fazer com o Firecrawl?
+- O Firecrawl agrupa seus endpoints conforme quanto da web você quer ler de uma vez. Segundo o guia de auto-hospedagem, os quatro primeiros abaixo estão na pilha auto-hospedada padrão; os demais são recursos do Cloud.
+- **Scrape** — busca uma URL e devolve Markdown, HTML, metadados ou JSON baseado em esquema; PDFs e arquivos DOCX hospedados na web também são analisados
+- **Crawl** — faz scrape de todas as páginas alcançáveis de um site com uma única requisição
+- **Map** — lista as URLs de um site sem fazer scrape do conteúdo
+- **Search** — executa uma busca na web e devolve resultados com o conteúdo completo da página
+- **Monitor** — verifica a página de novo em intervalos e informa mudanças; a página de preços indica 1 crédito por página e por verificação
+- **Interact** — faz scrape de uma página e depois clica, navega e a opera com prompts ou código (recurso do Cloud)
+- **Agent** — você descreve os dados de que precisa e o Firecrawl os reúne de forma autônoma (recurso do Cloud)
+- Segundo o guia de scraping avançado do Firecrawl, o rastreador lê o robots.txt e aplica as regras escritas para o token de user-agent FirecrawlAgent e as escritas para *. Se um scrape específico é permitido é uma decisão sua; esta resenha não a avalia.
+- Firecrawl auto-hospedado e hospedado
+- **Segundo a documentação do Firecrawl, a pilha Docker Compose auto-hospedada cobre as rotas principais de scrape, crawl, map e search; o serviço hospedado acrescenta Fire-engine, Alexandria e vários recursos.** O [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) do reposi
+- Não incluído; Fire-engine à parte
+- Não incluídos; rodam no Firecrawl Cloud
+- Sim, preço por ferramenta
+- Conecte o Ollama ou provedor compatível com a OpenAI
+- Segurança, uptime e atualizações por sua conta
+- Pilha: segundo o SELF_HOST.md, o Compose executa a API e os workers, Playwright, Redis, RabbitMQ, uma fila PostgreSQL e um backend FoundationDB opcional; só a API é publicada, na porta 3002
+- Requisitos: Git, Docker com Compose v2 e curl; o guia diz que o Firecrawl não publica um tamanho mínimo de host verificado
+- Versão: o início rápido do guia fixa a v2.11.162, enquanto a lista de tags do repositório chegou à v2.11.987 em 22 de dezembro de 2026; o guia recomenda revisar o docker-compose.yaml da versão de destino antes de atualizar
+- Segurança: o GitHub lista avisos publicados sobre uma execução remota de código crítica (CVE-2026-72905, corrigida na v2.11.31) e uma leitura arbitrária de arquivos (CVE-2026-72904, corrigida na v2.11.32), ambos publicados em 29 de julho de 2026; o guia também recomenda a v2.11.586 ou posterior por 
+- Antes da produção: segundo o SELF_HOST.md, a API padrão não tem autenticação e o arquivo Compose não define volumes persistentes, então adicione antes autenticação, TLS, backups e monitoramento
+- Como o código é licenciado sob a AGPL-3.0, confira com seu jurídico as condições de uso em rede antes de oferecer uma cópia modificada a terceiros como serviço.
+- Firecrawl Local: um binário na sua máquina
+- **Segundo a documentação do Firecrawl, o Firecrawl Local é um binário que faz scrape, crawl e map de sites a partir da sua própria máquina, sem banco de dados, fila ou contêiner para operar.** O código está em apps/local do repositório, e o crates.io lista o firecrawl-local 0.1.1 sob AGPL-3.0, publi
+- cargo install firecrawl-local (Rust, compilador C)
+- git clone, arquivo .env, docker compose up
+- Um binário, sem banco nem fila
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Vai para o Firecrawl Cloud
+- Ollama ou provedor compatível com a OpenAI
+- Exigem Chrome na sua máquina
+- Em memória, terminam após uma hora
+- Fila apoiada em PostgreSQL
+- Roda na sua máquina, segundo a documentação: scrape, crawl, map, batch scrape e análise de PDF e arquivos do Office; páginas que precisam de JavaScript são renderizadas no Chrome ou Chromium que você já tem
+- Vai para o Firecrawl Cloud, segundo a documentação: busca, páginas que recusam a sua máquina e Alexandria; FIRECRAWL_CLOUD=off está documentado como o modo em que nada é enviado ao Firecrawl Cloud, e as chamadas ao Cloud levam um ID de instalação aleatório e o nome da ferramenta
+- Configuração do agente: firecrawl-local init adiciona um servidor MCP ao Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI e Codex; o pacote MCP exige Node.js 22 ou mais novo
+- API em localhost: firecrawl-local serve responde a API v2 do Firecrawl na porta 3002 e, segundo a documentação, escuta em 127.0.0.1 e dispensa chave de API nas rotas locais
+- Cuidado com prompt injection: a documentação diz que um agente que lê uma página com instruções ocultas pode ser levado a uma URL interna e sugere registrar o servidor MCP com --public-only se ele navegar por sites em que você não confia
+- A documentação do Firecrawl lista os limites: os formatos json e summary são ignorados, as ações do navegador são ignoradas, os jobs ficam em memória e as rotas v0 e v1 da API não são servidas.
+- Como obter o Firecrawl: API hospedada, Local ou Docker Compose
+- **O Firecrawl não tem instalador para desktop: o caminho mais fácil é se cadastrar na API hospedada, o Firecrawl Local exige uma toolchain de Rust e o caminho com Docker Compose é uma configuração em várias etapas que precisa de terminal.**
+- Documentação do Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- A API hospedada exige uma chave de API; o README também descreve um modo sem chave para MCP, CLI e API, limitado por endereço IP por dia. O guia de auto-hospedagem recomenda fixar uma versão exata em vez de acompanhar a branch main.
+- **Segundo firecrawl.dev/pricing, os planos hospedados do Firecrawl são cobrados em créditos, começando por um plano gratuito de 1.000 créditos por mês.** A página (lida em 23 de dezembro de 2026) informa "Effective December 21, 2026. Prices in USD." Os preços mensais abaixo valem para pagamento anua
+- US$ 16/mês (US$ 19 no mensal)
+- 15.000 créditos, 5 simultâneas
+- US$ 83/mês (US$ 99 no mensal)
+- US$ 333/mês (US$ 399 no mensal)
+- US$ 599/mês (US$ 749 no mensal)
+- Segundo a página de preços: scrape e crawl custam 1 crédito por página, map 1 crédito por chamada, monitor 1 crédito por página e por verificação e search 2 créditos por 10 resultados
+- O Interact é cobrado por minuto de navegador: 2 créditos em sessões só com código e 7 quando a sessão usa um prompt; os formatos JSON, question e highlight somam 4 créditos por página em scrape e crawl
+- Um scrape sem resultado sai de graça, assim como uma página que responde com status 401, 403 ou 429; outros status de erro, como 404 ou 500, ainda custam 1 crédito
+- Os créditos acumulam só no Scale (um mês) e no Enterprise; o pagamento por uso adiciona créditos em passos de 5 dólares até um limite mensal que você define; os pagamentos passam pelo Stripe
+- Os termos do Firecrawl dizem: "We do not provide refunds for any reason on our Services"; os usuários podem cancelar e as cobranças terminam ao fim do período de cobrança em curso
+- Segundo o Firecrawl, impostos como o IVA são calculados pela sua localização, e um número fiscal nem sempre muda o valor. O PromptQuorum não conseguiu confirmar uma tabela de preços em outra moeda, então todos os valores estão em dólares americanos.
+- O Firecrawl serve a desenvolvedores que precisam de conteúdo da web num formato pronto para LLMs e preferem não construir o próprio rastreador e renderizador. É a leitura que o PromptQuorum faz da documentação, não um resultado de teste.
+- Quer fazer scrape e crawl na sua própria máquina com um binário (Firecrawl Local) ou consegue operar uma pilha Docker Compose para as rotas principais
+- Precisa de ações de página, Interact ou Agent sem pagar pelo serviço hospedado
+- Quer um aplicativo de desktop de duplo clique, sem terminal, chave de API ou toolchain de Rust
+- **O diretório lista só mais uma ferramenta na mesma categoria de web scraping, o motor de navegador headless Obscura; as resenhas mais próximas são de frameworks que consomem dados da web.** O Firecrawl fica antes deles: ele produz o texto limpo e um framework decide o que fazer com ele.
+- Framework geral para aplicações com LLMs
+- [Resenha do LangChain](/pt/power-local-llm/langchain-review)
+- Framework de agentes com tipagem segura sobre Pydantic
+- [Resenha do Pydantic AI](/pt/power-local-llm/pydantic-ai-review)
+- Programar, não promptar, pipelines de modelos de linguagem
+- [Resenha do DSPy](/pt/power-local-llm/dspy-review)
+- Deixa um modelo de IA conduzir um navegador real
+- [Resenha do Browser Use](/pt/power-local-llm/browser-use-review)
+- Veja o [Local LLM Software Directory](/pt/directory) para o catálogo completo, com as entradas do Firecrawl e do Obscura.
+- O Firecrawl é open source?
+- Segundo o README (lido em 23 de dezembro de 2026), o repositório é licenciado principalmente sob AGPL-3.0, com os SDKs e alguns componentes de interface sob MIT. Segundo a documentação do Firecrawl, o serviço hospedado acrescenta Fire-engine, Alexandria, Agent e Interact, que a pilha auto-hospedada 
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026), o plano Free dá 1.000 créditos por mês sem cartão, e o código AGPL-3.0 pode ser auto-hospedado sem taxa de licença, embora seus próprios servidores fiquem por sua conta. O README também descreve um modo sem chave limitado por endereço I
+- Quanto custa o Firecrawl?
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026), os planos pagos vão de US$ 16 por mês no pagamento anual (US$ 19 no mensal) no Hobby a US$ 599 por mês no pagamento anual (US$ 749 no mensal) no Scale, mais preço sob medida no Enterprise. Todos os preços estão em dólares americanos e o
+- O que é o Firecrawl Local?
+- Segundo a documentação do Firecrawl (lida em 23 de dezembro de 2026), é um binário que faz scrape, crawl e map a partir da sua máquina e serve a API v2 do Firecrawl em localhost. Busca, Alexandria e páginas que recusam a sua máquina vão para o Firecrawl Cloud, a menos que FIRECRAWL_CLOUD=off. O Prom
+- Segundo o guia de auto-hospedagem do Firecrawl, a extração baseada em LLM pode usar o Ollama ou um provedor compatível com a OpenAI, e você deve testar esse caminho separadamente. A documentação do Olares diz que a extração local com Ollama pode falhar com "Failed to parse URL from /responses". O Pr
+- Segundo o repositório do Firecrawl no GitHub, sim: o firecrawl-mcp-server é licenciado sob MIT e mira clientes como Claude, Cursor e Windsurf. O Firecrawl Local também pode se registrar como servidor MCP.
+- O guia de auto-hospedagem (lido em 23 de dezembro de 2026) diz que o Firecrawl não publica um tamanho mínimo de host verificado; a pilha executa vários serviços, então planeje a capacidade e teste.
+- Segundo a política de privacidade (lida em 23 de dezembro de 2026), os servidores do Firecrawl ficam nos Estados Unidos e os dados podem passar por outros países em trânsito. A política e os termos lidos pelo PromptQuorum não trazem menção a treinamento de modelos.
+- Quem responde pelo que eu extraio?
+- Segundo os termos de serviço do Firecrawl (lidos em 23 de dezembro de 2026), você declara que usará os serviços somente em conformidade com todas as leis e regulamentos aplicáveis. O PromptQuorum não avalia se um scrape específico é lícito; isto não é aconselhamento jurídico.
+- Não. Esta resenha se baseia em páginas que o PromptQuorum leu em 23 de dezembro de 2026: o site oficial, a documentação, o repositório do GitHub, a página de preços, a política de privacidade e os termos, e não em benchmarks próprios.
+- Site oficial; lido em 23 de dezembro de 2026 para a visão geral do produto e as alegações de benchmark.
+- Planos, créditos e custo em créditos por operação; a página informa "Effective December 21, 2026".
+- Empresa, localização dos dados e retenção; última revisão exibida: 26 de dezembro de 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Termos de serviço do Firecrawl
+- Termos de reembolso, conformidade e lei aplicável.
+- Repositório de código-fonte, README e SELF_HOST.md; AGPL-3.0.
+- Última versão publicada no GitHub, 19 de junho de 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avisos de segurança do Firecrawl
+- Avisos publicados, incluindo CVE-2026-72905 e CVE-2026-72904.
+- Recursos compatíveis e não compatíveis, requisitos, segurança e nota sobre o Ollama.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open source ou Firecrawl Cloud
+- Comparação de capacidades entre auto-hospedagem e Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentação do Firecrawl Local
+- Instalação, comandos, o que roda onde, segurança e limites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local no crates.io
+- Versão 0.1.1, AGPL-3.0, publicada em 19 de novembro de 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guia de scraping avançado do Firecrawl
+- Comportamento do robots.txt e o token de user-agent FirecrawlAgent.
+- Servidor MCP oficial, licenciado sob MIT.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Nota de terceiros sobre erros na extração local com Ollama.
+- [Resenha do LangChain](/pt/power-local-llm/langchain-review) — um framework geral que pode consumir conteúdo da web extraído.
+- [Resenha do Pydantic AI](/pt/power-local-llm/pydantic-ai-review) — um framework de agentes com tipagem segura para construir sobre APIs de ferramentas e dados.
+- [Resenha do Browser Use](/pt/power-local-llm/browser-use-review) — uma biblioteca que deixa um modelo de IA conduzir um navegador real.
+- /images/firecrawl-review-hero-ar.webp
+- المطورون الذين يريدون تغذية مسار LLM محلي أو سحابي بصفحات الويب على شكل Markdown أو JSON نظيف، عبر واجهة API مستضافة أو حزمة Docker مستضافة ذاتيًا أو الملف التنفيذي Firecrawl Local
+- مراجعة Firecrawl: الأسعار والاستضافة الذاتية وOllama
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev)، والشيفرة المصدرية على [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) هي واجهة API لبيانات الويب تحوّل المواقع إلى Markdown أو HTML أو لقطات شاشة أو JSON منظم لتطبيقات LLM. تستحق مكانًا في دليل للذكاء الاصطناعي المحلي ل
+- Firecrawl تحوّل المواقع إلى Markdown أو JSON لـ LLM. ما تقوله وثائقها عن AGPL-3.0 وFirecrawl Local والاستضافة الذاتية وOllama والأسعار.
+- **وفقًا لـ Firecrawl (قُرئ في 23 ديسمبر 2026)، تعيد واجهة بيانات الويب الخاصة بها بترخيص AGPL-3.0 الصفحات بصيغة Markdown أو JSON، عبر خدمة مستضافة أو حزمة Docker Compose أو الملف التنفيذي Firecrawl Local.** لم يختبرها PromptQuorum.
+- هل يمكن تشغيل Firecrawl على عتادي الخاص؟
+- جزئيًا، بحسب وثائق Firecrawl التي قُرئت في 23 ديسمبر 2026. تشغّل حزمة Docker Compose المسارات الأساسية scrape وcrawl وmap وsearch ويمكنها استخدام Ollama أو نقطة وصول متوافقة مع OpenAI للميزات المعتمدة على LLM، أما Firecrawl Local فملف تنفيذي واحد منفصل. وتبقى Alexandria وعدة ميزات على Firecrawl Clou
+- الترخيص: AGPL-3.0 بحسب واجهة GitHub API التي قُرئت في 23 ديسمبر 2026، مع أكثر من ${ST.ar('firecrawl', 'bare')} نجمة على GitHub
+- الإصدارات: آخر إصدار منشور على GitHub هو v2.11.0 (19 يونيو 2026)؛ وبلغت قائمة الوسوم v2.11.987 في 22 ديسمبر 2026 وكان آخر push في 23 ديسمبر 2026، لذا لا ينطبق تحذير المشروع غير النشط
+- الواجهات بحسب README: REST API وحزم SDK لـ Python وNode.js وGo وJava وRust وRuby و.NET وPHP وElixir، وأداة CLI، وخادم MCP
+- Firecrawl Local: ملف تنفيذي واحد على جهازك
+- الحصول على Firecrawl: واجهة API مستضافة أو Local أو Docker Compose
+- وفقًا لموقع Firecrawl ووثائقها (قُرئت في 23 ديسمبر 2026)، تحوّل Firecrawl المواقع إلى Markdown أو JSON جاهز لـ LLM، وتُقدَّم كخدمة مستضافة بخطة مجانية أو كحزمة Docker Compose أو كملف Firecrawl Local التنفيذي.
+- تزور Firecrawl صفحات الويب نيابة عنك وتعيد نصًا نظيفًا يستطيع نموذج لغوي قراءته. بحسب وثائقها، يمكنك دفع ثمن النسخة المستضافة أو تشغيل نسختك الخاصة، ويمكن لنموذج Ollama أن يتولى خطوة الاستخراج على عتادك. قرأ PromptQuorum هذه الصفحات ولم يختبر البرنامج.
+- بحسب firecrawl.dev/pricing (قُرئت في 23 ديسمبر 2026): خطة مجانية بـ 1,000 رصيد شهريًا وخطط مدفوعة من 16 دولارًا شهريًا بالدفع السنوي (19 دولارًا بالدفع الشهري)؛ والشيفرة بترخيص AGPL-3.0 يمكن استضافتها ذاتيًا دون رسوم ترخيص، لكن الخوادم عليك
+- بحسب دليل الاستضافة الذاتية لدى Firecrawl، تستثني حزمة Docker Compose كلًا من Fire-engine ولقطات الشاشة وإجراءات الصفحة وAgent وInteract وAlexandria
+- بحسب وثائق Firecrawl، Firecrawl Local ملف تنفيذي واحد يجري scrape وcrawl وmap على جهازك؛ أما البحث وAlexandria فتذهبان إلى Firecrawl Cloud ما لم تضبط FIRECRAWL_CLOUD=off
+- الاستخراج بنموذج محلي عبر Ollama مدعوم بحسب وثائق Firecrawl التي تنصح باختبار هذا المسار على حدة؛ وتقول وثائق Olares إنه قد يفشل برسالة "Failed to parse URL from /responses"
+- بحسب دليل الاستضافة الذاتية، واجهة API المستضافة ذاتيًا غير موثَّقة افتراضيًا، ويسرد GitHub تنبيهًا حرجًا لتنفيذ الشيفرة عن بُعد صُحّح في v2.11.31، فثبّت إصدارًا حديثًا
+- تذكر سياسة الخصوصية لدى Firecrawl أن خوادمها في الولايات المتحدة وتصف الشركة بأنها شركة مسجلة في ولاية ديلاوير
+- **بحسب Firecrawl، هي بنية تحتية للمعرفة لوكلاء الذكاء الاصطناعي: ترسل إليها عنوان URL أو استعلام بحث فتعيد محتوى الصفحة بصيغة يستطيع LLM استخدامها مباشرة.** تشغّل الشركة الخدمة المستضافة على [firecrawl.dev](https://www.firecrawl.dev). تصف صفحتها الرئيسية [Firecrawl Alexandria](https://alexandria.fir
+- نوع المنتج: واجهة REST API مع حزم SDK وأداة CLI وخادم MCP، تُقدَّم كخدمة مستضافة وكشيفرة مصدرية يمكنك تشغيلها بنفسك
+- المستودع: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)، أكثر من ${ST.ar('firecrawl', 'bare')} نجمة وآخر push في 23 ديسمبر 2026، بحسب GitHub API التي قُرئت في 23 ديسمبر 2026
+- الترخيص: بحسب README، AGPL-3.0 في الأساس، مع حزم SDK وبعض مكونات الواجهة بترخيص MIT؛ انظر [ملف LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- الشركة: تذكر سياسة الخصوصية SideGuide Technologies Inc. d/b/a Firecrawl، "registered as a corporation in Delaware"
+- الامتثال: تسرد صفحة الأسعار SOC 2 Type II ضمن الأمان ويعرض الموقع شارة SOC 2؛ ولم يدقق PromptQuorum في هاتين الإشارتين
+- تزعم الصفحة الرئيسية لـ Firecrawl تغطية بنسبة 96% في اختبارها الخاص لـ 1,000 عنوان URL أُجري في 13 يناير 2026 وزمن استجابة P95 قدره 3,387 مللي ثانية. هذه أرقام من الشركة المصنّعة وليست قياسات من PromptQuorum.
+- تجمع Firecrawl نقاط الوصول بحسب مقدار الويب الذي تريد قراءته دفعة واحدة. بحسب دليل الاستضافة الذاتية، الأربعة الأولى أدناه ضمن الحزمة المستضافة ذاتيًا افتراضيًا، والبقية ميزات Cloud.
+- **Scrape** — يجلب عنوان URL واحدًا ويعيد Markdown أو HTML أو بيانات وصفية أو JSON قائمًا على مخطط؛ كما تُحلَّل ملفات PDF وDOCX المستضافة على الويب
+- **Crawl** — يجري scrape لكل الصفحات القابلة للوصول في موقع بطلب واحد
+- **Map** — يسرد عناوين URL في موقع دون جلب محتواها
+- **Search** — يجري بحثًا على الويب ويعيد النتائج مع محتوى الصفحة كاملًا
+- **Monitor** — يعيد فحص صفحة وفق جدول ويبلّغ عن التغييرات؛ وتذكر صفحة الأسعار رصيدًا واحدًا لكل صفحة في كل فحص
+- **Interact** — يجلب صفحة ثم ينقر ويتنقل ويشغّلها بالأوامر النصية أو الشيفرة (ميزة Cloud)
+- **Agent** — تصف البيانات التي تحتاجها فتجمعها Firecrawl بشكل مستقل (ميزة Cloud)
+- بحسب دليل الاستخراج المتقدم لدى Firecrawl، يقرأ زاحفها robots.txt ويطبّق القواعد المكتوبة لرمز وكيل المستخدم FirecrawlAgent والمكتوبة لـ *. وكون عملية scrape معينة مسموحة قرارك أنت، ولا تقيّمه هذه المراجعة.
+- **بحسب وثائق Firecrawl، تغطي حزمة Docker Compose المستضافة ذاتيًا المسارات الأساسية scrape وcrawl وmap وsearch؛ وتضيف الخدمة المستضافة Fire-engine وAlexandria وعدة ميزات.** يوضح كل من [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) في المستودع و[دليل الاستضافة الذاتية](
+- غير مضمَّن؛ شغّل Fire-engine على حدة
+- ليست في الحزمة الافتراضية
+- غير مضمّنين؛ يعملون على Firecrawl Cloud
+- الأمان والجاهزية والتحديثات عليك
+- الحزمة: بحسب SELF_HOST.md يشغّل Compose واجهة API والعمال وPlaywright وRedis وRabbitMQ وطابور PostgreSQL وخلفية FoundationDB اختيارية؛ وتُنشر واجهة API وحدها على المنفذ 3002
+- المتطلبات: Git وDocker مع Compose v2 وcurl؛ ويقول الدليل إن Firecrawl لا تنشر حدًا أدنى مثبتًا لحجم المضيف
+- الإصدار: يثبّت البدء السريع في الدليل v2.11.162، بينما بلغت قائمة وسوم المستودع v2.11.987 في 22 ديسمبر 2026؛ وينصح الدليل بمراجعة docker-compose.yaml للإصدار المستهدف قبل الترقية
+- الأمان: يسرد GitHub تنبيهات منشورة عن ثغرة حرجة لتنفيذ الشيفرة عن بُعد (CVE-2026-72905، صُحّحت في v2.11.31) وقراءة ملفات عشوائية (CVE-2026-72904، صُحّحت في v2.11.32)، نُشر كلاهما في 29 يوليو 2026؛ كما ينصح الدليل باستخدام v2.11.586 أو أحدث لإصلاح DNS rebinding وبترك ALLOW_LOCAL_WEBHOOKS غير مضبوط في
+- قبل الإنتاج: بحسب SELF_HOST.md لا تحتوي واجهة API الافتراضية على مصادقة ولا يعرّف ملف Compose مجلدات دائمة، فأضف أولًا المصادقة وTLS والنسخ الاحتياطي والمراقبة
+- لأن الشيفرة بترخيص AGPL-3.0، راجع مع فريقك القانوني شروط استخدامها عبر الشبكة قبل تقديم نسخة معدّلة للآخرين كخدمة.
+- Firecrawl Local: ملف تنفيذي واحد على جهازك
+- **بحسب وثائق Firecrawl، Firecrawl Local ملف تنفيذي واحد يجري scrape وcrawl وmap للمواقع من جهازك، دون قاعدة بيانات أو طابور أو حاوية لتشغيلها.** الشيفرة في apps/local من المستودع، ويسرد crates.io الحزمة firecrawl-local 0.1.1 بترخيص AGPL-3.0، نُشرت في 19 نوفمبر 2026. لم يشغّلها PromptQuorum.
+- cargo install firecrawl-local (Rust ومترجم C)
+- git clone وملف .env وdocker compose up
+- ملف واحد، دون قاعدة بيانات أو طابور
+- API وعمال وPlaywright وRedis وRabbitMQ وPostgreSQL
+- Ollama أو مزود متوافق مع OpenAI
+- ليست في الحزمة الافتراضية
+- في الذاكرة وتنتهي بعد ساعة
+- طابور قائم على PostgreSQL
+- يعمل على جهازك بحسب الوثائق: scrape وcrawl وmap وbatch scrape وتحليل PDF وملفات Office؛ وتُعرض الصفحات التي تحتاج JavaScript في Chrome أو Chromium الموجود لديك
+- يذهب إلى Firecrawl Cloud بحسب الوثائق: البحث والصفحات التي ترفض جهازك وAlexandria؛ وFIRECRAWL_CLOUD=off موثَّق بأنه الوضع الذي لا يُرسَل فيه شيء إلى Firecrawl Cloud، وتحمل نداءات Cloud معرّف تثبيت عشوائيًا واسم الأداة
+- إعداد الوكيل: يضيف firecrawl-local init خادم MCP إلى Claude Code وClaude Desktop وCursor وWindsurf وGemini CLI وCodex؛ وتحتاج حزمة MCP إلى Node.js 22 أو أحدث
+- واجهة API على localhost: يجيب firecrawl-local serve عن واجهة Firecrawl v2 API على المنفذ 3002 ويستمع بحسب الوثائق على 127.0.0.1 دون مفتاح API للمسارات المحلية
+- تنبيه حقن الأوامر: تقول الوثائق إن وكيلًا يقرأ صفحة بتعليمات مخفية قد يُوجَّه إلى عنوان URL داخلي، وتقترح تسجيل خادم MCP باستخدام --public-only إذا كان يتصفح مواقع لا تثق بها
+- تسرد وثائق Firecrawl الحدود: تُتخطى صيغتا json وsummary، وتُتجاهل إجراءات المتصفح، وتبقى المهام في الذاكرة، ولا تُقدَّم مسارات API v0 وv1.
+- الحصول على Firecrawl: واجهة API مستضافة أو Local أو Docker Compose
+- **ليس لدى Firecrawl مثبّت لسطح المكتب: أسهل طريق هو التسجيل في واجهة API المستضافة، ويحتاج Firecrawl Local إلى سلسلة أدوات Rust، أما مسار Docker Compose فإعداد متعدد الخطوات يتطلب طرفية.**
+- الموقع والتسجيل في واجهة API المستضافة
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- تتطلب واجهة API المستضافة مفتاح API؛ ويصف README أيضًا وضعًا دون مفتاح عبر MCP وCLI وAPI بحد أقصى لكل عنوان IP في اليوم. وينصح دليل الاستضافة الذاتية بتثبيت إصدار محدد بدل تتبع فرع main.
+- **بحسب firecrawl.dev/pricing، تُسعَّر خطط Firecrawl المستضافة بالأرصدة، وتبدأ بخطة مجانية من 1,000 رصيد شهريًا.** تذكر الصفحة (قُرئت في 23 ديسمبر 2026) "Effective December 21, 2026. Prices in USD." الأسعار الشهرية أدناه بالدفع السنوي، وسعر الدفع الشهري بين قوسين.
+- 1,000,000 رصيد، 100 متزامنة
+- بحسب صفحة الأسعار: تكلّف scrape وcrawl رصيدًا واحدًا للصفحة، وmap رصيدًا واحدًا للنداء، وmonitor رصيدًا واحدًا للصفحة في كل فحص، وsearch رصيدين لكل 10 نتائج
+- يُحاسَب Interact بدقيقة المتصفح: رصيدان للجلسات بالشيفرة فقط و7 أرصدة عندما تستخدم الجلسة أمرًا نصيًا؛ وتضيف صيغ JSON وquestion وhighlight 4 أرصدة للصفحة في scrape وcrawl
+- عملية scrape التي لا تعيد نتيجة مجانية، وكذلك صفحة تردّ بالحالة 401 أو 403 أو 429؛ أما حالات الخطأ الأخرى مثل 404 أو 500 فتكلّف رصيدًا واحدًا
+- ترحَّل الأرصدة في خطة Scale فقط (لمدة شهر) وفي Enterprise؛ ويضيف الدفع حسب الاستخدام أرصدة بخطوات قدرها 5 دولارات حتى حد شهري تحدده أنت؛ وتمر المدفوعات عبر Stripe
+- تقول شروط Firecrawl: "We do not provide refunds for any reason on our Services"؛ ويمكن للمستخدمين الإلغاء وتتوقف الرسوم في نهاية فترة الفوترة الحالية
+- تقول Firecrawl إن الضرائب مثل VAT تُحسب بحسب موقعك، وإن الرقم الضريبي لا يغيّر المبلغ دائمًا. لم يستطع PromptQuorum تأكيد قائمة أسعار بعملة أخرى، لذا جميع الأرقام هنا بالدولار الأمريكي.
+- تناسب Firecrawl المطورين الذين يحتاجون محتوى ويب بصيغة جاهزة لـ LLM ويفضّلون عدم بناء زاحف ومحرك عرض خاصين بهم. هذه قراءة PromptQuorum للوثائق وليست نتيجة اختبار.
+- تريد إجراء scrape وcrawl على جهازك بملف تنفيذي واحد (Firecrawl Local) أو تستطيع تشغيل حزمة Docker Compose للمسارات الأساسية
+- تحتاج إجراءات الصفحة أو Interact أو Agent دون دفع ثمن الخدمة المستضافة
+- تريد تطبيق سطح مكتب بنقرة مزدوجة دون طرفية أو مفتاح API أو سلسلة أدوات Rust
+- لا تستطيع قبول جهة معالجة مقرها الولايات المتحدة للمحتوى المستخرج في الخطة المستضافة
+- **يسرد الدليل أداة واحدة أخرى في فئة استخراج الويب نفسها هي محرك المتصفح بلا واجهة Obscura؛ وأقرب المراجعات هي لأطر عمل تستهلك بيانات الويب.** تقع Firecrawl قبلها: تنتج النص النظيف، ويقرر إطار العمل ما يفعله به.
+- إطار عمل عام لتطبيقات LLM
+- برمجة مسارات النماذج اللغوية بدل كتابة الأوامر
+- تتيح لنموذج ذكاء اصطناعي قيادة متصفح حقيقي
+- [مراجعة Browser Use](/ar/power-local-llm/browser-use-review)
+- راجع [Local LLM Software Directory](/ar/directory) للكتالوج الكامل، بما في ذلك مدخلتا Firecrawl وObscura.
+- بحسب README الذي قُرئ في 23 ديسمبر 2026، المستودع بترخيص AGPL-3.0 في الأساس، مع حزم SDK وبعض مكونات الواجهة بترخيص MIT. وبحسب وثائق Firecrawl، تضيف الخدمة المستضافة Fire-engine وAlexandria وAgent وInteract، ولا تتضمنها الحزمة المستضافة ذاتيًا.
+- بحسب firecrawl.dev/pricing التي قُرئت في 23 ديسمبر 2026، تمنح خطة Free ‏1,000 رصيد شهريًا دون بطاقة، ويمكن استضافة شيفرة AGPL-3.0 ذاتيًا دون رسوم ترخيص، مع بقاء تكلفة خوادمك عليك. ويصف README أيضًا وضعًا دون مفتاح بحد أقصى لكل عنوان IP في اليوم.
+- بحسب firecrawl.dev/pricing التي قُرئت في 23 ديسمبر 2026، تتراوح الخطط المدفوعة من 16 دولارًا شهريًا بالدفع السنوي (19 دولارًا شهريًا) لخطة Hobby إلى 599 دولارًا شهريًا بالدفع السنوي (749 دولارًا شهريًا) لخطة Scale، إضافة إلى تسعير مخصص لـ Enterprise. جميع الأسعار بالدولار الأمريكي ويختلف استهلاك الأ
+- بحسب وثائق Firecrawl التي قُرئت في 23 ديسمبر 2026، هو ملف تنفيذي واحد يجري scrape وcrawl وmap من جهازك ويقدّم Firecrawl v2 API على localhost. يذهب البحث وAlexandria والصفحات التي ترفض جهازك إلى Firecrawl Cloud ما لم تضبط FIRECRAWL_CLOUD=off. لم يشغّله PromptQuorum.
+- بحسب دليل الاستضافة الذاتية لدى Firecrawl، يمكن للاستخراج المعتمد على LLM استخدام Ollama أو مزود متوافق مع OpenAI، وعليك اختبار هذا المسار على حدة. وتقول وثائق Olares إن الاستخراج المحلي عبر Ollama قد يفشل برسالة "Failed to parse URL from /responses". لم يشغّله PromptQuorum.
+- بحسب مستودع Firecrawl على GitHub، نعم: firecrawl-mcp-server بترخيص MIT ويستهدف عملاء مثل Claude وCursor وWindsurf. ويمكن لـ Firecrawl Local أيضًا تسجيل نفسه كخادم MCP.
+- كم تحتاج الاستضافة الذاتية من الذاكرة؟
+- يقول دليل الاستضافة الذاتية الذي قُرئ في 23 ديسمبر 2026 إن Firecrawl لا تنشر حدًا أدنى مثبتًا لحجم المضيف؛ وتشغّل الحزمة عدة خدمات، فخطّط للسعة واختبرها.
+- أين تُخزَّن البيانات المستخرجة في الخطة المستضافة؟
+- بحسب سياسة الخصوصية التي قُرئت في 23 ديسمبر 2026، خوادم Firecrawl في الولايات المتحدة وقد تمر البيانات عبر دول أخرى أثناء النقل. والسياسة والشروط اللتان قرأهما PromptQuorum لا تذكران تدريب النماذج.
+- بحسب شروط خدمة Firecrawl التي قُرئت في 23 ديسمبر 2026، تقرّ بأنك ستستخدم الخدمات وفق جميع القوانين واللوائح المعمول بها فقط. لا يقيّم PromptQuorum ما إذا كانت عملية scrape معينة قانونية؛ وهذه ليست مشورة قانونية.
+- لا. تستند هذه المراجعة إلى صفحات قرأها PromptQuorum في 23 ديسمبر 2026: الموقع الرسمي والوثائق ومستودع GitHub وصفحة الأسعار وسياسة الخصوصية والشروط، وليس إلى اختبارات أداء أجراها بنفسه.
+- الموقع الرسمي؛ قُرئ في 23 ديسمبر 2026 لنظرة عامة على المنتج وادعاءات الأداء.
+- الخطط والأرصدة وتكلفة كل عملية بالأرصدة؛ تذكر الصفحة "Effective December 21, 2026".
+- الشركة وموقع البيانات والاحتفاظ بها؛ آخر مراجعة معروضة 26 ديسمبر 2024.
+- https://www.firecrawl.dev/terms-of-service
+- شروط الاسترداد والامتثال والقانون الحاكم.
+- المستودع المصدري وREADME وSELF_HOST.md؛ AGPL-3.0.
+- آخر إصدار منشور على GitHub، 19 يونيو 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- تنبيهات منشورة تشمل CVE-2026-72905 وCVE-2026-72904.
+- دليل الاستضافة الذاتية لدى Firecrawl
+- الميزات المدعومة وغير المدعومة والمتطلبات والأمان وملاحظة Ollama.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- المصدر المفتوح أو Firecrawl Cloud
+- مقارنة القدرات بين الاستضافة الذاتية وCloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- التثبيت والأوامر وما يعمل وأين والأمان والحدود.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local على crates.io
+- الإصدار 0.1.1، AGPL-3.0، نُشر في 19 نوفمبر 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- دليل الاستخراج المتقدم لدى Firecrawl
+- سلوك robots.txt ورمز وكيل المستخدم FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- ملاحظة من طرف ثالث عن أخطاء الاستخراج المحلي عبر Ollama.
+- [مراجعة LangChain](/ar/power-local-llm/langchain-review) — إطار عمل عام يمكنه استهلاك محتوى الويب المستخرج.
+- [مراجعة Browser Use](/ar/power-local-llm/browser-use-review) — مكتبة تتيح لنموذج ذكاء اصطناعي قيادة متصفح حقيقي.
+- [Local LLM Software Directory](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلي، بما في ذلك مدخلة Firecrawl.
+- /images/firecrawl-review-hero-ko.webp
+- 웹 페이지를 깔끔한 마크다운이나 JSON으로 변환해 로컬 또는 클라우드 LLM 파이프라인에 넣으려는 개발자 (호스팅 API, 셀프호스팅 Docker 스택, Firecrawl Local 바이너리 중 선택)
+- Firecrawl 리뷰: 가격, 무료 플랜, 셀프호스팅
+- Firecrawl([firecrawl.dev](https://www.firecrawl.dev), 소스 코드는 [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl))은 웹사이트를 마크다운, HTML, 스크린샷, 구조화된 JSON으로 변환해 LLM 애플리케이션에 전달하는 웹 데이터 API입니다. 로컬 AI 디렉터리에 올라 있는 이유는, 공식 문서에 따르면 AGPL-3.0 코드를 Docker Compose 셀프호스팅 스택이나 단일 바이너리인 Firecrawl L
+- Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환합니다. 공식 문서가 설명하는 AGPL-3.0, Firecrawl Local, 셀프호스팅, Ollama, 요금을 정리했습니다.
+- **Firecrawl에 따르면(2026년 12월 23일에 읽은 내용), AGPL-3.0 웹 데이터 API는 호스팅 서비스, Docker Compose 스택, Firecrawl Local 바이너리를 통해 페이지를 마크다운이나 JSON으로 반환합니다.** PromptQuorum은 직접 테스트하지 않았습니다.
+- Firecrawl을 내 하드웨어에서 실행할 수 있나요?
+- 일부는 가능합니다. 2026년 12월 23일에 읽은 Firecrawl 문서에 따르면 Docker Compose 스택이 scrape, crawl, map, search 핵심 경로를 실행하며 LLM 기반 기능에는 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있고, Firecrawl Local은 별도의 단일 바이너리입니다. Alexandria와 여러 기능은 Firecrawl Cloud에 남습니다. PromptQuorum은 이 경로들을 테스트하지 않았습니다.
+- 라이선스: 2026년 12월 23일에 읽은 GitHub API 기준 AGPL-3.0, GitHub 스타 ${ST.ko('firecrawl', 'bare')} 이상
+- 릴리스: GitHub의 최신 공개 릴리스는 v2.11.0(2026년 6월 19일)이며, 태그 목록은 2026년 12월 22일에 v2.11.987에 이르렀고 마지막 push는 2026년 12월 23일이므로 업데이트 중단 경고는 해당하지 않습니다
+- README 기준 인터페이스: REST API, Python·Node.js·Go·Java·Rust·Ruby·.NET·PHP·Elixir용 SDK, CLI, MCP 서버
+- Firecrawl Local: 내 컴퓨터에서 실행하는 단일 바이너리
+- Firecrawl 받는 방법: 호스팅 API, Local, Docker Compose
+- 2026년 12월 23일에 읽은 Firecrawl 사이트와 문서에 따르면, Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환하며 무료 플랜이 있는 호스팅 서비스, Docker Compose 스택, Firecrawl Local 바이너리로 제공됩니다.
+- Firecrawl은 웹 페이지를 대신 방문해 언어 모델이 읽을 수 있는 깔끔한 텍스트를 돌려줍니다. 문서에 따르면 호스팅 버전에 요금을 내거나 직접 복사본을 실행할 수 있고, 추출 단계는 Ollama 모델이 내 하드웨어에서 맡을 수 있습니다. PromptQuorum은 이 페이지들을 읽었을 뿐 소프트웨어를 테스트하지 않았습니다.
+- firecrawl.dev/pricing(2026년 12월 23일에 읽음) 기준: 무료 플랜은 월 1,000 크레딧, 유료 플랜은 연간 결제 시 월 16달러부터(월 결제 19달러)이며, 코드는 AGPL-3.0으로 라이선스 비용 없이 셀프호스팅할 수 있지만 서버는 직접 운영해야 합니다
+- Firecrawl 셀프호스팅 가이드에 따르면 Docker Compose 스택에는 Fire-engine, 스크린샷, 페이지 액션, Agent, Interact, Alexandria가 빠져 있습니다
+- Firecrawl 문서에 따르면 Firecrawl Local은 내 컴퓨터에서 scrape, crawl, map을 수행하는 단일 바이너리이며, FIRECRAWL_CLOUD=off를 설정하지 않으면 검색과 Alexandria는 Firecrawl Cloud로 전송됩니다
+- Firecrawl 문서는 Ollama를 통한 로컬 모델 추출을 지원한다고 하면서 해당 경로를 따로 테스트하라고 안내하며, Olares 문서는 "Failed to parse URL from /responses" 오류가 날 수 있다고 설명합니다
+- 셀프호스팅 가이드에 따르면 셀프호스팅 API는 기본적으로 인증이 없고, GitHub에는 v2.11.31에서 수정된 치명적인 원격 코드 실행 권고가 올라 있으므로 최신 릴리스로 고정하십시오
+- Firecrawl의 개인정보 처리방침은 서버가 미국에 있다고 밝히며 회사를 델라웨어주 법인으로 설명합니다
+- **Firecrawl에 따르면 AI 에이전트를 위한 지식 인프라로, URL이나 검색어를 보내면 LLM이 바로 쓸 수 있는 형식으로 페이지 내용을 돌려줍니다.** 회사는 [firecrawl.dev](https://www.firecrawl.dev)에서 호스팅 서비스를 운영합니다. 홈페이지는 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/)를 에이전트가 기업 공시, 법원 기록, 연구 논문 등을 불러올 수 있는 데이터 제공자 라이브러리로 설명합니다. Alexandria는 Firecraw
+- 제품 유형: SDK, CLI, MCP 서버를 갖춘 REST API로, 호스팅 서비스와 직접 실행할 수 있는 소스 코드로 제공됩니다
+- 저장소: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), 스타 ${ST.ko('firecrawl', 'bare')} 이상, 마지막 push는 2026년 12월 23일(2026년 12월 23일에 읽은 GitHub API 기준)
+- 라이선스: README 기준 주로 AGPL-3.0이며 SDK와 일부 UI 컴포넌트는 MIT입니다. [LICENSE 파일](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)을 참고하십시오
+- 회사: 개인정보 처리방침에 SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"로 표기되어 있습니다
+- 컴플라이언스: 가격 페이지는 보안 항목에 SOC 2 Type II를 올렸고 사이트에도 SOC 2 배지가 있으며, PromptQuorum은 이를 감사하지 않았습니다
+- Firecrawl 홈페이지는 2026년 1월 13일에 실행한 자체 1,000개 URL 벤치마크에서 96% 커버리지와 P95 지연 시간 3,387 ms를 주장합니다. 이는 제조사 수치이며 PromptQuorum의 측정값이 아닙니다.
+- Firecrawl은 한 번에 웹을 얼마나 읽을지에 따라 엔드포인트를 나눕니다. 셀프호스팅 가이드에 따르면 아래 앞의 네 가지는 기본 셀프호스팅 스택에 있고 나머지는 Cloud 기능입니다.
+- **Scrape** — URL 하나를 가져와 마크다운, HTML, 메타데이터 또는 스키마 기반 JSON을 반환하며, 웹에 있는 PDF와 DOCX 파일도 분석합니다
+- **Crawl** — 요청 한 번으로 사이트에서 접근 가능한 모든 페이지를 스크랩합니다
+- **Search** — 웹 검색을 실행하고 페이지 전체 내용과 함께 결과를 반환합니다
+- **Monitor** — 일정에 따라 페이지를 다시 확인하고 변경을 알려 줍니다. 가격 페이지는 페이지당 확인 1회에 1 크레딧이라고 표기합니다
+- **Interact** — 페이지를 가져온 뒤 프롬프트나 코드로 클릭, 이동 등 조작합니다(Cloud 기능)
+- **Agent** — 필요한 데이터를 설명하면 Firecrawl이 자율적으로 수집합니다(Cloud 기능)
+- Firecrawl의 고급 스크래핑 가이드에 따르면 크롤러는 robots.txt를 읽고 사용자 에이전트 토큰 FirecrawlAgent용 규칙과 *용 규칙을 모두 적용합니다. 특정 스크랩이 허용되는지는 사용자가 판단할 일이며 이 리뷰는 평가하지 않습니다.
+- **Firecrawl 문서에 따르면 셀프호스팅 Docker Compose 스택은 scrape, crawl, map, search 핵심 경로를 다루고, 호스팅 서비스에는 Fire-engine, Alexandria, 여러 기능이 추가됩니다.** 저장소의 [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md), [셀프호스팅 가이드](https://docs.firecrawl.dev/contributing/self-host), [오픈소스 또는 Cloud 페이
+- 미포함, Firecrawl Cloud에서 실행
+- 스택: SELF_HOST.md에 따르면 Compose는 API와 워커, Playwright, Redis, RabbitMQ, PostgreSQL 큐, 선택 사항인 FoundationDB 백엔드를 실행하며 포트 3002의 API만 공개됩니다
+- 요구 사항: Git, Compose v2가 있는 Docker, curl. 가이드에 따르면 Firecrawl은 검증된 최소 호스트 사양을 공개하지 않습니다
+- 릴리스: 가이드의 빠른 시작은 v2.11.162로 고정하지만 저장소의 태그 목록은 2026년 12월 22일에 v2.11.987에 이르렀습니다. 가이드는 업그레이드 전에 대상 릴리스의 docker-compose.yaml을 검토하라고 안내합니다
+- 보안: GitHub에는 치명적인 원격 코드 실행(CVE-2026-72905, v2.11.31에서 수정)과 임의 파일 읽기(CVE-2026-72904, v2.11.32에서 수정)에 대한 공개 권고가 있으며 둘 다 2026년 7월 29일에 게시되었습니다. 가이드는 DNS 리바인딩 수정을 위해 v2.11.586 이상을 쓰고 운영 환경에서는 ALLOW_LOCAL_WEBHOOKS를 설정하지 말라고도 안내합니다
+- 운영 전: SELF_HOST.md에 따르면 기본 API에는 인증이 없고 Compose 파일에 영구 볼륨도 정의되어 있지 않으므로 먼저 인증, TLS, 백업, 모니터링을 추가하십시오
+- 코드가 AGPL-3.0 라이선스이므로, 수정한 복사본을 다른 사람에게 서비스로 제공하기 전에 네트워크 사용 조건을 법무팀과 확인하십시오.
+- Firecrawl Local: 내 컴퓨터에서 실행하는 단일 바이너리
+- **Firecrawl 문서에 따르면 Firecrawl Local은 데이터베이스, 큐, 컨테이너 없이 내 컴퓨터에서 웹사이트를 scrape, crawl, map하는 단일 바이너리입니다.** 소스는 저장소의 apps/local에 있고, crates.io에는 firecrawl-local 0.1.1이 AGPL-3.0으로 2026년 11월 19일에 게시되어 있습니다. PromptQuorum은 실행하지 않았습니다.
+- cargo install firecrawl-local (Rust, C 컴파일러)
+- git clone, .env 파일, docker compose up
+- API, 워커, Playwright, Redis, RabbitMQ, PostgreSQL
+- 문서에 따라 내 컴퓨터에서 실행되는 것: scrape, crawl, map, 배치 scrape, PDF와 Office 파일 분석. JavaScript가 필요한 페이지는 이미 설치된 Chrome이나 Chromium에서 렌더링됩니다
+- 문서에 따라 Firecrawl Cloud로 가는 것: 검색, 내 컴퓨터를 거부하는 페이지, Alexandria. FIRECRAWL_CLOUD=off는 Firecrawl Cloud로 아무것도 보내지 않는 설정으로 문서화되어 있고, Cloud 호출에는 임의의 설치 ID와 도구 이름이 포함됩니다
+- 에이전트 설정: firecrawl-local init은 Claude Code, Claude Desktop, Cursor, Windsurf, Gemini CLI, Codex에 MCP 서버를 추가합니다. MCP 패키지에는 Node.js 22 이상이 필요합니다
+- localhost API: firecrawl-local serve는 포트 3002에서 Firecrawl v2 API에 응답하며, 문서에 따르면 127.0.0.1에서 대기하고 로컬 경로에는 API 키가 필요하지 않습니다
+- 프롬프트 인젝션 주의: 문서는 숨겨진 지시가 담긴 페이지를 읽은 에이전트가 내부 URL로 유도될 수 있다고 설명하며, 신뢰할 수 없는 사이트를 탐색한다면 --public-only로 MCP 서버를 등록하라고 제안합니다
+- Firecrawl 문서는 제한 사항을 나열합니다. json과 summary 형식은 건너뛰고, 브라우저 액션은 무시되며, 작업은 메모리에 있고, API v0과 v1 경로는 제공되지 않습니다.
+- Firecrawl 받는 방법: 호스팅 API, Local, Docker Compose
+- **Firecrawl에는 데스크톱 설치 프로그램이 없습니다. 가장 쉬운 방법은 호스팅 API에 가입하는 것이고, Firecrawl Local에는 Rust 툴체인이 필요하며, Docker Compose는 터미널이 필요한 여러 단계의 설정입니다.**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- 호스팅 API에는 API 키가 필요합니다. README는 MCP, CLI, API에서 쓸 수 있는 키 없는 모드(IP 주소별 일일 한도 적용)도 설명합니다. 셀프호스팅 가이드는 main 브랜치를 따르지 말고 정확한 릴리스를 고정하라고 안내합니다.
+- **firecrawl.dev/pricing에 따르면 Firecrawl 호스팅 플랜은 크레딧으로 가격이 매겨지며 월 1,000 크레딧의 무료 플랜부터 시작합니다.** 2026년 12월 23일에 읽은 이 페이지에는 "Effective December 21, 2026. Prices in USD."라고 적혀 있습니다. 아래 월 가격은 연간 결제 기준이며 괄호 안은 월 결제 가격입니다.
+- 가격 페이지에 따르면 scrape와 crawl은 페이지당 1 크레딧, map은 호출당 1 크레딧, monitor는 페이지당 확인 1회에 1 크레딧, search는 결과 10개당 2 크레딧입니다
+- Interact는 브라우저 분 단위로 과금되며 코드만 쓰는 세션은 2 크레딧, 프롬프트를 쓰는 세션은 7 크레딧입니다. JSON, question, highlight 형식은 scrape와 crawl에서 페이지당 4 크레딧이 추가됩니다
+- 결과를 반환하지 않은 scrape는 무료이고, 401, 403, 429 상태로 응답한 페이지도 마찬가지입니다. 404나 500 같은 다른 오류 상태는 여전히 1 크레딧이 듭니다
+- 크레딧 이월은 Scale(한 달)과 Enterprise에서만 가능합니다. 종량제는 직접 정한 월 한도까지 5달러 단위로 크레딧을 추가하며, 결제는 Stripe를 통해 처리됩니다
+- Firecrawl 약관에는 "We do not provide refunds for any reason on our Services"라고 되어 있으며, 사용자는 해지할 수 있고 요금은 현재 청구 기간이 끝나면 중단됩니다
+- Firecrawl은 VAT 같은 세금이 위치에 따라 계산되며 세금 ID가 금액을 항상 바꾸는 것은 아니라고 합니다. PromptQuorum은 다른 통화의 가격표를 확인하지 못했으므로 여기 모든 금액은 미국 달러입니다.
+- Firecrawl은 LLM에 바로 쓸 수 있는 형식의 웹 콘텐츠가 필요하고, 크롤러와 렌더러를 직접 만들고 싶지 않은 개발자에게 맞습니다. 이는 문서에 대한 PromptQuorum의 해석이며 테스트 결과가 아닙니다.
+- Claude, Cursor, Windsurf 같은 MCP 지원 클라이언트를 실시간 웹 데이터에 연결하는 경우
+- 바이너리 하나(Firecrawl Local)로 내 컴퓨터에서 scrape와 crawl을 하고 싶거나 핵심 경로용 Docker Compose 스택을 운영할 수 있는 경우
+- 호스팅 서비스에 요금을 내지 않고 페이지 액션, Interact, Agent가 필요한 경우
+- 터미널, API 키, Rust 툴체인 없이 더블클릭으로 쓰는 데스크톱 앱을 원하는 경우
+- 호스팅 플랜에서 수집한 콘텐츠를 미국에 기반을 둔 처리 업체에 맡길 수 없는 경우
+- **디렉터리에는 같은 웹 스크래핑 카테고리에 헤드리스 브라우저 엔진 Obscura가 하나 더 있고, 가장 가까운 리뷰는 웹 데이터를 쓰는 프레임워크입니다.** Firecrawl은 이들보다 앞단에 있어 깔끔한 텍스트를 만들고, 그 텍스트를 어떻게 쓸지는 프레임워크가 정합니다.
+- [Browser Use 리뷰](/ko/power-local-llm/browser-use-review)
+- Firecrawl과 Obscura 항목을 포함한 전체 카탈로그는 [Local LLM Software Directory](/ko/directory)를 참고하십시오.
+- 2026년 12월 23일에 읽은 README에 따르면 저장소는 주로 AGPL-3.0 라이선스이며 SDK와 일부 UI 컴포넌트는 MIT입니다. Firecrawl 문서에 따르면 호스팅 서비스에는 Fire-engine, Alexandria, Agent, Interact가 추가되며 셀프호스팅 스택에는 포함되지 않습니다.
+- 2026년 12월 23일에 읽은 firecrawl.dev/pricing에 따르면 Free 플랜은 카드 없이 월 1,000 크레딧을 제공하고, AGPL-3.0 코드는 라이선스 비용 없이 셀프호스팅할 수 있지만 서버 비용은 직접 부담합니다. README는 IP 주소별 일일 한도가 있는 키 없는 모드도 설명합니다.
+- 2026년 12월 23일에 읽은 firecrawl.dev/pricing에 따르면 유료 플랜은 Hobby의 연간 결제 월 16달러(월 결제 19달러)부터 Scale의 연간 결제 월 599달러(월 결제 749달러)까지이며 Enterprise는 맞춤 가격입니다. 모든 가격은 미국 달러이고 크레딧 사용량은 엔드포인트마다 다릅니다.
+- 2026년 12월 23일에 읽은 Firecrawl 문서에 따르면 내 컴퓨터에서 scrape, crawl, map을 수행하고 localhost에서 Firecrawl v2 API를 제공하는 단일 바이너리입니다. FIRECRAWL_CLOUD=off가 아니면 검색, Alexandria, 내 컴퓨터를 거부하는 페이지는 Firecrawl Cloud로 전송됩니다. PromptQuorum은 실행하지 않았습니다.
+- Firecrawl은 Ollama와 함께 동작하나요?
+- Firecrawl 셀프호스팅 가이드에 따르면 LLM 기반 추출에는 Ollama나 OpenAI 호환 제공자를 쓸 수 있으며 그 경로는 따로 테스트해야 합니다. Olares 문서는 로컬 Ollama 기반 추출이 "Failed to parse URL from /responses" 오류로 실패할 수 있다고 설명합니다. PromptQuorum은 실행하지 않았습니다.
+- Firecrawl의 GitHub 저장소에 따르면 있습니다. firecrawl-mcp-server는 MIT 라이선스이며 Claude, Cursor, Windsurf 같은 클라이언트를 대상으로 합니다. Firecrawl Local도 스스로를 MCP 서버로 등록할 수 있습니다.
+- 2026년 12월 23일에 읽은 셀프호스팅 가이드에 따르면 Firecrawl은 검증된 최소 호스트 사양을 공개하지 않습니다. 스택이 여러 서비스를 실행하므로 용량을 계획하고 테스트하십시오.
+- 호스팅 플랜에서 수집한 데이터는 어디에 저장되나요?
+- 2026년 12월 23일에 읽은 개인정보 처리방침에 따르면 Firecrawl의 서버는 미국에 있으며 데이터는 전송 중 다른 나라를 거칠 수 있습니다. PromptQuorum이 읽은 방침과 약관에는 모델 학습에 관한 언급이 없습니다.
+- 2026년 12월 23일에 읽은 Firecrawl 서비스 약관에 따르면 사용자는 모든 관련 법령을 준수하는 범위에서만 서비스를 이용하겠다고 진술합니다. PromptQuorum은 특정 스크랩이 합법인지 평가하지 않으며 법률 자문이 아닙니다.
+- PromptQuorum은 Firecrawl을 테스트했나요?
+- 아니요. 이 리뷰는 PromptQuorum이 2026년 12월 23일에 읽은 공식 사이트, 문서, GitHub 저장소, 가격 페이지, 개인정보 처리방침, 약관을 바탕으로 하며 직접 한 벤치마크가 아닙니다.
+- 공식 사이트. 제품 개요와 벤치마크 주장을 2026년 12월 23일에 읽었습니다.
+- 플랜, 크레딧, 작업별 크레딧 소모량. 페이지에 "Effective December 21, 2026"이 표기되어 있습니다.
+- 회사, 데이터 위치, 보관에 관한 설명. 마지막 개정일은 2024년 12월 26일로 표시됩니다.
+- https://www.firecrawl.dev/terms-of-service
+- 소스 저장소, README, SELF_HOST.md. AGPL-3.0.
+- GitHub의 최신 공개 릴리스, 2026년 6월 19일.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- CVE-2026-72905와 CVE-2026-72904를 포함한 공개 권고.
+- 지원 및 미지원 기능, 요구 사항, 보안, Ollama 관련 안내.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- 설치, 명령, 실행 위치, 보안, 제한 사항.
+- https://crates.io/crates/firecrawl-local
+- crates.io의 firecrawl-local
+- 버전 0.1.1, AGPL-3.0, 2026년 11월 19일 게시.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txt 동작과 FirecrawlAgent 사용자 에이전트 토큰.
+- https://docs.olares.com/use-cases/firecrawl.html
+- 로컬 Ollama 기반 추출 오류에 대한 제3자 설명.
+- [LangChain 리뷰](/ko/power-local-llm/langchain-review) — 수집한 웹 콘텐츠를 활용할 수 있는 범용 프레임워크.
+- [Pydantic AI 리뷰](/ko/power-local-llm/pydantic-ai-review) — 도구와 데이터 API 위에 구축하는 타입 안전 에이전트 프레임워크.
+- [Browser Use 리뷰](/ko/power-local-llm/browser-use-review) — AI 모델이 실제 브라우저를 조작하게 하는 라이브러리.
+
+## 2026-12-23 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- /images/firecrawl-review-hero-en.webp
+- Developers who want to feed web pages into a local or cloud LLM pipeline as clean markdown or JSON, either through a hosted API, a self-hosted Docker stack or the Firecrawl Local binary
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), source at [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) is a web data API that turns websites into markdown, HTML, screenshots or structured JSON for LLM applications. It belongs in a local-AI directory because, accor
+- Firecrawl turns websites into LLM-ready markdown or JSON. What its docs say about the AGPL-3.0 code, Firecrawl Local, self-hosting, Ollama and pricing.
+- Firecrawl web scraping API
+- **According to Firecrawl, read on 23 December 2026, its AGPL-3.0 web data API returns pages as markdown or JSON, via a hosted service, a Docker Compose stack or the Firecrawl Local binary.** PromptQuorum did not test it.
+- Can Firecrawl run on my own hardware?
+- Partly, according to Firecrawl\'s documentation read on 23 December 2026. The Docker Compose stack runs the core scrape, crawl, map and search routes and can use Ollama or an OpenAI-compatible endpoint for LLM-backed features, and Firecrawl Local is a separate single binary. Alexandria and several f
+- Licence: AGPL-3.0 per the GitHub API read on 23 December 2026, with more than ${ST.en('firecrawl', 'bare')} GitHub stars
+- Releases: GitHub\'s latest published release is v2.11.0 (19 June 2026); the tag list reached v2.11.987 on 22 December 2026 and the last push was on 23 December 2026, so no stale-project warning applies
+- Interfaces per the README: REST API, SDKs for Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP and Elixir, a CLI and an MCP server
+- Firecrawl Local: One Binary on Your Machine
+- Get Firecrawl: Hosted API, Local or Docker Compose
+- According to Firecrawl\'s site and docs read on 23 December 2026, Firecrawl converts websites into LLM-ready markdown or JSON and is offered as a hosted service with a free tier, as a Docker Compose stack or as the Firecrawl Local binary.
+- Firecrawl visits web pages for you and hands back clean text that a language model can read. Per its docs, you can pay for the hosted version or run your own copy, and an Ollama model can handle the extraction step on your hardware. PromptQuorum read these pages and did not test the software.
+- Per firecrawl.dev/pricing (read 23 December 2026): a free tier of 1,000 credits per month and paid plans from $16 per month billed yearly ($19 monthly); the code is free to self-host under AGPL-3.0, but you run the servers
+- Per Firecrawl\'s self-hosting guide, the Docker Compose stack leaves out Fire-engine, screenshots, page actions, Agent, Interact and Alexandria
+- Per Firecrawl\'s docs, Firecrawl Local is a single binary that scrapes, crawls and maps on your machine; search and Alexandria go to Firecrawl Cloud unless you set FIRECRAWL_CLOUD=off
+- Local-model extraction through Ollama is supported according to Firecrawl\'s docs, which tell you to test that path separately; Olares\'s docs report a "Failed to parse URL from /responses" error when local Ollama is used for extraction
+- Per the self-hosting guide, the default self-hosted API is unauthenticated, and GitHub lists a critical remote-code-execution advisory fixed in v2.11.31, so pin a current release
+- Firecrawl\'s privacy policy states that its servers are in the United States and calls the company a Delaware corporation
+- **According to Firecrawl, it is knowledge infrastructure for AI agents: you send it a URL or a search query, and it returns page content in a format an LLM can use directly.** The company runs the hosted service at [firecrawl.dev](https://www.firecrawl.dev). Its homepage describes [Firecrawl Alexand
+- Product type: a REST API with SDKs, a CLI and an MCP server, offered as a hosted service and as source code you can run yourself
+- Repository: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), more than ${ST.en('firecrawl', 'bare')} stars and a last push on 23 December 2026, per the GitHub API read on 23 December 2026
+- Licence: per the README, primarily AGPL-3.0, with the SDKs and some UI components under MIT; see the [LICENSE file](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Company: the privacy policy names SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"
+- Compliance: the pricing page lists SOC 2 Type II under security and the site shows a SOC 2 badge; PromptQuorum has not audited either
+- Firecrawl\'s homepage claims 96% coverage on its own 1,000-URL benchmark run on 13 January 2026 and a P95 latency of 3,387 ms. Those are vendor figures, not PromptQuorum measurements.
+- Firecrawl groups its endpoints by how much of the web you want to read at once. Per its self-hosting guide, the first four below are in the default self-hosted stack; the rest are Cloud features.
+- **Monitor** — re-check a page on a schedule and report changes; the pricing page lists 1 credit per page per check
+- Per Firecrawl\'s advanced scraping guide, its crawler reads robots.txt and applies the rules written for the user-agent token FirecrawlAgent as well as those written for *. Whether a given scrape is allowed is your decision, not something this review assesses.
+- **Per Firecrawl\'s docs, the self-hosted Docker Compose stack covers the core scrape, crawl, map and search routes; the hosted service adds Fire-engine, Alexandria and several features on top.** The repository\'s [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md), the [sel
+- Alexandria data providers
+- Not included; run on Firecrawl Cloud
+- Stack: per SELF_HOST.md, Compose runs the API and workers, Playwright, Redis, RabbitMQ, a PostgreSQL queue and an optional FoundationDB backend; only the API is published, on port 3002
+- Requirements: Git, Docker with Compose v2 and curl; the guide says Firecrawl does not publish a verified minimum host size
+- Release: the guide\'s quickstart pins v2.11.162, while the repository\'s tag list reached v2.11.987 on 22 December 2026; the guide says to review the target release\'s docker-compose.yaml before upgrading
+- Security: GitHub lists published advisories for a critical remote-code-execution issue (CVE-2026-72905, fixed in v2.11.31) and an arbitrary file read (CVE-2026-72904, fixed in v2.11.32), both published on 29 July 2026; the guide also says to run v2.11.586 or later for a DNS-rebinding fix and to keep
+- Before production: per SELF_HOST.md the default API has no authentication and the Compose file defines no persistent volumes, so add authentication, TLS, backups and monitoring first
+- Because the code is licensed AGPL-3.0, check its network-use terms with your legal team before offering a modified copy to others as a service.
+- Firecrawl Local: One Binary on Your Machine
+- **According to Firecrawl\'s docs, Firecrawl Local is one binary that scrapes, crawls and maps websites from your own machine, with no database, queue or container to run.** The source is in apps/local of the repository, and crates.io lists firecrawl-local 0.1.1 under AGPL-3.0, published on 19 Novemb
+- cargo install firecrawl-local (Rust, C compiler)
+- git clone, .env file, docker compose up
+- One binary, no database or queue
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Included in the default stack
+- Ollama or OpenAI-compatible provider
+- Need Chrome on your machine
+- In memory, end after an hour
+- Runs on your machine, per the docs: scrape, crawl, map, batch scrape and PDF or Office parsing; pages that need JavaScript render in the Chrome or Chromium you already have
+- Goes to Firecrawl Cloud, per the docs: search, pages that refuse your machine and Alexandria; FIRECRAWL_CLOUD=off is documented as sending nothing to Firecrawl Cloud, and cloud calls carry a random install ID and the tool name
+- Agent setup: firecrawl-local init adds an MCP server to Cursor, Windsurf, Gemini CLI, Codex, Claude Code and Claude Desktop; the MCP package needs Node.js 22 or newer
+- API on localhost: firecrawl-local serve answers the Firecrawl v2 API on port 3002 and, per the docs, listens on 127.0.0.1 and needs no API key for local routes
+- Prompt-injection caution: the docs say an agent that reads a page with hidden instructions could be steered to an internal URL, and suggest registering the MCP server with --public-only if it browses sites you do not trust
+- Firecrawl\'s docs list the limits: json and summary formats are skipped, browser actions are ignored, jobs live in memory and the v0 and v1 API routes are not served.
+- Get Firecrawl: Hosted API, Local or Docker Compose
+- **Firecrawl has no desktop installer: the easiest path is to sign up for the hosted API, Firecrawl Local needs a Rust toolchain, and the Docker Compose path is a multi-step setup that needs a terminal.**
+- Firecrawl Local documentation
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- The hosted API needs an API key; the README also describes a keyless mode across MCP, the CLI and the API that is capped per IP address per day. The self-hosting guide says to pin an exact release instead of tracking the main branch.
+- **According to firecrawl.dev/pricing, Firecrawl\'s hosted plans are priced in credits, starting with a free tier of 1,000 credits per month.** The page, read on 23 December 2026, states "Effective December 21, 2026. Prices in USD." Per-month prices below are billed yearly, with the monthly-billing p
+- 15,000 credits, 5 concurrent
+- $333/month ($399 monthly)
+- $599/month ($749 monthly)
+- Per the pricing page: scrape and crawl cost 1 credit per page, map 1 credit per call, monitor 1 credit per page per check and search 2 credits per 10 results
+- Interact bills per browser minute: 2 credits for code-only sessions and 7 when the session uses a prompt; the JSON, question and highlight formats add 4 credits per page on scrape and crawl
+- A scrape that returns no result is not charged, and neither is a page answered with a 401, 403 or 429 status; other error statuses such as 404 or 500 still cost 1 credit
+- Credits roll over only on Scale (one month) and Enterprise; pay-as-you-go adds credits in 5 USD steps up to a monthly limit you set; payments run through Stripe
+- Firecrawl\'s terms say: "We do not provide refunds for any reason on our Services"; users can cancel, and charges stop at the end of the current billing period
+- Firecrawl says tax such as VAT is calculated from your location, and a tax ID does not always change the amount. PromptQuorum could not confirm a price list in another currency, so every figure here is in US dollars.
+- Firecrawl fits developers who need web content in an LLM-ready format and would rather not build their own crawler and renderer. This is PromptQuorum\'s reading of the documentation, not a test result.
+- Want to scrape and crawl on your own machine with one binary (Firecrawl Local) or can operate a Docker Compose stack for the core routes
+- Need page actions, Interact or Agent without paying for the hosted service
+- Want a double-click desktop app with no terminal, API key or Rust toolchain
+- **The directory lists one other tool in the same web-scraping category, the Obscura headless browser engine; the closest reviews are frameworks that consume web data.** Firecrawl sits upstream of them: it produces the clean text, and a framework decides what to do with it.
+- Lets an AI model drive a real browser
+- [Browser Use Review](/power-local-llm/browser-use-review)
+- See the [Local LLM Software Directory](/directory) for the full catalog, including the entries for Firecrawl and Obscura.
+- According to its README, read on 23 December 2026, the repository is primarily licensed AGPL-3.0, with the SDKs and some UI components under MIT. Firecrawl\'s docs say the hosted service adds Fire-engine, Alexandria, Agent and Interact, which the self-hosted stack does not include.
+- Per firecrawl.dev/pricing, read on 23 December 2026, the Free plan includes 1,000 credits a month and needs no payment card, and the AGPL-3.0 code can be self-hosted without a licence fee, though you pay for your own servers. The README also describes a keyless mode capped per IP address per day.
+- How much does Firecrawl cost?
+- According to firecrawl.dev/pricing, read on 23 December 2026, paid plans run from $16 per month billed yearly ($19 monthly) for Hobby to $599 per month billed yearly ($749 monthly) for Scale, plus custom Enterprise pricing. All prices are in US dollars, and credit use varies by endpoint.
+- According to Firecrawl\'s docs, read on 23 December 2026, it is one binary that scrapes, crawls and maps from your own machine and serves the Firecrawl v2 API on localhost. Search, Alexandria and pages that refuse your machine go to Firecrawl Cloud unless FIRECRAWL_CLOUD=off. PromptQuorum did not ru
+- Per Firecrawl\'s self-hosting guide, LLM-backed extraction can use Ollama or an OpenAI-compatible provider, and you should test that path separately. Olares\'s docs report a "Failed to parse URL from /responses" error with local Ollama-based extraction. PromptQuorum did not run it.
+- Per Firecrawl\'s GitHub repository, yes: firecrawl-mcp-server is MIT-licensed and targets clients such as Claude, Cursor and Windsurf. Firecrawl Local can also register itself as an MCP server.
+- The self-hosting guide, read on 23 December 2026, says Firecrawl does not publish a verified minimum host size; the stack runs several services, so plan capacity and test it.
+- According to the privacy policy, read on 23 December 2026, Firecrawl\'s servers are in the United States and data may pass through other countries in transit. PromptQuorum found no mention of model training in the policy or the terms.
+- Who is responsible for what I scrape?
+- Per Firecrawl\'s Terms of Service, read on 23 December 2026, you represent that you will use the Services only in compliance with all applicable laws and regulations. PromptQuorum does not assess whether a given scrape is lawful; this is not legal advice.
+- No. This review is based on pages PromptQuorum read on 23 December 2026: the official site, documentation, GitHub repository, pricing page, privacy policy and terms, not on hands-on benchmarks.
+- Official site; read on 23 December 2026 for the product overview and benchmark claims.
+- Plans, credits and per-operation credit costs; page states "Effective December 21, 2026".
+- Company, data location and retention statements; last revision shown as 26 December 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Firecrawl terms of service
+- Refund, compliance and governing-law terms.
+- Source repository, README and SELF_HOST.md; AGPL-3.0.
+- Latest published GitHub release, 19 June 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Firecrawl security advisories
+- Published advisories including CVE-2026-72905 and CVE-2026-72904.
+- Supported and unsupported features, requirements, security and Ollama note.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open source or Firecrawl Cloud
+- Capability comparison between self-hosting and Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Firecrawl Local documentation
+- Install, commands, what runs where, security and limits.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local on crates.io
+- Version 0.1.1, AGPL-3.0, published 19 November 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Firecrawl advanced scraping guide
+- robots.txt behaviour and the FirecrawlAgent user-agent token.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Third-party note on local Ollama-based extraction errors.
+- [Browser Use Review](/power-local-llm/browser-use-review) — a library that lets an AI model drive a real browser.
+- [Local LLM Software Directory](/directory) — the full catalog of local AI tools, including the Firecrawl entry.
+- /images/firecrawl-review-hero-de.webp
+- Entwickler, die Webseiten als sauberes Markdown oder JSON in eine lokale oder Cloud-LLM-Pipeline einspeisen wollen, über eine gehostete API, einen selbst gehosteten Docker-Stack oder die Firecrawl-Local-Binärdatei
+- Firecrawl Rezension: Open-Source-Web-Daten-API für LLM-Pipelines
+- Firecrawl Rezension: Kosten, Self-Hosting und Ollama
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), Quellcode unter [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) ist eine Web-Daten-API, die Websites für LLM-Anwendungen in Markdown, HTML, Screenshots oder strukturiertes JSON umwandelt. Sie gehört in ein Verzeichnis f
+- Firecrawl wandelt Websites in LLM-taugliches Markdown oder JSON um. Was die Doku zu AGPL-3.0, Firecrawl Local, Self-Hosting, Ollama und Kosten sagt.
+- **Laut Firecrawl (gelesen am 23. Dezember 2026) liefert die AGPL-3.0-Web-Daten-API Seiten als Markdown oder JSON, über einen gehosteten Dienst, einen Docker-Compose-Stack oder die Binärdatei Firecrawl Local.** PromptQuorum hat sie nicht getestet.
+- Kann Firecrawl auf eigener Hardware laufen?
+- Teilweise, laut Firecrawls Dokumentation (gelesen am 23. Dezember 2026). Der Docker-Compose-Stack führt die Kernrouten Scrape, Crawl, Map und Search aus und kann für LLM-gestützte Funktionen Ollama oder einen OpenAI-kompatiblen Endpunkt nutzen; Firecrawl Local ist eine separate Einzel-Binärdatei. Al
+- Lizenz: AGPL-3.0 laut GitHub-API (gelesen am 23. Dezember 2026), mit mehr als ${ST.de('firecrawl', 'bare')} GitHub-Sternen
+- Releases: Das letzte veröffentlichte GitHub-Release ist v2.11.0 (19. Juni 2026); die Tag-Liste erreichte am 22. Dezember 2026 v2.11.987, und der letzte Push war am 23. Dezember 2026, daher gilt keine Warnung vor einem inaktiven Projekt
+- Schnittstellen laut README: REST-API, SDKs für Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP und Elixir, eine CLI und ein MCP-Server
+- Firecrawl Local: eine Binärdatei auf Ihrem Rechner
+- Firecrawl beziehen: gehostete API, Local oder Docker Compose
+- Laut Website und Dokumentation von Firecrawl (gelesen am 23. Dezember 2026) wandelt Firecrawl Websites in LLM-taugliches Markdown oder JSON um und wird als gehosteter Dienst mit kostenlosem Tarif, als Docker-Compose-Stack oder als Binärdatei Firecrawl Local angeboten.
+- Firecrawl besucht Webseiten für Sie und liefert sauberen Text zurück, den ein Sprachmodell lesen kann. Laut Doku können Sie die gehostete Version bezahlen oder eine eigene Kopie betreiben, und ein Ollama-Modell kann den Extraktionsschritt auf Ihrer Hardware übernehmen. PromptQuorum hat diese Seiten 
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026): ein kostenloser Tarif mit 1.000 Credits pro Monat und bezahlte Tarife ab 16 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich); der Code lässt sich unter AGPL-3.0 ohne Lizenzgebühr selbst hosten, die Server betreiben Sie aber selbst
+- Laut Firecrawls Self-Hosting-Leitfaden lässt der Docker-Compose-Stack Fire-engine, Screenshots, Seitenaktionen, Agent, Interact und Alexandria aus
+- Laut Firecrawls Doku ist Firecrawl Local eine einzelne Binärdatei, die auf Ihrem Rechner scrapt, crawlt und Websites kartiert; Suche und Alexandria laufen über Firecrawl Cloud, sofern Sie nicht FIRECRAWL_CLOUD=off setzen
+- Die Extraktion mit lokalen Modellen über Ollama wird laut Firecrawls Doku unterstützt, die rät, diesen Weg separat zu testen; die Doku von Olares nennt dafür den möglichen Fehler „Failed to parse URL from /responses“
+- Laut Self-Hosting-Leitfaden ist die standardmäßige selbst gehostete API nicht authentifiziert, und GitHub listet eine kritische Sicherheitslücke für Remote-Code-Ausführung, behoben in v2.11.31; legen Sie daher ein aktuelles Release fest
+- Firecrawls Datenschutzerklärung nennt Server in den USA und bezeichnet das Unternehmen als Delaware Corporation
+- **Laut Firecrawl ist es eine Wissensinfrastruktur für KI-Agenten: Sie senden eine URL oder eine Suchanfrage und erhalten den Seiteninhalt in einem Format, das ein LLM direkt verwenden kann.** Das Unternehmen betreibt den gehosteten Dienst unter [firecrawl.dev](https://www.firecrawl.dev). Die Startse
+- Produkttyp: eine REST-API mit SDKs, CLI und MCP-Server, angeboten als gehosteter Dienst und als Quellcode, den Sie selbst betreiben können
+- Repository: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), mehr als ${ST.de('firecrawl', 'bare')} Sterne und ein letzter Push am 23. Dezember 2026, laut GitHub-API (gelesen am 23. Dezember 2026)
+- Lizenz: laut README überwiegend AGPL-3.0, die SDKs und einige UI-Komponenten stehen unter MIT; siehe [LICENSE-Datei](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Unternehmen: Die Datenschutzerklärung nennt SideGuide Technologies Inc. d/b/a Firecrawl, „registered as a corporation in Delaware“
+- Compliance: Die Preisseite führt SOC 2 Type II unter Sicherheit auf, und die Website zeigt ein SOC-2-Siegel; PromptQuorum hat beides nicht geprüft
+- Die Startseite von Firecrawl nennt 96 % Abdeckung bei einem eigenen Benchmark mit 1.000 URLs vom 13. Januar 2026 und eine P95-Latenz von 3.387 ms. Das sind Herstellerangaben, keine Messungen von PromptQuorum.
+- Firecrawl gliedert seine Endpunkte danach, wie viel des Webs Sie auf einmal lesen wollen. Laut Self-Hosting-Leitfaden stehen die ersten vier im selbst gehosteten Standard-Stack bereit; der Rest sind Cloud-Funktionen.
+- **Monitor** — eine Seite nach Zeitplan erneut prüfen und Änderungen melden; die Preisseite nennt 1 Credit pro Seite und Prüfung
+- Laut Firecrawls Leitfaden zum fortgeschrittenen Scraping liest der Crawler die robots.txt und wendet die Regeln für das User-Agent-Token FirecrawlAgent sowie die Regeln für * an. Ob ein bestimmter Scrape erlaubt ist, entscheiden Sie selbst; diese Rezension bewertet das nicht.
+- **Laut Firecrawls Doku deckt der selbst gehostete Docker-Compose-Stack die Kernrouten Scrape, Crawl, Map und Search ab; der gehostete Dienst ergänzt Fire-engine, Alexandria und mehrere Funktionen.** Die [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) des Repositorys, de
+- Nicht enthalten; laufen in Firecrawl Cloud
+- Stack: laut SELF_HOST.md startet Compose API und Worker, Playwright, Redis, RabbitMQ, eine PostgreSQL-Queue und ein optionales FoundationDB-Backend; nur die API wird veröffentlicht, auf Port 3002
+- Voraussetzungen: Git, Docker mit Compose v2 und curl; laut Leitfaden veröffentlicht Firecrawl keine geprüfte Mindestgröße für den Host
+- Release: Der Schnellstart des Leitfadens legt v2.11.162 fest, während die Tag-Liste des Repositorys am 22. Dezember 2026 v2.11.987 erreichte; der Leitfaden rät, vor einem Upgrade die docker-compose.yaml des Ziel-Releases zu prüfen
+- Sicherheit: GitHub listet veröffentlichte Advisories zu einer kritischen Remote-Code-Ausführung (CVE-2026-72905, behoben in v2.11.31) und einem beliebigen Dateizugriff (CVE-2026-72904, behoben in v2.11.32), beide am 29. Juli 2026 veröffentlicht; der Leitfaden rät außerdem zu v2.11.586 oder neuer weg
+- Vor dem Produktivbetrieb: Laut SELF_HOST.md hat die Standard-API keine Authentifizierung und die Compose-Datei definiert keine persistenten Volumes, ergänzen Sie daher zuerst Authentifizierung, TLS, Backups und Monitoring
+- Da der Code unter AGPL-3.0 lizenziert ist, klären Sie die Bedingungen zur Netzwerknutzung mit Ihrer Rechtsabteilung, bevor Sie eine geänderte Kopie anderen als Dienst anbieten.
+- Firecrawl Local: eine Binärdatei auf Ihrem Rechner
+- **Laut Firecrawls Doku ist Firecrawl Local eine einzelne Binärdatei, die Websites auf Ihrem eigenen Rechner scrapt, crawlt und kartiert, ohne Datenbank, Queue oder Container.** Der Quellcode liegt in apps/local des Repositorys, und crates.io führt firecrawl-local 0.1.1 unter AGPL-3.0, veröffentlicht
+- cargo install firecrawl-local (Rust, C-Compiler)
+- git clone, .env-Datei, docker compose up
+- Eine Binärdatei, keine Datenbank oder Queue
+- API, Worker, Playwright, Redis, RabbitMQ, PostgreSQL
+- Läuft über Firecrawl Cloud
+- Im Standard-Stack enthalten
+- JSON- und Summary-Formate
+- Ollama oder OpenAI-kompatibler Anbieter
+- Brauchen Chrome auf Ihrem Rechner
+- Im Speicher, enden nach einer Stunde
+- PostgreSQL-basierte Queue
+- Läuft laut Doku auf Ihrem Rechner: Scrape, Crawl, Map, Batch Scrape sowie PDF- und Office-Parsing; Seiten, die JavaScript brauchen, werden im vorhandenen Chrome oder Chromium gerendert
+- Läuft laut Doku über Firecrawl Cloud: Suche, Seiten, die Ihren Rechner abweisen, und Alexandria; FIRECRAWL_CLOUD=off ist dokumentiert als „nichts geht an Firecrawl Cloud“, und Cloud-Aufrufe tragen eine zufällige Installations-ID und den Tool-Namen
+- Agent-Einrichtung: firecrawl-local init trägt einen MCP-Server in Cursor, Windsurf, Gemini CLI, Codex, Claude Code und Claude Desktop ein; das MCP-Paket braucht Node.js 22 oder neuer
+- API auf localhost: firecrawl-local serve beantwortet die Firecrawl-v2-API auf Port 3002, lauscht laut Doku auf 127.0.0.1 und braucht für lokale Routen keinen API-Schlüssel
+- Hinweis zu Prompt-Injection: Laut Doku könnte ein Agent, der eine Seite mit versteckten Anweisungen liest, zu einer internen URL gelenkt werden; sie empfiehlt, den MCP-Server mit --public-only zu registrieren, wenn er Seiten besucht, denen Sie nicht vertrauen
+- Firecrawls Doku nennt die Grenzen: json- und summary-Formate werden übersprungen, Browser-Aktionen ignoriert, Jobs liegen im Speicher, und die API-Routen v0 und v1 werden nicht bereitgestellt.
+- Firecrawl beziehen: gehostete API, Local oder Docker Compose
+- **Firecrawl hat keinen Desktop-Installer: Der einfachste Weg ist die Anmeldung bei der gehosteten API, Firecrawl Local braucht eine Rust-Toolchain, und der Docker-Compose-Weg ist ein mehrstufiges Setup, das ein Terminal erfordert.**
+- Dokumentation zu Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- Die gehostete API braucht einen API-Schlüssel; das README beschreibt außerdem einen schlüssellosen Modus für MCP, CLI und API, der pro IP-Adresse und Tag begrenzt ist. Der Self-Hosting-Leitfaden rät, ein exaktes Release festzulegen, statt dem Main-Branch zu folgen.
+- **Laut firecrawl.dev/pricing werden die gehosteten Tarife von Firecrawl in Credits abgerechnet, beginnend mit einem kostenlosen Tarif von 1.000 Credits pro Monat.** Die Seite (gelesen am 23. Dezember 2026) nennt „Effective December 21, 2026. Prices in USD.“ Die Monatspreise unten gelten bei jährlich
+- 16 $/Monat (19 $ monatlich)
+- 15.000 Credits, 5 parallel
+- 83 $/Monat (99 $ monatlich)
+- 333 $/Monat (399 $ monatlich)
+- 599 $/Monat (749 $ monatlich)
+- Laut Preisseite kosten Scrape und Crawl 1 Credit pro Seite, Map 1 Credit pro Aufruf, Monitor 1 Credit pro Seite und Prüfung und Search 2 Credits pro 10 Ergebnisse
+- Interact wird pro Browser-Minute berechnet: 2 Credits für reine Code-Sitzungen und 7, wenn die Sitzung einen Prompt nutzt; die Formate JSON, Question und Highlight schlagen bei Scrape und Crawl mit zusätzlich 4 Credits je Seite zu Buche
+- Ein Scrape ohne Ergebnis wird nicht berechnet, ebenso wenig eine Seite, die mit Status 401, 403 oder 429 antwortet; andere Fehlerstatus wie 404 oder 500 kosten weiterhin 1 Credit
+- Credits werden nur bei Scale (einen Monat) und Enterprise übertragen; Pay-as-you-go fügt Credits in Schritten von 5 USD bis zu einem selbst gesetzten Monatslimit hinzu; Zahlungen laufen über Stripe
+- Firecrawls Nutzungsbedingungen sagen: „We do not provide refunds for any reason on our Services“; Nutzer können kündigen, und die Abbuchungen enden mit dem Ende des laufenden Abrechnungszeitraums
+- Laut Firecrawl wird Steuer wie die Mehrwertsteuer anhand Ihres Standorts berechnet, und eine Steuernummer ändert den Betrag nicht immer. PromptQuorum konnte keine Preisliste in einer anderen Währung bestätigen, daher stehen alle Beträge in US-Dollar.
+- Firecrawl passt zu Entwicklern, die Webinhalte in einem LLM-tauglichen Format brauchen und keinen eigenen Crawler samt Renderer bauen wollen. Das ist PromptQuorums Lesart der Dokumentation, kein Testergebnis.
+- auf dem eigenen Rechner mit einer Binärdatei scrapen und crawlen wollen (Firecrawl Local) oder einen Docker-Compose-Stack für die Kernrouten betreiben können
+- Seitenaktionen, Interact oder Agent brauchen, ohne den gehosteten Dienst zu bezahlen
+- eine Desktop-App per Doppelklick ohne Terminal, API-Schlüssel oder Rust-Toolchain wollen
+- **Das Verzeichnis führt in derselben Scraping-Kategorie nur ein weiteres Tool, die Headless-Browser-Engine Obscura; die nächsten Reviews sind Frameworks, die Webdaten verarbeiten.** Firecrawl liegt vor ihnen: Es liefert den sauberen Text, und ein Framework entscheidet, was damit geschieht.
+- Lässt ein KI-Modell einen echten Browser steuern
+- [Browser Use Review](/de/power-local-llm/browser-use-review)
+- Den vollständigen Katalog samt den Einträgen zu Firecrawl und Obscura finden Sie im [Local LLM Software Directory](/de/directory).
+- Laut README (gelesen am 23. Dezember 2026) steht das Repository überwiegend unter AGPL-3.0, die SDKs und einige UI-Komponenten unter MIT. Laut Firecrawls Doku ergänzt der gehostete Dienst Fire-engine, Alexandria, Agent und Interact, die der selbst gehostete Stack nicht enthält.
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026) bietet der Free-Tarif 1.000 Credits pro Monat ohne Karte, und der AGPL-3.0-Code lässt sich ohne Lizenzgebühr selbst hosten, die eigenen Server bezahlen Sie aber selbst. Das README beschreibt außerdem einen schlüssellosen Modus, der pro IP-Adr
+- Laut firecrawl.dev/pricing (gelesen am 23. Dezember 2026) reichen die bezahlten Tarife von 16 $ pro Monat bei jährlicher Abrechnung (19 $ monatlich) für Hobby bis 599 $ pro Monat bei jährlicher Abrechnung (749 $ monatlich) für Scale, dazu individuelle Enterprise-Preise. Alle Preise stehen in US-Doll
+- Laut Firecrawls Doku (gelesen am 23. Dezember 2026) ist es eine Binärdatei, die auf Ihrem Rechner scrapt, crawlt und kartiert und die Firecrawl-v2-API auf localhost bereitstellt. Suche, Alexandria und Seiten, die Ihren Rechner abweisen, laufen über Firecrawl Cloud, sofern FIRECRAWL_CLOUD=off nicht g
+- Laut Firecrawls Self-Hosting-Leitfaden kann die LLM-gestützte Extraktion Ollama oder einen OpenAI-kompatiblen Anbieter nutzen, und Sie sollten diesen Weg separat testen. Die Doku von Olares nennt, dass die lokale Ollama-Extraktion mit „Failed to parse URL from /responses“ fehlschlagen kann. PromptQu
+- Laut Firecrawls GitHub-Repository ja: firecrawl-mcp-server steht unter der MIT-Lizenz und richtet sich an Clients wie Claude, Cursor und Windsurf. Firecrawl Local kann sich außerdem selbst als MCP-Server eintragen.
+- Der Self-Hosting-Leitfaden (gelesen am 23. Dezember 2026) sagt, dass Firecrawl keine geprüfte Mindestgröße für den Host veröffentlicht; der Stack startet mehrere Dienste, planen Sie die Kapazität also und testen Sie sie.
+- Laut Datenschutzerklärung (gelesen am 23. Dezember 2026) stehen Firecrawls Server in den USA, und Daten können auf dem Transportweg andere Länder durchlaufen. PromptQuorum fand in Erklärung und Nutzungsbedingungen keine Erwähnung von Modelltraining.
+- Wer ist für das verantwortlich, was ich scrape?
+- Laut Firecrawls Nutzungsbedingungen (gelesen am 23. Dezember 2026) versichern Sie, die Dienste nur in Übereinstimmung mit allen geltenden Gesetzen und Vorschriften zu nutzen. PromptQuorum bewertet nicht, ob ein bestimmter Scrape rechtmäßig ist; das ist keine Rechtsberatung.
+- Nein. Diese Rezension stützt sich auf Seiten, die PromptQuorum am 23. Dezember 2026 gelesen hat: die offizielle Website, die Dokumentation, das GitHub-Repository, die Preisseite, die Datenschutzerklärung und die Nutzungsbedingungen, nicht auf eigene Benchmarks.
+- Offizielle Website; am 23. Dezember 2026 für Produktüberblick und Benchmark-Angaben gelesen.
+- Tarife, Credits und Credit-Kosten pro Operation; die Seite nennt „Effective December 21, 2026“.
+- Angaben zu Unternehmen, Datenstandort und Aufbewahrung; letzte Überarbeitung am 26. Dezember 2024 angegeben.
+- https://www.firecrawl.dev/terms-of-service
+- Firecrawl-Nutzungsbedingungen
+- Bedingungen zu Erstattung, Rechtskonformität und anwendbarem Recht.
+- Quell-Repository, README und SELF_HOST.md; AGPL-3.0.
+- Letztes veröffentlichtes GitHub-Release, 19. Juni 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Firecrawl Security Advisories
+- Veröffentlichte Advisories, darunter CVE-2026-72905 und CVE-2026-72904.
+- Unterstützte und nicht unterstützte Funktionen, Voraussetzungen, Sicherheit und Ollama-Hinweis.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open Source oder Firecrawl Cloud
+- Funktionsvergleich zwischen Self-Hosting und Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Firecrawl-Local-Dokumentation
+- Installation, Befehle, was wo läuft, Sicherheit und Grenzen.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local auf crates.io
+- Version 0.1.1, AGPL-3.0, veröffentlicht am 19. November 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Firecrawl-Leitfaden zum fortgeschrittenen Scraping
+- robots.txt-Verhalten und das User-Agent-Token FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Hinweis eines Dritten zu Fehlern bei der lokalen Ollama-Extraktion.
+- [Browser Use Review](/de/power-local-llm/browser-use-review) — eine Bibliothek, mit der ein KI-Modell einen echten Browser steuert.
+- [Local LLM Software Directory](/de/directory) — der vollständige Katalog lokaler KI-Tools, einschließlich des Firecrawl-Eintrags.
+- /images/firecrawl-review-hero-es.webp
+- Desarrolladores que quieren pasar páginas web a una canalización de LLM local o en la nube como Markdown o JSON limpio, mediante una API alojada, una pila Docker autoalojada o el binario Firecrawl Local
+- Reseña de Firecrawl: API de datos web de código abierto para LLM
+- Reseña de Firecrawl: precio, plan gratis y autoalojamiento
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), código fuente en [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) es una API de datos web que convierte sitios web en Markdown, HTML, capturas de pantalla o JSON estructurado para aplicaciones de LLM. Tiene lugar en un d
+- Firecrawl convierte sitios web en Markdown o JSON para LLM. Qué dice su documentación sobre AGPL-3.0, Firecrawl Local, autoalojamiento, Ollama y precios.
+- **Según Firecrawl (leído el 23 de diciembre de 2026), su API de datos web AGPL-3.0 devuelve páginas como Markdown o JSON, mediante un servicio alojado, una pila Docker Compose o el binario Firecrawl Local.** PromptQuorum no la probó.
+- ¿Puede Firecrawl ejecutarse en mi propio hardware?
+- En parte, según la documentación de Firecrawl leída el 23 de diciembre de 2026. La pila Docker Compose ejecuta las rutas básicas de scrape, crawl, map y search y puede usar Ollama o un endpoint compatible con OpenAI para las funciones basadas en LLM; Firecrawl Local es un binario único aparte. Alexa
+- Licencia: AGPL-3.0 según la API de GitHub (leída el 23 de diciembre de 2026), con más de ${ST.es('firecrawl', 'bare')} estrellas en GitHub
+- Versiones: la última versión publicada en GitHub es v2.11.0 (19 de junio de 2026); la lista de etiquetas llegó a v2.11.987 el 22 de diciembre de 2026 y el último push fue el 23 de diciembre de 2026, por lo que no se aplica aviso de proyecto inactivo
+- Interfaces según el README: API REST, SDK para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP y Elixir, una CLI y un servidor MCP
+- Firecrawl autoalojado frente a alojado
+- Firecrawl Local: un binario en tu equipo
+- Cómo obtener Firecrawl: API alojada, Local o Docker Compose
+- Según el sitio y la documentación de Firecrawl (leídos el 23 de diciembre de 2026), Firecrawl convierte sitios web en Markdown o JSON listos para LLM y se ofrece como servicio alojado con plan gratuito, como pila Docker Compose o como el binario Firecrawl Local.
+- Firecrawl visita páginas web por ti y devuelve texto limpio que un modelo de lenguaje puede leer. Según su documentación, puedes pagar la versión alojada o ejecutar tu propia copia, y un modelo de Ollama puede encargarse del paso de extracción en tu hardware. PromptQuorum leyó estas páginas y no pro
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026): un plan gratuito de 1.000 créditos al mes y planes de pago desde 16 $ al mes con facturación anual (19 $ mensual); el código es gratis de autoalojar con AGPL-3.0, pero los servidores los pones tú
+- Según la guía de autoalojamiento de Firecrawl, la pila Docker Compose deja fuera Fire-engine, las capturas de pantalla, las acciones de página, Agent, Interact y Alexandria
+- Según la documentación de Firecrawl, Firecrawl Local es un binario único que hace scrape, crawl y map en tu equipo; la búsqueda y Alexandria pasan por Firecrawl Cloud salvo que definas FIRECRAWL_CLOUD=off
+- La extracción con modelos locales mediante Ollama es compatible según la documentación de Firecrawl, que indica probar esa vía por separado; la documentación de Olares dice que puede fallar con «Failed to parse URL from /responses»
+- Según la guía de autoalojamiento, la API autoalojada por defecto no tiene autenticación, y GitHub lista un aviso crítico de ejecución remota de código corregido en v2.11.31, así que fija una versión actual
+- La política de privacidad de Firecrawl indica que sus servidores están en Estados Unidos y describe a la empresa como corporación de Delaware
+- **Según Firecrawl, es infraestructura de conocimiento para agentes de IA: le envías una URL o una consulta de búsqueda y devuelve el contenido de la página en un formato que un LLM puede usar directamente.** La empresa opera el servicio alojado en [firecrawl.dev](https://www.firecrawl.dev). Su págin
+- Tipo de producto: una API REST con SDK, CLI y servidor MCP, ofrecida como servicio alojado y como código fuente que puedes ejecutar tú
+- Repositorio: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), más de ${ST.es('firecrawl', 'bare')} estrellas y último push el 23 de diciembre de 2026, según la API de GitHub (leída el 23 de diciembre de 2026)
+- Licencia: según el README, principalmente AGPL-3.0, con los SDK y algunos componentes de interfaz bajo MIT; consulta el [archivo LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Empresa: la política de privacidad nombra a SideGuide Technologies Inc. d/b/a Firecrawl, «registered as a corporation in Delaware»
+- Cumplimiento: la página de precios lista SOC 2 Type II en seguridad y el sitio muestra una insignia SOC 2; PromptQuorum no ha auditado esas menciones
+- La página principal de Firecrawl afirma una cobertura del 96 % en su propio benchmark de 1.000 URL del 13 de enero de 2026 y una latencia P95 de 3.387 ms. Son cifras del fabricante, no mediciones de PromptQuorum.
+- Firecrawl agrupa sus endpoints según cuánta parte de la web quieres leer de una vez. Según su guía de autoalojamiento, los cuatro primeros están en la pila autoalojada por defecto; el resto son funciones de Cloud.
+- **Scrape** — obtiene una URL y devuelve Markdown, HTML, metadatos o JSON basado en un esquema; también analiza PDF y archivos DOCX alojados en la web
+- **Crawl** — hace scrape de todas las páginas accesibles de un sitio con una sola solicitud
+- **Map** — lista las URL de un sitio sin hacer scrape de su contenido
+- **Search** — ejecuta una búsqueda web y devuelve resultados con el contenido completo de la página
+- **Monitor** — vuelve a revisar una página según un calendario y avisa de cambios; la página de precios indica 1 crédito por página y revisión
+- **Interact** — hace scrape de una página y luego hace clic, navega y la opera con prompts o código (función de Cloud)
+- **Agent** — describes los datos que necesitas y Firecrawl los reúne de forma autónoma (función de Cloud)
+- Según la guía de scraping avanzado de Firecrawl, su rastreador lee robots.txt y aplica las reglas escritas para el token de agente de usuario FirecrawlAgent y las escritas para *. Si un scrape concreto está permitido lo decides tú; esta reseña no lo evalúa.
+- Firecrawl autoalojado frente a alojado
+- **Según la documentación de Firecrawl, la pila Docker Compose autoalojada cubre las rutas básicas de scrape, crawl, map y search; el servicio alojado añade Fire-engine, Alexandria y varias funciones.** El [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) del repositorio, 
+- No incluido; ejecuta Fire-engine aparte
+- No están en la pila por defecto
+- Proveedores de Alexandria
+- No incluidos; se ejecutan en Firecrawl Cloud
+- Sí, precio por herramienta
+- Conecta Ollama o un proveedor compatible con OpenAI
+- Tú te encargas de seguridad, uptime y actualizaciones
+- Pila: según SELF_HOST.md, Compose ejecuta la API y los workers, Playwright, Redis, RabbitMQ, una cola PostgreSQL y un backend FoundationDB opcional; solo se publica la API, en el puerto 3002
+- Requisitos: Git, Docker con Compose v2 y curl; según la guía, Firecrawl no publica un tamaño mínimo de host verificado
+- Versión: el inicio rápido de la guía fija v2.11.162, mientras que la lista de etiquetas del repositorio llegó a v2.11.987 el 22 de diciembre de 2026; la guía indica revisar el docker-compose.yaml de la versión de destino antes de actualizar
+- Seguridad: GitHub lista avisos publicados sobre una ejecución remota de código crítica (CVE-2026-72905, corregida en v2.11.31) y una lectura arbitraria de archivos (CVE-2026-72904, corregida en v2.11.32), ambos publicados el 29 de julio de 2026; la guía indica además usar v2.11.586 o posterior por u
+- Antes de producción: según SELF_HOST.md, la API por defecto no tiene autenticación y el archivo Compose no define volúmenes persistentes, así que añade antes autenticación, TLS, copias de seguridad y monitorización
+- Como el código tiene licencia AGPL-3.0, consulta con tu equipo legal sus condiciones de uso en red antes de ofrecer una copia modificada a terceros como servicio.
+- Firecrawl Local: un binario en tu equipo
+- **Según la documentación de Firecrawl, Firecrawl Local es un binario que hace scrape, crawl y map de sitios web desde tu propio equipo, sin base de datos, cola ni contenedor que mantener.** El código está en apps/local del repositorio, y crates.io lista firecrawl-local 0.1.1 con licencia AGPL-3.0, p
+- cargo install firecrawl-local (Rust, compilador C)
+- git clone, archivo .env, docker compose up
+- Un binario, sin base de datos ni cola
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Incluida en la pila por defecto
+- Se omiten con una advertencia
+- Ollama o proveedor compatible con OpenAI
+- Requieren Chrome en tu equipo
+- No están en la pila por defecto
+- En memoria, terminan tras una hora
+- Cola respaldada por PostgreSQL
+- Se ejecuta en tu equipo, según la documentación: scrape, crawl, map, batch scrape y análisis de PDF y archivos de Office; las páginas que necesitan JavaScript se renderizan en el Chrome o Chromium que ya tengas
+- Pasa por Firecrawl Cloud, según la documentación: búsqueda, páginas que rechazan tu equipo y Alexandria; FIRECRAWL_CLOUD=off está documentado como «nada va a Firecrawl Cloud», y las llamadas a Cloud llevan un ID de instalación aleatorio y el nombre de la herramienta
+- Configuración del agente: firecrawl-local init añade un servidor MCP a Cursor, Windsurf, Gemini CLI, Codex, Claude Code y Claude Desktop; el paquete MCP necesita Node.js 22 o posterior
+- API en localhost: firecrawl-local serve responde la API v2 de Firecrawl en el puerto 3002, escucha en 127.0.0.1 según la documentación y no necesita clave de API para las rutas locales
+- Precaución con prompt injection: según la documentación, un agente que lea una página con instrucciones ocultas podría ser dirigido a una URL interna; sugiere registrar el servidor MCP con --public-only si navega por sitios en los que no confías
+- La documentación de Firecrawl enumera los límites: los formatos json y summary se omiten, las acciones del navegador se ignoran, los trabajos viven en memoria y no se sirven las rutas de API v0 y v1.
+- Cómo obtener Firecrawl: API alojada, Local o Docker Compose
+- **Firecrawl no tiene instalador de escritorio: lo más fácil es registrarse en la API alojada, Firecrawl Local necesita una toolchain de Rust y la vía Docker Compose es una configuración de varios pasos que requiere terminal.**
+- Sitio web y registro de la API alojada
+- Documentación de Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/es/contributing/self-host)
+- La API alojada necesita una clave de API; el README describe además un modo sin clave para MCP, CLI y API, limitado por dirección IP y por día. La guía de autoalojamiento indica fijar una versión exacta en lugar de seguir la rama main.
+- **Según firecrawl.dev/pricing, los planes alojados de Firecrawl se cobran en créditos, empezando por un plan gratuito de 1.000 créditos al mes.** La página (leída el 23 de diciembre de 2026) indica «Effective December 21, 2026. Prices in USD.» Los precios mensuales de abajo corresponden a facturació
+- 15.000 créditos, 5 simultáneas
+- 333 $/mes (399 $ mensual)
+- 599 $/mes (749 $ mensual)
+- Según la página de precios, scrape y crawl cuestan 1 crédito por página, map 1 crédito por llamada, monitor 1 crédito por página y revisión y search 2 créditos por 10 resultados
+- Interact se factura por minuto de navegador: 2 créditos para sesiones solo con código y 7 cuando la sesión usa un prompt; los formatos JSON, question y highlight suman 4 créditos por página en scrape y crawl
+- Un scrape sin resultado es gratuito, igual que una página que responde con estado 401, 403 o 429; otros estados de error, como 404 o 500, siguen costando 1 crédito
+- Los créditos se acumulan solo en Scale (un mes) y Enterprise; el pago por uso añade créditos en pasos de 5 USD hasta un límite mensual que tú fijas; los pagos pasan por Stripe
+- Los términos de Firecrawl dicen: «We do not provide refunds for any reason on our Services»; los usuarios pueden cancelar y los cargos terminan al final del periodo de facturación en curso
+- Según Firecrawl, impuestos como el IVA se calculan según tu ubicación, y un número fiscal no siempre cambia el importe. PromptQuorum no pudo confirmar una lista de precios en otra moneda, así que todas las cifras están en dólares estadounidenses.
+- Firecrawl encaja con desarrolladores que necesitan contenido web en un formato listo para LLM y prefieren no construir su propio rastreador y renderizador. Es la lectura de PromptQuorum de la documentación, no un resultado de pruebas.
+- Alimentas canalizaciones de RAG, agentes o fine-tuning con páginas web y quieres Markdown o JSON en lugar de HTML sin procesar
+- Quieres hacer scrape y crawl en tu propio equipo con un binario (Firecrawl Local) o puedes operar una pila Docker Compose para las rutas básicas
+- Necesitas acciones de página, Interact o Agent sin pagar el servicio alojado
+- Quieres una aplicación de escritorio con doble clic, sin terminal, clave de API ni toolchain de Rust
+- No puedes aceptar a un procesador con sede en EE. UU. para el contenido extraído en el plan alojado
+- **El directorio lista una sola herramienta más en la misma categoría de scraping, el motor de navegador headless Obscura; las reseñas más cercanas son frameworks que consumen datos web.** Firecrawl está antes que ellos: produce el texto limpio y un framework decide qué hacer con él.
+- Framework general para aplicaciones de LLM
+- Framework de agentes con tipado seguro sobre Pydantic
+- Programar, no promptear, canalizaciones de modelos de lenguaje
+- Permite que un modelo de IA maneje un navegador real
+- [Reseña de Browser Use](/es/power-local-llm/browser-use-review)
+- Consulta el [Local LLM Software Directory](/es/directory) para ver el catálogo completo, con las entradas de Firecrawl y Obscura.
+- ¿Firecrawl es de código abierto?
+- Según su README (leído el 23 de diciembre de 2026), el repositorio tiene principalmente licencia AGPL-3.0, con los SDK y algunos componentes de interfaz bajo MIT. Según la documentación de Firecrawl, el servicio alojado añade Fire-engine, Alexandria, Agent e Interact, que la pila autoalojada no incl
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026), el plan Free da 1.000 créditos al mes sin tarjeta, y el código AGPL-3.0 se puede autoalojar sin coste de licencia, aunque tus propios servidores los pagas tú. El README describe además un modo sin clave limitado por dirección IP y por d
+- ¿Cuánto cuesta Firecrawl?
+- Según firecrawl.dev/pricing (leído el 23 de diciembre de 2026), los planes de pago van de 16 $ al mes con facturación anual (19 $ mensual) en Hobby a 599 $ al mes con facturación anual (749 $ mensual) en Scale, más precios a medida para Enterprise. Todos los precios están en dólares estadounidenses 
+- Según la documentación de Firecrawl (leída el 23 de diciembre de 2026), es un binario que hace scrape, crawl y map desde tu equipo y sirve la API v2 de Firecrawl en localhost. La búsqueda, Alexandria y las páginas que rechazan tu equipo pasan por Firecrawl Cloud salvo que definas FIRECRAWL_CLOUD=off
+- ¿Firecrawl funciona con Ollama?
+- Según la guía de autoalojamiento de Firecrawl, la extracción basada en LLM puede usar Ollama o un proveedor compatible con OpenAI, y conviene probar esa vía por separado. La documentación de Olares dice que la extracción local con Ollama puede fallar con «Failed to parse URL from /responses». Prompt
+- Según el repositorio de GitHub de Firecrawl, sí: firecrawl-mcp-server tiene licencia MIT y está pensado para clientes como Claude, Cursor y Windsurf. Firecrawl Local también puede registrarse como servidor MCP.
+- La guía de autoalojamiento (leída el 23 de diciembre de 2026) dice que Firecrawl no publica un tamaño mínimo de host verificado; la pila ejecuta varios servicios, así que planifica la capacidad y pruébala.
+- Según la política de privacidad (leída el 23 de diciembre de 2026), los servidores de Firecrawl están en Estados Unidos y los datos pueden pasar por otros países durante la transmisión. La política y los términos que leyó PromptQuorum no mencionan el entrenamiento de modelos.
+- ¿Quién es responsable de lo que extraigo?
+- Según los términos de servicio de Firecrawl (leídos el 23 de diciembre de 2026), declaras que usarás los servicios solo cumpliendo todas las leyes y normas aplicables. PromptQuorum no evalúa si un scrape concreto es legal; esto no es asesoramiento jurídico.
+- ¿PromptQuorum ha probado Firecrawl?
+- No. Esta reseña se basa en páginas que PromptQuorum leyó el 23 de diciembre de 2026: el sitio oficial, la documentación, el repositorio de GitHub, la página de precios, la política de privacidad y los términos, no en pruebas propias.
+- Sitio oficial; leído el 23 de diciembre de 2026 para la descripción del producto y las afirmaciones de benchmark.
+- Planes, créditos y coste en créditos por operación; la página indica «Effective December 21, 2026».
+- Empresa, ubicación de los datos y retención; última revisión indicada: 26 de diciembre de 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Términos de servicio de Firecrawl
+- Términos de reembolso, cumplimiento de la ley y ley aplicable.
+- Repositorio, README y SELF_HOST.md; AGPL-3.0.
+- Última versión publicada en GitHub, 19 de junio de 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avisos de seguridad de Firecrawl
+- Avisos publicados, incluidos CVE-2026-72905 y CVE-2026-72904.
+- https://docs.firecrawl.dev/es/contributing/self-host
+- Funciones compatibles y no compatibles, requisitos, seguridad y nota sobre Ollama.
+- https://docs.firecrawl.dev/es/contributing/open-source-or-cloud
+- Código abierto o Firecrawl Cloud
+- Comparación de capacidades entre autoalojamiento y Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentación de Firecrawl Local
+- Instalación, comandos, qué se ejecuta dónde, seguridad y límites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local en crates.io
+- Versión 0.1.1, AGPL-3.0, publicada el 19 de noviembre de 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guía de scraping avanzado de Firecrawl
+- Comportamiento de robots.txt y el token de agente FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Nota de un tercero sobre errores en la extracción local con Ollama.
+- [Reseña de LangChain](/es/power-local-llm/langchain-review) — un framework general que puede consumir contenido web extraído.
+- [Reseña de Browser Use](/es/power-local-llm/browser-use-review) — una biblioteca que permite que un modelo de IA maneje un navegador real.
+- [Local LLM Software Directory](/es/directory) — el catálogo completo de herramientas de IA local, incluida la entrada de Firecrawl.
+- /images/firecrawl-review-hero-fr.webp
+- Développeurs qui veulent transmettre des pages web à un pipeline LLM local ou cloud sous forme de Markdown ou de JSON propre, via une API hébergée, une pile Docker auto-hébergée ou le binaire Firecrawl Local
+- Avis sur Firecrawl : API open source de données web pour LLM
+- Avis sur Firecrawl : API de scraping open source pour LLM
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), code source sur [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) est une API de données web qui transforme des sites en Markdown, HTML, captures d\'écran ou JSON structuré pour des applications LLM. Il a sa place dans un
+- Firecrawl convertit des sites en Markdown ou JSON pour LLM. Ce que dit sa documentation sur AGPL-3.0, Firecrawl Local, l\'auto-hébergement, Ollama, prix.
+- **Selon Firecrawl (lu le 23 décembre 2026), son API de données web sous AGPL-3.0 renvoie des pages en Markdown ou JSON, via un service hébergé, une pile Docker Compose ou le binaire Firecrawl Local.** PromptQuorum ne l\'a pas testée.
+- Firecrawl peut-il tourner sur mon propre matériel ?
+- En partie, selon la documentation de Firecrawl lue le 23 décembre 2026. La pile Docker Compose exécute les routes de base scrape, crawl, map et search et peut utiliser Ollama ou un point d\'accès compatible OpenAI pour les fonctions appuyées sur un LLM ; Firecrawl Local est un binaire unique distinc
+- Licence : AGPL-3.0 d'après l'API GitHub (lue le 23 décembre 2026), avec plus de ${ST.fr('firecrawl', 'bare')} étoiles GitHub
+- Versions : la dernière version publiée sur GitHub est v2.11.0 (19 juin 2026) ; la liste des tags atteignait v2.11.987 le 22 décembre 2026 et le dernier push date du 23 décembre 2026, donc aucun avertissement de projet inactif ne s\'applique
+- Interfaces d\'après le README : API REST, SDK pour Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP et Elixir, une CLI et un serveur MCP
+- Firecrawl Local : un binaire sur votre machine
+- Obtenir Firecrawl : API hébergée, Local ou Docker Compose
+- Selon le site et la documentation de Firecrawl (lus le 23 décembre 2026), Firecrawl convertit des sites web en Markdown ou JSON prêts pour les LLM et se propose comme service hébergé avec offre gratuite, comme pile Docker Compose ou comme binaire Firecrawl Local.
+- Firecrawl visite des pages web à votre place et renvoie un texte propre qu\'un modèle de langage sait lire. D\'après sa documentation, vous pouvez payer la version hébergée ou faire tourner votre propre copie, et un modèle Ollama peut prendre en charge l\'étape d\'extraction sur votre matériel. Prom
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026) : une offre gratuite de 1 000 crédits par mois et des offres payantes à partir de 16 $ par mois en facturation annuelle (19 $ en mensuel) ; le code s\'auto-héberge sans frais de licence sous AGPL-3.0, mais les serveurs restent à votre charge
+- D\'après le guide d\'auto-hébergement de Firecrawl, la pile Docker Compose laisse de côté Fire-engine, les captures d\'écran, les actions de page, Agent, Interact et Alexandria
+- D\'après la documentation de Firecrawl, Firecrawl Local est un binaire unique qui fait du scrape, du crawl et du map sur votre machine ; la recherche et Alexandria passent par Firecrawl Cloud, sauf si vous définissez FIRECRAWL_CLOUD=off
+- L\'extraction avec un modèle local via Ollama est prise en charge selon la documentation de Firecrawl, qui recommande de tester cette voie séparément ; la documentation d\'Olares indique qu\'elle peut échouer avec « Failed to parse URL from /responses »
+- D\'après le guide d\'auto-hébergement, l\'API auto-hébergée par défaut n\'est pas authentifiée, et GitHub répertorie un avis critique d\'exécution de code à distance corrigé dans v2.11.31 ; épinglez donc une version récente
+- La politique de confidentialité de Firecrawl indique que ses serveurs se trouvent aux États-Unis et décrit l\'entreprise comme une société du Delaware
+- **Selon Firecrawl, il s\'agit d\'une infrastructure de connaissances pour agents IA : on lui envoie une URL ou une requête de recherche, et il renvoie le contenu de la page dans un format qu\'un LLM peut utiliser directement.** L\'entreprise exploite le service hébergé sur [firecrawl.dev](https://ww
+- Type de produit : une API REST avec SDK, CLI et serveur MCP, proposée comme service hébergé et comme code source que vous pouvez exécuter vous-même
+- Dépôt : [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), plus de ${ST.fr('firecrawl', 'bare')} étoiles et dernier push le 23 décembre 2026, d'après l'API GitHub (lue le 23 décembre 2026)
+- Licence : d\'après le README, principalement AGPL-3.0, avec les SDK et certains composants d\'interface sous MIT ; voir le [fichier LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Entreprise : la politique de confidentialité nomme SideGuide Technologies Inc. d/b/a Firecrawl, « registered as a corporation in Delaware »
+- Conformité : la page des tarifs mentionne SOC 2 Type II au chapitre sécurité et le site affiche un badge SOC 2 ; PromptQuorum n\'a pas audité ces mentions
+- La page d\'accueil de Firecrawl revendique une couverture de 96 % sur son propre benchmark de 1 000 URL exécuté le 13 janvier 2026 et une latence P95 de 3 387 ms. Ce sont des chiffres du fabricant, pas des mesures de PromptQuorum.
+- Firecrawl regroupe ses points d\'accès selon la part du web que vous voulez lire d\'un coup. D\'après son guide d\'auto-hébergement, les quatre premiers ci-dessous figurent dans la pile auto-hébergée par défaut ; les autres sont des fonctions Cloud.
+- **Scrape** — récupère une URL et renvoie du Markdown, du HTML, des métadonnées ou du JSON selon un schéma ; les PDF et fichiers DOCX hébergés sur le web sont aussi analysés
+- **Crawl** — extrait toutes les pages accessibles d\'un site à partir d\'une seule requête
+- **Map** — liste les URL d\'un site sans extraire leur contenu
+- **Search** — lance une recherche web et renvoie les résultats avec le contenu complet de la page
+- **Monitor** — revérifie une page selon un calendrier et signale les changements ; la page des tarifs indique 1 crédit par page et par vérification
+- **Interact** — extrait une page, puis clique, navigue et la manipule avec des prompts ou du code (fonction Cloud)
+- **Agent** — vous décrivez les données voulues et Firecrawl les rassemble de façon autonome (fonction Cloud)
+- D\'après le guide de scraping avancé de Firecrawl, son robot lit robots.txt et applique les règles écrites pour le jeton d\'agent utilisateur FirecrawlAgent ainsi que celles écrites pour *. Savoir si un scrape donné est permis relève de votre décision ; cet avis ne l\'évalue pas.
+- **D\'après la documentation de Firecrawl, la pile Docker Compose auto-hébergée couvre les routes de base scrape, crawl, map et search ; le service hébergé y ajoute Fire-engine, Alexandria et plusieurs fonctions.** Le fichier [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.m
+- Non inclus ; Fire-engine à part
+- Passer par Firecrawl Cloud
+- Non inclus ; sur Firecrawl Cloud
+- Sécurité, disponibilité et mises à jour à votre charge
+- Pile : d\'après SELF_HOST.md, Compose exécute l\'API et les workers, Playwright, Redis, RabbitMQ, une file PostgreSQL et un backend FoundationDB facultatif ; seule l\'API est publiée, sur le port 3002
+- Prérequis : Git, Docker avec Compose v2 et curl ; le guide précise que Firecrawl ne publie pas de taille minimale d\'hôte vérifiée
+- Version : le démarrage rapide du guide épingle v2.11.162, alors que la liste des tags du dépôt atteignait v2.11.987 le 22 décembre 2026 ; le guide recommande de consulter le docker-compose.yaml de la version visée avant toute mise à jour
+- Sécurité : GitHub répertorie des avis publiés pour une exécution de code à distance critique (CVE-2026-72905, corrigée dans v2.11.31) et une lecture arbitraire de fichiers (CVE-2026-72904, corrigée dans v2.11.32), tous deux publiés le 29 juillet 2026 ; le guide recommande aussi v2.11.586 ou plus réc
+- Avant la production : d\'après SELF_HOST.md, l\'API par défaut n\'a pas d\'authentification et le fichier Compose ne définit aucun volume persistant ; ajoutez d\'abord authentification, TLS, sauvegardes et supervision
+- Le code étant sous licence AGPL-3.0, faites vérifier par votre service juridique ses conditions d\'usage en réseau avant de proposer une copie modifiée à des tiers comme service.
+- Firecrawl Local : un binaire sur votre machine
+- **D\'après la documentation de Firecrawl, Firecrawl Local est un binaire qui fait du scrape, du crawl et du map de sites web depuis votre propre machine, sans base de données, file d\'attente ni conteneur à exploiter.** Le code source se trouve dans apps/local du dépôt, et crates.io répertorie firec
+- cargo install firecrawl-local (Rust, compilateur C)
+- git clone, fichier .env, docker compose up
+- Un binaire, sans base ni file
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Passe par Firecrawl Cloud
+- Incluse dans la pile par défaut
+- Ignorés avec un avertissement
+- Ollama ou fournisseur compatible OpenAI
+- Chrome requis sur votre machine
+- Absentes de la pile par défaut
+- En mémoire, arrêt après une heure
+- File appuyée sur PostgreSQL
+- Tourne sur votre machine, d\'après la documentation : scrape, crawl, map, batch scrape et analyse de PDF ou de fichiers Office ; les pages qui exigent JavaScript s\'affichent dans le Chrome ou Chromium déjà installé
+- Passe par Firecrawl Cloud, d\'après la documentation : recherche, pages qui refusent votre machine et Alexandria ; FIRECRAWL_CLOUD=off est documenté comme n\'envoyant rien à Firecrawl Cloud, et les appels au cloud portent un identifiant d\'installation aléatoire et le nom de l\'outil
+- Configuration de l\'agent : firecrawl-local init ajoute un serveur MCP à Cursor, Windsurf, Gemini CLI, Codex, Claude Code et Claude Desktop ; le paquet MCP exige Node.js 22 ou plus récent
+- API en localhost : firecrawl-local serve répond à l\'API v2 de Firecrawl sur le port 3002 et, d\'après la documentation, écoute sur 127.0.0.1 sans clé d\'API pour les routes locales
+- Prudence face à l\'injection de prompt : la documentation indique qu\'un agent qui lit une page contenant des instructions cachées pourrait être orienté vers une URL interne, et suggère d\'enregistrer le serveur MCP avec --public-only s\'il navigue sur des sites en lesquels vous n\'avez pas confianc
+- La documentation de Firecrawl énumère les limites : les formats json et summary sont ignorés, les actions du navigateur sont ignorées, les tâches vivent en mémoire et les routes d\'API v0 et v1 ne sont pas servies.
+- Obtenir Firecrawl : API hébergée, Local ou Docker Compose
+- **Firecrawl n\'a pas d\'installeur de bureau : le plus simple est de s\'inscrire à l\'API hébergée, Firecrawl Local demande une chaîne d\'outils Rust et la voie Docker Compose est une installation en plusieurs étapes qui exige un terminal.**
+- Documentation de Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/fr/contributing/self-host)
+- L\'API hébergée exige une clé d\'API ; le README décrit aussi un mode sans clé pour MCP, la CLI et l\'API, plafonné par adresse IP et par jour. Le guide d\'auto-hébergement recommande d\'épingler une version précise plutôt que de suivre la branche main.
+- **D\'après firecrawl.dev/pricing, les offres hébergées de Firecrawl sont facturées en crédits, à partir d\'une offre gratuite de 1 000 crédits par mois.** La page (lue le 23 décembre 2026) indique « Effective December 21, 2026. Prices in USD. » Les prix mensuels ci-dessous correspondent à une factur
+- 16 $/mois (19 $ en mensuel)
+- 15 000 crédits, 5 simultanées
+- 83 $/mois (99 $ en mensuel)
+- 333 $/mois (399 $ en mensuel)
+- 599 $/mois (749 $ en mensuel)
+- D\'après la page des tarifs : scrape et crawl coûtent 1 crédit par page, map 1 crédit par appel, monitor 1 crédit par page et par vérification et search 2 crédits pour 10 résultats
+- Interact est facturé à la minute de navigateur : 2 crédits pour les sessions en code seul et 7 lorsque la session utilise un prompt ; les formats JSON, question et highlight ajoutent 4 crédits par page en scrape et crawl
+- Un scrape sans résultat est gratuit, comme une page répondant par un statut 401, 403 ou 429 ; les autres statuts d\'erreur, comme 404 ou 500, coûtent encore 1 crédit
+- Les crédits sont reportés uniquement avec Scale (un mois) et Enterprise ; le paiement à l\'usage ajoute des crédits par tranches de 5 USD jusqu\'à une limite mensuelle que vous fixez ; les paiements passent par Stripe
+- Les conditions de Firecrawl indiquent : « We do not provide refunds for any reason on our Services » ; les utilisateurs peuvent résilier et les prélèvements cessent à la fin de la période de facturation en cours
+- Selon Firecrawl, les taxes comme la TVA sont calculées d\'après votre localisation, et un numéro fiscal ne modifie pas toujours le montant. PromptQuorum n\'a pas pu confirmer de grille tarifaire dans une autre devise ; tous les chiffres sont donc en dollars américains.
+- Firecrawl convient aux développeurs qui ont besoin de contenu web dans un format prêt pour les LLM et préfèrent ne pas construire leur propre robot d\'exploration et moteur de rendu. C\'est la lecture de la documentation par PromptQuorum, pas un résultat de test.
+- Utilisez Firecrawl si vous
+- Alimentez des pipelines RAG, des agents ou du fine-tuning avec des pages web et voulez du Markdown ou du JSON plutôt que du HTML brut
+- Voulez faire du scrape et du crawl sur votre propre machine avec un binaire (Firecrawl Local) ou pouvez exploiter une pile Docker Compose pour les routes de base
+- Avez besoin d\'actions de page, d\'Interact ou d\'Agent sans payer le service hébergé
+- Voulez une application de bureau à double-clic, sans terminal, clé d\'API ni chaîne d\'outils Rust
+- **L\'annuaire répertorie un seul autre outil de la même catégorie de scraping web, le moteur de navigateur headless Obscura ; les avis les plus proches portent sur des frameworks qui consomment des données web.** Firecrawl se situe en amont : il produit le texte propre, et un framework décide quoi e
+- Framework généraliste d\'applications LLM
+- [Avis sur LangChain](/fr/power-local-llm/langchain-review)
+- Framework d\'agents typé, bâti sur Pydantic
+- [Avis sur Pydantic AI](/fr/power-local-llm/pydantic-ai-review)
+- Programmer, et non promptiser, des pipelines de modèles de langage
+- [Avis sur DSPy](/fr/power-local-llm/dspy-review)
+- Laisse un modèle IA piloter un vrai navigateur
+- [Avis sur Browser Use](/fr/power-local-llm/browser-use-review)
+- Consultez le [Local LLM Software Directory](/fr/directory) pour le catalogue complet, avec les fiches de Firecrawl et d\'Obscura.
+- Selon son README (lu le 23 décembre 2026), le dépôt est principalement sous licence AGPL-3.0, avec les SDK et certains composants d\'interface sous MIT. D\'après la documentation de Firecrawl, le service hébergé ajoute Fire-engine, Alexandria, Agent et Interact, que la pile auto-hébergée ne comprend
+- Firecrawl est-il gratuit ?
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026), l\'offre Free donne 1 000 crédits par mois sans carte, et le code AGPL-3.0 peut être auto-hébergé sans frais de licence, mais vos propres serveurs restent à votre charge. Le README décrit aussi un mode sans clé plafonné par adresse IP et par j
+- Combien coûte Firecrawl ?
+- D\'après firecrawl.dev/pricing (lu le 23 décembre 2026), les offres payantes vont de 16 $ par mois en facturation annuelle (19 $ en mensuel) pour Hobby à 599 $ par mois en facturation annuelle (749 $ en mensuel) pour Scale, plus une tarification Enterprise sur mesure. Tous les prix sont en dollars a
+- Qu\'est-ce que Firecrawl Local ?
+- D\'après la documentation de Firecrawl (lue le 23 décembre 2026), c\'est un binaire qui fait du scrape, du crawl et du map depuis votre machine et sert l\'API v2 de Firecrawl en localhost. La recherche, Alexandria et les pages qui refusent votre machine passent par Firecrawl Cloud, sauf avec FIRECRA
+- D\'après le guide d\'auto-hébergement de Firecrawl, l\'extraction appuyée sur un LLM peut utiliser Ollama ou un fournisseur compatible OpenAI, et il faut tester cette voie séparément. La documentation d\'Olares indique que l\'extraction locale avec Ollama peut échouer avec « Failed to parse URL from
+- D\'après le dépôt GitHub de Firecrawl, oui : firecrawl-mcp-server est sous licence MIT et vise des clients comme Claude, Cursor et Windsurf. Firecrawl Local peut aussi s\'enregistrer lui-même comme serveur MCP.
+- Le guide d\'auto-hébergement (lu le 23 décembre 2026) indique que Firecrawl ne publie pas de taille minimale d\'hôte vérifiée ; la pile exécute plusieurs services, prévoyez donc la capacité et testez-la.
+- Selon la politique de confidentialité (lue le 23 décembre 2026), les serveurs de Firecrawl se trouvent aux États-Unis et les données peuvent transiter par d\'autres pays. La politique et les conditions lues par PromptQuorum ne mentionnent pas l\'entraînement de modèles.
+- Qui est responsable de ce que j\'extrais ?
+- D\'après les conditions d\'utilisation de Firecrawl (lues le 23 décembre 2026), vous déclarez n\'utiliser les services que dans le respect de toutes les lois et réglementations applicables. PromptQuorum n\'évalue pas si un scrape donné est licite ; ce n\'est pas un conseil juridique.
+- Non. Cet avis repose sur des pages que PromptQuorum a lues le 23 décembre 2026 : le site officiel, la documentation, le dépôt GitHub, la page des tarifs, la politique de confidentialité et les conditions, et non sur des benchmarks réalisés soi-même.
+- Site officiel ; lu le 23 décembre 2026 pour la présentation du produit et les affirmations de benchmark.
+- Offres, crédits et coût en crédits par opération ; la page indique « Effective December 21, 2026 ».
+- Entreprise, localisation des données et conservation ; dernière révision affichée : 26 décembre 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Conditions d\'utilisation de Firecrawl
+- Conditions de remboursement, de conformité et de droit applicable.
+- Dépôt source, README et SELF_HOST.md ; AGPL-3.0.
+- Dernière version publiée sur GitHub, 19 juin 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avis de sécurité de Firecrawl
+- Avis publiés, dont CVE-2026-72905 et CVE-2026-72904.
+- https://docs.firecrawl.dev/fr/contributing/self-host
+- Fonctions prises en charge ou non, prérequis, sécurité et remarque sur Ollama.
+- https://docs.firecrawl.dev/fr/contributing/open-source-or-cloud
+- Open source ou Firecrawl Cloud
+- Comparaison des capacités entre auto-hébergement et Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentation de Firecrawl Local
+- Installation, commandes, ce qui tourne où, sécurité et limites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local sur crates.io
+- Version 0.1.1, AGPL-3.0, publiée le 19 novembre 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guide de scraping avancé de Firecrawl
+- Comportement de robots.txt et jeton d\'agent FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Remarque d\'un tiers sur les erreurs d\'extraction locale avec Ollama.
+- [Avis sur LangChain](/fr/power-local-llm/langchain-review) — un framework généraliste qui peut consommer du contenu web extrait.
+- [Avis sur Pydantic AI](/fr/power-local-llm/pydantic-ai-review) — un framework d\'agents typé pour construire au-dessus d\'API d\'outils et de données.
+- [Avis sur Browser Use](/fr/power-local-llm/browser-use-review) — une bibliothèque qui laisse un modèle IA piloter un vrai navigateur.
+- [Local LLM Software Directory](/fr/directory) — le catalogue complet des outils d\'IA locale, avec la fiche de Firecrawl.
+- /images/firecrawl-review-hero-ja.webp
+- WebページをクリーンなマークダウンやJSONに変換してローカルまたはクラウドのLLMパイプラインに渡したい開発者（ホスト型API、セルフホストのDockerスタック、Firecrawl Localバイナリのいずれかを利用）
+- Firecrawlレビュー：APIの料金とセルフホスト
+- Firecrawl（[firecrawl.dev](https://www.firecrawl.dev)、ソースコードは[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)）は、Webサイトをマークダウン、HTML、スクリーンショット、構造化JSONに変換してLLMアプリケーションに渡すWebデータAPIです。ローカルAIのディレクトリに掲載しているのは、公式ドキュメントによると、AGPL-3.0のコードをDocker Composeのセルフホストスタックまたは単一バイナリのFirecrawl Loca
+- FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換します。AGPL-3.0、Firecrawl Local、セルフホスト、Ollama、料金について公式ドキュメントの記載を整理します。
+- **Firecrawlによると（2026年12月23日に読み取った内容）、AGPL-3.0のWebデータAPIは、ホスト型サービス、Docker Composeスタック、Firecrawl LocalバイナリのいずれかでページをマークダウンまたはJSONとして返します。** PromptQuorumは試用していません。
+- Firecrawlは自分のハードウェアで動かせますか？
+- 一部は可能です。2026年12月23日に読み取ったFirecrawlのドキュメントによると、Docker Composeスタックでscrape、crawl、map、searchの基本ルートが動作し、LLMを使う機能にはOllamaまたはOpenAI互換エンドポイントを利用できます。Firecrawl Localは別の単一バイナリです。Alexandriaと複数の機能はFirecrawl Cloud上に残ります。PromptQuorumはこれらの経路を試用していません。
+- ライセンス：2026年12月23日に読み取ったGitHub APIによるとAGPL-3.0、GitHubスターは${ST.ja('firecrawl', 'bare')}超
+- リリース：GitHubの最新公開リリースはv2.11.0（2026年6月19日）。タグ一覧は2026年12月22日にv2.11.987に達し、最終pushは2026年12月23日のため、更新停止の警告は該当しません
+- READMEによるインターフェース：REST API、Python・Node.js・Go・Java・Rust・Ruby・.NET・PHP・Elixir向けSDK、CLI、MCPサーバー
+- Firecrawl Local：手元で動かす単一バイナリ
+- Firecrawlの入手方法：ホスト型API、Local、Docker Compose
+- 2026年12月23日に読み取ったFirecrawlのサイトとドキュメントによると、FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換し、無料枠付きのホスト型サービス、Docker Composeスタック、Firecrawl Localバイナリとして提供されています。
+- FirecrawlはWebページを代わりに巡回し、言語モデルが読めるクリーンなテキストを返します。ドキュメントによると、ホスト版に料金を払うことも自分のコピーを動かすこともでき、抽出の段階はOllamaのモデルで自分のハードウェア上に置けます。PromptQuorumはこれらのページを読んだだけで、ソフトウェアは試用していません。
+- firecrawl.dev/pricing（2026年12月23日に読み取り）によると、無料枠は月1,000クレジット、有料プランは年払いで月16ドルから（月払いは19ドル）です。コードはAGPL-3.0でライセンス料なしにセルフホストできますが、サーバーは自分で運用します
+- Firecrawlのセルフホストガイドによると、Docker ComposeスタックにはFire-engine、スクリーンショット、ページ操作、Agent、Interact、Alexandriaが含まれません
+- Firecrawlのドキュメントによると、Firecrawl Localは手元でscrape、crawl、mapを行う単一バイナリで、検索とAlexandriaは、FIRECRAWL_CLOUD=offを設定しない限りFirecrawl Cloudに送られます
+- FirecrawlのドキュメントはOllama経由のローカルモデル抽出に対応するとし、その経路を別途テストするよう勧めています。Olaresのドキュメントでは「Failed to parse URL from /responses」で失敗する場合があるとされています
+- セルフホストガイドによると、セルフホストAPIの初期状態は認証なしです。GitHubにはv2.11.31で修正された重大なリモートコード実行の勧告が掲載されているため、最新リリースに固定してください
+- Firecrawlのプライバシーポリシーは、サーバーが米国にあることを述べ、同社をデラウェア州の法人としています
+- **Firecrawlによると、AIエージェント向けのナレッジ基盤であり、URLまたは検索クエリを送ると、LLMがそのまま使える形式でページの内容を返します。** ホスト型サービスは[firecrawl.dev](https://www.firecrawl.dev)で運営されています。トップページは[Firecrawl Alexandria](https://alexandria.firecrawl.dev/)を、企業の提出書類、裁判記録、研究論文などをエージェントが呼び出せるデータプロバイダーのライブラリと説明しています。AlexandriaはFirecrawl Cloud上で動作し、REA
+- 製品の種類：SDK、CLI、MCPサーバーを備えたREST APIで、ホスト型サービスと自前で動かせるソースコードの両方で提供
+- リポジトリ：[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)、スターは${ST.ja('firecrawl', 'bare')}超、最終pushは2026年12月23日（2026年12月23日に読み取ったGitHub APIによる）
+- ライセンス：READMEによると主にAGPL-3.0で、SDKと一部のUIコンポーネントはMIT。[LICENSEファイル](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)を参照
+- 運営会社：プライバシーポリシーにSideGuide Technologies Inc. d/b/a Firecrawl、「registered as a corporation in Delaware」と記載
+- コンプライアンス：料金ページはセキュリティ項目にSOC 2 Type IIを掲載し、サイトにもSOC 2バッジがあります。PromptQuorumはどちらも監査していません
+- Firecrawlのトップページは、2026年1月13日に実施した独自の1,000 URLベンチマークで96%のカバレッジ、P95レイテンシ3,387 msと主張しています。これらはベンダーの数値であり、PromptQuorumの測定値ではありません。
+- Firecrawlはエンドポイントを、一度に読みたいWebの範囲ごとに分けています。セルフホストガイドによると、下の最初の4つは標準のセルフホストスタックに含まれ、残りはCloud機能です。
+- **Crawl** — 1回のリクエストでサイトの到達可能な全ページをスクレイプします
+- **Map** — 内容を取得せずにサイトのURL一覧を返します
+- **Search** — Web検索を実行し、ページ全文付きで結果を返します
+- **Monitor** — スケジュールでページを再確認し、変更を報告します。料金ページでは1ページ・1チェックあたり1クレジットです
+- **Interact** — ページを取得し、プロンプトまたはコードでクリックや移動などの操作を行います（Cloud機能）
+- **Agent** — 必要なデータを説明すると、Firecrawlが自律的に収集します（Cloud機能）
+- Firecrawlの高度なスクレイピングガイドによると、クローラーはrobots.txtを読み、ユーザーエージェントトークンFirecrawlAgent向けのルールと*向けのルールの両方を適用します。特定のスクレイプが許されるかどうかはご自身の判断であり、このレビューでは評価していません。
+- **Firecrawlのドキュメントによると、セルフホストのDocker Composeスタックはscrape、crawl、map、searchの基本ルートをカバーし、ホスト型サービスにはFire-engine、Alexandria、複数の機能が加わります。** リポジトリの[SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md)、[セルフホストガイド](https://docs.firecrawl.dev/ja/contributing/self-host)、[オープンソースかCloudか](h
+- Ollama等のOpenAI互換プロバイダーを接続
+- 構成：SELF_HOST.mdによると、ComposeはAPIとワーカー、Playwright、Redis、RabbitMQ、PostgreSQLのキュー、任意のFoundationDBバックエンドを実行し、公開されるのはポート3002のAPIのみです
+- 要件：Git、Compose v2対応のDocker、curl。ガイドによると、Firecrawlは検証済みの最小ホストサイズを公開していません
+- リリース：ガイドのクイックスタートはv2.11.162に固定していますが、リポジトリのタグ一覧は2026年12月22日にv2.11.987に達しました。ガイドは、更新前に対象リリースのdocker-compose.yamlを確認するよう案内しています
+- セキュリティ：GitHubには、重大なリモートコード実行（CVE-2026-72905、v2.11.31で修正）と任意ファイル読み取り（CVE-2026-72904、v2.11.32で修正）の公開済み勧告があり、いずれも2026年7月29日の公開です。ガイドはさらに、DNSリバインディング修正のためv2.11.586以降を使い、本番ではALLOW_LOCAL_WEBHOOKSを未設定にするよう案内しています
+- 本番前に：SELF_HOST.mdによると、標準のAPIには認証がなく、Composeファイルは永続ボリュームを定義していません。先に認証、TLS、バックアップ、監視を追加してください
+- コードはAGPL-3.0でライセンスされているため、改変したコピーを第三者にサービスとして提供する前に、ネットワーク利用に関する条件を法務部門と確認してください。
+- Firecrawl Local：手元で動かす単一バイナリ
+- **Firecrawlのドキュメントによると、Firecrawl Localは自分のマシンからWebサイトのscrape、crawl、mapを行う単一バイナリで、データベース、キュー、コンテナの運用は不要です。** ソースはリポジトリのapps/localにあり、crates.ioにはAGPL-3.0のfirecrawl-local 0.1.1が2026年11月19日付で掲載されています。PromptQuorumは実行していません。
+- cargo install firecrawl-local（Rust、Cコンパイラ）
+- git clone、.env、docker compose up
+- API、ワーカー、Playwright、Redis、RabbitMQ、PostgreSQL
+- ドキュメントによると手元で動くもの：scrape、crawl、map、バッチスクレイプ、PDFとOfficeファイルの解析。JavaScriptが必要なページは、すでにあるChromeまたはChromiumで描画されます
+- ドキュメントによるとFirecrawl Cloudに送られるもの：検索、お使いのマシンを拒否するページ、Alexandria。FIRECRAWL_CLOUD=offはFirecrawl Cloudに何も送らないと記載され、Cloud呼び出しにはランダムなインストールIDとツール名が付きます
+- エージェントの設定：firecrawl-local initは、Cursor、Windsurf、Gemini CLI、Codex、Claude Code、Claude DesktopにMCPサーバーを追加します。MCPパッケージにはNode.js 22以降が必要です
+- localhostのAPI：firecrawl-local serveはポート3002でFirecrawl v2 APIに応答し、ドキュメントによると127.0.0.1で待ち受け、ローカルルートにAPIキーは不要です
+- プロンプトインジェクションへの注意：ドキュメントは、隠れた指示を含むページを読んだエージェントが内部URLへ誘導される可能性があると述べ、信頼できないサイトを閲覧する場合はMCPサーバーを--public-onlyで登録するよう提案しています
+- Firecrawlのドキュメントは制限を列挙しています。jsonとsummary形式はスキップされ、ブラウザ操作は無視され、ジョブはメモリ上にあり、APIのv0とv1ルートは提供されません。
+- Firecrawlの入手方法：ホスト型API、Local、Docker Compose
+- **Firecrawlにはデスクトップ用インストーラーがありません。最も簡単なのはホスト型APIへの登録で、Firecrawl LocalにはRustツールチェーンが必要、Docker Composeは端末が必要な複数手順のセットアップです。**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- セルフホストガイド（Docker Compose）
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/ja/contributing/self-host)
+- ホスト型APIにはAPIキーが必要です。READMEは、MCP、CLI、APIで使えるキーなしモード（IPアドレスごと・1日ごとの上限あり）も説明しています。セルフホストガイドは、mainブランチを追うのではなく特定のリリースに固定するよう案内しています。
+- **firecrawl.dev/pricingによると、Firecrawlのホスト型プランはクレジット制で、月1,000クレジットの無料枠から始まります。** 2026年12月23日に読み取ったこのページには「Effective December 21, 2026. Prices in USD.」とあります。下の月額は年払いの価格で、括弧内が月払いの価格です。
+- 料金ページによると、scrapeとcrawlは1ページ1クレジット、mapは1回1クレジット、monitorは1ページ・1チェックあたり1クレジット、searchは10件の結果で2クレジットです
+- Interactはブラウザの分単位で課金され、コードのみのセッションは2クレジット、プロンプトを使うセッションは7クレジットです。JSON、question、highlight形式はscrapeとcrawlで1ページあたり4クレジットが加算されます
+- 結果が返らないscrapeは課金されず、401、403、429のステータスで応答したページも同様です。404や500などの他のエラーステータスは1クレジットかかります
+- クレジットの繰り越しはScale（1か月）とEnterpriseのみです。従量課金では、自分で設定した月間上限まで5ドル単位でクレジットを追加でき、支払いはStripeを通じて行われます
+- Firecrawlの利用規約には「We do not provide refunds for any reason on our Services」とあり、ユーザーは解約でき、課金は現在の請求期間の終了時に止まります
+- Firecrawlによると、VATなどの税は所在地から計算され、税IDで金額が変わるとは限りません。PromptQuorumは他の通貨での価格表を確認できなかったため、金額はすべて米ドルです。
+- Firecrawlは、LLM向けの形式でWebコンテンツが必要で、自前のクローラーとレンダラーを作りたくない開発者に向いています。これはドキュメントに対するPromptQuorumの読み取りであり、テスト結果ではありません。
+- RAG、エージェント、ファインチューニングのパイプラインにWebページを渡し、生のHTMLではなくマークダウンやJSONが欲しい人
+- Claude、Cursor、WindsurfなどMCP対応クライアントをライブのWebデータにつなぎたい人
+- 単一バイナリ（Firecrawl Local）で手元のマシンからscrapeとcrawlを行いたい人、または基本ルートのためにDocker Composeスタックを運用できる人
+- ホスト型サービスに支払わずに、ページ操作、Interact、Agentが必要な人
+- 端末、APIキー、Rustツールチェーンなしで、ダブルクリックで使えるデスクトップアプリが欲しい人
+- ホスト型プランで、取得したコンテンツの処理を米国拠点の事業者に任せられない人
+- **ディレクトリには、同じWebスクレイピングのカテゴリにヘッドレスブラウザエンジンのObscuraがもう1つあり、近いレビューはWebデータを使うフレームワークです。** Firecrawlはそれらの上流にあり、クリーンなテキストを作り、その扱いはフレームワークが決めます。
+- Pydantic上に構築された型安全なエージェントフレームワーク
+- プロンプトではなくプログラムで言語モデルパイプラインを組む
+- [Browser Useレビュー](/ja/power-local-llm/browser-use-review)
+- FirecrawlとObscuraの項目を含む全カタログは[Local LLM Software Directory](/ja/directory)をご覧ください。
+- 2026年12月23日に読み取ったREADMEによると、リポジトリは主にAGPL-3.0でライセンスされ、SDKと一部のUIコンポーネントはMITです。Firecrawlのドキュメントによると、ホスト型サービスにはFire-engine、Alexandria、Agent、Interactが加わり、セルフホストスタックには含まれません。
+- 2026年12月23日に読み取ったfirecrawl.dev/pricingによると、Freeプランはカード不要で月1,000クレジットが付き、AGPL-3.0のコードはライセンス料なしでセルフホストできますが、サーバー費用は自己負担です。READMEには、IPアドレスごと・1日ごとの上限があるキーなしモードの記載もあります。
+- 2026年12月23日に読み取ったfirecrawl.dev/pricingによると、有料プランはHobbyの年払い月16ドル（月払い19ドル）からScaleの年払い月599ドル（月払い749ドル）までで、Enterpriseは個別見積もりです。価格はすべて米ドルで、クレジットの消費量はエンドポイントごとに異なります。
+- 2026年12月23日に読み取ったFirecrawlのドキュメントによると、自分のマシンからscrape、crawl、mapを行い、Firecrawl v2 APIをlocalhostで提供する単一バイナリです。検索、Alexandria、お使いのマシンを拒否するページは、FIRECRAWL_CLOUD=offでない限りFirecrawl Cloudに送られます。PromptQuorumは実行していません。
+- Firecrawlのセルフホストガイドによると、LLMを使う抽出にはOllamaまたはOpenAI互換プロバイダーを利用でき、その経路は別途テストするよう案内されています。Olaresのドキュメントでは、ローカルのOllamaによる抽出が「Failed to parse URL from /responses」で失敗する場合があるとされています。PromptQuorumは実行していません。
+- FirecrawlのGitHubリポジトリによると、あります。firecrawl-mcp-serverはMITライセンスで、Claude、Cursor、Windsurfなどのクライアントを対象としています。Firecrawl Local自身をMCPサーバーとして登録することもできます。
+- 2026年12月23日に読み取ったセルフホストガイドによると、Firecrawlは検証済みの最小ホストサイズを公開していません。スタックは複数のサービスを動かすため、容量を見積もって試してください。
+- ホスト型プランで取得したデータはどこに保存されますか？
+- 2026年12月23日に読み取ったプライバシーポリシーによると、Firecrawlのサーバーは米国にあり、データは転送中に他の国を経由する場合があります。PromptQuorumは、ポリシーと利用規約にモデル学習への言及を見つけられませんでした。
+- 2026年12月23日に読み取ったFirecrawlの利用規約によると、ユーザーは適用されるすべての法令に従ってのみサービスを利用することを表明します。PromptQuorumは特定のスクレイプが適法かどうかを評価しません。法的助言ではありません。
+- PromptQuorumはFirecrawlを試用しましたか？
+- いいえ。このレビューは、PromptQuorumが2026年12月23日に読み取った公式サイト、ドキュメント、GitHubリポジトリ、料金ページ、プライバシーポリシー、利用規約に基づくもので、独自のベンチマークではありません。
+- 公式サイト。製品概要とベンチマークの主張を2026年12月23日に読み取りました。
+- プラン、クレジット、操作ごとのクレジット消費。ページには「Effective December 21, 2026」とあります。
+- 運営会社、データの所在、保持に関する記述。最終改定日は2024年12月26日と表示。
+- https://www.firecrawl.dev/terms-of-service
+- ソースリポジトリ、README、SELF_HOST.md。AGPL-3.0。
+- GitHubの最新公開リリース、2026年6月19日。
+- https://github.com/firecrawl/firecrawl/security/advisories
+- CVE-2026-72905とCVE-2026-72904を含む公開済み勧告。
+- https://docs.firecrawl.dev/ja/contributing/self-host
+- 対応・非対応の機能、要件、セキュリティ、Ollamaに関する注記。
+- https://docs.firecrawl.dev/ja/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- インストール、コマンド、動作する場所、セキュリティ、制限。
+- https://crates.io/crates/firecrawl-local
+- crates.ioのfirecrawl-local
+- バージョン0.1.1、AGPL-3.0、2026年11月19日公開。
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txtの扱いとFirecrawlAgentユーザーエージェントトークン。
+- https://docs.olares.com/use-cases/firecrawl.html
+- ローカルのOllamaによる抽出エラーに関する第三者の注記。
+- [LangChainレビュー](/ja/power-local-llm/langchain-review) — 取得したWebコンテンツを利用できる汎用フレームワーク。
+- [Browser Useレビュー](/ja/power-local-llm/browser-use-review) — AIモデルに実際のブラウザを操作させるライブラリ。
+- [Local LLM Software Directory](/ja/directory) — Firecrawlの項目を含むローカルAIツールの全カタログ。
+- /images/firecrawl-review-hero-zh.webp
+- 希望把网页以干净的Markdown或JSON送入本地或云端LLM流水线的开发者（可通过托管API、自托管Docker栈或Firecrawl Local二进制文件使用）
+- Firecrawl点评：面向LLM流水线的开源网页数据API
+- Firecrawl点评：价格、免费额度与自托管方式
+- Firecrawl（[firecrawl.dev](https://www.firecrawl.dev)，源码位于[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)）是一款网页数据API，可把网站转换为Markdown、HTML、截图或结构化JSON，供LLM应用使用。它入选本地AI目录，是因为据其文档，AGPL-3.0代码可运行在Docker Compose自托管栈中，或作为单一二进制文件Firecrawl Local运行，且依赖LLM的功能可调用Ollama而非云端模型。本点评基于PromptQu
+- Firecrawl可把网站转换为适合LLM的Markdown或JSON。本文整理其文档对AGPL-3.0、Firecrawl Local、自托管、Ollama、价格及云端功能的说明，PromptQuorum未测试。
+- **据Firecrawl（读取于2026年12月23日），其AGPL-3.0网页数据API可把页面以Markdown或JSON返回，方式包括托管服务、Docker Compose栈或Firecrawl Local二进制文件。** PromptQuorum未测试。
+- 部分可以，依据读取于2026年12月23日的Firecrawl文档。Docker Compose栈运行scrape、crawl、map和search等核心路由，并可为依赖LLM的功能使用Ollama或兼容OpenAI的端点；Firecrawl Local是另一个单一二进制文件。Alexandria和若干功能仍在Firecrawl Cloud上。PromptQuorum未测试这些路径。
+- 许可证：据读取于2026年12月23日的GitHub API为AGPL-3.0，GitHub星标超过${ST.zh('firecrawl', 'bare')}
+- 版本：GitHub最新发布版为v2.11.0（2026年6月19日）；标签列表在2026年12月22日达到v2.11.987，最近一次推送在2026年12月23日，因此不适用停更警告
+- 据README的接口：REST API、Python、Node.js、Go、Java、Rust、Ruby、.NET、PHP和Elixir的SDK、一个CLI和一个MCP服务器
+- Firecrawl Local：本机上的单一二进制文件
+- 获取Firecrawl：托管API、Local或Docker Compose
+- 据Firecrawl网站和文档（读取于2026年12月23日），Firecrawl可把网站转换为适合LLM的Markdown或JSON，提供带免费额度的托管服务、Docker Compose栈和Firecrawl Local二进制文件三种用法。
+- Firecrawl替你访问网页，并返回语言模型可以读取的干净文本。据其文档，你可以付费使用托管版，也可以运行自己的副本，提取这一步可由Ollama模型在你的硬件上完成。PromptQuorum只是读取了这些页面，未测试该软件。
+- 据firecrawl.dev/pricing（读取于2026年12月23日）：免费版每月1,000积分，付费版按年付费每月$16起（月付$19）；代码采用AGPL-3.0，可免许可费自托管，但服务器由你自己运行
+- 据Firecrawl自托管指南，Docker Compose栈不含Fire-engine、截图、页面操作、Agent、Interact和Alexandria
+- 据Firecrawl文档，Firecrawl Local是在你的机器上执行scrape、crawl和map的单一二进制文件；除非设置FIRECRAWL_CLOUD=off，搜索和Alexandria会转到Firecrawl Cloud
+- 据Firecrawl文档，支持通过Ollama进行本地模型提取，并建议单独测试该路径；Olares文档称其可能报“Failed to parse URL from /responses”
+- 据自托管指南，自托管API默认无需认证，GitHub列出了一项在v2.11.31修复的严重远程代码执行公告，因此请固定到较新的版本
+- Firecrawl的隐私政策称其服务器位于美国，并称该公司为特拉华州公司
+- **据Firecrawl介绍，它是面向AI智能体的知识基础设施：你发送一个URL或搜索查询，它以LLM可直接使用的格式返回页面内容。** 公司在[firecrawl.dev](https://www.firecrawl.dev)运营托管服务。其首页把[Firecrawl Alexandria](https://alexandria.firecrawl.dev/)描述为数据提供方库，智能体可调用它获取公司备案、法院记录、研究论文等。Alexandria运行在Firecrawl Cloud上；据README，自托管服务器不包含它。Firecrawl的更新日志在不同文章中给出的提供方数量不一致，因此
+- 产品类型：带SDK、CLI和MCP服务器的REST API，既是托管服务，也是可自行运行的源代码
+- 代码仓库：[github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)，星标超过${ST.zh('firecrawl', 'bare')}，最近一次推送在2026年12月23日（据读取于2026年12月23日的GitHub API）
+- 许可证：据README，主要为AGPL-3.0，SDK和部分界面组件采用MIT；见[LICENSE文件](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- 公司：隐私政策列出SideGuide Technologies Inc. d/b/a Firecrawl，“registered as a corporation in Delaware”
+- 合规：价格页在安全项下列出SOC 2 Type II，网站也显示SOC 2徽章；PromptQuorum未审计其中任何一项
+- Firecrawl首页声称，在其自己于2026年1月13日运行的1,000个URL基准中覆盖率为96%，P95延迟为3,387毫秒。这些是厂商数据，不是PromptQuorum的测量结果。
+- Firecrawl按一次要读取多少网页内容来划分端点。据其自托管指南，下面前四项在默认自托管栈中提供，其余为Cloud功能。
+- **Scrape** — 获取一个URL，返回Markdown、HTML、元数据或基于模式的JSON；网上托管的PDF和DOCX文件也会被解析
+- **Crawl** — 通过一次请求抓取网站所有可达页面
+- **Search** — 执行网页搜索并返回含完整页面内容的结果
+- **Monitor** — 按计划重新检查页面并报告变化；价格页列出每页每次检查1积分
+- **Interact** — 抓取页面后，用提示词或代码进行点击、跳转和操作（Cloud功能）
+- **Agent** — 描述所需数据，由Firecrawl自主收集（Cloud功能）
+- 据Firecrawl高级抓取指南，其爬虫会读取robots.txt，并应用为用户代理标记FirecrawlAgent编写的规则以及为*编写的规则。某次抓取是否被允许由你自己决定，本点评不作评估。
+- **据Firecrawl文档，自托管的Docker Compose栈涵盖scrape、crawl、map和search核心路由；托管服务在此基础上增加Fire-engine、Alexandria和若干功能。** 仓库的[SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md)、[自托管指南](https://docs.firecrawl.dev/zh/contributing/self-host)和[开源还是云服务](https://docs.firecrawl.dev/zh/contributin
+- 栈：据SELF_HOST.md，Compose运行API和worker、Playwright、Redis、RabbitMQ、PostgreSQL队列和可选的FoundationDB后端；只有API在3002端口对外发布
+- 要求：Git、带Compose v2的Docker和curl；指南称Firecrawl未公布经验证的最低主机配置
+- 版本：指南的快速开始固定为v2.11.162，而仓库的标签列表在2026年12月22日已到v2.11.987；指南建议升级前查看目标版本的docker-compose.yaml
+- 安全：GitHub列出已发布的公告，包括严重远程代码执行问题（CVE-2026-72905，v2.11.31修复）和任意文件读取（CVE-2026-72904，v2.11.32修复），均发布于2026年7月29日；指南还建议使用v2.11.586或更高版本以获得DNS重绑定修复，并在生产环境中保持ALLOW_LOCAL_WEBHOOKS未设置
+- 上线生产前：据SELF_HOST.md，默认API没有认证，Compose文件也未定义持久卷，请先添加认证、TLS、备份和监控
+- 由于代码采用AGPL-3.0许可，在把修改后的副本作为服务提供给他人之前，请与法务团队确认其网络使用条款。
+- Firecrawl Local：本机上的单一二进制文件
+- **据Firecrawl文档，Firecrawl Local是一个单一二进制文件，可在你自己的机器上抓取、爬取和映射网站，无需运行数据库、队列或容器。** 源码在仓库的apps/local中，crates.io列出firecrawl-local 0.1.1，采用AGPL-3.0，发布于2026年11月19日。PromptQuorum未运行它。
+- cargo install firecrawl-local（Rust、C编译器）
+- git clone、.env文件、docker compose up
+- API、worker、Playwright、Redis、RabbitMQ、PostgreSQL
+- 据文档，在你机器上运行的部分：scrape、crawl、map、批量抓取以及PDF和Office解析；需要JavaScript的页面在你已有的Chrome或Chromium中渲染
+- 据文档，转到Firecrawl Cloud的部分：搜索、拒绝你机器的页面和Alexandria；FIRECRAWL_CLOUD=off被记载为不向Firecrawl Cloud发送任何内容，云端调用带有随机安装ID和工具名称
+- 智能体设置：firecrawl-local init会向Cursor、Windsurf、Gemini CLI、Codex、Claude Code和Claude Desktop添加MCP服务器；MCP包需要Node.js 22或更新版本
+- localhost上的API：firecrawl-local serve在3002端口响应Firecrawl v2 API，据文档监听127.0.0.1，本地路由无需API密钥
+- 提示词注入提醒：文档称，读取含隐藏指令页面的智能体可能被引导到内部URL，并建议在浏览不可信网站时用--public-only注册MCP服务器
+- Firecrawl文档列出了限制：json和summary格式被跳过，浏览器操作被忽略，任务保存在内存中，且不提供API的v0和v1路由。
+- 获取Firecrawl：托管API、Local或Docker Compose
+- **Firecrawl没有桌面安装程序：最简单的方式是注册托管API，Firecrawl Local需要Rust工具链，Docker Compose方式则是需要终端的多步骤设置。**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/zh/contributing/self-host)
+- 托管API需要API密钥；README还描述了适用于MCP、CLI和API的无密钥模式，按IP地址每天设有上限。自托管指南建议固定到确切版本，而不是跟踪main分支。
+- **据firecrawl.dev/pricing，Firecrawl托管套餐按积分计价，起步为每月1,000积分的免费版。** 该页面（读取于2026年12月23日）注明“Effective December 21, 2026. Prices in USD.”下面的月价为按年付费价格，括号内为按月付费价格。
+- 据价格页：scrape和crawl每页1积分，map每次调用1积分，monitor每页每次检查1积分，search每10条结果2积分
+- Interact按浏览器分钟计费：纯代码会话2积分，使用提示词的会话7积分；JSON、question和highlight格式在scrape和crawl上每页额外增加4积分
+- 没有返回结果的scrape不收费，返回401、403或429状态的页面同样不收费；404或500等其他错误状态仍收1积分
+- 积分结转仅限Scale（一个月）和Enterprise；按量付费以5美元为单位追加积分，上限为你设定的月度限额；付款通过Stripe处理
+- Firecrawl的条款写道：“We do not provide refunds for any reason on our Services”；用户可以取消，扣费在当前计费周期结束时停止
+- 据Firecrawl，增值税等税费按你的所在地计算，税号并不总是改变金额。PromptQuorum未能确认其他货币的价格表，因此这里所有数字均为美元。
+- Firecrawl适合需要LLM可用格式的网页内容、又不想自己构建爬虫和渲染器的开发者。这是PromptQuorum对文档的解读，不是测试结果。
+- 把网页送入RAG、智能体或微调流水线，需要Markdown或JSON而不是原始HTML
+- 想用一个二进制文件（Firecrawl Local）在自己的机器上抓取和爬取，或能为核心路由运维Docker Compose栈
+- 需要页面操作、Interact或Agent，但不想为托管服务付费
+- 想要双击即用的桌面应用，不使用终端、API密钥或Rust工具链
+- **目录在同一网页抓取类别中还列出一个工具，即无头浏览器引擎Obscura；最接近的点评是使用网页数据的框架。** Firecrawl位于它们的上游：它产出干净文本，框架决定如何处理。
+- [LangChain点评](/zh/power-local-llm/langchain-review)
+- [Pydantic AI点评](/zh/power-local-llm/pydantic-ai-review)
+- [DSPy点评](/zh/power-local-llm/dspy-review)
+- [Browser Use点评](/zh/power-local-llm/browser-use-review)
+- 完整目录（含Firecrawl和Obscura条目）见[Local LLM Software Directory](/zh/directory)。
+- 据读取于2026年12月23日的README，仓库主要采用AGPL-3.0许可，SDK和部分界面组件采用MIT。据Firecrawl文档，托管服务增加了Fire-engine、Alexandria、Agent和Interact，自托管栈不包含这些。
+- 据读取于2026年12月23日的firecrawl.dev/pricing，Free套餐无需银行卡，每月1,000积分；AGPL-3.0代码可免许可费自托管，但服务器费用由你承担。README还描述了按IP地址每天设上限的无密钥模式。
+- 据读取于2026年12月23日的firecrawl.dev/pricing，付费套餐从Hobby的按年付费每月$16（月付$19）到Scale的按年付费每月$599（月付$749），另有定制的Enterprise价格。所有价格均为美元，积分消耗因端点而异。
+- 据读取于2026年12月23日的Firecrawl文档，它是在你自己的机器上执行scrape、crawl和map、并在localhost提供Firecrawl v2 API的单一二进制文件。除非设置FIRECRAWL_CLOUD=off，搜索、Alexandria和拒绝你机器的页面会转到Firecrawl Cloud。PromptQuorum未运行它。
+- 据Firecrawl自托管指南，依赖LLM的提取可使用Ollama或兼容OpenAI的提供方，并建议单独测试该路径。Olares文档称，基于本地Ollama的提取可能报“Failed to parse URL from /responses”。PromptQuorum未运行它。
+- 据Firecrawl的GitHub仓库，有：firecrawl-mcp-server采用MIT许可，面向Claude、Cursor和Windsurf等客户端。Firecrawl Local也可以把自己注册为MCP服务器。
+- 读取于2026年12月23日的自托管指南称，Firecrawl未公布经验证的最低主机配置；该栈运行多个服务，请自行规划容量并测试。
+- 据读取于2026年12月23日的隐私政策，Firecrawl的服务器位于美国，数据在传输中可能经过其他国家。PromptQuorum在政策和条款中未找到关于模型训练的说明。
+- 据读取于2026年12月23日的Firecrawl服务条款，你声明仅在遵守所有适用法律法规的前提下使用服务。PromptQuorum不评估某次抓取是否合法；这不是法律意见。
+- 没有。本点评基于PromptQuorum于2026年12月23日读取的页面：官方网站、文档、GitHub仓库、价格页、隐私政策和条款，而不是实际基准测试。
+- 官方网站；于2026年12月23日读取，用于产品概述和基准声明。
+- 套餐、积分和各操作的积分消耗；页面注明“Effective December 21, 2026”。
+- 公司、数据位置和保留说明；最近修订日期显示为2024年12月26日。
+- https://www.firecrawl.dev/terms-of-service
+- 源码仓库、README和SELF_HOST.md；AGPL-3.0。
+- https://github.com/firecrawl/firecrawl/security/advisories
+- 已发布的公告，包括CVE-2026-72905和CVE-2026-72904。
+- https://docs.firecrawl.dev/zh/contributing/self-host
+- 支持与不支持的功能、要求、安全以及Ollama说明。
+- https://docs.firecrawl.dev/zh/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- https://crates.io/crates/firecrawl-local
+- crates.io上的firecrawl-local
+- 版本0.1.1，AGPL-3.0，发布于2026年11月19日。
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txt行为和FirecrawlAgent用户代理标记。
+- https://docs.olares.com/use-cases/firecrawl.html
+- [LangChain点评](/zh/power-local-llm/langchain-review) — 可使用抓取到的网页内容的通用框架。
+- [Pydantic AI点评](/zh/power-local-llm/pydantic-ai-review) — 可在工具和数据API之上构建的类型安全智能体框架。
+- [Browser Use点评](/zh/power-local-llm/browser-use-review) — 让AI模型操作真实浏览器的库。
+- /images/firecrawl-review-hero-pt.webp
+- Desenvolvedores que querem enviar páginas da web a um pipeline de LLM local ou na nuvem como Markdown ou JSON limpo, por uma API hospedada, uma pilha Docker auto-hospedada ou o binário Firecrawl Local
+- Resenha do Firecrawl: API open source de dados da web para LLMs
+- Resenha do Firecrawl: o que é, preços e auto-hospedagem
+- O Firecrawl ([firecrawl.dev](https://www.firecrawl.dev), código-fonte em [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) é uma API de dados da web que transforma sites em Markdown, HTML, capturas de tela ou JSON estruturado para aplicações com LLMs. Ele está num diretório d
+- O Firecrawl converte sites em Markdown ou JSON para LLMs. O que a documentação diz sobre AGPL-3.0, Firecrawl Local, auto-hospedagem, Ollama e preços.
+- **Segundo o Firecrawl (lido em 23 de dezembro de 2026), sua API de dados da web AGPL-3.0 devolve páginas como Markdown ou JSON, por um serviço hospedado, uma pilha Docker Compose ou o binário Firecrawl Local.** O PromptQuorum não a testou.
+- O Firecrawl pode rodar no meu próprio hardware?
+- Em parte, segundo a documentação do Firecrawl lida em 23 de dezembro de 2026. A pilha Docker Compose executa as rotas principais de scrape, crawl, map e search e pode usar o Ollama ou um endpoint compatível com a OpenAI nos recursos que dependem de LLM; o Firecrawl Local é um binário único à parte. 
+- Licença: AGPL-3.0 segundo a API do GitHub (lida em 23 de dezembro de 2026), com mais de ${ST.pt('firecrawl', 'bare')} estrelas no GitHub
+- Versões: a última versão publicada no GitHub é a v2.11.0 (19 de junho de 2026); a lista de tags chegou à v2.11.987 em 22 de dezembro de 2026 e o último push foi em 23 de dezembro de 2026, então não se aplica aviso de projeto parado
+- Interfaces segundo o README: API REST, SDKs para Python, Node.js, Go, Java, Rust, Ruby, .NET, PHP e Elixir, uma CLI e um servidor MCP
+- O que dá para fazer com o Firecrawl?
+- Firecrawl auto-hospedado e hospedado
+- Firecrawl Local: um binário na sua máquina
+- Como obter o Firecrawl: API hospedada, Local ou Docker Compose
+- Segundo o site e a documentação do Firecrawl (lidos em 23 de dezembro de 2026), o Firecrawl converte sites em Markdown ou JSON prontos para LLMs e é oferecido como serviço hospedado com plano gratuito, como pilha Docker Compose ou como o binário Firecrawl Local.
+- O Firecrawl visita páginas da web por você e devolve um texto limpo que um modelo de linguagem consegue ler. Segundo a documentação, você pode pagar pela versão hospedada ou rodar sua própria cópia, e um modelo do Ollama pode cuidar da etapa de extração no seu hardware. O PromptQuorum leu essas pági
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026): um plano gratuito de 1.000 créditos por mês e planos pagos a partir de US$ 16 por mês no pagamento anual (US$ 19 no mensal); o código pode ser auto-hospedado sem taxa de licença sob a AGPL-3.0, mas os servidores ficam por sua conta
+- Segundo o guia de auto-hospedagem do Firecrawl, a pilha Docker Compose deixa de fora Fire-engine, capturas de tela, ações de página, Agent, Interact e Alexandria
+- Segundo a documentação do Firecrawl, o Firecrawl Local é um binário único que faz scrape, crawl e map na sua máquina; a busca e o Alexandria vão para o Firecrawl Cloud, a menos que você defina FIRECRAWL_CLOUD=off
+- A extração com modelo local via Ollama é compatível segundo a documentação do Firecrawl, que orienta testar esse caminho separadamente; a documentação do Olares diz que ela pode falhar com "Failed to parse URL from /responses"
+- Segundo o guia de auto-hospedagem, a API auto-hospedada vem sem autenticação por padrão, e o GitHub lista um aviso crítico de execução remota de código corrigido na v2.11.31, então fixe uma versão atual
+- A política de privacidade do Firecrawl diz que seus servidores ficam nos Estados Unidos e descreve a empresa como uma corporação de Delaware
+- **Segundo o Firecrawl, ele é infraestrutura de conhecimento para agentes de IA: você envia uma URL ou uma consulta de busca e ele devolve o conteúdo da página num formato que um LLM pode usar direto.** A empresa opera o serviço hospedado em [firecrawl.dev](https://www.firecrawl.dev). A página inicia
+- Tipo de produto: uma API REST com SDKs, CLI e servidor MCP, oferecida como serviço hospedado e como código-fonte que você pode executar por conta própria
+- Repositório: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), mais de ${ST.pt('firecrawl', 'bare')} estrelas e último push em 23 de dezembro de 2026, segundo a API do GitHub (lida em 23 de dezembro de 2026)
+- Licença: segundo o README, principalmente AGPL-3.0, com os SDKs e alguns componentes de interface sob MIT; veja o [arquivo LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- Empresa: a política de privacidade cita a SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"
+- Conformidade: a página de preços lista SOC 2 Type II em segurança e o site exibe um selo SOC 2; o PromptQuorum não auditou essas menções
+- A página inicial do Firecrawl afirma cobertura de 96% no próprio benchmark de 1.000 URLs rodado em 13 de janeiro de 2026 e latência P95 de 3.387 ms. São números do fabricante, não medições do PromptQuorum.
+- O que dá para fazer com o Firecrawl?
+- O Firecrawl agrupa seus endpoints conforme quanto da web você quer ler de uma vez. Segundo o guia de auto-hospedagem, os quatro primeiros abaixo estão na pilha auto-hospedada padrão; os demais são recursos do Cloud.
+- **Scrape** — busca uma URL e devolve Markdown, HTML, metadados ou JSON baseado em esquema; PDFs e arquivos DOCX hospedados na web também são analisados
+- **Crawl** — faz scrape de todas as páginas alcançáveis de um site com uma única requisição
+- **Map** — lista as URLs de um site sem fazer scrape do conteúdo
+- **Search** — executa uma busca na web e devolve resultados com o conteúdo completo da página
+- **Monitor** — verifica a página de novo em intervalos e informa mudanças; a página de preços indica 1 crédito por página e por verificação
+- **Interact** — faz scrape de uma página e depois clica, navega e a opera com prompts ou código (recurso do Cloud)
+- **Agent** — você descreve os dados de que precisa e o Firecrawl os reúne de forma autônoma (recurso do Cloud)
+- Segundo o guia de scraping avançado do Firecrawl, o rastreador lê o robots.txt e aplica as regras escritas para o token de user-agent FirecrawlAgent e as escritas para *. Se um scrape específico é permitido é uma decisão sua; esta resenha não a avalia.
+- Firecrawl auto-hospedado e hospedado
+- **Segundo a documentação do Firecrawl, a pilha Docker Compose auto-hospedada cobre as rotas principais de scrape, crawl, map e search; o serviço hospedado acrescenta Fire-engine, Alexandria e vários recursos.** O [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) do reposi
+- Não incluído; Fire-engine à parte
+- Não incluídos; rodam no Firecrawl Cloud
+- Sim, preço por ferramenta
+- Conecte o Ollama ou provedor compatível com a OpenAI
+- Segurança, uptime e atualizações por sua conta
+- Pilha: segundo o SELF_HOST.md, o Compose executa a API e os workers, Playwright, Redis, RabbitMQ, uma fila PostgreSQL e um backend FoundationDB opcional; só a API é publicada, na porta 3002
+- Requisitos: Git, Docker com Compose v2 e curl; o guia diz que o Firecrawl não publica um tamanho mínimo de host verificado
+- Versão: o início rápido do guia fixa a v2.11.162, enquanto a lista de tags do repositório chegou à v2.11.987 em 22 de dezembro de 2026; o guia recomenda revisar o docker-compose.yaml da versão de destino antes de atualizar
+- Segurança: o GitHub lista avisos publicados sobre uma execução remota de código crítica (CVE-2026-72905, corrigida na v2.11.31) e uma leitura arbitrária de arquivos (CVE-2026-72904, corrigida na v2.11.32), ambos publicados em 29 de julho de 2026; o guia também recomenda a v2.11.586 ou posterior por 
+- Antes da produção: segundo o SELF_HOST.md, a API padrão não tem autenticação e o arquivo Compose não define volumes persistentes, então adicione antes autenticação, TLS, backups e monitoramento
+- Como o código é licenciado sob a AGPL-3.0, confira com seu jurídico as condições de uso em rede antes de oferecer uma cópia modificada a terceiros como serviço.
+- Firecrawl Local: um binário na sua máquina
+- **Segundo a documentação do Firecrawl, o Firecrawl Local é um binário que faz scrape, crawl e map de sites a partir da sua própria máquina, sem banco de dados, fila ou contêiner para operar.** O código está em apps/local do repositório, e o crates.io lista o firecrawl-local 0.1.1 sob AGPL-3.0, publi
+- cargo install firecrawl-local (Rust, compilador C)
+- git clone, arquivo .env, docker compose up
+- Um binário, sem banco nem fila
+- API, workers, Playwright, Redis, RabbitMQ, PostgreSQL
+- Vai para o Firecrawl Cloud
+- Ollama ou provedor compatível com a OpenAI
+- Exigem Chrome na sua máquina
+- Em memória, terminam após uma hora
+- Fila apoiada em PostgreSQL
+- Roda na sua máquina, segundo a documentação: scrape, crawl, map, batch scrape e análise de PDF e arquivos do Office; páginas que precisam de JavaScript são renderizadas no Chrome ou Chromium que você já tem
+- Vai para o Firecrawl Cloud, segundo a documentação: busca, páginas que recusam a sua máquina e Alexandria; FIRECRAWL_CLOUD=off está documentado como o modo em que nada é enviado ao Firecrawl Cloud, e as chamadas ao Cloud levam um ID de instalação aleatório e o nome da ferramenta
+- Configuração do agente: firecrawl-local init adiciona um servidor MCP ao Cursor, Windsurf, Gemini CLI, Codex, Claude Code e Claude Desktop; o pacote MCP exige Node.js 22 ou mais novo
+- API em localhost: firecrawl-local serve responde a API v2 do Firecrawl na porta 3002 e, segundo a documentação, escuta em 127.0.0.1 e dispensa chave de API nas rotas locais
+- Cuidado com prompt injection: a documentação diz que um agente que lê uma página com instruções ocultas pode ser levado a uma URL interna e sugere registrar o servidor MCP com --public-only se ele navegar por sites em que você não confia
+- A documentação do Firecrawl lista os limites: os formatos json e summary são ignorados, as ações do navegador são ignoradas, os jobs ficam em memória e as rotas v0 e v1 da API não são servidas.
+- Como obter o Firecrawl: API hospedada, Local ou Docker Compose
+- **O Firecrawl não tem instalador para desktop: o caminho mais fácil é se cadastrar na API hospedada, o Firecrawl Local exige uma toolchain de Rust e o caminho com Docker Compose é uma configuração em várias etapas que precisa de terminal.**
+- Documentação do Firecrawl Local
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- A API hospedada exige uma chave de API; o README também descreve um modo sem chave para MCP, CLI e API, limitado por endereço IP por dia. O guia de auto-hospedagem recomenda fixar uma versão exata em vez de acompanhar a branch main.
+- **Segundo firecrawl.dev/pricing, os planos hospedados do Firecrawl são cobrados em créditos, começando por um plano gratuito de 1.000 créditos por mês.** A página (lida em 23 de dezembro de 2026) informa "Effective December 21, 2026. Prices in USD." Os preços mensais abaixo valem para pagamento anua
+- US$ 16/mês (US$ 19 no mensal)
+- 15.000 créditos, 5 simultâneas
+- US$ 83/mês (US$ 99 no mensal)
+- US$ 333/mês (US$ 399 no mensal)
+- US$ 599/mês (US$ 749 no mensal)
+- Segundo a página de preços: scrape e crawl custam 1 crédito por página, map 1 crédito por chamada, monitor 1 crédito por página e por verificação e search 2 créditos por 10 resultados
+- O Interact é cobrado por minuto de navegador: 2 créditos em sessões só com código e 7 quando a sessão usa um prompt; os formatos JSON, question e highlight somam 4 créditos por página em scrape e crawl
+- Um scrape sem resultado sai de graça, assim como uma página que responde com status 401, 403 ou 429; outros status de erro, como 404 ou 500, ainda custam 1 crédito
+- Os créditos acumulam só no Scale (um mês) e no Enterprise; o pagamento por uso adiciona créditos em passos de 5 dólares até um limite mensal que você define; os pagamentos passam pelo Stripe
+- Os termos do Firecrawl dizem: "We do not provide refunds for any reason on our Services"; os usuários podem cancelar e as cobranças terminam ao fim do período de cobrança em curso
+- Segundo o Firecrawl, impostos como o IVA são calculados pela sua localização, e um número fiscal nem sempre muda o valor. O PromptQuorum não conseguiu confirmar uma tabela de preços em outra moeda, então todos os valores estão em dólares americanos.
+- O Firecrawl serve a desenvolvedores que precisam de conteúdo da web num formato pronto para LLMs e preferem não construir o próprio rastreador e renderizador. É a leitura que o PromptQuorum faz da documentação, não um resultado de teste.
+- Quer fazer scrape e crawl na sua própria máquina com um binário (Firecrawl Local) ou consegue operar uma pilha Docker Compose para as rotas principais
+- Precisa de ações de página, Interact ou Agent sem pagar pelo serviço hospedado
+- Quer um aplicativo de desktop de duplo clique, sem terminal, chave de API ou toolchain de Rust
+- **O diretório lista só mais uma ferramenta na mesma categoria de web scraping, o motor de navegador headless Obscura; as resenhas mais próximas são de frameworks que consomem dados da web.** O Firecrawl fica antes deles: ele produz o texto limpo e um framework decide o que fazer com ele.
+- Framework geral para aplicações com LLMs
+- [Resenha do LangChain](/pt/power-local-llm/langchain-review)
+- Framework de agentes com tipagem segura sobre Pydantic
+- [Resenha do Pydantic AI](/pt/power-local-llm/pydantic-ai-review)
+- Programar, não promptar, pipelines de modelos de linguagem
+- [Resenha do DSPy](/pt/power-local-llm/dspy-review)
+- Deixa um modelo de IA conduzir um navegador real
+- [Resenha do Browser Use](/pt/power-local-llm/browser-use-review)
+- Veja o [Local LLM Software Directory](/pt/directory) para o catálogo completo, com as entradas do Firecrawl e do Obscura.
+- O Firecrawl é open source?
+- Segundo o README (lido em 23 de dezembro de 2026), o repositório é licenciado principalmente sob AGPL-3.0, com os SDKs e alguns componentes de interface sob MIT. Segundo a documentação do Firecrawl, o serviço hospedado acrescenta Fire-engine, Alexandria, Agent e Interact, que a pilha auto-hospedada 
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026), o plano Free dá 1.000 créditos por mês sem cartão, e o código AGPL-3.0 pode ser auto-hospedado sem taxa de licença, embora seus próprios servidores fiquem por sua conta. O README também descreve um modo sem chave limitado por endereço I
+- Quanto custa o Firecrawl?
+- Segundo firecrawl.dev/pricing (lido em 23 de dezembro de 2026), os planos pagos vão de US$ 16 por mês no pagamento anual (US$ 19 no mensal) no Hobby a US$ 599 por mês no pagamento anual (US$ 749 no mensal) no Scale, mais preço sob medida no Enterprise. Todos os preços estão em dólares americanos e o
+- O que é o Firecrawl Local?
+- Segundo a documentação do Firecrawl (lida em 23 de dezembro de 2026), é um binário que faz scrape, crawl e map a partir da sua máquina e serve a API v2 do Firecrawl em localhost. Busca, Alexandria e páginas que recusam a sua máquina vão para o Firecrawl Cloud, a menos que FIRECRAWL_CLOUD=off. O Prom
+- Segundo o guia de auto-hospedagem do Firecrawl, a extração baseada em LLM pode usar o Ollama ou um provedor compatível com a OpenAI, e você deve testar esse caminho separadamente. A documentação do Olares diz que a extração local com Ollama pode falhar com "Failed to parse URL from /responses". O Pr
+- Segundo o repositório do Firecrawl no GitHub, sim: o firecrawl-mcp-server é licenciado sob MIT e mira clientes como Claude, Cursor e Windsurf. O Firecrawl Local também pode se registrar como servidor MCP.
+- O guia de auto-hospedagem (lido em 23 de dezembro de 2026) diz que o Firecrawl não publica um tamanho mínimo de host verificado; a pilha executa vários serviços, então planeje a capacidade e teste.
+- Segundo a política de privacidade (lida em 23 de dezembro de 2026), os servidores do Firecrawl ficam nos Estados Unidos e os dados podem passar por outros países em trânsito. A política e os termos lidos pelo PromptQuorum não trazem menção a treinamento de modelos.
+- Quem responde pelo que eu extraio?
+- Segundo os termos de serviço do Firecrawl (lidos em 23 de dezembro de 2026), você declara que usará os serviços somente em conformidade com todas as leis e regulamentos aplicáveis. O PromptQuorum não avalia se um scrape específico é lícito; isto não é aconselhamento jurídico.
+- Não. Esta resenha se baseia em páginas que o PromptQuorum leu em 23 de dezembro de 2026: o site oficial, a documentação, o repositório do GitHub, a página de preços, a política de privacidade e os termos, e não em benchmarks próprios.
+- Site oficial; lido em 23 de dezembro de 2026 para a visão geral do produto e as alegações de benchmark.
+- Planos, créditos e custo em créditos por operação; a página informa "Effective December 21, 2026".
+- Empresa, localização dos dados e retenção; última revisão exibida: 26 de dezembro de 2024.
+- https://www.firecrawl.dev/terms-of-service
+- Termos de serviço do Firecrawl
+- Termos de reembolso, conformidade e lei aplicável.
+- Repositório de código-fonte, README e SELF_HOST.md; AGPL-3.0.
+- Última versão publicada no GitHub, 19 de junho de 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- Avisos de segurança do Firecrawl
+- Avisos publicados, incluindo CVE-2026-72905 e CVE-2026-72904.
+- Recursos compatíveis e não compatíveis, requisitos, segurança e nota sobre o Ollama.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- Open source ou Firecrawl Cloud
+- Comparação de capacidades entre auto-hospedagem e Cloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- Documentação do Firecrawl Local
+- Instalação, comandos, o que roda onde, segurança e limites.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local no crates.io
+- Versão 0.1.1, AGPL-3.0, publicada em 19 de novembro de 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- Guia de scraping avançado do Firecrawl
+- Comportamento do robots.txt e o token de user-agent FirecrawlAgent.
+- Servidor MCP oficial, licenciado sob MIT.
+- https://docs.olares.com/use-cases/firecrawl.html
+- Nota de terceiros sobre erros na extração local com Ollama.
+- [Resenha do LangChain](/pt/power-local-llm/langchain-review) — um framework geral que pode consumir conteúdo da web extraído.
+- [Resenha do Pydantic AI](/pt/power-local-llm/pydantic-ai-review) — um framework de agentes com tipagem segura para construir sobre APIs de ferramentas e dados.
+- [Resenha do Browser Use](/pt/power-local-llm/browser-use-review) — uma biblioteca que deixa um modelo de IA conduzir um navegador real.
+- /images/firecrawl-review-hero-ar.webp
+- المطورون الذين يريدون تغذية مسار LLM محلي أو سحابي بصفحات الويب على شكل Markdown أو JSON نظيف، عبر واجهة API مستضافة أو حزمة Docker مستضافة ذاتيًا أو الملف التنفيذي Firecrawl Local
+- مراجعة Firecrawl: الأسعار والاستضافة الذاتية وOllama
+- Firecrawl ([firecrawl.dev](https://www.firecrawl.dev)، والشيفرة المصدرية على [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)) هي واجهة API لبيانات الويب تحوّل المواقع إلى Markdown أو HTML أو لقطات شاشة أو JSON منظم لتطبيقات LLM. تستحق مكانًا في دليل للذكاء الاصطناعي المحلي ل
+- Firecrawl تحوّل المواقع إلى Markdown أو JSON لـ LLM. ما تقوله وثائقها عن AGPL-3.0 وFirecrawl Local والاستضافة الذاتية وOllama والأسعار.
+- **وفقًا لـ Firecrawl (قُرئ في 23 ديسمبر 2026)، تعيد واجهة بيانات الويب الخاصة بها بترخيص AGPL-3.0 الصفحات بصيغة Markdown أو JSON، عبر خدمة مستضافة أو حزمة Docker Compose أو الملف التنفيذي Firecrawl Local.** لم يختبرها PromptQuorum.
+- هل يمكن تشغيل Firecrawl على عتادي الخاص؟
+- جزئيًا، بحسب وثائق Firecrawl التي قُرئت في 23 ديسمبر 2026. تشغّل حزمة Docker Compose المسارات الأساسية scrape وcrawl وmap وsearch ويمكنها استخدام Ollama أو نقطة وصول متوافقة مع OpenAI للميزات المعتمدة على LLM، أما Firecrawl Local فملف تنفيذي واحد منفصل. وتبقى Alexandria وعدة ميزات على Firecrawl Clou
+- الترخيص: AGPL-3.0 بحسب واجهة GitHub API التي قُرئت في 23 ديسمبر 2026، مع أكثر من ${ST.ar('firecrawl', 'bare')} نجمة على GitHub
+- الإصدارات: آخر إصدار منشور على GitHub هو v2.11.0 (19 يونيو 2026)؛ وبلغت قائمة الوسوم v2.11.987 في 22 ديسمبر 2026 وكان آخر push في 23 ديسمبر 2026، لذا لا ينطبق تحذير المشروع غير النشط
+- الواجهات بحسب README: REST API وحزم SDK لـ Python وNode.js وGo وJava وRust وRuby و.NET وPHP وElixir، وأداة CLI، وخادم MCP
+- Firecrawl Local: ملف تنفيذي واحد على جهازك
+- الحصول على Firecrawl: واجهة API مستضافة أو Local أو Docker Compose
+- وفقًا لموقع Firecrawl ووثائقها (قُرئت في 23 ديسمبر 2026)، تحوّل Firecrawl المواقع إلى Markdown أو JSON جاهز لـ LLM، وتُقدَّم كخدمة مستضافة بخطة مجانية أو كحزمة Docker Compose أو كملف Firecrawl Local التنفيذي.
+- تزور Firecrawl صفحات الويب نيابة عنك وتعيد نصًا نظيفًا يستطيع نموذج لغوي قراءته. بحسب وثائقها، يمكنك دفع ثمن النسخة المستضافة أو تشغيل نسختك الخاصة، ويمكن لنموذج Ollama أن يتولى خطوة الاستخراج على عتادك. قرأ PromptQuorum هذه الصفحات ولم يختبر البرنامج.
+- بحسب firecrawl.dev/pricing (قُرئت في 23 ديسمبر 2026): خطة مجانية بـ 1,000 رصيد شهريًا وخطط مدفوعة من 16 دولارًا شهريًا بالدفع السنوي (19 دولارًا بالدفع الشهري)؛ والشيفرة بترخيص AGPL-3.0 يمكن استضافتها ذاتيًا دون رسوم ترخيص، لكن الخوادم عليك
+- بحسب دليل الاستضافة الذاتية لدى Firecrawl، تستثني حزمة Docker Compose كلًا من Fire-engine ولقطات الشاشة وإجراءات الصفحة وAgent وInteract وAlexandria
+- بحسب وثائق Firecrawl، Firecrawl Local ملف تنفيذي واحد يجري scrape وcrawl وmap على جهازك؛ أما البحث وAlexandria فتذهبان إلى Firecrawl Cloud ما لم تضبط FIRECRAWL_CLOUD=off
+- الاستخراج بنموذج محلي عبر Ollama مدعوم بحسب وثائق Firecrawl التي تنصح باختبار هذا المسار على حدة؛ وتقول وثائق Olares إنه قد يفشل برسالة "Failed to parse URL from /responses"
+- بحسب دليل الاستضافة الذاتية، واجهة API المستضافة ذاتيًا غير موثَّقة افتراضيًا، ويسرد GitHub تنبيهًا حرجًا لتنفيذ الشيفرة عن بُعد صُحّح في v2.11.31، فثبّت إصدارًا حديثًا
+- تذكر سياسة الخصوصية لدى Firecrawl أن خوادمها في الولايات المتحدة وتصف الشركة بأنها شركة مسجلة في ولاية ديلاوير
+- **بحسب Firecrawl، هي بنية تحتية للمعرفة لوكلاء الذكاء الاصطناعي: ترسل إليها عنوان URL أو استعلام بحث فتعيد محتوى الصفحة بصيغة يستطيع LLM استخدامها مباشرة.** تشغّل الشركة الخدمة المستضافة على [firecrawl.dev](https://www.firecrawl.dev). تصف صفحتها الرئيسية [Firecrawl Alexandria](https://alexandria.fir
+- نوع المنتج: واجهة REST API مع حزم SDK وأداة CLI وخادم MCP، تُقدَّم كخدمة مستضافة وكشيفرة مصدرية يمكنك تشغيلها بنفسك
+- المستودع: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)، أكثر من ${ST.ar('firecrawl', 'bare')} نجمة وآخر push في 23 ديسمبر 2026، بحسب GitHub API التي قُرئت في 23 ديسمبر 2026
+- الترخيص: بحسب README، AGPL-3.0 في الأساس، مع حزم SDK وبعض مكونات الواجهة بترخيص MIT؛ انظر [ملف LICENSE](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)
+- الشركة: تذكر سياسة الخصوصية SideGuide Technologies Inc. d/b/a Firecrawl، "registered as a corporation in Delaware"
+- الامتثال: تسرد صفحة الأسعار SOC 2 Type II ضمن الأمان ويعرض الموقع شارة SOC 2؛ ولم يدقق PromptQuorum في هاتين الإشارتين
+- تزعم الصفحة الرئيسية لـ Firecrawl تغطية بنسبة 96% في اختبارها الخاص لـ 1,000 عنوان URL أُجري في 13 يناير 2026 وزمن استجابة P95 قدره 3,387 مللي ثانية. هذه أرقام من الشركة المصنّعة وليست قياسات من PromptQuorum.
+- تجمع Firecrawl نقاط الوصول بحسب مقدار الويب الذي تريد قراءته دفعة واحدة. بحسب دليل الاستضافة الذاتية، الأربعة الأولى أدناه ضمن الحزمة المستضافة ذاتيًا افتراضيًا، والبقية ميزات Cloud.
+- **Scrape** — يجلب عنوان URL واحدًا ويعيد Markdown أو HTML أو بيانات وصفية أو JSON قائمًا على مخطط؛ كما تُحلَّل ملفات PDF وDOCX المستضافة على الويب
+- **Crawl** — يجري scrape لكل الصفحات القابلة للوصول في موقع بطلب واحد
+- **Map** — يسرد عناوين URL في موقع دون جلب محتواها
+- **Search** — يجري بحثًا على الويب ويعيد النتائج مع محتوى الصفحة كاملًا
+- **Monitor** — يعيد فحص صفحة وفق جدول ويبلّغ عن التغييرات؛ وتذكر صفحة الأسعار رصيدًا واحدًا لكل صفحة في كل فحص
+- **Interact** — يجلب صفحة ثم ينقر ويتنقل ويشغّلها بالأوامر النصية أو الشيفرة (ميزة Cloud)
+- **Agent** — تصف البيانات التي تحتاجها فتجمعها Firecrawl بشكل مستقل (ميزة Cloud)
+- بحسب دليل الاستخراج المتقدم لدى Firecrawl، يقرأ زاحفها robots.txt ويطبّق القواعد المكتوبة لرمز وكيل المستخدم FirecrawlAgent والمكتوبة لـ *. وكون عملية scrape معينة مسموحة قرارك أنت، ولا تقيّمه هذه المراجعة.
+- **بحسب وثائق Firecrawl، تغطي حزمة Docker Compose المستضافة ذاتيًا المسارات الأساسية scrape وcrawl وmap وsearch؛ وتضيف الخدمة المستضافة Fire-engine وAlexandria وعدة ميزات.** يوضح كل من [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md) في المستودع و[دليل الاستضافة الذاتية](
+- غير مضمَّن؛ شغّل Fire-engine على حدة
+- ليست في الحزمة الافتراضية
+- غير مضمّنين؛ يعملون على Firecrawl Cloud
+- الأمان والجاهزية والتحديثات عليك
+- الحزمة: بحسب SELF_HOST.md يشغّل Compose واجهة API والعمال وPlaywright وRedis وRabbitMQ وطابور PostgreSQL وخلفية FoundationDB اختيارية؛ وتُنشر واجهة API وحدها على المنفذ 3002
+- المتطلبات: Git وDocker مع Compose v2 وcurl؛ ويقول الدليل إن Firecrawl لا تنشر حدًا أدنى مثبتًا لحجم المضيف
+- الإصدار: يثبّت البدء السريع في الدليل v2.11.162، بينما بلغت قائمة وسوم المستودع v2.11.987 في 22 ديسمبر 2026؛ وينصح الدليل بمراجعة docker-compose.yaml للإصدار المستهدف قبل الترقية
+- الأمان: يسرد GitHub تنبيهات منشورة عن ثغرة حرجة لتنفيذ الشيفرة عن بُعد (CVE-2026-72905، صُحّحت في v2.11.31) وقراءة ملفات عشوائية (CVE-2026-72904، صُحّحت في v2.11.32)، نُشر كلاهما في 29 يوليو 2026؛ كما ينصح الدليل باستخدام v2.11.586 أو أحدث لإصلاح DNS rebinding وبترك ALLOW_LOCAL_WEBHOOKS غير مضبوط في
+- قبل الإنتاج: بحسب SELF_HOST.md لا تحتوي واجهة API الافتراضية على مصادقة ولا يعرّف ملف Compose مجلدات دائمة، فأضف أولًا المصادقة وTLS والنسخ الاحتياطي والمراقبة
+- لأن الشيفرة بترخيص AGPL-3.0، راجع مع فريقك القانوني شروط استخدامها عبر الشبكة قبل تقديم نسخة معدّلة للآخرين كخدمة.
+- Firecrawl Local: ملف تنفيذي واحد على جهازك
+- **بحسب وثائق Firecrawl، Firecrawl Local ملف تنفيذي واحد يجري scrape وcrawl وmap للمواقع من جهازك، دون قاعدة بيانات أو طابور أو حاوية لتشغيلها.** الشيفرة في apps/local من المستودع، ويسرد crates.io الحزمة firecrawl-local 0.1.1 بترخيص AGPL-3.0، نُشرت في 19 نوفمبر 2026. لم يشغّلها PromptQuorum.
+- cargo install firecrawl-local (Rust ومترجم C)
+- git clone وملف .env وdocker compose up
+- ملف واحد، دون قاعدة بيانات أو طابور
+- API وعمال وPlaywright وRedis وRabbitMQ وPostgreSQL
+- Ollama أو مزود متوافق مع OpenAI
+- ليست في الحزمة الافتراضية
+- في الذاكرة وتنتهي بعد ساعة
+- طابور قائم على PostgreSQL
+- يعمل على جهازك بحسب الوثائق: scrape وcrawl وmap وbatch scrape وتحليل PDF وملفات Office؛ وتُعرض الصفحات التي تحتاج JavaScript في Chrome أو Chromium الموجود لديك
+- يذهب إلى Firecrawl Cloud بحسب الوثائق: البحث والصفحات التي ترفض جهازك وAlexandria؛ وFIRECRAWL_CLOUD=off موثَّق بأنه الوضع الذي لا يُرسَل فيه شيء إلى Firecrawl Cloud، وتحمل نداءات Cloud معرّف تثبيت عشوائيًا واسم الأداة
+- إعداد الوكيل: يضيف firecrawl-local init خادم MCP إلى Cursor وWindsurf وGemini CLI وCodex وClaude Code وClaude Desktop؛ وتحتاج حزمة MCP إلى Node.js 22 أو أحدث
+- واجهة API على localhost: يجيب firecrawl-local serve عن واجهة Firecrawl v2 API على المنفذ 3002 ويستمع بحسب الوثائق على 127.0.0.1 دون مفتاح API للمسارات المحلية
+- تنبيه حقن الأوامر: تقول الوثائق إن وكيلًا يقرأ صفحة بتعليمات مخفية قد يُوجَّه إلى عنوان URL داخلي، وتقترح تسجيل خادم MCP باستخدام --public-only إذا كان يتصفح مواقع لا تثق بها
+- تسرد وثائق Firecrawl الحدود: تُتخطى صيغتا json وsummary، وتُتجاهل إجراءات المتصفح، وتبقى المهام في الذاكرة، ولا تُقدَّم مسارات API v0 وv1.
+- الحصول على Firecrawl: واجهة API مستضافة أو Local أو Docker Compose
+- **ليس لدى Firecrawl مثبّت لسطح المكتب: أسهل طريق هو التسجيل في واجهة API المستضافة، ويحتاج Firecrawl Local إلى سلسلة أدوات Rust، أما مسار Docker Compose فإعداد متعدد الخطوات يتطلب طرفية.**
+- الموقع والتسجيل في واجهة API المستضافة
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- تتطلب واجهة API المستضافة مفتاح API؛ ويصف README أيضًا وضعًا دون مفتاح عبر MCP وCLI وAPI بحد أقصى لكل عنوان IP في اليوم. وينصح دليل الاستضافة الذاتية بتثبيت إصدار محدد بدل تتبع فرع main.
+- **بحسب firecrawl.dev/pricing، تُسعَّر خطط Firecrawl المستضافة بالأرصدة، وتبدأ بخطة مجانية من 1,000 رصيد شهريًا.** تذكر الصفحة (قُرئت في 23 ديسمبر 2026) "Effective December 21, 2026. Prices in USD." الأسعار الشهرية أدناه بالدفع السنوي، وسعر الدفع الشهري بين قوسين.
+- 1,000,000 رصيد، 100 متزامنة
+- بحسب صفحة الأسعار: تكلّف scrape وcrawl رصيدًا واحدًا للصفحة، وmap رصيدًا واحدًا للنداء، وmonitor رصيدًا واحدًا للصفحة في كل فحص، وsearch رصيدين لكل 10 نتائج
+- يُحاسَب Interact بدقيقة المتصفح: رصيدان للجلسات بالشيفرة فقط و7 أرصدة عندما تستخدم الجلسة أمرًا نصيًا؛ وتضيف صيغ JSON وquestion وhighlight 4 أرصدة للصفحة في scrape وcrawl
+- عملية scrape التي لا تعيد نتيجة مجانية، وكذلك صفحة تردّ بالحالة 401 أو 403 أو 429؛ أما حالات الخطأ الأخرى مثل 404 أو 500 فتكلّف رصيدًا واحدًا
+- ترحَّل الأرصدة في خطة Scale فقط (لمدة شهر) وفي Enterprise؛ ويضيف الدفع حسب الاستخدام أرصدة بخطوات قدرها 5 دولارات حتى حد شهري تحدده أنت؛ وتمر المدفوعات عبر Stripe
+- تقول شروط Firecrawl: "We do not provide refunds for any reason on our Services"؛ ويمكن للمستخدمين الإلغاء وتتوقف الرسوم في نهاية فترة الفوترة الحالية
+- تقول Firecrawl إن الضرائب مثل VAT تُحسب بحسب موقعك، وإن الرقم الضريبي لا يغيّر المبلغ دائمًا. لم يستطع PromptQuorum تأكيد قائمة أسعار بعملة أخرى، لذا جميع الأرقام هنا بالدولار الأمريكي.
+- تناسب Firecrawl المطورين الذين يحتاجون محتوى ويب بصيغة جاهزة لـ LLM ويفضّلون عدم بناء زاحف ومحرك عرض خاصين بهم. هذه قراءة PromptQuorum للوثائق وليست نتيجة اختبار.
+- تريد إجراء scrape وcrawl على جهازك بملف تنفيذي واحد (Firecrawl Local) أو تستطيع تشغيل حزمة Docker Compose للمسارات الأساسية
+- تحتاج إجراءات الصفحة أو Interact أو Agent دون دفع ثمن الخدمة المستضافة
+- تريد تطبيق سطح مكتب بنقرة مزدوجة دون طرفية أو مفتاح API أو سلسلة أدوات Rust
+- لا تستطيع قبول جهة معالجة مقرها الولايات المتحدة للمحتوى المستخرج في الخطة المستضافة
+- **يسرد الدليل أداة واحدة أخرى في فئة استخراج الويب نفسها هي محرك المتصفح بلا واجهة Obscura؛ وأقرب المراجعات هي لأطر عمل تستهلك بيانات الويب.** تقع Firecrawl قبلها: تنتج النص النظيف، ويقرر إطار العمل ما يفعله به.
+- إطار عمل عام لتطبيقات LLM
+- برمجة مسارات النماذج اللغوية بدل كتابة الأوامر
+- تتيح لنموذج ذكاء اصطناعي قيادة متصفح حقيقي
+- [مراجعة Browser Use](/ar/power-local-llm/browser-use-review)
+- راجع [Local LLM Software Directory](/ar/directory) للكتالوج الكامل، بما في ذلك مدخلتا Firecrawl وObscura.
+- بحسب README الذي قُرئ في 23 ديسمبر 2026، المستودع بترخيص AGPL-3.0 في الأساس، مع حزم SDK وبعض مكونات الواجهة بترخيص MIT. وبحسب وثائق Firecrawl، تضيف الخدمة المستضافة Fire-engine وAlexandria وAgent وInteract، ولا تتضمنها الحزمة المستضافة ذاتيًا.
+- بحسب firecrawl.dev/pricing التي قُرئت في 23 ديسمبر 2026، تمنح خطة Free ‏1,000 رصيد شهريًا دون بطاقة، ويمكن استضافة شيفرة AGPL-3.0 ذاتيًا دون رسوم ترخيص، مع بقاء تكلفة خوادمك عليك. ويصف README أيضًا وضعًا دون مفتاح بحد أقصى لكل عنوان IP في اليوم.
+- بحسب firecrawl.dev/pricing التي قُرئت في 23 ديسمبر 2026، تتراوح الخطط المدفوعة من 16 دولارًا شهريًا بالدفع السنوي (19 دولارًا شهريًا) لخطة Hobby إلى 599 دولارًا شهريًا بالدفع السنوي (749 دولارًا شهريًا) لخطة Scale، إضافة إلى تسعير مخصص لـ Enterprise. جميع الأسعار بالدولار الأمريكي ويختلف استهلاك الأ
+- بحسب وثائق Firecrawl التي قُرئت في 23 ديسمبر 2026، هو ملف تنفيذي واحد يجري scrape وcrawl وmap من جهازك ويقدّم Firecrawl v2 API على localhost. يذهب البحث وAlexandria والصفحات التي ترفض جهازك إلى Firecrawl Cloud ما لم تضبط FIRECRAWL_CLOUD=off. لم يشغّله PromptQuorum.
+- بحسب دليل الاستضافة الذاتية لدى Firecrawl، يمكن للاستخراج المعتمد على LLM استخدام Ollama أو مزود متوافق مع OpenAI، وعليك اختبار هذا المسار على حدة. وتقول وثائق Olares إن الاستخراج المحلي عبر Ollama قد يفشل برسالة "Failed to parse URL from /responses". لم يشغّله PromptQuorum.
+- بحسب مستودع Firecrawl على GitHub، نعم: firecrawl-mcp-server بترخيص MIT ويستهدف عملاء مثل Claude وCursor وWindsurf. ويمكن لـ Firecrawl Local أيضًا تسجيل نفسه كخادم MCP.
+- كم تحتاج الاستضافة الذاتية من الذاكرة؟
+- يقول دليل الاستضافة الذاتية الذي قُرئ في 23 ديسمبر 2026 إن Firecrawl لا تنشر حدًا أدنى مثبتًا لحجم المضيف؛ وتشغّل الحزمة عدة خدمات، فخطّط للسعة واختبرها.
+- أين تُخزَّن البيانات المستخرجة في الخطة المستضافة؟
+- بحسب سياسة الخصوصية التي قُرئت في 23 ديسمبر 2026، خوادم Firecrawl في الولايات المتحدة وقد تمر البيانات عبر دول أخرى أثناء النقل. والسياسة والشروط اللتان قرأهما PromptQuorum لا تذكران تدريب النماذج.
+- بحسب شروط خدمة Firecrawl التي قُرئت في 23 ديسمبر 2026، تقرّ بأنك ستستخدم الخدمات وفق جميع القوانين واللوائح المعمول بها فقط. لا يقيّم PromptQuorum ما إذا كانت عملية scrape معينة قانونية؛ وهذه ليست مشورة قانونية.
+- لا. تستند هذه المراجعة إلى صفحات قرأها PromptQuorum في 23 ديسمبر 2026: الموقع الرسمي والوثائق ومستودع GitHub وصفحة الأسعار وسياسة الخصوصية والشروط، وليس إلى اختبارات أداء أجراها بنفسه.
+- الموقع الرسمي؛ قُرئ في 23 ديسمبر 2026 لنظرة عامة على المنتج وادعاءات الأداء.
+- الخطط والأرصدة وتكلفة كل عملية بالأرصدة؛ تذكر الصفحة "Effective December 21, 2026".
+- الشركة وموقع البيانات والاحتفاظ بها؛ آخر مراجعة معروضة 26 ديسمبر 2024.
+- https://www.firecrawl.dev/terms-of-service
+- شروط الاسترداد والامتثال والقانون الحاكم.
+- المستودع المصدري وREADME وSELF_HOST.md؛ AGPL-3.0.
+- آخر إصدار منشور على GitHub، 19 يونيو 2026.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- تنبيهات منشورة تشمل CVE-2026-72905 وCVE-2026-72904.
+- دليل الاستضافة الذاتية لدى Firecrawl
+- الميزات المدعومة وغير المدعومة والمتطلبات والأمان وملاحظة Ollama.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- المصدر المفتوح أو Firecrawl Cloud
+- مقارنة القدرات بين الاستضافة الذاتية وCloud.
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- التثبيت والأوامر وما يعمل وأين والأمان والحدود.
+- https://crates.io/crates/firecrawl-local
+- firecrawl-local على crates.io
+- الإصدار 0.1.1، AGPL-3.0، نُشر في 19 نوفمبر 2026.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- دليل الاستخراج المتقدم لدى Firecrawl
+- سلوك robots.txt ورمز وكيل المستخدم FirecrawlAgent.
+- https://docs.olares.com/use-cases/firecrawl.html
+- ملاحظة من طرف ثالث عن أخطاء الاستخراج المحلي عبر Ollama.
+- [مراجعة LangChain](/ar/power-local-llm/langchain-review) — إطار عمل عام يمكنه استهلاك محتوى الويب المستخرج.
+- [مراجعة Browser Use](/ar/power-local-llm/browser-use-review) — مكتبة تتيح لنموذج ذكاء اصطناعي قيادة متصفح حقيقي.
+- [Local LLM Software Directory](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلي، بما في ذلك مدخلة Firecrawl.
+- /images/firecrawl-review-hero-ko.webp
+- 웹 페이지를 깔끔한 마크다운이나 JSON으로 변환해 로컬 또는 클라우드 LLM 파이프라인에 넣으려는 개발자 (호스팅 API, 셀프호스팅 Docker 스택, Firecrawl Local 바이너리 중 선택)
+- Firecrawl 리뷰: 가격, 무료 플랜, 셀프호스팅
+- Firecrawl([firecrawl.dev](https://www.firecrawl.dev), 소스 코드는 [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl))은 웹사이트를 마크다운, HTML, 스크린샷, 구조화된 JSON으로 변환해 LLM 애플리케이션에 전달하는 웹 데이터 API입니다. 로컬 AI 디렉터리에 올라 있는 이유는, 공식 문서에 따르면 AGPL-3.0 코드를 Docker Compose 셀프호스팅 스택이나 단일 바이너리인 Firecrawl L
+- Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환합니다. 공식 문서가 설명하는 AGPL-3.0, Firecrawl Local, 셀프호스팅, Ollama, 요금을 정리했습니다.
+- **Firecrawl에 따르면(2026년 12월 23일에 읽은 내용), AGPL-3.0 웹 데이터 API는 호스팅 서비스, Docker Compose 스택, Firecrawl Local 바이너리를 통해 페이지를 마크다운이나 JSON으로 반환합니다.** PromptQuorum은 직접 테스트하지 않았습니다.
+- Firecrawl을 내 하드웨어에서 실행할 수 있나요?
+- 일부는 가능합니다. 2026년 12월 23일에 읽은 Firecrawl 문서에 따르면 Docker Compose 스택이 scrape, crawl, map, search 핵심 경로를 실행하며 LLM 기반 기능에는 Ollama나 OpenAI 호환 엔드포인트를 쓸 수 있고, Firecrawl Local은 별도의 단일 바이너리입니다. Alexandria와 여러 기능은 Firecrawl Cloud에 남습니다. PromptQuorum은 이 경로들을 테스트하지 않았습니다.
+- 라이선스: 2026년 12월 23일에 읽은 GitHub API 기준 AGPL-3.0, GitHub 스타 ${ST.ko('firecrawl', 'bare')} 이상
+- 릴리스: GitHub의 최신 공개 릴리스는 v2.11.0(2026년 6월 19일)이며, 태그 목록은 2026년 12월 22일에 v2.11.987에 이르렀고 마지막 push는 2026년 12월 23일이므로 업데이트 중단 경고는 해당하지 않습니다
+- README 기준 인터페이스: REST API, Python·Node.js·Go·Java·Rust·Ruby·.NET·PHP·Elixir용 SDK, CLI, MCP 서버
+- Firecrawl Local: 내 컴퓨터에서 실행하는 단일 바이너리
+- Firecrawl 받는 방법: 호스팅 API, Local, Docker Compose
+- 2026년 12월 23일에 읽은 Firecrawl 사이트와 문서에 따르면, Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환하며 무료 플랜이 있는 호스팅 서비스, Docker Compose 스택, Firecrawl Local 바이너리로 제공됩니다.
+- Firecrawl은 웹 페이지를 대신 방문해 언어 모델이 읽을 수 있는 깔끔한 텍스트를 돌려줍니다. 문서에 따르면 호스팅 버전에 요금을 내거나 직접 복사본을 실행할 수 있고, 추출 단계는 Ollama 모델이 내 하드웨어에서 맡을 수 있습니다. PromptQuorum은 이 페이지들을 읽었을 뿐 소프트웨어를 테스트하지 않았습니다.
+- firecrawl.dev/pricing(2026년 12월 23일에 읽음) 기준: 무료 플랜은 월 1,000 크레딧, 유료 플랜은 연간 결제 시 월 16달러부터(월 결제 19달러)이며, 코드는 AGPL-3.0으로 라이선스 비용 없이 셀프호스팅할 수 있지만 서버는 직접 운영해야 합니다
+- Firecrawl 셀프호스팅 가이드에 따르면 Docker Compose 스택에는 Fire-engine, 스크린샷, 페이지 액션, Agent, Interact, Alexandria가 빠져 있습니다
+- Firecrawl 문서에 따르면 Firecrawl Local은 내 컴퓨터에서 scrape, crawl, map을 수행하는 단일 바이너리이며, FIRECRAWL_CLOUD=off를 설정하지 않으면 검색과 Alexandria는 Firecrawl Cloud로 전송됩니다
+- Firecrawl 문서는 Ollama를 통한 로컬 모델 추출을 지원한다고 하면서 해당 경로를 따로 테스트하라고 안내하며, Olares 문서는 "Failed to parse URL from /responses" 오류가 날 수 있다고 설명합니다
+- 셀프호스팅 가이드에 따르면 셀프호스팅 API는 기본적으로 인증이 없고, GitHub에는 v2.11.31에서 수정된 치명적인 원격 코드 실행 권고가 올라 있으므로 최신 릴리스로 고정하십시오
+- Firecrawl의 개인정보 처리방침은 서버가 미국에 있다고 밝히며 회사를 델라웨어주 법인으로 설명합니다
+- **Firecrawl에 따르면 AI 에이전트를 위한 지식 인프라로, URL이나 검색어를 보내면 LLM이 바로 쓸 수 있는 형식으로 페이지 내용을 돌려줍니다.** 회사는 [firecrawl.dev](https://www.firecrawl.dev)에서 호스팅 서비스를 운영합니다. 홈페이지는 [Firecrawl Alexandria](https://alexandria.firecrawl.dev/)를 에이전트가 기업 공시, 법원 기록, 연구 논문 등을 불러올 수 있는 데이터 제공자 라이브러리로 설명합니다. Alexandria는 Firecraw
+- 제품 유형: SDK, CLI, MCP 서버를 갖춘 REST API로, 호스팅 서비스와 직접 실행할 수 있는 소스 코드로 제공됩니다
+- 저장소: [github.com/firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), 스타 ${ST.ko('firecrawl', 'bare')} 이상, 마지막 push는 2026년 12월 23일(2026년 12월 23일에 읽은 GitHub API 기준)
+- 라이선스: README 기준 주로 AGPL-3.0이며 SDK와 일부 UI 컴포넌트는 MIT입니다. [LICENSE 파일](https://github.com/firecrawl/firecrawl/blob/main/LICENSE)을 참고하십시오
+- 회사: 개인정보 처리방침에 SideGuide Technologies Inc. d/b/a Firecrawl, "registered as a corporation in Delaware"로 표기되어 있습니다
+- 컴플라이언스: 가격 페이지는 보안 항목에 SOC 2 Type II를 올렸고 사이트에도 SOC 2 배지가 있으며, PromptQuorum은 이를 감사하지 않았습니다
+- Firecrawl 홈페이지는 2026년 1월 13일에 실행한 자체 1,000개 URL 벤치마크에서 96% 커버리지와 P95 지연 시간 3,387 ms를 주장합니다. 이는 제조사 수치이며 PromptQuorum의 측정값이 아닙니다.
+- Firecrawl은 한 번에 웹을 얼마나 읽을지에 따라 엔드포인트를 나눕니다. 셀프호스팅 가이드에 따르면 아래 앞의 네 가지는 기본 셀프호스팅 스택에 있고 나머지는 Cloud 기능입니다.
+- **Scrape** — URL 하나를 가져와 마크다운, HTML, 메타데이터 또는 스키마 기반 JSON을 반환하며, 웹에 있는 PDF와 DOCX 파일도 분석합니다
+- **Crawl** — 요청 한 번으로 사이트에서 접근 가능한 모든 페이지를 스크랩합니다
+- **Search** — 웹 검색을 실행하고 페이지 전체 내용과 함께 결과를 반환합니다
+- **Monitor** — 일정에 따라 페이지를 다시 확인하고 변경을 알려 줍니다. 가격 페이지는 페이지당 확인 1회에 1 크레딧이라고 표기합니다
+- **Interact** — 페이지를 가져온 뒤 프롬프트나 코드로 클릭, 이동 등 조작합니다(Cloud 기능)
+- **Agent** — 필요한 데이터를 설명하면 Firecrawl이 자율적으로 수집합니다(Cloud 기능)
+- Firecrawl의 고급 스크래핑 가이드에 따르면 크롤러는 robots.txt를 읽고 사용자 에이전트 토큰 FirecrawlAgent용 규칙과 *용 규칙을 모두 적용합니다. 특정 스크랩이 허용되는지는 사용자가 판단할 일이며 이 리뷰는 평가하지 않습니다.
+- **Firecrawl 문서에 따르면 셀프호스팅 Docker Compose 스택은 scrape, crawl, map, search 핵심 경로를 다루고, 호스팅 서비스에는 Fire-engine, Alexandria, 여러 기능이 추가됩니다.** 저장소의 [SELF_HOST.md](https://github.com/firecrawl/firecrawl/blob/main/SELF_HOST.md), [셀프호스팅 가이드](https://docs.firecrawl.dev/contributing/self-host), [오픈소스 또는 Cloud 페이
+- 미포함, Firecrawl Cloud에서 실행
+- 스택: SELF_HOST.md에 따르면 Compose는 API와 워커, Playwright, Redis, RabbitMQ, PostgreSQL 큐, 선택 사항인 FoundationDB 백엔드를 실행하며 포트 3002의 API만 공개됩니다
+- 요구 사항: Git, Compose v2가 있는 Docker, curl. 가이드에 따르면 Firecrawl은 검증된 최소 호스트 사양을 공개하지 않습니다
+- 릴리스: 가이드의 빠른 시작은 v2.11.162로 고정하지만 저장소의 태그 목록은 2026년 12월 22일에 v2.11.987에 이르렀습니다. 가이드는 업그레이드 전에 대상 릴리스의 docker-compose.yaml을 검토하라고 안내합니다
+- 보안: GitHub에는 치명적인 원격 코드 실행(CVE-2026-72905, v2.11.31에서 수정)과 임의 파일 읽기(CVE-2026-72904, v2.11.32에서 수정)에 대한 공개 권고가 있으며 둘 다 2026년 7월 29일에 게시되었습니다. 가이드는 DNS 리바인딩 수정을 위해 v2.11.586 이상을 쓰고 운영 환경에서는 ALLOW_LOCAL_WEBHOOKS를 설정하지 말라고도 안내합니다
+- 운영 전: SELF_HOST.md에 따르면 기본 API에는 인증이 없고 Compose 파일에 영구 볼륨도 정의되어 있지 않으므로 먼저 인증, TLS, 백업, 모니터링을 추가하십시오
+- 코드가 AGPL-3.0 라이선스이므로, 수정한 복사본을 다른 사람에게 서비스로 제공하기 전에 네트워크 사용 조건을 법무팀과 확인하십시오.
+- Firecrawl Local: 내 컴퓨터에서 실행하는 단일 바이너리
+- **Firecrawl 문서에 따르면 Firecrawl Local은 데이터베이스, 큐, 컨테이너 없이 내 컴퓨터에서 웹사이트를 scrape, crawl, map하는 단일 바이너리입니다.** 소스는 저장소의 apps/local에 있고, crates.io에는 firecrawl-local 0.1.1이 AGPL-3.0으로 2026년 11월 19일에 게시되어 있습니다. PromptQuorum은 실행하지 않았습니다.
+- cargo install firecrawl-local (Rust, C 컴파일러)
+- git clone, .env 파일, docker compose up
+- API, 워커, Playwright, Redis, RabbitMQ, PostgreSQL
+- 문서에 따라 내 컴퓨터에서 실행되는 것: scrape, crawl, map, 배치 scrape, PDF와 Office 파일 분석. JavaScript가 필요한 페이지는 이미 설치된 Chrome이나 Chromium에서 렌더링됩니다
+- 문서에 따라 Firecrawl Cloud로 가는 것: 검색, 내 컴퓨터를 거부하는 페이지, Alexandria. FIRECRAWL_CLOUD=off는 Firecrawl Cloud로 아무것도 보내지 않는 설정으로 문서화되어 있고, Cloud 호출에는 임의의 설치 ID와 도구 이름이 포함됩니다
+- 에이전트 설정: firecrawl-local init은 Cursor, Windsurf, Gemini CLI, Codex, Claude Code, Claude Desktop에 MCP 서버를 추가합니다. MCP 패키지에는 Node.js 22 이상이 필요합니다
+- localhost API: firecrawl-local serve는 포트 3002에서 Firecrawl v2 API에 응답하며, 문서에 따르면 127.0.0.1에서 대기하고 로컬 경로에는 API 키가 필요하지 않습니다
+- 프롬프트 인젝션 주의: 문서는 숨겨진 지시가 담긴 페이지를 읽은 에이전트가 내부 URL로 유도될 수 있다고 설명하며, 신뢰할 수 없는 사이트를 탐색한다면 --public-only로 MCP 서버를 등록하라고 제안합니다
+- Firecrawl 문서는 제한 사항을 나열합니다. json과 summary 형식은 건너뛰고, 브라우저 액션은 무시되며, 작업은 메모리에 있고, API v0과 v1 경로는 제공되지 않습니다.
+- Firecrawl 받는 방법: 호스팅 API, Local, Docker Compose
+- **Firecrawl에는 데스크톱 설치 프로그램이 없습니다. 가장 쉬운 방법은 호스팅 API에 가입하는 것이고, Firecrawl Local에는 Rust 툴체인이 필요하며, Docker Compose는 터미널이 필요한 여러 단계의 설정입니다.**
+- [docs.firecrawl.dev](https://docs.firecrawl.dev/quickstarts/firecrawl-local)
+- 호스팅 API에는 API 키가 필요합니다. README는 MCP, CLI, API에서 쓸 수 있는 키 없는 모드(IP 주소별 일일 한도 적용)도 설명합니다. 셀프호스팅 가이드는 main 브랜치를 따르지 말고 정확한 릴리스를 고정하라고 안내합니다.
+- **firecrawl.dev/pricing에 따르면 Firecrawl 호스팅 플랜은 크레딧으로 가격이 매겨지며 월 1,000 크레딧의 무료 플랜부터 시작합니다.** 2026년 12월 23일에 읽은 이 페이지에는 "Effective December 21, 2026. Prices in USD."라고 적혀 있습니다. 아래 월 가격은 연간 결제 기준이며 괄호 안은 월 결제 가격입니다.
+- 가격 페이지에 따르면 scrape와 crawl은 페이지당 1 크레딧, map은 호출당 1 크레딧, monitor는 페이지당 확인 1회에 1 크레딧, search는 결과 10개당 2 크레딧입니다
+- Interact는 브라우저 분 단위로 과금되며 코드만 쓰는 세션은 2 크레딧, 프롬프트를 쓰는 세션은 7 크레딧입니다. JSON, question, highlight 형식은 scrape와 crawl에서 페이지당 4 크레딧이 추가됩니다
+- 결과를 반환하지 않은 scrape는 무료이고, 401, 403, 429 상태로 응답한 페이지도 마찬가지입니다. 404나 500 같은 다른 오류 상태는 여전히 1 크레딧이 듭니다
+- 크레딧 이월은 Scale(한 달)과 Enterprise에서만 가능합니다. 종량제는 직접 정한 월 한도까지 5달러 단위로 크레딧을 추가하며, 결제는 Stripe를 통해 처리됩니다
+- Firecrawl 약관에는 "We do not provide refunds for any reason on our Services"라고 되어 있으며, 사용자는 해지할 수 있고 요금은 현재 청구 기간이 끝나면 중단됩니다
+- Firecrawl은 VAT 같은 세금이 위치에 따라 계산되며 세금 ID가 금액을 항상 바꾸는 것은 아니라고 합니다. PromptQuorum은 다른 통화의 가격표를 확인하지 못했으므로 여기 모든 금액은 미국 달러입니다.
+- Firecrawl은 LLM에 바로 쓸 수 있는 형식의 웹 콘텐츠가 필요하고, 크롤러와 렌더러를 직접 만들고 싶지 않은 개발자에게 맞습니다. 이는 문서에 대한 PromptQuorum의 해석이며 테스트 결과가 아닙니다.
+- Claude, Cursor, Windsurf 같은 MCP 지원 클라이언트를 실시간 웹 데이터에 연결하는 경우
+- 바이너리 하나(Firecrawl Local)로 내 컴퓨터에서 scrape와 crawl을 하고 싶거나 핵심 경로용 Docker Compose 스택을 운영할 수 있는 경우
+- 호스팅 서비스에 요금을 내지 않고 페이지 액션, Interact, Agent가 필요한 경우
+- 터미널, API 키, Rust 툴체인 없이 더블클릭으로 쓰는 데스크톱 앱을 원하는 경우
+- 호스팅 플랜에서 수집한 콘텐츠를 미국에 기반을 둔 처리 업체에 맡길 수 없는 경우
+- **디렉터리에는 같은 웹 스크래핑 카테고리에 헤드리스 브라우저 엔진 Obscura가 하나 더 있고, 가장 가까운 리뷰는 웹 데이터를 쓰는 프레임워크입니다.** Firecrawl은 이들보다 앞단에 있어 깔끔한 텍스트를 만들고, 그 텍스트를 어떻게 쓸지는 프레임워크가 정합니다.
+- [Browser Use 리뷰](/ko/power-local-llm/browser-use-review)
+- Firecrawl과 Obscura 항목을 포함한 전체 카탈로그는 [Local LLM Software Directory](/ko/directory)를 참고하십시오.
+- 2026년 12월 23일에 읽은 README에 따르면 저장소는 주로 AGPL-3.0 라이선스이며 SDK와 일부 UI 컴포넌트는 MIT입니다. Firecrawl 문서에 따르면 호스팅 서비스에는 Fire-engine, Alexandria, Agent, Interact가 추가되며 셀프호스팅 스택에는 포함되지 않습니다.
+- 2026년 12월 23일에 읽은 firecrawl.dev/pricing에 따르면 Free 플랜은 카드 없이 월 1,000 크레딧을 제공하고, AGPL-3.0 코드는 라이선스 비용 없이 셀프호스팅할 수 있지만 서버 비용은 직접 부담합니다. README는 IP 주소별 일일 한도가 있는 키 없는 모드도 설명합니다.
+- 2026년 12월 23일에 읽은 firecrawl.dev/pricing에 따르면 유료 플랜은 Hobby의 연간 결제 월 16달러(월 결제 19달러)부터 Scale의 연간 결제 월 599달러(월 결제 749달러)까지이며 Enterprise는 맞춤 가격입니다. 모든 가격은 미국 달러이고 크레딧 사용량은 엔드포인트마다 다릅니다.
+- 2026년 12월 23일에 읽은 Firecrawl 문서에 따르면 내 컴퓨터에서 scrape, crawl, map을 수행하고 localhost에서 Firecrawl v2 API를 제공하는 단일 바이너리입니다. FIRECRAWL_CLOUD=off가 아니면 검색, Alexandria, 내 컴퓨터를 거부하는 페이지는 Firecrawl Cloud로 전송됩니다. PromptQuorum은 실행하지 않았습니다.
+- Firecrawl은 Ollama와 함께 동작하나요?
+- Firecrawl 셀프호스팅 가이드에 따르면 LLM 기반 추출에는 Ollama나 OpenAI 호환 제공자를 쓸 수 있으며 그 경로는 따로 테스트해야 합니다. Olares 문서는 로컬 Ollama 기반 추출이 "Failed to parse URL from /responses" 오류로 실패할 수 있다고 설명합니다. PromptQuorum은 실행하지 않았습니다.
+- Firecrawl의 GitHub 저장소에 따르면 있습니다. firecrawl-mcp-server는 MIT 라이선스이며 Claude, Cursor, Windsurf 같은 클라이언트를 대상으로 합니다. Firecrawl Local도 스스로를 MCP 서버로 등록할 수 있습니다.
+- 2026년 12월 23일에 읽은 셀프호스팅 가이드에 따르면 Firecrawl은 검증된 최소 호스트 사양을 공개하지 않습니다. 스택이 여러 서비스를 실행하므로 용량을 계획하고 테스트하십시오.
+- 호스팅 플랜에서 수집한 데이터는 어디에 저장되나요?
+- 2026년 12월 23일에 읽은 개인정보 처리방침에 따르면 Firecrawl의 서버는 미국에 있으며 데이터는 전송 중 다른 나라를 거칠 수 있습니다. PromptQuorum이 읽은 방침과 약관에는 모델 학습에 관한 언급이 없습니다.
+- 2026년 12월 23일에 읽은 Firecrawl 서비스 약관에 따르면 사용자는 모든 관련 법령을 준수하는 범위에서만 서비스를 이용하겠다고 진술합니다. PromptQuorum은 특정 스크랩이 합법인지 평가하지 않으며 법률 자문이 아닙니다.
+- PromptQuorum은 Firecrawl을 테스트했나요?
+- 아니요. 이 리뷰는 PromptQuorum이 2026년 12월 23일에 읽은 공식 사이트, 문서, GitHub 저장소, 가격 페이지, 개인정보 처리방침, 약관을 바탕으로 하며 직접 한 벤치마크가 아닙니다.
+- 공식 사이트. 제품 개요와 벤치마크 주장을 2026년 12월 23일에 읽었습니다.
+- 플랜, 크레딧, 작업별 크레딧 소모량. 페이지에 "Effective December 21, 2026"이 표기되어 있습니다.
+- 회사, 데이터 위치, 보관에 관한 설명. 마지막 개정일은 2024년 12월 26일로 표시됩니다.
+- https://www.firecrawl.dev/terms-of-service
+- 소스 저장소, README, SELF_HOST.md. AGPL-3.0.
+- GitHub의 최신 공개 릴리스, 2026년 6월 19일.
+- https://github.com/firecrawl/firecrawl/security/advisories
+- CVE-2026-72905와 CVE-2026-72904를 포함한 공개 권고.
+- 지원 및 미지원 기능, 요구 사항, 보안, Ollama 관련 안내.
+- https://docs.firecrawl.dev/contributing/open-source-or-cloud
+- https://docs.firecrawl.dev/quickstarts/firecrawl-local
+- 설치, 명령, 실행 위치, 보안, 제한 사항.
+- https://crates.io/crates/firecrawl-local
+- crates.io의 firecrawl-local
+- 버전 0.1.1, AGPL-3.0, 2026년 11월 19일 게시.
+- https://docs.firecrawl.dev/advanced-scraping-guide
+- robots.txt 동작과 FirecrawlAgent 사용자 에이전트 토큰.
+- https://docs.olares.com/use-cases/firecrawl.html
+- 로컬 Ollama 기반 추출 오류에 대한 제3자 설명.
+- [LangChain 리뷰](/ko/power-local-llm/langchain-review) — 수집한 웹 콘텐츠를 활용할 수 있는 범용 프레임워크.
+- [Pydantic AI 리뷰](/ko/power-local-llm/pydantic-ai-review) — 도구와 데이터 API 위에 구축하는 타입 안전 에이전트 프레임워크.
+- [Browser Use 리뷰](/ko/power-local-llm/browser-use-review) — AI 모델이 실제 브라우저를 조작하게 하는 라이브러리.

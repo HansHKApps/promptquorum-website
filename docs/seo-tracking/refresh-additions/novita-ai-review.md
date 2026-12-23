@@ -1,0 +1,3558 @@
+
+## 2026-12-23 (vs origin/main)
+- Novita AI Review (2026): Pricing, Model API and Latency
+- Novita AI Review 2026: Pricing, Model API and Latency
+- Novita AI is a pay-as-you-go platform. According to its own pages, read on 23 December 2026, it now lists three products under one account: Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory. This review reads the [official No
+- Novita AI review 2026: per-token API rates, endpoint and sandbox billing, latency data and a Together AI and Fireworks comparison. Not tested hands-on.
+- Novita AI (2026): GLM 5.3 Flash listed at $0.15 / $0.5 per 1M tokens on its pricing page. Endpoints, sandbox billing, latency, refunds and a Together AI and Fireworks comparison.
+- Developers choosing between a hosted model API, dedicated endpoints and code sandboxes
+- **According to its [official pricing page](https://novita.ai/pricing), read on 23 December 2026, Novita AI lists GLM 5.3 Flash at $0.15 input and $0.5 output per 1M tokens.** PromptQuorum did not test the service. Novita\'s terms say fees are non-refundable, with listed exceptions.
+- According to Novita AI\'s own pages, read on 23 December 2026, it is a developer platform with Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory, all in USD through Stripe. It suits teams that want open-weight models behind a
+- Model API: GLM 5.3 Flash $0.15 / $0.5 per 1M input / output tokens (read on 23 December 2026)
+- Dedicated Endpoints: per GPU-second, billed while RUNNING even with zero requests (Novita docs)
+- Agent Sandbox: $0.0000098 per vCPU-second and $0.0000032 per GiB-second (Novita docs)
+- Payments: Stripe; "Cryptocurrency payments are not supported" (Novita FAQ)
+- Refunds: terms say "All fees are non-refundable", with listed exceptions
+- Latency and Fit for Local LLM Work
+- According to its own pages, read on 23 December 2026, Novita AI is a pay-as-you-go platform with a per-token model API, Dedicated Endpoints and Agent Sandbox, with GLM 5.3 Flash listed at $0.15 per 1M input tokens.
+- Think of Novita AI as a shop for AI compute with three counters. One sells answers from ready-made models by the word. Another rents a model its own graphics card by the second. The third gives your code a small isolated computer by the second. Most people only need the first counter.
+- Quick decision guide. PromptQuorum assessment from Novita\'s own pages, read on 23 December 2026: a good fit for API-first teams, a weaker fit for anyone who needs a refundable balance or published per-GPU rates before signing up.
+- You want open-weight models behind an OpenAI-compatible API, billed per token
+- You want isolated code sandboxes billed per second of CPU and memory
+- You need a dedicated endpoint for your own model and accept that a RUNNING deployment is billed even with zero requests (per Novita docs)
+- You need a refundable prepaid balance (the terms say "All fees are non-refundable", with listed exceptions)
+- You need to send sensitive data to third-party models: Novita says its zero-data-retention policy applies only to Novita-hosted models
+- You need the cheapest raw GPU hour: PromptQuorum could not read Novita GPU rates, so compare a marketplace in the [Runpod review](/power-local-llm/runpod-review) first
+- **PromptQuorum assessment, based on official Novita AI pages and documentation read on 23 December 2026. This is not a hands-on lab test.** Scores reflect fit for developers who want hosted open models plus optional dedicated capacity.
+- Rates match Together AI and Fireworks on 3 models read
+- No uptime figure verified; third-party latency only
+- API, endpoints, sandbox; GPU rates not readable
+- Docs cover billing, limits, retirements and changelog
+- Solid API product; read terms and notices first
+- Every score is PromptQuorum assessment derived from official pages (see "How This Review Was Made"), not from PromptQuorum running workloads on the platform. Overall is an editorial weighting, not an arithmetic mean.
+- Novita\'s pricing page and docs, read on 23 December 2026, list Model APIs, Dedicated Endpoints and Agent Sandbox; PromptQuorum found no live GPU instance or serverless GPU product pages (the old /gpus and /serverless pages returned "Page not found")
+- Model API list rates per 1M input / output tokens: GLM 5.3 Flash $0.15 / $0.5, DeepSeek V4.1 Flash $0.3 / $1.2, Kimi K3.1 Pro $2 / $10
+- On those three models, Together AI and Fireworks list the same rates on their own pages: parity, not a discount
+- Agent Sandbox is billed at $0.0000098 per vCPU-second and $0.0000032 per GiB-second; Dedicated Endpoints are billed per GPU-second, including while RUNNING with no requests (Novita docs)
+- Novita\'s FAQ says cryptocurrency is not supported; its terms say fees are non-refundable, with listed exceptions
+- Novita\'s changelog lists models retiring on 22 and 31 December 2026 and a security advisory dated 8 December 2026 with the investigation still ongoing
+- **Use Novita AI if the model API is what you want: open-weight models at per-token rates with an OpenAI-compatible interface.** On the pricing pages read on 23 December 2026, GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash carry the same list rates on Novita, Together AI and Fireworks, so the c
+- **One account, three products, according to Novita AI\'s own pricing page and docs read on 23 December 2026: Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory.**
+- **Model APIs:** serverless, per-token and OpenAI-compatible. The public models endpoint listed 43 entries when PromptQuorum read it, with embeddings and search APIs priced per request.
+- **Dedicated Endpoints:** per the docs, billing is number of GPUs x seconds running x unit price. It starts after GPU allocation during DEPLOYING and stops at SLEEPING or TERMINATED. Scale-to-zero needs Min Replicas set to 0 with a scale-down delay of at least 300 seconds, cold start is typically 5 m
+- **Agent Sandbox:** isolated environments with 1 to 8 vCPU and 1 to 8 GiB of memory. Novita\'s changelog says that from 9 January 2027 new sandboxes default to secure access and private port mapping.
+- **GPU instances:** a GPU instance pricing document (last modified 1 December 2026) is still online but not in the docs navigation. PromptQuorum could not confirm that GPU instances or serverless GPUs are still sold.
+- **LlamaIndex:** the [official LlamaIndex guide](https://docs.novita.ai/guides/llamaindex) has you copy a model name from the Model Library, create an API key in platform settings and use the `NovitaAI` class; the `llama-index-llms-novita` package was at version 0.5.0 on PyPI (uploaded 14 November 20
+- **Model API rates are public; per-GPU hourly rates for Dedicated Endpoints were not readable on the pages found, so none are quoted here.** All figures are USD per 1M tokens from the [official pricing page](https://novita.ai/pricing), read on 23 December 2026. The page also lists cache-read rates.
+- **Worked token example (PromptQuorum arithmetic from list rates):** 20,000 requests with 1,000 input and 300 output tokens each is 20M input and 6M output tokens. On GLM 5.3 Flash that is $3.00 + $3.00 = $6.00; on Kimi K3.1 Pro it is $40 + $60 = $100. Cache and batch discounts are not included.
+- **Agent Sandbox (docs, read on 23 December 2026):** $0.0000098 per vCPU-second ($0.03528 per hour) and $0.0000032 per GiB-second ($0.01152 per hour). A 2 vCPU, 4 GiB sandbox running 600 seconds is 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944, or $0.11664 per hour. Disk is currently free; templat
+- **Dedicated Endpoints:** billed per GPU-second while RUNNING, including with zero requests. The GPU rate is not in the page text; the docs refer to the pricing page and console, so read the rate for your exact GPU before deploying.
+- **Failed requests (docs):** HTTP 400, 401, 403, 429, 500, 503 and 504 responses are not charged; a 499 is charged for the tokens actually used.
+- **Older GPU instance document:** first 60 GB of container disk free, then $0.005 per GB per day; volume disk $0.005 per GB per day; network volume $0.002 per GB per day. Whether GPU instances are still offered was not confirmed.
+- **Payments:** processed by Stripe; per the payment docs a manual top-up must be greater than $10, and an automatic top-up option exists.
+- **On the pricing pages read on 23 December 2026, Novita AI, Together AI and Fireworks list the same rates for GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash.** The comparison covers list prices only, not latency, quality or limits, which PromptQuorum did not measure. USD per 1M input / output 
+- Sources: Novita\'s [pricing page](https://novita.ai/pricing), [Together AI pricing](https://www.together.ai/pricing) and the Standard tier on [Fireworks pricing](https://fireworks.ai/pricing).
+- Fireworks lists a DeepSeek V4.1 Flash 1214 build at $0.15 / $0.60 per 1M tokens, while Novita lists its 1214 build at $0.3 / $1.2. PromptQuorum did not verify whether the two builds are identical, and Together AI\'s row for it was ambiguous, so it is left out.
+- GPT OSS 120B was not on Novita\'s pricing page when PromptQuorum read it; Fireworks lists it at $0.15 / $0.60.
+- Rates and tiers change, so confirm each provider\'s live page before you compare.
+- Latency and Fit for Local LLM Work
+- **Novita publishes no latency table; its console shows your own numbers, and one independent site tracks 25 Novita models.** For local AI users, Novita is a way to run models that do not fit your own card. PromptQuorum\'s [VRAM cheatsheet for DeepSeek-R1 distills](/prompt-bites/deepseek-r1-distill-v
+- **Your own latency:** per Novita\'s LLM Metrics doc (last modified 27 November 2026), the console shows requests and tokens per minute, 429 counts, time to first token P50 / P95 (streaming only), end-to-end latency P50 / P99 and token throughput for the last 14 days.
+- **Independent figures:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) tracks 25 Novita models and averages endpoint runs over the past 5 days. When PromptQuorum read it on 23 December 2026, the lowest time to first answer token among them was GLM-5.1 non-reasoning at 1.58 se
+- **Model does not fit:** call it through the model API per token instead of renting a pod by the hour.
+- **Custom weights:** a Dedicated Endpoint runs them, but the 5-minute typical cold start and billing while RUNNING matter for bursty traffic.
+- **Strong fit:** prototyping an app against open-weight models with an OpenAI-compatible client and per-token billing.
+- **Strong fit:** running model-generated code in isolated Agent Sandbox environments, billed per second.
+- **Good fit:** RAG pipelines in LlamaIndex using the documented `NovitaAI` class. Novita\'s changelog lists the BGE-M3 embedding model (listed at $0.01 per 1M tokens) as retiring on 31 December 2026 with no replacement, so pick another embedding model.
+- **Weaker fit:** long-running training that needs a published, fixed hourly rate; confirm the live GPU rate first, or see the [vLLM explainer](/power-local-llm/vllm-explained) for self-hosted serving options.
+- **Poor fit:** workloads that need crypto payment, prepaid money you can get back, or zero data retention on third-party models.
+- **Facts from Novita AI\'s own documentation, changelog and terms, read on 23 December 2026 and quoted as stated. PromptQuorum did not test or verify them independently.**
+- **Billing model:** USD, pay as you go. The model API is billed per token; endpoints per GPU-second; sandboxes per second of CPU and memory.
+- **Refunds:** the FAQ says "Refunds are generally not available". The terms (section 8) say: "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations." Exceptions may apply for a verified service outage or technical failu
+- **Data handling:** the terms (section 10.2) say that by default Novita does not use Content to train its own models, and describe a "Zero Data Retention" policy that applies only to Novita-Hosted Models, not Third-Party APIs. Section 6.4 says third-party model providers may log, retain, review or us
+- **Security advisory:** Novita\'s changelog entry of 8 December 2026 reports that an independent researcher said a test AWS key embedded in a GLM-5 request sent through Novita AI on 6 October 2026 was later accessed by a third party. Novita says it strengthened access controls, rotated internal crede
+- **Retirements:** the changelog lists one model retiring on 22 December 2026 and the Kimi K2 series plus ten other legacy models retiring on 31 December 2026, mostly with a named replacement. The pricing page still listed some of them when read.
+- **Rate limits:** per the docs, accounts sit in tiers T1 to T5 by monthly top-ups over the last 3 calendar months (T1 up to $50, T5 at $10,000 or more in at least one month). The numeric limits were not readable, so none are quoted.
+- **Company:** the terms name no legal entity or address and state Delaware law with courts in Wilmington, Delaware. The privacy policy gives a support email address; PromptQuorum could not identify the operating company from the pages read.
+- **Account balance:** per the sandbox docs, an overdue balance blocks new sandboxes and ends running ones. Sign-up credit vouchers can be revoked for suspicious registration activity.
+- **A broad API catalog with public sandbox rates; the gaps are around GPU rates, refunds and third-party data handling.**
+- Same list rates as Together AI and Fireworks on three models read
+- OpenAI-compatible API and documented LlamaIndex integration
+- Public per-second sandbox rates with a worked arithmetic basis
+- Changelog with dated retirement and security notices
+- Per-GPU rates for endpoints not readable on the pages found
+- Fees non-refundable, with listed exceptions
+- Zero data retention covers only Novita-hosted models
+- Security advisory with investigation ongoing; terms name no legal entity
+- **Start with a small top-up and the model API, then add endpoints or sandboxes once you have read the live rates.** Links go to Novita AI\'s official pages.
+- Pick a model in the Model Library and copy its model name; check it is not on the retirement list.
+- Make a small Stripe top-up (more than $10 for a manual top-up) and run a test call.
+- For Dedicated Endpoints, read the live rate for your exact GPU and set Min Replicas and the scale-down delay before deploying.
+- **This review is not a hands-on test: PromptQuorum did not run workloads on Novita AI.** It is built from official pages and documentation read on 23 December 2026, plus one independent latency source.
+- **Official, read on 23 December 2026:** [pricing page](https://novita.ai/pricing), [billing FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex guide](https://docs.novita.ai/guides/llamaindex), the docs on Dedicated Endpoints, sandbox pricing, LLM billing, rate limits, metrics, batch inference and 
+- **Not verified:** per-GPU hourly rates, whether GPU instances and serverless GPUs are still offered, numeric rate limits, uptime and data retention in practice. The old GPU and serverless product pages returned "Page not found".
+- **Third-party:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) for latency, Together AI and Fireworks pricing pages for the comparison, all read the same day.
+- **Docs language:** the Novita docs menu lists English, Spanish, Portuguese (Brazil), French, German, Dutch and Japanese; this review read the English pages.
+- What is Novita AI and who is behind it?
+- According to its own pages, read on 23 December 2026, Novita AI is a developer platform with Model APIs billed per token, Dedicated Endpoints and Agent Sandbox. Its terms name no legal entity or address and state Delaware law, so PromptQuorum could not identify the operating company from the pages r
+- On the official pricing page read on 23 December 2026, GLM 5.3 Flash is $0.15 per 1M input tokens and $0.5 per 1M output tokens, DeepSeek V4.1 Flash is $0.3 / $1.2 and Kimi K3.1 Pro is $2 / $10. Prices change, so confirm on the live page.
+- How fast is the Novita AI API and what is its latency?
+- Novita publishes no latency table. Its console shows your own time to first token P50 / P95 and end-to-end latency for the last 14 days. The independent site Artificial Analysis, read on 23 December 2026, listed GLM-5.1 non-reasoning at 1.58 seconds to the first answer token and many reasoning model
+- What are the Novita AI rate limits?
+- According to Novita\'s docs, limits depend on a tier from T1 to T5, set by monthly top-ups over the last 3 calendar months. The numeric limits were not readable when PromptQuorum read the page, so none are quoted. The console shows 429 counts, and 429 responses are not charged.
+- How are Novita AI Dedicated Endpoints billed?
+- Per the docs, billing is number of GPUs x seconds running x unit price. It starts after GPU allocation during DEPLOYING and stops at SLEEPING or TERMINATED, and a RUNNING deployment is billed even with zero requests. Scale-to-zero needs Min Replicas of 0 and a scale-down delay of at least 300 second
+- How is Novita AI Agent Sandbox billed?
+- Novita\'s sandbox pricing doc lists $0.0000098 per vCPU-second and $0.0000032 per GiB-second, so a 2 vCPU, 4 GiB sandbox costs $0.11664 per hour (PromptQuorum arithmetic). Disk is currently free within a 60 GiB shared storage allowance; paused or stopped sandboxes stop CPU and memory billing.
+- Does Novita AI still offer GPU instances and serverless GPUs?
+- PromptQuorum could not confirm it. Novita\'s current pricing page lists Serverless (Model APIs), Dedicated and Agent Sandbox tabs, the old /gpus and /serverless pages returned "Page not found", and a GPU instance pricing document is still online. Ask Novita support before planning around either prod
+- Yes, according to the official guide: copy a model name from the Model Library, create an API key in platform settings, install LlamaIndex and use the NovitaAI class. The llama-index-llms-novita package was at version 0.5.0 on PyPI, uploaded on 14 November 2026.
+- Can I pay Novita AI with cryptocurrency, and are fees refundable?
+- The billing FAQ says cryptocurrency payments are not supported; payments go through Stripe. The terms say "All fees are non-refundable", with exceptions that may apply for a verified service outage attributable to Novita AI, billing errors or where the law requires it, requested from support within 
+- Not on the three models PromptQuorum compared. The pages read on 23 December 2026 list GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash at the same rates on all three providers. This compares list prices only, not speed or quality.
+- Is my data private on Novita AI, and are there open security notices?
+- Novita\'s terms say it does not use Content to train its own models by default and apply zero data retention only to Novita-hosted models; third-party model providers may log and use inputs under their own terms. Its changelog of 8 December 2026 carries a security advisory and says the investigation
+- Novita AI Review (2026): Pricing, Model API and Latency
+- According to its own pages, read on 23 December 2026, Novita AI is a pay-as-you-go platform with a per-token model API, Dedicated Endpoints and Agent Sandbox. GLM 5.3 Flash is listed at $0.15 per 1M input tokens and $0.5 per 1M output tokens. Novita says fees are non-refundable, with listed exceptio
+- Model API, Dedicated Endpoints and Agent Sandbox
+- Pay-as-you-go platform with a per-token model API catalog, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second.
+- Novita AI Review (2026): Preise, Modell-API und Latenz
+- Novita AI Review 2026: Preise, Modell-API und Latenz
+- Novita AI ist eine Pay-as-you-go-Plattform. Laut den eigenen Seiten von Novita (gelesen am 23. Dezember 2026) umfasst sie unter einem Konto drei Produkte: Modell-APIs mit Abrechnung pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde für CPU und
+- Novita AI Rezension 2026: Modell-API-Preise pro Token, Endpoint- und Sandbox-Abrechnung, Latenzdaten, Vergleich mit Together AI und Fireworks.
+- Novita AI (2026): GLM 5.3 Flash steht mit 0,15 $ / 0,5 $ pro 1 Mio. Tokens auf der Preisseite. Endpoints, Sandbox-Abrechnung, Latenz, Erstattungen und Vergleich mit Together AI und Fireworks.
+- Entwickler, die zwischen einer gehosteten Modell-API, Dedicated Endpoints und Code-Sandboxes wählen
+- **Laut der [offiziellen Preisseite](https://novita.ai/pricing), gelesen am 23. Dezember 2026, listet Novita AI GLM 5.3 Flash mit 0,15 $ Input und 0,5 $ Output pro 1 Mio. Tokens.** PromptQuorum hat den Dienst nicht getestet. Laut Novitas Bedingungen sind Gebühren nicht erstattbar, mit aufgeführten Au
+- Laut den eigenen Seiten von Novita AI (gelesen am 23. Dezember 2026) ist es eine Entwicklerplattform mit Modell-APIs (Abrechnung pro Token), Dedicated Endpoints (pro GPU-Sekunde) und Agent Sandbox (pro Sekunde für CPU und Arbeitsspeicher), abgerechnet in US-Dollar über Stripe. Sie eignet sich für Te
+- Modell-API: GLM 5.3 Flash 0,15 $ / 0,5 $ pro 1 Mio. Input- / Output-Tokens (gelesen am 23. Dezember 2026)
+- Dedicated Endpoints: pro GPU-Sekunde, auch im Status RUNNING ohne Anfragen abgerechnet (Novita-Doku)
+- Agent Sandbox: 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde (Novita-Doku)
+- Zahlung: Stripe; „Cryptocurrency payments are not supported“ (Novita-FAQ)
+- Erstattungen: Bedingungen sagen „All fees are non-refundable“, mit aufgeführten Ausnahmen
+- Latenz und Eignung für lokale LLM-Arbeit
+- So entstand diese Rezension
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Pay-as-you-go-Plattform mit Modell-API pro Token, Dedicated Endpoints und Agent Sandbox; GLM 5.3 Flash steht mit 0,15 $ pro 1 Mio. Input-Tokens auf der Preisliste.
+- Stellen Sie sich Novita AI als Laden für KI-Rechenleistung mit drei Schaltern vor. Am ersten kaufen Sie Antworten fertiger Modelle nach Wortmenge. Am zweiten mieten Sie für ein Modell eine eigene Grafikkarte sekundengenau. Am dritten bekommt Ihr Code einen kleinen abgeschotteten Rechner, ebenfalls s
+- Kurzer Entscheidungsleitfaden. Einschätzung von PromptQuorum auf Basis der eigenen Seiten von Novita (gelesen am 23. Dezember 2026): gut geeignet für Teams, die zuerst auf eine API setzen, weniger geeignet für alle, die ein erstattbares Guthaben oder veröffentlichte Preise pro GPU vor der Anmeldung 
+- Sie Open-Weight-Modelle hinter einer OpenAI-kompatiblen API mit Abrechnung pro Token wünschen
+- Sie abgeschottete Code-Sandboxes mit sekundengenauer Abrechnung für CPU und Arbeitsspeicher wollen
+- Sie einen Dedicated Endpoint für ein eigenes Modell brauchen und akzeptieren, dass eine Bereitstellung im Status RUNNING auch ohne Anfragen abgerechnet wird (laut Novita-Doku)
+- Sie ein erstattbares Prepaid-Guthaben brauchen (die Bedingungen sagen „All fees are non-refundable“, mit aufgeführten Ausnahmen)
+- Sie sensible Daten an Modelle von Drittanbietern senden müssten: Laut Novita gilt die Richtlinie ohne Datenspeicherung nur für von Novita gehostete Modelle
+- Sie die günstigste reine GPU-Stunde brauchen: PromptQuorum konnte die GPU-Preise von Novita nicht lesen, vergleichen Sie daher zuerst einen Marktplatz in der [Runpod-Review](/de/power-local-llm/runpod-review)
+- **Einschätzung von PromptQuorum auf Basis der offiziellen Seiten und der Dokumentation von Novita AI, gelesen am 23. Dezember 2026. Dies ist kein praktischer Labortest.** Die Bewertungen spiegeln die Eignung für Entwickler wider, die gehostete offene Modelle plus optionale dedizierte Kapazität wolle
+- Preise gleich wie bei Together AI und Fireworks (3 Modelle)
+- Keine Verfügbarkeitszahl geprüft; nur Latenz von Dritten
+- API, Endpoints, Sandbox; GPU-Preise nicht lesbar
+- Doku zu Abrechnung, Limits, Abschaltungen, Changelog
+- Solide API; Bedingungen und Hinweise zuerst lesen
+- Jede Bewertung ist eine Einschätzung von PromptQuorum, abgeleitet aus offiziellen Seiten (siehe „So entstand diese Rezension“), und nicht daraus, dass PromptQuorum Workloads auf der Plattform ausgeführt hat. „Gesamt“ ist eine redaktionelle Gewichtung, kein arithmetisches Mittel.
+- Preisseite und Doku von Novita (gelesen am 23. Dezember 2026) nennen Modell-APIs, Dedicated Endpoints und Agent Sandbox; PromptQuorum fand keine aktiven Produktseiten für GPU-Instanzen oder Serverless-GPUs (die alten Seiten /gpus und /serverless lieferten „Page not found“)
+- Listenpreise der Modell-API pro 1 Mio. Input- / Output-Tokens: GLM 5.3 Flash 0,15 $ / 0,5 $, DeepSeek V4.1 Flash 0,3 $ / 1,2 $, Kimi K3.1 Pro 2 $ / 10 $
+- Bei diesen drei Modellen listen Together AI und Fireworks auf ihren eigenen Seiten dieselben Preise: Gleichstand, kein Rabatt
+- Agent Sandbox kostet 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde; Dedicated Endpoints werden pro GPU-Sekunde abgerechnet, auch im Status RUNNING ohne Anfragen (Novita-Doku)
+- Laut Novitas FAQ wird Kryptowährung nicht unterstützt; laut den Bedingungen sind Gebühren nicht erstattbar, mit aufgeführten Ausnahmen
+- Novitas Changelog nennt Modell-Abschaltungen am 22. und 31. Dezember 2026 sowie einen Sicherheitshinweis vom 8. Dezember 2026, dessen Untersuchung noch läuft
+- **Nutzen Sie Novita AI, wenn Sie die Modell-API wollen: Open-Weight-Modelle zu Tokenpreisen mit OpenAI-kompatibler Schnittstelle.** Auf den am 23. Dezember 2026 gelesenen Preisseiten tragen GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash bei Novita, Together AI und Fireworks dieselben Listenpre
+- **Ein Konto, drei Produkte, laut Preisseite und Doku von Novita AI (gelesen am 23. Dezember 2026): Modell-APIs mit Abrechnung pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde für CPU und Arbeitsspeicher.**
+- **Modell-APIs:** serverlos, pro Token abgerechnet und OpenAI-kompatibel. Der öffentliche Modell-Endpunkt listete beim Lesen durch PromptQuorum 43 Einträge; Embeddings- und Such-APIs werden pro Anfrage berechnet.
+- **Dedicated Endpoints:** laut Doku Anzahl der GPUs x Laufzeit in Sekunden x Stückpreis. Die Abrechnung beginnt nach der GPU-Zuteilung im Status DEPLOYING und endet bei SLEEPING oder TERMINATED. Scale-to-Zero setzt Min Replicas auf 0 und eine Herunterskalierungs-Verzögerung von mindestens 300 Sekunde
+- **Agent Sandbox:** abgeschottete Umgebungen mit 1 bis 8 vCPU und 1 bis 8 GiB Arbeitsspeicher. Laut Novitas Changelog gilt für neue Sandboxes ab dem 9. Januar 2027 standardmäßig gesicherter Zugriff und private Port-Zuordnung.
+- **GPU-Instanzen:** Ein Dokument zu den GPU-Instanzpreisen (zuletzt geändert am 1. Dezember 2026) ist noch online, steht aber nicht in der Doku-Navigation. PromptQuorum konnte nicht bestätigen, dass GPU-Instanzen oder Serverless-GPUs noch verkauft werden.
+- **LlamaIndex:** In der [offiziellen LlamaIndex-Anleitung](https://docs.novita.ai/de/guides/llamaindex) kopieren Sie einen Modellnamen aus der Model Library, erstellen in den Plattform-Einstellungen einen API-Schlüssel und nutzen die Klasse `NovitaAI`; das Paket `llama-index-llms-novita` stand auf Py
+- **Die Preise der Modell-API sind öffentlich; Stundenpreise pro GPU für Dedicated Endpoints waren auf den gefundenen Seiten nicht lesbar, daher werden hier keine genannt.** Alle Angaben sind US-Dollar pro 1 Mio. Tokens von der [offiziellen Preisseite](https://novita.ai/pricing), gelesen am 23. Dezemb
+- **Rechenbeispiel Tokens (Rechnung von PromptQuorum aus Listenpreisen):** 20.000 Anfragen mit je 1.000 Input- und 300 Output-Tokens sind 20 Mio. Input- und 6 Mio. Output-Tokens. Mit GLM 5.3 Flash sind das 3,00 $ + 3,00 $ = 6,00 $; mit Kimi K3.1 Pro 40 $ + 60 $ = 100 $. Cache- und Batch-Rabatte sind n
+- **Agent Sandbox (Doku, gelesen am 23. Dezember 2026):** 0,0000098 $ pro vCPU-Sekunde (0,03528 $ pro Stunde) und 0,0000032 $ pro GiB-Sekunde (0,01152 $ pro Stunde). Eine Sandbox mit 2 vCPU und 4 GiB kostet bei 600 Sekunden Laufzeit 600 x (2 x 0,0000098 + 4 x 0,0000032) = 0,01944 $, also 0,11664 $ pro
+- **Dedicated Endpoints:** pro GPU-Sekunde im Status RUNNING abgerechnet, auch ohne Anfragen. Der GPU-Preis steht nicht im Seitentext; die Doku verweist auf die Preisseite und die Konsole, lesen Sie ihn daher vor dem Deployment für Ihre genaue GPU ab.
+- **Fehlgeschlagene Anfragen (Doku):** HTTP 400, 401, 403, 429, 500, 503 und 504 werden nicht berechnet; ein 499 wird für tatsächlich verbrauchte Tokens berechnet.
+- **Älteres Dokument zu GPU-Instanzen:** die ersten 60 GB Container-Disk kostenlos, danach 0,005 $ pro GB und Tag; Volume-Disk 0,005 $ pro GB und Tag; Netzwerk-Volume 0,002 $ pro GB und Tag. Ob GPU-Instanzen noch angeboten werden, wurde nicht bestätigt.
+- **Zahlung:** über Stripe abgewickelt; laut Zahlungsdoku muss eine manuelle Aufladung größer als 10 $ sein, und eine automatische Aufladung ist möglich.
+- **Auf den am 23. Dezember 2026 gelesenen Preisseiten listen Novita AI, Together AI und Fireworks für GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash dieselben Preise.** Der Vergleich umfasst nur Listenpreise, nicht Latenz, Qualität oder Limits, die PromptQuorum nicht gemessen hat. US-Dollar pro
+- Quellen: die [Preisseite von Novita](https://novita.ai/pricing), die [Preise von Together AI](https://www.together.ai/pricing) und die Standard-Stufe der [Preise von Fireworks](https://fireworks.ai/pricing).
+- Fireworks listet eine Variante DeepSeek V4.1 Flash 1214 mit 0,15 $ / 0,60 $ pro 1 Mio. Tokens, Novita listet seine Variante 1214 mit 0,3 $ / 1,2 $. PromptQuorum hat nicht geprüft, ob die beiden Varianten identisch sind, und die Zeile von Together AI war mehrdeutig, daher fehlt sie.
+- GPT OSS 120B stand beim Lesen durch PromptQuorum nicht auf der Preisseite von Novita; Fireworks listet es mit 0,15 $ / 0,60 $.
+- Preise und Stufen ändern sich, bestätigen Sie daher vor dem Vergleich die aktuelle Seite jedes Anbieters.
+- Latenz und Eignung für lokale LLM-Arbeit
+- **Novita veröffentlicht keine Latenztabelle; die Konsole zeigt Ihre eigenen Werte, und eine unabhängige Seite verfolgt 25 Novita-Modelle.** Für Nutzer lokaler KI ist Novita eine Möglichkeit, Modelle auszuführen, die nicht auf die eigene Karte passen. Der [VRAM-Spickzettel für DeepSeek-R1-Distills](/
+- **Ihre eigene Latenz:** Laut Novitas Doku zu LLM Metrics (zuletzt geändert am 27. November 2026) zeigt die Konsole Anfragen und Tokens pro Minute, 429-Zähler, Zeit bis zum ersten Token P50 / P95 (nur Streaming), Gesamtlatenz P50 / P99 und Token-Durchsatz für die letzten 14 Tage.
+- **Unabhängige Zahlen:** [Artificial Analysis](https://artificialanalysis.ai/de/providers/novita) verfolgt 25 Novita-Modelle und mittelt Endpoint-Läufe der letzten 5 Tage. Beim Lesen durch PromptQuorum am 23. Dezember 2026 lag die kürzeste Zeit bis zum ersten Antwort-Token bei GLM-5.1 ohne Reasoning 
+- **Das Modell passt nicht:** Rufen Sie es über die Modell-API pro Token auf, statt einen Pod stundenweise zu mieten.
+- **Eigene Gewichte:** Ein Dedicated Endpoint führt sie aus, doch der typische Kaltstart von 5 Minuten und die Abrechnung im Status RUNNING zählen bei schwankendem Verkehr.
+- **Sehr gut geeignet:** Prototypen einer App gegen Open-Weight-Modelle mit einem OpenAI-kompatiblen Client und Abrechnung pro Token.
+- **Sehr gut geeignet:** modellgenerierten Code in abgeschotteten Agent-Sandbox-Umgebungen ausführen, sekundengenau abgerechnet.
+- **Gut geeignet:** RAG-Pipelines in LlamaIndex mit der dokumentierten Klasse `NovitaAI`. Laut Novitas Changelog wird das Embedding-Modell BGE-M3 (gelistet mit 0,01 $ pro 1 Mio. Tokens) am 31. Dezember 2026 ohne Ersatz abgeschaltet, wählen Sie daher ein anderes Embedding-Modell.
+- **Weniger geeignet:** lange Trainingsläufe, die einen veröffentlichten, festen Stundenpreis brauchen; bestätigen Sie zuerst den aktuellen GPU-Preis oder lesen Sie die [vLLM-Erklärung](/de/power-local-llm/vllm-explained) zu Optionen für selbst gehostetes Serving.
+- **Schlecht geeignet:** Workloads, die Zahlung in Kryptowährung, rückholbares Prepaid-Geld oder keine Datenspeicherung bei Modellen von Drittanbietern brauchen.
+- **Fakten aus Dokumentation, Changelog und Bedingungen von Novita AI, gelesen am 23. Dezember 2026 und wie dort angegeben wiedergegeben. PromptQuorum hat sie nicht selbst getestet oder unabhängig überprüft.**
+- **Abrechnungsmodell:** US-Dollar, Pay as you go. Die Modell-API wird pro Token abgerechnet, Endpoints pro GPU-Sekunde, Sandboxes pro Sekunde für CPU und Arbeitsspeicher.
+- **Zahlungen:** Alle Zahlungen werden über Stripe abgewickelt; Karten werden akzeptiert, und die FAQ sagt: „Cryptocurrency payments are not supported.“ (Kryptowährungszahlungen werden nicht unterstützt).
+- **Erstattungen:** Die FAQ sagt „Refunds are generally not available“ (Erstattungen sind grundsätzlich nicht verfügbar). Die Bedingungen (Abschnitt 8) sagen: „All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.“ Ausn
+- **Umgang mit Daten:** Die Bedingungen (Abschnitt 10.2) sagen, dass Novita Inhalte standardmäßig nicht zum Training eigener Modelle nutzt, und beschreiben eine „Zero Data Retention“-Richtlinie, die nur für „Novita-Hosted Models“ gilt, nicht für „Third-Party APIs“. Abschnitt 6.4 sagt, dass Modellanbie
+- **Sicherheitshinweis:** Novitas Changelog-Eintrag vom 8. Dezember 2026 berichtet, ein unabhängiger Forscher habe angegeben, ein in eine GLM-5-Anfrage eingebetteter AWS-Testschlüssel, die am 6. Oktober 2026 über Novita AI gesendet wurde, sei später von einem Dritten abgerufen worden. Novita sagt, es 
+- **Abschaltungen:** Der Changelog nennt ein Modell, das am 22. Dezember 2026 abgeschaltet wird, sowie die Kimi-K2-Serie und zehn weitere ältere Modelle am 31. Dezember 2026, meist mit genanntem Ersatz. Die Preisseite listete einige davon beim Lesen noch.
+- **Ratenlimits:** Laut Doku liegen Konten in Stufen von T1 bis T5, abhängig von den monatlichen Aufladungen der letzten 3 Kalendermonate (T1 bis 50 $, T5 ab 10.000 $ in mindestens einem Monat). Die Zahlenwerte der Limits waren nicht lesbar, daher werden keine genannt.
+- **Unternehmen:** Die Bedingungen nennen keine juristische Person und keine Adresse und nennen das Recht des Bundesstaats Delaware mit Gerichtsstand Wilmington, Delaware. Die Datenschutzerklärung nennt eine Support-E-Mail-Adresse; PromptQuorum konnte das betreibende Unternehmen aus den gelesenen Seit
+- **Kontoguthaben:** Laut Sandbox-Doku verhindert ein überfälliger Saldo neue Sandboxes und beendet laufende. Gutscheine mit Startguthaben können bei verdächtiger Registrierungsaktivität widerrufen werden.
+- **Ein breiter API-Katalog mit öffentlichen Sandbox-Preisen; die Lücken liegen bei GPU-Preisen, Erstattungen und dem Umgang mit Daten bei Drittanbietern.**
+- Gleiche Listenpreise wie Together AI und Fireworks bei drei gelesenen Modellen
+- OpenAI-kompatible API und dokumentierte LlamaIndex-Integration
+- Öffentliche Sandbox-Preise pro Sekunde mit nachrechenbarer Grundlage
+- Changelog mit datierten Hinweisen zu Abschaltungen und Sicherheit
+- Preise pro GPU für Endpoints auf den gefundenen Seiten nicht lesbar
+- Gebühren nicht erstattbar, mit aufgeführten Ausnahmen
+- Keine Datenspeicherung nur bei von Novita gehosteten Modellen
+- Sicherheitshinweis mit laufender Untersuchung; Bedingungen nennen keine juristische Person
+- **Beginnen Sie mit einer kleinen Aufladung und der Modell-API und fügen Sie Endpoints oder Sandboxes erst hinzu, wenn Sie die aktuellen Preise gelesen haben.** Die Links führen zu den offiziellen Seiten von Novita AI.
+- Wählen Sie in der Model Library ein Modell, kopieren Sie seinen Modellnamen und prüfen Sie, dass es nicht auf der Abschaltliste steht.
+- Laden Sie über Stripe einen kleinen Betrag auf (bei manueller Aufladung mehr als 10 $) und führen Sie einen Testaufruf aus.
+- Lesen Sie für Dedicated Endpoints den aktuellen Preis für Ihre genaue GPU und legen Sie Min Replicas und die Herunterskalierungs-Verzögerung vor dem Deployment fest.
+- So entstand diese Rezension
+- **Diese Rezension ist kein praktischer Test: PromptQuorum hat keine Workloads auf Novita AI ausgeführt.** Sie basiert auf offiziellen Seiten und Dokumentation, gelesen am 23. Dezember 2026, plus einer unabhängigen Latenzquelle.
+- **Offiziell, gelesen am 23. Dezember 2026:** [Preisseite](https://novita.ai/pricing), [Abrechnungs-FAQ](https://docs.novita.ai/de/guides/faq), [LlamaIndex-Anleitung](https://docs.novita.ai/de/guides/llamaindex), die Doku zu Dedicated Endpoints, Sandbox-Preisen, LLM-Abrechnung, Ratenlimits, Metriken,
+- **Nicht verifiziert:** Stundenpreise pro GPU, ob GPU-Instanzen und Serverless-GPUs noch angeboten werden, Zahlenwerte der Ratenlimits, Verfügbarkeit und tatsächliche Datenspeicherung. Die alten Produktseiten für GPUs und Serverless lieferten „Page not found“.
+- **Drittquellen:** [Artificial Analysis](https://artificialanalysis.ai/de/providers/novita) für die Latenz, die Preisseiten von Together AI und Fireworks für den Vergleich, alle am selben Tag gelesen.
+- **Sprache der Doku:** Die Doku-Navigation von Novita nennt Englisch, Spanisch, brasilianisches Portugiesisch, Französisch, Deutsch, Niederländisch und Japanisch. Für diese Rezension wurden die englischen Seiten gelesen; eine deutsche Fassung der Doku ist [online](https://docs.novita.ai/de/guides/int
+- Was ist Novita AI und wer steckt dahinter?
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Entwicklerplattform mit Modell-APIs pro Token, Dedicated Endpoints und Agent Sandbox. Die Bedingungen nennen keine juristische Person und keine Adresse, sondern das Recht von Delaware; PromptQuorum konnte das betreibende Unter
+- Auf der am 23. Dezember 2026 gelesenen offiziellen Preisseite kostet GLM 5.3 Flash 0,15 $ pro 1 Mio. Input-Tokens und 0,5 $ pro 1 Mio. Output-Tokens, DeepSeek V4.1 Flash 0,3 $ / 1,2 $ und Kimi K3.1 Pro 2 $ / 10 $. Preise ändern sich, bestätigen Sie sie daher auf der aktuellen Seite.
+- Wie schnell ist die Novita-AI-API und wie hoch ist die Latenz?
+- Novita veröffentlicht keine Latenztabelle. Die Konsole zeigt Ihre eigene Zeit bis zum ersten Token (P50 / P95) und die Gesamtlatenz der letzten 14 Tage. Die unabhängige Seite Artificial Analysis nannte beim Lesen am 23. Dezember 2026 für GLM-5.1 ohne Reasoning 1,58 Sekunden bis zum ersten Antwort-To
+- Welche Ratenlimits hat Novita AI?
+- Laut Novitas Doku hängen die Limits von einer Stufe zwischen T1 und T5 ab, die sich nach den monatlichen Aufladungen der letzten 3 Kalendermonate richtet. Die Zahlenwerte waren beim Lesen durch PromptQuorum nicht lesbar, daher werden keine genannt. Die Konsole zeigt 429-Zähler, und 429-Antworten wer
+- Wie werden Dedicated Endpoints von Novita AI abgerechnet?
+- Laut Doku ergibt sich die Abrechnung aus Anzahl der GPUs x Laufzeit in Sekunden x Stückpreis. Sie beginnt nach der GPU-Zuteilung im Status DEPLOYING und endet bei SLEEPING oder TERMINATED; eine Bereitstellung im Status RUNNING wird auch ohne Anfragen abgerechnet. Scale-to-Zero braucht Min Replicas 0
+- Wie wird Agent Sandbox von Novita AI abgerechnet?
+- Novitas Doku zu den Sandbox-Preisen nennt 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde; eine Sandbox mit 2 vCPU und 4 GiB kostet damit 0,11664 $ pro Stunde (Rechnung von PromptQuorum). Speicherplatz ist derzeit im Rahmen eines gemeinsamen Kontingents von 60 GiB kostenlos; pausierte o
+- Bietet Novita AI noch GPU-Instanzen und Serverless-GPUs an?
+- PromptQuorum konnte das nicht bestätigen. Die aktuelle Preisseite von Novita zeigt die Reiter Serverless (Modell-APIs), Dedicated und Agent Sandbox, die alten Seiten /gpus und /serverless lieferten „Page not found“, und ein Dokument zu den GPU-Instanzpreisen ist weiterhin online. Fragen Sie den Novi
+- Ja, laut offizieller Anleitung: Modellnamen aus der Model Library kopieren, in den Plattform-Einstellungen einen API-Schlüssel erstellen, LlamaIndex installieren und die Klasse NovitaAI nutzen. Das Paket llama-index-llms-novita stand auf PyPI bei Version 0.5.0, hochgeladen am 14. November 2026.
+- Kann ich bei Novita AI mit Kryptowährung zahlen, und sind Gebühren erstattbar?
+- Die Abrechnungs-FAQ sagt, dass Kryptowährungszahlungen nicht unterstützt werden; Zahlungen laufen über Stripe. Die Bedingungen sagen „All fees are non-refundable“, mit Ausnahmen, die bei einem verifizierten, Novita AI zuzurechnenden Dienstausfall, bei Abrechnungsfehlern oder bei gesetzlicher Pflicht
+- Nicht bei den drei Modellen, die PromptQuorum verglichen hat. Die am 23. Dezember 2026 gelesenen Seiten listen GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash bei allen drei Anbietern zu denselben Preisen. Das vergleicht nur Listenpreise, nicht Geschwindigkeit oder Qualität.
+- Sind meine Daten bei Novita AI privat, und gibt es offene Sicherheitshinweise?
+- Laut Novitas Bedingungen nutzt Novita Inhalte standardmäßig nicht zum Training eigener Modelle und wendet die Richtlinie ohne Datenspeicherung nur auf von Novita gehostete Modelle an; Modellanbieter von Drittanbietern dürfen Eingaben nach ihren eigenen Bedingungen protokollieren und nutzen. Der Chan
+- Novita AI Review (2026): Preise, Modell-API und Latenz
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Pay-as-you-go-Plattform mit Modell-API pro Token, Dedicated Endpoints und Agent Sandbox. GLM 5.3 Flash steht mit 0,15 $ pro 1 Mio. Input-Tokens und 0,5 $ pro 1 Mio. Output-Tokens auf der Liste. Laut Novita sind Gebühren nicht 
+- Modell-API, Dedicated Endpoints und Agent Sandbox
+- Pay-as-you-go-Plattform mit einem Modell-API-Katalog pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde.
+- Avis sur Novita AI (2026) : prix, API de modèles et latence
+- Avis sur Novita AI 2026 : prix, API de modèles et latence
+- Novita AI est une plateforme à l\'usage. D\'après ses propres pages (lues le 23 décembre 2026), elle réunit sous un même compte trois produits : des API de modèles facturées au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox, facturé à la seconde de CPU et de mémoire. Ce
+- Avis sur Novita AI 2026 : tarifs de l\'API de modèles au token, facturation des endpoints et sandbox, latence et comparatif Together AI et Fireworks.
+- Novita AI (2026) : GLM 5.3 Flash affiché à 0,15 $ / 0,5 $ par million de tokens sur sa page de tarifs. Endpoints, facturation du sandbox, latence, remboursements et comparatif Together AI et Fireworks.
+- Développeurs qui hésitent entre une API de modèles hébergée, des Dedicated Endpoints et des sandboxes de code
+- **D\'après la [page officielle des tarifs](https://novita.ai/pricing), lue le 23 décembre 2026, Novita AI affiche GLM 5.3 Flash à 0,15 $ en entrée, 0,5 $ en sortie par million de tokens.** PromptQuorum n\'a pas testé le service. Selon ses conditions, les frais ne sont pas remboursables, sauf excepti
+- Qu\'est-ce que Novita AI et à qui s\'adresse-t-il ?
+- D\'après les pages de Novita AI (lues le 23 décembre 2026), c\'est une plateforme pour développeurs avec des API de modèles facturées au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox, facturé à la seconde de CPU et de mémoire, le tout en dollars américains via Stripe. 
+- API de modèles : GLM 5.3 Flash 0,15 $ / 0,5 $ par million de tokens d\'entrée / sortie (lu le 23 décembre 2026)
+- Dedicated Endpoints : à la seconde de GPU, facturés en état RUNNING même sans requête (doc Novita)
+- Agent Sandbox : 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde (doc Novita)
+- Paiement : Stripe ; « Cryptocurrency payments are not supported » (FAQ Novita)
+- Remboursements : les conditions indiquent « All fees are non-refundable », avec des exceptions listées
+- À acheter si / À éviter si
+- Comment fonctionne Novita AI
+- Latence et adéquation au travail avec des LLM locaux
+- Comment cet avis a été établi
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme à l\'usage avec une API de modèles au token, des Dedicated Endpoints et Agent Sandbox, avec GLM 5.3 Flash affiché à 0,15 $ par million de tokens d\'entrée.
+- Imaginez Novita AI comme une boutique de calcul d\'IA à trois guichets. Le premier vend les réponses de modèles prêts à l\'emploi, au mot. Le deuxième loue à un modèle sa propre carte graphique, à la seconde. Le troisième donne à votre code un petit ordinateur isolé, lui aussi à la seconde. La plupa
+- À acheter si / À éviter si
+- Guide de décision rapide. Évaluation de PromptQuorum d\'après les pages de Novita (lues le 23 décembre 2026) : bien adapté aux équipes qui commencent par une API, moins adapté à qui exige un solde remboursable ou des tarifs par GPU publiés avant de s\'inscrire.
+- **Utiliser Novita AI si :**
+- Vous voulez des modèles open-weight derrière une API compatible OpenAI, facturée au token
+- Vous voulez des sandboxes de code isolés, facturés à la seconde de CPU et de mémoire
+- Vous avez besoin d\'un Dedicated Endpoint pour votre propre modèle et acceptez qu\'un déploiement en état RUNNING soit facturé même sans requête (d\'après la doc Novita)
+- **Éviter Novita AI si :**
+- Vous avez besoin d\'un solde prépayé remboursable (les conditions indiquent « All fees are non-refundable », avec des exceptions listées)
+- Vous devez envoyer des données sensibles à des modèles de tiers : selon Novita, sa politique de zéro conservation des données ne s\'applique qu\'aux modèles hébergés par Novita
+- Vous cherchez l\'heure de GPU la moins chère : PromptQuorum n\'a pas pu lire les tarifs GPU de Novita, comparez donc d\'abord une place de marché dans l\'[avis sur Runpod](/fr/power-local-llm/runpod-review)
+- **Évaluation de PromptQuorum, fondée sur les pages officielles et la documentation de Novita AI lues le 23 décembre 2026. Ce n\'est pas un test pratique en laboratoire.** Les notes reflètent l\'adéquation pour des développeurs qui veulent des modèles ouverts hébergés et, en option, de la capacité dé
+- Tarifs identiques à Together AI et Fireworks (3 modèles)
+- Disponibilité non vérifiée ; latence de tiers seule
+- Simplicité de mise en place
+- Clé d\'API et nom du modèle ; guide LlamaIndex
+- API, endpoints, sandbox ; tarifs GPU illisibles
+- Docs sur facturation, limites, retraits, journal
+- API solide ; lire d\'abord conditions et avis
+- Chaque note est une évaluation de PromptQuorum tirée des pages officielles (voir « Comment cet avis a été établi »), et non le résultat de charges de travail exécutées par PromptQuorum sur la plateforme. « Global » est une pondération éditoriale, pas une moyenne arithmétique.
+- La page des tarifs et la doc de Novita (lues le 23 décembre 2026) listent API de modèles, Dedicated Endpoints et Agent Sandbox ; PromptQuorum n\'a trouvé aucune page produit active pour les instances GPU ou les GPU Serverless (les anciennes pages /gpus et /serverless affichaient « Page not found »)
+- Tarifs catalogue de l\'API par million de tokens d\'entrée / sortie : GLM 5.3 Flash 0,15 $ / 0,5 $, DeepSeek V4.1 Flash 0,3 $ / 1,2 $, Kimi K3.1 Pro 2 $ / 10 $
+- Pour ces trois modèles, Together AI et Fireworks affichent les mêmes tarifs sur leurs propres pages : parité, pas de remise
+- Agent Sandbox coûte 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde ; les Dedicated Endpoints sont facturés à la seconde de GPU, y compris en état RUNNING sans requête (doc Novita)
+- La FAQ de Novita indique que les cryptomonnaies ne sont pas prises en charge ; ses conditions indiquent que les frais ne sont pas remboursables, avec des exceptions listées
+- Le journal des modifications de Novita liste des retraits de modèles les 22 et 31 décembre 2026 et un avis de sécurité daté du 8 décembre 2026, dont l\'enquête se poursuit
+- **Utilisez Novita AI si c\'est l\'API de modèles que vous voulez : des modèles open-weight facturés au token, avec une interface compatible OpenAI.** Sur les pages de tarifs lues le 23 décembre 2026, GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash portent les mêmes tarifs catalogue chez Novita, 
+- Comment fonctionne Novita AI
+- **Un compte, trois produits, d\'après la page des tarifs et la doc de Novita AI (lues le 23 décembre 2026) : API de modèles facturées au token, Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox facturé à la seconde de CPU et de mémoire.**
+- **API de modèles :** serverless, facturées au token et compatibles OpenAI. Le point d\'accès public des modèles listait 43 entrées lors de la lecture par PromptQuorum ; les API d\'embeddings et de recherche sont facturées par requête.
+- **Dedicated Endpoints :** d\'après la doc, nombre de GPU x secondes d\'exécution x prix unitaire. La facturation commence après l\'attribution du GPU pendant l\'état DEPLOYING et s\'arrête à SLEEPING ou TERMINATED. Le scale-to-zero exige Min Replicas à 0 et un délai de réduction d\'au moins 300 seco
+- **Agent Sandbox :** environnements isolés avec 1 à 8 vCPU et 1 à 8 GiB de mémoire. Selon le journal de Novita, à partir du 9 janvier 2027, les nouveaux sandboxes utilisent par défaut un accès sécurisé et un mappage de ports privé.
+- **Instances GPU :** un document sur les tarifs des instances GPU (modifié pour la dernière fois le 1er décembre 2026) est toujours en ligne mais absent de la navigation de la doc. PromptQuorum n\'a pas pu confirmer que les instances GPU ou les GPU Serverless sont toujours vendus.
+- **LlamaIndex :** le [guide officiel LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex) vous fait copier un nom de modèle depuis la Model Library, créer une clé d\'API dans les paramètres de la plateforme et utiliser la classe `NovitaAI` ; le paquet `llama-index-llms-novita` était en version 0.
+- **Inférence par lots :** la page des tarifs décrit une remise de lancement de 50 % sur les tokens d\'entrée et de sortie pour les modèles pris en charge.
+- **Les tarifs de l\'API de modèles sont publics ; les tarifs horaires par GPU des Dedicated Endpoints étaient illisibles sur les pages trouvées, aucun n\'est donc cité ici.** Tous les montants sont en dollars américains par million de tokens, d\'après la [page officielle des tarifs](https://novita.ai
+- **Exemple chiffré en tokens (calcul de PromptQuorum à partir des tarifs catalogue) :** 20 000 requêtes de 1 000 tokens d\'entrée et 300 tokens de sortie représentent 20 millions de tokens d\'entrée et 6 millions de tokens de sortie. Avec GLM 5.3 Flash, cela fait 3,00 $ + 3,00 $ = 6,00 $ ; avec Kimi 
+- **Agent Sandbox (doc, lue le 23 décembre 2026) :** 0,0000098 $ par vCPU-seconde (0,03528 $ par heure) et 0,0000032 $ par GiB-seconde (0,01152 $ par heure). Un sandbox de 2 vCPU et 4 GiB exécuté pendant 600 secondes coûte 600 x (2 x 0,0000098 + 4 x 0,0000032) = 0,01944 $, soit 0,11664 $ par heure. Le
+- **Dedicated Endpoints :** facturés à la seconde de GPU en état RUNNING, y compris sans requête. Le tarif du GPU ne figure pas dans le texte de la page ; la doc renvoie à la page des tarifs et à la console, lisez donc le tarif de votre GPU exact avant de déployer.
+- **Requêtes en échec (doc) :** les réponses HTTP 400, 401, 403, 429, 500, 503 et 504 ne sont pas facturées ; un code 499 est facturé pour les tokens réellement utilisés.
+- **Ancien document sur les instances GPU :** les 60 premiers Go de disque de conteneur sont gratuits, puis 0,005 $ par Go et par jour ; disque de volume 0,005 $ par Go et par jour ; volume réseau 0,002 $ par Go et par jour. Il n\'a pas été confirmé que les instances GPU sont toujours proposées.
+- **Paiements :** traités par Stripe ; d\'après la doc de paiement, une recharge manuelle doit dépasser 10 $, et une recharge automatique existe.
+- Les tarifs changent souvent : considérez chaque chiffre comme un instantané et confirmez-le sur la page à jour.
+- **Sur les pages de tarifs lues le 23 décembre 2026, Novita AI, Together AI et Fireworks affichent les mêmes tarifs pour GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash.** La comparaison ne porte que sur les prix catalogue, pas sur la latence, la qualité ou les limites, que PromptQuorum n\'a pas 
+- Sources : la [page des tarifs de Novita](https://novita.ai/pricing), les [tarifs de Together AI](https://www.together.ai/pricing) et le niveau Standard des [tarifs de Fireworks](https://fireworks.ai/pricing).
+- Fireworks affiche une version DeepSeek V4.1 Flash 1214 à 0,15 $ / 0,60 $ par million de tokens, tandis que Novita affiche sa version 1214 à 0,3 $ / 1,2 $. PromptQuorum n\'a pas vérifié si les deux versions sont identiques, et la ligne de Together AI était ambiguë ; elle est donc omise.
+- GPT OSS 120B ne figurait pas sur la page des tarifs de Novita lors de la lecture par PromptQuorum ; Fireworks l\'affiche à 0,15 $ / 0,60 $.
+- Les tarifs et les niveaux changent, confirmez donc la page à jour de chaque fournisseur avant de comparer.
+- Latence et adéquation au travail avec des LLM locaux
+- **Novita ne publie aucun tableau de latence ; sa console affiche vos propres mesures, et un site indépendant suit 25 modèles Novita.** Pour les utilisateurs d\'IA locale, Novita est un moyen d\'exécuter des modèles qui ne tiennent pas sur leur propre carte. L\'[aide-mémoire VRAM des distillations De
+- **Votre propre latence :** d\'après la doc LLM Metrics de Novita (modifiée pour la dernière fois le 27 novembre 2026), la console affiche les requêtes et tokens par minute, le nombre de 429, le délai avant le premier token P50 / P95 (streaming uniquement), la latence de bout en bout P50 / P99 et le 
+- **Chiffres indépendants :** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) suit 25 modèles Novita et moyenne les exécutions des endpoints sur les 5 derniers jours. Lors de la lecture par PromptQuorum le 23 décembre 2026, le délai le plus court avant le premier token de réponse
+- **Le modèle tient sur votre carte :** exécutez-le en local ; voir [la VRAM qu\'il faut pour un LLM local](/fr/local-llms/how-much-vram-local-llm).
+- **Le modèle ne tient pas :** appelez-le via l\'API de modèles au token plutôt que de louer un pod à l\'heure.
+- **Poids personnalisés :** un Dedicated Endpoint les exécute, mais le démarrage à froid typique de 5 minutes et la facturation en état RUNNING comptent pour un trafic irrégulier.
+- **Correspondances entre les produits Novita AI et les tâches courantes, de l\'adéquation forte à la faible (évaluation de PromptQuorum).**
+- **Très bien adapté :** prototyper une application avec des modèles open-weight via un client compatible OpenAI et une facturation au token.
+- **Très bien adapté :** exécuter du code généré par un modèle dans des environnements Agent Sandbox isolés, facturés à la seconde.
+- **Bien adapté :** pipelines RAG dans LlamaIndex avec la classe documentée `NovitaAI`. Le journal de Novita indique que le modèle d\'embeddings BGE-M3 (affiché à 0,01 $ par million de tokens) sera retiré le 31 décembre 2026 sans remplaçant ; choisissez un autre modèle d\'embeddings.
+- **Moins bien adapté :** entraînements longs qui exigent un tarif horaire fixe publié ; confirmez d\'abord le tarif GPU à jour, ou consultez l\'[explication de vLLM](/fr/power-local-llm/vllm-explained) pour les options de service auto-hébergé.
+- **Mal adapté :** charges qui exigent un paiement en cryptomonnaie, un solde prépayé récupérable ou aucune conservation des données chez des modèles de tiers.
+- **Faits tirés de la documentation, du journal des modifications et des conditions de Novita AI, lus le 23 décembre 2026 et rapportés tels qu\'indiqués. PromptQuorum ne les a ni testés ni vérifiés de façon indépendante.**
+- **Modèle de facturation :** dollars américains, paiement à l\'usage. L\'API de modèles est facturée au token, les endpoints à la seconde de GPU, les sandboxes à la seconde de CPU et de mémoire.
+- **Paiements :** tous les paiements passent par Stripe ; les cartes sont acceptées et la FAQ indique : « Cryptocurrency payments are not supported. » (les paiements en cryptomonnaie ne sont pas pris en charge).
+- **Remboursements :** la FAQ indique « Refunds are generally not available » (les remboursements ne sont généralement pas disponibles). Les conditions (section 8) indiquent : « All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind ca
+- **Traitement des données :** les conditions (section 10.2) indiquent que, par défaut, Novita n\'utilise pas le Content pour entraîner ses propres modèles, et décrivent une politique « Zero Data Retention » qui ne s\'applique qu\'aux « Novita-Hosted Models », pas aux « Third-Party APIs ». La section 
+- **Avis de sécurité :** l\'entrée du journal de Novita du 8 décembre 2026 rapporte qu\'un chercheur indépendant a déclaré qu\'une clé AWS de test intégrée à une requête GLM-5 envoyée via Novita AI le 6 octobre 2026 avait ensuite été consultée par un tiers. Novita indique avoir renforcé les contrôles 
+- **Retraits :** le journal liste un modèle retiré le 22 décembre 2026, ainsi que la série Kimi K2 et dix autres anciens modèles retirés le 31 décembre 2026, le plus souvent avec un remplaçant nommé. La page des tarifs en listait encore certains lors de la lecture.
+- **Limites de débit :** d\'après la doc, les comptes sont classés de T1 à T5 selon les recharges mensuelles des 3 derniers mois civils (T1 jusqu\'à 50 $, T5 à partir de 10 000 $ sur au moins un mois). Les valeurs chiffrées des limites étaient illisibles, aucune n\'est donc citée.
+- **Entreprise :** les conditions ne nomment aucune entité juridique ni adresse et indiquent le droit du Delaware, avec des tribunaux à Wilmington (Delaware). La politique de confidentialité donne une adresse e-mail de support ; PromptQuorum n\'a pas pu identifier la société exploitante à partir des p
+- **Solde du compte :** d\'après la doc des sandboxes, un solde impayé bloque les nouveaux sandboxes et met fin à ceux en cours. Les bons de crédit d\'inscription peuvent être révoqués en cas d\'activité d\'inscription suspecte.
+- **Un large catalogue d\'API avec des tarifs publics pour les sandboxes ; les lacunes concernent les tarifs GPU, les remboursements et le traitement des données chez des tiers.**
+- Mêmes tarifs catalogue que Together AI et Fireworks sur trois modèles lus
+- API compatible OpenAI et intégration LlamaIndex documentée
+- Tarifs publics des sandboxes à la seconde, vérifiables par le calcul
+- Journal des modifications avec avis datés de retrait et de sécurité
+- Tarifs par GPU des endpoints illisibles sur les pages trouvées
+- Frais non remboursables, avec des exceptions listées
+- Le zéro conservation des données ne couvre que les modèles hébergés par Novita
+- Avis de sécurité avec enquête en cours ; les conditions ne nomment aucune entité juridique
+- **Commencez par une petite recharge et l\'API de modèles, puis ajoutez des endpoints ou des sandboxes une fois les tarifs à jour lus.** Les liens mènent aux pages officielles de Novita AI.
+- Choisissez un modèle dans la Model Library, copiez son nom et vérifiez qu\'il ne figure pas sur la liste des retraits.
+- Effectuez une petite recharge via Stripe (plus de 10 $ pour une recharge manuelle) et lancez un appel de test.
+- Pour les Dedicated Endpoints, lisez le tarif à jour de votre GPU exact et réglez Min Replicas et le délai de réduction avant de déployer.
+- **Pods loués avec tarifs publiés →** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Place de marché GPU pair à pair →** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
+- **API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).
+- **Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).
+- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
+- Comment cet avis a été établi
+- **Cet avis n\'est pas un test pratique : PromptQuorum n\'a exécuté aucune charge de travail sur Novita AI.** Il repose sur des pages officielles et de la documentation lues le 23 décembre 2026, plus une source indépendante sur la latence.
+- **Officiel, lu le 23 décembre 2026 :** [page des tarifs](https://novita.ai/pricing), [FAQ de facturation](https://docs.novita.ai/fr/guides/faq), [guide LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex), la doc sur les Dedicated Endpoints, les tarifs des sandboxes, la facturation LLM, les limi
+- **Non vérifié :** tarifs horaires par GPU, disponibilité actuelle des instances GPU et des GPU Serverless, valeurs chiffrées des limites de débit, disponibilité du service et conservation réelle des données. Les anciennes pages produit GPU et Serverless affichaient « Page not found ».
+- **Sources tierces :** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) pour la latence, les pages de tarifs de Together AI et Fireworks pour la comparaison, toutes lues le même jour.
+- **Évaluation de PromptQuorum :** la notation, les niveaux d\'adéquation et les recommandations sont des jugements éditoriaux fondés sur ces sources.
+- **Langue de la doc :** le menu de la doc Novita propose l\'anglais, l\'espagnol, le portugais (Brésil), le français, l\'allemand, le néerlandais et le japonais. Cet avis a lu les pages en anglais ; une version française de la doc est [en ligne](https://docs.novita.ai/fr/guides/introduction).
+- Qu\'est-ce que Novita AI et qui est derrière ?
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme pour développeurs avec des API de modèles au token, des Dedicated Endpoints et Agent Sandbox. Ses conditions ne nomment aucune entité juridique ni adresse mais indiquent le droit du Delaware ; PromptQuorum n\'a donc 
+- Sur la page officielle des tarifs lue le 23 décembre 2026, GLM 5.3 Flash coûte 0,15 $ par million de tokens d\'entrée et 0,5 $ par million de tokens de sortie, DeepSeek V4.1 Flash 0,3 $ / 1,2 $ et Kimi K3.1 Pro 2 $ / 10 $. Les tarifs changent, confirmez-les donc sur la page à jour.
+- Quelle est la rapidité de l\'API de Novita AI et sa latence ?
+- Novita ne publie aucun tableau de latence. Sa console affiche votre propre délai avant le premier token (P50 / P95) et la latence de bout en bout sur 14 jours. Le site indépendant Artificial Analysis, lu le 23 décembre 2026, indiquait 1,58 seconde avant le premier token de réponse pour GLM-5.1 sans 
+- Quelles sont les limites de débit de Novita AI ?
+- D\'après la doc de Novita, les limites dépendent d\'un niveau de T1 à T5, fixé par les recharges mensuelles des 3 derniers mois civils. Les valeurs chiffrées étaient illisibles lors de la lecture par PromptQuorum, aucune n\'est donc citée. La console affiche le nombre de 429, et les réponses 429 ne 
+- Comment sont facturés les Dedicated Endpoints de Novita AI ?
+- D\'après la doc, la facturation vaut nombre de GPU x secondes d\'exécution x prix unitaire. Elle commence après l\'attribution du GPU pendant DEPLOYING et s\'arrête à SLEEPING ou TERMINATED ; un déploiement en état RUNNING est facturé même sans requête. Le scale-to-zero exige Min Replicas à 0 et un 
+- Comment est facturé Agent Sandbox de Novita AI ?
+- La doc des tarifs des sandboxes de Novita indique 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde ; un sandbox de 2 vCPU et 4 GiB coûte donc 0,11664 $ par heure (calcul de PromptQuorum). Le disque est actuellement gratuit dans un quota partagé de 60 GiB ; les sandboxes en pause ou arrêté
+- Novita AI propose-t-il toujours des instances GPU et des GPU Serverless ?
+- PromptQuorum n\'a pas pu le confirmer. La page des tarifs actuelle de Novita affiche les onglets Serverless (API de modèles), Dedicated et Agent Sandbox, les anciennes pages /gpus et /serverless affichaient « Page not found », et un document sur les tarifs des instances GPU reste en ligne. Interroge
+- Novita AI fonctionne-t-il avec LlamaIndex ?
+- Oui, d\'après le guide officiel : copiez un nom de modèle depuis la Model Library, créez une clé d\'API dans les paramètres de la plateforme, installez LlamaIndex et utilisez la classe NovitaAI. Le paquet llama-index-llms-novita était en version 0.5.0 sur PyPI, publié le 14 novembre 2026.
+- Peut-on payer Novita AI en cryptomonnaie, et les frais sont-ils remboursables ?
+- La FAQ de facturation indique que les paiements en cryptomonnaie ne sont pas pris en charge ; les paiements passent par Stripe. Les conditions indiquent « All fees are non-refundable », avec des exceptions possibles en cas de panne de service vérifiée imputable à Novita AI, d\'erreurs de facturation
+- Novita AI est-il moins cher que Together AI et Fireworks ?
+- Pas sur les trois modèles comparés par PromptQuorum. Les pages lues le 23 décembre 2026 affichent GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash aux mêmes tarifs chez les trois fournisseurs. Cela compare uniquement des prix catalogue, pas la vitesse ni la qualité.
+- Mes données sont-elles privées chez Novita AI, et y a-t-il des avis de sécurité ouverts ?
+- D\'après les conditions de Novita, l\'entreprise n\'utilise pas le Content pour entraîner ses propres modèles par défaut et n\'applique le zéro conservation des données qu\'aux modèles hébergés par Novita ; les fournisseurs de modèles tiers peuvent journaliser et utiliser les entrées selon leurs pro
+- [Meilleurs fournisseurs de GPU cloud (2026)](/fr/power-local-llm/best-cloud-gpu-providers) : le guide dont cet avis fait partie
+- [Avis sur Runpod (2026)](/fr/power-local-llm/runpod-review) : pods loués et serverless
+- [Avis sur Vast.ai (2026)](/fr/power-local-llm/vast-ai-review) : place de marché GPU
+- [Coût du GPU cloud à l\'heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) : comparer les tarifs horaires
+- [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis) : quand une API l\'emporte
+- [La VRAM nécessaire pour un LLM local](/fr/local-llms/how-much-vram-local-llm) : dimensionner la carte
+- Avis sur Novita AI (2026) : prix, API de modèles et latence
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme à l\'usage avec une API de modèles au token, des Dedicated Endpoints et Agent Sandbox. GLM 5.3 Flash est affiché à 0,15 $ par million de tokens d\'entrée et 0,5 $ par million de tokens de sortie. Selon Novita, les fr
+- API de modèles, Dedicated Endpoints et Agent Sandbox
+- Plateforme à l\'usage avec un catalogue d\'API de modèles au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox facturé à la seconde.
+- Reseña de Novita AI (2026): precios, API de modelos y latencia
+- Reseña de Novita AI 2026: precios, API y latencia
+- Novita AI es una plataforma de pago por uso. Según sus propias páginas (leídas el 23 de diciembre de 2026), reúne en una sola cuenta tres productos: APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox, facturado por segundo de CPU y memoria. Esta r
+- Reseña de Novita AI 2026: precios de la API de modelos por token, facturación de endpoints y sandbox, latencia y comparación con Together AI y Fireworks.
+- Novita AI (2026): GLM 5.3 Flash figura a $0,15 / $0,5 por 1M de tokens en su página de precios. Endpoints, facturación del sandbox, latencia, reembolsos y comparación con Together AI y Fireworks.
+- Desarrolladores que eligen entre una API de modelos alojada, Dedicated Endpoints y sandboxes de código
+- **Según la [página oficial de precios](https://novita.ai/pricing), leída el 23 de diciembre de 2026, Novita AI lista GLM 5.3 Flash a $0,15 de entrada y $0,5 de salida por 1M de tokens.** PromptQuorum no probó el servicio. Según sus términos, las tarifas no son reembolsables, con excepciones.
+- Según las páginas de Novita AI (leídas el 23 de diciembre de 2026), es una plataforma para desarrolladores con APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox, facturado por segundo de CPU y memoria, todo en dólares estadounidenses a través de 
+- API de modelos: GLM 5.3 Flash $0,15 / $0,5 por 1M de tokens de entrada / salida (leído el 23 de diciembre de 2026)
+- Dedicated Endpoints: por segundo de GPU, facturados en estado RUNNING incluso sin solicitudes (doc de Novita)
+- Agent Sandbox: $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo (doc de Novita)
+- Pagos: Stripe; «Cryptocurrency payments are not supported» (FAQ de Novita)
+- Reembolsos: los términos dicen «All fees are non-refundable», con excepciones listadas
+- API de modelos frente a Together AI y Fireworks
+- Latencia y encaje con los LLM locales
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma de pago por uso con una API de modelos por token, Dedicated Endpoints y Agent Sandbox, con GLM 5.3 Flash listado a $0,15 por 1M de tokens de entrada.
+- Imagina Novita AI como una tienda de cómputo de IA con tres mostradores. En el primero compras respuestas de modelos ya hechos, por palabras. En el segundo alquilas a un modelo su propia tarjeta gráfica, por segundo. En el tercero tu código recibe un pequeño ordenador aislado, también por segundo. L
+- Guía rápida de decisión. Evaluación de PromptQuorum a partir de las páginas de Novita (leídas el 23 de diciembre de 2026): encaja bien con equipos que empiezan por la API y peor con quien necesita un saldo reembolsable o tarifas por GPU publicadas antes de registrarse.
+- Quieres modelos open-weight detrás de una API compatible con OpenAI, facturada por token
+- Quieres sandboxes de código aislados, facturados por segundo de CPU y memoria
+- Necesitas un Dedicated Endpoint para tu propio modelo y aceptas que un despliegue en estado RUNNING se facture aunque no haya solicitudes (según la doc de Novita)
+- Tienes que pagar con criptomonedas (la FAQ de facturación dice que no se admiten)
+- Necesitas un saldo prepagado reembolsable (los términos dicen «All fees are non-refundable», con excepciones listadas)
+- Tendrías que enviar datos sensibles a modelos de terceros: según Novita, su política de cero retención de datos solo se aplica a los modelos alojados por Novita
+- Necesitas la hora de GPU más barata: PromptQuorum no pudo leer las tarifas de GPU de Novita, así que compara antes un marketplace en la [reseña de Runpod](/es/power-local-llm/runpod-review)
+- **Evaluación de PromptQuorum, basada en las páginas oficiales y la documentación de Novita AI leídas el 23 de diciembre de 2026. No es una prueba práctica de laboratorio.** Las puntuaciones reflejan el encaje para desarrolladores que quieren modelos abiertos alojados y capacidad dedicada opcional.
+- Tarifas iguales a Together AI y Fireworks (3 modelos)
+- Disponibilidad sin verificar; solo latencia de terceros
+- Clave de API y nombre del modelo; guía de LlamaIndex
+- API, endpoints, sandbox; tarifas de GPU ilegibles
+- Docs de facturación, límites, retiradas y cambios
+- API sólida; lee antes términos y avisos
+- Cada puntuación es una evaluación de PromptQuorum derivada de páginas oficiales (consulta «Cómo se hizo esta reseña»), no de que PromptQuorum haya ejecutado cargas en la plataforma. «Global» es una ponderación editorial, no una media aritmética.
+- La página de precios y la doc de Novita (leídas el 23 de diciembre de 2026) listan APIs de modelos, Dedicated Endpoints y Agent Sandbox; PromptQuorum no encontró páginas de producto activas para instancias de GPU ni GPUs Serverless (las antiguas /gpus y /serverless mostraban «Page not found»)
+- Tarifas de lista de la API por 1M de tokens de entrada / salida: GLM 5.3 Flash $0,15 / $0,5, DeepSeek V4.1 Flash $0,3 / $1,2, Kimi K3.1 Pro $2 / $10
+- En esos tres modelos, Together AI y Fireworks listan las mismas tarifas en sus propias páginas: paridad, no descuento
+- Agent Sandbox cuesta $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo; los Dedicated Endpoints se facturan por segundo de GPU, también en estado RUNNING sin solicitudes (doc de Novita)
+- La FAQ de Novita dice que no se admiten criptomonedas; sus términos dicen que las tarifas no son reembolsables, con excepciones listadas
+- El registro de cambios de Novita lista retiradas de modelos el 22 y el 31 de diciembre de 2026 y un aviso de seguridad del 8 de diciembre de 2026 cuya investigación sigue abierta
+- **Usa Novita AI si lo que quieres es la API de modelos: modelos open-weight con tarifas por token y una interfaz compatible con OpenAI.** En las páginas de precios leídas el 23 de diciembre de 2026, GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash llevan las mismas tarifas de lista en Novita, Toge
+- **Una cuenta, tres productos, según la página de precios y la doc de Novita AI (leídas el 23 de diciembre de 2026): APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox facturado por segundo de CPU y memoria.**
+- **APIs de modelos:** serverless, por token y compatibles con OpenAI. El endpoint público de modelos listaba 43 entradas cuando PromptQuorum lo leyó; las APIs de embeddings y búsqueda se cobran por solicitud.
+- **Dedicated Endpoints:** según la doc, número de GPU x segundos en ejecución x precio unitario. La facturación empieza tras la asignación de la GPU durante DEPLOYING y se detiene en SLEEPING o TERMINATED. El scale-to-zero exige Min Replicas en 0 y un retardo de reducción de al menos 300 segundos; el
+- **Agent Sandbox:** entornos aislados con 1 a 8 vCPU y 1 a 8 GiB de memoria. Según el registro de cambios de Novita, desde el 9 de enero de 2027 los sandboxes nuevos usan por defecto acceso seguro y asignación de puertos privada.
+- **Instancias de GPU:** un documento de precios de instancias de GPU (modificado por última vez el 1 de diciembre de 2026) sigue en línea, pero no figura en la navegación de la doc. PromptQuorum no pudo confirmar que las instancias de GPU o las GPUs Serverless sigan a la venta.
+- **LlamaIndex:** la [guía oficial de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex) te indica copiar un nombre de modelo de la Model Library, crear una clave de API en los ajustes de la plataforma y usar la clase `NovitaAI`; el paquete `llama-index-llms-novita` estaba en la versión 0.5.0 en
+- **Las tarifas de la API de modelos son públicas; las tarifas por hora de cada GPU de los Dedicated Endpoints no se podían leer en las páginas encontradas, por eso no se citan aquí.** Todas las cifras son dólares estadounidenses por 1M de tokens de la [página oficial de precios](https://novita.ai/pri
+- **Ejemplo de cálculo con tokens (aritmética de PromptQuorum a partir de las tarifas de lista):** 20.000 solicitudes con 1.000 tokens de entrada y 300 de salida cada una son 20M de tokens de entrada y 6M de salida. Con GLM 5.3 Flash son $3,00 + $3,00 = $6,00; con Kimi K3.1 Pro, $40 + $60 = $100. No s
+- **Agent Sandbox (doc, leída el 23 de diciembre de 2026):** $0,0000098 por vCPU-segundo ($0,03528 por hora) y $0,0000032 por GiB-segundo ($0,01152 por hora). Un sandbox de 2 vCPU y 4 GiB en marcha durante 600 segundos cuesta 600 x (2 x 0,0000098 + 4 x 0,0000032) = $0,01944, es decir, $0,11664 por hor
+- **Dedicated Endpoints:** facturados por segundo de GPU en estado RUNNING, también sin solicitudes. La tarifa de la GPU no está en el texto de la página; la doc remite a la página de precios y a la consola, así que lee la tarifa de tu GPU exacta antes de desplegar.
+- **Solicitudes fallidas (doc):** las respuestas HTTP 400, 401, 403, 429, 500, 503 y 504 no se cobran; un 499 se cobra por los tokens realmente usados.
+- **Documento antiguo de instancias de GPU:** los primeros 60 GB de disco de contenedor son gratuitos y después cuestan $0,005 por GB y día; disco de volumen $0,005 por GB y día; volumen de red $0,002 por GB y día. No se confirmó que las instancias de GPU sigan ofreciéndose.
+- **Pagos:** los procesa Stripe; según la doc de pagos, una recarga manual debe superar los $10 y existe una opción de recarga automática.
+- Los precios cambian a menudo: trata cada cifra como una instantánea y confírmala en la página actual.
+- API de modelos frente a Together AI y Fireworks
+- **En las páginas de precios leídas el 23 de diciembre de 2026, Novita AI, Together AI y Fireworks listan las mismas tarifas para GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash.** La comparación cubre solo precios de lista, no latencia, calidad ni límites, que PromptQuorum no midió. Dólares estad
+- Fuentes: la [página de precios de Novita](https://novita.ai/pricing), los [precios de Together AI](https://www.together.ai/pricing) y el nivel Standard de los [precios de Fireworks](https://fireworks.ai/pricing).
+- Fireworks lista una versión DeepSeek V4.1 Flash 1214 a $0,15 / $0,60 por 1M de tokens, mientras que Novita lista su versión 1214 a $0,3 / $1,2. PromptQuorum no verificó si las dos versiones son idénticas, y la fila de Together AI era ambigua, por lo que se omite.
+- GPT OSS 120B no estaba en la página de precios de Novita cuando PromptQuorum la leyó; Fireworks lo lista a $0,15 / $0,60.
+- Las tarifas y los niveles cambian, así que confirma la página actual de cada proveedor antes de comparar.
+- Latencia y encaje con los LLM locales
+- **Novita no publica una tabla de latencia; su consola muestra tus propias cifras y un sitio independiente sigue 25 modelos de Novita.** Para quien usa IA local, Novita es una forma de ejecutar modelos que no caben en tu propia tarjeta. La [hoja de referencia de VRAM de las destilaciones de DeepSeek-
+- **Tu propia latencia:** según la doc de LLM Metrics de Novita (modificada por última vez el 27 de noviembre de 2026), la consola muestra solicitudes y tokens por minuto, recuentos de 429, tiempo hasta el primer token P50 / P95 (solo streaming), latencia de extremo a extremo P50 / P99 y rendimiento d
+- **Cifras independientes:** [Artificial Analysis](https://artificialanalysis.ai/es/providers/novita) sigue 25 modelos de Novita y promedia ejecuciones de endpoints de los últimos 5 días. Cuando PromptQuorum lo leyó el 23 de diciembre de 2026, el menor tiempo hasta el primer token de respuesta entre e
+- **El modelo no cabe:** llámalo con la API de modelos por token en lugar de alquilar un pod por horas.
+- **Pesos propios:** un Dedicated Endpoint los ejecuta, pero el arranque en frío típico de 5 minutos y la facturación en estado RUNNING importan con tráfico irregular.
+- **Correspondencias entre los productos de Novita AI y tareas habituales, de encaje fuerte a débil (evaluación de PromptQuorum).**
+- **Encaje fuerte:** prototipar una app con modelos open-weight usando un cliente compatible con OpenAI y facturación por token.
+- **Encaje fuerte:** ejecutar código generado por un modelo en entornos aislados de Agent Sandbox, facturados por segundo.
+- **Buen encaje:** pipelines RAG en LlamaIndex con la clase documentada `NovitaAI`. El registro de cambios de Novita indica que el modelo de embeddings BGE-M3 (listado a $0,01 por 1M de tokens) se retira el 31 de diciembre de 2026 sin sustituto, así que elige otro modelo de embeddings.
+- **Encaje débil:** entrenamientos largos que necesitan una tarifa horaria fija publicada; confirma primero la tarifa de GPU actual o consulta la [explicación de vLLM](/es/power-local-llm/vllm-explained) para opciones de servicio autoalojado.
+- **Encaje pobre:** cargas que exigen pago con criptomonedas, dinero prepagado recuperable o ninguna retención de datos en modelos de terceros.
+- **Datos de la documentación, el registro de cambios y los términos de Novita AI, leídos el 23 de diciembre de 2026 y citados tal como figuran. PromptQuorum no los probó ni los verificó de forma independiente.**
+- **Modelo de facturación:** dólares estadounidenses, pago por uso. La API de modelos se factura por token, los endpoints por segundo de GPU y los sandboxes por segundo de CPU y memoria.
+- **Pagos:** todos los pagos los procesa Stripe; se aceptan tarjetas y la FAQ dice: «Cryptocurrency payments are not supported.» (no se admiten pagos con criptomonedas).
+- **Reembolsos:** la FAQ dice «Refunds are generally not available» (los reembolsos no suelen estar disponibles). Los términos (sección 8) dicen: «All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.» Pueden aplicarse 
+- **Tratamiento de datos:** los términos (sección 10.2) dicen que, por defecto, Novita no usa el Content para entrenar sus propios modelos, y describen una política «Zero Data Retention» que se aplica solo a los «Novita-Hosted Models», no a las «Third-Party APIs». La sección 6.4 dice que los proveedor
+- **Aviso de seguridad:** la entrada del registro de cambios de Novita del 8 de diciembre de 2026 informa de que un investigador independiente dijo que una clave de AWS de prueba incrustada en una solicitud GLM-5 enviada a través de Novita AI el 6 de octubre de 2026 fue accedida después por un tercero
+- **Retiradas:** el registro lista un modelo que se retira el 22 de diciembre de 2026 y la serie Kimi K2 más otros diez modelos antiguos el 31 de diciembre de 2026, casi siempre con un sustituto indicado. La página de precios aún listaba algunos al leerla.
+- **Límites de uso:** según la doc, las cuentas se sitúan en niveles de T1 a T5 según las recargas mensuales de los últimos 3 meses naturales (T1 hasta $50, T5 desde $10.000 en al menos un mes). Los valores numéricos de los límites no se podían leer, así que no se citan.
+- **Empresa:** los términos no nombran ninguna entidad legal ni dirección e indican la ley de Delaware, con tribunales en Wilmington (Delaware). La política de privacidad da una dirección de correo de soporte; PromptQuorum no pudo identificar la empresa operadora a partir de las páginas leídas.
+- **Saldo de la cuenta:** según la doc de sandboxes, un saldo vencido impide crear sandboxes nuevos y termina los que están en marcha. Los vales de crédito de registro pueden revocarse por actividad de registro sospechosa.
+- **Un catálogo amplio de API con tarifas públicas de sandbox; las lagunas están en las tarifas de GPU, los reembolsos y el tratamiento de datos con terceros.**
+- Mismas tarifas de lista que Together AI y Fireworks en tres modelos leídos
+- API compatible con OpenAI e integración documentada con LlamaIndex
+- Tarifas públicas de sandbox por segundo, con base de cálculo comprobable
+- Registro de cambios con avisos fechados de retirada y de seguridad
+- Tarifas por GPU de los endpoints ilegibles en las páginas encontradas
+- Tarifas no reembolsables, con excepciones listadas
+- Sin pagos con criptomonedas
+- La cero retención de datos solo cubre los modelos alojados por Novita
+- Aviso de seguridad con investigación en curso; los términos no nombran ninguna entidad legal
+- **Empieza con una recarga pequeña y la API de modelos, y añade endpoints o sandboxes cuando hayas leído las tarifas actuales.** Los enlaces llevan a las páginas oficiales de Novita AI.
+- Elige un modelo en la Model Library, copia su nombre y comprueba que no esté en la lista de retiradas.
+- Haz una recarga pequeña con Stripe (más de $10 en una recarga manual) y lanza una llamada de prueba.
+- Para Dedicated Endpoints, lee la tarifa actual de tu GPU exacta y ajusta Min Replicas y el retardo de reducción antes de desplegar.
+- **La alternativa adecuada depende de si quieres una API, un pod alquilado o tu propio hardware.**
+- **Pods alquilados con tarifas publicadas →** [reseña de Runpod](/es/power-local-llm/runpod-review).
+- **Marketplace de GPU entre particulares →** [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).
+- **Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.
+- **API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).
+- **Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).
+- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
+- **Esta reseña no es una prueba práctica: PromptQuorum no ejecutó cargas de trabajo en Novita AI.** Se basa en páginas oficiales y documentación leídas el 23 de diciembre de 2026, más una fuente independiente de latencia.
+- **Oficial, leído el 23 de diciembre de 2026:** [página de precios](https://novita.ai/pricing), [FAQ de facturación](https://docs.novita.ai/es/guides/faq), [guía de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex), la doc sobre Dedicated Endpoints, precios de sandbox, facturación de LLM, lími
+- **No verificado:** tarifas por hora de cada GPU, si las instancias de GPU y las GPUs Serverless siguen ofreciéndose, valores numéricos de los límites, disponibilidad y la retención real de datos. Las antiguas páginas de producto de GPU y Serverless mostraban «Page not found».
+- **Fuentes de terceros:** [Artificial Analysis](https://artificialanalysis.ai/es/providers/novita) para la latencia y las páginas de precios de Together AI y Fireworks para la comparación, todas leídas el mismo día.
+- **Evaluación de PromptQuorum:** la puntuación, los niveles de encaje y las recomendaciones son juicio editorial sobre esas fuentes.
+- **Idioma de la doc:** el menú de la doc de Novita ofrece inglés, español, portugués (Brasil), francés, alemán, neerlandés y japonés. Esta reseña leyó las páginas en inglés; hay una versión de la doc [en español](https://docs.novita.ai/es/guides/introduction).
+- ¿Qué es Novita AI y quién está detrás?
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma para desarrolladores con APIs de modelos por token, Dedicated Endpoints y Agent Sandbox. Sus términos no nombran ninguna entidad legal ni dirección, e indican la ley de Delaware; por eso PromptQuorum no pudo i
+- En la página oficial de precios leída el 23 de diciembre de 2026, GLM 5.3 Flash cuesta $0,15 por 1M de tokens de entrada y $0,5 por 1M de tokens de salida, DeepSeek V4.1 Flash $0,3 / $1,2 y Kimi K3.1 Pro $2 / $10. Los precios cambian, así que confírmalos en la página actual.
+- ¿Qué velocidad y latencia tiene la API de Novita AI?
+- Novita no publica una tabla de latencia. Su consola muestra tu propio tiempo hasta el primer token (P50 / P95) y la latencia de extremo a extremo de los últimos 14 días. El sitio independiente Artificial Analysis, leído el 23 de diciembre de 2026, indicaba 1,58 segundos hasta el primer token de resp
+- ¿Qué límites de uso tiene Novita AI?
+- Según la doc de Novita, los límites dependen de un nivel de T1 a T5, fijado por las recargas mensuales de los últimos 3 meses naturales. Los valores numéricos no se podían leer cuando PromptQuorum consultó la página, así que no se citan. La consola muestra los recuentos de 429, y las respuestas 429 
+- ¿Cómo se facturan los Dedicated Endpoints de Novita AI?
+- Según la doc, la facturación es número de GPU x segundos en ejecución x precio unitario. Empieza tras la asignación de la GPU durante DEPLOYING y se detiene en SLEEPING o TERMINATED; un despliegue en estado RUNNING se factura aunque no haya solicitudes. El scale-to-zero necesita Min Replicas en 0 y 
+- ¿Cómo se factura Agent Sandbox de Novita AI?
+- La doc de precios de sandbox de Novita indica $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo, de modo que un sandbox de 2 vCPU y 4 GiB cuesta $0,11664 por hora (aritmética de PromptQuorum). El disco es gratuito por ahora dentro de una cuota compartida de 60 GiB; los sandboxes en pausa o de
+- ¿Novita AI sigue ofreciendo instancias de GPU y GPUs Serverless?
+- PromptQuorum no pudo confirmarlo. La página de precios actual de Novita muestra las pestañas Serverless (APIs de modelos), Dedicated y Agent Sandbox, las antiguas /gpus y /serverless mostraban «Page not found», y un documento de precios de instancias de GPU sigue en línea. Pregunta al soporte de Nov
+- ¿Novita AI funciona con LlamaIndex?
+- Sí, según la guía oficial: copia un nombre de modelo de la Model Library, crea una clave de API en los ajustes de la plataforma, instala LlamaIndex y usa la clase NovitaAI. El paquete llama-index-llms-novita estaba en la versión 0.5.0 en PyPI, subido el 14 de noviembre de 2026.
+- ¿Puedo pagar Novita AI con criptomonedas y las tarifas son reembolsables?
+- La FAQ de facturación dice que no se admiten pagos con criptomonedas; los pagos pasan por Stripe. Los términos dicen «All fees are non-refundable», con excepciones que pueden aplicarse ante una interrupción verificada del servicio atribuible a Novita AI, errores de facturación o cuando lo exija la l
+- ¿Novita AI es más barato que Together AI y Fireworks?
+- No en los tres modelos que PromptQuorum comparó. Las páginas leídas el 23 de diciembre de 2026 listan GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash a las mismas tarifas en los tres proveedores. Esto compara solo precios de lista, no velocidad ni calidad.
+- ¿Mis datos son privados en Novita AI y hay avisos de seguridad abiertos?
+- Según los términos de Novita, por defecto no usa el Content para entrenar sus propios modelos y aplica la cero retención de datos solo a los modelos alojados por Novita; los proveedores de modelos de terceros pueden registrar y usar las entradas según sus propios términos. El registro de cambios del
+- [Mejores proveedores de GPU en la nube (2026)](/es/power-local-llm/best-cloud-gpu-providers): la guía a la que pertenece esta reseña
+- [Reseña de Runpod (2026)](/es/power-local-llm/runpod-review): pods alquilados y serverless
+- [Reseña de Vast.ai (2026)](/es/power-local-llm/vast-ai-review): marketplace de GPU
+- [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour): compara tarifas por hora
+- [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis): cuándo gana una API
+- [Mejores pasarelas de API de LLM (2026)](/es/local-llms/best-llm-api-gateway-2026): enruta entre proveedores
+- Reseña de Novita AI (2026): precios, API de modelos y latencia
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma de pago por uso con una API de modelos por token, Dedicated Endpoints y Agent Sandbox. GLM 5.3 Flash figura a $0,15 por 1M de tokens de entrada y $0,5 por 1M de tokens de salida. Según Novita, las tarifas no s
+- API de modelos, Dedicated Endpoints y Agent Sandbox
+- Plataforma de pago por uso con un catálogo de API de modelos por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox facturado por segundo.
+- Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ
+- Novita AIレビュー2026：料金・API・レイテンシ
+- Novita AIは従量課金のプラットフォームです。公式ページによると（2026年12月23日に読み取った内容）、1つのアカウントで3つの製品が使えます。トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxです。このレビューでは、[Novita AI公式の料金ページ](https://novita.ai/pricing)、課金・レート制限・変更履歴のドキュメント、利用規約を読み、独立したレイテンシの情報源を加えて、モデルAPIの料金をTogether AIおよびFireworksと比較
+- Novita AIレビュー2026：トークン単価のモデルAPI、エンドポイントとサンドボックスの課金、レイテンシのデータ、Together AIとFireworksとの比較。実機テストなし。
+- Novita AI（2026）：料金ページではGLM 5.3 Flashが入力100万トークンあたり0.15ドル、出力0.5ドル。エンドポイント、サンドボックスの課金、レイテンシ、返金、Together AIとFireworksとの比較。
+- ホスト型モデルAPI、Dedicated Endpoints、コードサンドボックスのどれを選ぶか検討している開発者
+- **[公式の料金ページ](https://novita.ai/pricing)によると（2026年12月23日に読み取った内容）、Novita AIのモデルAPIではGLM 5.3 Flashが入力100万トークンあたり0.15ドル、出力0.5ドルです。** PromptQuorumはこのサービスをテストしていません。規約では料金は返金不可とされ、例外が定められています。
+- Novita AI自身のページによると（2026年12月23日に読み取った内容）、トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxを持つ開発者向けプラットフォームで、請求はStripe経由の米ドルです。ハードウェアを運用せずに、OpenAI互換APIの背後でオープンウェイトのモデルを使いたいチームに向いています。課金FAQでは暗号資産は受け付けないとされ、規約では料金は返金不可（例外あり）とされています。PromptQuorumは、見つかったページからGPUごとの時間単価を読み取れ
+- モデルAPI：GLM 5.3 Flashは入力・出力100万トークンあたり0.15ドル／0.5ドル（2026年12月23日に読み取った内容）
+- Dedicated Endpoints：GPU秒単位。RUNNING状態ではリクエストがなくても課金（Novitaのドキュメント）
+- Agent Sandbox：vCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドル（Novitaのドキュメント）
+- 支払い：Stripe。「Cryptocurrency payments are not supported」（NovitaのFAQ）
+- 返金：規約は「All fees are non-refundable」とし、例外を定めています
+- モデルAPIをTogether AI・Fireworksと比較
+- Novita AIは、公式ページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを備えた従量課金のプラットフォームで、GLM 5.3 Flashは入力100万トークンあたり0.15ドルと掲載されています。
+- Novita AIは、窓口が3つあるAI計算のお店だと考えてください。1つ目の窓口では、完成済みモデルの回答を言葉の量に応じて買えます。2つ目では、モデル専用のグラフィックスカードを秒単位で借ります。3つ目では、あなたのコードに隔離された小さなコンピューターが秒単位で割り当てられます。多くの人に必要なのは1つ目だけです。
+- 簡易的な判断ガイドです。Novitaの公式ページ（2026年12月23日に読み取った内容）に基づくPromptQuorumの評価では、APIを最初に使いたいチームには向いていますが、返金可能な残高や公開されたGPU単価を登録前に求める方には向きません。
+- トークン単位で課金される、OpenAI互換APIの背後のオープンウェイトモデルが欲しい方
+- すでにLlamaIndexを使っていて、ドキュメント化されたNovita連携が欲しい方
+- CPUとメモリの秒単位で課金される、隔離されたコードサンドボックスが欲しい方
+- 自分のモデル用にDedicated Endpointが必要で、RUNNING状態のデプロイはリクエストがなくても課金されること（Novitaのドキュメントによる）を受け入れられる方
+- 暗号資産で支払う必要がある方（課金FAQでは非対応）
+- 返金可能なプリペイド残高が必要な方（規約は「All fees are non-refundable」とし、例外を定めています）
+- 機密データをサードパーティのモデルに送る必要がある方：Novitaによると、データ保持ゼロの方針はNovitaがホストするモデルにのみ適用されます
+- GPUの1時間あたりの最安値が必要な方：PromptQuorumはNovitaのGPU単価を読み取れなかったため、まず[Runpodレビュー](/ja/power-local-llm/runpod-review)でマーケットプレイスと比較してください
+- **Novita AIの公式ページとドキュメント（2026年12月23日に読み取った内容）に基づくPromptQuorumの評価です。実機での検証テストではありません。** スコアは、ホスト型のオープンモデルと専有キャパシティ（任意）を求める開発者への適合度を示します。
+- 読んだ3モデルでTogether AI・Fireworksと同額
+- APIキーとモデル名。LlamaIndexの手順あり
+- API、エンドポイント、サンドボックス。GPU単価は不明
+- 各スコアは公式ページから導いたPromptQuorumの評価であり（「このレビューの作り方」参照）、PromptQuorumがプラットフォーム上でワークロードを実行した結果ではありません。「総合」は編集上の重み付けで、算術平均ではありません。
+- Novitaの料金ページとドキュメント（2026年12月23日に読み取った内容）にはモデルAPI、Dedicated Endpoints、Agent Sandboxが載っています。PromptQuorumはGPUインスタンスやServerless GPUの有効な製品ページを見つけられませんでした（旧ページ /gpus と /serverless は「Page not found」でした）
+- モデルAPIの定価（入力・出力100万トークンあたり）：GLM 5.3 Flashは0.15ドル／0.5ドル、DeepSeek V4.1 Flashは0.3ドル／1.2ドル、Kimi K3.1 Proは2ドル／10ドル
+- この3モデルでは、Together AIとFireworksも各社のページで同じ料金を掲載しています。割引ではなく同水準です
+- Agent SandboxはvCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドル。Dedicated EndpointsはGPU秒単位で、RUNNING状態ならリクエストがなくても課金されます（Novitaのドキュメント）
+- NovitaのFAQでは暗号資産は非対応とされ、規約では料金は返金不可（例外あり）とされています
+- Novitaの変更履歴には、2026年12月22日と31日のモデル提供終了と、調査が続いている2026年12月8日付のセキュリティ告知が載っています
+- **モデルAPIが目的なら、Novita AIは選択肢になります。トークン単位の料金で、OpenAI互換のインターフェースでオープンウェイトモデルを使えます。** 2026年12月23日に読み取った料金ページでは、GLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashの定価はNovita、Together AI、Fireworksで同じです。したがってNovitaを選ぶ理由は、定価の安さではなく、カタログ、ツール、課金ルールにあります。\n\n**本番データを送る前に、規約と変更履歴を読んでください。** Novitaの規約では、データ保持ゼロはNovi
+- **Novita AIの料金ページとドキュメント（2026年12月23日に読み取った内容）によると、1つのアカウントで3つの製品があります。トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxです。**
+- **モデルAPI：** サーバーレスでトークン単位の課金、OpenAI互換です。PromptQuorumが読んだ時点で、公開のモデル一覧エンドポイントには43件が載っていました。埋め込みと検索のAPIはリクエスト単位の料金です。
+- **Dedicated Endpoints：** ドキュメントによると、課金はGPU数×稼働秒数×単価です。DEPLOYING中にGPUが割り当てられてから始まり、SLEEPINGまたはTERMINATEDで止まります。ゼロへのスケールダウンにはMin Replicasを0にし、縮小までの遅延を300秒以上にする必要があります。コールドスタートは通常約5分で、作成後にGPUの種類は変更できません。ドキュメントにはvLLMとSGLangのエンジンが載っています。
+- **Agent Sandbox：** 1〜8 vCPU、1〜8 GiBメモリの隔離環境です。Novitaの変更履歴によると、2027年1月9日以降、新しいサンドボックスは安全なアクセスとプライベートなポートマッピングが既定になります。
+- **GPUインスタンス：** GPUインスタンスの料金ドキュメント（最終更新は2026年12月1日）はまだ公開されていますが、ドキュメントのナビゲーションにはありません。PromptQuorumは、GPUインスタンスやServerless GPUが今も販売されているかを確認できませんでした。
+- **LlamaIndex：** [公式のLlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)では、Model Libraryからモデル名をコピーし、プラットフォーム設定でAPIキーを作成して`NovitaAI`クラスを使います。`llama-index-llms-novita`パッケージはPyPIでバージョン0.5.0でした（2026年11月14日にアップロード）。
+- **バッチ推論：** 料金ページには、対応モデルの入力・出力トークンに導入期間の50%割引があると書かれています。
+- **モデルAPIの料金は公開されています。Dedicated EndpointsのGPUごとの時間単価は、見つかったページでは読み取れなかったため、ここでは記載しません。** 金額はすべて、[公式の料金ページ](https://novita.ai/pricing)（2026年12月23日に読み取った内容）の100万トークンあたりの米ドルです。同ページにはキャッシュ読み取りの料金も載っています。
+- **トークンの計算例（定価からPromptQuorumが計算）：** 入力1,000トークン、出力300トークンのリクエストを20,000件送ると、入力2,000万トークン、出力600万トークンです。GLM 5.3 Flashなら3.00ドル＋3.00ドル＝6.00ドル、Kimi K3.1 Proなら40ドル＋60ドル＝100ドルです。キャッシュ割引とバッチ割引は含みません。
+- **Agent Sandbox（ドキュメント、2026年12月23日に読み取った内容）：** vCPU秒あたり0.0000098ドル（1時間0.03528ドル）、GiB秒あたり0.0000032ドル（1時間0.01152ドル）。2 vCPU・4 GiBのサンドボックスを600秒動かすと、600×（2×0.0000098＋4×0.0000032）＝0.01944ドル、1時間なら0.11664ドルです。ディスクは現在無料で、テンプレートとスナップショットは60 GiBの無料枠を共有し、超過分は1 GiBあたり1時間0.00009ドルです。
+- **Dedicated Endpoints：** RUNNING状態ではリクエストがなくてもGPU秒単位で課金されます。GPU単価はページ本文になく、ドキュメントは料金ページとコンソールを案内しているため、デプロイ前に使用するGPUの単価を確認してください。
+- **失敗したリクエスト（ドキュメント）：** HTTP 400、401、403、429、500、503、504は課金されません。499は実際に使われたトークン分が課金されます。
+- **古いGPUインスタンスのドキュメント：** コンテナディスクは最初の60 GBが無料、その後は1 GBあたり1日0.005ドル。ボリュームディスクは1 GBあたり1日0.005ドル、ネットワークボリュームは1 GBあたり1日0.002ドルです。GPUインスタンスが今も提供されているかは確認できませんでした。
+- **支払い：** Stripeで処理されます。支払いドキュメントによると、手動チャージは10ドルを超える必要があり、自動チャージの設定もあります。
+- 料金は頻繁に変わります。すべての数値は時点の記録として扱い、最新のページで確認してください。
+- モデルAPIをTogether AI・Fireworksと比較
+- **2026年12月23日に読み取った料金ページでは、Novita AI、Together AI、FireworksはGLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashで同じ料金を掲載しています。** この比較は定価のみで、PromptQuorumが測定していないレイテンシ、品質、制限は含みません。入力・出力100万トークンあたりの米ドルです。
+- 出典：[Novitaの料金ページ](https://novita.ai/pricing)、[Together AIの料金](https://www.together.ai/pricing)、[Fireworksの料金](https://fireworks.ai/pricing)のStandardティア。
+- FireworksはDeepSeek V4.1 Flash 1214を100万トークンあたり0.15ドル／0.60ドルで掲載しており、Novitaは同じ1214を0.3ドル／1.2ドルで掲載しています。PromptQuorumは両者が同一ビルドかを確認しておらず、Together AIの該当行は判読が曖昧だったため省いています。
+- GPT OSS 120Bは、PromptQuorumが読んだ時点でNovitaの料金ページに載っていませんでした。Fireworksは0.15ドル／0.60ドルで掲載しています。
+- 料金とティアは変わるため、比較する前に各社の最新ページを確認してください。
+- **Novitaはレイテンシの表を公開しておらず、自分の数値はコンソールで確認できます。独立したサイトが25のNovitaモデルを追跡しています。** ローカルAIを使う方にとって、Novitaは手元のカードに収まらないモデルを動かす手段になります。PromptQuorumの[DeepSeek-R1蒸留モデルのVRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)では、Q4_K_Mで32B蒸留が約20.5 GB、70Bが約44 GBとされており、大きなモデルがAPIに回ることが多い理由です。
+- **自分のレイテンシ：** NovitaのLLM Metricsドキュメント（最終更新は2026年11月27日）によると、コンソールには直近14日間の毎分リクエスト数とトークン数、429の件数、最初のトークンまでの時間P50／P95（ストリーミングのみ）、エンドツーエンドのレイテンシP50／P99、トークンスループットが表示されます。
+- **独立した数値：** [Artificial Analysis](https://artificialanalysis.ai/ja/providers/novita)は25のNovitaモデルを追跡し、直近5日間のエンドポイント実行を平均しています。PromptQuorumが2026年12月23日に読んだ時点で、最初の回答トークンまでの時間が最も短かったのはGLM-5.1（推論なし）の1.58秒で、多くの推論モデルは25〜65秒でした。これは第三者の数値でPromptQuorumの測定ではなく、地域や負荷によって異なります。
+- **モデルが手元のカードに収まる場合：** ローカルで動かしてください。[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)を参照してください。
+- **収まらない場合：** Podを時間単位で借りる代わりに、モデルAPIでトークン単位で呼び出します。
+- **独自の重み：** Dedicated Endpointで動かせますが、通常約5分のコールドスタートとRUNNING状態の課金は、負荷が不規則な場合に効いてきます。
+- **Novita AIの製品と代表的な用途の対応を、適合度の高い順に示します（PromptQuorumの評価）。**
+- **高い適合：** OpenAI互換クライアントとトークン課金で、オープンウェイトモデルを使ったアプリを試作する。
+- **高い適合：** モデルが生成したコードを、秒単位課金の隔離されたAgent Sandbox環境で実行する。
+- **良い適合：** ドキュメント化された`NovitaAI`クラスを使ったLlamaIndexのRAGパイプライン。Novitaの変更履歴では、埋め込みモデルBGE-M3（100万トークンあたり0.01ドルで掲載）が2026年12月31日に代替なしで提供終了と記載されているため、別の埋め込みモデルを選んでください。
+- **やや弱い適合：** 公開された固定の時間単価が必要な長時間の学習。先に最新のGPU単価を確認するか、セルフホスト型の選択肢について[vLLMの解説](/ja/power-local-llm/vllm-explained)を参照してください。
+- **不向き：** 暗号資産での支払い、返金可能なプリペイド、サードパーティモデルでのデータ保持ゼロが必要なワークロード。
+- **Novita AIのドキュメント、変更履歴、規約（2026年12月23日に読み取った内容）にある事実を、記載どおりに引用しています。PromptQuorumは独自にテストや検証をしていません。**
+- **課金モデル：** 米ドル、従量課金。モデルAPIはトークン単位、エンドポイントはGPU秒単位、サンドボックスはCPUとメモリの秒単位です。
+- **支払い：** すべてStripeで処理されます。カードに対応し、FAQには「Cryptocurrency payments are not supported.」（暗号資産での支払いは非対応）とあります。
+- **返金：** FAQには「Refunds are generally not available」（返金は原則できません）とあります。規約（第8条）は「All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.」としています。Novita AIに起因すると確認されたサービス停止や技術的障害、重複または誤った請求を伴う課金エラー、適用法令で求められる場合には例外が適用されることがあり
+- **データの扱い：** 規約（第10.2条）によると、Novitaは既定ではContentを自社モデルの学習に使わず、「Zero Data Retention」方針は「Novita-Hosted Models」にのみ適用され、「Third-Party APIs」には適用されません。第6.4条によると、サードパーティのモデル提供者は、各社の規約に従って入出力をログ化、保持、レビュー、学習を含めて利用することがあります。プライバシーポリシー（2026年5月13日付）は、顧客に代わって処理する顧客コンテンツには適用されないとしています。
+- **セキュリティ告知：** Novitaの2026年12月8日付の変更履歴は、2026年10月6日にNovita AI経由で送られたGLM-5リクエストに埋め込まれたテスト用AWSキーが、その後第三者にアクセスされたと独立の研究者が述べたと伝えています。Novitaはアクセス制御の強化、内部認証情報のローテーション、リクエスト処理経路の確認を行ったとし、「Our investigation is ongoing」と記し、最近のリクエストに含めた認証情報のローテーションを推奨しています。
+- **提供終了：** 変更履歴には、2026年12月22日に終了するモデルが1つと、2026年12月31日に終了するKimi K2シリーズおよび旧モデル10件が載っており、多くは後継モデルが示されています。読んだ時点で、料金ページにはその一部がまだ載っていました。
+- **レート制限：** ドキュメントによると、アカウントは直近3暦月の月間チャージ額に応じてT1〜T5に分かれます（T1は50ドル以下、T5は少なくとも1か月に10,000ドル以上）。具体的な制限値は読み取れなかったため、記載しません。
+- **運営会社：** 規約には法人名も住所もなく、デラウェア州法とデラウェア州ウィルミントンの裁判所が定められています。プライバシーポリシーにはサポートのメールアドレスがあります。PromptQuorumは、読んだページから運営会社を特定できませんでした。
+- **アカウント残高：** サンドボックスのドキュメントによると、残高が延滞すると新しいサンドボックスを開始できず、実行中のものも終了します。登録の不審な動きがあると、サインアップ用のクレジットバウチャーが取り消されることがあります。
+- **幅広いAPIカタログと公開されたサンドボックス料金が強みで、弱点はGPU単価、返金、サードパーティでのデータの扱いです。**
+- 読んだ3モデルでTogether AI・Fireworksと同じ定価
+- OpenAI互換APIと、ドキュメント化されたLlamaIndex連携
+- 計算の根拠が確認できる、秒単位のサンドボックス料金の公開
+- 提供終了とセキュリティの告知が日付付きで載る変更履歴
+- エンドポイントのGPUごとの単価が、見つかったページでは読み取れない
+- データ保持ゼロはNovitaがホストするモデルのみ
+- **最初は少額のチャージとモデルAPIから始め、最新の単価を確認してからエンドポイントやサンドボックスを追加してください。** リンクはNovita AIの公式ページです。
+- Model Libraryでモデルを選んでモデル名をコピーし、提供終了リストにないか確認します。
+- Stripeで少額をチャージし（手動チャージは10ドル超）、テスト呼び出しを実行します。
+- Dedicated Endpointsでは、使用するGPUの最新単価を確認し、デプロイ前にMin Replicasと縮小までの遅延を設定します。
+- **適した代替は、APIがほしいのか、借りたPodか、自前のハードウェアかによって変わります。**
+- **料金が公開されたレンタルPod →** [Runpodレビュー](/ja/power-local-llm/runpod-review)。
+- **ピアツーピアのGPUマーケットプレイス →** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。
+- **ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。
+- **APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。
+- **レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。
+- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
+- **このレビューは実機テストではありません。PromptQuorumはNovita AI上でワークロードを実行していません。** 2026年12月23日に読み取った公式ページとドキュメントに、独立したレイテンシの情報源1つを加えて作成しています。
+- **公式（2026年12月23日に読み取った内容）：** [料金ページ](https://novita.ai/pricing)、[課金FAQ](https://docs.novita.ai/ja/guides/faq)、[LlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)、Dedicated Endpoints・サンドボックス料金・LLM課金・レート制限・メトリクス・バッチ推論・変更履歴のドキュメント、[利用規約](https://novita.ai/legal/terms-of-service)、[プライバシーポリシー](h
+- **未確認：** GPUごとの時間単価、GPUインスタンスとServerless GPUが今も提供されているか、具体的なレート制限値、稼働率、実際のデータ保持。旧GPU・Serverlessの製品ページは「Page not found」でした。
+- **第三者：** レイテンシは[Artificial Analysis](https://artificialanalysis.ai/ja/providers/novita)、比較にはTogether AIとFireworksの料金ページ。いずれも同日に読み取りました。
+- **PromptQuorumの評価：** スコアカード、適合度、おすすめは、これらの情報源に基づく編集上の判断です。
+- **日本語ドキュメント：** Novitaのドキュメントのメニューには英語、スペイン語、ポルトガル語（ブラジル）、フランス語、ドイツ語、オランダ語、日本語があります。このレビューでは英語のページを読みましたが、[日本語版のドキュメント](https://docs.novita.ai/ja/guides/introduction)も公開されています。
+- Novita AIとは何で、運営しているのは誰ですか？
+- Novita AI自身のページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを持つ開発者向けプラットフォームです。規約には法人名も住所もなくデラウェア州法が定められているため、PromptQuorumは読んだページから運営会社を特定できませんでした。
+- 2026年12月23日に読み取った公式の料金ページでは、GLM 5.3 Flashは入力100万トークンあたり0.15ドル、出力100万トークンあたり0.5ドル、DeepSeek V4.1 Flashは0.3ドル／1.2ドル、Kimi K3.1 Proは2ドル／10ドルです。料金は変わるため、最新のページで確認してください。
+- Novita AIのAPIはどのくらい速く、レイテンシはどうですか？
+- Novitaはレイテンシの表を公開していません。コンソールには直近14日間の最初のトークンまでの時間（P50／P95）とエンドツーエンドのレイテンシが表示されます。独立サイトのArtificial Analysisは、2026年12月23日に読んだ時点で、GLM-5.1（推論なし）の最初の回答トークンまで1.58秒、多くの推論モデルで25〜65秒としていました。これは第三者の平均値で、PromptQuorumの測定ではありません。
+- Novita AIのレート制限はどうなっていますか？
+- Novitaのドキュメントによると、制限は直近3暦月の月間チャージ額で決まるT1〜T5のティアによって変わります。PromptQuorumがページを読んだ時点では具体的な数値を読み取れなかったため、記載していません。コンソールには429の件数が表示され、429の応答は課金されません。
+- Novita AIのDedicated Endpointsはどう課金されますか？
+- ドキュメントによると、課金はGPU数×稼働秒数×単価です。DEPLOYING中にGPUが割り当てられてから始まり、SLEEPINGまたはTERMINATEDで止まります。RUNNING状態のデプロイはリクエストがなくても課金されます。ゼロへのスケールダウンにはMin Replicasを0にし、300秒以上の遅延が必要で、コールドスタートは通常約5分です。
+- Novita AIのAgent Sandboxはどう課金されますか？
+- Novitaのサンドボックス料金ドキュメントはvCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドルとしており、2 vCPU・4 GiBのサンドボックスは1時間0.11664ドルになります（PromptQuorumの計算）。ディスクは現在、60 GiBの共有枠内で無料です。一時停止または停止したサンドボックスでは、CPUとメモリの課金が止まります。
+- Novita AIは今もGPUインスタンスとServerless GPUを提供していますか？
+- PromptQuorumは確認できませんでした。Novitaの現在の料金ページにはServerless（モデルAPI）、Dedicated、Agent Sandboxのタブがあり、旧ページ /gpus と /serverless は「Page not found」で、GPUインスタンスの料金ドキュメントは公開されたままです。どちらの製品でも、計画に組み込む前にNovitaのサポートへ確認してください。
+- 公式ガイドによると使えます。Model Libraryからモデル名をコピーし、プラットフォーム設定でAPIキーを作成し、LlamaIndexをインストールして`NovitaAI`クラスを使います。`llama-index-llms-novita`パッケージはPyPIでバージョン0.5.0で、2026年11月14日にアップロードされています。
+- Novita AIは暗号資産で支払えますか？料金は返金されますか？
+- 課金FAQでは、暗号資産での支払いは非対応とされています。支払いはStripeで処理されます。規約は「All fees are non-refundable」としつつ、Novita AIに起因すると確認されたサービス停止、課金エラー、法令上の要請などで例外が適用されることがあり、30日以内にサポートへ申請するとしています。
+- PromptQuorumが比較した3モデルでは、安くはありません。2026年12月23日に読み取ったページでは、GLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashは3社で同じ料金でした。これは定価の比較のみで、速度や品質は含みません。
+- Novita AIでデータは非公開に保たれますか？未解決のセキュリティ告知はありますか？
+- Novitaの規約によると、既定ではContentを自社モデルの学習に使わず、データ保持ゼロの方針はNovitaがホストするモデルにのみ適用されます。サードパーティのモデル提供者は、各社の規約に従って入力をログ化し利用することがあります。2026年12月8日付の変更履歴にはセキュリティ告知があり、調査が続いているとされています。
+- [おすすめクラウドGPUプロバイダー（2026）](/ja/power-local-llm/best-cloud-gpu-providers)：このレビューが属する総合ガイド
+- [Runpodレビュー（2026）](/ja/power-local-llm/runpod-review)：レンタルPodとServerless
+- [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)：APIが有利になる場面
+- [おすすめLLM APIゲートウェイ（2026）](/ja/local-llms/best-llm-api-gateway-2026)：プロバイダー間のルーティング
+- [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)：カードの選び方
+- Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ
+- Novita AIは、公式ページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを備えた従量課金のプラットフォームです。GLM 5.3 Flashは入力100万トークンあたり0.15ドル、出力0.5ドルと掲載されています。Novitaによると料金は返金不可（例外あり）です。PromptQuorumの評価は総合7.5/10で、公式ページとドキュメントに基づくものであり、実機テストではありません。
+- モデルAPI、Dedicated Endpoints、Agent Sandbox
+- トークン単位のモデルAPIカタログ、GPU秒単位で課金されるDedicated Endpoints、秒単位で課金されるAgent Sandboxを備えた従量課金のプラットフォーム。
+- Novita AI 点评（2026）：价格、模型 API 与延迟
+- Novita AI 点评 2026：价格、API 与延迟
+- Novita AI 是一个按量付费的平台。根据其自身页面（读取于 2026年12月23日），一个账户下现有三类产品：按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox。本点评读取了 [Novita AI 官方定价页](https://novita.ai/pricing)、其计费、速率限制和变更日志文档以及服务条款，加入一个独立的延迟数据来源，并把模型 API 费率与 Together AI 和 Fireworks 作了对比。PromptQuorum 没有测试该服务。出租 Pod 的服务商见
+- Novita AI 点评 2026：按 token 计价的模型 API、端点与沙盒计费、延迟数据，并与 Together AI 和 Fireworks 对比。未经实测。
+- Novita AI（2026）：定价页显示 GLM 5.3 Flash 每 100 万 token 输入 $0.15、输出 $0.5。端点、沙盒计费、延迟、退款，以及与 Together AI 和 Fireworks 的对比。
+- 在托管模型 API、Dedicated Endpoints 和代码沙盒之间做选择的开发者
+- **根据[官方定价页](https://novita.ai/pricing)（读取于 2026年12月23日），Novita AI 的模型 API 把 GLM 5.3 Flash 标为每 100 万 token 输入 $0.15、输出 $0.5。** PromptQuorum 没有测试该服务。其条款称费用不可退还，另有例外。
+- 根据 Novita AI 自身页面（读取于 2026年12月23日），它是一个开发者平台，提供按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox，均通过 Stripe 以美元结算。它适合想在 OpenAI 兼容 API 后使用开放权重模型、又不想自己运维硬件的团队。其计费 FAQ 称不支持加密货币，条款称费用不可退还（有例外）。PromptQuorum 在找到的页面上读不到各 GPU 的每小时价格，也没有测试该服务。
+- 模型 API：GLM 5.3 Flash 每 100 万 token 输入 / 输出 $0.15 / $0.5（读取于 2026年12月23日）
+- Dedicated Endpoints：按 GPU 秒计费，RUNNING 状态即使无请求也计费（Novita 文档）
+- Agent Sandbox：每 vCPU 秒 $0.0000098，每 GiB 秒 $0.0000032（Novita 文档）
+- 支付：Stripe；“Cryptocurrency payments are not supported”（Novita FAQ）
+- 退款：条款称 “All fees are non-refundable”，另列有例外
+- 模型 API 对比 Together AI 与 Fireworks
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个按量付费的平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox，GLM 5.3 Flash 的输入价标为每 100 万 token $0.15。
+- 可以把 Novita AI 想成一家有三个柜台的 AI 算力商店。第一个柜台按字数卖现成模型的回答。第二个柜台按秒为一个模型租一张专用显卡。第三个柜台按秒给你的代码一台隔离的小电脑。多数人只需要第一个柜台。
+- 快速决策指南。PromptQuorum 根据 Novita 自身页面（读取于 2026年12月23日）的评估：适合优先使用 API 的团队，不太适合注册前就需要可退款余额或公开的每 GPU 价格的人。
+- 你想在 OpenAI 兼容 API 后使用按 token 计费的开放权重模型
+- 你已在用 LlamaIndex，并想要有文档的 Novita 集成
+- 你需要为自己的模型部署 Dedicated Endpoint，并接受 RUNNING 状态的部署即使没有请求也会计费（据 Novita 文档）
+- 你需要可退款的预付余额（条款称 “All fees are non-refundable”，另列有例外）
+- 你需要向第三方模型发送敏感数据：据 Novita 称，其零数据保留政策只适用于 Novita 托管的模型
+- 你需要最便宜的纯 GPU 小时价：PromptQuorum 读不到 Novita 的 GPU 价格，请先在 [Runpod 点评](/zh/power-local-llm/runpod-review)里比较市场型服务
+- **PromptQuorum 的评估，基于 Novita AI 官方页面和文档（读取于 2026年12月23日）。这不是实测的实验室测试。** 评分反映对想要托管开放模型加可选专用容量的开发者的适配度。
+- 所读 3 个模型与 Together AI、Fireworks 同价
+- API 密钥加模型名；有 LlamaIndex 步骤
+- 每项评分都是 PromptQuorum 基于官方页面（见“本点评如何完成”）作出的评估，而非 PromptQuorum 在该平台上运行工作负载的结果。“总体”是编辑权重，不是算术平均。
+- Novita 的定价页和文档（读取于 2026年12月23日）列出模型 API、Dedicated Endpoints 和 Agent Sandbox；PromptQuorum 未找到有效的 GPU 实例或 Serverless GPU 产品页（旧的 /gpus 和 /serverless 页面显示 “Page not found”）
+- 模型 API 标价（每 100 万 token 输入 / 输出）：GLM 5.3 Flash $0.15 / $0.5，DeepSeek V4.1 Flash $0.3 / $1.2，Kimi K3.1 Pro $2 / $10
+- 这三个模型在 Together AI 和 Fireworks 自己的页面上标价相同：持平，而非折扣
+- Agent Sandbox 每 vCPU 秒 $0.0000098、每 GiB 秒 $0.0000032；Dedicated Endpoints 按 GPU 秒计费，RUNNING 状态即使无请求也计费（Novita 文档）
+- Novita 的 FAQ 称不支持加密货币；其条款称费用不可退还，另列有例外
+- Novita 的变更日志列出 2026年12月22日和31日的模型下线，以及 2026年12月8日的安全公告（调查仍在进行）
+- **如果你想要的是模型 API，可以考虑 Novita AI：按 token 计价的开放权重模型，接口兼容 OpenAI。** 在读取于 2026年12月23日的定价页上，GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 在 Novita、Together AI 和 Fireworks 的标价相同，因此选择 Novita 的理由在于模型目录、工具和计费规则，而不是更低的标价。\n\n**发送生产数据前，请先阅读条款和变更日志。** Novita 的条款把零数据保留只用于 Novita 托管的模型，其变更日志预告了 2026年12月31日的模型下
+- **根据 Novita AI 的定价页和文档（读取于 2026年12月23日），一个账户有三类产品：按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox。**
+- **模型 API：** 无服务器、按 token 计费、兼容 OpenAI。PromptQuorum 读取时，公开的模型端点列出 43 项；嵌入和搜索 API 按请求计价。
+- **Dedicated Endpoints：** 据文档，计费为 GPU 数量 x 运行秒数 x 单价。从 DEPLOYING 期间分配到 GPU 后开始，到 SLEEPING 或 TERMINATED 时停止。缩容到零需要把 Min Replicas 设为 0，且缩容延迟至少 300 秒；冷启动通常约 5 分钟，创建后不能更换 GPU 类型。文档提到 vLLM 和 SGLang 引擎。
+- **Agent Sandbox：** 隔离环境，1 至 8 个 vCPU 和 1 至 8 GiB 内存。据 Novita 的变更日志，自 2027年1月9日起，新沙盒默认使用安全访问和私有端口映射。
+- **GPU 实例：** 一份 GPU 实例定价文档（最后修改于 2026年12月1日）仍在线，但不在文档导航中。PromptQuorum 无法确认 GPU 实例或 Serverless GPU 是否仍在销售。
+- **LlamaIndex：** [官方 LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)要求从 Model Library 复制模型名，在平台设置中创建 API 密钥，并使用 `NovitaAI` 类；`llama-index-llms-novita` 包在 PyPI 上为 0.5.0 版（上传于 2026年11月14日）。
+- **批量推理：** 定价页描述了对受支持模型的输入和输出 token 的 50% 入门折扣。
+- **模型 API 费率是公开的；Dedicated Endpoints 各 GPU 的每小时价格在找到的页面上读不到，因此这里不引用。** 所有金额均为 [官方定价页](https://novita.ai/pricing)上每 100 万 token 的美元价（读取于 2026年12月23日）。该页还列出缓存读取价格。
+- **token 计算示例（PromptQuorum 按标价计算）：** 20,000 次请求，每次 1,000 个输入 token 和 300 个输出 token，共 2,000 万输入 token 和 600 万输出 token。用 GLM 5.3 Flash 是 $3.00 + $3.00 = $6.00；用 Kimi K3.1 Pro 是 $40 + $60 = $100。不含缓存和批量折扣。
+- **Agent Sandbox（文档，读取于 2026年12月23日）：** 每 vCPU 秒 $0.0000098（每小时 $0.03528），每 GiB 秒 $0.0000032（每小时 $0.01152）。一个 2 vCPU、4 GiB 的沙盒运行 600 秒为 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944，即每小时 $0.11664。磁盘目前免费；模板和快照共享 60 GiB 免费额度，超出后每 GiB 每小时 $0.00009。
+- **Dedicated Endpoints：** RUNNING 状态下按 GPU 秒计费，即使没有请求。GPU 价格不在页面文本中；文档指向定价页和控制台，所以部署前请读取你所用 GPU 的实际价格。
+- **失败请求（文档）：** HTTP 400、401、403、429、500、503 和 504 响应不计费；499 按实际使用的 token 计费。
+- **较早的 GPU 实例文档：** 容器磁盘前 60 GB 免费，之后每 GB 每天 $0.005；卷磁盘每 GB 每天 $0.005；网络卷每 GB 每天 $0.002。是否仍提供 GPU 实例未能确认。
+- **支付：** 由 Stripe 处理；据支付文档，手动充值须大于 $10，另有自动充值选项。
+- 价格经常变化：请把每个数字当作快照，并在最新页面上确认。
+- 模型 API 对比 Together AI 与 Fireworks
+- **在读取于 2026年12月23日的定价页上，Novita AI、Together AI 和 Fireworks 对 GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 标价相同。** 对比只涵盖标价，不含 PromptQuorum 未测量的延迟、质量或限制。单位为每 100 万输入 / 输出 token 的美元价。
+- 来源：[Novita 定价页](https://novita.ai/pricing)、[Together AI 定价](https://www.together.ai/pricing)和 [Fireworks 定价](https://fireworks.ai/pricing)的 Standard 档。
+- Fireworks 把 DeepSeek V4.1 Flash 1214 版标为每 100 万 token $0.15 / $0.60，而 Novita 把其 1214 版标为 $0.3 / $1.2。PromptQuorum 未核实两个版本是否相同，且 Together AI 对应行含义不清，故未列出。
+- PromptQuorum 读取时，GPT OSS 120B 不在 Novita 的定价页上；Fireworks 将其标为 $0.15 / $0.60。
+- **Novita 不公布延迟表；其控制台会显示你自己的数据，另有一个独立网站追踪 25 个 Novita 模型。** 对本地 AI 用户来说，Novita 是运行放不进自己显卡的模型的一种方式。PromptQuorum 的 [DeepSeek-R1 蒸馏模型显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)在 Q4_K_M 下把 32B 蒸馏版定为约 20.5 GB、70B 约 44 GB，所以大模型常转向 API。
+- **你自己的延迟：** 据 Novita 的 LLM Metrics 文档（最后修改于 2026年11月27日），控制台显示最近 14 天的每分钟请求数和 token 数、429 次数、首 token 时间 P50 / P95（仅流式）、端到端延迟 P50 / P99 和 token 吞吐量。
+- **独立数据：** [Artificial Analysis](https://artificialanalysis.ai/zh/providers/novita) 追踪 25 个 Novita 模型，并对最近 5 天的端点运行取平均。PromptQuorum 于 2026年12月23日读取时，其中首个回答 token 用时最短的是 GLM-5.1（非推理）的 1.58 秒，许多推理模型需要 25 至 65 秒。这些是第三方数据，不是 PromptQuorum 的测量，你的地区和负载会有不同。
+- **模型能放进你的显卡：** 在本地运行；见[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)。
+- **模型放不下：** 通过模型 API 按 token 调用，而不是按小时租 Pod。
+- **自定义权重：** Dedicated Endpoint 可以运行，但通常约 5 分钟的冷启动和 RUNNING 状态的计费，对不均匀流量影响较大。
+- **Novita AI 各产品与常见任务的匹配，从适配度高到低（PromptQuorum 评估）。**
+- **高度适配：** 用兼容 OpenAI 的客户端和按 token 计费，针对开放权重模型做应用原型。
+- **高度适配：** 在按秒计费的隔离 Agent Sandbox 环境中运行模型生成的代码。
+- **适配良好：** 在 LlamaIndex 中用有文档的 `NovitaAI` 类搭建 RAG 流水线。Novita 的变更日志称嵌入模型 BGE-M3（标价每 100 万 token $0.01）将于 2026年12月31日下线且无替代，请另选嵌入模型。
+- **适配较弱：** 需要公开固定小时价的长时间训练；请先确认最新的 GPU 价格，或参阅 [vLLM 讲解](/zh/power-local-llm/vllm-explained)了解自托管服务选项。
+- **适配较差：** 需要加密货币支付、可收回的预付资金，或在第三方模型上零数据保留的工作负载。
+- **以下是 Novita AI 文档、变更日志和条款中的事实（读取于 2026年12月23日），按原文引述。PromptQuorum 没有独立测试或核实。**
+- **计费模式：** 美元，按量付费。模型 API 按 token 计费，端点按 GPU 秒，沙盒按 CPU 和内存秒。
+- **支付：** 所有支付由 Stripe 处理；接受银行卡，FAQ 称 “Cryptocurrency payments are not supported.”（不支持加密货币支付）。
+- **退款：** FAQ 称 “Refunds are generally not available”（一般不提供退款）。条款（第 8 条）称：“All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.” 对于可归因于 Novita AI 并经核实的服务中断或技术故障、导致重复或错误扣费的计费错误，或适用法律要求的情形，可能有例外；须在 30 天内向支持团队申请。
+- **数据处理：** 条款（第 10.2 条）称 Novita 默认不使用 Content 训练自己的模型，并描述了仅适用于 “Novita-Hosted Models” 而不适用于 “Third-Party APIs” 的 “Zero Data Retention” 政策。第 6.4 条称第三方模型提供方可按自己的条款记录、保留、审阅或使用输入和输出，包括用于训练。隐私政策（日期为 2026年5月13日）称其不适用于代客户处理的客户内容。
+- **安全公告：** Novita 2026年12月8日的变更日志条目称，一名独立研究人员表示，2026年10月6日经 Novita AI 发送的一次 GLM-5 请求中嵌入的测试用 AWS 密钥后来被第三方访问。Novita 称已加强访问控制、轮换内部凭据并审查请求处理路径，写明 “Our investigation is ongoing”，并建议轮换近期请求中包含的凭据。
+- **下线：** 变更日志列出一个于 2026年12月22日下线的模型，以及 Kimi K2 系列和另外十个旧模型于 2026年12月31日下线，多数注明了替代模型。读取时，定价页仍列有其中一些。
+- **速率限制：** 据文档，账户按最近 3 个自然月的每月充值额分为 T1 至 T5（T1 至多 $50，T5 为至少一个月达到 $10,000 以上）。具体限制数值读不到，因此不引用。
+- **公司：** 条款没有写明法律实体或地址，只写明适用特拉华州法律、管辖法院在特拉华州威尔明顿。隐私政策给出一个支持邮箱；PromptQuorum 无法从读取的页面确定运营公司。
+- **账户余额：** 据沙盒文档，余额逾期会导致无法启动新沙盒，并终止运行中的沙盒。注册可疑活动时，注册赠金券可能被撤销。
+- **API 目录广，沙盒价格公开；不足在于 GPU 价格、退款和第三方数据处理。**
+- 所读三个模型的标价与 Together AI 和 Fireworks 相同
+- 兼容 OpenAI 的 API 和有文档的 LlamaIndex 集成
+- **先小额充值并从模型 API 开始，读过最新价格后再添加端点或沙盒。** 链接指向 Novita AI 的官方页面。
+- 在 Model Library 中选择模型并复制模型名，确认它不在下线名单上。
+- 通过 Stripe 小额充值（手动充值须大于 $10），并运行一次测试调用。
+- 使用 Dedicated Endpoints 时，先读取你所用 GPU 的最新价格，并在部署前设置 Min Replicas 和缩容延迟。
+- **合适的替代方案取决于你要的是 API、租用的 Pod，还是自己的硬件。**
+- **价格公开的租用 Pod →** [Runpod 点评](/zh/power-local-llm/runpod-review)。
+- **点对点 GPU 市场 →** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- **API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。
+- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- **本点评不是实测：PromptQuorum 没有在 Novita AI 上运行工作负载。** 它基于读取于 2026年12月23日的官方页面和文档，外加一个独立的延迟数据来源。
+- **官方（读取于 2026年12月23日）：** [定价页](https://novita.ai/pricing)、[计费 FAQ](https://docs.novita.ai/guides/faq)、[LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)，以及关于 Dedicated Endpoints、沙盒定价、LLM 计费、速率限制、指标、批量推理和变更日志的文档，还有[服务条款](https://novita.ai/legal/terms-of-service)和[隐私政策](https://novita.ai/legal/
+- **未核实：** 各 GPU 的每小时价格、GPU 实例和 Serverless GPU 是否仍在提供、具体速率限制数值、可用性以及实际的数据保留。旧的 GPU 和 Serverless 产品页显示 “Page not found”。
+- **第三方：** 延迟来自 [Artificial Analysis](https://artificialanalysis.ai/zh/providers/novita)，对比来自 Together AI 和 Fireworks 的定价页，均在同一天读取。
+- **PromptQuorum 评估：** 评分卡、适配度评级和建议，是基于这些来源的编辑判断。
+- **文档语言：** Novita 文档菜单列有英语、西班牙语、葡萄牙语（巴西）、法语、德语、荷兰语和日语，没有中文。本点评读取的是英文页面。
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个开发者平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox。其条款没有写明法律实体或地址，只写明适用特拉华州法律，因此 PromptQuorum 无法从读取的页面确定运营公司。
+- 在读取于 2026年12月23日的官方定价页上，GLM 5.3 Flash 每 100 万输入 token $0.15、每 100 万输出 token $0.5，DeepSeek V4.1 Flash 为 $0.3 / $1.2，Kimi K3.1 Pro 为 $2 / $10。价格会变化，请在最新页面上确认。
+- Novita AI 的 API 有多快，延迟如何？
+- Novita 不公布延迟表。其控制台会显示你自己最近 14 天的首 token 时间（P50 / P95）和端到端延迟。独立网站 Artificial Analysis 在 2026年12月23日读取时，显示 GLM-5.1（非推理）首个回答 token 用时 1.58 秒，许多推理模型为 25 至 65 秒；这些是第三方平均值，不是 PromptQuorum 的测量。
+- 据 Novita 文档，限制取决于 T1 至 T5 的档位，由最近 3 个自然月的每月充值额决定。PromptQuorum 读取页面时读不到具体数值，因此不引用。控制台会显示 429 次数，429 响应不计费。
+- Novita AI 的 Dedicated Endpoints 如何计费？
+- 据文档，计费为 GPU 数量 x 运行秒数 x 单价。从 DEPLOYING 期间分配到 GPU 后开始，到 SLEEPING 或 TERMINATED 时停止；RUNNING 状态的部署即使没有请求也计费。缩容到零需要 Min Replicas 为 0 且延迟至少 300 秒；冷启动通常约 5 分钟。
+- Novita AI 的 Agent Sandbox 如何计费？
+- Novita 的沙盒定价文档给出每 vCPU 秒 $0.0000098 和每 GiB 秒 $0.0000032，因此 2 vCPU、4 GiB 的沙盒每小时 $0.11664（PromptQuorum 计算）。磁盘目前在共享的 60 GiB 额度内免费；暂停或停止的沙盒不再计 CPU 和内存费用。
+- Novita AI 现在还提供 GPU 实例和 Serverless GPU 吗？
+- PromptQuorum 无法确认。Novita 当前定价页有 Serverless（模型 API）、Dedicated 和 Agent Sandbox 标签，旧的 /gpus 和 /serverless 页面显示 “Page not found”，而一份 GPU 实例定价文档仍在线。围绕这两类产品做规划前，请先询问 Novita 支持团队。
+- Novita AI 能和 LlamaIndex 一起用吗？
+- 能，据官方指南：从 Model Library 复制模型名，在平台设置中创建 API 密钥，安装 LlamaIndex 并使用 NovitaAI 类。llama-index-llms-novita 包在 PyPI 上为 0.5.0 版，上传于 2026年11月14日。
+- 可以用加密货币支付 Novita AI 吗？费用能退吗？
+- 计费 FAQ 称不支持加密货币支付；支付通过 Stripe 处理。条款称 “All fees are non-refundable”，对于可归因于 Novita AI 并经核实的服务中断、计费错误或法律要求，可能有例外，须在 30 天内向支持团队申请。
+- 在 PromptQuorum 对比的这三个模型上并不便宜。读取于 2026年12月23日的页面显示，GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 在三家的标价相同。这只比较标价，不含速度或质量。
+- 我的数据在 Novita AI 上是私密的吗？有未解决的安全公告吗？
+- 据 Novita 的条款，默认不使用 Content 训练自己的模型，零数据保留只适用于 Novita 托管的模型；第三方模型提供方可按自己的条款记录和使用输入。2026年12月8日的变更日志含有一则安全公告，并称调查仍在进行。
+- [最佳云 GPU 服务商（2026）](/zh/power-local-llm/best-cloud-gpu-providers)：本点评所属的总览
+- [Runpod 点评（2026）](/zh/power-local-llm/runpod-review)：租用 Pod 与 Serverless
+- [Vast.ai 点评（2026）](/zh/power-local-llm/vast-ai-review)：GPU 市场
+- [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)：比较小时价
+- [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)：API 何时更有优势
+- [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)：为显卡选型
+- Novita AI 点评（2026）：价格、模型 API 与延迟
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个按量付费的平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox。GLM 5.3 Flash 标价为每 100 万输入 token $0.15、输出 $0.5。据 Novita 称，费用不可退还，另列有例外。PromptQuorum 的评估总体给出 7.5/10，基于官方页面和文档，而非实测。
+- 模型 API、Dedicated Endpoints 与 Agent Sandbox
+- 按量付费的平台，提供按 token 计费的模型 API 目录、按 GPU 秒计费的 Dedicated Endpoints 和按秒计费的 Agent Sandbox。
+- Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간
+- Novita AI 리뷰 2026: 가격과 API, 지연 시간
+- Novita AI는 사용한 만큼 내는 종량제 플랫폼입니다. Novita 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 하나의 계정에서 세 가지 제품을 제공합니다. 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox입니다. 이 리뷰는 [Novita AI 공식 가격 페이지](https://novita.ai/pricing), 과금·사용량 제한·변경 이력 문서와 이용약관을 읽고, 독립적인 지연 시간 출처를 더해, 모델
+- Novita AI 리뷰 2026: 토큰 단위 모델 API 요금, 엔드포인트·샌드박스 과금, 지연 시간 데이터, Together AI·Fireworks와의 비교. 직접 테스트하지 않았습니다.
+- Novita AI(2026): 가격 페이지에서 GLM 5.3 Flash는 100만 토큰당 입력 $0.15, 출력 $0.5로 표시됩니다. 엔드포인트, 샌드박스 과금, 지연 시간, 환불, Together AI·Fireworks 비교.
+- 호스팅 모델 API, Dedicated Endpoints, 코드 샌드박스 중에서 고르는 개발자
+- **[공식 가격 페이지](https://novita.ai/pricing)에 따르면(2026년 12월 23일에 읽은 내용) Novita AI의 모델 API에서 GLM 5.3 Flash는 100만 토큰당 입력 $0.15, 출력 $0.5입니다.** PromptQuorum은 이 서비스를 테스트하지 않았습니다. 약관은 요금이 환불되지 않는다고 하며 예외를 정해 둡니다.
+- Novita AI는 무엇이고 누구에게 맞나요?
+- Novita AI 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox를 갖춘 개발자 플랫폼이며, 결제는 Stripe를 통한 미국 달러입니다. 하드웨어를 직접 운영하지 않고 OpenAI 호환 API 뒤에서 오픈 웨이트 모델을 쓰려는 팀에 맞습니다. 과금 FAQ는 암호화폐를 지원하지 않는다고 하고, 약관은 요금이 환불되지 않는다고 하되 예외를 둡니다. PromptQuo
+- 모델 API: GLM 5.3 Flash는 100만 입력/출력 토큰당 $0.15 / $0.5(2026년 12월 23일에 읽은 내용)
+- Dedicated Endpoints: GPU 초 단위. RUNNING 상태에서는 요청이 없어도 과금(Novita 문서)
+- Agent Sandbox: vCPU 초당 $0.0000098, GiB 초당 $0.0000032(Novita 문서)
+- 결제: Stripe. "Cryptocurrency payments are not supported"(Novita FAQ)
+- 환불: 약관은 "All fees are non-refundable"이라 하며 예외를 둡니다
+- 모델 API와 Together AI·Fireworks 비교
+- Novita AI는 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 종량제 플랫폼이며, GLM 5.3 Flash는 100만 입력 토큰당 $0.15로 표시됩니다.
+- Novita AI를 창구가 세 개인 AI 컴퓨팅 가게라고 생각해 보세요. 첫 번째 창구에서는 완성된 모델의 답변을 말의 양만큼 삽니다. 두 번째 창구에서는 모델 전용 그래픽카드를 초 단위로 빌립니다. 세 번째 창구에서는 코드에 격리된 작은 컴퓨터를 초 단위로 내줍니다. 대부분의 사람에게는 첫 번째 창구만 필요합니다.
+- 빠른 판단 가이드입니다. Novita 자체 페이지(2026년 12월 23일에 읽은 내용)를 바탕으로 한 PromptQuorum의 평가는, API를 먼저 쓰려는 팀에는 잘 맞고 가입 전에 환불 가능한 잔액이나 공개된 GPU별 요금이 필요한 분에게는 덜 맞는다는 것입니다.
+- 토큰 단위로 과금되는 OpenAI 호환 API 뒤의 오픈 웨이트 모델을 원하는 경우
+- 이미 LlamaIndex를 쓰고 있고 문서화된 Novita 연동을 원하는 경우
+- CPU와 메모리 초 단위로 과금되는 격리된 코드 샌드박스를 원하는 경우
+- 자체 모델용 Dedicated Endpoint가 필요하고, RUNNING 상태의 배포는 요청이 없어도 과금된다는 점(Novita 문서 기준)을 받아들이는 경우
+- **Novita AI를 피해야 하는 경우:**
+- 암호화폐로 결제해야 하는 경우(과금 FAQ는 지원하지 않는다고 함)
+- 환불 가능한 선불 잔액이 필요한 경우(약관은 "All fees are non-refundable"이라 하며 예외를 둠)
+- 민감한 데이터를 서드파티 모델에 보내야 하는 경우: Novita에 따르면 데이터 보존 제로 정책은 Novita가 호스팅하는 모델에만 적용됩니다
+- 가장 저렴한 순수 GPU 시간당 요금이 필요한 경우: PromptQuorum은 Novita의 GPU 요금을 읽지 못했으므로 먼저 [Runpod 리뷰](/ko/power-local-llm/runpod-review)에서 마켓플레이스를 비교하세요
+- **Novita AI의 공식 페이지와 문서(2026년 12월 23일에 읽은 내용)를 바탕으로 한 PromptQuorum의 평가입니다. 직접 해 본 실험실 테스트가 아닙니다.** 점수는 호스팅된 오픈 모델과 선택적 전용 용량을 원하는 개발자에 대한 적합도를 반영합니다.
+- 읽은 3개 모델은 Together AI·Fireworks와 동일
+- API 키와 모델 이름. LlamaIndex 절차 있음
+- API, 엔드포인트, 샌드박스. GPU 요금은 읽지 못함
+- 각 점수는 공식 페이지에서 도출한 PromptQuorum의 평가이며("이 리뷰를 만든 방법" 참조), PromptQuorum이 플랫폼에서 워크로드를 실행한 결과가 아닙니다. "종합"은 편집상의 가중치이며 산술 평균이 아닙니다.
+- Novita의 가격 페이지와 문서(2026년 12월 23일에 읽은 내용)에는 모델 API, Dedicated Endpoints, Agent Sandbox가 나옵니다. PromptQuorum은 GPU 인스턴스나 Serverless GPU의 유효한 제품 페이지를 찾지 못했습니다(예전 /gpus, /serverless 페이지는 "Page not found"였습니다)
+- 모델 API 정가(100만 입력/출력 토큰당): GLM 5.3 Flash $0.15 / $0.5, DeepSeek V4.1 Flash $0.3 / $1.2, Kimi K3.1 Pro $2 / $10
+- 이 세 모델은 Together AI와 Fireworks도 각자의 페이지에서 같은 요금으로 표시합니다. 할인이 아니라 동일한 수준입니다
+- Agent Sandbox는 vCPU 초당 $0.0000098, GiB 초당 $0.0000032입니다. Dedicated Endpoints는 GPU 초 단위로 과금되며 RUNNING 상태에서는 요청이 없어도 과금됩니다(Novita 문서)
+- Novita의 FAQ는 암호화폐를 지원하지 않는다고 하고, 약관은 요금이 환불되지 않는다고 하되 예외를 둡니다
+- Novita의 변경 이력에는 2026년 12월 22일과 31일의 모델 종료, 그리고 조사가 계속되고 있는 2026년 12월 8일자 보안 공지가 있습니다
+- **모델 API가 목적이라면 Novita AI를 고려할 만합니다. 토큰 단위 요금으로 OpenAI 호환 인터페이스 뒤의 오픈 웨이트 모델을 쓸 수 있습니다.** 2026년 12월 23일에 읽은 가격 페이지에서 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash의 정가는 Novita, Together AI, Fireworks에서 같습니다. 따라서 Novita를 고를 이유는 더 낮은 정가가 아니라 모델 카탈로그, 도구, 과금 규칙에 있습니다.\n\n**운영 데이터를 보내기 전에 약관과 변경 이력을 
+- **Novita AI의 가격 페이지와 문서(2026년 12월 23일에 읽은 내용)에 따르면 하나의 계정에서 세 가지 제품을 제공합니다. 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox입니다.**
+- **모델 API:** 서버리스이며 토큰 단위 과금이고 OpenAI와 호환됩니다. PromptQuorum이 읽은 시점에 공개 모델 엔드포인트에는 43개 항목이 있었고, 임베딩과 검색 API는 요청 단위로 요금이 매겨집니다.
+- **Dedicated Endpoints:** 문서에 따르면 과금은 GPU 수 x 실행 초 x 단가입니다. DEPLOYING 중 GPU가 할당된 뒤 시작되어 SLEEPING 또는 TERMINATED에서 멈춥니다. 0으로 축소하려면 Min Replicas를 0으로 하고 축소 지연을 300초 이상으로 해야 하며, 콜드 스타트는 보통 약 5분이고 생성 후에는 GPU 종류를 바꿀 수 없습니다. 문서에는 vLLM과 SGLang 엔진이 언급됩니다.
+- **Agent Sandbox:** vCPU 1~8개와 메모리 1~8 GiB의 격리 환경입니다. Novita의 변경 이력에 따르면 2027년 1월 9일부터 새 샌드박스는 기본으로 보안 접속과 비공개 포트 매핑을 사용합니다.
+- **GPU 인스턴스:** GPU 인스턴스 요금 문서(최종 수정 2026년 12월 1일)는 아직 온라인에 있지만 문서 탐색 메뉴에는 없습니다. PromptQuorum은 GPU 인스턴스나 Serverless GPU가 지금도 판매되는지 확인하지 못했습니다.
+- **LlamaIndex:** [공식 LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex)는 Model Library에서 모델 이름을 복사하고, 플랫폼 설정에서 API 키를 만든 뒤 `NovitaAI` 클래스를 사용하도록 안내합니다. `llama-index-llms-novita` 패키지는 PyPI에서 0.5.0 버전이었습니다(2026년 11월 14일 업로드).
+- **배치 추론:** 가격 페이지는 지원되는 모델의 입력·출력 토큰에 대해 도입 기간 50% 할인이 있다고 설명합니다.
+- **모델 API 요금은 공개되어 있습니다. Dedicated Endpoints의 GPU별 시간당 요금은 찾은 페이지에서 읽지 못했으므로 여기에 적지 않습니다.** 모든 금액은 [공식 가격 페이지](https://novita.ai/pricing)(2026년 12월 23일에 읽은 내용)의 100만 토큰당 미국 달러입니다. 이 페이지에는 캐시 읽기 요금도 나옵니다.
+- **토큰 계산 예시(정가를 바탕으로 PromptQuorum이 계산):** 입력 1,000토큰, 출력 300토큰인 요청 20,000건은 입력 2,000만 토큰, 출력 600만 토큰입니다. GLM 5.3 Flash에서는 $3.00 + $3.00 = $6.00, Kimi K3.1 Pro에서는 $40 + $60 = $100입니다. 캐시 할인과 배치 할인은 포함하지 않았습니다.
+- **Agent Sandbox(문서, 2026년 12월 23일에 읽은 내용):** vCPU 초당 $0.0000098(시간당 $0.03528), GiB 초당 $0.0000032(시간당 $0.01152)입니다. 2 vCPU, 4 GiB 샌드박스를 600초 실행하면 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944, 시간당으로는 $0.11664입니다. 디스크는 현재 무료이며 템플릿과 스냅샷은 60 GiB 무료 용량을 함께 쓰고, 초과분은 GiB당 시간당 $0.00009입니다.
+- **Dedicated Endpoints:** RUNNING 상태에서는 요청이 없어도 GPU 초 단위로 과금됩니다. GPU 요금은 페이지 본문에 없고 문서는 가격 페이지와 콘솔을 안내하므로, 배포 전에 사용할 GPU의 요금을 확인하세요.
+- **실패한 요청(문서):** HTTP 400, 401, 403, 429, 500, 503, 504 응답은 과금되지 않고, 499는 실제 사용한 토큰만큼 과금됩니다.
+- **이전 GPU 인스턴스 문서:** 컨테이너 디스크는 처음 60 GB 무료, 이후 GB당 하루 $0.005이고, 볼륨 디스크는 GB당 하루 $0.005, 네트워크 볼륨은 GB당 하루 $0.002입니다. GPU 인스턴스가 아직 제공되는지는 확인하지 못했습니다.
+- **결제:** Stripe가 처리합니다. 결제 문서에 따르면 수동 충전은 $10를 넘어야 하며 자동 충전 옵션도 있습니다.
+- 가격은 자주 바뀝니다. 모든 숫자를 한 시점의 기록으로 보고 최신 페이지에서 확인하세요.
+- 모델 API와 Together AI·Fireworks 비교
+- **2026년 12월 23일에 읽은 가격 페이지에서 Novita AI, Together AI, Fireworks는 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash에 같은 요금을 표시합니다.** 이 비교는 정가만 다루며 PromptQuorum이 측정하지 않은 지연 시간, 품질, 제한은 포함하지 않습니다. 100만 입력/출력 토큰당 미국 달러입니다.
+- 출처: [Novita 가격 페이지](https://novita.ai/pricing), [Together AI 가격](https://www.together.ai/pricing), [Fireworks 가격](https://fireworks.ai/pricing)의 Standard 등급.
+- Fireworks는 DeepSeek V4.1 Flash 1214 빌드를 100만 토큰당 $0.15 / $0.60으로 표시하고, Novita는 자사 1214 빌드를 $0.3 / $1.2로 표시합니다. PromptQuorum은 두 빌드가 같은지 확인하지 않았고 Together AI의 해당 행은 해석이 모호해 제외했습니다.
+- GPT OSS 120B는 PromptQuorum이 읽은 시점에 Novita의 가격 페이지에 없었습니다. Fireworks는 $0.15 / $0.60으로 표시합니다.
+- 요금과 등급은 바뀌므로 비교하기 전에 각 업체의 최신 페이지를 확인하세요.
+- **Novita는 지연 시간 표를 공개하지 않으며, 콘솔에서 본인의 수치를 볼 수 있습니다. 독립 사이트 한 곳이 Novita 모델 25개를 추적합니다.** 로컬 AI를 쓰는 분에게 Novita는 내 카드에 들어가지 않는 모델을 실행하는 방법입니다. PromptQuorum의 [DeepSeek-R1 증류 모델 VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)는 Q4_K_M에서 32B 증류 모델을 약 20.5 GB, 70B를 약 44 GB로 보며, 그래서 큰 모델은 AP
+- **내 지연 시간:** Novita의 LLM Metrics 문서(최종 수정 2026년 11월 27일)에 따르면 콘솔에는 최근 14일의 분당 요청 수와 토큰 수, 429 횟수, 첫 토큰까지의 시간 P50 / P95(스트리밍만), 엔드투엔드 지연 시간 P50 / P99, 토큰 처리량이 표시됩니다.
+- **독립 수치:** [Artificial Analysis](https://artificialanalysis.ai/ko/providers/novita)는 Novita 모델 25개를 추적하며 최근 5일의 엔드포인트 실행을 평균합니다. PromptQuorum이 2026년 12월 23일에 읽은 시점에 첫 답변 토큰까지 가장 짧은 시간은 GLM-5.1(추론 없음)의 1.58초였고, 많은 추론 모델은 25~65초였습니다. 제3자의 수치이며 PromptQuorum의 측정이 아니고, 지역과 부하에 따라 달라집니다.
+- **모델이 내 카드에 들어가는 경우:** 로컬에서 실행하세요. [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참조하세요.
+- **들어가지 않는 경우:** Pod를 시간 단위로 빌리는 대신 모델 API로 토큰 단위로 호출하세요.
+- **자체 가중치:** Dedicated Endpoint로 실행할 수 있지만, 보통 약 5분인 콜드 스타트와 RUNNING 상태의 과금은 트래픽이 불규칙할 때 중요합니다.
+- **Novita AI 제품과 흔한 작업의 대응을, 적합도가 높은 순서로 정리했습니다(PromptQuorum의 평가).**
+- **적합도 높음:** OpenAI 호환 클라이언트와 토큰 과금으로 오픈 웨이트 모델 기반 앱을 시제품으로 만드는 경우.
+- **적합도 높음:** 모델이 생성한 코드를 초 단위로 과금되는 격리된 Agent Sandbox 환경에서 실행하는 경우.
+- **적합도 양호:** 문서화된 `NovitaAI` 클래스를 쓰는 LlamaIndex RAG 파이프라인. Novita의 변경 이력은 임베딩 모델 BGE-M3(100만 토큰당 $0.01로 표시)가 2026년 12월 31일에 대체 모델 없이 종료된다고 하므로 다른 임베딩 모델을 고르세요.
+- **적합도 낮음:** 공개된 고정 시간당 요금이 필요한 장시간 학습. 먼저 최신 GPU 요금을 확인하거나, 자체 호스팅 서빙 옵션은 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참조하세요.
+- **적합하지 않음:** 암호화폐 결제, 돌려받을 수 있는 선불금, 서드파티 모델에서의 데이터 보존 제로가 필요한 워크로드.
+- **Novita AI의 문서, 변경 이력, 약관(2026년 12월 23일에 읽은 내용)에 나온 사실을 표기된 그대로 인용했습니다. PromptQuorum이 직접 테스트하거나 독립적으로 검증한 것은 아닙니다.**
+- **과금 모델:** 미국 달러, 종량제. 모델 API는 토큰 단위, 엔드포인트는 GPU 초 단위, 샌드박스는 CPU와 메모리 초 단위입니다.
+- **결제:** 모든 결제는 Stripe가 처리합니다. 카드를 받으며 FAQ는 "Cryptocurrency payments are not supported."(암호화폐 결제는 지원하지 않음)라고 밝힙니다.
+- **환불:** FAQ는 "Refunds are generally not available"(환불은 일반적으로 불가)이라고 합니다. 약관(제8조)은 "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations."라고 합니다. Novita AI에 기인한 것으로 확인된 서비스 중단이나 기술적 장애, 중복 또는 잘못된 청구를 낳은 과금 오류, 관련 법령이 요
+- **데이터 처리:** 약관(제10.2조)은 Novita가 기본적으로 Content를 자체 모델 학습에 쓰지 않는다고 하며, "Zero Data Retention" 정책은 "Novita-Hosted Models"에만 적용되고 "Third-Party APIs"에는 적용되지 않는다고 설명합니다. 제6.4조는 서드파티 모델 제공자가 각자의 약관에 따라 입력과 출력을 기록, 보관, 검토하거나 학습을 포함해 사용할 수 있다고 합니다. 개인정보 처리방침(2026년 5월 13일자)은 고객을 대신해 처리하는 고객 콘텐츠에는 적용되지 않는다고 합니다
+- **보안 공지:** Novita의 2026년 12월 8일자 변경 이력 항목은, 독립 연구자가 2026년 10월 6일 Novita AI를 통해 보낸 GLM-5 요청에 포함된 테스트용 AWS 키가 이후 제3자에게 접근되었다고 말했다고 전합니다. Novita는 접근 통제를 강화하고 내부 자격 증명을 교체했으며 요청 처리 경로를 검토했다고 하고, "Our investigation is ongoing"이라고 적었으며, 최근 요청에 포함된 자격 증명을 교체하도록 권고합니다.
+- **종료:** 변경 이력에는 2026년 12월 22일에 종료되는 모델 1개와, 2026년 12월 31일에 종료되는 Kimi K2 시리즈 및 구형 모델 10개가 있으며 대부분 대체 모델이 명시됩니다. 읽은 시점에 가격 페이지에는 그중 일부가 아직 나와 있었습니다.
+- **사용량 제한:** 문서에 따르면 계정은 최근 3개 달력 월의 월별 충전액에 따라 T1~T5 등급으로 나뉩니다(T1은 $50 이하, T5는 적어도 한 달에 $10,000 이상). 구체적인 제한 수치는 읽지 못해 적지 않습니다.
+- **회사:** 약관에는 법인명도 주소도 없으며 델라웨어주 법과 델라웨어주 윌밍턴의 법원이 명시되어 있습니다. 개인정보 처리방침에는 지원용 이메일 주소가 있고, PromptQuorum은 읽은 페이지에서 운영 회사를 확인하지 못했습니다.
+- **계정 잔액:** 샌드박스 문서에 따르면 잔액이 연체되면 새 샌드박스를 시작할 수 없고 실행 중인 것도 종료됩니다. 가입 시 수상한 활동이 있으면 가입 크레딧 바우처가 취소될 수 있습니다.
+- **폭넓은 API 카탈로그와 공개된 샌드박스 요금이 강점이고, 약점은 GPU 요금, 환불, 서드파티 데이터 처리입니다.**
+- 읽은 3개 모델에서 Together AI·Fireworks와 같은 정가
+- OpenAI 호환 API와 문서화된 LlamaIndex 연동
+- 계산 근거를 확인할 수 있는 초 단위 샌드박스 요금 공개
+- 날짜가 적힌 종료·보안 공지가 있는 변경 이력
+- 엔드포인트의 GPU별 요금을 찾은 페이지에서 읽지 못함
+- 데이터 보존 제로는 Novita가 호스팅하는 모델에만 적용
+- **소액 충전과 모델 API로 시작하고, 최신 요금을 확인한 뒤에 엔드포인트나 샌드박스를 추가하세요.** 링크는 Novita AI의 공식 페이지로 연결됩니다.
+- Model Library에서 모델을 고르고 이름을 복사한 뒤, 종료 목록에 없는지 확인합니다.
+- Stripe로 소액을 충전하고(수동 충전은 $10 초과) 테스트 호출을 실행합니다.
+- Dedicated Endpoints는 사용할 GPU의 최신 요금을 확인하고, 배포 전에 Min Replicas와 축소 지연을 설정합니다.
+- **어떤 대안이 맞는지는 API를 원하는지, 빌린 Pod를 원하는지, 자체 하드웨어를 원하는지에 따라 달라집니다.**
+- **P2P GPU 마켓플레이스 →** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).
+- **다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.
+- **API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).
+- **대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).
+- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
+- **이 리뷰는 직접 해 본 테스트가 아닙니다. PromptQuorum은 Novita AI에서 워크로드를 실행하지 않았습니다.** 2026년 12월 23일에 읽은 공식 페이지와 문서에, 독립적인 지연 시간 출처 하나를 더해 작성했습니다.
+- **공식(2026년 12월 23일에 읽은 내용):** [가격 페이지](https://novita.ai/pricing), [과금 FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex), Dedicated Endpoints·샌드박스 요금·LLM 과금·사용량 제한·메트릭·배치 추론·변경 이력 문서, [이용약관](https://novita.ai/legal/terms-of-service), [개인정보 처리방침](http
+- **미확인:** GPU별 시간당 요금, GPU 인스턴스와 Serverless GPU가 지금도 제공되는지, 구체적인 사용량 제한 수치, 가동률, 실제 데이터 보존. 예전 GPU·Serverless 제품 페이지는 "Page not found"였습니다.
+- **제3자:** 지연 시간은 [Artificial Analysis](https://artificialanalysis.ai/ko/providers/novita), 비교에는 Together AI와 Fireworks의 가격 페이지를 사용했으며 모두 같은 날 읽었습니다.
+- **PromptQuorum의 평가:** 스코어카드, 적합도 등급, 권고는 이러한 출처에 기반한 편집상의 판단입니다.
+- **한국어 자료:** Novita의 [문서](https://docs.novita.ai/)에는 한국어 버전이 없었고 한국어 경로는 404를 반환했습니다. Novita 블로그에는 [한국어 버전](https://blogs.novita.ai/ko/)이 있으나 이 리뷰의 근거는 영어 공식 문서입니다. 한국어로 된 독립 리뷰는 찾지 못했습니다.
+- Novita AI는 무엇이고 어떤 회사가 운영하나요?
+- Novita AI 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 개발자 플랫폼입니다. 약관에는 법인명도 주소도 없고 델라웨어주 법이 명시되어 있어, PromptQuorum은 읽은 페이지에서 운영 회사를 확인하지 못했습니다.
+- 2026년 12월 23일에 읽은 공식 가격 페이지에서 GLM 5.3 Flash는 입력 100만 토큰당 $0.15, 출력 100만 토큰당 $0.5이고, DeepSeek V4.1 Flash는 $0.3 / $1.2, Kimi K3.1 Pro는 $2 / $10입니다. 가격은 바뀌므로 최신 페이지에서 확인하세요.
+- Novita AI API는 얼마나 빠르고 지연 시간은 어떤가요?
+- Novita는 지연 시간 표를 공개하지 않습니다. 콘솔에는 최근 14일의 첫 토큰까지의 시간(P50 / P95)과 엔드투엔드 지연 시간이 표시됩니다. 독립 사이트 Artificial Analysis는 2026년 12월 23일에 읽은 시점에 GLM-5.1(추론 없음)의 첫 답변 토큰까지 1.58초, 많은 추론 모델은 25~65초로 표시했습니다. 제3자의 평균값이며 PromptQuorum의 측정이 아닙니다.
+- Novita AI의 사용량 제한은 어떻게 되나요?
+- Novita 문서에 따르면 제한은 최근 3개 달력 월의 월별 충전액으로 정해지는 T1~T5 등급에 따라 달라집니다. PromptQuorum이 페이지를 읽은 시점에는 구체적인 수치를 읽지 못해 적지 않습니다. 콘솔에는 429 횟수가 표시되며 429 응답은 과금되지 않습니다.
+- Novita AI Dedicated Endpoints는 어떻게 과금되나요?
+- 문서에 따르면 과금은 GPU 수 x 실행 초 x 단가입니다. DEPLOYING 중 GPU가 할당된 뒤 시작되어 SLEEPING 또는 TERMINATED에서 멈추며, RUNNING 상태의 배포는 요청이 없어도 과금됩니다. 0으로 축소하려면 Min Replicas를 0으로 하고 300초 이상의 지연이 필요하며, 콜드 스타트는 보통 약 5분입니다.
+- Novita AI Agent Sandbox는 어떻게 과금되나요?
+- Novita의 샌드박스 요금 문서는 vCPU 초당 $0.0000098, GiB 초당 $0.0000032로 안내하므로 2 vCPU, 4 GiB 샌드박스는 시간당 $0.11664입니다(PromptQuorum의 계산). 디스크는 현재 공유 60 GiB 용량 안에서 무료이며, 일시 중지되거나 중지된 샌드박스는 CPU와 메모리 과금이 멈춥니다.
+- Novita AI는 지금도 GPU 인스턴스와 Serverless GPU를 제공하나요?
+- PromptQuorum은 확인하지 못했습니다. Novita의 현재 가격 페이지에는 Serverless(모델 API), Dedicated, Agent Sandbox 탭이 있고, 예전 /gpus와 /serverless 페이지는 "Page not found"였으며, GPU 인스턴스 요금 문서는 여전히 온라인에 있습니다. 두 제품 중 어느 쪽으로든 계획을 세우기 전에 Novita 지원팀에 문의하세요.
+- Novita AI는 LlamaIndex와 함께 쓸 수 있나요?
+- 공식 가이드에 따르면 가능합니다. Model Library에서 모델 이름을 복사하고, 플랫폼 설정에서 API 키를 만든 뒤, LlamaIndex를 설치하고 NovitaAI 클래스를 사용합니다. llama-index-llms-novita 패키지는 PyPI에서 0.5.0 버전이었고 2026년 11월 14일에 업로드되었습니다.
+- Novita AI에 암호화폐로 결제할 수 있나요? 요금은 환불되나요?
+- 과금 FAQ는 암호화폐 결제를 지원하지 않는다고 하며 결제는 Stripe를 통해 처리됩니다. 약관은 "All fees are non-refundable"이라 하되, Novita AI에 기인한 것으로 확인된 서비스 중단, 과금 오류, 법령상 요구가 있는 경우에는 예외가 적용될 수 있고 30일 이내에 지원팀에 요청한다고 합니다.
+- Novita AI는 Together AI나 Fireworks보다 저렴한가요?
+- PromptQuorum이 비교한 세 모델에서는 그렇지 않습니다. 2026년 12월 23일에 읽은 페이지에서 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash는 세 업체 모두 같은 요금이었습니다. 정가만 비교한 것이며 속도나 품질은 포함하지 않습니다.
+- Novita AI에서 내 데이터는 비공개로 유지되나요? 해결되지 않은 보안 공지가 있나요?
+- Novita의 약관에 따르면 기본적으로 Content를 자체 모델 학습에 쓰지 않으며 데이터 보존 제로 정책은 Novita가 호스팅하는 모델에만 적용됩니다. 서드파티 모델 제공자는 각자의 약관에 따라 입력을 기록하고 사용할 수 있습니다. 2026년 12월 8일자 변경 이력에 보안 공지가 있으며 조사가 계속되고 있다고 밝힙니다.
+- [최고의 클라우드 GPU 제공업체(2026)](/ko/power-local-llm/best-cloud-gpu-providers): 이 리뷰가 속한 종합 가이드
+- [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis): API가 유리한 경우
+- [최고의 LLM API 게이트웨이(2026)](/ko/local-llms/best-llm-api-gateway-2026): 업체 간 라우팅
+- Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간
+- Novita AI는 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 종량제 플랫폼입니다. GLM 5.3 Flash는 100만 입력 토큰당 $0.15, 출력 토큰당 $0.5로 표시됩니다. Novita에 따르면 요금은 환불되지 않으며 예외가 있습니다. PromptQuorum의 평가는 종합 7.5/10이며 공식 페이지와 문서에 근거한 것이고 직접 테스트가 아닙니다.
+- 모델 API, Dedicated Endpoints, Agent Sandbox
+- 토큰 단위 모델 API 카탈로그, GPU 초 단위로 과금되는 Dedicated Endpoints, 초 단위로 과금되는 Agent Sandbox를 갖춘 종량제 플랫폼.
+- Resenha da Novita AI (2026): preços, API de modelos e latência
+- Resenha da Novita AI 2026: preços, API e latência
+- A Novita AI é uma plataforma de pagamento por uso. Segundo as próprias páginas dela (lidas em 23 de dezembro de 2026), ela reúne em uma só conta três produtos: APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox, cobrado por segundo de CPU e memória. E
+- Resenha da Novita AI 2026: preços da API de modelos por token, cobrança de endpoints e sandbox, dados de latência e comparação com Together AI e Fireworks.
+- Novita AI (2026): GLM 5.3 Flash consta a US$ 0,15 / US$ 0,5 por 1M de tokens na página de preços. Endpoints, cobrança do sandbox, latência, reembolsos e comparação com Together AI e Fireworks.
+- Desenvolvedores que escolhem entre uma API de modelos hospedada, Dedicated Endpoints e sandboxes de código
+- **Segundo a [página de preços](https://novita.ai/pricing), lida em 23 de dezembro de 2026, a Novita AI lista GLM 5.3 Flash a US$ 0,15 de entrada e US$ 0,5 de saída por 1M de tokens.** A PromptQuorum não testou. Segundo os termos, tarifas não são reembolsáveis, com exceções.
+- Segundo as páginas da Novita AI (lidas em 23 de dezembro de 2026), é uma plataforma para desenvolvedores com APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox, cobrado por segundo de CPU e memória, tudo em dólares americanos via Stripe. Serve para eq
+- API de modelos: GLM 5.3 Flash US$ 0,15 / US$ 0,5 por 1M de tokens de entrada / saída (lido em 23 de dezembro de 2026)
+- Dedicated Endpoints: por segundo de GPU, cobrados em estado RUNNING mesmo sem requisições (doc da Novita)
+- Agent Sandbox: US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo (doc da Novita)
+- Pagamentos: Stripe; «Cryptocurrency payments are not supported» (FAQ da Novita)
+- Reembolsos: os termos dizem «All fees are non-refundable», com exceções listadas
+- API de modelos frente a Together AI e Fireworks
+- Latência e adequação a LLMs locais
+- Como esta resenha foi feita
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma de pagamento por uso com API de modelos por token, Dedicated Endpoints e Agent Sandbox, com o GLM 5.3 Flash listado a US$ 0,15 por 1M de tokens de entrada.
+- Imagine a Novita AI como uma loja de computação de IA com três balcões. No primeiro você compra respostas de modelos prontos, por quantidade de palavras. No segundo você aluga para um modelo uma placa de vídeo própria, por segundo. No terceiro o seu código ganha um pequeno computador isolado, também
+- Guia rápido de decisão. Avaliação da PromptQuorum com base nas páginas da Novita (lidas em 23 de dezembro de 2026): serve bem para equipes que começam pela API e menos para quem precisa de saldo reembolsável ou de tarifas por GPU publicadas antes de se cadastrar.
+- Você quer modelos open-weight atrás de uma API compatível com a OpenAI, cobrada por token
+- Você quer sandboxes de código isolados, cobrados por segundo de CPU e memória
+- Você precisa de um Dedicated Endpoint para o seu próprio modelo e aceita que uma implantação em estado RUNNING seja cobrada mesmo sem requisições (segundo a doc da Novita)
+- Você precisa pagar em criptomoeda (o FAQ de cobrança diz que não é aceita)
+- Você precisa de saldo pré-pago reembolsável (os termos dizem «All fees are non-refundable», com exceções listadas)
+- Você teria de enviar dados sensíveis a modelos de terceiros: segundo a Novita, a política de retenção zero de dados vale só para os modelos hospedados por ela
+- Você precisa da hora de GPU mais barata: a PromptQuorum não conseguiu ler as tarifas de GPU da Novita, então compare antes um marketplace na [resenha da Runpod](/pt/power-local-llm/runpod-review)
+- **Avaliação da PromptQuorum, com base nas páginas oficiais e na documentação da Novita AI lidas em 23 de dezembro de 2026. Não é um teste prático de laboratório.** As pontuações refletem a adequação para desenvolvedores que querem modelos abertos hospedados e capacidade dedicada opcional.
+- Tarifas iguais às de Together AI e Fireworks (3 modelos)
+- Disponibilidade não verificada; só latência de terceiros
+- Chave de API e nome do modelo; guia do LlamaIndex
+- API, endpoints, sandbox; tarifas de GPU ilegíveis
+- Docs de cobrança, limites, descontinuações e mudanças
+- API sólida; leia antes termos e avisos
+- Cada pontuação é uma avaliação da PromptQuorum derivada de páginas oficiais (veja «Como esta resenha foi feita»), e não de cargas de trabalho executadas pela PromptQuorum na plataforma. «Geral» é uma ponderação editorial, não uma média aritmética.
+- A página de preços e a doc da Novita (lidas em 23 de dezembro de 2026) listam APIs de modelos, Dedicated Endpoints e Agent Sandbox; a PromptQuorum não encontrou páginas de produto ativas para instâncias de GPU ou GPUs Serverless (as antigas /gpus e /serverless mostravam «Page not found»)
+- Tarifas de lista da API por 1M de tokens de entrada / saída: GLM 5.3 Flash US$ 0,15 / US$ 0,5, DeepSeek V4.1 Flash US$ 0,3 / US$ 1,2, Kimi K3.1 Pro US$ 2 / US$ 10
+- Nesses três modelos, Together AI e Fireworks listam as mesmas tarifas nas próprias páginas: paridade, não desconto
+- O Agent Sandbox custa US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo; os Dedicated Endpoints são cobrados por segundo de GPU, inclusive em estado RUNNING sem requisições (doc da Novita)
+- O FAQ da Novita diz que criptomoedas não são aceitas; os termos dizem que as tarifas não são reembolsáveis, com exceções listadas
+- O registro de alterações da Novita lista descontinuações de modelos em 22 e 31 de dezembro de 2026 e um aviso de segurança de 8 de dezembro de 2026 cuja investigação segue em andamento
+- Veredito: para quem serve
+- **Use a Novita AI se o que você quer é a API de modelos: modelos open-weight com tarifas por token e interface compatível com a OpenAI.** Nas páginas de preços lidas em 23 de dezembro de 2026, GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash têm as mesmas tarifas de lista na Novita, na Together AI
+- **Uma conta, três produtos, segundo a página de preços e a doc da Novita AI (lidas em 23 de dezembro de 2026): APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox cobrado por segundo de CPU e memória.**
+- **APIs de modelos:** serverless, por token e compatíveis com a OpenAI. O endpoint público de modelos listava 43 entradas quando a PromptQuorum o leu; as APIs de embeddings e de busca são cobradas por requisição.
+- **Dedicated Endpoints:** segundo a doc, número de GPUs x segundos em execução x preço unitário. A cobrança começa após a alocação da GPU durante DEPLOYING e termina em SLEEPING ou TERMINATED. O scale-to-zero exige Min Replicas em 0 e um atraso de redução de pelo menos 300 segundos; a partida a frio 
+- **Agent Sandbox:** ambientes isolados com 1 a 8 vCPU e 1 a 8 GiB de memória. Segundo o registro de alterações da Novita, a partir de 9 de janeiro de 2027 os novos sandboxes usam por padrão acesso seguro e mapeamento de portas privado.
+- **Instâncias de GPU:** um documento de preços de instâncias de GPU (modificado pela última vez em 1 de dezembro de 2026) segue no ar, mas fora da navegação da doc. A PromptQuorum não conseguiu confirmar que instâncias de GPU ou GPUs Serverless ainda são vendidas.
+- **LlamaIndex:** o [guia oficial do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex) manda copiar um nome de modelo da Model Library, criar uma chave de API nas configurações da plataforma e usar a classe `NovitaAI`; o pacote `llama-index-llms-novita` estava na versão 0.5.0 no PyPI (enviad
+- **Inferência em lote:** a página de preços descreve um desconto introdutório de 50 % em tokens de entrada e saída para os modelos compatíveis.
+- **As tarifas da API de modelos são públicas; as tarifas por hora de cada GPU dos Dedicated Endpoints não puderam ser lidas nas páginas encontradas, por isso nenhuma é citada aqui.** Todos os valores são dólares americanos por 1M de tokens da [página oficial de preços](https://novita.ai/pricing), lid
+- **Exemplo de cálculo com tokens (aritmética da PromptQuorum a partir das tarifas de lista):** 20.000 requisições com 1.000 tokens de entrada e 300 de saída cada são 20M de tokens de entrada e 6M de saída. Com o GLM 5.3 Flash são US$ 3,00 + US$ 3,00 = US$ 6,00; com o Kimi K3.1 Pro, US$ 40 + US$ 60 = 
+- **Agent Sandbox (doc, lida em 23 de dezembro de 2026):** US$ 0,0000098 por vCPU-segundo (US$ 0,03528 por hora) e US$ 0,0000032 por GiB-segundo (US$ 0,01152 por hora). Um sandbox de 2 vCPU e 4 GiB em execução por 600 segundos custa 600 x (2 x 0,0000098 + 4 x 0,0000032) = US$ 0,01944, ou seja, US$ 0,1
+- **Dedicated Endpoints:** cobrados por segundo de GPU em estado RUNNING, inclusive sem requisições. A tarifa da GPU não está no texto da página; a doc remete à página de preços e ao console, então leia a tarifa da sua GPU exata antes de implantar.
+- **Requisições com falha (doc):** respostas HTTP 400, 401, 403, 429, 500, 503 e 504 não são cobradas; um 499 é cobrado pelos tokens realmente usados.
+- **Documento antigo de instâncias de GPU:** os primeiros 60 GB de disco de contêiner são gratuitos e depois custam US$ 0,005 por GB por dia; disco de volume US$ 0,005 por GB por dia; volume de rede US$ 0,002 por GB por dia. Não foi confirmado que as instâncias de GPU ainda são oferecidas.
+- **Pagamentos:** processados pela Stripe; segundo a doc de pagamentos, uma recarga manual deve ser maior que US$ 10 e existe recarga automática.
+- API de modelos frente a Together AI e Fireworks
+- **Nas páginas de preços lidas em 23 de dezembro de 2026, Novita AI, Together AI e Fireworks listam as mesmas tarifas para GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash.** A comparação cobre só preços de lista, não latência, qualidade nem limites, que a PromptQuorum não mediu. Dólares americanos
+- Fontes: a [página de preços da Novita](https://novita.ai/pricing), os [preços da Together AI](https://www.together.ai/pricing) e o nível Standard dos [preços da Fireworks](https://fireworks.ai/pricing).
+- A Fireworks lista uma versão DeepSeek V4.1 Flash 1214 a US$ 0,15 / US$ 0,60 por 1M de tokens, enquanto a Novita lista a sua versão 1214 a US$ 0,3 / US$ 1,2. A PromptQuorum não verificou se as duas versões são idênticas, e a linha da Together AI era ambígua, por isso foi omitida.
+- O GPT OSS 120B não estava na página de preços da Novita quando a PromptQuorum a leu; a Fireworks o lista a US$ 0,15 / US$ 0,60.
+- Tarifas e níveis mudam, então confirme a página atual de cada provedor antes de comparar.
+- Latência e adequação a LLMs locais
+- **A Novita não publica tabela de latência; o console dela mostra os seus próprios números, e um site independente acompanha 25 modelos da Novita.** Para quem usa IA local, a Novita é um jeito de executar modelos que não cabem na sua própria placa. A [folha de consulta de VRAM das destilações do Deep
+- **Sua própria latência:** segundo a doc de LLM Metrics da Novita (modificada pela última vez em 27 de novembro de 2026), o console mostra requisições e tokens por minuto, contagens de 429, tempo até o primeiro token P50 / P95 (só streaming), latência de ponta a ponta P50 / P99 e vazão de tokens dos 
+- **Números independentes:** o [Artificial Analysis](https://artificialanalysis.ai/pt/providers/novita) acompanha 25 modelos da Novita e faz a média de execuções de endpoints dos últimos 5 dias. Quando a PromptQuorum o leu em 23 de dezembro de 2026, o menor tempo até o primeiro token de resposta entre
+- **O modelo cabe na sua placa:** execute-o localmente; veja [quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm).
+- **O modelo não cabe:** chame-o pela API de modelos por token em vez de alugar um pod por hora.
+- **Pesos próprios:** um Dedicated Endpoint os executa, mas a partida a frio típica de 5 minutos e a cobrança em estado RUNNING pesam com tráfego irregular.
+- **Correspondências entre os produtos da Novita AI e tarefas comuns, de adequação forte a fraca (avaliação da PromptQuorum).**
+- **Adequação forte:** prototipar um app com modelos open-weight usando um cliente compatível com a OpenAI e cobrança por token.
+- **Adequação forte:** executar código gerado por modelo em ambientes isolados do Agent Sandbox, cobrados por segundo.
+- **Boa adequação:** pipelines de RAG no LlamaIndex com a classe documentada `NovitaAI`. O registro de alterações da Novita indica que o modelo de embeddings BGE-M3 (listado a US$ 0,01 por 1M de tokens) será descontinuado em 31 de dezembro de 2026 sem substituto, então escolha outro modelo de embeddin
+- **Adequação fraca:** treinamentos longos que exigem tarifa horária fixa publicada; confirme antes a tarifa atual da GPU ou veja a [explicação do vLLM](/pt/power-local-llm/vllm-explained) para opções de serviço auto-hospedado.
+- **Adequação ruim:** cargas que exigem pagamento em criptomoeda, dinheiro pré-pago recuperável ou nenhuma retenção de dados em modelos de terceiros.
+- **Fatos da documentação, do registro de alterações e dos termos da Novita AI, lidos em 23 de dezembro de 2026 e citados como constam. A PromptQuorum não os testou nem os verificou de forma independente.**
+- **Modelo de cobrança:** dólares americanos, pagamento por uso. A API de modelos é cobrada por token, os endpoints por segundo de GPU e os sandboxes por segundo de CPU e memória.
+- **Pagamentos:** todos os pagamentos são processados pela Stripe; cartões são aceitos e o FAQ diz: «Cryptocurrency payments are not supported.» (pagamentos em criptomoeda não são aceitos).
+- **Reembolsos:** o FAQ diz «Refunds are generally not available» (reembolsos geralmente não estão disponíveis). Os termos (seção 8) dizem: «All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.» Podem valer exceções pa
+- **Tratamento de dados:** os termos (seção 10.2) dizem que, por padrão, a Novita não usa o Content para treinar os próprios modelos, e descrevem uma política «Zero Data Retention» que vale apenas para os «Novita-Hosted Models», não para as «Third-Party APIs». A seção 6.4 diz que provedores de modelos
+- **Aviso de segurança:** a entrada do registro de alterações da Novita de 8 de dezembro de 2026 informa que um pesquisador independente disse que uma chave AWS de teste embutida em uma requisição GLM-5 enviada pela Novita AI em 6 de outubro de 2026 foi depois acessada por um terceiro. A Novita diz qu
+- **Descontinuações:** o registro lista um modelo descontinuado em 22 de dezembro de 2026 e a série Kimi K2 mais outros dez modelos antigos em 31 de dezembro de 2026, quase sempre com um substituto indicado. A página de preços ainda listava alguns deles quando foi lida.
+- **Limites de uso:** segundo a doc, as contas ficam em níveis de T1 a T5 conforme as recargas mensais dos últimos 3 meses-calendário (T1 até US$ 50, T5 a partir de US$ 10.000 em ao menos um mês). Os valores numéricos dos limites não puderam ser lidos, então nenhum é citado.
+- **Empresa:** os termos não nomeiam nenhuma entidade legal nem endereço e indicam a lei de Delaware, com tribunais em Wilmington (Delaware). A política de privacidade informa um e-mail de suporte; a PromptQuorum não conseguiu identificar a empresa operadora nas páginas lidas.
+- **Saldo da conta:** segundo a doc de sandboxes, um saldo em atraso impede novos sandboxes e encerra os que estão em execução. Vouchers de crédito de cadastro podem ser revogados em caso de atividade de cadastro suspeita.
+- **Um catálogo amplo de API com tarifas públicas de sandbox; as lacunas estão nas tarifas de GPU, nos reembolsos e no tratamento de dados com terceiros.**
+- Mesmas tarifas de lista da Together AI e da Fireworks em três modelos lidos
+- API compatível com a OpenAI e integração documentada com o LlamaIndex
+- Tarifas públicas de sandbox por segundo, com base de cálculo conferível
+- Registro de alterações com avisos datados de descontinuação e de segurança
+- Tarifas por GPU dos endpoints ilegíveis nas páginas encontradas
+- Tarifas não reembolsáveis, com exceções listadas
+- Sem pagamento em criptomoeda
+- A retenção zero de dados cobre só os modelos hospedados pela Novita
+- Aviso de segurança com investigação em andamento; os termos não nomeiam nenhuma entidade legal
+- **Comece com uma recarga pequena e a API de modelos, e só depois adicione endpoints ou sandboxes, quando tiver lido as tarifas atuais.** Os links levam às páginas oficiais da Novita AI.
+- Escolha um modelo na Model Library, copie o nome dele e confira que não está na lista de descontinuações.
+- Faça uma recarga pequena pela Stripe (mais de US$ 10 em recarga manual) e rode uma chamada de teste.
+- Para Dedicated Endpoints, leia a tarifa atual da sua GPU exata e defina Min Replicas e o atraso de redução antes de implantar.
+- **A alternativa certa depende de você querer uma API, um pod alugado ou o seu próprio hardware.**
+- **Pods alugados com tarifas publicadas →** [resenha da Runpod](/pt/power-local-llm/runpod-review).
+- **Marketplace de GPU entre pessoas →** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
+- **API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).
+- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
+- Como esta resenha foi feita
+- **Esta resenha não é um teste prático: a PromptQuorum não executou cargas de trabalho na Novita AI.** Ela se baseia em páginas oficiais e documentação lidas em 23 de dezembro de 2026, mais uma fonte independente de latência.
+- **Oficial, lido em 23 de dezembro de 2026:** [página de preços](https://novita.ai/pricing), [FAQ de cobrança](https://docs.novita.ai/pt-BR/guides/faq), [guia do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex), a doc sobre Dedicated Endpoints, preços de sandbox, cobrança de LLM, limites d
+- **Não verificado:** tarifas por hora de cada GPU, se instâncias de GPU e GPUs Serverless ainda são oferecidas, valores numéricos dos limites, disponibilidade e a retenção real de dados. As antigas páginas de produto de GPU e Serverless mostravam «Page not found».
+- **Fontes de terceiros:** o [Artificial Analysis](https://artificialanalysis.ai/pt/providers/novita) para a latência e as páginas de preços da Together AI e da Fireworks para a comparação, todas lidas no mesmo dia.
+- **Avaliação da PromptQuorum:** a pontuação, os níveis de adequação e as recomendações são julgamento editorial sobre essas fontes.
+- **Idioma da doc:** o menu da doc da Novita oferece inglês, espanhol, português (Brasil), francês, alemão, holandês e japonês. Esta resenha leu as páginas em inglês; existe uma versão da doc [em português](https://docs.novita.ai/pt-BR/guides/introduction).
+- O que é a Novita AI e quem está por trás dela?
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma para desenvolvedores com APIs de modelos por token, Dedicated Endpoints e Agent Sandbox. Os termos dela não nomeiam nenhuma entidade legal nem endereço e indicam a lei de Delaware; por isso a PromptQuorum não
+- Na página oficial de preços lida em 23 de dezembro de 2026, o GLM 5.3 Flash custa US$ 0,15 por 1M de tokens de entrada e US$ 0,5 por 1M de tokens de saída, o DeepSeek V4.1 Flash US$ 0,3 / US$ 1,2 e o Kimi K3.1 Pro US$ 2 / US$ 10. Os preços mudam, então confirme na página atual.
+- Qual a velocidade e a latência da API da Novita AI?
+- A Novita não publica tabela de latência. O console dela mostra o seu próprio tempo até o primeiro token (P50 / P95) e a latência de ponta a ponta dos últimos 14 dias. O site independente Artificial Analysis, lido em 23 de dezembro de 2026, indicava 1,58 segundo até o primeiro token de resposta para 
+- Quais são os limites de uso da Novita AI?
+- Segundo a doc da Novita, os limites dependem de um nível de T1 a T5, definido pelas recargas mensais dos últimos 3 meses-calendário. Os valores numéricos não puderam ser lidos quando a PromptQuorum consultou a página, então nenhum é citado. O console mostra as contagens de 429, e respostas 429 não s
+- Como os Dedicated Endpoints da Novita AI são cobrados?
+- Segundo a doc, a cobrança é número de GPUs x segundos em execução x preço unitário. Começa após a alocação da GPU durante DEPLOYING e termina em SLEEPING ou TERMINATED; uma implantação em estado RUNNING é cobrada mesmo sem requisições. O scale-to-zero precisa de Min Replicas em 0 e de um atraso de p
+- Como o Agent Sandbox da Novita AI é cobrado?
+- A doc de preços de sandbox da Novita indica US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo, de modo que um sandbox de 2 vCPU e 4 GiB custa US$ 0,11664 por hora (aritmética da PromptQuorum). O disco é gratuito por enquanto dentro de uma cota compartilhada de 60 GiB; sandboxes pausados
+- A Novita AI ainda oferece instâncias de GPU e GPUs Serverless?
+- A PromptQuorum não conseguiu confirmar. A página de preços atual da Novita mostra as abas Serverless (APIs de modelos), Dedicated e Agent Sandbox, as antigas /gpus e /serverless mostravam «Page not found», e um documento de preços de instâncias de GPU continua no ar. Pergunte ao suporte da Novita an
+- Sim, segundo o guia oficial: copie um nome de modelo da Model Library, crie uma chave de API nas configurações da plataforma, instale o LlamaIndex e use a classe NovitaAI. O pacote llama-index-llms-novita estava na versão 0.5.0 no PyPI, enviado em 14 de novembro de 2026.
+- Posso pagar a Novita AI com criptomoeda e as tarifas são reembolsáveis?
+- O FAQ de cobrança diz que pagamentos em criptomoeda não são aceitos; os pagamentos passam pela Stripe. Os termos dizem «All fees are non-refundable», com exceções que podem valer para uma interrupção verificada do serviço atribuível à Novita AI, erros de cobrança ou exigência legal, solicitadas ao s
+- Não nos três modelos que a PromptQuorum comparou. As páginas lidas em 23 de dezembro de 2026 listam GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash às mesmas tarifas nos três provedores. Isso compara só preços de lista, não velocidade nem qualidade.
+- Meus dados são privados na Novita AI e há avisos de segurança em aberto?
+- Segundo os termos da Novita, por padrão ela não usa o Content para treinar os próprios modelos e aplica a retenção zero de dados só aos modelos hospedados por ela; provedores de modelos de terceiros podem registrar e usar entradas conforme os próprios termos. O registro de alterações de 8 de dezembr
+- [Melhores provedores de GPU na nuvem (2026)](/pt/power-local-llm/best-cloud-gpu-providers): o guia a que esta resenha pertence
+- [Resenha da Runpod (2026)](/pt/power-local-llm/runpod-review): pods alugados e serverless
+- [Resenha da Vast.ai (2026)](/pt/power-local-llm/vast-ai-review): marketplace de GPU
+- [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis): quando uma API vence
+- [Melhores gateways de API de LLM (2026)](/pt/local-llms/best-llm-api-gateway-2026): rotear entre provedores
+- [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm): dimensionar a placa
+- Resenha da Novita AI (2026): preços, API de modelos e latência
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma de pagamento por uso com API de modelos por token, Dedicated Endpoints e Agent Sandbox. O GLM 5.3 Flash consta a US$ 0,15 por 1M de tokens de entrada e US$ 0,5 por 1M de tokens de saída. Segundo a Novita, as 
+- API de modelos, Dedicated Endpoints e Agent Sandbox
+- Plataforma de pagamento por uso com catálogo de API de modelos por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox cobrado por segundo.
+- مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة
+- مراجعة Novita AI 2026: الأسعار وواجهة API والتأخير
+- Novita AI منصة بنظام الدفع حسب الاستخدام. بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، تضم حسابًا واحدًا بثلاثة منتجات: واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة. تقرأ هذه المراجعة [صفحة الأسعار الرسمية لـ Novita AI](h
+- مراجعة Novita AI لعام 2026: أسعار واجهة API للنماذج لكل token، وفوترة Endpoints وSandbox، وبيانات زمن الاستجابة، ومقارنة مع Together AI وFireworks.
+- Novita AI (2026): تُدرج صفحة الأسعار GLM 5.3 Flash بسعر $0.15 / $0.5 لكل 1M token. الفوترة وزمن الاستجابة والاسترداد ومقارنة مع Together AI وFireworks.
+- مطورون يختارون بين واجهة API مستضافة وDedicated Endpoints وصناديق رمل للشيفرة
+- **بحسب [صفحة الأسعار الرسمية](https://novita.ai/pricing) (قُرئ في 23 ديسمبر 2026)، تُدرج Novita AI في واجهة API للنماذج نموذج GLM 5.3 Flash بسعر $0.15 للإدخال و$0.5 للإخراج لكل 1M token.** لم تختبر PromptQuorum الخدمة. وتنص شروطها على أن الرسوم غير قابلة للاسترداد مع استثناءات.
+- بحسب صفحات Novita AI الخاصة (قُرئ في 23 ديسمبر 2026)، هي منصة للمطورين تضم واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة، وكل ذلك بالدولار الأمريكي عبر Stripe. تناسب الفرق التي تريد نماذج open-weight خلف واجهة API متوافقة م
+- واجهة API للنماذج: GLM 5.3 Flash بسعر $0.15 / $0.5 لكل 1M token إدخال / إخراج (قُرئ في 23 ديسمبر 2026)
+- Dedicated Endpoints: بثانية GPU، وتُحاسَب في حالة RUNNING حتى دون طلبات (وثائق Novita)
+- Agent Sandbox: $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية (وثائق Novita)
+- الدفع: Stripe؛ "Cryptocurrency payments are not supported" (أسئلة Novita الشائعة)
+- الاسترداد: تنص الشروط على "All fees are non-refundable" مع استثناءات مذكورة
+- واجهة API مقابل Together AI وFireworks
+- زمن الاستجابة وملاءمة العمل مع LLM المحلية
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة بنظام الدفع حسب الاستخدام تضم واجهة API للنماذج لكل token وDedicated Endpoints وAgent Sandbox، ويُدرج GLM 5.3 Flash بسعر $0.15 لكل 1M token إدخال.
+- تخيّل Novita AI متجرًا للحوسبة الذكية بثلاثة شبابيك. في الأول تشتري إجابات نماذج جاهزة بحسب كمية الكلمات. في الثاني تستأجر لنموذجك بطاقة رسوميات خاصة بالثانية. في الثالث يحصل شيفرتك على حاسوب صغير معزول، بالثانية أيضًا. معظم الناس يحتاجون الشباك الأول فقط.
+- دليل قرار سريع. تقييم PromptQuorum استنادًا إلى صفحات Novita الخاصة (قُرئ في 23 ديسمبر 2026): مناسبة للفرق التي تبدأ بالـ API، وأقل مناسبة لمن يحتاج قبل التسجيل إلى رصيد قابل للاسترداد أو أسعار منشورة لكل GPU.
+- كنت تريد نماذج open-weight خلف واجهة API متوافقة مع OpenAI وتُحاسَب بالـ token
+- كنت تريد صناديق رمل معزولة للشيفرة تُحاسَب بثانية CPU والذاكرة
+- كنت تحتاج Dedicated Endpoint لنموذجك الخاص وتقبل أن يُحاسَب النشر في حالة RUNNING حتى دون طلبات (بحسب وثائق Novita)
+- كان عليك الدفع بالعملات المشفرة (ذكرت الأسئلة الشائعة للفوترة أنها غير مدعومة)
+- كنت تحتاج رصيدًا مسبق الدفع قابلًا للاسترداد (تنص الشروط على "All fees are non-refundable" مع استثناءات مذكورة)
+- كان عليك إرسال بيانات حساسة إلى نماذج طرف ثالث: بحسب Novita، تنطبق سياسة عدم الاحتفاظ بالبيانات على النماذج التي تستضيفها Novita فقط
+- كنت تحتاج أرخص ساعة GPU خام: لم تتمكن PromptQuorum من قراءة أسعار GPU لدى Novita، فقارن أولًا سوقًا في [مراجعة Runpod](/ar/power-local-llm/runpod-review)
+- **تقييم PromptQuorum استنادًا إلى صفحات Novita AI الرسمية ووثائقها (قُرئ في 23 ديسمبر 2026). هذا ليس اختبارًا مخبريًا عمليًا.** تعكس الدرجات الملاءمة للمطورين الذين يريدون نماذج مفتوحة مستضافة مع سعة مخصصة اختيارية.
+- مثل Together AI وFireworks في 3 نماذج قُرئت
+- لم تُتحقق نسبة التوفر؛ زمن استجابة من طرف ثالث فقط
+- مفتاح API واسم النموذج؛ خطوات LlamaIndex
+- API وEndpoints وSandbox؛ أسعار GPU غير مقروءة
+- وثائق الفوترة والحدود والإيقاف وسجل التغييرات
+- API متينة؛ اقرأ الشروط والإشعارات أولًا
+- كل درجة هي تقييم من PromptQuorum مستمد من صفحات رسمية (انظر "كيف أُعدّت هذه المراجعة")، وليست نتيجة تشغيل PromptQuorum لأحمال عمل على المنصة. "الإجمالي" ترجيح تحريري وليس متوسطًا حسابيًا.
+- تُدرج صفحة أسعار Novita ووثائقها (قُرئت في 23 ديسمبر 2026) واجهات API للنماذج وDedicated Endpoints وAgent Sandbox؛ ولم تجد PromptQuorum صفحات منتج فعالة لنُسخ GPU أو Serverless GPU (أظهرت الصفحتان القديمتان /gpus و/serverless "Page not found")
+- أسعار القائمة لواجهة API لكل 1M token إدخال / إخراج: GLM 5.3 Flash بسعر $0.15 / $0.5، وDeepSeek V4.1 Flash بسعر $0.3 / $1.2، وKimi K3.1 Pro بسعر $2 / $10
+- في هذه النماذج الثلاثة تُدرج Together AI وFireworks الأسعار نفسها في صفحاتها: تعادل وليس خصمًا
+- يكلّف Agent Sandbox $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية؛ وتُحاسَب Dedicated Endpoints بثانية GPU، بما في ذلك حالة RUNNING دون طلبات (وثائق Novita)
+- تذكر أسئلة Novita الشائعة أن العملات المشفرة غير مدعومة؛ وتنص شروطها على أن الرسوم غير قابلة للاسترداد مع استثناءات مذكورة
+- يُدرج سجل تغييرات Novita إيقاف نماذج في 22 و31 ديسمبر 2026 وإشعارًا أمنيًا بتاريخ 8 ديسمبر 2026 ما زال التحقيق فيه جاريًا
+- **استخدم Novita AI إذا كانت واجهة API للنماذج هي ما تريده: نماذج open-weight بأسعار لكل token وواجهة متوافقة مع OpenAI.** في صفحات الأسعار المقروءة في 23 ديسمبر 2026، تحمل GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash أسعار القائمة نفسها لدى Novita وTogether AI وFireworks؛ فالحجة لصالح Novita تق
+- **حساب واحد وثلاثة منتجات، بحسب صفحة أسعار Novita AI ووثائقها (قُرئ في 23 ديسمبر 2026): واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة.**
+- **واجهات API للنماذج:** بلا خوادم، وتُحاسَب بالـ token، ومتوافقة مع OpenAI. أدرجت نقطة النماذج العامة 43 عنصرًا عندما قرأتها PromptQuorum، وتُسعَّر واجهات التضمين والبحث لكل طلب.
+- **Dedicated Endpoints:** بحسب الوثائق، الفوترة هي عدد وحدات GPU x ثواني التشغيل x سعر الوحدة. تبدأ بعد تخصيص GPU خلال حالة DEPLOYING وتتوقف عند SLEEPING أو TERMINATED. يتطلب التصغير إلى الصفر ضبط Min Replicas على 0 وتأخير تصغير لا يقل عن 300 ثانية، والإقلاع البارد عادةً نحو 5 دقائق، ولا يمكن تغيير ن
+- **Agent Sandbox:** بيئات معزولة بين 1 و8 vCPU وبين 1 و8 GiB من الذاكرة. بحسب سجل تغييرات Novita، ابتداءً من 9 يناير 2027 تستخدم صناديق الرمل الجديدة افتراضيًا وصولًا آمنًا وربط منافذ خاصًا.
+- **نُسخ GPU:** ما زالت وثيقة أسعار نُسخ GPU (آخر تعديل 1 ديسمبر 2026) على الإنترنت لكنها ليست في قائمة الوثائق. لم تتمكن PromptQuorum من التأكد من أن نُسخ GPU أو Serverless GPU ما زالت تُباع.
+- **LlamaIndex:** يطلب [الدليل الرسمي لـ LlamaIndex](https://docs.novita.ai/guides/llamaindex) نسخ اسم نموذج من Model Library وإنشاء مفتاح API في إعدادات المنصة واستخدام الفئة `NovitaAI`؛ وكانت حزمة `llama-index-llms-novita` بالإصدار 0.5.0 على PyPI (رُفعت في 14 نوفمبر 2026).
+- **أسعار واجهة API للنماذج معلنة؛ أما أسعار الساعة لكل GPU في Dedicated Endpoints فلم تكن مقروءة في الصفحات التي وُجدت، لذلك لا تُذكر هنا.** كل الأرقام بالدولار الأمريكي لكل 1M token من [صفحة الأسعار الرسمية](https://novita.ai/pricing)، قُرئت في 23 ديسمبر 2026. وتُدرج الصفحة أيضًا أسعار قراءة الذاكرة
+- **مثال حسابي بالـ tokens (حساب PromptQuorum من أسعار القائمة):** 20,000 طلب بواقع 1,000 token إدخال و300 token إخراج لكل طلب تعني 20M token إدخال و6M token إخراج. مع GLM 5.3 Flash يكون الناتج $3.00 + $3.00 = $6.00؛ ومع Kimi K3.1 Pro يكون $40 + $60 = $100. لا تشمل الأرقام خصومات الذاكرة المؤقتة أو ال
+- **Agent Sandbox (الوثائق، قُرئت في 23 ديسمبر 2026):** $0.0000098 لكل vCPU-ثانية ($0.03528 في الساعة) و$0.0000032 لكل GiB-ثانية ($0.01152 في الساعة). صندوق رمل بـ 2 vCPU و4 GiB يعمل 600 ثانية يكلّف 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944، أي $0.11664 في الساعة. القرص مجاني حاليًا؛ وتتشارك ال
+- **Dedicated Endpoints:** تُحاسَب بثانية GPU في حالة RUNNING حتى دون طلبات. سعر GPU ليس في نص الصفحة؛ وتحيل الوثائق إلى صفحة الأسعار ولوحة التحكم، فاقرأ سعر GPU المحدد الذي تستخدمه قبل النشر.
+- **الطلبات الفاشلة (الوثائق):** لا تُحاسَب استجابات HTTP بالرموز 400 و401 و403 و429 و500 و503 و504؛ ويُحاسَب الرمز 499 على الـ tokens المستخدمة فعلًا.
+- **وثيقة نُسخ GPU الأقدم:** أول 60 GB من قرص الحاوية مجانية ثم $0.005 لكل GB في اليوم؛ وقرص الحجم $0.005 لكل GB في اليوم؛ وحجم الشبكة $0.002 لكل GB في اليوم. لم يُتأكد من أن نُسخ GPU ما زالت معروضة.
+- **المدفوعات:** تعالجها Stripe؛ وبحسب وثائق الدفع يجب أن يزيد الشحن اليدوي على $10، ويوجد خيار شحن تلقائي.
+- تتغير الأسعار كثيرًا: تعامل مع كل رقم كلقطة وتأكد منه في الصفحة الحالية.
+- واجهة API مقابل Together AI وFireworks
+- **في صفحات الأسعار المقروءة في 23 ديسمبر 2026، تُدرج Novita AI وTogether AI وFireworks الأسعار نفسها لـ GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash.** تشمل المقارنة أسعار القائمة فقط، لا زمن الاستجابة ولا الجودة ولا الحدود التي لم تقسها PromptQuorum. بالدولار الأمريكي لكل 1M token إدخال / إخرا
+- المصادر: [صفحة أسعار Novita](https://novita.ai/pricing) و[أسعار Together AI](https://www.together.ai/pricing) وفئة Standard في [أسعار Fireworks](https://fireworks.ai/pricing).
+- تُدرج Fireworks إصدار DeepSeek V4.1 Flash 1214 بسعر $0.15 / $0.60 لكل 1M token، بينما تُدرج Novita إصدارها 1214 بسعر $0.3 / $1.2. لم تتحقق PromptQuorum من تطابق الإصدارين، وكان صف Together AI غامضًا فاستُبعد.
+- لم يكن GPT OSS 120B موجودًا في صفحة أسعار Novita عندما قرأتها PromptQuorum؛ وتُدرجه Fireworks بسعر $0.15 / $0.60.
+- تتغير الأسعار والفئات، فتأكد من الصفحة الحالية لكل مزود قبل المقارنة.
+- زمن الاستجابة وملاءمة العمل مع LLM المحلية
+- **لا تنشر Novita جدولًا لزمن الاستجابة؛ تعرض لوحة التحكم أرقامك أنت، ويتتبع موقع مستقل 25 نموذجًا من Novita.** بالنسبة لمستخدمي الذكاء الاصطناعي المحلي، تمثل Novita وسيلة لتشغيل نماذج لا تتسع لها بطاقتك. يضع [ملخص VRAM لنماذج DeepSeek-R1 المقطّرة](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet
+- **زمن الاستجابة لديك:** بحسب وثيقة LLM Metrics لدى Novita (آخر تعديل 27 نوفمبر 2026)، تعرض لوحة التحكم الطلبات والـ tokens في الدقيقة وعدد استجابات 429 وزمن أول token P50 / P95 (للبث فقط) وزمن الاستجابة الكامل P50 / P99 وإنتاجية الـ tokens لآخر 14 يومًا.
+- **أرقام مستقلة:** يتتبع [Artificial Analysis](https://artificialanalysis.ai/providers/novita) 25 نموذجًا من Novita ويحسب متوسط تشغيلات نقاط النهاية في آخر 5 أيام. عندما قرأته PromptQuorum في 23 ديسمبر 2026، كان أقصر زمن لأول token إجابة بينها هو GLM-5.1 دون استدلال بزمن 1.58 ثانية، بينما احتاجت نماذ
+- **النموذج يتسع لبطاقتك:** شغّله محليًا؛ انظر [كم VRAM تحتاج LLM محلية](/ar/local-llms/how-much-vram-local-llm).
+- **النموذج لا يتسع:** استدعِه عبر واجهة API للنماذج لكل token بدلًا من استئجار Pod بالساعة.
+- **أوزان خاصة:** يشغّلها Dedicated Endpoint، لكن الإقلاع البارد المعتاد بنحو 5 دقائق والفوترة في حالة RUNNING مهمان مع الحركة غير المنتظمة.
+- **ملاءمة قوية:** إنشاء نموذج أولي لتطبيق على نماذج open-weight بعميل متوافق مع OpenAI وفوترة لكل token.
+- **ملاءمة قوية:** تشغيل شيفرة ولّدها نموذج في بيئات Agent Sandbox معزولة تُحاسَب بالثانية.
+- **ملاءمة جيدة:** مسارات RAG في LlamaIndex باستخدام الفئة الموثقة `NovitaAI`. يذكر سجل تغييرات Novita أن نموذج التضمين BGE-M3 (مُدرج بسعر $0.01 لكل 1M token) سيُوقَف في 31 ديسمبر 2026 دون بديل، فاختر نموذج تضمين آخر.
+- **ملاءمة أضعف:** تدريب طويل يحتاج سعر ساعة ثابتًا منشورًا؛ تأكد أولًا من سعر GPU الحالي أو راجع [شرح vLLM](/ar/power-local-llm/vllm-explained) لخيارات التقديم المستضاف ذاتيًا.
+- **ملاءمة ضعيفة:** أحمال تتطلب دفعًا بالعملات المشفرة أو مالًا مسبق الدفع يمكن استرداده أو عدم احتفاظ بالبيانات لدى نماذج الأطراف الثالثة.
+- **حقائق من وثائق Novita AI وسجل تغييراتها وشروطها، قُرئت في 23 ديسمبر 2026 وتُنقل كما وردت. لم تختبرها PromptQuorum ولم تتحقق منها بصورة مستقلة.**
+- **نموذج الفوترة:** دولار أمريكي، الدفع حسب الاستخدام. تُحاسَب واجهة API للنماذج بالـ token، ونقاط النهاية بثانية GPU، وصناديق الرمل بثانية CPU والذاكرة.
+- **المدفوعات:** تعالج Stripe جميع المدفوعات؛ تُقبل البطاقات وتذكر الأسئلة الشائعة: "Cryptocurrency payments are not supported." (مدفوعات العملات المشفرة غير مدعومة).
+- **الاسترداد:** تذكر الأسئلة الشائعة "Refunds are generally not available" (الاسترداد غير متاح عمومًا). وتنص الشروط (القسم 8): "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations." وقد تنطبق استثناءات عند انقطاع خدمة
+- **التعامل مع البيانات:** تنص الشروط (القسم 10.2) على أن Novita لا تستخدم Content افتراضيًا لتدريب نماذجها، وتصف سياسة "Zero Data Retention" التي تنطبق على "Novita-Hosted Models" فقط لا على "Third-Party APIs". ويذكر القسم 6.4 أن مزودي النماذج من الأطراف الثالثة قد يسجلون المدخلات والمخرجات ويحتفظون ب
+- **الإشعار الأمني:** يذكر إدخال سجل تغييرات Novita بتاريخ 8 ديسمبر 2026 أن باحثًا مستقلًا قال إن مفتاح AWS تجريبيًا مضمّنًا في طلب GLM-5 أُرسل عبر Novita AI في 6 أكتوبر 2026 جرى الوصول إليه لاحقًا من طرف ثالث. وتقول Novita إنها عززت ضوابط الوصول وبدّلت بيانات اعتماد داخلية وراجعت مسارات معالجة الطلبا
+- **الإيقاف:** يُدرج سجل التغييرات نموذجًا واحدًا يُوقَف في 22 ديسمبر 2026 وسلسلة Kimi K2 مع عشرة نماذج قديمة أخرى تُوقَف في 31 ديسمبر 2026، ومعظمها مع بديل مسمّى. وكانت صفحة الأسعار ما تزال تُدرج بعضها عند قراءتها.
+- **حدود المعدل:** بحسب الوثائق، تقع الحسابات في مستويات من T1 إلى T5 بحسب عمليات الشحن الشهرية خلال آخر 3 أشهر تقويمية (T1 حتى $50، وT5 عند $10,000 فأكثر في شهر واحد على الأقل). لم تكن الأرقام الفعلية للحدود مقروءة، لذلك لا تُذكر.
+- **الشركة:** لا تسمّي الشروط كيانًا قانونيًا ولا عنوانًا وتنص على قانون ولاية ديلاوير ومحاكم ويلمنغتون في ديلاوير. وتذكر سياسة الخصوصية عنوان بريد إلكتروني للدعم؛ ولم تتمكن PromptQuorum من تحديد الشركة المشغّلة من الصفحات المقروءة.
+- **رصيد الحساب:** بحسب وثائق صناديق الرمل، يمنع الرصيد المتأخر بدء صناديق جديدة وينهي الصناديق العاملة. وقد تُلغى قسائم رصيد التسجيل عند نشاط تسجيل مريب.
+- **فهرس واسع لواجهات API مع أسعار معلنة لصناديق الرمل؛ والثغرات في أسعار GPU والاسترداد والتعامل مع بيانات الأطراف الثالثة.**
+- أسعار القائمة نفسها لدى Together AI وFireworks في ثلاثة نماذج قُرئت
+- واجهة API متوافقة مع OpenAI وتكامل موثق مع LlamaIndex
+- أسعار معلنة لصناديق الرمل بالثانية بأساس حسابي قابل للتحقق
+- سجل تغييرات بإشعارات مؤرخة للإيقاف والأمان
+- أسعار GPU لنقاط النهاية غير مقروءة في الصفحات التي وُجدت
+- الرسوم غير قابلة للاسترداد مع استثناءات مذكورة
+- عدم الاحتفاظ بالبيانات يشمل النماذج التي تستضيفها Novita فقط
+- إشعار أمني ما زال التحقيق فيه جاريًا؛ والشروط لا تسمّي كيانًا قانونيًا
+- **ابدأ بشحن صغير وواجهة API للنماذج، ثم أضف نقاط النهاية أو صناديق الرمل بعد قراءة الأسعار الحالية.** تقود الروابط إلى صفحات Novita AI الرسمية.
+- أنشئ حسابًا في [Novita AI](https://novita.ai/) وافتح لوحة التحكم.
+- اختر نموذجًا في Model Library وانسخ اسمه، وتأكد أنه ليس في قائمة الإيقاف.
+- اشحن مبلغًا صغيرًا عبر Stripe (أكثر من $10 للشحن اليدوي) ونفّذ استدعاءً تجريبيًا.
+- مع Dedicated Endpoints، اقرأ السعر الحالي لـ GPU المحدد الذي ستستخدمه واضبط Min Replicas وتأخير التصغير قبل النشر.
+- **يعتمد البديل المناسب على ما إذا كنت تريد واجهة API أو Pod مؤجَّرة أو عتادك الخاص.**
+- **Pod مؤجَّرة بأسعار منشورة ←** [مراجعة Runpod](/ar/power-local-llm/runpod-review).
+- **واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.
+- **API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).
+- **الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).
+- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
+- **هذه المراجعة ليست اختبارًا عمليًا: لم تشغّل PromptQuorum أحمال عمل على Novita AI.** بُنيت من صفحات رسمية ووثائق قُرئت في 23 ديسمبر 2026، إضافةً إلى مصدر مستقل لزمن الاستجابة.
+- **رسمي، قُرئ في 23 ديسمبر 2026:** [صفحة الأسعار](https://novita.ai/pricing) و[الأسئلة الشائعة للفوترة](https://docs.novita.ai/guides/faq) و[دليل LlamaIndex](https://docs.novita.ai/guides/llamaindex) ووثائق Dedicated Endpoints وأسعار صناديق الرمل وفوترة LLM وحدود المعدل والمقاييس والاستدلال الدفعي وس
+- **غير متحقق منه:** أسعار الساعة لكل GPU، وهل ما زالت نُسخ GPU وServerless GPU معروضة، والأرقام الفعلية لحدود المعدل، ونسبة التوفر، والاحتفاظ الفعلي بالبيانات. أظهرت صفحات منتجات GPU وServerless القديمة "Page not found".
+- **أطراف ثالثة:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) لزمن الاستجابة، وصفحتا أسعار Together AI وFireworks للمقارنة، وكلها قُرئت في اليوم نفسه.
+- **تقييم PromptQuorum:** بطاقة التقييم ودرجات الملاءمة والتوصيات أحكام تحريرية مبنية على هذه المصادر.
+- **لغة الوثائق:** تُدرج قائمة وثائق Novita الإنجليزية والإسبانية والبرتغالية (البرازيل) والفرنسية والألمانية والهولندية واليابانية، ولا تتضمن العربية. قرأت هذه المراجعة الصفحات الإنجليزية.
+- ما هي Novita AI ومن يقف وراءها؟
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة للمطورين تضم واجهات API للنماذج لكل token وDedicated Endpoints وAgent Sandbox. لا تسمّي شروطها كيانًا قانونيًا ولا عنوانًا وتنص على قانون ولاية ديلاوير، لذلك لم تتمكن PromptQuorum من تحديد الشركة المشغّلة من الصفحات المقروءة.
+- في صفحة الأسعار الرسمية المقروءة في 23 ديسمبر 2026، يكلّف GLM 5.3 Flash مبلغ $0.15 لكل 1M token إدخال و$0.5 لكل 1M token إخراج، وDeepSeek V4.1 Flash مبلغ $0.3 / $1.2، وKimi K3.1 Pro مبلغ $2 / $10. تتغير الأسعار، فتأكد منها في الصفحة الحالية.
+- ما سرعة واجهة API في Novita AI وما زمن استجابتها؟
+- لا تنشر Novita جدولًا لزمن الاستجابة. تعرض لوحة التحكم زمن أول token (P50 / P95) وزمن الاستجابة الكامل لآخر 14 يومًا. وأظهر الموقع المستقل Artificial Analysis عند قراءته في 23 ديسمبر 2026 زمنًا قدره 1.58 ثانية لأول token إجابة في GLM-5.1 دون استدلال، ومن 25 إلى 65 ثانية لنماذج استدلال كثيرة؛ وهي متو
+- ما حدود المعدل في Novita AI؟
+- بحسب وثائق Novita، تعتمد الحدود على مستوى من T1 إلى T5 يُحدَّد بعمليات الشحن الشهرية خلال آخر 3 أشهر تقويمية. لم تكن الأرقام الفعلية مقروءة عندما قرأت PromptQuorum الصفحة، لذلك لا تُذكر. تعرض لوحة التحكم عدد استجابات 429، ولا تُحاسَب استجابات 429.
+- كيف تُحاسَب Dedicated Endpoints في Novita AI؟
+- بحسب الوثائق، الفوترة هي عدد وحدات GPU x ثواني التشغيل x سعر الوحدة. تبدأ بعد تخصيص GPU خلال DEPLOYING وتتوقف عند SLEEPING أو TERMINATED؛ ويُحاسَب النشر في حالة RUNNING حتى دون طلبات. يحتاج التصغير إلى الصفر Min Replicas بقيمة 0 وتأخيرًا لا يقل عن 300 ثانية؛ والإقلاع البارد عادةً نحو 5 دقائق.
+- كيف يُحاسَب Agent Sandbox في Novita AI؟
+- تذكر وثيقة أسعار صناديق الرمل لدى Novita مبلغ $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية، فيكلّف صندوق رمل بـ 2 vCPU و4 GiB مبلغ $0.11664 في الساعة (حساب PromptQuorum). القرص مجاني حاليًا ضمن حصة مشتركة قدرها 60 GiB؛ وتتوقف فوترة CPU والذاكرة للصناديق المتوقفة مؤقتًا أو المُوقَفة.
+- هل ما زالت Novita AI تقدّم نُسخ GPU وServerless GPU؟
+- لم تتمكن PromptQuorum من التأكد. تعرض صفحة أسعار Novita الحالية تبويبات Serverless (واجهات API للنماذج) وDedicated وAgent Sandbox، وأظهرت الصفحتان القديمتان /gpus و/serverless "Page not found"، وما زالت وثيقة أسعار نُسخ GPU على الإنترنت. اسأل دعم Novita قبل التخطيط على أي من المنتجين.
+- نعم، بحسب الدليل الرسمي: انسخ اسم نموذج من Model Library وأنشئ مفتاح API في إعدادات المنصة وثبّت LlamaIndex واستخدم الفئة NovitaAI. وكانت حزمة llama-index-llms-novita بالإصدار 0.5.0 على PyPI، رُفعت في 14 نوفمبر 2026.
+- هل يمكنني الدفع لـ Novita AI بالعملات المشفرة، وهل الرسوم قابلة للاسترداد؟
+- تذكر الأسئلة الشائعة للفوترة أن مدفوعات العملات المشفرة غير مدعومة؛ وتجري المدفوعات عبر Stripe. وتنص الشروط على "All fees are non-refundable"، مع استثناءات قد تنطبق عند انقطاع خدمة مؤكد يُعزى إلى Novita AI أو أخطاء فوترة أو عندما يقتضي القانون ذلك، وتُطلب من الدعم خلال 30 يومًا.
+- ليست كذلك في النماذج الثلاثة التي قارنتها PromptQuorum. تُدرج الصفحات المقروءة في 23 ديسمبر 2026 النماذج GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash بالأسعار نفسها لدى المزودين الثلاثة. وهذه مقارنة أسعار قائمة فقط، لا للسرعة أو الجودة.
+- هل بياناتي خاصة في Novita AI، وهل توجد إشعارات أمنية مفتوحة؟
+- بحسب شروط Novita، لا تستخدم Content افتراضيًا لتدريب نماذجها وتطبّق سياسة عدم الاحتفاظ بالبيانات على النماذج التي تستضيفها فقط؛ وقد يسجّل مزودو النماذج من الأطراف الثالثة المدخلات ويستخدمونها وفق شروطهم. ويتضمن سجل التغييرات بتاريخ 8 ديسمبر 2026 إشعارًا أمنيًا ويذكر أن التحقيق جارٍ.
+- [أفضل مزودي GPU السحابي (2026)](/ar/power-local-llm/best-cloud-gpu-providers): الدليل الذي تنتمي إليه هذه المراجعة
+- [مراجعة Runpod (2026)](/ar/power-local-llm/runpod-review): Pod مؤجَّرة وServerless
+- [تكلفة GPU السحابي في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour): قارن أسعار الساعة
+- [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis): متى تتفوق API
+- [كم VRAM تحتاج LLM محلية](/ar/local-llms/how-much-vram-local-llm): اختر حجم البطاقة
+- مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة بنظام الدفع حسب الاستخدام تضم واجهة API للنماذج لكل token وDedicated Endpoints وAgent Sandbox. يُدرج GLM 5.3 Flash بسعر $0.15 لكل 1M token إدخال و$0.5 لكل 1M token إخراج. وبحسب Novita، الرسوم غير قابلة للاسترداد مع استثناءات مذكورة. تمنح ت
+- واجهة API للنماذج وDedicated Endpoints وAgent Sandbox
+- منصة بنظام الدفع حسب الاستخدام تضم كتالوج واجهة API للنماذج يُحاسَب بالـ token، وDedicated Endpoints تُفوتر بثانية GPU، وAgent Sandbox يُفوتر بالثانية.
+
+## 2026-12-23 (vs origin/main)
+- Novita AI Review (2026): Pricing, Model API and Latency
+- Novita AI Review 2026: Pricing, Model API and Latency
+- Novita AI is a pay-as-you-go platform. According to its own pages, read on 23 December 2026, it now lists three products under one account: Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory. This review reads the [official No
+- Novita AI review 2026: per-token API rates, endpoint and sandbox billing, latency data and a Together AI and Fireworks comparison. Not tested hands-on.
+- Novita AI (2026): GLM 5.3 Flash listed at $0.15 / $0.5 per 1M tokens on its pricing page. Endpoints, sandbox billing, latency, refunds and a Together AI and Fireworks comparison.
+- Developers choosing between a hosted model API, dedicated endpoints and code sandboxes
+- **According to its [official pricing page](https://novita.ai/pricing), read on 23 December 2026, Novita AI lists GLM 5.3 Flash at $0.15 input and $0.5 output per 1M tokens.** PromptQuorum did not test the service. Novita\'s terms say fees are non-refundable, with listed exceptions.
+- According to Novita AI\'s own pages, read on 23 December 2026, it is a developer platform with Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory, all in USD through Stripe. It suits teams that want open-weight models behind a
+- GLM 5.3 Flash: $0.15 / $0.5 per 1M tokens (read on 23 December 2026)
+- Dedicated Endpoints: per GPU-second, billed while RUNNING even with zero requests (Novita docs)
+- Agent Sandbox: $0.0000098 per vCPU-second and $0.0000032 per GiB-second (Novita docs)
+- Payments: Stripe; "Cryptocurrency payments are not supported" (Novita FAQ)
+- Refunds: terms say "All fees are non-refundable", with listed exceptions
+- Latency and Fit for Local LLM Work
+- According to its own pages, read on 23 December 2026, Novita AI is a pay-as-you-go platform with a per-token model API, Dedicated Endpoints and Agent Sandbox, with GLM 5.3 Flash listed at $0.15 per 1M input tokens.
+- Think of Novita AI as a shop for AI compute with three counters. One sells answers from ready-made models by the word. Another rents a model its own graphics card by the second. The third gives your code a small isolated computer by the second. Most people only need the first counter.
+- Quick decision guide. PromptQuorum assessment from Novita\'s own pages, read on 23 December 2026: a good fit for API-first teams, a weaker fit for anyone who needs a refundable balance or published per-GPU rates before signing up.
+- You want open-weight models behind an OpenAI-compatible API, billed per token
+- You want isolated code sandboxes billed per second of CPU and memory
+- You need a dedicated endpoint for your own model and accept that a RUNNING deployment is billed even with zero requests (per Novita docs)
+- You need a refundable prepaid balance (the terms say "All fees are non-refundable", with listed exceptions)
+- You need to send sensitive data to third-party models: Novita says its zero-data-retention policy applies only to Novita-hosted models
+- You need the cheapest raw GPU hour: PromptQuorum could not read Novita GPU rates, so compare a marketplace in the [Runpod review](/power-local-llm/runpod-review) first
+- **PromptQuorum assessment, based on official Novita AI pages and documentation read on 23 December 2026. This is not a hands-on lab test.** Scores reflect fit for developers who want hosted open models plus optional dedicated capacity.
+- Rates match Together AI and Fireworks on 3 models read
+- No uptime figure verified; third-party latency only
+- API, endpoints, sandbox; GPU rates not readable
+- Docs cover billing, limits, retirements and changelog
+- Solid API product; read terms and notices first
+- Every score is PromptQuorum assessment derived from official pages (see "How This Review Was Made"), not from PromptQuorum running workloads on the platform. Overall is an editorial weighting, not an arithmetic mean.
+- Novita Model API list rates per 1M input / output tokens (read on 23 December 2026): GLM 5.3 Flash $0.15 / $0.5, DeepSeek V4.1 Flash $0.3 / $1.2, Kimi K3.1 Pro $2 / $10
+- Novita\'s pricing page and docs, read on 23 December 2026, list Model APIs, Dedicated Endpoints and Agent Sandbox; PromptQuorum found no live GPU instance or serverless GPU product pages (the old /gpus and /serverless pages returned "Page not found")
+- On those three models, Together AI and Fireworks list the same rates on their own pages: parity, not a discount
+- Agent Sandbox is billed at $0.0000098 per vCPU-second and $0.0000032 per GiB-second; Dedicated Endpoints are billed per GPU-second, including while RUNNING with no requests (Novita docs)
+- Novita\'s FAQ says cryptocurrency is not supported; its terms say fees are non-refundable, with listed exceptions
+- Novita\'s changelog lists models retiring on 22 and 31 December 2026 and a security advisory dated 8 December 2026 with the investigation still ongoing
+- **Use Novita AI if the model API is what you want: open-weight models at per-token rates with an OpenAI-compatible interface.** On the pricing pages read on 23 December 2026, GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash carry the same list rates on Novita, Together AI and Fireworks, so the c
+- **One account, three products, according to Novita AI\'s own pricing page and docs read on 23 December 2026: Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory.**
+- **Model APIs:** serverless, per-token and OpenAI-compatible. The public models endpoint listed 43 entries when PromptQuorum read it, with embeddings and search APIs priced per request.
+- **Dedicated Endpoints:** per the docs, billing is number of GPUs x seconds running x unit price. It starts after GPU allocation during DEPLOYING and stops at SLEEPING or TERMINATED. Scale-to-zero needs Min Replicas set to 0 with a scale-down delay of at least 300 seconds, cold start is typically 5 m
+- **Agent Sandbox:** isolated environments with 1 to 8 vCPU and 1 to 8 GiB of memory. Novita\'s changelog says that from 9 January 2027 new sandboxes default to secure access and private port mapping.
+- **GPU instances:** a GPU instance pricing document (last modified 1 December 2026) is still online but not in the docs navigation. PromptQuorum could not confirm that GPU instances or serverless GPUs are still sold.
+- **LlamaIndex:** the [official LlamaIndex guide](https://docs.novita.ai/guides/llamaindex) has you copy a model name from the Model Library, create an API key in platform settings and use the `NovitaAI` class; the `llama-index-llms-novita` package was at version 0.5.0 on PyPI (uploaded 14 November 20
+- **Model API rates are public; per-GPU hourly rates for Dedicated Endpoints were not readable on the pages found, so none are quoted here.** All figures are USD per 1M tokens from the [official pricing page](https://novita.ai/pricing), read on 23 December 2026. The page also lists cache-read rates.
+- **Worked token example (PromptQuorum arithmetic from list rates):** 20,000 requests with 1,000 input and 300 output tokens each is 20M input and 6M output tokens. On GLM 5.3 Flash that is $3.00 + $3.00 = $6.00; on Kimi K3.1 Pro it is $40 + $60 = $100. Cache and batch discounts are not included.
+- **Agent Sandbox (docs, read on 23 December 2026):** $0.0000098 per vCPU-second ($0.03528 per hour) and $0.0000032 per GiB-second ($0.01152 per hour). A 2 vCPU, 4 GiB sandbox running 600 seconds is 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944, or $0.11664 per hour. Disk is currently free; templat
+- **Dedicated Endpoints:** billed per GPU-second while RUNNING, including with zero requests. The GPU rate is not in the page text; the docs refer to the pricing page and console, so read the rate for your exact GPU before deploying.
+- **Failed requests (docs):** HTTP 400, 401, 403, 429, 500, 503 and 504 responses are not charged; a 499 is charged for the tokens actually used.
+- **Older GPU instance document:** first 60 GB of container disk free, then $0.005 per GB per day; volume disk $0.005 per GB per day; network volume $0.002 per GB per day. Whether GPU instances are still offered was not confirmed.
+- **Payments:** processed by Stripe; per the payment docs a manual top-up must be greater than $10, and an automatic top-up option exists.
+- **On the pricing pages read on 23 December 2026, Novita AI, Together AI and Fireworks list the same rates for GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash.** The comparison covers list prices only, not latency, quality or limits, which PromptQuorum did not measure. USD per 1M input / output 
+- Sources: Novita\'s [pricing page](https://novita.ai/pricing), [Together AI pricing](https://www.together.ai/pricing) and the Standard tier on [Fireworks pricing](https://fireworks.ai/pricing).
+- Fireworks lists a DeepSeek V4.1 Flash 1214 build at $0.15 / $0.60 per 1M tokens, while Novita lists its 1214 build at $0.3 / $1.2. PromptQuorum did not verify whether the two builds are identical, and Together AI\'s row for it was ambiguous, so it is left out.
+- GPT OSS 120B was not on Novita\'s pricing page when PromptQuorum read it; Fireworks lists it at $0.15 / $0.60.
+- Rates and tiers change, so confirm each provider\'s live page before you compare.
+- Latency and Fit for Local LLM Work
+- **Novita publishes no latency table; its console shows your own numbers, and one independent site tracks 25 Novita models.** For local AI users, Novita is a way to run models that do not fit your own card. PromptQuorum\'s [VRAM cheatsheet for DeepSeek-R1 distills](/prompt-bites/deepseek-r1-distill-v
+- **Your own latency:** per Novita\'s LLM Metrics doc (last modified 27 November 2026), the console shows requests and tokens per minute, 429 counts, time to first token P50 / P95 (streaming only), end-to-end latency P50 / P99 and token throughput for the last 14 days.
+- **Independent figures:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) tracks 25 Novita models and averages endpoint runs over the past 5 days. When PromptQuorum read it on 23 December 2026, the lowest time to first answer token among them was GLM-5.1 non-reasoning at 1.58 se
+- **Model does not fit:** call it through the model API per token instead of renting a pod by the hour.
+- **Custom weights:** a Dedicated Endpoint runs them, but the 5-minute typical cold start and billing while RUNNING matter for bursty traffic.
+- **Strong fit:** prototyping an app against open-weight models with an OpenAI-compatible client and per-token billing.
+- **Strong fit:** running model-generated code in isolated Agent Sandbox environments, billed per second.
+- **Good fit:** RAG pipelines in LlamaIndex using the documented `NovitaAI` class. Novita\'s changelog lists the BGE-M3 embedding model (listed at $0.01 per 1M tokens) as retiring on 31 December 2026 with no replacement, so pick another embedding model.
+- **Weaker fit:** long-running training that needs a published, fixed hourly rate; confirm the live GPU rate first, or see the [vLLM explainer](/power-local-llm/vllm-explained) for self-hosted serving options.
+- **Poor fit:** workloads that need crypto payment, prepaid money you can get back, or zero data retention on third-party models.
+- **Facts from Novita AI\'s own documentation, changelog and terms, read on 23 December 2026 and quoted as stated. PromptQuorum did not test or verify them independently.**
+- **Billing model:** USD, pay as you go. The model API is billed per token; endpoints per GPU-second; sandboxes per second of CPU and memory.
+- **Refunds:** the FAQ says "Refunds are generally not available". The terms (section 8) say: "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations." Exceptions may apply for a verified service outage or technical failu
+- **Data handling:** the terms (section 10.2) say that by default Novita does not use Content to train its own models, and describe a "Zero Data Retention" policy that applies only to Novita-Hosted Models, not Third-Party APIs. Section 6.4 says third-party model providers may log, retain, review or us
+- **Security advisory:** Novita\'s changelog entry of 8 December 2026 reports that an independent researcher said a test AWS key embedded in a GLM-5 request sent through Novita AI on 6 October 2026 was later accessed by a third party. Novita says it strengthened access controls, rotated internal crede
+- **Retirements:** the changelog lists one model retiring on 22 December 2026 and the Kimi K2 series plus ten other legacy models retiring on 31 December 2026, mostly with a named replacement. The pricing page still listed some of them when read.
+- **Rate limits:** per the docs, accounts sit in tiers T1 to T5 by monthly top-ups over the last 3 calendar months (T1 up to $50, T5 at $10,000 or more in at least one month). The numeric limits were not readable, so none are quoted.
+- **Company:** the terms name no legal entity or address and state Delaware law with courts in Wilmington, Delaware. The privacy policy gives a support email address; PromptQuorum could not identify the operating company from the pages read.
+- **Account balance:** per the sandbox docs, an overdue balance blocks new sandboxes and ends running ones. Sign-up credit vouchers can be revoked for suspicious registration activity.
+- **A broad API catalog with public sandbox rates; the gaps are around GPU rates, refunds and third-party data handling.**
+- Same list rates as Together AI and Fireworks on three models read
+- OpenAI-compatible API and documented LlamaIndex integration
+- Public per-second sandbox rates with a worked arithmetic basis
+- Changelog with dated retirement and security notices
+- Per-GPU rates for endpoints not readable on the pages found
+- Fees non-refundable, with listed exceptions
+- Zero data retention covers only Novita-hosted models
+- Security advisory with investigation ongoing; terms name no legal entity
+- **Start with a small top-up and the model API, then add endpoints or sandboxes once you have read the live rates.** Links go to Novita AI\'s official pages.
+- Pick a model in the Model Library and copy its model name; check it is not on the retirement list.
+- Make a small Stripe top-up (more than $10 for a manual top-up) and run a test call.
+- For Dedicated Endpoints, read the live rate for your exact GPU and set Min Replicas and the scale-down delay before deploying.
+- **This review is not a hands-on test: PromptQuorum did not run workloads on Novita AI.** It is built from official pages and documentation read on 23 December 2026, plus one independent latency source.
+- **Official, read on 23 December 2026:** [pricing page](https://novita.ai/pricing), [billing FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex guide](https://docs.novita.ai/guides/llamaindex), the docs on Dedicated Endpoints, sandbox pricing, LLM billing, rate limits, metrics, batch inference and 
+- **Not verified:** per-GPU hourly rates, whether GPU instances and serverless GPUs are still offered, numeric rate limits, uptime and data retention in practice. The old GPU and serverless product pages returned "Page not found".
+- **Third-party:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) for latency, Together AI and Fireworks pricing pages for the comparison, all read the same day.
+- **Docs language:** the Novita docs menu lists English, Spanish, Portuguese (Brazil), French, German, Dutch and Japanese; this review read the English pages.
+- What is Novita AI and who is behind it?
+- According to its own pages, read on 23 December 2026, Novita AI is a developer platform with Model APIs billed per token, Dedicated Endpoints and Agent Sandbox. Its terms name no legal entity or address and state Delaware law, so PromptQuorum could not identify the operating company from the pages r
+- On the official pricing page read on 23 December 2026, GLM 5.3 Flash is $0.15 per 1M input tokens and $0.5 per 1M output tokens, DeepSeek V4.1 Flash is $0.3 / $1.2 and Kimi K3.1 Pro is $2 / $10. Prices change, so confirm on the live page.
+- How fast is the Novita AI API and what is its latency?
+- Novita publishes no latency table. Its console shows your own time to first token P50 / P95 and end-to-end latency for the last 14 days. The independent site Artificial Analysis, read on 23 December 2026, listed GLM-5.1 non-reasoning at 1.58 seconds to the first answer token and many reasoning model
+- What are the Novita AI rate limits?
+- According to Novita\'s docs, limits depend on a tier from T1 to T5, set by monthly top-ups over the last 3 calendar months. The numeric limits were not readable when PromptQuorum read the page, so none are quoted. The console shows 429 counts, and 429 responses are not charged.
+- How are Novita AI Dedicated Endpoints billed?
+- Per the docs, billing is number of GPUs x seconds running x unit price. It starts after GPU allocation during DEPLOYING and stops at SLEEPING or TERMINATED, and a RUNNING deployment is billed even with zero requests. Scale-to-zero needs Min Replicas of 0 and a scale-down delay of at least 300 second
+- How is Novita AI Agent Sandbox billed?
+- Novita\'s sandbox pricing doc lists $0.0000098 per vCPU-second and $0.0000032 per GiB-second, so a 2 vCPU, 4 GiB sandbox costs $0.11664 per hour (PromptQuorum arithmetic). Disk is currently free within a 60 GiB shared storage allowance; paused or stopped sandboxes stop CPU and memory billing.
+- Does Novita AI still offer GPU instances and serverless GPUs?
+- PromptQuorum could not confirm it. Novita\'s current pricing page lists Serverless (Model APIs), Dedicated and Agent Sandbox tabs, the old /gpus and /serverless pages returned "Page not found", and a GPU instance pricing document is still online. Ask Novita support before planning around either prod
+- Yes, according to the official guide: copy a model name from the Model Library, create an API key in platform settings, install LlamaIndex and use the NovitaAI class. The llama-index-llms-novita package was at version 0.5.0 on PyPI, uploaded on 14 November 2026.
+- Can I pay Novita AI with cryptocurrency, and are fees refundable?
+- The billing FAQ says cryptocurrency payments are not supported; payments go through Stripe. The terms say "All fees are non-refundable", with exceptions that may apply for a verified service outage attributable to Novita AI, billing errors or where the law requires it, requested from support within 
+- Not on the three models PromptQuorum compared. The pages read on 23 December 2026 list GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash at the same rates on all three providers. This compares list prices only, not speed or quality.
+- Is my data private on Novita AI, and are there open security notices?
+- Novita\'s terms say it does not use Content to train its own models by default and apply zero data retention only to Novita-hosted models; third-party model providers may log and use inputs under their own terms. Its changelog of 8 December 2026 carries a security advisory and says the investigation
+- Novita AI Review (2026): Pricing, Model API and Latency
+- According to its own pages, read on 23 December 2026, Novita AI is a pay-as-you-go platform with a per-token model API, Dedicated Endpoints and Agent Sandbox. GLM 5.3 Flash is listed at $0.15 per 1M input tokens and $0.5 per 1M output tokens. Novita says fees are non-refundable, with listed exceptio
+- Model API, Dedicated Endpoints and Agent Sandbox
+- Pay-as-you-go platform with a per-token model API catalog, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second.
+- Novita AI Review (2026): Preise, Modell-API und Latenz
+- Novita AI Review 2026: Preise, Modell-API und Latenz
+- Novita AI ist eine Pay-as-you-go-Plattform. Laut den eigenen Seiten von Novita (gelesen am 23. Dezember 2026) umfasst sie unter einem Konto drei Produkte: Modell-APIs mit Abrechnung pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde für CPU und
+- Novita AI Rezension 2026: Modell-API-Preise pro Token, Endpoint- und Sandbox-Abrechnung, Latenzdaten, Vergleich mit Together AI und Fireworks.
+- Novita AI (2026): GLM 5.3 Flash steht mit 0,15 $ / 0,5 $ pro 1 Mio. Tokens auf der Preisseite. Endpoints, Sandbox-Abrechnung, Latenz, Erstattungen und Vergleich mit Together AI und Fireworks.
+- Entwickler, die zwischen einer gehosteten Modell-API, Dedicated Endpoints und Code-Sandboxes wählen
+- **Laut der [offiziellen Preisseite](https://novita.ai/pricing), gelesen am 23. Dezember 2026, listet Novita AI GLM 5.3 Flash mit 0,15 $ Input und 0,5 $ Output pro 1 Mio. Tokens.** PromptQuorum hat den Dienst nicht getestet. Laut Novitas Bedingungen sind Gebühren nicht erstattbar, mit aufgeführten Au
+- Laut den eigenen Seiten von Novita AI (gelesen am 23. Dezember 2026) ist es eine Entwicklerplattform mit Modell-APIs (Abrechnung pro Token), Dedicated Endpoints (pro GPU-Sekunde) und Agent Sandbox (pro Sekunde für CPU und Arbeitsspeicher), abgerechnet in US-Dollar über Stripe. Sie eignet sich für Te
+- GLM 5.3 Flash: 0,15 $ / 0,5 $ pro 1 Mio. Tokens (gelesen am 23. Dezember 2026)
+- Dedicated Endpoints: pro GPU-Sekunde, auch im Status RUNNING ohne Anfragen abgerechnet (Novita-Doku)
+- Agent Sandbox: 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde (Novita-Doku)
+- Zahlung: Stripe; „Cryptocurrency payments are not supported“ (Novita-FAQ)
+- Erstattungen: Bedingungen sagen „All fees are non-refundable“, mit aufgeführten Ausnahmen
+- Latenz und Eignung für lokale LLM-Arbeit
+- So entstand diese Rezension
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Pay-as-you-go-Plattform mit Modell-API pro Token, Dedicated Endpoints und Agent Sandbox; GLM 5.3 Flash steht mit 0,15 $ pro 1 Mio. Input-Tokens auf der Preisliste.
+- Stellen Sie sich Novita AI als Laden für KI-Rechenleistung mit drei Schaltern vor. Am ersten kaufen Sie Antworten fertiger Modelle nach Wortmenge. Am zweiten mieten Sie für ein Modell eine eigene Grafikkarte sekundengenau. Am dritten bekommt Ihr Code einen kleinen abgeschotteten Rechner, ebenfalls s
+- Kurzer Entscheidungsleitfaden. Einschätzung von PromptQuorum auf Basis der eigenen Seiten von Novita (gelesen am 23. Dezember 2026): gut geeignet für Teams, die zuerst auf eine API setzen, weniger geeignet für alle, die ein erstattbares Guthaben oder veröffentlichte Preise pro GPU vor der Anmeldung 
+- Sie Open-Weight-Modelle hinter einer OpenAI-kompatiblen API mit Abrechnung pro Token wünschen
+- Sie abgeschottete Code-Sandboxes mit sekundengenauer Abrechnung für CPU und Arbeitsspeicher wollen
+- Sie einen Dedicated Endpoint für ein eigenes Modell brauchen und akzeptieren, dass eine Bereitstellung im Status RUNNING auch ohne Anfragen abgerechnet wird (laut Novita-Doku)
+- Sie ein erstattbares Prepaid-Guthaben brauchen (die Bedingungen sagen „All fees are non-refundable“, mit aufgeführten Ausnahmen)
+- Sie sensible Daten an Modelle von Drittanbietern senden müssten: Laut Novita gilt die Richtlinie ohne Datenspeicherung nur für von Novita gehostete Modelle
+- Sie die günstigste reine GPU-Stunde brauchen: PromptQuorum konnte die GPU-Preise von Novita nicht lesen, vergleichen Sie daher zuerst einen Marktplatz in der [Runpod-Review](/de/power-local-llm/runpod-review)
+- **Einschätzung von PromptQuorum auf Basis der offiziellen Seiten und der Dokumentation von Novita AI, gelesen am 23. Dezember 2026. Dies ist kein praktischer Labortest.** Die Bewertungen spiegeln die Eignung für Entwickler wider, die gehostete offene Modelle plus optionale dedizierte Kapazität wolle
+- Preise gleich wie bei Together AI und Fireworks (3 Modelle)
+- Keine Verfügbarkeitszahl geprüft; nur Latenz von Dritten
+- API, Endpoints, Sandbox; GPU-Preise nicht lesbar
+- Doku zu Abrechnung, Limits, Abschaltungen, Changelog
+- Solide API; Bedingungen und Hinweise zuerst lesen
+- Jede Bewertung ist eine Einschätzung von PromptQuorum, abgeleitet aus offiziellen Seiten (siehe „So entstand diese Rezension“), und nicht daraus, dass PromptQuorum Workloads auf der Plattform ausgeführt hat. „Gesamt“ ist eine redaktionelle Gewichtung, kein arithmetisches Mittel.
+- Novita-API-Listenpreise je 1 Mio. Tokens Ein / Aus (gelesen am 23. Dezember 2026): GLM 5.3 Flash 0,15 / 0,5 $, DeepSeek V4.1 Flash 0,3 / 1,2 $, Kimi K3.1 Pro 2 / 10 $
+- Preisseite und Doku von Novita (gelesen am 23. Dezember 2026) nennen Modell-APIs, Dedicated Endpoints und Agent Sandbox; PromptQuorum fand keine aktiven Produktseiten für GPU-Instanzen oder Serverless-GPUs (die alten Seiten /gpus und /serverless lieferten „Page not found“)
+- Bei diesen drei Modellen listen Together AI und Fireworks auf ihren eigenen Seiten dieselben Preise: Gleichstand, kein Rabatt
+- Agent Sandbox kostet 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde; Dedicated Endpoints werden pro GPU-Sekunde abgerechnet, auch im Status RUNNING ohne Anfragen (Novita-Doku)
+- Laut Novitas FAQ wird Kryptowährung nicht unterstützt; laut den Bedingungen sind Gebühren nicht erstattbar, mit aufgeführten Ausnahmen
+- Novitas Changelog nennt Modell-Abschaltungen am 22. und 31. Dezember 2026 sowie einen Sicherheitshinweis vom 8. Dezember 2026, dessen Untersuchung noch läuft
+- **Nutzen Sie Novita AI, wenn Sie die Modell-API wollen: Open-Weight-Modelle zu Tokenpreisen mit OpenAI-kompatibler Schnittstelle.** Auf den am 23. Dezember 2026 gelesenen Preisseiten tragen GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash bei Novita, Together AI und Fireworks dieselben Listenpre
+- **Ein Konto, drei Produkte, laut Preisseite und Doku von Novita AI (gelesen am 23. Dezember 2026): Modell-APIs mit Abrechnung pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde für CPU und Arbeitsspeicher.**
+- **Modell-APIs:** serverlos, pro Token abgerechnet und OpenAI-kompatibel. Der öffentliche Modell-Endpunkt listete beim Lesen durch PromptQuorum 43 Einträge; Embeddings- und Such-APIs werden pro Anfrage berechnet.
+- **Dedicated Endpoints:** laut Doku Anzahl der GPUs x Laufzeit in Sekunden x Stückpreis. Die Abrechnung beginnt nach der GPU-Zuteilung im Status DEPLOYING und endet bei SLEEPING oder TERMINATED. Scale-to-Zero setzt Min Replicas auf 0 und eine Herunterskalierungs-Verzögerung von mindestens 300 Sekunde
+- **Agent Sandbox:** abgeschottete Umgebungen mit 1 bis 8 vCPU und 1 bis 8 GiB Arbeitsspeicher. Laut Novitas Changelog gilt für neue Sandboxes ab dem 9. Januar 2027 standardmäßig gesicherter Zugriff und private Port-Zuordnung.
+- **GPU-Instanzen:** Ein Dokument zu den GPU-Instanzpreisen (zuletzt geändert am 1. Dezember 2026) ist noch online, steht aber nicht in der Doku-Navigation. PromptQuorum konnte nicht bestätigen, dass GPU-Instanzen oder Serverless-GPUs noch verkauft werden.
+- **LlamaIndex:** In der [offiziellen LlamaIndex-Anleitung](https://docs.novita.ai/de/guides/llamaindex) kopieren Sie einen Modellnamen aus der Model Library, erstellen in den Plattform-Einstellungen einen API-Schlüssel und nutzen die Klasse `NovitaAI`; das Paket `llama-index-llms-novita` stand auf Py
+- **Die Preise der Modell-API sind öffentlich; Stundenpreise pro GPU für Dedicated Endpoints waren auf den gefundenen Seiten nicht lesbar, daher werden hier keine genannt.** Alle Angaben sind US-Dollar pro 1 Mio. Tokens von der [offiziellen Preisseite](https://novita.ai/pricing), gelesen am 23. Dezemb
+- **Rechenbeispiel Tokens (Rechnung von PromptQuorum aus Listenpreisen):** 20.000 Anfragen mit je 1.000 Input- und 300 Output-Tokens sind 20 Mio. Input- und 6 Mio. Output-Tokens. Mit GLM 5.3 Flash sind das 3,00 $ + 3,00 $ = 6,00 $; mit Kimi K3.1 Pro 40 $ + 60 $ = 100 $. Cache- und Batch-Rabatte sind n
+- **Agent Sandbox (Doku, gelesen am 23. Dezember 2026):** 0,0000098 $ pro vCPU-Sekunde (0,03528 $ pro Stunde) und 0,0000032 $ pro GiB-Sekunde (0,01152 $ pro Stunde). Eine Sandbox mit 2 vCPU und 4 GiB kostet bei 600 Sekunden Laufzeit 600 x (2 x 0,0000098 + 4 x 0,0000032) = 0,01944 $, also 0,11664 $ pro
+- **Dedicated Endpoints:** pro GPU-Sekunde im Status RUNNING abgerechnet, auch ohne Anfragen. Der GPU-Preis steht nicht im Seitentext; die Doku verweist auf die Preisseite und die Konsole, lesen Sie ihn daher vor dem Deployment für Ihre genaue GPU ab.
+- **Fehlgeschlagene Anfragen (Doku):** HTTP 400, 401, 403, 429, 500, 503 und 504 werden nicht berechnet; ein 499 wird für tatsächlich verbrauchte Tokens berechnet.
+- **Älteres Dokument zu GPU-Instanzen:** die ersten 60 GB Container-Disk kostenlos, danach 0,005 $ pro GB und Tag; Volume-Disk 0,005 $ pro GB und Tag; Netzwerk-Volume 0,002 $ pro GB und Tag. Ob GPU-Instanzen noch angeboten werden, wurde nicht bestätigt.
+- **Zahlung:** über Stripe abgewickelt; laut Zahlungsdoku muss eine manuelle Aufladung größer als 10 $ sein, und eine automatische Aufladung ist möglich.
+- **Auf den am 23. Dezember 2026 gelesenen Preisseiten listen Novita AI, Together AI und Fireworks für GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash dieselben Preise.** Der Vergleich umfasst nur Listenpreise, nicht Latenz, Qualität oder Limits, die PromptQuorum nicht gemessen hat. US-Dollar pro
+- Quellen: die [Preisseite von Novita](https://novita.ai/pricing), die [Preise von Together AI](https://www.together.ai/pricing) und die Standard-Stufe der [Preise von Fireworks](https://fireworks.ai/pricing).
+- Fireworks listet eine Variante DeepSeek V4.1 Flash 1214 mit 0,15 $ / 0,60 $ pro 1 Mio. Tokens, Novita listet seine Variante 1214 mit 0,3 $ / 1,2 $. PromptQuorum hat nicht geprüft, ob die beiden Varianten identisch sind, und die Zeile von Together AI war mehrdeutig, daher fehlt sie.
+- GPT OSS 120B stand beim Lesen durch PromptQuorum nicht auf der Preisseite von Novita; Fireworks listet es mit 0,15 $ / 0,60 $.
+- Preise und Stufen ändern sich, bestätigen Sie daher vor dem Vergleich die aktuelle Seite jedes Anbieters.
+- Latenz und Eignung für lokale LLM-Arbeit
+- **Novita veröffentlicht keine Latenztabelle; die Konsole zeigt Ihre eigenen Werte, und eine unabhängige Seite verfolgt 25 Novita-Modelle.** Für Nutzer lokaler KI ist Novita eine Möglichkeit, Modelle auszuführen, die nicht auf die eigene Karte passen. Der [VRAM-Spickzettel für DeepSeek-R1-Distills](/
+- **Ihre eigene Latenz:** Laut Novitas Doku zu LLM Metrics (zuletzt geändert am 27. November 2026) zeigt die Konsole Anfragen und Tokens pro Minute, 429-Zähler, Zeit bis zum ersten Token P50 / P95 (nur Streaming), Gesamtlatenz P50 / P99 und Token-Durchsatz für die letzten 14 Tage.
+- **Unabhängige Zahlen:** [Artificial Analysis](https://artificialanalysis.ai/de/providers/novita) verfolgt 25 Novita-Modelle und mittelt Endpoint-Läufe der letzten 5 Tage. Beim Lesen durch PromptQuorum am 23. Dezember 2026 lag die kürzeste Zeit bis zum ersten Antwort-Token bei GLM-5.1 ohne Reasoning 
+- **Das Modell passt nicht:** Rufen Sie es über die Modell-API pro Token auf, statt einen Pod stundenweise zu mieten.
+- **Eigene Gewichte:** Ein Dedicated Endpoint führt sie aus, doch der typische Kaltstart von 5 Minuten und die Abrechnung im Status RUNNING zählen bei schwankendem Verkehr.
+- **Sehr gut geeignet:** Prototypen einer App gegen Open-Weight-Modelle mit einem OpenAI-kompatiblen Client und Abrechnung pro Token.
+- **Sehr gut geeignet:** modellgenerierten Code in abgeschotteten Agent-Sandbox-Umgebungen ausführen, sekundengenau abgerechnet.
+- **Gut geeignet:** RAG-Pipelines in LlamaIndex mit der dokumentierten Klasse `NovitaAI`. Laut Novitas Changelog wird das Embedding-Modell BGE-M3 (gelistet mit 0,01 $ pro 1 Mio. Tokens) am 31. Dezember 2026 ohne Ersatz abgeschaltet, wählen Sie daher ein anderes Embedding-Modell.
+- **Weniger geeignet:** lange Trainingsläufe, die einen veröffentlichten, festen Stundenpreis brauchen; bestätigen Sie zuerst den aktuellen GPU-Preis oder lesen Sie die [vLLM-Erklärung](/de/power-local-llm/vllm-explained) zu Optionen für selbst gehostetes Serving.
+- **Schlecht geeignet:** Workloads, die Zahlung in Kryptowährung, rückholbares Prepaid-Geld oder keine Datenspeicherung bei Modellen von Drittanbietern brauchen.
+- **Fakten aus Dokumentation, Changelog und Bedingungen von Novita AI, gelesen am 23. Dezember 2026 und wie dort angegeben wiedergegeben. PromptQuorum hat sie nicht selbst getestet oder unabhängig überprüft.**
+- **Abrechnungsmodell:** US-Dollar, Pay as you go. Die Modell-API wird pro Token abgerechnet, Endpoints pro GPU-Sekunde, Sandboxes pro Sekunde für CPU und Arbeitsspeicher.
+- **Zahlungen:** Alle Zahlungen werden über Stripe abgewickelt; Karten werden akzeptiert, und die FAQ sagt: „Cryptocurrency payments are not supported.“ (Kryptowährungszahlungen werden nicht unterstützt).
+- **Erstattungen:** Die FAQ sagt „Refunds are generally not available“ (Erstattungen sind grundsätzlich nicht verfügbar). Die Bedingungen (Abschnitt 8) sagen: „All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.“ Ausn
+- **Umgang mit Daten:** Die Bedingungen (Abschnitt 10.2) sagen, dass Novita Inhalte standardmäßig nicht zum Training eigener Modelle nutzt, und beschreiben eine „Zero Data Retention“-Richtlinie, die nur für „Novita-Hosted Models“ gilt, nicht für „Third-Party APIs“. Abschnitt 6.4 sagt, dass Modellanbie
+- **Sicherheitshinweis:** Novitas Changelog-Eintrag vom 8. Dezember 2026 berichtet, ein unabhängiger Forscher habe angegeben, ein in eine GLM-5-Anfrage eingebetteter AWS-Testschlüssel, die am 6. Oktober 2026 über Novita AI gesendet wurde, sei später von einem Dritten abgerufen worden. Novita sagt, es 
+- **Abschaltungen:** Der Changelog nennt ein Modell, das am 22. Dezember 2026 abgeschaltet wird, sowie die Kimi-K2-Serie und zehn weitere ältere Modelle am 31. Dezember 2026, meist mit genanntem Ersatz. Die Preisseite listete einige davon beim Lesen noch.
+- **Ratenlimits:** Laut Doku liegen Konten in Stufen von T1 bis T5, abhängig von den monatlichen Aufladungen der letzten 3 Kalendermonate (T1 bis 50 $, T5 ab 10.000 $ in mindestens einem Monat). Die Zahlenwerte der Limits waren nicht lesbar, daher werden keine genannt.
+- **Unternehmen:** Die Bedingungen nennen keine juristische Person und keine Adresse und nennen das Recht des Bundesstaats Delaware mit Gerichtsstand Wilmington, Delaware. Die Datenschutzerklärung nennt eine Support-E-Mail-Adresse; PromptQuorum konnte das betreibende Unternehmen aus den gelesenen Seit
+- **Kontoguthaben:** Laut Sandbox-Doku verhindert ein überfälliger Saldo neue Sandboxes und beendet laufende. Gutscheine mit Startguthaben können bei verdächtiger Registrierungsaktivität widerrufen werden.
+- **Ein breiter API-Katalog mit öffentlichen Sandbox-Preisen; die Lücken liegen bei GPU-Preisen, Erstattungen und dem Umgang mit Daten bei Drittanbietern.**
+- Gleiche Listenpreise wie Together AI und Fireworks bei drei gelesenen Modellen
+- OpenAI-kompatible API und dokumentierte LlamaIndex-Integration
+- Öffentliche Sandbox-Preise pro Sekunde mit nachrechenbarer Grundlage
+- Changelog mit datierten Hinweisen zu Abschaltungen und Sicherheit
+- Preise pro GPU für Endpoints auf den gefundenen Seiten nicht lesbar
+- Gebühren nicht erstattbar, mit aufgeführten Ausnahmen
+- Keine Datenspeicherung nur bei von Novita gehosteten Modellen
+- Sicherheitshinweis mit laufender Untersuchung; Bedingungen nennen keine juristische Person
+- **Beginnen Sie mit einer kleinen Aufladung und der Modell-API und fügen Sie Endpoints oder Sandboxes erst hinzu, wenn Sie die aktuellen Preise gelesen haben.** Die Links führen zu den offiziellen Seiten von Novita AI.
+- Wählen Sie in der Model Library ein Modell, kopieren Sie seinen Modellnamen und prüfen Sie, dass es nicht auf der Abschaltliste steht.
+- Laden Sie über Stripe einen kleinen Betrag auf (bei manueller Aufladung mehr als 10 $) und führen Sie einen Testaufruf aus.
+- Lesen Sie für Dedicated Endpoints den aktuellen Preis für Ihre genaue GPU und legen Sie Min Replicas und die Herunterskalierungs-Verzögerung vor dem Deployment fest.
+- So entstand diese Rezension
+- **Diese Rezension ist kein praktischer Test: PromptQuorum hat keine Workloads auf Novita AI ausgeführt.** Sie basiert auf offiziellen Seiten und Dokumentation, gelesen am 23. Dezember 2026, plus einer unabhängigen Latenzquelle.
+- **Offiziell, gelesen am 23. Dezember 2026:** [Preisseite](https://novita.ai/pricing), [Abrechnungs-FAQ](https://docs.novita.ai/de/guides/faq), [LlamaIndex-Anleitung](https://docs.novita.ai/de/guides/llamaindex), die Doku zu Dedicated Endpoints, Sandbox-Preisen, LLM-Abrechnung, Ratenlimits, Metriken,
+- **Nicht verifiziert:** Stundenpreise pro GPU, ob GPU-Instanzen und Serverless-GPUs noch angeboten werden, Zahlenwerte der Ratenlimits, Verfügbarkeit und tatsächliche Datenspeicherung. Die alten Produktseiten für GPUs und Serverless lieferten „Page not found“.
+- **Drittquellen:** [Artificial Analysis](https://artificialanalysis.ai/de/providers/novita) für die Latenz, die Preisseiten von Together AI und Fireworks für den Vergleich, alle am selben Tag gelesen.
+- **Sprache der Doku:** Die Doku-Navigation von Novita nennt Englisch, Spanisch, brasilianisches Portugiesisch, Französisch, Deutsch, Niederländisch und Japanisch. Für diese Rezension wurden die englischen Seiten gelesen; eine deutsche Fassung der Doku ist [online](https://docs.novita.ai/de/guides/int
+- Was ist Novita AI und wer steckt dahinter?
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Entwicklerplattform mit Modell-APIs pro Token, Dedicated Endpoints und Agent Sandbox. Die Bedingungen nennen keine juristische Person und keine Adresse, sondern das Recht von Delaware; PromptQuorum konnte das betreibende Unter
+- Auf der am 23. Dezember 2026 gelesenen offiziellen Preisseite kostet GLM 5.3 Flash 0,15 $ pro 1 Mio. Input-Tokens und 0,5 $ pro 1 Mio. Output-Tokens, DeepSeek V4.1 Flash 0,3 $ / 1,2 $ und Kimi K3.1 Pro 2 $ / 10 $. Preise ändern sich, bestätigen Sie sie daher auf der aktuellen Seite.
+- Wie schnell ist die Novita-AI-API und wie hoch ist die Latenz?
+- Novita veröffentlicht keine Latenztabelle. Die Konsole zeigt Ihre eigene Zeit bis zum ersten Token (P50 / P95) und die Gesamtlatenz der letzten 14 Tage. Die unabhängige Seite Artificial Analysis nannte beim Lesen am 23. Dezember 2026 für GLM-5.1 ohne Reasoning 1,58 Sekunden bis zum ersten Antwort-To
+- Welche Ratenlimits hat Novita AI?
+- Laut Novitas Doku hängen die Limits von einer Stufe zwischen T1 und T5 ab, die sich nach den monatlichen Aufladungen der letzten 3 Kalendermonate richtet. Die Zahlenwerte waren beim Lesen durch PromptQuorum nicht lesbar, daher werden keine genannt. Die Konsole zeigt 429-Zähler, und 429-Antworten wer
+- Wie werden Dedicated Endpoints von Novita AI abgerechnet?
+- Laut Doku ergibt sich die Abrechnung aus Anzahl der GPUs x Laufzeit in Sekunden x Stückpreis. Sie beginnt nach der GPU-Zuteilung im Status DEPLOYING und endet bei SLEEPING oder TERMINATED; eine Bereitstellung im Status RUNNING wird auch ohne Anfragen abgerechnet. Scale-to-Zero braucht Min Replicas 0
+- Wie wird Agent Sandbox von Novita AI abgerechnet?
+- Novitas Doku zu den Sandbox-Preisen nennt 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde; eine Sandbox mit 2 vCPU und 4 GiB kostet damit 0,11664 $ pro Stunde (Rechnung von PromptQuorum). Speicherplatz ist derzeit im Rahmen eines gemeinsamen Kontingents von 60 GiB kostenlos; pausierte o
+- Bietet Novita AI noch GPU-Instanzen und Serverless-GPUs an?
+- PromptQuorum konnte das nicht bestätigen. Die aktuelle Preisseite von Novita zeigt die Reiter Serverless (Modell-APIs), Dedicated und Agent Sandbox, die alten Seiten /gpus und /serverless lieferten „Page not found“, und ein Dokument zu den GPU-Instanzpreisen ist weiterhin online. Fragen Sie den Novi
+- Ja, laut offizieller Anleitung: Modellnamen aus der Model Library kopieren, in den Plattform-Einstellungen einen API-Schlüssel erstellen, LlamaIndex installieren und die Klasse NovitaAI nutzen. Das Paket llama-index-llms-novita stand auf PyPI bei Version 0.5.0, hochgeladen am 14. November 2026.
+- Kann ich bei Novita AI mit Kryptowährung zahlen, und sind Gebühren erstattbar?
+- Die Abrechnungs-FAQ sagt, dass Kryptowährungszahlungen nicht unterstützt werden; Zahlungen laufen über Stripe. Die Bedingungen sagen „All fees are non-refundable“, mit Ausnahmen, die bei einem verifizierten, Novita AI zuzurechnenden Dienstausfall, bei Abrechnungsfehlern oder bei gesetzlicher Pflicht
+- Nicht bei den drei Modellen, die PromptQuorum verglichen hat. Die am 23. Dezember 2026 gelesenen Seiten listen GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash bei allen drei Anbietern zu denselben Preisen. Das vergleicht nur Listenpreise, nicht Geschwindigkeit oder Qualität.
+- Sind meine Daten bei Novita AI privat, und gibt es offene Sicherheitshinweise?
+- Laut Novitas Bedingungen nutzt Novita Inhalte standardmäßig nicht zum Training eigener Modelle und wendet die Richtlinie ohne Datenspeicherung nur auf von Novita gehostete Modelle an; Modellanbieter von Drittanbietern dürfen Eingaben nach ihren eigenen Bedingungen protokollieren und nutzen. Der Chan
+- Novita AI Review (2026): Preise, Modell-API und Latenz
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Pay-as-you-go-Plattform mit Modell-API pro Token, Dedicated Endpoints und Agent Sandbox. GLM 5.3 Flash steht mit 0,15 $ pro 1 Mio. Input-Tokens und 0,5 $ pro 1 Mio. Output-Tokens auf der Liste. Laut Novita sind Gebühren nicht 
+- Modell-API, Dedicated Endpoints und Agent Sandbox
+- Pay-as-you-go-Plattform mit einem Modell-API-Katalog pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde.
+- Avis sur Novita AI (2026) : prix, API de modèles et latence
+- Avis sur Novita AI 2026 : prix, API de modèles et latence
+- Novita AI est une plateforme à l\'usage. D\'après ses propres pages (lues le 23 décembre 2026), elle réunit sous un même compte trois produits : des API de modèles facturées au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox, facturé à la seconde de CPU et de mémoire. Ce
+- Avis sur Novita AI 2026 : tarifs de l\'API de modèles au token, facturation des endpoints et sandbox, latence et comparatif Together AI et Fireworks.
+- Novita AI (2026) : GLM 5.3 Flash affiché à 0,15 $ / 0,5 $ par million de tokens sur sa page de tarifs. Endpoints, facturation du sandbox, latence, remboursements et comparatif Together AI et Fireworks.
+- Développeurs qui hésitent entre une API de modèles hébergée, des Dedicated Endpoints et des sandboxes de code
+- **D\'après la [page officielle des tarifs](https://novita.ai/pricing), lue le 23 décembre 2026, Novita AI affiche GLM 5.3 Flash à 0,15 $ en entrée, 0,5 $ en sortie par million de tokens.** PromptQuorum n\'a pas testé le service. Selon ses conditions, les frais ne sont pas remboursables, sauf excepti
+- Qu\'est-ce que Novita AI et à qui s\'adresse-t-il ?
+- D\'après les pages de Novita AI (lues le 23 décembre 2026), c\'est une plateforme pour développeurs avec des API de modèles facturées au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox, facturé à la seconde de CPU et de mémoire, le tout en dollars américains via Stripe. 
+- GLM 5.3 Flash : 0,15 $ / 0,5 $ par million de tokens (lu le 23 décembre 2026)
+- Dedicated Endpoints : à la seconde de GPU, facturés en état RUNNING même sans requête (doc Novita)
+- Agent Sandbox : 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde (doc Novita)
+- Paiement : Stripe ; « Cryptocurrency payments are not supported » (FAQ Novita)
+- Remboursements : les conditions indiquent « All fees are non-refundable », avec des exceptions listées
+- À acheter si / À éviter si
+- Comment fonctionne Novita AI
+- Latence et adéquation au travail avec des LLM locaux
+- Comment cet avis a été établi
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme à l\'usage avec une API de modèles au token, des Dedicated Endpoints et Agent Sandbox, avec GLM 5.3 Flash affiché à 0,15 $ par million de tokens d\'entrée.
+- Imaginez Novita AI comme une boutique de calcul d\'IA à trois guichets. Le premier vend les réponses de modèles prêts à l\'emploi, au mot. Le deuxième loue à un modèle sa propre carte graphique, à la seconde. Le troisième donne à votre code un petit ordinateur isolé, lui aussi à la seconde. La plupa
+- À acheter si / À éviter si
+- Guide de décision rapide. Évaluation de PromptQuorum d\'après les pages de Novita (lues le 23 décembre 2026) : bien adapté aux équipes qui commencent par une API, moins adapté à qui exige un solde remboursable ou des tarifs par GPU publiés avant de s\'inscrire.
+- **Utiliser Novita AI si :**
+- Vous voulez des modèles open-weight derrière une API compatible OpenAI, facturée au token
+- Vous voulez des sandboxes de code isolés, facturés à la seconde de CPU et de mémoire
+- Vous avez besoin d\'un Dedicated Endpoint pour votre propre modèle et acceptez qu\'un déploiement en état RUNNING soit facturé même sans requête (d\'après la doc Novita)
+- **Éviter Novita AI si :**
+- Vous avez besoin d\'un solde prépayé remboursable (les conditions indiquent « All fees are non-refundable », avec des exceptions listées)
+- Vous devez envoyer des données sensibles à des modèles de tiers : selon Novita, sa politique de zéro conservation des données ne s\'applique qu\'aux modèles hébergés par Novita
+- Vous cherchez l\'heure de GPU la moins chère : PromptQuorum n\'a pas pu lire les tarifs GPU de Novita, comparez donc d\'abord une place de marché dans l\'[avis sur Runpod](/fr/power-local-llm/runpod-review)
+- **Évaluation de PromptQuorum, fondée sur les pages officielles et la documentation de Novita AI lues le 23 décembre 2026. Ce n\'est pas un test pratique en laboratoire.** Les notes reflètent l\'adéquation pour des développeurs qui veulent des modèles ouverts hébergés et, en option, de la capacité dé
+- Tarifs identiques à Together AI et Fireworks (3 modèles)
+- Disponibilité non vérifiée ; latence de tiers seule
+- Simplicité de mise en place
+- Clé d\'API et nom du modèle ; guide LlamaIndex
+- API, endpoints, sandbox ; tarifs GPU illisibles
+- Docs sur facturation, limites, retraits, journal
+- API solide ; lire d\'abord conditions et avis
+- Chaque note est une évaluation de PromptQuorum tirée des pages officielles (voir « Comment cet avis a été établi »), et non le résultat de charges de travail exécutées par PromptQuorum sur la plateforme. « Global » est une pondération éditoriale, pas une moyenne arithmétique.
+- API Novita, tarifs par 1 M de tokens entrée / sortie (lus le 23 décembre 2026) : GLM 5.3 Flash 0,15 / 0,5 $, DeepSeek V4.1 Flash 0,3 / 1,2 $, Kimi K3.1 Pro 2 / 10 $
+- La page des tarifs et la doc de Novita (lues le 23 décembre 2026) listent API de modèles, Dedicated Endpoints et Agent Sandbox ; PromptQuorum n\'a trouvé aucune page produit active pour les instances GPU ou les GPU Serverless (les anciennes pages /gpus et /serverless affichaient « Page not found »)
+- Pour ces trois modèles, Together AI et Fireworks affichent les mêmes tarifs sur leurs propres pages : parité, pas de remise
+- Agent Sandbox coûte 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde ; les Dedicated Endpoints sont facturés à la seconde de GPU, y compris en état RUNNING sans requête (doc Novita)
+- La FAQ de Novita indique que les cryptomonnaies ne sont pas prises en charge ; ses conditions indiquent que les frais ne sont pas remboursables, avec des exceptions listées
+- Le journal des modifications de Novita liste des retraits de modèles les 22 et 31 décembre 2026 et un avis de sécurité daté du 8 décembre 2026, dont l\'enquête se poursuit
+- **Utilisez Novita AI si c\'est l\'API de modèles que vous voulez : des modèles open-weight facturés au token, avec une interface compatible OpenAI.** Sur les pages de tarifs lues le 23 décembre 2026, GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash portent les mêmes tarifs catalogue chez Novita, 
+- Comment fonctionne Novita AI
+- **Un compte, trois produits, d\'après la page des tarifs et la doc de Novita AI (lues le 23 décembre 2026) : API de modèles facturées au token, Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox facturé à la seconde de CPU et de mémoire.**
+- **API de modèles :** serverless, facturées au token et compatibles OpenAI. Le point d\'accès public des modèles listait 43 entrées lors de la lecture par PromptQuorum ; les API d\'embeddings et de recherche sont facturées par requête.
+- **Dedicated Endpoints :** d\'après la doc, nombre de GPU x secondes d\'exécution x prix unitaire. La facturation commence après l\'attribution du GPU pendant l\'état DEPLOYING et s\'arrête à SLEEPING ou TERMINATED. Le scale-to-zero exige Min Replicas à 0 et un délai de réduction d\'au moins 300 seco
+- **Agent Sandbox :** environnements isolés avec 1 à 8 vCPU et 1 à 8 GiB de mémoire. Selon le journal de Novita, à partir du 9 janvier 2027, les nouveaux sandboxes utilisent par défaut un accès sécurisé et un mappage de ports privé.
+- **Instances GPU :** un document sur les tarifs des instances GPU (modifié pour la dernière fois le 1er décembre 2026) est toujours en ligne mais absent de la navigation de la doc. PromptQuorum n\'a pas pu confirmer que les instances GPU ou les GPU Serverless sont toujours vendus.
+- **LlamaIndex :** le [guide officiel LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex) vous fait copier un nom de modèle depuis la Model Library, créer une clé d\'API dans les paramètres de la plateforme et utiliser la classe `NovitaAI` ; le paquet `llama-index-llms-novita` était en version 0.
+- **Inférence par lots :** la page des tarifs décrit une remise de lancement de 50 % sur les tokens d\'entrée et de sortie pour les modèles pris en charge.
+- **Les tarifs de l\'API de modèles sont publics ; les tarifs horaires par GPU des Dedicated Endpoints étaient illisibles sur les pages trouvées, aucun n\'est donc cité ici.** Tous les montants sont en dollars américains par million de tokens, d\'après la [page officielle des tarifs](https://novita.ai
+- **Exemple chiffré en tokens (calcul de PromptQuorum à partir des tarifs catalogue) :** 20 000 requêtes de 1 000 tokens d\'entrée et 300 tokens de sortie représentent 20 millions de tokens d\'entrée et 6 millions de tokens de sortie. Avec GLM 5.3 Flash, cela fait 3,00 $ + 3,00 $ = 6,00 $ ; avec Kimi 
+- **Agent Sandbox (doc, lue le 23 décembre 2026) :** 0,0000098 $ par vCPU-seconde (0,03528 $ par heure) et 0,0000032 $ par GiB-seconde (0,01152 $ par heure). Un sandbox de 2 vCPU et 4 GiB exécuté pendant 600 secondes coûte 600 x (2 x 0,0000098 + 4 x 0,0000032) = 0,01944 $, soit 0,11664 $ par heure. Le
+- **Dedicated Endpoints :** facturés à la seconde de GPU en état RUNNING, y compris sans requête. Le tarif du GPU ne figure pas dans le texte de la page ; la doc renvoie à la page des tarifs et à la console, lisez donc le tarif de votre GPU exact avant de déployer.
+- **Requêtes en échec (doc) :** les réponses HTTP 400, 401, 403, 429, 500, 503 et 504 ne sont pas facturées ; un code 499 est facturé pour les tokens réellement utilisés.
+- **Ancien document sur les instances GPU :** les 60 premiers Go de disque de conteneur sont gratuits, puis 0,005 $ par Go et par jour ; disque de volume 0,005 $ par Go et par jour ; volume réseau 0,002 $ par Go et par jour. Il n\'a pas été confirmé que les instances GPU sont toujours proposées.
+- **Paiements :** traités par Stripe ; d\'après la doc de paiement, une recharge manuelle doit dépasser 10 $, et une recharge automatique existe.
+- Les tarifs changent souvent : considérez chaque chiffre comme un instantané et confirmez-le sur la page à jour.
+- **Sur les pages de tarifs lues le 23 décembre 2026, Novita AI, Together AI et Fireworks affichent les mêmes tarifs pour GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash.** La comparaison ne porte que sur les prix catalogue, pas sur la latence, la qualité ou les limites, que PromptQuorum n\'a pas 
+- Sources : la [page des tarifs de Novita](https://novita.ai/pricing), les [tarifs de Together AI](https://www.together.ai/pricing) et le niveau Standard des [tarifs de Fireworks](https://fireworks.ai/pricing).
+- Fireworks affiche une version DeepSeek V4.1 Flash 1214 à 0,15 $ / 0,60 $ par million de tokens, tandis que Novita affiche sa version 1214 à 0,3 $ / 1,2 $. PromptQuorum n\'a pas vérifié si les deux versions sont identiques, et la ligne de Together AI était ambiguë ; elle est donc omise.
+- GPT OSS 120B ne figurait pas sur la page des tarifs de Novita lors de la lecture par PromptQuorum ; Fireworks l\'affiche à 0,15 $ / 0,60 $.
+- Les tarifs et les niveaux changent, confirmez donc la page à jour de chaque fournisseur avant de comparer.
+- Latence et adéquation au travail avec des LLM locaux
+- **Novita ne publie aucun tableau de latence ; sa console affiche vos propres mesures, et un site indépendant suit 25 modèles Novita.** Pour les utilisateurs d\'IA locale, Novita est un moyen d\'exécuter des modèles qui ne tiennent pas sur leur propre carte. L\'[aide-mémoire VRAM des distillations De
+- **Votre propre latence :** d\'après la doc LLM Metrics de Novita (modifiée pour la dernière fois le 27 novembre 2026), la console affiche les requêtes et tokens par minute, le nombre de 429, le délai avant le premier token P50 / P95 (streaming uniquement), la latence de bout en bout P50 / P99 et le 
+- **Chiffres indépendants :** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) suit 25 modèles Novita et moyenne les exécutions des endpoints sur les 5 derniers jours. Lors de la lecture par PromptQuorum le 23 décembre 2026, le délai le plus court avant le premier token de réponse
+- **Le modèle tient sur votre carte :** exécutez-le en local ; voir [la VRAM qu\'il faut pour un LLM local](/fr/local-llms/how-much-vram-local-llm).
+- **Le modèle ne tient pas :** appelez-le via l\'API de modèles au token plutôt que de louer un pod à l\'heure.
+- **Poids personnalisés :** un Dedicated Endpoint les exécute, mais le démarrage à froid typique de 5 minutes et la facturation en état RUNNING comptent pour un trafic irrégulier.
+- **Correspondances entre les produits Novita AI et les tâches courantes, de l\'adéquation forte à la faible (évaluation de PromptQuorum).**
+- **Très bien adapté :** prototyper une application avec des modèles open-weight via un client compatible OpenAI et une facturation au token.
+- **Très bien adapté :** exécuter du code généré par un modèle dans des environnements Agent Sandbox isolés, facturés à la seconde.
+- **Bien adapté :** pipelines RAG dans LlamaIndex avec la classe documentée `NovitaAI`. Le journal de Novita indique que le modèle d\'embeddings BGE-M3 (affiché à 0,01 $ par million de tokens) sera retiré le 31 décembre 2026 sans remplaçant ; choisissez un autre modèle d\'embeddings.
+- **Moins bien adapté :** entraînements longs qui exigent un tarif horaire fixe publié ; confirmez d\'abord le tarif GPU à jour, ou consultez l\'[explication de vLLM](/fr/power-local-llm/vllm-explained) pour les options de service auto-hébergé.
+- **Mal adapté :** charges qui exigent un paiement en cryptomonnaie, un solde prépayé récupérable ou aucune conservation des données chez des modèles de tiers.
+- **Faits tirés de la documentation, du journal des modifications et des conditions de Novita AI, lus le 23 décembre 2026 et rapportés tels qu\'indiqués. PromptQuorum ne les a ni testés ni vérifiés de façon indépendante.**
+- **Modèle de facturation :** dollars américains, paiement à l\'usage. L\'API de modèles est facturée au token, les endpoints à la seconde de GPU, les sandboxes à la seconde de CPU et de mémoire.
+- **Paiements :** tous les paiements passent par Stripe ; les cartes sont acceptées et la FAQ indique : « Cryptocurrency payments are not supported. » (les paiements en cryptomonnaie ne sont pas pris en charge).
+- **Remboursements :** la FAQ indique « Refunds are generally not available » (les remboursements ne sont généralement pas disponibles). Les conditions (section 8) indiquent : « All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind ca
+- **Traitement des données :** les conditions (section 10.2) indiquent que, par défaut, Novita n\'utilise pas le Content pour entraîner ses propres modèles, et décrivent une politique « Zero Data Retention » qui ne s\'applique qu\'aux « Novita-Hosted Models », pas aux « Third-Party APIs ». La section 
+- **Avis de sécurité :** l\'entrée du journal de Novita du 8 décembre 2026 rapporte qu\'un chercheur indépendant a déclaré qu\'une clé AWS de test intégrée à une requête GLM-5 envoyée via Novita AI le 6 octobre 2026 avait ensuite été consultée par un tiers. Novita indique avoir renforcé les contrôles 
+- **Retraits :** le journal liste un modèle retiré le 22 décembre 2026, ainsi que la série Kimi K2 et dix autres anciens modèles retirés le 31 décembre 2026, le plus souvent avec un remplaçant nommé. La page des tarifs en listait encore certains lors de la lecture.
+- **Limites de débit :** d\'après la doc, les comptes sont classés de T1 à T5 selon les recharges mensuelles des 3 derniers mois civils (T1 jusqu\'à 50 $, T5 à partir de 10 000 $ sur au moins un mois). Les valeurs chiffrées des limites étaient illisibles, aucune n\'est donc citée.
+- **Entreprise :** les conditions ne nomment aucune entité juridique ni adresse et indiquent le droit du Delaware, avec des tribunaux à Wilmington (Delaware). La politique de confidentialité donne une adresse e-mail de support ; PromptQuorum n\'a pas pu identifier la société exploitante à partir des p
+- **Solde du compte :** d\'après la doc des sandboxes, un solde impayé bloque les nouveaux sandboxes et met fin à ceux en cours. Les bons de crédit d\'inscription peuvent être révoqués en cas d\'activité d\'inscription suspecte.
+- **Un large catalogue d\'API avec des tarifs publics pour les sandboxes ; les lacunes concernent les tarifs GPU, les remboursements et le traitement des données chez des tiers.**
+- Mêmes tarifs catalogue que Together AI et Fireworks sur trois modèles lus
+- API compatible OpenAI et intégration LlamaIndex documentée
+- Tarifs publics des sandboxes à la seconde, vérifiables par le calcul
+- Journal des modifications avec avis datés de retrait et de sécurité
+- Tarifs par GPU des endpoints illisibles sur les pages trouvées
+- Frais non remboursables, avec des exceptions listées
+- Le zéro conservation des données ne couvre que les modèles hébergés par Novita
+- Avis de sécurité avec enquête en cours ; les conditions ne nomment aucune entité juridique
+- **Commencez par une petite recharge et l\'API de modèles, puis ajoutez des endpoints ou des sandboxes une fois les tarifs à jour lus.** Les liens mènent aux pages officielles de Novita AI.
+- Choisissez un modèle dans la Model Library, copiez son nom et vérifiez qu\'il ne figure pas sur la liste des retraits.
+- Effectuez une petite recharge via Stripe (plus de 10 $ pour une recharge manuelle) et lancez un appel de test.
+- Pour les Dedicated Endpoints, lisez le tarif à jour de votre GPU exact et réglez Min Replicas et le délai de réduction avant de déployer.
+- **Pods loués avec tarifs publiés →** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Place de marché GPU pair à pair →** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
+- **API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).
+- **Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).
+- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
+- Comment cet avis a été établi
+- **Cet avis n\'est pas un test pratique : PromptQuorum n\'a exécuté aucune charge de travail sur Novita AI.** Il repose sur des pages officielles et de la documentation lues le 23 décembre 2026, plus une source indépendante sur la latence.
+- **Officiel, lu le 23 décembre 2026 :** [page des tarifs](https://novita.ai/pricing), [FAQ de facturation](https://docs.novita.ai/fr/guides/faq), [guide LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex), la doc sur les Dedicated Endpoints, les tarifs des sandboxes, la facturation LLM, les limi
+- **Non vérifié :** tarifs horaires par GPU, disponibilité actuelle des instances GPU et des GPU Serverless, valeurs chiffrées des limites de débit, disponibilité du service et conservation réelle des données. Les anciennes pages produit GPU et Serverless affichaient « Page not found ».
+- **Sources tierces :** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) pour la latence, les pages de tarifs de Together AI et Fireworks pour la comparaison, toutes lues le même jour.
+- **Évaluation de PromptQuorum :** la notation, les niveaux d\'adéquation et les recommandations sont des jugements éditoriaux fondés sur ces sources.
+- **Langue de la doc :** le menu de la doc Novita propose l\'anglais, l\'espagnol, le portugais (Brésil), le français, l\'allemand, le néerlandais et le japonais. Cet avis a lu les pages en anglais ; une version française de la doc est [en ligne](https://docs.novita.ai/fr/guides/introduction).
+- Qu\'est-ce que Novita AI et qui est derrière ?
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme pour développeurs avec des API de modèles au token, des Dedicated Endpoints et Agent Sandbox. Ses conditions ne nomment aucune entité juridique ni adresse mais indiquent le droit du Delaware ; PromptQuorum n\'a donc 
+- Sur la page officielle des tarifs lue le 23 décembre 2026, GLM 5.3 Flash coûte 0,15 $ par million de tokens d\'entrée et 0,5 $ par million de tokens de sortie, DeepSeek V4.1 Flash 0,3 $ / 1,2 $ et Kimi K3.1 Pro 2 $ / 10 $. Les tarifs changent, confirmez-les donc sur la page à jour.
+- Quelle est la rapidité de l\'API de Novita AI et sa latence ?
+- Novita ne publie aucun tableau de latence. Sa console affiche votre propre délai avant le premier token (P50 / P95) et la latence de bout en bout sur 14 jours. Le site indépendant Artificial Analysis, lu le 23 décembre 2026, indiquait 1,58 seconde avant le premier token de réponse pour GLM-5.1 sans 
+- Quelles sont les limites de débit de Novita AI ?
+- D\'après la doc de Novita, les limites dépendent d\'un niveau de T1 à T5, fixé par les recharges mensuelles des 3 derniers mois civils. Les valeurs chiffrées étaient illisibles lors de la lecture par PromptQuorum, aucune n\'est donc citée. La console affiche le nombre de 429, et les réponses 429 ne 
+- Comment sont facturés les Dedicated Endpoints de Novita AI ?
+- D\'après la doc, la facturation vaut nombre de GPU x secondes d\'exécution x prix unitaire. Elle commence après l\'attribution du GPU pendant DEPLOYING et s\'arrête à SLEEPING ou TERMINATED ; un déploiement en état RUNNING est facturé même sans requête. Le scale-to-zero exige Min Replicas à 0 et un 
+- Comment est facturé Agent Sandbox de Novita AI ?
+- La doc des tarifs des sandboxes de Novita indique 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde ; un sandbox de 2 vCPU et 4 GiB coûte donc 0,11664 $ par heure (calcul de PromptQuorum). Le disque est actuellement gratuit dans un quota partagé de 60 GiB ; les sandboxes en pause ou arrêté
+- Novita AI propose-t-il toujours des instances GPU et des GPU Serverless ?
+- PromptQuorum n\'a pas pu le confirmer. La page des tarifs actuelle de Novita affiche les onglets Serverless (API de modèles), Dedicated et Agent Sandbox, les anciennes pages /gpus et /serverless affichaient « Page not found », et un document sur les tarifs des instances GPU reste en ligne. Interroge
+- Novita AI fonctionne-t-il avec LlamaIndex ?
+- Oui, d\'après le guide officiel : copiez un nom de modèle depuis la Model Library, créez une clé d\'API dans les paramètres de la plateforme, installez LlamaIndex et utilisez la classe NovitaAI. Le paquet llama-index-llms-novita était en version 0.5.0 sur PyPI, publié le 14 novembre 2026.
+- Peut-on payer Novita AI en cryptomonnaie, et les frais sont-ils remboursables ?
+- La FAQ de facturation indique que les paiements en cryptomonnaie ne sont pas pris en charge ; les paiements passent par Stripe. Les conditions indiquent « All fees are non-refundable », avec des exceptions possibles en cas de panne de service vérifiée imputable à Novita AI, d\'erreurs de facturation
+- Novita AI est-il moins cher que Together AI et Fireworks ?
+- Pas sur les trois modèles comparés par PromptQuorum. Les pages lues le 23 décembre 2026 affichent GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash aux mêmes tarifs chez les trois fournisseurs. Cela compare uniquement des prix catalogue, pas la vitesse ni la qualité.
+- Mes données sont-elles privées chez Novita AI, et y a-t-il des avis de sécurité ouverts ?
+- D\'après les conditions de Novita, l\'entreprise n\'utilise pas le Content pour entraîner ses propres modèles par défaut et n\'applique le zéro conservation des données qu\'aux modèles hébergés par Novita ; les fournisseurs de modèles tiers peuvent journaliser et utiliser les entrées selon leurs pro
+- [Meilleurs fournisseurs de GPU cloud (2026)](/fr/power-local-llm/best-cloud-gpu-providers) : le guide dont cet avis fait partie
+- [Avis sur Runpod (2026)](/fr/power-local-llm/runpod-review) : pods loués et serverless
+- [Avis sur Vast.ai (2026)](/fr/power-local-llm/vast-ai-review) : place de marché GPU
+- [Coût du GPU cloud à l\'heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) : comparer les tarifs horaires
+- [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis) : quand une API l\'emporte
+- [La VRAM nécessaire pour un LLM local](/fr/local-llms/how-much-vram-local-llm) : dimensionner la carte
+- Avis sur Novita AI (2026) : prix, API de modèles et latence
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme à l\'usage avec une API de modèles au token, des Dedicated Endpoints et Agent Sandbox. GLM 5.3 Flash est affiché à 0,15 $ par million de tokens d\'entrée et 0,5 $ par million de tokens de sortie. Selon Novita, les fr
+- API de modèles, Dedicated Endpoints et Agent Sandbox
+- Plateforme à l\'usage avec un catalogue d\'API de modèles au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox facturé à la seconde.
+- Reseña de Novita AI (2026): precios, API de modelos y latencia
+- Reseña de Novita AI 2026: precios, API y latencia
+- Novita AI es una plataforma de pago por uso. Según sus propias páginas (leídas el 23 de diciembre de 2026), reúne en una sola cuenta tres productos: APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox, facturado por segundo de CPU y memoria. Esta r
+- Reseña de Novita AI 2026: precios de la API de modelos por token, facturación de endpoints y sandbox, latencia y comparación con Together AI y Fireworks.
+- Novita AI (2026): GLM 5.3 Flash figura a $0,15 / $0,5 por 1M de tokens en su página de precios. Endpoints, facturación del sandbox, latencia, reembolsos y comparación con Together AI y Fireworks.
+- Desarrolladores que eligen entre una API de modelos alojada, Dedicated Endpoints y sandboxes de código
+- **Según la [página oficial de precios](https://novita.ai/pricing), leída el 23 de diciembre de 2026, Novita AI lista GLM 5.3 Flash a $0,15 de entrada y $0,5 de salida por 1M de tokens.** PromptQuorum no probó el servicio. Según sus términos, las tarifas no son reembolsables, con excepciones.
+- Según las páginas de Novita AI (leídas el 23 de diciembre de 2026), es una plataforma para desarrolladores con APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox, facturado por segundo de CPU y memoria, todo en dólares estadounidenses a través de 
+- GLM 5.3 Flash: $0,15 / $0,5 por 1M de tokens (leído el 23 de diciembre de 2026)
+- Dedicated Endpoints: por segundo de GPU, facturados en estado RUNNING incluso sin solicitudes (doc de Novita)
+- Agent Sandbox: $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo (doc de Novita)
+- Pagos: Stripe; «Cryptocurrency payments are not supported» (FAQ de Novita)
+- Reembolsos: los términos dicen «All fees are non-refundable», con excepciones listadas
+- API de modelos frente a Together AI y Fireworks
+- Latencia y encaje con los LLM locales
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma de pago por uso con una API de modelos por token, Dedicated Endpoints y Agent Sandbox, con GLM 5.3 Flash listado a $0,15 por 1M de tokens de entrada.
+- Imagina Novita AI como una tienda de cómputo de IA con tres mostradores. En el primero compras respuestas de modelos ya hechos, por palabras. En el segundo alquilas a un modelo su propia tarjeta gráfica, por segundo. En el tercero tu código recibe un pequeño ordenador aislado, también por segundo. L
+- Guía rápida de decisión. Evaluación de PromptQuorum a partir de las páginas de Novita (leídas el 23 de diciembre de 2026): encaja bien con equipos que empiezan por la API y peor con quien necesita un saldo reembolsable o tarifas por GPU publicadas antes de registrarse.
+- Quieres modelos open-weight detrás de una API compatible con OpenAI, facturada por token
+- Quieres sandboxes de código aislados, facturados por segundo de CPU y memoria
+- Necesitas un Dedicated Endpoint para tu propio modelo y aceptas que un despliegue en estado RUNNING se facture aunque no haya solicitudes (según la doc de Novita)
+- Tienes que pagar con criptomonedas (la FAQ de facturación dice que no se admiten)
+- Necesitas un saldo prepagado reembolsable (los términos dicen «All fees are non-refundable», con excepciones listadas)
+- Tendrías que enviar datos sensibles a modelos de terceros: según Novita, su política de cero retención de datos solo se aplica a los modelos alojados por Novita
+- Necesitas la hora de GPU más barata: PromptQuorum no pudo leer las tarifas de GPU de Novita, así que compara antes un marketplace en la [reseña de Runpod](/es/power-local-llm/runpod-review)
+- **Evaluación de PromptQuorum, basada en las páginas oficiales y la documentación de Novita AI leídas el 23 de diciembre de 2026. No es una prueba práctica de laboratorio.** Las puntuaciones reflejan el encaje para desarrolladores que quieren modelos abiertos alojados y capacidad dedicada opcional.
+- Tarifas iguales a Together AI y Fireworks (3 modelos)
+- Disponibilidad sin verificar; solo latencia de terceros
+- Clave de API y nombre del modelo; guía de LlamaIndex
+- API, endpoints, sandbox; tarifas de GPU ilegibles
+- Docs de facturación, límites, retiradas y cambios
+- API sólida; lee antes términos y avisos
+- Cada puntuación es una evaluación de PromptQuorum derivada de páginas oficiales (consulta «Cómo se hizo esta reseña»), no de que PromptQuorum haya ejecutado cargas en la plataforma. «Global» es una ponderación editorial, no una media aritmética.
+- Tarifas de Novita por 1M de tokens entrada / salida (leídas el 23 de diciembre de 2026): GLM 5.3 Flash $0,15 / 0,5, DeepSeek V4.1 Flash $0,3 / 1,2, Kimi K3.1 Pro $2 / 10
+- La página de precios y la doc de Novita (leídas el 23 de diciembre de 2026) listan APIs de modelos, Dedicated Endpoints y Agent Sandbox; PromptQuorum no encontró páginas de producto activas para instancias de GPU ni GPUs Serverless (las antiguas /gpus y /serverless mostraban «Page not found»)
+- En esos tres modelos, Together AI y Fireworks listan las mismas tarifas en sus propias páginas: paridad, no descuento
+- Agent Sandbox cuesta $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo; los Dedicated Endpoints se facturan por segundo de GPU, también en estado RUNNING sin solicitudes (doc de Novita)
+- La FAQ de Novita dice que no se admiten criptomonedas; sus términos dicen que las tarifas no son reembolsables, con excepciones listadas
+- El registro de cambios de Novita lista retiradas de modelos el 22 y el 31 de diciembre de 2026 y un aviso de seguridad del 8 de diciembre de 2026 cuya investigación sigue abierta
+- **Usa Novita AI si lo que quieres es la API de modelos: modelos open-weight con tarifas por token y una interfaz compatible con OpenAI.** En las páginas de precios leídas el 23 de diciembre de 2026, GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash llevan las mismas tarifas de lista en Novita, Toge
+- **Una cuenta, tres productos, según la página de precios y la doc de Novita AI (leídas el 23 de diciembre de 2026): APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox facturado por segundo de CPU y memoria.**
+- **APIs de modelos:** serverless, por token y compatibles con OpenAI. El endpoint público de modelos listaba 43 entradas cuando PromptQuorum lo leyó; las APIs de embeddings y búsqueda se cobran por solicitud.
+- **Dedicated Endpoints:** según la doc, número de GPU x segundos en ejecución x precio unitario. La facturación empieza tras la asignación de la GPU durante DEPLOYING y se detiene en SLEEPING o TERMINATED. El scale-to-zero exige Min Replicas en 0 y un retardo de reducción de al menos 300 segundos; el
+- **Agent Sandbox:** entornos aislados con 1 a 8 vCPU y 1 a 8 GiB de memoria. Según el registro de cambios de Novita, desde el 9 de enero de 2027 los sandboxes nuevos usan por defecto acceso seguro y asignación de puertos privada.
+- **Instancias de GPU:** un documento de precios de instancias de GPU (modificado por última vez el 1 de diciembre de 2026) sigue en línea, pero no figura en la navegación de la doc. PromptQuorum no pudo confirmar que las instancias de GPU o las GPUs Serverless sigan a la venta.
+- **LlamaIndex:** la [guía oficial de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex) te indica copiar un nombre de modelo de la Model Library, crear una clave de API en los ajustes de la plataforma y usar la clase `NovitaAI`; el paquete `llama-index-llms-novita` estaba en la versión 0.5.0 en
+- **Las tarifas de la API de modelos son públicas; las tarifas por hora de cada GPU de los Dedicated Endpoints no se podían leer en las páginas encontradas, por eso no se citan aquí.** Todas las cifras son dólares estadounidenses por 1M de tokens de la [página oficial de precios](https://novita.ai/pri
+- **Ejemplo de cálculo con tokens (aritmética de PromptQuorum a partir de las tarifas de lista):** 20.000 solicitudes con 1.000 tokens de entrada y 300 de salida cada una son 20M de tokens de entrada y 6M de salida. Con GLM 5.3 Flash son $3,00 + $3,00 = $6,00; con Kimi K3.1 Pro, $40 + $60 = $100. No s
+- **Agent Sandbox (doc, leída el 23 de diciembre de 2026):** $0,0000098 por vCPU-segundo ($0,03528 por hora) y $0,0000032 por GiB-segundo ($0,01152 por hora). Un sandbox de 2 vCPU y 4 GiB en marcha durante 600 segundos cuesta 600 x (2 x 0,0000098 + 4 x 0,0000032) = $0,01944, es decir, $0,11664 por hor
+- **Dedicated Endpoints:** facturados por segundo de GPU en estado RUNNING, también sin solicitudes. La tarifa de la GPU no está en el texto de la página; la doc remite a la página de precios y a la consola, así que lee la tarifa de tu GPU exacta antes de desplegar.
+- **Solicitudes fallidas (doc):** las respuestas HTTP 400, 401, 403, 429, 500, 503 y 504 no se cobran; un 499 se cobra por los tokens realmente usados.
+- **Documento antiguo de instancias de GPU:** los primeros 60 GB de disco de contenedor son gratuitos y después cuestan $0,005 por GB y día; disco de volumen $0,005 por GB y día; volumen de red $0,002 por GB y día. No se confirmó que las instancias de GPU sigan ofreciéndose.
+- **Pagos:** los procesa Stripe; según la doc de pagos, una recarga manual debe superar los $10 y existe una opción de recarga automática.
+- Los precios cambian a menudo: trata cada cifra como una instantánea y confírmala en la página actual.
+- API de modelos frente a Together AI y Fireworks
+- **En las páginas de precios leídas el 23 de diciembre de 2026, Novita AI, Together AI y Fireworks listan las mismas tarifas para GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash.** La comparación cubre solo precios de lista, no latencia, calidad ni límites, que PromptQuorum no midió. Dólares estad
+- Fuentes: la [página de precios de Novita](https://novita.ai/pricing), los [precios de Together AI](https://www.together.ai/pricing) y el nivel Standard de los [precios de Fireworks](https://fireworks.ai/pricing).
+- Fireworks lista una versión DeepSeek V4.1 Flash 1214 a $0,15 / $0,60 por 1M de tokens, mientras que Novita lista su versión 1214 a $0,3 / $1,2. PromptQuorum no verificó si las dos versiones son idénticas, y la fila de Together AI era ambigua, por lo que se omite.
+- GPT OSS 120B no estaba en la página de precios de Novita cuando PromptQuorum la leyó; Fireworks lo lista a $0,15 / $0,60.
+- Las tarifas y los niveles cambian, así que confirma la página actual de cada proveedor antes de comparar.
+- Latencia y encaje con los LLM locales
+- **Novita no publica una tabla de latencia; su consola muestra tus propias cifras y un sitio independiente sigue 25 modelos de Novita.** Para quien usa IA local, Novita es una forma de ejecutar modelos que no caben en tu propia tarjeta. La [hoja de referencia de VRAM de las destilaciones de DeepSeek-
+- **Tu propia latencia:** según la doc de LLM Metrics de Novita (modificada por última vez el 27 de noviembre de 2026), la consola muestra solicitudes y tokens por minuto, recuentos de 429, tiempo hasta el primer token P50 / P95 (solo streaming), latencia de extremo a extremo P50 / P99 y rendimiento d
+- **Cifras independientes:** [Artificial Analysis](https://artificialanalysis.ai/es/providers/novita) sigue 25 modelos de Novita y promedia ejecuciones de endpoints de los últimos 5 días. Cuando PromptQuorum lo leyó el 23 de diciembre de 2026, el menor tiempo hasta el primer token de respuesta entre e
+- **El modelo no cabe:** llámalo con la API de modelos por token en lugar de alquilar un pod por horas.
+- **Pesos propios:** un Dedicated Endpoint los ejecuta, pero el arranque en frío típico de 5 minutos y la facturación en estado RUNNING importan con tráfico irregular.
+- **Correspondencias entre los productos de Novita AI y tareas habituales, de encaje fuerte a débil (evaluación de PromptQuorum).**
+- **Encaje fuerte:** prototipar una app con modelos open-weight usando un cliente compatible con OpenAI y facturación por token.
+- **Encaje fuerte:** ejecutar código generado por un modelo en entornos aislados de Agent Sandbox, facturados por segundo.
+- **Buen encaje:** pipelines RAG en LlamaIndex con la clase documentada `NovitaAI`. El registro de cambios de Novita indica que el modelo de embeddings BGE-M3 (listado a $0,01 por 1M de tokens) se retira el 31 de diciembre de 2026 sin sustituto, así que elige otro modelo de embeddings.
+- **Encaje débil:** entrenamientos largos que necesitan una tarifa horaria fija publicada; confirma primero la tarifa de GPU actual o consulta la [explicación de vLLM](/es/power-local-llm/vllm-explained) para opciones de servicio autoalojado.
+- **Encaje pobre:** cargas que exigen pago con criptomonedas, dinero prepagado recuperable o ninguna retención de datos en modelos de terceros.
+- **Datos de la documentación, el registro de cambios y los términos de Novita AI, leídos el 23 de diciembre de 2026 y citados tal como figuran. PromptQuorum no los probó ni los verificó de forma independiente.**
+- **Modelo de facturación:** dólares estadounidenses, pago por uso. La API de modelos se factura por token, los endpoints por segundo de GPU y los sandboxes por segundo de CPU y memoria.
+- **Pagos:** todos los pagos los procesa Stripe; se aceptan tarjetas y la FAQ dice: «Cryptocurrency payments are not supported.» (no se admiten pagos con criptomonedas).
+- **Reembolsos:** la FAQ dice «Refunds are generally not available» (los reembolsos no suelen estar disponibles). Los términos (sección 8) dicen: «All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.» Pueden aplicarse 
+- **Tratamiento de datos:** los términos (sección 10.2) dicen que, por defecto, Novita no usa el Content para entrenar sus propios modelos, y describen una política «Zero Data Retention» que se aplica solo a los «Novita-Hosted Models», no a las «Third-Party APIs». La sección 6.4 dice que los proveedor
+- **Aviso de seguridad:** la entrada del registro de cambios de Novita del 8 de diciembre de 2026 informa de que un investigador independiente dijo que una clave de AWS de prueba incrustada en una solicitud GLM-5 enviada a través de Novita AI el 6 de octubre de 2026 fue accedida después por un tercero
+- **Retiradas:** el registro lista un modelo que se retira el 22 de diciembre de 2026 y la serie Kimi K2 más otros diez modelos antiguos el 31 de diciembre de 2026, casi siempre con un sustituto indicado. La página de precios aún listaba algunos al leerla.
+- **Límites de uso:** según la doc, las cuentas se sitúan en niveles de T1 a T5 según las recargas mensuales de los últimos 3 meses naturales (T1 hasta $50, T5 desde $10.000 en al menos un mes). Los valores numéricos de los límites no se podían leer, así que no se citan.
+- **Empresa:** los términos no nombran ninguna entidad legal ni dirección e indican la ley de Delaware, con tribunales en Wilmington (Delaware). La política de privacidad da una dirección de correo de soporte; PromptQuorum no pudo identificar la empresa operadora a partir de las páginas leídas.
+- **Saldo de la cuenta:** según la doc de sandboxes, un saldo vencido impide crear sandboxes nuevos y termina los que están en marcha. Los vales de crédito de registro pueden revocarse por actividad de registro sospechosa.
+- **Un catálogo amplio de API con tarifas públicas de sandbox; las lagunas están en las tarifas de GPU, los reembolsos y el tratamiento de datos con terceros.**
+- Mismas tarifas de lista que Together AI y Fireworks en tres modelos leídos
+- API compatible con OpenAI e integración documentada con LlamaIndex
+- Tarifas públicas de sandbox por segundo, con base de cálculo comprobable
+- Registro de cambios con avisos fechados de retirada y de seguridad
+- Tarifas por GPU de los endpoints ilegibles en las páginas encontradas
+- Tarifas no reembolsables, con excepciones listadas
+- Sin pagos con criptomonedas
+- La cero retención de datos solo cubre los modelos alojados por Novita
+- Aviso de seguridad con investigación en curso; los términos no nombran ninguna entidad legal
+- **Empieza con una recarga pequeña y la API de modelos, y añade endpoints o sandboxes cuando hayas leído las tarifas actuales.** Los enlaces llevan a las páginas oficiales de Novita AI.
+- Elige un modelo en la Model Library, copia su nombre y comprueba que no esté en la lista de retiradas.
+- Haz una recarga pequeña con Stripe (más de $10 en una recarga manual) y lanza una llamada de prueba.
+- Para Dedicated Endpoints, lee la tarifa actual de tu GPU exacta y ajusta Min Replicas y el retardo de reducción antes de desplegar.
+- **La alternativa adecuada depende de si quieres una API, un pod alquilado o tu propio hardware.**
+- **Pods alquilados con tarifas publicadas →** [reseña de Runpod](/es/power-local-llm/runpod-review).
+- **Marketplace de GPU entre particulares →** [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).
+- **Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.
+- **API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).
+- **Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).
+- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
+- **Esta reseña no es una prueba práctica: PromptQuorum no ejecutó cargas de trabajo en Novita AI.** Se basa en páginas oficiales y documentación leídas el 23 de diciembre de 2026, más una fuente independiente de latencia.
+- **Oficial, leído el 23 de diciembre de 2026:** [página de precios](https://novita.ai/pricing), [FAQ de facturación](https://docs.novita.ai/es/guides/faq), [guía de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex), la doc sobre Dedicated Endpoints, precios de sandbox, facturación de LLM, lími
+- **No verificado:** tarifas por hora de cada GPU, si las instancias de GPU y las GPUs Serverless siguen ofreciéndose, valores numéricos de los límites, disponibilidad y la retención real de datos. Las antiguas páginas de producto de GPU y Serverless mostraban «Page not found».
+- **Fuentes de terceros:** [Artificial Analysis](https://artificialanalysis.ai/es/providers/novita) para la latencia y las páginas de precios de Together AI y Fireworks para la comparación, todas leídas el mismo día.
+- **Evaluación de PromptQuorum:** la puntuación, los niveles de encaje y las recomendaciones son juicio editorial sobre esas fuentes.
+- **Idioma de la doc:** el menú de la doc de Novita ofrece inglés, español, portugués (Brasil), francés, alemán, neerlandés y japonés. Esta reseña leyó las páginas en inglés; hay una versión de la doc [en español](https://docs.novita.ai/es/guides/introduction).
+- ¿Qué es Novita AI y quién está detrás?
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma para desarrolladores con APIs de modelos por token, Dedicated Endpoints y Agent Sandbox. Sus términos no nombran ninguna entidad legal ni dirección, e indican la ley de Delaware; por eso PromptQuorum no pudo i
+- En la página oficial de precios leída el 23 de diciembre de 2026, GLM 5.3 Flash cuesta $0,15 por 1M de tokens de entrada y $0,5 por 1M de tokens de salida, DeepSeek V4.1 Flash $0,3 / $1,2 y Kimi K3.1 Pro $2 / $10. Los precios cambian, así que confírmalos en la página actual.
+- ¿Qué velocidad y latencia tiene la API de Novita AI?
+- Novita no publica una tabla de latencia. Su consola muestra tu propio tiempo hasta el primer token (P50 / P95) y la latencia de extremo a extremo de los últimos 14 días. El sitio independiente Artificial Analysis, leído el 23 de diciembre de 2026, indicaba 1,58 segundos hasta el primer token de resp
+- ¿Qué límites de uso tiene Novita AI?
+- Según la doc de Novita, los límites dependen de un nivel de T1 a T5, fijado por las recargas mensuales de los últimos 3 meses naturales. Los valores numéricos no se podían leer cuando PromptQuorum consultó la página, así que no se citan. La consola muestra los recuentos de 429, y las respuestas 429 
+- ¿Cómo se facturan los Dedicated Endpoints de Novita AI?
+- Según la doc, la facturación es número de GPU x segundos en ejecución x precio unitario. Empieza tras la asignación de la GPU durante DEPLOYING y se detiene en SLEEPING o TERMINATED; un despliegue en estado RUNNING se factura aunque no haya solicitudes. El scale-to-zero necesita Min Replicas en 0 y 
+- ¿Cómo se factura Agent Sandbox de Novita AI?
+- La doc de precios de sandbox de Novita indica $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo, de modo que un sandbox de 2 vCPU y 4 GiB cuesta $0,11664 por hora (aritmética de PromptQuorum). El disco es gratuito por ahora dentro de una cuota compartida de 60 GiB; los sandboxes en pausa o de
+- ¿Novita AI sigue ofreciendo instancias de GPU y GPUs Serverless?
+- PromptQuorum no pudo confirmarlo. La página de precios actual de Novita muestra las pestañas Serverless (APIs de modelos), Dedicated y Agent Sandbox, las antiguas /gpus y /serverless mostraban «Page not found», y un documento de precios de instancias de GPU sigue en línea. Pregunta al soporte de Nov
+- ¿Novita AI funciona con LlamaIndex?
+- Sí, según la guía oficial: copia un nombre de modelo de la Model Library, crea una clave de API en los ajustes de la plataforma, instala LlamaIndex y usa la clase NovitaAI. El paquete llama-index-llms-novita estaba en la versión 0.5.0 en PyPI, subido el 14 de noviembre de 2026.
+- ¿Puedo pagar Novita AI con criptomonedas y las tarifas son reembolsables?
+- La FAQ de facturación dice que no se admiten pagos con criptomonedas; los pagos pasan por Stripe. Los términos dicen «All fees are non-refundable», con excepciones que pueden aplicarse ante una interrupción verificada del servicio atribuible a Novita AI, errores de facturación o cuando lo exija la l
+- ¿Novita AI es más barato que Together AI y Fireworks?
+- No en los tres modelos que PromptQuorum comparó. Las páginas leídas el 23 de diciembre de 2026 listan GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash a las mismas tarifas en los tres proveedores. Esto compara solo precios de lista, no velocidad ni calidad.
+- ¿Mis datos son privados en Novita AI y hay avisos de seguridad abiertos?
+- Según los términos de Novita, por defecto no usa el Content para entrenar sus propios modelos y aplica la cero retención de datos solo a los modelos alojados por Novita; los proveedores de modelos de terceros pueden registrar y usar las entradas según sus propios términos. El registro de cambios del
+- [Mejores proveedores de GPU en la nube (2026)](/es/power-local-llm/best-cloud-gpu-providers): la guía a la que pertenece esta reseña
+- [Reseña de Runpod (2026)](/es/power-local-llm/runpod-review): pods alquilados y serverless
+- [Reseña de Vast.ai (2026)](/es/power-local-llm/vast-ai-review): marketplace de GPU
+- [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour): compara tarifas por hora
+- [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis): cuándo gana una API
+- [Mejores pasarelas de API de LLM (2026)](/es/local-llms/best-llm-api-gateway-2026): enruta entre proveedores
+- Reseña de Novita AI (2026): precios, API de modelos y latencia
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma de pago por uso con una API de modelos por token, Dedicated Endpoints y Agent Sandbox. GLM 5.3 Flash figura a $0,15 por 1M de tokens de entrada y $0,5 por 1M de tokens de salida. Según Novita, las tarifas no s
+- API de modelos, Dedicated Endpoints y Agent Sandbox
+- Plataforma de pago por uso con un catálogo de API de modelos por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox facturado por segundo.
+- Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ
+- Novita AIレビュー2026：料金・API・レイテンシ
+- Novita AIは従量課金のプラットフォームです。公式ページによると（2026年12月23日に読み取った内容）、1つのアカウントで3つの製品が使えます。トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxです。このレビューでは、[Novita AI公式の料金ページ](https://novita.ai/pricing)、課金・レート制限・変更履歴のドキュメント、利用規約を読み、独立したレイテンシの情報源を加えて、モデルAPIの料金をTogether AIおよびFireworksと比較
+- Novita AIレビュー2026：トークン単価のモデルAPI、エンドポイントとサンドボックスの課金、レイテンシのデータ、Together AIとFireworksとの比較。実機テストなし。
+- Novita AI（2026）：料金ページではGLM 5.3 Flashが入力100万トークンあたり0.15ドル、出力0.5ドル。エンドポイント、サンドボックスの課金、レイテンシ、返金、Together AIとFireworksとの比較。
+- ホスト型モデルAPI、Dedicated Endpoints、コードサンドボックスのどれを選ぶか検討している開発者
+- **[公式の料金ページ](https://novita.ai/pricing)によると（2026年12月23日に読み取った内容）、Novita AIのモデルAPIではGLM 5.3 Flashが入力100万トークンあたり0.15ドル、出力0.5ドルです。** PromptQuorumはこのサービスをテストしていません。規約では料金は返金不可とされ、例外が定められています。
+- Novita AI自身のページによると（2026年12月23日に読み取った内容）、トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxを持つ開発者向けプラットフォームで、請求はStripe経由の米ドルです。ハードウェアを運用せずに、OpenAI互換APIの背後でオープンウェイトのモデルを使いたいチームに向いています。
+- モデルAPI：GLM 5.3 Flashは入力・出力100万トークンあたり0.15ドル／0.5ドル（2026年12月23日に読み取った内容）
+- Dedicated Endpoints：GPU秒単位。RUNNING状態ではリクエストがなくても課金（Novitaのドキュメント）
+- Agent Sandbox：vCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドル（Novitaのドキュメント）
+- 支払い：Stripe。「Cryptocurrency payments are not supported」（NovitaのFAQ）
+- 返金：規約は「All fees are non-refundable」とし、例外を定めています
+- モデルAPIをTogether AI・Fireworksと比較
+- Novita AIは、公式ページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを備えた従量課金のプラットフォームで、GLM 5.3 Flashは入力100万トークンあたり0.15ドルと掲載されています。
+- Novita AIは、窓口が3つあるAI計算のお店だと考えてください。1つ目の窓口では、完成済みモデルの回答を言葉の量に応じて買えます。2つ目では、モデル専用のグラフィックスカードを秒単位で借ります。3つ目では、あなたのコードに隔離された小さなコンピューターが秒単位で割り当てられます。多くの人に必要なのは1つ目だけです。
+- 簡易的な判断ガイドです。Novitaの公式ページ（2026年12月23日に読み取った内容）に基づくPromptQuorumの評価では、APIを最初に使いたいチームには向いていますが、返金可能な残高や公開されたGPU単価を登録前に求める方には向きません。
+- トークン単位で課金される、OpenAI互換APIの背後のオープンウェイトモデルが欲しい方
+- すでにLlamaIndexを使っていて、ドキュメント化されたNovita連携が欲しい方
+- CPUとメモリの秒単位で課金される、隔離されたコードサンドボックスが欲しい方
+- 自分のモデル用にDedicated Endpointが必要で、RUNNING状態のデプロイはリクエストがなくても課金されること（Novitaのドキュメントによる）を受け入れられる方
+- 暗号資産で支払う必要がある方（課金FAQでは非対応）
+- 返金可能なプリペイド残高が必要な方（規約は「All fees are non-refundable」とし、例外を定めています）
+- 機密データをサードパーティのモデルに送る必要がある方：Novitaによると、データ保持ゼロの方針はNovitaがホストするモデルにのみ適用されます
+- GPUの1時間あたりの最安値が必要な方：PromptQuorumはNovitaのGPU単価を読み取れなかったため、まず[Runpodレビュー](/ja/power-local-llm/runpod-review)でマーケットプレイスと比較してください
+- **Novita AIの公式ページとドキュメント（2026年12月23日に読み取った内容）に基づくPromptQuorumの評価です。実機での検証テストではありません。** スコアは、ホスト型のオープンモデルと専有キャパシティ（任意）を求める開発者への適合度を示します。
+- 読んだ3モデルでTogether AI・Fireworksと同額
+- APIキーとモデル名。LlamaIndexの手順あり
+- API、エンドポイント、サンドボックス。GPU単価は不明
+- 各スコアは公式ページから導いたPromptQuorumの評価であり（「このレビューの作り方」参照）、PromptQuorumがプラットフォーム上でワークロードを実行した結果ではありません。「総合」は編集上の重み付けで、算術平均ではありません。
+- NovitaのモデルAPI定価（入力・出力100万トークンあたり、2026年12月23日に読み取った内容）：GLM 5.3 Flashは0.15ドル／0.5ドル、DeepSeek V4.1 Flashは0.3ドル／1.2ドル、Kimi K3.1 Proは2ドル／10ドル
+- Novitaの料金ページとドキュメント（2026年12月23日に読み取った内容）にはモデルAPI、Dedicated Endpoints、Agent Sandboxが載っています。PromptQuorumはGPUインスタンスやServerless GPUの有効な製品ページを見つけられませんでした（旧ページ /gpus と /serverless は「Page not found」でした）
+- この3モデルでは、Together AIとFireworksも各社のページで同じ料金を掲載しています。割引ではなく同水準です
+- Agent SandboxはvCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドル。Dedicated EndpointsはGPU秒単位で、RUNNING状態ならリクエストがなくても課金されます（Novitaのドキュメント）
+- NovitaのFAQでは暗号資産は非対応とされ、規約では料金は返金不可（例外あり）とされています
+- Novitaの変更履歴には、2026年12月22日と31日のモデル提供終了と、調査が続いている2026年12月8日付のセキュリティ告知が載っています
+- **モデルAPIが目的なら、Novita AIは選択肢になります。トークン単位の料金で、OpenAI互換のインターフェースでオープンウェイトモデルを使えます。** 2026年12月23日に読み取った料金ページでは、GLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashの定価はNovita、Together AI、Fireworksで同じです。したがってNovitaを選ぶ理由は、定価の安さではなく、カタログ、ツール、課金ルールにあります。\n\n**本番データを送る前に、規約と変更履歴を読んでください。** Novitaの規約では、データ保持ゼロはNovi
+- **Novita AIの料金ページとドキュメント（2026年12月23日に読み取った内容）によると、1つのアカウントで3つの製品があります。トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxです。**
+- **モデルAPI：** サーバーレスでトークン単位の課金、OpenAI互換です。PromptQuorumが読んだ時点で、公開のモデル一覧エンドポイントには43件が載っていました。埋め込みと検索のAPIはリクエスト単位の料金です。
+- **Dedicated Endpoints：** ドキュメントによると、課金はGPU数×稼働秒数×単価です。DEPLOYING中にGPUが割り当てられてから始まり、SLEEPINGまたはTERMINATEDで止まります。ゼロへのスケールダウンにはMin Replicasを0にし、縮小までの遅延を300秒以上にする必要があります。コールドスタートは通常約5分で、作成後にGPUの種類は変更できません。ドキュメントにはvLLMとSGLangのエンジンが載っています。
+- **Agent Sandbox：** 1〜8 vCPU、1〜8 GiBメモリの隔離環境です。Novitaの変更履歴によると、2027年1月9日以降、新しいサンドボックスは安全なアクセスとプライベートなポートマッピングが既定になります。
+- **GPUインスタンス：** GPUインスタンスの料金ドキュメント（最終更新は2026年12月1日）はまだ公開されていますが、ドキュメントのナビゲーションにはありません。PromptQuorumは、GPUインスタンスやServerless GPUが今も販売されているかを確認できませんでした。
+- **LlamaIndex：** [公式のLlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)では、Model Libraryからモデル名をコピーし、プラットフォーム設定でAPIキーを作成して`NovitaAI`クラスを使います。`llama-index-llms-novita`パッケージはPyPIでバージョン0.5.0でした（2026年11月14日にアップロード）。
+- **バッチ推論：** 料金ページには、対応モデルの入力・出力トークンに導入期間の50%割引があると書かれています。
+- **モデルAPIの料金は公開されています。Dedicated EndpointsのGPUごとの時間単価は、見つかったページでは読み取れなかったため、ここでは記載しません。** 金額はすべて、[公式の料金ページ](https://novita.ai/pricing)（2026年12月23日に読み取った内容）の100万トークンあたりの米ドルです。同ページにはキャッシュ読み取りの料金も載っています。
+- **トークンの計算例（定価からPromptQuorumが計算）：** 入力1,000トークン、出力300トークンのリクエストを20,000件送ると、入力2,000万トークン、出力600万トークンです。GLM 5.3 Flashなら3.00ドル＋3.00ドル＝6.00ドル、Kimi K3.1 Proなら40ドル＋60ドル＝100ドルです。キャッシュ割引とバッチ割引は含みません。
+- **Agent Sandbox（ドキュメント、2026年12月23日に読み取った内容）：** vCPU秒あたり0.0000098ドル（1時間0.03528ドル）、GiB秒あたり0.0000032ドル（1時間0.01152ドル）。2 vCPU・4 GiBのサンドボックスを600秒動かすと、600×（2×0.0000098＋4×0.0000032）＝0.01944ドル、1時間なら0.11664ドルです。ディスクは現在無料で、テンプレートとスナップショットは60 GiBの無料枠を共有し、超過分は1 GiBあたり1時間0.00009ドルです。
+- **Dedicated Endpoints：** RUNNING状態ではリクエストがなくてもGPU秒単位で課金されます。GPU単価はページ本文になく、ドキュメントは料金ページとコンソールを案内しているため、デプロイ前に使用するGPUの単価を確認してください。
+- **失敗したリクエスト（ドキュメント）：** HTTP 400、401、403、429、500、503、504は課金されません。499は実際に使われたトークン分が課金されます。
+- **古いGPUインスタンスのドキュメント：** コンテナディスクは最初の60 GBが無料、その後は1 GBあたり1日0.005ドル。ボリュームディスクは1 GBあたり1日0.005ドル、ネットワークボリュームは1 GBあたり1日0.002ドルです。GPUインスタンスが今も提供されているかは確認できませんでした。
+- **支払い：** Stripeで処理されます。支払いドキュメントによると、手動チャージは10ドルを超える必要があり、自動チャージの設定もあります。
+- 料金は頻繁に変わります。すべての数値は時点の記録として扱い、最新のページで確認してください。
+- モデルAPIをTogether AI・Fireworksと比較
+- **2026年12月23日に読み取った料金ページでは、Novita AI、Together AI、FireworksはGLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashで同じ料金を掲載しています。** この比較は定価のみで、PromptQuorumが測定していないレイテンシ、品質、制限は含みません。入力・出力100万トークンあたりの米ドルです。
+- 出典：[Novitaの料金ページ](https://novita.ai/pricing)、[Together AIの料金](https://www.together.ai/pricing)、[Fireworksの料金](https://fireworks.ai/pricing)のStandardティア。
+- FireworksはDeepSeek V4.1 Flash 1214を100万トークンあたり0.15ドル／0.60ドルで掲載しており、Novitaは同じ1214を0.3ドル／1.2ドルで掲載しています。PromptQuorumは両者が同一ビルドかを確認しておらず、Together AIの該当行は判読が曖昧だったため省いています。
+- GPT OSS 120Bは、PromptQuorumが読んだ時点でNovitaの料金ページに載っていませんでした。Fireworksは0.15ドル／0.60ドルで掲載しています。
+- 料金とティアは変わるため、比較する前に各社の最新ページを確認してください。
+- **Novitaはレイテンシの表を公開しておらず、自分の数値はコンソールで確認できます。独立したサイトが25のNovitaモデルを追跡しています。** ローカルAIを使う方にとって、Novitaは手元のカードに収まらないモデルを動かす手段になります。PromptQuorumの[DeepSeek-R1蒸留モデルのVRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)では、Q4_K_Mで32B蒸留が約20.5 GB、70Bが約44 GBとされており、大きなモデルがAPIに回ることが多い理由です。
+- **自分のレイテンシ：** NovitaのLLM Metricsドキュメント（最終更新は2026年11月27日）によると、コンソールには直近14日間の毎分リクエスト数とトークン数、429の件数、最初のトークンまでの時間P50／P95（ストリーミングのみ）、エンドツーエンドのレイテンシP50／P99、トークンスループットが表示されます。
+- **独立した数値：** [Artificial Analysis](https://artificialanalysis.ai/ja/providers/novita)は25のNovitaモデルを追跡し、直近5日間のエンドポイント実行を平均しています。PromptQuorumが2026年12月23日に読んだ時点で、最初の回答トークンまでの時間が最も短かったのはGLM-5.1（推論なし）の1.58秒で、多くの推論モデルは25〜65秒でした。これは第三者の数値でPromptQuorumの測定ではなく、地域や負荷によって異なります。
+- **モデルが手元のカードに収まる場合：** ローカルで動かしてください。[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)を参照してください。
+- **収まらない場合：** Podを時間単位で借りる代わりに、モデルAPIでトークン単位で呼び出します。
+- **独自の重み：** Dedicated Endpointで動かせますが、通常約5分のコールドスタートとRUNNING状態の課金は、負荷が不規則な場合に効いてきます。
+- **Novita AIの製品と代表的な用途の対応を、適合度の高い順に示します（PromptQuorumの評価）。**
+- **高い適合：** OpenAI互換クライアントとトークン課金で、オープンウェイトモデルを使ったアプリを試作する。
+- **高い適合：** モデルが生成したコードを、秒単位課金の隔離されたAgent Sandbox環境で実行する。
+- **良い適合：** ドキュメント化された`NovitaAI`クラスを使ったLlamaIndexのRAGパイプライン。Novitaの変更履歴では、埋め込みモデルBGE-M3（100万トークンあたり0.01ドルで掲載）が2026年12月31日に代替なしで提供終了と記載されているため、別の埋め込みモデルを選んでください。
+- **やや弱い適合：** 公開された固定の時間単価が必要な長時間の学習。先に最新のGPU単価を確認するか、セルフホスト型の選択肢について[vLLMの解説](/ja/power-local-llm/vllm-explained)を参照してください。
+- **不向き：** 暗号資産での支払い、返金可能なプリペイド、サードパーティモデルでのデータ保持ゼロが必要なワークロード。
+- **Novita AIのドキュメント、変更履歴、規約（2026年12月23日に読み取った内容）にある事実を、記載どおりに引用しています。PromptQuorumは独自にテストや検証をしていません。**
+- **課金モデル：** 米ドル、従量課金。モデルAPIはトークン単位、エンドポイントはGPU秒単位、サンドボックスはCPUとメモリの秒単位です。
+- **支払い：** すべてStripeで処理されます。カードに対応し、FAQには「Cryptocurrency payments are not supported.」（暗号資産での支払いは非対応）とあります。
+- **返金：** FAQには「Refunds are generally not available」（返金は原則できません）とあります。規約（第8条）は「All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.」としています。Novita AIに起因すると確認されたサービス停止や技術的障害、重複または誤った請求を伴う課金エラー、適用法令で求められる場合には例外が適用されることがあり
+- **データの扱い：** 規約（第10.2条）によると、Novitaは既定ではContentを自社モデルの学習に使わず、「Zero Data Retention」方針は「Novita-Hosted Models」にのみ適用され、「Third-Party APIs」には適用されません。第6.4条によると、サードパーティのモデル提供者は、各社の規約に従って入出力をログ化、保持、レビュー、学習を含めて利用することがあります。プライバシーポリシー（2026年5月13日付）は、顧客に代わって処理する顧客コンテンツには適用されないとしています。
+- **セキュリティ告知：** Novitaの2026年12月8日付の変更履歴は、2026年10月6日にNovita AI経由で送られたGLM-5リクエストに埋め込まれたテスト用AWSキーが、その後第三者にアクセスされたと独立の研究者が述べたと伝えています。Novitaはアクセス制御の強化、内部認証情報のローテーション、リクエスト処理経路の確認を行ったとし、「Our investigation is ongoing」と記し、最近のリクエストに含めた認証情報のローテーションを推奨しています。
+- **提供終了：** 変更履歴には、2026年12月22日に終了するモデルが1つと、2026年12月31日に終了するKimi K2シリーズおよび旧モデル10件が載っており、多くは後継モデルが示されています。読んだ時点で、料金ページにはその一部がまだ載っていました。
+- **レート制限：** ドキュメントによると、アカウントは直近3暦月の月間チャージ額に応じてT1〜T5に分かれます（T1は50ドル以下、T5は少なくとも1か月に10,000ドル以上）。具体的な制限値は読み取れなかったため、記載しません。
+- **運営会社：** 規約には法人名も住所もなく、デラウェア州法とデラウェア州ウィルミントンの裁判所が定められています。プライバシーポリシーにはサポートのメールアドレスがあります。PromptQuorumは、読んだページから運営会社を特定できませんでした。
+- **アカウント残高：** サンドボックスのドキュメントによると、残高が延滞すると新しいサンドボックスを開始できず、実行中のものも終了します。登録の不審な動きがあると、サインアップ用のクレジットバウチャーが取り消されることがあります。
+- **幅広いAPIカタログと公開されたサンドボックス料金が強みで、弱点はGPU単価、返金、サードパーティでのデータの扱いです。**
+- 読んだ3モデルでTogether AI・Fireworksと同じ定価
+- OpenAI互換APIと、ドキュメント化されたLlamaIndex連携
+- 計算の根拠が確認できる、秒単位のサンドボックス料金の公開
+- 提供終了とセキュリティの告知が日付付きで載る変更履歴
+- エンドポイントのGPUごとの単価が、見つかったページでは読み取れない
+- データ保持ゼロはNovitaがホストするモデルのみ
+- **最初は少額のチャージとモデルAPIから始め、最新の単価を確認してからエンドポイントやサンドボックスを追加してください。** リンクはNovita AIの公式ページです。
+- Model Libraryでモデルを選んでモデル名をコピーし、提供終了リストにないか確認します。
+- Stripeで少額をチャージし（手動チャージは10ドル超）、テスト呼び出しを実行します。
+- Dedicated Endpointsでは、使用するGPUの最新単価を確認し、デプロイ前にMin Replicasと縮小までの遅延を設定します。
+- **適した代替は、APIがほしいのか、借りたPodか、自前のハードウェアかによって変わります。**
+- **料金が公開されたレンタルPod →** [Runpodレビュー](/ja/power-local-llm/runpod-review)。
+- **ピアツーピアのGPUマーケットプレイス →** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。
+- **ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。
+- **APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。
+- **レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。
+- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
+- **このレビューは実機テストではありません。PromptQuorumはNovita AI上でワークロードを実行していません。** 2026年12月23日に読み取った公式ページとドキュメントに、独立したレイテンシの情報源1つを加えて作成しています。
+- **公式（2026年12月23日に読み取った内容）：** [料金ページ](https://novita.ai/pricing)、[課金FAQ](https://docs.novita.ai/ja/guides/faq)、[LlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)、Dedicated Endpoints・サンドボックス料金・LLM課金・レート制限・メトリクス・バッチ推論・変更履歴のドキュメント、[利用規約](https://novita.ai/legal/terms-of-service)、[プライバシーポリシー](h
+- **未確認：** GPUごとの時間単価、GPUインスタンスとServerless GPUが今も提供されているか、具体的なレート制限値、稼働率、実際のデータ保持。旧GPU・Serverlessの製品ページは「Page not found」でした。
+- **第三者：** レイテンシは[Artificial Analysis](https://artificialanalysis.ai/ja/providers/novita)、比較にはTogether AIとFireworksの料金ページ。いずれも同日に読み取りました。
+- **PromptQuorumの評価：** スコアカード、適合度、おすすめは、これらの情報源に基づく編集上の判断です。
+- **日本語ドキュメント：** Novitaのドキュメントのメニューには英語、スペイン語、ポルトガル語（ブラジル）、フランス語、ドイツ語、オランダ語、日本語があります。このレビューでは英語のページを読みましたが、[日本語版のドキュメント](https://docs.novita.ai/ja/guides/introduction)も公開されています。
+- Novita AIとは何で、運営しているのは誰ですか？
+- Novita AI自身のページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを持つ開発者向けプラットフォームです。規約には法人名も住所もなくデラウェア州法が定められているため、PromptQuorumは読んだページから運営会社を特定できませんでした。
+- 2026年12月23日に読み取った公式の料金ページでは、GLM 5.3 Flashは入力100万トークンあたり0.15ドル、出力100万トークンあたり0.5ドル、DeepSeek V4.1 Flashは0.3ドル／1.2ドル、Kimi K3.1 Proは2ドル／10ドルです。料金は変わるため、最新のページで確認してください。
+- Novita AIのAPIはどのくらい速く、レイテンシはどうですか？
+- Novitaはレイテンシの表を公開していません。コンソールには直近14日間の最初のトークンまでの時間（P50／P95）とエンドツーエンドのレイテンシが表示されます。独立サイトのArtificial Analysisは、2026年12月23日に読んだ時点で、GLM-5.1（推論なし）の最初の回答トークンまで1.58秒、多くの推論モデルで25〜65秒としていました。これは第三者の平均値で、PromptQuorumの測定ではありません。
+- Novita AIのレート制限はどうなっていますか？
+- Novitaのドキュメントによると、制限は直近3暦月の月間チャージ額で決まるT1〜T5のティアによって変わります。PromptQuorumがページを読んだ時点では具体的な数値を読み取れなかったため、記載していません。コンソールには429の件数が表示され、429の応答は課金されません。
+- Novita AIのDedicated Endpointsはどう課金されますか？
+- ドキュメントによると、課金はGPU数×稼働秒数×単価です。DEPLOYING中にGPUが割り当てられてから始まり、SLEEPINGまたはTERMINATEDで止まります。RUNNING状態のデプロイはリクエストがなくても課金されます。ゼロへのスケールダウンにはMin Replicasを0にし、300秒以上の遅延が必要で、コールドスタートは通常約5分です。
+- Novita AIのAgent Sandboxはどう課金されますか？
+- Novitaのサンドボックス料金ドキュメントはvCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドルとしており、2 vCPU・4 GiBのサンドボックスは1時間0.11664ドルになります（PromptQuorumの計算）。ディスクは現在、60 GiBの共有枠内で無料です。一時停止または停止したサンドボックスでは、CPUとメモリの課金が止まります。
+- Novita AIは今もGPUインスタンスとServerless GPUを提供していますか？
+- PromptQuorumは確認できませんでした。Novitaの現在の料金ページにはServerless（モデルAPI）、Dedicated、Agent Sandboxのタブがあり、旧ページ /gpus と /serverless は「Page not found」で、GPUインスタンスの料金ドキュメントは公開されたままです。どちらの製品でも、計画に組み込む前にNovitaのサポートへ確認してください。
+- 公式ガイドによると使えます。Model Libraryからモデル名をコピーし、プラットフォーム設定でAPIキーを作成し、LlamaIndexをインストールして`NovitaAI`クラスを使います。`llama-index-llms-novita`パッケージはPyPIでバージョン0.5.0で、2026年11月14日にアップロードされています。
+- Novita AIは暗号資産で支払えますか？料金は返金されますか？
+- 課金FAQでは、暗号資産での支払いは非対応とされています。支払いはStripeで処理されます。規約は「All fees are non-refundable」としつつ、Novita AIに起因すると確認されたサービス停止、課金エラー、法令上の要請などで例外が適用されることがあり、30日以内にサポートへ申請するとしています。
+- PromptQuorumが比較した3モデルでは、安くはありません。2026年12月23日に読み取ったページでは、GLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashは3社で同じ料金でした。これは定価の比較のみで、速度や品質は含みません。
+- Novita AIでデータは非公開に保たれますか？未解決のセキュリティ告知はありますか？
+- Novitaの規約によると、既定ではContentを自社モデルの学習に使わず、データ保持ゼロの方針はNovitaがホストするモデルにのみ適用されます。サードパーティのモデル提供者は、各社の規約に従って入力をログ化し利用することがあります。2026年12月8日付の変更履歴にはセキュリティ告知があり、調査が続いているとされています。
+- [おすすめクラウドGPUプロバイダー（2026）](/ja/power-local-llm/best-cloud-gpu-providers)：このレビューが属する総合ガイド
+- [Runpodレビュー（2026）](/ja/power-local-llm/runpod-review)：レンタルPodとServerless
+- [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)：APIが有利になる場面
+- [おすすめLLM APIゲートウェイ（2026）](/ja/local-llms/best-llm-api-gateway-2026)：プロバイダー間のルーティング
+- [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)：カードの選び方
+- Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ
+- Novita AIは、公式ページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを備えた従量課金のプラットフォームです。GLM 5.3 Flashは入力100万トークンあたり0.15ドル、出力0.5ドルと掲載されています。Novitaによると料金は返金不可（例外あり）です。PromptQuorumの評価は総合7.5/10で、公式ページとドキュメントに基づくものであり、実機テストではありません。
+- モデルAPI、Dedicated Endpoints、Agent Sandbox
+- トークン単位のモデルAPIカタログ、GPU秒単位で課金されるDedicated Endpoints、秒単位で課金されるAgent Sandboxを備えた従量課金のプラットフォーム。
+- Novita AI 点评（2026）：价格、模型 API 与延迟
+- Novita AI 点评 2026：价格、API 与延迟
+- Novita AI 是一个按量付费的平台。根据其自身页面（读取于 2026年12月23日），一个账户下现有三类产品：按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox。本点评读取了 [Novita AI 官方定价页](https://novita.ai/pricing)、其计费、速率限制和变更日志文档以及服务条款，加入一个独立的延迟数据来源，并把模型 API 费率与 Together AI 和 Fireworks 作了对比。PromptQuorum 没有测试该服务。出租 Pod 的服务商见
+- Novita AI 点评 2026：按 token 计价的模型 API、端点与沙盒计费、延迟数据，并与 Together AI 和 Fireworks 对比。未经实测。
+- Novita AI（2026）：定价页显示 GLM 5.3 Flash 每 100 万 token 输入 $0.15、输出 $0.5。端点、沙盒计费、延迟、退款，以及与 Together AI 和 Fireworks 的对比。
+- 在托管模型 API、Dedicated Endpoints 和代码沙盒之间做选择的开发者
+- **根据[官方定价页](https://novita.ai/pricing)（读取于 2026年12月23日），Novita AI 的模型 API 把 GLM 5.3 Flash 标为每 100 万 token 输入 $0.15、输出 $0.5。** PromptQuorum 没有测试该服务。其条款称费用不可退还，另有例外。
+- 根据 Novita AI 自身页面（读取于 2026年12月23日），它是一个开发者平台，提供按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox，均通过 Stripe 以美元结算。它适合想在 OpenAI 兼容 API 后使用开放权重模型、又不想自己运维硬件的团队。其计费 FAQ 称不支持加密货币，条款称费用不可退还（有例外）。PromptQuorum 在找到的页面上读不到各 GPU 的每小时价格，也没有测试该服务。
+- 模型 API：GLM 5.3 Flash 每 100 万 token 输入 / 输出 $0.15 / $0.5（读取于 2026年12月23日）
+- Dedicated Endpoints：按 GPU 秒计费，RUNNING 状态即使无请求也计费（Novita 文档）
+- Agent Sandbox：每 vCPU 秒 $0.0000098，每 GiB 秒 $0.0000032（Novita 文档）
+- 支付：Stripe；“Cryptocurrency payments are not supported”（Novita FAQ）
+- 退款：条款称 “All fees are non-refundable”，另列有例外
+- 模型 API 对比 Together AI 与 Fireworks
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个按量付费的平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox，GLM 5.3 Flash 的输入价标为每 100 万 token $0.15。
+- 可以把 Novita AI 想成一家有三个柜台的 AI 算力商店。第一个柜台按字数卖现成模型的回答。第二个柜台按秒为一个模型租一张专用显卡。第三个柜台按秒给你的代码一台隔离的小电脑。多数人只需要第一个柜台。
+- 快速决策指南。PromptQuorum 根据 Novita 自身页面（读取于 2026年12月23日）的评估：适合优先使用 API 的团队，不太适合注册前就需要可退款余额或公开的每 GPU 价格的人。
+- 你想在 OpenAI 兼容 API 后使用按 token 计费的开放权重模型
+- 你已在用 LlamaIndex，并想要有文档的 Novita 集成
+- 你需要为自己的模型部署 Dedicated Endpoint，并接受 RUNNING 状态的部署即使没有请求也会计费（据 Novita 文档）
+- 你需要可退款的预付余额（条款称 “All fees are non-refundable”，另列有例外）
+- 你需要向第三方模型发送敏感数据：据 Novita 称，其零数据保留政策只适用于 Novita 托管的模型
+- 你需要最便宜的纯 GPU 小时价：PromptQuorum 读不到 Novita 的 GPU 价格，请先在 [Runpod 点评](/zh/power-local-llm/runpod-review)里比较市场型服务
+- **PromptQuorum 的评估，基于 Novita AI 官方页面和文档（读取于 2026年12月23日）。这不是实测的实验室测试。** 评分反映对想要托管开放模型加可选专用容量的开发者的适配度。
+- 所读 3 个模型与 Together AI、Fireworks 同价
+- API 密钥加模型名；有 LlamaIndex 步骤
+- 每项评分都是 PromptQuorum 基于官方页面（见“本点评如何完成”）作出的评估，而非 PromptQuorum 在该平台上运行工作负载的结果。“总体”是编辑权重，不是算术平均。
+- Novita 的定价页和文档（读取于 2026年12月23日）列出模型 API、Dedicated Endpoints 和 Agent Sandbox；PromptQuorum 未找到有效的 GPU 实例或 Serverless GPU 产品页（旧的 /gpus 和 /serverless 页面显示 “Page not found”）
+- 模型 API 标价（每 100 万 token 输入 / 输出）：GLM 5.3 Flash $0.15 / $0.5，DeepSeek V4.1 Flash $0.3 / $1.2，Kimi K3.1 Pro $2 / $10
+- 这三个模型在 Together AI 和 Fireworks 自己的页面上标价相同：持平，而非折扣
+- Agent Sandbox 每 vCPU 秒 $0.0000098、每 GiB 秒 $0.0000032；Dedicated Endpoints 按 GPU 秒计费，RUNNING 状态即使无请求也计费（Novita 文档）
+- Novita 的 FAQ 称不支持加密货币；其条款称费用不可退还，另列有例外
+- Novita 的变更日志列出 2026年12月22日和31日的模型下线，以及 2026年12月8日的安全公告（调查仍在进行）
+- **如果你想要的是模型 API，可以考虑 Novita AI：按 token 计价的开放权重模型，接口兼容 OpenAI。** 在读取于 2026年12月23日的定价页上，GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 在 Novita、Together AI 和 Fireworks 的标价相同，因此选择 Novita 的理由在于模型目录、工具和计费规则，而不是更低的标价。\n\n**发送生产数据前，请先阅读条款和变更日志。** Novita 的条款把零数据保留只用于 Novita 托管的模型，其变更日志预告了 2026年12月31日的模型下
+- **根据 Novita AI 的定价页和文档（读取于 2026年12月23日），一个账户有三类产品：按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox。**
+- **模型 API：** 无服务器、按 token 计费、兼容 OpenAI。PromptQuorum 读取时，公开的模型端点列出 43 项；嵌入和搜索 API 按请求计价。
+- **Dedicated Endpoints：** 据文档，计费为 GPU 数量 x 运行秒数 x 单价。从 DEPLOYING 期间分配到 GPU 后开始，到 SLEEPING 或 TERMINATED 时停止。缩容到零需要把 Min Replicas 设为 0，且缩容延迟至少 300 秒；冷启动通常约 5 分钟，创建后不能更换 GPU 类型。文档提到 vLLM 和 SGLang 引擎。
+- **Agent Sandbox：** 隔离环境，1 至 8 个 vCPU 和 1 至 8 GiB 内存。据 Novita 的变更日志，自 2027年1月9日起，新沙盒默认使用安全访问和私有端口映射。
+- **GPU 实例：** 一份 GPU 实例定价文档（最后修改于 2026年12月1日）仍在线，但不在文档导航中。PromptQuorum 无法确认 GPU 实例或 Serverless GPU 是否仍在销售。
+- **LlamaIndex：** [官方 LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)要求从 Model Library 复制模型名，在平台设置中创建 API 密钥，并使用 `NovitaAI` 类；`llama-index-llms-novita` 包在 PyPI 上为 0.5.0 版（上传于 2026年11月14日）。
+- **批量推理：** 定价页描述了对受支持模型的输入和输出 token 的 50% 入门折扣。
+- **模型 API 费率是公开的；Dedicated Endpoints 各 GPU 的每小时价格在找到的页面上读不到，因此这里不引用。** 所有金额均为 [官方定价页](https://novita.ai/pricing)上每 100 万 token 的美元价（读取于 2026年12月23日）。该页还列出缓存读取价格。
+- **token 计算示例（PromptQuorum 按标价计算）：** 20,000 次请求，每次 1,000 个输入 token 和 300 个输出 token，共 2,000 万输入 token 和 600 万输出 token。用 GLM 5.3 Flash 是 $3.00 + $3.00 = $6.00；用 Kimi K3.1 Pro 是 $40 + $60 = $100。不含缓存和批量折扣。
+- **Agent Sandbox（文档，读取于 2026年12月23日）：** 每 vCPU 秒 $0.0000098（每小时 $0.03528），每 GiB 秒 $0.0000032（每小时 $0.01152）。一个 2 vCPU、4 GiB 的沙盒运行 600 秒为 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944，即每小时 $0.11664。磁盘目前免费；模板和快照共享 60 GiB 免费额度，超出后每 GiB 每小时 $0.00009。
+- **Dedicated Endpoints：** RUNNING 状态下按 GPU 秒计费，即使没有请求。GPU 价格不在页面文本中；文档指向定价页和控制台，所以部署前请读取你所用 GPU 的实际价格。
+- **失败请求（文档）：** HTTP 400、401、403、429、500、503 和 504 响应不计费；499 按实际使用的 token 计费。
+- **较早的 GPU 实例文档：** 容器磁盘前 60 GB 免费，之后每 GB 每天 $0.005；卷磁盘每 GB 每天 $0.005；网络卷每 GB 每天 $0.002。是否仍提供 GPU 实例未能确认。
+- **支付：** 由 Stripe 处理；据支付文档，手动充值须大于 $10，另有自动充值选项。
+- 价格经常变化：请把每个数字当作快照，并在最新页面上确认。
+- 模型 API 对比 Together AI 与 Fireworks
+- **在读取于 2026年12月23日的定价页上，Novita AI、Together AI 和 Fireworks 对 GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 标价相同。** 对比只涵盖标价，不含 PromptQuorum 未测量的延迟、质量或限制。单位为每 100 万输入 / 输出 token 的美元价。
+- 来源：[Novita 定价页](https://novita.ai/pricing)、[Together AI 定价](https://www.together.ai/pricing)和 [Fireworks 定价](https://fireworks.ai/pricing)的 Standard 档。
+- Fireworks 把 DeepSeek V4.1 Flash 1214 版标为每 100 万 token $0.15 / $0.60，而 Novita 把其 1214 版标为 $0.3 / $1.2。PromptQuorum 未核实两个版本是否相同，且 Together AI 对应行含义不清，故未列出。
+- PromptQuorum 读取时，GPT OSS 120B 不在 Novita 的定价页上；Fireworks 将其标为 $0.15 / $0.60。
+- **Novita 不公布延迟表；其控制台会显示你自己的数据，另有一个独立网站追踪 25 个 Novita 模型。** 对本地 AI 用户来说，Novita 是运行放不进自己显卡的模型的一种方式。PromptQuorum 的 [DeepSeek-R1 蒸馏模型显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)在 Q4_K_M 下把 32B 蒸馏版定为约 20.5 GB、70B 约 44 GB，所以大模型常转向 API。
+- **你自己的延迟：** 据 Novita 的 LLM Metrics 文档（最后修改于 2026年11月27日），控制台显示最近 14 天的每分钟请求数和 token 数、429 次数、首 token 时间 P50 / P95（仅流式）、端到端延迟 P50 / P99 和 token 吞吐量。
+- **独立数据：** [Artificial Analysis](https://artificialanalysis.ai/zh/providers/novita) 追踪 25 个 Novita 模型，并对最近 5 天的端点运行取平均。PromptQuorum 于 2026年12月23日读取时，其中首个回答 token 用时最短的是 GLM-5.1（非推理）的 1.58 秒，许多推理模型需要 25 至 65 秒。这些是第三方数据，不是 PromptQuorum 的测量，你的地区和负载会有不同。
+- **模型能放进你的显卡：** 在本地运行；见[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)。
+- **模型放不下：** 通过模型 API 按 token 调用，而不是按小时租 Pod。
+- **自定义权重：** Dedicated Endpoint 可以运行，但通常约 5 分钟的冷启动和 RUNNING 状态的计费，对不均匀流量影响较大。
+- **Novita AI 各产品与常见任务的匹配，从适配度高到低（PromptQuorum 评估）。**
+- **高度适配：** 用兼容 OpenAI 的客户端和按 token 计费，针对开放权重模型做应用原型。
+- **高度适配：** 在按秒计费的隔离 Agent Sandbox 环境中运行模型生成的代码。
+- **适配良好：** 在 LlamaIndex 中用有文档的 `NovitaAI` 类搭建 RAG 流水线。Novita 的变更日志称嵌入模型 BGE-M3（标价每 100 万 token $0.01）将于 2026年12月31日下线且无替代，请另选嵌入模型。
+- **适配较弱：** 需要公开固定小时价的长时间训练；请先确认最新的 GPU 价格，或参阅 [vLLM 讲解](/zh/power-local-llm/vllm-explained)了解自托管服务选项。
+- **适配较差：** 需要加密货币支付、可收回的预付资金，或在第三方模型上零数据保留的工作负载。
+- **以下是 Novita AI 文档、变更日志和条款中的事实（读取于 2026年12月23日），按原文引述。PromptQuorum 没有独立测试或核实。**
+- **计费模式：** 美元，按量付费。模型 API 按 token 计费，端点按 GPU 秒，沙盒按 CPU 和内存秒。
+- **支付：** 所有支付由 Stripe 处理；接受银行卡，FAQ 称 “Cryptocurrency payments are not supported.”（不支持加密货币支付）。
+- **退款：** FAQ 称 “Refunds are generally not available”（一般不提供退款）。条款（第 8 条）称：“All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.” 对于可归因于 Novita AI 并经核实的服务中断或技术故障、导致重复或错误扣费的计费错误，或适用法律要求的情形，可能有例外；须在 30 天内向支持团队申请。
+- **数据处理：** 条款（第 10.2 条）称 Novita 默认不使用 Content 训练自己的模型，并描述了仅适用于 “Novita-Hosted Models” 而不适用于 “Third-Party APIs” 的 “Zero Data Retention” 政策。第 6.4 条称第三方模型提供方可按自己的条款记录、保留、审阅或使用输入和输出，包括用于训练。隐私政策（日期为 2026年5月13日）称其不适用于代客户处理的客户内容。
+- **安全公告：** Novita 2026年12月8日的变更日志条目称，一名独立研究人员表示，2026年10月6日经 Novita AI 发送的一次 GLM-5 请求中嵌入的测试用 AWS 密钥后来被第三方访问。Novita 称已加强访问控制、轮换内部凭据并审查请求处理路径，写明 “Our investigation is ongoing”，并建议轮换近期请求中包含的凭据。
+- **下线：** 变更日志列出一个于 2026年12月22日下线的模型，以及 Kimi K2 系列和另外十个旧模型于 2026年12月31日下线，多数注明了替代模型。读取时，定价页仍列有其中一些。
+- **速率限制：** 据文档，账户按最近 3 个自然月的每月充值额分为 T1 至 T5（T1 至多 $50，T5 为至少一个月达到 $10,000 以上）。具体限制数值读不到，因此不引用。
+- **公司：** 条款没有写明法律实体或地址，只写明适用特拉华州法律、管辖法院在特拉华州威尔明顿。隐私政策给出一个支持邮箱；PromptQuorum 无法从读取的页面确定运营公司。
+- **账户余额：** 据沙盒文档，余额逾期会导致无法启动新沙盒，并终止运行中的沙盒。注册可疑活动时，注册赠金券可能被撤销。
+- **API 目录广，沙盒价格公开；不足在于 GPU 价格、退款和第三方数据处理。**
+- 所读三个模型的标价与 Together AI 和 Fireworks 相同
+- 兼容 OpenAI 的 API 和有文档的 LlamaIndex 集成
+- **先小额充值并从模型 API 开始，读过最新价格后再添加端点或沙盒。** 链接指向 Novita AI 的官方页面。
+- 在 Model Library 中选择模型并复制模型名，确认它不在下线名单上。
+- 通过 Stripe 小额充值（手动充值须大于 $10），并运行一次测试调用。
+- 使用 Dedicated Endpoints 时，先读取你所用 GPU 的最新价格，并在部署前设置 Min Replicas 和缩容延迟。
+- **合适的替代方案取决于你要的是 API、租用的 Pod，还是自己的硬件。**
+- **价格公开的租用 Pod →** [Runpod 点评](/zh/power-local-llm/runpod-review)。
+- **点对点 GPU 市场 →** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- **API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。
+- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- **本点评不是实测：PromptQuorum 没有在 Novita AI 上运行工作负载。** 它基于读取于 2026年12月23日的官方页面和文档，外加一个独立的延迟数据来源。
+- **官方（读取于 2026年12月23日）：** [定价页](https://novita.ai/pricing)、[计费 FAQ](https://docs.novita.ai/guides/faq)、[LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)，以及关于 Dedicated Endpoints、沙盒定价、LLM 计费、速率限制、指标、批量推理和变更日志的文档，还有[服务条款](https://novita.ai/legal/terms-of-service)和[隐私政策](https://novita.ai/legal/
+- **未核实：** 各 GPU 的每小时价格、GPU 实例和 Serverless GPU 是否仍在提供、具体速率限制数值、可用性以及实际的数据保留。旧的 GPU 和 Serverless 产品页显示 “Page not found”。
+- **第三方：** 延迟来自 [Artificial Analysis](https://artificialanalysis.ai/zh/providers/novita)，对比来自 Together AI 和 Fireworks 的定价页，均在同一天读取。
+- **PromptQuorum 评估：** 评分卡、适配度评级和建议，是基于这些来源的编辑判断。
+- **文档语言：** Novita 文档菜单列有英语、西班牙语、葡萄牙语（巴西）、法语、德语、荷兰语和日语，没有中文。本点评读取的是英文页面。
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个开发者平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox。其条款没有写明法律实体或地址，只写明适用特拉华州法律，因此 PromptQuorum 无法从读取的页面确定运营公司。
+- 在读取于 2026年12月23日的官方定价页上，GLM 5.3 Flash 每 100 万输入 token $0.15、每 100 万输出 token $0.5，DeepSeek V4.1 Flash 为 $0.3 / $1.2，Kimi K3.1 Pro 为 $2 / $10。价格会变化，请在最新页面上确认。
+- Novita AI 的 API 有多快，延迟如何？
+- Novita 不公布延迟表。其控制台会显示你自己最近 14 天的首 token 时间（P50 / P95）和端到端延迟。独立网站 Artificial Analysis 在 2026年12月23日读取时，显示 GLM-5.1（非推理）首个回答 token 用时 1.58 秒，许多推理模型为 25 至 65 秒；这些是第三方平均值，不是 PromptQuorum 的测量。
+- 据 Novita 文档，限制取决于 T1 至 T5 的档位，由最近 3 个自然月的每月充值额决定。PromptQuorum 读取页面时读不到具体数值，因此不引用。控制台会显示 429 次数，429 响应不计费。
+- Novita AI 的 Dedicated Endpoints 如何计费？
+- 据文档，计费为 GPU 数量 x 运行秒数 x 单价。从 DEPLOYING 期间分配到 GPU 后开始，到 SLEEPING 或 TERMINATED 时停止；RUNNING 状态的部署即使没有请求也计费。缩容到零需要 Min Replicas 为 0 且延迟至少 300 秒；冷启动通常约 5 分钟。
+- Novita AI 的 Agent Sandbox 如何计费？
+- Novita 的沙盒定价文档给出每 vCPU 秒 $0.0000098 和每 GiB 秒 $0.0000032，因此 2 vCPU、4 GiB 的沙盒每小时 $0.11664（PromptQuorum 计算）。磁盘目前在共享的 60 GiB 额度内免费；暂停或停止的沙盒不再计 CPU 和内存费用。
+- Novita AI 现在还提供 GPU 实例和 Serverless GPU 吗？
+- PromptQuorum 无法确认。Novita 当前定价页有 Serverless（模型 API）、Dedicated 和 Agent Sandbox 标签，旧的 /gpus 和 /serverless 页面显示 “Page not found”，而一份 GPU 实例定价文档仍在线。围绕这两类产品做规划前，请先询问 Novita 支持团队。
+- Novita AI 能和 LlamaIndex 一起用吗？
+- 能，据官方指南：从 Model Library 复制模型名，在平台设置中创建 API 密钥，安装 LlamaIndex 并使用 NovitaAI 类。llama-index-llms-novita 包在 PyPI 上为 0.5.0 版，上传于 2026年11月14日。
+- 可以用加密货币支付 Novita AI 吗？费用能退吗？
+- 计费 FAQ 称不支持加密货币支付；支付通过 Stripe 处理。条款称 “All fees are non-refundable”，对于可归因于 Novita AI 并经核实的服务中断、计费错误或法律要求，可能有例外，须在 30 天内向支持团队申请。
+- 在 PromptQuorum 对比的这三个模型上并不便宜。读取于 2026年12月23日的页面显示，GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 在三家的标价相同。这只比较标价，不含速度或质量。
+- 我的数据在 Novita AI 上是私密的吗？有未解决的安全公告吗？
+- 据 Novita 的条款，默认不使用 Content 训练自己的模型，零数据保留只适用于 Novita 托管的模型；第三方模型提供方可按自己的条款记录和使用输入。2026年12月8日的变更日志含有一则安全公告，并称调查仍在进行。
+- [最佳云 GPU 服务商（2026）](/zh/power-local-llm/best-cloud-gpu-providers)：本点评所属的总览
+- [Runpod 点评（2026）](/zh/power-local-llm/runpod-review)：租用 Pod 与 Serverless
+- [Vast.ai 点评（2026）](/zh/power-local-llm/vast-ai-review)：GPU 市场
+- [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)：比较小时价
+- [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)：API 何时更有优势
+- [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)：为显卡选型
+- Novita AI 点评（2026）：价格、模型 API 与延迟
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个按量付费的平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox。GLM 5.3 Flash 标价为每 100 万输入 token $0.15、输出 $0.5。据 Novita 称，费用不可退还，另列有例外。PromptQuorum 的评估总体给出 7.5/10，基于官方页面和文档，而非实测。
+- 模型 API、Dedicated Endpoints 与 Agent Sandbox
+- 按量付费的平台，提供按 token 计费的模型 API 目录、按 GPU 秒计费的 Dedicated Endpoints 和按秒计费的 Agent Sandbox。
+- Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간
+- Novita AI 리뷰 2026: 가격과 API, 지연 시간
+- Novita AI는 사용한 만큼 내는 종량제 플랫폼입니다. Novita 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 하나의 계정에서 세 가지 제품을 제공합니다. 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox입니다. 이 리뷰는 [Novita AI 공식 가격 페이지](https://novita.ai/pricing), 과금·사용량 제한·변경 이력 문서와 이용약관을 읽고, 독립적인 지연 시간 출처를 더해, 모델
+- Novita AI 리뷰 2026: 토큰 단위 모델 API 요금, 엔드포인트·샌드박스 과금, 지연 시간 데이터, Together AI·Fireworks와의 비교. 직접 테스트하지 않았습니다.
+- Novita AI(2026): 가격 페이지에서 GLM 5.3 Flash는 100만 토큰당 입력 $0.15, 출력 $0.5로 표시됩니다. 엔드포인트, 샌드박스 과금, 지연 시간, 환불, Together AI·Fireworks 비교.
+- 호스팅 모델 API, Dedicated Endpoints, 코드 샌드박스 중에서 고르는 개발자
+- **[공식 가격 페이지](https://novita.ai/pricing)에 따르면(2026년 12월 23일에 읽은 내용) Novita AI의 모델 API에서 GLM 5.3 Flash는 100만 토큰당 입력 $0.15, 출력 $0.5입니다.** PromptQuorum은 이 서비스를 테스트하지 않았습니다. 약관은 요금이 환불되지 않는다고 하며 예외를 정해 둡니다.
+- Novita AI는 무엇이고 누구에게 맞나요?
+- Novita AI 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox를 갖춘 개발자 플랫폼이며, 결제는 Stripe를 통한 미국 달러입니다. 하드웨어를 직접 운영하지 않고 OpenAI 호환 API 뒤에서 오픈 웨이트 모델을 쓰려는 팀에 맞습니다. 과금 FAQ는 암호화폐를 지원하지 않는다고 하고, 약관은 요금이 환불되지 않는다고 하되 예외를 둡니다. PromptQuo
+- 모델 API: GLM 5.3 Flash는 100만 입력/출력 토큰당 $0.15 / $0.5(2026년 12월 23일에 읽은 내용)
+- Dedicated Endpoints: GPU 초 단위. RUNNING 상태에서는 요청이 없어도 과금(Novita 문서)
+- Agent Sandbox: vCPU 초당 $0.0000098, GiB 초당 $0.0000032(Novita 문서)
+- 결제: Stripe. "Cryptocurrency payments are not supported"(Novita FAQ)
+- 환불: 약관은 "All fees are non-refundable"이라 하며 예외를 둡니다
+- 모델 API와 Together AI·Fireworks 비교
+- Novita AI는 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 종량제 플랫폼이며, GLM 5.3 Flash는 100만 입력 토큰당 $0.15로 표시됩니다.
+- Novita AI를 창구가 세 개인 AI 컴퓨팅 가게라고 생각해 보세요. 첫 번째 창구에서는 완성된 모델의 답변을 말의 양만큼 삽니다. 두 번째 창구에서는 모델 전용 그래픽카드를 초 단위로 빌립니다. 세 번째 창구에서는 코드에 격리된 작은 컴퓨터를 초 단위로 내줍니다. 대부분의 사람에게는 첫 번째 창구만 필요합니다.
+- 빠른 판단 가이드입니다. Novita 자체 페이지(2026년 12월 23일에 읽은 내용)를 바탕으로 한 PromptQuorum의 평가는, API를 먼저 쓰려는 팀에는 잘 맞고 가입 전에 환불 가능한 잔액이나 공개된 GPU별 요금이 필요한 분에게는 덜 맞는다는 것입니다.
+- 토큰 단위로 과금되는 OpenAI 호환 API 뒤의 오픈 웨이트 모델을 원하는 경우
+- 이미 LlamaIndex를 쓰고 있고 문서화된 Novita 연동을 원하는 경우
+- CPU와 메모리 초 단위로 과금되는 격리된 코드 샌드박스를 원하는 경우
+- 자체 모델용 Dedicated Endpoint가 필요하고, RUNNING 상태의 배포는 요청이 없어도 과금된다는 점(Novita 문서 기준)을 받아들이는 경우
+- **Novita AI를 피해야 하는 경우:**
+- 암호화폐로 결제해야 하는 경우(과금 FAQ는 지원하지 않는다고 함)
+- 환불 가능한 선불 잔액이 필요한 경우(약관은 "All fees are non-refundable"이라 하며 예외를 둠)
+- 민감한 데이터를 서드파티 모델에 보내야 하는 경우: Novita에 따르면 데이터 보존 제로 정책은 Novita가 호스팅하는 모델에만 적용됩니다
+- 가장 저렴한 순수 GPU 시간당 요금이 필요한 경우: PromptQuorum은 Novita의 GPU 요금을 읽지 못했으므로 먼저 [Runpod 리뷰](/ko/power-local-llm/runpod-review)에서 마켓플레이스를 비교하세요
+- **Novita AI의 공식 페이지와 문서(2026년 12월 23일에 읽은 내용)를 바탕으로 한 PromptQuorum의 평가입니다. 직접 해 본 실험실 테스트가 아닙니다.** 점수는 호스팅된 오픈 모델과 선택적 전용 용량을 원하는 개발자에 대한 적합도를 반영합니다.
+- 읽은 3개 모델은 Together AI·Fireworks와 동일
+- API 키와 모델 이름. LlamaIndex 절차 있음
+- API, 엔드포인트, 샌드박스. GPU 요금은 읽지 못함
+- 각 점수는 공식 페이지에서 도출한 PromptQuorum의 평가이며("이 리뷰를 만든 방법" 참조), PromptQuorum이 플랫폼에서 워크로드를 실행한 결과가 아닙니다. "종합"은 편집상의 가중치이며 산술 평균이 아닙니다.
+- Novita의 가격 페이지와 문서(2026년 12월 23일에 읽은 내용)에는 모델 API, Dedicated Endpoints, Agent Sandbox가 나옵니다. PromptQuorum은 GPU 인스턴스나 Serverless GPU의 유효한 제품 페이지를 찾지 못했습니다(예전 /gpus, /serverless 페이지는 "Page not found"였습니다)
+- 모델 API 정가(100만 입력/출력 토큰당): GLM 5.3 Flash $0.15 / $0.5, DeepSeek V4.1 Flash $0.3 / $1.2, Kimi K3.1 Pro $2 / $10
+- 이 세 모델은 Together AI와 Fireworks도 각자의 페이지에서 같은 요금으로 표시합니다. 할인이 아니라 동일한 수준입니다
+- Agent Sandbox는 vCPU 초당 $0.0000098, GiB 초당 $0.0000032입니다. Dedicated Endpoints는 GPU 초 단위로 과금되며 RUNNING 상태에서는 요청이 없어도 과금됩니다(Novita 문서)
+- Novita의 FAQ는 암호화폐를 지원하지 않는다고 하고, 약관은 요금이 환불되지 않는다고 하되 예외를 둡니다
+- Novita의 변경 이력에는 2026년 12월 22일과 31일의 모델 종료, 그리고 조사가 계속되고 있는 2026년 12월 8일자 보안 공지가 있습니다
+- **모델 API가 목적이라면 Novita AI를 고려할 만합니다. 토큰 단위 요금으로 OpenAI 호환 인터페이스 뒤의 오픈 웨이트 모델을 쓸 수 있습니다.** 2026년 12월 23일에 읽은 가격 페이지에서 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash의 정가는 Novita, Together AI, Fireworks에서 같습니다. 따라서 Novita를 고를 이유는 더 낮은 정가가 아니라 모델 카탈로그, 도구, 과금 규칙에 있습니다.\n\n**운영 데이터를 보내기 전에 약관과 변경 이력을 
+- **Novita AI의 가격 페이지와 문서(2026년 12월 23일에 읽은 내용)에 따르면 하나의 계정에서 세 가지 제품을 제공합니다. 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox입니다.**
+- **모델 API:** 서버리스이며 토큰 단위 과금이고 OpenAI와 호환됩니다. PromptQuorum이 읽은 시점에 공개 모델 엔드포인트에는 43개 항목이 있었고, 임베딩과 검색 API는 요청 단위로 요금이 매겨집니다.
+- **Dedicated Endpoints:** 문서에 따르면 과금은 GPU 수 x 실행 초 x 단가입니다. DEPLOYING 중 GPU가 할당된 뒤 시작되어 SLEEPING 또는 TERMINATED에서 멈춥니다. 0으로 축소하려면 Min Replicas를 0으로 하고 축소 지연을 300초 이상으로 해야 하며, 콜드 스타트는 보통 약 5분이고 생성 후에는 GPU 종류를 바꿀 수 없습니다. 문서에는 vLLM과 SGLang 엔진이 언급됩니다.
+- **Agent Sandbox:** vCPU 1~8개와 메모리 1~8 GiB의 격리 환경입니다. Novita의 변경 이력에 따르면 2027년 1월 9일부터 새 샌드박스는 기본으로 보안 접속과 비공개 포트 매핑을 사용합니다.
+- **GPU 인스턴스:** GPU 인스턴스 요금 문서(최종 수정 2026년 12월 1일)는 아직 온라인에 있지만 문서 탐색 메뉴에는 없습니다. PromptQuorum은 GPU 인스턴스나 Serverless GPU가 지금도 판매되는지 확인하지 못했습니다.
+- **LlamaIndex:** [공식 LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex)는 Model Library에서 모델 이름을 복사하고, 플랫폼 설정에서 API 키를 만든 뒤 `NovitaAI` 클래스를 사용하도록 안내합니다. `llama-index-llms-novita` 패키지는 PyPI에서 0.5.0 버전이었습니다(2026년 11월 14일 업로드).
+- **배치 추론:** 가격 페이지는 지원되는 모델의 입력·출력 토큰에 대해 도입 기간 50% 할인이 있다고 설명합니다.
+- **모델 API 요금은 공개되어 있습니다. Dedicated Endpoints의 GPU별 시간당 요금은 찾은 페이지에서 읽지 못했으므로 여기에 적지 않습니다.** 모든 금액은 [공식 가격 페이지](https://novita.ai/pricing)(2026년 12월 23일에 읽은 내용)의 100만 토큰당 미국 달러입니다. 이 페이지에는 캐시 읽기 요금도 나옵니다.
+- **토큰 계산 예시(정가를 바탕으로 PromptQuorum이 계산):** 입력 1,000토큰, 출력 300토큰인 요청 20,000건은 입력 2,000만 토큰, 출력 600만 토큰입니다. GLM 5.3 Flash에서는 $3.00 + $3.00 = $6.00, Kimi K3.1 Pro에서는 $40 + $60 = $100입니다. 캐시 할인과 배치 할인은 포함하지 않았습니다.
+- **Agent Sandbox(문서, 2026년 12월 23일에 읽은 내용):** vCPU 초당 $0.0000098(시간당 $0.03528), GiB 초당 $0.0000032(시간당 $0.01152)입니다. 2 vCPU, 4 GiB 샌드박스를 600초 실행하면 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944, 시간당으로는 $0.11664입니다. 디스크는 현재 무료이며 템플릿과 스냅샷은 60 GiB 무료 용량을 함께 쓰고, 초과분은 GiB당 시간당 $0.00009입니다.
+- **Dedicated Endpoints:** RUNNING 상태에서는 요청이 없어도 GPU 초 단위로 과금됩니다. GPU 요금은 페이지 본문에 없고 문서는 가격 페이지와 콘솔을 안내하므로, 배포 전에 사용할 GPU의 요금을 확인하세요.
+- **실패한 요청(문서):** HTTP 400, 401, 403, 429, 500, 503, 504 응답은 과금되지 않고, 499는 실제 사용한 토큰만큼 과금됩니다.
+- **이전 GPU 인스턴스 문서:** 컨테이너 디스크는 처음 60 GB 무료, 이후 GB당 하루 $0.005이고, 볼륨 디스크는 GB당 하루 $0.005, 네트워크 볼륨은 GB당 하루 $0.002입니다. GPU 인스턴스가 아직 제공되는지는 확인하지 못했습니다.
+- **결제:** Stripe가 처리합니다. 결제 문서에 따르면 수동 충전은 $10를 넘어야 하며 자동 충전 옵션도 있습니다.
+- 가격은 자주 바뀝니다. 모든 숫자를 한 시점의 기록으로 보고 최신 페이지에서 확인하세요.
+- 모델 API와 Together AI·Fireworks 비교
+- **2026년 12월 23일에 읽은 가격 페이지에서 Novita AI, Together AI, Fireworks는 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash에 같은 요금을 표시합니다.** 이 비교는 정가만 다루며 PromptQuorum이 측정하지 않은 지연 시간, 품질, 제한은 포함하지 않습니다. 100만 입력/출력 토큰당 미국 달러입니다.
+- 출처: [Novita 가격 페이지](https://novita.ai/pricing), [Together AI 가격](https://www.together.ai/pricing), [Fireworks 가격](https://fireworks.ai/pricing)의 Standard 등급.
+- Fireworks는 DeepSeek V4.1 Flash 1214 빌드를 100만 토큰당 $0.15 / $0.60으로 표시하고, Novita는 자사 1214 빌드를 $0.3 / $1.2로 표시합니다. PromptQuorum은 두 빌드가 같은지 확인하지 않았고 Together AI의 해당 행은 해석이 모호해 제외했습니다.
+- GPT OSS 120B는 PromptQuorum이 읽은 시점에 Novita의 가격 페이지에 없었습니다. Fireworks는 $0.15 / $0.60으로 표시합니다.
+- 요금과 등급은 바뀌므로 비교하기 전에 각 업체의 최신 페이지를 확인하세요.
+- **Novita는 지연 시간 표를 공개하지 않으며, 콘솔에서 본인의 수치를 볼 수 있습니다. 독립 사이트 한 곳이 Novita 모델 25개를 추적합니다.** 로컬 AI를 쓰는 분에게 Novita는 내 카드에 들어가지 않는 모델을 실행하는 방법입니다. PromptQuorum의 [DeepSeek-R1 증류 모델 VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)는 Q4_K_M에서 32B 증류 모델을 약 20.5 GB, 70B를 약 44 GB로 보며, 그래서 큰 모델은 AP
+- **내 지연 시간:** Novita의 LLM Metrics 문서(최종 수정 2026년 11월 27일)에 따르면 콘솔에는 최근 14일의 분당 요청 수와 토큰 수, 429 횟수, 첫 토큰까지의 시간 P50 / P95(스트리밍만), 엔드투엔드 지연 시간 P50 / P99, 토큰 처리량이 표시됩니다.
+- **독립 수치:** [Artificial Analysis](https://artificialanalysis.ai/ko/providers/novita)는 Novita 모델 25개를 추적하며 최근 5일의 엔드포인트 실행을 평균합니다. PromptQuorum이 2026년 12월 23일에 읽은 시점에 첫 답변 토큰까지 가장 짧은 시간은 GLM-5.1(추론 없음)의 1.58초였고, 많은 추론 모델은 25~65초였습니다. 제3자의 수치이며 PromptQuorum의 측정이 아니고, 지역과 부하에 따라 달라집니다.
+- **모델이 내 카드에 들어가는 경우:** 로컬에서 실행하세요. [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참조하세요.
+- **들어가지 않는 경우:** Pod를 시간 단위로 빌리는 대신 모델 API로 토큰 단위로 호출하세요.
+- **자체 가중치:** Dedicated Endpoint로 실행할 수 있지만, 보통 약 5분인 콜드 스타트와 RUNNING 상태의 과금은 트래픽이 불규칙할 때 중요합니다.
+- **Novita AI 제품과 흔한 작업의 대응을, 적합도가 높은 순서로 정리했습니다(PromptQuorum의 평가).**
+- **적합도 높음:** OpenAI 호환 클라이언트와 토큰 과금으로 오픈 웨이트 모델 기반 앱을 시제품으로 만드는 경우.
+- **적합도 높음:** 모델이 생성한 코드를 초 단위로 과금되는 격리된 Agent Sandbox 환경에서 실행하는 경우.
+- **적합도 양호:** 문서화된 `NovitaAI` 클래스를 쓰는 LlamaIndex RAG 파이프라인. Novita의 변경 이력은 임베딩 모델 BGE-M3(100만 토큰당 $0.01로 표시)가 2026년 12월 31일에 대체 모델 없이 종료된다고 하므로 다른 임베딩 모델을 고르세요.
+- **적합도 낮음:** 공개된 고정 시간당 요금이 필요한 장시간 학습. 먼저 최신 GPU 요금을 확인하거나, 자체 호스팅 서빙 옵션은 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참조하세요.
+- **적합하지 않음:** 암호화폐 결제, 돌려받을 수 있는 선불금, 서드파티 모델에서의 데이터 보존 제로가 필요한 워크로드.
+- **Novita AI의 문서, 변경 이력, 약관(2026년 12월 23일에 읽은 내용)에 나온 사실을 표기된 그대로 인용했습니다. PromptQuorum이 직접 테스트하거나 독립적으로 검증한 것은 아닙니다.**
+- **과금 모델:** 미국 달러, 종량제. 모델 API는 토큰 단위, 엔드포인트는 GPU 초 단위, 샌드박스는 CPU와 메모리 초 단위입니다.
+- **결제:** 모든 결제는 Stripe가 처리합니다. 카드를 받으며 FAQ는 "Cryptocurrency payments are not supported."(암호화폐 결제는 지원하지 않음)라고 밝힙니다.
+- **환불:** FAQ는 "Refunds are generally not available"(환불은 일반적으로 불가)이라고 합니다. 약관(제8조)은 "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations."라고 합니다. Novita AI에 기인한 것으로 확인된 서비스 중단이나 기술적 장애, 중복 또는 잘못된 청구를 낳은 과금 오류, 관련 법령이 요
+- **데이터 처리:** 약관(제10.2조)은 Novita가 기본적으로 Content를 자체 모델 학습에 쓰지 않는다고 하며, "Zero Data Retention" 정책은 "Novita-Hosted Models"에만 적용되고 "Third-Party APIs"에는 적용되지 않는다고 설명합니다. 제6.4조는 서드파티 모델 제공자가 각자의 약관에 따라 입력과 출력을 기록, 보관, 검토하거나 학습을 포함해 사용할 수 있다고 합니다. 개인정보 처리방침(2026년 5월 13일자)은 고객을 대신해 처리하는 고객 콘텐츠에는 적용되지 않는다고 합니다
+- **보안 공지:** Novita의 2026년 12월 8일자 변경 이력 항목은, 독립 연구자가 2026년 10월 6일 Novita AI를 통해 보낸 GLM-5 요청에 포함된 테스트용 AWS 키가 이후 제3자에게 접근되었다고 말했다고 전합니다. Novita는 접근 통제를 강화하고 내부 자격 증명을 교체했으며 요청 처리 경로를 검토했다고 하고, "Our investigation is ongoing"이라고 적었으며, 최근 요청에 포함된 자격 증명을 교체하도록 권고합니다.
+- **종료:** 변경 이력에는 2026년 12월 22일에 종료되는 모델 1개와, 2026년 12월 31일에 종료되는 Kimi K2 시리즈 및 구형 모델 10개가 있으며 대부분 대체 모델이 명시됩니다. 읽은 시점에 가격 페이지에는 그중 일부가 아직 나와 있었습니다.
+- **사용량 제한:** 문서에 따르면 계정은 최근 3개 달력 월의 월별 충전액에 따라 T1~T5 등급으로 나뉩니다(T1은 $50 이하, T5는 적어도 한 달에 $10,000 이상). 구체적인 제한 수치는 읽지 못해 적지 않습니다.
+- **회사:** 약관에는 법인명도 주소도 없으며 델라웨어주 법과 델라웨어주 윌밍턴의 법원이 명시되어 있습니다. 개인정보 처리방침에는 지원용 이메일 주소가 있고, PromptQuorum은 읽은 페이지에서 운영 회사를 확인하지 못했습니다.
+- **계정 잔액:** 샌드박스 문서에 따르면 잔액이 연체되면 새 샌드박스를 시작할 수 없고 실행 중인 것도 종료됩니다. 가입 시 수상한 활동이 있으면 가입 크레딧 바우처가 취소될 수 있습니다.
+- **폭넓은 API 카탈로그와 공개된 샌드박스 요금이 강점이고, 약점은 GPU 요금, 환불, 서드파티 데이터 처리입니다.**
+- 읽은 3개 모델에서 Together AI·Fireworks와 같은 정가
+- OpenAI 호환 API와 문서화된 LlamaIndex 연동
+- 계산 근거를 확인할 수 있는 초 단위 샌드박스 요금 공개
+- 날짜가 적힌 종료·보안 공지가 있는 변경 이력
+- 엔드포인트의 GPU별 요금을 찾은 페이지에서 읽지 못함
+- 데이터 보존 제로는 Novita가 호스팅하는 모델에만 적용
+- **소액 충전과 모델 API로 시작하고, 최신 요금을 확인한 뒤에 엔드포인트나 샌드박스를 추가하세요.** 링크는 Novita AI의 공식 페이지로 연결됩니다.
+- Model Library에서 모델을 고르고 이름을 복사한 뒤, 종료 목록에 없는지 확인합니다.
+- Stripe로 소액을 충전하고(수동 충전은 $10 초과) 테스트 호출을 실행합니다.
+- Dedicated Endpoints는 사용할 GPU의 최신 요금을 확인하고, 배포 전에 Min Replicas와 축소 지연을 설정합니다.
+- **어떤 대안이 맞는지는 API를 원하는지, 빌린 Pod를 원하는지, 자체 하드웨어를 원하는지에 따라 달라집니다.**
+- **P2P GPU 마켓플레이스 →** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).
+- **다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.
+- **API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).
+- **대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).
+- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
+- **이 리뷰는 직접 해 본 테스트가 아닙니다. PromptQuorum은 Novita AI에서 워크로드를 실행하지 않았습니다.** 2026년 12월 23일에 읽은 공식 페이지와 문서에, 독립적인 지연 시간 출처 하나를 더해 작성했습니다.
+- **공식(2026년 12월 23일에 읽은 내용):** [가격 페이지](https://novita.ai/pricing), [과금 FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex), Dedicated Endpoints·샌드박스 요금·LLM 과금·사용량 제한·메트릭·배치 추론·변경 이력 문서, [이용약관](https://novita.ai/legal/terms-of-service), [개인정보 처리방침](http
+- **미확인:** GPU별 시간당 요금, GPU 인스턴스와 Serverless GPU가 지금도 제공되는지, 구체적인 사용량 제한 수치, 가동률, 실제 데이터 보존. 예전 GPU·Serverless 제품 페이지는 "Page not found"였습니다.
+- **제3자:** 지연 시간은 [Artificial Analysis](https://artificialanalysis.ai/ko/providers/novita), 비교에는 Together AI와 Fireworks의 가격 페이지를 사용했으며 모두 같은 날 읽었습니다.
+- **PromptQuorum의 평가:** 스코어카드, 적합도 등급, 권고는 이러한 출처에 기반한 편집상의 판단입니다.
+- **한국어 자료:** Novita의 [문서](https://docs.novita.ai/)에는 한국어 버전이 없었고 한국어 경로는 404를 반환했습니다. Novita 블로그에는 [한국어 버전](https://blogs.novita.ai/ko/)이 있으나 이 리뷰의 근거는 영어 공식 문서입니다. 한국어로 된 독립 리뷰는 찾지 못했습니다.
+- Novita AI는 무엇이고 어떤 회사가 운영하나요?
+- Novita AI 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 개발자 플랫폼입니다. 약관에는 법인명도 주소도 없고 델라웨어주 법이 명시되어 있어, PromptQuorum은 읽은 페이지에서 운영 회사를 확인하지 못했습니다.
+- 2026년 12월 23일에 읽은 공식 가격 페이지에서 GLM 5.3 Flash는 입력 100만 토큰당 $0.15, 출력 100만 토큰당 $0.5이고, DeepSeek V4.1 Flash는 $0.3 / $1.2, Kimi K3.1 Pro는 $2 / $10입니다. 가격은 바뀌므로 최신 페이지에서 확인하세요.
+- Novita AI API는 얼마나 빠르고 지연 시간은 어떤가요?
+- Novita는 지연 시간 표를 공개하지 않습니다. 콘솔에는 최근 14일의 첫 토큰까지의 시간(P50 / P95)과 엔드투엔드 지연 시간이 표시됩니다. 독립 사이트 Artificial Analysis는 2026년 12월 23일에 읽은 시점에 GLM-5.1(추론 없음)의 첫 답변 토큰까지 1.58초, 많은 추론 모델은 25~65초로 표시했습니다. 제3자의 평균값이며 PromptQuorum의 측정이 아닙니다.
+- Novita AI의 사용량 제한은 어떻게 되나요?
+- Novita 문서에 따르면 제한은 최근 3개 달력 월의 월별 충전액으로 정해지는 T1~T5 등급에 따라 달라집니다. PromptQuorum이 페이지를 읽은 시점에는 구체적인 수치를 읽지 못해 적지 않습니다. 콘솔에는 429 횟수가 표시되며 429 응답은 과금되지 않습니다.
+- Novita AI Dedicated Endpoints는 어떻게 과금되나요?
+- 문서에 따르면 과금은 GPU 수 x 실행 초 x 단가입니다. DEPLOYING 중 GPU가 할당된 뒤 시작되어 SLEEPING 또는 TERMINATED에서 멈추며, RUNNING 상태의 배포는 요청이 없어도 과금됩니다. 0으로 축소하려면 Min Replicas를 0으로 하고 300초 이상의 지연이 필요하며, 콜드 스타트는 보통 약 5분입니다.
+- Novita AI Agent Sandbox는 어떻게 과금되나요?
+- Novita의 샌드박스 요금 문서는 vCPU 초당 $0.0000098, GiB 초당 $0.0000032로 안내하므로 2 vCPU, 4 GiB 샌드박스는 시간당 $0.11664입니다(PromptQuorum의 계산). 디스크는 현재 공유 60 GiB 용량 안에서 무료이며, 일시 중지되거나 중지된 샌드박스는 CPU와 메모리 과금이 멈춥니다.
+- Novita AI는 지금도 GPU 인스턴스와 Serverless GPU를 제공하나요?
+- PromptQuorum은 확인하지 못했습니다. Novita의 현재 가격 페이지에는 Serverless(모델 API), Dedicated, Agent Sandbox 탭이 있고, 예전 /gpus와 /serverless 페이지는 "Page not found"였으며, GPU 인스턴스 요금 문서는 여전히 온라인에 있습니다. 두 제품 중 어느 쪽으로든 계획을 세우기 전에 Novita 지원팀에 문의하세요.
+- Novita AI는 LlamaIndex와 함께 쓸 수 있나요?
+- 공식 가이드에 따르면 가능합니다. Model Library에서 모델 이름을 복사하고, 플랫폼 설정에서 API 키를 만든 뒤, LlamaIndex를 설치하고 NovitaAI 클래스를 사용합니다. llama-index-llms-novita 패키지는 PyPI에서 0.5.0 버전이었고 2026년 11월 14일에 업로드되었습니다.
+- Novita AI에 암호화폐로 결제할 수 있나요? 요금은 환불되나요?
+- 과금 FAQ는 암호화폐 결제를 지원하지 않는다고 하며 결제는 Stripe를 통해 처리됩니다. 약관은 "All fees are non-refundable"이라 하되, Novita AI에 기인한 것으로 확인된 서비스 중단, 과금 오류, 법령상 요구가 있는 경우에는 예외가 적용될 수 있고 30일 이내에 지원팀에 요청한다고 합니다.
+- Novita AI는 Together AI나 Fireworks보다 저렴한가요?
+- PromptQuorum이 비교한 세 모델에서는 그렇지 않습니다. 2026년 12월 23일에 읽은 페이지에서 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash는 세 업체 모두 같은 요금이었습니다. 정가만 비교한 것이며 속도나 품질은 포함하지 않습니다.
+- Novita AI에서 내 데이터는 비공개로 유지되나요? 해결되지 않은 보안 공지가 있나요?
+- Novita의 약관에 따르면 기본적으로 Content를 자체 모델 학습에 쓰지 않으며 데이터 보존 제로 정책은 Novita가 호스팅하는 모델에만 적용됩니다. 서드파티 모델 제공자는 각자의 약관에 따라 입력을 기록하고 사용할 수 있습니다. 2026년 12월 8일자 변경 이력에 보안 공지가 있으며 조사가 계속되고 있다고 밝힙니다.
+- [최고의 클라우드 GPU 제공업체(2026)](/ko/power-local-llm/best-cloud-gpu-providers): 이 리뷰가 속한 종합 가이드
+- [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis): API가 유리한 경우
+- [최고의 LLM API 게이트웨이(2026)](/ko/local-llms/best-llm-api-gateway-2026): 업체 간 라우팅
+- Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간
+- Novita AI는 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 종량제 플랫폼입니다. GLM 5.3 Flash는 100만 입력 토큰당 $0.15, 출력 토큰당 $0.5로 표시됩니다. Novita에 따르면 요금은 환불되지 않으며 예외가 있습니다. PromptQuorum의 평가는 종합 7.5/10이며 공식 페이지와 문서에 근거한 것이고 직접 테스트가 아닙니다.
+- 모델 API, Dedicated Endpoints, Agent Sandbox
+- 토큰 단위 모델 API 카탈로그, GPU 초 단위로 과금되는 Dedicated Endpoints, 초 단위로 과금되는 Agent Sandbox를 갖춘 종량제 플랫폼.
+- Resenha da Novita AI (2026): preços, API de modelos e latência
+- Resenha da Novita AI 2026: preços, API e latência
+- A Novita AI é uma plataforma de pagamento por uso. Segundo as próprias páginas dela (lidas em 23 de dezembro de 2026), ela reúne em uma só conta três produtos: APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox, cobrado por segundo de CPU e memória. E
+- Resenha da Novita AI 2026: preços da API de modelos por token, cobrança de endpoints e sandbox, dados de latência e comparação com Together AI e Fireworks.
+- Novita AI (2026): GLM 5.3 Flash consta a US$ 0,15 / US$ 0,5 por 1M de tokens na página de preços. Endpoints, cobrança do sandbox, latência, reembolsos e comparação com Together AI e Fireworks.
+- Desenvolvedores que escolhem entre uma API de modelos hospedada, Dedicated Endpoints e sandboxes de código
+- **Segundo a [página de preços](https://novita.ai/pricing), lida em 23 de dezembro de 2026, a Novita AI lista GLM 5.3 Flash a US$ 0,15 de entrada e US$ 0,5 de saída por 1M de tokens.** A PromptQuorum não testou. Segundo os termos, tarifas não são reembolsáveis, com exceções.
+- Segundo as páginas da Novita AI (lidas em 23 de dezembro de 2026), é uma plataforma para desenvolvedores com APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox, cobrado por segundo de CPU e memória, tudo em dólares americanos via Stripe. Serve para eq
+- GLM 5.3 Flash: US$ 0,15 / US$ 0,5 por 1M de tokens (lido em 23 de dezembro de 2026)
+- Dedicated Endpoints: por segundo de GPU, cobrados em estado RUNNING mesmo sem requisições (doc da Novita)
+- Agent Sandbox: US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo (doc da Novita)
+- Pagamentos: Stripe; «Cryptocurrency payments are not supported» (FAQ da Novita)
+- Reembolsos: os termos dizem «All fees are non-refundable», com exceções listadas
+- API de modelos frente a Together AI e Fireworks
+- Latência e adequação a LLMs locais
+- Como esta resenha foi feita
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma de pagamento por uso com API de modelos por token, Dedicated Endpoints e Agent Sandbox, com o GLM 5.3 Flash listado a US$ 0,15 por 1M de tokens de entrada.
+- Imagine a Novita AI como uma loja de computação de IA com três balcões. No primeiro você compra respostas de modelos prontos, por quantidade de palavras. No segundo você aluga para um modelo uma placa de vídeo própria, por segundo. No terceiro o seu código ganha um pequeno computador isolado, também
+- Guia rápido de decisão. Avaliação da PromptQuorum com base nas páginas da Novita (lidas em 23 de dezembro de 2026): serve bem para equipes que começam pela API e menos para quem precisa de saldo reembolsável ou de tarifas por GPU publicadas antes de se cadastrar.
+- Você quer modelos open-weight atrás de uma API compatível com a OpenAI, cobrada por token
+- Você quer sandboxes de código isolados, cobrados por segundo de CPU e memória
+- Você precisa de um Dedicated Endpoint para o seu próprio modelo e aceita que uma implantação em estado RUNNING seja cobrada mesmo sem requisições (segundo a doc da Novita)
+- Você precisa pagar em criptomoeda (o FAQ de cobrança diz que não é aceita)
+- Você precisa de saldo pré-pago reembolsável (os termos dizem «All fees are non-refundable», com exceções listadas)
+- Você teria de enviar dados sensíveis a modelos de terceiros: segundo a Novita, a política de retenção zero de dados vale só para os modelos hospedados por ela
+- Você precisa da hora de GPU mais barata: a PromptQuorum não conseguiu ler as tarifas de GPU da Novita, então compare antes um marketplace na [resenha da Runpod](/pt/power-local-llm/runpod-review)
+- **Avaliação da PromptQuorum, com base nas páginas oficiais e na documentação da Novita AI lidas em 23 de dezembro de 2026. Não é um teste prático de laboratório.** As pontuações refletem a adequação para desenvolvedores que querem modelos abertos hospedados e capacidade dedicada opcional.
+- Tarifas iguais às de Together AI e Fireworks (3 modelos)
+- Disponibilidade não verificada; só latência de terceiros
+- Chave de API e nome do modelo; guia do LlamaIndex
+- API, endpoints, sandbox; tarifas de GPU ilegíveis
+- Docs de cobrança, limites, descontinuações e mudanças
+- API sólida; leia antes termos e avisos
+- Cada pontuação é uma avaliação da PromptQuorum derivada de páginas oficiais (veja «Como esta resenha foi feita»), e não de cargas de trabalho executadas pela PromptQuorum na plataforma. «Geral» é uma ponderação editorial, não uma média aritmética.
+- Tarifas da Novita por 1M de tokens entrada / saída (lidas em 23 de dezembro de 2026): GLM 5.3 Flash US$ 0,15 / 0,5, DeepSeek V4.1 Flash US$ 0,3 / 1,2, Kimi K3.1 Pro US$ 2 / 10
+- A página de preços e a doc da Novita (lidas em 23 de dezembro de 2026) listam APIs de modelos, Dedicated Endpoints e Agent Sandbox; a PromptQuorum não encontrou páginas de produto ativas para instâncias de GPU ou GPUs Serverless (as antigas /gpus e /serverless mostravam «Page not found»)
+- Nesses três modelos, Together AI e Fireworks listam as mesmas tarifas nas próprias páginas: paridade, não desconto
+- O Agent Sandbox custa US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo; os Dedicated Endpoints são cobrados por segundo de GPU, inclusive em estado RUNNING sem requisições (doc da Novita)
+- O FAQ da Novita diz que criptomoedas não são aceitas; os termos dizem que as tarifas não são reembolsáveis, com exceções listadas
+- O registro de alterações da Novita lista descontinuações de modelos em 22 e 31 de dezembro de 2026 e um aviso de segurança de 8 de dezembro de 2026 cuja investigação segue em andamento
+- Veredito: para quem serve
+- **Use a Novita AI se o que você quer é a API de modelos: modelos open-weight com tarifas por token e interface compatível com a OpenAI.** Nas páginas de preços lidas em 23 de dezembro de 2026, GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash têm as mesmas tarifas de lista na Novita, na Together AI
+- **Uma conta, três produtos, segundo a página de preços e a doc da Novita AI (lidas em 23 de dezembro de 2026): APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox cobrado por segundo de CPU e memória.**
+- **APIs de modelos:** serverless, por token e compatíveis com a OpenAI. O endpoint público de modelos listava 43 entradas quando a PromptQuorum o leu; as APIs de embeddings e de busca são cobradas por requisição.
+- **Dedicated Endpoints:** segundo a doc, número de GPUs x segundos em execução x preço unitário. A cobrança começa após a alocação da GPU durante DEPLOYING e termina em SLEEPING ou TERMINATED. O scale-to-zero exige Min Replicas em 0 e um atraso de redução de pelo menos 300 segundos; a partida a frio 
+- **Agent Sandbox:** ambientes isolados com 1 a 8 vCPU e 1 a 8 GiB de memória. Segundo o registro de alterações da Novita, a partir de 9 de janeiro de 2027 os novos sandboxes usam por padrão acesso seguro e mapeamento de portas privado.
+- **Instâncias de GPU:** um documento de preços de instâncias de GPU (modificado pela última vez em 1 de dezembro de 2026) segue no ar, mas fora da navegação da doc. A PromptQuorum não conseguiu confirmar que instâncias de GPU ou GPUs Serverless ainda são vendidas.
+- **LlamaIndex:** o [guia oficial do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex) manda copiar um nome de modelo da Model Library, criar uma chave de API nas configurações da plataforma e usar a classe `NovitaAI`; o pacote `llama-index-llms-novita` estava na versão 0.5.0 no PyPI (enviad
+- **Inferência em lote:** a página de preços descreve um desconto introdutório de 50 % em tokens de entrada e saída para os modelos compatíveis.
+- **As tarifas da API de modelos são públicas; as tarifas por hora de cada GPU dos Dedicated Endpoints não puderam ser lidas nas páginas encontradas, por isso nenhuma é citada aqui.** Todos os valores são dólares americanos por 1M de tokens da [página oficial de preços](https://novita.ai/pricing), lid
+- **Exemplo de cálculo com tokens (aritmética da PromptQuorum a partir das tarifas de lista):** 20.000 requisições com 1.000 tokens de entrada e 300 de saída cada são 20M de tokens de entrada e 6M de saída. Com o GLM 5.3 Flash são US$ 3,00 + US$ 3,00 = US$ 6,00; com o Kimi K3.1 Pro, US$ 40 + US$ 60 = 
+- **Agent Sandbox (doc, lida em 23 de dezembro de 2026):** US$ 0,0000098 por vCPU-segundo (US$ 0,03528 por hora) e US$ 0,0000032 por GiB-segundo (US$ 0,01152 por hora). Um sandbox de 2 vCPU e 4 GiB em execução por 600 segundos custa 600 x (2 x 0,0000098 + 4 x 0,0000032) = US$ 0,01944, ou seja, US$ 0,1
+- **Dedicated Endpoints:** cobrados por segundo de GPU em estado RUNNING, inclusive sem requisições. A tarifa da GPU não está no texto da página; a doc remete à página de preços e ao console, então leia a tarifa da sua GPU exata antes de implantar.
+- **Requisições com falha (doc):** respostas HTTP 400, 401, 403, 429, 500, 503 e 504 não são cobradas; um 499 é cobrado pelos tokens realmente usados.
+- **Documento antigo de instâncias de GPU:** os primeiros 60 GB de disco de contêiner são gratuitos e depois custam US$ 0,005 por GB por dia; disco de volume US$ 0,005 por GB por dia; volume de rede US$ 0,002 por GB por dia. Não foi confirmado que as instâncias de GPU ainda são oferecidas.
+- **Pagamentos:** processados pela Stripe; segundo a doc de pagamentos, uma recarga manual deve ser maior que US$ 10 e existe recarga automática.
+- API de modelos frente a Together AI e Fireworks
+- **Nas páginas de preços lidas em 23 de dezembro de 2026, Novita AI, Together AI e Fireworks listam as mesmas tarifas para GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash.** A comparação cobre só preços de lista, não latência, qualidade nem limites, que a PromptQuorum não mediu. Dólares americanos
+- Fontes: a [página de preços da Novita](https://novita.ai/pricing), os [preços da Together AI](https://www.together.ai/pricing) e o nível Standard dos [preços da Fireworks](https://fireworks.ai/pricing).
+- A Fireworks lista uma versão DeepSeek V4.1 Flash 1214 a US$ 0,15 / US$ 0,60 por 1M de tokens, enquanto a Novita lista a sua versão 1214 a US$ 0,3 / US$ 1,2. A PromptQuorum não verificou se as duas versões são idênticas, e a linha da Together AI era ambígua, por isso foi omitida.
+- O GPT OSS 120B não estava na página de preços da Novita quando a PromptQuorum a leu; a Fireworks o lista a US$ 0,15 / US$ 0,60.
+- Tarifas e níveis mudam, então confirme a página atual de cada provedor antes de comparar.
+- Latência e adequação a LLMs locais
+- **A Novita não publica tabela de latência; o console dela mostra os seus próprios números, e um site independente acompanha 25 modelos da Novita.** Para quem usa IA local, a Novita é um jeito de executar modelos que não cabem na sua própria placa. A [folha de consulta de VRAM das destilações do Deep
+- **Sua própria latência:** segundo a doc de LLM Metrics da Novita (modificada pela última vez em 27 de novembro de 2026), o console mostra requisições e tokens por minuto, contagens de 429, tempo até o primeiro token P50 / P95 (só streaming), latência de ponta a ponta P50 / P99 e vazão de tokens dos 
+- **Números independentes:** o [Artificial Analysis](https://artificialanalysis.ai/pt/providers/novita) acompanha 25 modelos da Novita e faz a média de execuções de endpoints dos últimos 5 dias. Quando a PromptQuorum o leu em 23 de dezembro de 2026, o menor tempo até o primeiro token de resposta entre
+- **O modelo cabe na sua placa:** execute-o localmente; veja [quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm).
+- **O modelo não cabe:** chame-o pela API de modelos por token em vez de alugar um pod por hora.
+- **Pesos próprios:** um Dedicated Endpoint os executa, mas a partida a frio típica de 5 minutos e a cobrança em estado RUNNING pesam com tráfego irregular.
+- **Correspondências entre os produtos da Novita AI e tarefas comuns, de adequação forte a fraca (avaliação da PromptQuorum).**
+- **Adequação forte:** prototipar um app com modelos open-weight usando um cliente compatível com a OpenAI e cobrança por token.
+- **Adequação forte:** executar código gerado por modelo em ambientes isolados do Agent Sandbox, cobrados por segundo.
+- **Boa adequação:** pipelines de RAG no LlamaIndex com a classe documentada `NovitaAI`. O registro de alterações da Novita indica que o modelo de embeddings BGE-M3 (listado a US$ 0,01 por 1M de tokens) será descontinuado em 31 de dezembro de 2026 sem substituto, então escolha outro modelo de embeddin
+- **Adequação fraca:** treinamentos longos que exigem tarifa horária fixa publicada; confirme antes a tarifa atual da GPU ou veja a [explicação do vLLM](/pt/power-local-llm/vllm-explained) para opções de serviço auto-hospedado.
+- **Adequação ruim:** cargas que exigem pagamento em criptomoeda, dinheiro pré-pago recuperável ou nenhuma retenção de dados em modelos de terceiros.
+- **Fatos da documentação, do registro de alterações e dos termos da Novita AI, lidos em 23 de dezembro de 2026 e citados como constam. A PromptQuorum não os testou nem os verificou de forma independente.**
+- **Modelo de cobrança:** dólares americanos, pagamento por uso. A API de modelos é cobrada por token, os endpoints por segundo de GPU e os sandboxes por segundo de CPU e memória.
+- **Pagamentos:** todos os pagamentos são processados pela Stripe; cartões são aceitos e o FAQ diz: «Cryptocurrency payments are not supported.» (pagamentos em criptomoeda não são aceitos).
+- **Reembolsos:** o FAQ diz «Refunds are generally not available» (reembolsos geralmente não estão disponíveis). Os termos (seção 8) dizem: «All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.» Podem valer exceções pa
+- **Tratamento de dados:** os termos (seção 10.2) dizem que, por padrão, a Novita não usa o Content para treinar os próprios modelos, e descrevem uma política «Zero Data Retention» que vale apenas para os «Novita-Hosted Models», não para as «Third-Party APIs». A seção 6.4 diz que provedores de modelos
+- **Aviso de segurança:** a entrada do registro de alterações da Novita de 8 de dezembro de 2026 informa que um pesquisador independente disse que uma chave AWS de teste embutida em uma requisição GLM-5 enviada pela Novita AI em 6 de outubro de 2026 foi depois acessada por um terceiro. A Novita diz qu
+- **Descontinuações:** o registro lista um modelo descontinuado em 22 de dezembro de 2026 e a série Kimi K2 mais outros dez modelos antigos em 31 de dezembro de 2026, quase sempre com um substituto indicado. A página de preços ainda listava alguns deles quando foi lida.
+- **Limites de uso:** segundo a doc, as contas ficam em níveis de T1 a T5 conforme as recargas mensais dos últimos 3 meses-calendário (T1 até US$ 50, T5 a partir de US$ 10.000 em ao menos um mês). Os valores numéricos dos limites não puderam ser lidos, então nenhum é citado.
+- **Empresa:** os termos não nomeiam nenhuma entidade legal nem endereço e indicam a lei de Delaware, com tribunais em Wilmington (Delaware). A política de privacidade informa um e-mail de suporte; a PromptQuorum não conseguiu identificar a empresa operadora nas páginas lidas.
+- **Saldo da conta:** segundo a doc de sandboxes, um saldo em atraso impede novos sandboxes e encerra os que estão em execução. Vouchers de crédito de cadastro podem ser revogados em caso de atividade de cadastro suspeita.
+- **Um catálogo amplo de API com tarifas públicas de sandbox; as lacunas estão nas tarifas de GPU, nos reembolsos e no tratamento de dados com terceiros.**
+- Mesmas tarifas de lista da Together AI e da Fireworks em três modelos lidos
+- API compatível com a OpenAI e integração documentada com o LlamaIndex
+- Tarifas públicas de sandbox por segundo, com base de cálculo conferível
+- Registro de alterações com avisos datados de descontinuação e de segurança
+- Tarifas por GPU dos endpoints ilegíveis nas páginas encontradas
+- Tarifas não reembolsáveis, com exceções listadas
+- Sem pagamento em criptomoeda
+- A retenção zero de dados cobre só os modelos hospedados pela Novita
+- Aviso de segurança com investigação em andamento; os termos não nomeiam nenhuma entidade legal
+- **Comece com uma recarga pequena e a API de modelos, e só depois adicione endpoints ou sandboxes, quando tiver lido as tarifas atuais.** Os links levam às páginas oficiais da Novita AI.
+- Escolha um modelo na Model Library, copie o nome dele e confira que não está na lista de descontinuações.
+- Faça uma recarga pequena pela Stripe (mais de US$ 10 em recarga manual) e rode uma chamada de teste.
+- Para Dedicated Endpoints, leia a tarifa atual da sua GPU exata e defina Min Replicas e o atraso de redução antes de implantar.
+- **A alternativa certa depende de você querer uma API, um pod alugado ou o seu próprio hardware.**
+- **Pods alugados com tarifas publicadas →** [resenha da Runpod](/pt/power-local-llm/runpod-review).
+- **Marketplace de GPU entre pessoas →** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
+- **API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).
+- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
+- Como esta resenha foi feita
+- **Esta resenha não é um teste prático: a PromptQuorum não executou cargas de trabalho na Novita AI.** Ela se baseia em páginas oficiais e documentação lidas em 23 de dezembro de 2026, mais uma fonte independente de latência.
+- **Oficial, lido em 23 de dezembro de 2026:** [página de preços](https://novita.ai/pricing), [FAQ de cobrança](https://docs.novita.ai/pt-BR/guides/faq), [guia do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex), a doc sobre Dedicated Endpoints, preços de sandbox, cobrança de LLM, limites d
+- **Não verificado:** tarifas por hora de cada GPU, se instâncias de GPU e GPUs Serverless ainda são oferecidas, valores numéricos dos limites, disponibilidade e a retenção real de dados. As antigas páginas de produto de GPU e Serverless mostravam «Page not found».
+- **Fontes de terceiros:** o [Artificial Analysis](https://artificialanalysis.ai/pt/providers/novita) para a latência e as páginas de preços da Together AI e da Fireworks para a comparação, todas lidas no mesmo dia.
+- **Avaliação da PromptQuorum:** a pontuação, os níveis de adequação e as recomendações são julgamento editorial sobre essas fontes.
+- **Idioma da doc:** o menu da doc da Novita oferece inglês, espanhol, português (Brasil), francês, alemão, holandês e japonês. Esta resenha leu as páginas em inglês; existe uma versão da doc [em português](https://docs.novita.ai/pt-BR/guides/introduction).
+- O que é a Novita AI e quem está por trás dela?
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma para desenvolvedores com APIs de modelos por token, Dedicated Endpoints e Agent Sandbox. Os termos dela não nomeiam nenhuma entidade legal nem endereço e indicam a lei de Delaware; por isso a PromptQuorum não
+- Na página oficial de preços lida em 23 de dezembro de 2026, o GLM 5.3 Flash custa US$ 0,15 por 1M de tokens de entrada e US$ 0,5 por 1M de tokens de saída, o DeepSeek V4.1 Flash US$ 0,3 / US$ 1,2 e o Kimi K3.1 Pro US$ 2 / US$ 10. Os preços mudam, então confirme na página atual.
+- Qual a velocidade e a latência da API da Novita AI?
+- A Novita não publica tabela de latência. O console dela mostra o seu próprio tempo até o primeiro token (P50 / P95) e a latência de ponta a ponta dos últimos 14 dias. O site independente Artificial Analysis, lido em 23 de dezembro de 2026, indicava 1,58 segundo até o primeiro token de resposta para 
+- Quais são os limites de uso da Novita AI?
+- Segundo a doc da Novita, os limites dependem de um nível de T1 a T5, definido pelas recargas mensais dos últimos 3 meses-calendário. Os valores numéricos não puderam ser lidos quando a PromptQuorum consultou a página, então nenhum é citado. O console mostra as contagens de 429, e respostas 429 não s
+- Como os Dedicated Endpoints da Novita AI são cobrados?
+- Segundo a doc, a cobrança é número de GPUs x segundos em execução x preço unitário. Começa após a alocação da GPU durante DEPLOYING e termina em SLEEPING ou TERMINATED; uma implantação em estado RUNNING é cobrada mesmo sem requisições. O scale-to-zero precisa de Min Replicas em 0 e de um atraso de p
+- Como o Agent Sandbox da Novita AI é cobrado?
+- A doc de preços de sandbox da Novita indica US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo, de modo que um sandbox de 2 vCPU e 4 GiB custa US$ 0,11664 por hora (aritmética da PromptQuorum). O disco é gratuito por enquanto dentro de uma cota compartilhada de 60 GiB; sandboxes pausados
+- A Novita AI ainda oferece instâncias de GPU e GPUs Serverless?
+- A PromptQuorum não conseguiu confirmar. A página de preços atual da Novita mostra as abas Serverless (APIs de modelos), Dedicated e Agent Sandbox, as antigas /gpus e /serverless mostravam «Page not found», e um documento de preços de instâncias de GPU continua no ar. Pergunte ao suporte da Novita an
+- Sim, segundo o guia oficial: copie um nome de modelo da Model Library, crie uma chave de API nas configurações da plataforma, instale o LlamaIndex e use a classe NovitaAI. O pacote llama-index-llms-novita estava na versão 0.5.0 no PyPI, enviado em 14 de novembro de 2026.
+- Posso pagar a Novita AI com criptomoeda e as tarifas são reembolsáveis?
+- O FAQ de cobrança diz que pagamentos em criptomoeda não são aceitos; os pagamentos passam pela Stripe. Os termos dizem «All fees are non-refundable», com exceções que podem valer para uma interrupção verificada do serviço atribuível à Novita AI, erros de cobrança ou exigência legal, solicitadas ao s
+- Não nos três modelos que a PromptQuorum comparou. As páginas lidas em 23 de dezembro de 2026 listam GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash às mesmas tarifas nos três provedores. Isso compara só preços de lista, não velocidade nem qualidade.
+- Meus dados são privados na Novita AI e há avisos de segurança em aberto?
+- Segundo os termos da Novita, por padrão ela não usa o Content para treinar os próprios modelos e aplica a retenção zero de dados só aos modelos hospedados por ela; provedores de modelos de terceiros podem registrar e usar entradas conforme os próprios termos. O registro de alterações de 8 de dezembr
+- [Melhores provedores de GPU na nuvem (2026)](/pt/power-local-llm/best-cloud-gpu-providers): o guia a que esta resenha pertence
+- [Resenha da Runpod (2026)](/pt/power-local-llm/runpod-review): pods alugados e serverless
+- [Resenha da Vast.ai (2026)](/pt/power-local-llm/vast-ai-review): marketplace de GPU
+- [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis): quando uma API vence
+- [Melhores gateways de API de LLM (2026)](/pt/local-llms/best-llm-api-gateway-2026): rotear entre provedores
+- [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm): dimensionar a placa
+- Resenha da Novita AI (2026): preços, API de modelos e latência
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma de pagamento por uso com API de modelos por token, Dedicated Endpoints e Agent Sandbox. O GLM 5.3 Flash consta a US$ 0,15 por 1M de tokens de entrada e US$ 0,5 por 1M de tokens de saída. Segundo a Novita, as 
+- API de modelos, Dedicated Endpoints e Agent Sandbox
+- Plataforma de pagamento por uso com catálogo de API de modelos por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox cobrado por segundo.
+- مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة
+- مراجعة Novita AI 2026: الأسعار وواجهة API والتأخير
+- Novita AI منصة بنظام الدفع حسب الاستخدام. بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، تضم حسابًا واحدًا بثلاثة منتجات: واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة. تقرأ هذه المراجعة [صفحة الأسعار الرسمية لـ Novita AI](h
+- مراجعة Novita AI لعام 2026: أسعار واجهة API للنماذج لكل token، وفوترة Endpoints وSandbox، وبيانات زمن الاستجابة، ومقارنة مع Together AI وFireworks.
+- Novita AI (2026): تُدرج صفحة الأسعار GLM 5.3 Flash بسعر $0.15 / $0.5 لكل 1M token. الفوترة وزمن الاستجابة والاسترداد ومقارنة مع Together AI وFireworks.
+- مطورون يختارون بين واجهة API مستضافة وDedicated Endpoints وصناديق رمل للشيفرة
+- **بحسب [صفحة الأسعار الرسمية](https://novita.ai/pricing) (قُرئ في 23 ديسمبر 2026)، تُدرج Novita AI في واجهة API للنماذج نموذج GLM 5.3 Flash بسعر $0.15 للإدخال و$0.5 للإخراج لكل 1M token.** لم تختبر PromptQuorum الخدمة. وتنص شروطها على أن الرسوم غير قابلة للاسترداد مع استثناءات.
+- بحسب صفحات Novita AI الخاصة (قُرئ في 23 ديسمبر 2026)، هي منصة للمطورين تضم واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة، وكل ذلك بالدولار الأمريكي عبر Stripe. تناسب الفرق التي تريد نماذج open-weight خلف واجهة API متوافقة م
+- واجهة API للنماذج: GLM 5.3 Flash بسعر $0.15 / $0.5 لكل 1M token إدخال / إخراج (قُرئ في 23 ديسمبر 2026)
+- Dedicated Endpoints: بثانية GPU، وتُحاسَب في حالة RUNNING حتى دون طلبات (وثائق Novita)
+- Agent Sandbox: $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية (وثائق Novita)
+- الدفع: Stripe؛ "Cryptocurrency payments are not supported" (أسئلة Novita الشائعة)
+- الاسترداد: تنص الشروط على "All fees are non-refundable" مع استثناءات مذكورة
+- واجهة API مقابل Together AI وFireworks
+- زمن الاستجابة وملاءمة العمل مع LLM المحلية
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة بنظام الدفع حسب الاستخدام تضم واجهة API للنماذج لكل token وDedicated Endpoints وAgent Sandbox، ويُدرج GLM 5.3 Flash بسعر $0.15 لكل 1M token إدخال.
+- تخيّل Novita AI متجرًا للحوسبة الذكية بثلاثة شبابيك. في الأول تشتري إجابات نماذج جاهزة بحسب كمية الكلمات. في الثاني تستأجر لنموذجك بطاقة رسوميات خاصة بالثانية. في الثالث يحصل شيفرتك على حاسوب صغير معزول، بالثانية أيضًا. معظم الناس يحتاجون الشباك الأول فقط.
+- دليل قرار سريع. تقييم PromptQuorum استنادًا إلى صفحات Novita الخاصة (قُرئ في 23 ديسمبر 2026): مناسبة للفرق التي تبدأ بالـ API، وأقل مناسبة لمن يحتاج قبل التسجيل إلى رصيد قابل للاسترداد أو أسعار منشورة لكل GPU.
+- كنت تريد نماذج open-weight خلف واجهة API متوافقة مع OpenAI وتُحاسَب بالـ token
+- كنت تريد صناديق رمل معزولة للشيفرة تُحاسَب بثانية CPU والذاكرة
+- كنت تحتاج Dedicated Endpoint لنموذجك الخاص وتقبل أن يُحاسَب النشر في حالة RUNNING حتى دون طلبات (بحسب وثائق Novita)
+- كان عليك الدفع بالعملات المشفرة (ذكرت الأسئلة الشائعة للفوترة أنها غير مدعومة)
+- كنت تحتاج رصيدًا مسبق الدفع قابلًا للاسترداد (تنص الشروط على "All fees are non-refundable" مع استثناءات مذكورة)
+- كان عليك إرسال بيانات حساسة إلى نماذج طرف ثالث: بحسب Novita، تنطبق سياسة عدم الاحتفاظ بالبيانات على النماذج التي تستضيفها Novita فقط
+- كنت تحتاج أرخص ساعة GPU خام: لم تتمكن PromptQuorum من قراءة أسعار GPU لدى Novita، فقارن أولًا سوقًا في [مراجعة Runpod](/ar/power-local-llm/runpod-review)
+- **تقييم PromptQuorum استنادًا إلى صفحات Novita AI الرسمية ووثائقها (قُرئ في 23 ديسمبر 2026). هذا ليس اختبارًا مخبريًا عمليًا.** تعكس الدرجات الملاءمة للمطورين الذين يريدون نماذج مفتوحة مستضافة مع سعة مخصصة اختيارية.
+- مثل Together AI وFireworks في 3 نماذج قُرئت
+- لم تُتحقق نسبة التوفر؛ زمن استجابة من طرف ثالث فقط
+- مفتاح API واسم النموذج؛ خطوات LlamaIndex
+- API وEndpoints وSandbox؛ أسعار GPU غير مقروءة
+- وثائق الفوترة والحدود والإيقاف وسجل التغييرات
+- API متينة؛ اقرأ الشروط والإشعارات أولًا
+- كل درجة هي تقييم من PromptQuorum مستمد من صفحات رسمية (انظر "كيف أُعدّت هذه المراجعة")، وليست نتيجة تشغيل PromptQuorum لأحمال عمل على المنصة. "الإجمالي" ترجيح تحريري وليس متوسطًا حسابيًا.
+- تُدرج صفحة أسعار Novita ووثائقها (قُرئت في 23 ديسمبر 2026) واجهات API للنماذج وDedicated Endpoints وAgent Sandbox؛ ولم تجد PromptQuorum صفحات منتج فعالة لنُسخ GPU أو Serverless GPU (أظهرت الصفحتان القديمتان /gpus و/serverless "Page not found")
+- أسعار القائمة لواجهة API لكل 1M token إدخال / إخراج: GLM 5.3 Flash بسعر $0.15 / $0.5، وDeepSeek V4.1 Flash بسعر $0.3 / $1.2، وKimi K3.1 Pro بسعر $2 / $10
+- في هذه النماذج الثلاثة تُدرج Together AI وFireworks الأسعار نفسها في صفحاتها: تعادل وليس خصمًا
+- يكلّف Agent Sandbox $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية؛ وتُحاسَب Dedicated Endpoints بثانية GPU، بما في ذلك حالة RUNNING دون طلبات (وثائق Novita)
+- تذكر أسئلة Novita الشائعة أن العملات المشفرة غير مدعومة؛ وتنص شروطها على أن الرسوم غير قابلة للاسترداد مع استثناءات مذكورة
+- يُدرج سجل تغييرات Novita إيقاف نماذج في 22 و31 ديسمبر 2026 وإشعارًا أمنيًا بتاريخ 8 ديسمبر 2026 ما زال التحقيق فيه جاريًا
+- **استخدم Novita AI إذا كانت واجهة API للنماذج هي ما تريده: نماذج open-weight بأسعار لكل token وواجهة متوافقة مع OpenAI.** في صفحات الأسعار المقروءة في 23 ديسمبر 2026، تحمل GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash أسعار القائمة نفسها لدى Novita وTogether AI وFireworks؛ فالحجة لصالح Novita تق
+- **حساب واحد وثلاثة منتجات، بحسب صفحة أسعار Novita AI ووثائقها (قُرئ في 23 ديسمبر 2026): واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة.**
+- **واجهات API للنماذج:** بلا خوادم، وتُحاسَب بالـ token، ومتوافقة مع OpenAI. أدرجت نقطة النماذج العامة 43 عنصرًا عندما قرأتها PromptQuorum، وتُسعَّر واجهات التضمين والبحث لكل طلب.
+- **Dedicated Endpoints:** بحسب الوثائق، الفوترة هي عدد وحدات GPU x ثواني التشغيل x سعر الوحدة. تبدأ بعد تخصيص GPU خلال حالة DEPLOYING وتتوقف عند SLEEPING أو TERMINATED. يتطلب التصغير إلى الصفر ضبط Min Replicas على 0 وتأخير تصغير لا يقل عن 300 ثانية، والإقلاع البارد عادةً نحو 5 دقائق، ولا يمكن تغيير ن
+- **Agent Sandbox:** بيئات معزولة بين 1 و8 vCPU وبين 1 و8 GiB من الذاكرة. بحسب سجل تغييرات Novita، ابتداءً من 9 يناير 2027 تستخدم صناديق الرمل الجديدة افتراضيًا وصولًا آمنًا وربط منافذ خاصًا.
+- **نُسخ GPU:** ما زالت وثيقة أسعار نُسخ GPU (آخر تعديل 1 ديسمبر 2026) على الإنترنت لكنها ليست في قائمة الوثائق. لم تتمكن PromptQuorum من التأكد من أن نُسخ GPU أو Serverless GPU ما زالت تُباع.
+- **LlamaIndex:** يطلب [الدليل الرسمي لـ LlamaIndex](https://docs.novita.ai/guides/llamaindex) نسخ اسم نموذج من Model Library وإنشاء مفتاح API في إعدادات المنصة واستخدام الفئة `NovitaAI`؛ وكانت حزمة `llama-index-llms-novita` بالإصدار 0.5.0 على PyPI (رُفعت في 14 نوفمبر 2026).
+- **أسعار واجهة API للنماذج معلنة؛ أما أسعار الساعة لكل GPU في Dedicated Endpoints فلم تكن مقروءة في الصفحات التي وُجدت، لذلك لا تُذكر هنا.** كل الأرقام بالدولار الأمريكي لكل 1M token من [صفحة الأسعار الرسمية](https://novita.ai/pricing)، قُرئت في 23 ديسمبر 2026. وتُدرج الصفحة أيضًا أسعار قراءة الذاكرة
+- **مثال حسابي بالـ tokens (حساب PromptQuorum من أسعار القائمة):** 20,000 طلب بواقع 1,000 token إدخال و300 token إخراج لكل طلب تعني 20M token إدخال و6M token إخراج. مع GLM 5.3 Flash يكون الناتج $3.00 + $3.00 = $6.00؛ ومع Kimi K3.1 Pro يكون $40 + $60 = $100. لا تشمل الأرقام خصومات الذاكرة المؤقتة أو ال
+- **Agent Sandbox (الوثائق، قُرئت في 23 ديسمبر 2026):** $0.0000098 لكل vCPU-ثانية ($0.03528 في الساعة) و$0.0000032 لكل GiB-ثانية ($0.01152 في الساعة). صندوق رمل بـ 2 vCPU و4 GiB يعمل 600 ثانية يكلّف 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944، أي $0.11664 في الساعة. القرص مجاني حاليًا؛ وتتشارك ال
+- **Dedicated Endpoints:** تُحاسَب بثانية GPU في حالة RUNNING حتى دون طلبات. سعر GPU ليس في نص الصفحة؛ وتحيل الوثائق إلى صفحة الأسعار ولوحة التحكم، فاقرأ سعر GPU المحدد الذي تستخدمه قبل النشر.
+- **الطلبات الفاشلة (الوثائق):** لا تُحاسَب استجابات HTTP بالرموز 400 و401 و403 و429 و500 و503 و504؛ ويُحاسَب الرمز 499 على الـ tokens المستخدمة فعلًا.
+- **وثيقة نُسخ GPU الأقدم:** أول 60 GB من قرص الحاوية مجانية ثم $0.005 لكل GB في اليوم؛ وقرص الحجم $0.005 لكل GB في اليوم؛ وحجم الشبكة $0.002 لكل GB في اليوم. لم يُتأكد من أن نُسخ GPU ما زالت معروضة.
+- **المدفوعات:** تعالجها Stripe؛ وبحسب وثائق الدفع يجب أن يزيد الشحن اليدوي على $10، ويوجد خيار شحن تلقائي.
+- تتغير الأسعار كثيرًا: تعامل مع كل رقم كلقطة وتأكد منه في الصفحة الحالية.
+- واجهة API مقابل Together AI وFireworks
+- **في صفحات الأسعار المقروءة في 23 ديسمبر 2026، تُدرج Novita AI وTogether AI وFireworks الأسعار نفسها لـ GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash.** تشمل المقارنة أسعار القائمة فقط، لا زمن الاستجابة ولا الجودة ولا الحدود التي لم تقسها PromptQuorum. بالدولار الأمريكي لكل 1M token إدخال / إخرا
+- المصادر: [صفحة أسعار Novita](https://novita.ai/pricing) و[أسعار Together AI](https://www.together.ai/pricing) وفئة Standard في [أسعار Fireworks](https://fireworks.ai/pricing).
+- تُدرج Fireworks إصدار DeepSeek V4.1 Flash 1214 بسعر $0.15 / $0.60 لكل 1M token، بينما تُدرج Novita إصدارها 1214 بسعر $0.3 / $1.2. لم تتحقق PromptQuorum من تطابق الإصدارين، وكان صف Together AI غامضًا فاستُبعد.
+- لم يكن GPT OSS 120B موجودًا في صفحة أسعار Novita عندما قرأتها PromptQuorum؛ وتُدرجه Fireworks بسعر $0.15 / $0.60.
+- تتغير الأسعار والفئات، فتأكد من الصفحة الحالية لكل مزود قبل المقارنة.
+- زمن الاستجابة وملاءمة العمل مع LLM المحلية
+- **لا تنشر Novita جدولًا لزمن الاستجابة؛ تعرض لوحة التحكم أرقامك أنت، ويتتبع موقع مستقل 25 نموذجًا من Novita.** بالنسبة لمستخدمي الذكاء الاصطناعي المحلي، تمثل Novita وسيلة لتشغيل نماذج لا تتسع لها بطاقتك. يضع [ملخص VRAM لنماذج DeepSeek-R1 المقطّرة](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet
+- **زمن الاستجابة لديك:** بحسب وثيقة LLM Metrics لدى Novita (آخر تعديل 27 نوفمبر 2026)، تعرض لوحة التحكم الطلبات والـ tokens في الدقيقة وعدد استجابات 429 وزمن أول token P50 / P95 (للبث فقط) وزمن الاستجابة الكامل P50 / P99 وإنتاجية الـ tokens لآخر 14 يومًا.
+- **أرقام مستقلة:** يتتبع [Artificial Analysis](https://artificialanalysis.ai/providers/novita) 25 نموذجًا من Novita ويحسب متوسط تشغيلات نقاط النهاية في آخر 5 أيام. عندما قرأته PromptQuorum في 23 ديسمبر 2026، كان أقصر زمن لأول token إجابة بينها هو GLM-5.1 دون استدلال بزمن 1.58 ثانية، بينما احتاجت نماذ
+- **النموذج يتسع لبطاقتك:** شغّله محليًا؛ انظر [كم VRAM تحتاج LLM محلية](/ar/local-llms/how-much-vram-local-llm).
+- **النموذج لا يتسع:** استدعِه عبر واجهة API للنماذج لكل token بدلًا من استئجار Pod بالساعة.
+- **أوزان خاصة:** يشغّلها Dedicated Endpoint، لكن الإقلاع البارد المعتاد بنحو 5 دقائق والفوترة في حالة RUNNING مهمان مع الحركة غير المنتظمة.
+- **ملاءمة قوية:** إنشاء نموذج أولي لتطبيق على نماذج open-weight بعميل متوافق مع OpenAI وفوترة لكل token.
+- **ملاءمة قوية:** تشغيل شيفرة ولّدها نموذج في بيئات Agent Sandbox معزولة تُحاسَب بالثانية.
+- **ملاءمة جيدة:** مسارات RAG في LlamaIndex باستخدام الفئة الموثقة `NovitaAI`. يذكر سجل تغييرات Novita أن نموذج التضمين BGE-M3 (مُدرج بسعر $0.01 لكل 1M token) سيُوقَف في 31 ديسمبر 2026 دون بديل، فاختر نموذج تضمين آخر.
+- **ملاءمة أضعف:** تدريب طويل يحتاج سعر ساعة ثابتًا منشورًا؛ تأكد أولًا من سعر GPU الحالي أو راجع [شرح vLLM](/ar/power-local-llm/vllm-explained) لخيارات التقديم المستضاف ذاتيًا.
+- **ملاءمة ضعيفة:** أحمال تتطلب دفعًا بالعملات المشفرة أو مالًا مسبق الدفع يمكن استرداده أو عدم احتفاظ بالبيانات لدى نماذج الأطراف الثالثة.
+- **حقائق من وثائق Novita AI وسجل تغييراتها وشروطها، قُرئت في 23 ديسمبر 2026 وتُنقل كما وردت. لم تختبرها PromptQuorum ولم تتحقق منها بصورة مستقلة.**
+- **نموذج الفوترة:** دولار أمريكي، الدفع حسب الاستخدام. تُحاسَب واجهة API للنماذج بالـ token، ونقاط النهاية بثانية GPU، وصناديق الرمل بثانية CPU والذاكرة.
+- **المدفوعات:** تعالج Stripe جميع المدفوعات؛ تُقبل البطاقات وتذكر الأسئلة الشائعة: "Cryptocurrency payments are not supported." (مدفوعات العملات المشفرة غير مدعومة).
+- **الاسترداد:** تذكر الأسئلة الشائعة "Refunds are generally not available" (الاسترداد غير متاح عمومًا). وتنص الشروط (القسم 8): "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations." وقد تنطبق استثناءات عند انقطاع خدمة
+- **التعامل مع البيانات:** تنص الشروط (القسم 10.2) على أن Novita لا تستخدم Content افتراضيًا لتدريب نماذجها، وتصف سياسة "Zero Data Retention" التي تنطبق على "Novita-Hosted Models" فقط لا على "Third-Party APIs". ويذكر القسم 6.4 أن مزودي النماذج من الأطراف الثالثة قد يسجلون المدخلات والمخرجات ويحتفظون ب
+- **الإشعار الأمني:** يذكر إدخال سجل تغييرات Novita بتاريخ 8 ديسمبر 2026 أن باحثًا مستقلًا قال إن مفتاح AWS تجريبيًا مضمّنًا في طلب GLM-5 أُرسل عبر Novita AI في 6 أكتوبر 2026 جرى الوصول إليه لاحقًا من طرف ثالث. وتقول Novita إنها عززت ضوابط الوصول وبدّلت بيانات اعتماد داخلية وراجعت مسارات معالجة الطلبا
+- **الإيقاف:** يُدرج سجل التغييرات نموذجًا واحدًا يُوقَف في 22 ديسمبر 2026 وسلسلة Kimi K2 مع عشرة نماذج قديمة أخرى تُوقَف في 31 ديسمبر 2026، ومعظمها مع بديل مسمّى. وكانت صفحة الأسعار ما تزال تُدرج بعضها عند قراءتها.
+- **حدود المعدل:** بحسب الوثائق، تقع الحسابات في مستويات من T1 إلى T5 بحسب عمليات الشحن الشهرية خلال آخر 3 أشهر تقويمية (T1 حتى $50، وT5 عند $10,000 فأكثر في شهر واحد على الأقل). لم تكن الأرقام الفعلية للحدود مقروءة، لذلك لا تُذكر.
+- **الشركة:** لا تسمّي الشروط كيانًا قانونيًا ولا عنوانًا وتنص على قانون ولاية ديلاوير ومحاكم ويلمنغتون في ديلاوير. وتذكر سياسة الخصوصية عنوان بريد إلكتروني للدعم؛ ولم تتمكن PromptQuorum من تحديد الشركة المشغّلة من الصفحات المقروءة.
+- **رصيد الحساب:** بحسب وثائق صناديق الرمل، يمنع الرصيد المتأخر بدء صناديق جديدة وينهي الصناديق العاملة. وقد تُلغى قسائم رصيد التسجيل عند نشاط تسجيل مريب.
+- **فهرس واسع لواجهات API مع أسعار معلنة لصناديق الرمل؛ والثغرات في أسعار GPU والاسترداد والتعامل مع بيانات الأطراف الثالثة.**
+- أسعار القائمة نفسها لدى Together AI وFireworks في ثلاثة نماذج قُرئت
+- واجهة API متوافقة مع OpenAI وتكامل موثق مع LlamaIndex
+- أسعار معلنة لصناديق الرمل بالثانية بأساس حسابي قابل للتحقق
+- سجل تغييرات بإشعارات مؤرخة للإيقاف والأمان
+- أسعار GPU لنقاط النهاية غير مقروءة في الصفحات التي وُجدت
+- الرسوم غير قابلة للاسترداد مع استثناءات مذكورة
+- عدم الاحتفاظ بالبيانات يشمل النماذج التي تستضيفها Novita فقط
+- إشعار أمني ما زال التحقيق فيه جاريًا؛ والشروط لا تسمّي كيانًا قانونيًا
+- **ابدأ بشحن صغير وواجهة API للنماذج، ثم أضف نقاط النهاية أو صناديق الرمل بعد قراءة الأسعار الحالية.** تقود الروابط إلى صفحات Novita AI الرسمية.
+- أنشئ حسابًا في [Novita AI](https://novita.ai/) وافتح لوحة التحكم.
+- اختر نموذجًا في Model Library وانسخ اسمه، وتأكد أنه ليس في قائمة الإيقاف.
+- اشحن مبلغًا صغيرًا عبر Stripe (أكثر من $10 للشحن اليدوي) ونفّذ استدعاءً تجريبيًا.
+- مع Dedicated Endpoints، اقرأ السعر الحالي لـ GPU المحدد الذي ستستخدمه واضبط Min Replicas وتأخير التصغير قبل النشر.
+- **يعتمد البديل المناسب على ما إذا كنت تريد واجهة API أو Pod مؤجَّرة أو عتادك الخاص.**
+- **Pod مؤجَّرة بأسعار منشورة ←** [مراجعة Runpod](/ar/power-local-llm/runpod-review).
+- **واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.
+- **API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).
+- **الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).
+- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
+- **هذه المراجعة ليست اختبارًا عمليًا: لم تشغّل PromptQuorum أحمال عمل على Novita AI.** بُنيت من صفحات رسمية ووثائق قُرئت في 23 ديسمبر 2026، إضافةً إلى مصدر مستقل لزمن الاستجابة.
+- **رسمي، قُرئ في 23 ديسمبر 2026:** [صفحة الأسعار](https://novita.ai/pricing) و[الأسئلة الشائعة للفوترة](https://docs.novita.ai/guides/faq) و[دليل LlamaIndex](https://docs.novita.ai/guides/llamaindex) ووثائق Dedicated Endpoints وأسعار صناديق الرمل وفوترة LLM وحدود المعدل والمقاييس والاستدلال الدفعي وس
+- **غير متحقق منه:** أسعار الساعة لكل GPU، وهل ما زالت نُسخ GPU وServerless GPU معروضة، والأرقام الفعلية لحدود المعدل، ونسبة التوفر، والاحتفاظ الفعلي بالبيانات. أظهرت صفحات منتجات GPU وServerless القديمة "Page not found".
+- **أطراف ثالثة:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) لزمن الاستجابة، وصفحتا أسعار Together AI وFireworks للمقارنة، وكلها قُرئت في اليوم نفسه.
+- **تقييم PromptQuorum:** بطاقة التقييم ودرجات الملاءمة والتوصيات أحكام تحريرية مبنية على هذه المصادر.
+- **لغة الوثائق:** تُدرج قائمة وثائق Novita الإنجليزية والإسبانية والبرتغالية (البرازيل) والفرنسية والألمانية والهولندية واليابانية، ولا تتضمن العربية. قرأت هذه المراجعة الصفحات الإنجليزية.
+- ما هي Novita AI ومن يقف وراءها؟
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة للمطورين تضم واجهات API للنماذج لكل token وDedicated Endpoints وAgent Sandbox. لا تسمّي شروطها كيانًا قانونيًا ولا عنوانًا وتنص على قانون ولاية ديلاوير، لذلك لم تتمكن PromptQuorum من تحديد الشركة المشغّلة من الصفحات المقروءة.
+- في صفحة الأسعار الرسمية المقروءة في 23 ديسمبر 2026، يكلّف GLM 5.3 Flash مبلغ $0.15 لكل 1M token إدخال و$0.5 لكل 1M token إخراج، وDeepSeek V4.1 Flash مبلغ $0.3 / $1.2، وKimi K3.1 Pro مبلغ $2 / $10. تتغير الأسعار، فتأكد منها في الصفحة الحالية.
+- ما سرعة واجهة API في Novita AI وما زمن استجابتها؟
+- لا تنشر Novita جدولًا لزمن الاستجابة. تعرض لوحة التحكم زمن أول token (P50 / P95) وزمن الاستجابة الكامل لآخر 14 يومًا. وأظهر الموقع المستقل Artificial Analysis عند قراءته في 23 ديسمبر 2026 زمنًا قدره 1.58 ثانية لأول token إجابة في GLM-5.1 دون استدلال، ومن 25 إلى 65 ثانية لنماذج استدلال كثيرة؛ وهي متو
+- ما حدود المعدل في Novita AI؟
+- بحسب وثائق Novita، تعتمد الحدود على مستوى من T1 إلى T5 يُحدَّد بعمليات الشحن الشهرية خلال آخر 3 أشهر تقويمية. لم تكن الأرقام الفعلية مقروءة عندما قرأت PromptQuorum الصفحة، لذلك لا تُذكر. تعرض لوحة التحكم عدد استجابات 429، ولا تُحاسَب استجابات 429.
+- كيف تُحاسَب Dedicated Endpoints في Novita AI؟
+- بحسب الوثائق، الفوترة هي عدد وحدات GPU x ثواني التشغيل x سعر الوحدة. تبدأ بعد تخصيص GPU خلال DEPLOYING وتتوقف عند SLEEPING أو TERMINATED؛ ويُحاسَب النشر في حالة RUNNING حتى دون طلبات. يحتاج التصغير إلى الصفر Min Replicas بقيمة 0 وتأخيرًا لا يقل عن 300 ثانية؛ والإقلاع البارد عادةً نحو 5 دقائق.
+- كيف يُحاسَب Agent Sandbox في Novita AI؟
+- تذكر وثيقة أسعار صناديق الرمل لدى Novita مبلغ $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية، فيكلّف صندوق رمل بـ 2 vCPU و4 GiB مبلغ $0.11664 في الساعة (حساب PromptQuorum). القرص مجاني حاليًا ضمن حصة مشتركة قدرها 60 GiB؛ وتتوقف فوترة CPU والذاكرة للصناديق المتوقفة مؤقتًا أو المُوقَفة.
+- هل ما زالت Novita AI تقدّم نُسخ GPU وServerless GPU؟
+- لم تتمكن PromptQuorum من التأكد. تعرض صفحة أسعار Novita الحالية تبويبات Serverless (واجهات API للنماذج) وDedicated وAgent Sandbox، وأظهرت الصفحتان القديمتان /gpus و/serverless "Page not found"، وما زالت وثيقة أسعار نُسخ GPU على الإنترنت. اسأل دعم Novita قبل التخطيط على أي من المنتجين.
+- نعم، بحسب الدليل الرسمي: انسخ اسم نموذج من Model Library وأنشئ مفتاح API في إعدادات المنصة وثبّت LlamaIndex واستخدم الفئة NovitaAI. وكانت حزمة llama-index-llms-novita بالإصدار 0.5.0 على PyPI، رُفعت في 14 نوفمبر 2026.
+- هل يمكنني الدفع لـ Novita AI بالعملات المشفرة، وهل الرسوم قابلة للاسترداد؟
+- تذكر الأسئلة الشائعة للفوترة أن مدفوعات العملات المشفرة غير مدعومة؛ وتجري المدفوعات عبر Stripe. وتنص الشروط على "All fees are non-refundable"، مع استثناءات قد تنطبق عند انقطاع خدمة مؤكد يُعزى إلى Novita AI أو أخطاء فوترة أو عندما يقتضي القانون ذلك، وتُطلب من الدعم خلال 30 يومًا.
+- ليست كذلك في النماذج الثلاثة التي قارنتها PromptQuorum. تُدرج الصفحات المقروءة في 23 ديسمبر 2026 النماذج GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash بالأسعار نفسها لدى المزودين الثلاثة. وهذه مقارنة أسعار قائمة فقط، لا للسرعة أو الجودة.
+- هل بياناتي خاصة في Novita AI، وهل توجد إشعارات أمنية مفتوحة؟
+- بحسب شروط Novita، لا تستخدم Content افتراضيًا لتدريب نماذجها وتطبّق سياسة عدم الاحتفاظ بالبيانات على النماذج التي تستضيفها فقط؛ وقد يسجّل مزودو النماذج من الأطراف الثالثة المدخلات ويستخدمونها وفق شروطهم. ويتضمن سجل التغييرات بتاريخ 8 ديسمبر 2026 إشعارًا أمنيًا ويذكر أن التحقيق جارٍ.
+- [أفضل مزودي GPU السحابي (2026)](/ar/power-local-llm/best-cloud-gpu-providers): الدليل الذي تنتمي إليه هذه المراجعة
+- [مراجعة Runpod (2026)](/ar/power-local-llm/runpod-review): Pod مؤجَّرة وServerless
+- [تكلفة GPU السحابي في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour): قارن أسعار الساعة
+- [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis): متى تتفوق API
+- [كم VRAM تحتاج LLM محلية](/ar/local-llms/how-much-vram-local-llm): اختر حجم البطاقة
+- مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة بنظام الدفع حسب الاستخدام تضم واجهة API للنماذج لكل token وDedicated Endpoints وAgent Sandbox. يُدرج GLM 5.3 Flash بسعر $0.15 لكل 1M token إدخال و$0.5 لكل 1M token إخراج. وبحسب Novita، الرسوم غير قابلة للاسترداد مع استثناءات مذكورة. تمنح ت
+- واجهة API للنماذج وDedicated Endpoints وAgent Sandbox
+- منصة بنظام الدفع حسب الاستخدام تضم كتالوج واجهة API للنماذج يُحاسَب بالـ token، وDedicated Endpoints تُفوتر بثانية GPU، وAgent Sandbox يُفوتر بالثانية.
+
+## 2026-12-23 (vs origin/main)
+- Novita AI Review (2026): Pricing, Model API and Latency
+- Novita AI Review 2026: Pricing, Model API and Latency
+- Novita AI is a pay-as-you-go platform. According to its own pages, read on 23 December 2026, it now lists three products under one account: Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory. This review reads the [official No
+- Novita AI review 2026: per-token API rates, endpoint and sandbox billing, latency data and a Together AI and Fireworks comparison. Not tested hands-on.
+- Novita AI (2026): GLM 5.3 Flash listed at $0.15 / $0.5 per 1M tokens on its pricing page. Endpoints, sandbox billing, latency, refunds and a Together AI and Fireworks comparison.
+- Developers choosing between a hosted model API, dedicated endpoints and code sandboxes
+- **According to its [official pricing page](https://novita.ai/pricing), read on 23 December 2026, Novita AI lists GLM 5.3 Flash at $0.15 input and $0.5 output per 1M tokens.** PromptQuorum did not test the service. Novita\'s terms say fees are non-refundable, with listed exceptions.
+- According to Novita AI\'s own pages, read on 23 December 2026, it is a developer platform with Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory, all in USD through Stripe. It suits teams that want open-weight models behind a
+- GLM 5.3 Flash: $0.15 / $0.5 per 1M tokens (read on 23 December 2026)
+- Dedicated Endpoints: per GPU-second, billed while RUNNING even with zero requests (Novita docs)
+- Agent Sandbox: $0.0000098 per vCPU-second and $0.0000032 per GiB-second (Novita docs)
+- Payments: Stripe; "Cryptocurrency payments are not supported" (Novita FAQ)
+- Refunds: terms say "All fees are non-refundable", with listed exceptions
+- Latency and Fit for Local LLM Work
+- According to its own pages, read on 23 December 2026, Novita AI is a pay-as-you-go platform with a per-token model API, Dedicated Endpoints and Agent Sandbox, with GLM 5.3 Flash listed at $0.15 per 1M input tokens.
+- Think of Novita AI as a shop for AI compute with three counters. One sells answers from ready-made models by the word. Another rents a model its own graphics card by the second. The third gives your code a small isolated computer by the second. Most people only need the first counter.
+- Quick decision guide. PromptQuorum assessment from Novita\'s own pages, read on 23 December 2026: a good fit for API-first teams, a weaker fit for anyone who needs a refundable balance or published per-GPU rates before signing up.
+- You want open-weight models behind an OpenAI-compatible API, billed per token
+- You want isolated code sandboxes billed per second of CPU and memory
+- You need a dedicated endpoint for your own model and accept that a RUNNING deployment is billed even with zero requests (per Novita docs)
+- You need a refundable prepaid balance (the terms say "All fees are non-refundable", with listed exceptions)
+- You need to send sensitive data to third-party models: Novita says its zero-data-retention policy applies only to Novita-hosted models
+- You need the cheapest raw GPU hour: PromptQuorum could not read Novita GPU rates, so compare a marketplace in the [Runpod review](/power-local-llm/runpod-review) first
+- **PromptQuorum assessment, based on official Novita AI pages and documentation read on 23 December 2026. This is not a hands-on lab test.** Scores reflect fit for developers who want hosted open models plus optional dedicated capacity.
+- Rates match Together AI and Fireworks on 3 models read
+- No uptime figure verified; third-party latency only
+- API, endpoints, sandbox; GPU rates not readable
+- Docs cover billing, limits, retirements and changelog
+- Solid API product; read terms and notices first
+- Every score is PromptQuorum assessment derived from official pages (see "How This Review Was Made"), not from PromptQuorum running workloads on the platform. Overall is an editorial weighting, not an arithmetic mean.
+- Novita Model API list rates per 1M input / output tokens (read on 23 December 2026): GLM 5.3 Flash $0.15 / $0.5, DeepSeek V4.1 Flash $0.3 / $1.2, Kimi K3.1 Pro $2 / $10
+- Novita\'s pricing page and docs, read on 23 December 2026, list Model APIs, Dedicated Endpoints and Agent Sandbox; PromptQuorum found no live GPU instance or serverless GPU product pages (the old /gpus and /serverless pages returned "Page not found")
+- On those three models, Together AI and Fireworks list the same rates on their own pages: parity, not a discount
+- Agent Sandbox is billed at $0.0000098 per vCPU-second and $0.0000032 per GiB-second; Dedicated Endpoints are billed per GPU-second, including while RUNNING with no requests (Novita docs)
+- Novita\'s FAQ says cryptocurrency is not supported; its terms say fees are non-refundable, with listed exceptions
+- Novita\'s changelog lists models retiring on 22 and 31 December 2026 and a security advisory dated 8 December 2026 with the investigation still ongoing
+- **Use Novita AI if the model API is what you want: open-weight models at per-token rates with an OpenAI-compatible interface.** On the pricing pages read on 23 December 2026, GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash carry the same list rates on Novita, Together AI and Fireworks, so the c
+- **One account, three products, according to Novita AI\'s own pricing page and docs read on 23 December 2026: Model APIs billed per token, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second of CPU and memory.**
+- **Model APIs:** serverless, per-token and OpenAI-compatible. The public models endpoint listed 43 entries when PromptQuorum read it, with embeddings and search APIs priced per request.
+- **Dedicated Endpoints:** per the docs, billing is number of GPUs x seconds running x unit price. It starts after GPU allocation during DEPLOYING and stops at SLEEPING or TERMINATED. Scale-to-zero needs Min Replicas set to 0 with a scale-down delay of at least 300 seconds, cold start is typically 5 m
+- **Agent Sandbox:** isolated environments with 1 to 8 vCPU and 1 to 8 GiB of memory. Novita\'s changelog says that from 9 January 2027 new sandboxes default to secure access and private port mapping.
+- **GPU instances:** a GPU instance pricing document (last modified 1 December 2026) is still online but not in the docs navigation. PromptQuorum could not confirm that GPU instances or serverless GPUs are still sold.
+- **LlamaIndex:** the [official LlamaIndex guide](https://docs.novita.ai/guides/llamaindex) has you copy a model name from the Model Library, create an API key in platform settings and use the `NovitaAI` class; the `llama-index-llms-novita` package was at version 0.5.0 on PyPI (uploaded 14 November 20
+- **Model API rates are public; per-GPU hourly rates for Dedicated Endpoints were not readable on the pages found, so none are quoted here.** All figures are USD per 1M tokens from the [official pricing page](https://novita.ai/pricing), read on 23 December 2026. The page also lists cache-read rates.
+- **Worked token example (PromptQuorum arithmetic from list rates):** 20,000 requests with 1,000 input and 300 output tokens each is 20M input and 6M output tokens. On GLM 5.3 Flash that is $3.00 + $3.00 = $6.00; on Kimi K3.1 Pro it is $40 + $60 = $100. Cache and batch discounts are not included.
+- **Agent Sandbox (docs, read on 23 December 2026):** $0.0000098 per vCPU-second ($0.03528 per hour) and $0.0000032 per GiB-second ($0.01152 per hour). A 2 vCPU, 4 GiB sandbox running 600 seconds is 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944, or $0.11664 per hour. Disk is currently free; templat
+- **Dedicated Endpoints:** billed per GPU-second while RUNNING, including with zero requests. The GPU rate is not in the page text; the docs refer to the pricing page and console, so read the rate for your exact GPU before deploying.
+- **Failed requests (docs):** HTTP 400, 401, 403, 429, 500, 503 and 504 responses are not charged; a 499 is charged for the tokens actually used.
+- **Older GPU instance document:** first 60 GB of container disk free, then $0.005 per GB per day; volume disk $0.005 per GB per day; network volume $0.002 per GB per day. Whether GPU instances are still offered was not confirmed.
+- **Payments:** processed by Stripe; per the payment docs a manual top-up must be greater than $10, and an automatic top-up option exists.
+- **On the pricing pages read on 23 December 2026, Novita AI, Together AI and Fireworks list the same rates for GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash.** The comparison covers list prices only, not latency, quality or limits, which PromptQuorum did not measure. USD per 1M input / output 
+- Sources: Novita\'s [pricing page](https://novita.ai/pricing), [Together AI pricing](https://www.together.ai/pricing) and the Standard tier on [Fireworks pricing](https://fireworks.ai/pricing).
+- Fireworks lists a DeepSeek V4.1 Flash 1214 build at $0.15 / $0.60 per 1M tokens, while Novita lists its 1214 build at $0.3 / $1.2. PromptQuorum did not verify whether the two builds are identical, and Together AI\'s row for it was ambiguous, so it is left out.
+- GPT OSS 120B was not on Novita\'s pricing page when PromptQuorum read it; Fireworks lists it at $0.15 / $0.60.
+- Rates and tiers change, so confirm each provider\'s live page before you compare.
+- Latency and Fit for Local LLM Work
+- **Novita publishes no latency table; its console shows your own numbers, and one independent site tracks 25 Novita models.** For local AI users, Novita is a way to run models that do not fit your own card. PromptQuorum\'s [VRAM cheatsheet for DeepSeek-R1 distills](/prompt-bites/deepseek-r1-distill-v
+- **Your own latency:** per Novita\'s LLM Metrics doc (last modified 27 November 2026), the console shows requests and tokens per minute, 429 counts, time to first token P50 / P95 (streaming only), end-to-end latency P50 / P99 and token throughput for the last 14 days.
+- **Independent figures:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) tracks 25 Novita models and averages endpoint runs over the past 5 days. When PromptQuorum read it on 23 December 2026, the lowest time to first answer token among them was GLM-5.1 non-reasoning at 1.58 se
+- **Model does not fit:** call it through the model API per token instead of renting a pod by the hour.
+- **Custom weights:** a Dedicated Endpoint runs them, but the 5-minute typical cold start and billing while RUNNING matter for bursty traffic.
+- **Strong fit:** prototyping an app against open-weight models with an OpenAI-compatible client and per-token billing.
+- **Strong fit:** running model-generated code in isolated Agent Sandbox environments, billed per second.
+- **Good fit:** RAG pipelines in LlamaIndex using the documented `NovitaAI` class. Novita\'s changelog lists the BGE-M3 embedding model (listed at $0.01 per 1M tokens) as retiring on 31 December 2026 with no replacement, so pick another embedding model.
+- **Weaker fit:** long-running training that needs a published, fixed hourly rate; confirm the live GPU rate first, or see the [vLLM explainer](/power-local-llm/vllm-explained) for self-hosted serving options.
+- **Poor fit:** workloads that need crypto payment, prepaid money you can get back, or zero data retention on third-party models.
+- **Facts from Novita AI\'s own documentation, changelog and terms, read on 23 December 2026 and quoted as stated. PromptQuorum did not test or verify them independently.**
+- **Billing model:** USD, pay as you go. The model API is billed per token; endpoints per GPU-second; sandboxes per second of CPU and memory.
+- **Refunds:** the FAQ says "Refunds are generally not available". The terms (section 8) say: "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations." Exceptions may apply for a verified service outage or technical failu
+- **Data handling:** the terms (section 10.2) say that by default Novita does not use Content to train its own models, and describe a "Zero Data Retention" policy that applies only to Novita-Hosted Models, not Third-Party APIs. Section 6.4 says third-party model providers may log, retain, review or us
+- **Security advisory:** Novita\'s changelog entry of 8 December 2026 reports that an independent researcher said a test AWS key embedded in a GLM-5 request sent through Novita AI on 6 October 2026 was later accessed by a third party. Novita says it strengthened access controls, rotated internal crede
+- **Retirements:** the changelog lists one model retiring on 22 December 2026 and the Kimi K2 series plus ten other legacy models retiring on 31 December 2026, mostly with a named replacement. The pricing page still listed some of them when read.
+- **Rate limits:** per the docs, accounts sit in tiers T1 to T5 by monthly top-ups over the last 3 calendar months (T1 up to $50, T5 at $10,000 or more in at least one month). The numeric limits were not readable, so none are quoted.
+- **Company:** the terms name no legal entity or address and state Delaware law with courts in Wilmington, Delaware. The privacy policy gives a support email address; PromptQuorum could not identify the operating company from the pages read.
+- **Account balance:** per the sandbox docs, an overdue balance blocks new sandboxes and ends running ones. Sign-up credit vouchers can be revoked for suspicious registration activity.
+- **A broad API catalog with public sandbox rates; the gaps are around GPU rates, refunds and third-party data handling.**
+- Same list rates as Together AI and Fireworks on three models read
+- OpenAI-compatible API and documented LlamaIndex integration
+- Public per-second sandbox rates with a worked arithmetic basis
+- Changelog with dated retirement and security notices
+- Per-GPU rates for endpoints not readable on the pages found
+- Fees non-refundable, with listed exceptions
+- Zero data retention covers only Novita-hosted models
+- Security advisory with investigation ongoing; terms name no legal entity
+- **Start with a small top-up and the model API, then add endpoints or sandboxes once you have read the live rates.** Links go to Novita AI\'s official pages.
+- Pick a model in the Model Library and copy its model name; check it is not on the retirement list.
+- Make a small Stripe top-up (more than $10 for a manual top-up) and run a test call.
+- For Dedicated Endpoints, read the live rate for your exact GPU and set Min Replicas and the scale-down delay before deploying.
+- **This review is not a hands-on test: PromptQuorum did not run workloads on Novita AI.** It is built from official pages and documentation read on 23 December 2026, plus one independent latency source.
+- **Official, read on 23 December 2026:** [pricing page](https://novita.ai/pricing), [billing FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex guide](https://docs.novita.ai/guides/llamaindex), the docs on Dedicated Endpoints, sandbox pricing, LLM billing, rate limits, metrics, batch inference and 
+- **Not verified:** per-GPU hourly rates, whether GPU instances and serverless GPUs are still offered, numeric rate limits, uptime and data retention in practice. The old GPU and serverless product pages returned "Page not found".
+- **Third-party:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) for latency, Together AI and Fireworks pricing pages for the comparison, all read the same day.
+- **Docs language:** the Novita docs menu lists English, Spanish, Portuguese (Brazil), French, German, Dutch and Japanese; this review read the English pages.
+- What is Novita AI and who is behind it?
+- According to its own pages, read on 23 December 2026, Novita AI is a developer platform with Model APIs billed per token, Dedicated Endpoints and Agent Sandbox. Its terms name no legal entity or address and state Delaware law, so PromptQuorum could not identify the operating company from the pages r
+- On the official pricing page read on 23 December 2026, GLM 5.3 Flash is $0.15 per 1M input tokens and $0.5 per 1M output tokens, DeepSeek V4.1 Flash is $0.3 / $1.2 and Kimi K3.1 Pro is $2 / $10. Prices change, so confirm on the live page.
+- How fast is the Novita AI API and what is its latency?
+- Novita publishes no latency table. Its console shows your own time to first token P50 / P95 and end-to-end latency for the last 14 days. The independent site Artificial Analysis, read on 23 December 2026, listed GLM-5.1 non-reasoning at 1.58 seconds to the first answer token and many reasoning model
+- What are the Novita AI rate limits?
+- According to Novita\'s docs, limits depend on a tier from T1 to T5, set by monthly top-ups over the last 3 calendar months. The numeric limits were not readable when PromptQuorum read the page, so none are quoted. The console shows 429 counts, and 429 responses are not charged.
+- How are Novita AI Dedicated Endpoints billed?
+- Per the docs, billing is number of GPUs x seconds running x unit price. It starts after GPU allocation during DEPLOYING and stops at SLEEPING or TERMINATED, and a RUNNING deployment is billed even with zero requests. Scale-to-zero needs Min Replicas of 0 and a scale-down delay of at least 300 second
+- How is Novita AI Agent Sandbox billed?
+- Novita\'s sandbox pricing doc lists $0.0000098 per vCPU-second and $0.0000032 per GiB-second, so a 2 vCPU, 4 GiB sandbox costs $0.11664 per hour (PromptQuorum arithmetic). Disk is currently free within a 60 GiB shared storage allowance; paused or stopped sandboxes stop CPU and memory billing.
+- Does Novita AI still offer GPU instances and serverless GPUs?
+- PromptQuorum could not confirm it. Novita\'s current pricing page lists Serverless (Model APIs), Dedicated and Agent Sandbox tabs, the old /gpus and /serverless pages returned "Page not found", and a GPU instance pricing document is still online. Ask Novita support before planning around either prod
+- Yes, according to the official guide: copy a model name from the Model Library, create an API key in platform settings, install LlamaIndex and use the NovitaAI class. The llama-index-llms-novita package was at version 0.5.0 on PyPI, uploaded on 14 November 2026.
+- Can I pay Novita AI with cryptocurrency, and are fees refundable?
+- The billing FAQ says cryptocurrency payments are not supported; payments go through Stripe. The terms say "All fees are non-refundable", with exceptions that may apply for a verified service outage attributable to Novita AI, billing errors or where the law requires it, requested from support within 
+- Not on the three models PromptQuorum compared. The pages read on 23 December 2026 list GLM 5.3 Flash, Kimi K3.1 Pro and DeepSeek V4.1 Flash at the same rates on all three providers. This compares list prices only, not speed or quality.
+- Is my data private on Novita AI, and are there open security notices?
+- Novita\'s terms say it does not use Content to train its own models by default and apply zero data retention only to Novita-hosted models; third-party model providers may log and use inputs under their own terms. Its changelog of 8 December 2026 carries a security advisory and says the investigation
+- Novita AI Review (2026): Pricing, Model API and Latency
+- According to its own pages, read on 23 December 2026, Novita AI is a pay-as-you-go platform with a per-token model API, Dedicated Endpoints and Agent Sandbox. GLM 5.3 Flash is listed at $0.15 per 1M input tokens and $0.5 per 1M output tokens. Novita says fees are non-refundable, with listed exceptio
+- Model API, Dedicated Endpoints and Agent Sandbox
+- Pay-as-you-go platform with a per-token model API catalog, Dedicated Endpoints billed per GPU-second and Agent Sandbox billed per second.
+- Novita AI Review (2026): Preise, Modell-API und Latenz
+- Novita AI Review 2026: Preise, Modell-API und Latenz
+- Novita AI ist eine Pay-as-you-go-Plattform. Laut den eigenen Seiten von Novita (gelesen am 23. Dezember 2026) umfasst sie unter einem Konto drei Produkte: Modell-APIs mit Abrechnung pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde für CPU und
+- Novita AI Rezension 2026: Modell-API-Preise pro Token, Endpoint- und Sandbox-Abrechnung, Latenzdaten, Vergleich mit Together AI und Fireworks.
+- Novita AI (2026): GLM 5.3 Flash steht mit 0,15 $ / 0,5 $ pro 1 Mio. Tokens auf der Preisseite. Endpoints, Sandbox-Abrechnung, Latenz, Erstattungen und Vergleich mit Together AI und Fireworks.
+- Entwickler, die zwischen einer gehosteten Modell-API, Dedicated Endpoints und Code-Sandboxes wählen
+- **Laut der [offiziellen Preisseite](https://novita.ai/pricing), gelesen am 23. Dezember 2026, listet Novita AI GLM 5.3 Flash mit 0,15 $ Input und 0,5 $ Output pro 1 Mio. Tokens.** PromptQuorum hat den Dienst nicht getestet. Laut Novitas Bedingungen sind Gebühren nicht erstattbar, mit aufgeführten Au
+- Laut den eigenen Seiten von Novita AI (gelesen am 23. Dezember 2026) ist es eine Entwicklerplattform mit Modell-APIs (Abrechnung pro Token), Dedicated Endpoints (pro GPU-Sekunde) und Agent Sandbox (pro Sekunde für CPU und Arbeitsspeicher), abgerechnet in US-Dollar über Stripe. Sie eignet sich für Te
+- GLM 5.3 Flash: 0,15 $ / 0,5 $ pro 1 Mio. Tokens (gelesen am 23. Dezember 2026)
+- Dedicated Endpoints: pro GPU-Sekunde, auch im Status RUNNING ohne Anfragen abgerechnet (Novita-Doku)
+- Agent Sandbox: 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde (Novita-Doku)
+- Zahlung: Stripe; „Cryptocurrency payments are not supported“ (Novita-FAQ)
+- Erstattungen: Bedingungen sagen „All fees are non-refundable“, mit aufgeführten Ausnahmen
+- Latenz und Eignung für lokale LLM-Arbeit
+- So entstand diese Rezension
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Pay-as-you-go-Plattform mit Modell-API pro Token, Dedicated Endpoints und Agent Sandbox; GLM 5.3 Flash steht mit 0,15 $ pro 1 Mio. Input-Tokens auf der Preisliste.
+- Stellen Sie sich Novita AI als Laden für KI-Rechenleistung mit drei Schaltern vor. Am ersten kaufen Sie Antworten fertiger Modelle nach Wortmenge. Am zweiten mieten Sie für ein Modell eine eigene Grafikkarte sekundengenau. Am dritten bekommt Ihr Code einen kleinen abgeschotteten Rechner, ebenfalls s
+- Kurzer Entscheidungsleitfaden. Einschätzung von PromptQuorum auf Basis der eigenen Seiten von Novita (gelesen am 23. Dezember 2026): gut geeignet für Teams, die zuerst auf eine API setzen, weniger geeignet für alle, die ein erstattbares Guthaben oder veröffentlichte Preise pro GPU vor der Anmeldung 
+- Sie Open-Weight-Modelle hinter einer OpenAI-kompatiblen API mit Abrechnung pro Token wünschen
+- Sie abgeschottete Code-Sandboxes mit sekundengenauer Abrechnung für CPU und Arbeitsspeicher wollen
+- Sie einen Dedicated Endpoint für ein eigenes Modell brauchen und akzeptieren, dass eine Bereitstellung im Status RUNNING auch ohne Anfragen abgerechnet wird (laut Novita-Doku)
+- Sie ein erstattbares Prepaid-Guthaben brauchen (die Bedingungen sagen „All fees are non-refundable“, mit aufgeführten Ausnahmen)
+- Sie sensible Daten an Modelle von Drittanbietern senden müssten: Laut Novita gilt die Richtlinie ohne Datenspeicherung nur für von Novita gehostete Modelle
+- Sie die günstigste reine GPU-Stunde brauchen: PromptQuorum konnte die GPU-Preise von Novita nicht lesen, vergleichen Sie daher zuerst einen Marktplatz in der [Runpod-Review](/de/power-local-llm/runpod-review)
+- **Einschätzung von PromptQuorum auf Basis der offiziellen Seiten und der Dokumentation von Novita AI, gelesen am 23. Dezember 2026. Dies ist kein praktischer Labortest.** Die Bewertungen spiegeln die Eignung für Entwickler wider, die gehostete offene Modelle plus optionale dedizierte Kapazität wolle
+- Preise gleich wie bei Together AI und Fireworks (3 Modelle)
+- Keine Verfügbarkeitszahl geprüft; nur Latenz von Dritten
+- API, Endpoints, Sandbox; GPU-Preise nicht lesbar
+- Doku zu Abrechnung, Limits, Abschaltungen, Changelog
+- Solide API; Bedingungen und Hinweise zuerst lesen
+- Jede Bewertung ist eine Einschätzung von PromptQuorum, abgeleitet aus offiziellen Seiten (siehe „So entstand diese Rezension“), und nicht daraus, dass PromptQuorum Workloads auf der Plattform ausgeführt hat. „Gesamt“ ist eine redaktionelle Gewichtung, kein arithmetisches Mittel.
+- Novita-API-Listenpreise je 1 Mio. Tokens Ein / Aus (gelesen am 23. Dezember 2026): GLM 5.3 Flash 0,15 / 0,5 $, DeepSeek V4.1 Flash 0,3 / 1,2 $, Kimi K3.1 Pro 2 / 10 $
+- Preisseite und Doku von Novita (gelesen am 23. Dezember 2026) nennen Modell-APIs, Dedicated Endpoints und Agent Sandbox; PromptQuorum fand keine aktiven Produktseiten für GPU-Instanzen oder Serverless-GPUs (die alten Seiten /gpus und /serverless lieferten „Page not found“)
+- Bei diesen drei Modellen listen Together AI und Fireworks auf ihren eigenen Seiten dieselben Preise: Gleichstand, kein Rabatt
+- Agent Sandbox kostet 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde; Dedicated Endpoints werden pro GPU-Sekunde abgerechnet, auch im Status RUNNING ohne Anfragen (Novita-Doku)
+- Laut Novitas FAQ wird Kryptowährung nicht unterstützt; laut den Bedingungen sind Gebühren nicht erstattbar, mit aufgeführten Ausnahmen
+- Novitas Changelog nennt Modell-Abschaltungen am 22. und 31. Dezember 2026 sowie einen Sicherheitshinweis vom 8. Dezember 2026, dessen Untersuchung noch läuft
+- **Nutzen Sie Novita AI, wenn Sie die Modell-API wollen: Open-Weight-Modelle zu Tokenpreisen mit OpenAI-kompatibler Schnittstelle.** Auf den am 23. Dezember 2026 gelesenen Preisseiten tragen GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash bei Novita, Together AI und Fireworks dieselben Listenpre
+- **Ein Konto, drei Produkte, laut Preisseite und Doku von Novita AI (gelesen am 23. Dezember 2026): Modell-APIs mit Abrechnung pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde für CPU und Arbeitsspeicher.**
+- **Modell-APIs:** serverlos, pro Token abgerechnet und OpenAI-kompatibel. Der öffentliche Modell-Endpunkt listete beim Lesen durch PromptQuorum 43 Einträge; Embeddings- und Such-APIs werden pro Anfrage berechnet.
+- **Dedicated Endpoints:** laut Doku Anzahl der GPUs x Laufzeit in Sekunden x Stückpreis. Die Abrechnung beginnt nach der GPU-Zuteilung im Status DEPLOYING und endet bei SLEEPING oder TERMINATED. Scale-to-Zero setzt Min Replicas auf 0 und eine Herunterskalierungs-Verzögerung von mindestens 300 Sekunde
+- **Agent Sandbox:** abgeschottete Umgebungen mit 1 bis 8 vCPU und 1 bis 8 GiB Arbeitsspeicher. Laut Novitas Changelog gilt für neue Sandboxes ab dem 9. Januar 2027 standardmäßig gesicherter Zugriff und private Port-Zuordnung.
+- **GPU-Instanzen:** Ein Dokument zu den GPU-Instanzpreisen (zuletzt geändert am 1. Dezember 2026) ist noch online, steht aber nicht in der Doku-Navigation. PromptQuorum konnte nicht bestätigen, dass GPU-Instanzen oder Serverless-GPUs noch verkauft werden.
+- **LlamaIndex:** In der [offiziellen LlamaIndex-Anleitung](https://docs.novita.ai/de/guides/llamaindex) kopieren Sie einen Modellnamen aus der Model Library, erstellen in den Plattform-Einstellungen einen API-Schlüssel und nutzen die Klasse `NovitaAI`; das Paket `llama-index-llms-novita` stand auf Py
+- **Die Preise der Modell-API sind öffentlich; Stundenpreise pro GPU für Dedicated Endpoints waren auf den gefundenen Seiten nicht lesbar, daher werden hier keine genannt.** Alle Angaben sind US-Dollar pro 1 Mio. Tokens von der [offiziellen Preisseite](https://novita.ai/pricing), gelesen am 23. Dezemb
+- **Rechenbeispiel Tokens (Rechnung von PromptQuorum aus Listenpreisen):** 20.000 Anfragen mit je 1.000 Input- und 300 Output-Tokens sind 20 Mio. Input- und 6 Mio. Output-Tokens. Mit GLM 5.3 Flash sind das 3,00 $ + 3,00 $ = 6,00 $; mit Kimi K3.1 Pro 40 $ + 60 $ = 100 $. Cache- und Batch-Rabatte sind n
+- **Agent Sandbox (Doku, gelesen am 23. Dezember 2026):** 0,0000098 $ pro vCPU-Sekunde (0,03528 $ pro Stunde) und 0,0000032 $ pro GiB-Sekunde (0,01152 $ pro Stunde). Eine Sandbox mit 2 vCPU und 4 GiB kostet bei 600 Sekunden Laufzeit 600 x (2 x 0,0000098 + 4 x 0,0000032) = 0,01944 $, also 0,11664 $ pro
+- **Dedicated Endpoints:** pro GPU-Sekunde im Status RUNNING abgerechnet, auch ohne Anfragen. Der GPU-Preis steht nicht im Seitentext; die Doku verweist auf die Preisseite und die Konsole, lesen Sie ihn daher vor dem Deployment für Ihre genaue GPU ab.
+- **Fehlgeschlagene Anfragen (Doku):** HTTP 400, 401, 403, 429, 500, 503 und 504 werden nicht berechnet; ein 499 wird für tatsächlich verbrauchte Tokens berechnet.
+- **Älteres Dokument zu GPU-Instanzen:** die ersten 60 GB Container-Disk kostenlos, danach 0,005 $ pro GB und Tag; Volume-Disk 0,005 $ pro GB und Tag; Netzwerk-Volume 0,002 $ pro GB und Tag. Ob GPU-Instanzen noch angeboten werden, wurde nicht bestätigt.
+- **Zahlung:** über Stripe abgewickelt; laut Zahlungsdoku muss eine manuelle Aufladung größer als 10 $ sein, und eine automatische Aufladung ist möglich.
+- **Auf den am 23. Dezember 2026 gelesenen Preisseiten listen Novita AI, Together AI und Fireworks für GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash dieselben Preise.** Der Vergleich umfasst nur Listenpreise, nicht Latenz, Qualität oder Limits, die PromptQuorum nicht gemessen hat. US-Dollar pro
+- Quellen: die [Preisseite von Novita](https://novita.ai/pricing), die [Preise von Together AI](https://www.together.ai/pricing) und die Standard-Stufe der [Preise von Fireworks](https://fireworks.ai/pricing).
+- Fireworks listet eine Variante DeepSeek V4.1 Flash 1214 mit 0,15 $ / 0,60 $ pro 1 Mio. Tokens, Novita listet seine Variante 1214 mit 0,3 $ / 1,2 $. PromptQuorum hat nicht geprüft, ob die beiden Varianten identisch sind, und die Zeile von Together AI war mehrdeutig, daher fehlt sie.
+- GPT OSS 120B stand beim Lesen durch PromptQuorum nicht auf der Preisseite von Novita; Fireworks listet es mit 0,15 $ / 0,60 $.
+- Preise und Stufen ändern sich, bestätigen Sie daher vor dem Vergleich die aktuelle Seite jedes Anbieters.
+- Latenz und Eignung für lokale LLM-Arbeit
+- **Novita veröffentlicht keine Latenztabelle; die Konsole zeigt Ihre eigenen Werte, und eine unabhängige Seite verfolgt 25 Novita-Modelle.** Für Nutzer lokaler KI ist Novita eine Möglichkeit, Modelle auszuführen, die nicht auf die eigene Karte passen. Der [VRAM-Spickzettel für DeepSeek-R1-Distills](/
+- **Ihre eigene Latenz:** Laut Novitas Doku zu LLM Metrics (zuletzt geändert am 27. November 2026) zeigt die Konsole Anfragen und Tokens pro Minute, 429-Zähler, Zeit bis zum ersten Token P50 / P95 (nur Streaming), Gesamtlatenz P50 / P99 und Token-Durchsatz für die letzten 14 Tage.
+- **Unabhängige Zahlen:** [Artificial Analysis](https://artificialanalysis.ai/de/providers/novita) verfolgt 25 Novita-Modelle und mittelt Endpoint-Läufe der letzten 5 Tage. Beim Lesen durch PromptQuorum am 23. Dezember 2026 lag die kürzeste Zeit bis zum ersten Antwort-Token bei GLM-5.1 ohne Reasoning 
+- **Das Modell passt nicht:** Rufen Sie es über die Modell-API pro Token auf, statt einen Pod stundenweise zu mieten.
+- **Eigene Gewichte:** Ein Dedicated Endpoint führt sie aus, doch der typische Kaltstart von 5 Minuten und die Abrechnung im Status RUNNING zählen bei schwankendem Verkehr.
+- **Sehr gut geeignet:** Prototypen einer App gegen Open-Weight-Modelle mit einem OpenAI-kompatiblen Client und Abrechnung pro Token.
+- **Sehr gut geeignet:** modellgenerierten Code in abgeschotteten Agent-Sandbox-Umgebungen ausführen, sekundengenau abgerechnet.
+- **Gut geeignet:** RAG-Pipelines in LlamaIndex mit der dokumentierten Klasse `NovitaAI`. Laut Novitas Changelog wird das Embedding-Modell BGE-M3 (gelistet mit 0,01 $ pro 1 Mio. Tokens) am 31. Dezember 2026 ohne Ersatz abgeschaltet, wählen Sie daher ein anderes Embedding-Modell.
+- **Weniger geeignet:** lange Trainingsläufe, die einen veröffentlichten, festen Stundenpreis brauchen; bestätigen Sie zuerst den aktuellen GPU-Preis oder lesen Sie die [vLLM-Erklärung](/de/power-local-llm/vllm-explained) zu Optionen für selbst gehostetes Serving.
+- **Schlecht geeignet:** Workloads, die Zahlung in Kryptowährung, rückholbares Prepaid-Geld oder keine Datenspeicherung bei Modellen von Drittanbietern brauchen.
+- **Fakten aus Dokumentation, Changelog und Bedingungen von Novita AI, gelesen am 23. Dezember 2026 und wie dort angegeben wiedergegeben. PromptQuorum hat sie nicht selbst getestet oder unabhängig überprüft.**
+- **Abrechnungsmodell:** US-Dollar, Pay as you go. Die Modell-API wird pro Token abgerechnet, Endpoints pro GPU-Sekunde, Sandboxes pro Sekunde für CPU und Arbeitsspeicher.
+- **Zahlungen:** Alle Zahlungen werden über Stripe abgewickelt; Karten werden akzeptiert, und die FAQ sagt: „Cryptocurrency payments are not supported.“ (Kryptowährungszahlungen werden nicht unterstützt).
+- **Erstattungen:** Die FAQ sagt „Refunds are generally not available“ (Erstattungen sind grundsätzlich nicht verfügbar). Die Bedingungen (Abschnitt 8) sagen: „All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.“ Ausn
+- **Umgang mit Daten:** Die Bedingungen (Abschnitt 10.2) sagen, dass Novita Inhalte standardmäßig nicht zum Training eigener Modelle nutzt, und beschreiben eine „Zero Data Retention“-Richtlinie, die nur für „Novita-Hosted Models“ gilt, nicht für „Third-Party APIs“. Abschnitt 6.4 sagt, dass Modellanbie
+- **Sicherheitshinweis:** Novitas Changelog-Eintrag vom 8. Dezember 2026 berichtet, ein unabhängiger Forscher habe angegeben, ein in eine GLM-5-Anfrage eingebetteter AWS-Testschlüssel, die am 6. Oktober 2026 über Novita AI gesendet wurde, sei später von einem Dritten abgerufen worden. Novita sagt, es 
+- **Abschaltungen:** Der Changelog nennt ein Modell, das am 22. Dezember 2026 abgeschaltet wird, sowie die Kimi-K2-Serie und zehn weitere ältere Modelle am 31. Dezember 2026, meist mit genanntem Ersatz. Die Preisseite listete einige davon beim Lesen noch.
+- **Ratenlimits:** Laut Doku liegen Konten in Stufen von T1 bis T5, abhängig von den monatlichen Aufladungen der letzten 3 Kalendermonate (T1 bis 50 $, T5 ab 10.000 $ in mindestens einem Monat). Die Zahlenwerte der Limits waren nicht lesbar, daher werden keine genannt.
+- **Unternehmen:** Die Bedingungen nennen keine juristische Person und keine Adresse und nennen das Recht des Bundesstaats Delaware mit Gerichtsstand Wilmington, Delaware. Die Datenschutzerklärung nennt eine Support-E-Mail-Adresse; PromptQuorum konnte das betreibende Unternehmen aus den gelesenen Seit
+- **Kontoguthaben:** Laut Sandbox-Doku verhindert ein überfälliger Saldo neue Sandboxes und beendet laufende. Gutscheine mit Startguthaben können bei verdächtiger Registrierungsaktivität widerrufen werden.
+- **Ein breiter API-Katalog mit öffentlichen Sandbox-Preisen; die Lücken liegen bei GPU-Preisen, Erstattungen und dem Umgang mit Daten bei Drittanbietern.**
+- Gleiche Listenpreise wie Together AI und Fireworks bei drei gelesenen Modellen
+- OpenAI-kompatible API und dokumentierte LlamaIndex-Integration
+- Öffentliche Sandbox-Preise pro Sekunde mit nachrechenbarer Grundlage
+- Changelog mit datierten Hinweisen zu Abschaltungen und Sicherheit
+- Preise pro GPU für Endpoints auf den gefundenen Seiten nicht lesbar
+- Gebühren nicht erstattbar, mit aufgeführten Ausnahmen
+- Keine Datenspeicherung nur bei von Novita gehosteten Modellen
+- Sicherheitshinweis mit laufender Untersuchung; Bedingungen nennen keine juristische Person
+- **Beginnen Sie mit einer kleinen Aufladung und der Modell-API und fügen Sie Endpoints oder Sandboxes erst hinzu, wenn Sie die aktuellen Preise gelesen haben.** Die Links führen zu den offiziellen Seiten von Novita AI.
+- Wählen Sie in der Model Library ein Modell, kopieren Sie seinen Modellnamen und prüfen Sie, dass es nicht auf der Abschaltliste steht.
+- Laden Sie über Stripe einen kleinen Betrag auf (bei manueller Aufladung mehr als 10 $) und führen Sie einen Testaufruf aus.
+- Lesen Sie für Dedicated Endpoints den aktuellen Preis für Ihre genaue GPU und legen Sie Min Replicas und die Herunterskalierungs-Verzögerung vor dem Deployment fest.
+- So entstand diese Rezension
+- **Diese Rezension ist kein praktischer Test: PromptQuorum hat keine Workloads auf Novita AI ausgeführt.** Sie basiert auf offiziellen Seiten und Dokumentation, gelesen am 23. Dezember 2026, plus einer unabhängigen Latenzquelle.
+- **Offiziell, gelesen am 23. Dezember 2026:** [Preisseite](https://novita.ai/pricing), [Abrechnungs-FAQ](https://docs.novita.ai/de/guides/faq), [LlamaIndex-Anleitung](https://docs.novita.ai/de/guides/llamaindex), die Doku zu Dedicated Endpoints, Sandbox-Preisen, LLM-Abrechnung, Ratenlimits, Metriken,
+- **Nicht verifiziert:** Stundenpreise pro GPU, ob GPU-Instanzen und Serverless-GPUs noch angeboten werden, Zahlenwerte der Ratenlimits, Verfügbarkeit und tatsächliche Datenspeicherung. Die alten Produktseiten für GPUs und Serverless lieferten „Page not found“.
+- **Drittquellen:** [Artificial Analysis](https://artificialanalysis.ai/de/providers/novita) für die Latenz, die Preisseiten von Together AI und Fireworks für den Vergleich, alle am selben Tag gelesen.
+- **Sprache der Doku:** Die Doku-Navigation von Novita nennt Englisch, Spanisch, brasilianisches Portugiesisch, Französisch, Deutsch, Niederländisch und Japanisch. Für diese Rezension wurden die englischen Seiten gelesen; eine deutsche Fassung der Doku ist [online](https://docs.novita.ai/de/guides/int
+- Was ist Novita AI und wer steckt dahinter?
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Entwicklerplattform mit Modell-APIs pro Token, Dedicated Endpoints und Agent Sandbox. Die Bedingungen nennen keine juristische Person und keine Adresse, sondern das Recht von Delaware; PromptQuorum konnte das betreibende Unter
+- Auf der am 23. Dezember 2026 gelesenen offiziellen Preisseite kostet GLM 5.3 Flash 0,15 $ pro 1 Mio. Input-Tokens und 0,5 $ pro 1 Mio. Output-Tokens, DeepSeek V4.1 Flash 0,3 $ / 1,2 $ und Kimi K3.1 Pro 2 $ / 10 $. Preise ändern sich, bestätigen Sie sie daher auf der aktuellen Seite.
+- Wie schnell ist die Novita-AI-API und wie hoch ist die Latenz?
+- Novita veröffentlicht keine Latenztabelle. Die Konsole zeigt Ihre eigene Zeit bis zum ersten Token (P50 / P95) und die Gesamtlatenz der letzten 14 Tage. Die unabhängige Seite Artificial Analysis nannte beim Lesen am 23. Dezember 2026 für GLM-5.1 ohne Reasoning 1,58 Sekunden bis zum ersten Antwort-To
+- Welche Ratenlimits hat Novita AI?
+- Laut Novitas Doku hängen die Limits von einer Stufe zwischen T1 und T5 ab, die sich nach den monatlichen Aufladungen der letzten 3 Kalendermonate richtet. Die Zahlenwerte waren beim Lesen durch PromptQuorum nicht lesbar, daher werden keine genannt. Die Konsole zeigt 429-Zähler, und 429-Antworten wer
+- Wie werden Dedicated Endpoints von Novita AI abgerechnet?
+- Laut Doku ergibt sich die Abrechnung aus Anzahl der GPUs x Laufzeit in Sekunden x Stückpreis. Sie beginnt nach der GPU-Zuteilung im Status DEPLOYING und endet bei SLEEPING oder TERMINATED; eine Bereitstellung im Status RUNNING wird auch ohne Anfragen abgerechnet. Scale-to-Zero braucht Min Replicas 0
+- Wie wird Agent Sandbox von Novita AI abgerechnet?
+- Novitas Doku zu den Sandbox-Preisen nennt 0,0000098 $ pro vCPU-Sekunde und 0,0000032 $ pro GiB-Sekunde; eine Sandbox mit 2 vCPU und 4 GiB kostet damit 0,11664 $ pro Stunde (Rechnung von PromptQuorum). Speicherplatz ist derzeit im Rahmen eines gemeinsamen Kontingents von 60 GiB kostenlos; pausierte o
+- Bietet Novita AI noch GPU-Instanzen und Serverless-GPUs an?
+- PromptQuorum konnte das nicht bestätigen. Die aktuelle Preisseite von Novita zeigt die Reiter Serverless (Modell-APIs), Dedicated und Agent Sandbox, die alten Seiten /gpus und /serverless lieferten „Page not found“, und ein Dokument zu den GPU-Instanzpreisen ist weiterhin online. Fragen Sie den Novi
+- Ja, laut offizieller Anleitung: Modellnamen aus der Model Library kopieren, in den Plattform-Einstellungen einen API-Schlüssel erstellen, LlamaIndex installieren und die Klasse NovitaAI nutzen. Das Paket llama-index-llms-novita stand auf PyPI bei Version 0.5.0, hochgeladen am 14. November 2026.
+- Kann ich bei Novita AI mit Kryptowährung zahlen, und sind Gebühren erstattbar?
+- Die Abrechnungs-FAQ sagt, dass Kryptowährungszahlungen nicht unterstützt werden; Zahlungen laufen über Stripe. Die Bedingungen sagen „All fees are non-refundable“, mit Ausnahmen, die bei einem verifizierten, Novita AI zuzurechnenden Dienstausfall, bei Abrechnungsfehlern oder bei gesetzlicher Pflicht
+- Nicht bei den drei Modellen, die PromptQuorum verglichen hat. Die am 23. Dezember 2026 gelesenen Seiten listen GLM 5.3 Flash, Kimi K3.1 Pro und DeepSeek V4.1 Flash bei allen drei Anbietern zu denselben Preisen. Das vergleicht nur Listenpreise, nicht Geschwindigkeit oder Qualität.
+- Sind meine Daten bei Novita AI privat, und gibt es offene Sicherheitshinweise?
+- Laut Novitas Bedingungen nutzt Novita Inhalte standardmäßig nicht zum Training eigener Modelle und wendet die Richtlinie ohne Datenspeicherung nur auf von Novita gehostete Modelle an; Modellanbieter von Drittanbietern dürfen Eingaben nach ihren eigenen Bedingungen protokollieren und nutzen. Der Chan
+- Novita AI Review (2026): Preise, Modell-API und Latenz
+- Laut den eigenen Seiten (gelesen am 23. Dezember 2026) ist Novita AI eine Pay-as-you-go-Plattform mit Modell-API pro Token, Dedicated Endpoints und Agent Sandbox. GLM 5.3 Flash steht mit 0,15 $ pro 1 Mio. Input-Tokens und 0,5 $ pro 1 Mio. Output-Tokens auf der Liste. Laut Novita sind Gebühren nicht 
+- Modell-API, Dedicated Endpoints und Agent Sandbox
+- Pay-as-you-go-Plattform mit einem Modell-API-Katalog pro Token, Dedicated Endpoints mit Abrechnung pro GPU-Sekunde und Agent Sandbox mit Abrechnung pro Sekunde.
+- Avis sur Novita AI (2026) : prix, API de modèles et latence
+- Avis sur Novita AI 2026 : prix, API de modèles et latence
+- Novita AI est une plateforme à l\'usage. D\'après ses propres pages (lues le 23 décembre 2026), elle réunit sous un même compte trois produits : des API de modèles facturées au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox, facturé à la seconde de CPU et de mémoire. Ce
+- Avis sur Novita AI 2026 : tarifs de l\'API de modèles au token, facturation des endpoints et sandbox, latence et comparatif Together AI et Fireworks.
+- Novita AI (2026) : GLM 5.3 Flash affiché à 0,15 $ / 0,5 $ par million de tokens sur sa page de tarifs. Endpoints, facturation du sandbox, latence, remboursements et comparatif Together AI et Fireworks.
+- Développeurs qui hésitent entre une API de modèles hébergée, des Dedicated Endpoints et des sandboxes de code
+- **D\'après la [page officielle des tarifs](https://novita.ai/pricing), lue le 23 décembre 2026, Novita AI affiche GLM 5.3 Flash à 0,15 $ en entrée, 0,5 $ en sortie par million de tokens.** PromptQuorum n\'a pas testé le service. Selon ses conditions, les frais ne sont pas remboursables, sauf excepti
+- Qu\'est-ce que Novita AI et à qui s\'adresse-t-il ?
+- D\'après les pages de Novita AI (lues le 23 décembre 2026), c\'est une plateforme pour développeurs avec des API de modèles facturées au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox, facturé à la seconde de CPU et de mémoire, le tout en dollars américains via Stripe. 
+- GLM 5.3 Flash : 0,15 $ / 0,5 $ par million de tokens (lu le 23 décembre 2026)
+- Dedicated Endpoints : à la seconde de GPU, facturés en état RUNNING même sans requête (doc Novita)
+- Agent Sandbox : 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde (doc Novita)
+- Paiement : Stripe ; « Cryptocurrency payments are not supported » (FAQ Novita)
+- Remboursements : les conditions indiquent « All fees are non-refundable », avec des exceptions listées
+- À acheter si / À éviter si
+- Comment fonctionne Novita AI
+- Latence et adéquation au travail avec des LLM locaux
+- Comment cet avis a été établi
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme à l\'usage avec une API de modèles au token, des Dedicated Endpoints et Agent Sandbox, avec GLM 5.3 Flash affiché à 0,15 $ par million de tokens d\'entrée.
+- Imaginez Novita AI comme une boutique de calcul d\'IA à trois guichets. Le premier vend les réponses de modèles prêts à l\'emploi, au mot. Le deuxième loue à un modèle sa propre carte graphique, à la seconde. Le troisième donne à votre code un petit ordinateur isolé, lui aussi à la seconde. La plupa
+- À acheter si / À éviter si
+- Guide de décision rapide. Évaluation de PromptQuorum d\'après les pages de Novita (lues le 23 décembre 2026) : bien adapté aux équipes qui commencent par une API, moins adapté à qui exige un solde remboursable ou des tarifs par GPU publiés avant de s\'inscrire.
+- **Utiliser Novita AI si :**
+- Vous voulez des modèles open-weight derrière une API compatible OpenAI, facturée au token
+- Vous voulez des sandboxes de code isolés, facturés à la seconde de CPU et de mémoire
+- Vous avez besoin d\'un Dedicated Endpoint pour votre propre modèle et acceptez qu\'un déploiement en état RUNNING soit facturé même sans requête (d\'après la doc Novita)
+- **Éviter Novita AI si :**
+- Vous avez besoin d\'un solde prépayé remboursable (les conditions indiquent « All fees are non-refundable », avec des exceptions listées)
+- Vous devez envoyer des données sensibles à des modèles de tiers : selon Novita, sa politique de zéro conservation des données ne s\'applique qu\'aux modèles hébergés par Novita
+- Vous cherchez l\'heure de GPU la moins chère : PromptQuorum n\'a pas pu lire les tarifs GPU de Novita, comparez donc d\'abord une place de marché dans l\'[avis sur Runpod](/fr/power-local-llm/runpod-review)
+- **Évaluation de PromptQuorum, fondée sur les pages officielles et la documentation de Novita AI lues le 23 décembre 2026. Ce n\'est pas un test pratique en laboratoire.** Les notes reflètent l\'adéquation pour des développeurs qui veulent des modèles ouverts hébergés et, en option, de la capacité dé
+- Tarifs identiques à Together AI et Fireworks (3 modèles)
+- Disponibilité non vérifiée ; latence de tiers seule
+- Simplicité de mise en place
+- Clé d\'API et nom du modèle ; guide LlamaIndex
+- API, endpoints, sandbox ; tarifs GPU illisibles
+- Docs sur facturation, limites, retraits, journal
+- API solide ; lire d\'abord conditions et avis
+- Chaque note est une évaluation de PromptQuorum tirée des pages officielles (voir « Comment cet avis a été établi »), et non le résultat de charges de travail exécutées par PromptQuorum sur la plateforme. « Global » est une pondération éditoriale, pas une moyenne arithmétique.
+- API Novita, tarifs par 1 M de tokens entrée / sortie (lus le 23 décembre 2026) : GLM 5.3 Flash 0,15 / 0,5 $, DeepSeek V4.1 Flash 0,3 / 1,2 $, Kimi K3.1 Pro 2 / 10 $
+- La page des tarifs et la doc de Novita (lues le 23 décembre 2026) listent API de modèles, Dedicated Endpoints et Agent Sandbox ; PromptQuorum n\'a trouvé aucune page produit active pour les instances GPU ou les GPU Serverless (les anciennes pages /gpus et /serverless affichaient « Page not found »)
+- Pour ces trois modèles, Together AI et Fireworks affichent les mêmes tarifs sur leurs propres pages : parité, pas de remise
+- Agent Sandbox coûte 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde ; les Dedicated Endpoints sont facturés à la seconde de GPU, y compris en état RUNNING sans requête (doc Novita)
+- La FAQ de Novita indique que les cryptomonnaies ne sont pas prises en charge ; ses conditions indiquent que les frais ne sont pas remboursables, avec des exceptions listées
+- Le journal des modifications de Novita liste des retraits de modèles les 22 et 31 décembre 2026 et un avis de sécurité daté du 8 décembre 2026, dont l\'enquête se poursuit
+- **Utilisez Novita AI si c\'est l\'API de modèles que vous voulez : des modèles open-weight facturés au token, avec une interface compatible OpenAI.** Sur les pages de tarifs lues le 23 décembre 2026, GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash portent les mêmes tarifs catalogue chez Novita, 
+- Comment fonctionne Novita AI
+- **Un compte, trois produits, d\'après la page des tarifs et la doc de Novita AI (lues le 23 décembre 2026) : API de modèles facturées au token, Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox facturé à la seconde de CPU et de mémoire.**
+- **API de modèles :** serverless, facturées au token et compatibles OpenAI. Le point d\'accès public des modèles listait 43 entrées lors de la lecture par PromptQuorum ; les API d\'embeddings et de recherche sont facturées par requête.
+- **Dedicated Endpoints :** d\'après la doc, nombre de GPU x secondes d\'exécution x prix unitaire. La facturation commence après l\'attribution du GPU pendant l\'état DEPLOYING et s\'arrête à SLEEPING ou TERMINATED. Le scale-to-zero exige Min Replicas à 0 et un délai de réduction d\'au moins 300 seco
+- **Agent Sandbox :** environnements isolés avec 1 à 8 vCPU et 1 à 8 GiB de mémoire. Selon le journal de Novita, à partir du 9 janvier 2027, les nouveaux sandboxes utilisent par défaut un accès sécurisé et un mappage de ports privé.
+- **Instances GPU :** un document sur les tarifs des instances GPU (modifié pour la dernière fois le 1er décembre 2026) est toujours en ligne mais absent de la navigation de la doc. PromptQuorum n\'a pas pu confirmer que les instances GPU ou les GPU Serverless sont toujours vendus.
+- **LlamaIndex :** le [guide officiel LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex) vous fait copier un nom de modèle depuis la Model Library, créer une clé d\'API dans les paramètres de la plateforme et utiliser la classe `NovitaAI` ; le paquet `llama-index-llms-novita` était en version 0.
+- **Inférence par lots :** la page des tarifs décrit une remise de lancement de 50 % sur les tokens d\'entrée et de sortie pour les modèles pris en charge.
+- **Les tarifs de l\'API de modèles sont publics ; les tarifs horaires par GPU des Dedicated Endpoints étaient illisibles sur les pages trouvées, aucun n\'est donc cité ici.** Tous les montants sont en dollars américains par million de tokens, d\'après la [page officielle des tarifs](https://novita.ai
+- **Exemple chiffré en tokens (calcul de PromptQuorum à partir des tarifs catalogue) :** 20 000 requêtes de 1 000 tokens d\'entrée et 300 tokens de sortie représentent 20 millions de tokens d\'entrée et 6 millions de tokens de sortie. Avec GLM 5.3 Flash, cela fait 3,00 $ + 3,00 $ = 6,00 $ ; avec Kimi 
+- **Agent Sandbox (doc, lue le 23 décembre 2026) :** 0,0000098 $ par vCPU-seconde (0,03528 $ par heure) et 0,0000032 $ par GiB-seconde (0,01152 $ par heure). Un sandbox de 2 vCPU et 4 GiB exécuté pendant 600 secondes coûte 600 x (2 x 0,0000098 + 4 x 0,0000032) = 0,01944 $, soit 0,11664 $ par heure. Le
+- **Dedicated Endpoints :** facturés à la seconde de GPU en état RUNNING, y compris sans requête. Le tarif du GPU ne figure pas dans le texte de la page ; la doc renvoie à la page des tarifs et à la console, lisez donc le tarif de votre GPU exact avant de déployer.
+- **Requêtes en échec (doc) :** les réponses HTTP 400, 401, 403, 429, 500, 503 et 504 ne sont pas facturées ; un code 499 est facturé pour les tokens réellement utilisés.
+- **Ancien document sur les instances GPU :** les 60 premiers Go de disque de conteneur sont gratuits, puis 0,005 $ par Go et par jour ; disque de volume 0,005 $ par Go et par jour ; volume réseau 0,002 $ par Go et par jour. Il n\'a pas été confirmé que les instances GPU sont toujours proposées.
+- **Paiements :** traités par Stripe ; d\'après la doc de paiement, une recharge manuelle doit dépasser 10 $, et une recharge automatique existe.
+- Les tarifs changent souvent : considérez chaque chiffre comme un instantané et confirmez-le sur la page à jour.
+- **Sur les pages de tarifs lues le 23 décembre 2026, Novita AI, Together AI et Fireworks affichent les mêmes tarifs pour GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash.** La comparaison ne porte que sur les prix catalogue, pas sur la latence, la qualité ou les limites, que PromptQuorum n\'a pas 
+- Sources : la [page des tarifs de Novita](https://novita.ai/pricing), les [tarifs de Together AI](https://www.together.ai/pricing) et le niveau Standard des [tarifs de Fireworks](https://fireworks.ai/pricing).
+- Fireworks affiche une version DeepSeek V4.1 Flash 1214 à 0,15 $ / 0,60 $ par million de tokens, tandis que Novita affiche sa version 1214 à 0,3 $ / 1,2 $. PromptQuorum n\'a pas vérifié si les deux versions sont identiques, et la ligne de Together AI était ambiguë ; elle est donc omise.
+- GPT OSS 120B ne figurait pas sur la page des tarifs de Novita lors de la lecture par PromptQuorum ; Fireworks l\'affiche à 0,15 $ / 0,60 $.
+- Les tarifs et les niveaux changent, confirmez donc la page à jour de chaque fournisseur avant de comparer.
+- Latence et adéquation au travail avec des LLM locaux
+- **Novita ne publie aucun tableau de latence ; sa console affiche vos propres mesures, et un site indépendant suit 25 modèles Novita.** Pour les utilisateurs d\'IA locale, Novita est un moyen d\'exécuter des modèles qui ne tiennent pas sur leur propre carte. L\'[aide-mémoire VRAM des distillations De
+- **Votre propre latence :** d\'après la doc LLM Metrics de Novita (modifiée pour la dernière fois le 27 novembre 2026), la console affiche les requêtes et tokens par minute, le nombre de 429, le délai avant le premier token P50 / P95 (streaming uniquement), la latence de bout en bout P50 / P99 et le 
+- **Chiffres indépendants :** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) suit 25 modèles Novita et moyenne les exécutions des endpoints sur les 5 derniers jours. Lors de la lecture par PromptQuorum le 23 décembre 2026, le délai le plus court avant le premier token de réponse
+- **Le modèle tient sur votre carte :** exécutez-le en local ; voir [la VRAM qu\'il faut pour un LLM local](/fr/local-llms/how-much-vram-local-llm).
+- **Le modèle ne tient pas :** appelez-le via l\'API de modèles au token plutôt que de louer un pod à l\'heure.
+- **Poids personnalisés :** un Dedicated Endpoint les exécute, mais le démarrage à froid typique de 5 minutes et la facturation en état RUNNING comptent pour un trafic irrégulier.
+- **Correspondances entre les produits Novita AI et les tâches courantes, de l\'adéquation forte à la faible (évaluation de PromptQuorum).**
+- **Très bien adapté :** prototyper une application avec des modèles open-weight via un client compatible OpenAI et une facturation au token.
+- **Très bien adapté :** exécuter du code généré par un modèle dans des environnements Agent Sandbox isolés, facturés à la seconde.
+- **Bien adapté :** pipelines RAG dans LlamaIndex avec la classe documentée `NovitaAI`. Le journal de Novita indique que le modèle d\'embeddings BGE-M3 (affiché à 0,01 $ par million de tokens) sera retiré le 31 décembre 2026 sans remplaçant ; choisissez un autre modèle d\'embeddings.
+- **Moins bien adapté :** entraînements longs qui exigent un tarif horaire fixe publié ; confirmez d\'abord le tarif GPU à jour, ou consultez l\'[explication de vLLM](/fr/power-local-llm/vllm-explained) pour les options de service auto-hébergé.
+- **Mal adapté :** charges qui exigent un paiement en cryptomonnaie, un solde prépayé récupérable ou aucune conservation des données chez des modèles de tiers.
+- **Faits tirés de la documentation, du journal des modifications et des conditions de Novita AI, lus le 23 décembre 2026 et rapportés tels qu\'indiqués. PromptQuorum ne les a ni testés ni vérifiés de façon indépendante.**
+- **Modèle de facturation :** dollars américains, paiement à l\'usage. L\'API de modèles est facturée au token, les endpoints à la seconde de GPU, les sandboxes à la seconde de CPU et de mémoire.
+- **Paiements :** tous les paiements passent par Stripe ; les cartes sont acceptées et la FAQ indique : « Cryptocurrency payments are not supported. » (les paiements en cryptomonnaie ne sont pas pris en charge).
+- **Remboursements :** la FAQ indique « Refunds are generally not available » (les remboursements ne sont généralement pas disponibles). Les conditions (section 8) indiquent : « All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind ca
+- **Traitement des données :** les conditions (section 10.2) indiquent que, par défaut, Novita n\'utilise pas le Content pour entraîner ses propres modèles, et décrivent une politique « Zero Data Retention » qui ne s\'applique qu\'aux « Novita-Hosted Models », pas aux « Third-Party APIs ». La section 
+- **Avis de sécurité :** l\'entrée du journal de Novita du 8 décembre 2026 rapporte qu\'un chercheur indépendant a déclaré qu\'une clé AWS de test intégrée à une requête GLM-5 envoyée via Novita AI le 6 octobre 2026 avait ensuite été consultée par un tiers. Novita indique avoir renforcé les contrôles 
+- **Retraits :** le journal liste un modèle retiré le 22 décembre 2026, ainsi que la série Kimi K2 et dix autres anciens modèles retirés le 31 décembre 2026, le plus souvent avec un remplaçant nommé. La page des tarifs en listait encore certains lors de la lecture.
+- **Limites de débit :** d\'après la doc, les comptes sont classés de T1 à T5 selon les recharges mensuelles des 3 derniers mois civils (T1 jusqu\'à 50 $, T5 à partir de 10 000 $ sur au moins un mois). Les valeurs chiffrées des limites étaient illisibles, aucune n\'est donc citée.
+- **Entreprise :** les conditions ne nomment aucune entité juridique ni adresse et indiquent le droit du Delaware, avec des tribunaux à Wilmington (Delaware). La politique de confidentialité donne une adresse e-mail de support ; PromptQuorum n\'a pas pu identifier la société exploitante à partir des p
+- **Solde du compte :** d\'après la doc des sandboxes, un solde impayé bloque les nouveaux sandboxes et met fin à ceux en cours. Les bons de crédit d\'inscription peuvent être révoqués en cas d\'activité d\'inscription suspecte.
+- **Un large catalogue d\'API avec des tarifs publics pour les sandboxes ; les lacunes concernent les tarifs GPU, les remboursements et le traitement des données chez des tiers.**
+- Mêmes tarifs catalogue que Together AI et Fireworks sur trois modèles lus
+- API compatible OpenAI et intégration LlamaIndex documentée
+- Tarifs publics des sandboxes à la seconde, vérifiables par le calcul
+- Journal des modifications avec avis datés de retrait et de sécurité
+- Tarifs par GPU des endpoints illisibles sur les pages trouvées
+- Frais non remboursables, avec des exceptions listées
+- Le zéro conservation des données ne couvre que les modèles hébergés par Novita
+- Avis de sécurité avec enquête en cours ; les conditions ne nomment aucune entité juridique
+- **Commencez par une petite recharge et l\'API de modèles, puis ajoutez des endpoints ou des sandboxes une fois les tarifs à jour lus.** Les liens mènent aux pages officielles de Novita AI.
+- Choisissez un modèle dans la Model Library, copiez son nom et vérifiez qu\'il ne figure pas sur la liste des retraits.
+- Effectuez une petite recharge via Stripe (plus de 10 $ pour une recharge manuelle) et lancez un appel de test.
+- Pour les Dedicated Endpoints, lisez le tarif à jour de votre GPU exact et réglez Min Replicas et le délai de réduction avant de déployer.
+- **Pods loués avec tarifs publiés →** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Place de marché GPU pair à pair →** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
+- **API ou local →** [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis).
+- **Fine-tuning sur des GPU loués →** [meilleurs frameworks de fine-tuning de LLM](/fr/local-llms/best-llm-fine-tuning-framework-2026).
+- **L\'exécuter soi-même d\'abord →** [installer Ollama](/fr/local-llms/how-to-install-ollama), puis comparez avec le [calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026), ou les [tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing).
+- Comment cet avis a été établi
+- **Cet avis n\'est pas un test pratique : PromptQuorum n\'a exécuté aucune charge de travail sur Novita AI.** Il repose sur des pages officielles et de la documentation lues le 23 décembre 2026, plus une source indépendante sur la latence.
+- **Officiel, lu le 23 décembre 2026 :** [page des tarifs](https://novita.ai/pricing), [FAQ de facturation](https://docs.novita.ai/fr/guides/faq), [guide LlamaIndex](https://docs.novita.ai/fr/guides/llamaindex), la doc sur les Dedicated Endpoints, les tarifs des sandboxes, la facturation LLM, les limi
+- **Non vérifié :** tarifs horaires par GPU, disponibilité actuelle des instances GPU et des GPU Serverless, valeurs chiffrées des limites de débit, disponibilité du service et conservation réelle des données. Les anciennes pages produit GPU et Serverless affichaient « Page not found ».
+- **Sources tierces :** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) pour la latence, les pages de tarifs de Together AI et Fireworks pour la comparaison, toutes lues le même jour.
+- **Évaluation de PromptQuorum :** la notation, les niveaux d\'adéquation et les recommandations sont des jugements éditoriaux fondés sur ces sources.
+- **Langue de la doc :** le menu de la doc Novita propose l\'anglais, l\'espagnol, le portugais (Brésil), le français, l\'allemand, le néerlandais et le japonais. Cet avis a lu les pages en anglais ; une version française de la doc est [en ligne](https://docs.novita.ai/fr/guides/introduction).
+- Qu\'est-ce que Novita AI et qui est derrière ?
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme pour développeurs avec des API de modèles au token, des Dedicated Endpoints et Agent Sandbox. Ses conditions ne nomment aucune entité juridique ni adresse mais indiquent le droit du Delaware ; PromptQuorum n\'a donc 
+- Sur la page officielle des tarifs lue le 23 décembre 2026, GLM 5.3 Flash coûte 0,15 $ par million de tokens d\'entrée et 0,5 $ par million de tokens de sortie, DeepSeek V4.1 Flash 0,3 $ / 1,2 $ et Kimi K3.1 Pro 2 $ / 10 $. Les tarifs changent, confirmez-les donc sur la page à jour.
+- Quelle est la rapidité de l\'API de Novita AI et sa latence ?
+- Novita ne publie aucun tableau de latence. Sa console affiche votre propre délai avant le premier token (P50 / P95) et la latence de bout en bout sur 14 jours. Le site indépendant Artificial Analysis, lu le 23 décembre 2026, indiquait 1,58 seconde avant le premier token de réponse pour GLM-5.1 sans 
+- Quelles sont les limites de débit de Novita AI ?
+- D\'après la doc de Novita, les limites dépendent d\'un niveau de T1 à T5, fixé par les recharges mensuelles des 3 derniers mois civils. Les valeurs chiffrées étaient illisibles lors de la lecture par PromptQuorum, aucune n\'est donc citée. La console affiche le nombre de 429, et les réponses 429 ne 
+- Comment sont facturés les Dedicated Endpoints de Novita AI ?
+- D\'après la doc, la facturation vaut nombre de GPU x secondes d\'exécution x prix unitaire. Elle commence après l\'attribution du GPU pendant DEPLOYING et s\'arrête à SLEEPING ou TERMINATED ; un déploiement en état RUNNING est facturé même sans requête. Le scale-to-zero exige Min Replicas à 0 et un 
+- Comment est facturé Agent Sandbox de Novita AI ?
+- La doc des tarifs des sandboxes de Novita indique 0,0000098 $ par vCPU-seconde et 0,0000032 $ par GiB-seconde ; un sandbox de 2 vCPU et 4 GiB coûte donc 0,11664 $ par heure (calcul de PromptQuorum). Le disque est actuellement gratuit dans un quota partagé de 60 GiB ; les sandboxes en pause ou arrêté
+- Novita AI propose-t-il toujours des instances GPU et des GPU Serverless ?
+- PromptQuorum n\'a pas pu le confirmer. La page des tarifs actuelle de Novita affiche les onglets Serverless (API de modèles), Dedicated et Agent Sandbox, les anciennes pages /gpus et /serverless affichaient « Page not found », et un document sur les tarifs des instances GPU reste en ligne. Interroge
+- Novita AI fonctionne-t-il avec LlamaIndex ?
+- Oui, d\'après le guide officiel : copiez un nom de modèle depuis la Model Library, créez une clé d\'API dans les paramètres de la plateforme, installez LlamaIndex et utilisez la classe NovitaAI. Le paquet llama-index-llms-novita était en version 0.5.0 sur PyPI, publié le 14 novembre 2026.
+- Peut-on payer Novita AI en cryptomonnaie, et les frais sont-ils remboursables ?
+- La FAQ de facturation indique que les paiements en cryptomonnaie ne sont pas pris en charge ; les paiements passent par Stripe. Les conditions indiquent « All fees are non-refundable », avec des exceptions possibles en cas de panne de service vérifiée imputable à Novita AI, d\'erreurs de facturation
+- Novita AI est-il moins cher que Together AI et Fireworks ?
+- Pas sur les trois modèles comparés par PromptQuorum. Les pages lues le 23 décembre 2026 affichent GLM 5.3 Flash, Kimi K3.1 Pro et DeepSeek V4.1 Flash aux mêmes tarifs chez les trois fournisseurs. Cela compare uniquement des prix catalogue, pas la vitesse ni la qualité.
+- Mes données sont-elles privées chez Novita AI, et y a-t-il des avis de sécurité ouverts ?
+- D\'après les conditions de Novita, l\'entreprise n\'utilise pas le Content pour entraîner ses propres modèles par défaut et n\'applique le zéro conservation des données qu\'aux modèles hébergés par Novita ; les fournisseurs de modèles tiers peuvent journaliser et utiliser les entrées selon leurs pro
+- [Meilleurs fournisseurs de GPU cloud (2026)](/fr/power-local-llm/best-cloud-gpu-providers) : le guide dont cet avis fait partie
+- [Avis sur Runpod (2026)](/fr/power-local-llm/runpod-review) : pods loués et serverless
+- [Avis sur Vast.ai (2026)](/fr/power-local-llm/vast-ai-review) : place de marché GPU
+- [Coût du GPU cloud à l\'heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) : comparer les tarifs horaires
+- [LLM locaux et API cloud](/fr/local-llms/local-llms-vs-cloud-apis) : quand une API l\'emporte
+- [La VRAM nécessaire pour un LLM local](/fr/local-llms/how-much-vram-local-llm) : dimensionner la carte
+- Avis sur Novita AI (2026) : prix, API de modèles et latence
+- D\'après ses propres pages (lues le 23 décembre 2026), Novita AI est une plateforme à l\'usage avec une API de modèles au token, des Dedicated Endpoints et Agent Sandbox. GLM 5.3 Flash est affiché à 0,15 $ par million de tokens d\'entrée et 0,5 $ par million de tokens de sortie. Selon Novita, les fr
+- API de modèles, Dedicated Endpoints et Agent Sandbox
+- Plateforme à l\'usage avec un catalogue d\'API de modèles au token, des Dedicated Endpoints facturés à la seconde de GPU et Agent Sandbox facturé à la seconde.
+- Reseña de Novita AI (2026): precios, API de modelos y latencia
+- Reseña de Novita AI 2026: precios, API y latencia
+- Novita AI es una plataforma de pago por uso. Según sus propias páginas (leídas el 23 de diciembre de 2026), reúne en una sola cuenta tres productos: APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox, facturado por segundo de CPU y memoria. Esta r
+- Reseña de Novita AI 2026: precios de la API de modelos por token, facturación de endpoints y sandbox, latencia y comparación con Together AI y Fireworks.
+- Novita AI (2026): GLM 5.3 Flash figura a $0,15 / $0,5 por 1M de tokens en su página de precios. Endpoints, facturación del sandbox, latencia, reembolsos y comparación con Together AI y Fireworks.
+- Desarrolladores que eligen entre una API de modelos alojada, Dedicated Endpoints y sandboxes de código
+- **Según la [página oficial de precios](https://novita.ai/pricing), leída el 23 de diciembre de 2026, Novita AI lista GLM 5.3 Flash a $0,15 de entrada y $0,5 de salida por 1M de tokens.** PromptQuorum no probó el servicio. Según sus términos, las tarifas no son reembolsables, con excepciones.
+- Según las páginas de Novita AI (leídas el 23 de diciembre de 2026), es una plataforma para desarrolladores con APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox, facturado por segundo de CPU y memoria, todo en dólares estadounidenses a través de 
+- GLM 5.3 Flash: $0,15 / $0,5 por 1M de tokens (leído el 23 de diciembre de 2026)
+- Dedicated Endpoints: por segundo de GPU, facturados en estado RUNNING incluso sin solicitudes (doc de Novita)
+- Agent Sandbox: $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo (doc de Novita)
+- Pagos: Stripe; «Cryptocurrency payments are not supported» (FAQ de Novita)
+- Reembolsos: los términos dicen «All fees are non-refundable», con excepciones listadas
+- API de modelos frente a Together AI y Fireworks
+- Latencia y encaje con los LLM locales
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma de pago por uso con una API de modelos por token, Dedicated Endpoints y Agent Sandbox, con GLM 5.3 Flash listado a $0,15 por 1M de tokens de entrada.
+- Imagina Novita AI como una tienda de cómputo de IA con tres mostradores. En el primero compras respuestas de modelos ya hechos, por palabras. En el segundo alquilas a un modelo su propia tarjeta gráfica, por segundo. En el tercero tu código recibe un pequeño ordenador aislado, también por segundo. L
+- Guía rápida de decisión. Evaluación de PromptQuorum a partir de las páginas de Novita (leídas el 23 de diciembre de 2026): encaja bien con equipos que empiezan por la API y peor con quien necesita un saldo reembolsable o tarifas por GPU publicadas antes de registrarse.
+- Quieres modelos open-weight detrás de una API compatible con OpenAI, facturada por token
+- Quieres sandboxes de código aislados, facturados por segundo de CPU y memoria
+- Necesitas un Dedicated Endpoint para tu propio modelo y aceptas que un despliegue en estado RUNNING se facture aunque no haya solicitudes (según la doc de Novita)
+- Tienes que pagar con criptomonedas (la FAQ de facturación dice que no se admiten)
+- Necesitas un saldo prepagado reembolsable (los términos dicen «All fees are non-refundable», con excepciones listadas)
+- Tendrías que enviar datos sensibles a modelos de terceros: según Novita, su política de cero retención de datos solo se aplica a los modelos alojados por Novita
+- Necesitas la hora de GPU más barata: PromptQuorum no pudo leer las tarifas de GPU de Novita, así que compara antes un marketplace en la [reseña de Runpod](/es/power-local-llm/runpod-review)
+- **Evaluación de PromptQuorum, basada en las páginas oficiales y la documentación de Novita AI leídas el 23 de diciembre de 2026. No es una prueba práctica de laboratorio.** Las puntuaciones reflejan el encaje para desarrolladores que quieren modelos abiertos alojados y capacidad dedicada opcional.
+- Tarifas iguales a Together AI y Fireworks (3 modelos)
+- Disponibilidad sin verificar; solo latencia de terceros
+- Clave de API y nombre del modelo; guía de LlamaIndex
+- API, endpoints, sandbox; tarifas de GPU ilegibles
+- Docs de facturación, límites, retiradas y cambios
+- API sólida; lee antes términos y avisos
+- Cada puntuación es una evaluación de PromptQuorum derivada de páginas oficiales (consulta «Cómo se hizo esta reseña»), no de que PromptQuorum haya ejecutado cargas en la plataforma. «Global» es una ponderación editorial, no una media aritmética.
+- Tarifas de Novita por 1M de tokens entrada / salida (leídas el 23 de diciembre de 2026): GLM 5.3 Flash $0,15 / 0,5, DeepSeek V4.1 Flash $0,3 / 1,2, Kimi K3.1 Pro $2 / 10
+- La página de precios y la doc de Novita (leídas el 23 de diciembre de 2026) listan APIs de modelos, Dedicated Endpoints y Agent Sandbox; PromptQuorum no encontró páginas de producto activas para instancias de GPU ni GPUs Serverless (las antiguas /gpus y /serverless mostraban «Page not found»)
+- En esos tres modelos, Together AI y Fireworks listan las mismas tarifas en sus propias páginas: paridad, no descuento
+- Agent Sandbox cuesta $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo; los Dedicated Endpoints se facturan por segundo de GPU, también en estado RUNNING sin solicitudes (doc de Novita)
+- La FAQ de Novita dice que no se admiten criptomonedas; sus términos dicen que las tarifas no son reembolsables, con excepciones listadas
+- El registro de cambios de Novita lista retiradas de modelos el 22 y el 31 de diciembre de 2026 y un aviso de seguridad del 8 de diciembre de 2026 cuya investigación sigue abierta
+- **Usa Novita AI si lo que quieres es la API de modelos: modelos open-weight con tarifas por token y una interfaz compatible con OpenAI.** En las páginas de precios leídas el 23 de diciembre de 2026, GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash llevan las mismas tarifas de lista en Novita, Toge
+- **Una cuenta, tres productos, según la página de precios y la doc de Novita AI (leídas el 23 de diciembre de 2026): APIs de modelos facturadas por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox facturado por segundo de CPU y memoria.**
+- **APIs de modelos:** serverless, por token y compatibles con OpenAI. El endpoint público de modelos listaba 43 entradas cuando PromptQuorum lo leyó; las APIs de embeddings y búsqueda se cobran por solicitud.
+- **Dedicated Endpoints:** según la doc, número de GPU x segundos en ejecución x precio unitario. La facturación empieza tras la asignación de la GPU durante DEPLOYING y se detiene en SLEEPING o TERMINATED. El scale-to-zero exige Min Replicas en 0 y un retardo de reducción de al menos 300 segundos; el
+- **Agent Sandbox:** entornos aislados con 1 a 8 vCPU y 1 a 8 GiB de memoria. Según el registro de cambios de Novita, desde el 9 de enero de 2027 los sandboxes nuevos usan por defecto acceso seguro y asignación de puertos privada.
+- **Instancias de GPU:** un documento de precios de instancias de GPU (modificado por última vez el 1 de diciembre de 2026) sigue en línea, pero no figura en la navegación de la doc. PromptQuorum no pudo confirmar que las instancias de GPU o las GPUs Serverless sigan a la venta.
+- **LlamaIndex:** la [guía oficial de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex) te indica copiar un nombre de modelo de la Model Library, crear una clave de API en los ajustes de la plataforma y usar la clase `NovitaAI`; el paquete `llama-index-llms-novita` estaba en la versión 0.5.0 en
+- **Las tarifas de la API de modelos son públicas; las tarifas por hora de cada GPU de los Dedicated Endpoints no se podían leer en las páginas encontradas, por eso no se citan aquí.** Todas las cifras son dólares estadounidenses por 1M de tokens de la [página oficial de precios](https://novita.ai/pri
+- **Ejemplo de cálculo con tokens (aritmética de PromptQuorum a partir de las tarifas de lista):** 20.000 solicitudes con 1.000 tokens de entrada y 300 de salida cada una son 20M de tokens de entrada y 6M de salida. Con GLM 5.3 Flash son $3,00 + $3,00 = $6,00; con Kimi K3.1 Pro, $40 + $60 = $100. No s
+- **Agent Sandbox (doc, leída el 23 de diciembre de 2026):** $0,0000098 por vCPU-segundo ($0,03528 por hora) y $0,0000032 por GiB-segundo ($0,01152 por hora). Un sandbox de 2 vCPU y 4 GiB en marcha durante 600 segundos cuesta 600 x (2 x 0,0000098 + 4 x 0,0000032) = $0,01944, es decir, $0,11664 por hor
+- **Dedicated Endpoints:** facturados por segundo de GPU en estado RUNNING, también sin solicitudes. La tarifa de la GPU no está en el texto de la página; la doc remite a la página de precios y a la consola, así que lee la tarifa de tu GPU exacta antes de desplegar.
+- **Solicitudes fallidas (doc):** las respuestas HTTP 400, 401, 403, 429, 500, 503 y 504 no se cobran; un 499 se cobra por los tokens realmente usados.
+- **Documento antiguo de instancias de GPU:** los primeros 60 GB de disco de contenedor son gratuitos y después cuestan $0,005 por GB y día; disco de volumen $0,005 por GB y día; volumen de red $0,002 por GB y día. No se confirmó que las instancias de GPU sigan ofreciéndose.
+- **Pagos:** los procesa Stripe; según la doc de pagos, una recarga manual debe superar los $10 y existe una opción de recarga automática.
+- Los precios cambian a menudo: trata cada cifra como una instantánea y confírmala en la página actual.
+- API de modelos frente a Together AI y Fireworks
+- **En las páginas de precios leídas el 23 de diciembre de 2026, Novita AI, Together AI y Fireworks listan las mismas tarifas para GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash.** La comparación cubre solo precios de lista, no latencia, calidad ni límites, que PromptQuorum no midió. Dólares estad
+- Fuentes: la [página de precios de Novita](https://novita.ai/pricing), los [precios de Together AI](https://www.together.ai/pricing) y el nivel Standard de los [precios de Fireworks](https://fireworks.ai/pricing).
+- Fireworks lista una versión DeepSeek V4.1 Flash 1214 a $0,15 / $0,60 por 1M de tokens, mientras que Novita lista su versión 1214 a $0,3 / $1,2. PromptQuorum no verificó si las dos versiones son idénticas, y la fila de Together AI era ambigua, por lo que se omite.
+- GPT OSS 120B no estaba en la página de precios de Novita cuando PromptQuorum la leyó; Fireworks lo lista a $0,15 / $0,60.
+- Las tarifas y los niveles cambian, así que confirma la página actual de cada proveedor antes de comparar.
+- Latencia y encaje con los LLM locales
+- **Novita no publica una tabla de latencia; su consola muestra tus propias cifras y un sitio independiente sigue 25 modelos de Novita.** Para quien usa IA local, Novita es una forma de ejecutar modelos que no caben en tu propia tarjeta. La [hoja de referencia de VRAM de las destilaciones de DeepSeek-
+- **Tu propia latencia:** según la doc de LLM Metrics de Novita (modificada por última vez el 27 de noviembre de 2026), la consola muestra solicitudes y tokens por minuto, recuentos de 429, tiempo hasta el primer token P50 / P95 (solo streaming), latencia de extremo a extremo P50 / P99 y rendimiento d
+- **Cifras independientes:** [Artificial Analysis](https://artificialanalysis.ai/es/providers/novita) sigue 25 modelos de Novita y promedia ejecuciones de endpoints de los últimos 5 días. Cuando PromptQuorum lo leyó el 23 de diciembre de 2026, el menor tiempo hasta el primer token de respuesta entre e
+- **El modelo no cabe:** llámalo con la API de modelos por token en lugar de alquilar un pod por horas.
+- **Pesos propios:** un Dedicated Endpoint los ejecuta, pero el arranque en frío típico de 5 minutos y la facturación en estado RUNNING importan con tráfico irregular.
+- **Correspondencias entre los productos de Novita AI y tareas habituales, de encaje fuerte a débil (evaluación de PromptQuorum).**
+- **Encaje fuerte:** prototipar una app con modelos open-weight usando un cliente compatible con OpenAI y facturación por token.
+- **Encaje fuerte:** ejecutar código generado por un modelo en entornos aislados de Agent Sandbox, facturados por segundo.
+- **Buen encaje:** pipelines RAG en LlamaIndex con la clase documentada `NovitaAI`. El registro de cambios de Novita indica que el modelo de embeddings BGE-M3 (listado a $0,01 por 1M de tokens) se retira el 31 de diciembre de 2026 sin sustituto, así que elige otro modelo de embeddings.
+- **Encaje débil:** entrenamientos largos que necesitan una tarifa horaria fija publicada; confirma primero la tarifa de GPU actual o consulta la [explicación de vLLM](/es/power-local-llm/vllm-explained) para opciones de servicio autoalojado.
+- **Encaje pobre:** cargas que exigen pago con criptomonedas, dinero prepagado recuperable o ninguna retención de datos en modelos de terceros.
+- **Datos de la documentación, el registro de cambios y los términos de Novita AI, leídos el 23 de diciembre de 2026 y citados tal como figuran. PromptQuorum no los probó ni los verificó de forma independiente.**
+- **Modelo de facturación:** dólares estadounidenses, pago por uso. La API de modelos se factura por token, los endpoints por segundo de GPU y los sandboxes por segundo de CPU y memoria.
+- **Pagos:** todos los pagos los procesa Stripe; se aceptan tarjetas y la FAQ dice: «Cryptocurrency payments are not supported.» (no se admiten pagos con criptomonedas).
+- **Reembolsos:** la FAQ dice «Refunds are generally not available» (los reembolsos no suelen estar disponibles). Los términos (sección 8) dicen: «All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.» Pueden aplicarse 
+- **Tratamiento de datos:** los términos (sección 10.2) dicen que, por defecto, Novita no usa el Content para entrenar sus propios modelos, y describen una política «Zero Data Retention» que se aplica solo a los «Novita-Hosted Models», no a las «Third-Party APIs». La sección 6.4 dice que los proveedor
+- **Aviso de seguridad:** la entrada del registro de cambios de Novita del 8 de diciembre de 2026 informa de que un investigador independiente dijo que una clave de AWS de prueba incrustada en una solicitud GLM-5 enviada a través de Novita AI el 6 de octubre de 2026 fue accedida después por un tercero
+- **Retiradas:** el registro lista un modelo que se retira el 22 de diciembre de 2026 y la serie Kimi K2 más otros diez modelos antiguos el 31 de diciembre de 2026, casi siempre con un sustituto indicado. La página de precios aún listaba algunos al leerla.
+- **Límites de uso:** según la doc, las cuentas se sitúan en niveles de T1 a T5 según las recargas mensuales de los últimos 3 meses naturales (T1 hasta $50, T5 desde $10.000 en al menos un mes). Los valores numéricos de los límites no se podían leer, así que no se citan.
+- **Empresa:** los términos no nombran ninguna entidad legal ni dirección e indican la ley de Delaware, con tribunales en Wilmington (Delaware). La política de privacidad da una dirección de correo de soporte; PromptQuorum no pudo identificar la empresa operadora a partir de las páginas leídas.
+- **Saldo de la cuenta:** según la doc de sandboxes, un saldo vencido impide crear sandboxes nuevos y termina los que están en marcha. Los vales de crédito de registro pueden revocarse por actividad de registro sospechosa.
+- **Un catálogo amplio de API con tarifas públicas de sandbox; las lagunas están en las tarifas de GPU, los reembolsos y el tratamiento de datos con terceros.**
+- Mismas tarifas de lista que Together AI y Fireworks en tres modelos leídos
+- API compatible con OpenAI e integración documentada con LlamaIndex
+- Tarifas públicas de sandbox por segundo, con base de cálculo comprobable
+- Registro de cambios con avisos fechados de retirada y de seguridad
+- Tarifas por GPU de los endpoints ilegibles en las páginas encontradas
+- Tarifas no reembolsables, con excepciones listadas
+- Sin pagos con criptomonedas
+- La cero retención de datos solo cubre los modelos alojados por Novita
+- Aviso de seguridad con investigación en curso; los términos no nombran ninguna entidad legal
+- **Empieza con una recarga pequeña y la API de modelos, y añade endpoints o sandboxes cuando hayas leído las tarifas actuales.** Los enlaces llevan a las páginas oficiales de Novita AI.
+- Elige un modelo en la Model Library, copia su nombre y comprueba que no esté en la lista de retiradas.
+- Haz una recarga pequeña con Stripe (más de $10 en una recarga manual) y lanza una llamada de prueba.
+- Para Dedicated Endpoints, lee la tarifa actual de tu GPU exacta y ajusta Min Replicas y el retardo de reducción antes de desplegar.
+- **La alternativa adecuada depende de si quieres una API, un pod alquilado o tu propio hardware.**
+- **Pods alquilados con tarifas publicadas →** [reseña de Runpod](/es/power-local-llm/runpod-review).
+- **Marketplace de GPU entre particulares →** [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).
+- **Otras APIs alojadas →** [Together AI](https://www.together.ai/) y [Fireworks](https://fireworks.ai/); consulta también las [mejores pasarelas de API de LLM](/es/local-llms/best-llm-api-gateway-2026) para enrutar entre proveedores.
+- **API o local →** [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis).
+- **Fine-tuning en GPUs alquiladas →** [mejores frameworks de fine-tuning de LLM](/es/local-llms/best-llm-fine-tuning-framework-2026).
+- **Ejecútalo tú primero →** [cómo instalar Ollama](/es/local-llms/how-to-install-ollama), y compara con la [calculadora de comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) o con los [precios de Runpod y Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing).
+- **Esta reseña no es una prueba práctica: PromptQuorum no ejecutó cargas de trabajo en Novita AI.** Se basa en páginas oficiales y documentación leídas el 23 de diciembre de 2026, más una fuente independiente de latencia.
+- **Oficial, leído el 23 de diciembre de 2026:** [página de precios](https://novita.ai/pricing), [FAQ de facturación](https://docs.novita.ai/es/guides/faq), [guía de LlamaIndex](https://docs.novita.ai/es/guides/llamaindex), la doc sobre Dedicated Endpoints, precios de sandbox, facturación de LLM, lími
+- **No verificado:** tarifas por hora de cada GPU, si las instancias de GPU y las GPUs Serverless siguen ofreciéndose, valores numéricos de los límites, disponibilidad y la retención real de datos. Las antiguas páginas de producto de GPU y Serverless mostraban «Page not found».
+- **Fuentes de terceros:** [Artificial Analysis](https://artificialanalysis.ai/es/providers/novita) para la latencia y las páginas de precios de Together AI y Fireworks para la comparación, todas leídas el mismo día.
+- **Evaluación de PromptQuorum:** la puntuación, los niveles de encaje y las recomendaciones son juicio editorial sobre esas fuentes.
+- **Idioma de la doc:** el menú de la doc de Novita ofrece inglés, español, portugués (Brasil), francés, alemán, neerlandés y japonés. Esta reseña leyó las páginas en inglés; hay una versión de la doc [en español](https://docs.novita.ai/es/guides/introduction).
+- ¿Qué es Novita AI y quién está detrás?
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma para desarrolladores con APIs de modelos por token, Dedicated Endpoints y Agent Sandbox. Sus términos no nombran ninguna entidad legal ni dirección, e indican la ley de Delaware; por eso PromptQuorum no pudo i
+- En la página oficial de precios leída el 23 de diciembre de 2026, GLM 5.3 Flash cuesta $0,15 por 1M de tokens de entrada y $0,5 por 1M de tokens de salida, DeepSeek V4.1 Flash $0,3 / $1,2 y Kimi K3.1 Pro $2 / $10. Los precios cambian, así que confírmalos en la página actual.
+- ¿Qué velocidad y latencia tiene la API de Novita AI?
+- Novita no publica una tabla de latencia. Su consola muestra tu propio tiempo hasta el primer token (P50 / P95) y la latencia de extremo a extremo de los últimos 14 días. El sitio independiente Artificial Analysis, leído el 23 de diciembre de 2026, indicaba 1,58 segundos hasta el primer token de resp
+- ¿Qué límites de uso tiene Novita AI?
+- Según la doc de Novita, los límites dependen de un nivel de T1 a T5, fijado por las recargas mensuales de los últimos 3 meses naturales. Los valores numéricos no se podían leer cuando PromptQuorum consultó la página, así que no se citan. La consola muestra los recuentos de 429, y las respuestas 429 
+- ¿Cómo se facturan los Dedicated Endpoints de Novita AI?
+- Según la doc, la facturación es número de GPU x segundos en ejecución x precio unitario. Empieza tras la asignación de la GPU durante DEPLOYING y se detiene en SLEEPING o TERMINATED; un despliegue en estado RUNNING se factura aunque no haya solicitudes. El scale-to-zero necesita Min Replicas en 0 y 
+- ¿Cómo se factura Agent Sandbox de Novita AI?
+- La doc de precios de sandbox de Novita indica $0,0000098 por vCPU-segundo y $0,0000032 por GiB-segundo, de modo que un sandbox de 2 vCPU y 4 GiB cuesta $0,11664 por hora (aritmética de PromptQuorum). El disco es gratuito por ahora dentro de una cuota compartida de 60 GiB; los sandboxes en pausa o de
+- ¿Novita AI sigue ofreciendo instancias de GPU y GPUs Serverless?
+- PromptQuorum no pudo confirmarlo. La página de precios actual de Novita muestra las pestañas Serverless (APIs de modelos), Dedicated y Agent Sandbox, las antiguas /gpus y /serverless mostraban «Page not found», y un documento de precios de instancias de GPU sigue en línea. Pregunta al soporte de Nov
+- ¿Novita AI funciona con LlamaIndex?
+- Sí, según la guía oficial: copia un nombre de modelo de la Model Library, crea una clave de API en los ajustes de la plataforma, instala LlamaIndex y usa la clase NovitaAI. El paquete llama-index-llms-novita estaba en la versión 0.5.0 en PyPI, subido el 14 de noviembre de 2026.
+- ¿Puedo pagar Novita AI con criptomonedas y las tarifas son reembolsables?
+- La FAQ de facturación dice que no se admiten pagos con criptomonedas; los pagos pasan por Stripe. Los términos dicen «All fees are non-refundable», con excepciones que pueden aplicarse ante una interrupción verificada del servicio atribuible a Novita AI, errores de facturación o cuando lo exija la l
+- ¿Novita AI es más barato que Together AI y Fireworks?
+- No en los tres modelos que PromptQuorum comparó. Las páginas leídas el 23 de diciembre de 2026 listan GLM 5.3 Flash, Kimi K3.1 Pro y DeepSeek V4.1 Flash a las mismas tarifas en los tres proveedores. Esto compara solo precios de lista, no velocidad ni calidad.
+- ¿Mis datos son privados en Novita AI y hay avisos de seguridad abiertos?
+- Según los términos de Novita, por defecto no usa el Content para entrenar sus propios modelos y aplica la cero retención de datos solo a los modelos alojados por Novita; los proveedores de modelos de terceros pueden registrar y usar las entradas según sus propios términos. El registro de cambios del
+- [Mejores proveedores de GPU en la nube (2026)](/es/power-local-llm/best-cloud-gpu-providers): la guía a la que pertenece esta reseña
+- [Reseña de Runpod (2026)](/es/power-local-llm/runpod-review): pods alquilados y serverless
+- [Reseña de Vast.ai (2026)](/es/power-local-llm/vast-ai-review): marketplace de GPU
+- [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour): compara tarifas por hora
+- [LLM locales frente a APIs en la nube](/es/local-llms/local-llms-vs-cloud-apis): cuándo gana una API
+- [Mejores pasarelas de API de LLM (2026)](/es/local-llms/best-llm-api-gateway-2026): enruta entre proveedores
+- Reseña de Novita AI (2026): precios, API de modelos y latencia
+- Según sus propias páginas (leídas el 23 de diciembre de 2026), Novita AI es una plataforma de pago por uso con una API de modelos por token, Dedicated Endpoints y Agent Sandbox. GLM 5.3 Flash figura a $0,15 por 1M de tokens de entrada y $0,5 por 1M de tokens de salida. Según Novita, las tarifas no s
+- API de modelos, Dedicated Endpoints y Agent Sandbox
+- Plataforma de pago por uso con un catálogo de API de modelos por token, Dedicated Endpoints facturados por segundo de GPU y Agent Sandbox facturado por segundo.
+- Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ
+- Novita AIレビュー2026：料金・API・レイテンシ
+- Novita AIは従量課金のプラットフォームです。公式ページによると（2026年12月23日に読み取った内容）、1つのアカウントで3つの製品が使えます。トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxです。このレビューでは、[Novita AI公式の料金ページ](https://novita.ai/pricing)、課金・レート制限・変更履歴のドキュメント、利用規約を読み、独立したレイテンシの情報源を加えて、モデルAPIの料金をTogether AIおよびFireworksと比較
+- Novita AIレビュー2026：トークン単価のモデルAPI、エンドポイントとサンドボックスの課金、レイテンシのデータ、Together AIとFireworksとの比較。実機テストなし。
+- Novita AI（2026）：料金ページではGLM 5.3 Flashが入力100万トークンあたり0.15ドル、出力0.5ドル。エンドポイント、サンドボックスの課金、レイテンシ、返金、Together AIとFireworksとの比較。
+- ホスト型モデルAPI、Dedicated Endpoints、コードサンドボックスのどれを選ぶか検討している開発者
+- **[公式の料金ページ](https://novita.ai/pricing)によると（2026年12月23日に読み取った内容）、Novita AIのモデルAPIではGLM 5.3 Flashが入力100万トークンあたり0.15ドル、出力0.5ドルです。** PromptQuorumはこのサービスをテストしていません。規約では料金は返金不可とされ、例外が定められています。
+- Novita AI自身のページによると（2026年12月23日に読み取った内容）、トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxを持つ開発者向けプラットフォームで、請求はStripe経由の米ドルです。ハードウェアを運用せずに、OpenAI互換APIの背後でオープンウェイトのモデルを使いたいチームに向いています。
+- モデルAPI：GLM 5.3 Flashは入力・出力100万トークンあたり0.15ドル／0.5ドル（2026年12月23日に読み取った内容）
+- Dedicated Endpoints：GPU秒単位。RUNNING状態ではリクエストがなくても課金（Novitaのドキュメント）
+- Agent Sandbox：vCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドル（Novitaのドキュメント）
+- 支払い：Stripe。「Cryptocurrency payments are not supported」（NovitaのFAQ）
+- 返金：規約は「All fees are non-refundable」とし、例外を定めています
+- モデルAPIをTogether AI・Fireworksと比較
+- Novita AIは、公式ページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを備えた従量課金のプラットフォームで、GLM 5.3 Flashは入力100万トークンあたり0.15ドルと掲載されています。
+- Novita AIは、窓口が3つあるAI計算のお店だと考えてください。1つ目の窓口では、完成済みモデルの回答を言葉の量に応じて買えます。2つ目では、モデル専用のグラフィックスカードを秒単位で借ります。3つ目では、あなたのコードに隔離された小さなコンピューターが秒単位で割り当てられます。多くの人に必要なのは1つ目だけです。
+- 簡易的な判断ガイドです。Novitaの公式ページ（2026年12月23日に読み取った内容）に基づくPromptQuorumの評価では、APIを最初に使いたいチームには向いていますが、返金可能な残高や公開されたGPU単価を登録前に求める方には向きません。
+- トークン単位で課金される、OpenAI互換APIの背後のオープンウェイトモデルが欲しい方
+- すでにLlamaIndexを使っていて、ドキュメント化されたNovita連携が欲しい方
+- CPUとメモリの秒単位で課金される、隔離されたコードサンドボックスが欲しい方
+- 自分のモデル用にDedicated Endpointが必要で、RUNNING状態のデプロイはリクエストがなくても課金されること（Novitaのドキュメントによる）を受け入れられる方
+- 暗号資産で支払う必要がある方（課金FAQでは非対応）
+- 返金可能なプリペイド残高が必要な方（規約は「All fees are non-refundable」とし、例外を定めています）
+- 機密データをサードパーティのモデルに送る必要がある方：Novitaによると、データ保持ゼロの方針はNovitaがホストするモデルにのみ適用されます
+- GPUの1時間あたりの最安値が必要な方：PromptQuorumはNovitaのGPU単価を読み取れなかったため、まず[Runpodレビュー](/ja/power-local-llm/runpod-review)でマーケットプレイスと比較してください
+- **Novita AIの公式ページとドキュメント（2026年12月23日に読み取った内容）に基づくPromptQuorumの評価です。実機での検証テストではありません。** スコアは、ホスト型のオープンモデルと専有キャパシティ（任意）を求める開発者への適合度を示します。
+- 読んだ3モデルでTogether AI・Fireworksと同額
+- APIキーとモデル名。LlamaIndexの手順あり
+- API、エンドポイント、サンドボックス。GPU単価は不明
+- 各スコアは公式ページから導いたPromptQuorumの評価であり（「このレビューの作り方」参照）、PromptQuorumがプラットフォーム上でワークロードを実行した結果ではありません。「総合」は編集上の重み付けで、算術平均ではありません。
+- NovitaのモデルAPI定価（入力・出力100万トークンあたり、2026年12月23日に読み取った内容）：GLM 5.3 Flashは0.15ドル／0.5ドル、DeepSeek V4.1 Flashは0.3ドル／1.2ドル、Kimi K3.1 Proは2ドル／10ドル
+- Novitaの料金ページとドキュメント（2026年12月23日に読み取った内容）にはモデルAPI、Dedicated Endpoints、Agent Sandboxが載っています。PromptQuorumはGPUインスタンスやServerless GPUの有効な製品ページを見つけられませんでした（旧ページ /gpus と /serverless は「Page not found」でした）
+- この3モデルでは、Together AIとFireworksも各社のページで同じ料金を掲載しています。割引ではなく同水準です
+- Agent SandboxはvCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドル。Dedicated EndpointsはGPU秒単位で、RUNNING状態ならリクエストがなくても課金されます（Novitaのドキュメント）
+- NovitaのFAQでは暗号資産は非対応とされ、規約では料金は返金不可（例外あり）とされています
+- Novitaの変更履歴には、2026年12月22日と31日のモデル提供終了と、調査が続いている2026年12月8日付のセキュリティ告知が載っています
+- **モデルAPIが目的なら、Novita AIは選択肢になります。トークン単位の料金で、OpenAI互換のインターフェースでオープンウェイトモデルを使えます。** 2026年12月23日に読み取った料金ページでは、GLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashの定価はNovita、Together AI、Fireworksで同じです。したがってNovitaを選ぶ理由は、定価の安さではなく、カタログ、ツール、課金ルールにあります。\n\n**本番データを送る前に、規約と変更履歴を読んでください。** Novitaの規約では、データ保持ゼロはNovi
+- **Novita AIの料金ページとドキュメント（2026年12月23日に読み取った内容）によると、1つのアカウントで3つの製品があります。トークン単位で課金されるモデルAPI、GPU秒単位で課金されるDedicated Endpoints、CPUとメモリの秒単位で課金されるAgent Sandboxです。**
+- **モデルAPI：** サーバーレスでトークン単位の課金、OpenAI互換です。PromptQuorumが読んだ時点で、公開のモデル一覧エンドポイントには43件が載っていました。埋め込みと検索のAPIはリクエスト単位の料金です。
+- **Dedicated Endpoints：** ドキュメントによると、課金はGPU数×稼働秒数×単価です。DEPLOYING中にGPUが割り当てられてから始まり、SLEEPINGまたはTERMINATEDで止まります。ゼロへのスケールダウンにはMin Replicasを0にし、縮小までの遅延を300秒以上にする必要があります。コールドスタートは通常約5分で、作成後にGPUの種類は変更できません。ドキュメントにはvLLMとSGLangのエンジンが載っています。
+- **Agent Sandbox：** 1〜8 vCPU、1〜8 GiBメモリの隔離環境です。Novitaの変更履歴によると、2027年1月9日以降、新しいサンドボックスは安全なアクセスとプライベートなポートマッピングが既定になります。
+- **GPUインスタンス：** GPUインスタンスの料金ドキュメント（最終更新は2026年12月1日）はまだ公開されていますが、ドキュメントのナビゲーションにはありません。PromptQuorumは、GPUインスタンスやServerless GPUが今も販売されているかを確認できませんでした。
+- **LlamaIndex：** [公式のLlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)では、Model Libraryからモデル名をコピーし、プラットフォーム設定でAPIキーを作成して`NovitaAI`クラスを使います。`llama-index-llms-novita`パッケージはPyPIでバージョン0.5.0でした（2026年11月14日にアップロード）。
+- **バッチ推論：** 料金ページには、対応モデルの入力・出力トークンに導入期間の50%割引があると書かれています。
+- **モデルAPIの料金は公開されています。Dedicated EndpointsのGPUごとの時間単価は、見つかったページでは読み取れなかったため、ここでは記載しません。** 金額はすべて、[公式の料金ページ](https://novita.ai/pricing)（2026年12月23日に読み取った内容）の100万トークンあたりの米ドルです。同ページにはキャッシュ読み取りの料金も載っています。
+- **トークンの計算例（定価からPromptQuorumが計算）：** 入力1,000トークン、出力300トークンのリクエストを20,000件送ると、入力2,000万トークン、出力600万トークンです。GLM 5.3 Flashなら3.00ドル＋3.00ドル＝6.00ドル、Kimi K3.1 Proなら40ドル＋60ドル＝100ドルです。キャッシュ割引とバッチ割引は含みません。
+- **Agent Sandbox（ドキュメント、2026年12月23日に読み取った内容）：** vCPU秒あたり0.0000098ドル（1時間0.03528ドル）、GiB秒あたり0.0000032ドル（1時間0.01152ドル）。2 vCPU・4 GiBのサンドボックスを600秒動かすと、600×（2×0.0000098＋4×0.0000032）＝0.01944ドル、1時間なら0.11664ドルです。ディスクは現在無料で、テンプレートとスナップショットは60 GiBの無料枠を共有し、超過分は1 GiBあたり1時間0.00009ドルです。
+- **Dedicated Endpoints：** RUNNING状態ではリクエストがなくてもGPU秒単位で課金されます。GPU単価はページ本文になく、ドキュメントは料金ページとコンソールを案内しているため、デプロイ前に使用するGPUの単価を確認してください。
+- **失敗したリクエスト（ドキュメント）：** HTTP 400、401、403、429、500、503、504は課金されません。499は実際に使われたトークン分が課金されます。
+- **古いGPUインスタンスのドキュメント：** コンテナディスクは最初の60 GBが無料、その後は1 GBあたり1日0.005ドル。ボリュームディスクは1 GBあたり1日0.005ドル、ネットワークボリュームは1 GBあたり1日0.002ドルです。GPUインスタンスが今も提供されているかは確認できませんでした。
+- **支払い：** Stripeで処理されます。支払いドキュメントによると、手動チャージは10ドルを超える必要があり、自動チャージの設定もあります。
+- 料金は頻繁に変わります。すべての数値は時点の記録として扱い、最新のページで確認してください。
+- モデルAPIをTogether AI・Fireworksと比較
+- **2026年12月23日に読み取った料金ページでは、Novita AI、Together AI、FireworksはGLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashで同じ料金を掲載しています。** この比較は定価のみで、PromptQuorumが測定していないレイテンシ、品質、制限は含みません。入力・出力100万トークンあたりの米ドルです。
+- 出典：[Novitaの料金ページ](https://novita.ai/pricing)、[Together AIの料金](https://www.together.ai/pricing)、[Fireworksの料金](https://fireworks.ai/pricing)のStandardティア。
+- FireworksはDeepSeek V4.1 Flash 1214を100万トークンあたり0.15ドル／0.60ドルで掲載しており、Novitaは同じ1214を0.3ドル／1.2ドルで掲載しています。PromptQuorumは両者が同一ビルドかを確認しておらず、Together AIの該当行は判読が曖昧だったため省いています。
+- GPT OSS 120Bは、PromptQuorumが読んだ時点でNovitaの料金ページに載っていませんでした。Fireworksは0.15ドル／0.60ドルで掲載しています。
+- 料金とティアは変わるため、比較する前に各社の最新ページを確認してください。
+- **Novitaはレイテンシの表を公開しておらず、自分の数値はコンソールで確認できます。独立したサイトが25のNovitaモデルを追跡しています。** ローカルAIを使う方にとって、Novitaは手元のカードに収まらないモデルを動かす手段になります。PromptQuorumの[DeepSeek-R1蒸留モデルのVRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)では、Q4_K_Mで32B蒸留が約20.5 GB、70Bが約44 GBとされており、大きなモデルがAPIに回ることが多い理由です。
+- **自分のレイテンシ：** NovitaのLLM Metricsドキュメント（最終更新は2026年11月27日）によると、コンソールには直近14日間の毎分リクエスト数とトークン数、429の件数、最初のトークンまでの時間P50／P95（ストリーミングのみ）、エンドツーエンドのレイテンシP50／P99、トークンスループットが表示されます。
+- **独立した数値：** [Artificial Analysis](https://artificialanalysis.ai/ja/providers/novita)は25のNovitaモデルを追跡し、直近5日間のエンドポイント実行を平均しています。PromptQuorumが2026年12月23日に読んだ時点で、最初の回答トークンまでの時間が最も短かったのはGLM-5.1（推論なし）の1.58秒で、多くの推論モデルは25〜65秒でした。これは第三者の数値でPromptQuorumの測定ではなく、地域や負荷によって異なります。
+- **モデルが手元のカードに収まる場合：** ローカルで動かしてください。[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)を参照してください。
+- **収まらない場合：** Podを時間単位で借りる代わりに、モデルAPIでトークン単位で呼び出します。
+- **独自の重み：** Dedicated Endpointで動かせますが、通常約5分のコールドスタートとRUNNING状態の課金は、負荷が不規則な場合に効いてきます。
+- **Novita AIの製品と代表的な用途の対応を、適合度の高い順に示します（PromptQuorumの評価）。**
+- **高い適合：** OpenAI互換クライアントとトークン課金で、オープンウェイトモデルを使ったアプリを試作する。
+- **高い適合：** モデルが生成したコードを、秒単位課金の隔離されたAgent Sandbox環境で実行する。
+- **良い適合：** ドキュメント化された`NovitaAI`クラスを使ったLlamaIndexのRAGパイプライン。Novitaの変更履歴では、埋め込みモデルBGE-M3（100万トークンあたり0.01ドルで掲載）が2026年12月31日に代替なしで提供終了と記載されているため、別の埋め込みモデルを選んでください。
+- **やや弱い適合：** 公開された固定の時間単価が必要な長時間の学習。先に最新のGPU単価を確認するか、セルフホスト型の選択肢について[vLLMの解説](/ja/power-local-llm/vllm-explained)を参照してください。
+- **不向き：** 暗号資産での支払い、返金可能なプリペイド、サードパーティモデルでのデータ保持ゼロが必要なワークロード。
+- **Novita AIのドキュメント、変更履歴、規約（2026年12月23日に読み取った内容）にある事実を、記載どおりに引用しています。PromptQuorumは独自にテストや検証をしていません。**
+- **課金モデル：** 米ドル、従量課金。モデルAPIはトークン単位、エンドポイントはGPU秒単位、サンドボックスはCPUとメモリの秒単位です。
+- **支払い：** すべてStripeで処理されます。カードに対応し、FAQには「Cryptocurrency payments are not supported.」（暗号資産での支払いは非対応）とあります。
+- **返金：** FAQには「Refunds are generally not available」（返金は原則できません）とあります。規約（第8条）は「All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.」としています。Novita AIに起因すると確認されたサービス停止や技術的障害、重複または誤った請求を伴う課金エラー、適用法令で求められる場合には例外が適用されることがあり
+- **データの扱い：** 規約（第10.2条）によると、Novitaは既定ではContentを自社モデルの学習に使わず、「Zero Data Retention」方針は「Novita-Hosted Models」にのみ適用され、「Third-Party APIs」には適用されません。第6.4条によると、サードパーティのモデル提供者は、各社の規約に従って入出力をログ化、保持、レビュー、学習を含めて利用することがあります。プライバシーポリシー（2026年5月13日付）は、顧客に代わって処理する顧客コンテンツには適用されないとしています。
+- **セキュリティ告知：** Novitaの2026年12月8日付の変更履歴は、2026年10月6日にNovita AI経由で送られたGLM-5リクエストに埋め込まれたテスト用AWSキーが、その後第三者にアクセスされたと独立の研究者が述べたと伝えています。Novitaはアクセス制御の強化、内部認証情報のローテーション、リクエスト処理経路の確認を行ったとし、「Our investigation is ongoing」と記し、最近のリクエストに含めた認証情報のローテーションを推奨しています。
+- **提供終了：** 変更履歴には、2026年12月22日に終了するモデルが1つと、2026年12月31日に終了するKimi K2シリーズおよび旧モデル10件が載っており、多くは後継モデルが示されています。読んだ時点で、料金ページにはその一部がまだ載っていました。
+- **レート制限：** ドキュメントによると、アカウントは直近3暦月の月間チャージ額に応じてT1〜T5に分かれます（T1は50ドル以下、T5は少なくとも1か月に10,000ドル以上）。具体的な制限値は読み取れなかったため、記載しません。
+- **運営会社：** 規約には法人名も住所もなく、デラウェア州法とデラウェア州ウィルミントンの裁判所が定められています。プライバシーポリシーにはサポートのメールアドレスがあります。PromptQuorumは、読んだページから運営会社を特定できませんでした。
+- **アカウント残高：** サンドボックスのドキュメントによると、残高が延滞すると新しいサンドボックスを開始できず、実行中のものも終了します。登録の不審な動きがあると、サインアップ用のクレジットバウチャーが取り消されることがあります。
+- **幅広いAPIカタログと公開されたサンドボックス料金が強みで、弱点はGPU単価、返金、サードパーティでのデータの扱いです。**
+- 読んだ3モデルでTogether AI・Fireworksと同じ定価
+- OpenAI互換APIと、ドキュメント化されたLlamaIndex連携
+- 計算の根拠が確認できる、秒単位のサンドボックス料金の公開
+- 提供終了とセキュリティの告知が日付付きで載る変更履歴
+- エンドポイントのGPUごとの単価が、見つかったページでは読み取れない
+- データ保持ゼロはNovitaがホストするモデルのみ
+- **最初は少額のチャージとモデルAPIから始め、最新の単価を確認してからエンドポイントやサンドボックスを追加してください。** リンクはNovita AIの公式ページです。
+- Model Libraryでモデルを選んでモデル名をコピーし、提供終了リストにないか確認します。
+- Stripeで少額をチャージし（手動チャージは10ドル超）、テスト呼び出しを実行します。
+- Dedicated Endpointsでは、使用するGPUの最新単価を確認し、デプロイ前にMin Replicasと縮小までの遅延を設定します。
+- **適した代替は、APIがほしいのか、借りたPodか、自前のハードウェアかによって変わります。**
+- **料金が公開されたレンタルPod →** [Runpodレビュー](/ja/power-local-llm/runpod-review)。
+- **ピアツーピアのGPUマーケットプレイス →** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。
+- **ほかのホスト型API →** [Together AI](https://www.together.ai/)と[Fireworks](https://fireworks.ai/)。プロバイダー間でルーティングするなら[おすすめLLM APIゲートウェイ](/ja/local-llms/best-llm-api-gateway-2026)も参照してください。
+- **APIかローカルか →** [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)。
+- **レンタルGPUでのファインチューニング →** [おすすめLLMファインチューニングフレームワーク](/ja/local-llms/best-llm-fine-tuning-framework-2026)。
+- **まず自分で動かす →** [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)。[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)や、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)も検討してください。
+- **このレビューは実機テストではありません。PromptQuorumはNovita AI上でワークロードを実行していません。** 2026年12月23日に読み取った公式ページとドキュメントに、独立したレイテンシの情報源1つを加えて作成しています。
+- **公式（2026年12月23日に読み取った内容）：** [料金ページ](https://novita.ai/pricing)、[課金FAQ](https://docs.novita.ai/ja/guides/faq)、[LlamaIndexガイド](https://docs.novita.ai/ja/guides/llamaindex)、Dedicated Endpoints・サンドボックス料金・LLM課金・レート制限・メトリクス・バッチ推論・変更履歴のドキュメント、[利用規約](https://novita.ai/legal/terms-of-service)、[プライバシーポリシー](h
+- **未確認：** GPUごとの時間単価、GPUインスタンスとServerless GPUが今も提供されているか、具体的なレート制限値、稼働率、実際のデータ保持。旧GPU・Serverlessの製品ページは「Page not found」でした。
+- **第三者：** レイテンシは[Artificial Analysis](https://artificialanalysis.ai/ja/providers/novita)、比較にはTogether AIとFireworksの料金ページ。いずれも同日に読み取りました。
+- **PromptQuorumの評価：** スコアカード、適合度、おすすめは、これらの情報源に基づく編集上の判断です。
+- **日本語ドキュメント：** Novitaのドキュメントのメニューには英語、スペイン語、ポルトガル語（ブラジル）、フランス語、ドイツ語、オランダ語、日本語があります。このレビューでは英語のページを読みましたが、[日本語版のドキュメント](https://docs.novita.ai/ja/guides/introduction)も公開されています。
+- Novita AIとは何で、運営しているのは誰ですか？
+- Novita AI自身のページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを持つ開発者向けプラットフォームです。規約には法人名も住所もなくデラウェア州法が定められているため、PromptQuorumは読んだページから運営会社を特定できませんでした。
+- 2026年12月23日に読み取った公式の料金ページでは、GLM 5.3 Flashは入力100万トークンあたり0.15ドル、出力100万トークンあたり0.5ドル、DeepSeek V4.1 Flashは0.3ドル／1.2ドル、Kimi K3.1 Proは2ドル／10ドルです。料金は変わるため、最新のページで確認してください。
+- Novita AIのAPIはどのくらい速く、レイテンシはどうですか？
+- Novitaはレイテンシの表を公開していません。コンソールには直近14日間の最初のトークンまでの時間（P50／P95）とエンドツーエンドのレイテンシが表示されます。独立サイトのArtificial Analysisは、2026年12月23日に読んだ時点で、GLM-5.1（推論なし）の最初の回答トークンまで1.58秒、多くの推論モデルで25〜65秒としていました。これは第三者の平均値で、PromptQuorumの測定ではありません。
+- Novita AIのレート制限はどうなっていますか？
+- Novitaのドキュメントによると、制限は直近3暦月の月間チャージ額で決まるT1〜T5のティアによって変わります。PromptQuorumがページを読んだ時点では具体的な数値を読み取れなかったため、記載していません。コンソールには429の件数が表示され、429の応答は課金されません。
+- Novita AIのDedicated Endpointsはどう課金されますか？
+- ドキュメントによると、課金はGPU数×稼働秒数×単価です。DEPLOYING中にGPUが割り当てられてから始まり、SLEEPINGまたはTERMINATEDで止まります。RUNNING状態のデプロイはリクエストがなくても課金されます。ゼロへのスケールダウンにはMin Replicasを0にし、300秒以上の遅延が必要で、コールドスタートは通常約5分です。
+- Novita AIのAgent Sandboxはどう課金されますか？
+- Novitaのサンドボックス料金ドキュメントはvCPU秒あたり0.0000098ドル、GiB秒あたり0.0000032ドルとしており、2 vCPU・4 GiBのサンドボックスは1時間0.11664ドルになります（PromptQuorumの計算）。ディスクは現在、60 GiBの共有枠内で無料です。一時停止または停止したサンドボックスでは、CPUとメモリの課金が止まります。
+- Novita AIは今もGPUインスタンスとServerless GPUを提供していますか？
+- PromptQuorumは確認できませんでした。Novitaの現在の料金ページにはServerless（モデルAPI）、Dedicated、Agent Sandboxのタブがあり、旧ページ /gpus と /serverless は「Page not found」で、GPUインスタンスの料金ドキュメントは公開されたままです。どちらの製品でも、計画に組み込む前にNovitaのサポートへ確認してください。
+- 公式ガイドによると使えます。Model Libraryからモデル名をコピーし、プラットフォーム設定でAPIキーを作成し、LlamaIndexをインストールして`NovitaAI`クラスを使います。`llama-index-llms-novita`パッケージはPyPIでバージョン0.5.0で、2026年11月14日にアップロードされています。
+- Novita AIは暗号資産で支払えますか？料金は返金されますか？
+- 課金FAQでは、暗号資産での支払いは非対応とされています。支払いはStripeで処理されます。規約は「All fees are non-refundable」としつつ、Novita AIに起因すると確認されたサービス停止、課金エラー、法令上の要請などで例外が適用されることがあり、30日以内にサポートへ申請するとしています。
+- PromptQuorumが比較した3モデルでは、安くはありません。2026年12月23日に読み取ったページでは、GLM 5.3 Flash、Kimi K3.1 Pro、DeepSeek V4.1 Flashは3社で同じ料金でした。これは定価の比較のみで、速度や品質は含みません。
+- Novita AIでデータは非公開に保たれますか？未解決のセキュリティ告知はありますか？
+- Novitaの規約によると、既定ではContentを自社モデルの学習に使わず、データ保持ゼロの方針はNovitaがホストするモデルにのみ適用されます。サードパーティのモデル提供者は、各社の規約に従って入力をログ化し利用することがあります。2026年12月8日付の変更履歴にはセキュリティ告知があり、調査が続いているとされています。
+- [おすすめクラウドGPUプロバイダー（2026）](/ja/power-local-llm/best-cloud-gpu-providers)：このレビューが属する総合ガイド
+- [Runpodレビュー（2026）](/ja/power-local-llm/runpod-review)：レンタルPodとServerless
+- [ローカルLLMとクラウドAPIの比較](/ja/local-llms/local-llms-vs-cloud-apis)：APIが有利になる場面
+- [おすすめLLM APIゲートウェイ（2026）](/ja/local-llms/best-llm-api-gateway-2026)：プロバイダー間のルーティング
+- [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)：カードの選び方
+- Novita AIレビュー（2026）：料金、モデルAPI、レイテンシ
+- Novita AIは、公式ページによると（2026年12月23日に読み取った内容）、トークン単位のモデルAPI、Dedicated Endpoints、Agent Sandboxを備えた従量課金のプラットフォームです。GLM 5.3 Flashは入力100万トークンあたり0.15ドル、出力0.5ドルと掲載されています。Novitaによると料金は返金不可（例外あり）です。PromptQuorumの評価は総合7.5/10で、公式ページとドキュメントに基づくものであり、実機テストではありません。
+- モデルAPI、Dedicated Endpoints、Agent Sandbox
+- トークン単位のモデルAPIカタログ、GPU秒単位で課金されるDedicated Endpoints、秒単位で課金されるAgent Sandboxを備えた従量課金のプラットフォーム。
+- Novita AI 点评（2026）：价格、模型 API 与延迟
+- Novita AI 点评 2026：价格、API 与延迟
+- Novita AI 是一个按量付费的平台。根据其自身页面（读取于 2026年12月23日），一个账户下现有三类产品：按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox。本点评读取了 [Novita AI 官方定价页](https://novita.ai/pricing)、其计费、速率限制和变更日志文档以及服务条款，加入一个独立的延迟数据来源，并把模型 API 费率与 Together AI 和 Fireworks 作了对比。PromptQuorum 没有测试该服务。出租 Pod 的服务商见
+- Novita AI 点评 2026：按 token 计价的模型 API、端点与沙盒计费、延迟数据，并与 Together AI 和 Fireworks 对比。未经实测。
+- Novita AI（2026）：定价页显示 GLM 5.3 Flash 每 100 万 token 输入 $0.15、输出 $0.5。端点、沙盒计费、延迟、退款，以及与 Together AI 和 Fireworks 的对比。
+- 在托管模型 API、Dedicated Endpoints 和代码沙盒之间做选择的开发者
+- **根据[官方定价页](https://novita.ai/pricing)（读取于 2026年12月23日），Novita AI 的模型 API 把 GLM 5.3 Flash 标为每 100 万 token 输入 $0.15、输出 $0.5。** PromptQuorum 没有测试该服务。其条款称费用不可退还，另有例外。
+- 根据 Novita AI 自身页面（读取于 2026年12月23日），它是一个开发者平台，提供按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox，均通过 Stripe 以美元结算。它适合想在 OpenAI 兼容 API 后使用开放权重模型、又不想自己运维硬件的团队。其计费 FAQ 称不支持加密货币，条款称费用不可退还（有例外）。PromptQuorum 在找到的页面上读不到各 GPU 的每小时价格，也没有测试该服务。
+- 模型 API：GLM 5.3 Flash 每 100 万 token 输入 / 输出 $0.15 / $0.5（读取于 2026年12月23日）
+- Dedicated Endpoints：按 GPU 秒计费，RUNNING 状态即使无请求也计费（Novita 文档）
+- Agent Sandbox：每 vCPU 秒 $0.0000098，每 GiB 秒 $0.0000032（Novita 文档）
+- 支付：Stripe；“Cryptocurrency payments are not supported”（Novita FAQ）
+- 退款：条款称 “All fees are non-refundable”，另列有例外
+- 模型 API 对比 Together AI 与 Fireworks
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个按量付费的平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox，GLM 5.3 Flash 的输入价标为每 100 万 token $0.15。
+- 可以把 Novita AI 想成一家有三个柜台的 AI 算力商店。第一个柜台按字数卖现成模型的回答。第二个柜台按秒为一个模型租一张专用显卡。第三个柜台按秒给你的代码一台隔离的小电脑。多数人只需要第一个柜台。
+- 快速决策指南。PromptQuorum 根据 Novita 自身页面（读取于 2026年12月23日）的评估：适合优先使用 API 的团队，不太适合注册前就需要可退款余额或公开的每 GPU 价格的人。
+- 你想在 OpenAI 兼容 API 后使用按 token 计费的开放权重模型
+- 你已在用 LlamaIndex，并想要有文档的 Novita 集成
+- 你需要为自己的模型部署 Dedicated Endpoint，并接受 RUNNING 状态的部署即使没有请求也会计费（据 Novita 文档）
+- 你需要可退款的预付余额（条款称 “All fees are non-refundable”，另列有例外）
+- 你需要向第三方模型发送敏感数据：据 Novita 称，其零数据保留政策只适用于 Novita 托管的模型
+- 你需要最便宜的纯 GPU 小时价：PromptQuorum 读不到 Novita 的 GPU 价格，请先在 [Runpod 点评](/zh/power-local-llm/runpod-review)里比较市场型服务
+- **PromptQuorum 的评估，基于 Novita AI 官方页面和文档（读取于 2026年12月23日）。这不是实测的实验室测试。** 评分反映对想要托管开放模型加可选专用容量的开发者的适配度。
+- 所读 3 个模型与 Together AI、Fireworks 同价
+- API 密钥加模型名；有 LlamaIndex 步骤
+- 每项评分都是 PromptQuorum 基于官方页面（见“本点评如何完成”）作出的评估，而非 PromptQuorum 在该平台上运行工作负载的结果。“总体”是编辑权重，不是算术平均。
+- Novita 的定价页和文档（读取于 2026年12月23日）列出模型 API、Dedicated Endpoints 和 Agent Sandbox；PromptQuorum 未找到有效的 GPU 实例或 Serverless GPU 产品页（旧的 /gpus 和 /serverless 页面显示 “Page not found”）
+- 模型 API 标价（每 100 万 token 输入 / 输出）：GLM 5.3 Flash $0.15 / $0.5，DeepSeek V4.1 Flash $0.3 / $1.2，Kimi K3.1 Pro $2 / $10
+- 这三个模型在 Together AI 和 Fireworks 自己的页面上标价相同：持平，而非折扣
+- Agent Sandbox 每 vCPU 秒 $0.0000098、每 GiB 秒 $0.0000032；Dedicated Endpoints 按 GPU 秒计费，RUNNING 状态即使无请求也计费（Novita 文档）
+- Novita 的 FAQ 称不支持加密货币；其条款称费用不可退还，另列有例外
+- Novita 的变更日志列出 2026年12月22日和31日的模型下线，以及 2026年12月8日的安全公告（调查仍在进行）
+- **如果你想要的是模型 API，可以考虑 Novita AI：按 token 计价的开放权重模型，接口兼容 OpenAI。** 在读取于 2026年12月23日的定价页上，GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 在 Novita、Together AI 和 Fireworks 的标价相同，因此选择 Novita 的理由在于模型目录、工具和计费规则，而不是更低的标价。\n\n**发送生产数据前，请先阅读条款和变更日志。** Novita 的条款把零数据保留只用于 Novita 托管的模型，其变更日志预告了 2026年12月31日的模型下
+- **根据 Novita AI 的定价页和文档（读取于 2026年12月23日），一个账户有三类产品：按 token 计费的模型 API、按 GPU 秒计费的 Dedicated Endpoints，以及按 CPU 和内存秒计费的 Agent Sandbox。**
+- **模型 API：** 无服务器、按 token 计费、兼容 OpenAI。PromptQuorum 读取时，公开的模型端点列出 43 项；嵌入和搜索 API 按请求计价。
+- **Dedicated Endpoints：** 据文档，计费为 GPU 数量 x 运行秒数 x 单价。从 DEPLOYING 期间分配到 GPU 后开始，到 SLEEPING 或 TERMINATED 时停止。缩容到零需要把 Min Replicas 设为 0，且缩容延迟至少 300 秒；冷启动通常约 5 分钟，创建后不能更换 GPU 类型。文档提到 vLLM 和 SGLang 引擎。
+- **Agent Sandbox：** 隔离环境，1 至 8 个 vCPU 和 1 至 8 GiB 内存。据 Novita 的变更日志，自 2027年1月9日起，新沙盒默认使用安全访问和私有端口映射。
+- **GPU 实例：** 一份 GPU 实例定价文档（最后修改于 2026年12月1日）仍在线，但不在文档导航中。PromptQuorum 无法确认 GPU 实例或 Serverless GPU 是否仍在销售。
+- **LlamaIndex：** [官方 LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)要求从 Model Library 复制模型名，在平台设置中创建 API 密钥，并使用 `NovitaAI` 类；`llama-index-llms-novita` 包在 PyPI 上为 0.5.0 版（上传于 2026年11月14日）。
+- **批量推理：** 定价页描述了对受支持模型的输入和输出 token 的 50% 入门折扣。
+- **模型 API 费率是公开的；Dedicated Endpoints 各 GPU 的每小时价格在找到的页面上读不到，因此这里不引用。** 所有金额均为 [官方定价页](https://novita.ai/pricing)上每 100 万 token 的美元价（读取于 2026年12月23日）。该页还列出缓存读取价格。
+- **token 计算示例（PromptQuorum 按标价计算）：** 20,000 次请求，每次 1,000 个输入 token 和 300 个输出 token，共 2,000 万输入 token 和 600 万输出 token。用 GLM 5.3 Flash 是 $3.00 + $3.00 = $6.00；用 Kimi K3.1 Pro 是 $40 + $60 = $100。不含缓存和批量折扣。
+- **Agent Sandbox（文档，读取于 2026年12月23日）：** 每 vCPU 秒 $0.0000098（每小时 $0.03528），每 GiB 秒 $0.0000032（每小时 $0.01152）。一个 2 vCPU、4 GiB 的沙盒运行 600 秒为 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944，即每小时 $0.11664。磁盘目前免费；模板和快照共享 60 GiB 免费额度，超出后每 GiB 每小时 $0.00009。
+- **Dedicated Endpoints：** RUNNING 状态下按 GPU 秒计费，即使没有请求。GPU 价格不在页面文本中；文档指向定价页和控制台，所以部署前请读取你所用 GPU 的实际价格。
+- **失败请求（文档）：** HTTP 400、401、403、429、500、503 和 504 响应不计费；499 按实际使用的 token 计费。
+- **较早的 GPU 实例文档：** 容器磁盘前 60 GB 免费，之后每 GB 每天 $0.005；卷磁盘每 GB 每天 $0.005；网络卷每 GB 每天 $0.002。是否仍提供 GPU 实例未能确认。
+- **支付：** 由 Stripe 处理；据支付文档，手动充值须大于 $10，另有自动充值选项。
+- 价格经常变化：请把每个数字当作快照，并在最新页面上确认。
+- 模型 API 对比 Together AI 与 Fireworks
+- **在读取于 2026年12月23日的定价页上，Novita AI、Together AI 和 Fireworks 对 GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 标价相同。** 对比只涵盖标价，不含 PromptQuorum 未测量的延迟、质量或限制。单位为每 100 万输入 / 输出 token 的美元价。
+- 来源：[Novita 定价页](https://novita.ai/pricing)、[Together AI 定价](https://www.together.ai/pricing)和 [Fireworks 定价](https://fireworks.ai/pricing)的 Standard 档。
+- Fireworks 把 DeepSeek V4.1 Flash 1214 版标为每 100 万 token $0.15 / $0.60，而 Novita 把其 1214 版标为 $0.3 / $1.2。PromptQuorum 未核实两个版本是否相同，且 Together AI 对应行含义不清，故未列出。
+- PromptQuorum 读取时，GPT OSS 120B 不在 Novita 的定价页上；Fireworks 将其标为 $0.15 / $0.60。
+- **Novita 不公布延迟表；其控制台会显示你自己的数据，另有一个独立网站追踪 25 个 Novita 模型。** 对本地 AI 用户来说，Novita 是运行放不进自己显卡的模型的一种方式。PromptQuorum 的 [DeepSeek-R1 蒸馏模型显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)在 Q4_K_M 下把 32B 蒸馏版定为约 20.5 GB、70B 约 44 GB，所以大模型常转向 API。
+- **你自己的延迟：** 据 Novita 的 LLM Metrics 文档（最后修改于 2026年11月27日），控制台显示最近 14 天的每分钟请求数和 token 数、429 次数、首 token 时间 P50 / P95（仅流式）、端到端延迟 P50 / P99 和 token 吞吐量。
+- **独立数据：** [Artificial Analysis](https://artificialanalysis.ai/zh/providers/novita) 追踪 25 个 Novita 模型，并对最近 5 天的端点运行取平均。PromptQuorum 于 2026年12月23日读取时，其中首个回答 token 用时最短的是 GLM-5.1（非推理）的 1.58 秒，许多推理模型需要 25 至 65 秒。这些是第三方数据，不是 PromptQuorum 的测量，你的地区和负载会有不同。
+- **模型能放进你的显卡：** 在本地运行；见[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)。
+- **模型放不下：** 通过模型 API 按 token 调用，而不是按小时租 Pod。
+- **自定义权重：** Dedicated Endpoint 可以运行，但通常约 5 分钟的冷启动和 RUNNING 状态的计费，对不均匀流量影响较大。
+- **Novita AI 各产品与常见任务的匹配，从适配度高到低（PromptQuorum 评估）。**
+- **高度适配：** 用兼容 OpenAI 的客户端和按 token 计费，针对开放权重模型做应用原型。
+- **高度适配：** 在按秒计费的隔离 Agent Sandbox 环境中运行模型生成的代码。
+- **适配良好：** 在 LlamaIndex 中用有文档的 `NovitaAI` 类搭建 RAG 流水线。Novita 的变更日志称嵌入模型 BGE-M3（标价每 100 万 token $0.01）将于 2026年12月31日下线且无替代，请另选嵌入模型。
+- **适配较弱：** 需要公开固定小时价的长时间训练；请先确认最新的 GPU 价格，或参阅 [vLLM 讲解](/zh/power-local-llm/vllm-explained)了解自托管服务选项。
+- **适配较差：** 需要加密货币支付、可收回的预付资金，或在第三方模型上零数据保留的工作负载。
+- **以下是 Novita AI 文档、变更日志和条款中的事实（读取于 2026年12月23日），按原文引述。PromptQuorum 没有独立测试或核实。**
+- **计费模式：** 美元，按量付费。模型 API 按 token 计费，端点按 GPU 秒，沙盒按 CPU 和内存秒。
+- **支付：** 所有支付由 Stripe 处理；接受银行卡，FAQ 称 “Cryptocurrency payments are not supported.”（不支持加密货币支付）。
+- **退款：** FAQ 称 “Refunds are generally not available”（一般不提供退款）。条款（第 8 条）称：“All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.” 对于可归因于 Novita AI 并经核实的服务中断或技术故障、导致重复或错误扣费的计费错误，或适用法律要求的情形，可能有例外；须在 30 天内向支持团队申请。
+- **数据处理：** 条款（第 10.2 条）称 Novita 默认不使用 Content 训练自己的模型，并描述了仅适用于 “Novita-Hosted Models” 而不适用于 “Third-Party APIs” 的 “Zero Data Retention” 政策。第 6.4 条称第三方模型提供方可按自己的条款记录、保留、审阅或使用输入和输出，包括用于训练。隐私政策（日期为 2026年5月13日）称其不适用于代客户处理的客户内容。
+- **安全公告：** Novita 2026年12月8日的变更日志条目称，一名独立研究人员表示，2026年10月6日经 Novita AI 发送的一次 GLM-5 请求中嵌入的测试用 AWS 密钥后来被第三方访问。Novita 称已加强访问控制、轮换内部凭据并审查请求处理路径，写明 “Our investigation is ongoing”，并建议轮换近期请求中包含的凭据。
+- **下线：** 变更日志列出一个于 2026年12月22日下线的模型，以及 Kimi K2 系列和另外十个旧模型于 2026年12月31日下线，多数注明了替代模型。读取时，定价页仍列有其中一些。
+- **速率限制：** 据文档，账户按最近 3 个自然月的每月充值额分为 T1 至 T5（T1 至多 $50，T5 为至少一个月达到 $10,000 以上）。具体限制数值读不到，因此不引用。
+- **公司：** 条款没有写明法律实体或地址，只写明适用特拉华州法律、管辖法院在特拉华州威尔明顿。隐私政策给出一个支持邮箱；PromptQuorum 无法从读取的页面确定运营公司。
+- **账户余额：** 据沙盒文档，余额逾期会导致无法启动新沙盒，并终止运行中的沙盒。注册可疑活动时，注册赠金券可能被撤销。
+- **API 目录广，沙盒价格公开；不足在于 GPU 价格、退款和第三方数据处理。**
+- 所读三个模型的标价与 Together AI 和 Fireworks 相同
+- 兼容 OpenAI 的 API 和有文档的 LlamaIndex 集成
+- **先小额充值并从模型 API 开始，读过最新价格后再添加端点或沙盒。** 链接指向 Novita AI 的官方页面。
+- 在 Model Library 中选择模型并复制模型名，确认它不在下线名单上。
+- 通过 Stripe 小额充值（手动充值须大于 $10），并运行一次测试调用。
+- 使用 Dedicated Endpoints 时，先读取你所用 GPU 的最新价格，并在部署前设置 Min Replicas 和缩容延迟。
+- **合适的替代方案取决于你要的是 API、租用的 Pod，还是自己的硬件。**
+- **价格公开的租用 Pod →** [Runpod 点评](/zh/power-local-llm/runpod-review)。
+- **点对点 GPU 市场 →** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- **API 还是本地 →** [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)。
+- **先自己运行 →** [如何安装 Ollama](/zh/local-llms/how-to-install-ollama)，并权衡[购买与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，或对比 [Runpod 与 Vast.ai 的价格](/zh/prompt-bites/runpod-vs-vastai-pricing)。
+- **本点评不是实测：PromptQuorum 没有在 Novita AI 上运行工作负载。** 它基于读取于 2026年12月23日的官方页面和文档，外加一个独立的延迟数据来源。
+- **官方（读取于 2026年12月23日）：** [定价页](https://novita.ai/pricing)、[计费 FAQ](https://docs.novita.ai/guides/faq)、[LlamaIndex 指南](https://docs.novita.ai/guides/llamaindex)，以及关于 Dedicated Endpoints、沙盒定价、LLM 计费、速率限制、指标、批量推理和变更日志的文档，还有[服务条款](https://novita.ai/legal/terms-of-service)和[隐私政策](https://novita.ai/legal/
+- **未核实：** 各 GPU 的每小时价格、GPU 实例和 Serverless GPU 是否仍在提供、具体速率限制数值、可用性以及实际的数据保留。旧的 GPU 和 Serverless 产品页显示 “Page not found”。
+- **第三方：** 延迟来自 [Artificial Analysis](https://artificialanalysis.ai/zh/providers/novita)，对比来自 Together AI 和 Fireworks 的定价页，均在同一天读取。
+- **PromptQuorum 评估：** 评分卡、适配度评级和建议，是基于这些来源的编辑判断。
+- **文档语言：** Novita 文档菜单列有英语、西班牙语、葡萄牙语（巴西）、法语、德语、荷兰语和日语，没有中文。本点评读取的是英文页面。
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个开发者平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox。其条款没有写明法律实体或地址，只写明适用特拉华州法律，因此 PromptQuorum 无法从读取的页面确定运营公司。
+- 在读取于 2026年12月23日的官方定价页上，GLM 5.3 Flash 每 100 万输入 token $0.15、每 100 万输出 token $0.5，DeepSeek V4.1 Flash 为 $0.3 / $1.2，Kimi K3.1 Pro 为 $2 / $10。价格会变化，请在最新页面上确认。
+- Novita AI 的 API 有多快，延迟如何？
+- Novita 不公布延迟表。其控制台会显示你自己最近 14 天的首 token 时间（P50 / P95）和端到端延迟。独立网站 Artificial Analysis 在 2026年12月23日读取时，显示 GLM-5.1（非推理）首个回答 token 用时 1.58 秒，许多推理模型为 25 至 65 秒；这些是第三方平均值，不是 PromptQuorum 的测量。
+- 据 Novita 文档，限制取决于 T1 至 T5 的档位，由最近 3 个自然月的每月充值额决定。PromptQuorum 读取页面时读不到具体数值，因此不引用。控制台会显示 429 次数，429 响应不计费。
+- Novita AI 的 Dedicated Endpoints 如何计费？
+- 据文档，计费为 GPU 数量 x 运行秒数 x 单价。从 DEPLOYING 期间分配到 GPU 后开始，到 SLEEPING 或 TERMINATED 时停止；RUNNING 状态的部署即使没有请求也计费。缩容到零需要 Min Replicas 为 0 且延迟至少 300 秒；冷启动通常约 5 分钟。
+- Novita AI 的 Agent Sandbox 如何计费？
+- Novita 的沙盒定价文档给出每 vCPU 秒 $0.0000098 和每 GiB 秒 $0.0000032，因此 2 vCPU、4 GiB 的沙盒每小时 $0.11664（PromptQuorum 计算）。磁盘目前在共享的 60 GiB 额度内免费；暂停或停止的沙盒不再计 CPU 和内存费用。
+- Novita AI 现在还提供 GPU 实例和 Serverless GPU 吗？
+- PromptQuorum 无法确认。Novita 当前定价页有 Serverless（模型 API）、Dedicated 和 Agent Sandbox 标签，旧的 /gpus 和 /serverless 页面显示 “Page not found”，而一份 GPU 实例定价文档仍在线。围绕这两类产品做规划前，请先询问 Novita 支持团队。
+- Novita AI 能和 LlamaIndex 一起用吗？
+- 能，据官方指南：从 Model Library 复制模型名，在平台设置中创建 API 密钥，安装 LlamaIndex 并使用 NovitaAI 类。llama-index-llms-novita 包在 PyPI 上为 0.5.0 版，上传于 2026年11月14日。
+- 可以用加密货币支付 Novita AI 吗？费用能退吗？
+- 计费 FAQ 称不支持加密货币支付；支付通过 Stripe 处理。条款称 “All fees are non-refundable”，对于可归因于 Novita AI 并经核实的服务中断、计费错误或法律要求，可能有例外，须在 30 天内向支持团队申请。
+- 在 PromptQuorum 对比的这三个模型上并不便宜。读取于 2026年12月23日的页面显示，GLM 5.3 Flash、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 在三家的标价相同。这只比较标价，不含速度或质量。
+- 我的数据在 Novita AI 上是私密的吗？有未解决的安全公告吗？
+- 据 Novita 的条款，默认不使用 Content 训练自己的模型，零数据保留只适用于 Novita 托管的模型；第三方模型提供方可按自己的条款记录和使用输入。2026年12月8日的变更日志含有一则安全公告，并称调查仍在进行。
+- [最佳云 GPU 服务商（2026）](/zh/power-local-llm/best-cloud-gpu-providers)：本点评所属的总览
+- [Runpod 点评（2026）](/zh/power-local-llm/runpod-review)：租用 Pod 与 Serverless
+- [Vast.ai 点评（2026）](/zh/power-local-llm/vast-ai-review)：GPU 市场
+- [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)：比较小时价
+- [本地 LLM 与云 API 对比](/zh/local-llms/local-llms-vs-cloud-apis)：API 何时更有优势
+- [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)：为显卡选型
+- Novita AI 点评（2026）：价格、模型 API 与延迟
+- 根据其自身页面（读取于 2026年12月23日），Novita AI 是一个按量付费的平台，提供按 token 计费的模型 API、Dedicated Endpoints 和 Agent Sandbox。GLM 5.3 Flash 标价为每 100 万输入 token $0.15、输出 $0.5。据 Novita 称，费用不可退还，另列有例外。PromptQuorum 的评估总体给出 7.5/10，基于官方页面和文档，而非实测。
+- 模型 API、Dedicated Endpoints 与 Agent Sandbox
+- 按量付费的平台，提供按 token 计费的模型 API 目录、按 GPU 秒计费的 Dedicated Endpoints 和按秒计费的 Agent Sandbox。
+- Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간
+- Novita AI 리뷰 2026: 가격과 API, 지연 시간
+- Novita AI는 사용한 만큼 내는 종량제 플랫폼입니다. Novita 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 하나의 계정에서 세 가지 제품을 제공합니다. 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox입니다. 이 리뷰는 [Novita AI 공식 가격 페이지](https://novita.ai/pricing), 과금·사용량 제한·변경 이력 문서와 이용약관을 읽고, 독립적인 지연 시간 출처를 더해, 모델
+- Novita AI 리뷰 2026: 토큰 단위 모델 API 요금, 엔드포인트·샌드박스 과금, 지연 시간 데이터, Together AI·Fireworks와의 비교. 직접 테스트하지 않았습니다.
+- Novita AI(2026): 가격 페이지에서 GLM 5.3 Flash는 100만 토큰당 입력 $0.15, 출력 $0.5로 표시됩니다. 엔드포인트, 샌드박스 과금, 지연 시간, 환불, Together AI·Fireworks 비교.
+- 호스팅 모델 API, Dedicated Endpoints, 코드 샌드박스 중에서 고르는 개발자
+- **[공식 가격 페이지](https://novita.ai/pricing)에 따르면(2026년 12월 23일에 읽은 내용) Novita AI의 모델 API에서 GLM 5.3 Flash는 100만 토큰당 입력 $0.15, 출력 $0.5입니다.** PromptQuorum은 이 서비스를 테스트하지 않았습니다. 약관은 요금이 환불되지 않는다고 하며 예외를 정해 둡니다.
+- Novita AI는 무엇이고 누구에게 맞나요?
+- Novita AI 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox를 갖춘 개발자 플랫폼이며, 결제는 Stripe를 통한 미국 달러입니다. 하드웨어를 직접 운영하지 않고 OpenAI 호환 API 뒤에서 오픈 웨이트 모델을 쓰려는 팀에 맞습니다. 과금 FAQ는 암호화폐를 지원하지 않는다고 하고, 약관은 요금이 환불되지 않는다고 하되 예외를 둡니다. PromptQuo
+- 모델 API: GLM 5.3 Flash는 100만 입력/출력 토큰당 $0.15 / $0.5(2026년 12월 23일에 읽은 내용)
+- Dedicated Endpoints: GPU 초 단위. RUNNING 상태에서는 요청이 없어도 과금(Novita 문서)
+- Agent Sandbox: vCPU 초당 $0.0000098, GiB 초당 $0.0000032(Novita 문서)
+- 결제: Stripe. "Cryptocurrency payments are not supported"(Novita FAQ)
+- 환불: 약관은 "All fees are non-refundable"이라 하며 예외를 둡니다
+- 모델 API와 Together AI·Fireworks 비교
+- Novita AI는 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 종량제 플랫폼이며, GLM 5.3 Flash는 100만 입력 토큰당 $0.15로 표시됩니다.
+- Novita AI를 창구가 세 개인 AI 컴퓨팅 가게라고 생각해 보세요. 첫 번째 창구에서는 완성된 모델의 답변을 말의 양만큼 삽니다. 두 번째 창구에서는 모델 전용 그래픽카드를 초 단위로 빌립니다. 세 번째 창구에서는 코드에 격리된 작은 컴퓨터를 초 단위로 내줍니다. 대부분의 사람에게는 첫 번째 창구만 필요합니다.
+- 빠른 판단 가이드입니다. Novita 자체 페이지(2026년 12월 23일에 읽은 내용)를 바탕으로 한 PromptQuorum의 평가는, API를 먼저 쓰려는 팀에는 잘 맞고 가입 전에 환불 가능한 잔액이나 공개된 GPU별 요금이 필요한 분에게는 덜 맞는다는 것입니다.
+- 토큰 단위로 과금되는 OpenAI 호환 API 뒤의 오픈 웨이트 모델을 원하는 경우
+- 이미 LlamaIndex를 쓰고 있고 문서화된 Novita 연동을 원하는 경우
+- CPU와 메모리 초 단위로 과금되는 격리된 코드 샌드박스를 원하는 경우
+- 자체 모델용 Dedicated Endpoint가 필요하고, RUNNING 상태의 배포는 요청이 없어도 과금된다는 점(Novita 문서 기준)을 받아들이는 경우
+- **Novita AI를 피해야 하는 경우:**
+- 암호화폐로 결제해야 하는 경우(과금 FAQ는 지원하지 않는다고 함)
+- 환불 가능한 선불 잔액이 필요한 경우(약관은 "All fees are non-refundable"이라 하며 예외를 둠)
+- 민감한 데이터를 서드파티 모델에 보내야 하는 경우: Novita에 따르면 데이터 보존 제로 정책은 Novita가 호스팅하는 모델에만 적용됩니다
+- 가장 저렴한 순수 GPU 시간당 요금이 필요한 경우: PromptQuorum은 Novita의 GPU 요금을 읽지 못했으므로 먼저 [Runpod 리뷰](/ko/power-local-llm/runpod-review)에서 마켓플레이스를 비교하세요
+- **Novita AI의 공식 페이지와 문서(2026년 12월 23일에 읽은 내용)를 바탕으로 한 PromptQuorum의 평가입니다. 직접 해 본 실험실 테스트가 아닙니다.** 점수는 호스팅된 오픈 모델과 선택적 전용 용량을 원하는 개발자에 대한 적합도를 반영합니다.
+- 읽은 3개 모델은 Together AI·Fireworks와 동일
+- API 키와 모델 이름. LlamaIndex 절차 있음
+- API, 엔드포인트, 샌드박스. GPU 요금은 읽지 못함
+- 각 점수는 공식 페이지에서 도출한 PromptQuorum의 평가이며("이 리뷰를 만든 방법" 참조), PromptQuorum이 플랫폼에서 워크로드를 실행한 결과가 아닙니다. "종합"은 편집상의 가중치이며 산술 평균이 아닙니다.
+- Novita의 가격 페이지와 문서(2026년 12월 23일에 읽은 내용)에는 모델 API, Dedicated Endpoints, Agent Sandbox가 나옵니다. PromptQuorum은 GPU 인스턴스나 Serverless GPU의 유효한 제품 페이지를 찾지 못했습니다(예전 /gpus, /serverless 페이지는 "Page not found"였습니다)
+- 모델 API 정가(100만 입력/출력 토큰당): GLM 5.3 Flash $0.15 / $0.5, DeepSeek V4.1 Flash $0.3 / $1.2, Kimi K3.1 Pro $2 / $10
+- 이 세 모델은 Together AI와 Fireworks도 각자의 페이지에서 같은 요금으로 표시합니다. 할인이 아니라 동일한 수준입니다
+- Agent Sandbox는 vCPU 초당 $0.0000098, GiB 초당 $0.0000032입니다. Dedicated Endpoints는 GPU 초 단위로 과금되며 RUNNING 상태에서는 요청이 없어도 과금됩니다(Novita 문서)
+- Novita의 FAQ는 암호화폐를 지원하지 않는다고 하고, 약관은 요금이 환불되지 않는다고 하되 예외를 둡니다
+- Novita의 변경 이력에는 2026년 12월 22일과 31일의 모델 종료, 그리고 조사가 계속되고 있는 2026년 12월 8일자 보안 공지가 있습니다
+- **모델 API가 목적이라면 Novita AI를 고려할 만합니다. 토큰 단위 요금으로 OpenAI 호환 인터페이스 뒤의 오픈 웨이트 모델을 쓸 수 있습니다.** 2026년 12월 23일에 읽은 가격 페이지에서 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash의 정가는 Novita, Together AI, Fireworks에서 같습니다. 따라서 Novita를 고를 이유는 더 낮은 정가가 아니라 모델 카탈로그, 도구, 과금 규칙에 있습니다.\n\n**운영 데이터를 보내기 전에 약관과 변경 이력을 
+- **Novita AI의 가격 페이지와 문서(2026년 12월 23일에 읽은 내용)에 따르면 하나의 계정에서 세 가지 제품을 제공합니다. 토큰 단위로 과금되는 모델 API, GPU 초 단위로 과금되는 Dedicated Endpoints, CPU와 메모리 초 단위로 과금되는 Agent Sandbox입니다.**
+- **모델 API:** 서버리스이며 토큰 단위 과금이고 OpenAI와 호환됩니다. PromptQuorum이 읽은 시점에 공개 모델 엔드포인트에는 43개 항목이 있었고, 임베딩과 검색 API는 요청 단위로 요금이 매겨집니다.
+- **Dedicated Endpoints:** 문서에 따르면 과금은 GPU 수 x 실행 초 x 단가입니다. DEPLOYING 중 GPU가 할당된 뒤 시작되어 SLEEPING 또는 TERMINATED에서 멈춥니다. 0으로 축소하려면 Min Replicas를 0으로 하고 축소 지연을 300초 이상으로 해야 하며, 콜드 스타트는 보통 약 5분이고 생성 후에는 GPU 종류를 바꿀 수 없습니다. 문서에는 vLLM과 SGLang 엔진이 언급됩니다.
+- **Agent Sandbox:** vCPU 1~8개와 메모리 1~8 GiB의 격리 환경입니다. Novita의 변경 이력에 따르면 2027년 1월 9일부터 새 샌드박스는 기본으로 보안 접속과 비공개 포트 매핑을 사용합니다.
+- **GPU 인스턴스:** GPU 인스턴스 요금 문서(최종 수정 2026년 12월 1일)는 아직 온라인에 있지만 문서 탐색 메뉴에는 없습니다. PromptQuorum은 GPU 인스턴스나 Serverless GPU가 지금도 판매되는지 확인하지 못했습니다.
+- **LlamaIndex:** [공식 LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex)는 Model Library에서 모델 이름을 복사하고, 플랫폼 설정에서 API 키를 만든 뒤 `NovitaAI` 클래스를 사용하도록 안내합니다. `llama-index-llms-novita` 패키지는 PyPI에서 0.5.0 버전이었습니다(2026년 11월 14일 업로드).
+- **배치 추론:** 가격 페이지는 지원되는 모델의 입력·출력 토큰에 대해 도입 기간 50% 할인이 있다고 설명합니다.
+- **모델 API 요금은 공개되어 있습니다. Dedicated Endpoints의 GPU별 시간당 요금은 찾은 페이지에서 읽지 못했으므로 여기에 적지 않습니다.** 모든 금액은 [공식 가격 페이지](https://novita.ai/pricing)(2026년 12월 23일에 읽은 내용)의 100만 토큰당 미국 달러입니다. 이 페이지에는 캐시 읽기 요금도 나옵니다.
+- **토큰 계산 예시(정가를 바탕으로 PromptQuorum이 계산):** 입력 1,000토큰, 출력 300토큰인 요청 20,000건은 입력 2,000만 토큰, 출력 600만 토큰입니다. GLM 5.3 Flash에서는 $3.00 + $3.00 = $6.00, Kimi K3.1 Pro에서는 $40 + $60 = $100입니다. 캐시 할인과 배치 할인은 포함하지 않았습니다.
+- **Agent Sandbox(문서, 2026년 12월 23일에 읽은 내용):** vCPU 초당 $0.0000098(시간당 $0.03528), GiB 초당 $0.0000032(시간당 $0.01152)입니다. 2 vCPU, 4 GiB 샌드박스를 600초 실행하면 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944, 시간당으로는 $0.11664입니다. 디스크는 현재 무료이며 템플릿과 스냅샷은 60 GiB 무료 용량을 함께 쓰고, 초과분은 GiB당 시간당 $0.00009입니다.
+- **Dedicated Endpoints:** RUNNING 상태에서는 요청이 없어도 GPU 초 단위로 과금됩니다. GPU 요금은 페이지 본문에 없고 문서는 가격 페이지와 콘솔을 안내하므로, 배포 전에 사용할 GPU의 요금을 확인하세요.
+- **실패한 요청(문서):** HTTP 400, 401, 403, 429, 500, 503, 504 응답은 과금되지 않고, 499는 실제 사용한 토큰만큼 과금됩니다.
+- **이전 GPU 인스턴스 문서:** 컨테이너 디스크는 처음 60 GB 무료, 이후 GB당 하루 $0.005이고, 볼륨 디스크는 GB당 하루 $0.005, 네트워크 볼륨은 GB당 하루 $0.002입니다. GPU 인스턴스가 아직 제공되는지는 확인하지 못했습니다.
+- **결제:** Stripe가 처리합니다. 결제 문서에 따르면 수동 충전은 $10를 넘어야 하며 자동 충전 옵션도 있습니다.
+- 가격은 자주 바뀝니다. 모든 숫자를 한 시점의 기록으로 보고 최신 페이지에서 확인하세요.
+- 모델 API와 Together AI·Fireworks 비교
+- **2026년 12월 23일에 읽은 가격 페이지에서 Novita AI, Together AI, Fireworks는 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash에 같은 요금을 표시합니다.** 이 비교는 정가만 다루며 PromptQuorum이 측정하지 않은 지연 시간, 품질, 제한은 포함하지 않습니다. 100만 입력/출력 토큰당 미국 달러입니다.
+- 출처: [Novita 가격 페이지](https://novita.ai/pricing), [Together AI 가격](https://www.together.ai/pricing), [Fireworks 가격](https://fireworks.ai/pricing)의 Standard 등급.
+- Fireworks는 DeepSeek V4.1 Flash 1214 빌드를 100만 토큰당 $0.15 / $0.60으로 표시하고, Novita는 자사 1214 빌드를 $0.3 / $1.2로 표시합니다. PromptQuorum은 두 빌드가 같은지 확인하지 않았고 Together AI의 해당 행은 해석이 모호해 제외했습니다.
+- GPT OSS 120B는 PromptQuorum이 읽은 시점에 Novita의 가격 페이지에 없었습니다. Fireworks는 $0.15 / $0.60으로 표시합니다.
+- 요금과 등급은 바뀌므로 비교하기 전에 각 업체의 최신 페이지를 확인하세요.
+- **Novita는 지연 시간 표를 공개하지 않으며, 콘솔에서 본인의 수치를 볼 수 있습니다. 독립 사이트 한 곳이 Novita 모델 25개를 추적합니다.** 로컬 AI를 쓰는 분에게 Novita는 내 카드에 들어가지 않는 모델을 실행하는 방법입니다. PromptQuorum의 [DeepSeek-R1 증류 모델 VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)는 Q4_K_M에서 32B 증류 모델을 약 20.5 GB, 70B를 약 44 GB로 보며, 그래서 큰 모델은 AP
+- **내 지연 시간:** Novita의 LLM Metrics 문서(최종 수정 2026년 11월 27일)에 따르면 콘솔에는 최근 14일의 분당 요청 수와 토큰 수, 429 횟수, 첫 토큰까지의 시간 P50 / P95(스트리밍만), 엔드투엔드 지연 시간 P50 / P99, 토큰 처리량이 표시됩니다.
+- **독립 수치:** [Artificial Analysis](https://artificialanalysis.ai/ko/providers/novita)는 Novita 모델 25개를 추적하며 최근 5일의 엔드포인트 실행을 평균합니다. PromptQuorum이 2026년 12월 23일에 읽은 시점에 첫 답변 토큰까지 가장 짧은 시간은 GLM-5.1(추론 없음)의 1.58초였고, 많은 추론 모델은 25~65초였습니다. 제3자의 수치이며 PromptQuorum의 측정이 아니고, 지역과 부하에 따라 달라집니다.
+- **모델이 내 카드에 들어가는 경우:** 로컬에서 실행하세요. [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참조하세요.
+- **들어가지 않는 경우:** Pod를 시간 단위로 빌리는 대신 모델 API로 토큰 단위로 호출하세요.
+- **자체 가중치:** Dedicated Endpoint로 실행할 수 있지만, 보통 약 5분인 콜드 스타트와 RUNNING 상태의 과금은 트래픽이 불규칙할 때 중요합니다.
+- **Novita AI 제품과 흔한 작업의 대응을, 적합도가 높은 순서로 정리했습니다(PromptQuorum의 평가).**
+- **적합도 높음:** OpenAI 호환 클라이언트와 토큰 과금으로 오픈 웨이트 모델 기반 앱을 시제품으로 만드는 경우.
+- **적합도 높음:** 모델이 생성한 코드를 초 단위로 과금되는 격리된 Agent Sandbox 환경에서 실행하는 경우.
+- **적합도 양호:** 문서화된 `NovitaAI` 클래스를 쓰는 LlamaIndex RAG 파이프라인. Novita의 변경 이력은 임베딩 모델 BGE-M3(100만 토큰당 $0.01로 표시)가 2026년 12월 31일에 대체 모델 없이 종료된다고 하므로 다른 임베딩 모델을 고르세요.
+- **적합도 낮음:** 공개된 고정 시간당 요금이 필요한 장시간 학습. 먼저 최신 GPU 요금을 확인하거나, 자체 호스팅 서빙 옵션은 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참조하세요.
+- **적합하지 않음:** 암호화폐 결제, 돌려받을 수 있는 선불금, 서드파티 모델에서의 데이터 보존 제로가 필요한 워크로드.
+- **Novita AI의 문서, 변경 이력, 약관(2026년 12월 23일에 읽은 내용)에 나온 사실을 표기된 그대로 인용했습니다. PromptQuorum이 직접 테스트하거나 독립적으로 검증한 것은 아닙니다.**
+- **과금 모델:** 미국 달러, 종량제. 모델 API는 토큰 단위, 엔드포인트는 GPU 초 단위, 샌드박스는 CPU와 메모리 초 단위입니다.
+- **결제:** 모든 결제는 Stripe가 처리합니다. 카드를 받으며 FAQ는 "Cryptocurrency payments are not supported."(암호화폐 결제는 지원하지 않음)라고 밝힙니다.
+- **환불:** FAQ는 "Refunds are generally not available"(환불은 일반적으로 불가)이라고 합니다. 약관(제8조)은 "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations."라고 합니다. Novita AI에 기인한 것으로 확인된 서비스 중단이나 기술적 장애, 중복 또는 잘못된 청구를 낳은 과금 오류, 관련 법령이 요
+- **데이터 처리:** 약관(제10.2조)은 Novita가 기본적으로 Content를 자체 모델 학습에 쓰지 않는다고 하며, "Zero Data Retention" 정책은 "Novita-Hosted Models"에만 적용되고 "Third-Party APIs"에는 적용되지 않는다고 설명합니다. 제6.4조는 서드파티 모델 제공자가 각자의 약관에 따라 입력과 출력을 기록, 보관, 검토하거나 학습을 포함해 사용할 수 있다고 합니다. 개인정보 처리방침(2026년 5월 13일자)은 고객을 대신해 처리하는 고객 콘텐츠에는 적용되지 않는다고 합니다
+- **보안 공지:** Novita의 2026년 12월 8일자 변경 이력 항목은, 독립 연구자가 2026년 10월 6일 Novita AI를 통해 보낸 GLM-5 요청에 포함된 테스트용 AWS 키가 이후 제3자에게 접근되었다고 말했다고 전합니다. Novita는 접근 통제를 강화하고 내부 자격 증명을 교체했으며 요청 처리 경로를 검토했다고 하고, "Our investigation is ongoing"이라고 적었으며, 최근 요청에 포함된 자격 증명을 교체하도록 권고합니다.
+- **종료:** 변경 이력에는 2026년 12월 22일에 종료되는 모델 1개와, 2026년 12월 31일에 종료되는 Kimi K2 시리즈 및 구형 모델 10개가 있으며 대부분 대체 모델이 명시됩니다. 읽은 시점에 가격 페이지에는 그중 일부가 아직 나와 있었습니다.
+- **사용량 제한:** 문서에 따르면 계정은 최근 3개 달력 월의 월별 충전액에 따라 T1~T5 등급으로 나뉩니다(T1은 $50 이하, T5는 적어도 한 달에 $10,000 이상). 구체적인 제한 수치는 읽지 못해 적지 않습니다.
+- **회사:** 약관에는 법인명도 주소도 없으며 델라웨어주 법과 델라웨어주 윌밍턴의 법원이 명시되어 있습니다. 개인정보 처리방침에는 지원용 이메일 주소가 있고, PromptQuorum은 읽은 페이지에서 운영 회사를 확인하지 못했습니다.
+- **계정 잔액:** 샌드박스 문서에 따르면 잔액이 연체되면 새 샌드박스를 시작할 수 없고 실행 중인 것도 종료됩니다. 가입 시 수상한 활동이 있으면 가입 크레딧 바우처가 취소될 수 있습니다.
+- **폭넓은 API 카탈로그와 공개된 샌드박스 요금이 강점이고, 약점은 GPU 요금, 환불, 서드파티 데이터 처리입니다.**
+- 읽은 3개 모델에서 Together AI·Fireworks와 같은 정가
+- OpenAI 호환 API와 문서화된 LlamaIndex 연동
+- 계산 근거를 확인할 수 있는 초 단위 샌드박스 요금 공개
+- 날짜가 적힌 종료·보안 공지가 있는 변경 이력
+- 엔드포인트의 GPU별 요금을 찾은 페이지에서 읽지 못함
+- 데이터 보존 제로는 Novita가 호스팅하는 모델에만 적용
+- **소액 충전과 모델 API로 시작하고, 최신 요금을 확인한 뒤에 엔드포인트나 샌드박스를 추가하세요.** 링크는 Novita AI의 공식 페이지로 연결됩니다.
+- Model Library에서 모델을 고르고 이름을 복사한 뒤, 종료 목록에 없는지 확인합니다.
+- Stripe로 소액을 충전하고(수동 충전은 $10 초과) 테스트 호출을 실행합니다.
+- Dedicated Endpoints는 사용할 GPU의 최신 요금을 확인하고, 배포 전에 Min Replicas와 축소 지연을 설정합니다.
+- **어떤 대안이 맞는지는 API를 원하는지, 빌린 Pod를 원하는지, 자체 하드웨어를 원하는지에 따라 달라집니다.**
+- **P2P GPU 마켓플레이스 →** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).
+- **다른 호스팅 API →** [Together AI](https://www.together.ai/)와 [Fireworks](https://fireworks.ai/). 업체 간 라우팅은 [최고의 LLM API 게이트웨이](/ko/local-llms/best-llm-api-gateway-2026)도 참조하세요.
+- **API와 로컬 중 선택 →** [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis).
+- **대여 GPU에서 파인튜닝 →** [최고의 LLM 파인튜닝 프레임워크](/ko/local-llms/best-llm-fine-tuning-framework-2026).
+- **먼저 직접 실행 →** [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama). [구매 대 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)나 [Runpod와 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)도 살펴보세요.
+- **이 리뷰는 직접 해 본 테스트가 아닙니다. PromptQuorum은 Novita AI에서 워크로드를 실행하지 않았습니다.** 2026년 12월 23일에 읽은 공식 페이지와 문서에, 독립적인 지연 시간 출처 하나를 더해 작성했습니다.
+- **공식(2026년 12월 23일에 읽은 내용):** [가격 페이지](https://novita.ai/pricing), [과금 FAQ](https://docs.novita.ai/guides/faq), [LlamaIndex 가이드](https://docs.novita.ai/guides/llamaindex), Dedicated Endpoints·샌드박스 요금·LLM 과금·사용량 제한·메트릭·배치 추론·변경 이력 문서, [이용약관](https://novita.ai/legal/terms-of-service), [개인정보 처리방침](http
+- **미확인:** GPU별 시간당 요금, GPU 인스턴스와 Serverless GPU가 지금도 제공되는지, 구체적인 사용량 제한 수치, 가동률, 실제 데이터 보존. 예전 GPU·Serverless 제품 페이지는 "Page not found"였습니다.
+- **제3자:** 지연 시간은 [Artificial Analysis](https://artificialanalysis.ai/ko/providers/novita), 비교에는 Together AI와 Fireworks의 가격 페이지를 사용했으며 모두 같은 날 읽었습니다.
+- **PromptQuorum의 평가:** 스코어카드, 적합도 등급, 권고는 이러한 출처에 기반한 편집상의 판단입니다.
+- **한국어 자료:** Novita의 [문서](https://docs.novita.ai/)에는 한국어 버전이 없었고 한국어 경로는 404를 반환했습니다. Novita 블로그에는 [한국어 버전](https://blogs.novita.ai/ko/)이 있으나 이 리뷰의 근거는 영어 공식 문서입니다. 한국어로 된 독립 리뷰는 찾지 못했습니다.
+- Novita AI는 무엇이고 어떤 회사가 운영하나요?
+- Novita AI 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 개발자 플랫폼입니다. 약관에는 법인명도 주소도 없고 델라웨어주 법이 명시되어 있어, PromptQuorum은 읽은 페이지에서 운영 회사를 확인하지 못했습니다.
+- 2026년 12월 23일에 읽은 공식 가격 페이지에서 GLM 5.3 Flash는 입력 100만 토큰당 $0.15, 출력 100만 토큰당 $0.5이고, DeepSeek V4.1 Flash는 $0.3 / $1.2, Kimi K3.1 Pro는 $2 / $10입니다. 가격은 바뀌므로 최신 페이지에서 확인하세요.
+- Novita AI API는 얼마나 빠르고 지연 시간은 어떤가요?
+- Novita는 지연 시간 표를 공개하지 않습니다. 콘솔에는 최근 14일의 첫 토큰까지의 시간(P50 / P95)과 엔드투엔드 지연 시간이 표시됩니다. 독립 사이트 Artificial Analysis는 2026년 12월 23일에 읽은 시점에 GLM-5.1(추론 없음)의 첫 답변 토큰까지 1.58초, 많은 추론 모델은 25~65초로 표시했습니다. 제3자의 평균값이며 PromptQuorum의 측정이 아닙니다.
+- Novita AI의 사용량 제한은 어떻게 되나요?
+- Novita 문서에 따르면 제한은 최근 3개 달력 월의 월별 충전액으로 정해지는 T1~T5 등급에 따라 달라집니다. PromptQuorum이 페이지를 읽은 시점에는 구체적인 수치를 읽지 못해 적지 않습니다. 콘솔에는 429 횟수가 표시되며 429 응답은 과금되지 않습니다.
+- Novita AI Dedicated Endpoints는 어떻게 과금되나요?
+- 문서에 따르면 과금은 GPU 수 x 실행 초 x 단가입니다. DEPLOYING 중 GPU가 할당된 뒤 시작되어 SLEEPING 또는 TERMINATED에서 멈추며, RUNNING 상태의 배포는 요청이 없어도 과금됩니다. 0으로 축소하려면 Min Replicas를 0으로 하고 300초 이상의 지연이 필요하며, 콜드 스타트는 보통 약 5분입니다.
+- Novita AI Agent Sandbox는 어떻게 과금되나요?
+- Novita의 샌드박스 요금 문서는 vCPU 초당 $0.0000098, GiB 초당 $0.0000032로 안내하므로 2 vCPU, 4 GiB 샌드박스는 시간당 $0.11664입니다(PromptQuorum의 계산). 디스크는 현재 공유 60 GiB 용량 안에서 무료이며, 일시 중지되거나 중지된 샌드박스는 CPU와 메모리 과금이 멈춥니다.
+- Novita AI는 지금도 GPU 인스턴스와 Serverless GPU를 제공하나요?
+- PromptQuorum은 확인하지 못했습니다. Novita의 현재 가격 페이지에는 Serverless(모델 API), Dedicated, Agent Sandbox 탭이 있고, 예전 /gpus와 /serverless 페이지는 "Page not found"였으며, GPU 인스턴스 요금 문서는 여전히 온라인에 있습니다. 두 제품 중 어느 쪽으로든 계획을 세우기 전에 Novita 지원팀에 문의하세요.
+- Novita AI는 LlamaIndex와 함께 쓸 수 있나요?
+- 공식 가이드에 따르면 가능합니다. Model Library에서 모델 이름을 복사하고, 플랫폼 설정에서 API 키를 만든 뒤, LlamaIndex를 설치하고 NovitaAI 클래스를 사용합니다. llama-index-llms-novita 패키지는 PyPI에서 0.5.0 버전이었고 2026년 11월 14일에 업로드되었습니다.
+- Novita AI에 암호화폐로 결제할 수 있나요? 요금은 환불되나요?
+- 과금 FAQ는 암호화폐 결제를 지원하지 않는다고 하며 결제는 Stripe를 통해 처리됩니다. 약관은 "All fees are non-refundable"이라 하되, Novita AI에 기인한 것으로 확인된 서비스 중단, 과금 오류, 법령상 요구가 있는 경우에는 예외가 적용될 수 있고 30일 이내에 지원팀에 요청한다고 합니다.
+- Novita AI는 Together AI나 Fireworks보다 저렴한가요?
+- PromptQuorum이 비교한 세 모델에서는 그렇지 않습니다. 2026년 12월 23일에 읽은 페이지에서 GLM 5.3 Flash, Kimi K3.1 Pro, DeepSeek V4.1 Flash는 세 업체 모두 같은 요금이었습니다. 정가만 비교한 것이며 속도나 품질은 포함하지 않습니다.
+- Novita AI에서 내 데이터는 비공개로 유지되나요? 해결되지 않은 보안 공지가 있나요?
+- Novita의 약관에 따르면 기본적으로 Content를 자체 모델 학습에 쓰지 않으며 데이터 보존 제로 정책은 Novita가 호스팅하는 모델에만 적용됩니다. 서드파티 모델 제공자는 각자의 약관에 따라 입력을 기록하고 사용할 수 있습니다. 2026년 12월 8일자 변경 이력에 보안 공지가 있으며 조사가 계속되고 있다고 밝힙니다.
+- [최고의 클라우드 GPU 제공업체(2026)](/ko/power-local-llm/best-cloud-gpu-providers): 이 리뷰가 속한 종합 가이드
+- [로컬 LLM과 클라우드 API 비교](/ko/local-llms/local-llms-vs-cloud-apis): API가 유리한 경우
+- [최고의 LLM API 게이트웨이(2026)](/ko/local-llms/best-llm-api-gateway-2026): 업체 간 라우팅
+- Novita AI 리뷰(2026): 가격, 모델 API, 지연 시간
+- Novita AI는 자체 페이지에 따르면(2026년 12월 23일에 읽은 내용) 토큰 단위 모델 API, Dedicated Endpoints, Agent Sandbox를 갖춘 종량제 플랫폼입니다. GLM 5.3 Flash는 100만 입력 토큰당 $0.15, 출력 토큰당 $0.5로 표시됩니다. Novita에 따르면 요금은 환불되지 않으며 예외가 있습니다. PromptQuorum의 평가는 종합 7.5/10이며 공식 페이지와 문서에 근거한 것이고 직접 테스트가 아닙니다.
+- 모델 API, Dedicated Endpoints, Agent Sandbox
+- 토큰 단위 모델 API 카탈로그, GPU 초 단위로 과금되는 Dedicated Endpoints, 초 단위로 과금되는 Agent Sandbox를 갖춘 종량제 플랫폼.
+- Resenha da Novita AI (2026): preços, API de modelos e latência
+- Resenha da Novita AI 2026: preços, API e latência
+- A Novita AI é uma plataforma de pagamento por uso. Segundo as próprias páginas dela (lidas em 23 de dezembro de 2026), ela reúne em uma só conta três produtos: APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox, cobrado por segundo de CPU e memória. E
+- Resenha da Novita AI 2026: preços da API de modelos por token, cobrança de endpoints e sandbox, dados de latência e comparação com Together AI e Fireworks.
+- Novita AI (2026): GLM 5.3 Flash consta a US$ 0,15 / US$ 0,5 por 1M de tokens na página de preços. Endpoints, cobrança do sandbox, latência, reembolsos e comparação com Together AI e Fireworks.
+- Desenvolvedores que escolhem entre uma API de modelos hospedada, Dedicated Endpoints e sandboxes de código
+- **Segundo a [página de preços](https://novita.ai/pricing), lida em 23 de dezembro de 2026, a Novita AI lista GLM 5.3 Flash a US$ 0,15 de entrada e US$ 0,5 de saída por 1M de tokens.** A PromptQuorum não testou. Segundo os termos, tarifas não são reembolsáveis, com exceções.
+- Segundo as páginas da Novita AI (lidas em 23 de dezembro de 2026), é uma plataforma para desenvolvedores com APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox, cobrado por segundo de CPU e memória, tudo em dólares americanos via Stripe. Serve para eq
+- GLM 5.3 Flash: US$ 0,15 / US$ 0,5 por 1M de tokens (lido em 23 de dezembro de 2026)
+- Dedicated Endpoints: por segundo de GPU, cobrados em estado RUNNING mesmo sem requisições (doc da Novita)
+- Agent Sandbox: US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo (doc da Novita)
+- Pagamentos: Stripe; «Cryptocurrency payments are not supported» (FAQ da Novita)
+- Reembolsos: os termos dizem «All fees are non-refundable», com exceções listadas
+- API de modelos frente a Together AI e Fireworks
+- Latência e adequação a LLMs locais
+- Como esta resenha foi feita
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma de pagamento por uso com API de modelos por token, Dedicated Endpoints e Agent Sandbox, com o GLM 5.3 Flash listado a US$ 0,15 por 1M de tokens de entrada.
+- Imagine a Novita AI como uma loja de computação de IA com três balcões. No primeiro você compra respostas de modelos prontos, por quantidade de palavras. No segundo você aluga para um modelo uma placa de vídeo própria, por segundo. No terceiro o seu código ganha um pequeno computador isolado, também
+- Guia rápido de decisão. Avaliação da PromptQuorum com base nas páginas da Novita (lidas em 23 de dezembro de 2026): serve bem para equipes que começam pela API e menos para quem precisa de saldo reembolsável ou de tarifas por GPU publicadas antes de se cadastrar.
+- Você quer modelos open-weight atrás de uma API compatível com a OpenAI, cobrada por token
+- Você quer sandboxes de código isolados, cobrados por segundo de CPU e memória
+- Você precisa de um Dedicated Endpoint para o seu próprio modelo e aceita que uma implantação em estado RUNNING seja cobrada mesmo sem requisições (segundo a doc da Novita)
+- Você precisa pagar em criptomoeda (o FAQ de cobrança diz que não é aceita)
+- Você precisa de saldo pré-pago reembolsável (os termos dizem «All fees are non-refundable», com exceções listadas)
+- Você teria de enviar dados sensíveis a modelos de terceiros: segundo a Novita, a política de retenção zero de dados vale só para os modelos hospedados por ela
+- Você precisa da hora de GPU mais barata: a PromptQuorum não conseguiu ler as tarifas de GPU da Novita, então compare antes um marketplace na [resenha da Runpod](/pt/power-local-llm/runpod-review)
+- **Avaliação da PromptQuorum, com base nas páginas oficiais e na documentação da Novita AI lidas em 23 de dezembro de 2026. Não é um teste prático de laboratório.** As pontuações refletem a adequação para desenvolvedores que querem modelos abertos hospedados e capacidade dedicada opcional.
+- Tarifas iguais às de Together AI e Fireworks (3 modelos)
+- Disponibilidade não verificada; só latência de terceiros
+- Chave de API e nome do modelo; guia do LlamaIndex
+- API, endpoints, sandbox; tarifas de GPU ilegíveis
+- Docs de cobrança, limites, descontinuações e mudanças
+- API sólida; leia antes termos e avisos
+- Cada pontuação é uma avaliação da PromptQuorum derivada de páginas oficiais (veja «Como esta resenha foi feita»), e não de cargas de trabalho executadas pela PromptQuorum na plataforma. «Geral» é uma ponderação editorial, não uma média aritmética.
+- API da Novita, 1M de tokens entrada / saída (lidas em 23 de dezembro de 2026): GLM 5.3 Flash US$ 0,15 / 0,5, DeepSeek V4.1 Flash US$ 0,3 / 1,2, Kimi K3.1 Pro US$ 2 / 10
+- A página de preços e a doc da Novita (lidas em 23 de dezembro de 2026) listam APIs de modelos, Dedicated Endpoints e Agent Sandbox; a PromptQuorum não encontrou páginas de produto ativas para instâncias de GPU ou GPUs Serverless (as antigas /gpus e /serverless mostravam «Page not found»)
+- Nesses três modelos, Together AI e Fireworks listam as mesmas tarifas nas próprias páginas: paridade, não desconto
+- O Agent Sandbox custa US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo; os Dedicated Endpoints são cobrados por segundo de GPU, inclusive em estado RUNNING sem requisições (doc da Novita)
+- O FAQ da Novita diz que criptomoedas não são aceitas; os termos dizem que as tarifas não são reembolsáveis, com exceções listadas
+- O registro de alterações da Novita lista descontinuações de modelos em 22 e 31 de dezembro de 2026 e um aviso de segurança de 8 de dezembro de 2026 cuja investigação segue em andamento
+- Veredito: para quem serve
+- **Use a Novita AI se o que você quer é a API de modelos: modelos open-weight com tarifas por token e interface compatível com a OpenAI.** Nas páginas de preços lidas em 23 de dezembro de 2026, GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash têm as mesmas tarifas de lista na Novita, na Together AI
+- **Uma conta, três produtos, segundo a página de preços e a doc da Novita AI (lidas em 23 de dezembro de 2026): APIs de modelos cobradas por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox cobrado por segundo de CPU e memória.**
+- **APIs de modelos:** serverless, por token e compatíveis com a OpenAI. O endpoint público de modelos listava 43 entradas quando a PromptQuorum o leu; as APIs de embeddings e de busca são cobradas por requisição.
+- **Dedicated Endpoints:** segundo a doc, número de GPUs x segundos em execução x preço unitário. A cobrança começa após a alocação da GPU durante DEPLOYING e termina em SLEEPING ou TERMINATED. O scale-to-zero exige Min Replicas em 0 e um atraso de redução de pelo menos 300 segundos; a partida a frio 
+- **Agent Sandbox:** ambientes isolados com 1 a 8 vCPU e 1 a 8 GiB de memória. Segundo o registro de alterações da Novita, a partir de 9 de janeiro de 2027 os novos sandboxes usam por padrão acesso seguro e mapeamento de portas privado.
+- **Instâncias de GPU:** um documento de preços de instâncias de GPU (modificado pela última vez em 1 de dezembro de 2026) segue no ar, mas fora da navegação da doc. A PromptQuorum não conseguiu confirmar que instâncias de GPU ou GPUs Serverless ainda são vendidas.
+- **LlamaIndex:** o [guia oficial do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex) manda copiar um nome de modelo da Model Library, criar uma chave de API nas configurações da plataforma e usar a classe `NovitaAI`; o pacote `llama-index-llms-novita` estava na versão 0.5.0 no PyPI (enviad
+- **Inferência em lote:** a página de preços descreve um desconto introdutório de 50 % em tokens de entrada e saída para os modelos compatíveis.
+- **As tarifas da API de modelos são públicas; as tarifas por hora de cada GPU dos Dedicated Endpoints não puderam ser lidas nas páginas encontradas, por isso nenhuma é citada aqui.** Todos os valores são dólares americanos por 1M de tokens da [página oficial de preços](https://novita.ai/pricing), lid
+- **Exemplo de cálculo com tokens (aritmética da PromptQuorum a partir das tarifas de lista):** 20.000 requisições com 1.000 tokens de entrada e 300 de saída cada são 20M de tokens de entrada e 6M de saída. Com o GLM 5.3 Flash são US$ 3,00 + US$ 3,00 = US$ 6,00; com o Kimi K3.1 Pro, US$ 40 + US$ 60 = 
+- **Agent Sandbox (doc, lida em 23 de dezembro de 2026):** US$ 0,0000098 por vCPU-segundo (US$ 0,03528 por hora) e US$ 0,0000032 por GiB-segundo (US$ 0,01152 por hora). Um sandbox de 2 vCPU e 4 GiB em execução por 600 segundos custa 600 x (2 x 0,0000098 + 4 x 0,0000032) = US$ 0,01944, ou seja, US$ 0,1
+- **Dedicated Endpoints:** cobrados por segundo de GPU em estado RUNNING, inclusive sem requisições. A tarifa da GPU não está no texto da página; a doc remete à página de preços e ao console, então leia a tarifa da sua GPU exata antes de implantar.
+- **Requisições com falha (doc):** respostas HTTP 400, 401, 403, 429, 500, 503 e 504 não são cobradas; um 499 é cobrado pelos tokens realmente usados.
+- **Documento antigo de instâncias de GPU:** os primeiros 60 GB de disco de contêiner são gratuitos e depois custam US$ 0,005 por GB por dia; disco de volume US$ 0,005 por GB por dia; volume de rede US$ 0,002 por GB por dia. Não foi confirmado que as instâncias de GPU ainda são oferecidas.
+- **Pagamentos:** processados pela Stripe; segundo a doc de pagamentos, uma recarga manual deve ser maior que US$ 10 e existe recarga automática.
+- API de modelos frente a Together AI e Fireworks
+- **Nas páginas de preços lidas em 23 de dezembro de 2026, Novita AI, Together AI e Fireworks listam as mesmas tarifas para GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash.** A comparação cobre só preços de lista, não latência, qualidade nem limites, que a PromptQuorum não mediu. Dólares americanos
+- Fontes: a [página de preços da Novita](https://novita.ai/pricing), os [preços da Together AI](https://www.together.ai/pricing) e o nível Standard dos [preços da Fireworks](https://fireworks.ai/pricing).
+- A Fireworks lista uma versão DeepSeek V4.1 Flash 1214 a US$ 0,15 / US$ 0,60 por 1M de tokens, enquanto a Novita lista a sua versão 1214 a US$ 0,3 / US$ 1,2. A PromptQuorum não verificou se as duas versões são idênticas, e a linha da Together AI era ambígua, por isso foi omitida.
+- O GPT OSS 120B não estava na página de preços da Novita quando a PromptQuorum a leu; a Fireworks o lista a US$ 0,15 / US$ 0,60.
+- Tarifas e níveis mudam, então confirme a página atual de cada provedor antes de comparar.
+- Latência e adequação a LLMs locais
+- **A Novita não publica tabela de latência; o console dela mostra os seus próprios números, e um site independente acompanha 25 modelos da Novita.** Para quem usa IA local, a Novita é um jeito de executar modelos que não cabem na sua própria placa. A [folha de consulta de VRAM das destilações do Deep
+- **Sua própria latência:** segundo a doc de LLM Metrics da Novita (modificada pela última vez em 27 de novembro de 2026), o console mostra requisições e tokens por minuto, contagens de 429, tempo até o primeiro token P50 / P95 (só streaming), latência de ponta a ponta P50 / P99 e vazão de tokens dos 
+- **Números independentes:** o [Artificial Analysis](https://artificialanalysis.ai/pt/providers/novita) acompanha 25 modelos da Novita e faz a média de execuções de endpoints dos últimos 5 dias. Quando a PromptQuorum o leu em 23 de dezembro de 2026, o menor tempo até o primeiro token de resposta entre
+- **O modelo cabe na sua placa:** execute-o localmente; veja [quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm).
+- **O modelo não cabe:** chame-o pela API de modelos por token em vez de alugar um pod por hora.
+- **Pesos próprios:** um Dedicated Endpoint os executa, mas a partida a frio típica de 5 minutos e a cobrança em estado RUNNING pesam com tráfego irregular.
+- **Correspondências entre os produtos da Novita AI e tarefas comuns, de adequação forte a fraca (avaliação da PromptQuorum).**
+- **Adequação forte:** prototipar um app com modelos open-weight usando um cliente compatível com a OpenAI e cobrança por token.
+- **Adequação forte:** executar código gerado por modelo em ambientes isolados do Agent Sandbox, cobrados por segundo.
+- **Boa adequação:** pipelines de RAG no LlamaIndex com a classe documentada `NovitaAI`. O registro de alterações da Novita indica que o modelo de embeddings BGE-M3 (listado a US$ 0,01 por 1M de tokens) será descontinuado em 31 de dezembro de 2026 sem substituto, então escolha outro modelo de embeddin
+- **Adequação fraca:** treinamentos longos que exigem tarifa horária fixa publicada; confirme antes a tarifa atual da GPU ou veja a [explicação do vLLM](/pt/power-local-llm/vllm-explained) para opções de serviço auto-hospedado.
+- **Adequação ruim:** cargas que exigem pagamento em criptomoeda, dinheiro pré-pago recuperável ou nenhuma retenção de dados em modelos de terceiros.
+- **Fatos da documentação, do registro de alterações e dos termos da Novita AI, lidos em 23 de dezembro de 2026 e citados como constam. A PromptQuorum não os testou nem os verificou de forma independente.**
+- **Modelo de cobrança:** dólares americanos, pagamento por uso. A API de modelos é cobrada por token, os endpoints por segundo de GPU e os sandboxes por segundo de CPU e memória.
+- **Pagamentos:** todos os pagamentos são processados pela Stripe; cartões são aceitos e o FAQ diz: «Cryptocurrency payments are not supported.» (pagamentos em criptomoeda não são aceitos).
+- **Reembolsos:** o FAQ diz «Refunds are generally not available» (reembolsos geralmente não estão disponíveis). Os termos (seção 8) dizem: «All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations.» Podem valer exceções pa
+- **Tratamento de dados:** os termos (seção 10.2) dizem que, por padrão, a Novita não usa o Content para treinar os próprios modelos, e descrevem uma política «Zero Data Retention» que vale apenas para os «Novita-Hosted Models», não para as «Third-Party APIs». A seção 6.4 diz que provedores de modelos
+- **Aviso de segurança:** a entrada do registro de alterações da Novita de 8 de dezembro de 2026 informa que um pesquisador independente disse que uma chave AWS de teste embutida em uma requisição GLM-5 enviada pela Novita AI em 6 de outubro de 2026 foi depois acessada por um terceiro. A Novita diz qu
+- **Descontinuações:** o registro lista um modelo descontinuado em 22 de dezembro de 2026 e a série Kimi K2 mais outros dez modelos antigos em 31 de dezembro de 2026, quase sempre com um substituto indicado. A página de preços ainda listava alguns deles quando foi lida.
+- **Limites de uso:** segundo a doc, as contas ficam em níveis de T1 a T5 conforme as recargas mensais dos últimos 3 meses-calendário (T1 até US$ 50, T5 a partir de US$ 10.000 em ao menos um mês). Os valores numéricos dos limites não puderam ser lidos, então nenhum é citado.
+- **Empresa:** os termos não nomeiam nenhuma entidade legal nem endereço e indicam a lei de Delaware, com tribunais em Wilmington (Delaware). A política de privacidade informa um e-mail de suporte; a PromptQuorum não conseguiu identificar a empresa operadora nas páginas lidas.
+- **Saldo da conta:** segundo a doc de sandboxes, um saldo em atraso impede novos sandboxes e encerra os que estão em execução. Vouchers de crédito de cadastro podem ser revogados em caso de atividade de cadastro suspeita.
+- **Um catálogo amplo de API com tarifas públicas de sandbox; as lacunas estão nas tarifas de GPU, nos reembolsos e no tratamento de dados com terceiros.**
+- Mesmas tarifas de lista da Together AI e da Fireworks em três modelos lidos
+- API compatível com a OpenAI e integração documentada com o LlamaIndex
+- Tarifas públicas de sandbox por segundo, com base de cálculo conferível
+- Registro de alterações com avisos datados de descontinuação e de segurança
+- Tarifas por GPU dos endpoints ilegíveis nas páginas encontradas
+- Tarifas não reembolsáveis, com exceções listadas
+- Sem pagamento em criptomoeda
+- A retenção zero de dados cobre só os modelos hospedados pela Novita
+- Aviso de segurança com investigação em andamento; os termos não nomeiam nenhuma entidade legal
+- **Comece com uma recarga pequena e a API de modelos, e só depois adicione endpoints ou sandboxes, quando tiver lido as tarifas atuais.** Os links levam às páginas oficiais da Novita AI.
+- Escolha um modelo na Model Library, copie o nome dele e confira que não está na lista de descontinuações.
+- Faça uma recarga pequena pela Stripe (mais de US$ 10 em recarga manual) e rode uma chamada de teste.
+- Para Dedicated Endpoints, leia a tarifa atual da sua GPU exata e defina Min Replicas e o atraso de redução antes de implantar.
+- **A alternativa certa depende de você querer uma API, um pod alugado ou o seu próprio hardware.**
+- **Pods alugados com tarifas publicadas →** [resenha da Runpod](/pt/power-local-llm/runpod-review).
+- **Marketplace de GPU entre pessoas →** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
+- **API ou local →** [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis).
+- **Execute você mesmo primeiro →** [como instalar o Ollama](/pt/local-llms/how-to-install-ollama), e compare com a [calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) ou com os [preços da Runpod e da Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing).
+- Como esta resenha foi feita
+- **Esta resenha não é um teste prático: a PromptQuorum não executou cargas de trabalho na Novita AI.** Ela se baseia em páginas oficiais e documentação lidas em 23 de dezembro de 2026, mais uma fonte independente de latência.
+- **Oficial, lido em 23 de dezembro de 2026:** [página de preços](https://novita.ai/pricing), [FAQ de cobrança](https://docs.novita.ai/pt-BR/guides/faq), [guia do LlamaIndex](https://docs.novita.ai/pt-BR/guides/llamaindex), a doc sobre Dedicated Endpoints, preços de sandbox, cobrança de LLM, limites d
+- **Não verificado:** tarifas por hora de cada GPU, se instâncias de GPU e GPUs Serverless ainda são oferecidas, valores numéricos dos limites, disponibilidade e a retenção real de dados. As antigas páginas de produto de GPU e Serverless mostravam «Page not found».
+- **Fontes de terceiros:** o [Artificial Analysis](https://artificialanalysis.ai/pt/providers/novita) para a latência e as páginas de preços da Together AI e da Fireworks para a comparação, todas lidas no mesmo dia.
+- **Avaliação da PromptQuorum:** a pontuação, os níveis de adequação e as recomendações são julgamento editorial sobre essas fontes.
+- **Idioma da doc:** o menu da doc da Novita oferece inglês, espanhol, português (Brasil), francês, alemão, holandês e japonês. Esta resenha leu as páginas em inglês; existe uma versão da doc [em português](https://docs.novita.ai/pt-BR/guides/introduction).
+- O que é a Novita AI e quem está por trás dela?
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma para desenvolvedores com APIs de modelos por token, Dedicated Endpoints e Agent Sandbox. Os termos dela não nomeiam nenhuma entidade legal nem endereço e indicam a lei de Delaware; por isso a PromptQuorum não
+- Na página oficial de preços lida em 23 de dezembro de 2026, o GLM 5.3 Flash custa US$ 0,15 por 1M de tokens de entrada e US$ 0,5 por 1M de tokens de saída, o DeepSeek V4.1 Flash US$ 0,3 / US$ 1,2 e o Kimi K3.1 Pro US$ 2 / US$ 10. Os preços mudam, então confirme na página atual.
+- Qual a velocidade e a latência da API da Novita AI?
+- A Novita não publica tabela de latência. O console dela mostra o seu próprio tempo até o primeiro token (P50 / P95) e a latência de ponta a ponta dos últimos 14 dias. O site independente Artificial Analysis, lido em 23 de dezembro de 2026, indicava 1,58 segundo até o primeiro token de resposta para 
+- Quais são os limites de uso da Novita AI?
+- Segundo a doc da Novita, os limites dependem de um nível de T1 a T5, definido pelas recargas mensais dos últimos 3 meses-calendário. Os valores numéricos não puderam ser lidos quando a PromptQuorum consultou a página, então nenhum é citado. O console mostra as contagens de 429, e respostas 429 não s
+- Como os Dedicated Endpoints da Novita AI são cobrados?
+- Segundo a doc, a cobrança é número de GPUs x segundos em execução x preço unitário. Começa após a alocação da GPU durante DEPLOYING e termina em SLEEPING ou TERMINATED; uma implantação em estado RUNNING é cobrada mesmo sem requisições. O scale-to-zero precisa de Min Replicas em 0 e de um atraso de p
+- Como o Agent Sandbox da Novita AI é cobrado?
+- A doc de preços de sandbox da Novita indica US$ 0,0000098 por vCPU-segundo e US$ 0,0000032 por GiB-segundo, de modo que um sandbox de 2 vCPU e 4 GiB custa US$ 0,11664 por hora (aritmética da PromptQuorum). O disco é gratuito por enquanto dentro de uma cota compartilhada de 60 GiB; sandboxes pausados
+- A Novita AI ainda oferece instâncias de GPU e GPUs Serverless?
+- A PromptQuorum não conseguiu confirmar. A página de preços atual da Novita mostra as abas Serverless (APIs de modelos), Dedicated e Agent Sandbox, as antigas /gpus e /serverless mostravam «Page not found», e um documento de preços de instâncias de GPU continua no ar. Pergunte ao suporte da Novita an
+- Sim, segundo o guia oficial: copie um nome de modelo da Model Library, crie uma chave de API nas configurações da plataforma, instale o LlamaIndex e use a classe NovitaAI. O pacote llama-index-llms-novita estava na versão 0.5.0 no PyPI, enviado em 14 de novembro de 2026.
+- Posso pagar a Novita AI com criptomoeda e as tarifas são reembolsáveis?
+- O FAQ de cobrança diz que pagamentos em criptomoeda não são aceitos; os pagamentos passam pela Stripe. Os termos dizem «All fees are non-refundable», com exceções que podem valer para uma interrupção verificada do serviço atribuível à Novita AI, erros de cobrança ou exigência legal, solicitadas ao s
+- Não nos três modelos que a PromptQuorum comparou. As páginas lidas em 23 de dezembro de 2026 listam GLM 5.3 Flash, Kimi K3.1 Pro e DeepSeek V4.1 Flash às mesmas tarifas nos três provedores. Isso compara só preços de lista, não velocidade nem qualidade.
+- Meus dados são privados na Novita AI e há avisos de segurança em aberto?
+- Segundo os termos da Novita, por padrão ela não usa o Content para treinar os próprios modelos e aplica a retenção zero de dados só aos modelos hospedados por ela; provedores de modelos de terceiros podem registrar e usar entradas conforme os próprios termos. O registro de alterações de 8 de dezembr
+- [Melhores provedores de GPU na nuvem (2026)](/pt/power-local-llm/best-cloud-gpu-providers): o guia a que esta resenha pertence
+- [Resenha da Runpod (2026)](/pt/power-local-llm/runpod-review): pods alugados e serverless
+- [Resenha da Vast.ai (2026)](/pt/power-local-llm/vast-ai-review): marketplace de GPU
+- [LLMs locais versus APIs na nuvem](/pt/local-llms/local-llms-vs-cloud-apis): quando uma API vence
+- [Melhores gateways de API de LLM (2026)](/pt/local-llms/best-llm-api-gateway-2026): rotear entre provedores
+- [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm): dimensionar a placa
+- Resenha da Novita AI (2026): preços, API de modelos e latência
+- Segundo as próprias páginas (lidas em 23 de dezembro de 2026), a Novita AI é uma plataforma de pagamento por uso com API de modelos por token, Dedicated Endpoints e Agent Sandbox. O GLM 5.3 Flash consta a US$ 0,15 por 1M de tokens de entrada e US$ 0,5 por 1M de tokens de saída. Segundo a Novita, as 
+- API de modelos, Dedicated Endpoints e Agent Sandbox
+- Plataforma de pagamento por uso com catálogo de API de modelos por token, Dedicated Endpoints cobrados por segundo de GPU e Agent Sandbox cobrado por segundo.
+- مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة
+- مراجعة Novita AI 2026: الأسعار وواجهة API والتأخير
+- Novita AI منصة بنظام الدفع حسب الاستخدام. بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، تضم حسابًا واحدًا بثلاثة منتجات: واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة. تقرأ هذه المراجعة [صفحة الأسعار الرسمية لـ Novita AI](h
+- مراجعة Novita AI لعام 2026: أسعار واجهة API للنماذج لكل token، وفوترة Endpoints وSandbox، وبيانات زمن الاستجابة، ومقارنة مع Together AI وFireworks.
+- Novita AI (2026): تُدرج صفحة الأسعار GLM 5.3 Flash بسعر $0.15 / $0.5 لكل 1M token. الفوترة وزمن الاستجابة والاسترداد ومقارنة مع Together AI وFireworks.
+- مطورون يختارون بين واجهة API مستضافة وDedicated Endpoints وصناديق رمل للشيفرة
+- **بحسب [صفحة الأسعار الرسمية](https://novita.ai/pricing) (قُرئ في 23 ديسمبر 2026)، تُدرج Novita AI في واجهة API للنماذج نموذج GLM 5.3 Flash بسعر $0.15 للإدخال و$0.5 للإخراج لكل 1M token.** لم تختبر PromptQuorum الخدمة. وتنص شروطها على أن الرسوم غير قابلة للاسترداد مع استثناءات.
+- بحسب صفحات Novita AI الخاصة (قُرئ في 23 ديسمبر 2026)، هي منصة للمطورين تضم واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة، وكل ذلك بالدولار الأمريكي عبر Stripe. تناسب الفرق التي تريد نماذج open-weight خلف واجهة API متوافقة م
+- واجهة API للنماذج: GLM 5.3 Flash بسعر $0.15 / $0.5 لكل 1M token إدخال / إخراج (قُرئ في 23 ديسمبر 2026)
+- Dedicated Endpoints: بثانية GPU، وتُحاسَب في حالة RUNNING حتى دون طلبات (وثائق Novita)
+- Agent Sandbox: $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية (وثائق Novita)
+- الدفع: Stripe؛ "Cryptocurrency payments are not supported" (أسئلة Novita الشائعة)
+- الاسترداد: تنص الشروط على "All fees are non-refundable" مع استثناءات مذكورة
+- واجهة API مقابل Together AI وFireworks
+- زمن الاستجابة وملاءمة العمل مع LLM المحلية
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة بنظام الدفع حسب الاستخدام تضم واجهة API للنماذج لكل token وDedicated Endpoints وAgent Sandbox، ويُدرج GLM 5.3 Flash بسعر $0.15 لكل 1M token إدخال.
+- تخيّل Novita AI متجرًا للحوسبة الذكية بثلاثة شبابيك. في الأول تشتري إجابات نماذج جاهزة بحسب كمية الكلمات. في الثاني تستأجر لنموذجك بطاقة رسوميات خاصة بالثانية. في الثالث يحصل شيفرتك على حاسوب صغير معزول، بالثانية أيضًا. معظم الناس يحتاجون الشباك الأول فقط.
+- دليل قرار سريع. تقييم PromptQuorum استنادًا إلى صفحات Novita الخاصة (قُرئ في 23 ديسمبر 2026): مناسبة للفرق التي تبدأ بالـ API، وأقل مناسبة لمن يحتاج قبل التسجيل إلى رصيد قابل للاسترداد أو أسعار منشورة لكل GPU.
+- كنت تريد نماذج open-weight خلف واجهة API متوافقة مع OpenAI وتُحاسَب بالـ token
+- كنت تريد صناديق رمل معزولة للشيفرة تُحاسَب بثانية CPU والذاكرة
+- كنت تحتاج Dedicated Endpoint لنموذجك الخاص وتقبل أن يُحاسَب النشر في حالة RUNNING حتى دون طلبات (بحسب وثائق Novita)
+- كان عليك الدفع بالعملات المشفرة (ذكرت الأسئلة الشائعة للفوترة أنها غير مدعومة)
+- كنت تحتاج رصيدًا مسبق الدفع قابلًا للاسترداد (تنص الشروط على "All fees are non-refundable" مع استثناءات مذكورة)
+- كان عليك إرسال بيانات حساسة إلى نماذج طرف ثالث: بحسب Novita، تنطبق سياسة عدم الاحتفاظ بالبيانات على النماذج التي تستضيفها Novita فقط
+- كنت تحتاج أرخص ساعة GPU خام: لم تتمكن PromptQuorum من قراءة أسعار GPU لدى Novita، فقارن أولًا سوقًا في [مراجعة Runpod](/ar/power-local-llm/runpod-review)
+- **تقييم PromptQuorum استنادًا إلى صفحات Novita AI الرسمية ووثائقها (قُرئ في 23 ديسمبر 2026). هذا ليس اختبارًا مخبريًا عمليًا.** تعكس الدرجات الملاءمة للمطورين الذين يريدون نماذج مفتوحة مستضافة مع سعة مخصصة اختيارية.
+- مثل Together AI وFireworks في 3 نماذج قُرئت
+- لم تُتحقق نسبة التوفر؛ زمن استجابة من طرف ثالث فقط
+- مفتاح API واسم النموذج؛ خطوات LlamaIndex
+- API وEndpoints وSandbox؛ أسعار GPU غير مقروءة
+- وثائق الفوترة والحدود والإيقاف وسجل التغييرات
+- API متينة؛ اقرأ الشروط والإشعارات أولًا
+- كل درجة هي تقييم من PromptQuorum مستمد من صفحات رسمية (انظر "كيف أُعدّت هذه المراجعة")، وليست نتيجة تشغيل PromptQuorum لأحمال عمل على المنصة. "الإجمالي" ترجيح تحريري وليس متوسطًا حسابيًا.
+- تُدرج صفحة أسعار Novita ووثائقها (قُرئت في 23 ديسمبر 2026) واجهات API للنماذج وDedicated Endpoints وAgent Sandbox؛ ولم تجد PromptQuorum صفحات منتج فعالة لنُسخ GPU أو Serverless GPU (أظهرت الصفحتان القديمتان /gpus و/serverless "Page not found")
+- أسعار القائمة لواجهة API لكل 1M token إدخال / إخراج: GLM 5.3 Flash بسعر $0.15 / $0.5، وDeepSeek V4.1 Flash بسعر $0.3 / $1.2، وKimi K3.1 Pro بسعر $2 / $10
+- في هذه النماذج الثلاثة تُدرج Together AI وFireworks الأسعار نفسها في صفحاتها: تعادل وليس خصمًا
+- يكلّف Agent Sandbox $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية؛ وتُحاسَب Dedicated Endpoints بثانية GPU، بما في ذلك حالة RUNNING دون طلبات (وثائق Novita)
+- تذكر أسئلة Novita الشائعة أن العملات المشفرة غير مدعومة؛ وتنص شروطها على أن الرسوم غير قابلة للاسترداد مع استثناءات مذكورة
+- يُدرج سجل تغييرات Novita إيقاف نماذج في 22 و31 ديسمبر 2026 وإشعارًا أمنيًا بتاريخ 8 ديسمبر 2026 ما زال التحقيق فيه جاريًا
+- **استخدم Novita AI إذا كانت واجهة API للنماذج هي ما تريده: نماذج open-weight بأسعار لكل token وواجهة متوافقة مع OpenAI.** في صفحات الأسعار المقروءة في 23 ديسمبر 2026، تحمل GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash أسعار القائمة نفسها لدى Novita وTogether AI وFireworks؛ فالحجة لصالح Novita تق
+- **حساب واحد وثلاثة منتجات، بحسب صفحة أسعار Novita AI ووثائقها (قُرئ في 23 ديسمبر 2026): واجهات API للنماذج تُحاسَب بالـ token، وDedicated Endpoints تُحاسَب بثانية GPU، وAgent Sandbox يُحاسَب بثانية CPU والذاكرة.**
+- **واجهات API للنماذج:** بلا خوادم، وتُحاسَب بالـ token، ومتوافقة مع OpenAI. أدرجت نقطة النماذج العامة 43 عنصرًا عندما قرأتها PromptQuorum، وتُسعَّر واجهات التضمين والبحث لكل طلب.
+- **Dedicated Endpoints:** بحسب الوثائق، الفوترة هي عدد وحدات GPU x ثواني التشغيل x سعر الوحدة. تبدأ بعد تخصيص GPU خلال حالة DEPLOYING وتتوقف عند SLEEPING أو TERMINATED. يتطلب التصغير إلى الصفر ضبط Min Replicas على 0 وتأخير تصغير لا يقل عن 300 ثانية، والإقلاع البارد عادةً نحو 5 دقائق، ولا يمكن تغيير ن
+- **Agent Sandbox:** بيئات معزولة بين 1 و8 vCPU وبين 1 و8 GiB من الذاكرة. بحسب سجل تغييرات Novita، ابتداءً من 9 يناير 2027 تستخدم صناديق الرمل الجديدة افتراضيًا وصولًا آمنًا وربط منافذ خاصًا.
+- **نُسخ GPU:** ما زالت وثيقة أسعار نُسخ GPU (آخر تعديل 1 ديسمبر 2026) على الإنترنت لكنها ليست في قائمة الوثائق. لم تتمكن PromptQuorum من التأكد من أن نُسخ GPU أو Serverless GPU ما زالت تُباع.
+- **LlamaIndex:** يطلب [الدليل الرسمي لـ LlamaIndex](https://docs.novita.ai/guides/llamaindex) نسخ اسم نموذج من Model Library وإنشاء مفتاح API في إعدادات المنصة واستخدام الفئة `NovitaAI`؛ وكانت حزمة `llama-index-llms-novita` بالإصدار 0.5.0 على PyPI (رُفعت في 14 نوفمبر 2026).
+- **أسعار واجهة API للنماذج معلنة؛ أما أسعار الساعة لكل GPU في Dedicated Endpoints فلم تكن مقروءة في الصفحات التي وُجدت، لذلك لا تُذكر هنا.** كل الأرقام بالدولار الأمريكي لكل 1M token من [صفحة الأسعار الرسمية](https://novita.ai/pricing)، قُرئت في 23 ديسمبر 2026. وتُدرج الصفحة أيضًا أسعار قراءة الذاكرة
+- **مثال حسابي بالـ tokens (حساب PromptQuorum من أسعار القائمة):** 20,000 طلب بواقع 1,000 token إدخال و300 token إخراج لكل طلب تعني 20M token إدخال و6M token إخراج. مع GLM 5.3 Flash يكون الناتج $3.00 + $3.00 = $6.00؛ ومع Kimi K3.1 Pro يكون $40 + $60 = $100. لا تشمل الأرقام خصومات الذاكرة المؤقتة أو ال
+- **Agent Sandbox (الوثائق، قُرئت في 23 ديسمبر 2026):** $0.0000098 لكل vCPU-ثانية ($0.03528 في الساعة) و$0.0000032 لكل GiB-ثانية ($0.01152 في الساعة). صندوق رمل بـ 2 vCPU و4 GiB يعمل 600 ثانية يكلّف 600 x (2 x 0.0000098 + 4 x 0.0000032) = $0.01944، أي $0.11664 في الساعة. القرص مجاني حاليًا؛ وتتشارك ال
+- **Dedicated Endpoints:** تُحاسَب بثانية GPU في حالة RUNNING حتى دون طلبات. سعر GPU ليس في نص الصفحة؛ وتحيل الوثائق إلى صفحة الأسعار ولوحة التحكم، فاقرأ سعر GPU المحدد الذي تستخدمه قبل النشر.
+- **الطلبات الفاشلة (الوثائق):** لا تُحاسَب استجابات HTTP بالرموز 400 و401 و403 و429 و500 و503 و504؛ ويُحاسَب الرمز 499 على الـ tokens المستخدمة فعلًا.
+- **وثيقة نُسخ GPU الأقدم:** أول 60 GB من قرص الحاوية مجانية ثم $0.005 لكل GB في اليوم؛ وقرص الحجم $0.005 لكل GB في اليوم؛ وحجم الشبكة $0.002 لكل GB في اليوم. لم يُتأكد من أن نُسخ GPU ما زالت معروضة.
+- **المدفوعات:** تعالجها Stripe؛ وبحسب وثائق الدفع يجب أن يزيد الشحن اليدوي على $10، ويوجد خيار شحن تلقائي.
+- تتغير الأسعار كثيرًا: تعامل مع كل رقم كلقطة وتأكد منه في الصفحة الحالية.
+- واجهة API مقابل Together AI وFireworks
+- **في صفحات الأسعار المقروءة في 23 ديسمبر 2026، تُدرج Novita AI وTogether AI وFireworks الأسعار نفسها لـ GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash.** تشمل المقارنة أسعار القائمة فقط، لا زمن الاستجابة ولا الجودة ولا الحدود التي لم تقسها PromptQuorum. بالدولار الأمريكي لكل 1M token إدخال / إخرا
+- المصادر: [صفحة أسعار Novita](https://novita.ai/pricing) و[أسعار Together AI](https://www.together.ai/pricing) وفئة Standard في [أسعار Fireworks](https://fireworks.ai/pricing).
+- تُدرج Fireworks إصدار DeepSeek V4.1 Flash 1214 بسعر $0.15 / $0.60 لكل 1M token، بينما تُدرج Novita إصدارها 1214 بسعر $0.3 / $1.2. لم تتحقق PromptQuorum من تطابق الإصدارين، وكان صف Together AI غامضًا فاستُبعد.
+- لم يكن GPT OSS 120B موجودًا في صفحة أسعار Novita عندما قرأتها PromptQuorum؛ وتُدرجه Fireworks بسعر $0.15 / $0.60.
+- تتغير الأسعار والفئات، فتأكد من الصفحة الحالية لكل مزود قبل المقارنة.
+- زمن الاستجابة وملاءمة العمل مع LLM المحلية
+- **لا تنشر Novita جدولًا لزمن الاستجابة؛ تعرض لوحة التحكم أرقامك أنت، ويتتبع موقع مستقل 25 نموذجًا من Novita.** بالنسبة لمستخدمي الذكاء الاصطناعي المحلي، تمثل Novita وسيلة لتشغيل نماذج لا تتسع لها بطاقتك. يضع [ملخص VRAM لنماذج DeepSeek-R1 المقطّرة](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet
+- **زمن الاستجابة لديك:** بحسب وثيقة LLM Metrics لدى Novita (آخر تعديل 27 نوفمبر 2026)، تعرض لوحة التحكم الطلبات والـ tokens في الدقيقة وعدد استجابات 429 وزمن أول token P50 / P95 (للبث فقط) وزمن الاستجابة الكامل P50 / P99 وإنتاجية الـ tokens لآخر 14 يومًا.
+- **أرقام مستقلة:** يتتبع [Artificial Analysis](https://artificialanalysis.ai/providers/novita) 25 نموذجًا من Novita ويحسب متوسط تشغيلات نقاط النهاية في آخر 5 أيام. عندما قرأته PromptQuorum في 23 ديسمبر 2026، كان أقصر زمن لأول token إجابة بينها هو GLM-5.1 دون استدلال بزمن 1.58 ثانية، بينما احتاجت نماذ
+- **النموذج يتسع لبطاقتك:** شغّله محليًا؛ انظر [كم VRAM تحتاج LLM محلية](/ar/local-llms/how-much-vram-local-llm).
+- **النموذج لا يتسع:** استدعِه عبر واجهة API للنماذج لكل token بدلًا من استئجار Pod بالساعة.
+- **أوزان خاصة:** يشغّلها Dedicated Endpoint، لكن الإقلاع البارد المعتاد بنحو 5 دقائق والفوترة في حالة RUNNING مهمان مع الحركة غير المنتظمة.
+- **ملاءمة قوية:** إنشاء نموذج أولي لتطبيق على نماذج open-weight بعميل متوافق مع OpenAI وفوترة لكل token.
+- **ملاءمة قوية:** تشغيل شيفرة ولّدها نموذج في بيئات Agent Sandbox معزولة تُحاسَب بالثانية.
+- **ملاءمة جيدة:** مسارات RAG في LlamaIndex باستخدام الفئة الموثقة `NovitaAI`. يذكر سجل تغييرات Novita أن نموذج التضمين BGE-M3 (مُدرج بسعر $0.01 لكل 1M token) سيُوقَف في 31 ديسمبر 2026 دون بديل، فاختر نموذج تضمين آخر.
+- **ملاءمة أضعف:** تدريب طويل يحتاج سعر ساعة ثابتًا منشورًا؛ تأكد أولًا من سعر GPU الحالي أو راجع [شرح vLLM](/ar/power-local-llm/vllm-explained) لخيارات التقديم المستضاف ذاتيًا.
+- **ملاءمة ضعيفة:** أحمال تتطلب دفعًا بالعملات المشفرة أو مالًا مسبق الدفع يمكن استرداده أو عدم احتفاظ بالبيانات لدى نماذج الأطراف الثالثة.
+- **حقائق من وثائق Novita AI وسجل تغييراتها وشروطها، قُرئت في 23 ديسمبر 2026 وتُنقل كما وردت. لم تختبرها PromptQuorum ولم تتحقق منها بصورة مستقلة.**
+- **نموذج الفوترة:** دولار أمريكي، الدفع حسب الاستخدام. تُحاسَب واجهة API للنماذج بالـ token، ونقاط النهاية بثانية GPU، وصناديق الرمل بثانية CPU والذاكرة.
+- **المدفوعات:** تعالج Stripe جميع المدفوعات؛ تُقبل البطاقات وتذكر الأسئلة الشائعة: "Cryptocurrency payments are not supported." (مدفوعات العملات المشفرة غير مدعومة).
+- **الاسترداد:** تذكر الأسئلة الشائعة "Refunds are generally not available" (الاسترداد غير متاح عمومًا). وتنص الشروط (القسم 8): "All fees are non-refundable. Novita AI does not offer refunds for unused credits, subscription changes, or change-of-mind cancellations." وقد تنطبق استثناءات عند انقطاع خدمة
+- **التعامل مع البيانات:** تنص الشروط (القسم 10.2) على أن Novita لا تستخدم Content افتراضيًا لتدريب نماذجها، وتصف سياسة "Zero Data Retention" التي تنطبق على "Novita-Hosted Models" فقط لا على "Third-Party APIs". ويذكر القسم 6.4 أن مزودي النماذج من الأطراف الثالثة قد يسجلون المدخلات والمخرجات ويحتفظون ب
+- **الإشعار الأمني:** يذكر إدخال سجل تغييرات Novita بتاريخ 8 ديسمبر 2026 أن باحثًا مستقلًا قال إن مفتاح AWS تجريبيًا مضمّنًا في طلب GLM-5 أُرسل عبر Novita AI في 6 أكتوبر 2026 جرى الوصول إليه لاحقًا من طرف ثالث. وتقول Novita إنها عززت ضوابط الوصول وبدّلت بيانات اعتماد داخلية وراجعت مسارات معالجة الطلبا
+- **الإيقاف:** يُدرج سجل التغييرات نموذجًا واحدًا يُوقَف في 22 ديسمبر 2026 وسلسلة Kimi K2 مع عشرة نماذج قديمة أخرى تُوقَف في 31 ديسمبر 2026، ومعظمها مع بديل مسمّى. وكانت صفحة الأسعار ما تزال تُدرج بعضها عند قراءتها.
+- **حدود المعدل:** بحسب الوثائق، تقع الحسابات في مستويات من T1 إلى T5 بحسب عمليات الشحن الشهرية خلال آخر 3 أشهر تقويمية (T1 حتى $50، وT5 عند $10,000 فأكثر في شهر واحد على الأقل). لم تكن الأرقام الفعلية للحدود مقروءة، لذلك لا تُذكر.
+- **الشركة:** لا تسمّي الشروط كيانًا قانونيًا ولا عنوانًا وتنص على قانون ولاية ديلاوير ومحاكم ويلمنغتون في ديلاوير. وتذكر سياسة الخصوصية عنوان بريد إلكتروني للدعم؛ ولم تتمكن PromptQuorum من تحديد الشركة المشغّلة من الصفحات المقروءة.
+- **رصيد الحساب:** بحسب وثائق صناديق الرمل، يمنع الرصيد المتأخر بدء صناديق جديدة وينهي الصناديق العاملة. وقد تُلغى قسائم رصيد التسجيل عند نشاط تسجيل مريب.
+- **فهرس واسع لواجهات API مع أسعار معلنة لصناديق الرمل؛ والثغرات في أسعار GPU والاسترداد والتعامل مع بيانات الأطراف الثالثة.**
+- أسعار القائمة نفسها لدى Together AI وFireworks في ثلاثة نماذج قُرئت
+- واجهة API متوافقة مع OpenAI وتكامل موثق مع LlamaIndex
+- أسعار معلنة لصناديق الرمل بالثانية بأساس حسابي قابل للتحقق
+- سجل تغييرات بإشعارات مؤرخة للإيقاف والأمان
+- أسعار GPU لنقاط النهاية غير مقروءة في الصفحات التي وُجدت
+- الرسوم غير قابلة للاسترداد مع استثناءات مذكورة
+- عدم الاحتفاظ بالبيانات يشمل النماذج التي تستضيفها Novita فقط
+- إشعار أمني ما زال التحقيق فيه جاريًا؛ والشروط لا تسمّي كيانًا قانونيًا
+- **ابدأ بشحن صغير وواجهة API للنماذج، ثم أضف نقاط النهاية أو صناديق الرمل بعد قراءة الأسعار الحالية.** تقود الروابط إلى صفحات Novita AI الرسمية.
+- أنشئ حسابًا في [Novita AI](https://novita.ai/) وافتح لوحة التحكم.
+- اختر نموذجًا في Model Library وانسخ اسمه، وتأكد أنه ليس في قائمة الإيقاف.
+- اشحن مبلغًا صغيرًا عبر Stripe (أكثر من $10 للشحن اليدوي) ونفّذ استدعاءً تجريبيًا.
+- مع Dedicated Endpoints، اقرأ السعر الحالي لـ GPU المحدد الذي ستستخدمه واضبط Min Replicas وتأخير التصغير قبل النشر.
+- **يعتمد البديل المناسب على ما إذا كنت تريد واجهة API أو Pod مؤجَّرة أو عتادك الخاص.**
+- **Pod مؤجَّرة بأسعار منشورة ←** [مراجعة Runpod](/ar/power-local-llm/runpod-review).
+- **واجهات API مستضافة أخرى ←** [Together AI](https://www.together.ai/) و[Fireworks](https://fireworks.ai/)؛ وانظر أيضًا [أفضل بوابات LLM API](/ar/local-llms/best-llm-api-gateway-2026) للتوجيه بين المزودين.
+- **API أم محلي ←** [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis).
+- **الضبط الدقيق على GPU مؤجَّرة ←** [أفضل أطر الضبط الدقيق لـ LLM](/ar/local-llms/best-llm-fine-tuning-framework-2026).
+- **شغّله بنفسك أولًا ←** [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)، وقارن [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) أو [أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing).
+- **هذه المراجعة ليست اختبارًا عمليًا: لم تشغّل PromptQuorum أحمال عمل على Novita AI.** بُنيت من صفحات رسمية ووثائق قُرئت في 23 ديسمبر 2026، إضافةً إلى مصدر مستقل لزمن الاستجابة.
+- **رسمي، قُرئ في 23 ديسمبر 2026:** [صفحة الأسعار](https://novita.ai/pricing) و[الأسئلة الشائعة للفوترة](https://docs.novita.ai/guides/faq) و[دليل LlamaIndex](https://docs.novita.ai/guides/llamaindex) ووثائق Dedicated Endpoints وأسعار صناديق الرمل وفوترة LLM وحدود المعدل والمقاييس والاستدلال الدفعي وس
+- **غير متحقق منه:** أسعار الساعة لكل GPU، وهل ما زالت نُسخ GPU وServerless GPU معروضة، والأرقام الفعلية لحدود المعدل، ونسبة التوفر، والاحتفاظ الفعلي بالبيانات. أظهرت صفحات منتجات GPU وServerless القديمة "Page not found".
+- **أطراف ثالثة:** [Artificial Analysis](https://artificialanalysis.ai/providers/novita) لزمن الاستجابة، وصفحتا أسعار Together AI وFireworks للمقارنة، وكلها قُرئت في اليوم نفسه.
+- **تقييم PromptQuorum:** بطاقة التقييم ودرجات الملاءمة والتوصيات أحكام تحريرية مبنية على هذه المصادر.
+- **لغة الوثائق:** تُدرج قائمة وثائق Novita الإنجليزية والإسبانية والبرتغالية (البرازيل) والفرنسية والألمانية والهولندية واليابانية، ولا تتضمن العربية. قرأت هذه المراجعة الصفحات الإنجليزية.
+- ما هي Novita AI ومن يقف وراءها؟
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة للمطورين تضم واجهات API للنماذج لكل token وDedicated Endpoints وAgent Sandbox. لا تسمّي شروطها كيانًا قانونيًا ولا عنوانًا وتنص على قانون ولاية ديلاوير، لذلك لم تتمكن PromptQuorum من تحديد الشركة المشغّلة من الصفحات المقروءة.
+- في صفحة الأسعار الرسمية المقروءة في 23 ديسمبر 2026، يكلّف GLM 5.3 Flash مبلغ $0.15 لكل 1M token إدخال و$0.5 لكل 1M token إخراج، وDeepSeek V4.1 Flash مبلغ $0.3 / $1.2، وKimi K3.1 Pro مبلغ $2 / $10. تتغير الأسعار، فتأكد منها في الصفحة الحالية.
+- ما سرعة واجهة API في Novita AI وما زمن استجابتها؟
+- لا تنشر Novita جدولًا لزمن الاستجابة. تعرض لوحة التحكم زمن أول token (P50 / P95) وزمن الاستجابة الكامل لآخر 14 يومًا. وأظهر الموقع المستقل Artificial Analysis عند قراءته في 23 ديسمبر 2026 زمنًا قدره 1.58 ثانية لأول token إجابة في GLM-5.1 دون استدلال، ومن 25 إلى 65 ثانية لنماذج استدلال كثيرة؛ وهي متو
+- ما حدود المعدل في Novita AI؟
+- بحسب وثائق Novita، تعتمد الحدود على مستوى من T1 إلى T5 يُحدَّد بعمليات الشحن الشهرية خلال آخر 3 أشهر تقويمية. لم تكن الأرقام الفعلية مقروءة عندما قرأت PromptQuorum الصفحة، لذلك لا تُذكر. تعرض لوحة التحكم عدد استجابات 429، ولا تُحاسَب استجابات 429.
+- كيف تُحاسَب Dedicated Endpoints في Novita AI؟
+- بحسب الوثائق، الفوترة هي عدد وحدات GPU x ثواني التشغيل x سعر الوحدة. تبدأ بعد تخصيص GPU خلال DEPLOYING وتتوقف عند SLEEPING أو TERMINATED؛ ويُحاسَب النشر في حالة RUNNING حتى دون طلبات. يحتاج التصغير إلى الصفر Min Replicas بقيمة 0 وتأخيرًا لا يقل عن 300 ثانية؛ والإقلاع البارد عادةً نحو 5 دقائق.
+- كيف يُحاسَب Agent Sandbox في Novita AI؟
+- تذكر وثيقة أسعار صناديق الرمل لدى Novita مبلغ $0.0000098 لكل vCPU-ثانية و$0.0000032 لكل GiB-ثانية، فيكلّف صندوق رمل بـ 2 vCPU و4 GiB مبلغ $0.11664 في الساعة (حساب PromptQuorum). القرص مجاني حاليًا ضمن حصة مشتركة قدرها 60 GiB؛ وتتوقف فوترة CPU والذاكرة للصناديق المتوقفة مؤقتًا أو المُوقَفة.
+- هل ما زالت Novita AI تقدّم نُسخ GPU وServerless GPU؟
+- لم تتمكن PromptQuorum من التأكد. تعرض صفحة أسعار Novita الحالية تبويبات Serverless (واجهات API للنماذج) وDedicated وAgent Sandbox، وأظهرت الصفحتان القديمتان /gpus و/serverless "Page not found"، وما زالت وثيقة أسعار نُسخ GPU على الإنترنت. اسأل دعم Novita قبل التخطيط على أي من المنتجين.
+- نعم، بحسب الدليل الرسمي: انسخ اسم نموذج من Model Library وأنشئ مفتاح API في إعدادات المنصة وثبّت LlamaIndex واستخدم الفئة NovitaAI. وكانت حزمة llama-index-llms-novita بالإصدار 0.5.0 على PyPI، رُفعت في 14 نوفمبر 2026.
+- هل يمكنني الدفع لـ Novita AI بالعملات المشفرة، وهل الرسوم قابلة للاسترداد؟
+- تذكر الأسئلة الشائعة للفوترة أن مدفوعات العملات المشفرة غير مدعومة؛ وتجري المدفوعات عبر Stripe. وتنص الشروط على "All fees are non-refundable"، مع استثناءات قد تنطبق عند انقطاع خدمة مؤكد يُعزى إلى Novita AI أو أخطاء فوترة أو عندما يقتضي القانون ذلك، وتُطلب من الدعم خلال 30 يومًا.
+- ليست كذلك في النماذج الثلاثة التي قارنتها PromptQuorum. تُدرج الصفحات المقروءة في 23 ديسمبر 2026 النماذج GLM 5.3 Flash وKimi K3.1 Pro وDeepSeek V4.1 Flash بالأسعار نفسها لدى المزودين الثلاثة. وهذه مقارنة أسعار قائمة فقط، لا للسرعة أو الجودة.
+- هل بياناتي خاصة في Novita AI، وهل توجد إشعارات أمنية مفتوحة؟
+- بحسب شروط Novita، لا تستخدم Content افتراضيًا لتدريب نماذجها وتطبّق سياسة عدم الاحتفاظ بالبيانات على النماذج التي تستضيفها فقط؛ وقد يسجّل مزودو النماذج من الأطراف الثالثة المدخلات ويستخدمونها وفق شروطهم. ويتضمن سجل التغييرات بتاريخ 8 ديسمبر 2026 إشعارًا أمنيًا ويذكر أن التحقيق جارٍ.
+- [أفضل مزودي GPU السحابي (2026)](/ar/power-local-llm/best-cloud-gpu-providers): الدليل الذي تنتمي إليه هذه المراجعة
+- [مراجعة Runpod (2026)](/ar/power-local-llm/runpod-review): Pod مؤجَّرة وServerless
+- [تكلفة GPU السحابي في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour): قارن أسعار الساعة
+- [LLM المحلية مقابل واجهات API السحابية](/ar/local-llms/local-llms-vs-cloud-apis): متى تتفوق API
+- [كم VRAM تحتاج LLM محلية](/ar/local-llms/how-much-vram-local-llm): اختر حجم البطاقة
+- مراجعة Novita AI (2026): الأسعار وواجهة API وزمن الاستجابة
+- بحسب صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026)، Novita AI منصة بنظام الدفع حسب الاستخدام تضم واجهة API للنماذج لكل token وDedicated Endpoints وAgent Sandbox. يُدرج GLM 5.3 Flash بسعر $0.15 لكل 1M token إدخال و$0.5 لكل 1M token إخراج. وبحسب Novita، الرسوم غير قابلة للاسترداد مع استثناءات مذكورة. تمنح ت
+- واجهة API للنماذج وDedicated Endpoints وAgent Sandbox
+- منصة بنظام الدفع حسب الاستخدام تضم كتالوج واجهة API للنماذج يُحاسَب بالـ token، وDedicated Endpoints تُفوتر بثانية GPU، وAgent Sandbox يُفوتر بالثانية.
