@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -674,7 +674,7 @@
   },
   {
     "id": "4a1d65cb-f8ab-43b9-a2c4-0198d06315d9",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
     "date": "2026-08-29T06:33:32.691Z",
     "fields": [
       {
@@ -6199,7 +6199,7 @@
   },
   {
     "id": "da4dac77-34e4-46a3-b94c-520cd69c5c61",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.091Z",
     "fields": [
       {
@@ -6224,7 +6224,7 @@
   },
   {
     "id": "1f213fa4-c0b5-4394-bcc3-e185cb19b705",
-    "slug": "/de/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/de/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.274Z",
     "fields": [
       {
@@ -6250,7 +6250,7 @@
   },
   {
     "id": "2d0de0c5-5dba-43a0-b2f3-485b92ec17ae",
-    "slug": "/fr/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/fr/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.402Z",
     "fields": [
       {
@@ -6276,7 +6276,7 @@
   },
   {
     "id": "2f3935ae-35c5-4320-a7cb-5542a7cb7a1d",
-    "slug": "/ja/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ja/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.526Z",
     "fields": [
       {
@@ -6302,7 +6302,7 @@
   },
   {
     "id": "31a4ac03-da5f-46ae-9eda-e567c0a6cf3a",
-    "slug": "/zh/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/zh/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.650Z",
     "fields": [
       {
@@ -6328,7 +6328,7 @@
   },
   {
     "id": "2681fa4c-3b9b-4980-b5a8-157cf2d06d56",
-    "slug": "/es/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/es/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.773Z",
     "fields": [
       {
@@ -6354,7 +6354,7 @@
   },
   {
     "id": "3d61545b-d1ee-41a0-96b0-b548563297e9",
-    "slug": "/pt/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/pt/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.895Z",
     "fields": [
       {
@@ -6380,7 +6380,7 @@
   },
   {
     "id": "038bd32d-193b-41d0-85b7-f4bc5f3958c2",
-    "slug": "/ar/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ar/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:18.027Z",
     "fields": [
       {
@@ -6406,7 +6406,7 @@
   },
   {
     "id": "960c0703-3a1e-47a2-a1de-d3b985e0216f",
-    "slug": "/ko/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ko/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:18.149Z",
     "fields": [
       {
@@ -126816,6 +126816,117 @@
       "clicks": 0,
       "ctr": 0,
       "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a9f097b6-b200-4df1-89b5-7d636ec103e1",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
+    "date": "2026-12-22T23:54:19.755Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "Five local models tool-call reliably in 2026: Gemma 4 27B ... (128-word lead)",
+        "new": "Five local models tool-call reliably in PromptQuorum's MCP tests ... (44 words)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead shortened to 44 words, runtime-layer and other-tests sections, 3 FAQs (runtime setup, sub-7B, newer models), DE meta within budget, DE legal wording hedged",
+    "queries": [
+      "best local model for tool calling",
+      "best small model for tool calling",
+      "best local llm for tool calling",
+      "best tool calling platform",
+      "best tool calling local llm"
+    ],
+    "baseline": {
+      "position": 7.74,
+      "impressions": 8741,
+      "clicks": 56,
+      "ctr": 0.006406589635053197,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "68b22879-b4af-4119-9f45-e26be76f4479",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
+    "date": "2026-12-22T23:54:19.883Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQ on best platform and how to enable tool calling in Ollama, LM Studio, llama.cpp, vLLM; 2 more FAQs",
+    "queries": [
+      "best tool calling platform",
+      "best tool calling tools"
+    ],
+    "baseline": {
+      "position": 17.12,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27fde0f1-d7fa-43bd-a95b-4e2530274945",
+    "slug": "/power-local-llm/local-ai-image-generation-vs-cloud",
+    "date": "2026-12-22T23:54:58.334Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Run FLUX, SD 3.5 and Qwen-Image free on your own GPU, or use Adobe Firefly and getimg.ai in the cloud. VRAM, licenses and fine print compared.",
+        "new": "Compare FLUX, SD 3.5, Qwen-Image and Z-Image Turbo on your own GPU with Adobe Firefly and getimg.ai in the cloud: VRAM, licenses and prices."
+      }
+    ],
+    "reason": "batch4 full refresh 2026-12-23: Qwen-Image-2.1 licence correction, Z-Image Turbo, prices with read dates, interfaces and break-even sections, 9 new heroes, meta rewrites for KO/JA/ES/DE query coverage",
+    "queries": [
+      "로컬 ai 이미지 생성",
+      "로컬 이미지 생성 ai",
+      "로컬 ai 이미지 생성 모델",
+      "flux ai ローカル",
+      "画像生成ai ローカル 比較",
+      "hay algun modelo local para generacion de imagenes",
+      "flux lokal"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 5680,
+      "clicks": 113,
+      "ctr": 0.0199,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e82d0387-c67c-4015-abca-06e2120cc0ef",
+    "slug": "/power-local-llm/ultimate-vocal-remover-review",
+    "date": "2026-12-23T00:13:39.883Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Ultimate Vocal Remover Review: Free Local Stem Splitter",
+        "new": "Ultimate Vocal Remover 6 Review: Free Stem Splitter"
+      }
+    ],
+    "reason": "Page refreshed for UVR 6 (released 2026-12-11, v6.0.3 2026-12-18): title/meta aligned to the 'ultimate vocal remover 6' and uvr6 queries, FAQ for Linux, safe download and installer choice, new heroes",
+    "queries": [
+      "ultimate vocal remover",
+      "ultimate vocal remover 6",
+      "uvr6",
+      "ultimate vocal remover linux",
+      "uvr"
+    ],
+    "baseline": {
+      "position": 9.72,
+      "impressions": 5026,
+      "clicks": 26,
+      "ctr": 0.005173099880620772,
+      "period": "2026-11-26..2026-12-23 (28d)"
     },
     "deployedAt": null
   }
