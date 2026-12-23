@@ -136410,5 +136410,140 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "23175a2d-0013-44de-b130-ae36249aa76d",
+    "slug": "power-local-llm/fablecut-review",
+    "date": "2026-12-23T16:05:03.136Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "FableCut Review: AI-Agent-Driven Video Editor",
+        "new": "FableCut Review: Browser Video Editor for AI Agents"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "FableCut is a free, open-source browser video editor that AI agents can drive over MCP or REST, editing one project.json timeline while clips stay on your disk.",
+        "new": "FableCut review: a browser video editor with one project.json timeline that AI agents edit over MCP or REST. Version 1.24.0, MIT license per its site."
+      },
+      {
+        "field": "de.title",
+        "old": "FableCut Review: Der Browser-Videoeditor, den KI-Agenten steuern können",
+        "new": "FableCut Rezension: Der Browser-Videoeditor, den KI-Agenten steuern können"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "FableCut Review: KI-Agent-gesteuerter Videoeditor",
+        "new": "FableCut Rezension: Browser-Videoeditor für KI-Agenten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "FableCut ist ein kostenloser, quelloffener Browser-Videoeditor, den KI-Agenten über MCP oder REST steuern können, mit einer project.json-Timeline, während Clips auf Ihrer Festplatte bleiben.",
+        "new": "FableCut Rezension: Browser-Videoeditor, dessen project.json-Timeline KI-Agenten über MCP oder REST bearbeiten. Version 1.24.0, laut Website MIT-Lizenz."
+      },
+      {
+        "field": "fr.title",
+        "old": "FableCut : l\\'éditeur vidéo dans le navigateur que des agents IA peuvent piloter",
+        "new": "Avis sur FableCut : l\\'éditeur vidéo dans le navigateur que des agents IA peuvent piloter"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "FableCut : éditeur vidéo piloté par un agent IA",
+        "new": "Avis sur FableCut : éditeur vidéo pour agents IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "FableCut est un éditeur vidéo gratuit et open source dans le navigateur, piloté par des agents IA via MCP ou REST, avec une timeline project.json et des clips qui restent sur votre disque.",
+        "new": "Avis sur FableCut : éditeur vidéo web dont la timeline project.json se pilote par agent IA via MCP ou REST. Version 1.24.0, licence MIT selon le site."
+      },
+      {
+        "field": "es.title",
+        "old": "FableCut: el editor de vídeo en el navegador que pueden manejar agentes de IA",
+        "new": "Reseña de FableCut: el editor de vídeo en el navegador que pueden manejar agentes de IA"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "FableCut: editor de vídeo guiado por un agente de IA",
+        "new": "Reseña de FableCut: editor de vídeo para agentes IA"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "FableCut es un editor de vídeo gratuito y de código abierto en el navegador que los agentes de IA pueden manejar vía MCP o REST, con una línea de tiempo project.json y clips en tu disco.",
+        "new": "Reseña de FableCut: editor de vídeo en el navegador con línea de tiempo project.json que editan agentes de IA por MCP o REST. Versión 1.24.0, licencia MIT."
+      },
+      {
+        "field": "pt.title",
+        "old": "FableCut: o editor de vídeo no navegador que agentes de IA podem controlar",
+        "new": "Análise do FableCut: o editor de vídeo no navegador que agentes de IA podem controlar"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "FableCut: editor de vídeo controlado por agente de IA",
+        "new": "Análise do FableCut: editor de vídeo para agentes de IA"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "FableCut é um editor de vídeo gratuito e de código aberto no navegador que agentes de IA podem controlar via MCP ou REST, com uma linha do tempo project.json e clipes no seu disco.",
+        "new": "Análise do FableCut: editor de vídeo no navegador com linha do tempo project.json que agentes de IA editam por MCP ou REST. Versão 1.24.0, licença MIT."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "FableCutレビュー：AIエージェント駆動の動画エディタ",
+        "new": "FableCutレビュー：AIエージェント向け動画エディタ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "FableCutは無料・オープンソースのブラウザ動画エディタで、AIエージェントがMCPやRESTで操作でき、project.jsonタイムラインを編集してもクリップは自分のディスクに残ります。",
+        "new": "FableCutレビュー：AIエージェントがMCPやRESTでproject.jsonタイムラインを編集できるブラウザ動画エディタ。バージョン1.24.0、公式サイトによるとMITライセンス。"
+      },
+      {
+        "field": "zh.title",
+        "old": "FableCut 评测：AI 智能体可驱动的浏览器视频编辑器",
+        "new": "FableCut 点评：AI 智能体可驱动的浏览器视频编辑器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "FableCut 评测：AI 智能体驱动的视频编辑器",
+        "new": "FableCut 点评：AI 智能体驱动的视频编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "FableCut 是一款免费开源的浏览器视频编辑器，AI 智能体可通过 MCP 或 REST 驱动，编辑 project.json 时间线时剪辑文件始终保留在你自己的磁盘上。",
+        "new": "FableCut 点评：浏览器视频编辑器，AI 智能体可通过 MCP 或 REST 编辑 project.json 时间线。版本 1.24.0，据官网采用 MIT 许可证。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة FableCut: محرر فيديو يقوده وكيل ذكاء اصطناعي",
+        "new": "مراجعة FableCut: محرر فيديو بالمتصفح لوكلاء الذكاء"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "FableCut محرر فيديو مجاني ومفتوح المصدر في المتصفح يمكن لوكلاء الذكاء الاصطناعي التحكم فيه عبر MCP أو REST، مع خط زمني project.json بينما تبقى الملفات على قرصك.",
+        "new": "مراجعة FableCut: محرر فيديو في المتصفح يعدّل وكلاء الذكاء الاصطناعي خطه الزمني project.json عبر MCP أو REST. الإصدار 1.24.0 ورخصة MIT بحسب موقعه."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "FableCut 리뷰: AI 에이전트 기반 영상 편집기",
+        "new": "FableCut 리뷰: AI 에이전트용 브라우저 영상 편집기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "FableCut은 AI 에이전트가 MCP나 REST로 조작할 수 있는 무료 오픈소스 브라우저 영상 편집기로, project.json 타임라인을 편집해도 클립은 본인 디스크에 그대로 남습니다.",
+        "new": "FableCut 리뷰: AI 에이전트가 MCP나 REST로 project.json 타임라인을 편집하는 브라우저 영상 편집기. 버전 1.24.0, 공식 사이트 기준 MIT 라이선스."
+      }
+    ],
+    "reason": "Batch 6 refresh: titles and meta rewritten with read-form attribution, version 1.24.0, query coverage for fable cut",
+    "queries": [
+      "fablecut",
+      "fable cut"
+    ],
+    "baseline": {
+      "position": 12.94,
+      "impressions": 194,
+      "clicks": 1,
+      "ctr": 0.005154639175257732,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
