@@ -1,0 +1,1212 @@
+
+## 2026-12-23 (vs origin/main)
+- PapersGPT is an open-source (AGPL-3.0) plugin for the Zotero reference manager that chats with PDFs, searches a whole library, runs Deep Research, tracks new papers and saves results as Zotero notes. According to GitHub, version 5.1.0 appeared on 21 December 2026. This review is based on the maker\'
+- PapersGPT is an AGPL-3.0 Zotero plugin for PDF chat, library search and Deep Research with cloud or local models and MCP. Plans, privacy, limits.
+- PapersGPT adds PDF chat, whole-library search, Deep Research and paper tracking to Zotero, with cloud or local models and an MCP server. Open source, trial plus paid plans.
+- **According to GitHub and the maker (read on 23 December 2026), PapersGPT is an open-source (AGPL-3.0) Zotero plugin that chats with PDFs, searches a whole library and runs Deep Research; version 5.1.0 appeared on 21 December 2026.** PromptQuorum has not tested it.
+- PapersGPT is a plugin that adds AI chat, search and Deep Research to the Zotero reference manager. It suits researchers and students who already keep their papers in Zotero and want answers with citations that link back to the source paper.
+- Zotero plugin (.xpi), version 5.1.0 (GitHub release, 21 December 2026); Zotero 7 to 10 on macOS, Windows and Linux, per the README.
+- Price: free trial plus paid plans listed at $29, $59 and $99 on the maker\'s pricing page; other pages differ on billing details. License AGPL-3.0.
+- Chat with one PDF in the right sidebar, several PDFs or the whole library; Deep Research, Literature Radar, AutoPilot and phone remote control.
+- Per the maker, it works with 30+ cloud models, your own key, Ollama or built-in local models, and offers an MCP server for Claude, Cursor and others.
+- The privacy policy is dated 25 May 2024; check the data flow of cloud models, built-in credits, Deep Research and remote control before using confidential papers.
+- What PromptQuorum Could Not Verify
+- PapersGPT lets you chat with PDFs, search your entire library, run Deep Research and track new papers from inside Zotero, using cloud or local AI models.
+- Open source under AGPL-3.0. The maker\'s pricing page (read on 23 December 2026) lists a free trial and Basic $29, Premium $59 and Business $99 plans plus USD top-ups; other maker pages show different credit figures, so check the pricing page before buying.
+- Installs as an .xpi file inside Zotero 7 to 10 (macOS, Windows, Linux); Zotero must already be installed. According to GitHub, version 5.1.0 appeared on 21 December 2026.
+- According to the GitHub release notes, Deep Research arrived in v3.0.0, phone remote control in v4.0.0, and right-sidebar PDF chat, page-level OCR reading and selected-text help in v5.0.0.
+- PromptQuorum has not tested the plugin. The privacy policy is dated 25 May 2024 and does not describe built-in credits, Deep Research or remote control.
+- The maker says parsing, indexing and search run locally. Whether chats that use the built-in balance or credits pass through a PapersGPT server is not documented on the pages PromptQuorum read.
+- **PapersGPT is a Zotero plugin that adds AI chat, whole-library search, Deep Research, paper tracking and batch reading to the PDFs in your library.**
+- The project is published by "PapersGPT Team" under AGPL-3.0 (GitHub: papersgpt/papersgpt-for-zotero). According to GitHub (read on 23 December 2026), the latest release, v5.1.0, appeared on 21 December 2026 and the last commit on the main branch was on 22 December 2026 (a README change), so developm
+- The maker lists these core features: Deep Research, which per the README investigates a question across your library and prepares a report with citations, using an installed and signed-in Codex first, then Claude Code, otherwise a built-in agent; whole-library search across all PDFs; Literature Rada
+- The GitHub release notes place Deep Research in v3.0.0 (1 December 2026), phone remote control in v4.0.0 (9 December), the right-sidebar PDF chat, page-level OCR reading and selected-text help in v5.0.0 (14 December), and a Pro plan with 20 models usable without an API key, billed by token usage aft
+- Plans gate features. Per the pricing page (read on 23 December 2026), Basic is listed at $29, Premium at $59 and Business at $99, with Enterprise on request. Basic does not include Deep Research; Premium and Business do. Whole-library chat is limited to 500, 1,000 and 2,000 PDFs and multi-PDF chat t
+- The README says to download the .xpi file (papersgpt-v5.1.0.xpi) from the GitHub release page and install it in Zotero; the maker\'s Quickstart guide has the steps. On first use you pick a model: a cloud model with the built-in trial (no API key needed to start, per the README), your own key, Ollama
+- [Zotero plugin](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- Download papersgpt-v5.1.0.xpi, install in Zotero 7–10
+- [Quickstart guide](https://www.papersgpt.com/en/quickstart)
+- PapersGPT is a plugin, not a standalone app, so it needs Zotero. According to the MCP page, search and retrieval work without Zotero being open, while the write tools need Zotero running with the plugin installed. PromptQuorum did not install or scan the .xpi file.
+- Internet; built-in trial or balance, or own key
+- Download from Hugging Face; list fits GPU memory
+- Codex or Claude Code optional (own sign-in)
+- Computer and Zotero must stay running
+- The pricing page says USD top-ups and licenses need PapersGPT 5.1.0 or later. According to the maker\'s local-models page, only models that fit your GPU memory are listed, setup needs a connection to GitHub and Hugging Face, and Windows firewall or antivirus software may prompt or flag the agent. Th
+- **PapersGPT\'s core is AI chat over your Zotero PDFs, with search, Deep Research, tracking and agent connections around it.** All items below are maker claims from the website and README.
+- Chat with a single PDF in Zotero\'s right sidebar (new in v5.0.0), or with several PDFs or a whole collection selected in the main window.
+- Reading aids new in v5.0.0, per the README: OCR to ask about a specific PDF page and AI help with selected text. The README warns that OCR and AI output can contain errors.
+- Deep Research: ask a research question and get a report with citations. PapersGPT uses a signed-in Codex first, then Claude Code, otherwise its built-in agent; the maker says provider costs and account limits can apply.
+- AutoPilot: set a research goal and let it read a collection and write findings into structured Zotero notes; the pricing page lists 20, 100 and 300 papers per run on Basic, Premium and Business, and the maker says it can run overnight.
+- Phone remote control: send questions or research tasks from your phone to PapersGPT in desktop Zotero. The computer and Zotero must be running and reachable. A separate DocsAgent iPhone app offers a pocket Zotero library; the release notes say it is available in all regions except mainland China and
+- A Zotero MCP server, built on the DocsAgent package, for Claude Desktop, Claude Code, Cursor and other MCP clients. Per the MCP page, search works without opening Zotero, while write tools (importing items, adding notes, tagging) need the enableWrites setting and a running Zotero.
+- Developer-reported scale figures: the maker\'s benchmark report lists 10,000 PDFs (42 GB, 169,681 pages) indexed in 421 seconds with a 19.5 ms average retrieval, measured on a MacBook Pro with an Intel Core i9 under macOS 14.3.1 with PapersGPT v1.5.0. PromptQuorum did not reproduce it.
+- **The maker says parsing, indexing and search run on your computer and that cloud models receive the context a request needs, but the privacy policy is dated 25 May 2024 and does not describe built-in credits, Deep Research or remote control.**
+- According to the privacy policy (effective 25 May 2024), the app does not collect API keys, chat messages or usage history, which stay on your computer, and requests go directly to the OpenAI, Anthropic or Google APIs without a middle server. Using the app needs no registration. The policy says anon
+- The maker\'s FAQ says local inference can keep document context and questions on your computer when you use a local model or a locally hosted Ollama endpoint, that cloud models send the context needed for the request to the selected provider, and that downloads, license activation and Literature Rad
+- The pages PromptQuorum read do not say whether chats that use the built-in balance or credits are routed through a PapersGPT server, nor how the phone reaches the desktop, so check this before using confidential or unpublished papers. The policy, terms and refund policy name no company, address or g
+- Maker: context can stay on your computer
+- Maker: needed context goes to the provider
+- Provider terms apply; data flow not described
+- Route phone to computer not described
+- Maker: queries go straight to source APIs
+- Onward flow not described; depends on client
+- Readers who want to ask about a page or a selected passage while the paper stays open in Zotero.
+- What PromptQuorum Could Not Verify
+- Not a fit: people who want one clear price. The maker\'s pages differ on credits, trial limits and refund terms.
+- Unverified: answer quality, citation accuracy, OCR results, Deep Research reports and AutoPilot results. PromptQuorum has not run the plugin.
+- Unverified: speed and resource use. The maker\'s benchmark is developer-reported; PromptQuorum did not reproduce it and found no independent figures.
+- Unverified: free-trial terms. The home page lists 10 trial runs for Deep Research, 5 for whole-library chat and 5 for AutoPilot, the free-trial guide says new users may receive 20 free trial credits, and the FAQ says unlicensed users get 10 lifetime Deep Research trial runs (all read on 23 December 
+- Unverified: prices and billing. The pricing page lists $29, $59 and $99 with a Monthly and Lifetime switch but no stated period, and included USD balances of $3, $6 and $10. The home page lists the same prices with 500, 700 and 1,000 credits. The refund policy\'s example uses a $49 Basic yearly plan
+- Unverified: refund terms. The terms page says "We offer a 14-day money-back guarantee" next to a one-time license for one macOS device; the separate refund policy describes yearly plans and a full refund within 14 days only if less than 10% of the credits are used, with pro-rata refunds otherwise. P
+- Unverified: whether chats that use the built-in balance pass through a PapersGPT server, where Deep Research and phone remote-control data travel, and what the 2024 privacy policy covers after these features.
+- Unverified: the company or country behind the project, the user numbers and ratings the site shows (the home page says 1228+ researchers, the README says 50,000+), and independent reviews. PromptQuorum found none, and a SourceForge mirror page it read shows no reviews.
+- Unverified: version information. The site\'s changelog page still ends at v0.6.0 although its download button links to v5.1.0, and the home page says Deep Research arrived in 4.0.0 while GitHub\'s notes place it in v3.0.0; this review uses GitHub.
+- Unverified: local-model names. The local-models page lists gemma-3, qwen-3 and gpt-oss-20b, while the README names Gemma 4 and Qwen 3.5.
+- **PapersGPT is a Zotero plugin; PromptQuorum has not compared it with the alternatives hands-on.** The first group below are other Zotero plugins and MCP servers, described from their own pages (read on 23 December 2026); the rest are document-chat and research tools in the directory, described from
+- Zotero plugin; AGPL-3.0; free trial + paid plans
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Zotero plugin; API keys, local models, Codex, Claude Code
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Zotero 10+ plugin; AGPL-3.0; Ollama or vLLM possible
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Zotero 7–10 plugin; MIT; local or cloud LLMs
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- Sidebar chat; MIT; own OpenAI-compatible API
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- MCP server and CLI; independent community project
+- Partly. The code is open source under AGPL-3.0. Per the maker\'s pricing page and home page (read on 23 December 2026), there is a free trial with limits and paid plans (Basic $29, Premium $59, Business $99, Enterprise on request) plus USD top-ups. The pages differ on billing period, credits and tri
+- Yes for the plugin: it installs as an .xpi file in Zotero 7 to 10. The MCP server can index and search a Zotero library without opening Zotero, per the maker\'s MCP page; its write tools need Zotero running.
+- Install Zotero, download papersgpt-v5.1.0.xpi from the GitHub release page, and install it in Zotero as the README and Quickstart describe. PromptQuorum did not run the installation.
+- Per the README, yes: built-in local models such as Gemma 4, Qwen 3.5 and Mistral 7B download from Hugging Face and run on your computer, and indexing and search are local. The local-models page says setup needs a connection to GitHub and Hugging Face. You can also use Ollama or a custom OpenAI-compa
+- Yes, per the maker. The Zotero MCP server, built on the DocsAgent package, works with MCP clients such as Claude Desktop, Claude Code and Cursor. Start the search core with npx @docsagent/docsagent start or pip install docsagent-mcp, then add the server to your client\'s MCP settings; the README say
+- Per the README, it delivers a daily digest of new papers on topics you subscribe to, from arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv and medRxiv. Queries go from your machine to those sources with no relay server, according to the maker. The pricing page lists Explore from Basic 
+- AutoPilot reads a whole collection toward a research goal and writes findings into structured Zotero notes; the maker says it can run overnight on cloud or local models. The pricing page lists it from Premium upward, with 20 papers per run on Basic, 100 on Premium and 300 on Business. PromptQuorum h
+- Per the maker: 30+ cloud models, your own API key, a custom OpenAI-compatible endpoint, Ollama, or built-in local models such as Gemma 4, Qwen 3.5 and Mistral 7B downloaded from Hugging Face. The pricing page says the USD balance switches between 23 models without an API key.
+- Yes, per the maker: tick "Search entire library" to retrieve passages across all indexed PDFs and get one synthesized answer. The pricing page lists whole-library chat from the Basic plan upward, limited to 500, 1,000 and 2,000 PDFs on Basic, Premium and Business.
+- The maker says every answer, including a Deep Research report, carries click-to-jump citations that open the cited paper. The maker also tells readers to check explanations against the original PDF. PromptQuorum has not checked citation accuracy.
+- The maker says parsing, indexing and search run locally and that cloud models receive the context a request needs. The privacy policy dates from 25 May 2024, and the pages PromptQuorum read do not say whether chats that use the built-in balance pass through a PapersGPT server or where Deep Research 
+- According to GitHub (read on 23 December 2026), v5.1.0 appeared on 21 December 2026, nine releases appeared between 19 November and 21 December 2026, and the last commit was on 22 December 2026 (a README change). The site\'s changelog page ends at v0.6.0, so this review takes its version information
+- What is Deep Research in PapersGPT?
+- Per the README, Deep Research investigates a question across your Zotero library and prepares a report with citations to review. PapersGPT uses an installed and signed-in Codex first, then Claude Code, otherwise its built-in agent, and provider costs and account limits can apply. The pricing page li
+- Can I control PapersGPT from my phone?
+- Per the README, you can send questions and research tasks from your phone to PapersGPT in desktop Zotero, but the computer and Zotero must be running and reachable; work runs on the computer, not in a mobile Zotero app. The pages PromptQuorum read do not describe the route between the devices. The p
+- What changed in PapersGPT 5?
+- According to the README and release notes, v5.0.0 (14 December 2026) moved single-PDF chat to Zotero\'s right sidebar and added OCR reading of a specific page and AI help with selected text, and v5.1.0 (21 December 2026) added a Pro plan with 20 models usable without an API key, billed by token usag
+- Can I get a refund on PapersGPT?
+- The maker\'s pages differ. The terms page says "We offer a 14-day money-back guarantee" for a one-time license; the refund policy describes a full refund within 14 days if less than 10% of a plan\'s credits are used and pro-rata refunds after that, and asks you to email from the purchase address. Re
+- **PapersGPT is worth a look if your papers already live in Zotero and you want cited AI answers, library-wide search, Deep Research and paper tracking in the same place.**
+- On paper it covers a lot: single and multi-PDF chat in the sidebar, page-level OCR reading, whole-library search, Literature Radar, AutoPilot, Deep Research with Codex or Claude Code, phone remote control, cloud and local models, Ollama, an MCP server and frequent releases (nine between 19 November 
+- The trade-offs are real. It only works inside Zotero, price, credit and refund details differ across the maker\'s pages, the privacy policy dates from 2024 and does not describe the newer features, and no company or country is named. PromptQuorum has not tested the plugin, so try it on a small colle
+- [PapersGPT website](https://www.papersgpt.com/en) — features, plans, models, FAQ and user numbers, read on 23 December 2026.
+- [Pricing page](https://www.papersgpt.com/en/pricing) — plans, limits, USD top-ups and version requirement, read on 23 December 2026.
+- [FAQ](https://www.papersgpt.com/en/faq) — free-trial, Deep Research and privacy statements, read on 23 December 2026.
+- [Free trial guide](https://www.papersgpt.com/en/guide) — trial credits and how to claim them, read on 23 December 2026.
+- [Quickstart](https://www.papersgpt.com/en/quickstart) — install steps and Zotero versions named, read on 23 December 2026.
+- [Zotero MCP server page](https://www.papersgpt.com/en/mcpserver) — MCP install commands, clients and write tools, read on 23 December 2026.
+- [Local models page](https://www.papersgpt.com/en/localllms) — model list, download source and setup notes, read on 23 December 2026.
+- [Deep Research post](https://www.papersgpt.com/en/blogs/zotero-codex-claude-deep-research) — agent order, costs and data-flow statements, read on 23 December 2026.
+- [Remote control post](https://www.papersgpt.com/en/blogs/remote-control-zotero-from-phone) — phone requirements and what it does not describe, read on 23 December 2026.
+- [Privacy policy](https://www.papersgpt.com/en/privacy/privacy_policy) — data handling, effective 25 May 2024, read on 23 December 2026.
+- [Terms and conditions](https://www.papersgpt.com/en/terms/terms_and_conditions) — license and refund wording, company and country details, read on 23 December 2026.
+- [Refund policy](https://www.papersgpt.com/en/refund-policy) — refund conditions for yearly plans, read on 23 December 2026.
+- [Changelog page](https://www.papersgpt.com/en/resources/changelog) — version history shown on the site, read on 23 December 2026.
+- [GitHub repository](https://github.com/papersgpt/papersgpt-for-zotero) — repository, license, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme) — features, compatibility, quickstart, MCP and skill, read on 23 December 2026.
+- [Benchmark report](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md) — developer-reported scale figures and test machine, read on 23 December 2026.
+- [GitHub releases](https://github.com/papersgpt/papersgpt-for-zotero/releases) — release dates and notes from v2.3.0 to v5.1.0, read on 23 December 2026.
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) — an alternative Zotero plugin, its own README, read on 23 December 2026.
+- [Zocrates forum post](https://forums.zotero.org/discussion/134727/) — an alternative plugin, its maker\'s announcement, read on 23 December 2026.
+- [ZotExtract](https://samyateia.github.io/ZotExtract/) — an alternative plugin, its own site, read on 23 December 2026.
+- [Zotero AI Reader forum post](https://forums.zotero.org/discussion/134384/) — an alternative plugin, its maker\'s announcement, read on 23 December 2026.
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) — an independent MCP server and CLI, its own README, read on 23 December 2026.
+- PapersGPT ist ein Open-Source-Plugin (AGPL-3.0) für die Literaturverwaltung Zotero, das mit PDFs chattet, eine ganze Bibliothek durchsucht, Deep Research ausführt, neue Paper verfolgt und Ergebnisse als Zotero-Notizen speichert. Laut GitHub erschien Version 5.1.0 am 21. Dezember 2026. Diese Rezensio
+- PapersGPT: AGPL-3.0-Zotero-KI-Plugin für PDF-Chat, Bibliothekssuche und Deep Research mit Cloud- oder lokalen Modellen und MCP. Tarife, Datenschutz.
+- PapersGPT ergänzt Zotero um PDF-Chat, Bibliothekssuche, Deep Research und Paper-Tracking, mit Cloud- oder lokalen Modellen und MCP-Server. Open Source, Testphase plus Bezahlpläne.
+- **Laut GitHub und Entwickler (gelesen am 23. Dezember 2026) ist PapersGPT ein quelloffenes (AGPL-3.0) Zotero-Plugin, das mit PDFs chattet, eine ganze Bibliothek durchsucht und Deep Research ausführt; Version 5.1.0 erschien am 21. Dezember 2026.** PromptQuorum hat es nicht getestet.
+- PapersGPT ist ein Plugin, das die Literaturverwaltung Zotero um KI-Chat, Suche und Deep Research erweitert. Es eignet sich für Forschende und Studierende, die ihre Paper bereits in Zotero ablegen und Antworten mit Quellenangaben möchten, die zum Ursprungs-Paper zurückführen.
+- Zotero-Plugin (.xpi), Version 5.1.0 (GitHub-Release, 21. Dezember 2026); Zotero 7 bis 10 unter macOS, Windows und Linux, laut README.
+- Preis: Testphase plus Bezahlpläne, auf der Preisseite des Entwicklers mit 29, 59 und 99 $ gelistet; andere Seiten weichen bei Abrechnungsdetails ab. Lizenz AGPL-3.0.
+- Chat mit einem PDF in der rechten Seitenleiste, mit mehreren PDFs oder der ganzen Bibliothek; Deep Research, Literature Radar, AutoPilot und Fernsteuerung per Smartphone.
+- Laut Entwickler arbeitet es mit über 30 Cloud-Modellen, Ihrem eigenen Schlüssel, Ollama oder integrierten lokalen Modellen und bietet einen MCP-Server für Claude, Cursor und andere.
+- Die Datenschutzerklärung stammt vom 25. Mai 2024; prüfen Sie den Datenfluss von Cloud-Modellen, integrierten Credits, Deep Research und Fernsteuerung, bevor Sie vertrauliche Paper nutzen.
+- Was PromptQuorum nicht überprüfen konnte
+- PapersGPT lässt Sie direkt in Zotero mit PDFs chatten, Ihre gesamte Bibliothek durchsuchen, Deep Research ausführen und neue Paper verfolgen, mit Cloud- oder lokalen KI-Modellen.
+- Open Source unter AGPL-3.0. Die Preisseite des Entwicklers (gelesen am 23. Dezember 2026) nennt eine Testphase sowie die Pläne Basic (29 $), Premium (59 $) und Business (99 $) plus USD-Aufladungen; andere Seiten des Entwicklers zeigen abweichende Credit-Angaben, prüfen Sie die Preisseite also vor de
+- Wird als .xpi-Datei in Zotero 7 bis 10 installiert (macOS, Windows, Linux); Zotero muss bereits installiert sein. Laut GitHub erschien Version 5.1.0 am 21. Dezember 2026.
+- Laut den GitHub-Release-Notes kam Deep Research mit v3.0.0, die Fernsteuerung per Smartphone mit v4.0.0 sowie Chat in der rechten Seitenleiste, OCR-Lesen einzelner Seiten und Hilfe zu markiertem Text mit v5.0.0.
+- PromptQuorum hat das Plugin nicht getestet. Die Datenschutzerklärung stammt vom 25. Mai 2024 und beschreibt weder integrierte Credits noch Deep Research oder Fernsteuerung.
+- Laut Entwickler laufen Parsing, Indexierung und Suche lokal. Ob Chats mit dem integrierten Guthaben oder den Credits über einen PapersGPT-Server laufen, ist auf den von PromptQuorum gelesenen Seiten nicht dokumentiert.
+- **PapersGPT ist ein Zotero-Plugin, das den PDFs Ihrer Bibliothek KI-Chat, Bibliothekssuche, Deep Research, Paper-Tracking und Stapelverarbeitung hinzufügt.**
+- Das Projekt wird vom „PapersGPT Team“ unter AGPL-3.0 veröffentlicht (GitHub: papersgpt/papersgpt-for-zotero). Laut GitHub (gelesen am 23. Dezember 2026) erschien das aktuelle Release v5.1.0 am 21. Dezember 2026, und der letzte Commit auf dem Hauptzweig stammt vom 22. Dezember 2026 (eine README-Änder
+- Der Entwickler nennt diese Kernfunktionen: Deep Research, das laut README eine Frage über Ihre Bibliothek untersucht und einen Bericht mit Quellenangaben erstellt, zuerst mit einem installierten und angemeldeten Codex, dann mit Claude Code, sonst mit einem eingebauten Agenten; Suche über die gesamte
+- Die GitHub-Release-Notes ordnen Deep Research v3.0.0 (1. Dezember 2026) zu, die Fernsteuerung per Smartphone v4.0.0 (9. Dezember), den Chat in der rechten Seitenleiste, das OCR-Lesen einzelner Seiten und die Hilfe zu markiertem Text v5.0.0 (14. Dezember) sowie einen Pro-Plan mit 20 Modellen ohne API
+- Die Pläne schalten Funktionen frei. Laut Preisseite (gelesen am 23. Dezember 2026) kostet Basic 29 $, Premium 59 $ und Business 99 $, Enterprise auf Anfrage. Basic enthält kein Deep Research; Premium und Business enthalten es. Der Chat über die ganze Bibliothek ist auf 500, 1.000 und 2.000 PDFs begr
+- Laut README laden Sie die .xpi-Datei (papersgpt-v5.1.0.xpi) von der GitHub-Release-Seite herunter und installieren sie in Zotero; die Schritte stehen in der Quickstart-Anleitung des Entwicklers. Bei der ersten Nutzung wählen Sie ein Modell: ein Cloud-Modell mit der integrierten Testversion (laut REA
+- [Zotero-Plugin](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- papersgpt-v5.1.0.xpi laden, in Zotero 7–10 installieren
+- [Quickstart-Anleitung](https://www.papersgpt.com/de/quickstart)
+- [MCP-Server (npm)](https://www.papersgpt.com/de/mcpserver)
+- [MCP-Server (Python)](https://www.papersgpt.com/de/mcpserver)
+- PapersGPT ist ein Plugin und keine eigenständige App, daher braucht es Zotero. Laut MCP-Seite funktionieren Suche und Abruf, ohne dass Zotero geöffnet ist; die Schreibwerkzeuge brauchen ein laufendes Zotero mit installiertem Plugin. PromptQuorum hat die .xpi-Datei weder installiert noch gescannt.
+- Internet; Testversion, Guthaben oder eigener Schlüssel
+- Download von Hugging Face; Liste passt zum GPU-Speicher
+- Codex oder Claude Code optional (eigene Anmeldung)
+- Rechner und Zotero müssen laufen
+- Laut Preisseite brauchen USD-Aufladungen und Lizenzen mindestens PapersGPT 5.1.0. Laut der Seite des Entwicklers zu lokalen Modellen werden nur Modelle gelistet, die in Ihren GPU-Speicher passen; die Einrichtung braucht eine Verbindung zu GitHub und Hugging Face, und die Windows-Firewall oder Antivi
+- **Der Kern von PapersGPT ist KI-Chat über Ihre Zotero-PDFs, ergänzt um Suche, Deep Research, Tracking und Agentenanbindung.** Alle Punkte unten sind Aussagen des Entwicklers aus Website und README.
+- Chat mit einem einzelnen PDF in der rechten Seitenleiste von Zotero (neu in v5.0.0) oder mit mehreren PDFs bzw. einer ganzen Sammlung, die Sie im Hauptfenster auswählen.
+- Lesehilfen, neu in v5.0.0 laut README: OCR, um nach einer bestimmten PDF-Seite zu fragen, und KI-Hilfe zu markiertem Text. Die README warnt, dass OCR- und KI-Ausgaben Fehler enthalten können.
+- Deep Research: Sie stellen eine Forschungsfrage und erhalten einen Bericht mit Quellenangaben. PapersGPT nutzt zuerst einen angemeldeten Codex, dann Claude Code, sonst den eingebauten Agenten; laut Entwickler können Anbieterkosten und Kontolimits anfallen.
+- AutoPilot: Sie legen ein Forschungsziel fest, und es liest eine Sammlung und schreibt die Ergebnisse in strukturierte Zotero-Notizen; die Preisseite nennt 20, 100 und 300 Paper pro Lauf bei Basic, Premium und Business, und laut Entwickler kann es über Nacht laufen.
+- Smartphone-Fernsteuerung: Sie senden Fragen oder Rechercheaufträge vom Smartphone an PapersGPT in Zotero auf dem Desktop. Rechner und Zotero müssen laufen und erreichbar sein. Eine separate iPhone-App namens DocsAgent bietet eine Zotero-Bibliothek für unterwegs; laut Release-Notes ist sie in allen R
+- Ein Zotero-MCP-Server auf Basis des DocsAgent-Pakets für Claude Desktop, Claude Code, Cursor und andere MCP-Clients. Laut MCP-Seite funktioniert die Suche, ohne Zotero zu öffnen, während Schreibwerkzeuge (Einträge importieren, Notizen hinzufügen, Tags setzen) die Einstellung enableWrites und ein lau
+- Vom Entwickler berichtete Skalierungswerte: Der Benchmark-Bericht des Entwicklers nennt 10.000 PDFs (42 GB, 169.681 Seiten), in 421 Sekunden indexiert, mit 19,5 ms mittlerer Abrufzeit, gemessen auf einem MacBook Pro mit Intel Core i9 unter macOS 14.3.1 mit PapersGPT v1.5.0. PromptQuorum hat das nich
+- **Laut Entwickler laufen Parsing, Indexierung und Suche auf Ihrem Rechner, und Cloud-Modelle erhalten den Kontext, den eine Anfrage braucht; die Datenschutzerklärung stammt jedoch vom 25. Mai 2024 und beschreibt integrierte Credits, Deep Research und Fernsteuerung nicht.**
+- Laut Datenschutzerklärung (gültig ab 25. Mai 2024) erhebt die App weder API-Schlüssel noch Chatnachrichten oder Nutzungsverlauf, die auf Ihrem Rechner bleiben, und Anfragen gehen ohne Zwischenserver direkt an die APIs von OpenAI, Anthropic oder Google. Für die Nutzung ist keine Registrierung nötig. 
+- Die FAQ des Entwicklers sagt, lokale Inferenz könne Dokumentkontext und Fragen auf Ihrem Rechner halten, wenn Sie ein lokales Modell oder einen lokal betriebenen Ollama-Endpunkt nutzen; Cloud-Modelle senden den für die Anfrage nötigen Kontext an den gewählten Anbieter; Downloads, Lizenzaktivierung u
+- Die von PromptQuorum gelesenen Seiten sagen nicht, ob Chats mit dem integrierten Guthaben oder den Credits über einen PapersGPT-Server laufen, und auch nicht, wie das Smartphone den Desktop erreicht; klären Sie das, bevor Sie vertrauliche oder unveröffentlichte Paper verwenden. Datenschutzerklärung,
+- Lokales Modell oder Ollama
+- Entwickler: Kontext kann auf Ihrem Rechner bleiben
+- Cloud-Modell, eigener Schlüssel
+- Entwickler: nötiger Kontext geht an den Anbieter
+- Integrierte Testversion, Guthaben
+- Anbieterbedingungen gelten; Datenfluss nicht beschrieben
+- Weg Smartphone zu Rechner nicht beschrieben
+- Entwickler: Anfragen gehen direkt an Quellen-APIs
+- Weitergabe nicht beschrieben; hängt vom Client ab
+- Lesende, die nach einer Seite oder einer markierten Passage fragen möchten, während das Paper in Zotero geöffnet bleibt.
+- Was PromptQuorum nicht überprüfen konnte
+- Nicht geeignet: wer einen klaren Preis möchte. Die Seiten des Entwicklers weichen bei Credits, Testgrenzen und Rückerstattung voneinander ab.
+- Ungeprüft: Antwortqualität, Genauigkeit der Quellenangaben, OCR-Ergebnisse, Deep-Research-Berichte und AutoPilot-Ergebnisse. PromptQuorum hat das Plugin nicht ausgeführt.
+- Ungeprüft: Geschwindigkeit und Ressourcenverbrauch. Der Benchmark des Entwicklers ist selbst berichtet; PromptQuorum hat ihn nicht nachgemessen und keine unabhängigen Werte gefunden.
+- Ungeprüft: die Bedingungen der Testphase. Die Startseite nennt 10 Testläufe für Deep Research, 5 für den Bibliothekschat und 5 für AutoPilot, die Testphasen-Anleitung sagt, neue Nutzer könnten 20 kostenlose Test-Credits erhalten, und die FAQ sagt, Nutzer ohne Lizenz bekämen 10 Deep-Research-Testläuf
+- Ungeprüft: Preise und Abrechnung. Die Preisseite nennt 29, 59 und 99 $ mit einem Schalter Monthly/Lifetime, aber ohne angegebenen Zeitraum, und enthaltene USD-Guthaben von 3, 6 und 10 $. Die Startseite nennt dieselben Preise mit 500, 700 und 1.000 Credits. Das Beispiel der Rückerstattungsrichtlinie 
+- Ungeprüft: die Rückerstattung. Die Nutzungsbedingungen sagen „We offer a 14-day money-back guarantee“ neben einer einmaligen Lizenz für ein macOS-Gerät; die getrennte Rückerstattungsrichtlinie beschreibt Jahrespläne und eine volle Erstattung binnen 14 Tagen nur, wenn weniger als 10 % der Credits ver
+- Ungeprüft: ob Chats mit dem integrierten Guthaben über einen PapersGPT-Server laufen, wohin die Daten von Deep Research und Smartphone-Fernsteuerung gelangen und was die Datenschutzerklärung von 2024 nach diesen Funktionen abdeckt.
+- Ungeprüft: das Unternehmen oder Land hinter dem Projekt, die auf der Website gezeigten Nutzerzahlen und Bewertungen (die Startseite nennt über 1.228 Forschende, die README über 50.000) sowie unabhängige Rezensionen. PromptQuorum fand keine, und eine gelesene SourceForge-Spiegelseite zeigt keine Bewe
+- Ungeprüft: die Versionsangaben. Die Changelog-Seite der Website endet noch bei v0.6.0, obwohl ihr Download-Button auf v5.1.0 verweist, und die Startseite sagt, Deep Research sei mit 4.0.0 gekommen, während GitHubs Notes es v3.0.0 zuordnen; diese Rezension folgt GitHub.
+- Ungeprüft: die Namen lokaler Modelle. Die Seite zu lokalen Modellen nennt gemma-3, qwen-3 und gpt-oss-20b, die README dagegen Gemma 4 und Qwen 3.5.
+- **PapersGPT ist ein Zotero-Plugin; PromptQuorum hat es nicht praktisch mit den Alternativen verglichen.** Die erste Gruppe unten sind andere Zotero-Plugins und MCP-Server, beschrieben nach ihren eigenen Seiten (gelesen am 23. Dezember 2026); die übrigen sind Dokumentenchat- und Recherchewerkzeuge im
+- Zotero-Plugin; AGPL-3.0; Testphase + Bezahlpläne
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Zotero-Plugin; API-Schlüssel, lokale Modelle, Codex
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Plugin für Zotero 10+; AGPL-3.0; Ollama oder vLLM möglich
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Plugin für Zotero 7–10; MIT; lokale oder Cloud-LLMs
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- Seitenleisten-Chat; MIT; eigene OpenAI-kompatible API
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- MCP-Server und CLI; unabhängiges Community-Projekt
+- Teilweise. Der Code ist Open Source unter AGPL-3.0. Laut Preisseite und Startseite des Entwicklers (gelesen am 23. Dezember 2026) gibt es eine Testphase mit Grenzen und Bezahlpläne (Basic 29 $, Premium 59 $, Business 99 $, Enterprise auf Anfrage) plus USD-Aufladungen. Die Seiten weichen bei Abrechnu
+- Für das Plugin ja: Es wird als .xpi-Datei in Zotero 7 bis 10 installiert. Laut MCP-Seite des Entwicklers kann der MCP-Server eine Zotero-Bibliothek indexieren und durchsuchen, ohne dass Zotero geöffnet ist; seine Schreibwerkzeuge brauchen ein laufendes Zotero.
+- Installieren Sie Zotero, laden Sie papersgpt-v5.1.0.xpi von der GitHub-Release-Seite herunter und installieren Sie die Datei in Zotero, wie README und Quickstart es beschreiben. PromptQuorum hat die Installation nicht durchgeführt.
+- Laut README ja: Integrierte lokale Modelle wie Gemma 4, Qwen 3.5 und Mistral 7B werden von Hugging Face geladen und laufen auf Ihrem Rechner, Indexierung und Suche sind lokal. Laut der Seite zu lokalen Modellen braucht die Einrichtung eine Verbindung zu GitHub und Hugging Face. Sie können auch Ollam
+- Ja, laut Entwickler. Der Zotero-MCP-Server auf Basis des DocsAgent-Pakets funktioniert mit MCP-Clients wie Claude Desktop, Claude Code und Cursor. Starten Sie den Suchkern mit npx @docsagent/docsagent start oder pip install docsagent-mcp und tragen Sie den Server in die MCP-Einstellungen Ihres Clien
+- Laut README liefert es einen täglichen Überblick über neue Paper zu abonnierten Themen von arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv und medRxiv. Die Anfragen gehen laut Entwickler ohne Relay-Server von Ihrem Rechner an diese Quellen. Die Preisseite führt Explore ab Basic und Tr
+- AutoPilot liest eine ganze Sammlung im Hinblick auf ein Forschungsziel und schreibt die Ergebnisse in strukturierte Zotero-Notizen; laut Entwickler kann es über Nacht mit Cloud- oder lokalen Modellen laufen. Die Preisseite führt es ab Premium auf, mit 20 Papern pro Lauf bei Basic, 100 bei Premium un
+- Laut Entwickler: über 30 Cloud-Modelle, Ihr eigener API-Schlüssel, ein eigener OpenAI-kompatibler Endpunkt, Ollama oder eingebaute lokale Modelle wie Gemma 4, Qwen 3.5 und Mistral 7B, die von Hugging Face geladen werden. Laut Preisseite wechselt das USD-Guthaben ohne API-Schlüssel zwischen 23 Modell
+- Ja, laut Entwickler: Mit „Search entire library“ ruft das Plugin Passagen aus allen indexierten PDFs ab und liefert eine zusammengeführte Antwort. Die Preisseite führt den Chat über die ganze Bibliothek ab dem Plan Basic auf, begrenzt auf 500, 1.000 und 2.000 PDFs bei Basic, Premium und Business.
+- Laut Entwickler trägt jede Antwort, auch ein Deep-Research-Bericht, Quellenangaben, die per Klick das zitierte Paper öffnen. Der Entwickler rät außerdem, Erklärungen mit dem Original-PDF abzugleichen. PromptQuorum hat die Genauigkeit der Quellenangaben nicht geprüft.
+- Laut Entwickler laufen Parsing, Indexierung und Suche lokal, und Cloud-Modelle erhalten den Kontext, den eine Anfrage braucht. Die Datenschutzerklärung stammt vom 25. Mai 2024, und auf den von PromptQuorum gelesenen Seiten steht nicht, ob Chats mit dem integrierten Guthaben über einen PapersGPT-Serv
+- Laut GitHub (gelesen am 23. Dezember 2026) erschien v5.1.0 am 21. Dezember 2026, zwischen dem 19. November und dem 21. Dezember 2026 gab es neun Releases, und der letzte Commit war am 22. Dezember 2026 (eine README-Änderung). Die Changelog-Seite der Website endet bei v0.6.0, daher stammen die Versio
+- Was ist Deep Research in PapersGPT?
+- Laut README untersucht Deep Research eine Frage über Ihre Zotero-Bibliothek und erstellt einen Bericht mit Quellenangaben zur Prüfung. PapersGPT nutzt zuerst einen installierten und angemeldeten Codex, dann Claude Code, sonst den eingebauten Agenten; Anbieterkosten und Kontolimits können anfallen. D
+- Kann ich PapersGPT per Smartphone steuern?
+- Laut README können Sie Fragen und Rechercheaufträge vom Smartphone an PapersGPT in Zotero auf dem Desktop senden, doch Rechner und Zotero müssen laufen und erreichbar sein; die Arbeit läuft auf dem Rechner, nicht in einer mobilen Zotero-App. Die von PromptQuorum gelesenen Seiten beschreiben den Weg 
+- Was hat sich in PapersGPT 5 geändert?
+- Laut README und Release-Notes verlegte v5.0.0 (14. Dezember 2026) den Chat mit einem PDF in die rechte Seitenleiste von Zotero und ergänzte OCR-Lesen einer bestimmten Seite sowie KI-Hilfe zu markiertem Text; v5.1.0 (21. Dezember 2026) ergänzte einen Pro-Plan mit 20 Modellen ohne API-Schlüssel, nach 
+- Kann ich bei PapersGPT eine Rückerstattung bekommen?
+- Die Seiten des Entwicklers weichen voneinander ab. Die Nutzungsbedingungen sagen „We offer a 14-day money-back guarantee“ für eine einmalige Lizenz; die Rückerstattungsrichtlinie beschreibt eine volle Erstattung binnen 14 Tagen, wenn weniger als 10 % der Credits eines Plans verbraucht sind, danach a
+- **PapersGPT ist einen Blick wert, wenn Ihre Paper bereits in Zotero liegen und Sie KI-Antworten mit Quellenangaben, Bibliothekssuche, Deep Research und Paper-Tracking an einem Ort möchten.**
+- Auf dem Papier deckt es viel ab: Chat mit einem oder mehreren PDFs in der Seitenleiste, OCR-Lesen einzelner Seiten, Bibliothekssuche, Literature Radar, AutoPilot, Deep Research mit Codex oder Claude Code, Smartphone-Fernsteuerung, Cloud- und lokale Modelle, Ollama, einen MCP-Server und häufige Relea
+- Die Kompromisse sind real. Es funktioniert nur innerhalb von Zotero, Preis-, Credit- und Rückerstattungsangaben weichen auf den Seiten des Entwicklers voneinander ab, die Datenschutzerklärung stammt von 2024 und beschreibt die neueren Funktionen nicht, und weder Unternehmen noch Land werden genannt.
+- [Website von PapersGPT](https://www.papersgpt.com/de) — Funktionen, Pläne, Modelle, FAQ und Nutzerzahlen, gelesen am 23. Dezember 2026.
+- [Preisseite](https://www.papersgpt.com/de/pricing) — Pläne, Grenzen, USD-Aufladungen und Versionsvoraussetzung, gelesen am 23. Dezember 2026.
+- [FAQ](https://www.papersgpt.com/de/faq) — Aussagen zu Testphase, Deep Research und Datenschutz, gelesen am 23. Dezember 2026.
+- [Anleitung zur Testphase](https://www.papersgpt.com/de/guide) — Test-Credits und wie man sie anfordert, gelesen am 23. Dezember 2026.
+- [Quickstart](https://www.papersgpt.com/de/quickstart) — Installationsschritte und genannte Zotero-Versionen, gelesen am 23. Dezember 2026.
+- [Seite zum Zotero-MCP-Server](https://www.papersgpt.com/de/mcpserver) — MCP-Installationsbefehle, Clients und Schreibwerkzeuge, gelesen am 23. Dezember 2026.
+- [Seite zu lokalen Modellen](https://www.papersgpt.com/de/localllms) — Modellliste, Downloadquelle und Hinweise zur Einrichtung, gelesen am 23. Dezember 2026.
+- [Beitrag zu Deep Research](https://www.papersgpt.com/de/blogs/zotero-codex-claude-deep-research) — Agentenreihenfolge, Kosten und Aussagen zum Datenfluss, gelesen am 23. Dezember 2026.
+- [Beitrag zur Fernsteuerung](https://www.papersgpt.com/de/blogs/remote-control-zotero-from-phone) — Voraussetzungen und was er nicht beschreibt, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://www.papersgpt.com/de/privacy/privacy_policy) — Datenverarbeitung, gültig ab 25. Mai 2024, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://www.papersgpt.com/de/terms/terms_and_conditions) — Lizenz- und Rückerstattungstext, Angaben zu Unternehmen und Land, gelesen am 23. Dezember 2026.
+- [Rückerstattungsrichtlinie](https://www.papersgpt.com/de/refund-policy) — Erstattungsbedingungen für Jahrespläne, gelesen am 23. Dezember 2026.
+- [Changelog-Seite](https://www.papersgpt.com/de/resources/changelog) — auf der Website gezeigte Versionshistorie, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/papersgpt/papersgpt-for-zotero) — Repository, Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme) — Funktionen, Kompatibilität, Quickstart, MCP und Skill, gelesen am 23. Dezember 2026.
+- [Benchmark-Bericht](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md) — vom Entwickler berichtete Skalierungswerte und Testgerät, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/papersgpt/papersgpt-for-zotero/releases) — Release-Daten und Notes von v2.3.0 bis v5.1.0, gelesen am 23. Dezember 2026.
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) — ein alternatives Zotero-Plugin, eigene README, gelesen am 23. Dezember 2026.
+- [Zocrates-Forumsbeitrag](https://forums.zotero.org/discussion/134727/) — ein alternatives Plugin, Ankündigung des Autors, gelesen am 23. Dezember 2026.
+- [ZotExtract](https://samyateia.github.io/ZotExtract/) — ein alternatives Plugin, eigene Website, gelesen am 23. Dezember 2026.
+- [Zotero-AI-Reader-Forumsbeitrag](https://forums.zotero.org/discussion/134384/) — ein alternatives Plugin, Ankündigung des Autors, gelesen am 23. Dezember 2026.
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) — ein unabhängiger MCP-Server samt CLI, eigene README, gelesen am 23. Dezember 2026.
+- PapersGPT es un plugin de código abierto (AGPL-3.0) para el gestor de referencias Zotero que chatea con PDF, busca en toda una biblioteca, ejecuta Deep Research, sigue artículos nuevos y guarda los resultados como notas de Zotero. Según GitHub, la versión 5.1.0 apareció el 21 de diciembre de 2026. E
+- PapersGPT, plugin de Zotero AGPL-3.0: chat con PDF, búsqueda en la biblioteca y Deep Research con modelos en la nube o locales y MCP. Planes y privacidad.
+- PapersGPT añade a Zotero chat con PDF, búsqueda en toda la biblioteca, Deep Research y seguimiento de artículos, con modelos en la nube o locales y servidor MCP. Código abierto, prueba y planes de pago.
+- **Según GitHub y el fabricante (leído el 23 de diciembre de 2026), PapersGPT es un plugin de Zotero de código abierto (AGPL-3.0) con chat de PDF, búsqueda en la biblioteca y Deep Research; la versión 5.1.0 salió el 21 de diciembre de 2026.** PromptQuorum no lo probó.
+- ¿Qué es PapersGPT y a quién va dirigido?
+- PapersGPT es un plugin que añade chat de IA, búsqueda y Deep Research al gestor de referencias Zotero. Encaja con investigadores y estudiantes que ya guardan sus artículos en Zotero y quieren respuestas con citas que enlacen al artículo de origen.
+- Plugin de Zotero (.xpi), versión 5.1.0 (versión de GitHub del 21 de diciembre de 2026); Zotero 7 a 10 en macOS, Windows y Linux, según el README.
+- Precio: prueba gratuita y planes de pago listados a 29, 59 y 99 $ en la página de precios del fabricante; otras páginas difieren en los detalles de facturación. Licencia AGPL-3.0.
+- Chat con un PDF en la barra lateral derecha, con varios PDF o con toda la biblioteca; Deep Research, Literature Radar, AutoPilot y control remoto desde el móvil.
+- Según el fabricante, funciona con más de 30 modelos en la nube, tu propia clave, Ollama o modelos locales integrados, y ofrece un servidor MCP para Claude, Cursor y otros.
+- La política de privacidad es del 25 de mayo de 2024; revisa el flujo de datos de los modelos en la nube, los créditos integrados, Deep Research y el control remoto antes de usar artículos confidenciales.
+- Lo que PromptQuorum no pudo verificar
+- PapersGPT te permite chatear con PDF, buscar en toda tu biblioteca, ejecutar Deep Research y seguir artículos nuevos desde Zotero, con modelos de IA en la nube o locales.
+- Piénsalo como un asistente de investigación con IA que vive en Zotero: según el fabricante, lee los PDF que ya has reunido y responde preguntas sobre ellos con citas. El modelo de IA puede ser un servicio en la nube, tu propia clave o un modelo que se ejecuta en tu ordenador.
+- Código abierto bajo AGPL-3.0. La página de precios del fabricante (leído el 23 de diciembre de 2026) lista una prueba gratuita y los planes Basic (29 $), Premium (59 $) y Business (99 $) más recargas en USD; otras páginas del fabricante muestran cifras de créditos distintas, así que revisa la página
+- Se instala como archivo .xpi dentro de Zotero 7 a 10 (macOS, Windows, Linux); Zotero debe estar ya instalado. Según GitHub, la versión 5.1.0 apareció el 21 de diciembre de 2026.
+- Modelos (según el fabricante): más de 30 modelos en la nube, tu propia clave de API, un endpoint compatible con OpenAI, Ollama o modelos locales integrados descargados de Hugging Face.
+- Según las notas de versión de GitHub, Deep Research llegó con la v3.0.0, el control remoto desde el móvil con la v4.0.0, y el chat en la barra lateral derecha, la lectura OCR de una página y la ayuda con el texto seleccionado con la v5.0.0.
+- PromptQuorum no ha probado el plugin. La política de privacidad es del 25 de mayo de 2024 y no describe los créditos integrados, Deep Research ni el control remoto.
+- El fabricante dice que el análisis, la indexación y la búsqueda se ejecutan en local. Las páginas que leyó PromptQuorum no documentan si los chats que usan el saldo o los créditos integrados pasan por un servidor de PapersGPT.
+- **PapersGPT es un plugin de Zotero que añade a los PDF de tu biblioteca chat de IA, búsqueda en toda la biblioteca, Deep Research, seguimiento de artículos y lectura por lotes.**
+- El proyecto lo publica «PapersGPT Team» bajo AGPL-3.0 (GitHub: papersgpt/papersgpt-for-zotero). Según GitHub (leído el 23 de diciembre de 2026), la última versión, v5.1.0, apareció el 21 de diciembre de 2026 y el último commit en la rama principal fue el 22 de diciembre de 2026 (un cambio en el READ
+- El fabricante enumera estas funciones principales: Deep Research, que según el README investiga una pregunta en tu biblioteca y prepara un informe con citas, usando primero un Codex instalado y con sesión iniciada, luego Claude Code y, si no, un agente integrado; búsqueda en todos los PDF; Literatur
+- Las notas de versión de GitHub sitúan Deep Research en la v3.0.0 (1 de diciembre de 2026), el control remoto desde el móvil en la v4.0.0 (9 de diciembre), el chat en la barra lateral derecha, la lectura OCR de una página y la ayuda con el texto seleccionado en la v5.0.0 (14 de diciembre), y un plan 
+- Los planes limitan funciones. Según la página de precios (leído el 23 de diciembre de 2026), Basic figura a 29 $, Premium a 59 $ y Business a 99 $, con Enterprise bajo petición. Basic no incluye Deep Research; Premium y Business sí. El chat con toda la biblioteca se limita a 500, 1.000 y 2.000 PDF y
+- Estas descripciones son declaraciones del fabricante. PromptQuorum no ha ejecutado el plugin y no ha comprobado la calidad de las respuestas, la exactitud de las citas ni las cifras de velocidad que publica el fabricante.
+- **Instalas PapersGPT como archivo de plugin dentro de Zotero; el servidor MCP de Zotero es un paquete aparte de npm o Python.**
+- Según el README, descargas el archivo .xpi (papersgpt-v5.1.0.xpi) de la página de versiones de GitHub y lo instalas en Zotero; la guía de inicio rápido del fabricante tiene los pasos. En el primer uso eliges un modelo: uno en la nube con la prueba integrada (sin clave de API para empezar, según el R
+- [Plugin de Zotero](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- Descargar papersgpt-v5.1.0.xpi, instalar en Zotero 7–10
+- [Guía de inicio rápido](https://www.papersgpt.com/es/quickstart)
+- Instalación y primeros pasos del fabricante
+- [Servidor MCP (npm)](https://www.papersgpt.com/es/mcpserver)
+- [Servidor MCP (Python)](https://www.papersgpt.com/es/mcpserver)
+- PapersGPT es un plugin, no una aplicación independiente, así que necesita Zotero. Según la página MCP, la búsqueda y la recuperación funcionan sin abrir Zotero, mientras que las herramientas de escritura necesitan Zotero en ejecución con el plugin instalado. PromptQuorum no instaló ni analizó el arc
+- Internet; prueba, saldo o clave propia
+- Descarga de Hugging Face; lista según la memoria de la GPU
+- Codex o Claude Code opcional (sesión propia)
+- El ordenador y Zotero deben seguir activos
+- Según la página de precios, las recargas en USD y las licencias exigen PapersGPT 5.1.0 o posterior. Según la página del fabricante sobre modelos locales, solo se listan los modelos que caben en la memoria de tu GPU, la instalación necesita conexión a GitHub y a Hugging Face, y el cortafuegos de Wind
+- **El núcleo de PapersGPT es el chat de IA sobre tus PDF de Zotero, con búsqueda, Deep Research, seguimiento y conexiones para agentes alrededor.** Todos los puntos siguientes son afirmaciones del fabricante tomadas del sitio web y del README.
+- Chat con un solo PDF en la barra lateral derecha de Zotero (novedad de la v5.0.0), o con varios PDF o una colección entera seleccionados en la ventana principal.
+- Ayudas de lectura nuevas de la v5.0.0, según el README: OCR para preguntar por una página concreta del PDF y ayuda de IA con el texto seleccionado. El README advierte de que la salida del OCR y de la IA puede contener errores.
+- Búsqueda en toda la biblioteca: marca «Search entire library» para recuperar pasajes de todos los PDF indexados y obtener una sola respuesta sintetizada.
+- Deep Research: haz una pregunta de investigación y obtén un informe con citas. PapersGPT usa primero un Codex con sesión iniciada, luego Claude Code y, si no, su agente integrado; el fabricante dice que pueden aplicarse costes del proveedor y límites de la cuenta.
+- Literature Radar: suscríbete a temas y recibe un resumen diario de artículos nuevos de arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv y medRxiv; según el README, las consultas van de tu equipo a esas fuentes sin servidor intermedio.
+- AutoPilot: fija un objetivo de investigación y deja que lea una colección y escriba los hallazgos en notas de Zotero estructuradas; la página de precios indica 20, 100 y 300 artículos por ejecución en Basic, Premium y Business, y el fabricante dice que puede ejecutarse durante la noche.
+- Control remoto: envía preguntas o tareas de investigación desde tu móvil a PapersGPT en Zotero de escritorio. El ordenador y Zotero deben estar activos y accesibles. Una aplicación aparte para iPhone, DocsAgent, ofrece una biblioteca de Zotero de bolsillo; según las notas de versión, está disponible
+- Citas con salto que abren el artículo citado, prompts integrados como Summary, Background y Literature review, y guardado de hallazgos en notas de Zotero.
+- Un servidor MCP de Zotero, basado en el paquete DocsAgent, para Claude Desktop, Claude Code, Cursor y otros clientes MCP. Según la página MCP, la búsqueda funciona sin abrir Zotero, mientras que las herramientas de escritura (importar elementos, añadir notas, etiquetar) necesitan el ajuste enableWri
+- Un archivo SKILL de agente que pueden cargar los usuarios de OpenClaw, OpenAI, Claude, Cursor, Claude Code, CodeX y Gemini CLI, enlazado desde el README.
+- Cifras de escala publicadas por el desarrollador: su informe de benchmark indica 10.000 PDF (42 GB, 169.681 páginas) indexados en 421 segundos con una recuperación media de 19,5 ms, medidos en un MacBook Pro con Intel Core i9 bajo macOS 14.3.1 con PapersGPT v1.5.0. PromptQuorum no lo reprodujo.
+- **El fabricante dice que el análisis, la indexación y la búsqueda se ejecutan en tu ordenador y que los modelos en la nube reciben el contexto que necesita una solicitud, pero la política de privacidad es del 25 de mayo de 2024 y no describe los créditos integrados, Deep Research ni el control remot
+- Según la política de privacidad (vigente desde el 25 de mayo de 2024), la aplicación no recopila claves de API, mensajes de chat ni historial de uso, que se quedan en tu ordenador, y las solicitudes van directamente a las API de OpenAI, Anthropic o Google sin servidor intermedio. Usar la aplicación 
+- Las preguntas frecuentes del fabricante dicen que la inferencia local puede mantener el contexto de los documentos y las preguntas en tu ordenador cuando usas un modelo local o un endpoint de Ollama alojado localmente; que los modelos en la nube envían el contexto necesario para la solicitud al prov
+- Las páginas que leyó PromptQuorum no dicen si los chats que usan el saldo o los créditos integrados pasan por un servidor de PapersGPT, ni cómo llega el móvil al escritorio; aclara esto antes de usar artículos confidenciales o inéditos. La política de privacidad, los términos y la política de reembo
+- Fabricante: el contexto puede quedarse en tu equipo
+- Modelo en la nube, clave propia
+- Fabricante: el contexto necesario va al proveedor
+- Rigen los términos del proveedor; flujo no descrito
+- Control remoto desde el móvil
+- Ruta del móvil al ordenador no descrita
+- Fabricante: consultas directas a las API de origen
+- Flujo posterior no descrito; depende del cliente
+- Personas que quieren seguir artículos nuevos de un tema dentro de su gestor de referencias.
+- Lectores que quieren preguntar por una página o un pasaje seleccionado mientras el artículo sigue abierto en Zotero.
+- Lo que PromptQuorum no pudo verificar
+- No encaja: quien no use Zotero. PapersGPT es un plugin para él, no un lector independiente.
+- No encaja: quien quiera un precio claro. Las páginas del fabricante difieren en créditos, límites de prueba y reembolso.
+- No encaja: organizaciones que no pueden usar software con licencia AGPL. La AGPL-3.0 impone obligaciones de compartir el código de las versiones modificadas ofrecidas por red; consulta a tu equipo legal.
+- Sin verificar: calidad de las respuestas, exactitud de las citas, resultados del OCR, informes de Deep Research y resultados de AutoPilot. PromptQuorum no ha ejecutado el plugin.
+- Sin verificar: velocidad y uso de recursos. El benchmark del fabricante lo comunica el propio desarrollador; PromptQuorum no lo reprodujo y no encontró cifras independientes.
+- Sin verificar: las condiciones de la prueba gratuita. La página de inicio indica 10 ejecuciones de prueba para Deep Research, 5 para el chat con toda la biblioteca y 5 para AutoPilot, la guía de prueba dice que los usuarios nuevos pueden recibir 20 créditos de prueba gratuitos, y las preguntas frecu
+- Sin verificar: precios y facturación. La página de precios indica 29, 59 y 99 $ con un selector Monthly/Lifetime pero sin periodo declarado, y saldos en USD incluidos de 3, 6 y 10 $. La página de inicio indica los mismos precios con 500, 700 y 1.000 créditos. El ejemplo de la política de reembolso u
+- Sin verificar: el reembolso. Los términos dicen «We offer a 14-day money-back guarantee» junto a una licencia única para un dispositivo macOS; la política de reembolso aparte describe planes anuales y un reembolso completo en 14 días solo si se ha consumido menos del 10 % de los créditos, y reembols
+- Sin verificar: si los chats que usan el saldo integrado pasan por un servidor de PapersGPT, adónde viajan los datos de Deep Research y del control remoto, y qué cubre la política de privacidad de 2024 respecto a estas funciones.
+- Sin verificar: la empresa o el país detrás del proyecto, las cifras de usuarios y valoraciones que muestra el sitio (la página de inicio habla de más de 1.228 investigadores, el README de más de 50.000) y las reseñas independientes. PromptQuorum no encontró ninguna, y una página espejo de SourceForg
+- Sin verificar: la información de versión. La página de registro de cambios del sitio sigue terminando en la v0.6.0 aunque su botón de descarga apunta a la v5.1.0, y la página de inicio dice que Deep Research llegó con la 4.0.0 mientras que las notas de GitHub lo sitúan en la v3.0.0; esta reseña sigu
+- Sin verificar: los nombres de los modelos locales. La página de modelos locales lista gemma-3, qwen-3 y gpt-oss-20b, mientras que el README nombra Gemma 4 y Qwen 3.5.
+- **PapersGPT es un plugin de Zotero; PromptQuorum no lo ha comparado en la práctica con las alternativas.** El primer grupo siguiente son otros plugins de Zotero y servidores MCP, descritos según sus propias páginas (leídas el 23 de diciembre de 2026); el resto son herramientas de chat con documentos
+- Plugin de Zotero; AGPL-3.0; prueba + planes de pago
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Plugin de Zotero; claves API, modelos locales, Codex
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Plugin para Zotero 10+; AGPL-3.0; Ollama o vLLM posibles
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Plugin para Zotero 7–10; MIT; LLM locales o en la nube
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- Chat lateral; MIT; API propia compatible con OpenAI
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- Servidor MCP y CLI; proyecto comunitario independiente
+- App de escritorio; Apache-2.0; agente tipo NotebookLM
+- En parte. El código es de código abierto bajo AGPL-3.0. Según la página de precios y la página de inicio del fabricante (leído el 23 de diciembre de 2026), hay una prueba gratuita con límites y planes de pago (Basic 29 $, Premium 59 $, Business 99 $, Enterprise bajo petición) más recargas en USD. La
+- Para el plugin, sí: se instala como archivo .xpi en Zotero 7 a 10. El servidor MCP puede indexar y buscar en una biblioteca de Zotero sin abrir Zotero, según la página MCP del fabricante; sus herramientas de escritura necesitan Zotero en ejecución.
+- Instala Zotero, descarga papersgpt-v5.1.0.xpi de la página de versiones de GitHub e instálalo en Zotero como describen el README y el inicio rápido. PromptQuorum no realizó la instalación.
+- ¿Puede PapersGPT funcionar sin conexión con modelos locales?
+- Según el README, sí: modelos locales integrados como Gemma 4, Qwen 3.5 y Mistral 7B se descargan de Hugging Face y se ejecutan en tu ordenador, y la indexación y la búsqueda son locales. Según la página de modelos locales, la instalación necesita conexión a GitHub y a Hugging Face. También puedes us
+- Sí, según el fabricante. El servidor MCP de Zotero, basado en el paquete DocsAgent, funciona con clientes MCP como Claude Desktop, Claude Code y Cursor. Inicia el núcleo de búsqueda con npx @docsagent/docsagent start o pip install docsagent-mcp y añade el servidor a los ajustes MCP de tu cliente; se
+- Según el README, entrega un resumen diario de artículos nuevos sobre los temas a los que te suscribes, de arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv y medRxiv. Las consultas van de tu equipo a esas fuentes sin servidor intermedio, según el fabricante. La página de precios sitúa E
+- AutoPilot lee una colección entera con vistas a un objetivo de investigación y escribe los hallazgos en notas de Zotero estructuradas; según el fabricante, puede ejecutarse durante la noche con modelos en la nube o locales. La página de precios lo sitúa desde Premium, con 20 artículos por ejecución 
+- Según el fabricante: más de 30 modelos en la nube, tu propia clave de API, un endpoint compatible con OpenAI, Ollama o modelos locales integrados como Gemma 4, Qwen 3.5 y Mistral 7B descargados de Hugging Face. Según la página de precios, el saldo en USD permite cambiar entre 23 modelos sin clave de
+- Sí, según el fabricante: marca «Search entire library» para recuperar pasajes de todos los PDF indexados y obtener una sola respuesta sintetizada. La página de precios sitúa el chat con toda la biblioteca desde el plan Basic, limitado a 500, 1.000 y 2.000 PDF en Basic, Premium y Business.
+- ¿Cita PapersGPT sus fuentes?
+- Según el fabricante, cada respuesta, incluido un informe de Deep Research, lleva citas con salto que abren el artículo citado. El fabricante también recomienda contrastar las explicaciones con el PDF original. PromptQuorum no ha comprobado la exactitud de las citas.
+- ¿Se quedan mis chats en mi ordenador?
+- El fabricante dice que el análisis, la indexación y la búsqueda se ejecutan en local y que los modelos en la nube reciben el contexto que necesita una solicitud. La política de privacidad es del 25 de mayo de 2024, y las páginas que leyó PromptQuorum no dicen si los chats que usan el saldo integrado
+- ¿Se mantiene PapersGPT activamente?
+- Según GitHub (leído el 23 de diciembre de 2026), la v5.1.0 apareció el 21 de diciembre de 2026, hubo nueve versiones entre el 19 de noviembre y el 21 de diciembre de 2026 y el último commit fue el 22 de diciembre de 2026 (un cambio en el README). La página de registro de cambios del sitio termina en
+- ¿Qué es Deep Research en PapersGPT?
+- Según el README, Deep Research investiga una pregunta en tu biblioteca de Zotero y prepara un informe con citas para revisar. PapersGPT usa primero un Codex instalado y con sesión iniciada, luego Claude Code y, si no, su agente integrado, y pueden aplicarse costes del proveedor y límites de la cuent
+- ¿Puedo controlar PapersGPT desde el móvil?
+- Según el README, puedes enviar preguntas y tareas de investigación desde tu móvil a PapersGPT en Zotero de escritorio, pero el ordenador y Zotero deben estar activos y accesibles; el trabajo se ejecuta en el ordenador, no en una aplicación móvil de Zotero. Las páginas que leyó PromptQuorum no descri
+- ¿Qué cambió en PapersGPT 5?
+- Según el README y las notas de versión, la v5.0.0 (14 de diciembre de 2026) movió el chat con un solo PDF a la barra lateral derecha de Zotero y añadió la lectura OCR de una página concreta y la ayuda de IA con el texto seleccionado; la v5.1.0 (21 de diciembre de 2026) añadió un plan Pro con 20 mode
+- ¿Puedo conseguir un reembolso de PapersGPT?
+- Las páginas del fabricante difieren. Los términos dicen «We offer a 14-day money-back guarantee» para una licencia única; la política de reembolso describe un reembolso completo en 14 días si se ha consumido menos del 10 % de los créditos de un plan y reembolsos proporcionales después, y pide escrib
+- **PapersGPT merece una mirada si tus artículos ya están en Zotero y quieres respuestas de IA con citas, búsqueda en toda la biblioteca, Deep Research y seguimiento de artículos en el mismo lugar.**
+- Sobre el papel cubre mucho: chat con uno o varios PDF en la barra lateral, lectura OCR de una página, búsqueda en toda la biblioteca, Literature Radar, AutoPilot, Deep Research con Codex o Claude Code, control remoto desde el móvil, modelos en la nube y locales, Ollama, un servidor MCP y versiones f
+- Las contrapartidas son reales. Solo funciona dentro de Zotero, los datos de precio, créditos y reembolso difieren entre las páginas del fabricante, la política de privacidad es de 2024 y no describe las funciones más recientes, y no se nombra empresa ni país. PromptQuorum no ha probado el plugin: pr
+- [Sitio web de PapersGPT](https://www.papersgpt.com/es) — funciones, planes, modelos, preguntas frecuentes y cifras de usuarios, leído el 23 de diciembre de 2026.
+- [Página de precios](https://www.papersgpt.com/es/pricing) — planes, límites, recargas en USD y versión requerida, leído el 23 de diciembre de 2026.
+- [Preguntas frecuentes](https://www.papersgpt.com/es/faq) — declaraciones sobre la prueba, Deep Research y la privacidad, leído el 23 de diciembre de 2026.
+- [Guía de la prueba gratuita](https://www.papersgpt.com/es/guide) — créditos de prueba y cómo pedirlos, leído el 23 de diciembre de 2026.
+- [Inicio rápido](https://www.papersgpt.com/es/quickstart) — pasos de instalación y versiones de Zotero citadas, leído el 23 de diciembre de 2026.
+- [Página del servidor MCP de Zotero](https://www.papersgpt.com/es/mcpserver) — comandos de instalación MCP, clientes y herramientas de escritura, leído el 23 de diciembre de 2026.
+- [Página de modelos locales](https://www.papersgpt.com/es/localllms) — lista de modelos, origen de la descarga y notas de instalación, leído el 23 de diciembre de 2026.
+- [Entrada sobre Deep Research](https://www.papersgpt.com/es/blogs/zotero-codex-claude-deep-research) — orden de los agentes, costes y declaraciones sobre el flujo de datos, leído el 23 de diciembre de 2026.
+- [Entrada sobre el control remoto](https://www.papersgpt.com/es/blogs/remote-control-zotero-from-phone) — requisitos y lo que no describe, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://www.papersgpt.com/es/privacy/privacy_policy) — tratamiento de datos, vigente desde el 25 de mayo de 2024, leído el 23 de diciembre de 2026.
+- [Términos y condiciones](https://www.papersgpt.com/es/terms/terms_and_conditions) — texto de licencia y reembolso, datos de empresa y país, leído el 23 de diciembre de 2026.
+- [Política de reembolso](https://www.papersgpt.com/es/refund-policy) — condiciones de reembolso de los planes anuales, leído el 23 de diciembre de 2026.
+- [Página de registro de cambios](https://www.papersgpt.com/es/resources/changelog) — historial de versiones que muestra el sitio, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/papersgpt/papersgpt-for-zotero) — repositorio, licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme) — funciones, compatibilidad, inicio rápido, MCP y skill, leído el 23 de diciembre de 2026.
+- [Informe de benchmark](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md) — cifras de escala publicadas por el desarrollador y equipo de prueba, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/papersgpt/papersgpt-for-zotero/releases) — fechas y notas de la v2.3.0 a la v5.1.0, leído el 23 de diciembre de 2026.
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) — un plugin alternativo de Zotero, su propio README, leído el 23 de diciembre de 2026.
+- [Mensaje del foro sobre Zocrates](https://forums.zotero.org/discussion/134727/) — un plugin alternativo, anuncio de su autor, leído el 23 de diciembre de 2026.
+- [ZotExtract](https://samyateia.github.io/ZotExtract/) — un plugin alternativo, su propio sitio, leído el 23 de diciembre de 2026.
+- [Mensaje del foro sobre Zotero AI Reader](https://forums.zotero.org/discussion/134384/) — un plugin alternativo, anuncio de su autor, leído el 23 de diciembre de 2026.
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) — un servidor MCP y una CLI independientes, su propio README, leído el 23 de diciembre de 2026.
+- PapersGPT est un plugin open source (AGPL-3.0) pour le gestionnaire de références Zotero : il dialogue avec des PDF, recherche dans toute une bibliothèque, lance Deep Research, suit les nouveaux articles et enregistre les résultats en notes Zotero. Selon GitHub, la version 5.1.0 est sortie le 21 déc
+- PapersGPT, plugin Zotero AGPL-3.0 : chat PDF, recherche dans la bibliothèque et Deep Research avec modèles cloud ou locaux et MCP. Offres, confidentialité.
+- PapersGPT ajoute à Zotero le chat PDF, la recherche dans toute la bibliothèque, Deep Research et le suivi d\'articles, avec modèles cloud ou locaux et serveur MCP. Open source, essai et offres payantes.
+- discuter avec un PDF Zotero
+- **Selon GitHub et le fabricant (lu le 23 décembre 2026), PapersGPT est un plugin Zotero open source (AGPL-3.0) qui dialogue avec des PDF, recherche dans toute une bibliothèque et lance Deep Research ; la version 5.1.0 est sortie le 21 décembre 2026.** PromptQuorum ne l\'a pas testé.
+- PapersGPT est un plugin qui ajoute chat IA, recherche et Deep Research à Zotero. Il convient aux chercheurs et étudiants dont les articles sont déjà dans Zotero et qui veulent des réponses citées.
+- Plugin Zotero (.xpi), version 5.1.0 du 21 décembre 2026 ; Zotero 7 à 10, selon le README.
+- Prix : essai gratuit et offres payantes affichées à 29, 59 et 99 $ sur la page des tarifs du fabricant ; d\'autres pages divergent sur la facturation. Licence AGPL-3.0.
+- Chat avec un PDF dans la barre latérale droite, avec plusieurs PDF ou toute la bibliothèque ; Deep Research, Literature Radar, AutoPilot et commande à distance depuis un téléphone.
+- Selon le fabricant, il fonctionne avec plus de 30 modèles cloud, votre propre clé, Ollama ou des modèles locaux intégrés, et propose un serveur MCP pour Claude, Cursor et d\'autres.
+- La politique de confidentialité date du 25 mai 2024 ; vérifiez le flux de données des modèles cloud, des crédits intégrés, de Deep Research et de la commande à distance avant d\'utiliser des articles confidentiels.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- PapersGPT vous permet de dialoguer avec des PDF, de rechercher dans toute votre bibliothèque, de lancer Deep Research et de suivre les nouveaux articles depuis Zotero, avec des modèles IA cloud ou locaux.
+- Voyez-le comme un assistant de recherche IA installé dans Zotero : selon le fabricant, il lit les PDF que vous avez déjà rassemblés et répond à vos questions avec des citations. Le modèle IA peut être un service cloud, votre propre clé ou un modèle exécuté sur votre ordinateur.
+- Open source sous AGPL-3.0. Selon la page des tarifs du fabricant (lu le 23 décembre 2026) : essai gratuit, Basic (29 $), Premium (59 $), Business (99 $) et recharges en USD ; d\'autres pages divergent, vérifiez avant d\'acheter.
+- S\'installe comme fichier .xpi dans Zotero 7 à 10 (macOS, Windows, Linux) ; Zotero doit déjà être installé. Selon GitHub, la version 5.1.0 est sortie le 21 décembre 2026.
+- Modèles (selon le fabricant) : plus de 30 modèles cloud, votre propre clé API, un point d\'accès compatible OpenAI, Ollama ou des modèles locaux intégrés téléchargés depuis Hugging Face.
+- Selon les notes de version GitHub, Deep Research est arrivé avec la v3.0.0, la commande à distance depuis un téléphone avec la v4.0.0, et le chat dans la barre latérale droite, la lecture OCR d\'une page et l\'aide sur le texte sélectionné avec la v5.0.0.
+- PromptQuorum n\'a pas testé le plugin. La politique de confidentialité date du 25 mai 2024 et ne décrit ni les crédits intégrés, ni Deep Research, ni la commande à distance.
+- Le fabricant indique que l\'analyse, l\'indexation et la recherche s\'exécutent en local. Les pages lues par PromptQuorum ne précisent pas si les chats qui utilisent le solde ou les crédits intégrés passent par un serveur PapersGPT.
+- **PapersGPT est un plugin Zotero qui ajoute aux PDF de votre bibliothèque le chat IA, la recherche globale, Deep Research, le suivi d\'articles et la lecture par lots.**
+- Le projet est publié par « PapersGPT Team » sous AGPL-3.0 (GitHub : papersgpt/papersgpt-for-zotero). Selon GitHub (lu le 23 décembre 2026), la dernière version, v5.1.0, est sortie le 21 décembre 2026 et le dernier commit sur la branche principale date du 22 décembre 2026 (une modification du README)
+- Le fabricant présente ces fonctions principales : Deep Research, qui selon le README examine une question dans votre bibliothèque et prépare un rapport avec citations, en utilisant d\'abord un Codex installé et connecté, puis Claude Code, sinon un agent intégré ; la recherche dans tous les PDF ; Lit
+- Les notes de version GitHub placent Deep Research dans la v3.0.0 (1er décembre 2026), la commande à distance depuis un téléphone dans la v4.0.0 (9 décembre), le chat dans la barre latérale droite, la lecture OCR d\'une page et l\'aide sur le texte sélectionné dans la v5.0.0 (14 décembre), et un forf
+- Les offres conditionnent les fonctions. Selon la page des tarifs (lu le 23 décembre 2026), Basic est affiché à 29 $, Premium à 59 $ et Business à 99 $, Enterprise sur demande. Basic n\'inclut pas Deep Research ; Premium et Business l\'incluent. Le chat sur toute la bibliothèque est limité à 500, 1 0
+- Ces descriptions sont des déclarations du fabricant. PromptQuorum n\'a pas exécuté le plugin et n\'a vérifié ni la qualité des réponses, ni l\'exactitude des citations, ni les chiffres de vitesse publiés par le fabricant.
+- **Vous installez PapersGPT comme fichier de plugin dans Zotero ; le serveur MCP de Zotero est un paquet npm ou Python distinct.**
+- Selon le README, vous téléchargez le fichier .xpi (papersgpt-v5.1.0.xpi) depuis la page de versions GitHub et l\'installez dans Zotero ; le guide de démarrage rapide du fabricant détaille les étapes. À la première utilisation, vous choisissez un modèle : un modèle cloud avec l\'essai intégré (aucune
+- [Plugin Zotero](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- Télécharger papersgpt-v5.1.0.xpi, installer dans Zotero 7–10
+- [Guide de démarrage rapide](https://www.papersgpt.com/fr/quickstart)
+- Installation et premiers pas du fabricant
+- [Serveur MCP (npm)](https://www.papersgpt.com/fr/mcpserver)
+- [Serveur MCP (Python)](https://www.papersgpt.com/fr/mcpserver)
+- PapersGPT est un plugin et non une application autonome : il faut donc Zotero. Selon la page MCP, la recherche et la récupération fonctionnent sans que Zotero soit ouvert, tandis que les outils d\'écriture exigent un Zotero en cours d\'exécution avec le plugin installé. PromptQuorum n\'a ni installé
+- **PapersGPT exige Zotero 7, 8, 9 ou 10 sous macOS, Windows ou Linux ; les besoins matériels dépendent du modèle local choisi.**
+- La liste de compatibilité vient du README. Aucun minimum de RAM, d\'espace disque ou de GPU n\'est publié. PromptQuorum n\'a pas mesuré la consommation de ressources.
+- Internet ; essai, solde ou clé personnelle
+- Téléchargement Hugging Face ; liste selon la mémoire GPU
+- Codex ou Claude Code facultatif (connexion propre)
+- Ordinateur et Zotero doivent rester actifs
+- Selon la page des tarifs, les recharges USD et les licences exigent PapersGPT 5.1.0 ou une version ultérieure. Selon la page du fabricant sur les modèles locaux, seuls les modèles qui tiennent dans la mémoire de votre GPU sont listés, l\'installation exige une connexion à GitHub et à Hugging Face, e
+- **Le cœur de PapersGPT est le chat IA sur vos PDF Zotero, entouré de recherche, de Deep Research, de suivi et de connexions pour agents.** Tous les éléments ci-dessous sont des déclarations du fabricant issues du site et du README.
+- Chat avec un seul PDF dans la barre latérale droite de Zotero (nouveau dans la v5.0.0), ou avec plusieurs PDF ou toute une collection sélectionnés dans la fenêtre principale.
+- Aides à la lecture nouvelles dans la v5.0.0, selon le README : OCR pour interroger une page précise d\'un PDF et aide IA sur le texte sélectionné. Le README avertit que les sorties OCR et IA peuvent contenir des erreurs.
+- Recherche globale : cochez « Search entire library » pour récupérer des passages dans tous les PDF indexés et obtenir une réponse unique synthétisée.
+- Deep Research : posez une question de recherche et obtenez un rapport avec citations. PapersGPT utilise d\'abord un Codex connecté, puis Claude Code, sinon son agent intégré ; le fabricant précise que des frais du fournisseur et des limites de compte peuvent s\'appliquer.
+- Literature Radar : abonnez-vous à des sujets et recevez chaque jour un récapitulatif des nouveaux articles d\'arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv et medRxiv ; selon le README, les requêtes partent de votre machine vers ces sources, sans serveur relais.
+- AutoPilot : fixez un objectif de recherche et laissez-le lire une collection et écrire ses constats dans des notes Zotero structurées ; la page des tarifs indique 20, 100 et 300 articles par exécution avec Basic, Premium et Business, et selon le fabricant il peut tourner pendant la nuit.
+- Commande à distance : envoyez des questions ou des tâches de recherche depuis votre téléphone vers PapersGPT dans Zotero sur l\'ordinateur de bureau. L\'ordinateur et Zotero doivent être actifs et joignables. Une application iPhone distincte, DocsAgent, propose une bibliothèque Zotero de poche ; sel
+- Citations cliquables qui ouvrent l\'article cité, invites intégrées comme Summary, Background et Literature review, et enregistrement des constats dans des notes Zotero.
+- Choix du modèle : plus de 30 modèles cloud, votre propre clé API, un point d\'accès compatible OpenAI, Ollama ou des modèles locaux intégrés (Gemma 4, Qwen 3.5, Mistral 7B et d\'autres) téléchargés depuis Hugging Face.
+- Un serveur MCP Zotero, fondé sur le paquet DocsAgent, pour Claude Desktop, Claude Code, Cursor et d\'autres clients MCP. Selon la page MCP, la recherche fonctionne sans ouvrir Zotero, tandis que les outils d\'écriture (importer des éléments, ajouter des notes, étiqueter) exigent le réglage enableWri
+- Un fichier SKILL pour agents que les utilisateurs d\'OpenClaw, OpenAI, Claude, Cursor, Claude Code, CodeX et Gemini CLI peuvent charger, lié depuis le README.
+- Chiffres de passage à l\'échelle publiés par le développeur : son rapport de benchmark indique 10 000 PDF (42 Go, 169 681 pages) indexés en 421 secondes avec une récupération moyenne de 19,5 ms, mesurés sur un MacBook Pro avec un Intel Core i9 sous macOS 14.3.1 avec PapersGPT v1.5.0. PromptQuorum ne
+- **Le fabricant indique que l\'analyse, l\'indexation et la recherche s\'exécutent sur votre ordinateur et que les modèles cloud reçoivent le contexte nécessaire à une requête, mais la politique de confidentialité date du 25 mai 2024 et ne décrit ni les crédits intégrés, ni Deep Research, ni la comma
+- Selon la politique de confidentialité (en vigueur le 25 mai 2024), l\'application ne collecte ni clés API, ni messages de chat, ni historique d\'utilisation, qui restent sur votre ordinateur, et les requêtes vont directement aux API d\'OpenAI, d\'Anthropic ou de Google sans serveur intermédiaire. L\
+- La FAQ du fabricant indique que l\'inférence locale peut garder le contexte des documents et les questions sur votre ordinateur lorsque vous utilisez un modèle local ou un point d\'accès Ollama hébergé localement ; que les modèles cloud envoient le contexte nécessaire à la requête au fournisseur cho
+- Les pages lues par PromptQuorum ne disent pas si les chats qui utilisent le solde ou les crédits intégrés passent par un serveur PapersGPT, ni comment le téléphone joint l\'ordinateur ; vérifiez-le avant d\'utiliser des articles confidentiels ou non publiés. La politique de confidentialité, les cond
+- Fabricant : le contexte peut rester sur votre ordinateur
+- Modèle cloud, clé personnelle
+- Fabricant : le contexte utile va au fournisseur
+- Acheminement non documenté
+- Conditions du fournisseur ; flux non décrit
+- Trajet téléphone vers ordinateur non décrit
+- Fabricant : requêtes directes vers les API sources
+- Suite non décrite ; dépend du client
+- Personnes qui veulent suivre les nouveaux articles d\'un sujet directement dans leur gestionnaire de références.
+- Lecteurs qui veulent interroger une page ou un passage sélectionné pendant que l\'article reste ouvert dans Zotero.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Ne convient pas : à qui veut un prix clair. Les pages du fabricant divergent sur les crédits, les limites d\'essai et le remboursement.
+- Ne convient pas : aux organisations qui ne peuvent pas utiliser de logiciel sous licence AGPL. L\'AGPL-3.0 impose le partage du code source pour les versions modifiées proposées via un réseau ; demandez à votre service juridique.
+- Non vérifié : qualité des réponses, exactitude des citations, résultats OCR, rapports Deep Research et résultats d\'AutoPilot. PromptQuorum n\'a pas exécuté le plugin.
+- Non vérifié : vitesse et consommation de ressources. Le benchmark du fabricant est déclaré par le développeur ; PromptQuorum ne l\'a pas reproduit et n\'a trouvé aucun chiffre indépendant.
+- Non vérifié : les conditions de l\'essai gratuit. La page d\'accueil indique 10 essais pour Deep Research, 5 pour le chat sur toute la bibliothèque et 5 pour AutoPilot, le guide d\'essai dit que les nouveaux utilisateurs peuvent recevoir 20 crédits d\'essai gratuits, et la FAQ dit que les utilisateu
+- Non vérifié : prix et facturation. La page des tarifs affiche 29, 59 et 99 $ avec un sélecteur Monthly/Lifetime mais sans période précisée, et des soldes USD inclus de 3, 6 et 10 $. La page d\'accueil affiche les mêmes prix avec 500, 700 et 1 000 crédits. L\'exemple de la politique de remboursement 
+- Non vérifié : le remboursement. Les conditions disent « We offer a 14-day money-back guarantee » à côté d\'une licence unique pour un appareil macOS ; la politique de remboursement distincte décrit des offres annuelles et un remboursement intégral sous 14 jours seulement si moins de 10 % des crédits
+- Non vérifié : si les chats qui utilisent le solde intégré passent par un serveur PapersGPT, où transitent les données de Deep Research et de la commande à distance, et ce que couvre la politique de confidentialité de 2024 pour ces fonctions.
+- Non vérifié : la société ou le pays derrière le projet, les nombres d\'utilisateurs et notes affichés par le site (la page d\'accueil annonce plus de 1 228 chercheurs, le README plus de 50 000) et les avis indépendants. PromptQuorum n\'en a trouvé aucun, et une page miroir SourceForge lue n\'affiche
+- Non vérifié : les informations de version. La page de journal des modifications du site s\'arrête encore à la v0.6.0 alors que son bouton de téléchargement pointe vers la v5.1.0, et la page d\'accueil dit que Deep Research est arrivé avec la 4.0.0 alors que les notes de GitHub le placent dans la v3.
+- Non vérifié : les noms des modèles locaux. La page sur les modèles locaux liste gemma-3, qwen-3 et gpt-oss-20b, alors que le README cite Gemma 4 et Qwen 3.5.
+- **PapersGPT est un plugin Zotero ; PromptQuorum ne l\'a pas comparé aux alternatives en pratique.** Le premier groupe ci-dessous réunit d\'autres plugins Zotero et serveurs MCP, décrits d\'après leurs propres pages (lues le 23 décembre 2026) ; les autres sont des outils de chat documentaire et de re
+- Plugin Zotero ; AGPL-3.0 ; essai + offres payantes
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Plugin Zotero ; clés API, modèles locaux, Codex, Claude Code
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Plugin Zotero 10+ ; AGPL-3.0 ; Ollama ou vLLM possibles
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Plugin Zotero 7–10 ; MIT ; LLM locaux ou cloud
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- Chat latéral ; MIT ; API compatible OpenAI personnelle
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- Serveur MCP et CLI ; projet communautaire indépendant
+- Application de bureau ; Apache-2.0 ; agent type NotebookLM
+- Bureau et web ; MIT ; chat documentaire et RAG
+- Comparatif de catégorie pour les outils documentaires
+- En partie. Le code est open source sous AGPL-3.0. Selon la page des tarifs et la page d\'accueil du fabricant (lu le 23 décembre 2026), il existe un essai gratuit avec des limites et des offres payantes (Basic 29 $, Premium 59 $, Business 99 $, Enterprise sur demande) plus des recharges USD. Les pag
+- Faut-il Zotero pour utiliser PapersGPT ?
+- Oui pour le plugin : il s\'installe comme fichier .xpi dans Zotero 7 à 10. Le serveur MCP peut indexer et interroger une bibliothèque Zotero sans ouvrir Zotero, selon la page MCP du fabricant ; ses outils d\'écriture exigent un Zotero en cours d\'exécution.
+- Installez Zotero, téléchargez papersgpt-v5.1.0.xpi depuis la page de versions GitHub, puis installez-le dans Zotero comme le décrivent le README et le démarrage rapide. PromptQuorum n\'a pas réalisé l\'installation.
+- Selon le README, oui : des modèles locaux intégrés comme Gemma 4, Qwen 3.5 et Mistral 7B se téléchargent depuis Hugging Face et s\'exécutent sur votre ordinateur, et l\'indexation et la recherche sont locales. Selon la page sur les modèles locaux, l\'installation exige une connexion à GitHub et à Hu
+- Oui, selon le fabricant. Le serveur MCP Zotero, fondé sur le paquet DocsAgent, fonctionne avec des clients MCP comme Claude Desktop, Claude Code et Cursor. Lancez le noyau de recherche avec npx @docsagent/docsagent start ou pip install docsagent-mcp, puis ajoutez le serveur aux réglages MCP de votre
+- Selon le README, il envoie chaque jour un récapitulatif des nouveaux articles sur les sujets suivis, depuis arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv et medRxiv. Les requêtes partent de votre machine vers ces sources sans serveur relais, selon le fabricant. La page des tarifs pl
+- AutoPilot lit toute une collection en vue d\'un objectif de recherche et écrit ses constats dans des notes Zotero structurées ; selon le fabricant, il peut tourner pendant la nuit avec des modèles cloud ou locaux. La page des tarifs le place à partir de Premium, avec 20 articles par exécution pour B
+- Quels modèles IA PapersGPT peut-il utiliser ?
+- Selon le fabricant : plus de 30 modèles cloud, votre propre clé API, un point d\'accès compatible OpenAI, Ollama ou des modèles locaux intégrés comme Gemma 4, Qwen 3.5 et Mistral 7B téléchargés depuis Hugging Face. Selon la page des tarifs, le solde USD permet de passer d\'un modèle à l\'autre parmi
+- Oui, selon le fabricant : cochez « Search entire library » pour récupérer des passages dans tous les PDF indexés et obtenir une réponse unique synthétisée. La page des tarifs place le chat sur toute la bibliothèque à partir de l\'offre Basic, limité à 500, 1 000 et 2 000 PDF pour Basic, Premium et B
+- Selon le fabricant, chaque réponse, y compris un rapport Deep Research, porte des citations cliquables qui ouvrent l\'article cité. Le fabricant invite aussi à comparer les explications avec le PDF d\'origine. PromptQuorum n\'a pas vérifié l\'exactitude des citations.
+- Mes chats restent-ils sur mon ordinateur ?
+- Le fabricant indique que l\'analyse, l\'indexation et la recherche s\'exécutent en local et que les modèles cloud reçoivent le contexte nécessaire à une requête. La politique de confidentialité date du 25 mai 2024, et les pages lues par PromptQuorum ne disent pas si les chats qui utilisent le solde 
+- Selon GitHub (lu le 23 décembre 2026), la v5.1.0 est sortie le 21 décembre 2026, neuf versions sont parues entre le 19 novembre et le 21 décembre 2026 et le dernier commit date du 22 décembre 2026 (une modification du README). La page de journal du site s\'arrête à la v0.6.0 ; cet avis tire donc ses
+- Qu\'est-ce que Deep Research dans PapersGPT ?
+- Selon le README, Deep Research examine une question dans votre bibliothèque Zotero et prépare un rapport avec citations à vérifier. PapersGPT utilise d\'abord un Codex installé et connecté, puis Claude Code, sinon son agent intégré, et des frais du fournisseur et des limites de compte peuvent s\'app
+- Puis-je commander PapersGPT depuis mon téléphone ?
+- Selon le README, vous pouvez envoyer des questions et des tâches de recherche depuis votre téléphone vers PapersGPT dans Zotero sur l\'ordinateur de bureau, mais l\'ordinateur et Zotero doivent être actifs et joignables ; le travail s\'exécute sur l\'ordinateur, pas dans une application Zotero mobil
+- Qu\'est-ce qui a changé dans PapersGPT 5 ?
+- Selon le README et les notes de version, la v5.0.0 (14 décembre 2026) a déplacé le chat avec un seul PDF dans la barre latérale droite de Zotero et ajouté la lecture OCR d\'une page précise et l\'aide IA sur le texte sélectionné ; la v5.1.0 (21 décembre 2026) a ajouté un forfait Pro avec 20 modèles 
+- Puis-je me faire rembourser PapersGPT ?
+- Les pages du fabricant divergent. Les conditions disent « We offer a 14-day money-back guarantee » pour une licence unique ; la politique de remboursement décrit un remboursement intégral sous 14 jours si moins de 10 % des crédits d\'une offre sont consommés, puis des remboursements au prorata, et d
+- **PapersGPT mérite un coup d\'œil si vos articles sont déjà dans Zotero et que vous voulez au même endroit des réponses IA citées, la recherche sur toute la bibliothèque, Deep Research et le suivi d\'articles.**
+- Sur le papier, il couvre beaucoup : chat avec un ou plusieurs PDF dans la barre latérale, lecture OCR d\'une page, recherche globale, Literature Radar, AutoPilot, Deep Research avec Codex ou Claude Code, commande à distance, modèles cloud et locaux, Ollama, un serveur MCP et des versions fréquentes 
+- Les compromis sont réels. Il ne fonctionne que dans Zotero, les informations de prix, de crédits et de remboursement divergent d\'une page du fabricant à l\'autre, la politique de confidentialité date de 2024 et ne décrit pas les fonctions récentes, et ni société ni pays ne sont nommés. PromptQuorum
+- [Site de PapersGPT](https://www.papersgpt.com/fr) — fonctions, offres, modèles, FAQ et nombres d\'utilisateurs, lu le 23 décembre 2026.
+- [Page des tarifs](https://www.papersgpt.com/fr/pricing) — offres, limites, recharges USD et version requise, lu le 23 décembre 2026.
+- [FAQ](https://www.papersgpt.com/fr/faq) — déclarations sur l\'essai, Deep Research et la confidentialité, lu le 23 décembre 2026.
+- [Guide de l\'essai gratuit](https://www.papersgpt.com/fr/guide) — crédits d\'essai et façon de les demander, lu le 23 décembre 2026.
+- [Démarrage rapide](https://www.papersgpt.com/fr/quickstart) — étapes d\'installation et versions de Zotero citées, lu le 23 décembre 2026.
+- [Page du serveur MCP Zotero](https://www.papersgpt.com/fr/mcpserver) — commandes d\'installation MCP, clients et outils d\'écriture, lu le 23 décembre 2026.
+- [Page des modèles locaux](https://www.papersgpt.com/fr/localllms) — liste de modèles, source de téléchargement et notes d\'installation, lu le 23 décembre 2026.
+- [Article sur Deep Research](https://www.papersgpt.com/fr/blogs/zotero-codex-claude-deep-research) — ordre des agents, coûts et déclarations sur le flux de données, lu le 23 décembre 2026.
+- [Article sur la commande à distance](https://www.papersgpt.com/fr/blogs/remote-control-zotero-from-phone) — prérequis et ce qu\'il ne décrit pas, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://www.papersgpt.com/fr/privacy/privacy_policy) — traitement des données, en vigueur le 25 mai 2024, lu le 23 décembre 2026.
+- [Conditions générales](https://www.papersgpt.com/fr/terms/terms_and_conditions) — texte de licence et de remboursement, informations sur la société et le pays, lu le 23 décembre 2026.
+- [Politique de remboursement](https://www.papersgpt.com/fr/refund-policy) — conditions de remboursement des offres annuelles, lu le 23 décembre 2026.
+- [Page du journal des modifications](https://www.papersgpt.com/fr/resources/changelog) — historique de versions affiché sur le site, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/papersgpt/papersgpt-for-zotero) — dépôt, licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme) — fonctions, compatibilité, démarrage rapide, MCP et skill, lu le 23 décembre 2026.
+- [Rapport de benchmark](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md) — chiffres de passage à l\'échelle publiés par le développeur et machine de test, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/papersgpt/papersgpt-for-zotero/releases) — dates et notes de la v2.3.0 à la v5.1.0, lu le 23 décembre 2026.
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) — un plugin Zotero alternatif, son propre README, lu le 23 décembre 2026.
+- [Message du forum sur Zocrates](https://forums.zotero.org/discussion/134727/) — un plugin alternatif, annonce de son auteur, lu le 23 décembre 2026.
+- [ZotExtract](https://samyateia.github.io/ZotExtract/) — un plugin alternatif, son propre site, lu le 23 décembre 2026.
+- [Message du forum sur Zotero AI Reader](https://forums.zotero.org/discussion/134384/) — un plugin alternatif, annonce de son auteur, lu le 23 décembre 2026.
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) — un serveur MCP et une CLI indépendants, leur propre README, lu le 23 décembre 2026.
+- PapersGPTは、文献管理ソフトZotero向けのオープンソース（AGPL-3.0）プラグインです。PDFとのチャット、ライブラリ全体の検索、Deep Research、新着論文の追跡ができ、結果をZoteroノートに保存できます。GitHubによると、バージョン5.1.0は2026年12月21日に公開されました。本レビューは、開発元のWebサイト、GitHubリポジトリとリリースノート、プライバシーポリシー、利用規約を2026年12月23日に読み取った内容に基づきます。PromptQuorumはこのプラグインを試していません。
+- PapersGPTはPDFチャット、ライブラリ検索、Deep Researchができる、AGPL-3.0のZotero用AIプラグイン。クラウド／ローカルモデルとMCPに対応。料金とプライバシーを解説。
+- PapersGPTはZoteroにPDFチャット、ライブラリ全体検索、Deep Research、論文追跡を追加。クラウド／ローカルモデルとMCPサーバーに対応。オープンソース、有料プランあり。
+- **開発元とGitHubによると（2026年12月23日読み取り）、PapersGPTはPDFとのチャット、ライブラリ全体の検索、Deep Researchができるオープンソース（AGPL-3.0）のZotero用プラグインで、バージョン5.1.0は2026年12月21日に公開されました。**PromptQuorumは試していません。
+- PapersGPTは、文献管理ソフトZoteroにAIチャット、検索、Deep Researchを加えるプラグインです。すでに論文をZoteroで管理していて、出典の論文にたどれる引用付きの回答がほしい研究者や学生に向いています。
+- macOS、Windows、LinuxのZotero 7〜10向けプラグイン（.xpi）。バージョン5.1.0（GitHubリリース、2026年12月21日）。
+- 価格：無料トライアルと有料プラン。開発元の料金ページでは29ドル、59ドル、99ドルと記載され、他のページは請求の詳細が異なります。ライセンスはAGPL-3.0。
+- 右サイドバーで1つのPDFと、複数のPDFやライブラリ全体ともチャット。Deep Research、Literature Radar、AutoPilot、スマートフォンからのリモート操作。
+- 開発元によると、30以上のクラウドモデル、自分のキー、Ollama、内蔵ローカルモデルで動作し、Claude DesktopやCursor向けのMCPサーバーも提供。
+- プライバシーポリシーは2024年5月25日のものです。機密性の高い論文を使う前に、クラウドモデル、内蔵クレジット、Deep Research、リモート操作のデータの流れを確認してください。
+- PapersGPTは、Zotero内でPDFとのチャット、ライブラリ全体の検索、Deep Research、新着論文の追跡ができ、クラウドまたはローカルのAIモデルを使えます。
+- AGPL-3.0のオープンソースです。開発元の料金ページ（2026年12月23日読み取り）には、無料トライアルと、Basic（29ドル）、Premium（59ドル）、Business（99ドル）の各プラン、およびドル建てのチャージが載っています。他のページはクレジット数が異なるため、購入前に料金ページを確認してください。
+- Zotero 7〜10（macOS、Windows、Linux）の中に.xpiファイルとして導入します。Zoteroは事前にインストールが必要です。GitHubによると、バージョン5.1.0は2026年12月21日に公開されました。
+- GitHubのリリースノートによると、Deep Researchはv3.0.0、スマートフォンからのリモート操作はv4.0.0、右サイドバーのチャット、1ページ単位のOCR読み取り、選択テキストへの補助はv5.0.0で加わりました。
+- MCPサーバーにより、ZoteroライブラリをClaude Desktop、Claude Code、Cursorなどのクライアントにつなげます。
+- PromptQuorumはこのプラグインを試していません。プライバシーポリシーは2024年5月25日のもので、内蔵クレジット、Deep Research、リモート操作には触れていません。
+- 開発元は、解析、インデックス作成、検索はローカルで動作すると説明しています。内蔵の残高やクレジットを使うチャットがPapersGPTのサーバーを経由するかどうかは、PromptQuorumが読み取ったページには記載がありませんでした。
+- **PapersGPTは、ライブラリ内のPDFに対するAIチャット、ライブラリ全体の検索、Deep Research、新着論文の追跡、一括読み込みを加えるZotero用プラグインです。**
+- プロジェクトは「PapersGPT Team」がAGPL-3.0で公開しています（GitHub：papersgpt/papersgpt-for-zotero）。GitHub（2026年12月23日読み取り）によると、最新バージョンのv5.1.0は2026年12月21日に公開され、メインブランチの最後のコミットは2026年12月22日（READMEの変更）でした。開発は続いており、放置プロジェクトの警告は該当しません。リポジトリは2024年11月に作成され、GitHubには2026年11月19日から12月21日の間に9つのリリースが載っています。
+- 開発元は主な機能を次のように挙げています。Deep Researchは、READMEによると、ライブラリを横断して質問を調べ、引用付きのレポートを作ります。まずログイン済みのCodex、次にClaude Code、なければ内蔵エージェントを使います。全PDFの検索、arXiv、PubMed、Semantic Scholar、Europe PMC、Crossref、bioRxiv、medRxivの新着論文を毎日まとめるLiterature Radar、手法や結果を比べる複数PDFチャット、コレクション全体を読み構造化したZoteroノートを書くAutoPilot、スマートフォンからデスクトップの
+- GitHubのリリースノートでは、Deep Researchはv3.0.0（2026年12月1日）、スマートフォンからのリモート操作はv4.0.0（12月9日）、右サイドバーのチャット、1ページ単位のOCR読み取り、選択テキストへの補助はv5.0.0（12月14日）、APIキー不要で20モデルを使え、チャージ後にトークン使用量で課金されるProプランはv5.1.0（12月21日）とされています。
+- プランごとに機能が制限されます。料金ページ（2026年12月23日読み取り）によると、Basicは29ドル、Premiumは59ドル、Businessは99ドルで、Enterpriseは個別見積もりです。BasicにDeep Researchは含まれず、PremiumとBusinessに含まれます。ライブラリ全体チャットは500、1,000、2,000件のPDFまで、複数PDFチャットは20、100、300件のPDFまでで、ドル建てのチャージは10、20、50ドルです。プランの価格が月額、年額、買い切りのいずれかは、ページの文面からは分かりません。
+- これらは開発元の説明です。PromptQuorumはプラグインを実行しておらず、回答の質、引用の正確さ、開発元が公表する速度の数値を確認していません。
+- **PapersGPTはZotero内にプラグインファイルとして導入します。ZoteroのMCPサーバーは、npmまたはPythonの別パッケージです。**
+- READMEによると、GitHubのリリースページから.xpiファイル（papersgpt-v5.1.0.xpi）をダウンロードしてZoteroに導入します。手順は開発元のクイックスタートにあります。初回はモデルを選びます。内蔵トライアルのクラウドモデル（READMEによるとAPIキー不要で開始可能）、自分のキー、Ollama、内蔵ローカルモデルのいずれかです。開発元の無料トライアルガイドによると、新規ユーザーは20クレジットの無料トライアルを受け取れる場合があり、プラグイン内でメールアドレスを入力して申請します。
+- 日本語の案内：開発元の[クイックスタート](https://www.papersgpt.com/ja/quickstart)、[料金ページ](https://www.papersgpt.com/ja/pricing)、[FAQ](https://www.papersgpt.com/ja/faq)には日本語版があります（2026年12月23日に読み取りました）。
+- [Zotero用プラグイン](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- papersgpt-v5.1.0.xpiを取得し、Zotero 7〜10に導入
+- [クイックスタート](https://www.papersgpt.com/ja/quickstart)
+- [MCPサーバー（npm）](https://www.papersgpt.com/ja/mcpserver)
+- [MCPサーバー（Python）](https://www.papersgpt.com/ja/mcpserver)
+- pip install docsagent-mcp（Python 3.10以上）
+- PapersGPTは単体アプリではなくプラグインなので、Zoteroが必要です。MCPのページによると、検索と取得はZoteroを開かずに動き、書き込みツールはプラグイン導入済みのZoteroを起動しておく必要があります。PromptQuorumは.xpiファイルを導入も解析もしていません。
+- **PapersGPTにはmacOS、Windows、LinuxのZotero 7、8、9、10のいずれかが必要です。ハードウェア要件は、選ぶローカルモデルで変わります。**
+- 対応環境はREADMEによります。RAM、ディスク、GPUの最小値は公表されていません。PromptQuorumはリソース使用量を測定していません。
+- Hugging Faceから取得。GPUメモリに収まる一覧
+- Codex／Claude Codeは任意（自分のログイン）
+- Node.js（npx）またはPython 3.10以上
+- 料金ページによると、ドル建てのチャージとライセンスにはPapersGPT 5.1.0以降が必要です。開発元のローカルモデルのページによると、GPUメモリに収まるモデルだけが一覧に出て、導入にはGitHubとHugging Faceへの接続が必要で、Windowsのファイアウォールやウイルス対策ソフトが許可を求めたり、エージェントを検出したりすることがあります。トップページのFAQはZotero 10に触れ、Zotero 11への対応は保証しないとしています。クイックスタートのページはZotero 7または8とし、READMEは7〜10としています。
+- **PapersGPTの中心は、ZoteroのPDFに対するAIチャットです。周辺に検索、Deep Research、追跡、エージェント連携があります。**以下はすべて、Webサイトとリリースページに基づく開発元の説明です。
+- 1つのPDFとのチャットはZoteroの右サイドバーで行い（v5.0.0の新機能）、複数のPDFやコレクション全体はメインウィンドウで選んでチャットします。
+- READMEによると、v5.0.0の新しい読書補助：PDFの特定の1ページについて質問できるOCRと、選択したテキストへのAI補助。READMEは、OCRやAIの出力に誤りが含まれることがあると注意しています。
+- ライブラリ全体の検索：「Search entire library」を選ぶと、インデックス済みの全PDFから該当箇所を取り出し、1つにまとめた回答を得られます。
+- Deep Research：調査したい問いを入力すると、引用付きのレポートが得られます。PapersGPTはまずログイン済みのCodex、次にClaude Code、なければ内蔵エージェントを使い、開発元は、プロバイダーの費用やアカウントの上限が適用される場合があるとしています。
+- Literature Radar：テーマを登録すると、arXiv、PubMed、Semantic Scholar、Europe PMC、Crossref、bioRxiv、medRxivの新着論文を毎日まとめます。READMEによると、問い合わせはお使いのPCから各ソースへ、中継サーバーなしで送られます。
+- AutoPilot：調査の目的を設定すると、コレクションを読み、見つけた内容を構造化したZoteroノートに書き込みます。料金ページでは1回の実行でBasicは20件、Premiumは100件、Businessは300件の論文とされ、開発元は夜間にも実行できるとしています。
+- リモート操作：スマートフォンから、デスクトップのZotero上のPapersGPTへ質問や調査タスクを送れます。PCとZoteroは起動していてアクセス可能である必要があります。別のiPhoneアプリDocsAgentはポケットサイズのZoteroライブラリを提供し、リリースノートによると中国本土とEUを除く全地域で利用できます。
+- 引用元の論文を開く引用リンク、Summary、Background、Literature reviewなどの内蔵プロンプト、結果のZoteroノートへの保存。
+- DocsAgentパッケージを基にしたZotero MCPサーバーで、Claude Desktop、Claude Code、Cursorなどのクライアントから使えます。MCPのページによると、検索はZoteroを開かずに動き、書き込みツール（アイテムの取り込み、ノート追加、タグ付け）にはenableWritesの設定とZoteroの起動が必要です。
+- OpenClaw、OpenAI、Claude、Cursor、Claude Code、CodeX、Gemini CLIのユーザーが読み込めるエージェント用SKILLファイル。READMEからリンクされています。
+- 開発者が公表した規模の数値：ベンチマーク資料では、1万件のPDF（42 GB、169,681ページ）を421秒でインデックス化し、平均検索時間は19.5 ms。Intel Core i9搭載のMacBook Pro、macOS 14.3.1、PapersGPT v1.5.0での計測です。PromptQuorumは再現していません。
+- **開発元は、解析、インデックス作成、検索はお使いのPCで動き、クラウドモデルにはリクエストに必要な文脈が送られると説明しています。ただしプライバシーポリシーは2024年5月25日のもので、内蔵クレジット、Deep Research、リモート操作には触れていません。**
+- プライバシーポリシー（2024年5月25日施行）によると、アプリはAPIキー、チャットメッセージ、利用履歴を収集せず、それらはお使いのPCに残り、リクエストは中継サーバーなしでOpenAI、Anthropic、GoogleのAPIへ直接送られます。アプリの利用に登録は不要です。同ポリシーは、アプリ改善のため匿名のクラッシュログを収集し、ライセンスを購入するとメールアドレスを収集するとしています。同ポリシーによると、WebサイトのホスティングにはVercelとVercel Analyticsを使い、決済はLemon Squeezyが処理します。
+- 開発元のFAQは、ローカルモデルまたはローカルでホストしたOllamaのエンドポイントを使う場合、ローカル推論により文書と質問の文脈をPC内に留められること、クラウドモデルでは選んだプロバイダーにリクエストに必要な文脈が送られること、ダウンロード、ライセンス認証、Literature Radarではネットワーク接続が必要な場合があることを説明しています。Deep Researchの記事には、ライブラリのデータやクエリの送信先は記載されておらず、費用は設定とプロバイダーによると書かれています。
+- 内蔵の残高やクレジットを使うチャットがPapersGPTのサーバーを経由するか、スマートフォンがどうデスクトップに届くかは、PromptQuorumが読み取ったページには記載がありません。機密性の高い論文や未公開の論文を使う前に確認してください。プライバシーポリシー、利用規約、返金ポリシーには会社名、住所、準拠法の記載がなく、連絡先はメールアドレスです。
+- 文献管理ソフトの中で、テーマごとの新着論文を追いたい人。
+- Zotero上で論文を開いたまま、特定のページや選択した箇所について質問したい読者。
+- MCPクライアントからZoteroライブラリを検索させたい開発者やエージェントのユーザー。
+- 向かない人：Zoteroを使わない人。PapersGPTはZotero用のプラグインで、単体のリーダーではありません。
+- 向かない人：明確な価格を求める人。開発元のページ間でクレジット、トライアルの上限、返金の記載が異なります。
+- 向かない人：AGPLライセンスのソフトを使えない組織。AGPL-3.0は、ネットワーク経由で提供する改変版のソースコード共有を義務づけます。法務部門に確認してください。
+- 未確認：回答の質、引用の正確さ、OCRの結果、Deep Researchのレポート、AutoPilotの結果。PromptQuorumはプラグインを実行していません。
+- 未確認：速度とリソース使用量。開発元のベンチマークは開発者自身が公表した数値で、PromptQuorumは再現しておらず、第三者の数値も見つけられませんでした。
+- 未確認：無料トライアルの条件。トップページはDeep Research 10回、ライブラリ全体チャット5回、AutoPilot 5回のトライアルを挙げ、トライアルガイドは新規ユーザーが20クレジットを受け取れる場合があるとし、FAQはライセンスのないユーザーにはDeep Researchの生涯10回のトライアルがあるとしています（すべて2026年12月23日読み取り）。
+- 未確認：価格と請求。料金ページは29ドル、59ドル、99ドルをMonthly/Lifetimeの切り替えとともに載せていますが期間は明記されておらず、含まれる残高は3ドル、6ドル、10ドルです。トップページは同じ価格に500、700、1,000クレジットを併記しています。返金ポリシーの例は、2,400クレジット付き49ドルの年額Basicです。PromptQuorumはこれらを突き合わせられませんでした。
+- 未確認：返金。利用規約は、macOS 1台向けの買い切りライセンスとともに「We offer a 14-day money-back guarantee」と記載しています。別の返金ポリシーは年額プランを対象とし、クレジットの使用が10 %未満の場合に限り14日以内の全額返金、それ以外は日割り返金としています。どちらがどの購入に適用されるか、PromptQuorumは分かりません。
+- 未確認：内蔵残高を使うチャットがPapersGPTのサーバーを経由するか、Deep Researchとリモート操作のデータの送信先、2024年のプライバシーポリシーがこれらの機能をどこまでカバーするか。
+- 未確認：プロジェクトの背後にある会社や国、サイトに表示されるユーザー数や評価（トップページは1,228人以上の研究者、READMEは50,000人以上）、第三者によるレビュー。PromptQuorumは見つけられず、読み取ったSourceForgeのミラーにもレビューはありません。
+- 未確認：バージョン情報。サイトの変更履歴ページはダウンロードボタンがv5.1.0を指すのに、いまもv0.6.0で終わっています。トップページはDeep Researchが4.0.0で登場したとしますが、GitHubのリリースノートではv3.0.0です。本レビューはGitHubに従います。
+- 未確認：ローカルモデルの名称。ローカルモデルのページにはgemma-3、qwen-3、gpt-oss-20bなどが載り、READMEはGemma 4とQwen 3.5を挙げています。
+- **PapersGPTはZotero用のプラグインです。PromptQuorumは代替ツールとの実機比較を行っていません。**最初のグループは他のZoteroプラグインとMCPサーバーで、各ページの記載に基づきます（2026年12月23日に読み取り）。残りはディレクトリ内の文書チャットや調査ツールで、各レビューの記載に基づきます。
+- Zoteroプラグイン。AGPL-3.0。トライアル＋有料プラン
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Zoteroプラグイン。APIキー、ローカルモデル、Codex、Claude Code
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Zotero 10以降向け。AGPL-3.0。OllamaやvLLMも可
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Zotero 7〜10向け。MIT。ローカル／クラウドLLM
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- サイドチャット。MIT。OpenAI互換の自分のAPI
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- [ナレッジ検索ツール比較](/ja/power-local-llm/local-llm-knowledge-retrieval-compared)
+- 一部は無料です。コードはAGPL-3.0のオープンソースです。開発元の料金ページとトップページ（2026年12月23日読み取り）によると、上限付きの無料トライアルと有料プラン（Basic 29ドル、Premium 59ドル、Business 99ドル、Enterpriseは個別見積もり）、ドル建てのチャージがあります。請求期間、クレジット、トライアルの上限はページごとに異なるため、数字を信じる前に料金ページを確認してください。自分のキーで使うクラウドモデルの費用は、そのプロバイダーが請求します。
+- プラグインとしては必要です。Zotero 7〜10に.xpiファイルとして導入します。開発元のMCPページによると、MCPサーバーはZoteroを開かずにZoteroライブラリのインデックス作成と検索ができますが、書き込みツールにはZoteroの起動が必要です。
+- Zoteroを導入し、GitHubのリリースページからpapersgpt-v5.1.0.xpiをダウンロードして、READMEとクイックスタートの手順どおりZoteroに導入します。PromptQuorumは導入を行っていません。
+- READMEによると可能です。Gemma 4、Qwen 3.5、Mistral 7BなどのローカルモデルをHugging Faceから取得してPC上で動かし、インデックス作成と検索はローカルです。ローカルモデルのページによると、導入にはGitHubとHugging Faceへの接続が必要です。OllamaやOpenAI互換のエンドポイントも使えます。PromptQuorumはオフライン動作を試していません。
+- 開発元によると可能です。DocsAgentパッケージを基にしたZotero MCPサーバーは、Claude Desktop、Claude Code、CursorなどのMCPクライアントで動きます。npx @docsagent/docsagent startまたはpip install docsagent-mcpで検索コアを起動し、クライアントのMCP設定にサーバーを追加します。READMEによると、PapersGPTの設定パネルで数回のクリックも必要です。他のMCPサーバーとしては、独立したコミュニティ製の[Zotero MCP](https://github.com/54yyyu/zoter
+- READMEによると、登録したテーマについて、arXiv、PubMed、Semantic Scholar、Europe PMC、Crossref、bioRxiv、medRxivの新着論文を毎日まとめます。開発元によると、問い合わせはPCから各ソースへ中継サーバーなしで送られます。料金ページでは、ExploreはBasicから、TrackはPremiumとBusinessに含まれます。
+- AutoPilotは調査の目的に沿ってコレクション全体を読み、見つけた内容を構造化したZoteroノートに書き込みます。開発元によると、クラウドモデルでもローカルモデルでも夜間に実行できます。料金ページではPremiumから利用でき、1回の実行でBasicは20件、Premiumは100件、Businessは300件の論文です。PromptQuorumは実行していません。
+- 開発元によると、30以上のクラウドモデル、自分のAPIキー、OpenAI互換のカスタムエンドポイント、Ollama、Hugging Faceから取得するGemma 4、Qwen 3.5、Mistral 7Bなどの内蔵ローカルモデルです。料金ページによると、ドル建ての残高ではAPIキーなしで23のモデルを切り替えられます。
+- 開発元によると可能です。「Search entire library」を選ぶと、インデックス済みの全PDFから該当箇所を取り出し、1つにまとめた回答を得られます。料金ページではライブラリ全体チャットはBasicから利用でき、上限はBasicが500件、Premiumが1,000件、Businessが2,000件のPDFです。
+- 開発元によると、Deep Researchのレポートを含む各回答に、引用元の論文を開く引用リンクが付きます。開発元は、説明を元のPDFと照らし合わせることも勧めています。PromptQuorumは引用の正確さを確認していません。
+- 開発元は、解析、インデックス作成、検索はローカルで動き、クラウドモデルにはリクエストに必要な文脈が送られると説明しています。プライバシーポリシーは2024年5月25日のもので、内蔵残高を使うチャットがPapersGPTのサーバーを経由するか、Deep Researchやリモート操作のデータがどこへ送られるかは、PromptQuorumが読み取ったページには記載がありません。
+- GitHub（2026年12月23日読み取り）によると、v5.1.0は2026年12月21日に公開され、2026年11月19日から12月21日の間に9つのリリースがあり、最後のコミットは2026年12月22日（READMEの変更）でした。サイトの変更履歴ページはv0.6.0で終わっているため、本レビューはバージョン情報をGitHubから取っています。
+- PapersGPTのDeep Researchとは何ですか？
+- READMEによると、Deep ResearchはZoteroライブラリを横断して質問を調べ、引用付きのレポートを作成して確認できるようにします。PapersGPTはまずインストール済みでログイン済みのCodex、次にClaude Code、なければ内蔵エージェントを使い、プロバイダーの費用やアカウントの上限が適用される場合があります。料金ページではPremiumから利用できます。PromptQuorumは実行していません。
+- スマートフォンからPapersGPTを操作できますか？
+- READMEによると、スマートフォンからデスクトップのZotero上のPapersGPTへ質問や調査タスクを送れます。ただしPCとZoteroは起動していてアクセス可能である必要があり、処理はZoteroのモバイルアプリではなくPC上で行われます。デバイス間の経路は、PromptQuorumが読み取ったページには記載がありません。料金ページでは、スマートフォンはBasicが1台、Premiumが2台、Businessが3台です。
+- READMEとリリースノートによると、v5.0.0（2026年12月14日）は1つのPDFとのチャットをZoteroの右サイドバーに移し、特定の1ページのOCR読み取りと選択テキストへのAI補助を加えました。v5.1.0（2026年12月21日）は、APIキーなしで20モデルを使え、チャージ後にトークン使用量で課金されるProプランを加えました。PromptQuorumはどちらも試していません。
+- 開発元のページ間で記載が異なります。利用規約は買い切りライセンスについて「We offer a 14-day money-back guarantee」としています。返金ポリシーは、プランのクレジットの使用が10 %未満なら14日以内に全額返金、それ以降は日割り返金とし、購入時のメールアドレスから連絡するよう求めています。購入前に両方のページを読んでください。どちらが適用されるか、PromptQuorumは分かりません。
+- **論文がすでにZoteroにあり、引用付きのAI回答、ライブラリ全体の検索、Deep Research、新着論文の追跡を1か所で使いたいなら、PapersGPTは検討する価値があります。**
+- 機能は紙面上では幅広く、1つまたは複数のPDFとのサイドバーチャット、1ページ単位のOCR読み取り、ライブラリ全体の検索、Literature Radar、AutoPilot、CodexまたはClaude CodeによるDeep Research、スマートフォンからのリモート操作、クラウドとローカルのモデル、Ollama、MCPサーバー、頻繁なリリースがあります（GitHubによると、2026年11月19日から12月21日の間に9回、12月22日にコミット、2026年12月23日読み取り）。
+- トレードオフは現実的です。Zotero内でしか動かず、価格、クレジット、返金の情報は開発元のページ間で食い違い、プライバシーポリシーは2024年のもので新しい機能に触れておらず、会社名も国も記載がありません。PromptQuorumはプラグインを試していません。小さなコレクションとローカルモデルで試し、頼る前に引用を確認してください。
+- [PapersGPTのWebサイト](https://www.papersgpt.com/ja)：機能、プラン、モデル、FAQ、ユーザー数（2026年12月23日読み取り）。
+- [料金ページ](https://www.papersgpt.com/ja/pricing)：プラン、上限、ドル建てのチャージ、必要なバージョン（2026年12月23日読み取り）。
+- [FAQ](https://www.papersgpt.com/ja/faq)：トライアル、Deep Research、プライバシーに関する説明（2026年12月23日読み取り）。
+- [無料トライアルガイド](https://www.papersgpt.com/ja/guide)：トライアルクレジットと申請方法（2026年12月23日読み取り）。
+- [クイックスタート](https://www.papersgpt.com/ja/quickstart)：導入手順と記載のZoteroバージョン（2026年12月23日読み取り）。
+- [Zotero MCPサーバーのページ](https://www.papersgpt.com/ja/mcpserver)：MCPの導入コマンド、クライアント、書き込みツール（2026年12月23日読み取り）。
+- [ローカルモデルのページ](https://www.papersgpt.com/ja/localllms)：モデル一覧、取得元、導入の注意（2026年12月23日読み取り）。
+- [Deep Researchの記事](https://www.papersgpt.com/ja/blogs/zotero-codex-claude-deep-research)：エージェントの順序、費用、データの流れに関する記載（2026年12月23日読み取り）。
+- [リモート操作の記事](https://www.papersgpt.com/ja/blogs/remote-control-zotero-from-phone)：要件と記載のない点（2026年12月23日読み取り）。
+- [プライバシーポリシー](https://www.papersgpt.com/ja/privacy/privacy_policy)：データの扱い、2024年5月25日施行（2026年12月23日読み取り）。
+- [利用規約](https://www.papersgpt.com/ja/terms/terms_and_conditions)：ライセンスと返金の文言、会社と国の記載（2026年12月23日読み取り）。
+- [返金ポリシー](https://www.papersgpt.com/ja/refund-policy)：年額プランの返金条件（2026年12月23日読み取り）。
+- [変更履歴ページ](https://www.papersgpt.com/ja/resources/changelog)：サイトに表示されるバージョン履歴（2026年12月23日読み取り）。
+- [GitHubリポジトリ](https://github.com/papersgpt/papersgpt-for-zotero)：リポジトリ、ライセンス、作成日、最後のコミット（2026年12月23日読み取り）。
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme)：機能、対応環境、クイックスタート、MCP、skill（2026年12月23日読み取り）。
+- [ベンチマーク資料](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md)：開発者が公表した規模の数値と計測マシン（2026年12月23日読み取り）。
+- [GitHubリリース](https://github.com/papersgpt/papersgpt-for-zotero/releases)：v2.3.0からv5.1.0までの日付とノート（2026年12月23日読み取り）。
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)：代替のZoteroプラグイン、自身のREADME（2026年12月23日読み取り）。
+- [Zocratesのフォーラム投稿](https://forums.zotero.org/discussion/134727/)：代替プラグイン、作者の告知（2026年12月23日読み取り）。
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)：代替プラグイン、自身のサイト（2026年12月23日読み取り）。
+- [Zotero AI Readerのフォーラム投稿](https://forums.zotero.org/discussion/134384/)：代替プラグイン、作者の告知（2026年12月23日読み取り）。
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)：独立したMCPサーバーとCLI、自身のREADME（2026年12月23日読み取り）。
+- O PapersGPT é um plugin de código aberto (AGPL-3.0) para o gerenciador de referências Zotero que conversa com PDFs, pesquisa em toda a biblioteca, executa o Deep Research, acompanha artigos novos e salva os resultados como notas do Zotero. Segundo o GitHub, a versão 5.1.0 saiu em 21 de dezembro de 2
+- Plugin AGPL-3.0 do Zotero: chat com PDFs, busca na biblioteca e Deep Research com modelos na nuvem ou locais e MCP. Planos, privacidade e pontos em aberto.
+- O PapersGPT adiciona ao Zotero chat de PDF, busca em toda a biblioteca, Deep Research e acompanhamento de artigos, com modelos na nuvem ou locais e servidor MCP. Código aberto, teste e planos pagos.
+- **Segundo o GitHub (lido em 23 de dezembro de 2026), o PapersGPT é um plugin de código aberto (AGPL-3.0) do Zotero com chat de PDF, busca na biblioteca e Deep Research; a versão 5.1.0 saiu em 21 de dezembro de 2026.** A PromptQuorum não o testou.
+- O PapersGPT é um plugin que adiciona chat com IA, busca e Deep Research ao Zotero. Serve a pesquisadores e estudantes que já têm seus artigos no Zotero e querem respostas com citações.
+- Plugin do Zotero (.xpi), versão 5.1.0 de 21 de dezembro de 2026; Zotero 7 a 10, segundo o README.
+- Preço: teste gratuito e planos pagos listados a US$ 29, 59 e 99 na página de preços do desenvolvedor; outras páginas divergem nos detalhes de cobrança. Licença AGPL-3.0.
+- Chat com um PDF na barra lateral direita, com vários PDFs ou com a biblioteca inteira; Deep Research, Literature Radar, AutoPilot e controle remoto pelo celular.
+- Segundo o desenvolvedor, funciona com mais de 30 modelos na nuvem, com sua própria chave, Ollama ou modelos locais integrados, e oferece um servidor MCP para Claude, Cursor e outros.
+- A política de privacidade é de 25 de maio de 2024; confira o fluxo de dados dos modelos na nuvem, dos créditos integrados, do Deep Research e do controle remoto antes de usar artigos confidenciais.
+- O que a PromptQuorum não conseguiu verificar
+- O PapersGPT permite conversar com PDFs, pesquisar em toda a sua biblioteca, executar o Deep Research e acompanhar artigos novos dentro do Zotero, com modelos de IA na nuvem ou locais.
+- Pense nele como um assistente de pesquisa com IA que mora no Zotero: segundo o desenvolvedor, ele lê os PDFs que você já reuniu e responde a perguntas sobre eles com citações. O modelo de IA pode ser um serviço na nuvem, sua própria chave ou um modelo que roda no seu computador.
+- Código aberto sob AGPL-3.0. Segundo a página de preços do desenvolvedor (lido em 23 de dezembro de 2026): teste gratuito, Basic (US$ 29), Premium (US$ 59), Business (US$ 99) e recargas em dólares; outras páginas divergem, confira antes de comprar.
+- Instala-se como arquivo .xpi dentro do Zotero 7 a 10 (macOS, Windows, Linux); o Zotero precisa estar instalado. Segundo o GitHub, a versão 5.1.0 saiu em 21 de dezembro de 2026.
+- Segundo as notas de versão do GitHub, o Deep Research chegou com a v3.0.0, o controle remoto pelo celular com a v4.0.0, e o chat na barra lateral direita, a leitura OCR de uma página e a ajuda com o texto selecionado com a v5.0.0.
+- Um servidor MCP conecta sua biblioteca do Zotero ao Claude Desktop, ao Claude Code, ao Cursor e a outros clientes MCP.
+- A PromptQuorum não testou o plugin. A política de privacidade é de 25 de maio de 2024 e não descreve os créditos integrados, o Deep Research nem o controle remoto.
+- O desenvolvedor diz que a análise, a indexação e a busca rodam localmente. As páginas lidas pela PromptQuorum não documentam se os chats que usam o saldo ou os créditos integrados passam por um servidor do PapersGPT.
+- **O PapersGPT é um plugin do Zotero que adiciona aos PDFs da sua biblioteca chat com IA, busca em toda a biblioteca, Deep Research, acompanhamento de artigos e leitura em lote.**
+- O projeto é publicado pela «PapersGPT Team» sob AGPL-3.0 (GitHub: papersgpt/papersgpt-for-zotero). Segundo o GitHub (lido em 23 de dezembro de 2026), a versão mais recente, a v5.1.0, saiu em 21 de dezembro de 2026 e o último commit no branch principal foi em 22 de dezembro de 2026 (uma alteração no 
+- O desenvolvedor enumera estes recursos principais: o Deep Research, que segundo o README investiga uma pergunta na sua biblioteca e prepara um relatório com citações, usando primeiro um Codex instalado e com login feito, depois o Claude Code e, se não houver, um agente integrado; a busca em todos os
+- As notas de versão do GitHub situam o Deep Research na v3.0.0 (1º de dezembro de 2026), o controle remoto pelo celular na v4.0.0 (9 de dezembro), o chat na barra lateral direita, a leitura OCR de uma página e a ajuda com o texto selecionado na v5.0.0 (14 de dezembro), e um plano Pro com 20 modelos u
+- Os planos limitam recursos. Segundo a página de preços (lido em 23 de dezembro de 2026), o Basic aparece a US$ 29, o Premium a US$ 59 e o Business a US$ 99, com o Enterprise sob consulta. O Basic não inclui o Deep Research; o Premium e o Business sim. O chat com a biblioteca inteira é limitado a 500
+- Estas descrições são declarações do desenvolvedor. A PromptQuorum não executou o plugin e não verificou a qualidade das respostas, a exatidão das citações nem os números de velocidade publicados pelo desenvolvedor.
+- Segundo o README, você baixa o arquivo .xpi (papersgpt-v5.1.0.xpi) na página de releases do GitHub e o instala no Zotero; o guia de início rápido do desenvolvedor traz os passos. No primeiro uso você escolhe um modelo: um da nuvem com o teste integrado (sem chave de API para começar, segundo o READM
+- [Plugin do Zotero](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- Baixar papersgpt-v5.1.0.xpi, instalar no Zotero 7–10
+- [Guia de início rápido](https://www.papersgpt.com/pt/quickstart)
+- Instalação e primeiros passos do desenvolvedor
+- [Servidor MCP (npm)](https://www.papersgpt.com/pt/mcpserver)
+- [Servidor MCP (Python)](https://www.papersgpt.com/pt/mcpserver)
+- O PapersGPT é um plugin, não um aplicativo independente, então precisa do Zotero. Segundo a página do MCP, a busca e a recuperação funcionam sem abrir o Zotero, enquanto as ferramentas de escrita precisam do Zotero em execução com o plugin instalado. A PromptQuorum não instalou nem analisou o arquiv
+- **O PapersGPT precisa do Zotero 7, 8, 9 ou 10 em macOS, Windows ou Linux; os requisitos de hardware dependem do modelo local que você escolher.**
+- A lista de compatibilidade vem do README. Nenhum valor mínimo de RAM, disco ou GPU é publicado. A PromptQuorum não mediu o uso de recursos.
+- Internet; teste, saldo ou chave própria
+- Download do Hugging Face; lista conforme a memória da GPU
+- Codex ou Claude Code opcional (login próprio)
+- Computador e Zotero precisam ficar ativos
+- Segundo a página de preços, as recargas em dólares e as licenças exigem o PapersGPT 5.1.0 ou mais recente. Segundo a página do desenvolvedor sobre modelos locais, só são listados os modelos que cabem na memória da sua GPU, a instalação precisa de conexão com o GitHub e o Hugging Face, e o firewall d
+- **O núcleo do PapersGPT é o chat com IA sobre seus PDFs do Zotero, com busca, Deep Research, acompanhamento e conexões para agentes ao redor.** Todos os pontos a seguir são declarações do desenvolvedor, tiradas do site e do README.
+- Chat com um único PDF na barra lateral direita do Zotero (novidade da v5.0.0), ou com vários PDFs ou uma coleção inteira selecionados na janela principal.
+- Novas ajudas de leitura da v5.0.0, segundo o README: OCR para perguntar sobre uma página específica do PDF e ajuda de IA com o texto selecionado. O README avisa que a saída do OCR e da IA pode conter erros.
+- Busca em toda a biblioteca: marque «Search entire library» para recuperar trechos de todos os PDFs indexados e obter uma única resposta sintetizada.
+- Deep Research: faça uma pergunta de pesquisa e receba um relatório com citações. O PapersGPT usa primeiro um Codex com login feito, depois o Claude Code e, se não houver, seu agente integrado; o desenvolvedor diz que podem valer custos do provedor e limites da conta.
+- Literature Radar: assine temas e receba um resumo diário de artigos novos do arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv e medRxiv; segundo o README, as consultas vão do seu computador a essas fontes sem servidor intermediário.
+- AutoPilot: defina um objetivo de pesquisa e deixe-o ler uma coleção e escrever as descobertas em notas estruturadas do Zotero; a página de preços indica 20, 100 e 300 artigos por execução no Basic, no Premium e no Business, e o desenvolvedor diz que pode rodar durante a noite.
+- Controle remoto: envie perguntas ou tarefas de pesquisa do celular para o PapersGPT no Zotero de mesa. O computador e o Zotero precisam estar ativos e acessíveis. Um aplicativo separado para iPhone, o DocsAgent, oferece uma biblioteca do Zotero de bolso; segundo as notas de versão, está disponível e
+- Citações com salto que abrem o artigo citado, prompts integrados como Summary, Background e Literature review, e gravação das descobertas em notas do Zotero.
+- Um servidor MCP do Zotero, baseado no pacote DocsAgent, para o Claude Desktop, o Claude Code, o Cursor e outros clientes MCP. Segundo a página do MCP, a busca funciona sem abrir o Zotero, enquanto as ferramentas de escrita (importar itens, adicionar notas, etiquetar) precisam da configuração enableW
+- Um arquivo SKILL de agente que usuários de OpenClaw, OpenAI, Claude, Cursor, Claude Code, CodeX e Gemini CLI podem carregar, ligado a partir do README.
+- Números de escala publicados pelo desenvolvedor: o relatório de benchmark indica 10.000 PDFs (42 GB, 169.681 páginas) indexados em 421 segundos com recuperação média de 19,5 ms, medidos em um MacBook Pro com Intel Core i9 no macOS 14.3.1 com o PapersGPT v1.5.0. A PromptQuorum não reproduziu isso.
+- **O desenvolvedor diz que a análise, a indexação e a busca rodam no seu computador e que os modelos na nuvem recebem o contexto de que uma solicitação precisa, mas a política de privacidade é de 25 de maio de 2024 e não descreve os créditos integrados, o Deep Research nem o controle remoto.**
+- Segundo a política de privacidade (em vigor desde 25 de maio de 2024), o aplicativo não coleta chaves de API, mensagens de chat nem histórico de uso, que ficam no seu computador, e as solicitações vão diretamente às APIs da OpenAI, da Anthropic ou do Google sem servidor intermediário. Usar o aplicat
+- O FAQ do desenvolvedor diz que a inferência local pode manter o contexto dos documentos e das perguntas no seu computador quando você usa um modelo local ou um endpoint do Ollama hospedado localmente; que os modelos na nuvem enviam o contexto necessário à solicitação ao provedor escolhido; e que dow
+- As páginas lidas pela PromptQuorum não dizem se os chats que usam o saldo ou os créditos integrados passam por um servidor do PapersGPT, nem como o celular alcança o computador de mesa; esclareça isso antes de usar artigos confidenciais ou inéditos. A política de privacidade, os termos e a política 
+- Desenvolvedor: o contexto pode ficar no seu computador
+- Modelo na nuvem, chave própria
+- Desenvolvedor: o contexto necessário vai ao provedor
+- Valem os termos do provedor; fluxo não descrito
+- Controle remoto pelo celular
+- Rota do celular ao computador não descrita
+- Desenvolvedor: consultas diretas às APIs de origem
+- Fluxo posterior não descrito; depende do cliente
+- Pesquisadores e estudantes que querem respostas com citações sobre um artigo, uma coleção ou a biblioteca inteira.
+- Leitores que querem perguntar sobre uma página ou um trecho selecionado enquanto o artigo continua aberto no Zotero.
+- Desenvolvedores e usuários de agentes que querem que um cliente MCP pesquise em uma biblioteca do Zotero.
+- O que a PromptQuorum não conseguiu verificar
+- Não combina: quem não usa o Zotero. O PapersGPT é um plugin para ele, não um leitor independente.
+- Não combina: quem quer um preço claro. As páginas do desenvolvedor divergem em créditos, limites do teste e reembolso.
+- Não combina: organizações que não podem usar software com licença AGPL. A AGPL-3.0 impõe obrigações de compartilhar o código de versões modificadas oferecidas em rede; consulte seu jurídico.
+- Não verificado: qualidade das respostas, exatidão das citações, resultados do OCR, relatórios do Deep Research e resultados do AutoPilot. A PromptQuorum não executou o plugin.
+- Não verificado: velocidade e uso de recursos. O benchmark do desenvolvedor é informado pelo próprio desenvolvedor; a PromptQuorum não o reproduziu e não encontrou números independentes.
+- Não verificado: as condições do teste gratuito. A página inicial indica 10 execuções de teste do Deep Research, 5 do chat com a biblioteca inteira e 5 do AutoPilot, o guia de teste diz que novos usuários podem receber 20 créditos de teste gratuitos, e o FAQ diz que usuários sem licença têm 10 execuç
+- Não verificado: preços e cobrança. A página de preços indica US$ 29, 59 e 99 com um seletor Monthly/Lifetime mas sem período declarado, e saldos incluídos de US$ 3, 6 e 10. A página inicial indica os mesmos preços com 500, 700 e 1.000 créditos. O exemplo da política de reembolso usa um plano Basic a
+- Não verificado: o reembolso. Os termos dizem «We offer a 14-day money-back guarantee» ao lado de uma licença única para um dispositivo macOS; a política de reembolso separada descreve planos anuais e reembolso total em 14 dias somente se menos de 10 % dos créditos foram usados, e reembolsos proporci
+- Não verificado: se os chats que usam o saldo integrado passam por um servidor do PapersGPT, para onde vão os dados do Deep Research e do controle remoto, e o que a política de privacidade de 2024 cobre sobre esses recursos.
+- Não verificado: a empresa ou o país por trás do projeto, os números de usuários e avaliações exibidos no site (a página inicial fala em mais de 1.228 pesquisadores, o README em mais de 50.000) e análises independentes. A PromptQuorum não encontrou nenhuma, e um espelho do SourceForge que ela leu não
+- Não verificado: as informações de versão. A página de changelog do site ainda termina na v0.6.0, embora seu botão de download aponte para a v5.1.0, e a página inicial diz que o Deep Research chegou com a 4.0.0 enquanto as notas do GitHub o situam na v3.0.0; esta análise segue o GitHub.
+- Não verificado: os nomes dos modelos locais. A página de modelos locais lista gemma-3, qwen-3 e gpt-oss-20b, enquanto o README cita Gemma 4 e Qwen 3.5.
+- PapersGPT em comparação com as alternativas
+- **O PapersGPT é um plugin do Zotero; a PromptQuorum não o comparou na prática com as alternativas.** O primeiro grupo a seguir são outros plugins do Zotero e servidores MCP, descritos segundo as próprias páginas (lidas em 23 de dezembro de 2026); o restante são ferramentas de chat com documentos e d
+- Plugin do Zotero; AGPL-3.0; teste + planos pagos
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Plugin do Zotero; chaves API, modelos locais, Codex
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Plugin para Zotero 10+; AGPL-3.0; Ollama ou vLLM possíveis
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Plugin para Zotero 7–10; MIT; LLMs locais ou na nuvem
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- Chat lateral; MIT; API própria compatível com OpenAI
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- Servidor MCP e CLI; projeto comunitário independente
+- Comparativo da categoria para ferramentas de documentos
+- Em parte. O código é aberto sob AGPL-3.0. Segundo a página de preços e a página inicial do desenvolvedor (lido em 23 de dezembro de 2026), há um teste gratuito com limites e planos pagos (Basic US$ 29, Premium US$ 59, Business US$ 99, Enterprise sob consulta) mais recargas em dólares. As páginas div
+- Para o plugin, sim: ele é instalado como arquivo .xpi no Zotero 7 a 10. O servidor MCP pode indexar e pesquisar uma biblioteca do Zotero sem abrir o Zotero, segundo a página do MCP do desenvolvedor; suas ferramentas de escrita precisam do Zotero em execução.
+- Instale o Zotero, baixe o papersgpt-v5.1.0.xpi na página de releases do GitHub e instale-o no Zotero como descrevem o README e o início rápido. A PromptQuorum não fez a instalação.
+- Segundo o README, sim: modelos locais integrados como Gemma 4, Qwen 3.5 e Mistral 7B são baixados do Hugging Face e rodam no seu computador, e a indexação e a busca são locais. Segundo a página de modelos locais, a instalação precisa de conexão com o GitHub e o Hugging Face. Você também pode usar o 
+- O Claude ou o Cursor podem pesquisar minha biblioteca do Zotero pelo PapersGPT?
+- Sim, segundo o desenvolvedor. O servidor MCP do Zotero, baseado no pacote DocsAgent, funciona com clientes MCP como o Claude Desktop, o Claude Code e o Cursor. Inicie o núcleo de busca com npx @docsagent/docsagent start ou pip install docsagent-mcp e adicione o servidor às configurações MCP do seu c
+- Segundo o README, ele entrega um resumo diário de artigos novos dos temas que você assina, do arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv e medRxiv. As consultas vão do seu computador a essas fontes sem servidor intermediário, segundo o desenvolvedor. A página de preços situa o Ex
+- O AutoPilot lê uma coleção inteira tendo em vista um objetivo de pesquisa e escreve as descobertas em notas estruturadas do Zotero; segundo o desenvolvedor, pode rodar durante a noite com modelos na nuvem ou locais. A página de preços o situa desde o Premium, com 20 artigos por execução no Basic, 10
+- Que modelos de IA o PapersGPT pode usar?
+- Segundo o desenvolvedor: mais de 30 modelos na nuvem, sua própria chave de API, um endpoint compatível com OpenAI, Ollama ou modelos locais integrados como Gemma 4, Qwen 3.5 e Mistral 7B baixados do Hugging Face. Segundo a página de preços, o saldo em dólares permite alternar entre 23 modelos sem ch
+- O PapersGPT consegue pesquisar toda a minha biblioteca do Zotero?
+- Sim, segundo o desenvolvedor: marque «Search entire library» para recuperar trechos de todos os PDFs indexados e obter uma única resposta sintetizada. A página de preços situa o chat com a biblioteca inteira desde o plano Basic, limitado a 500, 1.000 e 2.000 PDFs no Basic, no Premium e no Business.
+- Segundo o desenvolvedor, cada resposta, inclusive um relatório do Deep Research, traz citações com salto que abrem o artigo citado. O desenvolvedor também recomenda conferir as explicações com o PDF original. A PromptQuorum não verificou a exatidão das citações.
+- Meus chats ficam no meu computador?
+- O desenvolvedor diz que a análise, a indexação e a busca rodam localmente e que os modelos na nuvem recebem o contexto de que uma solicitação precisa. A política de privacidade é de 25 de maio de 2024, e as páginas lidas pela PromptQuorum não dizem se os chats que usam o saldo integrado passam por u
+- O PapersGPT é mantido ativamente?
+- Segundo o GitHub (lido em 23 de dezembro de 2026), a v5.1.0 saiu em 21 de dezembro de 2026, houve nove versões entre 19 de novembro e 21 de dezembro de 2026 e o último commit foi em 22 de dezembro de 2026 (uma alteração no README). A página de changelog do site termina na v0.6.0, então esta análise 
+- O que é o Deep Research no PapersGPT?
+- Segundo o README, o Deep Research investiga uma pergunta na sua biblioteca do Zotero e prepara um relatório com citações para revisão. O PapersGPT usa primeiro um Codex instalado e com login feito, depois o Claude Code e, se não houver, seu agente integrado, e podem valer custos do provedor e limite
+- Posso controlar o PapersGPT pelo celular?
+- Segundo o README, você pode enviar perguntas e tarefas de pesquisa do celular para o PapersGPT no Zotero de mesa, mas o computador e o Zotero precisam estar ativos e acessíveis; o trabalho roda no computador, não em um aplicativo móvel do Zotero. As páginas lidas pela PromptQuorum não descrevem a ro
+- O que mudou no PapersGPT 5?
+- Segundo o README e as notas de versão, a v5.0.0 (14 de dezembro de 2026) moveu o chat com um único PDF para a barra lateral direita do Zotero e adicionou a leitura OCR de uma página específica e a ajuda de IA com o texto selecionado; a v5.1.0 (21 de dezembro de 2026) adicionou um plano Pro com 20 mo
+- Posso receber reembolso do PapersGPT?
+- As páginas do desenvolvedor divergem. Os termos dizem «We offer a 14-day money-back guarantee» para uma licença única; a política de reembolso descreve reembolso total em 14 dias se menos de 10 % dos créditos de um plano foram usados e reembolsos proporcionais depois, e pede que você escreva do e-ma
+- **O PapersGPT merece uma olhada se seus artigos já estão no Zotero e você quer respostas de IA com citações, busca em toda a biblioteca, Deep Research e acompanhamento de artigos no mesmo lugar.**
+- No papel, cobre muita coisa: chat com um ou vários PDFs na barra lateral, leitura OCR de uma página, busca em toda a biblioteca, Literature Radar, AutoPilot, Deep Research com Codex ou Claude Code, controle remoto pelo celular, modelos na nuvem e locais, Ollama, um servidor MCP e versões frequentes 
+- As contrapartidas são reais. Funciona só dentro do Zotero, os dados de preço, créditos e reembolso divergem entre as páginas do desenvolvedor, a política de privacidade é de 2024 e não descreve os recursos mais novos, e nenhuma empresa ou país é nomeado. A PromptQuorum não testou o plugin: experimen
+- [Site do PapersGPT](https://www.papersgpt.com/pt) — recursos, planos, modelos, FAQ e números de usuários, lido em 23 de dezembro de 2026.
+- [Página de preços](https://www.papersgpt.com/pt/pricing) — planos, limites, recargas em dólares e versão exigida, lido em 23 de dezembro de 2026.
+- [FAQ](https://www.papersgpt.com/pt/faq) — declarações sobre o teste, o Deep Research e a privacidade, lido em 23 de dezembro de 2026.
+- [Guia do teste gratuito](https://www.papersgpt.com/pt/guide) — créditos de teste e como solicitá-los, lido em 23 de dezembro de 2026.
+- [Início rápido](https://www.papersgpt.com/pt/quickstart) — passos de instalação e versões do Zotero citadas, lido em 23 de dezembro de 2026.
+- [Página do servidor MCP do Zotero](https://www.papersgpt.com/pt/mcpserver) — comandos de instalação do MCP, clientes e ferramentas de escrita, lido em 23 de dezembro de 2026.
+- [Página de modelos locais](https://www.papersgpt.com/pt/localllms) — lista de modelos, origem do download e notas de instalação, lido em 23 de dezembro de 2026.
+- [Artigo sobre o Deep Research](https://www.papersgpt.com/pt/blogs/zotero-codex-claude-deep-research) — ordem dos agentes, custos e declarações sobre o fluxo de dados, lido em 23 de dezembro de 2026.
+- [Artigo sobre o controle remoto](https://www.papersgpt.com/pt/blogs/remote-control-zotero-from-phone) — requisitos e o que não descreve, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://www.papersgpt.com/pt/privacy/privacy_policy) — tratamento de dados, em vigor desde 25 de maio de 2024, lido em 23 de dezembro de 2026.
+- [Termos e condições](https://www.papersgpt.com/pt/terms/terms_and_conditions) — texto de licença e reembolso, dados da empresa e do país, lido em 23 de dezembro de 2026.
+- [Política de reembolso](https://www.papersgpt.com/pt/refund-policy) — condições de reembolso dos planos anuais, lido em 23 de dezembro de 2026.
+- [Página de changelog](https://www.papersgpt.com/pt/resources/changelog) — histórico de versões exibido no site, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/papersgpt/papersgpt-for-zotero) — repositório, licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme) — recursos, compatibilidade, início rápido, MCP e skill, lido em 23 de dezembro de 2026.
+- [Relatório de benchmark](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md) — números de escala publicados pelo desenvolvedor e máquina de teste, lido em 23 de dezembro de 2026.
+- [Releases do GitHub](https://github.com/papersgpt/papersgpt-for-zotero/releases) — datas e notas da v2.3.0 à v5.1.0, lido em 23 de dezembro de 2026.
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) — um plugin alternativo do Zotero, o próprio README, lido em 23 de dezembro de 2026.
+- [Post do fórum sobre o Zocrates](https://forums.zotero.org/discussion/134727/) — um plugin alternativo, anúncio do autor, lido em 23 de dezembro de 2026.
+- [ZotExtract](https://samyateia.github.io/ZotExtract/) — um plugin alternativo, o próprio site, lido em 23 de dezembro de 2026.
+- [Post do fórum sobre o Zotero AI Reader](https://forums.zotero.org/discussion/134384/) — um plugin alternativo, anúncio do autor, lido em 23 de dezembro de 2026.
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) — um servidor MCP e CLI independentes, o próprio README, lido em 23 de dezembro de 2026.
+- PapersGPT 点评：支持 PDF 对话、文献库搜索与 MCP 的 Zotero AI 插件
+- PapersGPT 点评：Zotero AI 插件与 MCP
+- PapersGPT 是文献管理软件 Zotero 的开源（AGPL-3.0）插件，可与 PDF 对话、搜索整个文献库、运行 Deep Research、追踪新论文，并把结果保存为 Zotero 笔记。据 GitHub 显示，5.1.0 版本发布于 2026 年 12 月 21 日。本点评基于开发者网站、GitHub 仓库与发布说明、隐私政策和服务条款，均读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过该插件。
+- PapersGPT 是 AGPL-3.0 的 Zotero 插件，支持 PDF 对话、整库搜索和 Deep Research，可用云端或本地模型并支持 MCP。含价格方案、隐私与未核实事项。
+- PapersGPT 为 Zotero 增加 PDF 对话、整库搜索、Deep Research 和论文追踪，支持云端或本地模型与 MCP 服务器。开源，含免费试用与付费方案。
+- **据开发者和 GitHub（读取于 2026 年 12 月 23 日），PapersGPT 是一款开源（AGPL-3.0）的 Zotero 插件，可与 PDF 对话、搜索整个文献库并运行 Deep Research；5.1.0 版本发布于 2026 年 12 月 21 日。**PromptQuorum 没有测试过它。
+- PapersGPT 是为文献管理软件 Zotero 增加 AI 对话、搜索和 Deep Research 的插件。适合已经把论文存在 Zotero 里、希望得到可跳转到来源论文的带引用回答的研究人员和学生。
+- 适用于 macOS、Windows 和 Linux 上 Zotero 7 至 10 的插件（.xpi），版本 5.1.0（GitHub 发布于 2026 年 12 月 21 日）。
+- 价格：免费试用加付费方案；开发者定价页列出 29、59、99 美元，其他页面的计费细节不同。许可证 AGPL-3.0。
+- 在右侧边栏与单个 PDF 对话，也可与多个 PDF 或整个文献库对话；含 Deep Research、Literature Radar、AutoPilot 和手机远程控制。
+- 据开发者称，可使用 30 多个云端模型、你自己的密钥、Ollama 或内置本地模型，并提供面向 Claude Desktop、Cursor 的 MCP 服务器。
+- 隐私政策发布于 2024 年 5 月 25 日；在处理机密论文前，请先确认云端模型、内置额度、Deep Research 和远程控制的数据流向。
+- PapersGPT 让你在 Zotero 中与 PDF 对话、搜索整个文献库、运行 Deep Research 并追踪新论文，可使用云端或本地 AI 模型。
+- 可以把它看作住在 Zotero 里的 AI 研究助手：据开发者称，它会阅读你已收集的 PDF，并带着引用回答问题。AI 模型可以是云端服务、你自己的密钥，或在你电脑上运行的模型。
+- AGPL-3.0 开源。开发者定价页（读取于 2026 年 12 月 23 日）列出免费试用，以及 Basic（29 美元）、Premium（59 美元）、Business（99 美元）方案和美元充值；其他页面给出的额度数字不同，购买前请核对定价页。
+- 以 .xpi 文件形式安装在 Zotero 7 至 10（macOS、Windows、Linux）中；需先安装 Zotero。据 GitHub 显示，5.1.0 版本发布于 2026 年 12 月 21 日。
+- 模型（开发者说明）：30 多个云端模型、你自己的 API 密钥、OpenAI 兼容的自定义端点、Ollama，或从 Hugging Face 下载的内置本地模型。
+- 据 GitHub 发布说明，Deep Research 随 v3.0.0 加入，手机远程控制随 v4.0.0 加入，右侧边栏对话、单页 OCR 阅读和选中文本辅助随 v5.0.0 加入。
+- MCP 服务器可把你的 Zotero 文献库连接到 Claude Desktop、Claude Code、Cursor 等客户端。
+- PromptQuorum 没有测试过该插件。隐私政策发布于 2024 年 5 月 25 日，未涉及内置额度、Deep Research 和远程控制。
+- 开发者称解析、索引和搜索在本地运行。使用内置余额或额度的对话是否经过 PapersGPT 服务器，PromptQuorum 读取的页面中没有说明。
+- **PapersGPT 是一款 Zotero 插件，为文献库中的 PDF 增加 AI 对话、整库搜索、Deep Research、新论文追踪和批量阅读。**
+- 该项目由「PapersGPT Team」以 AGPL-3.0 发布（GitHub：papersgpt/papersgpt-for-zotero）。据 GitHub（读取于 2026 年 12 月 23 日），最新版本 v5.1.0 发布于 2026 年 12 月 21 日，主分支最后一次提交在 2026 年 12 月 22 日（README 改动），开发仍在进行，不适用项目停更警告。仓库创建于 2024 年 11 月，GitHub 在 2026 年 11 月 19 日至 12 月 21 日之间列出 9 个版本。
+- 开发者列出的主要功能如下。据 README，Deep Research 会在你的文献库中研究一个问题并生成带引用的报告，优先使用已登录的 Codex，其次是 Claude Code，都没有时使用内置智能体；还有全部 PDF 的搜索，每天汇总 arXiv、PubMed、Semantic Scholar、Europe PMC、Crossref、bioRxiv 和 medRxiv 新论文的 Literature Radar，对比方法与结果的多 PDF 对话，读取整个文献集并写入结构化 Zotero 笔记的 AutoPilot，以及从手机向桌面端 PapersGPT 发送任务。据称每条回答都带有可跳转
+- GitHub 发布说明把 Deep Research 归于 v3.0.0（2026 年 12 月 1 日），手机远程控制归于 v4.0.0（12 月 9 日），右侧边栏对话、单页 OCR 阅读和选中文本辅助归于 v5.0.0（12 月 14 日），无需 API 密钥即可使用 20 个模型、充值后按 token 用量计费的 Pro 方案归于 v5.1.0（12 月 21 日）。
+- 方案限制了功能。据定价页（读取于 2026 年 12 月 23 日），Basic 为 29 美元，Premium 为 59 美元，Business 为 99 美元，Enterprise 需联系报价。Basic 不含 Deep Research，Premium 和 Business 含有。整库对话上限分别为 500、1,000、2,000 个 PDF，多 PDF 对话上限为 20、100、300 个 PDF，美元充值为 10、20、50 美元。页面文字没有说明方案价格是按月、按年还是买断。
+- 以上均为开发者的说明。PromptQuorum 没有运行该插件，也没有核实回答质量、引用准确性或开发者公布的速度数字。
+- **PapersGPT 作为插件文件安装在 Zotero 中；Zotero MCP 服务器是单独的 npm 或 Python 包。**
+- 据 README，从 GitHub 发布页下载 .xpi 文件（papersgpt-v5.1.0.xpi）并安装到 Zotero；步骤见开发者的快速入门。首次使用时选择模型：使用内置试用的云端模型（据 README 起步无需 API 密钥）、你自己的密钥、Ollama 或内置本地模型。据开发者的免费试用指南，新用户可能获得 20 个免费试用额度，需在插件中输入邮箱申请。
+- 中文说明：开发者的[快速入门](https://www.papersgpt.com/zh/quickstart)、[定价页](https://www.papersgpt.com/zh/pricing)和[常见问题](https://www.papersgpt.com/zh/faq)有中文版（读取于 2026 年 12 月 23 日）。
+- [Zotero 插件](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- 下载 papersgpt-v5.1.0.xpi，安装到 Zotero 7–10
+- [快速入门](https://www.papersgpt.com/zh/quickstart)
+- [MCP 服务器（npm）](https://www.papersgpt.com/zh/mcpserver)
+- [MCP 服务器（Python）](https://www.papersgpt.com/zh/mcpserver)
+- PapersGPT 是插件而非独立应用，因此需要 Zotero。据 MCP 页面，搜索和检索无需打开 Zotero，而写入类工具需要运行已装插件的 Zotero。PromptQuorum 没有安装或分析 .xpi 文件。
+- **PapersGPT 需要 macOS、Windows 或 Linux 上的 Zotero 7、8、9 或 10；硬件要求取决于你选择的本地模型。**
+- 兼容性清单来自 README。未公布最低内存、磁盘或 GPU 数值。PromptQuorum 没有测量资源占用。
+- 从 Hugging Face 下载；按 GPU 显存列出
+- Codex 或 Claude Code 可选（自行登录）
+- 据定价页，美元充值和许可证需要 PapersGPT 5.1.0 或更高版本。据开发者的本地模型页面，只列出能放进你 GPU 显存的模型，安装需要连接 GitHub 和 Hugging Face，Windows 防火墙或杀毒软件可能请求权限或标记该智能体。首页常见问题提到 Zotero 10，并称这不保证兼容 Zotero 11。快速入门页写的是 Zotero 7 或 8，README 写的是 7 至 10。
+- **PapersGPT 的核心是针对 Zotero PDF 的 AI 对话，周围配有搜索、Deep Research、追踪和智能体连接。**以下各点都是开发者在网站和 README 中的说明。
+- 在 Zotero 右侧边栏与单个 PDF 对话（v5.0.0 新增），或在主窗口选中多个 PDF 或整个文献集后对话。
+- 据 README，v5.0.0 新增的阅读辅助：对 PDF 某一页提问的 OCR，以及对选中文本的 AI 辅助。README 提醒 OCR 和 AI 输出可能有误。
+- 整库搜索：勾选「Search entire library」，即可从所有已索引的 PDF 中检索段落，并得到一个综合回答。
+- Deep Research：提出研究问题，得到带引用的报告。PapersGPT 优先使用已登录的 Codex，其次是 Claude Code，都没有时使用内置智能体；开发者称可能产生服务商费用并受账号限额约束。
+- Literature Radar：订阅主题，每天汇总 arXiv、PubMed、Semantic Scholar、Europe PMC、Crossref、bioRxiv 和 medRxiv 的新论文；据 README，查询由你的电脑直接发往这些来源，不经中间服务器。
+- AutoPilot：设定研究目标，让它读取整个文献集并把发现写入结构化 Zotero 笔记；定价页给出 Basic、Premium、Business 每次运行 20、100、300 篇论文，开发者称可通宵运行。
+- 远程控制：从手机向桌面端 Zotero 中的 PapersGPT 发送问题或研究任务。电脑和 Zotero 必须保持运行且可访问。另有一款 iPhone 应用 DocsAgent，提供口袋里的 Zotero 文献库；据发布说明，除中国大陆和欧盟外的所有地区可用。
+- 可跳转并打开所引论文的引用、Summary、Background、Literature review 等内置提示词，以及把结果保存为 Zotero 笔记。
+- 模型选择：30 多个云端模型、你自己的 API 密钥、OpenAI 兼容的自定义端点、Ollama，或从 Hugging Face 下载的内置本地模型（Gemma 4、Qwen 3.5、Mistral 7B 等）。
+- 基于 DocsAgent 包的 Zotero MCP 服务器，可用于 Claude Desktop、Claude Code、Cursor 等客户端。据 MCP 页面，搜索无需打开 Zotero，写入类工具（导入条目、添加笔记、打标签）需要 enableWrites 设置和运行中的 Zotero。
+- 一个供 OpenClaw、OpenAI、Claude、Cursor、Claude Code、CodeX 和 Gemini CLI 用户加载的智能体 SKILL 文件，README 中有链接。
+- 开发者公布的规模数字：其基准文档称，1 万个 PDF（42 GB，169,681 页）在 421 秒内完成索引，平均检索耗时 19.5 ms，测试机为 Intel Core i9 的 MacBook Pro，macOS 14.3.1，PapersGPT v1.5.0。PromptQuorum 没有复现。
+- **开发者称解析、索引和搜索在你的电脑上运行，云端模型只接收请求所需的上下文；但隐私政策发布于 2024 年 5 月 25 日，未涉及内置额度、Deep Research 和远程控制。**
+- 据隐私政策（自 2024 年 5 月 25 日起生效），应用不收集 API 密钥、聊天消息或使用记录，这些内容保留在你的电脑上，请求不经中间服务器，直接发往 OpenAI、Anthropic 或 Google 的 API。使用应用无需注册。政策称为改进应用会收集匿名崩溃日志，购买许可证时会收集你的邮箱。据政策，网站使用 Vercel 托管和 Vercel Analytics，付款由 Lemon Squeezy 处理。
+- 开发者的常见问题称：使用本地模型或本地托管的 Ollama 端点时，本地推理可把文档和问题的上下文留在你的电脑上；云端模型会把请求所需的上下文发给你选择的服务商；下载、许可证激活和 Literature Radar 仍可能需要联网。Deep Research 文章没有写明文献库数据和查询发往何处，只说费用取决于你的设置和服务商。
+- 使用内置余额或额度的对话是否经过 PapersGPT 服务器，以及手机如何连到桌面端，PromptQuorum 读取的页面中没有说明；处理机密或未发表论文前请先弄清。隐私政策、服务条款和退款政策都没有写明公司名称、地址或适用法律，联系方式是一个邮箱地址。
+- 希望就一篇论文、一个文献集或整个文献库得到带引用回答的研究人员和学生。
+- 想在 Zotero 中打开论文的同时，对某一页或选中的段落提问的读者。
+- 不适合：想要清晰价格的人。开发者各页面在额度、试用限制和退款上说法不一。
+- 不适合：不能使用 AGPL 许可软件的机构。AGPL-3.0 对通过网络提供的修改版规定了开源义务；请咨询你的法务。
+- 未核实：回答质量、引用准确性、OCR 结果、Deep Research 报告和 AutoPilot 结果。PromptQuorum 没有运行该插件。
+- 未核实：速度和资源占用。开发者的基准数字由开发者本人公布；PromptQuorum 没有复现，也没有找到独立数据。
+- 未核实：免费试用条件。首页列出 Deep Research 10 次、整库对话 5 次、AutoPilot 5 次的试用，试用指南称新用户可能获得 20 个免费试用额度，常见问题称未持许可证的用户终身有 10 次 Deep Research 试用（均读取于 2026 年 12 月 23 日）。
+- 未核实：价格与计费。定价页列出 29、59、99 美元并带有 Monthly/Lifetime 切换，但没有写明周期，含余额为 3、6、10 美元。首页对同样的价格给出 500、700、1,000 额度。退款政策的示例是含 2,400 额度的年付 49 美元 Basic。PromptQuorum 无法使这些数字相互对上。
+- 未核实：退款。服务条款写的是「We offer a 14-day money-back guarantee」，同时是针对一台 macOS 设备的一次性许可证；单独的退款政策针对年付方案，仅当使用额度不足 10 % 时 14 天内全额退款，其余按比例退款。PromptQuorum 不知道每笔购买适用哪一条。
+- 未核实：使用内置余额的对话是否经过 PapersGPT 服务器，Deep Research 和远程控制的数据发往何处，以及 2024 年的隐私政策对这些功能涵盖多少。
+- 未核实：项目背后的公司或国家，网站展示的用户数和评分（首页称 1,228 位以上研究人员，README 称 50,000 以上），以及第三方评测。PromptQuorum 没有找到任何第三方评测，读取的 SourceForge 镜像页也没有评价。
+- 未核实：版本信息。网站的更新日志页仍停在 v0.6.0，尽管其下载按钮指向 v5.1.0；首页称 Deep Research 在 4.0.0 中引入，而 GitHub 发布说明写的是 v3.0.0。本点评以 GitHub 为准。
+- 未核实：本地模型名称。本地模型页面列出 gemma-3、qwen-3、gpt-oss-20b 等，README 写的是 Gemma 4 和 Qwen 3.5。
+- **PapersGPT 是 Zotero 插件；PromptQuorum 没有把它与替代工具做实际对比。**下面第一组是其他 Zotero 插件和 MCP 服务器，依据各自页面（读取于 2026 年 12 月 23 日）；其余是目录中的文档对话和研究工具，依据各自的点评。
+- Zotero 插件；AGPL-3.0；试用 + 付费方案
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Zotero 插件；API 密钥、本地模型、Codex、Claude Code
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- 面向 Zotero 10+；AGPL-3.0；可用 Ollama 或 vLLM
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- 面向 Zotero 7–10；MIT；本地或云端 LLM
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- 侧边栏对话；MIT；自带 OpenAI 兼容 API
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- 部分免费。代码以 AGPL-3.0 开源。据开发者定价页和首页（读取于 2026 年 12 月 23 日），有带限制的免费试用，以及付费方案（Basic 29 美元，Premium 59 美元，Business 99 美元，Enterprise 需联系报价）和美元充值。各页面在计费周期、额度和试用限制上说法不一；信任任何数字前请先核对定价页。你用自己的密钥调用的云端模型，由其服务商另行收费。
+- 使用 PapersGPT 需要 Zotero 吗？
+- 作为插件，需要：它以 .xpi 文件安装在 Zotero 7 至 10 中。据开发者的 MCP 页面，MCP 服务器无需打开 Zotero 即可对 Zotero 文献库建立索引和搜索；其写入类工具需要运行中的 Zotero。
+- 先安装 Zotero，从 GitHub 发布页下载 papersgpt-v5.1.0.xpi，并按 README 和快速入门所述安装到 Zotero。PromptQuorum 没有进行安装。
+- 据 README，可以：Gemma 4、Qwen 3.5、Mistral 7B 等内置本地模型从 Hugging Face 下载并在你的电脑上运行，索引和搜索在本地进行。据本地模型页面，安装需要连接 GitHub 和 Hugging Face。你也可以使用 Ollama 或 OpenAI 兼容端点。PromptQuorum 没有测试离线使用。
+- 据开发者称可以。基于 DocsAgent 包的 Zotero MCP 服务器可配合 Claude Desktop、Claude Code、Cursor 等 MCP 客户端使用。用 npx @docsagent/docsagent start 或 pip install docsagent-mcp 启动检索核心，再把服务器加入客户端的 MCP 设置；据 README，配置还需要在 PapersGPT 设置面板中点几下。
+- 据 README，它针对你订阅的主题，每天汇总来自 arXiv、PubMed、Semantic Scholar、Europe PMC、Crossref、bioRxiv 和 medRxiv 的新论文。据开发者称，查询由你的电脑直接发往这些来源，不经中间服务器。定价页把 Explore 放在 Basic 起，Track 在 Premium 和 Business。
+- AutoPilot 围绕一个研究目标读取整个文献集，并把发现写入结构化的 Zotero 笔记；据开发者称，可用云端或本地模型通宵运行。定价页把它放在 Premium 起，每次运行 Basic 20 篇、Premium 100 篇、Business 300 篇。PromptQuorum 没有运行过。
+- 据开发者称：30 多个云端模型、你自己的 API 密钥、OpenAI 兼容的自定义端点、Ollama，或从 Hugging Face 下载的 Gemma 4、Qwen 3.5、Mistral 7B 等内置本地模型。据定价页，美元余额可在 23 个模型之间切换而无需 API 密钥。
+- PapersGPT 能搜索我整个 Zotero 文献库吗？
+- 据开发者称可以：勾选「Search entire library」，即可从所有已索引的 PDF 中检索段落，并得到一个综合回答。定价页把整库对话放在 Basic 起，上限为 Basic 500 个、Premium 1,000 个、Business 2,000 个 PDF。
+- 据开发者称，每条回答（包括 Deep Research 报告）都带有可跳转并打开所引论文的引用。开发者也建议把解释与原始 PDF 对照。PromptQuorum 没有核实引用的准确性。
+- 开发者称解析、索引和搜索在本地运行，云端模型只接收请求所需的上下文。隐私政策发布于 2024 年 5 月 25 日，使用内置余额的对话是否经过 PapersGPT 服务器，以及 Deep Research 和远程控制的数据发往何处，PromptQuorum 读取的页面中没有说明。
+- 据 GitHub（读取于 2026 年 12 月 23 日），v5.1.0 发布于 2026 年 12 月 21 日，2026 年 11 月 19 日至 12 月 21 日之间有 9 个版本，最后一次提交在 2026 年 12 月 22 日（README 改动）。网站的更新日志页停在 v0.6.0，因此本点评的版本信息取自 GitHub。
+- PapersGPT 的 Deep Research 是什么？
+- 据 README，Deep Research 会在你的 Zotero 文献库中研究一个问题，并生成带引用的报告供你复核。PapersGPT 优先使用已安装并登录的 Codex，其次是 Claude Code，都没有时使用内置智能体，可能产生服务商费用并受账号限额约束。定价页把它放在 Premium 起。PromptQuorum 没有运行过。
+- 据 README，可以从手机向桌面端 Zotero 中的 PapersGPT 发送问题和研究任务，但电脑和 Zotero 必须保持运行且可访问；工作在电脑上完成，而不是在 Zotero 手机应用中。设备之间的路径，PromptQuorum 读取的页面中没有说明。定价页给出 Basic、Premium、Business 分别可用 1、2、3 部手机。
+- 据 README 和发布说明，v5.0.0（2026 年 12 月 14 日）把单个 PDF 的对话移到 Zotero 右侧边栏，并加入单页 OCR 阅读和对选中文本的 AI 辅助；v5.1.0（2026 年 12 月 21 日）加入了无需 API 密钥即可使用 20 个模型、充值后按 token 用量计费的 Pro 方案。PromptQuorum 没有测试其中任何一个。
+- 开发者各页面说法不一。服务条款对一次性许可证写的是「We offer a 14-day money-back guarantee」；退款政策称，若方案额度使用不足 10 %，14 天内全额退款，之后按比例退款，并要求用购买时的邮箱联系。购买前请阅读这两个页面；PromptQuorum 不知道适用哪一条。
+- **如果你的论文已经在 Zotero 里，并希望在同一处获得带引用的 AI 回答、整库搜索、Deep Research 和新论文追踪，PapersGPT 值得一看。**
+- 从文档上看，它覆盖面很广：侧边栏与一个或多个 PDF 对话、单页 OCR 阅读、整库搜索、Literature Radar、AutoPilot、借助 Codex 或 Claude Code 的 Deep Research、手机远程控制、云端与本地模型、Ollama、MCP 服务器，以及频繁的版本更新（据 GitHub，2026 年 11 月 19 日至 12 月 21 日之间 9 个版本，12 月 22 日有提交，读取于 2026 年 12 月 23 日）。
+- 取舍也是真实的。它只能在 Zotero 内使用，价格、额度和退款信息在开发者各页面之间不一致，隐私政策是 2024 年的、未涵盖较新的功能，也没有写明公司或国家。PromptQuorum 没有测试过该插件：请先用一个小文献集和本地模型试用，并在依赖之前核对引用。
+- [PapersGPT 网站](https://www.papersgpt.com/zh)：功能、方案、模型、常见问题和用户数，读取于 2026 年 12 月 23 日。
+- [定价页](https://www.papersgpt.com/zh/pricing)：方案、限制、美元充值和所需版本，读取于 2026 年 12 月 23 日。
+- [常见问题](https://www.papersgpt.com/zh/faq)：关于试用、Deep Research 和隐私的说明，读取于 2026 年 12 月 23 日。
+- [免费试用指南](https://www.papersgpt.com/zh/guide)：试用额度及申请方式，读取于 2026 年 12 月 23 日。
+- [快速入门](https://www.papersgpt.com/zh/quickstart)：安装步骤和所述 Zotero 版本，读取于 2026 年 12 月 23 日。
+- [Zotero MCP 服务器页面](https://www.papersgpt.com/zh/mcpserver)：MCP 安装命令、客户端和写入类工具，读取于 2026 年 12 月 23 日。
+- [本地模型页面](https://www.papersgpt.com/zh/localllms)：模型清单、下载来源和安装说明，读取于 2026 年 12 月 23 日。
+- [Deep Research 文章](https://www.papersgpt.com/zh/blogs/zotero-codex-claude-deep-research)：智能体顺序、费用和数据流向相关说明，读取于 2026 年 12 月 23 日。
+- [远程控制文章](https://www.papersgpt.com/zh/blogs/remote-control-zotero-from-phone)：要求及其未说明之处，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://www.papersgpt.com/zh/privacy/privacy_policy)：数据处理，自 2024 年 5 月 25 日起生效，读取于 2026 年 12 月 23 日。
+- [服务条款](https://www.papersgpt.com/zh/terms/terms_and_conditions)：许可证与退款措辞、公司与国家信息，读取于 2026 年 12 月 23 日。
+- [退款政策](https://www.papersgpt.com/zh/refund-policy)：年付方案的退款条件，读取于 2026 年 12 月 23 日。
+- [更新日志页面](https://www.papersgpt.com/zh/resources/changelog)：网站展示的版本历史，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/papersgpt/papersgpt-for-zotero)：仓库、许可证、创建日期和最后一次提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme)：功能、兼容性、快速入门、MCP 和 skill，读取于 2026 年 12 月 23 日。
+- [基准文档](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md)：开发者公布的规模数字和测试机器，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/papersgpt/papersgpt-for-zotero/releases)：v2.3.0 至 v5.1.0 的日期和说明，读取于 2026 年 12 月 23 日。
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)：另一款 Zotero 插件，其自身 README，读取于 2026 年 12 月 23 日。
+- [Zocrates 论坛帖子](https://forums.zotero.org/discussion/134727/)：另一款插件，作者的发布帖，读取于 2026 年 12 月 23 日。
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)：另一款插件，其自身网站，读取于 2026 年 12 月 23 日。
+- [Zotero AI Reader 论坛帖子](https://forums.zotero.org/discussion/134384/)：另一款插件，作者的发布帖，读取于 2026 年 12 月 23 日。
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)：独立的 MCP 服务器和 CLI，其自身 README，读取于 2026 年 12 月 23 日。
+- PapersGPT إضافة مفتوحة المصدر (AGPL-3.0) لمدير المراجع Zotero تدردش مع ملفات PDF وتبحث في المكتبة كلها وتشغّل Deep Research وتتبّع الأوراق البحثية الجديدة وتحفظ النتائج كملاحظات في Zotero. بحسب GitHub صدر الإصدار 5.1.0 في 21 ديسمبر 2026. تستند هذه المراجعة إلى موقع المطوّر ومستودع GitHub وملاحظات ال
+- PapersGPT إضافة AGPL-3.0 لـ Zotero للدردشة مع PDF والبحث في المكتبة وDeep Research بنماذج سحابية أو محلية مع MCP. الأسعار والخصوصية وما لم يُتحقق منه.
+- تضيف PapersGPT إلى Zotero الدردشة مع PDF والبحث في المكتبة وDeep Research وتتبّع الأوراق، بنماذج سحابية أو محلية وخادم MCP. مفتوحة المصدر وبخطط مدفوعة.
+- **بحسب المطوّر وGitHub (قُرئ في 23 ديسمبر 2026) PapersGPT إضافة مفتوحة المصدر (AGPL-3.0) لـ Zotero تدردش مع ملفات PDF وتبحث في المكتبة كلها وتشغّل Deep Research، وصدر الإصدار 5.1.0 في 21 ديسمبر 2026.** لم تختبرها PromptQuorum.
+- PapersGPT إضافة تضيف دردشة الذكاء الاصطناعي والبحث وDeep Research إلى مدير المراجع Zotero. تناسب الباحثين والطلاب الذين يحفظون أوراقهم في Zotero أصلًا ويريدون إجابات مع اقتباسات تؤدي إلى الورقة المصدر.
+- إضافة لـ Zotero (‎.xpi‎) بإصدار 5.1.0 (إصدار GitHub في 21 ديسمبر 2026)، وتعمل مع Zotero 7 إلى 10 على macOS وWindows وLinux بحسب README.
+- السعر: تجربة مجانية وخطط مدفوعة مدرجة بـ 29 و59 و99 دولارًا في صفحة أسعار المطوّر؛ وتختلف صفحات أخرى في تفاصيل الفوترة. الترخيص AGPL-3.0.
+- دردشة مع ملف PDF واحد في الشريط الجانبي الأيمن، أو مع عدة ملفات أو المكتبة كلها؛ مع Deep Research وLiterature Radar وAutoPilot والتحكم عن بُعد من الهاتف.
+- بحسب المطوّر تعمل مع أكثر من 30 نموذجًا سحابيًا أو مفتاحك الخاص أو Ollama أو نماذج محلية مدمجة، وتوفّر خادم MCP لـ Claude وCursor وغيرهما.
+- سياسة الخصوصية بتاريخ 25 مايو 2024؛ تحقق من تدفق البيانات في النماذج السحابية والرصيد المدمج وDeep Research والتحكم عن بُعد قبل استخدام أوراق سرية.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- تتيح PapersGPT الدردشة مع ملفات PDF والبحث في مكتبتك كلها وتشغيل Deep Research وتتبّع الأوراق الجديدة داخل Zotero، بنماذج ذكاء اصطناعي سحابية أو محلية.
+- تخيّلها مساعد بحث بالذكاء الاصطناعي يعيش داخل Zotero: بحسب المطوّر يقرأ ملفات PDF التي جمعتها ويجيب عن الأسئلة مع اقتباسات. ويمكن أن يكون النموذج خدمة سحابية أو مفتاحك الخاص أو نموذجًا يعمل على حاسوبك.
+- مفتوحة المصدر بترخيص AGPL-3.0. تدرج صفحة أسعار المطوّر (قُرئ في 23 ديسمبر 2026) تجربة مجانية وخطط Basic (29 دولارًا) وPremium (59 دولارًا) وBusiness (99 دولارًا) مع شحن بالدولار؛ وتعرض صفحات أخرى أرقام رصيد مختلفة، فراجع صفحة الأسعار قبل الشراء.
+- تُثبَّت ملف ‎.xpi‎ داخل Zotero 7 إلى 10 (macOS وWindows وLinux)، ويجب تثبيت Zotero أولًا. بحسب GitHub صدر الإصدار 5.1.0 في 21 ديسمبر 2026.
+- النماذج (بحسب المطوّر): أكثر من 30 نموذجًا سحابيًا، ومفتاح API الخاص بك، ونقطة نهاية متوافقة مع OpenAI، وOllama، أو نماذج محلية مدمجة تُنزَّل من Hugging Face.
+- بحسب ملاحظات إصدارات GitHub جاء Deep Research مع v3.0.0، والتحكم عن بُعد من الهاتف مع v4.0.0، والدردشة في الشريط الجانبي الأيمن وقراءة OCR لصفحة واحدة ومساعدة النص المحدد مع v5.0.0.
+- يربط خادم MCP مكتبة Zotero بعملاء مثل Claude Desktop وClaude Code وCursor.
+- لم تختبر PromptQuorum الإضافة. سياسة الخصوصية بتاريخ 25 مايو 2024 ولا تتناول الرصيد المدمج ولا Deep Research ولا التحكم عن بُعد.
+- يقول المطوّر إن التحليل والفهرسة والبحث تعمل محليًا. أما هل تمر الدردشات التي تستخدم الرصيد المدمج عبر خادم PapersGPT فلم يرد في الصفحات التي قرأتها PromptQuorum.
+- **PapersGPT إضافة لـ Zotero تضيف إلى ملفات PDF في مكتبتك دردشة بالذكاء الاصطناعي وبحثًا في المكتبة كلها وDeep Research وتتبّعًا للأوراق الجديدة وقراءة دفعية.**
+- ينشر المشروع «PapersGPT Team» بترخيص AGPL-3.0 (GitHub: papersgpt/papersgpt-for-zotero). بحسب GitHub (قُرئ في 23 ديسمبر 2026) صدر أحدث إصدار v5.1.0 في 21 ديسمبر 2026، وكان آخر commit على الفرع الرئيسي في 22 ديسمبر 2026 (تعديل في README)، فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف. أُنشئ المستودع 
+- يعدّد المطوّر هذه الميزات الرئيسية. يبحث Deep Research بحسب README في سؤال عبر مكتبتك ويعدّ تقريرًا مع اقتباسات، مستخدمًا أولًا Codex المثبّت والمسجَّل الدخول إليه، ثم Claude Code، وإلا وكيلًا مدمجًا؛ وهناك بحث في كل ملفات PDF، وLiterature Radar الذي يلخّص يوميًا أوراقًا جديدة من arXiv وPubMed وSema
+- تنسب ملاحظات إصدارات GitHub Deep Research إلى v3.0.0 (1 ديسمبر 2026)، والتحكم عن بُعد من الهاتف إلى v4.0.0 (9 ديسمبر)، والدردشة في الشريط الجانبي الأيمن وقراءة OCR لصفحة واحدة ومساعدة النص المحدد إلى v5.0.0 (14 ديسمبر)، وخطة Pro بـ 20 نموذجًا دون مفتاح API وبفوترة حسب استهلاك الرموز بعد الشحن إلى v5
+- تحدّ الخطط من الميزات. بحسب صفحة الأسعار (قُرئ في 23 ديسمبر 2026) تظهر Basic بـ 29 دولارًا وPremium بـ 59 دولارًا وBusiness بـ 99 دولارًا، وEnterprise عند الطلب. لا تتضمن Basic ميزة Deep Research بينما تتضمنها Premium وBusiness. تُحدَّد الدردشة مع المكتبة كلها بـ 500 و1,000 و2,000 ملف PDF، والدردشة 
+- هذه أوصاف من المطوّر. لم تشغّل PromptQuorum الإضافة ولم تتحقق من جودة الإجابات أو دقة الاقتباسات أو أرقام السرعة التي ينشرها المطوّر.
+- **تثبّت PapersGPT كملف إضافة داخل Zotero؛ أما خادم MCP لـ Zotero فحزمة منفصلة عبر npm أو Python.**
+- بحسب README تنزّل ملف ‎.xpi‎ (papersgpt-v5.1.0.xpi) من صفحة إصدارات GitHub وتثبّته في Zotero؛ وتوجد الخطوات في دليل البدء السريع لدى المطوّر. عند أول استخدام تختار نموذجًا: سحابيًا بالتجربة المدمجة (دون مفتاح API للبدء بحسب README)، أو مفتاحك الخاص، أو Ollama، أو نموذجًا محليًا مدمجًا. بحسب دليل الت
+- [إضافة Zotero](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- نزّل papersgpt-v5.1.0.xpi وثبّته في Zotero 7–10
+- [البدء السريع](https://www.papersgpt.com/ar/quickstart)
+- التثبيت والخطوات الأولى لدى المطوّر
+- [خادم MCP (npm)](https://www.papersgpt.com/ar/mcpserver)
+- [خادم MCP (Python)](https://www.papersgpt.com/ar/mcpserver)
+- PapersGPT إضافة وليست تطبيقًا مستقلًا، لذا تحتاج إلى Zotero. بحسب صفحة MCP يعمل البحث والاسترجاع دون فتح Zotero، بينما تحتاج أدوات الكتابة إلى Zotero قيد التشغيل مع الإضافة. لم تثبّت PromptQuorum ملف ‎.xpi‎ ولم تحلله.
+- **تحتاج PapersGPT إلى Zotero 7 أو 8 أو 9 أو 10 على macOS أو Windows أو Linux؛ وتتوقف متطلبات العتاد على النموذج المحلي الذي تختاره.**
+- قائمة التوافق مأخوذة من README. لا يُنشر حد أدنى للذاكرة أو القرص أو GPU. لم تقِس PromptQuorum استهلاك الموارد.
+- إنترنت؛ تجربة أو رصيد أو مفتاح خاص
+- تنزيل من Hugging Face؛ قائمة حسب ذاكرة GPU
+- غير مذكور؛ يتوقف على النموذج
+- Codex أو Claude Code اختياري (دخولك الخاص)
+- يجب إبقاء الحاسوب وZotero قيد التشغيل
+- بحسب صفحة الأسعار يتطلب الشحن بالدولار والتراخيص PapersGPT 5.1.0 أو أحدث. بحسب صفحة المطوّر عن النماذج المحلية تُدرج فقط النماذج التي تتسع لذاكرة GPU لديك، ويحتاج التثبيت إلى اتصال بـ GitHub وHugging Face، وقد يطلب جدار حماية Windows أو برنامج مكافحة الفيروسات إذنًا أو يُنبّه إلى الوكيل. تذكر الأسئل
+- **جوهر PapersGPT هو الدردشة بالذكاء الاصطناعي مع ملفات PDF في Zotero، ويحيط به البحث وDeep Research والتتبّع والربط بالوكلاء.** كل ما يلي ادعاءات من المطوّر مأخوذة من الموقع وREADME.
+- دردشة مع ملف PDF واحد في الشريط الجانبي الأيمن لـ Zotero (جديد v5.0.0)، أو مع عدة ملفات PDF أو مجموعة كاملة تحددها في النافذة الرئيسية.
+- مساعدات قراءة جديدة في v5.0.0 بحسب README: OCR للسؤال عن صفحة محددة من PDF، ومساعدة الذكاء الاصطناعي للنص المحدد. ينبّه README إلى أن مخرجات OCR والذكاء الاصطناعي قد تحتوي على أخطاء.
+- بحث في المكتبة كلها: فعّل «Search entire library» لاسترجاع مقاطع من كل ملفات PDF المفهرسة والحصول على إجابة واحدة مركّبة.
+- Deep Research: اطرح سؤالًا بحثيًا واحصل على تقرير مع اقتباسات. تستخدم PapersGPT أولًا Codex المسجَّل الدخول إليه، ثم Claude Code، وإلا وكيلها المدمج؛ ويقول المطوّر إن قد تُطبَّق تكاليف المزوّد وحدود الحساب.
+- Literature Radar: اشترك في مواضيع واحصل يوميًا على ملخص لأوراق جديدة من arXiv وPubMed وSemantic Scholar وEurope PMC وCrossref وbioRxiv وmedRxiv؛ وبحسب README تنتقل الاستعلامات من حاسوبك إلى هذه المصادر دون خادم وسيط.
+- AutoPilot: حدّد هدفًا بحثيًا ودعه يقرأ مجموعة ويكتب النتائج في ملاحظات Zotero منظمة؛ تذكر صفحة الأسعار 20 و100 و300 ورقة لكل تشغيل في Basic وPremium وBusiness، ويقول المطوّر إنه يمكن تشغيله طوال الليل.
+- التحكم عن بُعد: أرسل أسئلة أو مهام بحثية من هاتفك إلى PapersGPT في Zotero المكتبي. يجب أن يبقى الحاسوب وZotero قيد التشغيل ويمكن الوصول إليهما. ويوفّر تطبيق iPhone منفصل اسمه DocsAgent مكتبة Zotero في الجيب؛ وبحسب ملاحظات الإصدارات هو متاح في كل المناطق عدا البر الرئيسي للصين والاتحاد الأوروبي.
+- اقتباسات تنقل إلى الورقة المقتبسة وتفتحها، وموجهات مدمجة مثل Summary وBackground وLiterature review، وحفظ النتائج في ملاحظات Zotero.
+- اختيار النموذج: أكثر من 30 نموذجًا سحابيًا، ومفتاح API الخاص بك، ونقطة نهاية متوافقة مع OpenAI، وOllama، أو نماذج محلية مدمجة (Gemma 4 وQwen 3.5 وMistral 7B وغيرها) تُنزَّل من Hugging Face.
+- خادم MCP لـ Zotero مبني على حزمة DocsAgent لـ Claude Desktop وClaude Code وCursor وعملاء MCP الآخرين. بحسب صفحة MCP يعمل البحث دون فتح Zotero، بينما تحتاج أدوات الكتابة (استيراد العناصر وإضافة الملاحظات ووضع الوسوم) إلى إعداد enableWrites وZotero قيد التشغيل.
+- أرقام حجم نشرها المطوّر: يذكر تقرير المقارنة المعيارية فهرسة 10,000 ملف PDF (42 GB و169,681 صفحة) في 421 ثانية بمتوسط استرجاع 19.5 ms، على MacBook Pro بمعالج Intel Core i9 ونظام macOS 14.3.1 مع PapersGPT v1.5.0. لم تعِد PromptQuorum إنتاج ذلك.
+- **يقول المطوّر إن التحليل والفهرسة والبحث تعمل على حاسوبك وإن النماذج السحابية تتلقى السياق الذي يحتاجه الطلب، لكن سياسة الخصوصية بتاريخ 25 مايو 2024 ولا تتناول الرصيد المدمج ولا Deep Research ولا التحكم عن بُعد.**
+- بحسب سياسة الخصوصية (سارية منذ 25 مايو 2024) لا يجمع التطبيق مفاتيح API ولا رسائل الدردشة ولا سجل الاستخدام، فهي تبقى على حاسوبك، وتذهب الطلبات مباشرة إلى واجهات OpenAI وAnthropic وGoogle دون خادم وسيط. لا يتطلب استخدام التطبيق تسجيلًا. وتقول السياسة إن سجلات أعطال مجهولة الهوية تُجمع لتحسين التطبيق
+- تقول الأسئلة الشائعة لدى المطوّر إن الاستدلال المحلي يمكن أن يُبقي سياق المستندات والأسئلة على حاسوبك عند استخدام نموذج محلي أو نقطة نهاية Ollama مستضافة محليًا؛ وإن النماذج السحابية ترسل السياق اللازم للطلب إلى المزوّد الذي تختاره؛ وإن التنزيلات وتفعيل الترخيص وLiterature Radar قد تظل تحتاج إلى وصو
+- لا تذكر الصفحات التي قرأتها PromptQuorum هل تمر الدردشات التي تستخدم الرصيد المدمج عبر خادم PapersGPT، ولا كيف يصل الهاتف إلى الحاسوب المكتبي؛ فاستوضح ذلك قبل استخدام أوراق سرية أو غير منشورة. ولا تذكر سياسة الخصوصية ولا الشروط ولا سياسة الاسترداد اسم شركة أو عنوانًا أو قانونًا واجب التطبيق؛ وجهة ال
+- المطوّر: قد يبقى السياق على حاسوبك
+- المطوّر: السياق اللازم يذهب إلى المزوّد
+- تسري شروط المزوّد؛ التدفق غير موصوف
+- مسار الهاتف إلى الحاسوب غير موصوف
+- المطوّر: استعلامات مباشرة إلى واجهات المصادر
+- التدفق اللاحق غير موصوف؛ يتوقف على العميل
+- باحثون وطلاب يريدون إجابات مع اقتباسات عن ورقة أو مجموعة أو مكتبة كاملة.
+- من يريد تتبّع الأوراق الجديدة في موضوع ما داخل مدير المراجع.
+- قراء يريدون السؤال عن صفحة أو مقطع محدد بينما تبقى الورقة مفتوحة في Zotero.
+- مطورون ومستخدمو وكلاء يريدون أن يبحث عميل MCP في مكتبة Zotero.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- لا تناسب: من لا يستخدم Zotero. PapersGPT إضافة له وليست قارئًا مستقلًا.
+- لا تناسب: من يريد سعرًا واضحًا. تختلف صفحات المطوّر في الرصيد وحدود التجربة والاسترداد.
+- لا تناسب: المؤسسات التي لا تستطيع استخدام برمجيات بترخيص AGPL. يفرض AGPL-3.0 التزامات مشاركة الشيفرة للنسخ المعدلة المقدَّمة عبر الشبكة؛ استشر الشؤون القانونية لديك.
+- لم يُتحقق منه: جودة الإجابات ودقة الاقتباسات ونتائج OCR وتقارير Deep Research ونتائج AutoPilot. لم تشغّل PromptQuorum الإضافة.
+- لم يُتحقق منه: السرعة واستهلاك الموارد. المقارنة المعيارية لدى المطوّر أبلغ عنها المطوّر نفسه؛ ولم تعِد PromptQuorum إنتاجها ولم تجد أرقامًا مستقلة.
+- لم يُتحقق منه: شروط التجربة المجانية. تذكر الصفحة الرئيسية 10 تشغيلات تجريبية لـ Deep Research و5 للدردشة مع المكتبة كلها و5 لـ AutoPilot، ويقول دليل التجربة إن المستخدمين الجدد قد يحصلون على 20 رصيد تجربة مجانيًا، وتقول الأسئلة الشائعة إن للمستخدمين دون ترخيص 10 تشغيلات تجريبية لـ Deep Research مدى
+- لم يُتحقق منه: الأسعار والفوترة. تذكر صفحة الأسعار 29 و59 و99 دولارًا مع مفتاح Monthly/Lifetime دون ذكر مدة، وأرصدة مضمّنة بقيمة 3 و6 و10 دولارات. وتذكر الصفحة الرئيسية الأسعار نفسها مع 500 و700 و1,000 رصيد. ويستخدم مثال سياسة الاسترداد خطة Basic سنوية بـ 49 دولارًا مع 2,400 رصيد. لم تستطع PromptQuo
+- لم يُتحقق منه: الاسترداد. تقول الشروط «We offer a 14-day money-back guarantee» إلى جانب ترخيص لمرة واحدة لجهاز macOS واحد؛ وتصف سياسة الاسترداد المنفصلة خططًا سنوية واستردادًا كاملًا خلال 14 يومًا فقط إذا استُخدم أقل من 10 % من الرصيد، واستردادًا نسبيًا بعد ذلك. لا تعرف PromptQuorum أيهما ينطبق على 
+- لم يُتحقق منه: هل تمر الدردشات التي تستخدم الرصيد المدمج عبر خادم PapersGPT، وإلى أين تذهب بيانات Deep Research والتحكم عن بُعد، وما الذي تغطيه سياسة الخصوصية لعام 2024 بشأن هذه الميزات.
+- لم يُتحقق منه: الشركة أو البلد وراء المشروع، وأعداد المستخدمين والتقييمات المعروضة في الموقع (تذكر الصفحة الرئيسية أكثر من 1,228 باحثًا ويذكر README أكثر من 50,000)، والمراجعات المستقلة. لم تجد PromptQuorum أيًّا منها، ولا تعرض نسخة SourceForge المرآة التي قرأتها أي تقييمات.
+- لم يُتحقق منه: معلومات الإصدار. ما تزال صفحة سجل التغييرات في الموقع تنتهي عند v0.6.0 رغم أن زر التنزيل فيها يشير إلى v5.1.0، وتقول الصفحة الرئيسية إن Deep Research جاء مع 4.0.0 بينما تضعه ملاحظات GitHub في v3.0.0؛ وتتبع هذه المراجعة GitHub.
+- لم يُتحقق منه: أسماء النماذج المحلية. تدرج صفحة النماذج المحلية gemma-3 وqwen-3 وgpt-oss-20b وغيرها، بينما يذكر README النموذجين Gemma 4 وQwen 3.5.
+- **PapersGPT إضافة لـ Zotero؛ ولم تقارنها PromptQuorum عمليًا بالبدائل.** المجموعة الأولى أدناه إضافات Zotero وخوادم MCP أخرى، موصوفة بحسب صفحاتها (قُرئت في 23 ديسمبر 2026)؛ والباقي أدوات دردشة مع المستندات وبحث من الدليل، موصوفة بحسب مراجعاتها.
+- إضافة Zotero؛ AGPL-3.0؛ تجربة + خطط مدفوعة
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- إضافة Zotero؛ مفاتيح API ونماذج محلية وCodex وClaude Code
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- لـ Zotero 10+؛ AGPL-3.0؛ Ollama أو vLLM ممكنان
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- لـ Zotero 7–10؛ MIT؛ نماذج محلية أو سحابية
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- دردشة جانبية؛ MIT؛ API خاص متوافق مع OpenAI
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- خادم MCP وCLI؛ مشروع مجتمعي مستقل
+- تطبيق مكتبي؛ Apache-2.0؛ وكيل بنمط NotebookLM
+- مكتبي وويب؛ MIT؛ دردشة مع المستندات وRAG
+- ويب ومكتبي؛ AGPL-3.0؛ دماغ ثانٍ شخصي
+- مقارنة فئة لأدوات المستندات
+- جزئيًا. الشيفرة مفتوحة المصدر بترخيص AGPL-3.0. بحسب صفحة أسعار المطوّر وصفحته الرئيسية (قُرئ في 23 ديسمبر 2026) توجد تجربة مجانية محدودة وخطط مدفوعة (Basic بـ 29 دولارًا وPremium بـ 59 دولارًا وBusiness بـ 99 دولارًا وEnterprise عند الطلب) مع شحن بالدولار. تختلف الصفحات في مدة الفوترة والرصيد وحدود 
+- للإضافة نعم: تُثبَّت ملف ‎.xpi‎ في Zotero 7 إلى 10. وبحسب صفحة MCP لدى المطوّر يستطيع خادم MCP فهرسة مكتبة Zotero والبحث فيها دون فتح Zotero؛ أما أدوات الكتابة فيه فتحتاج إلى Zotero قيد التشغيل.
+- ثبّت Zotero ونزّل papersgpt-v5.1.0.xpi من صفحة إصدارات GitHub وثبّته في Zotero كما يصف README والبدء السريع. لم تجرِ PromptQuorum التثبيت.
+- هل تعمل PapersGPT دون اتصال بنماذج محلية؟
+- بحسب README نعم: تُنزَّل نماذج محلية مدمجة مثل Gemma 4 وQwen 3.5 وMistral 7B من Hugging Face وتعمل على حاسوبك، والفهرسة والبحث محليان. وبحسب صفحة النماذج المحلية يحتاج التثبيت إلى اتصال بـ GitHub وHugging Face. ويمكنك أيضًا استخدام Ollama أو نقطة نهاية متوافقة مع OpenAI. لم تختبر PromptQuorum الاستخ
+- نعم بحسب المطوّر. يعمل خادم MCP لـ Zotero المبني على حزمة DocsAgent مع عملاء MCP مثل Claude Desktop وClaude Code وCursor. شغّل نواة البحث بـ npx @docsagent/docsagent start أو pip install docsagent-mcp وأضف الخادم إلى إعدادات MCP في عميلك؛ وبحسب README يتطلب الإعداد أيضًا بضع نقرات في لوحة إعدادات Pa
+- ما Literature Radar في PapersGPT؟
+- بحسب README يقدّم ملخصًا يوميًا لأوراق جديدة في المواضيع التي تشترك فيها، من arXiv وPubMed وSemantic Scholar وEurope PMC وCrossref وbioRxiv وmedRxiv. وبحسب المطوّر تنتقل الاستعلامات من حاسوبك إلى هذه المصادر دون خادم وسيط. وتضع صفحة الأسعار Explore ابتداءً من Basic وTrack في Premium وBusiness.
+- يقرأ AutoPilot مجموعة كاملة في ضوء هدف بحثي ويكتب النتائج في ملاحظات Zotero منظمة؛ وبحسب المطوّر يمكن تشغيله طوال الليل بنماذج سحابية أو محلية. وتضعه صفحة الأسعار ابتداءً من Premium، بـ 20 ورقة لكل تشغيل في Basic و100 في Premium و300 في Business. لم تشغّله PromptQuorum.
+- ما نماذج الذكاء الاصطناعي التي تستخدمها PapersGPT؟
+- بحسب المطوّر: أكثر من 30 نموذجًا سحابيًا، ومفتاح API الخاص بك، ونقطة نهاية متوافقة مع OpenAI، وOllama، أو نماذج محلية مدمجة مثل Gemma 4 وQwen 3.5 وMistral 7B تُنزَّل من Hugging Face. وبحسب صفحة الأسعار يتيح الرصيد بالدولار التبديل بين 23 نموذجًا دون مفتاح API.
+- هل تستطيع PapersGPT البحث في مكتبة Zotero كلها؟
+- نعم بحسب المطوّر: فعّل «Search entire library» لاسترجاع مقاطع من كل ملفات PDF المفهرسة والحصول على إجابة واحدة مركّبة. وتضع صفحة الأسعار الدردشة مع المكتبة كلها ابتداءً من خطة Basic، بحد 500 و1,000 و2,000 ملف PDF في Basic وPremium وBusiness.
+- هل تذكر PapersGPT مصادرها؟
+- بحسب المطوّر تحمل كل إجابة، بما فيها تقرير Deep Research، اقتباسات تنقل إلى الورقة المقتبسة وتفتحها. كما ينصح المطوّر بمطابقة الشروح مع ملف PDF الأصلي. لم تتحقق PromptQuorum من دقة الاقتباسات.
+- هل تبقى محادثاتي على حاسوبي؟
+- يقول المطوّر إن التحليل والفهرسة والبحث تعمل محليًا وإن النماذج السحابية تتلقى السياق الذي يحتاجه الطلب. وسياسة الخصوصية بتاريخ 25 مايو 2024، ولا تذكر الصفحات التي قرأتها PromptQuorum هل تمر الدردشات التي تستخدم الرصيد المدمج عبر خادم PapersGPT ولا إلى أين تذهب بيانات Deep Research والتحكم عن بُعد.
+- هل تُصان PapersGPT بنشاط؟
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026) صدر v5.1.0 في 21 ديسمبر 2026، وصدرت تسعة إصدارات بين 19 نوفمبر و21 ديسمبر 2026، وكان آخر commit في 22 ديسمبر 2026 (تعديل في README). وتنتهي صفحة سجل التغييرات في الموقع عند v0.6.0، لذا تأخذ هذه المراجعة معلومات الإصدار من GitHub.
+- ما Deep Research في PapersGPT؟
+- بحسب README يبحث Deep Research في سؤال عبر مكتبة Zotero ويعدّ تقريرًا مع اقتباسات لتراجعه. تستخدم PapersGPT أولًا Codex المثبّت والمسجَّل الدخول إليه، ثم Claude Code، وإلا وكيلها المدمج، وقد تُطبَّق تكاليف المزوّد وحدود الحساب. وتضعه صفحة الأسعار ابتداءً من Premium. لم تشغّله PromptQuorum.
+- هل أستطيع التحكم في PapersGPT من هاتفي؟
+- بحسب README يمكنك إرسال أسئلة ومهام بحثية من هاتفك إلى PapersGPT في Zotero المكتبي، لكن يجب أن يبقى الحاسوب وZotero قيد التشغيل ويمكن الوصول إليهما؛ فالعمل يجري على الحاسوب وليس في تطبيق Zotero للجوال. ولا تصف الصفحات التي قرأتها PromptQuorum المسار بين الجهازين. وتذكر صفحة الأسعار هاتفًا واحدًا وها
+- ما الذي تغيّر في PapersGPT 5؟
+- بحسب README وملاحظات الإصدارات نقل v5.0.0 (14 ديسمبر 2026) الدردشة مع ملف PDF واحد إلى الشريط الجانبي الأيمن لـ Zotero وأضاف قراءة OCR لصفحة محددة ومساعدة الذكاء الاصطناعي للنص المحدد؛ وأضاف v5.1.0 (21 ديسمبر 2026) خطة Pro بـ 20 نموذجًا دون مفتاح API وبفوترة حسب استهلاك الرموز بعد الشحن. لم تختبر Pr
+- هل أستطيع استرداد المال من PapersGPT؟
+- تختلف صفحات المطوّر. تقول الشروط «We offer a 14-day money-back guarantee» لترخيص لمرة واحدة؛ وتصف سياسة الاسترداد استردادًا كاملًا خلال 14 يومًا إذا استُخدم أقل من 10 % من رصيد الخطة واستردادًا نسبيًا بعد ذلك، وتطلب أن تراسلهم من بريد الشراء. اقرأ الصفحتين قبل الشراء؛ ولا تعرف PromptQuorum أيهما ينط
+- **تستحق PapersGPT نظرة إذا كانت أوراقك في Zotero أصلًا وتريد إجابات ذكاء اصطناعي مع اقتباسات وبحثًا في المكتبة كلها وDeep Research وتتبّعًا للأوراق الجديدة في مكان واحد.**
+- على الورق تغطي الكثير: دردشة في الشريط الجانبي مع ملف PDF أو عدة ملفات، وقراءة OCR لصفحة واحدة، وبحث في المكتبة كلها، وLiterature Radar، وAutoPilot، وDeep Research عبر Codex أو Claude Code، وتحكم عن بُعد من الهاتف، ونماذج سحابية ومحلية، وOllama، وخادم MCP، وإصدارات متكررة (تسعة بين 19 نوفمبر و21 ديس
+- والمقايضات حقيقية. تعمل داخل Zotero فقط، وتتضارب معلومات السعر والرصيد والاسترداد بين صفحات المطوّر، وسياسة الخصوصية تعود إلى 2024 ولا تتناول الميزات الأحدث، ولا يُذكر اسم شركة ولا بلد. لم تختبر PromptQuorum الإضافة: جرّبها على مجموعة صغيرة ونموذج محلي وتحقق من الاقتباسات قبل الاعتماد عليها.
+- [موقع PapersGPT](https://www.papersgpt.com/ar) — الميزات والخطط والنماذج والأسئلة الشائعة وأعداد المستخدمين، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأسعار](https://www.papersgpt.com/ar/pricing) — الخطط والحدود والشحن بالدولار والإصدار المطلوب، قُرئ في 23 ديسمبر 2026.
+- [الأسئلة الشائعة](https://www.papersgpt.com/ar/faq) — ما يذكره المطوّر عن التجربة وDeep Research والخصوصية، قُرئ في 23 ديسمبر 2026.
+- [دليل التجربة المجانية](https://www.papersgpt.com/ar/guide) — أرصدة التجربة وكيفية طلبها، قُرئ في 23 ديسمبر 2026.
+- [البدء السريع](https://www.papersgpt.com/ar/quickstart) — خطوات التثبيت وإصدارات Zotero المذكورة، قُرئ في 23 ديسمبر 2026.
+- [صفحة خادم MCP لـ Zotero](https://www.papersgpt.com/ar/mcpserver) — أوامر تثبيت MCP والعملاء وأدوات الكتابة، قُرئ في 23 ديسمبر 2026.
+- [صفحة النماذج المحلية](https://www.papersgpt.com/ar/localllms) — قائمة النماذج ومصدر التنزيل وملاحظات التثبيت، قُرئ في 23 ديسمبر 2026.
+- [مقالة Deep Research](https://www.papersgpt.com/ar/blogs/zotero-codex-claude-deep-research) — ترتيب الوكلاء والتكاليف وما يُذكر عن تدفق البيانات، قُرئ في 23 ديسمبر 2026.
+- [مقالة التحكم عن بُعد](https://www.papersgpt.com/ar/blogs/remote-control-zotero-from-phone) — المتطلبات وما لا تصفه، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://www.papersgpt.com/ar/privacy/privacy_policy) — معالجة البيانات، سارية منذ 25 مايو 2024، قُرئ في 23 ديسمبر 2026.
+- [الشروط والأحكام](https://www.papersgpt.com/ar/terms/terms_and_conditions) — نص الترخيص والاسترداد وبيانات الشركة والبلد، قُرئ في 23 ديسمبر 2026.
+- [سياسة الاسترداد](https://www.papersgpt.com/ar/refund-policy) — شروط استرداد الخطط السنوية، قُرئ في 23 ديسمبر 2026.
+- [صفحة سجل التغييرات](https://www.papersgpt.com/ar/resources/changelog) — سجل الإصدارات المعروض في الموقع، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/papersgpt/papersgpt-for-zotero) — المستودع والترخيص وتاريخ الإنشاء وآخر commit، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme) — الميزات والتوافق والبدء السريع وMCP وskill، قُرئ في 23 ديسمبر 2026.
+- [تقرير المقارنة المعيارية](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md) — أرقام الحجم التي نشرها المطوّر وجهاز الاختبار، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/papersgpt/papersgpt-for-zotero/releases) — تواريخ وملاحظات من v2.3.0 إلى v5.1.0، قُرئ في 23 ديسمبر 2026.
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero) — إضافة Zotero بديلة، وREADME الخاص بها، قُرئ في 23 ديسمبر 2026.
+- [منشور منتدى Zocrates](https://forums.zotero.org/discussion/134727/) — إضافة بديلة، وإعلان كاتبها، قُرئ في 23 ديسمبر 2026.
+- [ZotExtract](https://samyateia.github.io/ZotExtract/) — إضافة بديلة، وموقعها الخاص، قُرئ في 23 ديسمبر 2026.
+- [منشور منتدى Zotero AI Reader](https://forums.zotero.org/discussion/134384/) — إضافة بديلة، وإعلان كاتبها، قُرئ في 23 ديسمبر 2026.
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp) — خادم MCP وCLI مستقلان، وREADME الخاص بهما، قُرئ في 23 ديسمبر 2026.
+- PapersGPT는 문헌 관리 프로그램 Zotero용 오픈소스(AGPL-3.0) 플러그인으로, PDF와 대화하고, 라이브러리 전체를 검색하고, Deep Research를 실행하고, 새 논문을 추적하고, 결과를 Zotero 노트로 저장합니다. GitHub에 따르면 버전 5.1.0은 2026년 12월 21일에 공개되었습니다. 이 리뷰는 개발자 웹사이트, GitHub 저장소와 릴리스 노트, 개인정보 처리방침, 이용 약관을 2026년 12월 23일에 읽은 내용을 바탕으로 합니다. PromptQuorum은 이 플러그인을 직접 테스트하지 않았
+- PapersGPT는 PDF 채팅, 라이브러리 검색, Deep Research를 제공하는 AGPL-3.0 Zotero 플러그인입니다. 클라우드·로컬 모델과 MCP를 지원하고 요금을 정리했습니다.
+- PapersGPT는 Zotero에 PDF 채팅, 라이브러리 전체 검색, Deep Research, 논문 추적을 더합니다. 클라우드·로컬 모델과 MCP 서버 지원. 오픈소스, 유료 요금제 제공.
+- **개발자와 GitHub에 따르면(2026년 12월 23일 읽음) PapersGPT는 PDF 채팅, 라이브러리 전체 검색, Deep Research를 지원하는 오픈소스(AGPL-3.0) Zotero 플러그인이며, 버전 5.1.0은 2026년 12월 21일에 공개되었습니다.** PromptQuorum은 테스트하지 않았습니다.
+- PapersGPT는 무엇이며 누구에게 맞나요?
+- PapersGPT는 문헌 관리 프로그램 Zotero에 AI 채팅, 검색, Deep Research를 더하는 플러그인입니다. 이미 논문을 Zotero에 모아 두었고, 출처 논문으로 연결되는 인용이 달린 답변을 원하는 연구자와 학생에게 맞습니다.
+- macOS, Windows, Linux의 Zotero 7~10용 플러그인(.xpi). 버전 5.1.0(GitHub 릴리스, 2026년 12월 21일).
+- 가격: 무료 체험과 유료 요금제. 개발자 요금 페이지에는 29달러, 59달러, 99달러로 표시되며 다른 페이지는 청구 세부 사항이 다릅니다. 라이선스는 AGPL-3.0.
+- 오른쪽 사이드바에서 PDF 한 개와, 여러 PDF 또는 라이브러리 전체와 대화. Deep Research, Literature Radar, AutoPilot, 스마트폰 원격 제어.
+- 개발자에 따르면 30개 이상의 클라우드 모델, 직접 입력한 키, Ollama, 내장 로컬 모델로 동작하며 Claude Desktop, Cursor용 MCP 서버도 제공합니다.
+- 개인정보 처리방침은 2024년 5월 25일 자입니다. 기밀 논문을 쓰기 전에 클라우드 모델, 내장 크레딧, Deep Research, 원격 제어의 데이터 흐름을 확인하세요.
+- PapersGPT는 Zotero 안에서 PDF와 대화하고, 라이브러리 전체를 검색하고, Deep Research를 실행하고, 새 논문을 추적할 수 있으며 클라우드 또는 로컬 AI 모델을 쓸 수 있습니다.
+- Zotero 안에 들어 있는 AI 연구 도우미라고 생각하면 됩니다. 개발자에 따르면 이미 모아 둔 PDF를 읽고 인용과 함께 질문에 답합니다. AI 모델은 클라우드 서비스, 직접 입력한 키, 또는 내 컴퓨터에서 실행되는 모델 중에서 고를 수 있습니다.
+- AGPL-3.0 오픈소스입니다. 개발자 요금 페이지(2026년 12월 23일 읽음)에는 무료 체험과 Basic(29달러), Premium(59달러), Business(99달러) 요금제, 그리고 달러 충전이 나와 있습니다. 다른 페이지는 크레딧 수치가 다르므로 구매 전에 요금 페이지를 확인하세요.
+- Zotero 7~10(macOS, Windows, Linux) 안에 .xpi 파일로 설치합니다. Zotero가 먼저 설치되어 있어야 합니다. GitHub에 따르면 버전 5.1.0은 2026년 12월 21일에 공개되었습니다.
+- 모델(개발자 설명): 30개 이상의 클라우드 모델, 직접 입력한 API 키, OpenAI 호환 사용자 지정 엔드포인트, Ollama, Hugging Face에서 받는 내장 로컬 모델.
+- GitHub 릴리스 노트에 따르면 Deep Research는 v3.0.0, 스마트폰 원격 제어는 v4.0.0, 오른쪽 사이드바 채팅·한 페이지 OCR 읽기·선택한 텍스트 보조는 v5.0.0에서 추가되었습니다.
+- MCP 서버로 Zotero 라이브러리를 Claude Desktop, Claude Code, Cursor 같은 클라이언트에 연결할 수 있습니다.
+- PromptQuorum은 이 플러그인을 직접 테스트하지 않았습니다. 개인정보 처리방침은 2024년 5월 25일 자이며 내장 크레딧, Deep Research, 원격 제어는 다루지 않습니다.
+- 개발자는 파싱, 인덱싱, 검색이 로컬에서 실행된다고 설명합니다. 내장 잔액이나 크레딧을 쓰는 채팅이 PapersGPT 서버를 거치는지는 PromptQuorum이 읽은 페이지에 나와 있지 않았습니다.
+- **PapersGPT는 라이브러리의 PDF에 AI 채팅, 라이브러리 전체 검색, Deep Research, 새 논문 추적, 일괄 읽기를 더하는 Zotero 플러그인입니다.**
+- 프로젝트는 「PapersGPT Team」이 AGPL-3.0으로 공개합니다(GitHub: papersgpt/papersgpt-for-zotero). GitHub(2026년 12월 23일 읽음)에 따르면 최신 버전 v5.1.0은 2026년 12월 21일에 공개되었고, 메인 브랜치의 마지막 커밋은 2026년 12월 22일(README 변경)이었습니다. 개발이 계속되고 있으므로 방치된 프로젝트 경고는 해당하지 않습니다. 저장소는 2024년 11월에 만들어졌고, GitHub에는 2026년 11월 19일부터 12월 21일 사이에 9개의 릴리스
+- 개발자는 주요 기능을 다음과 같이 나열합니다. Deep Research는 README에 따르면 라이브러리 전체에서 질문을 조사해 인용이 달린 보고서를 만들며, 먼저 로그인된 Codex, 다음으로 Claude Code, 없으면 내장 에이전트를 씁니다. 모든 PDF 검색, arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv, medRxiv의 새 논문을 매일 요약하는 Literature Radar, 방법과 결과를 비교하는 다중 PDF 채팅, 컬렉션 전체를 읽고 구조화된 Zote
+- GitHub 릴리스 노트는 Deep Research를 v3.0.0(2026년 12월 1일), 스마트폰 원격 제어를 v4.0.0(12월 9일), 오른쪽 사이드바 채팅·한 페이지 OCR 읽기·선택한 텍스트 보조를 v5.0.0(12월 14일), API 키 없이 20개 모델을 쓰고 충전 후 토큰 사용량에 따라 청구되는 Pro 요금제를 v5.1.0(12월 21일)으로 적고 있습니다.
+- 요금제에 따라 기능이 제한됩니다. 요금 페이지(2026년 12월 23일 읽음)에 따르면 Basic은 29달러, Premium은 59달러, Business는 99달러이고 Enterprise는 문의 기반입니다. Basic에는 Deep Research가 없고 Premium과 Business에는 있습니다. 라이브러리 전체 채팅은 500, 1,000, 2,000개 PDF까지, 다중 PDF 채팅은 20, 100, 300개 PDF까지이며 달러 충전은 10, 20, 50달러입니다. 요금제 가격이 월 단위인지, 연 단위인지, 평생 이용인지는 페이지
+- 이는 개발자의 설명입니다. PromptQuorum은 플러그인을 실행하지 않았고 답변의 품질, 인용의 정확성, 개발자가 공개한 속도 수치를 확인하지 않았습니다.
+- **PapersGPT는 Zotero 안에 플러그인 파일로 설치합니다. Zotero MCP 서버는 npm 또는 Python의 별도 패키지입니다.**
+- README에 따르면 GitHub 릴리스 페이지에서 .xpi 파일(papersgpt-v5.1.0.xpi)을 내려받아 Zotero에 설치합니다. 단계는 개발자의 빠른 시작 안내에 있습니다. 처음 실행할 때 모델을 고릅니다. 내장 체험을 쓰는 클라우드 모델(README에 따르면 시작에 API 키 불필요), 직접 입력한 키, Ollama, 내장 로컬 모델 중 하나입니다. 개발자의 무료 체험 안내에 따르면 신규 사용자는 20 체험 크레딧을 받을 수 있으며, 플러그인에서 이메일을 입력해 신청합니다.
+- 한국어 안내: 개발자의 [빠른 시작](https://www.papersgpt.com/ko/quickstart), [요금 페이지](https://www.papersgpt.com/ko/pricing), [FAQ](https://www.papersgpt.com/ko/faq)는 한국어판이 있습니다(2026년 12월 23일에 읽음).
+- [Zotero 플러그인](https://github.com/papersgpt/papersgpt-for-zotero/releases/tag/papersgpt-v5.1.0)
+- papersgpt-v5.1.0.xpi를 받아 Zotero 7~10에 설치
+- [빠른 시작 안내](https://www.papersgpt.com/ko/quickstart)
+- [MCP 서버(npm)](https://www.papersgpt.com/ko/mcpserver)
+- [MCP 서버(Python)](https://www.papersgpt.com/ko/mcpserver)
+- pip install docsagent-mcp(Python 3.10 이상)
+- PapersGPT는 독립 앱이 아니라 플러그인이므로 Zotero가 필요합니다. MCP 페이지에 따르면 검색과 조회는 Zotero를 열지 않아도 동작하고, 쓰기 도구는 플러그인이 설치된 Zotero를 실행해 두어야 합니다. PromptQuorum은 .xpi 파일을 설치하거나 분석하지 않았습니다.
+- **PapersGPT에는 macOS, Windows, Linux의 Zotero 7, 8, 9, 10 중 하나가 필요합니다. 하드웨어 요구 사항은 고르는 로컬 모델에 따라 달라집니다.**
+- 호환 목록은 README에서 가져왔습니다. RAM, 디스크, GPU의 최소 수치는 공개되어 있지 않습니다. PromptQuorum은 리소스 사용량을 측정하지 않았습니다.
+- Hugging Face에서 받음. GPU 메모리에 맞는 목록
+- Codex/Claude Code는 선택(직접 로그인)
+- Node.js(npx) 또는 Python 3.10 이상
+- 요금 페이지에 따르면 달러 충전과 라이선스에는 PapersGPT 5.1.0 이상이 필요합니다. 개발자의 로컬 모델 페이지에 따르면 GPU 메모리에 들어가는 모델만 목록에 나오고, 설치에는 GitHub와 Hugging Face 연결이 필요하며, Windows 방화벽이나 백신이 권한을 묻거나 에이전트를 표시할 수 있습니다. 홈페이지 FAQ는 Zotero 10을 언급하며 Zotero 11 호환을 보장하지 않는다고 합니다. 빠른 시작 페이지는 Zotero 7 또는 8이라고 하고, README는 7~10이라고 합니다.
+- **PapersGPT의 핵심은 Zotero PDF에 대한 AI 채팅이며, 그 주변에 검색, Deep Research, 추적, 에이전트 연결이 있습니다.** 아래 내용은 모두 웹사이트와 README에 근거한 개발자의 설명입니다.
+- PDF 한 개와의 채팅은 Zotero 오른쪽 사이드바에서 합니다(v5.0.0 신기능). 여러 PDF나 컬렉션 전체는 메인 창에서 선택해 대화합니다.
+- README에 따르면 v5.0.0의 새 읽기 보조: PDF의 특정 한 페이지에 질문하는 OCR과 선택한 텍스트에 대한 AI 보조. README는 OCR과 AI 출력에 오류가 있을 수 있다고 주의합니다.
+- 라이브러리 전체 검색: 「Search entire library」를 선택하면 인덱싱된 모든 PDF에서 관련 구절을 찾아 하나로 종합한 답변을 받습니다.
+- Deep Research: 연구 질문을 입력하면 인용이 달린 보고서를 받습니다. PapersGPT는 먼저 로그인된 Codex, 다음으로 Claude Code, 없으면 내장 에이전트를 쓰며, 개발자는 제공업체 비용과 계정 한도가 적용될 수 있다고 합니다.
+- Literature Radar: 주제를 구독하면 arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv, medRxiv의 새 논문을 매일 요약합니다. README에 따르면 질의는 중간 서버 없이 내 컴퓨터에서 각 출처로 직접 갑니다.
+- AutoPilot: 연구 목표를 정하면 컬렉션을 읽고 발견한 내용을 구조화된 Zotero 노트에 씁니다. 요금 페이지는 1회 실행당 Basic 20편, Premium 100편, Business 300편이라고 하고, 개발자는 밤새 실행할 수 있다고 합니다.
+- 원격 제어: 스마트폰에서 데스크톱 Zotero의 PapersGPT로 질문이나 연구 작업을 보낼 수 있습니다. 컴퓨터와 Zotero가 켜져 있고 접근 가능해야 합니다. 별도의 iPhone 앱 DocsAgent는 주머니 속 Zotero 라이브러리를 제공하며, 릴리스 노트에 따르면 중국 본토와 EU를 제외한 모든 지역에서 쓸 수 있습니다.
+- 인용한 논문을 여는 인용 링크, Summary, Background, Literature review 같은 내장 프롬프트, 결과를 Zotero 노트로 저장.
+- 모델 선택: 30개 이상의 클라우드 모델, 직접 입력한 API 키, OpenAI 호환 사용자 지정 엔드포인트, Ollama, Hugging Face에서 받는 내장 로컬 모델(Gemma 4, Qwen 3.5, Mistral 7B 등).
+- DocsAgent 패키지 기반의 Zotero MCP 서버로 Claude Desktop, Claude Code, Cursor 같은 클라이언트에서 쓸 수 있습니다. MCP 페이지에 따르면 검색은 Zotero를 열지 않아도 동작하고, 쓰기 도구(항목 가져오기, 노트 추가, 태그 지정)에는 enableWrites 설정과 실행 중인 Zotero가 필요합니다.
+- OpenClaw, OpenAI, Claude, Cursor, Claude Code, CodeX, Gemini CLI 사용자가 불러올 수 있는 에이전트용 SKILL 파일. README에서 링크됩니다.
+- 개발자가 공개한 규모 수치: 벤치마크 자료에는 PDF 1만 개(42 GB, 169,681쪽)를 421초에 인덱싱하고 평균 검색 시간이 19.5 ms라고 나와 있습니다. Intel Core i9 MacBook Pro, macOS 14.3.1, PapersGPT v1.5.0에서 측정했습니다. PromptQuorum은 재현하지 않았습니다.
+- **개발자는 파싱, 인덱싱, 검색이 내 컴퓨터에서 실행되고 클라우드 모델에는 요청에 필요한 맥락이 전달된다고 설명합니다. 다만 개인정보 처리방침은 2024년 5월 25일 자이며 내장 크레딧, Deep Research, 원격 제어는 다루지 않습니다.**
+- 개인정보 처리방침(2024년 5월 25일 시행)에 따르면 앱은 API 키, 채팅 메시지, 사용 기록을 수집하지 않고 그것들은 내 컴퓨터에 남으며, 요청은 중간 서버 없이 OpenAI, Anthropic, Google API로 직접 갑니다. 앱을 쓰는 데 가입은 필요 없습니다. 방침은 앱 개선을 위해 익명 충돌 로그를 수집하고, 라이선스를 구매하면 이메일을 수집한다고 밝힙니다. 방침에 따르면 웹사이트는 호스팅에 Vercel과 Vercel Analytics를 쓰고 결제는 Lemon Squeezy가 처리합니다.
+- 개발자 FAQ는 로컬 모델이나 로컬에서 호스팅한 Ollama 엔드포인트를 쓰면 로컬 추론으로 문서와 질문의 맥락을 내 컴퓨터에 둘 수 있고, 클라우드 모델은 선택한 제공업체에 요청에 필요한 맥락을 보내며, 다운로드, 라이선스 활성화, Literature Radar에는 네트워크 접근이 필요할 수 있다고 설명합니다. Deep Research 글에는 라이브러리 데이터와 질의가 어디로 가는지 적혀 있지 않고, 비용은 설정과 제공업체에 따른다고만 나와 있습니다.
+- 내장 잔액이나 크레딧을 쓰는 채팅이 PapersGPT 서버를 거치는지, 스마트폰이 데스크톱에 어떻게 연결되는지는 PromptQuorum이 읽은 페이지에 나와 있지 않습니다. 기밀 논문이나 미발표 논문을 쓰기 전에 확인하세요. 개인정보 처리방침, 이용 약관, 환불 정책에는 회사명, 주소, 준거법이 없고 연락처는 이메일 주소입니다.
+- 이후 흐름 기재 없음. 클라이언트에 따라 다름
+- 논문 한 편, 컬렉션, 라이브러리 전체에 대해 인용이 달린 답변을 원하는 연구자와 학생.
+- 문헌 관리 프로그램 안에서 주제별 새 논문을 따라가고 싶은 사람.
+- Zotero에서 논문을 연 채로 특정 페이지나 선택한 구절을 질문하고 싶은 독자.
+- MCP 클라이언트가 Zotero 라이브러리를 검색하게 하려는 개발자와 에이전트 사용자.
+- 맞지 않는 경우: Zotero를 쓰지 않는 사람. PapersGPT는 Zotero용 플러그인이며 독립 리더가 아닙니다.
+- 맞지 않는 경우: 명확한 가격을 원하는 사람. 개발자 페이지마다 크레딧, 체험 한도, 환불 기재가 다릅니다.
+- 맞지 않는 경우: AGPL 라이선스 소프트웨어를 쓸 수 없는 조직. AGPL-3.0은 네트워크로 제공하는 수정본의 소스 공개 의무를 부과합니다. 법무팀에 문의하세요.
+- 확인하지 못함: 답변의 품질, 인용의 정확성, OCR 결과, Deep Research 보고서, AutoPilot 결과. PromptQuorum은 플러그인을 실행하지 않았습니다.
+- 확인하지 못함: 속도와 리소스 사용량. 개발자의 벤치마크는 개발자 본인이 공개한 수치이며 PromptQuorum은 재현하지 않았고 독립적인 수치도 찾지 못했습니다.
+- 확인하지 못함: 무료 체험 조건. 홈페이지는 Deep Research 10회, 라이브러리 전체 채팅 5회, AutoPilot 5회 체험을 나열하고, 체험 안내는 신규 사용자가 20 체험 크레딧을 받을 수 있다고 하며, FAQ는 라이선스가 없는 사용자에게 평생 Deep Research 체험 10회가 있다고 합니다(모두 2026년 12월 23일 읽음).
+- 확인하지 못함: 가격과 청구. 요금 페이지는 29달러, 59달러, 99달러를 Monthly/Lifetime 전환과 함께 보여 주지만 기간은 명시하지 않고, 포함된 잔액은 3달러, 6달러, 10달러입니다. 홈페이지는 같은 가격에 500, 700, 1,000 크레딧을 병기합니다. 환불 정책의 예시는 2,400 크레딧이 붙은 연간 Basic 49달러입니다. PromptQuorum은 이를 맞춰 볼 수 없었습니다.
+- 확인하지 못함: 환불. 이용 약관은 macOS 기기 한 대용 일회성 라이선스와 함께 「We offer a 14-day money-back guarantee」라고 적습니다. 별도의 환불 정책은 연간 요금제를 다루며, 크레딧 사용이 10 % 미만일 때만 14일 이내 전액 환불, 그 외에는 일할 환불이라고 합니다. 어느 쪽이 어떤 구매에 적용되는지 PromptQuorum은 알 수 없습니다.
+- 확인하지 못함: 내장 잔액을 쓰는 채팅이 PapersGPT 서버를 거치는지, Deep Research와 원격 제어의 데이터가 어디로 가는지, 2024년 개인정보 처리방침이 이 기능들을 어디까지 다루는지.
+- 확인하지 못함: 프로젝트 뒤의 회사나 국가, 사이트에 표시된 사용자 수와 평가(홈페이지는 연구자 1,228명 이상, README는 50,000명 이상), 제3자 리뷰. PromptQuorum은 찾지 못했고 읽어 본 SourceForge 미러에도 리뷰가 없습니다.
+- 확인하지 못함: 버전 정보. 사이트의 변경 기록 페이지는 다운로드 버튼이 v5.1.0을 가리키는데도 여전히 v0.6.0에서 끝납니다. 홈페이지는 Deep Research가 4.0.0에서 도입되었다고 하지만 GitHub 릴리스 노트는 v3.0.0입니다. 이 리뷰는 GitHub를 따릅니다.
+- 확인하지 못함: 로컬 모델 이름. 로컬 모델 페이지에는 gemma-3, qwen-3, gpt-oss-20b 등이 나오고 README는 Gemma 4와 Qwen 3.5를 말합니다.
+- **PapersGPT는 Zotero 플러그인입니다. PromptQuorum은 대안과 직접 비교해 보지 않았습니다.** 첫 번째 묶음은 다른 Zotero 플러그인과 MCP 서버로 각자의 페이지에 근거합니다(2026년 12월 23일에 읽음). 나머지는 디렉터리의 문서 채팅·리서치 도구로 각 리뷰에 근거합니다.
+- Zotero 플러그인. AGPL-3.0. 체험 + 유료 요금제
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)
+- Zotero 플러그인. API 키, 로컬 모델, Codex, Claude Code
+- [Zocrates](https://forums.zotero.org/discussion/134727/)
+- Zotero 10 이상용. AGPL-3.0. Ollama·vLLM 가능
+- [ZotExtract](https://samyateia.github.io/ZotExtract/)
+- Zotero 7~10용. MIT. 로컬/클라우드 LLM
+- [Zotero AI Reader](https://forums.zotero.org/discussion/134384/)
+- 사이드 채팅. MIT. OpenAI 호환 자체 API
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp)
+- MCP 서버와 CLI. 독립 커뮤니티 프로젝트
+- 데스크톱 앱. Apache-2.0. NotebookLM형 에이전트
+- 일부는 무료입니다. 코드는 AGPL-3.0 오픈소스입니다. 개발자의 요금 페이지와 홈페이지(2026년 12월 23일 읽음)에 따르면 한도가 있는 무료 체험과 유료 요금제(Basic 29달러, Premium 59달러, Business 99달러, Enterprise는 문의 기반), 달러 충전이 있습니다. 청구 기간, 크레딧, 체험 한도는 페이지마다 다르므로 수치를 믿기 전에 요금 페이지를 확인하세요. 직접 입력한 키로 쓰는 클라우드 모델 비용은 해당 제공업체가 청구합니다.
+- PapersGPT를 쓰려면 Zotero가 필요한가요?
+- 플러그인으로는 필요합니다. Zotero 7~10에 .xpi 파일로 설치합니다. 개발자의 MCP 페이지에 따르면 MCP 서버는 Zotero를 열지 않고도 Zotero 라이브러리를 인덱싱하고 검색할 수 있지만, 쓰기 도구에는 실행 중인 Zotero가 필요합니다.
+- Zotero를 설치하고 GitHub 릴리스 페이지에서 papersgpt-v5.1.0.xpi를 내려받아 README와 빠른 시작 안내대로 Zotero에 설치합니다. PromptQuorum은 설치를 하지 않았습니다.
+- README에 따르면 가능합니다. Gemma 4, Qwen 3.5, Mistral 7B 같은 내장 로컬 모델을 Hugging Face에서 받아 내 컴퓨터에서 실행하며 인덱싱과 검색은 로컬입니다. 로컬 모델 페이지에 따르면 설치에는 GitHub와 Hugging Face 연결이 필요합니다. Ollama나 OpenAI 호환 엔드포인트도 쓸 수 있습니다. PromptQuorum은 오프라인 사용을 테스트하지 않았습니다.
+- Claude나 Cursor가 PapersGPT로 Zotero 라이브러리를 검색할 수 있나요?
+- 개발자에 따르면 가능합니다. DocsAgent 패키지 기반 Zotero MCP 서버는 Claude Desktop, Claude Code, Cursor 같은 MCP 클라이언트와 함께 동작합니다. npx @docsagent/docsagent start 또는 pip install docsagent-mcp로 검색 코어를 시작하고 클라이언트의 MCP 설정에 서버를 추가합니다. README에 따르면 PapersGPT 설정 패널에서 몇 번 클릭하는 설정도 필요합니다.
+- PapersGPT의 Literature Radar는 무엇인가요?
+- README에 따르면 구독한 주제에 대해 arXiv, PubMed, Semantic Scholar, Europe PMC, Crossref, bioRxiv, medRxiv의 새 논문을 매일 요약합니다. 개발자에 따르면 질의는 중간 서버 없이 내 컴퓨터에서 각 출처로 갑니다. 요금 페이지는 Explore를 Basic부터, Track을 Premium과 Business에 둡니다.
+- AutoPilot은 연구 목표에 맞춰 컬렉션 전체를 읽고 발견한 내용을 구조화된 Zotero 노트에 씁니다. 개발자에 따르면 클라우드 모델이나 로컬 모델로 밤새 실행할 수 있습니다. 요금 페이지는 Premium부터 제공하며 1회 실행당 Basic 20편, Premium 100편, Business 300편입니다. PromptQuorum은 실행하지 않았습니다.
+- PapersGPT는 어떤 AI 모델을 쓸 수 있나요?
+- 개발자에 따르면 30개 이상의 클라우드 모델, 직접 입력한 API 키, OpenAI 호환 사용자 지정 엔드포인트, Ollama, Hugging Face에서 받는 Gemma 4, Qwen 3.5, Mistral 7B 같은 내장 로컬 모델입니다. 요금 페이지에 따르면 달러 잔액으로 API 키 없이 23개 모델을 전환할 수 있습니다.
+- Zotero 라이브러리 전체를 검색할 수 있나요?
+- 개발자에 따르면 가능합니다. 「Search entire library」를 선택하면 인덱싱된 모든 PDF에서 관련 구절을 찾아 하나로 종합한 답변을 받습니다. 요금 페이지는 라이브러리 전체 채팅을 Basic부터 제공하며 한도는 Basic 500개, Premium 1,000개, Business 2,000개 PDF입니다.
+- 개발자에 따르면 Deep Research 보고서를 포함한 각 답변에 인용한 논문을 여는 인용 링크가 붙습니다. 개발자는 설명을 원본 PDF와 대조하라고도 권합니다. PromptQuorum은 인용의 정확성을 확인하지 않았습니다.
+- 개발자는 파싱, 인덱싱, 검색이 로컬에서 실행되고 클라우드 모델에는 요청에 필요한 맥락이 전달된다고 설명합니다. 개인정보 처리방침은 2024년 5월 25일 자이며, 내장 잔액을 쓰는 채팅이 PapersGPT 서버를 거치는지, Deep Research와 원격 제어의 데이터가 어디로 가는지는 PromptQuorum이 읽은 페이지에 나와 있지 않습니다.
+- GitHub(2026년 12월 23일 읽음)에 따르면 v5.1.0은 2026년 12월 21일에 공개되었고, 2026년 11월 19일부터 12월 21일 사이에 9개의 릴리스가 있었으며 마지막 커밋은 2026년 12월 22일(README 변경)이었습니다. 사이트의 변경 기록 페이지는 v0.6.0에서 끝나므로 이 리뷰는 버전 정보를 GitHub에서 가져왔습니다.
+- PapersGPT의 Deep Research는 무엇인가요?
+- README에 따르면 Deep Research는 Zotero 라이브러리 전체에서 질문을 조사해 검토할 수 있는 인용 보고서를 만듭니다. PapersGPT는 먼저 설치되어 로그인된 Codex, 다음으로 Claude Code, 없으면 내장 에이전트를 쓰며 제공업체 비용과 계정 한도가 적용될 수 있습니다. 요금 페이지는 Premium부터 제공합니다. PromptQuorum은 실행하지 않았습니다.
+- 스마트폰으로 PapersGPT를 제어할 수 있나요?
+- README에 따르면 스마트폰에서 데스크톱 Zotero의 PapersGPT로 질문과 연구 작업을 보낼 수 있습니다. 다만 컴퓨터와 Zotero가 켜져 있고 접근 가능해야 하며, 작업은 Zotero 모바일 앱이 아니라 컴퓨터에서 실행됩니다. 기기 사이의 경로는 PromptQuorum이 읽은 페이지에 나와 있지 않습니다. 요금 페이지는 스마트폰을 Basic 1대, Premium 2대, Business 3대로 적습니다.
+- README와 릴리스 노트에 따르면 v5.0.0(2026년 12월 14일)은 PDF 한 개와의 채팅을 Zotero 오른쪽 사이드바로 옮기고 특정 한 페이지의 OCR 읽기와 선택한 텍스트에 대한 AI 보조를 더했습니다. v5.1.0(2026년 12월 21일)은 API 키 없이 20개 모델을 쓰고 충전 후 토큰 사용량에 따라 청구되는 Pro 요금제를 더했습니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- 개발자 페이지마다 기재가 다릅니다. 이용 약관은 일회성 라이선스에 대해 「We offer a 14-day money-back guarantee」라고 합니다. 환불 정책은 요금제 크레딧 사용이 10 % 미만이면 14일 이내 전액 환불, 이후에는 일할 환불이라고 하며 구매 시 이메일로 연락하라고 합니다. 구매 전에 두 페이지를 모두 읽으세요. 어느 쪽이 적용되는지 PromptQuorum은 알 수 없습니다.
+- **논문이 이미 Zotero에 있고 인용이 달린 AI 답변, 라이브러리 전체 검색, Deep Research, 새 논문 추적을 한곳에서 쓰고 싶다면 PapersGPT는 살펴볼 만합니다.**
+- 기능은 문서상 폭넓습니다. PDF 한 개 또는 여러 개와의 사이드바 채팅, 한 페이지 OCR 읽기, 라이브러리 전체 검색, Literature Radar, AutoPilot, Codex 또는 Claude Code를 쓰는 Deep Research, 스마트폰 원격 제어, 클라우드와 로컬 모델, Ollama, MCP 서버, 잦은 릴리스(GitHub에 따르면 2026년 11월 19일부터 12월 21일 사이 9회, 12월 22일 커밋, 2026년 12월 23일 읽음)가 있습니다.
+- 단점도 현실적입니다. Zotero 안에서만 동작하고, 가격·크레딧·환불 정보가 개발자 페이지마다 엇갈리며, 개인정보 처리방침은 2024년 자이고 최신 기능을 다루지 않고, 회사명과 국가도 나와 있지 않습니다. PromptQuorum은 플러그인을 테스트하지 않았습니다. 작은 컬렉션과 로컬 모델로 먼저 써 보고, 의지하기 전에 인용을 확인하세요.
+- [PapersGPT 웹사이트](https://www.papersgpt.com/ko): 기능, 요금제, 모델, FAQ, 사용자 수(2026년 12월 23일 읽음).
+- [요금 페이지](https://www.papersgpt.com/ko/pricing): 요금제, 한도, 달러 충전, 필요한 버전(2026년 12월 23일 읽음).
+- [FAQ](https://www.papersgpt.com/ko/faq): 체험, Deep Research, 개인정보에 대한 설명(2026년 12월 23일 읽음).
+- [무료 체험 안내](https://www.papersgpt.com/ko/guide): 체험 크레딧과 신청 방법(2026년 12월 23일 읽음).
+- [빠른 시작 안내](https://www.papersgpt.com/ko/quickstart): 설치 단계와 기재된 Zotero 버전(2026년 12월 23일 읽음).
+- [Zotero MCP 서버 페이지](https://www.papersgpt.com/ko/mcpserver): MCP 설치 명령, 클라이언트, 쓰기 도구(2026년 12월 23일 읽음).
+- [로컬 모델 페이지](https://www.papersgpt.com/ko/localllms): 모델 목록, 다운로드 출처, 설치 참고(2026년 12월 23일 읽음).
+- [Deep Research 글](https://www.papersgpt.com/ko/blogs/zotero-codex-claude-deep-research): 에이전트 순서, 비용, 데이터 흐름 관련 기재(2026년 12월 23일 읽음).
+- [원격 제어 글](https://www.papersgpt.com/ko/blogs/remote-control-zotero-from-phone): 요구 사항과 기재되지 않은 점(2026년 12월 23일 읽음).
+- [개인정보 처리방침](https://www.papersgpt.com/ko/privacy/privacy_policy): 데이터 처리, 2024년 5월 25일 시행(2026년 12월 23일 읽음).
+- [이용 약관](https://www.papersgpt.com/ko/terms/terms_and_conditions): 라이선스와 환불 문구, 회사와 국가 기재(2026년 12월 23일 읽음).
+- [환불 정책](https://www.papersgpt.com/ko/refund-policy): 연간 요금제의 환불 조건(2026년 12월 23일 읽음).
+- [변경 기록 페이지](https://www.papersgpt.com/ko/resources/changelog): 사이트에 표시되는 버전 이력(2026년 12월 23일 읽음).
+- [GitHub 저장소](https://github.com/papersgpt/papersgpt-for-zotero): 저장소, 라이선스, 생성일, 마지막 커밋(2026년 12월 23일 읽음).
+- [README](https://github.com/papersgpt/papersgpt-for-zotero#readme): 기능, 호환성, 빠른 시작, MCP, skill(2026년 12월 23일 읽음).
+- [벤치마크 자료](https://github.com/papersgpt/papersgpt-for-zotero/blob/main/benchmark.md): 개발자가 공개한 규모 수치와 측정 기기(2026년 12월 23일 읽음).
+- [GitHub 릴리스](https://github.com/papersgpt/papersgpt-for-zotero/releases): v2.3.0부터 v5.1.0까지의 날짜와 노트(2026년 12월 23일 읽음).
+- [llm-for-zotero](https://github.com/yilewang/llm-for-zotero): 대체 Zotero 플러그인, 자체 README(2026년 12월 23일 읽음).
+- [Zocrates 포럼 글](https://forums.zotero.org/discussion/134727/): 대체 플러그인, 작성자의 공지(2026년 12월 23일 읽음).
+- [ZotExtract](https://samyateia.github.io/ZotExtract/): 대체 플러그인, 자체 사이트(2026년 12월 23일 읽음).
+- [Zotero AI Reader 포럼 글](https://forums.zotero.org/discussion/134384/): 대체 플러그인, 작성자의 공지(2026년 12월 23일 읽음).
+- [Zotero MCP](https://github.com/54yyyu/zotero-mcp): 독립 MCP 서버와 CLI, 자체 README(2026년 12월 23일 읽음).

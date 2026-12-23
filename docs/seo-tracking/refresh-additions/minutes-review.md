@@ -1,0 +1,1477 @@
+
+## 2026-12-23 (vs origin/main)
+- Minutes Review: Open-Source Meeting Memory for AI Agents
+- Minutes 0.46.0 is an MIT-licensed app that records and transcribes meetings, voice memos and dictation and keeps each one as a Markdown file. According to its README, it has no paid tier and capture, transcription and storage run on your own computer; a cloud assistant you connect has its own sign-i
+- Minutes is an MIT app that records meetings, voice memos and dictation as Markdown files MCP clients can search; no paid tier per its README. Not tested.
+- Minutes: an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files for Claude, Codex and other MCP clients. Per its README; untested.
+- **Minutes is an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files MCP clients can search.** Per its README (read 23 December 2026), capture, transcription and storage run on your computer; no paid tier. PromptQuorum has not tested it.
+- MIT licensed, with no paid tier according to its README; a desktop app for Apple Silicon Macs and Windows and a command-line build for Linux; GitHub lists 25 releases between 17 November and 21 December 2026.
+- Repository created in March 2026; version 0.46.0 was released on 21 December 2026, and the latest code fix on the main branch is dated 22 December 2026 (last upstream update, no stale warning).
+- What Could Not Be Verified
+- Install the desktop app from the GitHub releases page or Homebrew: a DMG for Apple Silicon Macs, a setup file or ZIP for Windows; Linux gets a prebuilt command-line binary.
+- The developer\'s privacy page (dated 23 March 2026) says there is no telemetry, crash reporting or account, while its security page adds that setup and updates may download models and software. The README and the 0.36.0 release notes also describe an opt-in macOS Voice Live feature that works with y
+- Developed in the open at [github.com/silverstein/minutes](https://github.com/silverstein/minutes), the repository describes it as a local-first alternative to hosted note services such as Granola and Otter that Claude Code, Codex, Cursor and any MCP client can query. The repository was created in Ma
+- The v0.46.0 release lists a DMG for Apple Silicon Macs, a setup EXE, a portable ZIP and a raw EXE for the Windows desktop app, a Windows command-line ZIP, a Linux command-line binary and a Claude Desktop extension. The README also documents Homebrew and Cargo installs, and the install guide says the
+- Download from the [GitHub releases page](https://github.com/silverstein/minutes/releases/latest). PromptQuorum did not run the installers. The install guide calls the Mac cask and update feed notarized, but says the Windows installer is currently unsigned and recommends the installer or ZIP over the
+- The prebuilt Linux binary needs glibc 2.36 or newer plus the ALSA and PipeWire libraries; the README names Debian 12 and Ubuntu 24.04 or a compatible distribution. According to the install guide, macOS release binaries enable Metal, while CUDA, ROCm and Vulkan builds are opt-in and experimental. mac
+- Dictation: hold a key and speak; on Mac the text is typed at the cursor, on Windows and Linux it goes to the clipboard, and every dictation is also saved as a Markdown file. According to the website, rules on your device handle self-corrections and voice commands. According to the install guide, the
+- Live calls: the 0.46.0 release notes describe live speaker labels during streaming transcription, and the 0.41.x notes describe a Live Meeting Doc.
+- Voice Live: the README and the 0.36.0 notes describe an experimental, opt-in macOS feature that is off by default, behind a first-run privacy consent and your own Gemini API key.
+- If you connect a cloud assistant or summarizer, the context you authorize is sent to that provider under its terms; according to the developer, using a local model or skipping summaries keeps the workflow on your device. Files you copy into a synced folder follow that sync service\'s settings. The V
+- Apple Silicon Mac and Windows users who want one app for meeting capture and dictation, with no paid tier according to its README.
+- What Could Not Be Verified
+- Not a fit: anyone who needs a code-signed Windows installer today; according to the install guide, it is currently unsigned.
+- Unverified: how much memory a given speech model needs.
+- According to the website, dictation is typed at the cursor on Mac and copied to the clipboard on Windows and Linux. According to the install guide, the native dictation hotkey remains macOS-only for now. The release has a Windows desktop installer and a ZIP; on Linux, the prebuilt release is a comma
+- Where is the Minutes source code, and how often does it update?
+- According to the [GitHub repository](https://github.com/silverstein/minutes), the source code is public under the MIT license. GitHub lists 25 releases between 0.34.0 on 17 November 2026 and 0.46.0 on 21 December 2026, with main-branch commits as recent as 23 December 2026. With releases this freque
+- According to its README, Minutes is free and MIT licensed, with no paid tier for anything in the repository. A cloud assistant you connect is billed by its own provider under its own terms. PromptQuorum read only the README and the repository license for this.
+- According to the install guide, the desktop app is an Apple Silicon DMG on macOS and a setup EXE or portable ZIP on Windows. Intel Macs build from source, and the prebuilt Linux release is a command-line binary without a desktop app. PromptQuorum did not run the installers.
+- The README and install guide publish no minimum memory or GPU requirement, and the speech model you pick changes the load on your computer. The documents name macOS 15 for the desktop app, glibc 2.36 or newer for the prebuilt Linux binary and Node.js 22 as the recommended version for the MCP server.
+- Does Minutes transcribe Japanese, Korean or German?
+- According to the install guide, `minutes record --language` takes an ISO 639-1 language code (ja for Japanese, ko for Korean, de for German), and the Parakeet engine is described as a newer multilingual model for English, French, Spanish and more European languages. The documents PromptQuorum read p
+- Is Minutes listed in Claude\'s connector directory?
+- According to the [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory), read on 23 December 2026, a plugin named "Minutes Conversation Memory" exists, listed in March 2026. The listing says the Minutes engine must be installed locally and the extension norm
+- On paper it covers a lot and is actively developed: GitHub lists 25 releases between 17 November and 21 December 2026, and the main branch had commits as recently as 23 December 2026. According to the developer, transcription and storage stay on your computer, and the website shows examples of conne
+- The trade-offs are real too: the repository is only months old, no company address, imprint or terms page was found, there is no prebuilt desktop app for Intel Macs, Linux is command-line only, the install guide calls the Windows installer unsigned, and releases come so fast that details here may al
+- [Minutes website](https://useminutes.app) — features, platforms and links, read on 23 December 2026.
+- [Privacy page](https://useminutes.app/privacy) — the developer\'s statements on data (dated 23 March 2026), read on 23 December 2026.
+- [Security page](https://useminutes.app/security) — what stays on the device and what touches the network, read on 23 December 2026.
+- [For-agents page](https://useminutes.app/for-agents) — MCP setup and supported clients, read on 23 December 2026.
+- [GitHub repository](https://github.com/silverstein/minutes) — license, creation date and latest commits, read on 23 December 2026.
+- [README](https://github.com/silverstein/minutes#readme) — features, install and privacy summary, read on 23 December 2026.
+- [Install guide](https://github.com/silverstein/minutes/blob/main/docs/install.md) — packages by platform and requirements, read on 23 December 2026.
+- [GitHub releases](https://github.com/silverstein/minutes/releases) — release dates, packages and the 0.46.0 notes, read on 23 December 2026.
+- [Features guide](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictation and live features, read on 23 December 2026.
+- [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory) — listing of the Minutes Conversation Memory plugin, read on 23 December 2026.
+- Minutes 0.46.0 ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate aufnimmt, transkribiert und jedes als Markdown-Datei ablegt. Laut README gibt es keine Bezahlstufe, und Aufnahme, Transkription und Speicherung laufen auf Ihrem eigenen Computer; ein Cloud-Assistent, den Sie anbind
+- **Minutes ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate als Markdown-Dateien ablegt, die MCP-Clients durchsuchen können.** Laut README (gelesen am 23. Dezember 2026) laufen Aufnahme, Transkription und Speicherung auf Ihrem Computer; keine Bezahlstufe. PromptQuorum hat sie ni
+- MIT-Lizenz und laut README ohne Bezahlstufe; Desktop-App für Apple-Silicon-Macs und Windows sowie Kommandozeilen-Version für Linux; GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026.
+- Repository im März 2026 angelegt; Version 0.46.0 erschien am 21. Dezember 2026, die letzte Code-Korrektur im Hauptzweig datiert vom 22. Dezember 2026 (letztes Upstream-Update, keine Veraltet-Warnung).
+- Was sich nicht verifizieren ließ
+- Die Desktop-App installieren Sie über die GitHub-Release-Seite oder Homebrew: DMG für Apple-Silicon-Macs, Setup-Datei oder ZIP für Windows; für Linux gibt es ein fertiges Kommandozeilen-Programm.
+- Die Datenschutzseite des Entwicklers (datiert 23. März 2026) nennt keine Telemetrie, keine Absturzberichte und kein Konto; die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können. README und Release Notes zu Version 0.36.0 beschreiben außerdem die optiona
+- Es wird offen auf [github.com/silverstein/minutes](https://github.com/silverstein/minutes) entwickelt; das Repository beschreibt es als Local-first-Alternative zu gehosteten Notiz-Diensten wie Granola und Otter, die Claude Code, Codex, Cursor und jeder MCP-Client abfragen können. Das Repository wurd
+- Das Release v0.46.0 listet ein DMG für Apple-Silicon-Macs, eine Setup-EXE, ein portables ZIP und eine rohe EXE für die Windows-Desktop-App, ein Windows-Kommandozeilen-ZIP, ein Linux-Kommandozeilen-Programm und eine Erweiterung für Claude Desktop. Das README beschreibt auch Installationen über Homebr
+- Herunterladen über die [GitHub-Release-Seite](https://github.com/silverstein/minutes/releases/latest). PromptQuorum hat die Installer nicht ausgeführt. Laut Installationsanleitung sind Cask und Update-Feed für den Mac notarisiert, der Windows-Installer aber derzeit unsigniert; sie empfiehlt Installe
+- Das fertige Linux-Programm braucht glibc 2.36 oder neuer sowie die Bibliotheken ALSA und PipeWire; das README nennt Debian 12 und Ubuntu 24.04 oder eine kompatible Distribution. Laut Installationsanleitung aktivieren die macOS-Release-Binaries Metal, während CUDA-, ROCm- und Vulkan-Builds optional u
+- Diktat: Taste halten und sprechen; auf dem Mac wird der Text am Cursor eingefügt, unter Windows und Linux landet er in der Zwischenablage, und jedes Diktat wird auch als Markdown-Datei gespeichert. Laut Website übernehmen Regeln auf Ihrem Gerät Selbstkorrekturen und Sprachbefehle. Laut Installations
+- Live-Gespräche: Die Release Notes zu 0.46.0 beschreiben Sprecherkennzeichnung während der Live-Transkription, und die Notes zu 0.41.x beschreiben ein Live Meeting Doc.
+- Voice Live: README und Release Notes zu 0.36.0 beschreiben eine experimentelle, optionale macOS-Funktion, die standardmäßig aus ist und eine Einwilligung beim ersten Start sowie Ihren eigenen Gemini-API-Schlüssel voraussetzt.
+- Wenn Sie einen Cloud-Assistenten oder eine Zusammenfassungsfunktion anbinden, wird der freigegebene Kontext unter den Bedingungen dieses Anbieters dorthin gesendet; laut Entwickler hält ein lokales Modell oder der Verzicht auf Zusammenfassungen den Ablauf auf Ihrem Gerät. Dateien, die Sie in einen S
+- Nutzer von Apple-Silicon-Macs und Windows, die eine einzige App für Meeting-Aufnahmen und Diktate wollen, laut README ohne Bezahlstufe.
+- Was sich nicht verifizieren ließ
+- Nicht geeignet: alle, die schon heute einen signierten Windows-Installer brauchen; laut Installationsanleitung ist er derzeit unsigniert.
+- Ungeprüft: wie viel Arbeitsspeicher ein bestimmtes Sprachmodell braucht.
+- Laut Website wird das Diktat auf dem Mac am Cursor eingefügt und unter Windows und Linux in die Zwischenablage kopiert. Laut Installationsanleitung bleibt der native Diktat-Hotkey vorerst auf macOS beschränkt. Das Release enthält einen Windows-Desktop-Installer und ein ZIP; unter Linux ist das ferti
+- Wo liegt der Quellcode von Minutes, und wie oft wird er aktualisiert?
+- Laut dem [GitHub-Repository](https://github.com/silverstein/minutes) ist der Quellcode öffentlich unter der MIT-Lizenz. GitHub listet 25 Releases zwischen 0.34.0 am 17. November 2026 und 0.46.0 am 21. Dezember 2026, mit Commits im Hauptzweig bis zum 23. Dezember 2026. Bei so schnellen Releases könne
+- Laut README ist Minutes kostenlos und steht unter der MIT-Lizenz, ohne Bezahlstufe für irgendetwas im Repository. Ein angebundener Cloud-Assistent wird von seinem Anbieter nach dessen Bedingungen berechnet. PromptQuorum hat dafür nur das README und die Lizenz des Repositorys gelesen.
+- Laut Installationsanleitung ist die Desktop-App unter macOS ein DMG für Apple Silicon und unter Windows eine Setup-EXE oder ein portables ZIP. Intel-Macs bauen aus dem Quellcode, und das fertige Linux-Release ist ein Kommandozeilen-Programm ohne Desktop-App. PromptQuorum hat die Installer nicht ausg
+- README und Installationsanleitung nennen keine Mindestanforderung an Arbeitsspeicher oder GPU, und das gewählte Sprachmodell ändert die Last auf Ihrem Computer. Die Dokumente nennen macOS 15 für die Desktop-App, glibc 2.36 oder neuer für das fertige Linux-Programm und Node.js 22 als empfohlene Versi
+- Transkribiert Minutes auch Japanisch, Koreanisch oder Deutsch?
+- Laut Installationsanleitung nimmt `minutes record --language` einen ISO-639-1-Sprachcode entgegen (ja für Japanisch, ko für Koreanisch, de für Deutsch), und die Parakeet-Engine wird als neueres mehrsprachiges Modell für Englisch, Französisch, Spanisch und weitere europäische Sprachen beschrieben. In
+- Ist Minutes im Connector-Verzeichnis von Claude gelistet?
+- Laut dem [Eintrag im Claude-Marketplace](https://claude.com/de/marketplace/plugins/minutes-conversation-memory), gelesen am 23. Dezember 2026, gibt es ein Plugin namens „Minutes Conversation Memory“, gelistet im März 2026. Der Eintrag besagt, dass die Minutes-Engine lokal installiert sein muss und d
+- Auf dem Papier deckt es viel ab und wird aktiv entwickelt: GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026, und der Hauptzweig hatte noch am 23. Dezember 2026 Commits. Laut Entwickler bleiben Transkription und Speicherung auf Ihrem Computer, und die Website zeigt Beispi
+- Die Abstriche sind ebenso real: Das Repository ist erst wenige Monate alt, es wurde keine Firmenanschrift, kein Impressum und keine Bedingungsseite gefunden, für Intel-Macs gibt es keine fertige Desktop-App, Linux hat nur die Kommandozeile, laut Installationsanleitung ist der Windows-Installer unsig
+- [Minutes-Website](https://useminutes.app) — Funktionen, Plattformen und Links, gelesen am 23. Dezember 2026.
+- [Datenschutzseite](https://useminutes.app/privacy) — Angaben des Entwicklers zu Daten (datiert 23. März 2026), gelesen am 23. Dezember 2026.
+- [Sicherheitsseite](https://useminutes.app/security) — was auf dem Gerät bleibt und was das Netzwerk berührt, gelesen am 23. Dezember 2026.
+- [Seite für Agenten](https://useminutes.app/for-agents) — MCP-Einrichtung und unterstützte Clients, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/silverstein/minutes) — Lizenz, Erstellungsdatum und letzte Commits, gelesen am 23. Dezember 2026.
+- [README](https://github.com/silverstein/minutes#readme) — Funktionen, Installation und Datenschutz-Zusammenfassung, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://github.com/silverstein/minutes/blob/main/docs/install.md) — Pakete je Plattform und Anforderungen, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/silverstein/minutes/releases) — Release-Daten, Pakete und die Notes zu 0.46.0, gelesen am 23. Dezember 2026.
+- [Funktionsanleitung](https://github.com/silverstein/minutes/blob/main/docs/features.md) — Diktat und Live-Funktionen, gelesen am 23. Dezember 2026.
+- [Claude-Marketplace-Eintrag](https://claude.com/de/marketplace/plugins/minutes-conversation-memory) — Eintrag des Plugins Minutes Conversation Memory, gelesen am 23. Dezember 2026.
+- Minutes 0.46.0 est une application sous licence MIT qui enregistre et transcrit des réunions, des mémos vocaux et de la dictée, et conserve chacun sous forme de fichier Markdown. Selon son README, elle n\'a pas d\'offre payante et l\'enregistrement, la transcription et le stockage se font sur votre 
+- **Minutes est une application sous licence MIT qui enregistre et transcrit réunions, mémos vocaux et dictée en fichiers Markdown pour clients MCP.** Selon son README (lu le 23 décembre 2026), enregistrement, transcription et stockage restent sur votre ordinateur, sans offre payante. PromptQuorum ne 
+- Licence MIT et, selon son README, sans offre payante ; application de bureau pour les Mac Apple Silicon et Windows, version en ligne de commande pour Linux ; GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026.
+- Dépôt créé en mars 2026 ; la version 0.46.0 est sortie le 21 décembre 2026, et la dernière correction de code sur la branche principale date du 22 décembre 2026 (dernière mise à jour en amont, sans avertissement d\'obsolescence).
+- Ce qui n\'a pas pu être vérifié
+- Installez l\'application de bureau depuis la page des versions GitHub ou via Homebrew : DMG pour les Mac Apple Silicon, fichier d\'installation ou ZIP pour Windows ; Linux dispose d\'un programme en ligne de commande précompilé.
+- La page de confidentialité du développeur (datée du 23 mars 2026) indique l\'absence de télémétrie, de rapports de plantage et de compte, tandis que sa page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels. Le README et les notes de la vers
+- Il est développé en public sur [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ; le dépôt le présente comme une alternative local-first aux services de notes hébergés comme Granola et Otter, que Claude Code, Codex, Cursor et tout client MCP peuvent interroger. Le dépôt a été
+- La version v0.46.0 propose un DMG pour les Mac Apple Silicon, un EXE d\'installation, un ZIP portable et un EXE brut pour l\'application de bureau Windows, un ZIP en ligne de commande pour Windows, un programme en ligne de commande pour Linux et une extension pour Claude Desktop. Le README documente
+- EXE d\'installation ou ZIP
+- Téléchargez depuis la [page des versions GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum n\'a pas exécuté les installateurs. Selon le guide d\'installation, le cask Mac et le flux de mise à jour sont notariés, mais l\'installateur Windows est actuellement sans signature
+- x64 ; EXE d\'installation ou ZIP
+- Le programme Linux précompilé exige glibc 2.36 ou plus récent, ainsi que les bibliothèques ALSA et PipeWire ; le README cite Debian 12 et Ubuntu 24.04 ou une distribution compatible. Selon le guide d\'installation, les binaires macOS activent Metal, tandis que les builds CUDA, ROCm et Vulkan sont fa
+- Dictée : maintenez une touche et parlez ; sur Mac le texte est saisi au curseur, sous Windows et Linux il va dans le presse-papiers, et chaque dictée est aussi enregistrée en fichier Markdown. Selon le site, des règles sur votre appareil gèrent les autocorrections et les commandes vocales. Selon le 
+- Appels en direct : les notes de la version 0.46.0 décrivent l\'étiquetage des locuteurs pendant la transcription en direct, et celles de la série 0.41.x décrivent un Live Meeting Doc.
+- Voice Live : le README et les notes de la version 0.36.0 décrivent une fonction macOS expérimentale et optionnelle, désactivée par défaut, qui demande un consentement au premier lancement et votre propre clé d\'API Gemini.
+- Si vous connectez un assistant cloud ou un outil de résumé, le contexte que vous autorisez lui est envoyé selon les conditions de ce fournisseur ; selon le développeur, un modèle local ou l\'absence de résumés garde le flux sur votre appareil. Les fichiers copiés dans un dossier synchronisé suivent 
+- Les utilisateurs de Mac Apple Silicon et de Windows qui veulent une seule application pour l\'enregistrement de réunions et la dictée, sans offre payante selon son README.
+- Ce qui n\'a pas pu être vérifié
+- Ne convient pas : ceux qui ont besoin dès aujourd\'hui d\'un installateur Windows signé ; selon le guide d\'installation, il est actuellement sans signature.
+- Non vérifié : la quantité de mémoire dont un modèle vocal donné a besoin.
+- Selon le site, la dictée est saisie au curseur sur Mac et copiée dans le presse-papiers sous Windows et Linux. Selon le guide d\'installation, le raccourci de dictée natif reste pour l\'instant réservé à macOS. La version propose un installateur de bureau pour Windows et un ZIP ; sous Linux, la vers
+- Où se trouve le code source de Minutes, et à quelle fréquence est-il mis à jour ?
+- Selon le [dépôt GitHub](https://github.com/silverstein/minutes), le code source est public sous licence MIT. GitHub liste 25 versions entre la 0.34.0 du 17 novembre 2026 et la 0.46.0 du 21 décembre 2026, avec des commits sur la branche principale jusqu\'au 23 décembre 2026. À ce rythme, les fonction
+- Selon son README, Minutes est gratuit et sous licence MIT, sans offre payante pour quoi que ce soit dans le dépôt. Un assistant cloud connecté est facturé par son propre fournisseur selon ses conditions. PromptQuorum n\'a lu pour cela que le README et la licence du dépôt.
+- Selon le guide d\'installation, l\'application de bureau est un DMG Apple Silicon sous macOS et un EXE d\'installation ou un ZIP portable sous Windows. Les Mac Intel compilent depuis le code source, et la version Linux précompilée est un binaire en ligne de commande sans application de bureau. Promp
+- Le README et le guide d\'installation ne publient pas de configuration minimale en mémoire ou en GPU, et le modèle vocal choisi change la charge sur votre ordinateur. Les documents citent macOS 15 pour l\'application de bureau, glibc 2.36 ou plus récent pour le binaire Linux précompilé et Node.js 22
+- Minutes transcrit-il le japonais, le coréen ou l\'allemand ?
+- Selon le guide d\'installation, `minutes record --language` accepte un code de langue ISO 639-1 (ja pour le japonais, ko pour le coréen, de pour l\'allemand), et le moteur Parakeet est décrit comme un modèle multilingue plus récent pour l\'anglais, le français, l\'espagnol et d\'autres langues europ
+- Minutes figure-t-il dans le répertoire de connecteurs de Claude ?
+- Selon la [fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory), lue le 23 décembre 2026, un plugin nommé « Minutes Conversation Memory » existe, listé en mars 2026. La fiche indique que le moteur Minutes doit être installé localement et que l\'ex
+- Sur le papier, il couvre beaucoup et il est développé activement : GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026, et la branche principale a reçu des commits jusqu\'au 23 décembre 2026. Selon le développeur, la transcription et le stockage restent sur votre ordinateur, et le s
+- Les compromis sont tout aussi réels : le dépôt n\'a que quelques mois, PromptQuorum n\'a pas trouvé d\'adresse d\'entreprise, de mentions légales ni de page de conditions, il n\'existe pas d\'application de bureau précompilée pour les Mac Intel, Linux se limite à la ligne de commande, le guide d\'in
+- [Site de Minutes](https://useminutes.app) — fonctions, plateformes et liens, lu le 23 décembre 2026.
+- [Page de confidentialité](https://useminutes.app/privacy) — déclarations du développeur sur les données (datées du 23 mars 2026), lu le 23 décembre 2026.
+- [Page de sécurité](https://useminutes.app/security) — ce qui reste sur l\'appareil et ce qui touche le réseau, lu le 23 décembre 2026.
+- [Page pour agents](https://useminutes.app/for-agents) — configuration MCP et clients pris en charge, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/silverstein/minutes) — licence, date de création et derniers commits, lu le 23 décembre 2026.
+- [README](https://github.com/silverstein/minutes#readme) — fonctions, installation et résumé de confidentialité, lu le 23 décembre 2026.
+- [Guide d\'installation](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquets par plateforme et prérequis, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/silverstein/minutes/releases) — dates de version, paquets et notes de la 0.46.0, lu le 23 décembre 2026.
+- [Guide des fonctions](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictée et fonctions en direct, lu le 23 décembre 2026.
+- [Fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory) — fiche du plugin Minutes Conversation Memory, lu le 23 décembre 2026.
+- Minutes 0.46.0 es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado, y guarda cada uno como un archivo Markdown. Según su README, no tiene un nivel de pago y la grabación, la transcripción y el almacenamiento se ejecutan en tu propio ordenador; un asistente en 
+- **Minutes es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado en Markdown para clientes MCP.** Según su README (leído el 23 de diciembre de 2026), todo se ejecuta en tu ordenador, sin nivel de pago. PromptQuorum no la ha probado.
+- Licencia MIT y, según su README, sin nivel de pago; aplicación de escritorio para Mac con Apple Silicon y Windows y versión de línea de comandos para Linux; GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026.
+- Repositorio creado en marzo de 2026; la versión 0.46.0 salió el 21 de diciembre de 2026 y la última corrección de código en la rama principal es del 22 de diciembre de 2026 (última actualización del proyecto, sin aviso de abandono).
+- Lo que no se pudo verificar
+- Instala la aplicación de escritorio desde la página de versiones de GitHub o con Homebrew: DMG para Mac con Apple Silicon, archivo de instalación o ZIP para Windows; Linux tiene un programa de línea de comandos ya compilado.
+- La página de privacidad del desarrollador (con fecha del 23 de marzo de 2026) dice que no hay telemetría, informes de fallos ni cuenta, mientras que su página de seguridad añade que la instalación y las actualizaciones pueden descargar modelos y software. El README y las notas de la versión 0.36.0 d
+- Se desarrolla en abierto en [github.com/silverstein/minutes](https://github.com/silverstein/minutes); el repositorio lo describe como una alternativa local-first a servicios de notas alojados como Granola y Otter, que Claude Code, Codex, Cursor y cualquier cliente MCP pueden consultar. El repositori
+- La versión v0.46.0 incluye un DMG para Mac con Apple Silicon, un EXE de instalación, un ZIP portátil y un EXE sin empaquetar para la aplicación de escritorio de Windows, un ZIP de línea de comandos para Windows, un programa de línea de comandos para Linux y una extensión para Claude Desktop. El READ
+- Descarga desde la [página de versiones de GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum no ejecutó los instaladores. Según la guía de instalación, el cask de Mac y el canal de actualizaciones están notarizados, pero el instalador de Windows está por ahora sin firmar; 
+- x64; EXE de instalación o ZIP
+- El programa de Linux ya compilado necesita glibc 2.36 o superior y las bibliotecas ALSA y PipeWire; el README menciona Debian 12 y Ubuntu 24.04 o una distribución compatible. Según la guía de instalación, los binarios de macOS activan Metal, mientras que las compilaciones con CUDA, ROCm y Vulkan son
+- Dictado: mantén pulsada una tecla y habla; en Mac el texto se escribe en el cursor, en Windows y Linux va al portapapeles, y cada dictado se guarda también como archivo Markdown. Según el sitio web, unas reglas en tu dispositivo gestionan las autocorrecciones y los comandos de voz. Según la guía de 
+- Llamadas en directo: las notas de la versión 0.46.0 describen el etiquetado de hablantes durante la transcripción en directo, y las de la serie 0.41.x describen un Live Meeting Doc.
+- Voice Live: el README y las notas de la versión 0.36.0 describen una función experimental y opcional de macOS, desactivada de forma predeterminada, que exige un consentimiento en el primer arranque y tu propia clave de API de Gemini.
+- Si conectas un asistente en la nube o una herramienta de resúmenes, el contexto que autorizas se envía a ese proveedor según sus condiciones; según el desarrollador, un modelo local o prescindir de los resúmenes mantiene el flujo en tu dispositivo. Los archivos que copias a una carpeta sincronizada 
+- Usuarios de Mac con Apple Silicon y de Windows que quieren una sola aplicación para grabar reuniones y dictar, sin nivel de pago según su README.
+- Lo que no se pudo verificar
+- No encaja: quien necesite hoy un instalador de Windows firmado; según la guía de instalación, por ahora está sin firmar.
+- Sin verificar: cuánta memoria necesita un modelo de voz concreto.
+- Según el sitio web, el dictado se escribe en el cursor en Mac y se copia al portapapeles en Windows y Linux. Según la guía de instalación, el atajo de dictado nativo sigue siendo solo para macOS por ahora. La versión incluye un instalador de escritorio para Windows y un ZIP; en Linux, la versión ya 
+- ¿Dónde está el código fuente de Minutes y con qué frecuencia se actualiza?
+- Según el [repositorio de GitHub](https://github.com/silverstein/minutes), el código fuente es público con licencia MIT. GitHub lista 25 versiones entre la 0.34.0 del 17 de noviembre de 2026 y la 0.46.0 del 21 de diciembre de 2026, con commits en la rama principal hasta el 23 de diciembre de 2026. Co
+- Según su README, Minutes es gratuito y tiene licencia MIT, sin nivel de pago para nada del repositorio. Un asistente en la nube que conectes lo factura su propio proveedor según sus condiciones. PromptQuorum solo leyó para esto el README y la licencia del repositorio.
+- Según la guía de instalación, la aplicación de escritorio es un DMG para Apple Silicon en macOS y un EXE de instalación o un ZIP portátil en Windows. Los Mac con Intel compilan desde el código fuente, y la versión de Linux ya compilada es un binario de línea de comandos sin aplicación de escritorio.
+- El README y la guía de instalación no publican requisitos mínimos de memoria o de GPU, y el modelo de voz que elijas cambia la carga en tu ordenador. Los documentos mencionan macOS 15 para la aplicación de escritorio, glibc 2.36 o superior para el binario de Linux ya compilado y Node.js 22 como vers
+- ¿Minutes transcribe japonés, coreano o alemán?
+- Según la guía de instalación, `minutes record --language` acepta un código de idioma ISO 639-1 (ja para japonés, ko para coreano, de para alemán), y el motor Parakeet se describe como un modelo multilingüe más reciente para inglés, francés, español y otros idiomas europeos. Los documentos que leyó P
+- ¿Está Minutes en el directorio de conectores de Claude?
+- Según la [ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory), leída el 23 de diciembre de 2026, existe un plugin llamado «Minutes Conversation Memory», listado en marzo de 2026. La ficha dice que el motor de Minutes debe instalarse en local y que 
+- Sobre el papel cubre mucho y se desarrolla de forma activa: GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026, y la rama principal tuvo commits hasta el 23 de diciembre de 2026. Según el desarrollador, la transcripción y el almacenamiento se quedan en tu ordenador, y el
+- Las contrapartidas también son reales: el repositorio tiene solo unos meses, PromptQuorum no encontró dirección de empresa, aviso legal ni página de términos, no hay aplicación de escritorio ya compilada para Mac con Intel, Linux es solo línea de comandos, la guía de instalación indica que el instal
+- [Sitio web de Minutes](https://useminutes.app) — funciones, plataformas y enlaces, leído el 23 de diciembre de 2026.
+- [Página de privacidad](https://useminutes.app/privacy) — declaraciones del desarrollador sobre los datos (con fecha del 23 de marzo de 2026), leído el 23 de diciembre de 2026.
+- [Página de seguridad](https://useminutes.app/security) — qué se queda en el dispositivo y qué toca la red, leído el 23 de diciembre de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuración de MCP y clientes compatibles, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/silverstein/minutes) — licencia, fecha de creación y últimos commits, leído el 23 de diciembre de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funciones, instalación y resumen de privacidad, leído el 23 de diciembre de 2026.
+- [Guía de instalación](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquetes por plataforma y requisitos, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/silverstein/minutes/releases) — fechas de versión, paquetes y notas de la 0.46.0, leído el 23 de diciembre de 2026.
+- [Guía de funciones](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictado y funciones en directo, leído el 23 de diciembre de 2026.
+- [Ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory) — ficha del plugin Minutes Conversation Memory, leído el 23 de diciembre de 2026.
+- O Minutes 0.46.0 é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado, e guarda cada um como um arquivo Markdown. Segundo o README, ele não tem plano pago e a gravação, a transcrição e o armazenamento rodam no seu próprio computador; um assistente na nuvem que você 
+- **O Minutes é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado em arquivos Markdown para clientes MCP.** Segundo o README (lido em 23 de dezembro de 2026), tudo roda no seu computador, sem plano pago. A PromptQuorum não o testou.
+- Licença MIT e, segundo o README, sem plano pago; aplicativo de desktop para Macs com Apple Silicon e Windows e versão de linha de comando para Linux; o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026.
+- Repositório criado em março de 2026; a versão 0.46.0 saiu em 21 de dezembro de 2026 e a última correção de código no ramo principal é de 22 de dezembro de 2026 (última atualização do projeto, sem aviso de abandono).
+- O que não pôde ser verificado
+- Instale o aplicativo de desktop pela página de versões do GitHub ou pelo Homebrew: DMG para Macs com Apple Silicon, arquivo de instalação ou ZIP para Windows; o Linux tem um programa de linha de comando já compilado.
+- A página de privacidade do desenvolvedor (datada de 23 de março de 2026) diz que o app não tem telemetria, relatórios de falhas ou conta, enquanto a página de segurança acrescenta que a instalação e as atualizações podem baixar modelos e software. O README e as notas da versão 0.36.0 descrevem ainda
+- Ele é desenvolvido abertamente em [github.com/silverstein/minutes](https://github.com/silverstein/minutes); o repositório o descreve como uma alternativa local-first a serviços de notas hospedados como Granola e Otter, que Claude Code, Codex, Cursor e qualquer cliente MCP podem consultar. O repositó
+- A versão v0.46.0 traz um DMG para Macs com Apple Silicon, um EXE de instalação, um ZIP portátil e um EXE avulso para o aplicativo de desktop do Windows, um ZIP de linha de comando para Windows, um programa de linha de comando para Linux e uma extensão para o Claude Desktop. O README também documenta
+- Baixe pela [página de versões do GitHub](https://github.com/silverstein/minutes/releases/latest). A PromptQuorum não executou os instaladores. Segundo o guia de instalação, o cask do Mac e o canal de atualizações são notarizados, mas o instalador do Windows está atualmente sem assinatura; ele recome
+- x64; EXE de instalação ou ZIP
+- O programa de Linux já compilado exige glibc 2.36 ou mais recente e as bibliotecas ALSA e PipeWire; o README cita Debian 12 e Ubuntu 24.04 ou uma distribuição compatível. Segundo o guia de instalação, os binários do macOS ativam o Metal, enquanto as versões com CUDA, ROCm e Vulkan são opcionais e ex
+- Ditado: segure uma tecla e fale; no Mac o texto é digitado no cursor, no Windows e no Linux ele vai para a área de transferência, e cada ditado também é salvo como arquivo Markdown. Segundo o site, regras no seu dispositivo tratam autocorreções e comandos de voz. Segundo o guia de instalação, o atal
+- Chamadas ao vivo: as notas da versão 0.46.0 descrevem a identificação de falantes durante a transcrição ao vivo, e as da série 0.41.x descrevem um Live Meeting Doc.
+- Voice Live: o README e as notas da versão 0.36.0 descrevem uma função experimental e opcional do macOS, desativada por padrão, que exige um consentimento na primeira execução e a sua própria chave de API do Gemini.
+- Se você conectar um assistente na nuvem ou uma ferramenta de resumo, o contexto que você autoriza é enviado a esse provedor conforme os termos dele; segundo o desenvolvedor, um modelo local ou dispensar os resumos mantém o fluxo no seu dispositivo. Arquivos copiados para uma pasta sincronizada segue
+- Usuários de Mac com Apple Silicon e de Windows que querem um único aplicativo para gravar reuniões e ditar, sem plano pago segundo o README.
+- O que não pôde ser verificado
+- Não serve: quem precisa hoje de um instalador do Windows assinado; segundo o guia de instalação, ele está atualmente sem assinatura.
+- Não verificado: quanta memória um modelo de voz específico exige.
+- Segundo o site, o ditado é digitado no cursor no Mac e copiado para a área de transferência no Windows e no Linux. Segundo o guia de instalação, o atalho nativo de ditado continua exclusivo do macOS por enquanto. A versão traz um instalador de desktop para Windows e um ZIP; no Linux, a versão já com
+- Onde fica o código-fonte do Minutes e com que frequência ele é atualizado?
+- Segundo o [repositório do GitHub](https://github.com/silverstein/minutes), o código-fonte é público sob a licença MIT. O GitHub lista 25 versões entre a 0.34.0 de 17 de novembro de 2026 e a 0.46.0 de 21 de dezembro de 2026, com commits no ramo principal até 23 de dezembro de 2026. Com versões tão fr
+- Segundo o README, o Minutes é gratuito e tem licença MIT, sem plano pago para qualquer parte do repositório. Um assistente na nuvem conectado é cobrado pelo próprio provedor, conforme os termos dele. A PromptQuorum leu, para isso, apenas o README e a licença do repositório.
+- Segundo o guia de instalação, o aplicativo de desktop é um DMG para Apple Silicon no macOS e um EXE de instalação ou um ZIP portátil no Windows. Os Macs com Intel compilam a partir do código-fonte, e a versão de Linux já compilada é um binário de linha de comando sem aplicativo de desktop. A PromptQ
+- O README e o guia de instalação não publicam requisito mínimo de memória ou de GPU, e o modelo de voz escolhido muda a carga no seu computador. Os documentos citam o macOS 15 para o aplicativo de desktop, glibc 2.36 ou mais recente para o binário de Linux já compilado e Node.js 22 como versão recome
+- O Minutes transcreve japonês, coreano ou alemão?
+- Segundo o guia de instalação, `minutes record --language` aceita um código de idioma ISO 639-1 (ja para japonês, ko para coreano, de para alemão), e o mecanismo Parakeet é descrito como um modelo multilíngue mais recente para inglês, francês, espanhol e outros idiomas europeus. Os documentos lidos p
+- O Minutes está no diretório de conectores do Claude?
+- Segundo a [página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory), lida em 23 de dezembro de 2026, existe um plugin chamado “Minutes Conversation Memory”, listado em março de 2026. A página diz que o mecanismo do Minutes precisa ser instalado localmente 
+- No papel, ele cobre muita coisa e é desenvolvido ativamente: o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026, e o ramo principal teve commits até 23 de dezembro de 2026. Segundo o desenvolvedor, a transcrição e o armazenamento ficam no seu computador, e o site mostra exemplos
+- As contrapartidas também são reais: o repositório tem apenas alguns meses, a PromptQuorum não encontrou endereço de empresa, aviso legal ou página de termos, não há aplicativo de desktop já compilado para Macs com Intel, o Linux só tem linha de comando, o guia de instalação indica que o instalador d
+- [Site do Minutes](https://useminutes.app) — funções, plataformas e links, lido em 23 de dezembro de 2026.
+- [Página de privacidade](https://useminutes.app/privacy) — declarações do desenvolvedor sobre os dados (datadas de 23 de março de 2026), lido em 23 de dezembro de 2026.
+- [Página de segurança](https://useminutes.app/security) — o que fica no dispositivo e o que toca a rede, lido em 23 de dezembro de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuração do MCP e clientes compatíveis, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/silverstein/minutes) — licença, data de criação e últimos commits, lido em 23 de dezembro de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funções, instalação e resumo de privacidade, lido em 23 de dezembro de 2026.
+- [Guia de instalação](https://github.com/silverstein/minutes/blob/main/docs/install.md) — pacotes por plataforma e requisitos, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/silverstein/minutes/releases) — datas de versão, pacotes e notas da 0.46.0, lido em 23 de dezembro de 2026.
+- [Guia de funções](https://github.com/silverstein/minutes/blob/main/docs/features.md) — ditado e funções ao vivo, lido em 23 de dezembro de 2026.
+- [Página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — página do plugin Minutes Conversation Memory, lido em 23 de dezembro de 2026.
+- Minutes 0.46.0は、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存する、MITライセンスのアプリです。READMEによると、有料プランはなく、録音・文字起こし・保存は自分のパソコン上で行われます。接続するクラウドアシスタントには独自のサインインまたはキーが必要です。Claude Code、Codex、Cursorなどの任意のMCPクライアントがそのファイルを検索し、回答の元になったファイルを示せます。このレビューは公式サイトと、インストールガイドやリリースノートを含むGitHubリポジトリに基づき、2026年12月23日に読み取った内容
+- **Minutesは、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存するMITライセンスのアプリで、MCPクライアントがそのファイルを検索できます。** READMEによると（2026年12月23日に読み取った）、録音・文字起こし・保存はお使いのパソコン上で動き、有料プランはありません。PromptQuorumは検証していません。
+- MITライセンスで、READMEによると有料プランはありません。Apple SiliconのMacとWindows向けのデスクトップアプリ、Linux向けのコマンドライン版があり、GitHubには2026年11月17日から12月21日の間に25回のリリースが載っています。
+- リポジトリは2026年3月に作成され、バージョン0.46.0は2026年12月21日にリリースされました。メインブランチの最新のコード修正は2026年12月22日付です（最後の上流更新。放置警告なし）。
+- デスクトップアプリはGitHubのリリースページかHomebrewから入れます。Apple SiliconのMacはDMG、Windowsはセットアップファイルまたはzip、Linuxはビルド済みのコマンドライン版です。
+- 開発元のプライバシーページ（2026年3月23日付）は、テレメトリー、クラッシュレポート、アカウントがないと述べています。一方セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があると補足しています。READMEとバージョン0.36.0のリリースノートは、自分のGemini APIキーを使うmacOS向けのオプション機能Voice Liveも説明していますが、プライバシーページには記載がありません。PromptQuorumはネットワーク通信を調べていないため、開発元の記述以上にこれらの主張は確認できません。
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)で公開開発されており、リポジトリはGranolaやOtterのようなホスト型メモサービスに対するローカル優先の代替で、Claude Code、Codex、Cursor、任意のMCPクライアントが問い合わせられる、と説明しています。リポジトリは2026年3月に作成されました。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチには12月22日にコード修正がありました。最後の上
+- v0.46.0のリリースには、Apple Silicon向けMacのDMG、Windowsデスクトップアプリ用のセットアップEXE・ポータブルzip・単体EXE、Windows用コマンドラインzip、Linux用コマンドラインバイナリ、Claude Desktop用拡張機能が並んでいます。READMEはHomebrewとCargoでのインストールも説明しており、インストールガイドによると、Homebrewのcaskと更新フィードはApple Silicon版に対応し、IntelのMacはソースからビルドします。
+- ダウンロードは[GitHubのリリースページ](https://github.com/silverstein/minutes/releases/latest)から行います。PromptQuorumはインストーラーを実行していません。インストールガイドはMacのcaskと更新フィードを公証済みとしていますが、Windows用インストーラーは現在署名されておらず、単体EXEよりインストーラーかZIPを使うよう勧めています。公式サイトの[利用規約](https://useminutes.app/terms)、[概要](https://useminutes.app/about)、[運営者情報](htt
+- ビルド済みのLinuxバイナリにはglibc 2.36以降とALSA、PipeWireのライブラリが必要です。READMEはDebian 12、Ubuntu 24.04、または互換のディストリビューションを挙げています。インストールガイドによると、macOSのリリースバイナリはMetalを有効にしており、CUDA、ROCm、Vulkanのビルドは任意で実験的です。デスクトップアプリについてインストールガイドが挙げているのはmacOS 15です。
+- 音声入力：キーを押し続けて話します。Macではカーソル位置に入力され、WindowsとLinuxではクリップボードに入り、すべての音声入力はMarkdownファイルとしても保存されます。公式サイトによると、言い直しや音声コマンドは端末上のルールで処理されます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。
+- ライブ通話：0.46.0のリリースノートは、ライブ文字起こし中の話者ラベル付けを説明し、0.41.xのノートはLive Meeting Docを説明しています。
+- Voice Live：READMEと0.36.0のノートは、初回起動時の同意と自分のGemini APIキーが必要で、既定ではオフになっている実験的なmacOSのオプション機能を説明しています。
+- クラウドのアシスタントや要約ツールを接続すると、許可した文脈がそのプロバイダーの規約のもとで送られます。開発元によると、ローカルモデルを使うか要約を使わなければ、処理は端末内にとどまります。同期フォルダにコピーしたファイルは、そのサービスの設定に従います。READMEと0.36.0のノートが説明するVoice Liveはオプション機能で、自分で用意したGemini APIキーを使います。Googleに何が送られるかは、PromptQuorumは調べていません。
+- Apple SiliconのMacやWindowsで、会議の録音と音声入力を1つのアプリで済ませたい人（READMEによると有料プランはありません）。
+- 向かない人：今すぐコード署名済みのWindows用インストーラーが必要な人。インストールガイドによると、現在は署名されていません。
+- 未確認：特定の音声モデルがどれだけメモリを必要とするか。
+- 公式サイトによると、音声入力はMacではカーソル位置に入力され、WindowsとLinuxではクリップボードにコピーされます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。リリースにはWindows用のデスクトップインストーラーとZIPがあり、Linux向けのビルド済みリリースはコマンドラインツールです。
+- Minutesのソースコードはどこにあり、どのくらいの頻度で更新されますか？
+- [GitHubリポジトリ](https://github.com/silverstein/minutes)によると、ソースコードはMITライセンスで公開されています。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチへのコミットは2026年12月23日まであります。リリースがこれだけ頻繁なため、ここで説明した機能はすでに変わっている可能性があります。
+- READMEによると、Minutesは無料でMITライセンスであり、リポジトリ内のものに有料プランはありません。接続するクラウドアシスタントは、そのプロバイダーが自社の規約に基づいて課金します。PromptQuorumが確認したのはREADMEとリポジトリのライセンスのみです。
+- インストールガイドによると、デスクトップアプリはmacOS向けのApple Silicon用DMGと、Windows向けのセットアップEXEまたはポータブルZIPです。Intel Macはソースからビルドし、Linuxのビルド済みリリースはデスクトップアプリのないコマンドラインのバイナリです。PromptQuorumはインストーラーを実行していません。
+- READMEとインストールガイドには、メモリやGPUの最小要件は載っておらず、選ぶ音声モデルによってパソコンの負荷は変わります。記載があるのは、デスクトップアプリ向けのmacOS 15、ビルド済みLinuxバイナリ向けのglibc 2.36以降、MCPサーバー向けの推奨Node.js 22です。PromptQuorumはメモリ使用量を測定していません。
+- Minutesは日本語、韓国語、ドイツ語を文字起こしできますか？
+- インストールガイドによると、`minutes record --language`にはISO 639-1の言語コードを指定できます（日本語はja、韓国語はko、ドイツ語はde）。Parakeetエンジンは、英語、フランス語、スペイン語などヨーロッパ言語に対応する新しい多言語モデルとされています。PromptQuorumが読んだ文書には日本語、韓国語、ドイツ語の精度は載っておらず、PromptQuorumは言語ごとの検証を行っていません。
+- MinutesはClaudeのコネクタディレクトリに載っていますか？
+- [Claudeのマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory)（2026年12月23日に読み取った）によると、「Minutes Conversation Memory」というプラグインが2026年3月に掲載されています。掲載ページは、Minutesのエンジンをローカルにインストールする必要があり、拡張機能は通常、初回起動時にそれをダウンロードすると述べ、信頼できる開発者のプラグインだけを使うようAnthropicの注意書きも表示しています。PromptQuorumはこ
+- 机上では守備範囲が広く、開発も活発です。GitHubには2026年11月17日から12月21日の間に25回のリリースが載っており、メインブランチには12月23日にもコミットがありました。開発元によると文字起こしと保存はパソコン上にとどまり、公式サイトには、接続したアシスタントが元のファイルを示す回答の例があります。
+- トレードオフもあります。リポジトリはまだ数か月しか経っておらず、会社の住所、運営者情報（インプリント）のページ、利用規約ページは見つかりませんでした。Intel Mac向けのビルド済みデスクトップアプリはなく、Linuxはコマンドラインのみで、インストールガイドによるとWindows用インストーラーは署名されていません。リリースの間隔が短く、ここで説明した内容はすでに古くなっている可能性があります。PromptQuorumは何も検証していません。頼る前に、関係者全員の同意を得たうえで、いくつかの録音で試してください。
+- [Minutes公式サイト](https://useminutes.app) — 機能、対応プラットフォーム、リンク。2026年12月23日に読み取った。
+- [プライバシーページ](https://useminutes.app/privacy) — データに関する開発元の記述（2026年3月23日付）。2026年12月23日に読み取った。
+- [セキュリティページ](https://useminutes.app/security) — 端末内にとどまるものとネットワークに触れるもの。2026年12月23日に読み取った。
+- [エージェント向けページ](https://useminutes.app/for-agents) — MCPの設定と対応クライアント。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/silverstein/minutes) — ライセンス、作成日、最新のコミット。2026年12月23日に読み取った。
+- [README](https://github.com/silverstein/minutes#readme) — 機能、インストール、プライバシーの要約。2026年12月23日に読み取った。
+- [インストールガイド](https://github.com/silverstein/minutes/blob/main/docs/install.md) — プラットフォーム別パッケージと要件。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/silverstein/minutes/releases) — リリース日、パッケージ、0.46.0のノート。2026年12月23日に読み取った。
+- [機能ガイド](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 音声入力とライブ機能。2026年12月23日に読み取った。
+- [Claudeマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memoryプラグインの掲載。2026年12月23日に読み取った。
+- Minutes 0.46.0 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，并把每一条保存为 Markdown 文件。根据其 README，它没有付费层级，录音、转写和存储都在你自己的电脑上进行；你连接的云端助手有各自的登录或密钥。Claude Code、Codex、Cursor 或任何其他 MCP 客户端都可以检索这些文件，并指出答案来自哪个文件。本解读基于官方网站以及 GitHub 仓库（含安装指南和版本说明），读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自试用这款应用。
+- **Minutes 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，保存为 Markdown 文件，供 MCP 客户端检索。** 根据其 README（读取于 2026 年 12 月 23 日），录音、转写和存储都在你的电脑上进行，没有付费层级。PromptQuorum 没有试用过它。
+- 采用 MIT 许可证，根据其 README 没有付费层级；提供面向 Apple Silicon Mac 和 Windows 的桌面应用以及面向 Linux 的命令行版本；GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本。
+- 仓库创建于 2026 年 3 月；0.46.0 版本发布于 2026 年 12 月 21 日，主分支最近一次代码修复的日期是 2026 年 12 月 22 日（最近一次上游更新，无停更警告）。
+- 从 GitHub 发布页或通过 Homebrew 安装桌面应用：Apple Silicon Mac 用 DMG，Windows 用安装程序或 ZIP；Linux 提供预编译的命令行程序。
+- 开发者的隐私页面（日期为 2026 年 3 月 23 日）称没有遥测、崩溃报告和账号，而其安全页面补充说，安装设置和更新可能会下载模型和软件。README 和 0.36.0 版本说明还描述了 macOS 上可选的 Voice Live 功能，需要你自己的 Gemini API 密钥；隐私页面没有提到它。PromptQuorum 没有检查网络流量，除开发者所写之外，无法确认这些说法。
+- 它在 [github.com/silverstein/minutes](https://github.com/silverstein/minutes) 上公开开发，仓库把它描述为 Granola、Otter 等托管式笔记服务的本地优先替代品，Claude Code、Codex、Cursor 和任何 MCP 客户端都可以查询它。仓库创建于 2026 年 3 月。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支在 2026 年 12 月 22 日有一次代码修复，因此最近一次上游更新是 2026 年 12 月 2
+- v0.46.0 版本提供面向 Apple Silicon Mac 的 DMG、面向 Windows 桌面应用的安装 EXE、便携 ZIP 和裸 EXE、Windows 命令行 ZIP、Linux 命令行程序以及 Claude Desktop 扩展。README 还介绍了 Homebrew 和 Cargo 安装方式，安装指南说明 Homebrew cask 和更新源对应 Apple Silicon 版本，Intel Mac 需要从源码构建。
+- 请从 [GitHub 发布页](https://github.com/silverstein/minutes/releases/latest)下载。PromptQuorum 没有运行这些安装程序；安装指南称 Mac 的 cask 和更新源已通过公证，但 Windows 安装程序目前未签名，并建议使用安装程序或 ZIP，而不是裸 EXE。官网上的[条款](https://useminutes.app/terms)、[关于](https://useminutes.app/about)、[运营者信息](https://useminutes.app/imprint)和[联系](https://usem
+- 预编译的 Linux 程序需要 glibc 2.36 或更新版本，以及 ALSA 和 PipeWire 库；README 提到 Debian 12 和 Ubuntu 24.04 或兼容的发行版。据安装指南，macOS 发布版二进制启用了 Metal，而 CUDA、ROCm 和 Vulkan 构建是可选的实验性功能。安装指南为桌面应用提到的版本是 macOS 15。
+- 听写：按住按键说话；Mac 上文字输入到光标处，Windows 和 Linux 上则进入剪贴板，每次听写还会另存为 Markdown 文件。据官网所述，自我纠正和语音指令由你设备上的规则处理。据安装指南，原生听写快捷键目前仍仅限 macOS。
+- 实时通话：0.46.0 的版本说明介绍了实时转写中的说话人标注，0.41.x 的版本说明则介绍了 Live Meeting Doc。
+- Voice Live：README 和 0.36.0 的版本说明描述了一项实验性、可选的 macOS 功能，默认关闭，需要在首次运行时同意隐私提示，并使用你自己的 Gemini API 密钥。
+- 如果你连接云端助手或摘要工具，你授权的上下文会按该服务商的条款发送给它；据开发者称，使用本地模型或不生成摘要，可让整个流程留在你的设备上。复制到同步文件夹的文件遵循该同步服务的设置。README 和 0.36.0 版本说明中的 Voice Live 是可选功能，使用你自己提供的 Gemini API 密钥；PromptQuorum 没有检查它会向 Google 发送什么。
+- 想用一款应用同时完成会议录音和听写的 Apple Silicon Mac 与 Windows 用户（据其 README 没有付费层级）。
+- 不适合：现在就需要带代码签名的 Windows 安装程序的人；据安装指南，该安装程序目前未签名。
+- 据官网所述，听写内容在 Mac 上输入到光标处，在 Windows 和 Linux 上复制到剪贴板。据安装指南，原生听写快捷键目前仍仅限 macOS。发布版提供 Windows 桌面安装程序和 ZIP；在 Linux 上，预编译版本是命令行工具。
+- 据 [GitHub 仓库](https://github.com/silverstein/minutes)，源代码以 MIT 许可证公开。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支提交持续到 2026 年 12 月 23 日。版本发布如此频繁，这里描述的功能可能已经变化。
+- 据 README，Minutes 免费并采用 MIT 许可证，仓库中的内容没有付费层级。你接入的云端助手由其自身的提供方按其条款计费。PromptQuorum 仅阅读了 README 和仓库许可证。
+- 据安装指南，桌面应用在 macOS 上是 Apple Silicon 版 DMG，在 Windows 上是安装程序 EXE 或便携 ZIP。Intel Mac 需从源码构建，Linux 上的预编译版本是没有桌面应用的命令行二进制文件。PromptQuorum 没有运行这些安装程序。
+- README 和安装指南没有公布内存或 GPU 的最低要求，所选语音模型会改变电脑的负载。文档提到的有：桌面应用需要 macOS 15，预编译 Linux 二进制文件需要 glibc 2.36 或更新版本，MCP 服务器推荐使用 Node.js 22。PromptQuorum 没有测量内存占用。
+- 据安装指南，`minutes record --language` 接受 ISO 639-1 语言代码（日语为 ja，韩语为 ko，德语为 de），Parakeet 引擎被描述为支持英语、法语、西班牙语及更多欧洲语言的较新多语言模型。PromptQuorum 读到的文档没有公布日语、韩语或德语的准确度，PromptQuorum 也没有测试任何语言。
+- Minutes 在 Claude 的连接器目录中吗？
+- 据 [Claude 市场的上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory)（读取于 2026 年 12 月 23 日），有一个名为“Minutes Conversation Memory”的插件，上架于 2026 年 3 月。页面称 Minutes 引擎需要在本地安装，扩展通常在首次运行时下载它，并附有 Anthropic 关于只使用可信开发者插件的提示。PromptQuorum 没有安装或测试该插件。
+- 从纸面上看它覆盖面很广，开发也很活跃：GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本，主分支在 12 月 23 日仍有提交。开发者称转写和存储都留在你的电脑上，官网也展示了已连接助手给出的、注明来源文件的回答。
+- 代价同样真实：仓库只有几个月历史，没有找到公司地址、运营者信息页面或条款页面，Intel Mac 没有预编译的桌面应用，Linux 仅有命令行版本，安装指南称 Windows 安装程序未签名，而且版本发布很快，这里的细节可能已经过时。PromptQuorum 没有测试过任何内容。在依赖它之前，请先在征得所有人同意的前提下，用几段录音试一试。
+- [Minutes 官网](https://useminutes.app) — 功能、平台和链接，读取于 2026 年 12 月 23 日。
+- [隐私页面](https://useminutes.app/privacy) — 开发者关于数据的说明（日期为 2026 年 3 月 23 日），读取于 2026 年 12 月 23 日。
+- [安全页面](https://useminutes.app/security) — 哪些内容留在设备上、哪些会接触网络，读取于 2026 年 12 月 23 日。
+- [面向智能体页面](https://useminutes.app/for-agents) — MCP 设置和支持的客户端，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/silverstein/minutes) — 许可证、创建日期和最近的提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/silverstein/minutes#readme) — 功能、安装和隐私摘要，读取于 2026 年 12 月 23 日。
+- [安装指南](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 各平台安装包和系统要求，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/silverstein/minutes/releases) — 发布日期、安装包和 0.46.0 的版本说明，读取于 2026 年 12 月 23 日。
+- [功能指南](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 听写和实时功能，读取于 2026 年 12 月 23 日。
+- [Claude 市场上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 插件的上架信息，读取于 2026 年 12 月 23 日。
+- Minutes 0.46.0은 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 하나씩 Markdown 파일로 보관하는 MIT 라이선스 앱입니다. README에 따르면 유료 등급이 없고 녹음, 전사, 저장은 사용자의 컴퓨터에서 이루어지며, 연결하는 클라우드 어시스턴트에는 자체 로그인이나 키가 필요합니다. Claude Code, Codex, Cursor 등 모든 MCP 클라이언트가 그 파일을 검색하고 답변의 출처 파일을 알려 줄 수 있습니다. 이 리뷰는 공식 웹사이트와 설치 가이드, 릴리스 노트가 있는 GitHub 저장소를 바탕으로 하며 
+- **Minutes는 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 Markdown 파일로 저장하는 MIT 라이선스 앱이며, MCP 클라이언트가 그 파일을 검색할 수 있습니다.** README에 따르면(2026년 12월 23일에 읽음) 녹음, 전사, 저장은 사용자의 컴퓨터에서 실행되고 유료 등급은 없습니다. PromptQuorum은 직접 검증하지 않았습니다.
+- MIT 라이선스이며 README에 따르면 유료 등급이 없습니다. Apple Silicon Mac과 Windows용 데스크톱 앱, Linux용 명령줄 버전이 있으며, GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있습니다.
+- 저장소는 2026년 3월에 만들어졌고, 0.46.0 버전은 2026년 12월 21일에 출시되었습니다. 메인 브랜치의 최신 코드 수정은 2026년 12월 22일자입니다(마지막 업스트림 업데이트, 방치 경고 없음).
+- 데스크톱 앱은 GitHub 릴리스 페이지나 Homebrew로 설치합니다. Apple Silicon Mac은 DMG, Windows는 설치 파일 또는 ZIP이며, Linux에는 빌드된 명령줄 바이너리가 있습니다.
+- 개발사의 개인정보 페이지(2026년 3월 23일자)는 원격 측정, 충돌 보고, 계정이 없다고 밝히지만, 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있다고 덧붙입니다. README와 0.36.0 릴리스 노트는 사용자의 Gemini API 키를 쓰는 macOS용 선택 기능 Voice Live도 설명하지만, 개인정보 페이지에는 언급이 없습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사가 쓴 내용 이상으로 이 주장들을 확인할 수 없습니다.
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)에서 공개 개발되며, 저장소는 Granola, Otter 같은 호스팅형 노트 서비스에 대한 로컬 우선 대안으로 소개하고, Claude Code, Codex, Cursor 및 모든 MCP 클라이언트가 조회할 수 있다고 설명합니다. 저장소는 2026년 3월에 만들어졌습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치에
+- v0.46.0 릴리스에는 Apple Silicon Mac용 DMG, Windows 데스크톱 앱용 설치 EXE·휴대용 ZIP·단독 EXE, Windows 명령줄 ZIP, Linux 명령줄 바이너리, Claude Desktop 확장이 올라와 있습니다. README는 Homebrew와 Cargo 설치도 안내하며, 설치 가이드에 따르면 Homebrew cask와 업데이트 피드는 Apple Silicon 빌드를 따르고 Intel Mac은 소스에서 빌드해야 합니다.
+- [GitHub 릴리스 페이지](https://github.com/silverstein/minutes/releases/latest)에서 내려받습니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다. 설치 가이드는 Mac cask와 업데이트 피드가 공증되었다고 하지만, Windows 설치 프로그램은 현재 서명되지 않았으며 단독 EXE보다 설치 프로그램이나 ZIP을 쓰라고 권합니다. 공식 사이트의 [이용약관](https://useminutes.app/terms), [소개](https://useminutes.app/about
+- 빌드된 Linux 바이너리에는 glibc 2.36 이상과 ALSA, PipeWire 라이브러리가 필요합니다. README는 Debian 12와 Ubuntu 24.04 또는 호환 배포판을 들고 있습니다. 설치 가이드에 따르면 macOS 릴리스 바이너리는 Metal을 켜 두며, CUDA, ROCm, Vulkan 빌드는 선택 사항이고 실험적입니다. 설치 가이드가 데스크톱 앱에 대해 언급하는 버전은 macOS 15입니다.
+- 받아쓰기: 키를 누른 채 말합니다. Mac에서는 커서 위치에 입력되고, Windows와 Linux에서는 클립보드로 들어가며, 모든 받아쓰기는 Markdown 파일로도 저장됩니다. 공식 사이트에 따르면 말 고침과 음성 명령은 기기의 규칙으로 처리됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다.
+- 실시간 통화: 0.46.0 릴리스 노트는 실시간 전사 중 화자 구분 표시를 설명하고, 0.41.x 노트는 Live Meeting Doc을 설명합니다.
+- Voice Live: README와 0.36.0 노트는 첫 실행 시 동의와 사용자의 Gemini API 키가 필요하며 기본적으로 꺼져 있는 실험적인 macOS 선택 기능을 설명합니다.
+- 클라우드 어시스턴트나 요약 도구를 연결하면 허용한 맥락이 해당 제공업체의 약관에 따라 전송됩니다. 개발사에 따르면 로컬 모델을 쓰거나 요약을 생략하면 작업이 기기 안에 머뭅니다. 동기화 폴더에 복사한 파일은 해당 서비스의 설정을 따릅니다. README와 0.36.0 노트가 설명하는 Voice Live는 선택 기능이며 사용자가 직접 마련한 Gemini API 키를 씁니다. PromptQuorum은 이 기능이 Google로 무엇을 보내는지 확인하지 않았습니다.
+- 회의 녹음과 받아쓰기를 앱 하나로 해결하려는 Apple Silicon Mac과 Windows 사용자(README에 따르면 유료 등급이 없습니다).
+- 맞지 않는 경우: 지금 코드 서명된 Windows 설치 프로그램이 필요한 분. 설치 가이드에 따르면 현재는 서명되지 않았습니다.
+- 확인되지 않음: 특정 음성 모델이 필요로 하는 메모리 양.
+- 공식 사이트에 따르면 받아쓰기는 Mac에서는 커서 위치에 입력되고 Windows와 Linux에서는 클립보드로 복사됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다. 릴리스에는 Windows 데스크톱 설치 프로그램과 ZIP이 있으며, Linux용 빌드된 릴리스는 명령줄 도구입니다.
+- Minutes의 소스 코드는 어디에 있고 얼마나 자주 업데이트됩니까?
+- [GitHub 저장소](https://github.com/silverstein/minutes)에 따르면 소스 코드는 MIT 라이선스로 공개되어 있습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치 커밋은 2026년 12월 23일까지 있습니다. 릴리스가 이렇게 잦아 여기서 설명한 기능은 이미 바뀌었을 수 있습니다.
+- README에 따르면 Minutes는 무료이며 MIT 라이선스이고, 저장소의 어떤 부분에도 유료 등급이 없습니다. 연결하는 클라우드 어시스턴트는 해당 제공업체가 자체 약관에 따라 요금을 청구합니다. PromptQuorum은 이를 위해 README와 저장소 라이선스만 읽었습니다.
+- 설치 가이드에 따르면 데스크톱 앱은 macOS용 Apple Silicon DMG와 Windows용 설치 EXE 또는 휴대용 ZIP입니다. Intel Mac은 소스에서 빌드해야 하며, Linux의 사전 빌드 배포판은 데스크톱 앱 없는 명령줄 바이너리입니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다.
+- README와 설치 가이드는 메모리나 GPU 최소 사양을 공개하지 않으며, 선택한 음성 모델에 따라 컴퓨터의 부담이 달라집니다. 문서에 언급된 것은 데스크톱 앱용 macOS 15, 사전 빌드 Linux 바이너리용 glibc 2.36 이상, MCP 서버용 권장 Node.js 22입니다. PromptQuorum은 메모리 사용량을 측정하지 않았습니다.
+- Minutes는 일본어, 한국어, 독일어를 전사합니까?
+- 설치 가이드에 따르면 `minutes record --language`에는 ISO 639-1 언어 코드를 지정할 수 있습니다(일본어는 ja, 한국어는 ko, 독일어는 de). Parakeet 엔진은 영어, 프랑스어, 스페인어와 그 밖의 유럽 언어를 지원하는 비교적 새로운 다국어 모델로 설명됩니다. PromptQuorum이 읽은 문서에는 일본어, 한국어, 독일어의 정확도가 공개되어 있지 않으며, PromptQuorum은 언어별 테스트를 하지 않았습니다.
+- Minutes는 Claude 커넥터 디렉터리에 올라 있습니까?
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory)(2026년 12월 23일에 읽음)에 따르면 "Minutes Conversation Memory"라는 플러그인이 2026년 3월에 등록되어 있습니다. 이 페이지는 Minutes 엔진을 로컬에 설치해야 하며 확장이 보통 첫 실행 때 이를 내려받는다고 밝히고, 신뢰할 수 있는 개발자의 플러그인만 쓰라는 Anthropic의 안내도 싣고 있습니다. PromptQuorum은 이
+- 서류상으로는 다루는 범위가 넓고 개발도 활발합니다. GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있고 12월 23일에도 메인 브랜치 커밋이 있었습니다. 개발사에 따르면 전사와 저장은 컴퓨터에 머물고, 공식 사이트에는 연결된 어시스턴트가 출처 파일을 밝히는 답변 예시가 있습니다.
+- 단점도 분명합니다. 저장소는 생긴 지 몇 달밖에 되지 않았고, 회사 주소, 운영자 정보 페이지, 이용약관 페이지를 찾지 못했으며, Intel Mac용으로 빌드된 데스크톱 앱은 없고, Linux는 명령줄만 지원하며, 설치 가이드에 따르면 Windows 설치 프로그램은 서명되지 않았습니다. 릴리스가 매우 빨라 여기 적은 세부 사항은 이미 낡았을 수 있습니다. PromptQuorum은 아무것도 검증하지 않았습니다. 의존하기 전에 모든 관계자의 동의를 받아 몇 건의 녹음으로 먼저 시험해 보십시오.
+- [Minutes 웹사이트](https://useminutes.app) — 기능, 플랫폼, 링크. 2026년 12월 23일에 읽음.
+- [개인정보 페이지](https://useminutes.app/privacy) — 데이터에 관한 개발사의 설명(2026년 3월 23일자). 2026년 12월 23일에 읽음.
+- [보안 페이지](https://useminutes.app/security) — 기기에 남는 것과 네트워크에 닿는 것. 2026년 12월 23일에 읽음.
+- [에이전트용 페이지](https://useminutes.app/for-agents) — MCP 설정과 지원 클라이언트. 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/silverstein/minutes) — 라이선스, 생성일, 최근 커밋. 2026년 12월 23일에 읽음.
+- [README](https://github.com/silverstein/minutes#readme) — 기능, 설치, 개인정보 요약. 2026년 12월 23일에 읽음.
+- [설치 가이드](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 플랫폼별 패키지와 요구 사항. 2026년 12월 23일에 읽음.
+- [GitHub 릴리스](https://github.com/silverstein/minutes/releases) — 릴리스 날짜, 패키지, 0.46.0 노트. 2026년 12월 23일에 읽음.
+- [기능 가이드](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 받아쓰기와 실시간 기능. 2026년 12월 23일에 읽음.
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 플러그인 등록 정보. 2026년 12월 23일에 읽음.
+- Minutes 0.46.0 تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظ كلًا منها في ملف Markdown. وفق ملف README، لا توجد فئة مدفوعة، ويجري التسجيل والنسخ النصي والتخزين على حاسوبك؛ أما المساعد السحابي الذي تربطه فله تسجيل دخول أو مفتاح خاص به. ويمكن لـ Claude Code أو Codex أ
+- **Minutes تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظها كملفات Markdown يستطيع عملاء MCP البحث فيها.** وفق README (قُرئ في 23 ديسمبر 2026) يجري التسجيل والنسخ والتخزين على حاسوبك ولا توجد فئة مدفوعة. لم تختبره PromptQuorum.
+- برخصة MIT ولا توجد فئة مدفوعة وفق README؛ تطبيق سطح مكتب لأجهزة Mac بمعالج Apple Silicon ولنظام Windows، وإصدار بسطر الأوامر لنظام Linux؛ ويعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026.
+- أُنشئ المستودع في مارس 2026؛ وصدر الإصدار 0.46.0 في 21 ديسمبر 2026، وتاريخ آخر إصلاح برمجي في الفرع الرئيسي 22 ديسمبر 2026 (آخر تحديث للمشروع، بلا تحذير إهمال).
+- ثبّت تطبيق سطح المكتب من صفحة الإصدارات على GitHub أو عبر Homebrew: ملف DMG لأجهزة Mac بمعالج Apple Silicon وملف إعداد أو ZIP لنظام Windows؛ ويتوفر لنظام Linux برنامج جاهز بسطر الأوامر.
+- تقول صفحة الخصوصية لدى المطوّر، المؤرخة في 23 مارس 2026، إنه لا توجد قياسات عن بُعد ولا تقارير أعطال ولا حساب، بينما تضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات. ويصف README وملاحظات الإصدار 0.36.0 أيضًا ميزة Voice Live الاختيارية على macOS التي تعمل بمفتاح Gemini API الخاص بك، ول
+- يُطوَّر علنًا على [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ويصفه مستودعه بأنه بديل محلي أولًا لخدمات الملاحظات المستضافة مثل Granola وOtter، ويمكن لـ Claude Code وCodex وCursor وأي عميل MCP الاستعلام عنه. أُنشئ المستودع في مارس 2026. ويعرض GitHub 25 إصدارًا من 0.34.0 
+- يعرض الإصدار v0.46.0 ملف DMG لأجهزة Mac بمعالج Apple Silicon، وملف إعداد EXE ونسخة ZIP محمولة وملف EXE مستقلًا لتطبيق سطح المكتب على Windows، وملف ZIP لسطر الأوامر على Windows، وبرنامجًا بسطر الأوامر لنظام Linux، وإضافة لـ Claude Desktop. ويوثّق README أيضًا التثبيت عبر Homebrew وCargo، ويقول دليل ا
+- نزّل الحزم من [صفحة إصدارات GitHub](https://github.com/silverstein/minutes/releases/latest). لم تشغّل PromptQuorum برامج التثبيت؛ ويصف دليل التثبيت cask الخاص بـ Mac وقناة التحديثات بأنهما موثّقان (notarized)، لكنه يقول إن مثبّت Windows غير موقّع حاليًا، وينصح باستخدام المثبّت أو ملف ZIP بدل ملف EXE
+- x64؛ ملف إعداد EXE أو ZIP
+- CLI بنظام x64؛ glibc 2.36+
+- يحتاج برنامج Linux الجاهز إلى glibc 2.36 أو أحدث ومكتبتَي ALSA وPipeWire؛ ويذكر README نظامَي Debian 12 وUbuntu 24.04 أو توزيعة متوافقة. ووفق دليل التثبيت تفعّل ملفات macOS التنفيذية ميزة Metal، بينما تُعد إصدارات CUDA وROCm وVulkan اختيارية وتجريبية. وmacOS 15 هو الإصدار الذي يذكره دليل التثبيت لتط
+- الإملاء: اضغط مفتاحًا وتحدّث؛ على Mac يُكتب النص عند المؤشر، وعلى Windows وLinux يذهب إلى الحافظة، ويُحفظ كل إملاء أيضًا كملف Markdown. وتعالج قواعد على جهازك التصحيح الذاتي والأوامر الصوتية، بحسب الموقع. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط.
+- المكالمات المباشرة: تصف ملاحظات الإصدار 0.46.0 تمييز المتحدثين أثناء النسخ النصي المباشر، وتصف ملاحظات الإصدارات 0.41.x مستند اجتماع مباشر (Live Meeting Doc).
+- Voice Live: يصف README وملاحظات الإصدار 0.36.0 ميزة تجريبية اختيارية على macOS، معطّلة افتراضيًا، تتطلب موافقة عند أول تشغيل ومفتاح Gemini API الخاص بك.
+- إذا ربطت مساعدًا سحابيًا أو أداة تلخيص سحابية، يُرسل السياق الذي تأذن به إلى ذلك المزوّد وفق شروطه؛ ويقول المطوّر إن النموذج المحلي، أو الاستغناء عن الملخصات، يُبقي سير العمل على جهازك. والملفات التي تنسخها إلى مجلد متزامن تتبع إعدادات تلك الخدمة. أما ميزة Voice Live الموصوفة في README وملاحظات الإص
+- مستخدمو Mac بمعالج Apple Silicon ومستخدمو Windows الذين يريدون تطبيقًا واحدًا لتسجيل الاجتماعات والإملاء، دون فئة مدفوعة وفق README.
+- لا يناسب: من يحتاجون اليوم إلى مثبّت Windows موقّع؛ ووفق دليل التثبيت هو غير موقّع حاليًا.
+- غير متحقق منه: كم ذاكرة يحتاج نموذج صوتي بعينه.
+- وفق الموقع، يُكتب الإملاء عند المؤشر على Mac ويُنسخ إلى الحافظة على Windows وLinux. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط. يضم الإصدار مثبّت سطح مكتب لنظام Windows وملف ZIP؛ أما على Linux فالإصدار الجاهز هو أداة سطر الأوامر.
+- أين الشيفرة المصدرية لـ Minutes وكم مرة تُحدَّث؟
+- وفق [مستودع GitHub](https://github.com/silverstein/minutes)، الشيفرة المصدرية علنية برخصة MIT. ويعرض GitHub 25 إصدارًا بين 0.34.0 في 17 نوفمبر 2026 و0.46.0 في 21 ديسمبر 2026، مع إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ومع هذه الوتيرة السريعة قد تكون الميزات الموصوفة هنا قد تغيّرت.
+- بحسب README، تطبيق Minutes مجاني ومرخّص بترخيص MIT، ولا توجد فئة مدفوعة لأي شيء في المستودع. أما المساعد السحابي الذي تربطه فيحاسبك عليه مزوّده بموجب شروطه. ولم تقرأ PromptQuorum لهذا الغرض إلا README وترخيص المستودع.
+- بحسب دليل التثبيت، تطبيق سطح المكتب هو ملف DMG لأجهزة Apple Silicon على macOS وملف EXE للتثبيت أو ZIP محمول على Windows. أما أجهزة Mac بمعالج Intel فتُبنى من الشيفرة المصدرية، وعلى Linux الإصدار الجاهز ملف ثنائي لسطر الأوامر دون تطبيق سطح مكتب. لم تشغّل PromptQuorum برامج التثبيت.
+- لا ينشر README ودليل التثبيت حدًا أدنى للذاكرة أو لوحدة GPU، ونموذج الكلام الذي تختاره يغيّر مقدار الحمل على حاسوبك. وهما يذكران macOS 15 لتطبيق سطح المكتب، وglibc 2.36 أو أحدث للملف الثنائي الجاهز على Linux، وNode.js 22 إصدارًا موصى به لخادم MCP. لم تقس PromptQuorum استهلاك الذاكرة.
+- هل ينسخ Minutes اليابانية أو الكورية أو الألمانية نصيًا؟
+- وفق دليل التثبيت، يقبل الأمر `minutes record --language` رمز لغة بمعيار ISO 639-1 (ja لليابانية وko للكورية وde للألمانية)، ويوصف محرّك Parakeet بأنه نموذج متعدد اللغات أحدث للإنجليزية والفرنسية والإسبانية ولغات أوروبية أخرى. ولا تنشر الوثائق التي قرأتها PromptQuorum دقة النسخ لليابانية أو الكورية أ
+- هل Minutes مدرج في دليل موصّلات Claude؟
+- وفق [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory)، التي قُرئت في 23 ديسمبر 2026، توجد إضافة باسم «Minutes Conversation Memory» أُدرجت في مارس 2026. تقول الصفحة إن محرّك Minutes يجب تثبيته محليًا وإن الإضافة تنزّله عادةً عند أول تشغيل، وتعرض تنبيه An
+- على الورق يغطي الكثير، والتطوير نشط: يعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026، وكانت هناك إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ويقول المطوّر إن النسخ النصي والتخزين يبقيان على حاسوبك، ويعرض الموقع إجابات من مساعدين متصلين تذكر الملف الذي جاءت منه.
+- والمقايضات حقيقية: المستودع عمره أشهر قليلة فقط، ولم يُعثر على عنوان شركة أو صفحة بيانات المشغّل أو صفحة شروط، وليس لأجهزة Mac بمعالج Intel تطبيق سطح مكتب جاهز، وLinux بسطر الأوامر فقط، ويقول دليل التثبيت إن مثبّت Windows غير موقّع، والإصدارات تتوالى بسرعة فقد تكون التفاصيل الواردة هنا قديمة. لم تخت
+- [موقع Minutes](https://useminutes.app) — الميزات والمنصات والروابط، قُرئ في 23 ديسمبر 2026.
+- [صفحة الخصوصية](https://useminutes.app/privacy) — أقوال المطوّر عن البيانات، المؤرخة في 23 مارس 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأمان](https://useminutes.app/security) — ما يبقى على الجهاز وما يلامس الشبكة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الوكلاء](https://useminutes.app/for-agents) — إعداد MCP والعملاء المدعومون، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/silverstein/minutes) — الرخصة وتاريخ الإنشاء وآخر الإيداعات، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/silverstein/minutes#readme) — الميزات والتثبيت وملخص الخصوصية، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://github.com/silverstein/minutes/blob/main/docs/install.md) — الحزم حسب المنصة والمتطلبات، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/silverstein/minutes/releases) — تواريخ الإصدارات والحزم وملاحظات 0.46.0، قُرئ في 23 ديسمبر 2026.
+- [دليل الميزات](https://github.com/silverstein/minutes/blob/main/docs/features.md) — الإملاء والميزات المباشرة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — إدراج إضافة Minutes Conversation Memory، قُرئ في 23 ديسمبر 2026.
+
+## 2026-12-23 (vs origin/main)
+- Minutes Review: Open-Source Meeting Memory for AI Agents
+- Minutes 0.46.0 is an MIT-licensed app that records and transcribes meetings, voice memos and dictation and keeps each one as a Markdown file. According to its README, it has no paid tier and capture, transcription and storage run on your own computer; a cloud assistant you connect has its own sign-i
+- Minutes is an MIT app that records meetings, voice memos and dictation as Markdown files MCP clients can search; no paid tier per its README. Not tested.
+- Minutes: an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files for Claude, Codex and other MCP clients. Per its README; untested.
+- **Minutes is an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files MCP clients can search.** Per its README (read 23 December 2026), capture, transcription and storage run on your computer; no paid tier. PromptQuorum has not tested it.
+- MIT licensed, with no paid tier according to its README; a desktop app for Apple Silicon Macs and Windows and a command-line build for Linux; GitHub lists 25 releases between 17 November and 21 December 2026.
+- Repository created in March 2026; version 0.46.0 was released on 21 December 2026, and the latest code fix on the main branch is dated 22 December 2026 (last upstream update, no stale warning).
+- What Could Not Be Verified
+- Install the desktop app from the GitHub releases page or Homebrew: a DMG for Apple Silicon Macs, a setup file or ZIP for Windows; Linux gets a prebuilt command-line binary.
+- The developer\'s privacy page (dated 23 March 2026) says there is no telemetry, crash reporting or account, while its security page adds that setup and updates may download models and software. The README and the 0.36.0 release notes also describe an opt-in macOS Voice Live feature that works with y
+- Developed in the open at [github.com/silverstein/minutes](https://github.com/silverstein/minutes), the repository describes it as a local-first alternative to hosted note services such as Granola and Otter that Claude Code, Codex, Cursor and any MCP client can query. The repository was created in Ma
+- The v0.46.0 release lists a DMG for Apple Silicon Macs, a setup EXE, a portable ZIP and a raw EXE for the Windows desktop app, a Windows command-line ZIP, a Linux command-line binary and a Claude Desktop extension. The README also documents Homebrew and Cargo installs, and the install guide says the
+- Download from the [GitHub releases page](https://github.com/silverstein/minutes/releases/latest). PromptQuorum did not run the installers. The install guide calls the Mac cask and update feed notarized, but says the Windows installer is currently unsigned and recommends the installer or ZIP over the
+- The prebuilt Linux binary needs glibc 2.36 or newer plus the ALSA and PipeWire libraries; the README names Debian 12 and Ubuntu 24.04 or a compatible distribution. According to the install guide, macOS release binaries enable Metal, while CUDA, ROCm and Vulkan builds are opt-in and experimental. mac
+- Dictation: hold a key and speak; on Mac the text is typed at the cursor, on Windows and Linux it goes to the clipboard, and every dictation is also saved as a Markdown file. According to the website, rules on your device handle self-corrections and voice commands. According to the install guide, the
+- Live calls: the 0.46.0 release notes describe live speaker labels during streaming transcription, and the 0.41.x notes describe a Live Meeting Doc.
+- Voice Live: the README and the 0.36.0 notes describe an experimental, opt-in macOS feature that is off by default, behind a first-run privacy consent and your own Gemini API key.
+- If you connect a cloud assistant or summarizer, the context you authorize is sent to that provider under its terms; according to the developer, using a local model or skipping summaries keeps the workflow on your device. Files you copy into a synced folder follow that sync service\'s settings. The V
+- Apple Silicon Mac and Windows users who want one app for meeting capture and dictation, with no paid tier according to its README.
+- What Could Not Be Verified
+- Not a fit: anyone who needs a code-signed Windows installer today; according to the install guide, it is currently unsigned.
+- Unverified: how much memory a given speech model needs.
+- According to the website, dictation is typed at the cursor on Mac and copied to the clipboard on Windows and Linux. According to the install guide, the native dictation hotkey remains macOS-only for now. The release has a Windows desktop installer and a ZIP; on Linux, the prebuilt release is a comma
+- Where is the Minutes source code, and how often does it update?
+- According to the [GitHub repository](https://github.com/silverstein/minutes), the source code is public under the MIT license. GitHub lists 25 releases between 0.34.0 on 17 November 2026 and 0.46.0 on 21 December 2026, with main-branch commits as recent as 23 December 2026. With releases this freque
+- According to its README, Minutes is free and MIT licensed, with no paid tier for anything in the repository. A cloud assistant you connect is billed by its own provider under its own terms. PromptQuorum read only the README and the repository license for this.
+- According to the install guide, the desktop app is an Apple Silicon DMG on macOS and a setup EXE or portable ZIP on Windows. Intel Macs build from source, and the prebuilt Linux release is a command-line binary without a desktop app. PromptQuorum did not run the installers.
+- The README and install guide publish no minimum memory or GPU requirement, and the speech model you pick changes the load on your computer. The documents name macOS 15 for the desktop app, glibc 2.36 or newer for the prebuilt Linux binary and Node.js 22 as the recommended version for the MCP server.
+- Does Minutes transcribe Japanese, Korean or German?
+- According to the install guide, `minutes record --language` takes an ISO 639-1 language code (ja for Japanese, ko for Korean, de for German), and the Parakeet engine is described as a newer multilingual model for English, French, Spanish and more European languages. The documents PromptQuorum read p
+- Is Minutes listed in Claude\'s connector directory?
+- According to the [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory), read on 23 December 2026, a plugin named "Minutes Conversation Memory" exists, listed in March 2026. The listing says the Minutes engine must be installed locally and the extension norm
+- On paper it covers a lot and is actively developed: GitHub lists 25 releases between 17 November and 21 December 2026, and the main branch had commits as recently as 23 December 2026. According to the developer, transcription and storage stay on your computer, and the website shows examples of conne
+- The trade-offs are real too: the repository is only months old, no company address, imprint or terms page was found, there is no prebuilt desktop app for Intel Macs, Linux is command-line only, the install guide calls the Windows installer unsigned, and releases come so fast that details here may al
+- [Minutes website](https://useminutes.app) — features, platforms and links, read on 23 December 2026.
+- [Privacy page](https://useminutes.app/privacy) — the developer\'s statements on data (dated 23 March 2026), read on 23 December 2026.
+- [Security page](https://useminutes.app/security) — what stays on the device and what touches the network, read on 23 December 2026.
+- [For-agents page](https://useminutes.app/for-agents) — MCP setup and supported clients, read on 23 December 2026.
+- [GitHub repository](https://github.com/silverstein/minutes) — license, creation date and latest commits, read on 23 December 2026.
+- [README](https://github.com/silverstein/minutes#readme) — features, install and privacy summary, read on 23 December 2026.
+- [Install guide](https://github.com/silverstein/minutes/blob/main/docs/install.md) — packages by platform and requirements, read on 23 December 2026.
+- [GitHub releases](https://github.com/silverstein/minutes/releases) — release dates, packages and the 0.46.0 notes, read on 23 December 2026.
+- [Features guide](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictation and live features, read on 23 December 2026.
+- [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory) — listing of the Minutes Conversation Memory plugin, read on 23 December 2026.
+- Minutes 0.46.0 ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate aufnimmt, transkribiert und jedes als Markdown-Datei ablegt. Laut README gibt es keine Bezahlstufe, und Aufnahme, Transkription und Speicherung laufen auf Ihrem eigenen Computer; ein Cloud-Assistent, den Sie anbind
+- **Minutes ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate als Markdown-Dateien ablegt, die MCP-Clients durchsuchen können.** Laut README (gelesen am 23. Dezember 2026) laufen Aufnahme, Transkription und Speicherung auf Ihrem Computer; keine Bezahlstufe. PromptQuorum hat sie ni
+- MIT-Lizenz und laut README ohne Bezahlstufe; Desktop-App für Apple-Silicon-Macs und Windows sowie Kommandozeilen-Version für Linux; GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026.
+- Repository im März 2026 angelegt; Version 0.46.0 erschien am 21. Dezember 2026, die letzte Code-Korrektur im Hauptzweig datiert vom 22. Dezember 2026 (letztes Upstream-Update, keine Veraltet-Warnung).
+- Was sich nicht verifizieren ließ
+- Die Desktop-App installieren Sie über die GitHub-Release-Seite oder Homebrew: DMG für Apple-Silicon-Macs, Setup-Datei oder ZIP für Windows; für Linux gibt es ein fertiges Kommandozeilen-Programm.
+- Die Datenschutzseite des Entwicklers (datiert 23. März 2026) nennt keine Telemetrie, keine Absturzberichte und kein Konto; die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können. README und Release Notes zu Version 0.36.0 beschreiben außerdem die optiona
+- Es wird offen auf [github.com/silverstein/minutes](https://github.com/silverstein/minutes) entwickelt; das Repository beschreibt es als Local-first-Alternative zu gehosteten Notiz-Diensten wie Granola und Otter, die Claude Code, Codex, Cursor und jeder MCP-Client abfragen können. Das Repository wurd
+- Das Release v0.46.0 listet ein DMG für Apple-Silicon-Macs, eine Setup-EXE, ein portables ZIP und eine rohe EXE für die Windows-Desktop-App, ein Windows-Kommandozeilen-ZIP, ein Linux-Kommandozeilen-Programm und eine Erweiterung für Claude Desktop. Das README beschreibt auch Installationen über Homebr
+- Herunterladen über die [GitHub-Release-Seite](https://github.com/silverstein/minutes/releases/latest). PromptQuorum hat die Installer nicht ausgeführt. Laut Installationsanleitung sind Cask und Update-Feed für den Mac notarisiert, der Windows-Installer aber derzeit unsigniert; sie empfiehlt Installe
+- Das fertige Linux-Programm braucht glibc 2.36 oder neuer sowie die Bibliotheken ALSA und PipeWire; das README nennt Debian 12 und Ubuntu 24.04 oder eine kompatible Distribution. Laut Installationsanleitung aktivieren die macOS-Release-Binaries Metal, während CUDA-, ROCm- und Vulkan-Builds optional u
+- Diktat: Taste halten und sprechen; auf dem Mac wird der Text am Cursor eingefügt, unter Windows und Linux landet er in der Zwischenablage, und jedes Diktat wird auch als Markdown-Datei gespeichert. Laut Website übernehmen Regeln auf Ihrem Gerät Selbstkorrekturen und Sprachbefehle. Laut Installations
+- Live-Gespräche: Die Release Notes zu 0.46.0 beschreiben Sprecherkennzeichnung während der Live-Transkription, und die Notes zu 0.41.x beschreiben ein Live Meeting Doc.
+- Voice Live: README und Release Notes zu 0.36.0 beschreiben eine experimentelle, optionale macOS-Funktion, die standardmäßig aus ist und eine Einwilligung beim ersten Start sowie Ihren eigenen Gemini-API-Schlüssel voraussetzt.
+- Wenn Sie einen Cloud-Assistenten oder eine Zusammenfassungsfunktion anbinden, wird der freigegebene Kontext unter den Bedingungen dieses Anbieters dorthin gesendet; laut Entwickler hält ein lokales Modell oder der Verzicht auf Zusammenfassungen den Ablauf auf Ihrem Gerät. Dateien, die Sie in einen S
+- Nutzer von Apple-Silicon-Macs und Windows, die eine einzige App für Meeting-Aufnahmen und Diktate wollen, laut README ohne Bezahlstufe.
+- Was sich nicht verifizieren ließ
+- Nicht geeignet: alle, die schon heute einen signierten Windows-Installer brauchen; laut Installationsanleitung ist er derzeit unsigniert.
+- Ungeprüft: wie viel Arbeitsspeicher ein bestimmtes Sprachmodell braucht.
+- Laut Website wird das Diktat auf dem Mac am Cursor eingefügt und unter Windows und Linux in die Zwischenablage kopiert. Laut Installationsanleitung bleibt der native Diktat-Hotkey vorerst auf macOS beschränkt. Das Release enthält einen Windows-Desktop-Installer und ein ZIP; unter Linux ist das ferti
+- Wo liegt der Quellcode von Minutes, und wie oft wird er aktualisiert?
+- Laut dem [GitHub-Repository](https://github.com/silverstein/minutes) ist der Quellcode öffentlich unter der MIT-Lizenz. GitHub listet 25 Releases zwischen 0.34.0 am 17. November 2026 und 0.46.0 am 21. Dezember 2026, mit Commits im Hauptzweig bis zum 23. Dezember 2026. Bei so schnellen Releases könne
+- Laut README ist Minutes kostenlos und steht unter der MIT-Lizenz, ohne Bezahlstufe für irgendetwas im Repository. Ein angebundener Cloud-Assistent wird von seinem Anbieter nach dessen Bedingungen berechnet. PromptQuorum hat dafür nur das README und die Lizenz des Repositorys gelesen.
+- Laut Installationsanleitung ist die Desktop-App unter macOS ein DMG für Apple Silicon und unter Windows eine Setup-EXE oder ein portables ZIP. Intel-Macs bauen aus dem Quellcode, und das fertige Linux-Release ist ein Kommandozeilen-Programm ohne Desktop-App. PromptQuorum hat die Installer nicht ausg
+- README und Installationsanleitung nennen keine Mindestanforderung an Arbeitsspeicher oder GPU, und das gewählte Sprachmodell ändert die Last auf Ihrem Computer. Die Dokumente nennen macOS 15 für die Desktop-App, glibc 2.36 oder neuer für das fertige Linux-Programm und Node.js 22 als empfohlene Versi
+- Transkribiert Minutes auch Japanisch, Koreanisch oder Deutsch?
+- Laut Installationsanleitung nimmt `minutes record --language` einen ISO-639-1-Sprachcode entgegen (ja für Japanisch, ko für Koreanisch, de für Deutsch), und die Parakeet-Engine wird als neueres mehrsprachiges Modell für Englisch, Französisch, Spanisch und weitere europäische Sprachen beschrieben. In
+- Ist Minutes im Connector-Verzeichnis von Claude gelistet?
+- Laut dem [Eintrag im Claude-Marketplace](https://claude.com/de/marketplace/plugins/minutes-conversation-memory), gelesen am 23. Dezember 2026, gibt es ein Plugin namens „Minutes Conversation Memory“, gelistet im März 2026. Der Eintrag besagt, dass die Minutes-Engine lokal installiert sein muss und d
+- Auf dem Papier deckt es viel ab und wird aktiv entwickelt: GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026, und der Hauptzweig hatte noch am 23. Dezember 2026 Commits. Laut Entwickler bleiben Transkription und Speicherung auf Ihrem Computer, und die Website zeigt Beispi
+- Die Abstriche sind ebenso real: Das Repository ist erst wenige Monate alt, es wurde keine Firmenanschrift, kein Impressum und keine Bedingungsseite gefunden, für Intel-Macs gibt es keine fertige Desktop-App, Linux hat nur die Kommandozeile, laut Installationsanleitung ist der Windows-Installer unsig
+- [Minutes-Website](https://useminutes.app) — Funktionen, Plattformen und Links, gelesen am 23. Dezember 2026.
+- [Datenschutzseite](https://useminutes.app/privacy) — Angaben des Entwicklers zu Daten (datiert 23. März 2026), gelesen am 23. Dezember 2026.
+- [Sicherheitsseite](https://useminutes.app/security) — was auf dem Gerät bleibt und was das Netzwerk berührt, gelesen am 23. Dezember 2026.
+- [Seite für Agenten](https://useminutes.app/for-agents) — MCP-Einrichtung und unterstützte Clients, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/silverstein/minutes) — Lizenz, Erstellungsdatum und letzte Commits, gelesen am 23. Dezember 2026.
+- [README](https://github.com/silverstein/minutes#readme) — Funktionen, Installation und Datenschutz-Zusammenfassung, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://github.com/silverstein/minutes/blob/main/docs/install.md) — Pakete je Plattform und Anforderungen, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/silverstein/minutes/releases) — Release-Daten, Pakete und die Notes zu 0.46.0, gelesen am 23. Dezember 2026.
+- [Funktionsanleitung](https://github.com/silverstein/minutes/blob/main/docs/features.md) — Diktat und Live-Funktionen, gelesen am 23. Dezember 2026.
+- [Claude-Marketplace-Eintrag](https://claude.com/de/marketplace/plugins/minutes-conversation-memory) — Eintrag des Plugins Minutes Conversation Memory, gelesen am 23. Dezember 2026.
+- Minutes 0.46.0 est une application sous licence MIT qui enregistre et transcrit des réunions, des mémos vocaux et de la dictée, et conserve chacun sous forme de fichier Markdown. Selon son README, elle n\'a pas d\'offre payante et l\'enregistrement, la transcription et le stockage se font sur votre 
+- **Minutes est une application sous licence MIT qui enregistre et transcrit réunions, mémos vocaux et dictée en fichiers Markdown pour clients MCP.** Selon son README (lu le 23 décembre 2026), enregistrement, transcription et stockage restent sur votre ordinateur, sans offre payante. PromptQuorum ne 
+- Licence MIT et, selon son README, sans offre payante ; application de bureau pour les Mac Apple Silicon et Windows, version en ligne de commande pour Linux ; GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026.
+- Dépôt créé en mars 2026 ; la version 0.46.0 est sortie le 21 décembre 2026, et la dernière correction de code sur la branche principale date du 22 décembre 2026 (dernière mise à jour en amont, sans avertissement d\'obsolescence).
+- Ce qui n\'a pas pu être vérifié
+- Installez l\'application de bureau depuis la page des versions GitHub ou via Homebrew : DMG pour les Mac Apple Silicon, fichier d\'installation ou ZIP pour Windows ; Linux dispose d\'un programme en ligne de commande précompilé.
+- La page de confidentialité du développeur (datée du 23 mars 2026) indique l\'absence de télémétrie, de rapports de plantage et de compte, tandis que sa page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels. Le README et les notes de la vers
+- Il est développé en public sur [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ; le dépôt le présente comme une alternative local-first aux services de notes hébergés comme Granola et Otter, que Claude Code, Codex, Cursor et tout client MCP peuvent interroger. Le dépôt a été
+- La version v0.46.0 propose un DMG pour les Mac Apple Silicon, un EXE d\'installation, un ZIP portable et un EXE brut pour l\'application de bureau Windows, un ZIP en ligne de commande pour Windows, un programme en ligne de commande pour Linux et une extension pour Claude Desktop. Le README documente
+- EXE d\'installation ou ZIP
+- Téléchargez depuis la [page des versions GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum n\'a pas exécuté les installateurs. Selon le guide d\'installation, le cask Mac et le flux de mise à jour sont notariés, mais l\'installateur Windows est actuellement sans signature
+- x64 ; EXE d\'installation ou ZIP
+- Le programme Linux précompilé exige glibc 2.36 ou plus récent, ainsi que les bibliothèques ALSA et PipeWire ; le README cite Debian 12 et Ubuntu 24.04 ou une distribution compatible. Selon le guide d\'installation, les binaires macOS activent Metal, tandis que les builds CUDA, ROCm et Vulkan sont fa
+- Dictée : maintenez une touche et parlez ; sur Mac le texte est saisi au curseur, sous Windows et Linux il va dans le presse-papiers, et chaque dictée est aussi enregistrée en fichier Markdown. Selon le site, des règles sur votre appareil gèrent les autocorrections et les commandes vocales. Selon le 
+- Appels en direct : les notes de la version 0.46.0 décrivent l\'étiquetage des locuteurs pendant la transcription en direct, et celles de la série 0.41.x décrivent un Live Meeting Doc.
+- Voice Live : le README et les notes de la version 0.36.0 décrivent une fonction macOS expérimentale et optionnelle, désactivée par défaut, qui demande un consentement au premier lancement et votre propre clé d\'API Gemini.
+- Si vous connectez un assistant cloud ou un outil de résumé, le contexte que vous autorisez lui est envoyé selon les conditions de ce fournisseur ; selon le développeur, un modèle local ou l\'absence de résumés garde le flux sur votre appareil. Les fichiers copiés dans un dossier synchronisé suivent 
+- Les utilisateurs de Mac Apple Silicon et de Windows qui veulent une seule application pour l\'enregistrement de réunions et la dictée, sans offre payante selon son README.
+- Ce qui n\'a pas pu être vérifié
+- Ne convient pas : ceux qui ont besoin dès aujourd\'hui d\'un installateur Windows signé ; selon le guide d\'installation, il est actuellement sans signature.
+- Non vérifié : la quantité de mémoire dont un modèle vocal donné a besoin.
+- Selon le site, la dictée est saisie au curseur sur Mac et copiée dans le presse-papiers sous Windows et Linux. Selon le guide d\'installation, le raccourci de dictée natif reste pour l\'instant réservé à macOS. La version propose un installateur de bureau pour Windows et un ZIP ; sous Linux, la vers
+- Où se trouve le code source de Minutes, et à quelle fréquence est-il mis à jour ?
+- Selon le [dépôt GitHub](https://github.com/silverstein/minutes), le code source est public sous licence MIT. GitHub liste 25 versions entre la 0.34.0 du 17 novembre 2026 et la 0.46.0 du 21 décembre 2026, avec des commits sur la branche principale jusqu\'au 23 décembre 2026. À ce rythme, les fonction
+- Selon son README, Minutes est gratuit et sous licence MIT, sans offre payante pour quoi que ce soit dans le dépôt. Un assistant cloud connecté est facturé par son propre fournisseur selon ses conditions. PromptQuorum n\'a lu pour cela que le README et la licence du dépôt.
+- Selon le guide d\'installation, l\'application de bureau est un DMG Apple Silicon sous macOS et un EXE d\'installation ou un ZIP portable sous Windows. Les Mac Intel compilent depuis le code source, et la version Linux précompilée est un binaire en ligne de commande sans application de bureau. Promp
+- Le README et le guide d\'installation ne publient pas de configuration minimale en mémoire ou en GPU, et le modèle vocal choisi change la charge sur votre ordinateur. Les documents citent macOS 15 pour l\'application de bureau, glibc 2.36 ou plus récent pour le binaire Linux précompilé et Node.js 22
+- Minutes transcrit-il le japonais, le coréen ou l\'allemand ?
+- Selon le guide d\'installation, `minutes record --language` accepte un code de langue ISO 639-1 (ja pour le japonais, ko pour le coréen, de pour l\'allemand), et le moteur Parakeet est décrit comme un modèle multilingue plus récent pour l\'anglais, le français, l\'espagnol et d\'autres langues europ
+- Minutes figure-t-il dans le répertoire de connecteurs de Claude ?
+- Selon la [fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory), lue le 23 décembre 2026, un plugin nommé « Minutes Conversation Memory » existe, listé en mars 2026. La fiche indique que le moteur Minutes doit être installé localement et que l\'ex
+- Sur le papier, il couvre beaucoup et il est développé activement : GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026, et la branche principale a reçu des commits jusqu\'au 23 décembre 2026. Selon le développeur, la transcription et le stockage restent sur votre ordinateur, et le s
+- Les compromis sont tout aussi réels : le dépôt n\'a que quelques mois, PromptQuorum n\'a pas trouvé d\'adresse d\'entreprise, de mentions légales ni de page de conditions, il n\'existe pas d\'application de bureau précompilée pour les Mac Intel, Linux se limite à la ligne de commande, le guide d\'in
+- [Site de Minutes](https://useminutes.app) — fonctions, plateformes et liens, lu le 23 décembre 2026.
+- [Page de confidentialité](https://useminutes.app/privacy) — déclarations du développeur sur les données (datées du 23 mars 2026), lu le 23 décembre 2026.
+- [Page de sécurité](https://useminutes.app/security) — ce qui reste sur l\'appareil et ce qui touche le réseau, lu le 23 décembre 2026.
+- [Page pour agents](https://useminutes.app/for-agents) — configuration MCP et clients pris en charge, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/silverstein/minutes) — licence, date de création et derniers commits, lu le 23 décembre 2026.
+- [README](https://github.com/silverstein/minutes#readme) — fonctions, installation et résumé de confidentialité, lu le 23 décembre 2026.
+- [Guide d\'installation](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquets par plateforme et prérequis, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/silverstein/minutes/releases) — dates de version, paquets et notes de la 0.46.0, lu le 23 décembre 2026.
+- [Guide des fonctions](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictée et fonctions en direct, lu le 23 décembre 2026.
+- [Fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory) — fiche du plugin Minutes Conversation Memory, lu le 23 décembre 2026.
+- Minutes 0.46.0 es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado, y guarda cada uno como un archivo Markdown. Según su README, no tiene un nivel de pago y la grabación, la transcripción y el almacenamiento se ejecutan en tu propio ordenador; un asistente en 
+- **Minutes es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado en Markdown para clientes MCP.** Según su README (leído el 23 de diciembre de 2026), todo se ejecuta en tu ordenador, sin nivel de pago. PromptQuorum no la ha probado.
+- Licencia MIT y, según su README, sin nivel de pago; aplicación de escritorio para Mac con Apple Silicon y Windows y versión de línea de comandos para Linux; GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026.
+- Repositorio creado en marzo de 2026; la versión 0.46.0 salió el 21 de diciembre de 2026 y la última corrección de código en la rama principal es del 22 de diciembre de 2026 (última actualización del proyecto, sin aviso de abandono).
+- Lo que no se pudo verificar
+- Instala la aplicación de escritorio desde la página de versiones de GitHub o con Homebrew: DMG para Mac con Apple Silicon, archivo de instalación o ZIP para Windows; Linux tiene un programa de línea de comandos ya compilado.
+- La página de privacidad del desarrollador (con fecha del 23 de marzo de 2026) dice que no hay telemetría, informes de fallos ni cuenta, mientras que su página de seguridad añade que la instalación y las actualizaciones pueden descargar modelos y software. El README y las notas de la versión 0.36.0 d
+- Se desarrolla en abierto en [github.com/silverstein/minutes](https://github.com/silverstein/minutes); el repositorio lo describe como una alternativa local-first a servicios de notas alojados como Granola y Otter, que Claude Code, Codex, Cursor y cualquier cliente MCP pueden consultar. El repositori
+- La versión v0.46.0 incluye un DMG para Mac con Apple Silicon, un EXE de instalación, un ZIP portátil y un EXE sin empaquetar para la aplicación de escritorio de Windows, un ZIP de línea de comandos para Windows, un programa de línea de comandos para Linux y una extensión para Claude Desktop. El READ
+- Descarga desde la [página de versiones de GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum no ejecutó los instaladores. Según la guía de instalación, el cask de Mac y el canal de actualizaciones están notarizados, pero el instalador de Windows está por ahora sin firmar; 
+- x64; EXE de instalación o ZIP
+- El programa de Linux ya compilado necesita glibc 2.36 o superior y las bibliotecas ALSA y PipeWire; el README menciona Debian 12 y Ubuntu 24.04 o una distribución compatible. Según la guía de instalación, los binarios de macOS activan Metal, mientras que las compilaciones con CUDA, ROCm y Vulkan son
+- Dictado: mantén pulsada una tecla y habla; en Mac el texto se escribe en el cursor, en Windows y Linux va al portapapeles, y cada dictado se guarda también como archivo Markdown. Según el sitio web, unas reglas en tu dispositivo gestionan las autocorrecciones y los comandos de voz. Según la guía de 
+- Llamadas en directo: las notas de la versión 0.46.0 describen el etiquetado de hablantes durante la transcripción en directo, y las de la serie 0.41.x describen un Live Meeting Doc.
+- Voice Live: el README y las notas de la versión 0.36.0 describen una función experimental y opcional de macOS, desactivada de forma predeterminada, que exige un consentimiento en el primer arranque y tu propia clave de API de Gemini.
+- Si conectas un asistente en la nube o una herramienta de resúmenes, el contexto que autorizas se envía a ese proveedor según sus condiciones; según el desarrollador, un modelo local o prescindir de los resúmenes mantiene el flujo en tu dispositivo. Los archivos que copias a una carpeta sincronizada 
+- Usuarios de Mac con Apple Silicon y de Windows que quieren una sola aplicación para grabar reuniones y dictar, sin nivel de pago según su README.
+- Lo que no se pudo verificar
+- No encaja: quien necesite hoy un instalador de Windows firmado; según la guía de instalación, por ahora está sin firmar.
+- Sin verificar: cuánta memoria necesita un modelo de voz concreto.
+- Según el sitio web, el dictado se escribe en el cursor en Mac y se copia al portapapeles en Windows y Linux. Según la guía de instalación, el atajo de dictado nativo sigue siendo solo para macOS por ahora. La versión incluye un instalador de escritorio para Windows y un ZIP; en Linux, la versión ya 
+- ¿Dónde está el código fuente de Minutes y con qué frecuencia se actualiza?
+- Según el [repositorio de GitHub](https://github.com/silverstein/minutes), el código fuente es público con licencia MIT. GitHub lista 25 versiones entre la 0.34.0 del 17 de noviembre de 2026 y la 0.46.0 del 21 de diciembre de 2026, con commits en la rama principal hasta el 23 de diciembre de 2026. Co
+- Según su README, Minutes es gratuito y tiene licencia MIT, sin nivel de pago para nada del repositorio. Un asistente en la nube que conectes lo factura su propio proveedor según sus condiciones. PromptQuorum solo leyó para esto el README y la licencia del repositorio.
+- Según la guía de instalación, la aplicación de escritorio es un DMG para Apple Silicon en macOS y un EXE de instalación o un ZIP portátil en Windows. Los Mac con Intel compilan desde el código fuente, y la versión de Linux ya compilada es un binario de línea de comandos sin aplicación de escritorio.
+- El README y la guía de instalación no publican requisitos mínimos de memoria o de GPU, y el modelo de voz que elijas cambia la carga en tu ordenador. Los documentos mencionan macOS 15 para la aplicación de escritorio, glibc 2.36 o superior para el binario de Linux ya compilado y Node.js 22 como vers
+- ¿Minutes transcribe japonés, coreano o alemán?
+- Según la guía de instalación, `minutes record --language` acepta un código de idioma ISO 639-1 (ja para japonés, ko para coreano, de para alemán), y el motor Parakeet se describe como un modelo multilingüe más reciente para inglés, francés, español y otros idiomas europeos. Los documentos que leyó P
+- ¿Está Minutes en el directorio de conectores de Claude?
+- Según la [ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory), leída el 23 de diciembre de 2026, existe un plugin llamado «Minutes Conversation Memory», listado en marzo de 2026. La ficha dice que el motor de Minutes debe instalarse en local y que 
+- Sobre el papel cubre mucho y se desarrolla de forma activa: GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026, y la rama principal tuvo commits hasta el 23 de diciembre de 2026. Según el desarrollador, la transcripción y el almacenamiento se quedan en tu ordenador, y el
+- Las contrapartidas también son reales: el repositorio tiene solo unos meses, PromptQuorum no encontró dirección de empresa, aviso legal ni página de términos, no hay aplicación de escritorio ya compilada para Mac con Intel, Linux es solo línea de comandos, la guía de instalación indica que el instal
+- [Sitio web de Minutes](https://useminutes.app) — funciones, plataformas y enlaces, leído el 23 de diciembre de 2026.
+- [Página de privacidad](https://useminutes.app/privacy) — declaraciones del desarrollador sobre los datos (con fecha del 23 de marzo de 2026), leído el 23 de diciembre de 2026.
+- [Página de seguridad](https://useminutes.app/security) — qué se queda en el dispositivo y qué toca la red, leído el 23 de diciembre de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuración de MCP y clientes compatibles, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/silverstein/minutes) — licencia, fecha de creación y últimos commits, leído el 23 de diciembre de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funciones, instalación y resumen de privacidad, leído el 23 de diciembre de 2026.
+- [Guía de instalación](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquetes por plataforma y requisitos, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/silverstein/minutes/releases) — fechas de versión, paquetes y notas de la 0.46.0, leído el 23 de diciembre de 2026.
+- [Guía de funciones](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictado y funciones en directo, leído el 23 de diciembre de 2026.
+- [Ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory) — ficha del plugin Minutes Conversation Memory, leído el 23 de diciembre de 2026.
+- O Minutes 0.46.0 é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado, e guarda cada um como um arquivo Markdown. Segundo o README, ele não tem plano pago e a gravação, a transcrição e o armazenamento rodam no seu próprio computador; um assistente na nuvem que você 
+- **O Minutes é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado em arquivos Markdown para clientes MCP.** Segundo o README (lido em 23 de dezembro de 2026), tudo roda no seu computador, sem plano pago. A PromptQuorum não o testou.
+- Licença MIT e, segundo o README, sem plano pago; aplicativo de desktop para Macs com Apple Silicon e Windows e versão de linha de comando para Linux; o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026.
+- Repositório criado em março de 2026; a versão 0.46.0 saiu em 21 de dezembro de 2026 e a última correção de código no ramo principal é de 22 de dezembro de 2026 (última atualização do projeto, sem aviso de abandono).
+- O que não pôde ser verificado
+- Instale o aplicativo de desktop pela página de versões do GitHub ou pelo Homebrew: DMG para Macs com Apple Silicon, arquivo de instalação ou ZIP para Windows; o Linux tem um programa de linha de comando já compilado.
+- A página de privacidade do desenvolvedor (datada de 23 de março de 2026) diz que o app não tem telemetria, relatórios de falhas ou conta, enquanto a página de segurança acrescenta que a instalação e as atualizações podem baixar modelos e software. O README e as notas da versão 0.36.0 descrevem ainda
+- Ele é desenvolvido abertamente em [github.com/silverstein/minutes](https://github.com/silverstein/minutes); o repositório o descreve como uma alternativa local-first a serviços de notas hospedados como Granola e Otter, que Claude Code, Codex, Cursor e qualquer cliente MCP podem consultar. O repositó
+- A versão v0.46.0 traz um DMG para Macs com Apple Silicon, um EXE de instalação, um ZIP portátil e um EXE avulso para o aplicativo de desktop do Windows, um ZIP de linha de comando para Windows, um programa de linha de comando para Linux e uma extensão para o Claude Desktop. O README também documenta
+- Baixe pela [página de versões do GitHub](https://github.com/silverstein/minutes/releases/latest). A PromptQuorum não executou os instaladores. Segundo o guia de instalação, o cask do Mac e o canal de atualizações são notarizados, mas o instalador do Windows está atualmente sem assinatura; ele recome
+- x64; EXE de instalação ou ZIP
+- O programa de Linux já compilado exige glibc 2.36 ou mais recente e as bibliotecas ALSA e PipeWire; o README cita Debian 12 e Ubuntu 24.04 ou uma distribuição compatível. Segundo o guia de instalação, os binários do macOS ativam o Metal, enquanto as versões com CUDA, ROCm e Vulkan são opcionais e ex
+- Ditado: segure uma tecla e fale; no Mac o texto é digitado no cursor, no Windows e no Linux ele vai para a área de transferência, e cada ditado também é salvo como arquivo Markdown. Segundo o site, regras no seu dispositivo tratam autocorreções e comandos de voz. Segundo o guia de instalação, o atal
+- Chamadas ao vivo: as notas da versão 0.46.0 descrevem a identificação de falantes durante a transcrição ao vivo, e as da série 0.41.x descrevem um Live Meeting Doc.
+- Voice Live: o README e as notas da versão 0.36.0 descrevem uma função experimental e opcional do macOS, desativada por padrão, que exige um consentimento na primeira execução e a sua própria chave de API do Gemini.
+- Se você conectar um assistente na nuvem ou uma ferramenta de resumo, o contexto que você autoriza é enviado a esse provedor conforme os termos dele; segundo o desenvolvedor, um modelo local ou dispensar os resumos mantém o fluxo no seu dispositivo. Arquivos copiados para uma pasta sincronizada segue
+- Usuários de Mac com Apple Silicon e de Windows que querem um único aplicativo para gravar reuniões e ditar, sem plano pago segundo o README.
+- O que não pôde ser verificado
+- Não serve: quem precisa hoje de um instalador do Windows assinado; segundo o guia de instalação, ele está atualmente sem assinatura.
+- Não verificado: quanta memória um modelo de voz específico exige.
+- Segundo o site, o ditado é digitado no cursor no Mac e copiado para a área de transferência no Windows e no Linux. Segundo o guia de instalação, o atalho nativo de ditado continua exclusivo do macOS por enquanto. A versão traz um instalador de desktop para Windows e um ZIP; no Linux, a versão já com
+- Onde fica o código-fonte do Minutes e com que frequência ele é atualizado?
+- Segundo o [repositório do GitHub](https://github.com/silverstein/minutes), o código-fonte é público sob a licença MIT. O GitHub lista 25 versões entre a 0.34.0 de 17 de novembro de 2026 e a 0.46.0 de 21 de dezembro de 2026, com commits no ramo principal até 23 de dezembro de 2026. Com versões tão fr
+- Segundo o README, o Minutes é gratuito e tem licença MIT, sem plano pago para qualquer parte do repositório. Um assistente na nuvem conectado é cobrado pelo próprio provedor, conforme os termos dele. A PromptQuorum leu, para isso, apenas o README e a licença do repositório.
+- Segundo o guia de instalação, o aplicativo de desktop é um DMG para Apple Silicon no macOS e um EXE de instalação ou um ZIP portátil no Windows. Os Macs com Intel compilam a partir do código-fonte, e a versão de Linux já compilada é um binário de linha de comando sem aplicativo de desktop. A PromptQ
+- O README e o guia de instalação não publicam requisito mínimo de memória ou de GPU, e o modelo de voz escolhido muda a carga no seu computador. Os documentos citam o macOS 15 para o aplicativo de desktop, glibc 2.36 ou mais recente para o binário de Linux já compilado e Node.js 22 como versão recome
+- O Minutes transcreve japonês, coreano ou alemão?
+- Segundo o guia de instalação, `minutes record --language` aceita um código de idioma ISO 639-1 (ja para japonês, ko para coreano, de para alemão), e o mecanismo Parakeet é descrito como um modelo multilíngue mais recente para inglês, francês, espanhol e outros idiomas europeus. Os documentos lidos p
+- O Minutes está no diretório de conectores do Claude?
+- Segundo a [página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory), lida em 23 de dezembro de 2026, existe um plugin chamado “Minutes Conversation Memory”, listado em março de 2026. A página diz que o mecanismo do Minutes precisa ser instalado localmente 
+- No papel, ele cobre muita coisa e é desenvolvido ativamente: o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026, e o ramo principal teve commits até 23 de dezembro de 2026. Segundo o desenvolvedor, a transcrição e o armazenamento ficam no seu computador, e o site mostra exemplos
+- As contrapartidas também são reais: o repositório tem apenas alguns meses, a PromptQuorum não encontrou endereço de empresa, aviso legal ou página de termos, não há aplicativo de desktop já compilado para Macs com Intel, o Linux só tem linha de comando, o guia de instalação indica que o instalador d
+- [Site do Minutes](https://useminutes.app) — funções, plataformas e links, lido em 23 de dezembro de 2026.
+- [Página de privacidade](https://useminutes.app/privacy) — declarações do desenvolvedor sobre os dados (datadas de 23 de março de 2026), lido em 23 de dezembro de 2026.
+- [Página de segurança](https://useminutes.app/security) — o que fica no dispositivo e o que toca a rede, lido em 23 de dezembro de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuração do MCP e clientes compatíveis, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/silverstein/minutes) — licença, data de criação e últimos commits, lido em 23 de dezembro de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funções, instalação e resumo de privacidade, lido em 23 de dezembro de 2026.
+- [Guia de instalação](https://github.com/silverstein/minutes/blob/main/docs/install.md) — pacotes por plataforma e requisitos, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/silverstein/minutes/releases) — datas de versão, pacotes e notas da 0.46.0, lido em 23 de dezembro de 2026.
+- [Guia de funções](https://github.com/silverstein/minutes/blob/main/docs/features.md) — ditado e funções ao vivo, lido em 23 de dezembro de 2026.
+- [Página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — página do plugin Minutes Conversation Memory, lido em 23 de dezembro de 2026.
+- Minutes 0.46.0は、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存する、MITライセンスのアプリです。READMEによると、有料プランはなく、録音・文字起こし・保存は自分のパソコン上で行われます。接続するクラウドアシスタントには独自のサインインまたはキーが必要です。Claude Code、Codex、Cursorなどの任意のMCPクライアントがそのファイルを検索し、回答の元になったファイルを示せます。このレビューは公式サイトと、インストールガイドやリリースノートを含むGitHubリポジトリに基づき、2026年12月23日に読み取った内容
+- **Minutesは、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存するMITライセンスのアプリで、MCPクライアントがそのファイルを検索できます。** READMEによると（2026年12月23日に読み取った）、録音・文字起こし・保存はお使いのパソコン上で動き、有料プランはありません。PromptQuorumは検証していません。
+- MITライセンスで、READMEによると有料プランはありません。Apple SiliconのMacとWindows向けのデスクトップアプリ、Linux向けのコマンドライン版があり、GitHubには2026年11月17日から12月21日の間に25回のリリースが載っています。
+- リポジトリは2026年3月に作成され、バージョン0.46.0は2026年12月21日にリリースされました。メインブランチの最新のコード修正は2026年12月22日付です（最後の上流更新。放置警告なし）。
+- デスクトップアプリはGitHubのリリースページかHomebrewから入れます。Apple SiliconのMacはDMG、Windowsはセットアップファイルまたはzip、Linuxはビルド済みのコマンドライン版です。
+- 開発元のプライバシーページ（2026年3月23日付）は、テレメトリー、クラッシュレポート、アカウントがないと述べています。一方セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があると補足しています。READMEとバージョン0.36.0のリリースノートは、自分のGemini APIキーを使うmacOS向けのオプション機能Voice Liveも説明していますが、プライバシーページには記載がありません。PromptQuorumはネットワーク通信を調べていないため、開発元の記述以上にこれらの主張は確認できません。
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)で公開開発されており、リポジトリはGranolaやOtterのようなホスト型メモサービスに対するローカル優先の代替で、Claude Code、Codex、Cursor、任意のMCPクライアントが問い合わせられる、と説明しています。リポジトリは2026年3月に作成されました。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチには12月22日にコード修正がありました。最後の上
+- v0.46.0のリリースには、Apple Silicon向けMacのDMG、Windowsデスクトップアプリ用のセットアップEXE・ポータブルzip・単体EXE、Windows用コマンドラインzip、Linux用コマンドラインバイナリ、Claude Desktop用拡張機能が並んでいます。READMEはHomebrewとCargoでのインストールも説明しており、インストールガイドによると、Homebrewのcaskと更新フィードはApple Silicon版に対応し、IntelのMacはソースからビルドします。
+- ダウンロードは[GitHubのリリースページ](https://github.com/silverstein/minutes/releases/latest)から行います。PromptQuorumはインストーラーを実行していません。インストールガイドはMacのcaskと更新フィードを公証済みとしていますが、Windows用インストーラーは現在署名されておらず、単体EXEよりインストーラーかZIPを使うよう勧めています。公式サイトの[利用規約](https://useminutes.app/terms)、[概要](https://useminutes.app/about)、[運営者情報](htt
+- ビルド済みのLinuxバイナリにはglibc 2.36以降とALSA、PipeWireのライブラリが必要です。READMEはDebian 12、Ubuntu 24.04、または互換のディストリビューションを挙げています。インストールガイドによると、macOSのリリースバイナリはMetalを有効にしており、CUDA、ROCm、Vulkanのビルドは任意で実験的です。デスクトップアプリについてインストールガイドが挙げているのはmacOS 15です。
+- 音声入力：キーを押し続けて話します。Macではカーソル位置に入力され、WindowsとLinuxではクリップボードに入り、すべての音声入力はMarkdownファイルとしても保存されます。公式サイトによると、言い直しや音声コマンドは端末上のルールで処理されます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。
+- ライブ通話：0.46.0のリリースノートは、ライブ文字起こし中の話者ラベル付けを説明し、0.41.xのノートはLive Meeting Docを説明しています。
+- Voice Live：READMEと0.36.0のノートは、初回起動時の同意と自分のGemini APIキーが必要で、既定ではオフになっている実験的なmacOSのオプション機能を説明しています。
+- クラウドのアシスタントや要約ツールを接続すると、許可した文脈がそのプロバイダーの規約のもとで送られます。開発元によると、ローカルモデルを使うか要約を使わなければ、処理は端末内にとどまります。同期フォルダにコピーしたファイルは、そのサービスの設定に従います。READMEと0.36.0のノートが説明するVoice Liveはオプション機能で、自分で用意したGemini APIキーを使います。Googleに何が送られるかは、PromptQuorumは調べていません。
+- Apple SiliconのMacやWindowsで、会議の録音と音声入力を1つのアプリで済ませたい人（READMEによると有料プランはありません）。
+- 向かない人：今すぐコード署名済みのWindows用インストーラーが必要な人。インストールガイドによると、現在は署名されていません。
+- 未確認：特定の音声モデルがどれだけメモリを必要とするか。
+- 公式サイトによると、音声入力はMacではカーソル位置に入力され、WindowsとLinuxではクリップボードにコピーされます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。リリースにはWindows用のデスクトップインストーラーとZIPがあり、Linux向けのビルド済みリリースはコマンドラインツールです。
+- Minutesのソースコードはどこにあり、どのくらいの頻度で更新されますか？
+- [GitHubリポジトリ](https://github.com/silverstein/minutes)によると、ソースコードはMITライセンスで公開されています。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチへのコミットは2026年12月23日まであります。リリースがこれだけ頻繁なため、ここで説明した機能はすでに変わっている可能性があります。
+- READMEによると、Minutesは無料でMITライセンスであり、リポジトリ内のものに有料プランはありません。接続するクラウドアシスタントは、そのプロバイダーが自社の規約に基づいて課金します。PromptQuorumが確認したのはREADMEとリポジトリのライセンスのみです。
+- インストールガイドによると、デスクトップアプリはmacOS向けのApple Silicon用DMGと、Windows向けのセットアップEXEまたはポータブルZIPです。Intel Macはソースからビルドし、Linuxのビルド済みリリースはデスクトップアプリのないコマンドラインのバイナリです。PromptQuorumはインストーラーを実行していません。
+- READMEとインストールガイドには、メモリやGPUの最小要件は載っておらず、選ぶ音声モデルによってパソコンの負荷は変わります。記載があるのは、デスクトップアプリ向けのmacOS 15、ビルド済みLinuxバイナリ向けのglibc 2.36以降、MCPサーバー向けの推奨Node.js 22です。PromptQuorumはメモリ使用量を測定していません。
+- Minutesは日本語、韓国語、ドイツ語を文字起こしできますか？
+- インストールガイドによると、`minutes record --language`にはISO 639-1の言語コードを指定できます（日本語はja、韓国語はko、ドイツ語はde）。Parakeetエンジンは、英語、フランス語、スペイン語などヨーロッパ言語に対応する新しい多言語モデルとされています。PromptQuorumが読んだ文書には日本語、韓国語、ドイツ語の精度は載っておらず、PromptQuorumは言語ごとの検証を行っていません。
+- MinutesはClaudeのコネクタディレクトリに載っていますか？
+- [Claudeのマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory)（2026年12月23日に読み取った）によると、「Minutes Conversation Memory」というプラグインが2026年3月に掲載されています。掲載ページは、Minutesのエンジンをローカルにインストールする必要があり、拡張機能は通常、初回起動時にそれをダウンロードすると述べ、信頼できる開発者のプラグインだけを使うようAnthropicの注意書きも表示しています。PromptQuorumはこ
+- 机上では守備範囲が広く、開発も活発です。GitHubには2026年11月17日から12月21日の間に25回のリリースが載っており、メインブランチには12月23日にもコミットがありました。開発元によると文字起こしと保存はパソコン上にとどまり、公式サイトには、接続したアシスタントが元のファイルを示す回答の例があります。
+- トレードオフもあります。リポジトリはまだ数か月しか経っておらず、会社の住所、運営者情報（インプリント）のページ、利用規約ページは見つかりませんでした。Intel Mac向けのビルド済みデスクトップアプリはなく、Linuxはコマンドラインのみで、インストールガイドによるとWindows用インストーラーは署名されていません。リリースの間隔が短く、ここで説明した内容はすでに古くなっている可能性があります。PromptQuorumは何も検証していません。頼る前に、関係者全員の同意を得たうえで、いくつかの録音で試してください。
+- [Minutes公式サイト](https://useminutes.app) — 機能、対応プラットフォーム、リンク。2026年12月23日に読み取った。
+- [プライバシーページ](https://useminutes.app/privacy) — データに関する開発元の記述（2026年3月23日付）。2026年12月23日に読み取った。
+- [セキュリティページ](https://useminutes.app/security) — 端末内にとどまるものとネットワークに触れるもの。2026年12月23日に読み取った。
+- [エージェント向けページ](https://useminutes.app/for-agents) — MCPの設定と対応クライアント。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/silverstein/minutes) — ライセンス、作成日、最新のコミット。2026年12月23日に読み取った。
+- [README](https://github.com/silverstein/minutes#readme) — 機能、インストール、プライバシーの要約。2026年12月23日に読み取った。
+- [インストールガイド](https://github.com/silverstein/minutes/blob/main/docs/install.md) — プラットフォーム別パッケージと要件。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/silverstein/minutes/releases) — リリース日、パッケージ、0.46.0のノート。2026年12月23日に読み取った。
+- [機能ガイド](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 音声入力とライブ機能。2026年12月23日に読み取った。
+- [Claudeマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memoryプラグインの掲載。2026年12月23日に読み取った。
+- Minutes 0.46.0 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，并把每一条保存为 Markdown 文件。根据其 README，它没有付费层级，录音、转写和存储都在你自己的电脑上进行；你连接的云端助手有各自的登录或密钥。Claude Code、Codex、Cursor 或任何其他 MCP 客户端都可以检索这些文件，并指出答案来自哪个文件。本解读基于官方网站以及 GitHub 仓库（含安装指南和版本说明），读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自试用这款应用。
+- **Minutes 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，保存为 Markdown 文件，供 MCP 客户端检索。** 根据其 README（读取于 2026 年 12 月 23 日），录音、转写和存储都在你的电脑上进行，没有付费层级。PromptQuorum 没有试用过它。
+- 采用 MIT 许可证，根据其 README 没有付费层级；提供面向 Apple Silicon Mac 和 Windows 的桌面应用以及面向 Linux 的命令行版本；GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本。
+- 仓库创建于 2026 年 3 月；0.46.0 版本发布于 2026 年 12 月 21 日，主分支最近一次代码修复的日期是 2026 年 12 月 22 日（最近一次上游更新，无停更警告）。
+- 从 GitHub 发布页或通过 Homebrew 安装桌面应用：Apple Silicon Mac 用 DMG，Windows 用安装程序或 ZIP；Linux 提供预编译的命令行程序。
+- 开发者的隐私页面（日期为 2026 年 3 月 23 日）称没有遥测、崩溃报告和账号，而其安全页面补充说，安装设置和更新可能会下载模型和软件。README 和 0.36.0 版本说明还描述了 macOS 上可选的 Voice Live 功能，需要你自己的 Gemini API 密钥；隐私页面没有提到它。PromptQuorum 没有检查网络流量，除开发者所写之外，无法确认这些说法。
+- 它在 [github.com/silverstein/minutes](https://github.com/silverstein/minutes) 上公开开发，仓库把它描述为 Granola、Otter 等托管式笔记服务的本地优先替代品，Claude Code、Codex、Cursor 和任何 MCP 客户端都可以查询它。仓库创建于 2026 年 3 月。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支在 2026 年 12 月 22 日有一次代码修复，因此最近一次上游更新是 2026 年 12 月 2
+- v0.46.0 版本提供面向 Apple Silicon Mac 的 DMG、面向 Windows 桌面应用的安装 EXE、便携 ZIP 和裸 EXE、Windows 命令行 ZIP、Linux 命令行程序以及 Claude Desktop 扩展。README 还介绍了 Homebrew 和 Cargo 安装方式，安装指南说明 Homebrew cask 和更新源对应 Apple Silicon 版本，Intel Mac 需要从源码构建。
+- 请从 [GitHub 发布页](https://github.com/silverstein/minutes/releases/latest)下载。PromptQuorum 没有运行这些安装程序；安装指南称 Mac 的 cask 和更新源已通过公证，但 Windows 安装程序目前未签名，并建议使用安装程序或 ZIP，而不是裸 EXE。官网上的[条款](https://useminutes.app/terms)、[关于](https://useminutes.app/about)、[运营者信息](https://useminutes.app/imprint)和[联系](https://usem
+- 预编译的 Linux 程序需要 glibc 2.36 或更新版本，以及 ALSA 和 PipeWire 库；README 提到 Debian 12 和 Ubuntu 24.04 或兼容的发行版。据安装指南，macOS 发布版二进制启用了 Metal，而 CUDA、ROCm 和 Vulkan 构建是可选的实验性功能。安装指南为桌面应用提到的版本是 macOS 15。
+- 听写：按住按键说话；Mac 上文字输入到光标处，Windows 和 Linux 上则进入剪贴板，每次听写还会另存为 Markdown 文件。据官网所述，自我纠正和语音指令由你设备上的规则处理。据安装指南，原生听写快捷键目前仍仅限 macOS。
+- 实时通话：0.46.0 的版本说明介绍了实时转写中的说话人标注，0.41.x 的版本说明则介绍了 Live Meeting Doc。
+- Voice Live：README 和 0.36.0 的版本说明描述了一项实验性、可选的 macOS 功能，默认关闭，需要在首次运行时同意隐私提示，并使用你自己的 Gemini API 密钥。
+- 如果你连接云端助手或摘要工具，你授权的上下文会按该服务商的条款发送给它；据开发者称，使用本地模型或不生成摘要，可让整个流程留在你的设备上。复制到同步文件夹的文件遵循该同步服务的设置。README 和 0.36.0 版本说明中的 Voice Live 是可选功能，使用你自己提供的 Gemini API 密钥；PromptQuorum 没有检查它会向 Google 发送什么。
+- 想用一款应用同时完成会议录音和听写的 Apple Silicon Mac 与 Windows 用户（据其 README 没有付费层级）。
+- 不适合：现在就需要带代码签名的 Windows 安装程序的人；据安装指南，该安装程序目前未签名。
+- 据官网所述，听写内容在 Mac 上输入到光标处，在 Windows 和 Linux 上复制到剪贴板。据安装指南，原生听写快捷键目前仍仅限 macOS。发布版提供 Windows 桌面安装程序和 ZIP；在 Linux 上，预编译版本是命令行工具。
+- 据 [GitHub 仓库](https://github.com/silverstein/minutes)，源代码以 MIT 许可证公开。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支提交持续到 2026 年 12 月 23 日。版本发布如此频繁，这里描述的功能可能已经变化。
+- 据 README，Minutes 免费并采用 MIT 许可证，仓库中的内容没有付费层级。你接入的云端助手由其自身的提供方按其条款计费。PromptQuorum 仅阅读了 README 和仓库许可证。
+- 据安装指南，桌面应用在 macOS 上是 Apple Silicon 版 DMG，在 Windows 上是安装程序 EXE 或便携 ZIP。Intel Mac 需从源码构建，Linux 上的预编译版本是没有桌面应用的命令行二进制文件。PromptQuorum 没有运行这些安装程序。
+- README 和安装指南没有公布内存或 GPU 的最低要求，所选语音模型会改变电脑的负载。文档提到的有：桌面应用需要 macOS 15，预编译 Linux 二进制文件需要 glibc 2.36 或更新版本，MCP 服务器推荐使用 Node.js 22。PromptQuorum 没有测量内存占用。
+- 据安装指南，`minutes record --language` 接受 ISO 639-1 语言代码（日语为 ja，韩语为 ko，德语为 de），Parakeet 引擎被描述为支持英语、法语、西班牙语及更多欧洲语言的较新多语言模型。PromptQuorum 读到的文档没有公布日语、韩语或德语的准确度，PromptQuorum 也没有测试任何语言。
+- Minutes 在 Claude 的连接器目录中吗？
+- 据 [Claude 市场的上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory)（读取于 2026 年 12 月 23 日），有一个名为“Minutes Conversation Memory”的插件，上架于 2026 年 3 月。页面称 Minutes 引擎需要在本地安装，扩展通常在首次运行时下载它，并附有 Anthropic 关于只使用可信开发者插件的提示。PromptQuorum 没有安装或测试该插件。
+- 从纸面上看它覆盖面很广，开发也很活跃：GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本，主分支在 12 月 23 日仍有提交。开发者称转写和存储都留在你的电脑上，官网也展示了已连接助手给出的、注明来源文件的回答。
+- 代价同样真实：仓库只有几个月历史，没有找到公司地址、运营者信息页面或条款页面，Intel Mac 没有预编译的桌面应用，Linux 仅有命令行版本，安装指南称 Windows 安装程序未签名，而且版本发布很快，这里的细节可能已经过时。PromptQuorum 没有测试过任何内容。在依赖它之前，请先在征得所有人同意的前提下，用几段录音试一试。
+- [Minutes 官网](https://useminutes.app) — 功能、平台和链接，读取于 2026 年 12 月 23 日。
+- [隐私页面](https://useminutes.app/privacy) — 开发者关于数据的说明（日期为 2026 年 3 月 23 日），读取于 2026 年 12 月 23 日。
+- [安全页面](https://useminutes.app/security) — 哪些内容留在设备上、哪些会接触网络，读取于 2026 年 12 月 23 日。
+- [面向智能体页面](https://useminutes.app/for-agents) — MCP 设置和支持的客户端，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/silverstein/minutes) — 许可证、创建日期和最近的提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/silverstein/minutes#readme) — 功能、安装和隐私摘要，读取于 2026 年 12 月 23 日。
+- [安装指南](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 各平台安装包和系统要求，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/silverstein/minutes/releases) — 发布日期、安装包和 0.46.0 的版本说明，读取于 2026 年 12 月 23 日。
+- [功能指南](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 听写和实时功能，读取于 2026 年 12 月 23 日。
+- [Claude 市场上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 插件的上架信息，读取于 2026 年 12 月 23 日。
+- Minutes 0.46.0은 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 하나씩 Markdown 파일로 보관하는 MIT 라이선스 앱입니다. README에 따르면 유료 등급이 없고 녹음, 전사, 저장은 사용자의 컴퓨터에서 이루어지며, 연결하는 클라우드 어시스턴트에는 자체 로그인이나 키가 필요합니다. Claude Code, Codex, Cursor 등 모든 MCP 클라이언트가 그 파일을 검색하고 답변의 출처 파일을 알려 줄 수 있습니다. 이 리뷰는 공식 웹사이트와 설치 가이드, 릴리스 노트가 있는 GitHub 저장소를 바탕으로 하며 
+- **Minutes는 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 Markdown 파일로 저장하는 MIT 라이선스 앱이며, MCP 클라이언트가 그 파일을 검색할 수 있습니다.** README에 따르면(2026년 12월 23일에 읽음) 녹음, 전사, 저장은 사용자의 컴퓨터에서 실행되고 유료 등급은 없습니다. PromptQuorum은 직접 검증하지 않았습니다.
+- MIT 라이선스이며 README에 따르면 유료 등급이 없습니다. Apple Silicon Mac과 Windows용 데스크톱 앱, Linux용 명령줄 버전이 있으며, GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있습니다.
+- 저장소는 2026년 3월에 만들어졌고, 0.46.0 버전은 2026년 12월 21일에 출시되었습니다. 메인 브랜치의 최신 코드 수정은 2026년 12월 22일자입니다(마지막 업스트림 업데이트, 방치 경고 없음).
+- 데스크톱 앱은 GitHub 릴리스 페이지나 Homebrew로 설치합니다. Apple Silicon Mac은 DMG, Windows는 설치 파일 또는 ZIP이며, Linux에는 빌드된 명령줄 바이너리가 있습니다.
+- 개발사의 개인정보 페이지(2026년 3월 23일자)는 원격 측정, 충돌 보고, 계정이 없다고 밝히지만, 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있다고 덧붙입니다. README와 0.36.0 릴리스 노트는 사용자의 Gemini API 키를 쓰는 macOS용 선택 기능 Voice Live도 설명하지만, 개인정보 페이지에는 언급이 없습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사가 쓴 내용 이상으로 이 주장들을 확인할 수 없습니다.
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)에서 공개 개발되며, 저장소는 Granola, Otter 같은 호스팅형 노트 서비스에 대한 로컬 우선 대안으로 소개하고, Claude Code, Codex, Cursor 및 모든 MCP 클라이언트가 조회할 수 있다고 설명합니다. 저장소는 2026년 3월에 만들어졌습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치에
+- v0.46.0 릴리스에는 Apple Silicon Mac용 DMG, Windows 데스크톱 앱용 설치 EXE·휴대용 ZIP·단독 EXE, Windows 명령줄 ZIP, Linux 명령줄 바이너리, Claude Desktop 확장이 올라와 있습니다. README는 Homebrew와 Cargo 설치도 안내하며, 설치 가이드에 따르면 Homebrew cask와 업데이트 피드는 Apple Silicon 빌드를 따르고 Intel Mac은 소스에서 빌드해야 합니다.
+- [GitHub 릴리스 페이지](https://github.com/silverstein/minutes/releases/latest)에서 내려받습니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다. 설치 가이드는 Mac cask와 업데이트 피드가 공증되었다고 하지만, Windows 설치 프로그램은 현재 서명되지 않았으며 단독 EXE보다 설치 프로그램이나 ZIP을 쓰라고 권합니다. 공식 사이트의 [이용약관](https://useminutes.app/terms), [소개](https://useminutes.app/about
+- 빌드된 Linux 바이너리에는 glibc 2.36 이상과 ALSA, PipeWire 라이브러리가 필요합니다. README는 Debian 12와 Ubuntu 24.04 또는 호환 배포판을 들고 있습니다. 설치 가이드에 따르면 macOS 릴리스 바이너리는 Metal을 켜 두며, CUDA, ROCm, Vulkan 빌드는 선택 사항이고 실험적입니다. 설치 가이드가 데스크톱 앱에 대해 언급하는 버전은 macOS 15입니다.
+- 받아쓰기: 키를 누른 채 말합니다. Mac에서는 커서 위치에 입력되고, Windows와 Linux에서는 클립보드로 들어가며, 모든 받아쓰기는 Markdown 파일로도 저장됩니다. 공식 사이트에 따르면 말 고침과 음성 명령은 기기의 규칙으로 처리됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다.
+- 실시간 통화: 0.46.0 릴리스 노트는 실시간 전사 중 화자 구분 표시를 설명하고, 0.41.x 노트는 Live Meeting Doc을 설명합니다.
+- Voice Live: README와 0.36.0 노트는 첫 실행 시 동의와 사용자의 Gemini API 키가 필요하며 기본적으로 꺼져 있는 실험적인 macOS 선택 기능을 설명합니다.
+- 클라우드 어시스턴트나 요약 도구를 연결하면 허용한 맥락이 해당 제공업체의 약관에 따라 전송됩니다. 개발사에 따르면 로컬 모델을 쓰거나 요약을 생략하면 작업이 기기 안에 머뭅니다. 동기화 폴더에 복사한 파일은 해당 서비스의 설정을 따릅니다. README와 0.36.0 노트가 설명하는 Voice Live는 선택 기능이며 사용자가 직접 마련한 Gemini API 키를 씁니다. PromptQuorum은 이 기능이 Google로 무엇을 보내는지 확인하지 않았습니다.
+- 회의 녹음과 받아쓰기를 앱 하나로 해결하려는 Apple Silicon Mac과 Windows 사용자(README에 따르면 유료 등급이 없습니다).
+- 맞지 않는 경우: 지금 코드 서명된 Windows 설치 프로그램이 필요한 분. 설치 가이드에 따르면 현재는 서명되지 않았습니다.
+- 확인되지 않음: 특정 음성 모델이 필요로 하는 메모리 양.
+- 공식 사이트에 따르면 받아쓰기는 Mac에서는 커서 위치에 입력되고 Windows와 Linux에서는 클립보드로 복사됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다. 릴리스에는 Windows 데스크톱 설치 프로그램과 ZIP이 있으며, Linux용 빌드된 릴리스는 명령줄 도구입니다.
+- Minutes의 소스 코드는 어디에 있고 얼마나 자주 업데이트됩니까?
+- [GitHub 저장소](https://github.com/silverstein/minutes)에 따르면 소스 코드는 MIT 라이선스로 공개되어 있습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치 커밋은 2026년 12월 23일까지 있습니다. 릴리스가 이렇게 잦아 여기서 설명한 기능은 이미 바뀌었을 수 있습니다.
+- README에 따르면 Minutes는 무료이며 MIT 라이선스이고, 저장소의 어떤 부분에도 유료 등급이 없습니다. 연결하는 클라우드 어시스턴트는 해당 제공업체가 자체 약관에 따라 요금을 청구합니다. PromptQuorum은 이를 위해 README와 저장소 라이선스만 읽었습니다.
+- 설치 가이드에 따르면 데스크톱 앱은 macOS용 Apple Silicon DMG와 Windows용 설치 EXE 또는 휴대용 ZIP입니다. Intel Mac은 소스에서 빌드해야 하며, Linux의 사전 빌드 배포판은 데스크톱 앱 없는 명령줄 바이너리입니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다.
+- README와 설치 가이드는 메모리나 GPU 최소 사양을 공개하지 않으며, 선택한 음성 모델에 따라 컴퓨터의 부담이 달라집니다. 문서에 언급된 것은 데스크톱 앱용 macOS 15, 사전 빌드 Linux 바이너리용 glibc 2.36 이상, MCP 서버용 권장 Node.js 22입니다. PromptQuorum은 메모리 사용량을 측정하지 않았습니다.
+- Minutes는 일본어, 한국어, 독일어를 전사합니까?
+- 설치 가이드에 따르면 `minutes record --language`에는 ISO 639-1 언어 코드를 지정할 수 있습니다(일본어는 ja, 한국어는 ko, 독일어는 de). Parakeet 엔진은 영어, 프랑스어, 스페인어와 그 밖의 유럽 언어를 지원하는 비교적 새로운 다국어 모델로 설명됩니다. PromptQuorum이 읽은 문서에는 일본어, 한국어, 독일어의 정확도가 공개되어 있지 않으며, PromptQuorum은 언어별 테스트를 하지 않았습니다.
+- Minutes는 Claude 커넥터 디렉터리에 올라 있습니까?
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory)(2026년 12월 23일에 읽음)에 따르면 "Minutes Conversation Memory"라는 플러그인이 2026년 3월에 등록되어 있습니다. 이 페이지는 Minutes 엔진을 로컬에 설치해야 하며 확장이 보통 첫 실행 때 이를 내려받는다고 밝히고, 신뢰할 수 있는 개발자의 플러그인만 쓰라는 Anthropic의 안내도 싣고 있습니다. PromptQuorum은 이
+- 서류상으로는 다루는 범위가 넓고 개발도 활발합니다. GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있고 12월 23일에도 메인 브랜치 커밋이 있었습니다. 개발사에 따르면 전사와 저장은 컴퓨터에 머물고, 공식 사이트에는 연결된 어시스턴트가 출처 파일을 밝히는 답변 예시가 있습니다.
+- 단점도 분명합니다. 저장소는 생긴 지 몇 달밖에 되지 않았고, 회사 주소, 운영자 정보 페이지, 이용약관 페이지를 찾지 못했으며, Intel Mac용으로 빌드된 데스크톱 앱은 없고, Linux는 명령줄만 지원하며, 설치 가이드에 따르면 Windows 설치 프로그램은 서명되지 않았습니다. 릴리스가 매우 빨라 여기 적은 세부 사항은 이미 낡았을 수 있습니다. PromptQuorum은 아무것도 검증하지 않았습니다. 의존하기 전에 모든 관계자의 동의를 받아 몇 건의 녹음으로 먼저 시험해 보십시오.
+- [Minutes 웹사이트](https://useminutes.app) — 기능, 플랫폼, 링크. 2026년 12월 23일에 읽음.
+- [개인정보 페이지](https://useminutes.app/privacy) — 데이터에 관한 개발사의 설명(2026년 3월 23일자). 2026년 12월 23일에 읽음.
+- [보안 페이지](https://useminutes.app/security) — 기기에 남는 것과 네트워크에 닿는 것. 2026년 12월 23일에 읽음.
+- [에이전트용 페이지](https://useminutes.app/for-agents) — MCP 설정과 지원 클라이언트. 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/silverstein/minutes) — 라이선스, 생성일, 최근 커밋. 2026년 12월 23일에 읽음.
+- [README](https://github.com/silverstein/minutes#readme) — 기능, 설치, 개인정보 요약. 2026년 12월 23일에 읽음.
+- [설치 가이드](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 플랫폼별 패키지와 요구 사항. 2026년 12월 23일에 읽음.
+- [GitHub 릴리스](https://github.com/silverstein/minutes/releases) — 릴리스 날짜, 패키지, 0.46.0 노트. 2026년 12월 23일에 읽음.
+- [기능 가이드](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 받아쓰기와 실시간 기능. 2026년 12월 23일에 읽음.
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 플러그인 등록 정보. 2026년 12월 23일에 읽음.
+- Minutes 0.46.0 تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظ كلًا منها في ملف Markdown. وفق ملف README، لا توجد فئة مدفوعة، ويجري التسجيل والنسخ النصي والتخزين على حاسوبك؛ أما المساعد السحابي الذي تربطه فله تسجيل دخول أو مفتاح خاص به. ويمكن لـ Claude Code أو Codex أ
+- **Minutes تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظها كملفات Markdown يستطيع عملاء MCP البحث فيها.** وفق README (قُرئ في 23 ديسمبر 2026) يجري التسجيل والنسخ والتخزين على حاسوبك ولا توجد فئة مدفوعة. لم تختبره PromptQuorum.
+- برخصة MIT ولا توجد فئة مدفوعة وفق README؛ تطبيق سطح مكتب لأجهزة Mac بمعالج Apple Silicon ولنظام Windows، وإصدار بسطر الأوامر لنظام Linux؛ ويعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026.
+- أُنشئ المستودع في مارس 2026؛ وصدر الإصدار 0.46.0 في 21 ديسمبر 2026، وتاريخ آخر إصلاح برمجي في الفرع الرئيسي 22 ديسمبر 2026 (آخر تحديث للمشروع، بلا تحذير إهمال).
+- ثبّت تطبيق سطح المكتب من صفحة الإصدارات على GitHub أو عبر Homebrew: ملف DMG لأجهزة Mac بمعالج Apple Silicon وملف إعداد أو ZIP لنظام Windows؛ ويتوفر لنظام Linux برنامج جاهز بسطر الأوامر.
+- تقول صفحة الخصوصية لدى المطوّر، المؤرخة في 23 مارس 2026، إنه لا توجد قياسات عن بُعد ولا تقارير أعطال ولا حساب، بينما تضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات. ويصف README وملاحظات الإصدار 0.36.0 أيضًا ميزة Voice Live الاختيارية على macOS التي تعمل بمفتاح Gemini API الخاص بك، ول
+- يُطوَّر علنًا على [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ويصفه مستودعه بأنه بديل محلي أولًا لخدمات الملاحظات المستضافة مثل Granola وOtter، ويمكن لـ Claude Code وCodex وCursor وأي عميل MCP الاستعلام عنه. أُنشئ المستودع في مارس 2026. ويعرض GitHub 25 إصدارًا من 0.34.0 
+- يعرض الإصدار v0.46.0 ملف DMG لأجهزة Mac بمعالج Apple Silicon، وملف إعداد EXE ونسخة ZIP محمولة وملف EXE مستقلًا لتطبيق سطح المكتب على Windows، وملف ZIP لسطر الأوامر على Windows، وبرنامجًا بسطر الأوامر لنظام Linux، وإضافة لـ Claude Desktop. ويوثّق README أيضًا التثبيت عبر Homebrew وCargo، ويقول دليل ا
+- نزّل الحزم من [صفحة إصدارات GitHub](https://github.com/silverstein/minutes/releases/latest). لم تشغّل PromptQuorum برامج التثبيت؛ ويصف دليل التثبيت cask الخاص بـ Mac وقناة التحديثات بأنهما موثّقان (notarized)، لكنه يقول إن مثبّت Windows غير موقّع حاليًا، وينصح باستخدام المثبّت أو ملف ZIP بدل ملف EXE
+- x64؛ ملف إعداد EXE أو ZIP
+- CLI بنظام x64؛ glibc 2.36+
+- يحتاج برنامج Linux الجاهز إلى glibc 2.36 أو أحدث ومكتبتَي ALSA وPipeWire؛ ويذكر README نظامَي Debian 12 وUbuntu 24.04 أو توزيعة متوافقة. ووفق دليل التثبيت تفعّل ملفات macOS التنفيذية ميزة Metal، بينما تُعد إصدارات CUDA وROCm وVulkan اختيارية وتجريبية. وmacOS 15 هو الإصدار الذي يذكره دليل التثبيت لتط
+- الإملاء: اضغط مفتاحًا وتحدّث؛ على Mac يُكتب النص عند المؤشر، وعلى Windows وLinux يذهب إلى الحافظة، ويُحفظ كل إملاء أيضًا كملف Markdown. وتعالج قواعد على جهازك التصحيح الذاتي والأوامر الصوتية، بحسب الموقع. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط.
+- المكالمات المباشرة: تصف ملاحظات الإصدار 0.46.0 تمييز المتحدثين أثناء النسخ النصي المباشر، وتصف ملاحظات الإصدارات 0.41.x مستند اجتماع مباشر (Live Meeting Doc).
+- Voice Live: يصف README وملاحظات الإصدار 0.36.0 ميزة تجريبية اختيارية على macOS، معطّلة افتراضيًا، تتطلب موافقة عند أول تشغيل ومفتاح Gemini API الخاص بك.
+- إذا ربطت مساعدًا سحابيًا أو أداة تلخيص سحابية، يُرسل السياق الذي تأذن به إلى ذلك المزوّد وفق شروطه؛ ويقول المطوّر إن النموذج المحلي، أو الاستغناء عن الملخصات، يُبقي سير العمل على جهازك. والملفات التي تنسخها إلى مجلد متزامن تتبع إعدادات تلك الخدمة. أما ميزة Voice Live الموصوفة في README وملاحظات الإص
+- مستخدمو Mac بمعالج Apple Silicon ومستخدمو Windows الذين يريدون تطبيقًا واحدًا لتسجيل الاجتماعات والإملاء، دون فئة مدفوعة وفق README.
+- لا يناسب: من يحتاجون اليوم إلى مثبّت Windows موقّع؛ ووفق دليل التثبيت هو غير موقّع حاليًا.
+- غير متحقق منه: كم ذاكرة يحتاج نموذج صوتي بعينه.
+- وفق الموقع، يُكتب الإملاء عند المؤشر على Mac ويُنسخ إلى الحافظة على Windows وLinux. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط. يضم الإصدار مثبّت سطح مكتب لنظام Windows وملف ZIP؛ أما على Linux فالإصدار الجاهز هو أداة سطر الأوامر.
+- أين الشيفرة المصدرية لـ Minutes وكم مرة تُحدَّث؟
+- وفق [مستودع GitHub](https://github.com/silverstein/minutes)، الشيفرة المصدرية علنية برخصة MIT. ويعرض GitHub 25 إصدارًا بين 0.34.0 في 17 نوفمبر 2026 و0.46.0 في 21 ديسمبر 2026، مع إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ومع هذه الوتيرة السريعة قد تكون الميزات الموصوفة هنا قد تغيّرت.
+- بحسب README، تطبيق Minutes مجاني ومرخّص بترخيص MIT، ولا توجد فئة مدفوعة لأي شيء في المستودع. أما المساعد السحابي الذي تربطه فيحاسبك عليه مزوّده بموجب شروطه. ولم تقرأ PromptQuorum لهذا الغرض إلا README وترخيص المستودع.
+- بحسب دليل التثبيت، تطبيق سطح المكتب هو ملف DMG لأجهزة Apple Silicon على macOS وملف EXE للتثبيت أو ZIP محمول على Windows. أما أجهزة Mac بمعالج Intel فتُبنى من الشيفرة المصدرية، وعلى Linux الإصدار الجاهز ملف ثنائي لسطر الأوامر دون تطبيق سطح مكتب. لم تشغّل PromptQuorum برامج التثبيت.
+- لا ينشر README ودليل التثبيت حدًا أدنى للذاكرة أو لوحدة GPU، ونموذج الكلام الذي تختاره يغيّر مقدار الحمل على حاسوبك. وهما يذكران macOS 15 لتطبيق سطح المكتب، وglibc 2.36 أو أحدث للملف الثنائي الجاهز على Linux، وNode.js 22 إصدارًا موصى به لخادم MCP. لم تقس PromptQuorum استهلاك الذاكرة.
+- هل ينسخ Minutes اليابانية أو الكورية أو الألمانية نصيًا؟
+- وفق دليل التثبيت، يقبل الأمر `minutes record --language` رمز لغة بمعيار ISO 639-1 (ja لليابانية وko للكورية وde للألمانية)، ويوصف محرّك Parakeet بأنه نموذج متعدد اللغات أحدث للإنجليزية والفرنسية والإسبانية ولغات أوروبية أخرى. ولا تنشر الوثائق التي قرأتها PromptQuorum دقة النسخ لليابانية أو الكورية أ
+- هل Minutes مدرج في دليل موصّلات Claude؟
+- وفق [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory)، التي قُرئت في 23 ديسمبر 2026، توجد إضافة باسم «Minutes Conversation Memory» أُدرجت في مارس 2026. تقول الصفحة إن محرّك Minutes يجب تثبيته محليًا وإن الإضافة تنزّله عادةً عند أول تشغيل، وتعرض تنبيه An
+- على الورق يغطي الكثير، والتطوير نشط: يعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026، وكانت هناك إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ويقول المطوّر إن النسخ النصي والتخزين يبقيان على حاسوبك، ويعرض الموقع إجابات من مساعدين متصلين تذكر الملف الذي جاءت منه.
+- والمقايضات حقيقية: المستودع عمره أشهر قليلة فقط، ولم يُعثر على عنوان شركة أو صفحة بيانات المشغّل أو صفحة شروط، وليس لأجهزة Mac بمعالج Intel تطبيق سطح مكتب جاهز، وLinux بسطر الأوامر فقط، ويقول دليل التثبيت إن مثبّت Windows غير موقّع، والإصدارات تتوالى بسرعة فقد تكون التفاصيل الواردة هنا قديمة. لم تخت
+- [موقع Minutes](https://useminutes.app) — الميزات والمنصات والروابط، قُرئ في 23 ديسمبر 2026.
+- [صفحة الخصوصية](https://useminutes.app/privacy) — أقوال المطوّر عن البيانات، المؤرخة في 23 مارس 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأمان](https://useminutes.app/security) — ما يبقى على الجهاز وما يلامس الشبكة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الوكلاء](https://useminutes.app/for-agents) — إعداد MCP والعملاء المدعومون، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/silverstein/minutes) — الرخصة وتاريخ الإنشاء وآخر الإيداعات، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/silverstein/minutes#readme) — الميزات والتثبيت وملخص الخصوصية، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://github.com/silverstein/minutes/blob/main/docs/install.md) — الحزم حسب المنصة والمتطلبات، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/silverstein/minutes/releases) — تواريخ الإصدارات والحزم وملاحظات 0.46.0، قُرئ في 23 ديسمبر 2026.
+- [دليل الميزات](https://github.com/silverstein/minutes/blob/main/docs/features.md) — الإملاء والميزات المباشرة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — إدراج إضافة Minutes Conversation Memory، قُرئ في 23 ديسمبر 2026.
+
+## 2026-12-23 (vs origin/main)
+- Minutes Review: Open-Source Meeting Memory for AI Agents
+- Minutes 0.46.0 is an MIT-licensed app that records and transcribes meetings, voice memos and dictation and keeps each one as a Markdown file. According to its README, it has no paid tier and capture, transcription and storage run on your own computer; a cloud assistant you connect has its own sign-i
+- Minutes is an MIT app that records meetings, voice memos and dictation as Markdown files MCP clients can search; no paid tier per its README. Not tested.
+- Minutes: an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files for Claude, Codex and other MCP clients. Per its README; untested.
+- **Minutes is an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files MCP clients can search.** Per its README (read 23 December 2026), capture, transcription and storage run on your computer; no paid tier. PromptQuorum has not tested it.
+- MIT licensed, with no paid tier according to its README; a desktop app for Apple Silicon Macs and Windows and a command-line build for Linux; GitHub lists 25 releases between 17 November and 21 December 2026.
+- Repository created in March 2026; version 0.46.0 was released on 21 December 2026, and the latest code fix on the main branch is dated 22 December 2026 (last upstream update, no stale warning).
+- What Could Not Be Verified
+- Install the desktop app from the GitHub releases page or Homebrew: a DMG for Apple Silicon Macs, a setup file or ZIP for Windows; Linux gets a prebuilt command-line binary.
+- The developer\'s privacy page (dated 23 March 2026) says there is no telemetry, crash reporting or account, while its security page adds that setup and updates may download models and software. The README and the 0.36.0 release notes also describe an opt-in macOS Voice Live feature that works with y
+- Developed in the open at [github.com/silverstein/minutes](https://github.com/silverstein/minutes), the repository describes it as a local-first alternative to hosted note services such as Granola and Otter and says Claude Code, Codex, Cursor or any other MCP client can query it. The repository was c
+- The v0.46.0 release lists a DMG for Apple Silicon Macs, a setup EXE, a portable ZIP and a raw EXE for the Windows desktop app, a Windows command-line ZIP, a Linux command-line binary and a Claude Desktop extension. The README also documents Homebrew and Cargo installs, and the install guide says the
+- Download from the [GitHub releases page](https://github.com/silverstein/minutes/releases/latest). PromptQuorum did not run the installers. The install guide calls the Mac cask and update feed notarized, but says the Windows installer is currently unsigned and recommends the installer or ZIP over the
+- The prebuilt Linux binary needs glibc 2.36 or newer plus the ALSA and PipeWire libraries; the README names Debian 12 and Ubuntu 24.04 or a compatible distribution. According to the install guide, macOS release binaries enable Metal, while CUDA, ROCm and Vulkan builds are opt-in and experimental. mac
+- Dictation: hold a key and speak; on Mac the text is typed at the cursor, on Windows and Linux it goes to the clipboard, and every dictation is also saved as a Markdown file. According to the website, rules on your device handle self-corrections and voice commands. According to the install guide, the
+- Live calls: the 0.46.0 release notes describe live speaker labels during streaming transcription, and the 0.41.x notes describe a Live Meeting Doc.
+- Voice Live: the README and the 0.36.0 notes describe an experimental, opt-in macOS feature that is off by default, behind a first-run privacy consent and your own Gemini API key.
+- If you connect a cloud assistant or summarizer, whatever context you allow goes to that provider under its terms; according to the developer, using a local model or skipping summaries keeps the workflow on your device. Files you copy into a synced folder follow that sync service\'s settings. The Voi
+- Apple Silicon Mac and Windows users who want one app for meeting capture and dictation, with no paid tier according to its README.
+- What Could Not Be Verified
+- Not a fit: anyone who needs a code-signed Windows installer today; according to the install guide, it is currently unsigned.
+- Unverified: how much memory a given speech model needs.
+- According to the website, dictation is typed at the cursor on Mac and copied to the clipboard on Windows and Linux. According to the install guide, the native dictation hotkey remains macOS-only for now. The release has a Windows desktop installer and a ZIP; on Linux, the prebuilt release is a comma
+- Where is the Minutes source code, and how often does it update?
+- According to the [GitHub repository](https://github.com/silverstein/minutes), the source code is public under the MIT license. GitHub lists 25 releases between 0.34.0 on 17 November 2026 and 0.46.0 on 21 December 2026, with main-branch commits as recent as 23 December 2026. With releases this freque
+- According to its README, Minutes is free and MIT licensed, with no paid tier for anything in the repository. A cloud assistant you connect is billed by its own provider under its own terms. PromptQuorum read only the README and the repository license for this.
+- According to the install guide, the desktop app is an Apple Silicon DMG on macOS and a setup EXE or portable ZIP on Windows. Intel Macs build from source, and the prebuilt Linux release is a command-line binary without a desktop app. PromptQuorum did not run the installers.
+- The README and install guide publish no minimum memory or GPU requirement, and the speech model you pick changes the load on your computer. The documents name macOS 15 for the desktop app, glibc 2.36 or newer for the prebuilt Linux binary and Node.js 22 as the recommended version for the MCP server.
+- Does Minutes transcribe Japanese, Korean or German?
+- According to the install guide, `minutes record --language` takes an ISO 639-1 language code (ja for Japanese, ko for Korean, de for German), and the Parakeet engine is described as a newer multilingual model for English, French, Spanish and more European languages. The documents PromptQuorum read p
+- Is Minutes listed in Claude\'s connector directory?
+- According to the [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory), read on 23 December 2026, a plugin named "Minutes Conversation Memory" exists, listed in March 2026. The listing says the Minutes engine must be installed locally and the extension norm
+- On paper it covers a lot and is actively developed: GitHub lists 25 releases between 17 November and 21 December 2026, and the main branch had commits as recently as 23 December 2026. According to the developer, transcription and storage stay on your computer, and the website shows examples of conne
+- The trade-offs are real too: the repository is only months old, no company address, imprint or terms page was found, there is no prebuilt desktop app for Intel Macs, Linux is command-line only, the install guide calls the Windows installer unsigned, and releases come so fast that details here may al
+- [Minutes website](https://useminutes.app) — features, platforms and links, read on 23 December 2026.
+- [Privacy page](https://useminutes.app/privacy) — the developer\'s statements on data (dated 23 March 2026), read on 23 December 2026.
+- [Security page](https://useminutes.app/security) — what stays on the device and what touches the network, read on 23 December 2026.
+- [For-agents page](https://useminutes.app/for-agents) — MCP setup and supported clients, read on 23 December 2026.
+- [GitHub repository](https://github.com/silverstein/minutes) — license, creation date and latest commits, read on 23 December 2026.
+- [README](https://github.com/silverstein/minutes#readme) — features, install and privacy summary, read on 23 December 2026.
+- [Install guide](https://github.com/silverstein/minutes/blob/main/docs/install.md) — packages by platform and requirements, read on 23 December 2026.
+- [GitHub releases](https://github.com/silverstein/minutes/releases) — release dates, packages and the 0.46.0 notes, read on 23 December 2026.
+- [Features guide](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictation and live features, read on 23 December 2026.
+- [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory) — listing of the Minutes Conversation Memory plugin, read on 23 December 2026.
+- Minutes 0.46.0 ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate aufnimmt, transkribiert und jedes als Markdown-Datei ablegt. Laut README gibt es keine Bezahlstufe, und Aufnahme, Transkription und Speicherung laufen auf Ihrem eigenen Computer; ein Cloud-Assistent, den Sie anbind
+- **Minutes ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate als Markdown-Dateien ablegt, die MCP-Clients durchsuchen können.** Laut README (gelesen am 23. Dezember 2026) laufen Aufnahme, Transkription und Speicherung auf Ihrem Computer; keine Bezahlstufe. PromptQuorum hat sie ni
+- MIT-Lizenz und laut README ohne Bezahlstufe; Desktop-App für Apple-Silicon-Macs und Windows sowie Kommandozeilen-Version für Linux; GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026.
+- Repository im März 2026 angelegt; Version 0.46.0 erschien am 21. Dezember 2026, die letzte Code-Korrektur im Hauptzweig datiert vom 22. Dezember 2026 (letztes Upstream-Update, keine Veraltet-Warnung).
+- Was sich nicht verifizieren ließ
+- Die Desktop-App installieren Sie über die GitHub-Release-Seite oder Homebrew: DMG für Apple-Silicon-Macs, Setup-Datei oder ZIP für Windows; für Linux gibt es ein fertiges Kommandozeilen-Programm.
+- Die Datenschutzseite des Entwicklers (datiert 23. März 2026) nennt keine Telemetrie, keine Absturzberichte und kein Konto; die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können. README und Release Notes zu Version 0.36.0 beschreiben außerdem die optiona
+- Es wird offen auf [github.com/silverstein/minutes](https://github.com/silverstein/minutes) entwickelt; das Repository beschreibt es als Local-first-Alternative zu gehosteten Notiz-Diensten wie Granola und Otter, die Claude Code, Codex, Cursor und jeder MCP-Client abfragen können. Das Repository wurd
+- Das Release v0.46.0 listet ein DMG für Apple-Silicon-Macs, eine Setup-EXE, ein portables ZIP und eine rohe EXE für die Windows-Desktop-App, ein Windows-Kommandozeilen-ZIP, ein Linux-Kommandozeilen-Programm und eine Erweiterung für Claude Desktop. Das README beschreibt auch Installationen über Homebr
+- Herunterladen über die [GitHub-Release-Seite](https://github.com/silverstein/minutes/releases/latest). PromptQuorum hat die Installer nicht ausgeführt. Laut Installationsanleitung sind Cask und Update-Feed für den Mac notarisiert, der Windows-Installer aber derzeit unsigniert; sie empfiehlt Installe
+- Das fertige Linux-Programm braucht glibc 2.36 oder neuer sowie die Bibliotheken ALSA und PipeWire; das README nennt Debian 12 und Ubuntu 24.04 oder eine kompatible Distribution. Laut Installationsanleitung aktivieren die macOS-Release-Binaries Metal, während CUDA-, ROCm- und Vulkan-Builds optional u
+- Diktat: Taste halten und sprechen; auf dem Mac wird der Text am Cursor eingefügt, unter Windows und Linux landet er in der Zwischenablage, und jedes Diktat wird auch als Markdown-Datei gespeichert. Laut Website übernehmen Regeln auf Ihrem Gerät Selbstkorrekturen und Sprachbefehle. Laut Installations
+- Live-Gespräche: Die Release Notes zu 0.46.0 beschreiben Sprecherkennzeichnung während der Live-Transkription, und die Notes zu 0.41.x beschreiben ein Live Meeting Doc.
+- Voice Live: README und Release Notes zu 0.36.0 beschreiben eine experimentelle, optionale macOS-Funktion, die standardmäßig aus ist und eine Einwilligung beim ersten Start sowie Ihren eigenen Gemini-API-Schlüssel voraussetzt.
+- Wenn Sie einen Cloud-Assistenten oder eine Zusammenfassungsfunktion anbinden, wird der freigegebene Kontext unter den Bedingungen dieses Anbieters dorthin gesendet; laut Entwickler hält ein lokales Modell oder der Verzicht auf Zusammenfassungen den Ablauf auf Ihrem Gerät. Dateien, die Sie in einen S
+- Nutzer von Apple-Silicon-Macs und Windows, die eine einzige App für Meeting-Aufnahmen und Diktate wollen, laut README ohne Bezahlstufe.
+- Was sich nicht verifizieren ließ
+- Nicht geeignet: alle, die schon heute einen signierten Windows-Installer brauchen; laut Installationsanleitung ist er derzeit unsigniert.
+- Ungeprüft: wie viel Arbeitsspeicher ein bestimmtes Sprachmodell braucht.
+- Laut Website wird das Diktat auf dem Mac am Cursor eingefügt und unter Windows und Linux in die Zwischenablage kopiert. Laut Installationsanleitung bleibt der native Diktat-Hotkey vorerst auf macOS beschränkt. Das Release enthält einen Windows-Desktop-Installer und ein ZIP; unter Linux ist das ferti
+- Wo liegt der Quellcode von Minutes, und wie oft wird er aktualisiert?
+- Laut dem [GitHub-Repository](https://github.com/silverstein/minutes) ist der Quellcode öffentlich unter der MIT-Lizenz. GitHub listet 25 Releases zwischen 0.34.0 am 17. November 2026 und 0.46.0 am 21. Dezember 2026, mit Commits im Hauptzweig bis zum 23. Dezember 2026. Bei so schnellen Releases könne
+- Laut README ist Minutes kostenlos und steht unter der MIT-Lizenz, ohne Bezahlstufe für irgendetwas im Repository. Ein angebundener Cloud-Assistent wird von seinem Anbieter nach dessen Bedingungen berechnet. PromptQuorum hat dafür nur das README und die Lizenz des Repositorys gelesen.
+- Laut Installationsanleitung ist die Desktop-App unter macOS ein DMG für Apple Silicon und unter Windows eine Setup-EXE oder ein portables ZIP. Intel-Macs bauen aus dem Quellcode, und das fertige Linux-Release ist ein Kommandozeilen-Programm ohne Desktop-App. PromptQuorum hat die Installer nicht ausg
+- README und Installationsanleitung nennen keine Mindestanforderung an Arbeitsspeicher oder GPU, und das gewählte Sprachmodell ändert die Last auf Ihrem Computer. Die Dokumente nennen macOS 15 für die Desktop-App, glibc 2.36 oder neuer für das fertige Linux-Programm und Node.js 22 als empfohlene Versi
+- Transkribiert Minutes auch Japanisch, Koreanisch oder Deutsch?
+- Laut Installationsanleitung nimmt `minutes record --language` einen ISO-639-1-Sprachcode entgegen (ja für Japanisch, ko für Koreanisch, de für Deutsch), und die Parakeet-Engine wird als neueres mehrsprachiges Modell für Englisch, Französisch, Spanisch und weitere europäische Sprachen beschrieben. In
+- Ist Minutes im Connector-Verzeichnis von Claude gelistet?
+- Laut dem [Eintrag im Claude-Marketplace](https://claude.com/de/marketplace/plugins/minutes-conversation-memory), gelesen am 23. Dezember 2026, gibt es ein Plugin namens „Minutes Conversation Memory“, gelistet im März 2026. Der Eintrag besagt, dass die Minutes-Engine lokal installiert sein muss und d
+- Auf dem Papier deckt es viel ab und wird aktiv entwickelt: GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026, und der Hauptzweig hatte noch am 23. Dezember 2026 Commits. Laut Entwickler bleiben Transkription und Speicherung auf Ihrem Computer, und die Website zeigt Beispi
+- Die Abstriche sind ebenso real: Das Repository ist erst wenige Monate alt, es wurde keine Firmenanschrift, kein Impressum und keine Bedingungsseite gefunden, für Intel-Macs gibt es keine fertige Desktop-App, Linux hat nur die Kommandozeile, laut Installationsanleitung ist der Windows-Installer unsig
+- [Minutes-Website](https://useminutes.app) — Funktionen, Plattformen und Links, gelesen am 23. Dezember 2026.
+- [Datenschutzseite](https://useminutes.app/privacy) — Angaben des Entwicklers zu Daten (datiert 23. März 2026), gelesen am 23. Dezember 2026.
+- [Sicherheitsseite](https://useminutes.app/security) — was auf dem Gerät bleibt und was das Netzwerk berührt, gelesen am 23. Dezember 2026.
+- [Seite für Agenten](https://useminutes.app/for-agents) — MCP-Einrichtung und unterstützte Clients, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/silverstein/minutes) — Lizenz, Erstellungsdatum und letzte Commits, gelesen am 23. Dezember 2026.
+- [README](https://github.com/silverstein/minutes#readme) — Funktionen, Installation und Datenschutz-Zusammenfassung, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://github.com/silverstein/minutes/blob/main/docs/install.md) — Pakete je Plattform und Anforderungen, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/silverstein/minutes/releases) — Release-Daten, Pakete und die Notes zu 0.46.0, gelesen am 23. Dezember 2026.
+- [Funktionsanleitung](https://github.com/silverstein/minutes/blob/main/docs/features.md) — Diktat und Live-Funktionen, gelesen am 23. Dezember 2026.
+- [Claude-Marketplace-Eintrag](https://claude.com/de/marketplace/plugins/minutes-conversation-memory) — Eintrag des Plugins Minutes Conversation Memory, gelesen am 23. Dezember 2026.
+- Minutes 0.46.0 est une application sous licence MIT qui enregistre et transcrit des réunions, des mémos vocaux et de la dictée, et conserve chacun sous forme de fichier Markdown. Selon son README, elle n\'a pas d\'offre payante et l\'enregistrement, la transcription et le stockage se font sur votre 
+- **Minutes est une application sous licence MIT qui enregistre et transcrit réunions, mémos vocaux et dictée en fichiers Markdown pour clients MCP.** Selon son README (lu le 23 décembre 2026), enregistrement, transcription et stockage restent sur votre ordinateur, sans offre payante. PromptQuorum ne 
+- Licence MIT et, selon son README, sans offre payante ; application de bureau pour les Mac Apple Silicon et Windows, version en ligne de commande pour Linux ; GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026.
+- Dépôt créé en mars 2026 ; la version 0.46.0 est sortie le 21 décembre 2026, et la dernière correction de code sur la branche principale date du 22 décembre 2026 (dernière mise à jour en amont, sans avertissement d\'obsolescence).
+- Ce qui n\'a pas pu être vérifié
+- Installez l\'application de bureau depuis la page des versions GitHub ou via Homebrew : DMG pour les Mac Apple Silicon, fichier d\'installation ou ZIP pour Windows ; Linux dispose d\'un programme en ligne de commande précompilé.
+- La page de confidentialité du développeur (datée du 23 mars 2026) indique l\'absence de télémétrie, de rapports de plantage et de compte, tandis que sa page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels. Le README et les notes de la vers
+- Il est développé en public sur [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ; le dépôt le présente comme une alternative local-first aux services de notes hébergés comme Granola et Otter, que Claude Code, Codex, Cursor et tout client MCP peuvent interroger. Le dépôt a été
+- La version v0.46.0 propose un DMG pour les Mac Apple Silicon, un EXE d\'installation, un ZIP portable et un EXE brut pour l\'application de bureau Windows, un ZIP en ligne de commande pour Windows, un programme en ligne de commande pour Linux et une extension pour Claude Desktop. Le README documente
+- EXE d\'installation ou ZIP
+- Téléchargez depuis la [page des versions GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum n\'a pas exécuté les installateurs. Selon le guide d\'installation, le cask Mac et le flux de mise à jour sont notariés, mais l\'installateur Windows est actuellement sans signature
+- x64 ; EXE d\'installation ou ZIP
+- Le programme Linux précompilé exige glibc 2.36 ou plus récent, ainsi que les bibliothèques ALSA et PipeWire ; le README cite Debian 12 et Ubuntu 24.04 ou une distribution compatible. Selon le guide d\'installation, les binaires macOS activent Metal, tandis que les builds CUDA, ROCm et Vulkan sont fa
+- Dictée : maintenez une touche et parlez ; sur Mac le texte est saisi au curseur, sous Windows et Linux il va dans le presse-papiers, et chaque dictée est aussi enregistrée en fichier Markdown. Selon le site, des règles sur votre appareil gèrent les autocorrections et les commandes vocales. Selon le 
+- Appels en direct : les notes de la version 0.46.0 décrivent l\'étiquetage des locuteurs pendant la transcription en direct, et celles de la série 0.41.x décrivent un Live Meeting Doc.
+- Voice Live : le README et les notes de la version 0.36.0 décrivent une fonction macOS expérimentale et optionnelle, désactivée par défaut, qui demande un consentement au premier lancement et votre propre clé d\'API Gemini.
+- Si vous connectez un assistant cloud ou un outil de résumé, le contexte que vous autorisez lui est envoyé selon les conditions de ce fournisseur ; selon le développeur, un modèle local ou l\'absence de résumés garde le flux sur votre appareil. Les fichiers copiés dans un dossier synchronisé suivent 
+- Les utilisateurs de Mac Apple Silicon et de Windows qui veulent une seule application pour l\'enregistrement de réunions et la dictée, sans offre payante selon son README.
+- Ce qui n\'a pas pu être vérifié
+- Ne convient pas : ceux qui ont besoin dès aujourd\'hui d\'un installateur Windows signé ; selon le guide d\'installation, il est actuellement sans signature.
+- Non vérifié : la quantité de mémoire dont un modèle vocal donné a besoin.
+- Selon le site, la dictée est saisie au curseur sur Mac et copiée dans le presse-papiers sous Windows et Linux. Selon le guide d\'installation, le raccourci de dictée natif reste pour l\'instant réservé à macOS. La version propose un installateur de bureau pour Windows et un ZIP ; sous Linux, la vers
+- Où se trouve le code source de Minutes, et à quelle fréquence est-il mis à jour ?
+- Selon le [dépôt GitHub](https://github.com/silverstein/minutes), le code source est public sous licence MIT. GitHub liste 25 versions entre la 0.34.0 du 17 novembre 2026 et la 0.46.0 du 21 décembre 2026, avec des commits sur la branche principale jusqu\'au 23 décembre 2026. À ce rythme, les fonction
+- Selon son README, Minutes est gratuit et sous licence MIT, sans offre payante pour quoi que ce soit dans le dépôt. Un assistant cloud connecté est facturé par son propre fournisseur selon ses conditions. PromptQuorum n\'a lu pour cela que le README et la licence du dépôt.
+- Selon le guide d\'installation, l\'application de bureau est un DMG Apple Silicon sous macOS et un EXE d\'installation ou un ZIP portable sous Windows. Les Mac Intel compilent depuis le code source, et la version Linux précompilée est un binaire en ligne de commande sans application de bureau. Promp
+- Le README et le guide d\'installation ne publient pas de configuration minimale en mémoire ou en GPU, et le modèle vocal choisi change la charge sur votre ordinateur. Les documents citent macOS 15 pour l\'application de bureau, glibc 2.36 ou plus récent pour le binaire Linux précompilé et Node.js 22
+- Minutes transcrit-il le japonais, le coréen ou l\'allemand ?
+- Selon le guide d\'installation, `minutes record --language` accepte un code de langue ISO 639-1 (ja pour le japonais, ko pour le coréen, de pour l\'allemand), et le moteur Parakeet est décrit comme un modèle multilingue plus récent pour l\'anglais, le français, l\'espagnol et d\'autres langues europ
+- Minutes figure-t-il dans le répertoire de connecteurs de Claude ?
+- Selon la [fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory), lue le 23 décembre 2026, un plugin nommé « Minutes Conversation Memory » existe, listé en mars 2026. La fiche indique que le moteur Minutes doit être installé localement et que l\'ex
+- Sur le papier, il couvre beaucoup et il est développé activement : GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026, et la branche principale a reçu des commits jusqu\'au 23 décembre 2026. Selon le développeur, la transcription et le stockage restent sur votre ordinateur, et le s
+- Les compromis sont tout aussi réels : le dépôt n\'a que quelques mois, PromptQuorum n\'a pas trouvé d\'adresse d\'entreprise, de mentions légales ni de page de conditions, il n\'existe pas d\'application de bureau précompilée pour les Mac Intel, Linux se limite à la ligne de commande, le guide d\'in
+- [Site de Minutes](https://useminutes.app) — fonctions, plateformes et liens, lu le 23 décembre 2026.
+- [Page de confidentialité](https://useminutes.app/privacy) — déclarations du développeur sur les données (datées du 23 mars 2026), lu le 23 décembre 2026.
+- [Page de sécurité](https://useminutes.app/security) — ce qui reste sur l\'appareil et ce qui touche le réseau, lu le 23 décembre 2026.
+- [Page pour agents](https://useminutes.app/for-agents) — configuration MCP et clients pris en charge, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/silverstein/minutes) — licence, date de création et derniers commits, lu le 23 décembre 2026.
+- [README](https://github.com/silverstein/minutes#readme) — fonctions, installation et résumé de confidentialité, lu le 23 décembre 2026.
+- [Guide d\'installation](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquets par plateforme et prérequis, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/silverstein/minutes/releases) — dates de version, paquets et notes de la 0.46.0, lu le 23 décembre 2026.
+- [Guide des fonctions](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictée et fonctions en direct, lu le 23 décembre 2026.
+- [Fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory) — fiche du plugin Minutes Conversation Memory, lu le 23 décembre 2026.
+- Minutes 0.46.0 es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado, y guarda cada uno como un archivo Markdown. Según su README, no tiene un nivel de pago y la grabación, la transcripción y el almacenamiento se ejecutan en tu propio ordenador; un asistente en 
+- **Minutes es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado en Markdown para clientes MCP.** Según su README (leído el 23 de diciembre de 2026), todo se ejecuta en tu ordenador, sin nivel de pago. PromptQuorum no la ha probado.
+- Licencia MIT y, según su README, sin nivel de pago; aplicación de escritorio para Mac con Apple Silicon y Windows y versión de línea de comandos para Linux; GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026.
+- Repositorio creado en marzo de 2026; la versión 0.46.0 salió el 21 de diciembre de 2026 y la última corrección de código en la rama principal es del 22 de diciembre de 2026 (última actualización del proyecto, sin aviso de abandono).
+- Lo que no se pudo verificar
+- Instala la aplicación de escritorio desde la página de versiones de GitHub o con Homebrew: DMG para Mac con Apple Silicon, archivo de instalación o ZIP para Windows; Linux tiene un programa de línea de comandos ya compilado.
+- La página de privacidad del desarrollador (con fecha del 23 de marzo de 2026) dice que no hay telemetría, informes de fallos ni cuenta, mientras que su página de seguridad añade que la instalación y las actualizaciones pueden descargar modelos y software. El README y las notas de la versión 0.36.0 d
+- Se desarrolla en abierto en [github.com/silverstein/minutes](https://github.com/silverstein/minutes); el repositorio lo describe como una alternativa local-first a servicios de notas alojados como Granola y Otter, que Claude Code, Codex, Cursor y cualquier cliente MCP pueden consultar. El repositori
+- La versión v0.46.0 incluye un DMG para Mac con Apple Silicon, un EXE de instalación, un ZIP portátil y un EXE sin empaquetar para la aplicación de escritorio de Windows, un ZIP de línea de comandos para Windows, un programa de línea de comandos para Linux y una extensión para Claude Desktop. El READ
+- Descarga desde la [página de versiones de GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum no ejecutó los instaladores. Según la guía de instalación, el cask de Mac y el canal de actualizaciones están notarizados, pero el instalador de Windows está por ahora sin firmar; 
+- x64; EXE de instalación o ZIP
+- El programa de Linux ya compilado necesita glibc 2.36 o superior y las bibliotecas ALSA y PipeWire; el README menciona Debian 12 y Ubuntu 24.04 o una distribución compatible. Según la guía de instalación, los binarios de macOS activan Metal, mientras que las compilaciones con CUDA, ROCm y Vulkan son
+- Dictado: mantén pulsada una tecla y habla; en Mac el texto se escribe en el cursor, en Windows y Linux va al portapapeles, y cada dictado se guarda también como archivo Markdown. Según el sitio web, unas reglas en tu dispositivo gestionan las autocorrecciones y los comandos de voz. Según la guía de 
+- Llamadas en directo: las notas de la versión 0.46.0 describen el etiquetado de hablantes durante la transcripción en directo, y las de la serie 0.41.x describen un Live Meeting Doc.
+- Voice Live: el README y las notas de la versión 0.36.0 describen una función experimental y opcional de macOS, desactivada de forma predeterminada, que exige un consentimiento en el primer arranque y tu propia clave de API de Gemini.
+- Si conectas un asistente en la nube o una herramienta de resúmenes, el contexto que autorizas se envía a ese proveedor según sus condiciones; según el desarrollador, un modelo local o prescindir de los resúmenes mantiene el flujo en tu dispositivo. Los archivos que copias a una carpeta sincronizada 
+- Usuarios de Mac con Apple Silicon y de Windows que quieren una sola aplicación para grabar reuniones y dictar, sin nivel de pago según su README.
+- Lo que no se pudo verificar
+- No encaja: quien necesite hoy un instalador de Windows firmado; según la guía de instalación, por ahora está sin firmar.
+- Sin verificar: cuánta memoria necesita un modelo de voz concreto.
+- Según el sitio web, el dictado se escribe en el cursor en Mac y se copia al portapapeles en Windows y Linux. Según la guía de instalación, el atajo de dictado nativo sigue siendo solo para macOS por ahora. La versión incluye un instalador de escritorio para Windows y un ZIP; en Linux, la versión ya 
+- ¿Dónde está el código fuente de Minutes y con qué frecuencia se actualiza?
+- Según el [repositorio de GitHub](https://github.com/silverstein/minutes), el código fuente es público con licencia MIT. GitHub lista 25 versiones entre la 0.34.0 del 17 de noviembre de 2026 y la 0.46.0 del 21 de diciembre de 2026, con commits en la rama principal hasta el 23 de diciembre de 2026. Co
+- Según su README, Minutes es gratuito y tiene licencia MIT, sin nivel de pago para nada del repositorio. Un asistente en la nube que conectes lo factura su propio proveedor según sus condiciones. PromptQuorum solo leyó para esto el README y la licencia del repositorio.
+- Según la guía de instalación, la aplicación de escritorio es un DMG para Apple Silicon en macOS y un EXE de instalación o un ZIP portátil en Windows. Los Mac con Intel compilan desde el código fuente, y la versión de Linux ya compilada es un binario de línea de comandos sin aplicación de escritorio.
+- El README y la guía de instalación no publican requisitos mínimos de memoria o de GPU, y el modelo de voz que elijas cambia la carga en tu ordenador. Los documentos mencionan macOS 15 para la aplicación de escritorio, glibc 2.36 o superior para el binario de Linux ya compilado y Node.js 22 como vers
+- ¿Minutes transcribe japonés, coreano o alemán?
+- Según la guía de instalación, `minutes record --language` acepta un código de idioma ISO 639-1 (ja para japonés, ko para coreano, de para alemán), y el motor Parakeet se describe como un modelo multilingüe más reciente para inglés, francés, español y otros idiomas europeos. Los documentos que leyó P
+- ¿Está Minutes en el directorio de conectores de Claude?
+- Según la [ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory), leída el 23 de diciembre de 2026, existe un plugin llamado «Minutes Conversation Memory», listado en marzo de 2026. La ficha dice que el motor de Minutes debe instalarse en local y que 
+- Sobre el papel cubre mucho y se desarrolla de forma activa: GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026, y la rama principal tuvo commits hasta el 23 de diciembre de 2026. Según el desarrollador, la transcripción y el almacenamiento se quedan en tu ordenador, y el
+- Las contrapartidas también son reales: el repositorio tiene solo unos meses, PromptQuorum no encontró dirección de empresa, aviso legal ni página de términos, no hay aplicación de escritorio ya compilada para Mac con Intel, Linux es solo línea de comandos, la guía de instalación indica que el instal
+- [Sitio web de Minutes](https://useminutes.app) — funciones, plataformas y enlaces, leído el 23 de diciembre de 2026.
+- [Página de privacidad](https://useminutes.app/privacy) — declaraciones del desarrollador sobre los datos (con fecha del 23 de marzo de 2026), leído el 23 de diciembre de 2026.
+- [Página de seguridad](https://useminutes.app/security) — qué se queda en el dispositivo y qué toca la red, leído el 23 de diciembre de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuración de MCP y clientes compatibles, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/silverstein/minutes) — licencia, fecha de creación y últimos commits, leído el 23 de diciembre de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funciones, instalación y resumen de privacidad, leído el 23 de diciembre de 2026.
+- [Guía de instalación](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquetes por plataforma y requisitos, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/silverstein/minutes/releases) — fechas de versión, paquetes y notas de la 0.46.0, leído el 23 de diciembre de 2026.
+- [Guía de funciones](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictado y funciones en directo, leído el 23 de diciembre de 2026.
+- [Ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory) — ficha del plugin Minutes Conversation Memory, leído el 23 de diciembre de 2026.
+- O Minutes 0.46.0 é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado, e guarda cada um como um arquivo Markdown. Segundo o README, ele não tem plano pago e a gravação, a transcrição e o armazenamento rodam no seu próprio computador; um assistente na nuvem que você 
+- **O Minutes é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado em arquivos Markdown para clientes MCP.** Segundo o README (lido em 23 de dezembro de 2026), tudo roda no seu computador, sem plano pago. A PromptQuorum não o testou.
+- Licença MIT e, segundo o README, sem plano pago; aplicativo de desktop para Macs com Apple Silicon e Windows e versão de linha de comando para Linux; o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026.
+- Repositório criado em março de 2026; a versão 0.46.0 saiu em 21 de dezembro de 2026 e a última correção de código no ramo principal é de 22 de dezembro de 2026 (última atualização do projeto, sem aviso de abandono).
+- O que não pôde ser verificado
+- Instale o aplicativo de desktop pela página de versões do GitHub ou pelo Homebrew: DMG para Macs com Apple Silicon, arquivo de instalação ou ZIP para Windows; o Linux tem um programa de linha de comando já compilado.
+- A página de privacidade do desenvolvedor (datada de 23 de março de 2026) diz que o app não tem telemetria, relatórios de falhas ou conta, enquanto a página de segurança acrescenta que a instalação e as atualizações podem baixar modelos e software. O README e as notas da versão 0.36.0 descrevem ainda
+- Ele é desenvolvido abertamente em [github.com/silverstein/minutes](https://github.com/silverstein/minutes); o repositório o descreve como uma alternativa local-first a serviços de notas hospedados como Granola e Otter, que Claude Code, Codex, Cursor e qualquer cliente MCP podem consultar. O repositó
+- A versão v0.46.0 traz um DMG para Macs com Apple Silicon, um EXE de instalação, um ZIP portátil e um EXE avulso para o aplicativo de desktop do Windows, um ZIP de linha de comando para Windows, um programa de linha de comando para Linux e uma extensão para o Claude Desktop. O README também documenta
+- Baixe pela [página de versões do GitHub](https://github.com/silverstein/minutes/releases/latest). A PromptQuorum não executou os instaladores. Segundo o guia de instalação, o cask do Mac e o canal de atualizações são notarizados, mas o instalador do Windows está atualmente sem assinatura; ele recome
+- x64; EXE de instalação ou ZIP
+- O programa de Linux já compilado exige glibc 2.36 ou mais recente e as bibliotecas ALSA e PipeWire; o README cita Debian 12 e Ubuntu 24.04 ou uma distribuição compatível. Segundo o guia de instalação, os binários do macOS ativam o Metal, enquanto as versões com CUDA, ROCm e Vulkan são opcionais e ex
+- Ditado: segure uma tecla e fale; no Mac o texto é digitado no cursor, no Windows e no Linux ele vai para a área de transferência, e cada ditado também é salvo como arquivo Markdown. Segundo o site, regras no seu dispositivo tratam autocorreções e comandos de voz. Segundo o guia de instalação, o atal
+- Chamadas ao vivo: as notas da versão 0.46.0 descrevem a identificação de falantes durante a transcrição ao vivo, e as da série 0.41.x descrevem um Live Meeting Doc.
+- Voice Live: o README e as notas da versão 0.36.0 descrevem uma função experimental e opcional do macOS, desativada por padrão, que exige um consentimento na primeira execução e a sua própria chave de API do Gemini.
+- Se você conectar um assistente na nuvem ou uma ferramenta de resumo, o contexto que você autoriza é enviado a esse provedor conforme os termos dele; segundo o desenvolvedor, um modelo local ou dispensar os resumos mantém o fluxo no seu dispositivo. Arquivos copiados para uma pasta sincronizada segue
+- Usuários de Mac com Apple Silicon e de Windows que querem um único aplicativo para gravar reuniões e ditar, sem plano pago segundo o README.
+- O que não pôde ser verificado
+- Não serve: quem precisa hoje de um instalador do Windows assinado; segundo o guia de instalação, ele está atualmente sem assinatura.
+- Não verificado: quanta memória um modelo de voz específico exige.
+- Segundo o site, o ditado é digitado no cursor no Mac e copiado para a área de transferência no Windows e no Linux. Segundo o guia de instalação, o atalho nativo de ditado continua exclusivo do macOS por enquanto. A versão traz um instalador de desktop para Windows e um ZIP; no Linux, a versão já com
+- Onde fica o código-fonte do Minutes e com que frequência ele é atualizado?
+- Segundo o [repositório do GitHub](https://github.com/silverstein/minutes), o código-fonte é público sob a licença MIT. O GitHub lista 25 versões entre a 0.34.0 de 17 de novembro de 2026 e a 0.46.0 de 21 de dezembro de 2026, com commits no ramo principal até 23 de dezembro de 2026. Com versões tão fr
+- Segundo o README, o Minutes é gratuito e tem licença MIT, sem plano pago para qualquer parte do repositório. Um assistente na nuvem conectado é cobrado pelo próprio provedor, conforme os termos dele. A PromptQuorum leu, para isso, apenas o README e a licença do repositório.
+- Segundo o guia de instalação, o aplicativo de desktop é um DMG para Apple Silicon no macOS e um EXE de instalação ou um ZIP portátil no Windows. Os Macs com Intel compilam a partir do código-fonte, e a versão de Linux já compilada é um binário de linha de comando sem aplicativo de desktop. A PromptQ
+- O README e o guia de instalação não publicam requisito mínimo de memória ou de GPU, e o modelo de voz escolhido muda a carga no seu computador. Os documentos citam o macOS 15 para o aplicativo de desktop, glibc 2.36 ou mais recente para o binário de Linux já compilado e Node.js 22 como versão recome
+- O Minutes transcreve japonês, coreano ou alemão?
+- Segundo o guia de instalação, `minutes record --language` aceita um código de idioma ISO 639-1 (ja para japonês, ko para coreano, de para alemão), e o mecanismo Parakeet é descrito como um modelo multilíngue mais recente para inglês, francês, espanhol e outros idiomas europeus. Os documentos lidos p
+- O Minutes está no diretório de conectores do Claude?
+- Segundo a [página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory), lida em 23 de dezembro de 2026, existe um plugin chamado “Minutes Conversation Memory”, listado em março de 2026. A página diz que o mecanismo do Minutes precisa ser instalado localmente 
+- No papel, ele cobre muita coisa e é desenvolvido ativamente: o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026, e o ramo principal teve commits até 23 de dezembro de 2026. Segundo o desenvolvedor, a transcrição e o armazenamento ficam no seu computador, e o site mostra exemplos
+- As contrapartidas também são reais: o repositório tem apenas alguns meses, a PromptQuorum não encontrou endereço de empresa, aviso legal ou página de termos, não há aplicativo de desktop já compilado para Macs com Intel, o Linux só tem linha de comando, o guia de instalação indica que o instalador d
+- [Site do Minutes](https://useminutes.app) — funções, plataformas e links, lido em 23 de dezembro de 2026.
+- [Página de privacidade](https://useminutes.app/privacy) — declarações do desenvolvedor sobre os dados (datadas de 23 de março de 2026), lido em 23 de dezembro de 2026.
+- [Página de segurança](https://useminutes.app/security) — o que fica no dispositivo e o que toca a rede, lido em 23 de dezembro de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuração do MCP e clientes compatíveis, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/silverstein/minutes) — licença, data de criação e últimos commits, lido em 23 de dezembro de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funções, instalação e resumo de privacidade, lido em 23 de dezembro de 2026.
+- [Guia de instalação](https://github.com/silverstein/minutes/blob/main/docs/install.md) — pacotes por plataforma e requisitos, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/silverstein/minutes/releases) — datas de versão, pacotes e notas da 0.46.0, lido em 23 de dezembro de 2026.
+- [Guia de funções](https://github.com/silverstein/minutes/blob/main/docs/features.md) — ditado e funções ao vivo, lido em 23 de dezembro de 2026.
+- [Página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — página do plugin Minutes Conversation Memory, lido em 23 de dezembro de 2026.
+- Minutes 0.46.0は、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存する、MITライセンスのアプリです。READMEによると、有料プランはなく、録音・文字起こし・保存は自分のパソコン上で行われます。接続するクラウドアシスタントには独自のサインインまたはキーが必要です。Claude Code、Codex、Cursorなどの任意のMCPクライアントがそのファイルを検索し、回答の元になったファイルを示せます。このレビューは公式サイトと、インストールガイドやリリースノートを含むGitHubリポジトリに基づき、2026年12月23日に読み取った内容
+- **Minutesは、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存するMITライセンスのアプリで、MCPクライアントがそのファイルを検索できます。** READMEによると（2026年12月23日に読み取った）、録音・文字起こし・保存はお使いのパソコン上で動き、有料プランはありません。PromptQuorumは検証していません。
+- MITライセンスで、READMEによると有料プランはありません。Apple SiliconのMacとWindows向けのデスクトップアプリ、Linux向けのコマンドライン版があり、GitHubには2026年11月17日から12月21日の間に25回のリリースが載っています。
+- リポジトリは2026年3月に作成され、バージョン0.46.0は2026年12月21日にリリースされました。メインブランチの最新のコード修正は2026年12月22日付です（最後の上流更新。放置警告なし）。
+- デスクトップアプリはGitHubのリリースページかHomebrewから入れます。Apple SiliconのMacはDMG、Windowsはセットアップファイルまたはzip、Linuxはビルド済みのコマンドライン版です。
+- 開発元のプライバシーページ（2026年3月23日付）は、テレメトリー、クラッシュレポート、アカウントがないと述べています。一方セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があると補足しています。READMEとバージョン0.36.0のリリースノートは、自分のGemini APIキーを使うmacOS向けのオプション機能Voice Liveも説明していますが、プライバシーページには記載がありません。PromptQuorumはネットワーク通信を調べていないため、開発元の記述以上にこれらの主張は確認できません。
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)で公開開発されており、リポジトリはGranolaやOtterのようなホスト型メモサービスに対するローカル優先の代替で、Claude Code、Codex、Cursor、任意のMCPクライアントが問い合わせられる、と説明しています。リポジトリは2026年3月に作成されました。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチには12月22日にコード修正がありました。最後の上
+- v0.46.0のリリースには、Apple Silicon向けMacのDMG、Windowsデスクトップアプリ用のセットアップEXE・ポータブルzip・単体EXE、Windows用コマンドラインzip、Linux用コマンドラインバイナリ、Claude Desktop用拡張機能が並んでいます。READMEはHomebrewとCargoでのインストールも説明しており、インストールガイドによると、Homebrewのcaskと更新フィードはApple Silicon版に対応し、IntelのMacはソースからビルドします。
+- ダウンロードは[GitHubのリリースページ](https://github.com/silverstein/minutes/releases/latest)から行います。PromptQuorumはインストーラーを実行していません。インストールガイドはMacのcaskと更新フィードを公証済みとしていますが、Windows用インストーラーは現在署名されておらず、単体EXEよりインストーラーかZIPを使うよう勧めています。公式サイトの[利用規約](https://useminutes.app/terms)、[概要](https://useminutes.app/about)、[運営者情報](htt
+- ビルド済みのLinuxバイナリにはglibc 2.36以降とALSA、PipeWireのライブラリが必要です。READMEはDebian 12、Ubuntu 24.04、または互換のディストリビューションを挙げています。インストールガイドによると、macOSのリリースバイナリはMetalを有効にしており、CUDA、ROCm、Vulkanのビルドは任意で実験的です。デスクトップアプリについてインストールガイドが挙げているのはmacOS 15です。
+- 音声入力：キーを押し続けて話します。Macではカーソル位置に入力され、WindowsとLinuxではクリップボードに入り、すべての音声入力はMarkdownファイルとしても保存されます。公式サイトによると、言い直しや音声コマンドは端末上のルールで処理されます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。
+- ライブ通話：0.46.0のリリースノートは、ライブ文字起こし中の話者ラベル付けを説明し、0.41.xのノートはLive Meeting Docを説明しています。
+- Voice Live：READMEと0.36.0のノートは、初回起動時の同意と自分のGemini APIキーが必要で、既定ではオフになっている実験的なmacOSのオプション機能を説明しています。
+- クラウドのアシスタントや要約ツールを接続すると、許可した文脈がそのプロバイダーの規約のもとで送られます。開発元によると、ローカルモデルを使うか要約を使わなければ、処理は端末内にとどまります。同期フォルダにコピーしたファイルは、そのサービスの設定に従います。READMEと0.36.0のノートが説明するVoice Liveはオプション機能で、自分で用意したGemini APIキーを使います。Googleに何が送られるかは、PromptQuorumは調べていません。
+- Apple SiliconのMacやWindowsで、会議の録音と音声入力を1つのアプリで済ませたい人（READMEによると有料プランはありません）。
+- 向かない人：今すぐコード署名済みのWindows用インストーラーが必要な人。インストールガイドによると、現在は署名されていません。
+- 未確認：特定の音声モデルがどれだけメモリを必要とするか。
+- 公式サイトによると、音声入力はMacではカーソル位置に入力され、WindowsとLinuxではクリップボードにコピーされます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。リリースにはWindows用のデスクトップインストーラーとZIPがあり、Linux向けのビルド済みリリースはコマンドラインツールです。
+- Minutesのソースコードはどこにあり、どのくらいの頻度で更新されますか？
+- [GitHubリポジトリ](https://github.com/silverstein/minutes)によると、ソースコードはMITライセンスで公開されています。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチへのコミットは2026年12月23日まであります。リリースがこれだけ頻繁なため、ここで説明した機能はすでに変わっている可能性があります。
+- READMEによると、Minutesは無料でMITライセンスであり、リポジトリ内のものに有料プランはありません。接続するクラウドアシスタントは、そのプロバイダーが自社の規約に基づいて課金します。PromptQuorumが確認したのはREADMEとリポジトリのライセンスのみです。
+- インストールガイドによると、デスクトップアプリはmacOS向けのApple Silicon用DMGと、Windows向けのセットアップEXEまたはポータブルZIPです。Intel Macはソースからビルドし、Linuxのビルド済みリリースはデスクトップアプリのないコマンドラインのバイナリです。PromptQuorumはインストーラーを実行していません。
+- READMEとインストールガイドには、メモリやGPUの最小要件は載っておらず、選ぶ音声モデルによってパソコンの負荷は変わります。記載があるのは、デスクトップアプリ向けのmacOS 15、ビルド済みLinuxバイナリ向けのglibc 2.36以降、MCPサーバー向けの推奨Node.js 22です。PromptQuorumはメモリ使用量を測定していません。
+- Minutesは日本語、韓国語、ドイツ語を文字起こしできますか？
+- インストールガイドによると、`minutes record --language`にはISO 639-1の言語コードを指定できます（日本語はja、韓国語はko、ドイツ語はde）。Parakeetエンジンは、英語、フランス語、スペイン語などヨーロッパ言語に対応する新しい多言語モデルとされています。PromptQuorumが読んだ文書には日本語、韓国語、ドイツ語の精度は載っておらず、PromptQuorumは言語ごとの検証を行っていません。
+- MinutesはClaudeのコネクタディレクトリに載っていますか？
+- [Claudeのマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory)（2026年12月23日に読み取った）によると、「Minutes Conversation Memory」というプラグインが2026年3月に掲載されています。掲載ページは、Minutesのエンジンをローカルにインストールする必要があり、拡張機能は通常、初回起動時にそれをダウンロードすると述べ、信頼できる開発者のプラグインだけを使うようAnthropicの注意書きも表示しています。PromptQuorumはこ
+- 机上では守備範囲が広く、開発も活発です。GitHubには2026年11月17日から12月21日の間に25回のリリースが載っており、メインブランチには12月23日にもコミットがありました。開発元によると文字起こしと保存はパソコン上にとどまり、公式サイトには、接続したアシスタントが元のファイルを示す回答の例があります。
+- トレードオフもあります。リポジトリはまだ数か月しか経っておらず、会社の住所、運営者情報（インプリント）のページ、利用規約ページは見つかりませんでした。Intel Mac向けのビルド済みデスクトップアプリはなく、Linuxはコマンドラインのみで、インストールガイドによるとWindows用インストーラーは署名されていません。リリースの間隔が短く、ここで説明した内容はすでに古くなっている可能性があります。PromptQuorumは何も検証していません。頼る前に、関係者全員の同意を得たうえで、いくつかの録音で試してください。
+- [Minutes公式サイト](https://useminutes.app) — 機能、対応プラットフォーム、リンク。2026年12月23日に読み取った。
+- [プライバシーページ](https://useminutes.app/privacy) — データに関する開発元の記述（2026年3月23日付）。2026年12月23日に読み取った。
+- [セキュリティページ](https://useminutes.app/security) — 端末内にとどまるものとネットワークに触れるもの。2026年12月23日に読み取った。
+- [エージェント向けページ](https://useminutes.app/for-agents) — MCPの設定と対応クライアント。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/silverstein/minutes) — ライセンス、作成日、最新のコミット。2026年12月23日に読み取った。
+- [README](https://github.com/silverstein/minutes#readme) — 機能、インストール、プライバシーの要約。2026年12月23日に読み取った。
+- [インストールガイド](https://github.com/silverstein/minutes/blob/main/docs/install.md) — プラットフォーム別パッケージと要件。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/silverstein/minutes/releases) — リリース日、パッケージ、0.46.0のノート。2026年12月23日に読み取った。
+- [機能ガイド](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 音声入力とライブ機能。2026年12月23日に読み取った。
+- [Claudeマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memoryプラグインの掲載。2026年12月23日に読み取った。
+- Minutes 0.46.0 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，并把每一条保存为 Markdown 文件。根据其 README，它没有付费层级，录音、转写和存储都在你自己的电脑上进行；你连接的云端助手有各自的登录或密钥。Claude Code、Codex、Cursor 或任何其他 MCP 客户端都可以检索这些文件，并指出答案来自哪个文件。本解读基于官方网站以及 GitHub 仓库（含安装指南和版本说明），读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自试用这款应用。
+- **Minutes 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，保存为 Markdown 文件，供 MCP 客户端检索。** 根据其 README（读取于 2026 年 12 月 23 日），录音、转写和存储都在你的电脑上进行，没有付费层级。PromptQuorum 没有试用过它。
+- 采用 MIT 许可证，根据其 README 没有付费层级；提供面向 Apple Silicon Mac 和 Windows 的桌面应用以及面向 Linux 的命令行版本；GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本。
+- 仓库创建于 2026 年 3 月；0.46.0 版本发布于 2026 年 12 月 21 日，主分支最近一次代码修复的日期是 2026 年 12 月 22 日（最近一次上游更新，无停更警告）。
+- 从 GitHub 发布页或通过 Homebrew 安装桌面应用：Apple Silicon Mac 用 DMG，Windows 用安装程序或 ZIP；Linux 提供预编译的命令行程序。
+- 开发者的隐私页面（日期为 2026 年 3 月 23 日）称没有遥测、崩溃报告和账号，而其安全页面补充说，安装设置和更新可能会下载模型和软件。README 和 0.36.0 版本说明还描述了 macOS 上可选的 Voice Live 功能，需要你自己的 Gemini API 密钥；隐私页面没有提到它。PromptQuorum 没有检查网络流量，除开发者所写之外，无法确认这些说法。
+- 它在 [github.com/silverstein/minutes](https://github.com/silverstein/minutes) 上公开开发，仓库把它描述为 Granola、Otter 等托管式笔记服务的本地优先替代品，Claude Code、Codex、Cursor 和任何 MCP 客户端都可以查询它。仓库创建于 2026 年 3 月。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支在 2026 年 12 月 22 日有一次代码修复，因此最近一次上游更新是 2026 年 12 月 2
+- v0.46.0 版本提供面向 Apple Silicon Mac 的 DMG、面向 Windows 桌面应用的安装 EXE、便携 ZIP 和裸 EXE、Windows 命令行 ZIP、Linux 命令行程序以及 Claude Desktop 扩展。README 还介绍了 Homebrew 和 Cargo 安装方式，安装指南说明 Homebrew cask 和更新源对应 Apple Silicon 版本，Intel Mac 需要从源码构建。
+- 请从 [GitHub 发布页](https://github.com/silverstein/minutes/releases/latest)下载。PromptQuorum 没有运行这些安装程序；安装指南称 Mac 的 cask 和更新源已通过公证，但 Windows 安装程序目前未签名，并建议使用安装程序或 ZIP，而不是裸 EXE。官网上的[条款](https://useminutes.app/terms)、[关于](https://useminutes.app/about)、[运营者信息](https://useminutes.app/imprint)和[联系](https://usem
+- 预编译的 Linux 程序需要 glibc 2.36 或更新版本，以及 ALSA 和 PipeWire 库；README 提到 Debian 12 和 Ubuntu 24.04 或兼容的发行版。据安装指南，macOS 发布版二进制启用了 Metal，而 CUDA、ROCm 和 Vulkan 构建是可选的实验性功能。安装指南为桌面应用提到的版本是 macOS 15。
+- 听写：按住按键说话；Mac 上文字输入到光标处，Windows 和 Linux 上则进入剪贴板，每次听写还会另存为 Markdown 文件。据官网所述，自我纠正和语音指令由你设备上的规则处理。据安装指南，原生听写快捷键目前仍仅限 macOS。
+- 实时通话：0.46.0 的版本说明介绍了实时转写中的说话人标注，0.41.x 的版本说明则介绍了 Live Meeting Doc。
+- Voice Live：README 和 0.36.0 的版本说明描述了一项实验性、可选的 macOS 功能，默认关闭，需要在首次运行时同意隐私提示，并使用你自己的 Gemini API 密钥。
+- 如果你连接云端助手或摘要工具，你授权的上下文会按该服务商的条款发送给它；据开发者称，使用本地模型或不生成摘要，可让整个流程留在你的设备上。复制到同步文件夹的文件遵循该同步服务的设置。README 和 0.36.0 版本说明中的 Voice Live 是可选功能，使用你自己提供的 Gemini API 密钥；PromptQuorum 没有检查它会向 Google 发送什么。
+- 想用一款应用同时完成会议录音和听写的 Apple Silicon Mac 与 Windows 用户（据其 README 没有付费层级）。
+- 不适合：现在就需要带代码签名的 Windows 安装程序的人；据安装指南，该安装程序目前未签名。
+- 据官网所述，听写内容在 Mac 上输入到光标处，在 Windows 和 Linux 上复制到剪贴板。据安装指南，原生听写快捷键目前仍仅限 macOS。发布版提供 Windows 桌面安装程序和 ZIP；在 Linux 上，预编译版本是命令行工具。
+- 据 [GitHub 仓库](https://github.com/silverstein/minutes)，源代码以 MIT 许可证公开。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支提交持续到 2026 年 12 月 23 日。版本发布如此频繁，这里描述的功能可能已经变化。
+- 据 README，Minutes 免费并采用 MIT 许可证，仓库中的内容没有付费层级。你接入的云端助手由其自身的提供方按其条款计费。PromptQuorum 仅阅读了 README 和仓库许可证。
+- 据安装指南，桌面应用在 macOS 上是 Apple Silicon 版 DMG，在 Windows 上是安装程序 EXE 或便携 ZIP。Intel Mac 需从源码构建，Linux 上的预编译版本是没有桌面应用的命令行二进制文件。PromptQuorum 没有运行这些安装程序。
+- README 和安装指南没有公布内存或 GPU 的最低要求，所选语音模型会改变电脑的负载。文档提到的有：桌面应用需要 macOS 15，预编译 Linux 二进制文件需要 glibc 2.36 或更新版本，MCP 服务器推荐使用 Node.js 22。PromptQuorum 没有测量内存占用。
+- 据安装指南，`minutes record --language` 接受 ISO 639-1 语言代码（日语为 ja，韩语为 ko，德语为 de），Parakeet 引擎被描述为支持英语、法语、西班牙语及更多欧洲语言的较新多语言模型。PromptQuorum 读到的文档没有公布日语、韩语或德语的准确度，PromptQuorum 也没有测试任何语言。
+- Minutes 在 Claude 的连接器目录中吗？
+- 据 [Claude 市场的上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory)（读取于 2026 年 12 月 23 日），有一个名为“Minutes Conversation Memory”的插件，上架于 2026 年 3 月。页面称 Minutes 引擎需要在本地安装，扩展通常在首次运行时下载它，并附有 Anthropic 关于只使用可信开发者插件的提示。PromptQuorum 没有安装或测试该插件。
+- 从纸面上看它覆盖面很广，开发也很活跃：GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本，主分支在 12 月 23 日仍有提交。开发者称转写和存储都留在你的电脑上，官网也展示了已连接助手给出的、注明来源文件的回答。
+- 代价同样真实：仓库只有几个月历史，没有找到公司地址、运营者信息页面或条款页面，Intel Mac 没有预编译的桌面应用，Linux 仅有命令行版本，安装指南称 Windows 安装程序未签名，而且版本发布很快，这里的细节可能已经过时。PromptQuorum 没有测试过任何内容。在依赖它之前，请先在征得所有人同意的前提下，用几段录音试一试。
+- [Minutes 官网](https://useminutes.app) — 功能、平台和链接，读取于 2026 年 12 月 23 日。
+- [隐私页面](https://useminutes.app/privacy) — 开发者关于数据的说明（日期为 2026 年 3 月 23 日），读取于 2026 年 12 月 23 日。
+- [安全页面](https://useminutes.app/security) — 哪些内容留在设备上、哪些会接触网络，读取于 2026 年 12 月 23 日。
+- [面向智能体页面](https://useminutes.app/for-agents) — MCP 设置和支持的客户端，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/silverstein/minutes) — 许可证、创建日期和最近的提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/silverstein/minutes#readme) — 功能、安装和隐私摘要，读取于 2026 年 12 月 23 日。
+- [安装指南](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 各平台安装包和系统要求，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/silverstein/minutes/releases) — 发布日期、安装包和 0.46.0 的版本说明，读取于 2026 年 12 月 23 日。
+- [功能指南](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 听写和实时功能，读取于 2026 年 12 月 23 日。
+- [Claude 市场上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 插件的上架信息，读取于 2026 年 12 月 23 日。
+- Minutes 0.46.0은 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 하나씩 Markdown 파일로 보관하는 MIT 라이선스 앱입니다. README에 따르면 유료 등급이 없고 녹음, 전사, 저장은 사용자의 컴퓨터에서 이루어지며, 연결하는 클라우드 어시스턴트에는 자체 로그인이나 키가 필요합니다. Claude Code, Codex, Cursor 등 모든 MCP 클라이언트가 그 파일을 검색하고 답변의 출처 파일을 알려 줄 수 있습니다. 이 리뷰는 공식 웹사이트와 설치 가이드, 릴리스 노트가 있는 GitHub 저장소를 바탕으로 하며 
+- **Minutes는 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 Markdown 파일로 저장하는 MIT 라이선스 앱이며, MCP 클라이언트가 그 파일을 검색할 수 있습니다.** README에 따르면(2026년 12월 23일에 읽음) 녹음, 전사, 저장은 사용자의 컴퓨터에서 실행되고 유료 등급은 없습니다. PromptQuorum은 직접 검증하지 않았습니다.
+- MIT 라이선스이며 README에 따르면 유료 등급이 없습니다. Apple Silicon Mac과 Windows용 데스크톱 앱, Linux용 명령줄 버전이 있으며, GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있습니다.
+- 저장소는 2026년 3월에 만들어졌고, 0.46.0 버전은 2026년 12월 21일에 출시되었습니다. 메인 브랜치의 최신 코드 수정은 2026년 12월 22일자입니다(마지막 업스트림 업데이트, 방치 경고 없음).
+- 데스크톱 앱은 GitHub 릴리스 페이지나 Homebrew로 설치합니다. Apple Silicon Mac은 DMG, Windows는 설치 파일 또는 ZIP이며, Linux에는 빌드된 명령줄 바이너리가 있습니다.
+- 개발사의 개인정보 페이지(2026년 3월 23일자)는 원격 측정, 충돌 보고, 계정이 없다고 밝히지만, 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있다고 덧붙입니다. README와 0.36.0 릴리스 노트는 사용자의 Gemini API 키를 쓰는 macOS용 선택 기능 Voice Live도 설명하지만, 개인정보 페이지에는 언급이 없습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사가 쓴 내용 이상으로 이 주장들을 확인할 수 없습니다.
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)에서 공개 개발되며, 저장소는 Granola, Otter 같은 호스팅형 노트 서비스에 대한 로컬 우선 대안으로 소개하고, Claude Code, Codex, Cursor 및 모든 MCP 클라이언트가 조회할 수 있다고 설명합니다. 저장소는 2026년 3월에 만들어졌습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치에
+- v0.46.0 릴리스에는 Apple Silicon Mac용 DMG, Windows 데스크톱 앱용 설치 EXE·휴대용 ZIP·단독 EXE, Windows 명령줄 ZIP, Linux 명령줄 바이너리, Claude Desktop 확장이 올라와 있습니다. README는 Homebrew와 Cargo 설치도 안내하며, 설치 가이드에 따르면 Homebrew cask와 업데이트 피드는 Apple Silicon 빌드를 따르고 Intel Mac은 소스에서 빌드해야 합니다.
+- [GitHub 릴리스 페이지](https://github.com/silverstein/minutes/releases/latest)에서 내려받습니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다. 설치 가이드는 Mac cask와 업데이트 피드가 공증되었다고 하지만, Windows 설치 프로그램은 현재 서명되지 않았으며 단독 EXE보다 설치 프로그램이나 ZIP을 쓰라고 권합니다. 공식 사이트의 [이용약관](https://useminutes.app/terms), [소개](https://useminutes.app/about
+- 빌드된 Linux 바이너리에는 glibc 2.36 이상과 ALSA, PipeWire 라이브러리가 필요합니다. README는 Debian 12와 Ubuntu 24.04 또는 호환 배포판을 들고 있습니다. 설치 가이드에 따르면 macOS 릴리스 바이너리는 Metal을 켜 두며, CUDA, ROCm, Vulkan 빌드는 선택 사항이고 실험적입니다. 설치 가이드가 데스크톱 앱에 대해 언급하는 버전은 macOS 15입니다.
+- 받아쓰기: 키를 누른 채 말합니다. Mac에서는 커서 위치에 입력되고, Windows와 Linux에서는 클립보드로 들어가며, 모든 받아쓰기는 Markdown 파일로도 저장됩니다. 공식 사이트에 따르면 말 고침과 음성 명령은 기기의 규칙으로 처리됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다.
+- 실시간 통화: 0.46.0 릴리스 노트는 실시간 전사 중 화자 구분 표시를 설명하고, 0.41.x 노트는 Live Meeting Doc을 설명합니다.
+- Voice Live: README와 0.36.0 노트는 첫 실행 시 동의와 사용자의 Gemini API 키가 필요하며 기본적으로 꺼져 있는 실험적인 macOS 선택 기능을 설명합니다.
+- 클라우드 어시스턴트나 요약 도구를 연결하면 허용한 맥락이 해당 제공업체의 약관에 따라 전송됩니다. 개발사에 따르면 로컬 모델을 쓰거나 요약을 생략하면 작업이 기기 안에 머뭅니다. 동기화 폴더에 복사한 파일은 해당 서비스의 설정을 따릅니다. README와 0.36.0 노트가 설명하는 Voice Live는 선택 기능이며 사용자가 직접 마련한 Gemini API 키를 씁니다. PromptQuorum은 이 기능이 Google로 무엇을 보내는지 확인하지 않았습니다.
+- 회의 녹음과 받아쓰기를 앱 하나로 해결하려는 Apple Silicon Mac과 Windows 사용자(README에 따르면 유료 등급이 없습니다).
+- 맞지 않는 경우: 지금 코드 서명된 Windows 설치 프로그램이 필요한 분. 설치 가이드에 따르면 현재는 서명되지 않았습니다.
+- 확인되지 않음: 특정 음성 모델이 필요로 하는 메모리 양.
+- 공식 사이트에 따르면 받아쓰기는 Mac에서는 커서 위치에 입력되고 Windows와 Linux에서는 클립보드로 복사됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다. 릴리스에는 Windows 데스크톱 설치 프로그램과 ZIP이 있으며, Linux용 빌드된 릴리스는 명령줄 도구입니다.
+- Minutes의 소스 코드는 어디에 있고 얼마나 자주 업데이트됩니까?
+- [GitHub 저장소](https://github.com/silverstein/minutes)에 따르면 소스 코드는 MIT 라이선스로 공개되어 있습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치 커밋은 2026년 12월 23일까지 있습니다. 릴리스가 이렇게 잦아 여기서 설명한 기능은 이미 바뀌었을 수 있습니다.
+- README에 따르면 Minutes는 무료이며 MIT 라이선스이고, 저장소의 어떤 부분에도 유료 등급이 없습니다. 연결하는 클라우드 어시스턴트는 해당 제공업체가 자체 약관에 따라 요금을 청구합니다. PromptQuorum은 이를 위해 README와 저장소 라이선스만 읽었습니다.
+- 설치 가이드에 따르면 데스크톱 앱은 macOS용 Apple Silicon DMG와 Windows용 설치 EXE 또는 휴대용 ZIP입니다. Intel Mac은 소스에서 빌드해야 하며, Linux의 사전 빌드 배포판은 데스크톱 앱 없는 명령줄 바이너리입니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다.
+- README와 설치 가이드는 메모리나 GPU 최소 사양을 공개하지 않으며, 선택한 음성 모델에 따라 컴퓨터의 부담이 달라집니다. 문서에 언급된 것은 데스크톱 앱용 macOS 15, 사전 빌드 Linux 바이너리용 glibc 2.36 이상, MCP 서버용 권장 Node.js 22입니다. PromptQuorum은 메모리 사용량을 측정하지 않았습니다.
+- Minutes는 일본어, 한국어, 독일어를 전사합니까?
+- 설치 가이드에 따르면 `minutes record --language`에는 ISO 639-1 언어 코드를 지정할 수 있습니다(일본어는 ja, 한국어는 ko, 독일어는 de). Parakeet 엔진은 영어, 프랑스어, 스페인어와 그 밖의 유럽 언어를 지원하는 비교적 새로운 다국어 모델로 설명됩니다. PromptQuorum이 읽은 문서에는 일본어, 한국어, 독일어의 정확도가 공개되어 있지 않으며, PromptQuorum은 언어별 테스트를 하지 않았습니다.
+- Minutes는 Claude 커넥터 디렉터리에 올라 있습니까?
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory)(2026년 12월 23일에 읽음)에 따르면 "Minutes Conversation Memory"라는 플러그인이 2026년 3월에 등록되어 있습니다. 이 페이지는 Minutes 엔진을 로컬에 설치해야 하며 확장이 보통 첫 실행 때 이를 내려받는다고 밝히고, 신뢰할 수 있는 개발자의 플러그인만 쓰라는 Anthropic의 안내도 싣고 있습니다. PromptQuorum은 이
+- 서류상으로는 다루는 범위가 넓고 개발도 활발합니다. GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있고 12월 23일에도 메인 브랜치 커밋이 있었습니다. 개발사에 따르면 전사와 저장은 컴퓨터에 머물고, 공식 사이트에는 연결된 어시스턴트가 출처 파일을 밝히는 답변 예시가 있습니다.
+- 단점도 분명합니다. 저장소는 생긴 지 몇 달밖에 되지 않았고, 회사 주소, 운영자 정보 페이지, 이용약관 페이지를 찾지 못했으며, Intel Mac용으로 빌드된 데스크톱 앱은 없고, Linux는 명령줄만 지원하며, 설치 가이드에 따르면 Windows 설치 프로그램은 서명되지 않았습니다. 릴리스가 매우 빨라 여기 적은 세부 사항은 이미 낡았을 수 있습니다. PromptQuorum은 아무것도 검증하지 않았습니다. 의존하기 전에 모든 관계자의 동의를 받아 몇 건의 녹음으로 먼저 시험해 보십시오.
+- [Minutes 웹사이트](https://useminutes.app) — 기능, 플랫폼, 링크. 2026년 12월 23일에 읽음.
+- [개인정보 페이지](https://useminutes.app/privacy) — 데이터에 관한 개발사의 설명(2026년 3월 23일자). 2026년 12월 23일에 읽음.
+- [보안 페이지](https://useminutes.app/security) — 기기에 남는 것과 네트워크에 닿는 것. 2026년 12월 23일에 읽음.
+- [에이전트용 페이지](https://useminutes.app/for-agents) — MCP 설정과 지원 클라이언트. 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/silverstein/minutes) — 라이선스, 생성일, 최근 커밋. 2026년 12월 23일에 읽음.
+- [README](https://github.com/silverstein/minutes#readme) — 기능, 설치, 개인정보 요약. 2026년 12월 23일에 읽음.
+- [설치 가이드](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 플랫폼별 패키지와 요구 사항. 2026년 12월 23일에 읽음.
+- [GitHub 릴리스](https://github.com/silverstein/minutes/releases) — 릴리스 날짜, 패키지, 0.46.0 노트. 2026년 12월 23일에 읽음.
+- [기능 가이드](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 받아쓰기와 실시간 기능. 2026년 12월 23일에 읽음.
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 플러그인 등록 정보. 2026년 12월 23일에 읽음.
+- Minutes 0.46.0 تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظ كلًا منها في ملف Markdown. وفق ملف README، لا توجد فئة مدفوعة، ويجري التسجيل والنسخ النصي والتخزين على حاسوبك؛ أما المساعد السحابي الذي تربطه فله تسجيل دخول أو مفتاح خاص به. ويمكن لـ Claude Code أو Codex أ
+- **Minutes تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظها كملفات Markdown يستطيع عملاء MCP البحث فيها.** وفق README (قُرئ في 23 ديسمبر 2026) يجري التسجيل والنسخ والتخزين على حاسوبك ولا توجد فئة مدفوعة. لم تختبره PromptQuorum.
+- برخصة MIT ولا توجد فئة مدفوعة وفق README؛ تطبيق سطح مكتب لأجهزة Mac بمعالج Apple Silicon ولنظام Windows، وإصدار بسطر الأوامر لنظام Linux؛ ويعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026.
+- أُنشئ المستودع في مارس 2026؛ وصدر الإصدار 0.46.0 في 21 ديسمبر 2026، وتاريخ آخر إصلاح برمجي في الفرع الرئيسي 22 ديسمبر 2026 (آخر تحديث للمشروع، بلا تحذير إهمال).
+- ثبّت تطبيق سطح المكتب من صفحة الإصدارات على GitHub أو عبر Homebrew: ملف DMG لأجهزة Mac بمعالج Apple Silicon وملف إعداد أو ZIP لنظام Windows؛ ويتوفر لنظام Linux برنامج جاهز بسطر الأوامر.
+- تقول صفحة الخصوصية لدى المطوّر، المؤرخة في 23 مارس 2026، إنه لا توجد قياسات عن بُعد ولا تقارير أعطال ولا حساب، بينما تضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات. ويصف README وملاحظات الإصدار 0.36.0 أيضًا ميزة Voice Live الاختيارية على macOS التي تعمل بمفتاح Gemini API الخاص بك، ول
+- يُطوَّر علنًا على [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ويصفه مستودعه بأنه بديل محلي أولًا لخدمات الملاحظات المستضافة مثل Granola وOtter، ويمكن لـ Claude Code وCodex وCursor وأي عميل MCP الاستعلام عنه. أُنشئ المستودع في مارس 2026. ويعرض GitHub 25 إصدارًا من 0.34.0 
+- يعرض الإصدار v0.46.0 ملف DMG لأجهزة Mac بمعالج Apple Silicon، وملف إعداد EXE ونسخة ZIP محمولة وملف EXE مستقلًا لتطبيق سطح المكتب على Windows، وملف ZIP لسطر الأوامر على Windows، وبرنامجًا بسطر الأوامر لنظام Linux، وإضافة لـ Claude Desktop. ويوثّق README أيضًا التثبيت عبر Homebrew وCargo، ويقول دليل ا
+- نزّل الحزم من [صفحة إصدارات GitHub](https://github.com/silverstein/minutes/releases/latest). لم تشغّل PromptQuorum برامج التثبيت؛ ويصف دليل التثبيت cask الخاص بـ Mac وقناة التحديثات بأنهما موثّقان (notarized)، لكنه يقول إن مثبّت Windows غير موقّع حاليًا، وينصح باستخدام المثبّت أو ملف ZIP بدل ملف EXE
+- x64؛ ملف إعداد EXE أو ZIP
+- CLI بنظام x64؛ glibc 2.36+
+- يحتاج برنامج Linux الجاهز إلى glibc 2.36 أو أحدث ومكتبتَي ALSA وPipeWire؛ ويذكر README نظامَي Debian 12 وUbuntu 24.04 أو توزيعة متوافقة. ووفق دليل التثبيت تفعّل ملفات macOS التنفيذية ميزة Metal، بينما تُعد إصدارات CUDA وROCm وVulkan اختيارية وتجريبية. وmacOS 15 هو الإصدار الذي يذكره دليل التثبيت لتط
+- الإملاء: اضغط مفتاحًا وتحدّث؛ على Mac يُكتب النص عند المؤشر، وعلى Windows وLinux يذهب إلى الحافظة، ويُحفظ كل إملاء أيضًا كملف Markdown. وتعالج قواعد على جهازك التصحيح الذاتي والأوامر الصوتية، بحسب الموقع. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط.
+- المكالمات المباشرة: تصف ملاحظات الإصدار 0.46.0 تمييز المتحدثين أثناء النسخ النصي المباشر، وتصف ملاحظات الإصدارات 0.41.x مستند اجتماع مباشر (Live Meeting Doc).
+- Voice Live: يصف README وملاحظات الإصدار 0.36.0 ميزة تجريبية اختيارية على macOS، معطّلة افتراضيًا، تتطلب موافقة عند أول تشغيل ومفتاح Gemini API الخاص بك.
+- إذا ربطت مساعدًا سحابيًا أو أداة تلخيص سحابية، يُرسل السياق الذي تأذن به إلى ذلك المزوّد وفق شروطه؛ ويقول المطوّر إن النموذج المحلي، أو الاستغناء عن الملخصات، يُبقي سير العمل على جهازك. والملفات التي تنسخها إلى مجلد متزامن تتبع إعدادات تلك الخدمة. أما ميزة Voice Live الموصوفة في README وملاحظات الإص
+- مستخدمو Mac بمعالج Apple Silicon ومستخدمو Windows الذين يريدون تطبيقًا واحدًا لتسجيل الاجتماعات والإملاء، دون فئة مدفوعة وفق README.
+- لا يناسب: من يحتاجون اليوم إلى مثبّت Windows موقّع؛ ووفق دليل التثبيت هو غير موقّع حاليًا.
+- غير متحقق منه: كم ذاكرة يحتاج نموذج صوتي بعينه.
+- وفق الموقع، يُكتب الإملاء عند المؤشر على Mac ويُنسخ إلى الحافظة على Windows وLinux. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط. يضم الإصدار مثبّت سطح مكتب لنظام Windows وملف ZIP؛ أما على Linux فالإصدار الجاهز هو أداة سطر الأوامر.
+- أين الشيفرة المصدرية لـ Minutes وكم مرة تُحدَّث؟
+- وفق [مستودع GitHub](https://github.com/silverstein/minutes)، الشيفرة المصدرية علنية برخصة MIT. ويعرض GitHub 25 إصدارًا بين 0.34.0 في 17 نوفمبر 2026 و0.46.0 في 21 ديسمبر 2026، مع إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ومع هذه الوتيرة السريعة قد تكون الميزات الموصوفة هنا قد تغيّرت.
+- بحسب README، تطبيق Minutes مجاني ومرخّص بترخيص MIT، ولا توجد فئة مدفوعة لأي شيء في المستودع. أما المساعد السحابي الذي تربطه فيحاسبك عليه مزوّده بموجب شروطه. ولم تقرأ PromptQuorum لهذا الغرض إلا README وترخيص المستودع.
+- بحسب دليل التثبيت، تطبيق سطح المكتب هو ملف DMG لأجهزة Apple Silicon على macOS وملف EXE للتثبيت أو ZIP محمول على Windows. أما أجهزة Mac بمعالج Intel فتُبنى من الشيفرة المصدرية، وعلى Linux الإصدار الجاهز ملف ثنائي لسطر الأوامر دون تطبيق سطح مكتب. لم تشغّل PromptQuorum برامج التثبيت.
+- لا ينشر README ودليل التثبيت حدًا أدنى للذاكرة أو لوحدة GPU، ونموذج الكلام الذي تختاره يغيّر مقدار الحمل على حاسوبك. وهما يذكران macOS 15 لتطبيق سطح المكتب، وglibc 2.36 أو أحدث للملف الثنائي الجاهز على Linux، وNode.js 22 إصدارًا موصى به لخادم MCP. لم تقس PromptQuorum استهلاك الذاكرة.
+- هل ينسخ Minutes اليابانية أو الكورية أو الألمانية نصيًا؟
+- وفق دليل التثبيت، يقبل الأمر `minutes record --language` رمز لغة بمعيار ISO 639-1 (ja لليابانية وko للكورية وde للألمانية)، ويوصف محرّك Parakeet بأنه نموذج متعدد اللغات أحدث للإنجليزية والفرنسية والإسبانية ولغات أوروبية أخرى. ولا تنشر الوثائق التي قرأتها PromptQuorum دقة النسخ لليابانية أو الكورية أ
+- هل Minutes مدرج في دليل موصّلات Claude؟
+- وفق [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory)، التي قُرئت في 23 ديسمبر 2026، توجد إضافة باسم «Minutes Conversation Memory» أُدرجت في مارس 2026. تقول الصفحة إن محرّك Minutes يجب تثبيته محليًا وإن الإضافة تنزّله عادةً عند أول تشغيل، وتعرض تنبيه An
+- على الورق يغطي الكثير، والتطوير نشط: يعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026، وكانت هناك إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ويقول المطوّر إن النسخ النصي والتخزين يبقيان على حاسوبك، ويعرض الموقع إجابات من مساعدين متصلين تذكر الملف الذي جاءت منه.
+- والمقايضات حقيقية: المستودع عمره أشهر قليلة فقط، ولم يُعثر على عنوان شركة أو صفحة بيانات المشغّل أو صفحة شروط، وليس لأجهزة Mac بمعالج Intel تطبيق سطح مكتب جاهز، وLinux بسطر الأوامر فقط، ويقول دليل التثبيت إن مثبّت Windows غير موقّع، والإصدارات تتوالى بسرعة فقد تكون التفاصيل الواردة هنا قديمة. لم تخت
+- [موقع Minutes](https://useminutes.app) — الميزات والمنصات والروابط، قُرئ في 23 ديسمبر 2026.
+- [صفحة الخصوصية](https://useminutes.app/privacy) — أقوال المطوّر عن البيانات، المؤرخة في 23 مارس 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأمان](https://useminutes.app/security) — ما يبقى على الجهاز وما يلامس الشبكة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الوكلاء](https://useminutes.app/for-agents) — إعداد MCP والعملاء المدعومون، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/silverstein/minutes) — الرخصة وتاريخ الإنشاء وآخر الإيداعات، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/silverstein/minutes#readme) — الميزات والتثبيت وملخص الخصوصية، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://github.com/silverstein/minutes/blob/main/docs/install.md) — الحزم حسب المنصة والمتطلبات، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/silverstein/minutes/releases) — تواريخ الإصدارات والحزم وملاحظات 0.46.0، قُرئ في 23 ديسمبر 2026.
+- [دليل الميزات](https://github.com/silverstein/minutes/blob/main/docs/features.md) — الإملاء والميزات المباشرة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — إدراج إضافة Minutes Conversation Memory، قُرئ في 23 ديسمبر 2026.
+
+## 2026-12-23 (vs origin/main)
+- Minutes Review: Open-Source Meeting Memory for AI Agents
+- Minutes 0.46.0 is an MIT-licensed app that records and transcribes meetings, voice memos and dictation and keeps each one as a Markdown file. According to its README, it has no paid tier and capture, transcription and storage run on your own computer; a cloud assistant you connect has its own sign-i
+- Minutes is an MIT app that records meetings, voice memos and dictation as Markdown files MCP clients can search; no paid tier per its README. Not tested.
+- Minutes: an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files for Claude, Codex and other MCP clients. Per its README; untested.
+- **Minutes is an MIT-licensed app that records and transcribes meetings, voice memos and dictation as Markdown files MCP clients can search.** Per its README (read 23 December 2026), capture, transcription and storage run on your computer; no paid tier. PromptQuorum has not tested it.
+- MIT licensed, with no paid tier according to its README; a desktop app for Apple Silicon Macs and Windows and a command-line build for Linux; GitHub lists 25 releases between 17 November and 21 December 2026.
+- Repository created in March 2026; version 0.46.0 was released on 21 December 2026, and the latest code fix on the main branch is dated 22 December 2026 (last upstream update, no stale warning).
+- What Could Not Be Verified
+- Install the desktop app from the GitHub releases page or Homebrew: a DMG for Apple Silicon Macs, a setup file or ZIP for Windows; Linux gets a prebuilt command-line binary.
+- The developer\'s privacy page (dated 23 March 2026) says there is no telemetry, crash reporting or account, while its security page adds that setup and updates may download models and software. The README and the 0.36.0 release notes also describe an opt-in macOS Voice Live feature that works with y
+- Developed in the open at [github.com/silverstein/minutes](https://github.com/silverstein/minutes), the repository describes it as a local-first alternative to hosted note services such as Granola and Otter and says Claude Code, Codex, Cursor or any other MCP client can query it. The repository was c
+- The v0.46.0 release lists a DMG for Apple Silicon Macs, a setup EXE, a portable ZIP and a raw EXE for the Windows desktop app, a Windows command-line ZIP, a Linux command-line binary and a Claude Desktop extension. The README also documents Homebrew and Cargo installs, and the install guide says the
+- Download from the [GitHub releases page](https://github.com/silverstein/minutes/releases/latest). PromptQuorum did not run the installers. The install guide calls the Mac cask and update feed notarized, but says the Windows installer is currently unsigned and recommends the installer or ZIP over the
+- The prebuilt Linux binary needs glibc 2.36 or newer plus the ALSA and PipeWire libraries; the README names Debian 12 and Ubuntu 24.04 or a compatible distribution. According to the install guide, macOS release binaries enable Metal, while CUDA, ROCm and Vulkan builds are opt-in and experimental. mac
+- Dictation: hold a key and speak; on Mac the text is typed at the cursor, on Windows and Linux it goes to the clipboard, and every dictation is also saved as a Markdown file. According to the website, rules on your device handle self-corrections and voice commands. According to the install guide, the
+- Live calls: the 0.46.0 release notes describe live speaker labels during streaming transcription, and the 0.41.x notes describe a Live Meeting Doc.
+- Voice Live: the README and the 0.36.0 notes describe an experimental, opt-in macOS feature that is off by default, behind a first-run privacy consent and your own Gemini API key.
+- If you connect a cloud assistant or summarizer, whatever context you allow goes to that provider under its terms; according to the developer, using a local model or skipping summaries keeps the workflow on your device. Files you copy into a synced folder follow that sync service\'s settings. The Voi
+- Apple Silicon Mac and Windows users who want one app for meeting capture and dictation, with no paid tier according to its README.
+- What Could Not Be Verified
+- Not a fit: anyone who needs a code-signed Windows installer today; according to the install guide, it is currently unsigned.
+- Unverified: how much memory a given speech model needs.
+- According to the website, dictation is typed at the cursor on Mac and copied to the clipboard on Windows and Linux. According to the install guide, the native dictation hotkey remains macOS-only for now. The release has a Windows desktop installer and a ZIP; on Linux, the prebuilt release is a comma
+- Where is the Minutes source code, and how often does it update?
+- According to the [GitHub repository](https://github.com/silverstein/minutes), the source code is public under the MIT license. GitHub lists 25 releases between 0.34.0 on 17 November 2026 and 0.46.0 on 21 December 2026, with main-branch commits as recent as 23 December 2026. With releases this freque
+- According to its README, Minutes is free and MIT licensed, with no paid tier for anything in the repository. A cloud assistant you connect is billed by its own provider under its own terms. PromptQuorum read only the README and the repository license for this.
+- According to the install guide, the desktop app is an Apple Silicon DMG on macOS and a setup EXE or portable ZIP on Windows. Intel Macs build from source, and the prebuilt Linux release is a command-line binary without a desktop app. PromptQuorum did not run the installers.
+- The README and install guide publish no minimum memory or GPU requirement, and the speech model you pick changes the load on your computer. The documents name macOS 15 for the desktop app, glibc 2.36 or newer for the prebuilt Linux binary and Node.js 22 as the recommended version for the MCP server.
+- Does Minutes transcribe Japanese, Korean or German?
+- According to the install guide, `minutes record --language` takes an ISO 639-1 language code (ja for Japanese, ko for Korean, de for German), and the Parakeet engine is described as a newer multilingual model for English, French, Spanish and more European languages. The documents PromptQuorum read p
+- Is Minutes listed in Claude\'s connector directory?
+- According to the [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory), read on 23 December 2026, a plugin named "Minutes Conversation Memory" exists, listed in March 2026. The listing says the Minutes engine must be installed locally and the extension norm
+- On paper it covers a lot and is actively developed: GitHub lists 25 releases between 17 November and 21 December 2026, and the main branch had commits as recently as 23 December 2026. According to the developer, transcription and storage stay on your computer, and the website shows examples of conne
+- The trade-offs are real too: the repository is only months old, no company address, imprint or terms page was found, there is no prebuilt desktop app for Intel Macs, Linux is command-line only, the install guide calls the Windows installer unsigned, and releases come so fast that details here may al
+- [Minutes website](https://useminutes.app) — features, platforms and links, read on 23 December 2026.
+- [Privacy page](https://useminutes.app/privacy) — the developer\'s statements on data (dated 23 March 2026), read on 23 December 2026.
+- [Security page](https://useminutes.app/security) — what stays on the device and what touches the network, read on 23 December 2026.
+- [For-agents page](https://useminutes.app/for-agents) — MCP setup and supported clients, read on 23 December 2026.
+- [GitHub repository](https://github.com/silverstein/minutes) — license, creation date and latest commits, read on 23 December 2026.
+- [README](https://github.com/silverstein/minutes#readme) — features, install and privacy summary, read on 23 December 2026.
+- [Install guide](https://github.com/silverstein/minutes/blob/main/docs/install.md) — packages by platform and requirements, read on 23 December 2026.
+- [GitHub releases](https://github.com/silverstein/minutes/releases) — release dates, packages and the 0.46.0 notes, read on 23 December 2026.
+- [Features guide](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictation and live features, read on 23 December 2026.
+- [Claude marketplace listing](https://claude.com/marketplace/plugins/minutes-conversation-memory) — listing of the Minutes Conversation Memory plugin, read on 23 December 2026.
+- Minutes 0.46.0 ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate aufnimmt, transkribiert und jedes als Markdown-Datei ablegt. Laut README gibt es keine Bezahlstufe, und Aufnahme, Transkription und Speicherung laufen auf Ihrem eigenen Computer; ein Cloud-Assistent, den Sie anbind
+- **Minutes ist eine App unter MIT-Lizenz, die Meetings, Sprachnotizen und Diktate als Markdown-Dateien ablegt, die MCP-Clients durchsuchen können.** Laut README (gelesen am 23. Dezember 2026) laufen Aufnahme, Transkription und Speicherung auf Ihrem Computer; keine Bezahlstufe. PromptQuorum hat sie ni
+- MIT-Lizenz und laut README ohne Bezahlstufe; Desktop-App für Apple-Silicon-Macs und Windows sowie Kommandozeilen-Version für Linux; GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026.
+- Repository im März 2026 angelegt; Version 0.46.0 erschien am 21. Dezember 2026, die letzte Code-Korrektur im Hauptzweig datiert vom 22. Dezember 2026 (letztes Upstream-Update, keine Veraltet-Warnung).
+- Was sich nicht verifizieren ließ
+- Die Desktop-App installieren Sie über die GitHub-Release-Seite oder Homebrew: DMG für Apple-Silicon-Macs, Setup-Datei oder ZIP für Windows; für Linux gibt es ein fertiges Kommandozeilen-Programm.
+- Die Datenschutzseite des Entwicklers (datiert 23. März 2026) nennt keine Telemetrie, keine Absturzberichte und kein Konto; die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können. README und Release Notes zu Version 0.36.0 beschreiben außerdem die optiona
+- Es wird offen auf [github.com/silverstein/minutes](https://github.com/silverstein/minutes) entwickelt; das Repository beschreibt es als Local-first-Alternative zu gehosteten Notiz-Diensten wie Granola und Otter, die Claude Code, Codex, Cursor und jeder MCP-Client abfragen können. Das Repository wurd
+- Das Release v0.46.0 listet ein DMG für Apple-Silicon-Macs, eine Setup-EXE, ein portables ZIP und eine rohe EXE für die Windows-Desktop-App, ein Windows-Kommandozeilen-ZIP, ein Linux-Kommandozeilen-Programm und eine Erweiterung für Claude Desktop. Das README beschreibt auch Installationen über Homebr
+- Herunterladen über die [GitHub-Release-Seite](https://github.com/silverstein/minutes/releases/latest). PromptQuorum hat die Installer nicht ausgeführt. Laut Installationsanleitung sind Cask und Update-Feed für den Mac notarisiert, der Windows-Installer aber derzeit unsigniert; sie empfiehlt Installe
+- Das fertige Linux-Programm braucht glibc 2.36 oder neuer sowie die Bibliotheken ALSA und PipeWire; das README nennt Debian 12 und Ubuntu 24.04 oder eine kompatible Distribution. Laut Installationsanleitung aktivieren die macOS-Release-Binaries Metal, während CUDA-, ROCm- und Vulkan-Builds optional u
+- Diktat: Taste halten und sprechen; auf dem Mac wird der Text am Cursor eingefügt, unter Windows und Linux landet er in der Zwischenablage, und jedes Diktat wird auch als Markdown-Datei gespeichert. Laut Website übernehmen Regeln auf Ihrem Gerät Selbstkorrekturen und Sprachbefehle. Laut Installations
+- Live-Gespräche: Die Release Notes zu 0.46.0 beschreiben Sprecherkennzeichnung während der Live-Transkription, und die Notes zu 0.41.x beschreiben ein Live Meeting Doc.
+- Voice Live: README und Release Notes zu 0.36.0 beschreiben eine experimentelle, optionale macOS-Funktion, die standardmäßig aus ist und eine Einwilligung beim ersten Start sowie Ihren eigenen Gemini-API-Schlüssel voraussetzt.
+- Wenn Sie einen Cloud-Assistenten oder eine Zusammenfassungsfunktion anbinden, wird der freigegebene Kontext unter den Bedingungen dieses Anbieters dorthin gesendet; laut Entwickler hält ein lokales Modell oder der Verzicht auf Zusammenfassungen den Ablauf auf Ihrem Gerät. Dateien, die Sie in einen S
+- Nutzer von Apple-Silicon-Macs und Windows, die eine einzige App für Meeting-Aufnahmen und Diktate wollen, laut README ohne Bezahlstufe.
+- Was sich nicht verifizieren ließ
+- Nicht geeignet: alle, die schon heute einen signierten Windows-Installer brauchen; laut Installationsanleitung ist er derzeit unsigniert.
+- Ungeprüft: wie viel Arbeitsspeicher ein bestimmtes Sprachmodell braucht.
+- Laut Website wird das Diktat auf dem Mac am Cursor eingefügt und unter Windows und Linux in die Zwischenablage kopiert. Laut Installationsanleitung bleibt der native Diktat-Hotkey vorerst auf macOS beschränkt. Das Release enthält einen Windows-Desktop-Installer und ein ZIP; unter Linux ist das ferti
+- Wo liegt der Quellcode von Minutes, und wie oft wird er aktualisiert?
+- Laut dem [GitHub-Repository](https://github.com/silverstein/minutes) ist der Quellcode öffentlich unter der MIT-Lizenz. GitHub listet 25 Releases zwischen 0.34.0 am 17. November 2026 und 0.46.0 am 21. Dezember 2026, mit Commits im Hauptzweig bis zum 23. Dezember 2026. Bei so schnellen Releases könne
+- Laut README ist Minutes kostenlos und steht unter der MIT-Lizenz, ohne Bezahlstufe für irgendetwas im Repository. Ein angebundener Cloud-Assistent wird von seinem Anbieter nach dessen Bedingungen berechnet. PromptQuorum hat dafür nur das README und die Lizenz des Repositorys gelesen.
+- Laut Installationsanleitung ist die Desktop-App unter macOS ein DMG für Apple Silicon und unter Windows eine Setup-EXE oder ein portables ZIP. Intel-Macs bauen aus dem Quellcode, und das fertige Linux-Release ist ein Kommandozeilen-Programm ohne Desktop-App. PromptQuorum hat die Installer nicht ausg
+- README und Installationsanleitung nennen keine Mindestanforderung an Arbeitsspeicher oder GPU, und das gewählte Sprachmodell ändert die Last auf Ihrem Computer. Die Dokumente nennen macOS 15 für die Desktop-App, glibc 2.36 oder neuer für das fertige Linux-Programm und Node.js 22 als empfohlene Versi
+- Transkribiert Minutes auch Japanisch, Koreanisch oder Deutsch?
+- Laut Installationsanleitung nimmt `minutes record --language` einen ISO-639-1-Sprachcode entgegen (ja für Japanisch, ko für Koreanisch, de für Deutsch), und die Parakeet-Engine wird als neueres mehrsprachiges Modell für Englisch, Französisch, Spanisch und weitere europäische Sprachen beschrieben. In
+- Ist Minutes im Connector-Verzeichnis von Claude gelistet?
+- Laut dem [Eintrag im Claude-Marketplace](https://claude.com/de/marketplace/plugins/minutes-conversation-memory), gelesen am 23. Dezember 2026, gibt es ein Plugin namens „Minutes Conversation Memory“, gelistet im März 2026. Der Eintrag besagt, dass die Minutes-Engine lokal installiert sein muss und d
+- Auf dem Papier deckt es viel ab und wird aktiv entwickelt: GitHub listet 25 Releases zwischen dem 17. November und dem 21. Dezember 2026, und der Hauptzweig hatte noch am 23. Dezember 2026 Commits. Laut Entwickler bleiben Transkription und Speicherung auf Ihrem Computer, und die Website zeigt Beispi
+- Die Abstriche sind ebenso real: Das Repository ist erst wenige Monate alt, es wurde keine Firmenanschrift, kein Impressum und keine Bedingungsseite gefunden, für Intel-Macs gibt es keine fertige Desktop-App, Linux hat nur die Kommandozeile, laut Installationsanleitung ist der Windows-Installer unsig
+- [Minutes-Website](https://useminutes.app) — Funktionen, Plattformen und Links, gelesen am 23. Dezember 2026.
+- [Datenschutzseite](https://useminutes.app/privacy) — Angaben des Entwicklers zu Daten (datiert 23. März 2026), gelesen am 23. Dezember 2026.
+- [Sicherheitsseite](https://useminutes.app/security) — was auf dem Gerät bleibt und was das Netzwerk berührt, gelesen am 23. Dezember 2026.
+- [Seite für Agenten](https://useminutes.app/for-agents) — MCP-Einrichtung und unterstützte Clients, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/silverstein/minutes) — Lizenz, Erstellungsdatum und letzte Commits, gelesen am 23. Dezember 2026.
+- [README](https://github.com/silverstein/minutes#readme) — Funktionen, Installation und Datenschutz-Zusammenfassung, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://github.com/silverstein/minutes/blob/main/docs/install.md) — Pakete je Plattform und Anforderungen, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/silverstein/minutes/releases) — Release-Daten, Pakete und die Notes zu 0.46.0, gelesen am 23. Dezember 2026.
+- [Funktionsanleitung](https://github.com/silverstein/minutes/blob/main/docs/features.md) — Diktat und Live-Funktionen, gelesen am 23. Dezember 2026.
+- [Claude-Marketplace-Eintrag](https://claude.com/de/marketplace/plugins/minutes-conversation-memory) — Eintrag des Plugins Minutes Conversation Memory, gelesen am 23. Dezember 2026.
+- Minutes 0.46.0 est une application sous licence MIT qui enregistre et transcrit des réunions, des mémos vocaux et de la dictée, et conserve chacun sous forme de fichier Markdown. Selon son README, elle n\'a pas d\'offre payante et l\'enregistrement, la transcription et le stockage se font sur votre 
+- **Minutes est une application sous licence MIT qui enregistre et transcrit réunions, mémos vocaux et dictée en fichiers Markdown pour clients MCP.** Selon son README (lu le 23 décembre 2026), enregistrement, transcription et stockage restent sur votre ordinateur, sans offre payante. PromptQuorum ne 
+- Licence MIT et, selon son README, sans offre payante ; application de bureau pour les Mac Apple Silicon et Windows, version en ligne de commande pour Linux ; GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026.
+- Dépôt créé en mars 2026 ; la version 0.46.0 est sortie le 21 décembre 2026, et la dernière correction de code sur la branche principale date du 22 décembre 2026 (dernière mise à jour en amont, sans avertissement d\'obsolescence).
+- Ce qui n\'a pas pu être vérifié
+- Installez l\'application de bureau depuis la page des versions GitHub ou via Homebrew : DMG pour les Mac Apple Silicon, fichier d\'installation ou ZIP pour Windows ; Linux dispose d\'un programme en ligne de commande précompilé.
+- La page de confidentialité du développeur (datée du 23 mars 2026) indique l\'absence de télémétrie, de rapports de plantage et de compte, tandis que sa page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels. Le README et les notes de la vers
+- Il est développé en public sur [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ; le dépôt le présente comme une alternative local-first aux services de notes hébergés comme Granola et Otter, que Claude Code, Codex, Cursor et tout client MCP peuvent interroger. Le dépôt a été
+- La version v0.46.0 propose un DMG pour les Mac Apple Silicon, un EXE d\'installation, un ZIP portable et un EXE brut pour l\'application de bureau Windows, un ZIP en ligne de commande pour Windows, un programme en ligne de commande pour Linux et une extension pour Claude Desktop. Le README documente
+- EXE d\'installation ou ZIP
+- Téléchargez depuis la [page des versions GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum n\'a pas exécuté les installateurs. Selon le guide d\'installation, le cask Mac et le flux de mise à jour sont notariés, mais l\'installateur Windows est actuellement sans signature
+- x64 ; EXE d\'installation ou ZIP
+- Le programme Linux précompilé exige glibc 2.36 ou plus récent, ainsi que les bibliothèques ALSA et PipeWire ; le README cite Debian 12 et Ubuntu 24.04 ou une distribution compatible. Selon le guide d\'installation, les binaires macOS activent Metal, tandis que les builds CUDA, ROCm et Vulkan sont fa
+- Dictée : maintenez une touche et parlez ; sur Mac le texte est saisi au curseur, sous Windows et Linux il va dans le presse-papiers, et chaque dictée est aussi enregistrée en fichier Markdown. Selon le site, des règles sur votre appareil gèrent les autocorrections et les commandes vocales. Selon le 
+- Appels en direct : les notes de la version 0.46.0 décrivent l\'étiquetage des locuteurs pendant la transcription en direct, et celles de la série 0.41.x décrivent un Live Meeting Doc.
+- Voice Live : le README et les notes de la version 0.36.0 décrivent une fonction macOS expérimentale et optionnelle, désactivée par défaut, qui demande un consentement au premier lancement et votre propre clé d\'API Gemini.
+- Si vous connectez un assistant cloud ou un outil de résumé, le contexte que vous autorisez lui est envoyé selon les conditions de ce fournisseur ; selon le développeur, un modèle local ou l\'absence de résumés garde le flux sur votre appareil. Les fichiers copiés dans un dossier synchronisé suivent 
+- Les utilisateurs de Mac Apple Silicon et de Windows qui veulent une seule application pour l\'enregistrement de réunions et la dictée, sans offre payante selon son README.
+- Ce qui n\'a pas pu être vérifié
+- Ne convient pas : ceux qui ont besoin dès aujourd\'hui d\'un installateur Windows signé ; selon le guide d\'installation, il est actuellement sans signature.
+- Non vérifié : la quantité de mémoire dont un modèle vocal donné a besoin.
+- **Minutes recoupe les outils de notes de réunion, les applications de dictée et les outils de mémoire d\'agent ; PromptQuorum ne l\'a pas comparé à eux en pratique.** Les outils ci-dessous figurent dans l\'annuaire et sont décrits d\'après leurs propres avis.
+- Selon le site, la dictée est saisie au curseur sur Mac et copiée dans le presse-papiers sous Windows et Linux. Selon le guide d\'installation, le raccourci de dictée natif reste pour l\'instant réservé à macOS. La version propose un installateur de bureau pour Windows et un ZIP ; sous Linux, la vers
+- Où se trouve le code source de Minutes, et à quelle fréquence est-il mis à jour ?
+- Selon le [dépôt GitHub](https://github.com/silverstein/minutes), le code source est public sous licence MIT. GitHub liste 25 versions entre la 0.34.0 du 17 novembre 2026 et la 0.46.0 du 21 décembre 2026, avec des commits sur la branche principale jusqu\'au 23 décembre 2026. À ce rythme, les fonction
+- Selon son README, Minutes est gratuit et sous licence MIT, sans offre payante pour quoi que ce soit dans le dépôt. Un assistant cloud connecté est facturé par son propre fournisseur selon ses conditions. PromptQuorum n\'a lu pour cela que le README et la licence du dépôt.
+- Selon le guide d\'installation, l\'application de bureau est un DMG Apple Silicon sous macOS et un EXE d\'installation ou un ZIP portable sous Windows. Les Mac Intel compilent depuis le code source, et la version Linux précompilée est un binaire en ligne de commande sans application de bureau. Promp
+- Le README et le guide d\'installation ne publient pas de configuration minimale en mémoire ou en GPU, et le modèle vocal choisi change la charge sur votre ordinateur. Les documents citent macOS 15 pour l\'application de bureau, glibc 2.36 ou plus récent pour le binaire Linux précompilé et Node.js 22
+- Minutes transcrit-il le japonais, le coréen ou l\'allemand ?
+- Selon le guide d\'installation, `minutes record --language` accepte un code de langue ISO 639-1 (ja pour le japonais, ko pour le coréen, de pour l\'allemand), et le moteur Parakeet est décrit comme un modèle multilingue plus récent pour l\'anglais, le français, l\'espagnol et d\'autres langues europ
+- Minutes figure-t-il dans le répertoire de connecteurs de Claude ?
+- Selon la [fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory), lue le 23 décembre 2026, un plugin nommé « Minutes Conversation Memory » existe, listé en mars 2026. La fiche indique que le moteur Minutes doit être installé localement et que l\'ex
+- Sur le papier, il couvre beaucoup et il est développé activement : GitHub liste 25 versions entre le 17 novembre et le 21 décembre 2026, et la branche principale a reçu des commits jusqu\'au 23 décembre 2026. Selon le développeur, la transcription et le stockage restent sur votre ordinateur, et le s
+- Les compromis sont tout aussi réels : le dépôt n\'a que quelques mois, PromptQuorum n\'a pas trouvé d\'adresse d\'entreprise, de mentions légales ni de page de conditions, il n\'existe pas d\'application de bureau précompilée pour les Mac Intel, Linux se limite à la ligne de commande, le guide d\'in
+- [Site de Minutes](https://useminutes.app) — fonctions, plateformes et liens, lu le 23 décembre 2026.
+- [Page de confidentialité](https://useminutes.app/privacy) — déclarations du développeur sur les données (datées du 23 mars 2026), lu le 23 décembre 2026.
+- [Page de sécurité](https://useminutes.app/security) — ce qui reste sur l\'appareil et ce qui touche le réseau, lu le 23 décembre 2026.
+- [Page pour agents](https://useminutes.app/for-agents) — configuration MCP et clients pris en charge, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/silverstein/minutes) — licence, date de création et derniers commits, lu le 23 décembre 2026.
+- [README](https://github.com/silverstein/minutes#readme) — fonctions, installation et résumé de confidentialité, lu le 23 décembre 2026.
+- [Guide d\'installation](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquets par plateforme et prérequis, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/silverstein/minutes/releases) — dates de version, paquets et notes de la 0.46.0, lu le 23 décembre 2026.
+- [Guide des fonctions](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictée et fonctions en direct, lu le 23 décembre 2026.
+- [Fiche de la place de marché Claude](https://claude.com/fr/marketplace/plugins/minutes-conversation-memory) — fiche du plugin Minutes Conversation Memory, lu le 23 décembre 2026.
+- Minutes 0.46.0 es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado, y guarda cada uno como un archivo Markdown. Según su README, no tiene un nivel de pago y la grabación, la transcripción y el almacenamiento se ejecutan en tu propio ordenador; un asistente en 
+- **Minutes es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado en Markdown para clientes MCP.** Según su README (leído el 23 de diciembre de 2026), todo se ejecuta en tu ordenador, sin nivel de pago. PromptQuorum no la ha probado.
+- Licencia MIT y, según su README, sin nivel de pago; aplicación de escritorio para Mac con Apple Silicon y Windows y versión de línea de comandos para Linux; GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026.
+- Repositorio creado en marzo de 2026; la versión 0.46.0 salió el 21 de diciembre de 2026 y la última corrección de código en la rama principal es del 22 de diciembre de 2026 (última actualización del proyecto, sin aviso de abandono).
+- Lo que no se pudo verificar
+- Instala la aplicación de escritorio desde la página de versiones de GitHub o con Homebrew: DMG para Mac con Apple Silicon, archivo de instalación o ZIP para Windows; Linux tiene un programa de línea de comandos ya compilado.
+- La página de privacidad del desarrollador (con fecha del 23 de marzo de 2026) dice que no hay telemetría, informes de fallos ni cuenta, mientras que su página de seguridad añade que la instalación y las actualizaciones pueden descargar modelos y software. El README y las notas de la versión 0.36.0 d
+- Se desarrolla en abierto en [github.com/silverstein/minutes](https://github.com/silverstein/minutes); el repositorio lo describe como una alternativa local-first a servicios de notas alojados como Granola y Otter, que Claude Code, Codex, Cursor y cualquier cliente MCP pueden consultar. El repositori
+- La versión v0.46.0 incluye un DMG para Mac con Apple Silicon, un EXE de instalación, un ZIP portátil y un EXE sin empaquetar para la aplicación de escritorio de Windows, un ZIP de línea de comandos para Windows, un programa de línea de comandos para Linux y una extensión para Claude Desktop. El READ
+- Descarga desde la [página de versiones de GitHub](https://github.com/silverstein/minutes/releases/latest). PromptQuorum no ejecutó los instaladores. Según la guía de instalación, el cask de Mac y el canal de actualizaciones están notarizados, pero el instalador de Windows está por ahora sin firmar; 
+- x64; EXE de instalación o ZIP
+- El programa de Linux ya compilado necesita glibc 2.36 o superior y las bibliotecas ALSA y PipeWire; el README menciona Debian 12 y Ubuntu 24.04 o una distribución compatible. Según la guía de instalación, los binarios de macOS activan Metal, mientras que las compilaciones con CUDA, ROCm y Vulkan son
+- Dictado: mantén pulsada una tecla y habla; en Mac el texto se escribe en el cursor, en Windows y Linux va al portapapeles, y cada dictado se guarda también como archivo Markdown. Según el sitio web, unas reglas en tu dispositivo gestionan las autocorrecciones y los comandos de voz. Según la guía de 
+- Llamadas en directo: las notas de la versión 0.46.0 describen el etiquetado de hablantes durante la transcripción en directo, y las de la serie 0.41.x describen un Live Meeting Doc.
+- Voice Live: el README y las notas de la versión 0.36.0 describen una función experimental y opcional de macOS, desactivada de forma predeterminada, que exige un consentimiento en el primer arranque y tu propia clave de API de Gemini.
+- Si conectas un asistente en la nube o una herramienta de resúmenes, el contexto que autorizas se envía a ese proveedor según sus condiciones; según el desarrollador, un modelo local o prescindir de los resúmenes mantiene el flujo en tu dispositivo. Los archivos que copias a una carpeta sincronizada 
+- Usuarios de Mac con Apple Silicon y de Windows que quieren una sola aplicación para grabar reuniones y dictar, sin nivel de pago según su README.
+- Lo que no se pudo verificar
+- No encaja: quien necesite hoy un instalador de Windows firmado; según la guía de instalación, por ahora está sin firmar.
+- Sin verificar: cuánta memoria necesita un modelo de voz concreto.
+- Según el sitio web, el dictado se escribe en el cursor en Mac y se copia al portapapeles en Windows y Linux. Según la guía de instalación, el atajo de dictado nativo sigue siendo solo para macOS por ahora. La versión incluye un instalador de escritorio para Windows y un ZIP; en Linux, la versión ya 
+- ¿Dónde está el código fuente de Minutes y con qué frecuencia se actualiza?
+- Según el [repositorio de GitHub](https://github.com/silverstein/minutes), el código fuente es público con licencia MIT. GitHub lista 25 versiones entre la 0.34.0 del 17 de noviembre de 2026 y la 0.46.0 del 21 de diciembre de 2026, con commits en la rama principal hasta el 23 de diciembre de 2026. Co
+- Según su README, Minutes es gratuito y tiene licencia MIT, sin nivel de pago para nada del repositorio. Un asistente en la nube que conectes lo factura su propio proveedor según sus condiciones. PromptQuorum solo leyó para esto el README y la licencia del repositorio.
+- Según la guía de instalación, la aplicación de escritorio es un DMG para Apple Silicon en macOS y un EXE de instalación o un ZIP portátil en Windows. Los Mac con Intel compilan desde el código fuente, y la versión de Linux ya compilada es un binario de línea de comandos sin aplicación de escritorio.
+- El README y la guía de instalación no publican requisitos mínimos de memoria o de GPU, y el modelo de voz que elijas cambia la carga en tu ordenador. Los documentos mencionan macOS 15 para la aplicación de escritorio, glibc 2.36 o superior para el binario de Linux ya compilado y Node.js 22 como vers
+- ¿Minutes transcribe japonés, coreano o alemán?
+- Según la guía de instalación, `minutes record --language` acepta un código de idioma ISO 639-1 (ja para japonés, ko para coreano, de para alemán), y el motor Parakeet se describe como un modelo multilingüe más reciente para inglés, francés, español y otros idiomas europeos. Los documentos que leyó P
+- ¿Está Minutes en el directorio de conectores de Claude?
+- Según la [ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory), leída el 23 de diciembre de 2026, existe un plugin llamado «Minutes Conversation Memory», listado en marzo de 2026. La ficha dice que el motor de Minutes debe instalarse en local y que 
+- Sobre el papel cubre mucho y se desarrolla de forma activa: GitHub lista 25 versiones entre el 17 de noviembre y el 21 de diciembre de 2026, y la rama principal tuvo commits hasta el 23 de diciembre de 2026. Según el desarrollador, la transcripción y el almacenamiento se quedan en tu ordenador, y el
+- Las contrapartidas también son reales: el repositorio tiene solo unos meses, PromptQuorum no encontró dirección de empresa, aviso legal ni página de términos, no hay aplicación de escritorio ya compilada para Mac con Intel, Linux es solo línea de comandos, la guía de instalación indica que el instal
+- [Sitio web de Minutes](https://useminutes.app) — funciones, plataformas y enlaces, leído el 23 de diciembre de 2026.
+- [Página de privacidad](https://useminutes.app/privacy) — declaraciones del desarrollador sobre los datos (con fecha del 23 de marzo de 2026), leído el 23 de diciembre de 2026.
+- [Página de seguridad](https://useminutes.app/security) — qué se queda en el dispositivo y qué toca la red, leído el 23 de diciembre de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuración de MCP y clientes compatibles, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/silverstein/minutes) — licencia, fecha de creación y últimos commits, leído el 23 de diciembre de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funciones, instalación y resumen de privacidad, leído el 23 de diciembre de 2026.
+- [Guía de instalación](https://github.com/silverstein/minutes/blob/main/docs/install.md) — paquetes por plataforma y requisitos, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/silverstein/minutes/releases) — fechas de versión, paquetes y notas de la 0.46.0, leído el 23 de diciembre de 2026.
+- [Guía de funciones](https://github.com/silverstein/minutes/blob/main/docs/features.md) — dictado y funciones en directo, leído el 23 de diciembre de 2026.
+- [Ficha del marketplace de Claude](https://claude.com/es/marketplace/plugins/minutes-conversation-memory) — ficha del plugin Minutes Conversation Memory, leído el 23 de diciembre de 2026.
+- O Minutes 0.46.0 é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado, e guarda cada um como um arquivo Markdown. Segundo o README, ele não tem plano pago e a gravação, a transcrição e o armazenamento rodam no seu próprio computador; um assistente na nuvem que você 
+- **O Minutes é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado em arquivos Markdown para clientes MCP.** Segundo o README (lido em 23 de dezembro de 2026), tudo roda no seu computador, sem plano pago. A PromptQuorum não o testou.
+- Licença MIT e, segundo o README, sem plano pago; aplicativo de desktop para Macs com Apple Silicon e Windows e versão de linha de comando para Linux; o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026.
+- Repositório criado em março de 2026; a versão 0.46.0 saiu em 21 de dezembro de 2026 e a última correção de código no ramo principal é de 22 de dezembro de 2026 (última atualização do projeto, sem aviso de abandono).
+- O que não pôde ser verificado
+- Instale o aplicativo de desktop pela página de versões do GitHub ou pelo Homebrew: DMG para Macs com Apple Silicon, arquivo de instalação ou ZIP para Windows; o Linux tem um programa de linha de comando já compilado.
+- A página de privacidade do desenvolvedor (datada de 23 de março de 2026) diz que o app não tem telemetria, relatórios de falhas ou conta, enquanto a página de segurança acrescenta que a instalação e as atualizações podem baixar modelos e software. O README e as notas da versão 0.36.0 descrevem ainda
+- Ele é desenvolvido abertamente em [github.com/silverstein/minutes](https://github.com/silverstein/minutes); o repositório o descreve como uma alternativa local-first a serviços de notas hospedados como Granola e Otter, que Claude Code, Codex, Cursor e qualquer cliente MCP podem consultar. O repositó
+- A versão v0.46.0 traz um DMG para Macs com Apple Silicon, um EXE de instalação, um ZIP portátil e um EXE avulso para o aplicativo de desktop do Windows, um ZIP de linha de comando para Windows, um programa de linha de comando para Linux e uma extensão para o Claude Desktop. O README também documenta
+- Baixe pela [página de versões do GitHub](https://github.com/silverstein/minutes/releases/latest). A PromptQuorum não executou os instaladores. Segundo o guia de instalação, o cask do Mac e o canal de atualizações são notarizados, mas o instalador do Windows está atualmente sem assinatura; ele recome
+- x64; EXE de instalação ou ZIP
+- O programa de Linux já compilado exige glibc 2.36 ou mais recente e as bibliotecas ALSA e PipeWire; o README cita Debian 12 e Ubuntu 24.04 ou uma distribuição compatível. Segundo o guia de instalação, os binários do macOS ativam o Metal, enquanto as versões com CUDA, ROCm e Vulkan são opcionais e ex
+- Ditado: segure uma tecla e fale; no Mac o texto é digitado no cursor, no Windows e no Linux ele vai para a área de transferência, e cada ditado também é salvo como arquivo Markdown. Segundo o site, regras no seu dispositivo tratam autocorreções e comandos de voz. Segundo o guia de instalação, o atal
+- Chamadas ao vivo: as notas da versão 0.46.0 descrevem a identificação de falantes durante a transcrição ao vivo, e as da série 0.41.x descrevem um Live Meeting Doc.
+- Voice Live: o README e as notas da versão 0.36.0 descrevem uma função experimental e opcional do macOS, desativada por padrão, que exige um consentimento na primeira execução e a sua própria chave de API do Gemini.
+- Se você conectar um assistente na nuvem ou uma ferramenta de resumo, o contexto que você autoriza é enviado a esse provedor conforme os termos dele; segundo o desenvolvedor, um modelo local ou dispensar os resumos mantém o fluxo no seu dispositivo. Arquivos copiados para uma pasta sincronizada segue
+- Usuários de Mac com Apple Silicon e de Windows que querem um único aplicativo para gravar reuniões e ditar, sem plano pago segundo o README.
+- O que não pôde ser verificado
+- Não serve: quem precisa hoje de um instalador do Windows assinado; segundo o guia de instalação, ele está atualmente sem assinatura.
+- Não verificado: quanta memória um modelo de voz específico exige.
+- Segundo o site, o ditado é digitado no cursor no Mac e copiado para a área de transferência no Windows e no Linux. Segundo o guia de instalação, o atalho nativo de ditado continua exclusivo do macOS por enquanto. A versão traz um instalador de desktop para Windows e um ZIP; no Linux, a versão já com
+- Onde fica o código-fonte do Minutes e com que frequência ele é atualizado?
+- Segundo o [repositório do GitHub](https://github.com/silverstein/minutes), o código-fonte é público sob a licença MIT. O GitHub lista 25 versões entre a 0.34.0 de 17 de novembro de 2026 e a 0.46.0 de 21 de dezembro de 2026, com commits no ramo principal até 23 de dezembro de 2026. Com versões tão fr
+- Segundo o README, o Minutes é gratuito e tem licença MIT, sem plano pago para qualquer parte do repositório. Um assistente na nuvem conectado é cobrado pelo próprio provedor, conforme os termos dele. A PromptQuorum leu, para isso, apenas o README e a licença do repositório.
+- Segundo o guia de instalação, o aplicativo de desktop é um DMG para Apple Silicon no macOS e um EXE de instalação ou um ZIP portátil no Windows. Os Macs com Intel compilam a partir do código-fonte, e a versão de Linux já compilada é um binário de linha de comando sem aplicativo de desktop. A PromptQ
+- O README e o guia de instalação não publicam requisito mínimo de memória ou de GPU, e o modelo de voz escolhido muda a carga no seu computador. Os documentos citam o macOS 15 para o aplicativo de desktop, glibc 2.36 ou mais recente para o binário de Linux já compilado e Node.js 22 como versão recome
+- O Minutes transcreve japonês, coreano ou alemão?
+- Segundo o guia de instalação, `minutes record --language` aceita um código de idioma ISO 639-1 (ja para japonês, ko para coreano, de para alemão), e o mecanismo Parakeet é descrito como um modelo multilíngue mais recente para inglês, francês, espanhol e outros idiomas europeus. Os documentos lidos p
+- O Minutes está no diretório de conectores do Claude?
+- Segundo a [página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory), lida em 23 de dezembro de 2026, existe um plugin chamado “Minutes Conversation Memory”, listado em março de 2026. A página diz que o mecanismo do Minutes precisa ser instalado localmente 
+- No papel, ele cobre muita coisa e é desenvolvido ativamente: o GitHub lista 25 versões entre 17 de novembro e 21 de dezembro de 2026, e o ramo principal teve commits até 23 de dezembro de 2026. Segundo o desenvolvedor, a transcrição e o armazenamento ficam no seu computador, e o site mostra exemplos
+- As contrapartidas também são reais: o repositório tem apenas alguns meses, a PromptQuorum não encontrou endereço de empresa, aviso legal ou página de termos, não há aplicativo de desktop já compilado para Macs com Intel, o Linux só tem linha de comando, o guia de instalação indica que o instalador d
+- [Site do Minutes](https://useminutes.app) — funções, plataformas e links, lido em 23 de dezembro de 2026.
+- [Página de privacidade](https://useminutes.app/privacy) — declarações do desenvolvedor sobre os dados (datadas de 23 de março de 2026), lido em 23 de dezembro de 2026.
+- [Página de segurança](https://useminutes.app/security) — o que fica no dispositivo e o que toca a rede, lido em 23 de dezembro de 2026.
+- [Página para agentes](https://useminutes.app/for-agents) — configuração do MCP e clientes compatíveis, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/silverstein/minutes) — licença, data de criação e últimos commits, lido em 23 de dezembro de 2026.
+- [README](https://github.com/silverstein/minutes#readme) — funções, instalação e resumo de privacidade, lido em 23 de dezembro de 2026.
+- [Guia de instalação](https://github.com/silverstein/minutes/blob/main/docs/install.md) — pacotes por plataforma e requisitos, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/silverstein/minutes/releases) — datas de versão, pacotes e notas da 0.46.0, lido em 23 de dezembro de 2026.
+- [Guia de funções](https://github.com/silverstein/minutes/blob/main/docs/features.md) — ditado e funções ao vivo, lido em 23 de dezembro de 2026.
+- [Página do marketplace do Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — página do plugin Minutes Conversation Memory, lido em 23 de dezembro de 2026.
+- Minutes 0.46.0は、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存する、MITライセンスのアプリです。READMEによると、有料プランはなく、録音・文字起こし・保存は自分のパソコン上で行われます。接続するクラウドアシスタントには独自のサインインまたはキーが必要です。Claude Code、Codex、Cursorなどの任意のMCPクライアントがそのファイルを検索し、回答の元になったファイルを示せます。このレビューは公式サイトと、インストールガイドやリリースノートを含むGitHubリポジトリに基づき、2026年12月23日に読み取った内容
+- **Minutesは、会議・ボイスメモ・音声入力を録音して文字起こしし、1件ずつMarkdownファイルとして保存するMITライセンスのアプリで、MCPクライアントがそのファイルを検索できます。** READMEによると（2026年12月23日に読み取った）、録音・文字起こし・保存はお使いのパソコン上で動き、有料プランはありません。PromptQuorumは検証していません。
+- MITライセンスで、READMEによると有料プランはありません。Apple SiliconのMacとWindows向けのデスクトップアプリ、Linux向けのコマンドライン版があり、GitHubには2026年11月17日から12月21日の間に25回のリリースが載っています。
+- リポジトリは2026年3月に作成され、バージョン0.46.0は2026年12月21日にリリースされました。メインブランチの最新のコード修正は2026年12月22日付です（最後の上流更新。放置警告なし）。
+- デスクトップアプリはGitHubのリリースページかHomebrewから入れます。Apple SiliconのMacはDMG、Windowsはセットアップファイルまたはzip、Linuxはビルド済みのコマンドライン版です。
+- 開発元のプライバシーページ（2026年3月23日付）は、テレメトリー、クラッシュレポート、アカウントがないと述べています。一方セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があると補足しています。READMEとバージョン0.36.0のリリースノートは、自分のGemini APIキーを使うmacOS向けのオプション機能Voice Liveも説明していますが、プライバシーページには記載がありません。PromptQuorumはネットワーク通信を調べていないため、開発元の記述以上にこれらの主張は確認できません。
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)で公開開発されており、リポジトリはGranolaやOtterのようなホスト型メモサービスに対するローカル優先の代替で、Claude Code、Codex、Cursor、任意のMCPクライアントが問い合わせられる、と説明しています。リポジトリは2026年3月に作成されました。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチには12月22日にコード修正がありました。最後の上
+- v0.46.0のリリースには、Apple Silicon向けMacのDMG、Windowsデスクトップアプリ用のセットアップEXE・ポータブルzip・単体EXE、Windows用コマンドラインzip、Linux用コマンドラインバイナリ、Claude Desktop用拡張機能が並んでいます。READMEはHomebrewとCargoでのインストールも説明しており、インストールガイドによると、Homebrewのcaskと更新フィードはApple Silicon版に対応し、IntelのMacはソースからビルドします。
+- ダウンロードは[GitHubのリリースページ](https://github.com/silverstein/minutes/releases/latest)から行います。PromptQuorumはインストーラーを実行していません。インストールガイドはMacのcaskと更新フィードを公証済みとしていますが、Windows用インストーラーは現在署名されておらず、単体EXEよりインストーラーかZIPを使うよう勧めています。公式サイトの[利用規約](https://useminutes.app/terms)、[概要](https://useminutes.app/about)、[運営者情報](htt
+- ビルド済みのLinuxバイナリにはglibc 2.36以降とALSA、PipeWireのライブラリが必要です。READMEはDebian 12、Ubuntu 24.04、または互換のディストリビューションを挙げています。インストールガイドによると、macOSのリリースバイナリはMetalを有効にしており、CUDA、ROCm、Vulkanのビルドは任意で実験的です。デスクトップアプリについてインストールガイドが挙げているのはmacOS 15です。
+- 音声入力：キーを押し続けて話します。Macではカーソル位置に入力され、WindowsとLinuxではクリップボードに入り、すべての音声入力はMarkdownファイルとしても保存されます。公式サイトによると、言い直しや音声コマンドは端末上のルールで処理されます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。
+- ライブ通話：0.46.0のリリースノートは、ライブ文字起こし中の話者ラベル付けを説明し、0.41.xのノートはLive Meeting Docを説明しています。
+- Voice Live：READMEと0.36.0のノートは、初回起動時の同意と自分のGemini APIキーが必要で、既定ではオフになっている実験的なmacOSのオプション機能を説明しています。
+- クラウドのアシスタントや要約ツールを接続すると、許可した文脈がそのプロバイダーの規約のもとで送られます。開発元によると、ローカルモデルを使うか要約を使わなければ、処理は端末内にとどまります。同期フォルダにコピーしたファイルは、そのサービスの設定に従います。READMEと0.36.0のノートが説明するVoice Liveはオプション機能で、自分で用意したGemini APIキーを使います。Googleに何が送られるかは、PromptQuorumは調べていません。
+- Apple SiliconのMacやWindowsで、会議の録音と音声入力を1つのアプリで済ませたい人（READMEによると有料プランはありません）。
+- 向かない人：今すぐコード署名済みのWindows用インストーラーが必要な人。インストールガイドによると、現在は署名されていません。
+- 未確認：特定の音声モデルがどれだけメモリを必要とするか。
+- 公式サイトによると、音声入力はMacではカーソル位置に入力され、WindowsとLinuxではクリップボードにコピーされます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。リリースにはWindows用のデスクトップインストーラーとZIPがあり、Linux向けのビルド済みリリースはコマンドラインツールです。
+- Minutesのソースコードはどこにあり、どのくらいの頻度で更新されますか？
+- [GitHubリポジトリ](https://github.com/silverstein/minutes)によると、ソースコードはMITライセンスで公開されています。GitHubには、2026年11月17日の0.34.0から12月21日の0.46.0まで25回のリリースが載っており、メインブランチへのコミットは2026年12月23日まであります。リリースがこれだけ頻繁なため、ここで説明した機能はすでに変わっている可能性があります。
+- READMEによると、Minutesは無料でMITライセンスであり、リポジトリ内のものに有料プランはありません。接続するクラウドアシスタントは、そのプロバイダーが自社の規約に基づいて課金します。PromptQuorumが読んだのはREADMEとリポジトリのライセンスのみです。
+- インストールガイドによると、デスクトップアプリはmacOS向けのApple Silicon用DMGと、Windows向けのセットアップEXEまたはポータブルZIPです。Intel Macはソースからビルドし、Linuxのビルド済みリリースはデスクトップアプリのないコマンドラインのバイナリです。PromptQuorumはインストーラーを実行していません。
+- READMEとインストールガイドには、メモリやGPUの最小要件は載っておらず、選ぶ音声モデルによってパソコンの負荷は変わります。記載があるのは、デスクトップアプリ向けのmacOS 15、ビルド済みLinuxバイナリ向けのglibc 2.36以降、MCPサーバー向けの推奨Node.js 22です。PromptQuorumはメモリ使用量を測定していません。
+- Minutesは日本語、韓国語、ドイツ語を文字起こしできますか？
+- インストールガイドによると、`minutes record --language`にはISO 639-1の言語コードを指定できます（日本語はja、韓国語はko、ドイツ語はde）。Parakeetエンジンは、英語、フランス語、スペイン語などヨーロッパ言語に対応する新しい多言語モデルとされています。PromptQuorumが読んだ文書には日本語、韓国語、ドイツ語の精度は載っておらず、PromptQuorumは言語ごとの検証を行っていません。
+- MinutesはClaudeのコネクタディレクトリに載っていますか？
+- [Claudeのマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory)（2026年12月23日に読み取った）によると、「Minutes Conversation Memory」というプラグインが2026年3月に掲載されています。掲載ページは、Minutesのエンジンをローカルにインストールする必要があり、拡張機能は通常、初回起動時にそれをダウンロードすると述べ、信頼できる開発者のプラグインだけを使うようAnthropicの注意書きも表示しています。PromptQuorumはこ
+- 机上では守備範囲が広く、開発も活発です。GitHubには2026年11月17日から12月21日の間に25回のリリースが載っており、メインブランチには12月23日にもコミットがありました。開発元によると文字起こしと保存はパソコン上にとどまり、公式サイトには、接続したアシスタントが元のファイルを示す回答の例があります。
+- トレードオフもあります。リポジトリはまだ数か月しか経っておらず、会社の住所、運営者情報（インプリント）のページ、利用規約ページは見つかりませんでした。Intel Mac向けのビルド済みデスクトップアプリはなく、Linuxはコマンドラインのみで、インストールガイドによるとWindows用インストーラーは署名されていません。リリースの間隔が短く、ここで説明した内容はすでに古くなっている可能性があります。PromptQuorumは何も検証していません。頼る前に、関係者全員の同意を得たうえで、いくつかの録音で試してください。
+- [Minutes公式サイト](https://useminutes.app) — 機能、対応プラットフォーム、リンク。2026年12月23日に読み取った。
+- [プライバシーページ](https://useminutes.app/privacy) — データに関する開発元の記述（2026年3月23日付）。2026年12月23日に読み取った。
+- [セキュリティページ](https://useminutes.app/security) — 端末内にとどまるものとネットワークに触れるもの。2026年12月23日に読み取った。
+- [エージェント向けページ](https://useminutes.app/for-agents) — MCPの設定と対応クライアント。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/silverstein/minutes) — ライセンス、作成日、最新のコミット。2026年12月23日に読み取った。
+- [README](https://github.com/silverstein/minutes#readme) — 機能、インストール、プライバシーの要約。2026年12月23日に読み取った。
+- [インストールガイド](https://github.com/silverstein/minutes/blob/main/docs/install.md) — プラットフォーム別パッケージと要件。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/silverstein/minutes/releases) — リリース日、パッケージ、0.46.0のノート。2026年12月23日に読み取った。
+- [機能ガイド](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 音声入力とライブ機能。2026年12月23日に読み取った。
+- [Claudeマーケットプレイスの掲載ページ](https://claude.com/ja/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memoryプラグインの掲載。2026年12月23日に読み取った。
+- Minutes 0.46.0 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，并把每一条保存为 Markdown 文件。根据其 README，它没有付费层级，录音、转写和存储都在你自己的电脑上进行；你连接的云端助手有各自的登录或密钥。Claude Code、Codex、Cursor 或任何其他 MCP 客户端都可以检索这些文件，并指出答案来自哪个文件。本解读基于官方网站以及 GitHub 仓库（含安装指南和版本说明），读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自试用这款应用。
+- **Minutes 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，保存为 Markdown 文件，供 MCP 客户端检索。** 根据其 README（读取于 2026 年 12 月 23 日），录音、转写和存储都在你的电脑上进行，没有付费层级。PromptQuorum 没有试用过它。
+- 采用 MIT 许可证，根据其 README 没有付费层级；提供面向 Apple Silicon Mac 和 Windows 的桌面应用以及面向 Linux 的命令行版本；GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本。
+- 仓库创建于 2026 年 3 月；0.46.0 版本发布于 2026 年 12 月 21 日，主分支最近一次代码修复的日期是 2026 年 12 月 22 日（最近一次上游更新，无停更警告）。
+- 从 GitHub 发布页或通过 Homebrew 安装桌面应用：Apple Silicon Mac 用 DMG，Windows 用安装程序或 ZIP；Linux 提供预编译的命令行程序。
+- 开发者的隐私页面（日期为 2026 年 3 月 23 日）称没有遥测、崩溃报告和账号，而其安全页面补充说，安装设置和更新可能会下载模型和软件。README 和 0.36.0 版本说明还描述了 macOS 上可选的 Voice Live 功能，需要你自己的 Gemini API 密钥；隐私页面没有提到它。PromptQuorum 没有检查网络流量，除开发者所写之外，无法确认这些说法。
+- 它在 [github.com/silverstein/minutes](https://github.com/silverstein/minutes) 上公开开发，仓库把它描述为 Granola、Otter 等托管式笔记服务的本地优先替代品，Claude Code、Codex、Cursor 和任何 MCP 客户端都可以查询它。仓库创建于 2026 年 3 月。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支在 2026 年 12 月 22 日有一次代码修复，因此最近一次上游更新是 2026 年 12 月 2
+- v0.46.0 版本提供面向 Apple Silicon Mac 的 DMG、面向 Windows 桌面应用的安装 EXE、便携 ZIP 和裸 EXE、Windows 命令行 ZIP、Linux 命令行程序以及 Claude Desktop 扩展。README 还介绍了 Homebrew 和 Cargo 安装方式，安装指南说明 Homebrew cask 和更新源对应 Apple Silicon 版本，Intel Mac 需要从源码构建。
+- 请从 [GitHub 发布页](https://github.com/silverstein/minutes/releases/latest)下载。PromptQuorum 没有运行这些安装程序；安装指南称 Mac 的 cask 和更新源已通过公证，但 Windows 安装程序目前未签名，并建议使用安装程序或 ZIP，而不是裸 EXE。官网上的[条款](https://useminutes.app/terms)、[关于](https://useminutes.app/about)、[运营者信息](https://useminutes.app/imprint)和[联系](https://usem
+- 预编译的 Linux 程序需要 glibc 2.36 或更新版本，以及 ALSA 和 PipeWire 库；README 提到 Debian 12 和 Ubuntu 24.04 或兼容的发行版。据安装指南，macOS 发布版二进制启用了 Metal，而 CUDA、ROCm 和 Vulkan 构建是可选的实验性功能。安装指南为桌面应用提到的版本是 macOS 15。
+- 听写：按住按键说话；Mac 上文字输入到光标处，Windows 和 Linux 上则进入剪贴板，每次听写还会另存为 Markdown 文件。据官网所述，自我纠正和语音指令由你设备上的规则处理。据安装指南，原生听写快捷键目前仍仅限 macOS。
+- 实时通话：0.46.0 的版本说明介绍了实时转写中的说话人标注，0.41.x 的版本说明则介绍了 Live Meeting Doc。
+- Voice Live：README 和 0.36.0 的版本说明描述了一项实验性、可选的 macOS 功能，默认关闭，需要在首次运行时同意隐私提示，并使用你自己的 Gemini API 密钥。
+- 如果你连接云端助手或摘要工具，你授权的上下文会按该服务商的条款发送给它；据开发者称，使用本地模型或不生成摘要，可让整个流程留在你的设备上。复制到同步文件夹的文件遵循该同步服务的设置。README 和 0.36.0 版本说明中的 Voice Live 是可选功能，使用你自己提供的 Gemini API 密钥；PromptQuorum 没有检查它会向 Google 发送什么。
+- 想用一款应用同时完成会议录音和听写的 Apple Silicon Mac 与 Windows 用户（据其 README 没有付费层级）。
+- 不适合：现在就需要带代码签名的 Windows 安装程序的人；据安装指南，该安装程序目前未签名。
+- 据官网所述，听写内容在 Mac 上输入到光标处，在 Windows 和 Linux 上复制到剪贴板。据安装指南，原生听写快捷键目前仍仅限 macOS。发布版提供 Windows 桌面安装程序和 ZIP；在 Linux 上，预编译版本是命令行工具。
+- 据 [GitHub 仓库](https://github.com/silverstein/minutes)，源代码以 MIT 许可证公开。GitHub 列出从 2026 年 11 月 17 日的 0.34.0 到 12 月 21 日的 0.46.0 共 25 个版本，主分支提交持续到 2026 年 12 月 23 日。版本发布如此频繁，这里描述的功能可能已经变化。
+- 据 README，Minutes 免费并采用 MIT 许可证，仓库中的内容没有付费层级。你接入的云端助手由其自身的提供方按其条款计费。PromptQuorum 仅阅读了 README 和仓库许可证。
+- 据安装指南，桌面应用在 macOS 上是 Apple Silicon 版 DMG，在 Windows 上是安装程序 EXE 或便携 ZIP。Intel Mac 需从源码构建，Linux 上的预编译版本是没有桌面应用的命令行二进制文件。PromptQuorum 没有运行这些安装程序。
+- README 和安装指南没有公布内存或 GPU 的最低要求，所选语音模型会改变电脑的负载。文档提到的有：桌面应用需要 macOS 15，预编译 Linux 二进制文件需要 glibc 2.36 或更新版本，MCP 服务器推荐使用 Node.js 22。PromptQuorum 没有测量内存占用。
+- 据安装指南，`minutes record --language` 接受 ISO 639-1 语言代码（日语为 ja，韩语为 ko，德语为 de），Parakeet 引擎被描述为支持英语、法语、西班牙语及更多欧洲语言的较新多语言模型。PromptQuorum 读到的文档没有公布日语、韩语或德语的准确度，PromptQuorum 也没有测试任何语言。
+- Minutes 在 Claude 的连接器目录中吗？
+- 据 [Claude 市场的上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory)（读取于 2026 年 12 月 23 日），有一个名为“Minutes Conversation Memory”的插件，上架于 2026 年 3 月。页面称 Minutes 引擎需要在本地安装，扩展通常在首次运行时下载它，并附有 Anthropic 关于只使用可信开发者插件的提示。PromptQuorum 没有安装或测试该插件。
+- 从纸面上看它覆盖面很广，开发也很活跃：GitHub 列出 2026 年 11 月 17 日至 12 月 21 日之间的 25 个版本，主分支在 12 月 23 日仍有提交。开发者称转写和存储都留在你的电脑上，官网也展示了已连接助手给出的、注明来源文件的回答。
+- 代价同样真实：仓库只有几个月历史，没有找到公司地址、运营者信息页面或条款页面，Intel Mac 没有预编译的桌面应用，Linux 仅有命令行版本，安装指南称 Windows 安装程序未签名，而且版本发布很快，这里的细节可能已经过时。PromptQuorum 没有测试过任何内容。在依赖它之前，请先在征得所有人同意的前提下，用几段录音试一试。
+- [Minutes 官网](https://useminutes.app) — 功能、平台和链接，读取于 2026 年 12 月 23 日。
+- [隐私页面](https://useminutes.app/privacy) — 开发者关于数据的说明（日期为 2026 年 3 月 23 日），读取于 2026 年 12 月 23 日。
+- [安全页面](https://useminutes.app/security) — 哪些内容留在设备上、哪些会接触网络，读取于 2026 年 12 月 23 日。
+- [面向智能体页面](https://useminutes.app/for-agents) — MCP 设置和支持的客户端，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/silverstein/minutes) — 许可证、创建日期和最近的提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/silverstein/minutes#readme) — 功能、安装和隐私摘要，读取于 2026 年 12 月 23 日。
+- [安装指南](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 各平台安装包和系统要求，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/silverstein/minutes/releases) — 发布日期、安装包和 0.46.0 的版本说明，读取于 2026 年 12 月 23 日。
+- [功能指南](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 听写和实时功能，读取于 2026 年 12 月 23 日。
+- [Claude 市场上架页面](https://claude.com/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 插件的上架信息，读取于 2026 年 12 月 23 日。
+- Minutes 0.46.0은 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 하나씩 Markdown 파일로 보관하는 MIT 라이선스 앱입니다. README에 따르면 유료 등급이 없고 녹음, 전사, 저장은 사용자의 컴퓨터에서 이루어지며, 연결하는 클라우드 어시스턴트에는 자체 로그인이나 키가 필요합니다. Claude Code, Codex, Cursor 등 모든 MCP 클라이언트가 그 파일을 검색하고 답변의 출처 파일을 알려 줄 수 있습니다. 이 리뷰는 공식 웹사이트와 설치 가이드, 릴리스 노트가 있는 GitHub 저장소를 바탕으로 하며 
+- **Minutes는 회의, 음성 메모, 받아쓰기를 녹음하고 전사해 Markdown 파일로 저장하는 MIT 라이선스 앱이며, MCP 클라이언트가 그 파일을 검색할 수 있습니다.** README에 따르면(2026년 12월 23일에 읽음) 녹음, 전사, 저장은 사용자의 컴퓨터에서 실행되고 유료 등급은 없습니다. PromptQuorum은 직접 검증하지 않았습니다.
+- MIT 라이선스이며 README에 따르면 유료 등급이 없습니다. Apple Silicon Mac과 Windows용 데스크톱 앱, Linux용 명령줄 버전이 있으며, GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있습니다.
+- 저장소는 2026년 3월에 만들어졌고, 0.46.0 버전은 2026년 12월 21일에 출시되었습니다. 메인 브랜치의 최신 코드 수정은 2026년 12월 22일자입니다(마지막 업스트림 업데이트, 방치 경고 없음).
+- 데스크톱 앱은 GitHub 릴리스 페이지나 Homebrew로 설치합니다. Apple Silicon Mac은 DMG, Windows는 설치 파일 또는 ZIP이며, Linux에는 빌드된 명령줄 바이너리가 있습니다.
+- 개발사의 개인정보 페이지(2026년 3월 23일자)는 원격 측정, 충돌 보고, 계정이 없다고 밝히지만, 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있다고 덧붙입니다. README와 0.36.0 릴리스 노트는 사용자의 Gemini API 키를 쓰는 macOS용 선택 기능 Voice Live도 설명하지만, 개인정보 페이지에는 언급이 없습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사가 쓴 내용 이상으로 이 주장들을 확인할 수 없습니다.
+- [github.com/silverstein/minutes](https://github.com/silverstein/minutes)에서 공개 개발되며, 저장소는 Granola, Otter 같은 호스팅형 노트 서비스에 대한 로컬 우선 대안으로 소개하고, Claude Code, Codex, Cursor 및 모든 MCP 클라이언트가 조회할 수 있다고 설명합니다. 저장소는 2026년 3월에 만들어졌습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치에
+- v0.46.0 릴리스에는 Apple Silicon Mac용 DMG, Windows 데스크톱 앱용 설치 EXE·휴대용 ZIP·단독 EXE, Windows 명령줄 ZIP, Linux 명령줄 바이너리, Claude Desktop 확장이 올라와 있습니다. README는 Homebrew와 Cargo 설치도 안내하며, 설치 가이드에 따르면 Homebrew cask와 업데이트 피드는 Apple Silicon 빌드를 따르고 Intel Mac은 소스에서 빌드해야 합니다.
+- [GitHub 릴리스 페이지](https://github.com/silverstein/minutes/releases/latest)에서 내려받습니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다. 설치 가이드는 Mac cask와 업데이트 피드가 공증되었다고 하지만, Windows 설치 프로그램은 현재 서명되지 않았으며 단독 EXE보다 설치 프로그램이나 ZIP을 쓰라고 권합니다. 공식 사이트의 [이용약관](https://useminutes.app/terms), [소개](https://useminutes.app/about
+- 빌드된 Linux 바이너리에는 glibc 2.36 이상과 ALSA, PipeWire 라이브러리가 필요합니다. README는 Debian 12와 Ubuntu 24.04 또는 호환 배포판을 들고 있습니다. 설치 가이드에 따르면 macOS 릴리스 바이너리는 Metal을 켜 두며, CUDA, ROCm, Vulkan 빌드는 선택 사항이고 실험적입니다. 설치 가이드가 데스크톱 앱에 대해 언급하는 버전은 macOS 15입니다.
+- 받아쓰기: 키를 누른 채 말합니다. Mac에서는 커서 위치에 입력되고, Windows와 Linux에서는 클립보드로 들어가며, 모든 받아쓰기는 Markdown 파일로도 저장됩니다. 공식 사이트에 따르면 말 고침과 음성 명령은 기기의 규칙으로 처리됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다.
+- 실시간 통화: 0.46.0 릴리스 노트는 실시간 전사 중 화자 구분 표시를 설명하고, 0.41.x 노트는 Live Meeting Doc을 설명합니다.
+- Voice Live: README와 0.36.0 노트는 첫 실행 시 동의와 사용자의 Gemini API 키가 필요하며 기본적으로 꺼져 있는 실험적인 macOS 선택 기능을 설명합니다.
+- 클라우드 어시스턴트나 요약 도구를 연결하면 허용한 맥락이 해당 제공업체의 약관에 따라 전송됩니다. 개발사에 따르면 로컬 모델을 쓰거나 요약을 생략하면 작업이 기기 안에 머뭅니다. 동기화 폴더에 복사한 파일은 해당 서비스의 설정을 따릅니다. README와 0.36.0 노트가 설명하는 Voice Live는 선택 기능이며 사용자가 직접 마련한 Gemini API 키를 씁니다. PromptQuorum은 이 기능이 Google로 무엇을 보내는지 확인하지 않았습니다.
+- 회의 녹음과 받아쓰기를 앱 하나로 해결하려는 Apple Silicon Mac과 Windows 사용자(README에 따르면 유료 등급이 없습니다).
+- 맞지 않는 경우: 지금 코드 서명된 Windows 설치 프로그램이 필요한 분. 설치 가이드에 따르면 현재는 서명되지 않았습니다.
+- 확인되지 않음: 특정 음성 모델이 필요로 하는 메모리 양.
+- 공식 사이트에 따르면 받아쓰기는 Mac에서는 커서 위치에 입력되고 Windows와 Linux에서는 클립보드로 복사됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다. 릴리스에는 Windows 데스크톱 설치 프로그램과 ZIP이 있으며, Linux용 빌드된 릴리스는 명령줄 도구입니다.
+- Minutes의 소스 코드는 어디에 있고 얼마나 자주 업데이트됩니까?
+- [GitHub 저장소](https://github.com/silverstein/minutes)에 따르면 소스 코드는 MIT 라이선스로 공개되어 있습니다. GitHub에는 2026년 11월 17일의 0.34.0부터 12월 21일의 0.46.0까지 25번의 릴리스가 올라와 있고, 메인 브랜치 커밋은 2026년 12월 23일까지 있습니다. 릴리스가 이렇게 잦아 여기서 설명한 기능은 이미 바뀌었을 수 있습니다.
+- README에 따르면 Minutes는 무료이며 MIT 라이선스이고, 저장소의 어떤 부분에도 유료 등급이 없습니다. 연결하는 클라우드 어시스턴트는 해당 제공업체가 자체 약관에 따라 요금을 청구합니다. PromptQuorum은 이를 위해 README와 저장소 라이선스만 읽었습니다.
+- 설치 가이드에 따르면 데스크톱 앱은 macOS용 Apple Silicon DMG와 Windows용 설치 EXE 또는 휴대용 ZIP입니다. Intel Mac은 소스에서 빌드해야 하며, Linux의 사전 빌드 배포판은 데스크톱 앱 없는 명령줄 바이너리입니다. PromptQuorum은 설치 프로그램을 실행하지 않았습니다.
+- README와 설치 가이드는 메모리나 GPU 최소 사양을 공개하지 않으며, 선택한 음성 모델에 따라 컴퓨터의 부담이 달라집니다. 문서에 언급된 것은 데스크톱 앱용 macOS 15, 사전 빌드 Linux 바이너리용 glibc 2.36 이상, MCP 서버용 권장 Node.js 22입니다. PromptQuorum은 메모리 사용량을 측정하지 않았습니다.
+- Minutes는 일본어, 한국어, 독일어를 전사합니까?
+- 설치 가이드에 따르면 `minutes record --language`에는 ISO 639-1 언어 코드를 지정할 수 있습니다(일본어는 ja, 한국어는 ko, 독일어는 de). Parakeet 엔진은 영어, 프랑스어, 스페인어와 그 밖의 유럽 언어를 지원하는 비교적 새로운 다국어 모델로 설명됩니다. PromptQuorum이 읽은 문서에는 일본어, 한국어, 독일어의 정확도가 공개되어 있지 않으며, PromptQuorum은 언어별 테스트를 하지 않았습니다.
+- Minutes는 Claude 커넥터 디렉터리에 올라 있습니까?
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory)(2026년 12월 23일에 읽음)에 따르면 "Minutes Conversation Memory"라는 플러그인이 2026년 3월에 등록되어 있습니다. 이 페이지는 Minutes 엔진을 로컬에 설치해야 하며 확장이 보통 첫 실행 때 이를 내려받는다고 밝히고, 신뢰할 수 있는 개발자의 플러그인만 쓰라는 Anthropic의 안내도 싣고 있습니다. PromptQuorum은 이
+- 서류상으로는 다루는 범위가 넓고 개발도 활발합니다. GitHub에는 2026년 11월 17일부터 12월 21일 사이에 25번의 릴리스가 올라와 있고 12월 23일에도 메인 브랜치 커밋이 있었습니다. 개발사에 따르면 전사와 저장은 컴퓨터에 머물고, 공식 사이트에는 연결된 어시스턴트가 출처 파일을 밝히는 답변 예시가 있습니다.
+- 단점도 분명합니다. 저장소는 생긴 지 몇 달밖에 되지 않았고, 회사 주소, 운영자 정보 페이지, 이용약관 페이지를 찾지 못했으며, Intel Mac용으로 빌드된 데스크톱 앱은 없고, Linux는 명령줄만 지원하며, 설치 가이드에 따르면 Windows 설치 프로그램은 서명되지 않았습니다. 릴리스가 매우 빨라 여기 적은 세부 사항은 이미 낡았을 수 있습니다. PromptQuorum은 아무것도 검증하지 않았습니다. 의존하기 전에 모든 관계자의 동의를 받아 몇 건의 녹음으로 먼저 시험해 보십시오.
+- [Minutes 웹사이트](https://useminutes.app) — 기능, 플랫폼, 링크. 2026년 12월 23일에 읽음.
+- [개인정보 페이지](https://useminutes.app/privacy) — 데이터에 관한 개발사의 설명(2026년 3월 23일자). 2026년 12월 23일에 읽음.
+- [보안 페이지](https://useminutes.app/security) — 기기에 남는 것과 네트워크에 닿는 것. 2026년 12월 23일에 읽음.
+- [에이전트용 페이지](https://useminutes.app/for-agents) — MCP 설정과 지원 클라이언트. 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/silverstein/minutes) — 라이선스, 생성일, 최근 커밋. 2026년 12월 23일에 읽음.
+- [README](https://github.com/silverstein/minutes#readme) — 기능, 설치, 개인정보 요약. 2026년 12월 23일에 읽음.
+- [설치 가이드](https://github.com/silverstein/minutes/blob/main/docs/install.md) — 플랫폼별 패키지와 요구 사항. 2026년 12월 23일에 읽음.
+- [GitHub 릴리스](https://github.com/silverstein/minutes/releases) — 릴리스 날짜, 패키지, 0.46.0 노트. 2026년 12월 23일에 읽음.
+- [기능 가이드](https://github.com/silverstein/minutes/blob/main/docs/features.md) — 받아쓰기와 실시간 기능. 2026년 12월 23일에 읽음.
+- [Claude 마켓플레이스 등록 페이지](https://claude.com/ko/marketplace/plugins/minutes-conversation-memory) — Minutes Conversation Memory 플러그인 등록 정보. 2026년 12월 23일에 읽음.
+- Minutes 0.46.0 تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظ كلًا منها في ملف Markdown. وفق ملف README، لا توجد فئة مدفوعة، ويجري التسجيل والنسخ النصي والتخزين على حاسوبك؛ أما المساعد السحابي الذي تربطه فله تسجيل دخول أو مفتاح خاص به. ويمكن لـ Claude Code أو Codex أ
+- **Minutes تطبيق برخصة MIT يسجّل الاجتماعات والمذكرات الصوتية والإملاء وينسخها نصيًا ويحفظها كملفات Markdown يستطيع عملاء MCP البحث فيها.** وفق README (قُرئ في 23 ديسمبر 2026) يجري التسجيل والنسخ والتخزين على حاسوبك ولا توجد فئة مدفوعة. لم تختبره PromptQuorum.
+- برخصة MIT ولا توجد فئة مدفوعة وفق README؛ تطبيق سطح مكتب لأجهزة Mac بمعالج Apple Silicon ولنظام Windows، وإصدار بسطر الأوامر لنظام Linux؛ ويعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026.
+- أُنشئ المستودع في مارس 2026؛ وصدر الإصدار 0.46.0 في 21 ديسمبر 2026، وتاريخ آخر إصلاح برمجي في الفرع الرئيسي 22 ديسمبر 2026 (آخر تحديث للمشروع، بلا تحذير إهمال).
+- ثبّت تطبيق سطح المكتب من صفحة الإصدارات على GitHub أو عبر Homebrew: ملف DMG لأجهزة Mac بمعالج Apple Silicon وملف إعداد أو ZIP لنظام Windows؛ ويتوفر لنظام Linux برنامج جاهز بسطر الأوامر.
+- تقول صفحة الخصوصية لدى المطوّر، المؤرخة في 23 مارس 2026، إنه لا توجد قياسات عن بُعد ولا تقارير أعطال ولا حساب، بينما تضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات. ويصف README وملاحظات الإصدار 0.36.0 أيضًا ميزة Voice Live الاختيارية على macOS التي تعمل بمفتاح Gemini API الخاص بك، ول
+- يُطوَّر علنًا على [github.com/silverstein/minutes](https://github.com/silverstein/minutes) ويصفه مستودعه بأنه بديل محلي أولًا لخدمات الملاحظات المستضافة مثل Granola وOtter، ويمكن لـ Claude Code وCodex وCursor وأي عميل MCP الاستعلام عنه. أُنشئ المستودع في مارس 2026. ويعرض GitHub 25 إصدارًا من 0.34.0 
+- يعرض الإصدار v0.46.0 ملف DMG لأجهزة Mac بمعالج Apple Silicon، وملف إعداد EXE ونسخة ZIP محمولة وملف EXE مستقلًا لتطبيق سطح المكتب على Windows، وملف ZIP لسطر الأوامر على Windows، وبرنامجًا بسطر الأوامر لنظام Linux، وإضافة لـ Claude Desktop. ويوثّق README أيضًا التثبيت عبر Homebrew وCargo، ويقول دليل ا
+- نزّل الحزم من [صفحة إصدارات GitHub](https://github.com/silverstein/minutes/releases/latest). لم تشغّل PromptQuorum برامج التثبيت؛ ويصف دليل التثبيت cask الخاص بـ Mac وقناة التحديثات بأنهما موثّقان (notarized)، لكنه يقول إن مثبّت Windows غير موقّع حاليًا، وينصح باستخدام المثبّت أو ملف ZIP بدل ملف EXE
+- x64؛ ملف إعداد EXE أو ZIP
+- CLI بنظام x64؛ glibc 2.36+
+- يحتاج برنامج Linux الجاهز إلى glibc 2.36 أو أحدث ومكتبتَي ALSA وPipeWire؛ ويذكر README نظامَي Debian 12 وUbuntu 24.04 أو توزيعة متوافقة. ووفق دليل التثبيت تفعّل ملفات macOS التنفيذية ميزة Metal، بينما تُعد إصدارات CUDA وROCm وVulkan اختيارية وتجريبية. وmacOS 15 هو الإصدار الذي يذكره دليل التثبيت لتط
+- الإملاء: اضغط مفتاحًا وتحدّث؛ على Mac يُكتب النص عند المؤشر، وعلى Windows وLinux يذهب إلى الحافظة، ويُحفظ كل إملاء أيضًا كملف Markdown. وتعالج قواعد على جهازك التصحيح الذاتي والأوامر الصوتية، بحسب الموقع. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط.
+- المكالمات المباشرة: تصف ملاحظات الإصدار 0.46.0 تمييز المتحدثين أثناء النسخ النصي المباشر، وتصف ملاحظات الإصدارات 0.41.x مستند اجتماع مباشر (Live Meeting Doc).
+- Voice Live: يصف README وملاحظات الإصدار 0.36.0 ميزة تجريبية اختيارية على macOS، معطّلة افتراضيًا، تتطلب موافقة عند أول تشغيل ومفتاح Gemini API الخاص بك.
+- إذا ربطت مساعدًا سحابيًا أو أداة تلخيص سحابية، يُرسل السياق الذي تأذن به إلى ذلك المزوّد وفق شروطه؛ ويقول المطوّر إن النموذج المحلي، أو الاستغناء عن الملخصات، يُبقي سير العمل على جهازك. والملفات التي تنسخها إلى مجلد متزامن تتبع إعدادات تلك الخدمة. أما ميزة Voice Live الموصوفة في README وملاحظات الإص
+- مستخدمو Mac بمعالج Apple Silicon ومستخدمو Windows الذين يريدون تطبيقًا واحدًا لتسجيل الاجتماعات والإملاء، دون فئة مدفوعة وفق README.
+- لا يناسب: من يحتاجون اليوم إلى مثبّت Windows موقّع؛ ووفق دليل التثبيت هو غير موقّع حاليًا.
+- غير متحقق منه: كم ذاكرة يحتاج نموذج صوتي بعينه.
+- وفق الموقع، يُكتب الإملاء عند المؤشر على Mac ويُنسخ إلى الحافظة على Windows وLinux. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط. يضم الإصدار مثبّت سطح مكتب لنظام Windows وملف ZIP؛ أما على Linux فالإصدار الجاهز هو أداة سطر الأوامر.
+- أين الشيفرة المصدرية لـ Minutes وكم مرة تُحدَّث؟
+- وفق [مستودع GitHub](https://github.com/silverstein/minutes)، الشيفرة المصدرية علنية برخصة MIT. ويعرض GitHub 25 إصدارًا بين 0.34.0 في 17 نوفمبر 2026 و0.46.0 في 21 ديسمبر 2026، مع إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ومع هذه الوتيرة السريعة قد تكون الميزات الموصوفة هنا قد تغيّرت.
+- بحسب README، تطبيق Minutes مجاني ومرخّص بترخيص MIT، ولا توجد فئة مدفوعة لأي شيء في المستودع. أما المساعد السحابي الذي تربطه فيحاسبك عليه مزوّده بموجب شروطه. ولم تقرأ PromptQuorum لهذا الغرض إلا README وترخيص المستودع.
+- بحسب دليل التثبيت، تطبيق سطح المكتب هو ملف DMG لأجهزة Apple Silicon على macOS وملف EXE للتثبيت أو ZIP محمول على Windows. أما أجهزة Mac بمعالج Intel فتُبنى من الشيفرة المصدرية، وعلى Linux الإصدار الجاهز ملف ثنائي لسطر الأوامر دون تطبيق سطح مكتب. لم تشغّل PromptQuorum برامج التثبيت.
+- لا ينشر README ودليل التثبيت حدًا أدنى للذاكرة أو لوحدة GPU، ونموذج الكلام الذي تختاره يغيّر مقدار الحمل على حاسوبك. وهما يذكران macOS 15 لتطبيق سطح المكتب، وglibc 2.36 أو أحدث للملف الثنائي الجاهز على Linux، وNode.js 22 إصدارًا موصى به لخادم MCP. لم تقس PromptQuorum استهلاك الذاكرة.
+- هل ينسخ Minutes اليابانية أو الكورية أو الألمانية نصيًا؟
+- وفق دليل التثبيت، يقبل الأمر `minutes record --language` رمز لغة بمعيار ISO 639-1 (ja لليابانية وko للكورية وde للألمانية)، ويوصف محرّك Parakeet بأنه نموذج متعدد اللغات أحدث للإنجليزية والفرنسية والإسبانية ولغات أوروبية أخرى. ولا تنشر الوثائق التي قرأتها PromptQuorum دقة النسخ لليابانية أو الكورية أ
+- هل Minutes مدرج في دليل موصّلات Claude؟
+- وفق [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory)، التي قُرئت في 23 ديسمبر 2026، توجد إضافة باسم «Minutes Conversation Memory» أُدرجت في مارس 2026. تقول الصفحة إن محرّك Minutes يجب تثبيته محليًا وإن الإضافة تنزّله عادةً عند أول تشغيل، وتعرض تنبيه An
+- على الورق يغطي الكثير، والتطوير نشط: يعرض GitHub 25 إصدارًا بين 17 نوفمبر و21 ديسمبر 2026، وكانت هناك إيداعات في الفرع الرئيسي حتى 23 ديسمبر 2026. ويقول المطوّر إن النسخ النصي والتخزين يبقيان على حاسوبك، ويعرض الموقع إجابات من مساعدين متصلين تذكر الملف الذي جاءت منه.
+- والمقايضات حقيقية: المستودع عمره أشهر قليلة فقط، ولم يُعثر على عنوان شركة أو صفحة بيانات المشغّل أو صفحة شروط، وليس لأجهزة Mac بمعالج Intel تطبيق سطح مكتب جاهز، وLinux بسطر الأوامر فقط، ويقول دليل التثبيت إن مثبّت Windows غير موقّع، والإصدارات تتوالى بسرعة فقد تكون التفاصيل الواردة هنا قديمة. لم تخت
+- [موقع Minutes](https://useminutes.app) — الميزات والمنصات والروابط، قُرئ في 23 ديسمبر 2026.
+- [صفحة الخصوصية](https://useminutes.app/privacy) — أقوال المطوّر عن البيانات، المؤرخة في 23 مارس 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأمان](https://useminutes.app/security) — ما يبقى على الجهاز وما يلامس الشبكة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الوكلاء](https://useminutes.app/for-agents) — إعداد MCP والعملاء المدعومون، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/silverstein/minutes) — الرخصة وتاريخ الإنشاء وآخر الإيداعات، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/silverstein/minutes#readme) — الميزات والتثبيت وملخص الخصوصية، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://github.com/silverstein/minutes/blob/main/docs/install.md) — الحزم حسب المنصة والمتطلبات، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/silverstein/minutes/releases) — تواريخ الإصدارات والحزم وملاحظات 0.46.0، قُرئ في 23 ديسمبر 2026.
+- [دليل الميزات](https://github.com/silverstein/minutes/blob/main/docs/features.md) — الإملاء والميزات المباشرة، قُرئ في 23 ديسمبر 2026.
+- [صفحة الإدراج في سوق Claude](https://claude.com/marketplace/plugins/minutes-conversation-memory) — إدراج إضافة Minutes Conversation Memory، قُرئ في 23 ديسمبر 2026.

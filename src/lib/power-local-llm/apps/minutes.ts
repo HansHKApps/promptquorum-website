@@ -1,14 +1,15 @@
 // Local AI App Directory — Minutes (layer: free, open-source (MIT) conversation memory app: records and transcribes meetings, voice memos and dictation on the user's computer and keeps them as Markdown files that Claude, Codex or any MCP client can search)
 // Added 2026-11-18 at the owner's request (ranked list). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-18: useminutes.app (home page, /privacy dated 23 March 2026, /security, /for-agents, /compare, /llms.txt; /terms, /about, /imprint and /contact return 404),
-// GitHub repository silverstein/minutes (API metadata, README, docs/install.md, docs/features.md, release v0.34.0 with asset list and notes, release list, commits, owner profile).
+// Sources read 2026-11-18 and re-read 2026-12-23: useminutes.app (home page, /privacy dated 23 March 2026, /security, /for-agents, /compare, /llms.txt; /terms, /about, /imprint and /contact still returned 404 on 2026-12-23),
+// GitHub repository silverstein/minutes (API metadata, README, docs/install.md, docs/features.md, release v0.46.0 with asset list and notes, release list, commits, owner profile),
+// Claude marketplace listing minutes-conversation-memory.
 // Notes:
-// - Stars: GitHub API 1607 on 2026-11-18 (owner's list said 1,605). Repo created 2026-03-18, MIT per GitHub API and README.
-// - Version: v0.34.0, published 2026-11-17 (v0.33.2 on 2026-11-12, v0.33.1 on 2026-11-11, v0.33.0 on 2026-11-09). Last commit on main 2026-11-17.
-// - Install: release v0.34.0 ships Minutes_0.34.0_aarch64.dmg (macOS, Apple Silicon), minutes-desktop-windows-x64-setup.exe plus a portable .exe and .zip (Windows), minutes-linux-x64 (CLI only),
+// - Stars: refreshed with npm run refresh-app-stars on 2026-12-23 (first value 1607 on 2026-11-18). Repo created 2026-03-18, MIT per GitHub API and README.
+// - Version: v0.46.0, published 2026-12-21 (25 releases from v0.34.0 on 2026-11-17 to v0.46.0). Last substantive commit on main 2026-12-22 (dependency bumps on 2026-12-23).
+// - Install: release v0.46.0 ships Minutes_0.46.0_aarch64.dmg (macOS, Apple Silicon), minutes-desktop-windows-x64-setup.exe plus a portable .exe and .zip (Windows), minutes-windows-x64.zip (CLI), minutes-linux-x64 (CLI only),
 //   minutes.mcpb (Claude Desktop extension) and SHA256SUMS.txt. README: brew install --cask silverstein/tap/minutes (desktop), brew install silverstein/tap/minutes (CLI), cargo install minutes-cli,
 //   npx -y minutes-mcp (MCP server, Node.js 22 recommended). docs/install.md: the notarized Homebrew cask and update feed track the Apple Silicon desktop build; Intel Macs on macOS 15+ build from source;
-//   the prebuilt Linux CLI needs glibc 2.39 or newer (Ubuntu 24.04 validated). There is no Linux desktop app among the release assets. Windows desktop installer exists, so installOn = mac + win.
+//   the prebuilt Linux CLI needs glibc 2.36 or newer (Debian 12, Ubuntu 24.04); the install guide calls the Windows installer currently unsigned. There is no Linux desktop app among the release assets. Windows desktop installer exists, so installOn = mac + win.
 // - engine = 'both': ships its own local transcription (whisper.cpp; Parakeet v3 through a bundled plugin on Apple Silicon) and speaker labels (pyannote ONNX), while summaries and agent answers come
 //   from an external assistant the user chooses (Claude on an existing subscription, other MCP clients, or a local model through Ollama). PromptQuorum did NOT run any of it.
 // - locality 'hybrid': maker states capture, transcription, diarization and storage run on the user's computer; connected cloud assistants and summarizers receive the context the user authorizes
@@ -21,7 +22,7 @@
 // - Categories: agent-memory first, then dictation, meeting-notes and mcp-servers-skills (owner's list: agent memory, dictation, MCP, meeting notes).
 // - Compare (speech-to-text segment): realtime = true (docs/features.md: `minutes live` starts real-time transcription), speakerLabels = true (README/site/install docs: on-device speaker diarization;
 //   the install guide notes a known Windows build issue with diarization when building from source). languages, cpuUsable and apiServer are not documented in the sources read, so they stay unset.
-// Last upstream update: 2026-11-17 (last commit on main 2026-11-17T16:16Z via GitHub API; latest release v0.34.0 published 2026-11-17) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-22 (last substantive commit on main 2026-12-22T23:46Z via GitHub API; latest release v0.46.0 published 2026-12-21) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -37,7 +38,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API and README
   price: 'free', // README: free, MIT, no paid tier for anything in the repo; cloud assistants billed by their providers
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no memory or GPU minimum found in README or install guide; speech model choice changes the load
-  stars: 1607,
+  stars: 1660,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['audio', 'agent', 'docs'],
@@ -48,7 +49,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win'],
-  installEvidence: 'On 2026-11-18 the GitHub release v0.34.0 listed Minutes_0.34.0_aarch64.dmg (macOS, Apple Silicon) and minutes-desktop-windows-x64-setup.exe (Windows) as desktop installers, plus a Linux CLI binary (minutes-linux-x64), a Claude Desktop extension (minutes.mcpb) and SHA256SUMS.txt. The README also documents brew install --cask silverstein/tap/minutes and cargo install minutes-cli. The install guide says the Homebrew cask and update feed track the Apple Silicon build and that Intel Macs build from source. Linux has no desktop installer.',
+  installEvidence: 'On 2026-12-23 the GitHub release v0.46.0 listed Minutes_0.46.0_aarch64.dmg (macOS, Apple Silicon) and minutes-desktop-windows-x64-setup.exe, a portable ZIP and a raw EXE (Windows) as desktop installers, plus a Windows CLI ZIP, a Linux CLI binary (minutes-linux-x64), a Claude Desktop extension (minutes.mcpb) and SHA256SUMS.txt. The README also documents brew install --cask silverstein/tap/minutes and cargo install minutes-cli. The install guide says the Homebrew cask and update feed track the Apple Silicon build and that Intel Macs build from source. Linux has no desktop installer.',
   tagline: {
     en: 'Free MIT-licensed app (per the maker, no paid tier; cloud assistants you connect are billed separately) that records and transcribes meetings, voice memos and dictation, saves them as Markdown files and lets Claude, Codex or any MCP client search them',
     de: 'Kostenlose MIT-lizenzierte App (laut Hersteller ohne Bezahlstufe; angebundene Cloud-Assistenten werden separat abgerechnet), die Meetings, Sprachmemos und Diktate aufnimmt und transkribiert, als Markdown-Dateien speichert und für Claude, Codex oder jeden MCP-Client durchsuchbar macht',
@@ -64,11 +65,11 @@ export const app: ToolRecord = {
   compare: { realtime: true, speakerLabels: true },
   reviewSlug: 'minutes-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '0.34.0',
-    versionSourceUrl: 'https://github.com/silverstein/minutes/releases/tag/v0.34.0',
+    date: '2026-12-23',
+    version: '0.46.0',
+    versionSourceUrl: 'https://github.com/silverstein/minutes/releases/tag/v0.46.0',
   },
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-17', // last commit on main 2026-11-17T16:16Z (GitHub API 2026-11-18); latest release v0.34.0 published 2026-11-17
-  lastUpstreamUpdateSource: 'https://github.com/silverstein/minutes (last commit 2026-11-17; latest release v0.34.0, 2026-11-17)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-22', // last substantive commit on main 2026-12-22T23:46Z (GitHub API 2026-12-23); latest release v0.46.0 published 2026-12-21
+  lastUpstreamUpdateSource: 'https://github.com/silverstein/minutes (last substantive commit 2026-12-22; latest release v0.46.0, 2026-12-21)',
 }
