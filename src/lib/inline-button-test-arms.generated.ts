@@ -45,7 +45,7 @@ export const INLINE_BUTTON_TEST_ARMS: Readonly<Record<string, InlineButtonArm>> 
   '/power-local-llm/best-ai-courses-certifications-2026': 'W2',
   '/power-local-llm/best-gpu-buying-guide-local-llm-2026': 'W1',
   '/power-local-llm/best-laptop-for-local-llm': 'W3',
-  '/power-local-llm/best-rag-tools-for-business-documents-2026': 'S3',
+  '/power-local-llm/best-rag-tools-for-business-documents': 'S3',
   '/power-local-llm/best-vpn-ai-privacy-local-llm-2026': 'S3',
   '/power-local-llm/best-web-hosting': 'W1',
   '/power-local-llm/best-workstation-build-local-ai-2026': 'T0',

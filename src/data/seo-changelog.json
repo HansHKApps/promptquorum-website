@@ -128139,5 +128139,207 @@
       "period": "2026-11-26..2026-12-23 (28 d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "1d38aec9-a409-4adc-b8c5-ce9bae94e30f",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.394Z",
+    "fields": [
+      {
+        "field": "metaDescription (en)",
+        "old": "Best RAG tools for business documents 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex compared by category, use case and hardware.",
+        "new": "RAGFlow vs AnythingLLM and more: business RAG tools compared by category, licence, permissions and hardware, from each project's own documentation."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (en): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "ragflow vs anythingllm",
+      "anythingllm vs ragflow",
+      "what is the best rag for business?",
+      "dify vs anythingllm"
+    ],
+    "baseline": {
+      "position": 14.59,
+      "impressions": 1192,
+      "clicks": 4,
+      "ctr": 0.003355704697986577,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6e5ef8bd-6461-4279-a79f-bb6c70f6189a",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.508Z",
+    "fields": [
+      {
+        "field": "metaDescription (de)",
+        "old": "Beste RAG-Tools für Geschäftsdokumente 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex nach Kategorie, Einsatz, Hardware.",
+        "new": "RAG-Tools für Geschäftsdokumente im Vergleich: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex nach Kategorie, Lizenz, Rechten, Hardware."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (de): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "ragflow vs anythingllm",
+      "welche plattformen bieten rag-lösungen, die für marketingteams geeignet sind?"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 41,
+      "clicks": 1,
+      "ctr": 0.024390243902439025,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ac9999f1-680d-47bb-a6fc-37d5262a9869",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.623Z",
+    "fields": [
+      {
+        "field": "metaDescription (fr)",
+        "old": "Meilleurs outils RAG pour documents pro 2026 : AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex comparés par catégorie, usage et matériel.",
+        "new": "Outils RAG pour documents pro comparés : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex par catégorie, licence, droits d'accès et matériel."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (fr): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "quelles sont les meilleures options pour le retrieval-augmented generation en entreprise ?",
+      "quels sont les meilleurs outils pour déployer une architecture rag ?"
+    ],
+    "baseline": {
+      "position": 6.02,
+      "impressions": 100,
+      "clicks": 1,
+      "ctr": 0.01,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ee2ebc08-fdc6-4c07-9b61-122b7314e327",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.737Z",
+    "fields": [
+      {
+        "field": "metaDescription (ja)",
+        "old": "ビジネス文書向けRAGツール2026年版：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndexをカテゴリー・用途・必要ハードウェア別に比較。",
+        "new": "ビジネス文書向けRAGツール比較：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexをカテゴリー・ライセンス・権限管理・必要ハードウェア別に整理。"
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (ja): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "rag 比較",
+      "ragツール 比較",
+      "ragツール 無料"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 145,
+      "clicks": 6,
+      "ctr": 0.041379310344827586,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1524c177-99fc-48b0-8935-cd1bfde05544",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.851Z",
+    "fields": [
+      {
+        "field": "metaDescription (zh)",
+        "old": "2026年商业文档最佳RAG工具对比：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex按类别、使用场景与所需硬件全面比较。",
+        "new": "商业文档RAG工具对比：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex按类别、许可证、权限管理与所需硬件比较。"
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (zh): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "rag 工具 对比"
+    ],
+    "baseline": {
+      "position": 6.54,
+      "impressions": 93,
+      "clicks": 1,
+      "ctr": 0.010752688172043012,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "358539c9-c16f-4b0a-8db6-bf14e54d4136",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:52.966Z",
+    "fields": [
+      {
+        "field": "metaDescription (es)",
+        "old": "Mejores herramientas RAG para documentos empresariales 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex por categoría, uso y hardware.",
+        "new": "Herramientas RAG para documentos empresariales: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex comparadas por categoría, licencia y hardware."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (es): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "herramientas rag para documentos empresariales"
+    ],
+    "baseline": {
+      "position": 5.68,
+      "impressions": 53,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "81aa45fd-356a-4d52-b55a-3c4b5910cd3d",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:53.081Z",
+    "fields": [
+      {
+        "field": "metaDescription (ko)",
+        "old": "2026년 기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex를 범주·사용 사례·하드웨어별로 비교합니다.",
+        "new": "기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex를 범주·라이선스·접근 권한·하드웨어별로 비교합니다."
+      }
+    ],
+    "reason": "Page refresh 2026-12-23 (ko): meta now names Onyx, RAGFlow vs AnythingLLM comparison and the ten-tool scope; PrivateGPT \"offline\" claim dropped",
+    "queries": [
+      "기업용 rag 솔루션 추천해줘",
+      "rag를 위한 문서 전처리 도구 추천해줘"
+    ],
+    "baseline": {
+      "position": 5.62,
+      "impressions": 55,
+      "clicks": 3,
+      "ctr": 0.05454545454545454,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9e4a98eb-8d8d-46cf-b61a-18d0b64d07fc",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "date": "2026-12-23T04:24:53.196Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock + body (all locales)",
+        "old": "AnythingLLM pick without attribution; 9 tools; PrivateGPT as single-user app; unsourced feature claims",
+        "new": "PromptQuorum-attributed AnythingLLM pick; ten tools incl. Onyx; licence conditions; pilot and per-user access sections"
+      }
+    ],
+    "reason": "Page refresh 2026-12-23: body and lead answer rebuilt around ten tools (Onyx added), licence conditions, per-user access, pilot section, DSK guidance, read-form dates; all 9 locales",
+    "queries": [
+      "ragflow vs anythingllm",
+      "best rag tools for business documents",
+      "what platforms support rag over private company documents?"
+    ],
+    "baseline": {
+      "position": 14.59,
+      "impressions": 1192,
+      "clicks": 4,
+      "ctr": 0.003355704697986577,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

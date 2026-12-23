@@ -23,7 +23,7 @@ export const INLINE_SHOP_LABEL: Readonly<Record<string, 'on' | 'off'>> = {
   '/power-local-llm/best-ai-courses-certifications-2026': 'off',
   '/power-local-llm/best-gpu-buying-guide-local-llm-2026': 'on',
   '/power-local-llm/best-laptop-for-local-llm': 'off',
-  '/power-local-llm/best-rag-tools-for-business-documents-2026': 'off',
+  '/power-local-llm/best-rag-tools-for-business-documents': 'off',
   '/power-local-llm/best-vpn-ai-privacy-local-llm-2026': 'off',
   '/power-local-llm/best-web-hosting': 'on',
   '/power-local-llm/chatterbox-vs-elevenlabs': 'on',

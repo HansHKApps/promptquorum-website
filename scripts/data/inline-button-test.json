@@ -217,7 +217,7 @@
    "tier": "high",
    "arm": "W1"
   },
-  "/power-local-llm/best-rag-tools-for-business-documents-2026": {
+  "/power-local-llm/best-rag-tools-for-business-documents": {
    "group": "S",
    "cluster": "power-local-llm",
    "tier": "high",
