@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -136542,6 +136542,48 @@
       "impressions": 194,
       "clicks": 1,
       "ctr": 0.005154639175257732,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bfd9c953-d063-4fe5-8af0-42594f44a8d7",
+    "slug": "prompt-bites/hybrid-local-cloud-llm-strategy",
+    "date": "2026-12-23T16:48:44.478Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "Wann eine hybride Lokal-Cloud-LLM-Strategie besser funktioniert als ein reiner Lokal- oder Cloud-Betrieb, und wie Sie die Routing-Logik zwischen beiden Umgebungen aufbauen.",
+        "new": "Wann hybrides Lokal-Cloud-LLM-Routing sinnvoll ist, wie Sie Anfragen aufteilen und welche lokalen Grenzen und Datenregeln Sie vorher prüfen sollten."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Quand une stratégie hybride locale-cloud pour les LLM surpasse un fonctionnement entièrement local ou entièrement cloud, et comment architecturer la logique de routage entre les deux.",
+        "new": "Quand une stratégie hybride LLM locale et cloud est utile, comment répartir les requêtes et quelles limites locales et règles de données vérifier avant."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ハイブリッド ローカル+クラウド LLM戦略 | Prompt Bites",
+        "new": "ローカル+クラウドのLLM戦略 | Prompt Bites"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "混合本地-云端LLM策略在什么情况下优于完全本地或完全云端运行,以及如何设计两者之间的路由逻辑。",
+        "new": "混合本地-云端LLM策略何时优于纯本地或纯云端运行，如何设计本地与云端之间的路由逻辑，以及路由前要先检查的本地限制、数据规则和常见路由错误。"
+      }
+    ],
+    "reason": "Meta resized to locale budgets (DE/FR desc, JA title, ZH desc) after data-free review; EN/ES/PT/AR/KO unchanged. Content gaps added from competitor review: local limits, sensitive-data routing, how-built, 4 FAQs, 9 new heroes",
+    "queries": [
+      "hybrid llm",
+      "should sensitive enterprise prompts run locally or in a managed cloud llm?",
+      "how do i avoid context-window problems when routing between local and cloud models?",
+      "how do i run llm inference on my own gpus and burst to the cloud when demand spikes?"
+    ],
+    "baseline": {
+      "position": 14.41,
+      "impressions": 145,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
