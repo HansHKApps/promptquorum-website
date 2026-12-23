@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -126827,7 +126827,7 @@
       {
         "field": "metaDescription",
         "old": "How to use MCP with Ollama: connect a local model to files, Postgres, a browser and GitHub via Goose. Working config, maintained servers, safe permissions.",
-        "new": "Ollama has no built-in MCP client. Pair it with Goose to reach files, Postgres, a browser and GitHub, with working config and safe permissions."
+        "new": "Ollama's docs, read on 23 December 2026, show no MCP client. Pair it with Goose for files, Postgres, a browser and GitHub, with narrowly scoped access."
       }
     ],
     "reason": "b4-p07 refresh 2026-12-23: Ollama has no built-in MCP client (dated read), 64,000 token context, current server versions, new clients and troubleshooting sections, 3 FAQs, 9 locales; meta and lead rewritten around the no-built-in-client answer",
