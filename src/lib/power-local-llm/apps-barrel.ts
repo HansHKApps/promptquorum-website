@@ -577,6 +577,9 @@ import { app as app_super_agent_party } from './apps/super-agent-party'
 import { app as app_trailsnap } from './apps/trailsnap'
 import { app as app_nocodb } from './apps/nocodb'
 import { app as app_typebot } from './apps/typebot'
+import { app as app_opcode } from './apps/opcode'
+import { app as app_emdash } from './apps/emdash'
+import { app as app_sim } from './apps/sim'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1144,6 +1147,9 @@ export const localAiApps: ToolRecord[] = [
   app_trailsnap,
   app_nocodb,
   app_typebot,
+  app_opcode,
+  app_emdash,
+  app_sim,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

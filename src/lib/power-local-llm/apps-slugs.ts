@@ -498,6 +498,9 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'trailsnap': 'trailsnap',
   'nocodb': 'nocodb',
   'typebot': 'typebot',
+  'opcode': 'opcode',
+  'emdash': 'emdash',
+  'sim': 'sim',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

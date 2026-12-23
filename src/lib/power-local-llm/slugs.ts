@@ -852,4 +852,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'trailsnap-review': 'trailsnap-review',
   'nocodb-review': 'nocodb-review',
   'typebot-review': 'typebot-review',
+  'opcode-review': 'opcode-review',
+  'emdash-review': 'emdash-review',
+  'sim-review': 'sim-review',
 }

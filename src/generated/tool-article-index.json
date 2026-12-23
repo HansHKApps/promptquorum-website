@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 500,
+    "totalCount": 502,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 139,
+    "totalCount": 140,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 239,
+    "totalCount": 240,
     "capped": true
   },
   "Atomic Chat": {
@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "Atlarix": {
@@ -7415,6 +7415,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "animatediff-video-generation-guide-2026",
+        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
+        "url": "/power-local-llm/animatediff-video-generation-guide",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-image-generation-vs-cloud",
         "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
         "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
@@ -7476,14 +7484,6 @@
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-geetmark-review",
-        "title": "Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits",
-        "url": "/power-local-llm/local-ai-geetmark-review",
-        "dateModified": "2026-12-15",
-        "tier": "about"
       }
     ],
     "totalCount": 43,
@@ -7497,6 +7497,14 @@
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "animatediff-video-generation-guide-2026",
+        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
+        "url": "/power-local-llm/animatediff-video-generation-guide",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -7562,14 +7570,6 @@
         "url": "/power-local-llm/tina-review",
         "dateModified": "2026-12-14",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "controlnet-review",
-        "title": "ControlNet Review: Structural Control for Stable Diffusion",
-        "url": "/power-local-llm/controlnet-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
     "totalCount": 29,
@@ -7583,6 +7583,14 @@
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "animatediff-video-generation-guide-2026",
+        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
+        "url": "/power-local-llm/animatediff-video-generation-guide",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -7646,14 +7654,6 @@
         "slug": "text-generation-webui-review",
         "title": "text-generation-webui in 2026: How Oobabooga's Local LLM UI Became \"TextGen\"",
         "url": "/local-llms/text-generation-webui-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "comfyui-review",
-        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
-        "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
         "tier": "about"
       }
@@ -7795,6 +7795,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "animatediff-video-generation-guide-2026",
+        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
+        "url": "/power-local-llm/animatediff-video-generation-guide",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -7831,14 +7839,6 @@
         "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
         "url": "/power-local-llm/stable-diffusion-review",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "animatediff-video-generation-guide-2026",
-        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
-        "url": "/power-local-llm/animatediff-video-generation-guide",
-        "dateModified": "2026-11-22",
         "tier": "about"
       },
       {
@@ -7906,7 +7906,7 @@
         "slug": "animatediff-video-generation-guide-2026",
         "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
         "url": "/power-local-llm/animatediff-video-generation-guide",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -8780,7 +8780,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Zed": {
@@ -9116,7 +9116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "MaxKB": {
@@ -10396,7 +10396,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "multica": {
@@ -12603,6 +12603,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "animatediff-video-generation-guide-2026",
+        "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
+        "url": "/power-local-llm/animatediff-video-generation-guide",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-models-tool-calling",
         "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
         "url": "/power-local-llm/best-local-models-tool-calling",
@@ -12623,14 +12631,6 @@
         "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
         "url": "/power-local-llm/mlxhub-review",
         "dateModified": "2026-12-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-coding-assistant-local-llm",
-        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
-        "url": "/local-llms/best-ai-coding-assistant-local-llm",
-        "dateModified": "2026-12-20",
         "tier": "mentioned"
       }
     ],
@@ -15592,7 +15592,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 336,
+    "totalCount": 337,
     "capped": true
   },
   "Qdrant": {
@@ -22032,5 +22032,143 @@
     ],
     "totalCount": 2,
     "capped": false
+  },
+  "opcode": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "opcode-review",
+        "title": "opcode Review: Desktop GUI for Claude Code Sessions and Agents",
+        "url": "/power-local-llm/opcode-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Emdash": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "emdash-review",
+        "title": "Emdash Review: Open-Source Desktop App for Parallel Coding Agents",
+        "url": "/power-local-llm/emdash-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "rapr-ai-review",
+        "title": "RAPR AI Review: Local Desktop Command Center for Ollama, Claude and Gemini",
+        "url": "/power-local-llm/rapr-ai-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Sim": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sim-review",
+        "title": "Sim Review: Open-Source AI Agent Workflow Builder You Can Self-Host",
+        "url": "/power-local-llm/sim-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-cpu-only-llm",
+        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
+        "url": "/local-llms/best-cpu-only-llm",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "fastest-local-llms-low-end-pcs",
+        "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
+        "url": "/local-llms/fastest-local-llms-low-end-pcs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kokoro-vs-elevenlabs",
+        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
+        "url": "/power-local-llm/kokoro-vs-elevenlabs",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "meetini-review",
+        "title": "Meetini Review: Meeting and Interview Assistant for Mac",
+        "url": "/power-local-llm/meetini-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opendataloader-pdf-review",
+        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
+        "url": "/power-local-llm/opendataloader-pdf-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-coding-assistant-local-llm",
+        "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
+        "url": "/local-llms/best-ai-coding-assistant-local-llm",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-ai-courses-certifications-2026",
+        "title": "Best AI Courses and Certifications: 2026 Buying Guide",
+        "url": "/power-local-llm/best-ai-courses-certifications-2026",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "continue-dev-vs-cline-vs-aider-local",
+        "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
+        "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 93,
+    "capped": true
   }
 }

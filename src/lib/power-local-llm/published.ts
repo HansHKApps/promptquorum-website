@@ -991,6 +991,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'trailsnap-review',
   'nocodb-review',
   'typebot-review',
+  'opcode-review',
+  'emdash-review',
+  'sim-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
