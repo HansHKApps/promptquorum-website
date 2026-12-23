@@ -2649,6 +2649,11 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "wake": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wake-review",
+    "url": "/power-local-llm/wake-review"
+  },
   "terax": {
     "cluster": "power-local-llm",
     "urlSlug": "terax-review",

@@ -1089,6 +1089,7 @@ const HUB_THEMES: Array<{
       'agent-zero-review',
       'myagents-review',
       'orca-review',
+      'wake-review',
       'penecho-review',
       'valo-review',
       'webbrain-review',

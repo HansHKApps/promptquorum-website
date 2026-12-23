@@ -3129,6 +3129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "wake-review",
+        "title": "Wake Review: Search and Resume Your Coding-Agent Sessions",
+        "url": "/power-local-llm/wake-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cline-review",
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
@@ -3166,17 +3174,9 @@
         "url": "/power-local-llm/longmemory-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "codegpt-review",
-        "title": "CodeGPT Review: The 2.5M-Install VS Code AI Agent Extension",
-        "url": "/power-local-llm/codegpt-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -9116,7 +9116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "MaxKB": {
@@ -15592,7 +15592,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 336,
+    "totalCount": 337,
     "capped": true
   },
   "Qdrant": {
@@ -21305,6 +21305,92 @@
     "totalCount": 1,
     "capped": false
   },
+  "Wake": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "wake-review",
+        "title": "Wake Review: Search and Resume Your Coding-Agent Sessions",
+        "url": "/power-local-llm/wake-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "home-assistant-assist-review",
+        "title": "Home Assistant Assist Review: Local Voice Control and LLM Agents",
+        "url": "/power-local-llm/home-assistant-assist-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "build-local-voice-assistant-2026",
+        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
+        "url": "/power-local-llm/build-local-voice-assistant-2026",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-tts-raspberry-pi",
+        "title": "Best Local TTS Engine for Raspberry Pi (2026)",
+        "url": "/power-local-llm/best-local-tts-raspberry-pi",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "myagents-review",
+        "title": "MyAgents Review: Desktop Agent Workbench and Task System",
+        "url": "/power-local-llm/myagents-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "newelle-review",
+        "title": "Newelle Review: Free Open-Source AI Assistant for Linux with Local Models",
+        "url": "/power-local-llm/newelle-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "paperclip-review",
+        "title": "Paperclip Review: Open-Source Control Plane for AI Agent Teams",
+        "url": "/power-local-llm/paperclip-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "mercury-cli-review",
+        "title": "Mercury CLI Review: Open-Source Terminal Coding Agent with 85 Model Providers and a Built-In Local Engine",
+        "url": "/power-local-llm/mercury-cli-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "skales-review",
+        "title": "Skales Review: AI Agent App With Your Own Key or Local Models",
+        "url": "/power-local-llm/skales-review",
+        "dateModified": "2026-12-19",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "mlxcel-review",
+        "title": "mlxcel Review: Rust-Native MLX Inference Runtime",
+        "url": "/power-local-llm/mlxcel-review",
+        "dateModified": "2026-12-14",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 15,
+    "capped": true
+  },
   "Terax": {
     "articles": [
       {
@@ -21314,9 +21400,17 @@
         "url": "/power-local-llm/terax-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Wren AI": {
