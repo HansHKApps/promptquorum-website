@@ -7,8 +7,8 @@
 // - Stars: refreshed with npm run refresh-app-stars on 2026-12-23 (GitHub API).
 // - License: GitHub API AGPL-3.0; README says AGPL-3.0 open source.
 // - Price: freemium. The free tier is described inconsistently by the maker: the FAQ says free local models with no time limit, the pricing page frames the free
-//   tier as a trial (20 single-PDF chats, limited runs). The paid prices also differ between pages (pricing page, FAQ and JSON-LD list different figures), so no
-//   price figure is typed in the review. Unverified.
+//   tier as a trial (20 single-PDF chats, limited runs). The paid prices differed between pages on the earlier read; on 2026-12-23 the review quotes the pricing page's
+//   plan prices ($29/$59/$99, no billing period stated) as maker-attributed figures and lists the other pages' differing figures as unreconciled. Unverified.
 // - Privacy: the privacy policy is dated 2024-05-25 and says chat messages and API keys stay local and requests go straight to the provider with no middle server,
 //   and that anonymous crash logs and a purchase email are collected. The v5.x builds use built-in AI chat credits and a USD balance ("no API key needed"); whether those requests go through
 //   a PapersGPT server is not documented on the pages read. Unverified.

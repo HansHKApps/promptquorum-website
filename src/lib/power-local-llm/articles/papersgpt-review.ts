@@ -272,7 +272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can Claude or Cursor search my Zotero library through PapersGPT?',
-            a: 'Yes, per the maker. The Zotero MCP server, built on the DocsAgent package, works with MCP clients such as Claude Desktop, Claude Code and Cursor. Start the search core with npx @docsagent/docsagent start or pip install docsagent-mcp, then add the server to your client\'s MCP settings; the README says setup also takes a few clicks in the PapersGPT settings panel.',
+            a: 'Yes, per the maker. The Zotero MCP server, built on the DocsAgent package, works with MCP clients such as Claude Desktop, Claude Code and Cursor. Start the search core with npx @docsagent/docsagent start or pip install docsagent-mcp, then add the server to your client\'s MCP settings; the README says setup also takes a few clicks in the PapersGPT settings panel. Separately, an independent community project, [Zotero MCP](https://github.com/54yyyu/zotero-mcp), is another MCP server for Zotero (its own README, read on 23 December 2026).',
           },
           {
             q: 'What is Literature Radar in PapersGPT?',
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Können Claude oder Cursor meine Zotero-Bibliothek über PapersGPT durchsuchen?',
-            a: 'Ja, laut Entwickler. Der Zotero-MCP-Server auf Basis des DocsAgent-Pakets funktioniert mit MCP-Clients wie Claude Desktop, Claude Code und Cursor. Starten Sie den Suchkern mit npx @docsagent/docsagent start oder pip install docsagent-mcp und tragen Sie den Server in die MCP-Einstellungen Ihres Clients ein; laut README genügen auch wenige Klicks im Einstellungsfenster von PapersGPT.',
+            a: 'Ja, laut Entwickler. Der Zotero-MCP-Server auf Basis des DocsAgent-Pakets funktioniert mit MCP-Clients wie Claude Desktop, Claude Code und Cursor. Starten Sie den Suchkern mit npx @docsagent/docsagent start oder pip install docsagent-mcp und tragen Sie den Server in die MCP-Einstellungen Ihres Clients ein; laut README genügen auch wenige Klicks im Einstellungsfenster von PapersGPT. Davon getrennt gibt es mit [Zotero MCP](https://github.com/54yyyu/zotero-mcp) ein unabhängiges Community-Projekt, das ebenfalls ein MCP-Server für Zotero ist (eigene README, gelesen am 23. Dezember 2026).',
           },
           {
             q: 'Was ist Literature Radar in PapersGPT?',
@@ -741,7 +741,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de PapersGPT: plugin de IA para Zotero con chat de PDF, búsqueda en la biblioteca y MCP',
     seoTitle: 'Reseña de PapersGPT: plugin de IA para Zotero y MCP',
     intro:
-      'PapersGPT es un plugin de código abierto (AGPL-3.0) para el gestor de referencias Zotero que chatea con PDF, busca en toda una biblioteca, ejecuta Deep Research, sigue artículos nuevos y guarda los resultados como notas de Zotero. Según GitHub, la versión 5.1.0 apareció el 21 de diciembre de 2026. Esta reseña se basa en el sitio web del fabricante, su repositorio de GitHub y sus notas de versión, su política de privacidad y sus términos, todos leído el 23 de diciembre de 2026. PromptQuorum no ha probado el plugin.',
+      'PapersGPT es un plugin de código abierto (AGPL-3.0) para el gestor de referencias Zotero que chatea con PDF, busca en toda una biblioteca, ejecuta Deep Research, sigue artículos nuevos y guarda los resultados como notas de Zotero. Según GitHub, la versión 5.1.0 apareció el 21 de diciembre de 2026. Esta reseña se basa en el sitio web del fabricante, su repositorio de GitHub y sus notas de versión, su política de privacidad y sus términos, todos leídos el 23 de diciembre de 2026. PromptQuorum no ha probado el plugin.',
     metaDescription:
       'PapersGPT, plugin de Zotero AGPL-3.0: chat con PDF, búsqueda en la biblioteca y Deep Research con modelos en la nube o locales y MCP. Planes y privacidad.',
     twitterDescription:
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Pueden Claude o Cursor buscar en mi biblioteca de Zotero a través de PapersGPT?',
-            a: 'Sí, según el fabricante. El servidor MCP de Zotero, basado en el paquete DocsAgent, funciona con clientes MCP como Claude Desktop, Claude Code y Cursor. Inicia el núcleo de búsqueda con npx @docsagent/docsagent start o pip install docsagent-mcp y añade el servidor a los ajustes MCP de tu cliente; según el README, la configuración también requiere unos pocos clics en el panel de ajustes de PapersGPT.',
+            a: 'Sí, según el fabricante. El servidor MCP de Zotero, basado en el paquete DocsAgent, funciona con clientes MCP como Claude Desktop, Claude Code y Cursor. Inicia el núcleo de búsqueda con npx @docsagent/docsagent start o pip install docsagent-mcp y añade el servidor a los ajustes MCP de tu cliente; según el README, la configuración también requiere unos pocos clics en el panel de ajustes de PapersGPT. Aparte existe [Zotero MCP](https://github.com/54yyyu/zotero-mcp), un proyecto comunitario independiente que también es un servidor MCP para Zotero (su propio README, leído el 23 de diciembre de 2026).',
           },
           {
             q: '¿Qué es Literature Radar en PapersGPT?',
@@ -1104,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis sur PapersGPT : plugin IA pour Zotero, chat PDF, recherche dans la bibliothèque et MCP',
     seoTitle: 'Avis sur PapersGPT : plugin IA pour Zotero et MCP',
     intro:
-      'PapersGPT est un plugin open source (AGPL-3.0) pour le gestionnaire de références Zotero : il dialogue avec des PDF, recherche dans toute une bibliothèque, lance Deep Research, suit les nouveaux articles et enregistre les résultats en notes Zotero. Selon GitHub, la version 5.1.0 est sortie le 21 décembre 2026. Cet avis s\'appuie sur le site du fabricant, son dépôt GitHub et ses notes de version, sa politique de confidentialité et ses conditions, tous lu le 23 décembre 2026. PromptQuorum n\'a pas testé le plugin.',
+      'PapersGPT est un plugin open source (AGPL-3.0) pour le gestionnaire de références Zotero : il dialogue avec des PDF, recherche dans toute une bibliothèque, lance Deep Research, suit les nouveaux articles et enregistre les résultats en notes Zotero. Selon GitHub, la version 5.1.0 est sortie le 21 décembre 2026. Cet avis s\'appuie sur le site du fabricant, son dépôt GitHub et ses notes de version, sa politique de confidentialité et ses conditions, tous lus le 23 décembre 2026. PromptQuorum n\'a pas testé le plugin.',
     metaDescription:
       'PapersGPT, plugin Zotero AGPL-3.0 : chat PDF, recherche dans la bibliothèque et Deep Research avec modèles cloud ou locaux et MCP. Offres, confidentialité.',
     twitterDescription:
@@ -1356,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Claude ou Cursor peuvent-ils interroger ma bibliothèque Zotero via PapersGPT ?',
-            a: 'Oui, selon le fabricant. Le serveur MCP Zotero, fondé sur le paquet DocsAgent, fonctionne avec des clients MCP comme Claude Desktop, Claude Code et Cursor. Lancez le noyau de recherche avec npx @docsagent/docsagent start ou pip install docsagent-mcp, puis ajoutez le serveur aux réglages MCP de votre client ; selon le README, la configuration tient aussi en quelques clics dans le panneau de réglages de PapersGPT.',
+            a: 'Oui, selon le fabricant. Le serveur MCP Zotero, fondé sur le paquet DocsAgent, fonctionne avec des clients MCP comme Claude Desktop, Claude Code et Cursor. Lancez le noyau de recherche avec npx @docsagent/docsagent start ou pip install docsagent-mcp, puis ajoutez le serveur aux réglages MCP de votre client ; selon le README, la configuration tient aussi en quelques clics dans le panneau de réglages de PapersGPT. Par ailleurs, [Zotero MCP](https://github.com/54yyyu/zotero-mcp) est un projet communautaire indépendant, lui aussi serveur MCP pour Zotero (son propre README, lu le 23 décembre 2026).',
           },
           {
             q: 'Qu\'est-ce que Literature Radar dans PapersGPT ?',
@@ -1717,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ZoteroをClaudeと連携できますか？',
-            a: '開発元によると可能です。DocsAgentパッケージを基にしたZotero MCPサーバーは、Claude Desktop、Claude Code、CursorなどのMCPクライアントで動きます。npx @docsagent/docsagent startまたはpip install docsagent-mcpで検索コアを起動し、クライアントのMCP設定にサーバーを追加します。READMEによると、PapersGPTの設定パネルで数回のクリックも必要です。他のMCPサーバーとしては、独立したコミュニティ製の[Zotero MCP](https://github.com/54yyyu/zotero-mcp)もあります。',
+            a: '開発元によると可能です。DocsAgentパッケージを基にしたZotero MCPサーバーは、Claude Desktop、Claude Code、CursorなどのMCPクライアントで動きます。npx @docsagent/docsagent startまたはpip install docsagent-mcpで検索コアを起動し、クライアントのMCP設定にサーバーを追加します。READMEによると、PapersGPTの設定パネルで数回のクリックも必要です。他のMCPサーバーとしては、独立したコミュニティ製の[Zotero MCP](https://github.com/54yyyu/zotero-mcp)もあります（自身のREADME、2026年12月23日読み取り）。',
           },
           {
             q: 'PapersGPTのLiterature Radarとは何ですか？',
@@ -1826,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do PapersGPT: plugin de IA para Zotero com chat de PDF, busca na biblioteca e MCP',
     seoTitle: 'Análise do PapersGPT: plugin de IA para Zotero e MCP',
     intro:
-      'O PapersGPT é um plugin de código aberto (AGPL-3.0) para o gerenciador de referências Zotero que conversa com PDFs, pesquisa em toda a biblioteca, executa o Deep Research, acompanha artigos novos e salva os resultados como notas do Zotero. Segundo o GitHub, a versão 5.1.0 saiu em 21 de dezembro de 2026. Esta análise se baseia no site do desenvolvedor, no repositório do GitHub e nas notas de versão, na política de privacidade e nos termos, todos lido em 23 de dezembro de 2026. A PromptQuorum não testou o plugin.',
+      'O PapersGPT é um plugin de código aberto (AGPL-3.0) para o gerenciador de referências Zotero que conversa com PDFs, pesquisa em toda a biblioteca, executa o Deep Research, acompanha artigos novos e salva os resultados como notas do Zotero. Segundo o GitHub, a versão 5.1.0 saiu em 21 de dezembro de 2026. Esta análise se baseia no site do desenvolvedor, no repositório do GitHub e nas notas de versão, na política de privacidade e nos termos, todos lidos em 23 de dezembro de 2026. A PromptQuorum não testou o plugin.',
     metaDescription:
       'Plugin AGPL-3.0 do Zotero: chat com PDFs, busca na biblioteca e Deep Research com modelos na nuvem ou locais e MCP. Planos, privacidade e pontos em aberto.',
     twitterDescription:
@@ -2077,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Claude ou o Cursor podem pesquisar minha biblioteca do Zotero pelo PapersGPT?',
-            a: 'Sim, segundo o desenvolvedor. O servidor MCP do Zotero, baseado no pacote DocsAgent, funciona com clientes MCP como o Claude Desktop, o Claude Code e o Cursor. Inicie o núcleo de busca com npx @docsagent/docsagent start ou pip install docsagent-mcp e adicione o servidor às configurações MCP do seu cliente; segundo o README, a configuração também exige alguns cliques no painel de configurações do PapersGPT.',
+            a: 'Sim, segundo o desenvolvedor. O servidor MCP do Zotero, baseado no pacote DocsAgent, funciona com clientes MCP como o Claude Desktop, o Claude Code e o Cursor. Inicie o núcleo de busca com npx @docsagent/docsagent start ou pip install docsagent-mcp e adicione o servidor às configurações MCP do seu cliente; segundo o README, a configuração também exige alguns cliques no painel de configurações do PapersGPT. À parte, o [Zotero MCP](https://github.com/54yyyu/zotero-mcp) é um projeto comunitário independente, que também é um servidor MCP para o Zotero (o próprio README, lido em 23 de dezembro de 2026).',
           },
           {
             q: 'O que é o Literature Radar no PapersGPT?',
@@ -2438,7 +2438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Claude 或 Cursor 能通过 PapersGPT 搜索我的 Zotero 文献库吗？',
-            a: '据开发者称可以。基于 DocsAgent 包的 Zotero MCP 服务器可配合 Claude Desktop、Claude Code、Cursor 等 MCP 客户端使用。用 npx @docsagent/docsagent start 或 pip install docsagent-mcp 启动检索核心，再把服务器加入客户端的 MCP 设置；据 README，配置还需要在 PapersGPT 设置面板中点几下。',
+            a: '据开发者称可以。基于 DocsAgent 包的 Zotero MCP 服务器可配合 Claude Desktop、Claude Code、Cursor 等 MCP 客户端使用。用 npx @docsagent/docsagent start 或 pip install docsagent-mcp 启动检索核心，再把服务器加入客户端的 MCP 设置；据 README，配置还需要在 PapersGPT 设置面板中点几下。另外，独立社区项目 [Zotero MCP](https://github.com/54yyyu/zotero-mcp) 也是面向 Zotero 的 MCP 服务器（其自身 README，读取于 2026 年 12 月 23 日）。',
           },
           {
             q: 'PapersGPT 的 Literature Radar 是什么？',
@@ -2797,7 +2797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يستطيع Claude أو Cursor البحث في مكتبة Zotero عبر PapersGPT؟',
-            a: 'نعم بحسب المطوّر. يعمل خادم MCP لـ Zotero المبني على حزمة DocsAgent مع عملاء MCP مثل Claude Desktop وClaude Code وCursor. شغّل نواة البحث بـ npx @docsagent/docsagent start أو pip install docsagent-mcp وأضف الخادم إلى إعدادات MCP في عميلك؛ وبحسب README يتطلب الإعداد أيضًا بضع نقرات في لوحة إعدادات PapersGPT.',
+            a: 'نعم بحسب المطوّر. يعمل خادم MCP لـ Zotero المبني على حزمة DocsAgent مع عملاء MCP مثل Claude Desktop وClaude Code وCursor. شغّل نواة البحث بـ npx @docsagent/docsagent start أو pip install docsagent-mcp وأضف الخادم إلى إعدادات MCP في عميلك؛ وبحسب README يتطلب الإعداد أيضًا بضع نقرات في لوحة إعدادات PapersGPT. وبشكل منفصل، [Zotero MCP](https://github.com/54yyyu/zotero-mcp) مشروع مجتمعي مستقل وهو أيضًا خادم MCP لـ Zotero (README الخاص به، قُرئ في 23 ديسمبر 2026).',
           },
           {
             q: 'ما Literature Radar في PapersGPT؟',
@@ -3157,7 +3157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Claude나 Cursor가 PapersGPT로 Zotero 라이브러리를 검색할 수 있나요?',
-            a: '개발자에 따르면 가능합니다. DocsAgent 패키지 기반 Zotero MCP 서버는 Claude Desktop, Claude Code, Cursor 같은 MCP 클라이언트와 함께 동작합니다. npx @docsagent/docsagent start 또는 pip install docsagent-mcp로 검색 코어를 시작하고 클라이언트의 MCP 설정에 서버를 추가합니다. README에 따르면 PapersGPT 설정 패널에서 몇 번 클릭하는 설정도 필요합니다.',
+            a: '개발자에 따르면 가능합니다. DocsAgent 패키지 기반 Zotero MCP 서버는 Claude Desktop, Claude Code, Cursor 같은 MCP 클라이언트와 함께 동작합니다. npx @docsagent/docsagent start 또는 pip install docsagent-mcp로 검색 코어를 시작하고 클라이언트의 MCP 설정에 서버를 추가합니다. README에 따르면 PapersGPT 설정 패널에서 몇 번 클릭하는 설정도 필요합니다. 별도로 독립 커뮤니티 프로젝트인 [Zotero MCP](https://github.com/54yyyu/zotero-mcp)도 Zotero용 MCP 서버입니다(자체 README, 2026년 12월 23일 읽음).',
           },
           {
             q: 'PapersGPT의 Literature Radar는 무엇인가요?',
