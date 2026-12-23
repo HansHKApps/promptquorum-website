@@ -80,6 +80,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/power-local-llm/local-ai-agents-with-mcp',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-23): best-local-models-tool-calling-2026 -> best-local-models-tool-calling (all 9 locales).
+      {
+        source: '/power-local-llm/best-local-models-tool-calling-2026',
+        destination: '/power-local-llm/best-local-models-tool-calling',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/power-local-llm/best-local-models-tool-calling-2026',
+        destination: '/:lang/power-local-llm/best-local-models-tool-calling',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-12-22): local-ai-trend-2027-cloud-subsidy-collapse -> local-ai-trend-cloud-subsidy-collapse (all 9 locales).
       {
         source: '/prompt-bites/local-ai-trend-2027-cloud-subsidy-collapse',

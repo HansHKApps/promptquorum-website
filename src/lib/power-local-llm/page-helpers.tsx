@@ -1055,7 +1055,7 @@ const HUB_THEMES: Array<{
     slugs: [
       'local-ai-agents-with-mcp',
       'mcp-spec-changes-local-ai',
-      'best-local-models-tool-calling-2026',
+      'best-local-models-tool-calling',
       'autonomous-local-agents-actually-work',
       'replace-zapier-with-local-ai-agents',
       'local-ai-agents-business-workflows-eu-compliance',

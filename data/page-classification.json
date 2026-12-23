@@ -3447,7 +3447,7 @@
       "notes": []
     },
     {
-      "path": "/power-local-llm/best-local-models-tool-calling-2026",
+      "path": "/power-local-llm/best-local-models-tool-calling",
       "cluster": "power-local-llm",
       "role": "content",
       "format": "ranking",
