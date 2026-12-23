@@ -59,7 +59,7 @@ export const app: ToolRecord = {
     version: '5.6.0',
     versionSourceUrl: 'https://github.com/iLevyTate/StratoSortStack/releases/latest',
   },
-  verdict: 'Best for people with messy document, scan, image and audio folders on Mac, Windows or Linux who want AI-suggested names and folders they can review and undo, with local models that run offline after a one-time download of about 7 GB; limited by a licence under which larger organizations (10 or more people or USD 1,000,000 or more in revenue) need a paid licence, an update check that is on by default, a short public track record, and privacy claims PromptQuorum did not test.',
+  verdict: 'Best for people with messy document, scan, image and audio folders on Mac, Windows or Linux who want AI-suggested names and folders they can review and undo, with local models that run offline after a one-time download of about 7 GB; limited by a licence under which, per the maker, organizations with 10 or more people or USD 1,000,000 or more in prior-year revenue need a paid licence for their own work unless the licence text treats them as noncommercial (not legal advice), an update check that is on by default, a short public track record, and privacy claims PromptQuorum did not test.',
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // GitHub: latest release v5.6.0 (published_at 2026-12-23T03:06:28Z) and last push to main (2026-12-23T02:48:56Z); read 2026-12-23 via GitHub API; stale warning OFF
   lastUpstreamUpdateSource: 'https://github.com/iLevyTate/StratoSortStack',
