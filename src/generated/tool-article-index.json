@@ -4474,7 +4474,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 44,
+    "totalCount": 45,
     "capped": true
   },
   "CrewAI": {
@@ -15592,7 +15592,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 332,
+    "totalCount": 333,
     "capped": true
   },
   "Qdrant": {
@@ -21303,6 +21303,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Wren AI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "wren-ai-review",
+        "title": "Wren AI Review: Open-Source Semantic Layer for AI Agents",
+        "url": "/power-local-llm/wren-ai-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "BambooAI": {

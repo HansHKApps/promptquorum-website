@@ -2649,6 +2649,11 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "wren-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wren-ai-review",
+    "url": "/power-local-llm/wren-ai-review"
+  },
   "bambooai": {
     "cluster": "power-local-llm",
     "urlSlug": "bambooai-review",
