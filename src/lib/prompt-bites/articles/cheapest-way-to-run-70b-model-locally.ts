@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-en.webp',
     type: 'comparison',
     title: 'Cheapest Ways to Run a 70B Model Locally in 2026',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: 'Run 70B Q4 Locally: Cheapest Options in 2026',
     metaDescription: '70B Q4 cost vs speed: two used Tesla P40 cards about $570 (slow), a 64 GB mini PC $2,199.99, two used RTX 3090 cards $3,000–3,450 (faster).',
     educationalLevel: 'Intermediate',
@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>The cheapest way to run a 70B Q4 model locally depends on the speed you need and the hardware you already own. Among the routes priced here, the cheapest way to get 48 GB of GPU memory is two used Tesla P40 cards, about $570 for the cards, but they are slow and old. Two used RTX 3090s cost $3,000–3,450 for the cards alone: they are the faster build, not the cheap one.</strong> A complete 64 GB mini PC, the GMKtec EVO-X2, was listed at $2,199.99. If your PC already has 64 GB of RAM, running on the CPU needs no new hardware, at roughly 1–2 tok/s (estimate). For occasional use, consider renting a 48 GB cloud GPU, listed from $0.33 an hour.',
+    leadAnswerBlock: '<strong>The cheapest way to run a 70B Q4 model locally depends on the speed you need and the hardware you already own. Among the routes priced here, the cheapest way to get 48 GB of GPU memory is two used Tesla P40 cards, about $570 for the cards, but they are slow and old. Two used RTX 3090s cost $3,000–3,450 for the cards alone: they are the faster build, not the cheap one.</strong> A complete 64 GB mini PC, the GMKtec EVO-X2, was listed at $2,199.99. If your PC already has 64 GB of RAM, running on the CPU needs no new hardware, at roughly 1–2 tok/s (estimate). For occasional use, consider renting a 48 GB cloud GPU, listed from $0.69 an hour.',
     toc: [
       { label: '70B Options: Price vs Speed', anchor: '#comparison' },
       { label: 'Low-Cost 48 GB: 2× Used Tesla P40', anchor: '#budget-cards' },
@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Cheapest 48 GB of GPU memory priced here: 2× used Tesla P40, $500–640 for the cards',
           'Complete new 64 GB machine: GMKtec EVO-X2 at $2,199.99; about 4–6 tok/s is cited for this chip family',
           'Faster build: 2× used RTX 3090, $3,000–3,450 for the cards, 19.5–31.9 tok/s in a third-party test',
-          'Occasional use: rent a 48 GB cloud GPU from $0.33 an hour (Runpod, 28 November 2026)',
+          'Occasional use: rent a 48 GB cloud GPU from $0.69 an hour (Runpod, read on 23 December 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -68,7 +68,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Complete new machine: GMKtec EVO-X2 64 GB at $2,199.99; about 4–6 tok/s is cited for 70B on this chip family',
           '2× used RTX 3090: $3,000–3,450 for the cards, 19.5–31.9 tok/s in one third-party test; faster, not cheapest',
           'Already have 64 GB of RAM? CPU-only needs no purchase, about 1–2 tok/s (estimate)',
-          'Occasional use: 48 GB cloud GPUs were listed from $0.33 an hour',
+          'Occasional use: 48 GB cloud GPUs were listed from $0.69 an hour',
         ],
       },
       comparison: {
@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             Setup: 'Cloud GPU, 48 GB',
-            'Price (USD)': 'From $0.33/hour',
+            'Price (USD)': 'From $0.69/hour',
             'Speed (tok/s)': 'Not compared',
             'Main catch': 'Not local',
           },
@@ -213,8 +213,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Occasional Use: Rent a 48 GB Cloud GPU',
         content: [
-          '<strong>On 28 November 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod\'s pricing page</a> listed the 48 GB RTX A6000 at $0.33 an hour on Community Cloud and $0.69 on Secure Cloud, and the 48 GB A40 at $0.35 and $0.59.</strong> Availability varies and storage can cost extra. Hosted APIs that serve Llama 3.3 70B per token are another option. Neither is local: your data is processed on someone else\'s hardware.',
-          'At $0.33 an hour, $570 equals about 1,700 rental hours, $2,199.99 about 6,700 hours and $3,000–3,450 about 9,100–10,500 hours. At two hours a day, that is roughly 2.4 years, 9 years and 12–14 years. This only divides purchase price by rental rate. It ignores electricity, the PC around card-only prices, storage fees, resale value, price changes and speed differences between the GPUs.',
+          '<strong><a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod\'s pricing page</a>, read on 23 December 2026, lists the 48 GB RTX A6000 at $0.69 an hour on Secure Cloud and the 48 GB L40S at $1.09.</strong> Availability varies and storage can cost extra. Hosted APIs that serve Llama 3.3 70B per token are another option. Neither is local: your data is processed on someone else\'s hardware.',
+          'At $0.69 an hour, $570 equals about 830 rental hours, $2,199.99 about 3,200 hours and $3,000–3,450 about 4,350–5,000 hours. At two hours a day, that is roughly 1.1 years, 4.4 years and 6–7 years. This only divides purchase price by rental rate. It ignores electricity, the PC around card-only prices, storage fees, resale value, price changes and speed differences between the GPUs.',
           'To try 70B models before buying hardware, <a href="/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">compare providers to rent a GPU for 70B models</a>, or read the <a href="/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai review</a> and the <a href="/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.ai marketplace review</a>.',
         ],
         affiliateLinks: [
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What is the cheapest way to run a 70B model without buying hardware?',
-            a: 'Rent a GPU or use an API. On 28 November 2026, Runpod listed 48 GB GPUs from $0.33 an hour (RTX A6000, Community Cloud). APIs that charge per token are the other route, and this page does not compare their prices. Neither is local, and prices change.',
+            a: 'Rent a GPU or use an API. Runpod\'s pricing page, read on 23 December 2026, lists 48 GB GPUs from $0.69 an hour (RTX A6000, Secure Cloud). APIs that charge per token are the other route, and this page does not compare their prices. Neither is local, and prices change.',
           },
           {
             q: 'Can the new Mac mini run a 70B model?',
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: 'Cheapest Ways to Run a 70B Model Locally in 2026',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'en',
     },
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-de.webp',
     type: 'comparison',
     title: 'Günstigste Wege, 2026 ein 70B-Modell lokal zu betreiben',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B Q4 lokal: die günstigsten Optionen 2026',
     metaDescription: '70B Q4: zwei gebrauchte Tesla P40 ca. 570 $ (langsam), ein 64-GB-Mini-PC 2.199,99 $, zwei gebrauchte RTX 3090 3.000–3.450 $ (schneller).',
     educationalLevel: 'Intermediate',
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>Der günstigste Weg, ein 70B-Q4-Modell lokal zu betreiben, hängt davon ab, wie schnell es sein soll und welche Hardware Sie schon haben. Unter den hier bepreisten Wegen kommen Sie mit zwei gebrauchten Tesla P40 am günstigsten an 48 GB GPU-Speicher: rund 570 $ für die Karten – allerdings sind sie langsam und alt. Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 $: Das ist der schnellere Aufbau, nicht der billige.</strong> Ein kompletter Mini-PC mit 64 GB, der GMKtec EVO-X2, war für 2.199,99 $ gelistet. Hat Ihr PC bereits 64 GB RAM, brauchen Sie für den CPU-Betrieb keine neue Hardware – bei grob 1–2 Tok/s (Schätzung). Bei gelegentlicher Nutzung lohnt der Blick auf eine gemietete 48-GB-Cloud-GPU, gelistet ab 0,33 $ pro Stunde.',
+    leadAnswerBlock: '<strong>Der günstigste Weg, ein 70B-Q4-Modell lokal zu betreiben, hängt davon ab, wie schnell es sein soll und welche Hardware Sie schon haben. Unter den hier bepreisten Wegen kommen Sie mit zwei gebrauchten Tesla P40 am günstigsten an 48 GB GPU-Speicher: rund 570 $ für die Karten – allerdings sind sie langsam und alt. Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 $: Das ist der schnellere Aufbau, nicht der billige.</strong> Ein kompletter Mini-PC mit 64 GB, der GMKtec EVO-X2, war für 2.199,99 $ gelistet. Hat Ihr PC bereits 64 GB RAM, brauchen Sie für den CPU-Betrieb keine neue Hardware – bei grob 1–2 Tok/s (Schätzung). Bei gelegentlicher Nutzung lohnt der Blick auf eine gemietete 48-GB-Cloud-GPU, gelistet ab 0,69 $ pro Stunde.',
     toc: [
       { label: '70B-Optionen: Preis und Tempo', anchor: '#comparison' },
       { label: 'Preiswerte 48 GB: 2× Tesla P40', anchor: '#budget-cards' },
@@ -339,13 +339,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Was ist der günstigste Weg, ein 70B-Modell lokal zu betreiben?',
-        answer: 'Das hängt vom gewünschten Tempo und der vorhandenen Hardware ab. Zwei gebrauchte Tesla P40 (ca. 570 $, nur Karten) waren der günstigste hier bepreiste Weg zu 48 GB GPU-Speicher, sind aber langsam. Ein 64-GB-Mini-PC für 2.199,99 $ ist ein komplettes Neugerät. Für zwei gebrauchte RTX 3090 (3.000–3.450 $, nur Karten) sind deutlich höhere Geschwindigkeiten veröffentlicht, sie kosten aber weit mehr als zwei P40.',
+        answer: 'Das hängt vom gewünschten Tempo und der vorhandenen Hardware ab. Zwei gebrauchte Tesla P40 (ca. 570 $, nur Karten) waren der günstigste hier bepreiste Weg zu 48 GB GPU-Speicher, sind aber langsam. Ein 64-GB-Mini-PC für 2.199,99 $ ist ein komplettes Neugerät. Für zwei gebrauchte RTX 3090 (3.000–3.450 $, nur Karten) sind deutlich höhere Geschwindigkeiten veröffentlicht, sie kosten aber weit mehr als zwei P40. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         bullets: [
           'PC mit 64 GB RAM vorhanden: auf der CPU betreiben, keine neue Hardware, ca. 1–2 Tok/s (Schätzung)',
           'Günstigste hier bepreiste 48 GB GPU-Speicher: 2× gebrauchte Tesla P40, 500–640 $ für die Karten',
           'Komplettes Neugerät mit 64 GB: GMKtec EVO-X2 für 2.199,99 $; für diese Chipfamilie werden ca. 4–6 Tok/s zitiert',
           'Schnellerer Aufbau: 2× gebrauchte RTX 3090, 3.000–3.450 $ für die Karten, 19,5–31,9 Tok/s in einem Drittanbieter-Test',
-          'Gelegentliche Nutzung: 48-GB-Cloud-GPU ab 0,33 $ pro Stunde mieten (Runpod, 28. November 2026)',
+          'Gelegentliche Nutzung: 48-GB-Cloud-GPU ab 0,69 $ pro Stunde mieten (Runpod, gelesen am 23. Dezember 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -369,7 +369,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Komplettes Neugerät: GMKtec EVO-X2 mit 64 GB für 2.199,99 $; für 70B auf dieser Chipfamilie werden ca. 4–6 Tok/s zitiert',
           '2× gebrauchte RTX 3090: 3.000–3.450 $ für die Karten, 19,5–31,9 Tok/s in einem Drittanbieter-Test; schneller, nicht am günstigsten',
           'Schon 64 GB RAM vorhanden? Der reine CPU-Betrieb erfordert keinen Kauf, ca. 1–2 Tok/s (Schätzung)',
-          'Gelegentliche Nutzung: 48-GB-Cloud-GPUs waren ab 0,33 $ pro Stunde gelistet',
+          'Gelegentliche Nutzung: 48-GB-Cloud-GPUs waren ab 0,69 $ pro Stunde gelistet',
         ],
       },
       comparison: {
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             Setup: 'Cloud-GPU, 48 GB',
-            'Preis (USD)': 'Ab 0,33 $/Stunde',
+            'Preis (USD)': 'Ab 0,69 $/Stunde',
             'Tempo (Tok/s)': 'Nicht verglichen',
             Haupthaken: 'Nicht lokal',
           },
@@ -514,8 +514,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Gelegentliche Nutzung: eine 48-GB-Cloud-GPU mieten',
         content: [
-          '<strong>Am 28. November 2026 listete <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">die Preisseite von Runpod</a> die RTX A6000 mit 48 GB für 0,33 $ pro Stunde in der Community Cloud und 0,69 $ in der Secure Cloud, die A40 mit 48 GB für 0,35 $ und 0,59 $.</strong> Die Verfügbarkeit schwankt, Speicherplatz kann extra kosten. Gehostete APIs, die Llama 3.3 70B pro Token abrechnen, sind eine weitere Möglichkeit. Beides ist nicht lokal: Ihre Daten werden auf fremder Hardware verarbeitet.',
-          'Bei 0,33 $ pro Stunde entsprechen 570 $ etwa 1.700 Mietstunden, 2.199,99 $ etwa 6.700 Stunden und 3.000–3.450 $ etwa 9.100–10.500 Stunden. Bei zwei Stunden täglich sind das grob 2,4 Jahre, 9 Jahre und 12–14 Jahre. Hier wird nur der Kaufpreis durch den Mietpreis geteilt. Strom, der PC rund um die reinen Kartenpreise, Speichergebühren, Wiederverkaufswert, Preisänderungen und Tempounterschiede der GPUs bleiben unberücksichtigt.',
+          '<strong><a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Die Preisseite von Runpod</a>, gelesen am 23. Dezember 2026, listet die RTX A6000 mit 48 GB für 0,69 $ pro Stunde in der Secure Cloud und die L40S mit 48 GB für 1,09 $.</strong> Die Verfügbarkeit schwankt, Speicherplatz kann extra kosten. Gehostete APIs, die Llama 3.3 70B pro Token abrechnen, sind eine weitere Möglichkeit. Beides ist nicht lokal: Ihre Daten werden auf fremder Hardware verarbeitet.',
+          'Bei 0,69 $ pro Stunde entsprechen 570 $ etwa 830 Mietstunden, 2.199,99 $ etwa 3.200 Stunden und 3.000–3.450 $ etwa 4.350–5.000 Stunden. Bei zwei Stunden täglich sind das grob 1,1 Jahre, 4,4 Jahre und 6–7 Jahre. Hier wird nur der Kaufpreis durch den Mietpreis geteilt. Strom, der PC rund um die reinen Kartenpreise, Speichergebühren, Wiederverkaufswert, Preisänderungen und Tempounterschiede der GPUs bleiben unberücksichtigt.',
           'Um 70B-Modelle vor dem Hardwarekauf auszuprobieren, <a href="/de/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">vergleichen Sie Anbieter, um eine GPU für 70B-Modelle zu mieten</a>, oder lesen Sie den <a href="/de/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai-Test</a> und den <a href="/de/power-local-llm/clore-ai-review" class="text-primary hover:underline">Test des Clore.ai-Marktplatzes</a>.',
         ],
         affiliateLinks: [
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist der günstigste Weg, ein 70B-Modell ohne Hardwarekauf zu betreiben?',
-            a: 'Eine GPU mieten oder eine API nutzen. Am 28. November 2026 listete Runpod 48-GB-GPUs ab 0,33 $ pro Stunde (RTX A6000, Community Cloud). APIs mit Abrechnung pro Token sind der andere Weg; ihre Preise vergleicht diese Seite nicht. Beides ist nicht lokal, und Preise ändern sich.',
+            a: 'Eine GPU mieten oder eine API nutzen. Die Preisseite von Runpod, gelesen am 23. Dezember 2026, listet 48-GB-GPUs ab 0,69 $ pro Stunde (RTX A6000, Secure Cloud). APIs mit Abrechnung pro Token sind der andere Weg; ihre Preise vergleicht diese Seite nicht. Beides ist nicht lokal, und Preise ändern sich.',
           },
           {
             q: 'Kann der neue Mac mini ein 70B-Modell betreiben?',
@@ -603,7 +603,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: 'Günstigste Wege, 2026 ein 70B-Modell lokal zu betreiben',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/de/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'de',
     },
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-fr.webp',
     type: 'comparison',
     title: 'Les options les moins chères pour un modèle 70B en local en 2026',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B Q4 en local : les options les moins chères 2026',
     metaDescription: '70B Q4 : deux Tesla P40 d\'occasion env. 570 $ (lent), un mini PC 64 Go à 2 199,99 $, deux RTX 3090 d\'occasion 3 000–3 450 $ (plus rapide).',
     educationalLevel: 'Intermediate',
@@ -624,7 +624,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>La façon la moins chère de faire tourner un modèle 70B Q4 en local dépend de la vitesse voulue et du matériel que vous possédez déjà. Parmi les solutions chiffrées ici, deux Tesla P40 d\'occasion offrent les 48 Go de mémoire GPU les moins chers, environ 570 $ pour les cartes, mais elles sont lentes et anciennes. Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes : c\'est le montage rapide, pas le montage économique.</strong> Un mini PC complet de 64 Go, le GMKtec EVO-X2, était affiché à 2 199,99 $. Si votre PC dispose déjà de 64 Go de RAM, l\'exécution sur CPU ne demande aucun achat, à environ 1–2 tok/s (estimation). Pour un usage occasionnel, envisagez de louer un GPU cloud de 48 Go, affiché à partir de 0,33 $ de l\'heure.',
+    leadAnswerBlock: '<strong>La façon la moins chère de faire tourner un modèle 70B Q4 en local dépend de la vitesse voulue et du matériel que vous possédez déjà. Parmi les solutions chiffrées ici, deux Tesla P40 d\'occasion offrent les 48 Go de mémoire GPU les moins chers, environ 570 $ pour les cartes, mais elles sont lentes et anciennes. Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes : c\'est le montage rapide, pas le montage économique.</strong> Un mini PC complet de 64 Go, le GMKtec EVO-X2, était affiché à 2 199,99 $. Si votre PC dispose déjà de 64 Go de RAM, l\'exécution sur CPU ne demande aucun achat, à environ 1–2 tok/s (estimation). Pour un usage occasionnel, envisagez de louer un GPU cloud de 48 Go, affiché à partir de 0,69 $ de l\'heure.',
     toc: [
       { label: 'Options 70B : prix et vitesse', anchor: '#comparison' },
       { label: '48 Go à petit prix : 2× P40', anchor: '#budget-cards' },
@@ -640,13 +640,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Quelle est la façon la moins chère de faire tourner un modèle 70B en local ?',
-        answer: 'Cela dépend de la vitesse et du matériel déjà disponible. Deux Tesla P40 d\'occasion (env. 570 $, cartes seules) étaient la solution 48 Go sur GPU la moins chère chiffrée ici, mais elles sont lentes. Un mini PC 64 Go à 2 199,99 $ est une machine neuve complète. Deux RTX 3090 d\'occasion (3 000–3 450 $, cartes seules) affichent des vitesses publiées bien plus élevées, mais coûtent beaucoup plus cher que deux P40.',
+        answer: 'Cela dépend de la vitesse et du matériel déjà disponible. Deux Tesla P40 d\'occasion (env. 570 $, cartes seules) étaient la solution 48 Go sur GPU la moins chère chiffrée ici, mais elles sont lentes. Un mini PC 64 Go à 2 199,99 $ est une machine neuve complète. Deux RTX 3090 d\'occasion (3 000–3 450 $, cartes seules) affichent des vitesses publiées bien plus élevées, mais coûtent beaucoup plus cher que deux P40. Prix en dollars US ; les prix en France peuvent varier.',
         bullets: [
           'PC avec 64 Go de RAM déjà là : exécution sur CPU, aucun achat, env. 1–2 tok/s (estimation)',
           '48 Go de mémoire GPU les moins chers chiffrés ici : 2× Tesla P40 d\'occasion, 500–640 $ pour les cartes',
           'Machine neuve complète de 64 Go : GMKtec EVO-X2 à 2 199,99 $ ; env. 4–6 tok/s sont cités pour cette famille de puces',
           'Montage plus rapide : 2× RTX 3090 d\'occasion, 3 000–3 450 $ pour les cartes, 19.5–31.9 tok/s dans un test tiers',
-          'Usage occasionnel : louer un GPU cloud 48 Go à partir de 0,33 $ de l\'heure (Runpod, 28 novembre 2026)',
+          'Usage occasionnel : louer un GPU cloud 48 Go à partir de 0,69 $ de l\'heure (Runpod, lu le 23 décembre 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -670,7 +670,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Machine neuve complète : GMKtec EVO-X2 64 Go à 2 199,99 $ ; env. 4–6 tok/s sont cités pour un 70B sur cette famille de puces',
           '2× RTX 3090 d\'occasion : 3 000–3 450 $ pour les cartes, 19.5–31.9 tok/s dans un test tiers ; plus rapide, pas la moins chère',
           'Déjà 64 Go de RAM ? Le mode CPU ne demande aucun achat, env. 1–2 tok/s (estimation)',
-          'Usage occasionnel : des GPU cloud de 48 Go étaient affichés à partir de 0,33 $ de l\'heure',
+          'Usage occasionnel : des GPU cloud de 48 Go étaient affichés à partir de 0,69 $ de l\'heure',
         ],
       },
       comparison: {
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             Configuration: 'GPU cloud, 48 Go',
-            'Prix (USD)': 'Dès 0,33 $/heure',
+            'Prix (USD)': 'Dès 0,69 $/heure',
             'Vitesse (tok/s)': 'Non comparé',
             'Principal défaut': 'Pas en local',
           },
@@ -815,8 +815,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Usage occasionnel : louer un GPU cloud de 48 Go',
         content: [
-          '<strong>Le 28 novembre 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">la page tarifaire de Runpod</a> affichait la RTX A6000 48 Go à 0,33 $ de l\'heure en Community Cloud et 0,69 $ en Secure Cloud, et l\'A40 48 Go à 0,35 $ et 0,59 $.</strong> La disponibilité varie et le stockage peut être facturé en plus. Les API hébergées qui facturent Llama 3.3 70B au token sont une autre option. Aucune des deux n\'est locale : vos données sont traitées sur le matériel d\'un tiers.',
-          'À 0,33 $ de l\'heure, 570 $ équivalent à environ 1 700 heures de location, 2 199,99 $ à environ 6 700 heures et 3 000–3 450 $ à environ 9 100–10 500 heures. À raison de deux heures par jour, cela représente à peu près 2,4 ans, 9 ans et 12–14 ans. Ce calcul divise seulement le prix d\'achat par le tarif de location. Il ignore l\'électricité, le PC nécessaire aux prix « cartes seules », les frais de stockage, la revente, les variations de prix et les écarts de vitesse entre GPU.',
+          '<strong><a href="https://www.runpod.io/pricing" class="text-primary hover:underline">La page tarifaire de Runpod</a>, lue le 23 décembre 2026, affiche la RTX A6000 48 Go à 0,69 $ de l\'heure en Secure Cloud et la L40S 48 Go à 1,09 $.</strong> La disponibilité varie et le stockage peut être facturé en plus. Les API hébergées qui facturent Llama 3.3 70B au token sont une autre option. Aucune des deux n\'est locale : vos données sont traitées sur le matériel d\'un tiers.',
+          'À 0,69 $ de l\'heure, 570 $ équivalent à environ 830 heures de location, 2 199,99 $ à environ 3 200 heures et 3 000–3 450 $ à environ 4 350–5 000 heures. À raison de deux heures par jour, cela représente à peu près 1,1 an, 4,4 ans et 6–7 ans. Ce calcul divise seulement le prix d\'achat par le tarif de location. Il ignore l\'électricité, le PC nécessaire aux prix « cartes seules », les frais de stockage, la revente, les variations de prix et les écarts de vitesse entre GPU.',
           'Pour essayer des modèles 70B avant d\'acheter, <a href="/fr/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">comparez les fournisseurs pour louer un GPU adapté aux modèles 70B</a>, ou lisez l\'<a href="/fr/power-local-llm/vast-ai-review" class="text-primary hover:underline">avis sur Vast.ai</a> et l\'<a href="/fr/power-local-llm/clore-ai-review" class="text-primary hover:underline">avis sur la place de marché Clore.ai</a>.',
         ],
         affiliateLinks: [
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle est la façon la moins chère d\'utiliser un modèle 70B sans acheter de matériel ?',
-            a: 'Louer un GPU ou utiliser une API. Le 28 novembre 2026, Runpod affichait des GPU de 48 Go à partir de 0,33 $ de l\'heure (RTX A6000, Community Cloud). Les API facturées au token sont l\'autre voie ; cette page ne compare pas leurs prix. Aucune n\'est locale, et les prix changent.',
+            a: 'Louer un GPU ou utiliser une API. La page tarifaire de Runpod, lue le 23 décembre 2026, affiche des GPU de 48 Go à partir de 0,69 $ de l\'heure (RTX A6000, Secure Cloud). Les API facturées au token sont l\'autre voie ; cette page ne compare pas leurs prix. Aucune n\'est locale, et les prix changent.',
           },
           {
             q: 'Le nouveau Mac mini peut-il faire tourner un modèle 70B ?',
@@ -904,7 +904,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: 'Les options les moins chères pour un modèle 70B en local en 2026',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/fr/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'fr',
     },
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-ja.webp',
     type: 'comparison',
     title: '70Bモデルをローカルで安く動かす方法 2026年版',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B Q4をローカルで：安い選択肢 2026年版',
     metaDescription: '70B Q4の費用と速度。中古Tesla P40 2枚は約570ドル（低速）、64GBミニPCは2,199.99ドル、中古RTX 3090 2枚は3,000〜3,450ドル（高速）。',
     educationalLevel: 'Intermediate',
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>70B Q4モデルをローカルで最も安く動かす方法は、必要な速度と手持ちのハードウェアで変わります。このページで価格を確認した方法のうち、48GBのGPUメモリを最も安くそろえられるのは中古Tesla P40 2枚で、カード代は約570ドルです。ただし低速で旧世代です。中古RTX 3090 2枚はカードだけで3,000〜3,450ドルかかります。速い構成であって、安い構成ではありません。</strong> 64GBの完成品ミニPCであるGMKtec EVO-X2は2,199.99ドルで掲載されていました。お使いのPCにすでに64GBのRAMがあれば、CPU実行に追加の購入は不要です（約1〜2 tok/s、推定値）。たまに使う程度なら、1時間0.33ドルから掲載されている48GBクラウドGPUのレンタルを検討してください。',
+    leadAnswerBlock: '<strong>70B Q4モデルをローカルで最も安く動かす方法は、必要な速度と手持ちのハードウェアで変わります。このページで価格を確認した方法のうち、48GBのGPUメモリを最も安くそろえられるのは中古Tesla P40 2枚で、カード代は約570ドルです。ただし低速で旧世代です。中古RTX 3090 2枚はカードだけで3,000〜3,450ドルかかります。速い構成であって、安い構成ではありません。</strong> 64GBの完成品ミニPCであるGMKtec EVO-X2は2,199.99ドルで掲載されていました。お使いのPCにすでに64GBのRAMがあれば、CPU実行に追加の購入は不要です（約1〜2 tok/s、推定値）。たまに使う程度なら、1時間0.69ドルから掲載されている48GBクラウドGPUのレンタルを検討してください。',
     toc: [
       { label: '70Bの選択肢：価格と速度', anchor: '#comparison' },
       { label: '48GBを安く：中古P40 ×2', anchor: '#budget-cards' },
@@ -941,13 +941,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ja: {
         question: '70Bモデルをローカルで動かす最も安い方法は何ですか？',
-        answer: '必要な速度と手持ちの機材によります。中古Tesla P40 2枚（約570ドル、カードのみ）は、ここで価格を確認した中で最も安い48GBのGPU構成でしたが、低速です。2,199.99ドルの64GBミニPCは新品の完成品です。中古RTX 3090 2枚（3,000〜3,450ドル、カードのみ）は公表されている速度がはるかに高い一方、P40 2枚よりずっと高価です。',
+        answer: '必要な速度と手持ちの機材によります。中古Tesla P40 2枚（約570ドル、カードのみ）は、ここで価格を確認した中で最も安い48GBのGPU構成でしたが、低速です。2,199.99ドルの64GBミニPCは新品の完成品です。中古RTX 3090 2枚（3,000〜3,450ドル、カードのみ）は公表されている速度がはるかに高い一方、P40 2枚よりずっと高価です。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
         bullets: [
           '64GB RAMのPCを所有している場合：CPUで実行、追加購入なし、約1〜2 tok/s（推定）',
           'ここで確認した最安の48GB GPUメモリ：中古Tesla P40 ×2、カード代500〜640ドル',
           '新品の64GB完成機：GMKtec EVO-X2が2,199.99ドル。このチップ系列では約4〜6 tok/sという値が引用されています',
           'より速い構成：中古RTX 3090 ×2、カード代3,000〜3,450ドル、第三者テストで19.5〜31.9 tok/s',
-          'たまに使う場合：48GBクラウドGPUを1時間0.33ドルからレンタル（Runpod、2026年11月28日時点）',
+          'たまに使う場合：48GBクラウドGPUを1時間0.69ドルからレンタル（2026年12月23日に読み取ったRunpodの料金）',
         ],
         updatedDate: '2026-11',
       },
@@ -971,7 +971,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '新品の完成機：GMKtec EVO-X2 64GBが2,199.99ドル。このチップ系列の70Bでは約4〜6 tok/sという値が引用されています',
           '中古RTX 3090 ×2：カード代3,000〜3,450ドル、第三者テスト1件で19.5〜31.9 tok/s。速いが最安ではありません',
           '64GBのRAMがすでにあるなら、CPUのみの実行は追加購入なし。約1〜2 tok/s（推定）',
-          'たまに使う場合：48GBクラウドGPUは1時間0.33ドルから掲載されていました',
+          'たまに使う場合：48GBクラウドGPUは1時間0.69ドルから掲載されていました',
         ],
       },
       comparison: {
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             主な難点: '大型で消費電力が大きい2枚',
           },
           { 構成: 'Mac Studio M5 Max 64GB以上', '価格（USD）': '3,499ドル（40コアGPU）', '速度（tok/s）': '約9〜11（推定）', 主な難点: '基本モデルは36GB' },
-          { 構成: 'クラウドGPU 48GB', '価格（USD）': '1時間0.33ドルから', '速度（tok/s）': '比較なし', 主な難点: 'ローカルではない' },
+          { 構成: 'クラウドGPU 48GB', '価格（USD）': '1時間0.69ドルから', '速度（tok/s）': '比較なし', 主な難点: 'ローカルではない' },
         ],
       },
       budgetCards: {
@@ -1091,8 +1091,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'たまに使うなら：48GBクラウドGPUをレンタル',
         content: [
-          '<strong>2026年11月28日時点で、<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpodの料金ページ</a>では、48GBのRTX A6000がCommunity Cloudで1時間0.33ドル、Secure Cloudで0.69ドル、48GBのA40がそれぞれ0.35ドルと0.59ドルでした。</strong> 空き状況は変動し、ストレージ料金が別途かかる場合があります。Llama 3.3 70Bをトークン単位で提供するホスト型APIも選択肢です。どちらもローカルではなく、データは他社のハードウェアで処理されます。',
-          '1時間0.33ドルで換算すると、570ドルはレンタル約1,700時間分、2,199.99ドルは約6,700時間分、3,000〜3,450ドルは約9,100〜10,500時間分です。1日2時間なら、それぞれおよそ2.4年、9年、12〜14年になります。これは購入価格をレンタル料金で割っただけの計算です。電気代、「カードのみ」の価格に必要なPC、ストレージ料金、売却価格、価格変動、GPU間の速度差は考慮していません。',
+          '<strong>2026年12月23日に読み取った<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpodの料金ページ</a>では、48GBのRTX A6000がSecure Cloudで1時間0.69ドル、48GBのL40Sが1.09ドルと掲載されています。</strong> 空き状況は変動し、ストレージ料金が別途かかる場合があります。Llama 3.3 70Bをトークン単位で提供するホスト型APIも選択肢です。どちらもローカルではなく、データは他社のハードウェアで処理されます。',
+          '1時間0.69ドルで換算すると、570ドルはレンタル約830時間分、2,199.99ドルは約3,200時間分、3,000〜3,450ドルは約4,350〜5,000時間分です。1日2時間なら、それぞれおよそ1.1年、4.4年、6〜7年になります。これは購入価格をレンタル料金で割っただけの計算です。電気代、「カードのみ」の価格に必要なPC、ストレージ料金、売却価格、価格変動、GPU間の速度差は考慮していません。',
           'ハードウェアを買う前に70Bモデルを試すには、<a href="/ja/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">70Bモデル向けGPUレンタル事業者の比較</a>、<a href="/ja/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.aiレビュー</a>、<a href="/ja/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.aiマーケットプレイスのレビュー</a>をご覧ください。',
         ],
         affiliateLinks: [
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ハードウェアを買わずに70Bモデルを最も安く使うには？',
-            a: 'GPUをレンタルするか、APIを使います。2026年11月28日時点で、Runpodは48GB GPUを1時間0.33ドルから掲載していました（RTX A6000、Community Cloud）。トークン課金のAPIという方法もありますが、このページでは料金を比較していません。どちらもローカルではなく、料金は変動します。',
+            a: 'GPUをレンタルするか、APIを使います。2026年12月23日に読み取ったRunpodの料金ページは、48GB GPUを1時間0.69ドルから掲載しています（RTX A6000、Secure Cloud）。トークン課金のAPIという方法もありますが、このページでは料金を比較していません。どちらもローカルではなく、料金は変動します。',
           },
           {
             q: '新しいMac miniで70Bモデルは動きますか？',
@@ -1180,7 +1180,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: '70Bモデルをローカルで安く動かす方法 2026年版',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ja/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'ja',
     },
@@ -1193,7 +1193,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-es.webp',
     type: 'comparison',
     title: 'Las formas más baratas de ejecutar un modelo 70B en local en 2026',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B Q4 en local: las opciones más baratas 2026',
     metaDescription: '70B Q4: dos Tesla P40 usadas unos 570 $ (lento), un mini PC de 64 GB por 2.199,99 $, dos RTX 3090 usadas 3.000–3.450 $ (más rápido).',
     educationalLevel: 'Intermediate',
@@ -1201,7 +1201,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>La forma más barata de ejecutar un modelo 70B Q4 en local depende de la velocidad que necesites y del hardware que ya tengas. Entre las vías con precio en esta página, la forma más barata de conseguir 48 GB de memoria de GPU son dos Tesla P40 de segunda mano, unos 570 $ por las tarjetas, pero son lentas y antiguas. Dos RTX 3090 de segunda mano cuestan 3.000–3.450 $ solo en tarjetas: son el montaje rápido, no el barato.</strong> Un mini PC completo de 64 GB, el GMKtec EVO-X2, figuraba a 2.199,99 $. Si tu PC ya tiene 64 GB de RAM, usar la CPU no requiere comprar nada, a unos 1–2 tok/s (estimación). Para un uso ocasional, valora alquilar una GPU en la nube de 48 GB, listada desde 0,33 $ por hora.',
+    leadAnswerBlock: '<strong>La forma más barata de ejecutar un modelo 70B Q4 en local depende de la velocidad que necesites y del hardware que ya tengas. Entre las vías con precio en esta página, la forma más barata de conseguir 48 GB de memoria de GPU son dos Tesla P40 de segunda mano, unos 570 $ por las tarjetas, pero son lentas y antiguas. Dos RTX 3090 de segunda mano cuestan 3.000–3.450 $ solo en tarjetas: son el montaje rápido, no el barato.</strong> Un mini PC completo de 64 GB, el GMKtec EVO-X2, figuraba a 2.199,99 $. Si tu PC ya tiene 64 GB de RAM, usar la CPU no requiere comprar nada, a unos 1–2 tok/s (estimación). Para un uso ocasional, valora alquilar una GPU en la nube de 48 GB, listada desde 0,69 $ por hora.',
     toc: [
       { label: 'Opciones 70B: precio y velocidad', anchor: '#comparison' },
       { label: '48 GB económicos: 2× P40', anchor: '#budget-cards' },
@@ -1217,13 +1217,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la forma más barata de ejecutar un modelo 70B en local?',
-        answer: 'Depende de la velocidad y de lo que ya tengas. Dos Tesla P40 usadas (unos 570 $, solo tarjetas) fueron la vía de 48 GB en GPU más barata de las tasadas aquí, pero son lentas. Un mini PC de 64 GB por 2.199,99 $ es un equipo nuevo completo. Dos RTX 3090 usadas (3.000–3.450 $, solo tarjetas) tienen velocidades publicadas mucho más altas, pero cuestan bastante más que dos P40.',
+        answer: 'Depende de la velocidad y de lo que ya tengas. Dos Tesla P40 usadas (unos 570 $, solo tarjetas) fueron la vía de 48 GB en GPU más barata de las tasadas aquí, pero son lentas. Un mini PC de 64 GB por 2.199,99 $ es un equipo nuevo completo. Dos RTX 3090 usadas (3.000–3.450 $, solo tarjetas) tienen velocidades publicadas mucho más altas, pero cuestan bastante más que dos P40. Los precios en tu país pueden variar según impuestos locales.',
         bullets: [
           'Ya tienes un PC con 64 GB de RAM: úsalo con la CPU, sin comprar nada, unos 1–2 tok/s (estimación)',
           'Los 48 GB de memoria de GPU más baratos tasados aquí: 2× Tesla P40 usadas, 500–640 $ por las tarjetas',
           'Equipo nuevo completo de 64 GB: GMKtec EVO-X2 por 2.199,99 $; para esta familia de chips se citan unos 4–6 tok/s',
           'Montaje más rápido: 2× RTX 3090 usadas, 3.000–3.450 $ por las tarjetas, 19.5–31.9 tok/s en una prueba de terceros',
-          'Uso ocasional: alquila una GPU en la nube de 48 GB desde 0,33 $ por hora (Runpod, 28 de noviembre de 2026)',
+          'Uso ocasional: alquila una GPU en la nube de 48 GB desde 0,69 $ por hora (Runpod, leído el 23 de diciembre de 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Equipo nuevo completo: GMKtec EVO-X2 de 64 GB por 2.199,99 $; para un 70B en esta familia de chips se citan unos 4–6 tok/s',
           '2× RTX 3090 usadas: 3.000–3.450 $ por las tarjetas, 19.5–31.9 tok/s en una prueba de terceros; más rápidas, no las más baratas',
           '¿Ya tienes 64 GB de RAM? Solo con CPU no hay que comprar nada, unos 1–2 tok/s (estimación)',
-          'Uso ocasional: había GPU en la nube de 48 GB listadas desde 0,33 $ por hora',
+          'Uso ocasional: había GPU en la nube de 48 GB listadas desde 0,69 $ por hora',
         ],
       },
       comparison: {
@@ -1306,7 +1306,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             Configuración: 'GPU en la nube, 48 GB',
-            'Precio (USD)': 'Desde 0,33 $/hora',
+            'Precio (USD)': 'Desde 0,69 $/hora',
             'Velocidad (tok/s)': 'No comparada',
             'Principal pega': 'No es local',
           },
@@ -1392,8 +1392,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Uso ocasional: alquila una GPU en la nube de 48 GB',
         content: [
-          '<strong>El 28 de noviembre de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">la página de precios de Runpod</a> listaba la RTX A6000 de 48 GB a 0,33 $ por hora en Community Cloud y 0,69 $ en Secure Cloud, y la A40 de 48 GB a 0,35 $ y 0,59 $.</strong> La disponibilidad varía y el almacenamiento puede cobrarse aparte. Las API alojadas que sirven Llama 3.3 70B con precio por token son otra opción. Ninguna es local: tus datos se procesan en hardware ajeno.',
-          'A 0,33 $ por hora, 570 $ equivalen a unas 1.700 horas de alquiler, 2.199,99 $ a unas 6.700 horas y 3.000–3.450 $ a unas 9.100–10.500 horas. Con dos horas al día, son aproximadamente 2,4 años, 9 años y 12–14 años. Solo se divide el precio de compra entre la tarifa de alquiler. No incluye la electricidad, el PC que exigen los precios de solo tarjetas, el almacenamiento, el valor de reventa, los cambios de precio ni las diferencias de velocidad entre GPU.',
+          '<strong><a href="https://www.runpod.io/pricing" class="text-primary hover:underline">La página de precios de Runpod</a>, leída el 23 de diciembre de 2026, lista la RTX A6000 de 48 GB a 0,69 $ por hora en Secure Cloud y la L40S de 48 GB a 1,09 $.</strong> La disponibilidad varía y el almacenamiento puede cobrarse aparte. Las API alojadas que sirven Llama 3.3 70B con precio por token son otra opción. Ninguna es local: tus datos se procesan en hardware ajeno.',
+          'A 0,69 $ por hora, 570 $ equivalen a unas 830 horas de alquiler, 2.199,99 $ a unas 3.200 horas y 3.000–3.450 $ a unas 4.350–5.000 horas. Con dos horas al día, son aproximadamente 1,1 años, 4,4 años y 6–7 años. Solo se divide el precio de compra entre la tarifa de alquiler. No incluye la electricidad, el PC que exigen los precios de solo tarjetas, el almacenamiento, el valor de reventa, los cambios de precio ni las diferencias de velocidad entre GPU.',
           'Para probar modelos 70B antes de comprar hardware, <a href="/es/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">compara proveedores para alquilar una GPU para modelos 70B</a> o lee la <a href="/es/power-local-llm/vast-ai-review" class="text-primary hover:underline">reseña de Vast.ai</a> y la <a href="/es/power-local-llm/clore-ai-review" class="text-primary hover:underline">reseña del mercado Clore.ai</a>.',
         ],
         affiliateLinks: [
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuál es la forma más barata de usar un modelo 70B sin comprar hardware?',
-            a: 'Alquilar una GPU o usar una API. El 28 de noviembre de 2026, Runpod listaba GPU de 48 GB desde 0,33 $ por hora (RTX A6000, Community Cloud). Las API con precio por token son la otra vía; esta página no compara sus precios. Ninguna es local y los precios cambian.',
+            a: 'Alquilar una GPU o usar una API. La página de precios de Runpod, leída el 23 de diciembre de 2026, lista GPU de 48 GB desde 0,69 $ por hora (RTX A6000, Secure Cloud). Las API con precio por token son la otra vía; esta página no compara sus precios. Ninguna es local y los precios cambian.',
           },
           {
             q: '¿Puede el nuevo Mac mini ejecutar un modelo 70B?',
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: 'Las formas más baratas de ejecutar un modelo 70B en local en 2026',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/es/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'es',
     },
@@ -1494,7 +1494,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-zh.webp',
     type: 'comparison',
     title: '2026年本地运行70B模型的省钱方案',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '本地运行70B Q4：2026年省钱方案',
     metaDescription: '70B Q4成本与速度：两张二手Tesla P40约570美元（慢），64GB迷你主机2,199.99美元，两张二手RTX 3090需3,000–3,450美元（更快）。',
     educationalLevel: 'Intermediate',
@@ -1502,7 +1502,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>本地运行70B Q4模型哪种方式最便宜，取决于您需要的速度和已有的硬件。在本页核过价格的方案中，凑齐48GB显存最便宜的是两张二手Tesla P40，显卡约570美元，但速度慢、型号老。两张二手RTX 3090仅显卡就要3,000–3,450美元：它是更快的方案，而不是省钱的方案。</strong> 64GB整机迷你主机GMKtec EVO-X2标价2,199.99美元。如果您的电脑已有64GB内存，用CPU运行无需添置硬件，速度约1–2 tok/s（估算）。偶尔使用的话，可以考虑租用标价每小时0.33美元起的48GB云GPU。',
+    leadAnswerBlock: '<strong>本地运行70B Q4模型哪种方式最便宜，取决于您需要的速度和已有的硬件。在本页核过价格的方案中，凑齐48GB显存最便宜的是两张二手Tesla P40，显卡约570美元，但速度慢、型号老。两张二手RTX 3090仅显卡就要3,000–3,450美元：它是更快的方案，而不是省钱的方案。</strong> 64GB整机迷你主机GMKtec EVO-X2标价2,199.99美元。如果您的电脑已有64GB内存，用CPU运行无需添置硬件，速度约1–2 tok/s（估算）。偶尔使用的话，可以考虑租用标价每小时0.69美元起的48GB云GPU。',
     toc: [
       { label: '70B方案：价格与速度', anchor: '#comparison' },
       { label: '低价48GB：2× 二手P40', anchor: '#budget-cards' },
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '本页核价中最便宜的48GB显存：2× 二手Tesla P40，显卡500–640美元',
           '全新64GB整机：GMKtec EVO-X2，2,199.99美元；该芯片系列被引用的速度约为4–6 tok/s',
           '更快的方案：2× 二手RTX 3090，显卡3,000–3,450美元，第三方测试中19.5–31.9 tok/s',
-          '偶尔使用：租用48GB云GPU，每小时0.33美元起（Runpod，2026年11月28日）',
+          '偶尔使用：租用48GB云GPU，每小时0.69美元起（Runpod，读取于2026年12月23日）',
         ],
         updatedDate: '2026-11',
       },
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '全新整机：GMKtec EVO-X2 64GB，2,199.99美元；该芯片系列运行70B被引用的速度约为4–6 tok/s',
           '2× 二手RTX 3090：显卡3,000–3,450美元，一项第三方测试中19.5–31.9 tok/s；更快，但并非最便宜',
           '已有64GB内存？纯CPU运行无需购买，约1–2 tok/s（估算）',
-          '偶尔使用：48GB云GPU标价每小时0.33美元起',
+          '偶尔使用：48GB云GPU标价每小时0.69美元起',
         ],
       },
       comparison: {
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 配置: 'Mac mini M5 Pro 64GB', '价格（美元）': '2,699美元（15核，512GB）', '速度（tok/s）': '约4–5（估算）', 主要缺点: '1,699美元基础款仅24GB' },
           { 配置: '2× 二手RTX 3090', '价格（美元）': '3,000–3,450美元，仅显卡', '速度（tok/s）': '19.5–31.9（第三方）', 主要缺点: '两张大型高功耗显卡' },
           { 配置: 'Mac Studio M5 Max 64GB以上', '价格（美元）': '3,499美元（40核GPU）', '速度（tok/s）': '约9–11（估算）', 主要缺点: '基础款为36GB' },
-          { 配置: '云GPU 48GB', '价格（美元）': '每小时0.33美元起', '速度（tok/s）': '未比较', 主要缺点: '并非本地运行' },
+          { 配置: '云GPU 48GB', '价格（美元）': '每小时0.69美元起', '速度（tok/s）': '未比较', 主要缺点: '并非本地运行' },
         ],
       },
       budgetCards: {
@@ -1648,8 +1648,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: '偶尔使用：租一块48GB云GPU',
         content: [
-          '<strong>2026年11月28日，<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod价格页</a>列出48GB的RTX A6000在Community Cloud每小时0.33美元、Secure Cloud 0.69美元，48GB的A40分别为0.35美元和0.59美元。</strong> 可用性会变化，存储可能另外收费。按token计费提供Llama 3.3 70B的托管API是另一种选择。两者都不是本地运行：您的数据在他人的硬件上处理。',
-          '按每小时0.33美元换算，570美元约合1,700小时租用，2,199.99美元约6,700小时，3,000–3,450美元约9,100–10,500小时。每天使用两小时，大约分别是2.4年、9年和12–14年。这只是用购买价除以租金，未计入电费、仅显卡价格所需的主机、存储费、转售价值、价格变动以及各GPU的速度差异。',
+          '<strong>2026年12月23日读取的<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod价格页</a>列出48GB的RTX A6000在Secure Cloud每小时0.69美元，48GB的L40S为1.09美元。</strong> 可用性会变化，存储可能另外收费。按token计费提供Llama 3.3 70B的托管API是另一种选择。两者都不是本地运行：您的数据在他人的硬件上处理。',
+          '按每小时0.69美元换算，570美元约合830小时租用，2,199.99美元约3,200小时，3,000–3,450美元约4,350–5,000小时。每天使用两小时，大约分别是1.1年、4.4年和6–7年。这只是用购买价除以租金，未计入电费、仅显卡价格所需的主机、存储费、转售价值、价格变动以及各GPU的速度差异。',
           '想在购买硬件前试用70B模型，可以<a href="/zh/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">比较可租用70B模型GPU的服务商</a>，或阅读<a href="/zh/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai评测</a>和<a href="/zh/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.ai市场评测</a>。',
         ],
         affiliateLinks: [
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '70B模型用Q4的质量够用吗？', a: 'Q4_K_M是常见起点。与更高精度相比损失多少取决于模型和任务，本站没有做过测量。请用您自己的提示词测试。' },
           {
             q: '不买硬件的话，运行70B模型最便宜的方式是什么？',
-            a: '租用GPU或使用API。2026年11月28日，Runpod列出的48GB GPU为每小时0.33美元起（RTX A6000，Community Cloud）。按token计费的API是另一条路，本页未比较其价格。两者都不是本地运行，价格也会变化。',
+            a: '租用GPU或使用API。2026年12月23日读取的Runpod价格页列出48GB GPU为每小时0.69美元起（RTX A6000，Secure Cloud）。按token计费的API是另一条路，本页未比较其价格。两者都不是本地运行，价格也会变化。',
           },
           {
             q: '新款Mac mini能运行70B模型吗？',
@@ -1731,7 +1731,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: '2026年本地运行70B模型的省钱方案',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/zh/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'zh',
     },
@@ -1744,7 +1744,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-pt.webp',
     type: 'comparison',
     title: 'As formas mais baratas de rodar um modelo 70B localmente em 2026',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B Q4 local: as opções mais baratas em 2026',
     metaDescription: '70B Q4: duas Tesla P40 usadas cerca de US$ 570 (lento), um mini PC de 64 GB por US$ 2.199,99, duas RTX 3090 usadas US$ 3.000–3.450 (mais rápido).',
     educationalLevel: 'Intermediate',
@@ -1752,7 +1752,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>A forma mais barata de rodar um modelo 70B Q4 localmente depende da velocidade que você precisa e do hardware que já tem. Entre os caminhos cotados nesta página, o jeito mais barato de conseguir 48 GB de memória de GPU são duas Tesla P40 usadas, cerca de US$ 570 pelas placas, mas elas são lentas e antigas. Duas RTX 3090 usadas custam US$ 3.000–3.450 só em placas: são a montagem rápida, não a barata.</strong> Um mini PC completo de 64 GB, o GMKtec EVO-X2, aparecia por US$ 2.199,99. Se o seu PC já tem 64 GB de RAM, rodar na CPU não exige comprar nada, a cerca de 1–2 tok/s (estimativa). Para uso ocasional, considere alugar uma GPU na nuvem de 48 GB, anunciada a partir de US$ 0,33 por hora. Os preços são em dólar; no Brasil podem variar bastante por causa de impostos de importação.',
+    leadAnswerBlock: '<strong>A forma mais barata de rodar um modelo 70B Q4 localmente depende da velocidade que você precisa e do hardware que já tem. Entre os caminhos cotados nesta página, o jeito mais barato de conseguir 48 GB de memória de GPU são duas Tesla P40 usadas, cerca de US$ 570 pelas placas, mas elas são lentas e antigas. Duas RTX 3090 usadas custam US$ 3.000–3.450 só em placas: são a montagem rápida, não a barata.</strong> Um mini PC completo de 64 GB, o GMKtec EVO-X2, aparecia por US$ 2.199,99. Se o seu PC já tem 64 GB de RAM, rodar na CPU não exige comprar nada, a cerca de 1–2 tok/s (estimativa). Para uso ocasional, considere alugar uma GPU na nuvem de 48 GB, anunciada a partir de US$ 0,69 por hora. Os preços são em dólar; no Brasil podem variar bastante por causa de impostos de importação.',
     toc: [
       { label: 'Opções 70B: preço e velocidade', anchor: '#comparison' },
       { label: '48 GB econômicos: 2× P40', anchor: '#budget-cards' },
@@ -1768,13 +1768,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual é a forma mais barata de rodar um modelo 70B localmente?',
-        answer: 'Depende da velocidade e do que você já tem. Duas Tesla P40 usadas (cerca de US$ 570, só as placas) foram o caminho de 48 GB em GPU mais barato cotado aqui, mas são lentas. Um mini PC de 64 GB por US$ 2.199,99 é uma máquina nova completa. Duas RTX 3090 usadas (US$ 3.000–3.450, só as placas) têm velocidades publicadas bem maiores, mas custam muito mais que duas P40.',
+        answer: 'Depende da velocidade e do que você já tem. Duas Tesla P40 usadas (cerca de US$ 570, só as placas) foram o caminho de 48 GB em GPU mais barato cotado aqui, mas são lentas. Um mini PC de 64 GB por US$ 2.199,99 é uma máquina nova completa. Duas RTX 3090 usadas (US$ 3.000–3.450, só as placas) têm velocidades publicadas bem maiores, mas custam muito mais que duas P40. Os preços no Brasil podem variar bastante devido a impostos de importação.',
         bullets: [
           'Já tem um PC com 64 GB de RAM: rode na CPU, sem comprar nada, cerca de 1–2 tok/s (estimativa)',
           'Os 48 GB de memória de GPU mais baratos cotados aqui: 2× Tesla P40 usadas, US$ 500–640 pelas placas',
           'Máquina nova completa de 64 GB: GMKtec EVO-X2 por US$ 2.199,99; para essa família de chips são citados cerca de 4–6 tok/s',
           'Montagem mais rápida: 2× RTX 3090 usadas, US$ 3.000–3.450 pelas placas, 19.5–31.9 tok/s em um teste de terceiros',
-          'Uso ocasional: alugue uma GPU na nuvem de 48 GB a partir de US$ 0,33 por hora (Runpod, 28 de novembro de 2026)',
+          'Uso ocasional: alugue uma GPU na nuvem de 48 GB a partir de US$ 0,69 por hora (Runpod, lido em 23 de dezembro de 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -1943,8 +1943,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'Uso ocasional: alugue uma GPU na nuvem de 48 GB',
         content: [
-          '<strong>Em 28 de novembro de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">a página de preços da Runpod</a> listava a RTX A6000 de 48 GB por US$ 0,33 por hora no Community Cloud e US$ 0,69 no Secure Cloud, e a A40 de 48 GB por US$ 0,35 e US$ 0,59.</strong> A disponibilidade varia, e o armazenamento pode ser cobrado à parte. APIs hospedadas que oferecem o Llama 3.3 70B com cobrança por token são outra opção. Nenhuma delas é local: seus dados são processados em hardware de terceiros.',
-          'A US$ 0,33 por hora, US$ 570 equivalem a cerca de 1.700 horas de aluguel, US$ 2.199,99 a cerca de 6.700 horas e US$ 3.000–3.450 a cerca de 9.100–10.500 horas. Com duas horas por dia, são aproximadamente 2,4 anos, 9 anos e 12–14 anos. A conta apenas divide o preço de compra pela tarifa de aluguel. Ela ignora energia, o PC exigido pelos preços só das placas, armazenamento, valor de revenda, mudanças de preço e diferenças de velocidade entre as GPUs.',
+          '<strong><a href="https://www.runpod.io/pricing" class="text-primary hover:underline">A página de preços da Runpod</a>, lida em 23 de dezembro de 2026, lista a RTX A6000 de 48 GB por US$ 0,69 por hora no Secure Cloud e a L40S de 48 GB por US$ 1,09.</strong> A disponibilidade varia, e o armazenamento pode ser cobrado à parte. APIs hospedadas que oferecem o Llama 3.3 70B com cobrança por token são outra opção. Nenhuma delas é local: seus dados são processados em hardware de terceiros.',
+          'A US$ 0,69 por hora, US$ 570 equivalem a cerca de 830 horas de aluguel, US$ 2.199,99 a cerca de 3.200 horas e US$ 3.000–3.450 a cerca de 4.350–5.000 horas. Com duas horas por dia, são aproximadamente 1,1 anos, 4,4 anos e 6–7 anos. A conta apenas divide o preço de compra pela tarifa de aluguel. Ela ignora energia, o PC exigido pelos preços só das placas, armazenamento, valor de revenda, mudanças de preço e diferenças de velocidade entre as GPUs.',
           'Para testar modelos 70B antes de comprar hardware, <a href="/pt/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">compare provedores para alugar uma GPU para modelos 70B</a> ou leia a <a href="/pt/power-local-llm/vast-ai-review" class="text-primary hover:underline">análise da Vast.ai</a> e a <a href="/pt/power-local-llm/clore-ai-review" class="text-primary hover:underline">análise do marketplace Clore.ai</a>.',
         ],
         affiliateLinks: [
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual é a forma mais barata de usar um modelo 70B sem comprar hardware?',
-            a: 'Alugar uma GPU ou usar uma API. Em 28 de novembro de 2026, a Runpod listava GPUs de 48 GB a partir de US$ 0,33 por hora (RTX A6000, Community Cloud). APIs com cobrança por token são o outro caminho; esta página não compara os preços delas. Nenhuma é local, e os preços mudam.',
+            a: 'Alugar uma GPU ou usar uma API. A página de preços da Runpod, lida em 23 de dezembro de 2026, lista GPUs de 48 GB a partir de US$ 0,69 por hora (RTX A6000, Secure Cloud). APIs com cobrança por token são o outro caminho; esta página não compara os preços delas. Nenhuma é local, e os preços mudam.',
           },
           {
             q: 'O novo Mac mini consegue rodar um modelo 70B?',
@@ -2032,7 +2032,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: 'As formas mais baratas de rodar um modelo 70B localmente em 2026',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/pt/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'pt-BR',
     },
@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-ar.webp',
     type: 'comparison',
     title: 'أرخص الطرق لتشغيل نموذج 70B محليًا في 2026',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: 'تشغيل 70B Q4 محليًا: أرخص الخيارات 2026',
     metaDescription: '70B Q4: بطاقتا Tesla P40 مستعملتان نحو 570 دولارًا (بطيء)، وحاسوب مصغّر 64 جيجابايت بـ2,199.99 دولارًا، وبطاقتا RTX 3090 بـ3,000–3,450 (أسرع).',
     educationalLevel: 'Intermediate',
@@ -2053,7 +2053,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>تتوقف أرخص طريقة لتشغيل نموذج 70B بصيغة Q4 محليًا على السرعة التي تحتاجها والعتاد الذي تملكه. من بين الطرق المسعّرة في هذه الصفحة، أرخص طريقة للحصول على 48 جيجابايت من ذاكرة GPU هي بطاقتا Tesla P40 مستعملتان، بنحو 570 دولارًا للبطاقتين، لكنهما بطيئتان وقديمتان. أما بطاقتا RTX 3090 المستعملتان فتكلّفان 3,000–3,450 دولارًا للبطاقتين وحدهما: إنه التجميع الأسرع لا الأرخص.</strong> وكان الحاسوب المصغّر الكامل GMKtec EVO-X2 بذاكرة 64 جيجابايت معروضًا بـ2,199.99 دولارًا. وإذا كان في حاسوبك 64 جيجابايت من RAM بالفعل، فلا يتطلب التشغيل على المعالج أي عتاد جديد، بسرعة تقارب 1–2 رمز/ثانية (تقدير). وللاستخدام المتقطع، فكّر في استئجار GPU سحابي بسعة 48 جيجابايت معروض ابتداءً من 0.33 دولار في الساعة.',
+    leadAnswerBlock: '<strong>تتوقف أرخص طريقة لتشغيل نموذج 70B بصيغة Q4 محليًا على السرعة التي تحتاجها والعتاد الذي تملكه. من بين الطرق المسعّرة في هذه الصفحة، أرخص طريقة للحصول على 48 جيجابايت من ذاكرة GPU هي بطاقتا Tesla P40 مستعملتان، بنحو 570 دولارًا للبطاقتين، لكنهما بطيئتان وقديمتان. أما بطاقتا RTX 3090 المستعملتان فتكلّفان 3,000–3,450 دولارًا للبطاقتين وحدهما: إنه التجميع الأسرع لا الأرخص.</strong> وكان الحاسوب المصغّر الكامل GMKtec EVO-X2 بذاكرة 64 جيجابايت معروضًا بـ2,199.99 دولارًا. وإذا كان في حاسوبك 64 جيجابايت من RAM بالفعل، فلا يتطلب التشغيل على المعالج أي عتاد جديد، بسرعة تقارب 1–2 رمز/ثانية (تقدير). وللاستخدام المتقطع، فكّر في استئجار GPU سحابي بسعة 48 جيجابايت معروض ابتداءً من 0.69 دولار في الساعة.',
     toc: [
       { label: 'خيارات 70B: السعر والسرعة', anchor: '#comparison' },
       { label: '48 جيجابايت اقتصادية: بطاقتا P40', anchor: '#budget-cards' },
@@ -2075,7 +2075,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'أرخص 48 جيجابايت من ذاكرة GPU سُعّرت هنا: بطاقتا Tesla P40 مستعملتان، 500–640 دولارًا للبطاقتين',
           'جهاز جديد كامل بذاكرة 64 جيجابايت: GMKtec EVO-X2 بسعر 2,199.99 دولارًا؛ ويُستشهد لهذه الفئة من الرقاقات بنحو 4–6 رمز/ثانية',
           'تجميع أسرع: بطاقتا RTX 3090 مستعملتان، 3,000–3,450 دولارًا للبطاقتين، و19.5–31.9 رمز/ثانية في اختبار طرف ثالث',
-          'للاستخدام المتقطع: استأجر GPU سحابيًا بسعة 48 جيجابايت ابتداءً من 0.33 دولار في الساعة (Runpod، 28 نوفمبر 2026)',
+          'للاستخدام المتقطع: استأجر GPU سحابيًا بسعة 48 جيجابايت ابتداءً من 0.69 دولار في الساعة (Runpod، قُرئ في 23 ديسمبر 2026)',
         ],
         updatedDate: '2026-11',
       },
@@ -2099,7 +2099,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'جهاز جديد كامل: GMKtec EVO-X2 بذاكرة 64 جيجابايت وسعر 2,199.99 دولارًا؛ ويُستشهد لنموذج 70B على هذه الفئة من الرقاقات بنحو 4–6 رمز/ثانية',
           'بطاقتا RTX 3090 مستعملتان: 3,000–3,450 دولارًا للبطاقتين، و19.5–31.9 رمز/ثانية في اختبار طرف ثالث واحد؛ أسرع لكنهما ليستا الأرخص',
           'لديك 64 جيجابايت من RAM؟ التشغيل على المعالج وحده لا يتطلب شراءً، بنحو 1–2 رمز/ثانية (تقدير)',
-          'للاستخدام المتقطع: كانت بطاقات سحابية بسعة 48 جيجابايت معروضة ابتداءً من 0.33 دولار في الساعة',
+          'للاستخدام المتقطع: كانت بطاقات سحابية بسعة 48 جيجابايت معروضة ابتداءً من 0.69 دولار في الساعة',
         ],
       },
       comparison: {
@@ -2158,7 +2158,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             الإعداد: 'GPU سحابي 48 جيجابايت',
-            'السعر (USD)': 'من 0.33$ في الساعة',
+            'السعر (USD)': 'من 0.69$ في الساعة',
             'السرعة (رمز/ثانية)': 'لم تُقارن',
             'العيب الأبرز': 'ليس محليًا',
           },
@@ -2244,8 +2244,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: 'للاستخدام المتقطع: استأجر GPU سحابيًا بسعة 48 جيجابايت',
         content: [
-          '<strong>في 28 نوفمبر 2026 أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">صفحة أسعار Runpod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر 0.33 دولار في الساعة على Community Cloud و0.69 على Secure Cloud، وبطاقة A40 بسعة 48 جيجابايت بسعر 0.35 و0.59 دولار.</strong> يتغير التوفر، وقد يُحتسب التخزين على حدة. وواجهات API المستضافة التي تقدم Llama 3.3 70B بسعر لكل رمز خيار آخر. وكلاهما ليس محليًا: إذ تُعالَج بياناتك على عتاد جهة أخرى.',
-          'بسعر 0.33 دولار في الساعة، تعادل 570 دولارًا نحو 1,700 ساعة استئجار، و2,199.99 دولارًا نحو 6,700 ساعة، و3,000–3,450 دولارًا نحو 9,100–10,500 ساعة. وبمعدل ساعتين يوميًا يعني ذلك تقريبًا 2.4 سنة و9 سنوات و12–14 سنة. هذا مجرد قسمة سعر الشراء على سعر الإيجار، ولا يشمل الكهرباء، والحاسوب اللازم للأسعار المقتصرة على البطاقات، ورسوم التخزين، وقيمة إعادة البيع، وتغيّر الأسعار، وفروق السرعة بين البطاقات.',
+          '<strong>أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">صفحة أسعار Runpod</a>، التي قُرئت في 23 ديسمبر 2026، بطاقة RTX A6000 بسعة 48 جيجابايت بسعر 0.69 دولار في الساعة على Secure Cloud وبطاقة L40S بسعة 48 جيجابايت بسعر 1.09 دولار.</strong> يتغير التوفر، وقد يُحتسب التخزين على حدة. وواجهات API المستضافة التي تقدم Llama 3.3 70B بسعر لكل رمز خيار آخر. وكلاهما ليس محليًا: إذ تُعالَج بياناتك على عتاد جهة أخرى.',
+          'بسعر 0.69 دولار في الساعة، تعادل 570 دولارًا نحو 830 ساعة استئجار، و2,199.99 دولارًا نحو 3,200 ساعة، و3,000–3,450 دولارًا نحو 4,350–5,000 ساعة. وبمعدل ساعتين يوميًا يعني ذلك تقريبًا 1.1 سنة و4.4 سنوات و6–7 سنوات. هذا مجرد قسمة سعر الشراء على سعر الإيجار، ولا يشمل الكهرباء، والحاسوب اللازم للأسعار المقتصرة على البطاقات، ورسوم التخزين، وقيمة إعادة البيع، وتغيّر الأسعار، وفروق السرعة بين البطاقات.',
           'لتجربة نماذج 70B قبل شراء العتاد، <a href="/ar/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">قارن مزودي استئجار GPU لنماذج 70B</a>، أو اقرأ <a href="/ar/power-local-llm/vast-ai-review" class="text-primary hover:underline">مراجعة Vast.ai</a> و<a href="/ar/power-local-llm/clore-ai-review" class="text-primary hover:underline">مراجعة سوق Clore.ai</a>.',
         ],
         affiliateLinks: [
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما أرخص طريقة لاستخدام نموذج 70B دون شراء عتاد؟',
-            a: 'استئجار GPU أو استخدام API. في 28 نوفمبر 2026 أدرجت Runpod بطاقات بسعة 48 جيجابايت ابتداءً من 0.33 دولار في الساعة (RTX A6000، Community Cloud). وواجهات API المحاسَبة لكل رمز هي الطريق الآخر، ولا تقارن هذه الصفحة أسعارها. وكلاهما ليس محليًا، والأسعار تتغير.',
+            a: 'استئجار GPU أو استخدام API. أدرجت صفحة أسعار Runpod، التي قُرئت في 23 ديسمبر 2026، بطاقات بسعة 48 جيجابايت ابتداءً من 0.69 دولار في الساعة (RTX A6000، Secure Cloud). وواجهات API المحاسَبة لكل رمز هي الطريق الآخر، ولا تقارن هذه الصفحة أسعارها. وكلاهما ليس محليًا، والأسعار تتغير.',
           },
           {
             q: 'هل يستطيع Mac mini الجديد تشغيل نموذج 70B؟',
@@ -2333,7 +2333,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: 'أرخص الطرق لتشغيل نموذج 70B محليًا في 2026',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ar/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'ar',
     },
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/cheapest-way-to-run-70b-model-locally-overview-hero-ko.webp',
     type: 'comparison',
     title: '2026년 70B 모델을 로컬에서 저렴하게 실행하는 방법',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B Q4 로컬 실행: 2026년 저렴한 선택지',
     metaDescription: '70B Q4 비용과 속도: 중고 Tesla P40 2장 약 570달러(느림), 64GB 미니 PC 2,199.99달러, 중고 RTX 3090 2장 3,000~3,450달러(더 빠름).',
     educationalLevel: 'Intermediate',
@@ -2354,7 +2354,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     publishDate: '2026-05-26',
     current_hardware_mentioned: ['Tesla P40', 'RTX 3090', 'Quadro RTX 8000', 'GMKtec EVO-X2', 'Mac mini', 'Mac Studio', 'MacBook Pro'],
     parentArticle: '/power-local-llm/best-workstation-build-local-ai-2026',
-    leadAnswerBlock: '<strong>70B Q4 모델을 로컬에서 가장 저렴하게 실행하는 방법은 필요한 속도와 이미 보유한 하드웨어에 따라 달라집니다. 이 페이지에서 가격을 확인한 방법 중 48GB GPU 메모리를 가장 싸게 마련하는 길은 중고 Tesla P40 2장으로, 카드 가격이 약 570달러입니다. 다만 느리고 오래된 카드입니다. 중고 RTX 3090 2장은 카드만 3,000~3,450달러가 듭니다. 더 빠른 구성이지 저렴한 구성은 아닙니다.</strong> 64GB 완제품 미니 PC인 GMKtec EVO-X2는 2,199.99달러에 등록되어 있었습니다. PC에 이미 64GB RAM이 있다면 CPU 실행에는 새 하드웨어가 필요 없으며, 속도는 약 1~2 tok/s(추정)입니다. 가끔 사용한다면 시간당 0.33달러부터 등록된 48GB 클라우드 GPU 대여를 고려해 보십시오.',
+    leadAnswerBlock: '<strong>70B Q4 모델을 로컬에서 가장 저렴하게 실행하는 방법은 필요한 속도와 이미 보유한 하드웨어에 따라 달라집니다. 이 페이지에서 가격을 확인한 방법 중 48GB GPU 메모리를 가장 싸게 마련하는 길은 중고 Tesla P40 2장으로, 카드 가격이 약 570달러입니다. 다만 느리고 오래된 카드입니다. 중고 RTX 3090 2장은 카드만 3,000~3,450달러가 듭니다. 더 빠른 구성이지 저렴한 구성은 아닙니다.</strong> 64GB 완제품 미니 PC인 GMKtec EVO-X2는 2,199.99달러에 등록되어 있었습니다. PC에 이미 64GB RAM이 있다면 CPU 실행에는 새 하드웨어가 필요 없으며, 속도는 약 1~2 tok/s(추정)입니다. 가끔 사용한다면 시간당 0.69달러부터 등록된 48GB 클라우드 GPU 대여를 고려해 보십시오.',
     toc: [
       { label: '70B 선택지: 가격과 속도', anchor: '#comparison' },
       { label: '저렴한 48GB: 중고 P40 2장', anchor: '#budget-cards' },
@@ -2370,13 +2370,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '70B 모델을 로컬에서 가장 저렴하게 실행하는 방법은 무엇입니까?',
-        answer: '필요한 속도와 이미 가진 장비에 따라 다릅니다. 중고 Tesla P40 2장(약 570달러, 카드만)은 여기서 가격을 확인한 방법 중 가장 저렴한 48GB GPU 구성이지만 느립니다. 2,199.99달러의 64GB 미니 PC는 새 완제품입니다. 중고 RTX 3090 2장(3,000~3,450달러, 카드만)은 공개된 속도가 훨씬 높지만 P40 2장보다 훨씬 비쌉니다.',
+        answer: '필요한 속도와 이미 가진 장비에 따라 다릅니다. 중고 Tesla P40 2장(약 570달러, 카드만)은 여기서 가격을 확인한 방법 중 가장 저렴한 48GB GPU 구성이지만 느립니다. 2,199.99달러의 64GB 미니 PC는 새 완제품입니다. 중고 RTX 3090 2장(3,000~3,450달러, 카드만)은 공개된 속도가 훨씬 높지만 P40 2장보다 훨씬 비쌉니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
         bullets: [
           '64GB RAM PC를 이미 보유: CPU로 실행, 추가 구매 없음, 약 1~2 tok/s(추정)',
           '여기서 확인한 가장 저렴한 48GB GPU 메모리: 중고 Tesla P40 2장, 카드 500~640달러',
           '새 64GB 완제품: GMKtec EVO-X2 2,199.99달러. 이 칩 계열에는 약 4~6 tok/s가 인용됩니다',
           '더 빠른 구성: 중고 RTX 3090 2장, 카드 3,000~3,450달러, 제3자 테스트에서 19.5~31.9 tok/s',
-          '가끔 사용: 48GB 클라우드 GPU를 시간당 0.33달러부터 대여(Runpod, 2026년 11월 28일)',
+          '가끔 사용: 48GB 클라우드 GPU를 시간당 0.69달러부터 대여(2026년 12월 23일에 읽은 Runpod 요금)',
         ],
         updatedDate: '2026-11',
       },
@@ -2400,7 +2400,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '새 완제품: GMKtec EVO-X2 64GB 2,199.99달러. 이 칩 계열의 70B에는 약 4~6 tok/s가 인용됩니다',
           '중고 RTX 3090 2장: 카드 3,000~3,450달러, 제3자 테스트 1건에서 19.5~31.9 tok/s. 더 빠르지만 가장 저렴하지는 않습니다',
           '64GB RAM이 이미 있습니까? CPU 전용 실행은 구매가 필요 없으며 약 1~2 tok/s(추정)입니다',
-          '가끔 사용: 48GB 클라우드 GPU가 시간당 0.33달러부터 등록되어 있었습니다',
+          '가끔 사용: 48GB 클라우드 GPU가 시간당 0.69달러부터 등록되어 있었습니다',
         ],
       },
       comparison: {
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '속도(tok/s)': '약 9~11(추정)',
             '주요 단점': '기본 모델은 36GB',
           },
-          { 구성: '클라우드 GPU 48GB', '가격(USD)': '시간당 0.33달러부터', '속도(tok/s)': '비교하지 않음', '주요 단점': '로컬이 아님' },
+          { 구성: '클라우드 GPU 48GB', '가격(USD)': '시간당 0.69달러부터', '속도(tok/s)': '비교하지 않음', '주요 단점': '로컬이 아님' },
         ],
       },
       budgetCards: {
@@ -2535,8 +2535,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'cloud',
         title: '가끔 사용한다면: 48GB 클라우드 GPU 대여',
         content: [
-          '<strong>2026년 11월 28일 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod 요금 페이지</a>에는 48GB RTX A6000이 Community Cloud 시간당 0.33달러, Secure Cloud 0.69달러로, 48GB A40이 각각 0.35달러와 0.59달러로 등록되어 있었습니다.</strong> 재고는 수시로 바뀌며 저장 공간은 별도 요금이 붙을 수 있습니다. Llama 3.3 70B를 토큰 단위로 제공하는 호스팅 API도 선택지입니다. 둘 다 로컬이 아니며, 데이터는 다른 업체의 하드웨어에서 처리됩니다.',
-          '시간당 0.33달러로 환산하면 570달러는 대여 약 1,700시간, 2,199.99달러는 약 6,700시간, 3,000~3,450달러는 약 9,100~10,500시간에 해당합니다. 하루 2시간이면 각각 약 2.4년, 9년, 12~14년입니다. 구매 가격을 대여 요금으로 나눈 계산일 뿐입니다. 전기료, 카드 전용 가격에 필요한 PC, 저장 요금, 재판매 가치, 가격 변동, GPU 간 속도 차이는 반영하지 않았습니다.',
+          '<strong>2026년 12월 23일에 읽은 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod 요금 페이지</a>에는 48GB RTX A6000이 Secure Cloud 시간당 0.69달러, 48GB L40S가 1.09달러로 등록되어 있습니다.</strong> 재고는 수시로 바뀌며 저장 공간은 별도 요금이 붙을 수 있습니다. Llama 3.3 70B를 토큰 단위로 제공하는 호스팅 API도 선택지입니다. 둘 다 로컬이 아니며, 데이터는 다른 업체의 하드웨어에서 처리됩니다.',
+          '시간당 0.69달러로 환산하면 570달러는 대여 약 830시간, 2,199.99달러는 약 3,200시간, 3,000~3,450달러는 약 4,350~5,000시간에 해당합니다. 하루 2시간이면 각각 약 1.1년, 4.4년, 6~7년입니다. 구매 가격을 대여 요금으로 나눈 계산일 뿐입니다. 전기료, 카드 전용 가격에 필요한 PC, 저장 요금, 재판매 가치, 가격 변동, GPU 간 속도 차이는 반영하지 않았습니다.',
           '하드웨어를 사기 전에 70B 모델을 써 보려면 <a href="/ko/power-local-llm/best-cloud-gpu-providers" class="text-primary hover:underline">70B 모델용 GPU 대여 업체를 비교</a>하거나 <a href="/ko/power-local-llm/vast-ai-review" class="text-primary hover:underline">Vast.ai 리뷰</a>와 <a href="/ko/power-local-llm/clore-ai-review" class="text-primary hover:underline">Clore.ai 마켓플레이스 리뷰</a>를 읽어 보십시오.',
         ],
         affiliateLinks: [
@@ -2592,7 +2592,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '하드웨어를 사지 않고 70B 모델을 가장 저렴하게 사용하는 방법은 무엇입니까?',
-            a: 'GPU를 대여하거나 API를 사용합니다. 2026년 11월 28일 Runpod에는 48GB GPU가 시간당 0.33달러부터(RTX A6000, Community Cloud) 등록되어 있었습니다. 토큰 단위 과금 API도 방법이지만 이 페이지는 그 가격을 비교하지 않습니다. 둘 다 로컬이 아니며 가격은 바뀝니다.',
+            a: 'GPU를 대여하거나 API를 사용합니다. 2026년 12월 23일에 읽은 Runpod 요금 페이지에는 48GB GPU가 시간당 0.69달러부터(RTX A6000, Secure Cloud) 등록되어 있습니다. 토큰 단위 과금 API도 방법이지만 이 페이지는 그 가격을 비교하지 않습니다. 둘 다 로컬이 아니며 가격은 바뀝니다.',
           },
           {
             q: '신형 Mac mini로 70B 모델을 실행할 수 있습니까?',
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       headline: '2026년 70B 모델을 로컬에서 저렴하게 실행하는 방법',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-28',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ko/prompt-bites/cheapest-way-to-run-70b-model-locally',
       inLanguage: 'ko',
     },

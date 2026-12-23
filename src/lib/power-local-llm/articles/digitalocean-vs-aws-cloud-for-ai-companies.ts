@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -137,7 +137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Lowest listed on-demand H100 rates among the 8, comparing Runpod\'s Secure Cloud tier (SKU named, per each vendor\'s pricing page):** Runpod Secure Cloud H100 PCIe from $2.89/hr (its peer-to-peer Community Cloud lists H100 PCIe from $1.99/hr, with variable reliability and no specific uptime warranty); Lambda H100 PCIe $3.79/hr; DigitalOcean H100 $4.41/hr (SKU class not stated by the vendor, listed as NVIDIA HGX H100). Runpod and Lambda read 22 November 2026, DigitalOcean checked 2026-11-07.',
+          '**Lowest listed on-demand H100 rates among the 8, comparing Runpod\'s Secure Cloud tier (SKU named, per each vendor\'s pricing page):** Runpod Secure Cloud H100 PCIe from $2.89/hr (Runpod\'s pricing page lists no Community Cloud rates); Lambda H100 PCIe $3.79/hr; DigitalOcean H100 $4.41/hr (SKU class not stated by the vendor, listed as NVIDIA HGX H100). Runpod read on 23 December 2026, Lambda read on 22 November 2026, DigitalOcean checked 2026-11-07.',
           '**Vendor-stated zero egress fees:** CoreWeave lists $0 for data transfer to the internet, and Runpod and Lambda state they charge no egress fees ([Runpod docs](https://docs.runpod.io/pricing), [Lambda](https://lambda.com/service/gpu-cloud); all checked 2026-11-06) — AWS, Azure and Google Cloud list roughly $0.087-0.12/GB after a free allowance of about 100 GB per month ([AWS](https://aws.amazon.com/ec2/pricing/on-demand/), [Azure](https://azure.microsoft.com/pricing/details/bandwidth), [Google Cloud](https://cloud.google.com/vpc/network-pricing); AWS allowance read 2026-11-23, Azure allowance and $0.087 read 2026-11-22; confirm the AWS and Google per-GB tiers before budgeting), while Oracle\'s [pricing page](https://www.oracle.com/cloud/networking/pricing/) lists the first 10 TB per month as free.',
           '**Reported deal:** Reuters reported a roughly $35 billion Lambda-Anthropic agreement (2026-08-31); neither company had confirmed it.',
           '**Listed only as 8-GPU nodes (per each vendor\'s pricing page; CoreWeave and Oracle checked 2026-11-06, Lambda read 2026-11-22):** CoreWeave H100/H200, Lambda\'s A100 80GB and Oracle\'s BM.GPU.H100.8 (an 8-GPU bare-metal node) — you pay for all 8 GPUs even if you need fewer. Lambda sells H100 SXM in 1-, 2-, 4- and 8-GPU instances.',
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'This is the editorial core of the page: DigitalOcean does not win every category, and it does not need to — it wins the one that matters for most of this page\'s readers.',
         items: [
           '**Our pick for a small AI startup:** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — no IAM policy setup to launch a first GPU Droplet, on-demand H100 at $4.41/hr, no enterprise sales process.',
-          '**Our pick for cheap GPU experimentation:** [Runpod](https://www.runpod.io/) — Secure Cloud from $2.89/hr, Community Cloud lower on some GPUs (RTX 4090 $0.34 vs. $0.89/hr), no egress fees per the Runpod docs.',
+          '**Our pick for cheap GPU experimentation:** [Runpod](https://www.runpod.io/) — Secure Cloud from $2.89/hr (RTX 4090 $0.89/hr), no egress fees per the Runpod docs.',
           '**Our pick for large-scale AI training:** [CoreWeave](https://www.coreweave.com/) — GPU-specialized 8-GPU HGX nodes that, in our assessment, are built for distributed multi-node training.',
           '**Our pick for ML researchers:** [Lambda](https://lambda.ai/) — GPU-first platform, preconfigured ML environments, named in a reported $35B Anthropic deal.',
           '**Our pick as the enterprise cloud:** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — a broad managed-AI catalog and compliance program.',
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Provider: '[Runpod](#runpod)',
             'GPU focus': 'Flexible dev/inference',
             'H100 pricing': 'From $2.89/hr (Secure Cloud)',
-            'Spot / reserved': 'Spot not listed (Community Cloud: lower rate)',
+            'Spot / reserved': 'Spot not listed',
             'Multi-GPU': 'Yes, per-Pod',
             'Data transfer': 'Free (vendor-stated, 2026-11-06)',
             'Best use case': 'Experimentation, inference',
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod: Our Pick for Value GPU Cloud',
         content:
-          '**Runpod offers some of the lowest H100 rates on this page and is the most direct competitor to DigitalOcean for a price-sensitive AI developer.** [Runpod](https://www.runpod.io/) splits into two tiers: **Secure Cloud** (RTX 4090 $0.89/hr, A100 SXM $2.19/hr, H100 PCIe $2.89/hr, H100 NVL $3.19/hr, H200 $5.29/hr, B200 $7.99/hr; read 22 November 2026) (Runpod\'s [docs](https://docs.runpod.io/pods/choose-a-pod) list its reliability as “High redundancy”, checked 2026-11-03), and **Community Cloud** (RTX 4090 $0.34/hr, A100 SXM $1.39/hr, H100 PCIe $1.99/hr) — a peer-to-peer marketplace at a further discount, whose reliability Runpod lists as “Variable” and for which its [terms](https://www.runpod.io/legal/terms-of-service) state that Runpod “does not make any specific uptime warranties” (checked 2026-11-03). Runpod also runs a **serverless** tier billing per-second of active execution (H100 at $5.89/hr) built specifically for inference workloads that scale to zero between requests. Runpod\'s pricing page does not list a spot tier, and Runpod\'s [docs](https://docs.runpod.io/pricing) state that Pods carry no data ingress or egress fees (checked 2026-11-06), as CoreWeave and Lambda state for their platforms.',
+          '**Runpod offers some of the lowest H100 rates on this page and is the most direct competitor to DigitalOcean for a price-sensitive AI developer.** [Runpod](https://www.runpod.io/) splits into two tiers: **Secure Cloud** (RTX 4090 $0.89/hr, A100 SXM $2.19/hr, H100 PCIe $2.89/hr, H100 NVL $3.19/hr, H200 $5.29/hr, B200 $8.99/hr; read on 23 December 2026) (Runpod\'s [docs](https://docs.runpod.io/pods/choose-a-pod) list its reliability as “High redundancy”, checked 2026-11-03), and **Community Cloud** — a peer-to-peer marketplace for which the pricing page lists no rates, whose reliability Runpod lists as “Variable” and for which its [terms](https://www.runpod.io/legal/terms-of-service) state that Runpod “does not make any specific uptime warranties” (checked 2026-11-03). Runpod also runs a **serverless** tier billing per-second of active execution (H100 at $5.89/hr) built specifically for inference workloads that scale to zero between requests. Runpod\'s pricing page does not list a spot tier, and Runpod\'s [docs](https://docs.runpod.io/pricing) state that Pods carry no data ingress or egress fees (checked 2026-11-06), as CoreWeave and Lambda state for their platforms.',
         bestFor: 'Developers and inference workloads that are price-sensitive or want serverless scale-to-zero billing.',
         avoidIf: 'You need a contractual uptime commitment (Runpod\'s terms disclaim specific uptime warranties for Community Cloud; check its current terms for Secure Cloud) or a broad managed-AI service catalog — Runpod is not enterprise-oriented in the way AWS or Azure are.',
         costNote: 'Runpod makes DigitalOcean\'s recommendation more credible, not less: DigitalOcean wins on simplicity and console polish, Runpod wins on raw price and flexibility for developers who want either.',
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Check Runpod pricing',
           },
         ],
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean vs. Runpod',
-            text: 'Choose DigitalOcean if console polish and predictable bundled pricing matter more than a lower hourly rate. Choose Runpod if you want the lowest Secure Cloud on-demand rate among the providers compared on this page (Community Cloud is cheaper still but carries no specific uptime warranty), serverless scale-to-zero billing, or vendor-stated zero egress fees and accept that Runpod\'s terms give no specific uptime warranty for Community Cloud.',
+            text: 'Choose DigitalOcean if console polish and predictable bundled pricing matter more than a lower hourly rate. Choose Runpod if you want the lowest Secure Cloud on-demand rate among the providers compared on this page, serverless scale-to-zero billing, or vendor-stated zero egress fees and accept that Runpod\'s terms give no specific uptime warranty for Community Cloud.',
           },
           {
             title: 'DigitalOcean vs. Lambda',
@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: 'How Much Cloud GPU Do You Actually Need?',
         content:
-          'Rough scenarios to size a budget against, using each tier\'s lowest confirmed on-demand rate from this page (rates checked 2026-11-03 to 2026-11-07, per-vendor dates in Sources; Runpod and Lambda rates read 22 November 2026); the ranges are illustrative arithmetic (GPU count x hourly rate x 730 hours), not quotes — verify current pricing before committing, since GPU cloud rates move often.',
+          'Rough scenarios to size a budget against, using each tier\'s lowest confirmed on-demand rate from this page (rates checked 2026-11-03 to 2026-11-07, per-vendor dates in Sources; Runpod rates read on 23 December 2026, Lambda rates read on 22 November 2026); the ranges are illustrative arithmetic (GPU count x hourly rate x 730 hours), not quotes — verify current pricing before committing, since GPU cloud rates move often.',
         columns: ['Scenario', 'GPU count', 'Illustrative monthly cost (730 hrs)'],
         rows: [
           {
@@ -669,7 +669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DigitalOcean GPU Droplet pricing](https://www.digitalocean.com/pricing/gpu-droplets) — H100 on-demand $4.41/GPU-hr, 12-month reserved $3.26/GPU-hr, 15,000 GiB transfer included; prices are subject to change, checked 2026-11-07.',
           '[AWS EC2 on-demand pricing](https://aws.amazon.com/ec2/pricing/on-demand/) and [P5 instance types](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge $55.04/hr on-demand in US East (N. Virginia), Linux ($6.88/GPU-hr); 100 GB free outbound transfer per month; prices change, checked 2026-11-07.',
           '[CoreWeave GPU pricing](https://www.coreweave.com/pricing) — H100 8-GPU node $49.24/hr ($6.16/GPU-hr), H200 node $50.44/hr; spot H100 node $19.71/hr (North America, about 60% below on-demand); up to 60% off for committed usage; internet data transfer listed as free; checked 2026-11-06.',
-          '[Runpod pricing](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/hr, A100 SXM $2.19/hr, H100 PCIe $2.89/hr, H100 NVL $3.19/hr, H200 $5.29/hr, B200 $7.99/hr; Community Cloud RTX 4090 $0.34/hr, A100 SXM $1.39/hr, H100 PCIe $1.99/hr; serverless H100 $5.89/hr; read 22 November 2026. [Runpod docs: pricing](https://docs.runpod.io/pricing) — Pods carry no data ingress or egress fees.',
+          '[Runpod pricing](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/hr, A100 SXM $2.19/hr, H100 PCIe $2.89/hr, H100 NVL $3.19/hr, H200 $5.29/hr, B200 $8.99/hr; serverless H100 $5.89/hr; no Community Cloud rates listed; read on 23 December 2026. [Runpod docs: pricing](https://docs.runpod.io/pricing) — Pods carry no data ingress or egress fees.',
           '[Runpod docs: Secure Cloud vs. Community Cloud](https://docs.runpod.io/pods/choose-a-pod) and [Runpod terms of service](https://www.runpod.io/legal/terms-of-service) — reliability listed as “High redundancy” (Secure Cloud) and “Variable” (Community Cloud); the terms state that Runpod “does not make any specific uptime warranties” for Community Cloud. [DigitalOcean GPU Droplet SLA](https://www.digitalocean.com/sla/gpu-droplets) — 99% uptime per month, measured per server node. All checked 2026-11-03.',
           '[Lambda GPU Cloud pricing](https://lambda.com/pricing) — H100 PCIe $3.79/hr, H100 SXM $4.59-4.89/hr by GPU count, A100 40GB $1.99/hr, A100 80GB (8x) $3.19/hr; read directly on 22 November 2026. Lambda\'s [GPU cloud page](https://lambda.com/service/gpu-cloud) states “no egress fees” (checked 2026-11-06).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — Reuters report of 2026-08-31 citing an unnamed source (the Wall Street Journal reported it first); not confirmed by the companies; GPU count and contract length not disclosed.',
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the cheapest cloud GPU?',
-            a: 'Among the 8 providers compared here, Runpod (Secure Cloud H100 PCIe from $2.89/hr; its Community Cloud lists H100 PCIe from $1.99/hr, with variable reliability) and Lambda (H100 PCIe $3.79/hr) list the lowest on-demand H100 rates among the vendor pages read for this comparison, followed by DigitalOcean at $4.41/hr. The tiers are not like-for-like (PCIe vs. HGX, Community vs. Secure Cloud), rates change often, and providers outside these 8, such as marketplace clouds, may list lower. Runpod, CoreWeave, and Lambda also state that they charge no egress fees, which can lower total cost further for data-transfer-heavy workloads. DigitalOcean and AWS rates were checked 2026-11-07; Runpod and Lambda rates were read on 22 November 2026. DigitalOcean does not state its H100 SKU class.',
+            a: 'Among the 8 providers compared here, Runpod (Secure Cloud H100 PCIe from $2.89/hr; its pricing page lists no Community Cloud rates) and Lambda (H100 PCIe $3.79/hr) list the lowest on-demand H100 rates among the vendor pages read for this comparison, followed by DigitalOcean at $4.41/hr. The tiers are not like-for-like (PCIe vs. HGX), rates change often, and providers outside these 8, such as marketplace clouds, may list lower. Runpod, CoreWeave, and Lambda also state that they charge no egress fees, which can lower total cost further for data-transfer-heavy workloads. DigitalOcean and AWS rates were checked 2026-11-07; Runpod rates were read on 23 December 2026 and Lambda rates on 22 November 2026. DigitalOcean does not state its H100 SKU class.',
           },
           {
             q: 'Which cloud is best for AI inference?',
@@ -744,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -844,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Kurzübersicht',
         items: [
-          '**Niedrigste gelistete On-Demand-H100-Preise unter den 8, verglichen mit Runpods Secure-Cloud-Stufe (mit Angabe der Variante, laut Preisseite des jeweiligen Anbieters):** Runpod Secure Cloud H100 PCIe ab $2,89/Std. (die Peer-to-Peer-Community-Cloud listet H100 PCIe ab $1,99/Std., mit variabler Zuverlässigkeit und ohne spezifische Uptime-Garantie); Lambda H100 PCIe $3,79/Std.; DigitalOcean H100 $4,41/Std. (Variante vom Anbieter nicht angegeben, gelistet als NVIDIA HGX H100). Runpod und Lambda gelesen am 22.11.2026, DigitalOcean geprüft am 07.11.2026.',
+          '**Niedrigste gelistete On-Demand-H100-Preise unter den 8, verglichen mit Runpods Secure-Cloud-Stufe (mit Angabe der Variante, laut Preisseite des jeweiligen Anbieters):** Runpod Secure Cloud H100 PCIe ab $2,89/Std. (Runpods Preisseite listet keine Community-Cloud-Preise); Lambda H100 PCIe $3,79/Std.; DigitalOcean H100 $4,41/Std. (Variante vom Anbieter nicht angegeben, gelistet als NVIDIA HGX H100). Runpod gelesen am 23.12.2026, Lambda gelesen am 22.11.2026, DigitalOcean geprüft am 07.11.2026.',
           '**Laut Anbieter keine Egress-Gebühren:** CoreWeave weist $0 für Datenübertragung ins Internet aus, und Runpod und Lambda geben an, keine Egress-Gebühren zu erheben ([Runpod-Dokumentation](https://docs.runpod.io/pricing), [Lambda](https://lambda.com/service/gpu-cloud); alle geprüft am 06.11.2026) — AWS, Azure und Google Cloud weisen nach einem Freikontingent von rund 100 GB pro Monat etwa $0,087-0,12/GB aus ([AWS](https://aws.amazon.com/ec2/pricing/on-demand/), [Azure](https://azure.microsoft.com/pricing/details/bandwidth), [Google Cloud](https://cloud.google.com/vpc/network-pricing); AWS-Freikontingent gelesen am 23.11.2026, Azure-Freikontingent und $0,087 gelesen am 22.11.2026; die GB-Stufen von AWS und Google vor der Budgetierung bitte prüfen), Oracle weist auf seiner [Preisseite](https://www.oracle.com/cloud/networking/pricing/) die ersten 10 TB pro Monat als kostenlos aus.',
           '**Gemeldeter Deal:** Reuters berichtete am 31.08.2026 von einer Vereinbarung zwischen Lambda und Anthropic über rund $35 Milliarden; keines der Unternehmen hatte sie bestätigt.',
           '**Nur als 8-GPU-Knoten gelistet (laut Preisseite des jeweiligen Anbieters; CoreWeave und Oracle geprüft am 06.11.2026, Lambda gelesen am 22.11.2026):** CoreWeave H100/H200, Lambdas A100 80GB und Oracles BM.GPU.H100.8 (ein 8-GPU-Bare-Metal-Knoten) — Sie zahlen für alle 8 GPUs, auch wenn Sie weniger benötigen. Lambda verkauft H100 SXM in Instanzen mit 1, 2, 4 und 8 GPUs.',
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Das ist der editoriale Kern dieser Seite: DigitalOcean gewinnt nicht jede Kategorie, und das muss es auch nicht — es gewinnt die eine, die für die meisten Leser dieser Seite zählt.',
         items: [
           '**Unsere Wahl für ein kleines KI-Startup:** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — kein IAM-Richtlinien-Setup für das erste GPU-Droplet, On-Demand-H100 für $4,41/Std., kein Enterprise-Vertriebsprozess.',
-          '**Unsere Wahl für günstiges GPU-Experimentieren:** [Runpod](https://www.runpod.io/) — Secure Cloud ab $2,89/Std., Community Cloud bei manchen GPUs günstiger (RTX 4090 $0,34 statt $0,89/Std.), keine Egress-Gebühren laut Runpod-Dokumentation.',
+          '**Unsere Wahl für günstiges GPU-Experimentieren:** [Runpod](https://www.runpod.io/) — Secure Cloud ab $2,89/Std. (RTX 4090 $0,89/Std.), keine Egress-Gebühren laut Runpod-Dokumentation.',
           '**Unsere Wahl für KI-Training im großen Maßstab:** [CoreWeave](https://www.coreweave.com/) — GPU-spezialisierte 8-GPU-HGX-Knoten, die nach unserer Einschätzung für verteiltes Multi-Node-Training gebaut sind.',
           '**Unsere Wahl für ML-Forscher:** [Lambda](https://lambda.ai/) — GPU-first-Plattform, vorkonfigurierte ML-Umgebungen, laut Bericht Teil eines $35-Mrd.-Anthropic-Deals.',
           '**Unsere Wahl als Enterprise-Cloud:** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — ein breiter verwalteter KI-Katalog und ein breites Compliance-Programm.',
@@ -968,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Anbieter: '[Runpod](#runpod)',
             'GPU-Fokus': 'Flexible Entwicklung/Inferenz',
             'H100-Preis': 'Ab $2,89/Std. (Secure Cloud)',
-            'Spot / reserviert': 'Spot nicht gelistet (Community Cloud: günstiger)',
+            'Spot / reserviert': 'Spot nicht gelistet',
             'Multi-GPU': 'Ja, pro Pod',
             Datenübertragung: 'Kostenlos (laut Anbieter, 06.11.2026)',
             'Bester Anwendungsfall': 'Experimentieren, Inferenz',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod: Unsere Wahl für preiswerte GPU-Cloud',
         content:
-          '**Runpod bietet einige der niedrigsten H100-Preise auf dieser Seite und ist der direkteste Konkurrent zu DigitalOcean für einen preissensiblen KI-Entwickler.** [Runpod](https://www.runpod.io/) teilt sich in zwei Stufen: **Secure Cloud** (RTX 4090 $0,89/Std., A100 SXM $2,19/Std., H100 PCIe $2,89/Std., H100 NVL $3,19/Std., H200 $5,29/Std., B200 $7,99/Std.; gelesen am 22.11.2026) (Runpods [Dokumentation](https://docs.runpod.io/pods/choose-a-pod) nennt die Zuverlässigkeit „High redundancy“, geprüft am 03.11.2026), und **Community Cloud** (RTX 4090 $0,34/Std., A100 SXM $1,39/Std., H100 PCIe $1,99/Std.) — ein Peer-to-Peer-Marktplatz zu einem weiteren Rabatt, dessen Zuverlässigkeit Runpod mit „Variable“ angibt und für den Runpod in den [Nutzungsbedingungen](https://www.runpod.io/legal/terms-of-service) festhält, „does not make any specific uptime warranties“ (geprüft am 03.11.2026). Runpod betreibt zudem eine **Serverless**-Stufe, die sekundengenau nach aktiver Ausführung abrechnet (H100 bei $5,89/Std.), speziell für Inferenz-Workloads gebaut, die zwischen Anfragen auf null skalieren. Eine Spot-Stufe führt die Preisseite von Runpod nicht auf, und laut [Dokumentation](https://docs.runpod.io/pricing) von Runpod fallen für Pods keine Gebühren für Daten-Ein- und -Ausgang an (geprüft am 06.11.2026) — wie bei CoreWeave und Lambda.',
+          '**Runpod bietet einige der niedrigsten H100-Preise auf dieser Seite und ist der direkteste Konkurrent zu DigitalOcean für einen preissensiblen KI-Entwickler.** [Runpod](https://www.runpod.io/) teilt sich in zwei Stufen: **Secure Cloud** (RTX 4090 $0,89/Std., A100 SXM $2,19/Std., H100 PCIe $2,89/Std., H100 NVL $3,19/Std., H200 $5,29/Std., B200 $8,99/Std.; gelesen am 23.12.2026) (Runpods [Dokumentation](https://docs.runpod.io/pods/choose-a-pod) nennt die Zuverlässigkeit „High redundancy“, geprüft am 03.11.2026), und **Community Cloud** — ein Peer-to-Peer-Marktplatz, für den die Preisseite keine Preise listet, dessen Zuverlässigkeit Runpod mit „Variable“ angibt und für den Runpod in den [Nutzungsbedingungen](https://www.runpod.io/legal/terms-of-service) festhält, „does not make any specific uptime warranties“ (geprüft am 03.11.2026). Runpod betreibt zudem eine **Serverless**-Stufe, die sekundengenau nach aktiver Ausführung abrechnet (H100 bei $5,89/Std.), speziell für Inferenz-Workloads gebaut, die zwischen Anfragen auf null skalieren. Eine Spot-Stufe führt die Preisseite von Runpod nicht auf, und laut [Dokumentation](https://docs.runpod.io/pricing) von Runpod fallen für Pods keine Gebühren für Daten-Ein- und -Ausgang an (geprüft am 06.11.2026) — wie bei CoreWeave und Lambda.',
         bestFor: 'Entwickler und Inferenz-Workloads, die preissensibel sind oder Serverless-Skalierung-auf-null wollen.',
         avoidIf: 'Sie eine vertragliche Uptime-Zusage (Runpods Bedingungen schließen spezifische Uptime-Garantien für Community Cloud aus; Secure Cloud bitte in den aktuellen Bedingungen prüfen) oder einen breiten verwalteten KI-Dienstkatalog benötigen — Runpod ist nicht so enterprise-orientiert wie AWS oder Azure.',
         costNote: 'Runpod macht die DigitalOcean-Empfehlung glaubwürdiger, nicht weniger: DigitalOcean gewinnt bei Einfachheit und Konsolen-Politur, Runpod bei reinem Preis und Flexibilität für Entwickler, die genau das wollen.',
@@ -1157,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Runpod-Preise prüfen',
           },
         ],
@@ -1250,7 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean vs. Runpod',
-            text: 'Wählen Sie DigitalOcean, wenn Konsolen-Politur und planbare gebündelte Preise wichtiger sind als ein niedrigerer Stundensatz. Wählen Sie Runpod, wenn Sie die niedrigste Secure-Cloud-On-Demand-Rate unter den auf dieser Seite verglichenen Anbietern (die Community Cloud ist noch günstiger, bietet aber keine spezifische Uptime-Garantie), Serverless-Skalierung-auf-null oder laut Anbieter null Egress-Gebühren wollen und akzeptieren, dass Runpods Bedingungen für Community Cloud keine spezifische Uptime-Garantie vorsehen.',
+            text: 'Wählen Sie DigitalOcean, wenn Konsolen-Politur und planbare gebündelte Preise wichtiger sind als ein niedrigerer Stundensatz. Wählen Sie Runpod, wenn Sie die niedrigste Secure-Cloud-On-Demand-Rate unter den auf dieser Seite verglichenen Anbietern, Serverless-Skalierung-auf-null oder laut Anbieter null Egress-Gebühren wollen und akzeptieren, dass Runpods Bedingungen für Community Cloud keine spezifische Uptime-Garantie vorsehen.',
           },
           {
             title: 'DigitalOcean vs. Lambda',
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: 'Wie viel Cloud-GPU brauchen Sie wirklich?',
         content:
-          'Grobe Szenarien zur Budgeteinschätzung, unter Verwendung des jeweils niedrigsten bestätigten On-Demand-Satzes dieser Seite, (Preise geprüft vom 03.11.2026 bis 07.11.2026, Daten je Anbieter unter Quellen; Runpod- und Lambda-Sätze gelesen am 22.11.2026); die Spannen sind Beispielrechnungen (GPU-Anzahl x Stundensatz x 730 Std.), keine Angebote — prüfen Sie die aktuellen Preise vor einer Zusage, da sich Cloud-GPU-Preise häufig ändern.',
+          'Grobe Szenarien zur Budgeteinschätzung, unter Verwendung des jeweils niedrigsten bestätigten On-Demand-Satzes dieser Seite, (Preise geprüft vom 03.11.2026 bis 07.11.2026, Daten je Anbieter unter Quellen; Runpod-Sätze gelesen am 23.12.2026, Lambda-Sätze gelesen am 22.11.2026); die Spannen sind Beispielrechnungen (GPU-Anzahl x Stundensatz x 730 Std.), keine Angebote — prüfen Sie die aktuellen Preise vor einer Zusage, da sich Cloud-GPU-Preise häufig ändern.',
         columns: ['Szenario', 'GPU-Anzahl', 'Beispielhafte Monatskosten (730 Std.)'],
         rows: [
           {
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DigitalOcean-GPU-Droplet-Preise](https://www.digitalocean.com/pricing/gpu-droplets) — H100 on-demand $4,41/GPU-Std., 12-Monats-Reservierung $3,26/GPU-Std., 15.000 GiB Transfer inklusive; Preise können sich ändern, geprüft am 07.11.2026.',
           '[AWS-EC2-On-Demand-Preise](https://aws.amazon.com/ec2/pricing/on-demand/) und [P5-Instanztypen](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge $55,04/Std. on-demand in US East (N. Virginia), Linux ($6,88/GPU-Std.); 100 GB ausgehender Transfer pro Monat kostenlos; Preise ändern sich, geprüft am 07.11.2026.',
           '[CoreWeave GPU-Preise](https://www.coreweave.com/pricing) — H100-8-GPU-Knoten $49,24/Std. ($6,16/GPU-Std.), H200-Knoten $50,44/Std.; Spot-H100-Knoten $19,71/Std. (Nordamerika, rund 60 % unter On-Demand); bis zu 60 % Rabatt bei Commitment; Datenübertragung ins Internet als kostenlos gelistet; geprüft am 06.11.2026.',
-          '[Runpod-Preise](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0,89/Std., A100 SXM $2,19/Std., H100 PCIe $2,89/Std., H100 NVL $3,19/Std., H200 $5,29/Std., B200 $7,99/Std.; Community Cloud RTX 4090 $0,34/Std., A100 SXM $1,39/Std., H100 PCIe $1,99/Std.; Serverless H100 $5,89/Std.; gelesen am 22.11.2026. [Runpod-Dokumentation: Preise](https://docs.runpod.io/pricing) — für Pods fallen keine Gebühren für Daten-Ein- und -Ausgang an.',
+          '[Runpod-Preise](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0,89/Std., A100 SXM $2,19/Std., H100 PCIe $2,89/Std., H100 NVL $3,19/Std., H200 $5,29/Std., B200 $8,99/Std.; Serverless H100 $5,89/Std.; keine Community-Cloud-Preise gelistet; gelesen am 23.12.2026. [Runpod-Dokumentation: Preise](https://docs.runpod.io/pricing) — für Pods fallen keine Gebühren für Daten-Ein- und -Ausgang an.',
           '[Runpod-Dokumentation: Secure Cloud vs. Community Cloud](https://docs.runpod.io/pods/choose-a-pod) und [Runpod-Nutzungsbedingungen](https://www.runpod.io/legal/terms-of-service) — Zuverlässigkeit angegeben als „High redundancy“ (Secure Cloud) und „Variable“ (Community Cloud); die Bedingungen halten fest, dass Runpod für Community Cloud „does not make any specific uptime warranties“. [DigitalOcean-GPU-Droplet-SLA](https://www.digitalocean.com/sla/gpu-droplets) — 99 % Uptime pro Monat, gemessen pro Server-Knoten. Alle Angaben geprüft am 03.11.2026.',
           '[Lambda GPU-Cloud-Preise](https://lambda.com/pricing) — H100 PCIe $3,79/Std., H100 SXM je nach GPU-Anzahl $4,59-4,89/Std., A100 40GB $1,99/Std., A100 80GB (8x) $3,19/Std.; direkt am 22.11.2026 gelesen. Auf Lambdas [GPU-Cloud-Seite](https://lambda.com/service/gpu-cloud) steht „no egress fees“ (geprüft am 06.11.2026).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — Reuters-Bericht vom 31.08.2026 unter Berufung auf eine ungenannte Quelle (zuerst vom Wall Street Journal gemeldet); von den Unternehmen nicht bestätigt; GPU-Anzahl und Vertragslaufzeit nicht offengelegt.',
@@ -1408,7 +1408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist die günstigste Cloud-GPU?',
-            a: 'Unter den hier verglichenen 8 Anbietern haben Runpod (Secure Cloud H100 PCIe ab $2,89/Std.; die Community Cloud listet H100 PCIe ab $1,99/Std., mit variabler Zuverlässigkeit) und Lambda (H100 PCIe $3,79/Std.) die niedrigsten gelisteten On-Demand-H100-Raten unter den für diesen Vergleich gelesenen Anbieterseiten, gefolgt von DigitalOcean mit $4,41/Std. Die Stufen sind nicht direkt vergleichbar (PCIe vs. HGX, Community vs. Secure Cloud), die Preise ändern sich häufig, und Anbieter außerhalb dieser 8, etwa Marktplatz-Clouds, können niedrigere Raten listen. Runpod, CoreWeave und Lambda geben zudem an, keine Egress-Gebühren zu erheben, was die Gesamtkosten für datenübertragungsintensive Workloads weiter senken kann. Die Preise von DigitalOcean und AWS wurden am 07.11.2026 geprüft; die Sätze von Runpod und Lambda wurden am 22.11.2026 gelesen. DigitalOcean nennt die H100-Variante nicht.',
+            a: 'Unter den hier verglichenen 8 Anbietern haben Runpod (Secure Cloud H100 PCIe ab $2,89/Std.; die Preisseite listet keine Community-Cloud-Preise) und Lambda (H100 PCIe $3,79/Std.) die niedrigsten gelisteten On-Demand-H100-Raten unter den für diesen Vergleich gelesenen Anbieterseiten, gefolgt von DigitalOcean mit $4,41/Std. Die Stufen sind nicht direkt vergleichbar (PCIe vs. HGX), die Preise ändern sich häufig, und Anbieter außerhalb dieser 8, etwa Marktplatz-Clouds, können niedrigere Raten listen. Runpod, CoreWeave und Lambda geben zudem an, keine Egress-Gebühren zu erheben, was die Gesamtkosten für datenübertragungsintensive Workloads weiter senken kann. Die Preise von DigitalOcean und AWS wurden am 07.11.2026 geprüft; die Sätze von Runpod wurden am 23.12.2026 und die von Lambda am 22.11.2026 gelesen. DigitalOcean nennt die H100-Variante nicht.',
           },
           {
             q: 'Welche Cloud ist am besten für KI-Inferenz?',
@@ -1451,7 +1451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Repères rapides',
         items: [
-          '**Tarifs H100 à la demande affichés les plus bas parmi les 8, en comparant le niveau Secure Cloud de Runpod (variante indiquée, selon la page tarifaire de chaque fournisseur) :** Runpod Secure Cloud H100 PCIe à partir de $2,89/h (son Community Cloud pair-à-pair indique le H100 PCIe à partir de $1,99/h, avec une fiabilité variable et sans garantie de disponibilité spécifique) ; Lambda H100 PCIe $3,79/h ; DigitalOcean H100 $4,41/h (variante non précisée par le fournisseur, listée comme NVIDIA HGX H100). Runpod et Lambda lus le 22 novembre 2026, DigitalOcean vérifié le 07/11/2026.',
+          '**Tarifs H100 à la demande affichés les plus bas parmi les 8, en comparant le niveau Secure Cloud de Runpod (variante indiquée, selon la page tarifaire de chaque fournisseur) :** Runpod Secure Cloud H100 PCIe à partir de $2,89/h (la page tarifaire de Runpod ne liste aucun tarif Community Cloud) ; Lambda H100 PCIe $3,79/h ; DigitalOcean H100 $4,41/h (variante non précisée par le fournisseur, listée comme NVIDIA HGX H100). Runpod lu le 23 décembre 2026, Lambda lu le 22 novembre 2026, DigitalOcean vérifié le 07/11/2026.',
           '**Aucun frais d\'egress selon les fournisseurs :** CoreWeave affiche $0 pour le transfert de données vers Internet, et Runpod et Lambda indiquent ne facturer aucun frais d\'egress ([documentation Runpod](https://docs.runpod.io/pricing), [Lambda](https://lambda.com/service/gpu-cloud) ; tous vérifiés le 06/11/2026) — AWS, Azure et Google Cloud affichent environ $0,087-0,12/Go après un palier gratuit d\'environ 100 Go par mois ([AWS](https://aws.amazon.com/ec2/pricing/on-demand/), [Azure](https://azure.microsoft.com/pricing/details/bandwidth), [Google Cloud](https://cloud.google.com/vpc/network-pricing) ; palier gratuit d\'AWS lu le 23/11/2026, palier gratuit d\'Azure et $0,087 lus le 22/11/2026 ; vérifiez les paliers par Go d\'AWS et de Google avant de budgétiser), tandis que la [page tarifaire](https://www.oracle.com/cloud/networking/pricing/) d\'Oracle indique les 10 premiers To par mois comme gratuits.',
           '**Accord rapporté :** Reuters a rapporté le 31/08/2026 un accord d\'environ $35 milliards entre Lambda et Anthropic ; aucune des deux entreprises ne l\'avait confirmé.',
           '**Listés uniquement en nœuds de 8 GPU (selon la page tarifaire de chaque fournisseur ; CoreWeave et Oracle vérifiés le 06/11/2026, Lambda lu le 22/11/2026) :** le H100/H200 de CoreWeave, l\'A100 80 Go de Lambda et le BM.GPU.H100.8 d\'Oracle (un nœud bare-metal de 8 GPU) — vous payez pour les 8 GPU même si vous en avez besoin de moins. Lambda vend le H100 SXM en instances de 1, 2, 4 et 8 GPU.',
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'C\'est le cœur éditorial de cette page : DigitalOcean ne gagne pas chaque catégorie, et ce n\'est pas nécessaire — il gagne celle qui compte pour la plupart des lecteurs de cette page.',
         items: [
           '**Notre choix pour une petite startup IA :** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — sans configuration de politiques IAM pour lancer un premier GPU Droplet, H100 à la demande à $4,41/h, sans processus de vente entreprise.',
-          '**Notre choix pour l\'expérimentation GPU bon marché :** [Runpod](https://www.runpod.io/) — Secure Cloud dès $2,89/h, Community Cloud moins cher sur certains GPU (RTX 4090 $0,34 contre $0,89/h), aucun frais d\'egress selon la documentation de Runpod.',
+          '**Notre choix pour l\'expérimentation GPU bon marché :** [Runpod](https://www.runpod.io/) — Secure Cloud dès $2,89/h (RTX 4090 $0,89/h), aucun frais d\'egress selon la documentation de Runpod.',
           '**Notre choix pour l\'entraînement IA à grande échelle :** [CoreWeave](https://www.coreweave.com/) — nœuds HGX 8 GPU spécialisés qui, à notre avis, sont conçus pour l\'entraînement distribué multi-nœuds.',
           '**Notre choix pour les chercheurs ML :** [Lambda](https://lambda.ai/) — plateforme GPU-first, environnements ML préconfigurés, citée dans un accord rapporté à $35 Md avec Anthropic.',
           '**Notre choix de cloud entreprise :** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — un large catalogue IA géré et un vaste programme de conformité.',
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Fournisseur: '[Runpod](#runpod)',
             'Focus GPU': 'Dev/inférence flexible',
             'Prix H100': 'Dès $2,89/h (Secure Cloud)',
-            'Spot / réservé': 'Spot non affiché (Community Cloud : moins cher)',
+            'Spot / réservé': 'Spot non affiché',
             'Multi-GPU': 'Oui, par Pod',
             'Transfert de données': 'Gratuit (selon le fournisseur, 06/11/2026)',
             'Meilleur cas d\'usage': 'Expérimentation, inférence',
@@ -1855,7 +1855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod : notre choix pour un cloud GPU économique',
         content:
-          '**Runpod propose certains des tarifs H100 les plus bas de cette page et est le concurrent le plus direct de DigitalOcean pour un développeur IA sensible au prix.** [Runpod](https://www.runpod.io/) se divise en deux niveaux : **Secure Cloud** (RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $7,99/h ; lu le 22 novembre 2026) (la [documentation](https://docs.runpod.io/pods/choose-a-pod) de Runpod indique une fiabilité « High redundancy », vérifié le 03/11/2026), et **Community Cloud** (RTX 4090 $0,34/h, A100 SXM $1,39/h, H100 PCIe $1,99/h) — un marketplace pair-à-pair à un rabais supplémentaire, dont Runpod indique la fiabilité comme « Variable » et pour lequel ses [conditions](https://www.runpod.io/legal/terms-of-service) précisent que Runpod « does not make any specific uptime warranties » (vérifié le 03/11/2026). Runpod exploite aussi un niveau **serverless** facturé à la seconde d\'exécution active (H100 à $5,89/h), conçu spécifiquement pour les charges d\'inférence qui redescendent à zéro entre les requêtes. La page tarifaire de Runpod ne mentionne pas de palier Spot, et sa [documentation](https://docs.runpod.io/pricing) indique qu\'aucun frais d\'entrée ou de sortie de données ne s\'applique aux Pods (vérifié le 06/11/2026), comme chez CoreWeave et Lambda.',
+          '**Runpod propose certains des tarifs H100 les plus bas de cette page et est le concurrent le plus direct de DigitalOcean pour un développeur IA sensible au prix.** [Runpod](https://www.runpod.io/) se divise en deux niveaux : **Secure Cloud** (RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $8,99/h ; lu le 23 décembre 2026) (la [documentation](https://docs.runpod.io/pods/choose-a-pod) de Runpod indique une fiabilité « High redundancy », vérifié le 03/11/2026), et **Community Cloud** — un marketplace pair-à-pair pour lequel la page tarifaire ne liste aucun tarif, dont Runpod indique la fiabilité comme « Variable » et pour lequel ses [conditions](https://www.runpod.io/legal/terms-of-service) précisent que Runpod « does not make any specific uptime warranties » (vérifié le 03/11/2026). Runpod exploite aussi un niveau **serverless** facturé à la seconde d\'exécution active (H100 à $5,89/h), conçu spécifiquement pour les charges d\'inférence qui redescendent à zéro entre les requêtes. La page tarifaire de Runpod ne mentionne pas de palier Spot, et sa [documentation](https://docs.runpod.io/pricing) indique qu\'aucun frais d\'entrée ou de sortie de données ne s\'applique aux Pods (vérifié le 06/11/2026), comme chez CoreWeave et Lambda.',
         bestFor: 'Développeurs et charges d\'inférence sensibles au prix ou voulant une facturation serverless redescendant à zéro.',
         avoidIf: 'Vous avez besoin d\'un engagement contractuel de disponibilité (les conditions de Runpod excluent toute garantie de disponibilité spécifique pour Community Cloud ; vérifiez ses conditions actuelles pour Secure Cloud) ou d\'un large catalogue de services IA gérés — Runpod n\'est pas orienté entreprise comme AWS ou Azure.',
         costNote: 'Runpod rend la recommandation DigitalOcean plus crédible, pas moins : DigitalOcean gagne sur la simplicité et le soin apporté à la console, Runpod sur le prix brut et la flexibilité pour les développeurs qui veulent l\'un ou l\'autre.',
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Vérifier les prix Runpod',
           },
         ],
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean vs. Runpod',
-            text: 'Choisissez DigitalOcean si la finition de la console et une tarification groupée prévisible comptent plus qu\'un tarif horaire plus bas. Choisissez Runpod si vous voulez le tarif à la demande Secure Cloud le plus bas parmi les fournisseurs comparés sur cette page (le Community Cloud est encore moins cher mais n\'offre aucune garantie de disponibilité spécifique), une facturation serverless qui descend à zéro ou aucun frais de sortie selon le fournisseur, et si vous acceptez que les conditions de Runpod n\'accordent aucune garantie de disponibilité spécifique pour Community Cloud.',
+            text: 'Choisissez DigitalOcean si la finition de la console et une tarification groupée prévisible comptent plus qu\'un tarif horaire plus bas. Choisissez Runpod si vous voulez le tarif à la demande Secure Cloud le plus bas parmi les fournisseurs comparés sur cette page, une facturation serverless qui descend à zéro ou aucun frais de sortie selon le fournisseur, et si vous acceptez que les conditions de Runpod n\'accordent aucune garantie de disponibilité spécifique pour Community Cloud.',
           },
           {
             title: 'DigitalOcean vs. Lambda',
@@ -2012,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: 'De combien de GPU cloud avez-vous vraiment besoin ?',
         content:
-          'Scénarios approximatifs pour cadrer un budget, utilisant le tarif à la demande confirmé le plus bas de chaque niveau sur cette page (tarifs vérifiés du 03/11/2026 au 07/11/2026, dates par fournisseur dans les sources ; tarifs Runpod et Lambda lus le 22 novembre 2026) ; les fourchettes sont des calculs illustratifs (nombre de GPU x tarif horaire x 730 h), pas des devis — vérifiez les tarifs actuels avant de vous engager, car les tarifs GPU cloud changent souvent.',
+          'Scénarios approximatifs pour cadrer un budget, utilisant le tarif à la demande confirmé le plus bas de chaque niveau sur cette page (tarifs vérifiés du 03/11/2026 au 07/11/2026, dates par fournisseur dans les sources ; tarifs Runpod lus le 23 décembre 2026, tarifs Lambda lus le 22 novembre 2026) ; les fourchettes sont des calculs illustratifs (nombre de GPU x tarif horaire x 730 h), pas des devis — vérifiez les tarifs actuels avant de vous engager, car les tarifs GPU cloud changent souvent.',
         columns: ['Scénario', 'Nombre de GPU', 'Coût mensuel illustratif (730 h)'],
         rows: [
           {
@@ -2083,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Tarifs GPU Droplets DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets) — H100 à la demande $4,41/GPU-heure, réservé 12 mois $3,26/GPU-heure, 15 000 GiB de transfert inclus ; prix susceptibles de changer, vérifiés le 07/11/2026.',
           '[Tarifs EC2 à la demande AWS](https://aws.amazon.com/ec2/pricing/on-demand/) et [types d\'instances P5](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge $55,04/h à la demande en US East (N. Virginia), Linux ($6,88/GPU-heure) ; 100 Go de transfert sortant gratuits par mois ; les prix évoluent, vérifiés le 07/11/2026.',
           '[Prix GPU CoreWeave](https://www.coreweave.com/pricing) — nœud H100 8 GPU $49,24/h ($6,16/h par GPU), nœud H200 $50,44/h ; nœud H100 Spot $19,71/h (Amérique du Nord, environ 60 % sous le tarif à la demande) ; jusqu\'à 60 % de remise en usage engagé ; transfert de données vers Internet affiché comme gratuit ; vérifié le 06/11/2026.',
-          '[Prix Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $7,99/h ; Community Cloud RTX 4090 $0,34/h, A100 SXM $1,39/h, H100 PCIe $1,99/h ; serverless H100 $5,89/h ; lu le 22 novembre 2026. [Documentation Runpod : tarifs](https://docs.runpod.io/pricing) — aucun frais d\'entrée ou de sortie de données pour les Pods.',
+          '[Prix Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $8,99/h ; serverless H100 $5,89/h ; aucun tarif Community Cloud listé ; lu le 23 décembre 2026. [Documentation Runpod : tarifs](https://docs.runpod.io/pricing) — aucun frais d\'entrée ou de sortie de données pour les Pods.',
           '[Documentation Runpod : Secure Cloud vs Community Cloud](https://docs.runpod.io/pods/choose-a-pod) et [conditions d\'utilisation de Runpod](https://www.runpod.io/legal/terms-of-service) — fiabilité indiquée « High redundancy » (Secure Cloud) et « Variable » (Community Cloud) ; les conditions précisent que Runpod « does not make any specific uptime warranties » pour Community Cloud. [SLA des GPU Droplets DigitalOcean](https://www.digitalocean.com/sla/gpu-droplets) — 99 % de disponibilité par mois, mesurée par nœud serveur. Tout vérifié le 03/11/2026.',
           '[Prix Lambda GPU Cloud](https://lambda.com/pricing) — H100 PCIe $3,79/h, H100 SXM $4,59-4,89/h selon le nombre de GPU, A100 40 Go $1,99/h, A100 80 Go (8x) $3,19/h ; lu directement le 22 novembre 2026. La [page GPU Cloud](https://lambda.com/service/gpu-cloud) de Lambda indique « no egress fees » (vérifié le 06/11/2026).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — information de Reuters du 31/08/2026 citant une source anonyme (le Wall Street Journal l\'avait rapportée en premier) ; non confirmée par les entreprises ; nombre de GPU et durée du contrat non divulgués.',
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel est le GPU cloud le moins cher ?',
-            a: 'Parmi les 8 fournisseurs comparés ici, Runpod (Secure Cloud H100 PCIe à partir de $2,89/h ; son Community Cloud indique le H100 PCIe à partir de $1,99/h, avec une fiabilité variable) et Lambda (H100 PCIe $3,79/h) affichent les tarifs H100 à la demande les plus bas parmi les pages de fournisseurs consultées pour ce comparatif, suivis de DigitalOcean à $4,41/h. Les niveaux ne sont pas comparables à l\'identique (PCIe contre HGX, Community Cloud contre Secure Cloud), les tarifs changent souvent et des fournisseurs hors de ces 8, comme les clouds de type marketplace, peuvent afficher des tarifs plus bas. Runpod, CoreWeave et Lambda indiquent en outre ne facturer aucun frais de sortie, ce qui peut réduire encore le coût total des charges à forte volumétrie. Les tarifs DigitalOcean et AWS ont été vérifiés le 07/11/2026 ; ceux de Runpod et Lambda ont été lus le 22 novembre 2026. DigitalOcean ne précise pas la variante de son H100.',
+            a: 'Parmi les 8 fournisseurs comparés ici, Runpod (Secure Cloud H100 PCIe à partir de $2,89/h ; sa page tarifaire ne liste aucun tarif Community Cloud) et Lambda (H100 PCIe $3,79/h) affichent les tarifs H100 à la demande les plus bas parmi les pages de fournisseurs consultées pour ce comparatif, suivis de DigitalOcean à $4,41/h. Les niveaux ne sont pas comparables à l\'identique (PCIe contre HGX), les tarifs changent souvent et des fournisseurs hors de ces 8, comme les clouds de type marketplace, peuvent afficher des tarifs plus bas. Runpod, CoreWeave et Lambda indiquent en outre ne facturer aucun frais de sortie, ce qui peut réduire encore le coût total des charges à forte volumétrie. Les tarifs DigitalOcean et AWS ont été vérifiés le 07/11/2026 ; ceux de Runpod ont été lus le 23 décembre 2026 et ceux de Lambda le 22 novembre 2026. DigitalOcean ne précise pas la variante de son H100.',
           },
           {
             q: 'Quel cloud est le meilleur pour l\'inférence IA ?',
@@ -2158,7 +2158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -2258,7 +2258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Tarifas H100 bajo demanda publicadas más bajas entre los 8, comparando el nivel Secure Cloud de Runpod (variante indicada, según la página de precios de cada proveedor):** Runpod Secure Cloud H100 PCIe desde $2.89/h (su Community Cloud entre pares lista H100 PCIe desde $1.99/h, con fiabilidad variable y sin garantía de disponibilidad específica); Lambda H100 PCIe $3.79/h; DigitalOcean H100 $4.41/h (variante no indicada por el proveedor, listada como NVIDIA HGX H100). Runpod y Lambda leídos el 2026-11-22, DigitalOcean comprobado el 2026-11-07.',
+          '**Tarifas H100 bajo demanda publicadas más bajas entre los 8, comparando el nivel Secure Cloud de Runpod (variante indicada, según la página de precios de cada proveedor):** Runpod Secure Cloud H100 PCIe desde $2.89/h (la página de precios de Runpod no lista tarifas de Community Cloud); Lambda H100 PCIe $3.79/h; DigitalOcean H100 $4.41/h (variante no indicada por el proveedor, listada como NVIDIA HGX H100). Runpod leído el 23 de diciembre de 2026, Lambda leído el 2026-11-22, DigitalOcean comprobado el 2026-11-07.',
           '**Cero tarifas de egress según los proveedores:** CoreWeave lista $0 por la transferencia de datos hacia Internet, y Runpod y Lambda indican que no cobran egress ([documentación de Runpod](https://docs.runpod.io/pricing), [Lambda](https://lambda.com/service/gpu-cloud); todo comprobado el 2026-11-06) — AWS, Azure y Google Cloud listan unos $0.087-0.12/GB tras un nivel gratuito de unos 100 GB al mes ([AWS](https://aws.amazon.com/ec2/pricing/on-demand/), [Azure](https://azure.microsoft.com/pricing/details/bandwidth), [Google Cloud](https://cloud.google.com/vpc/network-pricing); nivel gratuito de AWS leído el 2026-11-23, nivel gratuito de Azure y $0.087 leídos el 2026-11-22; confirma los tramos por GB de AWS y Google antes de presupuestar), mientras que la [página de precios](https://www.oracle.com/cloud/networking/pricing/) de Oracle indica como gratuitos los primeros 10 TB al mes.',
           '**Acuerdo reportado:** Reuters informó el 2026-08-31 de un acuerdo de unos $35 mil millones entre Lambda y Anthropic; ninguna de las dos empresas lo había confirmado.',
           '**Listadas solo como nodos de 8 GPU (según la página de precios de cada proveedor; CoreWeave y Oracle comprobados el 2026-11-06, Lambda leído el 2026-11-22):** el H100/H200 de CoreWeave, el A100 80GB de Lambda y el BM.GPU.H100.8 de Oracle (un nodo bare-metal de 8 GPU) — se paga por las 8 GPU aunque se necesiten menos. Lambda vende el H100 SXM en instancias de 1, 2, 4 y 8 GPU.',
@@ -2335,7 +2335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Este es el núcleo editorial de la página: DigitalOcean no gana cada categoría, y no necesita hacerlo — gana la que importa para la mayoría de los lectores de esta página.',
         items: [
           '**Nuestra elección para una startup de IA pequeña:** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — sin configurar políticas IAM para lanzar un primer GPU Droplet, H100 bajo demanda a $4.41/h, sin proceso de ventas empresarial.',
-          '**Nuestra elección para experimentación GPU barata:** [Runpod](https://www.runpod.io/) — Secure Cloud desde $2.89/h, Community Cloud más barato en algunas GPU (RTX 4090 $0.34 frente a $0.89/h), cero tarifas de egress según la documentación de Runpod.',
+          '**Nuestra elección para experimentación GPU barata:** [Runpod](https://www.runpod.io/) — Secure Cloud desde $2.89/h (RTX 4090 $0.89/h), cero tarifas de egress según la documentación de Runpod.',
           '**Nuestra elección para entrenamiento de IA a gran escala:** [CoreWeave](https://www.coreweave.com/) — nodos HGX de 8 GPU especializados que, según nuestra evaluación, están pensados para entrenamiento distribuido multi-nodo.',
           '**Nuestra elección para investigadores de ML:** [Lambda](https://lambda.ai/) — plataforma GPU-first, entornos ML preconfigurados, mencionada en un acuerdo reportado de $35 mil millones con Anthropic.',
           '**Nuestra elección como nube empresarial:** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — un amplio catálogo de IA gestionado y un amplio programa de cumplimiento.',
@@ -2382,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Proveedor: '[Runpod](#runpod)',
             'Enfoque GPU': 'Desarrollo/inferencia flexible',
             'Precio H100': 'Desde $2.89/h (Secure Cloud)',
-            'Spot / reservado': 'Spot no publicado (Community Cloud: más barato)',
+            'Spot / reservado': 'Spot no publicado',
             'Multi-GPU': 'Sí, por Pod',
             'Transferencia de datos': 'Gratis (según el proveedor, 2026-11-06)',
             'Mejor caso de uso': 'Experimentación, inferencia',
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod: nuestra elección para una nube GPU económica',
         content:
-          '**Runpod ofrece algunas de las tarifas H100 más bajas de esta página y es el competidor más directo de DigitalOcean para un desarrollador de IA sensible al precio.** [Runpod](https://www.runpod.io/) se divide en dos niveles: **Secure Cloud** (RTX 4090 $0.89/h, A100 SXM $2.19/h, H100 PCIe $2.89/h, H100 NVL $3.19/h, H200 $5.29/h, B200 $7.99/h; leído el 2026-11-22) (la [documentación](https://docs.runpod.io/pods/choose-a-pod) de Runpod indica una fiabilidad «High redundancy», comprobado el 03-11-2026), y **Community Cloud** (RTX 4090 $0.34/h, A100 SXM $1.39/h, H100 PCIe $1.99/h) — un mercado entre pares con un descuento adicional, cuya fiabilidad Runpod indica como «Variable» y para el que sus [términos](https://www.runpod.io/legal/terms-of-service) establecen que Runpod «does not make any specific uptime warranties» (comprobado el 03-11-2026). Runpod también opera un nivel **serverless** que factura por segundo de ejecución activa (H100 a $5.89/h), construido específicamente para cargas de inferencia que escalan a cero entre solicitudes. La página de precios de Runpod no lista un nivel Spot, y su [documentación](https://docs.runpod.io/pricing) indica que los Pods no tienen tarifas de entrada ni de salida de datos (comprobado el 2026-11-06), como CoreWeave y Lambda.',
+          '**Runpod ofrece algunas de las tarifas H100 más bajas de esta página y es el competidor más directo de DigitalOcean para un desarrollador de IA sensible al precio.** [Runpod](https://www.runpod.io/) se divide en dos niveles: **Secure Cloud** (RTX 4090 $0.89/h, A100 SXM $2.19/h, H100 PCIe $2.89/h, H100 NVL $3.19/h, H200 $5.29/h, B200 $8.99/h; leído el 23 de diciembre de 2026) (la [documentación](https://docs.runpod.io/pods/choose-a-pod) de Runpod indica una fiabilidad «High redundancy», comprobado el 03-11-2026), y **Community Cloud** — un mercado entre pares para el que la página de precios no lista tarifas, cuya fiabilidad Runpod indica como «Variable» y para el que sus [términos](https://www.runpod.io/legal/terms-of-service) establecen que Runpod «does not make any specific uptime warranties» (comprobado el 03-11-2026). Runpod también opera un nivel **serverless** que factura por segundo de ejecución activa (H100 a $5.89/h), construido específicamente para cargas de inferencia que escalan a cero entre solicitudes. La página de precios de Runpod no lista un nivel Spot, y su [documentación](https://docs.runpod.io/pricing) indica que los Pods no tienen tarifas de entrada ni de salida de datos (comprobado el 2026-11-06), como CoreWeave y Lambda.',
         bestFor: 'Desarrolladores y cargas de inferencia sensibles al precio o que quieren facturación serverless que escala a cero.',
         avoidIf: 'Necesitas un compromiso contractual de disponibilidad (los términos de Runpod excluyen garantías de disponibilidad específicas para Community Cloud; consulta sus términos actuales para Secure Cloud) o un amplio catálogo de servicios de IA gestionados — Runpod no está orientado a empresa como AWS o Azure.',
         costNote: 'Runpod hace más creíble la recomendación de DigitalOcean, no menos: DigitalOcean gana en simplicidad y pulido de consola, Runpod en precio bruto y flexibilidad para desarrolladores que quieren eso.',
@@ -2571,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Consultar precios de Runpod',
           },
         ],
@@ -2664,7 +2664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean vs. Runpod',
-            text: 'Elige DigitalOcean si el pulido de la consola y una tarifa agrupada predecible importan más que una tarifa horaria menor. Elige Runpod si quieres la tarifa bajo demanda de Secure Cloud más baja entre los proveedores comparados en esta página (Community Cloud es aún más barato, pero no ofrece ninguna garantía de disponibilidad específica), facturación serverless que escala a cero o cero egress según el proveedor, y aceptas que los términos de Runpod no dan ninguna garantía de disponibilidad específica para Community Cloud.',
+            text: 'Elige DigitalOcean si el pulido de la consola y una tarifa agrupada predecible importan más que una tarifa horaria menor. Elige Runpod si quieres la tarifa bajo demanda de Secure Cloud más baja entre los proveedores comparados en esta página, facturación serverless que escala a cero o cero egress según el proveedor, y aceptas que los términos de Runpod no dan ninguna garantía de disponibilidad específica para Community Cloud.',
           },
           {
             title: 'DigitalOcean vs. Lambda',
@@ -2719,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: '¿Cuánta GPU en la nube necesitas realmente?',
         content:
-          'Escenarios aproximados para calibrar un presupuesto, usando la tarifa bajo demanda confirmada más baja de cada nivel en esta página (tarifas comprobadas del 2026-11-03 al 2026-11-07, con la fecha de cada proveedor en las fuentes, las tarifas de Runpod y Lambda leídas el 2026-11-22); los rangos son cálculos ilustrativos (número de GPU x tarifa horaria x 730 h), no presupuestos — verifica los precios actuales antes de comprometerte, ya que las tarifas de GPU en la nube cambian con frecuencia.',
+          'Escenarios aproximados para calibrar un presupuesto, usando la tarifa bajo demanda confirmada más baja de cada nivel en esta página (tarifas comprobadas del 2026-11-03 al 2026-11-07, con la fecha de cada proveedor en las fuentes, las tarifas de Runpod leídas el 23 de diciembre de 2026 y las de Lambda el 2026-11-22); los rangos son cálculos ilustrativos (número de GPU x tarifa horaria x 730 h), no presupuestos — verifica los precios actuales antes de comprometerte, ya que las tarifas de GPU en la nube cambian con frecuencia.',
         columns: ['Escenario', 'Número de GPU', 'Costo mensual ilustrativo (730 h)'],
         rows: [
           {
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Precios de GPU Droplets de DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets) — H100 bajo demanda $4.41/GPU-hora, reservado 12 meses $3.26/GPU-hora, 15,000 GiB de transferencia incluidos; los precios pueden cambiar, verificados el 2026-11-07.',
           '[Precios bajo demanda de EC2 en AWS](https://aws.amazon.com/ec2/pricing/on-demand/) y [tipos de instancia P5](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge $55.04/h bajo demanda en US East (N. Virginia), Linux ($6.88/GPU-hora); 100 GB de transferencia saliente gratis al mes; los precios cambian, verificados el 2026-11-07.',
           '[Precios de GPU de CoreWeave](https://www.coreweave.com/pricing) — nodo H100 de 8 GPU $49.24/h ($6.16/h por GPU), nodo H200 $50.44/h; nodo H100 Spot $19.71/h (Norteamérica, aproximadamente 60% por debajo del bajo demanda); hasta 60% de descuento por uso comprometido; transferencia de datos a Internet listada como gratuita; comprobado el 2026-11-06.',
-          '[Precios de Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/h, A100 SXM $2.19/h, H100 PCIe $2.89/h, H100 NVL $3.19/h, H200 $5.29/h, B200 $7.99/h; Community Cloud RTX 4090 $0.34/h, A100 SXM $1.39/h, H100 PCIe $1.99/h; serverless H100 $5.89/h; leído el 2026-11-22. [Documentación de Runpod: precios](https://docs.runpod.io/pricing) — los Pods no tienen tarifas de entrada ni de salida de datos.',
+          '[Precios de Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/h, A100 SXM $2.19/h, H100 PCIe $2.89/h, H100 NVL $3.19/h, H200 $5.29/h, B200 $8.99/h; serverless H100 $5.89/h; sin tarifas de Community Cloud listadas; leído el 23 de diciembre de 2026. [Documentación de Runpod: precios](https://docs.runpod.io/pricing) — los Pods no tienen tarifas de entrada ni de salida de datos.',
           '[Documentación de Runpod: Secure Cloud vs. Community Cloud](https://docs.runpod.io/pods/choose-a-pod) y [términos de servicio de Runpod](https://www.runpod.io/legal/terms-of-service) — fiabilidad indicada como «High redundancy» (Secure Cloud) y «Variable» (Community Cloud); los términos establecen que Runpod «does not make any specific uptime warranties» para Community Cloud. [SLA de los GPU Droplets de DigitalOcean](https://www.digitalocean.com/sla/gpu-droplets) — 99 % de disponibilidad al mes, medida por nodo de servidor. Todo comprobado el 03-11-2026.',
           '[Precios de Lambda GPU Cloud](https://lambda.com/pricing) — H100 PCIe $3.79/h, H100 SXM $4.59-4.89/h según el número de GPU, A100 40GB $1.99/h, A100 80GB (8x) $3.19/h; leído directamente el 2026-11-22. La [página de GPU Cloud](https://lambda.com/service/gpu-cloud) de Lambda indica «no egress fees» (comprobado el 2026-11-06).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — informe de Reuters del 2026-08-31 que cita una fuente no identificada (el Wall Street Journal lo publicó primero); no confirmado por las empresas; número de GPU y duración del contrato no divulgados.',
@@ -2822,7 +2822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la GPU en la nube más barata?',
-            a: 'Entre los 8 proveedores comparados aquí, Runpod (Secure Cloud H100 PCIe desde $2.89/h; su Community Cloud lista H100 PCIe desde $1.99/h, con fiabilidad variable) y Lambda (H100 PCIe $3.79/h) listan las tarifas H100 bajo demanda más bajas entre las páginas de proveedores leídas para esta comparativa, seguidos de DigitalOcean a $4.41/h. Los niveles no son comparables de igual a igual (PCIe frente a HGX, Community frente a Secure Cloud), las tarifas cambian con frecuencia y proveedores fuera de estos 8, como las nubes de tipo marketplace, pueden listar tarifas menores. Runpod, CoreWeave y Lambda también indican que no cobran egress, lo que puede reducir aún más el costo total en cargas con mucha transferencia de datos. Las tarifas de DigitalOcean y AWS se verificaron el 2026-11-07; las de Runpod y Lambda se leyeron el 2026-11-22. DigitalOcean no indica la variante de su H100.',
+            a: 'Entre los 8 proveedores comparados aquí, Runpod (Secure Cloud H100 PCIe desde $2.89/h; su página de precios no lista tarifas de Community Cloud) y Lambda (H100 PCIe $3.79/h) listan las tarifas H100 bajo demanda más bajas entre las páginas de proveedores leídas para esta comparativa, seguidos de DigitalOcean a $4.41/h. Los niveles no son comparables de igual a igual (PCIe frente a HGX), las tarifas cambian con frecuencia y proveedores fuera de estos 8, como las nubes de tipo marketplace, pueden listar tarifas menores. Runpod, CoreWeave y Lambda también indican que no cobran egress, lo que puede reducir aún más el costo total en cargas con mucha transferencia de datos. Las tarifas de DigitalOcean y AWS se verificaron el 2026-11-07; las de Runpod se leyeron el 23 de diciembre de 2026 y las de Lambda el 2026-11-22. DigitalOcean no indica la variante de su H100.',
           },
           {
             q: '¿Qué nube es la mejor para inferencia de IA?',
@@ -2865,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -2965,7 +2965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Fatos rápidos',
         items: [
-          '**Menores tarifas de H100 sob demanda listadas entre os 8, comparando o nível Secure Cloud da Runpod (variante indicada, conforme a página de preços de cada provedor):** Runpod Secure Cloud H100 PCIe a partir de $2,89/h (sua Community Cloud entre pares lista o H100 PCIe a partir de $1,99/h, com confiabilidade variável e sem garantia específica de disponibilidade); Lambda H100 PCIe $3,79/h; DigitalOcean H100 $4,41/h (variante não indicada pelo provedor, listada como NVIDIA HGX H100). Runpod e Lambda lidos em 22/11/2026, DigitalOcean verificado em 07/11/2026.',
+          '**Menores tarifas de H100 sob demanda listadas entre os 8, comparando o nível Secure Cloud da Runpod (variante indicada, conforme a página de preços de cada provedor):** Runpod Secure Cloud H100 PCIe a partir de $2,89/h (a página de preços da Runpod não lista tarifas da Community Cloud); Lambda H100 PCIe $3,79/h; DigitalOcean H100 $4,41/h (variante não indicada pelo provedor, listada como NVIDIA HGX H100). Runpod lido em 23/12/2026, Lambda lido em 22/11/2026, DigitalOcean verificado em 07/11/2026.',
           '**Zero taxas de egress segundo os provedores:** a CoreWeave lista $0 para transferência de dados para a internet, e Runpod e Lambda afirmam não cobrar egress ([documentação da Runpod](https://docs.runpod.io/pricing), [Lambda](https://lambda.com/service/gpu-cloud); tudo verificado em 06/11/2026) — AWS, Azure e Google Cloud listam cerca de $0,087-0,12/GB após um nível grátis de cerca de 100 GB por mês ([AWS](https://aws.amazon.com/ec2/pricing/on-demand/), [Azure](https://azure.microsoft.com/pricing/details/bandwidth), [Google Cloud](https://cloud.google.com/vpc/network-pricing); nível grátis da AWS lido em 23/11/2026, nível grátis da Azure e $0,087 lidos em 22/11/2026; confirme as faixas por GB da AWS e do Google antes de orçar), enquanto a [página de preços](https://www.oracle.com/cloud/networking/pricing/) da Oracle lista os primeiros 10 TB por mês como grátis.',
           '**Acordo reportado:** a Reuters informou em 31/08/2026 um acordo de cerca de $35 bilhões entre Lambda e Anthropic; nenhuma das duas empresas o havia confirmado.',
           '**Listadas apenas como nós de 8 GPU (conforme a página de preços de cada provedor; CoreWeave e Oracle verificados em 06/11/2026, Lambda lido em 22/11/2026):** o H100/H200 da CoreWeave, o A100 80GB da Lambda e o BM.GPU.H100.8 da Oracle (um nó bare-metal de 8 GPU) — você paga por 8 GPUs mesmo precisando de menos. A Lambda vende o H100 SXM em instâncias de 1, 2, 4 e 8 GPUs.',
@@ -3042,7 +3042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Este é o núcleo editorial da página: o DigitalOcean não vence todas as categorias, e não precisa — ele vence a que importa para a maioria dos leitores desta página.',
         items: [
           '**Nossa escolha para uma startup de IA pequena:** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — sem configurar políticas IAM para iniciar um primeiro GPU Droplet, H100 sob demanda a $4,41/h, sem processo de vendas corporativo.',
-          '**Nossa escolha para experimentação GPU barata:** [Runpod](https://www.runpod.io/) — Secure Cloud a partir de $2,89/h, Community Cloud mais barato em algumas GPUs (RTX 4090 $0,34 contra $0,89/h), zero taxas de egress segundo a documentação da Runpod.',
+          '**Nossa escolha para experimentação GPU barata:** [Runpod](https://www.runpod.io/) — Secure Cloud a partir de $2,89/h (RTX 4090 $0,89/h), zero taxas de egress segundo a documentação da Runpod.',
           '**Nossa escolha para treinamento de IA em grande escala:** [CoreWeave](https://www.coreweave.com/) — nós HGX de 8 GPU especializados que, na nossa avaliação, são feitos para treinamento distribuído multi-nó.',
           '**Nossa escolha para pesquisadores de ML:** [Lambda](https://lambda.ai/) — plataforma GPU-first, ambientes de ML pré-configurados, citada em um acordo reportado de $35 bi com a Anthropic.',
           '**Nossa escolha como nuvem empresarial:** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — um amplo catálogo de IA gerenciado e um amplo programa de conformidade.',
@@ -3089,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Provedor: '[Runpod](#runpod)',
             'Foco em GPU': 'Dev/inferência flexível',
             'Preço H100': 'A partir de $2,89/h (Secure Cloud)',
-            'Spot / reservado': 'Spot não listado (Community Cloud: mais barato)',
+            'Spot / reservado': 'Spot não listado',
             'Multi-GPU': 'Sim, por Pod',
             'Transferência de dados': 'Grátis (segundo o provedor, 06/11/2026)',
             'Melhor caso de uso': 'Experimentação, inferência',
@@ -3269,7 +3269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod: nossa escolha para nuvem GPU econômica',
         content:
-          '**A Runpod oferece algumas das menores tarifas de H100 desta página e é a concorrente mais direta do DigitalOcean para um desenvolvedor de IA sensível a preço.** A [Runpod](https://www.runpod.io/) se divide em dois níveis: **Secure Cloud** (RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $7,99/h; lido em 22/11/2026) (a [documentação](https://docs.runpod.io/pods/choose-a-pod) da Runpod indica confiabilidade “High redundancy”, verificado em 03/11/2026), e **Community Cloud** (RTX 4090 $0,34/h, A100 SXM $1,39/h, H100 PCIe $1,99/h) — um marketplace entre pares com desconto adicional, cuja confiabilidade a Runpod indica como “Variable” e para o qual seus [termos](https://www.runpod.io/legal/terms-of-service) afirmam que a Runpod “does not make any specific uptime warranties” (verificado em 03/11/2026). A Runpod também opera um nível **serverless** cobrado por segundo de execução ativa (H100 a $5,89/h), construído especificamente para cargas de inferência que escalam a zero entre requisições. A página de preços da Runpod não lista um nível Spot, e sua [documentação](https://docs.runpod.io/pricing) indica que os Pods não têm taxas de entrada nem de saída de dados (verificado em 06/11/2026), como CoreWeave e Lambda.',
+          '**A Runpod oferece algumas das menores tarifas de H100 desta página e é a concorrente mais direta do DigitalOcean para um desenvolvedor de IA sensível a preço.** A [Runpod](https://www.runpod.io/) se divide em dois níveis: **Secure Cloud** (RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $8,99/h; lido em 23/12/2026) (a [documentação](https://docs.runpod.io/pods/choose-a-pod) da Runpod indica confiabilidade “High redundancy”, verificado em 03/11/2026), e **Community Cloud** — um marketplace entre pares para o qual a página de preços não lista tarifas, cuja confiabilidade a Runpod indica como “Variable” e para o qual seus [termos](https://www.runpod.io/legal/terms-of-service) afirmam que a Runpod “does not make any specific uptime warranties” (verificado em 03/11/2026). A Runpod também opera um nível **serverless** cobrado por segundo de execução ativa (H100 a $5,89/h), construído especificamente para cargas de inferência que escalam a zero entre requisições. A página de preços da Runpod não lista um nível Spot, e sua [documentação](https://docs.runpod.io/pricing) indica que os Pods não têm taxas de entrada nem de saída de dados (verificado em 06/11/2026), como CoreWeave e Lambda.',
         bestFor: 'Desenvolvedores e cargas de inferência sensíveis a preço ou que querem cobrança serverless que escala a zero.',
         avoidIf: 'Você precisa de um compromisso contratual de disponibilidade (os termos da Runpod excluem garantias específicas de disponibilidade para a Community Cloud; consulte os termos atuais para a Secure Cloud) ou um amplo catálogo de serviços de IA gerenciados — a Runpod não é orientada a empresa como AWS ou Azure.',
         costNote: 'A Runpod torna a recomendação do DigitalOcean mais crível, não menos: o DigitalOcean vence em simplicidade e capricho de console, a Runpod em preço bruto e flexibilidade para desenvolvedores que querem exatamente isso.',
@@ -3278,7 +3278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Ver preços da Runpod',
           },
         ],
@@ -3371,7 +3371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean vs. Runpod',
-            text: 'Escolha o DigitalOcean se o acabamento do console e um preço agrupado previsível importam mais que uma tarifa horária menor. Escolha a Runpod se você quer a menor tarifa sob demanda do Secure Cloud entre os provedores comparados nesta página (a Community Cloud é ainda mais barata, mas não tem garantia específica de disponibilidade), cobrança serverless que escala a zero ou zero egress segundo o provedor, e aceita que os termos da Runpod não dão garantia específica de disponibilidade para a Community Cloud.',
+            text: 'Escolha o DigitalOcean se o acabamento do console e um preço agrupado previsível importam mais que uma tarifa horária menor. Escolha a Runpod se você quer a menor tarifa sob demanda do Secure Cloud entre os provedores comparados nesta página, cobrança serverless que escala a zero ou zero egress segundo o provedor, e aceita que os termos da Runpod não dão garantia específica de disponibilidade para a Community Cloud.',
           },
           {
             title: 'DigitalOcean vs. Lambda',
@@ -3426,7 +3426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: 'Quanta GPU em nuvem você realmente precisa?',
         content:
-          'Cenários aproximados para calibrar um orçamento, usando a tarifa sob demanda confirmada mais baixa de cada nível nesta página (tarifas verificadas de 03/11/2026 a 07/11/2026, com a data de cada provedor nas fontes, exceto as tarifas da Runpod e da Lambda, lidas em 22/11/2026); as faixas são cálculos ilustrativos (número de GPUs x tarifa horária x 730 h), não cotações — verifique os preços atuais antes de se comprometer, já que as tarifas de GPU em nuvem mudam com frequência.',
+          'Cenários aproximados para calibrar um orçamento, usando a tarifa sob demanda confirmada mais baixa de cada nível nesta página (tarifas verificadas de 03/11/2026 a 07/11/2026, com a data de cada provedor nas fontes, exceto as tarifas da Runpod, lidas em 23/12/2026, e da Lambda, lidas em 22/11/2026); as faixas são cálculos ilustrativos (número de GPUs x tarifa horária x 730 h), não cotações — verifique os preços atuais antes de se comprometer, já que as tarifas de GPU em nuvem mudam com frequência.',
         columns: ['Cenário', 'Número de GPUs', 'Custo mensal ilustrativo (730 h)'],
         rows: [
           {
@@ -3497,7 +3497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Preços de GPU Droplets do DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets) — H100 sob demanda $4,41/GPU-hora, reservado 12 meses $3,26/GPU-hora, 15.000 GiB de transferência incluídos; os preços podem mudar, verificados em 07/11/2026.',
           '[Preços sob demanda do EC2 na AWS](https://aws.amazon.com/ec2/pricing/on-demand/) e [tipos de instância P5](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge $55,04/h sob demanda em US East (N. Virginia), Linux ($6,88/GPU-hora); 100 GB de transferência de saída grátis por mês; os preços mudam, verificados em 07/11/2026.',
           '[Preços de GPU da CoreWeave](https://www.coreweave.com/pricing) — nó H100 de 8 GPUs $49,24/h ($6,16/h por GPU), nó H200 $50,44/h; nó H100 Spot $19,71/h (América do Norte, cerca de 60% abaixo do sob demanda); até 60% de desconto em uso comprometido; transferência de dados para a internet listada como grátis; verificado em 06/11/2026.',
-          '[Preços da Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $7,99/h; Community Cloud RTX 4090 $0,34/h, A100 SXM $1,39/h, H100 PCIe $1,99/h; serverless H100 $5,89/h; lido em 22/11/2026. [Documentação da Runpod: preços](https://docs.runpod.io/pricing) — os Pods não têm taxas de entrada nem de saída de dados.',
+          '[Preços da Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0,89/h, A100 SXM $2,19/h, H100 PCIe $2,89/h, H100 NVL $3,19/h, H200 $5,29/h, B200 $8,99/h; serverless H100 $5,89/h; sem tarifas da Community Cloud listadas; lido em 23/12/2026. [Documentação da Runpod: preços](https://docs.runpod.io/pricing) — os Pods não têm taxas de entrada nem de saída de dados.',
           '[Documentação da Runpod: Secure Cloud vs. Community Cloud](https://docs.runpod.io/pods/choose-a-pod) e [termos de serviço da Runpod](https://www.runpod.io/legal/terms-of-service) — confiabilidade indicada como “High redundancy” (Secure Cloud) e “Variable” (Community Cloud); os termos afirmam que a Runpod “does not make any specific uptime warranties” para a Community Cloud. [SLA dos GPU Droplets do DigitalOcean](https://www.digitalocean.com/sla/gpu-droplets) — 99% de disponibilidade por mês, medida por nó de servidor. Tudo verificado em 03/11/2026.',
           '[Preços da Lambda GPU Cloud](https://lambda.com/pricing) — H100 PCIe $3,79/h, H100 SXM $4,59-4,89/h conforme o número de GPUs, A100 40GB $1,99/h, A100 80GB (8x) $3,19/h; lido diretamente em 22/11/2026. A [página de GPU Cloud](https://lambda.com/service/gpu-cloud) da Lambda indica “no egress fees” (verificado em 06/11/2026).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — reportagem da Reuters de 31/08/2026 citando uma fonte não identificada (o Wall Street Journal publicou primeiro); não confirmado pelas empresas; número de GPUs e duração do contrato não divulgados.',
@@ -3529,7 +3529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a GPU em nuvem mais barata?',
-            a: 'Entre os 8 provedores comparados aqui, Runpod (Secure Cloud H100 PCIe a partir de $2,89/h; sua Community Cloud lista o H100 PCIe a partir de $1,99/h, com confiabilidade variável) e Lambda (H100 PCIe $3,79/h) listam as menores tarifas H100 sob demanda entre as páginas dos provedores lidas para esta comparação, seguidas pelo DigitalOcean a $4,41/h. Os níveis não são equivalentes (PCIe vs. HGX, Community vs. Secure Cloud), as tarifas mudam com frequência e provedores fora destes 8, como nuvens de marketplace, podem listar valores menores. Runpod, CoreWeave e Lambda também afirmam não cobrar egress, o que pode reduzir ainda mais o custo total em cargas com muita transferência de dados. As tarifas do DigitalOcean e da AWS foram verificadas em 07/11/2026; as da Runpod e da Lambda foram lidas em 22/11/2026. O DigitalOcean não indica a variante do seu H100.',
+            a: 'Entre os 8 provedores comparados aqui, Runpod (Secure Cloud H100 PCIe a partir de $2,89/h; a página de preços dela não lista tarifas da Community Cloud) e Lambda (H100 PCIe $3,79/h) listam as menores tarifas H100 sob demanda entre as páginas dos provedores lidas para esta comparação, seguidas pelo DigitalOcean a $4,41/h. Os níveis não são equivalentes (PCIe vs. HGX), as tarifas mudam com frequência e provedores fora destes 8, como nuvens de marketplace, podem listar valores menores. Runpod, CoreWeave e Lambda também afirmam não cobrar egress, o que pode reduzir ainda mais o custo total em cargas com muita transferência de dados. As tarifas do DigitalOcean e da AWS foram verificadas em 07/11/2026; as da Runpod foram lidas em 23/12/2026 e as da Lambda em 22/11/2026. O DigitalOcean não indica a variante do seu H100.',
           },
           {
             q: 'Qual nuvem é a melhor para inferência de IA?',
@@ -3572,7 +3572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -3672,7 +3672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'クイックファクト',
         items: [
-          '**8社の中で最も低いオンデマンドH100の掲載料金（RunpodはSecure Cloud階層で比較、バリアント明記、各社の料金ページによる）：** Runpod Secure Cloud H100 PCIeが$2.89/時から（ピアツーピアのCommunity CloudはH100 PCIeが$1.99/時からですが、信頼性は変動し、具体的な稼働率保証はありません）、Lambda H100 PCIeが$3.79/時、DigitalOcean H100は$4.41/時（ベンダーはバリアントを明記しておらず、NVIDIA HGX H100として掲載）。RunpodとLambdaは2026年11月22日、DigitalOceanは2026年11月7日に確認。',
+          '**8社の中で最も低いオンデマンドH100の掲載料金（RunpodはSecure Cloud階層で比較、バリアント明記、各社の料金ページによる）：** Runpod Secure Cloud H100 PCIeが$2.89/時から（RunpodのCommunity Cloudの料金は料金ページに掲載されていません）、Lambda H100 PCIeが$3.79/時、DigitalOcean H100は$4.41/時（ベンダーはバリアントを明記しておらず、NVIDIA HGX H100として掲載）。Runpodは2026年12月23日に読み取り、Lambdaは2026年11月22日、DigitalOceanは2026年11月7日に確認。',
           '**egress料金ゼロ（ベンダー表明）：** CoreWeaveはインターネットへのデータ転送を$0と掲載し、RunpodとLambdaはegress料金を請求しないと明記しています（[Runpodドキュメント](https://docs.runpod.io/pricing)、[Lambda](https://lambda.com/service/gpu-cloud)、いずれも2026年11月6日確認）——AWS、Azure、Google Cloudは月間約100GBの無料枠の後に約$0.087-0.12/GBを掲載しており（[AWS](https://aws.amazon.com/ec2/pricing/on-demand/)、[Azure](https://azure.microsoft.com/pricing/details/bandwidth)、[Google Cloud](https://cloud.google.com/vpc/network-pricing)。AWSの無料枠は2026年11月23日、Azureの無料枠と$0.087は2026年11月22日に確認。AWSとGoogleのGB単価は予算化の前に要確認）、Oracleは[料金ページ](https://www.oracle.com/cloud/networking/pricing/)で月間最初の10TBを無料と記載しています。',
           '**報じられた契約：** Reutersは2026年8月31日、LambdaとAnthropicの約$350億の契約を報じました。両社は確認していません。',
           '**8GPUノードとしてのみ掲載（各社の料金ページによる。CoreWeaveとOracleは2026年11月6日確認、Lambdaは2026年11月22日に確認）：** CoreWeaveのH100/H200、LambdaのA100 80GB、OracleのBM.GPU.H100.8（8GPUベアメタルノード）——必要な数が少なくても8基分を支払います。LambdaはH100 SXMを1・2・4・8GPUのインスタンスで販売しています。',
@@ -3749,7 +3749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'これはこのページの編集の核心です：DigitalOceanはすべてのカテゴリで勝つわけではなく、その必要もありません——このページのほとんどの読者にとって重要な1つで勝っています。',
         items: [
           '**小規模AIスタートアップ向けの当サイトの推奨：** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets)——最初のGPU Dropletの起動にIAMポリシー設定が不要、オンデマンドH100が$4.41/時、エンタープライズ営業プロセス不要。',
-          '**安価なGPU実験向けの当サイトの推奨：** [Runpod](https://www.runpod.io/)——Secure Cloudが$2.89/時から、Community Cloudは一部のGPUでさらに安価（RTX 4090は$0.34/時、Secure Cloudは$0.89/時）、egress料金なし（Runpodのドキュメントによる）。',
+          '**安価なGPU実験向けの当サイトの推奨：** [Runpod](https://www.runpod.io/)——Secure Cloudが$2.89/時から（RTX 4090は$0.89/時）、egress料金なし（Runpodのドキュメントによる）。',
           '**大規模AI学習向けの当サイトの推奨：** [CoreWeave](https://www.coreweave.com/)——当サイトの評価では分散マルチノード学習向けに構築された、GPU特化型8GPU HGXノード。',
           '**ML研究者向けの当サイトの推奨：** [Lambda](https://lambda.ai/)——GPU-firstプラットフォーム、事前設定されたML環境、Anthropicとの報道された$350億の契約にも名前が挙がっています。',
           '**エンタープライズクラウドとしての当サイトの推奨：** [AWS](https://aws.amazon.com/ec2/instance-types/p5/)——幅広いマネージドAIカタログとコンプライアンスプログラム。',
@@ -3796,7 +3796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             プロバイダー: '[Runpod](#runpod)',
             'GPUフォーカス': '柔軟な開発／推論',
             'H100価格': '$2.89/時から（Secure Cloud）',
-            'スポット／予約': 'スポット記載なし（Community Cloud：より安価）',
+            'スポット／予約': 'スポット記載なし',
             'マルチGPU': 'あり、Pod単位',
             'データ転送': '無料（ベンダー表明、2026年11月6日）',
             '最適な利用ケース': '実験、推論',
@@ -3976,7 +3976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod：コストパフォーマンスGPUクラウド向けの当サイトの推奨',
         content:
-          '**Runpodはこのページでも特に低いH100料金を提供するクラウドであり、価格に敏感なAI開発者にとってDigitalOceanの最も直接的な競合です。** [Runpod](https://www.runpod.io/)は2つの階層に分かれます：**Secure Cloud**（Runpodの[ドキュメント](https://docs.runpod.io/pods/choose-a-pod)は信頼性を「High redundancy」と記載、2026年11月3日確認；RTX 4090 $0.89/時、A100 SXM $2.19/時、H100 PCIe $2.89/時、H100 NVL $3.19/時、H200 $5.29/時、B200 $7.99/時；2026年11月22日確認）と、さらに割安なピアツーピアのマーケットプレイスである**Community Cloud**（RTX 4090 $0.34/時、A100 SXM $1.39/時、H100 PCIe $1.99/時）です。Runpodはその信頼性を「Variable」と記載し、[利用規約](https://www.runpod.io/legal/terms-of-service)では「does not make any specific uptime warranties」（具体的な稼働率保証は行わない）と明記しています（2026年11月3日確認）。Runpodはまた、アクティブな実行秒単位で課金する**サーバーレス**階層も運用しており（H100は$5.89/時）、リクエスト間でゼロにスケールする推論ワークロード向けに特化して構築されています。Runpodの料金ページにはSpot階層の記載がなく、[ドキュメント](https://docs.runpod.io/pricing)ではPodにデータのイングレス・egress料金はかからないとされています（2026年11月6日確認）。CoreWeaveやLambdaも同様です。',
+          '**Runpodはこのページでも特に低いH100料金を提供するクラウドであり、価格に敏感なAI開発者にとってDigitalOceanの最も直接的な競合です。** [Runpod](https://www.runpod.io/)は2つの階層に分かれます：**Secure Cloud**（Runpodの[ドキュメント](https://docs.runpod.io/pods/choose-a-pod)は信頼性を「High redundancy」と記載、2026年11月3日確認；RTX 4090 $0.89/時、A100 SXM $2.19/時、H100 PCIe $2.89/時、H100 NVL $3.19/時、H200 $5.29/時、B200 $8.99/時；2026年12月23日に読み取り）と、ピアツーピアのマーケットプレイスで料金ページに料金が掲載されていない**Community Cloud**です。Runpodはその信頼性を「Variable」と記載し、[利用規約](https://www.runpod.io/legal/terms-of-service)では「does not make any specific uptime warranties」（具体的な稼働率保証は行わない）と明記しています（2026年11月3日確認）。Runpodはまた、アクティブな実行秒単位で課金する**サーバーレス**階層も運用しており（H100は$5.89/時）、リクエスト間でゼロにスケールする推論ワークロード向けに特化して構築されています。Runpodの料金ページにはSpot階層の記載がなく、[ドキュメント](https://docs.runpod.io/pricing)ではPodにデータのイングレス・egress料金はかからないとされています（2026年11月6日確認）。CoreWeaveやLambdaも同様です。',
         bestFor: '価格に敏感で、ゼロにスケールするサーバーレス課金を求める開発者と推論ワークロード。',
         avoidIf: '契約上の稼働率コミットメント（Runpodの利用規約はCommunity Cloudについて具体的な稼働率保証を除外しています。Secure Cloudは現行の規約を確認してください）や幅広いマネージドAIサービスカタログが必要な場合——RunpodはAWSやAzureほどエンタープライズ志向ではありません。',
         costNote: 'RunpodはDigitalOceanの推奨をより信頼できるものにします、その逆ではありません：DigitalOceanはシンプルさとコンソールの磨き上げで勝り、Runpodはそれを望む開発者にとっての生の価格と柔軟性で勝ります。',
@@ -3985,7 +3985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Runpodの価格を確認',
           },
         ],
@@ -4078,7 +4078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean vs. Runpod',
-            text: 'コンソールの磨き上げと予測可能なバンドル価格が、時間あたりレートの低さより重要ならDigitalOceanを選んでください。このページで比較したプロバイダーの中で最も低いSecure Cloudのオンデマンドレート（Community Cloudはさらに安価ですが、具体的な稼働率保証はありません）、ゼロにスケールするサーバーレス課金、ベンダー表明のegress料金ゼロを求め、Runpodの利用規約がCommunity Cloudに具体的な稼働率保証を付けていないことを受け入れられるならRunpodを選んでください。',
+            text: 'コンソールの磨き上げと予測可能なバンドル価格が、時間あたりレートの低さより重要ならDigitalOceanを選んでください。このページで比較したプロバイダーの中で最も低いSecure Cloudのオンデマンドレート、ゼロにスケールするサーバーレス課金、ベンダー表明のegress料金ゼロを求め、Runpodの利用規約がCommunity Cloudに具体的な稼働率保証を付けていないことを受け入れられるならRunpodを選んでください。',
           },
           {
             title: 'DigitalOcean vs. Lambda',
@@ -4133,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: '実際にどれだけのクラウドGPUが必要か',
         content:
-          'このページの各階層の最も安い確認済みオンデマンドレート（レートは2026-11-03から2026-11-07にかけて確認、RunpodとLambdaのレートは2026年11月22日に確認。ベンダーごとの日付は出典に記載）を使用した、予算感覚をつかむための大まかなシナリオです（範囲はGPU数×時間単価×730時間による目安の計算であり、見積りではありません）——クラウドGPUレートは頻繁に変わるため、確約する前に現在の価格を確認してください。',
+          'このページの各階層の最も安い確認済みオンデマンドレート（レートは2026-11-03から2026-11-07にかけて確認、Runpodのレートは2026年12月23日に読み取り、Lambdaのレートは2026年11月22日に確認。ベンダーごとの日付は出典に記載）を使用した、予算感覚をつかむための大まかなシナリオです（範囲はGPU数×時間単価×730時間による目安の計算であり、見積りではありません）——クラウドGPUレートは頻繁に変わるため、確約する前に現在の価格を確認してください。',
         columns: ['シナリオ', 'GPU数', '目安の月額コスト（730時間）'],
         rows: [
           {
@@ -4204,7 +4204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DigitalOcean GPU Dropletの料金](https://www.digitalocean.com/pricing/gpu-droplets) — H100オンデマンド$4.41/GPU時、12ヶ月予約$3.26/GPU時、転送15,000GiB込み。価格は変更される場合があります（2026年11月7日確認）。',
           '[AWS EC2オンデマンド料金](https://aws.amazon.com/ec2/pricing/on-demand/)と[P5インスタンスタイプ](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge は US East（バージニア北部）・Linuxでオンデマンド$55.04/時（GPUあたり$6.88/時）、アウトバウンド転送は月100GBまで無料。価格は変動します（2026年11月7日確認）。',
           '[CoreWeave GPU価格](https://www.coreweave.com/pricing) — H100 8GPUノード$49.24/時（GPUあたり$6.16/時）、H200ノード$50.44/時；H100 Spotノード$19.71/時（北米、オンデマンドより約60%安い）；コミット利用で最大60%割引；インターネットへのデータ転送は無料と掲載；2026-11-06に確認。',
-          '[Runpod価格](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/時、A100 SXM $2.19/時、H100 PCIe $2.89/時、H100 NVL $3.19/時、H200 $5.29/時、B200 $7.99/時；Community Cloud RTX 4090 $0.34/時、A100 SXM $1.39/時、H100 PCIe $1.99/時；サーバーレスH100 $5.89/時；2026年11月22日に確認。[Runpodドキュメント：料金](https://docs.runpod.io/pricing) — Podにデータのイングレス・egress料金はかかりません。',
+          '[Runpod価格](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/時、A100 SXM $2.19/時、H100 PCIe $2.89/時、H100 NVL $3.19/時、H200 $5.29/時、B200 $8.99/時；サーバーレスH100 $5.89/時；Community Cloudの料金は掲載なし；2026年12月23日に読み取り。[Runpodドキュメント：料金](https://docs.runpod.io/pricing) — Podにデータのイングレス・egress料金はかかりません。',
           '[Runpodドキュメント：Secure CloudとCommunity Cloud](https://docs.runpod.io/pods/choose-a-pod)と[Runpod利用規約](https://www.runpod.io/legal/terms-of-service) — 信頼性は「High redundancy」（Secure Cloud）、「Variable」（Community Cloud）と記載。規約はCommunity Cloudについて「does not make any specific uptime warranties」と明記。[DigitalOcean GPU Droplet SLA](https://www.digitalocean.com/sla/gpu-droplets) — 月間99%の稼働率、サーバーノード単位で測定。いずれも2026-11-03に確認。',
           '[Lambda GPU Cloud価格](https://lambda.com/pricing) — H100 PCIe $3.79/時、H100 SXM はGPU数に応じて$4.59-4.89/時、A100 40GB $1.99/時、A100 80GB（8x）$3.19/時；2026年11月22日に直接確認。Lambdaの[GPU Cloudページ](https://lambda.com/service/gpu-cloud)には「no egress fees」と記載（2026-11-06に確認）。',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — 2026-08-31のReuters報道（匿名の情報源を引用、Wall Street Journalが先に報道）；両社は確認していません；GPU数と契約期間は非開示。',
@@ -4236,7 +4236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '最も安いクラウドGPUは何ですか？',
-            a: 'この比較のために確認したベンダーページの中では、Runpod（Secure Cloud H100 PCIeが$2.89/時から。Community CloudはH100 PCIeが$1.99/時からですが信頼性は変動します）とLambda（H100 PCIeが$3.79/時）がオンデマンドH100の最安レートを掲載しており、次がDigitalOcean（$4.41/時）です。階層は同条件ではなく（PCIe対HGX、Community Cloud対Secure Cloud）、レートは頻繁に変わり、マーケットプレイス型クラウドなどこの8社以外のプロバイダーがより低い料金を掲載している場合もあります。Runpod、CoreWeave、Lambdaもegress料金を請求しないと明記しており、データ転送の多いワークロードでは総コストがさらに下がる可能性があります。DigitalOceanとAWSの料金は2026年11月7日に、RunpodとLambdaの料金は2026年11月22日に確認しました。DigitalOceanはH100のバリアントを明記していません。',
+            a: 'この比較のために確認したベンダーページの中では、Runpod（Secure Cloud H100 PCIeが$2.89/時から。料金ページにCommunity Cloudの料金は掲載されていません）とLambda（H100 PCIeが$3.79/時）がオンデマンドH100の最安レートを掲載しており、次がDigitalOcean（$4.41/時）です。階層は同条件ではなく（PCIe対HGX）、レートは頻繁に変わり、マーケットプレイス型クラウドなどこの8社以外のプロバイダーがより低い料金を掲載している場合もあります。Runpod、CoreWeave、Lambdaもegress料金を請求しないと明記しており、データ転送の多いワークロードでは総コストがさらに下がる可能性があります。DigitalOceanとAWSの料金は2026年11月7日に、Runpodの料金は2026年12月23日に読み取り、Lambdaの料金は2026年11月22日に確認しました。DigitalOceanはH100のバリアントを明記していません。',
           },
           {
             q: 'AI推論に最適なクラウドはどれですか？',
@@ -4279,7 +4279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -4379,7 +4379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '快速概览',
         items: [
-          '**8 家中最低的已列出按需 H100 费率，其中 Runpod 按其 Secure Cloud 层级比较（注明型号，以各服务商定价页为准）：** Runpod Secure Cloud H100 PCIe 起价 $2.89/小时（其对等（点对点）Community Cloud 列出 H100 PCIe 起价 $1.99/小时，但可靠性不固定，也无具体的可用性保证）；Lambda H100 PCIe $3.79/小时；DigitalOcean H100 为 $4.41/小时（服务商未说明具体型号，列为 NVIDIA HGX H100）。Runpod 和 Lambda 读取于 2026 年 11 月 22 日，DigitalOcean 核对于 2026-11-07。',
+          '**8 家中最低的已列出按需 H100 费率，其中 Runpod 按其 Secure Cloud 层级比较（注明型号，以各服务商定价页为准）：** Runpod Secure Cloud H100 PCIe 起价 $2.89/小时（Runpod 定价页面未列出 Community Cloud 价格）；Lambda H100 PCIe $3.79/小时；DigitalOcean H100 为 $4.41/小时（服务商未说明具体型号，列为 NVIDIA HGX H100）。Runpod 读取于 2026 年 12 月 23 日，Lambda 读取于 2026 年 11 月 22 日，DigitalOcean 核对于 2026-11-07。',
           '**零 egress 费用（厂商声明）：** CoreWeave 将发往互联网的数据传输列为 $0，Runpod 和 Lambda 表示不收取 egress 费用（[Runpod 文档](https://docs.runpod.io/pricing)、[Lambda](https://lambda.com/service/gpu-cloud)，均于 2026-11-06 核实）——AWS、Azure 和 Google Cloud 在每月约 100 GB 免费额度后列出约 $0.087-0.12/GB（[AWS](https://aws.amazon.com/ec2/pricing/on-demand/)、[Azure](https://azure.microsoft.com/pricing/details/bandwidth)、[Google Cloud](https://cloud.google.com/vpc/network-pricing)；AWS 免费额度读取于 2026-11-23，Azure 免费额度和 $0.087 读取于 2026-11-22；预算前请再核实 AWS 和 Google 的每 GB 阶梯价），而 Oracle 在其[定价页面](https://www.oracle.com/cloud/networking/pricing/)中将每月前 10 TB 列为免费。',
           '**据报道的协议：** 路透社于 2026-08-31 报道了 Lambda 与 Anthropic 之间约 350 亿美元的协议；两家公司均未确认。',
           '**仅以 8 GPU 节点列出（据各厂商定价页面；CoreWeave 与 Oracle 核实于 2026-11-06，Lambda 读取于 2026-11-22）：** CoreWeave 的 H100/H200、Lambda 的 A100 80GB 和 Oracle 的 BM.GPU.H100.8（8 GPU 裸金属节点）——即使只需要更少数量，也要为全部 8 块付费。Lambda 以 1、2、4 和 8 块 GPU 的实例出售 H100 SXM。',
@@ -4456,7 +4456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '这是本页的编辑核心：DigitalOcean 并非每个类别都胜出，也不需要——它胜出的正是对本页大多数读者而言最重要的那一类。',
         items: [
           '**我们对小型 AI 创业公司的推荐：** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets)——启动首个 GPU Droplet 无需配置 IAM 策略，按需 H100 为 $4.41/小时，无需企业销售流程。',
-          '**我们对低成本 GPU 实验的推荐：** [Runpod](https://www.runpod.io/)——Secure Cloud 起价 $2.89/小时，Community Cloud 在部分 GPU 上更便宜（RTX 4090 为 $0.34 对 $0.89/小时），据 Runpod 文档不收 egress 费用。',
+          '**我们对低成本 GPU 实验的推荐：** [Runpod](https://www.runpod.io/)——Secure Cloud 起价 $2.89/小时（RTX 4090 为 $0.89/小时），据 Runpod 文档不收 egress 费用。',
           '**我们对大规模 AI 训练的推荐：** [CoreWeave](https://www.coreweave.com/)——据我们的评估为分布式多节点训练而构建的 GPU 专业化 8 GPU HGX 节点。',
           '**我们对 ML 研究人员的推荐：** [Lambda](https://lambda.ai/)——GPU 优先平台，预配置 ML 环境，并出现在与 Anthropic 报道中的 350 亿美元协议里。',
           '**我们推荐的企业云：** [AWS](https://aws.amazon.com/ec2/instance-types/p5/)——广泛的托管 AI 目录和合规计划。',
@@ -4503,7 +4503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             服务商: '[Runpod](#runpod)',
             'GPU 定位': '灵活的开发/推理',
             'H100 价格': '起价$2.89/小时（Secure Cloud）',
-            'Spot / 预留': 'Spot 未列出（Community Cloud 更便宜）',
+            'Spot / 预留': 'Spot 未列出',
             '多 GPU': '支持，按Pod',
             '数据传输': '免费（厂商声明，2026-11-06）',
             '最佳使用场景': '实验，推理',
@@ -4683,7 +4683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod：我们对高性价比 GPU 云的推荐',
         content:
-          '**Runpod 提供本页中较低的 H100 费率，也是对价格敏感的 AI 开发者最直接的 DigitalOcean 竞争对手。** [Runpod](https://www.runpod.io/) 分为两个层级：**Secure Cloud**（Runpod [文档](https://docs.runpod.io/pods/choose-a-pod)将其可靠性列为 “High redundancy”，核实于 2026-11-03；RTX 4090 $0.89/小时、A100 SXM $2.19/小时、H100 PCIe $2.89/小时、H100 NVL $3.19/小时、H200 $5.29/小时、B200 $7.99/小时；读取于 2026 年 11 月 22 日），以及价格更低的对等（点对点）市场 **Community Cloud**（RTX 4090 $0.34/小时、A100 SXM $1.39/小时、H100 PCIe $1.99/小时）。Runpod 将其可靠性列为 “Variable”，其[服务条款](https://www.runpod.io/legal/terms-of-service)声明 Runpod “does not make any specific uptime warranties”（核实于 2026-11-03）。Runpod 还运营一个按实际执行秒数计费的 **serverless** 层级（H100 为 $5.89/小时），专为在请求之间缩容至零的推理负载而设计。Runpod 的定价页面未列出 Spot 层级，其[文档](https://docs.runpod.io/pricing)说明 Pod 不收取数据入站或出站费用（于 2026-11-06 核实），CoreWeave 和 Lambda 同样如此。',
+          '**Runpod 提供本页中较低的 H100 费率，也是对价格敏感的 AI 开发者最直接的 DigitalOcean 竞争对手。** [Runpod](https://www.runpod.io/) 分为两个层级：**Secure Cloud**（Runpod [文档](https://docs.runpod.io/pods/choose-a-pod)将其可靠性列为 “High redundancy”，核实于 2026-11-03；RTX 4090 $0.89/小时、A100 SXM $2.19/小时、H100 PCIe $2.89/小时、H100 NVL $3.19/小时、H200 $5.29/小时、B200 $8.99/小时；读取于 2026 年 12 月 23 日），以及定价页面未列出价格的对等（点对点）市场 **Community Cloud**。Runpod 将其可靠性列为 “Variable”，其[服务条款](https://www.runpod.io/legal/terms-of-service)声明 Runpod “does not make any specific uptime warranties”（核实于 2026-11-03）。Runpod 还运营一个按实际执行秒数计费的 **serverless** 层级（H100 为 $5.89/小时），专为在请求之间缩容至零的推理负载而设计。Runpod 的定价页面未列出 Spot 层级，其[文档](https://docs.runpod.io/pricing)说明 Pod 不收取数据入站或出站费用（于 2026-11-06 核实），CoreWeave 和 Lambda 同样如此。',
         bestFor: '对价格敏感，或希望使用缩容至零的 serverless 计费的开发者和推理负载。',
         avoidIf: '你需要合同级的可用性承诺（Runpod 的条款对 Community Cloud 不作具体可用性保证；Secure Cloud 请查看其最新条款）或广泛的托管 AI 服务目录——Runpod 不像 AWS 或 Azure 那样以企业为导向。',
         costNote: 'Runpod 让 DigitalOcean 的推荐更可信而非更弱：DigitalOcean 在简单性和控制台打磨上取胜，Runpod 在原始价格和灵活性上为想要这些的开发者取胜。',
@@ -4692,7 +4692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: '查看 Runpod 价格',
           },
         ],
@@ -4785,7 +4785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean 对比 Runpod',
-            text: '如果控制台打磨和可预测的打包价格比更低的小时费率更重要，请选择 DigitalOcean。如果你想要本页比较的服务商中最低的 Secure Cloud 按需费率（Community Cloud 更便宜，但没有具体的可用性保证）、可缩放到零的无服务器计费或厂商声明的零出站流量费，并能接受 Runpod 条款对 Community Cloud 不作具体可用性保证，请选择 Runpod。',
+            text: '如果控制台打磨和可预测的打包价格比更低的小时费率更重要，请选择 DigitalOcean。如果你想要本页比较的服务商中最低的 Secure Cloud 按需费率、可缩放到零的无服务器计费或厂商声明的零出站流量费，并能接受 Runpod 条款对 Community Cloud 不作具体可用性保证，请选择 Runpod。',
           },
           {
             title: 'DigitalOcean 对比 Lambda',
@@ -4840,7 +4840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: '你到底需要多少云 GPU？',
         content:
-          '基于本页各层级已确认的最低按需费率（费率核实于 2026-11-03 至 2026-11-07，其中 Runpod 和 Lambda 读取于 2026 年 11 月 22 日，各服务商日期见来源）估算预算的粗略场景；区间为示意性计算（GPU 数量 × 小时费率 × 730 小时），并非报价——由于云 GPU 费率经常变动，做出承诺前请核实当前价格。',
+          '基于本页各层级已确认的最低按需费率（费率核实于 2026-11-03 至 2026-11-07，其中 Runpod 读取于 2026 年 12 月 23 日，Lambda 读取于 2026 年 11 月 22 日，各服务商日期见来源）估算预算的粗略场景；区间为示意性计算（GPU 数量 × 小时费率 × 730 小时），并非报价——由于云 GPU 费率经常变动，做出承诺前请核实当前价格。',
         columns: ['场景', 'GPU 数量', '示例月度成本（730小时）'],
         rows: [
           {
@@ -4911,7 +4911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DigitalOcean GPU Droplet 定价](https://www.digitalocean.com/pricing/gpu-droplets) — H100 按需 $4.41/GPU 小时，12 个月预留 $3.26/GPU 小时，含 15,000 GiB 流量；价格可能变动，核对于 2026-11-07。',
           '[AWS EC2 按需定价](https://aws.amazon.com/ec2/pricing/on-demand/)与 [P5 实例类型](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge 在 US East（弗吉尼亚北部）、Linux 下按需 $55.04/小时（每 GPU $6.88/小时）；出站流量每月 100 GB 免费；价格会变动，核对于 2026-11-07。',
           '[CoreWeave GPU 价格](https://www.coreweave.com/pricing) — H100 8 GPU 节点 $49.24/小时（每 GPU $6.16/小时），H200 节点 $50.44/小时；H100 Spot 节点 $19.71/小时（北美，比按需低约 60%）；承诺使用最多可享 60% 折扣；发往互联网的数据传输列为免费；于 2026-11-06 核实。',
-          '[Runpod 价格](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/小时，A100 SXM $2.19/小时，H100 PCIe $2.89/小时，H100 NVL $3.19/小时，H200 $5.29/小时，B200 $7.99/小时；Community Cloud RTX 4090 $0.34/小时，A100 SXM $1.39/小时，H100 PCIe $1.99/小时；serverless H100 $5.89/小时；读取于 2026 年 11 月 22 日。[Runpod 文档：定价](https://docs.runpod.io/pricing) — Pod 不收取数据入站或出站费用。',
+          '[Runpod 价格](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 $0.89/小时，A100 SXM $2.19/小时，H100 PCIe $2.89/小时，H100 NVL $3.19/小时，H200 $5.29/小时，B200 $8.99/小时；serverless H100 $5.89/小时；未列出 Community Cloud 价格；读取于 2026 年 12 月 23 日。[Runpod 文档：定价](https://docs.runpod.io/pricing) — Pod 不收取数据入站或出站费用。',
           '[Runpod 文档：Secure Cloud 与 Community Cloud](https://docs.runpod.io/pods/choose-a-pod)和 [Runpod 服务条款](https://www.runpod.io/legal/terms-of-service) — 可靠性列为 “High redundancy”（Secure Cloud）和 “Variable”（Community Cloud）；条款声明 Runpod 对 Community Cloud “does not make any specific uptime warranties”。[DigitalOcean GPU Droplet SLA](https://www.digitalocean.com/sla/gpu-droplets) — 每月 99% 可用性，按服务器节点计量。均核实于 2026-11-03。',
           '[Lambda GPU Cloud 价格](https://lambda.com/pricing) — H100 PCIe $3.79/小时，H100 SXM 视 GPU 数量为 $4.59-4.89/小时，A100 40GB $1.99/小时，A100 80GB（8x）$3.19/小时；直接读取于 2026 年 11 月 22 日。Lambda 的 [GPU Cloud 页面](https://lambda.com/service/gpu-cloud)写明“no egress fees”（于 2026-11-06 核实）。',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — 路透社 2026-08-31 的报道，援引未具名消息人士（《华尔街日报》最先报道）；两家公司尚未确认；GPU 数量与合同期限未披露。',
@@ -4943,7 +4943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '最便宜的云 GPU 是什么？',
-            a: '在这里比较的 8 家服务商中，Runpod（Secure Cloud H100 PCIe $2.89/小时起；其 Community Cloud 列出 H100 PCIe 起价 $1.99/小时，但可靠性不固定）和 Lambda（H100 PCIe $3.79/小时）列出的按需 H100 费率最低（以本次对比所读取的服务商页面为准），其次是 DigitalOcean（$4.41/小时）。各层级并非同类对比（PCIe 对 HGX、Community Cloud 对 Secure Cloud），费率经常变动，这 8 家之外的服务商（例如市场型云）可能列出更低的价格。Runpod、CoreWeave 和 Lambda 还表示不收出站流量费，这可能进一步降低数据传输密集型工作负载的总成本。DigitalOcean 与 AWS 的价格核对于 2026-11-07；Runpod 和 Lambda 的价格读取于 2026 年 11 月 22 日。DigitalOcean 未说明其 H100 的具体型号。',
+            a: '在这里比较的 8 家服务商中，Runpod（Secure Cloud H100 PCIe $2.89/小时起；其定价页面未列出 Community Cloud 价格）和 Lambda（H100 PCIe $3.79/小时）列出的按需 H100 费率最低（以本次对比所读取的服务商页面为准），其次是 DigitalOcean（$4.41/小时）。各层级并非同类对比（PCIe 对 HGX），费率经常变动，这 8 家之外的服务商（例如市场型云）可能列出更低的价格。Runpod、CoreWeave 和 Lambda 还表示不收出站流量费，这可能进一步降低数据传输密集型工作负载的总成本。DigitalOcean 与 AWS 的价格核对于 2026-11-07；Runpod 的价格读取于 2026 年 12 月 23 日，Lambda 的价格读取于 2026 年 11 月 22 日。DigitalOcean 未说明其 H100 的具体型号。',
           },
           {
             q: '哪家云最适合 AI 推理？',
@@ -4986,7 +4986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -5086,7 +5086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**أدنى أسعار H100 المُدرجة عند الطلب بين الثمانية، بمقارنة مستوى Secure Cloud لدى Runpod (مع ذكر الطراز، وفق صفحة أسعار كل مزود):** Runpod Secure Cloud H100 PCIe من $2.89/ساعة (ويُدرج مستوى Community Cloud النظير إلى نظير لديها H100 PCIe من $1.99/ساعة، مع موثوقية متفاوتة ودون ضمان توافر محدد)؛ وLambda H100 PCIe بسعر $3.79/ساعة؛ وDigitalOcean H100 بسعر $4.41/ساعة (لم يحدد المزود فئة الطراز، ويُدرجه باسم NVIDIA HGX H100). قُرئت أسعار Runpod وLambda بتاريخ 2026-11-22، وجرى التحقق من DigitalOcean في 2026-11-07.',
+          '**أدنى أسعار H100 المُدرجة عند الطلب بين الثمانية، بمقارنة مستوى Secure Cloud لدى Runpod (مع ذكر الطراز، وفق صفحة أسعار كل مزود):** Runpod Secure Cloud H100 PCIe من $2.89/ساعة (ولا تُدرج صفحة أسعار Runpod أسعار Community Cloud)؛ وLambda H100 PCIe بسعر $3.79/ساعة؛ وDigitalOcean H100 بسعر $4.41/ساعة (لم يحدد المزود فئة الطراز، ويُدرجه باسم NVIDIA HGX H100). قُرئت أسعار Runpod بتاريخ 2026-12-23 وأسعار Lambda بتاريخ 2026-11-22، وجرى التحقق من DigitalOcean في 2026-11-07.',
           '**رسوم egress صفرية (بحسب المزوّدين):** تُدرج CoreWeave مبلغ $0 لنقل البيانات إلى الإنترنت، وتذكر Runpod وLambda أنهما لا تفرضان رسوم egress ([وثائق Runpod](https://docs.runpod.io/pricing)، [Lambda](https://lambda.com/service/gpu-cloud)؛ جميعها تم التحقق منها بتاريخ 2026-11-06) — تُدرج AWS وAzure وGoogle Cloud نحو $0.087-0.12/جيجابايت بعد حد مجاني قدره نحو 100 جيجابايت شهرياً ([AWS](https://aws.amazon.com/ec2/pricing/on-demand/)، [Azure](https://azure.microsoft.com/pricing/details/bandwidth)، [Google Cloud](https://cloud.google.com/vpc/network-pricing)؛ قُرئ الحد المجاني لدى AWS بتاريخ 2026-11-23، وقُرئ الحد المجاني لدى Azure وسعر $0.087 بتاريخ 2026-11-22؛ يُرجى التحقق من شرائح سعر الجيجابايت لدى AWS وGoogle قبل إعداد الميزانية)، بينما تُدرج Oracle في [صفحة الأسعار](https://www.oracle.com/cloud/networking/pricing/) الخاصة بها أول 10 تيرابايت شهرياً كمجانية.',
           '**صفقة مُبلَّغ عنها:** أوردت رويترز بتاريخ 2026-08-31 اتفاقاً بين Lambda وAnthropic بقيمة نحو $35 مليار؛ ولم تؤكده أي من الشركتين.',
           '**تُدرج فقط كعُقد بـ8 وحدات GPU (بحسب صفحة أسعار كل مزوّد؛ جرى التحقق من CoreWeave وOracle في 2026-11-06، وقُرئت Lambda في 2026-11-22):** H100/H200 من CoreWeave وA100 80GB من Lambda وعقدة BM.GPU.H100.8 من Oracle (عقدة bare-metal بـ8 وحدات GPU) — تدفعون ثمن 8 وحدات GPU حتى لو احتجتم إلى أقل. تبيع Lambda وحدات H100 SXM في مثيلات بـ1 و2 و4 و8 وحدات GPU.',
@@ -5163,7 +5163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'هذا هو الجوهر التحريري لهذه الصفحة: لا تفوز DigitalOcean بكل فئة، ولا تحتاج إلى ذلك — إنها تفوز بالفئة التي تهم معظم قراء هذه الصفحة.',
         items: [
           '**اختيارنا لشركة ذكاء اصطناعي ناشئة صغيرة:** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — دون إعداد سياسات IAM لتشغيل أول GPU Droplet، وH100 عند الطلب بسعر $4.41/ساعة، دون عملية مبيعات مؤسسية.',
-          '**اختيارنا للتجريب الرخيص بـGPU:** [Runpod](https://www.runpod.io/) — Secure Cloud من $2.89/ساعة، Community Cloud أرخص لبعض وحدات GPU (RTX 4090 بسعر $0.34 مقابل $0.89/ساعة)، رسوم egress صفرية بحسب وثائق Runpod.',
+          '**اختيارنا للتجريب الرخيص بـGPU:** [Runpod](https://www.runpod.io/) — Secure Cloud من $2.89/ساعة (RTX 4090 بسعر $0.89/ساعة)، رسوم egress صفرية بحسب وثائق Runpod.',
           '**اختيارنا لتدريب الذكاء الاصطناعي على نطاق واسع:** [CoreWeave](https://www.coreweave.com/) — عُقد HGX متخصصة بـ8 وحدات GPU مبنية، بحسب تقييمنا، للتدريب الموزع متعدد العقد.',
           '**اختيارنا لباحثي تعلم الآلة:** [Lambda](https://lambda.ai/) — منصة GPU-first، بيئات ML مُعدة مسبقاً، وقد وردت في صفقة مُبلَّغ عنها بقيمة $35 مليار مع Anthropic.',
           '**اختيارنا كسحابة مؤسسية:** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — كتالوج واسع للذكاء الاصطناعي المُدار وبرنامج امتثال واسع.',
@@ -5210,7 +5210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             المزود: '[Runpod](#runpod)',
             'تركيز GPU': 'تطوير/استدلال مرن',
             'سعر H100': 'من $2.89/ساعة (Secure Cloud)',
-            'سبوت / محجوز': 'سبوت غير مُدرج (Community Cloud أرخص)',
+            'سبوت / محجوز': 'سبوت غير مُدرج',
             'متعدد GPU': 'نعم، لكل Pod',
             'نقل البيانات': 'مجاني (بحسب المزوّد، 2026-11-06)',
             'أفضل حالة استخدام': 'تجريب، استدلال',
@@ -5390,7 +5390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod: اختيارنا لسحابة GPU ذات القيمة الجيدة',
         content:
-          '**تقدم Runpod بعضاً من أدنى أسعار H100 في هذه الصفحة، وهي أقرب منافس مباشر لـDigitalOcean لمطور ذكاء اصطناعي حساس للسعر.** تنقسم [Runpod](https://www.runpod.io/) إلى مستويين: **Secure Cloud** (RTX 4090 بسعر $0.89/ساعة، A100 SXM بسعر $2.19/ساعة، H100 PCIe بسعر $2.89/ساعة، H100 NVL بسعر $3.19/ساعة، H200 بسعر $5.29/ساعة، B200 بسعر $7.99/ساعة؛ قراءة بتاريخ 2026-11-22) (تذكر [وثائق](https://docs.runpod.io/pods/choose-a-pod) Runpod أن موثوقيته «High redundancy»، تم التحقق في 2026-11-03)، و**Community Cloud** (RTX 4090 بسعر $0.34/ساعة، A100 SXM بسعر $1.39/ساعة، H100 PCIe بسعر $1.99/ساعة) — سوق نظير إلى نظير بخصم إضافي، تذكر Runpod موثوقيته «Variable» وتنص [شروطها](https://www.runpod.io/legal/terms-of-service) على أن Runpod «does not make any specific uptime warranties» (تم التحقق في 2026-11-03). تدير Runpod أيضاً مستوى **serverless** يُفوتر بالثانية من التنفيذ النشط (H100 بسعر $5.89/ساعة)، مصمم خصيصاً لأحمال الاستدلال التي تتقلص إلى صفر بين الطلبات. لا تُدرج صفحة أسعار Runpod مستوى Spot، وتذكر [وثائقها](https://docs.runpod.io/pricing) أن Pods لا تتحمل رسوماً على إدخال البيانات أو إخراجها (تم التحقق بتاريخ 2026-11-06)، كما هو الحال لدى CoreWeave وLambda.',
+          '**تقدم Runpod بعضاً من أدنى أسعار H100 في هذه الصفحة، وهي أقرب منافس مباشر لـDigitalOcean لمطور ذكاء اصطناعي حساس للسعر.** تنقسم [Runpod](https://www.runpod.io/) إلى مستويين: **Secure Cloud** (RTX 4090 بسعر $0.89/ساعة، A100 SXM بسعر $2.19/ساعة، H100 PCIe بسعر $2.89/ساعة، H100 NVL بسعر $3.19/ساعة، H200 بسعر $5.29/ساعة، B200 بسعر $8.99/ساعة؛ قراءة بتاريخ 2026-12-23) (تذكر [وثائق](https://docs.runpod.io/pods/choose-a-pod) Runpod أن موثوقيته «High redundancy»، تم التحقق في 2026-11-03)، و**Community Cloud** — سوق نظير إلى نظير لا تُدرج صفحة الأسعار له أسعاراً، تذكر Runpod موثوقيته «Variable» وتنص [شروطها](https://www.runpod.io/legal/terms-of-service) على أن Runpod «does not make any specific uptime warranties» (تم التحقق في 2026-11-03). تدير Runpod أيضاً مستوى **serverless** يُفوتر بالثانية من التنفيذ النشط (H100 بسعر $5.89/ساعة)، مصمم خصيصاً لأحمال الاستدلال التي تتقلص إلى صفر بين الطلبات. لا تُدرج صفحة أسعار Runpod مستوى Spot، وتذكر [وثائقها](https://docs.runpod.io/pricing) أن Pods لا تتحمل رسوماً على إدخال البيانات أو إخراجها (تم التحقق بتاريخ 2026-11-06)، كما هو الحال لدى CoreWeave وLambda.',
         bestFor: 'المطورون وأحمال الاستدلال الحساسة للسعر أو التي تريد فوترة serverless تتقلص إلى صفر.',
         avoidIf: 'تحتاجون إلى التزام تعاقدي بالتوافر (تستبعد شروط Runpod ضمانات توافر محددة لـCommunity Cloud؛ راجعوا شروطها الحالية لـSecure Cloud) أو كتالوج خدمات ذكاء اصطناعي مُدار واسع — Runpod ليست موجهة نحو المؤسسات مثل AWS أو Azure.',
         costNote: 'تجعل Runpod توصية DigitalOcean أكثر مصداقية، لا أقل: تفوز DigitalOcean بالبساطة وصقل لوحة التحكم، بينما تفوز Runpod بالسعر الخام والمرونة للمطورين الذين يريدون ذلك تحديداً.',
@@ -5399,7 +5399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'التحقق من أسعار Runpod',
           },
         ],
@@ -5492,7 +5492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean مقابل Runpod',
-            text: 'اختاروا DigitalOcean إذا كان صقل لوحة التحكم والأسعار المجمّعة القابلة للتنبؤ أهم من سعر ساعة أقل. اختاروا Runpod إذا أردتم أدنى سعر عند الطلب في مستوى Secure Cloud بين المزودين الذين تقارنهم هذه الصفحة (Community Cloud أرخص منه لكنه لا يمنح ضمان توافر محدداً)، أو فوترة serverless تتقلص إلى صفر، أو رسوم egress صفرية بحسب المزوّد، وتقبلون أن شروط Runpod لا تمنح ضمان توافر محدداً لـCommunity Cloud.',
+            text: 'اختاروا DigitalOcean إذا كان صقل لوحة التحكم والأسعار المجمّعة القابلة للتنبؤ أهم من سعر ساعة أقل. اختاروا Runpod إذا أردتم أدنى سعر عند الطلب في مستوى Secure Cloud بين المزودين الذين تقارنهم هذه الصفحة، أو فوترة serverless تتقلص إلى صفر، أو رسوم egress صفرية بحسب المزوّد، وتقبلون أن شروط Runpod لا تمنح ضمان توافر محدداً لـCommunity Cloud.',
           },
           {
             title: 'DigitalOcean مقابل Lambda',
@@ -5547,7 +5547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: 'كم من GPU السحابي تحتاجون فعلياً؟',
         content:
-          'سيناريوهات تقريبية لتقدير الميزانية، باستخدام أدنى سعر عند الطلب موثّق لكل مستوى في هذه الصفحة (تم التحقق من الأسعار بين 2026-11-03 و2026-11-07 مع ذكر تاريخ كل مزود في المصادر؛ وقُرئت أسعار Runpod وLambda بتاريخ 2026-11-22)؛ والنطاقات حسابات توضيحية (عدد وحدات GPU × السعر بالساعة × 730 ساعة) وليست عروض أسعار — تحققوا من الأسعار الحالية قبل الالتزام، إذ تتغير أسعار GPU السحابية كثيراً.',
+          'سيناريوهات تقريبية لتقدير الميزانية، باستخدام أدنى سعر عند الطلب موثّق لكل مستوى في هذه الصفحة (تم التحقق من الأسعار بين 2026-11-03 و2026-11-07 مع ذكر تاريخ كل مزود في المصادر؛ وقُرئت أسعار Runpod بتاريخ 2026-12-23 وأسعار Lambda بتاريخ 2026-11-22)؛ والنطاقات حسابات توضيحية (عدد وحدات GPU × السعر بالساعة × 730 ساعة) وليست عروض أسعار — تحققوا من الأسعار الحالية قبل الالتزام، إذ تتغير أسعار GPU السحابية كثيراً.',
         columns: ['السيناريو', 'عدد وحدات GPU', 'التكلفة الشهرية التوضيحية (730 ساعة)'],
         rows: [
           {
@@ -5618,7 +5618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أسعار GPU Droplets لدى DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets) — H100 عند الطلب $4.41/GPU-ساعة، محجوز 12 شهراً $3.26/GPU-ساعة، مع 15,000 جيجابايت نقل مشمولة؛ الأسعار قابلة للتغيير، جرى التحقق منها في 2026-11-07.',
           '[أسعار EC2 عند الطلب لدى AWS](https://aws.amazon.com/ec2/pricing/on-demand/) و[أنواع مثيلات P5](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge بسعر $55.04/ساعة عند الطلب في US East (شمال فرجينيا)، Linux ($6.88/ساعة لكل GPU)؛ 100 جيجابايت نقل صادر مجاني شهرياً؛ الأسعار تتغير، جرى التحقق منها في 2026-11-07.',
           '[أسعار GPU من CoreWeave](https://www.coreweave.com/pricing) — عقدة H100 بـ8 وحدات GPU بسعر $49.24/ساعة ($6.16/ساعة لكل GPU)، عقدة H200 بسعر $50.44/ساعة؛ عقدة H100 بنظام Spot بسعر $19.71/ساعة (أمريكا الشمالية، أقل بحوالي 60% من سعر الطلب)؛ خصم يصل إلى 60% للاستخدام الملتزم؛ نقل البيانات إلى الإنترنت مُدرج كمجاني؛ تم التحقق بتاريخ 2026-11-06.',
-          '[أسعار Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 بسعر $0.89/ساعة، A100 SXM بسعر $2.19/ساعة، H100 PCIe بسعر $2.89/ساعة، H100 NVL بسعر $3.19/ساعة، H200 بسعر $5.29/ساعة، B200 بسعر $7.99/ساعة؛ Community Cloud RTX 4090 بسعر $0.34/ساعة، A100 SXM بسعر $1.39/ساعة، H100 PCIe بسعر $1.99/ساعة؛ serverless H100 بسعر $5.89/ساعة؛ قُرئت بتاريخ 2026-11-22. [وثائق Runpod: الأسعار](https://docs.runpod.io/pricing) — لا تتحمل Pods رسوماً على إدخال البيانات أو إخراجها.',
+          '[أسعار Runpod](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 بسعر $0.89/ساعة، A100 SXM بسعر $2.19/ساعة، H100 PCIe بسعر $2.89/ساعة، H100 NVL بسعر $3.19/ساعة، H200 بسعر $5.29/ساعة، B200 بسعر $8.99/ساعة؛ serverless H100 بسعر $5.89/ساعة؛ لا تُدرج أسعار Community Cloud؛ قُرئت بتاريخ 2026-12-23. [وثائق Runpod: الأسعار](https://docs.runpod.io/pricing) — لا تتحمل Pods رسوماً على إدخال البيانات أو إخراجها.',
           '[وثائق Runpod: Secure Cloud مقابل Community Cloud](https://docs.runpod.io/pods/choose-a-pod) و[شروط خدمة Runpod](https://www.runpod.io/legal/terms-of-service) — الموثوقية مُدرجة بـ«High redundancy» (Secure Cloud) و«Variable» (Community Cloud)؛ وتنص الشروط على أن Runpod «does not make any specific uptime warranties» لـCommunity Cloud. [اتفاقية مستوى خدمة GPU Droplets لدى DigitalOcean](https://www.digitalocean.com/sla/gpu-droplets) — توافر 99% شهرياً، يُقاس لكل عقدة خادم. جميعها تم التحقق منها في 2026-11-03.',
           '[أسعار Lambda GPU Cloud](https://lambda.com/pricing) — H100 PCIe بسعر $3.79/ساعة، وH100 SXM بين $4.59 و$4.89/ساعة بحسب عدد وحدات GPU، وA100 40 جيجابايت بسعر $1.99/ساعة، وA100 80 جيجابايت (8x) بسعر $3.19/ساعة؛ قُرئت مباشرة بتاريخ 2026-11-22. وتذكر [صفحة GPU Cloud](https://lambda.com/service/gpu-cloud) لدى Lambda عبارة «no egress fees» (تم التحقق بتاريخ 2026-11-06).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — تقرير رويترز بتاريخ 2026-08-31 نقلاً عن مصدر لم يُكشف اسمه (وكانت وول ستريت جورنال أول من أورده)؛ لم تؤكده الشركتان؛ عدد وحدات GPU ومدة العقد غير معلنين.',
@@ -5650,7 +5650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما هي أرخص GPU سحابية؟',
-            a: 'من بين صفحات المزودين التي قُرئت لهذه المقارنة، تُدرج Runpod (Secure Cloud H100 PCIe من $2.89/ساعة؛ ويُدرج مستوى Community Cloud لديها H100 PCIe من $1.99/ساعة، مع موثوقية متفاوتة) وLambda (H100 PCIe بسعر $3.79/ساعة) أدنى أسعار H100 عند الطلب، تليهما DigitalOcean بسعر $4.41/ساعة. ولا تتكافأ هذه الفئات من حيث المواصفات (PCIe مقابل HGX، وCommunity Cloud مقابل Secure Cloud)، وتتغير الأسعار كثيراً، وقد تُدرج مزودات خارج هذه الثمانية، مثل سحابات الأسواق (marketplace clouds)، أسعاراً أقل. كما تذكر Runpod وCoreWeave وLambda أنها لا تفرض رسوم egress، مما قد يخفض التكلفة الإجمالية أكثر للأحمال كثيفة نقل البيانات. جرى التحقق من أسعار DigitalOcean وAWS في 2026-11-07، وقُرئت أسعار Runpod وLambda بتاريخ 2026-11-22. ولا تحدد DigitalOcean طراز H100 لديها.',
+            a: 'من بين صفحات المزودين التي قُرئت لهذه المقارنة، تُدرج Runpod (Secure Cloud H100 PCIe من $2.89/ساعة؛ ولا تُدرج صفحة الأسعار لديها أسعار Community Cloud) وLambda (H100 PCIe بسعر $3.79/ساعة) أدنى أسعار H100 عند الطلب، تليهما DigitalOcean بسعر $4.41/ساعة. ولا تتكافأ هذه الفئات من حيث المواصفات (PCIe مقابل HGX)، وتتغير الأسعار كثيراً، وقد تُدرج مزودات خارج هذه الثمانية، مثل سحابات الأسواق (marketplace clouds)، أسعاراً أقل. كما تذكر Runpod وCoreWeave وLambda أنها لا تفرض رسوم egress، مما قد يخفض التكلفة الإجمالية أكثر للأحمال كثيفة نقل البيانات. جرى التحقق من أسعار DigitalOcean وAWS في 2026-11-07، وقُرئت أسعار Runpod بتاريخ 2026-12-23 وأسعار Lambda بتاريخ 2026-11-22. ولا تحدد DigitalOcean طراز H100 لديها.',
           },
           {
             q: 'أي سحابة هي الأفضل للاستدلال بالذكاء الاصطناعي؟',
@@ -5693,7 +5693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-11-23',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-02',
     designSkin: 'hub',
     theme: 'Overview & Reference',
@@ -5793,7 +5793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '빠른 사실 확인',
         items: [
-          '**8곳 중 가장 낮은 게시 온디맨드 H100 요금(Runpod는 Secure Cloud 등급 기준으로 비교, 모델 명기, 각 업체 요금 페이지 기준):** Runpod Secure Cloud H100 PCIe는 시간당 $2.89부터(피어 투 피어 Community Cloud는 H100 PCIe를 시간당 $1.99부터 게시하지만 신뢰성이 가변적이고 구체적인 가동 시간 보증이 없음), Lambda H100 PCIe는 시간당 $3.79이며, DigitalOcean H100은 시간당 $4.41(제공업체가 모델 구분을 명시하지 않으며 NVIDIA HGX H100으로 게시)입니다. Runpod와 Lambda는 2026-11-22에, DigitalOcean은 2026-11-07에 확인했습니다.',
+          '**8곳 중 가장 낮은 게시 온디맨드 H100 요금(Runpod는 Secure Cloud 등급 기준으로 비교, 모델 명기, 각 업체 요금 페이지 기준):** Runpod Secure Cloud H100 PCIe는 시간당 $2.89부터(Runpod 요금 페이지에는 Community Cloud 요금이 게시되어 있지 않음), Lambda H100 PCIe는 시간당 $3.79이며, DigitalOcean H100은 시간당 $4.41(제공업체가 모델 구분을 명시하지 않으며 NVIDIA HGX H100으로 게시)입니다. Runpod는 2026-12-23에 읽었고 Lambda는 2026-11-22에, DigitalOcean은 2026-11-07에 확인했습니다.',
           '**egress 요금 없음(공급업체 표기):** CoreWeave는 인터넷으로의 데이터 전송을 $0으로 게시하고, Runpod와 Lambda는 egress 요금을 청구하지 않는다고 밝힙니다([Runpod 문서](https://docs.runpod.io/pricing), [Lambda](https://lambda.com/service/gpu-cloud); 모두 2026-11-06 확인) — AWS, Azure, Google Cloud는 월 약 100GB 무료 등급 이후 GB당 약 $0.087-0.12를 게시하며([AWS](https://aws.amazon.com/ec2/pricing/on-demand/), [Azure](https://azure.microsoft.com/pricing/details/bandwidth), [Google Cloud](https://cloud.google.com/vpc/network-pricing); AWS 무료 등급은 2026-11-23, Azure 무료 등급과 $0.087은 2026-11-22에 확인; AWS와 Google의 GB당 단계 요금은 예산 수립 전에 재확인), Oracle은 [가격 페이지](https://www.oracle.com/cloud/networking/pricing/)에서 월 처음 10TB를 무료로 명시합니다.',
           '**보도된 계약:** Reuters는 2026-08-31에 Lambda와 Anthropic 간 약 350억 달러 규모의 계약을 보도했습니다. 양사는 이를 확인하지 않았습니다.',
           '**8-GPU 노드로만 게시(각 업체 가격 페이지 기준; CoreWeave와 Oracle은 2026-11-06 확인, Lambda는 2026-11-22 확인):** CoreWeave의 H100/H200, Lambda의 A100 80GB, Oracle의 BM.GPU.H100.8(8-GPU 베어메탈 노드) — 더 적게 필요해도 8개 전체 비용을 지불합니다. Lambda는 H100 SXM을 1, 2, 4, 8 GPU 인스턴스로 판매합니다.',
@@ -5870,7 +5870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이것이 이 페이지의 편집상 핵심입니다: DigitalOcean은 모든 카테고리에서 이기지 않으며, 그럴 필요도 없습니다 — 이 페이지 대부분의 독자에게 중요한 카테고리에서 이기고 있습니다.',
         items: [
           '**소규모 AI 스타트업에 대한 당사의 추천:** [DigitalOcean](https://www.digitalocean.com/products/gpu-droplets) — 첫 GPU Droplet 실행에 IAM 정책 설정 불필요, 온디맨드 H100 시간당 $4.41, 엔터프라이즈 영업 절차 불필요.',
-          '**저비용 GPU 실험에 대한 당사의 추천:** [Runpod](https://www.runpod.io/) — Secure Cloud 시간당 $2.89부터, Community Cloud는 일부 GPU에서 더 저렴(RTX 4090 시간당 $0.34 대 $0.89), Runpod 문서 기준 egress 요금 없음.',
+          '**저비용 GPU 실험에 대한 당사의 추천:** [Runpod](https://www.runpod.io/) — Secure Cloud 시간당 $2.89부터(RTX 4090 시간당 $0.89), Runpod 문서 기준 egress 요금 없음.',
           '**대규모 AI 학습에 대한 당사의 추천:** [CoreWeave](https://www.coreweave.com/) — 당사의 평가로는 분산 다중 노드 학습을 위해 구축된 GPU 전문 8-GPU HGX 노드.',
           '**ML 연구자에 대한 당사의 추천:** [Lambda](https://lambda.ai/) — GPU 우선 플랫폼, 사전 구성된 ML 환경, Anthropic과 보도된 350억 달러 계약에도 이름이 거론됩니다.',
           '**당사가 추천하는 엔터프라이즈 클라우드:** [AWS](https://aws.amazon.com/ec2/instance-types/p5/) — 폭넓은 관리형 AI 카탈로그와 규정 준수 프로그램.',
@@ -5917,7 +5917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             제공업체: '[Runpod](#runpod)',
             'GPU 초점': '유연한 개발/추론',
             'H100 가격': '시간당 $2.89부터(Secure Cloud)',
-            'Spot / 예약': 'Spot 미게시(Community Cloud가 더 저렴)',
+            'Spot / 예약': 'Spot 미게시',
             '멀티 GPU': '가능, Pod별',
             '데이터 전송': '무료(공급업체 표기, 2026-11-06)',
             '최적의 사용 사례': '실험, 추론',
@@ -6097,7 +6097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'runpod',
         title: 'Runpod: 가성비 GPU 클라우드에 대한 당사의 추천',
         content:
-          '**Runpod는 이 페이지에서 가장 낮은 축에 속하는 H100 요금을 제공하며, 가격에 민감한 AI 개발자에게 DigitalOcean의 가장 직접적인 경쟁자입니다.** [Runpod](https://www.runpod.io/)는 두 등급으로 나뉩니다: **Secure Cloud**(Runpod [문서](https://docs.runpod.io/pods/choose-a-pod)는 신뢰성을 “High redundancy”로 표기, 2026-11-03 확인; RTX 4090 시간당 $0.89, A100 SXM 시간당 $2.19, H100 PCIe 시간당 $2.89, H100 NVL 시간당 $3.19, H200 시간당 $5.29, B200 시간당 $7.99; 2026-11-22 확인), 그리고 추가 할인이 있는 피어 투 피어 마켓플레이스 **Community Cloud**(RTX 4090 시간당 $0.34, A100 SXM 시간당 $1.39, H100 PCIe 시간당 $1.99)입니다. Runpod는 이 등급의 신뢰성을 “Variable”로 표기하며, [이용약관](https://www.runpod.io/legal/terms-of-service)에서 Runpod가 “does not make any specific uptime warranties”라고 밝히고 있습니다(2026-11-03 확인). Runpod는 또한 활성 실행 초당 청구되는 **serverless** 등급도 운영합니다(H100은 시간당 $5.89), 요청 사이에 0으로 스케일링되는 추론 워크로드를 위해 특별히 설계되었습니다. Runpod 가격 페이지에는 Spot 등급이 게시되어 있지 않으며, [문서](https://docs.runpod.io/pricing)에는 Pod에 데이터 인그레스·egress 요금이 없다고 명시되어 있습니다(2026-11-06 확인). CoreWeave와 Lambda도 마찬가지입니다.',
+          '**Runpod는 이 페이지에서 가장 낮은 축에 속하는 H100 요금을 제공하며, 가격에 민감한 AI 개발자에게 DigitalOcean의 가장 직접적인 경쟁자입니다.** [Runpod](https://www.runpod.io/)는 두 등급으로 나뉩니다: **Secure Cloud**(Runpod [문서](https://docs.runpod.io/pods/choose-a-pod)는 신뢰성을 “High redundancy”로 표기, 2026-11-03 확인; RTX 4090 시간당 $0.89, A100 SXM 시간당 $2.19, H100 PCIe 시간당 $2.89, H100 NVL 시간당 $3.19, H200 시간당 $5.29, B200 시간당 $8.99; 2026-12-23에 읽음), 그리고 요금 페이지에 요금이 게시되지 않은 피어 투 피어 마켓플레이스 **Community Cloud**입니다. Runpod는 이 등급의 신뢰성을 “Variable”로 표기하며, [이용약관](https://www.runpod.io/legal/terms-of-service)에서 Runpod가 “does not make any specific uptime warranties”라고 밝히고 있습니다(2026-11-03 확인). Runpod는 또한 활성 실행 초당 청구되는 **serverless** 등급도 운영합니다(H100은 시간당 $5.89), 요청 사이에 0으로 스케일링되는 추론 워크로드를 위해 특별히 설계되었습니다. Runpod 가격 페이지에는 Spot 등급이 게시되어 있지 않으며, [문서](https://docs.runpod.io/pricing)에는 Pod에 데이터 인그레스·egress 요금이 없다고 명시되어 있습니다(2026-11-06 확인). CoreWeave와 Lambda도 마찬가지입니다.',
         bestFor: '가격에 민감하거나 0으로 스케일링되는 serverless 청구를 원하는 개발자와 추론 워크로드.',
         avoidIf: '계약상의 가동 시간 약정(Runpod의 약관은 Community Cloud에 대해 구체적인 가동 시간 보증을 제외하며, Secure Cloud는 현재 약관을 확인하십시오)이나 폭넓은 관리형 AI 서비스 카탈로그가 필요한 경우 — Runpod는 AWS나 Azure만큼 엔터프라이즈 지향적이지 않습니다.',
         costNote: 'Runpod는 DigitalOcean 추천을 덜 신뢰할 수 있게 만드는 것이 아니라 더 신뢰할 수 있게 만듭니다: DigitalOcean은 단순함과 콘솔의 완성도에서 이기고, Runpod는 그것을 원하는 개발자를 위한 원시 가격과 유연성에서 이깁니다.',
@@ -6106,7 +6106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.runpod.io/',
             productName: 'Runpod cloud GPU',
             productCategory: 'cloud-gpu',
-            priceRange: '0.34-7.99/hr (Community/Secure Cloud)',
+            priceRange: '0.89-8.99/hr (Secure Cloud)',
             label: 'Runpod 가격 확인',
           },
         ],
@@ -6199,7 +6199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'DigitalOcean 대 Runpod',
-            text: '콘솔의 완성도와 예측 가능한 묶음 요금이 더 낮은 시간당 요금보다 중요하다면 DigitalOcean을 선택하십시오. 이 페이지에서 비교한 제공업체 중 가장 낮은 Secure Cloud 온디맨드 요금(Community Cloud는 더 저렴하지만 구체적인 가동 시간 보증이 없음), 0으로 축소되는 서버리스 과금, 공급업체가 표기한 egress 요금 0을 원하고 Runpod의 약관이 Community Cloud에 구체적인 가동 시간 보증을 제공하지 않는다는 점을 수용할 수 있다면 Runpod를 선택하십시오.',
+            text: '콘솔의 완성도와 예측 가능한 묶음 요금이 더 낮은 시간당 요금보다 중요하다면 DigitalOcean을 선택하십시오. 이 페이지에서 비교한 제공업체 중 가장 낮은 Secure Cloud 온디맨드 요금, 0으로 축소되는 서버리스 과금, 공급업체가 표기한 egress 요금 0을 원하고 Runpod의 약관이 Community Cloud에 구체적인 가동 시간 보증을 제공하지 않는다는 점을 수용할 수 있다면 Runpod를 선택하십시오.',
           },
           {
             title: 'DigitalOcean 대 Lambda',
@@ -6254,7 +6254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-much-gpu',
         title: '실제로 얼마나 많은 클라우드 GPU가 필요합니까?',
         content:
-          '이 페이지의 각 등급에서 확인된 최저 온디맨드 요금(Runpod와 Lambda 요금은 2026-11-22에 확인했고 나머지는 2026-11-03부터 2026-11-07 사이에 확인한 요금이며 업체별 날짜는 출처에 있습니다)을 사용한 대략적인 예산 산정 시나리오입니다(범위는 GPU 수 x 시간당 요금 x 730시간으로 계산한 예시이며 견적이 아닙니다) — 클라우드 GPU 요금은 자주 변동되므로 확정하기 전에 현재 가격을 확인하십시오.',
+          '이 페이지의 각 등급에서 확인된 최저 온디맨드 요금(Runpod 요금은 2026-12-23에 읽었고 Lambda 요금은 2026-11-22에 확인했고 나머지는 2026-11-03부터 2026-11-07 사이에 확인한 요금이며 업체별 날짜는 출처에 있습니다)을 사용한 대략적인 예산 산정 시나리오입니다(범위는 GPU 수 x 시간당 요금 x 730시간으로 계산한 예시이며 견적이 아닙니다) — 클라우드 GPU 요금은 자주 변동되므로 확정하기 전에 현재 가격을 확인하십시오.',
         columns: ['시나리오', 'GPU 수', '예시 월별 비용(730시간)'],
         rows: [
           {
@@ -6325,7 +6325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[DigitalOcean GPU Droplet 요금](https://www.digitalocean.com/pricing/gpu-droplets) — H100 온디맨드 GPU 시간당 $4.41, 12개월 예약 GPU 시간당 $3.26, 전송 15,000GiB 포함. 가격은 변경될 수 있으며 2026-11-07에 확인했습니다.',
           '[AWS EC2 온디맨드 요금](https://aws.amazon.com/ec2/pricing/on-demand/) 및 [P5 인스턴스 유형](https://aws.amazon.com/ec2/instance-types/p5/) — p5.48xlarge는 US East(버지니아 북부), Linux 기준 온디맨드 시간당 $55.04(GPU당 시간당 $6.88), 아웃바운드 전송 월 100GB 무료. 가격은 변동되며 2026-11-07에 확인했습니다.',
           '[CoreWeave GPU 가격](https://www.coreweave.com/pricing) — H100 8-GPU 노드 시간당 $49.24(GPU당 $6.16), H200 노드 시간당 $50.44; H100 Spot 노드 시간당 $19.71(북미, 온디맨드보다 약 60% 저렴); 약정 사용 시 최대 60% 할인; 인터넷으로의 데이터 전송은 무료로 게시; 2026-11-06 확인.',
-          '[Runpod 가격](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 시간당 $0.89, A100 SXM 시간당 $2.19, H100 PCIe 시간당 $2.89, H100 NVL 시간당 $3.19, H200 시간당 $5.29, B200 시간당 $7.99; Community Cloud RTX 4090 시간당 $0.34, A100 SXM 시간당 $1.39, H100 PCIe 시간당 $1.99; serverless H100 시간당 $5.89; 2026-11-22 확인. [Runpod 문서: 가격](https://docs.runpod.io/pricing) — Pod에는 데이터 인그레스·egress 요금이 없음.',
+          '[Runpod 가격](https://www.runpod.io/pricing) — Secure Cloud RTX 4090 시간당 $0.89, A100 SXM 시간당 $2.19, H100 PCIe 시간당 $2.89, H100 NVL 시간당 $3.19, H200 시간당 $5.29, B200 시간당 $8.99; serverless H100 시간당 $5.89; Community Cloud 요금 미게시; 2026-12-23에 읽음. [Runpod 문서: 가격](https://docs.runpod.io/pricing) — Pod에는 데이터 인그레스·egress 요금이 없음.',
           '[Runpod 문서: Secure Cloud 대 Community Cloud](https://docs.runpod.io/pods/choose-a-pod)와 [Runpod 이용약관](https://www.runpod.io/legal/terms-of-service) — 신뢰성은 “High redundancy”(Secure Cloud)와 “Variable”(Community Cloud)로 표기되며, 약관은 Community Cloud에 대해 Runpod가 “does not make any specific uptime warranties”라고 밝힙니다. [DigitalOcean GPU Droplet SLA](https://www.digitalocean.com/sla/gpu-droplets) — 월 99% 가동 시간, 서버 노드 단위로 측정. 모두 2026-11-03 확인.',
           '[Lambda GPU Cloud 가격](https://lambda.com/pricing) — H100 PCIe 시간당 $3.79, H100 SXM은 GPU 수에 따라 시간당 $4.59-4.89, A100 40GB 시간당 $1.99, A100 80GB(8x) 시간당 $3.19; 2026-11-22 직접 확인. Lambda [GPU Cloud 페이지](https://lambda.com/service/gpu-cloud)에는 “no egress fees”라고 명시되어 있습니다(2026-11-06 확인).',
           '[Reuters via The Star: Anthropic signs $35 billion cloud deal with Nvidia-backed Lambda, source says](https://www.thestar.com.my/tech/tech-news/2026/09/01/anthropic-signs-35-billion-cloud-deal-with-nvidia-backed-lambda-source-says) — 익명의 소식통을 인용한 2026-08-31 Reuters 보도(Wall Street Journal이 먼저 보도); 양사는 확인하지 않음; GPU 수량과 계약 기간은 비공개.',
@@ -6357,7 +6357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '가장 저렴한 클라우드 GPU는 무엇입니까?',
-            a: '이 비교를 위해 확인한 업체 페이지 중 온디맨드 H100 요금을 가장 낮게 게시한 곳은 Runpod(Secure Cloud H100 PCIe 시간당 $2.89부터, Community Cloud는 H100 PCIe를 시간당 $1.99부터 게시하지만 신뢰성이 가변적임)와 Lambda(H100 PCIe 시간당 $3.79)이고, 그다음이 DigitalOcean(시간당 $4.41)입니다. 이 등급들은 동일 조건의 비교가 아니며(PCIe 대 HGX, Community 대 Secure Cloud), 요금은 자주 바뀌고, 마켓플레이스 클라우드처럼 이 8개 밖의 제공업체는 더 낮게 게시할 수 있습니다. Runpod, CoreWeave, Lambda는 egress 요금도 청구하지 않는다고 밝히며, 이는 데이터 전송이 많은 워크로드의 총비용을 더 낮출 수 있습니다. DigitalOcean과 AWS 요금은 2026-11-07에, Runpod와 Lambda 요금은 2026-11-22에 확인했습니다. DigitalOcean은 H100 모델 구분을 명시하지 않습니다.',
+            a: '이 비교를 위해 확인한 업체 페이지 중 온디맨드 H100 요금을 가장 낮게 게시한 곳은 Runpod(Secure Cloud H100 PCIe 시간당 $2.89부터, 요금 페이지에는 Community Cloud 요금이 게시되어 있지 않음)와 Lambda(H100 PCIe 시간당 $3.79)이고, 그다음이 DigitalOcean(시간당 $4.41)입니다. 이 등급들은 동일 조건의 비교가 아니며(PCIe 대 HGX), 요금은 자주 바뀌고, 마켓플레이스 클라우드처럼 이 8개 밖의 제공업체는 더 낮게 게시할 수 있습니다. Runpod, CoreWeave, Lambda는 egress 요금도 청구하지 않는다고 밝히며, 이는 데이터 전송이 많은 워크로드의 총비용을 더 낮출 수 있습니다. DigitalOcean과 AWS 요금은 2026-11-07에, Runpod 요금은 2026-12-23에 읽었고 Lambda 요금은 2026-11-22에 확인했습니다. DigitalOcean은 H100 모델 구분을 명시하지 않습니다.',
           },
           {
             q: 'AI 추론에 가장 좋은 클라우드는 어디입니까?',

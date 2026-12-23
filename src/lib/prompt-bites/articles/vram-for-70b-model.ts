@@ -7,7 +7,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quantization & VRAM',
     heroImage: '/images/vram-for-70b-model-overview-hero-en.webp',
     title: 'How Much VRAM for a 70B Model?',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     seoTitle: '70B VRAM: 3 Run Options 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'A 70B model at Q4_K_M is a 43 GB download, so plan about 48 GB. Options: two used RTX 3090s ($3,000–3,450, cards only), a 64 GB+ Mac or cloud.',
     publishDate: '2026-05-18',
@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'A Llama 3.3 70B model at Q4_K_M is a 43 GB download; context needs memory on top, so plan about 48 GB',
           'Two common local options: two 24 GB GPUs, or a Mac with 64 GB or more of unified memory',
-          'For light use, renting costs less than buying: Runpod listed 48 GB GPUs from $0.33 an hour (28 November 2026)',
+          'For light use, renting costs less than buying: Runpod lists 48 GB GPUs from $0.69 an hour (read on 23 December 2026)',
         ],
       },
       body1: {
@@ -113,7 +113,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'When Cloud Makes More Sense Than Local',
         content: [
-          'On 28 November 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listed the 48 GB RTX A6000 at $0.33 an hour on Community Cloud and $0.69 on Secure Cloud, and the 48 GB A40 at $0.35 and $0.59. Two used RTX 3090s cost $3,000–3,450 for the cards alone (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM price tracker</a>, dated 23 November 2026). That equals about 4,300–10,500 hours of A6000 rental at $0.69–0.33 an hour. The comparison ignores the rest of the PC, electricity, storage fees, resale value and speed differences. See <a href="/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">the single-card buy-vs-rent breakdown</a> for the same question on one RTX 3090.',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> lists the 48 GB RTX A6000 at $0.69 an hour on Secure Cloud and the 48 GB L40S at $1.09 (pricing page read on 23 December 2026). Two used RTX 3090s cost $3,000–3,450 for the cards alone (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM price tracker</a>, dated 23 November 2026). That equals about 4,350–5,000 hours of A6000 rental at $0.69 an hour. The comparison ignores the rest of the PC, electricity, storage fees, resale value and speed differences. See <a href="/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">the single-card buy-vs-rent breakdown</a> for the same question on one RTX 3090.',
           'At 5 hours a week, even 4,300 hours takes more than 16 years, so for light use renting costs less than buying two cards. Local 70B makes sense when data must stay on your own hardware, or when use is heavy and sustained. For smaller models that fit on consumer GPUs, see <a href="/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">the VRAM tier guide</a>.',
           'For a full breakdown of 70B deployment strategies, see <a href="/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">how to run 70B models with 24 GB VRAM</a>.',
         ],
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM für 70B-Modelle 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Ein 70B-Modell in Q4_K_M ist ein 43-GB-Download: etwa 48 GB einplanen. Zwei gebrauchte RTX 3090 (3.000–3.450 USD), ein Mac ab 64 GB oder Cloud.',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     sections: {
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B in Q4_K_M ist ein 43-GB-Download; der Kontext braucht zusätzlichen Speicher, planen Sie daher etwa 48 GB ein',
           'Zwei gängige lokale Wege: zwei 24-GB-GPUs oder ein Mac mit mindestens 64 GB Unified Memory',
-          'Bei geringer Nutzung ist Mieten günstiger als Kaufen: Runpod listete 48-GB-GPUs ab 0,33 USD pro Stunde (28. November 2026)',
+          'Bei geringer Nutzung ist Mieten günstiger als Kaufen: Runpod listet 48-GB-GPUs ab 0,69 USD pro Stunde (gelesen am 23. Dezember 2026)',
         ],
       },
       body1: {
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Wann Cloud sinnvoller ist als lokale Hardware',
         content: [
-          'Am 28. November 2026 listete <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> die RTX A6000 mit 48 GB für 0,33 USD pro Stunde in der Community Cloud und 0,69 USD in der Secure Cloud, die A40 mit 48 GB für 0,35 und 0,59 USD. Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 USD (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">Preistracker von InsiderLLM</a>, Stand 23. November 2026). Das entspricht etwa 4.300–10.500 Mietstunden der A6000 bei 0,69–0,33 USD pro Stunde. Der Vergleich lässt den übrigen PC, Strom, Speichergebühren, Wiederverkaufswert und Tempounterschiede außen vor. Dieselbe Frage für eine einzelne RTX 3090 beantwortet <a href="/de/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">die Kaufen-oder-Mieten-Rechnung</a>.',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listet die RTX A6000 mit 48 GB für 0,69 USD pro Stunde in der Secure Cloud und die L40S mit 48 GB für 1,09 USD (Preisseite gelesen am 23. Dezember 2026). Zwei gebrauchte RTX 3090 kosten allein als Karten 3.000–3.450 USD (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">Preistracker von InsiderLLM</a>, Stand 23. November 2026). Das entspricht etwa 4.350–5.000 Mietstunden der A6000 bei 0,69 USD pro Stunde. Der Vergleich lässt den übrigen PC, Strom, Speichergebühren, Wiederverkaufswert und Tempounterschiede außen vor. Dieselbe Frage für eine einzelne RTX 3090 beantwortet <a href="/de/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">die Kaufen-oder-Mieten-Rechnung</a>.',
           'Bei 5 Stunden pro Woche dauern selbst 4.300 Stunden mehr als 16 Jahre; bei geringer Nutzung ist Mieten daher günstiger als der Kauf von zwei Karten. Lokales 70B lohnt sich, wenn Daten auf der eigenen Hardware bleiben müssen oder die Nutzung intensiv und dauerhaft ist. Für kleinere Modelle, die auf Consumer-GPUs passen, siehe <a href="/de/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">den VRAM-Tier-Leitfaden</a>.',
           'Für eine vollständige Aufschlüsselung der 70B-Deployment-Strategien, siehe <a href="/de/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">wie man 70B-Modelle mit 24 GB VRAM betreibt</a>.',
         ],
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Kann ich ein 70B-Modell auf einem MacBook ausführen?',
-            a: 'Ja, wenn genug Unified Memory vorhanden ist: Planen Sie für Q4_K_M mindestens 64 GB ein. Ein MacBook mit 32 GB fasst das Modell nicht. Braucht es kein Notebook zu sein, lässt sich der Mac mini M5 Pro mit 64 GB konfigurieren, das Basismodell für 1.699 USD hat aber nur 24 GB. Die günstigste 64-GB-Konfiguration (15-Kern-CPU, 512-GB-SSD) kostet laut der <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">Konfigurationstabelle von Daring Fireball</a> vom 25. August 2026 2.699 USD. Der Mac Studio M5 Max startet bei 2.499 USD mit 36 GB und braucht daher ebenfalls ein Speicher-Upgrade. Kleinere Modelle als Alternative zeigt <a href="/de/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">der RAM-Größenleitfaden</a>.',
+            a: 'Ja, wenn genug Unified Memory vorhanden ist: Planen Sie für Q4_K_M mindestens 64 GB ein. Ein MacBook mit 32 GB fasst das Modell nicht. Braucht es kein Notebook zu sein, lässt sich der Mac mini M5 Pro mit 64 GB konfigurieren, das Basismodell für 1.699 USD hat aber nur 24 GB. Die günstigste 64-GB-Konfiguration (15-Kern-CPU, 512-GB-SSD) kostet laut der <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">Konfigurationstabelle von Daring Fireball</a> vom 25. August 2026 2.699 USD. Der Mac Studio M5 Max startet bei 2.499 USD mit 36 GB und braucht daher ebenfalls ein Speicher-Upgrade. Kleinere Modelle als Alternative zeigt <a href="/de/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">der RAM-Größenleitfaden</a>. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
           },
           {
             q: 'Gibt es einen günstigeren Weg, 70B-Modelle lokal zu betreiben?',
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM pour 70B : 3 options 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Un 70B en Q4_K_M pèse 43 Go à télécharger : prévoyez environ 48 Go. Deux RTX 3090 d\'occasion (3 000–3 450 $), un Mac 64 Go+ ou le cloud.',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     sections: {
@@ -249,7 +249,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B en Q4_K_M pèse 43 Go ; le contexte demande de la mémoire en plus, prévoyez donc environ 48 Go',
           'Deux solutions locales courantes : deux GPU de 24 Go, ou un Mac avec au moins 64 Go de mémoire unifiée',
-          'Pour un usage léger, louer coûte moins qu\'acheter : Runpod affichait des GPU de 48 Go à partir de 0,33 $ de l\'heure (28 novembre 2026)',
+          'Pour un usage léger, louer coûte moins qu\'acheter : Runpod affiche des GPU de 48 Go à partir de 0,69 $ de l\'heure (lu le 23 décembre 2026)',
         ],
       },
       body1: {
@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Quand le cloud est plus judicieux que le local',
         content: [
-          'Le 28 novembre 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> affichait la RTX A6000 48 Go à 0,33 $ de l\'heure en Community Cloud et 0,69 $ en Secure Cloud, et l\'A40 48 Go à 0,35 $ et 0,59 $. Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">suivi des prix d\'InsiderLLM</a>, daté du 23 novembre 2026). Cela équivaut à environ 4 300–10 500 heures de location d\'une A6000 à 0,69–0,33 $ de l\'heure. La comparaison ignore le reste du PC, l\'électricité, le stockage, la revente et les écarts de vitesse. Pour une seule RTX 3090, voir <a href="/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">le calcul acheter ou louer</a>.',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> affiche la RTX A6000 48 Go à 0,69 $ de l\'heure en Secure Cloud et la L40S 48 Go à 1,09 $ (page tarifaire lue le 23 décembre 2026). Deux RTX 3090 d\'occasion coûtent 3 000–3 450 $ pour les seules cartes (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">suivi des prix d\'InsiderLLM</a>, daté du 23 novembre 2026). Cela équivaut à environ 4 350–5 000 heures de location d\'une A6000 à 0,69 $ de l\'heure. La comparaison ignore le reste du PC, l\'électricité, le stockage, la revente et les écarts de vitesse. Pour une seule RTX 3090, voir <a href="/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">le calcul acheter ou louer</a>.',
           'À 5 heures par semaine, même 4 300 heures demandent plus de 16 ans : pour un usage léger, louer coûte moins qu\'acheter deux cartes. Un 70B local se justifie quand les données doivent rester sur votre matériel ou quand l\'usage est intensif et durable. Pour des modèles plus petits adaptés aux GPU grand public, consultez <a href="/fr/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">le guide des niveaux de VRAM</a>.',
           'Pour une analyse complète des stratégies de déploiement 70B, consultez <a href="/fr/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">comment faire tourner des modèles 70B avec 24 Go de VRAM</a>.',
         ],
@@ -285,7 +285,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Puis-je faire tourner un modèle 70B sur un MacBook ?',
-            a: 'Oui, s\'il a assez de mémoire unifiée : prévoyez au moins 64 Go en Q4_K_M. Un MacBook de 32 Go ne peut pas contenir le modèle. Si un portable n\'est pas nécessaire, le Mac mini M5 Pro peut être configuré avec 64 Go, mais le modèle de base à 1 699 $ n\'en a que 24. D\'après le <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">tableau des configurations de Daring Fireball</a> du 25 août 2026, la configuration 64 Go la moins chère (CPU 15 cœurs, SSD 512 Go) coûte 2 699 $. Le Mac Studio M5 Max démarre à 2 499 $ avec 36 Go et demande donc aussi une extension de mémoire. Pour des modèles plus petits, voir <a href="/fr/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">le guide de dimensionnement de la RAM</a>.',
+            a: 'Oui, s\'il a assez de mémoire unifiée : prévoyez au moins 64 Go en Q4_K_M. Un MacBook de 32 Go ne peut pas contenir le modèle. Si un portable n\'est pas nécessaire, le Mac mini M5 Pro peut être configuré avec 64 Go, mais le modèle de base à 1 699 $ n\'en a que 24. D\'après le <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">tableau des configurations de Daring Fireball</a> du 25 août 2026, la configuration 64 Go la moins chère (CPU 15 cœurs, SSD 512 Go) coûte 2 699 $. Le Mac Studio M5 Max démarre à 2 499 $ avec 36 Go et demande donc aussi une extension de mémoire. Pour des modèles plus petits, voir <a href="/fr/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">le guide de dimensionnement de la RAM</a>. Prix en dollars US ; les prix en France peuvent varier.',
           },
           {
             q: 'Existe-t-il un moyen moins cher d\'exécuter des modèles 70B localement ?',
@@ -317,7 +317,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '70BモデルのVRAM：3つの方法 2026 | Prompt Bites | PromptQuorum',
     metaDescription: '70BモデルのQ4_K_M版は43GBのダウンロードで、約48GBが目安です。中古RTX 3090 2枚（カードのみ$3,000–3,450）、64GB以上のMac、クラウドGPUを比較します。',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     sections: {
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70BのQ4_K_M版は43GBのダウンロードです。コンテキストには追加のメモリが必要なため、約48GBを目安にしてください',
           'ローカルの代表的な方法は、24GB GPU 2枚か、64GB以上のユニファイドメモリを持つMacです',
-          '利用が少ないなら購入よりレンタルが安くなります。Runpodは48GB GPUを1時間$0.33から掲載していました（2026年11月28日）',
+          '利用が少ないなら購入よりレンタルが安くなります。Runpodは48GB GPUを1時間$0.69から掲載しています（2026年12月23日に読み取った）',
         ],
       },
       body1: {
@@ -348,7 +348,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'クラウドの方がローカルより合理的な場合',
         content: [
-          '2026年11月28日時点で、<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>は48GBのRTX A6000をCommunity Cloudで1時間$0.33、Secure Cloudで$0.69、48GBのA40をそれぞれ$0.35と$0.59で掲載していました。中古RTX 3090 2枚はカードだけで$3,000–3,450です（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLMの価格トラッカー</a>、2026年11月23日付）。これは1時間$0.69–0.33のA6000レンタル約4,300–10,500時間分に当たります。この比較は、PCの他の部品、電気代、ストレージ料金、売却価格、速度差を考慮していません。RTX 3090 1枚の場合は<a href="/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">購入とレンタルの比較</a>をご覧ください。',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>は48GBのRTX A6000をSecure Cloudで1時間$0.69、48GBのL40Sを$1.09で掲載しています（料金ページを2026年12月23日に読み取った）。中古RTX 3090 2枚はカードだけで$3,000–3,450です（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLMの価格トラッカー</a>、2026年11月23日付）。これは1時間$0.69のA6000レンタル約4,350–5,000時間分に当たります。この比較は、PCの他の部品、電気代、ストレージ料金、売却価格、速度差を考慮していません。RTX 3090 1枚の場合は<a href="/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">購入とレンタルの比較</a>をご覧ください。',
           '週5時間の利用では、4,300時間でも16年以上かかります。利用が少ないなら、カード2枚を買うよりレンタルが安くなります。データを自分のハードウェアに留める必要がある場合や、継続的に多く使う場合は、ローカルの70Bに意味があります。コンシューマー向けGPUに収まる小さなモデルは<a href="/ja/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM階層ガイド</a>をご覧ください。',
           '70Bの導入方法の詳しい解説は<a href="/ja/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">24GB VRAMで70Bモデルを動かす方法</a>をご覧ください。',
         ],
@@ -363,7 +363,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'MacBookで70Bモデルを動かせますか？',
-            a: 'ユニファイドメモリが十分なら可能です。Q4_K_Mには64GB以上を目安にしてください。32GBのMacBookには収まりません。ノート型でなくてよければ、M5 Pro Mac miniは64GBに構成できます。ただし$1,699の基本モデルは24GBです。<a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">Daring Fireballの構成価格表</a>（2026年8月25日）によると、最も安い64GB構成（15コアCPU、512GB SSD）は$2,699です。Mac Studio M5 Maxは36GBで$2,499からのため、こちらもメモリの増設構成が必要です。小さなモデルの選択肢は<a href="/ja/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">RAM容量ガイド</a>をご覧ください。',
+            a: 'ユニファイドメモリが十分なら可能です。Q4_K_Mには64GB以上を目安にしてください。32GBのMacBookには収まりません。ノート型でなくてよければ、M5 Pro Mac miniは64GBに構成できます。ただし$1,699の基本モデルは24GBです。<a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">Daring Fireballの構成価格表</a>（2026年8月25日）によると、最も安い64GB構成（15コアCPU、512GB SSD）は$2,699です。Mac Studio M5 Maxは36GBで$2,499からのため、こちらもメモリの増設構成が必要です。小さなモデルの選択肢は<a href="/ja/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">RAM容量ガイド</a>をご覧ください。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
           },
           {
             q: '70Bモデルをローカルで動かす安価な方法はありますか？',
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '70B模型VRAM：3种方案 2026 | Prompt Bites | PromptQuorum',
     metaDescription: '70B模型的Q4_K_M版本下载体积为43GB，建议按约48GB规划。对比两张二手RTX 3090（仅显卡$3,000–3,450）、64GB以上的Mac与云端GPU。',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     sections: {
@@ -405,7 +405,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B的Q4_K_M版本下载体积为43GB；上下文需要额外内存，建议按约48GB规划',
           '常见的两种本地方案：两张24GB显卡，或统一内存64GB及以上的Mac',
-          '使用量少时租用比购买便宜：Runpod列出的48GB GPU为每小时$0.33起（2026年11月28日）',
+          '使用量少时租用比购买便宜：Runpod列出的48GB GPU为每小时$0.69起（读取于2026年12月23日）',
         ],
       },
       body1: {
@@ -426,7 +426,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: '何时云端比本地更合理',
         content: [
-          '2026年11月28日，<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>列出48GB的RTX A6000在Community Cloud每小时$0.33、Secure Cloud $0.69，48GB的A40分别为$0.35和$0.59。两张二手RTX 3090仅显卡就要$3,000–3,450（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM价格追踪页</a>，数据日期2026年11月23日），相当于按每小时$0.69–0.33租用A6000约4,300–10,500小时。该比较未计入主机其他部件、电费、存储费、转售价值和速度差异。单张RTX 3090的同类问题见<a href="/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">单卡买还是租的分析</a>。',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>列出48GB的RTX A6000在Secure Cloud每小时$0.69，48GB的L40S为$1.09（价格页读取于2026年12月23日）。两张二手RTX 3090仅显卡就要$3,000–3,450（<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM价格追踪页</a>，数据日期2026年11月23日），相当于按每小时$0.69租用A6000约4,350–5,000小时。该比较未计入主机其他部件、电费、存储费、转售价值和速度差异。单张RTX 3090的同类问题见<a href="/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">单卡买还是租的分析</a>。',
           '按每周5小时计算，即使4,300小时也需要16年以上，因此使用量少时租用比买两张卡便宜。当数据必须留在自有硬件上，或使用量大且持续时，本地70B才更有意义。适合消费级GPU的较小模型请参阅<a href="/zh/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">显存层级指南</a>。',
           '70B部署策略的完整分析，请参阅<a href="/zh/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">如何用24 GB显存运行70B模型</a>。',
         ],
@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM para 70B: 3 opções 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Um 70B em Q4_K_M é um download de 43 GB: planeje cerca de 48 GB. Duas RTX 3090 usadas ($3.000–3.450, só placas), um Mac de 64 GB+ ou a nuvem.',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'O Llama 3.3 70B em Q4_K_M é um download de 43 GB; o contexto precisa de memória adicional, então planeje cerca de 48 GB',
           'Duas opções locais comuns: duas GPUs de 24 GB ou um Mac com 64 GB ou mais de memória unificada',
-          'Para uso leve, alugar custa menos que comprar: a Runpod listava GPUs de 48 GB a partir de $0,33 por hora (28 de novembro de 2026)',
+          'Para uso leve, alugar custa menos que comprar: a Runpod lista GPUs de 48 GB a partir de $0,69 por hora (lido em 23 de dezembro de 2026)',
         ],
       },
       body1: {
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Quando a nuvem faz mais sentido que o local',
         content: [
-          'Em 28 de novembro de 2026, a <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listava a RTX A6000 de 48 GB por $0,33 por hora no Community Cloud e $0,69 no Secure Cloud, e a A40 de 48 GB por $0,35 e $0,59. Duas RTX 3090 usadas custam $3.000–3.450 só em placas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">monitor de preços do InsiderLLM</a>, datado de 23 de novembro de 2026). Isso equivale a cerca de 4.300–10.500 horas de aluguel da A6000 a $0,69–0,33 por hora. A comparação ignora o restante do PC, energia, armazenamento, revenda e diferenças de velocidade. Para uma única RTX 3090, veja <a href="/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">a conta de comprar ou alugar</a>.',
+          'A <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> lista a RTX A6000 de 48 GB por $0,69 por hora no Secure Cloud e a L40S de 48 GB por $1,09 (página de preços lida em 23 de dezembro de 2026). Duas RTX 3090 usadas custam $3.000–3.450 só em placas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">monitor de preços do InsiderLLM</a>, datado de 23 de novembro de 2026). Isso equivale a cerca de 4.350–5.000 horas de aluguel da A6000 a $0,69 por hora. A comparação ignora o restante do PC, energia, armazenamento, revenda e diferenças de velocidade. Para uma única RTX 3090, veja <a href="/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">a conta de comprar ou alugar</a>.',
           'Com 5 horas por semana, mesmo 4.300 horas levam mais de 16 anos, então para uso leve alugar custa menos que comprar duas placas. Um 70B local faz sentido quando os dados precisam ficar no seu hardware ou o uso é intenso e contínuo. Para modelos menores que cabem em GPUs de consumo, veja <a href="/pt/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">o guia de níveis de VRAM</a>.',
           'Para uma análise completa das estratégias de implantação 70B, veja <a href="/pt/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">como executar modelos 70B com 24 GB de VRAM</a>.',
         ],
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Posso executar um modelo 70B em um MacBook?',
-            a: 'Sim, se tiver memória unificada suficiente: planeje 64 GB ou mais para Q4_K_M. Um MacBook de 32 GB não comporta o modelo. Se não precisar de um notebook, o Mac mini M5 Pro pode ser configurado com 64 GB, mas o modelo base de $1.699 tem só 24 GB. Segundo a <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">tabela de configurações do Daring Fireball</a> de 25 de agosto de 2026, a configuração de 64 GB mais barata (CPU de 15 núcleos, SSD de 512 GB) custa $2.699. O Mac Studio M5 Max parte de $2.499 com 36 GB, então também precisa de upgrade de memória. Para modelos menores, veja <a href="/pt/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">o guia de dimensionamento de RAM</a>.',
+            a: 'Sim, se tiver memória unificada suficiente: planeje 64 GB ou mais para Q4_K_M. Um MacBook de 32 GB não comporta o modelo. Se não precisar de um notebook, o Mac mini M5 Pro pode ser configurado com 64 GB, mas o modelo base de $1.699 tem só 24 GB. Segundo a <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">tabela de configurações do Daring Fireball</a> de 25 de agosto de 2026, a configuração de 64 GB mais barata (CPU de 15 núcleos, SSD de 512 GB) custa $2.699. O Mac Studio M5 Max parte de $2.499 com 36 GB, então também precisa de upgrade de memória. Para modelos menores, veja <a href="/pt/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">o guia de dimensionamento de RAM</a>. Os preços no Brasil podem variar bastante devido a impostos de importação.',
           },
           {
             q: 'Existe uma forma mais barata de executar modelos 70B localmente?',
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM para 70B: 3 opciones 2026 | Prompt Bites | PromptQuorum',
     metaDescription: 'Un 70B en Q4_K_M es una descarga de 43 GB: cuenta con unos 48 GB. Dos RTX 3090 usadas ($3.000–3.450, solo tarjetas), un Mac de 64 GB+ o la nube.',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B en Q4_K_M es una descarga de 43 GB; el contexto necesita memoria adicional, así que cuenta con unos 48 GB',
           'Dos opciones locales habituales: dos GPU de 24 GB o un Mac con 64 GB o más de memoria unificada',
-          'Para un uso ligero, alquilar sale más barato que comprar: Runpod listaba GPU de 48 GB desde $0,33 por hora (28 de noviembre de 2026)',
+          'Para un uso ligero, alquilar sale más barato que comprar: Runpod lista GPU de 48 GB desde $0,69 por hora (leído el 23 de diciembre de 2026)',
         ],
       },
       body1: {
@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'Cuándo la nube tiene más sentido que lo local',
         content: [
-          'El 28 de noviembre de 2026, <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> listaba la RTX A6000 de 48 GB a $0,33 por hora en Community Cloud y $0,69 en Secure Cloud, y la A40 de 48 GB a $0,35 y $0,59. Dos RTX 3090 usadas cuestan $3.000–3.450 solo en tarjetas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">seguimiento de precios de InsiderLLM</a>, con fecha 23 de noviembre de 2026). Eso equivale a unas 4.300–10.500 horas de alquiler de la A6000 a $0,69–0,33 por hora. La comparación no incluye el resto del PC, la electricidad, el almacenamiento, la reventa ni las diferencias de velocidad. Para una sola RTX 3090, consulta <a href="/es/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">el cálculo de comprar o alquilar</a>.',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> lista la RTX A6000 de 48 GB a $0,69 por hora en Secure Cloud y la L40S de 48 GB a $1,09 (página de precios leída el 23 de diciembre de 2026). Dos RTX 3090 usadas cuestan $3.000–3.450 solo en tarjetas (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">seguimiento de precios de InsiderLLM</a>, con fecha 23 de noviembre de 2026). Eso equivale a unas 4.350–5.000 horas de alquiler de la A6000 a $0,69 por hora. La comparación no incluye el resto del PC, la electricidad, el almacenamiento, la reventa ni las diferencias de velocidad. Para una sola RTX 3090, consulta <a href="/es/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">el cálculo de comprar o alquilar</a>.',
           'A 5 horas por semana, incluso 4.300 horas suponen más de 16 años, así que para un uso ligero alquilar sale más barato que comprar dos tarjetas. Un 70B local tiene sentido cuando los datos deben quedarse en tu hardware o el uso es intenso y sostenido. Para modelos más pequeños que caben en GPU de consumo, consulta <a href="/es/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">la guía de niveles de VRAM</a>.',
           'Para un desglose completo de estrategias de despliegue 70B, consulta <a href="/es/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">cómo ejecutar modelos 70B con 24 GB de VRAM</a>.',
         ],
@@ -621,7 +621,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puedo ejecutar un modelo 70B en un MacBook?',
-            a: 'Sí, si tiene suficiente memoria unificada: cuenta con 64 GB o más para Q4_K_M. Un MacBook de 32 GB no puede contener el modelo. Si no necesitas un portátil, el Mac mini M5 Pro se puede configurar con 64 GB, pero el modelo base de $1.699 solo tiene 24 GB. Según la <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">tabla de configuraciones de Daring Fireball</a> del 25 de agosto de 2026, la configuración de 64 GB más barata (CPU de 15 núcleos, SSD de 512 GB) cuesta $2.699. El Mac Studio M5 Max parte de $2.499 con 36 GB, así que también necesita ampliar memoria. Para modelos más pequeños, consulta <a href="/es/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">la guía de dimensionamiento de RAM</a>.',
+            a: 'Sí, si tiene suficiente memoria unificada: cuenta con 64 GB o más para Q4_K_M. Un MacBook de 32 GB no puede contener el modelo. Si no necesitas un portátil, el Mac mini M5 Pro se puede configurar con 64 GB, pero el modelo base de $1.699 solo tiene 24 GB. Según la <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">tabla de configuraciones de Daring Fireball</a> del 25 de agosto de 2026, la configuración de 64 GB más barata (CPU de 15 núcleos, SSD de 512 GB) cuesta $2.699. El Mac Studio M5 Max parte de $2.499 con 36 GB, así que también necesita ampliar memoria. Para modelos más pequeños, consulta <a href="/es/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">la guía de dimensionamiento de RAM</a>. Los precios en tu país pueden variar según impuestos locales.',
           },
           {
             q: '¿Hay alguna forma más barata de ejecutar modelos 70B localmente?',
@@ -653,7 +653,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '⁨VRAM⁩ لنموذج ⁨70B⁩: ⁨3⁩ خيارات ⁨2026⁩ | ⁨PromptQuorum⁩',
     metaDescription: 'نموذج 70B بصيغة Q4_K_M تنزيل بحجم 43 جيجابايت، فخطّط لنحو 48. قارن بين بطاقتي RTX 3090 مستعملتين ($3,000–3,450) وMac بذاكرة 64+ والسحابة.',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B بصيغة Q4_K_M تنزيل بحجم 43 جيجابايت؛ ويحتاج السياق إلى ذاكرة إضافية، فخطّط لنحو 48 جيجابايت',
           'خياران محليان شائعان: بطاقتان بسعة 24 جيجابايت، أو Mac بذاكرة موحدة 64 جيجابايت فأكثر',
-          'في الاستخدام الخفيف يكون الاستئجار أرخص من الشراء: أدرجت Runpod بطاقات بسعة 48 جيجابايت ابتداءً من $0.33 في الساعة (28 نوفمبر 2026)',
+          'في الاستخدام الخفيف يكون الاستئجار أرخص من الشراء: تُدرج Runpod بطاقات بسعة 48 جيجابايت ابتداءً من $0.69 في الساعة (قُرئ في 23 ديسمبر 2026)',
         ],
       },
       body1: {
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: 'متى تكون السحابة أجدى من المحلي',
         content: [
-          'في 28 نوفمبر 2026 أدرجت <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر $0.33 في الساعة على Community Cloud و$0.69 على Secure Cloud، وبطاقة A40 بسعة 48 بسعر $0.35 و$0.59. وتكلّف بطاقتا RTX 3090 المستعملتان $3,000–3,450 للبطاقتين وحدهما (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">متتبّع الأسعار لدى InsiderLLM</a>، بتاريخ 23 نوفمبر 2026). ويعادل ذلك نحو 4,300–10,500 ساعة من استئجار A6000 بسعر $0.69–0.33 في الساعة. ولا تشمل المقارنة بقية الحاسوب ولا الكهرباء ولا رسوم التخزين ولا قيمة إعادة البيع ولا فروق السرعة. وللسؤال نفسه عن بطاقة واحدة، راجع <a href="/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">حساب الشراء مقابل الاستئجار</a>.',
+          'تُدرج <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a> بطاقة RTX A6000 بسعة 48 جيجابايت بسعر $0.69 في الساعة على Secure Cloud وبطاقة L40S بسعة 48 جيجابايت بسعر $1.09 (صفحة الأسعار قُرئت في 23 ديسمبر 2026). وتكلّف بطاقتا RTX 3090 المستعملتان $3,000–3,450 للبطاقتين وحدهما (<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">متتبّع الأسعار لدى InsiderLLM</a>، بتاريخ 23 نوفمبر 2026). ويعادل ذلك نحو 4,350–5,000 ساعة من استئجار A6000 بسعر $0.69 في الساعة. ولا تشمل المقارنة بقية الحاسوب ولا الكهرباء ولا رسوم التخزين ولا قيمة إعادة البيع ولا فروق السرعة. وللسؤال نفسه عن بطاقة واحدة، راجع <a href="/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">حساب الشراء مقابل الاستئجار</a>.',
           'بمعدل 5 ساعات أسبوعيًا، تستغرق حتى 4,300 ساعة أكثر من 16 عامًا، لذا يكون الاستئجار في الاستخدام الخفيف أرخص من شراء بطاقتين. ويكون تشغيل 70B محليًا منطقيًا حين يجب أن تبقى البيانات على عتادك، أو حين يكون الاستخدام كثيفًا ومستمرًا. وللنماذج الأصغر التي تتسع لها بطاقات المستهلك، راجع <a href="/ar/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">دليل مستويات VRAM</a>.',
           'للاطلاع على تفصيل كامل لاستراتيجيات تشغيل 70B، راجع <a href="/ar/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">كيفية تشغيل نماذج 70B على 24 GB VRAM</a>.',
         ],
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '70B VRAM: 3가지 실행 옵션 2026 | Prompt Bites | PromptQuorum',
     metaDescription: '70B 모델의 Q4_K_M 다운로드는 43GB이므로 약 48GB가 필요합니다. 중고 RTX 3090 2장(카드만 $3,000–3,450), 64GB 이상 Mac, 클라우드를 비교합니다.',
     publishDate: '2026-05-18',
-    dateModified: '2026-11-28',
+    dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2026-11-18',
     quickAnswerTop: {
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Llama 3.3 70B의 Q4_K_M 다운로드는 43GB입니다. 컨텍스트에는 메모리가 추가로 필요하므로 약 48GB를 기준으로 하십시오',
           '대표적인 로컬 방법은 24GB GPU 2장 또는 64GB 이상 통합 메모리의 Mac입니다',
-          '사용량이 적으면 구매보다 대여가 저렴합니다. Runpod에는 48GB GPU가 시간당 $0.33부터 등록되어 있었습니다(2026년 11월 28일)',
+          '사용량이 적으면 구매보다 대여가 저렴합니다. Runpod에는 48GB GPU가 시간당 $0.69부터 등록되어 있습니다(2026년 12월 23일에 읽은 요금)',
         ],
       },
       body1: {
@@ -786,7 +786,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body2: {
         title: '클라우드가 로컬보다 유리한 경우',
         content: [
-          '2026년 11월 28일 <a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>에는 48GB RTX A6000이 Community Cloud 시간당 $0.33, Secure Cloud $0.69로, 48GB A40이 각각 $0.35와 $0.59로 등록되어 있었습니다. 중고 RTX 3090 2장은 카드만 $3,000–3,450입니다(<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM 가격 추적 페이지</a>, 2026년 11월 23일 기준). 이는 시간당 $0.69–0.33의 A6000 대여 약 4,300–10,500시간에 해당합니다. 이 비교에는 PC의 나머지 부품, 전기료, 저장 요금, 재판매 가치, 속도 차이가 빠져 있습니다. RTX 3090 한 장의 경우는 <a href="/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">구매와 대여 비교 분석</a>을 참고하십시오.',
+          '<a href="https://www.runpod.io/pricing" class="text-primary hover:underline">Runpod</a>에는 48GB RTX A6000이 Secure Cloud 시간당 $0.69, 48GB L40S가 $1.09로 등록되어 있습니다(요금 페이지를 2026년 12월 23일에 읽음). 중고 RTX 3090 2장은 카드만 $3,000–3,450입니다(<a href="https://insiderllm.com/guides/nvidia-gpu-prices-rising/" class="text-primary hover:underline">InsiderLLM 가격 추적 페이지</a>, 2026년 11월 23일 기준). 이는 시간당 $0.69의 A6000 대여 약 4,350–5,000시간에 해당합니다. 이 비교에는 PC의 나머지 부품, 전기료, 저장 요금, 재판매 가치, 속도 차이가 빠져 있습니다. RTX 3090 한 장의 경우는 <a href="/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent" class="text-primary hover:underline">구매와 대여 비교 분석</a>을 참고하십시오.',
           '주 5시간 사용이라면 4,300시간도 16년 이상 걸리므로, 사용량이 적을 때는 카드 2장을 사는 것보다 대여가 저렴합니다. 데이터가 자체 하드웨어에 남아야 하거나 사용량이 많고 지속적이라면 로컬 70B가 의미가 있습니다. 소비자용 GPU에 들어가는 더 작은 모델은 <a href="/ko/prompt-bites/how-much-vram-for-local-llm" class="text-primary hover:underline">VRAM 등급 가이드</a>를 참고하십시오.',
           '70B 배포 전략의 전체 분석은 <a href="/ko/local-llms/run-70b-models-24gb-vram" class="text-primary hover:underline">24GB VRAM으로 70B 모델을 실행하는 방법</a>을 참고하십시오.',
         ],
@@ -801,7 +801,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'MacBook에서 70B 모델을 실행할 수 있습니까?',
-            a: '통합 메모리가 충분하면 가능합니다. Q4_K_M에는 64GB 이상을 권장합니다. 32GB MacBook에는 담을 수 없습니다. 노트북이 꼭 필요하지 않다면 M5 Pro Mac mini를 64GB로 구성할 수 있습니다. 다만 $1,699 기본 모델은 24GB입니다. <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">Daring Fireball 구성 가격표</a>(2026년 8월 25일)에 따르면 가장 저렴한 64GB 구성(15코어 CPU, 512GB SSD)은 $2,699입니다. Mac Studio M5 Max는 36GB 기준 $2,499부터이므로 역시 메모리 업그레이드가 필요합니다. 더 작은 모델은 <a href="/ko/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">RAM 용량 가이드</a>를 참고하십시오.',
+            a: '통합 메모리가 충분하면 가능합니다. Q4_K_M에는 64GB 이상을 권장합니다. 32GB MacBook에는 담을 수 없습니다. 노트북이 꼭 필요하지 않다면 M5 Pro Mac mini를 64GB로 구성할 수 있습니다. 다만 $1,699 기본 모델은 24GB입니다. <a href="https://daringfireball.net/2026/08/configurations_and_pricing_for_new_mac_minis_and_mac_studios" class="text-primary hover:underline">Daring Fireball 구성 가격표</a>(2026년 8월 25일)에 따르면 가장 저렴한 64GB 구성(15코어 CPU, 512GB SSD)은 $2,699입니다. Mac Studio M5 Max는 36GB 기준 $2,499부터이므로 역시 메모리 업그레이드가 필요합니다. 더 작은 모델은 <a href="/ko/prompt-bites/how-much-ram-for-7b-model" class="text-primary hover:underline">RAM 용량 가이드</a>를 참고하십시오. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
           },
           {
             q: '70B 모델을 로컬에서 더 저렴하게 실행하는 방법이 있습니까?',
