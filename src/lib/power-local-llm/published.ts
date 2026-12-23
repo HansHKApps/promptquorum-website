@@ -9,6 +9,7 @@
 // 2026-05-14: Opened all remaining 20 articles.
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
+  'openagent-review',
   'cindy-review',
   // Cat 0 — Overview & Reference (1)
   // Kept despite the directory itself moving to /directory 2026-09-20: this

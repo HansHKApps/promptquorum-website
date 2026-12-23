@@ -41,15 +41,15 @@ const APPS = {
   openagent: {
     version: '2.95.1', license: 'Apache-2.0', platform: 'Windows · macOS · Linux · Docker',
     L: {
-      en: ['OpenAgent Review: Self-Hosted AI Assistant', ['Single binary, no installer', 'Ollama and 30+ providers', 'Browser use and MCP tools'], 'Free'],
+      en: ['OpenAgent Review: AI Assistant You Host', ['Single binary, no installer', 'Ollama and 30+ providers', 'Browser use and MCP tools'], 'Free'],
       de: ['OpenAgent Test: Selbst gehosteter KI-Assistent', ['Eine Binärdatei, kein Installer', 'Ollama und 30+ Anbieter', 'Browser-Steuerung und MCP'], 'Kostenlos'],
       es: ['OpenAgent: asistente de IA autoalojado', ['Un solo binario, sin instalador', 'Ollama y más de 30 proveedores', 'Navegador y herramientas MCP'], 'Gratis'],
       fr: ['OpenAgent : assistant d’IA auto-hébergé', ['Un seul binaire, sans installeur', 'Ollama et plus de 30 fournisseurs', 'Navigateur et outils MCP'], 'Gratuit'],
-      ja: ['OpenAgentレビュー：自己ホストAI', ['単一バイナリで起動', 'Ollamaと30以上のAPI', 'ブラウザ操作とMCP'], '無料'],
+      ja: ['OpenAgent：自己ホストAI', ['単一バイナリで起動', 'Ollamaと30以上のAPI', 'ブラウザ操作とMCP'], '無料'],
       zh: ['OpenAgent 评测：自托管 AI 助手', ['单个可执行文件', 'Ollama 等 30+ 提供商', '浏览器操作与 MCP'], '免费'],
       pt: ['OpenAgent: assistente de IA auto-hospedado', ['Um só binário, sem instalador', 'Ollama e mais de 30 provedores', 'Navegador e ferramentas MCP'], 'Grátis'],
       ar: ['مراجعة OpenAgent: مساعد ذكاء مستضاف ذاتياً', ['ملف تنفيذي واحد دون مثبّت', 'Ollama وأكثر من 30 مزوّداً', 'تحكم بالمتصفح وأدوات MCP'], 'مجاني'],
-      ko: ['OpenAgent 리뷰: 자체 호스팅 AI 비서', ['실행 파일 하나로 시작', 'Ollama 등 30개 이상', '브라우저 조작과 MCP'], '무료'],
+      ko: ['OpenAgent 리뷰: 자체 호스팅 AI', ['실행 파일 하나로 시작', 'Ollama 등 30개 이상', '브라우저 조작과 MCP'], '무료'],
     },
   },
   moltis: {

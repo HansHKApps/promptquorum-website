@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 478,
+    "totalCount": 479,
     "capped": true
   },
   "llama.cpp": {
@@ -12770,7 +12770,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 116,
+    "totalCount": 117,
     "capped": true
   },
   "Sokuji": {
@@ -21366,6 +21366,36 @@
         "slug": "cindy-review",
         "title": "Cindy Review: Open-Source AI Agent with Local Model Support",
         "url": "/power-local-llm/cindy-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "OpenAgent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openagent-review",
+        "title": "OpenAgent Review: Self-Hosted AI Assistant with Ollama Support",
+        "url": "/power-local-llm/openagent-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       },

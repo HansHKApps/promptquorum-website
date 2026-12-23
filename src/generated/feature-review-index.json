@@ -2678,5 +2678,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "cindy-review",
     "url": "/power-local-llm/cindy-review"
+  },
+  "openagent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openagent-review",
+    "url": "/power-local-llm/openagent-review"
   }
 }
