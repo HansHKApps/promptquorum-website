@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'In the US, "balcony solar" works very differently from Europe — no federal plug-in framework, patchwork state rules, and a buyer base that already reaches for portable power stations and home batteries for backup power, outages, and partial solar. This guide covers what US buyers actually buy: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, and Anker SOLIX portable systems that pair cleanly with panels without touching the grid.',
     metaDescription: 'Best home batteries and portable power stations for US solar buyers in 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, local control, verified US availability.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 min read',
     educationalLevel: 'Intermediate',
     audience: 'US homeowners and renters seeking backup power, partial solar, or grid-independent capability without full rooftop installation',
@@ -68,16 +68,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Which home battery or power station should a US buyer choose for solar backup in 2026?',
-        answer: 'EcoFlow\'s Delta Pro is the best all-round pick for home backup with solar pairing: LFP chemistry, 3.6 kWh base capacity, strong solar input, and the widest accessory ecosystem. Bluetti\'s AC300+B300 stack is better for buyers who want modular expansion. Jackery Explorer series leads on portability and Amazon availability. Anker SOLIX F3800 is worth checking for large-capacity LFP at competitive pricing. Anker SOLIX Solarbank was not listed on Anker’s US storefront when checked on 20 November 2026, so do not assume the EU Solarbank is available in the US.',
+        answer: 'EcoFlow\'s Delta Pro is the best all-round pick for home backup with solar pairing: LFP chemistry, 3.6 kWh base capacity, strong solar input, and the widest accessory ecosystem. Bluetti\'s AC300+B300 stack is better for buyers who want modular expansion. Jackery Explorer series leads on portability and Amazon availability. Anker SOLIX F3800 is worth checking for large-capacity LFP at competitive pricing. Anker SOLIX Solarbank was not found on Anker’s US storefront in the page PromptQuorum read on 20 November 2026, so do not assume the EU Solarbank is available in the US.',
         bullets: [
           'EcoFlow Delta Pro: LFP, ~3.6 kWh, strong solar input — best all-round home backup with solar pairing (verify current specs)',
           'Bluetti AC300+B300: modular LFP stacking, up to ~12 kWh — best for buyers prioritizing expandability (verify current specs)',
           'Jackery Explorer 2000 Pro: NMC chemistry, camping/portable crossover — best portability, widest Amazon presence (verify current specs)',
           'Anker SOLIX F3800: large-capacity LFP portable home battery — strong alternative, verify US availability and specs',
-          'Anker SOLIX Solarbank: not listed on Anker’s US storefront (checked 2026-11-20) — confirm you are looking at the portable power station line, not Solarbank',
+          'Anker SOLIX Solarbank: not listed on Anker’s US storefront (page read on 2026-11-20) — confirm you are looking at the portable power station line, not Solarbank',
           'All four brands are China-manufactured; US retail prices are subject to Section 301 tariffs — check prices at time of purchase',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: 'Re-Check: US State Laws, Product Specs and Availability',
-        content: '**Checked on 20 November 2026: the US legal picture and some product generations have changed since this guide was written, and the sections below are updated or labelled accordingly.** Law: ten US states have signed plug-in solar laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey and California). California\'s SB 868 was signed on 30 September 2026 and takes effect on 1 January 2027, with its interconnection exemptions reported to sunset on 1 January 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); not verified against the chaptered bill). Six states are in effect; Virginia, California and New Hampshire follow on 1 January 2027 and New Jersey on 1 March 2027, and effective dates differ between trackers, so confirm them with the state. There is no federal plug-in law. Per-state detail lives in [How Balcony Solar Went From Illegal to Law in 10 US States](/balcony-solar/how-balcony-solar-became-legal-in-the-us) and [Is Balcony Solar Legal in My State?](/balcony-solar/balcony-solar-legal-us-states), and is not duplicated here. Products: two current models were checked on 20 November 2026 and added to the table, EcoFlow DELTA Pro 3 (4,096 Wh LFP, 4,000 W continuous and 8,000 W surge with X-Boost, expandable to 12 kWh with two Smart Extra Batteries per the [EcoFlow blog](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) and retailer listings) and Anker SOLIX F3800 Plus (3,840 Wh LFP, 3,000+ cycles, 6,000 W, up to 3,200 W solar input per the [Anker SOLIX US page](https://www.ankersolix.com/us/products/f3800-plus)). All other rows were last checked on 2026-07-03 and not re-checked: EcoFlow DELTA Pro (the predecessor of the Pro 3), Bluetti AC300 + B300 (a US store labels the AC300 inverter module discontinued), Bluetti AC200MAX (availability varies by retailer), Jackery Explorer 2000 Pro and 3000 Pro (Jackery\'s site does not state the 3000 Pro\'s chemistry and a retailer lists lithium-ion; Jackery\'s [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) is listed as LiFePO4) and Anker SOLIX F2000. Prices are not stated on this page because promotional prices move quickly. Anker Solarbank: no Solarbank product appeared in the navigation of Anker\'s US storefront on 20 November 2026 and no US UL listing was found, so it is described as not listed in the US rather than banned. This is a summary of public information, not legal, tax or electrical-safety advice.',
+        content: '**Sources read on 20 November 2026: the US legal picture and some product generations have changed since this guide was written, and the sections below are updated or labelled accordingly.** Law: ten US states have signed plug-in solar laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey and California). California\'s SB 868 was signed on 30 September 2026 and takes effect on 1 January 2027, with its interconnection exemptions reported to sunset on 1 January 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); not verified against the chaptered bill). Six states are in effect; Virginia, California and New Hampshire follow on 1 January 2027 and New Jersey on 1 March 2027, and effective dates differ between trackers, so confirm them with the state. There is no federal plug-in law. Per-state detail lives in [How Balcony Solar Went From Illegal to Law in 10 US States](/balcony-solar/how-balcony-solar-became-legal-in-the-us) and [Is Balcony Solar Legal in My State?](/balcony-solar/balcony-solar-legal-us-states), and is not duplicated here. Products: two current models were added to the table after their vendor pages were read on 20 November 2026, EcoFlow DELTA Pro 3 (4,096 Wh LFP, 4,000 W continuous and 8,000 W surge with X-Boost, expandable to 12 kWh with two Smart Extra Batteries per the [EcoFlow blog](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) and retailer listings) and Anker SOLIX F3800 Plus (3,840 Wh LFP, 3,000+ cycles, 6,000 W, up to 3,200 W solar input per the [Anker SOLIX US page](https://www.ankersolix.com/us/products/f3800-plus)). All other rows were last read on 2026-07-03 and not re-read: EcoFlow DELTA Pro (the predecessor of the Pro 3), Bluetti AC300 + B300 (a US store labels the AC300 inverter module discontinued), Bluetti AC200MAX (availability varies by retailer), Jackery Explorer 2000 Pro and 3000 Pro (Jackery\'s site does not state the 3000 Pro\'s chemistry and a retailer lists lithium-ion; Jackery\'s [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) is listed as LiFePO4) and Anker SOLIX F2000. Prices are not stated on this page because promotional prices move quickly. Anker Solarbank: no Solarbank product appeared in the navigation of Anker\'s US storefront on 20 November 2026 and no US UL listing was found, so it is described as not listed in the US rather than banned. This is a summary of public information, not legal, tax or electrical-safety advice.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The US revenue path for balcony solar brands is portable power stations and expandable home batteries — EcoFlow, Bluetti, Jackery, and Anker SOLIX portable units — which pair cleanly with panels without grid interconnection.',
           'LFP (lithium iron phosphate) battery chemistry is strongly preferred over NMC for home backup: longer cycle life (~3,000–6,000 cycles vs. ~500–1,000), safer at high temperatures, and less degradation at partial charge — EcoFlow Delta Pro, Bluetti AC300+B300, and Anker SOLIX F3800 all use LFP.',
           'Jackery\'s Explorer Pro series historically used NMC — useful for portable applications but less ideal for a unit that will cycle daily at home (verify current chemistry per model before buying).',
-          'Anker SOLIX Solarbank was not listed on Anker’s US storefront when checked on 20 November 2026 and no US UL listing was found — the Anker units relevant to US buyers are the portable power stations (F2000, F3800 Plus) and the E10 whole-home system.',
+          'Anker SOLIX Solarbank was not found on Anker’s US storefront in the page PromptQuorum read on 20 November 2026 and no US UL listing was found — the Anker units relevant to US buyers are the portable power stations (F2000, F3800 Plus) and the E10 whole-home system.',
           'All four brands are China-manufactured; US retail prices are exposed to Section 301 tariffs on lithium-ion batteries and solar components — never rely on a hardcoded price figure.',
         ],
       },
@@ -257,7 +257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'Specs are approximate based on known product lines — all capacity, output, and price figures should be verified against current manufacturer pages before purchase. Prices are intentionally omitted because US retail prices for China-manufactured lithium batteries are Section 301 tariff-sensitive and can change significantly. Verify at amazon.com or the brand\'s US direct storefront at time of purchase (checked 2026-07-03). Rows for EcoFlow DELTA Pro 3 and Anker SOLIX F3800 Plus were checked on 2026-11-20; all other rows were last checked on 2026-07-03 and not re-checked.',
+        tableNote: 'Specs are approximate based on known product lines — all capacity, output, and price figures should be verified against current manufacturer pages before purchase. Prices are intentionally omitted because US retail prices for China-manufactured lithium batteries are Section 301 tariff-sensitive and can change significantly. Verify at amazon.com or the brand\'s US direct storefront at time of purchase (read on 2026-07-03). Rows for EcoFlow DELTA Pro 3 and Anker SOLIX F3800 Plus were read on 2026-11-20; all other rows were last read on 2026-07-03 and not re-read.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Renter or apartment dweller — backup power through a grid outage (fridge + electronics + internet).** A mid-size LFP power station in the 2–3 kWh range is enough to power a fridge for 12–18 hours, keep phones/laptops charged, and run a router through a typical outage. Bluetti AC200MAX or Anker SOLIX F2000 are reasonable starting points — both LFP, both under 3 kWh, both Amazon-available. Pair with a 200–400W portable solar panel to extend run time if you have a balcony or rooftop access. No permits or grid interconnection needed; just plug the panel into the unit\'s solar input port.',
           '**Homeowner, partial solar + backup — wants to offset evening consumption without a full rooftop install.** This is the use case closest to the EU Balkonkraftwerk concept but without the grid-export angle. The EcoFlow Delta Pro (LFP, ~3.6 kWh, strong MPPT input — verify current specs) paired with two or three 400W panels is a reasonable setup: charge during the day from panels, draw down in the evening for lighting and appliances. Expandable with extra battery modules if load requirements grow. The key constraint is that you\'re using your own stored solar power, not exporting — which sidesteps the interconnection question entirely.',
           '**Off-grid / camping crossover — needs to move between locations.** Jackery Explorer series wins on weight, portability, and Amazon ecosystem. The NMC chemistry matters less if the unit is used on weekends rather than cycling daily at home. The Explorer 2000 Pro gives enough capacity for a camping weekend with a portable panel and keeps the unit light enough to carry. If you want the portability of Jackery with LFP durability, Anker SOLIX F2000 is worth a direct comparison.',
-          '**Smart-home / local-control user — wants Home Assistant integration without cloud dependency.** This is the hardest requirement to satisfy and the least well-supported across all four brands. EcoFlow has the most active community integration ecosystem (a HACS-based integration exists for Delta Pro series), but it\'s community-maintained rather than officially supported — verify its current status before relying on it. Bluetti and Anker SOLIX lack well-documented local APIs as of 2026-07-03 (not re-checked). If local control is a hard requirement rather than a preference, see the [No-Cloud Balcony Solar guide](/balcony-solar/home-assistant-balcony-solar-no-cloud) for the current state of local-API hardware and whether any of these units have changed since publication.',
+          '**Smart-home / local-control user — wants Home Assistant integration without cloud dependency.** This is the hardest requirement to satisfy and the least well-supported across all four brands. EcoFlow has the most active community integration ecosystem (a HACS-based integration exists for Delta Pro series), but it\'s community-maintained rather than officially supported — verify its current status before relying on it. Bluetti and Anker SOLIX lack well-documented local APIs in the sources read on 2026-07-03 (not re-read). If local control is a hard requirement rather than a preference, see the [No-Cloud Balcony Solar guide](/balcony-solar/home-assistant-balcony-solar-no-cloud) for the current state of local-API hardware and whether any of these units have changed since publication.',
           '**Whole-home backup — wants to power heavy loads (HVAC, electric stove, heat pump) during extended outages.** This goes beyond the scope of portable power stations into the territory of dedicated home battery systems. At this scale, EcoFlow Delta Pro Ultra (expandable to ~25+ kWh — verify) and dedicated home battery installs (which may require permits and electrician involvement) are the relevant comparison. This is a different product category from the portable units above and should be evaluated separately.',
         ],
       },
@@ -300,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'EcoFlow US storefront', description: 'Delta Pro, Delta Pro Ultra specs and pricing — verify current figures at time of purchase' },
           { url: 'https://www.bluettipower.com', title: 'Bluetti US storefront', description: 'AC300, B300, AC200MAX specs — verify current figures' },
           { url: 'https://www.jackery.com', title: 'Jackery US storefront', description: 'Explorer series specs — verify current chemistry and output per model' },
-          { url: 'https://ankersolix.com', title: 'Anker SOLIX US storefront', description: 'F2000, F3800 Plus specs; no Solarbank in the storefront navigation checked 2026-11-20' },
+          { url: 'https://ankersolix.com', title: 'Anker SOLIX US storefront', description: 'F2000, F3800 Plus specs; no Solarbank in the storefront navigation read on 2026-11-20' },
         ],
       },
       relatedReading: {
@@ -320,7 +320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Can I run my refrigerator during a grid outage with one of these?', a: 'Yes, with the right sizing. A typical US refrigerator draws 100–400W continuous (150W average) and has a startup surge of 600–1,200W. A 2 kWh LFP unit with 2,000W+ AC output can power a standard fridge for 8–12 hours. Add a 200–400W solar panel and you can extend that indefinitely in decent sunlight. Verify the AC output and surge rating of any unit you\'re considering — some affordable power stations have surge ratings too low for fridge compressors.' },
             { q: 'Do I need permits or grid interconnection for a power station paired with solar panels?', a: 'If you\'re not connecting to the grid — just charging the power station from panels and using it to power your home — you generally do not need interconnection permits or utility approval. The panels connect only to the power station\'s solar input, not to your home\'s electrical panel. This is the key legal simplicity of the standalone-battery approach versus balcony solar kits that export to the grid. Verify with your local AHJ (authority having jurisdiction) if you\'re uncertain.' },
             { q: 'Can I use these with Home Assistant for local monitoring?', a: 'Partially. EcoFlow has a community-maintained Home Assistant integration (via HACS) for the Delta series, but it routes through EcoFlow\'s cloud API rather than a true local endpoint. Bluetti, Jackery, and Anker SOLIX lack well-documented local APIs. If local control with no cloud dependency is a hard requirement, see the No-Cloud Balcony Solar guide for a current summary of which hardware genuinely supports local-only operation.' },
-            { q: 'Is Anker SOLIX available in the US?', a: 'Anker SOLIX portable power stations (F2000, F3800, and similar units) are available in the US at ankersolix.com and on Amazon. Anker SOLIX Solarbank — designed for grid-connected balcony solar storage — was not listed on Anker’s US storefront when checked on 20 November 2026 and no US UL listing was found, so this guide does not recommend it to US buyers; check Anker’s US store for any change.' },
+            { q: 'Is Anker SOLIX available in the US?', a: 'Anker SOLIX portable power stations (F2000, F3800, and similar units) are available in the US at ankersolix.com and on Amazon. Anker SOLIX Solarbank — designed for grid-connected balcony solar storage — was not found on Anker’s US storefront in the page PromptQuorum read on 20 November 2026 and no US UL listing was found, so this guide does not recommend it to US buyers; check Anker’s US store for any change.' },
             { q: 'Why are prices for these products so volatile?', a: 'EcoFlow, Bluetti, Jackery, and Anker SOLIX are all manufactured in China. US retail prices are subject to Section 301 tariffs on lithium-ion batteries and solar components, which have been rising through 2024–2026 and can shift retail prices by 10–25% or more. Brands also run frequent promotions that can move prices $200–500 in either direction. Always check the current price on Amazon or the brand\'s US storefront at time of purchase.' },
             { q: 'What\'s the best portable power station for camping that also works for home backup?', a: 'Jackery Explorer 2000 Pro or 3000 Pro for portability-first users (lighter, Amazon-friendly, but NMC — verify current chemistry). Anker SOLIX F2000 for buyers who want LFP with similar portability to Jackery. EcoFlow Delta Pro if you\'re willing to compromise on portability for LFP chemistry and a stronger solar input. The "camping crossover" use case is well-served by all four brands — the differentiator is chemistry and long-term cycle life for buyers who plan to use the unit heavily at home between trips.' },
             { q: 'Can I use a portable power station to run my fridge during a grid outage?', a: 'Yes. A typical US refrigerator draws 100–400W (150W average) with a startup surge of 600–1,200W. A 2 kWh LFP unit with 2,000W+ AC output can power a standard fridge for 8–12 hours; add a 200–400W solar panel to extend run time. Verify the AC surge rating of any unit before purchase.' },
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Best Home Battery & Portable Power Stations for US Solar (2026): EcoFlow, Bluetti & More',
       description: 'Best home batteries and portable power stations for US solar buyers in 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, local control, verified US availability.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Is Anker SOLIX available in the US?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Anker SOLIX portable power stations (F2000, F3800, and similar units) are available in the US at ankersolix.com and on Amazon. Anker SOLIX Solarbank — designed for grid-connected balcony solar storage — was not listed on Anker’s US storefront when checked on 20 November 2026 and no US UL listing was found, so this guide does not recommend it to US buyers; check Anker’s US store for any change.',
+              'text': 'Anker SOLIX portable power stations (F2000, F3800, and similar units) are available in the US at ankersolix.com and on Amazon. Anker SOLIX Solarbank — designed for grid-connected balcony solar storage — was not found on Anker’s US storefront in the page PromptQuorum read on 20 November 2026 and no US UL listing was found, so this guide does not recommend it to US buyers; check Anker’s US store for any change.',
             },
           },
           {
@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'In den USA funktioniert „Balkon-Solar“ ganz anders als in Europa — es gibt kein bundesweites Plug-in-Rahmenwerk, sondern einen Flickenteppich einzelstaatlicher Regeln, und eine Käuferschaft, die für Notstrom, Stromausfälle und teilweise Solarnutzung ohnehin bereits zu tragbaren Powerstations und Heimspeichern greift. Dieser Leitfaden behandelt, was US-Käufer tatsächlich kaufen: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer und tragbare Anker-SOLIX-Systeme, die sich sauber mit Panels kombinieren lassen, ohne das Netz zu berühren.',
     metaDescription: 'Beste Heimspeicher und tragbare Powerstations für US-Solarkäufer 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs. NMC, lokale Steuerung, geprüfte US-Verfügbarkeit.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'US-Hausbesitzer und Mieter, die Notstrom, teilweise Solarnutzung oder netzunabhängige Kapazität ohne vollständige Dachinstallation suchen',
@@ -541,16 +541,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Welchen Heimspeicher oder welche Powerstation sollte ein US-Käufer 2026 für die solare Notstromversorgung wählen?',
-        answer: 'EcoFlows Delta Pro ist die beste Allround-Wahl für die Heim-Notstromversorgung mit Solaranbindung: LFP-Chemie, 3.6 kWh Grundkapazität, starker Solareingang und das breiteste Zubehör-Ökosystem. Bluettis AC300+B300-Stack ist besser für Käufer, die eine modulare Erweiterung wünschen. Die Jackery-Explorer-Serie führt bei Portabilität und Amazon-Verfügbarkeit. Die Anker SOLIX F3800 ist einen Blick wert für große LFP-Kapazität zu wettbewerbsfähigen Preisen. Anker SOLIX Solarbank war bei der Prüfung am 20. November 2026 im US-Shop von Anker nicht gelistet; gehen Sie also nicht davon aus, dass die EU-Solarbank in den USA erhältlich ist.',
+        answer: 'EcoFlows Delta Pro ist die beste Allround-Wahl für die Heim-Notstromversorgung mit Solaranbindung: LFP-Chemie, 3.6 kWh Grundkapazität, starker Solareingang und das breiteste Zubehör-Ökosystem. Bluettis AC300+B300-Stack ist besser für Käufer, die eine modulare Erweiterung wünschen. Die Jackery-Explorer-Serie führt bei Portabilität und Amazon-Verfügbarkeit. Die Anker SOLIX F3800 ist einen Blick wert für große LFP-Kapazität zu wettbewerbsfähigen Preisen. Anker SOLIX Solarbank war auf der am 20. November 2026 von PromptQuorum gelesenen Seite des US-Shops von Anker nicht zu finden; gehen Sie also nicht davon aus, dass die EU-Solarbank in den USA erhältlich ist.',
         bullets: [
           'EcoFlow Delta Pro: LFP, ~3.6 kWh, starker Solareingang — beste Allround-Heim-Notstromversorgung mit Solaranbindung (aktuelle Spezifikationen prüfen)',
           'Bluetti AC300+B300: modulares LFP-Stacking, bis zu ~12 kWh — am besten für Käufer, die Erweiterbarkeit priorisieren (aktuelle Spezifikationen prüfen)',
           'Jackery Explorer 2000 Pro: NMC-Chemie, Camping-/Portabilitäts-Crossover — beste Portabilität, breiteste Amazon-Präsenz (aktuelle Spezifikationen prüfen)',
           'Anker SOLIX F3800: tragbarer Heimspeicher mit großer LFP-Kapazität — starke Alternative, US-Verfügbarkeit und Spezifikationen prüfen',
-          'Anker SOLIX Solarbank: im US-Shop von Anker nicht gelistet (geprüft 2026-11-20) — prüfen Sie, dass Sie die Powerstation-Linie ansehen und nicht Solarbank',
+          'Anker SOLIX Solarbank: im US-Shop von Anker nicht gelistet (Seite gelesen am 2026-11-20) — prüfen Sie, dass Sie die Powerstation-Linie ansehen und nicht Solarbank',
           'Alle vier Marken werden in China gefertigt; die US-Einzelhandelspreise unterliegen Section-301-Zöllen — prüfen Sie die Preise zum Kaufzeitpunkt',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: 'Erneute Prüfung: US-Landesgesetze, Produktdaten und Verfügbarkeit',
-        content: '**Geprüft am 20. November 2026: Die US-Rechtslage und einige Produktgenerationen haben sich seit der Erstellung dieses Leitfadens geändert; die folgenden Abschnitte sind entsprechend aktualisiert oder gekennzeichnet.** Recht: Zehn US-Bundesstaaten haben Plug-in-Solargesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey und Kalifornien). Kaliforniens SB 868 wurde am 30. September 2026 unterzeichnet und tritt am 1. Januar 2027 in Kraft; die Ausnahmen bei der Netzanbindung sollen laut Berichten am 1. Januar 2030 auslaufen ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); nicht am verabschiedeten Gesetzestext geprüft). Sechs Staaten haben das Gesetz in Kraft; Virginia, Kalifornien und New Hampshire folgen am 1. Januar 2027, New Jersey am 1. März 2027, und die Inkrafttretensdaten weichen zwischen Trackern ab – bitte beim Bundesstaat bestätigen. Ein bundesweites Plug-in-Gesetz gibt es nicht. Details je Bundesstaat stehen in [So wurde Balkonsolar in 10 US-Bundesstaaten legal](/de/balcony-solar/how-balcony-solar-became-legal-in-the-us) und [Ist Balkonsolar in meinem Bundesstaat legal?](/de/balcony-solar/balcony-solar-legal-us-states) und werden hier nicht wiederholt. Produkte: Zwei aktuelle Modelle wurden am 20. November 2026 geprüft und in die Tabelle aufgenommen, EcoFlow DELTA Pro 3 (4.096 Wh LFP, 4.000 W Dauerleistung und 8.000 W Spitze mit X-Boost, erweiterbar auf 12 kWh mit zwei Smart Extra Batteries laut [EcoFlow-Blog](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) und Händlerlistungen) und Anker SOLIX F3800 Plus (3.840 Wh LFP, über 3.000 Zyklen, 6.000 W, bis zu 3.200 W Solareingang laut [Anker-SOLIX-US-Seite](https://www.ankersolix.com/us/products/f3800-plus)). Alle übrigen Zeilen wurden zuletzt am 2026-07-03 geprüft und nicht neu geprüft: EcoFlow DELTA Pro (Vorgänger des Pro 3), Bluetti AC300 + B300 (ein US-Shop kennzeichnet das AC300-Wechselrichtermodul als eingestellt), Bluetti AC200MAX (Verfügbarkeit je Händler unterschiedlich), Jackery Explorer 2000 Pro und 3000 Pro (Jackerys Website nennt die Chemie des 3000 Pro nicht, ein Händler führt Lithium-Ionen; die [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) wird als LiFePO4 geführt) und Anker SOLIX F2000. Preise werden auf dieser Seite nicht genannt, weil Aktionspreise schnell schwanken. Anker Solarbank: In der Navigation des US-Shops von Anker erschien am 20. November 2026 kein Solarbank-Produkt, und eine US-UL-Listung wurde nicht gefunden; es wird daher als in den USA nicht gelistet beschrieben, nicht als verboten. Dies ist eine Zusammenfassung öffentlicher Informationen und keine Rechts-, Steuer- oder Elektrosicherheitsberatung.',
+        content: '**Gelesene Quellen vom 20. November 2026: Die US-Rechtslage und einige Produktgenerationen haben sich seit der Erstellung dieses Leitfadens geändert; die folgenden Abschnitte sind entsprechend aktualisiert oder gekennzeichnet.** Recht: Zehn US-Bundesstaaten haben Plug-in-Solargesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey und Kalifornien). Kaliforniens SB 868 wurde am 30. September 2026 unterzeichnet und tritt am 1. Januar 2027 in Kraft; die Ausnahmen bei der Netzanbindung sollen laut Berichten am 1. Januar 2030 auslaufen ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); nicht am verabschiedeten Gesetzestext geprüft). Sechs Staaten haben das Gesetz in Kraft; Virginia, Kalifornien und New Hampshire folgen am 1. Januar 2027, New Jersey am 1. März 2027, und die Inkrafttretensdaten weichen zwischen Trackern ab – bitte beim Bundesstaat bestätigen. Ein bundesweites Plug-in-Gesetz gibt es nicht. Details je Bundesstaat stehen in [So wurde Balkonsolar in 10 US-Bundesstaaten legal](/de/balcony-solar/how-balcony-solar-became-legal-in-the-us) und [Ist Balkonsolar in meinem Bundesstaat legal?](/de/balcony-solar/balcony-solar-legal-us-states) und werden hier nicht wiederholt. Produkte: Zwei aktuelle Modelle wurden in die Tabelle aufgenommen, nachdem ihre Herstellerseiten am 20. November 2026 gelesen wurden, EcoFlow DELTA Pro 3 (4.096 Wh LFP, 4.000 W Dauerleistung und 8.000 W Spitze mit X-Boost, erweiterbar auf 12 kWh mit zwei Smart Extra Batteries laut [EcoFlow-Blog](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) und Händlerlistungen) und Anker SOLIX F3800 Plus (3.840 Wh LFP, über 3.000 Zyklen, 6.000 W, bis zu 3.200 W Solareingang laut [Anker-SOLIX-US-Seite](https://www.ankersolix.com/us/products/f3800-plus)). Alle übrigen Zeilen wurden zuletzt am 2026-07-03 gelesen und nicht neu gelesen: EcoFlow DELTA Pro (Vorgänger des Pro 3), Bluetti AC300 + B300 (ein US-Shop kennzeichnet das AC300-Wechselrichtermodul als eingestellt), Bluetti AC200MAX (Verfügbarkeit je Händler unterschiedlich), Jackery Explorer 2000 Pro und 3000 Pro (Jackerys Website nennt die Chemie des 3000 Pro nicht, ein Händler führt Lithium-Ionen; die [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) wird als LiFePO4 geführt) und Anker SOLIX F2000. Preise werden auf dieser Seite nicht genannt, weil Aktionspreise schnell schwanken. Anker Solarbank: In der Navigation des US-Shops von Anker erschien am 20. November 2026 kein Solarbank-Produkt, und eine US-UL-Listung wurde nicht gefunden; es wird daher als in den USA nicht gelistet beschrieben, nicht als verboten. Dies ist eine Zusammenfassung öffentlicher Informationen und keine Rechts-, Steuer- oder Elektrosicherheitsberatung. Alle Preise sind US-Preise in Dollar; Preise in Deutschland können abweichen.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der US-Umsatzweg für Balkon-Solar-Marken sind tragbare Powerstations und erweiterbare Heimspeicher — tragbare Einheiten von EcoFlow, Bluetti, Jackery und Anker SOLIX —, die sich sauber mit Panels kombinieren lassen, ohne Netzeinbindung.',
           'Die LFP-Batteriechemie (Lithium-Eisenphosphat) wird für die Heim-Notstromversorgung gegenüber NMC deutlich bevorzugt: längere Zyklenlebensdauer (~3,000–6,000 Zyklen vs. ~500–1,000), sicherer bei hohen Temperaturen und weniger Degradation bei Teilladung — EcoFlow Delta Pro, Bluetti AC300+B300 und Anker SOLIX F3800 verwenden alle LFP.',
           'Jackerys Explorer-Pro-Serie nutzte historisch NMC — nützlich für tragbare Anwendungen, aber weniger ideal für eine Einheit, die zu Hause täglich zyklisiert wird (prüfen Sie vor dem Kauf die aktuelle Chemie je Modell).',
-          'Anker SOLIX Solarbank war bei der Prüfung am 20. November 2026 im US-Shop von Anker nicht gelistet, und eine US-UL-Listung wurde nicht gefunden — für US-Käufer relevant sind die Powerstations (F2000, F3800 Plus) und das E10-Ganzhaus-System von Anker.',
+          'Anker SOLIX Solarbank war auf der am 20. November 2026 von PromptQuorum gelesenen Seite des US-Shops von Anker nicht zu finden, und eine US-UL-Listung wurde nicht gefunden — für US-Käufer relevant sind die Powerstations (F2000, F3800 Plus) und das E10-Ganzhaus-System von Anker.',
           'Alle vier Marken werden in China gefertigt; die US-Einzelhandelspreise sind Section-301-Zöllen auf Lithium-Ionen-Akkus und Solarkomponenten ausgesetzt — verlassen Sie sich niemals auf eine fest eingetragene Preisangabe.',
         ],
       },
@@ -730,7 +730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'Die Spezifikationen sind auf Basis bekannter Produktreihen ungefähre Angaben — alle Werte zu Kapazität, Leistung und Preis sollten vor dem Kauf gegen die aktuellen Herstellerseiten geprüft werden. Preise sind bewusst weggelassen, da die US-Einzelhandelspreise für in China gefertigte Lithium-Akkus Section-301-zollabhängig sind und sich erheblich ändern können. Prüfen Sie zum Kaufzeitpunkt auf amazon.com oder im US-Direktshop der Marke (geprüft 2026-07-03). Die Zeilen zu EcoFlow DELTA Pro 3 und Anker SOLIX F3800 Plus wurden am 2026-11-20 geprüft; alle übrigen Zeilen wurden zuletzt am 2026-07-03 geprüft und nicht neu geprüft.',
+        tableNote: 'Die Spezifikationen sind auf Basis bekannter Produktreihen ungefähre Angaben — alle Werte zu Kapazität, Leistung und Preis sollten vor dem Kauf gegen die aktuellen Herstellerseiten geprüft werden. Preise sind bewusst weggelassen, da die US-Einzelhandelspreise für in China gefertigte Lithium-Akkus Section-301-zollabhängig sind und sich erheblich ändern können. Prüfen Sie zum Kaufzeitpunkt auf amazon.com oder im US-Direktshop der Marke (gelesen am 2026-07-03). Die Zeilen zu EcoFlow DELTA Pro 3 und Anker SOLIX F3800 Plus wurden am 2026-11-20 gelesen; alle übrigen Zeilen wurden zuletzt am 2026-07-03 gelesen und nicht neu gelesen.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'EcoFlow US-Shop', description: 'Spezifikationen und Preise zu Delta Pro, Delta Pro Ultra — aktuelle Zahlen zum Kaufzeitpunkt prüfen' },
           { url: 'https://www.bluettipower.com', title: 'Bluetti US-Shop', description: 'Spezifikationen zu AC300, B300, AC200MAX — aktuelle Zahlen prüfen' },
           { url: 'https://www.jackery.com', title: 'Jackery US-Shop', description: 'Spezifikationen der Explorer-Serie — aktuelle Chemie und Leistung je Modell prüfen' },
-          { url: 'https://ankersolix.com', title: 'Anker SOLIX US-Shop', description: 'F2000- und F3800-Plus-Daten; keine Solarbank in der am 2026-11-20 geprüften Shop-Navigation' },
+          { url: 'https://ankersolix.com', title: 'Anker SOLIX US-Shop', description: 'F2000- und F3800-Plus-Daten; keine Solarbank in der am 2026-11-20 gelesenen Shop-Navigation' },
         ],
       },
       relatedReading: {
@@ -793,7 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Kann ich damit meinen Kühlschrank während eines Netzausfalls betreiben?', a: 'Ja, bei richtiger Dimensionierung. Ein typischer US-Kühlschrank zieht 100–400 W kontinuierlich (150 W im Mittel) und hat eine Anlaufspitze von 600–1,200 W. Eine 2-kWh-LFP-Einheit mit 2,000 W+ AC-Ausgang kann einen Standardkühlschrank 8–12 Stunden versorgen. Fügen Sie ein 200–400-W-Solarpanel hinzu, und Sie können das bei ordentlichem Sonnenlicht unbegrenzt verlängern. Prüfen Sie die AC-Ausgangs- und Spitzenleistung jeder Einheit, die Sie in Betracht ziehen — einige günstige Powerstations haben eine für Kühlschrankkompressoren zu niedrige Spitzenleistung.' },
             { q: 'Brauche ich Genehmigungen oder Netzeinbindung für eine mit Solarpanels kombinierte Powerstation?', a: 'Wenn Sie sich nicht mit dem Netz verbinden — die Powerstation also nur aus Panels laden und damit Ihr Zuhause versorgen —, benötigen Sie in der Regel keine Netzeinbindungsgenehmigungen oder die Zustimmung des Versorgers. Die Panels verbinden sich nur mit dem Solareingang der Powerstation, nicht mit dem elektrischen Verteiler Ihres Hauses. Dies ist die zentrale rechtliche Einfachheit des Ansatzes mit eigenständigem Akku gegenüber Balkon-Solar-Kits, die ins Netz einspeisen. Klären Sie es bei Unsicherheit mit Ihrer örtlichen AHJ (zuständige Behörde).' },
             { q: 'Kann ich diese mit Home Assistant zur lokalen Überwachung nutzen?', a: 'Teilweise. EcoFlow hat eine community-gepflegte Home-Assistant-Integration (über HACS) für die Delta-Serie, aber sie läuft über EcoFlows Cloud-API statt über einen echten lokalen Endpunkt. Bluetti, Jackery und Anker SOLIX bieten keine gut dokumentierten lokalen APIs. Wenn lokale Steuerung ohne Cloud-Abhängigkeit eine harte Anforderung ist, siehe den Leitfaden zu Balkon-Solar ohne Cloud für eine aktuelle Zusammenfassung, welche Hardware wirklich einen reinen Lokalbetrieb unterstützt.' },
-            { q: 'Ist Anker SOLIX in den USA verfügbar?', a: 'Tragbare Anker-SOLIX-Powerstations (F2000, F3800 und ähnliche Einheiten) sind in den USA auf ankersolix.com und bei Amazon verfügbar. Anker SOLIX Solarbank – für netzgekoppelte Balkonsolar-Speicherung entwickelt – war bei der Prüfung am 20. November 2026 im US-Shop von Anker nicht gelistet, und eine US-UL-Listung wurde nicht gefunden; dieser Leitfaden empfiehlt sie US-Käufern daher nicht. Prüfen Sie den US-Shop von Anker auf Änderungen.' },
+            { q: 'Ist Anker SOLIX in den USA verfügbar?', a: 'Tragbare Anker-SOLIX-Powerstations (F2000, F3800 und ähnliche Einheiten) sind in den USA auf ankersolix.com und bei Amazon verfügbar. Anker SOLIX Solarbank – für netzgekoppelte Balkonsolar-Speicherung entwickelt – war auf der am 20. November 2026 von PromptQuorum gelesenen Seite des US-Shops von Anker nicht zu finden, und eine US-UL-Listung wurde nicht gefunden; dieser Leitfaden empfiehlt sie US-Käufern daher nicht. Prüfen Sie den US-Shop von Anker auf Änderungen.' },
             { q: 'Warum sind die Preise für diese Produkte so volatil?', a: 'EcoFlow, Bluetti, Jackery und Anker SOLIX werden alle in China gefertigt. Die US-Einzelhandelspreise unterliegen Section-301-Zöllen auf Lithium-Ionen-Akkus und Solarkomponenten, die über 2024–2026 gestiegen sind und die Einzelhandelspreise um 10–25 % oder mehr verschieben können. Die Marken führen zudem häufig Aktionen durch, die die Preise um 200–500 $ in beide Richtungen bewegen können. Prüfen Sie stets den aktuellen Preis auf Amazon oder im US-Shop der Marke zum Kaufzeitpunkt.' },
             { q: 'Was ist die beste tragbare Powerstation fürs Camping, die auch als Heim-Notstrom funktioniert?', a: 'Jackery Explorer 2000 Pro oder 3000 Pro für portabilitätsorientierte Nutzer (leichter, Amazon-freundlich, aber NMC — aktuelle Chemie prüfen). Anker SOLIX F2000 für Käufer, die LFP mit ähnlicher Portabilität wie Jackery wollen. EcoFlow Delta Pro, wenn Sie bereit sind, bei der Portabilität Kompromisse für LFP-Chemie und einen stärkeren Solareingang einzugehen. Der Anwendungsfall „Camping-Crossover“ wird von allen vier Marken gut bedient — das Unterscheidungsmerkmal ist die Chemie und die langfristige Zyklenlebensdauer für Käufer, die die Einheit zwischen den Touren zu Hause intensiv nutzen wollen.' },
           ],
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Beste Heimspeicher & tragbare Powerstations für US-Solar (2026): EcoFlow, Bluetti & mehr',
       description: 'Beste Heimspeicher und tragbare Powerstations für US-Solarkäufer 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs. NMC, lokale Steuerung, geprüfte US-Verfügbarkeit.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Ist Anker SOLIX in den USA verfügbar?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Tragbare Anker-SOLIX-Powerstations (F2000, F3800 und ähnliche Einheiten) sind in den USA auf ankersolix.com und bei Amazon verfügbar. Anker SOLIX Solarbank – für netzgekoppelte Balkonsolar-Speicherung entwickelt – war bei der Prüfung am 20. November 2026 im US-Shop von Anker nicht gelistet, und eine US-UL-Listung wurde nicht gefunden; dieser Leitfaden empfiehlt sie US-Käufern daher nicht. Prüfen Sie den US-Shop von Anker auf Änderungen.',
+              'text': 'Tragbare Anker-SOLIX-Powerstations (F2000, F3800 und ähnliche Einheiten) sind in den USA auf ankersolix.com und bei Amazon verfügbar. Anker SOLIX Solarbank – für netzgekoppelte Balkonsolar-Speicherung entwickelt – war auf der am 20. November 2026 von PromptQuorum gelesenen Seite des US-Shops von Anker nicht zu finden, und eine US-UL-Listung wurde nicht gefunden; dieser Leitfaden empfiehlt sie US-Käufern daher nicht. Prüfen Sie den US-Shop von Anker auf Änderungen.',
             },
           },
           {
@@ -987,7 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Aux États-Unis, le « solaire de balcon » fonctionne très différemment de l\'Europe : pas de cadre fédéral pour le plug-in, des règles disparates selon les États et un public d\'acheteurs qui se tourne déjà vers les stations électriques portables et les batteries domestiques pour l\'alimentation de secours, les coupures et le solaire partiel. Ce guide couvre ce que les acheteurs américains achètent réellement : les systèmes portables EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer et Anker SOLIX, qui se marient parfaitement avec des panneaux sans jamais toucher au réseau.',
     metaDescription: 'Meilleures batteries domestiques et stations électriques portables pour les acheteurs solaires aux États-Unis en 2026 : EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, contrôle local, disponibilité US vérifiée.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Propriétaires et locataires américains recherchant une alimentation de secours, du solaire partiel ou une capacité d\'indépendance vis-à-vis du réseau sans installation complète en toiture',
@@ -1005,16 +1005,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Quelle batterie domestique ou station électrique un acheteur américain devrait-il choisir pour le secours solaire en 2026 ?',
-        answer: 'La Delta Pro d\'EcoFlow est le meilleur choix polyvalent pour le secours domestique avec appairage solaire : chimie LFP, 3.6 kWh de capacité de base, forte entrée solaire et l\'écosystème d\'accessoires le plus large. La combinaison AC300+B300 de Bluetti convient mieux aux acheteurs qui veulent une extension modulaire. La série Jackery Explorer se distingue par sa portabilité et sa disponibilité sur Amazon. L\'Anker SOLIX F3800 mérite d\'être examinée pour du LFP grande capacité à un prix compétitif. Anker SOLIX Solarbank n’était pas référencé dans la boutique américaine d’Anker lors de la vérification du 20 novembre 2026 : ne supposez pas que la Solarbank européenne est disponible aux États-Unis.',
+        answer: 'La Delta Pro d\'EcoFlow est le meilleur choix polyvalent pour le secours domestique avec appairage solaire : chimie LFP, 3.6 kWh de capacité de base, forte entrée solaire et l\'écosystème d\'accessoires le plus large. La combinaison AC300+B300 de Bluetti convient mieux aux acheteurs qui veulent une extension modulaire. La série Jackery Explorer se distingue par sa portabilité et sa disponibilité sur Amazon. L\'Anker SOLIX F3800 mérite d\'être examinée pour du LFP grande capacité à un prix compétitif. Anker SOLIX Solarbank ne figurait pas sur la page de la boutique américaine d’Anker lue par PromptQuorum le 20 novembre 2026 : ne supposez pas que la Solarbank européenne est disponible aux États-Unis.',
         bullets: [
           'EcoFlow Delta Pro : LFP, ~3.6 kWh, forte entrée solaire — meilleur secours domestique polyvalent avec appairage solaire (vérifiez les specs actuelles)',
           'Bluetti AC300+B300 : empilage LFP modulaire, jusqu\'à ~12 kWh — idéal pour les acheteurs qui privilégient l\'extensibilité (vérifiez les specs actuelles)',
           'Jackery Explorer 2000 Pro : chimie NMC, polyvalence camping/portable — meilleure portabilité, présence Amazon la plus large (vérifiez les specs actuelles)',
           'Anker SOLIX F3800 : batterie domestique portable LFP grande capacité — solide alternative, vérifiez la disponibilité US et les specs',
-          'Anker SOLIX Solarbank : non référencé dans la boutique américaine d’Anker (vérifié le 2026-11-20) — assurez-vous de regarder la gamme de stations d’énergie portables, pas Solarbank',
+          'Anker SOLIX Solarbank : non référencé dans la boutique américaine d’Anker (page lue le 2026-11-20) — assurez-vous de regarder la gamme de stations d’énergie portables, pas Solarbank',
           'Les quatre marques sont fabriquées en Chine ; les prix de détail américains sont soumis aux droits de douane de la Section 301 — vérifiez les prix au moment de l\'achat',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -1042,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: 'Revérification : lois des États américains, caractéristiques produits et disponibilité',
-        content: '**Vérifié le 20 novembre 2026 : le paysage juridique américain et certaines générations de produits ont changé depuis la rédaction de ce guide, et les sections ci-dessous sont mises à jour ou signalées en conséquence.** Droit : dix États américains ont signé des lois sur le solaire plug-in (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey et Californie). Le SB 868 californien a été signé le 30 septembre 2026 et entre en vigueur le 1er janvier 2027, ses exemptions de raccordement devant, selon les informations disponibles, expirer le 1er janvier 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/) ; non vérifié par rapport au texte promulgué). Six États sont en vigueur ; la Virginie, la Californie et le New Hampshire suivent le 1er janvier 2027 et le New Jersey le 1er mars 2027, et les dates d’entrée en vigueur diffèrent selon les suivis : confirmez-les auprès de l’État. Il n’existe pas de loi fédérale sur le plug-in. Le détail par État figure dans [Comment le solaire de balcon est devenu légal dans 10 États américains](/fr/balcony-solar/how-balcony-solar-became-legal-in-the-us) et [Le solaire de balcon est-il légal dans mon État ?](/fr/balcony-solar/balcony-solar-legal-us-states) et n’est pas répété ici. Produits : deux modèles actuels ont été vérifiés le 20 novembre 2026 et ajoutés au tableau, l’EcoFlow DELTA Pro 3 (4 096 Wh LFP, 4 000 W continus et 8 000 W en pointe avec X-Boost, extensible à 12 kWh avec deux Smart Extra Batteries selon le [blog EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) et les fiches de revendeurs) et l’Anker SOLIX F3800 Plus (3 840 Wh LFP, plus de 3 000 cycles, 6 000 W, jusqu’à 3 200 W d’entrée solaire selon la [page US d’Anker SOLIX](https://www.ankersolix.com/us/products/f3800-plus)). Toutes les autres lignes ont été vérifiées pour la dernière fois le 2026-07-03 et non revérifiées : EcoFlow DELTA Pro (prédécesseur du Pro 3), Bluetti AC300 + B300 (une boutique américaine indique le module onduleur AC300 comme arrêté), Bluetti AC200MAX (disponibilité variable selon les revendeurs), Jackery Explorer 2000 Pro et 3000 Pro (le site de Jackery n’indique pas la chimie du 3000 Pro et un revendeur indique lithium-ion ; l’[Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) est indiqué LiFePO4) et Anker SOLIX F2000. Les prix ne figurent pas sur cette page car les prix promotionnels varient vite. Anker Solarbank : aucun produit Solarbank n’apparaissait dans la navigation de la boutique américaine d’Anker le 20 novembre 2026 et aucune certification UL américaine n’a été trouvée ; il est donc décrit comme non référencé aux États-Unis, et non comme interdit. Il s’agit d’un résumé d’informations publiques, pas d’un conseil juridique, fiscal ni de sécurité électrique.',
+        content: '**Sources lues le 20 novembre 2026 : le paysage juridique américain et certaines générations de produits ont changé depuis la rédaction de ce guide, et les sections ci-dessous sont mises à jour ou signalées en conséquence.** Droit : dix États américains ont signé des lois sur le solaire plug-in (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey et Californie). Le SB 868 californien a été signé le 30 septembre 2026 et entre en vigueur le 1er janvier 2027, ses exemptions de raccordement devant, selon les informations disponibles, expirer le 1er janvier 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/) ; non vérifié par rapport au texte promulgué). Six États sont en vigueur ; la Virginie, la Californie et le New Hampshire suivent le 1er janvier 2027 et le New Jersey le 1er mars 2027, et les dates d’entrée en vigueur diffèrent selon les suivis : confirmez-les auprès de l’État. Il n’existe pas de loi fédérale sur le plug-in. Le détail par État figure dans [Comment le solaire de balcon est devenu légal dans 10 États américains](/fr/balcony-solar/how-balcony-solar-became-legal-in-the-us) et [Le solaire de balcon est-il légal dans mon État ?](/fr/balcony-solar/balcony-solar-legal-us-states) et n’est pas répété ici. Produits : deux modèles actuels ont été ajoutés au tableau après lecture de leurs pages fabricant le 20 novembre 2026, l’EcoFlow DELTA Pro 3 (4 096 Wh LFP, 4 000 W continus et 8 000 W en pointe avec X-Boost, extensible à 12 kWh avec deux Smart Extra Batteries selon le [blog EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) et les fiches de revendeurs) et l’Anker SOLIX F3800 Plus (3 840 Wh LFP, plus de 3 000 cycles, 6 000 W, jusqu’à 3 200 W d’entrée solaire selon la [page US d’Anker SOLIX](https://www.ankersolix.com/us/products/f3800-plus)). Toutes les autres lignes ont été lues pour la dernière fois le 2026-07-03 et non relues : EcoFlow DELTA Pro (prédécesseur du Pro 3), Bluetti AC300 + B300 (une boutique américaine indique le module onduleur AC300 comme arrêté), Bluetti AC200MAX (disponibilité variable selon les revendeurs), Jackery Explorer 2000 Pro et 3000 Pro (le site de Jackery n’indique pas la chimie du 3000 Pro et un revendeur indique lithium-ion ; l’[Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) est indiqué LiFePO4) et Anker SOLIX F2000. Les prix ne figurent pas sur cette page car les prix promotionnels varient vite. Anker Solarbank : aucun produit Solarbank n’apparaissait dans la navigation de la boutique américaine d’Anker le 20 novembre 2026 et aucune certification UL américaine n’a été trouvée ; il est donc décrit comme non référencé aux États-Unis, et non comme interdit. Il s’agit d’un résumé d’informations publiques, pas d’un conseil juridique, fiscal ni de sécurité électrique. Tous les prix sont des prix américains en dollars ; les prix en France peuvent varier.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -1052,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aux États-Unis, la source de revenus des marques de solaire de balcon, ce sont les stations électriques portables et les batteries domestiques extensibles — les unités portables EcoFlow, Bluetti, Jackery et Anker SOLIX — qui s\'appairent proprement avec des panneaux sans interconnexion au réseau.',
           'La chimie LFP (lithium fer phosphate) est nettement préférée à la NMC pour le secours domestique : durée de vie en cycles plus longue (~3 000–6 000 cycles contre ~500–1 000), plus sûre à haute température et moins de dégradation à charge partielle — l\'EcoFlow Delta Pro, la Bluetti AC300+B300 et l\'Anker SOLIX F3800 utilisent toutes du LFP.',
           'La série Explorer Pro de Jackery utilisait historiquement de la NMC — utile pour les applications portables mais moins idéale pour une unité qui va cycler quotidiennement à la maison (vérifiez la chimie actuelle de chaque modèle avant l\'achat).',
-          'Anker SOLIX Solarbank n’était pas référencé dans la boutique américaine d’Anker lors de la vérification du 20 novembre 2026 et aucune certification UL américaine n’a été trouvée — les produits Anker pertinents pour les acheteurs américains sont les stations d’énergie portables (F2000, F3800 Plus) et le système de secours E10 pour toute la maison.',
+          'Anker SOLIX Solarbank ne figurait pas sur la page de la boutique américaine d’Anker lue par PromptQuorum le 20 novembre 2026 et aucune certification UL américaine n’a été trouvée — les produits Anker pertinents pour les acheteurs américains sont les stations d’énergie portables (F2000, F3800 Plus) et le système de secours E10 pour toute la maison.',
           'Les quatre marques sont fabriquées en Chine ; les prix de détail américains sont exposés aux droits de douane de la Section 301 sur les batteries lithium-ion et les composants solaires — ne vous fiez jamais à un chiffre de prix figé.',
         ],
       },
@@ -1194,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'Les specs sont approximatives, basées sur des gammes de produits connues — tous les chiffres de capacité, de sortie et de prix doivent être vérifiés sur les pages actuelles du fabricant avant l\'achat. Les prix sont volontairement omis car les prix de détail américains des batteries lithium fabriquées en Chine sont sensibles aux droits de douane de la Section 301 et peuvent changer significativement. Vérifiez sur amazon.com ou la boutique directe américaine de la marque au moment de l\'achat (vérifié le 2026-07-03). Les lignes EcoFlow DELTA Pro 3 et Anker SOLIX F3800 Plus ont été vérifiées le 2026-11-20 ; toutes les autres lignes ont été vérifiées pour la dernière fois le 2026-07-03 et non revérifiées.',
+        tableNote: 'Les specs sont approximatives, basées sur des gammes de produits connues — tous les chiffres de capacité, de sortie et de prix doivent être vérifiés sur les pages actuelles du fabricant avant l\'achat. Les prix sont volontairement omis car les prix de détail américains des batteries lithium fabriquées en Chine sont sensibles aux droits de douane de la Section 301 et peuvent changer significativement. Vérifiez sur amazon.com ou la boutique directe américaine de la marque au moment de l\'achat (lu le 2026-07-03). Les lignes EcoFlow DELTA Pro 3 et Anker SOLIX F3800 Plus ont été lues le 2026-11-20 ; toutes les autres lignes ont été lues pour la dernière fois le 2026-07-03 et non relues.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'Boutique américaine EcoFlow', description: 'Specs et prix des Delta Pro, Delta Pro Ultra — vérifiez les chiffres actuels au moment de l\'achat' },
           { url: 'https://www.bluettipower.com', title: 'Boutique américaine Bluetti', description: 'Specs des AC300, B300, AC200MAX — vérifiez les chiffres actuels' },
           { url: 'https://www.jackery.com', title: 'Boutique américaine Jackery', description: 'Specs de la série Explorer — vérifiez la chimie et la sortie actuelles par modèle' },
-          { url: 'https://ankersolix.com', title: 'Boutique américaine Anker SOLIX', description: 'Caractéristiques F2000 et F3800 Plus ; aucune Solarbank dans la navigation de la boutique vérifiée le 2026-11-20' },
+          { url: 'https://ankersolix.com', title: 'Boutique américaine Anker SOLIX', description: 'Caractéristiques F2000 et F3800 Plus ; aucune Solarbank dans la navigation de la boutique lue le 2026-11-20' },
         ],
       },
       relatedReading: {
@@ -1257,7 +1257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Puis-je faire fonctionner mon réfrigérateur pendant une coupure de réseau avec l\'une de ces unités ?', a: 'Oui, avec le bon dimensionnement. Un réfrigérateur américain typique tire 100–400 W en continu (150 W en moyenne) et présente une pointe de démarrage de 600–1 200 W. Une unité LFP de 2 kWh avec 2 000 W+ de sortie CA peut alimenter un réfrigérateur standard pendant 8–12 heures. Ajoutez un panneau solaire de 200–400 W et vous pouvez prolonger cela indéfiniment par ensoleillement correct. Vérifiez la sortie CA et la puissance de pointe de toute unité que vous envisagez — certaines stations électriques abordables ont des puissances de pointe trop faibles pour les compresseurs de réfrigérateur.' },
             { q: 'Ai-je besoin de permis ou d\'interconnexion au réseau pour une station électrique appairée à des panneaux solaires ?', a: 'Si vous ne vous connectez pas au réseau — que vous chargez simplement la station électrique depuis des panneaux et l\'utilisez pour alimenter votre maison — vous n\'avez généralement pas besoin de permis d\'interconnexion ni d\'approbation du fournisseur. Les panneaux se connectent uniquement à l\'entrée solaire de la station électrique, pas au tableau électrique de votre maison. C\'est la simplicité juridique clé de l\'approche batterie autonome par rapport aux kits de solaire de balcon qui exportent vers le réseau. Vérifiez auprès de votre AHJ local (autorité compétente) en cas de doute.' },
             { q: 'Puis-je les utiliser avec Home Assistant pour une surveillance locale ?', a: 'Partiellement. EcoFlow dispose d\'une intégration Home Assistant maintenue par la communauté (via HACS) pour la série Delta, mais elle transite par l\'API cloud d\'EcoFlow plutôt que par un véritable point de terminaison local. Bluetti, Jackery et Anker SOLIX manquent d\'API locales bien documentées. Si le contrôle local sans dépendance au cloud est une exigence stricte, voir le guide du solaire de balcon sans cloud pour un résumé actuel du matériel qui prend véritablement en charge un fonctionnement local uniquement.' },
-            { q: 'Anker SOLIX est-elle disponible aux États-Unis ?', a: 'Les stations électriques portables Anker SOLIX (F2000, F3800 et unités similaires) sont disponibles aux États-Unis sur ankersolix.com et sur Amazon. Anker SOLIX Solarbank — conçue pour le stockage de solaire de balcon raccordé au réseau — n’était pas référencée dans la boutique américaine d’Anker lors de la vérification du 20 novembre 2026 et aucune certification UL américaine n’a été trouvée ; ce guide ne la recommande donc pas aux acheteurs américains. Vérifiez la boutique américaine d’Anker pour tout changement.' },
+            { q: 'Anker SOLIX est-elle disponible aux États-Unis ?', a: 'Les stations électriques portables Anker SOLIX (F2000, F3800 et unités similaires) sont disponibles aux États-Unis sur ankersolix.com et sur Amazon. Anker SOLIX Solarbank — conçue pour le stockage de solaire de balcon raccordé au réseau — ne figurait pas sur la page de la boutique américaine d’Anker lue par PromptQuorum le 20 novembre 2026 et aucune certification UL américaine n’a été trouvée ; ce guide ne la recommande donc pas aux acheteurs américains. Vérifiez la boutique américaine d’Anker pour tout changement.' },
             { q: 'Pourquoi les prix de ces produits sont-ils si volatils ?', a: 'EcoFlow, Bluetti, Jackery et Anker SOLIX sont toutes fabriquées en Chine. Les prix de détail américains sont soumis aux droits de douane de la Section 301 sur les batteries lithium-ion et les composants solaires, qui n\'ont cessé d\'augmenter entre 2024 et 2026 et peuvent faire varier les prix de détail de 10–25 % ou plus. Les marques mènent aussi des promotions fréquentes qui peuvent faire bouger les prix de 200–500 $ dans un sens ou dans l\'autre. Vérifiez toujours le prix actuel sur Amazon ou la boutique américaine de la marque au moment de l\'achat.' },
             { q: 'Quelle est la meilleure station électrique portable pour le camping qui fonctionne aussi pour le secours domestique ?', a: 'La Jackery Explorer 2000 Pro ou 3000 Pro pour les utilisateurs qui privilégient la portabilité (plus légère, adaptée à Amazon, mais NMC — vérifiez la chimie actuelle). L\'Anker SOLIX F2000 pour les acheteurs qui veulent du LFP avec une portabilité similaire à Jackery. L\'EcoFlow Delta Pro si vous êtes prêt à faire un compromis sur la portabilité pour la chimie LFP et une entrée solaire plus forte. Le cas d\'usage « polyvalence camping » est bien servi par les quatre marques — le facteur différenciant est la chimie et la durée de vie en cycles à long terme pour les acheteurs qui prévoient d\'utiliser l\'unité intensivement à la maison entre les voyages.' },
             { q: 'Puis-je utiliser une station électrique portable pour faire fonctionner mon réfrigérateur pendant une coupure de réseau ?', a: 'Oui. Un réfrigérateur américain typique tire 100–400 W (150 W en moyenne) avec une pointe de démarrage de 600–1 200 W. Une unité LFP de 2 kWh avec 2 000 W+ de sortie CA peut alimenter un réfrigérateur standard pendant 8–12 heures ; ajoutez un panneau solaire de 200–400 W pour prolonger l\'autonomie. Vérifiez la puissance de pointe CA de toute unité avant l\'achat.' },
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Meilleures batteries domestiques et stations électriques portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti et plus',
       description: 'Meilleures batteries domestiques et stations électriques portables pour les acheteurs solaires aux États-Unis en 2026 : EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, contrôle local, disponibilité US vérifiée.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Anker SOLIX est-elle disponible aux États-Unis ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Les stations électriques portables Anker SOLIX (F2000, F3800 et unités similaires) sont disponibles aux États-Unis sur ankersolix.com et sur Amazon. Anker SOLIX Solarbank — conçue pour le stockage de solaire de balcon raccordé au réseau — n’était pas référencée dans la boutique américaine d’Anker lors de la vérification du 20 novembre 2026 et aucune certification UL américaine n’a été trouvée ; ce guide ne la recommande donc pas aux acheteurs américains. Vérifiez la boutique américaine d’Anker pour tout changement.',
+              'text': 'Les stations électriques portables Anker SOLIX (F2000, F3800 et unités similaires) sont disponibles aux États-Unis sur ankersolix.com et sur Amazon. Anker SOLIX Solarbank — conçue pour le stockage de solaire de balcon raccordé au réseau — ne figurait pas sur la page de la boutique américaine d’Anker lue par PromptQuorum le 20 novembre 2026 et aucune certification UL américaine n’a été trouvée ; ce guide ne la recommande donc pas aux acheteurs américains. Vérifiez la boutique américaine d’Anker pour tout changement.',
             },
           },
           {
@@ -1463,7 +1463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '米国では「ベランダ発電（バルコニーソーラー）」の事情がヨーロッパとは大きく異なります。連邦レベルのプラグイン規格はなく、州ごとにルールがバラバラで、購入者は停電対策・非常用電源・部分的なソーラー運用のために、すでにポータブル電源や家庭用バッテリーへと手を伸ばしています。本ガイドでは、米国の購入者が実際に買っているもの、つまり系統（グリッド）に一切つながずにパネルと素直に組み合わせられる EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX のポータブルシステムを解説します。',
     metaDescription: '2026年の米国ソーラー購入者向けベスト家庭用バッテリー＆ポータブル電源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX。LFP対NMC、ローカル制御、米国での入手性を検証。',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11分で読める',
     educationalLevel: 'Intermediate',
     audience: '本格的な屋根設置なしに、非常用電源・部分的なソーラー・系統に依存しない運用を求める米国の持ち家所有者および賃貸居住者',
@@ -1481,16 +1481,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: '2026年に米国の購入者がソーラー用の非常用電源として選ぶべき家庭用バッテリーやポータブル電源はどれですか？',
-        answer: 'EcoFlow の Delta Pro は、ソーラーとの組み合わせによる家庭用バックアップとして最もバランスの取れた選択肢です。LFP 化学、3.6 kWh のベース容量、強力なソーラー入力、そして最も充実したアクセサリー・エコシステムを備えます。Bluetti の AC300＋B300 構成は、モジュール式の拡張を望む購入者に向いています。Jackery Explorer シリーズは携帯性と Amazon での入手性でリードします。Anker SOLIX F3800 は、競争力ある価格の大容量 LFP として検討する価値があります。Anker SOLIX Solarbankは2026年11月20日の確認時点でAnkerの米国ストアに掲載がなかったため、欧州向けのSolarbankが米国で入手できると想定しないでください。',
+        answer: 'EcoFlow の Delta Pro は、ソーラーとの組み合わせによる家庭用バックアップとして最もバランスの取れた選択肢です。LFP 化学、3.6 kWh のベース容量、強力なソーラー入力、そして最も充実したアクセサリー・エコシステムを備えます。Bluetti の AC300＋B300 構成は、モジュール式の拡張を望む購入者に向いています。Jackery Explorer シリーズは携帯性と Amazon での入手性でリードします。Anker SOLIX F3800 は、競争力ある価格の大容量 LFP として検討する価値があります。Anker SOLIX SolarbankはPromptQuorumが2026年11月20日に読み取ったAnkerの米国ストアのページに掲載がなかったため、欧州向けのSolarbankが米国で入手できると想定しないでください。',
         bullets: [
           'EcoFlow Delta Pro：LFP、約3.6 kWh、強力なソーラー入力。ソーラー連携の家庭用バックアップとして最もバランスが良い（現行スペックは要確認）',
           'Bluetti AC300＋B300：モジュール式 LFP スタッキング、最大約12 kWh。拡張性を最優先する購入者に最適（現行スペックは要確認）',
           'Jackery Explorer 2000 Pro：NMC 化学、キャンプ／ポータブル兼用。携帯性が最も高く Amazon での存在感も最大（現行スペックは要確認）',
           'Anker SOLIX F3800：大容量 LFP のポータブル家庭用バッテリー。有力な代替肢、米国での入手性とスペックは要確認',
-          'Anker SOLIX Solarbank:Ankerの米国ストアに掲載なし(2026-11-20確認)— 見ているのがポータブル電源のラインであり、Solarbankではないことを確認してください',
+          'Anker SOLIX Solarbank:Ankerの米国ストアに掲載なし(2026-11-20にページを読み取り)— 見ているのがポータブル電源のラインであり、Solarbankではないことを確認してください',
           '4ブランドはいずれも中国製造で、米国小売価格は Section 301 関税の対象です。購入時点の価格を確認してください',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: '再確認:米国の州法、製品仕様、入手可否',
-        content: '**2026年11月20日に確認:このガイドの作成後に米国の法的状況と一部製品の世代が変わったため、以下のセクションは更新または注記しています。** 法律:10の米国の州がプラグイン型太陽光の法律に署名しています(ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、ニューハンプシャー、バーモント、ニュージャージー、カリフォルニア)。カリフォルニアのSB 868は2026年9月30日に署名され、2027年1月1日に発効し、系統連系の免除は2030年1月1日に失効すると報じられています([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/)、成立した条文との照合は未実施)。6州は発効済みで、バージニア、カリフォルニア、ニューハンプシャーは2027年1月1日、ニュージャージーは2027年3月1日に続きます。発効日は追跡サイトによって異なるため、州で確認してください。連邦のプラグイン法はありません。州ごとの詳細は[米国10州でバルコニー太陽光が違法から合法になるまで](/ja/balcony-solar/how-balcony-solar-became-legal-in-the-us)と[自分の州でバルコニー太陽光は合法か](/ja/balcony-solar/balcony-solar-legal-us-states)にあり、ここでは繰り返しません。製品:現行の2機種を2026年11月20日に確認して表に追加しました。EcoFlow DELTA Pro 3([EcoFlowブログ](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs)と小売店掲載によると、4,096 Wh LFP、連続4,000 W・X-Boostで瞬間8,000 W、Smart Extra Battery 2台で12 kWhまで拡張可能)とAnker SOLIX F3800 Plus([Anker SOLIX米国ページ](https://www.ankersolix.com/us/products/f3800-plus)によると、3,840 Wh LFP、3,000回以上のサイクル、6,000 W、太陽光入力は最大3,200 W)です。その他の行は最後に2026-07-03に確認したもので再確認していません:EcoFlow DELTA Pro(Pro 3の前世代)、Bluetti AC300 + B300(米国の販売店がAC300のインバーターモジュールを販売終了と表示)、Bluetti AC200MAX(入手可否は販売店により異なる)、Jackery Explorer 2000 Pro・3000 Pro(Jackeryのサイトは3000 Proの化学組成を記載しておらず、小売店はリチウムイオンと表示。[Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus)はLiFePO4と記載)、Anker SOLIX F2000。販促価格は変動が速いため、このページでは価格を記載していません。Anker Solarbank:2026年11月20日時点でAnkerの米国ストアのナビゲーションにSolarbank製品はなく、米国のUL登録も見つからなかったため、禁止ではなく「米国では掲載なし」と記述しています。本欄は公開情報の要約であり、法的・税務・電気安全上の助言ではありません。',
+        content: '**2026年11月20日に読み取った情報源:このガイドの作成後に米国の法的状況と一部製品の世代が変わったため、以下のセクションは更新または注記しています。** 法律:10の米国の州がプラグイン型太陽光の法律に署名しています(ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、ニューハンプシャー、バーモント、ニュージャージー、カリフォルニア)。カリフォルニアのSB 868は2026年9月30日に署名され、2027年1月1日に発効し、系統連系の免除は2030年1月1日に失効すると報じられています([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/)、成立した条文との照合は未実施)。6州は発効済みで、バージニア、カリフォルニア、ニューハンプシャーは2027年1月1日、ニュージャージーは2027年3月1日に続きます。発効日は追跡サイトによって異なるため、州で確認してください。連邦のプラグイン法はありません。州ごとの詳細は[米国10州でバルコニー太陽光が違法から合法になるまで](/ja/balcony-solar/how-balcony-solar-became-legal-in-the-us)と[自分の州でバルコニー太陽光は合法か](/ja/balcony-solar/balcony-solar-legal-us-states)にあり、ここでは繰り返しません。製品:現行の2機種を、2026年11月20日にメーカーページを読み取ったうえで表に追加しました。EcoFlow DELTA Pro 3([EcoFlowブログ](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs)と小売店掲載によると、4,096 Wh LFP、連続4,000 W・X-Boostで瞬間8,000 W、Smart Extra Battery 2台で12 kWhまで拡張可能)とAnker SOLIX F3800 Plus([Anker SOLIX米国ページ](https://www.ankersolix.com/us/products/f3800-plus)によると、3,840 Wh LFP、3,000回以上のサイクル、6,000 W、太陽光入力は最大3,200 W)です。その他の行は最後に2026-07-03に読み取ったもので、読み直していません:EcoFlow DELTA Pro(Pro 3の前世代)、Bluetti AC300 + B300(米国の販売店がAC300のインバーターモジュールを販売終了と表示)、Bluetti AC200MAX(入手可否は販売店により異なる)、Jackery Explorer 2000 Pro・3000 Pro(Jackeryのサイトは3000 Proの化学組成を記載しておらず、小売店はリチウムイオンと表示。[Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus)はLiFePO4と記載)、Anker SOLIX F2000。販促価格は変動が速いため、このページでは価格を記載していません。Anker Solarbank:2026年11月20日時点でAnkerの米国ストアのナビゲーションにSolarbank製品はなく、米国のUL登録も見つからなかったため、禁止ではなく「米国では掲載なし」と記述しています。本欄は公開情報の要約であり、法的・税務・電気安全上の助言ではありません。 ドル表記の価格は米国のもので、日本での価格は地域や販売店によって異なります。',
       },
       tldr: {
         id: 'key-takeaways',
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '米国におけるベランダ発電ブランドの収益経路は、ポータブル電源と拡張可能な家庭用バッテリーです。EcoFlow、Bluetti、Jackery、Anker SOLIX のポータブル機は、系統連系なしにパネルと素直に組み合わせられます。',
           'LFP（リン酸鉄リチウム）電池は家庭用バックアップにおいて NMC より強く好まれます。サイクル寿命が長く（約3,000〜6,000サイクル対約500〜1,000）、高温でも安全性が高く、部分充電での劣化が少ないためです。EcoFlow Delta Pro、Bluetti AC300＋B300、Anker SOLIX F3800 はいずれも LFP を採用しています。',
           'Jackery の Explorer Pro シリーズは従来 NMC を採用してきました。ポータブル用途には有用ですが、自宅で毎日充放電する機器には理想的とは言えません（購入前にモデルごとの現行化学組成を確認してください）。',
-          'Anker SOLIX Solarbankは2026年11月20日の確認時点でAnkerの米国ストアに掲載がなく、米国のUL登録も見つかりませんでした。米国の購入者に関係するAnker製品は、ポータブル電源(F2000、F3800 Plus)とE10全館バックアップシステムです。',
+          'Anker SOLIX SolarbankはPromptQuorumが2026年11月20日に読み取ったAnkerの米国ストアのページに掲載がなく、米国のUL登録も見つかりませんでした。米国の購入者に関係するAnker製品は、ポータブル電源(F2000、F3800 Plus)とE10全館バックアップシステムです。',
           '4ブランドはいずれも中国製造で、米国小売価格はリチウムイオン電池とソーラー部品への Section 301 関税の影響を受けます。ハードコードされた価格数値を当てにしないでください。',
         ],
       },
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'スペックは既知の製品ラインに基づく概算です。容量・出力・価格の数値はいずれも、購入前に現行のメーカーページで確認してください。価格を意図的に省略しているのは、中国製リチウム電池の米国小売価格が Section 301 関税の影響を受けやすく、大きく変動しうるためです。購入時点で amazon.com またはブランドの米国直販ストア（2026-07-03 時点で確認）で確認してください。 EcoFlow DELTA Pro 3とAnker SOLIX F3800 Plusの行は2026-11-20に確認しました。その他の行は最後に2026-07-03に確認したもので、再確認していません。',
+        tableNote: 'スペックは既知の製品ラインに基づく概算です。容量・出力・価格の数値はいずれも、購入前に現行のメーカーページで確認してください。価格を意図的に省略しているのは、中国製リチウム電池の米国小売価格が Section 301 関税の影響を受けやすく、大きく変動しうるためです。購入時点で amazon.com またはブランドの米国直販ストア（2026-07-03 に読み取り）で確認してください。 EcoFlow DELTA Pro 3とAnker SOLIX F3800 Plusの行は2026-11-20に読み取りました。その他の行は最後に2026-07-03に読み取ったもので、読み直していません。',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'EcoFlow 米国ストア', description: 'Delta Pro、Delta Pro Ultra のスペックと価格。購入時点で現行の数値を確認' },
           { url: 'https://www.bluettipower.com', title: 'Bluetti 米国ストア', description: 'AC300、B300、AC200MAX のスペック。現行の数値を確認' },
           { url: 'https://www.jackery.com', title: 'Jackery 米国ストア', description: 'Explorer シリーズのスペック。モデルごとの現行化学組成と出力を確認' },
-          { url: 'https://ankersolix.com', title: 'Anker SOLIX 米国ストア', description: 'F2000とF3800 Plusの仕様。2026-11-20に確認したストアのナビゲーションにSolarbankなし' },
+          { url: 'https://ankersolix.com', title: 'Anker SOLIX 米国ストア', description: 'F2000とF3800 Plusの仕様。2026-11-20に読み取ったストアのナビゲーションにSolarbankなし' },
         ],
       },
       relatedReading: {
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'これらの1台で停電時に冷蔵庫を動かせますか？', a: 'はい、適切なサイジングなら可能です。一般的な米国の冷蔵庫は100〜400W 連続（平均150W）を消費し、起動サージは600〜1,200W です。2,000W 以上の AC 出力を持つ2 kWh の LFP 機なら、標準的な冷蔵庫を8〜12時間動かせます。200〜400W のソーラーパネルを追加すれば、十分な日照下で無期限に延長できます。検討中の機器の AC 出力とサージ定格を確認してください。手頃なポータブル電源の中には、冷蔵庫のコンプレッサーにはサージ定格が低すぎるものがあります。' },
             { q: 'ソーラーパネルと組み合わせたポータブル電源に許認可や系統連系は必要ですか？', a: '系統に接続せず、パネルからポータブル電源を充電して家に給電するだけなら、一般に連系の許認可や電力会社の承認は不要です。パネルはポータブル電源のソーラー入力にのみ接続し、家の分電盤には接続しません。これが、系統へ送電するベランダ発電キットに対する単独バッテリー方式の法的な簡便さの要点です。不確かなら、地域の AHJ（管轄権を持つ当局）に確認してください。' },
             { q: 'これらを Home Assistant でローカル監視に使えますか？', a: '部分的に可能です。EcoFlow には Delta シリーズ向けのコミュニティ保守の Home Assistant 連携（HACS 経由）がありますが、真のローカルエンドポイントではなく EcoFlow のクラウド API を経由します。Bluetti、Jackery、Anker SOLIX は十分に文書化されたローカル API を欠いています。クラウド依存のないローカル制御が必須要件なら、どのハードウェアが本当にローカル専用運用をサポートするかの現行のまとめについて、クラウド不要のベランダ発電ガイドを参照してください。' },
-            { q: 'Anker SOLIX は米国で入手できますか？', a: 'Anker SOLIX のポータブル電源（F2000、F3800 などの機器）は、米国では ankersolix.com と Amazon で入手できます。Anker SOLIX Solarbank(系統連系型のバルコニー太陽光向け蓄電池)は、2026年11月20日の確認時点でAnkerの米国ストアに掲載がなく、米国のUL登録も見つからなかったため、本ガイドは米国の購入者に推奨しません。変更がないかAnkerの米国ストアをご確認ください。' },
+            { q: 'Anker SOLIX は米国で入手できますか？', a: 'Anker SOLIX のポータブル電源（F2000、F3800 などの機器）は、米国では ankersolix.com と Amazon で入手できます。Anker SOLIX Solarbank(系統連系型のバルコニー太陽光向け蓄電池)は、PromptQuorumが2026年11月20日に読み取ったAnkerの米国ストアのページに掲載がなく、米国のUL登録も見つからなかったため、本ガイドは米国の購入者に推奨しません。変更がないかAnkerの米国ストアをご確認ください。' },
             { q: 'なぜこれらの製品の価格はこれほど変動しやすいのですか？', a: 'EcoFlow、Bluetti、Jackery、Anker SOLIX はいずれも中国で製造されています。米国小売価格はリチウムイオン電池とソーラー部品への Section 301 関税の対象で、2024〜2026年にかけて上昇しており、小売価格を10〜25%以上動かしうります。各ブランドは頻繁なプロモーションも実施し、価格を200〜500ドルどちらの方向にも動かしえます。購入時点で常に Amazon やブランドの米国ストアで現在価格を確認してください。' },
             { q: '家庭用バックアップにも使えるキャンプ向けのベストなポータブル電源はどれですか？', a: '携帯性を最優先するユーザーには Jackery Explorer 2000 Pro か 3000 Pro（軽量で Amazon 向き、ただし NMC。現行化学組成は要確認）。Jackery と同等の携帯性で LFP が欲しい購入者には Anker SOLIX F2000。携帯性を妥協してでも LFP 化学と強力なソーラー入力が欲しいなら EcoFlow Delta Pro。「キャンプ兼用」の用途は4ブランドすべてでよく満たされます。差別化要素は、旅行の合間に自宅で機器をよく使う購入者にとっての化学組成と長期サイクル寿命です。' },
             { q: '停電時に冷蔵庫を動かすのにポータブル電源を使えますか？', a: 'はい。一般的な米国の冷蔵庫は100〜400W（平均150W）を消費し、起動サージは600〜1,200W です。2,000W 以上の AC 出力を持つ2 kWh の LFP 機なら標準的な冷蔵庫を8〜12時間動かせます。200〜400W のソーラーパネルを追加すれば稼働時間を延ばせます。購入前に機器の AC サージ定格を確認してください。' },
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '米国ソーラー向けベスト家庭用バッテリー＆ポータブル電源（2026年）：EcoFlow・Bluetti ほか',
       description: '2026年の米国ソーラー購入者向けベスト家庭用バッテリー＆ポータブル電源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX。LFP対NMC、ローカル制御、米国での入手性を検証。',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -1866,7 +1866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Anker SOLIX は米国で入手できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Anker SOLIX のポータブル電源（F2000、F3800 などの機器）は、米国では ankersolix.com と Amazon で入手できます。Anker SOLIX Solarbank(系統連系型のバルコニー太陽光向け蓄電池)は、2026年11月20日の確認時点でAnkerの米国ストアに掲載がなく、米国のUL登録も見つからなかったため、本ガイドは米国の購入者に推奨しません。変更がないかAnkerの米国ストアをご確認ください。',
+              'text': 'Anker SOLIX のポータブル電源（F2000、F3800 などの機器）は、米国では ankersolix.com と Amazon で入手できます。Anker SOLIX Solarbank(系統連系型のバルコニー太陽光向け蓄電池)は、PromptQuorumが2026年11月20日に読み取ったAnkerの米国ストアのページに掲載がなく、米国のUL登録も見つからなかったため、本ガイドは米国の購入者に推奨しません。変更がないかAnkerの米国ストアをご確認ください。',
             },
           },
           {
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '在美国，"阳台太阳能"的运作方式与欧洲截然不同——没有联邦层面的即插即用框架，各州规则杂乱不一，而买家群体本来就习惯用便携式电源和家用电池来解决备电、停电和部分太阳能供电的需求。本指南聚焦美国买家真正会购买的产品：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer 以及 Anker SOLIX 等便携系统，它们能与太阳能板顺畅配对，而完全无需接入电网。',
     metaDescription: '2026 年面向美国太阳能买家的最佳家用电池与便携式电源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX——LFP 与 NMC 对比、本地控制、经核实的美国可购性。',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '阅读约11分钟',
     educationalLevel: 'Intermediate',
     audience: '希望在不做整套屋顶安装的前提下，获得备电、部分太阳能供电或脱网能力的美国房主与租户',
@@ -1957,16 +1957,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '2026 年美国买家该选哪款家用电池或电源做太阳能备电？',
-        answer: 'EcoFlow 的 Delta Pro 是搭配太阳能做家庭备电的最佳全能之选：LFP 电芯、3.6 kWh 基础容量、强劲的太阳能输入，以及最广泛的配件生态。Bluetti 的 AC300+B300 组合更适合想要模块化扩展的买家。Jackery Explorer 系列在便携性和亚马逊可购性上领先。Anker SOLIX F3800 值得一看，它以有竞争力的价格提供大容量 LFP。2026年11月20日核查时,Anker SOLIX Solarbank未在Anker美国商店上架,因此不要假定欧洲版Solarbank在美国可买到。',
+        answer: 'EcoFlow 的 Delta Pro 是搭配太阳能做家庭备电的最佳全能之选：LFP 电芯、3.6 kWh 基础容量、强劲的太阳能输入，以及最广泛的配件生态。Bluetti 的 AC300+B300 组合更适合想要模块化扩展的买家。Jackery Explorer 系列在便携性和亚马逊可购性上领先。Anker SOLIX F3800 值得一看，它以有竞争力的价格提供大容量 LFP。PromptQuorum在2026年11月20日读取的Anker美国商店页面中未找到Anker SOLIX Solarbank,因此不要假定欧洲版Solarbank在美国可买到。',
         bullets: [
           'EcoFlow Delta Pro：LFP，约 3.6 kWh，太阳能输入强劲——搭配太阳能做家庭备电的最佳全能之选（请核实当前规格）',
           'Bluetti AC300+B300：模块化 LFP 堆叠，最高约 12 kWh——最适合看重可扩展性的买家（请核实当前规格）',
           'Jackery Explorer 2000 Pro：NMC 电芯，兼顾露营/便携——便携性最佳，亚马逊铺货最广（请核实当前规格）',
           'Anker SOLIX F3800：大容量 LFP 便携式家用电池——强劲的替代选择，请核实美国可购性与规格',
-          'Anker SOLIX Solarbank:Anker美国商店未上架(2026-11-20核查)——请确认您看的是便携电源产品线,而不是Solarbank',
+          'Anker SOLIX Solarbank:Anker美国商店未上架(2026-11-20读取页面)——请确认您看的是便携电源产品线,而不是Solarbank',
           '这四家品牌均为中国制造；美国零售价受 Section 301 关税影响——请在购买时查询实时价格',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: '复核:美国各州法律、产品规格与可购性',
-        content: '**2026年11月20日核查:本指南撰写之后,美国的法律格局和部分产品世代已有变化,下列章节已相应更新或标注。** 法律:十个美国州已签署插电式太阳能法律(犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、新罕布什尔、佛蒙特、新泽西和加利福尼亚)。加州SB 868于2026年9月30日签署,2027年1月1日生效,据报道其并网豁免将于2030年1月1日失效([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/);未对照已颁布的法案文本核实)。六个州已生效;弗吉尼亚、加利福尼亚和新罕布什尔将于2027年1月1日生效,新泽西于2027年3月1日生效,各追踪来源的生效日期不一,请向所在州确认。美国没有联邦层面的插电式法律。各州详情见[美国10个州的阳台光伏如何从非法走向合法](/zh/balcony-solar/how-balcony-solar-became-legal-in-the-us)和[我所在的州阳台光伏合法吗](/zh/balcony-solar/balcony-solar-legal-us-states),此处不再重复。产品:2026年11月20日核查了两款现行型号并加入表格,分别是EcoFlow DELTA Pro 3(据[EcoFlow博客](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs)和零售商列表,4,096 Wh LFP,持续4,000 W、X-Boost峰值8,000 W,配两块Smart Extra Battery可扩展至12 kWh)和Anker SOLIX F3800 Plus(据[Anker SOLIX美国页面](https://www.ankersolix.com/us/products/f3800-plus),3,840 Wh LFP,3,000次以上循环,6,000 W,光伏输入最高3,200 W)。其余各行最后核查于2026-07-03,未重新核查:EcoFlow DELTA Pro(Pro 3的前代)、Bluetti AC300 + B300(一家美国商店将AC300逆变器模块标为停产)、Bluetti AC200MAX(各零售商供货不一)、Jackery Explorer 2000 Pro和3000 Pro(Jackery官网未写明3000 Pro的电芯类型,一家零售商标注为锂离子;[Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus)标注为LiFePO4)以及Anker SOLIX F2000。由于促销价格变动很快,本页不标注价格。Anker Solarbank:2026年11月20日Anker美国商店导航中没有Solarbank产品,也未找到美国UL认证记录,因此表述为“美国未上架”而非“禁售”。本页为公开信息的汇总,不构成法律、税务或电气安全建议。',
+        content: '**2026年11月20日读取的来源:本指南撰写之后,美国的法律格局和部分产品世代已有变化,下列章节已相应更新或标注。** 法律:十个美国州已签署插电式太阳能法律(犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、新罕布什尔、佛蒙特、新泽西和加利福尼亚)。加州SB 868于2026年9月30日签署,2027年1月1日生效,据报道其并网豁免将于2030年1月1日失效([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/);未对照已颁布的法案文本核实)。六个州已生效;弗吉尼亚、加利福尼亚和新罕布什尔将于2027年1月1日生效,新泽西于2027年3月1日生效,各追踪来源的生效日期不一,请向所在州确认。美国没有联邦层面的插电式法律。各州详情见[美国10个州的阳台光伏如何从非法走向合法](/zh/balcony-solar/how-balcony-solar-became-legal-in-the-us)和[我所在的州阳台光伏合法吗](/zh/balcony-solar/balcony-solar-legal-us-states),此处不再重复。产品:2026年11月20日读取厂商页面后,将两款现行型号加入表格,分别是EcoFlow DELTA Pro 3(据[EcoFlow博客](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs)和零售商列表,4,096 Wh LFP,持续4,000 W、X-Boost峰值8,000 W,配两块Smart Extra Battery可扩展至12 kWh)和Anker SOLIX F3800 Plus(据[Anker SOLIX美国页面](https://www.ankersolix.com/us/products/f3800-plus),3,840 Wh LFP,3,000次以上循环,6,000 W,光伏输入最高3,200 W)。其余各行最后读取于2026-07-03,未重新读取:EcoFlow DELTA Pro(Pro 3的前代)、Bluetti AC300 + B300(一家美国商店将AC300逆变器模块标为停产)、Bluetti AC200MAX(各零售商供货不一)、Jackery Explorer 2000 Pro和3000 Pro(Jackery官网未写明3000 Pro的电芯类型,一家零售商标注为锂离子;[Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus)标注为LiFePO4)以及Anker SOLIX F2000。由于促销价格变动很快,本页不标注价格。Anker Solarbank:2026年11月20日Anker美国商店导航中没有Solarbank产品,也未找到美国UL认证记录,因此表述为“美国未上架”而非“禁售”。本页为公开信息的汇总,不构成法律、税务或电气安全建议。',
       },
       tldr: {
         id: 'key-takeaways',
@@ -2004,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '在美国，阳台太阳能品牌的营收路径是便携式电源和可扩展家用电池——EcoFlow、Bluetti、Jackery 和 Anker SOLIX 的便携机型——它们能与太阳能板顺畅配对，无需并网。',
           '对家庭备电而言，LFP（磷酸铁锂）电芯明显优于 NMC：循环寿命更长（约 3,000–6,000 次循环 vs. 约 500–1,000 次）、高温下更安全、部分充电状态下衰减更小——EcoFlow Delta Pro、Bluetti AC300+B300 和 Anker SOLIX F3800 都采用 LFP。',
           'Jackery 的 Explorer Pro 系列历来采用 NMC——适合便携应用，但对于会在家中每日循环的机型不太理想（购买前请按型号核实当前电芯化学）。',
-          '2026年11月20日核查时,Anker SOLIX Solarbank未在Anker美国商店上架,也未找到美国UL认证记录——与美国买家相关的Anker产品是便携储能电源(F2000、F3800 Plus)和E10全屋备电系统。',
+          'PromptQuorum在2026年11月20日读取的Anker美国商店页面中未找到Anker SOLIX Solarbank,也未找到美国UL认证记录——与美国买家相关的Anker产品是便携储能电源(F2000、F3800 Plus)和E10全屋备电系统。',
           '这四家品牌均为中国制造；美国零售价受锂离子电池及太阳能组件 Section 301 关税影响——切勿依赖任何写死的价格数字。',
         ],
       },
@@ -2146,7 +2146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: '规格基于已知产品线为近似值——所有容量、输出和价格数字在购买前都应对照当前厂商页面核实。价格特意省略，因为中国制造的锂电池在美国的零售价对 Section 301 关税敏感，可能大幅变动。请在购买时到 amazon.com 或品牌的美国官方门店核实（核对于 2026-07-03）。 EcoFlow DELTA Pro 3和Anker SOLIX F3800 Plus两行已于2026-11-20核查;其余各行最后核查于2026-07-03,未重新核查。',
+        tableNote: '规格基于已知产品线为近似值——所有容量、输出和价格数字在购买前都应对照当前厂商页面核实。价格特意省略，因为中国制造的锂电池在美国的零售价对 Section 301 关税敏感，可能大幅变动。请在购买时到 amazon.com 或品牌的美国官方门店核实（读取于 2026-07-03）。 EcoFlow DELTA Pro 3和Anker SOLIX F3800 Plus两行已于2026-11-20读取;其余各行最后读取于2026-07-03,未重新读取。',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -2189,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'EcoFlow 美国门店', description: 'Delta Pro、Delta Pro Ultra 规格与定价——请在购买时核实当前数字' },
           { url: 'https://www.bluettipower.com', title: 'Bluetti 美国门店', description: 'AC300、B300、AC200MAX 规格——请核实当前数字' },
           { url: 'https://www.jackery.com', title: 'Jackery 美国门店', description: 'Explorer 系列规格——请按型号核实当前电芯化学与输出' },
-          { url: 'https://ankersolix.com', title: 'Anker SOLIX 美国门店', description: 'F2000和F3800 Plus规格;2026-11-20核查的商店导航中没有Solarbank' },
+          { url: 'https://ankersolix.com', title: 'Anker SOLIX 美国门店', description: 'F2000和F3800 Plus规格;2026-11-20读取的商店导航中没有Solarbank' },
         ],
       },
       relatedReading: {
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '停电时我能用其中一台带动冰箱吗？', a: '可以，只要选型合适。一台典型的美国冰箱持续耗电 100–400W（平均 150W），启动浪涌为 600–1,200W。一台 2 kWh、交流输出 2,000W 以上的 LFP 机型可以给标准冰箱供电 8–12 小时。加一块 200–400W 太阳能板，在光照尚可时就能无限延长。请核实你考虑的任何机型的交流输出和浪涌功率——有些平价电源的浪涌功率过低，带不动冰箱压缩机。' },
             { q: '电源搭配太阳能板需要许可或并网吗？', a: '如果你不接入电网——只是用太阳能板给电源充电，再用它给家里供电——一般不需要并网许可或公用事业批准。太阳能板只连到电源的太阳能输入口，而不接到你家的配电盘。这正是独立电池方案相比向电网输电的阳台太阳能套件的关键法律简单性。如有不确定，请向当地 AHJ（有管辖权的主管机关）核实。' },
             { q: '我能用它们配合 Home Assistant 做本地监控吗？', a: '部分可以。EcoFlow 为 Delta 系列提供了一个社区维护的 Home Assistant 集成（通过 HACS），但它经由 EcoFlow 的云 API 中转，而非真正的本地端点。Bluetti、Jackery 和 Anker SOLIX 缺乏有良好文档的本地 API。如果不依赖云端的本地控制是硬性要求，请见无云阳台太阳能指南，了解哪些硬件真正支持纯本地运行的当前汇总。' },
-            { q: 'Anker SOLIX 在美国有售吗？', a: 'Anker SOLIX 便携式电源（F2000、F3800 及类似机型）在美国的 ankersolix.com 和亚马逊上有售。Anker SOLIX Solarbank(为并网式阳台光伏储能设计)在2026年11月20日核查时未在Anker美国商店上架,也未找到美国UL认证记录,因此本指南不向美国买家推荐。请查看Anker美国商店是否有变化。' },
+            { q: 'Anker SOLIX 在美国有售吗？', a: 'Anker SOLIX 便携式电源（F2000、F3800 及类似机型）在美国的 ankersolix.com 和亚马逊上有售。Anker SOLIX Solarbank(为并网式阳台光伏储能设计)在PromptQuorum于2026年11月20日读取的Anker美国商店页面中未找到,也未找到美国UL认证记录,因此本指南不向美国买家推荐。请查看Anker美国商店是否有变化。' },
             { q: '为什么这些产品的价格波动这么大？', a: 'EcoFlow、Bluetti、Jackery 和 Anker SOLIX 都在中国制造。美国零售价受锂离子电池及太阳能组件的 Section 301 关税影响，这些关税在 2024–2026 年间持续上涨，可使零售价变动 10–25% 甚至更多。品牌也经常做促销，价格可在任一方向浮动 200–500 美元。请始终在购买时到亚马逊或品牌的美国门店查询实时价格。' },
             { q: '兼顾露营又能做家庭备电的最佳便携式电源是哪款？', a: '对便携优先的用户，选 Jackery Explorer 2000 Pro 或 3000 Pro（更轻、亚马逊友好，但为 NMC——请核实当前电芯化学）。想要与 Jackery 相近便携性又要 LFP 的买家，选 Anker SOLIX F2000。如果你愿意为 LFP 电芯和更强的太阳能输入而在便携性上妥协，就选 EcoFlow Delta Pro。"兼顾露营"这一场景四家品牌都能很好满足——差异点在于电芯化学，以及对计划在旅行间隙在家频繁使用的买家而言的长期循环寿命。' },
           ],
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '2026 年美国太阳能最佳家用电池与便携式电源：EcoFlow、Bluetti 等品牌解析',
       description: '2026 年面向美国太阳能买家的最佳家用电池与便携式电源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX——LFP 与 NMC 对比、本地控制、经核实的美国可购性。',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'zh',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
@@ -2341,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Anker SOLIX 在美国有售吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Anker SOLIX 便携式电源（F2000、F3800 及类似机型）在美国的 ankersolix.com 和亚马逊上有售。Anker SOLIX Solarbank(为并网式阳台光伏储能设计)在2026年11月20日核查时未在Anker美国商店上架,也未找到美国UL认证记录,因此本指南不向美国买家推荐。请查看Anker美国商店是否有变化。',
+              'text': 'Anker SOLIX 便携式电源（F2000、F3800 及类似机型）在美国的 ankersolix.com 和亚马逊上有售。Anker SOLIX Solarbank(为并网式阳台光伏储能设计)在PromptQuorum于2026年11月20日读取的Anker美国商店页面中未找到,也未找到美国UL认证记录,因此本指南不向美国买家推荐。请查看Anker美国商店是否有变化。',
             },
           },
           {
@@ -2406,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'En EE. UU., la "solar de balcón" funciona de forma muy distinta a Europa: no hay un marco federal para sistemas enchufables, las normas estatales son un mosaico, y una base de compradores que ya recurre a estaciones de energía portátiles y baterías domésticas para energía de respaldo, cortes de luz y solar parcial. Esta guía cubre lo que los compradores estadounidenses realmente compran: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer y los sistemas portátiles Anker SOLIX que se emparejan limpiamente con paneles sin tocar la red eléctrica.',
     metaDescription: 'Las mejores baterías domésticas y estaciones de energía portátiles para compradores de solar en EE. UU. en 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, control local, disponibilidad verificada en EE. UU.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Propietarios e inquilinos de EE. UU. que buscan energía de respaldo, solar parcial o capacidad independiente de la red sin una instalación completa en el tejado',
@@ -2424,16 +2424,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Qué batería doméstica o estación de energía debería elegir un comprador de EE. UU. para respaldo solar en 2026?',
-        answer: 'El Delta Pro de EcoFlow es la mejor opción integral para respaldo doméstico con emparejamiento solar: química LFP, 3.6 kWh de capacidad base, fuerte entrada solar y el ecosistema de accesorios más amplio. El conjunto AC300+B300 de Bluetti es mejor para compradores que quieren expansión modular. La serie Jackery Explorer lidera en portabilidad y disponibilidad en Amazon. Vale la pena revisar el Anker SOLIX F3800 por su LFP de gran capacidad a precios competitivos. Anker SOLIX Solarbank no figuraba en la tienda de Anker en EE. UU. al comprobarlo el 20 de noviembre de 2026, así que no des por hecho que la Solarbank europea está disponible en EE. UU.',
+        answer: 'El Delta Pro de EcoFlow es la mejor opción integral para respaldo doméstico con emparejamiento solar: química LFP, 3.6 kWh de capacidad base, fuerte entrada solar y el ecosistema de accesorios más amplio. El conjunto AC300+B300 de Bluetti es mejor para compradores que quieren expansión modular. La serie Jackery Explorer lidera en portabilidad y disponibilidad en Amazon. Vale la pena revisar el Anker SOLIX F3800 por su LFP de gran capacidad a precios competitivos. Anker SOLIX Solarbank no figuraba en la página de la tienda de Anker en EE. UU. leída por PromptQuorum el 20 de noviembre de 2026, así que no des por hecho que la Solarbank europea está disponible en EE. UU.',
         bullets: [
           'EcoFlow Delta Pro: LFP, ~3.6 kWh, fuerte entrada solar — mejor respaldo doméstico integral con emparejamiento solar (verifica las especificaciones actuales)',
           'Bluetti AC300+B300: apilamiento LFP modular, hasta ~12 kWh — mejor para compradores que priorizan la expandibilidad (verifica las especificaciones actuales)',
           'Jackery Explorer 2000 Pro: química NMC, cruce camping/portátil — mejor portabilidad, mayor presencia en Amazon (verifica las especificaciones actuales)',
           'Anker SOLIX F3800: batería doméstica portátil LFP de gran capacidad — alternativa sólida, verifica la disponibilidad y las especificaciones en EE. UU.',
-          'Anker SOLIX Solarbank: no figura en la tienda de Anker en EE. UU. (comprobado el 2026-11-20) — confirma que miras la línea de estaciones de energía portátiles, no Solarbank',
+          'Anker SOLIX Solarbank: no figura en la tienda de Anker en EE. UU. (página leída el 2026-11-20) — confirma que miras la línea de estaciones de energía portátiles, no Solarbank',
           'Las cuatro marcas se fabrican en China; los precios de venta en EE. UU. están sujetos a los aranceles de la Sección 301 — consulta los precios en el momento de la compra',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: 'Reverificación: leyes estatales de EE. UU., especificaciones y disponibilidad',
-        content: '**Comprobado el 20 de noviembre de 2026: el panorama legal de EE. UU. y algunas generaciones de producto han cambiado desde que se escribió esta guía, y las secciones siguientes están actualizadas o etiquetadas en consecuencia.** Ley: diez estados de EE. UU. han firmado leyes de energía solar plug-in (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Nuevo Hampshire, Vermont, Nueva Jersey y California). El SB 868 de California se firmó el 30 de septiembre de 2026 y entra en vigor el 1 de enero de 2027, y se informa de que sus exenciones de interconexión expirarán el 1 de enero de 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); no verificado frente al texto promulgado). Seis estados están en vigor; Virginia, California y Nuevo Hampshire siguen el 1 de enero de 2027 y Nueva Jersey el 1 de marzo de 2027, y las fechas de entrada en vigor difieren entre seguimientos, así que confírmalas con el estado. No existe una ley federal plug-in. El detalle por estado está en [Cómo la energía solar de balcón pasó de ilegal a ley en 10 estados de EE. UU.](/es/balcony-solar/how-balcony-solar-became-legal-in-the-us) y [¿Es legal la energía solar de balcón en mi estado?](/es/balcony-solar/balcony-solar-legal-us-states) y no se repite aquí. Productos: se comprobaron dos modelos actuales el 20 de noviembre de 2026 y se añadieron a la tabla, el EcoFlow DELTA Pro 3 (4096 Wh LFP, 4000 W continuos y 8000 W de pico con X-Boost, ampliable a 12 kWh con dos Smart Extra Batteries según el [blog de EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) y fichas de minoristas) y el Anker SOLIX F3800 Plus (3840 Wh LFP, más de 3000 ciclos, 6000 W, hasta 3200 W de entrada solar según la [página de EE. UU. de Anker SOLIX](https://www.ankersolix.com/us/products/f3800-plus)). Las demás filas se comprobaron por última vez el 2026-07-03 y no se reverificaron: EcoFlow DELTA Pro (predecesor del Pro 3), Bluetti AC300 + B300 (una tienda de EE. UU. marca el módulo inversor AC300 como descontinuado), Bluetti AC200MAX (la disponibilidad varía según el minorista), Jackery Explorer 2000 Pro y 3000 Pro (el sitio de Jackery no indica la química del 3000 Pro y un minorista indica ion de litio; el [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) figura como LiFePO4) y Anker SOLIX F2000. Esta página no indica precios porque los precios promocionales cambian rápido. Anker Solarbank: ningún producto Solarbank aparecía en la navegación de la tienda de Anker en EE. UU. el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense, por lo que se describe como no listado en EE. UU., no como prohibido. Es un resumen de información pública, no asesoramiento jurídico, fiscal ni de seguridad eléctrica.',
+        content: '**Fuentes leídas el 20 de noviembre de 2026: el panorama legal de EE. UU. y algunas generaciones de producto han cambiado desde que se escribió esta guía, y las secciones siguientes están actualizadas o etiquetadas en consecuencia.** Ley: diez estados de EE. UU. han firmado leyes de energía solar plug-in (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Nuevo Hampshire, Vermont, Nueva Jersey y California). El SB 868 de California se firmó el 30 de septiembre de 2026 y entra en vigor el 1 de enero de 2027, y se informa de que sus exenciones de interconexión expirarán el 1 de enero de 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); no verificado frente al texto promulgado). Seis estados están en vigor; Virginia, California y Nuevo Hampshire siguen el 1 de enero de 2027 y Nueva Jersey el 1 de marzo de 2027, y las fechas de entrada en vigor difieren entre seguimientos, así que confírmalas con el estado. No existe una ley federal plug-in. El detalle por estado está en [Cómo la energía solar de balcón pasó de ilegal a ley en 10 estados de EE. UU.](/es/balcony-solar/how-balcony-solar-became-legal-in-the-us) y [¿Es legal la energía solar de balcón en mi estado?](/es/balcony-solar/balcony-solar-legal-us-states) y no se repite aquí. Productos: se añadieron a la tabla dos modelos actuales tras leer sus páginas de fabricante el 20 de noviembre de 2026, el EcoFlow DELTA Pro 3 (4096 Wh LFP, 4000 W continuos y 8000 W de pico con X-Boost, ampliable a 12 kWh con dos Smart Extra Batteries según el [blog de EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) y fichas de minoristas) y el Anker SOLIX F3800 Plus (3840 Wh LFP, más de 3000 ciclos, 6000 W, hasta 3200 W de entrada solar según la [página de EE. UU. de Anker SOLIX](https://www.ankersolix.com/us/products/f3800-plus)). Las demás filas se leyeron por última vez el 2026-07-03 y no se releyeron: EcoFlow DELTA Pro (predecesor del Pro 3), Bluetti AC300 + B300 (una tienda de EE. UU. marca el módulo inversor AC300 como descontinuado), Bluetti AC200MAX (la disponibilidad varía según el minorista), Jackery Explorer 2000 Pro y 3000 Pro (el sitio de Jackery no indica la química del 3000 Pro y un minorista indica ion de litio; el [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) figura como LiFePO4) y Anker SOLIX F2000. Esta página no indica precios porque los precios promocionales cambian rápido. Anker Solarbank: ningún producto Solarbank aparecía en la navegación de la tienda de Anker en EE. UU. el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense, por lo que se describe como no listado en EE. UU., no como prohibido. Es un resumen de información pública, no asesoramiento jurídico, fiscal ni de seguridad eléctrica. Todos los precios son precios de EE. UU. en dólares. Los precios en tu país pueden variar.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La vía de ingresos en EE. UU. para las marcas de solar de balcón son las estaciones de energía portátiles y las baterías domésticas expandibles — EcoFlow, Bluetti, Jackery y las unidades portátiles Anker SOLIX — que se emparejan limpiamente con paneles sin interconexión a la red.',
           'La química de batería LFP (fosfato de hierro y litio) es muy preferida sobre la NMC para respaldo doméstico: mayor vida útil de ciclos (~3,000–6,000 ciclos frente a ~500–1,000), más segura a altas temperaturas y menor degradación con carga parcial — el EcoFlow Delta Pro, el Bluetti AC300+B300 y el Anker SOLIX F3800 usan todos LFP.',
           'La serie Explorer Pro de Jackery ha usado históricamente NMC — útil para aplicaciones portátiles pero menos ideal para una unidad que ciclará a diario en casa (verifica la química actual por modelo antes de comprar).',
-          'Anker SOLIX Solarbank no figuraba en la tienda de Anker en EE. UU. al comprobarlo el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense — los productos de Anker relevantes para compradores de EE. UU. son las estaciones de energía portátiles (F2000, F3800 Plus) y el sistema de respaldo E10 para toda la casa.',
+          'Anker SOLIX Solarbank no figuraba en la página de la tienda de Anker en EE. UU. leída por PromptQuorum el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense — los productos de Anker relevantes para compradores de EE. UU. son las estaciones de energía portátiles (F2000, F3800 Plus) y el sistema de respaldo E10 para toda la casa.',
           'Las cuatro marcas se fabrican en China; los precios de venta en EE. UU. están expuestos a los aranceles de la Sección 301 sobre baterías de iones de litio y componentes solares — nunca te fíes de una cifra de precio fija.',
         ],
       },
@@ -2613,7 +2613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'Las especificaciones son aproximadas según las líneas de producto conocidas — todas las cifras de capacidad, salida y precio deben verificarse frente a las páginas actuales del fabricante antes de comprar. Los precios se omiten intencionadamente porque los precios de venta en EE. UU. de las baterías de litio fabricadas en China son sensibles a los aranceles de la Sección 301 y pueden cambiar significativamente. Verifica en amazon.com o en la tienda directa de la marca en EE. UU. en el momento de la compra (consultado el 2026-07-03). Las filas de EcoFlow DELTA Pro 3 y Anker SOLIX F3800 Plus se comprobaron el 2026-11-20; las demás filas se comprobaron por última vez el 2026-07-03 y no se reverificaron.',
+        tableNote: 'Las especificaciones son aproximadas según las líneas de producto conocidas — todas las cifras de capacidad, salida y precio deben verificarse frente a las páginas actuales del fabricante antes de comprar. Los precios se omiten intencionadamente porque los precios de venta en EE. UU. de las baterías de litio fabricadas en China son sensibles a los aranceles de la Sección 301 y pueden cambiar significativamente. Verifica en amazon.com o en la tienda directa de la marca en EE. UU. en el momento de la compra (leído el 2026-07-03). Las filas de EcoFlow DELTA Pro 3 y Anker SOLIX F3800 Plus se leyeron el 2026-11-20; las demás filas se leyeron por última vez el 2026-07-03 y no se releyeron.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -2656,7 +2656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'Tienda de EcoFlow en EE. UU.', description: 'Especificaciones y precios del Delta Pro, Delta Pro Ultra — verifica las cifras actuales en el momento de la compra' },
           { url: 'https://www.bluettipower.com', title: 'Tienda de Bluetti en EE. UU.', description: 'Especificaciones del AC300, B300, AC200MAX — verifica las cifras actuales' },
           { url: 'https://www.jackery.com', title: 'Tienda de Jackery en EE. UU.', description: 'Especificaciones de la serie Explorer — verifica la química y la salida actuales por modelo' },
-          { url: 'https://ankersolix.com', title: 'Tienda de Anker SOLIX en EE. UU.', description: 'Especificaciones F2000 y F3800 Plus; ninguna Solarbank en la navegación de la tienda comprobada el 2026-11-20' },
+          { url: 'https://ankersolix.com', title: 'Tienda de Anker SOLIX en EE. UU.', description: 'Especificaciones F2000 y F3800 Plus; ninguna Solarbank en la navegación de la tienda leída el 2026-11-20' },
         ],
       },
       relatedReading: {
@@ -2676,7 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '¿Puedo hacer funcionar mi nevera durante un corte de red con una de estas?', a: 'Sí, con el dimensionamiento correcto. Una nevera estadounidense típica consume 100–400W continuos (150W de media) y tiene un pico de arranque de 600–1,200W. Una unidad LFP de 2 kWh con salida de CA de más de 2,000W puede alimentar una nevera estándar durante 8–12 horas. Añade un panel solar de 200–400W y podrás ampliar eso indefinidamente con luz solar decente. Verifica la salida de CA y la potencia de pico de cualquier unidad que estés considerando — algunas estaciones de energía asequibles tienen potencias de pico demasiado bajas para los compresores de las neveras.' },
             { q: '¿Necesito permisos o interconexión a la red para una estación de energía emparejada con paneles solares?', a: 'Si no te conectas a la red — solo cargando la estación de energía desde los paneles y usándola para alimentar tu hogar — por lo general no necesitas permisos de interconexión ni aprobación de la compañía eléctrica. Los paneles se conectan únicamente a la entrada solar de la estación de energía, no al cuadro eléctrico de tu casa. Esta es la clave de la simplicidad legal del enfoque de batería independiente frente a los kits de solar de balcón que exportan a la red. Verifica con tu AHJ local (autoridad con jurisdicción) si tienes dudas.' },
             { q: '¿Puedo usar estas con Home Assistant para monitorización local?', a: 'Parcialmente. EcoFlow tiene una integración con Home Assistant mantenida por la comunidad (vía HACS) para la serie Delta, pero enruta a través de la API en la nube de EcoFlow en lugar de un endpoint local verdadero. Bluetti, Jackery y Anker SOLIX carecen de API locales bien documentadas. Si el control local sin dependencia de la nube es un requisito estricto, consulta la guía de solar de balcón sin nube para un resumen actual de qué hardware soporta genuinamente la operación solo local.' },
-            { q: '¿Está disponible Anker SOLIX en EE. UU.?', a: 'Las estaciones de energía portátiles Anker SOLIX (F2000, F3800 y unidades similares) están disponibles en EE. UU. en ankersolix.com y en Amazon. Anker SOLIX Solarbank — diseñada para el almacenamiento de energía solar de balcón conectada a la red — no figuraba en la tienda de Anker en EE. UU. al comprobarlo el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense, por lo que esta guía no la recomienda a compradores de EE. UU. Consulta la tienda de Anker en EE. UU. por si cambia.' },
+            { q: '¿Está disponible Anker SOLIX en EE. UU.?', a: 'Las estaciones de energía portátiles Anker SOLIX (F2000, F3800 y unidades similares) están disponibles en EE. UU. en ankersolix.com y en Amazon. Anker SOLIX Solarbank — diseñada para el almacenamiento de energía solar de balcón conectada a la red — no figuraba en la página de la tienda de Anker en EE. UU. leída por PromptQuorum el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense, por lo que esta guía no la recomienda a compradores de EE. UU. Consulta la tienda de Anker en EE. UU. por si cambia.' },
             { q: '¿Por qué son tan volátiles los precios de estos productos?', a: 'EcoFlow, Bluetti, Jackery y Anker SOLIX se fabrican todos en China. Los precios de venta en EE. UU. están sujetos a los aranceles de la Sección 301 sobre baterías de iones de litio y componentes solares, que han ido subiendo a lo largo de 2024–2026 y pueden mover los precios de venta un 10–25% o más. Las marcas también realizan promociones frecuentes que pueden mover los precios entre 200 y 500 dólares en cualquier dirección. Consulta siempre el precio actual en Amazon o en la tienda estadounidense de la marca en el momento de la compra.' },
             { q: '¿Cuál es la mejor estación de energía portátil para camping que también sirva para respaldo doméstico?', a: 'El Jackery Explorer 2000 Pro o 3000 Pro para usuarios que priorizan la portabilidad (más ligeros, amigables con Amazon, pero NMC — verifica la química actual). El Anker SOLIX F2000 para compradores que quieren LFP con una portabilidad similar a Jackery. El EcoFlow Delta Pro si estás dispuesto a ceder en portabilidad a cambio de la química LFP y una entrada solar más potente. El caso de uso de "cruce con camping" está bien servido por las cuatro marcas — el diferenciador es la química y la vida útil de ciclos a largo plazo para los compradores que planean usar la unidad intensamente en casa entre viajes.' },
             { q: '¿Puedo usar una estación de energía portátil para hacer funcionar mi nevera durante un corte de red?', a: 'Sí. Una nevera estadounidense típica consume 100–400W (150W de media) con un pico de arranque de 600–1,200W. Una unidad LFP de 2 kWh con salida de CA de más de 2,000W puede alimentar una nevera estándar durante 8–12 horas; añade un panel solar de 200–400W para ampliar el tiempo de funcionamiento. Verifica la potencia de pico de CA de cualquier unidad antes de comprar.' },
@@ -2689,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Mejor batería doméstica y estaciones de energía portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti y más',
       description: 'Las mejores baterías domésticas y estaciones de energía portátiles para compradores de solar en EE. UU. en 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, control local, disponibilidad verificada en EE. UU.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -2809,7 +2809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Está disponible Anker SOLIX en EE. UU.?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Las estaciones de energía portátiles Anker SOLIX (F2000, F3800 y unidades similares) están disponibles en EE. UU. en ankersolix.com y en Amazon. Anker SOLIX Solarbank — diseñada para el almacenamiento de energía solar de balcón conectada a la red — no figuraba en la tienda de Anker en EE. UU. al comprobarlo el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense, por lo que esta guía no la recomienda a compradores de EE. UU. Consulta la tienda de Anker en EE. UU. por si cambia.',
+              'text': 'Las estaciones de energía portátiles Anker SOLIX (F2000, F3800 y unidades similares) están disponibles en EE. UU. en ankersolix.com y en Amazon. Anker SOLIX Solarbank — diseñada para el almacenamiento de energía solar de balcón conectada a la red — no figuraba en la página de la tienda de Anker en EE. UU. leída por PromptQuorum el 20 de noviembre de 2026 y no se halló ningún listado UL estadounidense, por lo que esta guía no la recomienda a compradores de EE. UU. Consulta la tienda de Anker en EE. UU. por si cambia.',
             },
           },
           {
@@ -2882,7 +2882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Nos EUA, a "energia solar de sacada" funciona de forma muito diferente da Europa — não há um marco regulatório federal para sistemas plug-and-play, as regras variam de estado para estado e o público comprador já recorre a estações portáteis de energia e baterias domésticas para energia de backup, quedas de energia e solar parcial. Este guia cobre o que os compradores nos EUA realmente compram: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer e sistemas portáteis Anker SOLIX que combinam de forma limpa com painéis sem tocar na rede elétrica.',
     metaDescription: 'Melhores baterias domésticas e estações portáteis de energia para compradores de solar nos EUA em 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, controle local, disponibilidade verificada nos EUA.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Proprietários de imóveis e inquilinos nos EUA que buscam energia de backup, solar parcial ou capacidade independente da rede sem uma instalação completa no telhado',
@@ -2900,16 +2900,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Qual bateria doméstica ou estação de energia um comprador nos EUA deve escolher para backup solar em 2026?',
-        answer: 'O Delta Pro da EcoFlow é a melhor escolha geral para backup doméstico com painéis solares: química LFP, 3,6 kWh de capacidade base, forte entrada solar e o ecossistema de acessórios mais amplo. O conjunto AC300+B300 da Bluetti é melhor para compradores que querem expansão modular. A série Jackery Explorer lidera em portabilidade e disponibilidade na Amazon. Vale conferir o Anker SOLIX F3800 para LFP de grande capacidade com preço competitivo. A Anker SOLIX Solarbank não estava listada na loja da Anker nos EUA na checagem de 20 de novembro de 2026, então não presuma que a Solarbank europeia está disponível nos EUA.',
+        answer: 'O Delta Pro da EcoFlow é a melhor escolha geral para backup doméstico com painéis solares: química LFP, 3,6 kWh de capacidade base, forte entrada solar e o ecossistema de acessórios mais amplo. O conjunto AC300+B300 da Bluetti é melhor para compradores que querem expansão modular. A série Jackery Explorer lidera em portabilidade e disponibilidade na Amazon. Vale conferir o Anker SOLIX F3800 para LFP de grande capacidade com preço competitivo. A Anker SOLIX Solarbank não constava na página da loja da Anker nos EUA lida pela PromptQuorum em 20 de novembro de 2026, então não presuma que a Solarbank europeia está disponível nos EUA.',
         bullets: [
           'EcoFlow Delta Pro: LFP, ~3,6 kWh, forte entrada solar — melhor backup doméstico geral com painéis solares (verifique as especificações atuais)',
           'Bluetti AC300+B300: empilhamento LFP modular, até ~12 kWh — melhor para compradores que priorizam expansibilidade (verifique as especificações atuais)',
           'Jackery Explorer 2000 Pro: química NMC, crossover camping/portátil — melhor portabilidade, presença mais ampla na Amazon (verifique as especificações atuais)',
           'Anker SOLIX F3800: bateria doméstica portátil LFP de grande capacidade — alternativa forte, verifique a disponibilidade e as especificações nos EUA',
-          'Anker SOLIX Solarbank: não listada na loja da Anker nos EUA (checado em 2026-11-20) — confirme que você está olhando a linha de estações de energia portáteis, não a Solarbank',
+          'Anker SOLIX Solarbank: não listada na loja da Anker nos EUA (página lida em 2026-11-20) — confirme que você está olhando a linha de estações de energia portáteis, não a Solarbank',
           'As quatro marcas são fabricadas na China; os preços de varejo nos EUA estão sujeitos às tarifas da Seção 301 — verifique os preços no momento da compra',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -2937,7 +2937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: 'Reverificação: leis estaduais dos EUA, especificações e disponibilidade',
-        content: '**Checado em 20 de novembro de 2026: o quadro legal dos EUA e algumas gerações de produtos mudaram desde que este guia foi escrito, e as seções abaixo estão atualizadas ou sinalizadas de acordo.** Lei: dez estados dos EUA assinaram leis de energia solar plug-in (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Nova Hampshire, Vermont, Nova Jersey e Califórnia). O SB 868 da Califórnia foi assinado em 30 de setembro de 2026 e entra em vigor em 1º de janeiro de 2027, e relata-se que suas isenções de interconexão expirarão em 1º de janeiro de 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); não verificado no texto promulgado). Seis estados estão em vigor; Virgínia, Califórnia e Nova Hampshire seguem em 1º de janeiro de 2027 e Nova Jersey em 1º de março de 2027, e as datas de vigência diferem entre acompanhamentos, então confirme com o estado. Não existe lei federal plug-in. O detalhe por estado está em [Como a energia solar de varanda passou de ilegal a lei em 10 estados dos EUA](/pt/balcony-solar/how-balcony-solar-became-legal-in-the-us) e [A energia solar de varanda é legal no meu estado?](/pt/balcony-solar/balcony-solar-legal-us-states) e não é repetido aqui. Produtos: dois modelos atuais foram checados em 20 de novembro de 2026 e adicionados à tabela, o EcoFlow DELTA Pro 3 (4.096 Wh LFP, 4.000 W contínuos e 8.000 W de pico com X-Boost, expansível a 12 kWh com duas Smart Extra Batteries segundo o [blog da EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) e anúncios de varejistas) e o Anker SOLIX F3800 Plus (3.840 Wh LFP, mais de 3.000 ciclos, 6.000 W, até 3.200 W de entrada solar segundo a [página dos EUA da Anker SOLIX](https://www.ankersolix.com/us/products/f3800-plus)). As demais linhas foram checadas pela última vez em 2026-07-03 e não foram reverificadas: EcoFlow DELTA Pro (antecessor do Pro 3), Bluetti AC300 + B300 (uma loja dos EUA marca o módulo inversor do AC300 como descontinuado), Bluetti AC200MAX (disponibilidade varia por varejista), Jackery Explorer 2000 Pro e 3000 Pro (o site da Jackery não informa a química do 3000 Pro e um varejista indica íon de lítio; o [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) consta como LiFePO4) e Anker SOLIX F2000. Esta página não informa preços porque preços promocionais mudam rápido. Anker Solarbank: nenhum produto Solarbank apareceu na navegação da loja da Anker nos EUA em 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada, por isso ele é descrito como não listado nos EUA, não como proibido. Este é um resumo de informações públicas, não aconselhamento jurídico, fiscal nem de segurança elétrica.',
+        content: '**Fontes lidas em 20 de novembro de 2026: o quadro legal dos EUA e algumas gerações de produtos mudaram desde que este guia foi escrito, e as seções abaixo estão atualizadas ou sinalizadas de acordo.** Lei: dez estados dos EUA assinaram leis de energia solar plug-in (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Nova Hampshire, Vermont, Nova Jersey e Califórnia). O SB 868 da Califórnia foi assinado em 30 de setembro de 2026 e entra em vigor em 1º de janeiro de 2027, e relata-se que suas isenções de interconexão expirarão em 1º de janeiro de 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); não verificado no texto promulgado). Seis estados estão em vigor; Virgínia, Califórnia e Nova Hampshire seguem em 1º de janeiro de 2027 e Nova Jersey em 1º de março de 2027, e as datas de vigência diferem entre acompanhamentos, então confirme com o estado. Não existe lei federal plug-in. O detalhe por estado está em [Como a energia solar de varanda passou de ilegal a lei em 10 estados dos EUA](/pt/balcony-solar/how-balcony-solar-became-legal-in-the-us) e [A energia solar de varanda é legal no meu estado?](/pt/balcony-solar/balcony-solar-legal-us-states) e não é repetido aqui. Produtos: dois modelos atuais foram adicionados à tabela após a leitura de suas páginas de fabricante em 20 de novembro de 2026, o EcoFlow DELTA Pro 3 (4.096 Wh LFP, 4.000 W contínuos e 8.000 W de pico com X-Boost, expansível a 12 kWh com duas Smart Extra Batteries segundo o [blog da EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) e anúncios de varejistas) e o Anker SOLIX F3800 Plus (3.840 Wh LFP, mais de 3.000 ciclos, 6.000 W, até 3.200 W de entrada solar segundo a [página dos EUA da Anker SOLIX](https://www.ankersolix.com/us/products/f3800-plus)). As demais linhas foram lidas pela última vez em 2026-07-03 e não foram relidas: EcoFlow DELTA Pro (antecessor do Pro 3), Bluetti AC300 + B300 (uma loja dos EUA marca o módulo inversor do AC300 como descontinuado), Bluetti AC200MAX (disponibilidade varia por varejista), Jackery Explorer 2000 Pro e 3000 Pro (o site da Jackery não informa a química do 3000 Pro e um varejista indica íon de lítio; o [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) consta como LiFePO4) e Anker SOLIX F2000. Esta página não informa preços porque preços promocionais mudam rápido. Anker Solarbank: nenhum produto Solarbank apareceu na navegação da loja da Anker nos EUA em 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada, por isso ele é descrito como não listado nos EUA, não como proibido. Este é um resumo de informações públicas, não aconselhamento jurídico, fiscal nem de segurança elétrica. Todos os preços são preços dos EUA em dólares. Os preços no Brasil podem variar.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -2947,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O caminho de receita nos EUA para as marcas de solar de sacada são as estações portáteis de energia e as baterias domésticas expansíveis — unidades portáteis EcoFlow, Bluetti, Jackery e Anker SOLIX — que combinam de forma limpa com painéis sem interconexão com a rede.',
           'A química de bateria LFP (fosfato de ferro-lítio) é fortemente preferida em relação à NMC para backup doméstico: maior vida útil em ciclos (~3.000–6.000 ciclos vs. ~500–1.000), mais segura em altas temperaturas e menor degradação em carga parcial — EcoFlow Delta Pro, Bluetti AC300+B300 e Anker SOLIX F3800 usam LFP.',
           'A série Explorer Pro da Jackery historicamente usou NMC — útil para aplicações portáteis, mas menos ideal para uma unidade que fará ciclos diariamente em casa (verifique a química atual de cada modelo antes de comprar).',
-          'A Anker SOLIX Solarbank não estava listada na loja da Anker nos EUA na checagem de 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada — os produtos da Anker relevantes para compradores dos EUA são as estações de energia portáteis (F2000, F3800 Plus) e o sistema de backup E10 para a casa toda.',
+          'A Anker SOLIX Solarbank não constava na página da loja da Anker nos EUA lida pela PromptQuorum em 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada — os produtos da Anker relevantes para compradores dos EUA são as estações de energia portáteis (F2000, F3800 Plus) e o sistema de backup E10 para a casa toda.',
           'As quatro marcas são fabricadas na China; os preços de varejo nos EUA estão expostos às tarifas da Seção 301 sobre baterias de íon-lítio e componentes solares — nunca confie em um valor de preço fixo.',
         ],
       },
@@ -3089,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'As especificações são aproximadas com base nas linhas de produtos conhecidas — todos os valores de capacidade, saída e preço devem ser verificados nas páginas atuais dos fabricantes antes da compra. Os preços foram intencionalmente omitidos porque os preços de varejo nos EUA para baterias de lítio fabricadas na China são sensíveis às tarifas da Seção 301 e podem mudar significativamente. Verifique em amazon.com ou na loja direta da marca nos EUA no momento da compra (verificado em 2026-07-03). As linhas EcoFlow DELTA Pro 3 e Anker SOLIX F3800 Plus foram checadas em 2026-11-20; as demais linhas foram checadas pela última vez em 2026-07-03 e não foram reverificadas.',
+        tableNote: 'As especificações são aproximadas com base nas linhas de produtos conhecidas — todos os valores de capacidade, saída e preço devem ser verificados nas páginas atuais dos fabricantes antes da compra. Os preços foram intencionalmente omitidos porque os preços de varejo nos EUA para baterias de lítio fabricadas na China são sensíveis às tarifas da Seção 301 e podem mudar significativamente. Verifique em amazon.com ou na loja direta da marca nos EUA no momento da compra (lido em 2026-07-03). As linhas EcoFlow DELTA Pro 3 e Anker SOLIX F3800 Plus foram lidas em 2026-11-20; as demais linhas foram lidas pela última vez em 2026-07-03 e não foram relidas.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -3132,7 +3132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'Loja da EcoFlow nos EUA', description: 'Especificações e preços do Delta Pro e Delta Pro Ultra — verifique os valores atuais no momento da compra' },
           { url: 'https://www.bluettipower.com', title: 'Loja da Bluetti nos EUA', description: 'Especificações do AC300, B300, AC200MAX — verifique os valores atuais' },
           { url: 'https://www.jackery.com', title: 'Loja da Jackery nos EUA', description: 'Especificações da série Explorer — verifique a química e a saída atuais de cada modelo' },
-          { url: 'https://ankersolix.com', title: 'Loja da Anker SOLIX nos EUA', description: 'Especificações F2000 e F3800 Plus; nenhuma Solarbank na navegação da loja checada em 2026-11-20' },
+          { url: 'https://ankersolix.com', title: 'Loja da Anker SOLIX nos EUA', description: 'Especificações F2000 e F3800 Plus; nenhuma Solarbank na navegação da loja lida em 2026-11-20' },
         ],
       },
       relatedReading: {
@@ -3152,7 +3152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Consigo alimentar minha geladeira durante uma queda de energia com uma dessas?', a: 'Sim, com o dimensionamento certo. Uma geladeira americana típica consome 100–400W contínuos (150W em média) e tem um pico de partida de 600–1.200W. Uma unidade LFP de 2 kWh com saída CA de 2.000W+ pode alimentar uma geladeira padrão por 8–12 horas. Adicione um painel solar de 200–400W e você pode estender isso indefinidamente com luz solar decente. Verifique a saída CA e a potência de pico de qualquer unidade que esteja considerando — algumas estações de energia mais baratas têm potência de pico baixa demais para os compressores de geladeira.' },
             { q: 'Preciso de licenças ou interconexão com a rede para uma estação de energia combinada com painéis solares?', a: 'Se você não está se conectando à rede — apenas carregando a estação de energia a partir dos painéis e usando-a para alimentar sua casa — em geral você não precisa de licenças de interconexão nem de aprovação da concessionária. Os painéis se conectam apenas à entrada solar da estação de energia, não ao quadro elétrico da sua casa. Essa é a principal simplicidade legal da abordagem de bateria autônoma em comparação com os kits de solar de sacada que exportam para a rede. Verifique com a sua autoridade local competente (AHJ) se estiver em dúvida.' },
             { q: 'Posso usar essas unidades com o Home Assistant para monitoramento local?', a: 'Parcialmente. A EcoFlow tem uma integração com o Home Assistant mantida pela comunidade (via HACS) para a série Delta, mas ela roteia pela API em nuvem da EcoFlow em vez de um endpoint local verdadeiro. Bluetti, Jackery e Anker SOLIX carecem de APIs locais bem documentadas. Se o controle local sem dependência de nuvem for um requisito rígido, veja o guia de Solar de Sacada Sem Nuvem para um resumo atual de qual hardware realmente suporta operação apenas local.' },
-            { q: 'A Anker SOLIX está disponível nos EUA?', a: 'As estações portáteis de energia Anker SOLIX (F2000, F3800 e unidades semelhantes) estão disponíveis nos EUA em ankersolix.com e na Amazon. A Anker SOLIX Solarbank — projetada para armazenamento de energia solar de varanda conectada à rede — não estava listada na loja da Anker nos EUA na checagem de 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada, por isso este guia não a recomenda a compradores dos EUA. Confira a loja da Anker nos EUA para qualquer mudança.' },
+            { q: 'A Anker SOLIX está disponível nos EUA?', a: 'As estações portáteis de energia Anker SOLIX (F2000, F3800 e unidades semelhantes) estão disponíveis nos EUA em ankersolix.com e na Amazon. A Anker SOLIX Solarbank — projetada para armazenamento de energia solar de varanda conectada à rede — não constava na página da loja da Anker nos EUA lida pela PromptQuorum em 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada, por isso este guia não a recomenda a compradores dos EUA. Confira a loja da Anker nos EUA para qualquer mudança.' },
             { q: 'Por que os preços desses produtos são tão voláteis?', a: 'EcoFlow, Bluetti, Jackery e Anker SOLIX são todas fabricadas na China. Os preços de varejo nos EUA estão sujeitos às tarifas da Seção 301 sobre baterias de íon-lítio e componentes solares, que vêm subindo ao longo de 2024–2026 e podem alterar os preços de varejo em 10–25% ou mais. As marcas também fazem promoções frequentes que podem mover os preços em $200–500 para qualquer direção. Sempre verifique o preço atual na Amazon ou na loja da marca nos EUA no momento da compra.' },
             { q: 'Qual é a melhor estação portátil de energia para camping que também sirva para backup doméstico?', a: 'Jackery Explorer 2000 Pro ou 3000 Pro para usuários que priorizam portabilidade (mais leves, amigáveis à Amazon, mas NMC — verifique a química atual). Anker SOLIX F2000 para compradores que querem LFP com portabilidade semelhante à da Jackery. EcoFlow Delta Pro se você estiver disposto a abrir mão de portabilidade em troca de química LFP e uma entrada solar mais forte. O caso de uso de "crossover para camping" é bem atendido pelas quatro marcas — o diferencial é a química e a vida útil em ciclos a longo prazo para compradores que planejam usar a unidade intensamente em casa entre as viagens.' },
             { q: 'Posso usar uma estação portátil de energia para alimentar minha geladeira durante uma queda de energia?', a: 'Sim. Uma geladeira americana típica consome 100–400W (150W em média) com um pico de partida de 600–1.200W. Uma unidade LFP de 2 kWh com saída CA de 2.000W+ pode alimentar uma geladeira padrão por 8–12 horas; adicione um painel solar de 200–400W para estender o tempo de operação. Verifique a potência de pico CA de qualquer unidade antes da compra.' },
@@ -3165,7 +3165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Melhores Baterias Domésticas e Estações Portáteis de Energia para Solar nos EUA (2026): EcoFlow, Bluetti e Outras',
       description: 'Melhores baterias domésticas e estações portáteis de energia para compradores de solar nos EUA em 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, controle local, disponibilidade verificada nos EUA.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -3285,7 +3285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'A Anker SOLIX está disponível nos EUA?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'As estações portáteis de energia Anker SOLIX (F2000, F3800 e unidades semelhantes) estão disponíveis nos EUA em ankersolix.com e na Amazon. A Anker SOLIX Solarbank — projetada para armazenamento de energia solar de varanda conectada à rede — não estava listada na loja da Anker nos EUA na checagem de 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada, por isso este guia não a recomenda a compradores dos EUA. Confira a loja da Anker nos EUA para qualquer mudança.',
+              'text': 'As estações portáteis de energia Anker SOLIX (F2000, F3800 e unidades semelhantes) estão disponíveis nos EUA em ankersolix.com e na Amazon. A Anker SOLIX Solarbank — projetada para armazenamento de energia solar de varanda conectada à rede — não constava na página da loja da Anker nos EUA lida pela PromptQuorum em 20 de novembro de 2026 e nenhuma listagem UL americana foi encontrada, por isso este guia não a recomenda a compradores dos EUA. Confira a loja da Anker nos EUA para qualquer mudança.',
             },
           },
           {
@@ -3358,7 +3358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'في الولايات المتحدة، تعمل "الطاقة الشمسية للشرفات" بشكل مختلف تماماً عن أوروبا — لا يوجد إطار اتحادي للتوصيل المباشر، والقواعد تختلف من ولاية إلى أخرى، وقاعدة المشترين تتجه بالفعل نحو محطات الطاقة المحمولة وبطاريات المنازل للطاقة الاحتياطية وحالات انقطاع التيار والطاقة الشمسية الجزئية. يغطي هذا الدليل ما يشتريه المستخدمون الأمريكيون فعلياً: EcoFlow Delta Pro وBluetti AC300 وJackery Explorer وأنظمة Anker SOLIX المحمولة التي تقترن بسلاسة مع الألواح دون الاتصال بالشبكة الكهربائية.',
     metaDescription: 'أفضل بطاريات المنازل ومحطات الطاقة المحمولة لمشتري الطاقة الشمسية في الولايات المتحدة 2026: EcoFlow Delta Pro، Bluetti AC300، Jackery Explorer، Anker SOLIX — مقارنة LFP مقابل NMC، التحكم المحلي، والتوافر المؤكد في الولايات المتحدة.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11 دقيقة للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'أصحاب المنازل والمستأجرون في الولايات المتحدة الباحثون عن طاقة احتياطية أو طاقة شمسية جزئية أو قدرة مستقلة عن الشبكة دون تركيب كامل على السطح',
@@ -3376,16 +3376,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'ما البطارية المنزلية أو محطة الطاقة التي ينبغي أن يختارها المشتري الأمريكي للطاقة الاحتياطية الشمسية في 2026؟',
-        answer: 'يُعدّ EcoFlow Delta Pro الخيار الأفضل الشامل للطاقة الاحتياطية المنزلية مع الاقتران بالطاقة الشمسية: كيمياء LFP، وسعة أساسية 3.6 kWh، وإدخال شمسي قوي، وأوسع منظومة ملحقات. ومكدس Bluetti AC300+B300 أفضل للمشترين الراغبين في التوسعة المعيارية. وتتصدر سلسلة Jackery Explorer من حيث قابلية النقل والتوافر على Amazon. ويستحق Anker SOLIX F3800 النظر للحصول على LFP عالي السعة بسعر تنافسي. لم تكن Anker SOLIX Solarbank مدرجة في متجر Anker الأمريكي عند الفحص في 20 نوفمبر 2026، فلا تفترض أن Solarbank الأوروبية متاحة في الولايات المتحدة.',
+        answer: 'يُعدّ EcoFlow Delta Pro الخيار الأفضل الشامل للطاقة الاحتياطية المنزلية مع الاقتران بالطاقة الشمسية: كيمياء LFP، وسعة أساسية 3.6 kWh، وإدخال شمسي قوي، وأوسع منظومة ملحقات. ومكدس Bluetti AC300+B300 أفضل للمشترين الراغبين في التوسعة المعيارية. وتتصدر سلسلة Jackery Explorer من حيث قابلية النقل والتوافر على Amazon. ويستحق Anker SOLIX F3800 النظر للحصول على LFP عالي السعة بسعر تنافسي. لم تكن Anker SOLIX Solarbank مدرجة في صفحة متجر Anker الأمريكي التي قرأتها PromptQuorum في 20 نوفمبر 2026، فلا تفترض أن Solarbank الأوروبية متاحة في الولايات المتحدة.',
         bullets: [
           'EcoFlow Delta Pro: LFP، ~3.6 kWh، إدخال شمسي قوي — أفضل خيار شامل للطاقة الاحتياطية المنزلية مع الاقتران بالطاقة الشمسية (تحقق من المواصفات الحالية)',
           'Bluetti AC300+B300: تكديس LFP معياري، حتى ~12 kWh — أفضل للمشترين الذين يعطون الأولوية لقابلية التوسعة (تحقق من المواصفات الحالية)',
           'Jackery Explorer 2000 Pro: كيمياء NMC، صالح للتخييم/الاستخدام المحمول — أفضل من حيث قابلية النقل، وأوسع حضور على Amazon (تحقق من المواصفات الحالية)',
           'Anker SOLIX F3800: بطارية منزلية محمولة LFP عالية السعة — بديل قوي، تحقق من التوافر والمواصفات في الولايات المتحدة',
-          'Anker SOLIX Solarbank: غير مدرجة في متجر Anker الأمريكي (فُحص في 2026-11-20) — تأكد أنك تنظر إلى خط محطات الطاقة المحمولة لا Solarbank',
+          'Anker SOLIX Solarbank: غير مدرجة في متجر Anker الأمريكي (قُرئت الصفحة في 2026-11-20) — تأكد أنك تنظر إلى خط محطات الطاقة المحمولة لا Solarbank',
           'الماركات الأربع جميعها مصنوعة في الصين؛ وأسعار التجزئة الأمريكية خاضعة لرسوم القسم 301 الجمركية — تحقق من الأسعار عند الشراء',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -3413,7 +3413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: 'إعادة تحقق: قوانين الولايات الأمريكية والمواصفات والتوافر',
-        content: '**جرى الفحص في 20 نوفمبر 2026: تغيّر المشهد القانوني الأمريكي وبعض أجيال المنتجات منذ كتابة هذا الدليل، وقد جرى تحديث الأقسام التالية أو وسمها وفق ذلك.** القانون: وقّعت عشر ولايات أمريكية قوانين للطاقة الشمسية بالتوصيل المباشر (يوتا وماين وفرجينيا وماريلاند وكولورادو وكونيتيكت ونيو هامبشير وفيرمونت ونيوجيرسي وكاليفورنيا). وقّع القانون SB 868 في كاليفورنيا في 30 سبتمبر 2026 ويبدأ سريانه في 1 يناير 2027، ويُفاد بأن استثناءاته المتعلقة بالربط ستنتهي في 1 يناير 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/)؛ دون التحقق من النص الصادر). ست ولايات سارية؛ وتتبعها فرجينيا وكاليفورنيا ونيو هامبشير في 1 يناير 2027 ونيوجيرسي في 1 مارس 2027، وتختلف تواريخ السريان بين المتتبّعين فتحقق منها لدى الولاية. لا يوجد قانون اتحادي للتوصيل المباشر. التفصيل لكل ولاية في [كيف أصبحت الطاقة الشمسية للشرفات قانونية في 10 ولايات أمريكية](/ar/balcony-solar/how-balcony-solar-became-legal-in-the-us) و[هل الطاقة الشمسية للشرفات قانونية في ولايتي؟](/ar/balcony-solar/balcony-solar-legal-us-states) ولا يُكرَّر هنا. المنتجات: جرى فحص طرازين حاليين في 20 نوفمبر 2026 وإضافتهما إلى الجدول، هما EcoFlow DELTA Pro 3 (4,096 Wh من نوع LFP، وقدرة مستمرة 4,000 W وذروة 8,000 W مع X-Boost، وقابل للتوسعة إلى 12 kWh ببطاريتين Smart Extra Batteries وفق [مدونة EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) وقوائم التجار) وAnker SOLIX F3800 Plus (3,840 Wh من نوع LFP، وأكثر من 3,000 دورة، و6,000 W، ومدخل شمسي حتى 3,200 W وفق [صفحة Anker SOLIX الأمريكية](https://www.ankersolix.com/us/products/f3800-plus)). أما بقية الصفوف فقد فُحصت آخر مرة في 2026-07-03 ولم يُعَد فحصها: EcoFlow DELTA Pro (سلف Pro 3)، وBluetti AC300 + B300 (يصنّف متجر أمريكي وحدة العاكس AC300 على أنها متوقفة)، وBluetti AC200MAX (يختلف التوافر حسب التاجر)، وJackery Explorer 2000 Pro و3000 Pro (لا يذكر موقع Jackery كيمياء 3000 Pro ويذكر تاجر أنها ليثيوم أيون؛ أما [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) فمدرج بنوع LiFePO4) وAnker SOLIX F2000. لا تذكر هذه الصفحة أسعاراً لأن أسعار العروض تتغير بسرعة. Anker Solarbank: لم يظهر أي منتج Solarbank في قائمة متجر Anker الأمريكي في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي، لذا يوصف بأنه غير مدرج في الولايات المتحدة لا بأنه محظور. هذا ملخص لمعلومات علنية وليس استشارة قانونية أو ضريبية أو في السلامة الكهربائية.',
+        content: '**مصادر قُرئت في 20 نوفمبر 2026: تغيّر المشهد القانوني الأمريكي وبعض أجيال المنتجات منذ كتابة هذا الدليل، وقد جرى تحديث الأقسام التالية أو وسمها وفق ذلك.** القانون: وقّعت عشر ولايات أمريكية قوانين للطاقة الشمسية بالتوصيل المباشر (يوتا وماين وفرجينيا وماريلاند وكولورادو وكونيتيكت ونيو هامبشير وفيرمونت ونيوجيرسي وكاليفورنيا). وقّع القانون SB 868 في كاليفورنيا في 30 سبتمبر 2026 ويبدأ سريانه في 1 يناير 2027، ويُفاد بأن استثناءاته المتعلقة بالربط ستنتهي في 1 يناير 2030 ([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/)؛ دون التحقق من النص الصادر). ست ولايات سارية؛ وتتبعها فرجينيا وكاليفورنيا ونيو هامبشير في 1 يناير 2027 ونيوجيرسي في 1 مارس 2027، وتختلف تواريخ السريان بين المتتبّعين فتحقق منها لدى الولاية. لا يوجد قانون اتحادي للتوصيل المباشر. التفصيل لكل ولاية في [كيف أصبحت الطاقة الشمسية للشرفات قانونية في 10 ولايات أمريكية](/ar/balcony-solar/how-balcony-solar-became-legal-in-the-us) و[هل الطاقة الشمسية للشرفات قانونية في ولايتي؟](/ar/balcony-solar/balcony-solar-legal-us-states) ولا يُكرَّر هنا. المنتجات: أُضيف طرازان حاليان إلى الجدول بعد قراءة صفحتي الشركة المصنّعة في 20 نوفمبر 2026، هما EcoFlow DELTA Pro 3 (4,096 Wh من نوع LFP، وقدرة مستمرة 4,000 W وذروة 8,000 W مع X-Boost، وقابل للتوسعة إلى 12 kWh ببطاريتين Smart Extra Batteries وفق [مدونة EcoFlow](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs) وقوائم التجار) وAnker SOLIX F3800 Plus (3,840 Wh من نوع LFP، وأكثر من 3,000 دورة، و6,000 W، ومدخل شمسي حتى 3,200 W وفق [صفحة Anker SOLIX الأمريكية](https://www.ankersolix.com/us/products/f3800-plus)). أما بقية الصفوف فقد قُرئت آخر مرة في 2026-07-03 ولم تُعَد قراءتها: EcoFlow DELTA Pro (سلف Pro 3)، وBluetti AC300 + B300 (يصنّف متجر أمريكي وحدة العاكس AC300 على أنها متوقفة)، وBluetti AC200MAX (يختلف التوافر حسب التاجر)، وJackery Explorer 2000 Pro و3000 Pro (لا يذكر موقع Jackery كيمياء 3000 Pro ويذكر تاجر أنها ليثيوم أيون؛ أما [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus) فمدرج بنوع LiFePO4) وAnker SOLIX F2000. لا تذكر هذه الصفحة أسعاراً لأن أسعار العروض تتغير بسرعة. Anker Solarbank: لم يظهر أي منتج Solarbank في قائمة متجر Anker الأمريكي في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي، لذا يوصف بأنه غير مدرج في الولايات المتحدة لا بأنه محظور. هذا ملخص لمعلومات علنية وليس استشارة قانونية أو ضريبية أو في السلامة الكهربائية.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -3423,7 +3423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مسار الإيرادات الأمريكي لعلامات الطاقة الشمسية للشرفات هو محطات الطاقة المحمولة وبطاريات المنازل القابلة للتوسعة — وحدات EcoFlow وBluetti وJackery وAnker SOLIX المحمولة — التي تقترن بسلاسة مع الألواح دون ربط بالشبكة.',
           'يُفضَّل بقوة استخدام كيمياء بطارية LFP (فوسفات حديد الليثيوم) على NMC للطاقة الاحتياطية المنزلية: عمر دورات أطول (~3,000–6,000 دورة مقابل ~500–1,000)، وأمان أعلى في درجات الحرارة المرتفعة، وتدهور أقل عند الشحن الجزئي — وتستخدم EcoFlow Delta Pro وBluetti AC300+B300 وAnker SOLIX F3800 جميعها كيمياء LFP.',
           'استخدمت سلسلة Jackery Explorer Pro تاريخياً كيمياء NMC — وهي مفيدة للتطبيقات المحمولة لكنها أقل مثالية لوحدة ستعمل بشكل يومي في المنزل (تحقق من الكيمياء الحالية لكل طراز قبل الشراء).',
-          'لم تكن Anker SOLIX Solarbank مدرجة في متجر Anker الأمريكي عند الفحص في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي — والمنتجات ذات الصلة بالمشترين الأمريكيين هي محطات الطاقة المحمولة (F2000 وF3800 Plus) ونظام E10 للنسخ الاحتياطي للمنزل بالكامل.',
+          'لم تكن Anker SOLIX Solarbank مدرجة في صفحة متجر Anker الأمريكي التي قرأتها PromptQuorum في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي — والمنتجات ذات الصلة بالمشترين الأمريكيين هي محطات الطاقة المحمولة (F2000 وF3800 Plus) ونظام E10 للنسخ الاحتياطي للمنزل بالكامل.',
           'الماركات الأربع جميعها مصنوعة في الصين؛ وأسعار التجزئة الأمريكية معرّضة لرسوم القسم 301 الجمركية على بطاريات أيونات الليثيوم ومكونات الطاقة الشمسية — لا تعتمد أبداً على رقم سعري ثابت.',
         ],
       },
@@ -3565,7 +3565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: 'المواصفات تقريبية بناءً على خطوط المنتجات المعروفة — ينبغي التحقق من جميع أرقام السعة والخرج والسعر مقابل صفحات الشركة المصنّعة الحالية قبل الشراء. حُذفت الأسعار عمداً لأن أسعار التجزئة الأمريكية لبطاريات الليثيوم المصنوعة في الصين حساسة لرسوم القسم 301 الجمركية ويمكن أن تتغير بشكل كبير. تحقق على amazon.com أو المتجر الأمريكي المباشر للعلامة التجارية عند الشراء (تم التحقق في 2026-07-03). فُحصت صفوف EcoFlow DELTA Pro 3 وAnker SOLIX F3800 Plus في 2026-11-20؛ أما بقية الصفوف فقد فُحصت آخر مرة في 2026-07-03 ولم يُعَد فحصها.',
+        tableNote: 'المواصفات تقريبية بناءً على خطوط المنتجات المعروفة — ينبغي التحقق من جميع أرقام السعة والخرج والسعر مقابل صفحات الشركة المصنّعة الحالية قبل الشراء. حُذفت الأسعار عمداً لأن أسعار التجزئة الأمريكية لبطاريات الليثيوم المصنوعة في الصين حساسة لرسوم القسم 301 الجمركية ويمكن أن تتغير بشكل كبير. تحقق على amazon.com أو المتجر الأمريكي المباشر للعلامة التجارية عند الشراء (قُرئ في 2026-07-03). قُرئت صفوف EcoFlow DELTA Pro 3 وAnker SOLIX F3800 Plus في 2026-11-20؛ أما بقية الصفوف فقد قُرئت آخر مرة في 2026-07-03 ولم تُعَد قراءتها.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -3608,7 +3608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'المتجر الأمريكي لـ EcoFlow', description: 'مواصفات وأسعار Delta Pro وDelta Pro Ultra — تحقق من الأرقام الحالية عند الشراء' },
           { url: 'https://www.bluettipower.com', title: 'المتجر الأمريكي لـ Bluetti', description: 'مواصفات AC300 وB300 وAC200MAX — تحقق من الأرقام الحالية' },
           { url: 'https://www.jackery.com', title: 'المتجر الأمريكي لـ Jackery', description: 'مواصفات سلسلة Explorer — تحقق من الكيمياء والخرج الحاليين لكل طراز' },
-          { url: 'https://ankersolix.com', title: 'المتجر الأمريكي لـ Anker SOLIX', description: 'مواصفات F2000 وF3800 Plus؛ لا Solarbank في قائمة المتجر التي فُحصت في 2026-11-20' },
+          { url: 'https://ankersolix.com', title: 'المتجر الأمريكي لـ Anker SOLIX', description: 'مواصفات F2000 وF3800 Plus؛ لا Solarbank في قائمة المتجر التي قُرئت في 2026-11-20' },
         ],
       },
       relatedReading: {
@@ -3628,7 +3628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'هل يمكنني تشغيل ثلاجتي أثناء انقطاع الشبكة بإحدى هذه الوحدات؟', a: 'نعم، مع التحجيم الصحيح. تسحب الثلاجة الأمريكية النموذجية 100–400W مستمر (150W في المتوسط) ولها اندفاع بدء تشغيل بقدرة 600–1,200W. يمكن لوحدة LFP بسعة 2 kWh وخرج تيار متردد 2,000W+ تشغيل ثلاجة قياسية لمدة 8–12 ساعة. أضف لوحاً شمسياً بقدرة 200–400W ويمكنك تمديد ذلك إلى ما لا نهاية في ضوء شمس جيد. تحقق من خرج التيار المتردد وتصنيف الاندفاع لأي وحدة تفكر فيها — فبعض محطات الطاقة الميسورة لها تصنيفات اندفاع منخفضة جداً لضواغط الثلاجات.' },
             { q: 'هل أحتاج إلى تصاريح أو ربط بالشبكة لمحطة طاقة مقترنة بألواح شمسية؟', a: 'إن كنت لا تتصل بالشبكة — بل تشحن محطة الطاقة من الألواح فقط وتستخدمها لتغذية منزلك — فأنت عموماً لا تحتاج إلى تصاريح ربط أو موافقة المرافق. فالألواح تتصل بمنفذ الإدخال الشمسي لمحطة الطاقة فقط، لا بلوحة منزلك الكهربائية. هذه هي البساطة القانونية الأساسية لنهج البطارية المستقلة مقابل أطقم الطاقة الشمسية للشرفات التي تصدّر إلى الشبكة. تحقق من سلطة الاختصاص المحلية (AHJ) إن كنت غير متأكد.' },
             { q: 'هل يمكنني استخدام هذه الوحدات مع Home Assistant للمراقبة المحلية؟', a: 'جزئياً. تمتلك EcoFlow تكاملاً مع Home Assistant يُصان من المجتمع (عبر HACS) لسلسلة Delta، لكنه يوجّه عبر API السحابي لـ EcoFlow لا عبر نقطة نهاية محلية حقيقية. وتفتقر Bluetti وJackery وAnker SOLIX إلى واجهات API محلية موثّقة جيداً. إن كان التحكم المحلي دون اعتماد على السحابة متطلباً صارماً، راجع دليل الطاقة الشمسية للشرفات بلا سحابة للحصول على ملخص محدّث لأي الأجهزة يدعم التشغيل المحلي فقط حقاً.' },
-            { q: 'هل Anker SOLIX متوفر في الولايات المتحدة؟', a: 'محطات الطاقة المحمولة Anker SOLIX (F2000 وF3800 ووحدات مماثلة) متوفرة في الولايات المتحدة على ankersolix.com وعلى Amazon. لم تكن Anker SOLIX Solarbank — المصممة لتخزين الطاقة الشمسية للشرفات المتصلة بالشبكة — مدرجة في متجر Anker الأمريكي عند الفحص في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي، لذا لا يوصي هذا الدليل بها للمشترين الأمريكيين. تحقق من متجر Anker الأمريكي لأي تغيير.' },
+            { q: 'هل Anker SOLIX متوفر في الولايات المتحدة؟', a: 'محطات الطاقة المحمولة Anker SOLIX (F2000 وF3800 ووحدات مماثلة) متوفرة في الولايات المتحدة على ankersolix.com وعلى Amazon. لم تكن Anker SOLIX Solarbank — المصممة لتخزين الطاقة الشمسية للشرفات المتصلة بالشبكة — مدرجة في صفحة متجر Anker الأمريكي التي قرأتها PromptQuorum في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي، لذا لا يوصي هذا الدليل بها للمشترين الأمريكيين. تحقق من متجر Anker الأمريكي لأي تغيير.' },
             { q: 'لماذا أسعار هذه المنتجات متقلبة إلى هذا الحد؟', a: 'EcoFlow وBluetti وJackery وAnker SOLIX جميعها مصنوعة في الصين. وأسعار التجزئة الأمريكية خاضعة لرسوم القسم 301 الجمركية على بطاريات أيونات الليثيوم ومكونات الطاقة الشمسية، والتي ارتفعت خلال 2024–2026 ويمكن أن تغيّر أسعار التجزئة بنسبة 10–25% أو أكثر. كما تُجري العلامات عروضاً متكررة يمكن أن تحرّك الأسعار بمقدار 200–500 دولار في أي من الاتجاهين. تحقق دائماً من السعر الحالي على Amazon أو المتجر الأمريكي للعلامة عند الشراء.' },
             { q: 'ما أفضل محطة طاقة محمولة للتخييم تصلح أيضاً للطاقة الاحتياطية المنزلية؟', a: 'Jackery Explorer 2000 Pro أو 3000 Pro للمستخدمين الذين يفضّلون قابلية النقل أولاً (أخف، وملائم لـ Amazon، لكنه NMC — تحقق من الكيمياء الحالية). Anker SOLIX F2000 للمشترين الراغبين في LFP بقابلية نقل مماثلة لـ Jackery. EcoFlow Delta Pro إن كنت مستعداً للتنازل عن قابلية النقل مقابل كيمياء LFP وإدخال شمسي أقوى. حالة الاستخدام "الصالحة للتخييم" تخدمها الماركات الأربع جميعها جيداً — والفارق هو الكيمياء وعمر الدورات على المدى الطويل للمشترين الذين يخططون لاستخدام الوحدة بكثافة في المنزل بين الرحلات.' },
             { q: 'هل يمكنني استخدام محطة طاقة محمولة لتشغيل ثلاجتي أثناء انقطاع الشبكة؟', a: 'نعم. تسحب الثلاجة الأمريكية النموذجية 100–400W (150W في المتوسط) مع اندفاع بدء تشغيل بقدرة 600–1,200W. يمكن لوحدة LFP بسعة 2 kWh وخرج تيار متردد 2,000W+ تشغيل ثلاجة قياسية لمدة 8–12 ساعة؛ أضف لوحاً شمسياً بقدرة 200–400W لتمديد وقت التشغيل. تحقق من تصنيف اندفاع التيار المتردد لأي وحدة قبل الشراء.' },
@@ -3641,7 +3641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'أفضل بطاريات المنازل ومحطات الطاقة المحمولة للطاقة الشمسية في الولايات المتحدة (2026): EcoFlow وBluetti والمزيد',
       description: 'أفضل بطاريات المنازل ومحطات الطاقة المحمولة لمشتري الطاقة الشمسية في الولايات المتحدة 2026: EcoFlow Delta Pro، Bluetti AC300، Jackery Explorer، Anker SOLIX — مقارنة LFP مقابل NMC، التحكم المحلي، والتوافر المؤكد في الولايات المتحدة.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: {
         '@type': 'Organization',
@@ -3758,7 +3758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل Anker SOLIX متوفر في الولايات المتحدة؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'محطات الطاقة المحمولة Anker SOLIX (F2000 وF3800 ووحدات مماثلة) متوفرة في الولايات المتحدة على ankersolix.com وعلى Amazon. لم تكن Anker SOLIX Solarbank — المصممة لتخزين الطاقة الشمسية للشرفات المتصلة بالشبكة — مدرجة في متجر Anker الأمريكي عند الفحص في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي، لذا لا يوصي هذا الدليل بها للمشترين الأمريكيين. تحقق من متجر Anker الأمريكي لأي تغيير.',
+              'text': 'محطات الطاقة المحمولة Anker SOLIX (F2000 وF3800 ووحدات مماثلة) متوفرة في الولايات المتحدة على ankersolix.com وعلى Amazon. لم تكن Anker SOLIX Solarbank — المصممة لتخزين الطاقة الشمسية للشرفات المتصلة بالشبكة — مدرجة في صفحة متجر Anker الأمريكي التي قرأتها PromptQuorum في 20 نوفمبر 2026 ولم يُعثر على إدراج UL أمريكي، لذا لا يوصي هذا الدليل بها للمشترين الأمريكيين. تحقق من متجر Anker الأمريكي لأي تغيير.',
             },
           },
           {
@@ -3831,7 +3831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '미국에서 "발코니 태양광"은 유럽과는 매우 다르게 작동합니다. 연방 차원의 플러그인 제도가 없고, 주(州)마다 규정이 제각각이며, 구매자층은 이미 백업 전원, 정전, 부분 태양광을 위해 포터블 파워 스테이션과 홈 배터리를 찾고 있습니다. 이 가이드는 미국 구매자가 실제로 구매하는 제품, 즉 그리드에 연결하지 않고도 패널과 깔끔하게 결합되는 EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX 포터블 시스템을 다룹니다.',
     metaDescription: '2026년 미국 태양광 구매자를 위한 최고의 홈 배터리 및 포터블 파워 스테이션: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP 대 NMC, 로컬 제어, 검증된 미국 판매 여부.',
     publishDate: '2026-07-03',
-    dateModified: '2026-11-20',
+    dateModified: '2026-12-23',
     readTime: '11분 읽기',
     educationalLevel: 'Intermediate',
     audience: '전체 지붕 설치 없이 백업 전원, 부분 태양광 또는 그리드 독립 기능을 원하는 미국의 주택 소유자와 세입자',
@@ -3849,16 +3849,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '2026년 태양광 백업을 위해 미국 구매자는 어떤 홈 배터리 또는 파워 스테이션을 선택해야 합니까?',
-        answer: 'EcoFlow의 Delta Pro는 태양광 결합 홈 백업에 가장 무난한 올라운드 선택입니다. LFP 화학 방식, 3.6 kWh 기본 용량, 강력한 태양광 입력, 가장 폭넓은 액세서리 생태계를 갖췄습니다. Bluetti의 AC300+B300 조합은 모듈식 확장을 원하는 구매자에게 더 낫습니다. Jackery Explorer 시리즈는 휴대성과 Amazon 판매 가용성에서 앞섭니다. Anker SOLIX F3800은 경쟁력 있는 가격의 대용량 LFP로 확인해 볼 가치가 있습니다. Anker SOLIX Solarbank는 2026년 11월 20일 확인 시 Anker 미국 스토어에 목록이 없었으므로 유럽용 Solarbank를 미국에서 구할 수 있다고 가정하지 마십시오.',
+        answer: 'EcoFlow의 Delta Pro는 태양광 결합 홈 백업에 가장 무난한 올라운드 선택입니다. LFP 화학 방식, 3.6 kWh 기본 용량, 강력한 태양광 입력, 가장 폭넓은 액세서리 생태계를 갖췄습니다. Bluetti의 AC300+B300 조합은 모듈식 확장을 원하는 구매자에게 더 낫습니다. Jackery Explorer 시리즈는 휴대성과 Amazon 판매 가용성에서 앞섭니다. Anker SOLIX F3800은 경쟁력 있는 가격의 대용량 LFP로 확인해 볼 가치가 있습니다. Anker SOLIX Solarbank는 PromptQuorum이 2026년 11월 20일에 읽은 Anker 미국 스토어 페이지에 목록이 없었으므로 유럽용 Solarbank를 미국에서 구할 수 있다고 가정하지 마십시오.',
         bullets: [
           'EcoFlow Delta Pro: LFP, 약 3.6 kWh, 강력한 태양광 입력 — 태양광 결합 홈 백업에 가장 무난한 올라운드 선택 (현재 사양 확인)',
           'Bluetti AC300+B300: 모듈식 LFP 스태킹, 최대 약 12 kWh — 확장성을 우선하는 구매자에게 최적 (현재 사양 확인)',
           'Jackery Explorer 2000 Pro: NMC 화학 방식, 캠핑/포터블 겸용 — 휴대성 최고, Amazon 존재감 가장 넓음 (현재 사양 확인)',
           'Anker SOLIX F3800: 대용량 LFP 포터블 홈 배터리 — 강력한 대안, 미국 판매 여부와 사양 확인',
-          'Anker SOLIX Solarbank: Anker 미국 스토어에 목록 없음(2026-11-20 확인) — 포터블 파워스테이션 라인을 보고 있는지, Solarbank가 아닌지 확인하십시오',
+          'Anker SOLIX Solarbank: Anker 미국 스토어에 목록 없음(2026-11-20 페이지 읽음) — 포터블 파워스테이션 라인을 보고 있는지, Solarbank가 아닌지 확인하십시오',
           '네 브랜드 모두 중국 제조 제품입니다. 미국 소매가는 Section 301 관세 대상이므로 구매 시점에 가격을 확인하십시오',
         ],
-        updatedDate: '2026-11-20',
+        updatedDate: '2026-12-23',
       },
     },
     snippetBlocks: [
@@ -3886,7 +3886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     sections: {
       statusNote: {
         title: '재확인: 미국 주 법률, 제품 사양, 구매 가능 여부',
-        content: '**2026년 11월 20일 확인: 이 가이드를 쓴 이후 미국의 법적 상황과 일부 제품 세대가 바뀌어, 아래 섹션을 그에 맞게 갱신하거나 표시했습니다.** 법률: 10개 미국 주가 플러그인 태양광 법에 서명했습니다(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 뉴햄프셔, 버몬트, 뉴저지, 캘리포니아). 캘리포니아 SB 868은 2026년 9월 30일 서명되어 2027년 1월 1일 발효하며, 계통 연계 면제는 2030년 1월 1일 종료되는 것으로 보도되었습니다([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); 제정된 조문과는 대조하지 않았습니다). 6개 주는 발효 중이고, 버지니아·캘리포니아·뉴햄프셔는 2027년 1월 1일, 뉴저지는 2027년 3월 1일에 뒤따르며, 발효일은 추적 자료마다 다르므로 해당 주에 확인하십시오. 연방 플러그인 법은 없습니다. 주별 세부 내용은 [미국 10개 주에서 발코니 태양광이 불법에서 합법이 된 과정](/ko/balcony-solar/how-balcony-solar-became-legal-in-the-us)과 [내 주에서 발코니 태양광은 합법인가](/ko/balcony-solar/balcony-solar-legal-us-states)에 있으며 여기서는 반복하지 않습니다. 제품: 현행 두 모델을 2026년 11월 20일에 확인해 표에 추가했습니다. EcoFlow DELTA Pro 3([EcoFlow 블로그](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs)와 소매점 목록에 따르면 4,096 Wh LFP, 연속 4,000 W·X-Boost 순간 8,000 W, Smart Extra Battery 2개로 12 kWh까지 확장)와 Anker SOLIX F3800 Plus([Anker SOLIX 미국 페이지](https://www.ankersolix.com/us/products/f3800-plus)에 따르면 3,840 Wh LFP, 3,000회 이상 사이클, 6,000 W, 태양광 입력 최대 3,200 W)입니다. 나머지 행은 마지막으로 2026-07-03에 확인했으며 재확인하지 않았습니다: EcoFlow DELTA Pro(Pro 3의 전 세대), Bluetti AC300 + B300(미국 한 매장이 AC300 인버터 모듈을 단종으로 표시), Bluetti AC200MAX(소매점별 재고 상이), Jackery Explorer 2000 Pro·3000 Pro(Jackery 사이트는 3000 Pro의 화학 조성을 밝히지 않고 한 소매점은 리튬이온으로 표기; [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus)는 LiFePO4로 표기), Anker SOLIX F2000. 프로모션 가격은 빠르게 바뀌므로 이 페이지에는 가격을 싣지 않았습니다. Anker Solarbank: 2026년 11월 20일 Anker 미국 스토어 탐색 메뉴에 Solarbank 제품이 없었고 미국 UL 등재도 찾지 못했으므로, 금지가 아니라 \'미국에서 판매 목록에 없음\'으로 서술합니다. 이는 공개 정보의 요약이며 법률·세무·전기 안전 자문이 아닙니다.',
+        content: '**2026년 11월 20일에 읽은 출처: 이 가이드를 쓴 이후 미국의 법적 상황과 일부 제품 세대가 바뀌어, 아래 섹션을 그에 맞게 갱신하거나 표시했습니다.** 법률: 10개 미국 주가 플러그인 태양광 법에 서명했습니다(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 뉴햄프셔, 버몬트, 뉴저지, 캘리포니아). 캘리포니아 SB 868은 2026년 9월 30일 서명되어 2027년 1월 1일 발효하며, 계통 연계 면제는 2030년 1월 1일 종료되는 것으로 보도되었습니다([pv magazine](https://www.pv-magazine.com/2026/10/02/newsom-signs-california-plug-in-solar-bill-establishing-the-nations-largest-balcony-solar-market/); 제정된 조문과는 대조하지 않았습니다). 6개 주는 발효 중이고, 버지니아·캘리포니아·뉴햄프셔는 2027년 1월 1일, 뉴저지는 2027년 3월 1일에 뒤따르며, 발효일은 추적 자료마다 다르므로 해당 주에 확인하십시오. 연방 플러그인 법은 없습니다. 주별 세부 내용은 [미국 10개 주에서 발코니 태양광이 불법에서 합법이 된 과정](/ko/balcony-solar/how-balcony-solar-became-legal-in-the-us)과 [내 주에서 발코니 태양광은 합법인가](/ko/balcony-solar/balcony-solar-legal-us-states)에 있으며 여기서는 반복하지 않습니다. 제품: 현행 두 모델은 2026년 11월 20일에 제조사 페이지를 읽은 뒤 표에 추가했습니다. EcoFlow DELTA Pro 3([EcoFlow 블로그](https://www.ecoflow.com/us/blog/ecoflow-portable-power-station-specs)와 소매점 목록에 따르면 4,096 Wh LFP, 연속 4,000 W·X-Boost 순간 8,000 W, Smart Extra Battery 2개로 12 kWh까지 확장)와 Anker SOLIX F3800 Plus([Anker SOLIX 미국 페이지](https://www.ankersolix.com/us/products/f3800-plus)에 따르면 3,840 Wh LFP, 3,000회 이상 사이클, 6,000 W, 태양광 입력 최대 3,200 W)입니다. 나머지 행은 마지막으로 2026-07-03에 읽었으며 다시 읽지 않았습니다: EcoFlow DELTA Pro(Pro 3의 전 세대), Bluetti AC300 + B300(미국 한 매장이 AC300 인버터 모듈을 단종으로 표시), Bluetti AC200MAX(소매점별 재고 상이), Jackery Explorer 2000 Pro·3000 Pro(Jackery 사이트는 3000 Pro의 화학 조성을 밝히지 않고 한 소매점은 리튬이온으로 표기; [Explorer 2000 Plus](https://www.jackery.com/collections/3000-pro-or-2000-plus)는 LiFePO4로 표기), Anker SOLIX F2000. 프로모션 가격은 빠르게 바뀌므로 이 페이지에는 가격을 싣지 않았습니다. Anker Solarbank: 2026년 11월 20일 Anker 미국 스토어 탐색 메뉴에 Solarbank 제품이 없었고 미국 UL 등재도 찾지 못했으므로, 금지가 아니라 \'미국에서 판매 목록에 없음\'으로 서술합니다. 이는 공개 정보의 요약이며 법률·세무·전기 안전 자문이 아닙니다. 모든 가격은 미국 기준 달러 표기이며, 한국에서의 가격은 다를 수 있습니다.',
       },
       tldr: {
         id: 'key-takeaways',
@@ -3896,7 +3896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '발코니 태양광 브랜드의 미국 매출 경로는 포터블 파워 스테이션과 확장 가능한 홈 배터리입니다. EcoFlow, Bluetti, Jackery, Anker SOLIX 포터블 유닛은 그리드 계통 연계 없이 패널과 깔끔하게 결합됩니다.',
           'LFP(리튬인산철) 배터리 화학 방식은 홈 백업에서 NMC보다 크게 선호됩니다. 사이클 수명이 더 길고(약 3,000–6,000 사이클 대 약 500–1,000), 고온에서 더 안전하며, 부분 충전 상태에서 열화가 덜합니다. EcoFlow Delta Pro, Bluetti AC300+B300, Anker SOLIX F3800 모두 LFP를 사용합니다.',
           'Jackery의 Explorer Pro 시리즈는 역사적으로 NMC를 사용했습니다. 포터블 용도에는 유용하지만 집에서 매일 사이클을 도는 유닛에는 덜 이상적입니다(구매 전 모델별 현재 화학 방식을 확인하십시오).',
-          'Anker SOLIX Solarbank는 2026년 11월 20일 확인 시 Anker 미국 스토어에 목록이 없었고 미국 UL 등재도 찾지 못했습니다. 미국 구매자에게 관련된 Anker 제품은 포터블 파워스테이션(F2000, F3800 Plus)과 E10 전체 가정용 백업 시스템입니다.',
+          'Anker SOLIX Solarbank는 PromptQuorum이 2026년 11월 20일에 읽은 Anker 미국 스토어 페이지에 목록이 없었고 미국 UL 등재도 찾지 못했습니다. 미국 구매자에게 관련된 Anker 제품은 포터블 파워스테이션(F2000, F3800 Plus)과 E10 전체 가정용 백업 시스템입니다.',
           '네 브랜드 모두 중국 제조 제품입니다. 미국 소매가는 리튬이온 배터리와 태양광 부품에 대한 Section 301 관세에 노출되므로, 하드코딩된 가격 수치에 절대 의존하지 마십시오.',
         ],
       },
@@ -4038,7 +4038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['product', 'capacity', 'chemistry', 'acOutput', 'solarInput', 'expandable', 'localControl', 'usPrice', 'bestFor'],
         tableFormat: true,
-        tableNote: '사양은 알려진 제품 라인을 기준으로 한 근사치입니다. 모든 용량, 출력, 가격 수치는 구매 전 현재 제조사 페이지와 대조해 확인해야 합니다. 가격은 의도적으로 생략했습니다. 중국 제조 리튬 배터리에 대한 미국 소매가는 Section 301 관세에 민감하여 크게 변할 수 있기 때문입니다. 구매 시점에 amazon.com 또는 브랜드의 미국 직판 스토어에서 확인하십시오(2026-07-03 확인). EcoFlow DELTA Pro 3와 Anker SOLIX F3800 Plus 행은 2026-11-20에 확인했으며, 나머지 행은 마지막으로 2026-07-03에 확인했고 재확인하지 않았습니다.',
+        tableNote: '사양은 알려진 제품 라인을 기준으로 한 근사치입니다. 모든 용량, 출력, 가격 수치는 구매 전 현재 제조사 페이지와 대조해 확인해야 합니다. 가격은 의도적으로 생략했습니다. 중국 제조 리튬 배터리에 대한 미국 소매가는 Section 301 관세에 민감하여 크게 변할 수 있기 때문입니다. 구매 시점에 amazon.com 또는 브랜드의 미국 직판 스토어에서 확인하십시오(2026-07-03 읽음). EcoFlow DELTA Pro 3와 Anker SOLIX F3800 Plus 행은 2026-11-20에 읽었으며, 나머지 행은 마지막으로 2026-07-03에 읽었고 다시 읽지 않았습니다.',
       },
       useCaseRecs: {
         id: 'use-case-recs',
@@ -4081,7 +4081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://us.ecoflow.com', title: 'EcoFlow 미국 스토어', description: 'Delta Pro, Delta Pro Ultra 사양 및 가격 — 구매 시점에 현재 수치 확인' },
           { url: 'https://www.bluettipower.com', title: 'Bluetti 미국 스토어', description: 'AC300, B300, AC200MAX 사양 — 현재 수치 확인' },
           { url: 'https://www.jackery.com', title: 'Jackery 미국 스토어', description: 'Explorer 시리즈 사양 — 모델별 현재 화학 방식과 출력 확인' },
-          { url: 'https://ankersolix.com', title: 'Anker SOLIX 미국 스토어', description: 'F2000·F3800 Plus 사양; 2026-11-20 확인한 스토어 탐색 메뉴에 Solarbank 없음' },
+          { url: 'https://ankersolix.com', title: 'Anker SOLIX 미국 스토어', description: 'F2000·F3800 Plus 사양; 2026-11-20 읽은 스토어 탐색 메뉴에 Solarbank 없음' },
         ],
       },
       relatedReading: {
@@ -4101,7 +4101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: '이 제품들로 그리드 정전 중에 냉장고를 구동할 수 있나요?', a: '적절한 사이징이라면 가능합니다. 일반적인 미국 냉장고는 100–400W 연속(평균 150W)을 소비하고 600–1,200W의 시동 서지가 있습니다. 2,000W 이상 AC 출력을 갖춘 2 kWh LFP 유닛이면 표준 냉장고를 8–12시간 구동할 수 있습니다. 200–400W 태양광 패널을 추가하면 적당한 햇빛에서 무기한 연장할 수 있습니다. 고려 중인 유닛의 AC 출력과 서지 정격을 확인하십시오. 일부 저렴한 파워 스테이션은 냉장고 압축기에 서지 정격이 너무 낮습니다.' },
             { q: '태양광 패널과 결합된 파워 스테이션에 허가나 그리드 계통 연계가 필요한가요?', a: '그리드에 연결하지 않고 — 단지 패널로 파워 스테이션을 충전하고 이를 사용해 가정에 전력을 공급한다면 — 일반적으로 계통 연계 허가나 유틸리티 승인이 필요 없습니다. 패널은 가정 배전반이 아니라 파워 스테이션의 태양광 입력에만 연결됩니다. 이것이 그리드로 전력을 내보내는 발코니 태양광 키트 대비 독립형 배터리 접근법의 핵심적인 법적 단순함입니다. 확실하지 않다면 현지 AHJ(관할 당국)에 확인하십시오.' },
             { q: '이 제품들을 Home Assistant와 함께 로컬 모니터링에 사용할 수 있나요?', a: '부분적으로 가능합니다. EcoFlow는 Delta 시리즈용으로 커뮤니티가 유지 관리하는 Home Assistant 통합(HACS 경유)이 있지만, 진정한 로컬 엔드포인트가 아니라 EcoFlow의 클라우드 API를 통해 라우팅됩니다. Bluetti, Jackery, Anker SOLIX는 잘 문서화된 로컬 API가 없습니다. 클라우드 의존 없는 로컬 제어가 필수 요건이라면, 어떤 하드웨어가 진정으로 로컬 전용 운영을 지원하는지에 대한 현재 요약은 노클라우드 발코니 태양광 가이드를 참조하십시오.' },
-            { q: 'Anker SOLIX는 미국에서 판매되나요?', a: 'Anker SOLIX 포터블 파워 스테이션(F2000, F3800 및 유사 유닛)은 미국에서 ankersolix.com과 Amazon에서 판매됩니다. 계통 연계형 발코니 태양광 저장용으로 설계된 Anker SOLIX Solarbank는 2026년 11월 20일 확인 시 Anker 미국 스토어에 목록이 없었고 미국 UL 등재도 찾지 못했으므로, 이 가이드는 미국 구매자에게 권하지 않습니다. 변경 여부는 Anker 미국 스토어에서 확인하십시오.' },
+            { q: 'Anker SOLIX는 미국에서 판매되나요?', a: 'Anker SOLIX 포터블 파워 스테이션(F2000, F3800 및 유사 유닛)은 미국에서 ankersolix.com과 Amazon에서 판매됩니다. 계통 연계형 발코니 태양광 저장용으로 설계된 Anker SOLIX Solarbank는 PromptQuorum이 2026년 11월 20일에 읽은 Anker 미국 스토어 페이지에 목록이 없었고 미국 UL 등재도 찾지 못했으므로, 이 가이드는 미국 구매자에게 권하지 않습니다. 변경 여부는 Anker 미국 스토어에서 확인하십시오.' },
             { q: '이 제품들의 가격은 왜 이렇게 변동이 심한가요?', a: 'EcoFlow, Bluetti, Jackery, Anker SOLIX는 모두 중국에서 제조됩니다. 미국 소매가는 리튬이온 배터리와 태양광 부품에 대한 Section 301 관세의 대상이며, 이 관세는 2024–2026년에 걸쳐 상승해 소매가를 10–25% 이상 움직일 수 있습니다. 브랜드는 또한 가격을 어느 방향으로든 $200–500 움직일 수 있는 잦은 프로모션을 진행합니다. 구매 시점에 항상 Amazon이나 브랜드의 미국 스토어에서 현재 가격을 확인하십시오.' },
             { q: '홈 백업에도 쓸 수 있는 캠핑용 최고의 포터블 파워 스테이션은 무엇인가요?', a: '휴대성 우선 사용자에게는 Jackery Explorer 2000 Pro 또는 3000 Pro(더 가볍고 Amazon 친화적이지만 NMC — 현재 화학 방식 확인)입니다. Jackery와 비슷한 휴대성으로 LFP를 원하는 구매자에게는 Anker SOLIX F2000입니다. LFP 화학 방식과 더 강력한 태양광 입력을 위해 휴대성을 타협할 의향이 있다면 EcoFlow Delta Pro입니다. "캠핑 겸용" 용도는 네 브랜드 모두 잘 충족하며, 차별화 요소는 여행 사이에 집에서 유닛을 많이 사용할 계획인 구매자를 위한 화학 방식과 장기 사이클 수명입니다.' },
           ],
@@ -4113,7 +4113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '미국 태양광용 최고의 홈 배터리 및 포터블 파워 스테이션 (2026): EcoFlow, Bluetti 외',
       description: '2026년 미국 태양광 구매자를 위한 최고의 홈 배터리 및 포터블 파워 스테이션: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP 대 NMC, 로컬 제어, 검증된 미국 판매 여부.',
       datePublished: '2026-07-03',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       inLanguage: 'ko',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: {
@@ -4233,7 +4233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Anker SOLIX는 미국에서 판매되나요?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Anker SOLIX 포터블 파워 스테이션(F2000, F3800 및 유사 유닛)은 미국에서 ankersolix.com과 Amazon에서 판매됩니다. 계통 연계형 발코니 태양광 저장용으로 설계된 Anker SOLIX Solarbank는 2026년 11월 20일 확인 시 Anker 미국 스토어에 목록이 없었고 미국 UL 등재도 찾지 못했으므로, 이 가이드는 미국 구매자에게 권하지 않습니다. 변경 여부는 Anker 미국 스토어에서 확인하십시오.',
+              'text': 'Anker SOLIX 포터블 파워 스테이션(F2000, F3800 및 유사 유닛)은 미국에서 ankersolix.com과 Amazon에서 판매됩니다. 계통 연계형 발코니 태양광 저장용으로 설계된 Anker SOLIX Solarbank는 PromptQuorum이 2026년 11월 20일에 읽은 Anker 미국 스토어 페이지에 목록이 없었고 미국 UL 등재도 찾지 못했으므로, 이 가이드는 미국 구매자에게 권하지 않습니다. 변경 여부는 Anker 미국 스토어에서 확인하십시오.',
             },
           },
           {
