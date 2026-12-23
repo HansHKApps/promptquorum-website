@@ -75,14 +75,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-agents-business-workflows-eu-compliance",
-        "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
-        "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
+        "slug": "laya-review",
+        "title": "Laya Review: Local-First AI Command Center for Work Notifications",
+        "url": "/power-local-llm/laya-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
-    "totalCount": 485,
+    "totalCount": 486,
     "capped": true
   },
   "llama.cpp": {
@@ -893,6 +893,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "laya-review",
+        "title": "Laya Review: Local-First AI Command Center for Work Notifications",
+        "url": "/power-local-llm/laya-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agents-with-mcp",
         "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
         "url": "/power-local-llm/local-ai-agents-with-mcp",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lm-mini-review",
-        "title": "LM Mini Review: iPhone Chat App for On-Device and Home-Server AI",
-        "url": "/power-local-llm/lm-mini-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 231,
+    "totalCount": 232,
     "capped": true
   },
   "Atomic Chat": {
@@ -9619,6 +9619,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "laya-review",
+        "title": "Laya Review: Local-First AI Command Center for Work Notifications",
+        "url": "/power-local-llm/laya-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agents-business-workflows-eu-compliance",
         "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
@@ -9680,17 +9688,9 @@
         "url": "/power-local-llm/spiritbox-ultimate-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "flowise-ai-visual-workflow-builder-review",
-        "title": "Flowise Review: Visual LangChain Workflow Builder Is Discontinued",
-        "url": "/power-local-llm/flowise-ai-visual-workflow-builder-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Docker Model Runner": {
@@ -10325,6 +10325,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "laya-review",
+        "title": "Laya Review: Local-First AI Command Center for Work Notifications",
+        "url": "/power-local-llm/laya-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "babyagi-review-autonomous-agent",
         "title": "BabyAGI: What the First AI Agent Became",
         "url": "/power-local-llm/babyagi-review-autonomous-agent",
@@ -10386,17 +10394,9 @@
         "url": "/power-local-llm/blinko-review",
         "dateModified": "2026-12-14",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-llm-api-gateway-2026",
-        "title": "LiteLLM vs OpenRouter vs Portkey: Best LLM Gateway 2026",
-        "url": "/local-llms/best-llm-api-gateway",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "multica": {
@@ -21573,6 +21573,20 @@
     "totalCount": 3,
     "capped": false
   },
+  "Laya": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "laya-review",
+        "title": "Laya Review: Local-First AI Command Center for Work Notifications",
+        "url": "/power-local-llm/laya-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Super Agent Party": {
     "articles": [
       {
@@ -21582,9 +21596,25 @@
         "url": "/power-local-llm/super-agent-party-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 3,
     "capped": false
   }
 }

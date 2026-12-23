@@ -559,6 +559,7 @@ import { app as app_morphic } from './apps/morphic'
 import { app as app_cindy } from './apps/cindy'
 import { app as app_openagent } from './apps/openagent'
 import { app as app_moltis } from './apps/moltis'
+import { app as app_laya } from './apps/laya'
 import { app as app_super_agent_party } from './apps/super-agent-party'
 
 export const localAiApps: ToolRecord[] = [
@@ -1109,6 +1110,7 @@ export const localAiApps: ToolRecord[] = [
   app_cindy,
   app_openagent,
   app_moltis,
+  app_laya,
   app_super_agent_party,
 ]
 

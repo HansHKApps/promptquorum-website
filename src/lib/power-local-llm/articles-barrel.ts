@@ -667,6 +667,7 @@ import { article as a_morphic_review } from './articles/morphic-review'
 import { article as a_cindy_review } from './articles/cindy-review'
 import { article as a_openagent_review } from './articles/openagent-review'
 import { article as a_moltis_review } from './articles/moltis-review'
+import { article as a_laya_review } from './articles/laya-review'
 import { article as a_super_agent_party_review } from './articles/super-agent-party-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
@@ -1374,6 +1375,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'cindy-review': a_cindy_review,
   'openagent-review': a_openagent_review,
   'moltis-review': a_moltis_review,
+  'laya-review': a_laya_review,
   'super-agent-party-review': a_super_agent_party_review,
 }
 

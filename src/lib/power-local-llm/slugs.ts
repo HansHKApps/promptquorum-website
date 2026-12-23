@@ -834,5 +834,6 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'cindy-review': 'cindy-review',
   'openagent-review': 'openagent-review',
   'moltis-review': 'moltis-review',
+  'laya-review': 'laya-review',
   'super-agent-party-review': 'super-agent-party-review',
 }
