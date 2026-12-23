@@ -996,6 +996,7 @@ const HUB_THEMES: Array<{
       'unstructured-review',
       'stirling-pdf-review',
       'snapotter-review',
+      'morphic-review',
     ],
   },
   {
@@ -1324,6 +1325,8 @@ const HUB_THEMES: Array<{
       'inbox-zero-review',
       'inboxly-review',
       'pocketbot-review',
+      'docspell-review',
+      'taxhacker-review',
     ],
   },
   {

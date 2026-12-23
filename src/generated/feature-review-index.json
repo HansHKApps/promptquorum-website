@@ -2674,6 +2674,21 @@
     "urlSlug": "notediscovery-review",
     "url": "/power-local-llm/notediscovery-review"
   },
+  "docspell": {
+    "cluster": "power-local-llm",
+    "urlSlug": "docspell-review",
+    "url": "/power-local-llm/docspell-review"
+  },
+  "taxhacker": {
+    "cluster": "power-local-llm",
+    "urlSlug": "taxhacker-review",
+    "url": "/power-local-llm/taxhacker-review"
+  },
+  "morphic": {
+    "cluster": "power-local-llm",
+    "urlSlug": "morphic-review",
+    "url": "/power-local-llm/morphic-review"
+  },
   "cindy": {
     "cluster": "power-local-llm",
     "urlSlug": "cindy-review",

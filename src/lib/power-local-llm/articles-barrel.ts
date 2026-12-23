@@ -658,6 +658,9 @@ import { article as a_notediscovery_review } from './articles/notediscovery-revi
 import { article as a_brave_leo_review } from './articles/brave-leo-review'
 import { article as a_qwenpaw_review } from './articles/qwenpaw-review'
 import { article as a_lobsterai_review } from './articles/lobsterai-review'
+import { article as a_docspell_review } from './articles/docspell-review'
+import { article as a_taxhacker_review } from './articles/taxhacker-review'
+import { article as a_morphic_review } from './articles/morphic-review'
 import { article as a_cindy_review } from './articles/cindy-review'
 import { article as a_openagent_review } from './articles/openagent-review'
 import { article as a_moltis_review } from './articles/moltis-review'
@@ -1358,6 +1361,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'brave-leo-review': a_brave_leo_review,
   'qwenpaw-review': a_qwenpaw_review,
   'lobsterai-review': a_lobsterai_review,
+  'docspell-review': a_docspell_review,
+  'taxhacker-review': a_taxhacker_review,
+  'morphic-review': a_morphic_review,
   'cindy-review': a_cindy_review,
   'openagent-review': a_openagent_review,
   'moltis-review': a_moltis_review,
