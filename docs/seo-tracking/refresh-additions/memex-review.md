@@ -1,0 +1,1106 @@
+
+## 2026-12-23 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- People who want to keep a personal journal on their phone with AI-organized entries and want to know where the data goes
+- Memex Review: Open-Source AI Journal App for iPhone
+- Memex ([memexlab.ai](https://memexlab.ai), source code at [github.com/memex-lab/memex](https://github.com/memex-lab/memex)) is a journal app for iPhone and Android that is free and open-source. According to its [README](https://github.com/memex-lab/memex), read on 23 December 2026, you capture text,
+- What is Memex? A free, open-source AI journal app for iPhone and Android. This review reports what its README, privacy policy, and store listings say.
+- **According to its [README](https://github.com/memex-lab/memex), read on 23 December 2026, Memex is a free, open-source (GPL-3.0) journal app for iPhone and Android that organizes text, photo, and voice captures into timeline cards with AI models you connect yourself.** PromptQuorum did not test it.
+- Memex is an open-source AI journal app for iPhone and Android. Its [US App Store listing](https://apps.apple.com/us/app/memexai/id6760325170) shows the price as Free, read on 23 December 2026. AI features need a model provider you connect; the README also lists an optional account-based Memex AI ser
+- Open-source under GPL-3.0, per the [LICENSE file](https://github.com/memex-lab/memex/blob/main/LICENSE); the project says no Memex account is needed for the core product
+- Available on the App Store (global and China listings) and Google Play
+- Per its privacy policy, journal data is stored on-device as Markdown files and a local SQLite database
+- Bring your own provider (OpenAI, Anthropic, Google Gemini, Ollama, and others); content sent for AI analysis goes to that provider
+- Last upstream update: latest commit on the main branch dated 18 December 2026, so no stale warning
+- GitHub repository shows ${st.en('memex')} stars, read on 23 December 2026
+- Memex is a free, open-source AI journal app for iPhone and Android that, according to its README, organizes text, photo, and voice captures into timeline cards with an AI provider you connect yourself.
+- Instead of a plain notes app, Memex uses AI agents to turn whatever you type, photograph, or say into structured journal cards. According to the project, entries stay on your phone as Markdown files and a local database, and you add an API key or server address for the AI model you want; the README 
+- Free and open-source under the [GPL-3.0 license](https://github.com/memex-lab/memex/blob/main/LICENSE); the [US App Store listing](https://apps.apple.com/us/app/memexai/id6760325170) shows the price as Free, read on 23 December 2026
+- AI features need a model provider you connect. The README lists an optional account-based "Memex AI" service, and the App Store version history lists a "Memex Model Service (pay-as-you-go)"; PromptQuorum found no price for it on memexlab.ai
+- Captures text, photos, and voice; AI agents organize captures into timeline cards and surface patterns as charts, timelines, and narrative summaries, per the README
+- Per the [privacy policy](https://memexlab.ai/privacy-policy), journal data is stored on-device as Markdown files and a local SQLite database, and prompts go directly from your device to the provider you connect
+- Last upstream update: the latest commit on the main branch of the [GitHub repository](https://github.com/memex-lab/memex/commits/main) is dated 18 December 2026; the latest tagged release is v1.0.37 (11 July 2026) and the App Store lists version 1.0.41 (6 November 2026), all read on 23 December 2026
+- Initiated by Haibo Wu, with "a small team and open-source contributors" per the [about page](https://memexlab.ai/about); the project\'s pages name no company, while the store listings name WeShop.com Limited as seller
+- The GitHub repository shows ${st.en('memex')} stars, read on 23 December 2026
+- **Memex is a mobile journal app that uses AI to organize what you capture, rather than leaving you to write and tag everything by hand.** Its own [GitHub description](https://github.com/memex-lab/memex) calls it an "open-source, local-first AI journal app for iOS and Android" where "your data stays 
+- Core function: a journal that captures text, photos, and voice, then uses AI agents to organize captures into structured timeline cards and surface patterns across them, per the README
+- AI model access: bring-your-own provider. The README lists Google Gemini, OpenAI, Anthropic Claude, AWS Bedrock, Kimi, Qwen, Doubao, Zhipu GLM, DeepSeek, MiniMax, Xiaomi MIMO, OpenRouter, and [Ollama](https://ollama.com), plus the optional Memex AI service; memexlab.ai states "10+" and "12+" provide
+- Maker: initiated by Haibo Wu, whom the [about page](https://memexlab.ai/about) describes as remaining "one of its core contributors, focusing on product direction, AI workflows, and the thinking behind local-first personal memory," alongside "a small team and open-source contributors"
+- Project activity: the latest commit on the main branch is dated 18 December 2026 (read on 23 December 2026 from the [commit history](https://github.com/memex-lab/memex/commits/main)); the repository was created in March 2026
+- The project\'s own pages (privacy policy, terms, about, and contact, read on 23 December 2026) name no company, registered address, or country. The [App Store listing](https://apps.apple.com/us/app/memexai/id6760325170) names the seller as WESHOP.COM LIMITED with "© 2025 Memex Contributors" in the c
+- Memex\'s feature set centers on capture, AI-driven organization, and keeping the resulting data on your own device. The list below follows the [GitHub README](https://github.com/memex-lab/memex), the [home page](https://memexlab.ai), and the [changelog](https://memexlab.ai/changelog), read on 23 Dec
+- **Multi-format capture** — add journal entries as typed text, photos, or voice recordings; the home page mentions on-device OCR and image labeling for photos
+- **On-device speech-to-text** — per the changelog, voice input uses an on-device speech model by default, with an option to switch to cloud-based models; the first use needs a one-time model download of about 230 MB, and the changelog lists Chinese, English, Japanese, Korean, and Cantonese
+- **Multi-agent organization** — per the README, a conversational agent delegates to specialist skills and sub-agents, which turn raw captures into typed timeline cards instead of a flat list of notes
+- **Pattern insights and P.A.R.A. filing** — the app generates charts, timelines, and narrative summaries across entries and files knowledge into Projects, Areas, Resources, and Archives, per the README
+- **AI companion characters** — per the README, you can create characters with their own personalities that comment on new cards and chat with you; character cards in the SillyTavern format can be imported
+- **Custom agents** — per the README, you can define your own agents with event triggers, custom prompts, a model per agent, and skills that can run JavaScript, including HTTP requests
+- **Storage, export, and app lock** — records, cards, and derived knowledge are stored locally; the README describes one-click export as Markdown files and biometric app lock
+- **Bring-your-own provider** — connect OpenAI, Anthropic, Google Gemini, Ollama, or another listed provider with your own key; prompts go directly from your device to that provider under its own terms, per the privacy policy
+- **Optional backup and sync** — backups can go to iCloud Drive, a folder you choose, or the app\'s own storage, per the [privacy policy](https://memexlab.ai/privacy-policy)
+- **Community support** — a [Discord server](https://discord.gg/TJGpXwn85F) and the GitHub issue tracker
+- The README table lists Ollama as "OpenAI-compatible (local)" with the note "Run models locally on your device," and the home page FAQ says Memex supports Ollama "for fully offline use." PromptQuorum did not test an Ollama setup; the README says the provider, API key, and base URL are entered on the 
+- **Memex is distributed through the App Store and Google Play, a normal store install with no terminal step.** The links below come from [memexlab.ai](https://memexlab.ai) and the [README](https://github.com/memex-lab/memex), read on 23 December 2026.
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- Version and update dates, all read on 23 December 2026: the [US App Store listing](https://apps.apple.com/us/app/memexai/id6760325170) shows version 1.0.41 (6 November 2026), seller WESHOP.COM LIMITED, iOS 15.5 or later, English and Simplified Chinese as store languages, and a rating of 5.0 from 3 r
+- **The App Store lists Memex as free, and memexlab.ai has no pricing page.** Among the pages read on 23 December 2026 (home page, privacy policy, terms, about, contact, and changelog), none lists a subscription, one-time price, or paid tier. AI use has its own costs: cloud providers such as OpenAI, A
+- License: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), a copyleft open-source license whose conditions apply if you distribute the software or a modified version; the [terms of service](https://memexlab.ai/terms) (last updated April 29, 2026) say rights to the code are governed by
+- Memex AI: the README lists "Memex AI" as optional, account-based model access with "journal data remains local," and the App Store version history lists a "Memex Model Service (pay-as-you-go)" under version 1.0.32 (2 June 2026) and "top-up instructions, with clearer pricing and usage estimates" unde
+- The website [privacy policy](https://memexlab.ai/privacy-policy) (last updated April 29, 2026) says app data is kept on-device as Markdown and SQLite, that no Memex account is required for the core product, and that prompts sent to a connected provider go directly from your device to that provider u
+- The [terms of service](https://memexlab.ai/terms) provide the website content and open-source materials "as is" without a warranty
+- The project\'s pages name no company, registered address, country, or data-protection authority; the privacy policy points readers to the contact page and the GitHub repository for questions
+- The memexlab.ai website uses Google Analytics, according to its privacy policy; the repository\'s [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) says the app includes no analytics, tracking, or advertising SDKs
+- If a legal, compliance, or data-residency requirement depends on where the organization behind Memex is registered, PromptQuorum could not establish that from the project\'s own pages. The store listings name WeShop.com Limited, and the project\'s pages say nothing about that relationship; ask the p
+- **Memex stores journal data on the device, but several features use the network.** This section lists what the project\'s own documents say, each read on 23 December 2026; PromptQuorum did not inspect network traffic.
+- AI provider: the repository\'s [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) (last updated 2026-03-18) says text you enter (records and voice transcriptions), photo metadata and text extracted by on-device OCR, health and fitness summaries if you enable that fea
+- Memex AI service: the README says this optional service "only proxies model requests" and does not store the journal. The repository policy above says data is not relayed through an intermediary server, and it is dated earlier than the App Store notes (2 June 2026) that introduce the pay-as-you-go s
+- Voice: the changelog says on-device speech recognition is the default, with an option to use cloud-based models
+- Location context: per the README, an optional setting attaches your current city and neighborhood to agent conversations using device GPS and a reverse-geocoding provider you choose (OpenStreetMap/Nominatim or Amap)
+- Model downloads: the on-device speech model is a one-time download of about 230 MB, per the changelog
+- Store labels: the App Store privacy label says "The developer does not collect any data from this app," and the Google Play data safety section shows no data collected and no data shared; both are declared by the developer, not measured by PromptQuorum
+- The README and the home page use broad wording about data never leaving the device or nothing being uploaded to a server, and the same documents say prompts go to the provider you choose. PromptQuorum reads the broad wording together with the provider flow above, and reports it as the project\'s own
+- Whether Memex fits depends on whether you want an AI-organized journal that keeps entries on your device and are comfortable connecting your own AI provider.
+- You want your journal data stored on your own phone as Markdown and SQLite, not on a vendor\'s server, and you can accept that content sent for AI analysis goes to the provider you choose
+- You already have, or are willing to set up, an API key for OpenAI, Anthropic, Google Gemini, or a similar provider, or a model server such as Ollama that your phone can reach
+- You need a vendor with a named company, registered address, or support contract on its own pages: the project\'s pages name none, and the store listings name WeShop.com Limited without explaining its role
+- You do not want to manage an AI provider account or key: the app relies on a provider you connect, and the optional Memex AI service is account-based; PromptQuorum found no price for it
+- You want AI organization that stays on your own hardware with no setup: that requires configuring a local model server such as Ollama yourself, and PromptQuorum did not test it
+- You want a desktop or web client: PromptQuorum found none for Memex, and the README lists iOS and Android only
+- You need written guarantees about network behavior: the optional location, Memex AI, and model-download features also use the network, as described above
+- **[Logseq](https://logseq.com)** — an open-source outliner for writing notes yourself, in contrast to Memex, where AI agents file your captures; see the [Logseq review](/power-local-llm/logseq-review) for its platforms, license, and sync options.
+- **[AI Indigo\'s Memex write-up](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — a third-party article dated 18 July 2026 and read on 23 December 2026. It lists as trade-offs that you need your own model provider and billing, that the app is mobile-only, that backups are left to you, 
+- According to its [README](https://github.com/memex-lab/memex), read on 23 December 2026, Memex ([memexlab.ai](https://memexlab.ai)) is a free, open-source AI journal app for iPhone and Android that organizes captured text, photos, and voice notes into timeline cards using AI agents and a model provi
+- Is Memex the same as memex.ai?
+- No, according to the [home page FAQ](https://memexlab.ai), which says the Memex journal app at memexlab.ai is different from memex.ai, spec-driven coding tools, crypto token projects, and other products that use the same name. Check the domain and the GitHub repository (memex-lab/memex) before insta
+- The [US App Store listing](https://apps.apple.com/us/app/memexai/id6760325170) shows the price as Free, read on 23 December 2026, and memexlab.ai has no pricing page. AI features cost money only through the provider you connect, billed by that provider; Ollama is software you run on your own hardwar
+- Does Memex have a paid AI service?
+- The README lists an optional "Memex AI" service with account-based model access, and the App Store version history lists a "Memex Model Service (pay-as-you-go)" under version 1.0.32 (2 June 2026). PromptQuorum found no price list for it on memexlab.ai and did not test it.
+- According to the [privacy policy](https://memexlab.ai/privacy-policy), records and cards are kept on the device in Markdown files plus a local SQLite database, and no Memex account is required for the core product. Content sent for AI analysis goes to the provider you connect, which is a separate da
+- Which data does Memex send to the AI provider?
+- According to the repository\'s [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) (last updated 2026-03-18), text you enter (records and voice transcriptions), photo metadata and OCR text, health and fitness summaries if you enable that feature, and timeline card con
+- The home page FAQ says Memex supports Ollama "for fully offline use," and the README lists Ollama as a local provider. PromptQuorum did not test this. Cloud providers receive the content Memex sends for AI analysis, and the optional location, Memex AI, and model-download features use the network.
+- The project\'s pages name no company. The [about page](https://memexlab.ai/about) says Haibo Wu initiated the product and remains one of its core contributors, alongside "a small team and open-source contributors." The App Store lists the seller as WESHOP.COM LIMITED, and Google Play shows the devel
+- GPL-3.0, according to the [LICENSE file](https://github.com/memex-lab/memex/blob/main/LICENSE) in the GitHub repository. The license sets conditions for distributing the software or modified versions. This is not legal advice.
+- Which platforms and languages does Memex support?
+- iPhone (global and China App Store listings; the US page says "Only for iPhone") and Android (Google Play). PromptQuorum found no separate desktop or web client. The US App Store lists English and Simplified Chinese; the README\'s source tree lists more interface languages, including German, Japanes
+- Official homepage with the feature list and FAQ, read on 23 December 2026.
+- Source-code repository: README, license, star count, release history, and commit history, read on 23 December 2026.
+- Website privacy policy, last updated April 29, 2026: on-device Markdown/SQLite storage, bring-your-own-provider flow, backup options, and website analytics.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- Repository privacy policy, last updated 2026-03-18: data sent to providers, permissions, on-device processing, and analytics statement.
+- https://memexlab.ai/terms
+- Terms last updated April 29, 2026: GPL-3.0 for the code and an as-is provision.
+- Names product initiator Haibo Wu and credits "a small team and open-source contributors."
+- https://memexlab.ai/contact
+- Support channels: GitHub issues and Discord.
+- https://memexlab.ai/changelog
+- Release notes including on-device speech recognition.
+- https://apps.apple.com/us/app/memexai/id6760325170
+- Memex on the US App Store
+- US storefront listing: version 1.0.41, seller, price, rating, version history, and privacy label.
+- Google Play listing: update date, download count, developer, and data safety section.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- Third-party write-up dated 18 July 2026 listing trade-offs and a comparison with Obsidian.
+- [Logseq Review](/power-local-llm/logseq-review) — an open-source outliner with local-first notes.
+- Menschen, die auf ihrem Smartphone ein persönliches Journal mit KI-organisierten Einträgen führen möchten und wissen wollen, wohin die Daten gehen
+- Memex Rezension: Quelloffenes KI-Journal für iPhone und Android
+- Memex Rezension: quelloffenes KI-Journal für iPhone
+- Memex ([memexlab.ai](https://memexlab.ai), Quellcode unter [github.com/memex-lab/memex](https://github.com/memex-lab/memex)) ist eine kostenlose, quelloffene Journal-App für iPhone und Android. Laut [README](https://github.com/memex-lab/memex), gelesen am 23. Dezember 2026, erfassen Sie Text, Fotos 
+- Was ist Memex? Kostenlose, quelloffene KI-Journal-App für iPhone und Android. Die Rezension gibt wieder, was README, Datenschutz und Stores sagen.
+- **Laut [README](https://github.com/memex-lab/memex), gelesen am 23. Dezember 2026, ist Memex eine kostenlose, quelloffene (GPL-3.0) Journal-App für iPhone und Android, die Text-, Foto- und Sprachnotizen mit selbst angebundenen KI-Modellen zu Timeline-Karten ordnet.** PromptQuorum hat sie nicht getes
+- Was ist Memex und was kostet es?
+- Memex ist eine quelloffene KI-Journal-App für iPhone und Android. Der [US-App-Store-Eintrag](https://apps.apple.com/us/app/memexai/id6760325170) zeigt den Preis „Free“ (kostenlos), gelesen am 23. Dezember 2026. KI-Funktionen brauchen einen Modellanbieter, den Sie anbinden; die README nennt zusätzlic
+- Quelloffen unter GPL-3.0 laut [LICENSE-Datei](https://github.com/memex-lab/memex/blob/main/LICENSE); laut Projekt ist für das Kernprodukt kein Memex-Konto nötig
+- Verfügbar im App Store (globaler und China-Eintrag) und bei Google Play
+- Laut Datenschutzerklärung werden Journaldaten auf dem Gerät als Markdown-Dateien und lokale SQLite-Datenbank gespeichert
+- Eigener Anbieter (OpenAI, Anthropic, Google Gemini, Ollama u. a.); Inhalte für die KI-Analyse gehen an diesen Anbieter
+- Letztes Upstream-Update: jüngster Commit im Hauptzweig vom 18. Dezember 2026, daher keine Veraltet-Warnung
+- GitHub-Repository zeigt ${st.de('memex')} Sterne, gelesen am 23. Dezember 2026
+- Was Ihr Smartphone verlässt
+- Memex ist eine kostenlose, quelloffene KI-Journal-App für iPhone und Android, die laut README Text-, Foto- und Sprachnotizen mit einem selbst angebundenen KI-Anbieter zu Timeline-Karten ordnet.
+- Statt einer reinen Notiz-App nutzt Memex KI-Agenten, die alles, was Sie tippen, fotografieren oder sprechen, in strukturierte Journal-Karten verwandeln. Laut Projekt bleiben die Einträge als Markdown-Dateien und lokale Datenbank auf Ihrem Smartphone, und Sie hinterlegen einen API-Schlüssel oder eine
+- Kostenlos und quelloffen unter der [GPL-3.0-Lizenz](https://github.com/memex-lab/memex/blob/main/LICENSE); der [US-App-Store-Eintrag](https://apps.apple.com/us/app/memexai/id6760325170) zeigt den Preis „Free“ (kostenlos), gelesen am 23. Dezember 2026
+- KI-Funktionen brauchen einen Modellanbieter, den Sie anbinden. Die README nennt einen optionalen, kontobasierten Dienst „Memex AI“, und der Versionsverlauf im App Store führt einen „Memex Model Service (pay-as-you-go)“ (verbrauchsabhängig abgerechneter Modelldienst); einen Preis dafür fand PromptQuo
+- Erfasst Text, Fotos und Sprache; KI-Agenten ordnen Erfassungen zu Timeline-Karten und zeigen laut README Muster als Diagramme, Zeitleisten und erzählerische Zusammenfassungen
+- Laut [Datenschutzerklärung](https://memexlab.ai/privacy-policy) liegen Journaldaten auf dem Gerät als Markdown-Dateien und lokale SQLite-Datenbank, und Prompts gehen direkt von Ihrem Gerät an den angebundenen Anbieter
+- Verfügbar im [App Store](https://apps.apple.com/app/memexai/id6760325170) (globaler und separater [China-App-Store](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)-Eintrag) und bei [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- Letztes Upstream-Update: Der jüngste Commit im Hauptzweig des [GitHub-Repositorys](https://github.com/memex-lab/memex/commits/main) stammt vom 18. Dezember 2026; das neueste getaggte Release ist v1.0.37 (11. Juli 2026), der App Store zeigt Version 1.0.41 (6. November 2026), jeweils gelesen am 23. De
+- Initiiert von Haibo Wu, mit „einem kleinen Team und Open-Source-Mitwirkenden“ laut [About-Seite](https://memexlab.ai/about); die Projektseiten nennen kein Unternehmen, die Store-Einträge nennen WeShop.com Limited als Anbieter
+- Das GitHub-Repository zeigt ${st.de('memex')} Sterne, gelesen am 23. Dezember 2026
+- **Memex ist eine mobile Journal-App, die KI nutzt, um das Erfasste zu ordnen, statt Sie alles von Hand schreiben und verschlagworten zu lassen.** Die [eigene GitHub-Beschreibung](https://github.com/memex-lab/memex) nennt sie ein quelloffenes, lokal-first arbeitendes KI-Journal für iOS und Android, b
+- Kernfunktion: ein Journal, das Text, Fotos und Sprache erfasst, dann mit KI-Agenten zu strukturierten Timeline-Karten ordnet und Muster darüber hinweg zeigt, laut README
+- Datenspeicherung: Einträge liegen laut [Datenschutzerklärung](https://memexlab.ai/privacy-policy) auf dem Gerät als Markdown-Dateien plus lokale SQLite-Datenbank
+- Zugang zu KI-Modellen: eigener Anbieter. Die README nennt Google Gemini, OpenAI, Anthropic Claude, AWS Bedrock, Kimi, Qwen, Doubao, Zhipu GLM, DeepSeek, MiniMax, Xiaomi MIMO, OpenRouter und [Ollama](https://ollama.com) sowie den optionalen Memex-AI-Dienst; memexlab.ai nennt an verschiedenen Stellen 
+- Lizenz: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), Quellcode unter [github.com/memex-lab/memex](https://github.com/memex-lab/memex)
+- Macher: initiiert von Haibo Wu; die [About-Seite](https://memexlab.ai/about) beschreibt Haibo Wu als weiterhin einen der Kernmitwirkenden mit Schwerpunkt auf Produktrichtung, KI-Workflows und den Gedanken hinter lokal-first persönlichem Gedächtnis, neben einem kleinen Team und Open-Source-Mitwirkend
+- Projektaktivität: Der jüngste Commit im Hauptzweig stammt vom 18. Dezember 2026 (gelesen am 23. Dezember 2026 in der [Commit-Historie](https://github.com/memex-lab/memex/commits/main)); das Repository wurde im März 2026 angelegt
+- Die Seiten des Projekts (Datenschutzerklärung, Nutzungsbedingungen, About und Kontakt, gelesen am 23. Dezember 2026) nennen weder Unternehmen noch Geschäftsadresse noch Land. Der [App-Store-Eintrag](https://apps.apple.com/us/app/memexai/id6760325170) nennt als Anbieter WESHOP.COM LIMITED und in der 
+- Der Funktionsumfang von Memex dreht sich um Erfassung, KI-gestützte Ordnung und das Halten der Daten auf Ihrem eigenen Gerät. Die Liste folgt der [GitHub-README](https://github.com/memex-lab/memex), der [Startseite](https://memexlab.ai) und dem [Changelog](https://memexlab.ai/changelog), gelesen am 
+- **Erfassung in mehreren Formaten** — Einträge als Text, Fotos oder Sprachaufnahmen; die Startseite erwähnt lokale Texterkennung (OCR) und Bildklassifizierung für Fotos
+- **Spracherkennung auf dem Gerät** — laut Changelog nutzt die Spracheingabe standardmäßig ein Modell auf dem Gerät, mit Option auf Cloud-Modelle; beim ersten Einsatz ist ein einmaliger Modell-Download von rund 230 MB nötig, und der Changelog nennt Chinesisch, Englisch, Japanisch, Koreanisch und Kanto
+- **Multi-Agenten-Ordnung** — laut README koordiniert ein Gesprächsagent spezialisierte Skills und Unteragenten, die rohe Erfassungen zu typisierten Timeline-Karten statt einer flachen Notizliste machen
+- **Muster-Insights und P.A.R.A.-Ablage** — laut README erzeugt die App Diagramme, Zeitleisten und Zusammenfassungen über mehrere Einträge und legt Wissen in Projects, Areas, Resources und Archives ab
+- **KI-Begleiter-Figuren** — laut README lassen sich Figuren mit eigener Persönlichkeit anlegen, die neue Karten kommentieren und mit Ihnen chatten; Figurenkarten im SillyTavern-Format lassen sich importieren
+- **Eigene Agenten** — laut README definieren Sie eigene Agenten mit Ereignis-Auslösern, eigenen Prompts, einem Modell pro Agent und Skills, die JavaScript samt HTTP-Anfragen ausführen können
+- **Speicherung, Export und App-Sperre** — Einträge, Karten und abgeleitetes Wissen liegen lokal; die README beschreibt den Export mit einem Klick als Markdown-Dateien und eine biometrische App-Sperre
+- **Eigener Anbieter** — OpenAI, Anthropic, Google Gemini, Ollama oder einen anderen gelisteten Anbieter mit eigenem Schlüssel anbinden; Prompts gehen laut Datenschutzerklärung direkt von Ihrem Gerät an diesen Anbieter, nach dessen eigenen Bedingungen
+- **Optionales Backup und Sync** — Sicherung in iCloud Drive, einen eigenen Ordner oder den App-Speicher, laut [Datenschutzerklärung](https://memexlab.ai/privacy-policy)
+- **Community-Support** — ein [Discord-Server](https://discord.gg/TJGpXwn85F) und der GitHub-Issue-Tracker
+- Die README-Tabelle führt Ollama als „OpenAI-compatible (local)“ mit dem Hinweis, Modelle lokal auf dem Gerät auszuführen, und die FAQ der Startseite sagt, Memex unterstütze Ollama für den vollständigen Offline-Betrieb (sinngemäß). PromptQuorum hat keine Ollama-Einrichtung getestet; laut README trage
+- **Memex wird über den App Store und Google Play vertrieben, eine normale Store-Installation ohne Terminal-Schritt.** Die Links stammen von [memexlab.ai](https://memexlab.ai) und der [README](https://github.com/memex-lab/memex), gelesen am 23. Dezember 2026.
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- Versions- und Update-Daten, jeweils gelesen am 23. Dezember 2026: Der [US-App-Store-Eintrag](https://apps.apple.com/us/app/memexai/id6760325170) zeigt Version 1.0.41 (6. November 2026), Anbieter WESHOP.COM LIMITED, iOS 15.5 oder neuer, Englisch und vereinfachtes Chinesisch als Store-Sprachen und ein
+- **Der App Store führt Memex als kostenlos, und memexlab.ai hat keine Preisseite.** Unter den am 23. Dezember 2026 gelesenen Seiten (Startseite, Datenschutzerklärung, Nutzungsbedingungen, About, Kontakt und Changelog) nennt keine ein Abonnement, einen Einmalpreis oder eine bezahlte Stufe. KI-Nutzung 
+- Lizenz: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), eine Copyleft-Open-Source-Lizenz, deren Bedingungen gelten, wenn Sie die Software oder eine veränderte Version weitergeben; die [Nutzungsbedingungen](https://memexlab.ai/terms) (zuletzt aktualisiert am 29. April 2026) sagen, da
+- Memex AI: Die README führt „Memex AI“ als optionalen, kontobasierten Modellzugang mit weiterhin lokalen Journaldaten, und der Versionsverlauf im App Store führt einen „Memex Model Service (pay-as-you-go)“ (verbrauchsabhängig abgerechneter Modelldienst) unter Version 1.0.32 (2. Juni 2026) sowie Hinwe
+- Die [Datenschutzerklärung](https://memexlab.ai/privacy-policy) der Website (zuletzt aktualisiert am 29. April 2026) sagt, App-Daten lägen auf dem Gerät als Markdown und SQLite, für das Kernprodukt sei kein Memex-Konto nötig, und Prompts an einen angebundenen Anbieter gingen direkt von Ihrem Gerät an
+- Die [Nutzungsbedingungen](https://memexlab.ai/terms) stellen Website-Inhalte und Open-Source-Materialien „wie besehen“ ohne Gewährleistung bereit
+- Die Projektseiten nennen weder Unternehmen noch Geschäftsadresse, Land oder Datenschutzbehörde; die Datenschutzerklärung verweist bei Fragen auf die Kontaktseite und das GitHub-Repository
+- Die Website memexlab.ai nutzt laut ihrer Datenschutzerklärung Google Analytics; die [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) im Repository sagt, die App enthalte keine Analyse-, Tracking- oder Werbe-SDKs
+- Hängt eine rechtliche, Compliance- oder Datenresidenz-Anforderung davon ab, wo die Organisation hinter Memex registriert ist, konnte PromptQuorum das aus den Projektseiten nicht ermitteln. Die Store-Einträge nennen WeShop.com Limited, und die Projektseiten sagen nichts zu dieser Beziehung; fragen Si
+- Was Ihr Smartphone verlässt
+- **Memex speichert Journaldaten auf dem Gerät, aber mehrere Funktionen nutzen das Netz.** Dieser Abschnitt gibt wieder, was die eigenen Dokumente des Projekts sagen, jeweils gelesen am 23. Dezember 2026; PromptQuorum hat den Netzwerkverkehr nicht untersucht.
+- KI-Anbieter: Die [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) im Repository (zuletzt aktualisiert am 18.03.2026) sagt, dass eingegebener Text (Einträge und Sprachtranskriptionen), Foto-Metadaten und per OCR auf dem Gerät erkannter Text, Gesundheits- und Fitness
+- Memex-AI-Dienst: Die README sagt, dieser optionale Dienst leite nur Modellanfragen weiter und speichere das Journal nicht. Die Repository-Richtlinie oben sagt, Daten würden nicht über einen Zwischenserver weitergeleitet, und sie ist älter als die App-Store-Hinweise (2. Juni 2026), die den verbrauchs
+- Sprache: Laut Changelog ist die Spracherkennung auf dem Gerät der Standard, mit Option auf Cloud-Modelle
+- Standortkontext: Laut README hängt eine optionale Einstellung Ihre aktuelle Stadt und Ihr Viertel an Agentengespräche an, per Geräte-GPS und einem Reverse-Geocoding-Anbieter Ihrer Wahl (OpenStreetMap/Nominatim oder Amap)
+- Modell-Downloads: Das Sprachmodell auf dem Gerät ist ein einmaliger Download von rund 230 MB, laut Changelog
+- Store-Angaben: Das Datenschutzlabel im App Store sagt, der Entwickler erhebe keine Daten über die App, und der Google-Play-Bereich zur Datensicherheit zeigt keine erhobenen und keine weitergegebenen Daten; beides sind Angaben des Entwicklers, nicht von PromptQuorum gemessen
+- README und Startseite formulieren breit, Daten verließen das Gerät nie bzw. nichts werde auf einen Server hochgeladen, und dieselben Dokumente sagen, Prompts gingen an den gewählten Anbieter. PromptQuorum liest die breite Formulierung zusammen mit dem Anbieterfluss oben und gibt sie als eigene Aussa
+- Ob Memex passt, hängt davon ab, ob Sie ein KI-organisiertes Journal möchten, das Einträge auf Ihrem Gerät behält, und ob Sie bereit sind, Ihren eigenen KI-Anbieter anzubinden.
+- Sie eine Journal-App möchten, die Text, Fotos und Sprache erfasst und automatisch zu strukturierten Karten ordnet, statt einer flachen Notizliste
+- Sie Ihre Journaldaten als Markdown und SQLite auf dem eigenen Smartphone statt auf dem Server eines Anbieters haben möchten und akzeptieren, dass Inhalte für die KI-Analyse an den gewählten Anbieter gehen
+- Sie bereits einen API-Schlüssel für OpenAI, Anthropic, Google Gemini oder einen ähnlichen Anbieter haben oder einrichten möchten, oder einen Modellserver wie Ollama, den Ihr Smartphone erreicht
+- Sie einen Anbieter mit genanntem Unternehmen, Geschäftsadresse oder Support-Vertrag auf den eigenen Seiten brauchen: Die Projektseiten nennen keinen, und die Store-Einträge nennen WeShop.com Limited, ohne dessen Rolle zu erklären
+- Sie kein Konto und keinen Schlüssel bei einem KI-Anbieter verwalten möchten: Die App setzt auf einen von Ihnen angebundenen Anbieter, und der optionale Memex-AI-Dienst ist kontobasiert; PromptQuorum fand dafür keinen Preis
+- Sie KI-Ordnung ohne Einrichtung auf eigener Hardware möchten: Das erfordert die eigene Konfiguration eines lokalen Modellservers wie Ollama, den PromptQuorum nicht getestet hat
+- Sie einen Desktop- oder Web-Client möchten: PromptQuorum fand keinen, und die README nennt nur iOS und Android
+- Sie schriftliche Zusagen zum Netzwerkverhalten brauchen: Auch die optionalen Funktionen Standort, Memex AI und Modell-Download nutzen das Netz, wie oben beschrieben
+- Memex ist eine von mehreren Notiz- und Journal-Apps, die lokal-first-Speicherung mit optionalen KI-Funktionen verbinden. So ordnet sie sich neben anderen Optionen ein; den vollständigen Katalog finden Sie im [lokalen KI-Verzeichnis](/de/directory).
+- **[Hillnote](https://hillnote.com)** — ein Markdown-Notiz-Workspace für Mac, Windows, iPhone und Android mit KI auf dem Gerät über Ollama und Apple Intelligence sowie optionalen Cloud-Modellen; breitere Plattformabdeckung als Memex, aber keine angegebene Open-Source-Lizenz. Siehe die [Hillnote-Rezen
+- **[Trilium Notes](https://triliumnotes.org)** — eine kostenlose, AGPL-3.0-lizenzierte, hierarchische Notiz-App und persönliche Wissensdatenbank für den Desktop oder einen eigenen Server, mit optionalem KI-Chat über Ollama, LM Studio oder Cloud-Anbieter; Desktop-first statt Mobile-first wie Memex. Si
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — ein kostenloses, MIT-lizenziertes Research-Notizbuch für Mac und Windows, das Fragen zu Ihren eigenen Dokumenten mit Quellenangaben beantwortet, über Ollama oder einen anderen konfigurierten Anbieter; ein Dokumenten-Q&A-Tool statt einer Jour
+- **[Logseq](https://logseq.com)** — ein quelloffener Outliner zum Selbstschreiben von Notizen, im Gegensatz zu Memex, wo KI-Agenten Ihre Erfassungen ablegen; Plattformen, Lizenz und Sync-Optionen stehen in der [Logseq-Rezension](/de/power-local-llm/logseq-review).
+- **[AI Indigos Memex-Artikel](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — ein Drittartikel vom 18. Juli 2026, gelesen am 23. Dezember 2026. Er nennt als Nachteile, dass Sie einen eigenen Modellanbieter samt Abrechnung brauchen, dass die App nur mobil läuft, dass Backups bei Ihnen 
+- Dies ist keine erschöpfende Liste KI-gestützter Notiz- und Journal-Apps; den vollständigen, regelmäßig aktualisierten Katalog einschließlich des Verzeichniseintrags zu Memex finden Sie im [lokalen KI-Verzeichnis](/de/directory).
+- Laut [README](https://github.com/memex-lab/memex), gelesen am 23. Dezember 2026, ist Memex ([memexlab.ai](https://memexlab.ai)) eine kostenlose, quelloffene KI-Journal-App für iPhone und Android, die erfasste Texte, Fotos und Sprachnotizen mit KI-Agenten und einem selbst angebundenen Modellanbieter 
+- Ist Memex dasselbe wie memex.ai?
+- Nein, laut der [FAQ der Startseite](https://memexlab.ai): Die Journal-App auf memexlab.ai unterscheide sich von memex.ai, Spec-getriebenen Coding-Tools, Krypto-Token-Projekten und anderen Produkten mit demselben Namen. Prüfen Sie vor der Installation Domain und GitHub-Repository (memex-lab/memex).
+- Der [US-App-Store-Eintrag](https://apps.apple.com/us/app/memexai/id6760325170) zeigt den Preis „Free“ (kostenlos), gelesen am 23. Dezember 2026, und memexlab.ai hat keine Preisseite. KI-Funktionen kosten nur über den angebundenen Anbieter, den dieser abrechnet; Ollama ist Software, die Sie auf eigen
+- Hat Memex einen kostenpflichtigen KI-Dienst?
+- Die README nennt einen optionalen Dienst „Memex AI“ mit kontobasiertem Modellzugang, und der Versionsverlauf im App Store führt einen „Memex Model Service (pay-as-you-go)“ unter Version 1.0.32 (2. Juni 2026). PromptQuorum fand auf memexlab.ai keine Preisliste dafür und hat den Dienst nicht getestet.
+- Laut [Datenschutzerklärung](https://memexlab.ai/privacy-policy) liegen Einträge und Karten auf dem Gerät als Markdown-Dateien und lokale SQLite-Datenbank, und für das Kernprodukt ist kein Memex-Konto nötig. Inhalte für die KI-Analyse gehen an den angebundenen Anbieter, ein getrennter Datenfluss; sie
+- Welche Daten sendet Memex an den KI-Anbieter?
+- Laut der [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) im Repository (zuletzt aktualisiert am 18.03.2026) können eingegebener Text (Einträge und Sprachtranskriptionen), Foto-Metadaten und OCR-Text, Gesundheits- und Fitnesszusammenfassungen (wenn Sie diese Funkti
+- Die FAQ der Startseite sagt, Memex unterstütze Ollama für den vollständigen Offline-Betrieb, und die README führt Ollama als lokalen Anbieter. PromptQuorum hat das nicht getestet. Cloud-Anbieter erhalten die Inhalte, die Memex zur KI-Analyse sendet, und die optionalen Funktionen Standort, Memex AI u
+- Die Projektseiten nennen kein Unternehmen. Die [About-Seite](https://memexlab.ai/about) sagt, Haibo Wu habe das Produkt initiiert und sei weiterhin einer der Kernmitwirkenden, neben einem kleinen Team und Open-Source-Mitwirkenden. Der App Store nennt als Anbieter WESHOP.COM LIMITED, und Google Play 
+- GPL-3.0, laut der [LICENSE-Datei](https://github.com/memex-lab/memex/blob/main/LICENSE) im GitHub-Repository. Die Lizenz stellt Bedingungen für die Weitergabe der Software oder veränderter Versionen. Das ist keine Rechtsberatung.
+- Welche Plattformen und Sprachen unterstützt Memex?
+- iPhone (globaler und China-App-Store-Eintrag; die US-Seite sagt „Only for iPhone“, also nur für iPhone) und Android (Google Play). PromptQuorum fand keinen eigenen Desktop- oder Web-Client. Der US-App-Store nennt Englisch und vereinfachtes Chinesisch; der Quellbaum in der README führt weitere Oberfl
+- Offizielle Startseite mit Funktionsliste und FAQ, gelesen am 23. Dezember 2026.
+- Quellcode-Repository: README, Lizenz, Sternezahl, Release-Historie und Commit-Historie, gelesen am 23. Dezember 2026.
+- Datenschutzerklärung der Website, zuletzt aktualisiert am 29. April 2026: Speicherung auf dem Gerät als Markdown/SQLite, Anbieterfluss mit eigenem Schlüssel, Backup-Optionen und Website-Analyse.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- Datenschutzerklärung im Repository, zuletzt aktualisiert am 18.03.2026: an Anbieter gesendete Daten, Berechtigungen, Verarbeitung auf dem Gerät und Aussage zu Analyse-Tools.
+- https://memexlab.ai/terms
+- Memex-Nutzungsbedingungen
+- Bedingungen, zuletzt aktualisiert am 29. April 2026: GPL-3.0 für den Code und eine Klausel „wie besehen“.
+- Nennt Produktinitiator Haibo Wu und beschreibt Memex als von einem kleinen Team und Open-Source-Mitwirkenden entwickelt.
+- https://memexlab.ai/contact
+- Support-Kanäle: GitHub Issues und Discord.
+- https://memexlab.ai/changelog
+- Versionshinweise, darunter Spracherkennung auf dem Gerät.
+- https://apps.apple.com/us/app/memexai/id6760325170
+- Eintrag im US-Storefront: Version 1.0.41, Anbieter, Preis, Bewertung, Versionsverlauf und Datenschutzlabel.
+- Google-Play-Eintrag: Update-Datum, Download-Zahl, Entwickler und Bereich zur Datensicherheit.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- Drittartikel vom 18. Juli 2026 mit Nachteilen und einem Vergleich mit Obsidian.
+- [Lokales KI-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich des Verzeichniseintrags zu Memex neben den oben behandelten Notiz- und Journal-Apps.
+- [Hillnote-Rezension](/de/power-local-llm/hillnote-review) — ein Markdown-Notiz-Workspace für mehr Plattformen, mit KI auf dem Gerät über Ollama und Apple Intelligence.
+- [Trilium-Notes-Rezension](/de/power-local-llm/trilium-notes-review) — eine kostenlose, AGPL-3.0-lizenzierte hierarchische Wissensdatenbank für den Desktop oder einen eigenen Server.
+- [AI-Notebook-Rezension](/de/power-local-llm/ai-notebook-review) — ein kostenloses, MIT-lizenziertes Dokumenten-Q&A-Notizbuch für Mac und Windows.
+- [Logseq-Rezension](/de/power-local-llm/logseq-review) — ein quelloffener Outliner mit lokal-first Notizen.
+- Personas que quieren llevar un diario personal en el móvil, con entradas organizadas por IA, y saber adónde van sus datos
+- Memex: reseña de este diario de IA de código abierto para iPhone y Android
+- Reseña de Memex: diario IA de código abierto, iPhone
+- Memex ([memexlab.ai](https://memexlab.ai), código fuente en [github.com/memex-lab/memex](https://github.com/memex-lab/memex)) es una app de diario gratuita y de código abierto para iPhone y Android. Según su [README](https://github.com/memex-lab/memex), leído el 23 de diciembre de 2026, capturas tex
+- ¿Qué es Memex? Diario de IA gratuito y de código abierto para iPhone y Android. La reseña recoge lo que dicen su README y sus fichas de tienda.
+- app de diario con IA de código abierto
+- **Según su [README](https://github.com/memex-lab/memex), leído el 23 de diciembre de 2026, Memex es un diario gratuito de código abierto (GPL-3.0) para iPhone y Android que organiza texto, fotos y voz en tarjetas cronológicas con modelos de IA que conectas tú.** PromptQuorum no la probó.
+- Memex es una app de diario con IA de código abierto para iPhone y Android. Su [ficha en la App Store de EE. UU.](https://apps.apple.com/us/app/memexai/id6760325170) muestra el precio «Free» (gratis), leído el 23 de diciembre de 2026. Las funciones de IA necesitan un proveedor de modelos que conectes
+- Código abierto bajo GPL-3.0 según el [archivo LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE); según el proyecto, el producto básico no exige cuenta de Memex
+- Disponible en la App Store (fichas global y de China) y en Google Play
+- Según su política de privacidad, los datos del diario se guardan en el dispositivo como archivos Markdown y una base SQLite local
+- Tu propio proveedor (OpenAI, Anthropic, Google Gemini, Ollama y otros); el contenido enviado para el análisis con IA va a ese proveedor
+- Última actualización del proyecto: último commit de la rama principal con fecha 18 de diciembre de 2026, por lo que no hay aviso de abandono
+- El repositorio de GitHub muestra ${st.es('memex')} estrellas, leído el 23 de diciembre de 2026
+- Conseguir Memex para iPhone y Android
+- Memex: precio, licencia y privacidad
+- Memex es una app de diario con IA gratuita y de código abierto para iPhone y Android que, según su README, organiza capturas de texto, foto y voz en tarjetas de línea de tiempo con un proveedor de IA que conectas tú.
+- En vez de una simple app de notas, Memex usa agentes de IA que convierten lo que escribes, fotografías o dices en tarjetas de diario estructuradas. Según el proyecto, las entradas se quedan en tu móvil como archivos Markdown y una base de datos local, y tú indicas una clave de API o la dirección de 
+- Gratis y de código abierto bajo la [licencia GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE); la [ficha de la App Store de EE. UU.](https://apps.apple.com/us/app/memexai/id6760325170) muestra el precio «Free» (gratis), leído el 23 de diciembre de 2026
+- Las funciones de IA necesitan un proveedor de modelos que conectes tú. El README menciona un servicio opcional «Memex AI» vinculado a una cuenta, y el historial de versiones de la App Store cita un «Memex Model Service (pay-as-you-go)» (servicio de modelos de pago por uso); PromptQuorum no encontró 
+- Captura texto, fotos y voz; los agentes de IA organizan las capturas en tarjetas de línea de tiempo y, según el README, muestran patrones como gráficos, líneas de tiempo y resúmenes narrativos
+- Según la [política de privacidad](https://memexlab.ai/privacy-policy), los datos del diario se guardan en el dispositivo como archivos Markdown y una base SQLite local, y los prompts van directamente de tu dispositivo al proveedor conectado
+- Disponible en la [App Store](https://apps.apple.com/app/memexai/id6760325170) (ficha global y una ficha aparte de la [App Store de China](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)) y en [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- Última actualización del proyecto: el último commit de la rama principal del [repositorio de GitHub](https://github.com/memex-lab/memex/commits/main) tiene fecha 18 de diciembre de 2026; la última versión etiquetada es v1.0.37 (11 de julio de 2026) y la App Store muestra la versión 1.0.41 (6 de novi
+- Iniciado por Haibo Wu, con «un pequeño equipo y colaboradores de código abierto» según la [página Acerca de](https://memexlab.ai/about); las páginas del proyecto no nombran ninguna empresa, mientras que las fichas de tienda citan a WeShop.com Limited como vendedor
+- El repositorio de GitHub muestra ${st.es('memex')} estrellas, leído el 23 de diciembre de 2026
+- **Memex es una app móvil de diario que usa IA para organizar lo que capturas, en lugar de dejar que lo escribas y etiquetes todo a mano.** Su propia [descripción en GitHub](https://github.com/memex-lab/memex) la presenta como un diario de IA de código abierto y local-first para iOS y Android, cuyos 
+- Función principal: un diario que captura texto, fotos y voz y usa agentes de IA para organizarlos en tarjetas de línea de tiempo estructuradas y mostrar patrones, según el README
+- Almacenamiento: las entradas se guardan en el dispositivo como archivos Markdown más una base SQLite local, según la [política de privacidad](https://memexlab.ai/privacy-policy)
+- Acceso a modelos de IA: tu propio proveedor. El README cita Google Gemini, OpenAI, Anthropic Claude, AWS Bedrock, Kimi, Qwen, Doubao, Zhipu GLM, DeepSeek, MiniMax, Xiaomi MIMO, OpenRouter y [Ollama](https://ollama.com), además del servicio opcional Memex AI; memexlab.ai indica «10+» y «12+» proveedo
+- Licencia: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), con código fuente en [github.com/memex-lab/memex](https://github.com/memex-lab/memex)
+- Creador: iniciado por Haibo Wu; la [página Acerca de](https://memexlab.ai/about) describe a Haibo Wu como uno de los principales colaboradores, centrado en la dirección del producto, los flujos de trabajo de IA y la reflexión sobre la memoria personal local-first, junto con un pequeño equipo y colab
+- Actividad del proyecto: el último commit de la rama principal tiene fecha 18 de diciembre de 2026 (leído el 23 de diciembre de 2026 en el [historial de commits](https://github.com/memex-lab/memex/commits/main)); el repositorio se creó en marzo de 2026
+- Las páginas del propio proyecto (política de privacidad, condiciones, Acerca de y contacto, leídas el 23 de diciembre de 2026) no nombran empresa, domicilio registrado ni país. La [ficha de la App Store](https://apps.apple.com/us/app/memexai/id6760325170) cita como vendedor a WESHOP.COM LIMITED y «©
+- Las funciones de Memex giran en torno a la captura, la organización con IA y mantener los datos en tu propio dispositivo. La lista sigue el [README de GitHub](https://github.com/memex-lab/memex), la [página de inicio](https://memexlab.ai) y el [registro de cambios](https://memexlab.ai/changelog), le
+- **Captura multiformato** — añade entradas como texto, fotos o grabaciones de voz; la página de inicio menciona OCR y etiquetado de imágenes en el dispositivo para las fotos
+- **Reconocimiento de voz en el dispositivo** — según el registro de cambios, la entrada de voz usa por defecto un modelo en el dispositivo, con opción de modelos en la nube; el primer uso exige una descarga única de modelo de unos 230 MB, y el registro menciona chino, inglés, japonés, coreano y canto
+- **Organización multiagente** — según el README, un agente conversacional coordina habilidades especializadas y subagentes que convierten las capturas en bruto en tarjetas de línea de tiempo tipadas en vez de una lista plana de notas
+- **Patrones y archivo P.A.R.A.** — según el README, la app genera gráficos, líneas de tiempo y resúmenes sobre varias entradas y archiva el conocimiento en Projects, Areas, Resources y Archives
+- **Personajes de compañía con IA** — según el README, puedes crear personajes con personalidad propia que comentan las tarjetas nuevas y conversan contigo; se pueden importar tarjetas de personaje en formato SillyTavern
+- **Agentes personalizados** — según el README, defines tus propios agentes con disparadores por eventos, prompts propios, un modelo por agente y habilidades que pueden ejecutar JavaScript, incluidas solicitudes HTTP
+- **Almacenamiento, exportación y bloqueo** — entradas, tarjetas y conocimiento derivado se guardan en local; el README describe la exportación con un clic como archivos Markdown y un bloqueo biométrico de la app
+- **Tu propio proveedor** — conecta OpenAI, Anthropic, Google Gemini, Ollama u otro proveedor listado con tu propia clave; según la política de privacidad, los prompts van directamente de tu dispositivo a ese proveedor, bajo sus propias condiciones
+- **Copia de seguridad y sincronización opcionales** — copia a iCloud Drive, una carpeta personalizada o el almacenamiento de la app, según la [política de privacidad](https://memexlab.ai/privacy-policy)
+- **Soporte de la comunidad** — un [servidor de Discord](https://discord.gg/TJGpXwn85F) y el gestor de incidencias de GitHub
+- La tabla del README clasifica Ollama como «OpenAI-compatible (local)» con la indicación de ejecutar modelos en local en el dispositivo, y la FAQ de la página de inicio dice que Memex admite Ollama para uso totalmente sin conexión (traducción libre). PromptQuorum no probó una configuración con Ollama
+- Conseguir Memex para iPhone y Android
+- **Memex se distribuye a través de la App Store y Google Play, una instalación normal de tienda sin pasos de terminal.** Los enlaces de abajo proceden de [memexlab.ai](https://memexlab.ai) y del [README](https://github.com/memex-lab/memex), leídos el 23 de diciembre de 2026.
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- Versiones y fechas de actualización, todas leídas el 23 de diciembre de 2026: la [ficha de la App Store de EE. UU.](https://apps.apple.com/us/app/memexai/id6760325170) muestra la versión 1.0.41 (6 de noviembre de 2026), el vendedor WESHOP.COM LIMITED, iOS 15.5 o posterior, inglés y chino simplificad
+- Memex: precio, licencia y privacidad
+- **La App Store lista Memex como gratuito, y memexlab.ai no tiene página de precios.** Entre las páginas leídas el 23 de diciembre de 2026 (inicio, política de privacidad, condiciones, Acerca de, contacto y registro de cambios), ninguna menciona suscripción, precio único ni nivel de pago. El uso de I
+- Licencia: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), una licencia de código abierto con copyleft cuyas condiciones se aplican si distribuyes el software o una versión modificada; las [condiciones de servicio](https://memexlab.ai/terms) (última actualización 29 de abril de 2026)
+- Memex AI: el README presenta «Memex AI» como acceso opcional a modelos, vinculado a una cuenta, con los datos del diario que siguen siendo locales, y el historial de versiones de la App Store cita un «Memex Model Service (pay-as-you-go)» (pago por uso) en la versión 1.0.32 (2 de junio de 2026) e ins
+- La [política de privacidad](https://memexlab.ai/privacy-policy) del sitio (última actualización 29 de abril de 2026) dice que los datos de la app se guardan en el dispositivo como Markdown y SQLite, que el producto básico no exige cuenta de Memex y que los prompts enviados a un proveedor conectado v
+- Las [condiciones de servicio](https://memexlab.ai/terms) ofrecen el contenido del sitio y los materiales de código abierto «tal cual», sin garantía
+- Las páginas del proyecto no nombran empresa, domicilio registrado, país ni autoridad de protección de datos; la política de privacidad remite a la página de contacto y al repositorio de GitHub para consultas
+- El sitio memexlab.ai usa Google Analytics según su política de privacidad; el archivo [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) del repositorio dice que la app no incluye SDK de analítica, seguimiento ni publicidad
+- Si un requisito legal, de cumplimiento o de residencia de datos depende de dónde esté registrada la organización detrás de Memex, PromptQuorum no pudo establecerlo con las páginas del proyecto. Las fichas de tienda citan a WeShop.com Limited, y las páginas del proyecto no dicen nada sobre esa relaci
+- **Memex guarda los datos del diario en el dispositivo, pero varias funciones usan la red.** Esta sección recoge lo que dicen los documentos del propio proyecto, cada uno leído el 23 de diciembre de 2026; PromptQuorum no inspeccionó el tráfico de red.
+- Proveedor de IA: el archivo [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) del repositorio (última actualización 18/03/2026) dice que el texto que introduces (entradas y transcripciones de voz), los metadatos de fotos y el texto extraído por OCR en el dispositivo
+- Servicio Memex AI: el README dice que este servicio opcional solo reenvía solicitudes de modelo y no guarda el diario. La política del repositorio dice que los datos no pasan por un servidor intermediario, y es anterior a las notas de la App Store (2 de junio de 2026) que introducen el servicio de p
+- Voz: según el registro de cambios, el reconocimiento de voz en el dispositivo es el valor por defecto, con opción de modelos en la nube
+- Contexto de ubicación: según el README, un ajuste opcional añade tu ciudad y barrio actuales a las conversaciones con los agentes, usando el GPS del dispositivo y un proveedor de geocodificación inversa que elijas (OpenStreetMap/Nominatim o Amap)
+- Descargas de modelos: el modelo de voz en el dispositivo es una descarga única de unos 230 MB, según el registro de cambios
+- Etiquetas de las tiendas: la etiqueta de privacidad de la App Store dice que el desarrollador no recopila datos de la app, y la sección de seguridad de los datos de Google Play no muestra datos recopilados ni compartidos; son declaraciones del desarrollador, no medidas por PromptQuorum
+- El README y la página de inicio usan fórmulas amplias (los datos nunca salen del dispositivo, nada se sube a un servidor), y los mismos documentos dicen que los prompts van al proveedor que elijas. PromptQuorum lee esas fórmulas amplias junto con el flujo hacia el proveedor descrito arriba, y las pr
+- Que Memex te encaje depende de si quieres un diario organizado por IA que mantenga las entradas en tu dispositivo y de si te resulta cómodo conectar tu propio proveedor de IA.
+- Quieres una app de diario que capture texto, fotos y voz y los organice automáticamente en tarjetas estructuradas, en vez de una lista plana de notas
+- Quieres tus datos de diario como Markdown y SQLite en tu propio móvil y no en el servidor de un proveedor, y aceptas que el contenido enviado para el análisis con IA va al proveedor que elijas
+- Ya tienes, o estás dispuesto a crear, una clave de API de OpenAI, Anthropic, Google Gemini u otro proveedor similar, o un servidor de modelos como Ollama al que tu móvil pueda llegar
+- Quieres que la propia aplicación sea de código abierto (GPL-3.0) e inspeccionable, y no un binario cerrado
+- Espera, o busca otra opción, si
+- Necesitas un proveedor con empresa nombrada, domicilio registrado o contrato de soporte en sus propias páginas: las del proyecto no nombran ninguno, y las fichas de tienda citan a WeShop.com Limited sin explicar su papel
+- No quieres gestionar una cuenta ni una clave con un proveedor de IA: la app depende de un proveedor que conectes tú, y el servicio Memex AI opcional está vinculado a una cuenta; PromptQuorum no encontró precio
+- Quieres organización con IA en tu propio hardware sin configuración: eso exige configurar tú mismo un servidor de modelos local como Ollama, que PromptQuorum no probó
+- Quieres un cliente de escritorio o web: PromptQuorum no encontró ninguno, y el README solo lista iOS y Android
+- Necesitas garantías por escrito sobre el comportamiento de red: las funciones opcionales de ubicación, Memex AI y descarga de modelos también usan la red, como se describe arriba
+- Memex es una de varias apps de notas y diario que combinan almacenamiento local-first con funciones de IA opcionales. Así se sitúa frente a otras opciones; consulta el [directorio de IA local](/es/directory) para el catálogo completo.
+- **[Hillnote](https://hillnote.com)** — un espacio de notas Markdown para Mac, Windows, iPhone y Android con IA en el dispositivo mediante Ollama y Apple Intelligence, más modelos en la nube opcionales; más plataformas que Memex, pero sin licencia de código abierto indicada. Consulta la [reseña de Hi
+- **[Trilium Notes](https://triliumnotes.org)** — una app gratuita, con licencia AGPL-3.0, de notas jerárquicas y base de conocimiento personal para escritorio o un servidor propio, con chat de IA opcional mediante Ollama, LM Studio o proveedores en la nube; orientada al escritorio y no al móvil como 
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — un cuaderno de investigación gratuito con licencia MIT para Mac y Windows que responde preguntas sobre tus propios documentos con citas, mediante Ollama u otro proveedor configurado; una herramienta de preguntas y respuestas sobre documentos
+- **[Logseq](https://logseq.com)** — un outliner de código abierto para escribir tú mismo las notas, a diferencia de Memex, donde los agentes de IA archivan tus capturas; plataformas, licencia y opciones de sincronización están en la [reseña de Logseq](/es/power-local-llm/logseq-review).
+- **[Artículo de AI Indigo sobre Memex](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — un artículo de terceros con fecha 18 de julio de 2026, leído el 23 de diciembre de 2026. Cita como inconvenientes que necesitas tu propio proveedor de modelos y su facturación, que la app es solo mó
+- Esta lista no es exhaustiva; consulta el [directorio de IA local](/es/directory) para el catálogo completo y actualizado con regularidad, incluida la ficha de Memex.
+- Según su [README](https://github.com/memex-lab/memex), leído el 23 de diciembre de 2026, Memex ([memexlab.ai](https://memexlab.ai)) es una app de diario con IA gratuita y de código abierto para iPhone y Android que organiza texto, fotos y notas de voz en tarjetas de línea de tiempo con agentes de IA
+- ¿Memex es lo mismo que memex.ai?
+- No, según la [FAQ de la página de inicio](https://memexlab.ai): la app de diario de memexlab.ai sería distinta de memex.ai, de herramientas de programación guiadas por especificaciones, de proyectos de tokens cripto y de otros productos con el mismo nombre. Comprueba el dominio y el repositorio de G
+- La [ficha de la App Store de EE. UU.](https://apps.apple.com/us/app/memexai/id6760325170) muestra el precio «Free» (gratis), leído el 23 de diciembre de 2026, y memexlab.ai no tiene página de precios. Las funciones de IA solo cuestan a través del proveedor que conectes, que las factura; Ollama es so
+- ¿Memex tiene un servicio de IA de pago?
+- El README menciona un servicio opcional «Memex AI» con acceso a modelos vinculado a una cuenta, y el historial de versiones de la App Store cita un «Memex Model Service (pay-as-you-go)» (pago por uso) en la versión 1.0.32 (2 de junio de 2026). PromptQuorum no encontró una lista de precios en memexla
+- Según la [política de privacidad](https://memexlab.ai/privacy-policy), las entradas y tarjetas se guardan en el dispositivo como archivos Markdown y una base SQLite local, y el producto básico no exige cuenta de Memex. El contenido enviado para el análisis con IA va al proveedor conectado, un flujo 
+- ¿Qué datos envía Memex al proveedor de IA?
+- Según el archivo [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) del repositorio (última actualización 18/03/2026), el texto que introduces (entradas y transcripciones de voz), los metadatos de fotos y el texto OCR, los resúmenes de salud y forma física si activas
+- ¿Puede Memex funcionar totalmente sin conexión?
+- La FAQ de la página de inicio dice que Memex admite Ollama para uso totalmente sin conexión, y el README lista Ollama como proveedor local. PromptQuorum no lo probó. Los proveedores en la nube reciben el contenido que Memex envía para el análisis con IA, y las funciones opcionales de ubicación, Meme
+- Las páginas del proyecto no nombran ninguna empresa. La [página Acerca de](https://memexlab.ai/about) dice que Haibo Wu inició el producto y sigue siendo uno de los principales colaboradores, junto con un pequeño equipo y colaboradores de código abierto. La App Store cita como vendedor a WESHOP.COM 
+- GPL-3.0, según el [archivo LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE) del repositorio de GitHub. La licencia fija condiciones para distribuir el software o versiones modificadas. Esto no es asesoramiento jurídico.
+- ¿Qué plataformas e idiomas admite Memex?
+- iPhone (fichas de la App Store global y de China; la página de EE. UU. dice «Only for iPhone», es decir, solo para iPhone) y Android (Google Play). PromptQuorum no encontró un cliente de escritorio ni web aparte. La App Store de EE. UU. lista inglés y chino simplificado; el árbol de código del READM
+- Página de inicio oficial con la lista de funciones y la FAQ, leída el 23 de diciembre de 2026.
+- Repositorio del código fuente: README, licencia, número de estrellas, historial de versiones y de commits, leídos el 23 de diciembre de 2026.
+- Texto de la licencia GPL-3.0 de la aplicación.
+- Política del sitio, última actualización 29 de abril de 2026: almacenamiento en el dispositivo como Markdown/SQLite, flujo hacia el proveedor que elijas, opciones de copia de seguridad y analítica del sitio.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- PRIVACY_POLICY.md de Memex
+- Política del repositorio, última actualización 18/03/2026: datos enviados a proveedores, permisos, procesamiento en el dispositivo y declaración sobre analítica.
+- https://memexlab.ai/terms
+- Condiciones de servicio de Memex
+- Condiciones, última actualización 29 de abril de 2026: GPL-3.0 para el código y una cláusula «tal cual».
+- Página Acerca de de Memex
+- Nombra al iniciador del producto, Haibo Wu, y describe Memex como desarrollado por un pequeño equipo y colaboradores de código abierto.
+- https://memexlab.ai/contact
+- Página de contacto de Memex
+- Canales de soporte: incidencias de GitHub y Discord.
+- https://memexlab.ai/changelog
+- Registro de cambios de Memex
+- Notas de versión, incluido el reconocimiento de voz en el dispositivo.
+- https://apps.apple.com/us/app/memexai/id6760325170
+- Memex en la App Store de EE. UU.
+- Ficha del storefront de EE. UU.: versión 1.0.41, vendedor, precio, valoración, historial de versiones y etiqueta de privacidad.
+- Ficha de Google Play: fecha de actualización, número de descargas, desarrollador y sección de seguridad de los datos.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- Artículo de terceros del 18 de julio de 2026 con inconvenientes y una comparación con Obsidian.
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la ficha de Memex junto a las otras apps de notas y diario tratadas arriba.
+- [Reseña de Hillnote](/es/power-local-llm/hillnote-review) — un espacio de notas Markdown con más plataformas, con IA en el dispositivo mediante Ollama y Apple Intelligence.
+- [Reseña de Trilium Notes](/es/power-local-llm/trilium-notes-review) — una base de conocimiento jerárquica gratuita con licencia AGPL-3.0 para escritorio o un servidor propio.
+- [Reseña de AI Notebook](/es/power-local-llm/ai-notebook-review) — un cuaderno gratuito con licencia MIT de preguntas y respuestas sobre documentos para Mac y Windows.
+- [Reseña de Logseq](/es/power-local-llm/logseq-review) — un outliner de código abierto con notas locales.
+- Personnes qui souhaitent tenir un journal personnel sur leur téléphone, avec des entrées organisées par l\'IA, et savoir où vont leurs données
+- Memex : avis sur ce journal IA open source pour iPhone et Android
+- Avis sur Memex : journal IA open source pour iPhone
+- Memex ([memexlab.ai](https://memexlab.ai), code source sur [github.com/memex-lab/memex](https://github.com/memex-lab/memex)) est une application de journal gratuite et open source pour iPhone et Android. Selon son [README](https://github.com/memex-lab/memex), lu le 23 décembre 2026, vous saisissez d
+- Qu\'est-ce que Memex ? Journal IA open source et gratuit pour iPhone et Android. L\'avis reprend ce que disent son README et ses pages de store.
+- application de journal local-first
+- **Selon son [README](https://github.com/memex-lab/memex), lu le 23 décembre 2026, Memex est une application de journal gratuite et open source (GPL-3.0) pour iPhone et Android, qui organise textes, photos et notes vocales en cartes chronologiques avec des modèles d\'IA que vous connectez vous-même.*
+- Memex est une application de journal IA open source pour iPhone et Android. Sa [fiche sur l\'App Store américain](https://apps.apple.com/us/app/memexai/id6760325170) affiche le prix « Free » (gratuit), lu le 23 décembre 2026. Les fonctions d\'IA exigent un fournisseur de modèles que vous connectez ;
+- Open source sous GPL-3.0 selon le [fichier LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE) ; selon le projet, aucun compte Memex n\'est nécessaire pour le produit de base
+- Disponible sur l\'App Store (fiches mondiale et chinoise) et sur Google Play
+- Selon sa politique de confidentialité, les données du journal sont stockées sur l\'appareil en fichiers Markdown et base SQLite locale
+- Votre propre fournisseur (OpenAI, Anthropic, Google Gemini, Ollama, etc.) ; le contenu envoyé pour l\'analyse IA va à ce fournisseur
+- Dernière mise à jour en amont : dernier commit de la branche principale daté du 18 décembre 2026, donc pas d\'alerte d\'obsolescence
+- Le dépôt GitHub affiche ${st.fr('memex')} étoiles, lu le 23 décembre 2026
+- Obtenir Memex sur iPhone et Android
+- Memex : prix, licence et confidentialité
+- Ce qui quitte votre téléphone
+- Qui devrait utiliser Memex ?
+- Memex est une application de journal IA gratuite et open source pour iPhone et Android qui, selon son README, organise textes, photos et notes vocales en cartes chronologiques avec un fournisseur d\'IA que vous connectez vous-même.
+- Au lieu d\'une simple application de notes, Memex utilise des agents d\'IA qui transforment ce que vous tapez, photographiez ou dites en cartes de journal structurées. Selon le projet, les entrées restent sur votre téléphone en fichiers Markdown et base de données locale, et vous indiquez une clé d\
+- Gratuit et open source sous [licence GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE) ; la [fiche de l\'App Store américain](https://apps.apple.com/us/app/memexai/id6760325170) affiche le prix « Free » (gratuit), lu le 23 décembre 2026
+- Les fonctions d\'IA exigent un fournisseur de modèles que vous connectez. Le README mentionne un service « Memex AI » facultatif lié à un compte, et l\'historique des versions de l\'App Store cite un « Memex Model Service (pay-as-you-go) » (service de modèles facturé à l\'usage) ; PromptQuorum n\'a 
+- Capture texte, photos et voix ; des agents d\'IA organisent les entrées en cartes chronologiques et, selon le README, font ressortir des tendances sous forme de graphiques, de frises et de résumés narratifs
+- Selon la [politique de confidentialité](https://memexlab.ai/privacy-policy), les données du journal sont stockées sur l\'appareil en fichiers Markdown et base SQLite locale, et les prompts partent directement de votre appareil vers le fournisseur connecté
+- Disponible sur l\'[App Store](https://apps.apple.com/app/memexai/id6760325170) (fiche mondiale et fiche distincte de l\'[App Store chinois](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)) et sur [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- Dernière mise à jour en amont : le dernier commit de la branche principale du [dépôt GitHub](https://github.com/memex-lab/memex/commits/main) date du 18 décembre 2026 ; la dernière version étiquetée est v1.0.37 (11 juillet 2026) et l\'App Store indique la version 1.0.41 (6 novembre 2026), le tout lu
+- Lancé par Haibo Wu, avec « une petite équipe et des contributeurs open source » selon la [page À propos](https://memexlab.ai/about) ; les pages du projet ne nomment aucune société, tandis que les fiches de store citent WeShop.com Limited comme vendeur
+- Le dépôt GitHub affiche ${st.fr('memex')} étoiles, lu le 23 décembre 2026
+- **Memex est une application mobile de journal qui utilise l\'IA pour organiser ce que vous saisissez, au lieu de vous laisser tout écrire et étiqueter à la main.** Sa propre [description GitHub](https://github.com/memex-lab/memex) la présente comme un journal IA open source et local-first pour iOS e
+- Fonction principale : un journal qui capture texte, photos et voix, puis utilise des agents d\'IA pour les organiser en cartes chronologiques structurées et faire ressortir des tendances, selon le README
+- Stockage des données : les entrées sont conservées sur l\'appareil en fichiers Markdown et base SQLite locale, selon la [politique de confidentialité](https://memexlab.ai/privacy-policy)
+- Accès aux modèles d\'IA : votre propre fournisseur. Le README cite Google Gemini, OpenAI, Anthropic Claude, AWS Bedrock, Kimi, Qwen, Doubao, Zhipu GLM, DeepSeek, MiniMax, Xiaomi MIMO, OpenRouter et [Ollama](https://ollama.com), ainsi que le service Memex AI facultatif ; memexlab.ai indique « 10+ » e
+- Licence : [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), code source sur [github.com/memex-lab/memex](https://github.com/memex-lab/memex)
+- Créateur : lancé par Haibo Wu ; la [page À propos](https://memexlab.ai/about) indique que Haibo Wu reste l\'un des principaux contributeurs, axé sur la direction produit, les workflows d\'IA et la réflexion sur la mémoire personnelle local-first, aux côtés d\'une petite équipe et de contributeurs op
+- Activité du projet : le dernier commit de la branche principale date du 18 décembre 2026 (lu le 23 décembre 2026 dans l\'[historique des commits](https://github.com/memex-lab/memex/commits/main)) ; le dépôt a été créé en mars 2026
+- Les pages du projet (politique de confidentialité, conditions, À propos et contact, lues le 23 décembre 2026) ne nomment ni société, ni adresse officielle, ni pays. La [fiche de l\'App Store](https://apps.apple.com/us/app/memexai/id6760325170) cite comme vendeur WESHOP.COM LIMITED et « © 2025 Memex 
+- Les fonctions de Memex tournent autour de la capture, de l\'organisation par IA et de la conservation des données sur votre propre appareil. La liste suit le [README GitHub](https://github.com/memex-lab/memex), la [page d\'accueil](https://memexlab.ai) et le [journal des modifications](https://memex
+- **Capture multiformat** — ajoutez des entrées en texte, photos ou enregistrements vocaux ; la page d\'accueil mentionne la reconnaissance de texte (OCR) et l\'étiquetage d\'images sur l\'appareil pour les photos
+- **Reconnaissance vocale sur l\'appareil** — selon le journal des modifications, la saisie vocale utilise par défaut un modèle sur l\'appareil, avec une option de modèles cloud ; la première utilisation exige un téléchargement unique de modèle d\'environ 230 Mo, et le journal cite le chinois, l\'angl
+- **Organisation multi-agents** — selon le README, un agent conversationnel coordonne des compétences spécialisées et des sous-agents qui transforment les entrées brutes en cartes chronologiques typées plutôt qu\'en simple liste de notes
+- **Tendances et classement P.A.R.A.** — selon le README, l\'application génère des graphiques, des frises et des résumés sur plusieurs entrées et range les connaissances en Projects, Areas, Resources et Archives
+- **Personnages compagnons IA** — selon le README, vous pouvez créer des personnages dotés de leur personnalité qui commentent les nouvelles cartes et discutent avec vous ; les cartes de personnage au format SillyTavern peuvent être importées
+- **Agents personnalisés** — selon le README, vous définissez vos propres agents avec des déclencheurs d\'événements, des prompts personnalisés, un modèle par agent et des compétences pouvant exécuter du JavaScript, y compris des requêtes HTTP
+- **Stockage, export et verrouillage** — entrées, cartes et connaissances dérivées sont stockées localement ; le README décrit un export en un clic en fichiers Markdown et un verrouillage biométrique de l\'application
+- **Votre propre fournisseur** — connectez OpenAI, Anthropic, Google Gemini, Ollama ou un autre fournisseur listé avec votre clé ; selon la politique de confidentialité, les prompts partent directement de votre appareil vers ce fournisseur, selon ses propres conditions
+- **Sauvegarde et synchronisation facultatives** — sauvegarde vers iCloud Drive, un dossier personnalisé ou le stockage de l\'application, selon la [politique de confidentialité](https://memexlab.ai/privacy-policy)
+- **Aide communautaire** — un [serveur Discord](https://discord.gg/TJGpXwn85F) et le suivi des tickets GitHub
+- Le tableau du README classe Ollama comme « OpenAI-compatible (local) » avec la mention d\'exécuter des modèles localement sur l\'appareil, et la FAQ de la page d\'accueil dit que Memex prend en charge Ollama pour un usage entièrement hors ligne (traduction libre). PromptQuorum n\'a pas testé de conf
+- Obtenir Memex sur iPhone et Android
+- **Memex est distribué via l\'App Store et Google Play, une installation de store normale, sans étape de terminal.** Les liens ci-dessous viennent de [memexlab.ai](https://memexlab.ai) et du [README](https://github.com/memex-lab/memex), lus le 23 décembre 2026.
+- Journal des modifications
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- Versions et dates de mise à jour, toutes lues le 23 décembre 2026 : la [fiche de l\'App Store américain](https://apps.apple.com/us/app/memexai/id6760325170) indique la version 1.0.41 (6 novembre 2026), le vendeur WESHOP.COM LIMITED, iOS 15.5 ou plus récent, l\'anglais et le chinois simplifié comme l
+- Memex : prix, licence et confidentialité
+- **L\'App Store indique Memex comme gratuit, et memexlab.ai n\'a pas de page de tarifs.** Parmi les pages lues le 23 décembre 2026 (accueil, politique de confidentialité, conditions, À propos, contact et journal des modifications), aucune ne mentionne d\'abonnement, de prix unique ni d\'offre payante
+- Licence : [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), une licence open source copyleft dont les conditions s\'appliquent si vous distribuez le logiciel ou une version modifiée ; les [conditions d\'utilisation](https://memexlab.ai/terms) (dernière mise à jour le 29 avril 2026) in
+- Memex AI : le README présente « Memex AI » comme un accès aux modèles facultatif, lié à un compte, les données du journal restant locales, et l\'historique des versions de l\'App Store cite un « Memex Model Service (pay-as-you-go) » (service de modèles facturé à l\'usage) à la version 1.0.32 (2 juin
+- La [politique de confidentialité](https://memexlab.ai/privacy-policy) du site (dernière mise à jour le 29 avril 2026) indique que les données de l\'application restent sur l\'appareil en Markdown et SQLite, qu\'aucun compte Memex n\'est requis pour le produit de base et que les prompts envoyés à un 
+- Les [conditions d\'utilisation](https://memexlab.ai/terms) fournissent les contenus du site et les éléments open source « en l\'état », sans garantie
+- Les pages du projet ne nomment ni société, ni adresse officielle, ni pays, ni autorité de protection des données ; la politique de confidentialité renvoie à la page de contact et au dépôt GitHub pour les questions
+- Le site memexlab.ai utilise Google Analytics selon sa politique de confidentialité ; le fichier [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) du dépôt indique que l\'application ne contient aucun SDK d\'analyse, de suivi ou de publicité
+- Si une exigence juridique, de conformité ou de résidence des données dépend du lieu d\'enregistrement de l\'organisation derrière Memex, PromptQuorum n\'a pas pu l\'établir à partir des pages du projet. Les fiches de store citent WeShop.com Limited, et les pages du projet ne disent rien de ce lien ;
+- Ce qui quitte votre téléphone
+- **Memex stocke les données du journal sur l\'appareil, mais plusieurs fonctions utilisent le réseau.** Cette section reprend ce que disent les documents du projet, chacun lu le 23 décembre 2026 ; PromptQuorum n\'a pas inspecté le trafic réseau.
+- Fournisseur d\'IA : le fichier [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) du dépôt (dernière mise à jour le 18/03/2026) indique que le texte saisi (entrées et transcriptions vocales), les métadonnées de photos et le texte extrait par OCR sur l\'appareil, des 
+- Service Memex AI : le README dit que ce service facultatif ne fait que relayer les requêtes de modèle et ne stocke pas le journal. La politique du dépôt ci-dessus dit que les données ne passent pas par un serveur intermédiaire, et elle est antérieure aux notes de l\'App Store (2 juin 2026) qui intro
+- Voix : selon le journal des modifications, la reconnaissance vocale sur l\'appareil est la valeur par défaut, avec une option de modèles cloud
+- Contexte de localisation : selon le README, un réglage facultatif joint votre ville et votre quartier actuels aux conversations avec les agents, via le GPS de l\'appareil et un service de géocodage inverse de votre choix (OpenStreetMap/Nominatim ou Amap)
+- Téléchargements de modèles : le modèle vocal sur l\'appareil est un téléchargement unique d\'environ 230 Mo, selon le journal des modifications
+- Mentions des stores : l\'étiquette de confidentialité de l\'App Store indique que le développeur ne collecte aucune donnée via l\'application, et la section sécurité des données de Google Play n\'affiche aucune donnée collectée ni partagée ; ce sont des déclarations du développeur, non mesurées par 
+- Le README et la page d\'accueil emploient des formulations larges (les données ne quittent jamais l\'appareil, rien n\'est envoyé à un serveur), et les mêmes documents disent que les prompts vont au fournisseur choisi. PromptQuorum lit ces formulations larges avec le flux vers le fournisseur décrit 
+- Qui devrait utiliser Memex ?
+- L\'intérêt de Memex dépend de votre envie d\'un journal organisé par l\'IA qui garde les entrées sur votre appareil, et de votre aisance à connecter votre propre fournisseur d\'IA.
+- Vous voulez une application de journal qui capture texte, photos et voix et les organise automatiquement en cartes structurées plutôt qu\'en simple liste de notes
+- Vous voulez vos données de journal en Markdown et SQLite sur votre propre téléphone plutôt que sur le serveur d\'un éditeur, et vous acceptez que le contenu envoyé pour l\'analyse IA aille au fournisseur choisi
+- Vous avez déjà, ou êtes prêt à créer, une clé d\'API OpenAI, Anthropic, Google Gemini ou d\'un fournisseur similaire, ou un serveur de modèles comme Ollama que votre téléphone peut joindre
+- Vous voulez une application elle-même open source (GPL-3.0) et inspectable plutôt qu\'un binaire fermé
+- Il vous faut un éditeur avec société nommée, adresse officielle ou contrat de support sur ses propres pages : celles du projet n\'en nomment aucun, et les fiches de store citent WeShop.com Limited sans expliquer son rôle
+- Vous ne voulez pas gérer un compte ni une clé chez un fournisseur d\'IA : l\'application s\'appuie sur un fournisseur que vous connectez, et le service Memex AI facultatif est lié à un compte ; PromptQuorum n\'a trouvé aucun prix à son sujet
+- Vous voulez une organisation par IA sur votre propre matériel sans configuration : cela exige de configurer vous-même un serveur de modèles local comme Ollama, que PromptQuorum n\'a pas testé
+- Vous voulez un client de bureau ou web : PromptQuorum n\'en a trouvé aucun, et le README ne cite que iOS et Android
+- Il vous faut des garanties écrites sur le comportement réseau : les fonctions facultatives de localisation, Memex AI et de téléchargement de modèle utilisent aussi le réseau, comme décrit plus haut
+- Memex est l\'une des applications de notes et de journal qui associent stockage local-first et fonctions d\'IA facultatives. Voici comment elle se situe face à d\'autres options ; voir l\'[annuaire de l\'IA locale](/fr/directory) pour le catalogue complet.
+- **[Hillnote](https://hillnote.com)** — un espace de notes Markdown pour Mac, Windows, iPhone et Android avec IA sur l\'appareil via Ollama et Apple Intelligence, plus des modèles cloud facultatifs ; couverture de plateformes plus large que Memex, mais aucune licence open source indiquée. Voir le [te
+- **[Trilium Notes](https://triliumnotes.org)** — une application gratuite, sous AGPL-3.0, de prise de notes hiérarchiques et de base de connaissances personnelle pour ordinateur ou serveur auto-hébergé, avec chat IA facultatif via Ollama, LM Studio ou des fournisseurs cloud ; orientée ordinateur plut
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — un carnet de recherche gratuit sous licence MIT pour Mac et Windows qui répond à des questions sur vos propres documents avec des citations, via Ollama ou un autre fournisseur configuré ; un outil de questions-réponses sur documents plutôt q
+- **[Logseq](https://logseq.com)** — un outliner open source pour écrire ses notes soi-même, à la différence de Memex où des agents d\'IA rangent vos captures ; plateformes, licence et options de synchronisation figurent dans la [présentation de Logseq](/fr/power-local-llm/logseq-review).
+- **[Article d\'AI Indigo sur Memex](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — un article tiers daté du 18 juillet 2026, lu le 23 décembre 2026. Il cite comme compromis qu\'il faut un fournisseur de modèles et une facturation à part, que l\'application est mobile uniquement, que 
+- Cette liste n\'est pas exhaustive ; voir l\'[annuaire de l\'IA locale](/fr/directory) pour le catalogue complet et régulièrement mis à jour, y compris la fiche de Memex.
+- Selon son [README](https://github.com/memex-lab/memex), lu le 23 décembre 2026, Memex ([memexlab.ai](https://memexlab.ai)) est une application de journal IA gratuite et open source pour iPhone et Android qui organise textes, photos et notes vocales en cartes chronologiques à l\'aide d\'agents d\'IA 
+- Memex est-il le même produit que memex.ai ?
+- Non, selon la [FAQ de la page d\'accueil](https://memexlab.ai) : l\'application de journal de memexlab.ai serait distincte de memex.ai, des outils de code pilotés par spécifications, des projets de jetons crypto et d\'autres produits portant le même nom. Vérifiez le domaine et le dépôt GitHub (memex
+- La [fiche de l\'App Store américain](https://apps.apple.com/us/app/memexai/id6760325170) affiche le prix « Free » (gratuit), lu le 23 décembre 2026, et memexlab.ai n\'a pas de page de tarifs. Les fonctions d\'IA ne coûtent que via le fournisseur connecté, qui les facture ; Ollama est un logiciel que
+- Memex propose-t-il un service d\'IA payant ?
+- Le README mentionne un service « Memex AI » facultatif avec accès aux modèles lié à un compte, et l\'historique des versions de l\'App Store cite un « Memex Model Service (pay-as-you-go) » (facturé à l\'usage) à la version 1.0.32 (2 juin 2026). PromptQuorum n\'a trouvé aucune grille de prix sur meme
+- Memex garde-t-il mes données sur mon appareil ?
+- Selon la [politique de confidentialité](https://memexlab.ai/privacy-policy), entrées et cartes sont stockées sur l\'appareil en fichiers Markdown et base SQLite locale, et aucun compte Memex n\'est requis pour le produit de base. Le contenu envoyé pour l\'analyse IA va au fournisseur connecté, un fl
+- Quelles données Memex envoie-t-il au fournisseur d\'IA ?
+- Selon le fichier [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) du dépôt (dernière mise à jour le 18/03/2026), le texte saisi (entrées et transcriptions vocales), les métadonnées de photos et le texte OCR, des résumés de santé et de forme si vous activez cette fo
+- Memex peut-il fonctionner entièrement hors ligne ?
+- La FAQ de la page d\'accueil dit que Memex prend en charge Ollama pour un usage entièrement hors ligne, et le README classe Ollama comme fournisseur local. PromptQuorum ne l\'a pas testé. Les fournisseurs cloud reçoivent le contenu que Memex envoie pour l\'analyse IA, et les fonctions facultatives d
+- Quelle société édite Memex ?
+- Les pages du projet ne nomment aucune société. La [page À propos](https://memexlab.ai/about) dit que Haibo Wu a lancé le produit et reste l\'un des principaux contributeurs, aux côtés d\'une petite équipe et de contributeurs open source. L\'App Store cite comme vendeur WESHOP.COM LIMITED, et Google 
+- Quelle licence Memex utilise-t-il ?
+- GPL-3.0, selon le [fichier LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE) du dépôt GitHub. La licence fixe des conditions pour distribuer le logiciel ou des versions modifiées. Ce n\'est pas un conseil juridique.
+- Quelles plateformes et langues Memex prend-il en charge ?
+- iPhone (fiches App Store mondiale et chinoise ; la page américaine indique « Only for iPhone », soit uniquement pour iPhone) et Android (Google Play). PromptQuorum n\'a trouvé aucun client de bureau ou web distinct. L\'App Store américain liste l\'anglais et le chinois simplifié ; l\'arborescence du
+- Page d\'accueil officielle avec la liste des fonctions et la FAQ, lue le 23 décembre 2026.
+- Dépôt du code source : README, licence, nombre d\'étoiles, historique des versions et des commits, lus le 23 décembre 2026.
+- Texte de la licence GPL-3.0 de l\'application.
+- Politique du site, dernière mise à jour le 29 avril 2026 : stockage sur l\'appareil en Markdown/SQLite, flux vers le fournisseur de votre choix, options de sauvegarde et analyse du site.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- PRIVACY_POLICY.md de Memex
+- Politique du dépôt, dernière mise à jour le 18/03/2026 : données envoyées aux fournisseurs, autorisations, traitements sur l\'appareil et mention des outils d\'analyse.
+- https://memexlab.ai/terms
+- Conditions d\'utilisation de Memex
+- Conditions, dernière mise à jour le 29 avril 2026 : GPL-3.0 pour le code et une clause « en l\'état ».
+- Nomme l\'initiateur du produit Haibo Wu et décrit Memex comme développé par une petite équipe et des contributeurs open source.
+- https://memexlab.ai/contact
+- Canaux d\'assistance : issues GitHub et Discord.
+- https://memexlab.ai/changelog
+- Journal des modifications de Memex
+- Notes de version, dont la reconnaissance vocale sur l\'appareil.
+- https://apps.apple.com/us/app/memexai/id6760325170
+- Memex sur l\'App Store américain
+- Fiche du storefront américain : version 1.0.41, vendeur, prix, note, historique des versions et étiquette de confidentialité.
+- Fiche Google Play : date de mise à jour, nombre de téléchargements, développeur et section sécurité des données.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo : Memex Deep Dive Technical Review
+- Article tiers du 18 juillet 2026 listant des compromis et une comparaison avec Obsidian.
+- [Annuaire de l\'IA locale](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, y compris la fiche de Memex à côté des autres applications de notes et de journal présentées ci-dessus.
+- [Test de Hillnote](/fr/power-local-llm/hillnote-review) — un espace de notes Markdown sur plus de plateformes, avec IA sur l\'appareil via Ollama et Apple Intelligence.
+- [Test de Trilium Notes](/fr/power-local-llm/trilium-notes-review) — une base de connaissances hiérarchique gratuite sous AGPL-3.0 pour ordinateur ou serveur auto-hébergé.
+- [Test d\'AI Notebook](/fr/power-local-llm/ai-notebook-review) — un carnet de questions-réponses sur documents, gratuit et sous licence MIT, pour Mac et Windows.
+- [Présentation de Logseq](/fr/power-local-llm/logseq-review) — un outliner open source à notes locales.
+- スマートフォンでAIが整理する個人ジャーナルを付けたく、データの行き先を知りたい人
+- Memexレビュー：iPhoneとAndroid向けオープンソースAIジャーナル
+- MemexのAIジャーナルをレビュー：オープンソース
+- Memex（[memexlab.ai](https://memexlab.ai)、ソースコードは[github.com/memex-lab/memex](https://github.com/memex-lab/memex)）は、iPhoneとAndroid向けの無料オープンソースのジャーナルアプリです。2026年12月23日に読み取った[README](https://github.com/memex-lab/memex)によると、テキスト・写真・音声メモを記録すると、マルチエージェントAIがタイムラインカードに整理し、複数の記録にまたがるパターンを示します。READMEと[プライバシーポリ
+- Memexとは？iPhoneとAndroid向けの無料オープンソースAIジャーナルアプリ。READMEやプライバシーポリシー、ストア掲載ページの記述をまとめたレビューです。
+- **2026年12月23日に読み取った[README](https://github.com/memex-lab/memex)によると、Memexは、テキスト・写真・音声の記録を、自分で接続したAIモデルでタイムラインカードに整理する、iPhoneとAndroid向けの無料オープンソース（GPL-3.0）のジャーナルアプリです。** PromptQuorumは試していません。
+- Memexは、iPhoneとAndroid向けのオープンソースAIジャーナルアプリです。[米国App Storeの掲載ページ](https://apps.apple.com/us/app/memexai/id6760325170)の価格は「Free」（無料）で、2026年12月23日に読み取りました。AI機能には接続するモデルプロバイダーが必要です。READMEにはアカウント制の任意のMemex AIサービスも載っていますが、PromptQuorumはmemexlab.aiで価格を見つけられませんでした。アプリは試していません。
+- [LICENSEファイル](https://github.com/memex-lab/memex/blob/main/LICENSE)によるとGPL-3.0のオープンソースで、プロジェクトによれば基本機能にMemexアカウントは不要です
+- App Store（グローバル版と中国版の掲載）とGoogle Playで入手できます
+- プライバシーポリシーによると、ジャーナルのデータはMarkdownファイルとローカルのSQLiteデータベースとして端末に保存されます
+- 自分のプロバイダー（OpenAI、Anthropic、Google Gemini、Ollamaなど）を使います。AI分析のために送る内容はそのプロバイダーに届きます
+- アップストリームの最終更新：メインブランチの最新コミットは2026年12月18日付のため、古さの警告はありません
+- GitHubリポジトリのスターは${st.ja('memex')}件です（2026年12月23日に読み取り）
+- iPhone・Android版Memexの入手方法
+- Memexと他のAIジャーナル・ノートアプリの比較
+- Memexは、READMEによれば、テキスト・写真・音声の記録を、自分で接続したAIプロバイダーでタイムラインカードに整理する、iPhoneとAndroid向けの無料オープンソースのAIジャーナルアプリです。
+- 単なるノートアプリではなく、Memexはタイプした内容、撮った写真、話した声をAIエージェントが構造化されたジャーナルカードに変えます。プロジェクトによれば、記録はMarkdownファイルとローカルデータベースとしてスマートフォンに残り、使いたいAIモデルのAPIキーまたはサーバーアドレスを設定します。READMEはローカルモデル用の選択肢としてOllamaを挙げています。クラウドのプロバイダーに送った内容は、スマートフォンの外に出ます。
+- 無料のオープンソースで、[GPL-3.0ライセンス](https://github.com/memex-lab/memex/blob/main/LICENSE)です。[米国App Storeの掲載ページ](https://apps.apple.com/us/app/memexai/id6760325170)の価格は「Free」（無料）です（2026年12月23日に読み取り）
+- AI機能には接続するモデルプロバイダーが必要です。READMEにはアカウント制の任意の「Memex AI」サービスが載り、App Storeのバージョン履歴には「Memex Model Service (pay-as-you-go)」（従量課金のモデルサービス）があります。PromptQuorumはmemexlab.aiで価格を見つけられませんでした
+- テキスト・写真・音声を記録し、AIエージェントがタイムラインカードに整理します。READMEによると、グラフ・タイムライン・要約としてパターンも示します
+- [プライバシーポリシー](https://memexlab.ai/privacy-policy)によると、データはMarkdownファイルとローカルのSQLiteデータベースとして端末に保存され、プロンプトは端末から接続先プロバイダーへ直接送られます
+- [App Store](https://apps.apple.com/app/memexai/id6760325170)（グローバル版と別の[中国版App Store](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)掲載）と[Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)で入手できます
+- アップストリームの最終更新：[GitHubリポジトリ](https://github.com/memex-lab/memex/commits/main)のメインブランチの最新コミットは2026年12月18日付です。最新のタグ付きリリースはv1.0.37（2026年7月11日）、App Storeの表示はバージョン1.0.41（2026年11月6日）で、いずれも2026年12月23日に読み取りました。3か月の古さ警告はオフです
+- Haibo Wu氏が立ち上げ、[Aboutページ](https://memexlab.ai/about)によれば「小規模なチームとオープンソースの貢献者」が開発しています。プロジェクトのページは企業名を示さず、ストア掲載ページは販売元としてWeShop.com Limitedを挙げています
+- GitHubリポジトリのスターは${st.ja('memex')}件です（2026年12月23日に読み取り）
+- **Memexは、記録した内容をAIで整理するモバイルのジャーナルアプリです。すべてを手で書いてタグ付けする必要はありません。** 公式の[GitHub説明文](https://github.com/memex-lab/memex)は、iOSとAndroid向けのオープンソースでローカルファーストなAIジャーナルアプリで、データは端末に残ると説明しています（英語の要旨）。テキスト、写真、音声で記録を追加すると、マルチエージェントAIがタイムラインカードに構造化し、記録全体にわたるグラフ・タイムライン・要約を生成します。[ホームページのFAQ](https://memexlab.ai)は、このM
+- 中核機能：テキスト・写真・音声を記録し、AIエージェントが構造化されたタイムラインカードに整理してパターンを示します（README）
+- データ保存：[プライバシーポリシー](https://memexlab.ai/privacy-policy)によると、記録はMarkdownファイルとローカルのSQLiteデータベースとして端末に保存されます
+- AIモデルへの接続：自分のプロバイダーを使います。READMEにはGoogle Gemini、OpenAI、Anthropic Claude、AWS Bedrock、Kimi、Qwen、Doubao、Zhipu GLM、DeepSeek、MiniMax、Xiaomi MIMO、OpenRouter、[Ollama](https://ollama.com)と、任意のMemex AIサービスが載っています。memexlab.aiは「10+」と「12+」のプロバイダーを別々の箇所で記載しています
+- ライセンス：[GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)。ソースコードは[github.com/memex-lab/memex](https://github.com/memex-lab/memex)にあります
+- 開発元：Haibo Wu氏が立ち上げました。[Aboutページ](https://memexlab.ai/about)は、同氏が引き続き中心的な貢献者の一人で、製品の方向性、AIワークフロー、ローカルファーストの個人記憶という考え方を担当し、小規模なチームとオープンソースの貢献者と共に開発していると説明しています
+- プロジェクトの動き：メインブランチの最新コミットは2026年12月18日付です（2026年12月23日に[コミット履歴](https://github.com/memex-lab/memex/commits/main)で読み取り）。リポジトリは2026年3月に作成されました
+- プロジェクト自身のページ（プライバシーポリシー、利用規約、About、連絡先。2026年12月23日に読み取り）には、企業名、登記住所、国の記載がありません。[App Storeの掲載ページ](https://apps.apple.com/us/app/memexai/id6760325170)は販売元をWESHOP.COM LIMITEDとし、著作権表示に「© 2025 Memex Contributors」とあります。[Google Playの掲載ページ](https://play.google.com/store/apps/details?id=com.memexlab.memex)は開
+- Memexの機能は、記録、AIによる整理、データを自分の端末に保つことが中心です。以下は2026年12月23日に読み取った[GitHubのREADME](https://github.com/memex-lab/memex)、[ホームページ](https://memexlab.ai)、[変更履歴](https://memexlab.ai/changelog)に基づきます。PromptQuorumはこれらの機能を試していません。
+- **複数形式の記録** — テキスト、写真、音声で記録を追加します。ホームページには、写真の端末内OCRと画像ラベル付けの記載があります
+- **端末内の音声認識** — 変更履歴によると、音声入力は既定で端末内モデルを使い、クラウドモデルへの切り替えもできます。初回に約230 MBのモデルを一度だけダウンロードし、変更履歴は中国語、英語、日本語、韓国語、広東語を挙げています。日本語の音声メモも対象です
+- **マルチエージェントによる整理** — READMEによると、会話エージェントが専門スキルと子エージェントを調整し、生の記録をフラットなメモ一覧ではなく型付きのタイムラインカードにします
+- **パターンとP.A.R.A.整理** — READMEによると、複数の記録にまたがるグラフ・タイムライン・要約を生成し、知識をProjects、Areas、Resources、Archivesに整理します
+- **AIコンパニオンのキャラクター** — READMEによると、個性を持つキャラクターを作成でき、新しいカードにコメントしたりチャットしたりします。SillyTavern形式のキャラクターカードも取り込めます
+- **カスタムエージェント** — READMEによると、イベントをきっかけに動くエージェント、独自のプロンプト、エージェントごとのモデル、HTTPリクエストを含むJavaScriptを実行できるスキルを定義できます
+- **保存・エクスポート・アプリロック** — 記録、カード、派生した知識はローカルに保存されます。READMEは、Markdownファイルとしてのワンクリックのエクスポートと生体認証のアプリロックを説明しています
+- **自分のプロバイダー** — OpenAI、Anthropic、Google Gemini、Ollamaなど掲載のプロバイダーを自分のキーで接続します。プライバシーポリシーによると、プロンプトは端末からそのプロバイダーへ直接送られ、プロバイダー自身の規約に従います
+- **任意のバックアップと同期** — [プライバシーポリシー](https://memexlab.ai/privacy-policy)によると、iCloud Drive、カスタムフォルダー、アプリのストレージにバックアップできます
+- **コミュニティサポート** — [Discordサーバー](https://discord.gg/TJGpXwn85F)とGitHubのIssueトラッカーがあります
+- READMEの表はOllamaを「OpenAI-compatible (local)」とし、端末上でモデルをローカルに実行できるという趣旨の説明を付けています。ホームページのFAQは、MemexがOllamaによる完全オフライン利用に対応していると述べています（要旨）。PromptQuorumはOllamaの設定を試していません。READMEによれば、プロバイダー、APIキー、ベースURLはモデル設定画面で入力します。クラウドのプロバイダーを使うと、Memexが分析のために送る内容はそのプロバイダーのサーバーに届きます。下の「スマートフォンの外に出るもの」を参照してください。
+- iPhone・Android版Memexの入手方法
+- **MemexはApp StoreとGoogle Playで配布されており、通常のストアインストールで、ターミナルでの作業は不要です。** 以下のリンクは、2026年12月23日に読み取った[memexlab.ai](https://memexlab.ai)と[README](https://github.com/memex-lab/memex)にあるものです。
+- [App StoreのMemex](https://apps.apple.com/app/memexai/id6760325170)
+- [中国App StoreのMemex](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)
+- [Google PlayのMemex](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- バージョンと更新日（いずれも2026年12月23日に読み取り）：[米国App Storeの掲載ページ](https://apps.apple.com/us/app/memexai/id6760325170)はバージョン1.0.41（2026年11月6日）、販売元WESHOP.COM LIMITED、iOS 15.5以降、ストア言語は英語と簡体字中国語、米国ストアフロントで3件の評価から5.0と表示しています。Google Playの掲載ページは2026年8月24日の更新と1K+ダウンロードを表示しています。最新の[GitHubリリース](https://github.com/memex-lab
+- **App StoreではMemexは無料と表示され、memexlab.aiには料金ページがありません。** 2026年12月23日に読み取ったページ（ホーム、プライバシーポリシー、利用規約、About、連絡先、変更履歴）のどれにも、サブスクリプション、買い切り価格、有料プランの記載はありません。AIの利用には別の費用がかかります。OpenAI、Anthropic、Google Geminiなどのクラウドプロバイダーは各社の規約でAPI利用を課金し、Ollamaは自分のハードウェアで動かすソフトウェアです。
+- ライセンス：[GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)。ソフトウェアや改変版を配布する場合に条件が適用されるコピーレフトのオープンソースライセンスです。[利用規約](https://memexlab.ai/terms)（最終更新2026年4月29日）は、コードの権利はそのライセンスに従うと述べています。法的助言ではありません
+- Memex AI：READMEは「Memex AI」を、ジャーナルのデータはローカルに残るアカウント制の任意のモデル利用として挙げています。App Storeのバージョン履歴には、バージョン1.0.32（2026年6月2日）に「Memex Model Service (pay-as-you-go)」（従量課金）、1.0.34（2026年6月9日）にチャージ手順と料金・利用量の目安の明確化があります。PromptQuorumはmemexlab.aiで料金表を見つけられず、試してもいません
+- サイトの[プライバシーポリシー](https://memexlab.ai/privacy-policy)（最終更新2026年4月29日）は、アプリのデータはMarkdownとSQLiteで端末に保存され、基本機能にMemexアカウントは不要で、接続したプロバイダーへのプロンプトは端末からそのプロバイダーへ直接送られ、プロバイダー自身の規約に従うと述べています
+- [利用規約](https://memexlab.ai/terms)は、サイトの内容とオープンソース資料を「現状有姿」で、保証なしに提供するとしています
+- プロジェクトのページには、企業名、登記住所、国、データ保護当局の記載がありません。プライバシーポリシーは、質問先として連絡先ページとGitHubリポジトリを案内しています
+- memexlab.aiのサイトはプライバシーポリシーによればGoogle Analyticsを使っています。リポジトリの[PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)は、アプリに分析・トラッキング・広告のSDKは含まれないと述べています
+- Memexの背後にある組織の登記場所によって法務・コンプライアンス・データ所在地の要件が変わる場合、PromptQuorumはプロジェクト自身のページからそれを確定できませんでした。ストア掲載ページはWeShop.com Limitedを挙げていますが、プロジェクトのページはその関係に触れていません。頼る前に、[連絡先ページ](https://memexlab.ai/contact)または[GitHubのIssue](https://github.com/memex-lab/memex/issues)でプロジェクトに確認してください。
+- **Memexはジャーナルのデータを端末に保存しますが、複数の機能はネットワークを使います。** ここでは、プロジェクト自身の文書の記述を、それぞれ2026年12月23日に読み取った内容として挙げます。PromptQuorumはネットワーク通信を調べていません。
+- AIプロバイダー：リポジトリの[PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)（最終更新2026-03-18）は、入力したテキスト（記録と音声の文字起こし）、写真のメタデータと端末内OCRで抽出したテキスト、有効にした場合の健康・フィットネスの要約、タイムラインカードの内容が、選んだプロバイダーへ端末から送られる場合があると述べています
+- Memex AIサービス：READMEは、この任意のサービスはモデルへのリクエストを中継するだけでジャーナルは保存しないと述べています。上のリポジトリのポリシーは、データは中継サーバーを経由しないと述べており、従量課金サービスを導入したApp Storeの更新内容（2026年6月2日）より日付が前です。PromptQuorumは両者を整合させる文書を読んでいないため、気になる場合はプロジェクトに確認してください
+- 音声：変更履歴によると、端末内の音声認識が既定で、クラウドモデルへの切り替えもできます
+- 位置情報の文脈：READMEによると、任意の設定で、端末のGPSと自分で選んだ逆ジオコーディングの提供元（OpenStreetMap/NominatimまたはAmap）を使い、現在の市区町村と近隣をエージェントとの会話に付けられます
+- モデルのダウンロード：変更履歴によると、端末内の音声モデルは約230 MBの一度きりのダウンロードです
+- ストアの表示：App Storeのプライバシー表示は、開発者がこのアプリからデータを収集しないとしており、Google Playのデータセーフティ欄は収集・共有とも「なし」と表示しています。どちらも開発者の申告で、PromptQuorumが測定したものではありません
+- READMEとホームページには、データが端末の外に出ない、サーバーには何もアップロードされない、という広い表現があり、同じ文書がプロンプトは選んだプロバイダーに送られるとも述べています。PromptQuorumはこの広い表現を上記のプロバイダー経由の流れと併せて読み、プロジェクト自身の主張として伝えます。
+- Memexが合うかどうかは、記録を端末に残すAI整理のジャーナルが欲しいか、自分でAIプロバイダーを接続することに抵抗がないかで決まります。
+- テキスト・写真・音声を記録し、フラットなメモ一覧ではなく構造化されたカードに自動で整理するジャーナルアプリが欲しい
+- ジャーナルのデータを、ベンダーのサーバーではなく自分のスマートフォンにMarkdownとSQLiteで保存したい。AI分析のために送る内容は選んだプロバイダーに届くと理解している
+- OpenAI、Anthropic、Google GeminiなどのプロバイダーのAPIキーを持っている、または用意できる。あるいは、スマートフォンから届くOllamaなどのモデルサーバーがある
+- アプリ自体がオープンソース（GPL-3.0）で、中身を確認できることを重視する
+- 企業名、登記住所、サポート契約が自社ページにあるベンダーが必要：プロジェクトのページには記載がなく、ストア掲載ページはWeShop.com Limitedを挙げるものの、その役割は説明されていません
+- AIプロバイダーのアカウントやキーを管理したくない：アプリは自分で接続するプロバイダーに依存し、任意のMemex AIサービスはアカウント制です。PromptQuorumは価格を見つけられませんでした
+- 設定なしで自分のハードウェア上でAI整理をしたい：Ollamaなどのローカルモデルサーバーを自分で設定する必要があり、PromptQuorumは試していません
+- デスクトップ版やウェブ版が欲しい：PromptQuorumは見つけられず、READMEもiOSとAndroidのみを挙げています
+- ネットワークの挙動について文書による保証が必要：位置情報、Memex AI、モデルのダウンロードの任意機能もネットワークを使います（上記）
+- Memexと他のAIジャーナル・ノートアプリの比較
+- Memexは、ローカルファーストの保存と任意のAI機能を組み合わせたノート・ジャーナル系アプリの一つです。他の選択肢との位置づけを示します。全体のカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[Hillnote](https://hillnote.com)** — Mac、Windows、iPhone、Android向けのMarkdownノートワークスペース。OllamaとApple Intelligenceによる端末内AIと、任意のクラウドモデルに対応。Memexより対応プラットフォームは広いものの、オープンソースライセンスの記載はありません。[Hillnoteレビュー](/ja/power-local-llm/hillnote-review)を参照。
+- **[Trilium Notes](https://triliumnotes.org)** — デスクトップまたはセルフホストのサーバー向けの、無料のAGPL-3.0の階層型ノートアプリ兼個人ナレッジベース。Ollama、LM Studio、クラウドプロバイダー経由の任意のAIチャット付き。Memexのようなモバイル中心ではなくデスクトップ中心です。[Trilium Notesレビュー](/ja/power-local-llm/trilium-notes-review)を参照。
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — MacとWindows向けの無料のMITライセンスのリサーチノートブック。Ollamaなど設定したプロバイダーで、自分の文書に出典付きで質問に答えます。ジャーナルアプリではなく文書Q&Aツールです。[AI Notebookレビュー](/ja/power-local-llm/ai-notebook-review)を参照。
+- **[Logseq](https://logseq.com)** — 自分でノートを書くオープンソースのアウトライナーで、AIエージェントが記録を整理するMemexとは対照的です。プラットフォーム、ライセンス、同期の選択肢は[Logseqのレビュー](/ja/power-local-llm/logseq-review)を参照。
+- **[AI IndigoのMemex記事](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — 2026年7月18日付の第三者記事で、2026年12月23日に読み取りました。トレードオフとして、自分のモデルプロバイダーと課金が必要なこと、モバイル専用であること、バックアップは自己責任であること、AIによる整理は確率的で誤って分類することがあることを挙げています。独自のネットワーク計測は報告していません。
+- これはAI対応のノート・ジャーナルアプリの網羅的な一覧ではありません。Memexのディレクトリ掲載を含む、定期的に更新される全体のカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- 2026年12月23日に読み取った[README](https://github.com/memex-lab/memex)によると、Memex（[memexlab.ai](https://memexlab.ai)）は、テキスト・写真・音声メモを、AIエージェントと自分で接続したモデルプロバイダーでタイムラインカードに整理する、iPhoneとAndroid向けの無料オープンソースのAIジャーナルアプリです。
+- [ホームページのFAQ](https://memexlab.ai)によると、いいえ。memexlab.aiのジャーナルアプリは、memex.ai、仕様駆動のコーディングツール、暗号資産トークンのプロジェクト、その他の同名の製品とは別物だと述べています。インストール前にドメインとGitHubリポジトリ（memex-lab/memex）を確認してください。
+- [米国App Storeの掲載ページ](https://apps.apple.com/us/app/memexai/id6760325170)の価格は「Free」（無料）で、2026年12月23日に読み取りました。memexlab.aiに料金ページはありません。AI機能の費用は接続したプロバイダーからのみ発生し、そのプロバイダーが課金します。Ollamaは自分のハードウェアで動かすソフトウェアです。
+- READMEにはアカウント制の任意の「Memex AI」サービスが載り、App Storeのバージョン履歴にはバージョン1.0.32（2026年6月2日）に「Memex Model Service (pay-as-you-go)」（従量課金）があります。PromptQuorumはmemexlab.aiで料金表を見つけられず、試してもいません。
+- [プライバシーポリシー](https://memexlab.ai/privacy-policy)によると、記録とカードはMarkdownファイルとローカルのSQLiteデータベースとして端末に保存され、基本機能にMemexアカウントは不要です。AI分析のために送る内容は接続したプロバイダーに届き、これは別のデータの流れです。「スマートフォンの外に出るもの」を参照してください。PromptQuorumはネットワーク通信を調べていません。
+- MemexはAIプロバイダーにどんなデータを送りますか？
+- リポジトリの[PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)（最終更新2026-03-18）によると、入力したテキスト（記録と音声の文字起こし）、写真のメタデータとOCRテキスト、有効にした場合の健康・フィットネスの要約、タイムラインカードの内容が、選んだプロバイダーへ端末から直接送られる場合があります。
+- ホームページのFAQは、MemexがOllamaによる完全オフライン利用に対応していると述べ、READMEはOllamaをローカルのプロバイダーとして挙げています。PromptQuorumは試していません。クラウドのプロバイダーはMemexがAI分析のために送る内容を受け取り、位置情報、Memex AI、モデルのダウンロードの任意機能もネットワークを使います。
+- プロジェクトのページは企業名を示していません。[Aboutページ](https://memexlab.ai/about)は、Haibo Wu氏が製品を立ち上げ、引き続き中心的な貢献者の一人であり、小規模なチームとオープンソースの貢献者と共に開発していると述べています。App Storeは販売元をWESHOP.COM LIMITEDとし、Google Playは開発元をWeshop.com Limitedとして香港の住所を表示していますが、プロジェクトはその関係を説明していません。
+- GitHubリポジトリの[LICENSEファイル](https://github.com/memex-lab/memex/blob/main/LICENSE)によるとGPL-3.0です。このライセンスは、ソフトウェアや改変版を配布する際の条件を定めています。法的助言ではありません。
+- Memexはどのプラットフォームと言語に対応していますか？
+- iPhone（グローバル版と中国版のApp Store掲載。米国のページは「Only for iPhone」、つまりiPhone専用と表示）とAndroid（Google Play）です。PromptQuorumは独立したデスクトップ版やウェブ版を見つけられませんでした。米国App Storeの言語は英語と簡体字中国語です。READMEのソースツリーにはドイツ語、日本語、韓国語を含む、より多くのインターフェース言語が載っており、変更履歴は日本語と韓国語の端末内音声認識を挙げています。頼る前に、アプリ内の言語一覧を確認してください。
+- 機能一覧とFAQがある公式ホームページ（2026年12月23日に読み取り）。
+- ソースコードのリポジトリ：README、ライセンス、スター数、リリース履歴、コミット履歴（2026年12月23日に読み取り）。
+- サイトのプライバシーポリシー（最終更新2026年4月29日）：Markdown/SQLiteでの端末内保存、自分のプロバイダーを使う流れ、バックアップの選択肢、サイトの分析。
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- リポジトリのプライバシーポリシー（最終更新2026-03-18）：プロバイダーへ送られるデータ、権限、端末内処理、分析ツールに関する記述。
+- https://memexlab.ai/terms
+- 利用規約（最終更新2026年4月29日）：コードはGPL-3.0、現状有姿の条項。
+- 製品の立ち上げ人Haibo Wu氏を挙げ、小規模なチームとオープンソースの貢献者が開発していると説明。
+- https://memexlab.ai/contact
+- サポート窓口：GitHubのIssueとDiscord。
+- https://memexlab.ai/changelog
+- https://apps.apple.com/us/app/memexai/id6760325170
+- 米国ストアフロントの掲載ページ：バージョン1.0.41、販売元、価格、評価、バージョン履歴、プライバシー表示。
+- Google Playの掲載ページ：更新日、ダウンロード数、開発元、データセーフティ欄。
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- トレードオフとObsidianとの比較を挙げた、2026年7月18日付の第三者記事。
+- [ローカルAIディレクトリ](/ja/directory) — この記事が属するローカルAIツールの全カタログ。上で取り上げた他のノート・ジャーナルアプリと並んでMemexの掲載もあります。
+- [Hillnoteレビュー](/ja/power-local-llm/hillnote-review) — より多くのプラットフォームに対応し、OllamaとApple Intelligenceによる端末内AIを備えたMarkdownノートワークスペース。
+- [Trilium Notesレビュー](/ja/power-local-llm/trilium-notes-review) — デスクトップまたはセルフホストのサーバー向けの、無料のAGPL-3.0の階層型ナレッジベース。
+- [AI Notebookレビュー](/ja/power-local-llm/ai-notebook-review) — MacとWindows向けの無料のMITライセンスの文書Q&Aノートブック。
+- [Logseqレビュー](/ja/power-local-llm/logseq-review) — ローカルファーストのノートを備えたオープンソースのアウトライナー。
+- 휴대폰에서 AI가 정리해 주는 개인 일기를 쓰고 싶고 데이터가 어디로 가는지 알고 싶은 사람
+- Memex 리뷰: iPhone·Android용 오픈소스 AI 일기 앱
+- Memex AI 일기 앱 리뷰: iPhone·Android 오픈소스
+- Memex([memexlab.ai](https://memexlab.ai), 소스 코드는 [github.com/memex-lab/memex](https://github.com/memex-lab/memex))는 iPhone과 Android용 무료 오픈소스 일기 앱입니다. 2026년 12월 23일에 읽은 [README](https://github.com/memex-lab/memex)에 따르면 텍스트, 사진, 음성 메모를 기록하면 멀티 에이전트 AI 시스템이 이를 타임라인 카드로 정리하고 항목 전반의 패턴을 보여 줍니다. README와 [
+- Memex란? iPhone과 Android용 무료 오픈소스 AI 일기 앱입니다. README, 개인정보 처리방침, 스토어 페이지가 밝히는 내용을 전합니다.
+- **2026년 12월 23일에 읽은 [README](https://github.com/memex-lab/memex)에 따르면 Memex는 사용자가 직접 연결한 AI 모델로 텍스트·사진·음성 기록을 타임라인 카드로 정리하는, iPhone과 Android용 무료 오픈소스(GPL-3.0) 일기 앱입니다.** PromptQuorum은 직접 테스트하지 않았습니다.
+- Memex는 iPhone과 Android용 오픈소스 AI 일기 앱입니다. [미국 App Store 페이지](https://apps.apple.com/us/app/memexai/id6760325170)에는 가격이 Free(무료)로 표시되어 있으며, 2026년 12월 23일에 읽었습니다. AI 기능에는 직접 연결하는 모델 제공업체가 필요하며, README에는 계정이 필요한 선택형 Memex AI 서비스도 나와 있지만 PromptQuorum은 memexlab.ai에서 그 가격을 찾지 못했습니다. PromptQuorum은 앱을 테스트하지 
+- [LICENSE 파일](https://github.com/memex-lab/memex/blob/main/LICENSE)에 따라 GPL-3.0 오픈소스이며, 프로젝트는 핵심 제품에 Memex 계정이 필요 없다고 밝힙니다
+- App Store(글로벌 및 중국 페이지)와 Google Play에서 받을 수 있습니다
+- 개인정보 처리방침에 따르면 일기 데이터는 기기에 Markdown 파일과 로컬 SQLite 데이터베이스로 저장됩니다
+- 직접 고른 제공업체(OpenAI, Anthropic, Google Gemini, Ollama 등)를 사용하며, AI 분석을 위해 보낸 내용은 그 제공업체로 전달됩니다
+- 마지막 업스트림 업데이트: 메인 브랜치의 최신 커밋 날짜는 2026년 12월 18일이므로 장기간 미업데이트 경고는 없습니다
+- GitHub 저장소의 별은 ${st.ko('memex')}개이며, 2026년 12월 23일에 읽었습니다
+- iPhone·Android에서 Memex 받기
+- Memex는 README에 따르면 사용자가 직접 연결한 AI 제공업체로 텍스트·사진·음성 기록을 타임라인 카드로 정리하는, iPhone과 Android용 무료 오픈소스 AI 일기 앱입니다.
+- 일반 노트 앱과 달리 Memex는 AI 에이전트를 사용해 입력하거나 촬영하거나 말한 내용을 구조화된 일기 카드로 바꿉니다. 프로젝트에 따르면 항목은 Markdown 파일과 로컬 데이터베이스로 휴대폰에 남고, 사용자는 원하는 AI 모델의 API 키나 서버 주소를 추가합니다. README는 로컬 모델용 선택지로 Ollama를 들고 있습니다. 클라우드 제공업체로 보낸 내용은 휴대폰 밖으로 나갑니다.
+- [GPL-3.0 라이선스](https://github.com/memex-lab/memex/blob/main/LICENSE)의 무료 오픈소스입니다. [미국 App Store 페이지](https://apps.apple.com/us/app/memexai/id6760325170)에는 가격이 Free(무료)로 표시되어 있으며, 2026년 12월 23일에 읽었습니다
+- AI 기능에는 직접 연결하는 모델 제공업체가 필요합니다. README에는 계정이 필요한 선택형 "Memex AI" 서비스가, App Store 버전 기록에는 "Memex Model Service (pay-as-you-go)"(사용량에 따라 요금을 내는 모델 서비스)가 나오며, PromptQuorum은 memexlab.ai에서 가격을 찾지 못했습니다
+- README에 따르면 텍스트, 사진, 음성을 기록하고, AI 에이전트가 기록을 타임라인 카드로 정리하며 패턴을 차트, 타임라인, 서술형 요약으로 보여 줍니다
+- [개인정보 처리방침](https://memexlab.ai/privacy-policy)에 따르면 일기 데이터는 기기에 Markdown 파일과 로컬 SQLite 데이터베이스로 저장되고, 프롬프트는 기기에서 연결한 제공업체로 직접 전달됩니다
+- [App Store](https://apps.apple.com/app/memexai/id6760325170)(글로벌 및 별도의 [중국 App Store](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644) 페이지)와 [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)에서 받을 수 있습니다
+- 마지막 업스트림 업데이트: [GitHub 저장소](https://github.com/memex-lab/memex/commits/main) 메인 브랜치의 최신 커밋은 2026년 12월 18일, 최신 태그 릴리스는 v1.0.37(2026년 7월 11일), App Store 표시 버전은 1.0.41(2026년 11월 6일)이며 모두 2026년 12월 23일에 읽었습니다. 3개월 미업데이트 경고는 꺼져 있습니다
+- [소개 페이지](https://memexlab.ai/about)에 따르면 Haibo Wu가 시작했고 "소규모 팀과 오픈소스 기여자"가 함께 개발합니다. 프로젝트 페이지에는 회사 이름이 없고, 스토어 페이지는 판매자로 WeShop.com Limited를 표시합니다
+- GitHub 저장소의 별은 ${st.ko('memex')}개이며, 2026년 12월 23일에 읽었습니다
+- **Memex는 모든 것을 손으로 쓰고 태그를 달게 하는 대신 AI로 기록을 정리해 주는 모바일 일기 앱입니다.** [GitHub 설명](https://github.com/memex-lab/memex)은 이를 iOS와 Android용 오픈소스, 로컬 우선 AI 일기 앱이며 데이터는 기기에 남는다고 소개합니다(영어 원문의 요지). 텍스트, 사진, 음성 녹음으로 항목을 추가하면 멀티 에이전트 AI 시스템이 이를 타임라인 카드로 구조화하고, 시간이 지나면서 항목 전반에 걸친 인사이트 차트, 타임라인, 서술형 요약을 만듭니다. [홈페이지 
+- 핵심 기능: README에 따르면 텍스트, 사진, 음성을 기록하고 AI 에이전트가 이를 구조화된 타임라인 카드로 정리하며 그 전반의 패턴을 보여 줍니다
+- 데이터 저장: [개인정보 처리방침](https://memexlab.ai/privacy-policy)에 따르면 항목은 기기에 Markdown 파일과 로컬 SQLite 데이터베이스로 보관됩니다
+- AI 모델 연결: 직접 제공업체를 가져오는 방식입니다. README에는 Google Gemini, OpenAI, Anthropic Claude, AWS Bedrock, Kimi, Qwen, Doubao, Zhipu GLM, DeepSeek, MiniMax, Xiaomi MIMO, OpenRouter, [Ollama](https://ollama.com)와 선택형 Memex AI 서비스가 나옵니다. memexlab.ai는 곳에 따라 제공업체를 "10+"와 "12+"로 적고 있습니다
+- 라이선스: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)이며 소스 코드는 [github.com/memex-lab/memex](https://github.com/memex-lab/memex)에 있습니다
+- 개발자: Haibo Wu가 시작했습니다. [소개 페이지](https://memexlab.ai/about)는 그가 제품 방향, AI 워크플로, 로컬 우선 개인 기억에 대한 사고를 맡아 핵심 기여자 중 한 명으로 남아 있으며 소규모 팀과 오픈소스 기여자가 함께한다고 설명합니다
+- 프로젝트 활동: 메인 브랜치의 최신 커밋 날짜는 2026년 12월 18일입니다([커밋 기록](https://github.com/memex-lab/memex/commits/main)에서 2026년 12월 23일에 읽음). 저장소는 2026년 3월에 만들어졌습니다
+- 프로젝트 자체 페이지(개인정보 처리방침, 이용 약관, 소개, 문의 페이지. 2026년 12월 23일에 읽음)에는 회사, 등록 주소, 국가가 나와 있지 않습니다. [App Store 페이지](https://apps.apple.com/us/app/memexai/id6760325170)는 판매자를 WESHOP.COM LIMITED로, 저작권 표기를 "© 2025 Memex Contributors"로 표시하고, [Google Play 페이지](https://play.google.com/store/apps/details?id=com.meme
+- Memex의 기능은 기록, AI 기반 정리, 그리고 결과 데이터를 사용자 기기에 보관하는 데 맞춰져 있습니다. 아래 목록은 2026년 12월 23일에 읽은 [GitHub README](https://github.com/memex-lab/memex), [홈페이지](https://memexlab.ai), [변경 내역](https://memexlab.ai/changelog)을 따랐으며, PromptQuorum은 이 기능들을 테스트하지 않았습니다.
+- **다양한 형식의 기록** — 텍스트, 사진, 음성 녹음으로 일기 항목을 추가합니다. 홈페이지는 사진에 대한 기기 내 OCR과 이미지 라벨링을 언급합니다
+- **기기 내 음성 인식** — 변경 내역에 따르면 음성 입력은 기본적으로 기기 내 음성 모델을 쓰고 클라우드 모델로 바꿀 수도 있습니다. 처음 사용할 때 약 230MB의 모델을 한 번 내려받아야 하며, 변경 내역은 중국어, 영어, 일본어, 한국어, 광둥어를 나열합니다
+- **멀티 에이전트 정리** — README에 따르면 대화형 에이전트 하나가 전문 스킬과 하위 에이전트를 조율해, 원본 기록을 단순 노트 목록이 아니라 유형이 있는 타임라인 카드로 바꿉니다
+- **패턴 인사이트와 P.A.R.A. 분류** — README에 따르면 앱은 항목 전반에 걸친 차트, 타임라인, 서술형 요약을 만들고 지식을 Projects, Areas, Resources, Archives로 분류합니다
+- **AI 동반자 캐릭터** — README에 따르면 각자 성격을 가진 캐릭터를 만들어 새 카드에 댓글을 달게 하고 대화할 수 있으며, SillyTavern 형식의 캐릭터 카드를 가져올 수 있습니다
+- **사용자 정의 에이전트** — README에 따르면 이벤트 트리거, 사용자 프롬프트, 에이전트별 모델, HTTP 요청을 포함해 JavaScript를 실행하는 스킬로 직접 에이전트를 정의할 수 있습니다
+- **저장, 내보내기, 앱 잠금** — 기록, 카드, 파생 지식은 로컬에 저장됩니다. README는 Markdown 파일로의 원클릭 내보내기와 생체 인식 앱 잠금을 설명합니다
+- **직접 연결하는 제공업체** — 자신의 키로 OpenAI, Anthropic, Google Gemini, Ollama 또는 나열된 다른 제공업체를 연결합니다. 개인정보 처리방침에 따르면 프롬프트는 기기에서 그 제공업체로 직접 전달되며 제공업체의 약관이 적용됩니다
+- **선택형 백업과 동기화** — [개인정보 처리방침](https://memexlab.ai/privacy-policy)에 따르면 iCloud Drive, 사용자 지정 폴더, 앱 저장소로 백업할 수 있습니다
+- **커뮤니티 지원** — [Discord 서버](https://discord.gg/TJGpXwn85F)와 GitHub 이슈 트래커
+- README 표는 Ollama를 "OpenAI-compatible (local)"로 적고 기기에서 로컬로 모델을 실행할 수 있다고 설명하며, 홈페이지 FAQ는 Memex가 Ollama로 완전한 오프라인 사용을 지원한다고 밝힙니다(영어 원문의 요지). PromptQuorum은 Ollama 설정을 테스트하지 않았습니다. README에 따르면 제공업체, API 키, 기본 URL은 모델 설정 화면에서 입력합니다. 클라우드 제공업체를 쓰면 Memex가 AI 분석을 위해 보낸 내용이 그 제공업체의 서버로 갑니다. 아래 "휴대폰 밖으로 나가는 
+- iPhone·Android에서 Memex 받기
+- **Memex는 App Store와 Google Play로 배포되는 일반적인 스토어 설치 앱이며 터미널 작업이 필요 없습니다.** 아래 링크는 2026년 12월 23일에 읽은 [memexlab.ai](https://memexlab.ai)와 [README](https://github.com/memex-lab/memex)에서 가져왔습니다.
+- [App Store의 Memex](https://apps.apple.com/app/memexai/id6760325170)
+- [중국 App Store의 Memex](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)
+- [Google Play의 Memex](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- 버전과 업데이트 날짜는 모두 2026년 12월 23일에 읽었습니다. [미국 App Store 페이지](https://apps.apple.com/us/app/memexai/id6760325170)에는 버전 1.0.41(2026년 11월 6일), 판매자 WESHOP.COM LIMITED, iOS 15.5 이상, 스토어 언어 영어와 중국어 간체, 미국 스토어 기준 평점 3개에 5.0점이 표시됩니다. Google Play 페이지에는 2026년 8월 24일 업데이트와 다운로드 1K+가 표시됩니다. 가장 최근에 게시된 [GitHub 릴리스](
+- **App Store는 Memex를 무료로 표시하며 memexlab.ai에는 가격 페이지가 없습니다.** 2026년 12월 23일에 읽은 페이지(홈페이지, 개인정보 처리방침, 이용 약관, 소개, 문의, 변경 내역) 어디에도 구독, 일회성 가격, 유료 등급은 나와 있지 않습니다. AI 사용에는 별도 비용이 듭니다. OpenAI, Anthropic, Google Gemini 같은 클라우드 제공업체는 자체 약관에 따라 API 사용량을 청구하고, Ollama는 직접 가진 하드웨어에서 실행하는 소프트웨어입니다.
+- 라이선스: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)은 소프트웨어나 수정본을 배포할 때 조건이 적용되는 카피레프트 오픈소스 라이선스이며, [이용 약관](https://memexlab.ai/terms)(최종 업데이트 2026년 4월 29일)은 코드에 대한 권리에 이 라이선스가 적용된다고 밝힙니다. 법률 자문이 아닙니다
+- Memex AI: README는 "Memex AI"를 일기 데이터는 로컬에 남는 선택형 계정 기반 모델 접근으로 소개합니다. App Store 버전 기록에는 1.0.32(2026년 6월 2일)에 "Memex Model Service (pay-as-you-go)"(사용량 기반 결제)가, 1.0.34(2026년 6월 9일)에 충전 안내와 더 명확한 가격 및 사용량 추정 표시가 나옵니다. PromptQuorum은 memexlab.ai에서 가격표를 찾지 못했고 테스트하지도 않았습니다
+- 웹사이트 [개인정보 처리방침](https://memexlab.ai/privacy-policy)(최종 업데이트 2026년 4월 29일)은 앱 데이터가 기기에 Markdown과 SQLite로 보관되고, 핵심 제품에는 Memex 계정이 필요 없으며, 연결한 제공업체로 보내는 프롬프트는 기기에서 그 제공업체로 직접 전달되어 제공업체의 약관이 적용된다고 밝힙니다
+- [이용 약관](https://memexlab.ai/terms)은 웹사이트 콘텐츠와 오픈소스 자료를 보증 없이 "있는 그대로" 제공합니다
+- 프로젝트 페이지에는 회사, 등록 주소, 국가, 개인정보 감독 기관이 나와 있지 않습니다. 개인정보 처리방침은 질문이 있으면 문의 페이지와 GitHub 저장소를 이용하라고 안내합니다
+- 개인정보 처리방침에 따르면 memexlab.ai 웹사이트는 Google Analytics를 사용합니다. 저장소의 [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)는 앱에 분석, 추적, 광고 SDK가 없다고 밝힙니다
+- 법률, 규정 준수, 데이터 거주 요건이 Memex를 운영하는 조직의 등록지에 달려 있다면, PromptQuorum은 프로젝트 자체 페이지만으로 이를 확인할 수 없었습니다. 스토어 페이지는 WeShop.com Limited를 표시하지만 프로젝트 페이지는 그 관계에 대해 아무 말도 하지 않습니다. 의존하기 전에 [문의 페이지](https://memexlab.ai/contact)나 [GitHub 이슈](https://github.com/memex-lab/memex/issues)로 프로젝트에 확인하십시오.
+- **Memex는 일기 데이터를 기기에 저장하지만 여러 기능이 네트워크를 사용합니다.** 이 섹션은 프로젝트 자체 문서가 밝히는 내용을 나열하며 각 문서는 2026년 12월 23일에 읽었습니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다.
+- AI 제공업체: 저장소의 [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)(최종 업데이트 2026-03-18)는 입력한 텍스트(기록과 음성 전사), 사진 메타데이터와 기기 내 OCR로 추출한 텍스트, 해당 기능을 켠 경우의 건강·운동 요약, 타임라인 카드 내용이 기기에서 선택한 제공업체로 전송될 수 있다고 밝힙니다
+- Memex AI 서비스: README는 이 선택형 서비스가 모델 요청만 중계하고 일기를 저장하지 않는다고 밝힙니다. 위 저장소 정책은 데이터가 중간 서버를 거치지 않는다고 밝히는데, 이 날짜는 사용량 기반 결제 서비스를 소개한 App Store 노트(2026년 6월 2일)보다 앞섭니다. PromptQuorum은 둘을 조정하는 문서를 읽지 못했으니 중요하다면 프로젝트에 문의하십시오
+- 음성: 변경 내역에 따르면 기기 내 음성 인식이 기본이며 클라우드 모델을 쓰는 옵션이 있습니다
+- 위치 정보: README에 따르면 선택 설정을 켜면 기기 GPS와 사용자가 고른 역지오코딩 제공업체(OpenStreetMap/Nominatim 또는 Amap)로 현재 도시와 동네를 에이전트 대화에 붙입니다
+- 모델 다운로드: 변경 내역에 따르면 기기 내 음성 모델은 약 230MB를 한 번 내려받습니다
+- 스토어 표시: App Store 개인정보 라벨은 개발자가 이 앱에서 어떤 데이터도 수집하지 않는다고 표시하고, Google Play 데이터 보안 섹션은 수집·공유하는 데이터가 없다고 표시합니다. 둘 다 개발자의 신고 내용이며 PromptQuorum이 측정한 것이 아닙니다
+- README와 홈페이지는 데이터가 기기를 떠나지 않는다거나 어떤 서버에도 업로드되지 않는다는 넓은 표현을 쓰면서, 같은 문서에서 프롬프트가 사용자가 고른 제공업체로 간다고도 밝힙니다. PromptQuorum은 이 넓은 표현을 위의 제공업체 데이터 흐름과 함께 읽으며, 프로젝트 자체의 주장으로 전합니다.
+- Memex가 맞는지는 항목을 기기에 두는 AI 정리형 일기를 원하는지, 그리고 직접 AI 제공업체를 연결하는 데 거부감이 없는지에 달려 있습니다.
+- 텍스트, 사진, 음성을 기록하면 단순 노트 목록이 아니라 구조화된 카드로 자동 정리해 주는 일기 앱을 원합니다
+- 일기 데이터가 업체 서버가 아니라 내 휴대폰에 Markdown과 SQLite로 저장되기를 원하며, AI 분석을 위해 보낸 내용이 선택한 제공업체로 간다는 점을 받아들일 수 있습니다
+- OpenAI, Anthropic, Google Gemini 같은 제공업체의 API 키가 이미 있거나 만들 의향이 있고, 휴대폰이 접속할 수 있는 Ollama 같은 모델 서버가 있습니다
+- 애플리케이션 자체가 닫힌 바이너리가 아니라 오픈소스(GPL-3.0)이며 직접 살펴볼 수 있기를 원합니다
+- 기다리거나 다른 선택지를 보는 편이 나은 경우
+- 자체 페이지에 회사 이름, 등록 주소, 지원 계약이 있는 업체가 필요합니다. 프로젝트 페이지에는 아무것도 없고, 스토어 페이지는 WeShop.com Limited를 표시하지만 그 역할을 설명하지 않습니다
+- AI 제공업체 계정이나 키를 관리하고 싶지 않습니다. 앱은 직접 연결하는 제공업체에 의존하고 선택형 Memex AI 서비스는 계정이 필요하며, PromptQuorum은 그 가격을 찾지 못했습니다
+- 설정 없이 AI 정리가 내 하드웨어 안에 머물기를 원합니다. 그러려면 Ollama 같은 로컬 모델 서버를 직접 구성해야 하며 PromptQuorum은 이를 테스트하지 않았습니다
+- 데스크톱이나 웹 클라이언트가 필요합니다. PromptQuorum은 찾지 못했고 README는 iOS와 Android만 나열합니다
+- 네트워크 동작에 대한 서면 보증이 필요합니다. 선택형 위치, Memex AI, 모델 다운로드 기능도 위에서 설명한 대로 네트워크를 사용합니다
+- Memex는 로컬 우선 저장과 선택형 AI 기능을 결합한 노트·일기형 앱 중 하나입니다. 이 분야의 다른 선택지와 어떻게 다른지 정리했으며, 전체 목록은 [로컬 AI 디렉터리](/ko/directory)에서 볼 수 있습니다.
+- **[Hillnote](https://hillnote.com)** — Mac, Windows, iPhone, Android용 Markdown 노트 작업 공간으로, Ollama와 Apple Intelligence를 통한 기기 내 AI와 선택형 클라우드 모델을 제공합니다. Memex보다 지원 플랫폼이 넓지만 오픈소스 라이선스는 명시되어 있지 않습니다. [Hillnote 리뷰](/ko/power-local-llm/hillnote-review)를 참고하십시오.
+- **[Trilium Notes](https://triliumnotes.org)** — 데스크톱이나 자체 호스팅 서버용 무료 AGPL-3.0 계층형 노트 앱이자 개인 지식 베이스이며, Ollama, LM Studio, 클라우드 제공업체를 통한 선택형 AI 채팅을 제공합니다. Memex처럼 모바일 우선이 아니라 데스크톱 우선입니다. [Trilium Notes 리뷰](/ko/power-local-llm/trilium-notes-review)를 참고하십시오.
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — Mac과 Windows용 무료 MIT 라이선스 리서치 노트북으로, Ollama나 다른 설정된 제공업체로 내 문서에 대한 질문에 인용과 함께 답합니다. 일기 앱이 아니라 문서 Q&A 도구입니다. [AI Notebook 리뷰](/ko/power-local-llm/ai-notebook-review)를 참고하십시오.
+- **[Logseq](https://logseq.com)** — AI 에이전트가 기록을 분류해 주는 Memex와 달리 직접 노트를 쓰는 오픈소스 아웃라이너입니다. 지원 플랫폼, 라이선스, 동기화 옵션은 [Logseq 리뷰](/ko/power-local-llm/logseq-review)를 참고하십시오.
+- **[AI Indigo의 Memex 글](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — 2026년 7월 18일 날짜의 제3자 기사로 2026년 12월 23일에 읽었습니다. 직접 모델 제공업체와 결제가 필요하고, 모바일 전용이며, 백업은 사용자 몫이고, AI 분류는 확률적이라 항목을 엉뚱한 곳에 둘 수 있다는 점을 단점으로 꼽습니다. 직접 측정한 네트워크 결과는 싣지 않았습니다.
+- 이것은 AI 보조 노트·일기 앱의 전체 목록이 아닙니다. Memex 자체 항목을 포함해 정기적으로 갱신되는 전체 목록은 [로컬 AI 디렉터리](/ko/directory)를 참고하십시오.
+- 2026년 12월 23일에 읽은 [README](https://github.com/memex-lab/memex)에 따르면 Memex([memexlab.ai](https://memexlab.ai))는 AI 에이전트와 사용자가 연결한 모델 제공업체로 기록한 텍스트, 사진, 음성 메모를 타임라인 카드로 정리하는, iPhone과 Android용 무료 오픈소스 AI 일기 앱입니다.
+- Memex는 memex.ai와 같은 제품입니까?
+- 아닙니다. [홈페이지 FAQ](https://memexlab.ai)에 따르면 memexlab.ai의 Memex 일기 앱은 memex.ai, 스펙 기반 코딩 도구, 암호화폐 토큰 프로젝트, 같은 이름을 쓰는 다른 제품과 다릅니다. 설치하기 전에 도메인과 GitHub 저장소(memex-lab/memex)를 확인하십시오.
+- [미국 App Store 페이지](https://apps.apple.com/us/app/memexai/id6760325170)에는 가격이 Free(무료)로 표시되어 있으며 2026년 12월 23일에 읽었고, memexlab.ai에는 가격 페이지가 없습니다. AI 기능은 연결한 제공업체를 통해서만 비용이 들며 해당 제공업체가 청구합니다. Ollama는 직접 가진 하드웨어에서 실행하는 소프트웨어입니다.
+- README에는 계정 기반 모델 접근을 제공하는 선택형 "Memex AI" 서비스가 나오고, App Store 버전 기록에는 1.0.32(2026년 6월 2일)에 "Memex Model Service (pay-as-you-go)"(사용량 기반 결제)가 나옵니다. PromptQuorum은 memexlab.ai에서 가격표를 찾지 못했고 테스트하지도 않았습니다.
+- [개인정보 처리방침](https://memexlab.ai/privacy-policy)에 따르면 기록과 카드는 기기에 Markdown 파일과 로컬 SQLite 데이터베이스로 저장되며 핵심 제품에는 Memex 계정이 필요 없습니다. AI 분석을 위해 보낸 내용은 연결한 제공업체로 가는데 이는 별개의 데이터 흐름이니 "휴대폰 밖으로 나가는 데이터"를 참고하십시오. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다.
+- Memex는 AI 제공업체로 어떤 데이터를 보냅니까?
+- 저장소의 [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)(최종 업데이트 2026-03-18)에 따르면 입력한 텍스트(기록과 음성 전사), 사진 메타데이터와 OCR 텍스트, 해당 기능을 켠 경우의 건강·운동 요약, 타임라인 카드 내용이 기기에서 선택한 제공업체로 직접 전송될 수 있습니다.
+- Memex는 완전히 오프라인으로 실행할 수 있습니까?
+- 홈페이지 FAQ는 Memex가 Ollama로 완전한 오프라인 사용을 지원한다고 밝히고(영어 원문의 요지), README는 Ollama를 로컬 제공업체로 나열합니다. PromptQuorum은 이를 테스트하지 않았습니다. 클라우드 제공업체는 Memex가 AI 분석을 위해 보낸 내용을 받으며, 선택형 위치, Memex AI, 모델 다운로드 기능도 네트워크를 사용합니다.
+- 프로젝트 페이지에는 회사 이름이 없습니다. [소개 페이지](https://memexlab.ai/about)는 Haibo Wu가 제품을 시작했고 핵심 기여자 중 한 명으로 남아 있으며 "소규모 팀과 오픈소스 기여자"와 함께한다고 밝힙니다. App Store는 판매자를 WESHOP.COM LIMITED로, Google Play는 개발자를 Weshop.com Limited로 표시하며 홍콩 주소를 보여 주는데, 프로젝트는 이 관계를 설명하지 않습니다.
+- GitHub 저장소의 [LICENSE 파일](https://github.com/memex-lab/memex/blob/main/LICENSE)에 따르면 GPL-3.0입니다. 이 라이선스는 소프트웨어나 수정본을 배포할 때의 조건을 정합니다. 법률 자문이 아닙니다.
+- Memex는 어떤 플랫폼과 언어를 지원합니까?
+- iPhone(글로벌 및 중국 App Store 페이지, 미국 페이지에는 "Only for iPhone", 즉 iPhone 전용이라고 표시)과 Android(Google Play)입니다. PromptQuorum은 별도의 데스크톱이나 웹 클라이언트를 찾지 못했습니다. 미국 App Store는 영어와 중국어 간체를 나열하고, README의 소스 폴더에는 독일어, 일본어, 한국어를 포함한 더 많은 인터페이스 언어가 있으며, 변경 내역은 일본어와 한국어의 기기 내 음성 인식을 나열합니다. 이에 의존하기 전에 앱 안의 언어 목록을 확인하십시오
+- 기능 목록과 FAQ가 있는 공식 홈페이지, 2026년 12월 23일에 읽음.
+- 소스 코드 저장소: README, 라이선스, 별 개수, 릴리스 기록, 커밋 기록. 2026년 12월 23일에 읽음.
+- 웹사이트 개인정보 처리방침, 최종 업데이트 2026년 4월 29일: 기기 내 Markdown/SQLite 저장, 직접 연결하는 제공업체 데이터 흐름, 백업 옵션, 웹사이트 분석.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- 저장소 개인정보 처리방침, 최종 업데이트 2026-03-18: 제공업체로 보내는 데이터, 권한, 기기 내 처리, 분석 관련 설명.
+- https://memexlab.ai/terms
+- 최종 업데이트 2026년 4월 29일: 코드에 대한 GPL-3.0과 있는 그대로 제공 조항.
+- 제품을 시작한 Haibo Wu를 밝히고 Memex가 소규모 팀과 오픈소스 기여자에 의해 개발된다고 설명.
+- https://memexlab.ai/contact
+- 지원 채널: GitHub 이슈와 Discord.
+- https://memexlab.ai/changelog
+- https://apps.apple.com/us/app/memexai/id6760325170
+- 미국 스토어 페이지: 버전 1.0.41, 판매자, 가격, 평점, 버전 기록, 개인정보 라벨.
+- Google Play 페이지: 업데이트 날짜, 다운로드 수, 개발자, 데이터 보안 섹션.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- 2026년 7월 18일 날짜의 제3자 글로, 단점을 나열하고 Obsidian과 비교.
+- [로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 목록으로, 위에서 다룬 다른 노트·일기 앱과 함께 Memex의 디렉터리 항목이 있습니다.
+- [Hillnote 리뷰](/ko/power-local-llm/hillnote-review) — Ollama와 Apple Intelligence를 통한 기기 내 AI를 갖춘, 더 많은 플랫폼의 Markdown 노트 작업 공간.
+- [Trilium Notes 리뷰](/ko/power-local-llm/trilium-notes-review) — 데스크톱이나 자체 호스팅 서버용 무료 AGPL-3.0 계층형 지식 베이스.
+- [AI Notebook 리뷰](/ko/power-local-llm/ai-notebook-review) — Mac과 Windows용 무료 MIT 라이선스 문서 Q&A 노트북.
+- [Logseq 리뷰](/ko/power-local-llm/logseq-review) — 로컬 우선 노트를 갖춘 오픈소스 아웃라이너.
+- Pessoas que querem manter um diário pessoal no celular, com entradas organizadas por IA, e saber para onde vão os dados
+- Memex: análise deste diário de IA de código aberto para iPhone e Android
+- Análise do Memex: diário de IA de código aberto, iPhone
+- O Memex ([memexlab.ai](https://memexlab.ai), código-fonte em [github.com/memex-lab/memex](https://github.com/memex-lab/memex)) é um app de diário gratuito e de código aberto para iPhone e Android. Segundo o [README](https://github.com/memex-lab/memex), lido em 23 de dezembro de 2026, você registra t
+- O que é o Memex? Diário de IA gratuito e de código aberto para iPhone e Android. A análise reúne o que dizem o README e as páginas das lojas.
+- app de diário com IA de código aberto
+- app de diário local-first
+- **Segundo o [README](https://github.com/memex-lab/memex), lido em 23 de dezembro de 2026, o Memex é um diário gratuito de código aberto (GPL-3.0) para iPhone e Android que organiza texto, fotos e voz em cartões cronológicos com modelos de IA que você mesmo conecta.** A PromptQuorum não o testou.
+- O Memex é um app de diário com IA de código aberto para iPhone e Android. A [página na App Store dos EUA](https://apps.apple.com/us/app/memexai/id6760325170) mostra o preço «Free» (grátis), lido em 23 de dezembro de 2026. Os recursos de IA exigem um provedor de modelos que você conecta; o README tam
+- Código aberto sob GPL-3.0, segundo o [arquivo LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE); segundo o projeto, o produto básico não exige conta Memex
+- Disponível na App Store (páginas global e da China) e no Google Play
+- Segundo a política de privacidade, os dados do diário ficam no aparelho como arquivos Markdown e um banco SQLite local
+- Seu próprio provedor (OpenAI, Anthropic, Google Gemini, Ollama e outros); o conteúdo enviado para análise de IA vai para esse provedor
+- Última atualização do projeto: último commit do ramo principal datado de 18 de dezembro de 2026, portanto sem aviso de abandono
+- O repositório do GitHub mostra ${st.pt('memex')} estrelas, lido em 23 de dezembro de 2026
+- Baixar o Memex para iPhone e Android
+- Memex: preço, licença e privacidade
+- Memex versus outros apps de diário e notas com IA
+- O Memex é um app de diário com IA gratuito e de código aberto para iPhone e Android que, segundo o README, organiza registros de texto, foto e voz em cartões de linha do tempo com um provedor de IA que você mesmo conecta.
+- Em vez de um simples app de notas, o Memex usa agentes de IA que transformam o que você digita, fotografa ou diz em cartões de diário estruturados. Segundo o projeto, as entradas ficam no seu celular como arquivos Markdown e um banco de dados local, e você informa uma chave de API ou o endereço de u
+- Gratuito e de código aberto sob a [licença GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE); a [página da App Store dos EUA](https://apps.apple.com/us/app/memexai/id6760325170) mostra o preço «Free» (grátis), lido em 23 de dezembro de 2026
+- Os recursos de IA exigem um provedor de modelos que você conecta. O README cita um serviço opcional «Memex AI» vinculado a uma conta, e o histórico de versões da App Store lista um «Memex Model Service (pay-as-you-go)» (serviço de modelos pago por uso); a PromptQuorum não encontrou preço em memexlab
+- Registra texto, fotos e voz; agentes de IA organizam os registros em cartões de linha do tempo e, segundo o README, mostram padrões como gráficos, linhas do tempo e resumos narrativos
+- Segundo a [política de privacidade](https://memexlab.ai/privacy-policy), os dados do diário ficam no aparelho como arquivos Markdown e um banco SQLite local, e os prompts vão direto do seu aparelho para o provedor conectado
+- Disponível na [App Store](https://apps.apple.com/app/memexai/id6760325170) (página global e uma página separada da [App Store da China](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)) e no [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- Última atualização do projeto: o último commit do ramo principal do [repositório do GitHub](https://github.com/memex-lab/memex/commits/main) é datado de 18 de dezembro de 2026; a última versão marcada é v1.0.37 (11 de julho de 2026) e a App Store mostra a versão 1.0.41 (6 de novembro de 2026), tudo 
+- Iniciado por Haibo Wu, com «uma pequena equipe e colaboradores de código aberto» segundo a [página Sobre](https://memexlab.ai/about); as páginas do projeto não nomeiam nenhuma empresa, enquanto as páginas das lojas citam a WeShop.com Limited como vendedora
+- O repositório do GitHub mostra ${st.pt('memex')} estrelas, lido em 23 de dezembro de 2026
+- **O Memex é um app móvel de diário que usa IA para organizar o que você registra, em vez de deixar que você escreva e etiquete tudo à mão.** A própria [descrição no GitHub](https://github.com/memex-lab/memex) o apresenta como um diário de IA de código aberto e local-first para iOS e Android, cujos d
+- Função principal: um diário que registra texto, fotos e voz e usa agentes de IA para organizá-los em cartões de linha do tempo estruturados e mostrar padrões, segundo o README
+- Armazenamento: as entradas ficam no aparelho como arquivos Markdown mais um banco SQLite local, segundo a [política de privacidade](https://memexlab.ai/privacy-policy)
+- Acesso a modelos de IA: seu próprio provedor. O README cita Google Gemini, OpenAI, Anthropic Claude, AWS Bedrock, Kimi, Qwen, Doubao, Zhipu GLM, DeepSeek, MiniMax, Xiaomi MIMO, OpenRouter e [Ollama](https://ollama.com), além do serviço opcional Memex AI; memexlab.ai indica «10+» e «12+» provedores e
+- Licença: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), com código-fonte em [github.com/memex-lab/memex](https://github.com/memex-lab/memex)
+- Criador: iniciado por Haibo Wu; a [página Sobre](https://memexlab.ai/about) descreve Haibo Wu como um dos principais colaboradores, com foco na direção do produto, nos fluxos de trabalho de IA e na reflexão sobre memória pessoal local-first, ao lado de uma pequena equipe e de colaboradores de código
+- Atividade do projeto: o último commit do ramo principal é datado de 18 de dezembro de 2026 (lido em 23 de dezembro de 2026 no [histórico de commits](https://github.com/memex-lab/memex/commits/main)); o repositório foi criado em março de 2026
+- As páginas do próprio projeto (política de privacidade, termos, Sobre e contato, lidas em 23 de dezembro de 2026) não nomeiam empresa, endereço registrado nem país. A [página da App Store](https://apps.apple.com/us/app/memexai/id6760325170) cita como vendedora a WESHOP.COM LIMITED e «© 2025 Memex Co
+- Os recursos do Memex giram em torno de registro, organização com IA e manutenção dos dados no seu próprio aparelho. A lista segue o [README do GitHub](https://github.com/memex-lab/memex), a [página inicial](https://memexlab.ai) e o [registro de alterações](https://memexlab.ai/changelog), lidos em 23
+- **Registro em vários formatos** — adicione entradas como texto, fotos ou gravações de voz; a página inicial menciona OCR e rotulagem de imagens no aparelho para as fotos
+- **Reconhecimento de voz no aparelho** — segundo o registro de alterações, a entrada de voz usa por padrão um modelo no aparelho, com opção de modelos na nuvem; o primeiro uso exige um download único de modelo de cerca de 230 MB, e o registro cita chinês, inglês, japonês, coreano e cantonês
+- **Organização multiagente** — segundo o README, um agente conversacional coordena habilidades especializadas e subagentes que transformam registros brutos em cartões de linha do tempo tipados, em vez de uma lista plana de notas
+- **Padrões e arquivamento P.A.R.A.** — segundo o README, o app gera gráficos, linhas do tempo e resumos sobre várias entradas e arquiva o conhecimento em Projects, Areas, Resources e Archives
+- **Personagens companheiros de IA** — segundo o README, você pode criar personagens com personalidade própria que comentam os novos cartões e conversam com você; cartões de personagem no formato SillyTavern podem ser importados
+- **Agentes personalizados** — segundo o README, você define seus próprios agentes com gatilhos por eventos, prompts próprios, um modelo por agente e habilidades que podem executar JavaScript, inclusive requisições HTTP
+- **Armazenamento, exportação e bloqueio** — entradas, cartões e conhecimento derivado ficam armazenados localmente; o README descreve a exportação com um toque como arquivos Markdown e um bloqueio biométrico do app
+- **Seu próprio provedor** — conecte OpenAI, Anthropic, Google Gemini, Ollama ou outro provedor listado com a sua chave; segundo a política de privacidade, os prompts vão direto do seu aparelho para esse provedor, sob os termos dele
+- **Backup e sincronização opcionais** — backup no iCloud Drive, em uma pasta personalizada ou no armazenamento do app, segundo a [política de privacidade](https://memexlab.ai/privacy-policy)
+- **Suporte da comunidade** — um [servidor do Discord](https://discord.gg/TJGpXwn85F) e o rastreador de issues do GitHub
+- A tabela do README classifica o Ollama como «OpenAI-compatible (local)» com a indicação de executar modelos localmente no aparelho, e o FAQ da página inicial diz que o Memex oferece suporte ao Ollama para uso totalmente offline (tradução livre). A PromptQuorum não testou uma configuração com Ollama;
+- Baixar o Memex para iPhone e Android
+- **O Memex é distribuído pela App Store e pelo Google Play, uma instalação normal de loja, sem etapa de terminal.** Os links abaixo vêm de [memexlab.ai](https://memexlab.ai) e do [README](https://github.com/memex-lab/memex), lidos em 23 de dezembro de 2026.
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- Versões e datas de atualização, todas lidas em 23 de dezembro de 2026: a [página da App Store dos EUA](https://apps.apple.com/us/app/memexai/id6760325170) mostra a versão 1.0.41 (6 de novembro de 2026), a vendedora WESHOP.COM LIMITED, iOS 15.5 ou posterior, inglês e chinês simplificado como idiomas 
+- Memex: preço, licença e privacidade
+- **A App Store lista o Memex como gratuito, e memexlab.ai não tem página de preços.** Entre as páginas lidas em 23 de dezembro de 2026 (início, política de privacidade, termos, Sobre, contato e registro de alterações), nenhuma menciona assinatura, preço único ou plano pago. O uso de IA tem custos pró
+- Licença: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE), uma licença de código aberto com copyleft cujas condições se aplicam se você distribuir o software ou uma versão modificada; os [termos de serviço](https://memexlab.ai/terms) (última atualização em 29 de abril de 2026) dizem q
+- Memex AI: o README apresenta «Memex AI» como acesso opcional a modelos, vinculado a uma conta, com os dados do diário continuando locais, e o histórico de versões da App Store lista um «Memex Model Service (pay-as-you-go)» (pago por uso) na versão 1.0.32 (2 de junho de 2026) e instruções de recarga 
+- A [política de privacidade](https://memexlab.ai/privacy-policy) do site (última atualização em 29 de abril de 2026) diz que os dados do app ficam no aparelho como Markdown e SQLite, que o produto básico não exige conta Memex e que os prompts enviados a um provedor conectado vão direto do seu aparelh
+- Os [termos de serviço](https://memexlab.ai/terms) fornecem o conteúdo do site e os materiais de código aberto «como estão», sem garantia
+- As páginas do projeto não nomeiam empresa, endereço registrado, país nem autoridade de proteção de dados; a política de privacidade encaminha dúvidas à página de contato e ao repositório do GitHub
+- O site memexlab.ai usa Google Analytics, segundo sua política de privacidade; o arquivo [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) do repositório diz que o app não inclui SDKs de análise, rastreamento ou publicidade
+- Se um requisito jurídico, de conformidade ou de residência de dados depender de onde a organização por trás do Memex está registrada, a PromptQuorum não conseguiu estabelecer isso a partir das páginas do projeto. As páginas das lojas citam a WeShop.com Limited, e as páginas do projeto nada dizem sob
+- **O Memex armazena os dados do diário no aparelho, mas vários recursos usam a rede.** Esta seção reúne o que dizem os documentos do próprio projeto, cada um lido em 23 de dezembro de 2026; a PromptQuorum não inspecionou o tráfego de rede.
+- Provedor de IA: o arquivo [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) do repositório (última atualização em 18/03/2026) diz que o texto que você digita (entradas e transcrições de voz), os metadados de fotos e o texto extraído por OCR no aparelho, os resumos d
+- Serviço Memex AI: o README diz que esse serviço opcional apenas repassa solicitações de modelo e não armazena o diário. A política do repositório diz que os dados não passam por um servidor intermediário, e é anterior às notas da App Store (2 de junho de 2026) que introduzem o serviço pago por uso; 
+- Voz: segundo o registro de alterações, o reconhecimento de voz no aparelho é o padrão, com opção de modelos na nuvem
+- Contexto de localização: segundo o README, uma configuração opcional anexa sua cidade e bairro atuais às conversas com os agentes, usando o GPS do aparelho e um provedor de geocodificação reversa à sua escolha (OpenStreetMap/Nominatim ou Amap)
+- Downloads de modelos: o modelo de voz no aparelho é um download único de cerca de 230 MB, segundo o registro de alterações
+- Rótulos das lojas: o rótulo de privacidade da App Store diz que o desenvolvedor não coleta dados do app, e a seção de segurança dos dados do Google Play não mostra dados coletados nem compartilhados; são declarações do desenvolvedor, não medidas pela PromptQuorum
+- O README e a página inicial usam formulações amplas (os dados nunca saem do aparelho, nada é enviado a um servidor), e os mesmos documentos dizem que os prompts vão ao provedor que você escolher. A PromptQuorum lê essas formulações amplas junto com o fluxo para o provedor descrito acima e as apresen
+- Se o Memex serve para você depende de querer um diário organizado por IA que mantenha as entradas no seu aparelho e de se sentir à vontade para conectar o seu próprio provedor de IA.
+- Você quer um app de diário que registre texto, fotos e voz e os organize automaticamente em cartões estruturados, em vez de uma lista plana de notas
+- Você quer seus dados de diário como Markdown e SQLite no seu próprio celular, e não no servidor de um fornecedor, e aceita que o conteúdo enviado para análise de IA vá ao provedor que você escolher
+- Você já tem, ou está disposto a criar, uma chave de API da OpenAI, Anthropic, Google Gemini ou de um provedor semelhante, ou um servidor de modelos como o Ollama que o seu celular consiga alcançar
+- Você quer que o próprio aplicativo seja de código aberto (GPL-3.0) e inspecionável, e não um binário fechado
+- Você precisa de um fornecedor com empresa nomeada, endereço registrado ou contrato de suporte nas próprias páginas: as do projeto não nomeiam nenhum, e as páginas das lojas citam a WeShop.com Limited sem explicar seu papel
+- Você não quer gerenciar conta nem chave em um provedor de IA: o app depende de um provedor que você conecta, e o serviço Memex AI opcional é vinculado a uma conta; a PromptQuorum não encontrou preço
+- Você quer organização por IA no seu próprio hardware sem configuração: isso exige configurar você mesmo um servidor de modelos local como o Ollama, que a PromptQuorum não testou
+- Você quer um cliente desktop ou web: a PromptQuorum não encontrou nenhum, e o README lista apenas iOS e Android
+- Você precisa de garantias por escrito sobre o comportamento de rede: os recursos opcionais de localização, Memex AI e download de modelo também usam a rede, como descrito acima
+- Memex versus outros apps de diário e notas com IA
+- O Memex é um de vários apps de notas e diário que combinam armazenamento local-first com recursos de IA opcionais. Veja como ele se posiciona frente a outras opções; consulte o [diretório de IA local](/pt/directory) para o catálogo completo.
+- **[Hillnote](https://hillnote.com)** — um espaço de notas Markdown para Mac, Windows, iPhone e Android com IA no aparelho via Ollama e Apple Intelligence, mais modelos na nuvem opcionais; cobertura de plataformas maior que a do Memex, mas sem licença de código aberto indicada. Veja a [análise do Hil
+- **[Trilium Notes](https://triliumnotes.org)** — um app gratuito, sob AGPL-3.0, de notas hierárquicas e base de conhecimento pessoal para desktop ou servidor próprio, com chat de IA opcional via Ollama, LM Studio ou provedores na nuvem; voltado ao desktop, e não ao celular como o Memex. Veja a [análi
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — um caderno de pesquisa gratuito, sob licença MIT, para Mac e Windows que responde perguntas sobre os seus próprios documentos com citações, via Ollama ou outro provedor configurado; uma ferramenta de perguntas e respostas sobre documentos, e
+- **[Logseq](https://logseq.com)** — um outliner de código aberto para escrever você mesmo as notas, ao contrário do Memex, em que agentes de IA arquivam seus registros; plataformas, licença e opções de sincronização estão na [análise do Logseq](/pt/power-local-llm/logseq-review).
+- **[Artigo da AI Indigo sobre o Memex](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — um artigo de terceiros datado de 18 de julho de 2026, lido em 23 de dezembro de 2026. Cita como desvantagens que você precisa do seu próprio provedor de modelos e da cobrança dele, que o app é só mó
+- Esta lista não é exaustiva; consulte o [diretório de IA local](/pt/directory) para o catálogo completo e atualizado com regularidade, incluindo a página do Memex.
+- Segundo o [README](https://github.com/memex-lab/memex), lido em 23 de dezembro de 2026, o Memex ([memexlab.ai](https://memexlab.ai)) é um app de diário com IA gratuito e de código aberto para iPhone e Android que organiza texto, fotos e notas de voz em cartões de linha do tempo com agentes de IA e u
+- O Memex é o mesmo que memex.ai?
+- Não, segundo o [FAQ da página inicial](https://memexlab.ai): o app de diário de memexlab.ai seria diferente de memex.ai, de ferramentas de programação guiadas por especificações, de projetos de tokens cripto e de outros produtos com o mesmo nome. Confira o domínio e o repositório do GitHub (memex-la
+- A [página da App Store dos EUA](https://apps.apple.com/us/app/memexai/id6760325170) mostra o preço «Free» (grátis), lido em 23 de dezembro de 2026, e memexlab.ai não tem página de preços. Os recursos de IA só custam por meio do provedor que você conecta, que os cobra; o Ollama é um software que você
+- O Memex tem um serviço de IA pago?
+- O README cita um serviço opcional «Memex AI» com acesso a modelos vinculado a uma conta, e o histórico de versões da App Store lista um «Memex Model Service (pay-as-you-go)» (pago por uso) na versão 1.0.32 (2 de junho de 2026). A PromptQuorum não encontrou lista de preços em memexlab.ai e não o test
+- Segundo a [política de privacidade](https://memexlab.ai/privacy-policy), entradas e cartões ficam no aparelho como arquivos Markdown e um banco SQLite local, e o produto básico não exige conta Memex. O conteúdo enviado para análise de IA vai ao provedor conectado, um fluxo de dados separado; veja «O
+- Quais dados o Memex envia ao provedor de IA?
+- Segundo o arquivo [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) do repositório (última atualização em 18/03/2026), o texto que você digita (entradas e transcrições de voz), os metadados de fotos e o texto OCR, os resumos de saúde e condicionamento se você ativar
+- O FAQ da página inicial diz que o Memex oferece suporte ao Ollama para uso totalmente offline, e o README lista o Ollama como provedor local. A PromptQuorum não testou isso. Provedores na nuvem recebem o conteúdo que o Memex envia para análise de IA, e os recursos opcionais de localização, Memex AI 
+- As páginas do projeto não nomeiam nenhuma empresa. A [página Sobre](https://memexlab.ai/about) diz que Haibo Wu iniciou o produto e continua sendo um dos principais colaboradores, ao lado de uma pequena equipe e de colaboradores de código aberto. A App Store cita como vendedora a WESHOP.COM LIMITED,
+- GPL-3.0, segundo o [arquivo LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE) do repositório do GitHub. A licença estabelece condições para distribuir o software ou versões modificadas. Isto não é aconselhamento jurídico.
+- Quais plataformas e idiomas o Memex suporta?
+- iPhone (páginas da App Store global e da China; a página dos EUA diz «Only for iPhone», ou seja, apenas para iPhone) e Android (Google Play). A PromptQuorum não encontrou cliente desktop nem web separado. A App Store dos EUA lista inglês e chinês simplificado; a árvore de código do README enumera ma
+- Página inicial oficial com a lista de recursos e o FAQ, lida em 23 de dezembro de 2026.
+- Repositório do código-fonte: README, licença, número de estrelas, histórico de versões e de commits, lidos em 23 de dezembro de 2026.
+- Texto da licença GPL-3.0 do aplicativo.
+- Política do site, última atualização em 29 de abril de 2026: armazenamento no aparelho como Markdown/SQLite, fluxo para o provedor de sua escolha, opções de backup e análise do site.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- PRIVACY_POLICY.md do Memex
+- Política do repositório, última atualização em 18/03/2026: dados enviados a provedores, permissões, processamento no aparelho e declaração sobre ferramentas de análise.
+- https://memexlab.ai/terms
+- Termos de serviço do Memex
+- Termos, última atualização em 29 de abril de 2026: GPL-3.0 para o código e uma cláusula «como estão».
+- Nomeia o iniciador do produto, Haibo Wu, e descreve o Memex como desenvolvido por uma pequena equipe e colaboradores de código aberto.
+- https://memexlab.ai/contact
+- Página de contato do Memex
+- Canais de suporte: issues do GitHub e Discord.
+- https://memexlab.ai/changelog
+- Registro de alterações do Memex
+- Notas de versão, incluindo o reconhecimento de voz no aparelho.
+- https://apps.apple.com/us/app/memexai/id6760325170
+- Memex na App Store dos EUA
+- Página do storefront dos EUA: versão 1.0.41, vendedora, preço, nota, histórico de versões e rótulo de privacidade.
+- Página do Google Play: data de atualização, número de downloads, desenvolvedora e seção de segurança dos dados.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- Artigo de terceiros de 18 de julho de 2026 com desvantagens e uma comparação com o Obsidian.
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local a que este artigo pertence, incluindo a página do Memex ao lado dos outros apps de notas e diário abordados acima.
+- [Análise do Hillnote](/pt/power-local-llm/hillnote-review) — um espaço de notas Markdown com mais plataformas, com IA no aparelho via Ollama e Apple Intelligence.
+- [Análise do Trilium Notes](/pt/power-local-llm/trilium-notes-review) — uma base de conhecimento hierárquica gratuita, sob AGPL-3.0, para desktop ou servidor próprio.
+- [Análise do AI Notebook](/pt/power-local-llm/ai-notebook-review) — um caderno gratuito, sob licença MIT, de perguntas e respostas sobre documentos para Mac e Windows.
+- [Análise do Logseq](/pt/power-local-llm/logseq-review) — um outliner de código aberto com notas locais.
+- 想在手机上记个人日记、由 AI 整理条目，并想知道数据去向的人
+- Memex 点评：面向 iPhone 和 Android 的开源 AI 日记应用
+- Memex AI 日记点评：iPhone 开源应用
+- Memex（[memexlab.ai](https://memexlab.ai)，源代码在 [github.com/memex-lab/memex](https://github.com/memex-lab/memex)）是一款面向 iPhone 和 Android 的免费开源日记应用。根据 2026 年 12 月 23 日读取的 [README](https://github.com/memex-lab/memex)，你记录文字、照片和语音笔记，多智能体 AI 系统把它们整理成时间线卡片，并呈现跨条目的规律。README 和[隐私政策](https://memexlab.ai/privacy
+- Memex 是什么？一款面向 iPhone 和 Android 的免费开源 AI 日记应用。本点评转述其 README、隐私政策和应用商店页面的说法。
+- **根据 2026 年 12 月 23 日读取的 [README](https://github.com/memex-lab/memex)，Memex 是一款面向 iPhone 和 Android 的免费开源（GPL-3.0）日记应用，借助你自行接入的 AI 模型，把文字、照片和语音记录整理成时间线卡片。** PromptQuorum 没有测试过它。
+- Memex 是一款面向 iPhone 和 Android 的开源 AI 日记应用。其[美国 App Store 页面](https://apps.apple.com/us/app/memexai/id6760325170)显示价格为 “Free”（免费），读取于 2026 年 12 月 23 日。AI 功能需要你接入模型提供商；README 还列出一项可选的、需要账号的 Memex AI 服务，PromptQuorum 在 memexlab.ai 上没有找到它的价格。PromptQuorum 没有测试这款应用。
+- 根据 [LICENSE 文件](https://github.com/memex-lab/memex/blob/main/LICENSE)为 GPL-3.0 开源；项目称核心产品无需 Memex 账号
+- 可在 App Store（全球版和中国区页面）和 Google Play 获取
+- 根据隐私政策，日记数据以 Markdown 文件和本地 SQLite 数据库的形式保存在设备上
+- 使用你自己的提供商（OpenAI、Anthropic、Google Gemini、Ollama 等）；为 AI 分析发送的内容会交给该提供商
+- 上游最近更新：主分支最新提交日期为 2026 年 12 月 18 日，因此没有“长期未更新”警告
+- GitHub 仓库显示 ${st.zh('memex')} 个 star，读取于 2026 年 12 月 23 日
+- 在 iPhone 和 Android 上获取 Memex
+- Memex 是一款面向 iPhone 和 Android 的免费开源 AI 日记应用，根据其 README，它借助你自行接入的 AI 提供商，把文字、照片和语音记录整理成时间线卡片。
+- 与普通笔记应用不同，Memex 用 AI 智能体把你输入、拍摄或说出的内容变成结构化的日记卡片。据项目称，条目以 Markdown 文件和本地数据库的形式保存在你的手机上，你为想用的 AI 模型填入 API 密钥或服务器地址；README 把 Ollama 列为本地模型的一个选项。发送给云端提供商的内容会离开你的手机。
+- 免费开源，采用 [GPL-3.0 许可证](https://github.com/memex-lab/memex/blob/main/LICENSE)；[美国 App Store 页面](https://apps.apple.com/us/app/memexai/id6760325170)显示价格为 “Free”（免费），读取于 2026 年 12 月 23 日
+- AI 功能需要你接入模型提供商。README 列出可选的、需要账号的 “Memex AI” 服务，App Store 版本历史中有 “Memex Model Service (pay-as-you-go)”（按量付费的模型服务）；PromptQuorum 在 memexlab.ai 上没有找到价格
+- 可记录文字、照片和语音；AI 智能体把记录整理成时间线卡片，并根据 README 以图表、时间线和叙述性摘要呈现规律
+- 根据[隐私政策](https://memexlab.ai/privacy-policy)，日记数据以 Markdown 文件和本地 SQLite 数据库的形式保存在设备上，提示词从你的设备直接发给所接入的提供商
+- 可在 [App Store](https://apps.apple.com/app/memexai/id6760325170)（全球版和单独的[中国区 App Store](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644) 页面）和 [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex) 获取
+- 上游最近更新：[GitHub 仓库](https://github.com/memex-lab/memex/commits/main)主分支的最新提交日期为 2026 年 12 月 18 日；最新带标签的版本是 v1.0.37（2026 年 7 月 11 日），App Store 显示版本 1.0.41（2026 年 11 月 6 日），均读取于 2026 年 12 月 23 日。3 个月“长期未更新”警告为关闭状态
+- 由 Haibo Wu 发起，据[关于页面](https://memexlab.ai/about)由“一个小团队和开源贡献者”开发；项目页面没有提及任何公司，而应用商店页面把 WeShop.com Limited 列为卖家
+- GitHub 仓库显示 ${st.zh('memex')} 个 star，读取于 2026 年 12 月 23 日
+- **Memex 是一款用 AI 整理你所记录内容的移动日记应用，而不是让你手动书写并逐条打标签。** 其官方 [GitHub 描述](https://github.com/memex-lab/memex)把它称为面向 iOS 和 Android 的开源、本地优先 AI 日记应用，数据保留在你的设备上（英文原文的大意）。你可以用文字、照片或语音录音添加条目，多智能体 AI 系统把它们整理成时间线卡片，随后在你的全部条目之上生成图表、时间线和叙述性摘要。[首页常见问题](https://memexlab.ai)称，这款 Memex 不同于 memex.ai 以及其他同名产品。
+- 核心功能：记录文字、照片和语音，再由 AI 智能体整理成结构化的时间线卡片并呈现规律，依据 README
+- 数据存储：根据[隐私政策](https://memexlab.ai/privacy-policy)，条目以 Markdown 文件加本地 SQLite 数据库的形式保存在设备上
+- AI 模型接入：自带提供商。README 列出 Google Gemini、OpenAI、Anthropic Claude、AWS Bedrock、Kimi、Qwen、Doubao、Zhipu GLM、DeepSeek、MiniMax、Xiaomi MIMO、OpenRouter 和 [Ollama](https://ollama.com)，以及可选的 Memex AI 服务；memexlab.ai 在不同位置分别写的是 “10+” 和 “12+” 个提供商
+- 许可证：[GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)，源代码在 [github.com/memex-lab/memex](https://github.com/memex-lab/memex)
+- 开发者：由 Haibo Wu 发起；[关于页面](https://memexlab.ai/about)称 Haibo Wu 仍是核心贡献者之一，负责产品方向、AI 工作流和本地优先个人记忆的思考，与一个小团队和开源贡献者一起开发
+- 项目活跃度：主分支最新提交日期为 2026 年 12 月 18 日（2026 年 12 月 23 日在[提交历史](https://github.com/memex-lab/memex/commits/main)中读取）；仓库创建于 2026 年 3 月
+- 项目自己的页面（隐私政策、条款、关于和联系页面，读取于 2026 年 12 月 23 日）没有提及公司、注册地址或国家。[App Store 页面](https://apps.apple.com/us/app/memexai/id6760325170)把卖家列为 WESHOP.COM LIMITED，版权行写有 “© 2025 Memex Contributors”；[Google Play 页面](https://play.google.com/store/apps/details?id=com.memexlab.memex)把开发者列为 Weshop.com Limited，并显示一个香港
+- Memex 的功能围绕记录、AI 整理，以及把数据保留在你自己的设备上。以下内容依据 2026 年 12 月 23 日读取的 [GitHub README](https://github.com/memex-lab/memex)、[首页](https://memexlab.ai)和[更新日志](https://memexlab.ai/changelog)；PromptQuorum 没有测试这些功能。
+- **多格式记录** — 以文字、照片或语音录音添加条目；首页提到照片的设备端 OCR 和图像标注
+- **设备端语音识别** — 据更新日志，语音输入默认使用设备端模型，也可切换为云端模型；首次使用需一次性下载约 230 MB 的模型，更新日志列出中文、英语、日语、韩语和粤语
+- **多智能体整理** — 据 README，一个对话智能体协调专门的技能和子智能体，把原始记录变成有类型的时间线卡片，而不是一份平铺的笔记列表
+- **规律洞察与 P.A.R.A. 归档** — 据 README，应用在多个条目之上生成图表、时间线和摘要，并把知识归入 Projects、Areas、Resources 和 Archives
+- **AI 陪伴角色** — 据 README，你可以创建有各自个性的角色，它们会评论新卡片并与你聊天；可导入 SillyTavern 格式的角色卡
+- **自定义智能体** — 据 README，你可以定义自己的智能体，包括事件触发、自定义提示词、每个智能体各用一个模型，以及可运行 JavaScript（含 HTTP 请求）的技能
+- **存储、导出和应用锁** — 条目、卡片和衍生知识保存在本地；README 描述了一键导出为 Markdown 文件，以及生物识别应用锁
+- **自带提供商** — 用你自己的密钥接入 OpenAI、Anthropic、Google Gemini、Ollama 或其他列出的提供商；根据隐私政策，提示词从你的设备直接发给该提供商，适用其自己的条款
+- **可选的备份与同步** — 根据[隐私政策](https://memexlab.ai/privacy-policy)，可备份到 iCloud Drive、自定义文件夹或应用存储
+- **社区支持** — 一个 [Discord 服务器](https://discord.gg/TJGpXwn85F)和 GitHub 问题跟踪器
+- README 的表格把 Ollama 列为 “OpenAI-compatible (local)”，并说明可在设备上本地运行模型；首页常见问题称 Memex 支持用 Ollama 完全离线使用（大意）。PromptQuorum 没有测试过 Ollama 配置；据 README，提供商、API 密钥和基础 URL 在模型配置界面填写。使用任何云端提供商，都意味着 Memex 为 AI 分析发送的内容会到达该提供商的服务器：见下文“哪些内容会离开你的手机”。
+- 在 iPhone 和 Android 上获取 Memex
+- **Memex 通过 App Store 和 Google Play 分发，是常规的应用商店安装，无需终端操作。** 下列链接来自 2026 年 12 月 23 日读取的 [memexlab.ai](https://memexlab.ai) 和 [README](https://github.com/memex-lab/memex)。
+- [App Store 上的 Memex](https://apps.apple.com/app/memexai/id6760325170)
+- [中国区 App Store 上的 Memex](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)
+- [Google Play 上的 Memex](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- 版本与更新日期，均读取于 2026 年 12 月 23 日：[美国 App Store 页面](https://apps.apple.com/us/app/memexai/id6760325170)显示版本 1.0.41（2026 年 11 月 6 日）、卖家 WESHOP.COM LIMITED、iOS 15.5 或更高、商店语言为英语和简体中文，以及美国店面 3 条评分、均分 5.0。Google Play 页面显示更新日期为 2026 年 8 月 24 日，下载量 1K+。最新发布的 [GitHub 版本](https://github.com/memex-lab/memex/relea
+- **App Store 把 Memex 标为免费，memexlab.ai 没有定价页面。** 在 2026 年 12 月 23 日读取的页面（首页、隐私政策、条款、关于、联系和更新日志）中，没有一个列出订阅、一次性价格或付费档位。AI 使用有自己的费用：OpenAI、Anthropic、Google Gemini 等云端提供商按各自条款对 API 使用计费，而 Ollama 是你在自己硬件上运行的软件。
+- 许可证：[GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)，一种 copyleft 开源许可证，分发软件或修改版本时适用其条件；[服务条款](https://memexlab.ai/terms)（最后更新于 2026 年 4 月 29 日）称代码相关权利适用该许可证。这不是法律意见
+- Memex AI：README 把 “Memex AI” 列为可选的、需要账号的模型访问，日记数据仍保留在本地；App Store 版本历史在 1.0.32（2026 年 6 月 2 日）中列有 “Memex Model Service (pay-as-you-go)”（按量付费），在 1.0.34（2026 年 6 月 9 日）中提到更清晰的充值说明以及价格和用量估算。PromptQuorum 在 memexlab.ai 上没有找到价目表，也没有测试它
+- 网站[隐私政策](https://memexlab.ai/privacy-policy)（最后更新于 2026 年 4 月 29 日）称，应用数据以 Markdown 和 SQLite 保存在设备上，核心产品无需 Memex 账号，发给所接入提供商的提示词从你的设备直接发给该提供商，适用其自己的条款
+- [服务条款](https://memexlab.ai/terms)按“现状”提供网站内容和开源资料，不附带保证
+- 项目页面没有提及公司、注册地址、国家或数据保护机构；隐私政策让读者就问题联系联系页面和 GitHub 仓库
+- 据其隐私政策，memexlab.ai 网站使用 Google Analytics；仓库中的 [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) 称应用不包含分析、跟踪或广告 SDK
+- 如果某项法律、合规或数据驻留要求取决于 Memex 背后的组织在哪里注册，PromptQuorum 无法从项目自己的页面确定这一点。应用商店页面列出了 WeShop.com Limited，而项目页面没有说明这层关系；请在依赖之前通过[联系页面](https://memexlab.ai/contact)或 [GitHub issues](https://github.com/memex-lab/memex/issues)向项目确认。
+- **Memex 把日记数据保存在设备上，但多项功能会使用网络。** 本节列出项目自己的文档所说的内容，每份均读取于 2026 年 12 月 23 日；PromptQuorum 没有检查网络流量。
+- AI 提供商：仓库中的 [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)（最后更新于 2026-03-18）称，你输入的文字（记录和语音转写）、照片元数据和设备端 OCR 提取的文字、你启用后的健康与健身摘要，以及时间线卡片内容，都可能从你的设备发送给你所选的提供商
+- Memex AI 服务：README 称这项可选服务只转发模型请求，不存储日记。上述仓库政策称数据不经过中间服务器，其日期早于引入按量付费服务的 App Store 更新说明（2026 年 6 月 2 日）；PromptQuorum 没有读到能把两者统一起来的文档，如果这对你很重要，请向项目确认
+- 语音：据更新日志，设备端语音识别是默认设置，也可切换为云端模型
+- 位置上下文：据 README，一项可选设置会借助设备 GPS 和你选择的逆地理编码提供商（OpenStreetMap/Nominatim 或高德 Amap），把你当前所在的城市和街区附加到智能体对话中
+- 模型下载：据更新日志，设备端语音模型是约 230 MB 的一次性下载
+- 商店标签：App Store 隐私标签称开发者不会从该应用收集任何数据，Google Play 数据安全部分显示未收集、未共享数据；两者都是开发者的声明，并非 PromptQuorum 测得
+- README 和首页用了较宽泛的措辞，称数据从不离开设备、不会向任何服务器上传内容，同一批文档又说提示词会发给你选择的提供商。PromptQuorum 把这些宽泛措辞与上述提供商数据流放在一起理解，并作为项目自己的说法转述。
+- Memex 是否适合你，取决于你是否想要一个把条目保留在设备上、由 AI 整理的日记，以及是否愿意自行接入 AI 提供商。
+- 你想要一款能记录文字、照片和语音，并自动整理成结构化卡片而不是平铺笔记列表的日记应用
+- 你希望日记数据以 Markdown 和 SQLite 保存在自己的手机上，而不是厂商的服务器上，并接受为 AI 分析发送的内容会交给你选择的提供商
+- 你已有或愿意创建 OpenAI、Anthropic、Google Gemini 等提供商的 API 密钥，或有手机能访问到的 Ollama 等模型服务器
+- 你希望应用本身是开源（GPL-3.0）且可审查的，而不是闭源二进制
+- 你需要在自家页面上写明公司名称、注册地址或支持合同的厂商：项目页面没有写明，应用商店页面列出了 WeShop.com Limited，但没有说明其角色
+- 你不想管理 AI 提供商的账号或密钥：应用依赖你接入的提供商，可选的 Memex AI 服务需要账号；PromptQuorum 没有找到价格
+- 你想不经配置就在自己的硬件上完成 AI 整理：这需要你自己配置 Ollama 等本地模型服务器，PromptQuorum 没有测试过
+- 你需要桌面版或网页版客户端：PromptQuorum 没有找到，README 也只列出 iOS 和 Android
+- 你需要关于网络行为的书面保证：可选的位置、Memex AI 和模型下载功能同样会使用网络，如上所述
+- Memex 是把本地优先存储与可选 AI 功能结合起来的笔记和日记类应用之一。下面是它与该领域其他选项的关系；完整目录见[本地 AI 目录](/zh/directory)。
+- **[Hillnote](https://hillnote.com)** — 面向 Mac、Windows、iPhone 和 Android 的 Markdown 笔记工作区，通过 Ollama 和 Apple Intelligence 提供设备端 AI，另有可选的云端模型；平台覆盖比 Memex 更广，但没有标明开源许可证。见 [Hillnote 评测](/zh/power-local-llm/hillnote-review)。
+- **[Trilium Notes](https://triliumnotes.org)** — 面向桌面或自托管服务器的免费 AGPL-3.0 层级笔记应用和个人知识库，可通过 Ollama、LM Studio 或云端提供商使用可选的 AI 聊天；以桌面为主，而不像 Memex 那样以移动为主。见 [Trilium Notes 评测](/zh/power-local-llm/trilium-notes-review)。
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — 面向 Mac 和 Windows 的免费 MIT 许可研究笔记本，通过 Ollama 或其他已配置的提供商，基于你自己的文档带引用地回答问题；是文档问答工具，而不是日记应用。见 [AI Notebook 评测](/zh/power-local-llm/ai-notebook-review)。
+- **[Logseq](https://logseq.com)** — 一款由你自己写笔记的开源大纲工具，与由 AI 智能体归档记录的 Memex 形成对照；其平台、许可证和同步选项见 [Logseq 评测](/zh/power-local-llm/logseq-review)。
+- **[AI Indigo 的 Memex 文章](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — 一篇日期为 2026 年 7 月 18 日的第三方文章，读取于 2026 年 12 月 23 日。它把以下几点列为权衡：需要自己的模型提供商并自行付费、仅限移动端、备份由你负责，以及 AI 归档具有概率性，可能把条目放错位置。它没有报告自己的网络测量。
+- 这不是 AI 辅助笔记和日记应用的完整列表；完整且定期更新的目录（包括 Memex 自己的目录条目）见[本地 AI 目录](/zh/directory)。
+- 根据 2026 年 12 月 23 日读取的 [README](https://github.com/memex-lab/memex)，Memex（[memexlab.ai](https://memexlab.ai)）是一款面向 iPhone 和 Android 的免费开源 AI 日记应用，借助 AI 智能体和你自行接入的模型提供商，把记录的文字、照片和语音笔记整理成时间线卡片。
+- Memex 和 memex.ai 是同一个产品吗？
+- 不是，据[首页常见问题](https://memexlab.ai)：memexlab.ai 上的日记应用不同于 memex.ai、规范驱动的编程工具、加密代币项目和其他同名产品。安装前请核对域名和 GitHub 仓库（memex-lab/memex）。
+- [美国 App Store 页面](https://apps.apple.com/us/app/memexai/id6760325170)显示价格为 “Free”（免费），读取于 2026 年 12 月 23 日，memexlab.ai 没有定价页面。AI 功能只通过你接入的提供商产生费用，由该提供商计费；Ollama 是你在自己硬件上运行的软件。
+- README 列出一项可选的、需要账号的 “Memex AI” 服务，App Store 版本历史在 1.0.32（2026 年 6 月 2 日）中列有 “Memex Model Service (pay-as-you-go)”（按量付费）。PromptQuorum 在 memexlab.ai 上没有找到价目表，也没有测试它。
+- 根据[隐私政策](https://memexlab.ai/privacy-policy)，条目和卡片以 Markdown 文件和本地 SQLite 数据库的形式保存在设备上，核心产品无需 Memex 账号。为 AI 分析发送的内容会交给所接入的提供商，这是另一条数据流；见“哪些内容会离开你的手机”。PromptQuorum 没有检查网络流量。
+- 根据仓库中的 [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md)（最后更新于 2026-03-18），你输入的文字（记录和语音转写）、照片元数据和 OCR 文字、你启用后的健康与健身摘要，以及时间线卡片内容，都可能从你的设备直接发送给你所选的提供商。
+- 首页常见问题称 Memex 支持用 Ollama 完全离线使用，README 把 Ollama 列为本地提供商。PromptQuorum 没有测试过。云端提供商会收到 Memex 为 AI 分析发送的内容，可选的位置、Memex AI 和模型下载功能也会使用网络。
+- 项目页面没有提及任何公司。[关于页面](https://memexlab.ai/about)称 Haibo Wu 发起了该产品，仍是核心贡献者之一，与一个小团队和开源贡献者一起开发。App Store 把卖家列为 WESHOP.COM LIMITED，Google Play 把开发者列为 Weshop.com Limited 并显示一个香港地址；项目没有说明这层关系。
+- 根据 GitHub 仓库中的 [LICENSE 文件](https://github.com/memex-lab/memex/blob/main/LICENSE)，为 GPL-3.0。该许可证对分发软件或修改版本设定了条件。这不是法律意见。
+- iPhone（全球版和中国区 App Store 页面；美国页面写有 “Only for iPhone”，即仅限 iPhone）和 Android（Google Play）。PromptQuorum 没有找到单独的桌面版或网页版客户端。美国 App Store 列出英语和简体中文；README 的源码目录列出更多界面语言，包括德语、日语和韩语，更新日志列出日语和韩语的设备端语音识别。依赖这一点之前，请先查看应用内的语言列表。
+- 含功能列表和常见问题的官方首页，读取于 2026 年 12 月 23 日。
+- 源代码仓库：README、许可证、star 数、版本历史和提交历史，读取于 2026 年 12 月 23 日。
+- 网站隐私政策，最后更新于 2026 年 4 月 29 日：设备端 Markdown/SQLite 存储、自带提供商的数据流、备份选项和网站分析。
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- Memex 的 PRIVACY_POLICY.md
+- 仓库隐私政策，最后更新于 2026-03-18：发送给提供商的数据、权限、设备端处理和关于分析工具的说明。
+- https://memexlab.ai/terms
+- 条款，最后更新于 2026 年 4 月 29 日：代码采用 GPL-3.0，以及“现状”条款。
+- 点名产品发起人 Haibo Wu，并称 Memex 由一个小团队和开源贡献者开发。
+- https://memexlab.ai/contact
+- 支持渠道：GitHub issues 和 Discord。
+- https://memexlab.ai/changelog
+- https://apps.apple.com/us/app/memexai/id6760325170
+- 美国店面页面：版本 1.0.41、卖家、价格、评分、版本历史和隐私标签。
+- Google Play 页面：更新日期、下载量、开发者和数据安全部分。
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- 日期为 2026 年 7 月 18 日的第三方文章，列出权衡并与 Obsidian 对比。
+- [本地 AI 目录](/zh/directory) — 本文所属的本地 AI 工具完整目录，包括 Memex 的目录条目以及上文提到的其他笔记和日记应用。
+- [Hillnote 评测](/zh/power-local-llm/hillnote-review) — 覆盖更多平台的 Markdown 笔记工作区，通过 Ollama 和 Apple Intelligence 提供设备端 AI。
+- [Trilium Notes 评测](/zh/power-local-llm/trilium-notes-review) — 面向桌面或自托管服务器的免费 AGPL-3.0 层级知识库。
+- [AI Notebook 评测](/zh/power-local-llm/ai-notebook-review) — 面向 Mac 和 Windows 的免费 MIT 许可文档问答笔记本。
+- [Logseq 评测](/zh/power-local-llm/logseq-review) — 带本地优先笔记的开源大纲工具。
+- الأشخاص الذين يريدون كتابة مذكرات شخصية على هاتفهم تنظّمها أداة ذكاء اصطناعي، ويريدون معرفة وجهة بياناتهم
+- مراجعة Memex: تطبيق مذكرات بالذكاء الاصطناعي مفتوح المصدر
+- مراجعة Memex: تطبيق مذكرات بالذكاء الاصطناعي
+- Memex ([memexlab.ai](https://memexlab.ai)، والكود المصدري على [github.com/memex-lab/memex](https://github.com/memex-lab/memex)) تطبيق مذكرات مجاني ومفتوح المصدر لأجهزة iPhone وAndroid. بحسب [README](https://github.com/memex-lab/memex) الذي قُرئ في 23 ديسمبر 2026، تسجّل نصوصًا وصورًا وملاحظات صوتية، 
+- ما هو Memex؟ تطبيق مذكرات بالذكاء الاصطناعي مجاني ومفتوح المصدر لـ iPhone وAndroid. تنقل المراجعة ما يذكره README وسياسة الخصوصية وصفحات المتاجر.
+- **بحسب [README](https://github.com/memex-lab/memex) الذي قُرئ في 23 ديسمبر 2026، Memex تطبيق مذكرات مجاني ومفتوح المصدر (GPL-3.0) لـ iPhone وAndroid، ينظّم النصوص والصور والتسجيلات الصوتية في بطاقات على خط زمني بنماذج ذكاء اصطناعي تربطها بنفسك.** لم تختبره PromptQuorum.
+- Memex تطبيق مذكرات بالذكاء الاصطناعي مفتوح المصدر لـ iPhone وAndroid. تعرض [صفحته في App Store الأمريكي](https://apps.apple.com/us/app/memexai/id6760325170) السعر «Free» أي مجاني، وقُرئت في 23 ديسمبر 2026. تحتاج ميزات الذكاء الاصطناعي إلى مزوّد نماذج تربطه بنفسك؛ كما يذكر README خدمة Memex AI الاختي
+- مفتوح المصدر بترخيص GPL-3.0 بحسب [ملف LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE)؛ ويذكر المشروع أن المنتج الأساسي لا يحتاج إلى حساب Memex
+- متوفر على App Store (صفحتا العالم والصين) وGoogle Play
+- بحسب سياسة الخصوصية، تُحفظ بيانات المذكرات على الجهاز في ملفات Markdown وقاعدة بيانات SQLite محلية
+- تستخدم مزوّدك الخاص (OpenAI وAnthropic وGoogle Gemini وOllama وغيرها)؛ وما يُرسل لتحليل الذكاء الاصطناعي يذهب إلى ذلك المزوّد
+- آخر تحديث من المصدر: تاريخ آخر commit على الفرع الرئيسي 18 ديسمبر 2026، لذلك لا يوجد تحذير من التوقف عن التحديث
+- يعرض مستودع GitHub ‏${st.ar('memex')} نجمة، وقد قُرئ في 23 ديسمبر 2026
+- الحصول على Memex لـ iPhone وAndroid
+- سعر Memex وترخيصه وخصوصيته
+- Memex مقابل تطبيقات المذكرات والملاحظات الأخرى بالذكاء الاصطناعي
+- Memex تطبيق مذكرات بالذكاء الاصطناعي، مجاني ومفتوح المصدر لـ iPhone وAndroid، ينظّم بحسب README النصوص والصور والتسجيلات الصوتية في بطاقات على خط زمني بمزوّد ذكاء اصطناعي تربطه بنفسك.
+- بدلًا من تطبيق ملاحظات عادي، يستخدم Memex وكلاء ذكاء اصطناعي لتحويل ما تكتبه أو تصوّره أو تقوله إلى بطاقات مذكرات منظَّمة. بحسب المشروع، تبقى السجلات على هاتفك في ملفات Markdown وقاعدة بيانات محلية، وتضيف مفتاح API أو عنوان خادم لنموذج الذكاء الاصطناعي الذي تريده؛ ويذكر README أداة Ollama خيارًا للن
+- مجاني ومفتوح المصدر بترخيص [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)؛ وتعرض [صفحة App Store الأمريكي](https://apps.apple.com/us/app/memexai/id6760325170) السعر «Free» أي مجاني، وقُرئت في 23 ديسمبر 2026
+- تحتاج ميزات الذكاء الاصطناعي إلى مزوّد نماذج تربطه بنفسك. يذكر README خدمة «Memex AI» الاختيارية التي تتطلب حسابًا، ويذكر سجل إصدارات App Store «Memex Model Service (pay-as-you-go)» أي خدمة نماذج بالدفع حسب الاستخدام؛ ولم تجد PromptQuorum سعرًا لها على memexlab.ai
+- يسجّل النصوص والصور والصوت؛ وينظّم وكلاء الذكاء الاصطناعي التسجيلات في بطاقات على خط زمني ويُظهرون الأنماط في مخططات وخطوط زمنية وملخصات سردية، بحسب README
+- بحسب [سياسة الخصوصية](https://memexlab.ai/privacy-policy)، تُحفظ بيانات المذكرات على الجهاز في ملفات Markdown وقاعدة بيانات SQLite محلية، وتنتقل الطلبات مباشرة من جهازك إلى المزوّد الذي تربطه
+- متوفر على [App Store](https://apps.apple.com/app/memexai/id6760325170) (صفحة عالمية وأخرى منفصلة على [App Store الصيني](https://apps.apple.com/cn/app/memexai%E5%A6%99%E8%AE%B0/id6761462644)) وعلى [Google Play](https://play.google.com/store/apps/details?id=com.memexlab.memex)
+- آخر تحديث من المصدر: تاريخ آخر commit على الفرع الرئيسي في [مستودع GitHub](https://github.com/memex-lab/memex/commits/main) هو 18 ديسمبر 2026؛ وآخر إصدار موسوم هو v1.0.37 (11 يوليو 2026)، ويعرض App Store الإصدار 1.0.41 (6 نوفمبر 2026)، وكلها قُرئت في 23 ديسمبر 2026. تحذير التوقف عن التحديث لمدة 3 أش
+- بدأه Haibo Wu، ويشارك في تطويره «فريق صغير ومساهمون في المصدر المفتوح» بحسب [صفحة «حول»](https://memexlab.ai/about)؛ ولا تذكر صفحات المشروع اسم شركة، بينما تذكر صفحات المتاجر WeShop.com Limited بائعًا
+- يعرض مستودع GitHub ‏${st.ar('memex')} نجمة، وقد قُرئ في 23 ديسمبر 2026
+- **Memex تطبيق مذكرات للجوال يستخدم الذكاء الاصطناعي لتنظيم ما تسجّله، بدلًا من أن تكتب كل شيء وتضع له وسومًا بيدك.** يصفه [وصف GitHub](https://github.com/memex-lab/memex) بأنه تطبيق مذكرات بالذكاء الاصطناعي مفتوح المصدر ومحلي أولًا لنظامي iOS وAndroid، وتبقى بياناتك فيه على جهازك (مضمون النص الإنجلي
+- الوظيفة الأساسية: مذكرات تسجّل النصوص والصور والصوت، ثم يستخدم وكلاء الذكاء الاصطناعي لتنظيم التسجيلات في بطاقات منظَّمة على خط زمني وإظهار الأنماط عبرها، بحسب README
+- تخزين البيانات: تُحفظ السجلات على الجهاز في ملفات Markdown وقاعدة بيانات SQLite محلية، بحسب [سياسة الخصوصية](https://memexlab.ai/privacy-policy)
+- الوصول إلى نماذج الذكاء الاصطناعي: تجلب مزوّدك بنفسك. يذكر README كلًا من Google Gemini وOpenAI وAnthropic Claude وAWS Bedrock وKimi وQwen وDoubao وZhipu GLM وDeepSeek وMiniMax وXiaomi MIMO وOpenRouter و[Ollama](https://ollama.com)، إضافة إلى خدمة Memex AI الاختيارية؛ ويذكر memexlab.ai «10+» و«12+» 
+- الترخيص: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)، والكود المصدري على [github.com/memex-lab/memex](https://github.com/memex-lab/memex)
+- الجهة المطوّرة: بدأه Haibo Wu، وتصفه [صفحة «حول»](https://memexlab.ai/about) بأنه ما زال أحد المساهمين الأساسيين ويركّز على اتجاه المنتج وسير عمل الذكاء الاصطناعي وفكرة الذاكرة الشخصية المحلية أولًا، إلى جانب فريق صغير ومساهمين في المصدر المفتوح
+- نشاط المشروع: تاريخ آخر commit على الفرع الرئيسي 18 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026 من [سجل الـ commits](https://github.com/memex-lab/memex/commits/main))؛ وأُنشئ المستودع في مارس 2026
+- لا تذكر صفحات المشروع نفسه (سياسة الخصوصية والشروط وصفحتا «حول» و«اتصل بنا»، التي قُرئت في 23 ديسمبر 2026) شركة أو عنوانًا مسجَّلًا أو دولة. أما [صفحة App Store](https://apps.apple.com/us/app/memexai/id6760325170) فتذكر البائع WESHOP.COM LIMITED وتكتب في سطر حقوق النشر «© 2025 Memex Contributors»، و
+- تتمحور ميزات Memex حول التسجيل والتنظيم بالذكاء الاصطناعي وإبقاء البيانات الناتجة على جهازك. تتبع القائمة أدناه [README على GitHub](https://github.com/memex-lab/memex) و[الصفحة الرئيسية](https://memexlab.ai) و[سجل التغييرات](https://memexlab.ai/changelog)، وكلها قُرئت في 23 ديسمبر 2026؛ ولم تختبر Pr
+- **تسجيل بصيغ متعددة** — أضف سجلات المذكرات نصًا مكتوبًا أو صورًا أو تسجيلات صوتية؛ وتذكر الصفحة الرئيسية التعرّف الضوئي على الحروف (OCR) ووسم الصور على الجهاز
+- **تحويل الكلام إلى نص على الجهاز** — بحسب سجل التغييرات، يستخدم الإدخال الصوتي نموذج كلام على الجهاز افتراضيًا مع خيار التبديل إلى نماذج سحابية؛ ويحتاج أول استخدام إلى تنزيل نموذج لمرة واحدة بحجم نحو 230 ميغابايت، ويذكر سجل التغييرات الصينية والإنجليزية واليابانية والكورية والكانتونية
+- **تنظيم متعدد الوكلاء** — بحسب README، ينسّق وكيل محادثة واحد مهارات متخصصة ووكلاء فرعيين يحوّلون التسجيلات الخام إلى بطاقات محدّدة النوع على خط زمني بدلًا من قائمة ملاحظات مسطّحة
+- **رؤى الأنماط والتصنيف بطريقة P.A.R.A.** — بحسب README، يولّد التطبيق مخططات وخطوطًا زمنية وملخصات سردية عبر السجلات ويصنّف المعرفة في Projects وAreas وResources وArchives
+- **شخصيات مرافقة بالذكاء الاصطناعي** — بحسب README، يمكنك إنشاء شخصيات لكلٍّ منها طباعها تعلّق على البطاقات الجديدة وتتحدث معك؛ ويمكن استيراد بطاقات الشخصيات بصيغة SillyTavern
+- **وكلاء مخصصون** — بحسب README، يمكنك تعريف وكلائك الخاصين بمحفّزات أحداث وتعليمات مخصصة ونموذج لكل وكيل ومهارات قادرة على تشغيل JavaScript، بما في ذلك طلبات HTTP
+- **التخزين والتصدير وقفل التطبيق** — تُخزَّن السجلات والبطاقات والمعرفة المشتقة محليًا؛ ويصف README التصدير بنقرة واحدة إلى ملفات Markdown وقفل التطبيق بالبصمة الحيوية
+- **مزوّدك الخاص** — اربط OpenAI أو Anthropic أو Google Gemini أو Ollama أو مزوّدًا آخر من المذكورين بمفتاحك؛ وتنتقل الطلبات مباشرة من جهازك إلى ذلك المزوّد وفق شروطه، بحسب سياسة الخصوصية
+- **نسخ احتياطي ومزامنة اختياريان** — نسخ احتياطي إلى iCloud Drive أو مجلد مخصص أو مساحة التطبيق، بحسب [سياسة الخصوصية](https://memexlab.ai/privacy-policy)
+- **دعم المجتمع** — [خادم Discord](https://discord.gg/TJGpXwn85F) ومتتبّع المشكلات على GitHub
+- يذكر جدول README أداة Ollama بوصفها «OpenAI-compatible (local)» ويشرح تشغيل النماذج محليًا على الجهاز، وتقول الأسئلة الشائعة في الصفحة الرئيسية إن Memex يدعم Ollama للاستخدام دون اتصال بالكامل (مضمون النص الإنجليزي الأصلي). لم تختبر PromptQuorum إعدادًا يعتمد على Ollama؛ ويذكر README أن المزوّد ومفت
+- الحصول على Memex لـ iPhone وAndroid
+- **يُوزَّع Memex عبر App Store وGoogle Play، أي تثبيتًا عاديًا من المتجر دون خطوة في الطرفية.** جاءت الروابط أدناه من [memexlab.ai](https://memexlab.ai) و[README](https://github.com/memex-lab/memex)، وقُرئت في 23 ديسمبر 2026.
+- [memexlab.ai/changelog](https://memexlab.ai/changelog)
+- الإصدارات وتواريخ التحديث، وكلها قُرئت في 23 ديسمبر 2026: تعرض [صفحة App Store الأمريكي](https://apps.apple.com/us/app/memexai/id6760325170) الإصدار 1.0.41 (6 نوفمبر 2026) والبائع WESHOP.COM LIMITED ونظام iOS 15.5 أو أحدث واللغتين الإنجليزية والصينية المبسطة لغتين للمتجر وتقييمًا 5.0 من 3 تقييمات في
+- سعر Memex وترخيصه وخصوصيته
+- **يعرض App Store تطبيق Memex مجانيًا، ولا توجد صفحة أسعار على memexlab.ai.** لا تذكر أي من الصفحات التي قُرئت في 23 ديسمبر 2026 (الصفحة الرئيسية وسياسة الخصوصية والشروط وصفحتا «حول» و«اتصل بنا» وسجل التغييرات) اشتراكًا أو سعرًا لمرة واحدة أو فئة مدفوعة. أما استخدام الذكاء الاصطناعي فله تكلفته الخاصة
+- الترخيص: [GPL-3.0](https://github.com/memex-lab/memex/blob/main/LICENSE)، وهو ترخيص مفتوح المصدر من نوع copyleft تسري شروطه إذا وزّعت البرنامج أو نسخة معدّلة منه؛ وتذكر [شروط الخدمة](https://memexlab.ai/terms) (آخر تحديث 29 أبريل 2026) أن الحقوق المتعلقة بالكود يحكمها هذا الترخيص. هذه ليست استشارة ق
+- Memex AI: يذكر README خدمة «Memex AI» وصولًا اختياريًا إلى النماذج يتطلب حسابًا مع بقاء بيانات المذكرات محلية، ويذكر سجل إصدارات App Store خدمة «Memex Model Service (pay-as-you-go)» أي الدفع حسب الاستخدام ضمن الإصدار 1.0.32 (2 يونيو 2026)، وتعليمات الشحن مع أسعار وتقديرات استخدام أوضح ضمن 1.0.34 (9 
+- تذكر [سياسة الخصوصية](https://memexlab.ai/privacy-policy) للموقع (آخر تحديث 29 أبريل 2026) أن بيانات التطبيق تُحفظ على الجهاز بصيغتي Markdown وSQLite، وأن المنتج الأساسي لا يتطلب حساب Memex، وأن الطلبات المرسلة إلى مزوّد تربطه تنتقل مباشرة من جهازك إلى ذلك المزوّد وفق شروطه
+- تقدّم [شروط الخدمة](https://memexlab.ai/terms) محتوى الموقع والمواد المفتوحة المصدر «كما هي» دون ضمان
+- لا تذكر صفحات المشروع شركة ولا عنوانًا مسجَّلًا ولا دولة ولا جهة لحماية البيانات؛ وتحيل سياسة الخصوصية القرّاء إلى صفحة الاتصال ومستودع GitHub لطرح الأسئلة
+- يستخدم موقع memexlab.ai خدمة Google Analytics بحسب سياسة الخصوصية؛ ويذكر ملف [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) في المستودع أن التطبيق لا يتضمن حزم SDK للتحليلات أو التتبع أو الإعلانات
+- إذا كان أي متطلب قانوني أو امتثال أو إقامة بيانات يعتمد على مكان تسجيل المنظمة التي تقف وراء Memex، فلم تستطع PromptQuorum تحديد ذلك من صفحات المشروع نفسه. تذكر صفحات المتاجر الشركة WeShop.com Limited، ولا تقول صفحات المشروع شيئًا عن هذه العلاقة؛ اسأل المشروع عبر [صفحة الاتصال](https://memexlab.ai/c
+- **يحفظ Memex بيانات المذكرات على الجهاز، لكن عدة ميزات تستخدم الشبكة.** يسرد هذا القسم ما تقوله وثائق المشروع نفسه، وقد قُرئت كلها في 23 ديسمبر 2026؛ ولم تفحص PromptQuorum حركة الشبكة.
+- مزوّد الذكاء الاصطناعي: يذكر ملف [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) في المستودع (آخر تحديث 2026-03-18) أن النص الذي تدخله (السجلات والنسخ النصية للصوت) وبيانات الصور الوصفية والنص المستخرج بالتعرّف الضوئي على الجهاز وملخصات الصحة واللياقة إذا فعّلت هذ
+- خدمة Memex AI: يقول README إن هذه الخدمة الاختيارية تمرّر طلبات النماذج فقط ولا تخزّن المذكرات. وتقول سياسة المستودع أعلاه إن البيانات لا تمرّ عبر خادم وسيط، وتاريخها سابق لملاحظات App Store (2 يونيو 2026) التي أدخلت الخدمة بالدفع حسب الاستخدام؛ ولم تقرأ PromptQuorum وثيقة توفّق بين الأمرين، فاسأل ا
+- الصوت: يذكر سجل التغييرات أن التعرّف على الكلام على الجهاز هو الإعداد الافتراضي، مع خيار استخدام نماذج سحابية
+- سياق الموقع: بحسب README، يضيف إعداد اختياري مدينتك وحيّك الحاليين إلى محادثات الوكلاء باستخدام GPS الجهاز ومزوّد ترميز جغرافي عكسي تختاره (OpenStreetMap/Nominatim أو Amap)
+- تنزيل النماذج: نموذج الكلام على الجهاز تنزيل لمرة واحدة بحجم نحو 230 ميغابايت، بحسب سجل التغييرات
+- تسميات المتاجر: تذكر تسمية الخصوصية في App Store أن المطوّر لا يجمع أي بيانات من هذا التطبيق، ويعرض قسم أمان البيانات في Google Play عدم جمع أي بيانات وعدم مشاركتها؛ وكلاهما إقرار من المطوّر لا قياس من PromptQuorum
+- يستخدم README والصفحة الرئيسية صياغة واسعة عن بيانات لا تغادر الجهاز أو لا يُرفع منها شيء إلى أي خادم، وتذكر الوثائق نفسها أن الطلبات تذهب إلى المزوّد الذي تختاره. تقرأ PromptQuorum الصياغة الواسعة مع مسار البيانات إلى المزوّد أعلاه، وتنقلها بوصفها قول المشروع نفسه.
+- يعتمد ملاءمة Memex لك على رغبتك في مذكرات تنظّمها أداة ذكاء اصطناعي وتبقى سجلاتها على جهازك، وعلى ارتياحك لربط مزوّد الذكاء الاصطناعي بنفسك.
+- كنت تريد تطبيق مذكرات يسجّل النصوص والصور والصوت وينظّمها تلقائيًا في بطاقات منظَّمة بدلًا من قائمة ملاحظات مسطّحة
+- كنت تريد حفظ بيانات مذكراتك على هاتفك بصيغتي Markdown وSQLite لا على خادم شركة، وتقبل أن ما يُرسل لتحليل الذكاء الاصطناعي يذهب إلى المزوّد الذي تختاره
+- كان لديك مفتاح API لدى OpenAI أو Anthropic أو Google Gemini أو مزوّد مشابه، أو كنت مستعدًا لإنشائه، أو لديك خادم نماذج مثل Ollama يستطيع هاتفك الوصول إليه
+- كنت تريد أن يكون التطبيق نفسه مفتوح المصدر (GPL-3.0) وقابلًا للفحص لا ملفًا تنفيذيًا مغلقًا
+- كنت تحتاج جهة لها شركة مسمّاة وعنوان مسجَّل أو عقد دعم في صفحاتها نفسها: لا تذكر صفحات المشروع شيئًا من ذلك، وتذكر صفحات المتاجر WeShop.com Limited دون شرح دورها
+- كنت لا تريد إدارة حساب مزوّد ذكاء اصطناعي أو مفتاحه: يعتمد التطبيق على مزوّد تربطه، وخدمة Memex AI الاختيارية تتطلب حسابًا؛ ولم تجد PromptQuorum سعرًا لها
+- كنت تريد تنظيمًا بالذكاء الاصطناعي يبقى على جهازك دون إعداد: يتطلب ذلك ضبط خادم نماذج محلي مثل Ollama بنفسك، ولم تختبره PromptQuorum
+- كنت تريد عميلًا لسطح المكتب أو للويب: لم تجد PromptQuorum أيًّا منهما، ولا يذكر README سوى iOS وAndroid
+- كنت تحتاج ضمانات مكتوبة بشأن سلوك الشبكة: ميزات الموقع الاختيارية وMemex AI وتنزيل النماذج تستخدم الشبكة أيضًا، كما وُصف أعلاه
+- Memex مقابل تطبيقات المذكرات والملاحظات الأخرى بالذكاء الاصطناعي
+- Memex واحد من عدة تطبيقات ملاحظات ومذكرات تجمع بين التخزين المحلي أولًا وميزات ذكاء اصطناعي اختيارية. إليك موقعه بين الخيارات الأخرى في هذا المجال؛ راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الكتالوج الكامل.
+- **[Hillnote](https://hillnote.com)** — مساحة ملاحظات Markdown لأجهزة Mac وWindows وiPhone وAndroid مع ذكاء اصطناعي على الجهاز عبر Ollama وApple Intelligence، إضافة إلى نماذج سحابية اختيارية؛ تغطية منصات أوسع من Memex لكن دون ترخيص مفتوح المصدر معلن. انظر [مراجعة Hillnote](/ar/power-local-llm/hillnot
+- **[Trilium Notes](https://triliumnotes.org)** — تطبيق ملاحظات هرمي وقاعدة معرفة شخصية مجانية بترخيص AGPL-3.0 لسطح المكتب أو لخادم مستضاف ذاتيًا، مع دردشة ذكاء اصطناعي اختيارية عبر Ollama أو LM Studio أو مزوّدين سحابيين؛ يتجه إلى سطح المكتب أولًا لا إلى الجوال أولًا مثل Memex. انظر [مراجعة Trilium No
+- **[AI Notebook](https://lukoplt.github.io/AI-notebook)** — دفتر بحث مجاني بترخيص MIT لأجهزة Mac وWindows يجيب عن الأسئلة حول مستنداتك مع الاستشهادات باستخدام Ollama أو مزوّد آخر مهيّأ؛ أداة أسئلة وأجوبة عن المستندات لا تطبيق مذكرات. انظر [مراجعة AI Notebook](/ar/power-local-llm/ai-notebook-review).
+- **[Logseq](https://logseq.com)** — أداة مخططات مفتوحة المصدر تكتب فيها ملاحظاتك بنفسك، بخلاف Memex الذي يصنّف فيه وكلاء الذكاء الاصطناعي تسجيلاتك؛ انظر [مراجعة Logseq](/ar/power-local-llm/logseq-review) لمعرفة منصاتها وترخيصها وخيارات المزامنة.
+- **[مقال AI Indigo عن Memex](https://aiindigo.com/blog/memex-deep-dive-technical-review)** — مقال لطرف ثالث بتاريخ 18 يوليو 2026 وقُرئ في 23 ديسمبر 2026. يذكر من المقايضات أنك تحتاج إلى مزوّد نماذج وفوترة خاصين بك، وأن التطبيق للجوال فقط، وأن النسخ الاحتياطي متروك لك، وأن التصنيف بالذكاء الاصطناعي اح
+- هذه ليست قائمة شاملة بتطبيقات الملاحظات والمذكرات المدعومة بالذكاء الاصطناعي؛ راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الكتالوج الكامل المحدَّث دوريًا، بما فيه مدخل Memex نفسه.
+- بحسب [README](https://github.com/memex-lab/memex) الذي قُرئ في 23 ديسمبر 2026، Memex ‏([memexlab.ai](https://memexlab.ai)) تطبيق مذكرات بالذكاء الاصطناعي مجاني ومفتوح المصدر لـ iPhone وAndroid، ينظّم النصوص والصور والملاحظات الصوتية المسجّلة في بطاقات على خط زمني باستخدام وكلاء ذكاء اصطناعي ومزوّد ن
+- هل Memex هو نفسه memex.ai؟
+- لا، بحسب [الأسئلة الشائعة في الصفحة الرئيسية](https://memexlab.ai) التي تقول إن تطبيق المذكرات Memex على memexlab.ai يختلف عن memex.ai وعن أدوات برمجة مبنية على المواصفات ومشروعات رموز مشفّرة ومنتجات أخرى تحمل الاسم نفسه. تحقق من النطاق ومستودع GitHub ‏(memex-lab/memex) قبل التثبيت.
+- تعرض [صفحة App Store الأمريكي](https://apps.apple.com/us/app/memexai/id6760325170) السعر «Free» أي مجاني، وقُرئت في 23 ديسمبر 2026، ولا توجد صفحة أسعار على memexlab.ai. تكلّف ميزات الذكاء الاصطناعي مالًا عبر المزوّد الذي تربطه فقط، ويحاسبك عليه ذلك المزوّد؛ أما Ollama فبرنامج تشغّله على جهازك.
+- هل لدى Memex خدمة ذكاء اصطناعي مدفوعة؟
+- يذكر README خدمة «Memex AI» الاختيارية بوصول إلى النماذج يتطلب حسابًا، ويذكر سجل إصدارات App Store خدمة «Memex Model Service (pay-as-you-go)» أي الدفع حسب الاستخدام ضمن الإصدار 1.0.32 (2 يونيو 2026). لم تجد PromptQuorum قائمة أسعار لها على memexlab.ai ولم تختبرها.
+- هل يُبقي Memex بياناتي على جهازي؟
+- بحسب [سياسة الخصوصية](https://memexlab.ai/privacy-policy)، تُحفظ السجلات والبطاقات على الجهاز في ملفات Markdown وقاعدة بيانات SQLite محلية، ولا يتطلب المنتج الأساسي حساب Memex. أما ما يُرسل لتحليل الذكاء الاصطناعي فيذهب إلى المزوّد الذي تربطه، وهو مسار بيانات منفصل؛ انظر «ما الذي يغادر هاتفك». لم تف
+- ما البيانات التي يرسلها Memex إلى مزوّد الذكاء الاصطناعي؟
+- بحسب ملف [PRIVACY_POLICY.md](https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md) في المستودع (آخر تحديث 2026-03-18)، قد يُرسل النص الذي تدخله (السجلات والنسخ النصية للصوت) وبيانات الصور الوصفية ونص التعرّف الضوئي وملخصات الصحة واللياقة إذا فعّلت هذه الميزة ومحتوى بطاقات الخط الزمني مباشر
+- هل يعمل Memex دون اتصال بالكامل؟
+- تقول الأسئلة الشائعة في الصفحة الرئيسية إن Memex يدعم Ollama للاستخدام دون اتصال بالكامل (مضمون النص الإنجليزي الأصلي)، ويذكر README أداة Ollama مزوّدًا محليًا. لم تختبر PromptQuorum ذلك. تستلم المزوّدات السحابية ما يرسله Memex لتحليل الذكاء الاصطناعي، وتستخدم ميزات الموقع الاختيارية وMemex AI وتنزي
+- لا تذكر صفحات المشروع أي شركة. تقول [صفحة «حول»](https://memexlab.ai/about) إن Haibo Wu بدأ المنتج وما زال أحد المساهمين الأساسيين فيه، إلى جانب «فريق صغير ومساهمين في المصدر المفتوح». ويذكر App Store البائع WESHOP.COM LIMITED، وتعرض Google Play المطوّر Weshop.com Limited مع عنوان في هونغ كونغ؛ ولا 
+- ما الترخيص الذي يستخدمه Memex؟
+- GPL-3.0 بحسب [ملف LICENSE](https://github.com/memex-lab/memex/blob/main/LICENSE) في مستودع GitHub. يضع الترخيص شروطًا لتوزيع البرنامج أو نسخه المعدّلة. هذه ليست استشارة قانونية.
+- ما المنصات واللغات التي يدعمها Memex؟
+- iPhone (صفحتا App Store العالمية والصينية؛ وتذكر الصفحة الأمريكية «Only for iPhone» أي لـ iPhone فقط) وAndroid (Google Play). لم تجد PromptQuorum عميلًا منفصلًا لسطح المكتب أو للويب. يذكر App Store الأمريكي الإنجليزية والصينية المبسطة؛ ويذكر مجلد المصدر في README لغات واجهة أكثر، منها الألمانية والي
+- الصفحة الرئيسية الرسمية مع قائمة الميزات والأسئلة الشائعة، قُرئت في 23 ديسمبر 2026.
+- مستودع الكود المصدري: README والترخيص وعدد النجوم وسجل الإصدارات وسجل الـ commits، قُرئ في 23 ديسمبر 2026.
+- نص ترخيص GPL-3.0 للتطبيق.
+- سياسة خصوصية الموقع، آخر تحديث 29 أبريل 2026: التخزين على الجهاز بصيغتي Markdown/SQLite ومسار البيانات إلى مزوّدك الخاص وخيارات النسخ الاحتياطي وتحليلات الموقع.
+- https://github.com/memex-lab/memex/blob/main/PRIVACY_POLICY.md
+- ملف PRIVACY_POLICY.md في Memex
+- سياسة خصوصية المستودع، آخر تحديث 2026-03-18: البيانات المرسلة إلى المزوّدين والأذونات والمعالجة على الجهاز وبيان التحليلات.
+- https://memexlab.ai/terms
+- الشروط، آخر تحديث 29 أبريل 2026: GPL-3.0 للكود وبند «كما هي».
+- تسمّي بادئ المنتج Haibo Wu وتصف Memex بأنه يُطوَّر على يد فريق صغير ومساهمين في المصدر المفتوح.
+- https://memexlab.ai/contact
+- قنوات الدعم: مشكلات GitHub وDiscord.
+- https://memexlab.ai/changelog
+- ملاحظات الإصدارات بما فيها التعرّف على الكلام على الجهاز.
+- https://apps.apple.com/us/app/memexai/id6760325170
+- Memex على App Store الأمريكي
+- صفحة المتجر الأمريكي: الإصدار 1.0.41 والبائع والسعر والتقييم وسجل الإصدارات وتسمية الخصوصية.
+- صفحة Google Play: تاريخ التحديث وعدد التنزيلات والمطوّر وقسم أمان البيانات.
+- https://aiindigo.com/blog/memex-deep-dive-technical-review
+- AI Indigo: Memex Deep Dive Technical Review
+- مقال لطرف ثالث بتاريخ 18 يوليو 2026 يسرد المقايضات ومقارنة مع Obsidian.
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلي التي ينتمي إليها هذا المقال، بما فيه مدخل Memex إلى جانب تطبيقات الملاحظات والمذكرات الأخرى المذكورة أعلاه.
+- [مراجعة Hillnote](/ar/power-local-llm/hillnote-review) — مساحة ملاحظات Markdown تغطي منصات أكثر، مع ذكاء اصطناعي على الجهاز عبر Ollama وApple Intelligence.
+- [مراجعة Trilium Notes](/ar/power-local-llm/trilium-notes-review) — قاعدة معرفة هرمية مجانية بترخيص AGPL-3.0 لسطح المكتب أو لخادم مستضاف ذاتيًا.
+- [مراجعة AI Notebook](/ar/power-local-llm/ai-notebook-review) — دفتر أسئلة وأجوبة عن المستندات مجاني بترخيص MIT لأجهزة Mac وWindows.
+- [مراجعة Logseq](/ar/power-local-llm/logseq-review) — أداة مخططات مفتوحة المصدر بملاحظات محلية أولًا.

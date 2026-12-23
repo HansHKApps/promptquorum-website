@@ -18,9 +18,15 @@
 // LOCALITY = hybrid: journal data (Markdown + SQLite) always stays on-device per the privacy policy; AI calls
 // are fully local only when the user configures Ollama as the provider, otherwise prompts go to whichever
 // cloud LLM provider the user's own API key points at (bring-your-own-key — Memex itself runs no inference).
-// No pricing page found anywhere on the site; the core app requires no account and no payment. HQ/company:
-// not stated on any page checked (privacy policy, about, impressum-equivalent none found) — hqCountry left
-// unset per the owner rule, no flag shown. Not tested hands-on by PromptQuorum.
+// Refresh 2026-12-23: App Store US listing id6760325170 (v1.0.41, 2026-11-06, price Free, seller WESHOP.COM LIMITED,
+// "Copyright 2025 Memex Contributors", 3 US ratings 5.0, privacy label "Data Not Collected") and Google Play
+// (developer Weshop.com Limited, Hong Kong address, 1K+ downloads, updated 2026-08-24) read; GitHub: latest commit on
+// main 2026-12-18, latest non-prerelease release v1.0.37 (2026-07-11), 887 stars. README lists an optional
+// account-based "Memex AI" service; App Store history lists "Memex Model Service (pay-as-you-go)" (v1.0.32,
+// 2026-06-02) — no price list found on memexlab.ai (/pricing is 404). Repo PRIVACY_POLICY.md (2026-03-18) lists the
+// data sent to the chosen provider. The project's own pages name no company, address or country; only the store
+// listings name WeShop.com Limited (Hong Kong address on Google Play) without explaining its role — hqCountry left
+// unset per the owner rule (store listings are not an allowed source), no flag shown. Not tested hands-on by PromptQuorum.
 
 import type { ToolRecord } from './types'
 
@@ -34,9 +40,9 @@ export const app: ToolRecord = {
   worksWith: ['OpenAI', 'Anthropic', 'Google Gemini', 'Ollama'], // memexlab.ai lists "10+"/"12+" providers in different places; these four are explicitly named, Ollama is the one that keeps inference fully offline
   engine: 'external', // bring-your-own-key: Memex orchestrates capture/organization but runs no model itself; Ollama is the only option that keeps inference on-device
   license: 'GPL-3.0',
-  price: 'free', // no pricing page found; core app needs no account; LLM provider usage costs are the user's own (their API key)
+  price: 'free', // US App Store lists Free (read 2026-12-23); no pricing page on memexlab.ai; optional account-based Memex AI service has no published price; LLM provider usage costs are the user's own (their API key)
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // depends entirely on which LLM provider the user configures; no bundled model
-  stars: 843, // GitHub API, github.com/memex-lab/memex, read 2026-11-18
+  stars: 887, // GitHub API, github.com/memex-lab/memex, read 2026-12-23
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['docs', 'audio'],
@@ -49,7 +55,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['ios', 'android'],
-  installEvidence: 'App Store listing id6760325170 (global) and id6761462644 (China App Store), and Google Play com.memexlab.memex, all checked 2026-11-18 — plain store install, no terminal step. GitHub Releases also ships dated, prerelease-labelled Android early-access APKs (e.g. android-early-20261111-5ecbe4c, 2026-11-10) as a secondary, non-store channel.',
+  installEvidence: 'App Store listing id6760325170 (global) and id6761462644 (China App Store), and Google Play com.memexlab.memex, all read 2026-11-18 and re-read 2026-12-23 — plain store install, no terminal step. GitHub Releases also ships dated, prerelease-labelled Android early-access APKs (e.g. android-early-20261111-5ecbe4c, 2026-11-10) as a secondary, non-store channel.',
   tagline: {
     en: 'Open-source AI journal for iPhone and Android that organizes text, photo, and voice captures into timeline cards on your own device, with your own OpenAI, Claude, Gemini, or Ollama key',
     de: 'Quelloffenes KI-Journal für iPhone und Android, das Text-, Foto- und Sprachnotizen auf dem eigenen Gerät zu Timeline-Karten organisiert — mit eigenem OpenAI-, Claude-, Gemini- oder Ollama-Schlüssel',
@@ -67,12 +73,12 @@ export const app: ToolRecord = {
   compare: { noteApp: 'Memex', localLlm: true, chatNotes: true },
   reviewSlug: 'memex-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '1.0.37',
-    versionSourceUrl: 'https://github.com/memex-lab/memex/tags',
+    date: '2026-12-23',
+    version: '1.0.41',
+    versionSourceUrl: 'https://apps.apple.com/us/app/memexai/id6760325170',
   },
-  verdict: 'Best for people who want a free, GPL-3.0, local-first AI journal on iPhone or Android that keeps every entry as Markdown and SQLite on-device and are willing to bring their own OpenAI, Claude, Gemini, or Ollama key; limited by no stated company or HQ, no pricing page to double-check, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-17', // GitHub API: repo pushed_at 2026-11-17T19:18:18Z (latest tag v1.0.37); read 2026-11-18
+  verdict: 'Best for people who want a free, GPL-3.0, local-first AI journal on iPhone or Android that keeps every entry as Markdown and SQLite on-device and are willing to bring their own OpenAI, Claude, Gemini, or Ollama key; limited by no company or country named on the project\'s own pages (the store listings name WeShop.com Limited without explaining its role), no published price for the optional account-based Memex AI service, and no hands-on testing by PromptQuorum.',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-18', // GitHub: latest commit on main 2026-12-18 (repo pushed_at 2026-12-22; latest non-prerelease release v1.0.37, 2026-07-11); read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/memex-lab/memex',
 }
