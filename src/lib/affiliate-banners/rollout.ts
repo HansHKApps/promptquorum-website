@@ -18,7 +18,7 @@ export const AFF_BANNER_ROLLOUT: Readonly<Record<string, RolloutEntry>> = {
   '/balcony-solar/best-balcony-solar-home-battery-us-2026': { offers: ['solar-kit'], words: 5722 },
   '/balcony-solar/plug-in-balcony-solar-uk-rules': { offers: ['solar-kit'], words: 18061 },
   '/balcony-solar/renogy-balcony-solar': { offers: ['solar-kit'], words: 1805 },
-  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': { offers: ['cloud-gpu'], words: 21090 },
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai': { offers: ['cloud-gpu'], words: 21090 },
   '/local-llms/best-ai-agent-framework': { offers: ['dev-ai-tools'], words: 7037 },
   '/local-llms/best-ai-code-review-tools': { offers: ['dev-ai-tools'], words: 4796 },
   '/local-llms/best-amd-gpus-local-llm': { offers: ['gpu-budget'], more: 'gpu-24gb', words: 15022 },
