@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'A battery is optional: EnergySage (page dated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month.',
+          'A battery is optional; whether it pays back depends on your tariff.',
           'EcoFlow STREAM Ultra: $1,499 on EcoFlow\'s US page (regular price $1,599), shown as sold out and as a pre-order item with no restock date, read on 23 December 2026.',
           'EcoFlow\'s US page names Utah, Maryland, Connecticut and Colorado for plug-in installation in one note, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340); the two statements differ.',
           'BigBlue\'s store lists the POWAFREE Balcony Solar H1 (2,560 Wh) at $699.99 against a listed $1,399.00, with Add To Cart, read on 23 December 2026; the page states no US state rules and no local API.',
@@ -231,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-batteries-2026-overview-hero-es.webp',
     affiliateDisclosure: true,
-    title: 'Baterías solares de balcón comparadas (2026): stock, precios y control local',
+    title: 'Baterías solares de balcón comparadas (2026): stock y precios',
     seoTitle: 'Baterías solares de balcón 2026: stock y control local',
     intro: 'Una batería permite que un sistema solar de balcón guarde el excedente del día para la noche en lugar de exportarlo. Es opcional. Esta página compara cuatro familias de baterías según lo que declaran sus propios fabricantes, leído el 23 de diciembre de 2026; PromptQuorum no probó ninguna.',
     metaDescription: 'Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.',
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Una batería es opcional: EnergySage (página del 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes.',
+          'Una batería es opcional; que se amortice depende de tu tarifa.',
           'EcoFlow STREAM Ultra: 1.499 USD en la página de EcoFlow para EE. UU. (precio habitual 1.599 USD), figura como agotado y como artículo de reserva sin fecha de reposición, leído el 23 de diciembre de 2026.',
           'La página de EcoFlow para EE. UU. nombra Utah, Maryland, Connecticut y Colorado para la instalación enchufable en una nota, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 340); las dos afirmaciones difieren.',
           'La tienda de BigBlue lista el POWAFREE Balcony Solar H1 (2.560 Wh) a 699,99 USD frente a 1.399,00 USD de precio publicado, con botón de compra, leído el 23 de diciembre de 2026; la página no indica normas estatales de EE. UU. ni API local.',
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Baterías solares de balcón comparadas (2026): stock, precios y control local',
+      headline: 'Baterías solares de balcón comparadas (2026): stock y precios',
       description: 'Baterías solares de balcón comparadas: EcoFlow, BigBlue, Zendure y Anker, con stock en EE. UU., precios publicados y control local documentado.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-batteries-2026-overview-hero-pt.webp',
     affiliateDisclosure: true,
-    title: 'Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local',
+    title: 'Baterias solares de varanda comparadas (2026): estoque e preços',
     seoTitle: 'Baterias solares de varanda 2026: estoque e controle local',
     intro: 'Uma bateria permite que um sistema solar de varanda guarde o excedente do dia para a noite em vez de exportá-lo. Ela é opcional. Esta página compara quatro famílias de baterias pelo que os próprios fabricantes declaram, lido em 23 de dezembro de 2026; a PromptQuorum não testou nenhuma delas.',
     metaDescription: 'Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.',
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Uma bateria é opcional: a EnergySage (página de 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês.',
+          'Uma bateria é opcional; se ela se paga depende da sua tarifa.',
           'EcoFlow STREAM Ultra: US$ 1.499 na página da EcoFlow nos EUA (preço regular US$ 1.599), exibido como esgotado e como item de pré-venda sem data de reposição, lido em 23 de dezembro de 2026.',
           'A página da EcoFlow nos EUA cita Utah, Maryland, Connecticut e Colorado para a instalação plug-in em uma nota, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340); as duas afirmações diferem.',
           'A loja da BigBlue lista o POWAFREE Balcony Solar H1 (2.560 Wh) a US$ 699,99 contra um preço listado de US$ 1.399,00, com botão de compra, lido em 23 de dezembro de 2026; a página não informa regras estaduais dos EUA nem API local.',
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Baterias solares de varanda comparadas (2026): estoque nos EUA, preços e controle local',
+      headline: 'Baterias solares de varanda comparadas (2026): estoque e preços',
       description: 'Baterias solares de varanda comparadas: EcoFlow, BigBlue, Zendure e Anker, com estoque nos EUA, preços listados e controle local documentado.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
@@ -714,7 +714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'البطارية اختيارية. تقدّر EnergySage (حُدّثت في 9 نوفمبر 2026) إنتاج نظام توصيل مباشر بقدرة 800 واط بنحو 70–110 كيلوواط ساعة شهريًا، والتوفير المعتاد بنحو 13–21 دولارًا شهريًا؛ وتعتمد جدوى التخزين على تعرفة الكهرباء لديك.',
+          'البطارية اختيارية؛ وتعتمد جدواها على تعرفة الكهرباء لديك.',
           'EcoFlow STREAM Ultra: 1,499 دولار في صفحة EcoFlow الأمريكية (السعر المعتاد 1,599 دولار)، يظهر منتهي المخزون وكمنتج حجز مسبق بلا موعد لإعادة التوفير، قُرئ في 23 ديسمبر 2026.',
           'تذكر صفحة EcoFlow الأمريكية في ملاحظة واحدة أوتا وماريلاند وكونيتيكت وكولورادو للتركيب بالتوصيل المباشر، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340)؛ والعبارتان مختلفتان.',
           'يعرض متجر BigBlue حزمة POWAFREE Balcony Solar H1 (2,560 واط ساعة) بسعر 699.99 دولار مقابل سعر معروض 1,399.00 دولار مع زر شراء، قُرئ في 23 ديسمبر 2026؛ ولا تذكر الصفحة قواعد الولايات الأمريكية ولا واجهة برمجة محلية.',
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'バッテリーは任意です。EnergySage（2026年11月9日付のページ）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWhとしています。',
+          'バッテリーは任意です。元を取れるかは電気料金プラン次第です。',
           'EcoFlow STREAM Ultra：EcoFlowの米国ページで1,499ドル（通常価格1,599ドル）、売り切れかつ予約注文扱いで、再入荷日の記載はありません（2026年12月23日閲覧）。',
           'EcoFlowの米国ページは、注記ではプラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。2つの記載は一致しません。',
           'BigBlueのストアはPOWAFREE Balcony Solar H1（2,560 Wh）を掲載価格1,399.00ドルに対し699.99ドルで表示し、購入ボタンがあります（2026年12月23日閲覧）。米国の州規則やローカルAPIについての記載はありません。',
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '电池是可选项。EnergySage（2026年11月9日更新）估计800 W 插电式系统每月约发电70–110 kWh，典型节省为每月13–21美元；储能是否回本取决于你的电价方案。',
+          '电池是可选项；是否回本取决于你的电价方案。',
           'EcoFlow STREAM Ultra：EcoFlow 美国页面标价1,499美元（常规价1,599美元），显示售罄并按预订商品处理，未给出补货日期（2026年12月23日读取）。',
           'EcoFlow 美国页面在一条注释中列出犹他、马里兰、康涅狄格和科罗拉多可进行插电式安装，而脚注称销售和即插即用安装仅限犹他州（H.B. 340）；两处说法不一致。',
           'BigBlue 商店将 POWAFREE Balcony Solar H1（2,560 Wh）标为699.99美元，对比标价1,399.00美元，并有购买按钮（2026年12月23日读取）；页面未说明美国各州规则，也未提到本地 API。',
@@ -1327,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-batteries-2026-overview-hero-fr.webp',
     affiliateDisclosure: true,
-    title: 'Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local',
+    title: 'Batteries solaires de balcon comparées (2026) : stock US et prix',
     seoTitle: 'Batteries solaires de balcon 2026 : stock, contrôle local',
     intro: 'Une batterie permet à un système solaire de balcon de conserver le surplus de la journée pour la soirée au lieu de l\'exporter. Elle est facultative. Cette page compare quatre familles de batteries d\'après ce qu\'indiquent leurs fabricants, lu le 23 décembre 2026 ; PromptQuorum n\'en a testé aucune.',
     metaDescription: 'Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.',
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Une batterie est facultative : EnergySage (page du 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois.',
+          'Une batterie est facultative ; son amortissement dépend de votre tarif.',
           'EcoFlow STREAM Ultra : 1 499 $US sur la page américaine d\'EcoFlow (prix habituel 1 599 $US), affiché en rupture de stock et en précommande sans date de réapprovisionnement, lu le 23 décembre 2026.',
           'La page américaine d\'EcoFlow cite l\'Utah, le Maryland, le Connecticut et le Colorado pour l\'installation plug-in dans une note, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponibles qu\'en Utah (H.B. 340) ; les deux affirmations diffèrent.',
           'La boutique de BigBlue affiche le POWAFREE Balcony Solar H1 (2 560 Wh) à 699,99 $US contre 1 399,00 $US de prix affiché, avec un bouton d\'achat, lu le 23 décembre 2026 ; la page n\'indique ni règles d\'État américaines ni API locale.',
@@ -1516,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Batteries solaires de balcon comparées (2026) : stock aux États-Unis, prix et contrôle local',
+      headline: 'Batteries solaires de balcon comparées (2026) : stock US et prix',
       description: 'Batteries solaires de balcon comparées : EcoFlow, BigBlue, Zendure et Anker, avec stock aux États-Unis, prix affichés et contrôle local documenté.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '배터리는 선택 사항입니다. EnergySage(2026년 11월 9일 업데이트)는 800 W 플러그인 시스템의 발전량을 월 약 70–110 kWh, 일반적인 절감액을 월 13–21달러로 추정합니다. 저장 장치가 비용을 회수하는지는 전기 요금제에 따라 달라집니다.',
+          '배터리는 선택 사항입니다. 비용 회수 여부는 전기 요금제에 따라 달라집니다.',
           'EcoFlow STREAM Ultra: EcoFlow 미국 페이지에서 1,499달러(정가 1,599달러), 품절이며 예약 주문 품목으로 표시되고 재입고 일정은 없습니다(2026년 12월 23일에 읽음).',
           'EcoFlow 미국 페이지는 한 주석에서 유타, 메릴랜드, 코네티컷, 콜로라도에서 플러그인 설치가 가능하다고 하지만, 각주에서는 판매와 플러그 앤 플레이 설치가 유타에서만 가능하다고 합니다(H.B. 340). 두 설명은 서로 다릅니다.',
           'BigBlue 스토어는 POWAFREE Balcony Solar H1(2,560 Wh)을 표시 가격 1,399.00달러 대비 699.99달러로 올려 두었고 구매 버튼이 있습니다(2026년 12월 23일에 읽음). 이 페이지에는 미국 주별 규정이나 로컬 API에 대한 설명이 없습니다.',
@@ -1766,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Money Pages',
     heroImage: '/images/best-balcony-solar-batteries-2026-overview-hero-de.webp',
     affiliateDisclosure: true,
-    title: 'Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung',
+    title: 'Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand und Preise',
     seoTitle: 'Balkonkraftwerk-Speicher 2026: Bestand, lokale Steuerung',
     intro: 'Ein Speicher lässt ein Balkonkraftwerk den Tagesüberschuss für den Abend aufbewahren, statt ihn einzuspeisen. Er ist optional. Diese Seite vergleicht vier Speicherfamilien nach den Angaben ihrer Hersteller, gelesen am 23. Dezember 2026; PromptQuorum hat keinen davon getestet.',
     metaDescription: 'Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.',
@@ -1811,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Ein Speicher ist optional: EnergySage (Seite vom 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat.',
+          'Ein Speicher ist optional; ob er sich rechnet, hängt von Ihrem Tarif ab.',
           'EcoFlow STREAM Ultra: 1.499 US-Dollar auf EcoFlows US-Seite (regulärer Preis 1.599 US-Dollar), als ausverkauft und als Vorbestellartikel ohne Nachschubtermin angezeigt, gelesen am 23. Dezember 2026.',
           'EcoFlows US-Seite nennt in einem Hinweis Utah, Maryland, Connecticut und Colorado für die Plug-in-Installation, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340); die beiden Angaben unterscheiden sich.',
           'BigBlues Shop führt das POWAFREE Balcony Solar H1 (2.560 Wh) mit 699,99 US-Dollar gegenüber einem gelisteten Preis von 1.399,00 US-Dollar und Warenkorb-Button, gelesen am 23. Dezember 2026; die Seite nennt weder US-Bundesstaatsregeln noch eine lokale API.',
@@ -1955,7 +1955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand, Preise und lokale Steuerung',
+      headline: 'Balkonkraftwerk-Speicher im Vergleich (2026): US-Bestand und Preise',
       description: 'Balkonkraftwerk-Speicher im Vergleich: EcoFlow, BigBlue, Zendure und Anker mit US-Bestand, gelisteten Preisen und dokumentierter lokaler Steuerung.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
