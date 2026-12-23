@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -126927,6 +126927,34 @@
       "clicks": 26,
       "ctr": 0.005173099880620772,
       "period": "2026-11-26..2026-12-23 (28d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aefb70e0-77ac-4488-bbfc-1a217d7928f1",
+    "slug": "/power-local-llm/local-llm-chat-assistants-compared",
+    "date": "2026-12-23T01:45:23.101Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local Chat Apps & AI Assistants Compared 2026",
+        "new": "Local AI Chat Apps & Assistants Compared (2026 Guide)"
+      }
+    ],
+    "reason": "b4-p13 refresh 2026-12-23: new localScope section and 3 FAQs (installed locally is not processed locally, app vs engine layer, language quality), shorter lead, 'we'/'Test' wording removed, JA meta adapted to GSC queries, 9 locales",
+    "queries": [
+      "local ai chat apps compared",
+      "chatgpt alternative lokal",
+      "ローカルaiチャット",
+      "チャット ai ローカル おすすめ",
+      "로컬 ai 채팅"
+    ],
+    "baseline": {
+      "position": 13.45,
+      "impressions": 2887,
+      "clicks": 22,
+      "ctr": 0.007620367163145133,
+      "period": "28d 2026-11-26 to 2026-12-23 (EN)"
     },
     "deployedAt": null
   }
