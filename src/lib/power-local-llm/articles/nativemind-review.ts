@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterlesen',
         items: [
           '[Page Assist im Test](/de/local-llms/page-assist-review) — eine Browser-Seitenleiste für lokale Modelle.',
-          '[Nanobrowser im Test](/de/power-local-llm/nanobrowser-review) — eine quelloffene Browser-Agent-Erweiterung.',
+          '[Nanobrowser Rezension](/de/power-local-llm/nanobrowser-review) — eine quelloffene Browser-Agent-Erweiterung.',
           '[WebBrain im Test](/de/power-local-llm/webbrain-review) — ein Browser-Agent mit gehostetem Standard und lokaler Option.',
           '[Das komplette Verzeichnis für lokale LLM-Software](/de/directory) — weitere lokale KI-Tools.',
         ],
@@ -1928,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Page Assist 评测](/zh/local-llms/page-assist-review) — 面向本地模型的浏览器侧边栏。',
-          '[Nanobrowser 评测](/zh/power-local-llm/nanobrowser-review) — 开源浏览器智能体扩展。',
+          '[Nanobrowser 点评](/zh/power-local-llm/nanobrowser-review) — 开源浏览器智能体扩展。',
           '[WebBrain 评测](/zh/power-local-llm/webbrain-review) — 默认托管、可选本地的浏览器智能体。',
           '[本地 LLM 软件完整目录](/zh/directory) — 更多本地 AI 工具。',
         ],
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Leitura relacionada',
         items: [
           '[Análise do Page Assist](/pt/local-llms/page-assist-review) — uma barra lateral de navegador para modelos locais.',
-          '[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão de agente de navegador de código aberto.',
+          '[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão de agente de navegador de código aberto.',
           '[Análise do WebBrain](/pt/power-local-llm/webbrain-review) — um agente de navegador com modelo hospedado por padrão e opção local.',
           '[O diretório completo de software de LLM local](/pt/directory) — mais ferramentas de IA local.',
         ],

@@ -1387,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': 'Whisper.cpp', 'Best known for': '快速、广泛使用的本地语音转文本引擎，是OpenAI Whisper的C/C++移植版本', 'Link': '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review)' },
           { 'Tool': 'Piper', 'Best known for': '轻量级、广泛部署的本地文本转语音引擎，常用于低功耗设备', 'Link': '[Piper TTS评测](/zh/power-local-llm/piper-tts-review)' },
           { 'Tool': 'Coqui TTS', 'Best known for': '开源文本转语音工具包，支持声音克隆', 'Link': '[Coqui TTS评测](/zh/power-local-llm/coqui-tts-review)' },
-          { 'Tool': 'MacWhisper', 'Best known for': '基于Whisper打造的macOS本地转录桌面应用', 'Link': '[MacWhisper评测](/zh/power-local-llm/macwhisper-review)' },
+          { 'Tool': 'MacWhisper', 'Best known for': '基于Whisper打造的macOS本地转录桌面应用', 'Link': '[MacWhisper点评](/zh/power-local-llm/macwhisper-review)' },
         ],
         columns: ['Tool', 'Best known for', 'Link'],
         note: '此列表反映了在本地语音AI领域常与Izwi比较的工具，并非PromptQuorum的独立排名——选择之前请核实每款工具当前的功能集和硬件支持情况。',

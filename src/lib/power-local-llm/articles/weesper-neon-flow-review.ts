@@ -1166,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Outils vocaux locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — synthèse vocale, reconnaissance vocale et agents vocaux côte à côte.',
           '[Test de Handy](/fr/power-local-llm/handy-review) — une application de dictée libre et gratuite pour Mac, Windows et Linux.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une application de transcription pour Mac avec dictée.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une application de transcription pour Mac avec dictée.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur ouvert derrière de nombreuses applications Whisper locales.',
           '[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — un répertoire plus large des outils d\'IA locale, toutes plateformes.',
           '[Test de Sprich : application de dictée allemande pour Mac Apple Silicon](/fr/power-local-llm/sprich-review) — une autre application de dictée pour Mac, pensée d’abord pour l’allemand, avec offre gratuite et réservée à Apple Silicon.',
@@ -1958,7 +1958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地语音和音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字和语音代理并排比较。',
           '[Handy评测](/zh/power-local-llm/handy-review) — 适用于Mac、Windows和Linux的免费开源听写应用。',
-          '[MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 带听写功能的Mac转录应用。',
+          '[MacWhisper点评](/zh/power-local-llm/macwhisper-review) — 带听写功能的Mac转录应用。',
           '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) — 许多本地Whisper应用背后的开放引擎。',
           '[完整的Local LLM Software Directory](/zh/directory) — 涵盖多个平台的本地AI工具的更广泛目录。',
           '[Sprich评测：适用于 Apple Silicon Mac 的德国听写应用](/zh/power-local-llm/sprich-review) — 另一款以德语为先的 Mac 听写应用，有免费套餐，仅支持 Apple Silicon。',
