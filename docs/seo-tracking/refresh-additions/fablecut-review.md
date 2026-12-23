@@ -1,0 +1,1003 @@
+
+## 2026-12-23 (vs ce4d0affaa3ebd6a0df6693e81591325d751e00e)
+- @/lib/power-local-llm/app-facts
+- FableCut Review: Browser Video Editor for AI Agents
+- FableCut ([fablecut.space](https://fablecut.space), source code at [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) is a browser video editor that an AI agent can drive instead of a mouse. According to its documentation, the whole edit lives in one `project.json` timelin
+- FableCut review: a browser video editor with one project.json timeline that AI agents edit over MCP or REST. Version 1.24.0, MIT license per its site.
+- **FableCut is a browser video editor with one project.json timeline file that an AI agent can edit over MCP or REST.** Its website says it is free under the MIT license; version 1.24.0 appeared on 12 December 2026 (read 23 December 2026). Not tested by PromptQuorum.
+- FableCut is a browser video editor whose timeline is a single project.json file that AI agents can read and edit over MCP or REST, alongside the normal browser UI. According to fablecut.space/start, read on 23 December 2026, it is MIT-licensed with no account and no paid tier; the AI agent you conne
+- According to fablecut.space/start, read on 23 December 2026: MIT license, no account, no telemetry, no paid tier
+- Latest release v1.24.0, published on GitHub on 12 December 2026; the repository\'s latest commit is dated 20 December 2026
+- Run it with `npx -y fablecut` (Node 22 or newer, per the same page) or open the hosted Studio in Chrome, Edge, Brave or Arc
+- The whole edit is one project.json timeline file, editable by the UI, by hand, or by an agent over MCP or REST
+- Maintained by an individual GitHub account; PromptQuorum found no privacy policy, terms or company page on 23 December 2026
+- The GitHub repository ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) shows ${st.en('fablecut')} stars
+- FableCut is a browser video editor whose single-file timeline can be edited by an AI agent over MCP or REST instead of by hand.
+- Instead of clicking and dragging on a timeline, you point an AI agent such as Claude or Codex at FableCut\'s MCP server and describe the cut you want; according to its documentation, the agent reads and rewrites one project.json file that records every clip, track, and marker, and the open browser v
+- According to fablecut.space/start, read on 23 December 2026, FableCut is MIT-licensed with no account, no telemetry and no paid tier; the repository carries an [MIT license file](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- MCP setup commands are documented for Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode, and Amp at [fablecut.space/start](https://fablecut.space/start/)
+- Latest release: v1.24.0, published on 12 December 2026 per [GitHub Releases](https://github.com/ronak-create/FableCut/releases); latest commit on 20 December 2026
+- Install with one command (`npx -y fablecut`, Node 22 or newer) or open the hosted Studio at [studio.fablecut.space](https://studio.fablecut.space) with nothing to install
+- The site says clip files are never uploaded; it also documents two network uses, see [FableCut Pricing, License, and Privacy](#fablecut-pricing-license)
+- PromptQuorum found no privacy policy, terms of use or company name on fablecut.space or in the repository on 23 December 2026
+- GitHub repository ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) shows ${st.en('fablecut')} stars
+- Agent access: an MCP server (started with `npx -y fablecut mcp`) and a REST API expose timeline reads and edits to AI agents; the [MCP docs](https://fablecut.space/docs/mcp/) list tools including `fablecut_status`, `fablecut_import_media`, `fablecut_get_project`, `fablecut_patch_project` and `fablec
+- Maintainer: the GitHub repository is owned by the individual user account "ronak-create," not an organization; no company name or headquarters appeared on any page PromptQuorum read on 23 December 2026
+- Requirements: according to [fablecut.space/start](https://fablecut.space/start/), Node 22 or newer and a Chromium browser for the local install; [ffmpeg](https://ffmpeg.org) on PATH is optional and speeds up export
+- According to the official MCP registry, FableCut is listed as `io.github.ronak-create/fablecut` (version 1.24.0 marked latest on 23 December 2026), and the repository contains a Claude Code plugin definition and a skills folder with three skills (edit-video, motion-graphics, remake-reel).
+- FableCut\'s feature set centers on one shared project file that both a human and an AI agent can edit, plus the integrations that let agents reach it. Here is what each part does, per FableCut\'s own [home page](https://fablecut.space) and [docs](https://fablecut.space/docs/), read on 23 December 20
+- **Live-reloading UI** — when `project.json` changes, including a change an agent just made, the open browser view updates; the [get-started page](https://fablecut.space/start/) says in about 150 ms
+- **MCP server for AI agents** — timeline tools (status, import media, read and patch the project, transcribe, export, and more) for Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode, and Amp, per [fablecut.space/start](https://fablecut.space/start/)
+- **Automatic versioning** — per the [docs](https://fablecut.space/docs/), saved versions are made by you, every few minutes, and before an agent edits
+- **Editing at the same time** — per the docs, an edit the user has not saved yet is merged with an agent\'s change property by property, the user\'s value is kept where both changed the same thing, and each agent change is one undo step
+- **Agent export** — per the [export docs](https://fablecut.space/docs/export/), `fablecut_export` runs the same fast export as the Export button, needs ffmpeg on PATH, and starts a headless Chrome or Edge if no editor tab is open
+- **Editing tools listed in the docs** — colour grading with scopes, masks, track mattes and blend modes, captions timed from transcripts, tracking, motion paths, presets and templates, several timelines per project, and an audio mixer with loudness normalization
+- **Phone and tablet layout** — release v1.23.0 (3 December 2026) added phone and tablet layouts with touch editing, per the [GitHub release notes](https://github.com/ronak-create/FableCut/releases)
+- **Optional AI background removal** — a built-in effect; see [FableCut Pricing, License, and Privacy](#fablecut-pricing-license) for its network use
+- The docs recommend that an agent prefer the `fablecut_set_project` tool, which refuses a full rewrite when the project changed since the agent\'s last read, over direct file writes, and read `project.json` immediately before writing to it. The file is a shared resource between the human UI and any c
+- **FableCut needs no install if you use the hosted Studio, and one terminal command if you run it locally.** The links below come from [fablecut.space](https://fablecut.space) and [fablecut.space/start](https://fablecut.space/start/), read on 23 December 2026.
+- [studio.fablecut.space](https://studio.fablecut.space) in Chrome, Edge, Brave or Arc
+- Claude Code plugin, step 1
+- `/plugin marketplace add ronak-create/FableCut`
+- Claude Code plugin, step 2
+- `/plugin install fablecut@fablecut`
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- The latest GitHub release, the npm package "fablecut" and the official MCP registry all showed version **1.24.0** on 23 December 2026; GitHub lists that release as published on 12 December 2026, and the repository\'s most recent commit is dated 20 December 2026. GitHub lists ten releases between v1.
+- **According to its own get-started page, FableCut is free.** The page, read on 23 December 2026, says "MIT licensed, free for personal and commercial work, with no account, no telemetry and no paid tier waiting for you later." The cost a user takes on is whichever AI agent or LLM provider they conne
+- License: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), a permissive open-source license, shown in the repository\'s LICENSE file and in GitHub\'s license field
+- PromptQuorum found no subscription, one-time purchase or in-app payment on fablecut.space or in the repository on 23 December 2026; the home page footer links an optional "Buy me a coffee" donation page
+- Local install: according to the get-started page, the server "listens on 127.0.0.1 only, so your media sits in a local folder and never goes near anyone\'s cloud"; the [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) file says exposing it on a LAN is an explicit opt-in (
+- Hosted Studio: according to the [Studio docs](https://fablecut.space/docs/studio/), clips are read from the folder where they are and "the files are never uploaded"; in Firefox, Safari and on phones, Studio keeps a copy of each clip in the browser\'s own storage, which the browser may clear
+- Network use the site documents: the get-started page says two things touch the network, the "+ URL" button (downloads a file you paste in) and AI background removal, which "fetches its model from a CDN the first time you use it"; the docs also describe a Music tab that searches openly licensed track
+- Security fix: the release notes for [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 December 2026) say a project file made for it could run script in the editor when opened, and ask users to "update before opening projects you didn\'t make yourself"
+- No privacy policy, terms of use, imprint or company page: PromptQuorum found none on fablecut.space on 23 December 2026. The footer links GitHub, Docs, Discord, Email, Releases, Status, Security and the MIT license, and addresses such as /privacy, /terms and /imprint returned "not found"
+- No company name, registered address or country appeared on any page PromptQuorum read; the maintainer is the individual GitHub account "ronak-create"
+- If a specific legal, compliance, or data-residency requirement depends on who is legally responsible for FableCut, PromptQuorum could not identify a company or jurisdiction from any page read on 23 December 2026; confirm directly via the project\'s [contact email](mailto:hello@fablecut.space) or [Gi
+- Whether FableCut fits depends on whether you want an AI agent driving part of your video edit, and whether you are comfortable with a solo-maintained project for which PromptQuorum found no published privacy policy.
+- You want clip files read from your own disk rather than uploaded to a vendor\'s server (see the privacy section above for what the site says and the network uses it lists)
+- You want the editor itself to be open-source (MIT) and zero-dependency, according to the project, rather than a closed-source binary
+- You are comfortable running a one-command local server (`npx -y fablecut`, Node 22 or newer) or the hosted Studio in Chrome, Edge, Brave or Arc, and connecting your own AI agent or LLM provider
+- You need a privacy policy or a named company behind the tool; PromptQuorum found neither on fablecut.space or in the GitHub repository on 23 December 2026
+- You want a traditional, mouse-and-timeline-only editor with no agent layer; FableCut\'s design centers on the agent-editable `project.json` file
+- You do not already have access to an AI agent that supports MCP (Claude, Codex, Gemini CLI, Cursor, opencode, or Amp); without one, FableCut is a browser editor, not the agent-driven workflow it is built for
+- You plan to expose the editor on a network: SECURITY.md says it is not hardened for untrusted networks and its REST API has no authentication
+- You need every feature to work offline: the optional AI background-removal effect fetches its model from a CDN on first use, according to the site
+- FableCut is one of several open-source video tools built around an AI agent as the driver rather than a traditional point-and-click workflow. Here is how it sits next to other options in that space, based on each project\'s own repository, read on 23 December 2026; see the [Local AI Directory](/dire
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — per its GitHub repository, an AGPL-3.0 licensed conversational video editor with a multi-track timeline and MCP integration; a chat agent edits the timeline. See the [OpenChatCut review](/power-local-llm/openchatcut-review).
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — per its GitHub repository, an Apache-2.0 licensed MCP server for video editing by AI agents, built on FFmpeg, with a Python client and a CLI; described as a toolkit for agents rather than a browser editor with a timeline UI like FableCut.
+- FableCut ([fablecut.space](https://fablecut.space), source at [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) is a browser video editor whose entire project is one project.json file, which an AI agent can read and edit over MCP or REST alongside the normal browser UI.
+- According to the get-started page, read on 23 December 2026, yes: it says "MIT licensed, free for personal and commercial work, with no account, no telemetry and no paid tier waiting for you later." The only other cost is the AI agent or LLM provider you connect, billed separately by that provider.
+- According to [fablecut.space/start](https://fablecut.space/start/), setup commands are documented for Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode, and Amp, and any MCP client can connect. The official MCP registry lists FableCut as io.github.ronak-create/fablecut.
+- Does FableCut upload my video files?
+- According to the get-started page, the local server listens on 127.0.0.1 only and media stays in a local folder; the Studio docs say clip files are never uploaded. The site documents two network uses, the "+ URL" download button and a model fetch from a CDN for optional AI background removal. Prompt
+- PromptQuorum found no privacy policy, terms of use or company page on fablecut.space or in the repository on 23 December 2026: the footer links only GitHub, Docs, Discord, Email, Releases, Status, Security and the MIT license, and PromptQuorum could not identify a company or jurisdiction behind the 
+- MIT, according to the [LICENSE file](https://github.com/ronak-create/FableCut/blob/main/LICENSE) in the GitHub repository.
+- Run `npx -y fablecut` to open the editor at localhost:7777 (Node 22 or newer and a Chromium browser, per fablecut.space/start), or open the hosted Studio at [studio.fablecut.space](https://studio.fablecut.space) in Chrome, Edge, Brave or Arc with nothing to install.
+- What is the latest version of FableCut, and is it still updated?
+- GitHub lists v1.24.0 as the latest release, published on 12 December 2026, and the repository\'s most recent commit is dated 20 December 2026 (read on 23 December 2026). Changes made after that date are not covered by this review.
+- Can an AI agent export the finished video?
+- According to the [export docs](https://fablecut.space/docs/export/), yes: the fablecut_export tool runs the same fast export as the Export button, needs ffmpeg on PATH, and uses an open editor tab or starts a headless Chrome or Edge if none is open. PromptQuorum did not test this.
+- Do I need ffmpeg to use FableCut?
+- According to the get-started page, ffmpeg is needed only for the fast export and a few audio tools (loudness normalization, auto-duck and noise reduction); without it, the page says the editor records the timeline in the browser instead.
+- Official home page with the product description, install commands and links, read on 23 December 2026.
+- Requirements, per-agent MCP setup commands and the questions-and-answers section on cost, ffmpeg and network use.
+- Describes the project.json timeline format, versioning, editing at the same time, and MCP/REST access.
+- https://fablecut.space/docs/studio/
+- Describes the hosted Studio, supported browsers and where project files are kept.
+- https://fablecut.space/docs/export/
+- Describes the export engines and the fablecut_export tool.
+- Source-code repository, README, license, star count and latest commit date.
+- https://github.com/ronak-create/FableCut/releases
+- Release history, including v1.24.0 and the v1.22.1 security fix.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- Security policy and threat model for the local server.
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- Official MCP registry entry
+- Lists FableCut as io.github.ronak-create/fablecut with version 1.24.0 marked latest.
+- https://www.npmjs.com/package/fablecut
+- The npm package, version 1.24.0.
+- [OpenChatCut Review](/power-local-llm/openchatcut-review) — an AGPL-licensed AI video editor with a multi-track timeline that a chat agent edits.
+- FableCut Rezension: Der Browser-Videoeditor, den KI-Agenten steuern können
+- FableCut Rezension: Browser-Videoeditor für KI-Agenten
+- FableCut ([fablecut.space](https://fablecut.space), Quellcode unter [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) ist ein Browser-Videoeditor, den ein KI-Agent statt einer Maus steuern kann. Laut Dokumentation liegt der gesamte Schnitt in einer einzigen `project.json`
+- FableCut Rezension: Browser-Videoeditor, dessen project.json-Timeline KI-Agenten über MCP oder REST bearbeiten. Version 1.24.0, laut Website MIT-Lizenz.
+- **FableCut ist ein Browser-Videoeditor mit einer project.json-Timeline-Datei, die ein KI-Agent über MCP oder REST bearbeiten kann.** Laut Website ist er unter der MIT-Lizenz kostenlos; Version 1.24.0 erschien am 12. Dezember 2026 (gelesen am 23. Dezember 2026). Von PromptQuorum nicht getestet.
+- FableCut ist ein Browser-Videoeditor, dessen Timeline eine einzige project.json-Datei ist, die KI-Agenten neben der normalen Browser-UI über MCP oder REST lesen und bearbeiten können. Laut fablecut.space/start, gelesen am 23. Dezember 2026, steht er unter der MIT-Lizenz, ohne Konto und ohne kostenpf
+- Laut fablecut.space/start, gelesen am 23. Dezember 2026: MIT-Lizenz, kein Konto, keine Telemetrie, keine kostenpflichtige Stufe
+- Neueste Version v1.24.0, am 12. Dezember 2026 auf GitHub veröffentlicht; der jüngste Commit im Repository stammt vom 20. Dezember 2026
+- Start mit `npx -y fablecut` (Node 22 oder neuer, laut derselben Seite) oder über das gehostete Studio in Chrome, Edge, Brave oder Arc
+- Der gesamte Schnitt ist eine project.json-Timeline-Datei, bearbeitbar per UI, von Hand oder durch einen Agenten über MCP oder REST
+- Von einem einzelnen GitHub-Konto gepflegt; PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Nutzungsbedingungen noch Firmenseite
+- Das GitHub-Repository ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) zeigt ${st.de('fablecut')} Sterne
+- FableCut ist ein Browser-Videoeditor, dessen Timeline als einzelne Datei von einem KI-Agenten über MCP oder REST bearbeitet werden kann, statt von Hand.
+- Statt auf einer Timeline zu klicken und zu ziehen, weisen Sie einen KI-Agenten wie Claude oder Codex auf FableCuts MCP-Server und beschreiben den gewünschten Schnitt; laut Dokumentation liest und überschreibt der Agent eine project.json-Datei, die jeden Clip, Track und Marker erfasst, und die geöffn
+- Laut fablecut.space/start, gelesen am 23. Dezember 2026, steht FableCut unter der MIT-Lizenz, ohne Konto, ohne Telemetrie und ohne kostenpflichtige Stufe; das Repository enthält eine [MIT-Lizenzdatei](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- MCP-Setup-Befehle sind für Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode und Amp unter [fablecut.space/start](https://fablecut.space/start/) dokumentiert
+- Neueste Version: v1.24.0, laut [GitHub Releases](https://github.com/ronak-create/FableCut/releases) am 12. Dezember 2026 veröffentlicht; jüngster Commit vom 20. Dezember 2026
+- Installation mit einem Befehl (`npx -y fablecut`, Node 22 oder neuer) oder gehostetes Studio unter [studio.fablecut.space](https://studio.fablecut.space) ohne jede Installation
+- Laut Website werden Clip-Dateien nicht hochgeladen; sie nennt zudem zwei Netzwerknutzungen, siehe [FableCut: Preise, Lizenz und Datenschutz](#fablecut-pricing-license)
+- PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Nutzungsbedingungen noch Firmennamen auf fablecut.space oder im Repository
+- Das GitHub-Repository ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) zeigt ${st.de('fablecut')} Sterne
+- Agentenzugang: ein MCP-Server (gestartet mit `npx -y fablecut mcp`) und eine REST-API geben KI-Agenten Lese- und Schreibzugriff auf die Timeline; die [MCP-Dokumentation](https://fablecut.space/docs/mcp/) listet Tools wie `fablecut_status`, `fablecut_import_media`, `fablecut_get_project`, `fablecut_p
+- Lizenz: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), Quellcode unter [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)
+- Maintainer: Das GitHub-Repository gehört dem individuellen Benutzerkonto „ronak-create“, keiner Organisation; auf keiner Seite, die PromptQuorum am 23. Dezember 2026 gelesen hat, standen Firmenname oder Firmensitz
+- Voraussetzungen: laut [fablecut.space/start](https://fablecut.space/start/) Node 22 oder neuer und ein Chromium-Browser für die lokale Installation; [ffmpeg](https://ffmpeg.org) im PATH ist optional und beschleunigt den Export
+- Laut dem offiziellen MCP-Registry ist FableCut als `io.github.ronak-create/fablecut` gelistet (Version 1.24.0 am 23. Dezember 2026 als neueste markiert); das Repository enthält eine Claude-Code-Plugin-Definition und einen Skills-Ordner mit drei Skills (edit-video, motion-graphics, remake-reel).
+- FableCuts Funktionsumfang dreht sich um eine gemeinsam genutzte Projektdatei, die sowohl ein Mensch als auch ein KI-Agent bearbeiten können, plus die Integrationen, die Agenten den Zugriff darauf ermöglichen. Hier ist, was jeder Teil tut, laut FableCuts eigener [Startseite](https://fablecut.space) u
+- **Live-reloading UI** — wenn sich `project.json` ändert, auch durch einen Agenten, aktualisiert sich die geöffnete Browser-Ansicht; die [Einstiegsseite](https://fablecut.space/start/) nennt etwa 150 ms
+- **MCP-Server für KI-Agenten** — Timeline-Tools (Status, Medien importieren, Projekt lesen und ändern, transkribieren, exportieren und mehr) für Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode und Amp, laut [fablecut.space/start](https://fablecut.space/start/)
+- **Automatische Versionierung** — laut [Dokumentation](https://fablecut.space/docs/) entstehen gespeicherte Versionen durch Sie, alle paar Minuten und vor Änderungen durch einen Agenten
+- **Gleichzeitiges Bearbeiten** — laut Dokumentation wird eine noch nicht gespeicherte Änderung des Nutzers Eigenschaft für Eigenschaft mit der Änderung eines Agenten zusammengeführt, bei gleicher Eigenschaft bleibt der Wert des Nutzers, und jede Agentenänderung ist ein eigener Undo-Schritt
+- **Export durch den Agenten** — laut [Export-Dokumentation](https://fablecut.space/docs/export/) führt `fablecut_export` denselben schnellen Export aus wie die Export-Schaltfläche, braucht ffmpeg im PATH und startet ein headless Chrome oder Edge, wenn kein Editor-Tab offen ist
+- **In der Dokumentation aufgeführte Schnittwerkzeuge** — Farbkorrektur mit Scopes, Masken, Track-Mattes und Mischmodi, aus Transkripten getaktete Untertitel, Tracking, Bewegungspfade, Presets und Vorlagen, mehrere Timelines pro Projekt sowie ein Audio-Mixer mit Lautheitsnormalisierung
+- **Layout für Smartphone und Tablet** — Release v1.23.0 (3. Dezember 2026) brachte laut [GitHub-Release-Notes](https://github.com/ronak-create/FableCut/releases) Smartphone- und Tablet-Layouts mit Touch-Bedienung
+- **Optionale KI-Hintergrundentfernung** — ein integrierter Effekt; siehe [FableCut: Preise, Lizenz und Datenschutz](#fablecut-pricing-license) für seine Netzwerknutzung
+- Die Dokumentation empfiehlt, dass ein Agent `project.json` unmittelbar vor dem Schreiben erneut liest und statt direkter Dateischreibzugriffe das Tool `fablecut_set_project` bevorzugt, das einen vollständigen Rewrite ablehnt, wenn sich das Projekt seit dem letzten Lesen des Agenten geändert hat. Die
+- **FableCut benötigt keine Installation, wenn Sie das gehostete Studio nutzen, und nur einen Terminal-Befehl, wenn Sie es lokal betreiben.** Die Links unten stammen von [fablecut.space](https://fablecut.space) und [fablecut.space/start](https://fablecut.space/start/), gelesen am 23. Dezember 2026.
+- Gehostetes Studio (ohne Installation)
+- [studio.fablecut.space](https://studio.fablecut.space) in Chrome, Edge, Brave oder Arc
+- Claude-Code-Plugin, Schritt 1
+- `/plugin marketplace add ronak-create/FableCut`
+- Claude-Code-Plugin, Schritt 2
+- `/plugin install fablecut@fablecut`
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- Das neueste GitHub-Release, das npm-Paket „fablecut“ und das offizielle MCP-Registry zeigten am 23. Dezember 2026 Version **1.24.0**; GitHub nennt dieses Release als am 12. Dezember 2026 veröffentlicht, der jüngste Commit im Repository stammt vom 20. Dezember 2026. GitHub listet zehn Releases von v1
+- **Laut der eigenen Einstiegsseite ist FableCut kostenlos.** Die am 23. Dezember 2026 gelesene Seite nennt die MIT-Lizenz, kostenlose Nutzung für private und kommerzielle Zwecke und ausdrücklich kein Konto, keine Telemetrie und keine spätere kostenpflichtige Stufe. Kosten entstehen durch den KI-Agent
+- Lizenz: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), eine freizügige Open-Source-Lizenz, laut LICENSE-Datei des Repositorys und GitHubs Lizenzfeld
+- PromptQuorum fand am 23. Dezember 2026 auf fablecut.space und im Repository weder Abonnement noch Einmalkauf noch In-App-Zahlung; die Fußzeile der Startseite verlinkt eine optionale „Buy me a coffee“-Spendenseite
+- Lokale Installation: Laut Einstiegsseite läuft der Server auf Ihrem eigenen Rechner und lauscht nur auf 127.0.0.1, sodass Ihre Medien in einem lokalen Ordner bleiben; die Datei [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) sagt, dass die Freigabe im LAN eine ausdrückl
+- Gehostetes Studio: Laut [Studio-Docs](https://fablecut.space/docs/studio/) werden Clips aus dem Ordner gelesen, in dem sie liegen, und die Dateien nicht hochgeladen; in Firefox, Safari und auf Smartphones legt Studio eine Kopie jedes Clips im eigenen Browser-Speicher ab, den der Browser leeren kann
+- Vom Anbieter dokumentierte Netzwerknutzung: Laut Einstiegsseite berühren zwei Dinge das Netzwerk, die Schaltfläche „+ URL“ (lädt eine eingefügte Datei herunter) und die KI-Hintergrundentfernung, die ihr Modell bei der ersten Nutzung von einem CDN lädt; die Docs beschreiben außerdem einen Music-Tab, 
+- Sicherheitskorrektur: Die Release-Notes zu [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2. Dezember 2026) sagen, dass eine eigens gebaute Projektdatei beim Öffnen Skript im Editor ausführen konnte, und bitten darum, vor dem Öffnen fremder Projekte zu aktualisieren
+- Keine Datenschutzerklärung, keine Nutzungsbedingungen, kein Impressum, keine Firmenseite: PromptQuorum fand am 23. Dezember 2026 keine davon auf fablecut.space. Die Fußzeile verlinkt GitHub, Docs, Discord, E-Mail, Releases, Status, Security und die MIT-Lizenz; Adressen wie /privacy, /terms und /impr
+- Auf keiner von PromptQuorum gelesenen Seite standen Firmenname, Anschrift oder Land; Maintainer ist das individuelle GitHub-Konto „ronak-create“
+- Falls eine konkrete rechtliche, Compliance- oder Datenresidenz-Anforderung davon abhängt, wer rechtlich für FableCut verantwortlich ist: PromptQuorum konnte auf keiner am 23. Dezember 2026 gelesenen Seite ein Unternehmen oder einen Rechtsraum erkennen. Klären Sie dies direkt über die [Kontakt-E-Mail
+- Ob FableCut passt, hängt davon ab, ob Sie einen KI-Agenten einen Teil Ihres Videoschnitts steuern lassen möchten und ob Sie mit einem von einer einzelnen Person gepflegten Projekt zurechtkommen, für das PromptQuorum keine Datenschutzerklärung fand.
+- Sie Ihre Clip-Dateien von der eigenen Festplatte lesen lassen möchten, statt sie auf den Server eines Anbieters hochzuladen (was die Website dazu sagt und welche Netzwerknutzungen sie nennt, steht im Datenschutzabschnitt oben)
+- der Editor selbst laut Projekt quelloffen (MIT) und ohne Abhängigkeiten sein soll, statt ein Closed-Source-Binary
+- Sie bereit sind, einen lokalen Server mit einem Befehl zu starten (`npx -y fablecut`, Node 22 oder neuer) oder das gehostete Studio in Chrome, Edge, Brave oder Arc zu nutzen und Ihren eigenen KI-Agenten bzw. LLM-Anbieter zu verbinden
+- Sie eine Datenschutzerklärung oder ein genanntes Unternehmen hinter dem Tool benötigen; PromptQuorum fand am 23. Dezember 2026 weder auf fablecut.space noch im GitHub-Repository eines davon
+- Sie einen klassischen Editor nur mit Maus und Timeline ohne Agenten-Schicht möchten; FableCuts Design dreht sich um die agentenbearbeitbare `project.json`-Datei
+- Sie noch keinen Zugang zu einem KI-Agenten haben, der MCP unterstützt (Claude, Codex, Gemini CLI, Cursor, opencode oder Amp); ohne einen solchen ist FableCut ein Browser-Editor, nicht der agentengesteuerte Workflow, für den es gebaut wurde
+- Sie den Editor in einem Netzwerk freigeben wollen: SECURITY.md sagt, er sei nicht für nicht vertrauenswürdige Netzwerke gehärtet, und seine REST-API hat keine Authentifizierung
+- jede Funktion offline laufen muss: Der optionale KI-Hintergrundentfernungs-Effekt lädt sein Modell laut Website bei der ersten Nutzung von einem CDN
+- FableCut ist eines von mehreren Open-Source-Video-Tools, die um einen KI-Agenten als Steuerer gebaut sind, statt um einen klassischen Klick-und-Zieh-Workflow. So ordnet es sich neben anderen Optionen ein, nach dem jeweils eigenen Repository, gelesen am 23. Dezember 2026; den vollständigen Katalog fi
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — laut GitHub-Repository ein AGPL-3.0-lizenzierter Videoeditor mit Chat-Bedienung, Mehrspur-Timeline und MCP-Anbindung; ein Chat-Agent bearbeitet die Timeline. Siehe die [OpenChatCut Rezension](/de/power-local-llm/openchatcut-review).
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — laut GitHub-Repository ein Apache-2.0-lizenzierter MCP-Server für Videoschnitt durch KI-Agenten auf FFmpeg-Basis, mit Python-Client und CLI; beschrieben als Werkzeugkasten für Agenten, nicht als Browser-Editor mit Timeline-Oberfläche wie FableC
+- **[FunClip](https://github.com/modelscope/FunClip)** — ein kostenloses, MIT-lizenziertes, selbst gehostetes Tool, das FunASR-Transkription und ein LLM nutzt, um bestimmte Momente aus Video oder Audio zu finden und zu schneiden; ein transkriptionsgesteuertes Clipping-Tool statt eines allgemeinen Time
+- **[CozyClay](https://cozyclay.org)** — ein kostenloses, AGPL-3.0-lizenziertes, browserbasiertes 3D-Previs-Studio mit eigenem MCP-Server, bei dem Sie eine Szene und Kamera blocken und den Shot an ein externes KI-Videomodell übergeben; es bereitet Shots für KI-Videogenerierung vor, statt wie FableCut 
+- **[OpenMontage](https://www.openmontage.video)** — ein kostenloses, AGPL-3.0-lizenziertes, agentisches Video-Produktionstool, bei dem ein KI-Coding-Assistent ein fertiges Video von Anfang bis Ende recherchiert, skriptet, erzeugt und rendert; eine komplette Produktionspipeline statt eines Editors für
+- Dies ist keine erschöpfende Liste KI-Agent-gesteuerter Video-Tools; den vollständigen, regelmäßig aktualisierten Katalog einschließlich FableCuts eigenem Verzeichniseintrag finden Sie im [lokalen KI-Verzeichnis](/de/directory).
+- FableCut ([fablecut.space](https://fablecut.space), Quellcode unter [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) ist ein Browser-Videoeditor, dessen gesamtes Projekt eine project.json-Datei ist, die ein KI-Agent neben der normalen Browser-UI über MCP oder REST lesen 
+- Laut Einstiegsseite, gelesen am 23. Dezember 2026, ja: Sie nennt die MIT-Lizenz, kostenlose Nutzung für private und kommerzielle Zwecke, kein Konto, keine Telemetrie und keine spätere kostenpflichtige Stufe. Weitere Kosten entstehen nur durch den KI-Agenten bzw. LLM-Anbieter, den Sie verbinden und d
+- Laut [fablecut.space/start](https://fablecut.space/start/) sind Setup-Befehle für Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode und Amp dokumentiert, und jeder MCP-Client kann sich verbinden. Das offizielle MCP-Registry listet FableCut als io.github.ronak-create/fablecut.
+- Laut Einstiegsseite lauscht der lokale Server nur auf 127.0.0.1 und die Medien bleiben in einem lokalen Ordner; die Studio-Docs sagen, Clip-Dateien würden nicht hochgeladen. Die Website nennt zwei Netzwerknutzungen: die Schaltfläche „+ URL“ zum Herunterladen und das Laden eines Modells von einem CDN
+- PromptQuorum fand am 23. Dezember 2026 auf fablecut.space und im Repository weder Datenschutzerklärung noch Nutzungsbedingungen noch Firmenseite: Die Fußzeile verlinkt nur GitHub, Docs, Discord, E-Mail, Releases, Status, Security und die MIT-Lizenz, und PromptQuorum konnte kein Unternehmen und keine
+- Führen Sie `npx -y fablecut` aus, um den Editor unter localhost:7777 zu öffnen (Node 22 oder neuer und ein Chromium-Browser, laut fablecut.space/start), oder öffnen Sie das gehostete Studio unter [studio.fablecut.space](https://studio.fablecut.space) in Chrome, Edge, Brave oder Arc ohne jede Install
+- Welche Version von FableCut ist die neueste, und wird es noch aktualisiert?
+- GitHub nennt v1.24.0 als neuestes Release, veröffentlicht am 12. Dezember 2026; der jüngste Commit im Repository stammt vom 20. Dezember 2026 (gelesen am 23. Dezember 2026). Änderungen nach diesem Datum sind in dieser Rezension nicht berücksichtigt.
+- Kann ein KI-Agent das fertige Video exportieren?
+- Laut [Export-Dokumentation](https://fablecut.space/docs/export/) ja: Das Tool fablecut_export führt denselben schnellen Export aus wie die Export-Schaltfläche, braucht ffmpeg im PATH und nutzt einen offenen Editor-Tab oder startet ein headless Chrome oder Edge, falls keiner offen ist. PromptQuorum h
+- Brauche ich ffmpeg für FableCut?
+- Laut Einstiegsseite braucht man ffmpeg nur für den schnellen Export und einige Audio-Werkzeuge (Lautheitsnormalisierung, Auto-Duck und Rauschminderung); ohne ffmpeg nimmt der Editor die Timeline laut derselben Seite stattdessen im Browser auf.
+- Offizielle Startseite, die FableCut als Browser-Videoeditor beschreibt, den KI-Agenten steuern können, mit Installationsbefehlen und Links, gelesen am 23. Dezember 2026.
+- Voraussetzungen, agentenspezifische MCP-Setup-Befehle und der Fragen-und-Antworten-Teil zu Kosten, ffmpeg und Netzwerknutzung.
+- Beschreibt das project.json-Timeline-Format, Versionierung, gleichzeitiges Bearbeiten und MCP-/REST-Zugriff.
+- https://fablecut.space/docs/studio/
+- Beschreibt das gehostete Studio, unterstützte Browser und den Speicherort der Projektdateien.
+- https://fablecut.space/docs/export/
+- Beschreibt die Export-Engines und das Tool fablecut_export.
+- Quellcode-Repository, README, Lizenz, Sternezahl und Datum des jüngsten Commits.
+- https://github.com/ronak-create/FableCut/releases
+- Release-Historie, darunter v1.24.0 und die Sicherheitskorrektur v1.22.1.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- Sicherheitsrichtlinie und Bedrohungsmodell für den lokalen Server.
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- Eintrag im offiziellen MCP-Registry
+- Listet FableCut als io.github.ronak-create/fablecut, Version 1.24.0 als neueste markiert.
+- https://www.npmjs.com/package/fablecut
+- Das npm-Paket, Version 1.24.0.
+- [OpenChatCut Rezension](/de/power-local-llm/openchatcut-review) — ein AGPL-lizenzierter KI-Videoeditor mit Mehrspur-Timeline, die ein Chat-Agent bearbeitet.
+- [FunClip Rezension](/de/power-local-llm/funclip-review) — ein kostenloses, MIT-lizenziertes, transkriptionsgesteuertes Video-/Audio-Clipping-Tool.
+- [CozyClay Rezension](/de/power-local-llm/cozyclay-review) — ein kostenloses, AGPL-3.0-lizenziertes, browserbasiertes 3D-Previs-Studio mit eigenem MCP-Server.
+- [OpenMontage Rezension](/de/power-local-llm/openmontage-review) — eine kostenlose, AGPL-3.0-lizenzierte, durchgängige agentische Videoproduktionspipeline.
+- Avis sur FableCut : l\'éditeur vidéo dans le navigateur que des agents IA peuvent piloter
+- Avis sur FableCut : éditeur vidéo pour agents IA
+- FableCut ([fablecut.space](https://fablecut.space), code source sur [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) est un éditeur vidéo dans le navigateur qu\'un agent IA peut piloter à la place d\'une souris. Selon sa documentation, l\'intégralité du montage réside da
+- Avis sur FableCut : éditeur vidéo web dont la timeline project.json se pilote par agent IA via MCP ou REST. Version 1.24.0, licence MIT selon le site.
+- **FableCut est un éditeur vidéo dans le navigateur dont la timeline, un fichier project.json, se modifie par agent IA via MCP ou REST.** Gratuit sous licence MIT selon son site ; version 1.24.0 du 12 décembre 2026 (lu le 23 décembre 2026). Non testé par PromptQuorum.
+- FableCut est un éditeur vidéo dans le navigateur dont la timeline est un seul fichier project.json que des agents IA peuvent lire et modifier via MCP ou REST, en plus de l\'interface normale. Selon fablecut.space/start, lu le 23 décembre 2026, il est sous licence MIT, sans compte et sans palier paya
+- Selon fablecut.space/start, lu le 23 décembre 2026 : licence MIT, sans compte, sans télémétrie, sans palier payant
+- Dernière version v1.24.0, publiée sur GitHub le 12 décembre 2026 ; le dernier commit du dépôt date du 20 décembre 2026
+- Lancement avec `npx -y fablecut` (Node 22 ou plus récent, selon la même page) ou via le Studio hébergé dans Chrome, Edge, Brave ou Arc
+- L\'intégralité du montage est un seul fichier de timeline project.json, modifiable par l\'interface, à la main ou par un agent via MCP ou REST
+- Maintenu par un compte GitHub individuel ; PromptQuorum n\'a trouvé ni politique de confidentialité, ni conditions d\'utilisation, ni page d\'entreprise le 23 décembre 2026
+- Le dépôt GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) affiche ${st.fr('fablecut')} étoiles
+- FableCut est un éditeur vidéo dans le navigateur dont la timeline en un seul fichier peut être modifiée par un agent IA via MCP ou REST plutôt qu\'à la main.
+- Plutôt que de cliquer et glisser sur une timeline, vous pointez un agent IA comme Claude ou Codex vers le serveur MCP de FableCut et décrivez le montage souhaité ; selon la documentation, l\'agent lit et réécrit un fichier project.json qui enregistre chaque clip, piste et marqueur, et la vue ouverte
+- Selon fablecut.space/start, lu le 23 décembre 2026, FableCut est sous licence MIT, sans compte, sans télémétrie et sans palier payant ; le dépôt contient un [fichier de licence MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- Des commandes de configuration MCP sont documentées pour Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode et Amp sur [fablecut.space/start](https://fablecut.space/start/)
+- Dernière version : v1.24.0, publiée le 12 décembre 2026 selon [GitHub Releases](https://github.com/ronak-create/FableCut/releases) ; dernier commit du 20 décembre 2026
+- Installation en une commande (`npx -y fablecut`, Node 22 ou plus récent) ou ouverture du Studio hébergé sur [studio.fablecut.space](https://studio.fablecut.space) sans rien installer
+- Selon le site, les fichiers de clips ne sont pas envoyés en ligne ; il documente aussi deux usages du réseau, voir [FableCut : tarifs, licence et confidentialité](#fablecut-pricing-license)
+- PromptQuorum n\'a trouvé le 23 décembre 2026 ni politique de confidentialité, ni conditions d\'utilisation, ni nom d\'entreprise sur fablecut.space ou dans le dépôt
+- Le dépôt GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) affiche ${st.fr('fablecut')} étoiles
+- **FableCut est un éditeur vidéo non linéaire conçu pour être piloté par un agent IA, pas seulement par un humain.** Sa propre [description GitHub](https://github.com/ronak-create/FableCut) le présente comme un éditeur vidéo de navigateur sans dépendance que des agents IA peuvent piloter, avec une ti
+- Accès agent : un serveur MCP (lancé avec `npx -y fablecut mcp`) et une API REST exposent la lecture et la modification de la timeline aux agents IA ; la [documentation MCP](https://fablecut.space/docs/mcp/) liste des outils dont `fablecut_status`, `fablecut_import_media`, `fablecut_get_project`, `fa
+- Mainteneur : le dépôt GitHub appartient au compte utilisateur individuel « ronak-create », pas à une organisation ; aucune des pages lues par PromptQuorum le 23 décembre 2026 ne mentionne de nom d\'entreprise ni de siège social
+- Prérequis : selon [fablecut.space/start](https://fablecut.space/start/), Node 22 ou plus récent et un navigateur Chromium pour l\'installation locale ; [ffmpeg](https://ffmpeg.org) dans le PATH est optionnel et accélère l\'export
+- Selon le registre MCP officiel, FableCut est référencé sous `io.github.ronak-create/fablecut` (version 1.24.0 marquée comme la plus récente le 23 décembre 2026) ; le dépôt contient une définition de plugin Claude Code et un dossier de compétences avec trois compétences (edit-video, motion-graphics, 
+- L\'ensemble des fonctionnalités de FableCut repose sur un fichier de projet partagé qu\'un humain et un agent IA peuvent tous deux modifier, plus les intégrations qui donnent aux agents accès à ce fichier. Voici ce que fait chaque partie, selon la [page d\'accueil](https://fablecut.space) et la [doc
+- **Interface à rechargement en direct** — quand `project.json` change, y compris via un agent, la vue ouverte dans le navigateur se met à jour ; la [page de démarrage](https://fablecut.space/start/) indique environ 150 ms
+- **Serveur MCP pour agents IA** — des outils de timeline (statut, import de médias, lecture et modification du projet, transcription, export et plus) pour Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode et Amp, selon [fablecut.space/start](https://fablecut.space/start/)
+- **Versionnage automatique** — selon la [documentation](https://fablecut.space/docs/), des versions enregistrées sont créées par vous, toutes les quelques minutes et avant qu\'un agent ne modifie le projet
+- **Modification simultanée** — selon la documentation, une modification de l\'utilisateur pas encore enregistrée est fusionnée propriété par propriété avec celle d\'un agent, la valeur de l\'utilisateur est conservée quand les deux ont changé la même chose, et chaque changement d\'agent constitue une
+- **Export par l\'agent** — selon la [documentation d\'export](https://fablecut.space/docs/export/), `fablecut_export` lance le même export rapide que le bouton Export, nécessite ffmpeg dans le PATH et démarre un Chrome ou Edge sans interface si aucun onglet d\'éditeur n\'est ouvert
+- **Outils de montage listés dans la documentation** — étalonnage avec scopes, masques, mattes de piste et modes de fusion, sous-titres calés sur les transcriptions, suivi, trajectoires de mouvement, préréglages et modèles, plusieurs timelines par projet et une table de mixage audio avec normalisation
+- **Disposition téléphone et tablette** — la version v1.23.0 (3 décembre 2026) a ajouté, selon les [notes de version GitHub](https://github.com/ronak-create/FableCut/releases), des dispositions pour téléphone et tablette avec montage tactile
+- **Suppression de fond par IA (optionnelle)** — un effet intégré ; voir [FableCut : tarifs, licence et confidentialité](#fablecut-pricing-license) pour son usage du réseau
+- La documentation recommande qu\'un agent relise `project.json` juste avant d\'y écrire et privilégie l\'outil `fablecut_set_project` plutôt que l\'écriture directe de fichier ; cet outil refuse une réécriture complète quand le projet a changé depuis la dernière lecture de l\'agent. Le fichier est un
+- **FableCut ne nécessite aucune installation avec le Studio hébergé, et une seule commande de terminal pour le lancer en local.** Les liens ci-dessous proviennent de [fablecut.space](https://fablecut.space) et [fablecut.space/start](https://fablecut.space/start/), lus le 23 décembre 2026.
+- [studio.fablecut.space](https://studio.fablecut.space) dans Chrome, Edge, Brave ou Arc
+- Extension Claude Code, étape 1
+- `/plugin marketplace add ronak-create/FableCut`
+- Extension Claude Code, étape 2
+- `/plugin install fablecut@fablecut`
+- Notes de version (GitHub)
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- La dernière version GitHub, le paquet npm « fablecut » et le registre MCP officiel affichaient tous la version **1.24.0** le 23 décembre 2026 ; GitHub indique que cette version a été publiée le 12 décembre 2026, et le dernier commit du dépôt date du 20 décembre 2026. GitHub liste dix versions entre 
+- **Selon sa propre page de démarrage, FableCut est gratuit.** La page, lue le 23 décembre 2026, indique la licence MIT, une utilisation gratuite à titre personnel et commercial, sans compte, sans télémétrie et sans palier payant à venir. Le coût que l\'utilisateur assume est celui de l\'agent IA ou d
+- Licence : [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), une licence open source permissive, selon le fichier LICENSE du dépôt et le champ de licence de GitHub
+- PromptQuorum n\'a trouvé le 23 décembre 2026 ni abonnement, ni achat unique, ni paiement intégré sur fablecut.space ou dans le dépôt ; le pied de page de l\'accueil renvoie vers une page de don facultative « Buy me a coffee »
+- Installation locale : selon la page de démarrage, le serveur tourne sur votre propre machine et n\'écoute que sur 127.0.0.1, de sorte que vos médias restent dans un dossier local ; le fichier [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) indique que l\'exposition sur 
+- Studio hébergé : selon la [documentation Studio](https://fablecut.space/docs/studio/), les clips sont lus depuis le dossier où ils se trouvent et les fichiers ne sont pas envoyés en ligne ; dans Firefox, Safari et sur téléphone, Studio conserve une copie de chaque clip dans le stockage du navigateur
+- Usage du réseau documenté par le site : selon la page de démarrage, deux fonctions touchent le réseau, le bouton « + URL » (télécharge un fichier que vous collez) et la suppression de fond par IA, qui télécharge son modèle depuis un CDN à la première utilisation ; la documentation décrit aussi un on
+- Correctif de sécurité : les notes de version de [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 décembre 2026) indiquent qu\'un fichier de projet conçu pour cela pouvait exécuter du script dans l\'éditeur à l\'ouverture, et demandent de mettre à jour avant d\'ouvrir des p
+- Politique de confidentialité, conditions d\'utilisation, mentions légales, page d\'entreprise : PromptQuorum n\'en a trouvé aucune sur fablecut.space le 23 décembre 2026. Le pied de page renvoie vers GitHub, Docs, Discord, e-mail, Releases, Status, Security et la licence MIT ; des adresses comme /pr
+- Aucune des pages lues par PromptQuorum ne mentionne de nom d\'entreprise, d\'adresse enregistrée ou de pays ; le mainteneur est le compte GitHub individuel « ronak-create »
+- Si une exigence légale, de conformité ou de résidence des données dépend de la personne juridiquement responsable de FableCut, PromptQuorum n\'a pu identifier ni entreprise ni juridiction sur les pages lues le 23 décembre 2026 ; vérifiez directement via l\'[adresse de contact](mailto:hello@fablecut.
+- FableCut convient ou non selon que vous voulez qu\'un agent IA pilote une partie de votre montage vidéo, et que vous soyez à l\'aise avec un projet maintenu par une seule personne et pour lequel PromptQuorum n\'a pas trouvé de politique de confidentialité.
+- Vous voulez que vos fichiers de clips soient lus depuis votre propre disque plutôt qu\'envoyés sur le serveur d\'un fournisseur (voir la section confidentialité ci-dessus pour ce que dit le site et les usages du réseau qu\'il indique)
+- Vous voulez que l\'éditeur soit open source (MIT) et sans dépendance, selon le projet, plutôt qu\'un binaire fermé
+- Vous êtes à l\'aise pour lancer un serveur local en une commande (`npx -y fablecut`, Node 22 ou plus récent) ou utiliser le Studio hébergé dans Chrome, Edge, Brave ou Arc, et connecter votre propre agent IA ou fournisseur LLM
+- Vous avez besoin d\'une politique de confidentialité ou d\'une entreprise nommée derrière l\'outil ; PromptQuorum n\'a trouvé ni l\'une ni l\'autre sur fablecut.space ni dans le dépôt GitHub le 23 décembre 2026
+- Vous voulez un éditeur classique à la souris et à la timeline, sans couche agent ; la conception de FableCut repose sur le fichier `project.json` modifiable par un agent
+- Vous n\'avez pas encore accès à un agent IA compatible MCP (Claude, Codex, Gemini CLI, Cursor, opencode ou Amp) ; sans cela, FableCut est un éditeur dans le navigateur, pas le flux de travail piloté par agent pour lequel il est conçu
+- Vous comptez exposer l\'éditeur sur un réseau : SECURITY.md indique qu\'il n\'est pas durci pour des réseaux non fiables et que son API REST n\'a aucune authentification
+- Vous avez besoin que chaque fonction marche hors ligne : selon le site, l\'effet optionnel de suppression de fond par IA télécharge son modèle depuis un CDN à la première utilisation
+- FableCut est l\'un des outils vidéo open source conçus autour d\'un agent IA comme pilote plutôt que d\'un flux de travail classique au clic-glisser. Voici comment il se situe par rapport aux autres options, d\'après le dépôt de chaque projet, lu le 23 décembre 2026 ; voir l\'[annuaire IA locale](/f
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — selon son dépôt GitHub, un éditeur vidéo conversationnel sous licence AGPL-3.0, avec timeline multipiste et intégration MCP ; un agent de chat modifie la timeline. Voir l\'[avis sur OpenChatCut](/fr/power-local-llm/openchatcut-review).
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — selon son dépôt GitHub, un serveur MCP sous licence Apache-2.0 pour le montage vidéo par des agents IA, bâti sur FFmpeg, avec client Python et CLI ; décrit comme une boîte à outils pour agents plutôt qu\'un éditeur dans le navigateur avec inter
+- **[FunClip](https://github.com/modelscope/FunClip)** — un outil gratuit, sous licence MIT, auto-hébergé, qui utilise la transcription FunASR et un LLM pour trouver et découper des moments précis dans une vidéo ou un audio ; un outil de découpage piloté par transcription plutôt qu\'un éditeur de time
+- **[CozyClay](https://cozyclay.org)** — un studio de prévisualisation 3D gratuit, sous licence AGPL-3.0, dans le navigateur, avec son propre serveur MCP, où vous bloquez une scène et une caméra puis confiez le plan à un modèle vidéo IA externe ; il prépare des plans pour la génération vidéo par IA pl
+- **[OpenMontage](https://www.openmontage.video)** — un outil gratuit, sous licence AGPL-3.0, de production vidéo agentique où un assistant de codage IA recherche, scénarise, génère et rend une vidéo finale de bout en bout ; un pipeline de production complet plutôt qu\'un éditeur pour des clips déjà d
+- FableCut ([fablecut.space](https://fablecut.space), code source sur [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) est un éditeur vidéo dans le navigateur dont tout le projet est un fichier project.json, qu\'un agent IA peut lire et modifier via MCP ou REST en plus de 
+- Selon la page de démarrage, lue le 23 décembre 2026, oui : elle indique la licence MIT, une utilisation gratuite à titre personnel et commercial, sans compte, sans télémétrie et sans palier payant à venir. Le seul autre coût est celui de l\'agent IA ou du fournisseur LLM que vous connectez, facturé 
+- Selon [fablecut.space/start](https://fablecut.space/start/), des commandes de configuration sont documentées pour Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode et Amp, et tout client MCP peut se connecter. Le registre MCP officiel référence FableCut sous io.github.ronak-create/fab
+- Selon la page de démarrage, le serveur local n\'écoute que sur 127.0.0.1 et les médias restent dans un dossier local ; la documentation Studio indique que les fichiers de clips ne sont pas envoyés. Le site documente deux usages du réseau : le bouton « + URL » de téléchargement et la récupération d\'
+- PromptQuorum n\'a trouvé le 23 décembre 2026 ni politique de confidentialité, ni conditions d\'utilisation, ni page d\'entreprise sur fablecut.space ou dans le dépôt : le pied de page renvoie seulement vers GitHub, Docs, Discord, e-mail, Releases, Status, Security et la licence MIT, et PromptQuorum 
+- Exécutez `npx -y fablecut` pour ouvrir l\'éditeur sur localhost:7777 (Node 22 ou plus récent et un navigateur Chromium, selon fablecut.space/start), ou ouvrez le Studio hébergé sur [studio.fablecut.space](https://studio.fablecut.space) dans Chrome, Edge, Brave ou Arc sans rien installer.
+- Quelle est la dernière version de FableCut, et reçoit-il encore des mises à jour ?
+- GitHub indique v1.24.0 comme dernière version, publiée le 12 décembre 2026, et le dernier commit du dépôt date du 20 décembre 2026 (lu le 23 décembre 2026). Les changements postérieurs à cette date ne sont pas couverts par cet avis.
+- Un agent IA peut-il exporter la vidéo finale ?
+- Selon la [documentation d\'export](https://fablecut.space/docs/export/), oui : l\'outil fablecut_export lance le même export rapide que le bouton Export, nécessite ffmpeg dans le PATH et utilise un onglet d\'éditeur ouvert ou démarre un Chrome ou Edge sans interface s\'il n\'y en a pas. PromptQuorum
+- Ai-je besoin de ffmpeg pour FableCut ?
+- Selon la page de démarrage, ffmpeg ne sert que pour l\'export rapide et quelques outils audio (normalisation du volume, auto-duck et réduction de bruit) ; sans ffmpeg, la même page indique que l\'éditeur enregistre la timeline dans le navigateur à la place.
+- Page d\'accueil officielle décrivant FableCut comme un éditeur vidéo dans le navigateur que des agents IA peuvent piloter, avec commandes d\'installation et liens, lue le 23 décembre 2026.
+- Prérequis, commandes de configuration MCP par agent et section de questions-réponses sur le coût, ffmpeg et le réseau.
+- Décrit le format de timeline project.json, le versionnage, la modification simultanée et l\'accès MCP/REST.
+- https://fablecut.space/docs/studio/
+- Documentation Studio de FableCut
+- Décrit le Studio hébergé, les navigateurs pris en charge et l\'emplacement des fichiers de projet.
+- https://fablecut.space/docs/export/
+- Documentation d\'export de FableCut
+- Décrit les moteurs d\'export et l\'outil fablecut_export.
+- Dépôt de code source, README, licence, nombre d\'étoiles et date du dernier commit.
+- https://github.com/ronak-create/FableCut/releases
+- Historique des versions, dont v1.24.0 et le correctif de sécurité v1.22.1.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- Politique de sécurité et modèle de menace du serveur local.
+- Le texte de la licence MIT.
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- Entrée du registre MCP officiel
+- Référence FableCut sous io.github.ronak-create/fablecut, version 1.24.0 marquée comme la plus récente.
+- https://www.npmjs.com/package/fablecut
+- Le paquet npm, version 1.24.0.
+- [Avis sur OpenChatCut](/fr/power-local-llm/openchatcut-review) — un éditeur vidéo IA sous licence AGPL avec timeline multipiste qu\'un agent de chat modifie.
+- [Avis sur FunClip](/fr/power-local-llm/funclip-review) — un outil gratuit, sous licence MIT, de découpage vidéo/audio piloté par transcription.
+- [Avis sur CozyClay](/fr/power-local-llm/cozyclay-review) — un studio de prévisualisation 3D gratuit, sous licence AGPL-3.0, dans le navigateur, avec son propre serveur MCP.
+- [Avis sur OpenMontage](/fr/power-local-llm/openmontage-review) — un pipeline de production vidéo agentique gratuit, sous licence AGPL-3.0, de bout en bout.
+- [Avis sur OpenShorts](/fr/power-local-llm/openshorts-review) — un générateur de clips open source pour shorts verticaux sous-titrés ; Google Gemini choisit les moments par défaut, et un modèle local ne peut remplacer que cette étape.
+- Reseña de FableCut: el editor de vídeo en el navegador que pueden manejar agentes de IA
+- Reseña de FableCut: editor de vídeo para agentes IA
+- FableCut ([fablecut.space](https://fablecut.space), código fuente en [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) es un editor de vídeo en el navegador que un agente de IA puede manejar en lugar de un ratón. Según su documentación, toda la edición vive en un único ar
+- Reseña de FableCut: editor de vídeo en el navegador con línea de tiempo project.json que editan agentes de IA por MCP o REST. Versión 1.24.0, licencia MIT.
+- fable cut editor de vídeo
+- editor de vídeo en el navegador para agentes de IA
+- editor de vídeo de código abierto IA
+- **FableCut es un editor de vídeo web cuya línea de tiempo project.json editan agentes de IA por MCP o REST.** Gratuito con licencia MIT según su web; versión 1.24.0 del 12 de diciembre de 2026 (leído el 23 de diciembre de 2026). No probado por PromptQuorum.
+- FableCut es un editor de vídeo en el navegador cuya línea de tiempo es un único archivo project.json que los agentes de IA pueden leer y modificar mediante MCP o REST, además de la interfaz normal. Según fablecut.space/start, leído el 23 de diciembre de 2026, tiene licencia MIT, sin cuenta y sin niv
+- Según fablecut.space/start, leído el 23 de diciembre de 2026: licencia MIT, sin cuenta, sin telemetría, sin nivel de pago
+- Última versión v1.24.0, publicada en GitHub el 12 de diciembre de 2026; la última confirmación del repositorio es del 20 de diciembre de 2026
+- Se ejecuta con `npx -y fablecut` (Node 22 o posterior, según la misma página) o con el Studio alojado en Chrome, Edge, Brave o Arc
+- Toda la edición es un único archivo de línea de tiempo project.json, que se puede modificar desde la interfaz, a mano o con un agente por MCP o REST
+- Lo mantiene una cuenta individual de GitHub; PromptQuorum no encontró política de privacidad, condiciones de uso ni página de empresa el 23 de diciembre de 2026
+- El repositorio de GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) muestra ${st.es('fablecut')} estrellas
+- FableCut: precio, licencia y privacidad
+- FableCut frente a otras herramientas de vídeo con agentes de IA
+- FableCut es un editor de vídeo en el navegador cuya línea de tiempo en un solo archivo puede editar un agente de IA por MCP o REST en lugar de hacerlo a mano.
+- En lugar de hacer clic y arrastrar por una línea de tiempo, apuntas un agente de IA como Claude o Codex al servidor MCP de FableCut y describes la edición que quieres; según la documentación, el agente lee y reescribe un archivo project.json que registra cada clip, pista y marcador, y la vista abier
+- Según fablecut.space/start, leído el 23 de diciembre de 2026, FableCut tiene licencia MIT, sin cuenta, sin telemetría y sin nivel de pago; el repositorio incluye un [archivo de licencia MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- Toda la edición es un único archivo de línea de tiempo `project.json`, que se puede modificar desde la interfaz del navegador, a mano o con un agente de IA por MCP o REST
+- Hay comandos de configuración MCP documentados para Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode y Amp en [fablecut.space/start](https://fablecut.space/start/)
+- Última versión: v1.24.0, publicada el 12 de diciembre de 2026 según [GitHub Releases](https://github.com/ronak-create/FableCut/releases); última confirmación del repositorio el 20 de diciembre de 2026
+- Instalación con un comando (`npx -y fablecut`, Node 22 o posterior) o uso del Studio alojado en [studio.fablecut.space](https://studio.fablecut.space) sin instalar nada
+- Según el sitio, los archivos de clips no se suben a ningún servidor; también documenta dos usos de red, véase [FableCut: precio, licencia y privacidad](#fablecut-pricing-license)
+- PromptQuorum no encontró el 23 de diciembre de 2026 política de privacidad, condiciones de uso ni nombre de empresa en fablecut.space ni en el repositorio
+- El repositorio de GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) muestra ${st.es('fablecut')} estrellas
+- **FableCut es un editor de vídeo no lineal diseñado para que lo maneje un agente de IA, no solo una persona.** Su propia [descripción en GitHub](https://github.com/ronak-create/FableCut) lo presenta como un editor de vídeo de navegador sin dependencias que los agentes de IA pueden manejar, con línea
+- Función principal: un editor de vídeo no lineal en el navegador cuyo estado completo del proyecto vive en un archivo `project.json`, que pueden leer y modificar la interfaz, una persona o un agente de IA
+- Acceso de agentes: un servidor MCP (que se inicia con `npx -y fablecut mcp`) y una API REST ofrecen lectura y modificación de la línea de tiempo a los agentes; la [documentación MCP](https://fablecut.space/docs/mcp/) enumera herramientas como `fablecut_status`, `fablecut_import_media`, `fablecut_get
+- Responsable: el repositorio de GitHub pertenece a la cuenta individual «ronak-create», no a una organización; ninguna de las páginas que PromptQuorum leyó el 23 de diciembre de 2026 menciona un nombre de empresa ni una sede
+- Requisitos: según [fablecut.space/start](https://fablecut.space/start/), Node 22 o posterior y un navegador Chromium para la instalación local; [ffmpeg](https://ffmpeg.org) en el PATH es opcional y acelera la exportación
+- Según el registro oficial de MCP, FableCut figura como `io.github.ronak-create/fablecut` (versión 1.24.0 marcada como la más reciente el 23 de diciembre de 2026); el repositorio incluye una definición de plugin de Claude Code y una carpeta de habilidades con tres habilidades (edit-video, motion-grap
+- El conjunto de funciones de FableCut gira en torno a un archivo de proyecto compartido que pueden editar tanto una persona como un agente de IA, más las integraciones que dan acceso a ese archivo a los agentes. Esto es lo que hace cada parte, según la [página principal](https://fablecut.space) y la 
+- **Línea de tiempo en un solo archivo** — toda la edición (lienzo, marcadores, pistas, medios y clips) vive en un archivo `project.json`; un campo entero `revision` aumenta con cada cambio para que el editor detecte modificaciones externas
+- **Interfaz con recarga en vivo** — cuando `project.json` cambia, también por un agente, la vista abierta en el navegador se actualiza; la [página de inicio](https://fablecut.space/start/) indica unos 150 ms
+- **Servidor MCP para agentes de IA** — herramientas de línea de tiempo (estado, importación de medios, lectura y modificación del proyecto, transcripción, exportación y más) para Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode y Amp, según [fablecut.space/start](https://fablecut.spac
+- **API REST** — las mismas operaciones de línea de tiempo están disponibles mediante puntos de acceso HTTP sencillos para scripts y herramientas que no hablan MCP
+- **Versiones automáticas** — según la [documentación](https://fablecut.space/docs/), se crean versiones guardadas cuando tú lo pides, cada pocos minutos y antes de que un agente modifique el proyecto
+- **Edición simultánea** — según la documentación, un cambio tuyo aún sin guardar se combina propiedad por propiedad con el de un agente, se conserva tu valor cuando ambos cambiaron lo mismo y cada cambio del agente es un paso de deshacer aparte
+- **Exportación por el agente** — según la [documentación de exportación](https://fablecut.space/docs/export/), `fablecut_export` ejecuta la misma exportación rápida que el botón Export, necesita ffmpeg en el PATH e inicia un Chrome o Edge sin interfaz si no hay ninguna pestaña del editor abierta
+- **Herramientas de edición que enumera la documentación** — corrección de color con osciloscopios, máscaras, mates de pista y modos de fusión, subtítulos sincronizados con transcripciones, seguimiento, trayectorias de movimiento, ajustes preestablecidos y plantillas, varias líneas de tiempo por proye
+- **Diseño para teléfono y tableta** — la versión v1.23.0 (3 de diciembre de 2026) añadió, según las [notas de versión de GitHub](https://github.com/ronak-create/FableCut/releases), diseños para teléfono y tableta con edición táctil
+- **Eliminación de fondo con IA (opcional)** — un efecto integrado; véase [FableCut: precio, licencia y privacidad](#fablecut-pricing-license) para su uso de la red
+- La documentación recomienda que un agente vuelva a leer `project.json` justo antes de escribir y que prefiera la herramienta `fablecut_set_project` a la escritura directa de archivos; esa herramienta rechaza una reescritura completa si el proyecto cambió desde la última lectura del agente. El archiv
+- **FableCut no necesita instalación con el Studio alojado, y basta un comando de terminal para ejecutarlo en local.** Los enlaces siguientes proceden de [fablecut.space](https://fablecut.space) y [fablecut.space/start](https://fablecut.space/start/), leídos el 23 de diciembre de 2026.
+- Studio alojado (sin instalar)
+- [studio.fablecut.space](https://studio.fablecut.space) en Chrome, Edge, Brave o Arc
+- Plugin de Claude Code, paso 1
+- `/plugin marketplace add ronak-create/FableCut`
+- Plugin de Claude Code, paso 2
+- `/plugin install fablecut@fablecut`
+- Notas de versión (GitHub)
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- La última versión de GitHub, el paquete npm «fablecut» y el registro oficial de MCP mostraban todos la versión **1.24.0** el 23 de diciembre de 2026; GitHub indica que se publicó el 12 de diciembre de 2026 y la última confirmación del repositorio es del 20 de diciembre de 2026. GitHub lista diez ver
+- FableCut: precio, licencia y privacidad
+- **Según su propia página de inicio, FableCut es gratuito.** La página, leída el 23 de diciembre de 2026, indica licencia MIT, uso gratuito personal y comercial, sin cuenta, sin telemetría y sin un nivel de pago por llegar. El coste que asume el usuario es el del agente de IA o proveedor de LLM que c
+- Licencia: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), una licencia de código abierto permisiva, según el archivo LICENSE del repositorio y el campo de licencia de GitHub
+- PromptQuorum no encontró el 23 de diciembre de 2026 suscripción, compra única ni pago integrado en fablecut.space ni en el repositorio; el pie de la página de inicio enlaza a una página de donaciones voluntarias «Buy me a coffee»
+- Instalación local: según la página de inicio, el servidor se ejecuta en tu propio equipo y solo escucha en 127.0.0.1, de modo que tus medios permanecen en una carpeta local; el archivo [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) indica que exponerlo en una red local
+- Studio alojado: según la [documentación de Studio](https://fablecut.space/docs/studio/), los clips se leen desde la carpeta donde están y los archivos no se suben; en Firefox, Safari y teléfonos, Studio guarda una copia de cada clip en el almacenamiento del navegador, que este puede borrar
+- Uso de red que documenta el sitio: según la página de inicio, dos funciones tocan la red, el botón «+ URL» (descarga un archivo que pegas) y la eliminación de fondo con IA, que descarga su modelo desde un CDN la primera vez que se usa; la documentación describe además una pestaña Music que busca mús
+- Corrección de seguridad: las notas de versión de [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 de diciembre de 2026) indican que un archivo de proyecto manipulado podía ejecutar script en el editor al abrirse, y piden actualizar antes de abrir proyectos que no hayas cre
+- Política de privacidad, condiciones de uso, aviso legal, página de empresa: PromptQuorum no encontró ninguna en fablecut.space el 23 de diciembre de 2026. El pie enlaza a GitHub, Docs, Discord, correo, Releases, Status, Security y la licencia MIT; direcciones como /privacy, /terms e /imprint devolvi
+- Ninguna de las páginas que PromptQuorum leyó menciona un nombre de empresa, una dirección registrada ni un país; el responsable es la cuenta individual de GitHub «ronak-create»
+- Si un requisito legal, de cumplimiento o de residencia de datos depende de quién es el responsable jurídico de FableCut, PromptQuorum no pudo identificar empresa ni jurisdicción en las páginas leídas el 23 de diciembre de 2026; consulta directamente la [dirección de contacto](mailto:hello@fablecut.s
+- FableCut encaja o no según si quieres que un agente de IA maneje parte de tu edición de vídeo y si te sirve un proyecto mantenido por una sola persona y sin política de privacidad que PromptQuorum haya encontrado.
+- Ya usas un agente de IA de programación (Claude, Codex, Gemini CLI, Cursor, opencode o Amp) y quieres que edite vídeo como edita código, leyendo y reescribiendo un archivo estructurado
+- Quieres que tus archivos de clips se lean desde tu propio disco y no se suban al servidor de un proveedor (consulta la sección de privacidad para lo que dice el sitio y los usos de red que indica)
+- Quieres que el editor sea de código abierto (MIT) y sin dependencias, según el proyecto, y no un binario cerrado
+- Te resulta cómodo ejecutar un servidor local con un comando (`npx -y fablecut`, Node 22 o posterior) o usar el Studio alojado en Chrome, Edge, Brave o Arc, y conectar tu propio agente de IA o proveedor de LLM
+- Necesitas una política de privacidad o una empresa con nombre detrás de la herramienta; PromptQuorum no encontró ninguna de las dos en fablecut.space ni en el repositorio de GitHub el 23 de diciembre de 2026
+- Quieres un editor clásico de ratón y línea de tiempo, sin capa de agentes; el diseño de FableCut gira en torno al archivo `project.json` que puede editar un agente
+- Aún no tienes acceso a un agente de IA compatible con MCP (Claude, Codex, Gemini CLI, Cursor, opencode o Amp); sin él, FableCut es un editor en el navegador, no el flujo de trabajo con agentes para el que está pensado
+- Piensas exponer el editor en una red: SECURITY.md indica que no está reforzado para redes no confiables y que su API REST no tiene autenticación
+- Necesitas que todas las funciones funcionen sin conexión: según el sitio, el efecto opcional de eliminación de fondo con IA descarga su modelo desde un CDN la primera vez que se usa
+- FableCut frente a otras herramientas de vídeo con agentes de IA
+- FableCut es una de las herramientas de vídeo de código abierto construidas en torno a un agente de IA como piloto, en lugar del flujo clásico de clic y arrastre. Así se sitúa frente a otras opciones, según el repositorio de cada proyecto, leído el 23 de diciembre de 2026; consulta el [directorio de 
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — según su repositorio de GitHub, un editor de vídeo conversacional con licencia AGPL-3.0, con línea de tiempo multipista e integración MCP; un agente de chat edita la línea de tiempo. Véase la [reseña de OpenChatCut](/es/power-local-llm/open
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — según su repositorio de GitHub, un servidor MCP con licencia Apache-2.0 para la edición de vídeo por agentes de IA, basado en FFmpeg, con cliente de Python y CLI; se describe como un conjunto de herramientas para agentes y no como un editor en 
+- **[FunClip](https://github.com/modelscope/FunClip)** — una herramienta gratuita, con licencia MIT y autoalojada, que usa la transcripción de FunASR y un LLM para encontrar y recortar momentos concretos de un vídeo o audio; una herramienta de recorte guiada por transcripción, no un editor de línea de
+- **[CozyClay](https://cozyclay.org)** — un estudio de previsualización 3D gratuito, con licencia AGPL-3.0, en el navegador y con su propio servidor MCP, donde bloqueas una escena y una cámara y entregas la toma a un modelo de vídeo con IA externo; prepara tomas para la generación de vídeo con IA, no 
+- **[OpenMontage](https://www.openmontage.video)** — una herramienta gratuita, con licencia AGPL-3.0, de producción de vídeo con agentes en la que un asistente de programación con IA investiga, guioniza, genera y renderiza un vídeo final de principio a fin; una canalización de producción completa, no 
+- Esta no es una lista exhaustiva de las herramientas de vídeo con agentes de IA; consulta el [directorio de IA local](/es/directory) para el catálogo completo y actualizado con regularidad, que incluye la ficha de FableCut.
+- FableCut ([fablecut.space](https://fablecut.space), código fuente en [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) es un editor de vídeo en el navegador cuyo proyecto completo es un archivo project.json, que un agente de IA puede leer y modificar por MCP o REST además
+- Según la página de inicio, leída el 23 de diciembre de 2026, sí: indica licencia MIT, uso gratuito personal y comercial, sin cuenta, sin telemetría y sin un nivel de pago por llegar. El único otro coste es el del agente de IA o proveedor de LLM que conectes, que factura aparte ese proveedor.
+- Según [fablecut.space/start](https://fablecut.space/start/), hay comandos de configuración documentados para Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode y Amp, y cualquier cliente MCP puede conectarse. El registro oficial de MCP lista FableCut como io.github.ronak-create/fablecu
+- ¿FableCut sube mis archivos de vídeo a internet?
+- Según la página de inicio, el servidor local solo escucha en 127.0.0.1 y los medios permanecen en una carpeta local; la documentación de Studio indica que los archivos de clips no se suben. El sitio documenta dos usos de red: el botón «+ URL» de descarga y la obtención de un modelo desde un CDN para
+- ¿FableCut tiene política de privacidad?
+- PromptQuorum no encontró el 23 de diciembre de 2026 política de privacidad, condiciones de uso ni página de empresa en fablecut.space ni en el repositorio: el pie solo enlaza a GitHub, Docs, Discord, correo, Releases, Status, Security y la licencia MIT, y PromptQuorum no pudo identificar empresa ni 
+- ¿Cómo se instala FableCut?
+- Ejecuta `npx -y fablecut` para abrir el editor en localhost:7777 (Node 22 o posterior y un navegador Chromium, según fablecut.space/start), o abre el Studio alojado en [studio.fablecut.space](https://studio.fablecut.space) en Chrome, Edge, Brave o Arc sin instalar nada.
+- ¿Cuál es la última versión de FableCut y sigue recibiendo actualizaciones?
+- GitHub muestra v1.24.0 como última versión, publicada el 12 de diciembre de 2026, y la última confirmación del repositorio es del 20 de diciembre de 2026 (leído el 23 de diciembre de 2026). Los cambios posteriores no están cubiertos por esta reseña.
+- ¿Puede un agente de IA exportar el vídeo final?
+- Según la [documentación de exportación](https://fablecut.space/docs/export/), sí: la herramienta fablecut_export ejecuta la misma exportación rápida que el botón Export, necesita ffmpeg en el PATH y usa una pestaña del editor abierta o inicia un Chrome o Edge sin interfaz si no hay ninguna. PromptQu
+- ¿Necesito ffmpeg para usar FableCut?
+- Según la página de inicio, ffmpeg solo se usa para la exportación rápida y algunas herramientas de audio (normalización de volumen, auto-duck y reducción de ruido); sin ffmpeg, esa misma página indica que el editor guarda la línea de tiempo en el navegador.
+- Página de inicio oficial que describe FableCut como un editor de vídeo en el navegador que pueden manejar agentes de IA, con comandos de instalación y enlaces, leída el 23 de diciembre de 2026.
+- Requisitos, comandos de configuración MCP por agente y una sección de preguntas y respuestas sobre coste, ffmpeg y red.
+- Describe el formato de línea de tiempo project.json, las versiones, la edición simultánea y el acceso MCP/REST.
+- https://fablecut.space/docs/studio/
+- Documentación de Studio de FableCut
+- Describe el Studio alojado, los navegadores compatibles y dónde se guardan los archivos del proyecto.
+- https://fablecut.space/docs/export/
+- Documentación de exportación de FableCut
+- Describe los motores de exportación y la herramienta fablecut_export.
+- Repositorio de código fuente, README, licencia, número de estrellas y fecha de la última confirmación.
+- https://github.com/ronak-create/FableCut/releases
+- Historial de versiones, incluidas v1.24.0 y la corrección de seguridad v1.22.1.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- Política de seguridad y modelo de amenazas del servidor local.
+- El texto de la licencia MIT.
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- Entrada en el registro oficial de MCP
+- Lista FableCut como io.github.ronak-create/fablecut, versión 1.24.0 marcada como la más reciente.
+- https://www.npmjs.com/package/fablecut
+- El paquete npm, versión 1.24.0.
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local del que forma parte este artículo, con la ficha de FableCut junto a las otras herramientas de vídeo y creativas con agentes de IA mencionadas arriba.
+- [Reseña de OpenChatCut](/es/power-local-llm/openchatcut-review) — un editor de vídeo con IA con licencia AGPL y línea de tiempo multipista que edita un agente de chat.
+- [Reseña de FunClip](/es/power-local-llm/funclip-review) — una herramienta gratuita, con licencia MIT, de recorte de vídeo y audio guiado por transcripción.
+- [Reseña de CozyClay](/es/power-local-llm/cozyclay-review) — un estudio de previsualización 3D gratuito, con licencia AGPL-3.0, en el navegador y con su propio servidor MCP.
+- [Reseña de OpenMontage](/es/power-local-llm/openmontage-review) — una canalización de producción de vídeo con agentes gratuita, con licencia AGPL-3.0, de principio a fin.
+- Desenvolvedores e editores de vídeo que querem que um agente de IA edite vídeo diretamente, e quem compara ferramentas criativas baseadas em MCP
+- Análise do FableCut: o editor de vídeo no navegador que agentes de IA podem controlar
+- Análise do FableCut: editor de vídeo para agentes de IA
+- O FableCut ([fablecut.space](https://fablecut.space), código-fonte em [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) é um editor de vídeo no navegador que um agente de IA pode controlar no lugar de um mouse. Segundo a documentação, toda a edição fica em um único arquiv
+- Análise do FableCut: editor de vídeo no navegador com linha do tempo project.json que agentes de IA editam por MCP ou REST. Versão 1.24.0, licença MIT.
+- fable cut editor de vídeo
+- editor de vídeo no navegador para agentes de IA
+- editor de vídeo de código aberto IA
+- **O FableCut é um editor de vídeo web cuja linha do tempo project.json agentes de IA editam via MCP ou REST.** Gratuito com licença MIT segundo o site; versão 1.24.0 de 12 de dezembro de 2026 (lido em 23 de dezembro de 2026). Não testado pelo PromptQuorum.
+- O FableCut é um editor de vídeo no navegador cuja linha do tempo é um único arquivo project.json que agentes de IA podem ler e alterar via MCP ou REST, além da interface normal. Segundo fablecut.space/start, lido em 23 de dezembro de 2026, tem licença MIT, sem conta e sem plano pago; o agente de IA 
+- Segundo fablecut.space/start, lido em 23 de dezembro de 2026: licença MIT, sem conta, sem telemetria, sem plano pago
+- Versão mais recente v1.24.0, publicada no GitHub em 12 de dezembro de 2026; o último commit do repositório é de 20 de dezembro de 2026
+- Roda com `npx -y fablecut` (Node 22 ou mais recente, segundo a mesma página) ou pelo Studio hospedado no Chrome, Edge, Brave ou Arc
+- Toda a edição é um único arquivo de linha do tempo project.json, que pode ser alterado pela interface, à mão ou por um agente via MCP ou REST
+- Mantido por uma conta individual do GitHub; o PromptQuorum não encontrou política de privacidade, termos de uso nem página de empresa em 23 de dezembro de 2026
+- O repositório do GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) mostra ${st.pt('fablecut')} estrelas
+- FableCut: preço, licença e privacidade
+- FableCut em comparação com outras ferramentas de vídeo com agentes de IA
+- O FableCut é um editor de vídeo no navegador cuja linha do tempo em um único arquivo pode ser editada por um agente de IA via MCP ou REST, em vez de à mão.
+- Em vez de clicar e arrastar em uma linha do tempo, você aponta um agente de IA como Claude ou Codex para o servidor MCP do FableCut e descreve a edição desejada; segundo a documentação, o agente lê e reescreve um arquivo project.json que registra cada clipe, faixa e marcador, e a visualização aberta
+- Segundo fablecut.space/start, lido em 23 de dezembro de 2026, o FableCut tem licença MIT, sem conta, sem telemetria e sem plano pago; o repositório inclui um [arquivo de licença MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- Toda a edição é um único arquivo de linha do tempo `project.json`, que pode ser alterado pela interface do navegador, à mão ou por um agente de IA via MCP ou REST
+- Há comandos de configuração MCP documentados para Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode e Amp em [fablecut.space/start](https://fablecut.space/start/)
+- Versão mais recente: v1.24.0, publicada em 12 de dezembro de 2026 segundo o [GitHub Releases](https://github.com/ronak-create/FableCut/releases); último commit do repositório em 20 de dezembro de 2026
+- Instalação com um comando (`npx -y fablecut`, Node 22 ou mais recente) ou uso do Studio hospedado em [studio.fablecut.space](https://studio.fablecut.space) sem instalar nada
+- Segundo o site, os arquivos de clipes não são enviados para a internet; ele também documenta dois usos de rede, veja [FableCut: preço, licença e privacidade](#fablecut-pricing-license)
+- O PromptQuorum não encontrou em 23 de dezembro de 2026 política de privacidade, termos de uso nem nome de empresa em fablecut.space ou no repositório
+- O repositório do GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) mostra ${st.pt('fablecut')} estrelas
+- **O FableCut é um editor de vídeo não linear projetado para ser controlado por um agente de IA, e não só por uma pessoa.** A própria [descrição no GitHub](https://github.com/ronak-create/FableCut) o apresenta como um editor de vídeo de navegador sem dependências que agentes de IA podem controlar, co
+- Função principal: um editor de vídeo não linear no navegador cujo estado completo do projeto fica em um arquivo `project.json`, que a interface, uma pessoa ou um agente de IA podem ler e alterar
+- Acesso de agentes: um servidor MCP (iniciado com `npx -y fablecut mcp`) e uma API REST oferecem leitura e alteração da linha do tempo aos agentes; a [documentação MCP](https://fablecut.space/docs/mcp/) lista ferramentas como `fablecut_status`, `fablecut_import_media`, `fablecut_get_project`, `fablec
+- Responsável: o repositório do GitHub pertence à conta individual "ronak-create", não a uma organização; nenhuma das páginas que o PromptQuorum leu em 23 de dezembro de 2026 menciona nome de empresa ou sede
+- Requisitos: segundo [fablecut.space/start](https://fablecut.space/start/), Node 22 ou mais recente e um navegador Chromium para a instalação local; [ffmpeg](https://ffmpeg.org) no PATH é opcional e acelera a exportação
+- Segundo o registro oficial de MCP, o FableCut consta como `io.github.ronak-create/fablecut` (versão 1.24.0 marcada como a mais recente em 23 de dezembro de 2026); o repositório inclui uma definição de plugin do Claude Code e uma pasta de habilidades com três habilidades (edit-video, motion-graphics,
+- O conjunto de recursos do FableCut gira em torno de um arquivo de projeto compartilhado que tanto uma pessoa quanto um agente de IA podem editar, mais as integrações que dão acesso a esse arquivo aos agentes. Veja o que cada parte faz, segundo a [página inicial](https://fablecut.space) e a [document
+- **Linha do tempo em um único arquivo** — toda a edição (tela, marcadores, faixas, mídia e clipes) fica em um arquivo `project.json`; um campo inteiro `revision` aumenta a cada alteração para que o editor perceba mudanças externas
+- **Interface com recarga ao vivo** — quando `project.json` muda, inclusive por um agente, a visualização aberta no navegador é atualizada; a [página de início](https://fablecut.space/start/) indica cerca de 150 ms
+- **Servidor MCP para agentes de IA** — ferramentas de linha do tempo (status, importação de mídia, leitura e alteração do projeto, transcrição, exportação e mais) para Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode e Amp, segundo [fablecut.space/start](https://fablecut.space/start/)
+- **API REST** — as mesmas operações de linha do tempo estão disponíveis por endpoints HTTP simples para scripts e ferramentas que não falam MCP
+- **Versões automáticas** — segundo a [documentação](https://fablecut.space/docs/), versões salvas são criadas quando você pede, a cada poucos minutos e antes de um agente alterar o projeto
+- **Edição simultânea** — segundo a documentação, uma alteração sua ainda não salva é combinada propriedade por propriedade com a de um agente, seu valor é mantido quando ambos mudaram a mesma coisa e cada alteração do agente é uma etapa de desfazer separada
+- **Exportação pelo agente** — segundo a [documentação de exportação](https://fablecut.space/docs/export/), `fablecut_export` executa a mesma exportação rápida do botão Export, precisa do ffmpeg no PATH e inicia um Chrome ou Edge sem interface se não houver aba do editor aberta
+- **Ferramentas de edição listadas na documentação** — correção de cor com escopos, máscaras, mattes de faixa e modos de mesclagem, legendas alinhadas a transcrições, rastreamento, trajetórias de movimento, predefinições e modelos, várias linhas do tempo por projeto e uma mesa de áudio com normalizaçã
+- **Layout para celular e tablet** — a versão v1.23.0 (3 de dezembro de 2026) adicionou, segundo as [notas de versão do GitHub](https://github.com/ronak-create/FableCut/releases), layouts para celular e tablet com edição por toque
+- **Remoção de fundo com IA (opcional)** — um efeito integrado; veja [FableCut: preço, licença e privacidade](#fablecut-pricing-license) para o uso de rede
+- A documentação recomenda que um agente releia `project.json` logo antes de escrever e prefira a ferramenta `fablecut_set_project` à escrita direta de arquivo; essa ferramenta recusa uma reescrita completa se o projeto mudou desde a última leitura do agente. O arquivo é um recurso compartilhado entre
+- **O FableCut não precisa de instalação com o Studio hospedado, e basta um comando de terminal para executá-lo localmente.** Os links abaixo vêm de [fablecut.space](https://fablecut.space) e [fablecut.space/start](https://fablecut.space/start/), lidos em 23 de dezembro de 2026.
+- Studio hospedado (sem instalar)
+- [studio.fablecut.space](https://studio.fablecut.space) no Chrome, Edge, Brave ou Arc
+- Plugin do Claude Code, passo 1
+- `/plugin marketplace add ronak-create/FableCut`
+- Plugin do Claude Code, passo 2
+- `/plugin install fablecut@fablecut`
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- A versão mais recente do GitHub, o pacote npm "fablecut" e o registro oficial de MCP mostravam todos a versão **1.24.0** em 23 de dezembro de 2026; o GitHub indica que ela foi publicada em 12 de dezembro de 2026, e o último commit do repositório é de 20 de dezembro de 2026. O GitHub lista dez versõe
+- FableCut: preço, licença e privacidade
+- **Segundo a própria página de início, o FableCut é gratuito.** A página, lida em 23 de dezembro de 2026, informa licença MIT, uso gratuito pessoal e comercial, sem conta, sem telemetria e sem plano pago por vir. O custo que o usuário assume é o do agente de IA ou provedor de LLM que conectar para co
+- Licença: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), uma licença de código aberto permissiva, segundo o arquivo LICENSE do repositório e o campo de licença do GitHub
+- O PromptQuorum não encontrou em 23 de dezembro de 2026 assinatura, compra única nem pagamento integrado em fablecut.space ou no repositório; o rodapé da página inicial leva a uma página de doação voluntária "Buy me a coffee"
+- Instalação local: segundo a página de início, o servidor roda na sua própria máquina e só escuta em 127.0.0.1, de modo que sua mídia fica em uma pasta local; o arquivo [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) indica que expor a uma rede local é uma opção explícit
+- Studio hospedado: segundo a [documentação do Studio](https://fablecut.space/docs/studio/), os clipes são lidos da pasta onde estão e os arquivos não são enviados; no Firefox, Safari e celulares, o Studio guarda uma cópia de cada clipe no armazenamento do navegador, que ele pode limpar
+- Uso de rede documentado pelo site: segundo a página de início, dois recursos usam a rede, o botão "+ URL" (baixa um arquivo que você cola) e a remoção de fundo com IA, que baixa seu modelo de um CDN no primeiro uso; a documentação descreve também uma aba Music que busca músicas de licença livre no O
+- Correção de segurança: as notas de versão da [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 de dezembro de 2026) informam que um arquivo de projeto manipulado podia executar script no editor ao ser aberto, e pedem para atualizar antes de abrir projetos que você não criou
+- Política de privacidade, termos de uso, aviso legal, página de empresa: o PromptQuorum não encontrou nenhum em fablecut.space em 23 de dezembro de 2026. O rodapé leva a GitHub, Docs, Discord, e-mail, Releases, Status, Security e à licença MIT; endereços como /privacy, /terms e /imprint retornaram "n
+- Nenhuma das páginas que o PromptQuorum leu menciona nome de empresa, endereço registrado ou país; o responsável é a conta individual do GitHub "ronak-create"
+- Se uma exigência legal, de conformidade ou de residência de dados depende de quem é o responsável jurídico pelo FableCut, o PromptQuorum não conseguiu identificar empresa nem jurisdição nas páginas lidas em 23 de dezembro de 2026; consulte diretamente o [endereço de contato](mailto:hello@fablecut.sp
+- O FableCut serve ou não conforme você queira que um agente de IA conduza parte da sua edição de vídeo e se aceite um projeto mantido por uma só pessoa e sem política de privacidade que o PromptQuorum tenha encontrado.
+- Você já usa um agente de IA de programação (Claude, Codex, Gemini CLI, Cursor, opencode ou Amp) e quer que ele edite vídeo como edita código, lendo e reescrevendo um arquivo estruturado
+- Você quer que seus arquivos de clipes sejam lidos do seu próprio disco, e não enviados ao servidor de um provedor (veja a seção de privacidade para o que o site diz e os usos de rede que ele indica)
+- Você quer um editor de código aberto (MIT) e sem dependências, segundo o projeto, e não um binário fechado
+- Você se sente à vontade para executar um servidor local com um comando (`npx -y fablecut`, Node 22 ou mais recente) ou usar o Studio hospedado no Chrome, Edge, Brave ou Arc, e conectar seu próprio agente de IA ou provedor de LLM
+- Você precisa de uma política de privacidade ou de uma empresa com nome por trás da ferramenta; o PromptQuorum não encontrou nenhuma das duas em fablecut.space nem no repositório do GitHub em 23 de dezembro de 2026
+- Você quer um editor clássico de mouse e linha do tempo, sem camada de agentes; o design do FableCut gira em torno do arquivo `project.json` que um agente pode editar
+- Você ainda não tem acesso a um agente de IA compatível com MCP (Claude, Codex, Gemini CLI, Cursor, opencode ou Amp); sem ele, o FableCut é um editor no navegador, e não o fluxo de trabalho com agentes para o qual foi feito
+- Você pretende expor o editor em uma rede: o SECURITY.md indica que ele não é reforçado para redes não confiáveis e que sua API REST não tem autenticação
+- Você precisa que todos os recursos funcionem offline: segundo o site, o efeito opcional de remoção de fundo com IA baixa seu modelo de um CDN no primeiro uso
+- FableCut em comparação com outras ferramentas de vídeo com agentes de IA
+- O FableCut é uma das ferramentas de vídeo de código aberto construídas em torno de um agente de IA como piloto, em vez do fluxo clássico de clicar e arrastar. Veja como ele se posiciona frente a outras opções, segundo o repositório de cada projeto, lido em 23 de dezembro de 2026; consulte o [diretór
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — segundo seu repositório no GitHub, um editor de vídeo conversacional com licença AGPL-3.0, com linha do tempo multifaixa e integração MCP; um agente de chat edita a linha do tempo. Veja a [análise do OpenChatCut](/pt/power-local-llm/opencha
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — segundo seu repositório no GitHub, um servidor MCP com licença Apache-2.0 para edição de vídeo por agentes de IA, baseado em FFmpeg, com cliente Python e CLI; descrito como um conjunto de ferramentas para agentes, e não como um editor no navega
+- **[FunClip](https://github.com/modelscope/FunClip)** — uma ferramenta gratuita, com licença MIT e auto-hospedada, que usa a transcrição do FunASR e um LLM para encontrar e recortar trechos específicos de um vídeo ou áudio; uma ferramenta de recorte guiada por transcrição, e não um editor de linha do
+- **[CozyClay](https://cozyclay.org)** — um estúdio de pré-visualização 3D gratuito, com licença AGPL-3.0, no navegador e com servidor MCP próprio, onde você trava uma cena e uma câmera e entrega a tomada a um modelo de vídeo de IA externo; prepara tomadas para a geração de vídeo por IA, e não edita i
+- **[OpenMontage](https://www.openmontage.video)** — uma ferramenta gratuita, com licença AGPL-3.0, de produção de vídeo com agentes em que um assistente de programação com IA pesquisa, roteiriza, gera e renderiza um vídeo final de ponta a ponta; um pipeline de produção completo, e não um editor para 
+- Esta não é uma lista exaustiva das ferramentas de vídeo com agentes de IA; consulte o [diretório de IA local](/pt/directory) para o catálogo completo e atualizado com regularidade, que inclui a ficha do próprio FableCut.
+- O FableCut ([fablecut.space](https://fablecut.space), código-fonte em [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) é um editor de vídeo no navegador cujo projeto inteiro é um arquivo project.json, que um agente de IA pode ler e alterar via MCP ou REST além da interfa
+- Segundo a página de início, lida em 23 de dezembro de 2026, sim: ela informa licença MIT, uso gratuito pessoal e comercial, sem conta, sem telemetria e sem plano pago por vir. O único outro custo é o do agente de IA ou provedor de LLM que você conectar, cobrado à parte por esse provedor.
+- Segundo [fablecut.space/start](https://fablecut.space/start/), há comandos de configuração documentados para Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode e Amp, e qualquer cliente MCP pode se conectar. O registro oficial de MCP lista o FableCut como io.github.ronak-create/fablecu
+- O FableCut envia meus arquivos de vídeo para a internet?
+- Segundo a página de início, o servidor local só escuta em 127.0.0.1 e a mídia fica em uma pasta local; a documentação do Studio informa que os arquivos de clipes não são enviados. O site documenta dois usos de rede: o botão "+ URL" de download e a busca de um modelo em um CDN para a remoção de fundo
+- O PromptQuorum não encontrou em 23 de dezembro de 2026 política de privacidade, termos de uso nem página de empresa em fablecut.space ou no repositório: o rodapé só leva a GitHub, Docs, Discord, e-mail, Releases, Status, Security e à licença MIT, e o PromptQuorum não conseguiu identificar empresa ne
+- MIT, segundo o [arquivo LICENSE](https://github.com/ronak-create/FableCut/blob/main/LICENSE) do repositório do GitHub.
+- Como instalar o FableCut?
+- Execute `npx -y fablecut` para abrir o editor em localhost:7777 (Node 22 ou mais recente e um navegador Chromium, segundo fablecut.space/start), ou abra o Studio hospedado em [studio.fablecut.space](https://studio.fablecut.space) no Chrome, Edge, Brave ou Arc sem instalar nada.
+- Qual é a versão mais recente do FableCut e ele ainda recebe atualizações?
+- O GitHub mostra v1.24.0 como a versão mais recente, publicada em 12 de dezembro de 2026, e o último commit do repositório é de 20 de dezembro de 2026 (lido em 23 de dezembro de 2026). Mudanças posteriores não são cobertas por esta análise.
+- Um agente de IA pode exportar o vídeo final?
+- Segundo a [documentação de exportação](https://fablecut.space/docs/export/), sim: a ferramenta fablecut_export executa a mesma exportação rápida do botão Export, precisa do ffmpeg no PATH e usa uma aba do editor aberta ou inicia um Chrome ou Edge sem interface se não houver. O PromptQuorum não testo
+- Preciso do ffmpeg para usar o FableCut?
+- Segundo a página de início, o ffmpeg só é usado na exportação rápida e em algumas ferramentas de áudio (normalização de volume, auto-duck e redução de ruído); sem o ffmpeg, a mesma página informa que o editor grava a linha do tempo no navegador.
+- Página inicial oficial que descreve o FableCut como um editor de vídeo no navegador que agentes de IA podem controlar, com comandos de instalação e links, lida em 23 de dezembro de 2026.
+- FableCut: primeiros passos
+- Requisitos, comandos de configuração MCP por agente e uma seção de perguntas e respostas sobre custo, ffmpeg e rede.
+- Descreve o formato de linha do tempo project.json, as versões, a edição simultânea e o acesso MCP/REST.
+- https://fablecut.space/docs/studio/
+- Documentação do Studio do FableCut
+- Descreve o Studio hospedado, os navegadores compatíveis e onde ficam os arquivos do projeto.
+- https://fablecut.space/docs/export/
+- Documentação de exportação do FableCut
+- Descreve os mecanismos de exportação e a ferramenta fablecut_export.
+- Repositório de código-fonte, README, licença, número de estrelas e data do último commit.
+- https://github.com/ronak-create/FableCut/releases
+- Histórico de versões, incluindo a v1.24.0 e a correção de segurança v1.22.1.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- Política de segurança e modelo de ameaças do servidor local.
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- Entrada no registro oficial de MCP
+- Lista o FableCut como io.github.ronak-create/fablecut, versão 1.24.0 marcada como a mais recente.
+- https://www.npmjs.com/package/fablecut
+- O pacote npm, versão 1.24.0.
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local do qual este artigo faz parte, com a ficha do FableCut ao lado das outras ferramentas de vídeo e criativas com agentes de IA citadas acima.
+- [Análise do OpenChatCut](/pt/power-local-llm/openchatcut-review) — um editor de vídeo com IA com licença AGPL e linha do tempo multifaixa que um agente de chat edita.
+- [Análise do FunClip](/pt/power-local-llm/funclip-review) — uma ferramenta gratuita, com licença MIT, de recorte de vídeo e áudio guiado por transcrição.
+- [Análise do CozyClay](/pt/power-local-llm/cozyclay-review) — um estúdio de pré-visualização 3D gratuito, com licença AGPL-3.0, no navegador e com servidor MCP próprio.
+- [Análise do OpenMontage](/pt/power-local-llm/openmontage-review) — um pipeline de produção de vídeo com agentes gratuito, com licença AGPL-3.0, de ponta a ponta.
+- [Análise do OpenShorts](/pt/power-local-llm/openshorts-review) — um gerador de clipes de código aberto para shorts verticais legendados; o Google Gemini escolhe os trechos por padrão e um modelo local só pode substituir essa etapa.
+- AIエージェントに動画を直接編集させたい開発者や動画編集者、MCPベースのクリエイティブツールを比較している方
+- FableCutレビュー：AIエージェント向け動画エディタ
+- FableCut（[fablecut.space](https://fablecut.space)、ソースコードは[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）は、マウスの代わりにAIエージェントが操作できるブラウザ動画エディタです。ドキュメントによると、編集内容はすべて単一のタイムラインファイル`project.json`に収まり、あなた、ブラウザUI、または[MCP](https://modelcontextprotocol.io)やRESTを使うエージェントがこのファイルを読み書き
+- FableCutレビュー：AIエージェントがMCPやRESTでproject.jsonタイムラインを編集できるブラウザ動画エディタ。バージョン1.24.0、公式サイトによるとMITライセンス。
+- **FableCutは、タイムラインが1つのproject.jsonファイルに収まり、AIエージェントがMCPやRESTで編集できるブラウザ動画エディタです。** 公式サイトによるとMITライセンスで無料、バージョン1.24.0は2026年12月12日に公開（2026年12月23日に読み取った内容）。PromptQuorumは未テストです。
+- FableCutは、タイムラインが単一のproject.jsonファイルで、通常のUIに加えてAIエージェントがMCPやRESTで読み書きできるブラウザ動画エディタです。fablecut.space/startによると（2026年12月23日に読み取った内容）、MITライセンスでアカウント不要、有料プランの予定もなく、接続するAIエージェントの利用料は各提供元が別に請求します。PromptQuorumは未テストです。
+- fablecut.space/startによると（2026年12月23日に読み取った内容）：MITライセンス、アカウント不要、テレメトリなし、有料プランなし
+- 最新バージョンはv1.24.0で、GitHubでの公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日
+- `npx -y fablecut`（同ページによるとNode 22以降）か、Chrome・Edge・Brave・Arcで使えるホスト版Studioで実行できます
+- 編集内容はすべて単一のタイムラインファイルproject.jsonで、UI、手作業、またはエージェントがMCPやRESTで変更できます
+- 個人のGitHubアカウントが保守しており、PromptQuorumは2026年12月23日時点でプライバシーポリシー、利用規約、会社情報のページを見つけられませんでした
+- GitHubリポジトリ（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）のスター数は${st.ja('fablecut')}です
+- FableCutとAIエージェント操作型の他の動画ツールの比較
+- FableCutは、1つのファイルに収まったタイムラインを、手作業ではなくAIエージェントがMCPやRESTで編集できるブラウザ動画エディタです。
+- タイムライン上でクリックやドラッグをする代わりに、ClaudeやCodexなどのAIエージェントをFableCutのMCPサーバーに接続し、望む編集を言葉で伝えます。ドキュメントによると、エージェントはすべてのクリップ、トラック、マーカーを記録したproject.jsonファイルを読み書きし、ブラウザで開いている画面は作業中に更新されます。エージェントと人が同じ1つのファイルを共有しているため、同じUIで同じプロジェクトを手作業で編集することもできます。PromptQuorumはこれらのページを2026年12月23日に読み取り、ソフトウェアはテストしていません。
+- fablecut.space/startによると（2026年12月23日に読み取った内容）、FableCutはMITライセンスで、アカウント不要、テレメトリなし、有料プランなしです。リポジトリには[MITライセンスファイル](https://github.com/ronak-create/FableCut/blob/main/LICENSE)があります
+- 編集内容はすべて単一のタイムラインファイル`project.json`で、ブラウザUI、手作業、またはAIエージェントがMCPやRESTで変更できます
+- Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode、AmpのMCP設定コマンドが[fablecut.space/start](https://fablecut.space/start/)に記載されています
+- 最新バージョン：v1.24.0。[GitHub Releases](https://github.com/ronak-create/FableCut/releases)によると公開日は2026年12月12日で、リポジトリの最新コミットは2026年12月20日です
+- コマンド1つでインストール（`npx -y fablecut`、Node 22以降）するか、インストール不要のホスト版Studio（[studio.fablecut.space](https://studio.fablecut.space)）を使えます
+- サイトによると、クリップのファイルはオンラインにアップロードされません。ネットワークを使う2つの機能も記載されています。詳しくは[FableCutの料金・ライセンス・プライバシー](#fablecut-pricing-license)をご覧ください
+- PromptQuorumは2026年12月23日時点で、fablecut.spaceやリポジトリにプライバシーポリシー、利用規約、会社名を見つけられませんでした
+- GitHubリポジトリ（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）のスター数は${st.ja('fablecut')}です
+- **FableCutは、人だけでなくAIエージェントが操作することを前提に設計された非線形動画エディタです。** 公式の[GitHub説明文](https://github.com/ronak-create/FableCut)では、依存関係のないブラウザ動画エディタで、JSONタイムライン、MCPとREST、ライブリロードUIを備え、AIエージェントが操作できると紹介されています。クリップのフォルダを選び、Chromium系ブラウザでエディタを開いて自分で編集するか、[Model Context Protocol](https://modelcontextprotocol.io)（MCP）また
+- 主な機能：ブラウザ上の非線形動画エディタで、プロジェクト全体の状態が`project.json`ファイルに収まり、UI、人、AIエージェントのいずれも読み書きできます
+- エージェントからのアクセス：MCPサーバー（`npx -y fablecut mcp`で起動）とREST APIがタイムラインの読み取りと変更を提供します。[MCPドキュメント](https://fablecut.space/docs/mcp/)には`fablecut_status`、`fablecut_import_media`、`fablecut_get_project`、`fablecut_patch_project`、`fablecut_set_project`などのツールが挙がっています
+- ライセンス：[MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)、ソースコードは[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)にあります
+- 保守者：GitHubリポジトリは組織ではなく個人アカウント「ronak-create」のもので、PromptQuorumが2026年12月23日に読み取ったどのページにも会社名や所在地の記載はありません
+- 前提条件：[fablecut.space/start](https://fablecut.space/start/)によると、ローカルインストールにはNode 22以降とChromium系ブラウザが必要です。PATHに[ffmpeg](https://ffmpeg.org)があるとエクスポートが速くなりますが、必須ではありません
+- 公式MCPレジストリによると、FableCutは`io.github.ronak-create/fablecut`として登録されており（2026年12月23日時点でバージョン1.24.0が最新）、リポジトリにはClaude Codeプラグイン定義と、3つのスキル（edit-video、motion-graphics、remake-reel）を含むskillsフォルダがあります。
+- FableCutの機能は、人とAIエージェントのどちらも編集できる共有プロジェクトファイルと、そのファイルにエージェントを接続する連携機能が中心です。以下は、FableCutの[ホームページ](https://fablecut.space)と[ドキュメント](https://fablecut.space/docs/)を2026年12月23日に読み取った内容に基づく各機能の説明です。
+- **単一ファイルのタイムライン** — 編集内容（キャンバス、マーカー、トラック、メディア、クリップ）はすべて`project.json`に収まり、変更のたびに整数の`revision`フィールドが増えるため、エディタは外部からの変更を検知できます
+- **ライブリロードUI** — エージェントによる変更を含め`project.json`が変わると、ブラウザで開いている画面が更新されます。[スタートページ](https://fablecut.space/start/)には約150ミリ秒と書かれています
+- **AIエージェント向けMCPサーバー** — [fablecut.space/start](https://fablecut.space/start/)によると、Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode、Amp向けに、タイムライン操作ツール（ステータス、メディア取り込み、プロジェクトの読み取りと変更、文字起こし、エクスポートなど）が用意されています
+- **REST API** — MCPを話さないスクリプトやツール向けに、同じタイムライン操作を単純なHTTPエンドポイントで使えます
+- **自動バージョン保存** — [ドキュメント](https://fablecut.space/docs/)によると、保存バージョンは自分で作成したとき、数分おき、エージェントがプロジェクトを編集する前に作られます
+- **同時編集** — ドキュメントによると、まだ保存していない自分の変更はエージェントの変更とプロパティ単位でマージされ、両者が同じ項目を変更した場合は自分の値が優先され、エージェントの変更はそれぞれ別の取り消し単位になります
+- **エージェントによるエクスポート** — [エクスポートのドキュメント](https://fablecut.space/docs/export/)によると、`fablecut_export`はExportボタンと同じ高速エクスポートを実行し、PATHにffmpegが必要で、エディタのタブが開いていなければ画面なしのChromeまたはEdgeを起動します
+- **ドキュメントに挙がっている編集ツール** — スコープ付きカラーグレーディング、マスク、トラックマット、描画モード、文字起こしに同期した字幕、トラッキング、モーションパス、プリセットとテンプレート、プロジェクトごとの複数タイムライン、音量ノーマライズ付きオーディオミキサー
+- **スマートフォン・タブレット向けレイアウト** — [GitHubのリリースノート](https://github.com/ronak-create/FableCut/releases)によると、v1.23.0（2026年12月3日）でタッチ編集に対応したスマートフォン・タブレット向けレイアウトが追加されました
+- **AI背景除去（任意）** — 内蔵エフェクトです。ネットワークの使われ方は[FableCutの料金・ライセンス・プライバシー](#fablecut-pricing-license)をご覧ください
+- ドキュメントでは、エージェントは書き込む直前に`project.json`を読み直し、ファイルを直接書くより`fablecut_set_project`ツールを使うことが推奨されています。このツールは、エージェントが最後に読んだ後にプロジェクトが変わっていた場合、全体の書き換えを拒否します。このファイルは、人のUIと接続中のあらゆるエージェントが共有するリソースであり、エージェント専用の下書きではありません。
+- **FableCutはホスト版Studioならインストール不要で、ローカル実行もターミナルのコマンド1つで済みます。** 以下のリンクは[fablecut.space](https://fablecut.space)と[fablecut.space/start](https://fablecut.space/start/)を2026年12月23日に読み取った内容に基づきます。
+- [studio.fablecut.space](https://studio.fablecut.space)（Chrome・Edge・Brave・Arc）
+- `/plugin marketplace add ronak-create/FableCut`
+- `/plugin install fablecut@fablecut`
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- 2026年12月23日時点で、GitHubの最新リリース、npmの「fablecut」パッケージ、公式MCPレジストリはいずれもバージョン**1.24.0**を示していました。GitHubによると公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日です。GitHubにはv1.19.0（2026年11月19日）からv1.24.0までの10リリースが載っています。他のエージェントクライアント（Codex、Gemini CLI、Cursor、opencode、Amp）は、それぞれ1行コマンドまたはJSON設定が[fablecut.space/start](https://
+- **FableCut自身のスタートページによると、FableCutは無料です。** 2026年12月23日に読み取ったこのページには、MITライセンス、個人・商用とも無料、アカウント不要、テレメトリなし、後から有料プランが登場することもないと書かれています。ユーザーが負担するのは、編集を指示するために接続するAIエージェントやLLMプロバイダーの費用です（Anthropic、OpenAI、Googleなどが各自の利用分を請求します）。PromptQuorumはソフトウェアをテストしておらず、これらの記載を確認できません。
+- ライセンス：[MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)。リポジトリのLICENSEファイルとGitHubのライセンス欄によると、寛容なオープンソースライセンスです
+- PromptQuorumは2026年12月23日時点で、fablecut.spaceやリポジトリに、サブスクリプション、買い切り、アプリ内課金を見つけられませんでした。ホームページのフッターには任意の寄付ページ「Buy me a coffee」へのリンクがあります
+- ローカルインストール：スタートページによると、サーバーは自分のマシンで動作し127.0.0.1でのみ待ち受けるため、メディアはローカルフォルダにとどまります。[SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md)には、ローカルネットワークへの公開は明示的な設定（`HOST=0.0.0.0`）で、REST APIに認証はないと書かれています
+- ホスト版Studio：[Studioのドキュメント](https://fablecut.space/docs/studio/)によると、クリップは置かれているフォルダから読み込まれ、ファイルはアップロードされません。Firefox、Safari、スマートフォンでは、Studioは各クリップのコピーをブラウザのストレージに保存し、ブラウザがそれを消去することがあります
+- サイトが記載しているネットワーク利用：スタートページによると、ネットワークに触れる機能は2つあります。貼り付けたファイルをダウンロードする「+ URL」ボタンと、初回利用時にCDNからモデルを取得するAI背景除去です。ドキュメントには、Openverseからライセンスが自由な音楽を検索するMusicタブも記載されています
+- セキュリティ修正：[v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1)（2026年12月2日）のリリースノートによると、細工されたプロジェクトファイルは開いたときにエディタ内でスクリプトを実行できる状態でした。自分で作成していないプロジェクトを開く前にアップデートするよう案内されています
+- プライバシーポリシー、利用規約、法的表示、会社ページ：PromptQuorumは2026年12月23日時点でfablecut.spaceにいずれも見つけられませんでした。フッターはGitHub、Docs、Discord、メール、Releases、Status、Security、MITライセンスへのリンクで、/privacy、/terms、/imprintなどのアドレスは「見つかりません」を返しました
+- PromptQuorumが読み取ったどのページにも、会社名、登録住所、国の記載はありません。保守者は個人のGitHubアカウント「ronak-create」です
+- FableCutの法的責任者が誰かによって法務、コンプライアンス、データ所在地の要件が左右される場合、PromptQuorumが2026年12月23日に読み取ったページからは会社も管轄も特定できませんでした。頼る前に、プロジェクトの[連絡先](mailto:hello@fablecut.space)または[GitHubのissue](https://github.com/ronak-create/FableCut/issues)で直接確認してください。
+- FableCutが合うかどうかは、動画編集の一部をAIエージェントに任せたいか、そして1人が保守し、PromptQuorumがプライバシーポリシーを見つけられなかったプロジェクトで構わないかで決まります。
+- すでにAIコーディングエージェント（Claude、Codex、Gemini CLI、Cursor、opencode、Amp）を使っていて、コードを編集するのと同じように、構造化されたファイルを読み書きさせて動画を編集したい
+- クリップのファイルをプロバイダーのサーバーにアップロードせず、自分のディスクから読み込みたい（サイトの記載とネットワーク利用はプライバシーの節をご覧ください）
+- プロジェクトによると依存関係のない、クローズドなバイナリではないオープンソース（MIT）のエディタが欲しい
+- コマンド1つ（`npx -y fablecut`、Node 22以降）でローカルサーバーを動かすか、Chrome・Edge・Brave・Arcでホスト版Studioを使い、自分のAIエージェントやLLMプロバイダーを接続することに抵抗がない
+- ツールの背後にプライバシーポリシーや社名が必要な場合。PromptQuorumは2026年12月23日時点で、fablecut.spaceにもGitHubリポジトリにもどちらも見つけられませんでした
+- エージェント機能のない、従来のマウスとタイムラインの編集ソフトが欲しい場合。FableCutの設計は、エージェントが編集できる`project.json`ファイルが前提です
+- MCP対応のAIエージェント（Claude、Codex、Gemini CLI、Cursor、opencode、Amp）をまだ使えない場合。なければFableCutは単なるブラウザ上のエディタで、本来想定されたエージェント主導のワークフローにはなりません
+- エディタをネットワークに公開するつもりの場合。SECURITY.mdには、信頼できないネットワーク向けの強化はされておらず、REST APIに認証はないと書かれています
+- すべての機能をオフラインで使う必要がある場合。サイトによると、任意のAI背景除去エフェクトは初回利用時にCDNからモデルを取得します
+- FableCutとAIエージェント操作型の他の動画ツールの比較
+- FableCutは、従来のクリックとドラッグではなくAIエージェントを操縦役にして作られたオープンソース動画ツールの1つです。2026年12月23日に読み取った各プロジェクトのリポジトリに基づき、他の選択肢との位置づけを示します。全体のカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — GitHubリポジトリによると、AGPL-3.0ライセンスの対話型動画エディタで、マルチトラックのタイムラインとMCP連携があり、チャットエージェントがタイムラインを編集します。[OpenChatCutレビュー](/ja/power-local-llm/openchatcut-review)をご覧ください。
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — GitHubリポジトリによると、AIエージェントによる動画編集向けのApache-2.0ライセンスのMCPサーバーで、FFmpegをベースにPythonクライアントとCLIを備えています。FableCutのようなタイムラインUI付きのブラウザエディタではなく、エージェント向けツールキットとして紹介されています。
+- **[FunClip](https://github.com/modelscope/FunClip)** — FunASRの文字起こしとLLMを使い、動画や音声の特定の場面を見つけて切り出す、無料でMITライセンスのセルフホスト型ツールです。FableCutのような汎用タイムラインエディタではなく、文字起こし主導の切り出しツールです。[FunClipレビュー](/ja/power-local-llm/funclip-review)をご覧ください。
+- **[CozyClay](https://cozyclay.org)** — 無料でAGPL-3.0ライセンスの、ブラウザ上の3Dプレビュースタジオで、独自のMCPサーバーを備えています。シーンとカメラを固定し、そのショットを外部のAI動画モデルに渡します。FableCutのように既存の映像を編集するのではなく、AI動画生成用のショットを準備するツールです。[CozyClayレビュー](/ja/power-local-llm/cozyclay-review)をご覧ください。
+- **[OpenMontage](https://www.openmontage.video)** — 無料でAGPL-3.0ライセンスのエージェント型動画制作ツールで、AIコーディングアシスタントがリサーチ、脚本、生成、最終動画のレンダリングまでを一貫して行います。手元のクリップを編集するエディタではなく、制作パイプライン全体です。[OpenMontageレビュー](/ja/power-local-llm/openmontage-review)をご覧ください。
+- これはAIエージェント操作型の動画ツールを網羅した一覧ではありません。定期的に更新される全体のカタログは[ローカルAIディレクトリ](/ja/directory)にあり、FableCut自身のエントリも含まれます。
+- FableCut（[fablecut.space](https://fablecut.space)、ソースコードは[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）は、プロジェクト全体が1つのproject.jsonファイルで、通常のブラウザUIに加えてAIエージェントがMCPやRESTで読み書きできるブラウザ動画エディタです。
+- 2026年12月23日に読み取ったスタートページによると、はい。MITライセンス、個人・商用とも無料、アカウント不要、テレメトリなし、後から有料プランが登場することもないと書かれています。ほかにかかる費用は、接続するAIエージェントやLLMプロバイダーの利用料で、各提供元が別に請求します。
+- [fablecut.space/start](https://fablecut.space/start/)によると、Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode、Ampの設定コマンドが記載されており、MCPクライアントなら接続できます。公式MCPレジストリにはio.github.ronak-create/fablecutとして登録されています。
+- FableCutは動画ファイルをオンラインにアップロードしますか？
+- スタートページによると、ローカルサーバーは127.0.0.1でのみ待ち受け、メディアはローカルフォルダにとどまります。Studioのドキュメントにはクリップのファイルはアップロードされないとあります。サイトが記載しているネットワーク利用は2つで、「+ URL」ダウンロードボタンと、任意のAI背景除去のためにCDNからモデルを取得する処理です。PromptQuorumは未テストです。
+- PromptQuorumは2026年12月23日時点で、fablecut.spaceにもリポジトリにもプライバシーポリシー、利用規約、会社ページを見つけられませんでした。フッターのリンクはGitHub、Docs、Discord、メール、Releases、Status、Security、MITライセンスのみで、プロジェクトの背後にある会社も管轄も特定できませんでした。
+- リポジトリの[LICENSEファイル](https://github.com/ronak-create/FableCut/blob/main/LICENSE)によると、MITです。
+- FableCutはどうやってインストールしますか？
+- `npx -y fablecut`を実行するとlocalhost:7777でエディタが開きます（fablecut.space/startによるとNode 22以降とChromium系ブラウザが必要）。あるいは、Chrome・Edge・Brave・Arcで[studio.fablecut.space](https://studio.fablecut.space)のホスト版Studioを、インストールなしで開けます。
+- FableCutの最新バージョンは？まだ更新されていますか？
+- GitHubでは最新リリースがv1.24.0で、公開日は2026年12月12日、リポジトリの最新コミットは2026年12月20日です（2026年12月23日に読み取った内容）。それ以降の変更はこのレビューの対象外です。
+- AIエージェントは完成した動画をエクスポートできますか？
+- [エクスポートのドキュメント](https://fablecut.space/docs/export/)によると、はい。fablecut_exportツールはExportボタンと同じ高速エクスポートを実行し、PATHにffmpegが必要で、開いているエディタのタブを使うか、なければ画面なしのChromeまたはEdgeを起動します。PromptQuorumは未テストです。
+- スタートページによると、ffmpegは高速エクスポートと一部の音声ツール（音量ノーマライズ、オートダック、ノイズ除去）にだけ使われます。ffmpegがない場合、同ページには、エディタがタイムラインをブラウザ内に保存すると書かれています。
+- FableCutをAIエージェントが操作できるブラウザ動画エディタとして紹介する公式ホームページ。インストールコマンドとリンクを含む。2026年12月23日に読み取った。
+- 前提条件、エージェントごとのMCP設定コマンド、料金、ffmpeg、ネットワークに関するQ&A。
+- project.jsonのタイムライン形式、バージョン保存、同時編集、MCP/RESTアクセスの説明。
+- https://fablecut.space/docs/studio/
+- ホスト版Studio、対応ブラウザ、プロジェクトファイルの置き場所の説明。
+- https://fablecut.space/docs/export/
+- エクスポートエンジンとfablecut_exportツールの説明。
+- ソースコードのリポジトリ、README、ライセンス、スター数、最新コミットの日付。
+- https://github.com/ronak-create/FableCut/releases
+- v1.24.0とセキュリティ修正v1.22.1を含むバージョン履歴。
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- ローカルサーバーのセキュリティポリシーと脅威モデル。
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- FableCutをio.github.ronak-create/fablecutとして掲載し、バージョン1.24.0を最新としている。
+- https://www.npmjs.com/package/fablecut
+- [ローカルAIディレクトリ](/ja/directory) — この記事が属するローカルAIツールの全カタログ。上で触れた他のエージェント操作型の動画・クリエイティブツールと並んで、FableCutのエントリもあります。
+- [OpenChatCutレビュー](/ja/power-local-llm/openchatcut-review) — チャットエージェントが編集するマルチトラックタイムライン付きのAGPLライセンスAI動画エディタ。
+- [FunClipレビュー](/ja/power-local-llm/funclip-review) — 文字起こし主導で動画・音声を切り出す、無料でMITライセンスのツール。
+- [CozyClayレビュー](/ja/power-local-llm/cozyclay-review) — 独自のMCPサーバーを持つ、無料でAGPL-3.0ライセンスのブラウザ上3Dプレビュースタジオ。
+- [OpenMontageレビュー](/ja/power-local-llm/openmontage-review) — 無料でAGPL-3.0ライセンスの、一貫したエージェント型動画制作パイプライン。
+- [OpenShortsレビュー](/ja/power-local-llm/openshorts-review) — 字幕付き縦型ショート動画を作るオープンソースのクリップ作成ツール。既定ではGoogle Geminiが場面を選び、ローカルモデルで置き換えられるのはその工程だけです。
+- 想让 AI 智能体直接剪辑视频的开发者和视频剪辑者，以及正在比较基于 MCP 的创作工具的读者
+- FableCut 点评：AI 智能体可驱动的浏览器视频编辑器
+- FableCut 点评：AI 智能体驱动的视频编辑器
+- FableCut（[fablecut.space](https://fablecut.space)，源代码位于 [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）是一款可由 AI 智能体代替鼠标来操作的浏览器视频编辑器。据其文档，整个剪辑都保存在一个时间线文件 `project.json` 中，你、浏览器界面，或通过 [MCP](https://modelcontextprotocol.io) 或 REST 工作的智能体都可以读取和修改它。本点评基于该项目的官网、文档、版本说明和 GitHu
+- FableCut 点评：浏览器视频编辑器，AI 智能体可通过 MCP 或 REST 编辑 project.json 时间线。版本 1.24.0，据官网采用 MIT 许可证。
+- **FableCut 是一款浏览器视频编辑器，时间线是单个 project.json 文件，AI 智能体可通过 MCP 或 REST 编辑。** 据其官网，采用 MIT 许可证、免费；1.24.0 版发布于 2026年12月12日（读取于 2026年12月23日）。PromptQuorum 未测试。
+- FableCut 是一款浏览器视频编辑器，时间线是单个 project.json 文件，除常规界面外，AI 智能体也可通过 MCP 或 REST 读取和修改。据 fablecut.space/start（读取于 2026年12月23日），它采用 MIT 许可证，无需账号，也没有付费档；你所连接的 AI 智能体由其提供方另行收费。PromptQuorum 未测试。
+- 据 fablecut.space/start（读取于 2026年12月23日）：MIT 许可证，无需账号，无遥测，无付费档
+- 最新版本为 v1.24.0，GitHub 发布日期为 2026年12月12日；仓库最近一次提交为 2026年12月20日
+- 可用 `npx -y fablecut` 运行（同一页面称需要 Node 22 或更高版本），或在 Chrome、Edge、Brave、Arc 中使用托管的 Studio
+- 整个剪辑就是一个时间线文件 project.json，可通过界面、手动或由智能体经 MCP 或 REST 修改
+- 由 GitHub 个人账号维护；PromptQuorum 在 2026年12月23日 没有找到隐私政策、使用条款或公司页面
+- GitHub 仓库（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）显示有 ${st.zh('fablecut')} 个星标
+- FableCut 是一款浏览器视频编辑器，其单文件时间线可由 AI 智能体通过 MCP 或 REST 编辑，而不必手动操作。
+- 你不必在时间线上点击拖动，而是让 Claude 或 Codex 之类的 AI 智能体连接 FableCut 的 MCP 服务器，并描述想要的剪辑；据文档，智能体会读取并改写一个记录每个片段、轨道和标记的 project.json 文件，浏览器中打开的视图会在它工作时随之更新。你也可以随时在同一界面中手动编辑同一个项目，因为智能体和人共用同一个文件，而不是两套分开的工作流。PromptQuorum 于 2026年12月23日 读取了这些页面，没有测试该软件。
+- 据 fablecut.space/start（读取于 2026年12月23日），FableCut 采用 MIT 许可证，无需账号，无遥测，无付费档；仓库中有 [MIT 许可证文件](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- 整个剪辑是单个时间线文件 `project.json`，可通过浏览器界面、手动或由 AI 智能体经 MCP 或 REST 修改
+- [fablecut.space/start](https://fablecut.space/start/) 记录了 Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode 和 Amp 的 MCP 配置命令
+- 最新版本：v1.24.0，据 [GitHub Releases](https://github.com/ronak-create/FableCut/releases) 发布于 2026年12月12日；仓库最近一次提交为 2026年12月20日
+- 一条命令即可安装（`npx -y fablecut`，Node 22 或更高版本），也可免安装使用 [studio.fablecut.space](https://studio.fablecut.space) 上的托管 Studio
+- 据该网站，片段文件不会被上传到网上；它也记录了两处会用到网络的功能，见 [FableCut 的价格、许可证与隐私](#fablecut-pricing-license)
+- PromptQuorum 在 2026年12月23日 没有在 fablecut.space 或仓库中找到隐私政策、使用条款或公司名称
+- GitHub 仓库（[github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）显示有 ${st.zh('fablecut')} 个星标
+- **FableCut 是一款非线性视频编辑器，设计上就是让 AI 智能体而不仅是人来操作。** 其自身的 [GitHub 简介](https://github.com/ronak-create/FableCut)将它介绍为零依赖的浏览器视频编辑器，带有 JSON 时间线、MCP 与 REST 以及实时刷新的界面，AI 智能体可以驱动它。你选择一个片段文件夹，在基于 Chromium 的浏览器中打开编辑器，然后自己剪辑，或让通过 [Model Context Protocol](https://modelcontextprotocol.io)（MCP）或简单 REST API 连接的 AI 智能
+- 核心功能：浏览器中的非线性视频编辑器，整个项目状态保存在一个 `project.json` 文件中，界面、人或 AI 智能体都可读取和修改
+- 智能体接入：MCP 服务器（用 `npx -y fablecut mcp` 启动）和 REST API 让智能体读取和修改时间线；[MCP 文档](https://fablecut.space/docs/mcp/)列出了 `fablecut_status`、`fablecut_import_media`、`fablecut_get_project`、`fablecut_patch_project`、`fablecut_set_project` 等工具
+- 维护者：该 GitHub 仓库属于个人账号 "ronak-create"，而非组织；PromptQuorum 在 2026年12月23日 读取的页面均未提及公司名称或所在地
+- 前提条件：据 [fablecut.space/start](https://fablecut.space/start/)，本地安装需要 Node 22 或更高版本和 Chromium 内核浏览器；PATH 中有 [ffmpeg](https://ffmpeg.org) 为可选项，可加快导出
+- 据官方 MCP 注册表，FableCut 登记为 `io.github.ronak-create/fablecut`（2026年12月23日 版本 1.24.0 被标记为最新）；仓库中包含 Claude Code 插件定义，以及含三项技能（edit-video、motion-graphics、remake-reel）的 skills 文件夹。
+- FableCut 的功能围绕一个人和 AI 智能体都能编辑的共享项目文件，以及让智能体接触该文件的集成展开。以下是各部分的作用，依据是 PromptQuorum 于 2026年12月23日 读取的 FableCut [首页](https://fablecut.space)和[文档](https://fablecut.space/docs/)。
+- **单文件时间线** — 整个剪辑（画布、标记、轨道、媒体和片段）都在一个 `project.json` 文件中；每次修改都会让整数字段 `revision` 递增，使编辑器能发现外部更改
+- **实时刷新的界面** — `project.json` 发生变化时（包括由智能体修改），浏览器中打开的视图会更新；[开始页面](https://fablecut.space/start/)称约为 150 毫秒
+- **面向 AI 智能体的 MCP 服务器** — 据 [fablecut.space/start](https://fablecut.space/start/)，为 Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode 和 Amp 提供时间线工具（状态、导入媒体、读取和修改项目、转录、导出等）
+- **REST API** — 不支持 MCP 的脚本和工具可通过简单的 HTTP 端点使用同样的时间线操作
+- **自动版本** — 据[文档](https://fablecut.space/docs/)，保存的版本会在你手动创建时、每隔几分钟以及智能体修改项目之前生成
+- **并发编辑** — 据文档，你尚未保存的修改会与智能体的修改逐属性合并；两者改了同一项时保留你的值，智能体的每次修改都是单独的一步撤销
+- **智能体导出** — 据[导出文档](https://fablecut.space/docs/export/)，`fablecut_export` 执行与 Export 按钮相同的快速导出，需要 PATH 中有 ffmpeg；没有打开编辑器标签页时会启动无界面的 Chrome 或 Edge
+- **文档列出的编辑工具** — 带示波器的调色、蒙版、轨道遮罩和混合模式、与转录同步的字幕、跟踪、运动路径、预设和模板、每个项目多条时间线，以及带响度标准化的音频调音台
+- **手机和平板布局** — 据 [GitHub 版本说明](https://github.com/ronak-create/FableCut/releases)，v1.23.0（2026年12月3日）新增了支持触控编辑的手机和平板布局
+- **AI 背景移除（可选）** — 内置效果；其网络使用情况见 [FableCut 的价格、许可证与隐私](#fablecut-pricing-license)
+- 文档建议智能体在写入前立即重新读取 `project.json`，并优先使用 `fablecut_set_project` 工具而不是直接写文件；如果自智能体上次读取后项目已发生变化，该工具会拒绝整体重写。这个文件是人的界面与任何已连接智能体共用的资源，而不是智能体专属的草稿。
+- **使用托管的 Studio 无需安装 FableCut，本地运行也只需一条终端命令。** 以下链接来自 [fablecut.space](https://fablecut.space) 和 [fablecut.space/start](https://fablecut.space/start/)，读取于 2026年12月23日。
+- [studio.fablecut.space](https://studio.fablecut.space)（Chrome、Edge、Brave、Arc）
+- `/plugin marketplace add ronak-create/FableCut`
+- `/plugin install fablecut@fablecut`
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- 2026年12月23日，GitHub 最新发布、npm 的 "fablecut" 包和官方 MCP 注册表显示的版本均为 **1.24.0**；据 GitHub，该版本发布于 2026年12月12日，仓库最近一次提交为 2026年12月20日。GitHub 列出了从 v1.19.0（2026年11月19日）到 v1.24.0 共十个版本。其他智能体客户端（Codex、Gemini CLI、Cursor、opencode、Amp）在 [fablecut.space/start](https://fablecut.space/start/) 上各有一行命令或 JSON 配置。据 [Studio 文
+- **据 FableCut 自己的开始页面，FableCut 是免费的。** 该页面（读取于 2026年12月23日）称采用 MIT 许可证，个人和商业使用均免费，无需账号，无遥测，也不会日后推出付费档。用户实际承担的是为驱动剪辑而接入的 AI 智能体或 LLM 提供方的费用（Anthropic、OpenAI、Google 等各自按自己的用量收费）。PromptQuorum 没有测试该软件，无法确认这些说法。
+- 许可证：[MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)，据仓库的 LICENSE 文件和 GitHub 的许可证字段，是一种宽松的开源许可证
+- PromptQuorum 于 2026年12月23日 没有在 fablecut.space 或仓库中找到订阅、买断或应用内付费；首页页脚链接到一个自愿捐赠页面 "Buy me a coffee"
+- 本地安装：据开始页面，服务器运行在你自己的机器上，只监听 127.0.0.1，因此媒体留在本地文件夹；[SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) 称对局域网开放是需要明确设置的选项（`HOST=0.0.0.0`），且 REST API 没有身份验证
+- 托管 Studio：据 [Studio 文档](https://fablecut.space/docs/studio/)，片段从其所在文件夹读取，文件不会被上传；在 Firefox、Safari 和手机上，Studio 会把每个片段的副本保存在浏览器存储中，浏览器可能将其清除
+- 该网站记录的网络使用：据开始页面，有两项功能会用到网络，即 "+ URL" 按钮（下载你粘贴的文件）和 AI 背景移除（首次使用时从 CDN 获取其模型）；文档还介绍了一个从 Openverse 搜索自由授权音乐的 Music 标签页
+- 安全修复：[v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1)（2026年12月2日）的版本说明称，特制的项目文件在打开时可能在编辑器中运行脚本，并要求在打开非自己创建的项目前先更新
+- 隐私政策、使用条款、法律声明、公司页面：PromptQuorum 于 2026年12月23日 在 fablecut.space 上一个都没有找到。页脚链接到 GitHub、Docs、Discord、邮箱、Releases、Status、Security 和 MIT 许可证；/privacy、/terms、/imprint 等地址返回 "未找到"
+- PromptQuorum 读取的页面均未提及公司名称、注册地址或国家；维护者是 GitHub 个人账号 "ronak-create"
+- 如果某项法律、合规或数据驻留要求取决于谁是 FableCut 的法律责任人，那么 PromptQuorum 在 2026年12月23日 读取的页面中无法确定公司或司法管辖区；在依赖它之前，请通过项目的[联系邮箱](mailto:hello@fablecut.space)或 [GitHub issues](https://github.com/ronak-create/FableCut/issues) 直接核实。
+- FableCut 是否适合你，取决于你是否想让 AI 智能体来驱动部分视频剪辑，以及你能否接受由一个人维护、且 PromptQuorum 没有找到隐私政策的项目。
+- 你已经在使用 AI 编程智能体（Claude、Codex、Gemini CLI、Cursor、opencode 或 Amp），希望它像编辑代码一样，通过读取和改写结构化文件来剪辑视频
+- 你希望片段文件从自己的磁盘读取，而不是上传到提供方的服务器（该网站的说明及其记录的网络使用见隐私一节）
+- 你想要开源（MIT）、据项目称零依赖的编辑器，而不是闭源的二进制程序
+- 你习惯用一条命令（`npx -y fablecut`，Node 22 或更高版本）运行本地服务器，或在 Chrome、Edge、Brave、Arc 中使用托管 Studio，并接入自己的 AI 智能体或 LLM 提供方
+- 你需要工具背后有隐私政策或具名公司；PromptQuorum 于 2026年12月23日 在 fablecut.space 和 GitHub 仓库中都没有找到
+- 你想要没有智能体层的传统鼠标加时间线编辑器；FableCut 的设计围绕可由智能体编辑的 `project.json` 文件展开
+- 你还无法使用支持 MCP 的 AI 智能体（Claude、Codex、Gemini CLI、Cursor、opencode 或 Amp）；没有它，FableCut 只是浏览器中的编辑器，而非它所设计的智能体驱动工作流
+- 你打算把编辑器暴露到网络上：SECURITY.md 称它没有针对不可信网络加固，其 REST API 也没有身份验证
+- 你需要所有功能都能离线使用：据该网站，可选的 AI 背景移除效果在首次使用时会从 CDN 获取其模型
+- FableCut 是围绕 AI 智能体而非传统点击拖动工作流构建的开源视频工具之一。以下依据各项目仓库（读取于 2026年12月23日）说明它与其他选择的关系；完整目录见[本地 AI 目录](/zh/directory)。
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — 据其 GitHub 仓库，是采用 AGPL-3.0 许可证的对话式视频编辑器，具备多轨时间线和 MCP 集成，由聊天智能体编辑时间线。参见 [OpenChatCut 点评](/zh/power-local-llm/openchatcut-review)。
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — 据其 GitHub 仓库，是供 AI 智能体剪辑视频的 Apache-2.0 许可证 MCP 服务器，基于 FFmpeg，带 Python 客户端和命令行；其定位是面向智能体的工具包，而不是像 FableCut 那样带时间线界面的浏览器编辑器。
+- **[FunClip](https://github.com/modelscope/FunClip)** — 免费、MIT 许可证、可自托管的工具，利用 FunASR 转录和 LLM 找出并截取视频或音频中的特定片段；它是以转录为驱动的截取工具，而不是像 FableCut 那样的通用时间线编辑器。参见 [FunClip 点评](/zh/power-local-llm/funclip-review)。
+- **[CozyClay](https://cozyclay.org)** — 免费、AGPL-3.0 许可证的浏览器 3D 预览工作室，自带 MCP 服务器，你先锁定场景和镜头，再把镜头交给外部 AI 视频模型；它为 AI 视频生成准备镜头，而不是像 FableCut 那样剪辑现有素材。参见 [CozyClay 点评](/zh/power-local-llm/cozyclay-review)。
+- **[OpenMontage](https://www.openmontage.video)** — 免费、AGPL-3.0 许可证的智能体视频制作工具，由 AI 编程助手完成调研、脚本、生成和渲染成片的全流程；它是完整的制作流水线，而不是面向现有片段的编辑器。参见 [OpenMontage 点评](/zh/power-local-llm/openmontage-review)。
+- 这并不是 AI 智能体视频工具的完整清单；完整且定期更新的目录见[本地 AI 目录](/zh/directory)，其中也包含 FableCut 自己的条目。
+- FableCut（[fablecut.space](https://fablecut.space)，源代码位于 [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)）是一款浏览器视频编辑器，整个项目就是一个 project.json 文件，除常规浏览器界面外，AI 智能体也可通过 MCP 或 REST 读取和修改。
+- 据开始页面（读取于 2026年12月23日），是的：它称采用 MIT 许可证，个人和商业使用均免费，无需账号，无遥测，也不会日后推出付费档。唯一的其他费用是你所连接的 AI 智能体或 LLM 提供方，由该提供方另行收费。
+- 据 [fablecut.space/start](https://fablecut.space/start/)，Claude Code、Claude Desktop、Codex、Gemini CLI、Cursor、opencode 和 Amp 都有配置命令，任何 MCP 客户端也都能连接。官方 MCP 注册表将 FableCut 登记为 io.github.ronak-create/fablecut。
+- 据开始页面，本地服务器只监听 127.0.0.1，媒体留在本地文件夹；Studio 文档称片段文件不会被上传。该网站记录了两处网络使用：下载用的 "+ URL" 按钮，以及为可选的 AI 背景移除从 CDN 获取模型。PromptQuorum 未测试。
+- PromptQuorum 于 2026年12月23日 没有在 fablecut.space 或仓库中找到隐私政策、使用条款或公司页面：页脚只链接到 GitHub、Docs、Discord、邮箱、Releases、Status、Security 和 MIT 许可证，PromptQuorum 也无法确定项目背后的公司或司法管辖区。
+- 据 GitHub 仓库的 [LICENSE 文件](https://github.com/ronak-create/FableCut/blob/main/LICENSE)，为 MIT。
+- 运行 `npx -y fablecut` 即可在 localhost:7777 打开编辑器（据 fablecut.space/start 需要 Node 22 或更高版本和 Chromium 内核浏览器），或在 Chrome、Edge、Brave、Arc 中免安装打开 [studio.fablecut.space](https://studio.fablecut.space) 的托管 Studio。
+- GitHub 显示最新版本为 v1.24.0，发布于 2026年12月12日，仓库最近一次提交为 2026年12月20日（读取于 2026年12月23日）。此后的变化不在本点评涵盖范围内。
+- 据[导出文档](https://fablecut.space/docs/export/)，可以：fablecut_export 工具执行与 Export 按钮相同的快速导出，需要 PATH 中有 ffmpeg，并使用已打开的编辑器标签页；若没有则启动无界面的 Chrome 或 Edge。PromptQuorum 未测试。
+- 据开始页面，ffmpeg 只用于快速导出和部分音频工具（响度标准化、自动闪避和降噪）；没有 ffmpeg 时，同一页面称编辑器会把时间线保存在浏览器中。
+- 官方首页，将 FableCut 描述为 AI 智能体可驱动的浏览器视频编辑器，含安装命令和链接，读取于 2026年12月23日。
+- 前提条件、各智能体的 MCP 配置命令，以及关于费用、ffmpeg 和网络的问答。
+- 介绍 project.json 时间线格式、版本、并发编辑和 MCP/REST 接入。
+- https://fablecut.space/docs/studio/
+- 介绍托管 Studio、支持的浏览器和项目文件的存放位置。
+- https://fablecut.space/docs/export/
+- 介绍导出引擎和 fablecut_export 工具。
+- 源代码仓库、README、许可证、星标数和最近提交日期。
+- https://github.com/ronak-create/FableCut/releases
+- 版本历史，包括 v1.24.0 和安全修复版本 v1.22.1。
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- 将 FableCut 登记为 io.github.ronak-create/fablecut，版本 1.24.0 被标记为最新。
+- https://www.npmjs.com/package/fablecut
+- [本地 AI 目录](/zh/directory) — 本文所属的本地 AI 工具完整目录，其中 FableCut 的条目与上文提到的其他智能体驱动的视频和创作工具并列。
+- [OpenChatCut 点评](/zh/power-local-llm/openchatcut-review) — 采用 AGPL 许可证、带多轨时间线、由聊天智能体编辑的 AI 视频编辑器。
+- [FunClip 点评](/zh/power-local-llm/funclip-review) — 免费、MIT 许可证、以转录驱动的视频和音频截取工具。
+- [CozyClay 点评](/zh/power-local-llm/cozyclay-review) — 免费、AGPL-3.0 许可证、自带 MCP 服务器的浏览器 3D 预览工作室。
+- [OpenMontage 点评](/zh/power-local-llm/openmontage-review) — 免费、AGPL-3.0 许可证的端到端智能体视频制作流水线。
+- [OpenShorts 点评](/zh/power-local-llm/openshorts-review) — 开源的带字幕竖屏短视频剪辑生成器；默认由 Google Gemini 挑选片段，本地模型只能替换这一步。
+- مراجعة FableCut: محرر فيديو بالمتصفح لوكلاء الذكاء
+- FableCut ([fablecut.space](https://fablecut.space)، والكود المصدري على [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) هو محرر فيديو يعمل في المتصفح ويمكن لوكيل ذكاء اصطناعي التحكم فيه بدلاً من الماوس. بحسب وثائقه، يعيش التحرير كاملاً في ملف خط زمني واحد هو `project.jso
+- مراجعة FableCut: محرر فيديو في المتصفح يعدّل وكلاء الذكاء الاصطناعي خطه الزمني project.json عبر MCP أو REST. الإصدار 1.24.0 ورخصة MIT بحسب موقعه.
+- **FableCut محرر فيديو في المتصفح خطه الزمني ملف project.json واحد يمكن لوكيل ذكاء اصطناعي تعديله عبر MCP أو REST.** بحسب موقعه، هو مجاني برخصة MIT؛ وصدر الإصدار 1.24.0 في 12 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). لم تختبره PromptQuorum.
+- FableCut محرر فيديو في المتصفح خطه الزمني ملف واحد بصيغة project.json يمكن لوكلاء الذكاء الاصطناعي قراءته وتعديله عبر MCP أو REST، إلى جانب الواجهة العادية. بحسب fablecut.space/start (قُرئ في 23 ديسمبر 2026) هو برخصة MIT بلا حساب وبلا باقة مدفوعة، ويحاسبك مزوّد وكيل الذكاء الاصطناعي الذي تربطه بشكل 
+- بحسب fablecut.space/start (قُرئ في 23 ديسمبر 2026): رخصة MIT، بلا حساب، بلا تتبّع، بلا باقة مدفوعة
+- أحدث إصدار v1.24.0 نُشر على GitHub في 12 ديسمبر 2026، وآخر إيداع في المستودع بتاريخ 20 ديسمبر 2026
+- يُشغَّل بالأمر `npx -y fablecut` (Node 22 أو أحدث بحسب الصفحة نفسها) أو عبر Studio المستضاف في Chrome أو Edge أو Brave أو Arc
+- التحرير كاملاً ملف خط زمني واحد هو project.json، يمكن تعديله من الواجهة أو يدوياً أو بوكيل عبر MCP أو REST
+- يديره حساب فردي على GitHub؛ ولم تجد PromptQuorum سياسة خصوصية أو شروط استخدام أو صفحة شركة في 23 ديسمبر 2026
+- يعرض مستودع GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) ${st.ar('fablecut')} نجمة
+- FableCut: السعر والرخصة والخصوصية
+- FableCut محرر فيديو في المتصفح يمكن لوكيل ذكاء اصطناعي تعديل خطه الزمني المخزَّن في ملف واحد عبر MCP أو REST بدلاً من التعديل اليدوي.
+- بدلاً من النقر والسحب على خط زمني، توجّه وكيل ذكاء اصطناعي مثل Claude أو Codex إلى خادم MCP الخاص بـ FableCut وتصف التحرير الذي تريده؛ وبحسب الوثائق يقرأ الوكيل ملف project.json الذي يسجّل كل مقطع ومسار وعلامة ويعيد كتابته، وتتحدث الواجهة المفتوحة في المتصفح أثناء عمله. ويمكنك في أي وقت تعديل المشرو
+- بحسب fablecut.space/start (قُرئ في 23 ديسمبر 2026) يعمل FableCut برخصة MIT بلا حساب وبلا تتبّع وبلا باقة مدفوعة؛ ويضم المستودع [ملف رخصة MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)
+- التحرير كاملاً ملف خط زمني واحد هو `project.json`، يمكن تعديله من واجهة المتصفح أو يدوياً أو بوكيل ذكاء اصطناعي عبر MCP أو REST
+- أوامر إعداد MCP موثّقة لـ Claude Code وClaude Desktop وCodex وGemini CLI وCursor وopencode وAmp على [fablecut.space/start](https://fablecut.space/start/)
+- أحدث إصدار: v1.24.0، نُشر في 12 ديسمبر 2026 بحسب [GitHub Releases](https://github.com/ronak-create/FableCut/releases)؛ وآخر إيداع في المستودع بتاريخ 20 ديسمبر 2026
+- تثبيت بأمر واحد (`npx -y fablecut`، Node 22 أو أحدث) أو استخدام Studio المستضاف على [studio.fablecut.space](https://studio.fablecut.space) دون تثبيت أي شيء
+- بحسب الموقع لا تُرفع ملفات المقاطع إلى الإنترنت؛ كما يوثّق استخدامين للشبكة، انظر [FableCut: السعر والرخصة والخصوصية](#fablecut-pricing-license)
+- لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية أو شروط استخدام أو اسم شركة على fablecut.space أو في المستودع
+- يعرض مستودع GitHub ([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) ${st.ar('fablecut')} نجمة
+- **FableCut محرر فيديو غير خطي مصمَّم ليتحكم فيه وكيل ذكاء اصطناعي، لا الإنسان وحده.** يقدّمه [وصفه على GitHub](https://github.com/ronak-create/FableCut) بأنه محرر فيديو للمتصفح بلا تبعيات يمكن لوكلاء الذكاء الاصطناعي قيادته، بخط زمني JSON وMCP وREST وواجهة تُحدَّث مباشرة. تختار مجلداً للمقاطع، وتفتح
+- الوظيفة الأساسية: محرر فيديو غير خطي في المتصفح تعيش حالة المشروع كاملة فيه داخل ملف `project.json` يمكن للواجهة أو الإنسان أو وكيل الذكاء الاصطناعي قراءته وتعديله
+- وصول الوكلاء: خادم MCP (يبدأ بالأمر `npx -y fablecut mcp`) وواجهة REST يتيحان للوكلاء قراءة الخط الزمني وتعديله؛ وتسرد [وثائق MCP](https://fablecut.space/docs/mcp/) أدوات منها `fablecut_status` و`fablecut_import_media` و`fablecut_get_project` و`fablecut_patch_project` و`fablecut_set_project`
+- الجهة المسؤولة: مستودع GitHub يتبع الحساب الفردي "ronak-create" لا مؤسسة؛ ولا تذكر أي صفحة قرأتها PromptQuorum في 23 ديسمبر 2026 اسم شركة أو مقراً
+- المتطلبات: بحسب [fablecut.space/start](https://fablecut.space/start/) يلزم Node 22 أو أحدث ومتصفح قائم على Chromium للتثبيت المحلي؛ ووجود [ffmpeg](https://ffmpeg.org) في PATH اختياري ويسرّع التصدير
+- بحسب سجل MCP الرسمي، يُدرج FableCut باسم `io.github.ronak-create/fablecut` (الإصدار 1.24.0 معلَّم بأنه الأحدث في 23 ديسمبر 2026)؛ ويضم المستودع تعريف إضافة لـ Claude Code ومجلد مهارات فيه ثلاث مهارات (edit-video وmotion-graphics وremake-reel).
+- تدور ميزات FableCut حول ملف مشروع مشترك يمكن للإنسان ولوكيل الذكاء الاصطناعي تعديله، إضافة إلى التكاملات التي تمنح الوكلاء الوصول إلى هذا الملف. وفيما يلي ما يفعله كل جزء، بحسب [الصفحة الرئيسية](https://fablecut.space) و[الوثائق](https://fablecut.space/docs/) اللتين قرأتهما PromptQuorum في 23 ديسمبر
+- **خط زمني في ملف واحد** — التحرير كاملاً (اللوحة والعلامات والمسارات والوسائط والمقاطع) في ملف `project.json` واحد؛ ويزداد حقل `revision` الصحيح مع كل تعديل ليلاحظ المحرر التغييرات الخارجية
+- **واجهة بتحديث فوري** — عندما يتغير `project.json`، ومنه تغيير الوكيل، تتحدث الواجهة المفتوحة في المتصفح؛ وتذكر [صفحة البدء](https://fablecut.space/start/) نحو 150 ملّي ثانية
+- **خادم MCP لوكلاء الذكاء الاصطناعي** — أدوات خط زمني (الحالة واستيراد الوسائط وقراءة المشروع وتعديله والنسخ النصي والتصدير وغيرها) لـ Claude Code وClaude Desktop وCodex وGemini CLI وCursor وopencode وAmp، بحسب [fablecut.space/start](https://fablecut.space/start/)
+- **واجهة REST** — تتوفر عمليات الخط الزمني نفسها عبر نقاط HTTP بسيطة للنصوص البرمجية والأدوات التي لا تتحدث MCP
+- **نسخ تلقائية** — بحسب [الوثائق](https://fablecut.space/docs/) تُنشأ نسخ محفوظة عندما تطلبها، وكل بضع دقائق، وقبل أن يعدّل الوكيل المشروع
+- **تحرير متزامن** — بحسب الوثائق يُدمج تعديلك غير المحفوظ مع تعديل الوكيل خاصية بخاصية، وتبقى قيمتك عندما يغيّر كلاكما الشيء نفسه، ويُعدّ كل تغيير من الوكيل خطوة تراجع مستقلة
+- **تصدير بواسطة الوكيل** — بحسب [وثائق التصدير](https://fablecut.space/docs/export/) ينفّذ `fablecut_export` التصدير السريع نفسه الذي ينفّذه زر Export، ويحتاج إلى ffmpeg في PATH، ويشغّل Chrome أو Edge بلا واجهة إن لم تكن هناك علامة تبويب مفتوحة للمحرر
+- **أدوات التحرير المذكورة في الوثائق** — تصحيح لوني بمقاييس، وأقنعة، وأقنعة مسارات، وأنماط مزج، وترجمات متزامنة مع النسخ النصي، وتتبع، ومسارات حركة، وإعدادات مسبقة وقوالب، وعدة خطوط زمنية لكل مشروع، ومازج صوتي مع تسوية مستوى الصوت
+- **تخطيط للهاتف واللوحي** — أضاف الإصدار v1.23.0 (3 ديسمبر 2026) تخطيطات للهاتف واللوحي مع تحرير باللمس، بحسب [ملاحظات إصدارات GitHub](https://github.com/ronak-create/FableCut/releases)
+- **إزالة الخلفية بالذكاء الاصطناعي (اختيارية)** — تأثير مدمج؛ انظر [FableCut: السعر والرخصة والخصوصية](#fablecut-pricing-license) لاستخدامه الشبكة
+- توصي الوثائق بأن يعيد الوكيل قراءة `project.json` قبل الكتابة مباشرة وأن يفضّل أداة `fablecut_set_project` على الكتابة المباشرة في الملف؛ وترفض هذه الأداة إعادة كتابة كاملة إذا تغيّر المشروع منذ آخر قراءة للوكيل. الملف مورد مشترك بين واجهة الإنسان وأي وكيل متصل، وليس مسودة مخصصة للوكيل.
+- **لا يتطلب FableCut تثبيتاً عند استخدام Studio المستضاف، ويكفي أمر طرفية واحد لتشغيله محلياً.** الروابط أدناه من [fablecut.space](https://fablecut.space) و[fablecut.space/start](https://fablecut.space/start/)، وقد قُرئت في 23 ديسمبر 2026.
+- Studio مستضاف (بلا تثبيت)
+- [studio.fablecut.space](https://studio.fablecut.space) في Chrome أو Edge أو Brave أو Arc
+- إضافة Claude Code، الخطوة 1
+- `/plugin marketplace add ronak-create/FableCut`
+- إضافة Claude Code، الخطوة 2
+- `/plugin install fablecut@fablecut`
+- ملاحظات الإصدارات (GitHub)
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- أظهر أحدث إصدار على GitHub وحزمة npm "fablecut" وسجل MCP الرسمي جميعاً الإصدار **1.24.0** في 23 ديسمبر 2026؛ وبحسب GitHub نُشر في 12 ديسمبر 2026، وآخر إيداع في المستودع بتاريخ 20 ديسمبر 2026. ويسرد GitHub عشرة إصدارات بين v1.19.0 (19 نوفمبر 2026) وv1.24.0. ولكل عميل وكيل آخر (Codex وGemini CLI وCurs
+- FableCut: السعر والرخصة والخصوصية
+- **بحسب صفحة البدء الخاصة بـ FableCut، هو مجاني.** تذكر الصفحة، التي قُرئت في 23 ديسمبر 2026، رخصة MIT واستخداماً مجانياً شخصياً وتجارياً وبلا حساب وبلا تتبّع وبلا باقة مدفوعة لاحقاً. أما التكلفة التي يتحملها المستخدم فهي تكلفة وكيل الذكاء الاصطناعي أو مزوّد LLM الذي يربطه لقيادة التحرير (تحاسب Anthr
+- الرخصة: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE)، رخصة مفتوحة المصدر متساهلة بحسب ملف LICENSE في المستودع وحقل الرخصة على GitHub
+- لم تجد PromptQuorum في 23 ديسمبر 2026 اشتراكاً أو شراءً لمرة واحدة أو دفعاً داخل التطبيق على fablecut.space أو في المستودع؛ ويضم تذييل الصفحة الرئيسية رابطاً إلى صفحة تبرع اختيارية "Buy me a coffee"
+- التثبيت المحلي: بحسب صفحة البدء يعمل الخادم على جهازك ويستمع إلى 127.0.0.1 فقط، فتبقى وسائطك في مجلد محلي؛ ويذكر ملف [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md) أن الكشف على الشبكة المحلية خيار صريح (`HOST=0.0.0.0`) وأن واجهة REST بلا مصادقة
+- Studio المستضاف: بحسب [وثائق Studio](https://fablecut.space/docs/studio/) تُقرأ المقاطع من المجلد الذي توجد فيه ولا تُرفع الملفات؛ وفي Firefox وSafari وعلى الهاتف يحفظ Studio نسخة من كل مقطع في تخزين المتصفح الذي قد يمسحها
+- استخدام الشبكة الذي يوثّقه الموقع: بحسب صفحة البدء تلمس ميزتان الشبكة، هما زر "+ URL" (ينزّل ملفاً تلصق رابطه) وإزالة الخلفية بالذكاء الاصطناعي التي تجلب نموذجها من CDN عند أول استخدام؛ وتصف الوثائق أيضاً تبويب Music الذي يبحث في Openverse عن موسيقى بترخيص حر
+- إصلاح أمني: تذكر ملاحظات إصدار [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1) (2 ديسمبر 2026) أن ملف مشروع معدّاً لذلك كان يمكنه تشغيل نص برمجي في المحرر عند فتحه، وتطلب التحديث قبل فتح مشاريع لم تنشئها بنفسك
+- سياسة الخصوصية وشروط الاستخدام والإشعار القانوني وصفحة الشركة: لم تجد PromptQuorum أياً منها على fablecut.space في 23 ديسمبر 2026. يربط التذييل بـ GitHub وDocs وDiscord والبريد وReleases وStatus وSecurity ورخصة MIT؛ وأعادت عناوين مثل /privacy و/terms و/imprint "غير موجود"
+- لا تذكر أي صفحة قرأتها PromptQuorum اسم شركة أو عنواناً مسجلاً أو بلداً؛ والجهة المسؤولة هي حساب GitHub الفردي "ronak-create"
+- إذا كان متطلب قانوني أو امتثال أو إقامة بيانات يتوقف على من هو المسؤول قانونياً عن FableCut، فلم تتمكن PromptQuorum من تحديد شركة أو ولاية قضائية في الصفحات التي قرأتها في 23 ديسمبر 2026؛ فاستفسر مباشرة عبر [عنوان التواصل](mailto:hello@fablecut.space) للمشروع أو [قضايا GitHub](https://github.com/ron
+- يناسبك FableCut أو لا يناسبك بحسب رغبتك في أن يقود وكيل ذكاء اصطناعي جزءاً من تحرير الفيديو، وقدرتك على قبول مشروع يديره شخص واحد ولم تجد PromptQuorum له سياسة خصوصية.
+- كنت تستخدم بالفعل وكيل ذكاء اصطناعي للبرمجة (Claude أو Codex أو Gemini CLI أو Cursor أو opencode أو Amp) وتريد أن يحرر الفيديو كما يحرر الشيفرة، بقراءة ملف منظَّم وإعادة كتابته
+- أردت أن تُقرأ ملفات مقاطعك من قرصك بدلاً من رفعها إلى خادم مزوّد (انظر قسم الخصوصية لما يقوله الموقع واستخدامات الشبكة التي يذكرها)
+- أردت محرراً مفتوح المصدر (MIT) وبلا تبعيات بحسب المشروع، لا ملفاً تنفيذياً مغلقاً
+- كنت مرتاحاً لتشغيل خادم محلي بأمر واحد (`npx -y fablecut`، Node 22 أو أحدث) أو لاستخدام Studio المستضاف في Chrome أو Edge أو Brave أو Arc وربط وكيل الذكاء الاصطناعي أو مزوّد LLM الخاص بك
+- انتظر أو ابحث في مكان آخر إذا
+- كنت تحتاج إلى سياسة خصوصية أو شركة معروفة الاسم خلف الأداة؛ فلم تجد PromptQuorum أياً منهما على fablecut.space ولا في مستودع GitHub في 23 ديسمبر 2026
+- أردت محرراً تقليدياً بالماوس والخط الزمني بلا طبقة وكلاء؛ فتصميم FableCut قائم على ملف `project.json` الذي يمكن للوكيل تعديله
+- لم تكن لديك بعد إمكانية الوصول إلى وكيل ذكاء اصطناعي يدعم MCP (Claude أو Codex أو Gemini CLI أو Cursor أو opencode أو Amp)؛ فبدونه يكون FableCut محرراً في المتصفح لا سير العمل المعتمد على الوكلاء الذي صُمم له
+- كنت تنوي كشف المحرر على شبكة: يذكر SECURITY.md أنه غير مُحصَّن للشبكات غير الموثوقة وأن واجهة REST فيه بلا مصادقة
+- كنت تحتاج إلى أن تعمل كل الميزات دون اتصال: بحسب الموقع يجلب تأثير إزالة الخلفية بالذكاء الاصطناعي الاختياري نموذجه من CDN عند أول استخدام
+- FableCut أحد أدوات الفيديو مفتوحة المصدر المبنية حول وكيل ذكاء اصطناعي يقود العمل بدلاً من سير العمل التقليدي بالنقر والسحب. وفيما يلي موقعه بين الخيارات الأخرى بحسب مستودع كل مشروع، قُرئ في 23 ديسمبر 2026؛ وللاطلاع على الفهرس الكامل انظر [دليل الذكاء الاصطناعي المحلي](/ar/directory).
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — بحسب مستودعه على GitHub، محرر فيديو حواري برخصة AGPL-3.0 مع خط زمني متعدد المسارات وتكامل MCP؛ ويحرر وكيل دردشة الخط الزمني. انظر [مراجعة OpenChatCut](/ar/power-local-llm/openchatcut-review).
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — بحسب مستودعه على GitHub، خادم MCP برخصة Apache-2.0 لتحرير الفيديو بواسطة وكلاء الذكاء الاصطناعي، مبني على FFmpeg مع عميل Python وواجهة أوامر؛ ويُوصف بأنه مجموعة أدوات للوكلاء لا محرر في المتصفح بواجهة خط زمني مثل FableCut.
+- **[FunClip](https://github.com/modelscope/FunClip)** — أداة مجانية برخصة MIT ومستضافة ذاتياً تستخدم نسخ FunASR النصي وLLM لإيجاد لحظات محددة في فيديو أو صوت وقصّها؛ أداة قص تقودها النصوص لا محرر خط زمني عام مثل FableCut. انظر [مراجعة FunClip](/ar/power-local-llm/funclip-review).
+- **[CozyClay](https://cozyclay.org)** — استوديو معاينة ثلاثي الأبعاد مجاني برخصة AGPL-3.0 في المتصفح مع خادم MCP خاص به، تثبّت فيه مشهداً وكاميرا ثم تسلّم اللقطة إلى نموذج فيديو ذكاء اصطناعي خارجي؛ يجهّز لقطات لتوليد الفيديو بالذكاء الاصطناعي ولا يحرر لقطات موجودة كما يفعل FableCut. انظر [مراجعة Cozy
+- **[OpenMontage](https://www.openmontage.video)** — أداة إنتاج فيديو بالوكلاء مجانية برخصة AGPL-3.0، يبحث فيها مساعد برمجة بالذكاء الاصطناعي ويكتب السيناريو ويولّد ويصيّر الفيديو النهائي من البداية إلى النهاية؛ خط إنتاج كامل لا محرر لمقاطع لديك بالفعل. انظر [مراجعة OpenMontage](/ar/power-local-llm/op
+- هذه ليست قائمة شاملة بأدوات الفيديو التي يقودها وكلاء الذكاء الاصطناعي؛ وللفهرس الكامل المحدَّث بانتظام، ومنه إدراج FableCut نفسه، انظر [دليل الذكاء الاصطناعي المحلي](/ar/directory).
+- FableCut ([fablecut.space](https://fablecut.space)، والكود المصدري على [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)) محرر فيديو في المتصفح مشروعه كاملاً ملف project.json واحد يمكن لوكيل ذكاء اصطناعي قراءته وتعديله عبر MCP أو REST إضافة إلى واجهة المتصفح العادية.
+- بحسب صفحة البدء، التي قُرئت في 23 ديسمبر 2026، نعم: تذكر رخصة MIT واستخداماً مجانياً شخصياً وتجارياً وبلا حساب وبلا تتبّع وبلا باقة مدفوعة لاحقاً. والتكلفة الأخرى الوحيدة هي تكلفة وكيل الذكاء الاصطناعي أو مزوّد LLM الذي تربطه، ويحاسبك عليها ذلك المزوّد بشكل منفصل.
+- بحسب [fablecut.space/start](https://fablecut.space/start/) توجد أوامر إعداد موثّقة لـ Claude Code وClaude Desktop وCodex وGemini CLI وCursor وopencode وAmp، ويمكن لأي عميل MCP الاتصال. ويدرج سجل MCP الرسمي FableCut باسم io.github.ronak-create/fablecut.
+- هل يرفع FableCut ملفات الفيديو الخاصة بي إلى الإنترنت؟
+- بحسب صفحة البدء يستمع الخادم المحلي إلى 127.0.0.1 فقط وتبقى الوسائط في مجلد محلي؛ وتذكر وثائق Studio أن ملفات المقاطع لا تُرفع. ويوثّق الموقع استخدامين للشبكة: زر التنزيل "+ URL" وجلب نموذج من CDN لإزالة الخلفية بالذكاء الاصطناعي الاختيارية. لم تختبره PromptQuorum.
+- لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية أو شروط استخدام أو صفحة شركة على fablecut.space أو في المستودع: يربط التذييل فقط بـ GitHub وDocs وDiscord والبريد وReleases وStatus وSecurity ورخصة MIT، ولم تتمكن PromptQuorum من تحديد شركة أو ولاية قضائية خلف المشروع.
+- MIT، بحسب [ملف LICENSE](https://github.com/ronak-create/FableCut/blob/main/LICENSE) في مستودع GitHub.
+- شغّل `npx -y fablecut` لفتح المحرر على localhost:7777 (Node 22 أو أحدث ومتصفح قائم على Chromium بحسب fablecut.space/start)، أو افتح Studio المستضاف على [studio.fablecut.space](https://studio.fablecut.space) في Chrome أو Edge أو Brave أو Arc دون تثبيت أي شيء.
+- ما أحدث إصدار من FableCut وهل لا يزال يتلقى تحديثات؟
+- يعرض GitHub الإصدار v1.24.0 بوصفه الأحدث، نُشر في 12 ديسمبر 2026، وآخر إيداع في المستودع بتاريخ 20 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). والتغييرات اللاحقة غير مشمولة بهذه المراجعة.
+- هل يستطيع وكيل ذكاء اصطناعي تصدير الفيديو النهائي؟
+- بحسب [وثائق التصدير](https://fablecut.space/docs/export/) نعم: تنفّذ أداة fablecut_export التصدير السريع نفسه الذي ينفّذه زر Export، وتحتاج إلى ffmpeg في PATH، وتستخدم علامة تبويب مفتوحة للمحرر أو تشغّل Chrome أو Edge بلا واجهة إن لم توجد. لم تختبره PromptQuorum.
+- هل أحتاج إلى ffmpeg لاستخدام FableCut؟
+- بحسب صفحة البدء يُستخدم ffmpeg فقط للتصدير السريع وبعض أدوات الصوت (تسوية مستوى الصوت وخفض الموسيقى التلقائي وإزالة الضوضاء)؛ وبدونه تذكر الصفحة نفسها أن المحرر يحفظ الخط الزمني في المتصفح بدلاً من ذلك.
+- الصفحة الرئيسية الرسمية التي تصف FableCut بأنه محرر فيديو في المتصفح يمكن لوكلاء الذكاء الاصطناعي التحكم فيه، مع أوامر التثبيت والروابط، قُرئت في 23 ديسمبر 2026.
+- المتطلبات وأوامر إعداد MCP لكل وكيل وقسم أسئلة وأجوبة عن التكلفة وffmpeg والشبكة.
+- تصف صيغة الخط الزمني project.json والنسخ والتحرير المتزامن والوصول عبر MCP وREST.
+- https://fablecut.space/docs/studio/
+- تصف Studio المستضاف والمتصفحات المدعومة ومكان ملفات المشروع.
+- https://fablecut.space/docs/export/
+- وثائق التصدير في FableCut
+- تصف محركات التصدير وأداة fablecut_export.
+- مستودع الكود المصدري وREADME والرخصة وعدد النجوم وتاريخ آخر إيداع.
+- https://github.com/ronak-create/FableCut/releases
+- سجل الإصدارات، ومنها v1.24.0 والإصلاح الأمني v1.22.1.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- ملف SECURITY.md في FableCut
+- سياسة الأمان ونموذج التهديد للخادم المحلي.
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- يدرج FableCut باسم io.github.ronak-create/fablecut، والإصدار 1.24.0 معلَّم بأنه الأحدث.
+- https://www.npmjs.com/package/fablecut
+- حزمة npm، الإصدار 1.24.0.
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي الذي تنتمي إليه هذه المقالة، وفيه إدراج FableCut إلى جانب أدوات الفيديو والأدوات الإبداعية الأخرى التي يقودها وكلاء الذكاء الاصطناعي المذكورة أعلاه.
+- [مراجعة OpenChatCut](/ar/power-local-llm/openchatcut-review) — محرر فيديو بالذكاء الاصطناعي برخصة AGPL وخط زمني متعدد المسارات يحرره وكيل دردشة.
+- [مراجعة FunClip](/ar/power-local-llm/funclip-review) — أداة مجانية برخصة MIT لقص الفيديو والصوت تقودها النصوص.
+- [مراجعة CozyClay](/ar/power-local-llm/cozyclay-review) — استوديو معاينة ثلاثي الأبعاد مجاني برخصة AGPL-3.0 في المتصفح مع خادم MCP خاص به.
+- [مراجعة OpenMontage](/ar/power-local-llm/openmontage-review) — خط إنتاج فيديو بالوكلاء مجاني برخصة AGPL-3.0 من البداية إلى النهاية.
+- [مراجعة OpenShorts](/ar/power-local-llm/openshorts-review) — مولّد مقاطع مفتوح المصدر لفيديوهات قصيرة عمودية مع ترجمات؛ يختار Google Gemini اللحظات افتراضياً، ولا يمكن لنموذج محلي استبدال سوى هذه الخطوة.
+- AI 에이전트가 영상을 직접 편집하길 원하는 개발자와 영상 편집자, MCP 기반 창작 도구를 비교하는 분
+- FableCut 리뷰: AI 에이전트용 브라우저 영상 편집기
+- FableCut([fablecut.space](https://fablecut.space), 소스 코드는 [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut))은 마우스 대신 AI 에이전트가 조작할 수 있는 브라우저 영상 편집기입니다. 문서에 따르면 편집 내용 전체가 타임라인 파일 `project.json` 하나에 담기며, 사용자, 브라우저 UI, 또는 [MCP](https://modelcontextprotocol.io)나 REST로 일하는 에이전트가
+- FableCut 리뷰: AI 에이전트가 MCP나 REST로 project.json 타임라인을 편집하는 브라우저 영상 편집기. 버전 1.24.0, 공식 사이트 기준 MIT 라이선스.
+- **FableCut은 타임라인이 project.json 파일 하나이며 AI 에이전트가 MCP나 REST로 편집할 수 있는 브라우저 영상 편집기입니다.** 공식 사이트에 따르면 MIT 라이선스로 무료이며, 1.24.0 버전은 2026년 12월 12일에 나왔습니다(2026년 12월 23일에 읽은 내용). PromptQuorum은 테스트하지 않았습니다.
+- FableCut은 무엇이고 비용은 얼마인가요?
+- FableCut은 타임라인이 project.json 파일 하나이며, 일반 UI 외에 AI 에이전트가 MCP나 REST로 읽고 수정할 수 있는 브라우저 영상 편집기입니다. fablecut.space/start에 따르면(2026년 12월 23일에 읽은 내용) MIT 라이선스이고 계정이 필요 없으며 유료 요금제도 없습니다. 연결하는 AI 에이전트는 해당 제공업체가 따로 요금을 청구합니다. PromptQuorum은 테스트하지 않았습니다.
+- fablecut.space/start에 따르면(2026년 12월 23일에 읽은 내용): MIT 라이선스, 계정 불필요, 원격 측정 없음, 유료 요금제 없음
+- 최신 버전은 v1.24.0이며 GitHub 공개일은 2026년 12월 12일, 저장소의 마지막 커밋은 2026년 12월 20일입니다
+- `npx -y fablecut`(같은 페이지에 따르면 Node 22 이상)으로 실행하거나, Chrome·Edge·Brave·Arc에서 호스팅 Studio를 쓸 수 있습니다
+- 편집 내용 전체가 타임라인 파일 project.json 하나이며, UI, 수동 편집, 또는 에이전트가 MCP나 REST로 수정할 수 있습니다
+- 개인 GitHub 계정이 관리하며, PromptQuorum은 2026년 12월 23일에 개인정보 처리방침, 이용약관, 회사 소개 페이지를 찾지 못했습니다
+- GitHub 저장소([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut))의 별은 ${st.ko('fablecut')}개입니다
+- FableCut은 파일 하나로 된 타임라인을 사람이 손으로 만지는 대신 AI 에이전트가 MCP나 REST로 편집할 수 있는 브라우저 영상 편집기입니다.
+- 타임라인에서 클릭하고 끄는 대신 Claude나 Codex 같은 AI 에이전트를 FableCut의 MCP 서버에 연결하고 원하는 편집을 설명합니다. 문서에 따르면 에이전트는 모든 클립, 트랙, 마커를 기록한 project.json 파일을 읽고 다시 쓰며, 브라우저에 열려 있는 화면은 작업 중에 갱신됩니다. 에이전트와 사람이 하나의 파일을 함께 쓰므로 같은 UI에서 같은 프로젝트를 언제든 직접 편집할 수 있습니다. PromptQuorum은 이 페이지들을 2026년 12월 23일에 읽었으며 소프트웨어는 테스트하지 않았습니다.
+- fablecut.space/start에 따르면(2026년 12월 23일에 읽은 내용) FableCut은 MIT 라이선스이고 계정이 필요 없으며 원격 측정과 유료 요금제가 없습니다. 저장소에 [MIT 라이선스 파일](https://github.com/ronak-create/FableCut/blob/main/LICENSE)이 있습니다
+- 편집 내용 전체가 타임라인 파일 `project.json` 하나이며, 브라우저 UI, 수동 편집, 또는 AI 에이전트가 MCP나 REST로 수정할 수 있습니다
+- Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode, Amp용 MCP 설정 명령이 [fablecut.space/start](https://fablecut.space/start/)에 나와 있습니다
+- 최신 버전: v1.24.0, [GitHub Releases](https://github.com/ronak-create/FableCut/releases)에 따르면 2026년 12월 12일에 공개되었고 저장소의 마지막 커밋은 2026년 12월 20일입니다
+- 명령 한 줄로 설치(`npx -y fablecut`, Node 22 이상)하거나, 설치 없이 [studio.fablecut.space](https://studio.fablecut.space)의 호스팅 Studio를 쓸 수 있습니다
+- 사이트에 따르면 클립 파일은 온라인으로 업로드되지 않으며, 네트워크를 쓰는 두 가지 기능도 밝혀 두었습니다. 자세한 내용은 [FableCut의 가격, 라이선스, 개인정보](#fablecut-pricing-license)를 보십시오
+- PromptQuorum은 2026년 12월 23일에 fablecut.space와 저장소에서 개인정보 처리방침, 이용약관, 회사 이름을 찾지 못했습니다
+- GitHub 저장소([github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut))의 별은 ${st.ko('fablecut')}개입니다
+- **FableCut은 사람뿐 아니라 AI 에이전트가 조작하도록 설계된 비선형 영상 편집기입니다.** 자체 [GitHub 설명](https://github.com/ronak-create/FableCut)은 의존성이 없는 브라우저 영상 편집기로, JSON 타임라인과 MCP·REST, 실시간 갱신 UI를 갖추어 AI 에이전트가 조작할 수 있다고 소개합니다. 클립이 든 폴더를 고르고 Chromium 기반 브라우저에서 편집기를 연 뒤 직접 편집하거나, [Model Context Protocol](https://modelcontextproto
+- 핵심 기능: 프로젝트 전체 상태가 `project.json` 파일 하나에 담기는 브라우저 기반 비선형 영상 편집기로, UI, 사람, AI 에이전트가 모두 읽고 수정할 수 있습니다
+- 에이전트 접근: MCP 서버(`npx -y fablecut mcp`로 시작)와 REST API가 에이전트에게 타임라인 읽기와 수정을 제공합니다. [MCP 문서](https://fablecut.space/docs/mcp/)에는 `fablecut_status`, `fablecut_import_media`, `fablecut_get_project`, `fablecut_patch_project`, `fablecut_set_project` 등의 도구가 나옵니다
+- 라이선스: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE), 소스 코드는 [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut)에 있습니다
+- 관리자: GitHub 저장소는 조직이 아니라 개인 계정 "ronak-create"의 것이며, PromptQuorum이 2026년 12월 23일에 읽은 어느 페이지에도 회사 이름이나 소재지가 없습니다
+- 요구 사항: [fablecut.space/start](https://fablecut.space/start/)에 따르면 로컬 설치에는 Node 22 이상과 Chromium 계열 브라우저가 필요합니다. PATH에 [ffmpeg](https://ffmpeg.org)가 있으면 내보내기가 빨라지지만 필수는 아닙니다
+- 공식 MCP 레지스트리에 따르면 FableCut은 `io.github.ronak-create/fablecut`로 등록되어 있으며(2026년 12월 23일 기준 버전 1.24.0이 최신으로 표시됨), 저장소에는 Claude Code 플러그인 정의와 세 가지 스킬(edit-video, motion-graphics, remake-reel)이 든 skills 폴더가 있습니다.
+- FableCut의 기능은 사람과 AI 에이전트가 모두 편집할 수 있는 공유 프로젝트 파일, 그리고 에이전트가 그 파일에 접근하도록 해 주는 연동 기능을 중심으로 합니다. 아래는 PromptQuorum이 2026년 12월 23일에 읽은 FableCut [홈페이지](https://fablecut.space)와 [문서](https://fablecut.space/docs/)에 근거한 각 기능의 설명입니다.
+- **단일 파일 타임라인** — 편집 내용 전체(캔버스, 마커, 트랙, 미디어, 클립)가 `project.json` 파일 하나에 담기며, 수정할 때마다 정수 `revision` 필드가 올라가 편집기가 외부 변경을 알아챌 수 있습니다
+- **실시간 갱신 UI** — 에이전트를 통한 경우를 포함해 `project.json`이 바뀌면 브라우저에 열린 화면이 갱신됩니다. [시작 페이지](https://fablecut.space/start/)는 약 150밀리초라고 적고 있습니다
+- **AI 에이전트용 MCP 서버** — [fablecut.space/start](https://fablecut.space/start/)에 따르면 Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode, Amp용으로 타임라인 도구(상태, 미디어 가져오기, 프로젝트 읽기와 수정, 전사, 내보내기 등)를 제공합니다
+- **REST API** — MCP를 쓰지 않는 스크립트와 도구는 간단한 HTTP 엔드포인트로 같은 타임라인 작업을 할 수 있습니다
+- **자동 버전 저장** — [문서](https://fablecut.space/docs/)에 따르면 저장 버전은 사용자가 만들 때, 몇 분마다, 에이전트가 프로젝트를 수정하기 전에 만들어집니다
+- **동시 편집** — 문서에 따르면 아직 저장하지 않은 사용자의 수정은 에이전트의 수정과 속성별로 병합되고, 둘이 같은 항목을 바꾸면 사용자의 값이 유지되며, 에이전트의 변경은 각각 별도의 실행 취소 단계가 됩니다
+- **에이전트의 내보내기** — [내보내기 문서](https://fablecut.space/docs/export/)에 따르면 `fablecut_export`는 Export 버튼과 같은 빠른 내보내기를 실행하고 PATH에 ffmpeg가 필요하며, 열린 편집기 탭이 없으면 화면 없는 Chrome 또는 Edge를 띄웁니다
+- **문서에 나온 편집 도구** — 스코프가 있는 색 보정, 마스크, 트랙 매트와 블렌드 모드, 전사에 맞춘 자막, 트래킹, 모션 패스, 프리셋과 템플릿, 프로젝트당 여러 타임라인, 음량 정규화가 있는 오디오 믹서
+- **휴대전화·태블릿 레이아웃** — [GitHub 릴리스 노트](https://github.com/ronak-create/FableCut/releases)에 따르면 v1.23.0(2026년 12월 3일)에서 터치 편집을 지원하는 휴대전화·태블릿 레이아웃이 추가되었습니다
+- **AI 배경 제거(선택)** — 내장 효과입니다. 네트워크 사용은 [FableCut의 가격, 라이선스, 개인정보](#fablecut-pricing-license)를 보십시오
+- 문서는 에이전트가 쓰기 직전에 `project.json`을 다시 읽고, 파일을 직접 쓰기보다 `fablecut_set_project` 도구를 쓰라고 권합니다. 이 도구는 에이전트가 마지막으로 읽은 뒤 프로젝트가 바뀌었다면 전체 덮어쓰기를 거부합니다. 이 파일은 사람의 UI와 연결된 모든 에이전트가 공유하는 자원이며, 에이전트 전용 초안이 아닙니다.
+- **호스팅 Studio는 설치가 필요 없고, 로컬 실행도 터미널 명령 한 줄이면 됩니다.** 아래 링크는 2026년 12월 23일에 읽은 [fablecut.space](https://fablecut.space)와 [fablecut.space/start](https://fablecut.space/start/)에서 가져온 것입니다.
+- [studio.fablecut.space](https://studio.fablecut.space)(Chrome·Edge·Brave·Arc)
+- `npx -y fablecut` — `http://localhost:7777`에서 편집기 열림
+- `/plugin marketplace add ronak-create/FableCut`
+- `/plugin install fablecut@fablecut`
+- [github.com/ronak-create/FableCut/releases](https://github.com/ronak-create/FableCut/releases)
+- 2026년 12월 23일 기준으로 GitHub 최신 릴리스, npm의 "fablecut" 패키지, 공식 MCP 레지스트리가 모두 버전 **1.24.0**을 표시했습니다. GitHub에 따르면 이 버전은 2026년 12월 12일에 공개되었고 저장소의 마지막 커밋은 2026년 12월 20일입니다. GitHub에는 v1.19.0(2026년 11월 19일)부터 v1.24.0까지 열 개의 릴리스가 있습니다. 다른 에이전트 클라이언트(Codex, Gemini CLI, Cursor, opencode, Amp)는 각각 한 줄 명령이나 JSON 설
+- **FableCut 자체 시작 페이지에 따르면 FableCut은 무료입니다.** 2026년 12월 23일에 읽은 이 페이지는 MIT 라이선스이며, 개인과 상업 용도 모두 무료이고, 계정이 필요 없고, 원격 측정이 없으며, 나중에 유료 요금제가 생기지 않는다고 밝힙니다. 사용자가 부담하는 것은 편집을 지시하려고 연결하는 AI 에이전트나 LLM 제공업체의 비용입니다(Anthropic, OpenAI, Google 등이 각자의 사용량에 요금을 청구합니다). PromptQuorum은 소프트웨어를 테스트하지 않았으며 이 설명을 확인할 수 없습
+- 라이선스: [MIT](https://github.com/ronak-create/FableCut/blob/main/LICENSE). 저장소의 LICENSE 파일과 GitHub의 라이선스 항목에 따르면 허용적인 오픈소스 라이선스입니다
+- PromptQuorum은 2026년 12월 23일에 fablecut.space와 저장소에서 구독, 일회성 구매, 앱 내 결제를 찾지 못했습니다. 홈페이지 하단에는 자발적 후원 페이지 "Buy me a coffee" 링크가 있습니다
+- 로컬 설치: 시작 페이지에 따르면 서버는 사용자의 컴퓨터에서 실행되며 127.0.0.1에서만 수신하므로 미디어는 로컬 폴더에 남습니다. [SECURITY.md](https://github.com/ronak-create/FableCut/blob/main/SECURITY.md)는 로컬 네트워크 공개가 명시적 설정(`HOST=0.0.0.0`)이며 REST API에는 인증이 없다고 밝힙니다
+- 호스팅 Studio: [Studio 문서](https://fablecut.space/docs/studio/)에 따르면 클립은 있는 폴더에서 읽히고 파일은 업로드되지 않습니다. Firefox, Safari, 휴대전화에서는 Studio가 각 클립의 사본을 브라우저 저장소에 보관하며 브라우저가 이를 지울 수 있습니다
+- 사이트가 밝힌 네트워크 사용: 시작 페이지에 따르면 네트워크를 쓰는 기능은 두 가지로, 붙여 넣은 파일을 내려받는 "+ URL" 버튼과 처음 쓸 때 CDN에서 모델을 가져오는 AI 배경 제거입니다. 문서에는 Openverse에서 자유 라이선스 음악을 검색하는 Music 탭도 나옵니다
+- 보안 수정: [v1.22.1](https://github.com/ronak-create/FableCut/releases/tag/v1.22.1)(2026년 12월 2일) 릴리스 노트에 따르면 조작된 프로젝트 파일을 열 때 편집기에서 스크립트가 실행될 수 있었으며, 직접 만들지 않은 프로젝트를 열기 전에 업데이트하라고 안내합니다
+- 개인정보 처리방침, 이용약관, 법적 고지, 회사 페이지: PromptQuorum은 2026년 12월 23일에 fablecut.space에서 어느 것도 찾지 못했습니다. 하단은 GitHub, Docs, Discord, 이메일, Releases, Status, Security, MIT 라이선스로 연결되며, /privacy, /terms, /imprint 같은 주소는 "찾을 수 없음"을 반환했습니다
+- PromptQuorum이 읽은 어느 페이지에도 회사 이름, 등록 주소, 국가가 없습니다. 관리자는 개인 GitHub 계정 "ronak-create"입니다
+- 법률, 규정 준수, 데이터 소재지 요건이 FableCut의 법적 책임자가 누구인지에 달려 있다면, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사도 관할도 확인할 수 없었습니다. 의존하기 전에 프로젝트의 [연락처](mailto:hello@fablecut.space)나 [GitHub 이슈](https://github.com/ronak-create/FableCut/issues)로 직접 문의하십시오.
+- FableCut이 맞는지는 영상 편집 일부를 AI 에이전트에게 맡기고 싶은지, 그리고 한 사람이 관리하며 PromptQuorum이 개인정보 처리방침을 찾지 못한 프로젝트를 받아들일 수 있는지에 달려 있습니다.
+- 이미 AI 코딩 에이전트(Claude, Codex, Gemini CLI, Cursor, opencode, Amp)를 쓰고 있고, 코드를 편집하듯 구조화된 파일을 읽고 다시 쓰게 해서 영상을 편집하고 싶을 때
+- 클립 파일을 제공업체 서버에 올리지 않고 내 디스크에서 읽게 하고 싶을 때(사이트의 설명과 네트워크 사용은 개인정보 절을 보십시오)
+- 프로젝트 설명에 따르면 의존성이 없는 오픈소스(MIT) 편집기를 원하고, 폐쇄형 바이너리는 원하지 않을 때
+- 명령 한 줄(`npx -y fablecut`, Node 22 이상)로 로컬 서버를 실행하거나 Chrome·Edge·Brave·Arc에서 호스팅 Studio를 쓰고, 내 AI 에이전트나 LLM 제공업체를 연결하는 것이 편할 때
+- 기다리거나 다른 도구를 찾아보는 편이 나은 경우
+- 도구 뒤에 개인정보 처리방침이나 이름 있는 회사가 필요할 때. PromptQuorum은 2026년 12월 23일에 fablecut.space와 GitHub 저장소 모두에서 찾지 못했습니다
+- 에이전트 계층이 없는 전통적인 마우스와 타임라인 편집기를 원할 때. FableCut의 설계는 에이전트가 편집할 수 있는 `project.json` 파일을 중심으로 합니다
+- MCP를 지원하는 AI 에이전트(Claude, Codex, Gemini CLI, Cursor, opencode, Amp)를 아직 쓸 수 없을 때. 없다면 FableCut은 브라우저 편집기일 뿐 설계 의도인 에이전트 중심 워크플로가 되지 않습니다
+- 편집기를 네트워크에 공개할 계획일 때. SECURITY.md는 신뢰할 수 없는 네트워크에 맞게 강화되어 있지 않고 REST API에 인증이 없다고 밝힙니다
+- 모든 기능을 오프라인으로 써야 할 때. 사이트에 따르면 선택 기능인 AI 배경 제거 효과는 처음 쓸 때 CDN에서 모델을 가져옵니다
+- FableCut은 전통적인 클릭과 끌기 대신 AI 에이전트를 조종사로 삼아 만든 오픈소스 영상 도구 중 하나입니다. 2026년 12월 23일에 읽은 각 프로젝트 저장소에 따라 다른 선택지와의 위치를 정리합니다. 전체 목록은 [로컬 AI 디렉터리](/ko/directory)를 보십시오.
+- **[OpenChatCut](https://github.com/0xsline/OpenChatCut)** — GitHub 저장소에 따르면 AGPL-3.0 라이선스의 대화형 영상 편집기로, 멀티트랙 타임라인과 MCP 연동이 있으며 채팅 에이전트가 타임라인을 편집합니다. [OpenChatCut 리뷰](/ko/power-local-llm/openchatcut-review)를 보십시오.
+- **[Kinocut](https://github.com/KyaniteLabs/kinocut)** — GitHub 저장소에 따르면 AI 에이전트의 영상 편집을 위한 Apache-2.0 라이선스 MCP 서버로, FFmpeg 기반이며 Python 클라이언트와 CLI가 있습니다. FableCut처럼 타임라인 UI가 있는 브라우저 편집기가 아니라 에이전트용 도구 모음으로 소개됩니다.
+- **[FunClip](https://github.com/modelscope/FunClip)** — FunASR 전사와 LLM으로 영상이나 오디오에서 특정 순간을 찾아 잘라내는 무료 MIT 라이선스 자체 호스팅 도구입니다. FableCut 같은 범용 타임라인 편집기가 아니라 전사 중심의 자르기 도구입니다. [FunClip 리뷰](/ko/power-local-llm/funclip-review)를 보십시오.
+- **[CozyClay](https://cozyclay.org)** — 자체 MCP 서버가 있는 무료 AGPL-3.0 라이선스 브라우저 3D 미리보기 스튜디오로, 장면과 카메라를 고정한 뒤 그 샷을 외부 AI 영상 모델에 넘깁니다. FableCut처럼 이미 있는 영상을 편집하는 것이 아니라 AI 영상 생성용 샷을 준비하는 도구입니다. [CozyClay 리뷰](/ko/power-local-llm/cozyclay-review)를 보십시오.
+- **[OpenMontage](https://www.openmontage.video)** — AI 코딩 어시스턴트가 조사, 대본, 생성, 최종 영상 렌더링까지 처음부터 끝까지 맡는 무료 AGPL-3.0 라이선스 에이전트형 영상 제작 도구입니다. 이미 가진 클립용 편집기가 아니라 전체 제작 파이프라인입니다. [OpenMontage 리뷰](/ko/power-local-llm/openmontage-review)를 보십시오.
+- 이 목록이 AI 에이전트 영상 도구를 모두 다룬 것은 아닙니다. 정기적으로 갱신되는 전체 목록은 [로컬 AI 디렉터리](/ko/directory)에 있으며 FableCut 항목도 들어 있습니다.
+- FableCut([fablecut.space](https://fablecut.space), 소스 코드는 [github.com/ronak-create/FableCut](https://github.com/ronak-create/FableCut))은 프로젝트 전체가 project.json 파일 하나이며, 일반 브라우저 UI 외에 AI 에이전트가 MCP나 REST로 읽고 수정할 수 있는 브라우저 영상 편집기입니다.
+- 2026년 12월 23일에 읽은 시작 페이지에 따르면 그렇습니다. MIT 라이선스이며 개인과 상업 용도 모두 무료이고, 계정이 필요 없고, 원격 측정이 없으며, 나중에 유료 요금제가 생기지 않는다고 밝힙니다. 그 밖의 비용은 연결하는 AI 에이전트나 LLM 제공업체의 요금뿐이며 해당 업체가 따로 청구합니다.
+- 어떤 AI 에이전트가 FableCut과 함께 작동하나요?
+- [fablecut.space/start](https://fablecut.space/start/)에 따르면 Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, opencode, Amp의 설정 명령이 있으며 어떤 MCP 클라이언트든 연결할 수 있습니다. 공식 MCP 레지스트리에는 io.github.ronak-create/fablecut로 올라 있습니다.
+- FableCut은 내 영상 파일을 온라인으로 업로드하나요?
+- 시작 페이지에 따르면 로컬 서버는 127.0.0.1에서만 수신하고 미디어는 로컬 폴더에 남으며, Studio 문서는 클립 파일이 업로드되지 않는다고 밝힙니다. 사이트가 밝힌 네트워크 사용은 두 가지로, "+ URL" 다운로드 버튼과 선택 기능인 AI 배경 제거를 위해 CDN에서 모델을 가져오는 것입니다. PromptQuorum은 테스트하지 않았습니다.
+- FableCut에 개인정보 처리방침이 있나요?
+- PromptQuorum은 2026년 12월 23일에 fablecut.space와 저장소에서 개인정보 처리방침, 이용약관, 회사 페이지를 찾지 못했습니다. 하단은 GitHub, Docs, Discord, 이메일, Releases, Status, Security, MIT 라이선스로만 연결되며, 프로젝트 뒤의 회사나 관할도 확인할 수 없었습니다.
+- GitHub 저장소의 [LICENSE 파일](https://github.com/ronak-create/FableCut/blob/main/LICENSE)에 따르면 MIT입니다.
+- `npx -y fablecut`을 실행하면 localhost:7777에서 편집기가 열립니다(fablecut.space/start에 따르면 Node 22 이상과 Chromium 계열 브라우저 필요). 또는 설치 없이 Chrome·Edge·Brave·Arc에서 [studio.fablecut.space](https://studio.fablecut.space)의 호스팅 Studio를 열 수 있습니다.
+- FableCut의 최신 버전은 무엇이며 아직 업데이트되나요?
+- GitHub에는 v1.24.0이 최신 릴리스로, 2026년 12월 12일에 공개되었고 저장소의 마지막 커밋은 2026년 12월 20일입니다(2026년 12월 23일에 읽은 내용). 그 이후의 변경은 이 리뷰에 포함되지 않습니다.
+- AI 에이전트가 완성된 영상을 내보낼 수 있나요?
+- [내보내기 문서](https://fablecut.space/docs/export/)에 따르면 가능합니다. fablecut_export 도구는 Export 버튼과 같은 빠른 내보내기를 실행하고 PATH에 ffmpeg가 필요하며, 열린 편집기 탭을 쓰거나 없으면 화면 없는 Chrome 또는 Edge를 띄웁니다. PromptQuorum은 테스트하지 않았습니다.
+- 시작 페이지에 따르면 ffmpeg는 빠른 내보내기와 일부 오디오 도구(음량 정규화, 오토 덕, 노이즈 제거)에만 쓰입니다. ffmpeg가 없으면 같은 페이지는 편집기가 타임라인을 브라우저 안에 저장한다고 밝힙니다.
+- FableCut을 AI 에이전트가 조작할 수 있는 브라우저 영상 편집기로 소개하는 공식 홈페이지. 설치 명령과 링크 포함, 2026년 12월 23일에 읽음.
+- 요구 사항, 에이전트별 MCP 설정 명령, 비용, ffmpeg, 네트워크에 관한 질문과 답.
+- project.json 타임라인 형식, 버전 저장, 동시 편집, MCP/REST 접근을 설명합니다.
+- https://fablecut.space/docs/studio/
+- 호스팅 Studio, 지원 브라우저, 프로젝트 파일 위치를 설명합니다.
+- https://fablecut.space/docs/export/
+- 내보내기 엔진과 fablecut_export 도구를 설명합니다.
+- 소스 코드 저장소, README, 라이선스, 별 개수, 마지막 커밋 날짜.
+- https://github.com/ronak-create/FableCut/releases
+- v1.24.0과 보안 수정 v1.22.1을 포함한 버전 기록.
+- https://github.com/ronak-create/FableCut/blob/main/SECURITY.md
+- https://registry.modelcontextprotocol.io/v0/servers?search=fablecut
+- FableCut을 io.github.ronak-create/fablecut로 등록하고 버전 1.24.0을 최신으로 표시.
+- https://www.npmjs.com/package/fablecut
+- [로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 목록으로, 위에서 언급한 다른 에이전트 구동형 영상·창작 도구와 함께 FableCut 항목이 있습니다.
+- [OpenChatCut 리뷰](/ko/power-local-llm/openchatcut-review) — 채팅 에이전트가 편집하는 멀티트랙 타임라인을 갖춘 AGPL 라이선스 AI 영상 편집기.
+- [FunClip 리뷰](/ko/power-local-llm/funclip-review) — 전사 중심으로 영상과 오디오를 잘라내는 무료 MIT 라이선스 도구.
+- [CozyClay 리뷰](/ko/power-local-llm/cozyclay-review) — 자체 MCP 서버가 있는 무료 AGPL-3.0 라이선스 브라우저 3D 미리보기 스튜디오.
+- [OpenMontage 리뷰](/ko/power-local-llm/openmontage-review) — 처음부터 끝까지 맡는 무료 AGPL-3.0 라이선스 에이전트형 영상 제작 파이프라인.
+- [OpenShorts 리뷰](/ko/power-local-llm/openshorts-review) — 자막이 있는 세로형 쇼츠를 만드는 오픈소스 클립 제작 도구. 기본적으로 Google Gemini가 장면을 고르며, 로컬 모델로 바꿀 수 있는 것은 그 단계뿐입니다.

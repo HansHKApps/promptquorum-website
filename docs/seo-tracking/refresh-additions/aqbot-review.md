@@ -1,0 +1,350 @@
+
+## 2026-12-23 (vs origin/main)
+- AQBot 0.0.167 is an open-source desktop AI client for macOS, Windows and Linux that combines multi-provider chat, agents, MCP tools, a document knowledge base and a local API gateway for coding tools. The licence is AGPL-3.0. This review is based on the official website and the GitHub repository wit
+- AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What the maker states.
+- AQBot: an open-source desktop AI client with multi-provider chat, agents, MCP, a document knowledge base and a local API gateway. What the maker states.
+- **AQBot is an open-source (AGPL-3.0) desktop AI client combining multi-provider chat, agents, MCP tools, document search and a local API gateway.** According to the maker (read on 23 December 2026), it is free on macOS, Windows and Linux. PromptQuorum has not tested it.
+- Version 0.0.167 was released on 30 November 2026 and the last commit on the main branch was on 30 November 2026.
+- What PromptQuorum Could Not Verify
+- According to the maker, the macOS installers are signed with an Apple Developer ID certificate and notarized by Apple; PromptQuorum did not check the signature.
+- The code is public at [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot). The repository was created in March 2026, version 0.0.167 appeared on 30 November 2026 and the last commit on the main branch was on 30 November 2026, so development is active and no stale-project warning
+- The v0.0.167 release lists DMG images for Apple silicon and Intel, setup EXE and MSI installers and portable ZIP files for Windows on x64 and ARM64, an AppImage for Linux on x64, and DEB and RPM packages for Linux on x64 and ARM64. The maker’s getting-started guide also lists an ARM64 AppImage, whic
+- Download from the [GitHub releases page](https://github.com/AQBot-Desktop/AQBot/releases/latest) or the maker’s [download page](https://app.aqbot.top/download). According to the maker, the macOS installers are signed with an Apple Developer ID certificate and notarized by Apple, so AQBot opens witho
+- You need at least one model source: a provider account with an API key, or a local server such as Ollama that the maker says AQBot can connect to. According to the maker, app data lives in ~/.aqbot and images, attachments and backups in ~/Documents/aqbot. According to the maker’s gateway guide, the 
+- 127.0.0.1:8080 by default
+- Key rotation: according to the maker, you can add several API keys per provider; AQBot rotates them round-robin and skips keys that are disabled or failing.
+- The maker names two folders: ~/.aqbot holds the database, the encryption key, the vector store and TLS files, and ~/Documents/aqbot holds images, attachments and backups. API keys are encrypted with AES-256 using a local master key, according to the maker. On 23 December 2026 the paths /privacy, /te
+- Network use beyond your chosen model providers, as the README and website describe it: web search services, MCP servers you add, backups to WebDAV or S3-compatible storage, update checks, and provider setup through aqbot:// links, which ask for confirmation before importing. Whether the app sends us
+- The gateway lets other tools use the providers you configured, with its own keys. According to the maker’s gateway guide, it listens on 127.0.0.1:8080 (HTTP) by default, the address can be changed in Settings, and anyone who has a gateway key can send requests to it while it is running; the key is s
+- What PromptQuorum Could Not Verify
+- Unverified: whether the macOS installers are signed with an Apple Developer ID and notarized, as the maker states; PromptQuorum did not check the signature.
+- Unverified: what a changed gateway listen address exposes on your network, and how the Agent permission modes behave.
+- GitHub lists version 0.0.163 on 9 October 2026, 0.0.164 on 19 October 2026, 0.0.165 on 26 October 2026 and 0.0.166 and 0.0.167 on 30 November 2026, and the last commit on the main branch was on 30 November 2026.
+- Which systems does AQBot run on, and is the macOS build signed?
+- The v0.0.167 release lists DMG images for macOS on Apple silicon and Intel, setup EXE and MSI installers and portable ZIP files for Windows 10 and 11 on x64 and ARM64, an AppImage for Linux on x64, and DEB and RPM packages for Linux on x64 and ARM64. According to the maker, the macOS installers are 
+- Can I use my ChatGPT Plus or Claude subscription in AQBot?
+- According to the maker’s getting-started guide, you add a provider with an API key. According to OpenAI’s Help Center, ChatGPT and the API platform have separate billing systems, and according to Anthropic’s Help Center, Claude API usage is billed separately from a paid Claude plan. Going by those p
+- Can AQBot rotate several API keys for one provider?
+- According to the maker’s providers guide, yes: you can add several keys per provider, AQBot rotates them round-robin and skips keys that are disabled or failing. PromptQuorum did not test the rotation.
+- On paper it covers a lot for an app the maker calls free: multi-model chat, two kinds of agents, a knowledge base, Skills management and a gateway that speaks the OpenAI, Claude and Gemini formats. Five releases appeared between 9 October and 30 November 2026, and the code is public.
+- The trade-offs are real: PromptQuorum found no privacy policy, terms or named company on the website, PromptQuorum did not check the maker’s macOS signing and notarization claim, the version numbers are below 1.0, and PromptQuorum has not tested anything. Start with a throwaway API key and a test fo
+- [AQBot website](https://app.aqbot.top) — product overview, version and screenshots, read on 23 December 2026.
+- [Download page](https://app.aqbot.top/download) — installers, supported systems and the macOS signing note, read on 23 December 2026.
+- [FAQ](https://app.aqbot.top/faq) — data folders, providers, agents and licence, read on 23 December 2026.
+- [Getting started guide](https://app.aqbot.top/guide/getting-started) — installation and first-time setup, dated 30 November 2026 on the site, read on 23 December 2026.
+- [Providers guide](https://app.aqbot.top/guide/providers) — supported providers and AWS Bedrock setup, dated 28 October 2026 on the site, read on 23 December 2026.
+- [GitHub repository](https://github.com/AQBot-Desktop/AQBot) — licence as reported by GitHub, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/AQBot-Desktop/AQBot#readme) — features, platforms and the macOS note, read on 23 December 2026.
+- [GitHub releases](https://github.com/AQBot-Desktop/AQBot/releases) — release dates and packages for v0.0.167, read on 23 December 2026.
+- [Gateway guide](https://app.aqbot.top/guide/gateway) — default listen address, gateway keys and security note, dated 28 October 2026 on the site, read on 23 December 2026.
+- [OpenAI Help Center: billing for ChatGPT and the API platform](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — separate billing for ChatGPT and the API, read on 23 December 2026.
+- [Anthropic Help Center: why Claude API usage is billed separately](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — API usage billed separately from a paid plan, page dated 30 October 2026, read on 23 December 2026.
+- AQBot 0.0.167 ist ein quelloffener Desktop-KI-Client für macOS, Windows und Linux, der Chat mit mehreren Anbietern, Agenten, MCP-Werkzeuge, eine Dokumenten-Wissensbasis und ein lokales API-Gateway für Coding-Tools verbindet. Die Lizenz ist AGPL-3.0. Diese Rezension stützt sich auf die offizielle Web
+- AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows, Linux. Laut Hersteller.
+- AQBot: quelloffener Desktop-KI-Client mit Chat für mehrere Anbieter, Agenten, MCP, Dokumenten-Wissensbasis und lokalem API-Gateway. Was der Hersteller angibt.
+- **AQBot ist ein quelloffener (AGPL-3.0) Desktop-KI-Client, der Chat mit mehreren Anbietern, Agenten, MCP-Werkzeuge, Dokumentensuche und ein lokales API-Gateway vereint.** Laut Hersteller (gelesen am 23. Dezember 2026) ist er unter macOS, Windows und Linux kostenlos. PromptQuorum hat ihn nicht getest
+- Version 0.0.167 erschien am 30. November 2026, der letzte Commit auf dem Hauptzweig stammt vom 30. November 2026.
+- Was PromptQuorum nicht überprüfen konnte
+- Laut Hersteller sind die macOS-Installer mit einem Apple-Developer-ID-Zertifikat signiert und von Apple notarisiert; PromptQuorum hat die Signatur nicht geprüft.
+- Der Code ist öffentlich unter [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot). Das Repository wurde im März 2026 angelegt, Version 0.0.167 erschien am 30. November 2026 und der letzte Commit auf dem Hauptzweig stammt vom 30. November 2026; die Entwicklung ist also aktiv, und
+- Das Release v0.0.167 listet DMG-Images für Apple Silicon und Intel, Setup-EXE- und MSI-Installer sowie portable ZIP-Dateien für Windows auf x64 und ARM64, ein AppImage für Linux auf x64 sowie DEB- und RPM-Pakete für Linux auf x64 und ARM64. Die Einstiegsanleitung des Herstellers nennt außerdem ein A
+- [app.aqbot.top](https://app.aqbot.top/de/)
+- Laden Sie die Dateien von der [GitHub-Release-Seite](https://github.com/AQBot-Desktop/AQBot/releases/latest) oder der [Download-Seite](https://app.aqbot.top/de/download) des Herstellers herunter. Laut Hersteller sind die macOS-Installer mit einem Apple-Developer-ID-Zertifikat signiert und von Apple 
+- Sie brauchen mindestens eine Modellquelle: ein Anbieterkonto mit API-Schlüssel oder einen lokalen Server wie Ollama, mit dem sich AQBot laut Hersteller verbinden kann. Laut Hersteller liegen App-Daten in ~/.aqbot und Bilder, Anhänge und Backups in ~/Documents/aqbot. Laut Gateway-Anleitung des Herste
+- Standardmäßig 127.0.0.1:8080
+- Schlüsselrotation: Laut Hersteller lassen sich pro Anbieter mehrere API-Schlüssel hinterlegen; AQBot wechselt reihum zwischen ihnen und überspringt deaktivierte oder fehlschlagende Schlüssel.
+- Der Hersteller nennt zwei Ordner: ~/.aqbot enthält die Datenbank, den Verschlüsselungsschlüssel, den Vektorspeicher und TLS-Dateien, ~/Documents/aqbot enthält Bilder, Anhänge und Backups. API-Schlüssel sind laut Hersteller mit AES-256 und einem lokalen Hauptschlüssel verschlüsselt. Am 23. Dezember 2
+- Netzwerknutzung über Ihre gewählten Modellanbieter hinaus, wie README und Website sie beschreiben: Websuchdienste, von Ihnen hinzugefügte MCP-Server, Backups per WebDAV oder auf S3-kompatiblen Speicher, Update-Prüfungen und die Anbieter-Einrichtung über aqbot://-Links, die vor dem Import um Bestätig
+- Das Gateway lässt andere Werkzeuge die von Ihnen konfigurierten Anbieter mit eigenen Schlüsseln nutzen. Laut Gateway-Anleitung des Herstellers lauscht es standardmäßig auf 127.0.0.1:8080 (HTTP), die Adresse lässt sich in den Einstellungen ändern, und jeder, der einen Gateway-Schlüssel besitzt, kann 
+- Was PromptQuorum nicht überprüfen konnte
+- Ungeprüft: ob die macOS-Installer wie vom Hersteller angegeben mit einer Apple Developer ID signiert und notarisiert sind; PromptQuorum hat die Signatur nicht geprüft.
+- Ungeprüft: was eine geänderte Lauschadresse des Gateways in Ihrem Netzwerk freigibt und wie sich die Berechtigungsmodi des Agenten verhalten.
+- GitHub listet Version 0.0.163 am 9. Oktober 2026, 0.0.164 am 19. Oktober 2026, 0.0.165 am 26. Oktober 2026 sowie 0.0.166 und 0.0.167 am 30. November 2026; der letzte Commit auf dem Hauptzweig stammt vom 30. November 2026.
+- Auf welchen Systemen läuft AQBot, und ist die macOS-Version signiert?
+- Die Version v0.0.167 listet DMG-Images für macOS auf Apple Silicon und Intel, Setup-EXE- und MSI-Installer sowie portable ZIP-Dateien für Windows 10 und 11 auf x64 und ARM64, ein AppImage für Linux auf x64 sowie DEB- und RPM-Pakete für Linux auf x64 und ARM64. Laut Hersteller sind die macOS-Installe
+- Kann ich mein ChatGPT-Plus- oder Claude-Abonnement in AQBot nutzen?
+- Laut Einstiegsanleitung des Herstellers fügen Sie einen Anbieter mit einem API-Schlüssel hinzu. Laut OpenAI-Hilfecenter haben ChatGPT und die API-Plattform getrennte Abrechnungssysteme, und laut Anthropic-Hilfecenter wird die Nutzung der Claude API getrennt vom bezahlten Claude-Tarif abgerechnet. Na
+- Kann AQBot mehrere API-Schlüssel eines Anbieters rotieren?
+- Laut Anleitung des Herstellers zu Modellanbietern ja: Sie können pro Anbieter mehrere Schlüssel hinterlegen, AQBot wechselt reihum zwischen ihnen und überspringt deaktivierte oder fehlschlagende Schlüssel. PromptQuorum hat die Rotation nicht getestet.
+- Auf dem Papier deckt er für eine App, die der Hersteller als kostenlos bezeichnet, viel ab: Chat mit mehreren Modellen, zwei Arten von Agenten, eine Wissensbasis, Skills-Verwaltung und ein Gateway, das die Formate von OpenAI, Claude und Gemini spricht. Zwischen dem 9. Oktober und dem 30. November 20
+- Die Nachteile sind real: PromptQuorum fand auf der Website weder Datenschutzerklärung noch Nutzungsbedingungen oder ein benanntes Unternehmen, PromptQuorum hat die vom Hersteller genannte macOS-Signatur und Notarisierung nicht geprüft, die Versionsnummern liegen unter 1.0, und PromptQuorum hat nicht
+- [AQBot-Website](https://app.aqbot.top/de/) — Produktüberblick, Version und Screenshots, gelesen am 23. Dezember 2026.
+- [Download-Seite](https://app.aqbot.top/de/download) — Installer, unterstützte Systeme und Hinweis zur macOS-Signatur, gelesen am 23. Dezember 2026.
+- [FAQ](https://app.aqbot.top/de/faq) — Datenordner, Anbieter, Agenten und Lizenz, gelesen am 23. Dezember 2026.
+- [Einstiegsanleitung](https://app.aqbot.top/de/guide/getting-started) — Installation und Ersteinrichtung, auf der Website datiert 30. November 2026, gelesen am 23. Dezember 2026.
+- [Anbieter-Anleitung](https://app.aqbot.top/de/guide/providers) — unterstützte Anbieter und AWS-Bedrock-Einrichtung, auf der Website datiert 28. Oktober 2026, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/AQBot-Desktop/AQBot) — Lizenz laut GitHub, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/AQBot-Desktop/AQBot/blob/main/README-DE.md) — Funktionen, Plattformen und Hinweis zu macOS, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/AQBot-Desktop/AQBot/releases) — Release-Daten und Pakete für v0.0.167, gelesen am 23. Dezember 2026.
+- [Gateway-Anleitung](https://app.aqbot.top/de/guide/gateway) — Standard-Lauschadresse, Gateway-Schlüssel und Sicherheitshinweis, auf der Website auf den 28. Oktober 2026 datiert, gelesen am 23. Dezember 2026.
+- [OpenAI-Hilfecenter: Abrechnung für ChatGPT und die API-Plattform](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — getrennte Abrechnung von ChatGPT und API, gelesen am 23. Dezember 2026.
+- [Anthropic-Hilfecenter: Abrechnung der Claude-API-Nutzung](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — API-Nutzung getrennt vom bezahlten Tarif abgerechnet, Seitendatum 30. Oktober 2026, gelesen am 23. Dezember 2026.
+- AQBot 0.0.167 est un client IA de bureau à code source ouvert pour macOS, Windows et Linux, qui réunit la discussion avec plusieurs fournisseurs, des agents, des outils MCP, une base de connaissances documentaire et une passerelle API locale pour les outils de programmation. La licence est AGPL-3.0.
+- AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce que l’éditeur indique, sans test.
+- AQBot : client IA de bureau open source avec discussion multi-fournisseurs, agents, MCP, base documentaire et passerelle API locale. Ce que l’éditeur indique.
+- **AQBot est un client IA de bureau open source (AGPL-3.0) qui réunit discussion multi-fournisseurs, agents, outils MCP, recherche documentaire et passerelle API locale.** Selon l’éditeur (lu le 23 décembre 2026), il est gratuit sous macOS, Windows et Linux. PromptQuorum ne l’a pas testé.
+- La version 0.0.167 est sortie le 30 novembre 2026 et le dernier commit sur la branche principale date du 30 novembre 2026.
+- Ce que PromptQuorum n’a pas pu vérifier
+- Selon l’éditeur, les installateurs macOS sont signés avec un certificat Apple Developer ID et notariés par Apple ; PromptQuorum n’a pas vérifié la signature.
+- Le code est public sur [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot). Le dépôt a été créé en mars 2026, la version 0.0.167 est apparue le 30 novembre 2026 et le dernier commit sur la branche principale date du 30 novembre 2026 : le développement est donc actif et aucun ave
+- La version v0.0.167 propose des images DMG pour Apple silicon et Intel, des installateurs EXE et MSI ainsi que des fichiers ZIP portables pour Windows en x64 et ARM64, un AppImage pour Linux en x64, et des paquets DEB et RPM pour Linux en x64 et ARM64. Le guide de démarrage de l’éditeur mentionne au
+- [app.aqbot.top](https://app.aqbot.top/fr/)
+- Téléchargez depuis la [page des versions GitHub](https://github.com/AQBot-Desktop/AQBot/releases/latest) ou la [page de téléchargement](https://app.aqbot.top/fr/download) de l’éditeur. Selon l’éditeur, les installateurs macOS sont signés avec un certificat Apple Developer ID et notariés par Apple, s
+- Il vous faut au moins une source de modèles : un compte chez un fournisseur avec une clé API, ou un serveur local comme Ollama auquel, selon l’éditeur, AQBot peut se connecter. Selon l’éditeur, les données de l’application se trouvent dans ~/.aqbot, et les images, pièces jointes et sauvegardes dans 
+- 127.0.0.1:8080 par défaut
+- Rotation des clés : selon l’éditeur, vous pouvez ajouter plusieurs clés API par fournisseur ; AQBot les alterne à tour de rôle et ignore les clés désactivées ou en échec.
+- L’éditeur nomme deux dossiers : ~/.aqbot contient la base de données, la clé de chiffrement, le stockage vectoriel et les fichiers TLS, et ~/Documents/aqbot contient les images, pièces jointes et sauvegardes. Selon l’éditeur, les clés API sont chiffrées en AES-256 avec une clé maître locale. Le 23 d
+- Usages du réseau au-delà des fournisseurs de modèles que vous choisissez, tels que le README et le site les décrivent : services de recherche web, serveurs MCP que vous ajoutez, sauvegardes vers WebDAV ou un stockage compatible S3, vérifications de mises à jour et configuration de fournisseur via de
+- La passerelle permet à d’autres outils d’utiliser les fournisseurs que vous avez configurés, avec ses propres clés. Selon le guide de la passerelle de l’éditeur, elle écoute par défaut sur 127.0.0.1:8080 (HTTP), l’adresse peut être modifiée dans les réglages, et toute personne disposant d’une clé de
+- Ce que PromptQuorum n’a pas pu vérifier
+- Non vérifié : si les installateurs macOS sont signés avec un Apple Developer ID et notariés, comme l’indique l’éditeur ; la signature n’a pas été contrôlée par PromptQuorum.
+- Non vérifié : ce qu’une adresse d’écoute modifiée de la passerelle expose sur votre réseau, et comment se comportent les modes d’autorisation de l’agent.
+- GitHub liste la version 0.0.163 le 9 octobre 2026, la 0.0.164 le 19 octobre 2026, la 0.0.165 le 26 octobre 2026 et les versions 0.0.166 et 0.0.167 le 30 novembre 2026, et le dernier commit sur la branche principale date du 30 novembre 2026.
+- Sur quels systèmes AQBot fonctionne-t-il, et la version macOS est-elle signée ?
+- La version v0.0.167 propose des images DMG pour macOS sur Apple silicon et Intel, des installateurs EXE et MSI et des fichiers ZIP portables pour Windows 10 et 11 en x64 et ARM64, un AppImage pour Linux en x64, ainsi que des paquets DEB et RPM pour Linux en x64 et ARM64. Selon l’éditeur, les install
+- Puis-je utiliser mon abonnement ChatGPT Plus ou Claude dans AQBot ?
+- Selon le guide de démarrage de l’éditeur, on ajoute un fournisseur avec une clé API. Selon le centre d’aide d’OpenAI, ChatGPT et la plateforme API ont des systèmes de facturation distincts, et selon le centre d’aide d’Anthropic, l’usage de l’API Claude est facturé séparément de l’abonnement Claude p
+- AQBot peut-il alterner plusieurs clés API pour un même fournisseur ?
+- Selon le guide des fournisseurs de l’éditeur, oui : vous pouvez ajouter plusieurs clés par fournisseur, AQBot les alterne à tour de rôle et ignore les clés désactivées ou en échec. PromptQuorum n’a pas testé cette rotation.
+- Sur le papier, il couvre beaucoup pour une application que l’éditeur dit gratuite : discussion multi-modèles, deux types d’agents, une base de connaissances, la gestion des Skills et une passerelle qui parle les formats OpenAI, Claude et Gemini. Cinq versions sont sorties entre le 9 octobre et le 30
+- Les contreparties sont réelles : PromptQuorum n’a trouvé sur le site ni politique de confidentialité, ni conditions d’utilisation, ni société nommée ; PromptQuorum n’a pas vérifié la signature et la notarisation macOS annoncées par l’éditeur, les numéros de version sont inférieurs à 1.0, et PromptQu
+- [Site d’AQBot](https://app.aqbot.top/fr/) — présentation du produit, version et captures d’écran, lu le 23 décembre 2026.
+- [Page de téléchargement](https://app.aqbot.top/fr/download) — installateurs, systèmes pris en charge et note sur la signature macOS, lue le 23 décembre 2026.
+- [FAQ](https://app.aqbot.top/fr/faq) — dossiers de données, fournisseurs, agents et licence, lue le 23 décembre 2026.
+- [Guide de démarrage](https://app.aqbot.top/fr/guide/getting-started) — installation et première configuration, daté du 30 novembre 2026 sur le site, lu le 23 décembre 2026.
+- [Guide des fournisseurs](https://app.aqbot.top/fr/guide/providers) — fournisseurs pris en charge et configuration d’AWS Bedrock, daté du 28 octobre 2026 sur le site, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/AQBot-Desktop/AQBot) — licence selon GitHub, date de création et dernier commit, lus le 23 décembre 2026.
+- [README](https://github.com/AQBot-Desktop/AQBot/blob/main/README-FR.md) — fonctionnalités, plateformes et note sur macOS, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/AQBot-Desktop/AQBot/releases) — dates de publication et paquets de la v0.0.167, lus le 23 décembre 2026.
+- [Guide de la passerelle](https://app.aqbot.top/fr/guide/gateway) — adresse d’écoute par défaut, clés de passerelle et avertissement de sécurité, daté du 28 octobre 2026 sur le site, lu le 23 décembre 2026.
+- [Centre d’aide OpenAI : facturation de ChatGPT et de la plateforme API](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — facturation distincte de ChatGPT et de l’API, lu le 23 décembre 2026.
+- [Centre d’aide Anthropic : facturation distincte de l’usage de l’API Claude](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — usage de l’API facturé séparément de l’abonnement payant, page datée du 30 octobre 2026, lue le 23 décembr
+- AQBot 0.0.167 es un cliente de IA de escritorio de código abierto para macOS, Windows y Linux que reúne chat con varios proveedores, agentes, herramientas MCP, una base de conocimiento de documentos y una pasarela API local para herramientas de programación. La licencia es AGPL-3.0. Esta reseña se b
+- AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Lo que indica el desarrollador.
+- AQBot: cliente de IA de escritorio de código abierto con chat multiproveedor, agentes, MCP, base de conocimiento de documentos y pasarela API local. Lo que indica el desarrollador.
+- **AQBot es un cliente de IA de escritorio de código abierto (AGPL-3.0): chat multiproveedor, agentes, herramientas MCP, búsqueda en documentos y pasarela API local.** Según el desarrollador (leído el 23 de diciembre de 2026), es gratuito en macOS, Windows y Linux. PromptQuorum no lo ha probado.
+- La versión 0.0.167 se publicó el 30 de noviembre de 2026 y el último commit de la rama principal es del 30 de noviembre de 2026.
+- Lo que PromptQuorum no pudo verificar
+- Según el desarrollador, los instaladores de macOS están firmados con un certificado Apple Developer ID y notarizados por Apple; PromptQuorum no comprobó la firma.
+- El código es público en [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot). El repositorio se creó en marzo de 2026, la versión 0.0.167 apareció el 30 de noviembre de 2026 y el último commit de la rama principal es del 30 de noviembre de 2026, así que el desarrollo está activo 
+- La versión v0.0.167 incluye imágenes DMG para Apple silicon e Intel, instaladores EXE y MSI y archivos ZIP portables para Windows en x64 y ARM64, un AppImage para Linux en x64 y paquetes DEB y RPM para Linux en x64 y ARM64. La guía de inicio del desarrollador también menciona un AppImage ARM64 que n
+- [app.aqbot.top](https://app.aqbot.top/es/)
+- Descarga desde la [página de versiones de GitHub](https://github.com/AQBot-Desktop/AQBot/releases/latest) o la [página de descargas](https://app.aqbot.top/es/download) del desarrollador. Según el desarrollador, los instaladores de macOS están firmados con un certificado Apple Developer ID y notariza
+- Necesitas al menos una fuente de modelos: una cuenta de proveedor con clave API, o un servidor local como Ollama al que, según el desarrollador, AQBot puede conectarse. Según el desarrollador, los datos de la aplicación están en ~/.aqbot y las imágenes, los adjuntos y las copias de seguridad en ~/Do
+- 127.0.0.1:8080 por defecto
+- Rotación de claves: según el desarrollador, puedes añadir varias claves API por proveedor; AQBot las rota por turnos y omite las claves desactivadas o con fallos.
+- El desarrollador nombra dos carpetas: ~/.aqbot contiene la base de datos, la clave de cifrado, el almacén vectorial y los archivos TLS, y ~/Documents/aqbot contiene imágenes, adjuntos y copias de seguridad. Según el desarrollador, las claves API se cifran con AES-256 mediante una clave maestra local
+- Uso de la red más allá de los proveedores de modelos que elijas, tal como lo describen el README y el sitio web: servicios de búsqueda web, servidores MCP que añadas, copias de seguridad en WebDAV o almacenamiento compatible con S3, comprobaciones de actualizaciones y la configuración de proveedores
+- La pasarela permite que otras herramientas usen los proveedores que configuraste, con sus propias claves. Según la guía de la pasarela del desarrollador, escucha por defecto en 127.0.0.1:8080 (HTTP), la dirección se puede cambiar en los ajustes y cualquiera que tenga una clave de la pasarela puede e
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: si los instaladores de macOS están firmados con un Apple Developer ID y notarizados, como indica el desarrollador; PromptQuorum no comprobó la firma.
+- Sin verificar: qué expone en tu red una dirección de escucha modificada de la pasarela y cómo se comportan los modos de permisos del agente.
+- GitHub lista la versión 0.0.163 el 9 de octubre de 2026, la 0.0.164 el 19 de octubre de 2026, la 0.0.165 el 26 de octubre de 2026 y las versiones 0.0.166 y 0.0.167 el 30 de noviembre de 2026, y el último commit de la rama principal es del 30 de noviembre de 2026.
+- ¿En qué sistemas funciona AQBot y está firmada la versión de macOS?
+- La versión v0.0.167 incluye imágenes DMG para macOS en Apple silicon e Intel, instaladores EXE y MSI y archivos ZIP portátiles para Windows 10 y 11 en x64 y ARM64, un AppImage para Linux en x64, y paquetes DEB y RPM para Linux en x64 y ARM64. Según el desarrollador, los instaladores de macOS están f
+- ¿Puedo usar mi suscripción a ChatGPT Plus o a Claude en AQBot?
+- Según la guía de inicio del desarrollador, se añade un proveedor con una clave API. Según el centro de ayuda de OpenAI, ChatGPT y la plataforma API tienen sistemas de facturación separados, y según el centro de ayuda de Anthropic, el uso de la API de Claude se factura aparte del plan de pago de Clau
+- ¿Puede AQBot alternar varias claves API de un mismo proveedor?
+- Según la guía de proveedores del desarrollador, sí: puedes añadir varias claves por proveedor, AQBot las rota por turnos y omite las claves desactivadas o con fallos. PromptQuorum no probó la rotación.
+- Sobre el papel cubre mucho para una aplicación que el desarrollador califica de gratuita: chat multimodelo, dos tipos de agentes, una base de conocimiento, gestión de Skills y una pasarela que habla los formatos de OpenAI, Claude y Gemini. Entre el 9 de octubre y el 30 de noviembre de 2026 salieron 
+- Las contrapartidas son reales: PromptQuorum no encontró en el sitio web política de privacidad, términos ni empresa con nombre; PromptQuorum no comprobó la firma y la notarización de macOS que indica el desarrollador, los números de versión son inferiores a 1.0 y PromptQuorum no ha probado nada. Emp
+- [Sitio web de AQBot](https://app.aqbot.top/es/) — resumen del producto, versión y capturas, leído el 23 de diciembre de 2026.
+- [Página de descargas](https://app.aqbot.top/es/download) — instaladores, sistemas compatibles y nota sobre la firma de macOS, leída el 23 de diciembre de 2026.
+- [Preguntas frecuentes](https://app.aqbot.top/es/faq) — carpetas de datos, proveedores, agentes y licencia, leídas el 23 de diciembre de 2026.
+- [Guía de inicio](https://app.aqbot.top/es/guide/getting-started) — instalación y primera configuración, fechada el 30 de noviembre de 2026 en el sitio, leída el 23 de diciembre de 2026.
+- [Guía de proveedores](https://app.aqbot.top/es/guide/providers) — proveedores compatibles y configuración de AWS Bedrock, fechada el 28 de octubre de 2026 en el sitio, leída el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/AQBot-Desktop/AQBot) — licencia según GitHub, fecha de creación y último commit, leídos el 23 de diciembre de 2026.
+- [README](https://github.com/AQBot-Desktop/AQBot/blob/main/README-ES.md) — funciones, plataformas y nota sobre macOS, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/AQBot-Desktop/AQBot/releases) — fechas de publicación y paquetes de la v0.0.167, leídos el 23 de diciembre de 2026.
+- [Guía de la pasarela](https://app.aqbot.top/es/guide/gateway) — dirección de escucha por defecto, claves de la pasarela y aviso de seguridad, fechada el 28 de octubre de 2026 en el sitio, leída el 23 de diciembre de 2026.
+- [Centro de ayuda de OpenAI: facturación de ChatGPT y de la plataforma API](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — facturación separada de ChatGPT y de la API, leído el 23 de diciembre de 2026.
+- [Centro de ayuda de Anthropic: por qué el uso de la API de Claude se factura aparte](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — uso de la API facturado aparte del plan de pago, página fechada el 30 de octubre de 2026, leído el
+- O AQBot 0.0.167 é um cliente de IA para desktop de código aberto para macOS, Windows e Linux que reúne chat com vários provedores, agentes, ferramentas MCP, uma base de conhecimento de documentos e um gateway de API local para ferramentas de programação. A licença é AGPL-3.0. Esta análise se baseia 
+- O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que o desenvolvedor informa.
+- AQBot: cliente de IA para desktop de código aberto com chat multiprovedor, agentes, MCP, base de conhecimento de documentos e gateway de API local. O que o desenvolvedor informa.
+- **AQBot é um cliente de IA para desktop de código aberto (AGPL-3.0): chat multiprovedor, agentes, ferramentas MCP, busca em documentos e gateway de API local.** Segundo o desenvolvedor (lido em 23 de dezembro de 2026), é gratuito em macOS, Windows e Linux. Não testado pela PromptQuorum.
+- A versão 0.0.167 foi lançada em 30 de novembro de 2026 e o último commit da branch principal é de 30 de novembro de 2026.
+- O que a PromptQuorum não conseguiu verificar
+- Segundo o desenvolvedor, os instaladores do macOS são assinados com um certificado Apple Developer ID e notarizados pela Apple; a PromptQuorum não verificou a assinatura.
+- O código é público em [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot). O repositório foi criado em março de 2026, a versão 0.0.167 apareceu em 30 de novembro de 2026 e o último commit da branch principal é de 30 de novembro de 2026, então o desenvolvimento está ativo e não s
+- A versão v0.0.167 traz imagens DMG para Apple silicon e Intel, instaladores EXE e MSI e arquivos ZIP portáteis para Windows em x64 e ARM64, um AppImage para Linux em x64 e pacotes DEB e RPM para Linux em x64 e ARM64. O guia de primeiros passos do desenvolvedor também cita um AppImage ARM64 que não c
+- Baixe pela [página de versões do GitHub](https://github.com/AQBot-Desktop/AQBot/releases/latest) ou pela [página de download](https://app.aqbot.top/download) do desenvolvedor. Segundo o desenvolvedor, os instaladores do macOS são assinados com um certificado Apple Developer ID e notarizados pela App
+- Você precisa de pelo menos uma fonte de modelos: uma conta de provedor com chave de API, ou um servidor local como o Ollama ao qual, segundo o desenvolvedor, o AQBot pode se conectar. Segundo o desenvolvedor, os dados do aplicativo ficam em ~/.aqbot e as imagens, os anexos e os backups em ~/Document
+- 127.0.0.1:8080 por padrão
+- Alternância de chaves: segundo o desenvolvedor, você pode adicionar várias chaves de API por provedor; o AQBot as alterna em sequência e pula chaves desativadas ou com falha.
+- O desenvolvedor cita duas pastas: ~/.aqbot guarda o banco de dados, a chave de criptografia, o armazenamento vetorial e os arquivos TLS, e ~/Documents/aqbot guarda imagens, anexos e backups. Segundo o desenvolvedor, as chaves de API são criptografadas com AES-256 usando uma chave mestra local. Em 23
+- Uso da rede além dos provedores de modelos que você escolher, como o README e o site descrevem: serviços de busca na web, servidores MCP que você adicionar, backups em WebDAV ou armazenamento compatível com S3, verificações de atualização e a configuração de provedores por links aqbot://, que pedem 
+- O gateway permite que outras ferramentas usem os provedores que você configurou, com chaves próprias. Segundo o guia do gateway do desenvolvedor, ele escuta por padrão em 127.0.0.1:8080 (HTTP), o endereço pode ser alterado nas configurações e qualquer pessoa com uma chave do gateway pode enviar soli
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: se os instaladores do macOS são assinados com um Apple Developer ID e notarizados, como informa o desenvolvedor; a PromptQuorum não conferiu a assinatura.
+- Não verificado: o que um endereço de escuta alterado do gateway expõe na sua rede e como se comportam os modos de permissão do agente.
+- O GitHub lista a versão 0.0.163 em 9 de outubro de 2026, a 0.0.164 em 19 de outubro de 2026, a 0.0.165 em 26 de outubro de 2026 e as versões 0.0.166 e 0.0.167 em 30 de novembro de 2026, e o último commit da branch principal é de 30 de novembro de 2026.
+- Em quais sistemas o AQBot funciona e a versão para macOS é assinada?
+- A versão v0.0.167 lista imagens DMG para macOS em Apple silicon e Intel, instaladores EXE e MSI e arquivos ZIP portáteis para Windows 10 e 11 em x64 e ARM64, um AppImage para Linux em x64, e pacotes DEB e RPM para Linux em x64 e ARM64. Segundo o desenvolvedor, os instaladores do macOS são assinados 
+- Posso usar minha assinatura do ChatGPT Plus ou do Claude no AQBot?
+- Segundo o guia de primeiros passos do desenvolvedor, um provedor é adicionado com uma chave de API. Segundo a Central de Ajuda da OpenAI, o ChatGPT e a plataforma de API têm sistemas de cobrança separados, e segundo a Central de Ajuda da Anthropic, o uso da API do Claude é cobrado separadamente do p
+- O AQBot consegue alternar várias chaves de API de um mesmo provedor?
+- Segundo o guia de provedores do desenvolvedor, sim: você pode adicionar várias chaves por provedor, o AQBot as alterna em sequência e pula chaves desativadas ou com falha. A PromptQuorum não testou essa alternância.
+- No papel, ele cobre muita coisa para um aplicativo que o desenvolvedor chama de gratuito: chat com vários modelos, dois tipos de agentes, uma base de conhecimento, gerenciamento de Skills e um gateway que fala os formatos da OpenAI, Claude e Gemini. Entre 9 de outubro e 30 de novembro de 2026 saíram
+- As contrapartidas são reais: a PromptQuorum não encontrou no site política de privacidade, termos nem empresa identificada; a PromptQuorum não verificou a assinatura e a notarização do macOS informadas pelo desenvolvedor, os números de versão estão abaixo de 1.0 e a PromptQuorum não testou nada. Com
+- [Site do AQBot](https://app.aqbot.top) — visão geral do produto, versão e capturas de tela, lido em 23 de dezembro de 2026.
+- [Página de download](https://app.aqbot.top/download) — instaladores, sistemas compatíveis e nota sobre a assinatura do macOS, lida em 23 de dezembro de 2026.
+- [FAQ](https://app.aqbot.top/faq) — pastas de dados, provedores, agentes e licença, lido em 23 de dezembro de 2026.
+- [Guia de primeiros passos](https://app.aqbot.top/guide/getting-started) — instalação e primeira configuração, datado de 30 de novembro de 2026 no site, lido em 23 de dezembro de 2026.
+- [Guia de provedores](https://app.aqbot.top/guide/providers) — provedores compatíveis e configuração do AWS Bedrock, datado de 28 de outubro de 2026 no site, lido em 23 de dezembro de 2026.
+- [Repositório no GitHub](https://github.com/AQBot-Desktop/AQBot) — licença segundo o GitHub, data de criação e último commit, lidos em 23 de dezembro de 2026.
+- [README](https://github.com/AQBot-Desktop/AQBot#readme) — recursos, plataformas e nota sobre o macOS, lido em 23 de dezembro de 2026.
+- [Versões no GitHub](https://github.com/AQBot-Desktop/AQBot/releases) — datas de lançamento e pacotes da v0.0.167, lidos em 23 de dezembro de 2026.
+- [Guia do gateway](https://app.aqbot.top/guide/gateway) — endereço de escuta padrão, chaves do gateway e aviso de segurança, datado de 28 de outubro de 2026 no site, lido em 23 de dezembro de 2026.
+- [Central de Ajuda da OpenAI: cobrança do ChatGPT e da plataforma de API](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — cobrança separada do ChatGPT e da API, lida em 23 de dezembro de 2026.
+- [Central de Ajuda da Anthropic: por que o uso da API do Claude é cobrado separadamente](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — uso da API cobrado separadamente do plano pago, página datada de 30 de outubro de 2026, lida em
+- AQBot 0.0.167は、複数プロバイダーとのチャット、エージェント、MCPツール、ドキュメント用ナレッジベース、コーディングツール向けのローカルAPIゲートウェイをまとめた、macOS・Windows・Linux対応のオープンソースのデスクトップAIクライアントです。ライセンスはAGPL-3.0です。このレビューは公式サイトとGitHubリポジトリ（READMEとリリース）に基づいており、2026年12月23日に読み取った内容です。PromptQuorumはこのアプリを実際には試していません。
+- AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。開発元の説明と、確認できなかったことをまとめました。
+- AQBot：複数プロバイダーのチャット、エージェント、MCP、ドキュメント用ナレッジベース、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアント。開発元の説明を整理しました。
+- **AQBotは、多数のプロバイダーとのチャット、エージェント、MCPツール、ドキュメント検索、ローカルAPIゲートウェイを1つのアプリにまとめた、オープンソース（AGPL-3.0）のデスクトップAIクライアントです。**開発元の説明（2026年12月23日に読み取った内容）によると、macOS、Windows、Linuxで無料で使えます。PromptQuorumはこのアプリを試していません。
+- バージョン0.0.167は2026年11月30日にリリースされ、メインブランチの最新コミットは2026年11月30日です。
+- 開発元によると、macOS版のインストーラーはApple Developer IDの証明書で署名され、Appleの公証を受けています。PromptQuorumは署名を確認していません。
+- コードは[github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot)で公開されています。リポジトリは2026年3月に作成され、バージョン0.0.167は2026年11月30日に登場し、メインブランチの最新コミットは2026年11月30日です。開発は活発で、更新停止の警告は該当しません。バージョン番号はまだ1.0未満です。[公式サイト](https://app.aqbot.top/ja/)には会社名、住所、国の記載がなく、PromptQuorumは組織名以外に運営者を特定できませんでした。
+- v0.0.167のリリースには、Apple siliconとIntel向けのDMGイメージ、Windows（x64とARM64）向けのセットアップEXEとMSIインストーラーおよびポータブルZIP、Linux（x64）向けのAppImage、Linux（x64とARM64）向けのDEBとRPMパッケージが並んでいます。また、開発元の「はじめに」ガイドにはARM64のAppImageも載っていますが、v0.0.167のリリースのファイル一覧にはありません。
+- [app.aqbot.top](https://app.aqbot.top/ja/)
+- ダウンロードは、[GitHubのリリースページ](https://github.com/AQBot-Desktop/AQBot/releases/latest)または開発元の[ダウンロードページ](https://app.aqbot.top/ja/download)から行います。開発元によると、macOS版のインストーラーはApple Developer IDの証明書で署名され、Appleの公証を受けているため、Gatekeeperの設定を変更せずに開けます。古いバージョンから更新した場合は、テキスト選択ツールバーを使い続けるために、システム設定→プライバシーとセキュリティ→アクセシビリティで
+- モデルの入手先が少なくとも1つ必要です。APIキー付きのプロバイダーアカウント、または開発元がAQBotから接続できるとしているOllamaなどのローカルサーバーです。開発元によると、アプリのデータは~/.aqbotに、画像、添付ファイル、バックアップは~/Documents/aqbotにあります。開発元のゲートウェイガイドによると、ローカルゲートウェイは既定で127.0.0.1:8080（HTTP）で待ち受け、アドレスは設定で変更できます。PromptQuorumはメモリ使用量も速度も測定していません。
+- キーのローテーション：開発元によると、プロバイダーごとに複数のAPIキーを追加でき、AQBotは順番に切り替えて、無効なキーや失敗したキーを飛ばします。
+- 開発元は2つのフォルダを挙げています。~/.aqbotにはデータベース、暗号化キー、ベクトルストア、TLSファイルがあり、~/Documents/aqbotには画像、添付ファイル、バックアップがあります。開発元によると、APIキーはローカルのマスターキーを使ってAES-256で暗号化されます。2026年12月23日に読み取った[開発元のサイト](https://app.aqbot.top/ja/)では、/privacy、/terms、/about、/imprint、/contactのパスは「404 Not Found」を返しました。
+- 選んだモデルプロバイダー以外のネットワーク利用は、READMEとサイトによると次のとおりです。Web検索サービス、追加したMCPサーバー、WebDAVやS3互換ストレージへのバックアップ、更新の確認、インポート前に確認を求めるaqbot://リンクによるプロバイダー設定。アプリが利用統計やエラーレポートを送るかどうかは、PromptQuorumが見た範囲のどこにも書かれていません。開発元のプロバイダーガイドによると、aqbot://のインポートリンクにはAPIキーが含まれることがあり、URLに含まれたキーはブラウザーの履歴やログに残る可能性があると開発元は警告しています。
+- ゲートウェイは、設定したプロバイダーを専用のキーで他のツールに使わせます。開発元のゲートウェイガイドによると、既定では127.0.0.1:8080（HTTP）で待ち受け、アドレスは設定で変更でき、ゲートウェイのキーを持つ人は稼働中のゲートウェイにリクエストを送れます。キーは一度しか表示されません。PromptQuorumは、待ち受けアドレスを変更した場合にネットワーク上で何が公開されるかを確認していません。ソースコードはGitHubで公開されているため、データの流れを監査できます。
+- 未確認：開発元が述べるとおり、macOS版のインストーラーがApple Developer IDで署名され公証を受けているかどうか。PromptQuorumは署名を確認していません。
+- 未確認：ゲートウェイの待ち受けアドレスを変更した場合にネットワーク上で何が公開されるか、およびエージェントの権限モードの動作。
+- GitHubには、2026年10月9日にバージョン0.0.163、10月19日に0.0.164、10月26日に0.0.165、11月30日に0.0.166と0.0.167が載っており、メインブランチの最新コミットは2026年11月30日です。
+- AQBotはどのシステムで動きますか？ macOS版は署名されていますか？
+- v0.0.167のリリースには、Apple siliconとIntel向けのmacOS用DMG、x64とARM64のWindows 10/11向けのセットアップEXEとMSIインストーラーおよびポータブルZIP、x64のLinux向けAppImage、x64とARM64のLinux向けDEBとRPMパッケージが載っています。開発元によると、macOS版のインストーラーはApple Developer IDの証明書で署名され、Appleの公証を受けているため、Gatekeeperの設定を変更せずに開けます。古いバージョンから更新した場合は、システム設定→プライバシーとセキュリティ→アクセシビリテ
+- ChatGPT PlusやClaudeのサブスクリプションをAQBotで使えますか？
+- 開発元の「はじめに」ガイドによると、プロバイダーはAPIキーで追加します。OpenAIのヘルプセンターによると、ChatGPTとAPIプラットフォームの課金は別のシステムで、Anthropicのヘルプセンターによると、Claude APIの利用は有料のClaudeプランとは別に課金されます。これらのページによれば、チャットのサブスクリプションだけではAPIの利用料はまかなえません。PromptQuorumはAQBotでは試していません。
+- AQBotは1つのプロバイダーの複数のAPIキーを切り替えて使えますか？
+- 開発元のプロバイダーガイドによると、使えます。プロバイダーごとに複数のキーを追加でき、AQBotは順番に切り替え、無効なキーや失敗したキーは飛ばします。PromptQuorumはこの切り替えを試していません。
+- 開発元が無料としているアプリにしては、紙の上では多くをカバーしています。マルチモデルのチャット、2種類のエージェント、ナレッジベース、Skills管理、OpenAI、Claude、Gemini形式に対応したゲートウェイです。2026年10月9日から11月30日までに5回のリリースがあり、コードは公開されています。
+- トレードオフも現実的です。PromptQuorumはサイトでプライバシーポリシー、利用規約、会社名を見つけられず、開発元が述べるmacOSの署名と公証をPromptQuorumは確認しておらず、バージョン番号は1.0未満で、PromptQuorumは何も試していません。使い捨てのAPIキーとテスト用フォルダで始め、頼る前にアプリがネットワーク上で何をするか確認してください。
+- [AQBot公式サイト](https://app.aqbot.top/ja/) — 製品概要、バージョン、スクリーンショット。2026年12月23日に読み取った。
+- [ダウンロードページ](https://app.aqbot.top/ja/download) — インストーラー、対応OS、macOSの署名に関する注記。2026年12月23日に読み取った。
+- [FAQ](https://app.aqbot.top/ja/faq) — データフォルダ、プロバイダー、エージェント、ライセンス。2026年12月23日に読み取った。
+- [はじめにガイド](https://app.aqbot.top/ja/guide/getting-started) — インストールと初期設定。サイト上の日付は2026年11月30日。2026年12月23日に読み取った。
+- [プロバイダーガイド](https://app.aqbot.top/ja/guide/providers) — 対応プロバイダーとAWS Bedrockの設定。サイト上の日付は2026年10月28日。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/AQBot-Desktop/AQBot) — GitHubが示すライセンス、作成日、最新コミット。2026年12月23日に読み取った。
+- [README](https://github.com/AQBot-Desktop/AQBot/blob/main/README-JA.md) — 機能、対応プラットフォーム、macOSに関する注記。2026年12月23日に読み取った。
+- [GitHubのリリース](https://github.com/AQBot-Desktop/AQBot/releases) — v0.0.167のリリース日とパッケージ。2026年12月23日に読み取った。
+- [ゲートウェイガイド](https://app.aqbot.top/ja/guide/gateway) — 既定の待ち受けアドレス、ゲートウェイキー、セキュリティ上の注意。サイト上の日付は2026年10月28日。2026年12月23日に読み取った。
+- [OpenAIヘルプセンター：ChatGPTとAPIプラットフォームの課金](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — ChatGPTとAPIの課金は別。2026年12月23日に読み取った。
+- [Anthropicヘルプセンター：Claude API利用が別課金になる理由](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — API利用は有料プランとは別に課金。ページの日付は2026年10月30日。2026年12月23日に読み取った。
+- AQBot 0.0.167 是一款开源桌面 AI 客户端，支持 macOS、Windows 和 Linux，把多服务商对话、智能体、MCP 工具、文档知识库和面向编程工具的本地 API 网关整合在一起。许可证为 AGPL-3.0。本点评基于官方网站以及 GitHub 仓库（含 README 和发布版本），读取于 2026年12月23日。PromptQuorum 没有亲自测试过该应用。
+- AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。开发者的说明与未核实的内容一览。
+- AQBot：开源桌面 AI 客户端，提供多服务商对话、智能体、MCP、文档知识库和本地 API 网关。开发者的说明一览。
+- **AQBot 是一款开源（AGPL-3.0）桌面 AI 客户端，把与众多服务商的对话、智能体、MCP 工具、文档搜索和本地 API 网关放进同一个应用。**据开发者称（读取于 2026年12月23日），它支持 macOS、Windows 和 Linux，且免费使用。PromptQuorum 没有测试过该应用。
+- 0.0.167 版发布于 2026年11月30日，主分支最近一次提交在 2026年11月30日。
+- 据开发者称，macOS 安装包使用 Apple Developer ID 证书签名并经 Apple 公证；PromptQuorum 没有核查该签名。
+- 代码公开在 [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot)。仓库创建于 2026年3月，0.0.167 版出现在 2026年11月30日，主分支最近一次提交在 2026年11月30日，因此开发活跃，不适用项目停更警告。版本号仍低于 1.0。[官网](https://app.aqbot.top/zh/)没有写明公司、地址或国家，所以除组织名称外，PromptQuorum 无法确认是谁在运营该项目。
+- v0.0.167 版列出了面向 Apple silicon 和 Intel 的 DMG 镜像，面向 Windows（x64 和 ARM64）的安装版 EXE、MSI 安装程序和便携 ZIP，面向 Linux（x64）的 AppImage，以及面向 Linux（x64 和 ARM64）的 DEB 和 RPM 包。开发者的入门指南还列出了 ARM64 版 AppImage，但 v0.0.167 的发布文件中没有它。
+- [app.aqbot.top](https://app.aqbot.top/zh/)
+- 请从 [GitHub 发布页](https://github.com/AQBot-Desktop/AQBot/releases/latest)或开发者的[下载页](https://app.aqbot.top/zh/download)下载。据开发者称，macOS 安装包使用 Apple Developer ID 证书签名并经 Apple 公证，因此无需更改 Gatekeeper 设置即可打开 AQBot；从旧版本升级后，开发者说明需在“系统设置 → 隐私与安全性 → 辅助功能”中重新启用 AQBot，才能继续使用划词工具栏。PromptQuorum 没有运行这些安装程序，签名、公证以及 Wind
+- 你至少需要一个模型来源：带 API 密钥的服务商账号，或开发者称 AQBot 可连接的 Ollama 等本地服务器。据开发者称，应用数据位于 ~/.aqbot，图片、附件和备份位于 ~/Documents/aqbot。据开发者的网关指南，本地网关默认监听 127.0.0.1:8080（HTTP），地址可在设置中更改。PromptQuorum 没有测量内存占用或速度。
+- 密钥轮换：据开发者称，每个服务商可添加多个 API 密钥；AQBot 会轮流使用，并跳过已停用或失败的密钥。
+- 开发者点名了两个文件夹：~/.aqbot 存放数据库、加密密钥、向量库和 TLS 文件，~/Documents/aqbot 存放图片、附件和备份。据开发者称，API 密钥使用本地主密钥以 AES-256 加密。读取于 2026年12月23日，[开发者网站](https://app.aqbot.top/zh/)上的 /privacy、/terms、/about、/imprint 和 /contact 路径均返回“404 Not Found”。
+- 除你所选的模型服务商之外，README 和网站描述的网络用途包括：网页搜索服务、你添加的 MCP 服务器、备份到 WebDAV 或兼容 S3 的存储、检查更新，以及通过 aqbot:// 链接设置服务商（导入前会请求确认）。应用是否发送使用统计或错误报告，PromptQuorum 查阅的资料中没有说明。据开发者的服务商指南，aqbot:// 导入链接可能包含 API 密钥，开发者提醒，URL 中的密钥可能出现在浏览器历史或日志中。
+- 网关让其他工具通过其专用密钥使用你配置的服务商。据开发者的网关指南，网关默认监听 127.0.0.1:8080（HTTP），地址可在设置中更改，任何持有网关密钥的人都可以在网关运行期间向它发送请求；密钥只显示一次。PromptQuorum 没有核查更改监听地址后会在你的网络上暴露什么。源代码公开在 GitHub 上，因此数据流向可以审计。
+- 未核实：macOS 安装包是否如开发者所称使用 Apple Developer ID 签名并经公证；PromptQuorum 没有核查该签名。
+- 未核实：更改网关监听地址后会在网络上暴露什么，以及智能体权限模式的实际表现。
+- GitHub 列出的版本有：2026年10月9日的 0.0.163、10月19日的 0.0.164、10月26日的 0.0.165，以及 11月30日的 0.0.166 和 0.0.167，主分支最近一次提交在 2026年11月30日。
+- AQBot 可以在哪些系统上运行？macOS 版是否已签名？
+- v0.0.167 版本列出了面向 Apple silicon 和 Intel 的 macOS DMG 镜像，面向 x64 和 ARM64 版 Windows 10 与 11 的安装 EXE、MSI 安装包和便携 ZIP 文件，面向 x64 Linux 的 AppImage，以及面向 x64 和 ARM64 Linux 的 DEB 和 RPM 包。据开发者称，macOS 安装包使用 Apple Developer ID 证书签名并经 Apple 公证，因此无需更改 Gatekeeper 设置即可打开；从旧版本升级后，需要在“系统设置 → 隐私与安全性 → 辅助功能”中重新启用 AQBot。Pro
+- 可以在 AQBot 中使用 ChatGPT Plus 或 Claude 订阅吗？
+- 据开发者的入门指南，添加服务商需要 API 密钥。据 OpenAI 帮助中心，ChatGPT 与 API 平台使用各自独立的计费系统；据 Anthropic 帮助中心，Claude API 的用量与付费 Claude 套餐分开计费。按这些页面的说法，聊天订阅本身并不涵盖 API 用量；PromptQuorum 没有在 AQBot 中测试过。
+- AQBot 能为同一服务商轮换多个 API 密钥吗？
+- 据开发者的服务商指南，可以：每个服务商可添加多个密钥，AQBot 会轮流使用，并跳过已停用或失败的密钥。PromptQuorum 没有测试过轮换。
+- 就一款开发者称免费的应用而言，它在纸面上覆盖很广：多模型对话、两种智能体、知识库、Skills 管理，以及支持 OpenAI、Claude 和 Gemini 格式的网关。2026年10月9日至11月30日期间发布了五个版本，代码公开。
+- 取舍同样真实：PromptQuorum 在官网上没有找到隐私政策、使用条款或具名公司，开发者所称的 macOS 签名与公证未经核查，版本号低于 1.0，PromptQuorum 也没有测试过任何内容。建议先用一次性的 API 密钥和测试文件夹，并在依赖它之前检查应用在你的网络上做了什么。
+- [AQBot 官网](https://app.aqbot.top/zh/) — 产品概览、版本和截图，读取于 2026年12月23日。
+- [下载页](https://app.aqbot.top/zh/download) — 安装程序、支持的系统和 macOS 签名说明，读取于 2026年12月23日。
+- [常见问题](https://app.aqbot.top/zh/faq) — 数据文件夹、服务商、智能体和许可证，读取于 2026年12月23日。
+- [入门指南](https://app.aqbot.top/zh/guide/getting-started) — 安装和首次设置，网站标注日期为 2026年11月30日，读取于 2026年12月23日。
+- [服务商指南](https://app.aqbot.top/zh/guide/providers) — 支持的服务商和 AWS Bedrock 设置，网站标注日期为 2026年10月28日，读取于 2026年12月23日。
+- [GitHub 仓库](https://github.com/AQBot-Desktop/AQBot) — GitHub 显示的许可证、创建日期和最近一次提交，读取于 2026年12月23日。
+- [README](https://github.com/AQBot-Desktop/AQBot#readme) — 功能、平台和 macOS 说明，读取于 2026年12月23日。
+- [GitHub 发布页](https://github.com/AQBot-Desktop/AQBot/releases) — v0.0.167 的发布日期和安装包，读取于 2026年12月23日。
+- [网关指南](https://app.aqbot.top/zh/guide/gateway) — 默认监听地址、网关密钥和安全提示，网站标注日期为 2026年10月28日，读取于 2026年12月23日。
+- [OpenAI 帮助中心：ChatGPT 与 API 平台的计费](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — ChatGPT 与 API 分开计费，读取于 2026年12月23日。
+- [Anthropic 帮助中心：Claude API 用量为何单独计费](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — API 用量与付费套餐分开计费，页面日期为 2026年10月30日，读取于 2026年12月23日。
+- AQBot 0.0.167는 여러 제공업체와의 채팅, 에이전트, MCP 도구, 문서 지식 베이스, 코딩 도구용 로컬 API 게이트웨이를 하나로 묶은 macOS, Windows, Linux용 오픈소스 데스크톱 AI 클라이언트입니다. 라이선스는 AGPL-3.0입니다. 이 리뷰는 공식 웹사이트와 GitHub 저장소(README와 릴리스)를 바탕으로 하며, 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 개발사의 설명과 확인하지 못한 내용을 정리했습니다.
+- AQBot: 여러 제공업체 채팅, 에이전트, MCP, 문서 지식 베이스, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트. 개발사의 설명을 정리했습니다.
+- **AQBot은 여러 제공업체와의 채팅, 에이전트, MCP 도구, 문서 검색, 로컬 API 게이트웨이를 하나의 앱에 담은 오픈소스(AGPL-3.0) 데스크톱 AI 클라이언트입니다.** 2026년 12월 23일에 읽은 개발사 설명에 따르면 macOS, Windows, Linux에서 무료입니다. PromptQuorum은 앱을 테스트하지 않았습니다.
+- 0.0.167 버전은 2026년 11월 30일에 출시되었고, 메인 브랜치의 마지막 커밋은 2026년 11월 30일입니다.
+- 개발사에 따르면 macOS 설치 파일은 Apple Developer ID 인증서로 서명되고 Apple의 공증을 받았습니다. PromptQuorum은 서명을 확인하지 않았습니다.
+- 코드는 [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot)에 공개되어 있습니다. 저장소는 2026년 3월에 만들어졌고, 0.0.167 버전은 2026년 11월 30일에 나왔으며, 메인 브랜치의 마지막 커밋은 2026년 11월 30일입니다. 개발은 활발하며 방치된 프로젝트 경고는 해당되지 않습니다. 버전 번호는 아직 1.0 미만입니다. [웹사이트](https://app.aqbot.top/ko/)에는 회사, 주소, 국가가 나와 있지 않아 PromptQuoru
+- v0.0.167 릴리스에는 Apple silicon과 Intel용 DMG 이미지, Windows(x64와 ARM64)용 설치 EXE와 MSI 설치 프로그램 및 포터블 ZIP, Linux(x64)용 AppImage, Linux(x64와 ARM64)용 DEB와 RPM 패키지가 올라와 있습니다. 개발사의 시작 가이드에는 ARM64용 AppImage도 나와 있지만 v0.0.167 릴리스 파일 목록에는 없습니다.
+- [app.aqbot.top](https://app.aqbot.top/ko/)
+- [GitHub 릴리스 페이지](https://github.com/AQBot-Desktop/AQBot/releases/latest) 또는 개발사의 [다운로드 페이지](https://app.aqbot.top/ko/download)에서 내려받으세요. 개발사에 따르면 macOS 설치 파일은 Apple Developer ID 인증서로 서명되고 Apple의 공증을 받아, Gatekeeper 설정을 바꾸지 않고도 AQBot이 열립니다. 이전 버전에서 업데이트한 경우 텍스트 선택 도구 모음을 계속 쓰려면 시스템 설정 → 개인정보 보호 및 보안 →
+- 모델 출처가 최소 하나 필요합니다. API 키가 있는 제공업체 계정, 또는 개발사가 AQBot이 연결할 수 있다고 밝힌 Ollama 같은 로컬 서버입니다. 개발사에 따르면 앱 데이터는 ~/.aqbot에, 이미지, 첨부 파일, 백업은 ~/Documents/aqbot에 있습니다. 개발사의 게이트웨이 가이드에 따르면 로컬 게이트웨이는 기본적으로 127.0.0.1:8080(HTTP)에서 대기하며, 주소는 설정에서 바꿀 수 있습니다. PromptQuorum은 메모리 사용량과 속도를 측정하지 않았습니다.
+- 키 순환: 개발사에 따르면 제공업체마다 API 키를 여러 개 추가할 수 있으며, AQBot이 차례로 돌려 쓰고 비활성화되었거나 실패하는 키는 건너뜁니다.
+- 개발사는 두 폴더를 언급합니다. ~/.aqbot에는 데이터베이스, 암호화 키, 벡터 저장소, TLS 파일이 있고, ~/Documents/aqbot에는 이미지, 첨부 파일, 백업이 있습니다. 개발사에 따르면 API 키는 로컬 마스터 키를 사용해 AES-256으로 암호화됩니다. 2026년 12월 23일에 읽은 [개발사 웹사이트](https://app.aqbot.top/ko/)의 /privacy, /terms, /about, /imprint, /contact 경로는 \'404 Not Found\'를 반환했습니다.
+- 선택한 모델 제공업체 외의 네트워크 사용은 README와 웹사이트에 따르면 다음과 같습니다. 웹 검색 서비스, 추가한 MCP 서버, WebDAV 또는 S3 호환 스토리지로의 백업, 업데이트 확인, 가져오기 전에 확인을 요청하는 aqbot:// 링크를 통한 제공업체 설정입니다. 앱이 사용 통계나 오류 보고서를 보내는지는 PromptQuorum이 확인한 자료 어디에도 나와 있지 않습니다. 개발사의 제공업체 가이드에 따르면 aqbot:// 가져오기 링크에는 API 키가 들어 있을 수 있으며, URL에 담긴 키는 브라우저 기록이나 로그에 
+- 게이트웨이는 다른 도구가 설정한 제공업체를 전용 키로 사용하게 해 줍니다. 개발사의 게이트웨이 가이드에 따르면 기본적으로 127.0.0.1:8080(HTTP)에서 대기하고, 주소는 설정에서 바꿀 수 있으며, 게이트웨이 키를 가진 사람은 게이트웨이가 실행되는 동안 요청을 보낼 수 있습니다. 키는 한 번만 표시됩니다. PromptQuorum은 대기 주소를 바꿨을 때 네트워크에 무엇이 노출되는지 확인하지 않았습니다. 소스 코드는 GitHub에 공개되어 있으므로 데이터 흐름을 감사할 수 있습니다.
+- 확인되지 않음: 개발사가 밝힌 대로 macOS 설치 파일이 Apple Developer ID로 서명되고 공증을 받았는지. PromptQuorum은 서명을 확인하지 않았습니다.
+- 확인되지 않음: 게이트웨이 대기 주소를 바꿨을 때 네트워크에 무엇이 노출되는지, 에이전트 권한 모드가 어떻게 동작하는지.
+- GitHub에는 2026년 10월 9일에 0.0.163, 10월 19일에 0.0.164, 10월 26일에 0.0.165, 11월 30일에 0.0.166과 0.0.167 버전이 올라와 있으며, 메인 브랜치의 마지막 커밋은 2026년 11월 30일입니다.
+- AQBot은 어떤 시스템에서 실행되며, macOS 버전은 서명되어 있습니까?
+- v0.0.167 릴리스에는 Apple silicon과 Intel용 macOS DMG 이미지, x64와 ARM64 Windows 10·11용 설치 EXE와 MSI 설치 파일 및 포터블 ZIP 파일, x64 Linux용 AppImage, x64와 ARM64 Linux용 DEB 및 RPM 패키지가 올라와 있습니다. 개발사에 따르면 macOS 설치 파일은 Apple Developer ID 인증서로 서명되고 Apple의 공증을 받아 Gatekeeper 설정을 바꾸지 않고도 열립니다. 이전 버전에서 업데이트한 경우에는 시스템 설정 → 개인정보
+- ChatGPT Plus나 Claude 구독을 AQBot에서 쓸 수 있습니까?
+- 개발사의 시작 가이드에 따르면 제공업체는 API 키로 추가합니다. OpenAI 도움말 센터에 따르면 ChatGPT와 API 플랫폼은 결제 시스템이 별도이고, Anthropic 도움말 센터에 따르면 Claude API 사용량은 유료 Claude 요금제와 별도로 청구됩니다. 이 페이지들에 따르면 채팅 구독만으로는 API 사용량이 해결되지 않습니다. PromptQuorum은 AQBot에서 이를 테스트하지 않았습니다.
+- AQBot은 한 제공업체의 API 키 여러 개를 번갈아 쓸 수 있습니까?
+- 개발사의 제공업체 가이드에 따르면 가능합니다. 제공업체마다 키를 여러 개 추가할 수 있고, AQBot이 차례로 돌려 쓰며 비활성화되었거나 실패하는 키는 건너뜁니다. PromptQuorum은 이 순환을 테스트하지 않았습니다.
+- 개발사가 무료라고 밝힌 앱치고는 문서상으로 많은 것을 다룹니다. 멀티 모델 채팅, 두 종류의 에이전트, 지식 베이스, Skills 관리, OpenAI, Claude, Gemini 형식을 지원하는 게이트웨이입니다. 2026년 10월 9일부터 11월 30일까지 다섯 번의 릴리스가 있었고, 코드는 공개되어 있습니다.
+- 단점도 분명합니다. PromptQuorum은 웹사이트에서 개인정보 처리방침, 이용 약관, 회사 이름을 찾지 못했고, PromptQuorum은 개발사가 밝힌 macOS 서명과 공증을 확인하지 못했고, 버전 번호는 1.0 미만이고, PromptQuorum은 아무것도 테스트하지 않았습니다. 일회용 API 키와 테스트용 폴더로 시작하고, 의존하기 전에 앱이 네트워크에서 무엇을 하는지 확인하세요.
+- [AQBot 웹사이트](https://app.aqbot.top/ko/) — 제품 개요, 버전, 스크린샷. 2026년 12월 23일에 읽은 내용.
+- [다운로드 페이지](https://app.aqbot.top/ko/download) — 설치 프로그램, 지원 운영 체제, macOS 서명 안내. 2026년 12월 23일에 읽은 내용.
+- [FAQ](https://app.aqbot.top/ko/faq) — 데이터 폴더, 제공업체, 에이전트, 라이선스. 2026년 12월 23일에 읽은 내용.
+- [시작 가이드](https://app.aqbot.top/ko/guide/getting-started) — 설치와 초기 설정. 사이트 표기 날짜 2026년 11월 30일. 2026년 12월 23일에 읽은 내용.
+- [제공업체 가이드](https://app.aqbot.top/ko/guide/providers) — 지원 제공업체와 AWS Bedrock 설정. 사이트 표기 날짜 2026년 10월 28일. 2026년 12월 23일에 읽은 내용.
+- [GitHub 저장소](https://github.com/AQBot-Desktop/AQBot) — GitHub가 표시하는 라이선스, 생성일, 마지막 커밋. 2026년 12월 23일에 읽은 내용.
+- [README](https://github.com/AQBot-Desktop/AQBot/blob/main/README-KO.md) — 기능, 플랫폼, macOS 안내. 2026년 12월 23일에 읽은 내용.
+- [GitHub 릴리스](https://github.com/AQBot-Desktop/AQBot/releases) — v0.0.167 릴리스 날짜와 패키지. 2026년 12월 23일에 읽은 내용.
+- [게이트웨이 가이드](https://app.aqbot.top/ko/guide/gateway) — 기본 대기 주소, 게이트웨이 키, 보안 안내. 사이트 표기 날짜 2026년 10월 28일. 2026년 12월 23일에 읽은 내용.
+- [OpenAI 도움말 센터: ChatGPT와 API 플랫폼 결제](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — ChatGPT와 API는 결제가 별도. 2026년 12월 23일에 읽은 내용.
+- [Anthropic 도움말 센터: Claude API 사용량이 따로 청구되는 이유](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — API 사용량은 유료 요금제와 별도 청구. 페이지 날짜 2026년 10월 30일. 2026년 12월 23일에 읽은 내용.
+- AQBot 0.0.167 عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب على macOS وWindows وLinux، يجمع الدردشة مع عدة مزوّدين والوكلاء وأدوات MCP وقاعدة معرفة للمستندات وبوابة API محلية لأدوات البرمجة. الترخيص هو AGPL-3.0. تستند هذه المراجعة إلى الموقع الرسمي ومستودع GitHub مع ملف README والإصدارات، وقد قُرئت في 
+- AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما يقوله المطوّر وما لم يتأكد.
+- AQBot: عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع دردشة متعددة المزوّدين ووكلاء وMCP وقاعدة معرفة للمستندات وبوابة API محلية. ما يقوله المطوّر.
+- **AQBot عميل ذكاء اصطناعي مفتوح المصدر (AGPL-3.0) لسطح المكتب يجمع الدردشة مع عدة مزوّدين والوكلاء وأدوات MCP والبحث في المستندات وبوابة API محلية.** بحسب المطوّر (قُرئ في 23 ديسمبر 2026) هو مجاني على macOS وWindows وLinux. لم تجرّبه PromptQuorum.
+- صدر الإصدار 0.0.167 في 30 نوفمبر 2026، وكان آخر إيداع (commit) على الفرع الرئيسي في 30 نوفمبر 2026.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- بحسب المطوّر، مثبّتات macOS موقّعة بشهادة Apple Developer ID وموثَّقة (notarized) من Apple؛ ولم تتحقق PromptQuorum من التوقيع.
+- الشيفرة علنية على [github.com/AQBot-Desktop/AQBot](https://github.com/AQBot-Desktop/AQBot). أُنشئ المستودع في مارس 2026، وظهر الإصدار 0.0.167 في 30 نوفمبر 2026، وكان آخر إيداع على الفرع الرئيسي في 30 نوفمبر 2026، لذا فالتطوير نشط ولا ينطبق تحذير المشروع المتوقف. أرقام الإصدارات ما زالت أقل من 1.0. ل
+- يسرد الإصدار v0.0.167 صور DMG لـ Apple silicon وIntel، ومثبّتات EXE وMSI وملفات ZIP محمولة لـ Windows على x64 وARM64، وملف AppImage لـ Linux على x64، وحزم DEB وRPM لـ Linux على x64 وARM64. ويذكر دليل البدء لدى المطوّر أيضًا ملف AppImage لمعمارية ARM64، وهو غير موجود بين ملفات الإصدار v0.0.167.
+- [app.aqbot.top](https://app.aqbot.top/ar/)
+- نزّل من [صفحة إصدارات GitHub](https://github.com/AQBot-Desktop/AQBot/releases/latest) أو من [صفحة التنزيل](https://app.aqbot.top/ar/download) لدى المطوّر. بحسب المطوّر، مثبّتات macOS موقّعة بشهادة Apple Developer ID وموثَّقة من Apple، لذلك يُفتح AQBot دون تغيير إعدادات Gatekeeper؛ وبعد الترقية من إص
+- تحتاج إلى مصدر نماذج واحد على الأقل: حساب لدى مزوّد مع مفتاح API، أو خادم محلي مثل Ollama يقول المطوّر إن AQBot يستطيع الاتصال به. بحسب المطوّر، توجد بيانات التطبيق في ~/.aqbot، والصور والمرفقات والنسخ الاحتياطية في ~/Documents/aqbot. وبحسب دليل البوابة لدى المطوّر، تستمع البوابة المحلية افتراضيًا ع
+- تدوير المفاتيح: بحسب المطوّر، يمكن إضافة عدة مفاتيح API لكل مزوّد؛ ويدوّرها AQBot بالتناوب ويتخطى المفاتيح المعطّلة أو الفاشلة.
+- يذكر المطوّر مجلدين: يحتوي ~/.aqbot على قاعدة البيانات ومفتاح التشفير ومخزن المتجهات وملفات TLS، ويحتوي ~/Documents/aqbot على الصور والمرفقات والنسخ الاحتياطية. وبحسب المطوّر، تُشفَّر مفاتيح API بخوارزمية AES-256 باستخدام مفتاح رئيسي محلي. في 23 ديسمبر 2026، أعادت المسارات /privacy و/terms و/about و
+- استخدام الشبكة إلى جانب مزوّدي النماذج الذين تختارهم، كما يصفه ملف README والموقع: خدمات البحث على الويب، وخوادم MCP التي تضيفها، والنسخ الاحتياطي إلى WebDAV أو تخزين متوافق مع S3، وفحص التحديثات، وإعداد المزوّدين عبر روابط aqbot:// التي تطلب تأكيدًا قبل الاستيراد. ولا يوضح أي مصدر وجدته PromptQuoru
+- تتيح البوابة لأدوات أخرى استخدام المزوّدين الذين أعددتهم بمفاتيحها الخاصة. وبحسب دليل البوابة لدى المطوّر، تستمع افتراضيًا على 127.0.0.1:8080 (HTTP)، ويمكن تغيير العنوان من الإعدادات، ويستطيع أي شخص يملك مفتاح البوابة إرسال طلبات إليها أثناء تشغيلها؛ ويظهر المفتاح مرة واحدة فقط. لم تتحقق PromptQuoru
+- ما لم تتمكن PromptQuorum من التحقق منه
+- غير متحقَّق منه: هل مثبّتات macOS موقّعة بـ Apple Developer ID وموثَّقة كما يذكر المطوّر؛ لم تتحقق PromptQuorum من التوقيع.
+- غير متحقَّق منه: ما يكشفه عنوان استماع مُغيَّر للبوابة في شبكتك، وكيف تتصرف أوضاع أذونات الوكيل.
+- يسرد GitHub الإصدار 0.0.163 في 9 أكتوبر 2026، والإصدار 0.0.164 في 19 أكتوبر 2026، والإصدار 0.0.165 في 26 أكتوبر 2026، والإصدارين 0.0.166 و0.0.167 في 30 نوفمبر 2026، وكان آخر إيداع على الفرع الرئيسي في 30 نوفمبر 2026.
+- على أي أنظمة يعمل AQBot، وهل نسخة macOS موقّعة؟
+- يسرد الإصدار v0.0.167 صور DMG لنظام macOS على Apple silicon وIntel، ومثبّتات EXE وMSI وملفات ZIP محمولة لنظام Windows 10 و11 على x64 وARM64، وملف AppImage لنظام Linux على x64، وحزم DEB وRPM لنظام Linux على x64 وARM64. بحسب المطوّر، مثبّتات macOS موقّعة بشهادة Apple Developer ID وموثَّقة من Apple، لذ
+- هل يمكنني استخدام اشتراك ChatGPT Plus أو Claude في AQBot؟
+- بحسب دليل البدء لدى المطوّر، تضيف المزوّد بمفتاح API. وبحسب مركز مساعدة OpenAI، لدى ChatGPT ومنصة API نظامان منفصلان للفوترة، وبحسب مركز مساعدة Anthropic، يُحاسَب استخدام Claude API بشكل منفصل عن خطة Claude المدفوعة. وبحسب هاتين الصفحتين، لا يغطي اشتراك الدردشة وحده استخدام API؛ ولم تختبر PromptQuor
+- هل يستطيع AQBot تدوير عدة مفاتيح API لمزوّد واحد؟
+- بحسب دليل المزوّدين لدى المطوّر، نعم: يمكنك إضافة عدة مفاتيح لكل مزوّد، ويدوّرها AQBot بالتناوب ويتخطى المفاتيح المعطّلة أو الفاشلة. لم تختبر PromptQuorum التدوير.
+- على الورق يغطي الكثير بالنسبة إلى تطبيق تصفه الشركة المطوّرة بأنه مجاني: دردشة متعددة النماذج، ونوعان من الوكلاء، وقاعدة معرفة، وإدارة Skills، وبوابة تدعم صيغ OpenAI وClaude وGemini. وصدرت خمسة إصدارات بين 9 أكتوبر و30 نوفمبر 2026، والشيفرة علنية.
+- المقايضات حقيقية: لم تجد PromptQuorum على الموقع سياسة خصوصية ولا شروطًا ولا شركة مسمّاة، ولم تتحقق PromptQuorum من توقيع macOS والتوثيق اللذين يذكرهما المطوّر، وأرقام الإصدارات أقل من 1.0، ولم تجرّب PromptQuorum أي شيء. ابدأ بمفتاح API مؤقت ومجلد تجريبي، وتحقق مما يفعله التطبيق على شبكتك قبل أن تعت
+- [موقع AQBot](https://app.aqbot.top/ar/) — نظرة عامة على المنتج والإصدار ولقطات الشاشة، قُرئ في 23 ديسمبر 2026.
+- [صفحة التنزيل](https://app.aqbot.top/ar/download) — المثبّتات والأنظمة المدعومة وملاحظة توقيع macOS، قُرئ في 23 ديسمبر 2026.
+- [الأسئلة الشائعة](https://app.aqbot.top/ar/faq) — مجلدات البيانات والمزوّدون والوكلاء والترخيص، قُرئ في 23 ديسمبر 2026.
+- [دليل البدء](https://app.aqbot.top/ar/guide/getting-started) — التثبيت والإعداد الأول، مؤرَّخ في الموقع 30 نوفمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [دليل المزوّدين](https://app.aqbot.top/ar/guide/providers) — المزوّدون المدعومون وإعداد AWS Bedrock، مؤرَّخ في الموقع 28 أكتوبر 2026، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/AQBot-Desktop/AQBot) — الترخيص كما يعرضه GitHub وتاريخ الإنشاء وآخر إيداع، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/AQBot-Desktop/AQBot/blob/main/README-AR.md) — الميزات والمنصات وملاحظة macOS، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/AQBot-Desktop/AQBot/releases) — تواريخ الإصدار وحزم v0.0.167، قُرئ في 23 ديسمبر 2026.
+- [دليل البوابة](https://app.aqbot.top/ar/guide/gateway) — عنوان الاستماع الافتراضي ومفاتيح البوابة وملاحظة الأمان، مؤرَّخ في الموقع 28 أكتوبر 2026، قُرئ في 23 ديسمبر 2026.
+- [مركز مساعدة OpenAI: الفوترة في ChatGPT ومنصة API](https://help.openai.com/en/articles/9039756-billing-settings-in-chatgpt-vs-platform) — فوترة منفصلة لـ ChatGPT وAPI، قُرئ في 23 ديسمبر 2026.
+- [مركز مساعدة Anthropic: لماذا يُحاسَب استخدام Claude API بشكل منفصل](https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan) — يُحاسَب استخدام API منفصلًا عن الخطة المدفوعة، تاريخ الصفحة 30 أكتوبر 2026، قُرئ في 23 ديسمبر 2026.
