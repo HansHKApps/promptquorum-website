@@ -220,6 +220,10 @@
     "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts": {
       "reason": "All dollar amounts are USD figures set by US vendors or agencies: OpenAI API list prices per million tokens (GPT-5.5 and realtime models) and the US Energy Information Administration average residential electricity price used for the example power costs; no hardware or retail prices remain on the page.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/gpu-server-hosting-cudo-cherry-database-mart.ts": {
+      "reason": "All dollar amounts are GPU server rental prices billed by the hosts on their own pricing pages: Cherry Servers (EUR by default, USD on its currency toggle) and Database Mart (USD only), plus vendor-listed per-term plan prices; no hardware, shop or retail prices appear.",
+      "date": "2026-12-23"
     }
   }
 }
