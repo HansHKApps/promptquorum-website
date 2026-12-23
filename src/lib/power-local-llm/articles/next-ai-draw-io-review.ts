@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Next AI Draw.io Review: Chat-Driven draw.io Diagrams on the Web, Desktop and MCP',
     seoTitle: 'Next AI Draw.io Review: AI draw.io Editor and MCP',
     intro:
-      'Next AI Draw.io is an open-source app where you describe a diagram in a chat and an AI draws it on an editable draw.io canvas. It runs in a browser, as a desktop app or as an MCP server, and you pick the AI provider and model yourself. This review is based on the maker\'s site, the GitHub repository and its releases, read on 23 December 2026. PromptQuorum has not tested the app hands-on.',
+      'Next AI Draw.io is open-source software: you describe a diagram in a chat and an AI draws it on an editable draw.io canvas. It runs in a browser, as a desktop app or as an MCP server, and you pick the AI provider and model yourself. This review is based on the maker\'s site, the GitHub repository and its releases, read on 23 December 2026. PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'Next AI Draw.io draws editable draw.io diagrams from chat with your own model. Apache-2.0; web, desktop, MCP, and how it differs from draw.io MCP.',
     twitterDescription:
@@ -201,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Limit: the README says the task needs strong models, and that small models tend to produce broken diagrams.',
           'Limit: x-cmd says output needs human review, citing misaligned connectors, duplicated nodes and inconsistent styles.',
-          'Limit: x-cmd also warns that uploading third-party diagrams for the AI to copy can give output close to the original, a copyright risk, and that an MCP agent can call the tool on its own, so it advises access codes and quotas in the admin panel.',
+          'Limit: x-cmd also warns that uploading third-party diagrams for the AI to copy can give output close to the original, a copyright risk, and that an MCP agent can invoke the tool unprompted, so it advises access codes and quotas in the admin panel.',
           'Limit: the hosted demo has a daily usage limit, so regular use needs your own API key or self-hosting.',
           'Limit: the admin-panel guide says saved API keys sit as plain text in a settings file, so keep that file and server private.',
           'Unverified: what the hosted demo or desktop app logs or sends beyond the diagram and request. No privacy policy, terms or imprint were found (read on 23 December 2026).',
