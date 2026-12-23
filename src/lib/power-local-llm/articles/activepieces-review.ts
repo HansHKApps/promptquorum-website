@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "A terminal, Docker Compose v2 and, on Windows, WSL2 are required. The docs also describe a manual Docker Compose route for those who do not want to pipe a remote script into a shell. Back up the generated `.env` file: without `AP_ENCRYPTION_KEY` stored connections cannot be decrypted."
+        "note": "A terminal, Docker Compose v2 and, on Windows, WSL2 are required. The docs also describe a manual Docker Compose route for those who do not want to pipe a remote script into a shell. Back up the generated `.env` file: without `AP_ENCRYPTION_KEY` stored connections cannot be decrypted. The script writes `AP_EDITION=ee` and starts on the free plan; paid features need a licence."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -259,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The vendor’s telemetry page says product analytics is on by default, can be switched off in Platform Admin or with `AP_TELEMETRY_ENABLED=false`, and does not collect personal information.",
           "The same page says licensed instances also send a daily snapshot of the deployment shape, with its own switch.",
           "The privacy policy names Google Analytics, Intercom, Mixpanel and Userback among the tools used on the website and services.",
-          "The docs list `UNSANDBOXED` as the default execution mode and `UNRESTRICTED` as the default network mode, so code in flows can reach anything the worker can; set both for shared instances.",
+          "The environment-variable docs list `UNSANDBOXED` as the default execution mode and `UNRESTRICTED` as the default network mode. The install script (read 23 December 2026) sets `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY` but does not set the network mode, so code in flows can reach anything the worker can unless you set `AP_NETWORK_MODE=STRICT`.",
           "Check your rights before sending other people’s personal data to a model."
         ]
       },
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Activepieces suits teams that want self-hosted, MIT-core automation where agents and MCP are additions to ordinary integrations, and who are comfortable with Docker.",
-          "The reservations: no model is bundled, local-model support depends on the plan and edition and was not tested by PromptQuorum, enterprise features need a licence, and the default execution mode is unsandboxed."
+          "The reservations: no model is bundled, local-model support depends on the plan and edition and was not tested by PromptQuorum, enterprise features need a licence, and flow code can reach the worker’s network unless strict network mode is set."
         ]
       },
       "sources": {
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "Nötig sind ein Terminal, Docker Compose v2 und unter Windows WSL2. Die Doku beschreibt auch einen manuellen Docker-Compose-Weg für alle, die kein Skript aus dem Netz in die Shell leiten möchten. Sichern Sie die erzeugte `.env`-Datei: Ohne `AP_ENCRYPTION_KEY` lassen sich gespeicherte Verbindungen nicht entschlüsseln."
+        "note": "Nötig sind ein Terminal, Docker Compose v2 und unter Windows WSL2. Die Doku beschreibt auch einen manuellen Docker-Compose-Weg für alle, die kein Skript aus dem Netz in die Shell leiten möchten. Sichern Sie die erzeugte `.env`-Datei: Ohne `AP_ENCRYPTION_KEY` lassen sich gespeicherte Verbindungen nicht entschlüsseln. Das Skript schreibt `AP_EDITION=ee` und startet im Free-Tarif; bezahlte Funktionen brauchen eine Lizenz."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut Telemetrie-Seite des Herstellers ist die Produktanalyse standardmäßig an, lässt sich in der Plattform-Verwaltung oder mit `AP_TELEMETRY_ENABLED=false` abschalten und erfasst keine personenbezogenen Daten.",
           "Dieselbe Seite nennt für lizenzierte Instanzen zusätzlich einen täglichen Schnappschuss der Bereitstellungsform mit eigenem Schalter.",
           "Die Datenschutzerklärung nennt Google Analytics, Intercom, Mixpanel und Userback unter den auf Website und Diensten eingesetzten Werkzeugen.",
-          "Die Doku nennt `UNSANDBOXED` als Standard-Ausführungsmodus und `UNRESTRICTED` als Standard-Netzwerkmodus; Code in Flows erreicht damit alles, was der Worker erreicht. Setzen Sie bei gemeinsam genutzten Instanzen beides um.",
+          "Die Doku zu den Umgebungsvariablen nennt `UNSANDBOXED` als Standard-Ausführungsmodus und `UNRESTRICTED` als Standard-Netzwerkmodus. Das Installationsskript (gelesen am 23. Dezember 2026) setzt `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY`, legt den Netzwerkmodus aber nicht fest; Code in Flows erreicht daher alles, was der Worker erreicht, solange Sie nicht `AP_NETWORK_MODE=STRICT` setzen.",
           "Prüfen Sie Ihre Berechtigung, bevor Sie personenbezogene Daten Dritter an ein Modell senden."
         ]
       },
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Activepieces passt zu Teams, die selbst gehostete Automatisierung mit MIT-Kern wollen, bei der Agenten und MCP Ergänzungen zu gewöhnlichen Integrationen sind, und die mit Docker zurechtkommen.",
-          "Die Vorbehalte: Es wird kein Modell mitgeliefert, die Unterstützung lokaler Modelle hängt von Tarif und Edition ab und wurde von PromptQuorum nicht getestet, Enterprise-Funktionen brauchen eine Lizenz, und der Standard-Ausführungsmodus ist ohne Sandbox."
+          "Die Vorbehalte: Es wird kein Modell mitgeliefert, die Unterstützung lokaler Modelle hängt von Tarif und Edition ab und wurde von PromptQuorum nicht getestet, Enterprise-Funktionen brauchen eine Lizenz, und Code in Flows erreicht das Netzwerk des Workers, solange der strikte Netzwerkmodus nicht gesetzt ist."
         ]
       },
       "sources": {
@@ -870,7 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "Hacen falta una terminal, Docker Compose v2 y, en Windows, WSL2. La documentación describe también una vía manual con Docker Compose para quien no quiera pasar un script remoto a la shell. Haz una copia del archivo `.env` generado: sin `AP_ENCRYPTION_KEY` no se pueden descifrar las conexiones guardadas."
+        "note": "Hacen falta una terminal, Docker Compose v2 y, en Windows, WSL2. La documentación describe también una vía manual con Docker Compose para quien no quiera pasar un script remoto a la shell. Haz una copia del archivo `.env` generado: sin `AP_ENCRYPTION_KEY` no se pueden descifrar las conexiones guardadas. El script escribe `AP_EDITION=ee` y arranca con el plan Free; las funciones de pago necesitan una licencia."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -969,7 +969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La página de telemetría del fabricante dice que la analítica de producto viene activada por defecto, se puede desactivar en la administración de la plataforma o con `AP_TELEMETRY_ENABLED=false`, y no recoge información personal.",
           "La misma página dice que las instancias con licencia envían además una instantánea diaria de la forma del despliegue, con su propio interruptor.",
           "La política de privacidad nombra Google Analytics, Intercom, Mixpanel y Userback entre las herramientas usadas en el sitio web y los servicios.",
-          "La documentación lista `UNSANDBOXED` como modo de ejecución por defecto y `UNRESTRICTED` como modo de red por defecto, de modo que el código de los flujos alcanza todo lo que alcanza el worker; configura ambos en instancias compartidas.",
+          "La documentación de variables de entorno lista `UNSANDBOXED` como modo de ejecución por defecto y `UNRESTRICTED` como modo de red por defecto. El script de instalación (leído el 23 de diciembre de 2026) establece `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY` pero no el modo de red, así que el código de los flujos alcanza todo lo que alcanza el worker salvo que configures `AP_NETWORK_MODE=STRICT`.",
           "Comprueba tus derechos antes de enviar datos personales de terceros a un modelo."
         ]
       },
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "Activepieces encaja con equipos que quieren automatización autoalojada con núcleo MIT, donde los agentes y MCP complementan integraciones convencionales, y que se manejan con Docker.",
-          "Las reservas: no incluye ningún modelo, la compatibilidad con modelos locales depende del plan y la edición y PromptQuorum no la probó, las funciones enterprise requieren licencia y el modo de ejecución por defecto no tiene sandbox."
+          "Las reservas: no incluye ningún modelo, la compatibilidad con modelos locales depende del plan y la edición y PromptQuorum no la probó, las funciones enterprise requieren licencia y el código de los flujos alcanza la red del worker salvo que se active el modo de red estricto."
         ]
       },
       "sources": {
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "Il faut un terminal, Docker Compose v2 et, sous Windows, WSL2. La documentation décrit aussi une voie manuelle avec Docker Compose pour ceux qui ne veulent pas passer un script distant au shell. Sauvegardez le fichier `.env` généré : sans `AP_ENCRYPTION_KEY`, les connexions enregistrées ne peuvent pas être déchiffrées."
+        "note": "Il faut un terminal, Docker Compose v2 et, sous Windows, WSL2. La documentation décrit aussi une voie manuelle avec Docker Compose pour ceux qui ne veulent pas passer un script distant au shell. Sauvegardez le fichier `.env` généré : sans `AP_ENCRYPTION_KEY`, les connexions enregistrées ne peuvent pas être déchiffrées. Le script écrit `AP_EDITION=ee` et démarre sur l’offre Free ; les fonctions payantes exigent une licence."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La page de télémétrie de l’éditeur indique que l’analyse d’usage du produit est activée par défaut, peut être désactivée dans l’administration de la plateforme ou avec `AP_TELEMETRY_ENABLED=false`, et ne collecte pas d’informations personnelles.",
           "La même page indique que les instances sous licence envoient aussi un instantané quotidien de la forme du déploiement, avec son propre interrupteur.",
           "La politique de confidentialité cite Google Analytics, Intercom, Mixpanel et Userback parmi les outils utilisés sur le site et les services.",
-          "La documentation indique `UNSANDBOXED` comme mode d’exécution par défaut et `UNRESTRICTED` comme mode réseau par défaut ; le code des flux atteint donc tout ce que le worker atteint. Réglez les deux sur les instances partagées.",
+          "La documentation des variables d’environnement indique `UNSANDBOXED` comme mode d’exécution par défaut et `UNRESTRICTED` comme mode réseau par défaut. Le script d’installation (lu le 23 décembre 2026) définit `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY` mais pas le mode réseau ; le code des flux atteint donc tout ce que le worker atteint, sauf si vous réglez `AP_NETWORK_MODE=STRICT`.",
           "Vérifiez vos droits avant d’envoyer les données personnelles de tiers à un modèle."
         ]
       },
@@ -1399,7 +1399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Activepieces convient aux équipes qui veulent une automatisation auto-hébergée au noyau MIT, où agents et MCP complètent des intégrations classiques, et qui sont à l’aise avec Docker.",
-          "Les réserves : aucun modèle n’est fourni, la prise en charge des modèles locaux dépend de l’offre et de l’édition et n’a pas été testée par PromptQuorum, les fonctions entreprise exigent une licence et le mode d’exécution par défaut est sans sandbox."
+          "Les réserves : aucun modèle n’est fourni, la prise en charge des modèles locaux dépend de l’offre et de l’édition et n’a pas été testée par PromptQuorum, les fonctions entreprise exigent une licence et le code des flux atteint le réseau du worker tant que le mode réseau strict n’est pas activé."
         ]
       },
       "sources": {
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "ターミナルとDocker Compose v2が必要で、WindowsではWSL2も必要です。リモートのスクリプトをシェルに渡したくない人向けに、手動のDocker Compose手順もドキュメントにあります。生成された `.env` ファイルは必ずバックアップしてください。`AP_ENCRYPTION_KEY` がないと、保存済みの接続情報を復号できません。"
+        "note": "ターミナルとDocker Compose v2が必要で、WindowsではWSL2も必要です。リモートのスクリプトをシェルに渡したくない人向けに、手動のDocker Compose手順もドキュメントにあります。生成された `.env` ファイルは必ずバックアップしてください。`AP_ENCRYPTION_KEY` がないと、保存済みの接続情報を復号できません。スクリプトは `AP_EDITION=ee` を書き込み、Freeプランで起動します。有料機能にはライセンスが必要です。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "ベンダーのテレメトリーのページによると、製品分析は初期設定でオンで、プラットフォーム管理画面または `AP_TELEMETRY_ENABLED=false` で無効にでき、個人情報は収集しないとされています。",
           "同じページによると、ライセンス付きのインスタンスは、導入構成の日次スナップショットも送信し、専用のスイッチがあります。",
           "プライバシーポリシーは、ウェブサイトとサービスで使うツールとしてGoogle Analytics、Intercom、Mixpanel、Userbackを挙げています。",
-          "ドキュメントでは、既定の実行モードが `UNSANDBOXED`、既定のネットワークモードが `UNRESTRICTED` と記載されており、フロー内のコードはワーカーが到達できるものすべてに届きます。共有インスタンスでは両方を設定してください。",
+          "環境変数のドキュメントでは、既定の実行モードが `UNSANDBOXED`、既定のネットワークモードが `UNRESTRICTED` と記載されています。インストールスクリプト（2026年12月23日に確認）は `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY` を設定しますがネットワークモードは設定しないため、`AP_NETWORK_MODE=STRICT` を設定しない限り、フロー内のコードはワーカーが到達できるものすべてに届きます。",
           "第三者の個人データをモデルに送る前に、権利関係を確認してください。"
         ]
       },
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Activepiecesは、エージェントとMCPを通常の連携への追加機能として使いたい、MITコアのセルフホスト自動化を求めるチームに向きます。Dockerを扱えることが前提です。",
-          "留意点：モデルは同梱されず、ローカルモデルへの対応はプランとエディションに左右されPromptQuorumは検証しておらず、エンタープライズ機能にはライセンスが必要で、既定の実行モードはサンドボックスなしです。"
+          "留意点：モデルは同梱されず、ローカルモデルへの対応はプランとエディションに左右されPromptQuorumは検証しておらず、エンタープライズ機能にはライセンスが必要で、厳格なネットワークモードを設定しない限り、フロー内のコードはワーカーのネットワークに到達できます。"
         ]
       },
       "sources": {
@@ -1935,7 +1935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "需要终端和 Docker Compose v2，Windows 上还需要 WSL2。文档也介绍了手动的 Docker Compose 方式，适合不想把远程脚本直接交给 shell 执行的用户。请备份生成的 `.env` 文件：没有 `AP_ENCRYPTION_KEY`，已保存的连接无法解密。"
+        "note": "需要终端和 Docker Compose v2，Windows 上还需要 WSL2。文档也介绍了手动的 Docker Compose 方式，适合不想把远程脚本直接交给 shell 执行的用户。请备份生成的 `.env` 文件：没有 `AP_ENCRYPTION_KEY`，已保存的连接无法解密。脚本会写入 `AP_EDITION=ee` 并以 Free 套餐启动；付费功能需要许可证。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2034,7 +2034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "厂商的遥测页面称，产品分析默认开启，可在平台管理中或用 `AP_TELEMETRY_ENABLED=false` 关闭，且不收集个人信息。",
           "同一页面称，持有许可证的实例还会每天发送一次部署形态的快照，并有单独的开关。",
           "隐私政策提到，网站和服务使用的工具包括 Google Analytics、Intercom、Mixpanel 和 Userback。",
-          "文档列出默认执行模式为 `UNSANDBOXED`、默认网络模式为 `UNRESTRICTED`，因此流程中的代码能访问 worker 能访问的一切；共享实例请同时设置这两项。",
+          "环境变量文档列出默认执行模式为 `UNSANDBOXED`、默认网络模式为 `UNRESTRICTED`。安装脚本（2026 年 12 月 23 日查阅）会设置 `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY`，但不设置网络模式，因此除非你设置 `AP_NETWORK_MODE=STRICT`，流程中的代码能访问 worker 能访问的一切。",
           "在把他人的个人数据发送给模型之前，请确认你有相应权利。"
         ]
       },
@@ -2109,7 +2109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Activepieces 适合想要自托管、核心采用 MIT 许可的自动化，并把智能体和 MCP 当作常规集成补充的团队，前提是会用 Docker。",
-          "需要注意：不内置模型；本地模型支持取决于套餐和版本，PromptQuorum 未测试；企业功能需要许可证；默认执行模式没有沙箱。"
+          "需要注意：不内置模型；本地模型支持取决于套餐和版本，PromptQuorum 未测试；企业功能需要许可证；除非启用严格网络模式，流程中的代码能访问 worker 所在的网络。"
         ]
       },
       "sources": {
@@ -2290,7 +2290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "São necessários um terminal, Docker Compose v2 e, no Windows, WSL2. A documentação descreve também um caminho manual com Docker Compose para quem não quer passar um script remoto ao shell. Faça backup do arquivo `.env` gerado: sem `AP_ENCRYPTION_KEY` as conexões salvas não podem ser descriptografadas."
+        "note": "São necessários um terminal, Docker Compose v2 e, no Windows, WSL2. A documentação descreve também um caminho manual com Docker Compose para quem não quer passar um script remoto ao shell. Faça backup do arquivo `.env` gerado: sem `AP_ENCRYPTION_KEY` as conexões salvas não podem ser descriptografadas. O script escreve `AP_EDITION=ee` e inicia no plano Free; os recursos pagos exigem uma licença."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2389,7 +2389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A página de telemetria do fabricante diz que a análise de produto vem ativada por padrão, pode ser desativada na administração da plataforma ou com `AP_TELEMETRY_ENABLED=false`, e não coleta informações pessoais.",
           "A mesma página diz que instâncias com licença também enviam um resumo diário do formato da implantação, com interruptor próprio.",
           "A política de privacidade cita Google Analytics, Intercom, Mixpanel e Userback entre as ferramentas usadas no site e nos serviços.",
-          "A documentação lista `UNSANDBOXED` como modo de execução padrão e `UNRESTRICTED` como modo de rede padrão, de modo que o código dos fluxos alcança tudo que o worker alcança; configure ambos em instâncias compartilhadas.",
+          "A documentação das variáveis de ambiente lista `UNSANDBOXED` como modo de execução padrão e `UNRESTRICTED` como modo de rede padrão. O script de instalação (lido em 23 de dezembro de 2026) define `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY`, mas não define o modo de rede; assim, o código dos fluxos alcança tudo que o worker alcança, a menos que você defina `AP_NETWORK_MODE=STRICT`.",
           "Verifique seus direitos antes de enviar dados pessoais de terceiros a um modelo."
         ]
       },
@@ -2464,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O Activepieces serve para equipes que querem automação auto-hospedada com núcleo MIT, em que agentes e MCP complementam integrações convencionais, e que se sentem à vontade com Docker.",
-          "As ressalvas: nenhum modelo é incluído, o suporte a modelos locais depende do plano e da edição e não foi testado pela PromptQuorum, os recursos enterprise exigem licença e o modo de execução padrão não tem sandbox."
+          "As ressalvas: nenhum modelo é incluído, o suporte a modelos locais depende do plano e da edição e não foi testado pela PromptQuorum, os recursos enterprise exigem licença e o código dos fluxos alcança a rede do worker, a menos que o modo de rede estrito seja definido."
         ]
       },
       "sources": {
@@ -2645,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "يلزم طرفية وDocker Compose v2، وعلى ويندوز WSL2. يصف التوثيق أيضًا مسارًا يدويًا عبر Docker Compose لمن لا يريد تمرير سكربت بعيد إلى الصدفة. احتفظ بنسخة احتياطية من ملف `.env` المُنشأ: بدون `AP_ENCRYPTION_KEY` لا يمكن فك تشفير الاتصالات المحفوظة."
+        "note": "يلزم طرفية وDocker Compose v2، وعلى ويندوز WSL2. يصف التوثيق أيضًا مسارًا يدويًا عبر Docker Compose لمن لا يريد تمرير سكربت بعيد إلى الصدفة. احتفظ بنسخة احتياطية من ملف `.env` المُنشأ: بدون `AP_ENCRYPTION_KEY` لا يمكن فك تشفير الاتصالات المحفوظة. يكتب السكربت `AP_EDITION=ee` ويبدأ على خطة Free؛ والميزات المدفوعة تحتاج إلى ترخيص."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2744,7 +2744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تقول صفحة القياس عن بُعد لدى الشركة إن تحليلات المنتج مفعّلة افتراضيًا ويمكن إيقافها من إدارة المنصة أو بـ `AP_TELEMETRY_ENABLED=false`، ولا تجمع معلومات شخصية.",
           "وتقول الصفحة نفسها إن النُّسخ المرخّصة ترسل أيضًا لقطة يومية لشكل النشر، ولها مفتاح تحكم خاص.",
           "تذكر سياسة الخصوصية Google Analytics وIntercom وMixpanel وUserback ضمن الأدوات المستخدمة في الموقع والخدمات.",
-          "يذكر التوثيق أن وضع التنفيذ الافتراضي هو `UNSANDBOXED` ووضع الشبكة الافتراضي هو `UNRESTRICTED`، فيصل الكود في التدفقات إلى كل ما يصل إليه العامل؛ اضبط الاثنين في النُّسخ المشتركة.",
+          "يذكر توثيق متغيرات البيئة أن وضع التنفيذ الافتراضي هو `UNSANDBOXED` ووضع الشبكة الافتراضي هو `UNRESTRICTED`. يضبط سكربت التثبيت (قُرئ في 23 ديسمبر 2026) القيمة `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY` لكنه لا يضبط وضع الشبكة، فيصل الكود في التدفقات إلى كل ما يصل إليه العامل ما لم تضبط `AP_NETWORK_MODE=STRICT`.",
           "تحقق من حقوقك قبل إرسال بيانات شخصية لآخرين إلى نموذج."
         ]
       },
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب Activepieces الفرق التي تريد أتمتة ذاتية الاستضافة بنواة MIT، حيث يكون الوكلاء وMCP إضافات إلى تكاملات تقليدية، وتتعامل مع Docker بارتياح.",
-          "التحفظات: لا يُضم أي نموذج، ودعم النماذج المحلية يعتمد على الخطة والإصدار ولم تختبره PromptQuorum، وميزات المؤسسات تحتاج إلى ترخيص، ووضع التنفيذ الافتراضي بلا صندوق عزل."
+          "التحفظات: لا يُضم أي نموذج، ودعم النماذج المحلية يعتمد على الخطة والإصدار ولم تختبره PromptQuorum، وميزات المؤسسات تحتاج إلى ترخيص، ويصل الكود في التدفقات إلى شبكة العامل ما لم يُضبط وضع الشبكة الصارم."
         ]
       },
       "sources": {
@@ -3000,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[Activepieces Cloud](https://cloud.activepieces.com)"
           }
         ],
-        "note": "터미널과 Docker Compose v2가 필요하고 Windows에서는 WSL2도 필요합니다. 원격 스크립트를 셸에 바로 넘기고 싶지 않은 사용자를 위해 수동 Docker Compose 방법도 문서에 있습니다. 생성된 `.env` 파일은 꼭 백업하십시오. `AP_ENCRYPTION_KEY`가 없으면 저장된 연결을 복호화할 수 없습니다."
+        "note": "터미널과 Docker Compose v2가 필요하고 Windows에서는 WSL2도 필요합니다. 원격 스크립트를 셸에 바로 넘기고 싶지 않은 사용자를 위해 수동 Docker Compose 방법도 문서에 있습니다. 생성된 `.env` 파일은 꼭 백업하십시오. `AP_ENCRYPTION_KEY`가 없으면 저장된 연결을 복호화할 수 없습니다. 스크립트는 `AP_EDITION=ee`를 쓰고 Free 플랜으로 시작하며, 유료 기능에는 라이선스가 필요합니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3099,7 +3099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개발사의 텔레메트리 페이지에 따르면 제품 분석은 기본으로 켜져 있고, 플랫폼 관리 화면이나 `AP_TELEMETRY_ENABLED=false`로 끌 수 있으며, 개인 정보는 수집하지 않는다고 합니다.",
           "같은 페이지에 따르면 라이선스가 있는 인스턴스는 배포 구성의 일일 스냅샷도 보내며, 별도의 스위치가 있습니다.",
           "개인정보처리방침은 웹사이트와 서비스에서 쓰는 도구로 Google Analytics, Intercom, Mixpanel, Userback을 언급합니다.",
-          "문서는 기본 실행 모드를 `UNSANDBOXED`, 기본 네트워크 모드를 `UNRESTRICTED`로 적고 있어 플로우의 코드는 워커가 닿는 모든 곳에 접근할 수 있습니다. 공유 인스턴스에서는 둘 다 설정하십시오.",
+          "환경 변수 문서는 기본 실행 모드를 `UNSANDBOXED`, 기본 네트워크 모드를 `UNRESTRICTED`로 적고 있습니다. 설치 스크립트(2026년 12월 23일 확인)는 `AP_EXECUTION_MODE=SANDBOX_CODE_ONLY`를 설정하지만 네트워크 모드는 설정하지 않으므로, `AP_NETWORK_MODE=STRICT`를 설정하지 않는 한 플로우의 코드는 워커가 닿는 모든 곳에 접근할 수 있습니다.",
           "다른 사람의 개인 데이터를 모델에 보내기 전에 권리 관계를 확인하십시오."
         ]
       },
@@ -3174,7 +3174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Activepieces는 에이전트와 MCP를 일반 연동의 부가 기능으로 쓰고 싶은, MIT 코어의 직접 호스팅 자동화를 원하는 팀에 어울리며 Docker를 다룰 수 있어야 합니다.",
-          "유의할 점: 모델이 포함되어 있지 않고, 로컬 모델 지원은 플랜과 에디션에 따라 다르며 PromptQuorum이 테스트하지 않았고, 엔터프라이즈 기능에는 라이선스가 필요하며, 기본 실행 모드에는 샌드박스가 없습니다."
+          "유의할 점: 모델이 포함되어 있지 않고, 로컬 모델 지원은 플랜과 에디션에 따라 다르며 PromptQuorum이 테스트하지 않았고, 엔터프라이즈 기능에는 라이선스가 필요하며, 엄격한 네트워크 모드를 설정하지 않으면 플로우의 코드가 워커의 네트워크에 접근할 수 있습니다."
         ]
       },
       "sources": {

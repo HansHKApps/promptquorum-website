@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   url: 'activepieces.com',
   storeLinks: { web: 'https://www.activepieces.com', github: 'https://github.com/activepieces/activepieces' },
   installEffort: 'one-command',
-  installEvidence: 'Docs "Self Host Activepieces" page (read 2026-12-23): one line `curl -fsSL https://get.activepieces.com | sh` writes the config, generates secrets and starts four containers (app, worker, postgres, redis); needs Docker Compose v2 and at least 2 vCPU / 4 GB RAM. A manual `git clone` + `sh tools/deploy.sh` + `docker compose up -d` route is documented as an alternative. GitHub Releases (0.95.0) carries no downloadable assets.',
+  installEvidence: 'Docs "Self Host Activepieces" page (read 2026-12-23): one line `curl -fsSL https://get.activepieces.com | sh` writes the config, generates secrets and starts four containers (app, worker, postgres, redis); needs Docker Compose v2 and at least 2 vCPU / 4 GB RAM. A manual `git clone` + `sh tools/deploy.sh` + `docker compose up -d` route is documented as an alternative. The script itself (read 2026-12-23) writes AP_EDITION=ee (free plan until a licence key is activated), AP_EXECUTION_MODE=SANDBOX_CODE_ONLY and AP_TELEMETRY_ENABLED=true. GitHub Releases (0.95.0) carries no downloadable assets.',
   hqCountry: 'US',
   hqCountrySource: 'https://www.activepieces.com/terms',
   mcpSupport: true,
