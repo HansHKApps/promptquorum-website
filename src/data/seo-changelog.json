@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -126986,6 +126986,90 @@
       "clicks": 20,
       "ctr": 0.013755158184319119,
       "period": "28d 2026-11-26 to 2026-12-23 (EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27af7c46-6995-4a4d-a4e1-8604986e1b7f",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1-2026",
+    "date": "2026-12-23T02:05:51.182Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "The 6 DeepSeek-R1 distills ranked for local reasoning — which fits your GPU, published AIME 2024 scores, and the best small distill (R1-0528-Qwen3-8B).",
+        "new": "DeepSeek-R1 distills ranked by the VRAM they need: 7B on 8 GB, 14B on 16 GB, 32B on 24 GB. Benchmark scores from DeepSeek, Ollama commands and GPU prices."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: ranking criterion stated, DeepSeek-published benchmark table (AIME/MATH-500/GPQA/LiveCodeBench) for all distills plus 0528-Qwen3-8B and Qwen3 reference rows, Open-R1 re-run note, Ollama context defaults and KV-cache sizes, dated used-GPU prices, Qwen3, JA/KO fine-tune and LM Studio FAQs; GSC EN 28d: 9 clicks, 5440 impr, pos 8.3, top queries are 7B benchmark queries with 0 clicks (5844 impr at pos 7.5/6.9)",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e1638ffe-7158-4b06-8cbb-14d7a272fad6",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1-2026",
+    "date": "2026-12-23T02:05:51.310Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "The best local reasoning model for most people in 2026 is DeepSeek-R1-Distill-Qwen-14B ... (about 120-word lead with status paragraph)",
+        "new": "PromptQuorum ranks DeepSeek-R1 distills by the largest one that fits your VRAM at Q4_K_M with room for context ... (47 words)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead answer shortened to 47 words (criterion first), status paragraph removed",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c0707ee9-99d6-4187-810b-d1ceffb9f1c8",
+    "slug": "/local-llms/best-local-reasoning-model-deepseek-r1-2026",
+    "date": "2026-12-23T02:05:51.435Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "15 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQs on R1 distill vs Qwen3, JA/KO fine-tunes, LM Studio; benchmark table replaces placeholder table",
+    "queries": [
+      "deepseek-r1-distill-qwen-7b performance benchmarks",
+      "comparative analysis of deepseek-r1-distill-qwen-7b and qwen-8b",
+      "qwen 3 vs deepseek r1",
+      "deepseek r1 benchmark",
+      "best deepseek local model"
+    ],
+    "baseline": {
+      "position": 8.3,
+      "impressions": 5440,
+      "clicks": 9,
+      "ctr": 0.0016544117647058823,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
