@@ -46,7 +46,7 @@ const SPECS = {
     footer: 'PromptQuorumレビュー',
   },
   zh: {
-    title: 'Firecrawl点评：面向LLM的网页数据API',
+    title: 'Firecrawl点评：LLM网页数据API',
     highlights: ['AGPL-3.0开源代码', '免费版每月1,000积分', '可用Docker自托管'],
     facts: [{ value: 'AGPL-3.0' }, { value: '有免费版' }, { value: 'Docker' }],
     footer: 'PromptQuorum 点评',

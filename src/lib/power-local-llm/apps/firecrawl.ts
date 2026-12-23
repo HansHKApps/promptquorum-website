@@ -1,5 +1,5 @@
 // Local AI App Directory — Firecrawl (layer: web scraping / crawling API for LLM pipelines)
-// Added 2026-10-17 on Hans's request (found via localhosted.com). Facts verified 2026-10-17 from
+// Added 2026-10-17 on Hans's request (found via localhosted.com). Facts read 2026-10-17 from
 // firecrawl.dev, github.com/firecrawl/firecrawl (LICENSE, SELF_HOST.md, docker-compose.yaml) and
 // github.com/firecrawl/firecrawl-mcp-server. Qualifies as a hybrid tool: the AGPL-3.0 core is self-hostable
 // via Docker Compose, and its AI-backed features can use Ollama or an OpenAI-compatible endpoint instead of
@@ -12,14 +12,14 @@ export const app: ToolRecord = {
   slug: 'firecrawl',
   name: 'Firecrawl',
   categories: ['web-scraping-for-ai', 'sdks-libraries'],
-  interfaces: ['library', 'cli', 'web'], // REST API + Python/Node.js/Go/Rust/Java/Elixir SDKs + CLI + hosted dashboard, verified 2026-10-17
-  locality: 'hybrid', // self-hostable core, but the hosted API and its Fire-engine proxy/rendering layer are cloud, verified 2026-10-17
-  platforms: ['web', 'linux', 'mac', 'win'], // hosted API on any OS; self-hosting via Docker Compose, verified 2026-10-17
-  worksWith: ['Ollama', 'OpenAI API', 'MCP'], // SELF_HOST.md: "Connect OpenAI, an OpenAI-compatible endpoint, or Ollama when a feature needs it", verified 2026-10-17
+  interfaces: ['library', 'cli', 'web'], // REST API + Python/Node.js/Go/Rust/Java/Elixir SDKs + CLI + hosted dashboard; README read 2026-12-23 also lists Ruby, .NET and PHP SDKs
+  locality: 'hybrid', // self-hostable core, but the hosted API and its Fire-engine proxy/rendering layer are cloud, read 2026-10-17
+  platforms: ['web', 'linux', 'mac', 'win'], // hosted API on any OS; self-hosting via Docker Compose, read 2026-10-17
+  worksWith: ['Ollama', 'OpenAI API', 'MCP'], // SELF_HOST.md: "Connect OpenAI, an OpenAI-compatible endpoint, or Ollama when a feature needs it", read 2026-10-17
   engine: 'external',
   license: 'AGPL-3.0', // GitHub API 2026-12-23; README: primarily AGPL-3.0, SDKs and some UI MIT; hosted-only features (Fire-engine, Alexandria, Agent, Interact) are not in the self-hosted stack per the self-host guide
   price: 'freemium', // firecrawl.dev/pricing read 2026-12-23 ("Effective December 21, 2026. Prices in USD"): Free 1,000 credits/month, paid Hobby/Standard/Growth/Scale plans
-  hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // scraping/crawling server; any LLM-backed extraction runs on whichever provider (incl. local Ollama) is configured, verified 2026-10-17
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // scraping/crawling server; any LLM-backed extraction runs on whichever provider (incl. local Ollama) is configured, read 2026-10-17
   stars: 223369, // github.com/firecrawl/firecrawl, GitHub API 2026-12-23
   addedDate: '2026-10-17',
   status: 'listed',
@@ -46,7 +46,7 @@ export const app: ToolRecord = {
   hqCountry: 'US', // privacy policy: "registered as a corporation in Delaware", servers in the US; terms: Delaware corporation, California law (read 2026-12-23)
   hqCountrySource: 'https://www.firecrawl.dev/privacy-policy',
   pqReview: { date: '2026-12-23', version: 'v2.11.0', versionSourceUrl: 'https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0' },
-  mcpSupport: true, // official firecrawl-mcp-server (MIT) at github.com/firecrawl/firecrawl-mcp-server, verified 2026-10-17
+  mcpSupport: true, // official firecrawl-mcp-server (MIT) at github.com/firecrawl/firecrawl-mcp-server, read 2026-10-17
   compare: { localLlm: true, ollama: true, mcp: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // GitHub API (latest published release v2.11.0 on 2026-06-19; tags reach v2.11.987 on 2026-12-22; last push 2026-12-23T13:03:42Z, whichever is newer), read 2026-12-23
