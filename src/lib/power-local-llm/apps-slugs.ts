@@ -488,6 +488,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'super-agent-party': 'super-agent-party',
   'trailsnap': 'trailsnap',
   'nocodb': 'nocodb',
+  'typebot': 'typebot',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

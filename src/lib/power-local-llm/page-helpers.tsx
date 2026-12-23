@@ -1062,6 +1062,7 @@ const HUB_THEMES: Array<{
       'local-ai-agents-business-workflows-eu-compliance',
       'local-ai-behind-firewall-offline-2026',
       'n8n-review',
+      'typebot-review',
       'atomic-agent-review',
       'aori-ai-personal-agent-review',
       'autogen-review',
