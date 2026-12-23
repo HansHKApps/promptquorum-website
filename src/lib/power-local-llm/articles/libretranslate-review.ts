@@ -238,14 +238,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**By default a self-hosted LibreTranslate installs support for all available languages, and `--load-only` limits which ones load.** The [docs\' language page](https://docs.libretranslate.com/guides/supported_languages/) lists 98 language pairs with model sizes from 62 to 272 MB, including 115 MB each for English to Japanese and English to Korean (read on 23 December 2026). The public site\'s language list showed 51 language codes that day. Where no direct pair exists, the docs say the program pivots, usually through English, and the [Argos Translate README](https://github.com/argosopentech/argos-translate) notes some loss of quality. PromptQuorum did not measure model sizes, start-up time or translation quality.',
           'The docs list no RAM, disk or CPU requirements. [Railway](https://railway.com/deploy/libretranslate-translation), a hosting vendor, gives its own template sizing (read on 23 December 2026): 1 vCPU, 2 GB RAM and 1 GB storage for 3 languages; 2 vCPU, 4 GB and 3 GB for 11 languages; 8 GB or more RAM and about 10 GB storage for 30+ languages. These are a third party\'s figures, not the project\'s, and PromptQuorum did not test them.',
-          'GPU acceleration is described with a separate Docker Compose file for CUDA 12.4.1 and the NVIDIA Docker runtime, so the pip quick start runs without a GPU. Defaults to know: the server listens on 127.0.0.1 only, uses four threads and has no character or request limits until you set them. For production, the [installation guide](https://docs.libretranslate.com/guides/installation/) recommends Gunicorn or Docker to avoid memory leaks.',
+          'GPU acceleration is described with a separate Docker Compose file for CUDA 12.4.1 and the NVIDIA Docker runtime, so the pip quick start runs without a GPU. Defaults to know: the `libretranslate` command listens on 127.0.0.1 only, uses four threads and has no character or request limits until you set them. Docker differs: the image\'s entrypoint script replaces the default 127.0.0.1 with 0.0.0.0 (all interfaces) inside the container, and the project\'s `docker-compose.yml` maps port 5000:5000 without naming a host address (both read in the repository on 23 December 2026), so a Docker install can be reachable from your network unless you restrict it. For production, the [installation guide](https://docs.libretranslate.com/guides/installation/) recommends Gunicorn or Docker to avoid memory leaks.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**According to the README, LibreTranslate runs entirely on your own server and translates with its own engine, so text goes only where you send it.** An independent listing on Localhosted notes the difference: text typed into the public website goes to the hosted service, while a self-hosted deployment processes it on your server. PromptQuorum did not examine network traffic or what the dependencies fetch, so this is the project\'s own description.',
+          '**According to the README, LibreTranslate is entirely self-hosted and translates with the Argos Translate library, so a server you run translates text on your own machine.** An independent listing on Localhosted notes the difference: text typed into the public website goes to the hosted service, while a self-hosted deployment processes it on your server. PromptQuorum did not examine network traffic or what the dependencies fetch, so this is the project\'s own description.',
           'For the hosted service, the [privacy policy](https://portal.libretranslate.com/privacy.html), dated 23 September 2025 and read on 23 December 2026, says it does not store or log translation texts, records IP addresses together with API keys for 2 days to prevent abuse, uses Stripe for payments and uses no tracking technologies, although cookies may hold authentication or fraud-detection data. It gives a postal address in St Petersburg, Florida, United States. These are the project\'s statements; PromptQuorum could not verify them.',
           'The software is free under the AGPL-3.0, which carries obligations if you modify it and offer it to others over a network, so read the license text first; a separate [trademark policy](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md) governs use of the name. Hosted API keys are paid: the portal lists three plans at $14, $29 and $58 per month, no free keys, a 7-day money-back guarantee and a limit of 2,000 characters per call. Its FAQ says you do not have to pay and can host your own server, though running one at the same performance may cost more than a key.',
         ],
@@ -373,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can it translate files and detect languages?',
-            a: 'The API reference lists `/translate_file` and `/detect`, and setting the source to `auto` detects the language. The public instance\'s settings, read on 23 December 2026, list these file formats: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt and .pdf. A self-hosted server can switch file translation off with `--disable-files-translation`. PromptQuorum did not test the formats.',
+            a: 'The API reference lists `/translate_file` and `/detect`, and setting the source to `auto` detects the language. The public instance\'s settings, read on 23 December 2026, list these file formats: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt and .pdf. A self-hosted server can switch file translation off with `--disable-files-translation`. A self-hosted server\'s list can differ. PromptQuorum did not test the formats.',
           },
           {
             q: 'Does it need a GPU?',
@@ -667,14 +667,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Standardmäßig installiert ein selbst gehostetes LibreTranslate die Unterstützung für alle verfügbaren Sprachen, und `--load-only` begrenzt, welche geladen werden.** Die [Sprachseite der Dokumentation](https://docs.libretranslate.com/guides/supported_languages/) listet 98 Sprachpaare mit Modellgrößen von 62 bis 272 MB auf, darunter je 115 MB für Englisch–Japanisch und Englisch–Koreanisch (gelesen am 23. Dezember 2026). Die Sprachliste der öffentlichen Website zeigte an diesem Tag 51 Sprachcodes. Wo es kein direktes Paar gibt, wechselt das Programm laut Dokumentation meist über Englisch, und das [README von Argos Translate](https://github.com/argosopentech/argos-translate) nennt dabei einen gewissen Qualitätsverlust. PromptQuorum hat weder Modellgrößen noch Startzeit noch Übersetzungsqualität gemessen.',
           'Die Dokumentation nennt keine Anforderungen an RAM, Speicherplatz oder CPU. [Railway](https://railway.com/deploy/libretranslate-translation), ein Hosting-Anbieter, nennt in seiner eigenen Vorlage Richtwerte (gelesen am 23. Dezember 2026): 1 vCPU, 2 GB RAM und 1 GB Speicher für 3 Sprachen; 2 vCPU, 4 GB und 3 GB für 11 Sprachen; mindestens 8 GB RAM und rund 10 GB Speicher für mehr als 30 Sprachen. Das sind Zahlen eines Dritten, nicht des Projekts, und PromptQuorum hat sie nicht getestet.',
-          'GPU-Beschleunigung wird über eine eigene Docker-Compose-Datei für CUDA 12.4.1 und die NVIDIA-Docker-Laufzeit beschrieben, sodass die Kurzanleitung mit pip ohne GPU läuft. Gut zu wissen: Der Server lauscht nur auf 127.0.0.1, nutzt vier Threads und hat keine Zeichen- oder Anfragelimits, bis Sie sie setzen. Für den Produktivbetrieb empfiehlt die [Installationsanleitung](https://docs.libretranslate.com/guides/installation/) Gunicorn oder Docker, um Speicherlecks zu vermeiden.',
+          'GPU-Beschleunigung wird über eine eigene Docker-Compose-Datei für CUDA 12.4.1 und die NVIDIA-Docker-Laufzeit beschrieben, sodass die Kurzanleitung mit pip ohne GPU läuft. Gut zu wissen: Der Befehl `libretranslate` lauscht nur auf 127.0.0.1, nutzt vier Threads und hat keine Zeichen- oder Anfragelimits, bis Sie sie setzen. In Docker ist das anders: Das Entrypoint-Skript des Images ersetzt den Standardwert 127.0.0.1 im Container durch 0.0.0.0 (alle Schnittstellen), und die `docker-compose.yml` des Projekts bildet Port 5000:5000 ab, ohne eine Host-Adresse zu nennen (beides im Repository gelesen am 23. Dezember 2026), sodass eine Docker-Installation aus Ihrem Netzwerk erreichbar sein kann, solange Sie das nicht einschränken. Für den Produktivbetrieb empfiehlt die [Installationsanleitung](https://docs.libretranslate.com/guides/installation/) Gunicorn oder Docker, um Speicherlecks zu vermeiden.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
-          '**Laut README ist LibreTranslate vollständig selbst gehostet und übersetzt mit einer eigenen Engine, sodass Text auf Ihrem eigenen Server nur dorthin gelangt, wohin Sie ihn senden.** Ein unabhängiger Eintrag bei Localhosted weist auf den Unterschied hin: Text, der auf der öffentlichen Website eingegeben wird, geht an den gehosteten Dienst, während eine selbst gehostete Installation ihn auf Ihrem Server verarbeitet. PromptQuorum hat weder den Netzwerkverkehr noch das geprüft, was die Abhängigkeiten abrufen; dies ist die Darstellung des Projekts.',
+          '**Laut README ist LibreTranslate vollständig selbst gehostet und übersetzt mit der Bibliothek Argos Translate, sodass ein Server, den Sie betreiben, Text auf Ihrem eigenen Rechner übersetzt.** Ein unabhängiger Eintrag bei Localhosted weist auf den Unterschied hin: Text, der auf der öffentlichen Website eingegeben wird, geht an den gehosteten Dienst, während eine selbst gehostete Installation ihn auf Ihrem Server verarbeitet. PromptQuorum hat weder den Netzwerkverkehr noch das geprüft, was die Abhängigkeiten abrufen; dies ist die Darstellung des Projekts.',
           'Zum gehosteten Dienst sagt die [Datenschutzerklärung](https://portal.libretranslate.com/privacy.html), zuletzt aktualisiert am 23. September 2025, dass Übersetzungstexte weder gespeichert noch protokolliert werden, IP-Adressen zusammen mit API-Schlüsseln zur Missbrauchsabwehr 2 Tage lang erfasst werden, Stripe für Zahlungen genutzt wird und keine Tracking-Technologien zum Einsatz kommen; Cookies können jedoch Authentifizierungs- oder Betrugserkennungsdaten enthalten. Sie nennt eine Postanschrift in St. Petersburg, Florida, USA. Das sind Aussagen des Projekts; PromptQuorum konnte sie nicht überprüfen.',
           'Die Software ist unter der AGPL-3.0 kostenlos; diese Lizenz verpflichtet, wenn Sie sie ändern und anderen über ein Netzwerk anbieten, lesen Sie daher zuerst den Lizenztext. Eine eigene [Markenrichtlinie](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md) regelt die Verwendung des Namens. Gehostete API-Schlüssel kosten Geld: Das Portal führt drei Tarife zu 14, 29 und 58 US-Dollar pro Monat auf, keine kostenlosen Schlüssel, eine 7-tägige Geld-zurück-Garantie und ein Limit von 2.000 Zeichen pro Aufruf. Die FAQ dort sagt, dass Sie nichts bezahlen müssen und einen eigenen Server betreiben können, auch wenn ein Server mit gleicher Leistung teurer sein kann als ein Schlüssel.',
         ],
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann es Dateien übersetzen und Sprachen erkennen?',
-            a: 'Die API-Referenz listet `/translate_file` und `/detect`, und die Quellsprache `auto` erkennt die Sprache. Die Einstellungen der öffentlichen Instanz, gelesen am 23. Dezember 2026, nennen diese Dateiformate: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt und .pdf. Ein selbst gehosteter Server kann die Dateiübersetzung mit `--disable-files-translation` abschalten. PromptQuorum hat die Formate nicht getestet.',
+            a: 'Die API-Referenz listet `/translate_file` und `/detect`, und die Quellsprache `auto` erkennt die Sprache. Die Einstellungen der öffentlichen Instanz, gelesen am 23. Dezember 2026, nennen diese Dateiformate: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt und .pdf. Ein selbst gehosteter Server kann die Dateiübersetzung mit `--disable-files-translation` abschalten. Die Liste eines selbst gehosteten Servers kann abweichen. PromptQuorum hat die Formate nicht getestet.',
           },
           {
             q: 'Braucht es eine GPU?',
@@ -1096,14 +1096,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Par défaut, un LibreTranslate auto-hébergé installe la prise en charge de toutes les langues disponibles, et `--load-only` limite celles qui sont chargées.** La [page des langues de la documentation](https://docs.libretranslate.com/guides/supported_languages/) liste 98 paires de langues avec des modèles de 62 à 272 Mo, dont 115 Mo chacun pour l\'anglais vers le japonais et l\'anglais vers le coréen (lue le 23 décembre 2026). La liste des langues du site public comptait ce jour-là 51 codes de langue. Quand il n\'existe pas de paire directe, la documentation indique que le programme passe en général par l\'anglais, et le [README d\'Argos Translate](https://github.com/argosopentech/argos-translate) signale une certaine perte de qualité. PromptQuorum n\'a mesuré ni la taille des modèles, ni le temps de démarrage, ni la qualité de traduction.',
           'La documentation n\'indique aucune exigence de RAM, de disque ou de processeur. [Railway](https://railway.com/deploy/libretranslate-translation), un hébergeur, donne dans son propre modèle des ordres de grandeur (lus le 23 décembre 2026) : 1 vCPU, 2 Go de RAM et 1 Go de stockage pour 3 langues ; 2 vCPU, 4 Go et 3 Go pour 11 langues ; au moins 8 Go de RAM et environ 10 Go de stockage pour plus de 30 langues. Ce sont des chiffres d\'un tiers, pas du projet, et PromptQuorum ne les a pas testés.',
-          'L\'accélération GPU est décrite avec un fichier Docker Compose distinct pour CUDA 12.4.1 et l\'environnement d\'exécution Docker NVIDIA, si bien que le démarrage rapide avec pip fonctionne sans GPU. À savoir : le serveur n\'écoute que sur 127.0.0.1, utilise quatre threads et n\'a aucune limite de caractères ou de requêtes tant que vous n\'en définissez pas. En production, le [guide d\'installation](https://docs.libretranslate.com/guides/installation/) recommande Gunicorn ou Docker pour éviter les fuites de mémoire.',
+          'L\'accélération GPU est décrite avec un fichier Docker Compose distinct pour CUDA 12.4.1 et l\'environnement d\'exécution Docker NVIDIA, si bien que le démarrage rapide avec pip fonctionne sans GPU. À savoir : la commande `libretranslate` n\'écoute que sur 127.0.0.1, utilise quatre threads et n\'a aucune limite de caractères ou de requêtes tant que vous n\'en définissez pas. Dans Docker, c\'est différent : le script d\'entrée de l\'image remplace la valeur par défaut 127.0.0.1 par 0.0.0.0 (toutes les interfaces) dans le conteneur, et le fichier `docker-compose.yml` du projet associe le port 5000:5000 sans indiquer d\'adresse d\'hôte (les deux lus dans le dépôt le 23 décembre 2026) ; une installation Docker peut donc être joignable depuis votre réseau tant que vous ne la restreignez pas. En production, le [guide d\'installation](https://docs.libretranslate.com/guides/installation/) recommande Gunicorn ou Docker pour éviter les fuites de mémoire.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité, licence et coût',
         content: [
-          '**Selon le README, LibreTranslate est entièrement auto-hébergé et traduit avec son propre moteur : sur votre serveur, le texte ne va que là où vous l\'envoyez.** Une fiche indépendante sur Localhosted souligne la différence : le texte saisi sur le site public est envoyé au service hébergé, alors qu\'un déploiement auto-hébergé le traite sur votre serveur. PromptQuorum n\'a examiné ni le trafic réseau ni ce que récupèrent les dépendances ; il s\'agit de la description du projet.',
+          '**Selon le README, LibreTranslate est entièrement auto-hébergé et traduit avec la bibliothèque Argos Translate : un serveur que vous exploitez traduit donc le texte sur votre propre machine.** Une fiche indépendante sur Localhosted souligne la différence : le texte saisi sur le site public est envoyé au service hébergé, alors qu\'un déploiement auto-hébergé le traite sur votre serveur. PromptQuorum n\'a examiné ni le trafic réseau ni ce que récupèrent les dépendances ; il s\'agit de la description du projet.',
           'Pour le service hébergé, la [politique de confidentialité](https://portal.libretranslate.com/privacy.html), mise à jour le 23 septembre 2025, indique qu\'il ne stocke ni ne journalise les textes traduits, qu\'il enregistre les adresses IP avec les clés d\'API pendant 2 jours pour prévenir les abus, qu\'il utilise Stripe pour les paiements et aucune technologie de suivi, même si des cookies peuvent contenir des données d\'authentification ou de détection de fraude. Elle donne une adresse postale à Saint-Pétersbourg, en Floride, aux États-Unis. Ce sont des déclarations du projet ; PromptQuorum n\'a pas pu les vérifier.',
           'Le logiciel est gratuit sous AGPL-3.0, licence qui impose des obligations si vous le modifiez et le proposez à d\'autres via un réseau : lisez donc d\'abord le texte de la licence ; une [politique de marque](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md) distincte encadre l\'usage du nom. Les clés d\'API hébergées sont payantes : le portail affiche trois offres à 14, 29 et 58 dollars US par mois, aucune clé gratuite, une garantie de remboursement de 7 jours et une limite de 2 000 caractères par appel. Sa FAQ indique que vous n\'avez rien à payer et pouvez héberger votre propre serveur, même si en exploiter un de performance équivalente peut coûter plus cher qu\'une clé.',
         ],
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Peut-il traduire des fichiers et détecter les langues ?',
-            a: 'La référence de l\'API liste `/translate_file` et `/detect`, et la source `auto` détecte la langue. Les paramètres de l\'instance publique, lus le 23 décembre 2026, indiquent ces formats de fichier : .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt et .pdf. Un serveur auto-hébergé peut désactiver la traduction de fichiers avec `--disable-files-translation`. PromptQuorum n\'a pas testé les formats.',
+            a: 'La référence de l\'API liste `/translate_file` et `/detect`, et la source `auto` détecte la langue. Les paramètres de l\'instance publique, lus le 23 décembre 2026, indiquent ces formats de fichier : .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt et .pdf. Un serveur auto-hébergé peut désactiver la traduction de fichiers avec `--disable-files-translation`. La liste d\'un serveur auto-hébergé peut différer. PromptQuorum n\'a pas testé les formats.',
           },
           {
             q: 'A-t-il besoin d\'un GPU ?',
@@ -1525,16 +1525,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**既定では、セルフホストのLibreTranslateは利用可能なすべての言語のサポートをインストールし、`--load-only`で読み込む言語を絞れます。** [ドキュメントの言語ページ](https://docs.libretranslate.com/guides/supported_languages/)には98の言語ペアとモデルサイズ（62〜272 MB）が載っており、英語から日本語、英語から韓国語はそれぞれ115 MBです（2026年12月23日に読み取り）。同日の公開サイトの言語一覧には言語コードが51個ありました。直接のペアがない場合、ドキュメントによればプログラムは通常は英語を経由し、[Argos TranslateのREADME](https://github.com/argosopentech/argos-translate)はその際に品質がいくらか下がると述べています。PromptQuorumはモデルサイズ、起動時間、翻訳品質を測定していません。',
           'ドキュメントにRAM、ディスク、CPUの要件の記載はありません。ホスティング事業者の[Railway](https://railway.com/deploy/libretranslate-translation)は、自社のテンプレートで次の目安を示しています（2026年12月23日に読み取り）：3言語で1 vCPU、RAM 2 GB、ストレージ1 GB、11言語で2 vCPU、4 GB、3 GB、30言語超でRAM 8 GB以上とストレージ約10 GB。これは第三者の数値でありプロジェクトのものではなく、PromptQuorumはテストしていません。',
-          'GPUによる高速化は、CUDA 12.4.1とNVIDIA Dockerランタイム向けの別のDocker Composeファイルで説明されているため、pipのクイックスタートはGPUなしで動きます。知っておきたい既定値：サーバーは127.0.0.1でのみ待ち受け、スレッドは4つで、設定するまで文字数やリクエスト数の制限はありません。本番運用については、[インストールガイド](https://docs.libretranslate.com/guides/installation/)がメモリリークを避けるためにGunicornまたはDockerでの実行を勧めています。',
+          'GPUによる高速化は、CUDA 12.4.1とNVIDIA Dockerランタイム向けの別のDocker Composeファイルで説明されているため、pipのクイックスタートはGPUなしで動きます。知っておきたい既定値：`libretranslate`コマンドは127.0.0.1でのみ待ち受け、スレッドは4つで、設定するまで文字数やリクエスト数の制限はありません。Dockerでは異なります。イメージのエントリポイントスクリプトが、コンテナ内で既定の127.0.0.1を0.0.0.0（すべてのインターフェース）に置き換え、プロジェクトの`docker-compose.yml`はホストのアドレスを指定せずにポート5000:5000を割り当てています（どちらもリポジトリで2026年12月23日に読み取り）。そのため、制限しない限り、Dockerでの導入はネットワークから到達できる場合があります。本番運用については、[インストールガイド](https://docs.libretranslate.com/guides/installation/)がメモリリークを避けるためにGunicornまたはDockerでの実行を勧めています。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシー、ライセンス、費用',
         content: [
-          '**READMEによれば、LibreTranslateは完全にセルフホスト型で、独自のエンジンで翻訳するため、自分のサーバーではテキストは送信先として指定した場所にしか行きません。** 独立した掲載であるLocalhostedは違いを指摘しています。公開サイトに入力したテキストはホスト型サービスに送られ、セルフホストの導入では自分のサーバーで処理されます。PromptQuorumはネットワーク通信や依存ライブラリが取得する内容を調べていないため、これはプロジェクト自身の説明です。',
+          '**READMEによれば、LibreTranslateは完全にセルフホスト型で、Argos Translateライブラリで翻訳するため、自分で運用するサーバーでは翻訳が自分のマシン上で行われます。** 独立した掲載であるLocalhostedは違いを指摘しています。公開サイトに入力したテキストはホスト型サービスに送られ、セルフホストの導入では自分のサーバーで処理されます。PromptQuorumはネットワーク通信や依存ライブラリが取得する内容を調べていないため、これはプロジェクト自身の説明です。',
           'ホスト型サービスについて、[プライバシーポリシー](https://portal.libretranslate.com/privacy.html)（2025年9月23日更新）は、翻訳テキストを保存もログ記録もしないこと、不正利用防止のためIPアドレスをAPIキーとともに2日間記録すること、決済にStripeを使うこと、トラッキング技術を使わないこと（ただしCookieに認証や不正検知のデータが含まれる場合があること）を述べています。住所として米国フロリダ州セントピーターズバーグの郵送先が記載されています。これらはプロジェクト自身の記載で、PromptQuorumは検証できていません。',
-          'ソフトウェアはAGPL-3.0で無料です。このライセンスは、改変してネットワーク経由で他者に提供する場合に義務を伴うため、事前にライセンス本文を読んでください。名称の使用には別の[商標ポリシー](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md)があります。ホスト型APIキーは有料で、ポータルには月額14ドル、29ドル、58ドルの3つのプラン、無料キーなし、7日間の返金保証、1回の呼び出しにつき2,000文字の上限が記載されています。ポータルのFAQは、料金を払う必要はなく自分のサーバーをホストできるとしつつ、同等の性能のサーバーを運用するほうがキーより高くつく場合があるとも述べています。',
+          'ソフトウェアはAGPL-3.0で無料です。このライセンスは、改変してネットワーク経由で他者に提供する場合に義務を伴うため、事前にライセンス本文を読んでください。名称の使用には別の[商標ポリシー](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md)があります。ホスト型APIキーは有料で、ポータルには月額14米ドル、29米ドル、58米ドルの3つのプラン、無料キーなし、7日間の返金保証、1回の呼び出しにつき2,000文字の上限が記載されています。ポータルのFAQは、料金を払う必要はなく自分のサーバーをホストできるとしつつ、同等の性能のサーバーを運用するほうがキーより高くつく場合があるとも述べています。',
         ],
       },
       tradeOffs: {
@@ -1660,7 +1660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ファイル翻訳や言語検出はできますか？',
-            a: 'APIリファレンスには`/translate_file`と`/detect`があり、ソースを`auto`にすると言語を検出します。2026年12月23日に読み取った公開インスタンスの設定には、.txt、.odt、.odp、.docx、.pptx、.epub、.html、.srt、.pdfのファイル形式が挙げられています。セルフホストのサーバーでは`--disable-files-translation`でファイル翻訳をオフにできます。PromptQuorumはこれらの形式をテストしていません。',
+            a: 'APIリファレンスには`/translate_file`と`/detect`があり、ソースを`auto`にすると言語を検出します。2026年12月23日に読み取った公開インスタンスの設定には、.txt、.odt、.odp、.docx、.pptx、.epub、.html、.srt、.pdfのファイル形式が挙げられています。セルフホストのサーバーでは`--disable-files-translation`でファイル翻訳をオフにできます。セルフホストのサーバーでは一覧が異なる場合があります。PromptQuorumはこれらの形式をテストしていません。',
           },
           {
             q: 'GPUは必要ですか？',
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LibreTranslateは完全に無料ですか？',
-            a: 'ソフトウェアはAGPL-3.0で無料で、セルフホストにかかるのは自分のサーバー費用だけです。libretranslate.comのホスト型APIは有料キーが必要で、[ポータル](https://portal.libretranslate.com)には月額14ドル、29ドル、58ドル、1回の呼び出しにつき2,000文字の上限、無料キーなしと記載されています（2026年12月23日に読み取り。ベンダーが米ドルで請求）。ポータルのFAQは、同じ性能のサーバーを運用する費用がキー1つより高くなることがあると述べています。AGPLはネットワークサービスに条件を課すため、先にライセンスを読んでください。これは法的助言ではありません。',
+            a: 'ソフトウェアはAGPL-3.0で無料で、セルフホストにかかるのは自分のサーバー費用だけです。libretranslate.comのホスト型APIは有料キーが必要で、[ポータル](https://portal.libretranslate.com)には月額14米ドル、29米ドル、58米ドル、1回の呼び出しにつき2,000文字の上限、無料キーなしと記載されています（2026年12月23日に読み取り。ベンダーが米ドルで請求）。ポータルのFAQは、同じ性能のサーバーを運用する費用がキー1つより高くなることがあると述べています。AGPLはネットワークサービスに条件を課すため、先にライセンスを読んでください。これは法的助言ではありません。',
           },
           {
             q: 'LibreTranslateをダウンロードして更新するには？',
@@ -1954,14 +1954,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**默认情况下，自托管的 LibreTranslate 会安装所有可用语言的支持，`--load-only` 可限制加载哪些语言。**文档的[语言页面](https://docs.libretranslate.com/guides/supported_languages/)列出 98 个语言对，模型大小为 62 至 272 MB，其中英语到日语、英语到韩语各为 115 MB（2026 年 12 月 23 日读取）。当天公开网站的语言列表有 51 个语言代码。没有直接语言对时，文档说程序通常会经由英语中转，[Argos Translate 的 README](https://github.com/argosopentech/argos-translate) 指出这会损失一些质量。PromptQuorum 没有测量模型大小、启动时间或翻译质量。',
           '文档没有写明内存、磁盘或 CPU 要求。托管服务商 [Railway](https://railway.com/deploy/libretranslate-translation) 在自己的模板中给出了参考配置（2026 年 12 月 23 日读取）：3 种语言需要 1 个 vCPU、2 GB 内存和 1 GB 存储；11 种语言需要 2 个 vCPU、4 GB 和 3 GB；30 多种语言需要至少 8 GB 内存和约 10 GB 存储。这些是第三方的数字，不是项目本身的，PromptQuorum 没有测试。',
-          'GPU 加速通过面向 CUDA 12.4.1 和 NVIDIA Docker 运行时的单独 Docker Compose 文件说明，因此 pip 快速入门无需 GPU 即可运行。需要了解的默认值：服务器只监听 127.0.0.1，使用四个线程，在你设置之前没有字符数或请求数限制。生产环境中，[安装指南](https://docs.libretranslate.com/guides/installation/)建议使用 Gunicorn 或 Docker，以避免内存泄漏。',
+          'GPU 加速通过面向 CUDA 12.4.1 和 NVIDIA Docker 运行时的单独 Docker Compose 文件说明，因此 pip 快速入门无需 GPU 即可运行。需要了解的默认值：`libretranslate` 命令只监听 127.0.0.1，使用四个线程，在你设置之前没有字符数或请求数限制。Docker 中则不同：镜像的入口脚本会在容器内把默认的 127.0.0.1 替换为 0.0.0.0（所有网络接口），项目的 `docker-compose.yml` 映射 5000:5000 端口且未指定主机地址（两者均于 2026 年 12 月 23 日在仓库中读取），因此除非你加以限制，Docker 安装可能可以从你的网络访问。生产环境中，[安装指南](https://docs.libretranslate.com/guides/installation/)建议使用 Gunicorn 或 Docker，以避免内存泄漏。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私、许可与费用',
         content: [
-          '**据 README，LibreTranslate 完全自托管并使用自己的引擎翻译，因此在你自己的服务器上，文本只会发送到你指定的地方。** 独立目录 Localhosted 指出了区别：在公开网站输入的文本会发送到托管服务，而自托管部署在你的服务器上处理文本。PromptQuorum 没有检查网络流量，也没有检查依赖项会获取什么，所以这是项目自己的说法。',
+          '**据 README，LibreTranslate 完全自托管，并使用 Argos Translate 库翻译，因此你自己运行的服务器会在你自己的机器上翻译文本。** 独立目录 Localhosted 指出了区别：在公开网站输入的文本会发送到托管服务，而自托管部署在你的服务器上处理文本。PromptQuorum 没有检查网络流量，也没有检查依赖项会获取什么，所以这是项目自己的说法。',
           '关于托管服务，[隐私政策](https://portal.libretranslate.com/privacy.html)（2025 年 9 月 23 日更新）称其不存储也不记录翻译文本，会把 IP 地址与 API 密钥一起记录 2 天以防滥用，使用 Stripe 处理付款，不使用跟踪技术，但 Cookie 可能包含身份验证或欺诈检测数据。政策中给出了美国佛罗里达州圣彼得堡的邮寄地址。这些是项目自己的声明，PromptQuorum 无法验证。',
           '软件在 AGPL-3.0 下免费；如果你修改后通过网络提供给他人，该许可证会带来相应义务，请先阅读许可证文本；名称的使用另有[商标政策](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md)。托管 API 密钥需要付费：门户列出三个方案，每月 $14、$29 和 $58，没有免费密钥，提供 7 天退款保证，每次调用限 2,000 个字符。门户的 FAQ 称你无需付费，可以自己托管服务器，但要达到同等性能，自建服务器的成本可能高于购买一个密钥。',
         ],
@@ -2089,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '能翻译文件和检测语言吗？',
-            a: 'API 参考列出了 `/translate_file` 和 `/detect`，源语言设为 `auto` 即可检测语言。2026 年 12 月 23 日读取的公开实例设置列出了这些文件格式：.txt、.odt、.odp、.docx、.pptx、.epub、.html、.srt 和 .pdf。自托管服务器可用 `--disable-files-translation` 关闭文件翻译。PromptQuorum 没有测试这些格式。',
+            a: 'API 参考列出了 `/translate_file` 和 `/detect`，源语言设为 `auto` 即可检测语言。2026 年 12 月 23 日读取的公开实例设置列出了这些文件格式：.txt、.odt、.odp、.docx、.pptx、.epub、.html、.srt 和 .pdf。自托管服务器可用 `--disable-files-translation` 关闭文件翻译。自托管服务器的列表可能不同。PromptQuorum 没有测试这些格式。',
           },
           {
             q: '需要 GPU 吗？',
@@ -2196,7 +2196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux',
     ],
-    leadAnswerBlock: '**LibreTranslate es un servidor de traducción gratuito y de código abierto (AGPL-3.0) con interfaz web y API REST; según su README se autoaloja y usa Argos Translate.** La versión 1.11.0 es del 14 de diciembre de 2026. Basado en fuentes leídas el 23 de diciembre, sin pruebas.',
+    leadAnswerBlock: '**LibreTranslate es un servidor de traducción gratuito y de código abierto (AGPL-3.0) con interfaz web y API REST; según su README se autoaloja y usa Argos Translate.** Versión 1.11.0, del 14 de diciembre de 2026. Fuentes escritas leídas el 23 de diciembre de 2026, sin pruebas propias.',
     quickAnswerTop: {
       es: {
         question: '¿Es LibreTranslate una herramienta de traducción local?',
@@ -2296,7 +2296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirlo': '[github.com/LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate): AGPL-3.0',
           },
         ],
-        note: 'Versión actual **1.11.0**, publicada el 14 de diciembre de 2026 ([versiones de GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), leídas el 23 de diciembre de 2026); el repositorio se modificó por última vez el 22 de diciembre de 2026. Necesitas un terminal y Python o Docker. PromptQuorum no encontró ningún .dmg, .exe, ficha de tienda ni archivo adjunto en las versiones. La política de privacidad se refiere al servicio alojado, no a tu propio servidor.',
+        note: 'Versión actual **1.11.0**, publicada el 14 de diciembre de 2026 ([versiones de GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), leídas el 23 de diciembre de 2026); el repositorio se modificó por última vez el 22 de diciembre de 2026. Necesitas una terminal y Python o Docker. PromptQuorum no encontró ningún .dmg, .exe, ficha de tienda ni archivo adjunto en las versiones. La política de privacidad se refiere al servicio alojado, no a tu propio servidor.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2383,14 +2383,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Por defecto, un LibreTranslate autoalojado instala la compatibilidad con todos los idiomas disponibles, y `--load-only` limita cuáles se cargan.** La [página de idiomas de la documentación](https://docs.libretranslate.com/guides/supported_languages/) enumera 98 pares de idiomas con modelos de 62 a 272 MB, entre ellos 115 MB cada uno para inglés a japonés e inglés a coreano (leída el 23 de diciembre de 2026). La lista de idiomas del sitio público mostraba ese día 51 códigos de idioma. Cuando no existe un par directo, la documentación dice que el programa suele pasar por el inglés, y el [README de Argos Translate](https://github.com/argosopentech/argos-translate) señala cierta pérdida de calidad. PromptQuorum no midió el tamaño de los modelos, el tiempo de arranque ni la calidad de traducción.',
           'La documentación no indica requisitos de RAM, disco ni CPU. [Railway](https://railway.com/deploy/libretranslate-translation), un proveedor de alojamiento, da en su propia plantilla cifras orientativas (leídas el 23 de diciembre de 2026): 1 vCPU, 2 GB de RAM y 1 GB de almacenamiento para 3 idiomas; 2 vCPU, 4 GB y 3 GB para 11 idiomas; al menos 8 GB de RAM y unos 10 GB de almacenamiento para más de 30 idiomas. Son cifras de un tercero, no del proyecto, y PromptQuorum no las probó.',
-          'La aceleración por GPU se describe con un archivo Docker Compose aparte para CUDA 12.4.1 y el entorno de ejecución de NVIDIA para Docker, así que el inicio rápido con pip funciona sin GPU. Conviene saber que el servidor solo escucha en 127.0.0.1, usa cuatro hilos y no tiene límites de caracteres ni de solicitudes hasta que los configures. Para producción, la [guía de instalación](https://docs.libretranslate.com/guides/installation/) recomienda Gunicorn o Docker para evitar fugas de memoria.',
+          'La aceleración por GPU se describe con un archivo Docker Compose aparte para CUDA 12.4.1 y el entorno de ejecución de NVIDIA para Docker, así que el inicio rápido con pip funciona sin GPU. Conviene saber que el comando `libretranslate` solo escucha en 127.0.0.1, usa cuatro hilos y no tiene límites de caracteres ni de solicitudes hasta que los configures. En Docker es distinto: el script de entrada de la imagen sustituye el valor por defecto 127.0.0.1 por 0.0.0.0 (todas las interfaces) dentro del contenedor, y el `docker-compose.yml` del proyecto asigna el puerto 5000:5000 sin indicar una dirección del anfitrión (ambos leídos en el repositorio el 23 de diciembre de 2026), así que una instalación con Docker puede ser accesible desde tu red si no la restringes. Para producción, la [guía de instalación](https://docs.libretranslate.com/guides/installation/) recomienda Gunicorn o Docker para evitar fugas de memoria.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad, licencia y costes',
         content: [
-          '**Según el README, LibreTranslate está totalmente autoalojado y traduce con su propio motor, de modo que en tu propio servidor el texto solo va adonde tú lo envíes.** Una ficha independiente en Localhosted señala la diferencia: el texto escrito en el sitio público va al servicio alojado, mientras que una instalación autoalojada lo procesa en tu servidor. PromptQuorum no examinó el tráfico de red ni lo que obtienen las dependencias, así que esta es la descripción del propio proyecto.',
+          '**Según el README, LibreTranslate está totalmente autoalojado y traduce con la biblioteca Argos Translate, de modo que un servidor que ejecutas tú traduce el texto en tu propia máquina.** Una ficha independiente en Localhosted señala la diferencia: el texto escrito en el sitio público va al servicio alojado, mientras que una instalación autoalojada lo procesa en tu servidor. PromptQuorum no examinó el tráfico de red ni lo que obtienen las dependencias, así que esta es la descripción del propio proyecto.',
           'Sobre el servicio alojado, la [política de privacidad](https://portal.libretranslate.com/privacy.html), actualizada el 23 de septiembre de 2025, dice que no almacena ni registra los textos traducidos, que registra las direcciones IP junto con las claves de API durante 2 días para evitar abusos, que usa Stripe para los pagos y que no usa tecnologías de seguimiento, aunque las cookies pueden contener datos de autenticación o de detección de fraude. Indica una dirección postal en San Petersburgo, Florida, Estados Unidos. Son declaraciones del proyecto; PromptQuorum no pudo verificarlas.',
           'El software es gratuito bajo la AGPL-3.0, que impone obligaciones si lo modificas y lo ofreces a otros por red, así que lee primero el texto de la licencia; una [política de marcas](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md) aparte regula el uso del nombre. Las claves de la API alojada son de pago: el portal enumera tres planes a 14, 29 y 58 dólares estadounidenses al mes, sin claves gratuitas, con garantía de devolución de 7 días y un límite de 2.000 caracteres por llamada. Sus preguntas frecuentes dicen que no tienes que pagar y que puedes alojar tu propio servidor, aunque mantener uno con el mismo rendimiento puede costar más que una clave.',
         ],
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puede traducir archivos y detectar idiomas?',
-            a: 'La referencia de la API enumera `/translate_file` y `/detect`, y el origen `auto` detecta el idioma. Los ajustes de la instancia pública, leídos el 23 de diciembre de 2026, enumeran estos formatos de archivo: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt y .pdf. Un servidor autoalojado puede desactivar la traducción de archivos con `--disable-files-translation`. PromptQuorum no probó los formatos.',
+            a: 'La referencia de la API enumera `/translate_file` y `/detect`, y el origen `auto` detecta el idioma. Los ajustes de la instancia pública, leídos el 23 de diciembre de 2026, enumeran estos formatos de archivo: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt y .pdf. Un servidor autoalojado puede desactivar la traducción de archivos con `--disable-files-translation`. La lista de un servidor autoalojado puede diferir. PromptQuorum no probó los formatos.',
           },
           {
             q: '¿Necesita una GPU?',
@@ -2625,11 +2625,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Windows PC',
       'Linux',
     ],
-    leadAnswerBlock: '**O LibreTranslate é um servidor de tradução gratuito e de código aberto (AGPL-3.0) com interface web e API REST; segundo o README, é auto-hospedado e usa o Argos Translate.** Versão 1.11.0, de 14 de dezembro de 2026. Baseado em fontes lidas em 23 de dezembro, sem testes.',
+    leadAnswerBlock: '**O LibreTranslate é um servidor de tradução gratuito e de código aberto (AGPL-3.0) com interface web e API REST; segundo o README, é auto-hospedado e usa Argos Translate.** Versão 1.11.0, de 14 de dezembro de 2026. Fontes escritas lidas em 23 de dezembro de 2026, sem testes.',
     quickAnswerTop: {
       pt: {
         question: 'O LibreTranslate é uma ferramenta de tradução local?',
-        answer: 'Sim, se você mesmo o hospedar: o README o descreve como totalmente auto-hospedado, e a documentação o executa na sua própria máquina com modelos do Argos Translate, então o texto fica no seu servidor. O site público e a API paga, por outro lado, são o serviço hospedado do projeto, para onde o texto é enviado. O PromptQuorum não inspecionou o tráfego de rede nem testou nenhum dos dois, então esta é a descrição do próprio projeto.',
+        answer: 'Sim, se você mesmo o hospedar: o README o descreve como totalmente auto-hospedado, e a documentação o executa na sua própria máquina com modelos do Argos Translate, então o texto fica no seu servidor. O site público e a API paga, por outro lado, são o serviço hospedado do projeto, para onde o texto é enviado. A PromptQuorum não inspecionou o tráfego de rede nem testou nenhum dos dois, então esta é a descrição do próprio projeto.',
         bullets: [
           'É um servidor, não um aplicativo de desktop: instale com `pip install libretranslate` ou Docker, inicie e abra `http://localhost:5000`.',
           'Segundo a documentação, a API REST cobre tradução, detecção de idioma, tradução de arquivos e listas de idiomas; não é preciso chave de API, a menos que você ative a verificação de chaves.',
@@ -2812,14 +2812,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Por padrão, um LibreTranslate auto-hospedado instala suporte a todos os idiomas disponíveis, e `--load-only` limita quais são carregados.** A [página de idiomas da documentação](https://docs.libretranslate.com/guides/supported_languages/) lista 98 pares de idiomas com modelos de 62 a 272 MB, incluindo 115 MB cada para inglês para japonês e inglês para coreano (lida em 23 de dezembro de 2026). A lista de idiomas do site público mostrava nesse dia 51 códigos de idioma. Quando não existe par direto, a documentação diz que o programa costuma passar pelo inglês, e o [README do Argos Translate](https://github.com/argosopentech/argos-translate) aponta alguma perda de qualidade. A PromptQuorum não mediu o tamanho dos modelos, o tempo de inicialização nem a qualidade da tradução.',
           'A documentação não informa requisitos de RAM, disco nem CPU. A [Railway](https://railway.com/deploy/libretranslate-translation), um provedor de hospedagem, dá em seu próprio modelo valores de referência (lidos em 23 de dezembro de 2026): 1 vCPU, 2 GB de RAM e 1 GB de armazenamento para 3 idiomas; 2 vCPU, 4 GB e 3 GB para 11 idiomas; pelo menos 8 GB de RAM e cerca de 10 GB de armazenamento para mais de 30 idiomas. São números de um terceiro, não do projeto, e a PromptQuorum não os testou.',
-          'A aceleração por GPU é descrita com um arquivo Docker Compose separado para CUDA 12.4.1 e o runtime NVIDIA do Docker, então o início rápido com pip roda sem GPU. Vale saber: o servidor escuta apenas em 127.0.0.1, usa quatro threads e não tem limites de caracteres ou de requisições até você defini-los. Para produção, o [guia de instalação](https://docs.libretranslate.com/guides/installation/) recomenda Gunicorn ou Docker para evitar vazamentos de memória.',
+          'A aceleração por GPU é descrita com um arquivo Docker Compose separado para CUDA 12.4.1 e o runtime NVIDIA do Docker, então o início rápido com pip roda sem GPU. Vale saber: o comando `libretranslate` escuta apenas em 127.0.0.1, usa quatro threads e não tem limites de caracteres ou de requisições até você defini-los. No Docker é diferente: o script de entrada da imagem troca o valor padrão 127.0.0.1 por 0.0.0.0 (todas as interfaces) dentro do contêiner, e o `docker-compose.yml` do projeto mapeia a porta 5000:5000 sem indicar um endereço do host (ambos lidos no repositório em 23 de dezembro de 2026), então uma instalação com Docker pode ficar acessível pela sua rede se você não a restringir. Para produção, o [guia de instalação](https://docs.libretranslate.com/guides/installation/) recomenda Gunicorn ou Docker para evitar vazamentos de memória.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade, licença e custos',
         content: [
-          '**Segundo o README, o LibreTranslate é totalmente auto-hospedado e traduz com seu próprio mecanismo, de modo que, no seu próprio servidor, o texto só vai para onde você o enviar.** Uma página independente no Localhosted aponta a diferença: o texto digitado no site público vai para o serviço hospedado, enquanto uma instalação auto-hospedada o processa no seu servidor. O PromptQuorum não examinou o tráfego de rede nem o que as dependências buscam, então esta é a descrição do próprio projeto.',
+          '**Segundo o README, o LibreTranslate é totalmente auto-hospedado e traduz com a biblioteca Argos Translate, de modo que um servidor que você executa traduz o texto na sua própria máquina.** Uma página independente no Localhosted aponta a diferença: o texto digitado no site público vai para o serviço hospedado, enquanto uma instalação auto-hospedada o processa no seu servidor. A PromptQuorum não examinou o tráfego de rede nem o que as dependências buscam, então esta é a descrição do próprio projeto.',
           'Sobre o serviço hospedado, a [política de privacidade](https://portal.libretranslate.com/privacy.html), atualizada em 23 de setembro de 2025, diz que ele não armazena nem registra os textos traduzidos, registra endereços IP junto com chaves de API por 2 dias para evitar abusos, usa o Stripe para pagamentos e não usa tecnologias de rastreamento, embora cookies possam conter dados de autenticação ou de detecção de fraude. Ela informa um endereço postal em São Petersburgo, Flórida, Estados Unidos. São declarações do projeto; o PromptQuorum não pôde verificá-las.',
           'O software é gratuito sob a AGPL-3.0, que impõe obrigações se você o modificar e o oferecer a outras pessoas por rede, então leia primeiro o texto da licença; uma [política de marca](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md) à parte regula o uso do nome. As chaves da API hospedada são pagas: o portal lista três planos a 14, 29 e 58 dólares americanos por mês, sem chaves gratuitas, com garantia de reembolso de 7 dias e limite de 2.000 caracteres por chamada. O FAQ do portal diz que você não precisa pagar e pode hospedar seu próprio servidor, embora manter um com o mesmo desempenho possa custar mais do que uma chave.',
         ],
@@ -2924,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quem não deve usar o LibreTranslate',
         items: [
           '**Quem quer um app de clique duplo.** Não há instalador; a configuração usa pip ou Docker.',
-          '**Leitores que precisam de qualidade comprovada.** O PromptQuorum não testou precisão nem velocidade.',
+          '**Leitores que precisam de qualidade comprovada.** A PromptQuorum não testou precisão nem velocidade.',
           '**Quem quer uma API hospedada gratuita.** O portal oferece planos pagos e nenhuma chave gratuita.',
           '**Usuários de celular.** Veja o On-Device AI Translator para iPhone.',
         ],
@@ -2947,7 +2947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ele traduz arquivos e detecta idiomas?',
-            a: 'A referência da API lista `/translate_file` e `/detect`, e a origem `auto` detecta o idioma. As configurações da instância pública, lidas em 23 de dezembro de 2026, listam estes formatos de arquivo: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt e .pdf. Um servidor auto-hospedado pode desativar a tradução de arquivos com `--disable-files-translation`. A PromptQuorum não testou os formatos.',
+            a: 'A referência da API lista `/translate_file` e `/detect`, e a origem `auto` detecta o idioma. As configurações da instância pública, lidas em 23 de dezembro de 2026, listam estes formatos de arquivo: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt e .pdf. Um servidor auto-hospedado pode desativar a tradução de arquivos com `--disable-files-translation`. A lista de um servidor auto-hospedado pode diferir. A PromptQuorum não testou os formatos.',
           },
           {
             q: 'Precisa de GPU?',
@@ -3239,16 +3239,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'اللغات والنماذج والعتاد',
         content: [
-          '**افتراضيًا يثبّت LibreTranslate المستضاف ذاتيًا دعم كل اللغات المتاحة، ويحدّ `--load-only` اللغات التي تُحمَّل.** تسرد [صفحة اللغات في الوثائق](https://docs.libretranslate.com/guides/supported_languages/) 98 زوج لغات بأحجام نماذج من 62 إلى 272 MB، منها 115 MB لكل من الإنجليزية إلى اليابانية والإنجليزية إلى الكورية (قُرئت في 23 ديسمبر 2026). وأظهرت قائمة اللغات في الموقع العام في ذلك اليوم 51 رمز لغة. وحين لا يوجد زوج مباشر تقول الوثائق إن البرنامج يمر عادة عبر الإنجليزية، ويشير [README الخاص بـ Argos Translate](https://github.com/argosopentech/argos-translate) إلى فقدان بعض الجودة عندها. لم يقس PromptQuorum أحجام النماذج ولا زمن البدء ولا جودة الترجمة.',
+          '**افتراضيًا يثبّت LibreTranslate المستضاف ذاتيًا دعم كل اللغات المتاحة، ويحدّ `--load-only` اللغات التي تُحمَّل.** تسرد [صفحة اللغات في الوثائق](https://docs.libretranslate.com/guides/supported_languages/) 98 زوجًا من اللغات بأحجام نماذج من 62 إلى 272 MB، منها 115 MB لكل من الإنجليزية إلى اليابانية والإنجليزية إلى الكورية (قُرئت في 23 ديسمبر 2026). وأظهرت قائمة اللغات في الموقع العام في ذلك اليوم 51 رمز لغة. وحين لا يوجد زوج مباشر تقول الوثائق إن البرنامج يمر عادة عبر الإنجليزية، ويشير [README الخاص بـ Argos Translate](https://github.com/argosopentech/argos-translate) إلى فقدان بعض الجودة عندها. لم يقس PromptQuorum أحجام النماذج ولا زمن البدء ولا جودة الترجمة.',
           'لا تذكر الوثائق أي متطلب للذاكرة أو القرص أو المعالج. ويعطي مزوّد الاستضافة [Railway](https://railway.com/deploy/libretranslate-translation) في قالبه الخاص أرقامًا استرشادية (قُرئت في 23 ديسمبر 2026): معالج افتراضي واحد وذاكرة 2 GB وتخزين 1 GB لثلاث لغات؛ ومعالجان و4 GB و3 GB لإحدى عشرة لغة؛ وذاكرة لا تقل عن 8 GB وتخزين نحو 10 GB لأكثر من 30 لغة. هذه أرقام طرف ثالث لا أرقام المشروع، ولم يختبرها PromptQuorum.',
-          'ويُوصف تسريع GPU عبر ملف Docker Compose منفصل لـ CUDA 12.4.1 وبيئة Docker من NVIDIA، لذا يعمل البدء السريع بـ pip دون GPU. قيم افتراضية تستحق المعرفة: يستمع الخادم على 127.0.0.1 فقط، ويستخدم 4 خيوط، ولا يفرض حدًّا للأحرف أو الطلبات حتى تضبطه. وللإنتاج يوصي [دليل التثبيت](https://docs.libretranslate.com/guides/installation/) بتشغيله عبر Gunicorn أو Docker لتفادي تسرّب الذاكرة.',
+          'ويُوصف تسريع GPU عبر ملف Docker Compose منفصل لـ CUDA 12.4.1 وبيئة Docker من NVIDIA، لذا يعمل البدء السريع بـ pip دون GPU. قيم افتراضية تستحق المعرفة: يستمع الأمر `libretranslate` على 127.0.0.1 فقط، ويستخدم 4 خيوط، ولا يفرض حدًّا للأحرف أو الطلبات حتى تضبطه. أما في Docker فالأمر مختلف: يستبدل سكربت نقطة الدخول في الصورة القيمة الافتراضية 127.0.0.1 بالقيمة 0.0.0.0 (كل الواجهات) داخل الحاوية، ويربط ملف `docker-compose.yml` الخاص بالمشروع المنفذ 5000:5000 دون تحديد عنوان للمضيف (قُرئ الاثنان في المستودع في 23 ديسمبر 2026)، لذا قد يكون تثبيت Docker متاحًا من شبكتك ما لم تقيّده. وللإنتاج يوصي [دليل التثبيت](https://docs.libretranslate.com/guides/installation/) بتشغيله عبر Gunicorn أو Docker لتفادي تسرّب الذاكرة.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
-          '**بحسب README، LibreTranslate مستضاف ذاتيًا بالكامل ويترجم بمحركه الخاص، لذا على خادمك لا يذهب النص إلا إلى حيث ترسله.** ويشير إدراج مستقل في Localhosted إلى الفرق: النص المكتوب في الموقع العام يذهب إلى الخدمة المستضافة، بينما يعالجه النشر الذاتي على خادمك. لم يفحص PromptQuorum حركة الشبكة ولا ما تجلبه الاعتماديات، لذلك هذا وصف المشروع نفسه.',
+          '**بحسب README، LibreTranslate مستضاف ذاتيًا بالكامل ويترجم بمكتبة Argos Translate، لذا يترجم الخادم الذي تشغّله النص على جهازك أنت.** ويشير إدراج مستقل في Localhosted إلى الفرق: النص المكتوب في الموقع العام يذهب إلى الخدمة المستضافة، بينما يعالجه النشر الذاتي على خادمك. لم يفحص PromptQuorum حركة الشبكة ولا ما تجلبه الاعتماديات، لذلك هذا وصف المشروع نفسه.',
           'وبالنسبة للخدمة المستضافة، تقول [سياسة الخصوصية](https://portal.libretranslate.com/privacy.html)، المحدّثة في 23 سبتمبر 2025، إنها لا تخزّن نصوص الترجمة ولا تسجّلها، وتسجّل عناوين IP مع مفاتيح API لمدة يومين لمنع إساءة الاستخدام، وتستخدم Stripe للمدفوعات، ولا تستخدم تقنيات تتبع، وإن كان يمكن أن تحمل ملفات تعريف الارتباط بيانات مصادقة أو كشف احتيال. وتذكر عنوانًا بريديًا في سانت بطرسبرغ بولاية فلوريدا في الولايات المتحدة. هذه تصريحات المشروع، ولم يستطع PromptQuorum التحقق منها.',
           'البرنامج مجاني بترخيص AGPL-3.0، وهو يفرض التزامات إذا عدّلته وقدّمته للآخرين عبر الشبكة، لذا اقرأ نص الترخيص أولًا؛ وتنظّم [سياسة علامة تجارية](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md) منفصلة استخدام الاسم. أما مفاتيح API المستضافة فمدفوعة: تعرض البوابة ثلاث خطط بسعر 14 و29 و58 دولارًا أمريكيًا شهريًا، بلا مفاتيح مجانية، مع ضمان استرداد خلال 7 أيام وحدّ 2,000 حرف لكل استدعاء. وتقول أسئلتها الشائعة إنك لست مضطرًا للدفع ويمكنك استضافة خادمك الخاص، وإن كان تشغيل خادم بالأداء نفسه قد يكلّف أكثر من مفتاح.',
         ],
@@ -3368,7 +3368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل LibreTranslate هو نفسه Argos Translate؟',
-            a: 'لا. Argos Translate هو مكتبة الترجمة المفتوحة المصدر التي تشغّل محرك LibreTranslate؛ ويضيف LibreTranslate واجهة الويب وREST API والحدود. وكلٌّ منهما مشروع مستقل.',
+            a: 'لا. Argos Translate هي مكتبة الترجمة المفتوحة المصدر التي تشغّل محرك LibreTranslate؛ ويضيف LibreTranslate واجهة الويب وREST API والحدود. وكلٌّ منهما مشروع مستقل.',
           },
           {
             q: 'هل أحتاج إلى مفتاح API؟',
@@ -3376,7 +3376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يترجم الملفات ويكشف اللغات؟',
-            a: 'يسرد مرجع API المسارين `/translate_file` و`/detect`، ويكشف ضبط المصدر على `auto` اللغة. وتسرد إعدادات النسخة العامة، التي قُرئت في 23 ديسمبر 2026، هذه الصيغ: ‎.txt و.odt و.odp و.docx و.pptx و.epub و.html و.srt و.pdf. ويمكن للخادم المستضاف ذاتيًا تعطيل ترجمة الملفات بـ `--disable-files-translation`. لم يختبر PromptQuorum هذه الصيغ.',
+            a: 'يسرد مرجع API المسارين `/translate_file` و`/detect`، ويكشف ضبط المصدر على `auto` اللغة. وتسرد إعدادات النسخة العامة، التي قُرئت في 23 ديسمبر 2026، هذه الصيغ: ‎.txt و.odt و.odp و.docx و.pptx و.epub و.html و.srt و.pdf. ويمكن للخادم المستضاف ذاتيًا تعطيل ترجمة الملفات بـ `--disable-files-translation`. قد تختلف قائمة الخادم المستضاف ذاتيًا. لم يختبر PromptQuorum هذه الصيغ.',
           },
           {
             q: 'هل يحتاج إلى GPU؟',
@@ -3635,7 +3635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**LibreTranslate는 직접 운영하는 번역 서비스이며, 자체 번역 모델이 아닙니다.** README는 이를 완전히 셀프 호스팅하는 무료 오픈소스 기계 번역 API로 설명하며, 다른 API와 달리 Google이나 Azure 같은 독점 소프트웨어에 의존하지 않는다고 밝힙니다. 엔진은 오픈소스 [Argos Translate](https://github.com/argosopentech/argos-translate) 라이브러리이며, 이는 [Argos Translate 리뷰](/ko/power-local-llm/argos-translate-review)에서 따로 다룹니다. LibreTranslate는 그 위에 웹 인터페이스, REST API, 요청 제한을 더합니다.',
           'API 문서에는 번역, 언어 감지, 파일 번역, 언어 목록, 제안, 상태 점검용 엔드포인트가 나와 있습니다. 원본 언어를 `auto`로 두면 언어를 감지하고, `format`을 `html`로 두면 마크업을 유지하며, `alternatives`는 추가 후보를 돌려줍니다. 선택 설정으로는 글자 수 제한, 클라이언트별 요청 제한, API 키, 웹 인터페이스를 끄는 스위치, 번역 캐시가 있습니다.',
-          '이 프로젝트는 커뮤니티가 만듭니다. 웹사이트에는 LibreTranslate Contributors가 표기되어 있고 인터페이스는 Weblate로 번역됩니다. 같은 이름이 프로젝트 자체 사이트에서 운영하는 유료 호스팅 API에도 쓰입니다. 독립 디렉터리 [Localhosted](https://localhosted.com/libretranslate)의 등록 정보는 프로젝트가 인수하지 않았습니다. 이 리뷰는 문서화된 자료만 바탕으로 했고 직접 테스트하지 않았으므로 번역 품질과 속도는 평가하지 않습니다.',
+          '이 프로젝트는 커뮤니티가 만듭니다. 웹사이트에는 LibreTranslate Contributors가 표기되어 있고 인터페이스는 Weblate로 번역됩니다. 같은 이름이 프로젝트 자체 사이트에서 운영하는 유료 호스팅 API에도 쓰입니다. 독립 디렉터리 [Localhosted](https://localhosted.com/libretranslate)의 등록 정보는 프로젝트 측에서 아직 소유권을 신청하지 않은 상태입니다. 이 리뷰는 문서화된 자료만 바탕으로 했고 직접 테스트하지 않았으므로 번역 품질과 속도는 평가하지 않습니다.',
           '1.10.0 버전(2026년 11월 24일)은 [릴리스 노트](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0)에 따르면 용어집을 추가했고, [API 문서](https://docs.libretranslate.com/guides/api_usage/)는 최대 200개 항목을 담는 `glossary` 매개변수를 설명합니다. 문서는 또한 [MCP 서버](https://docs.libretranslate.com/guides/mcp_server/)(npm 패키지 `@libretranslate/mcp`)를 설명하는데, 기본 주소는 호스팅 서비스인 [libretranslate.com](https://libretranslate.com)이며 그곳에서는 API 키가 필요합니다. 또 Discourse 플러그인과 Firefox 확장 같은 [연동](https://docs.libretranslate.com/guides/integrations/)을 나열합니다. PromptQuorum은 이 페이지들을 2026년 12월 23일에 읽었고 이 기능들은 테스트하지 않았습니다.',
         ],
       },
@@ -3652,7 +3652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '서버 시작',
-            whyItMatters: '`libretranslate`를 실행합니다. 기본적으로 127.0.0.1의 5000번 포트에서 대기합니다. `--load-only en,ko`를 붙이면 불러오는 언어가 줄어 더 빨리 시작합니다.문서의 언어 페이지에는 영어와 한국어 사이의 모델(113~115 MB)이 나와 있습니다.',
+            whyItMatters: '`libretranslate`를 실행합니다. 기본적으로 127.0.0.1의 5000번 포트에서 대기합니다. `--load-only en,ko`를 붙이면 불러오는 언어가 줄어 더 빨리 시작합니다. 문서의 언어 페이지에는 영어와 한국어 사이의 모델(113~115 MB)이 나와 있습니다.',
           },
           {
             title: '웹 인터페이스 열기',
@@ -3670,16 +3670,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**기본적으로 셀프 호스팅 LibreTranslate는 사용 가능한 모든 언어의 지원을 설치하며, `--load-only`로 불러올 언어를 제한할 수 있습니다.** [문서의 언어 페이지](https://docs.libretranslate.com/guides/supported_languages/)에는 98개 언어 쌍과 62~272 MB의 모델 크기가 나와 있으며, 영어에서 일본어, 영어에서 한국어는 각각 115 MB입니다(2026년 12월 23일에 읽음). 같은 날 공개 사이트의 언어 목록에는 언어 코드가 51개 있었습니다. 직접 쌍이 없으면 문서에 따라 프로그램은 보통 영어를 거치며, [Argos Translate README](https://github.com/argosopentech/argos-translate)는 이때 품질이 어느 정도 떨어진다고 밝힙니다. PromptQuorum은 모델 크기, 시작 시간, 번역 품질을 측정하지 않았습니다.',
           '문서에는 RAM, 디스크, CPU 요구 사항이 없습니다. 호스팅 업체 [Railway](https://railway.com/deploy/libretranslate-translation)는 자체 템플릿에서 참고 사양을 제시합니다(2026년 12월 23일에 읽음). 3개 언어에 1 vCPU, RAM 2 GB, 저장소 1 GB, 11개 언어에 2 vCPU, 4 GB, 3 GB, 30개 이상의 언어에 RAM 8 GB 이상과 저장소 약 10 GB입니다. 이는 프로젝트가 아닌 제3자의 수치이며 PromptQuorum은 테스트하지 않았습니다.',
-          'GPU 가속은 CUDA 12.4.1과 NVIDIA Docker 런타임용 별도 Docker Compose 파일로 설명되어 있어, pip 빠른 시작은 GPU 없이 실행됩니다. 알아 둘 기본값: 서버는 127.0.0.1에서만 대기하고, 스레드 4개를 사용하며, 설정하기 전에는 글자 수나 요청 수 제한이 없습니다. 프로덕션에서는 [설치 가이드](https://docs.libretranslate.com/guides/installation/)가 메모리 누수를 피하기 위해 Gunicorn 또는 Docker로 실행하라고 권합니다.',
+          'GPU 가속은 CUDA 12.4.1과 NVIDIA Docker 런타임용 별도 Docker Compose 파일로 설명되어 있어, pip 빠른 시작은 GPU 없이 실행됩니다. 알아 둘 기본값: `libretranslate` 명령은 127.0.0.1에서만 대기하고, 스레드 4개를 사용하며, 설정하기 전에는 글자 수나 요청 수 제한이 없습니다. Docker에서는 다릅니다. 이미지의 진입 스크립트가 컨테이너 안에서 기본값 127.0.0.1을 0.0.0.0(모든 인터페이스)으로 바꾸고, 프로젝트의 `docker-compose.yml`은 호스트 주소를 지정하지 않고 5000:5000 포트를 연결합니다(둘 다 2026년 12월 23일에 저장소에서 읽음). 따라서 제한하지 않으면 Docker 설치는 네트워크에서 접근될 수 있습니다. 프로덕션에서는 [설치 가이드](https://docs.libretranslate.com/guides/installation/)가 메모리 누수를 피하기 위해 Gunicorn 또는 Docker로 실행하라고 권합니다.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보, 라이선스, 비용',
         content: [
-          '**README에 따르면 LibreTranslate는 완전히 셀프 호스팅이며 자체 엔진으로 번역하므로, 내 서버에서는 텍스트가 내가 보낸 곳으로만 갑니다.** 독립 등록 정보인 Localhosted는 그 차이를 짚습니다. 공개 웹사이트에 입력한 텍스트는 호스팅 서비스로 가고, 셀프 호스팅 배포는 내 서버에서 처리합니다. PromptQuorum은 네트워크 트래픽이나 의존성이 가져오는 내용을 검사하지 않았으므로 이는 프로젝트 자체의 설명입니다.',
+          '**README에 따르면 LibreTranslate는 완전히 셀프 호스팅이며 Argos Translate 라이브러리로 번역하므로, 내가 운영하는 서버는 텍스트를 내 컴퓨터에서 번역합니다.** 독립 등록 정보인 Localhosted는 그 차이를 짚습니다. 공개 웹사이트에 입력한 텍스트는 호스팅 서비스로 가고, 셀프 호스팅 배포는 내 서버에서 처리합니다. PromptQuorum은 네트워크 트래픽이나 의존성이 가져오는 내용을 검사하지 않았으므로 이는 프로젝트 자체의 설명입니다.',
           '호스팅 서비스에 대해 [개인정보처리방침](https://portal.libretranslate.com/privacy.html)(2025년 9월 23일 갱신)은 번역 텍스트를 저장하거나 기록하지 않고, 악용을 막기 위해 IP 주소를 API 키와 함께 2일간 기록하며, 결제에 Stripe를 쓰고, 추적 기술을 쓰지 않는다고 밝힙니다. 다만 쿠키에 인증이나 사기 탐지 데이터가 담길 수 있습니다. 미국 플로리다주 세인트피터즈버그의 우편 주소도 제시합니다. 이는 프로젝트의 진술이며 PromptQuorum은 검증하지 못했습니다.',
-          '소프트웨어는 AGPL-3.0에 따라 무료이며, 수정해서 네트워크로 다른 사람에게 제공하면 의무가 따르므로 먼저 라이선스 전문을 읽어야 합니다. 이름 사용은 별도의 [상표 정책](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md)이 규정합니다. 호스팅 API 키는 유료입니다. 포털에는 월 14달러, 29달러, 58달러의 세 요금제, 무료 키 없음, 7일 환불 보장, 호출당 2,000자 제한이 나와 있습니다. 포털 FAQ는 돈을 낼 필요 없이 직접 서버를 호스팅할 수 있다고 하면서도, 같은 성능의 서버를 운영하는 비용이 키 하나보다 클 수 있다고 말합니다.',
+          '소프트웨어는 AGPL-3.0에 따라 무료이며, 수정해서 네트워크로 다른 사람에게 제공하면 의무가 따르므로 먼저 라이선스 전문을 읽어야 합니다. 이름 사용은 별도의 [상표 정책](https://github.com/LibreTranslate/LibreTranslate/blob/main/TRADEMARK.md)이 규정합니다. 호스팅 API 키는 유료입니다. 포털에는 월 14미국 달러, 29미국 달러, 58미국 달러의 세 요금제, 무료 키 없음, 7일 환불 보장, 호출당 2,000자 제한이 나와 있습니다. 포털 FAQ는 돈을 낼 필요 없이 직접 서버를 호스팅할 수 있다고 하면서도, 같은 성능의 서버를 운영하는 비용이 키 하나보다 클 수 있다고 말합니다.',
         ],
       },
       tradeOffs: {
@@ -3805,7 +3805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '파일을 번역하고 언어를 감지할 수 있습니까?',
-            a: 'API 레퍼런스에는 `/translate_file`과 `/detect`가 있고, 원본을 `auto`로 설정하면 언어를 감지합니다. 2026년 12월 23일에 읽은 공개 인스턴스 설정에는 .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt, .pdf 파일 형식이 나와 있습니다. 셀프 호스팅 서버는 `--disable-files-translation`으로 파일 번역을 끌 수 있습니다. PromptQuorum은 이 형식들을 테스트하지 않았습니다.',
+            a: 'API 레퍼런스에는 `/translate_file`과 `/detect`가 있고, 원본을 `auto`로 설정하면 언어를 감지합니다. 2026년 12월 23일에 읽은 공개 인스턴스 설정에는 .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt, .pdf 파일 형식이 나와 있습니다. 셀프 호스팅 서버는 `--disable-files-translation`으로 파일 번역을 끌 수 있습니다. 셀프 호스팅 서버의 목록은 다를 수 있습니다. PromptQuorum은 이 형식들을 테스트하지 않았습니다.',
           },
           {
             q: 'GPU가 필요합니까?',
@@ -3821,7 +3821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'LibreTranslate는 완전히 무료입니까?',
-            a: '소프트웨어는 AGPL-3.0에 따라 무료이며, 직접 호스팅하면 자신의 서버 비용만 듭니다. libretranslate.com의 호스팅 API에는 유료 키가 필요합니다. [포털](https://portal.libretranslate.com)에는 월 14달러, 29달러, 58달러, 호출당 2,000자 제한, 무료 키 없음이 나와 있습니다(2026년 12월 23일에 읽음. 업체가 미국 달러로 청구). 포털 FAQ는 같은 성능의 서버 비용이 키 하나보다 클 수 있다고 말합니다. AGPL은 네트워크 서비스에 조건을 붙이므로 먼저 라이선스를 읽으십시오. 이는 법률 자문이 아닙니다.',
+            a: '소프트웨어는 AGPL-3.0에 따라 무료이며, 직접 호스팅하면 자신의 서버 비용만 듭니다. libretranslate.com의 호스팅 API에는 유료 키가 필요합니다. [포털](https://portal.libretranslate.com)에는 월 14미국 달러, 29미국 달러, 58미국 달러, 호출당 2,000자 제한, 무료 키 없음이 나와 있습니다(2026년 12월 23일에 읽음. 업체가 미국 달러로 청구). 포털 FAQ는 같은 성능의 서버 비용이 키 하나보다 클 수 있다고 말합니다. AGPL은 네트워크 서비스에 조건을 붙이므로 먼저 라이선스를 읽으십시오. 이는 법률 자문이 아닙니다.',
           },
           {
             q: 'LibreTranslate를 어떻게 내려받고 업데이트합니까?',
