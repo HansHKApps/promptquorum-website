@@ -1,0 +1,1351 @@
+
+## 2026-12-23 (vs origin/main)
+- OpenWork is a free desktop app for macOS, Windows and Linux in which AI agents work on your own files. It is built on OpenCode and connects to cloud models with your own keys or to local models through Ollama. This review is based on the maker\'s pages, the GitHub repository and its releases, and pu
+- OpenWork is a free MIT desktop AI agent app built on OpenCode, using your own model keys or Ollama. License, pricing, privacy, safety and limits explained.
+- **OpenWork is a free, open-source desktop app for macOS, Windows and Linux in which AI agents work on your own files, using your own model keys or local models through Ollama.** The desktop app is MIT-licensed; the team control plane is source-available and paid beyond five users.
+- Price: desktop app free; OpenWork Cloud Team $10 per user per month, Enterprise $25 per user per month.
+- Maker: Different AI, Inc., doing business as OpenWork, San Francisco; its Y Combinator directory page lists the Spring 2026 batch.
+- Latest release: v0.18.83, published on 23 December 2026.
+- Limits and What PromptQuorum Could Not Verify
+- Local file work needs no OpenWork account, according to the maker\'s desktop page; automations and shared team features need a sign-in.
+- The maker\'s roadmap lists a built-in browser, computer use and live artifacts as ready, and picking up work on any device and a native iPhone app as still being built.
+- Releases come every few days: 18 releases from v0.18.64 on 3 November 2026 to v0.18.83 on 23 December 2026.
+- The app is made by Different AI, Inc., doing business as OpenWork. Its privacy policy gives an address in San Francisco, California, and the maker\'s homepage states Y Combinator backing; the [Y Combinator company directory](https://www.ycombinator.com/companies/openwork) lists OpenWork in the Sprin
+- The name is shared with other products. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app from Accomplish, covered by a [UC Strategies hands-on from January 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-ag
+- **OpenWork installs with a normal per-OS download from the maker\'s download page, and, per the maker, local file work needs no account.**
+- The GitHub release for v0.18.83, published on 23 December 2026, lists .dmg and .zip files for macOS (Apple Silicon and Intel), .exe installers for Windows (x64 and ARM64), and AppImage and tar.gz files for Linux (x64 and ARM64). The maker\'s release note says the Windows installers are signed with M
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Source](https://github.com/different-ai/openwork#readme)
+- Build from source: Node 24, pnpm 11 (README)
+- The pages read give no minimum operating system version, RAM or disk figure. The README offers a prompt to paste into an AI agent so that it installs OpenWork for you; PromptQuorum did not run that prompt, the Homebrew command or the build-from-source steps.
+- Chat, Library and Automations on your own files, in a desktop app; per the desktop page, local file work needs no account, while Automations need a sign-in.
+- A built-in browser and browser automation, which the maker\'s comparison table lists as included.
+- Scheduled tasks, which the maker\'s comparison table now lists as included.
+- Ready per the maker\'s roadmap: computer use on Mac and Windows, live artifacts (auto-refreshing dashboards) and MCP Apps.
+- Still being built or coming soon per the roadmap and homepage: picking up work on any device, a suggested next message, teaching a browser task by showing it once, sandboxed workspaces and a native iPhone app.
+- Workbot, a browser chat that can also answer in Slack with @openwork when enabled; custom personal agents are in private alpha and OpenWork Web is a separate paid add-on, per the maker\'s [Workbot page](https://openworklabs.com/workbot).
+- **In desktop mode, the maker says files stay in your workspace, while the model provider you choose receives the prompt and any file contents included as context.**
+- Other data paths exist. The privacy policy names these sub-processors: PostHog (analytics), Stripe Software, Inc. (payments), Google and GitHub (authentication) and Daytona (sandbox infrastructure for the cloud service). The website also uses the LinkedIn Insight Tag, an advertising cookie.
+- Per the policy, Google Workspace connections go through OpenWork Cloud Connect, and workspace-file uploads read authorized files locally and transfer them through the cloud backend. The cloud service collects limited operational telemetry that contains no personal information or user content.
+- Hosted cloud workers are optional. The OpenWork MCP is a remote server operated by the maker and needs sign-in.
+- The maker\'s [Trust Center](https://trust.openworklabs.com) lists 26 subprocessors, including Amazon Web Services, Anthropic, Bitwarden, Cloudflare and Daytona, against five named in the privacy policy. PromptQuorum could not tell which of them apply to the desktop app.
+- The terms ask users not to provide HIPAA-protected health information, financial account numbers, government ID numbers or biometric data. They are governed by Delaware law, with binding individual arbitration in Delaware.
+- **The desktop app is free; paid plans add team features through OpenWork Cloud or a self-hosted control plane.** Prices are in US dollars, exclude taxes and come from the pricing page, read on 23 December 2026.
+- Per the README, everything outside the ee/ folder is MIT-licensed, including the desktop app. The ee/ folder (OpenWork Den) uses the OpenWork EE License, a source-available license: production use needs a subscription, except for up to 5 users without Enterprise Features, a 30-day evaluation, and de
+- The license forbids copying, publishing, distributing, sublicensing or selling the ee/ software, and each version converts to MIT on the second anniversary of its public availability. Earlier versions remain under the Functional Source License (FSL-1.1-MIT). The control plane is therefore free to se
+- Limits and What PromptQuorum Could Not Verify
+- Not a fit: anyone who needs features the maker still lists as being built or coming soon, such as picking up work on any device, sandboxed workspaces or a native iPhone app.
+- Unverified: the SOC 2 Type II audit that the maker\'s homepage says is complete, and the SOC 2 and ISO 27001 status its [Trust Center](https://trust.openworklabs.com) lists as compliant. The audit and penetration-test reports there are gated behind a non-disclosure agreement, and PromptQuorum read n
+- Partly confirmed: Y Combinator backing is stated on the maker\'s homepage, and the [Y Combinator directory](https://www.ycombinator.com/companies/openwork) lists OpenWork in the Spring 2026 batch. PromptQuorum did not read any investment terms.
+- Unverified: whether the San Francisco address is the main office. The privacy policy, terms and subscription terms give that address and the Y Combinator listing also says San Francisco; none of these pages says how the office is used.
+- Not found: PromptQuorum read no app store listings or store ratings for this app, and the homepage lists a native iPhone app as still being built.
+- Third-party datapoint: a [GIGAZINE hands-on from 4 April 2026](https://gigazine.net/gsc_news/en/20260404-openwork) of an earlier version on Windows reports that scheduling, browser use and file creation worked and that typing into Notepad failed, and quotes a comment attributed to the maker that the
+- MIT; terminal-first agent, 75+ providers; base of OpenWork
+- MIT; self-hosted control plane for teams of agents
+- No. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app from Accomplish (repository [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), covered by a [UC Strategies hands-on from January 2026](https://ucstrat
+- Is OpenWork safe and legitimate?
+- PromptQuorum has not tested the app and cannot certify it. From the pages PromptQuorum read: the code is public on GitHub with frequent releases, the maker is a named company with a San Francisco address and a Y Combinator directory listing, and the privacy policy says the desktop app transmits noth
+- Is OpenWork made by OpenAI?
+- No link to OpenAI appears in the pages PromptQuorum read. The maker is Different AI, Inc., doing business as OpenWork, and OpenAI is one of the model providers you can connect, including through a ChatGPT sign-in. PromptQuorum read the maker\'s homepage, desktop, download, pricing, privacy, terms, s
+- How is OpenWork different from OpenCode?
+- OpenCode is a terminal-first coding agent; per the README, OpenWork is a desktop app built on it, with a chat and library interface, automations and team sharing on top. See the [OpenCode review](/power-local-llm/opencode-review) for the terminal tool.
+- On paper it offers a free MIT desktop app, 50+ model providers, Ollama support, shared skills and MCP servers, and a self-hosting route for teams. Development is active, with 18 releases from 3 November to 23 December 2026, the latest being v0.18.83.
+- The trade-offs are real. Several features are still being built, the team control plane sits under a different source-available license, a third-party test of an earlier version reported a failed task, and system requirements and local-model performance are unverified. PromptQuorum has not tested th
+- All pages below were read on 23 December 2026 unless another date is given.
+- [OpenWork website](https://openworklabs.com) — maker\'s description of features, the comparison table and plans.
+- [Desktop page](https://openworklabs.com/desktop) — local file work without an account, sign-in for automations, install options.
+- [Download page](https://openworklabs.com/download) — per-OS downloads.
+- [Pricing page](https://openworklabs.com/pricing) — plans, prices, add-ons and the license note.
+- [Roadmap](https://openworklabs.com/roadmap) — feature status: ready, building, coming soon.
+- [Workbot page](https://openworklabs.com/workbot) — browser chat, Slack and private-alpha agents.
+- [Privacy policy](https://openworklabs.com/privacy) — company address, desktop data handling, sub-processors and governing law.
+- [Terms of use](https://openworklabs.com/terms) — telemetry statement, prohibited data and governing law.
+- [Subscription terms](https://openworklabs.com/terms/subscription) — company contact address and Enterprise Features.
+- [Trust Center](https://trust.openworklabs.com) — compliance listing and subprocessor count; reports not read.
+- [OpenWork GitHub repository](https://github.com/different-ai/openwork), its [README](https://github.com/different-ai/openwork#readme) and [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — project description, models, license split and MCP setup.
+- [Release v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) and the [release list](https://github.com/different-ai/openwork/releases) — version, date, assets and release cadence.
+- [Y Combinator company directory](https://www.ycombinator.com/companies/openwork) — batch and location listing.
+- [Homebrew cask page](https://formulae.brew.sh/cask/openwork) — package listing for the Homebrew install.
+- [andrew.ooo review](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — third-party comments on licensing and the hosted capability layer, August 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — note that the npm package named openwork is a different project.
+- [GIGAZINE hands-on](https://gigazine.net/gsc_news/en/20260404-openwork) — third-party Windows test of an earlier version, 4 April 2026.
+- [PyTorchKR post](https://discuss.pytorch.kr/t/openwork-opencode/8784) — Korean community post separating this app from another Openwork, 22 January 2026.
+- [Composio comparison](https://composio.dev/content/best-claude-cowrk-alternatives) — notes that OpenWorker is a separate product.
+- [UC Strategies hands-on](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 test of a different app also named Openwork.
+- [OpenWorker repository](https://github.com/andrewyng/openworker) and [accomplish-ai/openwork repository](https://github.com/accomplish-ai/openwork) — the other projects with similar names.
+- [Paperclip Review](/power-local-llm/paperclip-review) — Open-source control plane that organizes teams of AI agents you bring.
+- OpenWork ist eine kostenlose Desktop-App für macOS, Windows und Linux, in der KI-Agenten mit Ihren eigenen Dateien arbeiten. Sie baut auf OpenCode auf und verbindet sich mit Cloud-Modellen über Ihre eigenen Schlüssel oder mit lokalen Modellen über Ollama. Diese Rezension stützt sich auf die Seiten d
+- Preis: Desktop-App kostenlos; OpenWork Cloud Team $10 pro Nutzer und Monat, Enterprise $25 pro Nutzer und Monat.
+- Hersteller: Different AI, Inc., geschäftlich tätig als OpenWork, San Francisco; laut seiner Y-Combinator-Verzeichnisseite im Batch Spring 2026.
+- Neuestes Release: v0.18.83, veröffentlicht am 23. Dezember 2026.
+- Grenzen und was PromptQuorum nicht überprüfen konnte
+- Für die Arbeit mit lokalen Dateien braucht es laut der Desktop-Seite des Herstellers kein OpenWork-Konto; Automatisierungen und gemeinsame Team-Funktionen erfordern eine Anmeldung.
+- Die Roadmap des Herstellers führt einen eingebauten Browser, Computer-Steuerung und Live-Artefakte als fertig auf, das Weiterarbeiten auf jedem Gerät und eine native iPhone-App als noch in Arbeit.
+- Releases erscheinen alle paar Tage: 18 Releases von v0.18.64 am 3. November 2026 bis v0.18.83 am 23. Dezember 2026.
+- Die App stammt von Different AI, Inc., geschäftlich tätig als OpenWork. Die Datenschutzerklärung nennt eine Adresse in San Francisco, Kalifornien, und die Startseite des Herstellers nennt Y-Combinator-Unterstützung; das [Y-Combinator-Firmenverzeichnis](https://www.ycombinator.com/companies/openwork)
+- Der Name wird auch von anderen Produkten verwendet. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine eigene Openwork-App von Accomplish, behandelt in einem [Praxistest von UC Strategies vom Januar 2026](https://ucstrategies.com/new
+- **OpenWork wird über einen normalen Download pro Betriebssystem von der Download-Seite des Herstellers installiert, und laut Hersteller braucht die Arbeit mit lokalen Dateien kein Konto.**
+- Das GitHub-Release v0.18.83, veröffentlicht am 23. Dezember 2026, listet .dmg- und .zip-Dateien für macOS (Apple Silicon und Intel), .exe-Installer für Windows (x64 und ARM64) sowie AppImage- und tar.gz-Dateien für Linux (x64 und ARM64). Laut Release-Notiz des Herstellers sind die Windows-Installer 
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Quellcode](https://github.com/different-ai/openwork#readme)
+- Aus dem Quellcode bauen: Node 24, pnpm 11 (README)
+- Die gelesenen Seiten nennen keine Mindestversion des Betriebssystems und keine Angaben zu RAM oder Festplatte. Die README bietet einen Prompt an, den Sie in einen KI-Agenten einfügen, damit er OpenWork für Sie installiert; PromptQuorum hat diesen Prompt, den Homebrew-Befehl und die Schritte zum Baue
+- Chat, Bibliothek und Automatisierungen mit Ihren eigenen Dateien in einer Desktop-App; laut Desktop-Seite braucht die Arbeit mit lokalen Dateien kein Konto, Automatisierungen erfordern aber eine Anmeldung.
+- Ein eingebauter Browser und Browser-Automatisierung, die die Vergleichstabelle des Herstellers als enthalten aufführt.
+- Geplante Aufgaben, die die Vergleichstabelle des Herstellers jetzt als enthalten aufführt.
+- Laut Roadmap des Herstellers fertig: Computer-Steuerung unter Mac und Windows, Live-Artefakte (sich selbst aktualisierende Dashboards) und MCP Apps.
+- Laut Roadmap und Startseite noch in Arbeit oder bald verfügbar: Weiterarbeiten auf jedem Gerät, ein Vorschlag für die nächste Nachricht, eine Browser-Aufgabe durch einmaliges Vormachen beibringen, Sandbox-Arbeitsbereiche und eine native iPhone-App.
+- Workbot, ein Browser-Chat, der bei Aktivierung auch in Slack mit @openwork antwortet; eigene persönliche Agenten sind in einer privaten Alpha, und OpenWork Web ist ein separates kostenpflichtiges Add-on, so die [Workbot-Seite](https://openworklabs.com/workbot) des Herstellers.
+- **Im Desktop-Modus bleiben Dateien laut Hersteller in Ihrem Arbeitsbereich, während der gewählte Modellanbieter den Prompt und alle als Kontext mitgegebenen Dateiinhalte erhält.**
+- Es gibt weitere Datenwege. Die Datenschutzerklärung nennt diese Auftragsverarbeiter: PostHog (Analytik), Stripe Software, Inc. (Zahlungen), Google und GitHub (Authentifizierung) sowie Daytona (Sandbox-Infrastruktur für den Cloud-Dienst). Die Website nutzt außerdem das LinkedIn Insight Tag, ein Werbe
+- Laut Erklärung laufen Google-Workspace-Verbindungen über OpenWork Cloud Connect, und beim Hochladen von Workspace-Dateien werden autorisierte Dateien lokal gelesen und über das Cloud-Backend übertragen. Der Cloud-Dienst erhebt begrenzte operative Telemetrie, die keine personenbezogenen Daten und kei
+- Gehostete Cloud-Worker sind optional. Das OpenWork-MCP ist ein vom Hersteller betriebener Remote-Server und erfordert eine Anmeldung.
+- Das [Trust Center](https://trust.openworklabs.com) des Herstellers führt 26 Unterauftragsverarbeiter auf, darunter Amazon Web Services, Anthropic, Bitwarden, Cloudflare und Daytona, gegenüber fünf in der Datenschutzerklärung. PromptQuorum konnte nicht feststellen, welche davon für die Desktop-App ge
+- Die Nutzungsbedingungen bitten Nutzer, keine geschützten Gesundheitsdaten nach HIPAA, Finanzkontonummern, Ausweisnummern oder biometrischen Daten anzugeben. Es gilt das Recht von Delaware, mit verbindlicher individueller Schiedsgerichtsbarkeit in Delaware.
+- **Die Desktop-App ist kostenlos; kostenpflichtige Tarife ergänzen Team-Funktionen über OpenWork Cloud oder eine selbst gehostete Steuerungsebene.** Die Preise sind in US-Dollar angegeben, verstehen sich ohne Steuern und stammen von der Preisseite, gelesen am 23. Dezember 2026.
+- Laut README steht alles außerhalb des Ordners ee/ unter der MIT-Lizenz, auch die Desktop-App. Der Ordner ee/ (OpenWork Den) nutzt die OpenWork EE License, eine Source-available-Lizenz: Der Produktiveinsatz erfordert ein Abonnement, außer für bis zu 5 Nutzer ohne Enterprise-Funktionen, eine 30-tägige
+- Die Lizenz untersagt, die ee/-Software zu kopieren, zu veröffentlichen, zu verbreiten, unterzulizenzieren oder zu verkaufen, und jede Version wird zum zweiten Jahrestag ihrer öffentlichen Verfügbarkeit zu MIT. Frühere Versionen stehen weiterhin unter der Functional Source License (FSL-1.1-MIT). Die 
+- Grenzen und was PromptQuorum nicht überprüfen konnte
+- Nicht geeignet: wer Funktionen braucht, die der Hersteller noch als in Arbeit oder bald verfügbar führt, etwa das Weiterarbeiten auf jedem Gerät, Sandbox-Arbeitsbereiche oder eine native iPhone-App.
+- Nicht überprüft: das SOC-2-Type-II-Audit, das laut Startseite des Herstellers abgeschlossen ist, sowie der Status SOC 2 und ISO 27001, den sein [Trust Center](https://trust.openworklabs.com) als konform ausweist. Die dortigen Audit- und Penetrationstest-Berichte sind hinter einer Vertraulichkeitsver
+- Teilweise bestätigt: Die Unterstützung durch Y Combinator steht auf der Startseite des Herstellers, und das [Y-Combinator-Verzeichnis](https://www.ycombinator.com/companies/openwork) führt OpenWork im Batch Spring 2026. PromptQuorum hat keine Investitionsbedingungen gelesen.
+- Nicht überprüft: ob die Adresse in San Francisco der Hauptsitz ist. Datenschutzerklärung, Nutzungsbedingungen und Abonnementbedingungen nennen diese Adresse, und auch der Y-Combinator-Eintrag nennt San Francisco; keine dieser Seiten sagt, wie das Büro genutzt wird.
+- Nicht gefunden: PromptQuorum hat keine App-Store-Einträge oder Store-Bewertungen zu dieser App gelesen, und die Startseite führt eine native iPhone-App als noch in Arbeit.
+- Drittquelle: Ein [GIGAZINE-Praxistest vom 4. April 2026](https://gigazine.net/gsc_news/en/20260404-openwork) einer früheren Version unter Windows berichtet, dass Zeitplanung, Browser-Nutzung und Dateierstellung funktionierten und die Eingabe in Notepad scheiterte, und zitiert einen dem Hersteller zu
+- MIT; selbst gehostete Steuerungsebene für Agenten-Teams
+- Nein. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine eigene Openwork-App von Accomplish (Repository [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), behandelt in einem [Praxistest von UC Strategies vom Januar
+- Ist OpenWork sicher und seriös?
+- PromptQuorum hat die App nicht getestet und kann sie nicht zertifizieren. Nach den gelesenen Seiten: Der Code ist auf GitHub öffentlich und wird häufig neu veröffentlicht, der Hersteller ist ein benanntes Unternehmen mit Adresse in San Francisco und Eintrag im Y-Combinator-Verzeichnis, und laut Date
+- Stammt OpenWork von OpenAI?
+- In den von PromptQuorum gelesenen Seiten gibt es keinen Hinweis auf eine Verbindung zu OpenAI. Hersteller ist Different AI, Inc., geschäftlich tätig als OpenWork, und OpenAI ist einer der Modellanbieter, die Sie anbinden können, auch über eine ChatGPT-Anmeldung. PromptQuorum hat die Seiten Startseit
+- Worin unterscheidet sich OpenWork von OpenCode?
+- OpenCode ist ein Coding-Agent für das Terminal; laut README ist OpenWork eine darauf aufbauende Desktop-App, die Chat- und Bibliotheksoberfläche, Automatisierungen und Team-Freigabe ergänzt. Das Terminal-Werkzeug beschreibt die [OpenCode-Rezension](/de/power-local-llm/opencode-review).
+- Auf dem Papier bietet es eine kostenlose MIT-Desktop-App, über 50 Modellanbieter, Ollama-Unterstützung, gemeinsame Skills und MCP-Server sowie einen Self-Hosting-Weg für Teams. Die Entwicklung ist aktiv, mit 18 Releases vom 3. November bis 23. Dezember 2026, zuletzt v0.18.83.
+- Die Kompromisse sind real. Mehrere Funktionen sind noch in Arbeit, die Steuerungsebene für Teams steht unter einer anderen Source-available-Lizenz, ein Drittanbieter-Test einer früheren Version meldete eine gescheiterte Aufgabe, und Systemanforderungen sowie die Leistung lokaler Modelle sind nicht ü
+- Alle folgenden Seiten wurden am 23. Dezember 2026 gelesen, sofern kein anderes Datum genannt ist.
+- [OpenWork-Website](https://openworklabs.com) — Beschreibung des Herstellers zu Funktionen, Vergleichstabelle und Tarifen.
+- [Desktop-Seite](https://openworklabs.com/desktop) — lokale Dateiarbeit ohne Konto, Anmeldung für Automatisierungen, Installationswege.
+- [Download-Seite](https://openworklabs.com/download) — Downloads pro Betriebssystem.
+- [Preisseite](https://openworklabs.com/pricing) — Tarife, Preise, Add-ons und Lizenzhinweis.
+- [Roadmap](https://openworklabs.com/roadmap) — Funktionsstatus: fertig, in Arbeit, bald verfügbar.
+- [Workbot-Seite](https://openworklabs.com/workbot) — Browser-Chat, Slack und Agenten in privater Alpha.
+- [Datenschutzerklärung](https://openworklabs.com/privacy) — Firmenadresse, Datenverarbeitung der Desktop-App, Auftragsverarbeiter und anwendbares Recht.
+- [Nutzungsbedingungen](https://openworklabs.com/terms) — Telemetrie-Aussage, untersagte Daten und anwendbares Recht.
+- [Abonnementbedingungen](https://openworklabs.com/terms/subscription) — Kontaktadresse des Unternehmens und Enterprise-Funktionen.
+- [Trust Center](https://trust.openworklabs.com) — Compliance-Angaben und Zahl der Unterauftragsverarbeiter; Berichte nicht gelesen.
+- [OpenWork-GitHub-Repository](https://github.com/different-ai/openwork), [README](https://github.com/different-ai/openwork#readme) und [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — Projektbeschreibung, Modelle, Lizenzaufteilung und MCP-Einrichtung.
+- [Release v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) und die [Release-Liste](https://github.com/different-ai/openwork/releases) — Version, Datum, Dateien und Release-Takt.
+- [Y-Combinator-Firmenverzeichnis](https://www.ycombinator.com/companies/openwork) — Angaben zu Batch und Standort.
+- [Homebrew-Cask-Seite](https://formulae.brew.sh/cask/openwork) — Paketeintrag für die Homebrew-Installation.
+- [Rezension von andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — Drittmeinung zu Lizenz und gehosteter Fähigkeitsschicht, August 2026.
+- [Pull Request 5385](https://github.com/different-ai/openwork/pull/5385) — Hinweis, dass das npm-Paket namens openwork ein anderes Projekt ist.
+- [GIGAZINE-Praxistest](https://gigazine.net/gsc_news/en/20260404-openwork) — Windows-Test einer früheren Version durch Dritte, 4. April 2026.
+- [PyTorchKR-Beitrag](https://discuss.pytorch.kr/t/openwork-opencode/8784) — koreanischer Community-Beitrag, der diese App von einem anderen Openwork abgrenzt, 22. Januar 2026.
+- [Composio-Vergleich](https://composio.dev/content/best-claude-cowrk-alternatives) — Hinweis, dass OpenWorker ein eigenes Produkt ist.
+- [Praxistest von UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — Test einer anderen, ebenfalls Openwork genannten App vom Januar 2026.
+- [OpenWorker-Repository](https://github.com/andrewyng/openworker) und [Repository accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — die anderen Projekte mit ähnlichem Namen.
+- [Paperclip-Rezension](/de/power-local-llm/paperclip-review) — quelloffene Steuerzentrale, die Teams aus KI-Agenten organisiert, die Sie selbst mitbringen.
+- OpenWork es una app de escritorio gratuita para macOS, Windows y Linux en la que agentes de IA trabajan con tus propios archivos. Está creada sobre OpenCode y se conecta a modelos en la nube con tus propias claves o a modelos locales mediante Ollama. Esta reseña se basa en las páginas del fabricante
+- **OpenWork es una app de escritorio gratuita y de código abierto donde agentes de IA trabajan con tus archivos, tus claves de modelos o modelos locales con Ollama.** Licencia MIT; el plano de control para equipos es de código disponible y de pago desde seis usuarios.
+- Precio: app de escritorio gratuita; OpenWork Cloud Team $10 por usuario al mes, Enterprise $25 por usuario al mes.
+- Fabricante: Different AI, Inc., que opera como OpenWork, San Francisco; su página del directorio de Y Combinator lo incluye en el lote Spring 2026.
+- Última versión: v0.18.83, publicada el 23 de diciembre de 2026.
+- Límites y lo que PromptQuorum no pudo verificar
+- Para trabajar con archivos locales no hace falta una cuenta de OpenWork, según la página de escritorio del fabricante; las automatizaciones y las funciones de equipo compartidas exigen iniciar sesión.
+- La hoja de ruta del fabricante lista un navegador integrado, el uso del ordenador y los artefactos en vivo como listos, y retomar el trabajo en cualquier dispositivo y una app nativa para iPhone como aún en desarrollo.
+- Las versiones salen cada pocos días: 18 versiones desde la v0.18.64 del 3 de noviembre de 2026 hasta la v0.18.83 del 23 de diciembre de 2026.
+- La app la crea Different AI, Inc., que opera como OpenWork. Su política de privacidad da una dirección en San Francisco, California, y la página de inicio del fabricante declara el respaldo de Y Combinator; el [directorio de empresas de Y Combinator](https://www.ycombinator.com/companies/openwork) i
+- El nombre lo comparten otros productos. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, de Accomplish, tratada en una [prueba práctica de UC Strategies de enero de 2026](https://ucstrategies.com/news/is
+- **OpenWork se instala con una descarga normal por sistema operativo desde la página de descargas del fabricante y, según el fabricante, trabajar con archivos locales no requiere cuenta.**
+- La versión v0.18.83 de GitHub, publicada el 23 de diciembre de 2026, lista archivos .dmg y .zip para macOS (Apple Silicon e Intel), instaladores .exe para Windows (x64 y ARM64) y archivos AppImage y tar.gz para Linux (x64 y ARM64). La nota de versión del fabricante dice que los instaladores de Windo
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Código fuente](https://github.com/different-ai/openwork#readme)
+- Compilar desde el código: Node 24, pnpm 11 (README)
+- Las páginas leídas no indican versión mínima del sistema operativo, RAM ni espacio en disco. El README ofrece un prompt para pegar en un agente de IA que instale OpenWork por ti; PromptQuorum no ejecutó ese prompt, el comando de Homebrew ni los pasos para compilar desde el código.
+- Chat, Biblioteca y Automatizaciones sobre tus propios archivos, en una app de escritorio; según la página de escritorio, trabajar con archivos locales no requiere cuenta, pero las Automatizaciones exigen iniciar sesión.
+- Un navegador integrado y automatización del navegador, que la tabla comparativa del fabricante lista como incluidos.
+- Tareas programadas, que la tabla comparativa del fabricante ahora lista como incluidas.
+- Listo según la hoja de ruta del fabricante: uso del ordenador en Mac y Windows, artefactos en vivo (paneles que se actualizan solos) y MCP Apps.
+- Aún en desarrollo o próximamente según la hoja de ruta y la página de inicio: retomar el trabajo en cualquier dispositivo, un mensaje siguiente sugerido, enseñar una tarea del navegador mostrándola una vez, espacios de trabajo aislados y una app nativa para iPhone.
+- Workbot, un chat en el navegador que también puede responder en Slack con @openwork cuando está activado; los agentes personales a medida están en alfa privada y OpenWork Web es un complemento de pago aparte, según la [página de Workbot](https://openworklabs.com/workbot) del fabricante.
+- **En modo escritorio, el fabricante dice que los archivos permanecen en tu espacio de trabajo, mientras que el proveedor de modelos que elijas recibe el prompt y cualquier contenido de archivo incluido como contexto.**
+- Existen otras vías de datos. La política de privacidad nombra estos subencargados: PostHog (analítica), Stripe Software, Inc. (pagos), Google y GitHub (autenticación) y Daytona (infraestructura de sandbox para el servicio cloud). El sitio web usa además el LinkedIn Insight Tag, una cookie publicitar
+- Según la política, las conexiones de Google Workspace pasan por OpenWork Cloud Connect, y las cargas de archivos del espacio de trabajo leen localmente los archivos autorizados y los transfieren a través del backend cloud. El servicio cloud recoge telemetría operativa limitada que no contiene inform
+- Los workers cloud alojados son opcionales. El MCP de OpenWork es un servidor remoto que opera el fabricante y exige iniciar sesión.
+- El [Trust Center](https://trust.openworklabs.com) del fabricante lista 26 subencargados, entre ellos Amazon Web Services, Anthropic, Bitwarden, Cloudflare y Daytona, frente a cinco nombrados en la política de privacidad. PromptQuorum no pudo saber cuáles se aplican a la app de escritorio.
+- Los términos piden a los usuarios no aportar información sanitaria protegida por HIPAA, números de cuentas financieras, números de documentos de identidad oficiales ni datos biométricos. Se rigen por la ley de Delaware, con arbitraje individual vinculante en Delaware.
+- **La app de escritorio es gratuita; los planes de pago añaden funciones de equipo mediante OpenWork Cloud o un plano de control autoalojado.** Los precios están en dólares estadounidenses, no incluyen impuestos y proceden de la página de precios, leída el 23 de diciembre de 2026.
+- Según el README, todo lo que queda fuera de la carpeta ee/ tiene licencia MIT, incluida la app de escritorio. La carpeta ee/ (OpenWork Den) usa la licencia OpenWork EE, de código disponible: el uso en producción exige una suscripción, salvo hasta 5 usuarios sin funciones Enterprise, una evaluación d
+- La licencia prohíbe copiar, publicar, distribuir, sublicenciar o vender el software de ee/, y cada versión pasa a MIT en el segundo aniversario de su disponibilidad pública. Las versiones anteriores siguen bajo la Functional Source License (FSL-1.1-MIT). Por tanto, el plano de control es gratuito de
+- Límites y lo que PromptQuorum no pudo verificar
+- No encaja: quien necesite funciones que el fabricante aún lista como en desarrollo o próximamente, como retomar el trabajo en cualquier dispositivo, espacios de trabajo aislados o una app nativa para iPhone.
+- Sin verificar: la auditoría SOC 2 Type II que la página de inicio del fabricante dice completada, y el estado SOC 2 e ISO 27001 que su [Trust Center](https://trust.openworklabs.com) lista como conforme. Los informes de auditoría y de pruebas de penetración están protegidos por un acuerdo de confiden
+- Confirmado en parte: el respaldo de Y Combinator figura en la página de inicio del fabricante, y el [directorio de Y Combinator](https://www.ycombinator.com/companies/openwork) incluye OpenWork en el lote Spring 2026. PromptQuorum no leyó ningún término de inversión.
+- Sin verificar: si la dirección de San Francisco es la sede principal. La política de privacidad, los términos y los términos de suscripción dan esa dirección y la ficha de Y Combinator también indica San Francisco; ninguna de estas páginas dice cómo se usa la oficina.
+- No encontrado: PromptQuorum no leyó fichas en tiendas de apps ni valoraciones de tienda de esta app, y la página de inicio lista una app nativa para iPhone como aún en desarrollo.
+- Dato de terceros: una [prueba práctica de GIGAZINE del 4 de abril de 2026](https://gigazine.net/gsc_news/en/20260404-openwork) de una versión anterior en Windows informa de que la programación, el uso del navegador y la creación de archivos funcionaron y de que escribir en el Bloc de notas falló, y 
+- MIT; agente de terminal, 75+ proveedores; base de OpenWork
+- MIT; plano de control autoalojado para equipos de agentes
+- No. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, de Accomplish (repositorio [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), tratada en una [prueba práctica de UC Strategies de e
+- ¿Es OpenWork seguro y legítimo?
+- PromptQuorum no ha probado la app y no puede certificarla. Según las páginas leídas: el código es público en GitHub con versiones frecuentes, el fabricante es una empresa con nombre, dirección en San Francisco y ficha en el directorio de Y Combinator, y la política de privacidad dice que la app de e
+- ¿OpenWork lo hace OpenAI?
+- En las páginas que leyó PromptQuorum no aparece ningún vínculo con OpenAI. El fabricante es Different AI, Inc., que opera como OpenWork, y OpenAI es uno de los proveedores de modelos que puedes conectar, también mediante un inicio de sesión de ChatGPT. PromptQuorum leyó las páginas de inicio, escrit
+- ¿En qué se diferencia OpenWork de OpenCode?
+- OpenCode es un agente de programación pensado para la terminal; según el README, OpenWork es una app de escritorio construida sobre él, con interfaz de chat y biblioteca, automatizaciones y uso compartido en equipo. La [reseña de OpenCode](/es/power-local-llm/opencode-review) describe la herramienta
+- Sobre el papel ofrece una app de escritorio gratuita con licencia MIT, más de 50 proveedores de modelos, compatibilidad con Ollama, skills y servidores MCP compartidos, y una vía de autoalojamiento para equipos. El desarrollo está activo, con 18 versiones entre el 3 de noviembre y el 23 de diciembre
+- Las contrapartidas son reales. Varias funciones aún están en desarrollo, el plano de control para equipos tiene otra licencia de código disponible, una prueba de terceros de una versión anterior informó de una tarea fallida, y los requisitos del sistema y el rendimiento de los modelos locales no est
+- Todas las páginas siguientes se leyeron el 23 de diciembre de 2026, salvo que se indique otra fecha.
+- [Sitio web de OpenWork](https://openworklabs.com) — descripción del fabricante de funciones, tabla comparativa y planes.
+- [Página de escritorio](https://openworklabs.com/desktop) — trabajo con archivos locales sin cuenta, inicio de sesión para automatizaciones, opciones de instalación.
+- [Página de descargas](https://openworklabs.com/download) — descargas por sistema operativo.
+- [Página de precios](https://openworklabs.com/pricing) — planes, precios, complementos y nota de licencia.
+- [Hoja de ruta](https://openworklabs.com/roadmap) — estado de las funciones: listas, en desarrollo, próximamente.
+- [Página de Workbot](https://openworklabs.com/workbot) — chat en el navegador, Slack y agentes en alfa privada.
+- [Política de privacidad](https://openworklabs.com/privacy) — dirección de la empresa, tratamiento de datos de la app de escritorio, subencargados y ley aplicable.
+- [Términos de uso](https://openworklabs.com/terms) — declaración sobre telemetría, datos prohibidos y ley aplicable.
+- [Términos de suscripción](https://openworklabs.com/terms/subscription) — dirección de contacto de la empresa y funciones Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — listado de cumplimiento y número de subencargados; informes no leídos.
+- [Repositorio de OpenWork en GitHub](https://github.com/different-ai/openwork), su [README](https://github.com/different-ai/openwork#readme) y su [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — descripción del proyecto, modelos, reparto de licencias y configuración de MCP.
+- [Versión v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) y la [lista de versiones](https://github.com/different-ai/openwork/releases) — versión, fecha, archivos y ritmo de lanzamientos.
+- [Directorio de empresas de Y Combinator](https://www.ycombinator.com/companies/openwork) — lote y ubicación.
+- [Página del cask de Homebrew](https://formulae.brew.sh/cask/openwork) — ficha del paquete para la instalación con Homebrew.
+- [Reseña de andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — comentarios de terceros sobre la licencia y la capa de capacidades alojada, agosto de 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — nota de que el paquete npm llamado openwork es otro proyecto.
+- [Prueba práctica de GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — prueba de terceros en Windows de una versión anterior, 4 de abril de 2026.
+- [Publicación de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicación de la comunidad coreana que separa esta app de otro Openwork, 22 de enero de 2026.
+- [Comparativa de Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indica que OpenWorker es un producto aparte.
+- [Prueba práctica de UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — prueba de 2026 de otra app que también se llama Openwork.
+- [Repositorio de OpenWorker](https://github.com/andrewyng/openworker) y [repositorio accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — los otros proyectos con nombre parecido.
+- [Reseña de Paperclip](/es/power-local-llm/paperclip-review) — plano de control open source que organiza equipos de agentes de IA que tú aportas.
+- Avis sur OpenWork : agent IA de bureau open source pour vos fichiers
+- Avis sur OpenWork : agent IA de bureau open source gratuit
+- OpenWork est une application de bureau gratuite pour macOS, Windows et Linux dans laquelle des agents IA travaillent sur vos propres fichiers. Elle repose sur OpenCode et se connecte à des modèles cloud avec vos propres clés ou à des modèles locaux via Ollama. Cet avis s\'appuie sur les pages de l\'
+- **OpenWork est une application de bureau gratuite et open source où des agents IA travaillent sur vos fichiers, avec vos clés de modèles ou des modèles locaux via Ollama.** Licence MIT ; le plan de contrôle pour équipes est à code disponible, payant dès six utilisateurs.
+- Prix : application de bureau gratuite ; OpenWork Cloud Team 10 $ par utilisateur et par mois, Enterprise 25 $ par utilisateur et par mois.
+- Éditeur : Different AI, Inc., exerçant sous le nom OpenWork, San Francisco ; sa page de l\'annuaire Y Combinator l\'indique dans le lot Spring 2026.
+- Dernière version : v0.18.83, publiée le 23 décembre 2026.
+- Limites et ce que PromptQuorum n\'a pas pu vérifier
+- Le travail sur des fichiers locaux ne demande pas de compte OpenWork, selon la page Desktop de l\'éditeur ; les automatisations et les fonctions d\'équipe partagées demandent une connexion.
+- La feuille de route de l\'éditeur classe un navigateur intégré, le contrôle de l\'ordinateur et les artefacts dynamiques comme prêts, et la reprise du travail sur n\'importe quel appareil ainsi qu\'une application iPhone native comme encore en construction.
+- Les versions sortent tous les quelques jours : 18 versions de la v0.18.64 du 3 novembre 2026 à la v0.18.83 du 23 décembre 2026.
+- L\'application est éditée par Different AI, Inc., exerçant sous le nom OpenWork. Sa politique de confidentialité donne une adresse à San Francisco, en Californie, et la page d\'accueil de l\'éditeur mentionne le soutien de Y Combinator ; l\'[annuaire des entreprises de Y Combinator](https://www.ycom
+- Le nom est partagé avec d\'autres produits. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, d\'Accomplish, traitée dans un [test pratique d\'UC Strategies de janvier 2026](https://ucstrategies.com/news/is-th
+- **OpenWork s\'installe par un téléchargement classique par système depuis la page de téléchargement de l\'éditeur et, selon l\'éditeur, le travail sur des fichiers locaux ne demande pas de compte.**
+- La version GitHub v0.18.83, publiée le 23 décembre 2026, liste des fichiers .dmg et .zip pour macOS (Apple Silicon et Intel), des installateurs .exe pour Windows (x64 et ARM64) ainsi que des fichiers AppImage et tar.gz pour Linux (x64 et ARM64). La note de version de l\'éditeur indique que les insta
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Code source](https://github.com/different-ai/openwork#readme)
+- Compiler depuis les sources : Node 24, pnpm 11 (README)
+- Les pages lues n\'indiquent ni version minimale du système, ni RAM, ni espace disque. Le README propose un prompt à coller dans un agent IA pour qu\'il installe OpenWork à votre place ; PromptQuorum n\'a exécuté ni ce prompt, ni la commande Homebrew, ni les étapes de compilation depuis les sources.
+- Chat, Bibliothèque et Automatisations sur vos propres fichiers, dans une application de bureau ; selon la page Desktop, le travail sur des fichiers locaux ne demande pas de compte, alors que les Automatisations demandent une connexion.
+- Un navigateur intégré et l\'automatisation du navigateur, que le tableau comparatif de l\'éditeur indique comme inclus.
+- Des tâches planifiées, que le tableau comparatif de l\'éditeur indique désormais comme incluses.
+- Prêt selon la feuille de route de l\'éditeur : contrôle de l\'ordinateur sous Mac et Windows, artefacts dynamiques (tableaux de bord qui se mettent à jour seuls) et MCP Apps.
+- Encore en construction ou bientôt disponible selon la feuille de route et la page d\'accueil : reprendre le travail sur n\'importe quel appareil, un message suivant suggéré, apprendre une tâche de navigateur en la montrant une fois, des espaces de travail isolés et une application iPhone native.
+- Workbot, un chat dans le navigateur qui peut aussi répondre dans Slack avec @openwork lorsqu\'il est activé ; les agents personnels sur mesure sont en alpha privée et OpenWork Web est une option payante distincte, selon la [page Workbot](https://openworklabs.com/workbot) de l\'éditeur.
+- **En mode bureau, l\'éditeur indique que les fichiers restent dans votre espace de travail, tandis que le fournisseur de modèles que vous choisissez reçoit le prompt et tout contenu de fichier ajouté comme contexte.**
+- D\'autres flux de données existent. La politique de confidentialité nomme ces sous-traitants : PostHog (analytique), Stripe Software, Inc. (paiements), Google et GitHub (authentification) et Daytona (infrastructure de bac à sable pour le service cloud). Le site utilise aussi le LinkedIn Insight Tag,
+- Selon la politique, les connexions Google Workspace passent par OpenWork Cloud Connect, et les envois de fichiers de l\'espace de travail lisent localement les fichiers autorisés puis les transfèrent via le backend cloud. Le service cloud collecte une télémétrie opérationnelle limitée, qui ne contie
+- Les workers cloud hébergés sont facultatifs. Le MCP OpenWork est un serveur distant exploité par l\'éditeur et demande une connexion.
+- Le [Trust Center](https://trust.openworklabs.com) de l\'éditeur liste 26 sous-traitants ultérieurs, dont Amazon Web Services, Anthropic, Bitwarden, Cloudflare et Daytona, contre cinq nommés dans la politique de confidentialité. PromptQuorum n\'a pas pu savoir lesquels concernent l\'application de bu
+- Les conditions demandent aux utilisateurs de ne pas fournir d\'informations de santé protégées par HIPAA, de numéros de compte financier, de numéros de pièce d\'identité officielle ni de données biométriques. Elles sont régies par le droit du Delaware, avec arbitrage individuel contraignant dans le 
+- Un avis de tiers d\'août 2026 relève qu\'avec le MCP OpenWork, l\'authentification et la recherche de capacités passent par les serveurs de l\'éditeur même lorsque l\'inférence est locale.
+- **L\'application de bureau est gratuite ; les offres payantes ajoutent des fonctions d\'équipe via OpenWork Cloud ou un plan de contrôle auto-hébergé.** Les prix sont en dollars américains, hors taxes, et proviennent de la page des tarifs, lue le 23 décembre 2026.
+- Selon le README, tout ce qui se trouve hors du dossier ee/ est sous licence MIT, application de bureau comprise. Le dossier ee/ (OpenWork Den) utilise la licence OpenWork EE, à code disponible : l\'usage en production exige un abonnement, sauf jusqu\'à 5 utilisateurs sans fonctions Enterprise, pour 
+- La licence interdit de copier, publier, distribuer, sous-licencier ou vendre le logiciel de ee/, et chaque version passe sous MIT au deuxième anniversaire de sa disponibilité publique. Les versions antérieures restent sous la Functional Source License (FSL-1.1-MIT). Le plan de contrôle n\'est donc g
+- Le détecteur de licence de GitHub classe le dépôt comme « Other ». Un avis de tiers d\'août 2026 indique que des membres de la communauté ont remarqué que certains composants avaient été relicenciés à titre commercial ; le README documente désormais cette séparation. Vérifiez la licence de la versio
+- Limites et ce que PromptQuorum n\'a pas pu vérifier
+- Ne convient pas : qui a besoin de fonctions que l\'éditeur classe encore en construction ou bientôt disponibles, comme la reprise du travail sur n\'importe quel appareil, les espaces de travail isolés ou une application iPhone native.
+- Non vérifié : l\'audit SOC 2 Type II que la page d\'accueil de l\'éditeur dit terminé, ainsi que le statut SOC 2 et ISO 27001 que son [Trust Center](https://trust.openworklabs.com) indique comme conforme. Les rapports d\'audit et de test d\'intrusion y sont protégés par un accord de confidentialité,
+- Confirmé en partie : le soutien de Y Combinator figure sur la page d\'accueil de l\'éditeur, et l\'[annuaire de Y Combinator](https://www.ycombinator.com/companies/openwork) liste OpenWork dans le lot Spring 2026. PromptQuorum n\'a lu aucune condition d\'investissement.
+- Non vérifié : si l\'adresse de San Francisco est le siège principal. La politique de confidentialité, les conditions d\'utilisation et les conditions d\'abonnement donnent cette adresse et la fiche Y Combinator indique aussi San Francisco ; aucune de ces pages ne dit comment le bureau est utilisé.
+- Non trouvé : PromptQuorum n\'a lu aucune fiche de boutique d\'applications ni aucune note de boutique pour cette application, et la page d\'accueil indique une application iPhone native comme encore en construction.
+- Donnée de tiers : un [test pratique de GIGAZINE du 4 avril 2026](https://gigazine.net/gsc_news/en/20260404-openwork) d\'une version antérieure sous Windows rapporte que la planification, l\'usage du navigateur et la création de fichiers ont fonctionné et que la saisie dans le Bloc-notes a échoué, et
+- Appli MIT ; Mac, Windows, Linux ; basée sur OpenCode
+- MIT ; agent terminal, 75+ fournisseurs ; base d\'OpenWork
+- MIT ; plan de contrôle auto-hébergé pour équipes d\'agents
+- Non. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, d\'Accomplish (dépôt [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), traitée dans un [test pratique d\'UC Strategies de janvier 2026
+- OpenWork est-il sûr et légitime ?
+- PromptQuorum n\'a pas testé l\'application et ne peut pas la certifier. D\'après les pages lues : le code est public sur GitHub avec des versions fréquentes, l\'éditeur est une société nommée, avec une adresse à San Francisco et une fiche dans l\'annuaire Y Combinator, et la politique de confidentia
+- OpenWork est-il fait par OpenAI ?
+- Aucun lien avec OpenAI n\'apparaît dans les pages lues par PromptQuorum. L\'éditeur est Different AI, Inc., exerçant sous le nom OpenWork, et OpenAI est l\'un des fournisseurs de modèles que vous pouvez connecter, y compris via une connexion ChatGPT. PromptQuorum a lu les pages d\'accueil, Desktop, 
+- En quoi OpenWork diffère-t-il d\'OpenCode ?
+- OpenCode est un agent de code pensé pour le terminal ; selon le README, OpenWork est une application de bureau construite dessus, avec une interface de chat et de bibliothèque, des automatisations et le partage en équipe. L\'[avis sur OpenCode](/fr/power-local-llm/opencode-review) décrit l\'outil de
+- Sur le papier, il offre une application de bureau MIT gratuite, plus de 50 fournisseurs de modèles, la prise en charge d\'Ollama, des skills et serveurs MCP partagés, et une voie d\'auto-hébergement pour les équipes. Le développement est actif, avec 18 versions entre le 3 novembre et le 23 décembre 
+- Les compromis sont réels. Plusieurs fonctions sont encore en construction, le plan de contrôle pour les équipes relève d\'une autre licence à code disponible, un test de tiers d\'une version antérieure a rapporté une tâche échouée, et la configuration requise comme les performances des modèles locau
+- Toutes les pages ci-dessous ont été lues le 23 décembre 2026, sauf autre date indiquée.
+- [Site web d\'OpenWork](https://openworklabs.com) — description par l\'éditeur des fonctions, du tableau comparatif et des offres.
+- [Page Desktop](https://openworklabs.com/desktop) — travail sur fichiers locaux sans compte, connexion pour les automatisations, options d\'installation.
+- [Page de téléchargement](https://openworklabs.com/download) — téléchargements par système.
+- [Page des tarifs](https://openworklabs.com/pricing) — offres, prix, options et note de licence.
+- [Feuille de route](https://openworklabs.com/roadmap) — état des fonctions : prêt, en construction, bientôt.
+- [Page Workbot](https://openworklabs.com/workbot) — chat dans le navigateur, Slack et agents en alpha privée.
+- [Politique de confidentialité](https://openworklabs.com/privacy) — adresse de la société, traitement des données de l\'application de bureau, sous-traitants et droit applicable.
+- [Conditions d\'utilisation](https://openworklabs.com/terms) — déclaration sur la télémétrie, données interdites et droit applicable.
+- [Conditions d\'abonnement](https://openworklabs.com/terms/subscription) — adresse de contact de la société et fonctions Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — état de conformité et nombre de sous-traitants ultérieurs ; rapports non lus.
+- [Dépôt GitHub d\'OpenWork](https://github.com/different-ai/openwork), son [README](https://github.com/different-ai/openwork#readme) et son [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — description du projet, modèles, répartition des licences et configuration MCP.
+- [Version v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) et la [liste des versions](https://github.com/different-ai/openwork/releases) — version, date, fichiers et rythme de publication.
+- [Annuaire des entreprises de Y Combinator](https://www.ycombinator.com/companies/openwork) — lot et localisation.
+- [Page du cask Homebrew](https://formulae.brew.sh/cask/openwork) — fiche du paquet pour l\'installation via Homebrew.
+- [Avis d\'andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — commentaires de tiers sur la licence et la couche de capacités hébergée, août 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — note indiquant que le paquet npm nommé openwork est un autre projet.
+- [Test pratique de GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — test de tiers sous Windows d\'une version antérieure, 4 avril 2026.
+- [Message de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — message de la communauté coréenne distinguant cette application d\'un autre Openwork, 22 janvier 2026.
+- [Comparaison de Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indique qu\'OpenWorker est un produit distinct.
+- [Test pratique d\'UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — test de 2026 d\'une autre application également nommée Openwork.
+- [Dépôt OpenWorker](https://github.com/andrewyng/openworker) et [dépôt accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — les autres projets au nom proche.
+- [Avis sur OpenCode](/fr/power-local-llm/opencode-review) — agent de code open source pour le terminal, avec plus de 75 fournisseurs de modèles, dont des modèles locaux.
+- [Avis sur Goose](/fr/power-local-llm/goose-review) — agent IA local pour le code, l\'automatisation et les workflows — gouverné par la Linux Foundation.
+- [Avis sur Atomic Agent](/fr/power-local-llm/atomic-agent-review) — agent IA local qui navigue sur le web, modifie des fichiers et exécute des commandes shell via llama.cpp.
+- [Avis sur Open Interpreter](/fr/power-local-llm/open-interpreter-review) — laisse un LLM local piloter votre ordinateur et exécuter du code.
+- [Avis sur Paperclip](/fr/power-local-llm/paperclip-review) — plan de contrôle open source qui organise des équipes d\'agents IA que vous apportez.
+- OpenWorkレビュー：無料オープンソースのAIエージェント
+- OpenWorkは、AIエージェントが手元のファイルを扱う、macOS・Windows・Linux向けの無料デスクトップアプリです。OpenCodeをベースにしており、自分のキーでクラウドモデルに、またはOllama経由でローカルモデルに接続できます。このレビューは、提供元のページ、GitHubリポジトリとリリース、公開されている記事をもとに2026年12月23日に読み取った内容です。PromptQuorumはこのアプリを実際には試していません。
+- 価格：デスクトップアプリは無料。OpenWork Cloud Teamは1ユーザー月額$10、Enterpriseは1ユーザー月額$25。
+- 提供元：Different AI, Inc.（OpenWorkとして事業展開）、サンフランシスコ。Y Combinatorのディレクトリページでは2026年春のバッチに掲載。
+- 最新リリース：v0.18.83、2026年12月23日公開。
+- 提供元のデスクトップ版ページによると、ローカルファイルの作業にOpenWorkのアカウントは不要です。自動化とチーム共有機能にはサインインが必要です。
+- 提供元のロードマップでは、内蔵ブラウザ、コンピューター操作、ライブアーティファクトが「準備完了」、どの端末でも作業を引き継ぐ機能とネイティブiPhoneアプリは開発中とされています。
+- リリースは数日おきです。2026年11月3日のv0.18.64から2026年12月23日のv0.18.83までに18回でした。
+- アプリの提供元はDifferent AI, Inc.（OpenWorkとして事業展開）です。プライバシーポリシーにはカリフォルニア州サンフランシスコの住所があり、提供元のトップページはY Combinatorの支援を掲げています。[Y Combinatorの企業ディレクトリ](https://www.ycombinator.com/companies/openwork)にも、OpenWorkが2026年春のバッチ・サンフランシスコとして掲載されています。PromptQuorumは出資条件を読んでいません。バージョン0.18.83は2026年12月23日に公開され、同日にリポジトリへのコミットも
+- この名前は他の製品とも共有されています。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。Accomplishによる別のOpenworkアプリは、[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)で取り上げられた別製品で、[OpenWorker](https://github.com/andrewy
+- **OpenWorkは提供元のダウンロードページからOSごとの通常のダウンロードで導入でき、提供元によるとローカルファイルの作業にアカウントは不要です。**
+- 2026年12月23日公開のGitHubリリースv0.18.83には、macOS（Apple SiliconとIntel）向けの.dmgと.zip、Windows（x64とARM64）向けの.exeインストーラー、Linux（x64とARM64）向けのAppImageとtar.gzが含まれています。提供元のリリースノートによると、WindowsのインストーラーはMicrosoft Artifact Signingで署名されています。このリリースは、公開版、サインインが必要なクラウド版、エンタープライズ版を分け、それぞれ独自の更新マニフェストを持ちます。このレビューが扱うのは公開版のアプリです。
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [ソースコード](https://github.com/different-ai/openwork#readme)
+- ソースからビルド：Node 24、pnpm 11（README）
+- 読み取ったページには、OSの最低バージョン、RAM、ディスク容量の記載がありません。READMEには、AIエージェントに貼り付けてOpenWorkを導入させるプロンプトが載っています。PromptQuorumはこのプロンプト、Homebrewのコマンド、ソースからのビルド手順のいずれも実行していません。
+- 自分のファイルを対象にしたチャット、ライブラリ、自動化を備えたデスクトップアプリです。デスクトップ版ページによると、ローカルファイルの作業にアカウントは不要ですが、自動化にはサインインが必要です。
+- 内蔵ブラウザとブラウザ自動化。提供元の比較表では「含まれる」とされています。
+- スケジュール実行。提供元の比較表では現在「含まれる」とされています。
+- 提供元のロードマップで「準備完了」とされているもの：MacとWindowsでのコンピューター操作、ライブアーティファクト（自動更新されるダッシュボード）、MCP Apps。
+- ロードマップとトップページで開発中または近日公開とされているもの：どの端末でも作業を引き継ぐ機能、次のメッセージの提案、ブラウザ作業を一度見せて教える機能、サンドボックス化されたワークスペース、ネイティブiPhoneアプリ。
+- Workbotはブラウザ上のチャットで、有効にするとSlackでも@openworkで応答できます。個人用のカスタムエージェントは非公開アルファで、OpenWork Webは別料金のアドオンです（提供元の[Workbotページ](https://openworklabs.com/workbot)による）。
+- **デスクトップモードでは、提供元によるとファイルは自分のワークスペースに残り、選んだモデルプロバイダーにはプロンプトと、コンテキストとして含めたファイルの内容が送られます。**
+- ほかにもデータの経路があります。プライバシーポリシーは次の委託先を挙げています：PostHog（分析）、Stripe Software, Inc.（決済）、GoogleとGitHub（認証）、Daytona（クラウドサービス用のサンドボックス基盤）。ウェブサイトはさらに、広告用CookieのLinkedIn Insight Tagも使います。
+- ポリシーによると、Google WorkspaceとはOpenWork Cloud Connectを経由して連携し、ワークスペースのファイルのアップロードでは、許可されたファイルをローカルで読み取ってクラウドのバックエンド経由で転送します。クラウドサービスは限定的な運用テレメトリーを収集し、個人情報やユーザーの内容は含まれないとされています。
+- ホスト型のクラウドワーカーは任意です。OpenWork MCPは提供元が運用するリモートサーバーで、サインインが必要です。
+- 提供元の[Trust Center](https://trust.openworklabs.com)には26の再委託先が載っており、Amazon Web Services、Anthropic、Bitwarden、Cloudflare、Daytonaなどを含みます。プライバシーポリシーに挙がる5社より多く、PromptQuorumはデスクトップアプリに関係するものがどれかは判断できませんでした。
+- 利用規約は、HIPAA対象の健康情報、金融口座番号、政府発行の身分証番号、生体情報を提供しないよう求めています。準拠法はデラウェア州法で、デラウェア州での拘束力のある個別仲裁が定められています。
+- **デスクトップアプリは無料で、有料プランはOpenWork Cloudまたはセルフホストのコントロールプレーンを通じてチーム機能を加えます。** 価格は米ドルで税別、料金ページ（2026年12月23日に読み取り）によります。
+- READMEによると、ee/フォルダー以外はデスクトップアプリを含めてMITライセンスです。ee/フォルダー（OpenWork Den）はOpenWork EEライセンスというソース公開型で、本番利用にはサブスクリプションが必要です。例外は、Enterprise機能を使わない5ユーザーまで、30日間の評価、開発とテストです。
+- このライセンスは、ee/のソフトウェアの複製、公開、配布、サブライセンス、販売を禁じ、各バージョンは公開から2年後の記念日にMITへ移行します。以前のバージョンはFunctional Source License（FSL-1.1-MIT）のままです。そのため、コントロールプレーンを無料でセルフホストできるのは、これらの条件の範囲内に限られます。
+- 向かない人：提供元が開発中または近日公開としている機能、たとえばどの端末でも作業を引き継ぐ機能、サンドボックス化されたワークスペース、ネイティブiPhoneアプリが必要な人。
+- 未確認：提供元のトップページが完了したとするSOC 2 Type II監査、および[Trust Center](https://trust.openworklabs.com)が準拠と記載するSOC 2とISO 27001の状況。そこにある監査報告書とペネトレーションテスト報告書は秘密保持契約の対象で、PromptQuorumはいずれも読んでいません。
+- 一部確認済み：Y Combinatorの支援は提供元のトップページに記載があり、[Y Combinatorのディレクトリ](https://www.ycombinator.com/companies/openwork)にもOpenWorkが2026年春のバッチとして載っています。PromptQuorumは出資条件を読んでいません。
+- 未確認：サンフランシスコの住所が本社かどうか。プライバシーポリシー、利用規約、サブスクリプション規約がこの住所を記載し、Y Combinatorの掲載もサンフランシスコとしていますが、いずれのページもそのオフィスの用途までは述べていません。
+- 見つからなかったこと：PromptQuorumは、このアプリのアプリストア掲載やストアの評価を読んでいません。トップページはネイティブiPhoneアプリを開発中としています。
+- 第三者の事例：[GIGAZINEの2026年4月4日の実機レビュー](https://gigazine.net/news/20260404-openwork/)は、Windowsでの旧バージョンについて、スケジュール実行、ブラウザ操作、ファイル作成は動作し、メモ帳への入力は失敗したと報じています。また、提供元のものとされるコメントとして、製品はまだ初期段階で粗い部分が多いと引用しています。PromptQuorumはこれらのテストを再現していません。
+- MIT。エージェントチーム向けのセルフホスト型管理基盤
+- いいえ。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。Accomplishによる別のOpenworkアプリ（リポジトリは[accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)。[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openw
+- PromptQuorumはこのアプリを試しておらず、安全性を保証することもできません。読み取ったページから言えるのは次のとおりです。コードはGitHubで公開され、リリースも頻繁です。提供元は社名があり、サンフランシスコの住所とY Combinatorのディレクトリ掲載があります。プライバシーポリシーによると、デスクトップアプリは通常の利用では、自分で開始するバグ報告以外は何も送信しません。提供元のトップページはSOC 2 Type II監査の完了をうたっていますが、PromptQuorumは監査報告書を読んでいません。ファイルを編集するエージェントはデータを変更・削除する可能性があるため、ま
+- PromptQuorumが読んだページにOpenAIとの関係は出てきません。提供元はDifferent AI, Inc.（OpenWorkとして事業展開）で、OpenAIは、ChatGPTのサインイン経由も含め、接続できるモデルプロバイダーの一つです。PromptQuorumが読んだのは、提供元のトップ、デスクトップ版、ダウンロード、料金、プライバシー、利用規約、サブスクリプション規約、ロードマップ、Workbotの各ページ、README、Y Combinatorの掲載です。
+- OpenWorkとOpenCodeの違いは何ですか？
+- OpenCodeはターミナル向けのコーディングエージェントです。READMEによると、OpenWorkはその上に作られたデスクトップアプリで、チャットとライブラリの画面、自動化、チーム共有を加えています。ターミナル版については[OpenCodeレビュー](/ja/power-local-llm/opencode-review)を参照してください。
+- 紙の上では、無料のMITデスクトップアプリ、50以上のモデルプロバイダー、Ollama対応、共有スキルとMCPサーバー、チーム向けのセルフホスト経路を備えています。開発は活発で、2026年11月3日から12月23日までに18回リリースされ、最新はv0.18.83です。
+- トレードオフは現実的です。いくつかの機能はまだ開発中で、チーム向けコントロールプレーンは別のソース公開型ライセンスの下にあり、第三者による旧バージョンの試用では失敗したタスクが報告され、システム要件とローカルモデルの性能は未確認です。PromptQuorumはこのアプリを試していません。まず重要でないファイルのコピーで試してください。
+- 以下のページは、別の日付が示されている場合を除き、2026年12月23日に読み取りました。
+- [OpenWorkのウェブサイト](https://openworklabs.com) — 機能、比較表、プランについての提供元の説明。
+- [デスクトップ版ページ](https://openworklabs.com/desktop) — アカウント不要のローカルファイル作業、自動化のサインイン、導入方法。
+- [ダウンロードページ](https://openworklabs.com/download) — OSごとのダウンロード。
+- [料金ページ](https://openworklabs.com/pricing) — プラン、価格、アドオン、ライセンスの注記。
+- [ロードマップ](https://openworklabs.com/roadmap) — 機能の状態：準備完了、開発中、近日公開。
+- [Workbotページ](https://openworklabs.com/workbot) — ブラウザチャット、Slack、非公開アルファのエージェント。
+- [プライバシーポリシー](https://openworklabs.com/privacy) — 会社の住所、デスクトップアプリのデータの扱い、委託先、準拠法。
+- [利用規約](https://openworklabs.com/terms) — テレメトリーに関する記述、提供禁止のデータ、準拠法。
+- [サブスクリプション規約](https://openworklabs.com/terms/subscription) — 会社の連絡先住所とEnterprise機能。
+- [Trust Center](https://trust.openworklabs.com) — コンプライアンス表示と再委託先の数。報告書は未読。
+- [OpenWorkのGitHubリポジトリ](https://github.com/different-ai/openwork)、[README](https://github.com/different-ai/openwork#readme)、[LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — プロジェクトの説明、モデル、ライセンスの区分、MCPの設定。
+- [リリースv0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83)と[リリース一覧](https://github.com/different-ai/openwork/releases) — バージョン、日付、ファイル、リリースの頻度。
+- [Y Combinatorの企業ディレクトリ](https://www.ycombinator.com/companies/openwork) — バッチと所在地の掲載。
+- [Homebrewのcaskページ](https://formulae.brew.sh/cask/openwork) — Homebrewでの導入用パッケージ情報。
+- [andrew.ooo のレビュー](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — ライセンスとホスト型の機能レイヤーに関する第三者のコメント（2026年8月）。
+- [プルリクエスト5385](https://github.com/different-ai/openwork/pull/5385) — npmパッケージ「openwork」は別のプロジェクトだという注記。
+- [GIGAZINEの実機レビュー](https://gigazine.net/news/20260404-openwork/) — 旧バージョンの第三者によるWindowsテスト（2026年4月4日）。
+- [PyTorchKRの投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784) — このアプリを別のOpenworkと区別する韓国のコミュニティ投稿（2026年1月22日）。
+- [Composioの比較](https://composio.dev/content/best-claude-cowrk-alternatives) — OpenWorkerは別製品と記載。
+- [UC Strategiesの実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 同じくOpenworkという名前の別アプリの2026年1月のテスト。
+- [OpenWorkerのリポジトリ](https://github.com/andrewyng/openworker)と[accomplish-ai/openworkのリポジトリ](https://github.com/accomplish-ai/openwork) — 名前が似た別のプロジェクト。
+- [Paperclipレビュー](/ja/power-local-llm/paperclip-review) — 自分で用意するAIエージェントのチームをまとめるオープンソースの管理基盤。
+- O OpenWork é um app de desktop gratuito para macOS, Windows e Linux em que agentes de IA trabalham com seus próprios arquivos. Ele é criado sobre o OpenCode e se conecta a modelos na nuvem com suas próprias chaves ou a modelos locais via Ollama. Esta análise se baseia nas páginas do fabricante, no r
+- **O OpenWork é um app de desktop gratuito e de código aberto onde agentes de IA trabalham com seus arquivos, suas chaves de modelos ou modelos locais via Ollama.** Licença MIT; o plano de controle para equipes é de código disponível e pago desde seis usuários.
+- Preço: app de desktop gratuito; OpenWork Cloud Team $10 por usuário por mês, Enterprise $25 por usuário por mês.
+- Fabricante: Different AI, Inc., que atua como OpenWork, San Francisco; a página dele no diretório da Y Combinator o lista no lote Spring 2026.
+- Versão mais recente: v0.18.83, publicada em 23 de dezembro de 2026.
+- Limites e o que a PromptQuorum não conseguiu verificar
+- O trabalho com arquivos locais não exige conta no OpenWork, segundo a página de desktop do fabricante; automações e recursos de equipe compartilhados exigem login.
+- O roteiro do fabricante lista navegador integrado, controle do computador e artefatos ao vivo como prontos, e retomar o trabalho em qualquer dispositivo e um app nativo para iPhone como ainda em construção.
+- As versões saem a cada poucos dias: 18 versões, da v0.18.64 de 3 de novembro de 2026 à v0.18.83 de 23 de dezembro de 2026.
+- O app é feito pela Different AI, Inc., que atua como OpenWork. A política de privacidade informa um endereço em San Francisco, Califórnia, e a página inicial do fabricante declara o apoio da Y Combinator; o [diretório de empresas da Y Combinator](https://www.ycombinator.com/companies/openwork) lista
+- O nome é compartilhado com outros produtos. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, da Accomplish, abordado em um [teste prático da UC Strategies de janeiro de 2026](https://ucstrategies.com/news/is-this
+- **O OpenWork é instalado por um download comum para cada sistema, na página de download do fabricante, e, segundo o fabricante, o trabalho com arquivos locais não exige conta.**
+- A versão v0.18.83 do GitHub, publicada em 23 de dezembro de 2026, lista arquivos .dmg e .zip para macOS (Apple Silicon e Intel), instaladores .exe para Windows (x64 e ARM64) e arquivos AppImage e tar.gz para Linux (x64 e ARM64). A nota de versão do fabricante diz que os instaladores do Windows são a
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Código-fonte](https://github.com/different-ai/openwork#readme)
+- Compilar do código-fonte: Node 24, pnpm 11 (README)
+- As páginas lidas não informam versão mínima do sistema operacional, RAM nem espaço em disco. O README oferece um prompt para colar em um agente de IA que instala o OpenWork para você; a PromptQuorum não executou esse prompt, o comando do Homebrew nem as etapas de compilação do código-fonte.
+- Chat, Biblioteca e Automações com seus próprios arquivos, em um app de desktop; segundo a página de desktop, o trabalho com arquivos locais não exige conta, mas as Automações exigem login.
+- Um navegador integrado e automação de navegador, que a tabela comparativa do fabricante lista como incluídos.
+- Tarefas agendadas, que a tabela comparativa do fabricante agora lista como incluídas.
+- Pronto segundo o roteiro do fabricante: controle do computador no Mac e no Windows, artefatos ao vivo (painéis que se atualizam sozinhos) e MCP Apps.
+- Ainda em construção ou em breve segundo o roteiro e a página inicial: retomar o trabalho em qualquer dispositivo, uma sugestão de próxima mensagem, ensinar uma tarefa de navegador mostrando uma vez, espaços de trabalho isolados e um app nativo para iPhone.
+- O Workbot, um chat no navegador que também pode responder no Slack com @openwork quando ativado; agentes pessoais personalizados estão em alfa privado e o OpenWork Web é um complemento pago à parte, segundo a [página do Workbot](https://openworklabs.com/workbot) do fabricante.
+- **No modo desktop, o fabricante diz que os arquivos ficam no seu espaço de trabalho, enquanto o provedor de modelos que você escolher recebe o prompt e qualquer conteúdo de arquivo incluído como contexto.**
+- Existem outros caminhos de dados. A política de privacidade nomeia estes subprocessadores: PostHog (análise), Stripe Software, Inc. (pagamentos), Google e GitHub (autenticação) e Daytona (infraestrutura de sandbox para o serviço em nuvem). O site também usa o LinkedIn Insight Tag, um cookie de publi
+- Segundo a política, as conexões do Google Workspace passam pelo OpenWork Cloud Connect, e os envios de arquivos do espaço de trabalho leem localmente os arquivos autorizados e os transferem pelo backend em nuvem. O serviço em nuvem coleta telemetria operacional limitada, que não contém informações p
+- Os workers em nuvem hospedados são opcionais. O MCP do OpenWork é um servidor remoto operado pelo fabricante e exige login.
+- O [Trust Center](https://trust.openworklabs.com) do fabricante lista 26 subprocessadores, entre eles Amazon Web Services, Anthropic, Bitwarden, Cloudflare e Daytona, contra cinco nomeados na política de privacidade. A PromptQuorum não conseguiu saber quais deles se aplicam ao app de desktop.
+- Os termos pedem que os usuários não forneçam informações de saúde protegidas pela HIPAA, números de contas financeiras, números de documentos oficiais de identidade nem dados biométricos. Eles são regidos pela lei de Delaware, com arbitragem individual vinculante em Delaware.
+- **O app de desktop é gratuito; os planos pagos acrescentam recursos de equipe pelo OpenWork Cloud ou por um plano de controle auto-hospedado.** Os preços estão em dólares americanos, sem impostos, e vêm da página de preços, lida em 23 de dezembro de 2026.
+- Segundo o README, tudo fora da pasta ee/ tem licença MIT, inclusive o app de desktop. A pasta ee/ (OpenWork Den) usa a licença OpenWork EE, de código disponível: o uso em produção exige assinatura, exceto até 5 usuários sem recursos Enterprise, uma avaliação de 30 dias e desenvolvimento e testes.
+- A licença proíbe copiar, publicar, distribuir, sublicenciar ou vender o software de ee/, e cada versão passa a MIT no segundo aniversário de sua disponibilidade pública. As versões anteriores continuam sob a Functional Source License (FSL-1.1-MIT). Assim, o plano de controle só é gratuito para auto-
+- Limites e o que a PromptQuorum não conseguiu verificar
+- Não serve: quem precisa de recursos que o fabricante ainda lista como em construção ou em breve, como retomar o trabalho em qualquer dispositivo, espaços de trabalho isolados ou um app nativo para iPhone.
+- Não verificado: a auditoria SOC 2 Type II que a página inicial do fabricante diz estar concluída, e o status SOC 2 e ISO 27001 que o [Trust Center](https://trust.openworklabs.com) dele lista como em conformidade. Os relatórios de auditoria e de teste de intrusão ficam protegidos por acordo de confid
+- Confirmado em parte: o apoio da Y Combinator consta na página inicial do fabricante, e o [diretório da Y Combinator](https://www.ycombinator.com/companies/openwork) lista o OpenWork no lote Spring 2026. A PromptQuorum não leu nenhum termo de investimento.
+- Não verificado: se o endereço de San Francisco é a sede principal. A política de privacidade, os termos e os termos de assinatura informam esse endereço, e a listagem da Y Combinator também indica San Francisco; nenhuma dessas páginas diz como o escritório é usado.
+- Não encontrado: a PromptQuorum não leu listagens em lojas de apps nem avaliações de loja deste app, e a página inicial lista um app nativo para iPhone como ainda em construção.
+- Dado de terceiros: um [teste prático da GIGAZINE de 4 de abril de 2026](https://gigazine.net/gsc_news/en/20260404-openwork) de uma versão anterior no Windows relata que agendamento, uso do navegador e criação de arquivos funcionaram e que digitar no Bloco de Notas falhou, e cita um comentário atribu
+- MIT; agente de terminal, 75+ provedores; base do OpenWork
+- MIT; plano de controle auto-hospedado, equipes de agentes
+- Não. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, da Accomplish (repositório [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), abordado em um [teste prático da UC Strategies de janeiro de 
+- O OpenWork é seguro e legítimo?
+- A PromptQuorum não testou o app e não pode certificá-lo. Pelas páginas lidas: o código é público no GitHub, com versões frequentes; o fabricante é uma empresa identificada, com endereço em San Francisco e listagem no diretório da Y Combinator; e a política de privacidade diz que o app de desktop não
+- O OpenWork é feito pela OpenAI?
+- Nenhum vínculo com a OpenAI aparece nas páginas que a PromptQuorum leu. O fabricante é a Different AI, Inc., que atua como OpenWork, e a OpenAI é um dos provedores de modelos que você pode conectar, inclusive por login do ChatGPT. A PromptQuorum leu as páginas inicial, de desktop, de download, de pr
+- Qual é a diferença entre o OpenWork e o OpenCode?
+- O OpenCode é um agente de programação voltado ao terminal; segundo o README, o OpenWork é um app de desktop construído sobre ele, com interface de chat e biblioteca, automações e compartilhamento em equipe. A [análise do OpenCode](/pt/power-local-llm/opencode-review) descreve a ferramenta de termina
+- No papel, ele oferece um app de desktop MIT gratuito, mais de 50 provedores de modelos, suporte ao Ollama, skills e servidores MCP compartilhados e um caminho de auto-hospedagem para equipes. O desenvolvimento é ativo, com 18 versões entre 3 de novembro e 23 de dezembro de 2026, a mais recente a v0.
+- As concessões são reais. Vários recursos ainda estão em construção, o plano de controle para equipes tem outra licença de código disponível, um teste de terceiros de uma versão anterior relatou uma tarefa que falhou, e os requisitos do sistema e o desempenho de modelos locais não foram verificados. 
+- Todas as páginas abaixo foram lidas em 23 de dezembro de 2026, salvo indicação de outra data.
+- [Site do OpenWork](https://openworklabs.com) — descrição do fabricante sobre recursos, tabela comparativa e planos.
+- [Página de desktop](https://openworklabs.com/desktop) — trabalho com arquivos locais sem conta, login para automações, opções de instalação.
+- [Página de download](https://openworklabs.com/download) — downloads por sistema.
+- [Página de preços](https://openworklabs.com/pricing) — planos, preços, complementos e nota de licença.
+- [Roteiro](https://openworklabs.com/roadmap) — estado dos recursos: pronto, em construção, em breve.
+- [Página do Workbot](https://openworklabs.com/workbot) — chat no navegador, Slack e agentes em alfa privado.
+- [Política de privacidade](https://openworklabs.com/privacy) — endereço da empresa, tratamento de dados do app de desktop, subprocessadores e lei aplicável.
+- [Termos de uso](https://openworklabs.com/terms) — declaração sobre telemetria, dados proibidos e lei aplicável.
+- [Termos de assinatura](https://openworklabs.com/terms/subscription) — endereço de contato da empresa e recursos Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — status de conformidade e número de subprocessadores; relatórios não lidos.
+- [Repositório do OpenWork no GitHub](https://github.com/different-ai/openwork), seu [README](https://github.com/different-ai/openwork#readme) e seu [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — descrição do projeto, modelos, divisão de licenças e configuração do MCP.
+- [Versão v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) e a [lista de versões](https://github.com/different-ai/openwork/releases) — versão, data, arquivos e ritmo de lançamentos.
+- [Diretório de empresas da Y Combinator](https://www.ycombinator.com/companies/openwork) — lote e localização.
+- [Página do cask do Homebrew](https://formulae.brew.sh/cask/openwork) — ficha do pacote para a instalação pelo Homebrew.
+- [Análise do andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — comentários de terceiros sobre licença e a camada de capacidades hospedada, agosto de 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — nota de que o pacote npm chamado openwork é outro projeto.
+- [Teste prático da GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — teste de terceiros no Windows de uma versão anterior, 4 de abril de 2026.
+- [Publicação do PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicação da comunidade coreana que separa este app de outro Openwork, 22 de janeiro de 2026.
+- [Comparação da Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indica que o OpenWorker é um produto à parte.
+- [Teste prático da UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — teste de 2026 de outro app que também se chama Openwork.
+- [Repositório do OpenWorker](https://github.com/andrewyng/openworker) e [repositório accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — os outros projetos de nome parecido.
+- [Análise do Paperclip](/pt/power-local-llm/paperclip-review) — plano de controle open source que organiza equipes de agentes de IA que você mesmo traz.
+- OpenWork 是一款免费的桌面应用，支持 macOS、Windows 和 Linux，让 AI 智能体处理您自己的文件。它基于 OpenCode 构建，可使用您自己的密钥连接云端模型，也可通过 Ollama 使用本地模型。本评测依据厂商页面、GitHub 仓库及其发布版本和已发布的报道，阅读日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过该应用。
+- 价格：桌面应用免费；OpenWork Cloud Team 每用户每月 $10，Enterprise 每用户每月 $25。
+- 厂商：Different AI, Inc.（以 OpenWork 名义经营），旧金山；其 Y Combinator 目录页面列为 2026 年春季批次。
+- 最新版本：v0.18.83，发布于 2026 年 12 月 23 日。
+- 根据厂商的桌面版页面，处理本地文件不需要 OpenWork 账户；自动化和团队共享功能需要登录。
+- 厂商路线图把内置浏览器、电脑操作和实时工件列为已就绪，把跨设备接续工作和原生 iPhone 应用列为仍在开发中。
+- 版本每隔几天发布一次：从 2026 年 11 月 3 日的 v0.18.64 到 2026 年 12 月 23 日的 v0.18.83，共 18 个版本。
+- 该应用由 Different AI, Inc.（以 OpenWork 名义经营）开发。其隐私政策给出了加利福尼亚州旧金山的地址，厂商主页声称得到 Y Combinator 支持；[Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork)将 OpenWork 列在 2026 年春季批次，所在地为旧金山。PromptQuorum 没有读到任何投资条款。0.18.83 版发布于 2026 年 12 月 23 日，同一天仓库也有提交，因此开发仍在进行，不适用项目停更警告。
+- 这个名称还被其他产品使用。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。Accomplish 推出的另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，是另一个产品；根据 [Composio 的对比](https://composio.dev/content/best-claude-
+- **OpenWork 可通过厂商下载页面按操作系统正常下载安装，据厂商称，处理本地文件不需要账户。**
+- 2026 年 12 月 23 日发布的 GitHub 版本 v0.18.83 列出了适用于 macOS（Apple Silicon 和 Intel）的 .dmg 和 .zip 文件、适用于 Windows（x64 和 ARM64）的 .exe 安装程序，以及适用于 Linux（x64 和 ARM64）的 AppImage 和 tar.gz 文件。厂商的发布说明称，Windows 安装程序使用 Microsoft Artifact Signing 签名。该版本把公开版、需要登录的云端版和企业版分开，各有自己的更新清单；本评测涵盖公开版应用。
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [源代码](https://github.com/different-ai/openwork#readme)
+- 从源码构建：Node 24、pnpm 11（README）
+- 已阅读的页面没有给出最低操作系统版本、内存或磁盘空间。README 提供了一段可粘贴到 AI 智能体中、让它替您安装 OpenWork 的提示词；PromptQuorum 没有运行该提示词、Homebrew 命令或从源码构建的步骤。
+- 在桌面应用中对您自己的文件使用聊天、资料库和自动化；据桌面版页面，处理本地文件不需要账户，但自动化需要登录。
+- 内置浏览器和浏览器自动化，厂商的对比表将其列为已包含。
+- 厂商路线图列为已就绪：Mac 和 Windows 上的电脑操作、实时工件（自动刷新的仪表板）和 MCP Apps。
+- 路线图和主页列为仍在开发或即将推出：跨设备接续工作、建议的下一条消息、演示一次即可教会的浏览器任务、沙盒工作区和原生 iPhone 应用。
+- Workbot 是浏览器中的聊天，启用后也可在 Slack 中通过 @openwork 回复；个人定制智能体处于私有 alpha 阶段，OpenWork Web 是单独的付费附加项，据厂商的 [Workbot 页面](https://openworklabs.com/workbot)。
+- **在桌面模式下，据厂商称，文件保留在您的工作区，而您选择的模型提供商会收到提示词和作为上下文附带的文件内容。**
+- 还有其他数据路径。隐私政策列出了这些子处理方：PostHog（分析）、Stripe Software, Inc.（支付）、Google 和 GitHub（身份验证）以及 Daytona（云服务的沙盒基础设施）。网站还使用 LinkedIn Insight Tag，这是一种广告 Cookie。
+- 据政策，Google Workspace 连接通过 OpenWork Cloud Connect 进行，上传工作区文件时会在本地读取已授权的文件，并经云端后端传输。云服务收集有限的运营遥测数据，其中不含个人信息或用户内容。
+- 托管的云端工作器是可选的。OpenWork MCP 是由厂商运营的远程服务器，需要登录。
+- 厂商的 [Trust Center](https://trust.openworklabs.com) 列出 26 家下级处理方，包括 Amazon Web Services、Anthropic、Bitwarden、Cloudflare 和 Daytona，而隐私政策只点名了五家。PromptQuorum 无法判断其中哪些适用于桌面应用。
+- 使用条款要求用户不要提供受 HIPAA 保护的健康信息、金融账号、政府身份证件号码或生物识别数据。条款适用特拉华州法律，并约定在特拉华州进行具有约束力的个人仲裁。
+- **桌面应用免费；付费方案通过 OpenWork Cloud 或自托管的控制平面增加团队功能。** 价格以美元计、不含税，来自定价页面，阅读日期为 2026 年 12 月 23 日。
+- 据 README，ee/ 文件夹之外的内容（包括桌面应用）均采用 MIT 许可证。ee/ 文件夹（OpenWork Den）使用 OpenWork EE 许可证，属于源码可见许可：生产使用需要订阅，但不含 Enterprise 功能的最多 5 个用户、30 天评估以及开发和测试除外。
+- 该许可证禁止复制、发布、分发、再许可或出售 ee/ 中的软件，每个版本在公开发布满两周年时转为 MIT。更早的版本仍适用 Functional Source License（FSL-1.1-MIT）。因此，控制平面只有在这些条件范围内才可免费自托管。
+- 不适合：需要厂商仍列为开发中或即将推出的功能的人，例如跨设备接续工作、沙盒工作区或原生 iPhone 应用。
+- 未核实：厂商主页称已完成的 SOC 2 Type II 审计，以及其 [Trust Center](https://trust.openworklabs.com) 列为合规的 SOC 2 和 ISO 27001 状态。那里的审计报告和渗透测试报告受保密协议限制，PromptQuorum 一份也没有读到。
+- 部分确认：厂商主页提到 Y Combinator 的支持，[Y Combinator 目录](https://www.ycombinator.com/companies/openwork)也将 OpenWork 列在 2026 年春季批次。PromptQuorum 没有读到任何投资条款。
+- 未核实：旧金山的地址是否为主要办公地点。隐私政策、使用条款和订阅条款都给出了该地址，Y Combinator 的条目也写着旧金山；这些页面都没有说明该办公室的用途。
+- 未找到：PromptQuorum 没有读到该应用的应用商店页面或商店评分，主页将原生 iPhone 应用列为仍在开发中。
+- 第三方数据点：[GIGAZINE 2026 年 4 月 4 日的实测文章](https://gigazine.net/gsc_news/en/20260404-openwork)在 Windows 上测试了早期版本，报告称计划任务、浏览器使用和文件创建可用，而在记事本中输入失败，并引用了一条归于厂商的评论，称产品尚处早期、粗糙之处很多。PromptQuorum 没有重复这些测试。
+- 不是。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。Accomplish 推出的另一款 Openwork 应用（仓库 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)，见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)），以及据
+- PromptQuorum 没有测试该应用，也无法为其提供认证。根据已阅读的页面：代码在 GitHub 上公开，版本发布频繁；厂商是有名称的公司，有旧金山地址和 Y Combinator 目录条目；隐私政策称桌面应用在正常使用中不传输任何内容，只有您自己发起的错误报告除外。厂商主页声称已完成 SOC 2 Type II 审计；PromptQuorum 没有读到审计报告。会编辑文件的智能体仍可能修改或删除数据，请先从副本开始。
+- 在 PromptQuorum 阅读的页面中，没有出现与 OpenAI 的关联。厂商是 Different AI, Inc.（以 OpenWork 名义经营），OpenAI 只是您可以连接的模型提供商之一，包括通过 ChatGPT 登录。PromptQuorum 阅读了厂商的主页、桌面版、下载、定价、隐私、使用条款、订阅条款、路线图和 Workbot 页面，以及 README 和 Y Combinator 条目。
+- OpenWork 与 OpenCode 有何不同？
+- OpenCode 是面向终端的编程智能体；据 README，OpenWork 是在其基础上构建的桌面应用，增加了聊天和资料库界面、自动化以及团队共享。终端工具请参阅 [OpenCode 评测](/zh/power-local-llm/opencode-review)。
+- 纸面上，它提供免费的 MIT 桌面应用、50 多个模型提供商、Ollama 支持、共享的技能和 MCP 服务器，以及面向团队的自托管途径。开发活跃，2026 年 11 月 3 日至 12 月 23 日共发布 18 个版本，最新为 v0.18.83。
+- 取舍是实实在在的。若干功能仍在开发中，团队控制平面采用另一种源码可见许可，第三方对早期版本的测试报告了一项失败的任务，系统要求和本地模型性能也未经核实。PromptQuorum 没有测试该应用。请先用非敏感文件的副本试用。
+- 以下页面除另有日期外，均于 2026 年 12 月 23 日阅读。
+- [OpenWork 网站](https://openworklabs.com) — 厂商对功能、对比表和方案的说明。
+- [桌面版页面](https://openworklabs.com/desktop) — 无需账户的本地文件处理、自动化登录、安装方式。
+- [下载页面](https://openworklabs.com/download) — 按操作系统提供的下载。
+- [定价页面](https://openworklabs.com/pricing) — 方案、价格、附加项和许可说明。
+- [路线图](https://openworklabs.com/roadmap) — 功能状态：已就绪、开发中、即将推出。
+- [Workbot 页面](https://openworklabs.com/workbot) — 浏览器聊天、Slack 和私有 alpha 智能体。
+- [隐私政策](https://openworklabs.com/privacy) — 公司地址、桌面应用的数据处理、子处理方和适用法律。
+- [使用条款](https://openworklabs.com/terms) — 遥测声明、禁止提供的数据和适用法律。
+- [订阅条款](https://openworklabs.com/terms/subscription) — 公司联系地址和 Enterprise 功能。
+- [Trust Center](https://trust.openworklabs.com) — 合规列表和下级处理方数量；报告未读。
+- [OpenWork GitHub 仓库](https://github.com/different-ai/openwork)、其 [README](https://github.com/different-ai/openwork#readme) 和 [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — 项目说明、模型、许可证划分和 MCP 设置。
+- [版本 v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) 和[版本列表](https://github.com/different-ai/openwork/releases) — 版本、日期、文件和发布节奏。
+- [Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork) — 批次和所在地条目。
+- [Homebrew cask 页面](https://formulae.brew.sh/cask/openwork) — Homebrew 安装的软件包条目。
+- [andrew.ooo 评测](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — 第三方对许可证和托管能力层的评论，2026 年 8 月。
+- [拉取请求 5385](https://github.com/different-ai/openwork/pull/5385) — 说明名为 openwork 的 npm 包是另一个项目。
+- [GIGAZINE 实测文章](https://gigazine.net/gsc_news/en/20260404-openwork) — 第三方在 Windows 上对早期版本的测试，2026 年 4 月 4 日。
+- [PyTorchKR 帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 韩国社区帖子，把这款应用与另一个 Openwork 区分开，2026 年 1 月 22 日。
+- [Composio 对比](https://composio.dev/content/best-claude-cowrk-alternatives) — 说明 OpenWorker 是独立产品。
+- [UC Strategies 实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 年 1 月对另一款同名 Openwork 应用的测试。
+- [OpenWorker 仓库](https://github.com/andrewyng/openworker)和 [accomplish-ai/openwork 仓库](https://github.com/accomplish-ai/openwork) — 名称相近的其他项目。
+- [Paperclip 评测](/zh/power-local-llm/paperclip-review) — 用来管理您自带 AI 智能体团队的开源控制平面。
+- OpenWork تطبيق مكتبي مجاني لأنظمة macOS وWindows وLinux تعمل فيه وكلاء الذكاء الاصطناعي على ملفاتك الخاصة. هو مبني على OpenCode ويتصل بنماذج سحابية بمفاتيحك الخاصة أو بنماذج محلية عبر Ollama. تستند هذه المراجعة إلى صفحات الجهة المطوّرة ومستودع GitHub وإصداراته وتغطيات منشورة، وقد قُرئت في 23 ديسمبر 
+- OpenWork تطبيق مكتبي مجاني لوكلاء الذكاء الاصطناعي مبني على OpenCode، بمفاتيح نماذجك أو Ollama. نشرح الترخيص والأسعار والخصوصية والقيود.
+- السعر: التطبيق المكتبي مجاني؛ خطة OpenWork Cloud Team بـ $10 لكل مستخدم شهريًا وخطة Enterprise بـ $25 لكل مستخدم شهريًا.
+- الجهة المطوّرة: Different AI, Inc. التي تعمل باسم OpenWork، سان فرانسيسكو؛ وتدرجها صفحتها في دليل Y Combinator ضمن دفعة Spring 2026.
+- أحدث إصدار: v0.18.83، نُشر في 23 ديسمبر 2026.
+- القيود وما لم تتمكن PromptQuorum من التحقق منه
+- العمل على الملفات المحلية لا يتطلب حساب OpenWork بحسب صفحة سطح المكتب لدى الجهة المطوّرة؛ أما الأتمتة وميزات الفريق المشتركة فتتطلب تسجيل الدخول.
+- تُدرج خارطة طريق الجهة المطوّرة المتصفح المدمج والتحكم في الحاسوب والعناصر الحيّة على أنها جاهزة، ومواصلة العمل على أي جهاز وتطبيق iPhone أصلي على أنهما لا يزالان قيد البناء.
+- تصدر الإصدارات كل بضعة أيام: 18 إصدارًا من v0.18.64 في 3 نوفمبر 2026 إلى v0.18.83 في 23 ديسمبر 2026.
+- التطبيق من تطوير Different AI, Inc. التي تعمل باسم OpenWork. تذكر سياسة الخصوصية عنوانًا في سان فرانسيسكو بولاية كاليفورنيا، وتذكر الصفحة الرئيسية للجهة المطوّرة دعم Y Combinator؛ ويُدرج [دليل شركات Y Combinator](https://www.ycombinator.com/companies/openwork) تطبيق OpenWork ضمن دفعة Spring 2026 في 
+- الاسم مشترك مع منتجات أخرى. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. أما تطبيق Openwork آخر من Accomplish، وقد تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer
+- **يُثبَّت OpenWork بتنزيل عادي لكل نظام تشغيل من صفحة التنزيل لدى الجهة المطوّرة، وبحسب الجهة المطوّرة لا يتطلب العمل على الملفات المحلية حسابًا.**
+- يسرد إصدار GitHub v0.18.83، المنشور في 23 ديسمبر 2026، ملفات .dmg و.zip لنظام macOS (Apple Silicon وIntel)، ومثبّتات .exe لنظام Windows (x64 وARM64)، وملفات AppImage وtar.gz لنظام Linux (x64 وARM64). وتذكر ملاحظة الإصدار لدى الجهة المطوّرة أن مثبّتات Windows موقّعة عبر Microsoft Artifact Signing. وي
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [الشيفرة المصدرية](https://github.com/different-ai/openwork#readme)
+- البناء من المصدر: Node 24 وpnpm 11 (README)
+- لا تذكر الصفحات المقروءة حدًا أدنى لإصدار نظام التشغيل ولا الذاكرة ولا مساحة القرص. يقدّم ملف README موجّهًا يمكن لصقه في وكيل ذكاء اصطناعي ليثبّت OpenWork نيابةً عنك؛ ولم تشغّل PromptQuorum هذا الموجّه ولا أمر Homebrew ولا خطوات البناء من المصدر.
+- محادثة ومكتبة وأتمتة على ملفاتك الخاصة في تطبيق مكتبي؛ وبحسب صفحة سطح المكتب لا يتطلب العمل على الملفات المحلية حسابًا، بينما تتطلب الأتمتة تسجيل الدخول.
+- متصفح مدمج وأتمتة للمتصفح، يدرجهما جدول المقارنة لدى الجهة المطوّرة على أنهما مشمولان.
+- المهام المجدولة، ويدرجها جدول المقارنة لدى الجهة المطوّرة الآن على أنها مشمولة.
+- جاهز بحسب خارطة طريق الجهة المطوّرة: التحكم في الحاسوب على Mac وWindows، والعناصر الحيّة (لوحات معلومات تتحدث تلقائيًا)، وMCP Apps.
+- قيد البناء أو قريبًا بحسب خارطة الطريق والصفحة الرئيسية: مواصلة العمل على أي جهاز، واقتراح الرسالة التالية، وتعليم مهمة في المتصفح بعرضها مرة واحدة، ومساحات عمل معزولة، وتطبيق iPhone أصلي.
+- Workbot محادثة في المتصفح يمكنها أيضًا الرد في Slack عبر @openwork عند تفعيله؛ والوكلاء الشخصيون المخصصون في ألفا خاصة، وOpenWork Web إضافة مدفوعة منفصلة، بحسب [صفحة Workbot](https://openworklabs.com/workbot) لدى الجهة المطوّرة.
+- **في وضع سطح المكتب، تقول الجهة المطوّرة إن الملفات تبقى في مساحة عملك، بينما يتلقى مزوّد النماذج الذي تختاره الموجّه وأي محتوى ملفات مُدرج كسياق.**
+- توجد مسارات بيانات أخرى. تسمّي سياسة الخصوصية هذه الجهات الفرعية المعالِجة: PostHog (التحليلات) وStripe Software, Inc. (المدفوعات) وGoogle وGitHub (المصادقة) وDaytona (بنية صندوق الرمل للخدمة السحابية). ويستخدم الموقع أيضًا LinkedIn Insight Tag، وهو ملف تعريف ارتباط إعلاني.
+- بحسب السياسة، تمر اتصالات Google Workspace عبر OpenWork Cloud Connect، وتقرأ عمليات رفع ملفات مساحة العمل الملفات المصرّح بها محليًا وتنقلها عبر الواجهة الخلفية السحابية. وتجمع الخدمة السحابية قياسات تشغيلية محدودة لا تحتوي على معلومات شخصية ولا على محتوى المستخدم.
+- العاملون السحابيون المستضافون اختياريون. وOpenWork MCP خادم بعيد تشغّله الجهة المطوّرة ويتطلب تسجيل الدخول.
+- يسرد [Trust Center](https://trust.openworklabs.com) لدى الجهة المطوّرة 26 جهة فرعية معالِجة، منها Amazon Web Services وAnthropic وBitwarden وCloudflare وDaytona، مقابل خمس مسمّاة في سياسة الخصوصية. ولم تتمكن PromptQuorum من معرفة أيٍّ منها ينطبق على التطبيق المكتبي.
+- تطلب الشروط من المستخدمين عدم تقديم معلومات صحية محمية بموجب HIPAA أو أرقام حسابات مالية أو أرقام هويات حكومية أو بيانات بيومترية. وتخضع لقانون ولاية ديلاوير، مع تحكيم فردي ملزم في ديلاوير.
+- **التطبيق المكتبي مجاني؛ وتضيف الخطط المدفوعة ميزات الفريق عبر OpenWork Cloud أو مستوى تحكم مستضاف ذاتيًا.** الأسعار بالدولار الأمريكي ولا تشمل الضرائب، وهي من صفحة الأسعار التي قُرئت في 23 ديسمبر 2026.
+- بحسب README، كل ما هو خارج مجلد ee/ بترخيص MIT، ومنه التطبيق المكتبي. ويستخدم مجلد ee/ (OpenWork Den) ترخيص OpenWork EE، وهو ترخيص متاح المصدر: يتطلب الاستخدام الإنتاجي اشتراكًا، باستثناء ما يصل إلى 5 مستخدمين دون ميزات Enterprise، وتقييم مدته 30 يومًا، والتطوير والاختبار.
+- يحظر الترخيص نسخ برنامج ee/ أو نشره أو توزيعه أو منح ترخيص من الباطن له أو بيعه، ويتحول كل إصدار إلى MIT في الذكرى السنوية الثانية لإتاحته علنًا. وتبقى الإصدارات الأقدم تحت Functional Source License (FSL-1.1-MIT). لذلك لا يكون مستوى التحكم مجانيًا للاستضافة الذاتية إلا ضمن هذه الشروط.
+- القيود وما لم تتمكن PromptQuorum من التحقق منه
+- غير مناسب: من يحتاج إلى ميزات لا تزال الجهة المطوّرة تدرجها قيد البناء أو قريبًا، مثل مواصلة العمل على أي جهاز أو مساحات العمل المعزولة أو تطبيق iPhone أصلي.
+- لم يُتحقق منه: تدقيق SOC 2 Type II الذي تقول الصفحة الرئيسية للجهة المطوّرة إنه اكتمل، وحالة SOC 2 وISO 27001 التي يدرجها [Trust Center](https://trust.openworklabs.com) لديها على أنها متوافقة. تقارير التدقيق واختبار الاختراق هناك محمية باتفاقية عدم إفصاح، ولم تقرأ PromptQuorum أيًّا منها.
+- مؤكد جزئيًا: دعم Y Combinator مذكور في الصفحة الرئيسية للجهة المطوّرة، ويدرج [دليل Y Combinator](https://www.ycombinator.com/companies/openwork) تطبيق OpenWork ضمن دفعة Spring 2026. لم تقرأ PromptQuorum أي شروط استثمار.
+- لم يُتحقق منه: هل عنوان سان فرانسيسكو هو المقر الرئيسي. تذكر سياسة الخصوصية والشروط وشروط الاشتراك هذا العنوان، ويذكر إدراج Y Combinator سان فرانسيسكو أيضًا؛ ولا تقول أي من هذه الصفحات كيف يُستخدم المكتب.
+- لم يُعثر عليه: لم تقرأ PromptQuorum أي صفحات لهذا التطبيق في متاجر التطبيقات ولا تقييمات متجر، وتدرج الصفحة الرئيسية تطبيق iPhone أصليًا على أنه لا يزال قيد البناء.
+- نقطة بيانات من جهة ثالثة: تفيد [تجربة عملية من GIGAZINE بتاريخ 4 أبريل 2026](https://gigazine.net/gsc_news/en/20260404-openwork) لإصدار أقدم على Windows بأن الجدولة واستخدام المتصفح وإنشاء الملفات عملت وأن الكتابة في Notepad فشلت، وتقتبس تعليقًا منسوبًا إلى الجهة المطوّرة بأن المنتج في مرحلة مبكرة و
+- تطبيق مكتبي MIT؛ Mac وWindows وLinux؛ على OpenCode
+- MIT؛ وكيل طرفية، 75+ مزوّدًا؛ أساس OpenWork
+- MIT؛ مستوى تحكم مستضاف ذاتيًا لفرق الوكلاء
+- لا. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. وتطبيق Openwork آخر من Accomplish (المستودع [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork))، تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-op
+- لم تختبر PromptQuorum التطبيق ولا تستطيع اعتماده. بحسب الصفحات المقروءة: الشيفرة علنية على GitHub مع إصدارات متكررة، والجهة المطوّرة شركة معروفة الاسم لها عنوان في سان فرانسيسكو وإدراج في دليل Y Combinator، وتقول سياسة الخصوصية إن التطبيق المكتبي لا ينقل شيئًا في الاستخدام العادي عدا تقرير خطأ تبدأه
+- هل OpenWork من تطوير OpenAI؟
+- لا تظهر أي صلة بـ OpenAI في الصفحات التي قرأتها PromptQuorum. الجهة المطوّرة هي Different AI, Inc. التي تعمل باسم OpenWork، وOpenAI أحد مزوّدي النماذج الذين يمكنك ربطهم، ومنه عبر تسجيل الدخول بحساب ChatGPT. وقد قرأت PromptQuorum صفحات الجهة المطوّرة: الرئيسية وسطح المكتب والتنزيل والأسعار والخصوصية 
+- ما الفرق بين OpenWork وOpenCode؟
+- OpenCode وكيل برمجة موجّه إلى الطرفية؛ وبحسب README فإن OpenWork تطبيق مكتبي مبني عليه، يضيف واجهة محادثة ومكتبة وأتمتة ومشاركة داخل الفريق. وتصف [مراجعة OpenCode](/ar/power-local-llm/opencode-review) أداة الطرفية.
+- على الورق يقدّم تطبيقًا مكتبيًا مجانيًا بترخيص MIT، وأكثر من 50 مزوّد نماذج، ودعم Ollama، ومهارات وخوادم MCP مشتركة، ومسار استضافة ذاتية للفرق. والتطوير نشط، مع 18 إصدارًا بين 3 نوفمبر و23 ديسمبر 2026، آخرها v0.18.83.
+- المقايضات حقيقية. لا تزال عدة ميزات قيد البناء، ومستوى تحكم الفرق تحت ترخيص آخر متاح المصدر، وأفادت تجربة من جهة ثالثة لإصدار أقدم بمهمة فاشلة، ومتطلبات النظام وأداء النماذج المحلية لم يُتحقق منها. لم تختبر PromptQuorum التطبيق. جرّبه أولًا على نسخ من ملفات غير حساسة.
+- قُرئت جميع الصفحات أدناه في 23 ديسمبر 2026 ما لم يُذكر تاريخ آخر.
+- [موقع OpenWork](https://openworklabs.com) — وصف الجهة المطوّرة للميزات وجدول المقارنة والخطط.
+- [صفحة سطح المكتب](https://openworklabs.com/desktop) — العمل على الملفات المحلية دون حساب، وتسجيل الدخول للأتمتة، وخيارات التثبيت.
+- [صفحة التنزيل](https://openworklabs.com/download) — التنزيلات لكل نظام تشغيل.
+- [صفحة الأسعار](https://openworklabs.com/pricing) — الخطط والأسعار والإضافات وملاحظة الترخيص.
+- [خارطة الطريق](https://openworklabs.com/roadmap) — حالة الميزات: جاهز، قيد البناء، قريبًا.
+- [صفحة Workbot](https://openworklabs.com/workbot) — محادثة المتصفح وSlack والوكلاء في ألفا خاصة.
+- [سياسة الخصوصية](https://openworklabs.com/privacy) — عنوان الشركة ومعالجة بيانات التطبيق المكتبي والجهات الفرعية المعالِجة والقانون الحاكم.
+- [شروط الاستخدام](https://openworklabs.com/terms) — بيان القياس عن بُعد والبيانات المحظورة والقانون الحاكم.
+- [شروط الاشتراك](https://openworklabs.com/terms/subscription) — عنوان مراسلة الشركة وميزات Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — قائمة الامتثال وعدد الجهات الفرعية المعالِجة؛ التقارير غير مقروءة.
+- [مستودع OpenWork على GitHub](https://github.com/different-ai/openwork) وملف [README](https://github.com/different-ai/openwork#readme) وملف [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — وصف المشروع والنماذج وتقسيم التراخيص وإعداد MCP.
+- [الإصدار v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) و[قائمة الإصدارات](https://github.com/different-ai/openwork/releases) — الإصدار والتاريخ والملفات ووتيرة الإصدارات.
+- [دليل شركات Y Combinator](https://www.ycombinator.com/companies/openwork) — الدفعة والموقع.
+- [صفحة cask في Homebrew](https://formulae.brew.sh/cask/openwork) — بيانات الحزمة للتثبيت عبر Homebrew.
+- [مراجعة andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — تعليقات جهة ثالثة على الترخيص وطبقة القدرات المستضافة، أغسطس 2026.
+- [طلب السحب 5385](https://github.com/different-ai/openwork/pull/5385) — ملاحظة أن حزمة npm المسماة openwork مشروع آخر.
+- [تجربة GIGAZINE العملية](https://gigazine.net/gsc_news/en/20260404-openwork) — اختبار جهة ثالثة على Windows لإصدار أقدم، 4 أبريل 2026.
+- [منشور PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — منشور من المجتمع الكوري يميّز هذا التطبيق عن Openwork آخر، 22 يناير 2026.
+- [مقارنة Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — تذكر أن OpenWorker منتج منفصل.
+- [تجربة UC Strategies العملية](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — اختبار في 2026 لتطبيق آخر يحمل الاسم Openwork أيضًا.
+- [مستودع OpenWorker](https://github.com/andrewyng/openworker) و[مستودع accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — المشروعان الآخران بالاسم المشابه.
+- [مراجعة Paperclip](/ar/power-local-llm/paperclip-review) — مستوى تحكم مفتوح المصدر ينظّم فرق وكلاء الذكاء الاصطناعي التي تجلبها بنفسك.
+- OpenWork는 AI 에이전트가 내 파일에서 작업하는 macOS, Windows, Linux용 무료 데스크톱 앱입니다. OpenCode를 기반으로 하며, 직접 마련한 키로 클라우드 모델에 연결하거나 Ollama를 통해 로컬 모델에 연결할 수 있습니다. 이 리뷰는 제작사 페이지, GitHub 저장소와 릴리스, 공개된 기사를 바탕으로 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- 가격: 데스크톱 앱은 무료이며, OpenWork Cloud Team은 사용자당 월 $10, Enterprise는 사용자당 월 $25입니다.
+- 제작사: Different AI, Inc.(OpenWork라는 이름으로 영업), 샌프란시스코. Y Combinator 디렉터리 페이지에는 2026년 봄 배치로 올라 있습니다.
+- 최신 릴리스: v0.18.83, 2026년 12월 23일 공개.
+- 제작사의 데스크톱 페이지에 따르면 로컬 파일 작업에는 OpenWork 계정이 필요 없으며, 자동화와 팀 공유 기능에는 로그인이 필요합니다.
+- 제작사 로드맵은 내장 브라우저, 컴퓨터 제어, 라이브 아티팩트를 준비 완료로, 어느 기기에서든 작업 이어가기와 네이티브 iPhone 앱을 개발 중으로 분류합니다.
+- 릴리스는 며칠에 한 번씩 나옵니다. 2026년 11월 3일의 v0.18.64부터 2026년 12월 23일의 v0.18.83까지 18개입니다.
+- 이 앱은 Different AI, Inc.(OpenWork라는 이름으로 영업)가 만듭니다. 개인정보 처리방침에는 캘리포니아주 샌프란시스코 주소가 있고, 제작사 홈페이지는 Y Combinator의 후원을 내세웁니다. [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치, 샌프란시스코로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다. 0.18.83 버전은 2026년 12월 23일에 공개되었고 같은 날
+- 이 이름은 다른 제품과도 겹칩니다. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. Accomplish의 다른 Openwork 앱은 [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 다뤄진 별개의 제품이고, [Composio의 비교](https://composio.dev/
+- **OpenWork는 제작사 다운로드 페이지에서 운영체제별로 일반 다운로드해 설치하며, 제작사에 따르면 로컬 파일 작업에는 계정이 필요 없습니다.**
+- 2026년 12월 23일에 공개된 GitHub 릴리스 v0.18.83에는 macOS(Apple Silicon 및 Intel)용 .dmg와 .zip, Windows(x64 및 ARM64)용 .exe 설치 파일, Linux(x64 및 ARM64)용 AppImage와 tar.gz가 있습니다. 제작사의 릴리스 노트에 따르면 Windows 설치 파일은 Microsoft Artifact Signing으로 서명됩니다. 이 릴리스는 공개용 빌드, 로그인이 필요한 클라우드용 빌드, 엔터프라이즈용 빌드를 나누며 각각 별도의 업데이트 매니페스트를 갖습
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [소스 코드](https://github.com/different-ai/openwork#readme)
+- 소스에서 빌드: Node 24, pnpm 11(README)
+- 읽은 페이지에는 최소 운영체제 버전, RAM, 디스크 용량이 나와 있지 않습니다. README에는 AI 에이전트에 붙여 넣어 OpenWork를 대신 설치하게 하는 프롬프트가 있으며, PromptQuorum은 그 프롬프트, Homebrew 명령, 소스 빌드 절차를 실행하지 않았습니다.
+- 내 파일을 대상으로 한 채팅, 라이브러리, 자동화를 데스크톱 앱에서 제공합니다. 데스크톱 페이지에 따르면 로컬 파일 작업에는 계정이 필요 없지만 자동화에는 로그인이 필요합니다.
+- 내장 브라우저와 브라우저 자동화. 제작사의 비교표는 이를 포함으로 표시합니다.
+- 예약 작업. 제작사의 비교표는 현재 이를 포함으로 표시합니다.
+- 제작사 로드맵에서 준비 완료로 표시된 것: Mac과 Windows의 컴퓨터 제어, 라이브 아티팩트(자동으로 갱신되는 대시보드), MCP Apps.
+- 로드맵과 홈페이지에서 개발 중이거나 곧 공개로 표시된 것: 어느 기기에서든 작업 이어가기, 다음 메시지 제안, 브라우저 작업을 한 번 보여 주어 가르치기, 샌드박스 작업 공간, 네이티브 iPhone 앱.
+- Workbot은 브라우저에서 쓰는 채팅으로, 활성화하면 Slack에서 @openwork로도 답할 수 있습니다. 개인용 맞춤 에이전트는 비공개 알파이고 OpenWork Web은 별도 유료 부가 기능입니다(제작사의 [Workbot 페이지](https://openworklabs.com/workbot) 기준).
+- **데스크톱 모드에서는 제작사에 따르면 파일이 내 작업 공간에 머물고, 선택한 모델 제공업체가 프롬프트와 컨텍스트로 포함된 파일 내용을 받습니다.**
+- 다른 데이터 경로도 있습니다. 개인정보 처리방침은 다음 하위 처리자를 명시합니다. PostHog(분석), Stripe Software, Inc.(결제), Google과 GitHub(인증), Daytona(클라우드 서비스용 샌드박스 인프라). 웹사이트는 광고용 쿠키인 LinkedIn Insight Tag도 사용합니다.
+- 방침에 따르면 Google Workspace 연결은 OpenWork Cloud Connect를 거치며, 작업 공간 파일 업로드는 허가된 파일을 로컬에서 읽어 클라우드 백엔드를 통해 전송합니다. 클라우드 서비스는 제한된 운영 텔레메트리를 수집하며 여기에는 개인 정보나 사용자 콘텐츠가 없다고 합니다.
+- 호스팅되는 클라우드 워커는 선택 사항입니다. OpenWork MCP는 제작사가 운영하는 원격 서버이며 로그인이 필요합니다.
+- 제작사의 [Trust Center](https://trust.openworklabs.com)는 Amazon Web Services, Anthropic, Bitwarden, Cloudflare, Daytona 등 26개의 재위탁 업체를 나열하며, 개인정보 처리방침에 명시된 5곳보다 많습니다. 이 중 어느 곳이 데스크톱 앱에 해당하는지는 PromptQuorum이 알 수 없었습니다.
+- 이용약관은 사용자에게 HIPAA 보호 대상 건강 정보, 금융 계좌 번호, 정부 발급 신분증 번호, 생체 정보를 제공하지 말라고 요구합니다. 준거법은 델라웨어주 법이며, 델라웨어에서의 구속력 있는 개별 중재가 정해져 있습니다.
+- **데스크톱 앱은 무료이고, 유료 요금제는 OpenWork Cloud 또는 직접 호스팅하는 제어 플레인으로 팀 기능을 더합니다.** 가격은 미국 달러이며 세금 별도이고, 2026년 12월 23일에 읽은 요금 페이지 기준입니다.
+- README에 따르면 ee/ 폴더 밖의 모든 것은 데스크톱 앱을 포함해 MIT 라이선스입니다. ee/ 폴더(OpenWork Den)는 소스 공개형인 OpenWork EE 라이선스를 쓰며, 프로덕션 사용에는 구독이 필요합니다. 예외는 Enterprise 기능을 쓰지 않는 5명까지의 사용자, 30일 평가, 개발과 테스트입니다.
+- 이 라이선스는 ee/ 소프트웨어의 복사, 게시, 배포, 재라이선스, 판매를 금지하며, 각 버전은 공개 2주년에 MIT로 전환됩니다. 이전 버전은 Functional Source License(FSL-1.1-MIT)를 그대로 따릅니다. 따라서 제어 플레인을 무료로 직접 호스팅할 수 있는 것은 이 조건 안에서만입니다.
+- 맞지 않는 경우: 제작사가 아직 개발 중이거나 곧 공개로 표시한 기능, 예를 들어 어느 기기에서든 작업 이어가기, 샌드박스 작업 공간, 네이티브 iPhone 앱이 필요한 경우.
+- 확인하지 못함: 제작사 홈페이지가 완료되었다고 밝히는 SOC 2 Type II 감사, 그리고 [Trust Center](https://trust.openworklabs.com)가 준수로 표시하는 SOC 2와 ISO 27001 상태. 그곳의 감사 보고서와 침투 테스트 보고서는 비밀유지계약 뒤에 있으며, PromptQuorum은 어느 것도 읽지 않았습니다.
+- 부분적으로 확인됨: Y Combinator의 후원은 제작사 홈페이지에 적혀 있고, [Y Combinator 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다.
+- 확인하지 못함: 샌프란시스코 주소가 본사인지 여부. 개인정보 처리방침, 이용약관, 구독 약관이 이 주소를 제시하고 Y Combinator 항목도 샌프란시스코로 적고 있지만, 어느 페이지도 그 사무실의 용도는 설명하지 않습니다.
+- 찾지 못함: PromptQuorum은 이 앱의 앱 스토어 등록 정보나 스토어 평점을 읽지 않았으며, 홈페이지는 네이티브 iPhone 앱을 아직 개발 중으로 표시합니다.
+- 제3자 사례: [GIGAZINE의 2026년 4월 4일 실사용 기사](https://gigazine.net/gsc_news/en/20260404-openwork)는 Windows에서 이전 버전을 시험해 예약 실행, 브라우저 사용, 파일 생성은 동작했고 메모장 입력은 실패했다고 전하며, 제작사의 것으로 알려진 댓글을 인용해 제품이 아직 초기 단계라 거친 부분이 많다고 적습니다. PromptQuorum은 이 테스트를 재현하지 않았습니다.
+- MIT; 에이전트 팀용 자체 호스팅 제어 플레인
+- 아니요. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. Accomplish의 다른 Openwork 앱(저장소 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork), [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwo
+- PromptQuorum은 이 앱을 테스트하지 않았으며 보증할 수 없습니다. 읽은 페이지로 알 수 있는 것은 다음과 같습니다. 코드는 GitHub에 공개되어 있고 릴리스가 잦으며, 제작사는 이름이 알려진 회사로 샌프란시스코 주소와 Y Combinator 디렉터리 항목이 있고, 개인정보 처리방침에 따르면 데스크톱 앱은 평소 사용에서 직접 시작하는 버그 보고 외에는 아무것도 전송하지 않습니다. 제작사 홈페이지는 SOC 2 Type II 감사 완료를 내세우지만 PromptQuorum은 감사 보고서를 읽지 않았습니다. 파일을 편집하는 에이전
+- OpenWork는 OpenAI가 만든 것인가요?
+- PromptQuorum이 읽은 페이지에는 OpenAI와의 관계가 나오지 않습니다. 제작사는 Different AI, Inc.(OpenWork라는 이름으로 영업)이며, OpenAI는 ChatGPT 로그인을 포함해 연결할 수 있는 모델 제공업체 중 하나입니다. PromptQuorum이 읽은 것은 제작사의 홈페이지, 데스크톱, 다운로드, 요금, 개인정보, 이용약관, 구독 약관, 로드맵, Workbot 페이지와 README, Y Combinator 항목입니다.
+- OpenWork와 OpenCode는 무엇이 다른가요?
+- OpenCode는 터미널 중심의 코딩 에이전트이고, README에 따르면 OpenWork는 그 위에 만든 데스크톱 앱으로 채팅과 라이브러리 화면, 자동화, 팀 공유를 더했습니다. 터미널 도구는 [OpenCode 리뷰](/ko/power-local-llm/opencode-review)를 참고하세요.
+- 문서상으로는 무료 MIT 데스크톱 앱, 50개 이상의 모델 제공업체, Ollama 지원, 공유 스킬과 MCP 서버, 팀용 자체 호스팅 경로를 갖췄습니다. 개발은 활발해서 2026년 11월 3일부터 12월 23일까지 18개 릴리스가 나왔고 최신은 v0.18.83입니다.
+- 절충점은 분명합니다. 일부 기능은 아직 개발 중이고, 팀 제어 플레인은 다른 소스 공개형 라이선스 아래에 있으며, 제3자가 이전 버전을 시험했을 때 실패한 작업이 보고되었고, 시스템 요구 사항과 로컬 모델 성능은 확인되지 않았습니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 민감하지 않은 파일의 복사본으로 먼저 써 보세요.
+- 아래 페이지는 다른 날짜가 표시된 경우를 제외하고 모두 2026년 12월 23일에 읽었습니다.
+- [OpenWork 웹사이트](https://openworklabs.com) — 기능, 비교표, 요금제에 대한 제작사의 설명.
+- [데스크톱 페이지](https://openworklabs.com/desktop) — 계정 없는 로컬 파일 작업, 자동화 로그인, 설치 방법.
+- [다운로드 페이지](https://openworklabs.com/download) — 운영체제별 다운로드.
+- [요금 페이지](https://openworklabs.com/pricing) — 요금제, 가격, 부가 기능, 라이선스 안내.
+- [로드맵](https://openworklabs.com/roadmap) — 기능 상태: 준비 완료, 개발 중, 곧 공개.
+- [Workbot 페이지](https://openworklabs.com/workbot) — 브라우저 채팅, Slack, 비공개 알파 에이전트.
+- [개인정보 처리방침](https://openworklabs.com/privacy) — 회사 주소, 데스크톱 앱의 데이터 처리, 하위 처리자, 준거법.
+- [이용약관](https://openworklabs.com/terms) — 텔레메트리 관련 설명, 제공 금지 데이터, 준거법.
+- [구독 약관](https://openworklabs.com/terms/subscription) — 회사 연락처 주소와 Enterprise 기능.
+- [Trust Center](https://trust.openworklabs.com) — 컴플라이언스 표시와 재위탁 업체 수. 보고서는 읽지 않음.
+- [OpenWork GitHub 저장소](https://github.com/different-ai/openwork), [README](https://github.com/different-ai/openwork#readme), [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — 프로젝트 설명, 모델, 라이선스 구분, MCP 설정.
+- [릴리스 v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83)과 [릴리스 목록](https://github.com/different-ai/openwork/releases) — 버전, 날짜, 파일, 릴리스 주기.
+- [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork) — 배치와 소재지 항목.
+- [Homebrew cask 페이지](https://formulae.brew.sh/cask/openwork) — Homebrew 설치용 패키지 정보.
+- [andrew.ooo 리뷰](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — 라이선스와 호스팅 기능 계층에 대한 제3자 의견, 2026년 8월.
+- [풀 리퀘스트 5385](https://github.com/different-ai/openwork/pull/5385) — npm 패키지 openwork가 다른 프로젝트라는 안내.
+- [GIGAZINE 실사용 기사](https://gigazine.net/gsc_news/en/20260404-openwork) — 이전 버전에 대한 제3자의 Windows 테스트, 2026년 4월 4일.
+- [PyTorchKR 글](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 이 앱을 다른 Openwork와 구분하는 한국 커뮤니티 글, 2026년 1월 22일.
+- [Composio 비교](https://composio.dev/content/best-claude-cowrk-alternatives) — OpenWorker가 별도 제품이라고 설명.
+- [UC Strategies 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 같은 Openwork라는 이름의 다른 앱을 2026년 1월에 시험한 기사.
+- [OpenWorker 저장소](https://github.com/andrewyng/openworker)와 [accomplish-ai/openwork 저장소](https://github.com/accomplish-ai/openwork) — 이름이 비슷한 다른 프로젝트.
+- [Paperclip 리뷰](/ko/power-local-llm/paperclip-review) — 직접 가져온 AI 에이전트 팀을 정리하는 오픈소스 제어 플레인.
+
+## 2026-12-23 (vs origin/main)
+- OpenWork is a free desktop app for macOS, Windows and Linux in which AI agents work on your own files. It is built on OpenCode and connects to cloud models with your own keys or to local models through Ollama. This review is based on the maker\'s pages, the GitHub repository and its releases, and pu
+- OpenWork is a free MIT desktop AI agent app built on OpenCode, using your own model keys or Ollama. License, pricing, privacy, safety and limits explained.
+- **OpenWork is a free, open-source desktop app for macOS, Windows and Linux in which AI agents work on your own files, using your own model keys or local models through Ollama.** The desktop app is MIT-licensed; the team control plane is source-available and paid beyond five users.
+- Price: desktop app free; OpenWork Cloud Team $10 per user per month, Enterprise $25 per user per month.
+- Maker: Different AI, Inc., doing business as OpenWork, San Francisco; its Y Combinator directory page lists the Spring 2026 batch.
+- Latest release: v0.18.83, published on 23 December 2026.
+- Limits and What PromptQuorum Could Not Verify
+- Local file work needs no OpenWork account, according to the maker\'s desktop page; automations and shared team features need a sign-in.
+- The maker\'s roadmap lists a built-in browser, computer use and live artifacts as ready, and picking up work on any device and a native iPhone app as still being built.
+- Releases come every few days: 18 releases from v0.18.64 on 3 November 2026 to v0.18.83 on 23 December 2026.
+- The app is made by Different AI, Inc., doing business as OpenWork. Its privacy policy gives an address in San Francisco, California, and the maker\'s homepage states Y Combinator backing; the [Y Combinator company directory](https://www.ycombinator.com/companies/openwork) lists OpenWork in the Sprin
+- The name is shared with other products. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app from Accomplish, covered by a [UC Strategies hands-on from January 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-ag
+- **OpenWork installs with a normal per-OS download from the maker\'s download page, and, per the maker, local file work needs no account.**
+- The GitHub release for v0.18.83, published on 23 December 2026, lists .dmg and .zip files for macOS (Apple Silicon and Intel), .exe installers for Windows (x64 and ARM64), and AppImage and tar.gz files for Linux (x64 and ARM64). The maker\'s release note says the Windows installers are signed with M
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Source](https://github.com/different-ai/openwork#readme)
+- Build from source: Node 24, pnpm 11 (README)
+- The pages read give no minimum operating system version, RAM or disk figure. The README offers a prompt to paste into an AI agent so that it installs OpenWork for you; PromptQuorum did not run that prompt, the Homebrew command or the build-from-source steps.
+- Chat, Library and Automations on your own files, in a desktop app; per the desktop page, local file work needs no account, while Automations need a sign-in.
+- A built-in browser and browser automation, which the maker\'s comparison table lists as included.
+- Scheduled tasks, which the maker\'s comparison table now lists as included.
+- Ready per the maker\'s roadmap: computer use on Mac and Windows, live artifacts (auto-refreshing dashboards) and MCP Apps.
+- Still being built or coming soon per the roadmap and homepage: picking up work on any device, a suggested next message, teaching a browser task by showing it once, sandboxed workspaces and a native iPhone app.
+- Workbot, a browser chat that can also answer in Slack with @openwork when enabled; custom personal agents are in private alpha and OpenWork Web is a separate paid add-on, per the maker\'s [Workbot page](https://openworklabs.com/workbot).
+- **In desktop mode, the maker says files stay in your workspace, while the model provider you choose receives the prompt and any file contents included as context.**
+- Other data paths exist. The privacy policy names these sub-processors: PostHog (analytics), Stripe Software, Inc. (payments), Google and GitHub (authentication) and Daytona (sandbox infrastructure for the cloud service). The website also uses the LinkedIn Insight Tag, an advertising cookie.
+- Per the policy, Google Workspace connections go through OpenWork Cloud Connect, and workspace-file uploads read authorized files locally and transfer them through the cloud backend. The cloud service collects limited operational telemetry that contains no personal information or user content.
+- Hosted cloud workers are optional. The OpenWork MCP is a remote server operated by the maker and needs sign-in.
+- The maker\'s [Trust Center](https://trust.openworklabs.com) lists 26 subprocessors, including Amazon Web Services, Anthropic, Bitwarden, Cloudflare and Daytona, against five named in the privacy policy. PromptQuorum could not tell which of them apply to the desktop app.
+- The terms ask users not to provide HIPAA-protected health information, financial account numbers, government ID numbers or biometric data. They are governed by Delaware law, with binding individual arbitration in Delaware.
+- **The desktop app is free; paid plans add team features through OpenWork Cloud or a self-hosted control plane.** Prices are in US dollars, exclude taxes and come from the pricing page, read on 23 December 2026.
+- Per the README, everything outside the ee/ folder is MIT-licensed, including the desktop app. The ee/ folder (OpenWork Den) uses the OpenWork EE License, a source-available license: production use needs a subscription, except for up to 5 users without Enterprise Features, a 30-day evaluation, and de
+- The license forbids copying, publishing, distributing, sublicensing or selling the ee/ software, and each version converts to MIT on the second anniversary of its public availability. Earlier versions remain under the Functional Source License (FSL-1.1-MIT). The control plane is therefore free to se
+- Limits and What PromptQuorum Could Not Verify
+- Not a fit: anyone who needs features the maker still lists as being built or coming soon, such as picking up work on any device, sandboxed workspaces or a native iPhone app.
+- Unverified: the SOC 2 Type II audit that the maker\'s homepage says is complete, and the SOC 2 and ISO 27001 status its [Trust Center](https://trust.openworklabs.com) lists as compliant. The audit and penetration-test reports there are gated behind a non-disclosure agreement, and PromptQuorum read n
+- Partly confirmed: Y Combinator backing is stated on the maker\'s homepage, and the [Y Combinator directory](https://www.ycombinator.com/companies/openwork) lists OpenWork in the Spring 2026 batch. PromptQuorum did not read any investment terms.
+- Unverified: whether the San Francisco address is the main office. The privacy policy, terms and subscription terms give that address and the Y Combinator listing also says San Francisco; none of these pages says how the office is used.
+- Not found: PromptQuorum read no app store listings or store ratings for this app, and the homepage lists a native iPhone app as still being built.
+- Third-party datapoint: a [GIGAZINE hands-on from 4 April 2026](https://gigazine.net/gsc_news/en/20260404-openwork) of an earlier version on Windows reports that scheduling, browser use and file creation worked and that typing into Notepad failed, and quotes a comment attributed to the maker that the
+- MIT; terminal-first agent, 75+ providers; base of OpenWork
+- MIT; self-hosted control plane for teams of agents
+- No. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app from Accomplish (repository [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), covered by a [UC Strategies hands-on from January 2026](https://ucstrat
+- Is OpenWork safe and legitimate?
+- PromptQuorum has not tested the app and cannot certify it. From the pages PromptQuorum read: the code is public on GitHub with frequent releases, the maker is a named company with a San Francisco address and a Y Combinator directory listing, and the privacy policy says the desktop app transmits noth
+- Is OpenWork made by OpenAI?
+- No link to OpenAI appears in the pages PromptQuorum read. The maker is Different AI, Inc., doing business as OpenWork, and OpenAI is one of the model providers you can connect, including through a ChatGPT sign-in. PromptQuorum read the maker\'s homepage, desktop, download, pricing, privacy, terms, s
+- How is OpenWork different from OpenCode?
+- OpenCode is a terminal-first coding agent; per the README, OpenWork is a desktop app built on it, with a chat and library interface, automations and team sharing on top. See the [OpenCode review](/power-local-llm/opencode-review) for the terminal tool.
+- Where is the OpenWork GitHub repository and which license applies?
+- The code is in the [different-ai/openwork](https://github.com/different-ai/openwork) repository on GitHub, with releases tagged per version. Per the README, everything outside the ee/ folder is MIT-licensed, while the ee/ folder uses the OpenWork EE License; GitHub\'s license detector lists the repo
+- What is OpenWork Cloud and what does it cost?
+- OpenWork Cloud is the maker\'s hosted service for team features such as SSO/SAML, a marketplace and cloud automations. Per the pricing page read on 23 December 2026, Cloud Free is $0 for up to 5 users, Team is $10 per user per month and Enterprise is $25 per user per month, plus optional add-ons. Th
+- On paper it offers a free MIT desktop app, 50+ model providers, Ollama support, shared skills and MCP servers, and a self-hosting route for teams. Development is active, with 18 releases from 3 November to 23 December 2026, the latest being v0.18.83.
+- The trade-offs are real. Several features are still being built, the team control plane sits under a different source-available license, a third-party test of an earlier version reported a failed task, and system requirements and local-model performance are unverified. PromptQuorum has not tested th
+- All pages below were read on 23 December 2026 unless another date is given.
+- [OpenWork website](https://openworklabs.com) — maker\'s description of features, the comparison table and plans.
+- [Desktop page](https://openworklabs.com/desktop) — local file work without an account, sign-in for automations, install options.
+- [Download page](https://openworklabs.com/download) — per-OS downloads.
+- [Pricing page](https://openworklabs.com/pricing) — plans, prices, add-ons and the license note.
+- [Roadmap](https://openworklabs.com/roadmap) — feature status: ready, building, coming soon.
+- [Workbot page](https://openworklabs.com/workbot) — browser chat, Slack and private-alpha agents.
+- [Privacy policy](https://openworklabs.com/privacy) — company address, desktop data handling, sub-processors and governing law.
+- [Terms of use](https://openworklabs.com/terms) — telemetry statement, prohibited data and governing law.
+- [Subscription terms](https://openworklabs.com/terms/subscription) — company contact address and Enterprise Features.
+- [Trust Center](https://trust.openworklabs.com) — compliance listing and subprocessor count; reports not read.
+- [OpenWork GitHub repository](https://github.com/different-ai/openwork), its [README](https://github.com/different-ai/openwork#readme) and [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — project description, models, license split and MCP setup.
+- [Release v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) and the [release list](https://github.com/different-ai/openwork/releases) — version, date, assets and release cadence.
+- [Y Combinator company directory](https://www.ycombinator.com/companies/openwork) — batch and location listing.
+- [Homebrew cask page](https://formulae.brew.sh/cask/openwork) — package listing for the Homebrew install.
+- [andrew.ooo review](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — third-party comments on licensing and the hosted capability layer, August 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — note that the npm package named openwork is a different project.
+- [GIGAZINE hands-on](https://gigazine.net/gsc_news/en/20260404-openwork) — third-party Windows test of an earlier version, 4 April 2026.
+- [PyTorchKR post](https://discuss.pytorch.kr/t/openwork-opencode/8784) — Korean community post separating this app from another Openwork, 22 January 2026.
+- [Composio comparison](https://composio.dev/content/best-claude-cowrk-alternatives) — notes that OpenWorker is a separate product.
+- [UC Strategies hands-on](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 test of a different app also named Openwork.
+- [OpenWorker repository](https://github.com/andrewyng/openworker) and [accomplish-ai/openwork repository](https://github.com/accomplish-ai/openwork) — the other projects with similar names.
+- [Paperclip Review](/power-local-llm/paperclip-review) — Open-source control plane that organizes teams of AI agents you bring.
+- OpenWork ist eine kostenlose Desktop-App für macOS, Windows und Linux, in der KI-Agenten mit Ihren eigenen Dateien arbeiten. Sie baut auf OpenCode auf und verbindet sich mit Cloud-Modellen über Ihre eigenen Schlüssel oder mit lokalen Modellen über Ollama. Diese Rezension stützt sich auf die Seiten d
+- Preis: Desktop-App kostenlos; OpenWork Cloud Team $10 pro Nutzer und Monat, Enterprise $25 pro Nutzer und Monat.
+- Hersteller: Different AI, Inc., geschäftlich tätig als OpenWork, San Francisco; laut seiner Y-Combinator-Verzeichnisseite im Batch Spring 2026.
+- Neuestes Release: v0.18.83, veröffentlicht am 23. Dezember 2026.
+- Grenzen und was PromptQuorum nicht überprüfen konnte
+- Für die Arbeit mit lokalen Dateien braucht es laut der Desktop-Seite des Herstellers kein OpenWork-Konto; Automatisierungen und gemeinsame Team-Funktionen erfordern eine Anmeldung.
+- Die Roadmap des Herstellers führt einen eingebauten Browser, Computer-Steuerung und Live-Artefakte als fertig auf, das Weiterarbeiten auf jedem Gerät und eine native iPhone-App als noch in Arbeit.
+- Releases erscheinen alle paar Tage: 18 Releases von v0.18.64 am 3. November 2026 bis v0.18.83 am 23. Dezember 2026.
+- Die App stammt von Different AI, Inc., geschäftlich tätig als OpenWork. Die Datenschutzerklärung nennt eine Adresse in San Francisco, Kalifornien, und die Startseite des Herstellers nennt Y-Combinator-Unterstützung; das [Y-Combinator-Firmenverzeichnis](https://www.ycombinator.com/companies/openwork)
+- Der Name wird auch von anderen Produkten verwendet. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine eigene Openwork-App von Accomplish, behandelt in einem [Praxistest von UC Strategies vom Januar 2026](https://ucstrategies.com/new
+- **OpenWork wird über einen normalen Download pro Betriebssystem von der Download-Seite des Herstellers installiert, und laut Hersteller braucht die Arbeit mit lokalen Dateien kein Konto.**
+- Das GitHub-Release v0.18.83, veröffentlicht am 23. Dezember 2026, listet .dmg- und .zip-Dateien für macOS (Apple Silicon und Intel), .exe-Installer für Windows (x64 und ARM64) sowie AppImage- und tar.gz-Dateien für Linux (x64 und ARM64). Laut Release-Notiz des Herstellers sind die Windows-Installer 
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Quellcode](https://github.com/different-ai/openwork#readme)
+- Aus dem Quellcode bauen: Node 24, pnpm 11 (README)
+- Die gelesenen Seiten nennen keine Mindestversion des Betriebssystems und keine Angaben zu RAM oder Festplatte. Die README bietet einen Prompt an, den Sie in einen KI-Agenten einfügen, damit er OpenWork für Sie installiert; PromptQuorum hat diesen Prompt, den Homebrew-Befehl und die Schritte zum Baue
+- Chat, Bibliothek und Automatisierungen mit Ihren eigenen Dateien in einer Desktop-App; laut Desktop-Seite braucht die Arbeit mit lokalen Dateien kein Konto, Automatisierungen erfordern aber eine Anmeldung.
+- Ein eingebauter Browser und Browser-Automatisierung, die die Vergleichstabelle des Herstellers als enthalten aufführt.
+- Geplante Aufgaben, die die Vergleichstabelle des Herstellers jetzt als enthalten aufführt.
+- Laut Roadmap des Herstellers fertig: Computer-Steuerung unter Mac und Windows, Live-Artefakte (sich selbst aktualisierende Dashboards) und MCP Apps.
+- Laut Roadmap und Startseite noch in Arbeit oder bald verfügbar: Weiterarbeiten auf jedem Gerät, ein Vorschlag für die nächste Nachricht, eine Browser-Aufgabe durch einmaliges Vormachen beibringen, Sandbox-Arbeitsbereiche und eine native iPhone-App.
+- Workbot, ein Browser-Chat, der bei Aktivierung auch in Slack mit @openwork antwortet; eigene persönliche Agenten sind in einer privaten Alpha, und OpenWork Web ist ein separates kostenpflichtiges Add-on, so die [Workbot-Seite](https://openworklabs.com/workbot) des Herstellers.
+- **Im Desktop-Modus bleiben Dateien laut Hersteller in Ihrem Arbeitsbereich, während der gewählte Modellanbieter den Prompt und alle als Kontext mitgegebenen Dateiinhalte erhält.**
+- Es gibt weitere Datenwege. Die Datenschutzerklärung nennt diese Auftragsverarbeiter: PostHog (Analytik), Stripe Software, Inc. (Zahlungen), Google und GitHub (Authentifizierung) sowie Daytona (Sandbox-Infrastruktur für den Cloud-Dienst). Die Website nutzt außerdem das LinkedIn Insight Tag, ein Werbe
+- Laut Erklärung laufen Google-Workspace-Verbindungen über OpenWork Cloud Connect, und beim Hochladen von Workspace-Dateien werden autorisierte Dateien lokal gelesen und über das Cloud-Backend übertragen. Der Cloud-Dienst erhebt begrenzte operative Telemetrie, die keine personenbezogenen Daten und kei
+- Gehostete Cloud-Worker sind optional. Das OpenWork-MCP ist ein vom Hersteller betriebener Remote-Server und erfordert eine Anmeldung.
+- Das [Trust Center](https://trust.openworklabs.com) des Herstellers führt 26 Unterauftragsverarbeiter auf, darunter Amazon Web Services, Anthropic, Bitwarden, Cloudflare und Daytona, gegenüber fünf in der Datenschutzerklärung. PromptQuorum konnte nicht feststellen, welche davon für die Desktop-App ge
+- Die Nutzungsbedingungen bitten Nutzer, keine geschützten Gesundheitsdaten nach HIPAA, Finanzkontonummern, Ausweisnummern oder biometrischen Daten anzugeben. Es gilt das Recht von Delaware, mit verbindlicher individueller Schiedsgerichtsbarkeit in Delaware.
+- **Die Desktop-App ist kostenlos; kostenpflichtige Tarife ergänzen Team-Funktionen über OpenWork Cloud oder eine selbst gehostete Steuerungsebene.** Die Preise sind in US-Dollar angegeben, verstehen sich ohne Steuern und stammen von der Preisseite, gelesen am 23. Dezember 2026.
+- Laut README steht alles außerhalb des Ordners ee/ unter der MIT-Lizenz, auch die Desktop-App. Der Ordner ee/ (OpenWork Den) nutzt die OpenWork EE License, eine Source-available-Lizenz: Der Produktiveinsatz erfordert ein Abonnement, außer für bis zu 5 Nutzer ohne Enterprise-Funktionen, eine 30-tägige
+- Die Lizenz untersagt, die ee/-Software zu kopieren, zu veröffentlichen, zu verbreiten, unterzulizenzieren oder zu verkaufen, und jede Version wird zum zweiten Jahrestag ihrer öffentlichen Verfügbarkeit zu MIT. Frühere Versionen stehen weiterhin unter der Functional Source License (FSL-1.1-MIT). Die 
+- Grenzen und was PromptQuorum nicht überprüfen konnte
+- Nicht geeignet: wer Funktionen braucht, die der Hersteller noch als in Arbeit oder bald verfügbar führt, etwa das Weiterarbeiten auf jedem Gerät, Sandbox-Arbeitsbereiche oder eine native iPhone-App.
+- Nicht überprüft: das SOC-2-Type-II-Audit, das laut Startseite des Herstellers abgeschlossen ist, sowie der Status SOC 2 und ISO 27001, den sein [Trust Center](https://trust.openworklabs.com) als konform ausweist. Die dortigen Audit- und Penetrationstest-Berichte sind hinter einer Vertraulichkeitsver
+- Teilweise bestätigt: Die Unterstützung durch Y Combinator steht auf der Startseite des Herstellers, und das [Y-Combinator-Verzeichnis](https://www.ycombinator.com/companies/openwork) führt OpenWork im Batch Spring 2026. PromptQuorum hat keine Investitionsbedingungen gelesen.
+- Nicht überprüft: ob die Adresse in San Francisco der Hauptsitz ist. Datenschutzerklärung, Nutzungsbedingungen und Abonnementbedingungen nennen diese Adresse, und auch der Y-Combinator-Eintrag nennt San Francisco; keine dieser Seiten sagt, wie das Büro genutzt wird.
+- Nicht gefunden: PromptQuorum hat keine App-Store-Einträge oder Store-Bewertungen zu dieser App gelesen, und die Startseite führt eine native iPhone-App als noch in Arbeit.
+- Drittquelle: Ein [GIGAZINE-Praxistest vom 4. April 2026](https://gigazine.net/gsc_news/en/20260404-openwork) einer früheren Version unter Windows berichtet, dass Zeitplanung, Browser-Nutzung und Dateierstellung funktionierten und die Eingabe in Notepad scheiterte, und zitiert einen dem Hersteller zu
+- MIT; selbst gehostete Steuerungsebene für Agenten-Teams
+- Nein. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine eigene Openwork-App von Accomplish (Repository [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), behandelt in einem [Praxistest von UC Strategies vom Januar
+- Ist OpenWork sicher und seriös?
+- PromptQuorum hat die App nicht getestet und kann sie nicht zertifizieren. Nach den gelesenen Seiten: Der Code ist auf GitHub öffentlich und wird häufig neu veröffentlicht, der Hersteller ist ein benanntes Unternehmen mit Adresse in San Francisco und Eintrag im Y-Combinator-Verzeichnis, und laut Date
+- Stammt OpenWork von OpenAI?
+- In den von PromptQuorum gelesenen Seiten gibt es keinen Hinweis auf eine Verbindung zu OpenAI. Hersteller ist Different AI, Inc., geschäftlich tätig als OpenWork, und OpenAI ist einer der Modellanbieter, die Sie anbinden können, auch über eine ChatGPT-Anmeldung. PromptQuorum hat die Seiten Startseit
+- Worin unterscheidet sich OpenWork von OpenCode?
+- OpenCode ist ein Coding-Agent für das Terminal; laut README ist OpenWork eine darauf aufbauende Desktop-App, die Chat- und Bibliotheksoberfläche, Automatisierungen und Team-Freigabe ergänzt. Das Terminal-Werkzeug beschreibt die [OpenCode-Rezension](/de/power-local-llm/opencode-review).
+- Wo liegt das OpenWork-GitHub-Repository und welche Lizenz gilt?
+- Der Code liegt im Repository [different-ai/openwork](https://github.com/different-ai/openwork) auf GitHub, mit pro Version getaggten Releases. Laut README steht alles außerhalb des Ordners ee/ unter der MIT-Lizenz, während der Ordner ee/ die OpenWork EE License nutzt; der Lizenzdetektor von GitHub f
+- Was ist OpenWork Cloud und was kostet es?
+- OpenWork Cloud ist der gehostete Dienst des Herstellers für Team-Funktionen wie SSO/SAML, einen Marktplatz und Cloud-Automatisierungen. Laut Preisseite, gelesen am 23. Dezember 2026, kostet Cloud Free $0 für bis zu 5 Nutzer, Team $10 pro Nutzer und Monat und Enterprise $25 pro Nutzer und Monat, dazu
+- Auf dem Papier bietet es eine kostenlose MIT-Desktop-App, über 50 Modellanbieter, Ollama-Unterstützung, gemeinsame Skills und MCP-Server sowie einen Self-Hosting-Weg für Teams. Die Entwicklung ist aktiv, mit 18 Releases vom 3. November bis 23. Dezember 2026, zuletzt v0.18.83.
+- Die Kompromisse sind real. Mehrere Funktionen sind noch in Arbeit, die Steuerungsebene für Teams steht unter einer anderen Source-available-Lizenz, ein Drittanbieter-Test einer früheren Version meldete eine gescheiterte Aufgabe, und Systemanforderungen sowie die Leistung lokaler Modelle sind nicht ü
+- Alle folgenden Seiten wurden am 23. Dezember 2026 gelesen, sofern kein anderes Datum genannt ist.
+- [OpenWork-Website](https://openworklabs.com) — Beschreibung des Herstellers zu Funktionen, Vergleichstabelle und Tarifen.
+- [Desktop-Seite](https://openworklabs.com/desktop) — lokale Dateiarbeit ohne Konto, Anmeldung für Automatisierungen, Installationswege.
+- [Download-Seite](https://openworklabs.com/download) — Downloads pro Betriebssystem.
+- [Preisseite](https://openworklabs.com/pricing) — Tarife, Preise, Add-ons und Lizenzhinweis.
+- [Roadmap](https://openworklabs.com/roadmap) — Funktionsstatus: fertig, in Arbeit, bald verfügbar.
+- [Workbot-Seite](https://openworklabs.com/workbot) — Browser-Chat, Slack und Agenten in privater Alpha.
+- [Datenschutzerklärung](https://openworklabs.com/privacy) — Firmenadresse, Datenverarbeitung der Desktop-App, Auftragsverarbeiter und anwendbares Recht.
+- [Nutzungsbedingungen](https://openworklabs.com/terms) — Telemetrie-Aussage, untersagte Daten und anwendbares Recht.
+- [Abonnementbedingungen](https://openworklabs.com/terms/subscription) — Kontaktadresse des Unternehmens und Enterprise-Funktionen.
+- [Trust Center](https://trust.openworklabs.com) — Compliance-Angaben und Zahl der Unterauftragsverarbeiter; Berichte nicht gelesen.
+- [OpenWork-GitHub-Repository](https://github.com/different-ai/openwork), [README](https://github.com/different-ai/openwork#readme) und [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — Projektbeschreibung, Modelle, Lizenzaufteilung und MCP-Einrichtung.
+- [Release v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) und die [Release-Liste](https://github.com/different-ai/openwork/releases) — Version, Datum, Dateien und Release-Takt.
+- [Y-Combinator-Firmenverzeichnis](https://www.ycombinator.com/companies/openwork) — Angaben zu Batch und Standort.
+- [Homebrew-Cask-Seite](https://formulae.brew.sh/cask/openwork) — Paketeintrag für die Homebrew-Installation.
+- [Rezension von andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — Drittmeinung zu Lizenz und gehosteter Fähigkeitsschicht, August 2026.
+- [Pull Request 5385](https://github.com/different-ai/openwork/pull/5385) — Hinweis, dass das npm-Paket namens openwork ein anderes Projekt ist.
+- [GIGAZINE-Praxistest](https://gigazine.net/gsc_news/en/20260404-openwork) — Windows-Test einer früheren Version durch Dritte, 4. April 2026.
+- [PyTorchKR-Beitrag](https://discuss.pytorch.kr/t/openwork-opencode/8784) — koreanischer Community-Beitrag, der diese App von einem anderen Openwork abgrenzt, 22. Januar 2026.
+- [Composio-Vergleich](https://composio.dev/content/best-claude-cowrk-alternatives) — Hinweis, dass OpenWorker ein eigenes Produkt ist.
+- [Praxistest von UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — Test einer anderen, ebenfalls Openwork genannten App vom Januar 2026.
+- [OpenWorker-Repository](https://github.com/andrewyng/openworker) und [Repository accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — die anderen Projekte mit ähnlichem Namen.
+- [Paperclip-Rezension](/de/power-local-llm/paperclip-review) — quelloffene Steuerzentrale, die Teams aus KI-Agenten organisiert, die Sie selbst mitbringen.
+- OpenWork es una app de escritorio gratuita para macOS, Windows y Linux en la que agentes de IA trabajan con tus propios archivos. Está creada sobre OpenCode y se conecta a modelos en la nube con tus propias claves o a modelos locales mediante Ollama. Esta reseña se basa en las páginas del fabricante
+- **OpenWork es una app de escritorio gratuita y de código abierto donde agentes de IA trabajan con tus archivos, tus claves de modelos o modelos locales con Ollama.** Licencia MIT; el plano de control para equipos es de código disponible y de pago desde seis usuarios.
+- Precio: app de escritorio gratuita; OpenWork Cloud Team $10 por usuario al mes, Enterprise $25 por usuario al mes.
+- Fabricante: Different AI, Inc., que opera como OpenWork, San Francisco; su página del directorio de Y Combinator lo incluye en el lote Spring 2026.
+- Última versión: v0.18.83, publicada el 23 de diciembre de 2026.
+- Límites y lo que PromptQuorum no pudo verificar
+- Para trabajar con archivos locales no hace falta una cuenta de OpenWork, según la página de escritorio del fabricante; las automatizaciones y las funciones de equipo compartidas exigen iniciar sesión.
+- La hoja de ruta del fabricante lista un navegador integrado, el uso del ordenador y los artefactos en vivo como listos, y retomar el trabajo en cualquier dispositivo y una app nativa para iPhone como aún en desarrollo.
+- Las versiones salen cada pocos días: 18 versiones desde la v0.18.64 del 3 de noviembre de 2026 hasta la v0.18.83 del 23 de diciembre de 2026.
+- La app la crea Different AI, Inc., que opera como OpenWork. Su política de privacidad da una dirección en San Francisco, California, y la página de inicio del fabricante declara el respaldo de Y Combinator; el [directorio de empresas de Y Combinator](https://www.ycombinator.com/companies/openwork) i
+- El nombre lo comparten otros productos. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, de Accomplish, tratada en una [prueba práctica de UC Strategies de enero de 2026](https://ucstrategies.com/news/is
+- **OpenWork se instala con una descarga normal por sistema operativo desde la página de descargas del fabricante y, según el fabricante, trabajar con archivos locales no requiere cuenta.**
+- La versión v0.18.83 de GitHub, publicada el 23 de diciembre de 2026, lista archivos .dmg y .zip para macOS (Apple Silicon e Intel), instaladores .exe para Windows (x64 y ARM64) y archivos AppImage y tar.gz para Linux (x64 y ARM64). La nota de versión del fabricante dice que los instaladores de Windo
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Código fuente](https://github.com/different-ai/openwork#readme)
+- Compilar desde el código: Node 24, pnpm 11 (README)
+- Las páginas leídas no indican versión mínima del sistema operativo, RAM ni espacio en disco. El README ofrece un prompt para pegar en un agente de IA que instale OpenWork por ti; PromptQuorum no ejecutó ese prompt, el comando de Homebrew ni los pasos para compilar desde el código.
+- Chat, Biblioteca y Automatizaciones sobre tus propios archivos, en una app de escritorio; según la página de escritorio, trabajar con archivos locales no requiere cuenta, pero las Automatizaciones exigen iniciar sesión.
+- Un navegador integrado y automatización del navegador, que la tabla comparativa del fabricante lista como incluidos.
+- Tareas programadas, que la tabla comparativa del fabricante ahora lista como incluidas.
+- Listo según la hoja de ruta del fabricante: uso del ordenador en Mac y Windows, artefactos en vivo (paneles que se actualizan solos) y MCP Apps.
+- Aún en desarrollo o próximamente según la hoja de ruta y la página de inicio: retomar el trabajo en cualquier dispositivo, un mensaje siguiente sugerido, enseñar una tarea del navegador mostrándola una vez, espacios de trabajo aislados y una app nativa para iPhone.
+- Workbot, un chat en el navegador que también puede responder en Slack con @openwork cuando está activado; los agentes personales a medida están en alfa privada y OpenWork Web es un complemento de pago aparte, según la [página de Workbot](https://openworklabs.com/workbot) del fabricante.
+- **En modo escritorio, el fabricante dice que los archivos permanecen en tu espacio de trabajo, mientras que el proveedor de modelos que elijas recibe el prompt y cualquier contenido de archivo incluido como contexto.**
+- Existen otras vías de datos. La política de privacidad nombra estos subencargados: PostHog (analítica), Stripe Software, Inc. (pagos), Google y GitHub (autenticación) y Daytona (infraestructura de sandbox para el servicio cloud). El sitio web usa además el LinkedIn Insight Tag, una cookie publicitar
+- Según la política, las conexiones de Google Workspace pasan por OpenWork Cloud Connect, y las cargas de archivos del espacio de trabajo leen localmente los archivos autorizados y los transfieren a través del backend cloud. El servicio cloud recoge telemetría operativa limitada que no contiene inform
+- Los workers cloud alojados son opcionales. El MCP de OpenWork es un servidor remoto que opera el fabricante y exige iniciar sesión.
+- El [Trust Center](https://trust.openworklabs.com) del fabricante lista 26 subencargados, entre ellos Amazon Web Services, Anthropic, Bitwarden, Cloudflare y Daytona, frente a cinco nombrados en la política de privacidad. PromptQuorum no pudo saber cuáles se aplican a la app de escritorio.
+- Los términos piden a los usuarios no aportar información sanitaria protegida por HIPAA, números de cuentas financieras, números de documentos de identidad oficiales ni datos biométricos. Se rigen por la ley de Delaware, con arbitraje individual vinculante en Delaware.
+- **La app de escritorio es gratuita; los planes de pago añaden funciones de equipo mediante OpenWork Cloud o un plano de control autoalojado.** Los precios están en dólares estadounidenses, no incluyen impuestos y proceden de la página de precios, leída el 23 de diciembre de 2026.
+- Según el README, todo lo que queda fuera de la carpeta ee/ tiene licencia MIT, incluida la app de escritorio. La carpeta ee/ (OpenWork Den) usa la licencia OpenWork EE, de código disponible: el uso en producción exige una suscripción, salvo hasta 5 usuarios sin funciones Enterprise, una evaluación d
+- La licencia prohíbe copiar, publicar, distribuir, sublicenciar o vender el software de ee/, y cada versión pasa a MIT en el segundo aniversario de su disponibilidad pública. Las versiones anteriores siguen bajo la Functional Source License (FSL-1.1-MIT). Por tanto, el plano de control es gratuito de
+- Límites y lo que PromptQuorum no pudo verificar
+- No encaja: quien necesite funciones que el fabricante aún lista como en desarrollo o próximamente, como retomar el trabajo en cualquier dispositivo, espacios de trabajo aislados o una app nativa para iPhone.
+- Sin verificar: la auditoría SOC 2 Type II que la página de inicio del fabricante dice completada, y el estado SOC 2 e ISO 27001 que su [Trust Center](https://trust.openworklabs.com) lista como conforme. Los informes de auditoría y de pruebas de penetración están protegidos por un acuerdo de confiden
+- Confirmado en parte: el respaldo de Y Combinator figura en la página de inicio del fabricante, y el [directorio de Y Combinator](https://www.ycombinator.com/companies/openwork) incluye OpenWork en el lote Spring 2026. PromptQuorum no leyó ningún término de inversión.
+- Sin verificar: si la dirección de San Francisco es la sede principal. La política de privacidad, los términos y los términos de suscripción dan esa dirección y la ficha de Y Combinator también indica San Francisco; ninguna de estas páginas dice cómo se usa la oficina.
+- No encontrado: PromptQuorum no leyó fichas en tiendas de apps ni valoraciones de tienda de esta app, y la página de inicio lista una app nativa para iPhone como aún en desarrollo.
+- Dato de terceros: una [prueba práctica de GIGAZINE del 4 de abril de 2026](https://gigazine.net/gsc_news/en/20260404-openwork) de una versión anterior en Windows informa de que la programación, el uso del navegador y la creación de archivos funcionaron y de que escribir en el Bloc de notas falló, y 
+- MIT; agente de terminal, 75+ proveedores; base de OpenWork
+- MIT; plano de control autoalojado para equipos de agentes
+- No. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, de Accomplish (repositorio [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), tratada en una [prueba práctica de UC Strategies de e
+- ¿Es OpenWork seguro y legítimo?
+- PromptQuorum no ha probado la app y no puede certificarla. Según las páginas leídas: el código es público en GitHub con versiones frecuentes, el fabricante es una empresa con nombre, dirección en San Francisco y ficha en el directorio de Y Combinator, y la política de privacidad dice que la app de e
+- ¿OpenWork lo hace OpenAI?
+- En las páginas que leyó PromptQuorum no aparece ningún vínculo con OpenAI. El fabricante es Different AI, Inc., que opera como OpenWork, y OpenAI es uno de los proveedores de modelos que puedes conectar, también mediante un inicio de sesión de ChatGPT. PromptQuorum leyó las páginas de inicio, escrit
+- ¿En qué se diferencia OpenWork de OpenCode?
+- OpenCode es un agente de programación pensado para la terminal; según el README, OpenWork es una app de escritorio construida sobre él, con interfaz de chat y biblioteca, automatizaciones y uso compartido en equipo. La [reseña de OpenCode](/es/power-local-llm/opencode-review) describe la herramienta
+- ¿Dónde está el repositorio de OpenWork en GitHub y qué licencia se aplica?
+- El código está en el repositorio [different-ai/openwork](https://github.com/different-ai/openwork) de GitHub, con versiones etiquetadas por número. Según el README, todo lo que queda fuera de la carpeta ee/ tiene licencia MIT, mientras que la carpeta ee/ usa la licencia OpenWork EE; el detector de l
+- ¿Qué es OpenWork Cloud y cuánto cuesta?
+- OpenWork Cloud es el servicio alojado del fabricante para funciones de equipo como SSO/SAML, un marketplace y automatizaciones en la nube. Según la página de precios, leída el 23 de diciembre de 2026, Cloud Free cuesta $0 hasta 5 usuarios, Team $10 por usuario al mes y Enterprise $25 por usuario al 
+- Sobre el papel ofrece una app de escritorio gratuita con licencia MIT, más de 50 proveedores de modelos, compatibilidad con Ollama, skills y servidores MCP compartidos, y una vía de autoalojamiento para equipos. El desarrollo está activo, con 18 versiones entre el 3 de noviembre y el 23 de diciembre
+- Las contrapartidas son reales. Varias funciones aún están en desarrollo, el plano de control para equipos tiene otra licencia de código disponible, una prueba de terceros de una versión anterior informó de una tarea fallida, y los requisitos del sistema y el rendimiento de los modelos locales no est
+- Todas las páginas siguientes se leyeron el 23 de diciembre de 2026, salvo que se indique otra fecha.
+- [Sitio web de OpenWork](https://openworklabs.com) — descripción del fabricante de funciones, tabla comparativa y planes.
+- [Página de escritorio](https://openworklabs.com/desktop) — trabajo con archivos locales sin cuenta, inicio de sesión para automatizaciones, opciones de instalación.
+- [Página de descargas](https://openworklabs.com/download) — descargas por sistema operativo.
+- [Página de precios](https://openworklabs.com/pricing) — planes, precios, complementos y nota de licencia.
+- [Hoja de ruta](https://openworklabs.com/roadmap) — estado de las funciones: listas, en desarrollo, próximamente.
+- [Página de Workbot](https://openworklabs.com/workbot) — chat en el navegador, Slack y agentes en alfa privada.
+- [Política de privacidad](https://openworklabs.com/privacy) — dirección de la empresa, tratamiento de datos de la app de escritorio, subencargados y ley aplicable.
+- [Términos de uso](https://openworklabs.com/terms) — declaración sobre telemetría, datos prohibidos y ley aplicable.
+- [Términos de suscripción](https://openworklabs.com/terms/subscription) — dirección de contacto de la empresa y funciones Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — listado de cumplimiento y número de subencargados; informes no leídos.
+- [Repositorio de OpenWork en GitHub](https://github.com/different-ai/openwork), su [README](https://github.com/different-ai/openwork#readme) y su [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — descripción del proyecto, modelos, reparto de licencias y configuración de MCP.
+- [Versión v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) y la [lista de versiones](https://github.com/different-ai/openwork/releases) — versión, fecha, archivos y ritmo de lanzamientos.
+- [Directorio de empresas de Y Combinator](https://www.ycombinator.com/companies/openwork) — lote y ubicación.
+- [Página del cask de Homebrew](https://formulae.brew.sh/cask/openwork) — ficha del paquete para la instalación con Homebrew.
+- [Reseña de andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — comentarios de terceros sobre la licencia y la capa de capacidades alojada, agosto de 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — nota de que el paquete npm llamado openwork es otro proyecto.
+- [Prueba práctica de GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — prueba de terceros en Windows de una versión anterior, 4 de abril de 2026.
+- [Publicación de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicación de la comunidad coreana que separa esta app de otro Openwork, 22 de enero de 2026.
+- [Comparativa de Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indica que OpenWorker es un producto aparte.
+- [Prueba práctica de UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — prueba de 2026 de otra app que también se llama Openwork.
+- [Repositorio de OpenWorker](https://github.com/andrewyng/openworker) y [repositorio accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — los otros proyectos con nombre parecido.
+- [Reseña de Paperclip](/es/power-local-llm/paperclip-review) — plano de control open source que organiza equipos de agentes de IA que tú aportas.
+- Avis sur OpenWork : agent IA de bureau open source pour vos fichiers
+- Avis sur OpenWork : agent IA de bureau open source gratuit
+- OpenWork est une application de bureau gratuite pour macOS, Windows et Linux dans laquelle des agents IA travaillent sur vos propres fichiers. Elle repose sur OpenCode et se connecte à des modèles cloud avec vos propres clés ou à des modèles locaux via Ollama. Cet avis s\'appuie sur les pages de l\'
+- **OpenWork est une application de bureau gratuite et open source où des agents IA travaillent sur vos fichiers, avec vos clés de modèles ou des modèles locaux via Ollama.** Licence MIT ; le plan de contrôle pour équipes est à code disponible, payant dès six utilisateurs.
+- Prix : application de bureau gratuite ; OpenWork Cloud Team 10 $ par utilisateur et par mois, Enterprise 25 $ par utilisateur et par mois.
+- Éditeur : Different AI, Inc., exerçant sous le nom OpenWork, San Francisco ; sa page de l\'annuaire Y Combinator l\'indique dans le lot Spring 2026.
+- Dernière version : v0.18.83, publiée le 23 décembre 2026.
+- Limites et ce que PromptQuorum n\'a pas pu vérifier
+- Le travail sur des fichiers locaux ne demande pas de compte OpenWork, selon la page Desktop de l\'éditeur ; les automatisations et les fonctions d\'équipe partagées demandent une connexion.
+- La feuille de route de l\'éditeur classe un navigateur intégré, le contrôle de l\'ordinateur et les artefacts dynamiques comme prêts, et la reprise du travail sur n\'importe quel appareil ainsi qu\'une application iPhone native comme encore en construction.
+- Les versions sortent tous les quelques jours : 18 versions de la v0.18.64 du 3 novembre 2026 à la v0.18.83 du 23 décembre 2026.
+- L\'application est éditée par Different AI, Inc., exerçant sous le nom OpenWork. Sa politique de confidentialité donne une adresse à San Francisco, en Californie, et la page d\'accueil de l\'éditeur mentionne le soutien de Y Combinator ; l\'[annuaire des entreprises de Y Combinator](https://www.ycom
+- Le nom est partagé avec d\'autres produits. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, d\'Accomplish, traitée dans un [test pratique d\'UC Strategies de janvier 2026](https://ucstrategies.com/news/is-th
+- **OpenWork s\'installe par un téléchargement classique par système depuis la page de téléchargement de l\'éditeur et, selon l\'éditeur, le travail sur des fichiers locaux ne demande pas de compte.**
+- La version GitHub v0.18.83, publiée le 23 décembre 2026, liste des fichiers .dmg et .zip pour macOS (Apple Silicon et Intel), des installateurs .exe pour Windows (x64 et ARM64) ainsi que des fichiers AppImage et tar.gz pour Linux (x64 et ARM64). La note de version de l\'éditeur indique que les insta
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Code source](https://github.com/different-ai/openwork#readme)
+- Compiler depuis les sources : Node 24, pnpm 11 (README)
+- Les pages lues n\'indiquent ni version minimale du système, ni RAM, ni espace disque. Le README propose un prompt à coller dans un agent IA pour qu\'il installe OpenWork à votre place ; PromptQuorum n\'a exécuté ni ce prompt, ni la commande Homebrew, ni les étapes de compilation depuis les sources.
+- Chat, Bibliothèque et Automatisations sur vos propres fichiers, dans une application de bureau ; selon la page Desktop, le travail sur des fichiers locaux ne demande pas de compte, alors que les Automatisations demandent une connexion.
+- Un navigateur intégré et l\'automatisation du navigateur, que le tableau comparatif de l\'éditeur indique comme inclus.
+- Des tâches planifiées, que le tableau comparatif de l\'éditeur indique désormais comme incluses.
+- Prêt selon la feuille de route de l\'éditeur : contrôle de l\'ordinateur sous Mac et Windows, artefacts dynamiques (tableaux de bord qui se mettent à jour seuls) et MCP Apps.
+- Encore en construction ou bientôt disponible selon la feuille de route et la page d\'accueil : reprendre le travail sur n\'importe quel appareil, un message suivant suggéré, apprendre une tâche de navigateur en la montrant une fois, des espaces de travail isolés et une application iPhone native.
+- Workbot, un chat dans le navigateur qui peut aussi répondre dans Slack avec @openwork lorsqu\'il est activé ; les agents personnels sur mesure sont en alpha privée et OpenWork Web est une option payante distincte, selon la [page Workbot](https://openworklabs.com/workbot) de l\'éditeur.
+- **En mode bureau, l\'éditeur indique que les fichiers restent dans votre espace de travail, tandis que le fournisseur de modèles que vous choisissez reçoit le prompt et tout contenu de fichier ajouté comme contexte.**
+- D\'autres flux de données existent. La politique de confidentialité nomme ces sous-traitants : PostHog (analytique), Stripe Software, Inc. (paiements), Google et GitHub (authentification) et Daytona (infrastructure de bac à sable pour le service cloud). Le site utilise aussi le LinkedIn Insight Tag,
+- Selon la politique, les connexions Google Workspace passent par OpenWork Cloud Connect, et les envois de fichiers de l\'espace de travail lisent localement les fichiers autorisés puis les transfèrent via le backend cloud. Le service cloud collecte une télémétrie opérationnelle limitée, qui ne contie
+- Les workers cloud hébergés sont facultatifs. Le MCP OpenWork est un serveur distant exploité par l\'éditeur et demande une connexion.
+- Le [Trust Center](https://trust.openworklabs.com) de l\'éditeur liste 26 sous-traitants ultérieurs, dont Amazon Web Services, Anthropic, Bitwarden, Cloudflare et Daytona, contre cinq nommés dans la politique de confidentialité. PromptQuorum n\'a pas pu savoir lesquels concernent l\'application de bu
+- Les conditions demandent aux utilisateurs de ne pas fournir d\'informations de santé protégées par HIPAA, de numéros de compte financier, de numéros de pièce d\'identité officielle ni de données biométriques. Elles sont régies par le droit du Delaware, avec arbitrage individuel contraignant dans le 
+- Un avis de tiers d\'août 2026 relève qu\'avec le MCP OpenWork, l\'authentification et la recherche de capacités passent par les serveurs de l\'éditeur même lorsque l\'inférence est locale.
+- **L\'application de bureau est gratuite ; les offres payantes ajoutent des fonctions d\'équipe via OpenWork Cloud ou un plan de contrôle auto-hébergé.** Les prix sont en dollars américains, hors taxes, et proviennent de la page des tarifs, lue le 23 décembre 2026.
+- Selon le README, tout ce qui se trouve hors du dossier ee/ est sous licence MIT, application de bureau comprise. Le dossier ee/ (OpenWork Den) utilise la licence OpenWork EE, à code disponible : l\'usage en production exige un abonnement, sauf jusqu\'à 5 utilisateurs sans fonctions Enterprise, pour 
+- La licence interdit de copier, publier, distribuer, sous-licencier ou vendre le logiciel de ee/, et chaque version passe sous MIT au deuxième anniversaire de sa disponibilité publique. Les versions antérieures restent sous la Functional Source License (FSL-1.1-MIT). Le plan de contrôle n\'est donc g
+- Le détecteur de licence de GitHub classe le dépôt comme « Other ». Un avis de tiers d\'août 2026 indique que des membres de la communauté ont remarqué que certains composants avaient été relicenciés à titre commercial ; le README documente désormais cette séparation. Vérifiez la licence de la versio
+- Limites et ce que PromptQuorum n\'a pas pu vérifier
+- Ne convient pas : qui a besoin de fonctions que l\'éditeur classe encore en construction ou bientôt disponibles, comme la reprise du travail sur n\'importe quel appareil, les espaces de travail isolés ou une application iPhone native.
+- Non vérifié : l\'audit SOC 2 Type II que la page d\'accueil de l\'éditeur dit terminé, ainsi que le statut SOC 2 et ISO 27001 que son [Trust Center](https://trust.openworklabs.com) indique comme conforme. Les rapports d\'audit et de test d\'intrusion y sont protégés par un accord de confidentialité,
+- Confirmé en partie : le soutien de Y Combinator figure sur la page d\'accueil de l\'éditeur, et l\'[annuaire de Y Combinator](https://www.ycombinator.com/companies/openwork) liste OpenWork dans le lot Spring 2026. PromptQuorum n\'a lu aucune condition d\'investissement.
+- Non vérifié : si l\'adresse de San Francisco est le siège principal. La politique de confidentialité, les conditions d\'utilisation et les conditions d\'abonnement donnent cette adresse et la fiche Y Combinator indique aussi San Francisco ; aucune de ces pages ne dit comment le bureau est utilisé.
+- Non trouvé : PromptQuorum n\'a lu aucune fiche de boutique d\'applications ni aucune note de boutique pour cette application, et la page d\'accueil indique une application iPhone native comme encore en construction.
+- Donnée de tiers : un [test pratique de GIGAZINE du 4 avril 2026](https://gigazine.net/gsc_news/en/20260404-openwork) d\'une version antérieure sous Windows rapporte que la planification, l\'usage du navigateur et la création de fichiers ont fonctionné et que la saisie dans le Bloc-notes a échoué, et
+- Appli MIT ; Mac, Windows, Linux ; basée sur OpenCode
+- MIT ; agent terminal, 75+ fournisseurs ; base d\'OpenWork
+- MIT ; plan de contrôle auto-hébergé pour équipes d\'agents
+- Non. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, d\'Accomplish (dépôt [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), traitée dans un [test pratique d\'UC Strategies de janvier 2026
+- OpenWork est-il sûr et légitime ?
+- PromptQuorum n\'a pas testé l\'application et ne peut pas la certifier. D\'après les pages lues : le code est public sur GitHub avec des versions fréquentes, l\'éditeur est une société nommée, avec une adresse à San Francisco et une fiche dans l\'annuaire Y Combinator, et la politique de confidentia
+- OpenWork est-il fait par OpenAI ?
+- Aucun lien avec OpenAI n\'apparaît dans les pages lues par PromptQuorum. L\'éditeur est Different AI, Inc., exerçant sous le nom OpenWork, et OpenAI est l\'un des fournisseurs de modèles que vous pouvez connecter, y compris via une connexion ChatGPT. PromptQuorum a lu les pages d\'accueil, Desktop, 
+- En quoi OpenWork diffère-t-il d\'OpenCode ?
+- OpenCode est un agent de code pensé pour le terminal ; selon le README, OpenWork est une application de bureau construite dessus, avec une interface de chat et de bibliothèque, des automatisations et le partage en équipe. L\'[avis sur OpenCode](/fr/power-local-llm/opencode-review) décrit l\'outil de
+- Où se trouve le dépôt GitHub d\'OpenWork et quelle licence s\'applique ?
+- Le code se trouve dans le dépôt [different-ai/openwork](https://github.com/different-ai/openwork) sur GitHub, avec des versions étiquetées par numéro. Selon le README, tout ce qui est hors du dossier ee/ est sous licence MIT, tandis que le dossier ee/ utilise la licence OpenWork EE ; le détecteur de
+- Qu\'est-ce qu\'OpenWork Cloud et combien coûte-t-il ?
+- OpenWork Cloud est le service hébergé de l\'éditeur pour les fonctions d\'équipe comme SSO/SAML, une place de marché et des automatisations cloud. Selon la page des tarifs, lue le 23 décembre 2026, Cloud Free coûte 0 $ jusqu\'à 5 utilisateurs, Team 10 $ par utilisateur et par mois et Enterprise 25 $
+- Sur le papier, il offre une application de bureau MIT gratuite, plus de 50 fournisseurs de modèles, la prise en charge d\'Ollama, des skills et serveurs MCP partagés, et une voie d\'auto-hébergement pour les équipes. Le développement est actif, avec 18 versions entre le 3 novembre et le 23 décembre 
+- Les compromis sont réels. Plusieurs fonctions sont encore en construction, le plan de contrôle pour les équipes relève d\'une autre licence à code disponible, un test de tiers d\'une version antérieure a rapporté une tâche échouée, et la configuration requise comme les performances des modèles locau
+- Toutes les pages ci-dessous ont été lues le 23 décembre 2026, sauf autre date indiquée.
+- [Site web d\'OpenWork](https://openworklabs.com) — description par l\'éditeur des fonctions, du tableau comparatif et des offres.
+- [Page Desktop](https://openworklabs.com/desktop) — travail sur fichiers locaux sans compte, connexion pour les automatisations, options d\'installation.
+- [Page de téléchargement](https://openworklabs.com/download) — téléchargements par système.
+- [Page des tarifs](https://openworklabs.com/pricing) — offres, prix, options et note de licence.
+- [Feuille de route](https://openworklabs.com/roadmap) — état des fonctions : prêt, en construction, bientôt.
+- [Page Workbot](https://openworklabs.com/workbot) — chat dans le navigateur, Slack et agents en alpha privée.
+- [Politique de confidentialité](https://openworklabs.com/privacy) — adresse de la société, traitement des données de l\'application de bureau, sous-traitants et droit applicable.
+- [Conditions d\'utilisation](https://openworklabs.com/terms) — déclaration sur la télémétrie, données interdites et droit applicable.
+- [Conditions d\'abonnement](https://openworklabs.com/terms/subscription) — adresse de contact de la société et fonctions Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — état de conformité et nombre de sous-traitants ultérieurs ; rapports non lus.
+- [Dépôt GitHub d\'OpenWork](https://github.com/different-ai/openwork), son [README](https://github.com/different-ai/openwork#readme) et son [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — description du projet, modèles, répartition des licences et configuration MCP.
+- [Version v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) et la [liste des versions](https://github.com/different-ai/openwork/releases) — version, date, fichiers et rythme de publication.
+- [Annuaire des entreprises de Y Combinator](https://www.ycombinator.com/companies/openwork) — lot et localisation.
+- [Page du cask Homebrew](https://formulae.brew.sh/cask/openwork) — fiche du paquet pour l\'installation via Homebrew.
+- [Avis d\'andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — commentaires de tiers sur la licence et la couche de capacités hébergée, août 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — note indiquant que le paquet npm nommé openwork est un autre projet.
+- [Test pratique de GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — test de tiers sous Windows d\'une version antérieure, 4 avril 2026.
+- [Message de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — message de la communauté coréenne distinguant cette application d\'un autre Openwork, 22 janvier 2026.
+- [Comparaison de Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indique qu\'OpenWorker est un produit distinct.
+- [Test pratique d\'UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — test de 2026 d\'une autre application également nommée Openwork.
+- [Dépôt OpenWorker](https://github.com/andrewyng/openworker) et [dépôt accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — les autres projets au nom proche.
+- [Avis sur OpenCode](/fr/power-local-llm/opencode-review) — agent de code open source pour le terminal, avec plus de 75 fournisseurs de modèles, dont des modèles locaux.
+- [Avis sur Goose](/fr/power-local-llm/goose-review) — agent IA local pour le code, l\'automatisation et les workflows — gouverné par la Linux Foundation.
+- [Avis sur Atomic Agent](/fr/power-local-llm/atomic-agent-review) — agent IA local qui navigue sur le web, modifie des fichiers et exécute des commandes shell via llama.cpp.
+- [Avis sur Open Interpreter](/fr/power-local-llm/open-interpreter-review) — laisse un LLM local piloter votre ordinateur et exécuter du code.
+- [Avis sur Paperclip](/fr/power-local-llm/paperclip-review) — plan de contrôle open source qui organise des équipes d\'agents IA que vous apportez.
+- OpenWorkレビュー：無料オープンソースのAIエージェント
+- OpenWorkは、AIエージェントが手元のファイルを扱う、macOS・Windows・Linux向けの無料デスクトップアプリです。OpenCodeをベースにしており、自分のキーでクラウドモデルに、またはOllama経由でローカルモデルに接続できます。このレビューは、提供元のページ、GitHubリポジトリとリリース、公開されている記事をもとに2026年12月23日に読み取った内容です。PromptQuorumはこのアプリを実際には試していません。
+- 価格：デスクトップアプリは無料。OpenWork Cloud Teamは1ユーザー月額$10、Enterpriseは1ユーザー月額$25。
+- 提供元：Different AI, Inc.（OpenWorkとして事業展開）、サンフランシスコ。Y Combinatorのディレクトリページでは2026年春のバッチに掲載。
+- 最新リリース：v0.18.83、2026年12月23日公開。
+- 提供元のデスクトップ版ページによると、ローカルファイルの作業にOpenWorkのアカウントは不要です。自動化とチーム共有機能にはサインインが必要です。
+- 提供元のロードマップでは、内蔵ブラウザ、コンピューター操作、ライブアーティファクトが「準備完了」、どの端末でも作業を引き継ぐ機能とネイティブiPhoneアプリは開発中とされています。
+- リリースは数日おきです。2026年11月3日のv0.18.64から2026年12月23日のv0.18.83までに18回でした。
+- アプリの提供元はDifferent AI, Inc.（OpenWorkとして事業展開）です。プライバシーポリシーにはカリフォルニア州サンフランシスコの住所があり、提供元のトップページはY Combinatorの支援を掲げています。[Y Combinatorの企業ディレクトリ](https://www.ycombinator.com/companies/openwork)にも、OpenWorkが2026年春のバッチ・サンフランシスコとして掲載されています。PromptQuorumは出資条件を読んでいません。バージョン0.18.83は2026年12月23日に公開され、同日にリポジトリへのコミットも
+- この名前は他の製品とも共有されています。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。Accomplishによる別のOpenworkアプリは、[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)で取り上げられた別製品で、[OpenWorker](https://github.com/andrewy
+- **OpenWorkは提供元のダウンロードページからOSごとの通常のダウンロードで導入でき、提供元によるとローカルファイルの作業にアカウントは不要です。**
+- 2026年12月23日公開のGitHubリリースv0.18.83には、macOS（Apple SiliconとIntel）向けの.dmgと.zip、Windows（x64とARM64）向けの.exeインストーラー、Linux（x64とARM64）向けのAppImageとtar.gzが含まれています。提供元のリリースノートによると、WindowsのインストーラーはMicrosoft Artifact Signingで署名されています。このリリースは、公開版、サインインが必要なクラウド版、エンタープライズ版を分け、それぞれ独自の更新マニフェストを持ちます。このレビューが扱うのは公開版のアプリです。
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [ソースコード](https://github.com/different-ai/openwork#readme)
+- ソースからビルド：Node 24、pnpm 11（README）
+- 読み取ったページには、OSの最低バージョン、RAM、ディスク容量の記載がありません。READMEには、AIエージェントに貼り付けてOpenWorkを導入させるプロンプトが載っています。PromptQuorumはこのプロンプト、Homebrewのコマンド、ソースからのビルド手順のいずれも実行していません。
+- 自分のファイルを対象にしたチャット、ライブラリ、自動化を備えたデスクトップアプリです。デスクトップ版ページによると、ローカルファイルの作業にアカウントは不要ですが、自動化にはサインインが必要です。
+- 内蔵ブラウザとブラウザ自動化。提供元の比較表では「含まれる」とされています。
+- スケジュール実行。提供元の比較表では現在「含まれる」とされています。
+- 提供元のロードマップで「準備完了」とされているもの：MacとWindowsでのコンピューター操作、ライブアーティファクト（自動更新されるダッシュボード）、MCP Apps。
+- ロードマップとトップページで開発中または近日公開とされているもの：どの端末でも作業を引き継ぐ機能、次のメッセージの提案、ブラウザ作業を一度見せて教える機能、サンドボックス化されたワークスペース、ネイティブiPhoneアプリ。
+- Workbotはブラウザ上のチャットで、有効にするとSlackでも@openworkで応答できます。個人用のカスタムエージェントは非公開アルファで、OpenWork Webは別料金のアドオンです（提供元の[Workbotページ](https://openworklabs.com/workbot)による）。
+- **デスクトップモードでは、提供元によるとファイルは自分のワークスペースに残り、選んだモデルプロバイダーにはプロンプトと、コンテキストとして含めたファイルの内容が送られます。**
+- ほかにもデータの経路があります。プライバシーポリシーは次の委託先を挙げています：PostHog（分析）、Stripe Software, Inc.（決済）、GoogleとGitHub（認証）、Daytona（クラウドサービス用のサンドボックス基盤）。ウェブサイトはさらに、広告用CookieのLinkedIn Insight Tagも使います。
+- ポリシーによると、Google WorkspaceとはOpenWork Cloud Connectを経由して連携し、ワークスペースのファイルのアップロードでは、許可されたファイルをローカルで読み取ってクラウドのバックエンド経由で転送します。クラウドサービスは限定的な運用テレメトリーを収集し、個人情報やユーザーの内容は含まれないとされています。
+- ホスト型のクラウドワーカーは任意です。OpenWork MCPは提供元が運用するリモートサーバーで、サインインが必要です。
+- 提供元の[Trust Center](https://trust.openworklabs.com)には26の再委託先が載っており、Amazon Web Services、Anthropic、Bitwarden、Cloudflare、Daytonaなどを含みます。プライバシーポリシーに挙がる5社より多く、PromptQuorumはデスクトップアプリに関係するものがどれかは判断できませんでした。
+- 利用規約は、HIPAA対象の健康情報、金融口座番号、政府発行の身分証番号、生体情報を提供しないよう求めています。準拠法はデラウェア州法で、デラウェア州での拘束力のある個別仲裁が定められています。
+- **デスクトップアプリは無料で、有料プランはOpenWork Cloudまたはセルフホストのコントロールプレーンを通じてチーム機能を加えます。** 価格は米ドルで税別、料金ページ（2026年12月23日に読み取り）によります。
+- READMEによると、ee/フォルダー以外はデスクトップアプリを含めてMITライセンスです。ee/フォルダー（OpenWork Den）はOpenWork EEライセンスというソース公開型で、本番利用にはサブスクリプションが必要です。例外は、Enterprise機能を使わない5ユーザーまで、30日間の評価、開発とテストです。
+- このライセンスは、ee/のソフトウェアの複製、公開、配布、サブライセンス、販売を禁じ、各バージョンは公開から2年後の記念日にMITへ移行します。以前のバージョンはFunctional Source License（FSL-1.1-MIT）のままです。そのため、コントロールプレーンを無料でセルフホストできるのは、これらの条件の範囲内に限られます。
+- 向かない人：提供元が開発中または近日公開としている機能、たとえばどの端末でも作業を引き継ぐ機能、サンドボックス化されたワークスペース、ネイティブiPhoneアプリが必要な人。
+- 未確認：提供元のトップページが完了したとするSOC 2 Type II監査、および[Trust Center](https://trust.openworklabs.com)が準拠と記載するSOC 2とISO 27001の状況。そこにある監査報告書とペネトレーションテスト報告書は秘密保持契約の対象で、PromptQuorumはいずれも読んでいません。
+- 一部確認済み：Y Combinatorの支援は提供元のトップページに記載があり、[Y Combinatorのディレクトリ](https://www.ycombinator.com/companies/openwork)にもOpenWorkが2026年春のバッチとして載っています。PromptQuorumは出資条件を読んでいません。
+- 未確認：サンフランシスコの住所が本社かどうか。プライバシーポリシー、利用規約、サブスクリプション規約がこの住所を記載し、Y Combinatorの掲載もサンフランシスコとしていますが、いずれのページもそのオフィスの用途までは述べていません。
+- 見つからなかったこと：PromptQuorumは、このアプリのアプリストア掲載やストアの評価を読んでいません。トップページはネイティブiPhoneアプリを開発中としています。
+- 第三者の事例：[GIGAZINEの2026年4月4日の実機レビュー](https://gigazine.net/news/20260404-openwork/)は、Windowsでの旧バージョンについて、スケジュール実行、ブラウザ操作、ファイル作成は動作し、メモ帳への入力は失敗したと報じています。また、提供元のものとされるコメントとして、製品はまだ初期段階で粗い部分が多いと引用しています。PromptQuorumはこれらのテストを再現していません。
+- MIT。エージェントチーム向けのセルフホスト型管理基盤
+- いいえ。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。Accomplishによる別のOpenworkアプリ（リポジトリは[accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)。[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openw
+- PromptQuorumはこのアプリを試しておらず、安全性を保証することもできません。読み取ったページから言えるのは次のとおりです。コードはGitHubで公開され、リリースも頻繁です。提供元は社名があり、サンフランシスコの住所とY Combinatorのディレクトリ掲載があります。プライバシーポリシーによると、デスクトップアプリは通常の利用では、自分で開始するバグ報告以外は何も送信しません。提供元のトップページはSOC 2 Type II監査の完了をうたっていますが、PromptQuorumは監査報告書を読んでいません。ファイルを編集するエージェントはデータを変更・削除する可能性があるため、ま
+- PromptQuorumが読んだページにOpenAIとの関係は出てきません。提供元はDifferent AI, Inc.（OpenWorkとして事業展開）で、OpenAIは、ChatGPTのサインイン経由も含め、接続できるモデルプロバイダーの一つです。PromptQuorumが読んだのは、提供元のトップ、デスクトップ版、ダウンロード、料金、プライバシー、利用規約、サブスクリプション規約、ロードマップ、Workbotの各ページ、README、Y Combinatorの掲載です。
+- OpenWorkとOpenCodeの違いは何ですか？
+- OpenCodeはターミナル向けのコーディングエージェントです。READMEによると、OpenWorkはその上に作られたデスクトップアプリで、チャットとライブラリの画面、自動化、チーム共有を加えています。ターミナル版については[OpenCodeレビュー](/ja/power-local-llm/opencode-review)を参照してください。
+- OpenWorkのGitHubリポジトリはどこにあり、どのライセンスが適用されますか？
+- コードはGitHubの[different-ai/openwork](https://github.com/different-ai/openwork)リポジトリにあり、リリースはバージョンごとにタグ付けされています。READMEによると、ee/フォルダー以外はMITライセンス、ee/フォルダーはOpenWork EEライセンスです。GitHubのライセンス検出は、このリポジトリをOtherと表示します。
+- OpenWork Cloudとは何で、いくらですか？
+- OpenWork Cloudは、SSO/SAML、マーケットプレイス、クラウド自動化などのチーム機能を提供する、提供元のホスト型サービスです。2026年12月23日に読み取った料金ページによると、Cloud Freeは5ユーザーまで$0、Teamは1ユーザー月額$10、Enterpriseは1ユーザー月額$25で、任意のアドオンがあります。リリースノートは、サインインが必要なクラウド版を公開のデスクトップアプリと分けています。
+- 紙の上では、無料のMITデスクトップアプリ、50以上のモデルプロバイダー、Ollama対応、共有スキルとMCPサーバー、チーム向けのセルフホスト経路を備えています。開発は活発で、2026年11月3日から12月23日までに18回リリースされ、最新はv0.18.83です。
+- トレードオフは現実的です。いくつかの機能はまだ開発中で、チーム向けコントロールプレーンは別のソース公開型ライセンスの下にあり、第三者による旧バージョンの試用では失敗したタスクが報告され、システム要件とローカルモデルの性能は未確認です。PromptQuorumはこのアプリを試していません。まず重要でないファイルのコピーで試してください。
+- 以下のページは、別の日付が示されている場合を除き、2026年12月23日に読み取りました。
+- [OpenWorkのウェブサイト](https://openworklabs.com) — 機能、比較表、プランについての提供元の説明。
+- [デスクトップ版ページ](https://openworklabs.com/desktop) — アカウント不要のローカルファイル作業、自動化のサインイン、導入方法。
+- [ダウンロードページ](https://openworklabs.com/download) — OSごとのダウンロード。
+- [料金ページ](https://openworklabs.com/pricing) — プラン、価格、アドオン、ライセンスの注記。
+- [ロードマップ](https://openworklabs.com/roadmap) — 機能の状態：準備完了、開発中、近日公開。
+- [Workbotページ](https://openworklabs.com/workbot) — ブラウザチャット、Slack、非公開アルファのエージェント。
+- [プライバシーポリシー](https://openworklabs.com/privacy) — 会社の住所、デスクトップアプリのデータの扱い、委託先、準拠法。
+- [利用規約](https://openworklabs.com/terms) — テレメトリーに関する記述、提供禁止のデータ、準拠法。
+- [サブスクリプション規約](https://openworklabs.com/terms/subscription) — 会社の連絡先住所とEnterprise機能。
+- [Trust Center](https://trust.openworklabs.com) — コンプライアンス表示と再委託先の数。報告書は未読。
+- [OpenWorkのGitHubリポジトリ](https://github.com/different-ai/openwork)、[README](https://github.com/different-ai/openwork#readme)、[LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — プロジェクトの説明、モデル、ライセンスの区分、MCPの設定。
+- [リリースv0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83)と[リリース一覧](https://github.com/different-ai/openwork/releases) — バージョン、日付、ファイル、リリースの頻度。
+- [Y Combinatorの企業ディレクトリ](https://www.ycombinator.com/companies/openwork) — バッチと所在地の掲載。
+- [Homebrewのcaskページ](https://formulae.brew.sh/cask/openwork) — Homebrewでの導入用パッケージ情報。
+- [andrew.ooo のレビュー](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — ライセンスとホスト型の機能レイヤーに関する第三者のコメント（2026年8月）。
+- [プルリクエスト5385](https://github.com/different-ai/openwork/pull/5385) — npmパッケージ「openwork」は別のプロジェクトだという注記。
+- [GIGAZINEの実機レビュー](https://gigazine.net/news/20260404-openwork/) — 旧バージョンの第三者によるWindowsテスト（2026年4月4日）。
+- [PyTorchKRの投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784) — このアプリを別のOpenworkと区別する韓国のコミュニティ投稿（2026年1月22日）。
+- [Composioの比較](https://composio.dev/content/best-claude-cowrk-alternatives) — OpenWorkerは別製品と記載。
+- [UC Strategiesの実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 同じくOpenworkという名前の別アプリの2026年1月のテスト。
+- [OpenWorkerのリポジトリ](https://github.com/andrewyng/openworker)と[accomplish-ai/openworkのリポジトリ](https://github.com/accomplish-ai/openwork) — 名前が似た別のプロジェクト。
+- [Paperclipレビュー](/ja/power-local-llm/paperclip-review) — 自分で用意するAIエージェントのチームをまとめるオープンソースの管理基盤。
+- O OpenWork é um app de desktop gratuito para macOS, Windows e Linux em que agentes de IA trabalham com seus próprios arquivos. Ele é criado sobre o OpenCode e se conecta a modelos na nuvem com suas próprias chaves ou a modelos locais via Ollama. Esta análise se baseia nas páginas do fabricante, no r
+- **O OpenWork é um app de desktop gratuito e de código aberto onde agentes de IA trabalham com seus arquivos, suas chaves de modelos ou modelos locais via Ollama.** Licença MIT; o plano de controle para equipes é de código disponível e pago desde seis usuários.
+- Preço: app de desktop gratuito; OpenWork Cloud Team $10 por usuário por mês, Enterprise $25 por usuário por mês.
+- Fabricante: Different AI, Inc., que atua como OpenWork, San Francisco; a página dele no diretório da Y Combinator o lista no lote Spring 2026.
+- Versão mais recente: v0.18.83, publicada em 23 de dezembro de 2026.
+- Limites e o que a PromptQuorum não conseguiu verificar
+- O trabalho com arquivos locais não exige conta no OpenWork, segundo a página de desktop do fabricante; automações e recursos de equipe compartilhados exigem login.
+- O roteiro do fabricante lista navegador integrado, controle do computador e artefatos ao vivo como prontos, e retomar o trabalho em qualquer dispositivo e um app nativo para iPhone como ainda em construção.
+- As versões saem a cada poucos dias: 18 versões, da v0.18.64 de 3 de novembro de 2026 à v0.18.83 de 23 de dezembro de 2026.
+- O app é feito pela Different AI, Inc., que atua como OpenWork. A política de privacidade informa um endereço em San Francisco, Califórnia, e a página inicial do fabricante declara o apoio da Y Combinator; o [diretório de empresas da Y Combinator](https://www.ycombinator.com/companies/openwork) lista
+- O nome é compartilhado com outros produtos. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, da Accomplish, abordado em um [teste prático da UC Strategies de janeiro de 2026](https://ucstrategies.com/news/is-this
+- **O OpenWork é instalado por um download comum para cada sistema, na página de download do fabricante, e, segundo o fabricante, o trabalho com arquivos locais não exige conta.**
+- A versão v0.18.83 do GitHub, publicada em 23 de dezembro de 2026, lista arquivos .dmg e .zip para macOS (Apple Silicon e Intel), instaladores .exe para Windows (x64 e ARM64) e arquivos AppImage e tar.gz para Linux (x64 e ARM64). A nota de versão do fabricante diz que os instaladores do Windows são a
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [Código-fonte](https://github.com/different-ai/openwork#readme)
+- Compilar do código-fonte: Node 24, pnpm 11 (README)
+- As páginas lidas não informam versão mínima do sistema operacional, RAM nem espaço em disco. O README oferece um prompt para colar em um agente de IA que instala o OpenWork para você; a PromptQuorum não executou esse prompt, o comando do Homebrew nem as etapas de compilação do código-fonte.
+- Chat, Biblioteca e Automações com seus próprios arquivos, em um app de desktop; segundo a página de desktop, o trabalho com arquivos locais não exige conta, mas as Automações exigem login.
+- Um navegador integrado e automação de navegador, que a tabela comparativa do fabricante lista como incluídos.
+- Tarefas agendadas, que a tabela comparativa do fabricante agora lista como incluídas.
+- Pronto segundo o roteiro do fabricante: controle do computador no Mac e no Windows, artefatos ao vivo (painéis que se atualizam sozinhos) e MCP Apps.
+- Ainda em construção ou em breve segundo o roteiro e a página inicial: retomar o trabalho em qualquer dispositivo, uma sugestão de próxima mensagem, ensinar uma tarefa de navegador mostrando uma vez, espaços de trabalho isolados e um app nativo para iPhone.
+- O Workbot, um chat no navegador que também pode responder no Slack com @openwork quando ativado; agentes pessoais personalizados estão em alfa privado e o OpenWork Web é um complemento pago à parte, segundo a [página do Workbot](https://openworklabs.com/workbot) do fabricante.
+- **No modo desktop, o fabricante diz que os arquivos ficam no seu espaço de trabalho, enquanto o provedor de modelos que você escolher recebe o prompt e qualquer conteúdo de arquivo incluído como contexto.**
+- Existem outros caminhos de dados. A política de privacidade nomeia estes subprocessadores: PostHog (análise), Stripe Software, Inc. (pagamentos), Google e GitHub (autenticação) e Daytona (infraestrutura de sandbox para o serviço em nuvem). O site também usa o LinkedIn Insight Tag, um cookie de publi
+- Segundo a política, as conexões do Google Workspace passam pelo OpenWork Cloud Connect, e os envios de arquivos do espaço de trabalho leem localmente os arquivos autorizados e os transferem pelo backend em nuvem. O serviço em nuvem coleta telemetria operacional limitada, que não contém informações p
+- Os workers em nuvem hospedados são opcionais. O MCP do OpenWork é um servidor remoto operado pelo fabricante e exige login.
+- O [Trust Center](https://trust.openworklabs.com) do fabricante lista 26 subprocessadores, entre eles Amazon Web Services, Anthropic, Bitwarden, Cloudflare e Daytona, contra cinco nomeados na política de privacidade. A PromptQuorum não conseguiu saber quais deles se aplicam ao app de desktop.
+- Os termos pedem que os usuários não forneçam informações de saúde protegidas pela HIPAA, números de contas financeiras, números de documentos oficiais de identidade nem dados biométricos. Eles são regidos pela lei de Delaware, com arbitragem individual vinculante em Delaware.
+- **O app de desktop é gratuito; os planos pagos acrescentam recursos de equipe pelo OpenWork Cloud ou por um plano de controle auto-hospedado.** Os preços estão em dólares americanos, sem impostos, e vêm da página de preços, lida em 23 de dezembro de 2026.
+- Segundo o README, tudo fora da pasta ee/ tem licença MIT, inclusive o app de desktop. A pasta ee/ (OpenWork Den) usa a licença OpenWork EE, de código disponível: o uso em produção exige assinatura, exceto até 5 usuários sem recursos Enterprise, uma avaliação de 30 dias e desenvolvimento e testes.
+- A licença proíbe copiar, publicar, distribuir, sublicenciar ou vender o software de ee/, e cada versão passa a MIT no segundo aniversário de sua disponibilidade pública. As versões anteriores continuam sob a Functional Source License (FSL-1.1-MIT). Assim, o plano de controle só é gratuito para auto-
+- Limites e o que a PromptQuorum não conseguiu verificar
+- Não serve: quem precisa de recursos que o fabricante ainda lista como em construção ou em breve, como retomar o trabalho em qualquer dispositivo, espaços de trabalho isolados ou um app nativo para iPhone.
+- Não verificado: a auditoria SOC 2 Type II que a página inicial do fabricante diz estar concluída, e o status SOC 2 e ISO 27001 que o [Trust Center](https://trust.openworklabs.com) dele lista como em conformidade. Os relatórios de auditoria e de teste de intrusão ficam protegidos por acordo de confid
+- Confirmado em parte: o apoio da Y Combinator consta na página inicial do fabricante, e o [diretório da Y Combinator](https://www.ycombinator.com/companies/openwork) lista o OpenWork no lote Spring 2026. A PromptQuorum não leu nenhum termo de investimento.
+- Não verificado: se o endereço de San Francisco é a sede principal. A política de privacidade, os termos e os termos de assinatura informam esse endereço, e a listagem da Y Combinator também indica San Francisco; nenhuma dessas páginas diz como o escritório é usado.
+- Não encontrado: a PromptQuorum não leu listagens em lojas de apps nem avaliações de loja deste app, e a página inicial lista um app nativo para iPhone como ainda em construção.
+- Dado de terceiros: um [teste prático da GIGAZINE de 4 de abril de 2026](https://gigazine.net/gsc_news/en/20260404-openwork) de uma versão anterior no Windows relata que agendamento, uso do navegador e criação de arquivos funcionaram e que digitar no Bloco de Notas falhou, e cita um comentário atribu
+- MIT; agente de terminal, 75+ provedores; base do OpenWork
+- MIT; plano de controle auto-hospedado, equipes de agentes
+- Não. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, da Accomplish (repositório [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), abordado em um [teste prático da UC Strategies de janeiro de 
+- O OpenWork é seguro e legítimo?
+- A PromptQuorum não testou o app e não pode certificá-lo. Pelas páginas lidas: o código é público no GitHub, com versões frequentes; o fabricante é uma empresa identificada, com endereço em San Francisco e listagem no diretório da Y Combinator; e a política de privacidade diz que o app de desktop não
+- O OpenWork é feito pela OpenAI?
+- Nenhum vínculo com a OpenAI aparece nas páginas que a PromptQuorum leu. O fabricante é a Different AI, Inc., que atua como OpenWork, e a OpenAI é um dos provedores de modelos que você pode conectar, inclusive por login do ChatGPT. A PromptQuorum leu as páginas inicial, de desktop, de download, de pr
+- Qual é a diferença entre o OpenWork e o OpenCode?
+- O OpenCode é um agente de programação voltado ao terminal; segundo o README, o OpenWork é um app de desktop construído sobre ele, com interface de chat e biblioteca, automações e compartilhamento em equipe. A [análise do OpenCode](/pt/power-local-llm/opencode-review) descreve a ferramenta de termina
+- Onde fica o repositório do OpenWork no GitHub e qual licença se aplica?
+- O código está no repositório [different-ai/openwork](https://github.com/different-ai/openwork) do GitHub, com versões marcadas por número. Segundo o README, tudo fora da pasta ee/ tem licença MIT, enquanto a pasta ee/ usa a licença OpenWork EE; o detector de licenças do GitHub lista o repositório co
+- O que é o OpenWork Cloud e quanto custa?
+- O OpenWork Cloud é o serviço hospedado do fabricante para recursos de equipe como SSO/SAML, um marketplace e automações na nuvem. Segundo a página de preços, lida em 23 de dezembro de 2026, o Cloud Free custa $0 até 5 usuários, o Team $10 por usuário por mês e o Enterprise $25 por usuário por mês, a
+- No papel, ele oferece um app de desktop MIT gratuito, mais de 50 provedores de modelos, suporte ao Ollama, skills e servidores MCP compartilhados e um caminho de auto-hospedagem para equipes. O desenvolvimento é ativo, com 18 versões entre 3 de novembro e 23 de dezembro de 2026, a mais recente a v0.
+- As concessões são reais. Vários recursos ainda estão em construção, o plano de controle para equipes tem outra licença de código disponível, um teste de terceiros de uma versão anterior relatou uma tarefa que falhou, e os requisitos do sistema e o desempenho de modelos locais não foram verificados. 
+- Todas as páginas abaixo foram lidas em 23 de dezembro de 2026, salvo indicação de outra data.
+- [Site do OpenWork](https://openworklabs.com) — descrição do fabricante sobre recursos, tabela comparativa e planos.
+- [Página de desktop](https://openworklabs.com/desktop) — trabalho com arquivos locais sem conta, login para automações, opções de instalação.
+- [Página de download](https://openworklabs.com/download) — downloads por sistema.
+- [Página de preços](https://openworklabs.com/pricing) — planos, preços, complementos e nota de licença.
+- [Roteiro](https://openworklabs.com/roadmap) — estado dos recursos: pronto, em construção, em breve.
+- [Página do Workbot](https://openworklabs.com/workbot) — chat no navegador, Slack e agentes em alfa privado.
+- [Política de privacidade](https://openworklabs.com/privacy) — endereço da empresa, tratamento de dados do app de desktop, subprocessadores e lei aplicável.
+- [Termos de uso](https://openworklabs.com/terms) — declaração sobre telemetria, dados proibidos e lei aplicável.
+- [Termos de assinatura](https://openworklabs.com/terms/subscription) — endereço de contato da empresa e recursos Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — status de conformidade e número de subprocessadores; relatórios não lidos.
+- [Repositório do OpenWork no GitHub](https://github.com/different-ai/openwork), seu [README](https://github.com/different-ai/openwork#readme) e seu [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — descrição do projeto, modelos, divisão de licenças e configuração do MCP.
+- [Versão v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) e a [lista de versões](https://github.com/different-ai/openwork/releases) — versão, data, arquivos e ritmo de lançamentos.
+- [Diretório de empresas da Y Combinator](https://www.ycombinator.com/companies/openwork) — lote e localização.
+- [Página do cask do Homebrew](https://formulae.brew.sh/cask/openwork) — ficha do pacote para a instalação pelo Homebrew.
+- [Análise do andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — comentários de terceiros sobre licença e a camada de capacidades hospedada, agosto de 2026.
+- [Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — nota de que o pacote npm chamado openwork é outro projeto.
+- [Teste prático da GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — teste de terceiros no Windows de uma versão anterior, 4 de abril de 2026.
+- [Publicação do PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicação da comunidade coreana que separa este app de outro Openwork, 22 de janeiro de 2026.
+- [Comparação da Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indica que o OpenWorker é um produto à parte.
+- [Teste prático da UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — teste de 2026 de outro app que também se chama Openwork.
+- [Repositório do OpenWorker](https://github.com/andrewyng/openworker) e [repositório accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — os outros projetos de nome parecido.
+- [Análise do Paperclip](/pt/power-local-llm/paperclip-review) — plano de controle open source que organiza equipes de agentes de IA que você mesmo traz.
+- OpenWork 是一款免费的桌面应用，支持 macOS、Windows 和 Linux，让 AI 智能体处理您自己的文件。它基于 OpenCode 构建，可使用您自己的密钥连接云端模型，也可通过 Ollama 使用本地模型。本评测依据厂商页面、GitHub 仓库及其发布版本和已发布的报道，阅读日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过该应用。
+- 价格：桌面应用免费；OpenWork Cloud Team 每用户每月 $10，Enterprise 每用户每月 $25。
+- 厂商：Different AI, Inc.（以 OpenWork 名义经营），旧金山；其 Y Combinator 目录页面列为 2026 年春季批次。
+- 最新版本：v0.18.83，发布于 2026 年 12 月 23 日。
+- 根据厂商的桌面版页面，处理本地文件不需要 OpenWork 账户；自动化和团队共享功能需要登录。
+- 厂商路线图把内置浏览器、电脑操作和实时工件列为已就绪，把跨设备接续工作和原生 iPhone 应用列为仍在开发中。
+- 版本每隔几天发布一次：从 2026 年 11 月 3 日的 v0.18.64 到 2026 年 12 月 23 日的 v0.18.83，共 18 个版本。
+- 该应用由 Different AI, Inc.（以 OpenWork 名义经营）开发。其隐私政策给出了加利福尼亚州旧金山的地址，厂商主页声称得到 Y Combinator 支持；[Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork)将 OpenWork 列在 2026 年春季批次，所在地为旧金山。PromptQuorum 没有读到任何投资条款。0.18.83 版发布于 2026 年 12 月 23 日，同一天仓库也有提交，因此开发仍在进行，不适用项目停更警告。
+- 这个名称还被其他产品使用。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。Accomplish 推出的另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，是另一个产品；根据 [Composio 的对比](https://composio.dev/content/best-claude-
+- **OpenWork 可通过厂商下载页面按操作系统正常下载安装，据厂商称，处理本地文件不需要账户。**
+- 2026 年 12 月 23 日发布的 GitHub 版本 v0.18.83 列出了适用于 macOS（Apple Silicon 和 Intel）的 .dmg 和 .zip 文件、适用于 Windows（x64 和 ARM64）的 .exe 安装程序，以及适用于 Linux（x64 和 ARM64）的 AppImage 和 tar.gz 文件。厂商的发布说明称，Windows 安装程序使用 Microsoft Artifact Signing 签名。该版本把公开版、需要登录的云端版和企业版分开，各有自己的更新清单；本评测涵盖公开版应用。
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [源代码](https://github.com/different-ai/openwork#readme)
+- 从源码构建：Node 24、pnpm 11（README）
+- 已阅读的页面没有给出最低操作系统版本、内存或磁盘空间。README 提供了一段可粘贴到 AI 智能体中、让它替您安装 OpenWork 的提示词；PromptQuorum 没有运行该提示词、Homebrew 命令或从源码构建的步骤。
+- 在桌面应用中对您自己的文件使用聊天、资料库和自动化；据桌面版页面，处理本地文件不需要账户，但自动化需要登录。
+- 内置浏览器和浏览器自动化，厂商的对比表将其列为已包含。
+- 厂商路线图列为已就绪：Mac 和 Windows 上的电脑操作、实时工件（自动刷新的仪表板）和 MCP Apps。
+- 路线图和主页列为仍在开发或即将推出：跨设备接续工作、建议的下一条消息、演示一次即可教会的浏览器任务、沙盒工作区和原生 iPhone 应用。
+- Workbot 是浏览器中的聊天，启用后也可在 Slack 中通过 @openwork 回复；个人定制智能体处于私有 alpha 阶段，OpenWork Web 是单独的付费附加项，据厂商的 [Workbot 页面](https://openworklabs.com/workbot)。
+- **在桌面模式下，据厂商称，文件保留在您的工作区，而您选择的模型提供商会收到提示词和作为上下文附带的文件内容。**
+- 还有其他数据路径。隐私政策列出了这些子处理方：PostHog（分析）、Stripe Software, Inc.（支付）、Google 和 GitHub（身份验证）以及 Daytona（云服务的沙盒基础设施）。网站还使用 LinkedIn Insight Tag，这是一种广告 Cookie。
+- 据政策，Google Workspace 连接通过 OpenWork Cloud Connect 进行，上传工作区文件时会在本地读取已授权的文件，并经云端后端传输。云服务收集有限的运营遥测数据，其中不含个人信息或用户内容。
+- 托管的云端工作器是可选的。OpenWork MCP 是由厂商运营的远程服务器，需要登录。
+- 厂商的 [Trust Center](https://trust.openworklabs.com) 列出 26 家下级处理方，包括 Amazon Web Services、Anthropic、Bitwarden、Cloudflare 和 Daytona，而隐私政策只点名了五家。PromptQuorum 无法判断其中哪些适用于桌面应用。
+- 使用条款要求用户不要提供受 HIPAA 保护的健康信息、金融账号、政府身份证件号码或生物识别数据。条款适用特拉华州法律，并约定在特拉华州进行具有约束力的个人仲裁。
+- **桌面应用免费；付费方案通过 OpenWork Cloud 或自托管的控制平面增加团队功能。** 价格以美元计、不含税，来自定价页面，阅读日期为 2026 年 12 月 23 日。
+- 据 README，ee/ 文件夹之外的内容（包括桌面应用）均采用 MIT 许可证。ee/ 文件夹（OpenWork Den）使用 OpenWork EE 许可证，属于源码可见许可：生产使用需要订阅，但不含 Enterprise 功能的最多 5 个用户、30 天评估以及开发和测试除外。
+- 该许可证禁止复制、发布、分发、再许可或出售 ee/ 中的软件，每个版本在公开发布满两周年时转为 MIT。更早的版本仍适用 Functional Source License（FSL-1.1-MIT）。因此，控制平面只有在这些条件范围内才可免费自托管。
+- 不适合：需要厂商仍列为开发中或即将推出的功能的人，例如跨设备接续工作、沙盒工作区或原生 iPhone 应用。
+- 未核实：厂商主页称已完成的 SOC 2 Type II 审计，以及其 [Trust Center](https://trust.openworklabs.com) 列为合规的 SOC 2 和 ISO 27001 状态。那里的审计报告和渗透测试报告受保密协议限制，PromptQuorum 一份也没有读到。
+- 部分确认：厂商主页提到 Y Combinator 的支持，[Y Combinator 目录](https://www.ycombinator.com/companies/openwork)也将 OpenWork 列在 2026 年春季批次。PromptQuorum 没有读到任何投资条款。
+- 未核实：旧金山的地址是否为主要办公地点。隐私政策、使用条款和订阅条款都给出了该地址，Y Combinator 的条目也写着旧金山；这些页面都没有说明该办公室的用途。
+- 未找到：PromptQuorum 没有读到该应用的应用商店页面或商店评分，主页将原生 iPhone 应用列为仍在开发中。
+- 第三方数据点：[GIGAZINE 2026 年 4 月 4 日的实测文章](https://gigazine.net/gsc_news/en/20260404-openwork)在 Windows 上测试了早期版本，报告称计划任务、浏览器使用和文件创建可用，而在记事本中输入失败，并引用了一条归于厂商的评论，称产品尚处早期、粗糙之处很多。PromptQuorum 没有重复这些测试。
+- 不是。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。Accomplish 推出的另一款 Openwork 应用（仓库 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)，见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)），以及据
+- PromptQuorum 没有测试该应用，也无法为其提供认证。根据已阅读的页面：代码在 GitHub 上公开，版本发布频繁；厂商是有名称的公司，有旧金山地址和 Y Combinator 目录条目；隐私政策称桌面应用在正常使用中不传输任何内容，只有您自己发起的错误报告除外。厂商主页声称已完成 SOC 2 Type II 审计；PromptQuorum 没有读到审计报告。会编辑文件的智能体仍可能修改或删除数据，请先从副本开始。
+- 在 PromptQuorum 阅读的页面中，没有出现与 OpenAI 的关联。厂商是 Different AI, Inc.（以 OpenWork 名义经营），OpenAI 只是您可以连接的模型提供商之一，包括通过 ChatGPT 登录。PromptQuorum 阅读了厂商的主页、桌面版、下载、定价、隐私、使用条款、订阅条款、路线图和 Workbot 页面，以及 README 和 Y Combinator 条目。
+- OpenWork 与 OpenCode 有何不同？
+- OpenCode 是面向终端的编程智能体；据 README，OpenWork 是在其基础上构建的桌面应用，增加了聊天和资料库界面、自动化以及团队共享。终端工具请参阅 [OpenCode 评测](/zh/power-local-llm/opencode-review)。
+- OpenWork 的 GitHub 仓库在哪里，适用哪种许可证？
+- 代码位于 GitHub 的 [different-ai/openwork](https://github.com/different-ai/openwork) 仓库，版本按编号打标签。据 README，ee/ 文件夹之外的内容采用 MIT 许可证，而 ee/ 文件夹使用 OpenWork EE 许可证；GitHub 的许可证检测将该仓库显示为 Other。
+- OpenWork Cloud 是厂商的托管服务，提供 SSO/SAML、市场和云端自动化等团队功能。据定价页面（阅读日期为 2026 年 12 月 23 日），Cloud Free 最多 5 个用户 $0，Team 每用户每月 $10，Enterprise 每用户每月 $25，另有可选附加项。发布说明把需要登录的云端版与公开的桌面应用分开。
+- 纸面上，它提供免费的 MIT 桌面应用、50 多个模型提供商、Ollama 支持、共享的技能和 MCP 服务器，以及面向团队的自托管途径。开发活跃，2026 年 11 月 3 日至 12 月 23 日共发布 18 个版本，最新为 v0.18.83。
+- 取舍是实实在在的。若干功能仍在开发中，团队控制平面采用另一种源码可见许可，第三方对早期版本的测试报告了一项失败的任务，系统要求和本地模型性能也未经核实。PromptQuorum 没有测试该应用。请先用非敏感文件的副本试用。
+- 以下页面除另有日期外，均于 2026 年 12 月 23 日阅读。
+- [OpenWork 网站](https://openworklabs.com) — 厂商对功能、对比表和方案的说明。
+- [桌面版页面](https://openworklabs.com/desktop) — 无需账户的本地文件处理、自动化登录、安装方式。
+- [下载页面](https://openworklabs.com/download) — 按操作系统提供的下载。
+- [定价页面](https://openworklabs.com/pricing) — 方案、价格、附加项和许可说明。
+- [路线图](https://openworklabs.com/roadmap) — 功能状态：已就绪、开发中、即将推出。
+- [Workbot 页面](https://openworklabs.com/workbot) — 浏览器聊天、Slack 和私有 alpha 智能体。
+- [隐私政策](https://openworklabs.com/privacy) — 公司地址、桌面应用的数据处理、子处理方和适用法律。
+- [使用条款](https://openworklabs.com/terms) — 遥测声明、禁止提供的数据和适用法律。
+- [订阅条款](https://openworklabs.com/terms/subscription) — 公司联系地址和 Enterprise 功能。
+- [Trust Center](https://trust.openworklabs.com) — 合规列表和下级处理方数量；报告未读。
+- [OpenWork GitHub 仓库](https://github.com/different-ai/openwork)、其 [README](https://github.com/different-ai/openwork#readme) 和 [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — 项目说明、模型、许可证划分和 MCP 设置。
+- [版本 v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) 和[版本列表](https://github.com/different-ai/openwork/releases) — 版本、日期、文件和发布节奏。
+- [Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork) — 批次和所在地条目。
+- [Homebrew cask 页面](https://formulae.brew.sh/cask/openwork) — Homebrew 安装的软件包条目。
+- [andrew.ooo 评测](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — 第三方对许可证和托管能力层的评论，2026 年 8 月。
+- [拉取请求 5385](https://github.com/different-ai/openwork/pull/5385) — 说明名为 openwork 的 npm 包是另一个项目。
+- [GIGAZINE 实测文章](https://gigazine.net/gsc_news/en/20260404-openwork) — 第三方在 Windows 上对早期版本的测试，2026 年 4 月 4 日。
+- [PyTorchKR 帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 韩国社区帖子，把这款应用与另一个 Openwork 区分开，2026 年 1 月 22 日。
+- [Composio 对比](https://composio.dev/content/best-claude-cowrk-alternatives) — 说明 OpenWorker 是独立产品。
+- [UC Strategies 实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 年 1 月对另一款同名 Openwork 应用的测试。
+- [OpenWorker 仓库](https://github.com/andrewyng/openworker)和 [accomplish-ai/openwork 仓库](https://github.com/accomplish-ai/openwork) — 名称相近的其他项目。
+- [Paperclip 评测](/zh/power-local-llm/paperclip-review) — 用来管理您自带 AI 智能体团队的开源控制平面。
+- OpenWork تطبيق مكتبي مجاني لأنظمة macOS وWindows وLinux تعمل فيه وكلاء الذكاء الاصطناعي على ملفاتك الخاصة. هو مبني على OpenCode ويتصل بنماذج سحابية بمفاتيحك الخاصة أو بنماذج محلية عبر Ollama. تستند هذه المراجعة إلى صفحات الجهة المطوّرة ومستودع GitHub وإصداراته وتغطيات منشورة، وقد قُرئت في 23 ديسمبر 
+- OpenWork تطبيق مكتبي مجاني لوكلاء الذكاء الاصطناعي مبني على OpenCode، بمفاتيح نماذجك أو Ollama. نشرح الترخيص والأسعار والخصوصية والقيود.
+- السعر: التطبيق المكتبي مجاني؛ خطة OpenWork Cloud Team بـ $10 لكل مستخدم شهريًا وخطة Enterprise بـ $25 لكل مستخدم شهريًا.
+- الجهة المطوّرة: Different AI, Inc. التي تعمل باسم OpenWork، سان فرانسيسكو؛ وتدرجها صفحتها في دليل Y Combinator ضمن دفعة Spring 2026.
+- أحدث إصدار: v0.18.83، نُشر في 23 ديسمبر 2026.
+- القيود وما لم تتمكن PromptQuorum من التحقق منه
+- العمل على الملفات المحلية لا يتطلب حساب OpenWork بحسب صفحة سطح المكتب لدى الجهة المطوّرة؛ أما الأتمتة وميزات الفريق المشتركة فتتطلب تسجيل الدخول.
+- تُدرج خارطة طريق الجهة المطوّرة المتصفح المدمج والتحكم في الحاسوب والعناصر الحيّة على أنها جاهزة، ومواصلة العمل على أي جهاز وتطبيق iPhone أصلي على أنهما لا يزالان قيد البناء.
+- تصدر الإصدارات كل بضعة أيام: 18 إصدارًا من v0.18.64 في 3 نوفمبر 2026 إلى v0.18.83 في 23 ديسمبر 2026.
+- التطبيق من تطوير Different AI, Inc. التي تعمل باسم OpenWork. تذكر سياسة الخصوصية عنوانًا في سان فرانسيسكو بولاية كاليفورنيا، وتذكر الصفحة الرئيسية للجهة المطوّرة دعم Y Combinator؛ ويُدرج [دليل شركات Y Combinator](https://www.ycombinator.com/companies/openwork) تطبيق OpenWork ضمن دفعة Spring 2026 في 
+- الاسم مشترك مع منتجات أخرى. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. أما تطبيق Openwork آخر من Accomplish، وقد تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer
+- **يُثبَّت OpenWork بتنزيل عادي لكل نظام تشغيل من صفحة التنزيل لدى الجهة المطوّرة، وبحسب الجهة المطوّرة لا يتطلب العمل على الملفات المحلية حسابًا.**
+- يسرد إصدار GitHub v0.18.83، المنشور في 23 ديسمبر 2026، ملفات .dmg و.zip لنظام macOS (Apple Silicon وIntel)، ومثبّتات .exe لنظام Windows (x64 وARM64)، وملفات AppImage وtar.gz لنظام Linux (x64 وARM64). وتذكر ملاحظة الإصدار لدى الجهة المطوّرة أن مثبّتات Windows موقّعة عبر Microsoft Artifact Signing. وي
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [الشيفرة المصدرية](https://github.com/different-ai/openwork#readme)
+- البناء من المصدر: Node 24 وpnpm 11 (README)
+- لا تذكر الصفحات المقروءة حدًا أدنى لإصدار نظام التشغيل ولا الذاكرة ولا مساحة القرص. يقدّم ملف README موجّهًا يمكن لصقه في وكيل ذكاء اصطناعي ليثبّت OpenWork نيابةً عنك؛ ولم تشغّل PromptQuorum هذا الموجّه ولا أمر Homebrew ولا خطوات البناء من المصدر.
+- محادثة ومكتبة وأتمتة على ملفاتك الخاصة في تطبيق مكتبي؛ وبحسب صفحة سطح المكتب لا يتطلب العمل على الملفات المحلية حسابًا، بينما تتطلب الأتمتة تسجيل الدخول.
+- متصفح مدمج وأتمتة للمتصفح، يدرجهما جدول المقارنة لدى الجهة المطوّرة على أنهما مشمولان.
+- المهام المجدولة، ويدرجها جدول المقارنة لدى الجهة المطوّرة الآن على أنها مشمولة.
+- جاهز بحسب خارطة طريق الجهة المطوّرة: التحكم في الحاسوب على Mac وWindows، والعناصر الحيّة (لوحات معلومات تتحدث تلقائيًا)، وMCP Apps.
+- قيد البناء أو قريبًا بحسب خارطة الطريق والصفحة الرئيسية: مواصلة العمل على أي جهاز، واقتراح الرسالة التالية، وتعليم مهمة في المتصفح بعرضها مرة واحدة، ومساحات عمل معزولة، وتطبيق iPhone أصلي.
+- Workbot محادثة في المتصفح يمكنها أيضًا الرد في Slack عبر @openwork عند تفعيله؛ والوكلاء الشخصيون المخصصون في ألفا خاصة، وOpenWork Web إضافة مدفوعة منفصلة، بحسب [صفحة Workbot](https://openworklabs.com/workbot) لدى الجهة المطوّرة.
+- **في وضع سطح المكتب، تقول الجهة المطوّرة إن الملفات تبقى في مساحة عملك، بينما يتلقى مزوّد النماذج الذي تختاره الموجّه وأي محتوى ملفات مُدرج كسياق.**
+- توجد مسارات بيانات أخرى. تسمّي سياسة الخصوصية هذه الجهات الفرعية المعالِجة: PostHog (التحليلات) وStripe Software, Inc. (المدفوعات) وGoogle وGitHub (المصادقة) وDaytona (بنية صندوق الرمل للخدمة السحابية). ويستخدم الموقع أيضًا LinkedIn Insight Tag، وهو ملف تعريف ارتباط إعلاني.
+- بحسب السياسة، تمر اتصالات Google Workspace عبر OpenWork Cloud Connect، وتقرأ عمليات رفع ملفات مساحة العمل الملفات المصرّح بها محليًا وتنقلها عبر الواجهة الخلفية السحابية. وتجمع الخدمة السحابية قياسات تشغيلية محدودة لا تحتوي على معلومات شخصية ولا على محتوى المستخدم.
+- العاملون السحابيون المستضافون اختياريون. وOpenWork MCP خادم بعيد تشغّله الجهة المطوّرة ويتطلب تسجيل الدخول.
+- يسرد [Trust Center](https://trust.openworklabs.com) لدى الجهة المطوّرة 26 جهة فرعية معالِجة، منها Amazon Web Services وAnthropic وBitwarden وCloudflare وDaytona، مقابل خمس مسمّاة في سياسة الخصوصية. ولم تتمكن PromptQuorum من معرفة أيٍّ منها ينطبق على التطبيق المكتبي.
+- تطلب الشروط من المستخدمين عدم تقديم معلومات صحية محمية بموجب HIPAA أو أرقام حسابات مالية أو أرقام هويات حكومية أو بيانات بيومترية. وتخضع لقانون ولاية ديلاوير، مع تحكيم فردي ملزم في ديلاوير.
+- **التطبيق المكتبي مجاني؛ وتضيف الخطط المدفوعة ميزات الفريق عبر OpenWork Cloud أو مستوى تحكم مستضاف ذاتيًا.** الأسعار بالدولار الأمريكي ولا تشمل الضرائب، وهي من صفحة الأسعار التي قُرئت في 23 ديسمبر 2026.
+- بحسب README، كل ما هو خارج مجلد ee/ بترخيص MIT، ومنه التطبيق المكتبي. ويستخدم مجلد ee/ (OpenWork Den) ترخيص OpenWork EE، وهو ترخيص متاح المصدر: يتطلب الاستخدام الإنتاجي اشتراكًا، باستثناء ما يصل إلى 5 مستخدمين دون ميزات Enterprise، وتقييم مدته 30 يومًا، والتطوير والاختبار.
+- يحظر الترخيص نسخ برنامج ee/ أو نشره أو توزيعه أو منح ترخيص من الباطن له أو بيعه، ويتحول كل إصدار إلى MIT في الذكرى السنوية الثانية لإتاحته علنًا. وتبقى الإصدارات الأقدم تحت Functional Source License (FSL-1.1-MIT). لذلك لا يكون مستوى التحكم مجانيًا للاستضافة الذاتية إلا ضمن هذه الشروط.
+- القيود وما لم تتمكن PromptQuorum من التحقق منه
+- غير مناسب: من يحتاج إلى ميزات لا تزال الجهة المطوّرة تدرجها قيد البناء أو قريبًا، مثل مواصلة العمل على أي جهاز أو مساحات العمل المعزولة أو تطبيق iPhone أصلي.
+- لم يُتحقق منه: تدقيق SOC 2 Type II الذي تقول الصفحة الرئيسية للجهة المطوّرة إنه اكتمل، وحالة SOC 2 وISO 27001 التي يدرجها [Trust Center](https://trust.openworklabs.com) لديها على أنها متوافقة. تقارير التدقيق واختبار الاختراق هناك محمية باتفاقية عدم إفصاح، ولم تقرأ PromptQuorum أيًّا منها.
+- مؤكد جزئيًا: دعم Y Combinator مذكور في الصفحة الرئيسية للجهة المطوّرة، ويدرج [دليل Y Combinator](https://www.ycombinator.com/companies/openwork) تطبيق OpenWork ضمن دفعة Spring 2026. لم تقرأ PromptQuorum أي شروط استثمار.
+- لم يُتحقق منه: هل عنوان سان فرانسيسكو هو المقر الرئيسي. تذكر سياسة الخصوصية والشروط وشروط الاشتراك هذا العنوان، ويذكر إدراج Y Combinator سان فرانسيسكو أيضًا؛ ولا تقول أي من هذه الصفحات كيف يُستخدم المكتب.
+- لم يُعثر عليه: لم تقرأ PromptQuorum أي صفحات لهذا التطبيق في متاجر التطبيقات ولا تقييمات متجر، وتدرج الصفحة الرئيسية تطبيق iPhone أصليًا على أنه لا يزال قيد البناء.
+- نقطة بيانات من جهة ثالثة: تفيد [تجربة عملية من GIGAZINE بتاريخ 4 أبريل 2026](https://gigazine.net/gsc_news/en/20260404-openwork) لإصدار أقدم على Windows بأن الجدولة واستخدام المتصفح وإنشاء الملفات عملت وأن الكتابة في Notepad فشلت، وتقتبس تعليقًا منسوبًا إلى الجهة المطوّرة بأن المنتج في مرحلة مبكرة و
+- تطبيق مكتبي MIT؛ Mac وWindows وLinux؛ على OpenCode
+- MIT؛ وكيل طرفية، 75+ مزوّدًا؛ أساس OpenWork
+- MIT؛ مستوى تحكم مستضاف ذاتيًا لفرق الوكلاء
+- لا. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. وتطبيق Openwork آخر من Accomplish (المستودع [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork))، تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-op
+- لم تختبر PromptQuorum التطبيق ولا تستطيع اعتماده. بحسب الصفحات المقروءة: الشيفرة علنية على GitHub مع إصدارات متكررة، والجهة المطوّرة شركة معروفة الاسم لها عنوان في سان فرانسيسكو وإدراج في دليل Y Combinator، وتقول سياسة الخصوصية إن التطبيق المكتبي لا ينقل شيئًا في الاستخدام العادي عدا تقرير خطأ تبدأه
+- هل OpenWork من تطوير OpenAI؟
+- لا تظهر أي صلة بـ OpenAI في الصفحات التي قرأتها PromptQuorum. الجهة المطوّرة هي Different AI, Inc. التي تعمل باسم OpenWork، وOpenAI أحد مزوّدي النماذج الذين يمكنك ربطهم، ومنه عبر تسجيل الدخول بحساب ChatGPT. وقد قرأت PromptQuorum صفحات الجهة المطوّرة: الرئيسية وسطح المكتب والتنزيل والأسعار والخصوصية 
+- ما الفرق بين OpenWork وOpenCode؟
+- OpenCode وكيل برمجة موجّه إلى الطرفية؛ وبحسب README فإن OpenWork تطبيق مكتبي مبني عليه، يضيف واجهة محادثة ومكتبة وأتمتة ومشاركة داخل الفريق. وتصف [مراجعة OpenCode](/ar/power-local-llm/opencode-review) أداة الطرفية.
+- أين مستودع OpenWork على GitHub وأي ترخيص ينطبق؟
+- توجد الشيفرة في مستودع [different-ai/openwork](https://github.com/different-ai/openwork) على GitHub، وتُوسَم الإصدارات برقم كل نسخة. بحسب README، كل ما هو خارج مجلد ee/ بترخيص MIT، بينما يستخدم مجلد ee/ ترخيص OpenWork EE؛ ويعرض كاشف التراخيص في GitHub المستودع بوصفه Other.
+- ما OpenWork Cloud وكم تبلغ تكلفته؟
+- OpenWork Cloud هي الخدمة المستضافة لدى الجهة المطوّرة لميزات الفرق مثل SSO/SAML وسوق إضافات وأتمتة سحابية. بحسب صفحة الأسعار التي قُرئت في 23 ديسمبر 2026، تبلغ Cloud Free ‏$0 لما يصل إلى 5 مستخدمين، وTeam ‏$10 لكل مستخدم شهريًا، وEnterprise ‏$25 لكل مستخدم شهريًا، مع إضافات اختيارية. وتفصل ملاحظات ا
+- على الورق يقدّم تطبيقًا مكتبيًا مجانيًا بترخيص MIT، وأكثر من 50 مزوّد نماذج، ودعم Ollama، ومهارات وخوادم MCP مشتركة، ومسار استضافة ذاتية للفرق. والتطوير نشط، مع 18 إصدارًا بين 3 نوفمبر و23 ديسمبر 2026، آخرها v0.18.83.
+- المقايضات حقيقية. لا تزال عدة ميزات قيد البناء، ومستوى تحكم الفرق تحت ترخيص آخر متاح المصدر، وأفادت تجربة من جهة ثالثة لإصدار أقدم بمهمة فاشلة، ومتطلبات النظام وأداء النماذج المحلية لم يُتحقق منها. لم تختبر PromptQuorum التطبيق. جرّبه أولًا على نسخ من ملفات غير حساسة.
+- قُرئت جميع الصفحات أدناه في 23 ديسمبر 2026 ما لم يُذكر تاريخ آخر.
+- [موقع OpenWork](https://openworklabs.com) — وصف الجهة المطوّرة للميزات وجدول المقارنة والخطط.
+- [صفحة سطح المكتب](https://openworklabs.com/desktop) — العمل على الملفات المحلية دون حساب، وتسجيل الدخول للأتمتة، وخيارات التثبيت.
+- [صفحة التنزيل](https://openworklabs.com/download) — التنزيلات لكل نظام تشغيل.
+- [صفحة الأسعار](https://openworklabs.com/pricing) — الخطط والأسعار والإضافات وملاحظة الترخيص.
+- [خارطة الطريق](https://openworklabs.com/roadmap) — حالة الميزات: جاهز، قيد البناء، قريبًا.
+- [صفحة Workbot](https://openworklabs.com/workbot) — محادثة المتصفح وSlack والوكلاء في ألفا خاصة.
+- [سياسة الخصوصية](https://openworklabs.com/privacy) — عنوان الشركة ومعالجة بيانات التطبيق المكتبي والجهات الفرعية المعالِجة والقانون الحاكم.
+- [شروط الاستخدام](https://openworklabs.com/terms) — بيان القياس عن بُعد والبيانات المحظورة والقانون الحاكم.
+- [شروط الاشتراك](https://openworklabs.com/terms/subscription) — عنوان مراسلة الشركة وميزات Enterprise.
+- [Trust Center](https://trust.openworklabs.com) — قائمة الامتثال وعدد الجهات الفرعية المعالِجة؛ التقارير غير مقروءة.
+- [مستودع OpenWork على GitHub](https://github.com/different-ai/openwork) وملف [README](https://github.com/different-ai/openwork#readme) وملف [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — وصف المشروع والنماذج وتقسيم التراخيص وإعداد MCP.
+- [الإصدار v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83) و[قائمة الإصدارات](https://github.com/different-ai/openwork/releases) — الإصدار والتاريخ والملفات ووتيرة الإصدارات.
+- [دليل شركات Y Combinator](https://www.ycombinator.com/companies/openwork) — الدفعة والموقع.
+- [صفحة cask في Homebrew](https://formulae.brew.sh/cask/openwork) — بيانات الحزمة للتثبيت عبر Homebrew.
+- [مراجعة andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — تعليقات جهة ثالثة على الترخيص وطبقة القدرات المستضافة، أغسطس 2026.
+- [طلب السحب 5385](https://github.com/different-ai/openwork/pull/5385) — ملاحظة أن حزمة npm المسماة openwork مشروع آخر.
+- [تجربة GIGAZINE العملية](https://gigazine.net/gsc_news/en/20260404-openwork) — اختبار جهة ثالثة على Windows لإصدار أقدم، 4 أبريل 2026.
+- [منشور PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — منشور من المجتمع الكوري يميّز هذا التطبيق عن Openwork آخر، 22 يناير 2026.
+- [مقارنة Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — تذكر أن OpenWorker منتج منفصل.
+- [تجربة UC Strategies العملية](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — اختبار في 2026 لتطبيق آخر يحمل الاسم Openwork أيضًا.
+- [مستودع OpenWorker](https://github.com/andrewyng/openworker) و[مستودع accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — المشروعان الآخران بالاسم المشابه.
+- [مراجعة Paperclip](/ar/power-local-llm/paperclip-review) — مستوى تحكم مفتوح المصدر ينظّم فرق وكلاء الذكاء الاصطناعي التي تجلبها بنفسك.
+- OpenWork는 AI 에이전트가 내 파일에서 작업하는 macOS, Windows, Linux용 무료 데스크톱 앱입니다. OpenCode를 기반으로 하며, 직접 마련한 키로 클라우드 모델에 연결하거나 Ollama를 통해 로컬 모델에 연결할 수 있습니다. 이 리뷰는 제작사 페이지, GitHub 저장소와 릴리스, 공개된 기사를 바탕으로 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- 가격: 데스크톱 앱은 무료이며, OpenWork Cloud Team은 사용자당 월 $10, Enterprise는 사용자당 월 $25입니다.
+- 제작사: Different AI, Inc.(OpenWork라는 이름으로 영업), 샌프란시스코. Y Combinator 디렉터리 페이지에는 2026년 봄 배치로 올라 있습니다.
+- 최신 릴리스: v0.18.83, 2026년 12월 23일 공개.
+- 제작사의 데스크톱 페이지에 따르면 로컬 파일 작업에는 OpenWork 계정이 필요 없으며, 자동화와 팀 공유 기능에는 로그인이 필요합니다.
+- 제작사 로드맵은 내장 브라우저, 컴퓨터 제어, 라이브 아티팩트를 준비 완료로, 어느 기기에서든 작업 이어가기와 네이티브 iPhone 앱을 개발 중으로 분류합니다.
+- 릴리스는 며칠에 한 번씩 나옵니다. 2026년 11월 3일의 v0.18.64부터 2026년 12월 23일의 v0.18.83까지 18개입니다.
+- 이 앱은 Different AI, Inc.(OpenWork라는 이름으로 영업)가 만듭니다. 개인정보 처리방침에는 캘리포니아주 샌프란시스코 주소가 있고, 제작사 홈페이지는 Y Combinator의 후원을 내세웁니다. [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치, 샌프란시스코로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다. 0.18.83 버전은 2026년 12월 23일에 공개되었고 같은 날
+- 이 이름은 다른 제품과도 겹칩니다. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. Accomplish의 다른 Openwork 앱은 [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 다뤄진 별개의 제품이고, [Composio의 비교](https://composio.dev/
+- **OpenWork는 제작사 다운로드 페이지에서 운영체제별로 일반 다운로드해 설치하며, 제작사에 따르면 로컬 파일 작업에는 계정이 필요 없습니다.**
+- 2026년 12월 23일에 공개된 GitHub 릴리스 v0.18.83에는 macOS(Apple Silicon 및 Intel)용 .dmg와 .zip, Windows(x64 및 ARM64)용 .exe 설치 파일, Linux(x64 및 ARM64)용 AppImage와 tar.gz가 있습니다. 제작사의 릴리스 노트에 따르면 Windows 설치 파일은 Microsoft Artifact Signing으로 서명됩니다. 이 릴리스는 공개용 빌드, 로그인이 필요한 클라우드용 빌드, 엔터프라이즈용 빌드를 나누며 각각 별도의 업데이트 매니페스트를 갖습
+- [Homebrew](https://formulae.brew.sh/cask/openwork)
+- brew install --cask openwork
+- [소스 코드](https://github.com/different-ai/openwork#readme)
+- 소스에서 빌드: Node 24, pnpm 11(README)
+- 읽은 페이지에는 최소 운영체제 버전, RAM, 디스크 용량이 나와 있지 않습니다. README에는 AI 에이전트에 붙여 넣어 OpenWork를 대신 설치하게 하는 프롬프트가 있으며, PromptQuorum은 그 프롬프트, Homebrew 명령, 소스 빌드 절차를 실행하지 않았습니다.
+- 내 파일을 대상으로 한 채팅, 라이브러리, 자동화를 데스크톱 앱에서 제공합니다. 데스크톱 페이지에 따르면 로컬 파일 작업에는 계정이 필요 없지만 자동화에는 로그인이 필요합니다.
+- 내장 브라우저와 브라우저 자동화. 제작사의 비교표는 이를 포함으로 표시합니다.
+- 예약 작업. 제작사의 비교표는 현재 이를 포함으로 표시합니다.
+- 제작사 로드맵에서 준비 완료로 표시된 것: Mac과 Windows의 컴퓨터 제어, 라이브 아티팩트(자동으로 갱신되는 대시보드), MCP Apps.
+- 로드맵과 홈페이지에서 개발 중이거나 곧 공개로 표시된 것: 어느 기기에서든 작업 이어가기, 다음 메시지 제안, 브라우저 작업을 한 번 보여 주어 가르치기, 샌드박스 작업 공간, 네이티브 iPhone 앱.
+- Workbot은 브라우저에서 쓰는 채팅으로, 활성화하면 Slack에서 @openwork로도 답할 수 있습니다. 개인용 맞춤 에이전트는 비공개 알파이고 OpenWork Web은 별도 유료 부가 기능입니다(제작사의 [Workbot 페이지](https://openworklabs.com/workbot) 기준).
+- **데스크톱 모드에서는 제작사에 따르면 파일이 내 작업 공간에 머물고, 선택한 모델 제공업체가 프롬프트와 컨텍스트로 포함된 파일 내용을 받습니다.**
+- 다른 데이터 경로도 있습니다. 개인정보 처리방침은 다음 하위 처리자를 명시합니다. PostHog(분석), Stripe Software, Inc.(결제), Google과 GitHub(인증), Daytona(클라우드 서비스용 샌드박스 인프라). 웹사이트는 광고용 쿠키인 LinkedIn Insight Tag도 사용합니다.
+- 방침에 따르면 Google Workspace 연결은 OpenWork Cloud Connect를 거치며, 작업 공간 파일 업로드는 허가된 파일을 로컬에서 읽어 클라우드 백엔드를 통해 전송합니다. 클라우드 서비스는 제한된 운영 텔레메트리를 수집하며 여기에는 개인 정보나 사용자 콘텐츠가 없다고 합니다.
+- 호스팅되는 클라우드 워커는 선택 사항입니다. OpenWork MCP는 제작사가 운영하는 원격 서버이며 로그인이 필요합니다.
+- 제작사의 [Trust Center](https://trust.openworklabs.com)는 Amazon Web Services, Anthropic, Bitwarden, Cloudflare, Daytona 등 26개의 재위탁 업체를 나열하며, 개인정보 처리방침에 명시된 5곳보다 많습니다. 이 중 어느 곳이 데스크톱 앱에 해당하는지는 PromptQuorum이 알 수 없었습니다.
+- 이용약관은 사용자에게 HIPAA 보호 대상 건강 정보, 금융 계좌 번호, 정부 발급 신분증 번호, 생체 정보를 제공하지 말라고 요구합니다. 준거법은 델라웨어주 법이며, 델라웨어에서의 구속력 있는 개별 중재가 정해져 있습니다.
+- **데스크톱 앱은 무료이고, 유료 요금제는 OpenWork Cloud 또는 직접 호스팅하는 제어 플레인으로 팀 기능을 더합니다.** 가격은 미국 달러이며 세금 별도이고, 2026년 12월 23일에 읽은 요금 페이지 기준입니다.
+- README에 따르면 ee/ 폴더 밖의 모든 것은 데스크톱 앱을 포함해 MIT 라이선스입니다. ee/ 폴더(OpenWork Den)는 소스 공개형인 OpenWork EE 라이선스를 쓰며, 프로덕션 사용에는 구독이 필요합니다. 예외는 Enterprise 기능을 쓰지 않는 5명까지의 사용자, 30일 평가, 개발과 테스트입니다.
+- 이 라이선스는 ee/ 소프트웨어의 복사, 게시, 배포, 재라이선스, 판매를 금지하며, 각 버전은 공개 2주년에 MIT로 전환됩니다. 이전 버전은 Functional Source License(FSL-1.1-MIT)를 그대로 따릅니다. 따라서 제어 플레인을 무료로 직접 호스팅할 수 있는 것은 이 조건 안에서만입니다.
+- 맞지 않는 경우: 제작사가 아직 개발 중이거나 곧 공개로 표시한 기능, 예를 들어 어느 기기에서든 작업 이어가기, 샌드박스 작업 공간, 네이티브 iPhone 앱이 필요한 경우.
+- 확인하지 못함: 제작사 홈페이지가 완료되었다고 밝히는 SOC 2 Type II 감사, 그리고 [Trust Center](https://trust.openworklabs.com)가 준수로 표시하는 SOC 2와 ISO 27001 상태. 그곳의 감사 보고서와 침투 테스트 보고서는 비밀유지계약 뒤에 있으며, PromptQuorum은 어느 것도 읽지 않았습니다.
+- 부분적으로 확인됨: Y Combinator의 후원은 제작사 홈페이지에 적혀 있고, [Y Combinator 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다.
+- 확인하지 못함: 샌프란시스코 주소가 본사인지 여부. 개인정보 처리방침, 이용약관, 구독 약관이 이 주소를 제시하고 Y Combinator 항목도 샌프란시스코로 적고 있지만, 어느 페이지도 그 사무실의 용도는 설명하지 않습니다.
+- 찾지 못함: PromptQuorum은 이 앱의 앱 스토어 등록 정보나 스토어 평점을 읽지 않았으며, 홈페이지는 네이티브 iPhone 앱을 아직 개발 중으로 표시합니다.
+- 제3자 사례: [GIGAZINE의 2026년 4월 4일 실사용 기사](https://gigazine.net/gsc_news/en/20260404-openwork)는 Windows에서 이전 버전을 시험해 예약 실행, 브라우저 사용, 파일 생성은 동작했고 메모장 입력은 실패했다고 전하며, 제작사의 것으로 알려진 댓글을 인용해 제품이 아직 초기 단계라 거친 부분이 많다고 적습니다. PromptQuorum은 이 테스트를 재현하지 않았습니다.
+- MIT; 에이전트 팀용 자체 호스팅 제어 플레인
+- 아니요. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. Accomplish의 다른 Openwork 앱(저장소 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork), [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwo
+- PromptQuorum은 이 앱을 테스트하지 않았으며 보증할 수 없습니다. 읽은 페이지로 알 수 있는 것은 다음과 같습니다. 코드는 GitHub에 공개되어 있고 릴리스가 잦으며, 제작사는 이름이 알려진 회사로 샌프란시스코 주소와 Y Combinator 디렉터리 항목이 있고, 개인정보 처리방침에 따르면 데스크톱 앱은 평소 사용에서 직접 시작하는 버그 보고 외에는 아무것도 전송하지 않습니다. 제작사 홈페이지는 SOC 2 Type II 감사 완료를 내세우지만 PromptQuorum은 감사 보고서를 읽지 않았습니다. 파일을 편집하는 에이전
+- OpenWork는 OpenAI가 만든 것인가요?
+- PromptQuorum이 읽은 페이지에는 OpenAI와의 관계가 나오지 않습니다. 제작사는 Different AI, Inc.(OpenWork라는 이름으로 영업)이며, OpenAI는 ChatGPT 로그인을 포함해 연결할 수 있는 모델 제공업체 중 하나입니다. PromptQuorum이 읽은 것은 제작사의 홈페이지, 데스크톱, 다운로드, 요금, 개인정보, 이용약관, 구독 약관, 로드맵, Workbot 페이지와 README, Y Combinator 항목입니다.
+- OpenWork와 OpenCode는 무엇이 다른가요?
+- OpenCode는 터미널 중심의 코딩 에이전트이고, README에 따르면 OpenWork는 그 위에 만든 데스크톱 앱으로 채팅과 라이브러리 화면, 자동화, 팀 공유를 더했습니다. 터미널 도구는 [OpenCode 리뷰](/ko/power-local-llm/opencode-review)를 참고하세요.
+- OpenWork GitHub 저장소는 어디에 있고 어떤 라이선스가 적용되나요?
+- 코드는 GitHub의 [different-ai/openwork](https://github.com/different-ai/openwork) 저장소에 있으며 릴리스는 버전별로 태그가 붙습니다. README에 따르면 ee/ 폴더 밖은 MIT 라이선스이고, ee/ 폴더는 OpenWork EE 라이선스를 씁니다. GitHub의 라이선스 감지는 이 저장소를 Other로 표시합니다.
+- OpenWork Cloud는 무엇이고 얼마인가요?
+- OpenWork Cloud는 SSO/SAML, 마켓플레이스, 클라우드 자동화 같은 팀 기능을 제공하는 제작사의 호스팅 서비스입니다. 2026년 12월 23일에 읽은 요금 페이지에 따르면 Cloud Free는 5명까지 $0, Team은 사용자당 월 $10, Enterprise는 사용자당 월 $25이며 선택형 부가 기능이 있습니다. 릴리스 노트는 로그인이 필요한 클라우드 빌드를 공개 데스크톱 앱과 구분합니다.
+- 문서상으로는 무료 MIT 데스크톱 앱, 50개 이상의 모델 제공업체, Ollama 지원, 공유 스킬과 MCP 서버, 팀용 자체 호스팅 경로를 갖췄습니다. 개발은 활발해서 2026년 11월 3일부터 12월 23일까지 18개 릴리스가 나왔고 최신은 v0.18.83입니다.
+- 절충점은 분명합니다. 일부 기능은 아직 개발 중이고, 팀 제어 플레인은 다른 소스 공개형 라이선스 아래에 있으며, 제3자가 이전 버전을 시험했을 때 실패한 작업이 보고되었고, 시스템 요구 사항과 로컬 모델 성능은 확인되지 않았습니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 민감하지 않은 파일의 복사본으로 먼저 써 보세요.
+- 아래 페이지는 다른 날짜가 표시된 경우를 제외하고 모두 2026년 12월 23일에 읽었습니다.
+- [OpenWork 웹사이트](https://openworklabs.com) — 기능, 비교표, 요금제에 대한 제작사의 설명.
+- [데스크톱 페이지](https://openworklabs.com/desktop) — 계정 없는 로컬 파일 작업, 자동화 로그인, 설치 방법.
+- [다운로드 페이지](https://openworklabs.com/download) — 운영체제별 다운로드.
+- [요금 페이지](https://openworklabs.com/pricing) — 요금제, 가격, 부가 기능, 라이선스 안내.
+- [로드맵](https://openworklabs.com/roadmap) — 기능 상태: 준비 완료, 개발 중, 곧 공개.
+- [Workbot 페이지](https://openworklabs.com/workbot) — 브라우저 채팅, Slack, 비공개 알파 에이전트.
+- [개인정보 처리방침](https://openworklabs.com/privacy) — 회사 주소, 데스크톱 앱의 데이터 처리, 하위 처리자, 준거법.
+- [이용약관](https://openworklabs.com/terms) — 텔레메트리 관련 설명, 제공 금지 데이터, 준거법.
+- [구독 약관](https://openworklabs.com/terms/subscription) — 회사 연락처 주소와 Enterprise 기능.
+- [Trust Center](https://trust.openworklabs.com) — 컴플라이언스 표시와 재위탁 업체 수. 보고서는 읽지 않음.
+- [OpenWork GitHub 저장소](https://github.com/different-ai/openwork), [README](https://github.com/different-ai/openwork#readme), [LICENSE](https://github.com/different-ai/openwork/blob/dev/LICENSE) — 프로젝트 설명, 모델, 라이선스 구분, MCP 설정.
+- [릴리스 v0.18.83](https://github.com/different-ai/openwork/releases/tag/v0.18.83)과 [릴리스 목록](https://github.com/different-ai/openwork/releases) — 버전, 날짜, 파일, 릴리스 주기.
+- [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork) — 배치와 소재지 항목.
+- [Homebrew cask 페이지](https://formulae.brew.sh/cask/openwork) — Homebrew 설치용 패키지 정보.
+- [andrew.ooo 리뷰](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — 라이선스와 호스팅 기능 계층에 대한 제3자 의견, 2026년 8월.
+- [풀 리퀘스트 5385](https://github.com/different-ai/openwork/pull/5385) — npm 패키지 openwork가 다른 프로젝트라는 안내.
+- [GIGAZINE 실사용 기사](https://gigazine.net/gsc_news/en/20260404-openwork) — 이전 버전에 대한 제3자의 Windows 테스트, 2026년 4월 4일.
+- [PyTorchKR 글](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 이 앱을 다른 Openwork와 구분하는 한국 커뮤니티 글, 2026년 1월 22일.
+- [Composio 비교](https://composio.dev/content/best-claude-cowrk-alternatives) — OpenWorker가 별도 제품이라고 설명.
+- [UC Strategies 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 같은 Openwork라는 이름의 다른 앱을 2026년 1월에 시험한 기사.
+- [OpenWorker 저장소](https://github.com/andrewyng/openworker)와 [accomplish-ai/openwork 저장소](https://github.com/accomplish-ai/openwork) — 이름이 비슷한 다른 프로젝트.
+- [Paperclip 리뷰](/ko/power-local-llm/paperclip-review) — 직접 가져온 AI 에이전트 팀을 정리하는 오픈소스 제어 플레인.

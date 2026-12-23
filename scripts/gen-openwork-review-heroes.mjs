@@ -27,7 +27,7 @@ const L = {
   zh: { hl: ['处理本地文件的免费 AI 智能体', '自带密钥或 Ollama 本地模型', '桌面应用 MIT，团队功能另计'], price: '价格', priceV: '免费增值', lic: '许可证', licV: 'MIT（桌面应用）', plat: '支持平台', platV: 'macOS、Windows、Linux', footer: 'PromptQuorum 指南' },
   pt: { hl: ['Agente de IA de desktop gratuito', 'Suas chaves ou modelos locais via Ollama', 'App MIT, recursos de equipe à parte'], price: 'Preço', priceV: 'Freemium', lic: 'Licença', licV: 'MIT (app de desktop)', plat: 'Plataformas', platV: 'macOS, Windows, Linux', footer: 'Guia PromptQuorum' },
   ar: { hl: ['وكيل ذكاء اصطناعي مجاني لملفاتك', 'مفاتيحك أو نماذج محلية عبر Ollama', 'التطبيق MIT وميزات الفرق منفصلة'], price: 'السعر', priceV: 'مجاني + خطط مدفوعة', lic: 'الترخيص', licV: 'MIT (التطبيق المكتبي)', plat: 'المنصات', platV: 'macOS وWindows وLinux', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['내 파일에서 작동하는 무료 AI 에이전트', '내 키 또는 Ollama 로컬 모델', '앱은 MIT, 팀 기능은 별도'], price: '가격', priceV: '프리미엄', lic: '라이선스', licV: 'MIT(데스크톱 앱)', plat: '플랫폼', platV: 'macOS, Windows, Linux', footer: 'PromptQuorum 가이드' },
+  ko: { hl: ['내 파일용 무료 AI 에이전트', '내 키 또는 Ollama 로컬 모델', '앱은 MIT, 팀 기능은 별도'], price: '가격', priceV: '프리미엄', lic: '라이선스', licV: 'MIT(데스크톱 앱)', plat: '플랫폼', platV: 'macOS, Windows, Linux', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
