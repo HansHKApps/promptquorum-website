@@ -1,7 +1,7 @@
 // Renders title-only 1200x675 heroes for the Alibaba vs Tencent GPU page (2026-12-23 refresh).
 // The old heroes carried July 2026 prices and an unsupported Qwen attribution, so they are replaced.
 // Titles are the pricing and qwen-performance section titles of the article, copied here.
-// Usage: node scripts/gen-alibaba-tencent-gpu-title-heroes.mjs
+// Usage: node scripts/gen-alibaba-tencent-gpu-title-heroes.mjs   (ONLY=zh:pricing renders a single hero; the zh pricing title breaks before 阿里云)
 import path from 'node:path'
 import { chromium } from 'playwright'
 import sharp from 'sharp'
@@ -63,13 +63,14 @@ body{width:1200px;height:675px;overflow:hidden;background:#674ea7;color:#fff;fon
 main{height:100%;display:flex;flex-direction:column;justify-content:center;padding:60px 80px}
 h1{font-size:68px;font-weight:700;line-height:1.3;text-wrap:balance}
 footer{position:absolute;bottom:36px;inset-inline-end:80px;font-size:22px;color:#ece8f6}
-</style></head><body><main><h1>${esc(title)}</h1></main><footer dir="ltr">promptquorum.com</footer></body></html>`
+</style></head><body><main><h1>${esc(title).replace('价格对比：阿里云', '价格对比：<br>阿里云')}</h1></main><footer dir="ltr">promptquorum.com</footer></body></html>`
 
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1200, height: 675 } })
 const problems = []
 for (const [key, name] of HEROES) {
   for (const lang of LANGS) {
+    if (process.env.ONLY && process.env.ONLY !== lang + ':' + key) continue
     const title = TITLES[lang][key]
     await page.setContent(html(lang, title), { waitUntil: 'load' })
     await page.evaluate(() => document.fonts.ready)
