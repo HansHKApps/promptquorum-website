@@ -2109,6 +2109,11 @@
     "urlSlug": "diffusionbear-review",
     "url": "/power-local-llm/diffusionbear-review"
   },
+  "amuse": {
+    "cluster": "power-local-llm",
+    "urlSlug": "amuse-review",
+    "url": "/power-local-llm/amuse-review"
+  },
   "phosphene": {
     "cluster": "power-local-llm",
     "urlSlug": "phosphene-review",

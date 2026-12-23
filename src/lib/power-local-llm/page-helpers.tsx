@@ -1545,6 +1545,7 @@ const HUB_THEMES: Array<{
       'local-llm-images-video-compared',
       'diffusionbee-review',
       'diffusionbear-review',
+      'amuse-review',
       'phosphene-review',
       'easy-diffusion-review',
       'stable-diffusion-forge-review',

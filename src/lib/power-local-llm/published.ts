@@ -910,6 +910,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'vanta-client-review',
   // DiffusionBear review (Image & Video Generation, free MIT image studio for Apple silicon Macs on MLX) — 2026-12-07
   'diffusionbear-review',
+  // Amuse review (Image & Video Generation, free Windows studio for local image, video, audio and text generation on NVIDIA/AMD/Intel GPUs and Ryzen AI NPUs) — 2026-12-23
+  'amuse-review',
   'phosphene-review',
   'llm-radar-review',
   'docsgpt-review',
