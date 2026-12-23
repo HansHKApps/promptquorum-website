@@ -1023,6 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Also runs models on phone': 'No',
           },
         ],
+        note: 'Liquid Apollo: LFM3 per the App Store release notes for version 2.3.0, read on 23 December 2026.',
         callouts: [
           {
             type: 'warning',
@@ -2403,6 +2404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Lokale Modelle am Telefon': 'Nein',
           },
         ],
+        note: 'Liquid Apollo: LFM3 laut den App-Store-Versionshinweisen zu 2.3.0, gelesen am 23. Dezember 2026.',
         callouts: [
           {
             type: 'warning',
@@ -3783,6 +3785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Modèles aussi sur le téléphone': 'Non',
           },
         ],
+        note: 'Liquid Apollo : LFM3 selon les notes de version 2.3.0 de l\'App Store, lues le 23 décembre 2026.',
         callouts: [
           {
             type: 'warning',
@@ -5163,6 +5166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'スマホ上でもモデルを動かせるか': 'いいえ',
           },
         ],
+        note: 'Liquid Apollo：LFM3はApp Storeのバージョン2.3.0のリリースノートによる（2026年12月23日に読み取り）。',
         callouts: [
           {
             type: 'warning',
@@ -6212,6 +6216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[MLXHub](/zh/power-local-llm/mlxhub-review)', '连接到': '在你的Wi-Fi上提供模型服务（Plus）', '是否也能在手机上运行模型': '能' },
           { '应用': '[Nekoni](/zh/power-local-llm/nekoni-review)', '连接到': '你自己电脑上的智能体', '是否也能在手机上运行模型': '不能' },
         ],
+        note: 'Liquid Apollo：LFM3 依据 App Store 的 2.3.0 版本说明（2026 年 12 月 23 日阅读）。',
         callouts: [
           {
             type: 'warning',
@@ -7168,7 +7173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              'Elige una app de chat, descarga un modelo que quepa en tu iPhone y reserva el resto de las apps de esta guía para tareas especiales como documentos, voz o un servidor doméstico. Los precios proceden de las reseñas enlazadas y de las páginas de las tiendas y pueden cambiar; consulta la tienda antes de comprar. Los precios en tu país pueden variar según impuestos locales.',
+              'Elige una app de chat, descarga un modelo que quepa en tu iPhone y reserva el resto de las apps de esta guía para tareas especiales como documentos, voz o un servidor doméstico. Los precios proceden de las reseñas enlazadas y de las páginas de las tiendas y pueden cambiar; consulta la tienda antes de comprar. Precios en dólares estadounidenses; los precios en tu país pueden variar según impuestos locales.',
           },
         ],
         items: [
@@ -7481,6 +7486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'También ejecuta modelos en el teléfono': 'No',
           },
         ],
+        note: 'Liquid Apollo: LFM3 según las notas de la versión 2.3.0 de la App Store, leídas el 23 de diciembre de 2026.',
         callouts: [
           {
             type: 'warning',
@@ -8861,6 +8867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Também roda modelos no celular': 'Não',
           },
         ],
+        note: 'Liquid Apollo: LFM3 segundo as notas da versão 2.3.0 da App Store, lidas em 23 de dezembro de 2026.',
         callouts: [
           {
             type: 'warning',
@@ -10241,6 +10248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'يشغّل نماذج على الهاتف أيضاً': 'لا',
           },
         ],
+        note: 'Liquid Apollo: LFM3 بحسب ملاحظات الإصدار 2.3.0 في App Store، قُرئت في 23 ديسمبر 2026.',
         callouts: [
           {
             type: 'warning',
@@ -11621,6 +11629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '휴대폰에서도 모델 실행': '아니요',
           },
         ],
+        note: 'Liquid Apollo: LFM3는 App Store의 2.3.0 릴리스 노트에 따름(2026년 12월 23일에 읽음).',
         callouts: [
           {
             type: 'warning',
