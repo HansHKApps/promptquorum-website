@@ -72,6 +72,14 @@
     "src/lib/power-local-llm/articles/best-rag-tools-for-business-documents.ts": {
       "reason": "All dollar amounts are vendor-billed USD prices: AnythingLLM Cloud at 50 and 99 USD per month and Dify Cloud at 590 and 1,590 USD per workspace per year, billed by the vendors in USD only; no hardware, shop or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/vast-ai-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD GPU rental rates and credit deposits set by Vast.ai (CLI-page floors, minimum deposit), one dated third-party RTX 4090 offer snapshot from aliteq and one dated note.com download-fee example (106 GB, $4.14, as shown in that note's log), all billed in US dollars; every locale states that prices on the page are in US dollars; no hardware, shop or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/best-cloud-gpu-providers.ts": {
+      "reason": "All dollar amounts are vendor-billed USD list prices: Runpod, Vast.ai, Clore.ai, Novita, DigitalOcean, Vultr and Database Mart GPU rental and per-token rates; EUR, JPY and KRW prices kept in the provider's own currency; no hardware retail prices.",
+      "date": "2026-12-23"
     }
   }
 }

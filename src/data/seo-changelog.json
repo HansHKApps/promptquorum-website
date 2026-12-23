@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -128378,6 +128378,430 @@
       "clicks": 10,
       "ctr": 0.003927729772191673,
       "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "85177298-4fe7-47b9-aee2-a2662250c853",
+    "slug": "/local-llms/best-cpu-only-llm",
+    "date": "2026-12-23T07:28:20.164Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "CPU-Only LLM 2026: Phi-4 Mini Est. 15–25 tok/s, No GPU",
+        "new": "CPU-Only LLM 2026: Phi-4 Mini Est. 15–32 tok/s, No GPU"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-25 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.",
+        "new": "Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-32 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM solo CPU 2026: Phi-4 Mini est. 15–25 tok/s, sin GPU",
+        "new": "LLM solo CPU 2026: Phi-4 Mini est. 15–32 tok/s, sin GPU"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-25 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM.",
+        "new": "Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-32 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "LLM على CPU فقط 2026: Phi-4 Mini بتقدير 15–25 tok/s",
+        "new": "LLM على CPU فقط 2026: Phi-4 Mini بتقدير 15–32 tok/s"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-25 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM.",
+        "new": "أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-32 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM só com CPU 2026: Phi-4 Mini est. 15–25 tok/s, sem GPU",
+        "new": "LLM só com CPU 2026: Phi-4 Mini est. 15–32 tok/s, sem GPU"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-25 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária.",
+        "new": "Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-32 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "CPU-LLM 2026: Phi-4 Mini geschätzt 15–25 Tok/s, ohne GPU",
+        "new": "CPU-LLM 2026: Phi-4 Mini geschätzt 15–32 Tok/s, ohne GPU"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–25 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf.",
+        "new": "Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–32 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LLM sur CPU 2026 : Phi-4 Mini est. 15–25 tok/s, sans GPU",
+        "new": "LLM sur CPU 2026 : Phi-4 Mini est. 15–32 tok/s, sans GPU"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-25 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse.",
+        "new": "Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-32 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "CPU専用LLM：Phi-4 Mini推定15～25トークン/秒",
+        "new": "CPU専用LLM：Phi-4 Mini推定15～32トークン/秒"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～25トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。",
+        "new": "GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～32トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "无GPU跑LLM：Phi-4 Mini估算15–25 tok/s",
+        "new": "无GPU跑LLM：Phi-4 Mini估算15–32 tok/s"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "无需GPU也能跑大模型：Phi-4 Mini估算15-25 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。",
+        "new": "无需GPU也能跑大模型：Phi-4 Mini估算15-32 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s",
+        "new": "CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내.",
+        "new": "GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내."
+      }
+    ],
+    "reason": "Batch 5 refresh: CPU-only env vars (ROCm), newer/MoE models section, 15-32 tok/s headline aligned with table",
+    "queries": [
+      "cpu llm",
+      "cpu only llm",
+      "llm on cpu",
+      "cpu based llm"
+    ],
+    "baseline": {
+      "position": 5.94,
+      "impressions": 24839,
+      "clicks": 660,
+      "ctr": 0.026571117999919482,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7ae094dc-0229-4637-84f9-11ab6b57c415",
+    "slug": "/local-llms/fastest-local-llms-low-end-pcs",
+    "date": "2026-12-23T07:34:46.584Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Fastest local AI model with no GPU: Qwen3 1.7B at an estimated 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB.",
+        "new": "Among the fastest local AI models with no GPU: Qwen3 1.7B, est. 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El LLM local más rápido sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB.",
+        "new": "De los LLM locales más rápidos sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أسرع LLM محلي بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لذاكرة 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت.",
+        "new": "من أسرع LLM محلية بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لرام 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Schnellstes lokales LLM ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Modelle für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB.",
+        "new": "Eines der schnellsten lokalen LLMs ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LLM local le plus rapide sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Choix pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go.",
+        "new": "Un des LLM locaux les plus rapides sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "低スペックPC向け最速ローカルLLM（2026）：GPU不要",
+        "new": "軽量ローカルLLM（2026）：低スペックPC・GPU不要で最速"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUなしで最速のローカルLLMはQwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。",
+        "new": "GPUなしで最速クラスの軽量ローカルLLM：Qwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "低配电脑无GPU最快的本地LLM：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。",
+        "new": "低配电脑无GPU下速度最快的本地LLM之一：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "저사양 PC용 가장 빠른 로컬 LLM: CPU 전용, GPU 불필요. Qwen3 1.7B 추정 초당 25–40 토큰, RAM 4–16GB 추천 모델과 RAM 2GB 로컬 RAG.",
+        "new": "저사양 PC용 가장 빠른 선택지 중 하나: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG."
+      }
+    ],
+    "reason": "Batch 5 refresh: JA 軽量/GPUなし title+meta, KO 最小 사양 meta, scoped 'fastest' meta claims in all locales, 5 new FAQs, independent benchmark items",
+    "queries": [
+      "fastest local llm",
+      "local llm for low end pc",
+      "fastest local ai",
+      "軽量llm",
+      "ローカルllm 軽量"
+    ],
+    "baseline": {
+      "position": 7.49,
+      "impressions": 33727,
+      "clicks": 381,
+      "ctr": 0.011296587303940463,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "11e4d1bf-0adc-4832-beb2-9dc8f5fc72fc",
+    "slug": "/power-local-llm/rin-chat-review",
+    "date": "2026-12-23T07:41:46.521Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Rin Chat review: free Windows and Linux roleplay app with encrypted cards, game-master dice and a card forge, using Ollama or any API. Limits inside.",
+        "new": "Rin Chat review: free Windows and Linux roleplay app that opens SillyTavern cards. Unsigned installer, mandatory usage stats, closed source. Limits inside."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Rin Chat : application de bureau gratuite pour le jeu de rôle IA",
+        "new": "Avis sur Rin Chat : application de bureau gratuite pour le jeu de rôle IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Rin Chat : application gratuite de jeu de rôle IA",
+        "new": "Avis sur Rin Chat : application gratuite de jeu de rôle IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Rin Chat : application gratuite de jeu de rôle pour Windows et Linux, cartes chiffrées, dés de maître du jeu et forge de cartes, avec Ollama.",
+        "new": "Avis sur Rin Chat : app gratuite de jeu de rôle (Windows, Linux) ouvrant les cartes SillyTavern. Installateur non signé, statistiques imposées, limites."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Rin Chat レビュー：無料のAIロールプレイデスクトップアプリ",
+        "new": "Rin Chat レビュー：無料のAIロールプレイアプリ"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Rin Chat: تطبيق لعب أدوار مجاني بالذكاء الاصطناعي",
+        "new": "مراجعة Rin Chat: لعب أدوار مجاني بالذكاء الاصطناعي"
+      }
+    ],
+    "reason": "Batch 5 refresh: version 1.1.9, EN/FR meta for safety and SillyTavern queries, JA/AR seoTitle budgets, FR Test->Avis sur, two new FAQs",
+    "queries": [
+      "rin chat",
+      "rinchat",
+      "rin chat vs sillytavern",
+      "is rin chat safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 2166,
+      "clicks": 15,
+      "ctr": 0.006925207756232687,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0a9dd055-56a6-4957-a4ad-20051f7e72c1",
+    "slug": "/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.264Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Vast.ai review 2026: how the GPU marketplace works, on-demand vs interruptible billing, Secure Cloud vs verified hosts, its SOC 2 claim, who should skip it.",
+        "new": "Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 statement and refund rules."
+      }
+    ],
+    "reason": "EN legit/safe queries; meta now names legit, safe, deposit; FAQ question renamed to 'Is Vast.ai safe?' and new 'Is Vast.ai legit?' FAQ added",
+    "queries": [
+      "vast.ai reviews",
+      "is vast.ai legit",
+      "is vast ai safe"
+    ],
+    "baseline": {
+      "position": 6.83,
+      "impressions": 16113,
+      "clicks": 9,
+      "ctr": 0.0005585552038726494,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "105a17ad-0124-442c-b373-304068bb5ece",
+    "slug": "/ko/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.466Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Vast.ai 리뷰 2026: GPU 마켓플레이스 구조, 온디맨드와 인터럽터블 과금, Secure Cloud와 검증 호스트, SOC 2 주장, 건너뛰어야 할 경우.",
+        "new": "Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다."
+      }
+    ],
+    "reason": "KO query vast ai 후기 / 가격 matched only in lead; meta now opens with 후기 and names price and deposit",
+    "queries": [
+      "vast ai 후기",
+      "vast.ai 후기",
+      "vast ai 가격"
+    ],
+    "baseline": {
+      "position": 6.31,
+      "impressions": 871,
+      "clicks": 13,
+      "ctr": 0.014925373134328358,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a660ceb2-4263-4bd5-b252-561d4b1a4e66",
+    "slug": "/fr/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.659Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Test Vast.ai 2026 : prix de la place de marché, fiabilité",
+        "new": "Avis Vast.ai 2026 : prix de la place de marché, fiabilité"
+      }
+    ],
+    "reason": "FR query vast ai avis: title/H1 said Test; reader intent is avis (review)",
+    "queries": [
+      "vast ai avis"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 291,
+      "clicks": 3,
+      "ctr": 0.010309278350515464,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "34bc2d4a-ec79-48ba-b015-0df54b2996a4",
+    "slug": "/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:26.799Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks and Prices"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: attributed picks title/seoTitle (PromptQuorum's Picks, no unattributed superlative), meta description with read-date, prices re-read, new local-market section and cost FAQs (EN)",
+    "queries": [
+      "best cloud gpu services",
+      "best cloud gpu",
+      "best cloud gpu provider",
+      "best cloud gpu for llm",
+      "cloud gpu providers",
+      "cloud gpu server pricing"
+    ],
+    "baseline": {
+      "position": 13.25,
+      "impressions": 7708,
+      "clicks": 24,
+      "ctr": 0.0031136481577581734,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3f44a82c-3762-4ace-be79-2e9a610c12ab",
+    "slug": "/ko/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:31.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "클라우드 GPU 제공업체 비교 2026: Runpod·Vast.ai",
+        "new": "GPU 클라우드 비교 2026: Runpod·Vast.ai 가격"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: KO seoTitle and meta aligned to query 'GPU 클라우드 가격 비교'",
+    "queries": [
+      "gpu 클라우드 추천",
+      "gpu 클라우드 가격 비교",
+      "gpu server cloud"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 491,
+      "clicks": 8,
+      "ctr": 0.016293279022403257,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e5d608ae-e984-43f3-9e92-27c0bd88b8f4",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.549Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Nativ is a free MIT Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents. Install, limits.",
+        "new": "Per the maker, Nativ is a free Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents."
+      }
+    ],
+    "reason": "Refresh 2026-12-23: meta + new FAQs (safe, Nativ Pro/Nativpro, memory, Nativ Connect) for query gaps",
+    "queries": [
+      "nativpro",
+      "nativ",
+      "nativ ai",
+      "nativ app",
+      "nativ mlx",
+      "what is nativ",
+      "is it safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 743,
+      "clicks": 7,
+      "ctr": 0.009421265141318977,
+      "period": "28d 2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bdb7259f-5f40-4acc-8fb8-5c79ae65b68e",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.701Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "16 FAQs incl. Nativ Pro (Nativpro), safe to install, memory, Nativ Connect"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: FAQs 'Is there a Nativ Pro (Nativpro)?' and 'Is Nativ safe to install?' for nativpro / is it safe gaps",
+    "queries": [
+      "nativpro",
+      "is it safe",
+      "what is nativ"
+    ],
+    "baseline": {
+      "position": 5.28,
+      "impressions": 46,
+      "clicks": 2,
+      "ctr": 0.043478260869565216,
+      "period": "28d 2026-11-26..2026-12-23 (nativpro)"
     },
     "deployedAt": null
   },

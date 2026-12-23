@@ -551,6 +551,9 @@ import { app as app_penecho } from './apps/penecho'
 import { app as app_meme_search } from './apps/meme-search'
 import { app as app_lingarr } from './apps/lingarr'
 import { app as app_weknora } from './apps/weknora'
+import { app as app_kady } from './apps/kady'
+import { app as app_unstract } from './apps/unstract'
+import { app as app_pipeshub } from './apps/pipeshub'
 import { app as app_pandawiki } from './apps/pandawiki'
 import { app as app_notediscovery } from './apps/notediscovery'
 import { app as app_docspell } from './apps/docspell'
@@ -559,6 +562,15 @@ import { app as app_morphic } from './apps/morphic'
 import { app as app_cindy } from './apps/cindy'
 import { app as app_openagent } from './apps/openagent'
 import { app as app_moltis } from './apps/moltis'
+import { app as app_deeix_chat } from './apps/deeix-chat'
+import { app as app_octop } from './apps/octop'
+import { app as app_bitterbot } from './apps/bitterbot'
+import { app as app_zeroclaw } from './apps/zeroclaw'
+import { app as app_olares } from './apps/olares'
+import { app as app_onlyoffice_docs } from './apps/onlyoffice-docs'
+import { app as app_agenvoy } from './apps/agenvoy'
+import { app as app_laya } from './apps/laya'
+import { app as app_super_agent_party } from './apps/super-agent-party'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1100,6 +1112,9 @@ export const localAiApps: ToolRecord[] = [
   app_meme_search,
   app_lingarr,
   app_weknora,
+  app_kady,
+  app_unstract,
+  app_pipeshub,
   app_pandawiki,
   app_notediscovery,
   app_docspell,
@@ -1108,6 +1123,15 @@ export const localAiApps: ToolRecord[] = [
   app_cindy,
   app_openagent,
   app_moltis,
+  app_deeix_chat,
+  app_octop,
+  app_bitterbot,
+  app_zeroclaw,
+  app_olares,
+  app_onlyoffice_docs,
+  app_agenvoy,
+  app_laya,
+  app_super_agent_party,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
