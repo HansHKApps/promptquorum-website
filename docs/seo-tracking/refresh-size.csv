@@ -1575,6 +1575,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/power-local-llm/kition-review,2765,3400,2488,1853,90.0,67.0,1,e8ff8a4cd,e1fa4e6cc
 2026-12-23,batch6,/power-local-llm/lexora-review,2326,3583,2283,1026,98.2,44.1,3,e8ff8a4cd,a9309237a
 2026-12-23,batch6,/power-local-llm/labelme-review,2598,3231,807,174,31.1,6.7,1,5d4b84e2e,b01874e14
+2026-12-23,batch6,/power-local-llm/pixafind-review,2572,3642,1244,174,48.4,6.8,3,3d8586dbb,10ae7424c
 2026-12-23,batch6,/power-local-llm/enterprise-rag-vector-database-deployment-guide,5613,6475,1048,186,18.7,3.3,0,b03b151ea,643ebfdba
 2026-12-23,batch6,/power-local-llm/browser-use-review,2516,3653,1489,352,59.2,14.0,5,b03b151ea,45d712b74
 2026-12-23,batch6,/power-local-llm/aqbot-review,3300,3619,576,257,17.5,7.8,2,b03b151ea,ad8fb6f9f

@@ -136707,5 +136707,92 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ef5ee2f5-7491-41f2-b5a1-d6cc1af569e3",
+    "slug": "power-local-llm/pixafind-review",
+    "date": "2026-12-23T16:44:45.201Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "PixaFind Rezension: Dateien und Fotos nach Bedeutung suchen",
+        "new": "PixaFind Rezension: Dateien & Fotos nach Bedeutung suchen"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "PixaFind Rezension: KI-Suche nach Bedeutung für Dateien und Fotos auf Windows, Mac, Linux, laut Hersteller lokal. Gratis-Tarif, Preise, Datenschutz, Grenzen.",
+        "new": "PixaFind Rezension: KI-Suche nach Bedeutung für Dateien und Fotos auf Windows, Mac, Linux, laut Hersteller lokal. Gratis-Tarif, Preise, Datenschutz."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de PixaFind : recherche IA locale pour vos fichiers et photos",
+        "new": "Avis sur PixaFind : recherche IA locale pour vos fichiers et photos"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de PixaFind : chercher fichiers et photos par le sens",
+        "new": "Avis sur PixaFind : trouver fichiers et photos par le sens"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de PixaFind : recherche IA de fichiers et photos par le sens pour Windows, Mac, Linux, modèles sur votre PC selon l'éditeur. Offre gratuite, tarifs, limites.",
+        "new": "Avis sur PixaFind : recherche IA de fichiers et photos par le sens sur Windows, Mac, Linux ; modèles sur votre PC selon l\\'éditeur. Gratuit, prix."
+      },
+      {
+        "field": "zh.title",
+        "old": "PixaFind评测：按含义搜索文件和照片的本地AI工具",
+        "new": "PixaFind点评：按含义搜索文件和照片的本地AI工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "PixaFind评测：按含义搜索文件与照片的本地AI",
+        "new": "PixaFind点评：按含义搜索文件与照片的本地AI"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "PixaFind评测：适用于Windows、Mac和Linux的AI文件与照片语义搜索，据开发者称模型在本机运行。免费版、价格、隐私与限制。",
+        "new": "PixaFind点评：适用于Windows、Mac和Linux的AI文件与照片语义搜索，据开发者称模型在本机运行。免费版、价格、隐私与限制。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de PixaFind: búsqueda de archivos y fotos por significado con IA para Windows, Mac y Linux, modelos en tu PC según el fabricante. Plan gratis, precios, privacidad.",
+        "new": "Reseña de PixaFind: búsqueda de archivos y fotos por significado con IA en Windows, Mac y Linux, modelos en tu PC según el fabricante. Gratis, precios."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do PixaFind: busque arquivos e fotos pelo significado",
+        "new": "Análise do PixaFind: arquivos e fotos pelo significado"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do PixaFind: busca de arquivos e fotos pelo significado para Windows, Mac e Linux, com modelos no seu PC segundo o fabricante. Plano grátis, preços, privacidade.",
+        "new": "Análise do PixaFind: busca de arquivos e fotos pelo significado no Windows, Mac e Linux, modelos no seu PC segundo o fabricante. Plano grátis e preços."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة PixaFind: بحث بالذكاء الاصطناعي في الملفات والصور بحسب المعنى لأنظمة Windows وMac وLinux، والنماذج على حاسوبك بحسب المطوّر. نسخة مجانية والأسعار والخصوصية.",
+        "new": "مراجعة PixaFind: بحث بالذكاء الاصطناعي في الملفات والصور بحسب المعنى على Windows وMac وLinux، والنماذج على حاسوبك بحسب المطوّر. نسخة مجانية وأسعار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "PixaFind 리뷰: 의미로 파일과 사진 검색",
+        "new": "PixaFind 리뷰: 의미로 파일과 사진을 찾는 로컬 AI"
+      }
+    ],
+    "reason": "per-locale title/meta budget fixes (DE/FR/ES/PT/AR/KO), FR Test->Avis sur and ZH 评测->点评 retitle with new heroes, refresh to v0.8.11 facts read 2026-12-23",
+    "queries": [
+      "pixafind",
+      "windows smart app control",
+      "face search ai",
+      "pixa focus id"
+    ],
+    "baseline": {
+      "position": 12.35,
+      "impressions": 74,
+      "clicks": 1,
+      "ctr": 0.013513513513513514,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
