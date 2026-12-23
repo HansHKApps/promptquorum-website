@@ -1,0 +1,459 @@
+
+## 2026-12-23 (vs origin/main)
+- Next AI Draw.io is open-source software: you describe a diagram in a chat and an AI draws it on an editable draw.io canvas. It runs in a browser, as a desktop app or as an MCP server, and you pick the AI provider and model yourself. This review is based on the maker\'s site, the GitHub repository an
+- Next AI Draw.io draws editable draw.io diagrams from chat with your own model. Apache-2.0; web, desktop, MCP, and how it differs from draw.io MCP.
+- **Next AI Draw.io is a free Apache-2.0 app that turns a chat prompt into an editable draw.io diagram, in a browser, as a desktop app or via an MCP server.** Quality depends on the model you connect. No privacy policy was found (read on 23 December 2026).
+- Limits and Unverified Details
+- The latest release is v0.5.2 (28 November 2026) and the last commit on the default branch is from 11 December 2026, so no stale-project warning applies.
+- PromptQuorum has not tested the app, and no privacy policy, terms or imprint were found (read on 23 December 2026).
+- The project is maintained by an individual developer, Dayuan Jiang (GitHub user DayuanJiang), not by a company. Last upstream update: 11 December 2026, the newest commit on the default branch. The latest GitHub release is version 0.5.2 from 28 November 2026, so development is ongoing.
+- The maker also publishes an MCP server, an npm package that lets AI agents such as Claude Code, Cursor, Codex and VS Code draw on the same canvas. MCP (Model Context Protocol) is the protocol agents use to call outside tools. draw.io\'s own documentation describes a separate, official draw.io MCP se
+- According to the v0.5.2 release notes, the latest release added layouts for sequence, swimlane and use-case diagrams, a crash page with a report button and an update of the MCP server package.
+- The Releases page for v0.5.2 lists a .dmg for macOS (Apple Silicon and Intel), a Setup .exe and a portable .exe for Windows, and an AppImage, .deb and .rpm for Linux. The README tells readers to download the installer from that page. The desktop app is the same app as the web version.
+- Add the npm package or the Claude Code plugin
+- No separate privacy policy page was found (read on 23 December 2026). The site says the key you enter is kept in your browser and never stored on the server.
+- Models that reason show their thinking; the interface comes in English, Simplified Chinese, Traditional Chinese and Japanese, with a dark mode. The README links documentation in English, Chinese and Japanese, and none in Korean.
+- An MCP server with a screenshot tool so the agent can look at the drawn diagram and fix it. Per the README, its editor ships inside the package, so the preview works offline, and diagrams auto-save to a local folder. A Claude Code plugin is listed in the community marketplace.
+- For self-hosters, an admin panel to manage models, access codes, feature switches and quotas.
+- For self-hosters, the repository\'s env.example describes optional Langfuse tracing and says that with it set up the editor also sends the names of what users do. The maker\'s admin-panel guide says API keys saved in the panel are stored as plain text in data/settings.json, a file with mode 600, so 
+- No privacy policy, terms or imprint were found on the site or in the repository (read on 23 December 2026), so what the hosted demo logs is not documented. draw.io\'s own MCP documentation states that its hosted server needs no account and does not store diagrams; that is draw.io\'s statement about 
+- Limits and Unverified Details
+- Limit: x-cmd also warns that uploading third-party diagrams for the AI to copy can give output close to the original, a copyright risk, and that an MCP agent can invoke the tool unprompted, so it advises access codes and quotas in the admin panel.
+- Limit: the admin-panel guide says saved API keys sit as plain text in a settings file, so keep that file and server private.
+- Unverified: what the hosted demo or desktop app logs or sends beyond the diagram and request. No privacy policy, terms or imprint were found (read on 23 December 2026).
+- Unverified: the maker\'s country. A funding manifest in the repository (funding.json) describes the developer as based in Tokyo, but no privacy policy, terms, imprint, about or contact page read on 23 December 2026 names a country, so the directory shows no HQ flag.
+- Unverified: installer signing. The maker\'s release workflow submits the Windows installer to SignPath for signing and publishes the macOS and Linux builds without that step. PromptQuorum did not download an installer to check a signature.
+- **Next AI Draw.io is a chat-driven diagram editor with an MCP server. PromptQuorum has not compared it with the alternatives hands-on.** The notes below come from the maker\'s README, from draw.io\'s own documentation (read on 23 December 2026) and from each tool\'s PromptQuorum review. The README\'
+- [draw.io built-in Generate](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI, Claude or Gemini; own keys possible (draw.io docs)
+- [draw.io MCP server](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- Hosted, no account; npx tool server; self-host (draw.io docs)
+- Yes, with self-hosting. The docs say the app ships its own copy of draw.io, so the browser does not contact embed.diagrams.net, but the build needs internet access once to download draw.io. Per the README, the MCP package also ships its editor, so its preview works offline. Inserting images by web a
+- Through the maker\'s MCP server, an npm package. The README gives one command to add it to Claude Code, a plugin in the Claude Code community marketplace, and one-click installs for VS Code and Cursor. The diagram appears in your browser as the agent draws it.
+- How does it differ from the draw.io MCP server?
+- The README\'s own comparison says Next AI Draw.io lets the AI see your selection and hand edits, outlines each AI change and supports Ctrl+Z, while draw.io\'s official server shows the diagram when it is done. That is the maker\'s view, not an independent test. draw.io\'s documentation describes a h
+- On paper it covers a lot: a normal draw.io canvas, version history that undoes AI changes, 25 providers including local ones, desktop installers, Docker, and an MCP server. It is free under Apache-2.0, and development is active, with release v0.5.2 on 28 November 2026 and a commit on 11 December 202
+- The trade-offs are real. Quality depends on the model you connect, the demo is rate-limited, and no privacy policy was found (read on 23 December 2026), so the data path is only as clear as your chosen provider. If you only need a quick first draft inside draw.io, its own Generate feature and offici
+- [Next AI Draw.io website](https://next-ai-drawio.jiang.jp/en) — maker\'s description, editor and download links, read on 23 December 2026.
+- [About page](https://next-ai-drawio.jiang.jp/en/about) — three ways to use the app, provider list, key handling and footer links, read on 23 December 2026.
+- [Documentation](https://next-ai-drawio.jiang.jp/en/docs) — data sent to the model, API key handling and demo limit, read on 23 December 2026.
+- [GitHub repository](https://github.com/DayuanJiang/next-ai-draw-io) — license, last commit and project description, read on 23 December 2026.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — features, install options, MCP setup, providers, model advice and the maker\'s comparison, read on 23 December 2026.
+- [Release v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — latest release version, date, release notes and installer files, read on 23 December 2026.
+- [Docker guide](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — one-command container start, read on 23 December 2026.
+- [Offline deployment guide](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — bundled draw.io and build requirement, read on 23 December 2026.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — self-hosted model advice and tool-call setting, read on 23 December 2026.
+- [Admin panel guide](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — access codes, quotas and how saved keys are stored, read on 23 December 2026.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — optional Langfuse tracing note, read on 23 December 2026.
+- [Release workflow](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — desktop build and signing steps, read on 23 December 2026.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — maker\'s funding manifest naming the developer\'s city, read on 23 December 2026.
+- [SignPath Foundation project page](https://signpath.org/projects/next-ai-draw-io) — listing of the project for Windows code signing, read on 23 December 2026.
+- [draw.io MCP server documentation](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — hosted and self-hosted official MCP server, read on 23 December 2026.
+- [draw.io AI model documentation](https://www.drawio.com/docs/manual/generate/ai-models/) — built-in Generate models, own keys and data sent, read on 23 December 2026.
+- [x-cmd page](https://www.x-cmd.com/install/next-ai-draw-io/) — third-party comment on output review, copyright and MCP access, read on 23 December 2026.
+- Next AI Draw.io ist eine Open-Source-App, in der Sie ein Diagramm im Chat beschreiben und eine KI es auf einer bearbeitbaren draw.io-Fläche zeichnet. Sie läuft im Browser, als Desktop-App oder als MCP-Server, und KI-Anbieter und Modell wählen Sie selbst. Diese Rezension stützt sich auf die Seite des
+- Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme per KI aus dem Chat. Apache-2.0, Web, Desktop, MCP, Unterschied zum draw.io-MCP. Datenschutz.
+- **Next AI Draw.io ist eine kostenlose Apache-2.0-App, die aus einem Chat-Prompt ein bearbeitbares draw.io-Diagramm macht, im Browser, als Desktop-App oder über einen MCP-Server.** Die Qualität hängt vom angebundenen Modell ab. Eine Datenschutzerklärung wurde nicht gefunden (gelesen am 23. Dezember 2
+- Grenzen und nicht überprüfte Details
+- Die neueste Version ist v0.5.2 (28. November 2026), und der letzte Commit im Standard-Branch stammt vom 11. Dezember 2026, daher gilt keine Warnung vor einem veralteten Projekt.
+- PromptQuorum hat die App nicht getestet, und es wurden weder Datenschutzerklärung noch Nutzungsbedingungen oder Impressum gefunden (gelesen am 23. Dezember 2026).
+- Das Projekt wird von einem einzelnen Entwickler gepflegt, Dayuan Jiang (GitHub-Nutzer DayuanJiang), nicht von einem Unternehmen. Letztes Upstream-Update: 11. Dezember 2026, der jüngste Commit im Standard-Branch. Das neueste GitHub-Release ist Version 0.5.2 vom 28. November 2026, die Entwicklung läuf
+- Der Entwickler veröffentlicht außerdem einen MCP-Server, ein npm-Paket, mit dem KI-Agenten wie Claude Code, Cursor, Codex und VS Code auf derselben Fläche zeichnen können. MCP (Model Context Protocol) ist das Protokoll, über das Agenten externe Werkzeuge aufrufen. Die Dokumentation von draw.io besch
+- Laut den Release-Notizen von v0.5.2 kamen im neuesten Release Layouts für Sequenz-, Swimlane- und Anwendungsfalldiagramme, eine Absturzseite mit Melde-Schaltfläche und eine Aktualisierung des MCP-Server-Pakets hinzu.
+- Die Releases-Seite für v0.5.2 listet eine .dmg für macOS (Apple Silicon und Intel), eine Setup-.exe und eine portable .exe für Windows sowie ein AppImage, eine .deb und eine .rpm für Linux. Das README verweist darauf, das Installationsprogramm von dieser Seite zu laden. Die Desktop-App ist dieselbe 
+- npm-Paket oder Claude-Code-Plugin hinzufügen
+- Eine eigene Seite mit einer Datenschutzerklärung wurde nicht gefunden (gelesen am 23. Dezember 2026). Die Seite sagt, der eingegebene Schlüssel bleibe in Ihrem Browser und werde nie auf dem Server gespeichert.
+- Modelle mit Reasoning zeigen ihr Denken; die Oberfläche gibt es auf Englisch, in vereinfachtem und traditionellem Chinesisch und auf Japanisch, mit dunklem Modus. Das README verlinkt Dokumentation auf Englisch, Chinesisch und Japanisch, aber keine auf Koreanisch.
+- Ein MCP-Server mit Screenshot-Werkzeug, damit der Agent das gezeichnete Diagramm ansehen und korrigieren kann. Laut README steckt sein Editor im Paket, die Vorschau funktioniert also offline, und Diagramme werden automatisch in einem lokalen Ordner gespeichert. Ein Claude-Code-Plugin steht im Commun
+- Für Selbst-Hoster ein Admin-Panel für Modelle, Zugangscodes, Funktionsschalter und Kontingente.
+- Für Selbst-Hoster beschreibt die env.example des Repositorys optionales Langfuse-Tracing und sagt, dass der Editor damit auch die Namen der Nutzeraktionen sendet. Die Admin-Panel-Anleitung des Entwicklers sagt, im Panel gespeicherte API-Schlüssel lägen als Klartext in data/settings.json, einer Datei
+- Auf der Seite und im Repository wurden weder Datenschutzerklärung noch Nutzungsbedingungen oder Impressum gefunden (gelesen am 23. Dezember 2026), was die gehostete Demo protokolliert, ist daher nicht dokumentiert. Die MCP-Dokumentation von draw.io nennt für den eigenen gehosteten Server kein Konto 
+- Grenzen und nicht überprüfte Details
+- Grenze: x-cmd warnt außerdem, dass das Hochladen fremder Diagramme zum Nachzeichnen durch die KI Ergebnisse nahe am Original liefern kann, ein Urheberrechtsrisiko, und dass ein MCP-Agent das Werkzeug von sich aus aufrufen kann; es rät daher zu Zugangscodes und Kontingenten im Admin-Panel.
+- Grenze: Laut Admin-Panel-Anleitung liegen gespeicherte API-Schlüssel als Klartext in einer Einstellungsdatei, halten Sie Datei und Server daher privat.
+- Nicht überprüft: was die gehostete Demo oder die Desktop-App über Diagramm und Anfrage hinaus protokolliert oder sendet. Es wurden weder Datenschutzerklärung noch Nutzungsbedingungen oder Impressum gefunden (gelesen am 23. Dezember 2026).
+- Nicht überprüft: das Land des Entwicklers. Ein Finanzierungsmanifest im Repository (funding.json) beschreibt den Entwickler als in Tokio ansässig, aber keine am 23. Dezember 2026 gelesene Datenschutzerklärung, Nutzungsbedingungen-, Impressums-, Über- oder Kontaktseite nennt ein Land, daher zeigt das
+- Nicht überprüft: die Signierung der Installationsprogramme. Der Release-Workflow des Entwicklers reicht das Windows-Installationsprogramm bei SignPath zur Signierung ein und veröffentlicht die macOS- und Linux-Builds ohne diesen Schritt. PromptQuorum hat kein Installationsprogramm geladen, um eine S
+- **Next AI Draw.io ist ein Diagrammeditor mit Chat-Steuerung und MCP-Server. PromptQuorum hat ihn nicht praktisch mit den Alternativen verglichen.** Die folgenden Hinweise stammen aus dem README des Entwicklers, aus der eigenen Dokumentation von draw.io (gelesen am 23. Dezember 2026) und aus der jewe
+- [draw.io Generate (integriert)](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI, Claude oder Gemini; eigene Schlüssel möglich (draw.io-Doku)
+- [draw.io-MCP-Server](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- Gehostet, ohne Konto; npx-Tool-Server; Self-Hosting (draw.io-Doku)
+- Ja, mit Self-Hosting. Laut Dokumentation bringt die App eine eigene Kopie von draw.io mit, der Browser kontaktiert embed.diagrams.net also nicht, aber der Build braucht einmal Internetzugang, um draw.io herunterzuladen. Laut README liefert auch das MCP-Paket seinen Editor mit, die Vorschau funktioni
+- Über den MCP-Server des Entwicklers, ein npm-Paket. Das README nennt einen Befehl, um es zu Claude Code hinzuzufügen, ein Plugin im Community-Marktplatz von Claude Code und Ein-Klick-Installationen für VS Code und Cursor. Das Diagramm erscheint in Ihrem Browser, während der Agent zeichnet.
+- Wie unterscheidet es sich vom draw.io-MCP-Server?
+- Der Vergleich im README sagt, bei Next AI Draw.io sehe die KI Ihre Auswahl und Handänderungen, jede KI-Änderung werde umrandet und Strg+Z funktioniere, während der offizielle Server von draw.io das Diagramm erst am Ende zeige. Das ist die Sicht des Entwicklers, kein unabhängiger Test. Die Dokumentat
+- Auf dem Papier deckt die App viel ab: eine normale draw.io-Fläche, eine Versionshistorie, die KI-Änderungen rückgängig macht, 25 Anbieter einschließlich lokaler, Installationsprogramme für den Desktop, Docker und einen MCP-Server. Sie ist unter Apache-2.0 kostenlos, und die Entwicklung ist aktiv, mi
+- Die Kompromisse sind real. Die Qualität hängt vom angebundenen Modell ab, die Demo ist begrenzt, und eine Datenschutzerklärung wurde nicht gefunden (gelesen am 23. Dezember 2026), der Datenweg ist also nur so klar wie Ihr gewählter Anbieter. Brauchen Sie nur einen schnellen ersten Entwurf in draw.io
+- [Website von Next AI Draw.io](https://next-ai-drawio.jiang.jp/en) — Beschreibung des Entwicklers, Editor- und Download-Links, gelesen am 23. Dezember 2026.
+- [Über-Seite](https://next-ai-drawio.jiang.jp/en/about) — drei Nutzungswege, Anbieterliste, Umgang mit dem Schlüssel und Fußzeilen-Links, gelesen am 23. Dezember 2026.
+- [Dokumentation](https://next-ai-drawio.jiang.jp/en/docs) — an das Modell gesendete Daten, Umgang mit dem API-Schlüssel und Demo-Limit, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/DayuanJiang/next-ai-draw-io) — Lizenz, letzter Commit und Projektbeschreibung, gelesen am 23. Dezember 2026.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — Funktionen, Installationsoptionen, MCP-Einrichtung, Anbieter, Modellhinweise und Vergleich des Entwicklers, gelesen am 23. Dezember 2026.
+- [Release v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — neueste Version, Datum, Release-Notizen und Installationsdateien, gelesen am 23. Dezember 2026.
+- [Docker-Anleitung](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — Container-Start mit einem Befehl, gelesen am 23. Dezember 2026.
+- [Anleitung für Offline-Betrieb](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — mitgeliefertes draw.io und Build-Voraussetzung, gelesen am 23. Dezember 2026.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — Hinweise zu selbst betriebenen Modellen und Tool-Aufruf-Einstellung, gelesen am 23. Dezember 2026.
+- [Admin-Panel-Anleitung](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — Zugangscodes, Kontingente und Speicherung gespeicherter Schlüssel, gelesen am 23. Dezember 2026.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — Hinweis zu optionalem Langfuse-Tracing, gelesen am 23. Dezember 2026.
+- [Release-Workflow](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — Desktop-Build und Signierschritte, gelesen am 23. Dezember 2026.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — Finanzierungsmanifest des Entwicklers mit Nennung seiner Stadt, gelesen am 23. Dezember 2026.
+- [Projektseite der SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — Eintrag des Projekts für die Windows-Codesignierung, gelesen am 23. Dezember 2026.
+- [Dokumentation zum draw.io-MCP-Server](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — gehosteter und selbst betriebener offizieller MCP-Server, gelesen am 23. Dezember 2026.
+- [Dokumentation zu den KI-Modellen von draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — Modelle der integrierten Generate-Funktion, eigene Schlüssel und gesendete Daten, gelesen am 23. Dezember 2026.
+- [x-cmd-Seite](https://www.x-cmd.com/install/next-ai-draw-io/) — Kommentar Dritter zu Prüfung der Ausgabe, Urheberrecht und MCP-Zugriff, gelesen am 23. Dezember 2026.
+- Next AI Draw.io es una app de código abierto en la que describes un diagrama en un chat y una IA lo dibuja en un lienzo editable de draw.io. Funciona en el navegador, como app de escritorio o como servidor MCP, y el proveedor de IA y el modelo los eliges tú. Esta reseña se basa en el sitio del desar
+- Next AI Draw.io dibuja diagramas editables de draw.io con IA desde un chat. Apache-2.0, web, escritorio, MCP y diferencia con el MCP de draw.io.
+- **Next AI Draw.io es una app gratuita Apache-2.0 que convierte un prompt de chat en un diagrama editable de draw.io, en navegador, escritorio o servidor MCP.** La calidad depende del modelo. No se encontró política de privacidad (leído el 23 de diciembre de 2026).
+- Límites y detalles sin verificar
+- La última versión es la v0.5.2 (28 de noviembre de 2026) y el último commit de la rama principal es del 11 de diciembre de 2026, así que no aplica ninguna advertencia de proyecto abandonado.
+- PromptQuorum no ha probado la app y no se encontró política de privacidad, términos ni aviso legal (leído el 23 de diciembre de 2026).
+- El proyecto lo mantiene un desarrollador individual, Dayuan Jiang (usuario de GitHub DayuanJiang), no una empresa. Última actualización upstream: 11 de diciembre de 2026, el commit más reciente de la rama principal. La última versión de GitHub es la 0.5.2, del 28 de noviembre de 2026, así que el des
+- El desarrollador también publica un servidor MCP, un paquete de npm que permite a agentes de IA como Claude Code, Cursor, Codex y VS Code dibujar en el mismo lienzo. MCP (Model Context Protocol) es el protocolo con el que los agentes llaman a herramientas externas. La documentación de draw.io descri
+- Según las notas de la versión v0.5.2, la última versión añadió diseños para diagramas de secuencia, de calles (swimlane) y de casos de uso, una página de error con botón para informar y una actualización del paquete del servidor MCP.
+- La página de Releases de la v0.5.2 lista un .dmg para macOS (Apple Silicon e Intel), un .exe de instalación y un .exe portátil para Windows, y un AppImage, un .deb y un .rpm para Linux. El README indica descargar el instalador desde esa página. La app de escritorio es la misma que la versión web.
+- Añade el paquete de npm o el plugin de Claude Code
+- No se encontró una página de política de privacidad (leído el 23 de diciembre de 2026). El sitio dice que la clave que introduces se guarda en tu navegador y nunca se almacena en el servidor.
+- Los modelos que razonan muestran su razonamiento; la interfaz está en inglés, chino simplificado, chino tradicional y japonés, con modo oscuro. El README enlaza documentación en inglés, chino y japonés, y ninguna en coreano.
+- Un servidor MCP con una herramienta de capturas para que el agente vea el diagrama dibujado y lo corrija. Según el README, su editor viene dentro del paquete, así que la vista previa funciona sin conexión, y los diagramas se guardan solos en una carpeta local. Hay un plugin de Claude Code en el mark
+- Para quienes la autoalojan, un panel de administración para gestionar modelos, códigos de acceso, interruptores de funciones y cuotas.
+- Para quienes la autoaloja, el env.example del repositorio describe un rastreo opcional con Langfuse y dice que, si está configurado, el editor también envía los nombres de lo que hacen los usuarios. La guía del panel de administración del desarrollador dice que las claves de API guardadas en el pane
+- No se encontraron política de privacidad, términos ni aviso legal en el sitio ni en el repositorio (leído el 23 de diciembre de 2026), así que no está documentado qué registra la demo alojada. La documentación MCP de draw.io afirma que su servidor alojado no necesita cuenta ni guarda diagramas; es u
+- Límites y detalles sin verificar
+- Límite: x-cmd advierte además de que subir diagramas de terceros para que la IA los copie puede dar un resultado muy parecido al original, un riesgo de derechos de autor, y de que un agente MCP puede llamar a la herramienta por su cuenta, por lo que aconseja códigos de acceso y cuotas en el panel de
+- Límite: según la guía del panel de administración, las claves de API guardadas quedan como texto plano en un archivo de ajustes, así que mantén ese archivo y ese servidor en privado.
+- Sin verificar: qué registra o envía la demo alojada o la app de escritorio además del diagrama y la petición. No se encontraron política de privacidad, términos ni aviso legal (leído el 23 de diciembre de 2026).
+- Sin verificar: el país del desarrollador. Un manifiesto de financiación del repositorio (funding.json) lo describe como residente en Tokio, pero ninguna política de privacidad, términos, aviso legal, página «Acerca de» o de contacto leídos el 23 de diciembre de 2026 indica un país, por eso el direct
+- Sin verificar: la firma de los instaladores. El flujo de publicación del desarrollador envía el instalador de Windows a SignPath para firmarlo y publica las versiones de macOS y Linux sin ese paso. PromptQuorum no descargó ningún instalador para comprobar una firma.
+- **Next AI Draw.io es un editor de diagramas controlado por chat con un servidor MCP. PromptQuorum no lo ha comparado en la práctica con las alternativas.** Las notas siguientes proceden del README del desarrollador, de la documentación propia de draw.io (leída el 23 de diciembre de 2026) y de la res
+- [Generate integrado en draw.io](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI, Claude o Gemini; claves propias posibles (doc. de draw.io)
+- [Servidor MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- Alojado, sin cuenta; servidor con npx; autoalojable (doc. de draw.io)
+- Sí, autoalojándola. La documentación dice que la app incluye su propia copia de draw.io, así que el navegador no contacta con embed.diagrams.net, pero el build necesita internet una vez para descargar draw.io. Según el README, el paquete MCP también incluye su editor, así que su vista previa funcion
+- Mediante el servidor MCP del desarrollador, un paquete de npm. El README da un comando para añadirlo a Claude Code, un plugin en el marketplace de la comunidad de Claude Code e instalaciones con un clic para VS Code y Cursor. El diagrama aparece en tu navegador mientras el agente dibuja.
+- ¿En qué se diferencia del servidor MCP de draw.io?
+- La comparación del propio README dice que en Next AI Draw.io la IA ve tu selección y tus cambios manuales, cada cambio de la IA se marca y funciona Ctrl+Z, mientras que el servidor oficial de draw.io muestra el diagrama al terminar. Es la visión del desarrollador, no una prueba independiente. La doc
+- Sobre el papel cubre mucho: un lienzo normal de draw.io, un historial de versiones que deshace los cambios de la IA, 25 proveedores incluidos los locales, instaladores de escritorio, Docker y un servidor MCP. Es gratuita con Apache-2.0 y el desarrollo está activo, con la versión v0.5.2 el 28 de novi
+- Las contrapartidas son reales. La calidad depende del modelo que conectes, la demo tiene límites y no se encontró política de privacidad (leído el 23 de diciembre de 2026), así que el recorrido de los datos es tan claro como el proveedor que elijas. Si solo necesitas un primer borrador rápido dentro
+- [Sitio web de Next AI Draw.io](https://next-ai-drawio.jiang.jp/en) — descripción del desarrollador, enlaces al editor y a las descargas, leído el 23 de diciembre de 2026.
+- [Página Acerca de](https://next-ai-drawio.jiang.jp/en/about) — tres formas de usar la app, lista de proveedores, gestión de la clave y enlaces del pie, leído el 23 de diciembre de 2026.
+- [Documentación](https://next-ai-drawio.jiang.jp/en/docs) — datos enviados al modelo, gestión de la clave de API y límite de la demo, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/DayuanJiang/next-ai-draw-io) — licencia, último commit y descripción del proyecto, leído el 23 de diciembre de 2026.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — funciones, opciones de instalación, configuración de MCP, proveedores, consejos sobre modelos y la comparación del desarrollador, leído el 23 de diciembre de 2026.
+- [Versión v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — última versión, fecha, notas de la versión y archivos de instalación, leído el 23 de diciembre de 2026.
+- [Guía de Docker](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — inicio del contenedor con un comando, leído el 23 de diciembre de 2026.
+- [Guía de despliegue sin conexión](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — draw.io incluido y requisito del build, leído el 23 de diciembre de 2026.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — consejos sobre modelos autoalojados y ajuste de llamadas a herramientas, leído el 23 de diciembre de 2026.
+- [Guía del panel de administración](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — códigos de acceso, cuotas y cómo se guardan las claves, leído el 23 de diciembre de 2026.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — nota sobre el rastreo opcional con Langfuse, leído el 23 de diciembre de 2026.
+- [Flujo de publicación](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — compilación de escritorio y pasos de firma, leído el 23 de diciembre de 2026.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — manifiesto de financiación del desarrollador que nombra su ciudad, leído el 23 de diciembre de 2026.
+- [Página del proyecto en SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — ficha del proyecto para la firma de código en Windows, leído el 23 de diciembre de 2026.
+- [Documentación del servidor MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — servidor MCP oficial alojado y autoalojado, leído el 23 de diciembre de 2026.
+- [Documentación de los modelos de IA de draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — modelos de Generate, claves propias y datos enviados, leído el 23 de diciembre de 2026.
+- [Página de x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — comentario de terceros sobre la revisión del resultado, los derechos de autor y el acceso MCP, leído el 23 de diciembre de 2026.
+- Avis sur Next AI Draw.io : des diagrammes draw.io par chat sur le web, le bureau et MCP
+- Avis sur Next AI Draw.io : éditeur draw.io avec IA, MCP
+- Next AI Draw.io est une application open source où vous décrivez un diagramme dans un chat et où une IA le dessine sur un canevas draw.io modifiable. Elle fonctionne dans un navigateur, en application de bureau ou en serveur MCP, et vous choisissez vous-même le fournisseur d\'IA et le modèle. Cet av
+- Next AI Draw.io dessine par IA des diagrammes draw.io modifiables depuis un chat. Apache-2.0, web, bureau, MCP, différence avec le MCP de draw.io.
+- **Next AI Draw.io est une application gratuite Apache-2.0 qui transforme un prompt de chat en diagramme draw.io modifiable, dans un navigateur, en application de bureau ou via un serveur MCP.** La qualité dépend du modèle. Aucune politique de confidentialité n\'a été trouvée (lu le 23 décembre 2026)
+- Limites et détails non vérifiés
+- La dernière version est la v0.5.2 (28 novembre 2026) et le dernier commit de la branche par défaut date du 11 décembre 2026, donc aucun avertissement de projet abandonné ne s\'applique.
+- PromptQuorum n\'a pas testé l\'application, et aucune politique de confidentialité, aucune condition d\'utilisation ni aucune mention légale n\'a été trouvée (lu le 23 décembre 2026).
+- Le projet est maintenu par un développeur individuel, Dayuan Jiang (utilisateur GitHub DayuanJiang), et non par une entreprise. Dernière mise à jour en amont : 11 décembre 2026, le commit le plus récent de la branche par défaut. La dernière version GitHub est la 0.5.2, publiée le 28 novembre 2026 : 
+- Le développeur publie aussi un serveur MCP, un paquet npm qui permet à des agents d\'IA comme Claude Code, Cursor, Codex et VS Code de dessiner sur le même canevas. MCP (Model Context Protocol) est le protocole par lequel les agents appellent des outils externes. La documentation de draw.io décrit u
+- Selon les notes de version de la v0.5.2, la dernière version a ajouté des mises en page pour les diagrammes de séquence, de couloirs (swimlane) et de cas d\'utilisation, une page d\'erreur avec un bouton de signalement et une mise à jour du paquet du serveur MCP.
+- La page Releases de la v0.5.2 liste un .dmg pour macOS (Apple Silicon et Intel), un .exe d\'installation et un .exe portable pour Windows, ainsi qu\'un AppImage, un .deb et un .rpm pour Linux. Le README indique de télécharger l\'installateur depuis cette page. L\'application de bureau est la même qu
+- Ajouter le paquet npm ou le plugin Claude Code
+- Aucune page de politique de confidentialité n\'a été trouvée (lu le 23 décembre 2026). Le site indique que la clé saisie reste dans votre navigateur et n\'est jamais stockée sur le serveur.
+- Les modèles qui raisonnent montrent leur réflexion ; l\'interface existe en anglais, chinois simplifié, chinois traditionnel et japonais, avec un mode sombre. Le README renvoie vers une documentation en anglais, chinois et japonais, et aucune en coréen.
+- Un serveur MCP avec un outil de capture d\'écran pour que l\'agent regarde le diagramme dessiné et le corrige. Selon le README, son éditeur est inclus dans le paquet : l\'aperçu fonctionne donc hors ligne, et les diagrammes sont enregistrés automatiquement dans un dossier local. Un plugin Claude Cod
+- Pour l\'auto-hébergement, un panneau d\'administration pour gérer les modèles, les codes d\'accès, les interrupteurs de fonctions et les quotas.
+- Pour l\'auto-hébergement, le fichier env.example du dépôt décrit un traçage Langfuse facultatif et précise qu\'une fois configuré, l\'éditeur envoie aussi les noms des actions des utilisateurs. Le guide du panneau d\'administration du développeur indique que les clés d\'API enregistrées dans le pann
+- Ni politique de confidentialité, ni conditions d\'utilisation, ni mentions légales n\'ont été trouvées sur le site ou dans le dépôt (lu le 23 décembre 2026) : ce que la démo hébergée enregistre n\'est donc pas documenté. La documentation MCP de draw.io indique que son serveur hébergé ne demande aucu
+- Limites et détails non vérifiés
+- Limite : x-cmd avertit aussi qu\'importer des diagrammes de tiers pour que l\'IA les reproduise peut donner un résultat très proche de l\'original, un risque de droit d\'auteur, et qu\'un agent MCP peut appeler l\'outil de lui-même ; il conseille donc des codes d\'accès et des quotas dans le panneau
+- Limite : selon le guide du panneau d\'administration, les clés d\'API enregistrées sont stockées en clair dans un fichier de réglages ; gardez ce fichier et ce serveur privés.
+- Non vérifié : ce que la démo hébergée ou l\'application de bureau enregistre ou envoie en plus du diagramme et de la demande. Ni politique de confidentialité, ni conditions, ni mentions légales n\'ont été trouvées (lu le 23 décembre 2026).
+- Non vérifié : le pays du développeur. Un manifeste de financement du dépôt (funding.json) le décrit comme basé à Tokyo, mais aucune politique de confidentialité, aucunes conditions, mentions légales, page À propos ou de contact lues le 23 décembre 2026 n\'indique de pays ; l\'annuaire n\'affiche don
+- Non vérifié : la signature des installateurs. Le workflow de publication du développeur soumet l\'installateur Windows à SignPath pour signature et publie les versions macOS et Linux sans cette étape. PromptQuorum n\'a téléchargé aucun installateur pour vérifier une signature.
+- **Next AI Draw.io est un éditeur de diagrammes piloté par chat, avec un serveur MCP. PromptQuorum ne l\'a pas comparé en pratique aux alternatives.** Les notes ci-dessous viennent du README du développeur, de la documentation propre à draw.io (lue le 23 décembre 2026) et de l\'avis PromptQuorum de c
+- [Generate intégré à draw.io](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI, Claude ou Gemini ; clés propres possibles (doc draw.io)
+- [Serveur MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- Hébergé, sans compte ; serveur npx ; auto-hébergeable (doc draw.io)
+- Oui, en auto-hébergement. La documentation indique que l\'application embarque sa propre copie de draw.io, donc le navigateur ne contacte pas embed.diagrams.net, mais le build a besoin d\'internet une fois pour télécharger draw.io. Selon le README, le paquet MCP embarque aussi son éditeur : son aper
+- Via le serveur MCP du développeur, un paquet npm. Le README donne une commande pour l\'ajouter à Claude Code, un plugin dans la place de marché de la communauté Claude Code et des installations en un clic pour VS Code et Cursor. Le diagramme apparaît dans votre navigateur pendant que l\'agent dessin
+- En quoi diffère-t-il du serveur MCP de draw.io ?
+- La comparaison du README indique que, dans Next AI Draw.io, l\'IA voit votre sélection et vos modifications manuelles, chaque modification de l\'IA est entourée et Ctrl+Z fonctionne, alors que le serveur officiel de draw.io affiche le diagramme une fois terminé. C\'est le point de vue du développeur
+- Sur le papier, il couvre beaucoup : un canevas draw.io ordinaire, un historique de versions qui annule les modifications de l\'IA, 25 fournisseurs dont des locaux, des installateurs de bureau, Docker et un serveur MCP. Il est gratuit sous Apache-2.0, et le développement est actif, avec la version v0
+- Les compromis sont réels. La qualité dépend du modèle connecté, la démo est limitée et aucune politique de confidentialité n\'a été trouvée (lu le 23 décembre 2026) : le trajet des données n\'est pas plus clair que le fournisseur que vous choisissez. Si vous n\'avez besoin que d\'un brouillon rapide
+- [Site web de Next AI Draw.io](https://next-ai-drawio.jiang.jp/en) — description du développeur, liens vers l\'éditeur et les téléchargements, lu le 23 décembre 2026.
+- [Page À propos](https://next-ai-drawio.jiang.jp/en/about) — trois usages, liste des fournisseurs, gestion de la clé et liens du pied de page, lu le 23 décembre 2026.
+- [Documentation](https://next-ai-drawio.jiang.jp/en/docs) — données envoyées au modèle, gestion de la clé d\'API et limite de la démo, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/DayuanJiang/next-ai-draw-io) — licence, dernier commit et description du projet, lu le 23 décembre 2026.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — fonctionnalités, options d\'installation, configuration MCP, fournisseurs, conseils sur les modèles et comparaison du développeur, lu le 23 décembre 2026.
+- [Version v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — dernière version, date, notes de version et fichiers d\'installation, lu le 23 décembre 2026.
+- [Guide Docker](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — démarrage du conteneur en une commande, lu le 23 décembre 2026.
+- [Guide de déploiement hors ligne](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — draw.io embarqué et prérequis du build, lu le 23 décembre 2026.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — conseils sur les modèles auto-hébergés et réglage des appels d\'outils, lu le 23 décembre 2026.
+- [Guide du panneau d\'administration](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — codes d\'accès, quotas et stockage des clés enregistrées, lu le 23 décembre 2026.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — note sur le traçage Langfuse facultatif, lu le 23 décembre 2026.
+- [Workflow de publication](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — build de bureau et étapes de signature, lu le 23 décembre 2026.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — manifeste de financement du développeur mentionnant sa ville, lu le 23 décembre 2026.
+- [Page du projet à la SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — fiche du projet pour la signature de code Windows, lu le 23 décembre 2026.
+- [Documentation du serveur MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — serveur MCP officiel hébergé et auto-hébergé, lu le 23 décembre 2026.
+- [Documentation des modèles d\'IA de draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — modèles de Generate, clés propres et données envoyées, lu le 23 décembre 2026.
+- [Page x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — commentaire d\'un tiers sur la relecture, le droit d\'auteur et l\'accès MCP, lu le 23 décembre 2026.
+- Next AI Draw.ioレビュー：AI作図とMCP
+- Next AI Draw.ioは、チャットで図を説明すると、AIが編集可能なdraw.ioキャンバスに描いてくれるオープンソースのアプリです。ブラウザ、デスクトップアプリ、MCPサーバーのいずれでも使え、AIプロバイダーとモデルは自分で選びます。このレビューは、開発者のサイト、GitHubリポジトリとリリースに基づき、2026年12月23日に読み取った内容をまとめたものです。PromptQuorumはこのアプリを実際には試していません。
+- Next AI Draw.ioはチャットからAIが編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。draw.io公式MCPとの違い、プライバシー、制限も解説。
+- **Next AI Draw.ioは、チャットのプロンプトを編集可能なdraw.ioの図に変えるApache-2.0の無料アプリで、ブラウザ、デスクトップ、MCPサーバーで使えます。** 図の品質は接続するモデル次第です。プライバシーポリシーは見つかりませんでした（2026年12月23日に読み取り）。
+- 最新リリースはv0.5.2（2026年11月28日）で、デフォルトブランチの最新コミットは2026年12月11日のため、放置プロジェクトの警告は該当しません。
+- PromptQuorumはこのアプリを試しておらず、プライバシーポリシー、利用規約、法的表示のいずれも見つかりませんでした（2026年12月23日に読み取り）。
+- プロジェクトを保守しているのは企業ではなく、個人開発者のDayuan Jiang氏（GitHubユーザー名DayuanJiang）です。アップストリームの最終更新は2026年12月11日で、デフォルトブランチの最新コミットです。GitHubの最新リリースはバージョン0.5.2（2026年11月28日）で、開発は続いています。
+- 開発者はMCPサーバー（npmパッケージ）も公開しており、Claude Code、Cursor、Codex、VS Codeなどのエージェントが同じキャンバスに描けます。MCP（Model Context Protocol）は、エージェントが外部ツールを呼び出すためのプロトコルです。draw.ioのドキュメントには、別の公式draw.io MCPサーバーが記載されており、下の代替ツールの節で比較します。
+- v0.5.2のリリースノートによると、最新リリースではシーケンス図、スイムレーン図、ユースケース図のレイアウト、報告ボタン付きのクラッシュ画面、MCPサーバーパッケージの更新が加わりました。
+- v0.5.2のReleasesページには、macOS（Apple SiliconとIntel）向けの.dmg、Windows向けのセットアップ.exeとポータブル.exe、Linux向けのAppImage、.deb、.rpmが並んでいます。READMEは、そのページからインストーラーをダウンロードするよう案内しています。デスクトップアプリはWeb版と同じアプリです。
+- npmパッケージまたはClaude Codeプラグインを追加
+- プライバシーポリシーの専用ページは見つかりませんでした（2026年12月23日に読み取り）。サイトは、入力したキーはブラウザに保存され、サーバーには保存されないと述べています。
+- 推論するモデルは思考過程を表示します。画面は英語、簡体字中国語、繁体字中国語、日本語に対応し、ダークモードもあります。開発者の公式サイトとREADMEには日本語版があり、READMEは英語、中国語、日本語のドキュメントにリンクしていますが、韓国語版はありません。
+- MCPサーバーにはスクリーンショットツールがあり、エージェントが描いた図を確認して修正できます。READMEによると、エディタはパッケージに同梱されているためプレビューはオフラインで動作し、図はローカルフォルダーに自動保存されます。コミュニティのマーケットプレイスにはClaude Code用プラグインもあります。
+- セルフホストする場合は、モデル、アクセスコード、機能スイッチ、クォータを管理する管理パネルがあります。
+- セルフホストする場合、リポジトリのenv.exampleには、任意のLangfuseトレーシングが記載されており、設定するとエディタがユーザー操作の名前も送信するとあります。開発者の管理パネルガイドによると、パネルに保存したAPIキーはdata/settings.jsonにプレーンテキストで保存され、このファイルのモードは600です。そのためサーバーの保護が必要です。
+- サイトにもリポジトリにも、プライバシーポリシー、利用規約、法的表示は見つかりませんでした（2026年12月23日に読み取り）。そのため、ホスト版デモが何を記録するかは文書化されていません。draw.ioのMCPドキュメントは、自社のホスト型サーバーはアカウント不要で図を保存しないと述べていますが、これは別製品についてのdraw.ioの説明です。
+- 制限：x-cmdはさらに、第三者の図をAIに複製させると元の図に近い出力になり得て著作権上のリスクがあること、MCPエージェントが自らツールを呼び出せることを警告し、管理パネルでアクセスコードとクォータを設定するよう勧めています。
+- 制限：管理パネルのガイドによると、保存したAPIキーは設定ファイルにプレーンテキストで置かれるため、そのファイルとサーバーは非公開にしてください。
+- 未確認：ホスト版デモやデスクトップアプリが、図とリクエスト以外に何を記録・送信するか。プライバシーポリシー、利用規約、法的表示は見つかりませんでした（2026年12月23日に読み取り）。
+- 未確認：開発者の所在国。リポジトリの資金提供マニフェスト（funding.json）は開発者を東京拠点としていますが、2026年12月23日に読み取ったプライバシーポリシー、利用規約、法的表示、Aboutページ、連絡先ページのいずれにも国名の記載がないため、ディレクトリには本拠地の国旗を表示していません。
+- 未確認：インストーラーの署名。開発者のリリースワークフローは、WindowsのインストーラーをSignPathに送って署名し、macOSとLinuxのビルドはその工程なしで公開しています。PromptQuorumはインストーラーをダウンロードして署名を確認してはいません。
+- **Next AI Draw.ioは、MCPサーバーを備えた、チャットで操作する図表エディタです。PromptQuorumは代替ツールとの実機比較は行っていません。** 以下の記載は、開発者のREADME、draw.io自身のドキュメント（2026年12月23日に読み取り）、各ツールのPromptQuorumレビューに基づきます。READMEにあるdraw.io公式MCPサーバーとの比較は開発者自身によるもので、第三者の比較ではありません。開発者は、自分のアプリはAIが選択範囲と手作業の編集を把握でき、AIの変更ごとに枠で示すと述べています。
+- [draw.io内蔵のGenerate](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI、Claude、Gemini。自分のキーも可（draw.ioドキュメント）
+- [draw.io MCPサーバー](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- ホスト型でアカウント不要。npxサーバー。セルフホスト可（draw.ioドキュメント）
+- はい、セルフホストすれば可能です。ドキュメントによると、アプリはdraw.ioのコピーを同梱しているため、ブラウザはembed.diagrams.netに接続しませんが、draw.ioをダウンロードするために、ビルド時に一度インターネット接続が必要です。READMEによると、MCPパッケージもエディタを同梱しているため、そのプレビューはオフラインで動きます。他サイトの画像をWebアドレスで挿入する場合、書き出しに制限があると文書化されています。
+- 開発者のMCPサーバー（npmパッケージ）を通じて使います。READMEには、Claude Codeに追加するコマンド、Claude Codeコミュニティのマーケットプレイスにあるプラグイン、VS CodeおよびCursor向けのワンクリックインストールが載っています。エージェントが描くのに合わせて、図がブラウザに表示されます。
+- draw.ioのMCPサーバーとの違いは何ですか？
+- READMEの比較によると、Next AI Draw.ioではAIが選択範囲と手作業の編集を把握でき、AIの変更は枠で示され、Ctrl+Zも使えます。一方、draw.io公式サーバーは完成後に図を表示するとされています。これは開発者の見方であり、第三者によるテストではありません。draw.ioのドキュメントには、アカウント不要で図を保存しないホスト型MCPサーバーと、npxで動かすツールサーバー、セルフホストが記載されています（2026年12月23日に読み取り）。
+- 仕様上は幅広くカバーしています。通常のdraw.ioキャンバス、AIの変更を取り消せるバージョン履歴、ローカルを含む25のプロバイダー、デスクトップ用インストーラー、Docker、MCPサーバーです。Apache-2.0で無料、開発も活発で、2026年11月28日にv0.5.2をリリース、2026年12月11日にコミットがあります。
+- トレードオフは現実的です。品質は接続するモデルに左右され、デモには上限があり、プライバシーポリシーも見つからなかったため（2026年12月23日に読み取り）、データの経路は選んだプロバイダー並みにしか分かりません。draw.ioの中で手早い下書きだけが必要なら、draw.io自身のGenerate機能と公式MCPサーバーが文書化された代替です。PromptQuorumはこのアプリを試していません。まずは小さく機密性のない図で試し、重要な作業には高性能なモデルか自前のサーバーを使ってください。
+- [Next AI Draw.ioのウェブサイト](https://next-ai-drawio.jiang.jp/en) — 開発者による説明、エディタとダウンロードへのリンク。2026年12月23日に読み取り。
+- [Aboutページ](https://next-ai-drawio.jiang.jp/en/about) — 3通りの使い方、プロバイダー一覧、キーの扱い、フッターのリンク。2026年12月23日に読み取り。
+- [ドキュメント](https://next-ai-drawio.jiang.jp/en/docs) — モデルに送られるデータ、APIキーの扱い、デモの上限。2026年12月23日に読み取り。
+- [GitHubリポジトリ](https://github.com/DayuanJiang/next-ai-draw-io) — ライセンス、最新コミット、プロジェクトの説明。2026年12月23日に読み取り。
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — 機能、導入方法、MCPの設定、プロバイダー、モデルに関する助言、開発者による比較。2026年12月23日に読み取り。
+- [リリースv0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — 最新バージョン、日付、リリースノート、インストーラーのファイル。2026年12月23日に読み取り。
+- [Dockerガイド](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — コマンド1つでのコンテナ起動。2026年12月23日に読み取り。
+- [オフライン展開ガイド](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — 同梱のdraw.ioとビルド要件。2026年12月23日に読み取り。
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — セルフホストモデルに関する助言とツール呼び出しの設定。2026年12月23日に読み取り。
+- [管理パネルのガイド](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — アクセスコード、クォータ、保存したキーの扱い。2026年12月23日に読み取り。
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — 任意のLangfuseトレーシングに関する記載。2026年12月23日に読み取り。
+- [リリースワークフロー](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — デスクトップ版のビルドと署名の手順。2026年12月23日に読み取り。
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — 開発者の都市名を記した資金提供マニフェスト。2026年12月23日に読み取り。
+- [SignPath Foundationのプロジェクトページ](https://signpath.org/projects/next-ai-draw-io) — Windowsのコード署名に向けたプロジェクトの掲載。2026年12月23日に読み取り。
+- [draw.io MCPサーバーのドキュメント](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — ホスト型とセルフホスト型の公式MCPサーバー。2026年12月23日に読み取り。
+- [draw.ioのAIモデルのドキュメント](https://www.drawio.com/docs/manual/generate/ai-models/) — 内蔵Generateのモデル、自分のキー、送信されるデータ。2026年12月23日に読み取り。
+- [x-cmdのページ](https://www.x-cmd.com/install/next-ai-draw-io/) — 出力の確認、著作権、MCPアクセスに関する第三者のコメント。2026年12月23日に読み取り。
+- O Next AI Draw.io é um app de código aberto em que você descreve um diagrama em um chat e uma IA o desenha em uma tela editável do draw.io. Ele roda no navegador, como app de desktop ou como servidor MCP, e o provedor de IA e o modelo são escolhidos por você. Esta análise se baseia no site do desenv
+- O Next AI Draw.io desenha diagramas editáveis do draw.io com IA a partir de um chat. Apache-2.0, web, desktop, MCP e diferença para o MCP do draw.io.
+- **O Next AI Draw.io é um app gratuito Apache-2.0 que transforma um prompt de chat em um diagrama editável do draw.io, no navegador, no desktop ou via servidor MCP.** A qualidade depende do modelo. Não foi encontrada política de privacidade (lido em 23 de dezembro de 2026).
+- Limites e detalhes não verificados
+- A versão mais recente é a v0.5.2 (28 de novembro de 2026) e o último commit da branch padrão é de 11 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.
+- A PromptQuorum não testou o app, e não foram encontrados política de privacidade, termos nem aviso legal (lido em 23 de dezembro de 2026).
+- O projeto é mantido por um desenvolvedor individual, Dayuan Jiang (usuário do GitHub DayuanJiang), e não por uma empresa. Última atualização upstream: 11 de dezembro de 2026, o commit mais novo da branch padrão. A versão mais recente no GitHub é a 0.5.2, de 28 de novembro de 2026, então o desenvolvi
+- O desenvolvedor também publica um servidor MCP, um pacote npm que permite a agentes de IA como Claude Code, Cursor, Codex e VS Code desenhar na mesma tela. MCP (Model Context Protocol) é o protocolo que os agentes usam para chamar ferramentas externas. A documentação do draw.io descreve um servidor 
+- Segundo as notas da versão v0.5.2, a versão mais recente acrescentou layouts para diagramas de sequência, de raias (swimlane) e de casos de uso, uma página de falha com botão de relatório e uma atualização do pacote do servidor MCP.
+- A página de Releases da v0.5.2 lista um .dmg para macOS (Apple Silicon e Intel), um .exe de instalação e um .exe portátil para Windows, e um AppImage, um .deb e um .rpm para Linux. O README orienta baixar o instalador dessa página. O app de desktop é o mesmo da versão web.
+- Adicione o pacote npm ou o plugin do Claude Code
+- Não foi encontrada uma página de política de privacidade (lido em 23 de dezembro de 2026). O site diz que a chave que você digita fica no navegador e nunca é armazenada no servidor.
+- Modelos que raciocinam mostram o raciocínio; a interface está em inglês, chinês simplificado, chinês tradicional e japonês, com modo escuro. O README aponta documentação em inglês, chinês e japonês, e nenhuma em coreano.
+- Um servidor MCP com ferramenta de captura de tela para o agente ver o diagrama desenhado e corrigi-lo. Segundo o README, o editor vem dentro do pacote, então a pré-visualização funciona offline, e os diagramas são salvos automaticamente em uma pasta local. Há um plugin do Claude Code no marketplace 
+- Para quem auto-hospeda, um painel de administração para gerenciar modelos, códigos de acesso, chaves de recursos e cotas.
+- Para quem auto-hospeda, o env.example do repositório descreve um rastreamento opcional com Langfuse e diz que, com ele configurado, o editor também envia os nomes das ações dos usuários. O guia do painel de administração do desenvolvedor diz que as chaves de API salvas no painel ficam em texto simpl
+- Não foram encontrados política de privacidade, termos nem aviso legal no site nem no repositório (lido em 23 de dezembro de 2026), então o que a demo hospedada registra não está documentado. A documentação MCP do draw.io afirma que o servidor hospedado dele não exige conta e não armazena diagramas; 
+- Limites e detalhes não verificados
+- Limite: o x-cmd também alerta que enviar diagramas de terceiros para a IA copiar pode gerar resultado muito próximo do original, um risco de direitos autorais, e que um agente MCP pode chamar a ferramenta por conta própria; por isso aconselha códigos de acesso e cotas no painel de administração.
+- Limite: segundo o guia do painel de administração, as chaves de API salvas ficam em texto simples em um arquivo de configurações, então mantenha esse arquivo e esse servidor privados.
+- Não verificado: o que a demo hospedada ou o app de desktop registra ou envia além do diagrama e da solicitação. Não foram encontrados política de privacidade, termos nem aviso legal (lido em 23 de dezembro de 2026).
+- Não verificado: o país do desenvolvedor. Um manifesto de financiamento no repositório (funding.json) o descreve como sediado em Tóquio, mas nenhuma política de privacidade, termos, aviso legal, página Sobre ou de contato lidos em 23 de dezembro de 2026 informa um país, por isso o diretório não mostr
+- Não verificado: a assinatura dos instaladores. O fluxo de publicação do desenvolvedor envia o instalador do Windows à SignPath para assinatura e publica as versões de macOS e Linux sem essa etapa. A PromptQuorum não baixou nenhum instalador para conferir uma assinatura.
+- **O Next AI Draw.io é um editor de diagramas controlado por chat, com servidor MCP. A PromptQuorum não o comparou na prática com as alternativas.** As observações abaixo vêm do README do desenvolvedor, da documentação do próprio draw.io (lida em 23 de dezembro de 2026) e da análise da PromptQuorum d
+- [Generate embutido no draw.io](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI, Claude ou Gemini; chaves próprias possíveis (doc. do draw.io)
+- [Servidor MCP do draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- Hospedado, sem conta; servidor npx; auto-hospedável (doc. do draw.io)
+- Sim, com auto-hospedagem. A documentação diz que o app inclui a própria cópia do draw.io, então o navegador não contata embed.diagrams.net, mas o build precisa de internet uma vez para baixar o draw.io. Segundo o README, o pacote MCP também traz o editor, então a pré-visualização dele funciona offli
+- Por meio do servidor MCP do desenvolvedor, um pacote npm. O README dá um comando para adicioná-lo ao Claude Code, um plugin no marketplace da comunidade do Claude Code e instalações com um clique para VS Code e Cursor. O diagrama aparece no seu navegador enquanto o agente desenha.
+- Como ele difere do servidor MCP do draw.io?
+- A comparação do próprio README diz que, no Next AI Draw.io, a IA vê sua seleção e suas edições manuais, cada alteração da IA é contornada e o Ctrl+Z funciona, enquanto o servidor oficial do draw.io mostra o diagrama só ao terminar. É a visão do desenvolvedor, não um teste independente. A documentaçã
+- No papel, ele cobre muita coisa: uma tela comum do draw.io, um histórico de versões que desfaz as alterações da IA, 25 provedores incluindo locais, instaladores de desktop, Docker e um servidor MCP. É gratuito sob Apache-2.0 e o desenvolvimento está ativo, com a versão v0.5.2 em 28 de novembro de 20
+- As contrapartidas são reais. A qualidade depende do modelo conectado, a demo tem limite e não foi encontrada política de privacidade (lido em 23 de dezembro de 2026), então o caminho dos dados é tão claro quanto o provedor que você escolher. Se você só precisa de um rascunho rápido dentro do draw.io
+- [Site do Next AI Draw.io](https://next-ai-drawio.jiang.jp/en) — descrição do desenvolvedor, links do editor e dos downloads, lido em 23 de dezembro de 2026.
+- [Página Sobre](https://next-ai-drawio.jiang.jp/en/about) — três formas de usar, lista de provedores, tratamento da chave e links do rodapé, lido em 23 de dezembro de 2026.
+- [Documentação](https://next-ai-drawio.jiang.jp/en/docs) — dados enviados ao modelo, tratamento da chave de API e limite da demo, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/DayuanJiang/next-ai-draw-io) — licença, último commit e descrição do projeto, lido em 23 de dezembro de 2026.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — recursos, opções de instalação, configuração do MCP, provedores, conselhos sobre modelos e a comparação do desenvolvedor, lido em 23 de dezembro de 2026.
+- [Versão v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — versão mais recente, data, notas da versão e arquivos de instalação, lido em 23 de dezembro de 2026.
+- [Guia do Docker](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — início do contêiner com um comando, lido em 23 de dezembro de 2026.
+- [Guia de implantação offline](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — draw.io incluído e requisito do build, lido em 23 de dezembro de 2026.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — conselhos sobre modelos auto-hospedados e ajuste de chamadas de ferramentas, lido em 23 de dezembro de 2026.
+- [Guia do painel de administração](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — códigos de acesso, cotas e como as chaves salvas são armazenadas, lido em 23 de dezembro de 2026.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — nota sobre o rastreamento opcional com Langfuse, lido em 23 de dezembro de 2026.
+- [Fluxo de publicação](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — build de desktop e etapas de assinatura, lido em 23 de dezembro de 2026.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — manifesto de financiamento do desenvolvedor que cita sua cidade, lido em 23 de dezembro de 2026.
+- [Página do projeto na SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — registro do projeto para assinatura de código no Windows, lido em 23 de dezembro de 2026.
+- [Documentação do servidor MCP do draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — servidor MCP oficial hospedado e auto-hospedado, lido em 23 de dezembro de 2026.
+- [Documentação dos modelos de IA do draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — modelos do Generate, chaves próprias e dados enviados, lido em 23 de dezembro de 2026.
+- [Página do x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — comentário de terceiros sobre revisão do resultado, direitos autorais e acesso MCP, lido em 23 de dezembro de 2026.
+- Next AI Draw.io 点评：用聊天画 draw.io 图表，支持网页、桌面和 MCP
+- Next AI Draw.io 点评：AI 绘制图表和 MCP
+- Next AI Draw.io 是一款开源应用：您在聊天中描述图表，AI 就会在可编辑的 draw.io 画布上绘制出来。它可以在浏览器、桌面应用或 MCP 服务器中使用，AI 提供商和模型由您自己选择。本点评基于开发者的网站、GitHub 仓库及其发布版本，读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。
+- Next AI Draw.io 让 AI 通过聊天绘制可编辑的 draw.io 图表。Apache-2.0 开源，支持网页、桌面和 MCP，自选模型。含与 draw.io 官方 MCP 的区别、隐私与限制。
+- **Next AI Draw.io 是采用 Apache-2.0 许可证的免费应用，可把聊天提示变成可编辑的 draw.io 图表，支持浏览器、桌面应用或 MCP 服务器。** 图表质量取决于接入的模型。未找到隐私政策（2026 年 12 月 23 日读取）。
+- 最新发布版本是 v0.5.2（2026 年 11 月 28 日），默认分支的最新提交在 2026 年 12 月 11 日，因此不适用项目停更警告。
+- PromptQuorum 没有测试过这款应用，也没有找到隐私政策、服务条款或法律声明（2026 年 12 月 23 日读取）。
+- 项目由个人开发者 Dayuan Jiang（GitHub 用户名 DayuanJiang）维护，而不是公司。上游最近一次更新：2026 年 12 月 11 日，即默认分支的最新提交。GitHub 上的最新发布版本是 2026 年 11 月 28 日的 0.5.2，说明开发仍在进行。
+- 开发者还发布了 MCP 服务器（一个 npm 包），让 Claude Code、Cursor、Codex 和 VS Code 等智能体可以在同一块画布上绘图。MCP（Model Context Protocol）是智能体调用外部工具所用的协议。draw.io 的文档介绍了另一个官方 draw.io MCP 服务器，下文的替代方案部分会作对比。
+- 根据 v0.5.2 的发布说明，最新版本新增了时序图、泳道图和用例图的布局、带报告按钮的崩溃页面，并更新了 MCP 服务器包。
+- v0.5.2 的 Releases 页面列出了 macOS（Apple Silicon 和 Intel）的 .dmg、Windows 的安装版 .exe 和便携版 .exe，以及 Linux 的 AppImage、.deb 和 .rpm。README 指引读者从该页面下载安装包。桌面应用与网页版是同一个应用。
+- 未找到单独的隐私政策页面（2026 年 12 月 23 日读取）。网站称，您输入的密钥保存在浏览器中，不会存储在服务器上。
+- 会推理的模型会显示其思考过程；界面支持英文、简体中文、繁体中文和日文，并有深色模式。README 链接了英文、中文和日文文档，没有韩文文档。
+- MCP 服务器带有截图工具，智能体可以查看已绘制的图表并加以修正。据 README，其编辑器随包一起提供，因此预览可离线使用，图表会自动保存到本地文件夹。社区插件市场中还有 Claude Code 插件。
+- 对于自托管用户，管理面板可管理模型、访问码、功能开关和配额。
+- 对于自托管用户，仓库的 env.example 描述了可选的 Langfuse 追踪，并说明启用后编辑器还会发送用户操作的名称。开发者的管理面板指南称，保存在面板中的 API 密钥以明文存放在 data/settings.json 中，该文件权限为 600，因此需要保护好该服务器。
+- 在网站和仓库中均未找到隐私政策、服务条款或法律声明（2026 年 12 月 23 日读取），因此托管演示站会记录什么并无文档说明。draw.io 的 MCP 文档称其托管服务器无需账号且不存储图表；这是 draw.io 对另一款产品的说明。
+- **输出质量取决于模型，还有若干细节未能核实。**
+- 局限：x-cmd 还提醒，上传第三方图表让 AI 复刻，输出可能与原图高度相似，存在版权风险；MCP 智能体也可能自行调用该工具，因此建议在管理面板中设置访问码和配额。
+- 局限：管理面板指南称，保存的 API 密钥以明文存放在设置文件中，请保护好该文件和服务器。
+- 未核实：托管演示站或桌面应用除图表和请求之外还会记录或发送什么。未找到隐私政策、服务条款或法律声明（2026 年 12 月 23 日读取）。
+- 未核实：开发者所在国家。仓库中的资助清单（funding.json）称开发者常驻东京，但 2026 年 12 月 23 日读取的隐私政策、服务条款、法律声明、关于页面和联系页面均未写明国家，因此目录不显示总部国旗。
+- 未核实：安装包签名。开发者的发布工作流把 Windows 安装包提交到 SignPath 签名，macOS 和 Linux 构建则不经过这一步直接发布。PromptQuorum 没有下载安装包去检查签名。
+- **Next AI Draw.io 是带 MCP 服务器、通过聊天驱动的图表编辑器。PromptQuorum 没有与替代方案做过实际对比。** 以下说明来自开发者的 README、draw.io 自己的文档（2026 年 12 月 23 日读取）以及 PromptQuorum 对各工具的点评。README 中与 draw.io 官方 MCP 服务器的对比出自开发者本人，并非独立对比：它称自己的应用让 AI 看到您的选区和手动修改，并框出 AI 的每次修改。
+- [draw.io 内置 Generate](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI、Claude 或 Gemini；可用自己的密钥（draw.io 文档）
+- [draw.io MCP 服务器](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- 托管、无需账号；npx 工具服务器；可自托管（draw.io 文档）
+- 可以，需要自托管。文档称应用自带 draw.io 的副本，浏览器不会访问 embed.diagrams.net，但构建时需要联网一次来下载 draw.io。据 README，MCP 包同样自带编辑器，因此其预览可离线使用。通过网址插入其他网站图片时，导出存在已记录的限制。
+- 通过开发者的 MCP 服务器（一个 npm 包）。README 给出了添加到 Claude Code 的一条命令、Claude Code 社区插件市场中的插件，以及 VS Code 和 Cursor 的一键安装。智能体绘图时，图表会同步显示在您的浏览器中。
+- README 自己的对比称，在 Next AI Draw.io 中，AI 能看到您的选区和手动修改，AI 的每次修改都会被框出，也可以按 Ctrl+Z 撤销；而 draw.io 官方服务器要等图表完成后才显示。这是开发者的看法，并非独立测试。draw.io 的文档介绍了无需账号、不存储图表的托管 MCP 服务器，以及用 npx 运行的工具服务器和自托管方式（2026 年 12 月 23 日读取）。
+- 从纸面上看，它覆盖面很广：普通的 draw.io 画布、可撤销 AI 修改的版本历史、包括本地模型在内的 25 个提供商、桌面安装包、Docker 和 MCP 服务器。它在 Apache-2.0 下免费，开发活跃，2026 年 11 月 28 日发布 v0.5.2，2026 年 12 月 11 日有提交。
+- 代价也是真实的。质量取决于您接入的模型，演示站有限额，且未找到隐私政策（2026 年 12 月 23 日读取），数据流向只能和您选择的提供商一样清楚。如果您只需要在 draw.io 内快速生成初稿，draw.io 自带的 Generate 功能和官方 MCP 服务器是有文档记载的替代方案。PromptQuorum 没有测试过这款应用。请先用一张小的、不含机密的图表试用，重要工作请使用能力较强的模型或自己的服务器。
+- [Next AI Draw.io 网站](https://next-ai-drawio.jiang.jp/en) — 开发者的说明、编辑器和下载链接，读取于 2026 年 12 月 23 日。
+- [关于页面](https://next-ai-drawio.jiang.jp/en/about) — 三种使用方式、提供商列表、密钥处理和页脚链接，读取于 2026 年 12 月 23 日。
+- [文档](https://next-ai-drawio.jiang.jp/en/docs) — 发送给模型的数据、API 密钥处理和演示站限额，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/DayuanJiang/next-ai-draw-io) — 许可证、最新提交和项目描述，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — 功能、安装方式、MCP 设置、提供商、模型建议和开发者的对比，读取于 2026 年 12 月 23 日。
+- [发布 v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — 最新版本、日期、发布说明和安装文件，读取于 2026 年 12 月 23 日。
+- [Docker 指南](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — 一条命令启动容器，读取于 2026 年 12 月 23 日。
+- [离线部署指南](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — 内置的 draw.io 和构建要求，读取于 2026 年 12 月 23 日。
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — 自托管模型建议和工具调用设置，读取于 2026 年 12 月 23 日。
+- [管理面板指南](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — 访问码、配额以及已保存密钥的存放方式，读取于 2026 年 12 月 23 日。
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — 可选 Langfuse 追踪的说明，读取于 2026 年 12 月 23 日。
+- [发布工作流](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — 桌面构建和签名步骤，读取于 2026 年 12 月 23 日。
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — 写明开发者所在城市的资助清单，读取于 2026 年 12 月 23 日。
+- [SignPath Foundation 项目页面](https://signpath.org/projects/next-ai-draw-io) — 该项目用于 Windows 代码签名的收录信息，读取于 2026 年 12 月 23 日。
+- [draw.io MCP 服务器文档](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — 官方托管和自托管 MCP 服务器，读取于 2026 年 12 月 23 日。
+- [draw.io AI 模型文档](https://www.drawio.com/docs/manual/generate/ai-models/) — 内置 Generate 的模型、自己的密钥和发送的数据，读取于 2026 年 12 月 23 日。
+- [x-cmd 页面](https://www.x-cmd.com/install/next-ai-draw-io/) — 第三方关于人工检查、版权和 MCP 访问的评论，读取于 2026 年 12 月 23 日。
+- Next AI Draw.io تطبيق مفتوح المصدر تصف فيه مخططًا في محادثة فيرسمه الذكاء الاصطناعي على لوحة draw.io قابلة للتعديل. يعمل في المتصفح أو كتطبيق سطح مكتب أو كخادم MCP، وتختار أنت مزوّد الذكاء الاصطناعي والنموذج. تستند هذه المراجعة إلى موقع المطوّر ومستودع GitHub وإصداراته، وقد قُرئت في 23 ديسمبر 2026. 
+- يتيح Next AI Draw.io للذكاء الاصطناعي رسم مخططات draw.io قابلة للتعديل من محادثة. Apache-2.0 للويب وسطح المكتب وMCP، والفرق عن MCP الرسمي. الخصوصية.
+- **Next AI Draw.io تطبيق مجاني بترخيص Apache-2.0 يحوّل طلبًا في محادثة إلى مخطط draw.io قابل للتعديل، في المتصفح أو كتطبيق سطح مكتب أو عبر خادم MCP.** تعتمد الجودة على النموذج. لم يُعثر على سياسة خصوصية (قُرئ في 23 ديسمبر 2026).
+- القيود والتفاصيل غير المتحقق منها
+- أحدث إصدار هو v0.5.2 (28 نوفمبر 2026) وآخر commit في الفرع الافتراضي بتاريخ 11 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- لم تختبر PromptQuorum التطبيق، ولم يُعثر على سياسة خصوصية أو شروط استخدام أو بيانات قانونية (قُرئ في 23 ديسمبر 2026).
+- يتولى صيانة المشروع مطوّر فرد هو Dayuan Jiang (مستخدم GitHub باسم DayuanJiang) وليس شركة. آخر تحديث في المصدر الأصلي: 11 ديسمبر 2026، وهو أحدث commit في الفرع الافتراضي. أحدث إصدار على GitHub هو 0.5.2 بتاريخ 28 نوفمبر 2026، فالتطوير مستمر.
+- ينشر المطوّر أيضًا خادم MCP، وهو حزمة npm تتيح لوكلاء الذكاء الاصطناعي مثل Claude Code وCursor وCodex وVS Code الرسم على اللوحة نفسها. MCP (Model Context Protocol) هو البروتوكول الذي يستخدمه الوكلاء لاستدعاء أدوات خارجية. وتصف وثائق draw.io خادم MCP رسميًا منفصلًا، تجري مقارنته في قسم البدائل أدناه.
+- وفق ملاحظات الإصدار v0.5.2، أضاف أحدث إصدار تخطيطات لمخططات التسلسل والمسارات (swimlane) وحالات الاستخدام، وصفحة أعطال بزر للإبلاغ، وتحديثًا لحزمة خادم MCP.
+- تسرد صفحة Releases للإصدار v0.5.2 ملف .dmg لنظام macOS (Apple Silicon وIntel)، وملف .exe للتثبيت وآخر محمولًا لنظام Windows، وملفات AppImage و.deb و.rpm لنظام Linux. ويوجّه README القارئ إلى تنزيل المثبّت من تلك الصفحة. تطبيق سطح المكتب هو نفسه نسخة الويب.
+- أضف حزمة npm أو إضافة Claude Code
+- لم يُعثر على صفحة مستقلة لسياسة الخصوصية (قُرئ في 23 ديسمبر 2026). يقول الموقع إن المفتاح الذي تدخله يُحفظ في متصفحك ولا يُخزَّن على الخادم أبدًا.
+- تعرض النماذج المفكّرة تفكيرها؛ والواجهة متاحة بالإنجليزية والصينية المبسطة والصينية التقليدية واليابانية، مع وضع داكن. ويربط README بوثائق بالإنجليزية والصينية واليابانية، ولا وثائق بالكورية.
+- خادم MCP مع أداة لقطة شاشة ليتمكن الوكيل من رؤية المخطط المرسوم وتصحيحه. وفق README يأتي محرره داخل الحزمة، فتعمل المعاينة دون اتصال، وتُحفظ المخططات تلقائيًا في مجلد محلي. وتوجد إضافة Claude Code في سوق إضافات المجتمع.
+- لمن يستضيفون التطبيق ذاتيًا، لوحة إدارة لإدارة النماذج ورموز الوصول ومفاتيح الميزات والحصص.
+- لمن يستضيفون التطبيق ذاتيًا، يصف ملف env.example في المستودع تتبعًا اختياريًا عبر Langfuse ويقول إنه عند إعداده يرسل المحرر أيضًا أسماء ما يفعله المستخدمون. ويقول دليل لوحة الإدارة لدى المطوّر إن مفاتيح API المحفوظة في اللوحة تُخزَّن نصًا عاديًا في data/settings.json، وهو ملف بصلاحية 600، لذا يجب حم
+- لم يُعثر على سياسة خصوصية ولا شروط استخدام ولا بيانات قانونية على الموقع أو في المستودع (قُرئ في 23 ديسمبر 2026)، لذا فما يسجّله العرض التجريبي المستضاف غير موثّق. وتذكر وثائق MCP لدى draw.io أن خادمها المستضاف لا يحتاج حسابًا ولا يخزّن المخططات؛ وهذا قول draw.io عن منتج آخر.
+- القيود والتفاصيل غير المتحقق منها
+- قيد: يحذّر x-cmd أيضًا من أن رفع مخططات لأطراف أخرى ليعيد الذكاء الاصطناعي رسمها قد يعطي ناتجًا قريبًا جدًا من الأصل، وهو خطر يتعلق بحقوق النشر، ومن أن وكيل MCP قد يستدعي الأداة من تلقاء نفسه، لذا ينصح برموز وصول وحصص في لوحة الإدارة.
+- قيد: يقول دليل لوحة الإدارة إن مفاتيح API المحفوظة تُوضع نصًا عاديًا في ملف إعدادات، لذا أبقِ الملف والخادم خاصين.
+- لم يُتحقق منه: ما يسجّله العرض التجريبي المستضاف أو تطبيق سطح المكتب أو يرسله بخلاف المخطط والطلب. لم يُعثر على سياسة خصوصية ولا شروط استخدام ولا بيانات قانونية (قُرئ في 23 ديسمبر 2026).
+- لم يُتحقق منه: بلد المطوّر. يصفه ملف التمويل في المستودع (funding.json) بأنه مقيم في طوكيو، لكن لا سياسة خصوصية ولا شروط ولا بيانات قانونية ولا صفحة حول أو اتصال قُرئت في 23 ديسمبر 2026 تذكر دولة، لذا لا يعرض الدليل علم مقر الشركة.
+- لم يُتحقق منه: توقيع المثبّتات. يرسل مسار الإصدار لدى المطوّر مثبّت Windows إلى SignPath للتوقيع وينشر نسختي macOS وLinux دون هذه الخطوة. لم تنزّل PromptQuorum أي مثبّت لفحص توقيعه.
+- **Next AI Draw.io محرر مخططات يُدار بالمحادثة ومعه خادم MCP. لم تقارنه PromptQuorum عمليًا بالبدائل.** تأتي الملاحظات أدناه من README المطوّر ومن وثائق draw.io نفسها (قُرئت في 23 ديسمبر 2026) ومن مراجعة PromptQuorum لكل أداة. ومقارنة README مع خادم MCP الرسمي لدى draw.io من المطوّر نفسه وليست مستقلة
+- [Generate المدمج في draw.io](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI أو Claude أو Gemini؛ مفاتيحك ممكنة (وثائق draw.io)
+- [خادم MCP لـ draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- مستضاف دون حساب؛ خادم npx؛ استضافة ذاتية (وثائق draw.io)
+- نعم، بالاستضافة الذاتية. تقول الوثائق إن التطبيق يضم نسخته الخاصة من draw.io، فلا يتصل المتصفح بـ embed.diagrams.net، لكن البناء يحتاج إلى الإنترنت مرة واحدة لتنزيل draw.io. ووفق README تضم حزمة MCP محررها أيضًا، فتعمل معاينتها دون اتصال. وهناك قيد موثّق في عمليات التصدير عند إدراج صور بعنوان ويب من
+- عبر خادم MCP الخاص بالمطوّر، وهو حزمة npm. يقدّم README أمرًا واحدًا لإضافته إلى Claude Code، وإضافة في سوق إضافات مجتمع Claude Code، وتثبيتًا بنقرة واحدة لـ VS Code وCursor. ويظهر المخطط في متصفحك أثناء رسم الوكيل له.
+- ما الفرق بينه وبين خادم MCP الخاص بـ draw.io؟
+- تقول مقارنة README نفسه إن الذكاء الاصطناعي في Next AI Draw.io يرى تحديدك وتعديلاتك اليدوية، ويُحاط كل تغيير له بإطار، ويعمل Ctrl+Z، بينما يعرض خادم draw.io الرسمي المخطط عند الانتهاء. هذا رأي المطوّر وليس اختبارًا مستقلًا. وتصف وثائق draw.io خادم MCP مستضافًا لا يحتاج حسابًا ولا يخزّن المخططات، إضا
+- على الورق يغطي الكثير: لوحة draw.io عادية، وسجل إصدارات يتراجع عن تغييرات الذكاء الاصطناعي، و25 مزوّدًا منها محلية، ومثبّتات لسطح المكتب، وDocker، وخادم MCP. وهو مجاني بترخيص Apache-2.0 والتطوير نشط، مع الإصدار v0.5.2 في 28 نوفمبر 2026 وcommit في 11 ديسمبر 2026.
+- المقايضات حقيقية. تعتمد الجودة على النموذج الذي تربطه، والعرض التجريبي محدود، ولم يُعثر على سياسة خصوصية (قُرئ في 23 ديسمبر 2026)، فمسار البيانات لا يكون أوضح من المزوّد الذي تختاره. وإن كنت تحتاج مسودة سريعة داخل draw.io فحسب، فميزة Generate لديه وخادم MCP الرسمي بديلان موثّقان. لم تختبر PromptQuor
+- [موقع Next AI Draw.io](https://next-ai-drawio.jiang.jp/en) — وصف المطوّر وروابط المحرر والتنزيل، قُرئ في 23 ديسمبر 2026.
+- [صفحة حول](https://next-ai-drawio.jiang.jp/en/about) — ثلاث طرق للاستخدام وقائمة المزوّدين والتعامل مع المفتاح وروابط التذييل، قُرئت في 23 ديسمبر 2026.
+- [الوثائق](https://next-ai-drawio.jiang.jp/en/docs) — البيانات المرسلة إلى النموذج والتعامل مع مفتاح API وحد العرض التجريبي، قُرئت في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/DayuanJiang/next-ai-draw-io) — الترخيص وآخر commit ووصف المشروع، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — الميزات وخيارات التثبيت وإعداد MCP والمزوّدون ونصائح النماذج ومقارنة المطوّر، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — أحدث إصدار وتاريخه وملاحظاته وملفات التثبيت، قُرئ في 23 ديسمبر 2026.
+- [دليل Docker](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — تشغيل الحاوية بأمر واحد، قُرئ في 23 ديسمبر 2026.
+- [دليل النشر دون اتصال](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — draw.io المضمَّن ومتطلب البناء، قُرئ في 23 ديسمبر 2026.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — نصائح النماذج المستضافة ذاتيًا وإعداد استدعاء الأدوات، قُرئت في 23 ديسمبر 2026.
+- [دليل لوحة الإدارة](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — رموز الوصول والحصص وكيفية تخزين المفاتيح المحفوظة، قُرئ في 23 ديسمبر 2026.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — ملاحظة عن التتبع الاختياري عبر Langfuse، قُرئ في 23 ديسمبر 2026.
+- [مسار الإصدار](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — بناء سطح المكتب وخطوات التوقيع، قُرئ في 23 ديسمبر 2026.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — ملف تمويل المطوّر الذي يذكر مدينته، قُرئ في 23 ديسمبر 2026.
+- [صفحة المشروع لدى SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — إدراج المشروع لتوقيع الشيفرة على Windows، قُرئت في 23 ديسمبر 2026.
+- [وثائق خادم MCP لـ draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — خادم MCP الرسمي المستضاف والمستضاف ذاتيًا، قُرئت في 23 ديسمبر 2026.
+- [وثائق نماذج الذكاء الاصطناعي في draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — نماذج Generate المدمج والمفاتيح الخاصة والبيانات المرسلة، قُرئت في 23 ديسمبر 2026.
+- [صفحة x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — تعليق من طرف ثالث على مراجعة المخرجات وحقوق النشر والوصول عبر MCP، قُرئت في 23 ديسمبر 2026.
+- Next AI Draw.io는 채팅으로 다이어그램을 설명하면 AI가 편집 가능한 draw.io 캔버스에 그려 주는 오픈소스 앱입니다. 브라우저, 데스크톱 앱, MCP 서버로 사용할 수 있으며 AI 제공업체와 모델은 직접 고릅니다. 이 리뷰는 개발자의 사이트, GitHub 저장소와 릴리스를 2026년 12월 23일에 읽은 내용을 바탕으로 합니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- Next AI Draw.io는 채팅으로 AI가 편집 가능한 draw.io 다이어그램을 그립니다. Apache-2.0, 웹·데스크톱·MCP 지원. draw.io 공식 MCP와의 차이도 정리했습니다.
+- **Next AI Draw.io는 채팅 프롬프트를 편집 가능한 draw.io 다이어그램으로 바꿔 주는 Apache-2.0 라이선스의 무료 앱으로, 브라우저, 데스크톱 앱, MCP 서버로 사용할 수 있습니다.** 품질은 연결하는 모델에 달려 있습니다. 개인정보 처리방침은 찾지 못했습니다(2026년 12월 23일에 읽음).
+- 최신 릴리스는 v0.5.2(2026년 11월 28일)이고 기본 브랜치의 최근 커밋은 2026년 12월 11일이므로, 방치된 프로젝트 경고는 해당하지 않습니다.
+- PromptQuorum은 이 앱을 테스트하지 않았으며, 개인정보 처리방침, 이용 약관, 법적 고지는 찾지 못했습니다(2026년 12월 23일에 읽음).
+- 이 프로젝트는 회사가 아니라 개인 개발자 Dayuan Jiang(GitHub 사용자명 DayuanJiang)이 유지합니다. 업스트림 최종 업데이트는 2026년 12월 11일로, 기본 브랜치의 가장 최근 커밋입니다. GitHub의 최신 릴리스는 2026년 11월 28일의 버전 0.5.2이며 개발이 계속되고 있습니다.
+- 개발자는 MCP 서버(npm 패키지)도 공개하고 있어, Claude Code, Cursor, Codex, VS Code 같은 에이전트가 같은 캔버스에 그릴 수 있습니다. MCP(Model Context Protocol)는 에이전트가 외부 도구를 호출할 때 쓰는 프로토콜입니다. draw.io 문서에는 별도의 공식 draw.io MCP 서버가 소개되어 있으며, 아래 대안 항목에서 비교합니다.
+- v0.5.2 릴리스 노트에 따르면 최신 릴리스에는 시퀀스, 스윔레인, 유스케이스 다이어그램 레이아웃, 신고 버튼이 있는 충돌 페이지, MCP 서버 패키지 업데이트가 추가되었습니다.
+- v0.5.2 Releases 페이지에는 macOS(Apple Silicon과 Intel)용 .dmg, Windows용 설치 .exe와 포터블 .exe, Linux용 AppImage, .deb, .rpm이 올라와 있습니다. README는 그 페이지에서 설치 파일을 받으라고 안내합니다. 데스크톱 앱은 웹 버전과 같은 앱입니다.
+- npm 패키지 또는 Claude Code 플러그인 추가
+- 개인정보 처리방침 전용 페이지를 찾지 못했습니다(2026년 12월 23일에 읽음). 사이트는 입력한 키가 브라우저에 보관되고 서버에는 저장되지 않는다고 밝힙니다.
+- 추론하는 모델은 사고 과정을 보여 주며, 인터페이스는 영어, 중국어 간체, 중국어 번체, 일본어를 지원하고 다크 모드가 있습니다. 한국어 인터페이스는 없으며, README는 영어, 중국어, 일본어 문서만 링크합니다.
+- MCP 서버에는 스크린샷 도구가 있어 에이전트가 그려진 다이어그램을 보고 고칠 수 있습니다. README에 따르면 편집기가 패키지에 들어 있어 미리보기는 오프라인에서도 작동하고, 다이어그램은 로컬 폴더에 자동 저장됩니다. 커뮤니티 마켓플레이스에는 Claude Code 플러그인도 있습니다.
+- 셀프 호스팅하는 경우 모델, 액세스 코드, 기능 스위치, 할당량을 관리하는 관리 패널이 있습니다.
+- 셀프 호스팅하는 경우, 저장소의 env.example에는 선택 사항인 Langfuse 트레이싱이 나와 있으며, 이를 설정하면 편집기가 사용자 동작의 이름도 전송한다고 되어 있습니다. 개발자의 관리 패널 가이드에 따르면 패널에 저장한 API 키는 모드 600인 data/settings.json 파일에 평문으로 저장되므로 그 서버를 보호해야 합니다.
+- 사이트와 저장소에서 개인정보 처리방침, 이용 약관, 법적 고지를 찾지 못했으므로(2026년 12월 23일에 읽음) 호스팅 데모가 무엇을 기록하는지는 문서화되어 있지 않습니다. draw.io의 MCP 문서는 자사 호스팅 서버가 계정이 필요 없고 다이어그램을 저장하지 않는다고 밝히는데, 이는 다른 제품에 대한 draw.io의 설명입니다.
+- 제한: x-cmd는 제3자의 다이어그램을 올려 AI가 복제하게 하면 원본과 매우 비슷한 결과가 나올 수 있어 저작권 위험이 있다고 경고하며, MCP 에이전트가 스스로 도구를 호출할 수 있으므로 관리 패널에서 액세스 코드와 할당량을 설정하라고 권합니다.
+- 제한: 관리 패널 가이드에 따르면 저장한 API 키는 설정 파일에 평문으로 들어가므로, 그 파일과 서버는 비공개로 유지해야 합니다.
+- 미확인: 호스팅 데모나 데스크톱 앱이 다이어그램과 요청 외에 무엇을 기록하거나 전송하는지. 개인정보 처리방침, 이용 약관, 법적 고지를 찾지 못했습니다(2026년 12월 23일에 읽음).
+- 미확인: 개발자의 소재 국가. 저장소의 후원 정보 파일(funding.json)은 개발자가 도쿄에 거주한다고 적고 있지만, 2026년 12월 23일에 읽은 개인정보 처리방침, 이용 약관, 법적 고지, 소개, 연락처 페이지 어디에도 국가가 명시되어 있지 않아 디렉터리에는 본사 국기를 표시하지 않았습니다.
+- 미확인: 설치 파일 서명. 개발자의 릴리스 워크플로는 Windows 설치 파일을 SignPath에 보내 서명하고, macOS와 Linux 빌드는 그 단계 없이 게시합니다. PromptQuorum은 설치 파일을 내려받아 서명을 확인하지 않았습니다.
+- **Next AI Draw.io는 MCP 서버를 갖춘, 채팅으로 조작하는 다이어그램 편집기입니다. PromptQuorum은 대안과 직접 비교해 보지 않았습니다.** 아래 내용은 개발자의 README, draw.io 자체 문서(2026년 12월 23일에 읽음), 각 도구에 대한 PromptQuorum 리뷰에서 가져왔습니다. README가 draw.io 공식 MCP 서버와 비교한 내용은 개발자 본인의 것이며 독립적인 비교가 아닙니다. 개발자는 자사 앱이 AI에게 선택 영역과 수동 편집을 보여 주고 AI의 변경마다 윤곽선을 표시한다고 말
+- [draw.io 내장 Generate](https://www.drawio.com/docs/manual/generate/ai-models/)
+- OpenAI, Claude, Gemini, 자신의 키 가능(draw.io 문서)
+- [draw.io MCP 서버](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)
+- 호스팅, 계정 불필요, npx 서버, 셀프 호스팅(draw.io 문서)
+- 네, 셀프 호스팅으로 가능합니다. 문서에 따르면 앱에 draw.io 사본이 들어 있어 브라우저가 embed.diagrams.net에 접속하지 않지만, draw.io를 내려받기 위해 빌드 때 한 번 인터넷 연결이 필요합니다. README에 따르면 MCP 패키지에도 편집기가 들어 있어 미리보기는 오프라인에서 작동합니다. 다른 사이트의 이미지를 웹 주소로 삽입하면 내보내기에 제한이 있다고 문서화되어 있습니다.
+- 개발자의 MCP 서버(npm 패키지)를 통해 사용합니다. README에는 Claude Code에 추가하는 명령 하나, Claude Code 커뮤니티 마켓플레이스의 플러그인, VS Code·Cursor용 원클릭 설치가 나와 있습니다. 에이전트가 그리는 동안 다이어그램이 브라우저에 나타납니다.
+- draw.io의 MCP 서버와는 무엇이 다릅니까?
+- README 자체의 비교에 따르면 Next AI Draw.io에서는 AI가 선택 영역과 수동 편집을 보고, AI의 변경마다 윤곽선이 표시되며, Ctrl+Z를 쓸 수 있습니다. 반면 draw.io 공식 서버는 완성된 뒤에 다이어그램을 보여 준다고 합니다. 이는 개발자의 시각이며 독립적인 테스트가 아닙니다. draw.io 문서에는 계정이 필요 없고 다이어그램을 저장하지 않는 호스팅 MCP 서버와, npx로 실행하는 도구 서버, 셀프 호스팅이 소개되어 있습니다(2026년 12월 23일에 읽음).
+- 스펙상으로는 폭넓게 갖추고 있습니다. 일반 draw.io 캔버스, AI의 변경을 되돌리는 버전 기록, 로컬을 포함한 25개 제공업체, 데스크톱 설치 파일, Docker, MCP 서버입니다. Apache-2.0으로 무료이고 개발도 활발하여 2026년 11월 28일에 v0.5.2 릴리스, 2026년 12월 11일에 커밋이 있습니다.
+- 절충점도 분명합니다. 품질은 연결한 모델에 달려 있고, 데모에는 한도가 있으며, 개인정보 처리방침을 찾지 못해서(2026년 12월 23일에 읽음) 데이터 경로는 선택한 제공업체만큼만 명확합니다. draw.io 안에서 빠른 초안만 필요하다면 draw.io 자체의 Generate 기능과 공식 MCP 서버가 문서화된 대안입니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 먼저 작고 기밀이 아닌 다이어그램으로 시험해 보고, 중요한 작업에는 성능이 높은 모델이나 자체 서버를 사용하십시오.
+- [Next AI Draw.io 웹사이트](https://next-ai-drawio.jiang.jp/en) — 개발자의 설명, 편집기와 다운로드 링크. 2026년 12월 23일에 읽음.
+- [소개 페이지](https://next-ai-drawio.jiang.jp/en/about) — 세 가지 사용 방법, 제공업체 목록, 키 처리, 푸터 링크. 2026년 12월 23일에 읽음.
+- [문서](https://next-ai-drawio.jiang.jp/en/docs) — 모델로 전송되는 데이터, API 키 처리, 데모 한도. 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/DayuanJiang/next-ai-draw-io) — 라이선스, 최근 커밋, 프로젝트 설명. 2026년 12월 23일에 읽음.
+- [README](https://github.com/DayuanJiang/next-ai-draw-io#readme) — 기능, 설치 옵션, MCP 설정, 제공업체, 모델 조언, 개발자의 비교. 2026년 12월 23일에 읽음.
+- [릴리스 v0.5.2](https://github.com/DayuanJiang/next-ai-draw-io/releases/tag/v0.5.2) — 최신 버전, 날짜, 릴리스 노트, 설치 파일. 2026년 12월 23일에 읽음.
+- [Docker 가이드](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/docker.md) — 명령 한 번으로 컨테이너 시작. 2026년 12월 23일에 읽음.
+- [오프라인 배포 가이드](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/offline-deployment.md) — 내장 draw.io와 빌드 요건. 2026년 12월 23일에 읽음.
+- [FAQ](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/FAQ.md) — 셀프 호스팅 모델 조언과 도구 호출 설정. 2026년 12월 23일에 읽음.
+- [관리 패널 가이드](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/docs/en/admin-panel.md) — 액세스 코드, 할당량, 저장된 키의 보관 방식. 2026년 12월 23일에 읽음.
+- [env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — 선택 사항인 Langfuse 트레이싱 관련 설명. 2026년 12월 23일에 읽음.
+- [릴리스 워크플로](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — 데스크톱 빌드와 서명 단계. 2026년 12월 23일에 읽음.
+- [funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — 개발자의 도시를 밝힌 후원 정보 파일. 2026년 12월 23일에 읽음.
+- [SignPath Foundation 프로젝트 페이지](https://signpath.org/projects/next-ai-draw-io) — Windows 코드 서명용 프로젝트 등록 정보. 2026년 12월 23일에 읽음.
+- [draw.io MCP 서버 문서](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — 호스팅형과 셀프 호스팅형 공식 MCP 서버. 2026년 12월 23일에 읽음.
+- [draw.io AI 모델 문서](https://www.drawio.com/docs/manual/generate/ai-models/) — 내장 Generate의 모델, 자신의 키, 전송되는 데이터. 2026년 12월 23일에 읽음.
+- [x-cmd 페이지](https://www.x-cmd.com/install/next-ai-draw-io/) — 출력 검토, 저작권, MCP 접근에 대한 제3자 의견. 2026년 12월 23일에 읽음.
