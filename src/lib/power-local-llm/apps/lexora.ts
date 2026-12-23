@@ -55,7 +55,7 @@ export const app: ToolRecord = {
   worksWith: null, // local-models guide describes a generic local-model plugin system and a generic "custom API" field, naming no specific provider
   engine: 'both', // runs local models itself via a model plugin, and connects to any external model service the user configures
   license: 'AGPL-3.0',
-  price: 'free', // no account needed; no bundled remote-model credits — the user's own model service/API usage is billed separately by that provider
+  price: 'free', // PromptQuorum found no price page or subscription on 2026-12-23 (website says no Lexora account is needed); no account needed; no bundled remote-model credits — the user's own model service/API usage is billed separately by that provider
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // depends entirely on whether the user runs a local model plugin or an external API
   stars: 777, // GitHub API, github.com/useLexora/Lexora, read 2026-12-23
   addedDate: '2026-11-18',
@@ -91,7 +91,7 @@ export const app: ToolRecord = {
     version: '0.27.1',
     versionSourceUrl: 'https://github.com/useLexora/Lexora/releases',
   },
-  verdict: 'Best for people who want an open-source (AGPL-3.0), cross-platform desktop AI agent, with an Android remote client, that keeps tasks and settings on-device and are willing to bring their own model service or run a local model; limited by no stated company or HQ, no formal privacy policy, an experimental relay that needs a Lexora Cloud account, and no hands-on testing by PromptQuorum.',
+  verdict: 'Best for people who want an open-source (AGPL-3.0), cross-platform desktop AI agent, with an Android remote client, that, per its data guide, keeps tasks and settings on the computer and are willing to bring their own model service or run a local model; limited by no stated company or HQ, no formal privacy policy, an experimental relay that needs a Lexora Cloud account, and no hands-on testing by PromptQuorum.',
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // GitHub API: repo pushed_at 2026-12-23T09:23:41Z; release v0.27.1 published 2026-12-23T01:49:53Z; read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/useLexora/Lexora',
