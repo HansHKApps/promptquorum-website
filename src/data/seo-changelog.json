@@ -133681,5 +133681,73 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "927aacea-d6f6-4db4-8fdb-437b1dc33a45",
+    "slug": "local-llms/local-llm-vs-cloud-gpu-cost",
+    "date": "2026-12-23T13:17:01.231Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Local GPU vs cloud GPU cost for LLMs: break-even hours using Runpod, Lambda and AWS prices read 22 November 2026, plus the formula to redo it.",
+        "new": "Local GPU vs cloud GPU cost for LLMs: break-even hours for an RTX 3090, 4090 and 5090 against Runpod rates read 23 December 2026, plus the formula."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "GPU local o en la nube para LLM: horas de equilibrio con precios de Runpod, Lambda y AWS del 22 de noviembre de 2026 y la fórmula para repetirlo.",
+        "new": "GPU local o en la nube para LLM: horas de equilibrio de RTX 3090, 4090 y 5090 frente a Runpod (leído el 23 de diciembre de 2026), más la fórmula."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "GPU محلية أم سحابية لـ LLM: ساعات التعادل بأسعار Runpod وLambda وAWS المقروءة في 22 نوفمبر 2026، مع المعادلة لإعادة الحساب.",
+        "new": "تكلفة GPU محلية مقابل سحابية لنماذج LLM: ساعات التعادل لبطاقات RTX 3090 و4090 و5090 مقابل Runpod (قُرئ في 23 ديسمبر 2026)، مع المعادلة."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "GPU local ou na nuvem para LLM: horas de equilíbrio com preços da Runpod, Lambda e AWS lidos em 22 de novembro de 2026, e a fórmula para refazer a conta.",
+        "new": "GPU local ou na nuvem para LLM: horas de equilíbrio de RTX 3090, 4090 e 5090 frente à Runpod (lido em 23 de dezembro de 2026), mais a fórmula."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale GPU oder Cloud-GPU für LLMs: Break-even-Stunden mit Runpod-, Lambda- und AWS-Preisen vom 22. November 2026 und die Formel zum Nachrechnen.",
+        "new": "Lokale GPU oder Cloud-GPU für LLMs: Break-even-Stunden für RTX 3090, 4090 und 5090 gegenüber Runpod-Preisen, gelesen am 23. Dezember 2026, plus Formel."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLM向けにローカルGPUとクラウドGPUを比較。2026年11月22日時点のRunpod・Lambda・AWSの料金で損益分岐の時間を算出し、計算式も示します。",
+        "new": "ローカルGPUとクラウドGPUのLLM費用比較。RTX 3090・4090・5090の損益分岐時間を、2026年12月23日に読み取ったRunpod料金と比べ、計算式も示します。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "GPU local ou cloud pour LLM : heures de rentabilité avec les prix Runpod, Lambda et AWS relevés le 22 novembre 2026, et la formule pour refaire le calcul.",
+        "new": "GPU local ou cloud pour LLM : heures de rentabilité d'une RTX 3090, 4090 et 5090 face aux tarifs Runpod lus le 23 décembre 2026, et la formule à refaire."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM用本地GPU还是云GPU更省钱：用2026年11月22日读取的Runpod、Lambda和AWS价格算出盈亏平衡小时数，并附计算公式供你自行重算。",
+        "new": "本地GPU与云GPU运行LLM的成本对比：RTX 3090、4090、5090对比Runpod价格（读取于2026年12月23日）的回本小时数，并附计算公式。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM에 로컬 GPU와 클라우드 GPU 중 무엇이 저렴한지, 2026년 11월 22일 확인한 Runpod·Lambda·AWS 가격으로 손익분기 시간을 계산하고 공식도 제공합니다.",
+        "new": "로컬 GPU와 클라우드 GPU의 LLM 비용 비교: RTX 3090·4090·5090의 손익분기 시간을 2026년 12월 23일에 읽은 Runpod 요금과 비교하고 계산식을 보여 줍니다."
+      }
+    ],
+    "reason": "Batch 5 refresh: Community Cloud rates removed, Secure Cloud prices re-read, break-even recomputed, usage tables added; metaDescription rewritten",
+    "queries": [
+      "cloud gpu for llm",
+      "best cloud gpu for llm",
+      "llm gpu costs unexpectedly high",
+      "ローカルllm クラウドgpu",
+      "cout serveur gpu llm"
+    ],
+    "baseline": {
+      "position": 18.63,
+      "impressions": 446,
+      "clicks": 2,
+      "ctr": 0.004484304932735426,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
