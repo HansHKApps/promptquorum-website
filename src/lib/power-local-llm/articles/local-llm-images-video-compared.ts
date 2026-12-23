@@ -2,7 +2,7 @@
 // Slug: local-llm-images-video-compared
 // Category comparison guide for the `images-video` group. The comparison table is NOT written here:
 // it is generated from the tool records (src/lib/power-local-llm/apps/*.ts) by the section whose
-// `component` is 'CategoryCompareTable', so this article can never contradict the tool data.
+// `component` is 'CategoryCompareTable', so this article starts from the same tool data.
 // Every per-tool statement below must also hold in that tool's own review (see docs/PAGE_UPDATER.md
 // Step 4.5, category<->review rule). Keep the locale blocks structurally identical to `en`.
 
@@ -51,13 +51,36 @@ const PRICED = (segment: string, price: string, lang: string): string => LIST(RO
 // Number of tools of one tab that the Runs column marks Hybrid.
 const HYBRID_N = (segment: string): number => ROWS(segment).filter((r) => r.cells.locality === 'Hybrid').length
 const READ = (lang: string): string => formatDisplayDate(READ_DATE, lang as Language)
+// Display date for a record date; French writes the first of a month as "1er".
+const DISP = (iso: string | undefined, lang: string): string => {
+  const d = formatDisplayDate(iso, lang as Language)
+  return lang === 'fr' ? d.replace(/^1 /, '1er ') : d
+}
+// ACDSee's last-update date is the date shown on its release-notes page (not a commit or tag date), so the text says so.
+const RN_DATED: Record<string, (d: string) => string> = {
+  en: (d) => `release-notes page dated ${d}`,
+  de: (d) => `Seite mit Versionshinweisen vom ${d}`,
+  fr: (d) => `page des notes de version datée du ${d}`,
+  es: (d) => `página de notas de la versión con fecha ${d}`,
+  pt: (d) => `página de notas de versão datada de ${d}`,
+  ja: (d) => `${d}付けのリリースノートページ`,
+  zh: (d) => `发布说明页面日期为${d}`,
+  ar: (d) => `صفحة ملاحظات الإصدار بتاريخ ${d}`,
+  ko: (d) => `${d}자 릴리스 노트 페이지`,
+}
 // Tools of one tab whose record shows no upstream update in the 90 days before READ_DATE, with the date of the last one.
 const QUIET_ROWS = (segment: string): Row[] =>
   ROWS(segment)
     .filter((r) => { const d = BY_SLUG.get(r.slug)?.lastUpstreamUpdate; return !!d && d < STALE_CUTOFF })
     .sort((a, b) => String(BY_SLUG.get(a.slug)?.lastUpstreamUpdate).localeCompare(String(BY_SLUG.get(b.slug)?.lastUpstreamUpdate)))
 const QUIET = (segment: string, lang: string): string =>
-  LIST(QUIET_ROWS(segment).map((r) => `${LINK(r, lang)} (${formatDisplayDate(BY_SLUG.get(r.slug)?.lastUpstreamUpdate, lang as Language)})`), lang)
+  LIST(
+    QUIET_ROWS(segment).map((r) => {
+      const d = DISP(BY_SLUG.get(r.slug)?.lastUpstreamUpdate, lang)
+      return `${LINK(r, lang)} (${r.slug === 'acdsee-photo-studio-ultimate' ? RN_DATED[lang](d) : d})`
+    }),
+    lang,
+  )
 // Links to the pages the last-update dates above were read from (GitHub repositories, release notes).
 const QUIET_SOURCES = (lang: string): string =>
   LIST(
@@ -91,7 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR',
     seoTitle: 'Local AI Image, Video & Vision Tools Compared 2026',
     intro:
-      `Local image tools do two different jobs — generating images and video from a prompt, and understanding the images you give them — and no single feature list compares them fairly. This guide compares ${IV_TOTAL} free and paid tools that can run on your own hardware, one job at a time, using a comparison table generated from the same data as each tool's own PromptQuorum review, so the table and the reviews cannot disagree. The Runs column marks tools that also use cloud services as Hybrid.`,
+      `Local image tools do two different jobs — generating images and video from a prompt, and understanding the images you give them — and no single feature list compares them fairly. This guide compares ${IV_TOTAL} free and paid tools that can run on your own hardware, one job at a time, using a comparison table generated from the same data as each tool's own PromptQuorum review, so the table and the reviews start from the same records. The Runs column marks tools that also use cloud services as Hybrid.`,
     metaDescription:
       `Compare ${IV_TOTAL} local image tools by job: image and video generation (ComfyUI, Fooocus, Draw Things) or vision, OCR and photo apps. Licenses, platforms, video.`,
     twitterDescription:
@@ -164,7 +187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'How the Tools Were Compared',
         content: [
-          'Each tool\'s facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool\'s directory record. The comparison table below is generated from those records, and the tool\'s own review draws on the same record, so the two cannot state different values.',
+          'Each tool\'s facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool\'s directory record. The comparison table below is generated from those records, and the tool\'s own review draws on the same record, so both start from the same values.',
           'Category-specific attributes (for example inpainting or extension support) were read from each project\'s official README or website and are recorded only where the documentation states them. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (experimental, dependent on a fork, or a hosted service rather than a local feature), the attribute is left out of the table and covered in the tool\'s review instead.',
           'Only tools with their own PromptQuorum review are in the table. The comparison lists tools that run on your own hardware; it does not rank them, because the right one depends on your constraint.',
         ],
@@ -181,7 +204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Workflow style.** ${WITH('image-video-generation', 'nodeWorkflow', 'en')} document node-based or graph workflows. The other tools' documentation does not describe a node editor.`,
           `**Extensions and plugins.** ${WITH('image-video-generation', 'extensions', 'en')} document an extension or plugin system.`,
-          `**Video.** ${WITH('image-video-generation', 'videoGeneration', 'en')} document video or animation generation. The records do not say whether a tool animates a still image, a text prompt or both; check the tool's review.`,
+          `**Video.** ${WITH('image-video-generation', 'videoGeneration', 'en')} document video or animation generation. The records do not say whether a tool animates a still image, a text prompt or both; check the tool's review. [InvokeAI](/power-local-llm/invokeai-review)'s README says it generates images and video (read on ${READ('en')}); its record does not yet mark video, so the table shows a dash.`,
           `**Inpainting.** ${WITH('image-video-generation', 'inpainting', 'en')} document inpainting.`,
           `**Low-VRAM operation.** ${WITH('image-video-generation', 'lowVram', 'en')} document a low-VRAM mode or a stated small-VRAM requirement; for the others, check the review, since the requirement depends on the model you load.`,
           `**Local API.** ${WITH('image-video-generation', 'apiServer', 'en')} document an API other apps can call.`,
@@ -189,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**License.** ${GEN('AGPL-3.0','en')} are AGPL-3.0; ${GEN('GPL-3.0','en')} are GPL-3.0; ${GEN('Apache-2.0','en')} are Apache-2.0; ${GEN('MIT','en')} are MIT. The other ${LIC_OTHER_N('image-video-generation')} tools list proprietary, custom, source-available or OpenRAIL terms, or state no license: ${LIC_OTHER('image-video-generation','en')}. Copyleft licenses attach conditions to distributing modified versions — see [AI Tool Licenses Explained](/power-local-llm/ai-tool-licenses-explained). The Draw Things record lists the app as closed source; the [Draw Things community repository README](https://github.com/drawthingsai/draw-things-community) says the app is managed in a private repository and that the community repository holds public-facing code that runs it, and GitHub lists that repository as GPL-3.0 (read on ${READ('en')}).`,
           `**Price.** ${FACTS['image-video-generation'].price.free} of the ${IV_GENERATION} tools are free, ${FACTS['image-video-generation'].price.freemium} are freemium (${PRICED('image-video-generation', 'Freemium', 'en')}) and ${FACTS['image-video-generation'].price.paid} are paid (${PRICED('image-video-generation', 'Paid', 'en')}). What the paid part of a freemium tool covers differs, so read its review.`,
           `**Maintenance.** PromptQuorum read the pages listed in Sources on ${READ('en')}. The last release or commit (whichever is newer) of these tools is more than 90 days older than that date: ${QUIET('image-video-generation','en')}. Treat them as possibly unmaintained and check the project page before relying on them. The [Fooocus README](https://github.com/lllyasviel/Fooocus) says the project is in limited long-term support with bug fixes only.`,
-          `**3D generation.** [Modly](/power-local-llm/modly-review) generates 3D meshes from an image or a text prompt with models that run on your own GPU, and exports GLB, OBJ, STL and PLY. Its docs say an NVIDIA GPU is required. PromptQuorum found no other 3D generation tool in its directory on ${READ('en')}, so there is no comparison segment; PromptQuorum has not tested it.`,
+          `**3D generation.** [Modly](/power-local-llm/modly-review) generates 3D meshes from an image or a text prompt with models that run on your own GPU, and exports GLB, OBJ, STL and PLY. Its docs say an NVIDIA GPU is required. Modly is the only tool in this comparison built mainly for 3D, so there is no 3D comparison segment; the [ComfyUI README](https://github.com/comfyanonymous/ComfyUI) also lists 3D models among what it generates (read on ${READ('en')}). PromptQuorum has not tested Modly.`,
         ],
       },
       videoModels: {
@@ -198,7 +221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `The tools above load models, and the model's own license and hardware notes decide what you may do and what GPU you need. The facts below were read from the model cards and license files linked here on ${READ('en')}. PromptQuorum has not run these models, and this is not legal advice.`,
         items: [
           `**Wan2.2 (Alibaba, Wan-AI).** The [TI2V-5B card](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) states text-to-video and image-to-video at 720P and 24 fps on a single consumer-grade GPU such as an RTX 4090, shows a command that runs on a GPU with at least 24 GB of VRAM, and names the Apache 2.0 license. The [I2V-A14B card](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) says its command needs a GPU with at least 80 GB of VRAM and also names Apache 2.0.`,
-          `**HunyuanVideo 1.5 (Tencent).** The [model card](https://huggingface.co/tencent/HunyuanVideo-1.5) lists a minimum of 14 GB of GPU memory with model offloading enabled. The [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) states that it does not apply in the European Union, the United Kingdom and South Korea, so check it before use if you are in one of those regions.`,
+          `**HunyuanVideo 1.5 (Tencent).** The [model card](https://huggingface.co/tencent/HunyuanVideo-1.5) lists a minimum of 14 GB of GPU memory with model offloading enabled. The [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) says it grants no license in the European Union, the United Kingdom and South Korea (use there is unlicensed under its text) and has further conditions, so read it before use.`,
           `**LTX-2.3 (Lightricks).** The [model card](https://huggingface.co/Lightricks/LTX-2.3) lists image-to-video among its tasks and links the LTX-2 Community License Agreement, dated 5 January 2026. Its [license file](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2) says entities with annual revenues of at least 10 million US dollars must obtain a paid commercial-use license.`,
           `**CogVideoX-5B-I2V (THUDM).** The [model card](https://huggingface.co/THUDM/CogVideoX-5b-I2V) names the CogVideoX LICENSE file in its repository rather than a standard license, so read that file for the conditions.`,
           `**Which tools run them.** The [ComfyUI README](https://github.com/comfyanonymous/ComfyUI) lists Wan 2.1 and 2.2, LTX-Video 2 and 2.3, HunyuanVideo 1.5 and CogVideoX among its video-generation model families. For other tools, read the supported-model list in their README or review; the table does not record model support.`,
@@ -249,7 +272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Do any of these tools have an affiliate link?',
-            a: 'No. PromptQuorum is not enrolled in any affiliate program for these tools and earns no commission on links to them.',
+            a: 'No affiliate link on this page points to the compared tools; the banner on this page is separate.',
           },
           {
             q: 'How often is this comparison updated?',
@@ -261,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use images and videos from a local tool commercially?',
-            a: 'That depends on the license of the model you load, not only on the tool. The Stable Diffusion v1-4 card allows commercial use under CreativeML OpenRAIL-M with conditions, the LTX-2 Community License Agreement requires entities with annual revenues of at least 10 million US dollars to obtain a paid commercial-use license, and the Tencent Hunyuan Community License says it does not apply in the EU, the UK and South Korea. Read each model\'s license; this is not legal advice.',
+            a: 'That depends on the license of the model you load, not only on the tool. The Stable Diffusion v1-4 card allows commercial use under CreativeML OpenRAIL-M with conditions, the LTX-2 Community License Agreement requires entities with annual revenues of at least 10 million US dollars to obtain a paid commercial-use license, and the Tencent Hunyuan Community License says it grants no license in the EU, the UK and South Korea and has further conditions. Read each model\'s license; this is not legal advice.',
           },
         ],
       },
@@ -338,7 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale Bild-, Video- und Vision-Tools im Vergleich (2026): Generierung, Vision und OCR',
     seoTitle: 'Lokale Bild-, Video- & Vision-Tools im Vergleich 2026',
     intro:
-      `Lokale Bild-Tools erfüllen zwei unterschiedliche Aufgaben — Bilder und Videos aus einem Prompt erzeugen und Bilder verstehen, die man ihnen gibt — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${IV_TOTAL} kostenlose und kostenpflichtige Tools, die auf der eigenen Hardware laufen können, Aufgabe für Aufgabe, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie die jeweilige PromptQuorum-Rezension des Tools, sodass sich Tabelle und Rezensionen nicht widersprechen können. Die Spalte „Ausführung“ markiert Tools, die auch Cloud-Dienste nutzen, als Hybrid.`,
+      `Lokale Bild-Tools erfüllen zwei unterschiedliche Aufgaben — Bilder und Videos aus einem Prompt erzeugen und Bilder verstehen, die man ihnen gibt — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${IV_TOTAL} kostenlose und kostenpflichtige Tools, die auf der eigenen Hardware laufen können, Aufgabe für Aufgabe, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie die jeweilige PromptQuorum-Rezension des Tools, sodass Tabelle und Rezensionen von denselben Einträgen ausgehen. Die Spalte „Ausführung“ markiert Tools, die auch Cloud-Dienste nutzen, als Hybrid.`,
     metaDescription:
       `${IV_TOTAL} lokale Bild-Tools im Vergleich: Bild- und Videogenerierung (ComfyUI, Fooocus, Draw Things) oder Vision, OCR, Foto-Apps. Lizenzen, Plattformen, Video.`,
     twitterDescription:
@@ -411,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'So wurden die Tools verglichen',
         content: [
-          'Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und aufgabenspezifische Merkmale — werden einmal im Verzeichniseintrag des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Tools stützt sich auf denselben Eintrag, sodass beide keine unterschiedlichen Werte nennen können.',
+          'Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und aufgabenspezifische Merkmale — werden einmal im Verzeichniseintrag des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Einträgen erzeugt, und die Rezension des Tools stützt sich auf denselben Eintrag, sodass beide von denselben Werten ausgehen.',
           'Aufgabenspezifische Merkmale (zum Beispiel Inpainting oder Erweiterungsunterstützung) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und nur dort erfasst, wo die Dokumentation sie angibt. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich, statt zu raten; wo eine Aussage eingeschränkt ist (experimentell, abhängig von einem Fork oder ein gehosteter Dienst statt einer lokalen Funktion), wird das Merkmal aus der Tabelle weggelassen und stattdessen in der Rezension des Tools behandelt.',
           'Nur Tools mit eigener PromptQuorum-Rezension stehen in der Tabelle. Der Vergleich listet Tools, die auf der eigenen Hardware laufen; er ordnet sie nicht in eine Rangfolge, weil das passende Tool von Ihrer Einschränkung abhängt.',
         ],
@@ -428,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Workflow-Stil.** ${WITH('image-video-generation', 'nodeWorkflow', 'de')} dokumentieren knoten- oder graphbasierte Workflows. Die Dokumentation der übrigen Tools beschreibt keinen Node-Editor.`,
           `**Erweiterungen und Plugins.** ${WITH('image-video-generation', 'extensions', 'de')} dokumentieren ein Erweiterungs- oder Plugin-System.`,
-          `**Video.** ${WITH('image-video-generation', 'videoGeneration', 'de')} dokumentieren die Erzeugung von Video oder Animation. Die Datensätze geben nicht an, ob ein Tool ein Standbild, einen Text-Prompt oder beides animiert; schauen Sie in die Rezension des Tools.`,
+          `**Video.** ${WITH('image-video-generation', 'videoGeneration', 'de')} dokumentieren die Erzeugung von Video oder Animation. Die Datensätze geben nicht an, ob ein Tool ein Standbild, einen Text-Prompt oder beides animiert; schauen Sie in die Rezension des Tools. Laut README von [InvokeAI](/de/power-local-llm/invokeai-review) erzeugt es Bilder und Video (gelesen am ${READ('de')}); sein Eintrag markiert Video noch nicht, daher zeigt die Tabelle einen Strich.`,
           `**Inpainting.** ${WITH('image-video-generation', 'inpainting', 'de')} dokumentieren Inpainting.`,
           `**Betrieb mit wenig VRAM.** ${WITH('image-video-generation', 'lowVram', 'de')} dokumentieren einen Low-VRAM-Modus oder eine angegebene geringe VRAM-Anforderung; bei den übrigen in der Rezension nachlesen, da die Anforderung vom geladenen Modell abhängt.`,
           `**Lokale API.** ${WITH('image-video-generation', 'apiServer', 'de')} dokumentieren eine API, die andere Apps aufrufen können.`,
@@ -436,7 +459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Lizenz.** ${GEN('AGPL-3.0','de')} stehen unter AGPL-3.0; ${GEN('GPL-3.0','de')} unter GPL-3.0; ${GEN('Apache-2.0','de')} unter Apache-2.0; ${GEN('MIT','de')} unter MIT. Die übrigen ${LIC_OTHER_N('image-video-generation')} Tools nennen proprietäre, benutzerdefinierte, quellenverfügbare oder OpenRAIL-Bedingungen oder geben keine Lizenz an: ${LIC_OTHER('image-video-generation','de')}. Copyleft-Lizenzen knüpfen Bedingungen an die Weitergabe veränderter Versionen — siehe [KI-Tool-Lizenzen erklärt](/de/power-local-llm/ai-tool-licenses-explained). Der Datensatz von Draw Things führt die App als Closed Source; laut [README des Draw-Things-Community-Repositorys](https://github.com/drawthingsai/draw-things-community) wird die App in einem privaten Repository verwaltet, und das Community-Repository enthält öffentlich zugänglichen Code, der sie betreibt; GitHub führt dieses Repository als GPL-3.0 (gelesen am ${READ('de')}).`,
           `**Preis.** ${FACTS['image-video-generation'].price.free} der ${IV_GENERATION} Tools sind kostenlos, ${FACTS['image-video-generation'].price.freemium} sind Freemium (${PRICED('image-video-generation', 'Freemium', 'de')}) und ${FACTS['image-video-generation'].price.paid} sind kostenpflichtig (${PRICED('image-video-generation', 'Paid', 'de')}). Was der kostenpflichtige Teil eines Freemium-Tools umfasst, ist unterschiedlich; lesen Sie dazu die Rezension.`,
           `**Wartung.** PromptQuorum hat die unter Quellen aufgeführten Seiten am ${READ('de')} gelesen. Die letzte Version oder der letzte Commit (je nachdem, was neuer ist) liegt bei diesen Tools mehr als 90 Tage vor diesem Datum: ${QUIET('image-video-generation','de')}. Betrachten Sie sie als möglicherweise nicht mehr gepflegt und prüfen Sie die Projektseite, bevor Sie sich darauf verlassen. Laut [README von Fooocus](https://github.com/lllyasviel/Fooocus) befindet sich das Projekt im eingeschränkten Langzeit-Support (Limited Long-Term Support) mit reinen Fehlerkorrekturen.`,
-          `**3D-Generierung.** [Modly](/de/power-local-llm/modly-review) erzeugt 3D-Meshes aus einem Bild oder Text-Prompt mit Modellen, die auf Ihrer eigenen GPU laufen, und exportiert GLB, OBJ, STL und PLY. Laut Dokumentation ist eine NVIDIA-GPU erforderlich. PromptQuorum hat am ${READ('de')} kein weiteres 3D-Generierungs-Tool im Verzeichnis gefunden, daher gibt es kein Vergleichssegment; PromptQuorum hat es nicht getestet.`,
+          `**3D-Generierung.** [Modly](/de/power-local-llm/modly-review) erzeugt 3D-Meshes aus einem Bild oder Text-Prompt mit Modellen, die auf Ihrer eigenen GPU laufen, und exportiert GLB, OBJ, STL und PLY. Laut Dokumentation ist eine NVIDIA-GPU erforderlich. Modly ist das einzige Tool in diesem Vergleich, das hauptsächlich für 3D gebaut ist, daher gibt es kein 3D-Vergleichssegment; die [README von ComfyUI](https://github.com/comfyanonymous/ComfyUI) nennt unter dem, was es erzeugt, ebenfalls 3D-Modelle (gelesen am ${READ('de')}). PromptQuorum hat Modly nicht getestet.`,
         ],
       },
       videoModels: {
@@ -445,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `Die Tools oben laden Modelle, und Lizenz und Hardwarehinweise des Modells bestimmen, was Sie damit dürfen und welche GPU Sie brauchen. Die folgenden Angaben wurden am ${READ('de')} aus den hier verlinkten Modellkarten und Lizenzdateien gelesen. PromptQuorum hat diese Modelle nicht ausgeführt, und dies ist keine Rechtsberatung.`,
         items: [
           `**Wan2.2 (Alibaba, Wan-AI).** Die [Karte von TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) nennt Text-zu-Video und Bild-zu-Video mit 720P und 24 fps auf einer einzelnen Consumer-GPU wie einer RTX 4090, zeigt einen Befehl, der auf einer GPU mit mindestens 24 GB VRAM läuft, und nennt die Lizenz Apache 2.0. Die [Karte von I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) gibt an, dass ihr Befehl eine GPU mit mindestens 80 GB VRAM benötigt, und nennt ebenfalls Apache 2.0.`,
-          `**HunyuanVideo 1.5 (Tencent).** Die [Modellkarte](https://huggingface.co/tencent/HunyuanVideo-1.5) nennt mindestens 14 GB GPU-Speicher bei aktiviertem Modell-Offloading. Die [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) legt fest, dass sie in der Europäischen Union, im Vereinigten Königreich und in Südkorea nicht gilt; prüfen Sie sie daher vor der Nutzung, wenn Sie sich in einer dieser Regionen befinden.`,
+          `**HunyuanVideo 1.5 (Tencent).** Die [Modellkarte](https://huggingface.co/tencent/HunyuanVideo-1.5) nennt mindestens 14 GB GPU-Speicher bei aktiviertem Modell-Offloading. Die [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) räumt in der Europäischen Union, im Vereinigten Königreich und in Südkorea keine Lizenz ein (Nutzung dort ist laut Text nicht lizenziert) und enthält weitere Bedingungen; lesen Sie sie vor der Nutzung.`,
           `**LTX-2.3 (Lightricks).** Die [Modellkarte](https://huggingface.co/Lightricks/LTX-2.3) nennt Bild-zu-Video unter ihren Aufgaben und verlinkt die LTX-2 Community License Agreement vom 5. Januar 2026. Laut [Lizenzdatei](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2) müssen Unternehmen mit einem Jahresumsatz von mindestens 10 Millionen US-Dollar eine kostenpflichtige Lizenz für die kommerzielle Nutzung erwerben.`,
           `**CogVideoX-5B-I2V (THUDM).** Die [Modellkarte](https://huggingface.co/THUDM/CogVideoX-5b-I2V) nennt statt einer Standardlizenz die Datei CogVideoX LICENSE in ihrem Repository; die Bedingungen stehen in dieser Datei.`,
           `**Welche Tools sie ausführen.** Die [README von ComfyUI](https://github.com/comfyanonymous/ComfyUI) nennt Wan 2.1 und 2.2, LTX-Video 2 und 2.3, HunyuanVideo 1.5 und CogVideoX unter ihren Modellfamilien für die Videogenerierung. Bei anderen Tools steht die Liste unterstützter Modelle in deren README oder Rezension; die Tabelle erfasst keine Modellunterstützung.`,
@@ -496,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Hat eines dieser Tools einen Affiliate-Link?',
-            a: 'Nein. PromptQuorum ist für diese Tools in keinem Affiliate-Programm angemeldet und erhält für Links zu ihnen keine Provision.',
+            a: 'Kein Affiliate-Link auf dieser Seite führt zu den verglichenen Tools; das Banner auf dieser Seite ist davon getrennt.',
           },
           {
             q: 'Wie oft wird dieser Vergleich aktualisiert?',
@@ -508,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Darf ich Bilder und Videos aus einem lokalen Tool kommerziell nutzen?',
-            a: 'Das hängt von der Lizenz des geladenen Modells ab, nicht nur vom Tool. Die Karte von Stable Diffusion v1-4 erlaubt kommerzielle Nutzung unter CreativeML OpenRAIL-M mit Bedingungen, die LTX-2 Community License Agreement verlangt von Unternehmen mit einem Jahresumsatz von mindestens 10 Millionen US-Dollar eine kostenpflichtige Lizenz für die kommerzielle Nutzung, und die Tencent Hunyuan Community License gilt nach eigener Angabe nicht in der EU, im Vereinigten Königreich und in Südkorea. Lesen Sie die Lizenz jedes Modells; dies ist keine Rechtsberatung.',
+            a: 'Das hängt von der Lizenz des geladenen Modells ab, nicht nur vom Tool. Die Karte von Stable Diffusion v1-4 erlaubt kommerzielle Nutzung unter CreativeML OpenRAIL-M mit Bedingungen, die LTX-2 Community License Agreement verlangt von Unternehmen mit einem Jahresumsatz von mindestens 10 Millionen US-Dollar eine kostenpflichtige Lizenz für die kommerzielle Nutzung, und die Tencent Hunyuan Community License räumt nach eigener Angabe in der EU, im Vereinigten Königreich und in Südkorea keine Lizenz ein und enthält weitere Bedingungen. Lesen Sie die Lizenz jedes Modells; dies ist keine Rechtsberatung.',
           },
         ],
       },
@@ -585,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Outils locaux d\'image, de vidéo et de vision : comparatif (2026) — génération, vision et OCR',
     seoTitle: 'Outils locaux image, vidéo et vision : comparatif 2026',
     intro:
-      `Les outils d'image locaux remplissent deux missions distinctes — générer des images et des vidéos à partir d'un prompt, et comprendre les images qu'on leur fournit — et aucune liste de fonctionnalités unique ne permet de les comparer équitablement. Ce guide compare ${IV_TOTAL} outils gratuits et payants qui peuvent fonctionner sur votre propre matériel, une mission à la fois, à l'aide d'un tableau comparatif généré à partir des mêmes données que l'avis PromptQuorum de chaque outil : le tableau et les avis ne peuvent donc pas se contredire. La colonne « Exécution » signale comme hybrides les outils qui utilisent aussi des services cloud.`,
+      `Les outils d'image locaux remplissent deux missions distinctes — générer des images et des vidéos à partir d'un prompt, et comprendre les images qu'on leur fournit — et aucune liste de fonctionnalités unique ne permet de les comparer équitablement. Ce guide compare ${IV_TOTAL} outils gratuits et payants qui peuvent fonctionner sur votre propre matériel, une mission à la fois, à l'aide d'un tableau comparatif généré à partir des mêmes données que l'avis PromptQuorum de chaque outil : le tableau et les avis partent donc des mêmes fiches. La colonne « Exécution » signale comme hybrides les outils qui utilisent aussi des services cloud.`,
     metaDescription:
       `${IV_TOTAL} outils d'image locaux comparés : génération d'images et de vidéos (ComfyUI, Fooocus, Draw Things) ou vision, OCR, photo. Licences, plateformes, vidéo.`,
     twitterDescription:
@@ -658,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'Comment les outils ont été comparés',
         content: [
-          'Les informations sur chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à la catégorie — sont enregistrées une seule fois, dans la fiche de l\'outil dans le répertoire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l\'avis de l\'outil s\'appuie sur la même fiche : les deux ne peuvent donc pas indiquer des valeurs différentes.',
+          'Les informations sur chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à la catégorie — sont enregistrées une seule fois, dans la fiche de l\'outil dans le répertoire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l\'avis de l\'outil s\'appuie sur la même fiche : les deux partent donc des mêmes valeurs.',
           `Les attributs propres à la catégorie (par exemple l'inpainting ou la prise en charge des extensions) ont été relevés dans le README ou sur le site officiel de chaque projet et ne sont enregistrés que lorsque la documentation les indique. Lorsque la documentation est muette, le tableau affiche un tiret plutôt que de deviner ; lorsqu'une affirmation est nuancée (expérimentale, dépendante d'un fork, ou service hébergé plutôt que fonctionnalité locale), l'attribut est retiré du tableau et traité dans l'avis de l'outil.`,
           'Seuls les outils dotés de leur propre avis PromptQuorum figurent dans le tableau. Le comparatif recense des outils qui fonctionnent sur votre propre matériel ; il ne les classe pas, car le bon choix dépend de votre contrainte.',
         ],
@@ -675,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Style de workflow.** ${WITH('image-video-generation', 'nodeWorkflow', 'fr')} documentent des workflows par nœuds ou par graphe. La documentation des autres outils ne décrit pas d'éditeur de nœuds.`,
           `**Extensions et plugins.** ${WITH('image-video-generation', 'extensions', 'fr')} documentent un système d'extensions ou de plugins.`,
-          `**Vidéo.** ${WITH('image-video-generation', 'videoGeneration', 'fr')} documentent la génération de vidéos ou d'animations. Les fiches ne précisent pas si un outil anime une image fixe, un prompt texte ou les deux ; consultez l'avis de l'outil.`,
+          `**Vidéo.** ${WITH('image-video-generation', 'videoGeneration', 'fr')} documentent la génération de vidéos ou d'animations. Les fiches ne précisent pas si un outil anime une image fixe, un prompt texte ou les deux ; consultez l'avis de l'outil. Le README d'[InvokeAI](/fr/power-local-llm/invokeai-review) indique qu'il génère des images et des vidéos (lu le ${READ('fr')}) ; sa fiche ne marque pas encore la vidéo, c'est pourquoi le tableau affiche un tiret.`,
           `**Inpainting.** ${WITH('image-video-generation', 'inpainting', 'fr')} documentent l'inpainting.`,
           `**Fonctionnement avec peu de VRAM.** ${WITH('image-video-generation', 'lowVram', 'fr')} documentent un mode faible VRAM ou une exigence de VRAM réduite ; pour les autres, consultez l'avis, car l'exigence dépend du modèle que vous chargez.`,
           `**API locale.** ${WITH('image-video-generation', 'apiServer', 'fr')} documentent une API que d'autres applications peuvent appeler.`,
@@ -683,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Licence.** ${GEN('AGPL-3.0','fr')} sont sous AGPL-3.0 ; ${GEN('GPL-3.0','fr')} sous GPL-3.0 ; ${GEN('Apache-2.0','fr')} sous Apache-2.0 ; ${GEN('MIT','fr')} sous MIT. Les ${LIC_OTHER_N('image-video-generation')} autres outils indiquent des conditions propriétaires, personnalisées, à code source disponible ou OpenRAIL, ou aucune licence : ${LIC_OTHER('image-video-generation','fr')}. Les licences copyleft assortissent de conditions la diffusion de versions modifiées — voir [Les licences des outils d'IA expliquées](/fr/power-local-llm/ai-tool-licenses-explained). La fiche de Draw Things indique une application à code source fermé ; le [README du dépôt communautaire de Draw Things](https://github.com/drawthingsai/draw-things-community) précise que l'application est gérée dans un dépôt privé et que le dépôt communautaire contient du code public qui la fait fonctionner, et GitHub indique ce dépôt sous GPL-3.0 (lu le ${READ('fr')}).`,
           `**Prix.** ${FACTS['image-video-generation'].price.free} des ${IV_GENERATION} outils sont gratuits, ${FACTS['image-video-generation'].price.freemium} sont freemium (${PRICED('image-video-generation', 'Freemium', 'fr')}) et ${FACTS['image-video-generation'].price.paid} sont payants (${PRICED('image-video-generation', 'Paid', 'fr')}). Ce que couvre la partie payante d'un outil freemium varie ; lisez son avis.`,
           `**Maintenance.** PromptQuorum a lu les pages citées dans les Sources le ${READ('fr')}. La dernière version ou le dernier commit (le plus récent des deux) de ces outils date de plus de 90 jours avant cette date : ${QUIET('image-video-generation','fr')}. Considérez-les comme éventuellement non maintenus et consultez la page du projet avant de vous y fier. Selon le [README de Fooocus](https://github.com/lllyasviel/Fooocus), le projet est en support à long terme limité (« limited long-term support »), avec uniquement des corrections de bugs.`,
-          `**Génération 3D.** [Modly](/fr/power-local-llm/modly-review) génère des maillages 3D à partir d'une image ou d'un prompt texte avec des modèles qui s'exécutent sur votre propre GPU, et exporte en GLB, OBJ, STL et PLY. Sa documentation indique qu'un GPU NVIDIA est requis. PromptQuorum n'a trouvé aucun autre outil de génération 3D dans son répertoire le ${READ('fr')} ; il n'y a donc pas de segment de comparaison, et PromptQuorum ne l'a pas testé.`,
+          `**Génération 3D.** [Modly](/fr/power-local-llm/modly-review) génère des maillages 3D à partir d'une image ou d'un prompt texte avec des modèles qui s'exécutent sur votre propre GPU, et exporte en GLB, OBJ, STL et PLY. Sa documentation indique qu'un GPU NVIDIA est requis. Modly est le seul outil de cette comparaison conçu principalement pour la 3D ; il n'y a donc pas de segment de comparaison 3D. Le [README de ComfyUI](https://github.com/comfyanonymous/ComfyUI) cite aussi les modèles 3D parmi ce qu'il génère (lu le ${READ('fr')}). PromptQuorum n'a pas testé Modly.`,
         ],
       },
       videoModels: {
@@ -692,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `Les outils ci-dessus chargent des modèles, et la licence et les indications matérielles du modèle déterminent ce que vous avez le droit d'en faire et de quel GPU vous avez besoin. Les informations ci-dessous ont été lues le ${READ('fr')} dans les fiches de modèle et les fichiers de licence liés ici. PromptQuorum n'a pas exécuté ces modèles, et ceci ne constitue pas un conseil juridique.`,
         items: [
           `**Wan2.2 (Alibaba, Wan-AI).** La [fiche de TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) indique du texte vers vidéo et de l'image vers vidéo en 720P et 24 images par seconde sur un seul GPU grand public comme une RTX 4090, montre une commande qui s'exécute sur un GPU d'au moins 24 Go de VRAM, et cite la licence Apache 2.0. La [fiche de I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) indique que sa commande exige un GPU d'au moins 80 Go de VRAM et cite aussi Apache 2.0.`,
-          `**HunyuanVideo 1.5 (Tencent).** La [fiche du modèle](https://huggingface.co/tencent/HunyuanVideo-1.5) indique un minimum de 14 Go de mémoire GPU avec le déchargement du modèle activé. La [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) précise qu'elle ne s'applique pas dans l'Union européenne, au Royaume-Uni et en Corée du Sud ; lisez-la donc avant utilisation si vous vous trouvez dans l'une de ces régions.`,
+          `**HunyuanVideo 1.5 (Tencent).** La [fiche du modèle](https://huggingface.co/tencent/HunyuanVideo-1.5) indique un minimum de 14 Go de mémoire GPU avec le déchargement du modèle activé. La [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) indique qu'elle n'accorde aucune licence dans l'Union européenne, au Royaume-Uni et en Corée du Sud (l'utilisation y est non licenciée selon son texte) et comporte d'autres conditions ; lisez-la avant utilisation.`,
           `**LTX-2.3 (Lightricks).** La [fiche du modèle](https://huggingface.co/Lightricks/LTX-2.3) cite l'image vers vidéo parmi ses tâches et renvoie à la LTX-2 Community License Agreement datée du 5 janvier 2026. Selon son [fichier de licence](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2), les entités dont le chiffre d'affaires annuel atteint au moins 10 millions de dollars américains doivent obtenir une licence payante d'usage commercial.`,
           `**CogVideoX-5B-I2V (THUDM).** La [fiche du modèle](https://huggingface.co/THUDM/CogVideoX-5b-I2V) cite le fichier CogVideoX LICENSE de son dépôt plutôt qu'une licence standard ; les conditions figurent dans ce fichier.`,
           `**Quels outils les exécutent.** Le [README de ComfyUI](https://github.com/comfyanonymous/ComfyUI) cite Wan 2.1 et 2.2, LTX-Video 2 et 2.3, HunyuanVideo 1.5 et CogVideoX parmi ses familles de modèles de génération vidéo. Pour les autres outils, consultez la liste des modèles pris en charge dans leur README ou leur avis ; le tableau n'enregistre pas la prise en charge des modèles.`,
@@ -743,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ces outils ont-ils un lien d\'affiliation ?',
-            a: `Non. PromptQuorum n'est inscrit à aucun programme d'affiliation pour ces outils et ne perçoit aucune commission sur les liens qui y mènent.`,
+            a: `Aucun lien d'affiliation de cette page ne mène aux outils comparés ; la bannière de cette page est distincte.`,
           },
           {
             q: 'À quelle fréquence ce comparatif est-il mis à jour ?',
@@ -755,7 +778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: `Puis-je utiliser commercialement les images et vidéos d'un outil local ?`,
-            a: `Cela dépend de la licence du modèle que vous chargez, pas seulement de l'outil. La fiche de Stable Diffusion v1-4 autorise l'usage commercial sous CreativeML OpenRAIL-M avec des conditions, la LTX-2 Community License Agreement exige des entités dont le chiffre d'affaires annuel atteint au moins 10 millions de dollars américains une licence payante d'usage commercial, et la Tencent Hunyuan Community License indique qu'elle ne s'applique pas dans l'UE, au Royaume-Uni et en Corée du Sud. Lisez la licence de chaque modèle ; ceci ne constitue pas un conseil juridique.`,
+            a: `Cela dépend de la licence du modèle que vous chargez, pas seulement de l'outil. La fiche de Stable Diffusion v1-4 autorise l'usage commercial sous CreativeML OpenRAIL-M avec des conditions, la LTX-2 Community License Agreement exige des entités dont le chiffre d'affaires annuel atteint au moins 10 millions de dollars américains une licence payante d'usage commercial, et la Tencent Hunyuan Community License indique qu'elle n'accorde aucune licence dans l'UE, au Royaume-Uni et en Corée du Sud et comporte d'autres conditions. Lisez la licence de chaque modèle ; ceci ne constitue pas un conseil juridique.`,
           },
         ],
       },
@@ -832,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Herramientas locales de imagen, vídeo y visión comparadas (2026): generación, visión y OCR',
     seoTitle: 'Herramientas locales de imagen y vídeo comparadas 2026',
     intro:
-      `Las herramientas locales de imagen hacen dos trabajos distintos — generar imágenes y vídeo a partir de un prompt, y entender las imágenes que les das — y ninguna lista de funciones única las compara con justicia. Esta guía compara ${IV_TOTAL} herramientas gratuitas y de pago que pueden ejecutarse en tu propio hardware, un trabajo cada vez, con una tabla comparativa generada a partir de los mismos datos que el análisis de PromptQuorum de cada herramienta, de modo que la tabla y los análisis no pueden contradecirse. La columna «Ejecución» marca como híbridas las herramientas que también usan servicios en la nube.`,
+      `Las herramientas locales de imagen hacen dos trabajos distintos — generar imágenes y vídeo a partir de un prompt, y entender las imágenes que les das — y ninguna lista de funciones única las compara con justicia. Esta guía compara ${IV_TOTAL} herramientas gratuitas y de pago que pueden ejecutarse en tu propio hardware, un trabajo cada vez, con una tabla comparativa generada a partir de los mismos datos que el análisis de PromptQuorum de cada herramienta, de modo que la tabla y los análisis parten de los mismos registros. La columna «Ejecución» marca como híbridas las herramientas que también usan servicios en la nube.`,
     metaDescription:
       `${IV_TOTAL} herramientas locales de imagen: generación de imagen y vídeo (ComfyUI, Fooocus, Draw Things) o visión, OCR y fotos. Licencias, plataformas y vídeo.`,
     twitterDescription:
@@ -905,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'Cómo se compararon las herramientas',
         content: [
-          'Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de la categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y el análisis de cada herramienta se basa en el mismo registro, por lo que ambos no pueden indicar valores distintos.',
+          'Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de la categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y el análisis de cada herramienta se basa en el mismo registro, por lo que ambos parten de los mismos valores.',
           `Los atributos específicos de la categoría (por ejemplo, inpainting o compatibilidad con extensiones) se tomaron del README o sitio web oficial de cada proyecto y solo se registran cuando la documentación los indica. Cuando la documentación no dice nada, la tabla muestra un guion en lugar de adivinar; cuando una afirmación tiene matices (experimental, dependiente de un fork o un servicio alojado y no una función local), el atributo se deja fuera de la tabla y se trata en el análisis de la herramienta.`,
           'Solo las herramientas con análisis propio en PromptQuorum están en la tabla. La comparación recoge herramientas que se ejecutan en tu propio hardware; no las clasifica, porque la adecuada depende de tu restricción.',
         ],
@@ -922,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Estilo de flujo de trabajo.** ${WITH('image-video-generation', 'nodeWorkflow', 'es')} documentan flujos basados en nodos o grafos. La documentación de las demás herramientas no describe un editor de nodos.`,
           `**Extensiones y plugins.** ${WITH('image-video-generation', 'extensions', 'es')} documentan un sistema de extensiones o plugins.`,
-          `**Vídeo.** ${WITH('image-video-generation', 'videoGeneration', 'es')} documentan la generación de vídeo o animación. Los registros no indican si una herramienta anima una imagen fija, un prompt de texto o ambos; consulta el análisis de la herramienta.`,
+          `**Vídeo.** ${WITH('image-video-generation', 'videoGeneration', 'es')} documentan la generación de vídeo o animación. Los registros no indican si una herramienta anima una imagen fija, un prompt de texto o ambos; consulta el análisis de la herramienta. El README de [InvokeAI](/es/power-local-llm/invokeai-review) dice que genera imágenes y vídeo (leído el ${READ('es')}); su registro aún no marca el vídeo, por lo que la tabla muestra un guion.`,
           `**Inpainting.** ${WITH('image-video-generation', 'inpainting', 'es')} documentan el inpainting.`,
           `**Funcionamiento con poca VRAM.** ${WITH('image-video-generation', 'lowVram', 'es')} documentan un modo de poca VRAM o un requisito declarado de VRAM reducida; para las demás, consulta el análisis, ya que el requisito depende del modelo que cargues.`,
           `**API local.** ${WITH('image-video-generation', 'apiServer', 'es')} documentan una API a la que pueden llamar otras apps.`,
@@ -930,7 +953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Licencia.** ${GEN('AGPL-3.0','es')} son AGPL-3.0; ${GEN('GPL-3.0','es')} son GPL-3.0; ${GEN('Apache-2.0','es')} son Apache-2.0; ${GEN('MIT','es')} son MIT. Las otras ${LIC_OTHER_N('image-video-generation')} herramientas indican condiciones propietarias, personalizadas, de código disponible u OpenRAIL, o no indican licencia: ${LIC_OTHER('image-video-generation','es')}. Las licencias copyleft imponen condiciones a la distribución de versiones modificadas — consulta [Licencias de herramientas de IA explicadas](/es/power-local-llm/ai-tool-licenses-explained). El registro de Draw Things indica que la app es de código cerrado; el [README del repositorio comunitario de Draw Things](https://github.com/drawthingsai/draw-things-community) dice que la app se gestiona en un repositorio privado y que el repositorio comunitario contiene el código público que la hace funcionar, y GitHub indica ese repositorio como GPL-3.0 (leído el ${READ('es')}).`,
           `**Precio.** ${FACTS['image-video-generation'].price.free} de las ${IV_GENERATION} herramientas son gratuitas, ${FACTS['image-video-generation'].price.freemium} son freemium (${PRICED('image-video-generation', 'Freemium', 'es')}) y ${FACTS['image-video-generation'].price.paid} son de pago (${PRICED('image-video-generation', 'Paid', 'es')}). Lo que cubre la parte de pago de una herramienta freemium varía, así que lee su análisis.`,
           `**Mantenimiento.** PromptQuorum leyó las páginas citadas en Fuentes el ${READ('es')}. La última versión o el último commit (lo que sea más reciente) de estas herramientas es anterior en más de 90 días a esa fecha: ${QUIET('image-video-generation','es')}. Considéralas posiblemente sin mantenimiento y consulta la página del proyecto antes de depender de ellas. Según el [README de Fooocus](https://github.com/lllyasviel/Fooocus), el proyecto está en soporte a largo plazo limitado («limited long-term support») y solo recibe correcciones de errores.`,
-          `**Generación 3D.** [Modly](/es/power-local-llm/modly-review) genera mallas 3D a partir de una imagen o un prompt de texto con modelos que se ejecutan en tu propia GPU, y exporta GLB, OBJ, STL y PLY. Su documentación indica que se necesita una GPU NVIDIA. PromptQuorum no encontró ninguna otra herramienta de generación 3D en su directorio el ${READ('es')}, por lo que no hay segmento de comparación; PromptQuorum no la ha probado.`,
+          `**Generación 3D.** [Modly](/es/power-local-llm/modly-review) genera mallas 3D a partir de una imagen o un prompt de texto con modelos que se ejecutan en tu propia GPU, y exporta GLB, OBJ, STL y PLY. Su documentación indica que se necesita una GPU NVIDIA. Modly es la única herramienta de esta comparación creada principalmente para 3D, por lo que no hay segmento de comparación 3D; el [README de ComfyUI](https://github.com/comfyanonymous/ComfyUI) también cita los modelos 3D entre lo que genera (leído el ${READ('es')}). PromptQuorum no ha probado Modly.`,
         ],
       },
       videoModels: {
@@ -939,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `Las herramientas de arriba cargan modelos, y la licencia y las notas de hardware del propio modelo determinan lo que puedes hacer y qué GPU necesitas. Los datos siguientes se leyeron el ${READ('es')} en las fichas de modelo y los archivos de licencia enlazados aquí. PromptQuorum no ha ejecutado estos modelos, y esto no es asesoramiento jurídico.`,
         items: [
           `**Wan2.2 (Alibaba, Wan-AI).** La [ficha de TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) indica texto a vídeo e imagen a vídeo a 720P y 24 fps en una sola GPU de consumo como una RTX 4090, muestra un comando que se ejecuta en una GPU con al menos 24 GB de VRAM y cita la licencia Apache 2.0. La [ficha de I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) dice que su comando necesita una GPU con al menos 80 GB de VRAM y también cita Apache 2.0.`,
-          `**HunyuanVideo 1.5 (Tencent).** La [ficha del modelo](https://huggingface.co/tencent/HunyuanVideo-1.5) indica un mínimo de 14 GB de memoria de GPU con la descarga del modelo activada. La [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) establece que no se aplica en la Unión Europea, el Reino Unido ni Corea del Sur, así que léela antes de usarlo si estás en una de esas regiones.`,
+          `**HunyuanVideo 1.5 (Tencent).** La [ficha del modelo](https://huggingface.co/tencent/HunyuanVideo-1.5) indica un mínimo de 14 GB de memoria de GPU con la descarga del modelo activada. La [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) indica que no concede ninguna licencia en la Unión Europea, el Reino Unido ni Corea del Sur (según su texto, el uso allí no está licenciado) y tiene otras condiciones; léela antes de usarlo.`,
           `**LTX-2.3 (Lightricks).** La [ficha del modelo](https://huggingface.co/Lightricks/LTX-2.3) cita imagen a vídeo entre sus tareas y enlaza la LTX-2 Community License Agreement, fechada el 5 de enero de 2026. Según su [archivo de licencia](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2), las entidades con ingresos anuales de al menos 10 millones de dólares estadounidenses deben obtener una licencia de pago para uso comercial.`,
           `**CogVideoX-5B-I2V (THUDM).** La [ficha del modelo](https://huggingface.co/THUDM/CogVideoX-5b-I2V) cita el archivo CogVideoX LICENSE de su repositorio en lugar de una licencia estándar; las condiciones están en ese archivo.`,
           `**Qué herramientas los ejecutan.** El [README de ComfyUI](https://github.com/comfyanonymous/ComfyUI) cita Wan 2.1 y 2.2, LTX-Video 2 y 2.3, HunyuanVideo 1.5 y CogVideoX entre sus familias de modelos de generación de vídeo. Para otras herramientas, consulta la lista de modelos admitidos en su README o análisis; la tabla no registra la compatibilidad con modelos.`,
@@ -990,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Alguna de estas herramientas tiene un enlace de afiliado?',
-            a: `No. PromptQuorum no está inscrito en ningún programa de afiliación de estas herramientas y no recibe comisión por los enlaces a ellas.`,
+            a: `Ningún enlace de afiliado de esta página apunta a las herramientas comparadas; el banner de esta página es independiente.`,
           },
           {
             q: '¿Con qué frecuencia se actualiza esta comparación?',
@@ -1002,7 +1025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: `¿Puedo usar comercialmente las imágenes y vídeos de una herramienta local?`,
-            a: `Depende de la licencia del modelo que cargues, no solo de la herramienta. La ficha de Stable Diffusion v1-4 permite el uso comercial bajo CreativeML OpenRAIL-M con condiciones, la LTX-2 Community License Agreement exige a las entidades con ingresos anuales de al menos 10 millones de dólares estadounidenses una licencia de pago para uso comercial, y la Tencent Hunyuan Community License indica que no se aplica en la UE, el Reino Unido ni Corea del Sur. Lee la licencia de cada modelo; esto no es asesoramiento jurídico.`,
+            a: `Depende de la licencia del modelo que cargues, no solo de la herramienta. La ficha de Stable Diffusion v1-4 permite el uso comercial bajo CreativeML OpenRAIL-M con condiciones, la LTX-2 Community License Agreement exige a las entidades con ingresos anuales de al menos 10 millones de dólares estadounidenses una licencia de pago para uso comercial, y la Tencent Hunyuan Community License indica que no concede ninguna licencia en la UE, el Reino Unido ni Corea del Sur y tiene otras condiciones. Lee la licencia de cada modelo; esto no es asesoramiento jurídico.`,
           },
         ],
       },
@@ -1079,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ローカル画像・動画・ビジョンツール比較(2026):生成、ビジョン、OCR',
     seoTitle: 'ローカルLLMの画像・動画生成・ビジョンツール比較2026',
     intro:
-      `ローカルの画像ツールには2つの異なる役割があります。プロンプトから画像や動画を生成することと、与えた画像を理解することです。単一の機能一覧では、両者を公平に比較できません。このガイドでは、自分のハードウェア上で動作できる無料・有料の${IV_TOTAL}ツールを、役割ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されているため、表とレビューが食い違うことはありません。「動作環境」列では、クラウドサービスも使うツールをハイブリッドと表示しています。`,
+      `ローカルの画像ツールには2つの異なる役割があります。プロンプトから画像や動画を生成することと、与えた画像を理解することです。単一の機能一覧では、両者を公平に比較できません。このガイドでは、自分のハードウェア上で動作できる無料・有料の${IV_TOTAL}ツールを、役割ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されているため、表とレビューは同じレコードを出発点としています。「動作環境」列では、クラウドサービスも使うツールをハイブリッドと表示しています。`,
     metaDescription:
       `ローカル画像ツール${IV_TOTAL}種を役割別に比較。画像・動画生成(ComfyUI、Fooocus、Draw Things)とビジョン・OCR・写真アプリ。ライセンス、プラットフォーム、動画。`,
     twitterDescription:
@@ -1152,7 +1175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'ツールの比較方法',
         content: [
-          '各ツールの事実情報(価格、ライセンス、対応プラットフォーム、必要なハードウェア、カテゴリ固有の属性)は、そのツールのディレクトリレコードに1か所だけ保存されています。下の比較表はそれらのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者が異なる値を示すことはありません。',
+          '各ツールの事実情報(価格、ライセンス、対応プラットフォーム、必要なハードウェア、カテゴリ固有の属性)は、そのツールのディレクトリレコードに1か所だけ保存されています。下の比較表はそれらのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者は同じ値を出発点としています。',
           `カテゴリ固有の属性(たとえばインペイントや拡張機能のサポート)は、各プロジェクトの公式READMEまたはウェブサイトから取得し、ドキュメントに記載がある場合にだけ記録しています。記載がない場合は、推測せず表にダッシュを表示します。記述に条件が付く場合(実験的、フォークに依存、ローカル機能ではなくホスト型サービスなど)は、その属性を表から外し、ツールのレビューで扱います。`,
           '表に載せているのは、独自のPromptQuorumレビューがあるツールだけです。この比較は自分のハードウェアで動作するツールを一覧にしたもので、順位付けはしません。適したツールは、あなたの制約条件によって変わるためです。',
         ],
@@ -1169,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**ワークフローの形式。** ${WITH('image-video-generation', 'nodeWorkflow', 'ja')}は、ノードベースまたはグラフ形式のワークフローをドキュメントに記載しています。他のツールのドキュメントには、ノードエディタの記述はありません。`,
           `**拡張機能とプラグイン。** ${WITH('image-video-generation', 'extensions', 'ja')}は、拡張機能またはプラグインの仕組みをドキュメントに記載しています。`,
-          `**動画。** ${WITH('image-video-generation', 'videoGeneration', 'ja')}は、動画またはアニメーションの生成をドキュメントに記載しています。静止画、テキストプロンプト、またはその両方のどれをアニメーション化できるかはレコードに記載がないため、ツールのレビューで確認してください。`,
+          `**動画。** ${WITH('image-video-generation', 'videoGeneration', 'ja')}は、動画またはアニメーションの生成をドキュメントに記載しています。静止画、テキストプロンプト、またはその両方のどれをアニメーション化できるかはレコードに記載がないため、ツールのレビューで確認してください。[InvokeAI](/ja/power-local-llm/invokeai-review)のREADMEは画像と動画を生成できると記載しています(${READ('ja')}に読み取り)。ただしそのレコードにはまだ動画が記録されていないため、表ではダッシュ表示になります。`,
           `**インペイント。** ${WITH('image-video-generation', 'inpainting', 'ja')}は、インペイントをドキュメントに記載しています。`,
           `**低VRAM動作。** ${WITH('image-video-generation', 'lowVram', 'ja')}は、低VRAMモードまたは小さなVRAM要件の明記をドキュメントに記載しています。他のツールについては、必要な容量が読み込むモデルによって変わるため、レビューを確認してください。`,
           `**ローカルAPI。** ${WITH('image-video-generation', 'apiServer', 'ja')}は、他のアプリから呼び出せるAPIをドキュメントに記載しています。`,
@@ -1177,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ライセンス。** ${GEN('AGPL-3.0','ja')}はAGPL-3.0、${GEN('GPL-3.0','ja')}はGPL-3.0、${GEN('Apache-2.0','ja')}はApache-2.0、${GEN('MIT','ja')}はMITです。残りの${LIC_OTHER_N('image-video-generation')}ツールは、プロプライエタリ、独自、ソース公開型、OpenRAILの条件を記載しているか、ライセンスを記載していません:${LIC_OTHER('image-video-generation','ja')}。コピーレフト・ライセンスは、改変版を配布する際に条件を課します。詳しくは[AIツールのライセンスを解説](/ja/power-local-llm/ai-tool-licenses-explained)をご覧ください。Draw Thingsのレコードはクローズドソースのアプリとしていますが、[Draw Thingsコミュニティリポジトリ](https://github.com/drawthingsai/draw-things-community)のREADMEは、アプリは非公開リポジトリで管理され、コミュニティリポジトリにはアプリを動かす公開用のコードがあると述べており、GitHubはそのリポジトリをGPL-3.0と表示しています(${READ('ja')}に読み取り)。`,
           `**価格。** ${IV_GENERATION}ツールのうち、無料が${FACTS['image-video-generation'].price.free}、フリーミアムが${FACTS['image-video-generation'].price.freemium}(${PRICED('image-video-generation', 'Freemium', 'ja')})、有料が${FACTS['image-video-generation'].price.paid}(${PRICED('image-video-generation', 'Paid', 'ja')})です。フリーミアムのツールで有料部分が何を含むかは異なるため、レビューをご覧ください。`,
           `**メンテナンス。** PromptQuorumは、出典に挙げたページを${READ('ja')}に読み取りました。次のツールは、最後のリリースまたはコミット(新しい方)がその日付より90日以上前です:${QUIET('image-video-generation','ja')}。メンテナンスされていない可能性があるものとして扱い、頼る前にプロジェクトのページを確認してください。[FooocusのREADME](https://github.com/lllyasviel/Fooocus)は、プロジェクトが限定的な長期サポート(limited long-term support)で、バグ修正のみだと述べています。`,
-          `**3D生成。** [Modly](/ja/power-local-llm/modly-review)は、画像またはテキストプロンプトから、ご自身のGPU上で動くモデルで3Dメッシュを生成し、GLB、OBJ、STL、PLYで書き出します。ドキュメントではNVIDIA GPUが必須とされています。PromptQuorumは${READ('ja')}にディレクトリ内でほかの3D生成ツールを見つけられなかったため、比較セグメントはありません。PromptQuorumはテストしていません。`,
+          `**3D生成。** [Modly](/ja/power-local-llm/modly-review)は、画像またはテキストプロンプトから、ご自身のGPU上で動くモデルで3Dメッシュを生成し、GLB、OBJ、STL、PLYで書き出します。ドキュメントではNVIDIA GPUが必須とされています。Modlyは、この比較の中で主に3D向けに作られた唯一のツールであるため、3Dの比較セグメントはありません。[ComfyUIのREADME](https://github.com/comfyanonymous/ComfyUI)も、生成できるものとして3Dモデルを挙げています(${READ('ja')}に読み取り)。PromptQuorumはModlyをテストしていません。`,
         ],
       },
       videoModels: {
@@ -1186,7 +1209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `上のツールはモデルを読み込み、モデル自身のライセンスとハードウェアの記載が、できることと必要なGPUを左右します。以下の内容は、ここにリンクしたモデルカードとライセンスファイルから${READ('ja')}に読み取ったものです。PromptQuorumはこれらのモデルを実行しておらず、法的助言ではありません。`,
         items: [
           `**Wan2.2(Alibaba、Wan-AI)。** [TI2V-5Bのカード](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)は、RTX 4090のような1枚のコンシューマー向けGPUで720P・24fpsのテキストから動画、画像から動画に対応すると述べ、VRAM 24GB以上のGPUで動くコマンドを示し、Apache 2.0ライセンスを挙げています。[I2V-A14Bのカード](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B)は、コマンドにVRAM 80GB以上のGPUが必要と述べ、こちらもApache 2.0を挙げています。`,
-          `**HunyuanVideo 1.5(Tencent)。** [モデルカード](https://huggingface.co/tencent/HunyuanVideo-1.5)は、モデルのオフロードを有効にした場合の最小GPUメモリを14GBとしています。[Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE)は、欧州連合、英国、韓国では適用されないと定めているため、これらの地域にいる場合は利用前にお読みください。`,
+          `**HunyuanVideo 1.5(Tencent)。** [モデルカード](https://huggingface.co/tencent/HunyuanVideo-1.5)は、モデルのオフロードを有効にした場合の最小GPUメモリを14GBとしています。[Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE)は、欧州連合、英国、韓国ではライセンスを付与しないとしており(その地域での利用は条文上ライセンスされていません)、ほかにも条件があるため、利用前にお読みください。`,
           `**LTX-2.3(Lightricks)。** [モデルカード](https://huggingface.co/Lightricks/LTX-2.3)は、タスクに画像から動画を挙げ、2026年1月5日付のLTX-2 Community License Agreementにリンクしています。[ライセンスファイル](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2)によると、年間売上が1,000万米ドル以上の事業体は、商用利用のための有償ライセンスを取得する必要があります。`,
           `**CogVideoX-5B-I2V(THUDM)。** [モデルカード](https://huggingface.co/THUDM/CogVideoX-5b-I2V)は、標準的なライセンスではなく、リポジトリ内のCogVideoX LICENSEファイルを挙げています。条件はそのファイルでご確認ください。`,
           `**どのツールで動かせるか。** [ComfyUIのREADME](https://github.com/comfyanonymous/ComfyUI)は、動画生成のモデルファミリーとして、Wan 2.1と2.2、LTX-Video 2と2.3、HunyuanVideo 1.5、CogVideoXを挙げています。他のツールについては、READMEまたはレビューにある対応モデル一覧をご覧ください。表にはモデルの対応状況を記録していません。`,
@@ -1237,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'これらのツールにアフィリエイトリンクはありますか?',
-            a: 'いいえ。PromptQuorumはこれらのツールのアフィリエイトプログラムに参加しておらず、リンクで報酬を受け取ることもありません。',
+            a: '比較している各ツールを指すアフィリエイトリンクは、このページにはありません。このページのバナーは別のものです。',
           },
           {
             q: 'この比較はどのくらいの頻度で更新されますか?',
@@ -1249,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルツールで作った画像や動画を商用利用できますか?',
-            a: 'ツールだけでなく、読み込むモデルのライセンスによります。Stable Diffusion v1-4のカードは、条件付きでCreativeML OpenRAIL-Mの下での商用利用を認め、LTX-2 Community License Agreementは年間売上1,000万米ドル以上の事業体に商用利用の有償ライセンスを求め、Tencent Hunyuan Community Licenseは、EU、英国、韓国では適用されないと述べています。各モデルのライセンスをお読みください。法的助言ではありません。',
+            a: 'ツールだけでなく、読み込むモデルのライセンスによります。Stable Diffusion v1-4のカードは、条件付きでCreativeML OpenRAIL-Mの下での商用利用を認め、LTX-2 Community License Agreementは年間売上1,000万米ドル以上の事業体に商用利用の有償ライセンスを求め、Tencent Hunyuan Community Licenseは、EU、英国、韓国ではライセンスを付与しないと述べており、ほかにも条件があります。各モデルのライセンスをお読みください。法的助言ではありません。',
           },
         ],
       },
@@ -1326,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '本地图像、视频与视觉工具对比(2026):生成、视觉与OCR',
     seoTitle: '本地AI图像、视频与视觉工具对比2026:许可证、平台',
     intro:
-      `本地图像工具承担两类不同的任务——根据提示词生成图像和视频,以及理解你提供的图像——任何单一的功能清单都无法公平地对比它们。本指南按任务逐一对比${IV_TOTAL}款可在你自己设备上运行的免费和付费工具,所用的对比表与各工具的PromptQuorum评测出自同一份数据,因此表格与评测不会互相矛盾。“运行方式”一列把同时使用云服务的工具标为混合。`,
+      `本地图像工具承担两类不同的任务——根据提示词生成图像和视频,以及理解你提供的图像——任何单一的功能清单都无法公平地对比它们。本指南按任务逐一对比${IV_TOTAL}款可在你自己设备上运行的免费和付费工具,所用的对比表与各工具的PromptQuorum评述出自同一份数据,因此表格与评述以同一份记录为出发点。“运行方式”一列把同时使用云服务的工具标为混合。`,
     metaDescription:
       `按任务对比${IV_TOTAL}款本地图像工具:图像与视频生成(ComfyUI、Fooocus、Draw Things)以及视觉、OCR和照片应用。许可证、平台、视频。`,
     twitterDescription:
@@ -1349,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion', 'LLaVA', 'Idefics', 'Wan2.2', 'HunyuanVideo 1.5', 'LTX-2.3', 'CogVideoX'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CPU'],
     leadAnswerBlock:
-      `**PromptQuorum列出了${IV_TOTAL}款本地图像工具,分为两类分别对比的任务:图像与视频生成${IV_GENERATION}款,视觉、OCR与照片库${IV_VISION_OCR}款(${BOTH('zh')}同时属于两类)。** 请在同一类任务内使用下方的对比表,并在安装前阅读该工具的评测。`,
+      `**PromptQuorum列出了${IV_TOTAL}款本地图像工具,分为两类分别对比的任务:图像与视频生成${IV_GENERATION}款,视觉、OCR与照片库${IV_VISION_OCR}款(${BOTH('zh')}同时属于两类)。** 请在同一类任务内使用下方的对比表,并在安装前阅读该工具的评述。`,
     quickAnswerTop: {
       en: {
         question: '我应该使用哪款本地图像工具?',
@@ -1381,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `本地图像工具承担两类不同的任务——生成图像和视频,以及理解图像——因此PromptQuorum目录中的${IV_TOTAL}款工具在各自任务内进行对比,所用表格与各工具自己的评测出自同一份工具数据。`,
+            text: `本地图像工具承担两类不同的任务——生成图像和视频,以及理解图像——因此PromptQuorum目录中的${IV_TOTAL}款工具在各自任务内进行对比,所用表格与各工具自己的评述出自同一份工具数据。`,
           },
           {
             type: 'plain-terms',
@@ -1392,22 +1415,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `${IV_TOTAL}款工具,两类任务:图像与视频生成(${IV_GENERATION}款)以及视觉、OCR与照片库(${IV_VISION_OCR}款);${BOTH('zh')}同时属于两类。`,
           `表格根据每款工具的记录生成,记录中的数值读取自其官方README或网站;短横线表示“文档中未说明”,绝不表示“没有”。`,
           `${IV_GENERATION}款图像与视频生成工具的许可证:${LIC_N('image-video-generation', 'AGPL-3.0')}款为AGPL-3.0,${LIC_N('image-video-generation', 'GPL-3.0')}款为GPL-3.0,${LIC_N('image-video-generation', 'Apache-2.0')}款为Apache-2.0,${LIC_N('image-video-generation', 'MIT')}款为MIT,另有${LIC_OTHER_N('image-video-generation')}款为专有、自定义、源码可见、OpenRAIL或未说明。模型文件有自己的许可证,可能与工具的许可证不同。`,
-          `表格中的每个工具名称都链接到其自己的PromptQuorum评测,安装步骤和局限都在评测中介绍。`,
+          `表格中的每个工具名称都链接到其自己的PromptQuorum评述,安装步骤和局限都在评述中介绍。`,
         ],
       },
       howWeCompared: {
         id: 'how-we-compared',
         title: '对比方法',
         content: [
-          '每款工具的各项事实——价格、许可证、平台、硬件需求以及类别专属属性——都只在该工具的目录记录中存储一次。下方的对比表根据这些记录生成,而该工具自己的评测也采用同一份记录,因此两者不会给出不同的数值。',
-          `类别专属属性(例如局部重绘或扩展支持)取自各项目的官方README或网站,只在文档有说明时才记录。文档没有提及的地方,表格显示短横线而不是猜测;如果某项说法带有限定条件(实验性、依赖某个分支,或是托管服务而非本地功能),该属性不会列入表格,而是在该工具的评测中说明。`,
-          '只有拥有自己PromptQuorum评测的工具才会出现在表格中。本对比列出的是可在你自己设备上运行的工具,不对它们排名,因为合适的选择取决于你的限制条件。',
+          '每款工具的各项事实——价格、许可证、平台、硬件需求以及类别专属属性——都只在该工具的目录记录中存储一次。下方的对比表根据这些记录生成,而该工具自己的评述也采用同一份记录,因此两者以同一份数值为出发点。',
+          `类别专属属性(例如局部重绘或扩展支持)取自各项目的官方README或网站,只在文档有说明时才记录。文档没有提及的地方,表格显示短横线而不是猜测;如果某项说法带有限定条件(实验性、依赖某个分支,或是托管服务而非本地功能),该属性不会列入表格,而是在该工具的评述中说明。`,
+          '只有拥有自己PromptQuorum评述的工具才会出现在表格中。本对比列出的是可在你自己设备上运行的工具,不对它们排名,因为合适的选择取决于你的限制条件。',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: '对比表',
-        content: '请在下方选择一类任务,然后横向阅读每一行。点击工具名称可打开其完整的PromptQuorum评测。',
+        content: '请在下方选择一类任务,然后横向阅读每一行。点击工具名称可打开其完整的PromptQuorum评述。',
         component: 'CategoryCompareTable',
       },
       generationDifferences: {
@@ -1416,15 +1439,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**工作流风格。** ${WITH('image-video-generation', 'nodeWorkflow', 'zh')}在文档中说明了基于节点或图的工作流。其他工具的文档没有描述节点编辑器。`,
           `**扩展与插件。** ${WITH('image-video-generation', 'extensions', 'zh')}在文档中说明了扩展或插件系统。`,
-          `**视频。** ${WITH('image-video-generation', 'videoGeneration', 'zh')}在文档中说明了视频或动画生成。记录没有说明工具是让静态图像、文字提示还是两者动起来,请查看该工具的评测。`,
+          `**视频。** ${WITH('image-video-generation', 'videoGeneration', 'zh')}在文档中说明了视频或动画生成。记录没有说明工具是让静态图像、文字提示还是两者动起来,请查看该工具的评述。[InvokeAI](/zh/power-local-llm/invokeai-review)的README称其可生成图像和视频(于${READ('zh')}读取);其记录尚未标注视频,因此表格显示为短横线。`,
           `**局部重绘。** ${WITH('image-video-generation', 'inpainting', 'zh')}在文档中说明了局部重绘。`,
-          `**低显存运行。** ${WITH('image-video-generation', 'lowVram', 'zh')}在文档中说明了低显存模式或明确的小显存需求;其他工具请查看其评测,因为显存需求取决于你加载的模型。`,
+          `**低显存运行。** ${WITH('image-video-generation', 'lowVram', 'zh')}在文档中说明了低显存模式或明确的小显存需求;其他工具请查看其评述,因为显存需求取决于你加载的模型。`,
           `**本地API。** ${WITH('image-video-generation', 'apiServer', 'zh')}在文档中说明了可供其他应用调用的API。`,
           `**界面语言。** 据[ComfyUI前端的README](https://github.com/Comfy-Org/ComfyUI_frontend),界面可在Comfy > Locale > Language中切换为14种受支持语言之一,其中包括日语、韩语、法语、西班牙语、阿拉伯语和巴西葡萄牙语(于${READ('zh')}读取)。表格没有记录其他工具的界面语言。`,
           `**许可证。** ${GEN('AGPL-3.0','zh')}为AGPL-3.0;${GEN('GPL-3.0','zh')}为GPL-3.0;${GEN('Apache-2.0','zh')}为Apache-2.0;${GEN('MIT','zh')}为MIT。其余${LIC_OTHER_N('image-video-generation')}款工具说明的是专有、自定义、源码可见或OpenRAIL条款,或没有说明许可证:${LIC_OTHER('image-video-generation','zh')}。Copyleft许可证会对分发修改后的版本附加条件——参见[AI工具许可证详解](/zh/power-local-llm/ai-tool-licenses-explained)。Draw Things的记录把该应用列为闭源;[Draw Things社区仓库的README](https://github.com/drawthingsai/draw-things-community)称该应用在私有仓库中管理,社区仓库包含运行它的公开代码,GitHub将该仓库标为GPL-3.0(于${READ('zh')}读取)。`,
-          `**价格。** ${IV_GENERATION}款工具中,${FACTS['image-video-generation'].price.free}款免费,${FACTS['image-video-generation'].price.freemium}款为免费增值(${PRICED('image-video-generation', 'Freemium', 'zh')}),${FACTS['image-video-generation'].price.paid}款为付费(${PRICED('image-video-generation', 'Paid', 'zh')})。免费增值工具的付费部分包含什么各不相同,请查看其评测。`,
+          `**价格。** ${IV_GENERATION}款工具中,${FACTS['image-video-generation'].price.free}款免费,${FACTS['image-video-generation'].price.freemium}款为免费增值(${PRICED('image-video-generation', 'Freemium', 'zh')}),${FACTS['image-video-generation'].price.paid}款为付费(${PRICED('image-video-generation', 'Paid', 'zh')})。免费增值工具的付费部分包含什么各不相同,请查看其评述。`,
           `**维护情况。** PromptQuorum于${READ('zh')}读取了“资料来源”中列出的页面。下列工具最近一次发布或提交(以较新者为准)比该日期早了90天以上:${QUIET('image-video-generation','zh')}。请视其为可能已不再维护,并在依赖之前查看项目页面。据[Fooocus的README](https://github.com/lllyasviel/Fooocus),该项目处于有限的长期支持(limited long-term support)状态,只修复缺陷。`,
-          `**3D生成。** [Modly](/zh/power-local-llm/modly-review)使用在你自己的GPU上运行的模型,根据图像或文本提示词生成3D网格,并导出GLB、OBJ、STL和PLY。其文档称需要NVIDIA GPU。PromptQuorum于${READ('zh')}在目录中没有找到其他3D生成工具,因此没有对比分组;PromptQuorum没有测试过它。`,
+          `**3D生成。** [Modly](/zh/power-local-llm/modly-review)使用在你自己的GPU上运行的模型,根据图像或文本提示词生成3D网格,并导出GLB、OBJ、STL和PLY。其文档称需要NVIDIA GPU。Modly是本次对比中唯一主要面向3D的工具,因此没有3D对比分组;[ComfyUI的README](https://github.com/comfyanonymous/ComfyUI)也把3D模型列为其可生成的内容(于${READ('zh')}读取)。PromptQuorum没有测试过Modly。`,
         ],
       },
       videoModels: {
@@ -1433,10 +1456,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `上面的工具会加载模型,而模型自己的许可证和硬件说明决定了你可以做什么以及需要什么GPU。以下内容于${READ('zh')}读取自这里链接的模型卡和许可证文件。PromptQuorum没有运行过这些模型,以下内容不构成法律建议。`,
         items: [
           `**Wan2.2(阿里巴巴,Wan-AI)。** [TI2V-5B的模型卡](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)称,在RTX 4090这类单块消费级GPU上支持720P、24 fps的文生视频和图生视频,给出了可在至少24 GB显存的GPU上运行的命令,并写明Apache 2.0许可证。[I2V-A14B的模型卡](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B)称其命令需要至少80 GB显存的GPU,同样写明Apache 2.0。`,
-          `**HunyuanVideo 1.5(腾讯)。** [模型卡](https://huggingface.co/tencent/HunyuanVideo-1.5)列出开启模型卸载时至少需要14 GB的GPU显存。[Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE)规定其不适用于欧盟、英国和韩国,因此如果你位于这些地区,请在使用前先阅读。`,
+          `**HunyuanVideo 1.5(腾讯)。** [模型卡](https://huggingface.co/tencent/HunyuanVideo-1.5)列出开启模型卸载时至少需要14 GB的GPU显存。[Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE)称其在欧盟、英国和韩国不授予任何许可(按条文,在这些地区的使用未获许可),并且还有其他条件,请在使用前阅读。`,
           `**LTX-2.3(Lightricks)。** [模型卡](https://huggingface.co/Lightricks/LTX-2.3)在任务中列出图生视频,并链接了日期为2026年1月5日的LTX-2 Community License Agreement。据其[许可证文件](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2),年收入达到1000万美元以上的实体必须取得付费的商业使用许可。`,
           `**CogVideoX-5B-I2V(THUDM)。** [模型卡](https://huggingface.co/THUDM/CogVideoX-5b-I2V)写明的是仓库中的CogVideoX LICENSE文件,而不是某个标准许可证,具体条件请阅读该文件。`,
-          `**哪些工具能运行它们。** [ComfyUI的README](https://github.com/comfyanonymous/ComfyUI)在其视频生成模型系列中列出了Wan 2.1和2.2、LTX-Video 2和2.3、HunyuanVideo 1.5以及CogVideoX。其他工具请查看其README或评测中的受支持模型列表;表格没有记录模型支持情况。`,
+          `**哪些工具能运行它们。** [ComfyUI的README](https://github.com/comfyanonymous/ComfyUI)在其视频生成模型系列中列出了Wan 2.1和2.2、LTX-Video 2和2.3、HunyuanVideo 1.5以及CogVideoX。其他工具请查看其README或评述中的受支持模型列表;表格没有记录模型支持情况。`,
         ],
       },
       visionDifferences: {
@@ -1459,11 +1482,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '它不包含速度基准测试:PromptQuorum没有对这些工具做过相关测量。',
           '短横线是项目文档中的空白,而不是否定的结论。有些工具可能支持其README中没有提及的功能。',
           `编辑和放大工具(Real-ESRGAN、FunClip)不在此处对比,因为它们可比较的共同点太少。`,
-          `工具更新很快。每篇评测都会说明所描述的版本,评测更新时本指南也会随之更新。`,
-          '不生成图像的视频工具同样不在此对比之列:[OpenShorts](/zh/power-local-llm/openshorts-review)把长视频剪成带字幕的竖屏片段(默认由Google Gemini挑选片段,本地模型只能替换这一步),[pyVideoTrans](/zh/power-local-llm/pyvideotrans-review)负责视频翻译与配音。详见各自的评测。',
+          `工具更新很快。每篇评述都会说明所描述的版本,评述更新时本指南也会随之更新。`,
+          '不生成图像的视频工具同样不在此对比之列:[OpenShorts](/zh/power-local-llm/openshorts-review)把长视频剪成带字幕的竖屏片段(默认由Google Gemini挑选片段,本地模型只能替换这一步),[pyVideoTrans](/zh/power-local-llm/pyvideotrans-review)负责视频翻译与配音。详见各自的评述。',
           `工具的许可证不等于它所加载的模型文件的许可证。例如,[Stable Diffusion v1-4的模型卡](https://huggingface.co/CompVis/stable-diffusion-v1-4)写明CreativeML OpenRAIL-M许可证,称作者不对你生成的输出主张权利,允许商业使用和再分发,并要求把相同的使用限制传递下去、向你的用户提供许可证副本(于${READ('zh')}读取)。上面的视频模型一节列出了其他例子。以上不构成法律建议。`,
           `“在本地运行”并不意味着每一步都保持离线。“运行方式”一列把${IV_GENERATION}款生成工具中的${HYBRID_N('image-video-generation')}款和${IV_VISION_OCR}款视觉工具中的${HYBRID_N('vision-ocr')}款标为混合,即它们也使用云服务,而且下载工具、模型和更新需要联网。`,
-          `表格没有记录工具可以加载哪些模型(例如FLUX或Wan)。请查看各工具的README或评测中的受支持模型列表。`,
+          `表格没有记录工具可以加载哪些模型(例如FLUX或Wan)。请查看各工具的README或评述中的受支持模型列表。`,
         ],
       },
       faq: {
@@ -1476,19 +1499,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '对比表中的短横线是什么意思?',
-            a: '表示项目自己的文档没有说明该属性,并不表示该功能不存在;请查看该工具的评测或其代码仓库。',
+            a: '表示项目自己的文档没有说明该属性,并不表示该功能不存在;请查看该工具的评述或其代码仓库。',
           },
           {
             q: 'Stable Diffusion本身是一款应用吗?',
-            a: `Stable Diffusion是一系列图像模型,而不是一款应用。它与各应用一起列出,是因为它有自己的PromptQuorum评测。据各自的README,AUTOMATIC1111是Stable Diffusion的网页界面,Fooocus则构建于Stable Diffusion XL架构之上。`,
+            a: `Stable Diffusion是一系列图像模型,而不是一款应用。它与各应用一起列出,是因为它有自己的PromptQuorum评述。据各自的README,AUTOMATIC1111是Stable Diffusion的网页界面,Fooocus则构建于Stable Diffusion XL架构之上。`,
           },
           {
             q: '这些工具有推广(联盟)链接吗?',
-            a: `没有。PromptQuorum没有加入这些工具的任何联盟计划,通过这里的链接也不会获得佣金。`,
+            a: `本页没有指向所比较工具的联盟链接;本页的横幅是单独的内容。`,
           },
           {
             q: '这份对比多久更新一次?',
-            a: '每年更新两次,并且每当所列工具的评测有更新时也会更新,因为表格与这些评测出自同一份数据。',
+            a: '每年更新两次,并且每当所列工具的评述有更新时也会更新,因为表格与这些评述出自同一份数据。',
           },
           {
             q: `哪个本地模型可以把图像变成视频?`,
@@ -1496,7 +1519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: `本地工具生成的图像和视频可以商用吗?`,
-            a: `这取决于你所加载模型的许可证,而不只取决于工具。Stable Diffusion v1-4的模型卡在附带条件的CreativeML OpenRAIL-M下允许商业使用;LTX-2 Community License Agreement要求年收入达到1000万美元以上的实体取得付费的商业使用许可;Tencent Hunyuan Community License称其不适用于欧盟、英国和韩国。请阅读每个模型的许可证;以上不构成法律建议。`,
+            a: `这取决于你所加载模型的许可证,而不只取决于工具。Stable Diffusion v1-4的模型卡在附带条件的CreativeML OpenRAIL-M下允许商业使用;LTX-2 Community License Agreement要求年收入达到1000万美元以上的实体取得付费的商业使用许可;Tencent Hunyuan Community License称其在欧盟、英国和韩国不授予任何许可,并且还有其他条件。请阅读每个模型的许可证;以上不构成法律建议。`,
           },
         ],
       },
@@ -1504,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         items: [
-          '各工具的官方README或网站,列在该工具的PromptQuorum评测中(可从对比表链接进入)。',
+          '各工具的官方README或网站,列在该工具的PromptQuorum评述中(可从对比表链接进入)。',
           '[PromptQuorum本地AI应用目录](/zh/directory)——表格每一行所依据的记录。',
           '[AI工具许可证详解](/zh/power-local-llm/ai-tool-licenses-explained)——上文所列各许可证系列的含义。',
           `于${READ('zh')}读取的模型卡:[Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Wan2.2-I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B)、[HunyuanVideo-1.5](https://huggingface.co/tencent/HunyuanVideo-1.5)、[LTX-2.3](https://huggingface.co/Lightricks/LTX-2.3)、[CogVideoX-5b-I2V](https://huggingface.co/THUDM/CogVideoX-5b-I2V)和[Stable Diffusion v1-4](https://huggingface.co/CompVis/stable-diffusion-v1-4)。`,
@@ -1573,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Ferramentas locais de imagem, vídeo e visão comparadas (2026): geração, visão e OCR',
     seoTitle: 'Ferramentas locais de imagem, vídeo e visão 2026',
     intro:
-      `As ferramentas locais de imagem fazem dois trabalhos diferentes — gerar imagens e vídeo a partir de um prompt e entender as imagens que você fornece — e nenhuma lista única de recursos compara os dois de forma justa. Este guia compara ${IV_TOTAL} ferramentas gratuitas e pagas que podem rodar no seu próprio hardware, um trabalho de cada vez, com uma tabela comparativa gerada a partir dos mesmos dados da análise de cada ferramenta no PromptQuorum, de modo que a tabela e as análises não podem se contradizer. A coluna “Execução” marca como híbridas as ferramentas que também usam serviços na nuvem.`,
+      `As ferramentas locais de imagem fazem dois trabalhos diferentes — gerar imagens e vídeo a partir de um prompt e entender as imagens que você fornece — e nenhuma lista única de recursos compara os dois de forma justa. Este guia compara ${IV_TOTAL} ferramentas gratuitas e pagas que podem rodar no seu próprio hardware, um trabalho de cada vez, com uma tabela comparativa gerada a partir dos mesmos dados da análise de cada ferramenta no PromptQuorum, de modo que a tabela e as análises partem dos mesmos registros. A coluna “Execução” marca como híbridas as ferramentas que também usam serviços na nuvem.`,
     metaDescription:
       `${IV_TOTAL} ferramentas locais de imagem comparadas: geração de imagem e vídeo (ComfyUI, Fooocus, Draw Things) ou visão, OCR e fotos. Licenças, plataformas, vídeo.`,
     twitterDescription:
@@ -1646,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'Como as ferramentas foram comparadas',
         content: [
-          'Os fatos de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são armazenados uma única vez, no registro da ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da própria ferramenta usa o mesmo registro, de modo que os dois não podem informar valores diferentes.',
+          'Os fatos de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são armazenados uma única vez, no registro da ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da própria ferramenta usa o mesmo registro, de modo que os dois partem dos mesmos valores.',
           `Os atributos específicos da categoria (por exemplo, inpainting ou suporte a extensões) foram tirados do README ou do site oficial de cada projeto e só são registrados quando a documentação os informa. Quando a documentação é omissa, a tabela mostra um traço em vez de adivinhar; quando uma afirmação vem com ressalvas (experimental, dependente de um fork ou um serviço hospedado e não um recurso local), o atributo fica fora da tabela e é tratado na análise da ferramenta.`,
           'Apenas ferramentas com análise própria no PromptQuorum estão na tabela. A comparação lista ferramentas que rodam no seu próprio hardware; ela não faz ranking, porque a escolha certa depende da sua restrição.',
         ],
@@ -1663,7 +1686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**Estilo de fluxo de trabalho.** ${WITH('image-video-generation', 'nodeWorkflow', 'pt')} documentam fluxos baseados em nós ou grafos. A documentação das outras ferramentas não descreve um editor de nós.`,
           `**Extensões e plugins.** ${WITH('image-video-generation', 'extensions', 'pt')} documentam um sistema de extensões ou plugins.`,
-          `**Vídeo.** ${WITH('image-video-generation', 'videoGeneration', 'pt')} documentam a geração de vídeo ou animação. Os registros não dizem se uma ferramenta anima uma imagem estática, um prompt de texto ou ambos; consulte a análise da ferramenta.`,
+          `**Vídeo.** ${WITH('image-video-generation', 'videoGeneration', 'pt')} documentam a geração de vídeo ou animação. Os registros não dizem se uma ferramenta anima uma imagem estática, um prompt de texto ou ambos; consulte a análise da ferramenta. O README do [InvokeAI](/pt/power-local-llm/invokeai-review) diz que ele gera imagens e vídeo (lido em ${READ('pt')}); o registro dele ainda não marca vídeo, por isso a tabela mostra um traço.`,
           `**Inpainting.** ${WITH('image-video-generation', 'inpainting', 'pt')} documentam inpainting.`,
           `**Operação com pouca VRAM.** ${WITH('image-video-generation', 'lowVram', 'pt')} documentam um modo de pouca VRAM ou um requisito declarado de VRAM pequena; para as demais, consulte a análise, pois o requisito depende do modelo que você carrega.`,
           `**API local.** ${WITH('image-video-generation', 'apiServer', 'pt')} documentam uma API que outros apps podem chamar.`,
@@ -1671,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Licença.** ${GEN('AGPL-3.0','pt')} são AGPL-3.0; ${GEN('GPL-3.0','pt')} são GPL-3.0; ${GEN('Apache-2.0','pt')} são Apache-2.0; ${GEN('MIT','pt')} são MIT. As outras ${LIC_OTHER_N('image-video-generation')} ferramentas informam condições proprietárias, personalizadas, de código disponível ou OpenRAIL, ou não informam licença: ${LIC_OTHER('image-video-generation','pt')}. Licenças copyleft impõem condições à distribuição de versões modificadas — veja [Licenças de ferramentas de IA explicadas](/pt/power-local-llm/ai-tool-licenses-explained). O registro do Draw Things lista o app como de código fechado; o [README do repositório da comunidade do Draw Things](https://github.com/drawthingsai/draw-things-community) diz que o app é gerenciado em um repositório privado e que o repositório da comunidade contém o código público que o faz funcionar, e o GitHub lista esse repositório como GPL-3.0 (lido em ${READ('pt')}).`,
           `**Preço.** ${FACTS['image-video-generation'].price.free} das ${IV_GENERATION} ferramentas são gratuitas, ${FACTS['image-video-generation'].price.freemium} são freemium (${PRICED('image-video-generation', 'Freemium', 'pt')}) e ${FACTS['image-video-generation'].price.paid} são pagas (${PRICED('image-video-generation', 'Paid', 'pt')}). O que a parte paga de uma ferramenta freemium cobre varia, então leia a análise dela.`,
           `**Manutenção.** O PromptQuorum leu as páginas listadas em Fontes em ${READ('pt')}. O último lançamento ou commit (o que for mais recente) destas ferramentas é anterior em mais de 90 dias a essa data: ${QUIET('image-video-generation','pt')}. Trate-as como possivelmente sem manutenção e confira a página do projeto antes de depender delas. Segundo o [README do Fooocus](https://github.com/lllyasviel/Fooocus), o projeto está em suporte de longo prazo limitado («limited long-term support»), apenas com correções de bugs.`,
-          `**Geração 3D.** O [Modly](/pt/power-local-llm/modly-review) gera malhas 3D a partir de uma imagem ou de um prompt de texto com modelos que rodam na sua própria GPU e exporta GLB, OBJ, STL e PLY. A documentação diz que uma GPU NVIDIA é necessária. O PromptQuorum não encontrou nenhuma outra ferramenta de geração 3D no diretório em ${READ('pt')}, por isso não há segmento de comparação; o PromptQuorum não o testou.`,
+          `**Geração 3D.** O [Modly](/pt/power-local-llm/modly-review) gera malhas 3D a partir de uma imagem ou de um prompt de texto com modelos que rodam na sua própria GPU e exporta GLB, OBJ, STL e PLY. A documentação diz que uma GPU NVIDIA é necessária. O Modly é a única ferramenta desta comparação feita principalmente para 3D, por isso não há segmento de comparação 3D; o [README do ComfyUI](https://github.com/comfyanonymous/ComfyUI) também lista modelos 3D entre o que ele gera (lido em ${READ('pt')}). O PromptQuorum não testou o Modly.`,
         ],
       },
       videoModels: {
@@ -1680,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `As ferramentas acima carregam modelos, e a licença e as notas de hardware do próprio modelo determinam o que você pode fazer e de que GPU precisa. Os fatos abaixo foram lidos em ${READ('pt')} nos cartões dos modelos e nos arquivos de licença linkados aqui. O PromptQuorum não executou esses modelos, e isto não é aconselhamento jurídico.`,
         items: [
           `**Wan2.2 (Alibaba, Wan-AI).** O [cartão do TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) informa texto para vídeo e imagem para vídeo em 720P e 24 fps em uma única GPU de consumo, como uma RTX 4090, mostra um comando que roda em uma GPU com pelo menos 24 GB de VRAM e cita a licença Apache 2.0. O [cartão do I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) diz que o comando dele exige uma GPU com pelo menos 80 GB de VRAM e também cita a Apache 2.0.`,
-          `**HunyuanVideo 1.5 (Tencent).** O [cartão do modelo](https://huggingface.co/tencent/HunyuanVideo-1.5) informa um mínimo de 14 GB de memória de GPU com o offload do modelo ativado. A [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) afirma que não se aplica na União Europeia, no Reino Unido e na Coreia do Sul; por isso, leia-a antes de usar se você estiver em uma dessas regiões.`,
+          `**HunyuanVideo 1.5 (Tencent).** O [cartão do modelo](https://huggingface.co/tencent/HunyuanVideo-1.5) informa um mínimo de 14 GB de memória de GPU com o offload do modelo ativado. A [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) diz que não concede licença na União Europeia, no Reino Unido e na Coreia do Sul (o uso nesses locais não é licenciado, segundo o texto) e tem outras condições; leia-a antes de usar.`,
           `**LTX-2.3 (Lightricks).** O [cartão do modelo](https://huggingface.co/Lightricks/LTX-2.3) lista imagem para vídeo entre suas tarefas e aponta para a LTX-2 Community License Agreement, datada de 5 de janeiro de 2026. Segundo o [arquivo de licença](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2), entidades com receita anual de pelo menos 10 milhões de dólares americanos precisam obter uma licença paga de uso comercial.`,
           `**CogVideoX-5B-I2V (THUDM).** O [cartão do modelo](https://huggingface.co/THUDM/CogVideoX-5b-I2V) cita o arquivo CogVideoX LICENSE do repositório em vez de uma licença padrão; as condições estão nesse arquivo.`,
           `**Quais ferramentas os executam.** O [README do ComfyUI](https://github.com/comfyanonymous/ComfyUI) lista Wan 2.1 e 2.2, LTX-Video 2 e 2.3, HunyuanVideo 1.5 e CogVideoX entre suas famílias de modelos de geração de vídeo. Para outras ferramentas, consulte a lista de modelos compatíveis no README ou na análise delas; a tabela não registra o suporte a modelos.`,
@@ -1731,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Alguma dessas ferramentas tem link de afiliado?',
-            a: `Não. O PromptQuorum não está inscrito em nenhum programa de afiliados dessas ferramentas e não recebe comissão pelos links para elas.`,
+            a: `Nenhum link de afiliado desta página aponta para as ferramentas comparadas; o banner desta página é separado.`,
           },
           {
             q: 'Com que frequência esta comparação é atualizada?',
@@ -1743,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: `Posso usar comercialmente imagens e vídeos de uma ferramenta local?`,
-            a: `Depende da licença do modelo que você carrega, não só da ferramenta. O cartão do Stable Diffusion v1-4 permite uso comercial sob a CreativeML OpenRAIL-M com condições, a LTX-2 Community License Agreement exige que entidades com receita anual de pelo menos 10 milhões de dólares americanos obtenham uma licença paga de uso comercial, e a Tencent Hunyuan Community License diz que não se aplica na UE, no Reino Unido e na Coreia do Sul. Leia a licença de cada modelo; isto não é aconselhamento jurídico.`,
+            a: `Depende da licença do modelo que você carrega, não só da ferramenta. O cartão do Stable Diffusion v1-4 permite uso comercial sob a CreativeML OpenRAIL-M com condições, a LTX-2 Community License Agreement exige que entidades com receita anual de pelo menos 10 milhões de dólares americanos obtenham uma licença paga de uso comercial, e a Tencent Hunyuan Community License diz que não concede licença na UE, no Reino Unido e na Coreia do Sul e tem outras condições. Leia a licença de cada modelo; isto não é aconselhamento jurídico.`,
           },
         ],
       },
@@ -1820,7 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مقارنة أدوات الصور والفيديو والرؤية المحلية (2026): التوليد والرؤية وOCR',
     seoTitle: 'مقارنة أدوات الصور والفيديو والرؤية المحلية 2026',
     intro:
-      `تؤدي أدوات الصور المحلية مهمتين مختلفتين — توليد الصور والفيديو من وصف نصي، وفهم الصور التي تعطيها إياها — ولا تكفي قائمة ميزات واحدة لمقارنتها بإنصاف. يقارن هذا الدليل ${IV_TOTAL} أداة مجانية ومدفوعة يمكن أن تعمل على عتادك الخاص، مهمة تلو الأخرى، عبر جدول مقارنة مولَّد من البيانات نفسها التي تعتمد عليها مراجعة PromptQuorum لكل أداة، ولذلك لا يمكن أن يتناقض الجدول مع المراجعات. يضع عمود «التشغيل» علامة «هجين» على الأدوات التي تستخدم أيضًا خدمات سحابية.`,
+      `تؤدي أدوات الصور المحلية مهمتين مختلفتين — توليد الصور والفيديو من وصف نصي، وفهم الصور التي تعطيها إياها — ولا تكفي قائمة ميزات واحدة لمقارنتها بإنصاف. يقارن هذا الدليل ${IV_TOTAL} أداة مجانية ومدفوعة يمكن أن تعمل على عتادك الخاص، مهمة تلو الأخرى، عبر جدول مقارنة مولَّد من البيانات نفسها التي تعتمد عليها مراجعة PromptQuorum لكل أداة، ولذلك ينطلق الجدول والمراجعات من السجلات نفسها. يضع عمود «التشغيل» علامة «هجين» على الأدوات التي تستخدم أيضًا خدمات سحابية.`,
     metaDescription:
       `قارن ${IV_TOTAL} أداة صور محلية حسب المهمة: توليد الصور والفيديو (ComfyUI وFooocus وDraw Things) أو الرؤية وOCR وتطبيقات الصور. التراخيص والمنصات والفيديو.`,
     twitterDescription:
@@ -1893,7 +1916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: 'كيف جرت مقارنة الأدوات',
         content: [
-          'تُخزَّن حقائق كل أداة — السعر والرخصة والمنصات ومتطلبات العتاد والخصائص الخاصة بالفئة — مرة واحدة في سجل الأداة داخل الدليل. يُولَّد جدول المقارنة أدناه من تلك السجلات، وتعتمد مراجعة الأداة نفسها على السجل ذاته، ولذلك لا يمكن أن يذكرا قيمًا مختلفة.',
+          'تُخزَّن حقائق كل أداة — السعر والرخصة والمنصات ومتطلبات العتاد والخصائص الخاصة بالفئة — مرة واحدة في سجل الأداة داخل الدليل. يُولَّد جدول المقارنة أدناه من تلك السجلات، وتعتمد مراجعة الأداة نفسها على السجل ذاته، ولذلك ينطلقان من القيم نفسها.',
           `أُخذت الخصائص الخاصة بالفئة (مثل الطلاء الداخلي أو دعم الإضافات) من ملف README الرسمي لكل مشروع أو موقعه، ولا تُسجَّل إلا حيث تذكرها الوثائق. وحيث تصمت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحيث يكون الادعاء مقيّدًا (تجريبيًا، أو معتمدًا على fork، أو خدمة مستضافة وليس ميزة محلية) تُستبعد الخاصية من الجدول وتُعالَج في مراجعة الأداة.`,
           'لا يظهر في الجدول سوى الأدوات التي لها مراجعة خاصة في PromptQuorum. تسرد المقارنة الأدوات التي تعمل على عتادك الخاص ولا ترتّبها، لأن الأداة المناسبة تعتمد على قيدك أنت.',
         ],
@@ -1910,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**أسلوب سير العمل.** توثّق ${WITH('image-video-generation', 'nodeWorkflow', 'ar')} سير عمل قائمًا على العُقد أو المخططات. أما وثائق بقية الأدوات فلا تصف محرر عُقد.`,
           `**الإضافات.** توثّق ${WITH('image-video-generation', 'extensions', 'ar')} نظام إضافات.`,
-          `**الفيديو.** توثّق ${WITH('image-video-generation', 'videoGeneration', 'ar')} توليد الفيديو أو الرسوم المتحركة. لا تذكر السجلات ما إذا كانت الأداة تحرّك صورة ثابتة أو وصفًا نصيًا أو كليهما؛ راجع مراجعة الأداة.`,
+          `**الفيديو.** توثّق ${WITH('image-video-generation', 'videoGeneration', 'ar')} توليد الفيديو أو الرسوم المتحركة. لا تذكر السجلات ما إذا كانت الأداة تحرّك صورة ثابتة أو وصفًا نصيًا أو كليهما؛ راجع مراجعة الأداة. يذكر ملف README الخاص بأداة [InvokeAI](/ar/power-local-llm/invokeai-review) أنها تولّد الصور والفيديو (قُرئ في ${READ('ar')})؛ ولم يضع سجلها علامة على الفيديو بعد، ولذلك يعرض الجدول شرطة.`,
           `**الطلاء الداخلي (inpainting).** توثّق ${WITH('image-video-generation', 'inpainting', 'ar')} الطلاء الداخلي.`,
           `**التشغيل بذاكرة VRAM منخفضة.** توثّق ${WITH('image-video-generation', 'lowVram', 'ar')} وضعًا لذاكرة VRAM منخفضة أو متطلبًا صغيرًا محددًا لها؛ أما الأدوات الأخرى فراجع مراجعتها، لأن المتطلب يعتمد على النموذج الذي تحمّله.`,
           `**واجهة API محلية.** توثّق ${WITH('image-video-generation', 'apiServer', 'ar')} واجهة API يمكن لتطبيقات أخرى استدعاؤها.`,
@@ -1918,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**الرخصة.** ${GEN('AGPL-3.0','ar')} بترخيص AGPL-3.0؛ و${GEN('GPL-3.0','ar')} بترخيص GPL-3.0؛ و${GEN('Apache-2.0','ar')} بترخيص Apache-2.0؛ و${GEN('MIT','ar')} بترخيص MIT. أما الأدوات الأخرى وعددها ${LIC_OTHER_N('image-video-generation')} فتذكر شروطًا مملوكة أو مخصصة أو متاحة المصدر أو OpenRAIL، أو لا تذكر رخصة: ${LIC_OTHER('image-video-generation','ar')}. تفرض تراخيص copyleft شروطًا على توزيع النسخ المعدّلة — انظر [شرح تراخيص أدوات الذكاء الاصطناعي](/ar/power-local-llm/ai-tool-licenses-explained). يذكر سجل Draw Things أن التطبيق مغلق المصدر؛ ويقول [ملف README لمستودع مجتمع Draw Things](https://github.com/drawthingsai/draw-things-community) إن التطبيق يُدار في مستودع خاص وإن مستودع المجتمع يضم الشيفرة العلنية التي تشغّله، وتُدرج GitHub هذا المستودع بترخيص GPL-3.0 (قُرئ في ${READ('ar')}).`,
           `**السعر.** ${FACTS['image-video-generation'].price.free} من أدوات التوليد الـ${IV_GENERATION} مجانية، و${FACTS['image-video-generation'].price.freemium} بنموذج فريميوم (${PRICED('image-video-generation', 'Freemium', 'ar')})، و${FACTS['image-video-generation'].price.paid} مدفوعة (${PRICED('image-video-generation', 'Paid', 'ar')}). يختلف ما يغطيه الجزء المدفوع في أدوات الفريميوم، فراجع مراجعة كل أداة.`,
           `**الصيانة.** قرأت PromptQuorum الصفحات المدرجة في المصادر في ${READ('ar')}. آخر إصدار أو التزام (أيهما أحدث) لهذه الأدوات يسبق ذلك التاريخ بأكثر من 90 يومًا: ${QUIET('image-video-generation','ar')}. تعامل معها على أنها قد لا تكون مصانة، وراجع صفحة المشروع قبل الاعتماد عليها. يذكر [ملف README لأداة Fooocus](https://github.com/lllyasviel/Fooocus) أن المشروع في دعم طويل الأمد محدود (limited long-term support) بإصلاحات للأخطاء فقط.`,
-          `**توليد المجسمات ثلاثية الأبعاد.** [Modly](/ar/power-local-llm/modly-review) يولّد مجسمات (Mesh) ثلاثية الأبعاد من صورة أو وصف نصي بنماذج تعمل على بطاقتك الرسومية، ويصدّر بصيغ GLB وOBJ وSTL وPLY. تذكر وثائقه أن بطاقة NVIDIA مطلوبة. لم تجد PromptQuorum أداة أخرى لتوليد المجسمات ثلاثية الأبعاد في دليلها في ${READ('ar')}، لذلك لا توجد فئة مقارنة؛ ولم تختبره PromptQuorum.`,
+          `**توليد المجسمات ثلاثية الأبعاد.** [Modly](/ar/power-local-llm/modly-review) يولّد مجسمات (Mesh) ثلاثية الأبعاد من صورة أو وصف نصي بنماذج تعمل على بطاقتك الرسومية، ويصدّر بصيغ GLB وOBJ وSTL وPLY. تذكر وثائقه أن بطاقة NVIDIA مطلوبة. Modly هي الأداة الوحيدة في هذه المقارنة المبنية أساسًا للأبعاد الثلاثية، لذلك لا توجد فئة مقارنة ثلاثية الأبعاد؛ ويذكر [ملف README لأداة ComfyUI](https://github.com/comfyanonymous/ComfyUI) أيضًا النماذج ثلاثية الأبعاد ضمن ما تولّده (قُرئ في ${READ('ar')}). ولم تختبر PromptQuorum أداة Modly.`,
         ],
       },
       videoModels: {
@@ -1927,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `تحمّل الأدوات أعلاه نماذج، وترخيص النموذج وملاحظات العتاد الخاصة به هما ما يحدد ما يجوز لك فعله وأي بطاقة رسومية تحتاج. قُرئت المعلومات التالية في ${READ('ar')} من بطاقات النماذج وملفات التراخيص المرتبطة هنا. لم تشغّل PromptQuorum هذه النماذج، وهذا ليس استشارة قانونية.`,
         items: [
           `**Wan2.2 (علي بابا، Wan-AI).** تذكر [بطاقة TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) تحويل النص إلى فيديو والصورة إلى فيديو بدقة 720P و24 إطارًا في الثانية على بطاقة رسومية استهلاكية واحدة مثل RTX 4090، وتعرض أمرًا يعمل على بطاقة بذاكرة VRAM لا تقل عن 24 غيغابايت، وتذكر ترخيص Apache 2.0. وتقول [بطاقة I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) إن أمرها يحتاج بطاقة بذاكرة VRAM لا تقل عن 80 غيغابايت، وتذكر Apache 2.0 أيضًا.`,
-          `**HunyuanVideo 1.5 (تينسنت).** تذكر [بطاقة النموذج](https://huggingface.co/tencent/HunyuanVideo-1.5) حدًا أدنى قدره 14 غيغابايت من ذاكرة البطاقة الرسومية مع تفعيل تفريغ النموذج (offloading). وينص [ترخيص Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) على أنه لا يسري في الاتحاد الأوروبي والمملكة المتحدة وكوريا الجنوبية، فاقرأه قبل الاستخدام إن كنت في إحدى هذه المناطق.`,
+          `**HunyuanVideo 1.5 (تينسنت).** تذكر [بطاقة النموذج](https://huggingface.co/tencent/HunyuanVideo-1.5) حدًا أدنى قدره 14 غيغابايت من ذاكرة البطاقة الرسومية مع تفعيل تفريغ النموذج (offloading). وينص [ترخيص Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE) على أنه لا يمنح أي ترخيص في الاتحاد الأوروبي والمملكة المتحدة وكوريا الجنوبية (الاستخدام هناك غير مرخَّص بحسب نصه) وله شروط أخرى، فاقرأه قبل الاستخدام.`,
           `**LTX-2.3 (Lightricks).** تذكر [بطاقة النموذج](https://huggingface.co/Lightricks/LTX-2.3) تحويل الصورة إلى فيديو ضمن مهامه، وتربط باتفاقية LTX-2 Community License Agreement المؤرخة في 5 يناير 2026. وبحسب [ملف الترخيص](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2) يجب على الجهات التي تبلغ إيراداتها السنوية 10 ملايين دولار أمريكي أو أكثر الحصول على ترخيص مدفوع للاستخدام التجاري.`,
           `**CogVideoX-5B-I2V (THUDM).** تذكر [بطاقة النموذج](https://huggingface.co/THUDM/CogVideoX-5b-I2V) ملف CogVideoX LICENSE في مستودعها بدل ترخيص قياسي، فاقرأ ذلك الملف لمعرفة الشروط.`,
           `**أي الأدوات تشغّلها.** يذكر [ملف README لأداة ComfyUI](https://github.com/comfyanonymous/ComfyUI) نماذج Wan 2.1 و2.2 وLTX-Video 2 و2.3 وHunyuanVideo 1.5 وCogVideoX ضمن عائلات نماذج توليد الفيديو. وبالنسبة إلى الأدوات الأخرى راجع قائمة النماذج المدعومة في README أو مراجعة الأداة؛ ولا يسجّل الجدول دعم النماذج.`,
@@ -1978,7 +2001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل لأي من هذه الأدوات رابط أفلييت؟',
-            a: 'لا. PromptQuorum غير مسجّلة في أي برنامج أفلييت لهذه الأدوات ولا تتقاضى عمولة على الروابط إليها.',
+            a: 'لا يشير أي رابط أفلييت في هذه الصفحة إلى الأدوات المقارَنة؛ واللافتة في هذه الصفحة أمر منفصل.',
           },
           {
             q: 'كم مرة تُحدَّث هذه المقارنة؟',
@@ -1990,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام الصور والفيديوهات من أداة محلية تجاريًا؟',
-            a: 'يعتمد ذلك على ترخيص النموذج الذي تحمّله، وليس على الأداة وحدها. تسمح بطاقة Stable Diffusion v1-4 بالاستخدام التجاري بموجب CreativeML OpenRAIL-M بشروط، وتشترط اتفاقية LTX-2 Community License Agreement على الجهات التي تبلغ إيراداتها السنوية 10 ملايين دولار أمريكي أو أكثر الحصول على ترخيص مدفوع للاستخدام التجاري، وينص ترخيص Tencent Hunyuan Community License على أنه لا يسري في الاتحاد الأوروبي والمملكة المتحدة وكوريا الجنوبية. اقرأ ترخيص كل نموذج؛ وهذا ليس استشارة قانونية.',
+            a: 'يعتمد ذلك على ترخيص النموذج الذي تحمّله، وليس على الأداة وحدها. تسمح بطاقة Stable Diffusion v1-4 بالاستخدام التجاري بموجب CreativeML OpenRAIL-M بشروط، وتشترط اتفاقية LTX-2 Community License Agreement على الجهات التي تبلغ إيراداتها السنوية 10 ملايين دولار أمريكي أو أكثر الحصول على ترخيص مدفوع للاستخدام التجاري، وينص ترخيص Tencent Hunyuan Community License على أنه لا يمنح أي ترخيص في الاتحاد الأوروبي والمملكة المتحدة وكوريا الجنوبية وله شروط أخرى. اقرأ ترخيص كل نموذج؛ وهذا ليس استشارة قانونية.',
           },
         ],
       },
@@ -2067,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '로컬 이미지·영상·비전 도구 비교(2026): 생성, 비전, OCR',
     seoTitle: '로컬 이미지 모델·영상 모델·비전 도구 비교 2026',
     intro:
-      `로컬 이미지 도구는 프롬프트로 이미지와 영상을 생성하는 일과 사용자가 넣은 이미지를 이해하는 일, 두 가지 서로 다른 작업을 하며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 자신의 하드웨어에서 실행될 수 있는 무료 및 유료 도구 ${IV_TOTAL}개를 작업별로 나누어 비교합니다. 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터에서 생성되므로 표와 리뷰가 서로 어긋날 수 없습니다. "실행 방식" 열은 클라우드 서비스도 사용하는 도구를 하이브리드로 표시합니다.`,
+      `로컬 이미지 도구는 프롬프트로 이미지와 영상을 생성하는 일과 사용자가 넣은 이미지를 이해하는 일, 두 가지 서로 다른 작업을 하며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 자신의 하드웨어에서 실행될 수 있는 무료 및 유료 도구 ${IV_TOTAL}개를 작업별로 나누어 비교합니다. 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터에서 생성되므로 표와 리뷰는 같은 레코드에서 출발합니다. "실행 방식" 열은 클라우드 서비스도 사용하는 도구를 하이브리드로 표시합니다.`,
     metaDescription:
       `로컬 이미지 도구 ${IV_TOTAL}개를 작업별로 비교합니다. 이미지·영상 생성(ComfyUI, Fooocus, Draw Things)과 비전·OCR·사진 앱. 라이선스, 플랫폼, 영상.`,
     twitterDescription:
@@ -2140,7 +2163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-we-compared',
         title: '도구 비교 방법',
         content: [
-          '각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 카테고리별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드에서 생성되고 도구의 리뷰도 같은 레코드를 바탕으로 작성되므로, 두 곳이 서로 다른 값을 표시할 수 없습니다.',
+          '각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 카테고리별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드에서 생성되고 도구의 리뷰도 같은 레코드를 바탕으로 작성되므로, 두 곳은 같은 값에서 출발합니다.',
           `카테고리별 속성(예: 인페인팅이나 확장 지원)은 각 프로젝트의 공식 README나 웹사이트에서 가져왔으며, 문서에 명시된 경우에만 기록합니다. 문서에 언급이 없는 경우 표에는 추측하지 않고 대시를 표시하며, 조건이 붙는 주장(실험적 기능, 포크에 의존하는 기능, 로컬 기능이 아닌 호스팅 서비스)은 표에서 제외하고 해당 도구의 리뷰에서 다룹니다.`,
           '자체 PromptQuorum 리뷰가 있는 도구만 표에 포함됩니다. 이 비교는 사용자의 하드웨어에서 실행되는 도구를 나열할 뿐 순위를 매기지 않습니다. 적합한 도구는 사용자의 조건에 따라 달라지기 때문입니다.',
         ],
@@ -2157,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `**워크플로 방식.** ${WITH('image-video-generation', 'nodeWorkflow', 'ko')}은(는) 노드 기반 또는 그래프 워크플로를 문서화하고 있습니다. 나머지 도구의 문서에는 노드 편집기가 설명되어 있지 않습니다.`,
           `**확장과 플러그인.** ${WITH('image-video-generation', 'extensions', 'ko')}은(는) 확장 또는 플러그인 시스템을 문서화하고 있습니다.`,
-          `**영상.** ${WITH('image-video-generation', 'videoGeneration', 'ko')}은(는) 영상 또는 애니메이션 생성을 문서화하고 있습니다. 레코드에는 도구가 정지 이미지, 텍스트 프롬프트, 또는 둘 모두를 움직이는지 나와 있지 않으므로 도구의 리뷰를 확인하십시오.`,
+          `**영상.** ${WITH('image-video-generation', 'videoGeneration', 'ko')}은(는) 영상 또는 애니메이션 생성을 문서화하고 있습니다. 레코드에는 도구가 정지 이미지, 텍스트 프롬프트, 또는 둘 모두를 움직이는지 나와 있지 않으므로 도구의 리뷰를 확인하십시오. [InvokeAI](/ko/power-local-llm/invokeai-review)의 README는 이미지와 영상을 생성한다고 밝힙니다(${READ('ko')}에 읽음). 다만 이 도구의 레코드에는 아직 영상이 표시되어 있지 않아 표에는 대시가 나타납니다.`,
           `**인페인팅.** ${WITH('image-video-generation', 'inpainting', 'ko')}은(는) 인페인팅을 문서화하고 있습니다.`,
           `**저VRAM 동작.** ${WITH('image-video-generation', 'lowVram', 'ko')}은(는) 저VRAM 모드 또는 명시된 소용량 VRAM 요구 사항을 문서화하고 있습니다. 나머지 도구는 요구 사항이 불러오는 모델에 따라 달라지므로 리뷰를 확인하십시오.`,
           `**로컬 API.** ${WITH('image-video-generation', 'apiServer', 'ko')}은(는) 다른 앱이 호출할 수 있는 API를 문서화하고 있습니다.`,
@@ -2165,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**라이선스.** AGPL-3.0: ${GEN('AGPL-3.0','ko')}. GPL-3.0: ${GEN('GPL-3.0','ko')}. Apache-2.0: ${GEN('Apache-2.0','ko')}. MIT: ${GEN('MIT','ko')}. 나머지 ${LIC_OTHER_N('image-video-generation')}개 도구는 독점, 사용자 정의, 소스 공개형 또는 OpenRAIL 조건을 밝히거나 라이선스를 밝히지 않았습니다: ${LIC_OTHER('image-video-generation','ko')}. 카피레프트 라이선스는 수정본 배포에 조건을 붙입니다. [AI 도구 라이선스 해설](/ko/power-local-llm/ai-tool-licenses-explained)을 참고하십시오. Draw Things 레코드는 이 앱을 폐쇄 소스로 기재하고 있으며, [Draw Things 커뮤니티 저장소 README](https://github.com/drawthingsai/draw-things-community)는 앱이 비공개 저장소에서 관리되고 커뮤니티 저장소에는 앱을 구동하는 공개 코드가 있다고 밝히고, GitHub는 해당 저장소를 GPL-3.0으로 표시합니다(${READ('ko')}에 읽음).`,
           `**가격.** 생성 도구 ${IV_GENERATION}개 중 무료는 ${FACTS['image-video-generation'].price.free}개, 프리미엄(freemium)은 ${FACTS['image-video-generation'].price.freemium}개(${PRICED('image-video-generation', 'Freemium', 'ko')})이고 유료는 ${FACTS['image-video-generation'].price.paid}개(${PRICED('image-video-generation', 'Paid', 'ko')})입니다. 프리미엄 도구의 유료 부분이 무엇을 포함하는지는 서로 다르므로 리뷰를 읽으십시오.`,
           `**유지보수.** PromptQuorum은 출처에 나열한 페이지를 ${READ('ko')}에 읽었습니다. 다음 도구는 마지막 릴리스 또는 커밋(둘 중 더 최근 것)이 그 날짜보다 90일 넘게 앞섭니다: ${QUIET('image-video-generation','ko')}. 유지보수되지 않을 수 있는 것으로 보고, 의존하기 전에 프로젝트 페이지를 확인하십시오. [Fooocus README](https://github.com/lllyasviel/Fooocus)는 이 프로젝트가 버그 수정만 하는 제한적 장기 지원(limited long-term support) 상태라고 밝힙니다.`,
-          `**3D 생성.** [Modly](/ko/power-local-llm/modly-review)는 이미지나 텍스트 프롬프트에서 내 GPU에서 실행되는 모델로 3D 메시를 생성하고 GLB, OBJ, STL, PLY로 내보냅니다. 문서에는 NVIDIA GPU가 필요하다고 되어 있습니다. PromptQuorum은 ${READ('ko')}에 디렉터리에서 다른 3D 생성 도구를 찾지 못했으므로 비교 구간이 없으며, PromptQuorum은 이를 테스트하지 않았습니다.`,
+          `**3D 생성.** [Modly](/ko/power-local-llm/modly-review)는 이미지나 텍스트 프롬프트에서 내 GPU에서 실행되는 모델로 3D 메시를 생성하고 GLB, OBJ, STL, PLY로 내보냅니다. 문서에는 NVIDIA GPU가 필요하다고 되어 있습니다. Modly는 이 비교에서 주로 3D를 위해 만들어진 유일한 도구이므로 3D 비교 구간은 없습니다. [ComfyUI README](https://github.com/comfyanonymous/ComfyUI)도 생성할 수 있는 것으로 3D 모델을 나열합니다(${READ('ko')}에 읽음). PromptQuorum은 Modly를 테스트하지 않았습니다.`,
         ],
       },
       videoModels: {
@@ -2174,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: `위 도구는 모델을 불러오며, 모델 자체의 라이선스와 하드웨어 안내가 무엇을 할 수 있고 어떤 GPU가 필요한지를 결정합니다. 아래 내용은 여기에 링크한 모델 카드와 라이선스 파일에서 ${READ('ko')}에 읽은 것입니다. PromptQuorum은 이 모델들을 실행해 보지 않았으며, 법률 자문이 아닙니다.`,
         items: [
           `**Wan2.2(알리바바, Wan-AI).** [TI2V-5B 카드](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)는 RTX 4090 같은 소비자용 GPU 한 장에서 720P, 24fps의 텍스트-영상 및 이미지-영상을 지원한다고 밝히고, VRAM 24GB 이상 GPU에서 실행되는 명령을 보여 주며, Apache 2.0 라이선스를 명시합니다. [I2V-A14B 카드](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B)는 이 모델의 명령에 VRAM 80GB 이상 GPU가 필요하다고 밝히고 역시 Apache 2.0을 명시합니다.`,
-          `**HunyuanVideo 1.5(텐센트).** [모델 카드](https://huggingface.co/tencent/HunyuanVideo-1.5)는 모델 오프로딩을 켠 상태에서 최소 GPU 메모리를 14GB로 적고 있습니다. [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE)는 유럽연합, 영국, 대한민국에서는 적용되지 않는다고 규정하므로, 이 지역에 계신다면 사용하기 전에 읽어 보십시오.`,
+          `**HunyuanVideo 1.5(텐센트).** [모델 카드](https://huggingface.co/tencent/HunyuanVideo-1.5)는 모델 오프로딩을 켠 상태에서 최소 GPU 메모리를 14GB로 적고 있습니다. [Tencent Hunyuan Community License](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE)는 유럽연합, 영국, 대한민국에서는 라이선스를 부여하지 않는다고 규정하고(해당 지역에서의 사용은 조문상 허가되지 않음) 그 밖의 조건도 있으므로 사용하기 전에 읽어 보십시오.`,
           `**LTX-2.3(Lightricks).** [모델 카드](https://huggingface.co/Lightricks/LTX-2.3)는 작업 중에 이미지-영상을 나열하고 2026년 1월 5일자 LTX-2 Community License Agreement를 링크합니다. [라이선스 파일](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2)에 따르면 연간 매출이 1,000만 미국 달러 이상인 주체는 상업적 사용을 위한 유료 라이선스를 받아야 합니다.`,
           `**CogVideoX-5B-I2V(THUDM).** [모델 카드](https://huggingface.co/THUDM/CogVideoX-5b-I2V)는 표준 라이선스 대신 저장소의 CogVideoX LICENSE 파일을 명시하므로, 조건은 그 파일에서 확인하십시오.`,
           `**어떤 도구가 실행하는가.** [ComfyUI README](https://github.com/comfyanonymous/ComfyUI)는 영상 생성 모델 계열로 Wan 2.1과 2.2, LTX-Video 2와 2.3, HunyuanVideo 1.5, CogVideoX를 나열합니다. 다른 도구는 README나 리뷰의 지원 모델 목록을 확인하십시오. 표에는 모델 지원 여부를 기록하지 않았습니다.`,
@@ -2225,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 도구들 중에 제휴(어필리에이트) 링크가 있습니까?',
-            a: '아니요. PromptQuorum은 이 도구들의 어떤 제휴 프로그램에도 가입하지 않았으며, 해당 링크로 수수료를 받지 않습니다.',
+            a: '이 페이지에는 비교 대상 도구로 연결되는 제휴 링크가 없으며, 이 페이지의 배너는 별개입니다.',
           },
           {
             q: '이 비교는 얼마나 자주 갱신됩니까?',
@@ -2237,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 도구로 만든 이미지와 영상을 상업적으로 사용할 수 있습니까?',
-            a: '도구뿐 아니라 불러오는 모델의 라이선스에 따라 다릅니다. Stable Diffusion v1-4 카드는 조건을 달아 CreativeML OpenRAIL-M에 따른 상업적 사용을 허용하고, LTX-2 Community License Agreement는 연간 매출이 1,000만 미국 달러 이상인 주체에 상업적 사용을 위한 유료 라이선스를 요구하며, Tencent Hunyuan Community License는 EU, 영국, 대한민국에서는 적용되지 않는다고 밝힙니다. 각 모델의 라이선스를 읽으십시오. 법률 자문이 아닙니다.',
+            a: '도구뿐 아니라 불러오는 모델의 라이선스에 따라 다릅니다. Stable Diffusion v1-4 카드는 조건을 달아 CreativeML OpenRAIL-M에 따른 상업적 사용을 허용하고, LTX-2 Community License Agreement는 연간 매출이 1,000만 미국 달러 이상인 주체에 상업적 사용을 위한 유료 라이선스를 요구하며, Tencent Hunyuan Community License는 EU, 영국, 대한민국에서는 라이선스를 부여하지 않는다고 밝히며 그 밖의 조건도 있습니다. 각 모델의 라이선스를 읽으십시오. 법률 자문이 아닙니다.',
           },
         ],
       },
