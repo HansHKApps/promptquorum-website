@@ -1,0 +1,3060 @@
+
+## 2026-12-23 (vs origin/main)
+- Linux users who run Ollama or cloud AI models and want a native GNOME chat interface instead of a browser tab or terminal, and anyone comparing open-source Ollama chat clients
+- Alpaca Review: GNOME Desktop Chat Client for Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), source code at [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) is a free, open-source GTK4/Libadwaita chat client for the GNOME desktop, distributed as a Flatpak. Its GitHub description reads "Local and online AI hub". It is a
+- Alpaca is a free, open-source (GPL-3.0) GTK4 chat GUI for Ollama and cloud APIs, installed as a Flatpak. Features, privacy notes, alternatives.
+- **Alpaca is a free, open-source (GPL-3.0) GTK4 chat client that Flathub distributes as a Flatpak for Linux: it starts or connects to Ollama, or uses OpenAI-compatible cloud APIs with your own key, and PromptQuorum found no Windows or macOS download on 23 December 2026.**
+- Alpaca is a free, open-source chat app for the GNOME desktop that works with local AI through Ollama and with OpenAI-compatible cloud APIs. PromptQuorum found no subscription, paid tier or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026.
+- License: GPL-3.0, with the source code public on GitHub
+- Backends: Ollama (managed, external or Ollama\'s cloud) and OpenAI-compatible providers with your own API key
+- Install: from Flathub; the project\'s SECURITY.md says only Flatpak is officially supported
+- Privacy: chats, API keys and tokens are kept unencrypted in a local SQLite3 file, according to SECURITY.md
+- Alpaca is a free, open-source (GPL-3.0) GTK4/Libadwaita chat client, packaged as a Flatpak on Flathub, that manages or connects to Ollama and can also use OpenAI-compatible cloud APIs.
+- Instead of chatting with Ollama in a browser tab or a terminal, you get a native GNOME app with several conversations, document, image and audio attachments, and model downloads built in. Alpaca can start an Ollama it finds on your computer, connect to one elsewhere, or use a cloud provider with you
+- Flathub lists builds for aarch64 and x86_64; PromptQuorum found no Windows, macOS or mobile download on jeffser.com, GitHub or Flathub on 23 December 2026
+- The Flatpak is about 714 MiB to download and 2.1 GiB installed, according to Flathub\'s summary data
+- The repository has more than ${ST.en('alpaca', 'bare')} GitHub stars, and Flathub's statistics API listed 393,298 installs in total on 23 December 2026
+- Beyond chat, the documentation lists local speech-to-text (OpenAI Whisper), text-to-speech (Kokoro), a background remover and a built-in web browser
+- PromptQuorum did not test Alpaca hands-on; the statements below come from the project\'s documentation, README, SECURITY.md and Flathub listing
+- Alpaca\'s [project page](https://jeffser.com/alpaca) calls it "a private AI client". Its [README](https://github.com/Jeffser/Alpaca) describes "an Ollama client where you can manage and chat with multiple models" and "an easy and beginner friendly way of interacting with local AI", and the repositor
+- Core function: a native GTK4/Libadwaita chat interface that sends requests to a model backend and renders the reply
+- Instances: the [documentation](https://jeffser.com/alpaca/sections/instances.html) says one instance is active at a time; Ollama (Managed) runs an Ollama that Alpaca detects, or the one from the Flatpak extension, and the documentation calls it the recommended instance
+- Other Ollama instances: Ollama (External) connects to an Ollama server you run yourself, with Docker suggested in the documentation, and Ollama (Cloud) needs an API key from an Ollama account
+- Cloud providers: OpenAI-compatible instances; the documentation marks OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud and Qwen (DashScope) as tested and working, Anthropic, OpenRouter, Fireworks AI, Mistral AI and Llama API as "inconsistent functionality", and the rest as untested
+- Developer: a single maintainer who publishes under the name Jeffser on [GitHub](https://github.com/Jeffser); Flathub lists the developer as Jeffry Samuel Eduarte Rojas
+- Independence: the README and the Flathub listing both state that the project is not affiliated with Ollama
+- The features below come from the [README](https://github.com/Jeffser/Alpaca) and the [documentation](https://jeffser.com/alpaca/alpaca.html), read on 23 December 2026. PromptQuorum has not tested them.
+- **Model manager** — pull and delete Ollama models in the app, set profile pictures, and create custom models from an existing model or a GGUF file on Ollama instances
+- **Chats** — several models in one conversation, folders, templates, duplicated chats, and edit, delete, copy or (for model replies) regenerate on messages
+- **Attachments** — text, Markdown, PDF, ODT, DOCX and PPTX documents, code files, YouTube captions, website text, audio and video transcripts, and images (images need a model with vision)
+- **Tools and activities** — for compatible models, web search, a terminal and a background remover; built-in mini-apps include a web browser, camera, LaTeX editor, code editor and runner, transcriber and Live Chat
+- **Voice** — speech-to-text with OpenAI Whisper and text-to-speech with Kokoro, both included in the official Flatpak per the documentation; a chat can be exported as a podcast .wav file
+- **Replies** — code blocks with syntax highlighting plus copy, download, edit and run, tables that export as xlsx, and rendered LaTeX equations
+- **Import and export** — chats export as an importable .db file, Markdown (also Obsidian style) or JSON
+- **Quick Ask** — a short-lived chat window opened with a keyboard shortcut or, once enabled in GNOME settings, from GNOME search
+- **Languages** — the README\'s translators table lists 24 languages, including Japanese, German, French, Spanish, Brazilian Portuguese, Simplified Chinese and Arabic, but no Korean; the documentation says the official Flatpak\'s Kokoro voices currently lack Japanese and Mandarin Chinese
+- Vision, tools and thinking blocks depend on the model you pick, not on Alpaca. The documentation warns that YouTube and website attachments can break when those sites change and tells users to check the output before sending.
+- **Alpaca installs as a Flatpak from Flathub, through a graphical app store or with one terminal command.** Alpaca\'s [installation guide](https://jeffser.com/alpaca/installation-guide.html) says it is distributed officially through Flatpak and Flathub; a distribution without Flatpak needs Flatpak an
+- Install button on [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama) extension
+- [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD) extension
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Packages for Arch Linux (AUR), Nix and Snap exist, but the installation guide says they are not maintained officially and that their integrity is not guaranteed, and [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) names GitHub Releases and Flathub as the only official channels
+- 9.2.5, released 3 August 2026
+- 2 October 2026 (last repository push)
+- Desktop chat client (GTK4/Libadwaita)
+- Hybrid: local Ollama or cloud APIs
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB download, 2.1 GiB installed
+- Read on 23 December 2026 from the [GitHub releases](https://github.com/Jeffser/Alpaca/releases), the [repository](https://github.com/Jeffser/Alpaca), the [Flathub listing](https://flathub.org/apps/com.jeffser.Alpaca) and Flathub\'s [statistics](https://flathub.org/api/v2/stats/com.jeffser.Alpaca). S
+- Alpaca is free to use: PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. The project page states that models have no direct internet access and that the app works offline once a model has been downloaded.
+- License: GPL-3.0. The repository\'s COPYING file is the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later; some third-party articles describe Alpaca as MIT-licensed, and PromptQuorum found MIT in neither source
+- Storage: according to [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), user data is kept in an unencrypted SQLite3 (.db) file that holds chat metadata, messages, attachments, API keys, bearer tokens, model metadata and preferences
+- Telemetry: SECURITY.md states that Alpaca does not upload user data or usage data to the internet
+- Network traffic: a cloud provider or Ollama\'s cloud receives the messages you send to it, and the web-search tool, the built-in browser and website or YouTube attachments fetch pages from the internet; the browser\'s search engine can be set to Startpage, DuckDuckGo, Google or a custom one
+- Maker: PromptQuorum found no company name, imprint or privacy policy on jeffser.com, the GitHub repository or Flathub; the README states the project is "not affiliated at all with Ollama" and that the developer is not responsible for damage caused by code a model produces
+- If a legal, compliance or data-residency decision depends on who is responsible for Alpaca, PromptQuorum could not verify a company or jurisdiction on 23 December 2026. Confirm directly through the project\'s [GitHub issues](https://github.com/Jeffser/Alpaca/issues) before relying on it.
+- Whether Alpaca fits depends on whether you run Linux, want Ollama or cloud models behind a native app, and are comfortable with a one-developer project that has no stated company or privacy policy.
+- You run Linux and want a native GNOME chat app instead of a browser tab or a terminal for Ollama
+- You want model downloads, document, image and audio attachments, and chat export in one app
+- You want free GPL-3.0 software that installs from Flathub
+- You are fine with unencrypted local chat storage, or you keep your device\'s disk encrypted yourself
+- You run Windows or macOS; PromptQuorum found no download for either on 23 December 2026
+- You need a formal privacy policy or a named company behind the tool
+- You want a multi-user web interface for a team rather than a single-user desktop app
+- You need a mobile app; Alpaca is a desktop app
+- Alpaca is one of several open-source chat clients for Ollama. For a wider selection of frontends, including web interfaces, see [Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama), and for the full catalog the [Local AI Directory](/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — a free, Apache-2.0, open-source chat app for macOS, iOS and visionOS that connects only to a self-hosted Ollama server; the closest match to Alpaca, but for Apple platforms. See the [Enchanted review](/power-local-llm/enchanted-review).
+- **[Jan](https://jan.ai)** — a free, open-source desktop chat app for Windows, macOS and Linux with its own built-in model engine as well as Ollama and cloud-API support. See the [Jan review](/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — a free, open-source desktop chat app for Windows, macOS and Linux that bundles its own local inference engine. Its [review](/power-local-llm/gpt4all-review) records the last upstream update as 27 May 2025.
+- **[Msty](https://msty.app)** — a desktop chat app for Windows, macOS and Linux with a free tier that connects to Ollama and several cloud providers; it is closed source. See the [Msty review](/power-local-llm/msty-review).
+- This is not an exhaustive list; the [Local AI Directory](/directory) has the full, regularly updated catalog, including Alpaca\'s own entry.
+- Is Alpaca a GUI for Ollama, and how does it differ from Ollama?
+- Ollama runs the models; Alpaca is a graphical chat client on top of it. According to the project\'s documentation, Alpaca can start an Ollama it detects, connect to one running elsewhere, or use cloud providers, and it adds model downloads, several chats, attachments and import/export in a native GN
+- Yes. PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. A cloud API key you connect is billed by that provider.
+- PromptQuorum found no Windows or macOS download on jeffser.com, the GitHub README or Flathub on 23 December 2026. Alpaca is distributed as a Flatpak for aarch64 and x86_64, and the project\'s SECURITY.md says only Flatpak is officially supported.
+- Does Alpaca work on Ubuntu, Fedora and other Linux distributions?
+- Alpaca\'s installation guide says it is distributed through Flatpak and Flathub, so a distribution with Flatpak and the Flathub repository enabled can install it. On Ubuntu, Flathub\'s setup guide lists `sudo apt install flatpak`, adding the Flathub repository and a restart; then run `flatpak instal
+- Do I need to install Ollama separately?
+- Not necessarily. The documentation says the Ollama (Managed) instance runs Ollama itself when Alpaca detects an Ollama installation or the Flatpak extension is installed, and calls it the recommended instance. You can instead connect to an Ollama server you run yourself or to Ollama\'s cloud.
+- Ollama (managed, external or cloud) is the main one. Other providers are handled as OpenAI-compatible instances; the documentation marks ChatGPT, Gemini, DeepSeek, Groq Cloud and Qwen as tested and working, and several others as untested or inconsistent.
+- Are my chats in Alpaca private and encrypted?
+- According to SECURITY.md, chats, attachments, API keys and bearer tokens are stored locally in an unencrypted SQLite3 file, and Alpaca does not upload user or usage data. Messages sent to a cloud provider go to that provider.
+- Which license does Alpaca use?
+- GPL-3.0. The repository\'s COPYING file contains the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later, both read on 23 December 2026. Some third-party articles call Alpaca MIT-licensed; PromptQuorum found no MIT license in either source.
+- Is Alpaca still being updated?
+- The latest GitHub release is 9.2.5 from 3 August 2026, and the last push to the repository was on 2 October 2026, both read on 23 December 2026. Six releases appeared between 19 February and 3 August 2026.
+- https://jeffser.com/alpaca/alpaca.html
+- Documentation index: installation guide, quick start, packaging and integrations.
+- https://jeffser.com/alpaca/sections/instances.html
+- Alpaca documentation: Instances
+- Ollama (Managed, External, Cloud), OpenAI-compatible providers and local speech and background-removal instances.
+- https://jeffser.com/alpaca/installation-guide.html
+- Alpaca installation guide
+- Flatpak and Flathub installation, and the unofficial AUR, Nix and Snap packages.
+- Source repository, README, license, star count and release history.
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Supported packaging, official distribution channels and data-handling notes.
+- Primary distribution listing with version, release notes, size and disclaimer.
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance on Flathub
+- Flatpak extension that adds a managed Ollama instance.
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support on Flathub
+- Flatpak extension for GPU acceleration with AMD GPUs.
+- https://flathub.org/setup
+- How to enable Flatpak and Flathub on Ubuntu and other distributions.
+- [Local AI Directory](/directory) — the full catalog of local AI tools this article belongs to, including Alpaca\'s directory entry.
+- [Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama) — a wider comparison of Ollama frontends, web and desktop.
+- [Enchanted Review](/power-local-llm/enchanted-review) — a free, Apache-2.0, open-source Ollama chat app for macOS, iOS and visionOS.
+- Linux-Nutzer, die Ollama oder Cloud-KI-Modelle betreiben und eine native GNOME-Chat-Oberfläche statt eines Browser-Tabs oder Terminals möchten, sowie alle, die quelloffene Ollama-Chat-Clients vergleichen
+- Alpaca Review: GNOME-Desktop-Chat-Client für Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), Quellcode unter [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) ist ein kostenloser, quelloffener GTK4/Libadwaita-Chat-Client für den GNOME-Desktop, der als Flatpak verteilt wird. Die GitHub-Beschreibung lautet „Local and onli
+- Alpaca ist ein kostenloser, quelloffener GTK4-Chat-Client (GPL-3.0) für Ollama und Cloud-APIs, per Flatpak. Funktionen, Datenschutz, Alternativen.
+- **Alpaca ist ein kostenloser, quelloffener (GPL-3.0) GTK4-Chat-Client, den Flathub als Flatpak für Linux verteilt: Er startet Ollama oder verbindet sich damit oder nutzt OpenAI-kompatible Cloud-APIs mit eigenem Schlüssel; PromptQuorum fand am 23. Dezember 2026 keinen Windows- oder macOS-Download.**
+- Alpaca ist eine kostenlose, quelloffene Chat-App für den GNOME-Desktop, die lokale KI über Ollama und OpenAI-kompatible Cloud-APIs nutzt. PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder ein Abonnement noch eine kostenpflichtige Stufe noch In-App-Käufe.
+- Lizenz: GPL-3.0, Quellcode öffentlich auf GitHub
+- Backends: Ollama (verwaltet, extern oder Ollama-Cloud) und OpenAI-kompatible Anbieter mit eigenem API-Schlüssel
+- Installation: über Flathub; laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt
+- Datenschutz: Chats, API-Schlüssel und Tokens liegen laut SECURITY.md unverschlüsselt in einer lokalen SQLite3-Datei
+- Alpaca ist ein kostenloser, quelloffener (GPL-3.0) GTK4/Libadwaita-Chat-Client, als Flatpak auf Flathub verpackt, der Ollama verwaltet oder sich damit verbindet und auch OpenAI-kompatible Cloud-APIs nutzen kann.
+- Statt mit Ollama in einem Browser-Tab oder im Terminal zu chatten, erhalten Sie eine native GNOME-App mit mehreren Unterhaltungen, Dokument-, Bild- und Audio-Anhängen und eingebauten Modell-Downloads. Alpaca kann einen auf Ihrem Rechner gefundenen Ollama starten, sich mit einem anderswo laufenden ve
+- Flathub führt Builds für aarch64 und x86_64; PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub keinen Download für Windows, macOS oder Mobilgeräte
+- Das Flatpak umfasst laut den Zusammenfassungsdaten von Flathub rund 714 MiB Download und 2,1 GiB installiert
+- Das Repository hat mehr als ${ST.de('alpaca', 'bare')} GitHub-Sterne, und die Statistik-API von Flathub nannte am 23. Dezember 2026 insgesamt 393.298 Installationen
+- Über den Chat hinaus nennt die Dokumentation lokale Spracherkennung (OpenAI Whisper), Sprachausgabe (Kokoro), einen Hintergrundentferner und einen eingebauten Webbrowser
+- PromptQuorum hat Alpaca nicht praktisch getestet; die folgenden Angaben stammen aus Dokumentation, README, SECURITY.md und Flathub-Eintrag des Projekts
+- Die [Projektseite](https://jeffser.com/alpaca) nennt Alpaca „a private AI client“. Die [README](https://github.com/Jeffser/Alpaca) beschreibt „an Ollama client where you can manage and chat with multiple models“ und „an easy and beginner friendly way of interacting with local AI“, und die Repository
+- Kernfunktion: eine native GTK4/Libadwaita-Chat-Oberfläche, die Anfragen an ein Modell-Backend schickt und die Antwort darstellt
+- Instanzen: Laut [Dokumentation](https://jeffser.com/alpaca/sections/instances.html) ist jeweils eine Instanz aktiv; Ollama (Managed) startet einen von Alpaca erkannten Ollama oder den aus der Flatpak-Erweiterung, und die Dokumentation nennt sie die empfohlene Instanz
+- Weitere Ollama-Instanzen: Ollama (External) verbindet sich mit einem selbst betriebenen Ollama-Server, wobei die Dokumentation Docker vorschlägt; Ollama (Cloud) braucht einen API-Schlüssel eines Ollama-Kontos
+- Cloud-Anbieter: OpenAI-kompatible Instanzen; die Dokumentation markiert OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud und Qwen (DashScope) als getestet und funktionsfähig, Anthropic, OpenRouter, Fireworks AI, Mistral AI und Llama API als „inconsistent functionality“, den Rest als ungetestet
+- Entwickler: ein einzelner Maintainer, der unter dem Namen Jeffser auf [GitHub](https://github.com/Jeffser) veröffentlicht; Flathub nennt als Entwickler Jeffry Samuel Eduarte Rojas
+- Unabhängigkeit: README und Flathub-Eintrag stellen beide klar, dass das Projekt nicht mit Ollama verbunden ist
+- Die folgenden Funktionen stammen aus der [README](https://github.com/Jeffser/Alpaca) und der [Dokumentation](https://jeffser.com/alpaca/alpaca.html), gelesen am 23. Dezember 2026. PromptQuorum hat sie nicht getestet.
+- **Modellverwaltung** — Ollama-Modelle in der App laden und löschen, Profilbilder setzen und bei Ollama-Instanzen eigene Modelle aus einem vorhandenen Modell oder einer GGUF-Datei erstellen
+- **Chats** — mehrere Modelle in einer Unterhaltung, Ordner, Vorlagen, duplizierte Chats sowie Bearbeiten, Löschen, Kopieren oder (bei Modellantworten) Neu-Generieren von Nachrichten
+- **Anhänge** — Text-, Markdown-, PDF-, ODT-, DOCX- und PPTX-Dokumente, Code-Dateien, YouTube-Untertitel, Webseitentext, Audio- und Video-Transkripte sowie Bilder (Bilder erfordern ein Modell mit Bildverständnis)
+- **Werkzeuge und Aktivitäten** — für kompatible Modelle Websuche, ein Terminal und ein Hintergrundentferner; zu den eingebauten Mini-Apps gehören Webbrowser, Kamera, LaTeX-Editor, Code-Editor und -Runner, Transkriptor und Live Chat
+- **Sprache** — Spracherkennung mit OpenAI Whisper und Sprachausgabe mit Kokoro, laut Dokumentation beide im offiziellen Flatpak enthalten; ein Chat lässt sich als Podcast-.wav-Datei exportieren
+- **Antworten** — Code-Blöcke mit Syntaxhervorhebung sowie Kopieren, Herunterladen, Bearbeiten und Ausführen, Tabellen mit xlsx-Export und dargestellte LaTeX-Formeln
+- **Import und Export** — Chats lassen sich als importierbare .db-Datei, als Markdown (auch im Obsidian-Stil) oder als JSON exportieren
+- **Quick Ask** — ein kurzlebiges Chat-Fenster, das per Tastenkürzel oder, nach Aktivierung in den GNOME-Einstellungen, über die GNOME-Suche geöffnet wird
+- **Sprachen** — die Übersetzertabelle der README führt 24 Sprachen auf, darunter Japanisch, Deutsch, Französisch, Spanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch und Arabisch, aber kein Koreanisch; laut Dokumentation fehlen den Kokoro-Stimmen im offiziellen Flatpak derzeit Japanisch
+- Bildverständnis, Werkzeuge und Denkblöcke hängen vom gewählten Modell ab, nicht von Alpaca. Die Dokumentation warnt, dass YouTube- und Webseiten-Anhänge brechen können, wenn sich diese Seiten ändern, und rät, die Ausgabe vor dem Senden zu prüfen.
+- **Alpaca wird als Flatpak über Flathub installiert, per grafischem App-Store oder mit einem Terminal-Befehl.** Die [Installationsanleitung](https://jeffser.com/alpaca/installation-guide.html) von Alpaca nennt Flatpak und Flathub als offiziellen Vertriebsweg; bei einer Distribution ohne Flatpak müsse
+- Install-Schaltfläche auf [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Optional: verwaltetes Ollama
+- Erweiterung [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Erweiterung [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Pakete für Arch Linux (AUR), Nix und Snap gibt es, doch die Installationsanleitung sagt, dass sie nicht offiziell gepflegt werden und ihre Integrität nicht garantiert ist, und [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) nennt GitHub Releases und Flathub als einzige offizie
+- 9.2.5, veröffentlicht am 3. August 2026
+- 2. Oktober 2026 (letzter Push ins Repository)
+- Desktop-Chat-Client (GTK4/Libadwaita)
+- Hybrid: lokales Ollama oder Cloud-APIs
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB Download, 2,1 GiB installiert
+- Gelesen am 23. Dezember 2026 auf den [GitHub-Releases](https://github.com/Jeffser/Alpaca/releases), im [Repository](https://github.com/Jeffser/Alpaca), im [Flathub-Eintrag](https://flathub.org/apps/com.jeffser.Alpaca) und in der [Statistik](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) von Fl
+- Alpaca ist kostenlos nutzbar: PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Die Projektseite gibt an, dass Modelle keinen direkten Internetzugriff haben und die App offline funktioniert, sobald ein Modell heruntergela
+- Lizenz: GPL-3.0. Die Datei COPYING im Repository ist die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later; einige Drittartikel beschreiben Alpaca als MIT-lizenziert, PromptQuorum fand MIT in keiner der beiden Quellen
+- Speicherung: Laut [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) liegen die Nutzerdaten in einer unverschlüsselten SQLite3-Datei (.db), die Chat-Metadaten, Nachrichten, Anhänge, API-Schlüssel, Bearer-Tokens, Modell-Metadaten und Einstellungen enthält
+- Telemetrie: SECURITY.md gibt an, dass Alpaca keine Nutzer- oder Nutzungsdaten ins Internet hochlädt
+- Netzwerkverkehr: Ein Cloud-Anbieter oder die Ollama-Cloud erhält die Nachrichten, die Sie dorthin senden, und die Websuche, der eingebaute Browser sowie Webseiten- oder YouTube-Anhänge rufen Seiten aus dem Internet ab; die Suchmaschine des Browsers lässt sich auf Startpage, DuckDuckGo, Google oder e
+- Betreiber: PromptQuorum fand auf jeffser.com, im GitHub-Repository und auf Flathub weder Firmennamen noch Impressum noch Datenschutzerklärung; die README erklärt, das Projekt sei „not affiliated at all with Ollama“ und der Entwickler hafte nicht für Schäden durch Code, den ein Modell erzeugt
+- Hängt eine rechtliche, Compliance- oder Datenresidenz-Entscheidung davon ab, wer für Alpaca verantwortlich ist, konnte PromptQuorum am 23. Dezember 2026 keine Firma und keine Rechtsordnung verifizieren. Klären Sie das direkt über die [GitHub-Issues](https://github.com/Jeffser/Alpaca/issues) des Proj
+- Ob Alpaca passt, hängt davon ab, ob Sie Linux nutzen, Ollama- oder Cloud-Modelle hinter einer nativen App wollen und mit einem Ein-Entwickler-Projekt ohne genannte Firma und ohne Datenschutzerklärung leben können.
+- Sie Linux nutzen und für Ollama eine native GNOME-Chat-App statt eines Browser-Tabs oder Terminals wollen
+- Sie Modell-Downloads, Dokument-, Bild- und Audio-Anhänge sowie Chat-Export in einer App wollen
+- Sie kostenlose GPL-3.0-Software wollen, die sich über Flathub installieren lässt
+- Sie mit unverschlüsselter lokaler Chat-Speicherung leben können oder die Festplatte Ihres Geräts selbst verschlüsseln
+- Sie Windows oder macOS nutzen; PromptQuorum fand am 23. Dezember 2026 für keines einen Download
+- Sie eine formale Datenschutzerklärung oder eine benannte Firma hinter dem Tool brauchen
+- Sie für ein Team eine Mehrbenutzer-Weboberfläche statt einer Einzelnutzer-Desktop-App wollen
+- Sie eine Mobil-App brauchen; Alpaca ist eine Desktop-App
+- Alpaca ist einer von mehreren quelloffenen Chat-Clients für Ollama. Eine breitere Auswahl an Frontends, auch Weboberflächen, finden Sie unter [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama), den vollständigen Katalog im [Local-AI-Verzeichnis](/de/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — eine kostenlose, quelloffene Chat-App unter Apache-2.0 für macOS, iOS und visionOS, die sich nur mit einem selbst gehosteten Ollama-Server verbindet; die engste Entsprechung zu Alpaca, aber für Apple-Plattformen. Siehe die [Enchanted-Review]
+- **[Jan](https://jan.ai)** — eine kostenlose, quelloffene Desktop-Chat-App für Windows, macOS und Linux mit eigener eingebauter Modell-Engine sowie Unterstützung für Ollama und Cloud-APIs. Siehe die [Jan-Review](/de/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — eine kostenlose, quelloffene Desktop-Chat-App für Windows, macOS und Linux, die eine eigene lokale Inferenz-Engine mitbringt. Die [Review](/de/power-local-llm/gpt4all-review) nennt als letztes Upstream-Update den 27. Mai 2025.
+- **[Msty](https://msty.app)** — eine Desktop-Chat-App für Windows, macOS und Linux mit kostenloser Stufe, die sich mit Ollama und mehreren Cloud-Anbietern verbindet; sie ist nicht quelloffen. Siehe die [Msty-Review](/de/power-local-llm/msty-review).
+- Dies ist keine vollständige Liste; das [Local-AI-Verzeichnis](/de/directory) enthält den vollständigen, regelmäßig aktualisierten Katalog, einschließlich des Eintrags zu Alpaca.
+- Ist Alpaca eine grafische Oberfläche für Ollama, und wie unterscheidet es sich von Ollama?
+- Ollama führt die Modelle aus; Alpaca ist ein grafischer Chat-Client darüber. Laut Dokumentation des Projekts kann Alpaca einen erkannten Ollama starten, sich mit einem anderswo laufenden verbinden oder Cloud-Anbieter nutzen, und es ergänzt in einem nativen GNOME-Fenster Modell-Downloads, mehrere Cha
+- Ja. PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Ein angebundener Cloud-API-Schlüssel wird vom jeweiligen Anbieter abgerechnet.
+- PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, in der GitHub-README und auf Flathub keinen Windows- oder macOS-Download. Alpaca wird als Flatpak für aarch64 und x86_64 verteilt, und laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt.
+- Läuft Alpaca unter Ubuntu, Fedora und anderen Linux-Distributionen?
+- Laut Installationsanleitung wird Alpaca über Flatpak und Flathub verteilt; eine Distribution mit aktiviertem Flatpak und Flathub-Repository kann es also installieren. Unter Ubuntu nennt die Flathub-Einrichtung `sudo apt install flatpak`, das Hinzufügen des Flathub-Repositorys und einen Neustart; dan
+- Muss ich Ollama separat installieren?
+- Nicht unbedingt. Laut Dokumentation startet die Instanz Ollama (Managed) Ollama selbst, wenn Alpaca eine Ollama-Installation erkennt oder die Flatpak-Erweiterung installiert ist, und gilt als empfohlene Instanz. Alternativ verbinden Sie sich mit einem selbst betriebenen Ollama-Server oder mit der Ol
+- Ollama (verwaltet, extern oder Cloud) ist das wichtigste. Andere Anbieter laufen als OpenAI-kompatible Instanzen; die Dokumentation markiert ChatGPT, Gemini, DeepSeek, Groq Cloud und Qwen als getestet und funktionsfähig, mehrere andere als ungetestet oder inkonsistent.
+- Sind meine Chats in Alpaca privat und verschlüsselt?
+- Laut SECURITY.md werden Chats, Anhänge, API-Schlüssel und Bearer-Tokens lokal in einer unverschlüsselten SQLite3-Datei gespeichert, und Alpaca lädt keine Nutzer- oder Nutzungsdaten hoch. Nachrichten an einen Cloud-Anbieter gehen an diesen Anbieter.
+- Welche Lizenz hat Alpaca?
+- GPL-3.0. Die Datei COPYING im Repository enthält die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later, beides gelesen am 23. Dezember 2026. Einige Drittartikel nennen Alpaca MIT-lizenziert; PromptQuorum fand in keiner der beiden Quellen eine MIT-Lizenz.
+- Wird Alpaca noch aktualisiert?
+- Die neueste GitHub-Version ist 9.2.5 vom 3. August 2026, der letzte Push ins Repository erfolgte am 2. Oktober 2026, beides gelesen am 23. Dezember 2026. Zwischen dem 19. Februar und dem 3. August 2026 erschienen sechs Versionen.
+- Offizielle Projektseite, die Alpaca als privaten KI-Client beschreibt, mit Funktionen, Lizenz und Datenschutzhinweisen (englisch).
+- https://jeffser.com/alpaca/alpaca.html
+- Dokumentationsindex: Installationsanleitung, Schnellstart, Paketierung und Integrationen (englisch).
+- https://jeffser.com/alpaca/sections/instances.html
+- Alpaca-Dokumentation: Instanzen
+- Ollama (Managed, External, Cloud), OpenAI-kompatible Anbieter sowie lokale Instanzen für Sprache und Hintergrundentfernung (englisch).
+- https://jeffser.com/alpaca/installation-guide.html
+- Alpaca-Installationsanleitung
+- Installation über Flatpak und Flathub sowie die inoffiziellen AUR-, Nix- und Snap-Pakete (englisch).
+- Quellcode-Repository, README, Lizenz, Sternezahl und Versionsverlauf (englisch).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Unterstützte Paketierung, offizielle Vertriebskanäle und Hinweise zur Datenverarbeitung (englisch).
+- Haupt-Vertriebseintrag mit Version, Versionshinweisen, Größe und Haftungsausschluss (englisch).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance auf Flathub
+- Flatpak-Erweiterung, die eine verwaltete Ollama-Instanz hinzufügt (englisch).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support auf Flathub
+- Flatpak-Erweiterung für GPU-Beschleunigung mit AMD-GPUs (englisch).
+- https://flathub.org/setup
+- So aktivieren Sie Flatpak und Flathub unter Ubuntu und anderen Distributionen (englisch).
+- [Local-AI-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich des Alpaca-Eintrags.
+- [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama) — ein breiterer Vergleich von Ollama-Frontends, Web und Desktop.
+- [Enchanted-Review](/de/power-local-llm/enchanted-review) — eine kostenlose, quelloffene Ollama-Chat-App unter Apache-2.0 für macOS, iOS und visionOS.
+- [Jan-Review](/de/power-local-llm/jan-review) — eine kostenlose, quelloffene Desktop-Chat-App mit eigener eingebauter Modell-Engine.
+- [GPT4All-Review](/de/power-local-llm/gpt4all-review) — eine kostenlose, quelloffene Desktop-Chat-App, die eine eigene lokale Inferenz-Engine mitbringt.
+- Utilisateurs Linux qui font tourner Ollama ou des modèles d\'IA dans le cloud et veulent une interface de chat GNOME native plutôt qu\'un onglet de navigateur ou un terminal, et toute personne qui compare des clients de chat Ollama open source
+- Avis sur Alpaca : client de chat GNOME pour Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), code source sur [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) est un client de chat GTK4/Libadwaita gratuit et open source pour le bureau GNOME, distribué sous forme de Flatpak. La description du dépôt GitHub est « Local and
+- Alpaca est un client de chat GTK4 gratuit et open source (GPL-3.0) pour Ollama et les API cloud, en Flatpak. Fonctions, confidentialité, alternatives.
+- application de chat Alpaca GNOME
+- **Alpaca est un client de chat GTK4 gratuit et open source (GPL-3.0), distribué en Flatpak sur Flathub pour Linux : il lance Ollama ou s\'y connecte, ou utilise des API cloud compatibles OpenAI ; PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS le 23 décembre 2026.**
+- Qu\'est-ce qu\'Alpaca et combien coûte-t-il ?
+- Alpaca est une application de chat gratuite et open source pour le bureau GNOME, qui fonctionne avec l\'IA locale via Ollama et avec des API cloud compatibles OpenAI. PromptQuorum n\'a trouvé ni abonnement, ni offre payante, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026.
+- Licence : GPL-3.0, code source public sur GitHub
+- Moteurs : Ollama (géré, externe ou cloud) et fournisseurs compatibles OpenAI avec votre propre clé d\'API
+- Installation : depuis Flathub ; le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge
+- Confidentialité : discussions, clés d\'API et jetons sont stockés sans chiffrement dans un fichier SQLite3 local, selon SECURITY.md
+- Qui devrait utiliser Alpaca ?
+- Alpaca est un client de chat GTK4/Libadwaita gratuit et open source (GPL-3.0), empaqueté en Flatpak sur Flathub, qui gère Ollama ou s\'y connecte et peut aussi utiliser des API cloud compatibles OpenAI.
+- Au lieu de discuter avec Ollama dans un onglet de navigateur ou un terminal, vous obtenez une application GNOME native avec plusieurs conversations, des pièces jointes (documents, images, audio) et le téléchargement de modèles intégré. Alpaca peut lancer un Ollama trouvé sur votre ordinateur, se con
+- Flathub propose des versions pour aarch64 et x86_64 ; PromptQuorum n\'a trouvé aucun téléchargement Windows, macOS ou mobile sur jeffser.com, GitHub ou Flathub le 23 décembre 2026
+- Le Flatpak pèse environ 714 Mio à télécharger et 2,1 Gio une fois installé, d\'après les données de synthèse de Flathub
+- Le dépôt compte plus de ${ST.fr('alpaca', 'bare')} étoiles GitHub, et l'API de statistiques de Flathub indiquait 393 298 installations au total le 23 décembre 2026
+- Au-delà du chat, la documentation mentionne la reconnaissance vocale locale (OpenAI Whisper), la synthèse vocale (Kokoro), un outil de suppression d\'arrière-plan et un navigateur web intégré
+- PromptQuorum n\'a pas testé Alpaca en pratique ; les affirmations ci-dessous viennent de la documentation, du README, du SECURITY.md et de la fiche Flathub du projet
+- La [page du projet](https://jeffser.com/alpaca) présente Alpaca comme « a private AI client ». Son [README](https://github.com/Jeffser/Alpaca) parle d\'« an Ollama client where you can manage and chat with multiple models » et d\'« an easy and beginner friendly way of interacting with local AI », et
+- Fonction principale : une interface de chat GTK4/Libadwaita native qui envoie les requêtes à un moteur de modèles et affiche la réponse
+- Instances : d\'après la [documentation](https://jeffser.com/alpaca/sections/instances.html), une seule instance est active à la fois ; Ollama (Managed) lance un Ollama détecté par Alpaca ou celui de l\'extension Flatpak, et la documentation la recommande
+- Autres instances Ollama : Ollama (External) se connecte à un serveur Ollama que vous gérez vous-même, Docker étant suggéré dans la documentation, et Ollama (Cloud) exige une clé d\'API d\'un compte Ollama
+- Fournisseurs cloud : instances compatibles OpenAI ; la documentation indique OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud et Qwen (DashScope) comme testés et fonctionnels, Anthropic, OpenRouter, Fireworks AI, Mistral AI et Llama API comme « inconsistent functionality », et les autres comme no
+- Développeur : un seul mainteneur qui publie sous le nom Jeffser sur [GitHub](https://github.com/Jeffser) ; Flathub indique Jeffry Samuel Eduarte Rojas comme développeur
+- Indépendance : le README et la fiche Flathub précisent tous deux que le projet n\'est pas affilié à Ollama
+- Les fonctions ci-dessous proviennent du [README](https://github.com/Jeffser/Alpaca) et de la [documentation](https://jeffser.com/alpaca/alpaca.html), lus le 23 décembre 2026. PromptQuorum ne les a pas testées.
+- **Gestion des modèles** — télécharger et supprimer des modèles Ollama dans l\'application, définir des images de profil et créer des modèles personnalisés à partir d\'un modèle existant ou d\'un fichier GGUF sur les instances Ollama
+- **Discussions** — plusieurs modèles dans une même conversation, dossiers, modèles de discussion, discussions dupliquées, et modification, suppression, copie ou (pour les réponses du modèle) régénération des messages
+- **Pièces jointes** — documents texte, Markdown, PDF, ODT, DOCX et PPTX, fichiers de code, sous-titres YouTube, texte de sites web, transcriptions audio et vidéo, et images (les images exigent un modèle capable de vision)
+- **Outils et activités** — pour les modèles compatibles, recherche web, terminal et suppression d\'arrière-plan ; les mini-applications intégrées comprennent un navigateur web, une caméra, un éditeur LaTeX, un éditeur et exécuteur de code, un transcripteur et Live Chat
+- **Voix** — reconnaissance vocale avec OpenAI Whisper et synthèse vocale avec Kokoro, tous deux inclus dans le Flatpak officiel d\'après la documentation ; une discussion peut être exportée en podcast au format .wav
+- **Réponses** — blocs de code avec coloration syntaxique, plus copie, téléchargement, modification et exécution, tableaux exportables en xlsx et équations LaTeX rendues
+- **Import et export** — les discussions s\'exportent en fichier .db réimportable, en Markdown (aussi style Obsidian) ou en JSON
+- **Quick Ask** — une fenêtre de discussion éphémère ouverte par un raccourci clavier ou, une fois activée dans les paramètres GNOME, depuis la recherche GNOME
+- **Langues** — le tableau des traducteurs du README liste 24 langues, dont le japonais, l\'allemand, le français, l\'espagnol, le portugais brésilien, le chinois simplifié et l\'arabe, mais pas le coréen ; la documentation indique que les voix Kokoro du Flatpak officiel n\'incluent actuellement ni le
+- La vision, les outils et les blocs de réflexion dépendent du modèle choisi, pas d\'Alpaca. La documentation avertit que les pièces jointes YouTube et site web peuvent cesser de fonctionner quand ces sites changent, et demande de vérifier le résultat avant l\'envoi.
+- **Alpaca s\'installe en Flatpak depuis Flathub, via une boutique d\'applications graphique ou avec une commande dans le terminal.** Le [guide d\'installation](https://jeffser.com/alpaca/installation-guide.html) d\'Alpaca indique une distribution officielle via Flatpak et Flathub ; une distribution s
+- Linux, boutique d\'applis
+- Bouton d\'installation sur [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Extension [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extension [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Des paquets pour Arch Linux (AUR), Nix et Snap existent, mais le guide d\'installation précise qu\'ils ne sont pas maintenus officiellement et que leur intégrité n\'est pas garantie, et [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) désigne GitHub Releases et Flathub comme se
+- 9.2.5, publiée le 3 août 2026
+- Dernière mise à jour amont
+- 2 octobre 2026 (dernier push du dépôt)
+- Client de chat de bureau (GTK4/Libadwaita)
+- Hybride : Ollama local ou API cloud
+- Linux (Flatpak : aarch64, x86_64)
+- 714 Mio à télécharger, 2,1 Gio installé
+- Lu le 23 décembre 2026 sur les [versions GitHub](https://github.com/Jeffser/Alpaca/releases), le [dépôt](https://github.com/Jeffser/Alpaca), la [fiche Flathub](https://flathub.org/apps/com.jeffser.Alpaca) et les [statistiques](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) de Flathub. Six vers
+- Alpaca est gratuit : PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. La page du projet indique que les modèles n\'ont pas d\'accès direct à Internet et que l\'application fonctionne hors ligne une fois un modèl
+- Licence : GPL-3.0. Le fichier COPYING du dépôt est la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later ; certains articles tiers décrivent Alpaca comme sous licence MIT, et PromptQuorum n\'a trouvé MIT dans aucune des deux sources
+- Stockage : d\'après [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), les données utilisateur sont conservées dans un fichier SQLite3 (.db) non chiffré qui contient les métadonnées des discussions, les messages, les pièces jointes, les clés d\'API, les jetons d\'accès, les méta
+- Télémétrie : SECURITY.md indique qu\'Alpaca ne téléverse sur Internet ni données utilisateur ni données d\'usage
+- Trafic réseau : un fournisseur cloud ou le cloud d\'Ollama reçoit les messages que vous lui envoyez, et l\'outil de recherche web, le navigateur intégré et les pièces jointes de sites web ou YouTube récupèrent des pages sur Internet ; le moteur de recherche du navigateur peut être réglé sur Startpag
+- Éditeur : PromptQuorum n\'a trouvé ni nom de société, ni mentions légales, ni politique de confidentialité sur jeffser.com, le dépôt GitHub ou Flathub ; le README indique que le projet est « not affiliated at all with Ollama » et que le développeur n\'est pas responsable des dommages causés par du c
+- Si une décision juridique, de conformité ou de résidence des données dépend de la personne responsable d\'Alpaca, PromptQuorum n\'a pu vérifier ni société ni juridiction le 23 décembre 2026. Confirmez-le directement via les [tickets GitHub](https://github.com/Jeffser/Alpaca/issues) du projet avant d
+- Qui devrait utiliser Alpaca ?
+- Alpaca convient ou non selon que vous utilisez Linux, que vous voulez des modèles Ollama ou cloud derrière une application native et que vous acceptez un projet porté par un seul développeur, sans société ni politique de confidentialité indiquées.
+- Vous utilisez Linux et voulez une application de chat GNOME native pour Ollama plutôt qu\'un onglet de navigateur ou un terminal
+- Vous voulez téléchargement de modèles, pièces jointes (documents, images, audio) et export des discussions dans une seule application
+- Vous voulez un logiciel gratuit sous GPL-3.0 installable depuis Flathub
+- Le stockage local non chiffré des discussions ne vous gêne pas, ou vous chiffrez vous-même le disque de votre appareil
+- Vous utilisez Windows ou macOS ; PromptQuorum n\'a trouvé de téléchargement pour aucun des deux le 23 décembre 2026
+- Vous avez besoin d\'une politique de confidentialité formelle ou d\'une société identifiée derrière l\'outil
+- Vous voulez une interface web multi-utilisateurs pour une équipe plutôt qu\'une application de bureau mono-utilisateur
+- Vous avez besoin d\'une application mobile ; Alpaca est une application de bureau
+- Alpaca est l\'un des nombreux clients de chat open source pour Ollama. Pour une sélection plus large d\'interfaces, y compris web, voir [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama), et pour le catalogue complet l\'[annuaire de l\'IA locale](/fr/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — une application de chat gratuite, open source sous Apache-2.0, pour macOS, iOS et visionOS, qui se connecte uniquement à un serveur Ollama auto-hébergé ; la plus proche d\'Alpaca, mais pour les plateformes Apple. Voir l\'[avis sur Enchanted]
+- **[Jan](https://jan.ai)** — une application de chat de bureau gratuite et open source pour Windows, macOS et Linux, avec son propre moteur de modèles intégré ainsi que la prise en charge d\'Ollama et des API cloud. Voir l\'[avis sur Jan](/fr/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — une application de chat de bureau gratuite et open source pour Windows, macOS et Linux, qui embarque son propre moteur d\'inférence local. Son [avis](/fr/power-local-llm/gpt4all-review) indique la dernière mise à jour amont au 27 mai 2025.
+- **[Msty](https://msty.app)** — une application de chat de bureau pour Windows, macOS et Linux, avec une offre gratuite, qui se connecte à Ollama et à plusieurs fournisseurs cloud ; elle n\'est pas open source. Voir l\'[avis sur Msty](/fr/power-local-llm/msty-review).
+- Cette liste n\'est pas exhaustive ; l\'[annuaire de l\'IA locale](/fr/directory) contient le catalogue complet et régulièrement mis à jour, y compris la fiche d\'Alpaca.
+- Alpaca est-il une interface graphique pour Ollama, et en quoi diffère-t-il d\'Ollama ?
+- Ollama exécute les modèles ; Alpaca est un client de chat graphique par-dessus. D\'après la documentation du projet, Alpaca peut lancer un Ollama détecté, se connecter à un Ollama qui tourne ailleurs ou utiliser des fournisseurs cloud, et il ajoute dans une fenêtre GNOME native le téléchargement de 
+- Oui. PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. Une clé d\'API cloud que vous connectez est facturée par ce fournisseur.
+- PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS sur jeffser.com, dans le README GitHub ou sur Flathub le 23 décembre 2026. Alpaca est distribué en Flatpak pour aarch64 et x86_64, et le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge.
+- Alpaca fonctionne-t-il sous Ubuntu, Fedora et d\'autres distributions Linux ?
+- Le guide d\'installation d\'Alpaca indique une distribution via Flatpak et Flathub ; une distribution où Flatpak et le dépôt Flathub sont activés peut donc l\'installer. Sous Ubuntu, le guide de Flathub indique `sudo apt install flatpak`, l\'ajout du dépôt Flathub et un redémarrage ; exécutez ensuit
+- Dois-je installer Ollama séparément ?
+- Pas forcément. D\'après la documentation, l\'instance Ollama (Managed) lance Ollama elle-même quand Alpaca détecte une installation d\'Ollama ou que l\'extension Flatpak est installée, et elle est présentée comme l\'instance recommandée. Vous pouvez aussi vous connecter à un serveur Ollama que vous 
+- Quels moteurs d\'IA fonctionnent avec Alpaca ?
+- Ollama (géré, externe ou cloud) est le principal. Les autres fournisseurs sont gérés comme des instances compatibles OpenAI ; la documentation indique ChatGPT, Gemini, DeepSeek, Groq Cloud et Qwen comme testés et fonctionnels, et plusieurs autres comme non testés ou incohérents.
+- Mes discussions dans Alpaca sont-elles privées et chiffrées ?
+- D\'après SECURITY.md, les discussions, pièces jointes, clés d\'API et jetons d\'accès sont stockés localement dans un fichier SQLite3 non chiffré, et Alpaca ne téléverse ni données utilisateur ni données d\'usage. Les messages envoyés à un fournisseur cloud vont à ce fournisseur.
+- Quelle licence utilise Alpaca ?
+- GPL-3.0. Le fichier COPYING du dépôt contient la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later, tous deux lus le 23 décembre 2026. Certains articles tiers parlent d\'une licence MIT ; PromptQuorum n\'a trouvé de licence MIT dans aucune des deux sources.
+- Alpaca est-il toujours mis à jour ?
+- La dernière version GitHub est la 9.2.5 du 3 août 2026, et le dernier push dans le dépôt date du 2 octobre 2026, tous deux lus le 23 décembre 2026. Six versions sont sorties entre le 19 février et le 3 août 2026.
+- Page officielle du projet, qui décrit Alpaca comme un client d\'IA privé, avec fonctions, licence et notes de confidentialité (en anglais).
+- https://jeffser.com/alpaca/alpaca.html
+- Index de la documentation : guide d\'installation, démarrage rapide, paquets et intégrations (en anglais).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentation d\'Alpaca : instances
+- Ollama (Managed, External, Cloud), fournisseurs compatibles OpenAI et instances locales de voix et de suppression d\'arrière-plan (en anglais).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guide d\'installation d\'Alpaca
+- Installation via Flatpak et Flathub, et paquets non officiels AUR, Nix et Snap (en anglais).
+- Dépôt du code source, README, licence, nombre d\'étoiles et historique des versions (en anglais).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Paquets pris en charge, canaux de distribution officiels et notes sur le traitement des données (en anglais).
+- Fiche de distribution principale avec version, notes de version, taille et avertissement (en anglais).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance sur Flathub
+- Extension Flatpak qui ajoute une instance Ollama gérée (en anglais).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support sur Flathub
+- Extension Flatpak pour l\'accélération GPU avec les GPU AMD (en anglais).
+- https://flathub.org/setup
+- Guide de configuration de Flathub
+- Comment activer Flatpak et Flathub sous Ubuntu et d\'autres distributions (en anglais).
+- [Annuaire de l\'IA locale](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, y compris la fiche d\'Alpaca.
+- [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama) — une comparaison plus large des interfaces Ollama, web et bureau.
+- [Avis sur Enchanted](/fr/power-local-llm/enchanted-review) — une application de chat Ollama gratuite, open source sous Apache-2.0, pour macOS, iOS et visionOS.
+- [Avis sur Jan](/fr/power-local-llm/jan-review) — une application de chat de bureau gratuite et open source, avec son propre moteur de modèles intégré.
+- [Avis sur GPT4All](/fr/power-local-llm/gpt4all-review) — une application de chat de bureau gratuite et open source qui embarque son propre moteur d\'inférence local.
+- Usuarios de Linux que ejecutan Ollama o modelos de IA en la nube y quieren una interfaz de chat nativa de GNOME en lugar de una pestaña del navegador o una terminal, y cualquiera que compare clientes de chat de código abierto para Ollama
+- Reseña de Alpaca: cliente de chat GNOME para Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), código fuente en [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) es un cliente de chat GTK4/Libadwaita gratuito y de código abierto para el escritorio GNOME, distribuido como Flatpak. La descripción del repositorio de GitHub e
+- Alpaca es un cliente de chat GTK4 gratuito y de código abierto (GPL-3.0) para Ollama y APIs en la nube, instalado como Flatpak. Funciones y privacidad.
+- **Alpaca es un cliente de chat GTK4 gratuito y de código abierto (GPL-3.0), distribuido como Flatpak en Flathub: inicia Ollama, se conecta a él o usa APIs en la nube compatibles con OpenAI; PromptQuorum no encontró descarga para Windows ni macOS el 23 de diciembre de 2026.**
+- Alpaca es una app de chat gratuita y de código abierto para el escritorio GNOME que funciona con IA local mediante Ollama y con APIs en la nube compatibles con OpenAI. PromptQuorum no encontró suscripción, nivel de pago ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre 
+- Licencia: GPL-3.0, con el código fuente público en GitHub
+- Motores: Ollama (gestionado, externo o en la nube) y proveedores compatibles con OpenAI con tu propia clave de API
+- Instalación: desde Flathub; el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak
+- Privacidad: los chats, las claves de API y los tokens se guardan sin cifrar en un archivo SQLite3 local, según SECURITY.md
+- Alpaca es un cliente de chat GTK4/Libadwaita gratuito y de código abierto (GPL-3.0), empaquetado como Flatpak en Flathub, que gestiona Ollama o se conecta a él y que también puede usar APIs en la nube compatibles con OpenAI.
+- En lugar de chatear con Ollama en una pestaña del navegador o en una terminal, obtienes una app nativa de GNOME con varias conversaciones, adjuntos de documentos, imágenes y audio, y descargas de modelos integradas. Alpaca puede iniciar un Ollama que encuentre en tu equipo, conectarse a otro en otro
+- Flathub ofrece compilaciones para aarch64 y x86_64; PromptQuorum no encontró descarga para Windows, macOS ni móvil en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026
+- El Flatpak ocupa unos 714 MiB de descarga y 2,1 GiB instalado, según los datos de resumen de Flathub
+- El repositorio tiene más de ${ST.es('alpaca', 'bare')} estrellas en GitHub, y la API de estadísticas de Flathub indicaba 393.298 instalaciones en total el 23 de diciembre de 2026
+- Además del chat, la documentación menciona reconocimiento de voz local (OpenAI Whisper), síntesis de voz (Kokoro), un eliminador de fondos y un navegador web integrado
+- PromptQuorum no probó Alpaca en la práctica; las afirmaciones siguientes proceden de la documentación, el README, el SECURITY.md y la ficha de Flathub del proyecto
+- La [página del proyecto](https://jeffser.com/alpaca) llama a Alpaca «a private AI client». Su [README](https://github.com/Jeffser/Alpaca) habla de «an Ollama client where you can manage and chat with multiple models» y de «an easy and beginner friendly way of interacting with local AI», y la descrip
+- Función principal: una interfaz de chat nativa GTK4/Libadwaita que envía solicitudes a un motor de modelos y muestra la respuesta
+- Instancias: según la [documentación](https://jeffser.com/alpaca/sections/instances.html), solo hay una instancia activa a la vez; Ollama (Managed) ejecuta un Ollama que Alpaca detecta o el de la extensión de Flatpak, y la documentación la recomienda
+- Otras instancias de Ollama: Ollama (External) se conecta a un servidor Ollama que ejecutas tú, con Docker como sugerencia de la documentación, y Ollama (Cloud) requiere una clave de API de una cuenta de Ollama
+- Proveedores en la nube: instancias compatibles con OpenAI; la documentación marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud y Qwen (DashScope) como probados y funcionales, Anthropic, OpenRouter, Fireworks AI, Mistral AI y Llama API como «inconsistent functionality», y el resto como sin pro
+- Desarrollador: un único mantenedor que publica con el nombre Jeffser en [GitHub](https://github.com/Jeffser); Flathub indica como desarrollador a Jeffry Samuel Eduarte Rojas
+- Independencia: el README y la ficha de Flathub aclaran que el proyecto no está afiliado a Ollama
+- Las funciones siguientes proceden del [README](https://github.com/Jeffser/Alpaca) y de la [documentación](https://jeffser.com/alpaca/alpaca.html), leídos el 23 de diciembre de 2026. PromptQuorum no las ha probado.
+- **Gestor de modelos** — descargar y eliminar modelos de Ollama dentro de la app, definir imágenes de perfil y crear modelos personalizados a partir de un modelo existente o de un archivo GGUF en instancias de Ollama
+- **Chats** — varios modelos en una misma conversación, carpetas, plantillas, chats duplicados, y editar, borrar, copiar o (en respuestas del modelo) regenerar mensajes
+- **Adjuntos** — documentos de texto, Markdown, PDF, ODT, DOCX y PPTX, archivos de código, subtítulos de YouTube, texto de sitios web, transcripciones de audio y vídeo e imágenes (las imágenes requieren un modelo con visión)
+- **Herramientas y actividades** — para modelos compatibles, búsqueda web, terminal y eliminador de fondos; las miniapps integradas incluyen navegador web, cámara, editor LaTeX, editor y ejecutor de código, transcriptor y Live Chat
+- **Voz** — reconocimiento de voz con OpenAI Whisper y síntesis de voz con Kokoro, ambos incluidos en el Flatpak oficial según la documentación; un chat se puede exportar como podcast en formato .wav
+- **Respuestas** — bloques de código con resaltado de sintaxis y copiar, descargar, editar y ejecutar, tablas exportables a xlsx y ecuaciones LaTeX renderizadas
+- **Importar y exportar** — los chats se exportan como archivo .db importable, Markdown (también estilo Obsidian) o JSON
+- **Quick Ask** — una ventana de chat efímera que se abre con un atajo de teclado o, una vez activada en los ajustes de GNOME, desde la búsqueda de GNOME
+- **Idiomas** — la tabla de traductores del README enumera 24 idiomas, entre ellos japonés, alemán, francés, español, portugués de Brasil, chino simplificado y árabe, pero no coreano; la documentación indica que las voces Kokoro del Flatpak oficial carecen por ahora de japonés y de chino mandarín
+- La visión, las herramientas y los bloques de razonamiento dependen del modelo que elijas, no de Alpaca. La documentación advierte de que los adjuntos de YouTube y de sitios web pueden fallar cuando esos sitios cambian, y pide revisar el resultado antes de enviarlo.
+- **Alpaca se instala como Flatpak desde Flathub, mediante una tienda de aplicaciones gráfica o con un comando en la terminal.** La [guía de instalación](https://jeffser.com/alpaca/installation-guide.html) de Alpaca dice que se distribuye oficialmente mediante Flatpak y Flathub; una distribución sin F
+- Botón de instalar en [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Opcional: Ollama gestionado
+- Extensión [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extensión [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Existen paquetes para Arch Linux (AUR), Nix y Snap, pero la guía de instalación dice que no se mantienen oficialmente y que no se garantiza su integridad, y [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) nombra GitHub Releases y Flathub como únicos canales oficiales. En Ubunt
+- 9.2.5, publicada el 3 de agosto de 2026
+- Última actualización upstream
+- 2 de octubre de 2026 (último push al repositorio)
+- Cliente de chat de escritorio (GTK4/Libadwaita)
+- Híbrido: Ollama local o APIs en la nube
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB de descarga, 2,1 GiB instalado
+- Leído el 23 de diciembre de 2026 en las [versiones de GitHub](https://github.com/Jeffser/Alpaca/releases), el [repositorio](https://github.com/Jeffser/Alpaca), la [ficha de Flathub](https://flathub.org/apps/com.jeffser.Alpaca) y las [estadísticas](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)
+- Alpaca es gratis: PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. La página del proyecto afirma que los modelos no tienen acceso directo a internet y que la app funciona sin conexión una vez descargad
+- Licencia: GPL-3.0. El archivo COPYING del repositorio es la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later; algunos artículos de terceros describen Alpaca como de licencia MIT, y PromptQuorum no encontró MIT en ninguna de las dos fuentes
+- Almacenamiento: según [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), los datos de usuario se guardan en un archivo SQLite3 (.db) sin cifrar que contiene metadatos de chats, mensajes, adjuntos, claves de API, tokens de acceso, metadatos de modelos y preferencias
+- Telemetría: SECURITY.md afirma que Alpaca no sube datos de usuario ni de uso a internet
+- Tráfico de red: un proveedor en la nube o la nube de Ollama recibe los mensajes que le envías, y la herramienta de búsqueda web, el navegador integrado y los adjuntos de sitios web o de YouTube descargan páginas de internet; el buscador del navegador se puede fijar en Startpage, DuckDuckGo, Google o
+- Responsable: PromptQuorum no encontró nombre de empresa, aviso legal ni política de privacidad en jeffser.com, el repositorio de GitHub o Flathub; el README indica que el proyecto no está afiliado a Ollama en absoluto («not affiliated at all with Ollama») y que el desarrollador no se hace responsabl
+- Si una decisión legal, de cumplimiento o de residencia de datos depende de quién es el responsable de Alpaca, PromptQuorum no pudo verificar ninguna empresa ni jurisdicción el 23 de diciembre de 2026. Confírmalo directamente en las [incidencias de GitHub](https://github.com/Jeffser/Alpaca/issues) de
+- Que Alpaca encaje depende de si usas Linux, quieres modelos de Ollama o de la nube detrás de una app nativa y te sientes cómodo con un proyecto de un solo desarrollador, sin empresa ni política de privacidad indicadas.
+- Usas Linux y quieres una app de chat nativa de GNOME para Ollama en lugar de una pestaña del navegador o una terminal
+- Quieres descargas de modelos, adjuntos de documentos, imágenes y audio, y exportación de chats en una sola app
+- Quieres software gratuito GPL-3.0 que se instale desde Flathub
+- No te importa el almacenamiento local de chats sin cifrar, o cifras tú mismo el disco de tu dispositivo
+- Espera, o busca en otro sitio, si
+- Usas Windows o macOS; PromptQuorum no encontró descarga para ninguno el 23 de diciembre de 2026
+- Necesitas una política de privacidad formal o una empresa con nombre detrás de la herramienta
+- Quieres una interfaz web multiusuario para un equipo en lugar de una app de escritorio para un solo usuario
+- Necesitas una app móvil; Alpaca es una app de escritorio
+- Alpaca es uno de varios clientes de chat de código abierto para Ollama. Para una selección más amplia de interfaces, incluidas las web, consulta [Mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama), y para el catálogo completo el [directorio de IA local](/es/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — una app de chat gratuita y de código abierto con licencia Apache-2.0 para macOS, iOS y visionOS que solo se conecta a un servidor Ollama autoalojado; la más parecida a Alpaca, pero para plataformas Apple. Consulta la [reseña de Enchanted](/e
+- **[Jan](https://jan.ai)** — una app de chat de escritorio gratuita y de código abierto para Windows, macOS y Linux, con su propio motor de modelos integrado además de compatibilidad con Ollama y APIs en la nube. Consulta la [reseña de Jan](/es/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — una app de chat de escritorio gratuita y de código abierto para Windows, macOS y Linux que incluye su propio motor de inferencia local. Su [reseña](/es/power-local-llm/gpt4all-review) registra la última actualización upstream el 27 de mayo de 2025.
+- **[Msty](https://msty.app)** — una app de chat de escritorio para Windows, macOS y Linux con nivel gratuito que se conecta a Ollama y a varios proveedores en la nube; no es de código abierto. Consulta la [reseña de Msty](/es/power-local-llm/msty-review).
+- Esta no es una lista exhaustiva; el [directorio de IA local](/es/directory) contiene el catálogo completo y actualizado con regularidad, incluida la ficha de Alpaca.
+- ¿Es Alpaca una interfaz gráfica para Ollama y en qué se diferencia de Ollama?
+- Ollama ejecuta los modelos; Alpaca es un cliente de chat gráfico encima. Según la documentación del proyecto, Alpaca puede iniciar un Ollama que detecte, conectarse a uno que se ejecute en otro sitio o usar proveedores en la nube, y añade en una ventana nativa de GNOME descargas de modelos, varios c
+- Sí. PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. Una clave de API en la nube que conectes la factura ese proveedor.
+- ¿Funciona Alpaca en Windows o macOS?
+- PromptQuorum no encontró descarga para Windows ni macOS en jeffser.com, el README de GitHub o Flathub el 23 de diciembre de 2026. Alpaca se distribuye como Flatpak para aarch64 y x86_64, y el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak.
+- ¿Funciona Alpaca en Ubuntu, Fedora y otras distribuciones de Linux?
+- La guía de instalación de Alpaca dice que se distribuye mediante Flatpak y Flathub, así que una distribución con Flatpak y el repositorio de Flathub activados puede instalarlo. En Ubuntu, la guía de Flathub indica `sudo apt install flatpak`, añadir el repositorio de Flathub y reiniciar; después ejec
+- ¿Tengo que instalar Ollama por separado?
+- No necesariamente. Según la documentación, la instancia Ollama (Managed) ejecuta Ollama por sí misma cuando Alpaca detecta una instalación de Ollama o la extensión de Flatpak está instalada, y la presenta como la instancia recomendada. También puedes conectarte a un servidor Ollama que ejecutes tú o
+- ¿Qué motores de IA funcionan con Alpaca?
+- Ollama (gestionado, externo o en la nube) es el principal. Los demás proveedores se tratan como instancias compatibles con OpenAI; la documentación marca ChatGPT, Gemini, DeepSeek, Groq Cloud y Qwen como probados y funcionales, y varios otros como sin probar o inconsistentes.
+- ¿Son privados y cifrados mis chats en Alpaca?
+- Según SECURITY.md, los chats, adjuntos, claves de API y tokens de acceso se guardan localmente en un archivo SQLite3 sin cifrar, y Alpaca no sube datos de usuario ni de uso. Los mensajes enviados a un proveedor en la nube van a ese proveedor.
+- ¿Qué licencia usa Alpaca?
+- GPL-3.0. El archivo COPYING del repositorio contiene la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later, ambos leídos el 23 de diciembre de 2026. Algunos artículos de terceros hablan de licencia MIT; PromptQuorum no encontró licencia MIT en ninguna de las do
+- ¿Se sigue actualizando Alpaca?
+- La última versión en GitHub es la 9.2.5 del 3 de agosto de 2026, y el último push al repositorio fue el 2 de octubre de 2026, ambos leídos el 23 de diciembre de 2026. Entre el 19 de febrero y el 3 de agosto de 2026 aparecieron seis versiones.
+- Página oficial del proyecto, que describe Alpaca como un cliente de IA privado, con funciones, licencia y notas de privacidad (en inglés).
+- https://jeffser.com/alpaca/alpaca.html
+- Índice de la documentación: guía de instalación, inicio rápido, paquetes e integraciones (en inglés).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentación de Alpaca: instancias
+- Ollama (Managed, External, Cloud), proveedores compatibles con OpenAI e instancias locales de voz y de eliminación de fondos (en inglés).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guía de instalación de Alpaca
+- Instalación mediante Flatpak y Flathub, y paquetes no oficiales de AUR, Nix y Snap (en inglés).
+- Repositorio de código fuente, README, licencia, número de estrellas e historial de versiones (en inglés).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Empaquetado admitido, canales de distribución oficiales y notas sobre el tratamiento de datos (en inglés).
+- Ficha principal de distribución con versión, notas de versión, tamaño y descargo de responsabilidad (en inglés).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance en Flathub
+- Extensión de Flatpak que añade una instancia de Ollama gestionada (en inglés).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support en Flathub
+- Extensión de Flatpak para la aceleración por GPU con GPU de AMD (en inglés).
+- https://flathub.org/setup
+- Guía de configuración de Flathub
+- Cómo activar Flatpak y Flathub en Ubuntu y otras distribuciones (en inglés).
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la ficha de Alpaca.
+- [Mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama) — una comparación más amplia de interfaces para Ollama, web y de escritorio.
+- [Reseña de Enchanted](/es/power-local-llm/enchanted-review) — una app de chat para Ollama gratuita y de código abierto con licencia Apache-2.0 para macOS, iOS y visionOS.
+- [Reseña de Jan](/es/power-local-llm/jan-review) — una app de chat de escritorio gratuita y de código abierto con su propio motor de modelos integrado.
+- [Reseña de GPT4All](/es/power-local-llm/gpt4all-review) — una app de chat de escritorio gratuita y de código abierto que incluye su propio motor de inferencia local.
+- Usuários de Linux que executam Ollama ou modelos de IA na nuvem e querem uma interface de chat nativa do GNOME em vez de uma aba do navegador ou de um terminal, e quem compara clientes de chat de código aberto para Ollama
+- Alpaca: o cliente de chat de desktop GNOME para Ollama
+- Análise do Alpaca: cliente de chat GNOME para Ollama
+- O Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), código-fonte em [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) é um cliente de chat GTK4/Libadwaita gratuito e de código aberto para o desktop GNOME, distribuído como Flatpak. A descrição do repositório no GitHub é "Local a
+- O Alpaca é um cliente de chat GTK4 gratuito e de código aberto (GPL-3.0) para Ollama e APIs de nuvem, instalado como Flatpak. Recursos e privacidade.
+- **O Alpaca é um cliente de chat GTK4 gratuito e de código aberto (GPL-3.0), distribuído como Flatpak no Flathub: inicia o Ollama, conecta-se a ele ou usa APIs de nuvem compatíveis com OpenAI; a PromptQuorum não encontrou download para Windows nem macOS em 23 de dezembro de 2026.**
+- O que é o Alpaca e quanto custa?
+- O Alpaca é um app de chat gratuito e de código aberto para o desktop GNOME que funciona com IA local via Ollama e com APIs de nuvem compatíveis com a OpenAI. A PromptQuorum não encontrou assinatura, plano pago nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 202
+- Licença: GPL-3.0, com o código-fonte público no GitHub
+- Motores: Ollama (gerenciado, externo ou na nuvem) e provedores compatíveis com a OpenAI com a sua própria chave de API
+- Instalação: pelo Flathub; o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial
+- Privacidade: conversas, chaves de API e tokens ficam sem criptografia em um arquivo SQLite3 local, segundo o SECURITY.md
+- Alpaca vs. outros clientes de chat para Ollama
+- O Alpaca é um cliente de chat GTK4/Libadwaita gratuito e de código aberto (GPL-3.0), empacotado como Flatpak no Flathub, que gerencia o Ollama ou se conecta a ele e também pode usar APIs de nuvem compatíveis com a OpenAI.
+- Em vez de conversar com o Ollama em uma aba do navegador ou em um terminal, você usa um app nativo do GNOME com várias conversas, anexos de documentos, imagens e áudio, e download de modelos integrado. O Alpaca pode iniciar um Ollama encontrado no seu computador, conectar-se a outro em outro lugar o
+- O Flathub lista builds para aarch64 e x86_64; a PromptQuorum não encontrou download para Windows, macOS ou celular em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026
+- O Flatpak tem cerca de 714 MiB para baixar e 2,1 GiB instalado, segundo os dados de resumo do Flathub
+- O repositório tem mais de ${ST.pt('alpaca', 'bare')} estrelas no GitHub, e a API de estatísticas do Flathub indicava 393.298 instalações no total em 23 de dezembro de 2026
+- Além do chat, a documentação cita reconhecimento de fala local (OpenAI Whisper), síntese de voz (Kokoro), removedor de fundo e navegador web integrado
+- A PromptQuorum não testou o Alpaca na prática; as afirmações abaixo vêm da documentação, do README, do SECURITY.md e da página do Flathub do projeto
+- A [página do projeto](https://jeffser.com/alpaca) chama o Alpaca de "a private AI client". O [README](https://github.com/Jeffser/Alpaca) o descreve como "an Ollama client where you can manage and chat with multiple models" e "an easy and beginner friendly way of interacting with local AI", e a descr
+- Função principal: uma interface de chat nativa GTK4/Libadwaita que envia solicitações a um motor de modelos e exibe a resposta
+- Instâncias: segundo a [documentação](https://jeffser.com/alpaca/sections/instances.html), só uma instância fica ativa por vez; Ollama (Managed) executa um Ollama que o Alpaca detecta ou o da extensão do Flatpak, e a documentação a recomenda
+- Outras instâncias do Ollama: Ollama (External) conecta-se a um servidor Ollama que você mesmo executa, com Docker sugerido na documentação, e Ollama (Cloud) exige uma chave de API de uma conta do Ollama
+- Provedores de nuvem: instâncias compatíveis com a OpenAI; a documentação marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud e Qwen (DashScope) como testados e funcionando, Anthropic, OpenRouter, Fireworks AI, Mistral AI e Llama API como "inconsistent functionality", e o restante como não test
+- Desenvolvedor: um único mantenedor que publica com o nome Jeffser no [GitHub](https://github.com/Jeffser); o Flathub lista Jeffry Samuel Eduarte Rojas como desenvolvedor
+- Independência: o README e a página do Flathub afirmam que o projeto não é afiliado ao Ollama
+- Os recursos abaixo vêm do [README](https://github.com/Jeffser/Alpaca) e da [documentação](https://jeffser.com/alpaca/alpaca.html), lidos em 23 de dezembro de 2026. A PromptQuorum não os testou.
+- **Gerenciador de modelos** — baixar e excluir modelos do Ollama no app, definir imagens de perfil e criar modelos personalizados a partir de um modelo existente ou de um arquivo GGUF em instâncias do Ollama
+- **Conversas** — vários modelos em uma mesma conversa, pastas, modelos de conversa, conversas duplicadas, e editar, excluir, copiar ou (em respostas do modelo) regenerar mensagens
+- **Anexos** — documentos de texto, Markdown, PDF, ODT, DOCX e PPTX, arquivos de código, legendas do YouTube, texto de sites, transcrições de áudio e vídeo e imagens (imagens exigem um modelo com visão)
+- **Ferramentas e atividades** — para modelos compatíveis, busca na web, terminal e removedor de fundo; os miniapps integrados incluem navegador web, câmera, editor LaTeX, editor e executor de código, transcritor e Live Chat
+- **Voz** — reconhecimento de fala com OpenAI Whisper e síntese de voz com Kokoro, ambos incluídos no Flatpak oficial segundo a documentação; uma conversa pode ser exportada como podcast em arquivo .wav
+- **Respostas** — blocos de código com realce de sintaxe e copiar, baixar, editar e executar, tabelas exportáveis para xlsx e equações LaTeX renderizadas
+- **Importar e exportar** — as conversas são exportadas como arquivo .db importável, Markdown (também no estilo Obsidian) ou JSON
+- **Quick Ask** — uma janela de chat temporária aberta por atalho de teclado ou, depois de ativada nas configurações do GNOME, pela busca do GNOME
+- **Idiomas** — a tabela de tradutores do README lista 24 idiomas, incluindo japonês, alemão, francês, espanhol, português do Brasil, chinês simplificado e árabe, mas não coreano; a documentação diz que as vozes Kokoro do Flatpak oficial ainda não têm japonês nem mandarim
+- Visão, ferramentas e blocos de raciocínio dependem do modelo escolhido, não do Alpaca. A documentação avisa que anexos do YouTube e de sites podem falhar quando esses sites mudam e orienta a conferir a saída antes de enviar.
+- **O Alpaca é instalado como Flatpak a partir do Flathub, por uma loja de apps gráfica ou com um comando no terminal.** O [guia de instalação](https://jeffser.com/alpaca/installation-guide.html) do Alpaca diz que ele é distribuído oficialmente via Flatpak e Flathub; uma distribuição sem Flatpak preci
+- Botão de instalar no [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Opcional: Ollama gerenciado
+- Extensão [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extensão [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Existem pacotes para Arch Linux (AUR), Nix e Snap, mas o guia de instalação diz que não são mantidos oficialmente e que sua integridade não é garantida, e o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) cita o GitHub Releases e o Flathub como únicos canais oficiais. No Ubunt
+- 9.2.5, lançada em 3 de agosto de 2026
+- Última atualização upstream
+- 2 de outubro de 2026 (último push no repositório)
+- Cliente de chat de desktop (GTK4/Libadwaita)
+- Híbrido: Ollama local ou APIs de nuvem
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB de download, 2,1 GiB instalado
+- Lido em 23 de dezembro de 2026 nas [versões do GitHub](https://github.com/Jeffser/Alpaca/releases), no [repositório](https://github.com/Jeffser/Alpaca), na [página do Flathub](https://flathub.org/apps/com.jeffser.Alpaca) e nas [estatísticas](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) do Fl
+- O Alpaca é gratuito: a PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. A página do projeto afirma que os modelos não têm acesso direto à internet e que o app funciona offline depois que um modelo é
+- Licença: GPL-3.0. O arquivo COPYING do repositório é a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later; alguns artigos de terceiros descrevem o Alpaca como licenciado sob MIT, e a PromptQuorum não encontrou MIT em nenhuma das duas fontes
+- Armazenamento: segundo o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), os dados do usuário ficam em um arquivo SQLite3 (.db) sem criptografia que guarda metadados de conversas, mensagens, anexos, chaves de API, tokens de acesso, metadados de modelos e preferências
+- Telemetria: o SECURITY.md afirma que o Alpaca não envia dados do usuário nem de uso para a internet
+- Tráfego de rede: um provedor de nuvem ou a nuvem do Ollama recebe as mensagens que você envia a ele, e a ferramenta de busca na web, o navegador integrado e os anexos de sites ou do YouTube buscam páginas na internet; o mecanismo de busca do navegador pode ser definido como Startpage, DuckDuckGo, Go
+- Responsável: a PromptQuorum não encontrou nome de empresa, aviso legal nem política de privacidade em jeffser.com, no repositório do GitHub ou no Flathub; o README afirma que o projeto não é afiliado ao Ollama ("not affiliated at all with Ollama") e que o desenvolvedor não se responsabiliza por dano
+- Se uma decisão jurídica, de conformidade ou de residência de dados depende de quem é responsável pelo Alpaca, a PromptQuorum não conseguiu verificar nenhuma empresa nem jurisdição em 23 de dezembro de 2026. Confirme diretamente nas [issues do GitHub](https://github.com/Jeffser/Alpaca/issues) do proj
+- Se o Alpaca serve depende de você usar Linux, querer modelos do Ollama ou de nuvem por trás de um app nativo e aceitar um projeto de um único desenvolvedor, sem empresa nem política de privacidade indicadas.
+- Você usa Linux e quer um app de chat nativo do GNOME para o Ollama em vez de uma aba do navegador ou de um terminal
+- Você quer download de modelos, anexos de documentos, imagens e áudio e exportação de conversas em um único app
+- Você quer software gratuito GPL-3.0 que se instala pelo Flathub
+- Você aceita o armazenamento local de conversas sem criptografia ou criptografa você mesmo o disco do seu dispositivo
+- Espere, ou procure em outro lugar, se
+- Você usa Windows ou macOS; a PromptQuorum não encontrou download para nenhum dos dois em 23 de dezembro de 2026
+- Você precisa de uma política de privacidade formal ou de uma empresa com nome por trás da ferramenta
+- Você quer uma interface web multiusuário para uma equipe em vez de um app de desktop para um só usuário
+- Você precisa de um app para celular; o Alpaca é um app de desktop
+- Alpaca vs. outros clientes de chat para Ollama
+- O Alpaca é um entre vários clientes de chat de código aberto para o Ollama. Para uma seleção mais ampla de interfaces, incluindo as web, veja [Melhor interface para Ollama](/pt/prompt-bites/best-frontend-for-ollama), e para o catálogo completo o [diretório de IA local](/pt/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — um app de chat gratuito e de código aberto sob Apache-2.0 para macOS, iOS e visionOS que se conecta apenas a um servidor Ollama hospedado por você; o mais parecido com o Alpaca, mas para plataformas Apple. Veja a [análise do Enchanted](/pt/p
+- **[Jan](https://jan.ai)** — um app de chat de desktop gratuito e de código aberto para Windows, macOS e Linux, com seu próprio motor de modelos integrado além de suporte a Ollama e a APIs de nuvem. Veja a [análise do Jan](/pt/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — um app de chat de desktop gratuito e de código aberto para Windows, macOS e Linux que traz seu próprio motor de inferência local. A [análise](/pt/power-local-llm/gpt4all-review) registra a última atualização upstream em 27 de maio de 2025.
+- **[Msty](https://msty.app)** — um app de chat de desktop para Windows, macOS e Linux com plano gratuito que se conecta ao Ollama e a vários provedores de nuvem; não é de código aberto. Veja a [análise do Msty](/pt/power-local-llm/msty-review).
+- Esta não é uma lista exaustiva; o [diretório de IA local](/pt/directory) tem o catálogo completo e atualizado com regularidade, incluindo a entrada do Alpaca.
+- O Alpaca é uma interface gráfica para o Ollama e como ele difere do Ollama?
+- O Ollama executa os modelos; o Alpaca é um cliente de chat gráfico por cima dele. Segundo a documentação do projeto, o Alpaca pode iniciar um Ollama que detecte, conectar-se a um que rode em outro lugar ou usar provedores de nuvem, e acrescenta, em uma janela nativa do GNOME, download de modelos, vá
+- Sim. A PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. Uma chave de API de nuvem que você conectar é cobrada por esse provedor.
+- O Alpaca roda no Windows ou no macOS?
+- A PromptQuorum não encontrou download para Windows nem macOS em jeffser.com, no README do GitHub ou no Flathub em 23 de dezembro de 2026. O Alpaca é distribuído como Flatpak para aarch64 e x86_64, e o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial.
+- O Alpaca funciona no Ubuntu, no Fedora e em outras distribuições Linux?
+- O guia de instalação do Alpaca diz que ele é distribuído via Flatpak e Flathub, então uma distribuição com Flatpak e o repositório do Flathub ativados pode instalá-lo. No Ubuntu, o guia do Flathub lista `sudo apt install flatpak`, a adição do repositório do Flathub e uma reinicialização; depois exec
+- Preciso instalar o Ollama separadamente?
+- Não necessariamente. Segundo a documentação, a instância Ollama (Managed) executa o próprio Ollama quando o Alpaca detecta uma instalação do Ollama ou a extensão do Flatpak está instalada, e é apresentada como a instância recomendada. Você também pode se conectar a um servidor Ollama que você mesmo 
+- Quais motores de IA funcionam com o Alpaca?
+- O Ollama (gerenciado, externo ou na nuvem) é o principal. Os demais provedores são tratados como instâncias compatíveis com a OpenAI; a documentação marca ChatGPT, Gemini, DeepSeek, Groq Cloud e Qwen como testados e funcionando, e vários outros como não testados ou inconsistentes.
+- As minhas conversas no Alpaca são privadas e criptografadas?
+- Segundo o SECURITY.md, conversas, anexos, chaves de API e tokens de acesso ficam armazenados localmente em um arquivo SQLite3 sem criptografia, e o Alpaca não envia dados do usuário nem de uso. As mensagens enviadas a um provedor de nuvem vão para esse provedor.
+- Qual licença o Alpaca usa?
+- GPL-3.0. O arquivo COPYING do repositório contém a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later, ambos lidos em 23 de dezembro de 2026. Alguns artigos de terceiros falam em licença MIT; a PromptQuorum não encontrou licença MIT em nenhuma das duas fontes.
+- O Alpaca ainda recebe atualizações?
+- A versão mais recente no GitHub é a 9.2.5, de 3 de agosto de 2026, e o último push no repositório foi em 2 de outubro de 2026, ambos lidos em 23 de dezembro de 2026. Seis versões saíram entre 19 de fevereiro e 3 de agosto de 2026.
+- Página oficial do projeto, que descreve o Alpaca como um cliente de IA privado, com recursos, licença e notas de privacidade (em inglês).
+- https://jeffser.com/alpaca/alpaca.html
+- Índice da documentação: guia de instalação, início rápido, empacotamento e integrações (em inglês).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentação do Alpaca: instâncias
+- Ollama (Managed, External, Cloud), provedores compatíveis com a OpenAI e instâncias locais de voz e remoção de fundo (em inglês).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guia de instalação do Alpaca
+- Instalação via Flatpak e Flathub, e pacotes não oficiais do AUR, Nix e Snap (em inglês).
+- Repositório de código-fonte, README, licença, número de estrelas e histórico de versões (em inglês).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Empacotamento com suporte, canais oficiais de distribuição e notas sobre tratamento de dados (em inglês).
+- Página principal de distribuição com versão, notas de versão, tamanho e aviso legal (em inglês).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance no Flathub
+- Extensão do Flatpak que adiciona uma instância gerenciada do Ollama (em inglês).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support no Flathub
+- Extensão do Flatpak para aceleração por GPU com GPUs AMD (em inglês).
+- https://flathub.org/setup
+- Guia de configuração do Flathub
+- Como ativar Flatpak e Flathub no Ubuntu e em outras distribuições (em inglês).
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local a que este artigo pertence, incluindo a entrada do Alpaca.
+- [Melhor interface para Ollama](/pt/prompt-bites/best-frontend-for-ollama) — uma comparação mais ampla de interfaces para o Ollama, web e desktop.
+- [Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um app de chat para Ollama gratuito e de código aberto sob Apache-2.0 para macOS, iOS e visionOS.
+- [Análise do Jan](/pt/power-local-llm/jan-review) — um app de chat de desktop gratuito e de código aberto com seu próprio motor de modelos integrado.
+- [Análise do GPT4All](/pt/power-local-llm/gpt4all-review) — um app de chat de desktop gratuito e de código aberto que traz seu próprio motor de inferência local.
+- OllamaやクラウドのAIモデルを使い、ブラウザのタブやターミナルではなくGNOMEネイティブのチャット画面を求めるLinuxユーザー、およびオープンソースのOllamaチャットクライアントを比較している方
+- Alpacaレビュー：Ollama向けGNOMEデスクトップチャットアプリ
+- Alpacaレビュー：Ollama向けGNOMEチャットアプリ
+- Alpaca（[jeffser.com/alpaca](https://jeffser.com/alpaca)、ソースコードは[github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)）は、GNOMEデスクトップ向けの無料のオープンソースのGTK4/Libadwaita製チャットクライアントで、Flatpakとして配布されています。GitHubのリポジトリ説明は「Local and online AI hub」です。Alpacaはクライアントであり、モデルを動かすエンジンではありません。パソコン上で見つけた[Ollama](ht
+- AlpacaはOllamaとクラウドAPIに使える無料のオープンソース(GPL-3.0)GTK4チャットクライアントで、Flatpakで導入します。機能、プライバシー、代替アプリを紹介。
+- **AlpacaはFlathubがLinux向けFlatpakとして配布する、無料でオープンソース(GPL-3.0)のGTK4チャットクライアントで、Ollamaの起動や接続のほか、自分のキーでOpenAI互換のクラウドAPIも使えます。PromptQuorumは2026年12月23日にWindowsとmacOS向けのダウンロードを見つけられませんでした。**
+- Alpacaは、Ollama経由のローカルAIとOpenAI互換のクラウドAPIで動く、GNOMEデスクトップ向けの無料のオープンソースのチャットアプリです。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでサブスクリプション、有料プラン、アプリ内課金を見つけられませんでした。
+- ライセンス：GPL-3.0で、ソースコードはGitHubで公開
+- 接続先：Ollama(管理型、外部、クラウド)と、自分のAPIキーで使うOpenAI互換サービス
+- 導入：Flathubから。プロジェクトのSECURITY.mdによると、公式にサポートされるのはFlatpakのみ
+- プライバシー：SECURITY.mdによると、チャット、APIキー、トークンは暗号化されていないローカルのSQLite3ファイルに保存される
+- Alpacaと他のOllamaチャットクライアントの比較
+- Alpacaは、FlathubでFlatpakとして配布される無料でオープンソース(GPL-3.0)のGTK4/Libadwaita製チャットクライアントで、Ollamaを管理または接続し、OpenAI互換のクラウドAPIも使えます。
+- ブラウザのタブやターミナルでOllamaとチャットする代わりに、複数の会話、文書・画像・音声の添付、モデルのダウンロード機能を備えたGNOMEネイティブのアプリを使えます。Alpacaはパソコン上で見つけたOllamaを起動し、別の場所のOllamaに接続し、自分のキーでクラウドサービスを使うこともできます。
+- Flathubはaarch64とx86_64向けのビルドを掲載しています。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、FlathubでWindows、macOS、モバイル向けのダウンロードを見つけられませんでした
+- Flathubの概要データによると、Flatpakはダウンロードが約714 MiB、インストール後は約2.1 GiBです
+- リポジトリには${ST.ja('alpaca', 'bare')}を超えるGitHubスターがあります
+- Flathubの統計APIは、2026年12月23日に累計393,298件のインストールを示していました
+- チャットのほか、ドキュメントにはローカルの音声認識(OpenAI Whisper)、音声合成(Kokoro)、背景除去、内蔵Webブラウザが記載されています
+- PromptQuorumはAlpacaを実際には試していません。以下の内容は、プロジェクトのドキュメント、README、SECURITY.md、Flathubの掲載ページに基づきます
+- Alpacaの[プロジェクトページ](https://jeffser.com/alpaca)は、これを「a private AI client」と呼んでいます。[README](https://github.com/Jeffser/Alpaca)は「an Ollama client where you can manage and chat with multiple models」「an easy and beginner friendly way of interacting with local AI」と説明し、リポジトリの説明は「Local and online AI hub」です(2
+- 中核機能：モデルのバックエンドにリクエストを送り、返答を表示するGTK4/Libadwaita製のネイティブチャット画面
+- インスタンス：[ドキュメント](https://jeffser.com/alpaca/sections/instances.html)によると、同時に有効なインスタンスは1つです。Ollama (Managed)は、Alpacaが検出したOllamaまたはFlatpak拡張機能のOllamaを実行し、ドキュメントは推奨のインスタンスとしています
+- そのほかのOllamaインスタンス：Ollama (External)は自分で運用するOllamaサーバーに接続します(ドキュメントはDockerを提案)。Ollama (Cloud)にはOllamaアカウントのAPIキーが必要です
+- クラウドサービス：OpenAI互換のインスタンスです。ドキュメントは、OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud、Qwen (DashScope)を動作確認済み、Anthropic、OpenRouter、Fireworks AI、Mistral AI、Llama APIを「inconsistent functionality」、残りを未検証としています
+- 開発者：[GitHub](https://github.com/Jeffser)でJeffserの名前で公開している1人のメンテナーです。Flathubは開発者をJeffry Samuel Eduarte Rojasと記載しています
+- 独立性：READMEとFlathubの掲載ページはどちらも、このプロジェクトがOllamaとは無関係だと明記しています
+- 以下の機能は[README](https://github.com/Jeffser/Alpaca)と[ドキュメント](https://jeffser.com/alpaca/alpaca.html)を2026年12月23日に読み取った内容です。PromptQuorumは試していません。
+- **モデル管理** — アプリ内でOllamaモデルを取得・削除し、プロフィール画像を設定し、Ollamaインスタンスでは既存モデルやGGUFファイルからカスタムモデルを作成できます
+- **チャット** — 1つの会話で複数モデルを使えるほか、フォルダ、テンプレート、チャットの複製、メッセージの編集・削除・コピー、(モデルの返答では)再生成に対応します
+- **添付** — テキスト、Markdown、PDF、ODT、DOCX、PPTXの文書、コードファイル、YouTubeの字幕、Webサイトのテキスト、音声・動画の文字起こし、画像に対応します(画像には視覚対応モデルが必要)
+- **ツールとアクティビティ** — 対応モデルではWeb検索、ターミナル、背景除去が使えます。内蔵のミニアプリには、Webブラウザ、カメラ、LaTeXエディタ、コードエディタと実行環境、文字起こし、Live Chatがあります
+- **音声** — OpenAI Whisperによる音声認識とKokoroによる音声合成で、ドキュメントによればどちらも公式Flatpakに含まれます。チャットはポッドキャストの.wavファイルとして書き出せます
+- **返答の表示** — シンタックスハイライト付きのコードブロック(コピー、ダウンロード、編集、実行)、xlsxで書き出せる表、レンダリングされたLaTeX数式
+- **インポートとエクスポート** — チャットは、再インポートできる.dbファイル、Markdown(Obsidian形式も可)、JSONで書き出せます
+- **Quick Ask** — キーボードショートカット、またはGNOMEの設定で有効にした後はGNOME検索から開く、一時的なチャットウィンドウです
+- **言語** — READMEの翻訳者一覧には日本語、ドイツ語、フランス語、スペイン語、ブラジルポルトガル語、簡体字中国語、アラビア語を含む24言語が載っていますが、韓国語はありません。ドキュメントによると、公式FlatpakのKokoro音声には現時点で日本語と中国語(標準語)がありません
+- 視覚、ツール、思考ブロックはAlpacaではなく、選んだモデルに左右されます。ドキュメントは、YouTubeやWebサイトの添付は対象サイトの変更で動かなくなることがあるとして、送信前に出力を確認するよう促しています。
+- **AlpacaはFlathubからFlatpakとしてインストールします。グラフィカルなアプリストアでも、ターミナルのコマンド1つでも可能です。** Alpacaの[インストールガイド](https://jeffser.com/alpaca/installation-guide.html)は、公式にはFlatpakとFlathubで配布していると述べています。Flatpakのないディストリビューションでは、[Flathubのセットアップガイド](https://flathub.org/setup)のとおり、先にFlatpakとFlathubリポジトリを設定する必要があります。
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)のインストールボタン
+- `flatpak install flathub com.jeffser.Alpaca`
+- 拡張機能[Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 拡張機能[Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux (AUR)、Nix、Snap向けのパッケージもありますが、インストールガイドは公式にはメンテナンスされておらず、完全性は保証されないとしています。[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)は、公式の配布チャネルをGitHub ReleasesとFlathubのみとしています。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しています。PromptQuorumは2026年12
+- 2026年10月2日(リポジトリへの最新プッシュ)
+- デスクトップチャットクライアント(GTK4/Libadwaita)
+- ハイブリッド：ローカルのOllamaまたはクラウドAPI
+- Linux(Flatpak：aarch64、x86_64)
+- ダウンロード714 MiB、インストール後2.1 GiB
+- 2026年12月23日に、[GitHubのリリース](https://github.com/Jeffser/Alpaca/releases)、[リポジトリ](https://github.com/Jeffser/Alpaca)、[Flathubの掲載ページ](https://flathub.org/apps/com.jeffser.Alpaca)、Flathubの[統計](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)から読み取りました。2026年2月19日から8月3日の間に6つのリリース(9.2.0から9.2.5)が出ており、2026
+- Alpacaは無料で使えます。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。プロジェクトページは、モデルが直接インターネットにアクセスすることはなく、モデルをダウンロードした後はアプリがオフラインで動作すると述べています。
+- ライセンス：GPL-3.0です。リポジトリのCOPYINGファイルはGNU General Public License第3版で、Flathubのメタデータには GPL-3.0-or-later と記載されています。一部の第三者記事はAlpacaをMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITを見つけられませんでした
+- 保存：[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)によると、ユーザーデータは暗号化されていないSQLite3(.db)ファイルに保存され、チャットのメタデータ、メッセージ、添付ファイル、APIキー、ベアラートークン、モデルのメタデータ、設定が含まれます
+- テレメトリ：SECURITY.mdは、Alpacaがユーザーデータや利用データをインターネットへアップロードしないと述べています
+- ネットワーク通信：クラウドサービスやOllamaのクラウドには送信したメッセージが渡り、Web検索ツール、内蔵ブラウザ、WebサイトやYouTubeの添付はインターネットからページを取得します。ブラウザの検索エンジンはStartpage、DuckDuckGo、Google、または独自のものに設定できます
+- 運営者：PromptQuorumは、jeffser.com、GitHubのリポジトリ、Flathubで会社名、事業者情報、プライバシーポリシーを見つけられませんでした。READMEは、このプロジェクトがOllamaとは無関係(「not affiliated at all with Ollama」)であり、モデルが生成したコードによる損害について開発者は責任を負わないと述べています
+- 法務、コンプライアンス、データ所在地に関する判断がAlpacaの責任主体に左右される場合、PromptQuorumは2026年12月23日に会社や管轄を確認できませんでした。頼る前に、プロジェクトの[GitHub Issues](https://github.com/Jeffser/Alpaca/issues)で直接確認してください。
+- Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていない1人開発のプロジェクトで構わないかによります。
+- Linuxを使っていて、ブラウザのタブやターミナルではなく、Ollama用のGNOMEネイティブなチャットアプリを使いたい
+- モデルのダウンロード、文書・画像・音声の添付、チャットの書き出しを1つのアプリで行いたい
+- Flathubからインストールできる無料のGPL-3.0ソフトウェアがほしい
+- 暗号化されていないローカルのチャット保存で問題ない、またはデバイスのディスクを自分で暗号化している
+- WindowsまたはmacOSを使っている。PromptQuorumは2026年12月23日にどちらのダウンロードも見つけられませんでした
+- 正式なプライバシーポリシーや、ツールの背後にいる会社名が必要
+- 1人用のデスクトップアプリではなく、チーム向けのマルチユーザーWeb画面がほしい
+- モバイルアプリが必要。Alpacaはデスクトップアプリです
+- Alpacaと他のOllamaチャットクライアントの比較
+- AlpacaはOllama向けのオープンソースのチャットクライアントの1つです。Web画面を含む、より幅広いフロントエンドは[Ollamaのベストフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)、全カタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — macOS、iOS、visionOS向けの無料のオープンソース(Apache-2.0)チャットアプリで、自分でホストするOllamaサーバーにのみ接続します。Alpacaに最も近い存在ですが、Appleのプラットフォーム向けです。[Enchantedのレビュー](/ja/power-local-llm/enchanted-review)を参照してください。
+- **[Jan](https://jan.ai)** — Windows、macOS、Linux向けの無料のオープンソースのデスクトップチャットアプリで、独自の内蔵モデルエンジンに加えてOllamaとクラウドAPIにも対応します。[Janのレビュー](/ja/power-local-llm/jan-review)を参照してください。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Windows、macOS、Linux向けの無料のオープンソースのデスクトップチャットアプリで、独自のローカル推論エンジンを同梱しています。その[レビュー](/ja/power-local-llm/gpt4all-review)は、最新のアップストリーム更新を2025年5月27日と記録しています。
+- **[Msty](https://msty.app)** — Windows、macOS、Linux向けのデスクトップチャットアプリで、無料プランがあり、Ollamaと複数のクラウドサービスに接続します。オープンソースではありません。[Mstyのレビュー](/ja/power-local-llm/msty-review)を参照してください。
+- これは網羅的なリストではありません。[ローカルAIディレクトリ](/ja/directory)には、Alpaca自身の項目を含む、定期的に更新される全カタログがあります。
+- AlpacaはOllamaのGUIですか。Ollamaとの違いは何ですか？
+- Ollamaがモデルを実行し、Alpacaはその上のグラフィカルなチャットクライアントです。プロジェクトのドキュメントによると、Alpacaは検出したOllamaを起動し、別の場所で動くOllamaに接続し、クラウドサービスも使えます。さらに、GNOMEネイティブのウィンドウでモデルのダウンロード、複数のチャット、添付、インポートとエクスポートを提供します。
+- はい。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。接続するクラウドAPIのキーは、そのサービスが課金します。
+- PromptQuorumは2026年12月23日に、jeffser.com、GitHubのREADME、FlathubでWindowsとmacOS向けのダウンロードを見つけられませんでした。Alpacaはaarch64とx86_64向けのFlatpakとして配布され、プロジェクトのSECURITY.mdは公式にサポートされるのはFlatpakのみと述べています。
+- AlpacaはUbuntu、Fedoraなど他のLinuxディストリビューションで使えますか？
+- Alpacaのインストールガイドは、FlatpakとFlathubで配布していると述べています。そのためFlatpakとFlathubリポジトリが有効なディストリビューションならインストールできます。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しており、その後`flatpak install flathub com.jeffser.Alpaca`を実行します。日本語の解説としては、gihyo.jpの「Ubuntu Weekly Recipe」[第841回](https://gihyo.j
+- Ollamaを別にインストールする必要はありますか？
+- 必ずしも必要ではありません。ドキュメントによると、AlpacaがOllamaのインストールを検出した場合、またはFlatpak拡張機能をインストールした場合は、Ollama (Managed)インスタンスがOllamaを自分で実行し、推奨のインスタンスとされています。自分で運用するOllamaサーバーやOllamaのクラウドに接続することもできます。
+- 主なものはOllama(管理型、外部、クラウド)です。ほかのサービスはOpenAI互換のインスタンスとして扱われ、ドキュメントはChatGPT、Gemini、DeepSeek、Groq Cloud、Qwenを動作確認済み、そのほかの複数を未検証または動作が不安定としています。
+- Alpacaのチャットは非公開で暗号化されていますか？
+- SECURITY.mdによると、チャット、添付、APIキー、ベアラートークンは暗号化されていないSQLite3ファイルにローカル保存され、Alpacaはユーザーデータや利用データをアップロードしません。クラウドサービスに送ったメッセージは、そのサービスに渡ります。
+- GPL-3.0です。リポジトリのCOPYINGファイルにはGNU General Public License第3版が含まれ、Flathubのメタデータには GPL-3.0-or-later と記載されています。どちらも2026年12月23日に読み取りました。一部の第三者記事はMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITライセンスを見つけられませんでした。
+- GitHubの最新リリースは2026年8月3日の9.2.5で、リポジトリへの最新プッシュは2026年10月2日です。どちらも2026年12月23日に読み取りました。2026年2月19日から8月3日の間に6つのリリースが出ています。
+- AlpacaをプライベートなAIクライアントとして紹介する公式プロジェクトページ。機能、ライセンス、プライバシーの記載あり(英語)。
+- https://jeffser.com/alpaca/alpaca.html
+- ドキュメントの目次：インストールガイド、クイックスタート、パッケージング、連携(英語)。
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed、External、Cloud)、OpenAI互換サービス、ローカルの音声・背景除去インスタンス(英語)。
+- https://jeffser.com/alpaca/installation-guide.html
+- FlatpakとFlathubでの導入、および非公式のAUR、Nix、Snapパッケージ(英語)。
+- ソースコードのリポジトリ、README、ライセンス、スター数、リリース履歴(英語)。
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- サポート対象のパッケージ、公式の配布チャネル、データの扱いに関する記載(英語)。
+- バージョン、リリースノート、サイズ、免責事項を含む主要な配布ページ(英語)。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- FlathubのAlpaca Ollama Instance
+- 管理型のOllamaインスタンスを追加するFlatpak拡張機能(英語)。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- FlathubのAlpaca AMD Support
+- AMD GPUによるGPUアクセラレーション用のFlatpak拡張機能(英語)。
+- https://flathub.org/setup
+- UbuntuなどでFlatpakとFlathubを有効にする方法(英語)。
+- https://gihyo.jp/admin/serial/01/ubuntu-recipe/0841
+- Ubuntu Weekly Recipe 第841回(gihyo.jp)
+- Alpaca 2.9.0とUbuntu 24.04でのOllamaのGUIフロントエンド導入を解説した日本語記事。
+- [ローカルAIディレクトリ](/ja/directory) — この記事が属するローカルAIツールの全カタログ。Alpacaの項目も含みます。
+- [Ollamaのベストフロントエンド](/ja/prompt-bites/best-frontend-for-ollama) — WebとデスクトップのOllamaフロントエンドをより幅広く比較します。
+- [Enchantedレビュー](/ja/power-local-llm/enchanted-review) — macOS、iOS、visionOS向けの無料のオープンソース(Apache-2.0)Ollamaチャットアプリ。
+- [Janレビュー](/ja/power-local-llm/jan-review) — 独自の内蔵モデルエンジンを持つ、無料のオープンソースのデスクトップチャットアプリ。
+- [GPT4Allレビュー](/ja/power-local-llm/gpt4all-review) — 独自のローカル推論エンジンを同梱する、無料のオープンソースのデスクトップチャットアプリ。
+- 使用 Ollama 或云端 AI 模型、希望用原生 GNOME 聊天界面而不是浏览器标签页或终端的 Linux 用户，以及正在比较开源 Ollama 聊天客户端的读者
+- Alpaca 评测：Ollama 的 GNOME 聊天客户端
+- Alpaca（[jeffser.com/alpaca](https://jeffser.com/alpaca)，源代码位于 [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)）是一款面向 GNOME 桌面的免费开源 GTK4/Libadwaita 聊天客户端，以 Flatpak 形式分发。其 GitHub 仓库描述为“Local and online AI hub”。Alpaca 是客户端，不是模型引擎：它可以启动在你电脑上找到的 [Ollama](https://ollama.com) 服务器，连接到其他位置运行的 O
+- Alpaca 是免费开源（GPL-3.0）的 GTK4 聊天客户端，可连接 Ollama 和云端 API，通过 Flatpak 安装。介绍功能、隐私情况和替代方案。
+- **Alpaca 是 Flathub 以 Flatpak 形式面向 Linux 分发的免费开源（GPL-3.0）GTK4 聊天客户端：它可以启动或连接 Ollama，也可用你自己的密钥接入兼容 OpenAI 的云端 API；PromptQuorum 在 2026年12月23日没有找到 Windows 或 macOS 下载。**
+- Alpaca 是一款面向 GNOME 桌面的免费开源聊天应用，通过 Ollama 使用本地 AI，也可使用兼容 OpenAI 的云端 API。PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到订阅、付费档位或应用内购买。
+- 许可证：GPL-3.0，源代码公开在 GitHub
+- 后端：Ollama（托管、外部或云端）以及使用你自己 API 密钥的兼容 OpenAI 的服务商
+- 安装：通过 Flathub；该项目的 SECURITY.md 表示官方只支持 Flatpak
+- 隐私：据 SECURITY.md，聊天记录、API 密钥和令牌以未加密形式保存在本地 SQLite3 文件中
+- Alpaca 是一款免费开源（GPL-3.0）的 GTK4/Libadwaita 聊天客户端，以 Flatpak 形式在 Flathub 上提供，可管理或连接 Ollama，也能使用兼容 OpenAI 的云端 API。
+- 你不必在浏览器标签页或终端里与 Ollama 聊天，而是使用原生 GNOME 应用，它支持多个对话、文档、图片和音频附件，并内置模型下载。Alpaca 可以启动在你电脑上找到的 Ollama，连接到其他位置的 Ollama，或用你自己的密钥使用云端服务商。
+- Flathub 列出 aarch64 和 x86_64 构建；PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到 Windows、macOS 或移动端下载
+- 据 Flathub 的摘要数据，该 Flatpak 下载约 714 MiB，安装后约 2.1 GiB
+- 该仓库有超过 ${ST.zh('alpaca', 'bare')} 个 GitHub 星标
+- Flathub 统计 API 在 2026年12月23日显示累计安装 393,298 次
+- 除聊天外，文档还列出本地语音转文字（OpenAI Whisper）、文字转语音（Kokoro）、背景移除和内置网页浏览器
+- PromptQuorum 没有实际测试过 Alpaca；以下内容来自该项目的文档、README、SECURITY.md 和 Flathub 页面
+- Alpaca 的[项目页面](https://jeffser.com/alpaca)称其为“a private AI client”。其 [README](https://github.com/Jeffser/Alpaca) 写道“an Ollama client where you can manage and chat with multiple models”和“an easy and beginner friendly way of interacting with local AI”，仓库描述为“Local and online AI hub”（2026年12月23日读取）。Alpa
+- 核心功能：原生 GTK4/Libadwaita 聊天界面，把请求发送给模型后端并显示回复
+- 实例：据[文档](https://jeffser.com/alpaca/sections/instances.html)，同一时间只有一个实例处于活动状态；Ollama (Managed) 会运行 Alpaca 检测到的 Ollama 或 Flatpak 扩展中的 Ollama，文档称其为推荐实例
+- 其他 Ollama 实例：Ollama (External) 连接到你自己运行的 Ollama 服务器（文档建议使用 Docker），Ollama (Cloud) 需要 Ollama 账户的 API 密钥
+- 云端服务商：兼容 OpenAI 的实例；文档把 OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud 和 Qwen (DashScope) 标为已测试可用，把 Anthropic、OpenRouter、Fireworks AI、Mistral AI 和 Llama API 标为“inconsistent functionality”，其余标为未测试
+- 开发者：一位以 Jeffser 名义在 [GitHub](https://github.com/Jeffser) 发布的维护者；Flathub 将开发者列为 Jeffry Samuel Eduarte Rojas
+- 独立性：README 和 Flathub 页面都说明该项目与 Ollama 没有隶属关系
+- 以下功能来自 [README](https://github.com/Jeffser/Alpaca) 和[文档](https://jeffser.com/alpaca/alpaca.html)（2026年12月23日读取）。PromptQuorum 没有测试过这些功能。
+- **模型管理** — 在应用内拉取和删除 Ollama 模型、设置头像，并可在 Ollama 实例上基于现有模型或 GGUF 文件创建自定义模型
+- **聊天** — 在一次对话中使用多个模型，支持文件夹、模板、复制聊天，以及编辑、删除、复制消息或（针对模型回复）重新生成
+- **附件** — 文本、Markdown、PDF、ODT、DOCX 和 PPTX 文档、代码文件、YouTube 字幕、网站文本、音频和视频转录，以及图片（图片需要具备视觉能力的模型）
+- **工具与活动** — 对兼容的模型提供网页搜索、终端和背景移除；内置小应用包括网页浏览器、摄像头、LaTeX 编辑器、代码编辑器与运行器、转录工具和 Live Chat
+- **语音** — 用 OpenAI Whisper 做语音转文字，用 Kokoro 做文字转语音，据文档两者都包含在官方 Flatpak 中；聊天可导出为播客 .wav 文件
+- **回复** — 带语法高亮的代码块（可复制、下载、编辑和运行）、可导出为 xlsx 的表格，以及渲染后的 LaTeX 公式
+- **导入与导出** — 聊天可导出为可重新导入的 .db 文件、Markdown（含 Obsidian 风格）或 JSON
+- **Quick Ask** — 一个临时聊天窗口，可通过键盘快捷键打开，或在 GNOME 设置中启用后从 GNOME 搜索打开
+- **语言** — README 的译者表列出 24 种语言，包括日语、德语、法语、西班牙语、巴西葡萄牙语、简体中文和阿拉伯语，但没有韩语；文档称官方 Flatpak 的 Kokoro 语音目前没有日语和普通话
+- 视觉能力、工具和思考块取决于你选择的模型，而不是 Alpaca。文档提醒，YouTube 和网站附件可能在这些网站变化时失效，并建议在发送前检查输出。
+- **Alpaca 通过 Flathub 以 Flatpak 形式安装，可使用图形化应用商店，也可只用一条终端命令。** Alpaca 的[安装指南](https://jeffser.com/alpaca/installation-guide.html)称其官方通过 Flatpak 和 Flathub 分发；没有 Flatpak 的发行版需要先设置 Flatpak 和 Flathub 仓库，详见 [Flathub 设置指南](https://flathub.org/setup)。
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca) 上的安装按钮
+- `flatpak install flathub com.jeffser.Alpaca`
+- 扩展 [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 扩展 [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux (AUR)、Nix 和 Snap 也有软件包，但安装指南称它们不是官方维护的，完整性无法保证，而 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) 将 GitHub Releases 和 Flathub 列为仅有的官方渠道。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启。PromptQuorum 在 2026年12月23日没有在 jeffser.com、README 或 Flathub 上找
+- Linux（Flatpak：aarch64、x86_64）
+- 2026年12月23日读取自 [GitHub 发布页](https://github.com/Jeffser/Alpaca/releases)、[仓库](https://github.com/Jeffser/Alpaca)、[Flathub 页面](https://flathub.org/apps/com.jeffser.Alpaca)和 Flathub 的[统计数据](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)。2026年2月19日至8月3日间发布了六个版本（9.2.0 至 9.2.5），2026年12月23日的发布页没有更新的版
+- Alpaca 可免费使用：PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。项目页面称模型不能直接访问互联网，下载模型后应用可离线运行。
+- 许可证：GPL-3.0。仓库的 COPYING 文件是 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later；一些第三方文章称 Alpaca 采用 MIT 许可证，PromptQuorum 在这两个来源中都没有找到 MIT
+- 存储：据 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)，用户数据保存在未加密的 SQLite3（.db）文件中，其中包含聊天元数据、消息、附件、API 密钥、承载令牌、模型元数据和偏好设置
+- 遥测：SECURITY.md 称 Alpaca 不会向互联网上传用户数据或使用数据
+- 网络流量：云端服务商或 Ollama 云会收到你发送给它的消息，网页搜索工具、内置浏览器以及网站或 YouTube 附件会从互联网获取页面；浏览器的搜索引擎可设为 Startpage、DuckDuckGo、Google 或自定义
+- 运营方：PromptQuorum 没有在 jeffser.com、GitHub 仓库或 Flathub 上找到公司名称、法律声明或隐私政策；README 称该项目与 Ollama 毫无隶属关系（“not affiliated at all with Ollama”），并称开发者不对模型生成的代码造成的损害负责
+- 如果某项法律、合规或数据驻留决策取决于 Alpaca 由谁负责，PromptQuorum 在 2026年12月23日无法核实任何公司或司法管辖区。依赖它之前，请直接通过该项目的 [GitHub issues](https://github.com/Jeffser/Alpaca/issues) 确认。
+- Alpaca 是否适合你，取决于你是否使用 Linux、是否想在原生应用背后使用 Ollama 或云端模型，以及你能否接受一个没有公布公司或隐私政策的单人开发项目。
+- 你使用 Linux，想要一个原生 GNOME 聊天应用来使用 Ollama，而不是浏览器标签页或终端
+- 你想在一个应用里完成模型下载、文档、图片和音频附件以及聊天导出
+- 你想要可从 Flathub 安装的免费 GPL-3.0 软件
+- 你能接受聊天记录在本地未加密存储，或者自己对设备磁盘加密
+- 你使用 Windows 或 macOS；PromptQuorum 在 2026年12月23日没有找到这两个系统的下载
+- 你想要面向团队的多用户网页界面，而不是单用户桌面应用
+- Alpaca 是 Ollama 的几款开源聊天客户端之一。想了解包括网页界面在内的更多前端，请见[最佳 Ollama 前端](/zh/prompt-bites/best-frontend-for-ollama)，完整目录请见[本地 AI 目录](/zh/directory)。
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — 面向 macOS、iOS 和 visionOS 的免费开源（Apache-2.0）聊天应用，只连接自托管的 Ollama 服务器；与 Alpaca 最接近，但面向 Apple 平台。见 [Enchanted 评测](/zh/power-local-llm/enchanted-review)。
+- **[Jan](https://jan.ai)** — 面向 Windows、macOS 和 Linux 的免费开源桌面聊天应用，有自己的内置模型引擎，同时支持 Ollama 和云端 API。见 [Jan 评测](/zh/power-local-llm/jan-review)。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — 面向 Windows、macOS 和 Linux 的免费开源桌面聊天应用，自带本地推理引擎。其[评测](/zh/power-local-llm/gpt4all-review)记录的最近一次上游更新是 2025年5月27日。
+- **[Msty](https://msty.app)** — 面向 Windows、macOS 和 Linux 的桌面聊天应用，有免费档位，可连接 Ollama 和多家云端服务商；它不是开源的。见 [Msty 评测](/zh/power-local-llm/msty-review)。
+- 这不是详尽的列表；[本地 AI 目录](/zh/directory)有完整且定期更新的目录，包括 Alpaca 自己的条目。
+- Alpaca 是 Ollama 的图形界面吗？它与 Ollama 有什么区别？
+- Ollama 负责运行模型，Alpaca 是其上的图形聊天客户端。据该项目的文档，Alpaca 可以启动它检测到的 Ollama、连接到其他位置运行的 Ollama，或使用云端服务商，并在原生 GNOME 窗口中提供模型下载、多个聊天、附件以及导入和导出。
+- 是的。PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。你接入的云端 API 密钥由对应服务商计费。
+- PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub README 或 Flathub 上找到 Windows 或 macOS 下载。Alpaca 以面向 aarch64 和 x86_64 的 Flatpak 分发，该项目的 SECURITY.md 称官方只支持 Flatpak。
+- Alpaca 能在 Ubuntu、Fedora 等其他 Linux 发行版上使用吗？
+- Alpaca 的安装指南称它通过 Flatpak 和 Flathub 分发，所以启用了 Flatpak 和 Flathub 仓库的发行版都可以安装。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启；然后运行 `flatpak install flathub com.jeffser.Alpaca`。
+- 不一定。据文档，当 Alpaca 检测到 Ollama 安装或已安装 Flatpak 扩展时，Ollama (Managed) 实例会自行运行 Ollama，并被列为推荐实例。你也可以改为连接到自己运行的 Ollama 服务器或 Ollama 云。
+- 主要是 Ollama（托管、外部或云端）。其他服务商按兼容 OpenAI 的实例处理；文档把 ChatGPT、Gemini、DeepSeek、Groq Cloud 和 Qwen 标为已测试可用，把另外几个标为未测试或表现不一致。
+- 据 SECURITY.md，聊天记录、附件、API 密钥和承载令牌以未加密形式保存在本地 SQLite3 文件中，Alpaca 不会上传用户数据或使用数据。发送给云端服务商的消息会交给该服务商。
+- GPL-3.0。仓库的 COPYING 文件包含 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later，两者均于 2026年12月23日读取。一些第三方文章称其为 MIT 许可证；PromptQuorum 在这两个来源中都没有找到 MIT 许可证。
+- GitHub 上的最新版本是 2026年8月3日的 9.2.5，仓库最近一次推送是 2026年10月2日，两者均于 2026年12月23日读取。2026年2月19日至8月3日间发布了六个版本。
+- 官方项目页面，将 Alpaca 描述为私人 AI 客户端，包含功能、许可证和隐私说明（英文）。
+- https://jeffser.com/alpaca/alpaca.html
+- 文档索引：安装指南、快速入门、打包和集成（英文）。
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed、External、Cloud)、兼容 OpenAI 的服务商，以及本地语音和背景移除实例（英文）。
+- https://jeffser.com/alpaca/installation-guide.html
+- 通过 Flatpak 和 Flathub 安装，以及非官方的 AUR、Nix 和 Snap 软件包（英文）。
+- 源代码仓库、README、许可证、星标数和版本历史（英文）。
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- 受支持的打包方式、官方分发渠道和数据处理说明（英文）。
+- 主要分发页面，包含版本、发布说明、大小和免责声明（英文）。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Flathub 上的 Alpaca Ollama Instance
+- 添加托管 Ollama 实例的 Flatpak 扩展（英文）。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Flathub 上的 Alpaca AMD Support
+- 用于 AMD 显卡 GPU 加速的 Flatpak 扩展（英文）。
+- https://flathub.org/setup
+- 如何在 Ubuntu 和其他发行版上启用 Flatpak 和 Flathub（英文）。
+- [本地 AI 目录](/zh/directory) — 本文所属的完整本地 AI 工具目录，包含 Alpaca 的条目。
+- [最佳 Ollama 前端](/zh/prompt-bites/best-frontend-for-ollama) — 对网页和桌面 Ollama 前端更广泛的比较。
+- [Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 macOS、iOS 和 visionOS 的免费开源（Apache-2.0）Ollama 聊天应用。
+- [Jan 评测](/zh/power-local-llm/jan-review) — 自带内置模型引擎的免费开源桌面聊天应用。
+- [GPT4All 评测](/zh/power-local-llm/gpt4all-review) — 自带本地推理引擎的免费开源桌面聊天应用。
+- مستخدمو Linux الذين يشغّلون Ollama أو نماذج ذكاء اصطناعي سحابية ويريدون واجهة محادثة أصلية لـ GNOME بدل علامة تبويب في المتصفح أو الطرفية، ومن يقارنون عملاء محادثة Ollama مفتوحة المصدر
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca)، والكود المصدري على [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) عميل محادثة مجاني ومفتوح المصدر مبني بـ GTK4/Libadwaita لسطح مكتب GNOME، ويُوزَّع بصيغة Flatpak. وصف المستودع على GitHub هو "Local and online AI hub". Alpaca ع
+- Alpaca عميل محادثة GTK4 مجاني ومفتوح المصدر (GPL-3.0) يعمل مع Ollama وواجهات API السحابية ويُثبَّت بصيغة Flatpak. الميزات والخصوصية والبدائل.
+- تطبيق محادثة Alpaca لـ GNOME
+- **Alpaca عميل محادثة GTK4 مجاني ومفتوح المصدر (GPL-3.0) يوزّعه Flathub بصيغة Flatpak لنظام Linux: يشغّل Ollama أو يتصل به أو يستخدم واجهات API سحابية متوافقة مع OpenAI بمفتاحك؛ ولم تجد PromptQuorum تنزيلًا لـ Windows أو macOS في 23 ديسمبر 2026.**
+- Alpaca تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب GNOME يعمل مع الذكاء الاصطناعي المحلي عبر Ollama ومع واجهات API سحابية متوافقة مع OpenAI. لم تجد PromptQuorum اشتراكًا أو باقة مدفوعة أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026.
+- الترخيص: GPL-3.0، والكود المصدري عام على GitHub
+- الخلفيات: Ollama (مُدار أو خارجي أو سحابي) ومزوّدون متوافقون مع OpenAI بمفتاح API الخاص بك
+- التثبيت: من Flathub؛ ويذكر ملف SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا
+- الخصوصية: تُحفظ المحادثات ومفاتيح API والرموز دون تشفير في ملف SQLite3 محلي، بحسب SECURITY.md
+- Alpaca عميل محادثة GTK4/Libadwaita مجاني ومفتوح المصدر (GPL-3.0)، مُحزَّم بصيغة Flatpak على Flathub، يدير Ollama أو يتصل به ويمكنه أيضًا استخدام واجهات API سحابية متوافقة مع OpenAI.
+- بدل الدردشة مع Ollama في علامة تبويب بالمتصفح أو في الطرفية، تحصل على تطبيق GNOME أصلي يدعم عدة محادثات ومرفقات من المستندات والصور والصوت وتنزيل النماذج. يمكن لـ Alpaca تشغيل Ollama يجده على جهازك، أو الاتصال بآخر في مكان آخر، أو استخدام مزوّد سحابي بمفتاحك الخاص.
+- يعرض Flathub إصدارات لمعماريتي aarch64 وx86_64؛ ولم تجد PromptQuorum تنزيلًا لـ Windows أو macOS أو الهاتف على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026
+- حجم تنزيل Flatpak نحو 714 MiB ويشغل نحو 2.1 GiB بعد التثبيت، بحسب بيانات الملخص في Flathub
+- للمستودع أكثر من ${ST.ar('alpaca', 'bare')} نجمة على GitHub، وأظهرت واجهة إحصاءات Flathub 393,298 عملية تثبيت إجمالًا في 23 ديسمبر 2026
+- إلى جانب المحادثة، تذكر الوثائق تحويل الكلام إلى نص محليًا (OpenAI Whisper) وتحويل النص إلى كلام (Kokoro) وأداة إزالة الخلفية ومتصفح ويب مدمجًا
+- لم تختبر PromptQuorum تطبيق Alpaca عمليًا؛ والمعلومات أدناه مأخوذة من وثائق المشروع وREADME وSECURITY.md وصفحة Flathub
+- تصف [صفحة المشروع](https://jeffser.com/alpaca) تطبيق Alpaca بأنه "a private AI client". ويصفه [README](https://github.com/Jeffser/Alpaca) بأنه "an Ollama client where you can manage and chat with multiple models" وبأنه "an easy and beginner friendly way of interacting with local AI"، ويقول وصف المست
+- الوظيفة الأساسية: واجهة محادثة أصلية بـ GTK4/Libadwaita ترسل الطلبات إلى خلفية النماذج وتعرض الرد
+- النُّسخ (Instances): بحسب [الوثائق](https://jeffser.com/alpaca/sections/instances.html)، تكون نسخة واحدة فقط نشطة في كل مرة؛ وتشغّل Ollama (Managed) نسخة Ollama التي يكتشفها Alpaca أو تلك الموجودة في إضافة Flatpak، وتصفها الوثائق بأنها النسخة الموصى بها
+- نسخ Ollama الأخرى: تتصل Ollama (External) بخادم Ollama تشغّله بنفسك مع اقتراح Docker في الوثائق، وتحتاج Ollama (Cloud) إلى مفتاح API من حساب Ollama
+- المزوّدون السحابيون: نسخ متوافقة مع OpenAI؛ تصنّف الوثائق OpenAI ChatGPT وGoogle Gemini وDeepSeek وGroq Cloud وQwen (DashScope) على أنها مُختبرة وتعمل، وAnthropic وOpenRouter وFireworks AI وMistral AI وLlama API على أنها "inconsistent functionality"، وما عداها على أنه غير مُختبر
+- المطوّر: مشرف واحد ينشر باسم Jeffser على [GitHub](https://github.com/Jeffser)؛ ويذكر Flathub المطوّر باسم Jeffry Samuel Eduarte Rojas
+- الاستقلال: يوضح README وصفحة Flathub كلاهما أن المشروع غير تابع لـ Ollama
+- الميزات أدناه مأخوذة من [README](https://github.com/Jeffser/Alpaca) و[الوثائق](https://jeffser.com/alpaca/alpaca.html)، وقد قُرئت في 23 ديسمبر 2026. لم تختبرها PromptQuorum.
+- **مدير النماذج** — تنزيل نماذج Ollama وحذفها داخل التطبيق وتعيين صور الملفات الشخصية وإنشاء نماذج مخصصة من نموذج موجود أو ملف GGUF على نسخ Ollama
+- **المحادثات** — عدة نماذج في محادثة واحدة، ومجلدات، وقوالب، ونسخ مكررة من المحادثات، وتحرير الرسائل أو حذفها أو نسخها أو (لردود النموذج) إعادة توليدها
+- **المرفقات** — مستندات نصية وMarkdown وPDF وODT وDOCX وPPTX، وملفات الأكواد، وترجمات YouTube، ونصوص المواقع، ونسخ الصوت والفيديو النصية، والصور (تحتاج الصور إلى نموذج يدعم الرؤية)
+- **الأدوات والأنشطة** — للنماذج المتوافقة: بحث الويب وطرفية وأداة إزالة الخلفية؛ وتشمل التطبيقات المصغّرة المدمجة متصفح ويب وكاميرا ومحرر LaTeX ومحرر أكواد ومشغّلًا لها وأداة نسخ نصي وLive Chat
+- **الصوت** — تحويل الكلام إلى نص عبر OpenAI Whisper وتحويل النص إلى كلام عبر Kokoro، وكلاهما مضمّن في Flatpak الرسمي بحسب الوثائق؛ ويمكن تصدير المحادثة كبودكاست بصيغة .wav
+- **الردود** — كتل أكواد مع تلوين الصياغة وأزرار نسخ وتنزيل وتحرير وتشغيل، وجداول قابلة للتصدير بصيغة xlsx، ومعادلات LaTeX معروضة
+- **الاستيراد والتصدير** — تُصدَّر المحادثات كملف .db قابل للاستيراد أو Markdown (بما فيه نمط Obsidian) أو JSON
+- **Quick Ask** — نافذة محادثة مؤقتة تُفتح باختصار لوحة المفاتيح أو، بعد تفعيلها في إعدادات GNOME، من بحث GNOME
+- **اللغات** — يسرد جدول المترجمين في README أربعًا وعشرين لغة، منها اليابانية والألمانية والفرنسية والإسبانية والبرتغالية البرازيلية والصينية المبسطة والعربية، لكن دون الكورية؛ وتذكر الوثائق أن أصوات Kokoro في Flatpak الرسمي تفتقر حاليًا إلى اليابانية والماندرين
+- الرؤية والأدوات وكتل التفكير تعتمد على النموذج الذي تختاره لا على Alpaca. وتحذّر الوثائق من أن مرفقات YouTube والمواقع قد تتعطل عند تغيّر تلك المواقع، وتنصح بمراجعة المخرجات قبل الإرسال.
+- **يُثبَّت Alpaca بصيغة Flatpak من Flathub، عبر متجر تطبيقات رسومي أو بأمر واحد في الطرفية.** يذكر [دليل التثبيت](https://jeffser.com/alpaca/installation-guide.html) أن Alpaca يُوزَّع رسميًا عبر Flatpak وFlathub؛ وتحتاج التوزيعة التي بلا Flatpak إلى إعداد Flatpak ومستودع Flathub أولًا كما يصف [دليل إ
+- زر التثبيت على [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- إضافة [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- إضافة [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- توجد حزم لـ Arch Linux (AUR) وNix وSnap، لكن دليل التثبيت يذكر أنها لا تُصان رسميًا وأن سلامتها غير مضمونة، ويسمّي [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) كلًّا من GitHub Releases وFlathub القناتين الرسميتين الوحيدتين. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo ap
+- 9.2.5، صدر في 3 أغسطس 2026
+- 2 أكتوبر 2026 (آخر دفع إلى المستودع)
+- عميل محادثة لسطح المكتب (GTK4/Libadwaita)
+- هجين: Ollama محلي أو واجهات API سحابية
+- Linux (Flatpak: aarch64 وx86_64)
+- تنزيل 714 MiB، 2.1 GiB بعد التثبيت
+- قُرئت البيانات في 23 ديسمبر 2026 من [إصدارات GitHub](https://github.com/Jeffser/Alpaca/releases) و[المستودع](https://github.com/Jeffser/Alpaca) و[صفحة Flathub](https://flathub.org/apps/com.jeffser.Alpaca) و[إحصاءات](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) Flathub. صدرت ستة إصدارات (من 9
+- Alpaca مجاني الاستخدام: لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. وتذكر صفحة المشروع أن النماذج لا تملك وصولًا مباشرًا إلى الإنترنت وأن التطبيق يعمل دون اتصال بعد تنزيل نموذج.
+- الترخيص: GPL-3.0. ملف COPYING في المستودع هو رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later؛ وتصف بعض المقالات الخارجية Alpaca بأنه بترخيص MIT، ولم تجد PromptQuorum MIT في أي من المصدرين
+- التخزين: بحسب [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)، تُحفظ بيانات المستخدم في ملف SQLite3 (.db) غير مشفّر يضم بيانات المحادثات الوصفية والرسائل والمرفقات ومفاتيح API ورموز الوصول وبيانات النماذج الوصفية والتفضيلات
+- القياس عن بعد: يذكر SECURITY.md أن Alpaca لا يرفع بيانات المستخدم أو بيانات الاستخدام إلى الإنترنت
+- حركة الشبكة: يتلقى المزوّد السحابي أو سحابة Ollama الرسائل التي ترسلها إليه، وتجلب أداة بحث الويب والمتصفح المدمج ومرفقات المواقع أو YouTube صفحات من الإنترنت؛ ويمكن ضبط محرك بحث المتصفح على Startpage أو DuckDuckGo أو Google أو محرك مخصص
+- الجهة المسؤولة: لم تجد PromptQuorum اسم شركة أو بيانات قانونية أو سياسة خصوصية على jeffser.com أو في مستودع GitHub أو على Flathub؛ ويذكر README أن المشروع غير تابع لـ Ollama إطلاقًا ("not affiliated at all with Ollama") وأن المطوّر غير مسؤول عن الأضرار الناجمة عن كود يولّده نموذج
+- إذا كان قرار قانوني أو يتعلق بالامتثال أو بموقع البيانات يعتمد على الجهة المسؤولة عن Alpaca، فلم تتمكن PromptQuorum من التحقق من شركة أو ولاية قضائية في 23 ديسمبر 2026. تأكّد مباشرة عبر [مسائل GitHub](https://github.com/Jeffser/Alpaca/issues) الخاصة بالمشروع قبل الاعتماد عليه.
+- يعتمد ملاءمة Alpaca على كونك تستخدم Linux، وتريد نماذج Ollama أو سحابية خلف تطبيق أصلي، وتقبل بمشروع يطوّره شخص واحد دون شركة أو سياسة خصوصية معلنة.
+- تستخدم Linux وتريد تطبيق محادثة أصليًا لـ GNOME مع Ollama بدل علامة تبويب في المتصفح أو الطرفية
+- تريد تنزيل النماذج ومرفقات المستندات والصور والصوت وتصدير المحادثات في تطبيق واحد
+- تريد برنامجًا مجانيًا بترخيص GPL-3.0 يُثبَّت من Flathub
+- لا تمانع تخزين المحادثات محليًا دون تشفير، أو تشفّر قرص جهازك بنفسك
+- انتظر أو ابحث في مكان آخر إذا
+- تستخدم Windows أو macOS؛ فلم تجد PromptQuorum تنزيلًا لأي منهما في 23 ديسمبر 2026
+- تحتاج إلى سياسة خصوصية رسمية أو شركة معروفة خلف الأداة
+- تريد واجهة ويب متعددة المستخدمين لفريق بدل تطبيق سطح مكتب لمستخدم واحد
+- تحتاج إلى تطبيق للهاتف؛ فـ Alpaca تطبيق سطح مكتب
+- Alpaca واحد من عدة عملاء محادثة مفتوحة المصدر لـ Ollama. لاختيار أوسع من الواجهات، بما فيها واجهات الويب، راجع [أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)، وللاطلاع على الدليل الكامل راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — تطبيق محادثة مجاني ومفتوح المصدر بترخيص Apache-2.0 لأنظمة macOS وiOS وvisionOS يتصل فقط بخادم Ollama مستضاف ذاتيًا؛ وهو الأقرب إلى Alpaca لكنه لمنصات Apple. راجع [مراجعة Enchanted](/ar/power-local-llm/enchanted-review).
+- **[Jan](https://jan.ai)** — تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب Windows وmacOS وLinux بمحرك نماذج مدمج خاص به إضافة إلى دعم Ollama وواجهات API السحابية. راجع [مراجعة Jan](/ar/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب Windows وmacOS وLinux يضم محرك استدلال محليًا خاصًا به. تسجّل [مراجعته](/ar/power-local-llm/gpt4all-review) آخر تحديث من المصدر في 27 مايو 2025.
+- **[Msty](https://msty.app)** — تطبيق محادثة لسطح مكتب Windows وmacOS وLinux بباقة مجانية يتصل بـ Ollama وبعدة مزوّدين سحابيين؛ وهو غير مفتوح المصدر. راجع [مراجعة Msty](/ar/power-local-llm/msty-review).
+- هذه ليست قائمة شاملة؛ ففي [دليل الذكاء الاصطناعي المحلي](/ar/directory) الدليل الكامل المحدَّث بانتظام، بما فيه إدخال Alpaca نفسه.
+- هل Alpaca واجهة رسومية لـ Ollama، وما الفرق بينه وبين Ollama؟
+- يشغّل Ollama النماذج، أما Alpaca فعميل محادثة رسومي فوقه. وبحسب وثائق المشروع، يمكن لـ Alpaca تشغيل Ollama يكتشفه، أو الاتصال بآخر يعمل في مكان آخر، أو استخدام مزوّدين سحابيين، ويضيف في نافذة GNOME أصلية تنزيل النماذج وعدة محادثات ومرفقات واستيرادًا وتصديرًا.
+- نعم. لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. أما مفتاح API السحابي الذي تربطه فيحاسبك عليه المزوّد نفسه.
+- لم تجد PromptQuorum تنزيلًا لـ Windows أو macOS على jeffser.com أو في README على GitHub أو على Flathub في 23 ديسمبر 2026. يُوزَّع Alpaca بصيغة Flatpak لمعماريتي aarch64 وx86_64، ويذكر SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا.
+- هل يعمل Alpaca على Ubuntu وFedora وتوزيعات Linux الأخرى؟
+- يذكر دليل تثبيت Alpaca أنه يُوزَّع عبر Flatpak وFlathub، لذا يمكن لتوزيعة مفعَّل فيها Flatpak ومستودع Flathub تثبيته. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo apt install flatpak` وإضافة مستودع Flathub وإعادة التشغيل؛ ثم شغّل `flatpak install flathub com.jeffser.Alpaca`.
+- هل أحتاج إلى تثبيت Ollama بشكل منفصل؟
+- ليس بالضرورة. بحسب الوثائق، تشغّل نسخة Ollama (Managed) برنامج Ollama بنفسها عندما يكتشف Alpaca تثبيتًا لـ Ollama أو تكون إضافة Flatpak مثبتة، وتصفها الوثائق بأنها النسخة الموصى بها. ويمكنك بدلًا من ذلك الاتصال بخادم Ollama تشغّله بنفسك أو بسحابة Ollama.
+- ما خلفيات الذكاء الاصطناعي التي تعمل مع Alpaca؟
+- Ollama (مُدار أو خارجي أو سحابي) هو الأساس. أما المزوّدون الآخرون فيُعاملون كنسخ متوافقة مع OpenAI؛ وتصنّف الوثائق ChatGPT وGemini وDeepSeek وGroq Cloud وQwen على أنها مُختبرة وتعمل، وعدة مزوّدين آخرين على أنهم غير مُختبرين أو غير متسقين.
+- هل محادثاتي في Alpaca خاصة ومشفّرة؟
+- بحسب SECURITY.md، تُخزَّن المحادثات والمرفقات ومفاتيح API ورموز الوصول محليًا في ملف SQLite3 غير مشفّر، ولا يرفع Alpaca بيانات المستخدم أو بيانات الاستخدام. أما الرسائل المرسلة إلى مزوّد سحابي فتذهب إلى ذلك المزوّد.
+- ما الترخيص الذي يستخدمه Alpaca؟
+- GPL-3.0. يتضمن ملف COPYING في المستودع رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later، وقد قُرئ كلاهما في 23 ديسمبر 2026. تصف بعض المقالات الخارجية Alpaca بترخيص MIT؛ ولم تجد PromptQuorum ترخيص MIT في أي من المصدرين.
+- هل ما زال Alpaca يُحدَّث؟
+- أحدث إصدار على GitHub هو 9.2.5 بتاريخ 3 أغسطس 2026، وآخر دفع إلى المستودع كان في 2 أكتوبر 2026، وقد قُرئ كلاهما في 23 ديسمبر 2026. وصدرت ستة إصدارات بين 19 فبراير و3 أغسطس 2026.
+- صفحة المشروع الرسمية التي تصف Alpaca بأنه عميل ذكاء اصطناعي خاص، مع ملاحظات عن الميزات والترخيص والخصوصية (بالإنجليزية).
+- https://jeffser.com/alpaca/alpaca.html
+- فهرس الوثائق: دليل التثبيت والبدء السريع والتحزيم والتكاملات (بالإنجليزية).
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed وExternal وCloud) والمزوّدون المتوافقون مع OpenAI ونسخ الصوت وإزالة الخلفية المحلية (بالإنجليزية).
+- https://jeffser.com/alpaca/installation-guide.html
+- التثبيت عبر Flatpak وFlathub وحزم AUR وNix وSnap غير الرسمية (بالإنجليزية).
+- مستودع الكود المصدري وREADME والترخيص وعدد النجوم وسجل الإصدارات (بالإنجليزية).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- ملف SECURITY.md لـ Alpaca
+- التحزيم المدعوم وقنوات التوزيع الرسمية وملاحظات معالجة البيانات (بالإنجليزية).
+- صفحة التوزيع الأساسية مع الإصدار وملاحظات الإصدار والحجم وإخلاء المسؤولية (بالإنجليزية).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance على Flathub
+- إضافة Flatpak تضيف نسخة Ollama مُدارة (بالإنجليزية).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support على Flathub
+- إضافة Flatpak لتسريع المعالجة على وحدات AMD (بالإنجليزية).
+- https://flathub.org/setup
+- كيفية تفعيل Flatpak وFlathub على Ubuntu وتوزيعات أخرى (بالإنجليزية).
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory) — الدليل الكامل لأدوات الذكاء الاصطناعي المحلي الذي ينتمي إليه هذا المقال، بما فيه إدخال Alpaca.
+- [أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama) — مقارنة أوسع لواجهات Ollama على الويب وسطح المكتب.
+- [مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — تطبيق محادثة Ollama مجاني ومفتوح المصدر بترخيص Apache-2.0 لأنظمة macOS وiOS وvisionOS.
+- [مراجعة Jan](/ar/power-local-llm/jan-review) — تطبيق محادثة مجاني ومفتوح المصدر لسطح المكتب بمحرك نماذج مدمج خاص به.
+- [مراجعة GPT4All](/ar/power-local-llm/gpt4all-review) — تطبيق محادثة مجاني ومفتوح المصدر لسطح المكتب يضم محرك استدلال محليًا خاصًا به.
+- Ollama나 클라우드 AI 모델을 쓰면서 브라우저 탭이나 터미널 대신 GNOME 네이티브 채팅 화면을 원하는 Linux 사용자, 그리고 오픈소스 Ollama 채팅 클라이언트를 비교하는 분
+- Alpaca 리뷰: Ollama용 GNOME 데스크톱 채팅 클라이언트
+- Alpaca 리뷰: Ollama용 GNOME 채팅 앱
+- Alpaca([jeffser.com/alpaca](https://jeffser.com/alpaca), 소스 코드는 [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca))는 GNOME 데스크톱용으로 만든 무료 오픈소스 GTK4/Libadwaita 채팅 클라이언트이며 Flatpak으로 배포됩니다. GitHub 저장소 설명은 "Local and online AI hub"입니다. Alpaca는 모델을 돌리는 엔진이 아니라 클라이언트입니다. 컴퓨터에서 찾은 [Ollama](https
+- Alpaca는 Ollama와 클라우드 API를 쓰는 무료 오픈소스(GPL-3.0) GTK4 채팅 클라이언트로 Flatpak으로 설치합니다. 기능, 개인정보, 대안을 정리했습니다.
+- **Alpaca는 Flathub가 Linux용 Flatpak으로 배포하는 무료 오픈소스(GPL-3.0) GTK4 채팅 클라이언트로, Ollama를 실행하거나 연결하며 직접 발급한 키로 OpenAI 호환 클라우드 API도 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 Windows나 macOS용 다운로드를 찾지 못했습니다.**
+- Alpaca는 Ollama를 통한 로컬 AI와 OpenAI 호환 클라우드 API로 동작하는 GNOME 데스크톱용 무료 오픈소스 채팅 앱입니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 구독, 유료 요금제, 앱 내 구매를 찾지 못했습니다.
+- 라이선스: GPL-3.0이며 소스 코드는 GitHub에 공개되어 있음
+- 연결 대상: Ollama(관리형, 외부, 클라우드)와 직접 발급한 API 키로 쓰는 OpenAI 호환 서비스
+- 설치: Flathub에서 설치하며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힘
+- 개인정보: SECURITY.md에 따르면 채팅, API 키, 토큰이 암호화되지 않은 로컬 SQLite3 파일에 저장됨
+- Alpaca는 Flathub에서 Flatpak으로 배포되는 무료 오픈소스(GPL-3.0) GTK4/Libadwaita 채팅 클라이언트로, Ollama를 관리하거나 연결하며 OpenAI 호환 클라우드 API도 쓸 수 있습니다.
+- 브라우저 탭이나 터미널에서 Ollama와 대화하는 대신, 여러 대화와 문서·이미지·오디오 첨부, 모델 다운로드를 갖춘 GNOME 네이티브 앱을 쓸 수 있습니다. Alpaca는 컴퓨터에서 찾은 Ollama를 실행하거나, 다른 곳의 Ollama에 연결하거나, 직접 발급한 키로 클라우드 서비스를 쓸 수 있습니다.
+- Flathub는 aarch64와 x86_64용 빌드를 제공합니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 Windows, macOS, 모바일용 다운로드를 찾지 못했습니다
+- Flathub의 요약 데이터에 따르면 Flatpak은 다운로드 약 714 MiB, 설치 후 약 2.1 GiB입니다
+- 저장소에는 ${ST.ko('alpaca', 'bare')}개가 넘는 GitHub 스타가 있고, Flathub 통계 API는 2026년 12월 23일에 누적 설치 393,298건을 보여 주었습니다
+- 채팅 외에도 문서에는 로컬 음성 인식(OpenAI Whisper), 음성 합성(Kokoro), 배경 제거, 내장 웹 브라우저가 나옵니다
+- PromptQuorum은 Alpaca를 직접 써 보지 않았습니다. 아래 내용은 프로젝트의 문서, README, SECURITY.md, Flathub 등록 페이지에 근거합니다
+- Alpaca의 [프로젝트 페이지](https://jeffser.com/alpaca)는 이를 "a private AI client"라고 부릅니다. [README](https://github.com/Jeffser/Alpaca)는 "an Ollama client where you can manage and chat with multiple models", "an easy and beginner friendly way of interacting with local AI"라고 설명하고, 저장소 설명은 "Local and online AI h
+- 핵심 기능: 모델 백엔드에 요청을 보내고 응답을 보여 주는 GTK4/Libadwaita 네이티브 채팅 화면
+- 인스턴스: [문서](https://jeffser.com/alpaca/sections/instances.html)에 따르면 한 번에 하나의 인스턴스만 활성화됩니다. Ollama (Managed)는 Alpaca가 찾은 Ollama나 Flatpak 확장 기능의 Ollama를 실행하며, 문서는 이를 권장 인스턴스로 설명합니다
+- 그 밖의 Ollama 인스턴스: Ollama (External)는 직접 운영하는 Ollama 서버에 연결하며 문서는 Docker를 제안합니다. Ollama (Cloud)에는 Ollama 계정의 API 키가 필요합니다
+- 클라우드 서비스: OpenAI 호환 인스턴스입니다. 문서는 OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud, Qwen (DashScope)을 테스트를 마치고 동작하는 것으로, Anthropic, OpenRouter, Fireworks AI, Mistral AI, Llama API를 "inconsistent functionality"로, 나머지를 미테스트로 표시합니다
+- 개발자: [GitHub](https://github.com/Jeffser)에서 Jeffser라는 이름으로 공개하는 메인테이너 한 명입니다. Flathub는 개발자를 Jeffry Samuel Eduarte Rojas로 표기합니다
+- 독립성: README와 Flathub 등록 페이지 모두 이 프로젝트가 Ollama와 관련이 없다고 밝힙니다
+- 아래 기능은 [README](https://github.com/Jeffser/Alpaca)와 [문서](https://jeffser.com/alpaca/alpaca.html)를 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 기능들을 테스트하지 않았습니다.
+- **모델 관리** — 앱 안에서 Ollama 모델을 내려받고 삭제하고, 프로필 이미지를 지정하며, Ollama 인스턴스에서는 기존 모델이나 GGUF 파일로 맞춤 모델을 만들 수 있습니다
+- **채팅** — 한 대화에서 여러 모델 사용, 폴더, 템플릿, 대화 복제, 메시지 편집·삭제·복사, (모델 응답의 경우) 다시 생성을 지원합니다
+- **첨부** — 텍스트, Markdown, PDF, ODT, DOCX, PPTX 문서, 코드 파일, YouTube 자막, 웹사이트 텍스트, 오디오·비디오 받아쓰기, 이미지(이미지는 비전을 지원하는 모델이 필요)를 지원합니다
+- **도구와 활동** — 호환되는 모델에서는 웹 검색, 터미널, 배경 제거를 쓸 수 있습니다. 내장 미니 앱으로는 웹 브라우저, 카메라, LaTeX 편집기, 코드 편집기와 실행기, 받아쓰기 도구, Live Chat이 있습니다
+- **음성** — OpenAI Whisper로 음성 인식, Kokoro로 음성 합성을 하며, 문서에 따르면 둘 다 공식 Flatpak에 포함됩니다. 채팅은 팟캐스트 .wav 파일로 내보낼 수 있습니다
+- **응답 표시** — 구문 강조가 있는 코드 블록(복사, 다운로드, 편집, 실행), xlsx로 내보낼 수 있는 표, 렌더링된 LaTeX 수식
+- **가져오기와 내보내기** — 채팅은 다시 가져올 수 있는 .db 파일, Markdown(Obsidian 방식 포함), JSON으로 내보낼 수 있습니다
+- **Quick Ask** — 키보드 단축키로, 또는 GNOME 설정에서 켠 뒤 GNOME 검색에서 여는 임시 채팅 창입니다
+- **언어** — README의 번역자 표에는 일본어, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어, 중국어 간체, 아랍어를 포함해 24개 언어가 있지만 한국어는 없습니다. 문서에 따르면 공식 Flatpak의 Kokoro 음성에는 현재 일본어와 표준 중국어가 없습니다
+- 비전, 도구, 사고 블록은 Alpaca가 아니라 고른 모델에 따라 달라집니다. 문서는 YouTube와 웹사이트 첨부가 해당 사이트가 바뀌면 깨질 수 있다고 경고하며, 보내기 전에 출력을 확인하라고 안내합니다.
+- **Alpaca는 Flathub에서 Flatpak으로 설치하며, 그래픽 앱 스토어나 터미널 명령 한 줄로 할 수 있습니다.** Alpaca의 [설치 가이드](https://jeffser.com/alpaca/installation-guide.html)는 공식적으로 Flatpak과 Flathub로 배포한다고 밝힙니다. Flatpak이 없는 배포판은 [Flathub 설정 가이드](https://flathub.org/setup)에 나온 대로 먼저 Flatpak과 Flathub 저장소를 설정해야 합니다.
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)의 설치 버튼
+- `flatpak install flathub com.jeffser.Alpaca`
+- 확장 기능 [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 확장 기능 [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux(AUR), Nix, Snap용 패키지도 있지만 설치 가이드는 공식적으로 관리되지 않으며 무결성이 보장되지 않는다고 밝히고, [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)는 공식 배포 채널을 GitHub Releases와 Flathub로만 명시합니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내합니다. PromptQuorum은 2026년 12
+- 데스크톱 채팅 클라이언트(GTK4/Libadwaita)
+- 하이브리드: 로컬 Ollama 또는 클라우드 API
+- Linux(Flatpak: aarch64, x86_64)
+- 다운로드 714 MiB, 설치 후 2.1 GiB
+- 2026년 12월 23일에 [GitHub 릴리스](https://github.com/Jeffser/Alpaca/releases), [저장소](https://github.com/Jeffser/Alpaca), [Flathub 등록 페이지](https://flathub.org/apps/com.jeffser.Alpaca), Flathub [통계](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)에서 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스(9.2.0~9.2.5)가
+- Alpaca는 무료로 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 프로젝트 페이지는 모델이 인터넷에 직접 접근하지 않으며 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다.
+- 라이선스: GPL-3.0입니다. 저장소의 COPYING 파일은 GNU General Public License 3판이며 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있습니다. 일부 제3자 기사는 Alpaca를 MIT 라이선스라고 설명하지만, PromptQuorum은 두 출처 어디에서도 MIT를 찾지 못했습니다
+- 저장: [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)에 따르면 사용자 데이터는 암호화되지 않은 SQLite3(.db) 파일에 저장되며, 채팅 메타데이터, 메시지, 첨부 파일, API 키, 베어러 토큰, 모델 메타데이터, 설정이 들어 있습니다
+- 텔레메트리: SECURITY.md는 Alpaca가 사용자 데이터나 사용 데이터를 인터넷에 업로드하지 않는다고 밝힙니다
+- 네트워크 통신: 클라우드 서비스나 Ollama 클라우드는 보낸 메시지를 받고, 웹 검색 도구, 내장 브라우저, 웹사이트·YouTube 첨부는 인터넷에서 페이지를 가져옵니다. 브라우저의 검색 엔진은 Startpage, DuckDuckGo, Google 또는 직접 지정한 엔진으로 설정할 수 있습니다
+- 운영 주체: PromptQuorum은 jeffser.com, GitHub 저장소, Flathub에서 회사 이름, 사업자 정보, 개인정보 처리방침을 찾지 못했습니다. README는 이 프로젝트가 Ollama와 전혀 관련이 없다("not affiliated at all with Ollama")고, 모델이 만든 코드로 인한 손해에 개발자가 책임지지 않는다고 밝힙니다
+- 법률, 규정 준수, 데이터 소재지에 관한 결정이 Alpaca의 책임 주체에 달려 있다면, PromptQuorum은 2026년 12월 23일에 회사나 관할권을 확인하지 못했습니다. 의존하기 전에 프로젝트의 [GitHub 이슈](https://github.com/Jeffser/Alpaca/issues)에서 직접 확인하세요.
+- Alpaca가 맞는지는 Linux를 쓰는지, 네이티브 앱 뒤에서 Ollama나 클라우드 모델을 쓰고 싶은지, 회사나 개인정보 처리방침이 표시되지 않은 1인 개발 프로젝트를 받아들일 수 있는지에 달려 있습니다.
+- Linux를 쓰며 브라우저 탭이나 터미널 대신 Ollama용 GNOME 네이티브 채팅 앱을 원하는 경우
+- 모델 다운로드, 문서·이미지·오디오 첨부, 채팅 내보내기를 한 앱에서 하고 싶은 경우
+- Flathub로 설치할 수 있는 무료 GPL-3.0 소프트웨어를 원하는 경우
+- 암호화되지 않은 로컬 채팅 저장을 받아들이거나, 기기 디스크를 직접 암호화하는 경우
+- Windows나 macOS를 쓰는 경우. PromptQuorum은 2026년 12월 23일에 어느 쪽 다운로드도 찾지 못했습니다
+- 공식 개인정보 처리방침이나 이름이 밝혀진 회사가 필요한 경우
+- 1인용 데스크톱 앱이 아니라 팀을 위한 다중 사용자 웹 화면을 원하는 경우
+- 모바일 앱이 필요한 경우. Alpaca는 데스크톱 앱입니다
+- Alpaca는 Ollama용 오픈소스 채팅 클라이언트 중 하나입니다. 웹 화면을 포함한 더 폭넓은 프런트엔드는 [Ollama 최고의 프런트엔드](/ko/prompt-bites/best-frontend-for-ollama)를, 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — macOS, iOS, visionOS용 무료 오픈소스(Apache-2.0) 채팅 앱으로, 직접 호스팅한 Ollama 서버에만 연결합니다. Alpaca와 가장 비슷하지만 Apple 플랫폼용입니다. [Enchanted 리뷰](/ko/power-local-llm/enchanted-review)를 참고하세요.
+- **[Jan](https://jan.ai)** — Windows, macOS, Linux용 무료 오픈소스 데스크톱 채팅 앱으로, 자체 내장 모델 엔진에 더해 Ollama와 클라우드 API를 지원합니다. [Jan 리뷰](/ko/power-local-llm/jan-review)를 참고하세요.
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Windows, macOS, Linux용 무료 오픈소스 데스크톱 채팅 앱으로, 자체 로컬 추론 엔진을 포함합니다. 이 [리뷰](/ko/power-local-llm/gpt4all-review)는 최근 업스트림 업데이트를 2025년 5월 27일로 기록합니다.
+- **[Msty](https://msty.app)** — Windows, macOS, Linux용 데스크톱 채팅 앱으로, 무료 요금제가 있으며 Ollama와 여러 클라우드 서비스에 연결합니다. 오픈소스는 아닙니다. [Msty 리뷰](/ko/power-local-llm/msty-review)를 참고하세요.
+- 이 목록이 전부는 아닙니다. [로컬 AI 디렉터리](/ko/directory)에는 Alpaca 자체 항목을 포함해 정기적으로 갱신되는 전체 카탈로그가 있습니다.
+- Alpaca는 Ollama용 GUI인가요? Ollama와 무엇이 다른가요?
+- Ollama는 모델을 실행하고, Alpaca는 그 위의 그래픽 채팅 클라이언트입니다. 프로젝트 문서에 따르면 Alpaca는 찾아낸 Ollama를 실행하거나, 다른 곳에서 돌아가는 Ollama에 연결하거나, 클라우드 서비스를 쓸 수 있으며, GNOME 네이티브 창에서 모델 다운로드, 여러 채팅, 첨부, 가져오기·내보내기를 제공합니다.
+- 네. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 연결하는 클라우드 API 키는 해당 서비스에서 요금을 청구합니다.
+- Alpaca는 Windows나 macOS에서 실행되나요?
+- PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub README, Flathub에서 Windows나 macOS용 다운로드를 찾지 못했습니다. Alpaca는 aarch64와 x86_64용 Flatpak으로 배포되며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힙니다.
+- Alpaca는 Ubuntu, Fedora 등 다른 Linux 배포판에서 쓸 수 있나요?
+- Alpaca의 설치 가이드는 Flatpak과 Flathub로 배포한다고 밝히므로, Flatpak과 Flathub 저장소가 켜진 배포판이라면 설치할 수 있습니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내하며, 그 뒤 `flatpak install flathub com.jeffser.Alpaca`를 실행합니다.
+- 꼭 그렇지는 않습니다. 문서에 따르면 Alpaca가 Ollama 설치를 찾았거나 Flatpak 확장 기능이 설치되어 있으면 Ollama (Managed) 인스턴스가 Ollama를 직접 실행하며, 이를 권장 인스턴스로 설명합니다. 직접 운영하는 Ollama 서버나 Ollama 클라우드에 연결할 수도 있습니다.
+- Alpaca에서 어떤 AI 백엔드가 동작하나요?
+- 주된 백엔드는 Ollama(관리형, 외부, 클라우드)입니다. 다른 서비스는 OpenAI 호환 인스턴스로 처리되며, 문서는 ChatGPT, Gemini, DeepSeek, Groq Cloud, Qwen을 테스트를 마치고 동작하는 것으로, 그 밖의 여러 서비스를 미테스트 또는 일관성 없는 것으로 표시합니다.
+- Alpaca의 채팅은 비공개이고 암호화되나요?
+- SECURITY.md에 따르면 채팅, 첨부, API 키, 베어러 토큰은 암호화되지 않은 SQLite3 파일에 로컬로 저장되며, Alpaca는 사용자 데이터나 사용 데이터를 업로드하지 않습니다. 클라우드 서비스로 보낸 메시지는 해당 서비스로 전달됩니다.
+- GPL-3.0입니다. 저장소의 COPYING 파일에는 GNU General Public License 3판이 들어 있고 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있으며, 둘 다 2026년 12월 23일에 읽었습니다. 일부 제3자 기사는 MIT 라이선스라고 쓰지만, PromptQuorum은 두 출처 어디에서도 MIT 라이선스를 찾지 못했습니다.
+- GitHub의 최신 릴리스는 2026년 8월 3일의 9.2.5이고, 저장소의 마지막 푸시는 2026년 10월 2일이며, 둘 다 2026년 12월 23일에 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스가 나왔습니다.
+- README의 번역자 표에는 2026년 12월 23일에 읽은 기준으로 24개 언어가 있지만 한국어 행은 없었습니다. 번역 표에 한국어가 없다는 점만 확인했으며, 실제 앱에서 한국어가 어떻게 표시되는지는 PromptQuorum이 직접 확인하지 않았습니다.
+- Alpaca를 프라이빗 AI 클라이언트로 소개하는 공식 프로젝트 페이지로, 기능, 라이선스, 개인정보 관련 설명이 있습니다(영어).
+- https://jeffser.com/alpaca/alpaca.html
+- 문서 색인: 설치 가이드, 빠른 시작, 패키징, 연동(영어).
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed, External, Cloud), OpenAI 호환 서비스, 로컬 음성·배경 제거 인스턴스(영어).
+- https://jeffser.com/alpaca/installation-guide.html
+- Flatpak과 Flathub 설치, 비공식 AUR, Nix, Snap 패키지(영어).
+- 소스 코드 저장소, README, 라이선스, 스타 수, 릴리스 기록(영어).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- 지원되는 패키징, 공식 배포 채널, 데이터 처리 관련 설명(영어).
+- 버전, 릴리스 노트, 크기, 면책 조항이 있는 주요 배포 페이지(영어).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Flathub의 Alpaca Ollama Instance
+- 관리형 Ollama 인스턴스를 추가하는 Flatpak 확장 기능(영어).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Flathub의 Alpaca AMD Support
+- AMD GPU 가속을 위한 Flatpak 확장 기능(영어).
+- https://flathub.org/setup
+- Ubuntu 등에서 Flatpak과 Flathub를 켜는 방법(영어).
+- [로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그로, Alpaca 항목도 있습니다.
+- [Ollama 최고의 프런트엔드](/ko/prompt-bites/best-frontend-for-ollama) — 웹과 데스크톱 Ollama 프런트엔드를 더 폭넓게 비교합니다.
+- [Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — macOS, iOS, visionOS용 무료 오픈소스(Apache-2.0) Ollama 채팅 앱.
+- [Jan 리뷰](/ko/power-local-llm/jan-review) — 자체 내장 모델 엔진을 갖춘 무료 오픈소스 데스크톱 채팅 앱.
+- [GPT4All 리뷰](/ko/power-local-llm/gpt4all-review) — 자체 로컬 추론 엔진을 포함한 무료 오픈소스 데스크톱 채팅 앱.
+
+## 2026-12-23 (vs origin/main)
+- Linux users who run Ollama or cloud AI models and want a native GNOME chat interface instead of a browser tab or terminal, and anyone comparing open-source Ollama chat clients
+- Alpaca Review: GNOME Desktop Chat Client for Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), source code at [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) is a free, open-source GTK4/Libadwaita chat client for the GNOME desktop, distributed as a Flatpak. Its GitHub description reads "Local and online AI hub". It is a
+- Alpaca is a free, open-source (GPL-3.0) GTK4 chat GUI for Ollama and cloud APIs, installed as a Flatpak. Features, privacy notes, alternatives.
+- **Alpaca is a free, open-source (GPL-3.0) GTK4 chat client that Flathub distributes as a Flatpak for Linux: it starts or connects to Ollama, or uses OpenAI-compatible cloud APIs with your own key, and PromptQuorum found no Windows or macOS download on 23 December 2026.**
+- Alpaca is a free, open-source chat app for the GNOME desktop that works with local AI through Ollama and with OpenAI-compatible cloud APIs. PromptQuorum found no subscription, paid tier or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026.
+- License: GPL-3.0, with the source code public on GitHub
+- Backends: Ollama (managed, external or Ollama\'s cloud) and OpenAI-compatible providers with your own API key
+- Install: from Flathub; the project\'s SECURITY.md says only Flatpak is officially supported
+- Privacy: chats, API keys and tokens are kept unencrypted in a local SQLite3 file, according to SECURITY.md
+- Alpaca is a free, open-source (GPL-3.0) GTK4/Libadwaita chat client, packaged as a Flatpak on Flathub, that manages or connects to Ollama and can also use OpenAI-compatible cloud APIs.
+- Instead of chatting with Ollama in a browser tab or a terminal, you get a native GNOME app with several conversations, document, image and audio attachments, and model downloads built in. Alpaca can start an Ollama it finds on your computer, connect to one elsewhere, or use a cloud provider with you
+- Flathub lists builds for aarch64 and x86_64; PromptQuorum found no Windows, macOS or mobile download on jeffser.com, GitHub or Flathub on 23 December 2026
+- The Flatpak is about 714 MiB to download and 2.1 GiB installed, according to Flathub\'s summary data
+- The repository has more than ${ST.en('alpaca', 'bare')} GitHub stars, and Flathub's statistics API listed 393,298 installs in total on 23 December 2026
+- Beyond chat, the documentation lists local speech-to-text (OpenAI Whisper), text-to-speech (Kokoro), a background remover and a built-in web browser
+- PromptQuorum did not test Alpaca hands-on; the statements below come from the project\'s documentation, README, SECURITY.md and Flathub listing
+- Alpaca\'s [project page](https://jeffser.com/alpaca) calls it "a private AI client". Its [README](https://github.com/Jeffser/Alpaca) describes "an Ollama client where you can manage and chat with multiple models" and "an easy and beginner friendly way of interacting with local AI", and the repositor
+- Core function: a native GTK4/Libadwaita chat interface that sends requests to a model backend and renders the reply
+- Instances: the [documentation](https://jeffser.com/alpaca/sections/instances.html) says one instance is active at a time; Ollama (Managed) runs an Ollama that Alpaca detects, or the one from the Flatpak extension, and the documentation calls it the recommended instance
+- Other Ollama instances: Ollama (External) connects to an Ollama server you run yourself, with Docker suggested in the documentation, and Ollama (Cloud) needs an API key from an Ollama account
+- Cloud providers: OpenAI-compatible instances; the documentation marks OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud and Qwen (DashScope) as tested and working, Anthropic, OpenRouter, Fireworks AI, Mistral AI and Llama API as "inconsistent functionality", and the rest as untested
+- Developer: a single maintainer who publishes under the name Jeffser on [GitHub](https://github.com/Jeffser); Flathub lists the developer as Jeffry Samuel Eduarte Rojas
+- Independence: the README and the Flathub listing both state that the project is not affiliated with Ollama
+- The features below come from the [README](https://github.com/Jeffser/Alpaca) and the [documentation](https://jeffser.com/alpaca/alpaca.html), read on 23 December 2026. PromptQuorum has not tested them.
+- **Model manager** — pull and delete Ollama models in the app, set profile pictures, and create custom models from an existing model or a GGUF file on Ollama instances
+- **Chats** — several models in one conversation, folders, templates, duplicated chats, and edit, delete, copy or (for model replies) regenerate on messages
+- **Attachments** — text, Markdown, PDF, ODT, DOCX and PPTX documents, code files, YouTube captions, website text, audio and video transcripts, and images (images need a model with vision)
+- **Tools and activities** — for compatible models, web search, a terminal and a background remover; built-in mini-apps include a web browser, camera, LaTeX editor, code editor and runner, transcriber and Live Chat
+- **Voice** — speech-to-text with OpenAI Whisper and text-to-speech with Kokoro, both included in the official Flatpak per the documentation; a chat can be exported as a podcast .wav file
+- **Replies** — code blocks with syntax highlighting plus copy, download, edit and run, tables that export as xlsx, and rendered LaTeX equations
+- **Import and export** — chats export as an importable .db file, Markdown (also Obsidian style) or JSON
+- **Quick Ask** — a short-lived chat window opened with a keyboard shortcut or, once enabled in GNOME settings, from GNOME search
+- **Languages** — the README\'s translators table lists 24 languages, including Japanese, German, French, Spanish, Brazilian Portuguese, Simplified Chinese and Arabic, but no Korean; the documentation says the official Flatpak\'s Kokoro voices currently lack Japanese and Mandarin Chinese
+- Vision, tools and thinking blocks depend on the model you pick, not on Alpaca. The documentation warns that YouTube and website attachments can break when those sites change and tells users to check the output before sending.
+- **Alpaca installs as a Flatpak from Flathub, through a graphical app store or with one terminal command.** Alpaca\'s [installation guide](https://jeffser.com/alpaca/installation-guide.html) says it is distributed officially through Flatpak and Flathub; a distribution without Flatpak needs Flatpak an
+- Install button on [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama) extension
+- [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD) extension
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Packages for Arch Linux (AUR), Nix and Snap exist, but the installation guide says they are not maintained officially and that their integrity is not guaranteed, and [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) names GitHub Releases and Flathub as the only official channels
+- 9.2.5, released 3 August 2026
+- 2 October 2026 (last repository push)
+- Desktop chat client (GTK4/Libadwaita)
+- Hybrid: local Ollama or cloud APIs
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB download, 2.1 GiB installed
+- Read on 23 December 2026 from the [GitHub releases](https://github.com/Jeffser/Alpaca/releases), the [repository](https://github.com/Jeffser/Alpaca), the [Flathub listing](https://flathub.org/apps/com.jeffser.Alpaca) and Flathub\'s [statistics](https://flathub.org/api/v2/stats/com.jeffser.Alpaca). S
+- Alpaca is free to use: PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. The project page states that models have no direct internet access and that the app works offline once a model has been downloaded.
+- License: GPL-3.0. The repository\'s COPYING file is the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later; some third-party articles describe Alpaca as MIT-licensed, and PromptQuorum found MIT in neither source
+- Storage: according to [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), user data is kept in an unencrypted SQLite3 (.db) file that holds chat metadata, messages, attachments, API keys, bearer tokens, model metadata and preferences
+- Telemetry: SECURITY.md states that Alpaca does not upload user data or usage data to the internet
+- Network traffic: a cloud provider or Ollama\'s cloud receives the messages you send to it, and the web-search tool, the built-in browser and website or YouTube attachments fetch pages from the internet; the browser\'s search engine can be set to Startpage, DuckDuckGo, Google or a custom one
+- Maker: PromptQuorum found no company name, imprint or privacy policy on jeffser.com, the GitHub repository or Flathub; the README states the project is "not affiliated at all with Ollama" and that the developer is not responsible for damage caused by code a model produces
+- If a legal, compliance or data-residency decision depends on who is responsible for Alpaca, PromptQuorum could not verify a company or jurisdiction on 23 December 2026. Confirm directly through the project\'s [GitHub issues](https://github.com/Jeffser/Alpaca/issues) before relying on it.
+- Whether Alpaca fits depends on whether you run Linux, want Ollama or cloud models behind a native app, and are comfortable with a one-developer project that has no stated company or privacy policy.
+- You run Linux and want a native GNOME chat app instead of a browser tab or a terminal for Ollama
+- You want model downloads, document, image and audio attachments, and chat export in one app
+- You want free GPL-3.0 software that installs from Flathub
+- You are fine with unencrypted local chat storage, or you keep your device\'s disk encrypted yourself
+- You run Windows or macOS; PromptQuorum found no download for either on 23 December 2026
+- You need a formal privacy policy or a named company behind the tool
+- You want a multi-user web interface for a team rather than a single-user desktop app
+- You need a mobile app; Alpaca is a desktop app
+- Alpaca is one of several open-source chat clients for Ollama. For a wider selection of frontends, including web interfaces, see [Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama), and for the full catalog the [Local AI Directory](/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — a free, Apache-2.0, open-source chat app for macOS, iOS and visionOS that connects only to a self-hosted Ollama server; the closest match to Alpaca, but for Apple platforms. See the [Enchanted review](/power-local-llm/enchanted-review).
+- **[Jan](https://jan.ai)** — a free, open-source desktop chat app for Windows, macOS and Linux with its own built-in model engine as well as Ollama and cloud-API support. See the [Jan review](/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — a free, open-source desktop chat app for Windows, macOS and Linux that bundles its own local inference engine. Its [review](/power-local-llm/gpt4all-review) records the last upstream update as 27 May 2025.
+- **[Msty](https://msty.app)** — a desktop chat app for Windows, macOS and Linux with a free tier that connects to Ollama and several cloud providers; it is closed source. See the [Msty review](/power-local-llm/msty-review).
+- This is not an exhaustive list; the [Local AI Directory](/directory) has the full, regularly updated catalog, including Alpaca\'s own entry.
+- Is Alpaca a GUI for Ollama, and how does it differ from Ollama?
+- Ollama runs the models; Alpaca is a graphical chat client on top of it. According to the project\'s documentation, Alpaca can start an Ollama it detects, connect to one running elsewhere, or use cloud providers, and it adds model downloads, several chats, attachments and import/export in a native GN
+- Yes. PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. A cloud API key you connect is billed by that provider.
+- PromptQuorum found no Windows or macOS download on jeffser.com, the GitHub README or Flathub on 23 December 2026. Alpaca is distributed as a Flatpak for aarch64 and x86_64, and the project\'s SECURITY.md says only Flatpak is officially supported.
+- Does Alpaca work on Ubuntu, Fedora and other Linux distributions?
+- Alpaca\'s installation guide says it is distributed through Flatpak and Flathub, so a distribution with Flatpak and the Flathub repository enabled can install it. On Ubuntu, Flathub\'s setup guide lists `sudo apt install flatpak`, adding the Flathub repository and a restart; then run `flatpak instal
+- Do I need to install Ollama separately?
+- Not necessarily. The documentation says the Ollama (Managed) instance runs Ollama itself when Alpaca detects an Ollama installation or the Flatpak extension is installed, and calls it the recommended instance. You can instead connect to an Ollama server you run yourself or to Ollama\'s cloud.
+- Ollama (managed, external or cloud) is the main one. Other providers are handled as OpenAI-compatible instances; the documentation marks ChatGPT, Gemini, DeepSeek, Groq Cloud and Qwen as tested and working, and several others as untested or inconsistent.
+- Are my chats in Alpaca private and encrypted?
+- According to SECURITY.md, chats, attachments, API keys and bearer tokens are stored locally in an unencrypted SQLite3 file, and Alpaca does not upload user or usage data. Messages sent to a cloud provider go to that provider.
+- Which license does Alpaca use?
+- GPL-3.0. The repository\'s COPYING file contains the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later, both read on 23 December 2026. Some third-party articles call Alpaca MIT-licensed; PromptQuorum found no MIT license in either source.
+- Is Alpaca still being updated?
+- The latest GitHub release is 9.2.5 from 3 August 2026, and the last push to the repository was on 2 October 2026, both read on 23 December 2026. Six releases appeared between 19 February and 3 August 2026.
+- https://jeffser.com/alpaca/alpaca.html
+- Documentation index: installation guide, quick start, packaging and integrations.
+- https://jeffser.com/alpaca/sections/instances.html
+- Alpaca documentation: Instances
+- Ollama (Managed, External, Cloud), OpenAI-compatible providers and local speech and background-removal instances.
+- https://jeffser.com/alpaca/installation-guide.html
+- Alpaca installation guide
+- Flatpak and Flathub installation, and the unofficial AUR, Nix and Snap packages.
+- Source repository, README, license, star count and release history.
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Supported packaging, official distribution channels and data-handling notes.
+- Primary distribution listing with version, release notes, size and disclaimer.
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance on Flathub
+- Flatpak extension that adds a managed Ollama instance.
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support on Flathub
+- Flatpak extension for GPU acceleration with AMD GPUs.
+- https://flathub.org/setup
+- How to enable Flatpak and Flathub on Ubuntu and other distributions.
+- [Local AI Directory](/directory) — the full catalog of local AI tools this article belongs to, including Alpaca\'s directory entry.
+- [Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama) — a wider comparison of Ollama frontends, web and desktop.
+- [Enchanted Review](/power-local-llm/enchanted-review) — a free, Apache-2.0, open-source Ollama chat app for macOS, iOS and visionOS.
+- Linux-Nutzer, die Ollama oder Cloud-KI-Modelle betreiben und eine native GNOME-Chat-Oberfläche statt eines Browser-Tabs oder Terminals möchten, sowie alle, die quelloffene Ollama-Chat-Clients vergleichen
+- Alpaca Review: GNOME-Desktop-Chat-Client für Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), Quellcode unter [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) ist ein kostenloser, quelloffener GTK4/Libadwaita-Chat-Client für den GNOME-Desktop, der als Flatpak verteilt wird. Die GitHub-Beschreibung lautet „Local and onli
+- Alpaca ist ein kostenloser, quelloffener GTK4-Chat-Client (GPL-3.0) für Ollama und Cloud-APIs, per Flatpak. Funktionen, Datenschutz, Alternativen.
+- **Alpaca ist ein kostenloser, quelloffener (GPL-3.0) GTK4-Chat-Client, den Flathub als Flatpak für Linux verteilt: Er startet Ollama oder verbindet sich damit oder nutzt OpenAI-kompatible Cloud-APIs mit eigenem Schlüssel; PromptQuorum fand am 23. Dezember 2026 keinen Windows- oder macOS-Download.**
+- Alpaca ist eine kostenlose, quelloffene Chat-App für den GNOME-Desktop, die lokale KI über Ollama und OpenAI-kompatible Cloud-APIs nutzt. PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder ein Abonnement noch eine kostenpflichtige Stufe noch In-App-Käufe.
+- Lizenz: GPL-3.0, Quellcode öffentlich auf GitHub
+- Backends: Ollama (verwaltet, extern oder Ollama-Cloud) und OpenAI-kompatible Anbieter mit eigenem API-Schlüssel
+- Installation: über Flathub; laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt
+- Datenschutz: Chats, API-Schlüssel und Tokens liegen laut SECURITY.md unverschlüsselt in einer lokalen SQLite3-Datei
+- Alpaca ist ein kostenloser, quelloffener (GPL-3.0) GTK4/Libadwaita-Chat-Client, als Flatpak auf Flathub verpackt, der Ollama verwaltet oder sich damit verbindet und auch OpenAI-kompatible Cloud-APIs nutzen kann.
+- Statt mit Ollama in einem Browser-Tab oder im Terminal zu chatten, erhalten Sie eine native GNOME-App mit mehreren Unterhaltungen, Dokument-, Bild- und Audio-Anhängen und eingebauten Modell-Downloads. Alpaca kann einen auf Ihrem Rechner gefundenen Ollama starten, sich mit einem anderswo laufenden ve
+- Flathub führt Builds für aarch64 und x86_64; PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub keinen Download für Windows, macOS oder Mobilgeräte
+- Das Flatpak umfasst laut den Zusammenfassungsdaten von Flathub rund 714 MiB Download und 2,1 GiB installiert
+- Das Repository hat mehr als ${ST.de('alpaca', 'bare')} GitHub-Sterne, und die Statistik-API von Flathub nannte am 23. Dezember 2026 insgesamt 393.298 Installationen
+- Über den Chat hinaus nennt die Dokumentation lokale Spracherkennung (OpenAI Whisper), Sprachausgabe (Kokoro), einen Hintergrundentferner und einen eingebauten Webbrowser
+- PromptQuorum hat Alpaca nicht praktisch getestet; die folgenden Angaben stammen aus Dokumentation, README, SECURITY.md und Flathub-Eintrag des Projekts
+- Die [Projektseite](https://jeffser.com/alpaca) nennt Alpaca „a private AI client“. Die [README](https://github.com/Jeffser/Alpaca) beschreibt „an Ollama client where you can manage and chat with multiple models“ und „an easy and beginner friendly way of interacting with local AI“, und die Repository
+- Kernfunktion: eine native GTK4/Libadwaita-Chat-Oberfläche, die Anfragen an ein Modell-Backend schickt und die Antwort darstellt
+- Instanzen: Laut [Dokumentation](https://jeffser.com/alpaca/sections/instances.html) ist jeweils eine Instanz aktiv; Ollama (Managed) startet einen von Alpaca erkannten Ollama oder den aus der Flatpak-Erweiterung, und die Dokumentation nennt sie die empfohlene Instanz
+- Weitere Ollama-Instanzen: Ollama (External) verbindet sich mit einem selbst betriebenen Ollama-Server, wobei die Dokumentation Docker vorschlägt; Ollama (Cloud) braucht einen API-Schlüssel eines Ollama-Kontos
+- Cloud-Anbieter: OpenAI-kompatible Instanzen; die Dokumentation markiert OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud und Qwen (DashScope) als getestet und funktionsfähig, Anthropic, OpenRouter, Fireworks AI, Mistral AI und Llama API als „inconsistent functionality“, den Rest als ungetestet
+- Entwickler: ein einzelner Maintainer, der unter dem Namen Jeffser auf [GitHub](https://github.com/Jeffser) veröffentlicht; Flathub nennt als Entwickler Jeffry Samuel Eduarte Rojas
+- Unabhängigkeit: README und Flathub-Eintrag stellen beide klar, dass das Projekt nicht mit Ollama verbunden ist
+- Die folgenden Funktionen stammen aus der [README](https://github.com/Jeffser/Alpaca) und der [Dokumentation](https://jeffser.com/alpaca/alpaca.html), gelesen am 23. Dezember 2026. PromptQuorum hat sie nicht getestet.
+- **Modellverwaltung** — Ollama-Modelle in der App laden und löschen, Profilbilder setzen und bei Ollama-Instanzen eigene Modelle aus einem vorhandenen Modell oder einer GGUF-Datei erstellen
+- **Chats** — mehrere Modelle in einer Unterhaltung, Ordner, Vorlagen, duplizierte Chats sowie Bearbeiten, Löschen, Kopieren oder (bei Modellantworten) Neu-Generieren von Nachrichten
+- **Anhänge** — Text-, Markdown-, PDF-, ODT-, DOCX- und PPTX-Dokumente, Code-Dateien, YouTube-Untertitel, Webseitentext, Audio- und Video-Transkripte sowie Bilder (Bilder erfordern ein Modell mit Bildverständnis)
+- **Werkzeuge und Aktivitäten** — für kompatible Modelle Websuche, ein Terminal und ein Hintergrundentferner; zu den eingebauten Mini-Apps gehören Webbrowser, Kamera, LaTeX-Editor, Code-Editor und -Runner, Transkriptor und Live Chat
+- **Sprache** — Spracherkennung mit OpenAI Whisper und Sprachausgabe mit Kokoro, laut Dokumentation beide im offiziellen Flatpak enthalten; ein Chat lässt sich als Podcast-.wav-Datei exportieren
+- **Antworten** — Code-Blöcke mit Syntaxhervorhebung sowie Kopieren, Herunterladen, Bearbeiten und Ausführen, Tabellen mit xlsx-Export und dargestellte LaTeX-Formeln
+- **Import und Export** — Chats lassen sich als importierbare .db-Datei, als Markdown (auch im Obsidian-Stil) oder als JSON exportieren
+- **Quick Ask** — ein kurzlebiges Chat-Fenster, das per Tastenkürzel oder, nach Aktivierung in den GNOME-Einstellungen, über die GNOME-Suche geöffnet wird
+- **Sprachen** — die Übersetzertabelle der README führt 24 Sprachen auf, darunter Japanisch, Deutsch, Französisch, Spanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch und Arabisch, aber kein Koreanisch; laut Dokumentation fehlen den Kokoro-Stimmen im offiziellen Flatpak derzeit Japanisch
+- Bildverständnis, Werkzeuge und Denkblöcke hängen vom gewählten Modell ab, nicht von Alpaca. Die Dokumentation warnt, dass YouTube- und Webseiten-Anhänge brechen können, wenn sich diese Seiten ändern, und rät, die Ausgabe vor dem Senden zu prüfen.
+- **Alpaca wird als Flatpak über Flathub installiert, per grafischem App-Store oder mit einem Terminal-Befehl.** Die [Installationsanleitung](https://jeffser.com/alpaca/installation-guide.html) von Alpaca nennt Flatpak und Flathub als offiziellen Vertriebsweg; bei einer Distribution ohne Flatpak müsse
+- Install-Schaltfläche auf [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Optional: verwaltetes Ollama
+- Erweiterung [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Erweiterung [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Pakete für Arch Linux (AUR), Nix und Snap gibt es, doch die Installationsanleitung sagt, dass sie nicht offiziell gepflegt werden und ihre Integrität nicht garantiert ist, und [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) nennt GitHub Releases und Flathub als einzige offizie
+- 9.2.5, veröffentlicht am 3. August 2026
+- 2. Oktober 2026 (letzter Push ins Repository)
+- Desktop-Chat-Client (GTK4/Libadwaita)
+- Hybrid: lokales Ollama oder Cloud-APIs
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB Download, 2,1 GiB installiert
+- Gelesen am 23. Dezember 2026 auf den [GitHub-Releases](https://github.com/Jeffser/Alpaca/releases), im [Repository](https://github.com/Jeffser/Alpaca), im [Flathub-Eintrag](https://flathub.org/apps/com.jeffser.Alpaca) und in der [Statistik](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) von Fl
+- Alpaca ist kostenlos nutzbar: PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Die Projektseite gibt an, dass Modelle keinen direkten Internetzugriff haben und die App offline funktioniert, sobald ein Modell heruntergela
+- Lizenz: GPL-3.0. Die Datei COPYING im Repository ist die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later; einige Drittartikel beschreiben Alpaca als MIT-lizenziert, PromptQuorum fand MIT in keiner der beiden Quellen
+- Speicherung: Laut [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) liegen die Nutzerdaten in einer unverschlüsselten SQLite3-Datei (.db), die Chat-Metadaten, Nachrichten, Anhänge, API-Schlüssel, Bearer-Tokens, Modell-Metadaten und Einstellungen enthält
+- Telemetrie: SECURITY.md gibt an, dass Alpaca keine Nutzer- oder Nutzungsdaten ins Internet hochlädt
+- Netzwerkverkehr: Ein Cloud-Anbieter oder die Ollama-Cloud erhält die Nachrichten, die Sie dorthin senden, und die Websuche, der eingebaute Browser sowie Webseiten- oder YouTube-Anhänge rufen Seiten aus dem Internet ab; die Suchmaschine des Browsers lässt sich auf Startpage, DuckDuckGo, Google oder e
+- Betreiber: PromptQuorum fand auf jeffser.com, im GitHub-Repository und auf Flathub weder Firmennamen noch Impressum noch Datenschutzerklärung; die README erklärt, das Projekt sei „not affiliated at all with Ollama“ und der Entwickler hafte nicht für Schäden durch Code, den ein Modell erzeugt
+- Hängt eine rechtliche, Compliance- oder Datenresidenz-Entscheidung davon ab, wer für Alpaca verantwortlich ist, konnte PromptQuorum am 23. Dezember 2026 keine Firma und keine Rechtsordnung verifizieren. Klären Sie das direkt über die [GitHub-Issues](https://github.com/Jeffser/Alpaca/issues) des Proj
+- Ob Alpaca passt, hängt davon ab, ob Sie Linux nutzen, Ollama- oder Cloud-Modelle hinter einer nativen App wollen und mit einem Ein-Entwickler-Projekt ohne genannte Firma und ohne Datenschutzerklärung leben können.
+- Sie Linux nutzen und für Ollama eine native GNOME-Chat-App statt eines Browser-Tabs oder Terminals wollen
+- Sie Modell-Downloads, Dokument-, Bild- und Audio-Anhänge sowie Chat-Export in einer App wollen
+- Sie kostenlose GPL-3.0-Software wollen, die sich über Flathub installieren lässt
+- Sie mit unverschlüsselter lokaler Chat-Speicherung leben können oder die Festplatte Ihres Geräts selbst verschlüsseln
+- Sie Windows oder macOS nutzen; PromptQuorum fand am 23. Dezember 2026 für keines einen Download
+- Sie eine formale Datenschutzerklärung oder eine benannte Firma hinter dem Tool brauchen
+- Sie für ein Team eine Mehrbenutzer-Weboberfläche statt einer Einzelnutzer-Desktop-App wollen
+- Sie eine Mobil-App brauchen; Alpaca ist eine Desktop-App
+- Alpaca ist einer von mehreren quelloffenen Chat-Clients für Ollama. Eine breitere Auswahl an Frontends, auch Weboberflächen, finden Sie unter [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama), den vollständigen Katalog im [Local-AI-Verzeichnis](/de/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — eine kostenlose, quelloffene Chat-App unter Apache-2.0 für macOS, iOS und visionOS, die sich nur mit einem selbst gehosteten Ollama-Server verbindet; die engste Entsprechung zu Alpaca, aber für Apple-Plattformen. Siehe die [Enchanted-Review]
+- **[Jan](https://jan.ai)** — eine kostenlose, quelloffene Desktop-Chat-App für Windows, macOS und Linux mit eigener eingebauter Modell-Engine sowie Unterstützung für Ollama und Cloud-APIs. Siehe die [Jan-Review](/de/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — eine kostenlose, quelloffene Desktop-Chat-App für Windows, macOS und Linux, die eine eigene lokale Inferenz-Engine mitbringt. Die [Review](/de/power-local-llm/gpt4all-review) nennt als letztes Upstream-Update den 27. Mai 2025.
+- **[Msty](https://msty.app)** — eine Desktop-Chat-App für Windows, macOS und Linux mit kostenloser Stufe, die sich mit Ollama und mehreren Cloud-Anbietern verbindet; sie ist nicht quelloffen. Siehe die [Msty-Review](/de/power-local-llm/msty-review).
+- Dies ist keine vollständige Liste; das [Local-AI-Verzeichnis](/de/directory) enthält den vollständigen, regelmäßig aktualisierten Katalog, einschließlich des Eintrags zu Alpaca.
+- Ist Alpaca eine grafische Oberfläche für Ollama, und wie unterscheidet es sich von Ollama?
+- Ollama führt die Modelle aus; Alpaca ist ein grafischer Chat-Client darüber. Laut Dokumentation des Projekts kann Alpaca einen erkannten Ollama starten, sich mit einem anderswo laufenden verbinden oder Cloud-Anbieter nutzen, und es ergänzt in einem nativen GNOME-Fenster Modell-Downloads, mehrere Cha
+- Ja. PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Ein angebundener Cloud-API-Schlüssel wird vom jeweiligen Anbieter abgerechnet.
+- PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, in der GitHub-README und auf Flathub keinen Windows- oder macOS-Download. Alpaca wird als Flatpak für aarch64 und x86_64 verteilt, und laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt.
+- Läuft Alpaca unter Ubuntu, Fedora und anderen Linux-Distributionen?
+- Laut Installationsanleitung wird Alpaca über Flatpak und Flathub verteilt; eine Distribution mit aktiviertem Flatpak und Flathub-Repository kann es also installieren. Unter Ubuntu nennt die Flathub-Einrichtung `sudo apt install flatpak`, das Hinzufügen des Flathub-Repositorys und einen Neustart; dan
+- Muss ich Ollama separat installieren?
+- Nicht unbedingt. Laut Dokumentation startet die Instanz Ollama (Managed) Ollama selbst, wenn Alpaca eine Ollama-Installation erkennt oder die Flatpak-Erweiterung installiert ist, und gilt als empfohlene Instanz. Alternativ verbinden Sie sich mit einem selbst betriebenen Ollama-Server oder mit der Ol
+- Ollama (verwaltet, extern oder Cloud) ist das wichtigste. Andere Anbieter laufen als OpenAI-kompatible Instanzen; die Dokumentation markiert ChatGPT, Gemini, DeepSeek, Groq Cloud und Qwen als getestet und funktionsfähig, mehrere andere als ungetestet oder inkonsistent.
+- Sind meine Chats in Alpaca privat und verschlüsselt?
+- Laut SECURITY.md werden Chats, Anhänge, API-Schlüssel und Bearer-Tokens lokal in einer unverschlüsselten SQLite3-Datei gespeichert, und Alpaca lädt keine Nutzer- oder Nutzungsdaten hoch. Nachrichten an einen Cloud-Anbieter gehen an diesen Anbieter.
+- Welche Lizenz hat Alpaca?
+- GPL-3.0. Die Datei COPYING im Repository enthält die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later, beides gelesen am 23. Dezember 2026. Einige Drittartikel nennen Alpaca MIT-lizenziert; PromptQuorum fand in keiner der beiden Quellen eine MIT-Lizenz.
+- Wird Alpaca noch aktualisiert?
+- Die neueste GitHub-Version ist 9.2.5 vom 3. August 2026, der letzte Push ins Repository erfolgte am 2. Oktober 2026, beides gelesen am 23. Dezember 2026. Zwischen dem 19. Februar und dem 3. August 2026 erschienen sechs Versionen.
+- Offizielle Projektseite, die Alpaca als privaten KI-Client beschreibt, mit Funktionen, Lizenz und Datenschutzhinweisen (englisch).
+- https://jeffser.com/alpaca/alpaca.html
+- Dokumentationsindex: Installationsanleitung, Schnellstart, Paketierung und Integrationen (englisch).
+- https://jeffser.com/alpaca/sections/instances.html
+- Alpaca-Dokumentation: Instanzen
+- Ollama (Managed, External, Cloud), OpenAI-kompatible Anbieter sowie lokale Instanzen für Sprache und Hintergrundentfernung (englisch).
+- https://jeffser.com/alpaca/installation-guide.html
+- Alpaca-Installationsanleitung
+- Installation über Flatpak und Flathub sowie die inoffiziellen AUR-, Nix- und Snap-Pakete (englisch).
+- Quellcode-Repository, README, Lizenz, Sternezahl und Versionsverlauf (englisch).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Unterstützte Paketierung, offizielle Vertriebskanäle und Hinweise zur Datenverarbeitung (englisch).
+- Haupt-Vertriebseintrag mit Version, Versionshinweisen, Größe und Haftungsausschluss (englisch).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance auf Flathub
+- Flatpak-Erweiterung, die eine verwaltete Ollama-Instanz hinzufügt (englisch).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support auf Flathub
+- Flatpak-Erweiterung für GPU-Beschleunigung mit AMD-GPUs (englisch).
+- https://flathub.org/setup
+- So aktivieren Sie Flatpak und Flathub unter Ubuntu und anderen Distributionen (englisch).
+- [Local-AI-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich des Alpaca-Eintrags.
+- [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama) — ein breiterer Vergleich von Ollama-Frontends, Web und Desktop.
+- [Enchanted-Review](/de/power-local-llm/enchanted-review) — eine kostenlose, quelloffene Ollama-Chat-App unter Apache-2.0 für macOS, iOS und visionOS.
+- [Jan-Review](/de/power-local-llm/jan-review) — eine kostenlose, quelloffene Desktop-Chat-App mit eigener eingebauter Modell-Engine.
+- [GPT4All-Review](/de/power-local-llm/gpt4all-review) — eine kostenlose, quelloffene Desktop-Chat-App, die eine eigene lokale Inferenz-Engine mitbringt.
+- Utilisateurs Linux qui font tourner Ollama ou des modèles d\'IA dans le cloud et veulent une interface de chat GNOME native plutôt qu\'un onglet de navigateur ou un terminal, et toute personne qui compare des clients de chat Ollama open source
+- Avis sur Alpaca : client de chat GNOME pour Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), code source sur [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) est un client de chat GTK4/Libadwaita gratuit et open source pour le bureau GNOME, distribué sous forme de Flatpak. La description du dépôt GitHub est « Local and
+- Alpaca est un client de chat GTK4 gratuit et open source (GPL-3.0) pour Ollama et les API cloud, en Flatpak. Fonctions, confidentialité, alternatives.
+- application de chat Alpaca GNOME
+- **Alpaca est un client de chat GTK4 gratuit et open source (GPL-3.0), distribué en Flatpak sur Flathub pour Linux : il lance Ollama ou s\'y connecte, ou utilise des API cloud compatibles OpenAI ; PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS le 23 décembre 2026.**
+- Qu\'est-ce qu\'Alpaca et combien coûte-t-il ?
+- Alpaca est une application de chat gratuite et open source pour le bureau GNOME, qui fonctionne avec l\'IA locale via Ollama et avec des API cloud compatibles OpenAI. PromptQuorum n\'a trouvé ni abonnement, ni offre payante, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026.
+- Licence : GPL-3.0, code source public sur GitHub
+- Moteurs : Ollama (géré, externe ou cloud) et fournisseurs compatibles OpenAI avec votre propre clé d\'API
+- Installation : depuis Flathub ; le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge
+- Confidentialité : discussions, clés d\'API et jetons sont stockés sans chiffrement dans un fichier SQLite3 local, selon SECURITY.md
+- Qui devrait utiliser Alpaca ?
+- Alpaca est un client de chat GTK4/Libadwaita gratuit et open source (GPL-3.0), empaqueté en Flatpak sur Flathub, qui gère Ollama ou s\'y connecte et peut aussi utiliser des API cloud compatibles OpenAI.
+- Au lieu de discuter avec Ollama dans un onglet de navigateur ou un terminal, vous obtenez une application GNOME native avec plusieurs conversations, des pièces jointes (documents, images, audio) et le téléchargement de modèles intégré. Alpaca peut lancer un Ollama trouvé sur votre ordinateur, se con
+- Flathub propose des versions pour aarch64 et x86_64 ; PromptQuorum n\'a trouvé aucun téléchargement Windows, macOS ou mobile sur jeffser.com, GitHub ou Flathub le 23 décembre 2026
+- Le Flatpak pèse environ 714 Mio à télécharger et 2,1 Gio une fois installé, d\'après les données de synthèse de Flathub
+- Le dépôt compte plus de ${ST.fr('alpaca', 'bare')} étoiles GitHub, et l'API de statistiques de Flathub indiquait 393 298 installations au total le 23 décembre 2026
+- Au-delà du chat, la documentation mentionne la reconnaissance vocale locale (OpenAI Whisper), la synthèse vocale (Kokoro), un outil de suppression d\'arrière-plan et un navigateur web intégré
+- PromptQuorum n\'a pas testé Alpaca en pratique ; les affirmations ci-dessous viennent de la documentation, du README, du SECURITY.md et de la fiche Flathub du projet
+- La [page du projet](https://jeffser.com/alpaca) présente Alpaca comme « a private AI client ». Son [README](https://github.com/Jeffser/Alpaca) parle d\'« an Ollama client where you can manage and chat with multiple models » et d\'« an easy and beginner friendly way of interacting with local AI », et
+- Fonction principale : une interface de chat GTK4/Libadwaita native qui envoie les requêtes à un moteur de modèles et affiche la réponse
+- Instances : d\'après la [documentation](https://jeffser.com/alpaca/sections/instances.html), une seule instance est active à la fois ; Ollama (Managed) lance un Ollama détecté par Alpaca ou celui de l\'extension Flatpak, et la documentation la recommande
+- Autres instances Ollama : Ollama (External) se connecte à un serveur Ollama que vous gérez vous-même, Docker étant suggéré dans la documentation, et Ollama (Cloud) exige une clé d\'API d\'un compte Ollama
+- Fournisseurs cloud : instances compatibles OpenAI ; la documentation indique OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud et Qwen (DashScope) comme testés et fonctionnels, Anthropic, OpenRouter, Fireworks AI, Mistral AI et Llama API comme « inconsistent functionality », et les autres comme no
+- Développeur : un seul mainteneur qui publie sous le nom Jeffser sur [GitHub](https://github.com/Jeffser) ; Flathub indique Jeffry Samuel Eduarte Rojas comme développeur
+- Indépendance : le README et la fiche Flathub précisent tous deux que le projet n\'est pas affilié à Ollama
+- Les fonctions ci-dessous proviennent du [README](https://github.com/Jeffser/Alpaca) et de la [documentation](https://jeffser.com/alpaca/alpaca.html), lus le 23 décembre 2026. PromptQuorum ne les a pas testées.
+- **Gestion des modèles** — télécharger et supprimer des modèles Ollama dans l\'application, définir des images de profil et créer des modèles personnalisés à partir d\'un modèle existant ou d\'un fichier GGUF sur les instances Ollama
+- **Discussions** — plusieurs modèles dans une même conversation, dossiers, modèles de discussion, discussions dupliquées, et modification, suppression, copie ou (pour les réponses du modèle) régénération des messages
+- **Pièces jointes** — documents texte, Markdown, PDF, ODT, DOCX et PPTX, fichiers de code, sous-titres YouTube, texte de sites web, transcriptions audio et vidéo, et images (les images exigent un modèle capable de vision)
+- **Outils et activités** — pour les modèles compatibles, recherche web, terminal et suppression d\'arrière-plan ; les mini-applications intégrées comprennent un navigateur web, une caméra, un éditeur LaTeX, un éditeur et exécuteur de code, un transcripteur et Live Chat
+- **Voix** — reconnaissance vocale avec OpenAI Whisper et synthèse vocale avec Kokoro, tous deux inclus dans le Flatpak officiel d\'après la documentation ; une discussion peut être exportée en podcast au format .wav
+- **Réponses** — blocs de code avec coloration syntaxique, plus copie, téléchargement, modification et exécution, tableaux exportables en xlsx et équations LaTeX rendues
+- **Import et export** — les discussions s\'exportent en fichier .db réimportable, en Markdown (aussi style Obsidian) ou en JSON
+- **Quick Ask** — une fenêtre de discussion éphémère ouverte par un raccourci clavier ou, une fois activée dans les paramètres GNOME, depuis la recherche GNOME
+- **Langues** — le tableau des traducteurs du README liste 24 langues, dont le japonais, l\'allemand, le français, l\'espagnol, le portugais brésilien, le chinois simplifié et l\'arabe, mais pas le coréen ; la documentation indique que les voix Kokoro du Flatpak officiel n\'incluent actuellement ni le
+- La vision, les outils et les blocs de réflexion dépendent du modèle choisi, pas d\'Alpaca. La documentation avertit que les pièces jointes YouTube et site web peuvent cesser de fonctionner quand ces sites changent, et demande de vérifier le résultat avant l\'envoi.
+- **Alpaca s\'installe en Flatpak depuis Flathub, via une boutique d\'applications graphique ou avec une commande dans le terminal.** Le [guide d\'installation](https://jeffser.com/alpaca/installation-guide.html) d\'Alpaca indique une distribution officielle via Flatpak et Flathub ; une distribution s
+- Linux, boutique d\'applis
+- Bouton d\'installation sur [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Extension [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extension [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Des paquets pour Arch Linux (AUR), Nix et Snap existent, mais le guide d\'installation précise qu\'ils ne sont pas maintenus officiellement et que leur intégrité n\'est pas garantie, et [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) désigne GitHub Releases et Flathub comme se
+- 9.2.5, publiée le 3 août 2026
+- Dernière mise à jour amont
+- 2 octobre 2026 (dernier push du dépôt)
+- Client de chat de bureau (GTK4/Libadwaita)
+- Hybride : Ollama local ou API cloud
+- Linux (Flatpak : aarch64, x86_64)
+- 714 Mio à télécharger, 2,1 Gio installé
+- Lu le 23 décembre 2026 sur les [versions GitHub](https://github.com/Jeffser/Alpaca/releases), le [dépôt](https://github.com/Jeffser/Alpaca), la [fiche Flathub](https://flathub.org/apps/com.jeffser.Alpaca) et les [statistiques](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) de Flathub. Six vers
+- Alpaca est gratuit : PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. La page du projet indique que les modèles n\'ont pas d\'accès direct à Internet et que l\'application fonctionne hors ligne une fois un modèl
+- Licence : GPL-3.0. Le fichier COPYING du dépôt est la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later ; certains articles tiers décrivent Alpaca comme sous licence MIT, et PromptQuorum n\'a trouvé MIT dans aucune des deux sources
+- Stockage : d\'après [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), les données utilisateur sont conservées dans un fichier SQLite3 (.db) non chiffré qui contient les métadonnées des discussions, les messages, les pièces jointes, les clés d\'API, les jetons d\'accès, les méta
+- Télémétrie : SECURITY.md indique qu\'Alpaca ne téléverse sur Internet ni données utilisateur ni données d\'usage
+- Trafic réseau : un fournisseur cloud ou le cloud d\'Ollama reçoit les messages que vous lui envoyez, et l\'outil de recherche web, le navigateur intégré et les pièces jointes de sites web ou YouTube récupèrent des pages sur Internet ; le moteur de recherche du navigateur peut être réglé sur Startpag
+- Éditeur : PromptQuorum n\'a trouvé ni nom de société, ni mentions légales, ni politique de confidentialité sur jeffser.com, le dépôt GitHub ou Flathub ; le README indique que le projet est « not affiliated at all with Ollama » et que le développeur n\'est pas responsable des dommages causés par du c
+- Si une décision juridique, de conformité ou de résidence des données dépend de la personne responsable d\'Alpaca, PromptQuorum n\'a pu vérifier ni société ni juridiction le 23 décembre 2026. Confirmez-le directement via les [tickets GitHub](https://github.com/Jeffser/Alpaca/issues) du projet avant d
+- Qui devrait utiliser Alpaca ?
+- Alpaca convient ou non selon que vous utilisez Linux, que vous voulez des modèles Ollama ou cloud derrière une application native et que vous acceptez un projet porté par un seul développeur, sans société ni politique de confidentialité indiquées.
+- Vous utilisez Linux et voulez une application de chat GNOME native pour Ollama plutôt qu\'un onglet de navigateur ou un terminal
+- Vous voulez téléchargement de modèles, pièces jointes (documents, images, audio) et export des discussions dans une seule application
+- Vous voulez un logiciel gratuit sous GPL-3.0 installable depuis Flathub
+- Le stockage local non chiffré des discussions ne vous gêne pas, ou vous chiffrez vous-même le disque de votre appareil
+- Vous utilisez Windows ou macOS ; PromptQuorum n\'a trouvé de téléchargement pour aucun des deux le 23 décembre 2026
+- Vous avez besoin d\'une politique de confidentialité formelle ou d\'une société identifiée derrière l\'outil
+- Vous voulez une interface web multi-utilisateurs pour une équipe plutôt qu\'une application de bureau mono-utilisateur
+- Vous avez besoin d\'une application mobile ; Alpaca est une application de bureau
+- Alpaca est l\'un des nombreux clients de chat open source pour Ollama. Pour une sélection plus large d\'interfaces, y compris web, voir [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama), et pour le catalogue complet l\'[annuaire de l\'IA locale](/fr/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — une application de chat gratuite, open source sous Apache-2.0, pour macOS, iOS et visionOS, qui se connecte uniquement à un serveur Ollama auto-hébergé ; la plus proche d\'Alpaca, mais pour les plateformes Apple. Voir l\'[avis sur Enchanted]
+- **[Jan](https://jan.ai)** — une application de chat de bureau gratuite et open source pour Windows, macOS et Linux, avec son propre moteur de modèles intégré ainsi que la prise en charge d\'Ollama et des API cloud. Voir l\'[avis sur Jan](/fr/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — une application de chat de bureau gratuite et open source pour Windows, macOS et Linux, qui embarque son propre moteur d\'inférence local. Son [avis](/fr/power-local-llm/gpt4all-review) indique la dernière mise à jour amont au 27 mai 2025.
+- **[Msty](https://msty.app)** — une application de chat de bureau pour Windows, macOS et Linux, avec une offre gratuite, qui se connecte à Ollama et à plusieurs fournisseurs cloud ; elle n\'est pas open source. Voir l\'[avis sur Msty](/fr/power-local-llm/msty-review).
+- Cette liste n\'est pas exhaustive ; l\'[annuaire de l\'IA locale](/fr/directory) contient le catalogue complet et régulièrement mis à jour, y compris la fiche d\'Alpaca.
+- Alpaca est-il une interface graphique pour Ollama, et en quoi diffère-t-il d\'Ollama ?
+- Ollama exécute les modèles ; Alpaca est un client de chat graphique par-dessus. D\'après la documentation du projet, Alpaca peut lancer un Ollama détecté, se connecter à un Ollama qui tourne ailleurs ou utiliser des fournisseurs cloud, et il ajoute dans une fenêtre GNOME native le téléchargement de 
+- Oui. PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. Une clé d\'API cloud que vous connectez est facturée par ce fournisseur.
+- PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS sur jeffser.com, dans le README GitHub ou sur Flathub le 23 décembre 2026. Alpaca est distribué en Flatpak pour aarch64 et x86_64, et le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge.
+- Alpaca fonctionne-t-il sous Ubuntu, Fedora et d\'autres distributions Linux ?
+- Le guide d\'installation d\'Alpaca indique une distribution via Flatpak et Flathub ; une distribution où Flatpak et le dépôt Flathub sont activés peut donc l\'installer. Sous Ubuntu, le guide de Flathub indique `sudo apt install flatpak`, l\'ajout du dépôt Flathub et un redémarrage ; exécutez ensuit
+- Dois-je installer Ollama séparément ?
+- Pas forcément. D\'après la documentation, l\'instance Ollama (Managed) lance Ollama elle-même quand Alpaca détecte une installation d\'Ollama ou que l\'extension Flatpak est installée, et elle est présentée comme l\'instance recommandée. Vous pouvez aussi vous connecter à un serveur Ollama que vous 
+- Quels moteurs d\'IA fonctionnent avec Alpaca ?
+- Ollama (géré, externe ou cloud) est le principal. Les autres fournisseurs sont gérés comme des instances compatibles OpenAI ; la documentation indique ChatGPT, Gemini, DeepSeek, Groq Cloud et Qwen comme testés et fonctionnels, et plusieurs autres comme non testés ou incohérents.
+- Mes discussions dans Alpaca sont-elles privées et chiffrées ?
+- D\'après SECURITY.md, les discussions, pièces jointes, clés d\'API et jetons d\'accès sont stockés localement dans un fichier SQLite3 non chiffré, et Alpaca ne téléverse ni données utilisateur ni données d\'usage. Les messages envoyés à un fournisseur cloud vont à ce fournisseur.
+- Quelle licence utilise Alpaca ?
+- GPL-3.0. Le fichier COPYING du dépôt contient la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later, tous deux lus le 23 décembre 2026. Certains articles tiers parlent d\'une licence MIT ; PromptQuorum n\'a trouvé de licence MIT dans aucune des deux sources.
+- Alpaca est-il toujours mis à jour ?
+- La dernière version GitHub est la 9.2.5 du 3 août 2026, et le dernier push dans le dépôt date du 2 octobre 2026, tous deux lus le 23 décembre 2026. Six versions sont sorties entre le 19 février et le 3 août 2026.
+- Page officielle du projet, qui décrit Alpaca comme un client d\'IA privé, avec fonctions, licence et notes de confidentialité (en anglais).
+- https://jeffser.com/alpaca/alpaca.html
+- Index de la documentation : guide d\'installation, démarrage rapide, paquets et intégrations (en anglais).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentation d\'Alpaca : instances
+- Ollama (Managed, External, Cloud), fournisseurs compatibles OpenAI et instances locales de voix et de suppression d\'arrière-plan (en anglais).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guide d\'installation d\'Alpaca
+- Installation via Flatpak et Flathub, et paquets non officiels AUR, Nix et Snap (en anglais).
+- Dépôt du code source, README, licence, nombre d\'étoiles et historique des versions (en anglais).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Paquets pris en charge, canaux de distribution officiels et notes sur le traitement des données (en anglais).
+- Fiche de distribution principale avec version, notes de version, taille et avertissement (en anglais).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance sur Flathub
+- Extension Flatpak qui ajoute une instance Ollama gérée (en anglais).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support sur Flathub
+- Extension Flatpak pour l\'accélération GPU avec les GPU AMD (en anglais).
+- https://flathub.org/setup
+- Guide de configuration de Flathub
+- Comment activer Flatpak et Flathub sous Ubuntu et d\'autres distributions (en anglais).
+- [Annuaire de l\'IA locale](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, y compris la fiche d\'Alpaca.
+- [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama) — une comparaison plus large des interfaces Ollama, web et bureau.
+- [Avis sur Enchanted](/fr/power-local-llm/enchanted-review) — une application de chat Ollama gratuite, open source sous Apache-2.0, pour macOS, iOS et visionOS.
+- [Avis sur Jan](/fr/power-local-llm/jan-review) — une application de chat de bureau gratuite et open source, avec son propre moteur de modèles intégré.
+- [Avis sur GPT4All](/fr/power-local-llm/gpt4all-review) — une application de chat de bureau gratuite et open source qui embarque son propre moteur d\'inférence local.
+- Usuarios de Linux que ejecutan Ollama o modelos de IA en la nube y quieren una interfaz de chat nativa de GNOME en lugar de una pestaña del navegador o una terminal, y cualquiera que compare clientes de chat de código abierto para Ollama
+- Reseña de Alpaca: cliente de chat GNOME para Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), código fuente en [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) es un cliente de chat GTK4/Libadwaita gratuito y de código abierto para el escritorio GNOME, distribuido como Flatpak. La descripción del repositorio de GitHub e
+- Alpaca es un cliente de chat GTK4 gratuito y de código abierto (GPL-3.0) para Ollama y APIs en la nube, instalado como Flatpak. Funciones y privacidad.
+- **Alpaca es un cliente de chat GTK4 gratuito y de código abierto (GPL-3.0), distribuido como Flatpak en Flathub: inicia Ollama, se conecta a él o usa APIs en la nube compatibles con OpenAI; PromptQuorum no encontró descarga para Windows ni macOS el 23 de diciembre de 2026.**
+- Alpaca es una app de chat gratuita y de código abierto para el escritorio GNOME que funciona con IA local mediante Ollama y con APIs en la nube compatibles con OpenAI. PromptQuorum no encontró suscripción, nivel de pago ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre 
+- Licencia: GPL-3.0, con el código fuente público en GitHub
+- Motores: Ollama (gestionado, externo o en la nube) y proveedores compatibles con OpenAI con tu propia clave de API
+- Instalación: desde Flathub; el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak
+- Privacidad: los chats, las claves de API y los tokens se guardan sin cifrar en un archivo SQLite3 local, según SECURITY.md
+- Alpaca es un cliente de chat GTK4/Libadwaita gratuito y de código abierto (GPL-3.0), empaquetado como Flatpak en Flathub, que gestiona Ollama o se conecta a él y que también puede usar APIs en la nube compatibles con OpenAI.
+- En lugar de chatear con Ollama en una pestaña del navegador o en una terminal, obtienes una app nativa de GNOME con varias conversaciones, adjuntos de documentos, imágenes y audio, y descargas de modelos integradas. Alpaca puede iniciar un Ollama que encuentre en tu equipo, conectarse a otro en otro
+- Flathub ofrece compilaciones para aarch64 y x86_64; PromptQuorum no encontró descarga para Windows, macOS ni móvil en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026
+- El Flatpak ocupa unos 714 MiB de descarga y 2,1 GiB instalado, según los datos de resumen de Flathub
+- El repositorio tiene más de ${ST.es('alpaca', 'bare')} estrellas en GitHub, y la API de estadísticas de Flathub indicaba 393.298 instalaciones en total el 23 de diciembre de 2026
+- Además del chat, la documentación menciona reconocimiento de voz local (OpenAI Whisper), síntesis de voz (Kokoro), un eliminador de fondos y un navegador web integrado
+- PromptQuorum no probó Alpaca en la práctica; las afirmaciones siguientes proceden de la documentación, el README, el SECURITY.md y la ficha de Flathub del proyecto
+- La [página del proyecto](https://jeffser.com/alpaca) llama a Alpaca «a private AI client». Su [README](https://github.com/Jeffser/Alpaca) habla de «an Ollama client where you can manage and chat with multiple models» y de «an easy and beginner friendly way of interacting with local AI», y la descrip
+- Función principal: una interfaz de chat nativa GTK4/Libadwaita que envía solicitudes a un motor de modelos y muestra la respuesta
+- Instancias: según la [documentación](https://jeffser.com/alpaca/sections/instances.html), solo hay una instancia activa a la vez; Ollama (Managed) ejecuta un Ollama que Alpaca detecta o el de la extensión de Flatpak, y la documentación la recomienda
+- Otras instancias de Ollama: Ollama (External) se conecta a un servidor Ollama que ejecutas tú, con Docker como sugerencia de la documentación, y Ollama (Cloud) requiere una clave de API de una cuenta de Ollama
+- Proveedores en la nube: instancias compatibles con OpenAI; la documentación marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud y Qwen (DashScope) como probados y funcionales, Anthropic, OpenRouter, Fireworks AI, Mistral AI y Llama API como «inconsistent functionality», y el resto como sin pro
+- Desarrollador: un único mantenedor que publica con el nombre Jeffser en [GitHub](https://github.com/Jeffser); Flathub indica como desarrollador a Jeffry Samuel Eduarte Rojas
+- Independencia: el README y la ficha de Flathub aclaran que el proyecto no está afiliado a Ollama
+- Las funciones siguientes proceden del [README](https://github.com/Jeffser/Alpaca) y de la [documentación](https://jeffser.com/alpaca/alpaca.html), leídos el 23 de diciembre de 2026. PromptQuorum no las ha probado.
+- **Gestor de modelos** — descargar y eliminar modelos de Ollama dentro de la app, definir imágenes de perfil y crear modelos personalizados a partir de un modelo existente o de un archivo GGUF en instancias de Ollama
+- **Chats** — varios modelos en una misma conversación, carpetas, plantillas, chats duplicados, y editar, borrar, copiar o (en respuestas del modelo) regenerar mensajes
+- **Adjuntos** — documentos de texto, Markdown, PDF, ODT, DOCX y PPTX, archivos de código, subtítulos de YouTube, texto de sitios web, transcripciones de audio y vídeo e imágenes (las imágenes requieren un modelo con visión)
+- **Herramientas y actividades** — para modelos compatibles, búsqueda web, terminal y eliminador de fondos; las miniapps integradas incluyen navegador web, cámara, editor LaTeX, editor y ejecutor de código, transcriptor y Live Chat
+- **Voz** — reconocimiento de voz con OpenAI Whisper y síntesis de voz con Kokoro, ambos incluidos en el Flatpak oficial según la documentación; un chat se puede exportar como podcast en formato .wav
+- **Respuestas** — bloques de código con resaltado de sintaxis y copiar, descargar, editar y ejecutar, tablas exportables a xlsx y ecuaciones LaTeX renderizadas
+- **Importar y exportar** — los chats se exportan como archivo .db importable, Markdown (también estilo Obsidian) o JSON
+- **Quick Ask** — una ventana de chat efímera que se abre con un atajo de teclado o, una vez activada en los ajustes de GNOME, desde la búsqueda de GNOME
+- **Idiomas** — la tabla de traductores del README enumera 24 idiomas, entre ellos japonés, alemán, francés, español, portugués de Brasil, chino simplificado y árabe, pero no coreano; la documentación indica que las voces Kokoro del Flatpak oficial carecen por ahora de japonés y de chino mandarín
+- La visión, las herramientas y los bloques de razonamiento dependen del modelo que elijas, no de Alpaca. La documentación advierte de que los adjuntos de YouTube y de sitios web pueden fallar cuando esos sitios cambian, y pide revisar el resultado antes de enviarlo.
+- **Alpaca se instala como Flatpak desde Flathub, mediante una tienda de aplicaciones gráfica o con un comando en la terminal.** La [guía de instalación](https://jeffser.com/alpaca/installation-guide.html) de Alpaca dice que se distribuye oficialmente mediante Flatpak y Flathub; una distribución sin F
+- Botón de instalar en [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Opcional: Ollama gestionado
+- Extensión [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extensión [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Existen paquetes para Arch Linux (AUR), Nix y Snap, pero la guía de instalación dice que no se mantienen oficialmente y que no se garantiza su integridad, y [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) nombra GitHub Releases y Flathub como únicos canales oficiales. En Ubunt
+- 9.2.5, publicada el 3 de agosto de 2026
+- Última actualización upstream
+- 2 de octubre de 2026 (último push al repositorio)
+- Cliente de chat de escritorio (GTK4/Libadwaita)
+- Híbrido: Ollama local o APIs en la nube
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB de descarga, 2,1 GiB instalado
+- Leído el 23 de diciembre de 2026 en las [versiones de GitHub](https://github.com/Jeffser/Alpaca/releases), el [repositorio](https://github.com/Jeffser/Alpaca), la [ficha de Flathub](https://flathub.org/apps/com.jeffser.Alpaca) y las [estadísticas](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)
+- Alpaca es gratis: PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. La página del proyecto afirma que los modelos no tienen acceso directo a internet y que la app funciona sin conexión una vez descargad
+- Licencia: GPL-3.0. El archivo COPYING del repositorio es la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later; algunos artículos de terceros describen Alpaca como de licencia MIT, y PromptQuorum no encontró MIT en ninguna de las dos fuentes
+- Almacenamiento: según [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), los datos de usuario se guardan en un archivo SQLite3 (.db) sin cifrar que contiene metadatos de chats, mensajes, adjuntos, claves de API, tokens de acceso, metadatos de modelos y preferencias
+- Telemetría: SECURITY.md afirma que Alpaca no sube datos de usuario ni de uso a internet
+- Tráfico de red: un proveedor en la nube o la nube de Ollama recibe los mensajes que le envías, y la herramienta de búsqueda web, el navegador integrado y los adjuntos de sitios web o de YouTube descargan páginas de internet; el buscador del navegador se puede fijar en Startpage, DuckDuckGo, Google o
+- Responsable: PromptQuorum no encontró nombre de empresa, aviso legal ni política de privacidad en jeffser.com, el repositorio de GitHub o Flathub; el README indica que el proyecto no está afiliado a Ollama en absoluto («not affiliated at all with Ollama») y que el desarrollador no se hace responsabl
+- Si una decisión legal, de cumplimiento o de residencia de datos depende de quién es el responsable de Alpaca, PromptQuorum no pudo verificar ninguna empresa ni jurisdicción el 23 de diciembre de 2026. Confírmalo directamente en las [incidencias de GitHub](https://github.com/Jeffser/Alpaca/issues) de
+- Que Alpaca encaje depende de si usas Linux, quieres modelos de Ollama o de la nube detrás de una app nativa y te sientes cómodo con un proyecto de un solo desarrollador, sin empresa ni política de privacidad indicadas.
+- Usas Linux y quieres una app de chat nativa de GNOME para Ollama en lugar de una pestaña del navegador o una terminal
+- Quieres descargas de modelos, adjuntos de documentos, imágenes y audio, y exportación de chats en una sola app
+- Quieres software gratuito GPL-3.0 que se instale desde Flathub
+- No te importa el almacenamiento local de chats sin cifrar, o cifras tú mismo el disco de tu dispositivo
+- Espera, o busca en otro sitio, si
+- Usas Windows o macOS; PromptQuorum no encontró descarga para ninguno el 23 de diciembre de 2026
+- Necesitas una política de privacidad formal o una empresa con nombre detrás de la herramienta
+- Quieres una interfaz web multiusuario para un equipo en lugar de una app de escritorio para un solo usuario
+- Necesitas una app móvil; Alpaca es una app de escritorio
+- Alpaca es uno de varios clientes de chat de código abierto para Ollama. Para una selección más amplia de interfaces, incluidas las web, consulta [Mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama), y para el catálogo completo el [directorio de IA local](/es/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — una app de chat gratuita y de código abierto con licencia Apache-2.0 para macOS, iOS y visionOS que solo se conecta a un servidor Ollama autoalojado; la más parecida a Alpaca, pero para plataformas Apple. Consulta la [reseña de Enchanted](/e
+- **[Jan](https://jan.ai)** — una app de chat de escritorio gratuita y de código abierto para Windows, macOS y Linux, con su propio motor de modelos integrado además de compatibilidad con Ollama y APIs en la nube. Consulta la [reseña de Jan](/es/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — una app de chat de escritorio gratuita y de código abierto para Windows, macOS y Linux que incluye su propio motor de inferencia local. Su [reseña](/es/power-local-llm/gpt4all-review) registra la última actualización upstream el 27 de mayo de 2025.
+- **[Msty](https://msty.app)** — una app de chat de escritorio para Windows, macOS y Linux con nivel gratuito que se conecta a Ollama y a varios proveedores en la nube; no es de código abierto. Consulta la [reseña de Msty](/es/power-local-llm/msty-review).
+- Esta no es una lista exhaustiva; el [directorio de IA local](/es/directory) contiene el catálogo completo y actualizado con regularidad, incluida la ficha de Alpaca.
+- ¿Es Alpaca una interfaz gráfica para Ollama y en qué se diferencia de Ollama?
+- Ollama ejecuta los modelos; Alpaca es un cliente de chat gráfico encima. Según la documentación del proyecto, Alpaca puede iniciar un Ollama que detecte, conectarse a uno que se ejecute en otro sitio o usar proveedores en la nube, y añade en una ventana nativa de GNOME descargas de modelos, varios c
+- Sí. PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. Una clave de API en la nube que conectes la factura ese proveedor.
+- ¿Funciona Alpaca en Windows o macOS?
+- PromptQuorum no encontró descarga para Windows ni macOS en jeffser.com, el README de GitHub o Flathub el 23 de diciembre de 2026. Alpaca se distribuye como Flatpak para aarch64 y x86_64, y el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak.
+- ¿Funciona Alpaca en Ubuntu, Fedora y otras distribuciones de Linux?
+- La guía de instalación de Alpaca dice que se distribuye mediante Flatpak y Flathub, así que una distribución con Flatpak y el repositorio de Flathub activados puede instalarlo. En Ubuntu, la guía de Flathub indica `sudo apt install flatpak`, añadir el repositorio de Flathub y reiniciar; después ejec
+- ¿Tengo que instalar Ollama por separado?
+- No necesariamente. Según la documentación, la instancia Ollama (Managed) ejecuta Ollama por sí misma cuando Alpaca detecta una instalación de Ollama o la extensión de Flatpak está instalada, y la presenta como la instancia recomendada. También puedes conectarte a un servidor Ollama que ejecutes tú o
+- ¿Qué motores de IA funcionan con Alpaca?
+- Ollama (gestionado, externo o en la nube) es el principal. Los demás proveedores se tratan como instancias compatibles con OpenAI; la documentación marca ChatGPT, Gemini, DeepSeek, Groq Cloud y Qwen como probados y funcionales, y varios otros como sin probar o inconsistentes.
+- ¿Son privados y cifrados mis chats en Alpaca?
+- Según SECURITY.md, los chats, adjuntos, claves de API y tokens de acceso se guardan localmente en un archivo SQLite3 sin cifrar, y Alpaca no sube datos de usuario ni de uso. Los mensajes enviados a un proveedor en la nube van a ese proveedor.
+- ¿Qué licencia usa Alpaca?
+- GPL-3.0. El archivo COPYING del repositorio contiene la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later, ambos leídos el 23 de diciembre de 2026. Algunos artículos de terceros hablan de licencia MIT; PromptQuorum no encontró licencia MIT en ninguna de las do
+- ¿Se sigue actualizando Alpaca?
+- La última versión en GitHub es la 9.2.5 del 3 de agosto de 2026, y el último push al repositorio fue el 2 de octubre de 2026, ambos leídos el 23 de diciembre de 2026. Entre el 19 de febrero y el 3 de agosto de 2026 aparecieron seis versiones.
+- Página oficial del proyecto, que describe Alpaca como un cliente de IA privado, con funciones, licencia y notas de privacidad (en inglés).
+- https://jeffser.com/alpaca/alpaca.html
+- Índice de la documentación: guía de instalación, inicio rápido, paquetes e integraciones (en inglés).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentación de Alpaca: instancias
+- Ollama (Managed, External, Cloud), proveedores compatibles con OpenAI e instancias locales de voz y de eliminación de fondos (en inglés).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guía de instalación de Alpaca
+- Instalación mediante Flatpak y Flathub, y paquetes no oficiales de AUR, Nix y Snap (en inglés).
+- Repositorio de código fuente, README, licencia, número de estrellas e historial de versiones (en inglés).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Empaquetado admitido, canales de distribución oficiales y notas sobre el tratamiento de datos (en inglés).
+- Ficha principal de distribución con versión, notas de versión, tamaño y descargo de responsabilidad (en inglés).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance en Flathub
+- Extensión de Flatpak que añade una instancia de Ollama gestionada (en inglés).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support en Flathub
+- Extensión de Flatpak para la aceleración por GPU con GPU de AMD (en inglés).
+- https://flathub.org/setup
+- Guía de configuración de Flathub
+- Cómo activar Flatpak y Flathub en Ubuntu y otras distribuciones (en inglés).
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la ficha de Alpaca.
+- [Mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama) — una comparación más amplia de interfaces para Ollama, web y de escritorio.
+- [Reseña de Enchanted](/es/power-local-llm/enchanted-review) — una app de chat para Ollama gratuita y de código abierto con licencia Apache-2.0 para macOS, iOS y visionOS.
+- [Reseña de Jan](/es/power-local-llm/jan-review) — una app de chat de escritorio gratuita y de código abierto con su propio motor de modelos integrado.
+- [Reseña de GPT4All](/es/power-local-llm/gpt4all-review) — una app de chat de escritorio gratuita y de código abierto que incluye su propio motor de inferencia local.
+- Usuários de Linux que executam Ollama ou modelos de IA na nuvem e querem uma interface de chat nativa do GNOME em vez de uma aba do navegador ou de um terminal, e quem compara clientes de chat de código aberto para Ollama
+- Alpaca: o cliente de chat de desktop GNOME para Ollama
+- Análise do Alpaca: cliente de chat GNOME para Ollama
+- O Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), código-fonte em [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) é um cliente de chat GTK4/Libadwaita gratuito e de código aberto para o desktop GNOME, distribuído como Flatpak. A descrição do repositório no GitHub é "Local a
+- O Alpaca é um cliente de chat GTK4 gratuito e de código aberto (GPL-3.0) para Ollama e APIs de nuvem, instalado como Flatpak. Recursos e privacidade.
+- **O Alpaca é um cliente de chat GTK4 gratuito e de código aberto (GPL-3.0), distribuído como Flatpak no Flathub: inicia o Ollama, conecta-se a ele ou usa APIs de nuvem compatíveis com OpenAI; a PromptQuorum não encontrou download para Windows nem macOS em 23 de dezembro de 2026.**
+- O que é o Alpaca e quanto custa?
+- O Alpaca é um app de chat gratuito e de código aberto para o desktop GNOME que funciona com IA local via Ollama e com APIs de nuvem compatíveis com a OpenAI. A PromptQuorum não encontrou assinatura, plano pago nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 202
+- Licença: GPL-3.0, com o código-fonte público no GitHub
+- Motores: Ollama (gerenciado, externo ou na nuvem) e provedores compatíveis com a OpenAI com a sua própria chave de API
+- Instalação: pelo Flathub; o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial
+- Privacidade: conversas, chaves de API e tokens ficam sem criptografia em um arquivo SQLite3 local, segundo o SECURITY.md
+- Alpaca vs. outros clientes de chat para Ollama
+- O Alpaca é um cliente de chat GTK4/Libadwaita gratuito e de código aberto (GPL-3.0), empacotado como Flatpak no Flathub, que gerencia o Ollama ou se conecta a ele e também pode usar APIs de nuvem compatíveis com a OpenAI.
+- Em vez de conversar com o Ollama em uma aba do navegador ou em um terminal, você usa um app nativo do GNOME com várias conversas, anexos de documentos, imagens e áudio, e download de modelos integrado. O Alpaca pode iniciar um Ollama encontrado no seu computador, conectar-se a outro em outro lugar o
+- O Flathub lista builds para aarch64 e x86_64; a PromptQuorum não encontrou download para Windows, macOS ou celular em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026
+- O Flatpak tem cerca de 714 MiB para baixar e 2,1 GiB instalado, segundo os dados de resumo do Flathub
+- O repositório tem mais de ${ST.pt('alpaca', 'bare')} estrelas no GitHub, e a API de estatísticas do Flathub indicava 393.298 instalações no total em 23 de dezembro de 2026
+- Além do chat, a documentação cita reconhecimento de fala local (OpenAI Whisper), síntese de voz (Kokoro), removedor de fundo e navegador web integrado
+- A PromptQuorum não testou o Alpaca na prática; as afirmações abaixo vêm da documentação, do README, do SECURITY.md e da página do Flathub do projeto
+- A [página do projeto](https://jeffser.com/alpaca) chama o Alpaca de "a private AI client". O [README](https://github.com/Jeffser/Alpaca) o descreve como "an Ollama client where you can manage and chat with multiple models" e "an easy and beginner friendly way of interacting with local AI", e a descr
+- Função principal: uma interface de chat nativa GTK4/Libadwaita que envia solicitações a um motor de modelos e exibe a resposta
+- Instâncias: segundo a [documentação](https://jeffser.com/alpaca/sections/instances.html), só uma instância fica ativa por vez; Ollama (Managed) executa um Ollama que o Alpaca detecta ou o da extensão do Flatpak, e a documentação a recomenda
+- Outras instâncias do Ollama: Ollama (External) conecta-se a um servidor Ollama que você mesmo executa, com Docker sugerido na documentação, e Ollama (Cloud) exige uma chave de API de uma conta do Ollama
+- Provedores de nuvem: instâncias compatíveis com a OpenAI; a documentação marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud e Qwen (DashScope) como testados e funcionando, Anthropic, OpenRouter, Fireworks AI, Mistral AI e Llama API como "inconsistent functionality", e o restante como não test
+- Desenvolvedor: um único mantenedor que publica com o nome Jeffser no [GitHub](https://github.com/Jeffser); o Flathub lista Jeffry Samuel Eduarte Rojas como desenvolvedor
+- Independência: o README e a página do Flathub afirmam que o projeto não é afiliado ao Ollama
+- Os recursos abaixo vêm do [README](https://github.com/Jeffser/Alpaca) e da [documentação](https://jeffser.com/alpaca/alpaca.html), lidos em 23 de dezembro de 2026. A PromptQuorum não os testou.
+- **Gerenciador de modelos** — baixar e excluir modelos do Ollama no app, definir imagens de perfil e criar modelos personalizados a partir de um modelo existente ou de um arquivo GGUF em instâncias do Ollama
+- **Conversas** — vários modelos em uma mesma conversa, pastas, modelos de conversa, conversas duplicadas, e editar, excluir, copiar ou (em respostas do modelo) regenerar mensagens
+- **Anexos** — documentos de texto, Markdown, PDF, ODT, DOCX e PPTX, arquivos de código, legendas do YouTube, texto de sites, transcrições de áudio e vídeo e imagens (imagens exigem um modelo com visão)
+- **Ferramentas e atividades** — para modelos compatíveis, busca na web, terminal e removedor de fundo; os miniapps integrados incluem navegador web, câmera, editor LaTeX, editor e executor de código, transcritor e Live Chat
+- **Voz** — reconhecimento de fala com OpenAI Whisper e síntese de voz com Kokoro, ambos incluídos no Flatpak oficial segundo a documentação; uma conversa pode ser exportada como podcast em arquivo .wav
+- **Respostas** — blocos de código com realce de sintaxe e copiar, baixar, editar e executar, tabelas exportáveis para xlsx e equações LaTeX renderizadas
+- **Importar e exportar** — as conversas são exportadas como arquivo .db importável, Markdown (também no estilo Obsidian) ou JSON
+- **Quick Ask** — uma janela de chat temporária aberta por atalho de teclado ou, depois de ativada nas configurações do GNOME, pela busca do GNOME
+- **Idiomas** — a tabela de tradutores do README lista 24 idiomas, incluindo japonês, alemão, francês, espanhol, português do Brasil, chinês simplificado e árabe, mas não coreano; a documentação diz que as vozes Kokoro do Flatpak oficial ainda não têm japonês nem mandarim
+- Visão, ferramentas e blocos de raciocínio dependem do modelo escolhido, não do Alpaca. A documentação avisa que anexos do YouTube e de sites podem falhar quando esses sites mudam e orienta a conferir a saída antes de enviar.
+- **O Alpaca é instalado como Flatpak a partir do Flathub, por uma loja de apps gráfica ou com um comando no terminal.** O [guia de instalação](https://jeffser.com/alpaca/installation-guide.html) do Alpaca diz que ele é distribuído oficialmente via Flatpak e Flathub; uma distribuição sem Flatpak preci
+- Botão de instalar no [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Opcional: Ollama gerenciado
+- Extensão [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extensão [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Existem pacotes para Arch Linux (AUR), Nix e Snap, mas o guia de instalação diz que não são mantidos oficialmente e que sua integridade não é garantida, e o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) cita o GitHub Releases e o Flathub como únicos canais oficiais. No Ubunt
+- 9.2.5, lançada em 3 de agosto de 2026
+- Última atualização upstream
+- 2 de outubro de 2026 (último push no repositório)
+- Cliente de chat de desktop (GTK4/Libadwaita)
+- Híbrido: Ollama local ou APIs de nuvem
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB de download, 2,1 GiB instalado
+- Lido em 23 de dezembro de 2026 nas [versões do GitHub](https://github.com/Jeffser/Alpaca/releases), no [repositório](https://github.com/Jeffser/Alpaca), na [página do Flathub](https://flathub.org/apps/com.jeffser.Alpaca) e nas [estatísticas](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) do Fl
+- O Alpaca é gratuito: a PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. A página do projeto afirma que os modelos não têm acesso direto à internet e que o app funciona offline depois que um modelo é
+- Licença: GPL-3.0. O arquivo COPYING do repositório é a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later; alguns artigos de terceiros descrevem o Alpaca como licenciado sob MIT, e a PromptQuorum não encontrou MIT em nenhuma das duas fontes
+- Armazenamento: segundo o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), os dados do usuário ficam em um arquivo SQLite3 (.db) sem criptografia que guarda metadados de conversas, mensagens, anexos, chaves de API, tokens de acesso, metadados de modelos e preferências
+- Telemetria: o SECURITY.md afirma que o Alpaca não envia dados do usuário nem de uso para a internet
+- Tráfego de rede: um provedor de nuvem ou a nuvem do Ollama recebe as mensagens que você envia a ele, e a ferramenta de busca na web, o navegador integrado e os anexos de sites ou do YouTube buscam páginas na internet; o mecanismo de busca do navegador pode ser definido como Startpage, DuckDuckGo, Go
+- Responsável: a PromptQuorum não encontrou nome de empresa, aviso legal nem política de privacidade em jeffser.com, no repositório do GitHub ou no Flathub; o README afirma que o projeto não é afiliado ao Ollama ("not affiliated at all with Ollama") e que o desenvolvedor não se responsabiliza por dano
+- Se uma decisão jurídica, de conformidade ou de residência de dados depende de quem é responsável pelo Alpaca, a PromptQuorum não conseguiu verificar nenhuma empresa nem jurisdição em 23 de dezembro de 2026. Confirme diretamente nas [issues do GitHub](https://github.com/Jeffser/Alpaca/issues) do proj
+- Se o Alpaca serve depende de você usar Linux, querer modelos do Ollama ou de nuvem por trás de um app nativo e aceitar um projeto de um único desenvolvedor, sem empresa nem política de privacidade indicadas.
+- Você usa Linux e quer um app de chat nativo do GNOME para o Ollama em vez de uma aba do navegador ou de um terminal
+- Você quer download de modelos, anexos de documentos, imagens e áudio e exportação de conversas em um único app
+- Você quer software gratuito GPL-3.0 que se instala pelo Flathub
+- Você aceita o armazenamento local de conversas sem criptografia ou criptografa você mesmo o disco do seu dispositivo
+- Espere, ou procure em outro lugar, se
+- Você usa Windows ou macOS; a PromptQuorum não encontrou download para nenhum dos dois em 23 de dezembro de 2026
+- Você precisa de uma política de privacidade formal ou de uma empresa com nome por trás da ferramenta
+- Você quer uma interface web multiusuário para uma equipe em vez de um app de desktop para um só usuário
+- Você precisa de um app para celular; o Alpaca é um app de desktop
+- Alpaca vs. outros clientes de chat para Ollama
+- O Alpaca é um entre vários clientes de chat de código aberto para o Ollama. Para uma seleção mais ampla de interfaces, incluindo as web, veja [Melhor interface para Ollama](/pt/prompt-bites/best-frontend-for-ollama), e para o catálogo completo o [diretório de IA local](/pt/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — um app de chat gratuito e de código aberto sob Apache-2.0 para macOS, iOS e visionOS que se conecta apenas a um servidor Ollama hospedado por você; o mais parecido com o Alpaca, mas para plataformas Apple. Veja a [análise do Enchanted](/pt/p
+- **[Jan](https://jan.ai)** — um app de chat de desktop gratuito e de código aberto para Windows, macOS e Linux, com seu próprio motor de modelos integrado além de suporte a Ollama e a APIs de nuvem. Veja a [análise do Jan](/pt/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — um app de chat de desktop gratuito e de código aberto para Windows, macOS e Linux que traz seu próprio motor de inferência local. A [análise](/pt/power-local-llm/gpt4all-review) registra a última atualização upstream em 27 de maio de 2025.
+- **[Msty](https://msty.app)** — um app de chat de desktop para Windows, macOS e Linux com plano gratuito que se conecta ao Ollama e a vários provedores de nuvem; não é de código aberto. Veja a [análise do Msty](/pt/power-local-llm/msty-review).
+- Esta não é uma lista exaustiva; o [diretório de IA local](/pt/directory) tem o catálogo completo e atualizado com regularidade, incluindo a entrada do Alpaca.
+- O Alpaca é uma interface gráfica para o Ollama e como ele difere do Ollama?
+- O Ollama executa os modelos; o Alpaca é um cliente de chat gráfico por cima dele. Segundo a documentação do projeto, o Alpaca pode iniciar um Ollama que detecte, conectar-se a um que rode em outro lugar ou usar provedores de nuvem, e acrescenta, em uma janela nativa do GNOME, download de modelos, vá
+- Sim. A PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. Uma chave de API de nuvem que você conectar é cobrada por esse provedor.
+- O Alpaca roda no Windows ou no macOS?
+- A PromptQuorum não encontrou download para Windows nem macOS em jeffser.com, no README do GitHub ou no Flathub em 23 de dezembro de 2026. O Alpaca é distribuído como Flatpak para aarch64 e x86_64, e o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial.
+- O Alpaca funciona no Ubuntu, no Fedora e em outras distribuições Linux?
+- O guia de instalação do Alpaca diz que ele é distribuído via Flatpak e Flathub, então uma distribuição com Flatpak e o repositório do Flathub ativados pode instalá-lo. No Ubuntu, o guia do Flathub lista `sudo apt install flatpak`, a adição do repositório do Flathub e uma reinicialização; depois exec
+- Preciso instalar o Ollama separadamente?
+- Não necessariamente. Segundo a documentação, a instância Ollama (Managed) executa o próprio Ollama quando o Alpaca detecta uma instalação do Ollama ou a extensão do Flatpak está instalada, e é apresentada como a instância recomendada. Você também pode se conectar a um servidor Ollama que você mesmo 
+- Quais motores de IA funcionam com o Alpaca?
+- O Ollama (gerenciado, externo ou na nuvem) é o principal. Os demais provedores são tratados como instâncias compatíveis com a OpenAI; a documentação marca ChatGPT, Gemini, DeepSeek, Groq Cloud e Qwen como testados e funcionando, e vários outros como não testados ou inconsistentes.
+- As minhas conversas no Alpaca são privadas e criptografadas?
+- Segundo o SECURITY.md, conversas, anexos, chaves de API e tokens de acesso ficam armazenados localmente em um arquivo SQLite3 sem criptografia, e o Alpaca não envia dados do usuário nem de uso. As mensagens enviadas a um provedor de nuvem vão para esse provedor.
+- Qual licença o Alpaca usa?
+- GPL-3.0. O arquivo COPYING do repositório contém a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later, ambos lidos em 23 de dezembro de 2026. Alguns artigos de terceiros falam em licença MIT; a PromptQuorum não encontrou licença MIT em nenhuma das duas fontes.
+- O Alpaca ainda recebe atualizações?
+- A versão mais recente no GitHub é a 9.2.5, de 3 de agosto de 2026, e o último push no repositório foi em 2 de outubro de 2026, ambos lidos em 23 de dezembro de 2026. Seis versões saíram entre 19 de fevereiro e 3 de agosto de 2026.
+- Página oficial do projeto, que descreve o Alpaca como um cliente de IA privado, com recursos, licença e notas de privacidade (em inglês).
+- https://jeffser.com/alpaca/alpaca.html
+- Índice da documentação: guia de instalação, início rápido, empacotamento e integrações (em inglês).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentação do Alpaca: instâncias
+- Ollama (Managed, External, Cloud), provedores compatíveis com a OpenAI e instâncias locais de voz e remoção de fundo (em inglês).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guia de instalação do Alpaca
+- Instalação via Flatpak e Flathub, e pacotes não oficiais do AUR, Nix e Snap (em inglês).
+- Repositório de código-fonte, README, licença, número de estrelas e histórico de versões (em inglês).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Empacotamento com suporte, canais oficiais de distribuição e notas sobre tratamento de dados (em inglês).
+- Página principal de distribuição com versão, notas de versão, tamanho e aviso legal (em inglês).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance no Flathub
+- Extensão do Flatpak que adiciona uma instância gerenciada do Ollama (em inglês).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support no Flathub
+- Extensão do Flatpak para aceleração por GPU com GPUs AMD (em inglês).
+- https://flathub.org/setup
+- Guia de configuração do Flathub
+- Como ativar Flatpak e Flathub no Ubuntu e em outras distribuições (em inglês).
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local a que este artigo pertence, incluindo a entrada do Alpaca.
+- [Melhor interface para Ollama](/pt/prompt-bites/best-frontend-for-ollama) — uma comparação mais ampla de interfaces para o Ollama, web e desktop.
+- [Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um app de chat para Ollama gratuito e de código aberto sob Apache-2.0 para macOS, iOS e visionOS.
+- [Análise do Jan](/pt/power-local-llm/jan-review) — um app de chat de desktop gratuito e de código aberto com seu próprio motor de modelos integrado.
+- [Análise do GPT4All](/pt/power-local-llm/gpt4all-review) — um app de chat de desktop gratuito e de código aberto que traz seu próprio motor de inferência local.
+- OllamaやクラウドのAIモデルを使い、ブラウザのタブやターミナルではなくGNOMEネイティブのチャット画面を求めるLinuxユーザー、およびオープンソースのOllamaチャットクライアントを比較している方
+- Alpacaレビュー：Ollama向けGNOMEデスクトップチャットアプリ
+- Alpacaレビュー：Ollama向けGNOMEチャットアプリ
+- Alpaca（[jeffser.com/alpaca](https://jeffser.com/alpaca)、ソースコードは[github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)）は、GNOMEデスクトップ向けの無料のオープンソースのGTK4/Libadwaita製チャットクライアントで、Flatpakとして配布されています。GitHubのリポジトリ説明は「Local and online AI hub」です。Alpacaはクライアントであり、モデルを動かすエンジンではありません。パソコン上で見つけた[Ollama](ht
+- AlpacaはOllamaとクラウドAPIに使える無料のオープンソース(GPL-3.0)GTK4チャットクライアントで、Flatpakで導入します。機能、プライバシー、代替アプリを紹介。
+- **AlpacaはFlathubがLinux向けFlatpakとして配布する、無料でオープンソース(GPL-3.0)のGTK4チャットクライアントで、Ollamaの起動や接続のほか、自分のキーでOpenAI互換のクラウドAPIも使えます。PromptQuorumは2026年12月23日にWindowsとmacOS向けのダウンロードを見つけられませんでした。**
+- Alpacaは、Ollama経由のローカルAIとOpenAI互換のクラウドAPIで動く、GNOMEデスクトップ向けの無料のオープンソースのチャットアプリです。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでサブスクリプション、有料プラン、アプリ内課金を見つけられませんでした。
+- ライセンス：GPL-3.0で、ソースコードはGitHubで公開
+- 接続先：Ollama(管理型、外部、クラウド)と、自分のAPIキーで使うOpenAI互換サービス
+- 導入：Flathubから。プロジェクトのSECURITY.mdによると、公式にサポートされるのはFlatpakのみ
+- プライバシー：SECURITY.mdによると、チャット、APIキー、トークンは暗号化されていないローカルのSQLite3ファイルに保存される
+- Alpacaと他のOllamaチャットクライアントの比較
+- Alpacaは、FlathubでFlatpakとして配布される無料でオープンソース(GPL-3.0)のGTK4/Libadwaita製チャットクライアントで、Ollamaを管理または接続し、OpenAI互換のクラウドAPIも使えます。
+- ブラウザのタブやターミナルでOllamaとチャットする代わりに、複数の会話、文書・画像・音声の添付、モデルのダウンロード機能を備えたGNOMEネイティブのアプリを使えます。Alpacaはパソコン上で見つけたOllamaを起動し、別の場所のOllamaに接続し、自分のキーでクラウドサービスを使うこともできます。
+- Flathubはaarch64とx86_64向けのビルドを掲載しています。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、FlathubでWindows、macOS、モバイル向けのダウンロードを見つけられませんでした
+- Flathubの概要データによると、Flatpakはダウンロードが約714 MiB、インストール後は約2.1 GiBです
+- リポジトリには${ST.ja('alpaca', 'bare')}を超えるGitHubスターがあります
+- Flathubの統計APIは、2026年12月23日に累計393,298件のインストールを示していました
+- チャットのほか、ドキュメントにはローカルの音声認識(OpenAI Whisper)、音声合成(Kokoro)、背景除去、内蔵Webブラウザが記載されています
+- PromptQuorumはAlpacaを実際には試していません。以下の内容は、プロジェクトのドキュメント、README、SECURITY.md、Flathubの掲載ページに基づきます
+- Alpacaの[プロジェクトページ](https://jeffser.com/alpaca)は、これを「a private AI client」と呼んでいます。[README](https://github.com/Jeffser/Alpaca)は「an Ollama client where you can manage and chat with multiple models」「an easy and beginner friendly way of interacting with local AI」と説明し、リポジトリの説明は「Local and online AI hub」です(2
+- 中核機能：モデルのバックエンドにリクエストを送り、返答を表示するGTK4/Libadwaita製のネイティブチャット画面
+- インスタンス：[ドキュメント](https://jeffser.com/alpaca/sections/instances.html)によると、同時に有効なインスタンスは1つです。Ollama (Managed)は、Alpacaが検出したOllamaまたはFlatpak拡張機能のOllamaを実行し、ドキュメントは推奨のインスタンスとしています
+- そのほかのOllamaインスタンス：Ollama (External)は自分で運用するOllamaサーバーに接続します(ドキュメントはDockerを提案)。Ollama (Cloud)にはOllamaアカウントのAPIキーが必要です
+- クラウドサービス：OpenAI互換のインスタンスです。ドキュメントは、OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud、Qwen (DashScope)を動作確認済み、Anthropic、OpenRouter、Fireworks AI、Mistral AI、Llama APIを「inconsistent functionality」、残りを未検証としています
+- 開発者：[GitHub](https://github.com/Jeffser)でJeffserの名前で公開している1人のメンテナーです。Flathubは開発者をJeffry Samuel Eduarte Rojasと記載しています
+- 独立性：READMEとFlathubの掲載ページはどちらも、このプロジェクトがOllamaとは無関係だと明記しています
+- 以下の機能は[README](https://github.com/Jeffser/Alpaca)と[ドキュメント](https://jeffser.com/alpaca/alpaca.html)を2026年12月23日に読み取った内容です。PromptQuorumは試していません。
+- **モデル管理** — アプリ内でOllamaモデルを取得・削除し、プロフィール画像を設定し、Ollamaインスタンスでは既存モデルやGGUFファイルからカスタムモデルを作成できます
+- **チャット** — 1つの会話で複数モデルを使えるほか、フォルダ、テンプレート、チャットの複製、メッセージの編集・削除・コピー、(モデルの返答では)再生成に対応します
+- **添付** — テキスト、Markdown、PDF、ODT、DOCX、PPTXの文書、コードファイル、YouTubeの字幕、Webサイトのテキスト、音声・動画の文字起こし、画像に対応します(画像には視覚対応モデルが必要)
+- **ツールとアクティビティ** — 対応モデルではWeb検索、ターミナル、背景除去が使えます。内蔵のミニアプリには、Webブラウザ、カメラ、LaTeXエディタ、コードエディタと実行環境、文字起こし、Live Chatがあります
+- **音声** — OpenAI Whisperによる音声認識とKokoroによる音声合成で、ドキュメントによればどちらも公式Flatpakに含まれます。チャットはポッドキャストの.wavファイルとして書き出せます
+- **返答の表示** — シンタックスハイライト付きのコードブロック(コピー、ダウンロード、編集、実行)、xlsxで書き出せる表、レンダリングされたLaTeX数式
+- **インポートとエクスポート** — チャットは、再インポートできる.dbファイル、Markdown(Obsidian形式も可)、JSONで書き出せます
+- **Quick Ask** — キーボードショートカット、またはGNOMEの設定で有効にした後はGNOME検索から開く、一時的なチャットウィンドウです
+- **言語** — READMEの翻訳者一覧には日本語、ドイツ語、フランス語、スペイン語、ブラジルポルトガル語、簡体字中国語、アラビア語を含む24言語が載っていますが、韓国語はありません。ドキュメントによると、公式FlatpakのKokoro音声には現時点で日本語と中国語(標準語)がありません
+- 視覚、ツール、思考ブロックはAlpacaではなく、選んだモデルに左右されます。ドキュメントは、YouTubeやWebサイトの添付は対象サイトの変更で動かなくなることがあるとして、送信前に出力を確認するよう促しています。
+- **AlpacaはFlathubからFlatpakとしてインストールします。グラフィカルなアプリストアでも、ターミナルのコマンド1つでも可能です。** Alpacaの[インストールガイド](https://jeffser.com/alpaca/installation-guide.html)は、公式にはFlatpakとFlathubで配布していると述べています。Flatpakのないディストリビューションでは、[Flathubのセットアップガイド](https://flathub.org/setup)のとおり、先にFlatpakとFlathubリポジトリを設定する必要があります。
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)のインストールボタン
+- `flatpak install flathub com.jeffser.Alpaca`
+- 拡張機能[Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 拡張機能[Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux (AUR)、Nix、Snap向けのパッケージもありますが、インストールガイドは公式にはメンテナンスされておらず、完全性は保証されないとしています。[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)は、公式の配布チャネルをGitHub ReleasesとFlathubのみとしています。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しています。PromptQuorumは2026年12
+- 2026年10月2日(リポジトリへの最新プッシュ)
+- デスクトップチャットクライアント(GTK4/Libadwaita)
+- ハイブリッド：ローカルのOllamaまたはクラウドAPI
+- Linux(Flatpak：aarch64、x86_64)
+- ダウンロード714 MiB、インストール後2.1 GiB
+- 2026年12月23日に、[GitHubのリリース](https://github.com/Jeffser/Alpaca/releases)、[リポジトリ](https://github.com/Jeffser/Alpaca)、[Flathubの掲載ページ](https://flathub.org/apps/com.jeffser.Alpaca)、Flathubの[統計](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)から読み取りました。2026年2月19日から8月3日の間に6つのリリース(9.2.0から9.2.5)が出ており、2026
+- Alpacaは無料で使えます。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。プロジェクトページは、モデルが直接インターネットにアクセスすることはなく、モデルをダウンロードした後はアプリがオフラインで動作すると述べています。
+- ライセンス：GPL-3.0です。リポジトリのCOPYINGファイルはGNU General Public License第3版で、Flathubのメタデータには GPL-3.0-or-later と記載されています。一部の第三者記事はAlpacaをMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITを見つけられませんでした
+- 保存：[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)によると、ユーザーデータは暗号化されていないSQLite3(.db)ファイルに保存され、チャットのメタデータ、メッセージ、添付ファイル、APIキー、ベアラートークン、モデルのメタデータ、設定が含まれます
+- テレメトリ：SECURITY.mdは、Alpacaがユーザーデータや利用データをインターネットへアップロードしないと述べています
+- ネットワーク通信：クラウドサービスやOllamaのクラウドには送信したメッセージが渡り、Web検索ツール、内蔵ブラウザ、WebサイトやYouTubeの添付はインターネットからページを取得します。ブラウザの検索エンジンはStartpage、DuckDuckGo、Google、または独自のものに設定できます
+- 運営者：PromptQuorumは、jeffser.com、GitHubのリポジトリ、Flathubで会社名、事業者情報、プライバシーポリシーを見つけられませんでした。READMEは、このプロジェクトがOllamaとは無関係(「not affiliated at all with Ollama」)であり、モデルが生成したコードによる損害について開発者は責任を負わないと述べています
+- 法務、コンプライアンス、データ所在地に関する判断がAlpacaの責任主体に左右される場合、PromptQuorumは2026年12月23日に会社や管轄を確認できませんでした。頼る前に、プロジェクトの[GitHub Issues](https://github.com/Jeffser/Alpaca/issues)で直接確認してください。
+- Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていない1人開発のプロジェクトで構わないかによります。
+- Linuxを使っていて、ブラウザのタブやターミナルではなく、Ollama用のGNOMEネイティブなチャットアプリを使いたい
+- モデルのダウンロード、文書・画像・音声の添付、チャットの書き出しを1つのアプリで行いたい
+- Flathubからインストールできる無料のGPL-3.0ソフトウェアがほしい
+- 暗号化されていないローカルのチャット保存で問題ない、またはデバイスのディスクを自分で暗号化している
+- WindowsまたはmacOSを使っている。PromptQuorumは2026年12月23日にどちらのダウンロードも見つけられませんでした
+- 正式なプライバシーポリシーや、ツールの背後にいる会社名が必要
+- 1人用のデスクトップアプリではなく、チーム向けのマルチユーザーWeb画面がほしい
+- モバイルアプリが必要。Alpacaはデスクトップアプリです
+- Alpacaと他のOllamaチャットクライアントの比較
+- AlpacaはOllama向けのオープンソースのチャットクライアントの1つです。Web画面を含む、より幅広いフロントエンドは[Ollamaのベストフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)、全カタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — macOS、iOS、visionOS向けの無料のオープンソース(Apache-2.0)チャットアプリで、自分でホストするOllamaサーバーにのみ接続します。Alpacaに最も近い存在ですが、Appleのプラットフォーム向けです。[Enchantedのレビュー](/ja/power-local-llm/enchanted-review)を参照してください。
+- **[Jan](https://jan.ai)** — Windows、macOS、Linux向けの無料のオープンソースのデスクトップチャットアプリで、独自の内蔵モデルエンジンに加えてOllamaとクラウドAPIにも対応します。[Janのレビュー](/ja/power-local-llm/jan-review)を参照してください。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Windows、macOS、Linux向けの無料のオープンソースのデスクトップチャットアプリで、独自のローカル推論エンジンを同梱しています。その[レビュー](/ja/power-local-llm/gpt4all-review)は、最新のアップストリーム更新を2025年5月27日と記録しています。
+- **[Msty](https://msty.app)** — Windows、macOS、Linux向けのデスクトップチャットアプリで、無料プランがあり、Ollamaと複数のクラウドサービスに接続します。オープンソースではありません。[Mstyのレビュー](/ja/power-local-llm/msty-review)を参照してください。
+- これは網羅的なリストではありません。[ローカルAIディレクトリ](/ja/directory)には、Alpaca自身の項目を含む、定期的に更新される全カタログがあります。
+- AlpacaはOllamaのGUIですか。Ollamaとの違いは何ですか？
+- Ollamaがモデルを実行し、Alpacaはその上のグラフィカルなチャットクライアントです。プロジェクトのドキュメントによると、Alpacaは検出したOllamaを起動し、別の場所で動くOllamaに接続し、クラウドサービスも使えます。さらに、GNOMEネイティブのウィンドウでモデルのダウンロード、複数のチャット、添付、インポートとエクスポートを提供します。
+- はい。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。接続するクラウドAPIのキーは、そのサービスが課金します。
+- PromptQuorumは2026年12月23日に、jeffser.com、GitHubのREADME、FlathubでWindowsとmacOS向けのダウンロードを見つけられませんでした。Alpacaはaarch64とx86_64向けのFlatpakとして配布され、プロジェクトのSECURITY.mdは公式にサポートされるのはFlatpakのみと述べています。
+- AlpacaはUbuntu、Fedoraなど他のLinuxディストリビューションで使えますか？
+- Alpacaのインストールガイドは、FlatpakとFlathubで配布していると述べています。そのためFlatpakとFlathubリポジトリが有効なディストリビューションならインストールできます。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しており、その後`flatpak install flathub com.jeffser.Alpaca`を実行します。日本語の解説としては、gihyo.jpの「Ubuntu Weekly Recipe」[第841回](https://gihyo.j
+- Ollamaを別にインストールする必要はありますか？
+- 必ずしも必要ではありません。ドキュメントによると、AlpacaがOllamaのインストールを検出した場合、またはFlatpak拡張機能をインストールした場合は、Ollama (Managed)インスタンスがOllamaを自分で実行し、推奨のインスタンスとされています。自分で運用するOllamaサーバーやOllamaのクラウドに接続することもできます。
+- 主なものはOllama(管理型、外部、クラウド)です。ほかのサービスはOpenAI互換のインスタンスとして扱われ、ドキュメントはChatGPT、Gemini、DeepSeek、Groq Cloud、Qwenを動作確認済み、そのほかの複数を未検証または動作が不安定としています。
+- Alpacaのチャットは非公開で暗号化されていますか？
+- SECURITY.mdによると、チャット、添付、APIキー、ベアラートークンは暗号化されていないSQLite3ファイルにローカル保存され、Alpacaはユーザーデータや利用データをアップロードしません。クラウドサービスに送ったメッセージは、そのサービスに渡ります。
+- GPL-3.0です。リポジトリのCOPYINGファイルにはGNU General Public License第3版が含まれ、Flathubのメタデータには GPL-3.0-or-later と記載されています。どちらも2026年12月23日に読み取りました。一部の第三者記事はMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITライセンスを見つけられませんでした。
+- GitHubの最新リリースは2026年8月3日の9.2.5で、リポジトリへの最新プッシュは2026年10月2日です。どちらも2026年12月23日に読み取りました。2026年2月19日から8月3日の間に6つのリリースが出ています。
+- AlpacaをプライベートなAIクライアントとして紹介する公式プロジェクトページ。機能、ライセンス、プライバシーの記載あり(英語)。
+- https://jeffser.com/alpaca/alpaca.html
+- ドキュメントの目次：インストールガイド、クイックスタート、パッケージング、連携(英語)。
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed、External、Cloud)、OpenAI互換サービス、ローカルの音声・背景除去インスタンス(英語)。
+- https://jeffser.com/alpaca/installation-guide.html
+- FlatpakとFlathubでの導入、および非公式のAUR、Nix、Snapパッケージ(英語)。
+- ソースコードのリポジトリ、README、ライセンス、スター数、リリース履歴(英語)。
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- サポート対象のパッケージ、公式の配布チャネル、データの扱いに関する記載(英語)。
+- バージョン、リリースノート、サイズ、免責事項を含む主要な配布ページ(英語)。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- FlathubのAlpaca Ollama Instance
+- 管理型のOllamaインスタンスを追加するFlatpak拡張機能(英語)。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- FlathubのAlpaca AMD Support
+- AMD GPUによるGPUアクセラレーション用のFlatpak拡張機能(英語)。
+- https://flathub.org/setup
+- UbuntuなどでFlatpakとFlathubを有効にする方法(英語)。
+- https://gihyo.jp/admin/serial/01/ubuntu-recipe/0841
+- Ubuntu Weekly Recipe 第841回(gihyo.jp)
+- Alpaca 2.9.0とUbuntu 24.04でのOllamaのGUIフロントエンド導入を解説した日本語記事。
+- [ローカルAIディレクトリ](/ja/directory) — この記事が属するローカルAIツールの全カタログ。Alpacaの項目も含みます。
+- [Ollamaのベストフロントエンド](/ja/prompt-bites/best-frontend-for-ollama) — WebとデスクトップのOllamaフロントエンドをより幅広く比較します。
+- [Enchantedレビュー](/ja/power-local-llm/enchanted-review) — macOS、iOS、visionOS向けの無料のオープンソース(Apache-2.0)Ollamaチャットアプリ。
+- [Janレビュー](/ja/power-local-llm/jan-review) — 独自の内蔵モデルエンジンを持つ、無料のオープンソースのデスクトップチャットアプリ。
+- [GPT4Allレビュー](/ja/power-local-llm/gpt4all-review) — 独自のローカル推論エンジンを同梱する、無料のオープンソースのデスクトップチャットアプリ。
+- 使用 Ollama 或云端 AI 模型、希望用原生 GNOME 聊天界面而不是浏览器标签页或终端的 Linux 用户，以及正在比较开源 Ollama 聊天客户端的读者
+- Alpaca 评测：Ollama 的 GNOME 聊天客户端
+- Alpaca（[jeffser.com/alpaca](https://jeffser.com/alpaca)，源代码位于 [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)）是一款面向 GNOME 桌面的免费开源 GTK4/Libadwaita 聊天客户端，以 Flatpak 形式分发。其 GitHub 仓库描述为“Local and online AI hub”。Alpaca 是客户端，不是模型引擎：它可以启动在你电脑上找到的 [Ollama](https://ollama.com) 服务器，连接到其他位置运行的 O
+- Alpaca 是免费开源（GPL-3.0）的 GTK4 聊天客户端，可连接 Ollama 和云端 API，通过 Flatpak 安装。介绍功能、隐私情况和替代方案。
+- **Alpaca 是 Flathub 以 Flatpak 形式面向 Linux 分发的免费开源（GPL-3.0）GTK4 聊天客户端：它可以启动或连接 Ollama，也可用你自己的密钥接入兼容 OpenAI 的云端 API；PromptQuorum 在 2026年12月23日没有找到 Windows 或 macOS 下载。**
+- Alpaca 是一款面向 GNOME 桌面的免费开源聊天应用，通过 Ollama 使用本地 AI，也可使用兼容 OpenAI 的云端 API。PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到订阅、付费档位或应用内购买。
+- 许可证：GPL-3.0，源代码公开在 GitHub
+- 后端：Ollama（托管、外部或云端）以及使用你自己 API 密钥的兼容 OpenAI 的服务商
+- 安装：通过 Flathub；该项目的 SECURITY.md 表示官方只支持 Flatpak
+- 隐私：据 SECURITY.md，聊天记录、API 密钥和令牌以未加密形式保存在本地 SQLite3 文件中
+- Alpaca 是一款免费开源（GPL-3.0）的 GTK4/Libadwaita 聊天客户端，以 Flatpak 形式在 Flathub 上提供，可管理或连接 Ollama，也能使用兼容 OpenAI 的云端 API。
+- 你不必在浏览器标签页或终端里与 Ollama 聊天，而是使用原生 GNOME 应用，它支持多个对话、文档、图片和音频附件，并内置模型下载。Alpaca 可以启动在你电脑上找到的 Ollama，连接到其他位置的 Ollama，或用你自己的密钥使用云端服务商。
+- Flathub 列出 aarch64 和 x86_64 构建；PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到 Windows、macOS 或移动端下载
+- 据 Flathub 的摘要数据，该 Flatpak 下载约 714 MiB，安装后约 2.1 GiB
+- 该仓库有超过 ${ST.zh('alpaca', 'bare')} 个 GitHub 星标
+- Flathub 统计 API 在 2026年12月23日显示累计安装 393,298 次
+- 除聊天外，文档还列出本地语音转文字（OpenAI Whisper）、文字转语音（Kokoro）、背景移除和内置网页浏览器
+- PromptQuorum 没有实际测试过 Alpaca；以下内容来自该项目的文档、README、SECURITY.md 和 Flathub 页面
+- Alpaca 的[项目页面](https://jeffser.com/alpaca)称其为“a private AI client”。其 [README](https://github.com/Jeffser/Alpaca) 写道“an Ollama client where you can manage and chat with multiple models”和“an easy and beginner friendly way of interacting with local AI”，仓库描述为“Local and online AI hub”（2026年12月23日读取）。Alpa
+- 核心功能：原生 GTK4/Libadwaita 聊天界面，把请求发送给模型后端并显示回复
+- 实例：据[文档](https://jeffser.com/alpaca/sections/instances.html)，同一时间只有一个实例处于活动状态；Ollama (Managed) 会运行 Alpaca 检测到的 Ollama 或 Flatpak 扩展中的 Ollama，文档称其为推荐实例
+- 其他 Ollama 实例：Ollama (External) 连接到你自己运行的 Ollama 服务器（文档建议使用 Docker），Ollama (Cloud) 需要 Ollama 账户的 API 密钥
+- 云端服务商：兼容 OpenAI 的实例；文档把 OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud 和 Qwen (DashScope) 标为已测试可用，把 Anthropic、OpenRouter、Fireworks AI、Mistral AI 和 Llama API 标为“inconsistent functionality”，其余标为未测试
+- 开发者：一位以 Jeffser 名义在 [GitHub](https://github.com/Jeffser) 发布的维护者；Flathub 将开发者列为 Jeffry Samuel Eduarte Rojas
+- 独立性：README 和 Flathub 页面都说明该项目与 Ollama 没有隶属关系
+- 以下功能来自 [README](https://github.com/Jeffser/Alpaca) 和[文档](https://jeffser.com/alpaca/alpaca.html)（2026年12月23日读取）。PromptQuorum 没有测试过这些功能。
+- **模型管理** — 在应用内拉取和删除 Ollama 模型、设置头像，并可在 Ollama 实例上基于现有模型或 GGUF 文件创建自定义模型
+- **聊天** — 在一次对话中使用多个模型，支持文件夹、模板、复制聊天，以及编辑、删除、复制消息或（针对模型回复）重新生成
+- **附件** — 文本、Markdown、PDF、ODT、DOCX 和 PPTX 文档、代码文件、YouTube 字幕、网站文本、音频和视频转录，以及图片（图片需要具备视觉能力的模型）
+- **工具与活动** — 对兼容的模型提供网页搜索、终端和背景移除；内置小应用包括网页浏览器、摄像头、LaTeX 编辑器、代码编辑器与运行器、转录工具和 Live Chat
+- **语音** — 用 OpenAI Whisper 做语音转文字，用 Kokoro 做文字转语音，据文档两者都包含在官方 Flatpak 中；聊天可导出为播客 .wav 文件
+- **回复** — 带语法高亮的代码块（可复制、下载、编辑和运行）、可导出为 xlsx 的表格，以及渲染后的 LaTeX 公式
+- **导入与导出** — 聊天可导出为可重新导入的 .db 文件、Markdown（含 Obsidian 风格）或 JSON
+- **Quick Ask** — 一个临时聊天窗口，可通过键盘快捷键打开，或在 GNOME 设置中启用后从 GNOME 搜索打开
+- **语言** — README 的译者表列出 24 种语言，包括日语、德语、法语、西班牙语、巴西葡萄牙语、简体中文和阿拉伯语，但没有韩语；文档称官方 Flatpak 的 Kokoro 语音目前没有日语和普通话
+- 视觉能力、工具和思考块取决于你选择的模型，而不是 Alpaca。文档提醒，YouTube 和网站附件可能在这些网站变化时失效，并建议在发送前检查输出。
+- **Alpaca 通过 Flathub 以 Flatpak 形式安装，可使用图形化应用商店，也可只用一条终端命令。** Alpaca 的[安装指南](https://jeffser.com/alpaca/installation-guide.html)称其官方通过 Flatpak 和 Flathub 分发；没有 Flatpak 的发行版需要先设置 Flatpak 和 Flathub 仓库，详见 [Flathub 设置指南](https://flathub.org/setup)。
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca) 上的安装按钮
+- `flatpak install flathub com.jeffser.Alpaca`
+- 扩展 [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 扩展 [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux (AUR)、Nix 和 Snap 也有软件包，但安装指南称它们不是官方维护的，完整性无法保证，而 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) 将 GitHub Releases 和 Flathub 列为仅有的官方渠道。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启。PromptQuorum 在 2026年12月23日没有在 jeffser.com、README 或 Flathub 上找
+- Linux（Flatpak：aarch64、x86_64）
+- 2026年12月23日读取自 [GitHub 发布页](https://github.com/Jeffser/Alpaca/releases)、[仓库](https://github.com/Jeffser/Alpaca)、[Flathub 页面](https://flathub.org/apps/com.jeffser.Alpaca)和 Flathub 的[统计数据](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)。2026年2月19日至8月3日间发布了六个版本（9.2.0 至 9.2.5），2026年12月23日的发布页没有更新的版
+- Alpaca 可免费使用：PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。项目页面称模型不能直接访问互联网，下载模型后应用可离线运行。
+- 许可证：GPL-3.0。仓库的 COPYING 文件是 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later；一些第三方文章称 Alpaca 采用 MIT 许可证，PromptQuorum 在这两个来源中都没有找到 MIT
+- 存储：据 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)，用户数据保存在未加密的 SQLite3（.db）文件中，其中包含聊天元数据、消息、附件、API 密钥、承载令牌、模型元数据和偏好设置
+- 遥测：SECURITY.md 称 Alpaca 不会向互联网上传用户数据或使用数据
+- 网络流量：云端服务商或 Ollama 云会收到你发送给它的消息，网页搜索工具、内置浏览器以及网站或 YouTube 附件会从互联网获取页面；浏览器的搜索引擎可设为 Startpage、DuckDuckGo、Google 或自定义
+- 运营方：PromptQuorum 没有在 jeffser.com、GitHub 仓库或 Flathub 上找到公司名称、法律声明或隐私政策；README 称该项目与 Ollama 毫无隶属关系（“not affiliated at all with Ollama”），并称开发者不对模型生成的代码造成的损害负责
+- 如果某项法律、合规或数据驻留决策取决于 Alpaca 由谁负责，PromptQuorum 在 2026年12月23日无法核实任何公司或司法管辖区。依赖它之前，请直接通过该项目的 [GitHub issues](https://github.com/Jeffser/Alpaca/issues) 确认。
+- Alpaca 是否适合你，取决于你是否使用 Linux、是否想在原生应用背后使用 Ollama 或云端模型，以及你能否接受一个没有公布公司或隐私政策的单人开发项目。
+- 你使用 Linux，想要一个原生 GNOME 聊天应用来使用 Ollama，而不是浏览器标签页或终端
+- 你想在一个应用里完成模型下载、文档、图片和音频附件以及聊天导出
+- 你想要可从 Flathub 安装的免费 GPL-3.0 软件
+- 你能接受聊天记录在本地未加密存储，或者自己对设备磁盘加密
+- 你使用 Windows 或 macOS；PromptQuorum 在 2026年12月23日没有找到这两个系统的下载
+- 你想要面向团队的多用户网页界面，而不是单用户桌面应用
+- Alpaca 是 Ollama 的几款开源聊天客户端之一。想了解包括网页界面在内的更多前端，请见[最佳 Ollama 前端](/zh/prompt-bites/best-frontend-for-ollama)，完整目录请见[本地 AI 目录](/zh/directory)。
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — 面向 macOS、iOS 和 visionOS 的免费开源（Apache-2.0）聊天应用，只连接自托管的 Ollama 服务器；与 Alpaca 最接近，但面向 Apple 平台。见 [Enchanted 评测](/zh/power-local-llm/enchanted-review)。
+- **[Jan](https://jan.ai)** — 面向 Windows、macOS 和 Linux 的免费开源桌面聊天应用，有自己的内置模型引擎，同时支持 Ollama 和云端 API。见 [Jan 评测](/zh/power-local-llm/jan-review)。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — 面向 Windows、macOS 和 Linux 的免费开源桌面聊天应用，自带本地推理引擎。其[评测](/zh/power-local-llm/gpt4all-review)记录的最近一次上游更新是 2025年5月27日。
+- **[Msty](https://msty.app)** — 面向 Windows、macOS 和 Linux 的桌面聊天应用，有免费档位，可连接 Ollama 和多家云端服务商；它不是开源的。见 [Msty 评测](/zh/power-local-llm/msty-review)。
+- 这不是详尽的列表；[本地 AI 目录](/zh/directory)有完整且定期更新的目录，包括 Alpaca 自己的条目。
+- Alpaca 是 Ollama 的图形界面吗？它与 Ollama 有什么区别？
+- Ollama 负责运行模型，Alpaca 是其上的图形聊天客户端。据该项目的文档，Alpaca 可以启动它检测到的 Ollama、连接到其他位置运行的 Ollama，或使用云端服务商，并在原生 GNOME 窗口中提供模型下载、多个聊天、附件以及导入和导出。
+- 是的。PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。你接入的云端 API 密钥由对应服务商计费。
+- PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub README 或 Flathub 上找到 Windows 或 macOS 下载。Alpaca 以面向 aarch64 和 x86_64 的 Flatpak 分发，该项目的 SECURITY.md 称官方只支持 Flatpak。
+- Alpaca 能在 Ubuntu、Fedora 等其他 Linux 发行版上使用吗？
+- Alpaca 的安装指南称它通过 Flatpak 和 Flathub 分发，所以启用了 Flatpak 和 Flathub 仓库的发行版都可以安装。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启；然后运行 `flatpak install flathub com.jeffser.Alpaca`。
+- 不一定。据文档，当 Alpaca 检测到 Ollama 安装或已安装 Flatpak 扩展时，Ollama (Managed) 实例会自行运行 Ollama，并被列为推荐实例。你也可以改为连接到自己运行的 Ollama 服务器或 Ollama 云。
+- 主要是 Ollama（托管、外部或云端）。其他服务商按兼容 OpenAI 的实例处理；文档把 ChatGPT、Gemini、DeepSeek、Groq Cloud 和 Qwen 标为已测试可用，把另外几个标为未测试或表现不一致。
+- 据 SECURITY.md，聊天记录、附件、API 密钥和承载令牌以未加密形式保存在本地 SQLite3 文件中，Alpaca 不会上传用户数据或使用数据。发送给云端服务商的消息会交给该服务商。
+- GPL-3.0。仓库的 COPYING 文件包含 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later，两者均于 2026年12月23日读取。一些第三方文章称其为 MIT 许可证；PromptQuorum 在这两个来源中都没有找到 MIT 许可证。
+- GitHub 上的最新版本是 2026年8月3日的 9.2.5，仓库最近一次推送是 2026年10月2日，两者均于 2026年12月23日读取。2026年2月19日至8月3日间发布了六个版本。
+- 官方项目页面，将 Alpaca 描述为私人 AI 客户端，包含功能、许可证和隐私说明（英文）。
+- https://jeffser.com/alpaca/alpaca.html
+- 文档索引：安装指南、快速入门、打包和集成（英文）。
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed、External、Cloud)、兼容 OpenAI 的服务商，以及本地语音和背景移除实例（英文）。
+- https://jeffser.com/alpaca/installation-guide.html
+- 通过 Flatpak 和 Flathub 安装，以及非官方的 AUR、Nix 和 Snap 软件包（英文）。
+- 源代码仓库、README、许可证、星标数和版本历史（英文）。
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- 受支持的打包方式、官方分发渠道和数据处理说明（英文）。
+- 主要分发页面，包含版本、发布说明、大小和免责声明（英文）。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Flathub 上的 Alpaca Ollama Instance
+- 添加托管 Ollama 实例的 Flatpak 扩展（英文）。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Flathub 上的 Alpaca AMD Support
+- 用于 AMD 显卡 GPU 加速的 Flatpak 扩展（英文）。
+- https://flathub.org/setup
+- 如何在 Ubuntu 和其他发行版上启用 Flatpak 和 Flathub（英文）。
+- [本地 AI 目录](/zh/directory) — 本文所属的完整本地 AI 工具目录，包含 Alpaca 的条目。
+- [最佳 Ollama 前端](/zh/prompt-bites/best-frontend-for-ollama) — 对网页和桌面 Ollama 前端更广泛的比较。
+- [Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 macOS、iOS 和 visionOS 的免费开源（Apache-2.0）Ollama 聊天应用。
+- [Jan 评测](/zh/power-local-llm/jan-review) — 自带内置模型引擎的免费开源桌面聊天应用。
+- [GPT4All 评测](/zh/power-local-llm/gpt4all-review) — 自带本地推理引擎的免费开源桌面聊天应用。
+- مستخدمو Linux الذين يشغّلون Ollama أو نماذج ذكاء اصطناعي سحابية ويريدون واجهة محادثة أصلية لـ GNOME بدل علامة تبويب في المتصفح أو الطرفية، ومن يقارنون عملاء محادثة Ollama مفتوحة المصدر
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca)، والكود المصدري على [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) عميل محادثة مجاني ومفتوح المصدر مبني بـ GTK4/Libadwaita لسطح مكتب GNOME، ويُوزَّع بصيغة Flatpak. وصف المستودع على GitHub هو "Local and online AI hub". Alpaca ع
+- Alpaca عميل محادثة GTK4 مجاني ومفتوح المصدر (GPL-3.0) يعمل مع Ollama وواجهات API السحابية ويُثبَّت بصيغة Flatpak. الميزات والخصوصية والبدائل.
+- تطبيق محادثة Alpaca لـ GNOME
+- **Alpaca عميل محادثة GTK4 مجاني ومفتوح المصدر (GPL-3.0) يوزّعه Flathub بصيغة Flatpak لنظام Linux: يشغّل Ollama أو يتصل به أو يستخدم واجهات API سحابية متوافقة مع OpenAI بمفتاحك؛ ولم تجد PromptQuorum تنزيلًا لـ Windows أو macOS في 23 ديسمبر 2026.**
+- Alpaca تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب GNOME يعمل مع الذكاء الاصطناعي المحلي عبر Ollama ومع واجهات API سحابية متوافقة مع OpenAI. لم تجد PromptQuorum اشتراكًا أو باقة مدفوعة أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026.
+- الترخيص: GPL-3.0، والكود المصدري عام على GitHub
+- الخلفيات: Ollama (مُدار أو خارجي أو سحابي) ومزوّدون متوافقون مع OpenAI بمفتاح API الخاص بك
+- التثبيت: من Flathub؛ ويذكر ملف SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا
+- الخصوصية: تُحفظ المحادثات ومفاتيح API والرموز دون تشفير في ملف SQLite3 محلي، بحسب SECURITY.md
+- Alpaca عميل محادثة GTK4/Libadwaita مجاني ومفتوح المصدر (GPL-3.0)، مُحزَّم بصيغة Flatpak على Flathub، يدير Ollama أو يتصل به ويمكنه أيضًا استخدام واجهات API سحابية متوافقة مع OpenAI.
+- بدل الدردشة مع Ollama في علامة تبويب بالمتصفح أو في الطرفية، تحصل على تطبيق GNOME أصلي يدعم عدة محادثات ومرفقات من المستندات والصور والصوت وتنزيل النماذج. يمكن لـ Alpaca تشغيل Ollama يجده على جهازك، أو الاتصال بآخر في مكان آخر، أو استخدام مزوّد سحابي بمفتاحك الخاص.
+- يعرض Flathub إصدارات لمعماريتي aarch64 وx86_64؛ ولم تجد PromptQuorum تنزيلًا لـ Windows أو macOS أو الهاتف على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026
+- حجم تنزيل Flatpak نحو 714 MiB ويشغل نحو 2.1 GiB بعد التثبيت، بحسب بيانات الملخص في Flathub
+- للمستودع أكثر من ${ST.ar('alpaca', 'bare')} نجمة على GitHub، وأظهرت واجهة إحصاءات Flathub 393,298 عملية تثبيت إجمالًا في 23 ديسمبر 2026
+- إلى جانب المحادثة، تذكر الوثائق تحويل الكلام إلى نص محليًا (OpenAI Whisper) وتحويل النص إلى كلام (Kokoro) وأداة إزالة الخلفية ومتصفح ويب مدمجًا
+- لم تختبر PromptQuorum تطبيق Alpaca عمليًا؛ والمعلومات أدناه مأخوذة من وثائق المشروع وREADME وSECURITY.md وصفحة Flathub
+- تصف [صفحة المشروع](https://jeffser.com/alpaca) تطبيق Alpaca بأنه "a private AI client". ويصفه [README](https://github.com/Jeffser/Alpaca) بأنه "an Ollama client where you can manage and chat with multiple models" وبأنه "an easy and beginner friendly way of interacting with local AI"، ويقول وصف المست
+- الوظيفة الأساسية: واجهة محادثة أصلية بـ GTK4/Libadwaita ترسل الطلبات إلى خلفية النماذج وتعرض الرد
+- النُّسخ (Instances): بحسب [الوثائق](https://jeffser.com/alpaca/sections/instances.html)، تكون نسخة واحدة فقط نشطة في كل مرة؛ وتشغّل Ollama (Managed) نسخة Ollama التي يكتشفها Alpaca أو تلك الموجودة في إضافة Flatpak، وتصفها الوثائق بأنها النسخة الموصى بها
+- نسخ Ollama الأخرى: تتصل Ollama (External) بخادم Ollama تشغّله بنفسك مع اقتراح Docker في الوثائق، وتحتاج Ollama (Cloud) إلى مفتاح API من حساب Ollama
+- المزوّدون السحابيون: نسخ متوافقة مع OpenAI؛ تصنّف الوثائق OpenAI ChatGPT وGoogle Gemini وDeepSeek وGroq Cloud وQwen (DashScope) على أنها مُختبرة وتعمل، وAnthropic وOpenRouter وFireworks AI وMistral AI وLlama API على أنها "inconsistent functionality"، وما عداها على أنه غير مُختبر
+- المطوّر: مشرف واحد ينشر باسم Jeffser على [GitHub](https://github.com/Jeffser)؛ ويذكر Flathub المطوّر باسم Jeffry Samuel Eduarte Rojas
+- الاستقلال: يوضح README وصفحة Flathub كلاهما أن المشروع غير تابع لـ Ollama
+- الميزات أدناه مأخوذة من [README](https://github.com/Jeffser/Alpaca) و[الوثائق](https://jeffser.com/alpaca/alpaca.html)، وقد قُرئت في 23 ديسمبر 2026. لم تختبرها PromptQuorum.
+- **مدير النماذج** — تنزيل نماذج Ollama وحذفها داخل التطبيق وتعيين صور الملفات الشخصية وإنشاء نماذج مخصصة من نموذج موجود أو ملف GGUF على نسخ Ollama
+- **المحادثات** — عدة نماذج في محادثة واحدة، ومجلدات، وقوالب، ونسخ مكررة من المحادثات، وتحرير الرسائل أو حذفها أو نسخها أو (لردود النموذج) إعادة توليدها
+- **المرفقات** — مستندات نصية وMarkdown وPDF وODT وDOCX وPPTX، وملفات الأكواد، وترجمات YouTube، ونصوص المواقع، ونسخ الصوت والفيديو النصية، والصور (تحتاج الصور إلى نموذج يدعم الرؤية)
+- **الأدوات والأنشطة** — للنماذج المتوافقة: بحث الويب وطرفية وأداة إزالة الخلفية؛ وتشمل التطبيقات المصغّرة المدمجة متصفح ويب وكاميرا ومحرر LaTeX ومحرر أكواد ومشغّلًا لها وأداة نسخ نصي وLive Chat
+- **الصوت** — تحويل الكلام إلى نص عبر OpenAI Whisper وتحويل النص إلى كلام عبر Kokoro، وكلاهما مضمّن في Flatpak الرسمي بحسب الوثائق؛ ويمكن تصدير المحادثة كبودكاست بصيغة .wav
+- **الردود** — كتل أكواد مع تلوين الصياغة وأزرار نسخ وتنزيل وتحرير وتشغيل، وجداول قابلة للتصدير بصيغة xlsx، ومعادلات LaTeX معروضة
+- **الاستيراد والتصدير** — تُصدَّر المحادثات كملف .db قابل للاستيراد أو Markdown (بما فيه نمط Obsidian) أو JSON
+- **Quick Ask** — نافذة محادثة مؤقتة تُفتح باختصار لوحة المفاتيح أو، بعد تفعيلها في إعدادات GNOME، من بحث GNOME
+- **اللغات** — يسرد جدول المترجمين في README أربعًا وعشرين لغة، منها اليابانية والألمانية والفرنسية والإسبانية والبرتغالية البرازيلية والصينية المبسطة والعربية، لكن دون الكورية؛ وتذكر الوثائق أن أصوات Kokoro في Flatpak الرسمي تفتقر حاليًا إلى اليابانية والماندرين
+- الرؤية والأدوات وكتل التفكير تعتمد على النموذج الذي تختاره لا على Alpaca. وتحذّر الوثائق من أن مرفقات YouTube والمواقع قد تتعطل عند تغيّر تلك المواقع، وتنصح بمراجعة المخرجات قبل الإرسال.
+- **يُثبَّت Alpaca بصيغة Flatpak من Flathub، عبر متجر تطبيقات رسومي أو بأمر واحد في الطرفية.** يذكر [دليل التثبيت](https://jeffser.com/alpaca/installation-guide.html) أن Alpaca يُوزَّع رسميًا عبر Flatpak وFlathub؛ وتحتاج التوزيعة التي بلا Flatpak إلى إعداد Flatpak ومستودع Flathub أولًا كما يصف [دليل إ
+- زر التثبيت على [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- إضافة [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- إضافة [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- توجد حزم لـ Arch Linux (AUR) وNix وSnap، لكن دليل التثبيت يذكر أنها لا تُصان رسميًا وأن سلامتها غير مضمونة، ويسمّي [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) كلًّا من GitHub Releases وFlathub القناتين الرسميتين الوحيدتين. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo ap
+- 9.2.5، صدر في 3 أغسطس 2026
+- 2 أكتوبر 2026 (آخر دفع إلى المستودع)
+- عميل محادثة لسطح المكتب (GTK4/Libadwaita)
+- هجين: Ollama محلي أو واجهات API سحابية
+- Linux (Flatpak: aarch64 وx86_64)
+- تنزيل 714 MiB، 2.1 GiB بعد التثبيت
+- قُرئت البيانات في 23 ديسمبر 2026 من [إصدارات GitHub](https://github.com/Jeffser/Alpaca/releases) و[المستودع](https://github.com/Jeffser/Alpaca) و[صفحة Flathub](https://flathub.org/apps/com.jeffser.Alpaca) و[إحصاءات](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) Flathub. صدرت ستة إصدارات (من 9
+- Alpaca مجاني الاستخدام: لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. وتذكر صفحة المشروع أن النماذج لا تملك وصولًا مباشرًا إلى الإنترنت وأن التطبيق يعمل دون اتصال بعد تنزيل نموذج.
+- الترخيص: GPL-3.0. ملف COPYING في المستودع هو رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later؛ وتصف بعض المقالات الخارجية Alpaca بأنه بترخيص MIT، ولم تجد PromptQuorum MIT في أي من المصدرين
+- التخزين: بحسب [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)، تُحفظ بيانات المستخدم في ملف SQLite3 (.db) غير مشفّر يضم بيانات المحادثات الوصفية والرسائل والمرفقات ومفاتيح API ورموز الوصول وبيانات النماذج الوصفية والتفضيلات
+- القياس عن بعد: يذكر SECURITY.md أن Alpaca لا يرفع بيانات المستخدم أو بيانات الاستخدام إلى الإنترنت
+- حركة الشبكة: يتلقى المزوّد السحابي أو سحابة Ollama الرسائل التي ترسلها إليه، وتجلب أداة بحث الويب والمتصفح المدمج ومرفقات المواقع أو YouTube صفحات من الإنترنت؛ ويمكن ضبط محرك بحث المتصفح على Startpage أو DuckDuckGo أو Google أو محرك مخصص
+- الجهة المسؤولة: لم تجد PromptQuorum اسم شركة أو بيانات قانونية أو سياسة خصوصية على jeffser.com أو في مستودع GitHub أو على Flathub؛ ويذكر README أن المشروع غير تابع لـ Ollama إطلاقًا ("not affiliated at all with Ollama") وأن المطوّر غير مسؤول عن الأضرار الناجمة عن كود يولّده نموذج
+- إذا كان قرار قانوني أو يتعلق بالامتثال أو بموقع البيانات يعتمد على الجهة المسؤولة عن Alpaca، فلم تتمكن PromptQuorum من التحقق من شركة أو ولاية قضائية في 23 ديسمبر 2026. تأكّد مباشرة عبر [مسائل GitHub](https://github.com/Jeffser/Alpaca/issues) الخاصة بالمشروع قبل الاعتماد عليه.
+- يعتمد ملاءمة Alpaca على كونك تستخدم Linux، وتريد نماذج Ollama أو سحابية خلف تطبيق أصلي، وتقبل بمشروع يطوّره شخص واحد دون شركة أو سياسة خصوصية معلنة.
+- تستخدم Linux وتريد تطبيق محادثة أصليًا لـ GNOME مع Ollama بدل علامة تبويب في المتصفح أو الطرفية
+- تريد تنزيل النماذج ومرفقات المستندات والصور والصوت وتصدير المحادثات في تطبيق واحد
+- تريد برنامجًا مجانيًا بترخيص GPL-3.0 يُثبَّت من Flathub
+- لا تمانع تخزين المحادثات محليًا دون تشفير، أو تشفّر قرص جهازك بنفسك
+- انتظر أو ابحث في مكان آخر إذا
+- تستخدم Windows أو macOS؛ فلم تجد PromptQuorum تنزيلًا لأي منهما في 23 ديسمبر 2026
+- تحتاج إلى سياسة خصوصية رسمية أو شركة معروفة خلف الأداة
+- تريد واجهة ويب متعددة المستخدمين لفريق بدل تطبيق سطح مكتب لمستخدم واحد
+- تحتاج إلى تطبيق للهاتف؛ فـ Alpaca تطبيق سطح مكتب
+- Alpaca واحد من عدة عملاء محادثة مفتوحة المصدر لـ Ollama. لاختيار أوسع من الواجهات، بما فيها واجهات الويب، راجع [أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)، وللاطلاع على الدليل الكامل راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — تطبيق محادثة مجاني ومفتوح المصدر بترخيص Apache-2.0 لأنظمة macOS وiOS وvisionOS يتصل فقط بخادم Ollama مستضاف ذاتيًا؛ وهو الأقرب إلى Alpaca لكنه لمنصات Apple. راجع [مراجعة Enchanted](/ar/power-local-llm/enchanted-review).
+- **[Jan](https://jan.ai)** — تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب Windows وmacOS وLinux بمحرك نماذج مدمج خاص به إضافة إلى دعم Ollama وواجهات API السحابية. راجع [مراجعة Jan](/ar/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب Windows وmacOS وLinux يضم محرك استدلال محليًا خاصًا به. تسجّل [مراجعته](/ar/power-local-llm/gpt4all-review) آخر تحديث من المصدر في 27 مايو 2025.
+- **[Msty](https://msty.app)** — تطبيق محادثة لسطح مكتب Windows وmacOS وLinux بباقة مجانية يتصل بـ Ollama وبعدة مزوّدين سحابيين؛ وهو غير مفتوح المصدر. راجع [مراجعة Msty](/ar/power-local-llm/msty-review).
+- هذه ليست قائمة شاملة؛ ففي [دليل الذكاء الاصطناعي المحلي](/ar/directory) الدليل الكامل المحدَّث بانتظام، بما فيه إدخال Alpaca نفسه.
+- هل Alpaca واجهة رسومية لـ Ollama، وما الفرق بينه وبين Ollama؟
+- يشغّل Ollama النماذج، أما Alpaca فعميل محادثة رسومي فوقه. وبحسب وثائق المشروع، يمكن لـ Alpaca تشغيل Ollama يكتشفه، أو الاتصال بآخر يعمل في مكان آخر، أو استخدام مزوّدين سحابيين، ويضيف في نافذة GNOME أصلية تنزيل النماذج وعدة محادثات ومرفقات واستيرادًا وتصديرًا.
+- نعم. لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. أما مفتاح API السحابي الذي تربطه فيحاسبك عليه المزوّد نفسه.
+- لم تجد PromptQuorum تنزيلًا لـ Windows أو macOS على jeffser.com أو في README على GitHub أو على Flathub في 23 ديسمبر 2026. يُوزَّع Alpaca بصيغة Flatpak لمعماريتي aarch64 وx86_64، ويذكر SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا.
+- هل يعمل Alpaca على Ubuntu وFedora وتوزيعات Linux الأخرى؟
+- يذكر دليل تثبيت Alpaca أنه يُوزَّع عبر Flatpak وFlathub، لذا يمكن لتوزيعة مفعَّل فيها Flatpak ومستودع Flathub تثبيته. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo apt install flatpak` وإضافة مستودع Flathub وإعادة التشغيل؛ ثم شغّل `flatpak install flathub com.jeffser.Alpaca`.
+- هل أحتاج إلى تثبيت Ollama بشكل منفصل؟
+- ليس بالضرورة. بحسب الوثائق، تشغّل نسخة Ollama (Managed) برنامج Ollama بنفسها عندما يكتشف Alpaca تثبيتًا لـ Ollama أو تكون إضافة Flatpak مثبتة، وتصفها الوثائق بأنها النسخة الموصى بها. ويمكنك بدلًا من ذلك الاتصال بخادم Ollama تشغّله بنفسك أو بسحابة Ollama.
+- ما خلفيات الذكاء الاصطناعي التي تعمل مع Alpaca؟
+- Ollama (مُدار أو خارجي أو سحابي) هو الأساس. أما المزوّدون الآخرون فيُعاملون كنسخ متوافقة مع OpenAI؛ وتصنّف الوثائق ChatGPT وGemini وDeepSeek وGroq Cloud وQwen على أنها مُختبرة وتعمل، وعدة مزوّدين آخرين على أنهم غير مُختبرين أو غير متسقين.
+- هل محادثاتي في Alpaca خاصة ومشفّرة؟
+- بحسب SECURITY.md، تُخزَّن المحادثات والمرفقات ومفاتيح API ورموز الوصول محليًا في ملف SQLite3 غير مشفّر، ولا يرفع Alpaca بيانات المستخدم أو بيانات الاستخدام. أما الرسائل المرسلة إلى مزوّد سحابي فتذهب إلى ذلك المزوّد.
+- ما الترخيص الذي يستخدمه Alpaca؟
+- GPL-3.0. يتضمن ملف COPYING في المستودع رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later، وقد قُرئ كلاهما في 23 ديسمبر 2026. تصف بعض المقالات الخارجية Alpaca بترخيص MIT؛ ولم تجد PromptQuorum ترخيص MIT في أي من المصدرين.
+- هل ما زال Alpaca يُحدَّث؟
+- أحدث إصدار على GitHub هو 9.2.5 بتاريخ 3 أغسطس 2026، وآخر دفع إلى المستودع كان في 2 أكتوبر 2026، وقد قُرئ كلاهما في 23 ديسمبر 2026. وصدرت ستة إصدارات بين 19 فبراير و3 أغسطس 2026.
+- صفحة المشروع الرسمية التي تصف Alpaca بأنه عميل ذكاء اصطناعي خاص، مع ملاحظات عن الميزات والترخيص والخصوصية (بالإنجليزية).
+- https://jeffser.com/alpaca/alpaca.html
+- فهرس الوثائق: دليل التثبيت والبدء السريع والتحزيم والتكاملات (بالإنجليزية).
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed وExternal وCloud) والمزوّدون المتوافقون مع OpenAI ونسخ الصوت وإزالة الخلفية المحلية (بالإنجليزية).
+- https://jeffser.com/alpaca/installation-guide.html
+- التثبيت عبر Flatpak وFlathub وحزم AUR وNix وSnap غير الرسمية (بالإنجليزية).
+- مستودع الكود المصدري وREADME والترخيص وعدد النجوم وسجل الإصدارات (بالإنجليزية).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- ملف SECURITY.md لـ Alpaca
+- التحزيم المدعوم وقنوات التوزيع الرسمية وملاحظات معالجة البيانات (بالإنجليزية).
+- صفحة التوزيع الأساسية مع الإصدار وملاحظات الإصدار والحجم وإخلاء المسؤولية (بالإنجليزية).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance على Flathub
+- إضافة Flatpak تضيف نسخة Ollama مُدارة (بالإنجليزية).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support على Flathub
+- إضافة Flatpak لتسريع المعالجة على وحدات AMD (بالإنجليزية).
+- https://flathub.org/setup
+- كيفية تفعيل Flatpak وFlathub على Ubuntu وتوزيعات أخرى (بالإنجليزية).
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory) — الدليل الكامل لأدوات الذكاء الاصطناعي المحلي الذي ينتمي إليه هذا المقال، بما فيه إدخال Alpaca.
+- [أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama) — مقارنة أوسع لواجهات Ollama على الويب وسطح المكتب.
+- [مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — تطبيق محادثة Ollama مجاني ومفتوح المصدر بترخيص Apache-2.0 لأنظمة macOS وiOS وvisionOS.
+- [مراجعة Jan](/ar/power-local-llm/jan-review) — تطبيق محادثة مجاني ومفتوح المصدر لسطح المكتب بمحرك نماذج مدمج خاص به.
+- [مراجعة GPT4All](/ar/power-local-llm/gpt4all-review) — تطبيق محادثة مجاني ومفتوح المصدر لسطح المكتب يضم محرك استدلال محليًا خاصًا به.
+- Ollama나 클라우드 AI 모델을 쓰면서 브라우저 탭이나 터미널 대신 GNOME 네이티브 채팅 화면을 원하는 Linux 사용자, 그리고 오픈소스 Ollama 채팅 클라이언트를 비교하는 분
+- Alpaca 리뷰: Ollama용 GNOME 데스크톱 채팅 클라이언트
+- Alpaca 리뷰: Ollama용 GNOME 채팅 앱
+- Alpaca([jeffser.com/alpaca](https://jeffser.com/alpaca), 소스 코드는 [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca))는 GNOME 데스크톱용으로 만든 무료 오픈소스 GTK4/Libadwaita 채팅 클라이언트이며 Flatpak으로 배포됩니다. GitHub 저장소 설명은 "Local and online AI hub"입니다. Alpaca는 모델을 돌리는 엔진이 아니라 클라이언트입니다. 컴퓨터에서 찾은 [Ollama](https
+- Alpaca는 Ollama와 클라우드 API를 쓰는 무료 오픈소스(GPL-3.0) GTK4 채팅 클라이언트로 Flatpak으로 설치합니다. 기능, 개인정보, 대안을 정리했습니다.
+- **Alpaca는 Flathub가 Linux용 Flatpak으로 배포하는 무료 오픈소스(GPL-3.0) GTK4 채팅 클라이언트로, Ollama를 실행하거나 연결하며 직접 발급한 키로 OpenAI 호환 클라우드 API도 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 Windows나 macOS용 다운로드를 찾지 못했습니다.**
+- Alpaca는 Ollama를 통한 로컬 AI와 OpenAI 호환 클라우드 API로 동작하는 GNOME 데스크톱용 무료 오픈소스 채팅 앱입니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 구독, 유료 요금제, 앱 내 구매를 찾지 못했습니다.
+- 라이선스: GPL-3.0이며 소스 코드는 GitHub에 공개되어 있음
+- 연결 대상: Ollama(관리형, 외부, 클라우드)와 직접 발급한 API 키로 쓰는 OpenAI 호환 서비스
+- 설치: Flathub에서 설치하며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힘
+- 개인정보: SECURITY.md에 따르면 채팅, API 키, 토큰이 암호화되지 않은 로컬 SQLite3 파일에 저장됨
+- Alpaca는 Flathub에서 Flatpak으로 배포되는 무료 오픈소스(GPL-3.0) GTK4/Libadwaita 채팅 클라이언트로, Ollama를 관리하거나 연결하며 OpenAI 호환 클라우드 API도 쓸 수 있습니다.
+- 브라우저 탭이나 터미널에서 Ollama와 대화하는 대신, 여러 대화와 문서·이미지·오디오 첨부, 모델 다운로드를 갖춘 GNOME 네이티브 앱을 쓸 수 있습니다. Alpaca는 컴퓨터에서 찾은 Ollama를 실행하거나, 다른 곳의 Ollama에 연결하거나, 직접 발급한 키로 클라우드 서비스를 쓸 수 있습니다.
+- Flathub는 aarch64와 x86_64용 빌드를 제공합니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 Windows, macOS, 모바일용 다운로드를 찾지 못했습니다
+- Flathub의 요약 데이터에 따르면 Flatpak은 다운로드 약 714 MiB, 설치 후 약 2.1 GiB입니다
+- 저장소에는 ${ST.ko('alpaca', 'bare')}개가 넘는 GitHub 스타가 있고, Flathub 통계 API는 2026년 12월 23일에 누적 설치 393,298건을 보여 주었습니다
+- 채팅 외에도 문서에는 로컬 음성 인식(OpenAI Whisper), 음성 합성(Kokoro), 배경 제거, 내장 웹 브라우저가 나옵니다
+- PromptQuorum은 Alpaca를 직접 써 보지 않았습니다. 아래 내용은 프로젝트의 문서, README, SECURITY.md, Flathub 등록 페이지에 근거합니다
+- Alpaca의 [프로젝트 페이지](https://jeffser.com/alpaca)는 이를 "a private AI client"라고 부릅니다. [README](https://github.com/Jeffser/Alpaca)는 "an Ollama client where you can manage and chat with multiple models", "an easy and beginner friendly way of interacting with local AI"라고 설명하고, 저장소 설명은 "Local and online AI h
+- 핵심 기능: 모델 백엔드에 요청을 보내고 응답을 보여 주는 GTK4/Libadwaita 네이티브 채팅 화면
+- 인스턴스: [문서](https://jeffser.com/alpaca/sections/instances.html)에 따르면 한 번에 하나의 인스턴스만 활성화됩니다. Ollama (Managed)는 Alpaca가 찾은 Ollama나 Flatpak 확장 기능의 Ollama를 실행하며, 문서는 이를 권장 인스턴스로 설명합니다
+- 그 밖의 Ollama 인스턴스: Ollama (External)는 직접 운영하는 Ollama 서버에 연결하며 문서는 Docker를 제안합니다. Ollama (Cloud)에는 Ollama 계정의 API 키가 필요합니다
+- 클라우드 서비스: OpenAI 호환 인스턴스입니다. 문서는 OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud, Qwen (DashScope)을 테스트를 마치고 동작하는 것으로, Anthropic, OpenRouter, Fireworks AI, Mistral AI, Llama API를 "inconsistent functionality"로, 나머지를 미테스트로 표시합니다
+- 개발자: [GitHub](https://github.com/Jeffser)에서 Jeffser라는 이름으로 공개하는 메인테이너 한 명입니다. Flathub는 개발자를 Jeffry Samuel Eduarte Rojas로 표기합니다
+- 독립성: README와 Flathub 등록 페이지 모두 이 프로젝트가 Ollama와 관련이 없다고 밝힙니다
+- 아래 기능은 [README](https://github.com/Jeffser/Alpaca)와 [문서](https://jeffser.com/alpaca/alpaca.html)를 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 기능들을 테스트하지 않았습니다.
+- **모델 관리** — 앱 안에서 Ollama 모델을 내려받고 삭제하고, 프로필 이미지를 지정하며, Ollama 인스턴스에서는 기존 모델이나 GGUF 파일로 맞춤 모델을 만들 수 있습니다
+- **채팅** — 한 대화에서 여러 모델 사용, 폴더, 템플릿, 대화 복제, 메시지 편집·삭제·복사, (모델 응답의 경우) 다시 생성을 지원합니다
+- **첨부** — 텍스트, Markdown, PDF, ODT, DOCX, PPTX 문서, 코드 파일, YouTube 자막, 웹사이트 텍스트, 오디오·비디오 받아쓰기, 이미지(이미지는 비전을 지원하는 모델이 필요)를 지원합니다
+- **도구와 활동** — 호환되는 모델에서는 웹 검색, 터미널, 배경 제거를 쓸 수 있습니다. 내장 미니 앱으로는 웹 브라우저, 카메라, LaTeX 편집기, 코드 편집기와 실행기, 받아쓰기 도구, Live Chat이 있습니다
+- **음성** — OpenAI Whisper로 음성 인식, Kokoro로 음성 합성을 하며, 문서에 따르면 둘 다 공식 Flatpak에 포함됩니다. 채팅은 팟캐스트 .wav 파일로 내보낼 수 있습니다
+- **응답 표시** — 구문 강조가 있는 코드 블록(복사, 다운로드, 편집, 실행), xlsx로 내보낼 수 있는 표, 렌더링된 LaTeX 수식
+- **가져오기와 내보내기** — 채팅은 다시 가져올 수 있는 .db 파일, Markdown(Obsidian 방식 포함), JSON으로 내보낼 수 있습니다
+- **Quick Ask** — 키보드 단축키로, 또는 GNOME 설정에서 켠 뒤 GNOME 검색에서 여는 임시 채팅 창입니다
+- **언어** — README의 번역자 표에는 일본어, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어, 중국어 간체, 아랍어를 포함해 24개 언어가 있지만 한국어는 없습니다. 문서에 따르면 공식 Flatpak의 Kokoro 음성에는 현재 일본어와 표준 중국어가 없습니다
+- 비전, 도구, 사고 블록은 Alpaca가 아니라 고른 모델에 따라 달라집니다. 문서는 YouTube와 웹사이트 첨부가 해당 사이트가 바뀌면 깨질 수 있다고 경고하며, 보내기 전에 출력을 확인하라고 안내합니다.
+- **Alpaca는 Flathub에서 Flatpak으로 설치하며, 그래픽 앱 스토어나 터미널 명령 한 줄로 할 수 있습니다.** Alpaca의 [설치 가이드](https://jeffser.com/alpaca/installation-guide.html)는 공식적으로 Flatpak과 Flathub로 배포한다고 밝힙니다. Flatpak이 없는 배포판은 [Flathub 설정 가이드](https://flathub.org/setup)에 나온 대로 먼저 Flatpak과 Flathub 저장소를 설정해야 합니다.
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)의 설치 버튼
+- `flatpak install flathub com.jeffser.Alpaca`
+- 확장 기능 [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 확장 기능 [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux(AUR), Nix, Snap용 패키지도 있지만 설치 가이드는 공식적으로 관리되지 않으며 무결성이 보장되지 않는다고 밝히고, [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)는 공식 배포 채널을 GitHub Releases와 Flathub로만 명시합니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내합니다. PromptQuorum은 2026년 12
+- 데스크톱 채팅 클라이언트(GTK4/Libadwaita)
+- 하이브리드: 로컬 Ollama 또는 클라우드 API
+- Linux(Flatpak: aarch64, x86_64)
+- 다운로드 714 MiB, 설치 후 2.1 GiB
+- 2026년 12월 23일에 [GitHub 릴리스](https://github.com/Jeffser/Alpaca/releases), [저장소](https://github.com/Jeffser/Alpaca), [Flathub 등록 페이지](https://flathub.org/apps/com.jeffser.Alpaca), Flathub [통계](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)에서 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스(9.2.0~9.2.5)가
+- Alpaca는 무료로 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 프로젝트 페이지는 모델이 인터넷에 직접 접근하지 않으며 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다.
+- 라이선스: GPL-3.0입니다. 저장소의 COPYING 파일은 GNU General Public License 3판이며 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있습니다. 일부 제3자 기사는 Alpaca를 MIT 라이선스라고 설명하지만, PromptQuorum은 두 출처 어디에서도 MIT를 찾지 못했습니다
+- 저장: [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)에 따르면 사용자 데이터는 암호화되지 않은 SQLite3(.db) 파일에 저장되며, 채팅 메타데이터, 메시지, 첨부 파일, API 키, 베어러 토큰, 모델 메타데이터, 설정이 들어 있습니다
+- 텔레메트리: SECURITY.md는 Alpaca가 사용자 데이터나 사용 데이터를 인터넷에 업로드하지 않는다고 밝힙니다
+- 네트워크 통신: 클라우드 서비스나 Ollama 클라우드는 보낸 메시지를 받고, 웹 검색 도구, 내장 브라우저, 웹사이트·YouTube 첨부는 인터넷에서 페이지를 가져옵니다. 브라우저의 검색 엔진은 Startpage, DuckDuckGo, Google 또는 직접 지정한 엔진으로 설정할 수 있습니다
+- 운영 주체: PromptQuorum은 jeffser.com, GitHub 저장소, Flathub에서 회사 이름, 사업자 정보, 개인정보 처리방침을 찾지 못했습니다. README는 이 프로젝트가 Ollama와 전혀 관련이 없다("not affiliated at all with Ollama")고, 모델이 만든 코드로 인한 손해에 개발자가 책임지지 않는다고 밝힙니다
+- 법률, 규정 준수, 데이터 소재지에 관한 결정이 Alpaca의 책임 주체에 달려 있다면, PromptQuorum은 2026년 12월 23일에 회사나 관할권을 확인하지 못했습니다. 의존하기 전에 프로젝트의 [GitHub 이슈](https://github.com/Jeffser/Alpaca/issues)에서 직접 확인하세요.
+- Alpaca가 맞는지는 Linux를 쓰는지, 네이티브 앱 뒤에서 Ollama나 클라우드 모델을 쓰고 싶은지, 회사나 개인정보 처리방침이 표시되지 않은 1인 개발 프로젝트를 받아들일 수 있는지에 달려 있습니다.
+- Linux를 쓰며 브라우저 탭이나 터미널 대신 Ollama용 GNOME 네이티브 채팅 앱을 원하는 경우
+- 모델 다운로드, 문서·이미지·오디오 첨부, 채팅 내보내기를 한 앱에서 하고 싶은 경우
+- Flathub로 설치할 수 있는 무료 GPL-3.0 소프트웨어를 원하는 경우
+- 암호화되지 않은 로컬 채팅 저장을 받아들이거나, 기기 디스크를 직접 암호화하는 경우
+- Windows나 macOS를 쓰는 경우. PromptQuorum은 2026년 12월 23일에 어느 쪽 다운로드도 찾지 못했습니다
+- 공식 개인정보 처리방침이나 이름이 밝혀진 회사가 필요한 경우
+- 1인용 데스크톱 앱이 아니라 팀을 위한 다중 사용자 웹 화면을 원하는 경우
+- 모바일 앱이 필요한 경우. Alpaca는 데스크톱 앱입니다
+- Alpaca는 Ollama용 오픈소스 채팅 클라이언트 중 하나입니다. 웹 화면을 포함한 더 폭넓은 프런트엔드는 [Ollama 최고의 프런트엔드](/ko/prompt-bites/best-frontend-for-ollama)를, 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — macOS, iOS, visionOS용 무료 오픈소스(Apache-2.0) 채팅 앱으로, 직접 호스팅한 Ollama 서버에만 연결합니다. Alpaca와 가장 비슷하지만 Apple 플랫폼용입니다. [Enchanted 리뷰](/ko/power-local-llm/enchanted-review)를 참고하세요.
+- **[Jan](https://jan.ai)** — Windows, macOS, Linux용 무료 오픈소스 데스크톱 채팅 앱으로, 자체 내장 모델 엔진에 더해 Ollama와 클라우드 API를 지원합니다. [Jan 리뷰](/ko/power-local-llm/jan-review)를 참고하세요.
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Windows, macOS, Linux용 무료 오픈소스 데스크톱 채팅 앱으로, 자체 로컬 추론 엔진을 포함합니다. 이 [리뷰](/ko/power-local-llm/gpt4all-review)는 최근 업스트림 업데이트를 2025년 5월 27일로 기록합니다.
+- **[Msty](https://msty.app)** — Windows, macOS, Linux용 데스크톱 채팅 앱으로, 무료 요금제가 있으며 Ollama와 여러 클라우드 서비스에 연결합니다. 오픈소스는 아닙니다. [Msty 리뷰](/ko/power-local-llm/msty-review)를 참고하세요.
+- 이 목록이 전부는 아닙니다. [로컬 AI 디렉터리](/ko/directory)에는 Alpaca 자체 항목을 포함해 정기적으로 갱신되는 전체 카탈로그가 있습니다.
+- Alpaca는 Ollama용 GUI인가요? Ollama와 무엇이 다른가요?
+- Ollama는 모델을 실행하고, Alpaca는 그 위의 그래픽 채팅 클라이언트입니다. 프로젝트 문서에 따르면 Alpaca는 찾아낸 Ollama를 실행하거나, 다른 곳에서 돌아가는 Ollama에 연결하거나, 클라우드 서비스를 쓸 수 있으며, GNOME 네이티브 창에서 모델 다운로드, 여러 채팅, 첨부, 가져오기·내보내기를 제공합니다.
+- 네. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 연결하는 클라우드 API 키는 해당 서비스에서 요금을 청구합니다.
+- Alpaca는 Windows나 macOS에서 실행되나요?
+- PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub README, Flathub에서 Windows나 macOS용 다운로드를 찾지 못했습니다. Alpaca는 aarch64와 x86_64용 Flatpak으로 배포되며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힙니다.
+- Alpaca는 Ubuntu, Fedora 등 다른 Linux 배포판에서 쓸 수 있나요?
+- Alpaca의 설치 가이드는 Flatpak과 Flathub로 배포한다고 밝히므로, Flatpak과 Flathub 저장소가 켜진 배포판이라면 설치할 수 있습니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내하며, 그 뒤 `flatpak install flathub com.jeffser.Alpaca`를 실행합니다.
+- 꼭 그렇지는 않습니다. 문서에 따르면 Alpaca가 Ollama 설치를 찾았거나 Flatpak 확장 기능이 설치되어 있으면 Ollama (Managed) 인스턴스가 Ollama를 직접 실행하며, 이를 권장 인스턴스로 설명합니다. 직접 운영하는 Ollama 서버나 Ollama 클라우드에 연결할 수도 있습니다.
+- Alpaca에서 어떤 AI 백엔드가 동작하나요?
+- 주된 백엔드는 Ollama(관리형, 외부, 클라우드)입니다. 다른 서비스는 OpenAI 호환 인스턴스로 처리되며, 문서는 ChatGPT, Gemini, DeepSeek, Groq Cloud, Qwen을 테스트를 마치고 동작하는 것으로, 그 밖의 여러 서비스를 미테스트 또는 일관성 없는 것으로 표시합니다.
+- Alpaca의 채팅은 비공개이고 암호화되나요?
+- SECURITY.md에 따르면 채팅, 첨부, API 키, 베어러 토큰은 암호화되지 않은 SQLite3 파일에 로컬로 저장되며, Alpaca는 사용자 데이터나 사용 데이터를 업로드하지 않습니다. 클라우드 서비스로 보낸 메시지는 해당 서비스로 전달됩니다.
+- GPL-3.0입니다. 저장소의 COPYING 파일에는 GNU General Public License 3판이 들어 있고 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있으며, 둘 다 2026년 12월 23일에 읽었습니다. 일부 제3자 기사는 MIT 라이선스라고 쓰지만, PromptQuorum은 두 출처 어디에서도 MIT 라이선스를 찾지 못했습니다.
+- GitHub의 최신 릴리스는 2026년 8월 3일의 9.2.5이고, 저장소의 마지막 푸시는 2026년 10월 2일이며, 둘 다 2026년 12월 23일에 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스가 나왔습니다.
+- README의 번역자 표에는 2026년 12월 23일에 읽은 기준으로 24개 언어가 있지만 한국어 행은 없었습니다. 번역 표에 한국어가 없다는 점만 확인했으며, 실제 앱에서 한국어가 어떻게 표시되는지는 PromptQuorum이 직접 확인하지 않았습니다.
+- Alpaca를 프라이빗 AI 클라이언트로 소개하는 공식 프로젝트 페이지로, 기능, 라이선스, 개인정보 관련 설명이 있습니다(영어).
+- https://jeffser.com/alpaca/alpaca.html
+- 문서 색인: 설치 가이드, 빠른 시작, 패키징, 연동(영어).
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed, External, Cloud), OpenAI 호환 서비스, 로컬 음성·배경 제거 인스턴스(영어).
+- https://jeffser.com/alpaca/installation-guide.html
+- Flatpak과 Flathub 설치, 비공식 AUR, Nix, Snap 패키지(영어).
+- 소스 코드 저장소, README, 라이선스, 스타 수, 릴리스 기록(영어).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- 지원되는 패키징, 공식 배포 채널, 데이터 처리 관련 설명(영어).
+- 버전, 릴리스 노트, 크기, 면책 조항이 있는 주요 배포 페이지(영어).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Flathub의 Alpaca Ollama Instance
+- 관리형 Ollama 인스턴스를 추가하는 Flatpak 확장 기능(영어).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Flathub의 Alpaca AMD Support
+- AMD GPU 가속을 위한 Flatpak 확장 기능(영어).
+- https://flathub.org/setup
+- Ubuntu 등에서 Flatpak과 Flathub를 켜는 방법(영어).
+- [로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그로, Alpaca 항목도 있습니다.
+- [Ollama 최고의 프런트엔드](/ko/prompt-bites/best-frontend-for-ollama) — 웹과 데스크톱 Ollama 프런트엔드를 더 폭넓게 비교합니다.
+- [Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — macOS, iOS, visionOS용 무료 오픈소스(Apache-2.0) Ollama 채팅 앱.
+- [Jan 리뷰](/ko/power-local-llm/jan-review) — 자체 내장 모델 엔진을 갖춘 무료 오픈소스 데스크톱 채팅 앱.
+- [GPT4All 리뷰](/ko/power-local-llm/gpt4all-review) — 자체 로컬 추론 엔진을 포함한 무료 오픈소스 데스크톱 채팅 앱.
+
+## 2026-12-23 (vs origin/main)
+- Linux users who run Ollama or cloud AI models and want a native GNOME chat interface instead of a browser tab or terminal, and anyone comparing open-source Ollama chat clients
+- Alpaca Review: GNOME Desktop Chat Client for Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), source code at [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) is a free, open-source GTK4/Libadwaita chat client for the GNOME desktop, distributed as a Flatpak. Its GitHub description reads "Local and online AI hub". It is a
+- Alpaca is a free, open-source Flatpak chat app for Ollama and cloud APIs on the GNOME desktop (GPL-3.0, GTK4). Features, privacy notes, alternatives.
+- **Alpaca is a free, open-source (GPL-3.0) GTK4 chat client that Flathub distributes as a Flatpak for Linux: it starts or connects to Ollama, or uses OpenAI-compatible cloud APIs with your own key, and PromptQuorum found no Windows or macOS download on 23 December 2026.**
+- Alpaca is a free, open-source chat app for the GNOME desktop that works with local AI through Ollama and with OpenAI-compatible cloud APIs. PromptQuorum found no subscription, paid tier or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026.
+- License: GPL-3.0, with the source code public on GitHub
+- Backends: Ollama (managed, external or Ollama\'s cloud) and OpenAI-compatible providers with your own API key
+- Install: from Flathub; the project\'s SECURITY.md says only Flatpak is officially supported
+- Privacy: chats, API keys and tokens are kept unencrypted in a local SQLite3 file, according to SECURITY.md
+- Alpaca is a free, open-source (GPL-3.0) GTK4/Libadwaita chat client, packaged as a Flatpak on Flathub, that manages or connects to Ollama and can also use OpenAI-compatible cloud APIs.
+- Instead of chatting with Ollama in a browser tab or a terminal, you get a native GNOME app with several conversations, document, image and audio attachments, and model downloads built in. Alpaca can start an Ollama it finds on your computer, connect to one elsewhere, or use a cloud provider with you
+- Flathub lists builds for aarch64 and x86_64; PromptQuorum found no Windows, macOS or mobile download on jeffser.com, GitHub or Flathub on 23 December 2026
+- The Flatpak is about 714 MiB to download and 2.1 GiB installed, according to Flathub\'s summary data
+- The repository has more than ${ST.en('alpaca', 'bare')} GitHub stars, and Flathub's statistics API listed 393,298 installs in total on 23 December 2026
+- Beyond chat, the documentation lists local speech-to-text (OpenAI Whisper), text-to-speech (Kokoro), a background remover and a built-in web browser
+- PromptQuorum did not test Alpaca hands-on; the statements below come from the project\'s documentation, README, SECURITY.md and Flathub listing
+- Alpaca\'s [project page](https://jeffser.com/alpaca) calls it "a private AI client". Its [README](https://github.com/Jeffser/Alpaca) describes "an Ollama client where you can manage and chat with multiple models" and "an easy and beginner friendly way of interacting with local AI", and the repositor
+- Core function: a native GTK4/Libadwaita chat interface that sends requests to a model backend and renders the reply
+- Instances: the [documentation](https://jeffser.com/alpaca/sections/instances.html) says one instance is active at a time; Ollama (Managed) runs an Ollama that Alpaca detects, or the one from the Flatpak extension, and the documentation calls it the recommended instance
+- Other Ollama instances: Ollama (External) connects to an Ollama server you run yourself, with Docker suggested in the documentation, and Ollama (Cloud) needs an API key from an Ollama account
+- Cloud providers: OpenAI-compatible instances; the documentation marks OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud and Qwen (DashScope) as tested and working, Anthropic, OpenRouter, Fireworks AI, Mistral AI and Llama API as "inconsistent functionality", and the rest as untested
+- Developer: a single maintainer who publishes under the name Jeffser on [GitHub](https://github.com/Jeffser); Flathub lists the developer as Jeffry Samuel Eduarte Rojas
+- Independence: the README and the Flathub listing both state that the project is not affiliated with Ollama
+- The features below come from the [README](https://github.com/Jeffser/Alpaca) and the [documentation](https://jeffser.com/alpaca/alpaca.html), read on 23 December 2026. PromptQuorum has not tested them.
+- **Model manager** — pull and delete Ollama models in the app, set profile pictures, and create custom models from an existing model or a GGUF file on Ollama instances
+- **Chats** — several models in one conversation, folders, templates, duplicated chats, and edit, delete, copy or (for model replies) regenerate on messages
+- **Attachments** — text, Markdown, PDF, ODT, DOCX and PPTX documents, code files, YouTube captions, website text, audio and video transcripts, and images (images need a model with vision)
+- **Tools and activities** — for compatible models, web search, a terminal and a background remover; built-in mini-apps include a web browser, camera, LaTeX editor, code editor and runner, transcriber and Live Chat
+- **Voice** — speech-to-text with OpenAI Whisper and text-to-speech with Kokoro, both included in the official Flatpak per the documentation; a chat can be exported as a podcast .wav file
+- **Replies** — code blocks with syntax highlighting plus copy, download, edit and run, tables that export as xlsx, and rendered LaTeX equations
+- **Import and export** — chats export as an importable .db file, Markdown (also Obsidian style) or JSON
+- **Quick Ask** — a short-lived chat window opened with a keyboard shortcut or, once enabled in GNOME settings, from GNOME search
+- **Languages** — the README\'s translators table lists 24 languages, including Japanese, German, French, Spanish, Brazilian Portuguese, Simplified Chinese and Arabic, but no Korean; the documentation says the official Flatpak\'s Kokoro voices currently lack Japanese and Mandarin Chinese
+- Vision, tools and thinking blocks depend on the model you pick, not on Alpaca. The documentation warns that YouTube and website attachments can break when those sites change and tells users to check the output before sending.
+- **Alpaca installs as a Flatpak from Flathub, through a graphical app store or with one terminal command.** Alpaca\'s [installation guide](https://jeffser.com/alpaca/installation-guide.html) says it is distributed officially through Flatpak and Flathub; a distribution without Flatpak needs Flatpak an
+- Install button on [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama) extension
+- [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD) extension
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Packages for Arch Linux (AUR), Nix and Snap exist, but the installation guide says they are not maintained officially and that their integrity is not guaranteed, and [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) names GitHub Releases and Flathub as the only official channels
+- 9.2.5, released 3 August 2026
+- 2 October 2026 (last repository push)
+- Desktop chat client (GTK4/Libadwaita)
+- Hybrid: local Ollama or cloud APIs
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB download, 2.1 GiB installed
+- Read on 23 December 2026 from the [GitHub releases](https://github.com/Jeffser/Alpaca/releases), the [repository](https://github.com/Jeffser/Alpaca), the [Flathub listing](https://flathub.org/apps/com.jeffser.Alpaca) and Flathub\'s [statistics](https://flathub.org/api/v2/stats/com.jeffser.Alpaca). S
+- Alpaca is free to use: PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. The project page states that models have no direct internet access and that the app works offline once a model has been downloaded.
+- License: GPL-3.0. The repository\'s COPYING file is the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later; some third-party articles describe Alpaca as MIT-licensed, and PromptQuorum found MIT in neither source
+- Storage: according to [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), user data is kept in an unencrypted SQLite3 (.db) file that holds chat metadata, messages, attachments, API keys, bearer tokens, model metadata and preferences
+- Telemetry: SECURITY.md states that Alpaca does not upload user data or usage data to the internet
+- Network traffic: a cloud provider or Ollama\'s cloud receives the messages you send to it, and the web-search tool, the built-in browser and website or YouTube attachments fetch pages from the internet; the browser\'s search engine can be set to Startpage, DuckDuckGo, Google or a custom one
+- Maker: PromptQuorum found no company name, imprint or privacy policy on jeffser.com, the GitHub repository or Flathub; the README states the project is "not affiliated at all with Ollama" and that the developer is not responsible for damage caused by code a model produces
+- If a legal, compliance or data-residency decision depends on who is responsible for Alpaca, PromptQuorum could not verify a company or jurisdiction on 23 December 2026. Confirm directly through the project\'s [GitHub issues](https://github.com/Jeffser/Alpaca/issues) before relying on it.
+- Whether Alpaca fits depends on whether you run Linux, want Ollama or cloud models behind a native app, and are comfortable with a one-developer project that has no stated company or privacy policy.
+- You run Linux and want a native GNOME chat app instead of a browser tab or a terminal for Ollama
+- You want model downloads, document, image and audio attachments, and chat export in one app
+- You want free GPL-3.0 software that installs from Flathub
+- You are fine with unencrypted local chat storage, or you keep your device\'s disk encrypted yourself
+- You run Windows or macOS; PromptQuorum found no download for either on 23 December 2026
+- You need a formal privacy policy or a named company behind the tool
+- You want a multi-user web interface for a team rather than a single-user desktop app
+- You need a mobile app; Alpaca is a desktop app
+- Alpaca is one of several open-source chat clients for Ollama. For a wider selection of frontends, including web interfaces, see [Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama), and for the full catalog the [Local AI Directory](/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — a free, Apache-2.0, open-source chat app for macOS, iOS and visionOS that connects only to a self-hosted Ollama server; the closest match to Alpaca, but for Apple platforms. See the [Enchanted review](/power-local-llm/enchanted-review).
+- **[Jan](https://jan.ai)** — a free, open-source desktop chat app for Windows, macOS and Linux with its own built-in model engine as well as Ollama and cloud-API support. See the [Jan review](/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — a free, open-source desktop chat app for Windows, macOS and Linux that bundles its own local inference engine. Its [review](/power-local-llm/gpt4all-review) records the last upstream update as 27 May 2025.
+- **[Msty](https://msty.app)** — a desktop chat app for Windows, macOS and Linux with a free tier that connects to Ollama and several cloud providers; it is closed source. See the [Msty review](/power-local-llm/msty-review).
+- This is not an exhaustive list; the [Local AI Directory](/directory) has the full, regularly updated catalog, including Alpaca\'s own entry.
+- Is Alpaca a GUI for Ollama, and how does it differ from Ollama?
+- Ollama runs the models; Alpaca is a graphical chat client on top of it. According to the project\'s documentation, Alpaca can start an Ollama it detects, connect to one running elsewhere, or use cloud providers, and it adds model downloads, several chats, attachments and import/export in a native GN
+- Yes. PromptQuorum found no account requirement, subscription or in-app purchase on jeffser.com, GitHub or Flathub on 23 December 2026. A cloud API key you connect is billed by that provider.
+- PromptQuorum found no Windows or macOS download on jeffser.com, the GitHub README or Flathub on 23 December 2026. Alpaca is distributed as a Flatpak for aarch64 and x86_64, and the project\'s SECURITY.md says only Flatpak is officially supported.
+- Does Alpaca work on Ubuntu, Fedora and other Linux distributions?
+- Alpaca\'s installation guide says it is distributed through Flatpak and Flathub, so a distribution with Flatpak and the Flathub repository enabled can install it. On Ubuntu, Flathub\'s setup guide lists `sudo apt install flatpak`, adding the Flathub repository and a restart; then run `flatpak instal
+- Do I need to install Ollama separately?
+- Not necessarily. The documentation says the Ollama (Managed) instance runs Ollama itself when Alpaca detects an Ollama installation or the Flatpak extension is installed, and calls it the recommended instance. You can instead connect to an Ollama server you run yourself or to Ollama\'s cloud.
+- Ollama (managed, external or cloud) is the main one. Other providers are handled as OpenAI-compatible instances; the documentation marks ChatGPT, Gemini, DeepSeek, Groq Cloud and Qwen as tested and working, and several others as untested or inconsistent.
+- Are my chats in Alpaca private and encrypted?
+- According to SECURITY.md, chats, attachments, API keys and bearer tokens are stored locally in an unencrypted SQLite3 file, and Alpaca does not upload user or usage data. Messages sent to a cloud provider go to that provider.
+- Which license does Alpaca use?
+- GPL-3.0. The repository\'s COPYING file contains the GNU General Public License version 3, and the Flathub metadata lists GPL-3.0-or-later, both read on 23 December 2026. Some third-party articles call Alpaca MIT-licensed; PromptQuorum found no MIT license in either source.
+- Is Alpaca still being updated?
+- The latest GitHub release is 9.2.5 from 3 August 2026, and the last push to the repository was on 2 October 2026, both read on 23 December 2026. Six releases appeared between 19 February and 3 August 2026.
+- https://jeffser.com/alpaca/alpaca.html
+- Documentation index: installation guide, quick start, packaging and integrations.
+- https://jeffser.com/alpaca/sections/instances.html
+- Alpaca documentation: Instances
+- Ollama (Managed, External, Cloud), OpenAI-compatible providers and local speech and background-removal instances.
+- https://jeffser.com/alpaca/installation-guide.html
+- Alpaca installation guide
+- Flatpak and Flathub installation, and the unofficial AUR, Nix and Snap packages.
+- Source repository, README, license, star count and release history.
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Supported packaging, official distribution channels and data-handling notes.
+- Primary distribution listing with version, release notes, size and disclaimer.
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance on Flathub
+- Flatpak extension that adds a managed Ollama instance.
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support on Flathub
+- Flatpak extension for GPU acceleration with AMD GPUs.
+- https://flathub.org/setup
+- How to enable Flatpak and Flathub on Ubuntu and other distributions.
+- [Local AI Directory](/directory) — the full catalog of local AI tools this article belongs to, including Alpaca\'s directory entry.
+- [Best Frontend for Ollama](/prompt-bites/best-frontend-for-ollama) — a wider comparison of Ollama frontends, web and desktop.
+- [Enchanted Review](/power-local-llm/enchanted-review) — a free, Apache-2.0, open-source Ollama chat app for macOS, iOS and visionOS.
+- Linux-Nutzer, die Ollama oder Cloud-KI-Modelle betreiben und eine native GNOME-Chat-Oberfläche statt eines Browser-Tabs oder Terminals möchten, sowie alle, die quelloffene Ollama-Chat-Clients vergleichen
+- Alpaca Review: GNOME-Desktop-Chat-Client für Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), Quellcode unter [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) ist ein kostenloser, quelloffener GTK4/Libadwaita-Chat-Client für den GNOME-Desktop, der als Flatpak verteilt wird. Die GitHub-Beschreibung lautet „Local and onli
+- Alpaca ist ein kostenloser, quelloffener GTK4-Chat-Client (GPL-3.0) für Ollama und Cloud-APIs, per Flatpak. Funktionen, Datenschutz, Alternativen.
+- **Alpaca ist ein kostenloser, quelloffener (GPL-3.0) GTK4-Chat-Client, den Flathub als Flatpak für Linux verteilt: Er startet Ollama oder verbindet sich damit oder nutzt OpenAI-kompatible Cloud-APIs mit eigenem Schlüssel; PromptQuorum fand am 23. Dezember 2026 keinen Windows- oder macOS-Download.**
+- Alpaca ist eine kostenlose, quelloffene Chat-App für den GNOME-Desktop, die lokale KI über Ollama und OpenAI-kompatible Cloud-APIs nutzt. PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder ein Abonnement noch eine kostenpflichtige Stufe noch In-App-Käufe.
+- Lizenz: GPL-3.0, Quellcode öffentlich auf GitHub
+- Backends: Ollama (verwaltet, extern oder Ollama-Cloud) und OpenAI-kompatible Anbieter mit eigenem API-Schlüssel
+- Installation: über Flathub; laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt
+- Datenschutz: Chats, API-Schlüssel und Tokens liegen laut SECURITY.md unverschlüsselt in einer lokalen SQLite3-Datei
+- Alpaca ist ein kostenloser, quelloffener (GPL-3.0) GTK4/Libadwaita-Chat-Client, als Flatpak auf Flathub verpackt, der Ollama verwaltet oder sich damit verbindet und auch OpenAI-kompatible Cloud-APIs nutzen kann.
+- Statt mit Ollama in einem Browser-Tab oder im Terminal zu chatten, erhalten Sie eine native GNOME-App mit mehreren Unterhaltungen, Dokument-, Bild- und Audio-Anhängen und eingebauten Modell-Downloads. Alpaca kann einen auf Ihrem Rechner gefundenen Ollama starten, sich mit einem anderswo laufenden ve
+- Flathub führt Builds für aarch64 und x86_64; PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub keinen Download für Windows, macOS oder Mobilgeräte
+- Das Flatpak umfasst laut den Zusammenfassungsdaten von Flathub rund 714 MiB Download und 2,1 GiB installiert
+- Das Repository hat mehr als ${ST.de('alpaca', 'bare')} GitHub-Sterne, und die Statistik-API von Flathub nannte am 23. Dezember 2026 insgesamt 393.298 Installationen
+- Über den Chat hinaus nennt die Dokumentation lokale Spracherkennung (OpenAI Whisper), Sprachausgabe (Kokoro), einen Hintergrundentferner und einen eingebauten Webbrowser
+- PromptQuorum hat Alpaca nicht praktisch getestet; die folgenden Angaben stammen aus Dokumentation, README, SECURITY.md und Flathub-Eintrag des Projekts
+- Die [Projektseite](https://jeffser.com/alpaca) nennt Alpaca „a private AI client“. Die [README](https://github.com/Jeffser/Alpaca) beschreibt „an Ollama client where you can manage and chat with multiple models“ und „an easy and beginner friendly way of interacting with local AI“, und die Repository
+- Kernfunktion: eine native GTK4/Libadwaita-Chat-Oberfläche, die Anfragen an ein Modell-Backend schickt und die Antwort darstellt
+- Instanzen: Laut [Dokumentation](https://jeffser.com/alpaca/sections/instances.html) ist jeweils eine Instanz aktiv; Ollama (Managed) startet einen von Alpaca erkannten Ollama oder den aus der Flatpak-Erweiterung, und die Dokumentation nennt sie die empfohlene Instanz
+- Weitere Ollama-Instanzen: Ollama (External) verbindet sich mit einem selbst betriebenen Ollama-Server, wobei die Dokumentation Docker vorschlägt; Ollama (Cloud) braucht einen API-Schlüssel eines Ollama-Kontos
+- Cloud-Anbieter: OpenAI-kompatible Instanzen; die Dokumentation markiert OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud und Qwen (DashScope) als getestet und funktionsfähig, Anthropic, OpenRouter, Fireworks AI, Mistral AI und Llama API als „inconsistent functionality“, den Rest als ungetestet
+- Entwickler: ein einzelner Maintainer, der unter dem Namen Jeffser auf [GitHub](https://github.com/Jeffser) veröffentlicht; Flathub nennt als Entwickler Jeffry Samuel Eduarte Rojas
+- Unabhängigkeit: README und Flathub-Eintrag stellen beide klar, dass das Projekt nicht mit Ollama verbunden ist
+- Die folgenden Funktionen stammen aus der [README](https://github.com/Jeffser/Alpaca) und der [Dokumentation](https://jeffser.com/alpaca/alpaca.html), gelesen am 23. Dezember 2026. PromptQuorum hat sie nicht getestet.
+- **Modellverwaltung** — Ollama-Modelle in der App laden und löschen, Profilbilder setzen und bei Ollama-Instanzen eigene Modelle aus einem vorhandenen Modell oder einer GGUF-Datei erstellen
+- **Chats** — mehrere Modelle in einer Unterhaltung, Ordner, Vorlagen, duplizierte Chats sowie Bearbeiten, Löschen, Kopieren oder (bei Modellantworten) Neu-Generieren von Nachrichten
+- **Anhänge** — Text-, Markdown-, PDF-, ODT-, DOCX- und PPTX-Dokumente, Code-Dateien, YouTube-Untertitel, Webseitentext, Audio- und Video-Transkripte sowie Bilder (Bilder erfordern ein Modell mit Bildverständnis)
+- **Werkzeuge und Aktivitäten** — für kompatible Modelle Websuche, ein Terminal und ein Hintergrundentferner; zu den eingebauten Mini-Apps gehören Webbrowser, Kamera, LaTeX-Editor, Code-Editor und -Runner, Transkriptor und Live Chat
+- **Sprache** — Spracherkennung mit OpenAI Whisper und Sprachausgabe mit Kokoro, laut Dokumentation beide im offiziellen Flatpak enthalten; ein Chat lässt sich als Podcast-.wav-Datei exportieren
+- **Antworten** — Code-Blöcke mit Syntaxhervorhebung sowie Kopieren, Herunterladen, Bearbeiten und Ausführen, Tabellen mit xlsx-Export und dargestellte LaTeX-Formeln
+- **Import und Export** — Chats lassen sich als importierbare .db-Datei, als Markdown (auch im Obsidian-Stil) oder als JSON exportieren
+- **Quick Ask** — ein kurzlebiges Chat-Fenster, das per Tastenkürzel oder, nach Aktivierung in den GNOME-Einstellungen, über die GNOME-Suche geöffnet wird
+- **Sprachen** — die Übersetzertabelle der README führt 24 Sprachen auf, darunter Japanisch, Deutsch, Französisch, Spanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch und Arabisch, aber kein Koreanisch; laut Dokumentation fehlen den Kokoro-Stimmen im offiziellen Flatpak derzeit Japanisch
+- Bildverständnis, Werkzeuge und Denkblöcke hängen vom gewählten Modell ab, nicht von Alpaca. Die Dokumentation warnt, dass YouTube- und Webseiten-Anhänge brechen können, wenn sich diese Seiten ändern, und rät, die Ausgabe vor dem Senden zu prüfen.
+- **Alpaca wird als Flatpak über Flathub installiert, per grafischem App-Store oder mit einem Terminal-Befehl.** Die [Installationsanleitung](https://jeffser.com/alpaca/installation-guide.html) von Alpaca nennt Flatpak und Flathub als offiziellen Vertriebsweg; bei einer Distribution ohne Flatpak müsse
+- Install-Schaltfläche auf [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Optional: verwaltetes Ollama
+- Erweiterung [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Erweiterung [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Pakete für Arch Linux (AUR), Nix und Snap gibt es, doch die Installationsanleitung sagt, dass sie nicht offiziell gepflegt werden und ihre Integrität nicht garantiert ist, und [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) nennt GitHub Releases und Flathub als einzige offizie
+- 9.2.5, veröffentlicht am 3. August 2026
+- 2. Oktober 2026 (letzter Push ins Repository)
+- Desktop-Chat-Client (GTK4/Libadwaita)
+- Hybrid: lokales Ollama oder Cloud-APIs
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB Download, 2,1 GiB installiert
+- Gelesen am 23. Dezember 2026 auf den [GitHub-Releases](https://github.com/Jeffser/Alpaca/releases), im [Repository](https://github.com/Jeffser/Alpaca), im [Flathub-Eintrag](https://flathub.org/apps/com.jeffser.Alpaca) und in der [Statistik](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) von Fl
+- Alpaca ist kostenlos nutzbar: PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Die Projektseite gibt an, dass Modelle keinen direkten Internetzugriff haben und die App offline funktioniert, sobald ein Modell heruntergela
+- Lizenz: GPL-3.0. Die Datei COPYING im Repository ist die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later; einige Drittartikel beschreiben Alpaca als MIT-lizenziert, PromptQuorum fand MIT in keiner der beiden Quellen
+- Speicherung: Laut [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) liegen die Nutzerdaten in einer unverschlüsselten SQLite3-Datei (.db), die Chat-Metadaten, Nachrichten, Anhänge, API-Schlüssel, Bearer-Tokens, Modell-Metadaten und Einstellungen enthält
+- Telemetrie: SECURITY.md gibt an, dass Alpaca keine Nutzer- oder Nutzungsdaten ins Internet hochlädt
+- Netzwerkverkehr: Ein Cloud-Anbieter oder die Ollama-Cloud erhält die Nachrichten, die Sie dorthin senden, und die Websuche, der eingebaute Browser sowie Webseiten- oder YouTube-Anhänge rufen Seiten aus dem Internet ab; die Suchmaschine des Browsers lässt sich auf Startpage, DuckDuckGo, Google oder e
+- Betreiber: PromptQuorum fand auf jeffser.com, im GitHub-Repository und auf Flathub weder Firmennamen noch Impressum noch Datenschutzerklärung; die README erklärt, das Projekt sei „not affiliated at all with Ollama“ und der Entwickler hafte nicht für Schäden durch Code, den ein Modell erzeugt
+- Hängt eine rechtliche, Compliance- oder Datenresidenz-Entscheidung davon ab, wer für Alpaca verantwortlich ist, konnte PromptQuorum am 23. Dezember 2026 keine Firma und keine Rechtsordnung verifizieren. Klären Sie das direkt über die [GitHub-Issues](https://github.com/Jeffser/Alpaca/issues) des Proj
+- Ob Alpaca passt, hängt davon ab, ob Sie Linux nutzen, Ollama- oder Cloud-Modelle hinter einer nativen App wollen und mit einem Ein-Entwickler-Projekt ohne genannte Firma und ohne Datenschutzerklärung leben können.
+- Sie Linux nutzen und für Ollama eine native GNOME-Chat-App statt eines Browser-Tabs oder Terminals wollen
+- Sie Modell-Downloads, Dokument-, Bild- und Audio-Anhänge sowie Chat-Export in einer App wollen
+- Sie kostenlose GPL-3.0-Software wollen, die sich über Flathub installieren lässt
+- Sie mit unverschlüsselter lokaler Chat-Speicherung leben können oder die Festplatte Ihres Geräts selbst verschlüsseln
+- Sie Windows oder macOS nutzen; PromptQuorum fand am 23. Dezember 2026 für keines einen Download
+- Sie eine formale Datenschutzerklärung oder eine benannte Firma hinter dem Tool brauchen
+- Sie für ein Team eine Mehrbenutzer-Weboberfläche statt einer Einzelnutzer-Desktop-App wollen
+- Sie eine Mobil-App brauchen; Alpaca ist eine Desktop-App
+- Alpaca ist einer von mehreren quelloffenen Chat-Clients für Ollama. Eine breitere Auswahl an Frontends, auch Weboberflächen, finden Sie unter [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama), den vollständigen Katalog im [Local-AI-Verzeichnis](/de/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — eine kostenlose, quelloffene Chat-App unter Apache-2.0 für macOS, iOS und visionOS, die sich nur mit einem selbst gehosteten Ollama-Server verbindet; die engste Entsprechung zu Alpaca, aber für Apple-Plattformen. Siehe die [Enchanted-Review]
+- **[Jan](https://jan.ai)** — eine kostenlose, quelloffene Desktop-Chat-App für Windows, macOS und Linux mit eigener eingebauter Modell-Engine sowie Unterstützung für Ollama und Cloud-APIs. Siehe die [Jan-Review](/de/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — eine kostenlose, quelloffene Desktop-Chat-App für Windows, macOS und Linux, die eine eigene lokale Inferenz-Engine mitbringt. Die [Review](/de/power-local-llm/gpt4all-review) nennt als letztes Upstream-Update den 27. Mai 2025.
+- **[Msty](https://msty.app)** — eine Desktop-Chat-App für Windows, macOS und Linux mit kostenloser Stufe, die sich mit Ollama und mehreren Cloud-Anbietern verbindet; sie ist nicht quelloffen. Siehe die [Msty-Review](/de/power-local-llm/msty-review).
+- Dies ist keine vollständige Liste; das [Local-AI-Verzeichnis](/de/directory) enthält den vollständigen, regelmäßig aktualisierten Katalog, einschließlich des Eintrags zu Alpaca.
+- Ist Alpaca eine grafische Oberfläche für Ollama, und wie unterscheidet es sich von Ollama?
+- Ollama führt die Modelle aus; Alpaca ist ein grafischer Chat-Client darüber. Laut Dokumentation des Projekts kann Alpaca einen erkannten Ollama starten, sich mit einem anderswo laufenden verbinden oder Cloud-Anbieter nutzen, und es ergänzt in einem nativen GNOME-Fenster Modell-Downloads, mehrere Cha
+- Ja. PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, GitHub und Flathub weder Kontopflicht noch Abonnement noch In-App-Käufe. Ein angebundener Cloud-API-Schlüssel wird vom jeweiligen Anbieter abgerechnet.
+- PromptQuorum fand am 23. Dezember 2026 auf jeffser.com, in der GitHub-README und auf Flathub keinen Windows- oder macOS-Download. Alpaca wird als Flatpak für aarch64 und x86_64 verteilt, und laut SECURITY.md des Projekts wird offiziell nur Flatpak unterstützt.
+- Läuft Alpaca unter Ubuntu, Fedora und anderen Linux-Distributionen?
+- Laut Installationsanleitung wird Alpaca über Flatpak und Flathub verteilt; eine Distribution mit aktiviertem Flatpak und Flathub-Repository kann es also installieren. Unter Ubuntu nennt die Flathub-Einrichtung `sudo apt install flatpak`, das Hinzufügen des Flathub-Repositorys und einen Neustart; dan
+- Muss ich Ollama separat installieren?
+- Nicht unbedingt. Laut Dokumentation startet die Instanz Ollama (Managed) Ollama selbst, wenn Alpaca eine Ollama-Installation erkennt oder die Flatpak-Erweiterung installiert ist, und gilt als empfohlene Instanz. Alternativ verbinden Sie sich mit einem selbst betriebenen Ollama-Server oder mit der Ol
+- Ollama (verwaltet, extern oder Cloud) ist das wichtigste. Andere Anbieter laufen als OpenAI-kompatible Instanzen; die Dokumentation markiert ChatGPT, Gemini, DeepSeek, Groq Cloud und Qwen als getestet und funktionsfähig, mehrere andere als ungetestet oder inkonsistent.
+- Sind meine Chats in Alpaca privat und verschlüsselt?
+- Laut SECURITY.md werden Chats, Anhänge, API-Schlüssel und Bearer-Tokens lokal in einer unverschlüsselten SQLite3-Datei gespeichert, und Alpaca lädt keine Nutzer- oder Nutzungsdaten hoch. Nachrichten an einen Cloud-Anbieter gehen an diesen Anbieter.
+- Welche Lizenz hat Alpaca?
+- GPL-3.0. Die Datei COPYING im Repository enthält die GNU General Public License Version 3, und die Flathub-Metadaten nennen GPL-3.0-or-later, beides gelesen am 23. Dezember 2026. Einige Drittartikel nennen Alpaca MIT-lizenziert; PromptQuorum fand in keiner der beiden Quellen eine MIT-Lizenz.
+- Wird Alpaca noch aktualisiert?
+- Die neueste GitHub-Version ist 9.2.5 vom 3. August 2026, der letzte Push ins Repository erfolgte am 2. Oktober 2026, beides gelesen am 23. Dezember 2026. Zwischen dem 19. Februar und dem 3. August 2026 erschienen sechs Versionen.
+- Offizielle Projektseite, die Alpaca als privaten KI-Client beschreibt, mit Funktionen, Lizenz und Datenschutzhinweisen (englisch).
+- https://jeffser.com/alpaca/alpaca.html
+- Dokumentationsindex: Installationsanleitung, Schnellstart, Paketierung und Integrationen (englisch).
+- https://jeffser.com/alpaca/sections/instances.html
+- Alpaca-Dokumentation: Instanzen
+- Ollama (Managed, External, Cloud), OpenAI-kompatible Anbieter sowie lokale Instanzen für Sprache und Hintergrundentfernung (englisch).
+- https://jeffser.com/alpaca/installation-guide.html
+- Alpaca-Installationsanleitung
+- Installation über Flatpak und Flathub sowie die inoffiziellen AUR-, Nix- und Snap-Pakete (englisch).
+- Quellcode-Repository, README, Lizenz, Sternezahl und Versionsverlauf (englisch).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Unterstützte Paketierung, offizielle Vertriebskanäle und Hinweise zur Datenverarbeitung (englisch).
+- Haupt-Vertriebseintrag mit Version, Versionshinweisen, Größe und Haftungsausschluss (englisch).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance auf Flathub
+- Flatpak-Erweiterung, die eine verwaltete Ollama-Instanz hinzufügt (englisch).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support auf Flathub
+- Flatpak-Erweiterung für GPU-Beschleunigung mit AMD-GPUs (englisch).
+- https://flathub.org/setup
+- So aktivieren Sie Flatpak und Flathub unter Ubuntu und anderen Distributionen (englisch).
+- [Local-AI-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich des Alpaca-Eintrags.
+- [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama) — ein breiterer Vergleich von Ollama-Frontends, Web und Desktop.
+- [Enchanted-Review](/de/power-local-llm/enchanted-review) — eine kostenlose, quelloffene Ollama-Chat-App unter Apache-2.0 für macOS, iOS und visionOS.
+- [Jan-Review](/de/power-local-llm/jan-review) — eine kostenlose, quelloffene Desktop-Chat-App mit eigener eingebauter Modell-Engine.
+- [GPT4All-Review](/de/power-local-llm/gpt4all-review) — eine kostenlose, quelloffene Desktop-Chat-App, die eine eigene lokale Inferenz-Engine mitbringt.
+- Utilisateurs Linux qui font tourner Ollama ou des modèles d\'IA dans le cloud et veulent une interface de chat GNOME native plutôt qu\'un onglet de navigateur ou un terminal, et toute personne qui compare des clients de chat Ollama open source
+- Avis sur Alpaca : client de chat GNOME pour Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), code source sur [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) est un client de chat GTK4/Libadwaita gratuit et open source pour le bureau GNOME, distribué sous forme de Flatpak. La description du dépôt GitHub est « Local and
+- Alpaca est un client de chat GTK4 gratuit et open source (GPL-3.0) pour Ollama et les API cloud, en Flatpak. Fonctions, confidentialité, alternatives.
+- application de chat Alpaca GNOME
+- **Alpaca est un client de chat GTK4 gratuit et open source (GPL-3.0), distribué en Flatpak sur Flathub pour Linux : il lance Ollama ou s\'y connecte, ou utilise des API cloud compatibles OpenAI ; PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS le 23 décembre 2026.**
+- Qu\'est-ce qu\'Alpaca et combien coûte-t-il ?
+- Alpaca est une application de chat gratuite et open source pour le bureau GNOME, qui fonctionne avec l\'IA locale via Ollama et avec des API cloud compatibles OpenAI. PromptQuorum n\'a trouvé ni abonnement, ni offre payante, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026.
+- Licence : GPL-3.0, code source public sur GitHub
+- Moteurs : Ollama (géré, externe ou cloud) et fournisseurs compatibles OpenAI avec votre propre clé d\'API
+- Installation : depuis Flathub ; le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge
+- Confidentialité : discussions, clés d\'API et jetons sont stockés sans chiffrement dans un fichier SQLite3 local, selon SECURITY.md
+- Qui devrait utiliser Alpaca ?
+- Alpaca est un client de chat GTK4/Libadwaita gratuit et open source (GPL-3.0), empaqueté en Flatpak sur Flathub, qui gère Ollama ou s\'y connecte et peut aussi utiliser des API cloud compatibles OpenAI.
+- Au lieu de discuter avec Ollama dans un onglet de navigateur ou un terminal, vous obtenez une application GNOME native avec plusieurs conversations, des pièces jointes (documents, images, audio) et le téléchargement de modèles intégré. Alpaca peut lancer un Ollama trouvé sur votre ordinateur, se con
+- Flathub propose des versions pour aarch64 et x86_64 ; PromptQuorum n\'a trouvé aucun téléchargement Windows, macOS ou mobile sur jeffser.com, GitHub ou Flathub le 23 décembre 2026
+- Le Flatpak pèse environ 714 Mio à télécharger et 2,1 Gio une fois installé, d\'après les données de synthèse de Flathub
+- Le dépôt compte plus de ${ST.fr('alpaca', 'bare')} étoiles GitHub, et l'API de statistiques de Flathub indiquait 393 298 installations au total le 23 décembre 2026
+- Au-delà du chat, la documentation mentionne la reconnaissance vocale locale (OpenAI Whisper), la synthèse vocale (Kokoro), un outil de suppression d\'arrière-plan et un navigateur web intégré
+- PromptQuorum n\'a pas testé Alpaca en pratique ; les affirmations ci-dessous viennent de la documentation, du README, du SECURITY.md et de la fiche Flathub du projet
+- La [page du projet](https://jeffser.com/alpaca) présente Alpaca comme « a private AI client ». Son [README](https://github.com/Jeffser/Alpaca) parle d\'« an Ollama client where you can manage and chat with multiple models » et d\'« an easy and beginner friendly way of interacting with local AI », et
+- Fonction principale : une interface de chat GTK4/Libadwaita native qui envoie les requêtes à un moteur de modèles et affiche la réponse
+- Instances : d\'après la [documentation](https://jeffser.com/alpaca/sections/instances.html), une seule instance est active à la fois ; Ollama (Managed) lance un Ollama détecté par Alpaca ou celui de l\'extension Flatpak, et la documentation la recommande
+- Autres instances Ollama : Ollama (External) se connecte à un serveur Ollama que vous gérez vous-même, Docker étant suggéré dans la documentation, et Ollama (Cloud) exige une clé d\'API d\'un compte Ollama
+- Fournisseurs cloud : instances compatibles OpenAI ; la documentation indique OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud et Qwen (DashScope) comme testés et fonctionnels, Anthropic, OpenRouter, Fireworks AI, Mistral AI et Llama API comme « inconsistent functionality », et les autres comme no
+- Développeur : un seul mainteneur qui publie sous le nom Jeffser sur [GitHub](https://github.com/Jeffser) ; Flathub indique Jeffry Samuel Eduarte Rojas comme développeur
+- Indépendance : le README et la fiche Flathub précisent tous deux que le projet n\'est pas affilié à Ollama
+- Les fonctions ci-dessous proviennent du [README](https://github.com/Jeffser/Alpaca) et de la [documentation](https://jeffser.com/alpaca/alpaca.html), lus le 23 décembre 2026. PromptQuorum ne les a pas testées.
+- **Gestion des modèles** — télécharger et supprimer des modèles Ollama dans l\'application, définir des images de profil et créer des modèles personnalisés à partir d\'un modèle existant ou d\'un fichier GGUF sur les instances Ollama
+- **Discussions** — plusieurs modèles dans une même conversation, dossiers, modèles de discussion, discussions dupliquées, et modification, suppression, copie ou (pour les réponses du modèle) régénération des messages
+- **Pièces jointes** — documents texte, Markdown, PDF, ODT, DOCX et PPTX, fichiers de code, sous-titres YouTube, texte de sites web, transcriptions audio et vidéo, et images (les images exigent un modèle capable de vision)
+- **Outils et activités** — pour les modèles compatibles, recherche web, terminal et suppression d\'arrière-plan ; les mini-applications intégrées comprennent un navigateur web, une caméra, un éditeur LaTeX, un éditeur et exécuteur de code, un transcripteur et Live Chat
+- **Voix** — reconnaissance vocale avec OpenAI Whisper et synthèse vocale avec Kokoro, tous deux inclus dans le Flatpak officiel d\'après la documentation ; une discussion peut être exportée en podcast au format .wav
+- **Réponses** — blocs de code avec coloration syntaxique, plus copie, téléchargement, modification et exécution, tableaux exportables en xlsx et équations LaTeX rendues
+- **Import et export** — les discussions s\'exportent en fichier .db réimportable, en Markdown (aussi style Obsidian) ou en JSON
+- **Quick Ask** — une fenêtre de discussion éphémère ouverte par un raccourci clavier ou, une fois activée dans les paramètres GNOME, depuis la recherche GNOME
+- **Langues** — le tableau des traducteurs du README liste 24 langues, dont le japonais, l\'allemand, le français, l\'espagnol, le portugais brésilien, le chinois simplifié et l\'arabe, mais pas le coréen ; la documentation indique que les voix Kokoro du Flatpak officiel n\'incluent actuellement ni le
+- La vision, les outils et les blocs de réflexion dépendent du modèle choisi, pas d\'Alpaca. La documentation avertit que les pièces jointes YouTube et site web peuvent cesser de fonctionner quand ces sites changent, et demande de vérifier le résultat avant l\'envoi.
+- **Alpaca s\'installe en Flatpak depuis Flathub, via une boutique d\'applications graphique ou avec une commande dans le terminal.** Le [guide d\'installation](https://jeffser.com/alpaca/installation-guide.html) d\'Alpaca indique une distribution officielle via Flatpak et Flathub ; une distribution s
+- Linux, boutique d\'applis
+- Bouton d\'installation sur [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Extension [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extension [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Des paquets pour Arch Linux (AUR), Nix et Snap existent, mais le guide d\'installation précise qu\'ils ne sont pas maintenus officiellement et que leur intégrité n\'est pas garantie, et [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) désigne GitHub Releases et Flathub comme se
+- 9.2.5, publiée le 3 août 2026
+- Dernière mise à jour amont
+- 2 octobre 2026 (dernier push du dépôt)
+- Client de chat de bureau (GTK4/Libadwaita)
+- Hybride : Ollama local ou API cloud
+- Linux (Flatpak : aarch64, x86_64)
+- 714 Mio à télécharger, 2,1 Gio installé
+- Lu le 23 décembre 2026 sur les [versions GitHub](https://github.com/Jeffser/Alpaca/releases), le [dépôt](https://github.com/Jeffser/Alpaca), la [fiche Flathub](https://flathub.org/apps/com.jeffser.Alpaca) et les [statistiques](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) de Flathub. Six vers
+- Alpaca est gratuit : PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. La page du projet indique que les modèles n\'ont pas d\'accès direct à Internet et que l\'application fonctionne hors ligne une fois un modèl
+- Licence : GPL-3.0. Le fichier COPYING du dépôt est la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later ; certains articles tiers décrivent Alpaca comme sous licence MIT, et PromptQuorum n\'a trouvé MIT dans aucune des deux sources
+- Stockage : d\'après [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), les données utilisateur sont conservées dans un fichier SQLite3 (.db) non chiffré qui contient les métadonnées des discussions, les messages, les pièces jointes, les clés d\'API, les jetons d\'accès, les méta
+- Télémétrie : SECURITY.md indique qu\'Alpaca ne téléverse sur Internet ni données utilisateur ni données d\'usage
+- Trafic réseau : un fournisseur cloud ou le cloud d\'Ollama reçoit les messages que vous lui envoyez, et l\'outil de recherche web, le navigateur intégré et les pièces jointes de sites web ou YouTube récupèrent des pages sur Internet ; le moteur de recherche du navigateur peut être réglé sur Startpag
+- Éditeur : PromptQuorum n\'a trouvé ni nom de société, ni mentions légales, ni politique de confidentialité sur jeffser.com, le dépôt GitHub ou Flathub ; le README indique que le projet est « not affiliated at all with Ollama » et que le développeur n\'est pas responsable des dommages causés par du c
+- Si une décision juridique, de conformité ou de résidence des données dépend de la personne responsable d\'Alpaca, PromptQuorum n\'a pu vérifier ni société ni juridiction le 23 décembre 2026. Confirmez-le directement via les [tickets GitHub](https://github.com/Jeffser/Alpaca/issues) du projet avant d
+- Qui devrait utiliser Alpaca ?
+- Alpaca convient ou non selon que vous utilisez Linux, que vous voulez des modèles Ollama ou cloud derrière une application native et que vous acceptez un projet porté par un seul développeur, sans société ni politique de confidentialité indiquées.
+- Vous utilisez Linux et voulez une application de chat GNOME native pour Ollama plutôt qu\'un onglet de navigateur ou un terminal
+- Vous voulez téléchargement de modèles, pièces jointes (documents, images, audio) et export des discussions dans une seule application
+- Vous voulez un logiciel gratuit sous GPL-3.0 installable depuis Flathub
+- Le stockage local non chiffré des discussions ne vous gêne pas, ou vous chiffrez vous-même le disque de votre appareil
+- Vous utilisez Windows ou macOS ; PromptQuorum n\'a trouvé de téléchargement pour aucun des deux le 23 décembre 2026
+- Vous avez besoin d\'une politique de confidentialité formelle ou d\'une société identifiée derrière l\'outil
+- Vous voulez une interface web multi-utilisateurs pour une équipe plutôt qu\'une application de bureau mono-utilisateur
+- Vous avez besoin d\'une application mobile ; Alpaca est une application de bureau
+- Alpaca est l\'un des nombreux clients de chat open source pour Ollama. Pour une sélection plus large d\'interfaces, y compris web, voir [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama), et pour le catalogue complet l\'[annuaire de l\'IA locale](/fr/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — une application de chat gratuite, open source sous Apache-2.0, pour macOS, iOS et visionOS, qui se connecte uniquement à un serveur Ollama auto-hébergé ; la plus proche d\'Alpaca, mais pour les plateformes Apple. Voir l\'[avis sur Enchanted]
+- **[Jan](https://jan.ai)** — une application de chat de bureau gratuite et open source pour Windows, macOS et Linux, avec son propre moteur de modèles intégré ainsi que la prise en charge d\'Ollama et des API cloud. Voir l\'[avis sur Jan](/fr/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — une application de chat de bureau gratuite et open source pour Windows, macOS et Linux, qui embarque son propre moteur d\'inférence local. Son [avis](/fr/power-local-llm/gpt4all-review) indique la dernière mise à jour amont au 27 mai 2025.
+- **[Msty](https://msty.app)** — une application de chat de bureau pour Windows, macOS et Linux, avec une offre gratuite, qui se connecte à Ollama et à plusieurs fournisseurs cloud ; elle n\'est pas open source. Voir l\'[avis sur Msty](/fr/power-local-llm/msty-review).
+- Cette liste n\'est pas exhaustive ; l\'[annuaire de l\'IA locale](/fr/directory) contient le catalogue complet et régulièrement mis à jour, y compris la fiche d\'Alpaca.
+- Alpaca est-il une interface graphique pour Ollama, et en quoi diffère-t-il d\'Ollama ?
+- Ollama exécute les modèles ; Alpaca est un client de chat graphique par-dessus. D\'après la documentation du projet, Alpaca peut lancer un Ollama détecté, se connecter à un Ollama qui tourne ailleurs ou utiliser des fournisseurs cloud, et il ajoute dans une fenêtre GNOME native le téléchargement de 
+- Oui. PromptQuorum n\'a trouvé ni obligation de compte, ni abonnement, ni achat intégré sur jeffser.com, GitHub ou Flathub le 23 décembre 2026. Une clé d\'API cloud que vous connectez est facturée par ce fournisseur.
+- PromptQuorum n\'a trouvé aucun téléchargement Windows ou macOS sur jeffser.com, dans le README GitHub ou sur Flathub le 23 décembre 2026. Alpaca est distribué en Flatpak pour aarch64 et x86_64, et le SECURITY.md du projet indique que seul Flatpak est officiellement pris en charge.
+- Alpaca fonctionne-t-il sous Ubuntu, Fedora et d\'autres distributions Linux ?
+- Le guide d\'installation d\'Alpaca indique une distribution via Flatpak et Flathub ; une distribution où Flatpak et le dépôt Flathub sont activés peut donc l\'installer. Sous Ubuntu, le guide de Flathub indique `sudo apt install flatpak`, l\'ajout du dépôt Flathub et un redémarrage ; exécutez ensuit
+- Dois-je installer Ollama séparément ?
+- Pas forcément. D\'après la documentation, l\'instance Ollama (Managed) lance Ollama elle-même quand Alpaca détecte une installation d\'Ollama ou que l\'extension Flatpak est installée, et elle est présentée comme l\'instance recommandée. Vous pouvez aussi vous connecter à un serveur Ollama que vous 
+- Quels moteurs d\'IA fonctionnent avec Alpaca ?
+- Ollama (géré, externe ou cloud) est le principal. Les autres fournisseurs sont gérés comme des instances compatibles OpenAI ; la documentation indique ChatGPT, Gemini, DeepSeek, Groq Cloud et Qwen comme testés et fonctionnels, et plusieurs autres comme non testés ou incohérents.
+- Mes discussions dans Alpaca sont-elles privées et chiffrées ?
+- D\'après SECURITY.md, les discussions, pièces jointes, clés d\'API et jetons d\'accès sont stockés localement dans un fichier SQLite3 non chiffré, et Alpaca ne téléverse ni données utilisateur ni données d\'usage. Les messages envoyés à un fournisseur cloud vont à ce fournisseur.
+- Quelle licence utilise Alpaca ?
+- GPL-3.0. Le fichier COPYING du dépôt contient la GNU General Public License version 3, et les métadonnées Flathub indiquent GPL-3.0-or-later, tous deux lus le 23 décembre 2026. Certains articles tiers parlent d\'une licence MIT ; PromptQuorum n\'a trouvé de licence MIT dans aucune des deux sources.
+- Alpaca est-il toujours mis à jour ?
+- La dernière version GitHub est la 9.2.5 du 3 août 2026, et le dernier push dans le dépôt date du 2 octobre 2026, tous deux lus le 23 décembre 2026. Six versions sont sorties entre le 19 février et le 3 août 2026.
+- Page officielle du projet, qui décrit Alpaca comme un client d\'IA privé, avec fonctions, licence et notes de confidentialité (en anglais).
+- https://jeffser.com/alpaca/alpaca.html
+- Index de la documentation : guide d\'installation, démarrage rapide, paquets et intégrations (en anglais).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentation d\'Alpaca : instances
+- Ollama (Managed, External, Cloud), fournisseurs compatibles OpenAI et instances locales de voix et de suppression d\'arrière-plan (en anglais).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guide d\'installation d\'Alpaca
+- Installation via Flatpak et Flathub, et paquets non officiels AUR, Nix et Snap (en anglais).
+- Dépôt du code source, README, licence, nombre d\'étoiles et historique des versions (en anglais).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Paquets pris en charge, canaux de distribution officiels et notes sur le traitement des données (en anglais).
+- Fiche de distribution principale avec version, notes de version, taille et avertissement (en anglais).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance sur Flathub
+- Extension Flatpak qui ajoute une instance Ollama gérée (en anglais).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support sur Flathub
+- Extension Flatpak pour l\'accélération GPU avec les GPU AMD (en anglais).
+- https://flathub.org/setup
+- Guide de configuration de Flathub
+- Comment activer Flatpak et Flathub sous Ubuntu et d\'autres distributions (en anglais).
+- [Annuaire de l\'IA locale](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, y compris la fiche d\'Alpaca.
+- [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama) — une comparaison plus large des interfaces Ollama, web et bureau.
+- [Avis sur Enchanted](/fr/power-local-llm/enchanted-review) — une application de chat Ollama gratuite, open source sous Apache-2.0, pour macOS, iOS et visionOS.
+- [Avis sur Jan](/fr/power-local-llm/jan-review) — une application de chat de bureau gratuite et open source, avec son propre moteur de modèles intégré.
+- [Avis sur GPT4All](/fr/power-local-llm/gpt4all-review) — une application de chat de bureau gratuite et open source qui embarque son propre moteur d\'inférence local.
+- Usuarios de Linux que ejecutan Ollama o modelos de IA en la nube y quieren una interfaz de chat nativa de GNOME en lugar de una pestaña del navegador o una terminal, y cualquiera que compare clientes de chat de código abierto para Ollama
+- Reseña de Alpaca: cliente de chat GNOME para Ollama
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), código fuente en [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) es un cliente de chat GTK4/Libadwaita gratuito y de código abierto para el escritorio GNOME, distribuido como Flatpak. La descripción del repositorio de GitHub e
+- Alpaca es un cliente de chat GTK4 gratuito y de código abierto (GPL-3.0) para Ollama y APIs en la nube, instalado como Flatpak. Funciones y privacidad.
+- **Alpaca es un cliente de chat GTK4 gratuito y de código abierto (GPL-3.0), distribuido como Flatpak en Flathub: inicia Ollama, se conecta a él o usa APIs en la nube compatibles con OpenAI; PromptQuorum no encontró descarga para Windows ni macOS el 23 de diciembre de 2026.**
+- Alpaca es una app de chat gratuita y de código abierto para el escritorio GNOME que funciona con IA local mediante Ollama y con APIs en la nube compatibles con OpenAI. PromptQuorum no encontró suscripción, nivel de pago ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre 
+- Licencia: GPL-3.0, con el código fuente público en GitHub
+- Motores: Ollama (gestionado, externo o en la nube) y proveedores compatibles con OpenAI con tu propia clave de API
+- Instalación: desde Flathub; el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak
+- Privacidad: los chats, las claves de API y los tokens se guardan sin cifrar en un archivo SQLite3 local, según SECURITY.md
+- Alpaca es un cliente de chat GTK4/Libadwaita gratuito y de código abierto (GPL-3.0), empaquetado como Flatpak en Flathub, que gestiona Ollama o se conecta a él y que también puede usar APIs en la nube compatibles con OpenAI.
+- En lugar de chatear con Ollama en una pestaña del navegador o en una terminal, obtienes una app nativa de GNOME con varias conversaciones, adjuntos de documentos, imágenes y audio, y descargas de modelos integradas. Alpaca puede iniciar un Ollama que encuentre en tu equipo, conectarse a otro en otro
+- Flathub ofrece compilaciones para aarch64 y x86_64; PromptQuorum no encontró descarga para Windows, macOS ni móvil en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026
+- El Flatpak ocupa unos 714 MiB de descarga y 2,1 GiB instalado, según los datos de resumen de Flathub
+- El repositorio tiene más de ${ST.es('alpaca', 'bare')} estrellas en GitHub, y la API de estadísticas de Flathub indicaba 393.298 instalaciones en total el 23 de diciembre de 2026
+- Además del chat, la documentación menciona reconocimiento de voz local (OpenAI Whisper), síntesis de voz (Kokoro), un eliminador de fondos y un navegador web integrado
+- PromptQuorum no probó Alpaca en la práctica; las afirmaciones siguientes proceden de la documentación, el README, el SECURITY.md y la ficha de Flathub del proyecto
+- La [página del proyecto](https://jeffser.com/alpaca) llama a Alpaca «a private AI client». Su [README](https://github.com/Jeffser/Alpaca) habla de «an Ollama client where you can manage and chat with multiple models» y de «an easy and beginner friendly way of interacting with local AI», y la descrip
+- Función principal: una interfaz de chat nativa GTK4/Libadwaita que envía solicitudes a un motor de modelos y muestra la respuesta
+- Instancias: según la [documentación](https://jeffser.com/alpaca/sections/instances.html), solo hay una instancia activa a la vez; Ollama (Managed) ejecuta un Ollama que Alpaca detecta o el de la extensión de Flatpak, y la documentación la recomienda
+- Otras instancias de Ollama: Ollama (External) se conecta a un servidor Ollama que ejecutas tú, con Docker como sugerencia de la documentación, y Ollama (Cloud) requiere una clave de API de una cuenta de Ollama
+- Proveedores en la nube: instancias compatibles con OpenAI; la documentación marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud y Qwen (DashScope) como probados y funcionales, Anthropic, OpenRouter, Fireworks AI, Mistral AI y Llama API como «inconsistent functionality», y el resto como sin pro
+- Desarrollador: un único mantenedor que publica con el nombre Jeffser en [GitHub](https://github.com/Jeffser); Flathub indica como desarrollador a Jeffry Samuel Eduarte Rojas
+- Independencia: el README y la ficha de Flathub aclaran que el proyecto no está afiliado a Ollama
+- Las funciones siguientes proceden del [README](https://github.com/Jeffser/Alpaca) y de la [documentación](https://jeffser.com/alpaca/alpaca.html), leídos el 23 de diciembre de 2026. PromptQuorum no las ha probado.
+- **Gestor de modelos** — descargar y eliminar modelos de Ollama dentro de la app, definir imágenes de perfil y crear modelos personalizados a partir de un modelo existente o de un archivo GGUF en instancias de Ollama
+- **Chats** — varios modelos en una misma conversación, carpetas, plantillas, chats duplicados, y editar, borrar, copiar o (en respuestas del modelo) regenerar mensajes
+- **Adjuntos** — documentos de texto, Markdown, PDF, ODT, DOCX y PPTX, archivos de código, subtítulos de YouTube, texto de sitios web, transcripciones de audio y vídeo e imágenes (las imágenes requieren un modelo con visión)
+- **Herramientas y actividades** — para modelos compatibles, búsqueda web, terminal y eliminador de fondos; las miniapps integradas incluyen navegador web, cámara, editor LaTeX, editor y ejecutor de código, transcriptor y Live Chat
+- **Voz** — reconocimiento de voz con OpenAI Whisper y síntesis de voz con Kokoro, ambos incluidos en el Flatpak oficial según la documentación; un chat se puede exportar como podcast en formato .wav
+- **Respuestas** — bloques de código con resaltado de sintaxis y copiar, descargar, editar y ejecutar, tablas exportables a xlsx y ecuaciones LaTeX renderizadas
+- **Importar y exportar** — los chats se exportan como archivo .db importable, Markdown (también estilo Obsidian) o JSON
+- **Quick Ask** — una ventana de chat efímera que se abre con un atajo de teclado o, una vez activada en los ajustes de GNOME, desde la búsqueda de GNOME
+- **Idiomas** — la tabla de traductores del README enumera 24 idiomas, entre ellos japonés, alemán, francés, español, portugués de Brasil, chino simplificado y árabe, pero no coreano; la documentación indica que las voces Kokoro del Flatpak oficial carecen por ahora de japonés y de chino mandarín
+- La visión, las herramientas y los bloques de razonamiento dependen del modelo que elijas, no de Alpaca. La documentación advierte de que los adjuntos de YouTube y de sitios web pueden fallar cuando esos sitios cambian, y pide revisar el resultado antes de enviarlo.
+- **Alpaca se instala como Flatpak desde Flathub, mediante una tienda de aplicaciones gráfica o con un comando en la terminal.** La [guía de instalación](https://jeffser.com/alpaca/installation-guide.html) de Alpaca dice que se distribuye oficialmente mediante Flatpak y Flathub; una distribución sin F
+- Botón de instalar en [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Opcional: Ollama gestionado
+- Extensión [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extensión [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Existen paquetes para Arch Linux (AUR), Nix y Snap, pero la guía de instalación dice que no se mantienen oficialmente y que no se garantiza su integridad, y [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) nombra GitHub Releases y Flathub como únicos canales oficiales. En Ubunt
+- 9.2.5, publicada el 3 de agosto de 2026
+- Última actualización upstream
+- 2 de octubre de 2026 (último push al repositorio)
+- Cliente de chat de escritorio (GTK4/Libadwaita)
+- Híbrido: Ollama local o APIs en la nube
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB de descarga, 2,1 GiB instalado
+- Leído el 23 de diciembre de 2026 en las [versiones de GitHub](https://github.com/Jeffser/Alpaca/releases), el [repositorio](https://github.com/Jeffser/Alpaca), la [ficha de Flathub](https://flathub.org/apps/com.jeffser.Alpaca) y las [estadísticas](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)
+- Alpaca es gratis: PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. La página del proyecto afirma que los modelos no tienen acceso directo a internet y que la app funciona sin conexión una vez descargad
+- Licencia: GPL-3.0. El archivo COPYING del repositorio es la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later; algunos artículos de terceros describen Alpaca como de licencia MIT, y PromptQuorum no encontró MIT en ninguna de las dos fuentes
+- Almacenamiento: según [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), los datos de usuario se guardan en un archivo SQLite3 (.db) sin cifrar que contiene metadatos de chats, mensajes, adjuntos, claves de API, tokens de acceso, metadatos de modelos y preferencias
+- Telemetría: SECURITY.md afirma que Alpaca no sube datos de usuario ni de uso a internet
+- Tráfico de red: un proveedor en la nube o la nube de Ollama recibe los mensajes que le envías, y la herramienta de búsqueda web, el navegador integrado y los adjuntos de sitios web o de YouTube descargan páginas de internet; el buscador del navegador se puede fijar en Startpage, DuckDuckGo, Google o
+- Responsable: PromptQuorum no encontró nombre de empresa, aviso legal ni política de privacidad en jeffser.com, el repositorio de GitHub o Flathub; el README indica que el proyecto no está afiliado a Ollama en absoluto («not affiliated at all with Ollama») y que el desarrollador no se hace responsabl
+- Si una decisión legal, de cumplimiento o de residencia de datos depende de quién es el responsable de Alpaca, PromptQuorum no pudo verificar ninguna empresa ni jurisdicción el 23 de diciembre de 2026. Confírmalo directamente en las [incidencias de GitHub](https://github.com/Jeffser/Alpaca/issues) de
+- Que Alpaca encaje depende de si usas Linux, quieres modelos de Ollama o de la nube detrás de una app nativa y te sientes cómodo con un proyecto de un solo desarrollador, sin empresa ni política de privacidad indicadas.
+- Usas Linux y quieres una app de chat nativa de GNOME para Ollama en lugar de una pestaña del navegador o una terminal
+- Quieres descargas de modelos, adjuntos de documentos, imágenes y audio, y exportación de chats en una sola app
+- Quieres software gratuito GPL-3.0 que se instale desde Flathub
+- No te importa el almacenamiento local de chats sin cifrar, o cifras tú mismo el disco de tu dispositivo
+- Espera, o busca en otro sitio, si
+- Usas Windows o macOS; PromptQuorum no encontró descarga para ninguno el 23 de diciembre de 2026
+- Necesitas una política de privacidad formal o una empresa con nombre detrás de la herramienta
+- Quieres una interfaz web multiusuario para un equipo en lugar de una app de escritorio para un solo usuario
+- Necesitas una app móvil; Alpaca es una app de escritorio
+- Alpaca es uno de varios clientes de chat de código abierto para Ollama. Para una selección más amplia de interfaces, incluidas las web, consulta [Mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama), y para el catálogo completo el [directorio de IA local](/es/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — una app de chat gratuita y de código abierto con licencia Apache-2.0 para macOS, iOS y visionOS que solo se conecta a un servidor Ollama autoalojado; la más parecida a Alpaca, pero para plataformas Apple. Consulta la [reseña de Enchanted](/e
+- **[Jan](https://jan.ai)** — una app de chat de escritorio gratuita y de código abierto para Windows, macOS y Linux, con su propio motor de modelos integrado además de compatibilidad con Ollama y APIs en la nube. Consulta la [reseña de Jan](/es/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — una app de chat de escritorio gratuita y de código abierto para Windows, macOS y Linux que incluye su propio motor de inferencia local. Su [reseña](/es/power-local-llm/gpt4all-review) registra la última actualización upstream el 27 de mayo de 2025.
+- **[Msty](https://msty.app)** — una app de chat de escritorio para Windows, macOS y Linux con nivel gratuito que se conecta a Ollama y a varios proveedores en la nube; no es de código abierto. Consulta la [reseña de Msty](/es/power-local-llm/msty-review).
+- Esta no es una lista exhaustiva; el [directorio de IA local](/es/directory) contiene el catálogo completo y actualizado con regularidad, incluida la ficha de Alpaca.
+- ¿Es Alpaca una interfaz gráfica para Ollama y en qué se diferencia de Ollama?
+- Ollama ejecuta los modelos; Alpaca es un cliente de chat gráfico encima. Según la documentación del proyecto, Alpaca puede iniciar un Ollama que detecte, conectarse a uno que se ejecute en otro sitio o usar proveedores en la nube, y añade en una ventana nativa de GNOME descargas de modelos, varios c
+- Sí. PromptQuorum no encontró obligación de cuenta, suscripción ni compras dentro de la app en jeffser.com, GitHub o Flathub el 23 de diciembre de 2026. Una clave de API en la nube que conectes la factura ese proveedor.
+- ¿Funciona Alpaca en Windows o macOS?
+- PromptQuorum no encontró descarga para Windows ni macOS en jeffser.com, el README de GitHub o Flathub el 23 de diciembre de 2026. Alpaca se distribuye como Flatpak para aarch64 y x86_64, y el SECURITY.md del proyecto indica que solo se admite oficialmente Flatpak.
+- ¿Funciona Alpaca en Ubuntu, Fedora y otras distribuciones de Linux?
+- La guía de instalación de Alpaca dice que se distribuye mediante Flatpak y Flathub, así que una distribución con Flatpak y el repositorio de Flathub activados puede instalarlo. En Ubuntu, la guía de Flathub indica `sudo apt install flatpak`, añadir el repositorio de Flathub y reiniciar; después ejec
+- ¿Tengo que instalar Ollama por separado?
+- No necesariamente. Según la documentación, la instancia Ollama (Managed) ejecuta Ollama por sí misma cuando Alpaca detecta una instalación de Ollama o la extensión de Flatpak está instalada, y la presenta como la instancia recomendada. También puedes conectarte a un servidor Ollama que ejecutes tú o
+- ¿Qué motores de IA funcionan con Alpaca?
+- Ollama (gestionado, externo o en la nube) es el principal. Los demás proveedores se tratan como instancias compatibles con OpenAI; la documentación marca ChatGPT, Gemini, DeepSeek, Groq Cloud y Qwen como probados y funcionales, y varios otros como sin probar o inconsistentes.
+- ¿Son privados y cifrados mis chats en Alpaca?
+- Según SECURITY.md, los chats, adjuntos, claves de API y tokens de acceso se guardan localmente en un archivo SQLite3 sin cifrar, y Alpaca no sube datos de usuario ni de uso. Los mensajes enviados a un proveedor en la nube van a ese proveedor.
+- ¿Qué licencia usa Alpaca?
+- GPL-3.0. El archivo COPYING del repositorio contiene la GNU General Public License versión 3, y los metadatos de Flathub indican GPL-3.0-or-later, ambos leídos el 23 de diciembre de 2026. Algunos artículos de terceros hablan de licencia MIT; PromptQuorum no encontró licencia MIT en ninguna de las do
+- ¿Se sigue actualizando Alpaca?
+- La última versión en GitHub es la 9.2.5 del 3 de agosto de 2026, y el último push al repositorio fue el 2 de octubre de 2026, ambos leídos el 23 de diciembre de 2026. Entre el 19 de febrero y el 3 de agosto de 2026 aparecieron seis versiones.
+- Página oficial del proyecto, que describe Alpaca como un cliente de IA privado, con funciones, licencia y notas de privacidad (en inglés).
+- https://jeffser.com/alpaca/alpaca.html
+- Índice de la documentación: guía de instalación, inicio rápido, paquetes e integraciones (en inglés).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentación de Alpaca: instancias
+- Ollama (Managed, External, Cloud), proveedores compatibles con OpenAI e instancias locales de voz y de eliminación de fondos (en inglés).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guía de instalación de Alpaca
+- Instalación mediante Flatpak y Flathub, y paquetes no oficiales de AUR, Nix y Snap (en inglés).
+- Repositorio de código fuente, README, licencia, número de estrellas e historial de versiones (en inglés).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Empaquetado admitido, canales de distribución oficiales y notas sobre el tratamiento de datos (en inglés).
+- Ficha principal de distribución con versión, notas de versión, tamaño y descargo de responsabilidad (en inglés).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance en Flathub
+- Extensión de Flatpak que añade una instancia de Ollama gestionada (en inglés).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support en Flathub
+- Extensión de Flatpak para la aceleración por GPU con GPU de AMD (en inglés).
+- https://flathub.org/setup
+- Guía de configuración de Flathub
+- Cómo activar Flatpak y Flathub en Ubuntu y otras distribuciones (en inglés).
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la ficha de Alpaca.
+- [Mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama) — una comparación más amplia de interfaces para Ollama, web y de escritorio.
+- [Reseña de Enchanted](/es/power-local-llm/enchanted-review) — una app de chat para Ollama gratuita y de código abierto con licencia Apache-2.0 para macOS, iOS y visionOS.
+- [Reseña de Jan](/es/power-local-llm/jan-review) — una app de chat de escritorio gratuita y de código abierto con su propio motor de modelos integrado.
+- [Reseña de GPT4All](/es/power-local-llm/gpt4all-review) — una app de chat de escritorio gratuita y de código abierto que incluye su propio motor de inferencia local.
+- Usuários de Linux que executam Ollama ou modelos de IA na nuvem e querem uma interface de chat nativa do GNOME em vez de uma aba do navegador ou de um terminal, e quem compara clientes de chat de código aberto para Ollama
+- Alpaca: o cliente de chat de desktop GNOME para Ollama
+- Análise do Alpaca: cliente de chat GNOME para Ollama
+- O Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca), código-fonte em [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) é um cliente de chat GTK4/Libadwaita gratuito e de código aberto para o desktop GNOME, distribuído como Flatpak. A descrição do repositório no GitHub é "Local a
+- O Alpaca é um cliente de chat GTK4 gratuito e de código aberto (GPL-3.0) para Ollama e APIs de nuvem, instalado como Flatpak. Recursos e privacidade.
+- **O Alpaca é um cliente de chat GTK4 gratuito e de código aberto (GPL-3.0), distribuído como Flatpak no Flathub: inicia o Ollama, conecta-se a ele ou usa APIs de nuvem compatíveis com OpenAI; a PromptQuorum não encontrou download para Windows nem macOS em 23 de dezembro de 2026.**
+- O que é o Alpaca e quanto custa?
+- O Alpaca é um app de chat gratuito e de código aberto para o desktop GNOME que funciona com IA local via Ollama e com APIs de nuvem compatíveis com a OpenAI. A PromptQuorum não encontrou assinatura, plano pago nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 202
+- Licença: GPL-3.0, com o código-fonte público no GitHub
+- Motores: Ollama (gerenciado, externo ou na nuvem) e provedores compatíveis com a OpenAI com a sua própria chave de API
+- Instalação: pelo Flathub; o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial
+- Privacidade: conversas, chaves de API e tokens ficam sem criptografia em um arquivo SQLite3 local, segundo o SECURITY.md
+- Alpaca vs. outros clientes de chat para Ollama
+- O Alpaca é um cliente de chat GTK4/Libadwaita gratuito e de código aberto (GPL-3.0), empacotado como Flatpak no Flathub, que gerencia o Ollama ou se conecta a ele e também pode usar APIs de nuvem compatíveis com a OpenAI.
+- Em vez de conversar com o Ollama em uma aba do navegador ou em um terminal, você usa um app nativo do GNOME com várias conversas, anexos de documentos, imagens e áudio, e download de modelos integrado. O Alpaca pode iniciar um Ollama encontrado no seu computador, conectar-se a outro em outro lugar o
+- O Flathub lista builds para aarch64 e x86_64; a PromptQuorum não encontrou download para Windows, macOS ou celular em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026
+- O Flatpak tem cerca de 714 MiB para baixar e 2,1 GiB instalado, segundo os dados de resumo do Flathub
+- O repositório tem mais de ${ST.pt('alpaca', 'bare')} estrelas no GitHub, e a API de estatísticas do Flathub indicava 393.298 instalações no total em 23 de dezembro de 2026
+- Além do chat, a documentação cita reconhecimento de fala local (OpenAI Whisper), síntese de voz (Kokoro), removedor de fundo e navegador web integrado
+- A PromptQuorum não testou o Alpaca na prática; as afirmações abaixo vêm da documentação, do README, do SECURITY.md e da página do Flathub do projeto
+- A [página do projeto](https://jeffser.com/alpaca) chama o Alpaca de "a private AI client". O [README](https://github.com/Jeffser/Alpaca) o descreve como "an Ollama client where you can manage and chat with multiple models" e "an easy and beginner friendly way of interacting with local AI", e a descr
+- Função principal: uma interface de chat nativa GTK4/Libadwaita que envia solicitações a um motor de modelos e exibe a resposta
+- Instâncias: segundo a [documentação](https://jeffser.com/alpaca/sections/instances.html), só uma instância fica ativa por vez; Ollama (Managed) executa um Ollama que o Alpaca detecta ou o da extensão do Flatpak, e a documentação a recomenda
+- Outras instâncias do Ollama: Ollama (External) conecta-se a um servidor Ollama que você mesmo executa, com Docker sugerido na documentação, e Ollama (Cloud) exige uma chave de API de uma conta do Ollama
+- Provedores de nuvem: instâncias compatíveis com a OpenAI; a documentação marca OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud e Qwen (DashScope) como testados e funcionando, Anthropic, OpenRouter, Fireworks AI, Mistral AI e Llama API como "inconsistent functionality", e o restante como não test
+- Desenvolvedor: um único mantenedor que publica com o nome Jeffser no [GitHub](https://github.com/Jeffser); o Flathub lista Jeffry Samuel Eduarte Rojas como desenvolvedor
+- Independência: o README e a página do Flathub afirmam que o projeto não é afiliado ao Ollama
+- Os recursos abaixo vêm do [README](https://github.com/Jeffser/Alpaca) e da [documentação](https://jeffser.com/alpaca/alpaca.html), lidos em 23 de dezembro de 2026. A PromptQuorum não os testou.
+- **Gerenciador de modelos** — baixar e excluir modelos do Ollama no app, definir imagens de perfil e criar modelos personalizados a partir de um modelo existente ou de um arquivo GGUF em instâncias do Ollama
+- **Conversas** — vários modelos em uma mesma conversa, pastas, modelos de conversa, conversas duplicadas, e editar, excluir, copiar ou (em respostas do modelo) regenerar mensagens
+- **Anexos** — documentos de texto, Markdown, PDF, ODT, DOCX e PPTX, arquivos de código, legendas do YouTube, texto de sites, transcrições de áudio e vídeo e imagens (imagens exigem um modelo com visão)
+- **Ferramentas e atividades** — para modelos compatíveis, busca na web, terminal e removedor de fundo; os miniapps integrados incluem navegador web, câmera, editor LaTeX, editor e executor de código, transcritor e Live Chat
+- **Voz** — reconhecimento de fala com OpenAI Whisper e síntese de voz com Kokoro, ambos incluídos no Flatpak oficial segundo a documentação; uma conversa pode ser exportada como podcast em arquivo .wav
+- **Respostas** — blocos de código com realce de sintaxe e copiar, baixar, editar e executar, tabelas exportáveis para xlsx e equações LaTeX renderizadas
+- **Importar e exportar** — as conversas são exportadas como arquivo .db importável, Markdown (também no estilo Obsidian) ou JSON
+- **Quick Ask** — uma janela de chat temporária aberta por atalho de teclado ou, depois de ativada nas configurações do GNOME, pela busca do GNOME
+- **Idiomas** — a tabela de tradutores do README lista 24 idiomas, incluindo japonês, alemão, francês, espanhol, português do Brasil, chinês simplificado e árabe, mas não coreano; a documentação diz que as vozes Kokoro do Flatpak oficial ainda não têm japonês nem mandarim
+- Visão, ferramentas e blocos de raciocínio dependem do modelo escolhido, não do Alpaca. A documentação avisa que anexos do YouTube e de sites podem falhar quando esses sites mudam e orienta a conferir a saída antes de enviar.
+- **O Alpaca é instalado como Flatpak a partir do Flathub, por uma loja de apps gráfica ou com um comando no terminal.** O [guia de instalação](https://jeffser.com/alpaca/installation-guide.html) do Alpaca diz que ele é distribuído oficialmente via Flatpak e Flathub; uma distribuição sem Flatpak preci
+- Botão de instalar no [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- Opcional: Ollama gerenciado
+- Extensão [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- Extensão [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Existem pacotes para Arch Linux (AUR), Nix e Snap, mas o guia de instalação diz que não são mantidos oficialmente e que sua integridade não é garantida, e o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) cita o GitHub Releases e o Flathub como únicos canais oficiais. No Ubunt
+- 9.2.5, lançada em 3 de agosto de 2026
+- Última atualização upstream
+- 2 de outubro de 2026 (último push no repositório)
+- Cliente de chat de desktop (GTK4/Libadwaita)
+- Híbrido: Ollama local ou APIs de nuvem
+- Linux (Flatpak: aarch64, x86_64)
+- 714 MiB de download, 2,1 GiB instalado
+- Lido em 23 de dezembro de 2026 nas [versões do GitHub](https://github.com/Jeffser/Alpaca/releases), no [repositório](https://github.com/Jeffser/Alpaca), na [página do Flathub](https://flathub.org/apps/com.jeffser.Alpaca) e nas [estatísticas](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) do Fl
+- O Alpaca é gratuito: a PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. A página do projeto afirma que os modelos não têm acesso direto à internet e que o app funciona offline depois que um modelo é
+- Licença: GPL-3.0. O arquivo COPYING do repositório é a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later; alguns artigos de terceiros descrevem o Alpaca como licenciado sob MIT, e a PromptQuorum não encontrou MIT em nenhuma das duas fontes
+- Armazenamento: segundo o [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md), os dados do usuário ficam em um arquivo SQLite3 (.db) sem criptografia que guarda metadados de conversas, mensagens, anexos, chaves de API, tokens de acesso, metadados de modelos e preferências
+- Telemetria: o SECURITY.md afirma que o Alpaca não envia dados do usuário nem de uso para a internet
+- Tráfego de rede: um provedor de nuvem ou a nuvem do Ollama recebe as mensagens que você envia a ele, e a ferramenta de busca na web, o navegador integrado e os anexos de sites ou do YouTube buscam páginas na internet; o mecanismo de busca do navegador pode ser definido como Startpage, DuckDuckGo, Go
+- Responsável: a PromptQuorum não encontrou nome de empresa, aviso legal nem política de privacidade em jeffser.com, no repositório do GitHub ou no Flathub; o README afirma que o projeto não é afiliado ao Ollama ("not affiliated at all with Ollama") e que o desenvolvedor não se responsabiliza por dano
+- Se uma decisão jurídica, de conformidade ou de residência de dados depende de quem é responsável pelo Alpaca, a PromptQuorum não conseguiu verificar nenhuma empresa nem jurisdição em 23 de dezembro de 2026. Confirme diretamente nas [issues do GitHub](https://github.com/Jeffser/Alpaca/issues) do proj
+- Se o Alpaca serve depende de você usar Linux, querer modelos do Ollama ou de nuvem por trás de um app nativo e aceitar um projeto de um único desenvolvedor, sem empresa nem política de privacidade indicadas.
+- Você usa Linux e quer um app de chat nativo do GNOME para o Ollama em vez de uma aba do navegador ou de um terminal
+- Você quer download de modelos, anexos de documentos, imagens e áudio e exportação de conversas em um único app
+- Você quer software gratuito GPL-3.0 que se instala pelo Flathub
+- Você aceita o armazenamento local de conversas sem criptografia ou criptografa você mesmo o disco do seu dispositivo
+- Espere, ou procure em outro lugar, se
+- Você usa Windows ou macOS; a PromptQuorum não encontrou download para nenhum dos dois em 23 de dezembro de 2026
+- Você precisa de uma política de privacidade formal ou de uma empresa com nome por trás da ferramenta
+- Você quer uma interface web multiusuário para uma equipe em vez de um app de desktop para um só usuário
+- Você precisa de um app para celular; o Alpaca é um app de desktop
+- Alpaca vs. outros clientes de chat para Ollama
+- O Alpaca é um entre vários clientes de chat de código aberto para o Ollama. Para uma seleção mais ampla de interfaces, incluindo as web, veja [Melhor interface para Ollama](/pt/prompt-bites/best-frontend-for-ollama), e para o catálogo completo o [diretório de IA local](/pt/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — um app de chat gratuito e de código aberto sob Apache-2.0 para macOS, iOS e visionOS que se conecta apenas a um servidor Ollama hospedado por você; o mais parecido com o Alpaca, mas para plataformas Apple. Veja a [análise do Enchanted](/pt/p
+- **[Jan](https://jan.ai)** — um app de chat de desktop gratuito e de código aberto para Windows, macOS e Linux, com seu próprio motor de modelos integrado além de suporte a Ollama e a APIs de nuvem. Veja a [análise do Jan](/pt/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — um app de chat de desktop gratuito e de código aberto para Windows, macOS e Linux que traz seu próprio motor de inferência local. A [análise](/pt/power-local-llm/gpt4all-review) registra a última atualização upstream em 27 de maio de 2025.
+- **[Msty](https://msty.app)** — um app de chat de desktop para Windows, macOS e Linux com plano gratuito que se conecta ao Ollama e a vários provedores de nuvem; não é de código aberto. Veja a [análise do Msty](/pt/power-local-llm/msty-review).
+- Esta não é uma lista exaustiva; o [diretório de IA local](/pt/directory) tem o catálogo completo e atualizado com regularidade, incluindo a entrada do Alpaca.
+- O Alpaca é uma interface gráfica para o Ollama e como ele difere do Ollama?
+- O Ollama executa os modelos; o Alpaca é um cliente de chat gráfico por cima dele. Segundo a documentação do projeto, o Alpaca pode iniciar um Ollama que detecte, conectar-se a um que rode em outro lugar ou usar provedores de nuvem, e acrescenta, em uma janela nativa do GNOME, download de modelos, vá
+- Sim. A PromptQuorum não encontrou exigência de conta, assinatura nem compras dentro do app em jeffser.com, no GitHub ou no Flathub em 23 de dezembro de 2026. Uma chave de API de nuvem que você conectar é cobrada por esse provedor.
+- O Alpaca roda no Windows ou no macOS?
+- A PromptQuorum não encontrou download para Windows nem macOS em jeffser.com, no README do GitHub ou no Flathub em 23 de dezembro de 2026. O Alpaca é distribuído como Flatpak para aarch64 e x86_64, e o SECURITY.md do projeto diz que só o Flatpak tem suporte oficial.
+- O Alpaca funciona no Ubuntu, no Fedora e em outras distribuições Linux?
+- O guia de instalação do Alpaca diz que ele é distribuído via Flatpak e Flathub, então uma distribuição com Flatpak e o repositório do Flathub ativados pode instalá-lo. No Ubuntu, o guia do Flathub lista `sudo apt install flatpak`, a adição do repositório do Flathub e uma reinicialização; depois exec
+- Preciso instalar o Ollama separadamente?
+- Não necessariamente. Segundo a documentação, a instância Ollama (Managed) executa o próprio Ollama quando o Alpaca detecta uma instalação do Ollama ou a extensão do Flatpak está instalada, e é apresentada como a instância recomendada. Você também pode se conectar a um servidor Ollama que você mesmo 
+- Quais motores de IA funcionam com o Alpaca?
+- O Ollama (gerenciado, externo ou na nuvem) é o principal. Os demais provedores são tratados como instâncias compatíveis com a OpenAI; a documentação marca ChatGPT, Gemini, DeepSeek, Groq Cloud e Qwen como testados e funcionando, e vários outros como não testados ou inconsistentes.
+- As minhas conversas no Alpaca são privadas e criptografadas?
+- Segundo o SECURITY.md, conversas, anexos, chaves de API e tokens de acesso ficam armazenados localmente em um arquivo SQLite3 sem criptografia, e o Alpaca não envia dados do usuário nem de uso. As mensagens enviadas a um provedor de nuvem vão para esse provedor.
+- Qual licença o Alpaca usa?
+- GPL-3.0. O arquivo COPYING do repositório contém a GNU General Public License versão 3, e os metadados do Flathub indicam GPL-3.0-or-later, ambos lidos em 23 de dezembro de 2026. Alguns artigos de terceiros falam em licença MIT; a PromptQuorum não encontrou licença MIT em nenhuma das duas fontes.
+- O Alpaca ainda recebe atualizações?
+- A versão mais recente no GitHub é a 9.2.5, de 3 de agosto de 2026, e o último push no repositório foi em 2 de outubro de 2026, ambos lidos em 23 de dezembro de 2026. Seis versões saíram entre 19 de fevereiro e 3 de agosto de 2026.
+- Página oficial do projeto, que descreve o Alpaca como um cliente de IA privado, com recursos, licença e notas de privacidade (em inglês).
+- https://jeffser.com/alpaca/alpaca.html
+- Índice da documentação: guia de instalação, início rápido, empacotamento e integrações (em inglês).
+- https://jeffser.com/alpaca/sections/instances.html
+- Documentação do Alpaca: instâncias
+- Ollama (Managed, External, Cloud), provedores compatíveis com a OpenAI e instâncias locais de voz e remoção de fundo (em inglês).
+- https://jeffser.com/alpaca/installation-guide.html
+- Guia de instalação do Alpaca
+- Instalação via Flatpak e Flathub, e pacotes não oficiais do AUR, Nix e Snap (em inglês).
+- Repositório de código-fonte, README, licença, número de estrelas e histórico de versões (em inglês).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- Empacotamento com suporte, canais oficiais de distribuição e notas sobre tratamento de dados (em inglês).
+- Página principal de distribuição com versão, notas de versão, tamanho e aviso legal (em inglês).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance no Flathub
+- Extensão do Flatpak que adiciona uma instância gerenciada do Ollama (em inglês).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support no Flathub
+- Extensão do Flatpak para aceleração por GPU com GPUs AMD (em inglês).
+- https://flathub.org/setup
+- Guia de configuração do Flathub
+- Como ativar Flatpak e Flathub no Ubuntu e em outras distribuições (em inglês).
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local a que este artigo pertence, incluindo a entrada do Alpaca.
+- [Melhor interface para Ollama](/pt/prompt-bites/best-frontend-for-ollama) — uma comparação mais ampla de interfaces para o Ollama, web e desktop.
+- [Análise do Enchanted](/pt/power-local-llm/enchanted-review) — um app de chat para Ollama gratuito e de código aberto sob Apache-2.0 para macOS, iOS e visionOS.
+- [Análise do Jan](/pt/power-local-llm/jan-review) — um app de chat de desktop gratuito e de código aberto com seu próprio motor de modelos integrado.
+- [Análise do GPT4All](/pt/power-local-llm/gpt4all-review) — um app de chat de desktop gratuito e de código aberto que traz seu próprio motor de inferência local.
+- OllamaやクラウドのAIモデルを使い、ブラウザのタブやターミナルではなくGNOMEネイティブのチャット画面を求めるLinuxユーザー、およびオープンソースのOllamaチャットクライアントを比較している方
+- Alpacaレビュー：Ollama向けGNOMEデスクトップチャットアプリ
+- Alpacaレビュー：Ollama向けGNOMEチャットアプリ
+- Alpaca（[jeffser.com/alpaca](https://jeffser.com/alpaca)、ソースコードは[github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)）は、GNOMEデスクトップ向けの無料のオープンソースのGTK4/Libadwaita製チャットクライアントで、Flatpakとして配布されています。GitHubのリポジトリ説明は「Local and online AI hub」です。Alpacaはクライアントであり、モデルを動かすエンジンではありません。パソコン上で見つけた[Ollama](ht
+- AlpacaはOllamaとクラウドAPIに使える無料のオープンソース(GPL-3.0)GTK4チャットクライアントで、Flatpakで導入します。機能、プライバシー、代替アプリを紹介。
+- **AlpacaはFlathubがLinux向けFlatpakとして配布する、無料でオープンソース(GPL-3.0)のGTK4チャットクライアントで、Ollamaの起動や接続のほか、自分のキーでOpenAI互換のクラウドAPIも使えます。PromptQuorumは2026年12月23日にWindowsとmacOS向けのダウンロードを見つけられませんでした。**
+- Alpacaは、Ollama経由のローカルAIとOpenAI互換のクラウドAPIで動く、GNOMEデスクトップ向けの無料のオープンソースのチャットアプリです。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでサブスクリプション、有料プラン、アプリ内課金を見つけられませんでした。
+- ライセンス：GPL-3.0で、ソースコードはGitHubで公開
+- 接続先：Ollama(管理型、外部、クラウド)と、自分のAPIキーで使うOpenAI互換サービス
+- 導入：Flathubから。プロジェクトのSECURITY.mdによると、公式にサポートされるのはFlatpakのみ
+- プライバシー：SECURITY.mdによると、チャット、APIキー、トークンは暗号化されていないローカルのSQLite3ファイルに保存される
+- Alpacaと他のOllamaチャットクライアントの比較
+- Alpacaは、FlathubでFlatpakとして配布される無料でオープンソース(GPL-3.0)のGTK4/Libadwaita製チャットクライアントで、Ollamaを管理または接続し、OpenAI互換のクラウドAPIも使えます。
+- ブラウザのタブやターミナルでOllamaとチャットする代わりに、複数の会話、文書・画像・音声の添付、モデルのダウンロード機能を備えたGNOMEネイティブのアプリを使えます。Alpacaはパソコン上で見つけたOllamaを起動し、別の場所のOllamaに接続し、自分のキーでクラウドサービスを使うこともできます。
+- Flathubはaarch64とx86_64向けのビルドを掲載しています。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、FlathubでWindows、macOS、モバイル向けのダウンロードを見つけられませんでした
+- Flathubの概要データによると、Flatpakはダウンロードが約714 MiB、インストール後は約2.1 GiBです
+- リポジトリには${ST.ja('alpaca', 'bare')}を超えるGitHubスターがあります
+- Flathubの統計APIは、2026年12月23日に累計393,298件のインストールを示していました
+- チャットのほか、ドキュメントにはローカルの音声認識(OpenAI Whisper)、音声合成(Kokoro)、背景除去、内蔵Webブラウザが記載されています
+- PromptQuorumはAlpacaを実際には試していません。以下の内容は、プロジェクトのドキュメント、README、SECURITY.md、Flathubの掲載ページに基づきます
+- Alpacaの[プロジェクトページ](https://jeffser.com/alpaca)は、これを「a private AI client」と呼んでいます。[README](https://github.com/Jeffser/Alpaca)は「an Ollama client where you can manage and chat with multiple models」「an easy and beginner friendly way of interacting with local AI」と説明し、リポジトリの説明は「Local and online AI hub」です(2
+- 中核機能：モデルのバックエンドにリクエストを送り、返答を表示するGTK4/Libadwaita製のネイティブチャット画面
+- インスタンス：[ドキュメント](https://jeffser.com/alpaca/sections/instances.html)によると、同時に有効なインスタンスは1つです。Ollama (Managed)は、Alpacaが検出したOllamaまたはFlatpak拡張機能のOllamaを実行し、ドキュメントは推奨のインスタンスとしています
+- そのほかのOllamaインスタンス：Ollama (External)は自分で運用するOllamaサーバーに接続します(ドキュメントはDockerを提案)。Ollama (Cloud)にはOllamaアカウントのAPIキーが必要です
+- クラウドサービス：OpenAI互換のインスタンスです。ドキュメントは、OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud、Qwen (DashScope)を動作確認済み、Anthropic、OpenRouter、Fireworks AI、Mistral AI、Llama APIを「inconsistent functionality」、残りを未検証としています
+- 開発者：[GitHub](https://github.com/Jeffser)でJeffserの名前で公開している1人のメンテナーです。Flathubは開発者をJeffry Samuel Eduarte Rojasと記載しています
+- 独立性：READMEとFlathubの掲載ページはどちらも、このプロジェクトがOllamaとは無関係だと明記しています
+- 以下の機能は[README](https://github.com/Jeffser/Alpaca)と[ドキュメント](https://jeffser.com/alpaca/alpaca.html)を2026年12月23日に読み取った内容です。PromptQuorumは試していません。
+- **モデル管理** — アプリ内でOllamaモデルを取得・削除し、プロフィール画像を設定し、Ollamaインスタンスでは既存モデルやGGUFファイルからカスタムモデルを作成できます
+- **チャット** — 1つの会話で複数モデルを使えるほか、フォルダ、テンプレート、チャットの複製、メッセージの編集・削除・コピー、(モデルの返答では)再生成に対応します
+- **添付** — テキスト、Markdown、PDF、ODT、DOCX、PPTXの文書、コードファイル、YouTubeの字幕、Webサイトのテキスト、音声・動画の文字起こし、画像に対応します(画像には視覚対応モデルが必要)
+- **ツールとアクティビティ** — 対応モデルではWeb検索、ターミナル、背景除去が使えます。内蔵のミニアプリには、Webブラウザ、カメラ、LaTeXエディタ、コードエディタと実行環境、文字起こし、Live Chatがあります
+- **音声** — OpenAI Whisperによる音声認識とKokoroによる音声合成で、ドキュメントによればどちらも公式Flatpakに含まれます。チャットはポッドキャストの.wavファイルとして書き出せます
+- **返答の表示** — シンタックスハイライト付きのコードブロック(コピー、ダウンロード、編集、実行)、xlsxで書き出せる表、レンダリングされたLaTeX数式
+- **インポートとエクスポート** — チャットは、再インポートできる.dbファイル、Markdown(Obsidian形式も可)、JSONで書き出せます
+- **Quick Ask** — キーボードショートカット、またはGNOMEの設定で有効にした後はGNOME検索から開く、一時的なチャットウィンドウです
+- **言語** — READMEの翻訳者一覧には日本語、ドイツ語、フランス語、スペイン語、ブラジルポルトガル語、簡体字中国語、アラビア語を含む24言語が載っていますが、韓国語はありません。ドキュメントによると、公式FlatpakのKokoro音声には現時点で日本語と中国語(標準語)がありません
+- 視覚、ツール、思考ブロックはAlpacaではなく、選んだモデルに左右されます。ドキュメントは、YouTubeやWebサイトの添付は対象サイトの変更で動かなくなることがあるとして、送信前に出力を確認するよう促しています。
+- **AlpacaはFlathubからFlatpakとしてインストールします。グラフィカルなアプリストアでも、ターミナルのコマンド1つでも可能です。** Alpacaの[インストールガイド](https://jeffser.com/alpaca/installation-guide.html)は、公式にはFlatpakとFlathubで配布していると述べています。Flatpakのないディストリビューションでは、[Flathubのセットアップガイド](https://flathub.org/setup)のとおり、先にFlatpakとFlathubリポジトリを設定する必要があります。
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)のインストールボタン
+- `flatpak install flathub com.jeffser.Alpaca`
+- 拡張機能[Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 拡張機能[Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux (AUR)、Nix、Snap向けのパッケージもありますが、インストールガイドは公式にはメンテナンスされておらず、完全性は保証されないとしています。[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)は、公式の配布チャネルをGitHub ReleasesとFlathubのみとしています。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しています。PromptQuorumは2026年12
+- 2026年10月2日(リポジトリへの最新プッシュ)
+- デスクトップチャットクライアント(GTK4/Libadwaita)
+- ハイブリッド：ローカルのOllamaまたはクラウドAPI
+- Linux(Flatpak：aarch64、x86_64)
+- ダウンロード714 MiB、インストール後2.1 GiB
+- 2026年12月23日に、[GitHubのリリース](https://github.com/Jeffser/Alpaca/releases)、[リポジトリ](https://github.com/Jeffser/Alpaca)、[Flathubの掲載ページ](https://flathub.org/apps/com.jeffser.Alpaca)、Flathubの[統計](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)から読み取りました。2026年2月19日から8月3日の間に6つのリリース(9.2.0から9.2.5)が出ており、2026
+- Alpacaは無料で使えます。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。プロジェクトページは、モデルが直接インターネットにアクセスすることはなく、モデルをダウンロードした後はアプリがオフラインで動作すると述べています。
+- ライセンス：GPL-3.0です。リポジトリのCOPYINGファイルはGNU General Public License第3版で、Flathubのメタデータには GPL-3.0-or-later と記載されています。一部の第三者記事はAlpacaをMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITを見つけられませんでした
+- 保存：[SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)によると、ユーザーデータは暗号化されていないSQLite3(.db)ファイルに保存され、チャットのメタデータ、メッセージ、添付ファイル、APIキー、ベアラートークン、モデルのメタデータ、設定が含まれます
+- テレメトリ：SECURITY.mdは、Alpacaがユーザーデータや利用データをインターネットへアップロードしないと述べています
+- ネットワーク通信：クラウドサービスやOllamaのクラウドには送信したメッセージが渡り、Web検索ツール、内蔵ブラウザ、WebサイトやYouTubeの添付はインターネットからページを取得します。ブラウザの検索エンジンはStartpage、DuckDuckGo、Google、または独自のものに設定できます
+- 運営者：PromptQuorumは、jeffser.com、GitHubのリポジトリ、Flathubで会社名、事業者情報、プライバシーポリシーを見つけられませんでした。READMEは、このプロジェクトがOllamaとは無関係(「not affiliated at all with Ollama」)であり、モデルが生成したコードによる損害について開発者は責任を負わないと述べています
+- 法務、コンプライアンス、データ所在地に関する判断がAlpacaの責任主体に左右される場合、PromptQuorumは2026年12月23日に会社や管轄を確認できませんでした。頼る前に、プロジェクトの[GitHub Issues](https://github.com/Jeffser/Alpaca/issues)で直接確認してください。
+- Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていない1人開発のプロジェクトで構わないかによります。
+- Linuxを使っていて、ブラウザのタブやターミナルではなく、Ollama用のGNOMEネイティブなチャットアプリを使いたい
+- モデルのダウンロード、文書・画像・音声の添付、チャットの書き出しを1つのアプリで行いたい
+- Flathubからインストールできる無料のGPL-3.0ソフトウェアがほしい
+- 暗号化されていないローカルのチャット保存で問題ない、またはデバイスのディスクを自分で暗号化している
+- WindowsまたはmacOSを使っている。PromptQuorumは2026年12月23日にどちらのダウンロードも見つけられませんでした
+- 正式なプライバシーポリシーや、ツールの背後にいる会社名が必要
+- 1人用のデスクトップアプリではなく、チーム向けのマルチユーザーWeb画面がほしい
+- モバイルアプリが必要。Alpacaはデスクトップアプリです
+- Alpacaと他のOllamaチャットクライアントの比較
+- AlpacaはOllama向けのオープンソースのチャットクライアントの1つです。Web画面を含む、より幅広いフロントエンドは[Ollamaのベストフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)、全カタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — macOS、iOS、visionOS向けの無料のオープンソース(Apache-2.0)チャットアプリで、自分でホストするOllamaサーバーにのみ接続します。Alpacaに最も近い存在ですが、Appleのプラットフォーム向けです。[Enchantedのレビュー](/ja/power-local-llm/enchanted-review)を参照してください。
+- **[Jan](https://jan.ai)** — Windows、macOS、Linux向けの無料のオープンソースのデスクトップチャットアプリで、独自の内蔵モデルエンジンに加えてOllamaとクラウドAPIにも対応します。[Janのレビュー](/ja/power-local-llm/jan-review)を参照してください。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Windows、macOS、Linux向けの無料のオープンソースのデスクトップチャットアプリで、独自のローカル推論エンジンを同梱しています。その[レビュー](/ja/power-local-llm/gpt4all-review)は、最新のアップストリーム更新を2025年5月27日と記録しています。
+- **[Msty](https://msty.app)** — Windows、macOS、Linux向けのデスクトップチャットアプリで、無料プランがあり、Ollamaと複数のクラウドサービスに接続します。オープンソースではありません。[Mstyのレビュー](/ja/power-local-llm/msty-review)を参照してください。
+- これは網羅的なリストではありません。[ローカルAIディレクトリ](/ja/directory)には、Alpaca自身の項目を含む、定期的に更新される全カタログがあります。
+- AlpacaはOllamaのGUIですか。Ollamaとの違いは何ですか？
+- Ollamaがモデルを実行し、Alpacaはその上のグラフィカルなチャットクライアントです。プロジェクトのドキュメントによると、Alpacaは検出したOllamaを起動し、別の場所で動くOllamaに接続し、クラウドサービスも使えます。さらに、GNOMEネイティブのウィンドウでモデルのダウンロード、複数のチャット、添付、インポートとエクスポートを提供します。
+- はい。PromptQuorumは2026年12月23日に、jeffser.com、GitHub、Flathubでアカウントの必須化、サブスクリプション、アプリ内課金を見つけられませんでした。接続するクラウドAPIのキーは、そのサービスが課金します。
+- PromptQuorumは2026年12月23日に、jeffser.com、GitHubのREADME、FlathubでWindowsとmacOS向けのダウンロードを見つけられませんでした。Alpacaはaarch64とx86_64向けのFlatpakとして配布され、プロジェクトのSECURITY.mdは公式にサポートされるのはFlatpakのみと述べています。
+- AlpacaはUbuntu、Fedoraなど他のLinuxディストリビューションで使えますか？
+- Alpacaのインストールガイドは、FlatpakとFlathubで配布していると述べています。そのためFlatpakとFlathubリポジトリが有効なディストリビューションならインストールできます。Ubuntuでは、Flathubのセットアップガイドが`sudo apt install flatpak`、Flathubリポジトリの追加、再起動を案内しており、その後`flatpak install flathub com.jeffser.Alpaca`を実行します。日本語の解説としては、gihyo.jpの「Ubuntu Weekly Recipe」[第841回](https://gihyo.j
+- Ollamaを別にインストールする必要はありますか？
+- 必ずしも必要ではありません。ドキュメントによると、AlpacaがOllamaのインストールを検出した場合、またはFlatpak拡張機能をインストールした場合は、Ollama (Managed)インスタンスがOllamaを自分で実行し、推奨のインスタンスとされています。自分で運用するOllamaサーバーやOllamaのクラウドに接続することもできます。
+- 主なものはOllama(管理型、外部、クラウド)です。ほかのサービスはOpenAI互換のインスタンスとして扱われ、ドキュメントはChatGPT、Gemini、DeepSeek、Groq Cloud、Qwenを動作確認済み、そのほかの複数を未検証または動作が不安定としています。
+- Alpacaのチャットは非公開で暗号化されていますか？
+- SECURITY.mdによると、チャット、添付、APIキー、ベアラートークンは暗号化されていないSQLite3ファイルにローカル保存され、Alpacaはユーザーデータや利用データをアップロードしません。クラウドサービスに送ったメッセージは、そのサービスに渡ります。
+- GPL-3.0です。リポジトリのCOPYINGファイルにはGNU General Public License第3版が含まれ、Flathubのメタデータには GPL-3.0-or-later と記載されています。どちらも2026年12月23日に読み取りました。一部の第三者記事はMITライセンスと書いていますが、PromptQuorumはどちらの情報源にもMITライセンスを見つけられませんでした。
+- GitHubの最新リリースは2026年8月3日の9.2.5で、リポジトリへの最新プッシュは2026年10月2日です。どちらも2026年12月23日に読み取りました。2026年2月19日から8月3日の間に6つのリリースが出ています。
+- AlpacaをプライベートなAIクライアントとして紹介する公式プロジェクトページ。機能、ライセンス、プライバシーの記載あり(英語)。
+- https://jeffser.com/alpaca/alpaca.html
+- ドキュメントの目次：インストールガイド、クイックスタート、パッケージング、連携(英語)。
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed、External、Cloud)、OpenAI互換サービス、ローカルの音声・背景除去インスタンス(英語)。
+- https://jeffser.com/alpaca/installation-guide.html
+- FlatpakとFlathubでの導入、および非公式のAUR、Nix、Snapパッケージ(英語)。
+- ソースコードのリポジトリ、README、ライセンス、スター数、リリース履歴(英語)。
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- サポート対象のパッケージ、公式の配布チャネル、データの扱いに関する記載(英語)。
+- バージョン、リリースノート、サイズ、免責事項を含む主要な配布ページ(英語)。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- FlathubのAlpaca Ollama Instance
+- 管理型のOllamaインスタンスを追加するFlatpak拡張機能(英語)。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- FlathubのAlpaca AMD Support
+- AMD GPUによるGPUアクセラレーション用のFlatpak拡張機能(英語)。
+- https://flathub.org/setup
+- UbuntuなどでFlatpakとFlathubを有効にする方法(英語)。
+- https://gihyo.jp/admin/serial/01/ubuntu-recipe/0841
+- Ubuntu Weekly Recipe 第841回(gihyo.jp)
+- Alpaca 2.9.0とUbuntu 24.04でのOllamaのGUIフロントエンド導入を解説した日本語記事。
+- [ローカルAIディレクトリ](/ja/directory) — この記事が属するローカルAIツールの全カタログ。Alpacaの項目も含みます。
+- [Ollamaのベストフロントエンド](/ja/prompt-bites/best-frontend-for-ollama) — WebとデスクトップのOllamaフロントエンドをより幅広く比較します。
+- [Enchantedレビュー](/ja/power-local-llm/enchanted-review) — macOS、iOS、visionOS向けの無料のオープンソース(Apache-2.0)Ollamaチャットアプリ。
+- [Janレビュー](/ja/power-local-llm/jan-review) — 独自の内蔵モデルエンジンを持つ、無料のオープンソースのデスクトップチャットアプリ。
+- [GPT4Allレビュー](/ja/power-local-llm/gpt4all-review) — 独自のローカル推論エンジンを同梱する、無料のオープンソースのデスクトップチャットアプリ。
+- 使用 Ollama 或云端 AI 模型、希望用原生 GNOME 聊天界面而不是浏览器标签页或终端的 Linux 用户，以及正在比较开源 Ollama 聊天客户端的读者
+- Alpaca 评测：Ollama 的 GNOME 聊天客户端
+- Alpaca（[jeffser.com/alpaca](https://jeffser.com/alpaca)，源代码位于 [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)）是一款面向 GNOME 桌面的免费开源 GTK4/Libadwaita 聊天客户端，以 Flatpak 形式分发。其 GitHub 仓库描述为“Local and online AI hub”。Alpaca 是客户端，不是模型引擎：它可以启动在你电脑上找到的 [Ollama](https://ollama.com) 服务器，连接到其他位置运行的 O
+- Alpaca 是免费开源（GPL-3.0）的 GTK4 聊天客户端，可连接 Ollama 和云端 API，通过 Flatpak 安装。介绍功能、隐私情况和替代方案。
+- **Alpaca 是 Flathub 以 Flatpak 形式面向 Linux 分发的免费开源（GPL-3.0）GTK4 聊天客户端：它可以启动或连接 Ollama，也可用你自己的密钥接入兼容 OpenAI 的云端 API；PromptQuorum 在 2026年12月23日没有找到 Windows 或 macOS 下载。**
+- Alpaca 是一款面向 GNOME 桌面的免费开源聊天应用，通过 Ollama 使用本地 AI，也可使用兼容 OpenAI 的云端 API。PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到订阅、付费档位或应用内购买。
+- 许可证：GPL-3.0，源代码公开在 GitHub
+- 后端：Ollama（托管、外部或云端）以及使用你自己 API 密钥的兼容 OpenAI 的服务商
+- 安装：通过 Flathub；该项目的 SECURITY.md 表示官方只支持 Flatpak
+- 隐私：据 SECURITY.md，聊天记录、API 密钥和令牌以未加密形式保存在本地 SQLite3 文件中
+- Alpaca 是一款免费开源（GPL-3.0）的 GTK4/Libadwaita 聊天客户端，以 Flatpak 形式在 Flathub 上提供，可管理或连接 Ollama，也能使用兼容 OpenAI 的云端 API。
+- 你不必在浏览器标签页或终端里与 Ollama 聊天，而是使用原生 GNOME 应用，它支持多个对话、文档、图片和音频附件，并内置模型下载。Alpaca 可以启动在你电脑上找到的 Ollama，连接到其他位置的 Ollama，或用你自己的密钥使用云端服务商。
+- Flathub 列出 aarch64 和 x86_64 构建；PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到 Windows、macOS 或移动端下载
+- 据 Flathub 的摘要数据，该 Flatpak 下载约 714 MiB，安装后约 2.1 GiB
+- 该仓库有超过 ${ST.zh('alpaca', 'bare')} 个 GitHub 星标
+- Flathub 统计 API 在 2026年12月23日显示累计安装 393,298 次
+- 除聊天外，文档还列出本地语音转文字（OpenAI Whisper）、文字转语音（Kokoro）、背景移除和内置网页浏览器
+- PromptQuorum 没有实际测试过 Alpaca；以下内容来自该项目的文档、README、SECURITY.md 和 Flathub 页面
+- Alpaca 的[项目页面](https://jeffser.com/alpaca)称其为“a private AI client”。其 [README](https://github.com/Jeffser/Alpaca) 写道“an Ollama client where you can manage and chat with multiple models”和“an easy and beginner friendly way of interacting with local AI”，仓库描述为“Local and online AI hub”（2026年12月23日读取）。Alpa
+- 核心功能：原生 GTK4/Libadwaita 聊天界面，把请求发送给模型后端并显示回复
+- 实例：据[文档](https://jeffser.com/alpaca/sections/instances.html)，同一时间只有一个实例处于活动状态；Ollama (Managed) 会运行 Alpaca 检测到的 Ollama 或 Flatpak 扩展中的 Ollama，文档称其为推荐实例
+- 其他 Ollama 实例：Ollama (External) 连接到你自己运行的 Ollama 服务器（文档建议使用 Docker），Ollama (Cloud) 需要 Ollama 账户的 API 密钥
+- 云端服务商：兼容 OpenAI 的实例；文档把 OpenAI ChatGPT、Google Gemini、DeepSeek、Groq Cloud 和 Qwen (DashScope) 标为已测试可用，把 Anthropic、OpenRouter、Fireworks AI、Mistral AI 和 Llama API 标为“inconsistent functionality”，其余标为未测试
+- 开发者：一位以 Jeffser 名义在 [GitHub](https://github.com/Jeffser) 发布的维护者；Flathub 将开发者列为 Jeffry Samuel Eduarte Rojas
+- 独立性：README 和 Flathub 页面都说明该项目与 Ollama 没有隶属关系
+- 以下功能来自 [README](https://github.com/Jeffser/Alpaca) 和[文档](https://jeffser.com/alpaca/alpaca.html)（2026年12月23日读取）。PromptQuorum 没有测试过这些功能。
+- **模型管理** — 在应用内拉取和删除 Ollama 模型、设置头像，并可在 Ollama 实例上基于现有模型或 GGUF 文件创建自定义模型
+- **聊天** — 在一次对话中使用多个模型，支持文件夹、模板、复制聊天，以及编辑、删除、复制消息或（针对模型回复）重新生成
+- **附件** — 文本、Markdown、PDF、ODT、DOCX 和 PPTX 文档、代码文件、YouTube 字幕、网站文本、音频和视频转录，以及图片（图片需要具备视觉能力的模型）
+- **工具与活动** — 对兼容的模型提供网页搜索、终端和背景移除；内置小应用包括网页浏览器、摄像头、LaTeX 编辑器、代码编辑器与运行器、转录工具和 Live Chat
+- **语音** — 用 OpenAI Whisper 做语音转文字，用 Kokoro 做文字转语音，据文档两者都包含在官方 Flatpak 中；聊天可导出为播客 .wav 文件
+- **回复** — 带语法高亮的代码块（可复制、下载、编辑和运行）、可导出为 xlsx 的表格，以及渲染后的 LaTeX 公式
+- **导入与导出** — 聊天可导出为可重新导入的 .db 文件、Markdown（含 Obsidian 风格）或 JSON
+- **Quick Ask** — 一个临时聊天窗口，可通过键盘快捷键打开，或在 GNOME 设置中启用后从 GNOME 搜索打开
+- **语言** — README 的译者表列出 24 种语言，包括日语、德语、法语、西班牙语、巴西葡萄牙语、简体中文和阿拉伯语，但没有韩语；文档称官方 Flatpak 的 Kokoro 语音目前没有日语和普通话
+- 视觉能力、工具和思考块取决于你选择的模型，而不是 Alpaca。文档提醒，YouTube 和网站附件可能在这些网站变化时失效，并建议在发送前检查输出。
+- **Alpaca 通过 Flathub 以 Flatpak 形式安装，可使用图形化应用商店，也可只用一条终端命令。** Alpaca 的[安装指南](https://jeffser.com/alpaca/installation-guide.html)称其官方通过 Flatpak 和 Flathub 分发；没有 Flatpak 的发行版需要先设置 Flatpak 和 Flathub 仓库，详见 [Flathub 设置指南](https://flathub.org/setup)。
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca) 上的安装按钮
+- `flatpak install flathub com.jeffser.Alpaca`
+- 扩展 [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 扩展 [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux (AUR)、Nix 和 Snap 也有软件包，但安装指南称它们不是官方维护的，完整性无法保证，而 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) 将 GitHub Releases 和 Flathub 列为仅有的官方渠道。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启。PromptQuorum 在 2026年12月23日没有在 jeffser.com、README 或 Flathub 上找
+- Linux（Flatpak：aarch64、x86_64）
+- 2026年12月23日读取自 [GitHub 发布页](https://github.com/Jeffser/Alpaca/releases)、[仓库](https://github.com/Jeffser/Alpaca)、[Flathub 页面](https://flathub.org/apps/com.jeffser.Alpaca)和 Flathub 的[统计数据](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)。2026年2月19日至8月3日间发布了六个版本（9.2.0 至 9.2.5），2026年12月23日的发布页没有更新的版
+- Alpaca 可免费使用：PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。项目页面称模型不能直接访问互联网，下载模型后应用可离线运行。
+- 许可证：GPL-3.0。仓库的 COPYING 文件是 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later；一些第三方文章称 Alpaca 采用 MIT 许可证，PromptQuorum 在这两个来源中都没有找到 MIT
+- 存储：据 [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)，用户数据保存在未加密的 SQLite3（.db）文件中，其中包含聊天元数据、消息、附件、API 密钥、承载令牌、模型元数据和偏好设置
+- 遥测：SECURITY.md 称 Alpaca 不会向互联网上传用户数据或使用数据
+- 网络流量：云端服务商或 Ollama 云会收到你发送给它的消息，网页搜索工具、内置浏览器以及网站或 YouTube 附件会从互联网获取页面；浏览器的搜索引擎可设为 Startpage、DuckDuckGo、Google 或自定义
+- 运营方：PromptQuorum 没有在 jeffser.com、GitHub 仓库或 Flathub 上找到公司名称、法律声明或隐私政策；README 称该项目与 Ollama 毫无隶属关系（“not affiliated at all with Ollama”），并称开发者不对模型生成的代码造成的损害负责
+- 如果某项法律、合规或数据驻留决策取决于 Alpaca 由谁负责，PromptQuorum 在 2026年12月23日无法核实任何公司或司法管辖区。依赖它之前，请直接通过该项目的 [GitHub issues](https://github.com/Jeffser/Alpaca/issues) 确认。
+- Alpaca 是否适合你，取决于你是否使用 Linux、是否想在原生应用背后使用 Ollama 或云端模型，以及你能否接受一个没有公布公司或隐私政策的单人开发项目。
+- 你使用 Linux，想要一个原生 GNOME 聊天应用来使用 Ollama，而不是浏览器标签页或终端
+- 你想在一个应用里完成模型下载、文档、图片和音频附件以及聊天导出
+- 你想要可从 Flathub 安装的免费 GPL-3.0 软件
+- 你能接受聊天记录在本地未加密存储，或者自己对设备磁盘加密
+- 你使用 Windows 或 macOS；PromptQuorum 在 2026年12月23日没有找到这两个系统的下载
+- 你想要面向团队的多用户网页界面，而不是单用户桌面应用
+- Alpaca 是 Ollama 的几款开源聊天客户端之一。想了解包括网页界面在内的更多前端，请见[最佳 Ollama 前端](/zh/prompt-bites/best-frontend-for-ollama)，完整目录请见[本地 AI 目录](/zh/directory)。
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — 面向 macOS、iOS 和 visionOS 的免费开源（Apache-2.0）聊天应用，只连接自托管的 Ollama 服务器；与 Alpaca 最接近，但面向 Apple 平台。见 [Enchanted 评测](/zh/power-local-llm/enchanted-review)。
+- **[Jan](https://jan.ai)** — 面向 Windows、macOS 和 Linux 的免费开源桌面聊天应用，有自己的内置模型引擎，同时支持 Ollama 和云端 API。见 [Jan 评测](/zh/power-local-llm/jan-review)。
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — 面向 Windows、macOS 和 Linux 的免费开源桌面聊天应用，自带本地推理引擎。其[评测](/zh/power-local-llm/gpt4all-review)记录的最近一次上游更新是 2025年5月27日。
+- **[Msty](https://msty.app)** — 面向 Windows、macOS 和 Linux 的桌面聊天应用，有免费档位，可连接 Ollama 和多家云端服务商；它不是开源的。见 [Msty 评测](/zh/power-local-llm/msty-review)。
+- 这不是详尽的列表；[本地 AI 目录](/zh/directory)有完整且定期更新的目录，包括 Alpaca 自己的条目。
+- Alpaca 是 Ollama 的图形界面吗？它与 Ollama 有什么区别？
+- Ollama 负责运行模型，Alpaca 是其上的图形聊天客户端。据该项目的文档，Alpaca 可以启动它检测到的 Ollama、连接到其他位置运行的 Ollama，或使用云端服务商，并在原生 GNOME 窗口中提供模型下载、多个聊天、附件以及导入和导出。
+- 是的。PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub 或 Flathub 上找到账户要求、订阅或应用内购买。你接入的云端 API 密钥由对应服务商计费。
+- PromptQuorum 在 2026年12月23日没有在 jeffser.com、GitHub README 或 Flathub 上找到 Windows 或 macOS 下载。Alpaca 以面向 aarch64 和 x86_64 的 Flatpak 分发，该项目的 SECURITY.md 称官方只支持 Flatpak。
+- Alpaca 能在 Ubuntu、Fedora 等其他 Linux 发行版上使用吗？
+- Alpaca 的安装指南称它通过 Flatpak 和 Flathub 分发，所以启用了 Flatpak 和 Flathub 仓库的发行版都可以安装。在 Ubuntu 上，Flathub 设置指南列出 `sudo apt install flatpak`、添加 Flathub 仓库并重启；然后运行 `flatpak install flathub com.jeffser.Alpaca`。
+- 不一定。据文档，当 Alpaca 检测到 Ollama 安装或已安装 Flatpak 扩展时，Ollama (Managed) 实例会自行运行 Ollama，并被列为推荐实例。你也可以改为连接到自己运行的 Ollama 服务器或 Ollama 云。
+- 主要是 Ollama（托管、外部或云端）。其他服务商按兼容 OpenAI 的实例处理；文档把 ChatGPT、Gemini、DeepSeek、Groq Cloud 和 Qwen 标为已测试可用，把另外几个标为未测试或表现不一致。
+- 据 SECURITY.md，聊天记录、附件、API 密钥和承载令牌以未加密形式保存在本地 SQLite3 文件中，Alpaca 不会上传用户数据或使用数据。发送给云端服务商的消息会交给该服务商。
+- GPL-3.0。仓库的 COPYING 文件包含 GNU 通用公共许可证第 3 版，Flathub 元数据列为 GPL-3.0-or-later，两者均于 2026年12月23日读取。一些第三方文章称其为 MIT 许可证；PromptQuorum 在这两个来源中都没有找到 MIT 许可证。
+- GitHub 上的最新版本是 2026年8月3日的 9.2.5，仓库最近一次推送是 2026年10月2日，两者均于 2026年12月23日读取。2026年2月19日至8月3日间发布了六个版本。
+- 官方项目页面，将 Alpaca 描述为私人 AI 客户端，包含功能、许可证和隐私说明（英文）。
+- https://jeffser.com/alpaca/alpaca.html
+- 文档索引：安装指南、快速入门、打包和集成（英文）。
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed、External、Cloud)、兼容 OpenAI 的服务商，以及本地语音和背景移除实例（英文）。
+- https://jeffser.com/alpaca/installation-guide.html
+- 通过 Flatpak 和 Flathub 安装，以及非官方的 AUR、Nix 和 Snap 软件包（英文）。
+- 源代码仓库、README、许可证、星标数和版本历史（英文）。
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- 受支持的打包方式、官方分发渠道和数据处理说明（英文）。
+- 主要分发页面，包含版本、发布说明、大小和免责声明（英文）。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Flathub 上的 Alpaca Ollama Instance
+- 添加托管 Ollama 实例的 Flatpak 扩展（英文）。
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Flathub 上的 Alpaca AMD Support
+- 用于 AMD 显卡 GPU 加速的 Flatpak 扩展（英文）。
+- https://flathub.org/setup
+- 如何在 Ubuntu 和其他发行版上启用 Flatpak 和 Flathub（英文）。
+- [本地 AI 目录](/zh/directory) — 本文所属的完整本地 AI 工具目录，包含 Alpaca 的条目。
+- [最佳 Ollama 前端](/zh/prompt-bites/best-frontend-for-ollama) — 对网页和桌面 Ollama 前端更广泛的比较。
+- [Enchanted 评测](/zh/power-local-llm/enchanted-review) — 面向 macOS、iOS 和 visionOS 的免费开源（Apache-2.0）Ollama 聊天应用。
+- [Jan 评测](/zh/power-local-llm/jan-review) — 自带内置模型引擎的免费开源桌面聊天应用。
+- [GPT4All 评测](/zh/power-local-llm/gpt4all-review) — 自带本地推理引擎的免费开源桌面聊天应用。
+- مستخدمو Linux الذين يشغّلون Ollama أو نماذج ذكاء اصطناعي سحابية ويريدون واجهة محادثة أصلية لـ GNOME بدل علامة تبويب في المتصفح أو الطرفية، ومن يقارنون عملاء محادثة Ollama مفتوحة المصدر
+- Alpaca ([jeffser.com/alpaca](https://jeffser.com/alpaca)، والكود المصدري على [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca)) عميل محادثة مجاني ومفتوح المصدر مبني بـ GTK4/Libadwaita لسطح مكتب GNOME، ويُوزَّع بصيغة Flatpak. وصف المستودع على GitHub هو "Local and online AI hub". Alpaca ع
+- Alpaca عميل محادثة GTK4 مجاني ومفتوح المصدر (GPL-3.0) يعمل مع Ollama وواجهات API السحابية ويُثبَّت بصيغة Flatpak. الميزات والخصوصية والبدائل.
+- تطبيق محادثة Alpaca لـ GNOME
+- **Alpaca عميل محادثة GTK4 مجاني ومفتوح المصدر (GPL-3.0) يوزّعه Flathub بصيغة Flatpak لنظام Linux: يشغّل Ollama أو يتصل به أو يستخدم واجهات API سحابية متوافقة مع OpenAI بمفتاحك؛ ولم تجد PromptQuorum تنزيلًا لـ Windows أو macOS في 23 ديسمبر 2026.**
+- Alpaca تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب GNOME يعمل مع الذكاء الاصطناعي المحلي عبر Ollama ومع واجهات API سحابية متوافقة مع OpenAI. لم تجد PromptQuorum اشتراكًا أو باقة مدفوعة أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026.
+- الترخيص: GPL-3.0، والكود المصدري عام على GitHub
+- الخلفيات: Ollama (مُدار أو خارجي أو سحابي) ومزوّدون متوافقون مع OpenAI بمفتاح API الخاص بك
+- التثبيت: من Flathub؛ ويذكر ملف SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا
+- الخصوصية: تُحفظ المحادثات ومفاتيح API والرموز دون تشفير في ملف SQLite3 محلي، بحسب SECURITY.md
+- Alpaca عميل محادثة GTK4/Libadwaita مجاني ومفتوح المصدر (GPL-3.0)، مُحزَّم بصيغة Flatpak على Flathub، يدير Ollama أو يتصل به ويمكنه أيضًا استخدام واجهات API سحابية متوافقة مع OpenAI.
+- بدل الدردشة مع Ollama في علامة تبويب بالمتصفح أو في الطرفية، تحصل على تطبيق GNOME أصلي يدعم عدة محادثات ومرفقات من المستندات والصور والصوت وتنزيل النماذج. يمكن لـ Alpaca تشغيل Ollama يجده على جهازك، أو الاتصال بآخر في مكان آخر، أو استخدام مزوّد سحابي بمفتاحك الخاص.
+- يعرض Flathub إصدارات لمعماريتي aarch64 وx86_64؛ ولم تجد PromptQuorum تنزيلًا لـ Windows أو macOS أو الهاتف على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026
+- حجم تنزيل Flatpak نحو 714 MiB ويشغل نحو 2.1 GiB بعد التثبيت، بحسب بيانات الملخص في Flathub
+- للمستودع أكثر من ${ST.ar('alpaca', 'bare')} نجمة على GitHub، وأظهرت واجهة إحصاءات Flathub 393,298 عملية تثبيت إجمالًا في 23 ديسمبر 2026
+- إلى جانب المحادثة، تذكر الوثائق تحويل الكلام إلى نص محليًا (OpenAI Whisper) وتحويل النص إلى كلام (Kokoro) وأداة إزالة الخلفية ومتصفح ويب مدمجًا
+- لم تختبر PromptQuorum تطبيق Alpaca عمليًا؛ والمعلومات أدناه مأخوذة من وثائق المشروع وREADME وSECURITY.md وصفحة Flathub
+- تصف [صفحة المشروع](https://jeffser.com/alpaca) تطبيق Alpaca بأنه "a private AI client". ويصفه [README](https://github.com/Jeffser/Alpaca) بأنه "an Ollama client where you can manage and chat with multiple models" وبأنه "an easy and beginner friendly way of interacting with local AI"، ويقول وصف المست
+- الوظيفة الأساسية: واجهة محادثة أصلية بـ GTK4/Libadwaita ترسل الطلبات إلى خلفية النماذج وتعرض الرد
+- النُّسخ (Instances): بحسب [الوثائق](https://jeffser.com/alpaca/sections/instances.html)، تكون نسخة واحدة فقط نشطة في كل مرة؛ وتشغّل Ollama (Managed) نسخة Ollama التي يكتشفها Alpaca أو تلك الموجودة في إضافة Flatpak، وتصفها الوثائق بأنها النسخة الموصى بها
+- نسخ Ollama الأخرى: تتصل Ollama (External) بخادم Ollama تشغّله بنفسك مع اقتراح Docker في الوثائق، وتحتاج Ollama (Cloud) إلى مفتاح API من حساب Ollama
+- المزوّدون السحابيون: نسخ متوافقة مع OpenAI؛ تصنّف الوثائق OpenAI ChatGPT وGoogle Gemini وDeepSeek وGroq Cloud وQwen (DashScope) على أنها مُختبرة وتعمل، وAnthropic وOpenRouter وFireworks AI وMistral AI وLlama API على أنها "inconsistent functionality"، وما عداها على أنه غير مُختبر
+- المطوّر: مشرف واحد ينشر باسم Jeffser على [GitHub](https://github.com/Jeffser)؛ ويذكر Flathub المطوّر باسم Jeffry Samuel Eduarte Rojas
+- الاستقلال: يوضح README وصفحة Flathub كلاهما أن المشروع غير تابع لـ Ollama
+- الميزات أدناه مأخوذة من [README](https://github.com/Jeffser/Alpaca) و[الوثائق](https://jeffser.com/alpaca/alpaca.html)، وقد قُرئت في 23 ديسمبر 2026. لم تختبرها PromptQuorum.
+- **مدير النماذج** — تنزيل نماذج Ollama وحذفها داخل التطبيق وتعيين صور الملفات الشخصية وإنشاء نماذج مخصصة من نموذج موجود أو ملف GGUF على نسخ Ollama
+- **المحادثات** — عدة نماذج في محادثة واحدة، ومجلدات، وقوالب، ونسخ مكررة من المحادثات، وتحرير الرسائل أو حذفها أو نسخها أو (لردود النموذج) إعادة توليدها
+- **المرفقات** — مستندات نصية وMarkdown وPDF وODT وDOCX وPPTX، وملفات الأكواد، وترجمات YouTube، ونصوص المواقع، ونسخ الصوت والفيديو النصية، والصور (تحتاج الصور إلى نموذج يدعم الرؤية)
+- **الأدوات والأنشطة** — للنماذج المتوافقة: بحث الويب وطرفية وأداة إزالة الخلفية؛ وتشمل التطبيقات المصغّرة المدمجة متصفح ويب وكاميرا ومحرر LaTeX ومحرر أكواد ومشغّلًا لها وأداة نسخ نصي وLive Chat
+- **الصوت** — تحويل الكلام إلى نص عبر OpenAI Whisper وتحويل النص إلى كلام عبر Kokoro، وكلاهما مضمّن في Flatpak الرسمي بحسب الوثائق؛ ويمكن تصدير المحادثة كبودكاست بصيغة .wav
+- **الردود** — كتل أكواد مع تلوين الصياغة وأزرار نسخ وتنزيل وتحرير وتشغيل، وجداول قابلة للتصدير بصيغة xlsx، ومعادلات LaTeX معروضة
+- **الاستيراد والتصدير** — تُصدَّر المحادثات كملف .db قابل للاستيراد أو Markdown (بما فيه نمط Obsidian) أو JSON
+- **Quick Ask** — نافذة محادثة مؤقتة تُفتح باختصار لوحة المفاتيح أو، بعد تفعيلها في إعدادات GNOME، من بحث GNOME
+- **اللغات** — يسرد جدول المترجمين في README أربعًا وعشرين لغة، منها اليابانية والألمانية والفرنسية والإسبانية والبرتغالية البرازيلية والصينية المبسطة والعربية، لكن دون الكورية؛ وتذكر الوثائق أن أصوات Kokoro في Flatpak الرسمي تفتقر حاليًا إلى اليابانية والماندرين
+- الرؤية والأدوات وكتل التفكير تعتمد على النموذج الذي تختاره لا على Alpaca. وتحذّر الوثائق من أن مرفقات YouTube والمواقع قد تتعطل عند تغيّر تلك المواقع، وتنصح بمراجعة المخرجات قبل الإرسال.
+- **يُثبَّت Alpaca بصيغة Flatpak من Flathub، عبر متجر تطبيقات رسومي أو بأمر واحد في الطرفية.** يذكر [دليل التثبيت](https://jeffser.com/alpaca/installation-guide.html) أن Alpaca يُوزَّع رسميًا عبر Flatpak وFlathub؛ وتحتاج التوزيعة التي بلا Flatpak إلى إعداد Flatpak ومستودع Flathub أولًا كما يصف [دليل إ
+- زر التثبيت على [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)
+- `flatpak install flathub com.jeffser.Alpaca`
+- إضافة [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- إضافة [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- توجد حزم لـ Arch Linux (AUR) وNix وSnap، لكن دليل التثبيت يذكر أنها لا تُصان رسميًا وأن سلامتها غير مضمونة، ويسمّي [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md) كلًّا من GitHub Releases وFlathub القناتين الرسميتين الوحيدتين. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo ap
+- 9.2.5، صدر في 3 أغسطس 2026
+- 2 أكتوبر 2026 (آخر دفع إلى المستودع)
+- عميل محادثة لسطح المكتب (GTK4/Libadwaita)
+- هجين: Ollama محلي أو واجهات API سحابية
+- Linux (Flatpak: aarch64 وx86_64)
+- تنزيل 714 MiB، 2.1 GiB بعد التثبيت
+- قُرئت البيانات في 23 ديسمبر 2026 من [إصدارات GitHub](https://github.com/Jeffser/Alpaca/releases) و[المستودع](https://github.com/Jeffser/Alpaca) و[صفحة Flathub](https://flathub.org/apps/com.jeffser.Alpaca) و[إحصاءات](https://flathub.org/api/v2/stats/com.jeffser.Alpaca) Flathub. صدرت ستة إصدارات (من 9
+- Alpaca مجاني الاستخدام: لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. وتذكر صفحة المشروع أن النماذج لا تملك وصولًا مباشرًا إلى الإنترنت وأن التطبيق يعمل دون اتصال بعد تنزيل نموذج.
+- الترخيص: GPL-3.0. ملف COPYING في المستودع هو رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later؛ وتصف بعض المقالات الخارجية Alpaca بأنه بترخيص MIT، ولم تجد PromptQuorum MIT في أي من المصدرين
+- التخزين: بحسب [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)، تُحفظ بيانات المستخدم في ملف SQLite3 (.db) غير مشفّر يضم بيانات المحادثات الوصفية والرسائل والمرفقات ومفاتيح API ورموز الوصول وبيانات النماذج الوصفية والتفضيلات
+- القياس عن بعد: يذكر SECURITY.md أن Alpaca لا يرفع بيانات المستخدم أو بيانات الاستخدام إلى الإنترنت
+- حركة الشبكة: يتلقى المزوّد السحابي أو سحابة Ollama الرسائل التي ترسلها إليه، وتجلب أداة بحث الويب والمتصفح المدمج ومرفقات المواقع أو YouTube صفحات من الإنترنت؛ ويمكن ضبط محرك بحث المتصفح على Startpage أو DuckDuckGo أو Google أو محرك مخصص
+- الجهة المسؤولة: لم تجد PromptQuorum اسم شركة أو بيانات قانونية أو سياسة خصوصية على jeffser.com أو في مستودع GitHub أو على Flathub؛ ويذكر README أن المشروع غير تابع لـ Ollama إطلاقًا ("not affiliated at all with Ollama") وأن المطوّر غير مسؤول عن الأضرار الناجمة عن كود يولّده نموذج
+- إذا كان قرار قانوني أو يتعلق بالامتثال أو بموقع البيانات يعتمد على الجهة المسؤولة عن Alpaca، فلم تتمكن PromptQuorum من التحقق من شركة أو ولاية قضائية في 23 ديسمبر 2026. تأكّد مباشرة عبر [مسائل GitHub](https://github.com/Jeffser/Alpaca/issues) الخاصة بالمشروع قبل الاعتماد عليه.
+- يعتمد ملاءمة Alpaca على كونك تستخدم Linux، وتريد نماذج Ollama أو سحابية خلف تطبيق أصلي، وتقبل بمشروع يطوّره شخص واحد دون شركة أو سياسة خصوصية معلنة.
+- تستخدم Linux وتريد تطبيق محادثة أصليًا لـ GNOME مع Ollama بدل علامة تبويب في المتصفح أو الطرفية
+- تريد تنزيل النماذج ومرفقات المستندات والصور والصوت وتصدير المحادثات في تطبيق واحد
+- تريد برنامجًا مجانيًا بترخيص GPL-3.0 يُثبَّت من Flathub
+- لا تمانع تخزين المحادثات محليًا دون تشفير، أو تشفّر قرص جهازك بنفسك
+- انتظر أو ابحث في مكان آخر إذا
+- تستخدم Windows أو macOS؛ فلم تجد PromptQuorum تنزيلًا لأي منهما في 23 ديسمبر 2026
+- تحتاج إلى سياسة خصوصية رسمية أو شركة معروفة خلف الأداة
+- تريد واجهة ويب متعددة المستخدمين لفريق بدل تطبيق سطح مكتب لمستخدم واحد
+- تحتاج إلى تطبيق للهاتف؛ فـ Alpaca تطبيق سطح مكتب
+- Alpaca واحد من عدة عملاء محادثة مفتوحة المصدر لـ Ollama. لاختيار أوسع من الواجهات، بما فيها واجهات الويب، راجع [أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)، وللاطلاع على الدليل الكامل راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory).
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — تطبيق محادثة مجاني ومفتوح المصدر بترخيص Apache-2.0 لأنظمة macOS وiOS وvisionOS يتصل فقط بخادم Ollama مستضاف ذاتيًا؛ وهو الأقرب إلى Alpaca لكنه لمنصات Apple. راجع [مراجعة Enchanted](/ar/power-local-llm/enchanted-review).
+- **[Jan](https://jan.ai)** — تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب Windows وmacOS وLinux بمحرك نماذج مدمج خاص به إضافة إلى دعم Ollama وواجهات API السحابية. راجع [مراجعة Jan](/ar/power-local-llm/jan-review).
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — تطبيق محادثة مجاني ومفتوح المصدر لسطح مكتب Windows وmacOS وLinux يضم محرك استدلال محليًا خاصًا به. تسجّل [مراجعته](/ar/power-local-llm/gpt4all-review) آخر تحديث من المصدر في 27 مايو 2025.
+- **[Msty](https://msty.app)** — تطبيق محادثة لسطح مكتب Windows وmacOS وLinux بباقة مجانية يتصل بـ Ollama وبعدة مزوّدين سحابيين؛ وهو غير مفتوح المصدر. راجع [مراجعة Msty](/ar/power-local-llm/msty-review).
+- هذه ليست قائمة شاملة؛ ففي [دليل الذكاء الاصطناعي المحلي](/ar/directory) الدليل الكامل المحدَّث بانتظام، بما فيه إدخال Alpaca نفسه.
+- هل Alpaca واجهة رسومية لـ Ollama، وما الفرق بينه وبين Ollama؟
+- يشغّل Ollama النماذج، أما Alpaca فعميل محادثة رسومي فوقه. وبحسب وثائق المشروع، يمكن لـ Alpaca تشغيل Ollama يكتشفه، أو الاتصال بآخر يعمل في مكان آخر، أو استخدام مزوّدين سحابيين، ويضيف في نافذة GNOME أصلية تنزيل النماذج وعدة محادثات ومرفقات واستيرادًا وتصديرًا.
+- نعم. لم تجد PromptQuorum اشتراط حساب أو اشتراكًا أو عمليات شراء داخل التطبيق على jeffser.com أو GitHub أو Flathub في 23 ديسمبر 2026. أما مفتاح API السحابي الذي تربطه فيحاسبك عليه المزوّد نفسه.
+- لم تجد PromptQuorum تنزيلًا لـ Windows أو macOS على jeffser.com أو في README على GitHub أو على Flathub في 23 ديسمبر 2026. يُوزَّع Alpaca بصيغة Flatpak لمعماريتي aarch64 وx86_64، ويذكر SECURITY.md للمشروع أن Flatpak وحده مدعوم رسميًا.
+- هل يعمل Alpaca على Ubuntu وFedora وتوزيعات Linux الأخرى؟
+- يذكر دليل تثبيت Alpaca أنه يُوزَّع عبر Flatpak وFlathub، لذا يمكن لتوزيعة مفعَّل فيها Flatpak ومستودع Flathub تثبيته. وعلى Ubuntu يذكر دليل إعداد Flathub الأمر `sudo apt install flatpak` وإضافة مستودع Flathub وإعادة التشغيل؛ ثم شغّل `flatpak install flathub com.jeffser.Alpaca`.
+- هل أحتاج إلى تثبيت Ollama بشكل منفصل؟
+- ليس بالضرورة. بحسب الوثائق، تشغّل نسخة Ollama (Managed) برنامج Ollama بنفسها عندما يكتشف Alpaca تثبيتًا لـ Ollama أو تكون إضافة Flatpak مثبتة، وتصفها الوثائق بأنها النسخة الموصى بها. ويمكنك بدلًا من ذلك الاتصال بخادم Ollama تشغّله بنفسك أو بسحابة Ollama.
+- ما خلفيات الذكاء الاصطناعي التي تعمل مع Alpaca؟
+- Ollama (مُدار أو خارجي أو سحابي) هو الأساس. أما المزوّدون الآخرون فيُعاملون كنسخ متوافقة مع OpenAI؛ وتصنّف الوثائق ChatGPT وGemini وDeepSeek وGroq Cloud وQwen على أنها مُختبرة وتعمل، وعدة مزوّدين آخرين على أنهم غير مُختبرين أو غير متسقين.
+- هل محادثاتي في Alpaca خاصة ومشفّرة؟
+- بحسب SECURITY.md، تُخزَّن المحادثات والمرفقات ومفاتيح API ورموز الوصول محليًا في ملف SQLite3 غير مشفّر، ولا يرفع Alpaca بيانات المستخدم أو بيانات الاستخدام. أما الرسائل المرسلة إلى مزوّد سحابي فتذهب إلى ذلك المزوّد.
+- ما الترخيص الذي يستخدمه Alpaca؟
+- GPL-3.0. يتضمن ملف COPYING في المستودع رخصة GNU العمومية (General Public License) الإصدار 3، وتذكر بيانات Flathub الوصفية GPL-3.0-or-later، وقد قُرئ كلاهما في 23 ديسمبر 2026. تصف بعض المقالات الخارجية Alpaca بترخيص MIT؛ ولم تجد PromptQuorum ترخيص MIT في أي من المصدرين.
+- هل ما زال Alpaca يُحدَّث؟
+- أحدث إصدار على GitHub هو 9.2.5 بتاريخ 3 أغسطس 2026، وآخر دفع إلى المستودع كان في 2 أكتوبر 2026، وقد قُرئ كلاهما في 23 ديسمبر 2026. وصدرت ستة إصدارات بين 19 فبراير و3 أغسطس 2026.
+- صفحة المشروع الرسمية التي تصف Alpaca بأنه عميل ذكاء اصطناعي خاص، مع ملاحظات عن الميزات والترخيص والخصوصية (بالإنجليزية).
+- https://jeffser.com/alpaca/alpaca.html
+- فهرس الوثائق: دليل التثبيت والبدء السريع والتحزيم والتكاملات (بالإنجليزية).
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed وExternal وCloud) والمزوّدون المتوافقون مع OpenAI ونسخ الصوت وإزالة الخلفية المحلية (بالإنجليزية).
+- https://jeffser.com/alpaca/installation-guide.html
+- التثبيت عبر Flatpak وFlathub وحزم AUR وNix وSnap غير الرسمية (بالإنجليزية).
+- مستودع الكود المصدري وREADME والترخيص وعدد النجوم وسجل الإصدارات (بالإنجليزية).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- ملف SECURITY.md لـ Alpaca
+- التحزيم المدعوم وقنوات التوزيع الرسمية وملاحظات معالجة البيانات (بالإنجليزية).
+- صفحة التوزيع الأساسية مع الإصدار وملاحظات الإصدار والحجم وإخلاء المسؤولية (بالإنجليزية).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Alpaca Ollama Instance على Flathub
+- إضافة Flatpak تضيف نسخة Ollama مُدارة (بالإنجليزية).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Alpaca AMD Support على Flathub
+- إضافة Flatpak لتسريع المعالجة على وحدات AMD (بالإنجليزية).
+- https://flathub.org/setup
+- كيفية تفعيل Flatpak وFlathub على Ubuntu وتوزيعات أخرى (بالإنجليزية).
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory) — الدليل الكامل لأدوات الذكاء الاصطناعي المحلي الذي ينتمي إليه هذا المقال، بما فيه إدخال Alpaca.
+- [أفضل واجهة لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama) — مقارنة أوسع لواجهات Ollama على الويب وسطح المكتب.
+- [مراجعة Enchanted](/ar/power-local-llm/enchanted-review) — تطبيق محادثة Ollama مجاني ومفتوح المصدر بترخيص Apache-2.0 لأنظمة macOS وiOS وvisionOS.
+- [مراجعة Jan](/ar/power-local-llm/jan-review) — تطبيق محادثة مجاني ومفتوح المصدر لسطح المكتب بمحرك نماذج مدمج خاص به.
+- [مراجعة GPT4All](/ar/power-local-llm/gpt4all-review) — تطبيق محادثة مجاني ومفتوح المصدر لسطح المكتب يضم محرك استدلال محليًا خاصًا به.
+- Ollama나 클라우드 AI 모델을 쓰면서 브라우저 탭이나 터미널 대신 GNOME 네이티브 채팅 화면을 원하는 Linux 사용자, 그리고 오픈소스 Ollama 채팅 클라이언트를 비교하는 분
+- Alpaca 리뷰: Ollama용 GNOME 데스크톱 채팅 클라이언트
+- Alpaca 리뷰: Ollama용 GNOME 채팅 앱
+- Alpaca([jeffser.com/alpaca](https://jeffser.com/alpaca), 소스 코드는 [github.com/Jeffser/Alpaca](https://github.com/Jeffser/Alpaca))는 GNOME 데스크톱용으로 만든 무료 오픈소스 GTK4/Libadwaita 채팅 클라이언트이며 Flatpak으로 배포됩니다. GitHub 저장소 설명은 "Local and online AI hub"입니다. Alpaca는 모델을 돌리는 엔진이 아니라 클라이언트입니다. 컴퓨터에서 찾은 [Ollama](https
+- Alpaca는 Ollama와 클라우드 API를 쓰는 무료 오픈소스(GPL-3.0) GTK4 채팅 클라이언트로 Flatpak으로 설치합니다. 기능, 개인정보, 대안을 정리했습니다.
+- **Alpaca는 Flathub가 Linux용 Flatpak으로 배포하는 무료 오픈소스(GPL-3.0) GTK4 채팅 클라이언트로, Ollama를 실행하거나 연결하며 직접 발급한 키로 OpenAI 호환 클라우드 API도 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 Windows나 macOS용 다운로드를 찾지 못했습니다.**
+- Alpaca는 Ollama를 통한 로컬 AI와 OpenAI 호환 클라우드 API로 동작하는 GNOME 데스크톱용 무료 오픈소스 채팅 앱입니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 구독, 유료 요금제, 앱 내 구매를 찾지 못했습니다.
+- 라이선스: GPL-3.0이며 소스 코드는 GitHub에 공개되어 있음
+- 연결 대상: Ollama(관리형, 외부, 클라우드)와 직접 발급한 API 키로 쓰는 OpenAI 호환 서비스
+- 설치: Flathub에서 설치하며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힘
+- 개인정보: SECURITY.md에 따르면 채팅, API 키, 토큰이 암호화되지 않은 로컬 SQLite3 파일에 저장됨
+- Alpaca는 Flathub에서 Flatpak으로 배포되는 무료 오픈소스(GPL-3.0) GTK4/Libadwaita 채팅 클라이언트로, Ollama를 관리하거나 연결하며 OpenAI 호환 클라우드 API도 쓸 수 있습니다.
+- 브라우저 탭이나 터미널에서 Ollama와 대화하는 대신, 여러 대화와 문서·이미지·오디오 첨부, 모델 다운로드를 갖춘 GNOME 네이티브 앱을 쓸 수 있습니다. Alpaca는 컴퓨터에서 찾은 Ollama를 실행하거나, 다른 곳의 Ollama에 연결하거나, 직접 발급한 키로 클라우드 서비스를 쓸 수 있습니다.
+- Flathub는 aarch64와 x86_64용 빌드를 제공합니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 Windows, macOS, 모바일용 다운로드를 찾지 못했습니다
+- Flathub의 요약 데이터에 따르면 Flatpak은 다운로드 약 714 MiB, 설치 후 약 2.1 GiB입니다
+- 저장소에는 ${ST.ko('alpaca', 'bare')}개가 넘는 GitHub 스타가 있고, Flathub 통계 API는 2026년 12월 23일에 누적 설치 393,298건을 보여 주었습니다
+- 채팅 외에도 문서에는 로컬 음성 인식(OpenAI Whisper), 음성 합성(Kokoro), 배경 제거, 내장 웹 브라우저가 나옵니다
+- PromptQuorum은 Alpaca를 직접 써 보지 않았습니다. 아래 내용은 프로젝트의 문서, README, SECURITY.md, Flathub 등록 페이지에 근거합니다
+- Alpaca의 [프로젝트 페이지](https://jeffser.com/alpaca)는 이를 "a private AI client"라고 부릅니다. [README](https://github.com/Jeffser/Alpaca)는 "an Ollama client where you can manage and chat with multiple models", "an easy and beginner friendly way of interacting with local AI"라고 설명하고, 저장소 설명은 "Local and online AI h
+- 핵심 기능: 모델 백엔드에 요청을 보내고 응답을 보여 주는 GTK4/Libadwaita 네이티브 채팅 화면
+- 인스턴스: [문서](https://jeffser.com/alpaca/sections/instances.html)에 따르면 한 번에 하나의 인스턴스만 활성화됩니다. Ollama (Managed)는 Alpaca가 찾은 Ollama나 Flatpak 확장 기능의 Ollama를 실행하며, 문서는 이를 권장 인스턴스로 설명합니다
+- 그 밖의 Ollama 인스턴스: Ollama (External)는 직접 운영하는 Ollama 서버에 연결하며 문서는 Docker를 제안합니다. Ollama (Cloud)에는 Ollama 계정의 API 키가 필요합니다
+- 클라우드 서비스: OpenAI 호환 인스턴스입니다. 문서는 OpenAI ChatGPT, Google Gemini, DeepSeek, Groq Cloud, Qwen (DashScope)을 테스트를 마치고 동작하는 것으로, Anthropic, OpenRouter, Fireworks AI, Mistral AI, Llama API를 "inconsistent functionality"로, 나머지를 미테스트로 표시합니다
+- 개발자: [GitHub](https://github.com/Jeffser)에서 Jeffser라는 이름으로 공개하는 메인테이너 한 명입니다. Flathub는 개발자를 Jeffry Samuel Eduarte Rojas로 표기합니다
+- 독립성: README와 Flathub 등록 페이지 모두 이 프로젝트가 Ollama와 관련이 없다고 밝힙니다
+- 아래 기능은 [README](https://github.com/Jeffser/Alpaca)와 [문서](https://jeffser.com/alpaca/alpaca.html)를 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 기능들을 테스트하지 않았습니다.
+- **모델 관리** — 앱 안에서 Ollama 모델을 내려받고 삭제하고, 프로필 이미지를 지정하며, Ollama 인스턴스에서는 기존 모델이나 GGUF 파일로 맞춤 모델을 만들 수 있습니다
+- **채팅** — 한 대화에서 여러 모델 사용, 폴더, 템플릿, 대화 복제, 메시지 편집·삭제·복사, (모델 응답의 경우) 다시 생성을 지원합니다
+- **첨부** — 텍스트, Markdown, PDF, ODT, DOCX, PPTX 문서, 코드 파일, YouTube 자막, 웹사이트 텍스트, 오디오·비디오 받아쓰기, 이미지(이미지는 비전을 지원하는 모델이 필요)를 지원합니다
+- **도구와 활동** — 호환되는 모델에서는 웹 검색, 터미널, 배경 제거를 쓸 수 있습니다. 내장 미니 앱으로는 웹 브라우저, 카메라, LaTeX 편집기, 코드 편집기와 실행기, 받아쓰기 도구, Live Chat이 있습니다
+- **음성** — OpenAI Whisper로 음성 인식, Kokoro로 음성 합성을 하며, 문서에 따르면 둘 다 공식 Flatpak에 포함됩니다. 채팅은 팟캐스트 .wav 파일로 내보낼 수 있습니다
+- **응답 표시** — 구문 강조가 있는 코드 블록(복사, 다운로드, 편집, 실행), xlsx로 내보낼 수 있는 표, 렌더링된 LaTeX 수식
+- **가져오기와 내보내기** — 채팅은 다시 가져올 수 있는 .db 파일, Markdown(Obsidian 방식 포함), JSON으로 내보낼 수 있습니다
+- **Quick Ask** — 키보드 단축키로, 또는 GNOME 설정에서 켠 뒤 GNOME 검색에서 여는 임시 채팅 창입니다
+- **언어** — README의 번역자 표에는 일본어, 독일어, 프랑스어, 스페인어, 브라질 포르투갈어, 중국어 간체, 아랍어를 포함해 24개 언어가 있지만 한국어는 없습니다. 문서에 따르면 공식 Flatpak의 Kokoro 음성에는 현재 일본어와 표준 중국어가 없습니다
+- 비전, 도구, 사고 블록은 Alpaca가 아니라 고른 모델에 따라 달라집니다. 문서는 YouTube와 웹사이트 첨부가 해당 사이트가 바뀌면 깨질 수 있다고 경고하며, 보내기 전에 출력을 확인하라고 안내합니다.
+- **Alpaca는 Flathub에서 Flatpak으로 설치하며, 그래픽 앱 스토어나 터미널 명령 한 줄로 할 수 있습니다.** Alpaca의 [설치 가이드](https://jeffser.com/alpaca/installation-guide.html)는 공식적으로 Flatpak과 Flathub로 배포한다고 밝힙니다. Flatpak이 없는 배포판은 [Flathub 설정 가이드](https://flathub.org/setup)에 나온 대로 먼저 Flatpak과 Flathub 저장소를 설정해야 합니다.
+- [Flathub](https://flathub.org/apps/com.jeffser.Alpaca)의 설치 버튼
+- `flatpak install flathub com.jeffser.Alpaca`
+- 확장 기능 [Ollama Instance](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama)
+- 확장 기능 [Alpaca AMD Support](https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD)
+- [jeffser.com/alpaca/alpaca.html](https://jeffser.com/alpaca/alpaca.html)
+- Arch Linux(AUR), Nix, Snap용 패키지도 있지만 설치 가이드는 공식적으로 관리되지 않으며 무결성이 보장되지 않는다고 밝히고, [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)는 공식 배포 채널을 GitHub Releases와 Flathub로만 명시합니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내합니다. PromptQuorum은 2026년 12
+- 데스크톱 채팅 클라이언트(GTK4/Libadwaita)
+- 하이브리드: 로컬 Ollama 또는 클라우드 API
+- Linux(Flatpak: aarch64, x86_64)
+- 다운로드 714 MiB, 설치 후 2.1 GiB
+- 2026년 12월 23일에 [GitHub 릴리스](https://github.com/Jeffser/Alpaca/releases), [저장소](https://github.com/Jeffser/Alpaca), [Flathub 등록 페이지](https://flathub.org/apps/com.jeffser.Alpaca), Flathub [통계](https://flathub.org/api/v2/stats/com.jeffser.Alpaca)에서 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스(9.2.0~9.2.5)가
+- Alpaca는 무료로 쓸 수 있습니다. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 프로젝트 페이지는 모델이 인터넷에 직접 접근하지 않으며 모델을 내려받은 뒤에는 앱이 오프라인으로 동작한다고 밝힙니다.
+- 라이선스: GPL-3.0입니다. 저장소의 COPYING 파일은 GNU General Public License 3판이며 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있습니다. 일부 제3자 기사는 Alpaca를 MIT 라이선스라고 설명하지만, PromptQuorum은 두 출처 어디에서도 MIT를 찾지 못했습니다
+- 저장: [SECURITY.md](https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md)에 따르면 사용자 데이터는 암호화되지 않은 SQLite3(.db) 파일에 저장되며, 채팅 메타데이터, 메시지, 첨부 파일, API 키, 베어러 토큰, 모델 메타데이터, 설정이 들어 있습니다
+- 텔레메트리: SECURITY.md는 Alpaca가 사용자 데이터나 사용 데이터를 인터넷에 업로드하지 않는다고 밝힙니다
+- 네트워크 통신: 클라우드 서비스나 Ollama 클라우드는 보낸 메시지를 받고, 웹 검색 도구, 내장 브라우저, 웹사이트·YouTube 첨부는 인터넷에서 페이지를 가져옵니다. 브라우저의 검색 엔진은 Startpage, DuckDuckGo, Google 또는 직접 지정한 엔진으로 설정할 수 있습니다
+- 운영 주체: PromptQuorum은 jeffser.com, GitHub 저장소, Flathub에서 회사 이름, 사업자 정보, 개인정보 처리방침을 찾지 못했습니다. README는 이 프로젝트가 Ollama와 전혀 관련이 없다("not affiliated at all with Ollama")고, 모델이 만든 코드로 인한 손해에 개발자가 책임지지 않는다고 밝힙니다
+- 법률, 규정 준수, 데이터 소재지에 관한 결정이 Alpaca의 책임 주체에 달려 있다면, PromptQuorum은 2026년 12월 23일에 회사나 관할권을 확인하지 못했습니다. 의존하기 전에 프로젝트의 [GitHub 이슈](https://github.com/Jeffser/Alpaca/issues)에서 직접 확인하세요.
+- Alpaca가 맞는지는 Linux를 쓰는지, 네이티브 앱 뒤에서 Ollama나 클라우드 모델을 쓰고 싶은지, 회사나 개인정보 처리방침이 표시되지 않은 1인 개발 프로젝트를 받아들일 수 있는지에 달려 있습니다.
+- Linux를 쓰며 브라우저 탭이나 터미널 대신 Ollama용 GNOME 네이티브 채팅 앱을 원하는 경우
+- 모델 다운로드, 문서·이미지·오디오 첨부, 채팅 내보내기를 한 앱에서 하고 싶은 경우
+- Flathub로 설치할 수 있는 무료 GPL-3.0 소프트웨어를 원하는 경우
+- 암호화되지 않은 로컬 채팅 저장을 받아들이거나, 기기 디스크를 직접 암호화하는 경우
+- Windows나 macOS를 쓰는 경우. PromptQuorum은 2026년 12월 23일에 어느 쪽 다운로드도 찾지 못했습니다
+- 공식 개인정보 처리방침이나 이름이 밝혀진 회사가 필요한 경우
+- 1인용 데스크톱 앱이 아니라 팀을 위한 다중 사용자 웹 화면을 원하는 경우
+- 모바일 앱이 필요한 경우. Alpaca는 데스크톱 앱입니다
+- Alpaca는 Ollama용 오픈소스 채팅 클라이언트 중 하나입니다. 웹 화면을 포함한 더 폭넓은 프런트엔드는 [Ollama 최고의 프런트엔드](/ko/prompt-bites/best-frontend-for-ollama)를, 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- **[Enchanted](https://github.com/gluonfield/enchanted)** — macOS, iOS, visionOS용 무료 오픈소스(Apache-2.0) 채팅 앱으로, 직접 호스팅한 Ollama 서버에만 연결합니다. Alpaca와 가장 비슷하지만 Apple 플랫폼용입니다. [Enchanted 리뷰](/ko/power-local-llm/enchanted-review)를 참고하세요.
+- **[Jan](https://jan.ai)** — Windows, macOS, Linux용 무료 오픈소스 데스크톱 채팅 앱으로, 자체 내장 모델 엔진에 더해 Ollama와 클라우드 API를 지원합니다. [Jan 리뷰](/ko/power-local-llm/jan-review)를 참고하세요.
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Windows, macOS, Linux용 무료 오픈소스 데스크톱 채팅 앱으로, 자체 로컬 추론 엔진을 포함합니다. 이 [리뷰](/ko/power-local-llm/gpt4all-review)는 최근 업스트림 업데이트를 2025년 5월 27일로 기록합니다.
+- **[Msty](https://msty.app)** — Windows, macOS, Linux용 데스크톱 채팅 앱으로, 무료 요금제가 있으며 Ollama와 여러 클라우드 서비스에 연결합니다. 오픈소스는 아닙니다. [Msty 리뷰](/ko/power-local-llm/msty-review)를 참고하세요.
+- 이 목록이 전부는 아닙니다. [로컬 AI 디렉터리](/ko/directory)에는 Alpaca 자체 항목을 포함해 정기적으로 갱신되는 전체 카탈로그가 있습니다.
+- Alpaca는 Ollama용 GUI인가요? Ollama와 무엇이 다른가요?
+- Ollama는 모델을 실행하고, Alpaca는 그 위의 그래픽 채팅 클라이언트입니다. 프로젝트 문서에 따르면 Alpaca는 찾아낸 Ollama를 실행하거나, 다른 곳에서 돌아가는 Ollama에 연결하거나, 클라우드 서비스를 쓸 수 있으며, GNOME 네이티브 창에서 모델 다운로드, 여러 채팅, 첨부, 가져오기·내보내기를 제공합니다.
+- 네. PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub, Flathub에서 계정 요구, 구독, 앱 내 구매를 찾지 못했습니다. 연결하는 클라우드 API 키는 해당 서비스에서 요금을 청구합니다.
+- Alpaca는 Windows나 macOS에서 실행되나요?
+- PromptQuorum은 2026년 12월 23일에 jeffser.com, GitHub README, Flathub에서 Windows나 macOS용 다운로드를 찾지 못했습니다. Alpaca는 aarch64와 x86_64용 Flatpak으로 배포되며, 프로젝트의 SECURITY.md는 공식 지원 방식이 Flatpak뿐이라고 밝힙니다.
+- Alpaca는 Ubuntu, Fedora 등 다른 Linux 배포판에서 쓸 수 있나요?
+- Alpaca의 설치 가이드는 Flatpak과 Flathub로 배포한다고 밝히므로, Flatpak과 Flathub 저장소가 켜진 배포판이라면 설치할 수 있습니다. Ubuntu에서는 Flathub 설정 가이드가 `sudo apt install flatpak`, Flathub 저장소 추가, 재시작을 안내하며, 그 뒤 `flatpak install flathub com.jeffser.Alpaca`를 실행합니다.
+- 꼭 그렇지는 않습니다. 문서에 따르면 Alpaca가 Ollama 설치를 찾았거나 Flatpak 확장 기능이 설치되어 있으면 Ollama (Managed) 인스턴스가 Ollama를 직접 실행하며, 이를 권장 인스턴스로 설명합니다. 직접 운영하는 Ollama 서버나 Ollama 클라우드에 연결할 수도 있습니다.
+- Alpaca에서 어떤 AI 백엔드가 동작하나요?
+- 주된 백엔드는 Ollama(관리형, 외부, 클라우드)입니다. 다른 서비스는 OpenAI 호환 인스턴스로 처리되며, 문서는 ChatGPT, Gemini, DeepSeek, Groq Cloud, Qwen을 테스트를 마치고 동작하는 것으로, 그 밖의 여러 서비스를 미테스트 또는 일관성 없는 것으로 표시합니다.
+- Alpaca의 채팅은 비공개이고 암호화되나요?
+- SECURITY.md에 따르면 채팅, 첨부, API 키, 베어러 토큰은 암호화되지 않은 SQLite3 파일에 로컬로 저장되며, Alpaca는 사용자 데이터나 사용 데이터를 업로드하지 않습니다. 클라우드 서비스로 보낸 메시지는 해당 서비스로 전달됩니다.
+- GPL-3.0입니다. 저장소의 COPYING 파일에는 GNU General Public License 3판이 들어 있고 Flathub 메타데이터에는 GPL-3.0-or-later로 표기되어 있으며, 둘 다 2026년 12월 23일에 읽었습니다. 일부 제3자 기사는 MIT 라이선스라고 쓰지만, PromptQuorum은 두 출처 어디에서도 MIT 라이선스를 찾지 못했습니다.
+- GitHub의 최신 릴리스는 2026년 8월 3일의 9.2.5이고, 저장소의 마지막 푸시는 2026년 10월 2일이며, 둘 다 2026년 12월 23일에 읽었습니다. 2026년 2월 19일부터 8월 3일 사이에 여섯 개 릴리스가 나왔습니다.
+- README의 번역자 표에는 2026년 12월 23일에 읽은 기준으로 24개 언어가 있지만 한국어 행은 없었습니다. 번역 표에 한국어가 없다는 점만 확인했으며, 실제 앱에서 한국어가 어떻게 표시되는지는 PromptQuorum이 직접 확인하지 않았습니다.
+- Alpaca를 프라이빗 AI 클라이언트로 소개하는 공식 프로젝트 페이지로, 기능, 라이선스, 개인정보 관련 설명이 있습니다(영어).
+- https://jeffser.com/alpaca/alpaca.html
+- 문서 색인: 설치 가이드, 빠른 시작, 패키징, 연동(영어).
+- https://jeffser.com/alpaca/sections/instances.html
+- Ollama (Managed, External, Cloud), OpenAI 호환 서비스, 로컬 음성·배경 제거 인스턴스(영어).
+- https://jeffser.com/alpaca/installation-guide.html
+- Flatpak과 Flathub 설치, 비공식 AUR, Nix, Snap 패키지(영어).
+- 소스 코드 저장소, README, 라이선스, 스타 수, 릴리스 기록(영어).
+- https://github.com/Jeffser/Alpaca/blob/main/SECURITY.md
+- 지원되는 패키징, 공식 배포 채널, 데이터 처리 관련 설명(영어).
+- 버전, 릴리스 노트, 크기, 면책 조항이 있는 주요 배포 페이지(영어).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.Ollama
+- Flathub의 Alpaca Ollama Instance
+- 관리형 Ollama 인스턴스를 추가하는 Flatpak 확장 기능(영어).
+- https://flathub.org/apps/com.jeffser.Alpaca.Plugins.AMD
+- Flathub의 Alpaca AMD Support
+- AMD GPU 가속을 위한 Flatpak 확장 기능(영어).
+- https://flathub.org/setup
+- Ubuntu 등에서 Flatpak과 Flathub를 켜는 방법(영어).
+- [로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그로, Alpaca 항목도 있습니다.
+- [Ollama 최고의 프런트엔드](/ko/prompt-bites/best-frontend-for-ollama) — 웹과 데스크톱 Ollama 프런트엔드를 더 폭넓게 비교합니다.
+- [Enchanted 리뷰](/ko/power-local-llm/enchanted-review) — macOS, iOS, visionOS용 무료 오픈소스(Apache-2.0) Ollama 채팅 앱.
+- [Jan 리뷰](/ko/power-local-llm/jan-review) — 자체 내장 모델 엔진을 갖춘 무료 오픈소스 데스크톱 채팅 앱.
+- [GPT4All 리뷰](/ko/power-local-llm/gpt4all-review) — 자체 로컬 추론 엔진을 포함한 무료 오픈소스 데스크톱 채팅 앱.

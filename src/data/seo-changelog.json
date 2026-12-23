@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -23910,7 +23910,7 @@
   },
   {
     "id": "a2eca726-3b11-4465-b7c7-554090cc23c2",
-    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents-2026",
     "date": "2026-11-02T20:47:28.815Z",
     "fields": [
       {
@@ -24417,7 +24417,7 @@
   },
   {
     "id": "a493eec5-d143-4881-9149-03b158de02ca",
-    "slug": "/power-local-llm/best-rag-tools-for-business-documents",
+    "slug": "/power-local-llm/best-rag-tools-for-business-documents-2026",
     "date": "2026-11-03T04:59:50.971Z",
     "fields": [
       {
@@ -127933,6 +127933,210 @@
       "clicks": 6,
       "ctr": 0.00718562874251497,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "679f27aa-af46-40e5-ada4-2df1046cba4b",
+    "slug": "/local-llms/apple-silicon-whisper-metal-benchmark",
+    "date": "2026-12-23T03:31:41.862Z",
+    "fields": [
+      {
+        "field": "metaDescription.en",
+        "old": "Whisper on Mac: Metal GPU benchmarks M1–M5, setup, real-time transcription. Large-v3 runs 10× real-time on M5 Pro. Core ML guide.",
+        "new": "Whisper on Mac: indicative Metal GPU speeds for M1–M5, whether an M1 MacBook can run it, whisper.cpp setup, Core ML, MLX Whisper and real-time use."
+      },
+      {
+        "field": "seoTitle.ja",
+        "old": "Apple Silicon Whisper 2026：Metal ベンチマーク",
+        "new": "Apple Silicon Whisper 速度 2026"
+      },
+      {
+        "field": "seoTitle.ko",
+        "old": "Apple Silicon Whisper STT 2026: Metal 벤치마크 M1–M5",
+        "new": "Apple Silicon Whisper 속도 2026"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: whisper.cpp v1.9.6 build and commands, Apple Mac mini/Studio facts and local prices, cloud prices read 2026-12-23, speed figures labelled indicative, new backends section (MLX Whisper, WhisperKit, faster-whisper), new FAQ for the M1 MacBook query; meta rewritten around the M1 MacBook and backend queries; ja/zh/ko/ar seoTitle shortened to budget",
+    "queries": [
+      "whisper apple silicon",
+      "can m1 macbook pro run whisper",
+      "metal benchmarks",
+      "whisper performance",
+      "whisper mac gpu"
+    ],
+    "baseline": {
+      "position": 9.89,
+      "impressions": 3360,
+      "clicks": 15,
+      "ctr": 0.004464285714285714,
+      "period": "28d 2026-11-26..2026-12-23 (en; 90d query ladder for per-query data)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2aa335d3-ac7f-4457-94a1-1d0c91fc14b4",
+    "slug": "/power-local-llm/openwork-review",
+    "date": "2026-12-23T03:47:46.192Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "OpenWork is a free desktop AI agent app built on OpenCode that works with your own model keys or Ollama. License, pricing, privacy and limits explained.",
+        "new": "OpenWork is a free MIT desktop AI agent app built on OpenCode, using your own model keys or Ollama. License, pricing, privacy, safety and limits explained."
+      },
+      {
+        "field": "faq",
+        "old": "4 FAQs",
+        "new": "9 FAQs (safe/legit, OpenAI, OpenCode, GitHub, Cloud added)"
+      }
+    ],
+    "reason": "Refresh: v0.18.83 facts, Enterprise price, privacy recipients, safe/legit, OpenAI, OpenCode, GitHub and Cloud FAQs; GSC page 28d: top queries are brand variants of openwork",
+    "queries": [
+      "openwork",
+      "openwork ai",
+      "openwork github",
+      "is openwork safe",
+      "is openwork legit",
+      "openwork openai",
+      "openwork cloud",
+      "openwork vs opencode"
+    ],
+    "baseline": {
+      "position": 8.83,
+      "impressions": 3934,
+      "clicks": 9,
+      "ctr": 0.002287747839349263,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8a738bfa-8788-4f33-abf2-23ec1737c604",
+    "slug": "power-local-llm/pyvideotrans-review",
+    "date": "2026-12-23T03:52:29.079Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "pyVideoTrans translates and dubs videos with local or cloud engines for free. Platforms, install steps, GPU needs, license, privacy and unverified points.",
+        "new": "pyVideoTrans download and setup: free GPL-3.0 video translator and AI dubber for Windows, Mac and Linux. GitHub source, online or local engines, privacy."
+      },
+      {
+        "field": "seoTitle-de",
+        "old": "pyVideoTrans im Test: Videoübersetzer und Dubbing",
+        "new": "pyVideoTrans Rezension: Videoübersetzer und Dubbing"
+      },
+      {
+        "field": "seoTitle-fr",
+        "old": "Test de pyVideoTrans : traducteur vidéo et doublage",
+        "new": "Avis sur pyVideoTrans : traducteur vidéo et doublage"
+      },
+      {
+        "field": "body+faq+sources",
+        "old": "version 4.19, 5 FAQ, checked-stamps, we-heading, leads 52-61 words",
+        "new": "version 4.21, 9 FAQ (online, lip-sync, languages, download), read-forms 23 Dec 2026, VideoLingo+SmartSub alternatives, AMD/Intel/Apple rows, leads <=49 words, de+fr heroes regenerated"
+      }
+    ],
+    "reason": "batch4 refresh: v4.21, read-form sources, new FAQs (online, lip-sync, languages, download), meta rewritten for download/github/mac/online brand intent, DE/FR Rezension/Avis titles",
+    "queries": [
+      "pyvideotrans",
+      "pyvideotrans download",
+      "pyvideotrans online",
+      "pyvideotrans github",
+      "pyvideotrans mac"
+    ],
+    "baseline": {
+      "position": 10.11,
+      "impressions": 1059,
+      "clicks": 8,
+      "ctr": 0.007554296506137866,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8e5fbe00-7528-4859-992f-f2713f25581d",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.372Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Alpaca is a free, open-source (GPL-3.0) GNOME desktop chat client for Ollama, Linux only. Install via Flathub, features, privacy, and alternatives.",
+        "new": "Alpaca is a free, open-source Flatpak chat app for Ollama and cloud APIs on the GNOME desktop (GPL-3.0, GTK4). Features, privacy notes, alternatives."
+      }
+    ],
+    "reason": "Full refresh from primary sources read 2026-12-23; EN meta now names Flatpak/GNOME up front (queries alpaca flatpak, alpaca linux were grade B/C)",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9225906-5ce9-49ea-b9f7-74c137c829f1",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.495Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Alpaca Review: GNOME Chat Client for Ollama",
+        "new": "Alpaca Review: GNOME Desktop Chat Client for Ollama"
+      }
+    ],
+    "reason": "Title: 'Linux only' removed, wording matches the refreshed page",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9479348-2dc2-4a49-9166-ca1d63b327f1",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.616Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQ entries",
+        "new": "9 FAQ entries: GUI vs Ollama, free, Windows/macOS, Ubuntu/Fedora, separate Ollama, backends, privacy, licence, updates"
+      }
+    ],
+    "reason": "FAQ 5 to 9 (EN) closing gaps for alpaca gui, alpaca ubuntu, alpaca linux, alpaca flatpak, MIT-vs-GPL licence, privacy",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
     },
     "deployedAt": null
   },

@@ -61,6 +61,10 @@
       "reason": "All dollar amounts are ElevenLabs plan prices (Free, Starter, Creator, Pro, Scale, Business) billed by the vendor in USD and shown in USD on its pricing page and on the localized de and ja pricing pages (read 2026-12-23), plus the $0 price of open model weights; no hardware or retail prices.",
       "date": "2026-12-23"
     },
+    "src/lib/power-local-llm/articles/openwork-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD SaaS plan and add-on prices from the maker (OpenWork Cloud Team, Enterprise, Cloud Computer and models add-ons, billed by Different AI, Inc. in US dollars); no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
     "src/lib/power-local-llm/articles/best-rag-tools-for-business-documents.ts": {
       "reason": "All dollar amounts are vendor-billed USD prices: AnythingLLM Cloud at 50 and 99 USD per month and Dify Cloud at 590 and 1,590 USD per workspace per year, billed by the vendors in USD only; no hardware, shop or retail prices.",
       "date": "2026-12-23"
