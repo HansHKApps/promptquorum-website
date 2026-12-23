@@ -2654,6 +2654,21 @@
     "urlSlug": "photonix-review",
     "url": "/power-local-llm/photonix-review"
   },
+  "subwave": {
+    "cluster": "power-local-llm",
+    "urlSlug": "subwave-review",
+    "url": "/power-local-llm/subwave-review"
+  },
+  "penecho": {
+    "cluster": "power-local-llm",
+    "urlSlug": "penecho-review",
+    "url": "/power-local-llm/penecho-review"
+  },
+  "meme-search": {
+    "cluster": "power-local-llm",
+    "urlSlug": "meme-search-review",
+    "url": "/power-local-llm/meme-search-review"
+  },
   "lingarr": {
     "cluster": "power-local-llm",
     "urlSlug": "lingarr-review",

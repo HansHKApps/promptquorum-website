@@ -651,6 +651,9 @@ import { article as a_rowboat_review } from './articles/rowboat-review'
 import { article as a_pyvideotrans_review } from './articles/pyvideotrans-review'
 import { article as a_snapotter_review } from './articles/snapotter-review'
 import { article as a_photonix_review } from './articles/photonix-review'
+import { article as a_subwave_review } from './articles/subwave-review'
+import { article as a_penecho_review } from './articles/penecho-review'
+import { article as a_meme_search_review } from './articles/meme-search-review'
 import { article as a_lingarr_review } from './articles/lingarr-review'
 import { article as a_weknora_review } from './articles/weknora-review'
 import { article as a_pandawiki_review } from './articles/pandawiki-review'
@@ -1354,6 +1357,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'pyvideotrans-review':                                 a_pyvideotrans_review,
   'snapotter-review': a_snapotter_review,
   'photonix-review': a_photonix_review,
+  'subwave-review': a_subwave_review,
+  'penecho-review': a_penecho_review,
+  'meme-search-review': a_meme_search_review,
   'lingarr-review': a_lingarr_review,
   'weknora-review': a_weknora_review,
   'pandawiki-review': a_pandawiki_review,

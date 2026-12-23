@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 482,
+    "totalCount": 484,
     "capped": true
   },
   "llama.cpp": {
@@ -5696,7 +5696,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 265,
+    "totalCount": 266,
     "capped": true
   },
   "Piper TTS": {
@@ -9116,7 +9116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 37,
+    "totalCount": 38,
     "capped": true
   },
   "MaxKB": {
@@ -11175,6 +11175,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "subwave-review",
+        "title": "SUB/WAVE Review: Personal Radio With an AI DJ",
+        "url": "/power-local-llm/subwave-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voicestudio-review",
         "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
         "url": "/power-local-llm/voicestudio-review",
@@ -11212,17 +11220,9 @@
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "codepilot-review",
-        "title": "CodePilot Review: Multi-Model AI Agent Desktop Client",
-        "url": "/power-local-llm/codepilot-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 50,
+    "totalCount": 51,
     "capped": true
   },
   "FluidVoice": {
@@ -21295,6 +21295,56 @@
     "totalCount": 1,
     "capped": false
   },
+  "SUB/WAVE": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "subwave-review",
+        "title": "SUB/WAVE Review: Personal Radio With an AI DJ",
+        "url": "/power-local-llm/subwave-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "PenEcho": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "penecho-review",
+        "title": "PenEcho Review: Agent Workspace With an AI Canvas",
+        "url": "/power-local-llm/penecho-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Meme Search": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "meme-search-review",
+        "title": "Meme Search Review: Self-Hosted Image Search With Local AI",
+        "url": "/power-local-llm/meme-search-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Lingarr": {
     "articles": [
       {
@@ -21384,9 +21434,17 @@
         "url": "/power-local-llm/docspell-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "TaxHacker": {
@@ -21412,9 +21470,17 @@
         "url": "/power-local-llm/morphic-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Cindy": {
