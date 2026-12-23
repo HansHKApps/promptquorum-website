@@ -22,9 +22,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Model Context Protocol (MCP) is the missing layer between a local Ollama model and the rest of your machine. With one config file and a tool-calling model, the same agent can query a Postgres database, read and write files in a sandboxed directory, drive a headless browser, and open GitHub pull requests — the model and the servers run on your laptop, and only the browser and GitHub servers touch the network. Ollama has no built-in MCP client (PromptQuorum found no MCP page or setting in the Ollama docs it read on 23 December 2026), so this guide uses a client (Goose) to bridge the two, with install steps and config that match the current Goose docs, servers that are still maintained, and a security model that does not assume you trust the model.',
     metaDescription:
-      'Ollama has no built-in MCP client. Pair it with Goose to reach files, Postgres, a browser and GitHub, with working config and safe permissions.',
+      'Ollama\'s docs, read on 23 December 2026, show no MCP client. Pair it with Goose for files, Postgres, a browser and GitHub, with narrowly scoped access.',
     twitterDescription:
-      'Ollama has no built-in MCP client; Goose or another client does the work. Working config, the maintained servers (and the archived ones to avoid), and a security model that does not trust the model.',
+      'Ollama\'s docs read on 23 December 2026 show no MCP client; Goose or another client does the work. Working config, the maintained servers (and the archived ones to avoid), and a security model that does not trust the model.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local llm mcp',
     ],
     leadAnswerBlock:
-      '**Ollama has no built-in MCP client, so an MCP client such as Goose connects it to servers for files, Postgres, a browser and GitHub. Use a tool-calling model with at least 64,000 tokens of context, scope each server narrowly, and approve every write by hand.**',
+      '**Ollama\'s docs, read on 23 December 2026, show no MCP client, so a client such as Goose connects it to servers for files, Postgres, a browser and GitHub. Use a tool-calling model with 64,000+ tokens of context, scope each server narrowly, and approve every write by hand.**',
     quickAnswerTop: {
       en: {
         question: 'Can I run AI agents locally with MCP and Ollama?',
@@ -171,7 +171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'The reference servers for SQLite, PostgreSQL, Puppeteer and GitHub were moved to the `servers-archived` repository and are no longer maintained. The npm packages for PostgreSQL, Puppeteer and GitHub are marked "no longer supported", and the SQLite server (a Python package, last released in April 2025) gets no fixes either. Use the maintained servers in this table, and read the code of any server that needs credentials.',
+            text: 'The reference servers for SQLite, PostgreSQL, Puppeteer and GitHub were moved to the `servers-archived` repository and are no longer maintained. The npm packages for PostgreSQL, Puppeteer and GitHub are marked deprecated on npm ("Archived and unmaintained; no security guarantees", read 23 December 2026), and the SQLite server (a Python package, last released in April 2025) gets no fixes either. Use the maintained servers in this table, and read the code of any server that needs credentials.',
           },
         ],
       },
@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Never allow-list `/` or your home directory. Create a dedicated `agent-workspace` folder, put copies of the files you want the agent to touch in there, and let it operate only inside that folder. If the agent goes wrong, the blast radius stops at one directory.',
+            text: 'Never allow-list `/` or your home directory. Create a dedicated `agent-workspace` folder, put copies of the files you want the agent to touch in there, and let it operate only inside that folder. If the agent goes wrong through this server, the damage stays in that directory; other servers you add have their own reach.',
           },
         ],
       },
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Create the Postgres role once and never give the agent anything else: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Then add a `statement_timeout = 30s` to the role. The agent cannot write, cannot drop, and cannot run forever.',
+            text: 'Create the Postgres role once and never give the agent anything else: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Then add a `statement_timeout = 30s` to the role. With these grants the role has no write or drop rights, and each statement stops after 30 seconds, as long as the agent connects only through this role.',
           },
         ],
       },
@@ -286,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The browser server is the most powerful and the most dangerous of the four.** It launches a real browser and exposes navigation, clicks, form-fills, and screenshots — i.e. it can do anything you can do in a browser, including submitting forms.',
         items: [
-          '**Which server:** use Microsoft\'s `@playwright/mcp` (`npx @playwright/mcp@latest`). The old `@modelcontextprotocol/server-puppeteer` is marked "no longer supported", and no `@modelcontextprotocol/server-playwright` package exists on npm.',
+          '**Which server:** use Microsoft\'s `@playwright/mcp` (`npx @playwright/mcp@latest`). The old `@modelcontextprotocol/server-puppeteer` is marked deprecated on npm ("Archived and unmaintained; no security guarantees", read 23 December 2026), and a PromptQuorum npm registry lookup on 23 December 2026 returned 404 for `@modelcontextprotocol/server-playwright`.',
           '**Tools exposed:** `browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_fill_form`, `browser_evaluate` (run JavaScript), `browser_take_screenshot`, `browser_tabs`, `browser_wait_for`. The model reads the page through `browser_snapshot` (an accessibility snapshot, which Playwright MCP recommends over screenshots for taking actions) and uses screenshots only to look.',
           '**Latency and context:** a real browser session is slower than a file read, and page snapshots are large, so a multi-step browse uses far more context than a file task. Set the context to at least 64000 tokens and check `ollama ps`.',
           '**Profile:** Playwright MCP keeps a persistent browser profile by default, so logins and cookies stay between sessions; the `--isolated` flag keeps the profile in memory only. The server has dozens of tools (cookies, storage, tracing and more) and each adds to the tool list the model reads. Its README notes that coding agents increasingly favour a CLI with skills over MCP for token efficiency, and keeps MCP for persistent state and long-running loops.',
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The GitHub server turns natural-language repo work into API calls.** It is the simplest of the four to configure and the easiest to scope tightly via personal access token (PAT) permissions.',
         items: [
-          '**Install:** use GitHub\'s official `github/github-mcp-server`, run from its Docker image (`ghcr.io/github/github-mcp-server`, version 2.4.2 published 22 December 2026) with a PAT in the `GITHUB_PERSONAL_ACCESS_TOKEN` env var (the token takes precedence over the OAuth login the server also offers). The old `@modelcontextprotocol/server-github` npm package is marked "no longer supported"; do not use it for new setups.',
+          '**Install:** use GitHub\'s official `github/github-mcp-server`, run from its Docker image (`ghcr.io/github/github-mcp-server`, version 2.4.2 published 22 December 2026) with a PAT in the `GITHUB_PERSONAL_ACCESS_TOKEN` env var (the token takes precedence over the OAuth login the server also offers). The old `@modelcontextprotocol/server-github` npm package is marked deprecated on npm ("Archived and unmaintained; no security guarantees", read 23 December 2026); do not use it for new setups.',
           '**Tools exposed:** `search_repositories`, `get_file_contents`, `create_or_update_file`, `create_pull_request`, `list_issues`, `issue_read`, `issue_write` (it replaced the older `create_issue`), `add_issue_comment`, `merge_pull_request`, plus many more. The full surface is large.',
           '**Read-only mode:** start the server with `--read-only` (or set `GITHUB_READ_ONLY=1` for the Docker image) to hide the write tools. Its lockdown mode is a best-effort content filter against prompt injection; the docs say it is not an authorization boundary.',
           '**Scope the PAT.** Use a fine-grained PAT scoped to specific repos with the minimum permissions required (Read for browsing, Write for PR/issue creation). Do not use a classic PAT with `repo` for an experimental agent.',
@@ -326,13 +326,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The right mental model is "the LLM is an untrusted intern with the keys you give it".** Capabilities come from the servers and the surfaces you allow-list — not from the model\'s judgment.',
         items: [
-          '**Sandbox the filesystem server to one directory.** Never `~` or `/`. Pick a `agent-workspace/` folder and put copies of the files the agent needs to touch in there. If the agent goes wrong, the worst case is one folder.',
-          '**Run database servers read-only by default.** A dedicated `agent_ro` role with `SELECT`-only grants and a 30-second statement timeout removes a class of incidents entirely.',
+          '**Sandbox the filesystem server to one directory.** Never `~` or `/`. Pick a `agent-workspace/` folder and put copies of the files the agent needs to touch in there. If the agent goes wrong through this server, the damage stays in that folder; other servers you add have their own reach.',
+          '**Run database servers read-only by default.** A dedicated `agent_ro` role with `SELECT`-only grants and a 30-second statement timeout rules out accidental writes through that role (it does not stop a leak of what the role can read).',
           '**Gate every write or shell tool behind explicit approval.** The MCP specification says there SHOULD always be a human in the loop with the ability to deny tool invocations. Goose, Cline and Continue.dev each support per-tool approval rules. Allow read tools by default; require approval for `write_file`, `edit_file`, `execute_command`, `create_pull_request`, and any browser action that submits forms.',
           '**Check the logs.** The MCP specification says clients SHOULD log tool usage, but how much your client records varies, so check what yours writes before you rely on it. After a long session, scan the log for actions you did not expect.',
           '**Token-scope third-party access narrowly.** GitHub PATs scoped to two test repos. Postgres roles read-only. Browser sessions without credentials. The model will eventually try things you did not anticipate; the limits on what it can do should not depend on the model getting it right.',
           '**Treat everything the agent reads as untrusted input.** A web page, an issue or a file can contain instructions aimed at the model (prompt injection). You cannot limit what the agent reads, so limit what it can do: read-only flags, narrow tokens and approval for every write.',
-          '**Air-gap the agent for sensitive data work.** Disable network access on the host while running the agent (or use a network namespace) when working with private data. The local stack already has nothing leaving the machine, but defense-in-depth catches mistakes in third-party servers.',
+          '**Air-gap the agent for sensitive data work.** Disable network access on the host while running the agent (or use a network namespace) when working with private data. The local stack can keep data on the machine unless a server such as the browser, GitHub or Ollama web search opens a connection, and defense-in-depth catches mistakes in third-party servers.',
           '**Treat MCP server selection like any dependency choice.** The README of the maintained reference servers calls them educational reference implementations, not production-ready, and many third-party servers are unmaintained. LM Studio\'s docs say: never install MCPs from untrusted sources. Read a server\'s code before installing one that needs credentials.',
         ],
         callouts: [
@@ -354,7 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Layer': 'Servers', 'Claude Desktop': 'Same MCP servers', 'Local Ollama + Goose': 'Same MCP servers' },
           { 'Layer': 'Protocol', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Local Ollama + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Layer': 'Cost per request', 'Claude Desktop': 'Per-token API spend', 'Local Ollama + Goose': '$0 API fees; hardware and power are yours' },
-          { 'Layer': 'Privacy', 'Claude Desktop': 'Conversation goes to Anthropic by default', 'Local Ollama + Goose': 'Stays on the machine' },
+          { 'Layer': 'Privacy', 'Claude Desktop': 'Conversation goes to Anthropic by default', 'Local Ollama + Goose': 'Can stay on the machine; web servers use the network' },
           { 'Layer': 'Rate limits', 'Claude Desktop': 'API rate limits apply', 'Local Ollama + Goose': 'Limited only by hardware throughput' },
           { 'Layer': 'Tool-call quality', 'Claude Desktop': 'Depends on the Claude model', 'Local Ollama + Goose': 'Depends on the local model; test your own' },
           { 'Layer': 'Internet required', 'Claude Desktop': 'Yes', 'Local Ollama + Goose': 'Only if a server itself fetches (e.g. browser)' },
@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B (`gemma4:31b`)** — a 19–20 GB download with a 256K context window and the `tools` tag. That leaves little room for a 64000-token context on a 24 GB GPU, so check `ollama ps`. PromptQuorum has not benchmarked its chained tool calls; see the tool-calling comparison linked below.',
           '**GLM-4.7 Flash (`glm-4.7-flash`)** — a 19 GB download with a 198K context window and the `tools` tag.',
-          '**Qwen3.6 27B (`qwen3.6:27b`)** — about 18–19 GB, 256K context, `tools` tag. **Qwen3.8 27B (`qwen3.8`, 27b size)** is newer in the Ollama library with the same size class, context and tag; PromptQuorum has not tested it with MCP. **Qwen3 32B (`qwen3:32b`)** and **Qwen3-Coder 30B (`qwen3-coder:30b`)** are about 19 GB with 256K context and the `tools` tag; the Coder variant is aimed at code-shaped agent work.',
+          '**Qwen3.6 27B (`qwen3.6:27b`)** — about 18–19 GB, 256K context, `tools` tag. **Qwen3.8 27B (`qwen3.8`, 27b size)** is newer in the Ollama library with the same size class, context and tag; PromptQuorum has not tested it with MCP. **Qwen3 32B (`qwen3:32b`)** is about 20 GB with a 40K context window, below the 64,000 tokens Ollama\'s docs recommend for agents; **Qwen3-Coder 30B (`qwen3-coder:30b`)** is about 19 GB with 256K context. Both carry the `tools` tag, and the Coder variant is aimed at code-shaped agent work.',
           '**gpt-oss 20B (`gpt-oss:20b`)** — a 14 GB download with a 128K context window and the `tools` tag, the smallest download in this list. **Llama 3.3 70B (`llama3.3:70b`)** — a 43 GB download with 128K context and the `tools` tag; use it only if your hardware has more than 43 GB of GPU or unified memory plus room for the context.',
           '**Check the tag before you pull:** Ollama labels tool-capable models with `tools` on their library page. Third-party MCP guides report malformed or skipped tool calls from very small models; if a small model stalls, try a larger tagged model before you change the client.',
           'For structured prompting techniques that improve tool-call quality on any model, see [chain-of-thought prompting](/prompt-engineering/chain-of-thought-prompting).',
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mistake 5: leaving Ollama on its default context.** The default is 4k below 24 GiB of VRAM, and Ollama\'s docs recommend at least 64000 tokens for agents, web search and coding tools. Browser snapshots are large, so browser work needs the context most. Set `OLLAMA_CONTEXT_LENGTH` and check `ollama ps`.',
           '**Mistake 6: assuming the agent has judgment.** It does not. The model has no concept of "this is the production database" or "this PR will deploy". Permissions are your only barrier.',
           '**Mistake 7: installing every reference server up front.** More tools = larger system prompt = slower and less reliable tool selection. Start with `filesystem`. Add the others only when you have a workflow that needs them.',
-          '**Mistake 8: installing archived reference servers from old tutorials.** The npm packages `@modelcontextprotocol/server-postgres`, `-puppeteer` and `-github` are marked "no longer supported" and the SQLite server is archived. Some older guides also name npm packages that do not exist (`server-sqlite`, `server-playwright`). Use the maintained servers named above.',
+          '**Mistake 8: installing archived reference servers from old tutorials.** The npm packages `@modelcontextprotocol/server-postgres`, `-puppeteer` and `-github` are marked deprecated on npm ("Archived and unmaintained; no security guarantees", read 23 December 2026) and the SQLite server is archived. Some older guides also name npm packages (`server-sqlite`, `server-playwright`); a PromptQuorum npm registry lookup on 23 December 2026 returned 404 for the `@modelcontextprotocol/` names of both. Use the maintained servers named above.',
           '**Mistake 9: putting MCP config into Ollama.** PromptQuorum found no MCP setting in the Ollama docs it read on 23 December 2026. Servers are configured in the client (Goose `extensions`, Cline or Continue.dev MCP settings).',
           '**Mistake 10: no proof that the tool ran.** A model can answer from memory and look right. Put a value only in a file and ask for it (Step 6) before you trust a setup.',
         ],
@@ -464,7 +464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does MCP work on Windows?',
-            a: 'Yes. Ollama, Goose, Cline, Continue.dev, and LM Studio all run on Windows. MCP servers run as Node.js or Python subprocesses; both runtimes are fully supported on Windows. The only platform-specific edge is path handling — use forward slashes in config or escape backslashes properly. Otherwise the experience is identical to macOS and Linux.',
+            a: 'Yes. Ollama, Goose, Cline, Continue.dev, and LM Studio all run on Windows. MCP servers run as Node.js or Python subprocesses; Node.js lists Windows x64 as a Tier 1 platform (Node.js BUILDING.md, read 23 December 2026) and the Python docs have a guide for using Python on Windows. A common platform-specific edge is path handling — use forward slashes in config or escape backslashes properly. Individual servers can still behave differently on Windows, so test each one.',
           },
           {
             q: 'How do I sandbox MCP tool calls?',
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which official MCP servers are archived, and what replaces them?',
-            a: 'The reference servers for SQLite, PostgreSQL, Puppeteer and GitHub (among others) were moved to the `servers-archived` repository and are no longer maintained; their npm packages (where they exist) are marked "no longer supported" and get no security fixes. Maintained replacements: GitHub\'s official `github/github-mcp-server` for GitHub, Microsoft\'s `@playwright/mcp` for browser automation, and `postgres-mcp` (Crystal DBA) in restricted mode for Postgres. For SQLite there is no maintained official server, so use a copy of the file with the archived server or load the data into Postgres. The filesystem server remains an actively maintained reference server.',
+            a: 'The reference servers for SQLite, PostgreSQL, Puppeteer and GitHub (among others) were moved to the `servers-archived` repository and are no longer maintained; their npm packages (where they exist) are marked deprecated on npm ("Archived and unmaintained; no security guarantees", read 23 December 2026) and get no security fixes. Maintained replacements: GitHub\'s official `github/github-mcp-server` for GitHub, Microsoft\'s `@playwright/mcp` for browser automation, and `postgres-mcp` (Crystal DBA) in restricted mode for Postgres. For SQLite there is no maintained official server, so use a copy of the file with the archived server or load the data into Postgres. The filesystem server remains an actively maintained reference server.',
           },
         ],
       },
@@ -541,9 +541,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Model Context Protocol (MCP) ist die fehlende Schicht zwischen einem lokalen Ollama-Modell und dem Rest Ihres Rechners. Mit einer einzigen Konfigurationsdatei und einem Tool-Calling-Modell kann derselbe Agent eine Postgres-Datenbank abfragen, Dateien in einem isolierten Verzeichnis lesen und schreiben, einen Headless-Browser steuern und GitHub Pull Requests öffnen — das Modell und die Server laufen auf Ihrem Laptop, nur der Browser- und der GitHub-Server greifen auf das Netzwerk zu. Ollama hat keinen eingebauten MCP-Client (in den Ollama-Dokumenten, die PromptQuorum am 23. Dezember 2026 gelesen hat, fand sich keine MCP-Seite und keine MCP-Einstellung), deshalb nutzt dieser Leitfaden einen Client (Goose) als Brücke: mit Installationsschritten und Konfiguration, die zur aktuellen Goose-Dokumentation passen, mit Servern, die noch gepflegt werden, und mit einem Sicherheitsmodell, das nicht davon ausgeht, dass Sie dem Modell vertrauen.',
     metaDescription:
-      'Ollama hat keinen eingebauten MCP-Client. Mit Goose lokale KI an Dateien, Postgres, Browser und GitHub anbinden: Config, gepflegte Server, sichere Rechte.',
+      'Ollama-Doku (gelesen am 23. Dezember 2026): kein MCP-Client. Mit Goose lokale KI an Dateien, Postgres, Browser und GitHub anbinden, Rechte eng gefasst.',
     twitterDescription:
-      'Ollama hat keinen eingebauten MCP-Client; Goose oder ein anderer Client übernimmt das. Funktionierende Config, die gepflegten Server (und die archivierten, die Sie meiden sollten) und ein Sicherheitsmodell, das dem Modell nicht vertraut.',
+      'Die am 23. Dezember 2026 gelesene Ollama-Doku nennt keinen MCP-Client; Goose oder ein anderer Client übernimmt das. Funktionierende Config, die gepflegten Server (und die archivierten, die Sie meiden sollten) und ein Sicherheitsmodell, das dem Modell nicht vertraut.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'plattformen lokale ki agenten mcp',
     ],
     leadAnswerBlock:
-      '**Ollama hat keinen eingebauten MCP-Client. Ein MCP-Client wie Goose verbindet es mit Servern für Dateien, Postgres, Browser und GitHub. Nutzen Sie ein Tool-Calling-Modell mit mindestens 64.000 Tokens Kontext, beschränken Sie jeden Server eng und genehmigen Sie jede Schreibaktion selbst.**',
+      '**Die am 23. Dezember 2026 gelesene Ollama-Doku nennt keinen MCP-Client; ein Client wie Goose verbindet Ollama mit Servern für Dateien, Postgres, Browser und GitHub. Nutzen Sie ein Tool-Calling-Modell mit mindestens 64.000 Tokens Kontext, beschränken Sie jeden Server eng und genehmigen Sie jede Schreibaktion selbst.**',
     quickAnswerTop: {
       de: {
         question: 'Kann ich KI-Agenten lokal mit MCP und Ollama betreiben?',
@@ -691,7 +691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Die Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub wurden in das Repository `servers-archived` verschoben und werden nicht mehr gepflegt. Die npm-Pakete für PostgreSQL, Puppeteer und GitHub sind als „no longer supported" markiert, und auch der SQLite-Server (ein Python-Paket, zuletzt im April 2025 veröffentlicht) erhält keine Korrekturen. Nutzen Sie die gepflegten Server aus dieser Tabelle und lesen Sie den Code jedes Servers, der Zugangsdaten braucht.',
+            text: 'Die Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub wurden in das Repository `servers-archived` verschoben und werden nicht mehr gepflegt. Die npm-Pakete für PostgreSQL, Puppeteer und GitHub sind auf npm als veraltet markiert („Archived and unmaintained; no security guarantees“, gelesen am 23. Dezember 2026), und auch der SQLite-Server (ein Python-Paket, zuletzt im April 2025 veröffentlicht) erhält keine Korrekturen. Nutzen Sie die gepflegten Server aus dieser Tabelle und lesen Sie den Code jedes Servers, der Zugangsdaten braucht.',
           },
         ],
       },
@@ -774,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Allow-listen Sie niemals `/` oder Ihr Home-Verzeichnis. Erstellen Sie einen dedizierten `agent-workspace`-Ordner, legen Sie Kopien der Dateien hinein, die der Agent berühren soll, und lassen Sie ihn nur in diesem Ordner arbeiten. Wenn der Agent etwas falsch macht, stoppt der Schaden bei einem Verzeichnis.',
+            text: 'Allow-listen Sie niemals `/` oder Ihr Home-Verzeichnis. Erstellen Sie einen dedizierten `agent-workspace`-Ordner, legen Sie Kopien der Dateien hinein, die der Agent berühren soll, und lassen Sie ihn nur in diesem Ordner arbeiten. Wenn der Agent über diesen Server etwas falsch macht, bleibt der Schaden in diesem Verzeichnis; andere Server, die Sie ergänzen, haben ihre eigene Reichweite.',
           },
         ],
       },
@@ -796,7 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Erstellen Sie die Postgres-Rolle einmal und geben Sie dem Agenten nichts darüber hinaus: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Setzen Sie dann `statement_timeout = 30s` für die Rolle. Der Agent kann nicht schreiben, nicht droppen und nicht ewig laufen.',
+            text: 'Erstellen Sie die Postgres-Rolle einmal und geben Sie dem Agenten nichts darüber hinaus: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Setzen Sie dann `statement_timeout = 30s` für die Rolle. Mit diesen Grants hat die Rolle weder Schreib- noch Drop-Rechte, und jedes Statement endet nach 30 Sekunden, solange der Agent nur über diese Rolle verbindet.',
           },
         ],
       },
@@ -806,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Der Browser-Server ist der mächtigste und der gefährlichste der vier.** Er startet einen echten Browser und stellt Navigation, Klicks, Formularausfüllen und Screenshots bereit — also kann er alles tun, was Sie in einem Browser tun können, einschließlich Formulare absenden.',
         items: [
-          '**Welcher Server:** Nutzen Sie `@playwright/mcp` von Microsoft (`npx @playwright/mcp@latest`). Der alte `@modelcontextprotocol/server-puppeteer` ist als „no longer supported" markiert, und ein Paket `@modelcontextprotocol/server-playwright` existiert auf npm nicht.',
+          '**Welcher Server:** Nutzen Sie `@playwright/mcp` von Microsoft (`npx @playwright/mcp@latest`). Der alte `@modelcontextprotocol/server-puppeteer` ist auf npm als veraltet markiert („Archived and unmaintained; no security guarantees“, gelesen am 23. Dezember 2026), und eine Abfrage der npm-Registry durch PromptQuorum am 23. Dezember 2026 lieferte für `@modelcontextprotocol/server-playwright` einen 404.',
           '**Bereitgestellte Tools:** `browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_fill_form`, `browser_evaluate` (JavaScript ausführen), `browser_take_screenshot`, `browser_tabs`, `browser_wait_for`. Das Modell liest die Seite über `browser_snapshot` (ein Accessibility-Snapshot, den Playwright MCP für Aktionen gegenüber Screenshots empfiehlt) und nutzt Screenshots nur zum Ansehen.',
           '**Latenz und Kontext:** Eine echte Browser-Session ist langsamer als ein Dateizugriff, und Seiten-Snapshots sind groß; ein mehrstufiger Browse-Vorgang braucht daher weit mehr Kontext als eine Dateiaufgabe. Setzen Sie den Kontext auf mindestens 64.000 Tokens und prüfen Sie `ollama ps`.',
           '**Profil:** Playwright MCP nutzt standardmäßig ein persistentes Browser-Profil, Logins und Cookies bleiben also zwischen Sessions erhalten; das Flag `--isolated` hält das Profil nur im Speicher. Der Server hat Dutzende Tools (Cookies, Storage, Tracing und mehr), und jedes erweitert die Tool-Liste, die das Modell liest. Seine README merkt an, dass Coding-Agenten für die Token-Effizienz zunehmend ein CLI mit Skills dem MCP vorziehen, und sieht MCP für persistenten Zustand und lange Schleifen vor.',
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Der GitHub-Server verwandelt natürlichsprachliche Repo-Arbeit in API-Calls.** Er ist der einfachste der vier zu konfigurieren und der am einfachsten über die Berechtigungen eines Personal Access Tokens (PAT) eng zu beschränken.',
         items: [
-          '**Installation:** Nutzen Sie den offiziellen `github/github-mcp-server` von GitHub, gestartet aus seinem Docker-Image (`ghcr.io/github/github-mcp-server`, Version 2.4.2 vom 22. Dezember 2026) mit einem PAT in der Env-Var `GITHUB_PERSONAL_ACCESS_TOKEN` (der Token hat Vorrang vor dem OAuth-Login, den der Server ebenfalls anbietet). Das alte npm-Paket `@modelcontextprotocol/server-github` ist als „no longer supported" markiert; verwenden Sie es nicht für neue Setups.',
+          '**Installation:** Nutzen Sie den offiziellen `github/github-mcp-server` von GitHub, gestartet aus seinem Docker-Image (`ghcr.io/github/github-mcp-server`, Version 2.4.2 vom 22. Dezember 2026) mit einem PAT in der Env-Var `GITHUB_PERSONAL_ACCESS_TOKEN` (der Token hat Vorrang vor dem OAuth-Login, den der Server ebenfalls anbietet). Das alte npm-Paket `@modelcontextprotocol/server-github` ist auf npm als veraltet markiert („Archived and unmaintained; no security guarantees“, gelesen am 23. Dezember 2026); verwenden Sie es nicht für neue Setups.',
           '**Bereitgestellte Tools:** `search_repositories`, `get_file_contents`, `create_or_update_file`, `create_pull_request`, `list_issues`, `issue_read`, `issue_write` (ersetzt das frühere `create_issue`), `add_issue_comment`, `merge_pull_request`, plus viele weitere. Die volle Oberfläche ist groß.',
           '**Read-only-Modus:** Starten Sie den Server mit `--read-only` (oder setzen Sie `GITHUB_READ_ONLY=1` für das Docker-Image), um die Schreib-Tools auszublenden. Der Lockdown-Modus ist ein Best-Effort-Inhaltsfilter gegen Prompt Injection; laut Dokumentation ist er keine Autorisierungsgrenze.',
           '**Scopen Sie das PAT.** Verwenden Sie ein Fine-Grained-PAT, gescopet auf bestimmte Repos mit den minimal nötigen Berechtigungen (Read zum Browsen, Write für PR-/Issue-Erstellung). Verwenden Sie kein klassisches PAT mit `repo` für einen experimentellen Agenten.',
@@ -846,13 +846,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Das richtige mentale Modell ist „das LLM ist ein nicht vertrauenswürdiger Praktikant mit den Schlüsseln, die Sie ihm geben".** Fähigkeiten kommen von den Servern und den Oberflächen, die Sie allow-listen — nicht vom Urteilsvermögen des Modells.',
         items: [
-          '**Filesystem-Server auf ein Verzeichnis beschränken.** Niemals `~` oder `/`. Wählen Sie einen `agent-workspace/`-Ordner und legen Sie Kopien der Dateien hinein, die der Agent berühren muss. Wenn der Agent etwas falsch macht, ist der schlimmste Fall ein Ordner.',
-          '**Datenbankserver standardmäßig read-only betreiben.** Eine dedizierte `agent_ro`-Rolle mit `SELECT`-only-Grants und einem 30-Sekunden-Statement-Timeout entfernt eine ganze Klasse von Vorfällen.',
+          '**Filesystem-Server auf ein Verzeichnis beschränken.** Niemals `~` oder `/`. Wählen Sie einen `agent-workspace/`-Ordner und legen Sie Kopien der Dateien hinein, die der Agent berühren muss. Wenn der Agent über diesen Server etwas falsch macht, bleibt der Schaden in diesem Ordner; andere Server haben ihre eigene Reichweite.',
+          '**Datenbankserver standardmäßig read-only betreiben.** Eine dedizierte `agent_ro`-Rolle mit `SELECT`-only-Grants und einem 30-Sekunden-Statement-Timeout schließt versehentliche Schreibzugriffe über diese Rolle aus (nicht aber das Abfließen dessen, was die Rolle lesen kann).',
           '**Jeden Schreib- oder Shell-Tool-Aufruf hinter eine explizite Freigabe stellen.** Die MCP-Spezifikation sagt, dass immer ein Mensch die Möglichkeit haben SOLLTE, Tool-Aufrufe abzulehnen. Goose, Cline und Continue.dev unterstützen jeweils Per-Tool-Freigaberegeln. Lese-Tools standardmäßig erlauben; Freigabe verlangen für `write_file`, `edit_file`, `execute_command`, `create_pull_request` und jede Browser-Aktion, die Formulare absendet.',
           '**Logs prüfen.** Die MCP-Spezifikation sagt, dass Clients die Tool-Nutzung protokollieren SOLLTEN; wie viel Ihr Client tatsächlich aufzeichnet, ist unterschiedlich. Prüfen Sie daher, was er schreibt, bevor Sie sich darauf verlassen. Scannen Sie das Log nach einer langen Session auf Aktionen, die Sie nicht erwartet haben.',
           '**Token-Zugriff für Drittanbieter eng beschränken.** GitHub-PATs auf zwei Test-Repos gescopet. Postgres-Rollen read-only. Browser-Sessions ohne Anmeldedaten. Das Modell wird irgendwann Dinge versuchen, die Sie nicht antizipiert haben; die Grenzen dessen, was es tun kann, sollten nicht davon abhängen, dass das Modell es richtig macht.',
           '**Alles, was der Agent liest, ist nicht vertrauenswürdige Eingabe.** Eine Webseite, ein Issue oder eine Datei kann Anweisungen enthalten, die sich an das Modell richten (Prompt Injection). Sie können nicht begrenzen, was der Agent liest, also begrenzen Sie, was er tun kann: Read-only-Flags, enge Tokens und Freigabe für jeden Schreibzugriff.',
-          '**Air-Gap den Agenten für sensible Datenarbeit.** Deaktivieren Sie Netzwerkzugriff auf dem Host während des Agent-Laufs (oder nutzen Sie einen Network-Namespace), wenn Sie mit privaten Daten arbeiten. Der lokale Stack hat zwar nichts, was die Maschine verlässt, aber Defense-in-Depth fängt Fehler in Drittanbieter-Servern.',
+          '**Air-Gap den Agenten für sensible Datenarbeit.** Deaktivieren Sie Netzwerkzugriff auf dem Host während des Agent-Laufs (oder nutzen Sie einen Network-Namespace), wenn Sie mit privaten Daten arbeiten. Der lokale Stack kann Daten auf der Maschine halten, solange kein Server wie Browser, GitHub oder die Ollama-Websuche eine Verbindung öffnet; Defense-in-Depth fängt Fehler in Drittanbieter-Servern.',
           '**Behandeln Sie die MCP-Server-Auswahl wie jede Dependency-Wahl.** Die README der gepflegten Referenz-Server nennt sie lehrreiche Referenzimplementierungen, nicht produktionsreif, und viele Drittanbieter-Server werden nicht gepflegt. Die Dokumentation von LM Studio sagt: Installieren Sie keine MCPs aus nicht vertrauenswürdigen Quellen. Lesen Sie den Code eines Servers, bevor Sie einen mit Anmeldedaten installieren.',
         ],
         callouts: [
@@ -874,7 +874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Schicht': 'Server', 'Claude Desktop': 'Gleiche MCP-Server', 'Lokales Ollama + Goose': 'Gleiche MCP-Server' },
           { 'Schicht': 'Protokoll', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Lokales Ollama + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Schicht': 'Kosten pro Anfrage', 'Claude Desktop': 'Token-basierte API-Kosten', 'Lokales Ollama + Goose': '0 € API-Gebühren; Hardware und Strom zahlen Sie' },
-          { 'Schicht': 'Privatsphäre', 'Claude Desktop': 'Konversation geht standardmäßig zu Anthropic', 'Lokales Ollama + Goose': 'Bleibt auf der Maschine' },
+          { 'Schicht': 'Privatsphäre', 'Claude Desktop': 'Konversation geht standardmäßig zu Anthropic', 'Lokales Ollama + Goose': 'Kann auf der Maschine bleiben; Web-Server nutzen das Netz' },
           { 'Schicht': 'Rate-Limits', 'Claude Desktop': 'API-Rate-Limits gelten', 'Lokales Ollama + Goose': 'Nur durch Hardware-Durchsatz begrenzt' },
           { 'Schicht': 'Tool-Call-Qualität', 'Claude Desktop': 'Abhängig vom Claude-Modell', 'Lokales Ollama + Goose': 'Abhängig vom lokalen Modell; selbst testen' },
           { 'Schicht': 'Internet erforderlich', 'Claude Desktop': 'Ja', 'Lokales Ollama + Goose': 'Nur wenn ein Server selbst etwas abruft (z. B. Browser)' },
@@ -888,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B (`gemma4:31b`)** — ein Download von 19–20 GB mit 256K Kontextfenster und dem Tag `tools`. Das lässt auf einer 24-GB-GPU wenig Platz für 64.000 Tokens Kontext, prüfen Sie `ollama ps`. PromptQuorum hat die verketteten Tool-Calls nicht gemessen; siehe den Vergleich zu Tool Calling unten.',
           '**GLM-4.7 Flash (`glm-4.7-flash`)** — ein Download von 19 GB mit 198K Kontextfenster und dem Tag `tools`.',
-          '**Qwen3.6 27B (`qwen3.6:27b`)** — rund 18–19 GB, 256K Kontext, Tag `tools`. **Qwen3.8 27B (`qwen3.8`, Größe 27b)** ist neuer in der Ollama-Bibliothek mit gleicher Größenklasse, gleichem Kontext und gleichem Tag; PromptQuorum hat es nicht mit MCP getestet. **Qwen3 32B (`qwen3:32b`)** und **Qwen3-Coder 30B (`qwen3-coder:30b`)** haben etwa 19 GB, 256K Kontext und das Tag `tools`; die Coder-Variante zielt auf codeförmige Agent-Arbeit.',
+          '**Qwen3.6 27B (`qwen3.6:27b`)** — rund 18–19 GB, 256K Kontext, Tag `tools`. **Qwen3.8 27B (`qwen3.8`, Größe 27b)** ist neuer in der Ollama-Bibliothek mit gleicher Größenklasse, gleichem Kontext und gleichem Tag; PromptQuorum hat es nicht mit MCP getestet. **Qwen3 32B (`qwen3:32b`)** hat etwa 20 GB und ein 40K-Kontextfenster, unter den 64.000 Tokens, die die Ollama-Dokumentation für Agenten empfiehlt; **Qwen3-Coder 30B (`qwen3-coder:30b`)** hat etwa 19 GB und 256K Kontext. Beide tragen das Tag `tools`, und die Coder-Variante zielt auf codeförmige Agent-Arbeit.',
           '**gpt-oss 20B (`gpt-oss:20b`)** — ein Download von 14 GB mit 128K Kontextfenster und dem Tag `tools`, der kleinste Download dieser Liste. **Llama 3.3 70B (`llama3.3:70b`)** — ein Download von 43 GB mit 128K Kontext und dem Tag `tools`; nur einsetzen, wenn Ihre Hardware mehr als 43 GB GPU- oder Unified Memory plus Platz für den Kontext hat.',
           '**Prüfen Sie das Tag vor dem Download:** Ollama kennzeichnet toolfähige Modelle auf der Bibliotheksseite mit `tools`. Drittanbieter-MCP-Anleitungen berichten von fehlerhaften oder ausgelassenen Tool-Calls bei sehr kleinen Modellen; wenn ein kleines Modell hängt, probieren Sie ein größeres Modell mit Tag, bevor Sie den Client ändern.',
           'Für strukturierte Prompting-Techniken, die die Tool-Call-Qualität bei jedem Modell verbessern, siehe [Chain-of-Thought Prompting](/de/prompt-engineering/chain-of-thought-prompting).',
@@ -912,14 +912,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'dach-kontext',
         title: 'Im DACH-Kontext: DSGVO, BSI und Mittelstand',
         content:
-          '**Lokale MCP-Agenten schließen einen großen Teil der DSGVO-Lücke, die ein Cloud-Agent öffnet.** Wenn das Modell, der Client und alle Tool-Server auf der eigenen Maschine laufen, verlässt kein Inhalt mehr den Endpunkt — und damit verschwindet die Pflicht zur Auftragsverarbeitung nach DSGVO Art. 28 für die LLM-Schicht.',
+          '**Lokale MCP-Agenten können einen Teil der DSGVO-Lücke schließen, die ein Cloud-Agent öffnet.** Wenn das Modell, der Client und alle Tool-Server auf der eigenen Maschine laufen, fällt für die LLM-Schicht kein Auftragsverarbeiter nach Art. 28 an, sofern auch die Tool-Server keine personenbezogenen Daten nach außen senden.',
         items: [
-          '**DSGVO Art. 28 (Auftragsverarbeitung):** Bei einem Cloud-Agent ist der Anbieter Auftragsverarbeiter — mit AVV, technisch-organisatorischen Maßnahmen, Drittland-Bewertung und allem, was dazugehört. Bei einem lokalen MCP-Stack entfällt diese Vertragsbeziehung, weil keine personenbezogenen Daten an einen Dritten übermittelt werden.',
+          '**DSGVO Art. 28 (Auftragsverarbeitung):** Bei einem Cloud-Agent ist der Anbieter Auftragsverarbeiter — mit AVV, technisch-organisatorischen Maßnahmen, Drittland-Bewertung und allem, was dazugehört. Bei einem lokalen MCP-Stack kann diese Vertragsbeziehung für die LLM-Schicht entfallen, sofern keine personenbezogenen Daten an einen Dritten übermittelt werden (auch nicht durch Tool-Server wie Browser oder GitHub).',
           '**BSI-Grundschutz-Kataloge:** Für Behörden und IT-Sicherheits-zertifizierte Organisationen lässt sich der lokale Stack den Bausteinen SYS.1.1 (Allgemeiner Server), SYS.1.5 (Virtualisierung) und APP.5.4 (Webanwendungen) zuordnen; welche Bausteine tatsächlich gelten, legt das Sicherheitskonzept der jeweiligen Organisation fest. Der Browser-Server ist hier der heikelste Baustein — separater User, eigener Network-Namespace, kein Zugriff auf Produktiv-Credentials.',
           '**Mittelstand-Use Cases:** Steuerberatung, Notariat, Arztpraxis, Maschinenbau-Konstruktion, Personalakten — überall dort, wo Mandanten- oder Patientendaten nicht an OpenAI, Anthropic oder Google gehen dürfen. Ein Mac mit Apple-Silicon-Chip und genug Unified Memory oder ein Workstation-PC mit RTX 4090 reicht für ein 27B–32B-Modell, das Akten zusammenfasst, Verträge prüft oder Code-Snippets gegen interne Datenbanken testet.',
-          '**Schweiz und Österreich:** revDSG (Schweiz, in Kraft seit September 2023) und das österreichische DSG verfolgen denselben Ansatz wie die DSGVO bezüglich Datenresidenz. Lokale Inferenz erfüllt die Anforderungen ohne zusätzliche Verträge mit US-Anbietern.',
+          '**Schweiz und Österreich:** revDSG (Schweiz, in Kraft seit September 2023) und das österreichische DSG verfolgen denselben Ansatz wie die DSGVO bezüglich Datenresidenz. Lokale Inferenz kann die Übermittlung an US-Anbieter für die LLM-Schicht vermeiden; ob revDSG/DSG insgesamt erfüllt sind, hängt von Rechtsgrundlage, TOMs und Ihrer Organisation ab (keine Rechtsberatung).',
           '**Audit-Trail-Pflichten:** Das Log Ihres MCP-Clients (Goose, Cline, Continue.dev), soweit er eines schreibt, ist Ihr primärer Nachweis, dass der Agent nichts Unerwartetes getan hat; prüfen Sie vorher, was er aufzeichnet. Sichern Sie es revisionssicher auf einem WORM-Speicher oder zumindest in einem Git-Repository, das Sie nicht aus dem Agenten heraus überschreiben können.',
           '**Drittanbieter-Server prüfen.** Behandeln Sie jeden nicht-offiziellen MCP-Server wie jede andere Open-Source-Dependency: Code-Review vor dem Einsatz, keine geheimen Credentials in nicht geprüften Servern, keine Verbindung zu Produktivsystemen ohne Sandbox.',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: 'Dies ist keine Rechtsberatung; Rechtsgrundlage, TOMs und DPIA bleiben Sache des Verantwortlichen.',
+          },
         ],
       },
       commonMistakes: {
@@ -933,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fehler 5: Ollama beim Standardkontext belassen.** Der Standard beträgt unter 24 GiB VRAM 4k, und die Ollama-Dokumente empfehlen mindestens 64.000 Tokens für Agenten, Websuche und Coding-Tools. Browser-Snapshots sind groß, Browser-Arbeit braucht den Kontext daher am meisten. Setzen Sie `OLLAMA_CONTEXT_LENGTH` und prüfen Sie `ollama ps`.',
           '**Fehler 6: Annahme, dass der Agent Urteilsvermögen hat.** Hat er nicht. Das Modell hat kein Konzept von „das ist die Produktionsdatenbank" oder „dieser PR wird deployen". Berechtigungen sind Ihre einzige Barriere.',
           '**Fehler 7: Alle Referenz-Server vorab installieren.** Mehr Tools = größerer System-Prompt = langsamere und unzuverlässigere Tool-Auswahl. Beginnen Sie mit `filesystem`. Fügen Sie die anderen erst hinzu, wenn Sie einen Workflow haben, der sie braucht.',
-          '**Fehler 8: archivierte Referenz-Server aus alten Tutorials installieren.** Die npm-Pakete `@modelcontextprotocol/server-postgres`, `-puppeteer` und `-github` sind als „no longer supported" markiert, und der SQLite-Server ist archiviert. Manche ältere Anleitungen nennen außerdem npm-Pakete, die es nicht gibt (`server-sqlite`, `server-playwright`). Nutzen Sie die oben genannten gepflegten Server.',
+          '**Fehler 8: archivierte Referenz-Server aus alten Tutorials installieren.** Die npm-Pakete `@modelcontextprotocol/server-postgres`, `-puppeteer` und `-github` sind auf npm als veraltet markiert („Archived and unmaintained; no security guarantees“, gelesen am 23. Dezember 2026), und der SQLite-Server ist archiviert. Manche ältere Anleitungen nennen außerdem npm-Pakete (`server-sqlite`, `server-playwright`); eine Abfrage der npm-Registry durch PromptQuorum am 23. Dezember 2026 lieferte für die `@modelcontextprotocol/`-Namen beider einen 404. Nutzen Sie die oben genannten gepflegten Server.',
           '**Fehler 9: MCP-Konfiguration in Ollama eintragen.** PromptQuorum fand in den Ollama-Dokumenten, gelesen am 23. Dezember 2026, keine MCP-Einstellung. Server werden im Client konfiguriert (Goose-`extensions`, MCP-Einstellungen von Cline oder Continue.dev).',
           '**Fehler 10: kein Beweis, dass das Tool lief.** Ein Modell kann aus dem Gedächtnis antworten und richtig aussehen. Legen Sie einen Wert nur in einer Datei ab und fragen Sie danach (Schritt 6), bevor Sie einem Setup vertrauen.',
         ],
@@ -998,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert MCP unter Windows?',
-            a: 'Ja. Ollama, Goose, Cline, Continue.dev und LM Studio laufen alle unter Windows. MCP-Server laufen als Node.js- oder Python-Subprozesse; beide Runtimes werden unter Windows vollständig unterstützt. Der einzige plattformspezifische Stolperstein ist Pfad-Handling — verwenden Sie Forward-Slashes in der Config oder escapen Sie Backslashes korrekt. Ansonsten ist die Erfahrung identisch zu macOS und Linux.',
+            a: 'Ja. Ollama, Goose, Cline, Continue.dev und LM Studio laufen alle unter Windows. MCP-Server laufen als Node.js- oder Python-Subprozesse; Node.js führt Windows x64 als Tier-1-Plattform (Node.js BUILDING.md, gelesen am 23. Dezember 2026), und die Python-Dokumentation hat eine Anleitung zur Nutzung von Python unter Windows. Ein häufiger plattformspezifischer Stolperstein ist Pfad-Handling — verwenden Sie Forward-Slashes in der Config oder escapen Sie Backslashes korrekt. Einzelne Server können sich unter Windows dennoch anders verhalten; testen Sie jeden einzeln.',
           },
           {
             q: 'Wie sandboxe ich MCP-Tool-Calls?',
@@ -1038,15 +1044,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche offiziellen MCP-Server sind archiviert, und was ersetzt sie?',
-            a: 'Die Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub (unter anderem) wurden in das Repository `servers-archived` verschoben und werden nicht mehr gepflegt; ihre npm-Pakete (sofern vorhanden) sind als „no longer supported" markiert und erhalten keine Sicherheitskorrekturen. Gepflegte Ersatzlösungen: der offizielle `github/github-mcp-server` von GitHub für GitHub, `@playwright/mcp` von Microsoft für Browser-Automatisierung und `postgres-mcp` (Crystal DBA) im Restricted-Modus für Postgres. Für SQLite gibt es keinen gepflegten offiziellen Server; nutzen Sie daher eine Kopie der Datei mit dem archivierten Server oder laden Sie die Daten in Postgres. Der Filesystem-Server bleibt ein aktiv gepflegter Referenz-Server.',
+            a: 'Die Referenz-Server für SQLite, PostgreSQL, Puppeteer und GitHub (unter anderem) wurden in das Repository `servers-archived` verschoben und werden nicht mehr gepflegt; ihre npm-Pakete (sofern vorhanden) sind auf npm als veraltet markiert („Archived and unmaintained; no security guarantees“, gelesen am 23. Dezember 2026) und bieten laut diesem Hinweis keine Sicherheitsgarantien. Gepflegte Ersatzlösungen: der offizielle `github/github-mcp-server` von GitHub für GitHub, `@playwright/mcp` von Microsoft für Browser-Automatisierung und `postgres-mcp` (Crystal DBA) im Restricted-Modus für Postgres. Für SQLite gibt es keinen gepflegten offiziellen Server; nutzen Sie daher eine Kopie der Datei mit dem archivierten Server oder laden Sie die Daten in Postgres. Der Filesystem-Server bleibt ein aktiv gepflegter Referenz-Server.',
           },
           {
             q: 'Muss ich bei der Verwendung lokaler MCP-Agenten die DSGVO beachten?',
-            a: 'Die kurze Antwort: Sie müssen die DSGVO weiterhin beachten, aber lokales MCP entlastet Sie genau in dem Bereich, der bei Cloud-Agenten am schwierigsten ist. Wenn Modell, Client und alle Tool-Server auf Ihrer Maschine laufen, gibt es keinen Auftragsverarbeiter im Sinne von Art. 28 für die LLM-Schicht — Sie schließen keinen AVV mit OpenAI oder Anthropic, müssen keine TOMs eines US-Anbieters bewerten und keine Drittlands-Bewertung nach Schrems II machen. Was bleibt: Die DSGVO-Pflichten für die Daten selbst (Rechtsgrundlage, Zweckbindung, Löschkonzepte, Betroffenenrechte) gelten unverändert. Das Log Ihres MCP-Clients, soweit er eines schreibt, kann ein Baustein des Nachweises nach Art. 5 Abs. 2 (Rechenschaftspflicht) sein, dass der Agent keine unzulässige Verarbeitung durchgeführt hat; prüfen Sie vorher, was er aufzeichnet.',
+            a: 'Die kurze Antwort: Sie müssen die DSGVO weiterhin beachten, aber lokales MCP entlastet Sie genau in dem Bereich, der bei Cloud-Agenten am schwierigsten ist. Wenn Modell, Client und alle Tool-Server auf Ihrer Maschine laufen und keiner der Tool-Server personenbezogene Daten nach außen sendet, fällt für die LLM-Schicht kein Auftragsverarbeiter im Sinne von Art. 28 an — Sie schließen keinen AVV mit OpenAI oder Anthropic, müssen keine TOMs eines US-Anbieters bewerten und keine Drittlands-Bewertung nach Schrems II machen. Was bleibt: Die DSGVO-Pflichten für die Daten selbst (Rechtsgrundlage, Zweckbindung, Löschkonzepte, Betroffenenrechte) gelten unverändert. Das Log Ihres MCP-Clients, soweit er eines schreibt, kann ein Baustein des Nachweises nach Art. 5 Abs. 2 (Rechenschaftspflicht) sein, dass der Agent keine unzulässige Verarbeitung durchgeführt hat; prüfen Sie vorher, was er aufzeichnet. Dies ist keine Rechtsberatung; Rechtsgrundlage, TOMs und DPIA bleiben Sache des Verantwortlichen.',
           },
           {
             q: 'Sind lokale MCP-Agenten für den deutschen Mittelstand geeignet?',
-            a: 'Ja, und der Mittelstand ist tatsächlich der Sektor mit dem klarsten Use Case. Steuerberatung, Notariat, Arztpraxen, Maschinenbau, Personalwesen — überall dort, wo Mandanten-, Patienten- oder Mitarbeiterdaten verarbeitet werden, ist die Cloud-Compliance-Hürde so hoch, dass viele Unternehmen LLM-Pilotprojekte komplett verschoben haben. Ein lokaler MCP-Stack auf einem Apple-Silicon-Mac mit genug Unified Memory oder einer Workstation mit RTX 4090 betreibt ein 27B–32B-Modell, das Akten zusammenfasst, Verträge gegen Vorlagen prüft oder Code-Snippets gegen interne Datenbanken testet — alles ohne Cloud-Aufruf. Je nach Sicherheitskonzept können die BSI-Grundschutz-Bausteine (SYS.1.1, APP.5.4) einschlägig sein; der Browser-Server ist der heikelste Punkt und sollte separat gehärtet werden (eigener User, kein Zugriff auf Produktiv-Credentials). Logs, soweit der Client sie schreibt, revisionssicher speichern. Ein externer Datenschutzbeauftragter sollte die Einrichtung einmal abnehmen, danach läuft der Stack so wartungsarm wie eine interne Datenbank.',
+            a: 'Ja, für viele Mittelstand-Szenarien kann das passen. Steuerberatung, Notariat, Arztpraxen, Maschinenbau, Personalwesen — überall dort, wo Mandanten-, Patienten- oder Mitarbeiterdaten verarbeitet werden, kann die Cloud-Compliance-Hürde hoch sein, und ein lokaler Stack kann sie für die LLM-Schicht senken. Ein lokaler MCP-Stack auf einem Apple-Silicon-Mac mit genug Unified Memory oder einer Workstation mit RTX 4090 betreibt ein 27B–32B-Modell, das Akten zusammenfasst, Verträge gegen Vorlagen prüft oder Code-Snippets gegen interne Datenbanken testet — ohne Cloud-Aufruf für das Modell. Je nach Sicherheitskonzept können die BSI-Grundschutz-Bausteine (SYS.1.1, APP.5.4) einschlägig sein; der Browser-Server ist der heikelste Punkt und sollte separat gehärtet werden (eigener User, kein Zugriff auf Produktiv-Credentials). Logs, soweit der Client sie schreibt, revisionssicher speichern. Ein externer Datenschutzbeauftragter sollte die Einrichtung abnehmen. Dies ist keine Rechtsberatung; Rechtsgrundlage, TOMs und DPIA bleiben Sache des Verantwortlichen.',
           },
         ],
       },
@@ -1083,9 +1089,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       "Model Context Protocol (MCP) est la couche manquante entre un modèle Ollama local et le reste de votre machine. Avec un seul fichier de configuration et un modèle compatible tool calling, le même agent interroge Postgres, lit et écrit dans un répertoire isolé, pilote un navigateur headless et ouvre des pull requests GitHub — le modèle et les serveurs tournent sur votre ordinateur, et seuls les serveurs navigateur et GitHub passent par le réseau. Ollama n'a pas de client MCP intégré (PromptQuorum n'a trouvé ni page ni réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026) : ce guide utilise donc un client (Goose) pour faire le pont, avec une installation et une configuration conformes à la documentation actuelle de Goose, des serveurs encore maintenus et un modèle de sécurité qui ne suppose pas que vous faites confiance au modèle.",
     metaDescription:
-      "Ollama MCP : Ollama n'a pas de client MCP intégré. Reliez un modèle local à vos fichiers, Postgres, un navigateur et GitHub avec Goose, droits sûrs.",
+      "Doc Ollama lue le 23 décembre 2026 : aucun client MCP. Avec Goose, reliez l'IA locale aux fichiers, Postgres, au navigateur et GitHub, droits restreints.",
     twitterDescription:
-      "Ollama n'a pas de client MCP intégré : c'est un client qui s'en charge. Configuration Goose fonctionnelle, serveurs maintenus à installer (et serveurs archivés à éviter), et un modèle de sécurité qui ne fait pas confiance au modèle.",
+      "La doc d'Ollama lue le 23 décembre 2026 ne montre aucun client MCP : un client s'en charge. Configuration Goose fonctionnelle, serveurs maintenus à installer (et serveurs archivés à éviter), et un modèle de sécurité qui ne fait pas confiance au modèle.",
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -1121,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'connecter une ia locale à ses fichiers mcp',
     ],
     leadAnswerBlock:
-      "**Ollama n'a pas de client MCP intégré : un client MCP comme Goose le relie à des serveurs pour fichiers, Postgres, navigateur et GitHub. Utilisez un modèle compatible tool calling avec au moins 64 000 tokens de contexte, limitez chaque serveur et validez vous-même chaque écriture.**",
+      "**La doc d'Ollama, lue le 23 décembre 2026, ne montre aucun client MCP ; un client comme Goose le relie à des serveurs pour fichiers, Postgres, navigateur et GitHub. Utilisez un modèle compatible tool calling avec 64 000 tokens de contexte minimum, limitez chaque serveur, validez chaque écriture.**",
     quickAnswerTop: {
       fr: {
         question: 'Comment connecter Ollama à MCP et faire tourner des agents IA en local ?',
@@ -1234,7 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: "Les serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub ont été déplacés vers le dépôt `servers-archived` et ne sont plus maintenus. Les paquets npm pour PostgreSQL, Puppeteer et GitHub sont marqués « no longer supported », et le serveur SQLite (un paquet Python, dernière version en avril 2025) ne reçoit plus de correctifs non plus. Utilisez les serveurs maintenus de ce tableau et lisez le code de tout serveur qui demande des identifiants.",
+            text: "Les serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub ont été déplacés vers le dépôt `servers-archived` et ne sont plus maintenus. Les paquets npm pour PostgreSQL, Puppeteer et GitHub sont marqués comme obsolètes sur npm (« Archived and unmaintained; no security guarantees », lu le 23 décembre 2026), et le serveur SQLite (un paquet Python, dernière version en avril 2025) ne reçoit plus de correctifs non plus. Utilisez les serveurs maintenus de ce tableau et lisez le code de tout serveur qui demande des identifiants.",
           },
         ],
       },
@@ -1317,7 +1323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: "N'allow-listez jamais `/` ni votre répertoire home. Créez un dossier `agent-workspace` dédié, mettez-y des copies des fichiers que l'agent doit toucher et laissez-le opérer uniquement dans ce dossier. Si l'agent dérape, le rayon de blast s'arrête à un répertoire.",
+            text: "N'allow-listez jamais `/` ni votre répertoire home. Créez un dossier `agent-workspace` dédié, mettez-y des copies des fichiers que l'agent doit toucher et laissez-le opérer uniquement dans ce dossier. Si l'agent dérape via ce serveur, les dégâts restent dans ce répertoire ; les autres serveurs que vous ajoutez ont leur propre portée.",
           },
         ],
       },
@@ -1339,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: "Créez le rôle Postgres une fois et ne donnez rien d'autre à l'agent : `CREATE ROLE agent_ro WITH LOGIN PASSWORD '…'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Ajoutez ensuite `statement_timeout = 30s` au rôle. L'agent ne peut pas écrire, ne peut pas drop et ne peut pas tourner indéfiniment.",
+            text: "Créez le rôle Postgres une fois et ne donnez rien d'autre à l'agent : `CREATE ROLE agent_ro WITH LOGIN PASSWORD '…'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Ajoutez ensuite `statement_timeout = 30s` au rôle. Avec ces droits, le rôle n'a ni droit d'écriture ni droit de drop, et chaque requête s'arrête après 30 secondes, tant que l'agent se connecte uniquement via ce rôle.",
           },
         ],
       },
@@ -1349,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Le serveur navigateur est le plus puissant et le plus dangereux des quatre.** Il lance un vrai navigateur et expose la navigation, les clics, le remplissage de formulaires et les screenshots — autrement dit il peut faire tout ce que vous pouvez faire dans un navigateur, y compris soumettre des formulaires.",
         items: [
-          "**Quel serveur :** utilisez `@playwright/mcp` de Microsoft (`npx @playwright/mcp@latest`). L'ancien `@modelcontextprotocol/server-puppeteer` est marqué « no longer supported », et aucun paquet `@modelcontextprotocol/server-playwright` n'existe sur npm.",
+          "**Quel serveur :** utilisez `@playwright/mcp` de Microsoft (`npx @playwright/mcp@latest`). L'ancien `@modelcontextprotocol/server-puppeteer` est marqué comme obsolète sur npm (« Archived and unmaintained; no security guarantees », lu le 23 décembre 2026), et une requête de PromptQuorum au registre npm le 23 décembre 2026 a renvoyé une erreur 404 pour `@modelcontextprotocol/server-playwright`.",
           "**Outils exposés :** `browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_fill_form`, `browser_evaluate` (exécuter du JavaScript), `browser_take_screenshot`, `browser_tabs`, `browser_wait_for`. Le modèle lit la page via `browser_snapshot` (un snapshot d'accessibilité, que Playwright MCP recommande plutôt que les screenshots pour agir) et n'utilise les screenshots que pour regarder.",
           "**Latence et contexte :** une vraie session navigateur est plus lente qu'une lecture de fichier, et les snapshots de pages sont volumineux : une navigation multi-étapes consomme bien plus de contexte qu'une tâche sur fichiers. Fixez le contexte à au moins 64 000 tokens et vérifiez `ollama ps`.",
           "**Profil :** Playwright MCP garde par défaut un profil de navigateur persistant, donc connexions et cookies restent d'une session à l'autre ; l'option `--isolated` garde le profil en mémoire seulement. Le serveur a des dizaines d'outils (cookies, stockage, tracing et plus) et chacun s'ajoute à la liste que le modèle lit. Son README note que les agents de code préfèrent de plus en plus une CLI avec des skills à MCP pour l'efficacité en tokens, et réserve MCP à l'état persistant et aux boucles longues.",
@@ -1372,7 +1378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Le serveur GitHub transforme le travail en langage naturel sur dépôts en appels API.** C'est le plus simple des quatre à configurer et le plus facile à restreindre via les permissions du Personal Access Token (PAT).",
         items: [
-          "**Installation :** utilisez le serveur officiel de GitHub, `github/github-mcp-server`, lancé depuis son image Docker (`ghcr.io/github/github-mcp-server`, version 2.4.2 publiée le 22 décembre 2026) avec un PAT dans la variable d'environnement `GITHUB_PERSONAL_ACCESS_TOKEN` (le token prime sur la connexion OAuth que le serveur propose aussi). L'ancien paquet npm `@modelcontextprotocol/server-github` est marqué « no longer supported » ; ne l'utilisez pas pour de nouvelles installations.",
+          "**Installation :** utilisez le serveur officiel de GitHub, `github/github-mcp-server`, lancé depuis son image Docker (`ghcr.io/github/github-mcp-server`, version 2.4.2 publiée le 22 décembre 2026) avec un PAT dans la variable d'environnement `GITHUB_PERSONAL_ACCESS_TOKEN` (le token prime sur la connexion OAuth que le serveur propose aussi). L'ancien paquet npm `@modelcontextprotocol/server-github` est marqué comme obsolète sur npm (« Archived and unmaintained; no security guarantees », lu le 23 décembre 2026) ; ne l'utilisez pas pour de nouvelles installations.",
           "**Outils exposés :** `search_repositories`, `get_file_contents`, `create_or_update_file`, `create_pull_request`, `list_issues`, `issue_read`, `issue_write` (il remplace l'ancien `create_issue`), `add_issue_comment`, `merge_pull_request`, plus bien d'autres. La surface complète est large.",
           "**Mode lecture seule :** démarrez le serveur avec `--read-only` (ou définissez `GITHUB_READ_ONLY=1` pour l'image Docker) pour masquer les outils d'écriture. Son mode lockdown est un filtre de contenu au mieux contre l'injection de prompt ; la documentation précise qu'il n'est pas une frontière d'autorisation.",
           "**Restreignez le PAT.** Utilisez un PAT fine-grained scopé à des dépôts précis avec les permissions minimales nécessaires (Read pour la navigation, Write pour la création de PR/issues). N'utilisez pas un PAT classique avec `repo` pour un agent expérimental.",
@@ -1389,13 +1395,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Le bon modèle mental est : « le LLM est un stagiaire non fiable avec les clés que vous lui donnez ».** Les capacités viennent des serveurs et des surfaces que vous allow-listez — pas du jugement du modèle.",
         items: [
-          "**Limitez le serveur filesystem à un répertoire.** Jamais `~` ni `/`. Choisissez un dossier `agent-workspace/` et mettez-y des copies des fichiers que l'agent doit toucher. Si l'agent dérape, le pire cas est un dossier.",
-          '**Faites tourner les serveurs de base de données en lecture seule par défaut.** Un rôle dédié `agent_ro` avec uniquement des grants `SELECT` et un statement timeout de 30 secondes élimine toute une classe d\'incidents.',
+          "**Limitez le serveur filesystem à un répertoire.** Jamais `~` ni `/`. Choisissez un dossier `agent-workspace/` et mettez-y des copies des fichiers que l'agent doit toucher. Si l'agent dérape via ce serveur, les dégâts restent dans ce dossier ; les autres serveurs ont leur propre portée.",
+          '**Faites tourner les serveurs de base de données en lecture seule par défaut.** Un rôle dédié `agent_ro` avec uniquement des grants `SELECT` et un statement timeout de 30 secondes écarte les écritures accidentelles via ce rôle (sans empêcher la fuite de ce que le rôle peut lire).',
           "**Mettez chaque outil d'écriture ou de shell derrière une approbation explicite.** La spécification MCP dit qu'un humain DEVRAIT toujours pouvoir refuser les appels d'outils. Goose, Cline et Continue.dev supportent tous des règles d'approbation par outil. Auto-approuvez les outils de lecture par défaut ; exigez une approbation pour `write_file`, `edit_file`, `execute_command`, `create_pull_request` et toute action navigateur qui soumet un formulaire.",
           "**Vérifiez les journaux.** La spécification MCP dit que les clients DEVRAIENT journaliser l'usage des outils, mais ce que votre client enregistre varie : vérifiez ce qu'il écrit avant de vous y fier. Après une session longue, parcourez le log à la recherche d'actions inattendues.",
           "**Restreignez étroitement l'accès aux services tiers.** PATs GitHub limités à deux dépôts de test. Rôles Postgres en lecture seule. Sessions navigateur sans identifiants. Le modèle finira par essayer des choses que vous n'avez pas anticipées ; les limites de ce qu'il peut faire ne doivent pas dépendre de sa bonne volonté.",
           "**Tout ce que l'agent lit est une entrée non fiable.** Une page web, une issue ou un fichier peut contenir des instructions destinées au modèle (injection de prompt). Vous ne pouvez pas limiter ce que l'agent lit : limitez donc ce qu'il peut faire, avec des options lecture seule, des tokens étroits et une approbation pour chaque écriture.",
-          "**Air-gap l'agent pour les données sensibles.** Désactivez l'accès réseau sur l'host pendant l'exécution de l'agent (ou utilisez un network namespace) pour les données privées. La pile locale n'envoie déjà rien dehors, mais la défense en profondeur rattrape les erreurs des serveurs tiers.",
+          "**Air-gap l'agent pour les données sensibles.** Désactivez l'accès réseau sur l'host pendant l'exécution de l'agent (ou utilisez un network namespace) pour les données privées. La pile locale peut garder les données sur la machine, sauf si un serveur (navigateur, GitHub ou recherche web d'Ollama) ouvre une connexion ; la défense en profondeur rattrape les erreurs des serveurs tiers.",
           "**Traitez le choix d'un serveur MCP comme tout choix de dépendance.** Le README des serveurs de référence maintenus les décrit comme des implémentations de référence pédagogiques, non prêtes pour la production, et beaucoup de serveurs tiers ne sont pas maintenus. La documentation de LM Studio dit : n'installez jamais de MCP provenant de sources non fiables. Lisez le code d'un serveur avant d'en installer un qui demande des identifiants.",
         ],
         callouts: [
@@ -1417,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Couche': 'Serveurs', 'Claude Desktop': 'Mêmes serveurs MCP', 'Ollama local + Goose': 'Mêmes serveurs MCP' },
           { 'Couche': 'Protocole', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama local + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Couche': 'Coût par requête', 'Claude Desktop': 'Coût API par token', 'Ollama local + Goose': '0 € d\'API ; matériel et électricité à votre charge' },
-          { 'Couche': 'Confidentialité', 'Claude Desktop': 'La conversation va chez Anthropic par défaut', 'Ollama local + Goose': 'Reste sur la machine' },
+          { 'Couche': 'Confidentialité', 'Claude Desktop': 'La conversation va chez Anthropic par défaut', 'Ollama local + Goose': 'Peut rester en local ; serveurs web : réseau' },
           { 'Couche': 'Rate limits', 'Claude Desktop': "Rate limits API s'appliquent", 'Ollama local + Goose': 'Limité uniquement par le débit hardware' },
           { 'Couche': "Qualité des appels d'outils", 'Claude Desktop': 'Dépend du modèle Claude', 'Ollama local + Goose': 'Dépend du modèle local ; testez le vôtre' },
           { 'Couche': 'Internet requis', 'Claude Desktop': 'Oui', 'Ollama local + Goose': 'Uniquement si un serveur fait des appels (ex. navigateur)' },
@@ -1431,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Gemma 4 31B (`gemma4:31b`)** — un téléchargement de 19 à 20 Go avec une fenêtre de contexte de 256K et le tag `tools`. Cela laisse peu de place à 64 000 tokens de contexte sur un GPU de 24 Go : vérifiez `ollama ps`. PromptQuorum n'a pas mesuré ses chaînes d'appels d'outils ; voir le comparatif tool calling plus bas.",
           "**GLM-4.7 Flash (`glm-4.7-flash`)** — un téléchargement de 19 Go avec une fenêtre de contexte de 198K et le tag `tools`.",
-          "**Qwen3.6 27B (`qwen3.6:27b`)** — environ 18–19 Go, contexte 256K, tag `tools`. **Qwen3.8 27B (`qwen3.8`, taille 27b)** est plus récent dans la bibliothèque Ollama, avec la même classe de taille, le même contexte et le même tag ; PromptQuorum ne l'a pas testé avec MCP. **Qwen3 32B (`qwen3:32b`)** et **Qwen3-Coder 30B (`qwen3-coder:30b`)** font environ 19 Go avec un contexte 256K et le tag `tools` ; la variante Coder vise le travail d'agent orienté code.",
+          "**Qwen3.6 27B (`qwen3.6:27b`)** — environ 18–19 Go, contexte 256K, tag `tools`. **Qwen3.8 27B (`qwen3.8`, taille 27b)** est plus récent dans la bibliothèque Ollama, avec la même classe de taille, le même contexte et le même tag ; PromptQuorum ne l'a pas testé avec MCP. **Qwen3 32B (`qwen3:32b`)** fait environ 20 Go avec une fenêtre de contexte de 40K, sous les 64 000 tokens que la documentation d'Ollama recommande pour les agents ; **Qwen3-Coder 30B (`qwen3-coder:30b`)** fait environ 19 Go avec un contexte 256K. Les deux portent le tag `tools`, et la variante Coder vise le travail d'agent orienté code.",
           "**gpt-oss 20B (`gpt-oss:20b`)** — un téléchargement de 14 Go avec une fenêtre de contexte de 128K et le tag `tools`, le plus petit de cette liste. **Llama 3.3 70B (`llama3.3:70b`)** — un téléchargement de 43 Go avec un contexte de 128K et le tag `tools` ; à utiliser seulement si votre matériel dépasse 43 Go de mémoire GPU ou unifiée, plus la place du contexte.",
           "**Vérifiez le tag avant de télécharger :** Ollama signale les modèles capables d'appeler des outils par le tag `tools` sur leur page. Des guides MCP tiers signalent des appels malformés ou ignorés avec de très petits modèles ; si un petit modèle bloque, essayez un modèle plus grand portant le tag avant de changer de client.",
           "Pour des techniques de prompting structuré qui améliorent la qualité des appels d'outils sur n'importe quel modèle, voir [Chain-of-Thought Prompting](/fr/prompt-engineering/chain-of-thought-prompting).",
@@ -1455,14 +1461,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'considerations-fr',
         title: 'Considérations pour les utilisateurs francophones',
         content:
-          "**Pour la France, la Belgique, la Suisse et le Québec, MCP local répond directement aux préoccupations RGPD et Loi 25 que les agents cloud soulèvent.** Quand le modèle, le client et tous les serveurs d'outils tournent sur la machine, aucune donnée n'est transférée à un sous-traitant tiers.",
+          "**Pour la France, la Belgique, la Suisse et le Québec, un MCP local peut atténuer certaines préoccupations RGPD et Loi 25 que soulèvent les agents cloud.** Pour la couche LLM, quand le modèle, le client et tous les serveurs d'outils tournent sur la machine et qu'aucun serveur d'outils n'envoie de données personnelles vers l'extérieur, aucun sous-traitant tiers n'intervient ; ce n'est pas une garantie de conformité.",
         items: [
-          "**RGPD et sous-traitance (Article 28) :** un agent cloud fait du fournisseur un sous-traitant — DPA, mesures techniques et organisationnelles, évaluation de transfert hors UE, tout le dossier. Une pile MCP locale supprime ce lien contractuel pour la couche LLM, parce qu'aucune donnée à caractère personnel n'est transmise à un tiers.",
+          "**RGPD et sous-traitance (Article 28) :** un agent cloud fait du fournisseur un sous-traitant — DPA, mesures techniques et organisationnelles, évaluation de transfert hors UE, tout le dossier. Une pile MCP locale peut supprimer ce lien contractuel pour la couche LLM, tant qu'aucune donnée à caractère personnel n'est transmise à un tiers (y compris par des serveurs d'outils comme le navigateur ou GitHub).",
           "**Point d'attention CNIL :** une inférence locale limite les transferts de données vers des tiers, mais elle ne dispense ni d'une base légale, ni de mesures techniques et organisationnelles, ni, selon le cas, d'une analyse d'impact (AIPD). Consultez les recommandations actuelles de la CNIL sur l'IA avant de traiter des données sensibles (santé, juridique, finance).",
           "**Cabinets et PME francophones :** expertise comptable, notariat, cabinets médicaux, ingénierie, RH — partout où des données client, patient ou salarié ne peuvent pas partir vers OpenAI, Anthropic ou Google. Un Mac Apple Silicon avec assez de mémoire unifiée ou un PC workstation avec RTX 4090 fait tourner un modèle 27B–32B qui résume des dossiers, vérifie des contrats ou teste du code contre des bases internes.",
-          "**Belgique et Suisse :** le RGPD belge et la nLPD suisse (en vigueur depuis septembre 2023) suivent la même logique de résidence des données. L'inférence locale satisfait les exigences sans contrat additionnel avec des fournisseurs américains.",
-          "**Québec (Loi 25) :** la Loi modernisant les dispositions législatives en matière de protection des renseignements personnels impose une évaluation de facteurs relatifs à la vie privée pour tout transfert hors province. Une pile MCP locale élimine ce transfert pour la couche LLM.",
+          "**Belgique et Suisse :** le RGPD belge et la nLPD suisse (en vigueur depuis septembre 2023) suivent la même logique de résidence des données. L'inférence locale peut éviter un transfert vers des fournisseurs américains pour la couche LLM ; le respect de la nLPD ou du RGPD dépend de la base légale et des mesures de l'organisation (ceci ne constitue pas un conseil juridique).",
+          "**Québec (Loi 25) :** la Loi modernisant les dispositions législatives en matière de protection des renseignements personnels impose une évaluation de facteurs relatifs à la vie privée pour tout transfert hors province. Une pile MCP locale peut éviter ce transfert pour la couche LLM, si aucun serveur d'outils n'envoie de renseignements personnels hors du Québec.",
           "**Audit et journalisation :** le journal de votre client MCP (Goose, Cline, Continue.dev), s'il en écrit un, est votre preuve principale que l'agent n'a fait que ce qui était attendu ; vérifiez d'abord ce qu'il enregistre. Conservez-le sur un stockage WORM ou au minimum dans un dépôt Git que l'agent ne peut pas écraser depuis ses propres outils.",
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: "Ceci ne constitue pas un conseil juridique ; la base légale, les mesures techniques et organisationnelles et l'AIPD restent de la responsabilité du responsable de traitement.",
+          },
         ],
       },
       commonMistakes: {
@@ -1476,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Erreur 5 : laisser Ollama sur son contexte par défaut.** Le défaut est de 4k sous 24 GiB de VRAM, et la documentation d'Ollama recommande au moins 64 000 tokens pour les agents, la recherche web et les outils de code. Les snapshots de navigateur sont volumineux : le travail navigateur a le plus besoin de contexte. Fixez `OLLAMA_CONTEXT_LENGTH` et vérifiez `ollama ps`.",
           "**Erreur 6 : supposer que l'agent a du jugement.** Il n'en a pas. Le modèle n'a aucun concept de « c'est la base de production » ou « ce PR va déployer ». Les permissions sont votre seule barrière.",
           "**Erreur 7 : installer tous les serveurs de référence dès le départ.** Plus d'outils = plus gros system prompt = sélection d'outil plus lente et moins fiable. Commencez par `filesystem`. Ajoutez les autres seulement quand vous avez un workflow qui les justifie.",
-          "**Erreur 8 : installer des serveurs de référence archivés issus de vieux tutoriels.** Les paquets npm `@modelcontextprotocol/server-postgres`, `-puppeteer` et `-github` sont marqués « no longer supported » et le serveur SQLite est archivé. Certains anciens guides citent aussi des paquets npm qui n'existent pas (`server-sqlite`, `server-playwright`). Utilisez les serveurs maintenus cités plus haut.",
+          "**Erreur 8 : installer des serveurs de référence archivés issus de vieux tutoriels.** Les paquets npm `@modelcontextprotocol/server-postgres`, `-puppeteer` et `-github` sont marqués comme obsolètes sur npm (« Archived and unmaintained; no security guarantees », lu le 23 décembre 2026) et le serveur SQLite est archivé. Certains anciens guides citent aussi des paquets npm (`server-sqlite`, `server-playwright`) ; une requête de PromptQuorum au registre npm le 23 décembre 2026 a renvoyé une erreur 404 pour les noms `@modelcontextprotocol/` des deux. Utilisez les serveurs maintenus cités plus haut.",
           "**Erreur 9 : mettre la configuration MCP dans Ollama.** PromptQuorum n'a trouvé aucun réglage MCP dans la documentation d'Ollama lue le 23 décembre 2026. Les serveurs se configurent dans le client (`extensions` de Goose, réglages MCP de Cline ou de Continue.dev).",
           "**Erreur 10 : aucune preuve que l'outil a tourné.** Un modèle peut répondre de mémoire et avoir l'air juste. Mettez une valeur uniquement dans un fichier et demandez-la (étape 6) avant de faire confiance à une installation.",
         ],
@@ -1541,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP fonctionne-t-il sous Windows ?',
-            a: "Oui. Ollama, Goose, Cline, Continue.dev et LM Studio tournent tous sous Windows. Les serveurs MCP tournent comme sous-processus Node.js ou Python ; les deux runtimes sont entièrement supportés sous Windows. Le seul piège spécifique est la gestion des chemins — utilisez des forward slashes en config ou échappez correctement les backslashes. Sinon l'expérience est identique à macOS et Linux.",
+            a: "Oui. Ollama, Goose, Cline, Continue.dev et LM Studio tournent tous sous Windows. Les serveurs MCP tournent comme sous-processus Node.js ou Python ; Node.js classe Windows x64 en plateforme de niveau 1 (Node.js BUILDING.md, lu le 23 décembre 2026) et la documentation Python comporte un guide d'utilisation sous Windows. Un piège courant est la gestion des chemins — utilisez des forward slashes en config ou échappez correctement les backslashes. Certains serveurs peuvent quand même se comporter différemment sous Windows : testez chacun.",
           },
           {
             q: 'Comment sandboxer les appels d\'outils MCP ?',
@@ -1581,7 +1593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quels serveurs MCP officiels sont archivés, et par quoi les remplacer ?',
-            a: "Les serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub (entre autres) ont été déplacés vers le dépôt `servers-archived` et ne sont plus maintenus ; leurs paquets npm (lorsqu'ils existent) sont marqués « no longer supported » et ne reçoivent aucun correctif de sécurité. Remplaçants maintenus : `github/github-mcp-server`, le serveur officiel de GitHub, pour GitHub ; `@playwright/mcp` de Microsoft pour l'automatisation du navigateur ; et `postgres-mcp` (Crystal DBA) en mode restreint pour Postgres. Pour SQLite, il n'existe pas de serveur officiel maintenu : utilisez une copie du fichier avec le serveur archivé ou chargez les données dans Postgres. Le serveur filesystem reste un serveur de référence activement maintenu.",
+            a: "Les serveurs de référence pour SQLite, PostgreSQL, Puppeteer et GitHub (entre autres) ont été déplacés vers le dépôt `servers-archived` et ne sont plus maintenus ; leurs paquets npm (lorsqu'ils existent) sont marqués comme obsolètes sur npm (« Archived and unmaintained; no security guarantees », lu le 23 décembre 2026) et n'offrent aucune garantie de sécurité selon cet avis. Remplaçants maintenus : `github/github-mcp-server`, le serveur officiel de GitHub, pour GitHub ; `@playwright/mcp` de Microsoft pour l'automatisation du navigateur ; et `postgres-mcp` (Crystal DBA) en mode restreint pour Postgres. Pour SQLite, il n'existe pas de serveur officiel maintenu : utilisez une copie du fichier avec le serveur archivé ou chargez les données dans Postgres. Le serveur filesystem reste un serveur de référence activement maintenu.",
           },
         ],
       },
@@ -1618,9 +1630,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Model Context Protocol (MCP) は、ローカル Ollama モデルとマシンの他の部分をつなぐ「足りない層」です。設定ファイル 1 つと tool calling 対応モデルがあれば、同じエージェントが Postgres データベースを照会し、サンドボックス化されたディレクトリでファイルを読み書きし、ヘッドレスブラウザを操作し、GitHub のプルリクエストを開けます。モデルと MCPサーバーはノート PC 上で動き、ネットワークに出るのはブラウザサーバーと GitHub サーバーだけです。Ollama には MCP クライアントが組み込まれていません（PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには、MCP のページも設定項目も見当たりませんでした）。そのため本ガイドでは Goose というクライアントで橋渡しします。現行の Goose ドキュメントに沿ったインストール手順と設定、今もメンテナンスされている MCPサーバー、そしてモデルを信頼しない前提のセキュリティモデルを解説します。',
     metaDescription:
-      'Ollama に MCP クライアントは内蔵されていません。Goose でローカルモデルをファイル・Postgres・ブラウザ・GitHub につなぐ設定例と、安全な権限設計を解説。',
+      '2026年12月23日に読み取った Ollama のドキュメントに MCP クライアントは見当たりません。Goose でファイル・Postgres・ブラウザ・GitHub につなぐ設定と、絞った権限設計を解説。',
     twitterDescription:
-      'Ollama に MCP クライアントは内蔵されていません。その役目は Goose などのクライアントが担います。動作する設定例、入れるべきメンテナンス中の MCPサーバー（と避けるべきアーカイブ済みサーバー）、モデルを信頼しないセキュリティ設計。',
+      '2026年12月23日に読み取った Ollama のドキュメントに MCP クライアントは見当たらず、その役目は Goose などのクライアントが担います。動作する設定例、入れるべきメンテナンス中の MCPサーバー（と避けるべきアーカイブ済みサーバー）、モデルを信頼しないセキュリティ設計。',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -1654,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lm studio mcp 設定',
     ],
     leadAnswerBlock:
-      '**Ollama には MCP クライアントが組み込まれていません。Goose などの MCP クライアントを使えば、ファイル・Postgres・ブラウザ・GitHub のサーバーにつなげます。tool calling 対応モデルに 64,000 トークン以上のコンテキストを与え、サーバーごとに権限を絞り、書き込みは必ず自分で承認してください。**',
+      '**2026年12月23日に読み取った Ollama のドキュメントに MCP クライアントは見当たらないため、Goose などの MCP クライアントでファイル・Postgres・ブラウザ・GitHub のサーバーにつなぎます。tool calling 対応モデルに 64,000 トークン以上のコンテキストを与え、サーバーごとに権限を絞り、書き込みは必ず自分で承認してください。**',
     quickAnswerTop: {
       ja: {
         question: 'MCP と Ollama でローカル AI エージェントは動かせますか？',
@@ -1767,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'SQLite、PostgreSQL、Puppeteer、GitHub のリファレンスサーバーは `servers-archived` リポジトリに移され、メンテナンスされていません。PostgreSQL、Puppeteer、GitHub の npm パッケージは「no longer supported」と表示されており、SQLite サーバー（Python パッケージ、最終リリースは 2025 年 4 月）にも修正は提供されません。この表のメンテナンスされているサーバーを使い、認証情報が必要なサーバーはコードを読んでから導入してください。',
+            text: 'SQLite、PostgreSQL、Puppeteer、GitHub のリファレンスサーバーは `servers-archived` リポジトリに移され、メンテナンスされていません。PostgreSQL、Puppeteer、GitHub の npm パッケージはnpm 上で非推奨（「Archived and unmaintained; no security guarantees」、2026年12月23日に読み取り）と表示されており、SQLite サーバー（Python パッケージ、最終リリースは 2025 年 4 月）にも修正は提供されません。この表のメンテナンスされているサーバーを使い、認証情報が必要なサーバーはコードを読んでから導入してください。',
           },
         ],
       },
@@ -1850,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '`/` やホームディレクトリは絶対に allow-list しないでください。専用の `agent-workspace` フォルダを作成し、エージェントに触らせたいファイルのコピーをそこに置き、そのフォルダ内でのみ動作させてください。エージェントが暴走しても、被害は 1 ディレクトリで止まります。',
+            text: '`/` やホームディレクトリは絶対に allow-list しないでください。専用の `agent-workspace` フォルダを作成し、エージェントに触らせたいファイルのコピーをそこに置き、そのフォルダ内でのみ動作させてください。このサーバー経由でエージェントが暴走しても、被害はそのディレクトリ内にとどまります。追加した他のサーバーには、それぞれ別の到達範囲があります。',
           },
         ],
       },
@@ -1872,7 +1884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Postgres ロールは一度作成し、エージェントにそれ以上の権限を与えないでください：`CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` 続いてロールに `statement_timeout = 30s` を設定してください。エージェントは書き込み不可、drop 不可、無限実行不可になります。',
+            text: 'Postgres ロールは一度作成し、エージェントにそれ以上の権限を与えないでください：`CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` 続いてロールに `statement_timeout = 30s` を設定してください。この権限設定ではロールに書き込み・drop の権限がなく、各ステートメントは 30 秒で打ち切られます（エージェントがこのロール経由でのみ接続する場合）。',
           },
         ],
       },
@@ -1882,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**ブラウザサーバーは 4 つのうち最も強力で最も危険です。** 実際のブラウザを起動し、ナビゲーション、クリック、フォーム入力、スクリーンショットを公開します — つまりブラウザでできるすべてが可能で、フォーム送信も含まれます。',
         items: [
-          '**使うサーバー：** Microsoft の `@playwright/mcp`（`npx @playwright/mcp@latest`）を使います。旧 `@modelcontextprotocol/server-puppeteer` は「no longer supported」と表示されており、`@modelcontextprotocol/server-playwright` という npm パッケージは存在しません。',
+          '**使うサーバー：** Microsoft の `@playwright/mcp`（`npx @playwright/mcp@latest`）を使います。旧 `@modelcontextprotocol/server-puppeteer` はnpm 上で非推奨（「Archived and unmaintained; no security guarantees」、2026年12月23日に読み取り）と表示されており、`@modelcontextprotocol/server-playwright` については、PromptQuorum が 2026年12月23日に npm レジストリへ問い合わせたところ 404 が返りました。',
           '**公開ツール：** `browser_navigate`、`browser_snapshot`、`browser_click`、`browser_type`、`browser_fill_form`、`browser_evaluate`（JavaScript 実行）、`browser_take_screenshot`、`browser_tabs`、`browser_wait_for`。モデルはページを `browser_snapshot`（アクセシビリティスナップショット。Playwright MCP は操作にはスクリーンショットよりこちらを推奨）で読み、スクリーンショットは見るためだけに使います。',
           '**レイテンシとコンテキスト：** 実ブラウザセッションはファイル読み取りより遅く、ページのスナップショットも大きいため、多段ブラウジングはファイル作業よりはるかに多くのコンテキストを使います。コンテキストを 64,000 トークン以上にして、`ollama ps` を確認してください。',
           '**プロファイル：** Playwright MCP は既定で永続的なブラウザプロファイルを使うため、ログインや cookie がセッションをまたいで残ります。`--isolated` を付けるとプロファイルはメモリ上だけに置かれます。サーバーには cookie、ストレージ、トレースなど数十のツールがあり、それぞれがモデルの読むツール一覧を増やします。README には、トークン効率の面でコーディングエージェントが MCP より skills 付き CLI を好む傾向が強まっていると書かれ、MCP は永続的な状態と長時間ループ向けとされています。',
@@ -1905,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**GitHub サーバーは自然言語のリポジトリ作業を API call に変換します。** 4 つの中で最も設定が簡単で、personal access token (PAT) の権限を使って範囲を厳しく絞るのも最も容易です。',
         items: [
-          '**インストール：** GitHub 公式の `github/github-mcp-server` を使い、Docker イメージ（`ghcr.io/github/github-mcp-server`、バージョン 2.4.2、2026年12月22日公開）から `GITHUB_PERSONAL_ACCESS_TOKEN` 環境変数に PAT を入れて実行します（サーバーが提供する OAuth ログインよりトークンが優先されます）。旧 `@modelcontextprotocol/server-github` npm パッケージは「no longer supported」と表示されているので、新規構成では使わないでください。',
+          '**インストール：** GitHub 公式の `github/github-mcp-server` を使い、Docker イメージ（`ghcr.io/github/github-mcp-server`、バージョン 2.4.2、2026年12月22日公開）から `GITHUB_PERSONAL_ACCESS_TOKEN` 環境変数に PAT を入れて実行します（サーバーが提供する OAuth ログインよりトークンが優先されます）。旧 `@modelcontextprotocol/server-github` npm パッケージはnpm 上で非推奨（「Archived and unmaintained; no security guarantees」、2026年12月23日に読み取り）と表示されているので、新規構成では使わないでください。',
           '**公開ツール：** `search_repositories`、`get_file_contents`、`create_or_update_file`、`create_pull_request`、`list_issues`、`issue_read`、`issue_write`（旧 `create_issue` の後継）、`add_issue_comment`、`merge_pull_request`、ほか多数。フルセットは大きいです。',
           '**read-only モード：** サーバーを `--read-only` で起動するか（Docker イメージでは `GITHUB_READ_ONLY=1` を設定）、書き込みツールを隠せます。lockdown モードはプロンプトインジェクションに対するベストエフォートのコンテンツフィルターで、ドキュメントは認可の境界ではないと述べています。',
           '**PAT を絞る。** 特定 repo に絞った fine-grained PAT を、必要最小限の権限（閲覧は Read、PR/issue 作成は Write）で使ってください。実験的エージェントに対して `repo` 権限のクラシック PAT は使わないでください。',
@@ -1922,13 +1934,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**正しいメンタルモデルは「LLM はあなたが渡した鍵を持つ信頼できないインターン」です。** 能力はサーバーと allow-list したインターフェースから来ます — モデルの判断力からは来ません。',
         items: [
-          '**filesystem サーバーを 1 ディレクトリに限定。** `~` や `/` は絶対に使わないでください。`agent-workspace/` フォルダを選び、エージェントに触らせたいファイルのコピーを置きます。エージェントが暴走しても、最悪のケースは 1 フォルダです。',
-          '**データベースサーバーは既定で read-only 運用。** 専用の `agent_ro` ロールを `SELECT` のみの権限と 30 秒の statement timeout で作成すれば、ある種のインシデントカテゴリ全体が消えます。',
+          '**filesystem サーバーを 1 ディレクトリに限定。** `~` や `/` は絶対に使わないでください。`agent-workspace/` フォルダを選び、エージェントに触らせたいファイルのコピーを置きます。このサーバー経由でエージェントが暴走しても、被害はそのフォルダ内にとどまります。他のサーバーには別の到達範囲があります。',
+          '**データベースサーバーは既定で read-only 運用。** 専用の `agent_ro` ロールを `SELECT` のみの権限と 30 秒の statement timeout で作成すれば、このロール経由の誤書き込みを防げます（ロールが読める内容の漏えいまでは防げません）。',
           '**書き込みやシェル系ツールはすべて明示的承認の後ろに。** MCP 仕様は、ツール呼び出しを拒否できる人間が常にいることが望ましい（SHOULD）としています。Goose、Cline、Continue.dev はそれぞれツール単位の承認ルールをサポートしています。読み取りツールは既定で許可、`write_file`、`edit_file`、`execute_command`、`create_pull_request`、フォーム送信を行うブラウザアクションには承認を要求してください。',
           '**ログを確認してください。** MCP 仕様はクライアントがツール使用を記録することが望ましい（SHOULD）としていますが、実際にどこまで記録するかはクライアントごとに違います。頼る前に、自分のクライアントが何を書くか確かめてください。長時間セッション後はログを見て、想定外の操作がないか確認します。',
           '**サードパーティーアクセスはトークンスコープを狭く。** GitHub PAT は 2 つのテスト repo に絞る。Postgres ロールは read-only。ブラウザセッションは認証情報なし。モデルはいずれあなたが想定しなかった操作を試みます；できることの限界は、モデルが正しく振る舞うことに依存させてはいけません。',
           '**エージェントが読むものはすべて信頼できない入力として扱ってください。** Web ページ、issue、ファイルには、モデルに向けた指示が仕込まれていることがあります（プロンプトインジェクション）。読ませるものは制限できないので、できることを制限します：read-only フラグ、狭いトークン、書き込みごとの承認。',
-          '**機密データ作業時はエージェントを air-gap してください。** プライベートデータを扱うとき、エージェント実行中はホストのネットワークアクセスを無効化（または network namespace を使用）してください。ローカルスタックはマシンから何も出しませんが、defense-in-depth はサードパーティーサーバーの不具合をキャッチします。',
+          '**機密データ作業時はエージェントを air-gap してください。** プライベートデータを扱うとき、エージェント実行中はホストのネットワークアクセスを無効化（または network namespace を使用）してください。ローカルスタックはデータをマシン内にとどめられますが、ブラウザ、GitHub、Ollama の Web 検索などのサーバーが接続を開く場合は別です。defense-in-depth はサードパーティーサーバーの不具合をキャッチします。',
           '**MCPサーバーの選定は依存関係選びと同様に扱ってください。** メンテナンスされているリファレンスサーバーの README は、それらを学習用のリファレンス実装であり本番利用向けではないとしており、サードパーティーサーバーの多くはメンテナンスされていません。LM Studio のドキュメントも、信頼できない提供元の MCP は決してインストールしないよう述べています。認証情報が必要なサーバーは、入れる前にコードを読んでください。',
         ],
         callouts: [
@@ -1950,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'レイヤー': 'サーバー', 'Claude Desktop': '同じ MCPサーバー', 'ローカル Ollama + Goose': '同じ MCPサーバー' },
           { 'レイヤー': 'プロトコル', 'Claude Desktop': 'MCP（JSON-RPC 2.0）', 'ローカル Ollama + Goose': 'MCP（JSON-RPC 2.0）' },
           { 'レイヤー': 'リクエストコスト', 'Claude Desktop': 'トークン課金 API', 'ローカル Ollama + Goose': 'API 費用 0 円、ハードと電気代は自己負担' },
-          { 'レイヤー': 'プライバシー', 'Claude Desktop': '既定では会話は Anthropic に送信', 'ローカル Ollama + Goose': 'マシン上に留まる' },
+          { 'レイヤー': 'プライバシー', 'Claude Desktop': '既定では会話は Anthropic に送信', 'ローカル Ollama + Goose': 'マシン上に置ける。Web 系サーバーは通信する' },
           { 'レイヤー': 'レート制限', 'Claude Desktop': 'API レート制限が適用', 'ローカル Ollama + Goose': 'ハードウェアスループットのみが制約' },
           { 'レイヤー': 'tool call 品質', 'Claude Desktop': 'Claude モデルに依存', 'ローカル Ollama + Goose': 'ローカルモデルに依存、自分で試す' },
           { 'レイヤー': 'インターネット必要', 'Claude Desktop': '必要', 'ローカル Ollama + Goose': 'サーバー自身が fetch する場合のみ（例：ブラウザ）' },
@@ -1964,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B（`gemma4:31b`）** — ダウンロードは 19–20 GB、コンテキスト 256K、`tools` タグ付き。24 GB GPU では 64,000 トークンのコンテキストに回す余裕が小さいため、`ollama ps` で確認してください。連鎖した tool call は PromptQuorum では計測していません。下の tool calling 比較を参照してください。',
           '**GLM-4.7 Flash（`glm-4.7-flash`）** — ダウンロードは 19 GB、コンテキスト 198K、`tools` タグ付き。',
-          '**Qwen3.6 27B（`qwen3.6:27b`）** — 約 18–19 GB、コンテキスト 256K、`tools` タグ付き。**Qwen3.8 27B（`qwen3.8`、27b サイズ）** は Ollama ライブラリでより新しく、同じサイズ帯・コンテキスト・タグですが、PromptQuorum は MCP では試していません。**Qwen3 32B（`qwen3:32b`）** と **Qwen3-Coder 30B（`qwen3-coder:30b`）** は約 19 GB、コンテキスト 256K、`tools` タグ付きで、Coder はコード寄りのエージェント作業向けです。',
+          '**Qwen3.6 27B（`qwen3.6:27b`）** — 約 18–19 GB、コンテキスト 256K、`tools` タグ付き。**Qwen3.8 27B（`qwen3.8`、27b サイズ）** は Ollama ライブラリでより新しく、同じサイズ帯・コンテキスト・タグですが、PromptQuorum は MCP では試していません。**Qwen3 32B（`qwen3:32b`）** は約 20 GB でコンテキストは 40K と、Ollama のドキュメントがエージェント向けに推奨する 64,000 トークンを下回ります。**Qwen3-Coder 30B（`qwen3-coder:30b`）** は約 19 GB、コンテキスト 256K です。どちらも `tools` タグ付きで、Coder はコード寄りのエージェント作業向けです。',
           '**gpt-oss 20B（`gpt-oss:20b`）** — ダウンロード 14 GB、コンテキスト 128K、`tools` タグ付きで、この一覧で最小のダウンロードです。**Llama 3.3 70B（`llama3.3:70b`）** — ダウンロード 43 GB、コンテキスト 128K、`tools` タグ付き。43 GB を超える GPU／ユニファイドメモリとコンテキスト分の余裕があるマシンでのみ使ってください。',
           '**pull する前にタグを確認：** Ollama は tool 対応モデルをライブラリページの `tools` タグで示しています。サードパーティーの MCP 解説では、ごく小さいモデルで形式不正または抜け落ちた tool call が報告されています。小さいモデルで止まる場合は、クライアントを変える前に、タグ付きのより大きいモデルを試してください。',
           '任意のモデルで tool call 品質を改善する構造化プロンプティング手法は、[Chain-of-Thought Prompting](/ja/prompt-engineering/chain-of-thought-prompting) を参照してください。',
@@ -1988,15 +2000,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'nihon-katsuyo',
         title: '日本ユーザーのための活用ポイント',
         content:
-          '**日本企業にとってローカル MCP は、クラウドエージェントが直面する個人情報保護法（APPI）と METI AI ガバナンスのハードルを直接下げます。** モデル、クライアント、すべてのツールサーバーが自社マシン上で動く構成なら、データは一切エンドポイントを離れません。',
+          '**日本企業にとってローカル MCP は、クラウドエージェントで問題になりやすい個人情報保護法（APPI）上の論点を減らせる可能性があります。** モデル、クライアント、ツールサーバーが自社マシン上で動き、ブラウザや GitHub などネットワークに接続するサーバーが個人データを外部に送らない構成なら、LLM 層からデータが外部に出ることはありません。これは法的助言ではありません。',
         items: [
-          '**METI AI ガバナンス 2024：** 経済産業省の AI ガバナンスガイドラインは、特に金融、医療、法務など規制業界での AI 利用において、データ保護とトレーサビリティを求めています。ローカル MCP スタックは外部データ送信を排除し、クライアントのログがあればトレーサビリティの材料にできるため、これらの要件に沿いやすい構成です。',
-          '**個人情報保護法（APPI）：** 顧客データや従業員データをクラウド AI プロバイダーに送るには、第三者提供の同意とリスク評価が必要です。ローカル推論ではこの第三者提供自体が発生せず、契約上の負担と説明責任が大幅に軽減されます。',
+          '**行政のガイドライン：** 経済産業省などが公表する AI 関連のガイドラインの内容は、ここでは要件として引用しません（PromptQuorum は一次資料を読んでいません）。自社の規程やガイドラインへの対応は、各社の担当部門または専門家に確認してください。',
+          '**個人情報保護法（APPI）：** 顧客データや従業員データをクラウド AI プロバイダーに送る場合、委託か第三者提供か、外国にある第三者への提供に当たるかなど、個別の整理と手続きが必要になることがあります。ローカル推論では LLM 層でこの送信自体が発生しない構成にでき、契約や説明の負担を減らせる可能性があります。',
           '**日本企業のユースケース：** 法律事務所、税理士法人、医療機関、製造業の設計部門、人事 — クライアント・患者・従業員データを OpenAI、Anthropic、Google に送れない領域すべて。十分なユニファイドメモリを搭載した Apple シリコンの Mac や RTX 4090 搭載ワークステーションで 27B–32B モデルが動き、書類要約、契約レビュー、社内データベースに対するコード片の検証ができます。',
           '**国内の MCP サーバーの例：** 国土交通省は令和8年2月26日の報道発表で「地理空間MCP Server（α版）」を公開しました。不動産情報ライブラリ API が提供する 35 種類のデータのうち 25 種類を取得できるとされています。MCP が国内の公的データにも広がっている例です。ただしこれは外部の公開 API を呼ぶサーバーで、ローカルで完結するものではありません。出典は [国土交通省の報道発表](https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00076.html)（2026年12月23日に読み取り）。',
-          '**東アジアのデータ越境：** 日本、シンガポール、マレーシア、韓国はそれぞれ独自のデータ residency 枠組みを持ち、APAC 全域へのクロスボーダー転送には個別の評価が必要です。ローカル推論はこの転送を完全に回避し、東アジアでの multi-region 展開時のコンプライアンス負担を取り除きます。',
-          '**日本の中堅企業（中小企業）：** 大企業向けに作られたクラウド AI 契約は、中小企業にとってはコスト・契約レビュー両面でハードルが高いケースが多く、PoC が頓挫しがちです。ローカル MCP スタックは設備投資 1 回（マシン代）のみで月額課金なし、契約も社内のみで完結します。',
-          '**監査と説明責任：** MCP クライアントのログ（Goose、Cline、Continue.dev。ログを書くクライアントの場合）は「エージェントが想定外の操作をしていないこと」を示す主たる証拠になります。先に何が記録されるか確認してください。WORM ストレージや、エージェント自身からは上書き不可能な Git リポジトリに保存してください。日本の監査文化との親和性は高いです。',
+          '**東アジアのデータ越境：** 日本、シンガポール、マレーシア、韓国はそれぞれ独自のデータ越境の規律を持つ場合があり、APAC 全域へのクロスボーダー転送には個別の評価が必要です。ローカル推論は LLM 層でのこの転送を避けられますが、ブラウザや GitHub などのサーバーは通信するため、multi-region 展開でも個別の評価は引き続き必要です。',
+          '**日本の中堅企業（中小企業）：** 大企業向けに作られたクラウド AI 契約は、中小企業にとってはコスト・契約レビュー両面でハードルが高いケースが多く、PoC が頓挫しがちです。ローカル MCP スタックは設備投資が中心で API の月額課金は発生せず（電気代や運用コストは別）、LLM 層の外部契約を不要にできます。',
+          '**監査と説明責任：** MCP クライアントのログ（Goose、Cline、Continue.dev。ログを書くクライアントの場合）は「エージェントが想定外の操作をしていないこと」を示す主たる証拠になります。先に何が記録されるか確認してください。WORM ストレージや、エージェント自身からは上書き不可能な Git リポジトリに保存してください。',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: '法的助言ではありません。法的根拠、安全管理措置、リスク評価は各社が自ら判断する事項です。必要に応じて専門家に確認してください。',
+          },
         ],
       },
       commonMistakes: {
@@ -2010,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**間違い 5：Ollama を既定のコンテキストのまま使う。** 既定は VRAM 24 GiB 未満で 4k で、Ollama のドキュメントはエージェント、Web 検索、コーディングツールに 64,000 トークン以上を推奨しています。ブラウザのスナップショットは大きいので、ブラウザ作業ほどコンテキストが必要です。`OLLAMA_CONTEXT_LENGTH` を設定し、`ollama ps` を確認してください。',
           '**間違い 6：エージェントに判断力があると仮定。** ありません。モデルは「これは本番データベース」「この PR はデプロイされる」という概念を持ちません。権限が唯一のバリアです。',
           '**間違い 7：リファレンスサーバーを最初に全部入れる。** ツールが多い = system prompt が大きい = ツール選択が遅く不正確になります。`filesystem` から始めて、必要になったら他を追加してください。',
-          '**間違い 8：古いチュートリアルのアーカイブ済みリファレンスサーバーを入れる。** npm パッケージ `@modelcontextprotocol/server-postgres`、`-puppeteer`、`-github` は「no longer supported」と表示されており、SQLite サーバーもアーカイブ済みです。古いガイドには、存在しない npm パッケージ（`server-sqlite`、`server-playwright`）を挙げているものもあります。上で挙げたメンテナンスされているサーバーを使ってください。',
+          '**間違い 8：古いチュートリアルのアーカイブ済みリファレンスサーバーを入れる。** npm パッケージ `@modelcontextprotocol/server-postgres`、`-puppeteer`、`-github` はnpm 上で非推奨（「Archived and unmaintained; no security guarantees」、2026年12月23日に読み取り）と表示されており、SQLite サーバーもアーカイブ済みです。古いガイドには npm パッケージ（`server-sqlite`、`server-playwright`）を挙げているものもあり、PromptQuorum が 2026年12月23日に npm レジストリへ問い合わせたところ、両方の `@modelcontextprotocol/` 名で 404 が返りました。上で挙げたメンテナンスされているサーバーを使ってください。',
           '**間違い 9：MCP の設定を Ollama に書こうとする。** PromptQuorum が 2026年12月23日に読み取った Ollama のドキュメントには MCP の設定項目が見当たりませんでした。サーバーはクライアント側で設定します（Goose の `extensions`、Cline や Continue.dev の MCP 設定）。',
           '**間違い 10：ツールが動いた証拠がない。** モデルは記憶から答えても正しそうに見えます。値をファイルの中だけに置いて尋ね（Step 6）、構成を信頼する前に確かめてください。',
         ],
@@ -2076,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP は Windows で動きますか？',
-            a: 'はい。Ollama、Goose、Cline、Continue.dev、LM Studio はすべて Windows で動きます。MCPサーバーは Node.js または Python のサブプロセスとして動作し、両ランタイムは Windows で完全にサポートされています。プラットフォーム固有の唯一の落とし穴はパス処理 — 設定でフォワードスラッシュを使うか、バックスラッシュを正しくエスケープしてください。それ以外は macOS や Linux と同じ体験です。',
+            a: 'はい。Ollama、Goose、Cline、Continue.dev、LM Studio はすべて Windows で動きます。MCPサーバーは Node.js または Python のサブプロセスとして動作し、Node.js は Windows x64 を Tier 1 プラットフォームとして挙げており（Node.js BUILDING.md、2026年12月23日に読み取り）、Python のドキュメントにも Windows での利用ガイドがあります。プラットフォーム固有のつまずきやすい点はパス処理 — 設定でフォワードスラッシュを使うか、バックスラッシュを正しくエスケープしてください。個々のサーバーは Windows で挙動が異なる場合があるので、1 つずつ試してください。',
           },
           {
             q: 'MCP の tool call をサンドボックスする方法は？',
@@ -2116,15 +2134,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'アーカイブされた公式 MCPサーバーはどれで、代わりに何を使えばよいですか？',
-            a: 'SQLite、PostgreSQL、Puppeteer、GitHub（ほか）のリファレンスサーバーは `servers-archived` リポジトリに移され、メンテナンスされていません。npm パッケージ（存在するもの）は「no longer supported」と表示され、セキュリティ修正も提供されません。メンテナンスされている代替：GitHub には GitHub 公式の `github/github-mcp-server`、ブラウザ自動化には Microsoft の `@playwright/mcp`、Postgres には制限モードの `postgres-mcp`（Crystal DBA）。SQLite にはメンテナンスされている公式サーバーがないため、ファイルのコピーにアーカイブ済みサーバーを使うか、データを Postgres に読み込んでください。filesystem サーバーは引き続きメンテナンスされているリファレンスサーバーです。',
+            a: 'SQLite、PostgreSQL、Puppeteer、GitHub（ほか）のリファレンスサーバーは `servers-archived` リポジトリに移され、メンテナンスされていません。npm パッケージ（存在するもの）はnpm 上で非推奨（「Archived and unmaintained; no security guarantees」、2026年12月23日に読み取り）と表示され、セキュリティの保証もありません。メンテナンスされている代替：GitHub には GitHub 公式の `github/github-mcp-server`、ブラウザ自動化には Microsoft の `@playwright/mcp`、Postgres には制限モードの `postgres-mcp`（Crystal DBA）。SQLite にはメンテナンスされている公式サーバーがないため、ファイルのコピーにアーカイブ済みサーバーを使うか、データを Postgres に読み込んでください。filesystem サーバーは引き続きメンテナンスされているリファレンスサーバーです。',
           },
           {
-            q: 'ローカル MCP エージェントで METI AI ガバナンスをどう適用しますか？',
-            a: '経済産業省の AI ガバナンスガイドライン 2024 は、特に金融・医療・法務などの規制業界における AI 活用に対し、データ保護、トレーサビリティ、説明責任を求めています。ローカル MCP スタックはこれら 3 つの軸すべてに直接整合します：第一に、外部データ送信が発生しないため第三者提供のリスクがなく、APPI（個人情報保護法）の負担も軽減されます。第二に、MCP クライアントのログ（Goose、Cline、Continue.dev。記録内容はクライアントによって異なるので事前に確認してください）が tool call と結果を時系列で残せれば、トレーサビリティの証拠になります。第三に、サーバーごとの権限設定（filesystem は 1 ディレクトリ、データベースは read-only ロール、GitHub は fine-grained PAT）が、説明責任に必要な「何が起きうるか」の境界を明確に定義します。日本の大企業の社内監査文化と整合性が高く、内部監査での説明が容易です。',
+            q: 'ローカル MCP エージェントは社内の AI 利用ルールの説明にどう役立ちますか？',
+            a: 'ローカル MCP 構成は、「何が起きうるか」「何が記録されるか」を説明しやすくする材料になります。第一に、サーバーごとの権限設定（filesystem は 1 ディレクトリ、データベースは read-only ロール、GitHub は fine-grained PAT）が、エージェントにできることの境界を明確にします。第二に、MCP クライアントのログ（Goose、Cline、Continue.dev。記録内容はクライアントによって異なるので事前に確認してください）が tool call と結果を時系列で残せれば、追跡の材料になります。第三に、ブラウザや GitHub などネットワークに接続するサーバーを除けば、データを外部に送らない構成にでき、APPI 上の第三者提供の論点を減らせる可能性があります。経済産業省などが公表する AI 関連のガイドラインや社内規程への対応は、各社の担当部門または専門家に確認してください（法的助言ではありません）。',
           },
           {
             q: 'ローカル MCP エージェントで日本企業のセキュリティ要件を満たせますか？',
-            a: 'はい、特にデータ residency と第三者監査の観点で適合性が高いです。日本企業のセキュリティ標準（金融機関の FISC、医療機関の 3 省 2 ガイドライン、製造業の社内 ISMS）はいずれも、機密データを扱うシステムについて「外部送信の有無」「アクセス制御」「監査ログ」を中心評価項目に置いています。ローカル MCP スタックでは、十分なユニファイドメモリを搭載した Apple シリコンの Mac や RTX 4090 搭載ワークステーションでモデル、MCP クライアント、すべてのサーバーが同一マシン上で動作するため、外部送信は発生しません。アクセス制御は filesystem サーバーの allow-list、Postgres ロール、GitHub PAT の fine-grained scope で多層化できます。MCP クライアントがログを書く場合は、それを WORM ストレージや内部 Git リポジトリに保管できます。中堅企業（中小企業）にとっては、月額課金なしで PoC を社内完結できる点も大きな利点です。',
+            a: 'ローカル構成は外部送信を減らせますが、各社のセキュリティ要件を満たすかどうかは個別の評価が必要です（法的助言ではありません）。日本企業のセキュリティ標準（金融機関の FISC、医療機関の 3 省 2 ガイドライン、製造業の社内 ISMS など）は、機密データを扱うシステムについて「外部送信の有無」「アクセス制御」「監査ログ」などを評価項目に含むのが一般的ですが、具体的な要件は各基準・各社の規程によります。ローカル MCP スタックでは、十分なユニファイドメモリを搭載した Apple シリコンの Mac や RTX 4090 搭載ワークステーションでモデル、MCP クライアント、すべてのサーバーを同一マシン上で動かせるため、LLM 層の外部送信は発生しません（ブラウザや GitHub などのサーバーは通信します）。アクセス制御は filesystem サーバーの allow-list、Postgres ロール、GitHub PAT の fine-grained scope で多層化できます。MCP クライアントがログを書く場合は、それを WORM ストレージや内部 Git リポジトリに保管できます。中堅企業（中小企業）にとっては、API の月額課金なしで PoC を社内で進めやすい点も利点になりえます。',
           },
         ],
       },
@@ -2159,9 +2177,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Model Context Protocol (MCP) 是本地 Ollama 模型与你的机器其余部分之间缺失的那一层。一个配置文件加上支持 tool calling 的模型，同一个智能体即可查询 Postgres 数据库、在沙箱目录中读写文件、驱动无头浏览器、提交 GitHub Pull Request——模型和服务器都运行在你的笔记本上，只有浏览器服务器和 GitHub 服务器会访问网络。Ollama 没有内置 MCP 客户端（PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 页面或设置项），因此本指南用客户端 Goose 来连接两者：安装步骤和配置与当前 Goose 文档一致，所选服务器仍在维护，安全模型也不假设你信任模型。',
     metaDescription:
-      'Ollama 没有内置 MCP 客户端。用 Goose 把本地模型连接到文件、Postgres、浏览器和 GitHub，附可用配置、仍在维护的服务器和安全权限设置。',
+      '2026年12月23日读取的 Ollama 文档中没有 MCP 客户端。用 Goose 把本地模型连接到文件、Postgres、浏览器和 GitHub，附可用配置与收紧的权限设置。',
     twitterDescription:
-      'Ollama 没有内置 MCP 客户端，由 Goose 等客户端来承担。可用的 Goose 配置、应安装的仍在维护的服务器（以及应避开的已归档服务器），还有一个不信任模型的安全设计。',
+      '2026年12月23日读取的 Ollama 文档中没有 MCP 客户端，由 Goose 等客户端来承担。可用的 Goose 配置、应安装的仍在维护的服务器（以及应避开的已归档服务器），还有一个不信任模型的安全设计。',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -2195,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地 ai 连接文件 mcp',
     ],
     leadAnswerBlock:
-      '**Ollama 没有内置 MCP 客户端。用 Goose 等 MCP 客户端，可把它连接到文件、Postgres、浏览器和 GitHub 的服务器。为支持 tool calling 的模型配置至少 64000 token 的上下文，按服务器收紧权限，所有写入操作由你亲自批准。**',
+      '**2026年12月23日读取的 Ollama 文档中没有 MCP 客户端；用 Goose 等 MCP 客户端，可把它连接到文件、Postgres、浏览器和 GitHub 的服务器。为支持 tool calling 的模型配置至少 64000 token 的上下文，按服务器收紧权限，所有写入操作由你亲自批准。**',
     quickAnswerTop: {
       zh: {
         question: '能否在本地用 MCP 和 Ollama 运行 AI 智能体？',
@@ -2308,7 +2326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'SQLite、PostgreSQL、Puppeteer 和 GitHub 的参考服务器已移至 `servers-archived` 仓库，不再维护。PostgreSQL、Puppeteer 和 GitHub 的 npm 包被标记为「no longer supported」，SQLite 服务器（Python 包，最后一次发布在 2025 年 4 月）同样没有修复。请使用表中仍在维护的服务器，并在安装任何需要凭据的服务器之前先阅读其代码。',
+            text: 'SQLite、PostgreSQL、Puppeteer 和 GitHub 的参考服务器已移至 `servers-archived` 仓库，不再维护。PostgreSQL、Puppeteer 和 GitHub 的 npm 包被 npm 标记为已弃用（「Archived and unmaintained; no security guarantees」，2026年12月23日读取），SQLite 服务器（Python 包，最后一次发布在 2025 年 4 月）同样没有修复。请使用表中仍在维护的服务器，并在安装任何需要凭据的服务器之前先阅读其代码。',
           },
         ],
       },
@@ -2391,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '永远不要 allow-list `/` 或你的 home 目录。建立专用 `agent-workspace` 文件夹，把希望智能体接触的文件副本放进去，仅让它在该文件夹内操作。即便智能体出错，影响也止步于一个目录。',
+            text: '永远不要 allow-list `/` 或你的 home 目录。建立专用 `agent-workspace` 文件夹，把希望智能体接触的文件副本放进去，仅让它在该文件夹内操作。即便智能体通过该服务器出错，影响也限于该目录；你另外添加的服务器各有自己的访问范围。',
           },
         ],
       },
@@ -2413,7 +2431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '一次性创建 Postgres 角色并不再额外授权：`CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` 然后给该角色设 `statement_timeout = 30s`。智能体既不能写入也不能 drop，更不能无限运行。',
+            text: '一次性创建 Postgres 角色并不再额外授权：`CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` 然后给该角色设 `statement_timeout = 30s`。按此授权，该角色没有写入和 drop 权限，每条语句 30 秒后终止（前提是智能体只通过该角色连接）。',
           },
         ],
       },
@@ -2423,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**浏览器服务器是四者中最强大也最危险的。** 它启动真实浏览器并暴露导航、点击、表单填写与截图——也就是说，它能完成你在浏览器里能做的一切，包括提交表单。',
         items: [
-          '**选哪个服务器：** 使用微软的 `@playwright/mcp`（`npx @playwright/mcp@latest`）。旧的 `@modelcontextprotocol/server-puppeteer` 已被标记为「no longer supported」，而 npm 上并不存在 `@modelcontextprotocol/server-playwright` 这个包。',
+          '**选哪个服务器：** 使用微软的 `@playwright/mcp`（`npx @playwright/mcp@latest`）。旧的 `@modelcontextprotocol/server-puppeteer` 已被 npm 标记为已弃用（「Archived and unmaintained; no security guarantees」，2026年12月23日读取），而 PromptQuorum 于 2026年12月23日向 npm 注册表发起查询，`@modelcontextprotocol/server-playwright` 返回 404。',
           '**暴露的工具：** `browser_navigate`、`browser_snapshot`、`browser_click`、`browser_type`、`browser_fill_form`、`browser_evaluate`（运行 JavaScript）、`browser_take_screenshot`、`browser_tabs`、`browser_wait_for`。模型通过 `browser_snapshot`（无障碍快照，Playwright MCP 建议采取操作时优先用它而不是截图）读取页面，截图只用来查看。',
           '**延迟与上下文：** 真实浏览器会话比读文件慢，页面快照又很大，因此多步浏览消耗的上下文远多于文件任务。请把上下文设为至少 64000 token，并检查 `ollama ps`。',
           '**配置文件：** Playwright MCP 默认使用持久化的浏览器配置，登录状态和 cookie 会跨会话保留；`--isolated` 标志让配置只保存在内存中。该服务器有数十个工具（cookie、存储、tracing 等），每个都会增加模型要读取的工具列表。其 README 指出，为节省 token，编码智能体越来越倾向于用带 skills 的 CLI 取代 MCP，而 MCP 保留给持久状态和长时间循环。',
@@ -2446,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**GitHub 服务器把自然语言的仓库工作转化为 API 调用。** 它在四者中配置最简单，并通过 personal access token (PAT) 权限实现最容易的紧密限定。',
         items: [
-          '**安装：** 使用 GitHub 官方的 `github/github-mcp-server`，通过其 Docker 镜像（`ghcr.io/github/github-mcp-server`，2.4.2 版，2026年12月22日发布）运行，并将 PAT 放入 `GITHUB_PERSONAL_ACCESS_TOKEN` 环境变量（该令牌优先于服务器同样提供的 OAuth 登录）。旧的 `@modelcontextprotocol/server-github` npm 包已被标记为「no longer supported」；新的配置不要使用它。',
+          '**安装：** 使用 GitHub 官方的 `github/github-mcp-server`，通过其 Docker 镜像（`ghcr.io/github/github-mcp-server`，2.4.2 版，2026年12月22日发布）运行，并将 PAT 放入 `GITHUB_PERSONAL_ACCESS_TOKEN` 环境变量（该令牌优先于服务器同样提供的 OAuth 登录）。旧的 `@modelcontextprotocol/server-github` npm 包已被 npm 标记为已弃用（「Archived and unmaintained; no security guarantees」，2026年12月23日读取）；新的配置不要使用它。',
           '**暴露的工具：** `search_repositories`、`get_file_contents`、`create_or_update_file`、`create_pull_request`、`list_issues`、`issue_read`、`issue_write`（取代了旧的 `create_issue`）、`add_issue_comment`、`merge_pull_request`，以及许多其他工具。完整工具表面较大。',
           '**只读模式：** 用 `--read-only` 启动服务器（Docker 镜像则设置 `GITHUB_READ_ONLY=1`）即可隐藏写入工具。其 lockdown 模式是针对提示注入的尽力而为的内容过滤器；文档称它不是授权边界。',
           '**收紧 PAT。** 使用限定到具体仓库的 fine-grained PAT，权限仅到必要最小（浏览给 Read，PR/issue 创建给 Write）。不要在实验性智能体上使用带 `repo` 权限的经典 PAT。',
@@ -2463,13 +2481,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**正确的心智模型是「LLM 是一个手里拿着你给的钥匙的不可信实习生」。** 能力来自服务器与你 allow-list 的接口——不来自模型的判断力。',
         items: [
-          '**将 filesystem 服务器限定到一个目录。** 永不 `~` 或 `/`。选定 `agent-workspace/` 文件夹，把智能体需要接触的文件副本放进去。即便智能体出错，最坏情况是一个文件夹。',
-          '**数据库服务器默认只读运行。** 用仅 `SELECT` 授权且 statement timeout 为 30 秒的专用 `agent_ro` 角色，可以整体消除一类事故。',
+          '**将 filesystem 服务器限定到一个目录。** 永不 `~` 或 `/`。选定 `agent-workspace/` 文件夹，把智能体需要接触的文件副本放进去。即便智能体通过该服务器出错，影响也限于该文件夹；其他服务器各有自己的访问范围。',
+          '**数据库服务器默认只读运行。** 用仅 `SELECT` 授权且 statement timeout 为 30 秒的专用 `agent_ro` 角色，可以避免经由该角色的误写入（但无法阻止该角色可读内容的泄露）。',
           '**所有写入或 shell 工具都置于明确授权之后。** MCP 规范指出，应当始终有一个人能够拒绝工具调用（SHOULD）。Goose、Cline、Continue.dev 都支持按工具的授权规则。读取工具默认放行；`write_file`、`edit_file`、`execute_command`、`create_pull_request` 以及任何提交表单的浏览器动作都需要授权。',
           '**检查日志。** MCP 规范指出客户端应当记录工具使用情况（SHOULD），但不同客户端实际记录多少并不一样，依赖之前请先确认你的客户端写了什么。长会话之后扫一眼日志，看有没有你未预期的操作。',
           '**第三方访问的 token 范围要紧。** GitHub PAT 限定到两个测试仓库。Postgres 角色只读。浏览器会话不带凭据。模型迟早会尝试你未预期的事；它能做什么的边界，不能依赖模型的「自觉」。',
           '**把智能体读到的一切都当作不可信输入。** 网页、issue 或文件里可能藏着针对模型的指令（提示注入）。你无法限制智能体读什么，所以要限制它能做什么：只读标志、范围窄的 token，以及对每次写入的授权。',
-          '**敏感数据工作时让智能体 air-gap。** 处理私有数据时关闭主机的网络访问（或使用 network namespace）。本地栈本就不向外发数据，但纵深防御能兜住第三方服务器的失误。',
+          '**敏感数据工作时让智能体 air-gap。** 处理私有数据时关闭主机的网络访问（或使用 network namespace）。本地栈可以把数据留在本机，除非浏览器、GitHub 或 Ollama 网络搜索等服务器发起连接；纵深防御能兜住第三方服务器的失误。',
           '**像对待依赖一样选 MCP 服务器。** 仍在维护的参考服务器的 README 称它们是教学用的参考实现，并非生产就绪，许多第三方服务器也不再维护。LM Studio 文档写道：绝不要安装来源不可信的 MCP。在为某个需要凭据的服务器安装前，请先阅读其代码。',
         ],
         callouts: [
@@ -2491,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '层级': '服务器', 'Claude Desktop': '同一套 MCP 服务器', '本地 Ollama + Goose': '同一套 MCP 服务器' },
           { '层级': '协议', 'Claude Desktop': 'MCP（JSON-RPC 2.0）', '本地 Ollama + Goose': 'MCP（JSON-RPC 2.0）' },
           { '层级': '单次请求成本', 'Claude Desktop': '按 token 计费的 API', '本地 Ollama + Goose': 'API 费用 0 元；硬件和电费自付' },
-          { '层级': '隐私性', 'Claude Desktop': '默认对话发到 Anthropic', '本地 Ollama + Goose': '保留在本机' },
+          { '层级': '隐私性', 'Claude Desktop': '默认对话发到 Anthropic', '本地 Ollama + Goose': '可留在本机；联网类服务器会访问网络' },
           { '层级': '速率限制', 'Claude Desktop': '受 API 速率限制', '本地 Ollama + Goose': '仅受硬件吞吐量限制' },
           { '层级': 'tool call 质量', 'Claude Desktop': '取决于 Claude 模型', '本地 Ollama + Goose': '取决于本地模型；请自行测试' },
           { '层级': '需要联网', 'Claude Desktop': '需要', '本地 Ollama + Goose': '仅当服务器自身需要（如浏览器）' },
@@ -2505,7 +2523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B (`gemma4:31b`)** —— 下载约 19–20 GB，256K 上下文窗口，带 `tools` 标签。在 24 GB GPU 上留给 64000 token 上下文的余量很小，请检查 `ollama ps`。PromptQuorum 没有测量它的链式 tool call；见下方的 tool calling 对比。',
           '**GLM-4.7 Flash (`glm-4.7-flash`)** —— 下载 19 GB，198K 上下文窗口，带 `tools` 标签。',
-          '**Qwen3.6 27B (`qwen3.6:27b`)** —— 约 18–19 GB，256K 上下文，带 `tools` 标签。**Qwen3.8 27B (`qwen3.8`，27b 规格)** 在 Ollama 模型库中更新，规格、上下文和标签相同；PromptQuorum 未在 MCP 下测试过。**Qwen3 32B (`qwen3:32b`)** 与 **Qwen3-Coder 30B (`qwen3-coder:30b`)** 约 19 GB，256K 上下文，带 `tools` 标签；Coder 版本面向代码形态的智能体工作。',
+          '**Qwen3.6 27B (`qwen3.6:27b`)** —— 约 18–19 GB，256K 上下文，带 `tools` 标签。**Qwen3.8 27B (`qwen3.8`，27b 规格)** 在 Ollama 模型库中更新，规格、上下文和标签相同；PromptQuorum 未在 MCP 下测试过。**Qwen3 32B (`qwen3:32b`)** 约 20 GB，上下文窗口为 40K，低于 Ollama 文档为智能体推荐的 64000 token；**Qwen3-Coder 30B (`qwen3-coder:30b`)** 约 19 GB，256K 上下文。两者都带 `tools` 标签，Coder 版本面向代码形态的智能体工作。',
           '**gpt-oss 20B (`gpt-oss:20b`)** —— 下载 14 GB，128K 上下文窗口，带 `tools` 标签，是这份列表里最小的下载。**Llama 3.3 70B (`llama3.3:70b`)** —— 下载 43 GB，128K 上下文，带 `tools` 标签；仅当你的硬件有超过 43 GB 的 GPU 或统一内存并留有上下文余量时再用。',
           '**拉取前先看标签：** Ollama 在模型库页面用 `tools` 标签标出支持工具调用的模型。第三方 MCP 指南报告很小的模型会输出格式错误或被跳过的 tool call；如果小模型卡住，请先换用带标签的更大模型，再考虑更换客户端。',
           '提升任何模型 tool call 质量的结构化提示工程方法，参见 [Chain-of-Thought Prompting](/zh/prompt-engineering/chain-of-thought-prompting)。',
@@ -2529,14 +2547,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-enterprise',
         title: '中国企业的应用方案',
         content:
-          '**对中国企业而言，本地 MCP 智能体直接回应了云端智能体在《数据安全法》《个人信息保护法》《网络安全法》三法体系下面临的合规压力。** 当模型、客户端与所有工具服务器都在企业自有机器上运行时，数据并不离境，也不离厂。',
+          '**对中国企业而言，本地 MCP 智能体可以缓解云端智能体在《数据安全法》《个人信息保护法》《网络安全法》三法体系下面临的部分合规压力（不构成法律建议）。** 当模型、客户端与所有工具服务器都在企业自有机器上运行，且浏览器、GitHub 等联网服务器不向外发送个人信息时，LLM 层不会产生数据出境环节。',
         items: [
-          '**《数据安全法》(2021)：** 数据分级分类与重要数据出境评估是云端 AI 部署的核心障碍。本地 MCP 栈不产生数据出境行为，重要数据始终留在企业内网，对应「分级分类」中较高级别数据可在不触发出境评估的前提下使用 LLM 能力。',
-          '**《个人信息保护法》(PIPL)：** PIPL 第 23 条对个人信息委托处理与第三方提供有严格要求；第 38 条对跨境提供个人信息额外要求安全评估或单独同意。本地推理消除了 LLM 层的第三方处理者关系，简化了与 OpenAI、Anthropic、Google 等境外 AI 服务商相关的合规路径。',
-          '**《网络安全法》与等保（MLPS 2.0）：** 关键信息基础设施运营者与三级以上系统须满足数据本地化与日志可审计要求。本地 MCP 客户端的日志（Goose、Cline、Continue.dev；是否记录以及记录多少取决于客户端）可以作为 tool call 行为的证据存档，是否满足等保审计要求应由你的安全负责人判断。',
-          '**中国企业实际应用场景：** 银行（信贷材料分析）、医院（病历摘要）、律师事务所（合同审阅）、制造业（图纸辅助设计）、政府机关（公文助理）——所有「客户/患者/公民数据不能出企业」的场景都适用。内存充足的 Apple 芯片 Mac 或搭载 RTX 4090 的工作站可运行 27B–32B 模型，覆盖摘要、合规检查、内部数据库代码片段验证等核心需求。',
-          '**头部互联网公司参考：** 阿里巴巴、腾讯、华为、字节跳动、百度等对自研模型与外部模型混用早有实践；本地 MCP 协议层为「内部模型 + 内部数据」组合提供了一套与云端方案 wire 兼容的工具栈，便于在内外部环境之间迁移工具实现而不重写。',
-          '**注意事项：** 浏览器服务器是合规上最敏感的组件，建议为其单独建立网络隔离环境并禁止访问支付/办公等高影响系统；GitHub PAT 须改为企业内部 Git（GitLab/Gitea）的等价 token 并按仓库限定权限；审计日志须落入 WORM 存储或不可被智能体覆写的内部 Git 仓库以满足等保留存要求。',
+          '**《数据安全法》(2021)：** 数据分级分类与重要数据出境评估是云端 AI 部署中常见的合规关注点。本地 MCP 栈在 LLM 层可以不产生数据出境行为，数据可留在企业内网；是否触发出境评估，须由企业的安全负责人或律师判断。',
+          '**《个人信息保护法》(PIPL)：** PIPL 对个人信息的委托处理、向其他处理者提供以及跨境提供设有专门要求（具体条款请对照法条原文）。本地推理可以避免 LLM 层的第三方处理关系，减少与 OpenAI、Anthropic、Google 等境外 AI 服务商相关的合规环节。',
+          '**《网络安全法》与等保（MLPS 2.0）：** 关键信息基础设施运营者与较高等级系统通常面临数据本地化与日志可审计要求。本地 MCP 客户端的日志（Goose、Cline、Continue.dev；是否记录以及记录多少取决于客户端）可以作为 tool call 行为的证据存档，是否满足等保审计要求应由你的安全负责人判断。',
+          '**中国企业实际应用场景：** 银行（信贷材料分析）、医院（病历摘要）、律师事务所（合同审阅）、制造业（图纸辅助设计）、政府机关（公文助理）——这类「客户/患者/公民数据不能出企业」的场景都可以考虑采用。内存充足的 Apple 芯片 Mac 或搭载 RTX 4090 的工作站可运行 27B–32B 模型，覆盖摘要、合规检查、内部数据库代码片段验证等核心需求。',
+          '**注意事项：** 浏览器服务器是合规上最敏感的组件，建议为其单独建立网络隔离环境并禁止访问支付/办公等高影响系统；GitHub PAT 须改为企业内部 Git（GitLab/Gitea）的等价 token 并按仓库限定权限；审计日志建议落入 WORM 存储或不可被智能体覆写的内部 Git 仓库，以便对照等保留存要求。',
+        ],
+        callouts: [
+          {
+            type: 'note',
+            text: '不构成法律建议。合法性基础、安全措施和风险评估由企业自行判断，必要时请咨询律师或安全负责人。',
+          },
         ],
       },
       commonMistakes: {
@@ -2550,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**错误 5：让 Ollama 停留在默认上下文。** 默认值在 VRAM 低于 24 GiB 时是 4k，而 Ollama 文档建议为智能体、网络搜索和编码工具配置至少 64000 token。浏览器快照很大，浏览器任务最需要上下文。请设置 `OLLAMA_CONTEXT_LENGTH` 并检查 `ollama ps`。',
           '**错误 6：假设智能体有判断力。** 它没有。模型并不理解「这是生产数据库」或「该 PR 会触发部署」。权限是你唯一的屏障。',
           '**错误 7：一次性安装所有参考服务器。** 工具越多 = system prompt 越大 = 工具选择越慢越不可靠。从 `filesystem` 开始，只在出现需要的工作流时再添加其他。',
-          '**错误 8：照着旧教程安装已归档的参考服务器。** npm 包 `@modelcontextprotocol/server-postgres`、`-puppeteer` 和 `-github` 已被标记为「no longer supported」，SQLite 服务器也已归档。一些较早的指南还会提到并不存在的 npm 包（`server-sqlite`、`server-playwright`）。请使用上文列出的仍在维护的服务器。',
+          '**错误 8：照着旧教程安装已归档的参考服务器。** npm 包 `@modelcontextprotocol/server-postgres`、`-puppeteer` 和 `-github` 已被 npm 标记为已弃用（「Archived and unmaintained; no security guarantees」，2026年12月23日读取），SQLite 服务器也已归档。一些较早的指南还会提到 npm 包（`server-sqlite`、`server-playwright`）；PromptQuorum 于 2026年12月23日向 npm 注册表发起查询，这两个包的 `@modelcontextprotocol/` 名称均返回 404。请使用上文列出的仍在维护的服务器。',
           '**错误 9：把 MCP 配置写进 Ollama。** PromptQuorum 于 2026年12月23日读取的 Ollama 文档中没有 MCP 设置项。服务器在客户端中配置（Goose 的 `extensions`，Cline 或 Continue.dev 的 MCP 设置）。',
           '**错误 10：没有证据表明工具真的运行了。** 模型可以凭记忆作答，看起来也对。把一个值只放在文件里再去问它（Step 6），确认之后再信任这套配置。',
         ],
@@ -2615,7 +2638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP 在 Windows 下能用吗？',
-            a: '能。Ollama、Goose、Cline、Continue.dev、LM Studio 都能在 Windows 上运行。MCP 服务器作为 Node.js 或 Python 子进程运行；两者在 Windows 下都得到完整支持。唯一与平台相关的注意点是路径处理——配置中使用正斜杠或正确转义反斜杠。其余体验与 macOS、Linux 一致。',
+            a: '能。Ollama、Goose、Cline、Continue.dev、LM Studio 都能在 Windows 上运行。MCP 服务器作为 Node.js 或 Python 子进程运行；Node.js 把 Windows x64 列为 Tier 1 平台（Node.js BUILDING.md，2026年12月23日读取），Python 文档也有在 Windows 上使用 Python 的指南。常见的平台相关注意点是路径处理——配置中使用正斜杠或正确转义反斜杠。个别服务器在 Windows 上的表现仍可能不同，请逐个测试。',
           },
           {
             q: '如何对 MCP tool call 做沙箱？',
@@ -2655,15 +2678,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '哪些官方 MCP 服务器已归档，用什么替代？',
-            a: 'SQLite、PostgreSQL、Puppeteer 和 GitHub（以及其他几个）的参考服务器已移至 `servers-archived` 仓库，不再维护；它们的 npm 包（如果存在）被标记为「no longer supported」，也不会再有安全修复。仍在维护的替代方案：GitHub 用官方的 `github/github-mcp-server`，浏览器自动化用微软的 `@playwright/mcp`，Postgres 用受限模式下的 `postgres-mcp`（Crystal DBA）。SQLite 没有仍在维护的官方服务器，因此请对文件副本使用已归档的服务器，或把数据加载进 Postgres。filesystem 服务器仍是积极维护的参考服务器。',
+            a: 'SQLite、PostgreSQL、Puppeteer 和 GitHub（以及其他几个）的参考服务器已移至 `servers-archived` 仓库，不再维护；它们的 npm 包（如果存在）被 npm 标记为已弃用（「Archived and unmaintained; no security guarantees」，2026年12月23日读取），也没有安全保证。仍在维护的替代方案：GitHub 用官方的 `github/github-mcp-server`，浏览器自动化用微软的 `@playwright/mcp`，Postgres 用受限模式下的 `postgres-mcp`（Crystal DBA）。SQLite 没有仍在维护的官方服务器，因此请对文件副本使用已归档的服务器，或把数据加载进 Postgres。filesystem 服务器仍是积极维护的参考服务器。',
           },
           {
             q: '使用本地 MCP 智能体需要遵守《数据安全法》吗？',
-            a: '需要——但本地 MCP 大幅降低了合规复杂度。《数据安全法》(2021) 对数据分级分类、重要数据出境评估、数据处理者义务有明确要求。云端 LLM 智能体涉及向境外服务商发送数据（涉及第 36 条「向境外提供」的合规评估）、处理活动留痕（第 27 条）、安全审计（第 29 条）。本地 MCP 栈中模型、客户端、所有工具服务器都在企业自有机器运行：第一，没有数据出境行为，无需触发出境安全评估；第二，MCP 客户端的日志（Goose、Cline、Continue.dev；记录内容取决于客户端，请先确认）可作为处理活动留痕的材料；第三，工具权限的分级配置（filesystem 单目录、数据库只读角色、GitHub fine-grained PAT）与等保 2.0 的访问控制要求一致。但仍需履行：数据本身的合规义务（合法性、目的限定、最短保留）、内部 DPO 或安全负责人审批、定期安全评估。',
+            a: '需要——本地 MCP 可以减少部分合规环节，但不能替代合规评估（不构成法律建议）。《数据安全法》(2021) 对数据分级分类、重要数据出境评估、数据处理者义务有明确要求。云端 LLM 智能体涉及向境外服务商发送数据（涉及数据出境相关的合规评估）、处理活动留痕和安全风险监测与审计。本地 MCP 栈中模型、客户端、所有工具服务器都在企业自有机器运行：第一，LLM 层没有数据出境行为，通常不涉及出境安全评估（浏览器、GitHub 等联网服务器除外）；第二，MCP 客户端的日志（Goose、Cline、Continue.dev；记录内容取决于客户端，请先确认）可作为处理活动留痕的材料；第三，工具权限的分级配置（filesystem 单目录、数据库只读角色、GitHub fine-grained PAT）可作为对照等保 2.0 访问控制要求的材料。但仍需履行：数据本身的合规义务（合法性、目的限定、最短保留）、内部 DPO 或安全负责人审批、定期安全评估。',
           },
           {
             q: '本地 MCP 智能体如何满足中国企业的合规要求？',
-            a: '本地 MCP 智能体在中国企业合规上有三层优势。第一，《个人信息保护法》(PIPL) 第 23 条对委托处理者要求严格的合同与安全保障措施；本地推理消除了 LLM 层的委托处理关系，简化了与 OpenAI、Anthropic、Google 的合同与跨境合规路径。第二，《网络安全法》要求关键信息基础设施运营者数据本地化，本地推理天然满足这一要求；MCP 客户端的日志（取决于客户端实际记录的内容）可作为等保 2.0 三级以上系统访问与操作日志的一部分归档。第三，金融业（人行金融科技指引）、医疗业（卫健委「互联网+医疗健康」要求）、法律业（律师执业管理办法）的细分合规对客户/患者/当事人数据的境内处理与不得对外提供有具体规定，本地 MCP 智能体可在不触发跨境与第三方提供条款的前提下完成摘要、检索、合规检查等工作。建议落地步骤：建立内部「智能体 + 数据」白名单（哪些数据可被哪些智能体处理）、为浏览器服务器单独建立网络隔离环境、审计日志落入 WORM 存储、由内部安全或 DPO 团队定期审查。',
+            a: '本地 MCP 智能体在中国企业合规上可能带来三方面好处（不构成法律建议）。第一，《个人信息保护法》(PIPL) 对委托处理者设有合同与安全保障措施方面的要求；本地推理可以避免 LLM 层的委托处理关系，减少与 OpenAI、Anthropic、Google 的合同与跨境合规环节。第二，《网络安全法》对关键信息基础设施运营者有数据本地化要求，本地推理可减少数据出境环节，但是否满足《网络安全法》及等保要求须由企业的安全负责人或律师判断（不构成法律建议）；MCP 客户端的日志（取决于客户端实际记录的内容）可作为等保 2.0 三级以上系统访问与操作日志的一部分归档。第三，金融、医疗、法律等行业的监管规定可能对客户/患者/当事人数据的境内处理与对外提供有具体要求，须逐项核对；本地 MCP 智能体可以在减少跨境与第三方提供环节的前提下完成摘要、检索、合规检查等工作。建议落地步骤：建立内部「智能体 + 数据」白名单（哪些数据可被哪些智能体处理）、为浏览器服务器单独建立网络隔离环境、审计日志落入 WORM 存储、由内部安全或 DPO 团队定期审查。',
           },
         ],
       },
@@ -2698,9 +2721,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Model Context Protocol (MCP) es la capa que faltaba entre un modelo Ollama local y el resto de tu máquina. Con un único archivo de configuración y un modelo con tool calling, el mismo agente puede consultar una base de datos Postgres, leer y escribir archivos en un directorio aislado, controlar un navegador sin cabeza y abrir pull requests en GitHub — el modelo y los servidores se ejecutan en tu portátil, y solo los servidores de navegador y de GitHub tocan la red. Ollama no tiene un cliente MCP integrado (PromptQuorum no encontró ninguna página ni ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026), así que esta guía usa un cliente (Goose) para conectar ambos, con pasos de instalación y configuración que coinciden con la documentación actual de Goose, servidores que siguen mantenidos y un modelo de seguridad que no asume que confías en el modelo.',
     metaDescription:
-      'Ollama no tiene cliente MCP integrado. Con Goose conecta IA local a archivos, Postgres, navegador y GitHub: configuración funcional y permisos seguros.',
+      'Docs de Ollama leídas el 23 de diciembre de 2026: sin cliente MCP. Con Goose conecta IA local a archivos, Postgres, navegador y GitHub; permisos acotados.',
     twitterDescription:
-      'Ollama no tiene un cliente MCP integrado; Goose u otro cliente lo conecta. Configuración funcional, los servidores mantenidos (y los archivados que debes evitar) y un modelo de seguridad que no confía en el modelo.',
+      'La documentación de Ollama, leída el 23 de diciembre de 2026, no muestra cliente MCP; Goose u otro cliente lo conecta. Configuración funcional, los servidores mantenidos (y los archivados que debes evitar) y un modelo de seguridad que no confía en el modelo.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -2735,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'llamada de herramientas ollama',
     ],
     leadAnswerBlock:
-      '**Ollama no tiene un cliente MCP integrado, así que un cliente MCP como Goose lo conecta con servidores de archivos, Postgres, navegador y GitHub. Usa un modelo con tool calling y al menos 64 000 tokens de contexto, limita cada servidor y aprueba tú cada escritura.**',
+      '**La documentación de Ollama, leída el 23 de diciembre de 2026, no muestra cliente MCP; uno como Goose lo conecta con servidores de archivos, Postgres, navegador y GitHub. Usa un modelo con tool calling y 64 000 tokens de contexto, limita cada servidor y aprueba cada escritura.**',
     quickAnswerTop: {
       es: {
         question: '¿Puedo ejecutar agentes de IA locales con MCP y Ollama?',
@@ -2847,7 +2870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Los servidores de referencia de SQLite, PostgreSQL, Puppeteer y GitHub se movieron al repositorio `servers-archived` y ya no se mantienen. Los paquetes npm de PostgreSQL, Puppeteer y GitHub figuran como "no longer supported", y el servidor de SQLite (un paquete de Python, última versión en abril de 2025) tampoco recibe correcciones. Usa los servidores mantenidos de esta tabla y lee el código de cualquier servidor que necesite credenciales.',
+            text: 'Los servidores de referencia de SQLite, PostgreSQL, Puppeteer y GitHub se movieron al repositorio `servers-archived` y ya no se mantienen. Los paquetes npm de PostgreSQL, Puppeteer y GitHub figuran como obsoletos en npm ("Archived and unmaintained; no security guarantees", leído el 23 de diciembre de 2026), y el servidor de SQLite (un paquete de Python, última versión en abril de 2025) tampoco recibe correcciones. Usa los servidores mantenidos de esta tabla y lee el código de cualquier servidor que necesite credenciales.',
           },
         ],
       },
@@ -2930,7 +2953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Nunca pongas `/` ni tu directorio home en la allow-list. Crea una carpeta `agent-workspace` dedicada, pon copias de los archivos que quieres que el agente toque y deja que opere solo dentro de esa carpeta. Si el agente falla, el radio de explosión se detiene en un directorio.',
+            text: 'Nunca pongas `/` ni tu directorio home en la allow-list. Crea una carpeta `agent-workspace` dedicada, pon copias de los archivos que quieres que el agente toque y deja que opere solo dentro de esa carpeta. Si el agente falla a través de este servidor, el daño queda en ese directorio; los otros servidores que añadas tienen su propio alcance.',
           },
         ],
       },
@@ -2952,7 +2975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Crea el rol de Postgres una vez y no le des nada más al agente: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Luego añade `statement_timeout = 30s` al rol. El agente no puede escribir, no puede eliminar y no puede ejecutarse indefinidamente.',
+            text: 'Crea el rol de Postgres una vez y no le des nada más al agente: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Luego añade `statement_timeout = 30s` al rol. Con estos permisos el rol no tiene derechos de escritura ni de eliminación, y cada sentencia se detiene a los 30 segundos, siempre que el agente se conecte solo con este rol.',
           },
         ],
       },
@@ -2962,7 +2985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El servidor de navegador es el más potente y el más peligroso de los cuatro.** Lanza un navegador real y expone navegación, clics, relleno de formularios y capturas de pantalla — es decir, puede hacer todo lo que tú puedes hacer en un navegador, incluyendo enviar formularios.',
         items: [
-          '**Qué servidor usar:** el `@playwright/mcp` de Microsoft (`npx @playwright/mcp@latest`). El antiguo `@modelcontextprotocol/server-puppeteer` figura como "no longer supported", y en npm no existe ningún paquete `@modelcontextprotocol/server-playwright`.',
+          '**Qué servidor usar:** el `@playwright/mcp` de Microsoft (`npx @playwright/mcp@latest`). El antiguo `@modelcontextprotocol/server-puppeteer` figura como obsoleto en npm ("Archived and unmaintained; no security guarantees", leído el 23 de diciembre de 2026), y una consulta de PromptQuorum al registro de npm el 23 de diciembre de 2026 devolvió un 404 para `@modelcontextprotocol/server-playwright`.',
           '**Herramientas expuestas:** `browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_fill_form`, `browser_evaluate` (ejecutar JavaScript), `browser_take_screenshot`, `browser_tabs`, `browser_wait_for`. El modelo lee la página con `browser_snapshot` (un snapshot de accesibilidad, que Playwright MCP recomienda frente a las capturas para ejecutar acciones) y usa las capturas de pantalla solo para mirar.',
           '**Latencia y contexto:** una sesión de navegador real es más lenta que acceder a un archivo, y los snapshots de página son grandes; una navegación de varios pasos necesita mucho más contexto que una tarea con archivos. Configura al menos 64 000 tokens de contexto y comprueba `ollama ps`.',
           '**Perfil:** Playwright MCP usa por defecto un perfil de navegador persistente, así que los inicios de sesión y las cookies se conservan entre sesiones; el flag `--isolated` mantiene el perfil solo en memoria. El servidor tiene decenas de herramientas (cookies, almacenamiento, trazas y más) y cada una amplía la lista que lee el modelo. Su README señala que los agentes de código prefieren cada vez más un CLI con skills frente a MCP por eficiencia de tokens, y reserva MCP para el estado persistente y los bucles largos.',
@@ -2985,7 +3008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El servidor GitHub convierte el trabajo en lenguaje natural sobre repositorios en llamadas a la API.** Es el más sencillo de los cuatro de configurar y el más fácil de limitar mediante los permisos del personal access token (PAT).',
         items: [
-          '**Instalación:** usa el `github/github-mcp-server` oficial de GitHub, ejecutado desde su imagen Docker (`ghcr.io/github/github-mcp-server`, versión 2.4.2 del 22 de diciembre de 2026) con un PAT en la variable de entorno `GITHUB_PERSONAL_ACCESS_TOKEN` (el token tiene prioridad sobre el inicio de sesión OAuth que el servidor también ofrece). El antiguo paquete npm `@modelcontextprotocol/server-github` figura como "no longer supported"; no lo uses en instalaciones nuevas.',
+          '**Instalación:** usa el `github/github-mcp-server` oficial de GitHub, ejecutado desde su imagen Docker (`ghcr.io/github/github-mcp-server`, versión 2.4.2 del 22 de diciembre de 2026) con un PAT en la variable de entorno `GITHUB_PERSONAL_ACCESS_TOKEN` (el token tiene prioridad sobre el inicio de sesión OAuth que el servidor también ofrece). El antiguo paquete npm `@modelcontextprotocol/server-github` figura como obsoleto en npm ("Archived and unmaintained; no security guarantees", leído el 23 de diciembre de 2026); no lo uses en instalaciones nuevas.',
           '**Herramientas expuestas:** `search_repositories`, `get_file_contents`, `create_or_update_file`, `create_pull_request`, `list_issues`, `issue_read`, `issue_write` (sustituye al antiguo `create_issue`), `add_issue_comment`, `merge_pull_request`, más muchas otras. La superficie completa es grande.',
           '**Modo de solo lectura:** inicia el servidor con `--read-only` (o define `GITHUB_READ_ONLY=1` en la imagen Docker) para ocultar las herramientas de escritura. El modo lockdown es un filtro de contenido de mejor esfuerzo contra la inyección de prompts; según su documentación, no es un límite de autorización.',
           '**Limita el alcance del PAT.** Usa un PAT de grano fino limitado a repositorios específicos con los permisos mínimos necesarios (Read para navegar, Write para crear PRs/issues). No uses un PAT clásico con `repo` para un agente experimental.',
@@ -3002,13 +3025,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El modelo mental correcto es "el LLM es un becario sin confianza con las llaves que tú le das".** Las capacidades vienen de los servidores y las superficies que incluyes en la allow-list — no del criterio del modelo.',
         items: [
-          '**Limita el servidor filesystem a un directorio.** Nunca `~` ni `/`. Elige una carpeta `agent-workspace/` y pon copias de los archivos que el agente necesita tocar. Si el agente falla, el peor caso es una carpeta.',
-          '**Ejecuta los servidores de base de datos en solo lectura por defecto.** Un rol `agent_ro` dedicado con permisos solo de `SELECT` y un statement timeout de 30 segundos elimina toda una clase de incidentes.',
+          '**Limita el servidor filesystem a un directorio.** Nunca `~` ni `/`. Elige una carpeta `agent-workspace/` y pon copias de los archivos que el agente necesita tocar. Si el agente falla a través de este servidor, el daño queda en esa carpeta; otros servidores tienen su propio alcance.',
+          '**Ejecuta los servidores de base de datos en solo lectura por defecto.** Un rol `agent_ro` dedicado con permisos solo de `SELECT` y un statement timeout de 30 segundos evita escrituras accidentales con ese rol (no impide la fuga de lo que el rol puede leer).',
           '**Coloca cada herramienta de escritura o shell detrás de una aprobación explícita.** La especificación de MCP dice que siempre DEBERÍA haber una persona con la posibilidad de denegar las llamadas a herramientas. Goose, Cline y Continue.dev admiten reglas de aprobación por herramienta. Permite las herramientas de lectura por defecto; requiere aprobación para `write_file`, `edit_file`, `execute_command`, `create_pull_request` y cualquier acción del navegador que envíe formularios.',
           '**Revisa los registros.** La especificación de MCP dice que los clientes DEBERÍAN registrar el uso de herramientas; lo que registra realmente tu cliente varía, así que comprueba qué escribe antes de fiarte de ello. Tras una sesión larga, busca en el registro acciones que no esperabas.',
           '**Limita el acceso de terceros con tokens de alcance estrecho.** PATs de GitHub limitados a dos repositorios de prueba. Roles de Postgres de solo lectura. Sesiones de navegador sin credenciales. El modelo eventualmente intentará cosas que no anticipaste; los límites de lo que puede hacer no deben depender de que el modelo lo haga bien.',
           '**Todo lo que lee el agente es una entrada no confiable.** Una página web, un issue o un archivo puede contener instrucciones dirigidas al modelo (inyección de prompts). No puedes limitar lo que el agente lee, así que limita lo que puede hacer: flags de solo lectura, tokens estrechos y aprobación para cada escritura.',
-          '**Aísla al agente para trabajo con datos sensibles.** Deshabilita el acceso a la red en el host mientras se ejecuta el agente (o usa un namespace de red) cuando trabajes con datos privados. El stack local ya no envía nada fuera de la máquina, pero la defensa en profundidad detecta errores en servidores de terceros.',
+          '**Aísla al agente para trabajo con datos sensibles.** Deshabilita el acceso a la red en el host mientras se ejecuta el agente (o usa un namespace de red) cuando trabajes con datos privados. El stack local puede mantener los datos en la máquina, salvo que un servidor (navegador, GitHub o la búsqueda web de Ollama) abra una conexión; la defensa en profundidad detecta errores en servidores de terceros.',
           '**Trata la selección de servidores MCP como cualquier elección de dependencia.** El README de los servidores de referencia mantenidos los describe como implementaciones de referencia educativas, no listas para producción, y muchos servidores de terceros no están mantenidos. La documentación de LM Studio dice que no instales MCPs de fuentes no confiables. Lee el código del servidor antes de instalar uno que necesite credenciales.',
         ],
         callouts: [
@@ -3030,7 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Capa': 'Servidores', 'Claude Desktop': 'Los mismos servidores MCP', 'Ollama local + Goose': 'Los mismos servidores MCP' },
           { 'Capa': 'Protocolo', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama local + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Capa': 'Costo por solicitud', 'Claude Desktop': 'Gasto de API por token', 'Ollama local + Goose': '0 € de API; hardware y electricidad por tu cuenta' },
-          { 'Capa': 'Privacidad', 'Claude Desktop': 'La conversación va a Anthropic por defecto', 'Ollama local + Goose': 'Se queda en la máquina' },
+          { 'Capa': 'Privacidad', 'Claude Desktop': 'La conversación va a Anthropic por defecto', 'Ollama local + Goose': 'Puede quedarse en la máquina; servidores web usan red' },
           { 'Capa': 'Límites de velocidad', 'Claude Desktop': 'Se aplican los límites de la API', 'Ollama local + Goose': 'Limitado solo por el rendimiento del hardware' },
           { 'Capa': 'Calidad del tool calling', 'Claude Desktop': 'Depende del modelo Claude', 'Ollama local + Goose': 'Depende del modelo local; pruébalo tú' },
           { 'Capa': 'Requiere internet', 'Claude Desktop': 'Sí', 'Ollama local + Goose': 'Solo si un servidor hace peticiones (p.ej. el navegador)' },
@@ -3044,7 +3067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B (`gemma4:31b`)** — una descarga de 19–20 GB con ventana de contexto de 256K y la etiqueta `tools`. En una GPU de 24 GB deja poco margen para 64 000 tokens de contexto; comprueba `ollama ps`. PromptQuorum no ha medido los tool calls encadenados; consulta la comparativa de tool calling más abajo.',
           '**GLM-4.7 Flash (`glm-4.7-flash`)** — una descarga de 19 GB con ventana de contexto de 198K y la etiqueta `tools`.',
-          '**Qwen3.6 27B (`qwen3.6:27b`)** — unos 18–19 GB, contexto de 256K, etiqueta `tools`. **Qwen3.8 27B (`qwen3.8`, tamaño 27b)** es más reciente en la biblioteca de Ollama, con el mismo tamaño, contexto y etiqueta; PromptQuorum no lo ha probado con MCP. **Qwen3 32B (`qwen3:32b`)** y **Qwen3-Coder 30B (`qwen3-coder:30b`)** rondan los 19 GB, con contexto de 256K y la etiqueta `tools`; la variante Coder apunta a trabajo de agente orientado al código.',
+          '**Qwen3.6 27B (`qwen3.6:27b`)** — unos 18–19 GB, contexto de 256K, etiqueta `tools`. **Qwen3.8 27B (`qwen3.8`, tamaño 27b)** es más reciente en la biblioteca de Ollama, con el mismo tamaño, contexto y etiqueta; PromptQuorum no lo ha probado con MCP. **Qwen3 32B (`qwen3:32b`)** ronda los 20 GB, con una ventana de contexto de 40K, por debajo de los 64 000 tokens que recomienda la documentación de Ollama para agentes; **Qwen3-Coder 30B (`qwen3-coder:30b`)** ronda los 19 GB, con contexto de 256K. Ambos llevan la etiqueta `tools`, y la variante Coder apunta a trabajo de agente orientado al código.',
           '**gpt-oss 20B (`gpt-oss:20b`)** — una descarga de 14 GB con ventana de contexto de 128K y la etiqueta `tools`, la descarga más pequeña de esta lista. **Llama 3.3 70B (`llama3.3:70b`)** — una descarga de 43 GB con contexto de 128K y la etiqueta `tools`; úsalo solo si tu hardware tiene más de 43 GB de memoria de GPU o unificada, más espacio para el contexto.',
           '**Comprueba la etiqueta antes de descargar:** Ollama marca los modelos con soporte de herramientas con `tools` en su página de la biblioteca. Guías de terceros sobre MCP informan de tool calls malformados o ausentes en modelos muy pequeños; si un modelo pequeño se atasca, prueba un modelo mayor con la etiqueta antes de cambiar de cliente.',
           'Para técnicas de prompting estructurado que mejoran la calidad del tool calling en cualquier modelo, consulta [Chain-of-thought prompting](/es/prompt-engineering/chain-of-thought-prompting).',
@@ -3075,7 +3098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Error 5: dejar Ollama con el contexto por defecto.** El valor por defecto es de 4k con menos de 24 GiB de VRAM, y la documentación de Ollama recomienda al menos 64 000 tokens para agentes, búsqueda web y herramientas de código. Los snapshots del navegador son grandes, así que el trabajo de navegador es el que más contexto necesita. Define `OLLAMA_CONTEXT_LENGTH` y comprueba `ollama ps`.',
           '**Error 6: asumir que el agente tiene criterio.** No lo tiene. El modelo no tiene concepto de "esta es la base de datos de producción" o "este PR va a desplegarse". Los permisos son tu única barrera.',
           '**Error 7: instalar todos los servidores de referencia desde el principio.** Más herramientas = prompt de sistema más grande = selección de herramientas más lenta y menos fiable. Empieza con `filesystem`. Añade los demás solo cuando tengas un flujo de trabajo que los necesite.',
-          '**Error 8: instalar servidores de referencia archivados de tutoriales antiguos.** Los paquetes npm `@modelcontextprotocol/server-postgres`, `-puppeteer` y `-github` figuran como "no longer supported" y el servidor de SQLite está archivado. Algunas guías antiguas también nombran paquetes npm que no existen (`server-sqlite`, `server-playwright`). Usa los servidores mantenidos indicados arriba.',
+          '**Error 8: instalar servidores de referencia archivados de tutoriales antiguos.** Los paquetes npm `@modelcontextprotocol/server-postgres`, `-puppeteer` y `-github` figuran como obsoletos en npm ("Archived and unmaintained; no security guarantees", leído el 23 de diciembre de 2026) y el servidor de SQLite está archivado. Algunas guías antiguas también nombran paquetes npm (`server-sqlite`, `server-playwright`); una consulta de PromptQuorum al registro de npm el 23 de diciembre de 2026 devolvió un 404 para los nombres `@modelcontextprotocol/` de ambos. Usa los servidores mantenidos indicados arriba.',
           '**Error 9: poner la configuración de MCP en Ollama.** PromptQuorum no encontró ningún ajuste de MCP en la documentación de Ollama, leída el 23 de diciembre de 2026. Los servidores se configuran en el cliente (`extensions` en Goose, los ajustes de MCP de Cline o Continue.dev).',
           '**Error 10: no comprobar que la herramienta se ejecutó.** Un modelo puede responder de memoria y parecer correcto. Guarda un valor solo en un archivo y pregunta por él (paso 6) antes de fiarte de una configuración.',
         ],
@@ -3140,7 +3163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Funciona MCP en Windows?',
-            a: 'Sí. Ollama, Goose, Cline, Continue.dev y LM Studio todos funcionan en Windows. Los servidores MCP se ejecutan como subprocesos de Node.js o Python; ambos entornos de ejecución son completamente compatibles con Windows. El único detalle específico de la plataforma es el manejo de rutas — usa barras inclinadas hacia adelante en la configuración o escapa correctamente las barras invertidas. Por lo demás, la experiencia es idéntica a macOS y Linux.',
+            a: 'Sí. Ollama, Goose, Cline, Continue.dev y LM Studio todos funcionan en Windows. Los servidores MCP se ejecutan como subprocesos de Node.js o Python; Node.js incluye Windows x64 como plataforma de nivel 1 (Node.js BUILDING.md, leído el 23 de diciembre de 2026) y la documentación de Python tiene una guía para usar Python en Windows. Un detalle habitual específico de la plataforma es el manejo de rutas — usa barras inclinadas hacia adelante en la configuración o escapa correctamente las barras invertidas. Algunos servidores pueden comportarse distinto en Windows, así que prueba cada uno.',
           },
           {
             q: '¿Cómo pongo en sandbox las tool calls de MCP?',
@@ -3180,7 +3203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué servidores MCP oficiales están archivados y qué los sustituye?',
-            a: 'Los servidores de referencia de SQLite, PostgreSQL, Puppeteer y GitHub (entre otros) se movieron al repositorio `servers-archived` y ya no se mantienen; sus paquetes npm (donde existen) figuran como "no longer supported" y no reciben correcciones de seguridad. Sustitutos mantenidos: el `github/github-mcp-server` oficial de GitHub para GitHub, el `@playwright/mcp` de Microsoft para automatización del navegador y `postgres-mcp` (Crystal DBA) en modo restringido para Postgres. Para SQLite no hay un servidor oficial mantenido, así que usa una copia del archivo con el servidor archivado o carga los datos en Postgres. El servidor filesystem sigue siendo un servidor de referencia mantenido activamente.',
+            a: 'Los servidores de referencia de SQLite, PostgreSQL, Puppeteer y GitHub (entre otros) se movieron al repositorio `servers-archived` y ya no se mantienen; sus paquetes npm (donde existen) figuran como obsoletos en npm ("Archived and unmaintained; no security guarantees", leído el 23 de diciembre de 2026) y no ofrecen garantías de seguridad según ese aviso. Sustitutos mantenidos: el `github/github-mcp-server` oficial de GitHub para GitHub, el `@playwright/mcp` de Microsoft para automatización del navegador y `postgres-mcp` (Crystal DBA) en modo restringido para Postgres. Para SQLite no hay un servidor oficial mantenido, así que usa una copia del archivo con el servidor archivado o carga los datos en Postgres. El servidor filesystem sigue siendo un servidor de referencia mantenido activamente.',
           },
         ],
       },
@@ -3204,7 +3227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Configurar MCP con Ollama 2026: conecta modelos locales a archivos, bases de datos y APIs',
-      description: 'Ollama no tiene cliente MCP integrado. Con Goose conecta IA local a archivos, Postgres, navegador y GitHub: configuración funcional y permisos seguros.',
+      description: 'Docs de Ollama leídas el 23 de diciembre de 2026: sin cliente MCP. Con Goose conecta IA local a archivos, Postgres, navegador y GitHub; permisos acotados.',
       url: 'https://www.promptquorum.com/es/power-local-llm/local-ai-agents-with-mcp',
       inLanguage: 'es',
       datePublished: '2026-05-24',
@@ -3228,9 +3251,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O Model Context Protocol (MCP) é a camada que faltava entre um modelo Ollama local e o restante da sua máquina. Com um único arquivo de configuração e um modelo com tool calling, o mesmo agente pode consultar um banco de dados Postgres, ler e escrever arquivos em um diretório isolado, controlar um navegador sem cabeça e abrir pull requests no GitHub — o modelo e os servidores rodam no seu laptop, e só os servidores de navegador e de GitHub acessam a rede. O Ollama não tem um cliente MCP integrado (a PromptQuorum não encontrou nenhuma página nem configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026), então este guia usa um cliente (o Goose) para fazer a ponte, com passos de instalação e configuração alinhados à documentação atual do Goose, servidores que ainda são mantidos e um modelo de segurança que não assume que você confia no modelo.',
     metaDescription:
-      'O Ollama não tem cliente MCP integrado. Com o Goose, conecte IA local a arquivos, Postgres, navegador e GitHub: config funcional e permissões seguras.',
+      'Docs do Ollama lidas em 23 de dezembro de 2026: sem cliente MCP. Com o Goose, ligue IA local a arquivos, Postgres, navegador e GitHub; acesso restrito.',
     twitterDescription:
-      'O Ollama não tem um cliente MCP integrado; o Goose ou outro cliente faz a ponte. Config funcional, os servidores mantidos (e os arquivados a evitar) e um modelo de segurança que não confia no modelo.',
+      'A documentação do Ollama, lida em 23 de dezembro de 2026, não mostra cliente MCP; o Goose ou outro cliente faz a ponte. Config funcional, os servidores mantidos (e os arquivados a evitar) e um modelo de segurança que não confia no modelo.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -3265,7 +3288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'chamada de ferramentas ollama',
     ],
     leadAnswerBlock:
-      '**O Ollama não tem um cliente MCP integrado, então um cliente MCP como o Goose o conecta a servidores de arquivos, Postgres, navegador e GitHub. Use um modelo com tool calling e pelo menos 64 000 tokens de contexto, limite cada servidor e aprove você mesmo cada escrita.**',
+      '**A documentação do Ollama, lida em 23 de dezembro de 2026, não mostra cliente MCP; um como o Goose o conecta a servidores de arquivos, Postgres, navegador e GitHub. Use um modelo com tool calling e 64 000 tokens de contexto, limite cada servidor e aprove cada escrita.**',
     quickAnswerTop: {
       pt: {
         question: 'Posso executar agentes de IA locais com MCP e Ollama?',
@@ -3377,7 +3400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Os servidores de referência de SQLite, PostgreSQL, Puppeteer e GitHub foram movidos para o repositório `servers-archived` e não são mais mantidos. Os pacotes npm de PostgreSQL, Puppeteer e GitHub estão marcados como "no longer supported", e o servidor SQLite (um pacote Python, lançado pela última vez em abril de 2025) também não recebe correções. Use os servidores mantidos desta tabela e leia o código de qualquer servidor que precise de credenciais.',
+            text: 'Os servidores de referência de SQLite, PostgreSQL, Puppeteer e GitHub foram movidos para o repositório `servers-archived` e não são mais mantidos. Os pacotes npm de PostgreSQL, Puppeteer e GitHub estão marcados como obsoletos no npm ("Archived and unmaintained; no security guarantees", lido em 23 de dezembro de 2026), e o servidor SQLite (um pacote Python, lançado pela última vez em abril de 2025) também não recebe correções. Use os servidores mantidos desta tabela e leia o código de qualquer servidor que precise de credenciais.',
           },
         ],
       },
@@ -3460,7 +3483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Nunca coloque `/` nem seu diretório home na allowlist. Crie uma pasta `agent-workspace` dedicada, coloque cópias dos arquivos que quer que o agente toque e deixe-o operar apenas dentro dessa pasta. Se o agente falhar, o raio de explosão para em um diretório.',
+            text: 'Nunca coloque `/` nem seu diretório home na allowlist. Crie uma pasta `agent-workspace` dedicada, coloque cópias dos arquivos que quer que o agente toque e deixe-o operar apenas dentro dessa pasta. Se o agente falhar por este servidor, o dano fica nesse diretório; os outros servidores que você adicionar têm alcance próprio.',
           },
         ],
       },
@@ -3482,7 +3505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Crie o role do Postgres uma vez e não dê nada mais ao agente: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Em seguida adicione `statement_timeout = 30s` ao role. O agente não pode escrever, não pode excluir e não pode rodar indefinidamente.',
+            text: 'Crie o role do Postgres uma vez e não dê nada mais ao agente: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` Em seguida adicione `statement_timeout = 30s` ao role. Com essas permissões, o role não tem direito de escrita nem de exclusão, e cada instrução é interrompida após 30 segundos, desde que o agente se conecte apenas por esse role.',
           },
         ],
       },
@@ -3492,7 +3515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O servidor de navegador é o mais poderoso e o mais perigoso dos quatro.** Lança um navegador real e expõe navegação, cliques, preenchimento de formulários e capturas de tela — ou seja, pode fazer tudo que você faz em um navegador, incluindo enviar formulários.',
         items: [
-          '**Qual servidor:** use o `@playwright/mcp` da Microsoft (`npx @playwright/mcp@latest`). O antigo `@modelcontextprotocol/server-puppeteer` está marcado como "no longer supported", e não existe nenhum pacote `@modelcontextprotocol/server-playwright` no npm.',
+          '**Qual servidor:** use o `@playwright/mcp` da Microsoft (`npx @playwright/mcp@latest`). O antigo `@modelcontextprotocol/server-puppeteer` está marcado como obsoleto no npm ("Archived and unmaintained; no security guarantees", lido em 23 de dezembro de 2026), e uma consulta do PromptQuorum ao registro do npm em 23 de dezembro de 2026 retornou 404 para `@modelcontextprotocol/server-playwright`.',
           '**Ferramentas expostas:** `browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_fill_form`, `browser_evaluate` (executar JavaScript), `browser_take_screenshot`, `browser_tabs`, `browser_wait_for`. O modelo lê a página por meio de `browser_snapshot` (um snapshot de acessibilidade, que o Playwright MCP recomenda em vez de capturas de tela para executar ações) e usa capturas de tela apenas para olhar.',
           '**Latência e contexto:** uma sessão de navegador real é mais lenta que acessar um arquivo, e os snapshots de página são grandes; uma navegação de vários passos precisa de muito mais contexto que uma tarefa com arquivos. Defina pelo menos 64 000 tokens de contexto e confira `ollama ps`.',
           '**Perfil:** o Playwright MCP usa por padrão um perfil de navegador persistente, então logins e cookies são mantidos entre sessões; o flag `--isolated` mantém o perfil só na memória. O servidor tem dezenas de ferramentas (cookies, armazenamento, traces e mais), e cada uma amplia a lista que o modelo lê. O README observa que agentes de código preferem cada vez mais um CLI com skills ao MCP por eficiência de tokens, e reserva o MCP para estado persistente e loops longos.',
@@ -3515,7 +3538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O servidor GitHub converte o trabalho em linguagem natural sobre repositórios em chamadas de API.** É o mais simples dos quatro de configurar e o mais fácil de limitar pelas permissões do personal access token (PAT).',
         items: [
-          '**Instalação:** use o `github/github-mcp-server` oficial do GitHub, executado a partir da sua imagem Docker (`ghcr.io/github/github-mcp-server`, versão 2.4.2 de 22 de dezembro de 2026) com um PAT na variável de ambiente `GITHUB_PERSONAL_ACCESS_TOKEN` (o token tem prioridade sobre o login OAuth que o servidor também oferece). O antigo pacote npm `@modelcontextprotocol/server-github` está marcado como "no longer supported"; não o use em novas configurações.',
+          '**Instalação:** use o `github/github-mcp-server` oficial do GitHub, executado a partir da sua imagem Docker (`ghcr.io/github/github-mcp-server`, versão 2.4.2 de 22 de dezembro de 2026) com um PAT na variável de ambiente `GITHUB_PERSONAL_ACCESS_TOKEN` (o token tem prioridade sobre o login OAuth que o servidor também oferece). O antigo pacote npm `@modelcontextprotocol/server-github` está marcado como obsoleto no npm ("Archived and unmaintained; no security guarantees", lido em 23 de dezembro de 2026); não o use em novas configurações.',
           '**Ferramentas expostas:** `search_repositories`, `get_file_contents`, `create_or_update_file`, `create_pull_request`, `list_issues`, `issue_read`, `issue_write` (substitui o antigo `create_issue`), `add_issue_comment`, `merge_pull_request`, mais muitas outras. A superfície completa é grande.',
           '**Modo somente leitura:** inicie o servidor com `--read-only` (ou defina `GITHUB_READ_ONLY=1` na imagem Docker) para ocultar as ferramentas de escrita. O modo lockdown é um filtro de conteúdo de melhor esforço contra injeção de prompt; segundo a documentação, não é um limite de autorização.',
           '**Limite o escopo do PAT.** Use um PAT de granularidade fina limitado a repositórios específicos com as permissões mínimas necessárias (Read para navegar, Write para criar PRs/issues). Não use um PAT clássico com `repo` para um agente experimental.',
@@ -3532,13 +3555,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**O modelo mental correto é "o LLM é um estagiário sem confiança com as chaves que você lhe dá".** As capacidades vêm dos servidores e das superfícies que você inclui na allowlist — não do julgamento do modelo.',
         items: [
-          '**Limite o servidor filesystem a um diretório.** Nunca `~` nem `/`. Escolha uma pasta `agent-workspace/` e coloque cópias dos arquivos que o agente precisa tocar. Se o agente falhar, o pior caso é uma pasta.',
-          '**Execute os servidores de banco de dados em somente leitura por padrão.** Um role `agent_ro` dedicado com permissões apenas de `SELECT` e um statement timeout de 30 segundos elimina toda uma classe de incidentes.',
+          '**Limite o servidor filesystem a um diretório.** Nunca `~` nem `/`. Escolha uma pasta `agent-workspace/` e coloque cópias dos arquivos que o agente precisa tocar. Se o agente falhar por este servidor, o dano fica nessa pasta; outros servidores têm alcance próprio.',
+          '**Execute os servidores de banco de dados em somente leitura por padrão.** Um role `agent_ro` dedicado com permissões apenas de `SELECT` e um statement timeout de 30 segundos evita gravações acidentais por esse role (não impede o vazamento do que o role pode ler).',
           '**Coloque cada ferramenta de escrita ou shell atrás de uma aprovação explícita.** A especificação do MCP diz que uma pessoa DEVERIA sempre poder negar as chamadas de ferramentas. Goose, Cline e Continue.dev admitem regras de aprovação por ferramenta. Permita as ferramentas de leitura por padrão; exija aprovação para `write_file`, `edit_file`, `execute_command`, `create_pull_request` e qualquer ação do navegador que envie formulários.',
           '**Revise os logs.** A especificação do MCP diz que os clientes DEVERIAM registrar o uso de ferramentas; o que o seu cliente registra de fato varia, então confira o que ele grava antes de confiar nisso. Após uma sessão longa, procure no log ações que você não esperava.',
           '**Limite o acesso de terceiros com tokens de escopo estreito.** PATs do GitHub limitados a dois repositórios de teste. Roles de Postgres de somente leitura. Sessões de navegador sem credenciais. O modelo acabará tentando coisas que você não previu; os limites do que ele pode fazer não devem depender de ele acertar.',
           '**Tudo que o agente lê é entrada não confiável.** Uma página web, um issue ou um arquivo pode conter instruções dirigidas ao modelo (injeção de prompt). Você não consegue limitar o que o agente lê, então limite o que ele pode fazer: flags somente leitura, tokens estreitos e aprovação para toda escrita.',
-          '**Isole o agente para trabalho com dados sensíveis.** Desative o acesso à rede no host enquanto o agente está rodando (ou use um network namespace) quando trabalhar com dados privados. O stack local já não envia nada para fora da máquina, mas a defesa em profundidade pega erros em servidores de terceiros.',
+          '**Isole o agente para trabalho com dados sensíveis.** Desative o acesso à rede no host enquanto o agente está rodando (ou use um network namespace) quando trabalhar com dados privados. O stack local pode manter os dados na máquina, a menos que um servidor (navegador, GitHub ou a busca web do Ollama) abra uma conexão; a defesa em profundidade pega erros em servidores de terceiros.',
           '**Trate a seleção de servidores MCP como qualquer escolha de dependência.** O README dos servidores de referência mantidos os descreve como implementações de referência educativas, não prontas para produção, e muitos servidores de terceiros não são mantidos. A documentação do LM Studio diz para não instalar MCPs de fontes não confiáveis. Leia o código do servidor antes de instalar um que precise de credenciais.',
         ],
         callouts: [
@@ -3560,7 +3583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Camada': 'Servidores', 'Claude Desktop': 'Os mesmos servidores MCP', 'Ollama local + Goose': 'Os mesmos servidores MCP' },
           { 'Camada': 'Protocolo', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama local + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'Camada': 'Custo por solicitação', 'Claude Desktop': 'Gasto de API por token', 'Ollama local + Goose': 'R$ 0 de API; hardware e energia por sua conta' },
-          { 'Camada': 'Privacidade', 'Claude Desktop': 'A conversa vai para a Anthropic por padrão', 'Ollama local + Goose': 'Fica na máquina' },
+          { 'Camada': 'Privacidade', 'Claude Desktop': 'A conversa vai para a Anthropic por padrão', 'Ollama local + Goose': 'Pode ficar na máquina; servidores web usam rede' },
           { 'Camada': 'Limites de velocidade', 'Claude Desktop': 'Aplicam-se os limites da API', 'Ollama local + Goose': 'Limitado apenas pelo desempenho do hardware' },
           { 'Camada': 'Qualidade do tool calling', 'Claude Desktop': 'Depende do modelo Claude', 'Ollama local + Goose': 'Depende do modelo local; teste você mesmo' },
           { 'Camada': 'Requer internet', 'Claude Desktop': 'Sim', 'Ollama local + Goose': 'Apenas se um servidor fizer requisições (ex.: o navegador)' },
@@ -3574,7 +3597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B (`gemma4:31b`)** — um download de 19–20 GB com janela de contexto de 256K e a tag `tools`. Em uma GPU de 24 GB sobra pouca folga para 64 000 tokens de contexto; confira `ollama ps`. A PromptQuorum não mediu os tool calls encadeados; veja a comparação de tool calling abaixo.',
           '**GLM-4.7 Flash (`glm-4.7-flash`)** — um download de 19 GB com janela de contexto de 198K e a tag `tools`.',
-          '**Qwen3.6 27B (`qwen3.6:27b`)** — cerca de 18–19 GB, contexto de 256K, tag `tools`. **Qwen3.8 27B (`qwen3.8`, tamanho 27b)** é mais novo na biblioteca do Ollama, com o mesmo tamanho, contexto e tag; a PromptQuorum não o testou com MCP. **Qwen3 32B (`qwen3:32b`)** e **Qwen3-Coder 30B (`qwen3-coder:30b`)** têm cerca de 19 GB, contexto de 256K e a tag `tools`; a variante Coder mira trabalho de agente orientado a código.',
+          '**Qwen3.6 27B (`qwen3.6:27b`)** — cerca de 18–19 GB, contexto de 256K, tag `tools`. **Qwen3.8 27B (`qwen3.8`, tamanho 27b)** é mais novo na biblioteca do Ollama, com o mesmo tamanho, contexto e tag; a PromptQuorum não o testou com MCP. **Qwen3 32B (`qwen3:32b`)** tem cerca de 20 GB e janela de contexto de 40K, abaixo dos 64 000 tokens que a documentação do Ollama recomenda para agentes; **Qwen3-Coder 30B (`qwen3-coder:30b`)** tem cerca de 19 GB e contexto de 256K. Ambos têm a tag `tools`, e a variante Coder mira trabalho de agente orientado a código.',
           '**gpt-oss 20B (`gpt-oss:20b`)** — um download de 14 GB com janela de contexto de 128K e a tag `tools`, o menor download desta lista. **Llama 3.3 70B (`llama3.3:70b`)** — um download de 43 GB com contexto de 128K e a tag `tools`; use apenas se o seu hardware tiver mais de 43 GB de memória de GPU ou unificada, mais espaço para o contexto.',
           '**Confira a tag antes de baixar:** o Ollama marca os modelos com suporte a ferramentas com `tools` na página da biblioteca. Guias de terceiros sobre MCP relatam tool calls malformados ou ausentes em modelos muito pequenos; se um modelo pequeno travar, tente um modelo maior com a tag antes de trocar de cliente.',
           'Para técnicas de prompting estruturado que melhoram a qualidade do tool calling em qualquer modelo, veja [chain-of-thought prompting](/pt/prompt-engineering/chain-of-thought-prompting).',
@@ -3605,7 +3628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Erro 5: deixar o Ollama no contexto padrão.** O padrão é 4k com menos de 24 GiB de VRAM, e a documentação do Ollama recomenda pelo menos 64 000 tokens para agentes, busca na web e ferramentas de código. Os snapshots do navegador são grandes, então o trabalho de navegador é o que mais precisa de contexto. Defina `OLLAMA_CONTEXT_LENGTH` e confira `ollama ps`.',
           '**Erro 6: assumir que o agente tem julgamento.** Não tem. O modelo não tem conceito de "este é o banco de dados de produção" ou "este PR vai ser implantado". As permissões são sua única barreira.',
           '**Erro 7: instalar todos os servidores de referência desde o início.** Mais ferramentas = prompt de sistema maior = seleção de ferramentas mais lenta e menos confiável. Comece com `filesystem`. Adicione os demais apenas quando tiver um fluxo de trabalho que os precise.',
-          '**Erro 8: instalar servidores de referência arquivados a partir de tutoriais antigos.** Os pacotes npm `@modelcontextprotocol/server-postgres`, `-puppeteer` e `-github` estão marcados como "no longer supported" e o servidor SQLite está arquivado. Alguns guias antigos também citam pacotes npm que não existem (`server-sqlite`, `server-playwright`). Use os servidores mantidos citados acima.',
+          '**Erro 8: instalar servidores de referência arquivados a partir de tutoriais antigos.** Os pacotes npm `@modelcontextprotocol/server-postgres`, `-puppeteer` e `-github` estão marcados como obsoletos no npm ("Archived and unmaintained; no security guarantees", lido em 23 de dezembro de 2026) e o servidor SQLite está arquivado. Alguns guias antigos também citam pacotes npm (`server-sqlite`, `server-playwright`); uma consulta do PromptQuorum ao registro do npm em 23 de dezembro de 2026 retornou 404 para os nomes `@modelcontextprotocol/` de ambos. Use os servidores mantidos citados acima.',
           '**Erro 9: colocar a configuração de MCP no Ollama.** A PromptQuorum não encontrou nenhuma configuração de MCP na documentação do Ollama, lida em 23 de dezembro de 2026. Os servidores são configurados no cliente (`extensions` do Goose, configurações de MCP do Cline ou do Continue.dev).',
           '**Erro 10: não verificar se a ferramenta rodou.** Um modelo pode responder de memória e parecer correto. Guarde um valor apenas em um arquivo e pergunte por ele (passo 6) antes de confiar em uma configuração.',
         ],
@@ -3670,7 +3693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O MCP funciona no Windows?',
-            a: 'Sim. Ollama, Goose, Cline, Continue.dev e LM Studio todos funcionam no Windows. Os servidores MCP rodam como subprocessos de Node.js ou Python; ambos os ambientes de execução são totalmente compatíveis com Windows. O único detalhe específico da plataforma é o tratamento de caminhos — use barras para frente na configuração ou escape corretamente as barras invertidas. No mais, a experiência é idêntica à do macOS e do Linux.',
+            a: 'Sim. Ollama, Goose, Cline, Continue.dev e LM Studio todos funcionam no Windows. Os servidores MCP rodam como subprocessos de Node.js ou Python; o Node.js lista o Windows x64 como plataforma de nível 1 (Node.js BUILDING.md, lido em 23 de dezembro de 2026) e a documentação do Python tem um guia de uso do Python no Windows. Um detalhe comum específico da plataforma é o tratamento de caminhos — use barras para frente na configuração ou escape corretamente as barras invertidas. Alguns servidores podem se comportar de forma diferente no Windows, então teste cada um.',
           },
           {
             q: 'Como faço sandbox das tool calls do MCP?',
@@ -3710,7 +3733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais servidores MCP oficiais foram arquivados e o que os substitui?',
-            a: 'Os servidores de referência de SQLite, PostgreSQL, Puppeteer e GitHub (entre outros) foram movidos para o repositório `servers-archived` e não são mais mantidos; seus pacotes npm (quando existem) estão marcados como "no longer supported" e não recebem correções de segurança. Substitutos mantidos: o `github/github-mcp-server` oficial do GitHub para o GitHub, o `@playwright/mcp` da Microsoft para automação de navegador e o `postgres-mcp` (Crystal DBA) em modo restrito para o Postgres. Para o SQLite não há servidor oficial mantido, então use uma cópia do arquivo com o servidor arquivado ou carregue os dados no Postgres. O servidor filesystem continua sendo um servidor de referência ativamente mantido.',
+            a: 'Os servidores de referência de SQLite, PostgreSQL, Puppeteer e GitHub (entre outros) foram movidos para o repositório `servers-archived` e não são mais mantidos; seus pacotes npm (quando existem) estão marcados como obsoletos no npm ("Archived and unmaintained; no security guarantees", lido em 23 de dezembro de 2026) e não oferecem garantias de segurança segundo esse aviso. Substitutos mantidos: o `github/github-mcp-server` oficial do GitHub para o GitHub, o `@playwright/mcp` da Microsoft para automação de navegador e o `postgres-mcp` (Crystal DBA) em modo restrito para o Postgres. Para o SQLite não há servidor oficial mantido, então use uma cópia do arquivo com o servidor arquivado ou carregue os dados no Postgres. O servidor filesystem continua sendo um servidor de referência ativamente mantido.',
           },
         ],
       },
@@ -3734,7 +3757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Configurar MCP no Ollama 2026: conecte modelos locais a arquivos, bancos de dados e APIs',
-      description: 'O Ollama não tem cliente MCP integrado. Com o Goose, conecte IA local a arquivos, Postgres, navegador e GitHub: config funcional e permissões seguras.',
+      description: 'Docs do Ollama lidas em 23 de dezembro de 2026: sem cliente MCP. Com o Goose, ligue IA local a arquivos, Postgres, navegador e GitHub; acesso restrito.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/local-ai-agents-with-mcp',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
@@ -3760,9 +3783,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'بروتوكول سياق النموذج (MCP) هو الطبقة المفقودة بين نموذج Ollama المحلي وبقية جهازك. بملف إعداد واحد ونموذج يدعم استدعاء الأدوات، يستطيع الوكيل نفسه الاستعلام عن قاعدة بيانات Postgres، وقراءة الملفات والكتابة فيها داخل دليل معزول، والتحكم في متصفح بلا واجهة، وفتح pull requests على GitHub — النموذج والخوادم يعملان على حاسوبك المحمول، ولا يصل إلى الشبكة سوى خادما المتصفح وGitHub. Ollama لا يملك عميل MCP مدمجاً (لم تجد PromptQuorum أي صفحة أو إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026)، لذا يستخدم هذا الدليل عميلاً (Goose) للربط بينهما، مع خطوات تثبيت وإعدادات تطابق وثائق Goose الحالية، وخوادم ما زالت مُصانة، ونموذج أمان لا يفترض أنك تثق في النموذج.',
     metaDescription:
-      'لا يملك Ollama عميل MCP مدمجاً. مع Goose اربط الذكاء الاصطناعي المحلي بالملفات وPostgres والمتصفح وGitHub، بإعداد يعمل وأذونات آمنة.',
+      'وثائق Ollama التي قُرئت في 23 ديسمبر 2026 لا تُظهر عميل MCP. مع Goose اربط الذكاء الاصطناعي المحلي بالملفات وPostgres وGitHub بأذونات مقيّدة.',
     twitterDescription:
-      'Ollama لا يملك عميل MCP مدمجاً؛ يربطه Goose أو عميل آخر. إعداد يعمل، والخوادم المُصانة (والمؤرشفة التي تُتجنَّب)، ونموذج أمان لا يثق في النموذج.',
+      'وثائق Ollama التي قُرئت في 23 ديسمبر 2026 لا تُظهر عميل MCP؛ يربطه Goose أو عميل آخر. إعداد يعمل، والخوادم المُصانة (والمؤرشفة التي تُتجنَّب)، ونموذج أمان لا يثق في النموذج.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -3796,7 +3819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ربط الذكاء الاصطناعي المحلي بالملفات mcp',
     ],
     leadAnswerBlock:
-      '**لا يملك Ollama عميل MCP مدمجاً، لذا يربطه عميل MCP مثل Goose بخوادم الملفات وPostgres والمتصفح وGitHub. استخدم نموذجاً يدعم استدعاء الأدوات بسياق 64,000 توكن على الأقل، وقيّد كل خادم بدقة، ووافق بنفسك على كل عملية كتابة.**',
+      '**وثائق Ollama التي قُرئت في 23 ديسمبر 2026 لا تُظهر عميل MCP، لذا يربطه عميل MCP مثل Goose بخوادم الملفات وPostgres والمتصفح وGitHub. استخدم نموذجاً يدعم استدعاء الأدوات بسياق 64,000 توكن على الأقل، وقيّد كل خادم بدقة، ووافق بنفسك على كل عملية كتابة.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يمكنني تشغيل وكلاء ذكاء اصطناعي محلياً مع MCP وOllama؟',
@@ -3908,7 +3931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'نُقلت الخوادم المرجعية لـSQLite وPostgreSQL وPuppeteer وGitHub إلى مستودع `servers-archived` ولم تعد مُصانة. حزم npm الخاصة بـPostgreSQL وPuppeteer وGitHub موسومة بأنها "لم تعد مدعومة"، وخادم SQLite (حزمة Python، آخر إصدار منها في أبريل 2025) لا يتلقى إصلاحات أيضاً. استخدم الخوادم المُصانة في هذا الجدول، واقرأ كود أي خادم يحتاج إلى بيانات اعتماد.',
+            text: 'نُقلت الخوادم المرجعية لـSQLite وPostgreSQL وPuppeteer وGitHub إلى مستودع `servers-archived` ولم تعد مُصانة. حزم npm الخاصة بـPostgreSQL وPuppeteer وGitHub موسومة في npm بأنها مهجورة ("Archived and unmaintained; no security guarantees"، قُرئت في 23 ديسمبر 2026)، وخادم SQLite (حزمة Python، آخر إصدار منها في أبريل 2025) لا يتلقى إصلاحات أيضاً. استخدم الخوادم المُصانة في هذا الجدول، واقرأ كود أي خادم يحتاج إلى بيانات اعتماد.',
           },
         ],
       },
@@ -3989,7 +4012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'لا تضع `/` أو دليلك الرئيسي في قائمة السماح أبداً. أنشئ مجلد `agent-workspace` مخصصاً، وضع فيه نسخاً من الملفات التي تريد للوكيل لمسها، ودعه يعمل داخل ذلك المجلد فقط. إذا حدث خطأ، يتوقف نطاق الضرر عند دليل واحد.',
+            text: 'لا تضع `/` أو دليلك الرئيسي في قائمة السماح أبداً. أنشئ مجلد `agent-workspace` مخصصاً، وضع فيه نسخاً من الملفات التي تريد للوكيل لمسها، ودعه يعمل داخل ذلك المجلد فقط. إذا حدث خطأ عبر هذا الخادم، يبقى الضرر داخل ذلك الدليل؛ وللخوادم الأخرى التي تضيفها نطاق وصول خاص بها.',
           },
         ],
       },
@@ -4010,7 +4033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'أنشئ دور Postgres مرة واحدة ولا تمنح الوكيل أي شيء آخر: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` ثم أضف `statement_timeout = 30s` إلى الدور. لن يستطيع الوكيل الكتابة ولا الحذف ولا العمل إلى الأبد.',
+            text: 'أنشئ دور Postgres مرة واحدة ولا تمنح الوكيل أي شيء آخر: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` ثم أضف `statement_timeout = 30s` إلى الدور. بهذه الصلاحيات لا يملك الدور حق الكتابة أو الحذف، وتتوقف كل عبارة بعد 30 ثانية، بشرط أن يتصل الوكيل عبر هذا الدور فقط.',
           },
         ],
       },
@@ -4020,7 +4043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**خادم المتصفح هو الأقوى والأخطر بين الأربعة.** يطلق متصفحاً حقيقياً ويعرض التنقل والنقر وتعبئة النماذج ولقطات الشاشة — أي أنه يستطيع فعل أي شيء تفعله في المتصفح، بما في ذلك إرسال النماذج.',
         items: [
-          '**أي خادم:** استخدم `@playwright/mcp` من Microsoft (`npx @playwright/mcp@latest`). حزمة `@modelcontextprotocol/server-puppeteer` القديمة موسومة بأنها "لم تعد مدعومة"، ولا توجد حزمة باسم `@modelcontextprotocol/server-playwright` على npm.',
+          '**أي خادم:** استخدم `@playwright/mcp` من Microsoft (`npx @playwright/mcp@latest`). حزمة `@modelcontextprotocol/server-puppeteer` القديمة موسومة في npm بأنها مهجورة ("Archived and unmaintained; no security guarantees"، قُرئت في 23 ديسمبر 2026)، وقد أعاد استعلام PromptQuorum عن سجل npm في 23 ديسمبر 2026 الخطأ 404 للحزمة `@modelcontextprotocol/server-playwright`.',
           '**الأدوات المعروضة:** `browser_navigate` و`browser_snapshot` و`browser_click` و`browser_type` و`browser_fill_form` و`browser_evaluate` (تشغيل JavaScript) و`browser_take_screenshot` و`browser_tabs` و`browser_wait_for`. يقرأ النموذج الصفحة عبر `browser_snapshot` (لقطة إمكانية وصول، وتوصي Playwright MCP بها على لقطات الشاشة عند تنفيذ الإجراءات) ويستخدم لقطات الشاشة للاطلاع فقط.',
           '**زمن الاستجابة والسياق:** جلسة المتصفح الحقيقية أبطأ من الوصول إلى ملف، ولقطات الصفحات كبيرة؛ لذا يحتاج التصفح متعدد الخطوات سياقاً أكبر بكثير من مهمة الملفات. اضبط سياقاً لا يقل عن 64,000 توكن وتحقق من `ollama ps`.',
           '**ملف التعريف:** يستخدم Playwright MCP افتراضياً ملف تعريف متصفح دائماً، فتبقى تسجيلات الدخول وملفات تعريف الارتباط بين الجلسات؛ والعلم `--isolated` يُبقي ملف التعريف في الذاكرة فقط. للخادم عشرات الأدوات (ملفات تعريف الارتباط والتخزين والتتبع وغيرها)، وكل أداة توسّع القائمة التي يقرؤها النموذج. يشير README إلى أن وكلاء البرمجة يفضّلون بشكل متزايد سطر أوامر مع skills على MCP لكفاءة التوكنات، ويخصص MCP للحالة الدائمة والحلقات الطويلة.',
@@ -4042,7 +4065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**يحوّل خادم GitHub أعمال المستودعات بلغة طبيعية إلى استدعاءات API.** وهو أبسط الأربعة إعداداً وأسهلها تقييداً بدقة عبر أذونات توكن الوصول الشخصي (PAT).',
         items: [
-          '**التثبيت:** استخدم `github/github-mcp-server` الرسمي من GitHub، يُشغَّل من صورة Docker الخاصة به (`ghcr.io/github/github-mcp-server`، الإصدار 2.4.2 بتاريخ 22 ديسمبر 2026) مع PAT في متغير البيئة `GITHUB_PERSONAL_ACCESS_TOKEN` (للتوكن الأسبقية على تسجيل الدخول عبر OAuth الذي يوفره الخادم أيضاً). حزمة npm القديمة `@modelcontextprotocol/server-github` موسومة بأنها "لم تعد مدعومة"؛ لا تستخدمها في الإعدادات الجديدة.',
+          '**التثبيت:** استخدم `github/github-mcp-server` الرسمي من GitHub، يُشغَّل من صورة Docker الخاصة به (`ghcr.io/github/github-mcp-server`، الإصدار 2.4.2 بتاريخ 22 ديسمبر 2026) مع PAT في متغير البيئة `GITHUB_PERSONAL_ACCESS_TOKEN` (للتوكن الأسبقية على تسجيل الدخول عبر OAuth الذي يوفره الخادم أيضاً). حزمة npm القديمة `@modelcontextprotocol/server-github` موسومة في npm بأنها مهجورة ("Archived and unmaintained; no security guarantees"، قُرئت في 23 ديسمبر 2026)؛ لا تستخدمها في الإعدادات الجديدة.',
           '**الأدوات المعروضة:** `search_repositories` و`get_file_contents` و`create_or_update_file` و`create_pull_request` و`list_issues` و`issue_read` و`issue_write` (يحل محل `create_issue` القديمة) و`add_issue_comment` و`merge_pull_request`، وغيرها الكثير. السطح الكامل كبير.',
           '**وضع القراءة فقط:** شغّل الخادم بالعلم `--read-only` (أو اضبط `GITHUB_READ_ONLY=1` في صورة Docker) لإخفاء أدوات الكتابة. وضع lockdown مرشّح محتوى بأفضل جهد ضد حقن الموجّهات؛ وبحسب وثائقه ليس حداً للتفويض.',
           '**قيّد الـPAT.** استخدم PAT دقيق الصلاحيات (fine-grained) مقيّداً بمستودعات محددة بأدنى الأذونات اللازمة (Read للتصفح، Write لإنشاء PRs وissues). لا تستخدم PAT كلاسيكياً بصلاحية `repo` لوكيل تجريبي.',
@@ -4058,13 +4081,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**النموذج الذهني الصحيح هو "النموذج اللغوي متدرب غير موثوق يحمل المفاتيح التي تعطيه إياها".** القدرات تأتي من الخوادم والأسطح التي تضعها في قائمة السماح — لا من حكم النموذج.',
         items: [
-          '**اعزل خادم filesystem في دليل واحد.** لا `~` ولا `/` أبداً. اختر مجلد `agent-workspace/` وضع فيه نسخاً من الملفات التي يحتاج الوكيل لمسها. إذا حدث خطأ، فأسوأ الاحتمالات مجلد واحد.',
-          '**شغّل خوادم قواعد البيانات للقراءة فقط افتراضياً.** دور `agent_ro` مخصص بصلاحيات `SELECT` فقط ومهلة استعلام 30 ثانية يزيل فئة كاملة من الحوادث.',
+          '**اعزل خادم filesystem في دليل واحد.** لا `~` ولا `/` أبداً. اختر مجلد `agent-workspace/` وضع فيه نسخاً من الملفات التي يحتاج الوكيل لمسها. إذا حدث خطأ عبر هذا الخادم، يبقى الضرر داخل ذلك المجلد؛ وللخوادم الأخرى نطاق وصول خاص بها.',
+          '**شغّل خوادم قواعد البيانات للقراءة فقط افتراضياً.** دور `agent_ro` مخصص بصلاحيات `SELECT` فقط ومهلة استعلام 30 ثانية يمنع الكتابة العرضية عبر ذلك الدور (لكنه لا يمنع تسرب ما يستطيع الدور قراءته).',
           '**ضع كل أداة كتابة أو shell خلف موافقة صريحة.** تقول مواصفة MCP إنه ينبغي دائماً أن يملك إنسان القدرة على رفض استدعاءات الأدوات. يدعم Goose وCline وContinue.dev جميعاً قواعد موافقة لكل أداة. اسمح بأدوات القراءة افتراضياً؛ واشترط الموافقة لـ`write_file` و`edit_file` و`execute_command` و`create_pull_request` وأي إجراء متصفح يرسل نماذج.',
           '**راجع السجلات.** تقول مواصفة MCP إنه ينبغي للعملاء تسجيل استخدام الأدوات؛ وما يسجله عميلك فعلاً يختلف، لذا تحقق مما يكتبه قبل الاعتماد عليه. بعد جلسة طويلة، ابحث في السجل عن إجراءات لم تتوقعها.',
           '**قيّد وصول الأطراف الثالثة بالتوكن بدقة.** PATs في GitHub مقيّدة بمستودعي اختبار. أدوار Postgres للقراءة فقط. جلسات متصفح بلا بيانات اعتماد. سيحاول النموذج في النهاية أشياء لم تتوقعها؛ ويجب ألا تعتمد حدود ما يستطيع فعله على إصابته الصواب.',
           '**كل ما يقرؤه الوكيل مدخل غير موثوق.** قد تحتوي صفحة ويب أو issue أو ملف على تعليمات موجّهة إلى النموذج (حقن الموجّهات). لا تستطيع تقييد ما يقرؤه الوكيل، فقيّد ما يستطيع فعله: أعلام القراءة فقط، وتوكنات ضيقة، وموافقة على كل كتابة.',
-          '**اعزل الوكيل عن الشبكة عند التعامل مع بيانات حساسة.** عطّل وصول الشبكة على المضيف أثناء تشغيل الوكيل (أو استخدم network namespace) عند العمل على بيانات خاصة. المكدس المحلي لا يُخرج أي شيء من الجهاز أصلاً، لكن الدفاع المتعدد الطبقات يلتقط أخطاء خوادم الأطراف الثالثة.',
+          '**اعزل الوكيل عن الشبكة عند التعامل مع بيانات حساسة.** عطّل وصول الشبكة على المضيف أثناء تشغيل الوكيل (أو استخدم network namespace) عند العمل على بيانات خاصة. يمكن للمكدس المحلي إبقاء البيانات على الجهاز ما لم يفتح خادم مثل المتصفح أو GitHub أو بحث الويب في Ollama اتصالاً؛ والدفاع المتعدد الطبقات يلتقط أخطاء خوادم الأطراف الثالثة.',
           '**عامل اختيار خادم MCP كأي اختيار لاعتمادية برمجية.** يصف README الخوادم المرجعية المُصانة بأنها تنفيذات مرجعية تعليمية وليست جاهزة للإنتاج، وكثير من خوادم الأطراف الثالثة غير مُصان. وتقول وثائق LM Studio ألا تثبّت MCPs من مصادر غير موثوقة. اقرأ كود الخادم قبل تثبيت أي خادم يحتاج إلى بيانات اعتماد.',
         ],
         callouts: [
@@ -4086,7 +4109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الطبقة': 'الخوادم', 'Claude Desktop': 'خوادم MCP نفسها', 'Ollama المحلي + Goose': 'خوادم MCP نفسها' },
           { 'الطبقة': 'البروتوكول', 'Claude Desktop': 'MCP (JSON-RPC 2.0)', 'Ollama المحلي + Goose': 'MCP (JSON-RPC 2.0)' },
           { 'الطبقة': 'التكلفة لكل طلب', 'Claude Desktop': 'إنفاق API لكل توكن', 'Ollama المحلي + Goose': 'صفر رسوم API؛ العتاد والكهرباء عليك' },
-          { 'الطبقة': 'الخصوصية', 'Claude Desktop': 'المحادثة تصل إلى Anthropic افتراضياً', 'Ollama المحلي + Goose': 'تبقى على الجهاز' },
+          { 'الطبقة': 'الخصوصية', 'Claude Desktop': 'المحادثة تصل إلى Anthropic افتراضياً', 'Ollama المحلي + Goose': 'قد تبقى على الجهاز؛ خوادم الويب تستخدم الشبكة' },
           { 'الطبقة': 'حدود المعدل', 'Claude Desktop': 'تسري حدود معدل API', 'Ollama المحلي + Goose': 'محدودة بإنتاجية العتاد فقط' },
           { 'الطبقة': 'جودة استدعاء الأدوات', 'Claude Desktop': 'تعتمد على نموذج Claude', 'Ollama المحلي + Goose': 'تعتمد على النموذج المحلي؛ اختبرها بنفسك' },
           { 'الطبقة': 'اشتراط الإنترنت', 'Claude Desktop': 'نعم', 'Ollama المحلي + Goose': 'فقط إذا جلب الخادم نفسه بيانات (مثل المتصفح)' },
@@ -4100,7 +4123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B (`gemma4:31b`)** — تنزيل بحجم 19–20 GB، ونافذة سياق 256K، ووسم `tools`. على بطاقة 24 GB يبقى هامش ضيق لسياق 64,000 توكن؛ تحقق من `ollama ps`. لم تقِس PromptQuorum الاستدعاءات المتسلسلة؛ راجع مقارنة استدعاء الأدوات أدناه.',
           '**GLM-4.7 Flash (`glm-4.7-flash`)** — تنزيل بحجم 19 GB، ونافذة سياق 198K، ووسم `tools`.',
-          '**Qwen3.6 27B (`qwen3.6:27b`)** — نحو 18–19 GB، وسياق 256K، ووسم `tools`. **Qwen3.8 27B (`qwen3.8`، الحجم 27b)** أحدث في مكتبة Ollama بالحجم والسياق والوسم نفسها؛ ولم تختبره PromptQuorum مع MCP. أما **Qwen3 32B (`qwen3:32b`)** و**Qwen3-Coder 30B (`qwen3-coder:30b`)** فنحو 19 GB، وسياق 256K، ووسم `tools`؛ ونسخة Coder موجّهة لعمل الوكلاء المرتكز على الكود.',
+          '**Qwen3.6 27B (`qwen3.6:27b`)** — نحو 18–19 GB، وسياق 256K، ووسم `tools`. **Qwen3.8 27B (`qwen3.8`، الحجم 27b)** أحدث في مكتبة Ollama بالحجم والسياق والوسم نفسها؛ ولم تختبره PromptQuorum مع MCP. أما **Qwen3 32B (`qwen3:32b`)** فنحو 20 GB بنافذة سياق 40K، أي أقل من 64,000 توكن التي توصي بها وثائق Ollama للوكلاء، وأما **Qwen3-Coder 30B (`qwen3-coder:30b`)** فنحو 19 GB بسياق 256K؛ وكلاهما يحمل وسم `tools`، ونسخة Coder موجّهة لعمل الوكلاء المرتكز على الكود.',
           '**gpt-oss 20B (`gpt-oss:20b`)** — تنزيل بحجم 14 GB، ونافذة سياق 128K، ووسم `tools`، وهو أصغر تنزيل في هذه القائمة. **Llama 3.3 70B (`llama3.3:70b`)** — تنزيل بحجم 43 GB، وسياق 128K، ووسم `tools`؛ استخدمه فقط إذا كان عتادك يملك أكثر من 43 GB من ذاكرة GPU أو الذاكرة الموحدة، إضافة إلى مساحة للسياق.',
           '**تحقق من الوسم قبل التنزيل:** يضع Ollama وسم `tools` على النماذج التي تدعم الأدوات في صفحة المكتبة. وتفيد أدلة MCP من أطراف ثالثة بوجود tool calls مشوّهة أو مفقودة في النماذج الصغيرة جداً؛ فإذا تعثّر نموذج صغير، جرّب نموذجاً أكبر يحمل الوسم قبل تغيير العميل.',
           'لتقنيات الصياغة المنظمة التي تحسّن جودة استدعاء الأدوات على أي نموذج، راجع [chain-of-thought prompting](/ar/prompt-engineering/chain-of-thought-prompting).',
@@ -4131,7 +4154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الخطأ 5: ترك Ollama على السياق الافتراضي.** الافتراضي 4k عند أقل من 24 GiB من VRAM، وتوصي وثائق Ollama بسياق لا يقل عن 64,000 توكن للوكلاء والبحث على الويب وأدوات البرمجة. لقطات المتصفح كبيرة، فعمل المتصفح أكثر ما يحتاج سياقاً. اضبط `OLLAMA_CONTEXT_LENGTH` وتحقق من `ollama ps`.',
           '**الخطأ 6: افتراض أن الوكيل يملك حكماً.** لا يملكه. النموذج لا يعرف أن "هذه قاعدة بيانات الإنتاج" أو أن "هذا الـPR سيُنشَر". الأذونات هي حاجزك الوحيد.',
           '**الخطأ 7: تثبيت كل خادم مرجعي منذ البداية.** أدوات أكثر = موجّه نظام أكبر = اختيار أدوات أبطأ وأقل موثوقية. ابدأ بـ`filesystem`. وأضف الباقي فقط حين يكون لديك سير عمل يحتاجها.',
-          '**الخطأ 8: تثبيت خوادم مرجعية مؤرشفة من شروحات قديمة.** حزم npm ‏`@modelcontextprotocol/server-postgres` و`-puppeteer` و`-github` موسومة بأنها "لم تعد مدعومة"، وخادم SQLite مؤرشف. وبعض الشروحات القديمة تذكر أيضاً حزم npm غير موجودة (`server-sqlite` و`server-playwright`). استخدم الخوادم المُصانة المذكورة أعلاه.',
+          '**الخطأ 8: تثبيت خوادم مرجعية مؤرشفة من شروحات قديمة.** حزم npm ‏`@modelcontextprotocol/server-postgres` و`-puppeteer` و`-github` موسومة في npm بأنها مهجورة ("Archived and unmaintained; no security guarantees"، قُرئت في 23 ديسمبر 2026)، وخادم SQLite مؤرشف. وبعض الشروحات القديمة تذكر أيضاً حزم npm (`server-sqlite` و`server-playwright`)؛ وقد أعاد استعلام PromptQuorum عن سجل npm في 23 ديسمبر 2026 الخطأ 404 لاسمَي `@modelcontextprotocol/` الخاصين بهما. استخدم الخوادم المُصانة المذكورة أعلاه.',
           '**الخطأ 9: وضع إعداد MCP في Ollama.** لم تجد PromptQuorum أي إعداد لـMCP في وثائق Ollama التي قرأتها في 23 ديسمبر 2026. الخوادم تُضبط في العميل (`extensions` في Goose، أو إعدادات MCP في Cline أو Continue.dev).',
           '**الخطأ 10: عدم التحقق من أن الأداة عملت.** قد يجيب النموذج من الذاكرة فيبدو صحيحاً. ضع قيمة في ملف فقط واسأل عنها (الخطوة 6) قبل أن تثق بأي إعداد.',
         ],
@@ -4196,7 +4219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يعمل MCP على Windows؟',
-            a: 'نعم. Ollama وGoose وCline وContinue.dev وLM Studio كلها تعمل على Windows. خوادم MCP تعمل كعمليات فرعية من Node.js أو Python؛ وكلا بيئتي التشغيل مدعومتان كلياً على Windows. التفصيل الوحيد الخاص بالمنصة هو التعامل مع المسارات — استخدم الشرطة المائلة للأمام في الإعداد أو اهرب الشرطات المائلة للخلف بشكل صحيح. عدا ذلك، التجربة مطابقة لـmacOS وLinux.',
+            a: 'نعم. Ollama وGoose وCline وContinue.dev وLM Studio كلها تعمل على Windows. خوادم MCP تعمل كعمليات فرعية من Node.js أو Python؛ ويدرج Node.js نظام Windows x64 ضمن منصات المستوى الأول (Node.js BUILDING.md، قُرئ في 23 ديسمبر 2026)، ولدى وثائق Python دليل لاستخدام Python على Windows. من التفاصيل الشائعة الخاصة بالمنصة التعامل مع المسارات — استخدم الشرطة المائلة للأمام في الإعداد أو اهرب الشرطات المائلة للخلف بشكل صحيح. وقد تتصرف بعض الخوادم بشكل مختلف على Windows، لذا اختبر كل خادم.',
           },
           {
             q: 'كيف أضع استدعاءات أدوات MCP في sandbox؟',
@@ -4236,7 +4259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي خوادم MCP الرسمية مؤرشفة، وما بديلها؟',
-            a: 'نُقلت الخوادم المرجعية لـSQLite وPostgreSQL وPuppeteer وGitHub (وغيرها) إلى مستودع `servers-archived` ولم تعد مُصانة؛ وحزم npm الخاصة بها (حيث توجد) موسومة بأنها "لم تعد مدعومة" ولا تتلقى إصلاحات أمنية. البدائل المُصانة: `github/github-mcp-server` الرسمي من GitHub لـGitHub، و`@playwright/mcp` من Microsoft لأتمتة المتصفح، و`postgres-mcp` (من Crystal DBA) في الوضع المقيَّد لـPostgres. أما SQLite فلا يوجد خادم رسمي مُصان، لذا استخدم نسخة من الملف مع الخادم المؤرشف أو حمّل البيانات في Postgres. ويظل خادم filesystem خادماً مرجعياً مُصاناً بنشاط.',
+            a: 'نُقلت الخوادم المرجعية لـSQLite وPostgreSQL وPuppeteer وGitHub (وغيرها) إلى مستودع `servers-archived` ولم تعد مُصانة؛ وحزم npm الخاصة بها (حيث توجد) موسومة في npm بأنها مهجورة ("Archived and unmaintained; no security guarantees"، قُرئت في 23 ديسمبر 2026) ولا تقدّم ضمانات أمنية. البدائل المُصانة: `github/github-mcp-server` الرسمي من GitHub لـGitHub، و`@playwright/mcp` من Microsoft لأتمتة المتصفح، و`postgres-mcp` (من Crystal DBA) في الوضع المقيَّد لـPostgres. أما SQLite فلا يوجد خادم رسمي مُصان، لذا استخدم نسخة من الملف مع الخادم المؤرشف أو حمّل البيانات في Postgres. ويظل خادم filesystem خادماً مرجعياً مُصاناً بنشاط.',
           },
         ],
       },
@@ -4260,7 +4283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'إعداد Ollama مع MCP 2026: ربط النماذج المحلية بالملفات وقواعد البيانات وAPIs',
-      description: 'لا يملك Ollama عميل MCP مدمجاً. مع Goose اربط الذكاء الاصطناعي المحلي بالملفات وPostgres والمتصفح وGitHub، بإعداد يعمل وأذونات آمنة.',
+      description: 'وثائق Ollama التي قُرئت في 23 ديسمبر 2026 لا تُظهر عميل MCP. مع Goose اربط الذكاء الاصطناعي المحلي بالملفات وPostgres وGitHub بأذونات مقيّدة.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/local-ai-agents-with-mcp',
       inLanguage: 'ar',
       datePublished: '2026-05-24',
@@ -4286,9 +4309,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Model Context Protocol(MCP)은 로컬 Ollama 모델과 나머지 시스템 사이에 필요했던 계층입니다. 설정 파일 하나와 tool calling을 지원하는 모델만 있으면, 같은 에이전트가 Postgres 데이터베이스를 쿼리하고, 격리된 디렉터리에서 파일을 읽고 쓰고, headless 브라우저를 제어하고, GitHub에서 pull request를 열 수 있습니다. 모델과 서버는 노트북에서 실행되며, 네트워크를 사용하는 것은 브라우저 서버와 GitHub 서버뿐입니다. Ollama에는 MCP 클라이언트가 내장되어 있지 않으므로(PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서 MCP 페이지나 설정을 찾지 못했습니다), 이 가이드는 클라이언트(Goose)로 둘을 연결합니다. 현재 Goose 문서에 맞는 설치 단계와 설정, 아직 유지되고 있는 서버, 그리고 모델을 신뢰하지 않는다고 가정하는 보안 모델을 함께 안내합니다.',
     metaDescription:
-      'Ollama에는 MCP 클라이언트가 없습니다. Goose로 로컬 AI를 파일, Postgres, 브라우저, GitHub에 연결하는 실제 설정과 안전한 권한.',
+      '2026년 12월 23일에 읽은 Ollama 문서에는 MCP 클라이언트가 없습니다. Goose로 로컬 AI를 파일, Postgres, 브라우저, GitHub에 연결하는 설정과 좁게 제한한 권한.',
     twitterDescription:
-      'Ollama에는 MCP 클라이언트가 내장되어 있지 않습니다. Goose 같은 클라이언트가 연결합니다. 실제 작동하는 설정, 설치할 유지 관리 서버(와 피해야 할 보관된 서버), 모델을 신뢰하지 않는 보안 모델.',
+      '2026년 12월 23일에 읽은 Ollama 문서에는 MCP 클라이언트가 없고 Goose 같은 클라이언트가 연결합니다. 실제 작동하는 설정, 설치할 유지 관리 서버(와 피해야 할 보관된 서버), 모델을 신뢰하지 않는 보안 모델.',
     current_models_mentioned: [
       'Gemma 4 31B',
       'GLM-4.7 Flash',
@@ -4322,7 +4345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 llm mcp',
     ],
     leadAnswerBlock:
-      '**Ollama에는 MCP 클라이언트가 내장되어 있지 않아, Goose 같은 MCP 클라이언트가 파일, Postgres, 브라우저, GitHub 서버와 연결합니다. tool calling 모델과 64,000토큰 이상의 컨텍스트를 쓰고, 서버를 좁게 제한하고, 쓰기는 직접 승인하십시오.**',
+      '**2026년 12월 23일에 읽은 Ollama 문서에는 MCP 클라이언트가 없어, Goose 같은 MCP 클라이언트가 파일, Postgres, 브라우저, GitHub 서버와 연결합니다. tool calling 모델과 64,000토큰 이상의 컨텍스트를 쓰고, 서버를 좁게 제한하고, 쓰기는 직접 승인하십시오.**',
     quickAnswerTop: {
       ko: {
         question: 'Ollama와 MCP를 연결해 로컬 AI 에이전트를 실행할 수 있습니까?',
@@ -4435,7 +4458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'SQLite, PostgreSQL, Puppeteer, GitHub용 참조 서버는 `servers-archived` 저장소로 옮겨졌으며 더 이상 유지 관리되지 않습니다. PostgreSQL, Puppeteer, GitHub용 npm 패키지에는 "no longer supported"(더 이상 지원되지 않음) 표시가 있고, SQLite 서버(Python 패키지, 마지막 릴리스 2025년 4월)도 수정이 제공되지 않습니다. 이 표의 유지 관리되는 서버를 사용하고, 자격 증명이 필요한 서버는 설치 전에 코드를 읽으십시오.',
+            text: 'SQLite, PostgreSQL, Puppeteer, GitHub용 참조 서버는 `servers-archived` 저장소로 옮겨졌으며 더 이상 유지 관리되지 않습니다. PostgreSQL, Puppeteer, GitHub용 npm 패키지에는 npm에 사용 중단 표시("Archived and unmaintained; no security guarantees", 2026년 12월 23일에 읽음)가 있고, SQLite 서버(Python 패키지, 마지막 릴리스 2025년 4월)도 수정이 제공되지 않습니다. 이 표의 유지 관리되는 서버를 사용하고, 자격 증명이 필요한 서버는 설치 전에 코드를 읽으십시오.',
           },
         ],
       },
@@ -4516,7 +4539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '허용 목록에 `/`나 홈 디렉터리를 절대 넣지 마십시오. 전용 `agent-workspace` 폴더를 만들고, 에이전트가 다룰 파일의 사본을 그 안에 넣고, 에이전트가 그 폴더 안에서만 작동하게 하십시오. 에이전트가 잘못되더라도 피해 범위는 하나의 디렉터리에서 멈춥니다.',
+            text: '허용 목록에 `/`나 홈 디렉터리를 절대 넣지 마십시오. 전용 `agent-workspace` 폴더를 만들고, 에이전트가 다룰 파일의 사본을 그 안에 넣고, 에이전트가 그 폴더 안에서만 작동하게 하십시오. 이 서버를 통해 에이전트가 잘못되더라도 피해는 그 디렉터리 안에 머뭅니다. 추가하는 다른 서버에는 각자의 접근 범위가 있습니다.',
           },
         ],
       },
@@ -4537,7 +4560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Postgres 역할을 한 번만 만들고 에이전트에게 그 이상은 주지 마십시오: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` 그런 다음 역할에 `statement_timeout = 30s`를 추가하십시오. 에이전트는 쓸 수 없고, 삭제할 수 없고, 무한히 실행할 수도 없습니다.',
+            text: 'Postgres 역할을 한 번만 만들고 에이전트에게 그 이상은 주지 마십시오: `CREATE ROLE agent_ro WITH LOGIN PASSWORD \'…\'; GRANT CONNECT ON DATABASE analytics TO agent_ro; GRANT USAGE ON SCHEMA public TO agent_ro; GRANT SELECT ON ALL TABLES IN SCHEMA public TO agent_ro; ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT ON TABLES TO agent_ro;` 그런 다음 역할에 `statement_timeout = 30s`를 추가하십시오. 이 권한 설정에서는 역할에 쓰기·삭제 권한이 없고 각 쿼리는 30초 후 중단됩니다(에이전트가 이 역할로만 연결하는 경우).',
           },
         ],
       },
@@ -4547,7 +4570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**로컬 LLM으로 브라우저 MCP를 사용하려면 세 가지가 필요합니다. tool calling 모델이 실행 중인 Ollama, MCP 클라이언트(여기서는 Goose), 그리고 Microsoft의 `@playwright/mcp` 서버입니다.** 아래 설정 블록을 클라이언트에 추가하면 모델이 실제 브라우저를 열고 탐색, 클릭, 양식 작성, 스크린샷을 수행할 수 있습니다. 브라우저 서버는 네 가지 중 가장 강력하고 가장 위험합니다. 브라우저에서 할 수 있는 모든 일을 할 수 있으며 양식 제출도 포함됩니다.',
         items: [
-          '**어떤 서버를 쓸까:** Microsoft의 `@playwright/mcp`(`npx @playwright/mcp@latest`)를 사용하십시오. 기존 `@modelcontextprotocol/server-puppeteer`에는 "no longer supported" 표시가 있고, npm에는 `@modelcontextprotocol/server-playwright` 패키지가 존재하지 않습니다.',
+          '**어떤 서버를 쓸까:** Microsoft의 `@playwright/mcp`(`npx @playwright/mcp@latest`)를 사용하십시오. 기존 `@modelcontextprotocol/server-puppeteer`에는 npm에 사용 중단 표시("Archived and unmaintained; no security guarantees", 2026년 12월 23일에 읽음)가 있고, PromptQuorum이 2026년 12월 23일에 npm 레지스트리를 조회했을 때 `@modelcontextprotocol/server-playwright`는 404를 반환했습니다.',
           '**노출되는 도구:** `browser_navigate`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_fill_form`, `browser_evaluate`(JavaScript 실행), `browser_take_screenshot`, `browser_tabs`, `browser_wait_for`. 모델은 `browser_snapshot`(접근성 스냅샷으로, Playwright MCP가 동작 수행에는 스크린샷보다 이쪽을 권장합니다)으로 페이지를 읽고, 스크린샷은 눈으로 확인할 때만 사용합니다.',
           '**지연과 컨텍스트:** 실제 브라우저 세션은 파일 접근보다 느리고 페이지 스냅샷이 크므로, 다단계 탐색은 파일 작업보다 훨씬 많은 컨텍스트가 필요합니다. 컨텍스트를 64,000토큰 이상으로 설정하고 `ollama ps`를 확인하십시오.',
           '**프로파일:** Playwright MCP는 기본적으로 영구 브라우저 프로파일을 사용하므로 로그인과 쿠키가 세션 사이에 유지됩니다. `--isolated` 플래그는 프로파일을 메모리에만 둡니다. 서버에는 수십 개의 도구(쿠키, 저장소, 트레이싱 등)가 있고, 도구마다 모델이 읽는 목록이 늘어납니다. README는 코딩 에이전트가 토큰 효율을 위해 MCP보다 skills가 있는 CLI를 점점 더 선호한다고 언급하며, MCP는 영구 상태와 긴 루프에 적합하다고 봅니다.',
@@ -4569,7 +4592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**GitHub 서버는 저장소에 대한 자연어 작업을 API 호출로 바꿔 줍니다.** 네 가지 중 설정이 가장 간단하며, personal access token(PAT) 권한으로 범위를 좁게 제한하기도 가장 쉽습니다.',
         items: [
-          '**설치:** GitHub 공식 `github/github-mcp-server`를 사용하십시오. Docker 이미지(`ghcr.io/github/github-mcp-server`, 2026년 12월 22일의 2.4.2 버전)로 실행하며, PAT는 `GITHUB_PERSONAL_ACCESS_TOKEN` 환경 변수에 넣습니다(서버가 함께 제공하는 OAuth 로그인보다 토큰이 우선합니다). 기존 `@modelcontextprotocol/server-github` npm 패키지에는 "no longer supported" 표시가 있으므로 새 설정에는 사용하지 마십시오.',
+          '**설치:** GitHub 공식 `github/github-mcp-server`를 사용하십시오. Docker 이미지(`ghcr.io/github/github-mcp-server`, 2026년 12월 22일의 2.4.2 버전)로 실행하며, PAT는 `GITHUB_PERSONAL_ACCESS_TOKEN` 환경 변수에 넣습니다(서버가 함께 제공하는 OAuth 로그인보다 토큰이 우선합니다). 기존 `@modelcontextprotocol/server-github` npm 패키지에는 npm에 사용 중단 표시("Archived and unmaintained; no security guarantees", 2026년 12월 23일에 읽음)가 있으므로 새 설정에는 사용하지 마십시오.',
           '**노출되는 도구:** `search_repositories`, `get_file_contents`, `create_or_update_file`, `create_pull_request`, `list_issues`, `issue_read`, `issue_write`(이전 `create_issue`를 대체), `add_issue_comment`, `merge_pull_request`, 그 외 다수. 전체 표면은 큽니다.',
           '**읽기 전용 모드:** 서버를 `--read-only`로 시작하거나(Docker 이미지에서는 `GITHUB_READ_ONLY=1` 설정) 쓰기 도구를 숨기십시오. lockdown 모드는 프롬프트 인젝션에 대한 최선 노력 방식의 콘텐츠 필터이며, 문서에 따르면 권한 부여 경계가 아닙니다.',
           '**PAT의 범위를 제한하십시오.** 필요한 최소 권한(탐색에는 Read, PR/이슈 생성에는 Write)으로 특정 저장소에 한정된 fine-grained PAT를 사용하십시오. 실험적인 에이전트에 `repo` 권한이 있는 classic PAT를 사용하지 마십시오.',
@@ -4585,13 +4608,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**올바른 멘탈 모델은 "LLM은 사용자가 건넨 열쇠만 가진, 신뢰할 수 없는 인턴"입니다.** 기능은 허용 목록에 넣은 서버와 표면에서 나오며, 모델의 판단에서 나오지 않습니다.',
         items: [
-          '**filesystem 서버를 하나의 디렉터리로 제한하십시오.** `~`나 `/`는 절대 안 됩니다. `agent-workspace/` 폴더를 정하고 에이전트가 다룰 파일의 사본을 그 안에 넣으십시오. 에이전트가 잘못되더라도 최악의 경우는 폴더 하나입니다.',
-          '**데이터베이스 서버를 기본적으로 읽기 전용으로 실행하십시오.** `SELECT` 권한만 있고 30초 statement timeout이 설정된 전용 `agent_ro` 역할이 한 부류의 사고를 완전히 없애 줍니다.',
+          '**filesystem 서버를 하나의 디렉터리로 제한하십시오.** `~`나 `/`는 절대 안 됩니다. `agent-workspace/` 폴더를 정하고 에이전트가 다룰 파일의 사본을 그 안에 넣으십시오. 이 서버를 통해 에이전트가 잘못되더라도 피해는 그 폴더 안에 머뭅니다. 다른 서버에는 각자의 접근 범위가 있습니다.',
+          '**데이터베이스 서버를 기본적으로 읽기 전용으로 실행하십시오.** `SELECT` 권한만 있고 30초 statement timeout이 설정된 전용 `agent_ro` 역할이 그 역할을 통한 우발적인 쓰기를 막아 줍니다(역할이 읽을 수 있는 내용의 유출까지 막지는 못합니다).',
           '**모든 쓰기 또는 셸 도구를 명시적 승인 뒤에 두십시오.** MCP 사양은 사람이 항상 도구 호출을 거부할 수 있어야 한다고 권고합니다(SHOULD). Goose, Cline, Continue.dev는 모두 도구별 승인 규칙을 지원합니다. 읽기 도구는 기본적으로 허용하고, `write_file`, `edit_file`, `execute_command`, `create_pull_request`, 양식을 제출하는 모든 브라우저 동작에는 승인을 요구하십시오.',
           '**로그를 확인하십시오.** MCP 사양은 클라이언트가 도구 사용을 기록해야 한다고 권고하지만(SHOULD), 실제로 얼마나 기록하는지는 클라이언트마다 다릅니다. 의존하기 전에 무엇을 기록하는지 확인하십시오. 긴 세션이 끝나면 로그에서 예상하지 못한 동작을 찾으십시오.',
           '**타사 접근은 토큰 범위를 좁게 제한하십시오.** GitHub PAT는 테스트 저장소 두 개로, Postgres 역할은 읽기 전용으로, 브라우저 세션은 자격 증명 없이. 모델은 결국 예상하지 못한 것을 시도합니다. 할 수 있는 일의 한계가 모델이 올바르게 행동하는지에 달려 있으면 안 됩니다.',
           '**에이전트가 읽는 모든 것은 신뢰할 수 없는 입력입니다.** 웹 페이지, 이슈, 파일에 모델을 겨냥한 지시가 들어 있을 수 있습니다(프롬프트 인젝션). 에이전트가 읽는 것을 제한할 수는 없으므로, 할 수 있는 일을 제한하십시오: 읽기 전용 플래그, 좁은 토큰, 모든 쓰기에 대한 승인.',
-          '**민감한 데이터 작업에는 에이전트를 격리하십시오.** 개인 데이터를 다룰 때는 에이전트를 실행하는 동안 호스트의 네트워크 접근을 끄십시오(또는 네트워크 네임스페이스를 사용). 로컬 스택은 이미 기기 밖으로 아무것도 보내지 않지만, 심층 방어는 타사 서버의 실수를 잡아 줍니다.',
+          '**민감한 데이터 작업에는 에이전트를 격리하십시오.** 개인 데이터를 다룰 때는 에이전트를 실행하는 동안 호스트의 네트워크 접근을 끄십시오(또는 네트워크 네임스페이스를 사용). 로컬 스택은 데이터를 기기에 둘 수 있지만, 브라우저·GitHub·Ollama 웹 검색 같은 서버가 연결을 열면 달라집니다. 심층 방어는 타사 서버의 실수를 잡아 줍니다.',
           '**MCP 서버 선택도 다른 의존성 선택과 똑같이 다루십시오.** 유지 관리되는 참조 서버의 README는 이를 교육용 참조 구현이며 프로덕션용이 아니라고 설명하고, 많은 타사 서버는 유지 관리되지 않습니다. LM Studio 문서는 신뢰할 수 없는 출처의 MCP를 설치하지 말라고 안내합니다. 자격 증명이 필요한 서버는 설치하기 전에 코드를 읽으십시오.',
         ],
         callouts: [
@@ -4613,7 +4636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '레이어': '서버', 'Claude Desktop': '동일한 MCP 서버', 'Ollama 로컬 + Goose': '동일한 MCP 서버' },
           { '레이어': '프로토콜', 'Claude Desktop': 'MCP(JSON-RPC 2.0)', 'Ollama 로컬 + Goose': 'MCP(JSON-RPC 2.0)' },
           { '레이어': '요청당 비용', 'Claude Desktop': '토큰당 API 지출', 'Ollama 로컬 + Goose': 'API 0원; 하드웨어·전기는 본인 부담' },
-          { '레이어': '프라이버시', 'Claude Desktop': '기본적으로 대화가 Anthropic으로 전송됨', 'Ollama 로컬 + Goose': '기기에 그대로 유지됨' },
+          { '레이어': '프라이버시', 'Claude Desktop': '기본적으로 대화가 Anthropic으로 전송됨', 'Ollama 로컬 + Goose': '기기에 둘 수 있음; 웹 서버는 네트워크 사용' },
           { '레이어': '속도 제한', 'Claude Desktop': 'API 속도 제한 적용', 'Ollama 로컬 + Goose': '하드웨어 처리량에 의해서만 제한됨' },
           { '레이어': 'tool calling 품질', 'Claude Desktop': 'Claude 모델에 따라 다름', 'Ollama 로컬 + Goose': '로컬 모델에 따라 다름; 직접 시험' },
           { '레이어': '인터넷 필요', 'Claude Desktop': '예', 'Ollama 로컬 + Goose': '서버가 직접 가져오는 경우에만(예: 브라우저)' },
@@ -4627,7 +4650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Gemma 4 31B(`gemma4:31b`)** — 다운로드 19~20GB, 256K 컨텍스트 창, `tools` 태그. 24GB GPU에서는 64,000토큰 컨텍스트에 남는 공간이 적으므로 `ollama ps`를 확인하십시오. PromptQuorum은 연쇄 tool call을 측정하지 않았습니다. 아래 tool calling 비교를 참조하십시오.',
           '**GLM-4.7 Flash(`glm-4.7-flash`)** — 다운로드 19GB, 198K 컨텍스트 창, `tools` 태그.',
-          '**Qwen3.6 27B(`qwen3.6:27b`)** — 약 18~19GB, 256K 컨텍스트, `tools` 태그. **Qwen3.8 27B(`qwen3.8`, 크기 27b)**는 Ollama 라이브러리에서 더 새로우며 크기, 컨텍스트, 태그가 같습니다. PromptQuorum은 MCP로 시험하지 않았습니다. **Qwen3 32B(`qwen3:32b`)**와 **Qwen3-Coder 30B(`qwen3-coder:30b`)**는 약 19GB, 256K 컨텍스트, `tools` 태그이며, Coder 변형은 코드 중심 에이전트 작업을 겨냥합니다.',
+          '**Qwen3.6 27B(`qwen3.6:27b`)** — 약 18~19GB, 256K 컨텍스트, `tools` 태그. **Qwen3.8 27B(`qwen3.8`, 크기 27b)**는 Ollama 라이브러리에서 더 새로우며 크기, 컨텍스트, 태그가 같습니다. PromptQuorum은 MCP로 시험하지 않았습니다. **Qwen3 32B(`qwen3:32b`)**는 약 20GB에 40K 컨텍스트 창으로, Ollama 문서가 에이전트용으로 권장하는 64,000토큰보다 작습니다. **Qwen3-Coder 30B(`qwen3-coder:30b`)**는 약 19GB, 256K 컨텍스트입니다. 둘 다 `tools` 태그가 있으며, Coder 변형은 코드 중심 에이전트 작업을 겨냥합니다.',
           '**gpt-oss 20B(`gpt-oss:20b`)** — 다운로드 14GB, 128K 컨텍스트 창, `tools` 태그이며 이 목록에서 가장 작은 다운로드입니다. **Llama 3.3 70B(`llama3.3:70b`)** — 다운로드 43GB, 128K 컨텍스트, `tools` 태그. 하드웨어에 43GB를 넘는 GPU 또는 통합 메모리와 컨텍스트 여유가 있을 때만 사용하십시오.',
           '**다운로드 전에 태그를 확인하십시오:** Ollama는 도구를 지원하는 모델에 라이브러리 페이지에서 `tools` 태그를 붙입니다. 서드파티 MCP 가이드는 아주 작은 모델에서 잘못되거나 빠진 tool call이 나온다고 보고합니다. 작은 모델이 막히면 클라이언트를 바꾸기 전에 태그가 있는 더 큰 모델을 시도하십시오.',
           '어떤 모델에서든 tool calling 품질을 높이는 구조적 프롬프팅 기법은 [Chain-of-thought 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting)을 참조하십시오.',
@@ -4658,7 +4681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**실수 5: Ollama를 기본 컨텍스트로 두기.** 기본값은 VRAM 24 GiB 미만에서 4k이며, Ollama 문서는 에이전트, 웹 검색, 코딩 도구에 64,000토큰 이상을 권장합니다. 브라우저 스냅샷은 크므로 브라우저 작업이 컨텍스트를 가장 많이 필요로 합니다. `OLLAMA_CONTEXT_LENGTH`를 설정하고 `ollama ps`를 확인하십시오.',
           '**실수 6: 에이전트에게 판단력이 있다고 가정하기.** 판단력은 없습니다. 모델에게는 "이것은 프로덕션 데이터베이스다"나 "이 PR은 배포된다"라는 개념이 없습니다. 권한이 유일한 장벽입니다.',
           '**실수 7: 처음부터 모든 참조 서버 설치.** 도구가 많아지면 시스템 프롬프트가 커지고 도구 선택이 느려지고 덜 안정적이 됩니다. `filesystem`으로 시작하고, 필요한 워크플로가 생겼을 때만 다른 서버를 추가하십시오.',
-          '**실수 8: 오래된 튜토리얼의 보관된 참조 서버 설치.** npm 패키지 `@modelcontextprotocol/server-postgres`, `-puppeteer`, `-github`에는 "no longer supported" 표시가 있고 SQLite 서버는 보관되었습니다. 일부 오래된 가이드는 존재하지 않는 npm 패키지(`server-sqlite`, `server-playwright`)를 언급하기도 합니다. 위에서 소개한 유지 관리되는 서버를 사용하십시오.',
+          '**실수 8: 오래된 튜토리얼의 보관된 참조 서버 설치.** npm 패키지 `@modelcontextprotocol/server-postgres`, `-puppeteer`, `-github`에는 npm에 사용 중단 표시("Archived and unmaintained; no security guarantees", 2026년 12월 23일에 읽음)가 있고 SQLite 서버는 보관되었습니다. 일부 오래된 가이드는 npm 패키지(`server-sqlite`, `server-playwright`)를 언급하기도 하는데, PromptQuorum이 2026년 12월 23일에 npm 레지스트리를 조회했을 때 두 패키지의 `@modelcontextprotocol/` 이름 모두 404를 반환했습니다. 위에서 소개한 유지 관리되는 서버를 사용하십시오.',
           '**실수 9: Ollama에 MCP 설정 넣기.** PromptQuorum이 2026년 12월 23일에 읽은 Ollama 문서에서는 MCP 설정을 찾지 못했습니다. 서버는 클라이언트에서 구성합니다(Goose `extensions`, Cline 또는 Continue.dev의 MCP 설정).',
           '**실수 10: 도구가 실행되었는지 확인하지 않기.** 모델은 기억에서 답하고도 맞는 것처럼 보일 수 있습니다. 파일에만 있는 값을 두고 그것을 물어본 뒤(6단계) 설정을 신뢰하십시오.',
         ],
@@ -4724,7 +4747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'MCP는 Windows에서 작동합니까?',
-            a: '네. Ollama, Goose, Cline, Continue.dev, LM Studio 모두 Windows에서 실행됩니다. MCP 서버는 Node.js 또는 Python 하위 프로세스로 실행되며, 두 런타임 모두 Windows를 완전히 지원합니다. 플랫폼에 따라 다른 부분은 경로 처리뿐입니다. 설정에서 슬래시를 사용하거나 백슬래시를 올바르게 이스케이프하십시오. 그 외에는 macOS 및 Linux와 경험이 같습니다.',
+            a: '네. Ollama, Goose, Cline, Continue.dev, LM Studio 모두 Windows에서 실행됩니다. MCP 서버는 Node.js 또는 Python 하위 프로세스로 실행되며, Node.js는 Windows x64를 Tier 1 플랫폼으로 나열하고(Node.js BUILDING.md, 2026년 12월 23일에 읽음) Python 문서에도 Windows에서 Python을 사용하는 가이드가 있습니다. 플랫폼에 따라 흔히 달라지는 부분은 경로 처리입니다. 설정에서 슬래시를 사용하거나 백슬래시를 올바르게 이스케이프하십시오. 일부 서버는 Windows에서 동작이 다를 수 있으므로 하나씩 시험하십시오.',
           },
           {
             q: 'MCP tool call을 어떻게 샌드박싱합니까?',
@@ -4764,7 +4787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '어떤 공식 MCP 서버가 보관(archived)되었으며, 무엇으로 대체합니까?',
-            a: 'SQLite, PostgreSQL, Puppeteer, GitHub(및 기타)용 참조 서버는 `servers-archived` 저장소로 옮겨져 더 이상 유지 관리되지 않습니다. 해당 npm 패키지(존재하는 경우)에는 "no longer supported" 표시가 있고 보안 수정이 제공되지 않습니다. 유지 관리되는 대체재는 다음과 같습니다: GitHub는 공식 `github/github-mcp-server`, 브라우저 자동화는 Microsoft의 `@playwright/mcp`, Postgres는 제한 모드의 `postgres-mcp`(Crystal DBA). SQLite에는 유지 관리되는 공식 서버가 없으므로 파일 사본에 보관된 서버를 사용하거나 데이터를 Postgres에 불러오십시오. filesystem 서버는 계속 적극적으로 유지 관리되는 참조 서버입니다.',
+            a: 'SQLite, PostgreSQL, Puppeteer, GitHub(및 기타)용 참조 서버는 `servers-archived` 저장소로 옮겨져 더 이상 유지 관리되지 않습니다. 해당 npm 패키지(존재하는 경우)에는 npm에 사용 중단 표시("Archived and unmaintained; no security guarantees", 2026년 12월 23일에 읽음)가 있고 보안 보장이 없습니다. 유지 관리되는 대체재는 다음과 같습니다: GitHub는 공식 `github/github-mcp-server`, 브라우저 자동화는 Microsoft의 `@playwright/mcp`, Postgres는 제한 모드의 `postgres-mcp`(Crystal DBA). SQLite에는 유지 관리되는 공식 서버가 없으므로 파일 사본에 보관된 서버를 사용하거나 데이터를 Postgres에 불러오십시오. filesystem 서버는 계속 적극적으로 유지 관리되는 참조 서버입니다.',
           },
         ],
       },
@@ -4788,7 +4811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Ollama MCP 연결 방법 2026: 로컬 모델을 파일, 데이터베이스, API에 연동하기',
-      description: 'Ollama에는 MCP 클라이언트가 없습니다. Goose로 로컬 AI를 파일, Postgres, 브라우저, GitHub에 연결하는 실제 설정과 안전한 권한.',
+      description: '2026년 12월 23일에 읽은 Ollama 문서에는 MCP 클라이언트가 없습니다. Goose로 로컬 AI를 파일, Postgres, 브라우저, GitHub에 연결하는 설정과 좁게 제한한 권한.',
       url: 'https://www.promptquorum.com/ko/power-local-llm/local-ai-agents-with-mcp',
       inLanguage: 'ko',
       datePublished: '2026-05-24',
