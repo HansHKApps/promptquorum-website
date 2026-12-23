@@ -160,6 +160,19 @@ function renderRich(text: string, lang: string): ReactNode {
   })
 }
 
+// Alt text per figure and language: names what the picture shows; the long caption stays in the figcaption.
+const FIGURE_ALT: Record<string, Record<'vram' | 'cloud' | 'models' | 'ollama' | 'pq', string>> = {
+  en: { vram: 'Chart of VRAM needed to run local LLMs by model size', cloud: 'Diagram comparing local LLM costs with cloud API pricing', models: 'Chart of open-weight local LLM models by memory tier', ollama: 'Terminal showing Ollama commands that run a local LLM', pq: 'Diagram of PromptQuorum sending one prompt to local and cloud LLMs' },
+  de: { vram: 'Diagramm: VRAM-Bedarf lokaler LLMs nach Modellgröße', cloud: 'Grafik: Kosten lokaler LLMs im Vergleich zu Cloud-APIs', models: 'Übersicht offener lokaler LLM-Modelle nach Speicherstufe', ollama: 'Terminal mit Ollama-Befehlen zum Start eines lokalen LLM', pq: 'Schema: PromptQuorum schickt einen Prompt an lokale und Cloud-LLMs' },
+  fr: { vram: 'Graphique des besoins en VRAM des LLM locaux par taille de modèle', cloud: 'Schéma comparant le coût d’un LLM local et des API cloud', models: 'Tableau des modèles LLM locaux à poids ouverts par palier de mémoire', ollama: 'Terminal avec les commandes Ollama pour lancer un LLM local', pq: 'Schéma de PromptQuorum envoyant un prompt aux LLM locaux et cloud' },
+  es: { vram: 'Gráfico de la VRAM que necesitan los modelos de IA local por tamaño', cloud: 'Esquema que compara el coste de la IA local con las API en la nube', models: 'Tabla de modelos de IA local de pesos abiertos por nivel de memoria', ollama: 'Terminal con los comandos de Ollama para ejecutar un modelo de IA local', pq: 'Esquema de PromptQuorum enviando un prompt a modelos locales y en la nube' },
+  pt: { vram: 'Gráfico da VRAM necessária para rodar IA local por tamanho de modelo', cloud: 'Esquema comparando o custo da IA local com APIs na nuvem', models: 'Tabela de modelos de IA local de pesos abertos por nível de memória', ollama: 'Terminal com os comandos do Ollama para rodar um modelo de IA local', pq: 'Esquema do PromptQuorum enviando um prompt para modelos locais e na nuvem' },
+  ja: { vram: 'ローカルLLMのモデルサイズ別VRAM要件を示す図', cloud: 'ローカルLLMとクラウドAPIのコストを比較した図', models: 'メモリ帯別のオープンウェイトなローカルLLMモデル一覧図', ollama: 'ローカルLLMを動かすOllamaコマンドのターミナル画面', pq: 'PromptQuorumがローカルLLMとクラウドに同じプロンプトを送る図' },
+  zh: { vram: '按模型大小显示本地大模型VRAM需求的图表', cloud: '本地大模型与云端API成本对比示意图', models: '按内存档位列出的开放权重本地大模型图表', ollama: '运行本地大模型的Ollama命令终端截图', pq: 'PromptQuorum将同一提示词发送给本地与云端模型的示意图' },
+  ko: { vram: '모델 크기별 로컬 LLM VRAM 요구량을 보여 주는 차트', cloud: '로컬 LLM과 클라우드 API 비용을 비교한 도식', models: '메모리 구간별 오픈 웨이트 로컬 LLM 모델 차트', ollama: '로컬 LLM을 실행하는 Ollama 명령어 터미널 화면', pq: 'PromptQuorum이 로컬 LLM과 클라우드에 같은 프롬프트를 보내는 도식' },
+  ar: { vram: 'مخطط لاحتياجات ⁨VRAM⁩ لتشغيل نماذج الذكاء الاصطناعي المحلي حسب حجم النموذج', cloud: 'مخطط يقارن تكلفة الذكاء الاصطناعي المحلي بواجهات السحابة', models: 'جدول نماذج الذكاء الاصطناعي المحلي مفتوحة الأوزان حسب مستوى الذاكرة', ollama: 'طرفية تعرض أوامر ⁨Ollama⁩ لتشغيل نموذج ذكاء اصطناعي محلي', pq: 'مخطط يوضح إرسال ⁨PromptQuorum⁩ موجّهًا واحدًا إلى نماذج محلية وسحابية' },
+}
+
 function getImagePath(basePath: string, lang: string): string {
   if (lang !== 'es' && lang !== 'pt') return basePath
   const dot = basePath.lastIndexOf('.')
@@ -416,16 +429,16 @@ export function LocalLlmsHubTemplate({ lang, titlesMap, datesMap, liveSlugs, ext
       {/* Figures */}
       <section aria-label="Figures" className="grid gap-8 sm:grid-cols-2">
         {[
-          { src: '/images/local-llm-vram-requirements.svg', caption: captions.vram },
-          { src: '/images/local-vs-cloud-llm-comparison.svg', caption: captions.cloud },
-          { src: '/images/top-open-source-models-2026.svg', caption: captions.models },
-          { src: '/images/ollama-quick-start-commands.svg', caption: captions.ollama },
-          { src: '/images/promptquorum-local-cloud-dispatch.svg', caption: captions.pq },
+          { src: '/images/local-llm-vram-requirements.svg', caption: captions.vram, alt: (FIGURE_ALT[lang] ?? FIGURE_ALT.en).vram },
+          { src: '/images/local-vs-cloud-llm-comparison.svg', caption: captions.cloud, alt: (FIGURE_ALT[lang] ?? FIGURE_ALT.en).cloud },
+          { src: '/images/top-open-source-models-2026.svg', caption: captions.models, alt: (FIGURE_ALT[lang] ?? FIGURE_ALT.en).models },
+          { src: '/images/ollama-quick-start-commands.svg', caption: captions.ollama, alt: (FIGURE_ALT[lang] ?? FIGURE_ALT.en).ollama },
+          { src: '/images/promptquorum-local-cloud-dispatch.svg', caption: captions.pq, alt: (FIGURE_ALT[lang] ?? FIGURE_ALT.en).pq },
         ].map((figure) => (
           <figure key={figure.src}>
             <img
               src={getImagePath(figure.src, lang)}
-              alt={figure.caption}
+              alt={figure.alt}
               width={800}
               height={420}
               loading="lazy"

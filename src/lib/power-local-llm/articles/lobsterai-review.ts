@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI is an open-source desktop AI agent from NetEase Youdao. It edits Office documents, controls a browser and the computer, runs scheduled tasks and answers in chat apps such as WeChat, Feishu and Telegram. It can use built-in models after sign-in or your own models through Ollama and LM Studio. This review covers installation, local model setup, data handling and alternatives.",
     "metaDescription": "LobsterAI is an MIT desktop AI agent for Office files, browser tasks and chat apps. Local models via Ollama or LM Studio; install, privacy, sources.",
     "twitterDescription": "LobsterAI review: a desktop AI agent that can use local models through Ollama or LM Studio. Sources checked, not hands-on tested.",
-    "audience": "People who want a desktop agent that works on files and Office documents and can reach chat apps, and who can accept an app from a company based in China.",
+    "audience": "People who want a desktop agent that works on files and Office documents and can reach chat apps.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -312,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "LobsterAI suits people who want an open-source desktop agent that works on Office files and chat apps and can use Ollama or LM Studio models, and who accept software from a company based in China.",
+          "LobsterAI suits people who want an open-source desktop agent that works on Office files and chat apps and can use Ollama or LM Studio models.",
           "The reservations: built-in models need a sign-in, web search and sync use the network, the service agreement is in Chinese and PromptQuorum did not test it."
         ]
       },
@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI ist ein quelloffener Desktop-KI-Agent von NetEase Youdao. Er bearbeitet Office-Dokumente, steuert einen Browser und den Computer, führt geplante Aufgaben aus und antwortet in Chat-Apps wie WeChat, Feishu und Telegram. Er nutzt eingebaute Modelle nach der Anmeldung oder eigene Modelle über Ollama und LM Studio. Dieser Test behandelt Installation, lokale Modelle, Datenverarbeitung und Alternativen.",
     "metaDescription": "LobsterAI: Desktop-KI-Agent (MIT) für Office-Dateien, Browser und Chat-Apps. Lokale Modelle über Ollama oder LM Studio; Installation, Datenschutz.",
     "twitterDescription": "LobsterAI im Test: Desktop-KI-Agent, der lokale Modelle über Ollama oder LM Studio nutzen kann. Quellen geprüft, nicht selbst getestet.",
-    "audience": "Menschen, die einen Desktop-Agenten für Dateien und Office-Dokumente mit Zugang über Chat-Apps wollen und Software eines Unternehmens aus China akzeptieren.",
+    "audience": "Menschen, die einen Desktop-Agenten für Dateien und Office-Dokumente mit Zugang über Chat-Apps wollen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -643,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "LobsterAI passt zu Menschen, die einen quelloffenen Desktop-Agenten für Office-Dateien und Chat-Apps wollen, der Modelle über Ollama oder LM Studio nutzen kann, und die Software eines Unternehmens aus China akzeptieren.",
+          "LobsterAI passt zu Menschen, die einen quelloffenen Desktop-Agenten für Office-Dateien und Chat-Apps wollen, der Modelle über Ollama oder LM Studio nutzen kann.",
           "Die Vorbehalte: Eingebaute Modelle brauchen eine Anmeldung, Websuche und Sync nutzen das Netz, die Servicevereinbarung ist auf Chinesisch und PromptQuorum hat die App nicht getestet."
         ]
       },
@@ -682,7 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI es un agente de IA de escritorio de código abierto de NetEase Youdao. Edita documentos de Office, controla un navegador y el ordenador, ejecuta tareas programadas y responde en apps de chat como WeChat, Feishu y Telegram. Puede usar modelos integrados tras iniciar sesión o los tuyos mediante Ollama y LM Studio. Esta reseña cubre instalación, modelos locales, tratamiento de datos y alternativas.",
     "metaDescription": "LobsterAI es un agente de IA de escritorio (MIT) para Office, navegador y apps de chat. Modelos locales con Ollama o LM Studio; instalación y privacidad.",
     "twitterDescription": "Reseña de LobsterAI: agente de IA de escritorio que puede usar modelos locales con Ollama o LM Studio. Fuentes revisadas, sin pruebas propias.",
-    "audience": "Personas que quieren un agente de escritorio que trabaje con archivos y documentos de Office y llegue a apps de chat, y que aceptan software de una empresa con sede en China.",
+    "audience": "Personas que quieren un agente de escritorio que trabaje con archivos y documentos de Office y llegue a apps de chat.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "LobsterAI encaja con quien quiere un agente de escritorio de código abierto para archivos de Office y apps de chat que pueda usar modelos de Ollama o LM Studio y acepta software de una empresa con sede en China.",
+          "LobsterAI encaja con quien quiere un agente de escritorio de código abierto para archivos de Office y apps de chat que pueda usar modelos de Ollama o LM Studio.",
           "Las reservas: los modelos integrados requieren iniciar sesión, la búsqueda web y la sincronización usan la red, el acuerdo de servicio está en chino y PromptQuorum no lo probó."
         ]
       },
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI est un agent d’IA de bureau open source de NetEase Youdao. Il modifie des documents Office, pilote un navigateur et l’ordinateur, exécute des tâches planifiées et répond dans des applis de messagerie comme WeChat, Feishu et Telegram. Il peut utiliser des modèles intégrés après connexion ou les vôtres via Ollama et LM Studio. Ce test couvre l’installation, les modèles locaux, le traitement des données et les alternatives.",
     "metaDescription": "LobsterAI, agent d’IA de bureau (MIT) pour Office, navigateur et applis de chat. Modèles locaux via Ollama ou LM Studio ; installation, vie privée.",
     "twitterDescription": "LobsterAI en test : agent d’IA de bureau pouvant utiliser des modèles locaux via Ollama ou LM Studio. Sources vérifiées, pas de test pratique.",
-    "audience": "Personnes qui veulent un agent de bureau travaillant sur des fichiers et documents Office, joignable par applis de messagerie, et qui acceptent un logiciel d’une entreprise basée en Chine.",
+    "audience": "Personnes qui veulent un agent de bureau travaillant sur des fichiers et documents Office, joignable par applis de messagerie.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "LobsterAI convient à ceux qui veulent un agent de bureau open source pour fichiers Office et applis de messagerie, capable d’utiliser des modèles Ollama ou LM Studio, et qui acceptent un logiciel d’une entreprise basée en Chine.",
+          "LobsterAI convient à ceux qui veulent un agent de bureau open source pour fichiers Office et applis de messagerie, capable d’utiliser des modèles Ollama ou LM Studio.",
           "Les réserves : les modèles intégrés exigent une connexion, la recherche web et la synchronisation utilisent le réseau, le contrat de service est en chinois et PromptQuorum ne l’a pas testé."
         ]
       },
@@ -1344,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAIは、NetEase Youdaoによるオープンソースのデスクトップ向けAIエージェントです。Officeドキュメントの編集、ブラウザとパソコンの操作、定期タスクの実行ができ、WeChat、Feishu、Telegramなどのチャットアプリでも応答します。ログイン後に内蔵モデルを使うことも、OllamaやLM Studio経由で自分のモデルを使うこともできます。このレビューでは導入、ローカルモデル、データの扱い、代替候補を扱います。",
     "metaDescription": "LobsterAIはOfficeファイル、ブラウザ操作、チャットアプリに対応するMITライセンスのデスクトップAIエージェントです。OllamaやLM Studioのローカルモデル、導入、プライバシーを解説します。",
     "twitterDescription": "LobsterAIレビュー：OllamaやLM Studioのローカルモデルも使えるデスクトップAIエージェント。資料を確認した内容で、実機テストはしていません。",
-    "audience": "ファイルやOfficeドキュメントを扱い、チャットアプリからも呼び出せるデスクトップエージェントがほしく、中国に拠点を置く企業のソフトウェアを受け入れられる人向けです。",
+    "audience": "ファイルやOfficeドキュメントを扱い、チャットアプリからも呼び出せるデスクトップエージェントがほしい人向けです。",
     "readTime": "読了5分",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1636,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "結論",
         "content": [
-          "LobsterAIは、OfficeファイルとチャットアプリのためのオープンソースのデスクトップAIエージェントがほしく、OllamaやLM Studioのモデルも使いたい人、そして中国に拠点を置く企業のソフトウェアを受け入れられる人に向いています。",
+          "LobsterAIは、OfficeファイルとチャットアプリのためのオープンソースのデスクトップAIエージェントがほしく、OllamaやLM Studioのモデルも使いたい人に向いています。",
           "留意点：内蔵モデルにはログインが必要で、Web検索と同期はネットワークを使い、サービス契約は中国語で、PromptQuorumは実機テストをしていないことです。"
         ]
       },
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI 是网易有道推出的开源桌面 AI 智能体。它能编辑 Office 文档，控制浏览器和电脑，执行定时任务，并在微信、飞书、Telegram 等聊天应用中回复。登录后可使用内置模型，也可通过 Ollama 和 LM Studio 使用自己的模型。本文介绍安装方式、本地模型、数据处理和同类工具。",
     "metaDescription": "LobsterAI 是采用 MIT 许可的桌面 AI 智能体，可处理 Office 文件、浏览器任务和聊天应用。可通过 Ollama 或 LM Studio 使用本地模型，介绍安装与隐私。",
     "twitterDescription": "LobsterAI 评测：可通过 Ollama 或 LM Studio 使用本地模型的桌面 AI 智能体。已核对来源，未做实测。",
-    "audience": "想要能处理文件和 Office 文档、并可从聊天应用访问的桌面智能体，且接受中国公司软件的用户。",
+    "audience": "想要能处理文件和 Office 文档、并可从聊天应用访问的桌面智能体的用户。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -1967,7 +1967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "LobsterAI 适合想要处理 Office 文件和聊天应用、可使用 Ollama 或 LM Studio 模型的开源桌面智能体，并接受中国公司软件的用户。",
+          "LobsterAI 适合想要处理 Office 文件和聊天应用、可使用 Ollama 或 LM Studio 模型的开源桌面智能体的用户。",
           "保留意见：内置模型需要登录，网页搜索和同步会联网，服务协议为中文，且 PromptQuorum 未做实际测试。"
         ]
       },
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "O LobsterAI é um agente de IA de desktop de código aberto da NetEase Youdao. Ele edita documentos do Office, controla um navegador e o computador, executa tarefas agendadas e responde em apps de chat como WeChat, Feishu e Telegram. Pode usar modelos integrados após o login ou os seus próprios via Ollama e LM Studio. Esta avaliação cobre instalação, modelos locais, tratamento de dados e alternativas.",
     "metaDescription": "LobsterAI é um agente de IA de desktop (MIT) para Office, navegador e apps de chat. Modelos locais com Ollama ou LM Studio; instalação e privacidade.",
     "twitterDescription": "Avaliação do LobsterAI: agente de IA de desktop que pode usar modelos locais com Ollama ou LM Studio. Fontes verificadas, sem testes próprios.",
-    "audience": "Pessoas que querem um agente de desktop que trabalhe com arquivos e documentos do Office e seja acessível por apps de chat, e que aceitam software de uma empresa sediada na China.",
+    "audience": "Pessoas que querem um agente de desktop que trabalhe com arquivos e documentos do Office e seja acessível por apps de chat.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2298,7 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O LobsterAI serve a quem quer um agente de desktop de código aberto para arquivos do Office e apps de chat que possa usar modelos do Ollama ou do LM Studio e aceita software de uma empresa sediada na China.",
+          "O LobsterAI serve a quem quer um agente de desktop de código aberto para arquivos do Office e apps de chat que possa usar modelos do Ollama ou do LM Studio.",
           "As ressalvas: os modelos integrados exigem login, a busca na web e a sincronização usam a rede, o contrato de serviço está em chinês e a PromptQuorum não o testou."
         ]
       },
@@ -2337,7 +2337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI وكيل ذكاء اصطناعي مفتوح المصدر لسطح المكتب من NetEase Youdao. يحرر مستندات Office ويتحكم في المتصفح والحاسوب وينفذ مهاماً مجدولة ويرد في تطبيقات الدردشة مثل WeChat وFeishu وTelegram. يمكنه استخدام نماذج مدمجة بعد تسجيل الدخول أو نماذجك عبر Ollama وLM Studio. تغطي هذه المراجعة التثبيت والنماذج المحلية ومعالجة البيانات والبدائل.",
     "metaDescription": "LobsterAI وكيل ذكاء اصطناعي لسطح المكتب (MIT) لملفات Office والمتصفح وتطبيقات الدردشة. نماذج محلية عبر Ollama أو LM Studio مع التثبيت والخصوصية وخيارات.",
     "twitterDescription": "مراجعة LobsterAI: وكيل ذكاء اصطناعي لسطح المكتب يستخدم نماذج محلية عبر Ollama أو LM Studio. المصادر مفحوصة دون اختبار عملي.",
-    "audience": "من يريد وكيل سطح مكتب يعمل على الملفات ومستندات Office ويمكن الوصول إليه من تطبيقات الدردشة، ويقبل برنامجاً من شركة مقرها الصين.",
+    "audience": "من يريد وكيل سطح مكتب يعمل على الملفات ومستندات Office ويمكن الوصول إليه من تطبيقات الدردشة.",
     "readTime": "قراءة 5 دقائق",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2629,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يناسب LobsterAI من يريد وكيل سطح مكتب مفتوح المصدر لملفات Office وتطبيقات الدردشة يستخدم نماذج Ollama أو LM Studio، ويقبل برنامجاً من شركة مقرها الصين.",
+          "يناسب LobsterAI من يريد وكيل سطح مكتب مفتوح المصدر لملفات Office وتطبيقات الدردشة يستخدم نماذج Ollama أو LM Studio.",
           "التحفظات: النماذج المدمجة تتطلب تسجيل الدخول، والبحث في الويب والمزامنة يستخدمان الشبكة، واتفاقية الخدمة بالصينية، ولم تختبره PromptQuorum."
         ]
       },
@@ -2668,7 +2668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "intro": "LobsterAI는 NetEase Youdao가 만든 오픈소스 데스크톱 AI 에이전트입니다. Office 문서를 편집하고, 브라우저와 컴퓨터를 제어하고, 예약 작업을 실행하며, WeChat, Feishu, Telegram 같은 채팅 앱에서도 응답합니다. 로그인 후 내장 모델을 쓰거나 Ollama와 LM Studio로 내 모델을 쓸 수 있습니다. 이 리뷰는 설치, 로컬 모델, 데이터 처리, 대안을 다룹니다.",
     "metaDescription": "LobsterAI는 Office 파일, 브라우저 작업, 채팅 앱을 지원하는 MIT 라이선스 데스크톱 AI 에이전트입니다. Ollama와 LM Studio 로컬 모델, 설치, 개인정보를 정리했습니다.",
     "twitterDescription": "LobsterAI 리뷰: Ollama나 LM Studio의 로컬 모델도 쓸 수 있는 데스크톱 AI 에이전트. 자료를 확인했으며 직접 테스트하지는 않았습니다.",
-    "audience": "파일과 Office 문서를 다루고 채팅 앱에서도 부를 수 있는 데스크톱 에이전트를 원하며, 중국에 본사를 둔 기업의 소프트웨어를 받아들일 수 있는 분.",
+    "audience": "파일과 Office 문서를 다루고 채팅 앱에서도 부를 수 있는 데스크톱 에이전트를 원하는 분.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
     "affiliateDisclosure": false,
@@ -2960,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "결론",
         "content": [
-          "LobsterAI는 Office 파일과 채팅 앱을 위한 오픈소스 데스크톱 에이전트를 원하고 Ollama나 LM Studio 모델을 쓰고 싶으며, 중국에 본사를 둔 기업의 소프트웨어를 받아들일 수 있는 사람에게 맞습니다.",
+          "LobsterAI는 Office 파일과 채팅 앱을 위한 오픈소스 데스크톱 에이전트를 원하고 Ollama나 LM Studio 모델을 쓰고 싶은 사람에게 맞습니다.",
           "유의할 점: 내장 모델은 로그인이 필요하고, 웹 검색과 동기화는 네트워크를 쓰며, 서비스 약관은 중국어이고, PromptQuorum이 직접 테스트하지 않았다는 것입니다."
         ]
       },

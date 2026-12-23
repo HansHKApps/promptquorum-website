@@ -18,8 +18,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "PandaWiki Review: Open-Source AI Wiki and Knowledge Base You Host on Linux",
     "seoTitle": "PandaWiki Review: Self-Hosted AI Wiki with Ollama",
     "intro": "PandaWiki is an open-source wiki and knowledge-base builder from Chaitin Tech in Beijing that adds AI writing, Q&A and search to a site you host on a Linux server. Local models can be connected through Ollama, but the recommended quick start uses a cloud model service. This review covers installation, local models, what goes online, the free edition limits and what to compare.",
-    "metaDescription": "PandaWiki is an AGPL-3.0 AI wiki and knowledge base for Linux servers. Local models via Ollama, a cloud-first quick start, usage reports and free limits.",
-    "twitterDescription": "PandaWiki review: self-hosted AI wiki and knowledge base for Linux; local models through Ollama, usage reports to the maker. Sources checked, not hands-on tested.",
+    "metaDescription": "PandaWiki is an AGPL-3.0 AI wiki and knowledge base for Linux servers. Local models via Ollama, a cloud-first quick start and free limits.",
+    "twitterDescription": "PandaWiki review: self-hosted AI wiki and knowledge base for Linux; local models through Ollama. Sources checked, not hands-on tested.",
     "audience": "Teams that want a documentation or FAQ wiki with AI answers on their own Linux server and need to know what stays local and what the free edition lacks.",
     "readTime": "5 min read",
     "educationalLevel": "Intermediate",
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki is an open-source AI wiki and knowledge-base builder from Chaitin that you install on your own Linux server; local models work through Ollama, but the recommended quick start uses a cloud model service.** It bundles no model, and the source contains a usage report to the maker’s servers. This review is based on the repository and documentation, not on hands-on testing.",
+    "leadAnswerBlock": "**PandaWiki is an open-source AI wiki and knowledge-base builder from Chaitin that you install on your own Linux server; local models work through Ollama, but the recommended quick start uses a cloud model service.** It bundles no model. This review is based on the repository and documentation, not on hands-on testing.",
     "quickAnswerTop": {
       "en": {
         "question": "Can PandaWiki run without cloud services?",
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0 open-source edition, free, limited to 1 wiki site, 300 documents per wiki and 1 admin.",
           "Linux only, with Docker 20.10.14 or newer; the guide recommends 2 CPU cores, 4 GB of RAM and 40 GB of disk.",
-          "A built-in report sends install and usage counts to baizhi.cloud; no switch to disable it was found."
+          "Per the source code, install and usage counts go to baizhi.cloud (details below)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "PandaWiki suits teams that are comfortable with Linux and Docker, can read Chinese documentation and want a public documentation or FAQ wiki with AI answers and chat-bot channels.",
-          "The reservations: the recommended quick start uses a cloud model service, a usage report goes to the maker, the free edition is small and leaves out the MCP server, API and SSO, it runs on Linux only and the documentation is in Chinese."
+          "The reservations: the recommended quick start uses a cloud model service, the free edition is small and leaves out the MCP server, API and SSO, it runs on Linux only and the documentation is in Chinese."
         ]
       },
       "sources": {
@@ -356,8 +356,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "PandaWiki Test: Open-Source-KI-Wiki und Wissensdatenbank für Ihren Linux-Server",
     "seoTitle": "PandaWiki Test: KI-Wiki selbst hosten mit Ollama",
     "intro": "PandaWiki ist ein Open-Source-Baukasten für Wikis und Wissensdatenbanken von Chaitin Tech aus Peking, der einer selbst gehosteten Seite auf einem Linux-Server KI-Schreiben, Fragen und Suche hinzufügt. Lokale Modelle lassen sich über Ollama anbinden, der empfohlene Schnellstart nutzt jedoch einen Cloud-Modelldienst. Dieser Test zeigt Installation, lokale Modelle, Datenverkehr, die Grenzen der freien Edition und Alternativen.",
-    "metaDescription": "PandaWiki ist ein KI-Wiki unter AGPL-3.0 für Linux-Server. Lokale Modelle über Ollama, Cloud-Schnellstart, Nutzungsmeldungen, Grenzen der freien Edition.",
-    "twitterDescription": "PandaWiki im Test: selbst gehostetes KI-Wiki für Linux; lokale Modelle über Ollama, Nutzungsmeldungen an den Hersteller. Quellen geprüft, nicht selbst getestet.",
+    "metaDescription": "PandaWiki ist ein KI-Wiki unter AGPL-3.0 für Linux-Server. Lokale Modelle über Ollama, Cloud-Schnellstart, Grenzen der freien Edition.",
+    "twitterDescription": "PandaWiki im Test: selbst gehostetes KI-Wiki für Linux; lokale Modelle über Ollama. Quellen geprüft, nicht selbst getestet.",
     "audience": "Teams, die ein Dokumentations- oder FAQ-Wiki mit KI-Antworten auf dem eigenen Linux-Server wollen und wissen müssen, was lokal bleibt und was der freien Edition fehlt.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki ist ein Open-Source-Baukasten für KI-Wikis und Wissensdatenbanken von Chaitin, den Sie auf dem eigenen Linux-Server installieren; lokale Modelle laufen über Ollama, der empfohlene Schnellstart nutzt aber einen Cloud-Modelldienst.** Es wird kein Modell mitgeliefert, und der Quellcode enthält eine Nutzungsmeldung an die Server des Herstellers. Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
+    "leadAnswerBlock": "**PandaWiki ist ein Open-Source-Baukasten für KI-Wikis und Wissensdatenbanken von Chaitin, den Sie auf dem eigenen Linux-Server installieren; lokale Modelle laufen über Ollama, der empfohlene Schnellstart nutzt aber einen Cloud-Modelldienst.** Es wird kein Modell mitgeliefert. Dieser Test stützt sich auf Repository und Dokumentation, nicht auf eigene Praxistests.",
     "quickAnswerTop": {
       "de": {
         "question": "Läuft PandaWiki ohne Cloud-Dienste?",
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Open-Source-Edition unter AGPL-3.0, kostenlos, begrenzt auf 1 Wiki-Seite, 300 Dokumente pro Wiki und 1 Admin.",
           "Nur Linux, mit Docker ab 20.10.14; die Anleitung empfiehlt 2 CPU-Kerne, 4 GB RAM und 40 GB Speicher.",
-          "Eine eingebaute Meldung sendet Installations- und Nutzungszahlen an baizhi.cloud; ein Schalter zum Abschalten wurde nicht gefunden."
+          "Laut Quellcode gehen Installations- und Nutzungszahlen an baizhi.cloud (Details weiter unten)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -656,7 +656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "PandaWiki passt zu Teams, die mit Linux und Docker zurechtkommen, chinesische Dokumentation lesen können und ein öffentliches Dokumentations- oder FAQ-Wiki mit KI-Antworten und Chat-Bot-Kanälen wollen.",
-          "Die Vorbehalte: Der empfohlene Schnellstart nutzt einen Cloud-Modelldienst, eine Nutzungsmeldung geht an den Hersteller, die freie Edition ist klein und lässt MCP-Server, API und SSO aus, es läuft nur unter Linux, und die Dokumentation ist chinesisch."
+          "Die Vorbehalte: Der empfohlene Schnellstart nutzt einen Cloud-Modelldienst, die freie Edition ist klein und lässt MCP-Server, API und SSO aus, es läuft nur unter Linux, und die Dokumentation ist chinesisch."
         ]
       },
       "sources": {
@@ -694,8 +694,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Reseña de PandaWiki: wiki y base de conocimiento con IA en tu servidor Linux",
     "seoTitle": "Reseña de PandaWiki: wiki con IA autoalojado y Ollama",
     "intro": "PandaWiki es un constructor de wikis y bases de conocimiento de código abierto de Chaitin Tech, en Pekín, que añade redacción, preguntas y búsqueda con IA a un sitio que alojas en un servidor Linux. Se pueden conectar modelos locales con Ollama, pero el inicio rápido recomendado usa un servicio de modelos en la nube. Esta reseña cubre la instalación, los modelos locales, lo que sale a internet, los límites de la edición gratuita y las alternativas.",
-    "metaDescription": "PandaWiki es un wiki con IA AGPL-3.0 para servidores Linux. Modelos locales con Ollama, inicio en la nube, informes de uso y límites de la edición gratis.",
-    "twitterDescription": "Reseña de PandaWiki: wiki con IA autoalojado para Linux; modelos locales con Ollama, informes de uso al fabricante. Fuentes revisadas, sin pruebas propias.",
+    "metaDescription": "PandaWiki es un wiki con IA AGPL-3.0 para servidores Linux. Modelos locales con Ollama, inicio en la nube y límites de la edición gratis.",
+    "twitterDescription": "Reseña de PandaWiki: wiki con IA autoalojado para Linux; modelos locales con Ollama. Fuentes revisadas, sin pruebas propias.",
     "audience": "Equipos que quieren un wiki de documentación o FAQ con respuestas de IA en su propio servidor Linux y necesitan saber qué se queda en local y qué le falta a la edición gratuita.",
     "readTime": "5 min de lectura",
     "educationalLevel": "Intermediate",
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki es un constructor de wikis y bases de conocimiento con IA de código abierto, de Chaitin, que instalas en tu propio servidor Linux; los modelos locales funcionan con Ollama, pero el inicio rápido recomendado usa un servicio de modelos en la nube.** No incluye ningún modelo, y el código fuente contiene un informe de uso hacia los servidores del fabricante. Esta reseña se basa en el repositorio y la documentación, no en pruebas propias.",
+    "leadAnswerBlock": "**PandaWiki es un constructor de wikis y bases de conocimiento con IA de código abierto, de Chaitin, que instalas en tu propio servidor Linux; los modelos locales funcionan con Ollama, pero el inicio rápido recomendado usa un servicio de modelos en la nube.** No incluye ningún modelo. Esta reseña se basa en el repositorio y la documentación, no en pruebas propias.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Puede PandaWiki funcionar sin servicios en la nube?",
@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Edición de código abierto AGPL-3.0, gratuita, limitada a 1 sitio wiki, 300 documentos por wiki y 1 administrador.",
           "Solo Linux, con Docker 20.10.14 o superior; la guía recomienda 2 núcleos de CPU, 4 GB de RAM y 40 GB de disco.",
-          "Un informe integrado envía recuentos de instalación y uso a baizhi.cloud; no se encontró un interruptor para desactivarlo."
+          "Según el código fuente, los recuentos de instalación y uso se envían a baizhi.cloud (detalles más abajo)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "PandaWiki encaja con equipos que se manejan con Linux y Docker, pueden leer documentación en chino y quieren un wiki público de documentación o FAQ con respuestas de IA y canales de bots de chat.",
-          "Las reservas: el inicio rápido recomendado usa un servicio de modelos en la nube, un informe de uso va al fabricante, la edición gratuita es pequeña y deja fuera el servidor MCP, la API y el SSO, solo funciona en Linux y la documentación está en chino."
+          "Las reservas: el inicio rápido recomendado usa un servicio de modelos en la nube, la edición gratuita es pequeña y deja fuera el servidor MCP, la API y el SSO, solo funciona en Linux y la documentación está en chino."
         ]
       },
       "sources": {
@@ -1032,8 +1032,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Test de PandaWiki : wiki et base de connaissances IA open source sous Linux",
     "seoTitle": "Test de PandaWiki : wiki IA auto-hébergé avec Ollama",
     "intro": "PandaWiki est un outil open source de Chaitin Tech, à Pékin, pour créer des wikis et des bases de connaissances, qui ajoute rédaction, questions et recherche par IA à un site hébergé sur un serveur Linux. Des modèles locaux peuvent être connectés via Ollama, mais le démarrage rapide recommandé utilise un service de modèles cloud. Ce test couvre l’installation, les modèles locaux, ce qui part en ligne, les limites de l’édition gratuite et les alternatives.",
-    "metaDescription": "PandaWiki est un wiki IA sous AGPL-3.0 pour serveurs Linux. Modèles locaux via Ollama, démarrage cloud, rapports d’usage et limites de l’édition gratuite.",
-    "twitterDescription": "Test de PandaWiki : wiki IA auto-hébergé pour Linux ; modèles locaux via Ollama, rapports d’usage vers l’éditeur. Sources vérifiées, sans test pratique.",
+    "metaDescription": "PandaWiki est un wiki IA sous AGPL-3.0 pour serveurs Linux. Modèles locaux via Ollama, démarrage cloud et limites de l’édition gratuite.",
+    "twitterDescription": "Test de PandaWiki : wiki IA auto-hébergé pour Linux ; modèles locaux via Ollama. Sources vérifiées, sans test pratique.",
     "audience": "Équipes qui veulent un wiki de documentation ou de FAQ avec réponses IA sur leur propre serveur Linux et doivent savoir ce qui reste en local et ce qui manque à l’édition gratuite.",
     "readTime": "5 min de lecture",
     "educationalLevel": "Intermediate",
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki est un outil open source de Chaitin pour créer des wikis et des bases de connaissances avec IA, que vous installez sur votre propre serveur Linux ; les modèles locaux fonctionnent via Ollama, mais le démarrage rapide recommandé utilise un service de modèles cloud.** Aucun modèle n’est fourni, et le code source contient un rapport d’usage envoyé aux serveurs de l’éditeur. Ce test s’appuie sur le dépôt et la documentation, pas sur des essais pratiques.",
+    "leadAnswerBlock": "**PandaWiki est un outil open source de Chaitin pour créer des wikis et des bases de connaissances avec IA, que vous installez sur votre propre serveur Linux ; les modèles locaux fonctionnent via Ollama, mais le démarrage rapide recommandé utilise un service de modèles cloud.** Aucun modèle n’est fourni. Ce test s’appuie sur le dépôt et la documentation, pas sur des essais pratiques.",
     "quickAnswerTop": {
       "fr": {
         "question": "PandaWiki peut-il fonctionner sans services cloud ?",
@@ -1056,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Édition open source AGPL-3.0, gratuite, limitée à 1 site wiki, 300 documents par wiki et 1 administrateur.",
           "Linux uniquement, avec Docker 20.10.14 ou plus ; le guide recommande 2 cœurs, 4 Go de RAM et 40 Go de disque.",
-          "Un rapport intégré envoie des compteurs d’installation et d’usage à baizhi.cloud ; aucun réglage pour le désactiver n’a été trouvé."
+          "D’après le code source, des compteurs d’installation et d’usage partent vers baizhi.cloud (détails plus bas)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "PandaWiki convient aux équipes à l’aise avec Linux et Docker, capables de lire une documentation en chinois, qui veulent un wiki public de documentation ou de FAQ avec réponses IA et canaux de bots de chat.",
-          "Les réserves : le démarrage rapide recommandé utilise un service de modèles cloud, un rapport d’usage part vers l’éditeur, l’édition gratuite est petite et exclut le serveur MCP, l’API et le SSO, il ne tourne que sous Linux et la documentation est en chinois."
+          "Les réserves : le démarrage rapide recommandé utilise un service de modèles cloud, l’édition gratuite est petite et exclut le serveur MCP, l’API et le SSO, il ne tourne que sous Linux et la documentation est en chinois."
         ]
       },
       "sources": {
@@ -1370,8 +1370,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "PandaWikiレビュー：Linuxで自前運用するオープンソースのAI Wiki・ナレッジベース",
     "seoTitle": "PandaWikiレビュー：Ollama対応のセルフホストAI Wiki",
     "intro": "PandaWikiは北京のChaitin Techが公開するオープンソースのWiki・ナレッジベース構築ツールで、Linuxサーバーで運用するサイトにAIによる執筆、質問応答、検索を加えます。Ollama経由でローカルモデルをつなげられますが、推奨のクイックスタートはクラウドのモデルサービスを使います。このレビューでは、導入方法、ローカルモデル、外部に送られるデータ、無料版の制限、比較対象を整理します。",
-    "metaDescription": "PandaWikiはLinuxサーバー向けのAGPL-3.0のAI Wikiです。Ollamaでローカルモデル、クラウド前提のクイックスタート、利用状況の送信、無料版の制限を確認しました。",
-    "twitterDescription": "PandaWikiレビュー：Linux向けセルフホストAI Wiki。Ollamaでローカルモデル、開発元へ利用状況を送信。情報源は確認済み、実機検証は未実施です。",
+    "metaDescription": "PandaWikiはLinuxサーバー向けのAGPL-3.0のAI Wikiです。Ollamaでローカルモデル、クラウド前提のクイックスタート、無料版の制限を確認しました。",
+    "twitterDescription": "PandaWikiレビュー：Linux向けセルフホストAI Wiki。Ollamaでローカルモデル。情報源は確認済み、実機検証は未実施です。",
     "audience": "自前のLinuxサーバーでAI回答付きのドキュメントやFAQのWikiを運用したく、何がローカルに残るか、無料版に何が足りないかを知りたいチーム向けです。",
     "readTime": "5分で読める",
     "educationalLevel": "Intermediate",
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWikiはChaitinが公開するオープンソースのAI Wiki・ナレッジベース構築ツールで、自前のLinuxサーバーに導入します。Ollamaでローカルモデルを使えますが、推奨のクイックスタートはクラウドのモデルサービスです。** モデルは同梱されず、ソースコードには開発元のサーバーへ送る利用状況レポートが含まれます。このレビューはリポジトリと公式ドキュメントに基づき、実機での検証は行っていません。",
+    "leadAnswerBlock": "**PandaWikiはChaitinが公開するオープンソースのAI Wiki・ナレッジベース構築ツールで、自前のLinuxサーバーに導入します。Ollamaでローカルモデルを使えますが、推奨のクイックスタートはクラウドのモデルサービスです。** モデルは同梱されません。このレビューはリポジトリと公式ドキュメントに基づき、実機での検証は行っていません。",
     "quickAnswerTop": {
       "ja": {
         "question": "PandaWikiはクラウドサービスなしで動かせますか。",
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0のオープンソース版は無料で、Wikiサイト1つ、Wikiごとに文書300件、管理者1人までです。",
           "Linux専用で、Docker 20.10.14以上が必要です。ガイドの推奨はCPU 2コア、RAM 4 GB、ディスク40 GBです。",
-          "組み込みのレポートがインストールと利用の件数をbaizhi.cloudへ送ります。無効にする設定は見つかりませんでした。"
+          "ソースコードによると、インストールと利用の件数がbaizhi.cloudへ送られます（詳細は後述）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "PandaWikiは、LinuxとDockerに慣れていて、中国語のドキュメントを読め、AI回答とチャットボット連携のある公開ドキュメントやFAQのWikiがほしいチームに向きます。",
-          "注意点は、推奨のクイックスタートがクラウドのモデルサービスを使うこと、利用状況レポートが開発元へ送られること、無料版が小さくMCPサーバー・API・SSOがないこと、Linux専用であること、ドキュメントが中国語であることです。"
+          "注意点は、推奨のクイックスタートがクラウドのモデルサービスを使うこと、無料版が小さくMCPサーバー・API・SSOがないこと、Linux専用であること、ドキュメントが中国語であることです。"
         ]
       },
       "sources": {
@@ -1708,8 +1708,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "PandaWiki 评测：可部署在 Linux 上的开源 AI Wiki 与知识库",
     "seoTitle": "PandaWiki 评测：支持 Ollama 的自托管 AI Wiki",
     "intro": "PandaWiki 是北京长亭科技开源的 Wiki 与知识库搭建系统，为你部署在 Linux 服务器上的站点增加 AI 创作、问答和搜索。可通过 Ollama 接入本地模型，但推荐的快速上手使用云端模型服务。本评测涵盖安装、本地模型、哪些数据会联网、免费版的限制，以及可比较的替代方案。",
-    "metaDescription": "PandaWiki 是适用于 Linux 服务器的 AGPL-3.0 开源 AI Wiki 与知识库。本文介绍 Ollama 本地模型、云端优先的快速上手、使用数据上报和免费版限制。",
-    "twitterDescription": "PandaWiki 评测：Linux 自托管的 AI Wiki 与知识库；可通过 Ollama 用本地模型，会向开发商上报使用数据。已核对来源，未做实测。",
+    "metaDescription": "PandaWiki 是适用于 Linux 服务器的 AGPL-3.0 开源 AI Wiki 与知识库。本文介绍 Ollama 本地模型、云端优先的快速上手和免费版限制。",
+    "twitterDescription": "PandaWiki 评测：Linux 自托管的 AI Wiki 与知识库；可通过 Ollama 用本地模型。已核对来源，未做实测。",
     "audience": "希望在自己的 Linux 服务器上搭建带 AI 回答的文档或 FAQ Wiki，并想弄清哪些数据留在本地、免费版缺什么的团队。",
     "readTime": "阅读约5分钟",
     "educationalLevel": "Intermediate",
@@ -1724,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki 是长亭科技开源的 AI Wiki 与知识库搭建系统，部署在你自己的 Linux 服务器上；可通过 Ollama 使用本地模型，但推荐的快速上手使用云端模型服务。** 它不内置模型，源码中包含向开发商服务器上报使用数据的功能。本评测依据代码仓库和官方文档，未做实测。",
+    "leadAnswerBlock": "**PandaWiki 是长亭科技开源的 AI Wiki 与知识库搭建系统，部署在你自己的 Linux 服务器上；可通过 Ollama 使用本地模型，但推荐的快速上手使用云端模型服务。** 它不内置模型。本评测依据代码仓库和官方文档，未做实测。",
     "quickAnswerTop": {
       "zh": {
         "question": "PandaWiki 能不依赖云服务运行吗？",
@@ -1732,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0 开源版免费，限 1 个 Wiki 站点、每个 Wiki 300 篇文档、1 名管理员。",
           "仅支持 Linux，需要 Docker 20.10.14 或更高版本；指南推荐 2 核 CPU、4 GB 内存和 40 GB 磁盘。",
-          "内置的上报功能会把安装和使用的计数发送到 baizhi.cloud；未发现关闭它的开关。"
+          "据源码，安装和使用计数会发送到 baizhi.cloud（详见下文）。"
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2008,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "PandaWiki 适合熟悉 Linux 和 Docker、能阅读中文文档，并想搭建带 AI 回答和聊天机器人渠道的公开文档或 FAQ Wiki 的团队。",
-          "需要注意：推荐的快速上手使用云端模型服务，使用数据会上报给开发商，免费版规模小且不含 MCP 服务器、API 和 SSO，仅支持 Linux，文档为中文。"
+          "需要注意：推荐的快速上手使用云端模型服务，免费版规模小且不含 MCP 服务器、API 和 SSO，仅支持 Linux，文档为中文。"
         ]
       },
       "sources": {
@@ -2046,8 +2046,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do PandaWiki: wiki e base de conhecimento com IA no seu servidor Linux",
     "seoTitle": "Análise do PandaWiki: wiki com IA auto-hospedado",
     "intro": "O PandaWiki é um construtor de wikis e bases de conhecimento de código aberto da Chaitin Tech, em Pequim, que acrescenta escrita, perguntas e busca com IA a um site hospedado por você em um servidor Linux. É possível conectar modelos locais pelo Ollama, mas o início rápido recomendado usa um serviço de modelos na nuvem. Esta análise cobre a instalação, os modelos locais, o que vai para a internet, os limites da edição gratuita e as alternativas.",
-    "metaDescription": "O PandaWiki é um wiki com IA AGPL-3.0 para servidores Linux. Modelos locais com Ollama, início na nuvem, relatórios de uso e limites da edição gratuita.",
-    "twitterDescription": "Análise do PandaWiki: wiki com IA auto-hospedado para Linux; modelos locais com Ollama, relatórios de uso ao fabricante. Fontes conferidas, sem testes próprios.",
+    "metaDescription": "O PandaWiki é um wiki com IA AGPL-3.0 para servidores Linux. Modelos locais com Ollama, início na nuvem e limites da edição gratuita.",
+    "twitterDescription": "Análise do PandaWiki: wiki com IA auto-hospedado para Linux; modelos locais com Ollama. Fontes conferidas, sem testes próprios.",
     "audience": "Equipes que querem um wiki de documentação ou FAQ com respostas de IA no próprio servidor Linux e precisam saber o que fica local e o que falta na edição gratuita.",
     "readTime": "5 min de leitura",
     "educationalLevel": "Intermediate",
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**O PandaWiki é um construtor de wikis e bases de conhecimento com IA de código aberto, da Chaitin, que você instala no seu próprio servidor Linux; os modelos locais funcionam com o Ollama, mas o início rápido recomendado usa um serviço de modelos na nuvem.** Nenhum modelo vem incluído, e o código-fonte contém um relatório de uso enviado aos servidores do fabricante. Esta análise se baseia no repositório e na documentação, não em testes próprios.",
+    "leadAnswerBlock": "**O PandaWiki é um construtor de wikis e bases de conhecimento com IA de código aberto, da Chaitin, que você instala no seu próprio servidor Linux; os modelos locais funcionam com o Ollama, mas o início rápido recomendado usa um serviço de modelos na nuvem.** Nenhum modelo vem incluído. Esta análise se baseia no repositório e na documentação, não em testes próprios.",
     "quickAnswerTop": {
       "pt": {
         "question": "O PandaWiki funciona sem serviços na nuvem?",
@@ -2070,7 +2070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Edição de código aberto AGPL-3.0, gratuita, limitada a 1 site wiki, 300 documentos por wiki e 1 administrador.",
           "Somente Linux, com Docker 20.10.14 ou superior; o guia recomenda 2 núcleos de CPU, 4 GB de RAM e 40 GB de disco.",
-          "Um relatório embutido envia contagens de instalação e uso para baizhi.cloud; não foi encontrada uma opção para desativá-lo."
+          "Segundo o código-fonte, contagens de instalação e uso vão para baizhi.cloud (detalhes abaixo)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O PandaWiki combina com equipes à vontade com Linux e Docker, que leem documentação em chinês e querem um wiki público de documentação ou FAQ com respostas de IA e canais de bots de chat.",
-          "As ressalvas: o início rápido recomendado usa um serviço de modelos na nuvem, um relatório de uso vai para o fabricante, a edição gratuita é pequena e deixa de fora o servidor MCP, a API e o SSO, só roda em Linux e a documentação está em chinês."
+          "As ressalvas: o início rápido recomendado usa um serviço de modelos na nuvem, a edição gratuita é pequena e deixa de fora o servidor MCP, a API e o SSO, só roda em Linux e a documentação está em chinês."
         ]
       },
       "sources": {
@@ -2384,8 +2384,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "مراجعة PandaWiki: ويكي وقاعدة معرفة مفتوحة المصدر بالذكاء الاصطناعي على خادم لينكس",
     "seoTitle": "مراجعة PandaWiki: ويكي ذكاء اصطناعي ذاتي الاستضافة",
     "intro": "PandaWiki أداة مفتوحة المصدر من Chaitin Tech في بكين لبناء الويكي وقواعد المعرفة، تضيف الكتابة والأسئلة والبحث بالذكاء الاصطناعي إلى موقع تستضيفه على خادم لينكس. يمكن ربط نماذج محلية عبر Ollama، لكن البدء السريع الموصى به يستخدم خدمة نماذج سحابية. تغطي هذه المراجعة التثبيت والنماذج المحلية وما يخرج إلى الإنترنت وحدود النسخة المجانية وما يمكن مقارنته به.",
-    "metaDescription": "PandaWiki ويكي بالذكاء الاصطناعي برخصة AGPL-3.0 لخوادم لينكس. نماذج محلية عبر Ollama وبدء سحابي وتقارير استخدام وحدود النسخة المجانية وما يلزم قبل التثبيت.",
-    "twitterDescription": "مراجعة PandaWiki: ويكي بالذكاء الاصطناعي ذاتي الاستضافة للينكس؛ نماذج محلية عبر Ollama وتقارير استخدام للمطوّر. المصادر موثّقة دون اختبار عملي.",
+    "metaDescription": "PandaWiki ويكي بالذكاء الاصطناعي برخصة AGPL-3.0 لخوادم لينكس. نماذج محلية عبر Ollama وبدء سحابي وحدود النسخة المجانية وما يلزم قبل التثبيت.",
+    "twitterDescription": "مراجعة PandaWiki: ويكي بالذكاء الاصطناعي ذاتي الاستضافة للينكس؛ نماذج محلية عبر Ollama. المصادر موثّقة دون اختبار عملي.",
     "audience": "للفرق التي تريد ويكي توثيق أو أسئلة شائعة بإجابات الذكاء الاصطناعي على خادم لينكس خاص بها وتحتاج إلى معرفة ما يبقى محليًا وما تفتقده النسخة المجانية.",
     "readTime": "5 دقائق للقراءة",
     "educationalLevel": "Intermediate",
@@ -2400,7 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki أداة مفتوحة المصدر من Chaitin لبناء ويكي وقواعد معرفة بالذكاء الاصطناعي، تثبّتها على خادم لينكس خاص بك؛ تعمل النماذج المحلية عبر Ollama، لكن البدء السريع الموصى به يستخدم خدمة نماذج سحابية.** لا تتضمن أي نموذج، ويحتوي الكود المصدري على تقرير استخدام يُرسل إلى خوادم الجهة المطوّرة. تستند هذه المراجعة إلى المستودع والوثائق، لا إلى اختبار عملي.",
+    "leadAnswerBlock": "**PandaWiki أداة مفتوحة المصدر من Chaitin لبناء ويكي وقواعد معرفة بالذكاء الاصطناعي، تثبّتها على خادم لينكس خاص بك؛ تعمل النماذج المحلية عبر Ollama، لكن البدء السريع الموصى به يستخدم خدمة نماذج سحابية.** لا تتضمن أي نموذج. تستند هذه المراجعة إلى المستودع والوثائق، لا إلى اختبار عملي.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يعمل PandaWiki دون خدمات سحابية؟",
@@ -2408,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "النسخة المفتوحة المصدر برخصة AGPL-3.0 مجانية ومحدودة بموقع ويكي واحد و300 مستند لكل ويكي ومشرف واحد.",
           "لينكس فقط، مع Docker بالإصدار 20.10.14 أو أحدث؛ ويوصي الدليل بنواتين للمعالج و4 غيغابايت من الذاكرة و40 غيغابايت من القرص.",
-          "يرسل تقرير مدمج أعداد التثبيت والاستخدام إلى baizhi.cloud؛ ولم يُعثر على مفتاح لإيقافه."
+          "وفق الكود المصدري، تُرسل أعداد التثبيت والاستخدام إلى baizhi.cloud (التفاصيل أدناه)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -2684,7 +2684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "يناسب PandaWiki الفرق المرتاحة مع لينكس وDocker والقادرة على قراءة وثائق بالصينية والتي تريد ويكي توثيق أو أسئلة شائعة عامًا بإجابات الذكاء الاصطناعي وقنوات روبوتات الدردشة.",
-          "التحفظات: البدء السريع الموصى به يستخدم خدمة نماذج سحابية، وتقرير استخدام يُرسل إلى الجهة المطوّرة، والنسخة المجانية صغيرة وتستبعد خادم MCP وواجهة API وSSO، ويعمل على لينكس فقط، والوثائق بالصينية."
+          "التحفظات: البدء السريع الموصى به يستخدم خدمة نماذج سحابية، والنسخة المجانية صغيرة وتستبعد خادم MCP وواجهة API وSSO، ويعمل على لينكس فقط، والوثائق بالصينية."
         ]
       },
       "sources": {
@@ -2722,8 +2722,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "PandaWiki 리뷰: Linux에 직접 호스팅하는 오픈소스 AI 위키·지식베이스",
     "seoTitle": "PandaWiki: Ollama 지원 직접 호스팅 AI 위키",
     "intro": "PandaWiki는 베이징의 Chaitin Tech가 공개한 오픈소스 위키·지식베이스 구축 도구로, Linux 서버에 직접 호스팅하는 사이트에 AI 글쓰기, 질의응답, 검색을 더합니다. Ollama로 로컬 모델을 연결할 수 있지만, 권장하는 빠른 시작은 클라우드 모델 서비스를 사용합니다. 이 리뷰는 설치, 로컬 모델, 외부로 나가는 데이터, 무료 에디션의 제약, 비교 대상을 다룹니다.",
-    "metaDescription": "PandaWiki는 Linux 서버용 AGPL-3.0 AI 위키입니다. Ollama 로컬 모델, 클라우드 중심 빠른 시작, 사용 현황 전송, 무료 에디션 제약을 확인했습니다.",
-    "twitterDescription": "PandaWiki 리뷰: Linux용 직접 호스팅 AI 위키. Ollama로 로컬 모델 사용, 개발사로 사용 현황 전송. 출처는 확인했으나 직접 테스트는 하지 않았습니다.",
+    "metaDescription": "PandaWiki는 Linux 서버용 AGPL-3.0 AI 위키입니다. Ollama 로컬 모델, 클라우드 중심 빠른 시작, 무료 에디션 제약을 확인했습니다.",
+    "twitterDescription": "PandaWiki 리뷰: Linux용 직접 호스팅 AI 위키. Ollama로 로컬 모델 사용. 출처는 확인했으나 직접 테스트는 하지 않았습니다.",
     "audience": "자체 Linux 서버에서 AI 답변이 붙는 문서·FAQ 위키를 운영하려 하고, 무엇이 로컬에 남는지와 무료 에디션에 무엇이 빠지는지 알아야 하는 팀을 위한 글입니다.",
     "readTime": "5분 읽기",
     "educationalLevel": "Intermediate",
@@ -2738,7 +2738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     "current_models_mentioned": [],
     "current_hardware_mentioned": [],
-    "leadAnswerBlock": "**PandaWiki는 Chaitin이 공개한 오픈소스 AI 위키·지식베이스 구축 도구로, 자체 Linux 서버에 설치합니다. Ollama로 로컬 모델을 쓸 수 있지만, 권장하는 빠른 시작은 클라우드 모델 서비스를 사용합니다.** 모델은 포함되어 있지 않으며, 소스 코드에는 개발사 서버로 보내는 사용 현황 보고가 들어 있습니다. 이 리뷰는 저장소와 공식 문서를 바탕으로 하며 직접 테스트는 하지 않았습니다.",
+    "leadAnswerBlock": "**PandaWiki는 Chaitin이 공개한 오픈소스 AI 위키·지식베이스 구축 도구로, 자체 Linux 서버에 설치합니다. Ollama로 로컬 모델을 쓸 수 있지만, 권장하는 빠른 시작은 클라우드 모델 서비스를 사용합니다.** 모델은 포함되어 있지 않습니다. 이 리뷰는 저장소와 공식 문서를 바탕으로 하며 직접 테스트는 하지 않았습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "PandaWiki는 클라우드 서비스 없이 실행할 수 있나요?",
@@ -2746,7 +2746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "AGPL-3.0 오픈소스 에디션은 무료이며 위키 사이트 1개, 위키당 문서 300개, 관리자 1명으로 제한됩니다.",
           "Linux 전용이며 Docker 20.10.14 이상이 필요합니다. 가이드는 CPU 2코어, RAM 4 GB, 디스크 40 GB를 권장합니다.",
-          "내장 보고 기능이 설치와 사용 횟수를 baizhi.cloud로 보냅니다. 끄는 설정은 찾지 못했습니다."
+          "소스 코드에 따르면 설치와 사용 횟수가 baizhi.cloud로 전송됩니다(자세한 내용은 아래)."
         ],
         "updatedDate": "2026-12-22"
       }
@@ -3022,7 +3022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "PandaWiki는 Linux와 Docker에 익숙하고 중국어 문서를 읽을 수 있으며, AI 답변과 챗봇 채널이 있는 공개 문서·FAQ 위키를 원하는 팀에 맞습니다.",
-          "유의할 점은 권장 빠른 시작이 클라우드 모델 서비스를 쓰고, 사용 현황 보고가 개발사로 전송되며, 무료 에디션이 작고 MCP 서버·API·SSO가 없으며, Linux 전용이고 문서가 중국어라는 것입니다."
+          "유의할 점은 권장 빠른 시작이 클라우드 모델 서비스를 쓰고, 무료 에디션이 작고 MCP 서버·API·SSO가 없으며, Linux 전용이고 문서가 중국어라는 것입니다."
         ]
       },
       "sources": {

@@ -650,12 +650,19 @@ import { article as a_remynd_review } from './articles/remynd-review'
 import { article as a_rowboat_review } from './articles/rowboat-review'
 import { article as a_pyvideotrans_review } from './articles/pyvideotrans-review'
 import { article as a_snapotter_review } from './articles/snapotter-review'
+import { article as a_wren_ai_review } from './articles/wren-ai-review'
+import { article as a_bambooai_review } from './articles/bambooai-review'
+import { article as a_aipoch_open_science_review } from './articles/aipoch-open-science-review'
+import { article as a_munder_difflin_review } from './articles/munder-difflin-review'
 import { article as a_photonix_review } from './articles/photonix-review'
 import { article as a_subwave_review } from './articles/subwave-review'
 import { article as a_penecho_review } from './articles/penecho-review'
 import { article as a_meme_search_review } from './articles/meme-search-review'
 import { article as a_lingarr_review } from './articles/lingarr-review'
 import { article as a_weknora_review } from './articles/weknora-review'
+import { article as a_nocobase_review } from './articles/nocobase-review'
+import { article as a_budibase_review } from './articles/budibase-review'
+import { article as a_tooljet_review } from './articles/tooljet-review'
 import { article as a_kady_review } from './articles/kady-review'
 import { article as a_unstract_review } from './articles/unstract-review'
 import { article as a_pipeshub_review } from './articles/pipeshub-review'
@@ -679,6 +686,9 @@ import { article as a_onlyoffice_docs_review } from './articles/onlyoffice-docs-
 import { article as a_agenvoy_review } from './articles/agenvoy-review'
 import { article as a_laya_review } from './articles/laya-review'
 import { article as a_super_agent_party_review } from './articles/super-agent-party-review'
+import { article as a_trailsnap_review } from './articles/trailsnap-review'
+import { article as a_nocodb_review } from './articles/nocodb-review'
+import { article as a_typebot_review } from './articles/typebot-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1368,12 +1378,19 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rowboat-review':                                      a_rowboat_review,
   'pyvideotrans-review':                                 a_pyvideotrans_review,
   'snapotter-review': a_snapotter_review,
+  'wren-ai-review': a_wren_ai_review,
+  'bambooai-review': a_bambooai_review,
+  'aipoch-open-science-review': a_aipoch_open_science_review,
+  'munder-difflin-review': a_munder_difflin_review,
   'photonix-review': a_photonix_review,
   'subwave-review': a_subwave_review,
   'penecho-review': a_penecho_review,
   'meme-search-review': a_meme_search_review,
   'lingarr-review': a_lingarr_review,
   'weknora-review': a_weknora_review,
+  'nocobase-review': a_nocobase_review,
+  'budibase-review': a_budibase_review,
+  'tooljet-review': a_tooljet_review,
   'kady-review': a_kady_review,
   'unstract-review': a_unstract_review,
   'pipeshub-review': a_pipeshub_review,
@@ -1397,6 +1414,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'agenvoy-review': a_agenvoy_review,
   'laya-review': a_laya_review,
   'super-agent-party-review': a_super_agent_party_review,
+  'trailsnap-review': a_trailsnap_review,
+  'nocodb-review': a_nocodb_review,
+  'typebot-review': a_typebot_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
