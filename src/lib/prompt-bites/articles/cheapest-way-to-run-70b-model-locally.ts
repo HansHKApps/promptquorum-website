@@ -270,7 +270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What is the cheapest way to run a 70B model without buying hardware?',
-            a: 'Rent a GPU or use an API. Runpod\'s pricing page, read on 23 December 2026, lists 48 GB GPUs from $0.69 an hour (RTX A6000, Secure Cloud). APIs that charge per token are the other route, and this page does not compare their prices. Neither is local, and prices change.',
+            a: 'Rent a GPU or use an API. Runpod\'s pricing page, read on 23 December 2026, lists 48 GB GPUs from $0.69 an hour (RTX A6000, Secure Cloud). Marketplace offers can be lower: aliteq, an affiliate review site, reported a typical Vast.ai on-demand RTX A6000 48GB offer of $0.49 an hour in its feed of 18 December 2026, but hosts set marketplace prices and they vary. APIs that charge per token are the other route, and this page does not compare their prices. Neither is local, and prices change.',
           },
           {
             q: 'Can the new Mac mini run a 70B model?',
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist der günstigste Weg, ein 70B-Modell ohne Hardwarekauf zu betreiben?',
-            a: 'Eine GPU mieten oder eine API nutzen. Die Preisseite von Runpod, gelesen am 23. Dezember 2026, listet 48-GB-GPUs ab 0,69 $ pro Stunde (RTX A6000, Secure Cloud). APIs mit Abrechnung pro Token sind der andere Weg; ihre Preise vergleicht diese Seite nicht. Beides ist nicht lokal, und Preise ändern sich.',
+            a: 'Eine GPU mieten oder eine API nutzen. Die Preisseite von Runpod, gelesen am 23. Dezember 2026, listet 48-GB-GPUs ab 0,69 $ pro Stunde (RTX A6000, Secure Cloud). Marktplatzangebote können niedriger liegen: aliteq (eine Affiliate-Bewertungsseite) nannte in seinem Feed vom 18. Dezember 2026 ein typisches On-Demand-Angebot für die RTX A6000 48GB bei Vast.ai von 0,49 $ pro Stunde; die Hosts legen die Preise selbst fest, und sie schwanken. APIs mit Abrechnung pro Token sind der andere Weg; ihre Preise vergleicht diese Seite nicht. Beides ist nicht lokal, und Preise ändern sich.',
           },
           {
             q: 'Kann der neue Mac mini ein 70B-Modell betreiben?',
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle est la façon la moins chère d\'utiliser un modèle 70B sans acheter de matériel ?',
-            a: 'Louer un GPU ou utiliser une API. La page tarifaire de Runpod, lue le 23 décembre 2026, affiche des GPU de 48 Go à partir de 0,69 $ de l\'heure (RTX A6000, Secure Cloud). Les API facturées au token sont l\'autre voie ; cette page ne compare pas leurs prix. Aucune n\'est locale, et les prix changent.',
+            a: 'Louer un GPU ou utiliser une API. La page tarifaire de Runpod, lue le 23 décembre 2026, affiche des GPU de 48 Go à partir de 0,69 $ de l\'heure (RTX A6000, Secure Cloud). Les offres des places de marché peuvent être moins chères : aliteq (un site d\'avis affilié) a relevé dans son flux du 18 décembre 2026 une offre RTX A6000 48 Go à la demande typique sur Vast.ai de 0,49 $ de l\'heure, mais ce sont les hôtes qui fixent ces prix, et ils varient. Les API facturées au token sont l\'autre voie ; cette page ne compare pas leurs prix. Aucune n\'est locale, et les prix changent.',
           },
           {
             q: 'Le nouveau Mac mini peut-il faire tourner un modèle 70B ?',
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ハードウェアを買わずに70Bモデルを最も安く使うには？',
-            a: 'GPUをレンタルするか、APIを使います。2026年12月23日に読み取ったRunpodの料金ページは、48GB GPUを1時間0.69ドルから掲載しています（RTX A6000、Secure Cloud）。トークン課金のAPIという方法もありますが、このページでは料金を比較していません。どちらもローカルではなく、料金は変動します。',
+            a: 'GPUをレンタルするか、APIを使います。2026年12月23日に読み取ったRunpodの料金ページは、48GB GPUを1時間0.69ドルから掲載しています（RTX A6000、Secure Cloud）。マーケットプレイスの提示価格はこれより低いことがあります。アフィリエイトのレビューサイトであるaliteqは、2026年12月18日のフィードでVast.aiの一般的なオンデマンドのRTX A6000 48GBを1時間0.49ドルと報告していますが、価格はホストが決めており、変動します。トークン課金のAPIという方法もありますが、このページでは料金を比較していません。どちらもローカルではなく、料金は変動します。',
           },
           {
             q: '新しいMac miniで70Bモデルは動きますか？',
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuál es la forma más barata de usar un modelo 70B sin comprar hardware?',
-            a: 'Alquilar una GPU o usar una API. La página de precios de Runpod, leída el 23 de diciembre de 2026, lista GPU de 48 GB desde 0,69 $ por hora (RTX A6000, Secure Cloud). Las API con precio por token son la otra vía; esta página no compara sus precios. Ninguna es local y los precios cambian.',
+            a: 'Alquilar una GPU o usar una API. La página de precios de Runpod, leída el 23 de diciembre de 2026, lista GPU de 48 GB desde 0,69 $ por hora (RTX A6000, Secure Cloud). Las ofertas de marketplace pueden ser más bajas: aliteq (un sitio de reseñas con afiliación) informó en su feed del 18 de diciembre de 2026 de una oferta típica bajo demanda de RTX A6000 48 GB en Vast.ai de 0,49 $ por hora, pero los hosts fijan esos precios y varían. Las API con precio por token son la otra vía; esta página no compara sus precios. Ninguna es local y los precios cambian.',
           },
           {
             q: '¿Puede el nuevo Mac mini ejecutar un modelo 70B?',
@@ -1699,7 +1699,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { q: '70B模型用Q4的质量够用吗？', a: 'Q4_K_M是常见起点。与更高精度相比损失多少取决于模型和任务，本站没有做过测量。请用您自己的提示词测试。' },
           {
             q: '不买硬件的话，运行70B模型最便宜的方式是什么？',
-            a: '租用GPU或使用API。2026年12月23日读取的Runpod价格页列出48GB GPU为每小时0.69美元起（RTX A6000，Secure Cloud）。按token计费的API是另一条路，本页未比较其价格。两者都不是本地运行，价格也会变化。',
+            a: '租用GPU或使用API。2026年12月23日读取的Runpod价格页列出48GB GPU为每小时0.69美元起（RTX A6000，Secure Cloud）。市场平台的报价可能更低：联盟推广类评测网站aliteq在2026年12月18日的数据源中报告Vast.ai上RTX A6000 48GB的典型按需报价为每小时0.49美元，但价格由主机方设定，且会波动。按token计费的API是另一条路，本页未比较其价格。两者都不是本地运行，价格也会变化。',
           },
           {
             q: '新款Mac mini能运行70B模型吗？',
@@ -1798,7 +1798,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Máquina nova completa: GMKtec EVO-X2 de 64 GB por US$ 2.199,99; para um 70B nessa família de chips são citados cerca de 4–6 tok/s',
           '2× RTX 3090 usadas: US$ 3.000–3.450 pelas placas, 19.5–31.9 tok/s em um teste de terceiros; mais rápidas, não as mais baratas',
           'Já tem 64 GB de RAM? Rodar só na CPU não exige compra, cerca de 1–2 tok/s (estimativa)',
-          'Uso ocasional: havia GPUs na nuvem de 48 GB anunciadas a partir de US$ 0,33 por hora',
+          'Uso ocasional: havia GPUs na nuvem de 48 GB anunciadas a partir de US$ 0,69 por hora',
         ],
       },
       comparison: {
@@ -1857,7 +1857,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             Configuração: 'GPU na nuvem, 48 GB',
-            'Preço (USD)': 'A partir de US$ 0,33/hora',
+            'Preço (USD)': 'A partir de US$ 0,69/hora',
             'Velocidade (tok/s)': 'Não comparada',
             'Principal porém': 'Não é local',
           },
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual é a forma mais barata de usar um modelo 70B sem comprar hardware?',
-            a: 'Alugar uma GPU ou usar uma API. A página de preços da Runpod, lida em 23 de dezembro de 2026, lista GPUs de 48 GB a partir de US$ 0,69 por hora (RTX A6000, Secure Cloud). APIs com cobrança por token são o outro caminho; esta página não compara os preços delas. Nenhuma é local, e os preços mudam.',
+            a: 'Alugar uma GPU ou usar uma API. A página de preços da Runpod, lida em 23 de dezembro de 2026, lista GPUs de 48 GB a partir de US$ 0,69 por hora (RTX A6000, Secure Cloud). As ofertas de marketplace podem ser mais baixas: a aliteq (um site de análises afiliado) relatou, em seu feed de 18 de dezembro de 2026, uma oferta típica sob demanda de RTX A6000 48 GB na Vast.ai de US$ 0,49 por hora, mas os hosts definem esses preços e eles variam. APIs com cobrança por token são o outro caminho; esta página não compara os preços delas. Nenhuma é local, e os preços mudam.',
           },
           {
             q: 'O novo Mac mini consegue rodar um modelo 70B?',
@@ -2301,7 +2301,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما أرخص طريقة لاستخدام نموذج 70B دون شراء عتاد؟',
-            a: 'استئجار GPU أو استخدام API. أدرجت صفحة أسعار Runpod، التي قُرئت في 23 ديسمبر 2026، بطاقات بسعة 48 جيجابايت ابتداءً من 0.69 دولار في الساعة (RTX A6000، Secure Cloud). وواجهات API المحاسَبة لكل رمز هي الطريق الآخر، ولا تقارن هذه الصفحة أسعارها. وكلاهما ليس محليًا، والأسعار تتغير.',
+            a: 'استئجار GPU أو استخدام API. أدرجت صفحة أسعار Runpod، التي قُرئت في 23 ديسمبر 2026، بطاقات بسعة 48 جيجابايت ابتداءً من 0.69 دولار في الساعة (RTX A6000، Secure Cloud). وقد تكون عروض الأسواق أقل: أفادت aliteq (موقع مراجعات بعمولات تسويقية) في خلاصتها بتاريخ 18 ديسمبر 2026 بعرض نموذجي عند الطلب لـ RTX A6000 بسعة 48 جيجابايت على Vast.ai بسعر 0.49 دولار في الساعة، لكن المضيفين هم من يحدد الأسعار وهي تتغير. وواجهات API المحاسَبة لكل رمز هي الطريق الآخر، ولا تقارن هذه الصفحة أسعارها. وكلاهما ليس محليًا، والأسعار تتغير.',
           },
           {
             q: 'هل يستطيع Mac mini الجديد تشغيل نموذج 70B؟',
@@ -2592,7 +2592,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '하드웨어를 사지 않고 70B 모델을 가장 저렴하게 사용하는 방법은 무엇입니까?',
-            a: 'GPU를 대여하거나 API를 사용합니다. 2026년 12월 23일에 읽은 Runpod 요금 페이지에는 48GB GPU가 시간당 0.69달러부터(RTX A6000, Secure Cloud) 등록되어 있습니다. 토큰 단위 과금 API도 방법이지만 이 페이지는 그 가격을 비교하지 않습니다. 둘 다 로컬이 아니며 가격은 바뀝니다.',
+            a: 'GPU를 대여하거나 API를 사용합니다. 2026년 12월 23일에 읽은 Runpod 요금 페이지에는 48GB GPU가 시간당 0.69달러부터(RTX A6000, Secure Cloud) 등록되어 있습니다. 마켓플레이스 제안은 더 낮을 수 있습니다. aliteq(제휴 리뷰 사이트)는 2026년 12월 18일 피드에서 Vast.ai의 일반적인 온디맨드 RTX A6000 48GB 제안을 시간당 0.49달러로 보고했지만, 가격은 호스트가 정하며 변동합니다. 토큰 단위 과금 API도 방법이지만 이 페이지는 그 가격을 비교하지 않습니다. 둘 다 로컬이 아니며 가격은 바뀝니다.',
           },
           {
             q: '신형 Mac mini로 70B 모델을 실행할 수 있습니까?',

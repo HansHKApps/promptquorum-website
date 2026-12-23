@@ -16,7 +16,7 @@
 //   Used RTX 4090 $2,575–$3,010, 216 sold eBay listings, October 2026 (tracker).
 //   Cloud: getdeploying.com on 2026-11-28 showed an on-demand median of $0.21
 //     per GPU-hour and a cheapest in-stock on-demand rate of $0.16; runpod.io
-//     lists Community $0.22 and Secure $0.50. The median moves: re-fetch it and
+//     pricing page (read 2026-12-23) lists Secure $0.50 and no Community rate. The median moves: re-fetch it and
 //     recompute the whole break-even table together.
 //   Electricity $0.18/kWh (EIA: 18.17 cents, September 2026, preliminary).
 // freshness_tier is 'monthly': the affiliate guide caps price tables at 90
@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'RTX 3090 for Local LLMs in 2026: Buy Used or Rent?',
 
     intro: 'The RTX 3090 is one of the lowest-priced ways to get 24 GB of VRAM on a CUDA-capable NVIDIA card under your own desk, and renting the same card in the cloud costs cents per hour. This guide works out where the line between those two options actually falls.',
-    metaDescription: 'A used RTX 3090 costs $1,500–$1,725 in 2026; renting one runs from about $0.16/hour. Here is the buy-vs-rent break-even math on 24 GB of VRAM for local LLMs.',
+    metaDescription: 'A used RTX 3090 costs $1,500–$1,725 in 2026; renting one runs from about $0.16/hour. Here is the buy-vs-rent break-even math for 24 GB of VRAM.',
     publishDate: '2026-09-01',
     dateModified: '2026-12-23',
     readTime: '13 min read',
@@ -300,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeploying lists the RTX 3090 from $0.16 per hour at the lowest in-stock on-demand listing, with a median of about $0.21 per GPU-hour across on-demand configs of its listed providers; Runpod Secure Cloud lists $0.50 per hour on its pricing page, read on 23 December 2026, which lists no Community Cloud rates.** Vast.ai is a marketplace of privately owned GPUs and does not appear in that table, so its rates and host quality vary by listing — see Vast.ai\'s own pricing page. Runpod lists fixed tiers — see [Runpod\'s own Community vs Secure Cloud description](https://www.runpod.io/gpu-models/rtx-3090) for how each tier is operated.',
-          'For a first try, the cheap tier is a reasonable choice — a failed instance on an experiment costs you only the restart. For anything on a deadline, compare each provider\'s own uptime and support terms before paying more.',
+          'For a first try, a low-priced listing is a reasonable choice — a failed instance on an experiment costs you only the restart. For anything on a deadline, compare each provider\'s own uptime and support terms before paying more.',
         ],
         columns: ['Provider', 'Price/hour', 'Best for'],
         rows: [
@@ -507,10 +507,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/rtx-3090-local-llm-buy-or-rent-hero-de.webp',
     title: 'RTX 3090 für lokale LLMs 2026: Kaufen oder mieten?',
-    seoTitle: 'RTX 3090 für lokale LLMs 2026: Gebraucht kaufen oder mieten?',
+    seoTitle: 'RTX 3090 für lokale LLMs 2026: Kaufen oder mieten?',
 
     intro: 'Die RTX 3090 ist einer der günstigsten Wege zu 24 GB auf einer CUDA-fähigen NVIDIA-Karte unter dem eigenen Schreibtisch — dieselbe Karte in der Cloud zu mieten kostet nur Cent pro Stunde. Dieser Leitfaden zeigt, wo die Grenze zwischen beiden Optionen tatsächlich verläuft.',
-    metaDescription: 'Eine gebrauchte RTX 3090 kostet 2026 1.500–1.725 $, Mieten gibt es ab etwa 0,16 $/Stunde. Hier die Kauf-oder-Miete-Break-even-Rechnung für 24 GB VRAM bei lokalen LLMs.',
+    metaDescription: 'Eine gebrauchte RTX 3090 kostet 2026 1.500–1.725 $, Mieten gibt es ab etwa 0,16 $/Stunde. Hier die Break-even-Rechnung für 24 GB VRAM bei lokalen LLMs.',
     publishDate: '2026-09-01',
     dateModified: '2026-12-23',
     readTime: '13 Min. Lesezeit',
@@ -769,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeploying listet die RTX 3090 ab 0,16 $ pro Stunde beim niedrigsten lieferbaren On-Demand-Angebot, mit einem Median von rund 0,21 $ pro GPU-Stunde über On-Demand-Konfigurationen der gelisteten Anbieter; Runpod Secure Cloud listet 0,50 $ pro Stunde auf der Preisseite, gelesen am 23. Dezember 2026, die keine Community-Cloud-Preise listet.** Vast.ai ist ein Marktplatz privat betriebener GPUs und taucht in dieser Tabelle nicht auf, daher variieren Preise und Host-Qualität je Angebot — siehe die eigene Preisseite von Vast.ai. Runpod listet feste Tarifstufen — wie die Stufen betrieben werden, beschreibt [Runpod selbst (Community vs. Secure Cloud)](https://www.runpod.io/gpu-models/rtx-3090).',
-          'Für einen ersten Versuch ist der günstige Tarif eine vernünftige Wahl — eine fehlgeschlagene Instanz bei einem Experiment kostet nur den Neustart. Bei allem mit Deadline vergleichen Sie vor einem Aufpreis die Verfügbarkeits- und Support-Bedingungen des jeweiligen Anbieters.',
+          'Für einen ersten Versuch ist ein günstiges Angebot eine vernünftige Wahl — eine fehlgeschlagene Instanz bei einem Experiment kostet nur den Neustart. Bei allem mit Deadline vergleichen Sie vor einem Aufpreis die Verfügbarkeits- und Support-Bedingungen des jeweiligen Anbieters.',
         ],
         columns: ['Anbieter', 'Preis/Stunde', 'Am besten für'],
         rows: [
@@ -976,10 +976,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/rtx-3090-local-llm-buy-or-rent-hero-fr.webp',
     title: 'RTX 3090 pour LLM local en 2026 : acheter ou louer ?',
-    seoTitle: 'RTX 3090 pour LLM local 2026 : acheter d\'occasion ou louer ?',
+    seoTitle: 'RTX 3090 pour LLM local 2026 : acheter ou louer ?',
 
     intro: 'La RTX 3090 est l\'un des moyens les moins coûteux d\'obtenir 24 Go sur une carte NVIDIA compatible CUDA, chez soi, et louer cette même carte dans le cloud coûte quelques centimes par heure. Ce guide détermine où se situe réellement la limite entre ces deux options.',
-    metaDescription: 'Une RTX 3090 d\'occasion coûte 1 500–1 725 $ en 2026 ; la location démarre à environ 0,16 $/heure. Voici le calcul du seuil de rentabilité achat vs location pour 24 Go de VRAM en LLM local.',
+    metaDescription: 'Une RTX 3090 d\'occasion coûte 1 500–1 725 $ en 2026 ; la location démarre à environ 0,16 $/h. Seuil de rentabilité achat vs location pour 24 Go de VRAM.',
     publishDate: '2026-09-01',
     dateModified: '2026-12-23',
     readTime: '13 min de lecture',
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeploying liste la RTX 3090 à partir de 0,16 $ de l\'heure au tarif à la demande le plus bas en stock, avec une médiane d\'environ 0,21 $ par heure GPU sur les configurations à la demande des fournisseurs listés ; Runpod Secure Cloud affiche 0,50 $ de l\'heure sur sa page tarifaire, lue le 23 décembre 2026, qui ne liste aucun tarif Community Cloud.** Vast.ai est une place de marché de GPU appartenant à des particuliers et n\'apparaît pas dans ce tableau : ses tarifs et la qualité de l\'hôte varient selon l\'annonce — voir la page de tarifs de Vast.ai elle-même. Runpod propose des niveaux fixes — voir [la description de Runpod sur Community Cloud et Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) pour le fonctionnement de chaque niveau.',
-          'Pour un premier essai, l\'offre bon marché est un choix raisonnable — une instance qui échoue sur une expérimentation ne coûte que le redémarrage. Pour tout ce qui a une échéance, comparez les conditions de disponibilité et de support de chaque fournisseur avant de payer plus.',
+          'Pour un premier essai, une offre bon marché est un choix raisonnable — une instance qui échoue sur une expérimentation ne coûte que le redémarrage. Pour tout ce qui a une échéance, comparez les conditions de disponibilité et de support de chaque fournisseur avant de payer plus.',
         ],
         columns: ['Fournisseur', 'Prix/heure', 'Idéal pour'],
         rows: [
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'RTX 3090 para LLM local 2026: ¿comprar usada o alquilar?',
 
     intro: 'La RTX 3090 es una de las formas más baratas de conseguir 24 GB en una tarjeta NVIDIA compatible con CUDA en tu propio equipo, y alquilar la misma tarjeta en la nube cuesta céntimos por hora. Esta guía calcula dónde está realmente el límite entre ambas opciones.',
-    metaDescription: 'Una RTX 3090 usada cuesta 1.500–1.725 $ en 2026; alquilarla cuesta desde unos 0,16 $/hora. Aquí el cálculo de punto de equilibrio comprar vs alquilar para 24 GB de VRAM en LLM local.',
+    metaDescription: 'Una RTX 3090 usada cuesta 1.500–1.725 $ en 2026; alquilarla, desde unos 0,16 $/hora. Punto de equilibrio comprar vs alquilar para 24 GB de VRAM.',
     publishDate: '2026-09-01',
     dateModified: '2026-12-23',
     readTime: '13 min de lectura',
@@ -1707,7 +1707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeploying lista la RTX 3090 desde 0,16 $ por hora en la tarifa bajo demanda más baja con stock, con una mediana de unos 0,21 $ por hora de GPU en las configuraciones bajo demanda de los proveedores listados; Runpod Secure Cloud lista 0,50 $ por hora en su página de precios, leída el 23 de diciembre de 2026, que no lista tarifas de Community Cloud.** Vast.ai es un marketplace de GPU de propiedad privada y no aparece en esa tabla, así que sus tarifas y la calidad del host varían según el anuncio — consulta la página de precios de la propia Vast.ai. Runpod lista niveles fijos — consulta [la descripción de Runpod sobre Community Cloud y Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) para ver cómo se opera cada nivel.',
-          'Para una primera prueba, el nivel barato es una opción razonable — una instancia fallida en un experimento solo cuesta el reinicio. Para cualquier cosa con plazo, compara las condiciones de disponibilidad y soporte de cada proveedor antes de pagar más.',
+          'Para una primera prueba, una oferta barata es una opción razonable — una instancia fallida en un experimento solo cuesta el reinicio. Para cualquier cosa con plazo, compara las condiciones de disponibilidad y soporte de cada proveedor antes de pagar más.',
         ],
         columns: ['Proveedor', 'Precio/hora', 'Mejor para'],
         rows: [
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     seoTitle: 'RTX 3090 para LLM local 2026: comprar usada ou alugar?',
 
     intro: 'A RTX 3090 é uma das formas mais baratas de ter 24 GB em uma placa NVIDIA compatível com CUDA na sua própria máquina, e alugar a mesma placa na nuvem custa centavos por hora. Este guia calcula onde realmente fica a fronteira entre as duas opções.',
-    metaDescription: 'Uma RTX 3090 usada custa US$ 1.500–1.725 em 2026; alugar custa a partir de cerca de US$ 0,16/hora. Veja o cálculo de ponto de equilíbrio entre comprar e alugar 24 GB de VRAM para LLM local.',
+    metaDescription: 'Uma RTX 3090 usada custa US$ 1.500–1.725 em 2026; alugar, a partir de US$ 0,16/hora. Ponto de equilíbrio entre comprar e alugar 24 GB de VRAM.',
     publishDate: '2026-09-01',
     dateModified: '2026-12-23',
     readTime: '13 min de leitura',
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**A GetDeploying lista a RTX 3090 a partir de US$ 0,16 por hora na menor tarifa sob demanda em estoque, com mediana de cerca de US$ 0,21 por hora de GPU nas configurações sob demanda dos provedores listados; a Runpod Secure Cloud lista US$ 0,50 por hora na página de preços, lida em 23 de dezembro de 2026, que não lista tarifas da Community Cloud.** A Vast.ai é um marketplace de GPUs de propriedade privada e não aparece nessa tabela, então as tarifas e a qualidade do host variam conforme o anúncio — veja a página de preços da própria Vast.ai. A Runpod lista níveis fixos — veja [a descrição da própria Runpod sobre Community Cloud e Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090) para entender como cada nível é operado.',
-          'Para uma primeira tentativa, o plano barato é uma escolha razoável — uma instância que falha num experimento custa apenas o reinício. Para qualquer coisa com prazo, compare os termos de disponibilidade e suporte de cada provedor antes de pagar mais.',
+          'Para uma primeira tentativa, uma oferta barata é uma escolha razoável — uma instância que falha num experimento custa apenas o reinício. Para qualquer coisa com prazo, compare os termos de disponibilidade e suporte de cada provedor antes de pagar mais.',
         ],
         columns: ['Provedor', 'Preço/hora', 'Melhor para'],
         rows: [
@@ -2383,10 +2383,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/rtx-3090-local-llm-buy-or-rent-hero-ar.webp',
     title: 'بطاقة RTX 3090 لتشغيل نماذج LLM محليًا في 2026: هل تشتري أم تستأجر؟',
-    seoTitle: 'RTX 3090 لنماذج LLM المحلية 2026: شراء مستعملة أم استئجار؟',
+    seoTitle: 'RTX 3090 لنماذج LLM 2026: شراء مستعملة أم استئجار؟',
 
     intro: 'بطاقة RTX 3090 هي إحدى أرخص الطرق للحصول على 24 GB على بطاقة NVIDIA تدعم CUDA تحت مكتبك، واستئجار البطاقة نفسها عبر السحابة يكلف سنتات قليلة في الساعة. يوضح هذا الدليل أين يقع الخط الفاصل فعليًا بين هذين الخيارين.',
-    metaDescription: 'تكلف بطاقة RTX 3090 المستعملة 1,500–1,725 $ في 2026؛ استئجارها يبدأ من نحو 0.16 $ في الساعة. إليك حساب نقطة التعادل بين الشراء والاستئجار لـ 24 GB من VRAM لنماذج LLM المحلية.',
+    metaDescription: 'تكلف RTX 3090 المستعملة 1,500–1,725 $ في 2026؛ والاستئجار من نحو 0.16 $ في الساعة. حساب نقطة التعادل بين الشراء والاستئجار لـ 24 GB من VRAM.',
     publishDate: '2026-09-01',
     dateModified: '2026-12-23',
     readTime: '13 دقائق للقراءة',
@@ -2644,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**يُدرج GetDeploying بطاقة RTX 3090 بدءًا من 0.16 $ في الساعة في أدنى عرض بالطلب متوفر في المخزون، بوسيط يبلغ نحو 0.21 $ لكل ساعة GPU عبر الإعدادات بالطلب لدى المزوّدين المدرجين؛ وتُدرج Runpod Secure Cloud سعر 0.50 $ في الساعة على صفحة الأسعار التي قُرئت في 23 ديسمبر 2026، ولا تُدرج هذه الصفحة أسعار Community Cloud.** Vast.ai سوق لـ GPU مملوكة بشكل خاص ولا يظهر في هذا الجدول، لذا تتفاوت أسعاره وجودة المضيف من إدراج إلى آخر — راجع صفحة الأسعار الخاصة بـ Vast.ai. أما Runpod فتُدرج مستويات ثابتة — راجع [وصف Runpod نفسها لـ Community Cloud وSecure Cloud](https://www.runpod.io/gpu-models/rtx-3090) لمعرفة كيفية تشغيل كل مستوى.',
-          'للمحاولة الأولى، المستوى الرخيص خيار معقول — نسخة فاشلة في تجربة ما تكلف فقط إعادة التشغيل. لأي عمل له موعد نهائي، قارن شروط التوافر والدعم لدى كل مزوّد قبل دفع المزيد.',
+          'للمحاولة الأولى، عرض منخفض السعر خيار معقول — نسخة فاشلة في تجربة ما تكلف فقط إعادة التشغيل. لأي عمل له موعد نهائي، قارن شروط التوافر والدعم لدى كل مزوّد قبل دفع المزيد.',
         ],
         columns: ['المزوّد', 'السعر/الساعة', 'الأفضل لـ'],
         rows: [
@@ -3112,7 +3112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeployingはRTX 3090を、在庫ありのオンデマンド掲載で最も低い料金で1時間0.16ドルから掲載しており、オンデマンド構成の中央値は1 GPU時間あたり約0.21ドルです。Runpod Secure Cloudは、2026年12月23日に読み取った料金ページで1時間0.50ドルを掲載しており、同ページにCommunity Cloudの料金はありません。** Vast.aiは個人所有GPUのマーケットプレイスでこの表には載っていないため、料金とホストの品質は掲載ごとに異なります。Vast.ai自身の料金ページをご覧ください。Runpodは固定のティアを掲載しています。各ティアの運用方法は[Runpod自身によるCommunity CloudとSecure Cloudの説明](https://www.runpod.io/gpu-models/rtx-3090)をご覧ください。',
-          '最初の試みなら安い階層で妥当な選択です。実験でインスタンスが失敗しても再起動のコストしかかかりません。締め切りがある作業では、より高い料金を払う前に、各プロバイダー自身の稼働率とサポートの条件を比較してください。',
+          '最初の試みなら、料金の低い掲載を選ぶのも妥当です。実験でインスタンスが失敗しても再起動のコストしかかかりません。締め切りがある作業では、より高い料金を払う前に、各プロバイダー自身の稼働率とサポートの条件を比較してください。',
         ],
         columns: ['プロバイダー', '価格/時間', '向いている用途'],
         rows: [
@@ -3580,7 +3580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeploying列出的RTX 3090租金，有库存的按需挂牌中的最低价为每小时0.16美元起，所列供应商按需配置的中位数约为每GPU小时0.21美元；Runpod Secure Cloud在2026年12月23日读取的价格页上列出每小时0.50美元，该页面未列出Community Cloud价格。** Vast.ai是私人拥有GPU的市场，未出现在该表中，因此价格和主机质量因挂牌而异——请参见Vast.ai自己的定价页面。Runpod以固定层级提供——各层级的运营方式请参见[Runpod自己对Community Cloud和Secure Cloud的说明](https://www.runpod.io/gpu-models/rtx-3090)。',
-          '对于第一次尝试,便宜的层级是合理的选择——一次实验中失败的实例,损失的只是重启的时间。对于有截止日期的任务,在多付钱之前,请先比较各服务商自己公布的可用性和支持条款。',
+          '对于第一次尝试,价格较低的挂牌是合理的选择——一次实验中失败的实例,损失的只是重启的时间。对于有截止日期的任务,在多付钱之前,请先比较各服务商自己公布的可用性和支持条款。',
         ],
         columns: ['供应商', '价格/小时', '最适合'],
         rows: [
@@ -4048,7 +4048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         highlight: true,
         content: [
           '**GetDeploying은 RTX 3090을 재고가 있는 온디맨드 게시 중 가장 낮은 요금인 시간당 0.16달러부터 게시하며, 온디맨드 구성의 중앙값은 GPU 시간당 약 0.21달러입니다. Runpod Secure Cloud는 2026년 12월 23일에 읽은 요금 페이지에서 시간당 0.50달러를 게시하며, 이 페이지에는 Community Cloud 요금이 없습니다.** Vast.ai는 개인 소유 GPU의 마켓플레이스로 이 표에 나타나지 않으므로 요금과 호스트 품질은 게시물마다 다릅니다. Vast.ai의 자체 요금 페이지를 참고하십시오. Runpod는 고정된 등급을 게시합니다. 각 등급의 운영 방식은 [Runpod가 직접 설명한 Community Cloud와 Secure Cloud](https://www.runpod.io/gpu-models/rtx-3090)를 참고하십시오.',
-          '처음 시도해보는 것이라면 저렴한 등급도 합리적인 선택입니다 — 실험에서 인스턴스가 실패해도 재시작 비용밖에 들지 않습니다. 마감이 있는 작업이라면 더 비싼 요금을 지불하기 전에 각 공급업체가 직접 안내하는 가동 시간과 지원 조건을 비교하십시오.',
+          '처음 시도해보는 것이라면 가격이 낮은 게시물도 합리적인 선택입니다 — 실험에서 인스턴스가 실패해도 재시작 비용밖에 들지 않습니다. 마감이 있는 작업이라면 더 비싼 요금을 지불하기 전에 각 공급업체가 직접 안내하는 가동 시간과 지원 조건을 비교하십시오.',
         ],
         columns: ['공급업체', '가격/시간', '적합한 용도'],
         rows: [

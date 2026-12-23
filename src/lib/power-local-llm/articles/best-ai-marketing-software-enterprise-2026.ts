@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'AI now touches nearly every stage of the enterprise marketing funnel — drafting ad copy, generating on-brand content at scale, segmenting customers for personalization, and automating multi-step customer journeys. Mainstream platforms like HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, and Persado handle this on vendor-hosted infrastructure. For the workflows built on the most sensitive input a company holds — first-party customer data, proprietary brand guidelines, and unreleased campaign strategy — a self-hosted local-LLM approach can keep that content away from third-party AI services when it runs on your own hardware, and can lower per-token cost once content volume gets large. This guide compares both tracks, and covers the regulatory reality (GDPR/CCPA profiling and consent rules, FTC and EU AI Act disclosure expectations for AI-generated content) that applies regardless of which one you choose. For a hands-on, single-technique guide to prompting AI in your brand voice, see [Brand Voice AI: How to Train Models to Match Your Tone](/prompt-engineering/your-brand-voice-ai) — this article covers the enterprise platform-versus-self-hosted procurement decision, not prompt technique.',
     metaDescription:
-      'Compare mainstream AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) against a self-hosted local-LLM approach for segmentation, brand voice, and content at scale.',
+      'Compare AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) with a self-hosted local-LLM approach for segmentation and brand voice.',
     twitterDescription:
       'AI-powered marketing software compared: mainstream vendor platforms vs. self-hosted local LLMs for customer segmentation, brand-voice content, and high-volume ad copy.',
     affiliateDisclosure: true,
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Criterion', 'Mainstream platform', 'Self-hosted stack'],
         rows: [
           { 'Criterion': 'Pricing model', 'Mainstream platform': 'Per seat / contact volume / contract', 'Self-hosted stack': 'Pay-as-you-go compute + engineering time' },
-          { 'Criterion': 'Cloud GPU cost range', 'Mainstream platform': 'Bundled into subscription', 'Self-hosted stack': '~$1.99–4.89 per GPU-hour (A100/H100)' },
+          { 'Criterion': 'Cloud GPU cost range', 'Mainstream platform': 'Bundled into subscription', 'Self-hosted stack': '~$2.09–4.39 per GPU-hour (Runpod A100/H100)' },
           { 'Criterion': 'Data location', 'Mainstream platform': 'Vendor-hosted infrastructure', 'Self-hosted stack': 'Infrastructure you control' },
           { 'Criterion': 'Marginal cost at high volume', 'Mainstream platform': 'Scales with per-token/send pricing', 'Self-hosted stack': 'Amortized into fixed compute' },
           { 'Criterion': 'Setup effort', 'Mainstream platform': 'Low — configure and go', 'Self-hosted stack': 'High — build, secure, maintain' },
@@ -503,7 +503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'KI berührt heute fast jede Phase des Marketing-Funnels im Unternehmen — vom Verfassen von Anzeigentexten über die Generierung markenkonformer Inhalte in großem Umfang bis zur Segmentierung von Kunden für Personalisierung und zur Automatisierung mehrstufiger Customer Journeys. Etablierte Plattformen wie HubSpot, Salesforce Marketing Cloud, Adobe, Jasper und Persado erledigen das auf Anbieter-Infrastruktur. Für die Workflows, die auf den sensibelsten Daten eines Unternehmens basieren — First-Party-Kundendaten, proprietäre Markenrichtlinien und unveröffentlichte Kampagnenstrategien — kann ein selbst gehosteter Local-LLM-Ansatz auf eigener Hardware diese Inhalte von KI-Diensten Dritter fernhalten und die Kosten pro Token bei hohem Content-Volumen senken. Dieser Leitfaden vergleicht beide Wege und behandelt die regulatorische Realität (DSGVO/CCPA-Profiling- und Einwilligungsregeln, Regeln der FTC gegen Irreführung und Transparenzpflichten der EU-KI-Verordnung für KI-generierte Inhalte), die unabhängig von der Wahl gilt. Für eine praktische Anleitung zum Prompten in der eigenen Markenstimme siehe [Brand Voice AI: So trainieren Sie Modelle auf Ihren Tonfall](/de/prompt-engineering/your-brand-voice-ai) — dieser Artikel behandelt die Beschaffungsentscheidung zwischen Plattform und Self-Hosting, nicht die Prompt-Technik.',
     metaDescription:
-      'Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM-Ansatz für Segmentierung, Markenstimme und Content in großem Umfang.',
+      'Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM für Segmentierung und Markenstimme.',
     twitterDescription:
       'KI-Marketing-Software im Vergleich: etablierte Anbieterplattformen vs. selbst gehostete Local LLMs für Kundensegmentierung, Markenstimme-Content und Anzeigentexte in großem Umfang.',
     affiliateDisclosure: true,
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Kriterium', 'Etablierte Plattform', 'Self-Hosted-Stack'],
         rows: [
           { 'Kriterium': 'Preismodell', 'Etablierte Plattform': 'Pro Platz / Kontakte / Vertrag', 'Self-Hosted-Stack': 'Pay-as-you-go Rechenleistung + Engineering-Zeit' },
-          { 'Kriterium': 'Cloud-GPU-Kostenspanne', 'Etablierte Plattform': 'Im Abo enthalten', 'Self-Hosted-Stack': '~1,99–4,89 $ pro GPU-Stunde (A100/H100)' },
+          { 'Kriterium': 'Cloud-GPU-Kostenspanne', 'Etablierte Plattform': 'Im Abo enthalten', 'Self-Hosted-Stack': '~2,09–4,39 $ pro GPU-Stunde (Runpod A100/H100)' },
           { 'Kriterium': 'Datenstandort', 'Etablierte Plattform': 'Anbieter-Infrastruktur', 'Self-Hosted-Stack': 'Eigene Infrastruktur' },
           { 'Kriterium': 'Grenzkosten bei hohem Volumen', 'Etablierte Plattform': 'Skaliert mit Pro-Token/Versand-Preisen', 'Self-Hosted-Stack': 'In fixe Rechenleistung umgelegt' },
           { 'Kriterium': 'Einrichtungsaufwand', 'Etablierte Plattform': 'Niedrig — konfigurieren und loslegen', 'Self-Hosted-Stack': 'Hoch — aufbauen, absichern, warten' },
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       "L'IA touche désormais presque chaque étape du tunnel marketing en entreprise — rédaction de textes publicitaires, génération de contenu de marque à grande échelle, segmentation client pour la personnalisation, et automatisation de parcours clients multi-étapes. Les plateformes courantes comme HubSpot, Salesforce Marketing Cloud, Adobe, Jasper et Persado gèrent cela sur une infrastructure hébergée par l'éditeur. Pour les workflows construits sur les données les plus sensibles d'une entreprise — données clients de première partie, lignes directrices de marque propriétaires et stratégies de campagne non publiées — une approche auto-hébergée par LLM local peut, sur votre propre matériel, tenir ce contenu à l'écart des services d'IA tiers et réduire le coût par token quand le volume de contenu devient important. Ce guide compare les deux approches, et couvre la réalité réglementaire (règles de profilage et de consentement RGPD/CCPA, obligations de divulgation FTC et loi européenne sur l'IA pour le contenu généré par IA) qui s'applique quel que soit le choix. Pour un guide pratique sur le prompt dans le ton de votre marque, voir [Brand Voice AI : comment entraîner des modèles à votre ton](/fr/prompt-engineering/your-brand-voice-ai) — cet article couvre la décision d'achat entreprise entre plateforme et auto-hébergement, pas la technique de prompt.",
     metaDescription:
-      "Comparatif des plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) face à une approche LLM local auto-hébergée pour la segmentation, le ton de marque et le contenu à grande échelle.",
+      'Plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) comparées à un LLM local auto-hébergé pour la segmentation et le ton de marque.',
     twitterDescription:
       "Logiciels marketing IA comparés : plateformes éditeurs courantes vs LLM locaux auto-hébergés pour la segmentation client, le contenu de marque et les textes publicitaires à grande échelle.",
     affiliateDisclosure: true,
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Critère', 'Plateforme courante', 'Pile auto-hébergée'],
         rows: [
           { 'Critère': 'Modèle de tarification', 'Plateforme courante': 'Par siège / contacts / contrat', 'Pile auto-hébergée': 'Calcul à la demande + temps d\'ingénierie' },
-          { 'Critère': 'Fourchette de coût GPU cloud', 'Plateforme courante': 'Inclus dans l\'abonnement', 'Pile auto-hébergée': '~1,99–4,89 $ par GPU-heure (A100/H100)' },
+          { 'Critère': 'Fourchette de coût GPU cloud', 'Plateforme courante': 'Inclus dans l\'abonnement', 'Pile auto-hébergée': '~2,09–4,39 $ par GPU-heure (Runpod A100/H100)' },
           { 'Critère': 'Emplacement des données', 'Plateforme courante': 'Infrastructure de l\'éditeur', 'Pile auto-hébergée': 'Infrastructure que vous contrôlez' },
           { 'Critère': 'Coût marginal à fort volume', 'Plateforme courante': 'Évolue avec le tarif par token/envoi', 'Pile auto-hébergée': 'Amorti en calcul fixe' },
           { 'Critère': 'Effort de mise en place', 'Plateforme courante': 'Faible — configurer et démarrer', 'Pile auto-hébergée': 'Élevé — construire, sécuriser, maintenir' },
@@ -1127,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'AIは今や企業マーケティングファネルのほぼすべての段階に関わっている——広告コピーの作成、ブランドに沿ったコンテンツの大量生成、パーソナライゼーションのための顧客セグメンテーション、多段階カスタマージャーニーの自動化まで。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流プラットフォームはベンダーがホストするインフラ上でこれを処理する。企業が保有する最も機密性の高いデータ——ファーストパーティ顧客データ、独自のブランドガイドライン、未公開のキャンペーン戦略——に基づくワークフローについては、セルフホスト型ローカルLLMアプローチは、自社ハードウェアで動かせばそのコンテンツを外部のAIサービスに渡さずに済み、コンテンツ量が多い場合はトークン単価コストを下げられる可能性がある。本ガイドでは両方の経路を比較し、選択に関わらず適用される規制上の実態(GDPR/CCPAのプロファイリング・同意規則、AI生成コンテンツに対するFTCおよびEU AI法の開示要件)を扱う。自社のブランドボイスでプロンプトする実践的な手法については[ブランドボイスAI:トーンに合わせてモデルを訓練する方法](/ja/prompt-engineering/your-brand-voice-ai)を参照——本記事はプラットフォーム対セルフホストという企業の調達判断を扱うものであり、プロンプト技術そのものではない。',
     metaDescription:
-      '主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMアプローチを、セグメンテーション、ブランドボイス、大量コンテンツ生成の観点で比較。',
+      '主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMを、セグメンテーションとブランドボイスの観点で比較。',
     twitterDescription:
       'AIマーケティングソフトウェア比較:主流ベンダープラットフォーム vs セルフホスト型ローカルLLM——顧客セグメンテーション、ブランドボイスコンテンツ、大量の広告コピー生成。',
     affiliateDisclosure: true,
@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['基準', '主流プラットフォーム', 'セルフホストスタック'],
         rows: [
           { '基準': '価格モデル', '主流プラットフォーム': '席数 / 連絡先数 / 契約単位', 'セルフホストスタック': '従量課金の計算リソース+エンジニアリング工数' },
-          { '基準': 'クラウドGPUコスト目安', '主流プラットフォーム': 'サブスクリプションに含まれる', 'セルフホストスタック': 'GPU1時間 約$1.99〜4.89(A100/H100)' },
+          { '基準': 'クラウドGPUコスト目安', '主流プラットフォーム': 'サブスクリプションに含まれる', 'セルフホストスタック': 'GPU1時間 約$2.09〜4.39(Runpod A100/H100)' },
           { '基準': 'データ所在地', '主流プラットフォーム': 'ベンダーホスト型インフラ', 'セルフホストスタック': '管理下のインフラ' },
           { '基準': '大規模時の限界コスト', '主流プラットフォーム': 'トークン/送信単価に応じて増加', 'セルフホストスタック': '固定計算リソースに償却' },
           { '基準': '構築の手間', '主流プラットフォーム': '低い——設定してすぐ利用', 'セルフホストスタック': '高い——構築・保護・維持が必要' },
@@ -1635,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['标准', '主流平台', '自托管技术栈'],
         rows: [
           { '标准': '定价模式', '主流平台': '按席位 / 联系人 / 合同', '自托管技术栈': '按需付费算力+工程时间' },
-          { '标准': '云GPU成本区间', '主流平台': '包含在订阅中', '自托管技术栈': '每GPU每小时约$1.99–4.89(A100/H100)' },
+          { '标准': '云GPU成本区间', '主流平台': '包含在订阅中', '自托管技术栈': '每GPU每小时约$2.09–4.39(Runpod A100/H100)' },
           { '标准': '数据存放位置', '主流平台': '厂商托管基础设施', '自托管技术栈': '企业掌控的基础设施' },
           { '标准': '高容量下的边际成本', '主流平台': '随按token/发送定价扩大', '自托管技术栈': '摊入固定算力' },
           { '标准': '搭建工作量', '主流平台': '低——配置即可使用', '自托管技术栈': '高——需要搭建、加固、维护' },
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'La IA ya toca casi todas las etapas del embudo de marketing empresarial: redacción de textos publicitarios, generación de contenido de marca a gran escala, segmentación de clientes para personalización y automatización de recorridos de cliente en varios pasos. Plataformas habituales como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper y Persado gestionan esto sobre infraestructura alojada por el proveedor. Para los flujos de trabajo construidos sobre los datos más sensibles que posee una empresa —datos de clientes de primera parte, directrices de marca propietarias y estrategias de campaña aún no publicadas— un enfoque autoalojado con LLM local puede, en tu propio hardware, mantener ese contenido fuera de servicios de IA de terceros y reducir el coste por token cuando el volumen de contenido crece. Esta guía compara ambos caminos y aborda la realidad regulatoria (reglas de perfilado y consentimiento del RGPD/CCPA, expectativas de divulgación de la FTC y la Ley de IA de la UE para contenido generado por IA) que aplica sin importar cuál elijas. Para una guía práctica sobre cómo dar instrucciones a un modelo en el tono de tu marca, consulta [Brand Voice AI: cómo entrenar modelos para que coincidan con tu tono](/es/prompt-engineering/your-brand-voice-ai) —este artículo trata la decisión de compra empresarial entre plataforma y autoalojamiento, no la técnica de prompting.',
     metaDescription:
-      'Comparativa de plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un enfoque autoalojado con LLM local para segmentación, voz de marca y contenido a gran escala.',
+      'Plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un LLM local autoalojado para segmentación y voz de marca.',
     twitterDescription:
       'Software de marketing con IA comparado: plataformas de proveedores habituales vs. LLM locales autoalojados para segmentación de clientes, contenido de marca y textos publicitarios a gran escala.',
     affiliateDisclosure: true,
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Criterio', 'Plataforma habitual', 'Pila autoalojada'],
         rows: [
           { 'Criterio': 'Modelo de precios', 'Plataforma habitual': 'Por puesto / contactos / contrato', 'Pila autoalojada': 'Cómputo de pago por uso + tiempo de ingeniería' },
-          { 'Criterio': 'Rango de coste de GPU en la nube', 'Plataforma habitual': 'Incluido en la suscripción', 'Pila autoalojada': '~1,99–4,89 $ por GPU-hora (A100/H100)' },
+          { 'Criterio': 'Rango de coste de GPU en la nube', 'Plataforma habitual': 'Incluido en la suscripción', 'Pila autoalojada': '~2,09–4,39 $ por GPU-hora (Runpod A100/H100)' },
           { 'Criterio': 'Ubicación de los datos', 'Plataforma habitual': 'Infraestructura del proveedor', 'Pila autoalojada': 'Infraestructura que controlas' },
           { 'Criterio': 'Coste marginal a volumen alto', 'Plataforma habitual': 'Escala con precio por token/envío', 'Pila autoalojada': 'Amortizado en cómputo fijo' },
           { 'Criterio': 'Esfuerzo de configuración', 'Plataforma habitual': 'Bajo — configurar y listo', 'Pila autoalojada': 'Alto — construir, asegurar, mantener' },
@@ -2065,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'A IA hoje está presente em quase todas as etapas do funil de marketing corporativo — redação de textos publicitários, geração de conteúdo alinhado à marca em grande escala, segmentação de clientes para personalização e automação de jornadas do cliente em várias etapas. Plataformas conhecidas como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper e Persado fazem isso em infraestrutura hospedada pelo fornecedor. Para os fluxos de trabalho construídos sobre os dados mais sensíveis que uma empresa possui — dados de clientes de primeira parte, diretrizes de marca proprietárias e estratégias de campanha ainda não divulgadas —, uma abordagem autogerenciada com LLM local pode, no seu próprio hardware, manter esse conteúdo fora de serviços de IA de terceiros e reduzir o custo por token quando o volume de conteúdo é alto. Este guia compara os dois caminhos e aborda a realidade regulatória (regras de perfilamento e consentimento da LGPD/CCPA, expectativas de divulgação da FTC e da Lei de IA da UE para conteúdo gerado por IA) que se aplica independentemente da escolha. Para um guia prático sobre como dar instruções a um modelo no tom da sua marca, veja [Brand Voice AI: como treinar modelos para combinar com seu tom](/pt/prompt-engineering/your-brand-voice-ai) — este artigo trata da decisão de compra corporativa entre plataforma e autogerenciamento, não da técnica de prompt em si.',
     metaDescription:
-      'Comparação entre plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) e uma abordagem autogerenciada com LLM local para segmentação, voz de marca e conteúdo em grande escala.',
+      'Plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a um LLM local autogerenciado para segmentação e voz de marca.',
     twitterDescription:
       'Softwares de marketing com IA comparados: plataformas de fornecedores conhecidos vs. LLMs locais autogerenciados para segmentação de clientes, conteúdo de marca e textos publicitários em grande escala.',
     affiliateDisclosure: true,
@@ -2260,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Critério', 'Plataforma conhecida', 'Pilha autogerenciada'],
         rows: [
           { 'Critério': 'Modelo de precificação', 'Plataforma conhecida': 'Por licença / contatos / contrato', 'Pilha autogerenciada': 'Computação sob demanda + tempo de engenharia' },
-          { 'Critério': 'Faixa de custo de GPU em nuvem', 'Plataforma conhecida': 'Incluído na assinatura', 'Pilha autogerenciada': '~US$ 1,99–4,89 por GPU-hora (A100/H100)' },
+          { 'Critério': 'Faixa de custo de GPU em nuvem', 'Plataforma conhecida': 'Incluído na assinatura', 'Pilha autogerenciada': '~US$ 2,09–4,39 por GPU-hora (Runpod A100/H100)' },
           { 'Critério': 'Localização dos dados', 'Plataforma conhecida': 'Infraestrutura do fornecedor', 'Pilha autogerenciada': 'Infraestrutura sob seu controle' },
           { 'Critério': 'Custo marginal em alto volume', 'Plataforma conhecida': 'Escala com preço por token/envio', 'Pilha autogerenciada': 'Amortizado em computação fixa' },
           { 'Critério': 'Esforço de configuração', 'Plataforma conhecida': 'Baixo — configurar e usar', 'Pilha autogerenciada': 'Alto — construir, proteger, manter' },
@@ -2377,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'أصبح الذكاء الاصطناعي اليوم حاضرًا في كل مرحلة تقريبًا من قمع التسويق المؤسسي — من صياغة نصوص الإعلانات إلى توليد المحتوى المتوافق مع العلامة التجارية على نطاق واسع، وتقسيم العملاء لأغراض التخصيص، وأتمتة رحلات العملاء متعددة الخطوات. تتعامل المنصات الشائعة مثل HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado مع ذلك على بنية تحتية يستضيفها المورّد. أما بالنسبة لسير العمل المبني على أكثر البيانات حساسية التي تمتلكها الشركة — بيانات العملاء من الطرف الأول، وإرشادات العلامة التجارية الخاصة، واستراتيجيات الحملات غير المُعلنة — فإن نهج LLM محلي مستضاف ذاتيًا يمكنه، عند تشغيله على عتادك الخاص، إبقاء هذا المحتوى بعيدًا عن خدمات الذكاء الاصطناعي الخارجية وخفض تكلفة كل رمز (token) عندما يكبر حجم المحتوى. يقارن هذا الدليل بين المسارين، ويتناول الواقع التنظيمي (قواعد التنميط والموافقة بموجب GDPR/CCPA، ومتطلبات الإفصاح لدى FTC وقانون الذكاء الاصطناعي الأوروبي بشأن المحتوى المُولَّد بالذكاء الاصطناعي) التي تنطبق بغض النظر عن الاختيار. للاطلاع على دليل عملي حول صياغة الأوامر (prompts) بنبرة علامتك التجارية، راجع [الذكاء الاصطناعي لصوت العلامة التجارية: كيفية تدريب النماذج على نبرتك](/ar/prompt-engineering/your-brand-voice-ai) — يتناول هذا المقال قرار الشراء المؤسسي بين المنصة والاستضافة الذاتية، وليس تقنية صياغة الأوامر نفسها.',
     metaDescription:
-      'مقارنة بين منصات التسويق بالذكاء الاصطناعي الشائعة (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة التجارية والمحتوى على نطاق واسع.',
+      'مقارنة بين منصات التسويق بالذكاء الاصطناعي (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة.',
     twitterDescription:
       'مقارنة برامج التسويق بالذكاء الاصطناعي: منصات الموردين الشائعة مقابل نماذج LLM محلية مستضافة ذاتيًا لتقسيم العملاء ومحتوى العلامة التجارية ونصوص الإعلانات على نطاق واسع.',
     affiliateDisclosure: true,
@@ -2572,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المعيار', 'المنصة الشائعة', 'الحزمة المستضافة ذاتيًا'],
         rows: [
           { 'المعيار': 'نموذج التسعير', 'المنصة الشائعة': 'بالمقعد / جهات الاتصال / العقد', 'الحزمة المستضافة ذاتيًا': 'حوسبة تدفع حسب الاستخدام + وقت هندسي' },
-          { 'المعيار': 'نطاق تكلفة المعالج الرسومي السحابي', 'المنصة الشائعة': 'مُضمَّن في الاشتراك', 'الحزمة المستضافة ذاتيًا': '~1.99–4.89$ لكل GPU في الساعة (A100/H100)' },
+          { 'المعيار': 'نطاق تكلفة المعالج الرسومي السحابي', 'المنصة الشائعة': 'مُضمَّن في الاشتراك', 'الحزمة المستضافة ذاتيًا': '~2.09–4.39$ لكل GPU في الساعة (Runpod A100/H100)' },
           { 'المعيار': 'موقع البيانات', 'المنصة الشائعة': 'بنية تحتية يستضيفها المورّد', 'الحزمة المستضافة ذاتيًا': 'بنية تحتية تسيطر عليها' },
           { 'المعيار': 'التكلفة الحدية عند الحجم المرتفع', 'المنصة الشائعة': 'تتصاعد مع تسعير الرمز/الإرسال', 'الحزمة المستضافة ذاتيًا': 'مُستهلكة ضمن حوسبة ثابتة' },
           { 'المعيار': 'جهد الإعداد', 'المنصة الشائعة': 'منخفض — الإعداد والانطلاق', 'الحزمة المستضافة ذاتيًا': 'مرتفع — البناء والتأمين والصيانة' },
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'AI는 이제 기업 마케팅 퍼널의 거의 모든 단계에 관여합니다. 광고 카피 작성, 브랜드에 맞는 콘텐츠의 대규모 생성, 개인화를 위한 고객 세분화, 다단계 고객 여정 자동화까지 그렇습니다. HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 플랫폼은 이를 공급업체가 호스팅하는 인프라에서 처리합니다. 그러나 기업이 보유한 가장 민감한 데이터—퍼스트파티 고객 데이터, 자사 고유의 브랜드 가이드라인, 미공개 캠페인 전략—를 기반으로 하는 워크플로에는 셀프 호스팅형 로컬 LLM 접근 방식이 자체 하드웨어에서 실행하면 해당 콘텐츠를 외부 AI 서비스에 보내지 않을 수 있고, 콘텐츠 양이 많을 때 토큰당 비용을 낮출 수 있습니다. 본 가이드는 두 경로를 비교하고, 어떤 방식을 선택하든 적용되는 규제 현실(GDPR/CCPA의 프로파일링 및 동의 규칙, AI 생성 콘텐츠에 대한 FTC 및 EU AI법 공개 요건)을 다룹니다. 브랜드 톤으로 프롬프트를 작성하는 실전 기법에 대해서는 [브랜드 보이스 AI: 모델을 당신의 톤에 맞게 훈련시키는 방법](/ko/prompt-engineering/your-brand-voice-ai)을 참고하십시오—본 글은 프롬프트 기법이 아니라 플랫폼 대 셀프 호스팅이라는 기업 구매 결정을 다룹니다.',
     metaDescription:
-      '주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅형 로컬 LLM 접근 방식을 세분화, 브랜드 보이스, 대규모 콘텐츠 생성 측면에서 비교합니다.',
+      '주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅 로컬 LLM 방식을 세분화와 브랜드 보이스 측면에서 비교합니다.',
     twitterDescription:
       'AI 마케팅 소프트웨어 비교: 주요 공급업체 플랫폼 vs. 셀프 호스팅형 로컬 LLM—고객 세분화, 브랜드 보이스 콘텐츠, 대규모 광고 카피 생성.',
     affiliateDisclosure: true,
@@ -2885,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['기준', '주요 플랫폼', '셀프 호스팅 스택'],
         rows: [
           { '기준': '가격 모델', '주요 플랫폼': '시트 / 연락처 / 계약 단위', '셀프 호스팅 스택': '종량제 연산 자원 + 엔지니어링 시간' },
-          { '기준': '클라우드 GPU 비용 범위', '주요 플랫폼': '구독에 포함', '셀프 호스팅 스택': 'GPU 시간당 약 $1.99–4.89(A100/H100)' },
+          { '기준': '클라우드 GPU 비용 범위', '주요 플랫폼': '구독에 포함', '셀프 호스팅 스택': 'GPU 시간당 약 $2.09–4.39(Runpod A100/H100)' },
           { '기준': '데이터 위치', '주요 플랫폼': '공급업체 호스팅 인프라', '셀프 호스팅 스택': '통제 가능한 인프라' },
           { '기준': '높은 물량에서의 한계 비용', '주요 플랫폼': '토큰/발송당 가격에 따라 증가', '셀프 호스팅 스택': '고정 연산 자원으로 상각' },
           { '기준': '구축 노력', '주요 플랫폼': '낮음—설정 후 바로 사용', '셀프 호스팅 스택': '높음—구축, 보안, 유지관리 필요' },
