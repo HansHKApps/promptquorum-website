@@ -9,8 +9,8 @@
 //   -linux-x64.AppImage, -linux-x64.deb, -android.apk/.aab, -ios-unsigned.ipa.
 // - License: AGPL-3.0 for the free desktop app (GitHub API + README). A separate closed-source "VoiceStudio Pro" build adds a paid commercial license (voicestudio.sh/pro read 2026-12-23: $99/user/year launch, list $199; Lifetime $199 launch, list $499; 7-day trial and refund);
 //   model weights carry their own licenses (default OmniVoice weights CC BY-NC). Hence price 'freemium'.
-// - HQ: the terms page (voicestudio.sh/terms) states "governed by the law of India (courts at Agartala, Tripura)"; no company name or address is given, so the flag rests on
-//   the governing-law clause only (owner rule 2026-11-15: governing law counts).
+// - HQ: the contact page (voicestudio.sh/contact, read 2026-12-23) names the operator Yupcha Softwares Private Limited, registered at 153 Banamalipur, Agartala, Tripura 799001, India;
+//   the terms (voicestudio.sh/terms) say the operating business is identified on the contact page and are governed by the law of India (courts at Agartala, Tripura).
 // - compare: languages unset on purpose (maker claims 646 languages but gives no per-engine breakdown); streaming unset (not stated); voiceCloning, cpuUsable ("runs on CPU, just
 //   slower", README) and apiServer (documented local API) set from the README.
 // - Platforms: stable on macOS (Apple silicon; Intel limited to a remote backend), Windows x64, Linux x64, Docker; Android (10+) and iOS (17+, unsigned IPA) are labelled preview and not listed in platforms.
@@ -66,7 +66,7 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who want voice cloning, video dubbing, dictation and transcription in one free local app with a local API and MCP server, and who accept an AGPL-3.0 core plus a separate paid Pro build; limited by Apple-silicon-only stable Mac support, preview-only mobile apps, fast-moving releases, default model weights that are non-commercial (CC BY-NC), a maker-disclosed Microsoft usage-data report in macOS and Linux builds before 0.6.2, and quality, speed and 646-language claims PromptQuorum could not test.',
   hqCountry: 'IN',
-  hqCountrySource: 'https://voicestudio.sh/terms', // governing law "the law of India (courts at Agartala, Tripura)"; no company name or address stated
+  hqCountrySource: 'https://voicestudio.sh/contact', // operator Yupcha Softwares Private Limited, registered address in Agartala, Tripura, India (read 2026-12-23); terms: law of India
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-22', // GitHub API read 2026-12-23: release v0.6.2 published 2026-12-22T14:22Z, latest commit 2026-12-22T18:55Z, pushed_at 2026-12-23T00:05Z
   lastUpstreamUpdateSource: 'https://github.com/debpalash/VoiceStudio/commits/main',
