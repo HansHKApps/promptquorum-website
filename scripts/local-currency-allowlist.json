@@ -176,6 +176,10 @@
     "src/lib/power-local-llm/articles/papersgpt-review.ts": {
       "reason": "All dollar amounts are PapersGPT plan prices (Basic, Premium, Business), top-up amounts and included balances billed by the maker in USD on its pricing page; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/labelme-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices: Pro $79, Pro Lifetime $249 and Team $249 per seat, billed by Paddle as merchant of record per the pricing page; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
